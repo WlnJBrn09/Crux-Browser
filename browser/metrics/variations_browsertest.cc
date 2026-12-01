@@ -18,8 +18,8 @@ namespace {
 BASE_FEATURE(kVariationsTestFeature,
              base::FEATURE_DISABLED_BY_DEFAULT);
 
-// The seed is signed with the private key of the Brave variations server.
-SignedSeedData GetBraveSignedSeedData() {
+// The seed is signed with the private key of the Crux variations server.
+SignedSeedData GetCruxSignedSeedData() {
   static const char* study_names[] = {"VariationsTestStudy"};
 
   static constexpr char kBase64UncompressedData[] =
@@ -58,23 +58,23 @@ class VariationsBrowserTest : public PlatformBrowserTest {
   base::HistogramTester histogram_tester_;
 };
 
-IN_PROC_BROWSER_TEST_F(VariationsBrowserTest, PRE_BraveSeedApplied) {
+IN_PROC_BROWSER_TEST_F(VariationsBrowserTest, PRE_CruxSeedApplied) {
   PrefService* local_state = g_browser_process->local_state();
-  WriteSignedSeedData(local_state, GetBraveSignedSeedData(),
+  WriteSignedSeedData(local_state, GetCruxSignedSeedData(),
                       kRegularSeedPrefKeys);
 
   EXPECT_FALSE(base::FeatureList::IsEnabled(kVariationsTestFeature));
   EXPECT_EQ(variations::GetSeedVersion(), "");
 }
 
-IN_PROC_BROWSER_TEST_F(VariationsBrowserTest, BraveSeedApplied) {
+IN_PROC_BROWSER_TEST_F(VariationsBrowserTest, CruxSeedApplied) {
   histogram_tester_.ExpectUniqueSample("Variations.SeedUsage",
                                        SeedUsage::kRegularSeedUsed, 1);
 
-  EXPECT_TRUE(FieldTrialListHasAllStudiesFrom(GetBraveSignedSeedData()));
+  EXPECT_TRUE(FieldTrialListHasAllStudiesFrom(GetCruxSignedSeedData()));
 
   EXPECT_TRUE(base::FeatureList::IsEnabled(kVariationsTestFeature));
-  EXPECT_EQ(variations::GetSeedVersion(), "Brave variations test seed");
+  EXPECT_EQ(variations::GetSeedVersion(), "Crux variations test seed");
 }
 
 }  // namespace variations

@@ -36,10 +36,10 @@ import {TestMetricsBrowserProxy} from './test_metrics_browser_proxy.js'
 import {TestPasswordManagerProxy} from './test_password_manager_proxy.js'
 import {TestPrefsBrowserProxy} from './test_prefs_browser_proxy.js'
 
-// Brave restyles the "Your saved info" page and adds to it with a
+// Crux restyles the "Your saved info" page and adds to it with a
 // lit_mangler and prototype wraps. Check the result, since the overrides apply
 // silently if upstream changes the template.
-suite('BraveAutofillPage', () => {
+suite('CruxAutofillPage', () => {
   let autofillPage: SettingsAutofillPageElement
   let prefsBrowserProxy: TestPrefsBrowserProxy
   let metricsBrowserProxy: TestMetricsBrowserProxy
@@ -57,7 +57,7 @@ suite('BraveAutofillPage', () => {
         value: true,
       },
       {
-        key: 'brave.autofill_private_windows',
+        key: 'crux.autofill_private_windows',
         type: chrome.settingsPrivate.PrefType.BOOLEAN,
         value: false,
       },
@@ -133,14 +133,14 @@ suite('BraveAutofillPage', () => {
              '#autofillPrivateWindowsToggle')
          assertEquals(
              toggle, query('.card-container').lastElementChild)
-         assertEquals('brave.autofill_private_windows', toggle.prefKey)
+         assertEquals('crux.autofill_private_windows', toggle.prefKey)
          assertFalse(toggle.checked)
 
          toggle.click()
          await microtasksFinished()
          assertTrue(toggle.checked)
          const pref = await prefsBrowserProxy.getPref(
-             'brave.autofill_private_windows')
+             'crux.autofill_private_windows')
          assertEquals(true, pref.value)
        })
 

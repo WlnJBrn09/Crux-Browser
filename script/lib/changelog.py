@@ -31,7 +31,7 @@ def render_markdown(changelog_txt, version, logging):
     if version_heading and version_changes:
         heading = '# Release Notes'
         s = f'{heading}\n\n'
-        changes = reconstruct_brave_changelog_list(version_changes)
+        changes = reconstruct_crux_changelog_list(version_changes)
         for i in changes:
             s += f'{i}\n'
     else:
@@ -54,7 +54,7 @@ def render_html(changelog_txt, version, logging):
     return rendered
 
 
-def reconstruct_brave_changelog_list(li):
+def reconstruct_crux_changelog_list(li):
     """
     li is a list
     """

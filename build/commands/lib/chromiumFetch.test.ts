@@ -110,7 +110,7 @@ describe('checkoutChromiumRef', () => {
   beforeEach(() => {
     mockConfig()
 
-    tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'brave-chromium-fetch-'))
+    tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'crux-chromium-fetch-'))
 
     // Ignore the user's git config: e.g. `tag.gpgsign` turns `git tag` into an
     // annotated tag that waits on an editor, hanging the test.

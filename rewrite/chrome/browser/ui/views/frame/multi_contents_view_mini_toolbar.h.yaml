@@ -17,32 +17,32 @@ substitutions:
       method_name: UpdateContents
 
   - description: |-
-      Add Brave helpers and friends to MultiContentsViewMiniToolbar
+      Add Crux helpers and friends to MultiContentsViewMiniToolbar
 
       Both static methods are defined in
-      brave_multi_contents_view_mini_toolbar.cc to avoid a brave dependency
+      crux_multi_contents_view_mini_toolbar.cc to avoid a crux dependency
       here.
     add_to_public:
       class_name: MultiContentsViewMiniToolbar
       code: |-
         static const gfx::VectorIcon& GetMoreVerticalIcon();
-        static std::unique_ptr<SplitTabMenuModel> CreateBraveSplitTabMenuModel(
+        static std::unique_ptr<SplitTabMenuModel> CreateCruxSplitTabMenuModel(
             TabStripModel* tab_strip_model,
             SplitTabMenuModel::MenuSource source,
             int split_tab_index);
 
   - description: |-
-      Add friend class for BraveMultiContentsViewMiniToolbar
+      Add friend class for CruxMultiContentsViewMiniToolbar
 
     add_friend:
       class_name: MultiContentsViewMiniToolbar
-      friend_type: class BraveMultiContentsViewMiniToolbar
+      friend_type: class CruxMultiContentsViewMiniToolbar
 
   - description: |-
       Add FRIEND_TEST_ALL_PREFIXES for SplitViewBrowserTest, SelectTabTest
 
     regex:
-      re_pattern: (friend class BraveMultiContentsViewMiniToolbar;)
+      re_pattern: (friend class CruxMultiContentsViewMiniToolbar;)
       replace: |-
         \1
           FRIEND_TEST_ALL_PREFIXES(SplitViewBrowserTest, SelectTabTest);

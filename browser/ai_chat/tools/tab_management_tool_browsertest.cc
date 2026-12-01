@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ai_chat/tools/tab_management_tool.h"
+#include "crux/browser/ai_chat/tools/tab_management_tool.h"
 
 #include <optional>
 #include <string>
@@ -17,10 +17,10 @@
 #include "base/test/test_future.h"
 #include "base/test/values_test_util.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/browser/constants.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/local_ai/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/browser/constants.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/local_ai/buildflags/buildflags.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_commands.h"
 #include "chrome/browser/ui/browser_tabstrip.h"
@@ -43,8 +43,8 @@
 #include "url/gurl.h"
 
 #if BUILDFLAG(ENABLE_LOCAL_AI)
-#include "brave/components/history_embeddings/core/history_embeddings_features.h"
-#include "brave/components/local_ai/core/pref_names.h"
+#include "crux/components/history_embeddings/core/history_embeddings_features.h"
+#include "crux/components/local_ai/core/pref_names.h"
 #include "components/prefs/pref_service.h"
 #endif  // BUILDFLAG(ENABLE_LOCAL_AI)
 
@@ -908,7 +908,7 @@ class TabManagementToolPageContentBrowserTest
 
   void SetSemanticHistorySearchEnabled(bool enabled) {
     profile()->GetPrefs()->SetBoolean(
-        local_ai::prefs::kBraveHistoryEmbeddingsEnabled, enabled);
+        local_ai::prefs::kCruxHistoryEmbeddingsEnabled, enabled);
   }
 
   // Stands in for the embeddings database, which needs a downloaded model to

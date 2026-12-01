@@ -4,7 +4,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Fill in Brave's is_split_mode field.
+  - description: Fill in Crux's is_split_mode field.
     regex:
       pattern: "info.incognito_access_pending_change = false;\n#endif\n"
       replace:
@@ -12,12 +12,12 @@ substitutions:
         false;\n#endif\n  info.is_split_mode =
         IncognitoInfo::IsSplitMode(&extension);\n"
 
-  - description: Hide MV2 deprecation for extensions Brave hosts.
+  - description: Hide MV2 deprecation for extensions Crux hosts.
     add_after_line:
       line: 'mv2_handler->IsExtensionAffected(extension);'
       code: '  ProcessKnownMV2Extensions(info);'
 
-  - description: Credit Socket for verdicts from Brave's malware list.
+  - description: Credit Socket for verdicts from Crux's malware list.
     regex:
       pattern: 'blocklist_text = IDS_EXTENSIONS_BLOCKLISTED_MALWARE;'
-      replace: 'blocklist_text = BraveGetMalwareBlocklistText(extension.id());'
+      replace: 'blocklist_text = CruxGetMalwareBlocklistText(extension.id());'

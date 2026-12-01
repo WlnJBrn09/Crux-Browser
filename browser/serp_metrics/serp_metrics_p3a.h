@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_SERP_METRICS_SERP_METRICS_P3A_H_
-#define BRAVE_BROWSER_SERP_METRICS_SERP_METRICS_P3A_H_
+#ifndef CRUX_BROWSER_SERP_METRICS_SERP_METRICS_P3A_H_
+#define CRUX_BROWSER_SERP_METRICS_SERP_METRICS_P3A_H_
 
 #include <string>
 #include <string_view>
@@ -14,7 +14,7 @@
 #include "base/memory/raw_ptr.h"
 #include "base/memory/raw_ref.h"
 #include "base/time/time.h"
-#include "brave/components/p3a/metric_log_type.h"
+#include "crux/components/p3a/metric_log_type.h"
 
 class PrefRegistrySimple;
 class PrefService;
@@ -27,10 +27,10 @@ class P3AService;
 namespace serp_metrics {
 
 // Histogram names for the daily/express P3A SERP metrics.
-inline constexpr char kBraveSerpHistogramName[] = "Brave.Search.SERPBrave";
-inline constexpr char kGoogleSerpHistogramName[] = "Brave.Search.SERPGoogle";
-inline constexpr char kOtherSerpHistogramName[] = "Brave.Search.SERPOther";
-inline constexpr char kStaleSerpHistogramName[] = "Brave.Search.SERPStale";
+inline constexpr char kCruxSerpHistogramName[] = "Crux.Search.SERPCrux";
+inline constexpr char kGoogleSerpHistogramName[] = "Crux.Search.SERPGoogle";
+inline constexpr char kOtherSerpHistogramName[] = "Crux.Search.SERPOther";
+inline constexpr char kStaleSerpHistogramName[] = "Crux.Search.SERPStale";
 
 // Duplicates the SERP metrics reported in the usage ping, via P3A.
 class SerpMetricsP3A {
@@ -79,4 +79,4 @@ class SerpMetricsP3A {
 
 }  // namespace serp_metrics
 
-#endif  // BRAVE_BROWSER_SERP_METRICS_SERP_METRICS_P3A_H_
+#endif  // CRUX_BROWSER_SERP_METRICS_SERP_METRICS_P3A_H_

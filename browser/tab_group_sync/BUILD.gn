@@ -7,9 +7,9 @@ import("//build/config/android/rules.gni")
 
 android_library("java") {
   sources = [
-    "android/java/src/org/chromium/chrome/browser/tab_group_sync/BraveStartupHelper.java",
-    "android/java/src/org/chromium/chrome/browser/tab_group_sync/BraveSyncedTabGroupHelper.java",
-    "android/java/src/org/chromium/chrome/browser/tab_group_sync/BraveTabGroupSyncControllerImpl.java",
+    "android/java/src/org/chromium/chrome/browser/tab_group_sync/CruxStartupHelper.java",
+    "android/java/src/org/chromium/chrome/browser/tab_group_sync/CruxSyncedTabGroupHelper.java",
+    "android/java/src/org/chromium/chrome/browser/tab_group_sync/CruxTabGroupSyncControllerImpl.java",
   ]
 
   deps = [

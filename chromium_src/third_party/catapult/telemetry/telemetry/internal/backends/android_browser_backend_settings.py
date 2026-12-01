@@ -4,35 +4,35 @@
 # you can obtain one at https://mozilla.org/MPL/2.0/.
 """A inline part of android_browser_backend_settings.py"""
 
-ANDROID_BRAVE = GenericChromeBackendSettings(
-    browser_type='android-brave', package='com.brave.browser'
+ANDROID_CRUX = GenericChromeBackendSettings(
+    browser_type='android-crux', package='com.brave.browser'
 )
 
-ANDROID_BRAVE_DEFAULT = GenericChromeBackendSettings(
-    browser_type='android-brave-default', package='com.brave.browser_default'
+ANDROID_CRUX_DEFAULT = GenericChromeBackendSettings(
+    browser_type='android-crux-default', package='com.brave.browser_default'
 )
 
-ANDROID_BRAVE_BETA = GenericChromeBackendSettings(
-    browser_type='android-brave-beta', package='com.brave.browser_beta'
+ANDROID_CRUX_BETA = GenericChromeBackendSettings(
+    browser_type='android-crux-beta', package='com.brave.browser_beta'
 )
 
-ANDROID_BRAVE_DEV = GenericChromeBackendSettings(
-    browser_type='android-brave-dev', package='com.brave.browser_dev'
+ANDROID_CRUX_DEV = GenericChromeBackendSettings(
+    browser_type='android-crux-dev', package='com.brave.browser_dev'
 )
 
-ANDROID_BRAVE_NIGHTLY = GenericChromeBackendSettings(
-    browser_type='android-brave-nightly', package='com.brave.browser_nightly'
+ANDROID_CRUX_NIGHTLY = GenericChromeBackendSettings(
+    browser_type='android-crux-nightly', package='com.brave.browser_nightly'
 )
 
-BRAVE_ANDROID_BACKEND_SETTINGS = (
-    ANDROID_BRAVE_DEFAULT,
-    ANDROID_BRAVE,
-    ANDROID_BRAVE_BETA,
-    ANDROID_BRAVE_DEV,
-    ANDROID_BRAVE_NIGHTLY,
+CRUX_ANDROID_BACKEND_SETTINGS = (
+    ANDROID_CRUX_DEFAULT,
+    ANDROID_CRUX,
+    ANDROID_CRUX_BETA,
+    ANDROID_CRUX_DEV,
+    ANDROID_CRUX_NIGHTLY,
 )
 
-# Add brave items to chromium ANDROID_BACKEND_SETTINGS:
+# Add crux items to chromium ANDROID_BACKEND_SETTINGS:
 ANDROID_BACKEND_SETTINGS = (
-    BRAVE_ANDROID_BACKEND_SETTINGS + ANDROID_BACKEND_SETTINGS
+    CRUX_ANDROID_BACKEND_SETTINGS + ANDROID_BACKEND_SETTINGS
 )

@@ -3,9 +3,9 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/safe_builtins/renderer/safe_builtins_helpers.h"
+#include "crux/components/safe_builtins/renderer/safe_builtins_helpers.h"
 
-#include "brave/components/safe_builtins/renderer/safe_builtins.h"
+#include "crux/components/safe_builtins/renderer/safe_builtins.h"
 #include "gin/converter.h"
 #include "third_party/abseil-cpp/absl/strings/str_format.h"
 #include "third_party/blink/public/web/web_console_message.h"
@@ -17,7 +17,7 @@
 #include "v8/include/v8-microtask-queue.h"
 #include "v8/include/v8-object.h"
 
-namespace brave {
+namespace crux {
 
 namespace {
 
@@ -146,4 +146,4 @@ v8::MaybeLocal<v8::Value> LoadScriptWithSafeBuiltins(
   return SafeCallFunction(web_frame, context, func, std::size(args), args);
 }
 
-}  //  namespace brave
+}  //  namespace crux

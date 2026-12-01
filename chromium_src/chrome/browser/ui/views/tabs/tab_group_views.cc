@@ -10,10 +10,10 @@
 #include <vector>
 
 #include "base/memory/raw_ptr.h"
-#include "brave/browser/ui/tabs/public/vertical_tab_controller.h"
-#include "brave/browser/ui/views/tabs/brave_tab_group_header.h"
-#include "brave/browser/ui/views/tabs/brave_tab_group_highlight.h"
-#include "brave/browser/ui/views/tabs/brave_tab_group_underline.h"
+#include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
+#include "crux/browser/ui/views/tabs/crux_tab_group_header.h"
+#include "crux/browser/ui/views/tabs/crux_tab_group_highlight.h"
+#include "crux/browser/ui/views/tabs/crux_tab_group_underline.h"
 #include "chrome/browser/ui/views/tabs/tab_group_style_views.h"
 #include "chrome/browser/ui/views/tabs/tab_slot_controller.h"
 #include "chrome/browser/ui/views/tabs/tab_slot_view.h"
@@ -25,14 +25,14 @@ namespace {
 // Returns the leading and trailing views of the group when vertical tabs are
 // shown, or std::nullopt when upstream's horizontal logic should be used.
 std::optional<std::tuple<views::View*, views::View*>>
-GetBraveVerticalTabsLeadingTrailingGroupViews(
+GetCruxVerticalTabsLeadingTrailingGroupViews(
     TabSlotController& tab_slot_controller,
     const tab_groups::TabGroupId& group,
     const std::vector<raw_ptr<views::View, VectorExperimental>>& children) {
   auto* vertical_tab_controller = VerticalTabController::From(
       tab_slot_controller.GetBrowserWindowInterface());
   if (!vertical_tab_controller ||
-      !vertical_tab_controller->ShouldShowBraveVerticalTabs()) {
+      !vertical_tab_controller->ShouldShowCruxVerticalTabs()) {
     return std::nullopt;
   }
 

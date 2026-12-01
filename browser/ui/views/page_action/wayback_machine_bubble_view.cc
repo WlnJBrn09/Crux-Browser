@@ -3,18 +3,18 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/page_action/wayback_machine_bubble_view.h"
+#include "crux/browser/ui/views/page_action/wayback_machine_bubble_view.h"
 
 #include <memory>
 #include <utility>
 
 #include "base/check.h"
 #include "base/functional/bind.h"
-#include "brave/components/brave_wayback_machine/brave_wayback_machine_tab_helper.h"
-#include "brave/components/brave_wayback_machine/pref_names.h"
-#include "brave/components/vector_icons/vector_icons.h"
-#include "brave/grit/brave_generated_resources.h"
-#include "brave/ui/color/nala/nala_color_id.h"
+#include "crux/components/crux_wayback_machine/crux_wayback_machine_tab_helper.h"
+#include "crux/components/crux_wayback_machine/pref_names.h"
+#include "crux/components/vector_icons/vector_icons.h"
+#include "crux/grit/crux_generated_resources.h"
+#include "crux/ui/color/nala/nala_color_id.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/views/chrome_layout_provider.h"
 #include "components/prefs/pref_service.h"
@@ -43,12 +43,12 @@ constexpr int kArchiveIconSize = 56;
 constexpr int kPadding = 24;
 constexpr int kThrobberSize = 24;
 
-BraveWaybackMachineTabHelper* GetTabHelper(content::WebContents* web_contents) {
+CruxWaybackMachineTabHelper* GetTabHelper(content::WebContents* web_contents) {
   if (!web_contents) {
     return nullptr;
   }
 
-  return BraveWaybackMachineTabHelper::From(
+  return CruxWaybackMachineTabHelper::From(
       tabs::TabInterface::MaybeGetFromContents(web_contents));
 }
 
@@ -110,7 +110,7 @@ WaybackMachineBubbleView::WaybackMachineBubbleView(
       base::BindRepeating(&WaybackMachineBubbleView::OnDontAskAgain,
                           base::Unretained(this)),
       l10n_util::GetStringUTF16(
-          IDS_BRAVE_WAYBACK_MACHINE_BUBBLE_DONT_ASK_AGAIN_TEXT));
+          IDS_CRUX_WAYBACK_MACHINE_BUBBLE_DONT_ASK_AGAIN_TEXT));
   dont_ask_again->SetStyle(ui::ButtonStyle::kText);
   dont_ask_again_ = SetExtraView(std::move(dont_ask_again));
 
@@ -150,7 +150,7 @@ void WaybackMachineBubbleView::OnDontAskAgain() {
   if (web_contents()) {
     auto* profile =
         Profile::FromBrowserContext(web_contents()->GetBrowserContext());
-    profile->GetPrefs()->SetBoolean(kBraveWaybackMachineEnabled, false);
+    profile->GetPrefs()->SetBoolean(kCruxWaybackMachineEnabled, false);
   }
   if (views::Widget* widget = GetWidget()) {
     widget->CloseWithReason(views::Widget::ClosedReason::kCancelButtonClicked);
@@ -169,48 +169,48 @@ void WaybackMachineBubbleView::UpdateFromState(WaybackState state) {
   switch (state) {
     case WaybackState::kNeedToCheck:
       SetTitle(l10n_util::GetStringUTF16(
-          IDS_BRAVE_WAYBACK_MACHINE_BUBBLE_SORRY_HEADER_TEXT));
+          IDS_CRUX_WAYBACK_MACHINE_BUBBLE_SORRY_HEADER_TEXT));
       body_->SetText(l10n_util::GetStringUTF16(
-          IDS_BRAVE_WAYBACK_MACHINE_BUBBLE_ASK_ABOUT_CHECK_TEXT));
+          IDS_CRUX_WAYBACK_MACHINE_BUBBLE_ASK_ABOUT_CHECK_TEXT));
       HideLoading();
       SetButtons(static_cast<int>(ui::mojom::DialogButton::kOk) |
                  static_cast<int>(ui::mojom::DialogButton::kCancel));
       SetButtonLabel(ui::mojom::DialogButton::kOk,
                      l10n_util::GetStringUTF16(
-                         IDS_BRAVE_WAYBACK_MACHINE_BUBBLE_CHECK_BUTTON_TEXT));
+                         IDS_CRUX_WAYBACK_MACHINE_BUBBLE_CHECK_BUTTON_TEXT));
       SetButtonLabel(ui::mojom::DialogButton::kCancel,
                      l10n_util::GetStringUTF16(
-                         IDS_BRAVE_WAYBACK_MACHINE_BUBBLE_DISMISS_BUTTON_TEXT));
+                         IDS_CRUX_WAYBACK_MACHINE_BUBBLE_DISMISS_BUTTON_TEXT));
       dont_ask_again_->SetVisible(true);
       break;
     case WaybackState::kFetching:
       SetTitle(l10n_util::GetStringUTF16(
-          IDS_BRAVE_WAYBACK_MACHINE_BUBBLE_SORRY_HEADER_TEXT));
+          IDS_CRUX_WAYBACK_MACHINE_BUBBLE_SORRY_HEADER_TEXT));
       body_->SetText(l10n_util::GetStringUTF16(
-          IDS_BRAVE_WAYBACK_MACHINE_BUBBLE_ASK_ABOUT_CHECK_TEXT));
+          IDS_CRUX_WAYBACK_MACHINE_BUBBLE_ASK_ABOUT_CHECK_TEXT));
       ShowLoading();
       break;
     case WaybackState::kFound:
       SetTitle(l10n_util::GetStringUTF16(
-          IDS_BRAVE_WAYBACK_MACHINE_BUBBLE_SORRY_HEADER_TEXT));
+          IDS_CRUX_WAYBACK_MACHINE_BUBBLE_SORRY_HEADER_TEXT));
       body_->SetText(l10n_util::GetStringUTF16(
-          IDS_BRAVE_WAYBACK_MACHINE_BUBBLE_FOUND_TEXT));
+          IDS_CRUX_WAYBACK_MACHINE_BUBBLE_FOUND_TEXT));
       HideLoading();
       SetButtons(static_cast<int>(ui::mojom::DialogButton::kOk) |
                  static_cast<int>(ui::mojom::DialogButton::kCancel));
       SetButtonLabel(ui::mojom::DialogButton::kOk,
                      l10n_util::GetStringUTF16(
-                         IDS_BRAVE_WAYBACK_MACHINE_BUBBLE_LOAD_BUTTON_TEXT));
+                         IDS_CRUX_WAYBACK_MACHINE_BUBBLE_LOAD_BUTTON_TEXT));
       SetButtonLabel(ui::mojom::DialogButton::kCancel,
                      l10n_util::GetStringUTF16(
-                         IDS_BRAVE_WAYBACK_MACHINE_BUBBLE_DISMISS_BUTTON_TEXT));
+                         IDS_CRUX_WAYBACK_MACHINE_BUBBLE_DISMISS_BUTTON_TEXT));
       dont_ask_again_->SetVisible(false);
       break;
     case WaybackState::kNotAvailable:
       SetTitle(l10n_util::GetStringUTF16(
-          IDS_BRAVE_WAYBACK_MACHINE_BUBBLE_CANT_FIND_HEADER_TEXT));
+          IDS_CRUX_WAYBACK_MACHINE_BUBBLE_CANT_FIND_HEADER_TEXT));
       body_->SetText(l10n_util::GetStringUTF16(
-          IDS_BRAVE_WAYBACK_MACHINE_BUBBLE_NOT_AVAILABLE_TEXT));
+          IDS_CRUX_WAYBACK_MACHINE_BUBBLE_NOT_AVAILABLE_TEXT));
       SetButtons(static_cast<int>(ui::mojom::DialogButton::kNone));
       dont_ask_again_->SetVisible(false);
       HideLoading();
@@ -239,7 +239,7 @@ void WaybackMachineBubbleView::ShowLoading() {
   loading_row_->SetVisible(true);
   throbber_->Start();
   throbber_->GetViewAccessibility().AnnouncePolitely(l10n_util::GetStringUTF16(
-      IDS_BRAVE_WAYBACK_MACHINE_BUBBLE_CHECKING_ACCESSIBLE_NAME));
+      IDS_CRUX_WAYBACK_MACHINE_BUBBLE_CHECKING_ACCESSIBLE_NAME));
 
   if (!GetWidget()) {
     return;

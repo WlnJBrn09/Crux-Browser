@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_ENDPOINT_CLIENT_TEST_SUPPORT_H_
-#define BRAVE_COMPONENTS_ENDPOINT_CLIENT_TEST_SUPPORT_H_
+#ifndef CRUX_COMPONENTS_ENDPOINT_CLIENT_TEST_SUPPORT_H_
+#define CRUX_COMPONENTS_ENDPOINT_CLIENT_TEST_SUPPORT_H_
 
 #include <optional>
 #include <string>
@@ -16,14 +16,14 @@
 #include "base/types/expected.h"
 #include "base/types/is_instantiation.h"
 #include "base/values.h"
-#include "brave/components/endpoint_client/has_to_value.h"
-#include "brave/components/endpoint_client/is_endpoint.h"
-#include "brave/components/endpoint_client/is_protobuf_message.h"
-#include "brave/components/endpoint_client/is_response.h"
-#include "brave/components/endpoint_client/maybe_strip_with_headers.h"
-#include "brave/components/endpoint_client/serialize_body.h"
-#include "brave/components/endpoint_client/url_replacements.h"
-#include "brave/components/endpoint_client/with_headers.h"
+#include "crux/components/endpoint_client/has_to_value.h"
+#include "crux/components/endpoint_client/is_endpoint.h"
+#include "crux/components/endpoint_client/is_protobuf_message.h"
+#include "crux/components/endpoint_client/is_response.h"
+#include "crux/components/endpoint_client/maybe_strip_with_headers.h"
+#include "crux/components/endpoint_client/serialize_body.h"
+#include "crux/components/endpoint_client/url_replacements.h"
+#include "crux/components/endpoint_client/with_headers.h"
 #include "net/http/http_response_headers.h"
 #include "net/http/http_status_code.h"
 #include "services/network/public/cpp/resource_request.h"
@@ -161,4 +161,4 @@ testing::Matcher<const Response&> ResponseEq(const Response& expected) {
 
 }  // namespace endpoint_client
 
-#endif  // BRAVE_COMPONENTS_ENDPOINT_CLIENT_TEST_SUPPORT_H_
+#endif  // CRUX_COMPONENTS_ENDPOINT_CLIENT_TEST_SUPPORT_H_

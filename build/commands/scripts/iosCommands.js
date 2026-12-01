@@ -13,7 +13,7 @@ import * as buildOptions from '../lib/buildOptions.ts'
 
 const bootstrap = (options = {}) => {
   const utilConfig = config.defaultOptions
-  utilConfig.cwd = config.braveCoreDir
+  utilConfig.cwd = config.cruxCoreDir
   const bootstrapArgs = ['script/ios_bootstrap.py']
   if (options.force) {
     bootstrapArgs.push('--force')
@@ -23,9 +23,9 @@ const bootstrap = (options = {}) => {
     const args = [
       path.join(
         config.srcDir,
-        'brave',
+        'crux',
         'ios',
-        'brave-ios',
+        'crux-ios',
         'App',
         'Client.xcodeproj',
       ),

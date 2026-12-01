@@ -3,23 +3,23 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_VERSION_INFO_VERSION_INFO_H_
-#define BRAVE_COMPONENTS_VERSION_INFO_VERSION_INFO_H_
+#ifndef CRUX_COMPONENTS_VERSION_INFO_VERSION_INFO_H_
+#define CRUX_COMPONENTS_VERSION_INFO_VERSION_INFO_H_
 
 #include <string>
 
-#include "brave/components/version_info/version_info_values.h"
+#include "crux/components/version_info/version_info_values.h"
 
 namespace version_info {
 
-std::string GetBraveVersionWithoutChromiumMajorVersion();
+std::string GetCruxVersionWithoutChromiumMajorVersion();
 
-constexpr std::string GetBraveVersionNumberForDisplay() {
-  return constants::kBraveVersionNumberForDisplay;
+constexpr std::string GetCruxVersionNumberForDisplay() {
+  return constants::kCruxVersionNumberForDisplay;
 }
 
-std::string GetBraveChromiumVersionNumber();
+std::string GetCruxChromiumVersionNumber();
 
 }  // namespace version_info
 
-#endif  // BRAVE_COMPONENTS_VERSION_INFO_VERSION_INFO_H_
+#endif  // CRUX_COMPONENTS_VERSION_INFO_VERSION_INFO_H_

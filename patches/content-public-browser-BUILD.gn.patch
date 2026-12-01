@@ -1,12 +1,12 @@
 diff --git a/content/public/browser/BUILD.gn b/content/public/browser/BUILD.gn
-index 08510753e671aefae3e57b11b25ef7de999a68c5..426d4e0a5ba31646a01da3f400e43795f7cf2eb8 100644
+index 08510753e671aefae3e57b11b25ef7de999a68c5..1bd0147660f59a279535923e6ede00f7f2d3bab1 100644
 --- a/content/public/browser/BUILD.gn
 +++ b/content/public/browser/BUILD.gn
 @@ -2,6 +2,7 @@
  # Use of this source code is governed by a BSD - style license that can be
  # found in the LICENSE file.
  
-+import("//brave/content/public/browser/sources.gni")
++import("//crux/content/public/browser/sources.gni")
  import("//build/config/ui.gni")
  import("//content/common/features.gni")
  import("//content/public/common/features.gni")
@@ -14,7 +14,7 @@ index 08510753e671aefae3e57b11b25ef7de999a68c5..426d4e0a5ba31646a01da3f400e43795
      "webui_config_map.h",
      "zoom_level_delegate.h",
    ]
-+  sources += brave_content_public_browser_sources
++  sources += crux_content_public_browser_sources
    configs += [
      "//build/config:precompiled_headers",
      "//content:content_implementation",

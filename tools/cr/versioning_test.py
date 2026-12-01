@@ -30,7 +30,7 @@ class VersioningTest(unittest.TestCase):
         """Test that load_package_file loads the correct package.json."""
         # Update the package.json file with a specific version
         test_version_1 = "1.2.3.4"
-        v1 = self.fake_chromium_src.update_brave_version(test_version_1)
+        v1 = self.fake_chromium_src.update_crux_version(test_version_1)
 
         # Load the package.json file using load_package_file
         loaded_package_1 = load_package_file("HEAD")
@@ -46,7 +46,7 @@ class VersioningTest(unittest.TestCase):
 
         # Update the package.json file with a second version
         test_version_2 = "2.3.4.5"
-        self.fake_chromium_src.update_brave_version(test_version_2)
+        self.fake_chromium_src.update_crux_version(test_version_2)
 
         loaded_package_2 = load_package_file("HEAD")
         self.assertEqual(
@@ -118,7 +118,7 @@ class VersioningTest(unittest.TestCase):
         """Test that Version.from_git retrieves the correct version."""
         # Update the package.json file with a specific version
         test_version_1 = "3.4.5.6"
-        commit_hash_1 = self.fake_chromium_src.update_brave_version(
+        commit_hash_1 = self.fake_chromium_src.update_crux_version(
             test_version_1
         )
 
@@ -129,7 +129,7 @@ class VersioningTest(unittest.TestCase):
 
         # Update the package.json file with another version
         test_version_2 = "4.5.6.7"
-        commit_hash_2 = self.fake_chromium_src.update_brave_version(
+        commit_hash_2 = self.fake_chromium_src.update_crux_version(
             test_version_2
         )
 
@@ -189,10 +189,10 @@ class VersioningTest(unittest.TestCase):
         self.fake_chromium_src.write_and_stage_file(
             'package.json',
             json.dumps({'version': test_version}),
-            self.fake_chromium_src.brave,
+            self.fake_chromium_src.crux,
         )
         self.fake_chromium_src.commit(
-            'Update package.json', self.fake_chromium_src.brave
+            'Update package.json', self.fake_chromium_src.crux
         )
 
         # Assert the uplift branch name is generated correctly
@@ -201,21 +201,21 @@ class VersioningTest(unittest.TestCase):
 
     def _commit_file(self, name: str) -> str:
         repo = self.fake_chromium_src
-        repo.write_and_stage_file(name, f'{name}\n', repo.brave)
-        return repo.commit(f'Add {name}', repo.brave)
+        repo.write_and_stage_file(name, f'{name}\n', repo.crux)
+        return repo.commit(f'Add {name}', repo.crux)
 
     def _git(self, *args: str) -> str:
         repo = self.fake_chromium_src
-        return repo._run_git_command(list(args), repo.brave)
+        return repo._run_git_command(list(args), repo.crux)
 
     def test_previous_version_commit(self):
         repo = self.fake_chromium_src
-        repo.update_brave_version('1.0.0.0')
+        repo.update_crux_version('1.0.0.0')
         base = self._commit_file('base.txt')
         self._git('checkout', '-q', '-b', 'feature')
-        major_bump = repo.update_brave_version('2.0.0.0')
+        major_bump = repo.update_crux_version('2.0.0.0')
         self._commit_file('fix.txt')
-        repo.update_brave_version('2.0.0.5')
+        repo.update_crux_version('2.0.0.5')
         self._commit_file('own.txt')
         self._git('checkout', '-q', 'master')
 
@@ -229,10 +229,10 @@ class VersioningTest(unittest.TestCase):
 
     def test_branch_start_holds_when_the_base_is_rewritten(self):
         repo = self.fake_chromium_src
-        repo.update_brave_version('1.0.0.0')
+        repo.update_crux_version('1.0.0.0')
         base = self._commit_file('base.txt')
         self._git('checkout', '-q', '-b', 'feature')
-        repo.update_brave_version('2.0.0.0')
+        repo.update_crux_version('2.0.0.0')
         self._commit_file('own.txt')
         # The base drops its last commit and moves on: the merge-base falls
         # behind where the branch's own commits start.
@@ -245,9 +245,9 @@ class VersioningTest(unittest.TestCase):
 
     def test_branch_start_on_a_base_of_the_same_major(self):
         repo = self.fake_chromium_src
-        repo.update_brave_version('2.0.0.0')
+        repo.update_crux_version('2.0.0.0')
         self._git('checkout', '-q', '-b', 'feature')
-        minor_bump = repo.update_brave_version('2.0.0.5')
+        minor_bump = repo.update_crux_version('2.0.0.5')
         self._commit_file('own.txt')
 
         # Only the commits since the last bump are the branch's own.

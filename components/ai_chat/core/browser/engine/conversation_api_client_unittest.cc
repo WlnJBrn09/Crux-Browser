@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/engine/conversation_api_client.h"
+#include "crux/components/ai_chat/core/browser/engine/conversation_api_client.h"
 
 #include <optional>
 #include <string>
@@ -17,19 +17,19 @@
 #include "base/test/task_environment.h"
 #include "base/test/values_test_util.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_credential_manager.h"
-#include "brave/components/ai_chat/core/browser/constants.h"
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer.h"
-#include "brave/components/ai_chat/core/browser/engine/oai_message_utils.h"
-#include "brave/components/ai_chat/core/browser/engine/test_utils.h"
-#include "brave/components/ai_chat/core/browser/model_service.h"
-#include "brave/components/ai_chat/core/common/constants.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/ai_chat/core/common/test_utils.h"
-#include "brave/components/api_request_helper/api_request_helper.h"
-#include "brave/components/api_request_helper/mock_api_request_helper.h"
-#include "brave/components/l10n/common/test/scoped_default_locale.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_credential_manager.h"
+#include "crux/components/ai_chat/core/browser/constants.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer.h"
+#include "crux/components/ai_chat/core/browser/engine/oai_message_utils.h"
+#include "crux/components/ai_chat/core/browser/engine/test_utils.h"
+#include "crux/components/ai_chat/core/browser/model_service.h"
+#include "crux/components/ai_chat/core/common/constants.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/common/test_utils.h"
+#include "crux/components/api_request_helper/api_request_helper.h"
+#include "crux/components/api_request_helper/mock_api_request_helper.h"
+#include "crux/components/l10n/common/test/scoped_default_locale.h"
 #include "components/os_crypt/async/browser/os_crypt_async.h"
 #include "components/os_crypt/async/browser/test_utils.h"
 #include "components/sync_preferences/testing_pref_service_syncable.h"
@@ -138,15 +138,15 @@ GetMockMessagesAndExpectedMessagesJson() {
       "role": "user",
       "content": [
         {
-          "type": "brave-user-memory",
+          "type": "crux-user-memory",
           "memory": {"name": "Jane", "memories": ["memory1", "memory2"]}
         },
         {
-          "type": "brave-page-text",
+          "type": "crux-page-text",
           "text": "This is a page about The Mandalorian."
         },
         {
-          "type": "brave-page-excerpt",
+          "type": "crux-page-excerpt",
           "text": "The Mandalorian"
         },
         {
@@ -317,7 +317,7 @@ TEST_F(ConversationAPIClientUnitTest, CreateJSONRequestBody_Capabilities) {
       std::nullopt /* model_name */, /*is_sse_enabled=*/true);
 
   auto dict = base::test::ParseJsonDict(body);
-  const base::ListValue* capabilities = dict.FindList("brave_capability");
+  const base::ListValue* capabilities = dict.FindList("crux_capability");
   ASSERT_TRUE(capabilities);
   EXPECT_EQ(capabilities->size(), 3u);
   EXPECT_TRUE(capabilities->contains("content_agent"));
@@ -334,7 +334,7 @@ TEST_F(ConversationAPIClientUnitTest, CreateJSONRequestBody_NoCapabilities) {
       /*is_sse_enabled=*/true);
 
   auto dict = base::test::ParseJsonDict(body);
-  const base::ListValue* capabilities = dict.FindList("brave_capability");
+  const base::ListValue* capabilities = dict.FindList("crux_capability");
   ASSERT_TRUE(capabilities);
   EXPECT_TRUE(capabilities->empty());
 }
@@ -403,7 +403,7 @@ INSTANTIATE_TEST_SUITE_P(
                       "[PDF: file.pdf]\nextracted content"));
             }),
             R"({
-              "type": "brave-file-extracted-text",
+              "type": "crux-file-extracted-text",
               "content": "[PDF: file.pdf]\nextracted content"
             })"},
         ContentBlockTestParam{
@@ -411,13 +411,13 @@ INSTANTIATE_TEST_SUITE_P(
               return mojom::ContentBlock::NewPageExcerptContentBlock(
                   mojom::PageExcerptContentBlock::New(kTestContent));
             }),
-            R"({"type": "brave-page-excerpt", "text": "test content"})"},
+            R"({"type": "crux-page-excerpt", "text": "test content"})"},
         ContentBlockTestParam{
             "PageText", base::BindRepeating([]() {
               return mojom::ContentBlock::NewPageTextContentBlock(
                   mojom::PageTextContentBlock::New("test page content"));
             }),
-            R"({"type": "brave-page-text", "text": "test page content"})"},
+            R"({"type": "crux-page-text", "text": "test page content"})"},
         ContentBlockTestParam{
             "VideoTranscript", base::BindRepeating([]() {
               return mojom::ContentBlock::NewVideoTranscriptContentBlock(
@@ -425,7 +425,7 @@ INSTANTIATE_TEST_SUITE_P(
                       "test video transcript"));
             }),
             R"({
-              "type": "brave-video-transcript",
+              "type": "crux-video-transcript",
               "text": "test video transcript"
             })"},
         ContentBlockTestParam{
@@ -434,7 +434,7 @@ INSTANTIATE_TEST_SUITE_P(
                   mojom::SimpleRequestContentBlock::New(
                       mojom::SimpleRequestType::kParaphrase));
             }),
-            R"({"type": "brave-request-paraphrase", "text": ""})"},
+            R"({"type": "crux-request-paraphrase", "text": ""})"},
         ContentBlockTestParam{
             "SimpleRequest_Improve", base::BindRepeating([]() {
               return mojom::ContentBlock::NewSimpleRequestContentBlock(
@@ -442,7 +442,7 @@ INSTANTIATE_TEST_SUITE_P(
                       mojom::SimpleRequestType::kImprove));
             }),
             R"({
-              "type": "brave-request-improve-excerpt-language",
+              "type": "crux-request-improve-excerpt-language",
               "text": ""
             })"},
         ContentBlockTestParam{
@@ -451,35 +451,35 @@ INSTANTIATE_TEST_SUITE_P(
                   mojom::SimpleRequestContentBlock::New(
                       mojom::SimpleRequestType::kShorten));
             }),
-            R"({"type": "brave-request-shorten", "text": ""})"},
+            R"({"type": "crux-request-shorten", "text": ""})"},
         ContentBlockTestParam{
             "SimpleRequest_Expand", base::BindRepeating([]() {
               return mojom::ContentBlock::NewSimpleRequestContentBlock(
                   mojom::SimpleRequestContentBlock::New(
                       mojom::SimpleRequestType::kExpand));
             }),
-            R"({"type": "brave-request-expansion", "text": ""})"},
+            R"({"type": "crux-request-expansion", "text": ""})"},
         ContentBlockTestParam{
             "SimpleRequest_RequestSummary", base::BindRepeating([]() {
               return mojom::ContentBlock::NewSimpleRequestContentBlock(
                   mojom::SimpleRequestContentBlock::New(
                       mojom::SimpleRequestType::kRequestSummary));
             }),
-            R"({"type": "brave-request-summary", "text": ""})"},
+            R"({"type": "crux-request-summary", "text": ""})"},
         ContentBlockTestParam{
             "SimpleRequest_RequestQuestions", base::BindRepeating([]() {
               return mojom::ContentBlock::NewSimpleRequestContentBlock(
                   mojom::SimpleRequestContentBlock::New(
                       mojom::SimpleRequestType::kRequestQuestions));
             }),
-            R"({"type": "brave-request-questions", "text": ""})"},
+            R"({"type": "crux-request-questions", "text": ""})"},
         ContentBlockTestParam{
             "RequestTitle", base::BindRepeating([]() {
               return mojom::ContentBlock::NewRequestTitleContentBlock(
                   mojom::RequestTitleContentBlock::New(kTestContent));
             }),
             R"({
-              "type": "brave-conversation-title",
+              "type": "crux-conversation-title",
               "text": "test content"
             })"},
         ContentBlockTestParam{
@@ -488,7 +488,7 @@ INSTANTIATE_TEST_SUITE_P(
                   mojom::ChangeToneContentBlock::New("", "professional"));
             }),
             R"({
-              "type": "brave-request-change-tone",
+              "type": "crux-request-change-tone",
               "text": "",
               "tone": "professional"
             })"},
@@ -503,7 +503,7 @@ INSTANTIATE_TEST_SUITE_P(
                   mojom::MemoryContentBlock::New(std::move(memory)));
             }),
             R"({
-              "type": "brave-user-memory",
+              "type": "crux-user-memory",
               "memory": {
                 "job": "software engineer",
                 "memories": ["mem1", "mem2"]
@@ -516,7 +516,7 @@ INSTANTIATE_TEST_SUITE_P(
                       R"([{"id":"1","title":"Tab 1"}])"));
             }),
             R"({
-              "type": "brave-suggest-focus-topics",
+              "type": "crux-suggest-focus-topics",
               "text": "[{\"id\":\"1\",\"title\":\"Tab 1\"}]"
             })"},
         ContentBlockTestParam{
@@ -527,7 +527,7 @@ INSTANTIATE_TEST_SUITE_P(
                           R"([{"id":"2","title":"Tab 2"}])"));
             }),
             R"({
-              "type": "brave-suggest-focus-topics-emoji",
+              "type": "crux-suggest-focus-topics-emoji",
               "text": "[{\"id\":\"2\",\"title\":\"Tab 2\"}]"
             })"},
         ContentBlockTestParam{
@@ -537,7 +537,7 @@ INSTANTIATE_TEST_SUITE_P(
                       R"([{"id":"3","title":"Shopping"}])", "Shopping"));
             }),
             R"({
-              "type": "brave-filter-tabs",
+              "type": "crux-filter-tabs",
               "text": "[{\"id\":\"3\",\"title\":\"Shopping\"}]",
               "topic": "Shopping"
             })"},
@@ -548,7 +548,7 @@ INSTANTIATE_TEST_SUITE_P(
                       R"(["Shopping","News"])"));
             }),
             R"({
-              "type": "brave-reduce-focus-topics",
+              "type": "crux-reduce-focus-topics",
               "text": "[\"Shopping\",\"News\"]"
             })"},
         ContentBlockTestParam{
@@ -577,7 +577,7 @@ INSTANTIATE_TEST_SUITE_P(
                       std::move(rich_results)));
             }),
             R"({
-              "type": "brave-chat.webSources",
+              "type": "crux-chat.webSources",
               "sources": [{
                 "title": "Example Title",
                 "url": "https://example.com/page",
@@ -609,7 +609,7 @@ INSTANTIATE_TEST_SUITE_P(
                       std::vector<std::string>()));
             }),
             R"({
-              "type": "brave-chat.webSources",
+              "type": "crux-chat.webSources",
               "sources": [{
                 "title": "Example Title",
                 "url": "https://example.com/page",
@@ -630,7 +630,7 @@ TEST_F(ConversationAPIClientUnitTest, PerformRequest_PremiumHeaders) {
   auto [messages, expected_messages_json] =
       GetMockMessagesAndExpectedMessagesJson();
   std::string expected_system_language = "en_KY";
-  const brave_l10n::test::ScopedDefaultLocale scoped_default_locale(
+  const crux_l10n::test::ScopedDefaultLocale scoped_default_locale(
       expected_system_language);
   std::string expected_completion_response = "premium response";
 
@@ -675,9 +675,9 @@ TEST_F(ConversationAPIClientUnitTest, PerformRequest_PremiumHeaders) {
         auto system_language = GetSystemLanguage(body_dict);
         EXPECT_EQ(system_language, expected_system_language);
 
-        // Verify body contains the brave_capability list.
+        // Verify body contains the crux_capability list.
         const base::ListValue* capability_list =
-            body_dict.FindList("brave_capability");
+            body_dict.FindList("crux_capability");
         EXPECT_TRUE(capability_list);
         if (capability_list) {
           EXPECT_EQ(*capability_list,
@@ -768,7 +768,7 @@ TEST_F(ConversationAPIClientUnitTest, PerformRequest_NonPremium) {
   auto [messages, expected_messages_json] =
       GetMockMessagesAndExpectedMessagesJson();
   std::string expected_system_language = "en_KY";
-  const brave_l10n::test::ScopedDefaultLocale scoped_default_locale(
+  const crux_l10n::test::ScopedDefaultLocale scoped_default_locale(
       expected_system_language);
   std::string expected_completion_response = "complete text";
 
@@ -804,9 +804,9 @@ TEST_F(ConversationAPIClientUnitTest, PerformRequest_NonPremium) {
         auto system_language = GetSystemLanguage(dict);
         EXPECT_EQ(system_language, expected_system_language);
 
-        // Verify body contains the brave_capability list
+        // Verify body contains the crux_capability list
         const base::ListValue* capability_list =
-            dict.FindList("brave_capability");
+            dict.FindList("crux_capability");
         EXPECT_TRUE(capability_list);
         if (capability_list) {
           EXPECT_EQ(capability_list->size(), 1u);
@@ -1485,7 +1485,7 @@ TEST_F(ConversationAPIClientUnitTest, PerformRequest_NEARVerification) {
             base::ok(base::Value(std::move(completion_dict))));
 
         base::flat_map<std::string, std::string> response_headers;
-        response_headers[kBraveNearVerifiedHeader] = "true";
+        response_headers[kCruxNearVerifiedHeader] = "true";
         std::move(result_callback)
             .Run(api_request_helper::APIRequestResult(200, {}, response_headers,
                                                       net::OK, GURL()));
@@ -1665,7 +1665,7 @@ TEST_F(ConversationAPIClientUnitTest, OnQueryDataReceived_ContentReceipt) {
   {
     SCOPED_TRACE("Both total_tokens and trimmed_tokens present");
     auto content_receipt = base::test::ParseJsonDict(R"({
-      "object": "brave-chat.contentReceipt",
+      "object": "crux-chat.contentReceipt",
       "model": "automatic",
       "total_tokens": 1234567890,
       "trimmed_tokens": 987654321
@@ -1694,7 +1694,7 @@ TEST_F(ConversationAPIClientUnitTest, OnQueryDataReceived_ContentReceipt) {
   {
     SCOPED_TRACE("Both total_tokens and trimmed_tokens missing");
     auto content_receipt = base::test::ParseJsonDict(R"({
-      "object": "brave-chat.contentReceipt",
+      "object": "crux-chat.contentReceipt",
       "model": "automatic"
     })");
 
@@ -1721,7 +1721,7 @@ TEST_F(ConversationAPIClientUnitTest, OnQueryDataReceived_ContentReceipt) {
   {
     SCOPED_TRACE("Only total_tokens present");
     auto content_receipt = base::test::ParseJsonDict(R"({
-      "object": "brave-chat.contentReceipt",
+      "object": "crux-chat.contentReceipt",
       "model": "automatic",
       "total_tokens": 5000
     })");
@@ -1749,7 +1749,7 @@ TEST_F(ConversationAPIClientUnitTest, OnQueryDataReceived_ContentReceipt) {
   {
     SCOPED_TRACE("Only trimmed_tokens present");
     auto content_receipt = base::test::ParseJsonDict(R"({
-      "object": "brave-chat.contentReceipt",
+      "object": "crux-chat.contentReceipt",
       "model": "automatic",
       "trimmed_tokens": 3000
     })");
@@ -1777,7 +1777,7 @@ TEST_F(ConversationAPIClientUnitTest, OnQueryDataReceived_ContentReceipt) {
   {
     SCOPED_TRACE("Negative values default to 0");
     auto content_receipt = base::test::ParseJsonDict(R"({
-      "object": "brave-chat.contentReceipt",
+      "object": "crux-chat.contentReceipt",
       "model": "automatic",
       "total_tokens": -100,
       "trimmed_tokens": -50
@@ -1806,7 +1806,7 @@ TEST_F(ConversationAPIClientUnitTest, OnQueryDataReceived_ContentReceipt) {
   {
     SCOPED_TRACE("Mixed values - positive total, negative trimmed");
     auto content_receipt = base::test::ParseJsonDict(R"({
-      "object": "brave-chat.contentReceipt",
+      "object": "crux-chat.contentReceipt",
       "model": "automatic",
       "total_tokens": 8000,
       "trimmed_tokens": -200
@@ -1836,12 +1836,12 @@ TEST_F(ConversationAPIClientUnitTest, OnQueryDataReceived_ToolStart) {
   // Test toolStart event parsing for server-side search tools
   testing::StrictMock<MockCallbacks> mock_callbacks;
 
-  // Case 1: brave_web_search tool should emit SearchStatusEvent
+  // Case 1: crux_web_search tool should emit SearchStatusEvent
   {
-    SCOPED_TRACE("brave_web_search should emit SearchStatusEvent");
+    SCOPED_TRACE("crux_web_search should emit SearchStatusEvent");
     auto tool_start = base::test::ParseJsonDict(R"({
-      "object": "brave-chat.toolStart",
-      "tool_name": "brave_web_search"
+      "object": "crux-chat.toolStart",
+      "tool_name": "crux_web_search"
     })");
 
     EXPECT_CALL(mock_callbacks, OnDataReceived(_))
@@ -1860,12 +1860,12 @@ TEST_F(ConversationAPIClientUnitTest, OnQueryDataReceived_ToolStart) {
     testing::Mock::VerifyAndClearExpectations(&mock_callbacks);
   }
 
-  // Case 2: brave_news_search tool should emit SearchStatusEvent
+  // Case 2: crux_news_search tool should emit SearchStatusEvent
   {
-    SCOPED_TRACE("brave_news_search should emit SearchStatusEvent");
+    SCOPED_TRACE("crux_news_search should emit SearchStatusEvent");
     auto tool_start = base::test::ParseJsonDict(R"({
-      "object": "brave-chat.toolStart",
-      "tool_name": "brave_news_search"
+      "object": "crux-chat.toolStart",
+      "tool_name": "crux_news_search"
     })");
 
     EXPECT_CALL(mock_callbacks, OnDataReceived(_))
@@ -1887,7 +1887,7 @@ TEST_F(ConversationAPIClientUnitTest, OnQueryDataReceived_ToolStart) {
   {
     SCOPED_TRACE("page_summary should not emit SearchStatusEvent");
     auto tool_start = base::test::ParseJsonDict(R"({
-      "object": "brave-chat.toolStart",
+      "object": "crux-chat.toolStart",
       "tool_name": "page_summary"
     })");
 
@@ -1905,7 +1905,7 @@ TEST_F(ConversationAPIClientUnitTest, OnQueryDataReceived_ToolStart) {
   {
     SCOPED_TRACE("Empty tool_name should not emit SearchStatusEvent");
     auto tool_start = base::test::ParseJsonDict(R"({
-      "object": "brave-chat.toolStart",
+      "object": "crux-chat.toolStart",
       "tool_name": ""
     })");
 
@@ -1923,7 +1923,7 @@ TEST_F(ConversationAPIClientUnitTest, OnQueryDataReceived_ToolStart) {
   {
     SCOPED_TRACE("Missing tool_name should not emit SearchStatusEvent");
     auto tool_start = base::test::ParseJsonDict(R"({
-      "object": "brave-chat.toolStart"
+      "object": "crux-chat.toolStart"
     })");
 
     EXPECT_CALL(mock_callbacks, OnDataReceived(_)).Times(0);
@@ -1945,7 +1945,7 @@ TEST_F(ConversationAPIClientUnitTest, OnQueryDataReceived_InlineSearch) {
   {
     SCOPED_TRACE("Both query and results present");
     auto inline_search = base::test::ParseJsonDict(R"({
-      "object": "brave-chat.inlineSearch",
+      "object": "crux-chat.inlineSearch",
       "model": "automatic",
       "query": "weather today",
       "results": [
@@ -1976,7 +1976,7 @@ TEST_F(ConversationAPIClientUnitTest, OnQueryDataReceived_InlineSearch) {
   {
     SCOPED_TRACE("Missing query should not emit event");
     auto inline_search = base::test::ParseJsonDict(R"({
-      "object": "brave-chat.inlineSearch",
+      "object": "crux-chat.inlineSearch",
       "results": [{"title": "Weather.com", "url": "https://weather.com"}]
     })");
 
@@ -1994,7 +1994,7 @@ TEST_F(ConversationAPIClientUnitTest, OnQueryDataReceived_InlineSearch) {
   {
     SCOPED_TRACE("Missing results should not emit event");
     auto inline_search = base::test::ParseJsonDict(R"({
-      "object": "brave-chat.inlineSearch",
+      "object": "crux-chat.inlineSearch",
       "query": "weather today"
     })");
 
@@ -2012,7 +2012,7 @@ TEST_F(ConversationAPIClientUnitTest, OnQueryDataReceived_InlineSearch) {
   {
     SCOPED_TRACE("Empty results list still emits event");
     auto inline_search = base::test::ParseJsonDict(R"({
-      "object": "brave-chat.inlineSearch",
+      "object": "crux-chat.inlineSearch",
       "query": "nothing found",
       "results": []
     })");
@@ -2038,7 +2038,7 @@ TEST_F(ConversationAPIClientUnitTest, OnQueryDataReceived_InlineSearch) {
   {
     SCOPED_TRACE("Missing query should not emit event");
     auto inline_search = base::test::ParseJsonDict(R"({
-      "object": "brave-chat.inlineSearch",
+      "object": "crux-chat.inlineSearch",
       "query": "",
       "results": [{"title": "Weather.com", "url": "https://weather.com"}]
     })");

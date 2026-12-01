@@ -7,7 +7,7 @@ import {loadTimeData} from '//resources/js/load_time_data.js'
 import {CrLitElement} from '//resources/lit/v3_0/lit.rollup.js'
 import type {CSSResultGroup} from '//resources/lit/v3_0/lit.rollup.js'
 
-import {CustomProfileImageStrings as S} from './brave_generated_resources_webui_strings.js'
+import {CustomProfileImageStrings as S} from './crux_generated_resources_webui_strings.js'
 import {getCss} from './custom_profile_image_row.css.js'
 import {getHtml} from './custom_profile_image_row.html.js'
 

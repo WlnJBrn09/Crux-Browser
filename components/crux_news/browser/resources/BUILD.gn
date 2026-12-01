@@ -1,0 +1,58 @@
+# Copyright (c) 2023 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/crux_news/common/buildflags/buildflags.gni")
+import("//crux/components/common/typescript.gni")
+
+assert(enable_crux_news)
+
+transpile_web_ui("crux_news_internals") {
+  output_module = false
+  entry_points = [ [
+        "crux_news_internals",
+        rebase_path("internals.tsx"),
+      ] ]
+
+  imports_from = [ "//crux/components/crux_news/browser/resources/" ]
+
+  deps = [
+    "//crux/components/crux_news/common",
+    "//crux/components/crux_news/common:mojom",
+    "//crux/components/crux_news/common:mojom_js",
+  ]
+
+  resource_name = "crux_news_internals"
+}
+
+pack_web_resources("generated_resources") {
+  resource_name = "crux_news_internals"
+
+  output_dir = "$root_gen_dir/crux/components/crux_news/browser/resources"
+  deps = [ ":crux_news_internals" ]
+}
+
+transpile_web_ui("crux_news_sidebar") {
+  entry_points = [ [
+        "crux_news_sidebar",
+        rebase_path("sidebar.tsx"),
+      ] ]
+
+  imports_from = [ "//crux/components/crux_news/browser/resources/" ]
+
+  deps = [
+    "//crux/components/crux_news/common",
+    "//crux/components/crux_news/common:mojom",
+    "//crux/components/crux_news/common:mojom_js",
+  ]
+
+  resource_name = "crux_news_sidebar"
+}
+
+pack_web_resources("sidebar_generated_resources") {
+  resource_name = "crux_news_sidebar"
+
+  output_dir = "$root_gen_dir/crux/components/crux_news/browser/resources"
+  deps = [ ":crux_news_sidebar" ]
+}

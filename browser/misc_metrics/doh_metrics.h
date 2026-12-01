@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_MISC_METRICS_DOH_METRICS_H_
-#define BRAVE_BROWSER_MISC_METRICS_DOH_METRICS_H_
+#ifndef CRUX_BROWSER_MISC_METRICS_DOH_METRICS_H_
+#define CRUX_BROWSER_MISC_METRICS_DOH_METRICS_H_
 
 #include <memory>
 
 #include "base/gtest_prod_util.h"
 #include "base/memory/weak_ptr.h"
 #include "base/timer/timer.h"
-#include "brave/components/time_period_storage/weekly_storage.h"
+#include "crux/components/time_period_storage/weekly_storage.h"
 #include "components/prefs/pref_change_registrar.h"
 #include "services/network/public/mojom/network_service.mojom.h"
 
@@ -21,15 +21,15 @@ class PrefService;
 namespace misc_metrics {
 
 inline constexpr char kAutoSecureRequestsHistogramName[] =
-    "Brave.DNS.AutoSecureRequests.2";
+    "Crux.DNS.AutoSecureRequests.2";
 inline constexpr char kQuad9AutoSecureRequestsHistogramName[] =
-    "Brave.DNS.AutoSecureRequests.Quad9.2";
+    "Crux.DNS.AutoSecureRequests.Quad9.2";
 inline constexpr char kWikimediaAutoSecureRequestsHistogramName[] =
-    "Brave.DNS.AutoSecureRequests.Wikimedia.2";
+    "Crux.DNS.AutoSecureRequests.Wikimedia.2";
 inline constexpr char kCloudflareAutoSecureRequestsHistogramName[] =
-    "Brave.DNS.AutoSecureRequests.Cloudflare.2";
+    "Crux.DNS.AutoSecureRequests.Cloudflare.2";
 inline constexpr char kSecureDnsSettingHistogramName[] =
-    "Brave.DNS.SecureSetting";
+    "Crux.DNS.SecureSetting";
 
 // Manages DNS-over-HTTPS metrics. Queries the DNS query counts
 // maintained by SecureDnsCounter in the network process on
@@ -75,4 +75,4 @@ class DohMetrics {
 
 }  // namespace misc_metrics
 
-#endif  // BRAVE_BROWSER_MISC_METRICS_DOH_METRICS_H_
+#endif  // CRUX_BROWSER_MISC_METRICS_DOH_METRICS_H_

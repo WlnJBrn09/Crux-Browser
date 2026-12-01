@@ -10,7 +10,7 @@ substitutions:
   - description: |-
       Allow building on Android with the extensions core.
 
-      chrome://extensions uses this component, and Brave compiles the
+      chrome://extensions uses this component, and Crux compiles the
       extensions core on mobile Android, not just on desktop Android.
     regex:
       pattern: 'assert((!is_android && !is_ios) || is_desktop_android)'

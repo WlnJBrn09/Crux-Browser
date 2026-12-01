@@ -9,10 +9,10 @@
 #include "components/prefs/android/pref_service_android.h"
 
 // Include both JNI headers. The original defines a static function with a full
-// body that calls AutofillClientProviderUtils Java class. Our Brave header
-// defines one that calls BraveAutofillClientProviderUtils instead. Including
+// body that calls AutofillClientProviderUtils Java class. Our Crux header
+// defines one that calls CruxAutofillClientProviderUtils instead. Including
 // both is safe because they have different function names.
-#include "brave/browser/autofill/android/jni_headers/BraveAutofillClientProviderUtils_jni.h"
+#include "crux/browser/autofill/android/jni_headers/CruxAutofillClientProviderUtils_jni.h"
 #include "chrome/browser/autofill/android/jni_headers/AutofillClientProviderUtils_jni.h"
 
 namespace autofill {

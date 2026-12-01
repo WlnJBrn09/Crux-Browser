@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Add a virtual AddTabRecursive overload carrying the opener.
 
-      BraveTabStripCollection overrides this to hand tree-tab placement an
+      CruxTabStripCollection overrides this to hand tree-tab placement an
       opener, without touching the plain overload or the template forwarder
       that upstream added alongside it.
     add_to_public:
@@ -20,20 +20,20 @@ substitutions:
             bool new_pinned_state,
             TabInterface* opener);
 
-  - description: 'Let BraveTabStripCollection override single-tab moves.'
+  - description: 'Let CruxTabStripCollection override single-tab moves.'
     make_virtual:
       class_name: TabStripCollection
       method_name: MoveTabRecursive
 
-  - description: 'Let BraveTabStripCollection override multi-tab moves.'
+  - description: 'Let CruxTabStripCollection override multi-tab moves.'
     make_virtual:
       class_name: TabStripCollection
       method_name: MoveTabsRecursive
 
   - description: |-
-      Let BraveTabStripCollection override RemoveTabAtIndexRecursive.
+      Let CruxTabStripCollection override RemoveTabAtIndexRecursive.
 
-      Needed so BraveTabStripCollection can delegate tab removal instead of
+      Needed so CruxTabStripCollection can delegate tab removal instead of
       the tree-tab bypass preempted onto the body itself (see
       rewrite/components/tabs/impl/tab_strip_collection.cc.yaml).
     make_virtual:
@@ -41,14 +41,14 @@ substitutions:
       method_name: RemoveTabAtIndexRecursive
 
   - description: |-
-      Add public hooks for Brave's tree-tab handling around collection
+      Add public hooks for Crux's tree-tab handling around collection
       insertion.
 
       AddTabCollectionAtPosition exposes the position-based insert that
-      BraveTabStripCollectionDelegate wraps with a PassKey-restricted
+      CruxTabStripCollectionDelegate wraps with a PassKey-restricted
       overload. The other hooks let a delegate participate in detaching and
       re-attaching a tree-tab subtree; they default to a no-op so only
-      Brave's subclass needs to act on them.
+      Crux's subclass needs to act on them.
     add_to_public:
       class_name: TabStripCollection
       code: |-
@@ -66,13 +66,13 @@ substitutions:
         virtual void InsertDetachedTreeTabNode(
             std::unique_ptr<TabCollection> collection, int index);
 
-  - description: 'Let BraveTabStripCollection override collection insertion.'
+  - description: 'Let CruxTabStripCollection override collection insertion.'
     make_virtual:
       class_name: TabStripCollection
       method_name: InsertTabCollectionAt
 
   - description: |-
-      Let BraveTabStripCollection override collection removal.
+      Let CruxTabStripCollection override collection removal.
 
       TabStripModel removes groups and splits through this when detaching
       them, e.g. for dragging them to another window. With tree tabs, the
@@ -82,37 +82,37 @@ substitutions:
       class_name: TabStripCollection
       method_name: RemoveTabCollection
 
-  - description: 'Let BraveTabStripCollection override split creation.'
+  - description: 'Let CruxTabStripCollection override split creation.'
     make_virtual:
       class_name: TabStripCollection
       method_name: CreateSplit
 
-  - description: 'Let BraveTabStripCollection override split removal.'
+  - description: 'Let CruxTabStripCollection override split removal.'
     make_virtual:
       class_name: TabStripCollection
       method_name: Unsplit
 
   - description: |-
-      Let BraveTabStripCollection reach the private group/split mapping
+      Let CruxTabStripCollection reach the private group/split mapping
       helpers it overrides.
     add_friend:
       class_name: TabStripCollection
-      friend_type: class BraveTabStripCollection
+      friend_type: class CruxTabStripCollection
 
   - description:
-      'Add a hook so Brave can report the tree-tab node owning a group.'
+      'Add a hook so Crux can report the tree-tab node owning a group.'
     add_to_protected:
       class_name: TabStripCollection
       code: |-
         virtual const tree_tab::TreeTabNodeId* GetTreeTabNodeIdForGroup(
             tab_groups::TabGroupId group_id) const;
 
-  - description: 'Let BraveTabStripCollection override group mapping updates.'
+  - description: 'Let CruxTabStripCollection override group mapping updates.'
     make_virtual:
       class_name: TabStripCollection
       method_name: AddCollectionMapping
 
-  - description: 'Let BraveTabStripCollection override group mapping removal.'
+  - description: 'Let CruxTabStripCollection override group mapping removal.'
     make_virtual:
       class_name: TabStripCollection
       method_name: RemoveCollectionMapping

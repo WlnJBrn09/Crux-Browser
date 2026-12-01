@@ -1,12 +1,12 @@
 diff --git a/chrome/test/data/webui/settings/BUILD.gn b/chrome/test/data/webui/settings/BUILD.gn
-index 4e9c0c93fe91743a5a5b4e5c0e800369324fe552..748dc9b7769d80b4cc0303147ddadb1ed77224b7 100644
+index 4e9c0c93fe91743a5a5b4e5c0e800369324fe552..d7908242e0a63b735af334eedbda72045fe4ce18 100644
 --- a/chrome/test/data/webui/settings/BUILD.gn
 +++ b/chrome/test/data/webui/settings/BUILD.gn
 @@ -2,6 +2,7 @@
  # Use of this source code is governed by a BSD-style license that can be
  # found in the LICENSE file.
  
-+import("//brave/browser/resources/settings/sources.gni")
++import("//crux/browser/resources/settings/sources.gni")
  import("//third_party/blink/public/public_features.gni")
  import("../build_webui_tests.gni")
  
@@ -14,7 +14,7 @@ index 4e9c0c93fe91743a5a5b4e5c0e800369324fe552..748dc9b7769d80b4cc0303147ddadb1e
      "//tools/typescript/definitions/pending.d.ts",
      "//tools/typescript/definitions/settings_private.d.ts",
    ]
-+  ts_definitions += brave_settings_ts_definitions
++  ts_definitions += crux_settings_ts_definitions
    if (is_chromeos) {
      ts_definitions +=
          [ "//tools/typescript/definitions/quick_unlock_private.d.ts" ]
@@ -22,5 +22,5 @@ index 4e9c0c93fe91743a5a5b4e5c0e800369324fe552..748dc9b7769d80b4cc0303147ddadb1e
      "//ui/webui/resources/cr_elements:build_ts",
      "//ui/webui/resources/js:build_ts",
    ]
-+  preprocessor_defines = brave_settings_preprocessor_defines
++  preprocessor_defines = crux_settings_preprocessor_defines
  }

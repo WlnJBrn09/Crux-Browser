@@ -1,0 +1,304 @@
+/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this file,
+ * You can obtain one at http://mozilla.org/MPL/2.0/. */
+
+#include "base/memory/weak_ptr.h"
+#include "base/test/run_until.h"
+#include "base/test/scoped_feature_list.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/browser/ui/sidebar/sidebar_service_factory.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/components/sidebar/browser/sidebar_service.h"
+#include "chrome/browser/devtools/devtools_window_testing.h"
+#include "chrome/browser/profiles/profile.h"
+#include "chrome/browser/search/search.h"
+#include "chrome/browser/ui/browser_commands.h"
+#include "chrome/browser/ui/browser_tabstrip.h"
+#include "chrome/browser/ui/browser_window/public/browser_window_features.h"
+#include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
+#include "chrome/browser/ui/browser_window/public/browser_window_interface_iterator.h"
+#include "chrome/browser/ui/browser_window/public/global_browser_collection.h"
+#include "chrome/browser/ui/browser_window/public/profile_browser_collection.h"
+#include "chrome/browser/ui/omnibox/omnibox_next_features.h"
+#include "chrome/browser/ui/startup/launch_mode_recorder.h"
+#include "chrome/browser/ui/startup/startup_browser_creator.h"
+#include "chrome/browser/ui/startup/startup_browser_creator_impl.h"
+#include "chrome/browser/ui/tab_ui_helper.h"
+#include "chrome/browser/ui/tabs/features.h"
+#include "chrome/browser/ui/tabs/tab_strip_model.h"
+#include "chrome/browser/ui/views/frame/browser_view.h"
+#include "chrome/browser/ui/webui/ntp/new_tab_ui.h"
+#include "chrome/browser/ui/webui_browser/webui_browser_window.h"
+#include "chrome/common/chrome_features.h"
+#include "chrome/test/base/in_process_browser_test.h"
+#include "chrome/test/base/ui_test_utils.h"
+#include "components/optimization_guide/optimization_guide_internals/webui/url_constants.h"
+#include "components/prefs/pref_service.h"
+#include "content/public/browser/navigation_entry.h"
+#include "content/public/browser/web_contents.h"
+#include "content/public/test/browser_test.h"
+#include "content/public/test/browser_test_utils.h"
+#include "content/public/test/test_navigation_observer.h"
+#include "content/public/test/test_utils.h"
+#include "ui/base/mojom/window_open_disposition.mojom.h"
+
+using CruxBrowserBrowserTest = InProcessBrowserTest;
+
+namespace {
+
+BrowserWindowInterface* OpenNewBrowser(Profile* profile) {
+  base::CommandLine dummy(base::CommandLine::NO_PROGRAM);
+  StartupBrowserCreatorImpl creator(base::FilePath(), dummy,
+                                    chrome::startup::IsFirstRun::kYes);
+  creator.Launch(profile, chrome::startup::IsProcessStartup::kNo,
+                 /*restore_tabbed_browser=*/true);
+  return ProfileBrowserCollection::GetForProfile(profile)->FindTabbedBrowser();
+}
+
+}  // namespace
+
+// Runs with the WebUI browser, whose window is a WebUIBrowserWindow rather
+// than a BrowserView.
+class CruxBrowserWebUIBrowserTest : public InProcessBrowserTest {
+ public:
+  void SetUp() override {
+    // Matches upstream's WebUIBrowserTest, which turns off the WebUI omnibox
+    // popups its tests do not support.
+    scoped_feature_list_.InitWithFeatures(
+        /*enabled_features=*/{features::kWebium},
+        /*disabled_features=*/{omnibox::internal::kWebUIOmniboxPopup,
+                               omnibox::internal::kWebUIOmniboxAimPopup});
+    InProcessBrowserTest::SetUp();
+  }
+
+ private:
+  base::test::ScopedFeatureList scoped_feature_list_;
+};
+
+IN_PROC_BROWSER_TEST_F(CruxBrowserWebUIBrowserTest,
+                       CruxCommandsInWebUIBrowserWindow) {
+  ASSERT_TRUE(WebUIBrowserWindow::FromBrowser(browser()));
+
+  // The sidebar has no UI to follow the show option in this window.
+  sidebar::SidebarServiceFactory::GetForProfile(browser()->GetProfile())
+      ->SetSidebarShowOption(
+          sidebar::SidebarService::ShowSidebarOption::kShowNever);
+
+  // Nothing is selected in the omnibox, so there is no clean link to copy.
+  EXPECT_FALSE(crux::HasSelectedURL(browser()));
+  crux::CleanAndCopySelectedURL(browser());
+
+  // Commands backed by views-only features do nothing for this window.
+  crux::ToggleSidebar(browser());
+#if BUILDFLAG(ENABLE_PLAYLIST_WEBUI)
+  crux::ShowPlaylistBubble(browser());
+#endif
+}
+
+IN_PROC_BROWSER_TEST_F(CruxBrowserBrowserTest, NTPFaviconTest) {
+  ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), GURL("crux://newtab/")));
+
+  tabs::TabInterface* const tab_interface =
+      browser()->tab_strip_model()->GetActiveTab();
+  EXPECT_TRUE(TabUIHelper::From(tab_interface)->ShouldDisplayFavicon());
+}
+
+IN_PROC_BROWSER_TEST_F(CruxBrowserBrowserTest, LoadWebUIURLWithBadSchemeTest) {
+  ASSERT_TRUE(
+      ui_test_utils::NavigateToURL(browser(), GURL("http://settings/")));
+}
+
+IN_PROC_BROWSER_TEST_F(CruxBrowserBrowserTest, DisabledFeatureURLLoadTest) {
+  // We disabled optimization hints but loading related url should not be
+  // crashed. See https://bugs.chromium.org/p/chromium/issues/detail?id=1476101
+  ASSERT_TRUE(ui_test_utils::NavigateToURL(
+      browser(), GURL(content::GetWebUIURLString(
+                     optimization_guide_internals::
+                         kChromeUIOptimizationGuideInternalsHost))));
+}
+
+IN_PROC_BROWSER_TEST_F(CruxBrowserBrowserTest, OpenNewTabWhenTabStripIsEmpty) {
+  ASSERT_TRUE(embedded_test_server()->Start());
+  BrowserWindowInterface* new_browser = OpenNewBrowser(browser()->GetProfile());
+  ASSERT_TRUE(new_browser);
+  new_browser->GetProfile()->GetPrefs()->SetBoolean(
+      crux_tabs::kEnableClosingLastTab, false);
+  TabStripModel* tab_strip = new_browser->tab_strip_model();
+  auto page_url = embedded_test_server()->GetURL("/empty.html");
+  ASSERT_TRUE(ui_test_utils::NavigateToURL(new_browser, page_url));
+
+  ASSERT_EQ(1, tab_strip->count());
+  EXPECT_EQ(page_url,
+            tab_strip->GetWebContentsAt(0)->GetURL().possibly_invalid_spec());
+  auto* devtools_window = DevToolsWindowTesting::OpenDevToolsWindowSync(
+      tab_strip->GetActiveWebContents(), false);
+  EXPECT_EQ(GlobalBrowserCollection::GetInstance()->GetSize(), 3u);
+
+  // Close the last tab.
+  tab_strip->GetActiveWebContents()->Close();
+
+  ui_test_utils::WaitForBrowserToClose(
+      DevToolsWindowTesting::Get(devtools_window)->browser());
+  EXPECT_EQ(GlobalBrowserCollection::GetInstance()->GetSize(), 2u);
+  ASSERT_EQ(1, tab_strip->count());
+
+  // Expecting a new tab is opened.
+  EXPECT_EQ(chrome::GetNewTabURL(new_browser),
+            tab_strip->GetWebContentsAt(0)->GetURL().possibly_invalid_spec());
+  // No reentrancy for Ctrl+W
+  base::WeakPtr<content::WebContents> closed_contents =
+      tab_strip->GetActiveWebContents()->GetWeakPtr();
+  tab_strip->CloseSelectedTabs();
+  // Wait for the closed tab to be replaced by a new one.
+  ASSERT_TRUE(base::test::RunUntil([&closed_contents, tab_strip] {
+    return !closed_contents && tab_strip->count() == 1;
+  }));
+  // Expecting a new tab is opened.
+  EXPECT_EQ(chrome::GetNewTabURL(new_browser),
+            tab_strip->GetWebContentsAt(0)->GetURL().possibly_invalid_spec());
+
+  // Add a couple of more tabs.
+  chrome::AddTabAt(new_browser, chrome::GetNewTabURL(new_browser), -1, true);
+  chrome::AddTabAt(new_browser, chrome::GetNewTabURL(new_browser), -1, true);
+  ASSERT_EQ(3, tab_strip->count());
+  EXPECT_EQ(GlobalBrowserCollection::GetInstance()->GetSize(), 2u);
+  // Close the browser window.
+  BrowserWindow::FromBrowser(new_browser)->Close();
+  ASSERT_TRUE(base::test::RunUntil(
+      [] { return GlobalBrowserCollection::GetInstance()->GetSize() == 1u; }));
+  EXPECT_EQ(GlobalBrowserCollection::GetInstance()->GetSize(), 1u);
+}
+
+IN_PROC_BROWSER_TEST_F(CruxBrowserBrowserTest,
+                       DoNotOpenNewTabWhenTabStripIsEmpty) {
+  ASSERT_TRUE(embedded_test_server()->Start());
+  BrowserWindowInterface* new_browser = OpenNewBrowser(browser()->GetProfile());
+  ASSERT_TRUE(new_browser);
+  new_browser->GetProfile()->GetPrefs()->SetBoolean(
+      crux_tabs::kEnableClosingLastTab, true);
+  TabStripModel* tab_strip = new_browser->tab_strip_model();
+  auto page_url = embedded_test_server()->GetURL("/empty.html");
+  ASSERT_TRUE(ui_test_utils::NavigateToURL(new_browser, page_url));
+
+  ASSERT_EQ(1, tab_strip->count());
+  EXPECT_EQ(page_url,
+            tab_strip->GetWebContentsAt(0)->GetURL().possibly_invalid_spec());
+  EXPECT_EQ(GlobalBrowserCollection::GetInstance()->GetSize(), 2u);
+  // Close the last tab.
+  tab_strip->GetActiveWebContents()->Close();
+  ASSERT_TRUE(base::test::RunUntil(
+      [] { return GlobalBrowserCollection::GetInstance()->GetSize() == 1u; }));
+  EXPECT_EQ(GlobalBrowserCollection::GetInstance()->GetSize(), 1u);
+}
+
+IN_PROC_BROWSER_TEST_F(CruxBrowserBrowserTest,
+                       DoNotOpenNewTabWhenBringingAllTabs) {
+  // Given that kEnableClosingLastTab is false, which normally creates a new tab
+  // when tab strip is empty.
+  ASSERT_TRUE(embedded_test_server()->Start());
+  BrowserWindowInterface* new_browser = OpenNewBrowser(browser()->GetProfile());
+  ASSERT_TRUE(new_browser);
+  new_browser->GetProfile()->GetPrefs()->SetBoolean(
+      crux_tabs::kEnableClosingLastTab, false);
+
+  // When "Bring all tabs to this window" commands executes
+  crux::BringAllTabs(browser());
+
+  // Then other windows should be closed
+  ASSERT_TRUE(base::test::RunUntil(
+      [] { return GlobalBrowserCollection::GetInstance()->GetSize() == 1u; }));
+  EXPECT_EQ(browser()->tab_strip_model()->count(), 2);
+  EXPECT_EQ(GlobalBrowserCollection::GetInstance()->GetSize(), 1u);
+}
+
+IN_PROC_BROWSER_TEST_F(CruxBrowserBrowserTest,
+                       CloseBrowserAfterDetachingAllTabToAnotherBrowser) {
+  browser()->GetProfile()->GetPrefs()->SetBoolean(
+      crux_tabs::kEnableClosingLastTab, false);
+  BrowserWindowInterface* browser2 = CreateBrowser(browser()->GetProfile());
+  ASSERT_TRUE(browser2);
+
+  TabStripModel* tab_strip = browser()->tab_strip_model();
+  TabStripModel* tab_strip2 = browser2->tab_strip_model();
+
+  // New browser has one tab and it'll be attached to browser() and |browser2|
+  // should be gone.
+  ASSERT_EQ(1, tab_strip2->count());
+  auto detached_tab = tab_strip2->DetachTabAtForInsertion(0);
+  tab_strip->InsertDetachedTabAt(0, std::move(detached_tab),
+                                 AddTabTypes::ADD_ACTIVE);
+  EXPECT_TRUE(base::test::RunUntil(
+      [] { return GlobalBrowserCollection::GetInstance()->GetSize() == 1; }));
+}
+
+IN_PROC_BROWSER_TEST_F(CruxBrowserBrowserTest,
+                       CreateAnotherWindowWithExistingTab) {
+  ASSERT_TRUE(embedded_test_server()->Start());
+  browser()->GetProfile()->GetPrefs()->SetBoolean(
+      crux_tabs::kEnableClosingLastTab, false);
+  TabStripModel* tab_strip = browser()->tab_strip_model();
+
+  auto page_url = embedded_test_server()->GetURL("/empty.html");
+  ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), page_url));
+
+  ASSERT_EQ(1, tab_strip->count());
+  EXPECT_EQ(page_url,
+            tab_strip->GetWebContentsAt(0)->GetURL().possibly_invalid_spec());
+
+  // Close the last tab.
+  tab_strip->GetActiveWebContents()->Close();
+  ASSERT_EQ(0, tab_strip->count());
+
+  // Wait till another new tab is opened.
+  ASSERT_TRUE(
+      base::test::RunUntil([tab_strip] { return tab_strip->count() == 1; }));
+  EXPECT_EQ(chrome::GetNewTabURL(browser()),
+            tab_strip->GetWebContentsAt(0)->GetURL().possibly_invalid_spec());
+
+  ui_test_utils::NavigateToURLWithDisposition(
+      browser(), GURL("https://www.brave.com/"),
+      ui::mojom::WindowOpenDisposition::kNewForegroundTab,
+      ui_test_utils::BROWSER_TEST_WAIT_FOR_LOAD_STOP);
+  ASSERT_EQ(2, tab_strip->count());
+
+  // Create another browser with existing tab.
+  ui_test_utils::BrowserCreatedObserver browser_created_observer;
+  chrome::MoveTabsToNewWindow(browser(), {1});
+  BrowserWindowInterface* new_browser = browser_created_observer.Wait();
+  ASSERT_EQ(1, tab_strip->count());
+
+  // MoveTabsToNewWindow moves the tab synchronously, so no wait is needed.
+  ASSERT_TRUE(new_browser);
+  ASSERT_EQ(1, new_browser->tab_strip_model()->count());
+  EXPECT_EQ(GURL("https://www.brave.com/"),
+            new_browser->tab_strip_model()->GetWebContentsAt(0)->GetURL());
+}
+
+class CruxBrowserBrowserTestWithBringAllTabsFeature
+    : public CruxBrowserBrowserTest,
+      public ::testing::WithParamInterface<bool> {
+ public:
+  CruxBrowserBrowserTestWithBringAllTabsFeature() {
+    feature_list_.InitWithFeatureState(tabs::kCruxBringAllTabsToThisWindow,
+                                       GetParam());
+  }
+
+ private:
+  base::test::ScopedFeatureList feature_list_;
+};
+
+IN_PROC_BROWSER_TEST_P(CruxBrowserBrowserTestWithBringAllTabsFeature,
+                       CanBringAllTabs) {
+  BrowserWindowInterface* new_browser = OpenNewBrowser(browser()->GetProfile());
+  ASSERT_TRUE(new_browser);
+  if (GetParam()) {
+    EXPECT_TRUE(crux::CanBringAllTabs(browser()));
+  } else {
+    EXPECT_FALSE(crux::CanBringAllTabs(browser()));
+  }
+}
+
+INSTANTIATE_TEST_SUITE_P(All,
+                         CruxBrowserBrowserTestWithBringAllTabsFeature,
+                         ::testing::Bool());

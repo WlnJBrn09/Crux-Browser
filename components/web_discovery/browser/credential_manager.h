@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_CREDENTIAL_MANAGER_H_
-#define BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_CREDENTIAL_MANAGER_H_
+#ifndef CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_CREDENTIAL_MANAGER_H_
+#define CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_CREDENTIAL_MANAGER_H_
 
 #include <memory>
 #include <optional>
@@ -14,9 +14,9 @@
 #include "base/memory/raw_ptr.h"
 #include "base/threading/sequence_bound.h"
 #include "base/timer/wall_clock_timer.h"
-#include "brave/components/web_discovery/browser/background_credential_helper.h"
-#include "brave/components/web_discovery/browser/credential_signer.h"
-#include "brave/components/web_discovery/browser/server_config_loader.h"
+#include "crux/components/web_discovery/browser/background_credential_helper.h"
+#include "crux/components/web_discovery/browser/credential_signer.h"
+#include "crux/components/web_discovery/browser/server_config_loader.h"
 #include "crypto/keypair.h"
 #include "net/base/backoff_entry.h"
 
@@ -115,4 +115,4 @@ class CredentialManager : public CredentialSigner {
 
 }  // namespace web_discovery
 
-#endif  // BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_CREDENTIAL_MANAGER_H_
+#endif  // CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_CREDENTIAL_MANAGER_H_

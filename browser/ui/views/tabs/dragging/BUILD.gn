@@ -9,13 +9,13 @@ source_set("interactive_ui_tests") {
   testonly = true
   defines = [ "HAS_OUT_OF_PROC_TEST_RUNNER" ]
 
-  sources = [ "//brave/browser/ui/views/tabs/dragging/tab_drag_controller_interactive_uitest.cc" ]
+  sources = [ "//crux/browser/ui/views/tabs/dragging/tab_drag_controller_interactive_uitest.cc" ]
 
   deps = [
-    "//brave/browser/ui:brave_tab_prefs",
-    "//brave/browser/ui/tabs:tab_strip",
-    "//brave/browser/ui/tabs:tabs_public",
-    "//brave/components/tabs",
+    "//crux/browser/ui:crux_tab_prefs",
+    "//crux/browser/ui/tabs:tab_strip",
+    "//crux/browser/ui/tabs:tabs_public",
+    "//crux/components/tabs",
     "//chrome/app:command_ids",
     "//chrome/browser",
     "//chrome/browser/ui:browser_window_header",

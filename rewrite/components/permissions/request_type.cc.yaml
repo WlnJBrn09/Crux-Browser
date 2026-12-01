@@ -10,62 +10,62 @@
 # allowing `.*?` in place of `[\s\S]*?`.
 
 substitutions:
-  - description: 'Brave mappings for `ContentSettingsType` -> `RequestType`'
+  - description: 'Crux mappings for `ContentSettingsType` -> `RequestType`'
     regex:
       re_pattern: '(ContentSettingsTypeToRequestTypeIfExists\([^)]*\)\s*\{.*?\n\s*switch[^{]*\{.*?)(\n\s*default:)'
       re_flags: [DOTALL]
       replace: |-
         \1
-        #if BUILDFLAG(ENABLE_BRAVE_WALLET)
-            case ContentSettingsType::BRAVE_ETHEREUM:
-              return RequestType::kBraveEthereum;
-            case ContentSettingsType::BRAVE_SOLANA:
-              return RequestType::kBraveSolana;
-            case ContentSettingsType::BRAVE_CARDANO:
-              return RequestType::kBraveCardano;
-            case ContentSettingsType::BRAVE_POLKADOT:
-              return RequestType::kBravePolkadot;
+        #if BUILDFLAG(ENABLE_CRUX_WALLET)
+            case ContentSettingsType::CRUX_ETHEREUM:
+              return RequestType::kCruxEthereum;
+            case ContentSettingsType::CRUX_SOLANA:
+              return RequestType::kCruxSolana;
+            case ContentSettingsType::CRUX_CARDANO:
+              return RequestType::kCruxCardano;
+            case ContentSettingsType::CRUX_POLKADOT:
+              return RequestType::kCruxPolkadot;
         #endif
-            case ContentSettingsType::BRAVE_GOOGLE_SIGN_IN:
-              return RequestType::kBraveGoogleSignInPermission;
-            case ContentSettingsType::BRAVE_OPEN_AI_CHAT:
-              return RequestType::kBraveOpenAIChat;
+            case ContentSettingsType::CRUX_GOOGLE_SIGN_IN:
+              return RequestType::kCruxGoogleSignInPermission;
+            case ContentSettingsType::CRUX_OPEN_AI_CHAT:
+              return RequestType::kCruxOpenAIChat;
             case ContentSettingsType::DEFAULT:
               return RequestType::kWidevine;\2
 
-  - description: 'Add Brave permission types to `GetIconIdAndroid`'
+  - description: 'Add Crux permission types to `GetIconIdAndroid`'
     regex:
       re_pattern: '(GetIconIdAndroid\([^)]*\)\s*\{.*?\n\s*switch[^{]*\{.*?)(\n\s*\})'
       re_flags: [DOTALL]
       replace: |-
         \1
             case RequestType::kWidevine:
-            case RequestType::kBraveEthereum:
-            case RequestType::kBraveSolana:
-            case RequestType::kBraveCardano:
-            case RequestType::kBravePolkadot:
-            case RequestType::kBraveGoogleSignInPermission:
-            case RequestType::kBraveOnDeviceSpeechModel:
-            case RequestType::kBraveOpenAIChat:
+            case RequestType::kCruxEthereum:
+            case RequestType::kCruxSolana:
+            case RequestType::kCruxCardano:
+            case RequestType::kCruxPolkadot:
+            case RequestType::kCruxGoogleSignInPermission:
+            case RequestType::kCruxOnDeviceSpeechModel:
+            case RequestType::kCruxOpenAIChat:
               return IDR_ANDROID_INFOBAR_PERMISSION_COOKIE;\2
 
-  - description: 'Add Brave permission types to `GetIconIdDesktop`'
+  - description: 'Add Crux permission types to `GetIconIdDesktop`'
     regex:
       re_pattern: '(GetIconIdDesktop\([^)]*\)\s*\{.*?\n\s*switch[^{]*\{.*?)(\n\s*\})'
       re_flags: [DOTALL]
       replace: |-
         \1
             case RequestType::kWidevine:
-            case RequestType::kBraveEthereum:
-            case RequestType::kBraveSolana:
-            case RequestType::kBraveCardano:
-            case RequestType::kBravePolkadot:
-            case RequestType::kBraveGoogleSignInPermission:
-            case RequestType::kBraveOnDeviceSpeechModel:
-            case RequestType::kBraveOpenAIChat:
+            case RequestType::kCruxEthereum:
+            case RequestType::kCruxSolana:
+            case RequestType::kCruxCardano:
+            case RequestType::kCruxPolkadot:
+            case RequestType::kCruxGoogleSignInPermission:
+            case RequestType::kCruxOnDeviceSpeechModel:
+            case RequestType::kCruxOpenAIChat:
               return vector_icons::kExtensionOldIcon;\2
 
-  - description: 'Brave mappings for `RequestType` -> `ContentSettingsType`'
+  - description: 'Crux mappings for `RequestType` -> `ContentSettingsType`'
     regex:
       re_pattern:
         '(RequestTypeToContentSettingsType\([^)]*\)\s*\{.*?\n\s*switch[^{]*\{.*?)(\n\s*//
@@ -74,30 +74,30 @@ substitutions:
       re_flags: [DOTALL]
       replace: |-
         \1
-            case RequestType::kBraveGoogleSignInPermission:
-              return ContentSettingsType::BRAVE_GOOGLE_SIGN_IN;
-        #if BUILDFLAG(ENABLE_BRAVE_WALLET)
-            case RequestType::kBraveEthereum:
-              return ContentSettingsType::BRAVE_ETHEREUM;
-            case RequestType::kBraveSolana:
-              return ContentSettingsType::BRAVE_SOLANA;
-            case RequestType::kBraveCardano:
-              return ContentSettingsType::BRAVE_CARDANO;
-            case RequestType::kBravePolkadot:
-              return ContentSettingsType::BRAVE_POLKADOT;
+            case RequestType::kCruxGoogleSignInPermission:
+              return ContentSettingsType::CRUX_GOOGLE_SIGN_IN;
+        #if BUILDFLAG(ENABLE_CRUX_WALLET)
+            case RequestType::kCruxEthereum:
+              return ContentSettingsType::CRUX_ETHEREUM;
+            case RequestType::kCruxSolana:
+              return ContentSettingsType::CRUX_SOLANA;
+            case RequestType::kCruxCardano:
+              return ContentSettingsType::CRUX_CARDANO;
+            case RequestType::kCruxPolkadot:
+              return ContentSettingsType::CRUX_POLKADOT;
         #endif
-            case RequestType::kBraveOpenAIChat:
-              return ContentSettingsType::BRAVE_OPEN_AI_CHAT;\2
+            case RequestType::kCruxOpenAIChat:
+              return ContentSettingsType::CRUX_OPEN_AI_CHAT;\2
             case RequestType::kWidevine:
-            case RequestType::kBraveOnDeviceSpeechModel:
-        #if !BUILDFLAG(ENABLE_BRAVE_WALLET)
-            case RequestType::kBraveEthereum:
-            case RequestType::kBraveSolana:
-            case RequestType::kBraveCardano:
-            case RequestType::kBravePolkadot:
+            case RequestType::kCruxOnDeviceSpeechModel:
+        #if !BUILDFLAG(ENABLE_CRUX_WALLET)
+            case RequestType::kCruxEthereum:
+            case RequestType::kCruxSolana:
+            case RequestType::kCruxCardano:
+            case RequestType::kCruxPolkadot:
         #endif\3
 
-  - description: 'Brave mappings for `RequestType` to permission key'
+  - description: 'Crux mappings for `RequestType` to permission key'
     regex:
       re_pattern: '(PermissionKeyForRequestType\([^)]*\)\s*\{.*?\n\s*switch[^{]*\{.*?)(\n\s*\})'
       re_flags: [DOTALL]
@@ -105,31 +105,31 @@ substitutions:
         \1
             case permissions::RequestType::kWidevine:
               return "widevine";
-        #if BUILDFLAG(ENABLE_BRAVE_WALLET)
-            case permissions::RequestType::kBraveEthereum:
-              return "brave_ethereum";
-            case permissions::RequestType::kBraveSolana:
-              return "brave_solana";
-            case permissions::RequestType::kBraveCardano:
-              return "brave_cardano";
-            case permissions::RequestType::kBravePolkadot:
-              return "brave_polkadot";
+        #if BUILDFLAG(ENABLE_CRUX_WALLET)
+            case permissions::RequestType::kCruxEthereum:
+              return "crux_ethereum";
+            case permissions::RequestType::kCruxSolana:
+              return "crux_solana";
+            case permissions::RequestType::kCruxCardano:
+              return "crux_cardano";
+            case permissions::RequestType::kCruxPolkadot:
+              return "crux_polkadot";
         #else
-            case permissions::RequestType::kBraveEthereum:
-            case permissions::RequestType::kBraveSolana:
-            case permissions::RequestType::kBraveCardano:
-            case permissions::RequestType::kBravePolkadot:
+            case permissions::RequestType::kCruxEthereum:
+            case permissions::RequestType::kCruxSolana:
+            case permissions::RequestType::kCruxCardano:
+            case permissions::RequestType::kCruxPolkadot:
               NOTREACHED();
         #endif
-            case permissions::RequestType::kBraveGoogleSignInPermission:
-              return "brave_google_sign_in";
-            case permissions::RequestType::kBraveOnDeviceSpeechModel:
-              return "brave_on_device_speech_model";
-            case permissions::RequestType::kBraveOpenAIChat:
-              return "brave_ai_chat";\2
+            case permissions::RequestType::kCruxGoogleSignInPermission:
+              return "crux_google_sign_in";
+            case permissions::RequestType::kCruxOnDeviceSpeechModel:
+              return "crux_on_device_speech_model";
+            case permissions::RequestType::kCruxOpenAIChat:
+              return "crux_ai_chat";\2
 
   - description: |-
       Include what the substitutions above use
     add_include:
       header:
-        - brave/components/brave_wallet/common/buildflags/buildflags.h
+        - crux/components/crux_wallet/common/buildflags/buildflags.h

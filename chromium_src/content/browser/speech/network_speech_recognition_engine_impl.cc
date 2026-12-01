@@ -7,14 +7,14 @@
 
 #include <string>
 
-#include "brave/components/constants/brave_services_key.h"
-#include "brave/components/speech_to_text/features.h"
+#include "crux/components/constants/crux_services_key.h"
+#include "crux/components/speech_to_text/features.h"
 #include "services/network/public/cpp/resource_request.h"
 #include "url/gurl.h"
 
 namespace content::google_apis {
 std::string GetAPIKey() {
-  return BUILDFLAG(BRAVE_SERVICES_KEY);
+  return BUILDFLAG(CRUX_SERVICES_KEY);
 }
 }  // namespace content::google_apis
 
@@ -59,7 +59,7 @@ void NetworkSpeechRecognitionEngineImpl::StartRecognition() {
           trigger:
             "The user chooses to start the recognition by clicking the "
             "microphone icon of the pages using Web SpeechRecognition API."
-          destination: BRAVE_OWNED_SERVICE
+          destination: CRUX_OWNED_SERVICE
         }
         policy {
           cookies_allowed: YES

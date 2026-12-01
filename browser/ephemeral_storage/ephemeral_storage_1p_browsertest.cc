@@ -3,10 +3,10 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ephemeral_storage/ephemeral_storage_browsertest.h"
-#include "brave/browser/ephemeral_storage/ephemeral_storage_service_factory.h"
-#include "brave/browser/ephemeral_storage/ephemeral_storage_tab_helper.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_utils.h"
+#include "crux/browser/ephemeral_storage/ephemeral_storage_browsertest.h"
+#include "crux/browser/ephemeral_storage/ephemeral_storage_service_factory.h"
+#include "crux/browser/ephemeral_storage/ephemeral_storage_tab_helper.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_utils.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/tabs/tab_enums.h"
 #include "chrome/test/base/ui_test_utils.h"
@@ -22,7 +22,7 @@ class EphemeralStorage1pBrowserTest : public EphemeralStorageBrowserTest {
  public:
   EphemeralStorage1pBrowserTest() {
     scoped_feature_list_.InitAndEnableFeature(
-        net::features::kBraveFirstPartyEphemeralStorage);
+        net::features::kCruxFirstPartyEphemeralStorage);
   }
   ~EphemeralStorage1pBrowserTest() override = default;
 
@@ -483,7 +483,7 @@ IN_PROC_BROWSER_TEST_F(
     EphemeralStorage1pBrowserTest,
     DisabledShieldsAllowsPersistentCookiesFor1PesHostsIn3pFrames) {
   // Disable shields on a.com.
-  brave_shields::SetBraveShieldsEnabled(content_settings(), false,
+  crux_shields::SetCruxShieldsEnabled(content_settings(), false,
                                         a_site_ephemeral_storage_url_);
   // Enable 1PES on b.com.
   SetCookieSetting(b_site_ephemeral_storage_url_, CONTENT_SETTING_SESSION_ONLY);
@@ -641,7 +641,7 @@ class EphemeralStorage1pDisabledBrowserTest
  public:
   EphemeralStorage1pDisabledBrowserTest() {
     scoped_feature_list_.InitAndDisableFeature(
-        net::features::kBraveFirstPartyEphemeralStorage);
+        net::features::kCruxFirstPartyEphemeralStorage);
   }
   ~EphemeralStorage1pDisabledBrowserTest() override = default;
 
@@ -744,15 +744,15 @@ IN_PROC_BROWSER_TEST_F(EphemeralStorage1pDisabledBrowserTest,
 }
 
 // Regression test for https://github.com/brave/brave-browser/issues/59566:
-// Disabling both kBraveFirstPartyEphemeralStorage and
-// kBraveForgetFirstPartyStorage used to crash.
+// Disabling both kCruxFirstPartyEphemeralStorage and
+// kCruxForgetFirstPartyStorage used to crash.
 class EphemeralStorageBothFeaturesDisabledBrowserTest
     : public EphemeralStorageBrowserTest {
  public:
   EphemeralStorageBothFeaturesDisabledBrowserTest() {
     scoped_feature_list_.InitWithFeatures(
-        {}, {net::features::kBraveFirstPartyEphemeralStorage,
-             net::features::kBraveForgetFirstPartyStorage});
+        {}, {net::features::kCruxFirstPartyEphemeralStorage,
+             net::features::kCruxForgetFirstPartyStorage});
   }
   ~EphemeralStorageBothFeaturesDisabledBrowserTest() override = default;
 

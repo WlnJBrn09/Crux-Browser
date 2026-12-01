@@ -2,7 +2,7 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Test-side API for Brave recipes.
+"""Test-side API for Crux recipes.
 
 A recipe declares `def GenTests(api): ...` and yields one `TestData` per
 simulated run. `api` is the root `RecipeTestApi`. Each of the recipe's `DEPS`

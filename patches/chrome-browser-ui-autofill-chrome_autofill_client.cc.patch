@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/autofill/chrome_autofill_client.cc b/chrome/browser/ui/autofill/chrome_autofill_client.cc
-index 9afc7ce950aa90adeb8d1ce94d6849445050c268..b3059399e4656d3cc646ff99841a3ce51527d30a 100644
+index 9afc7ce950aa90adeb8d1ce94d6849445050c268..c838100f314ee14232bdd57803262b0ca4db100d 100644
 --- a/chrome/browser/ui/autofill/chrome_autofill_client.cc
 +++ b/chrome/browser/ui/autofill/chrome_autofill_client.cc
 @@ -310,6 +310,12 @@ ui::ElementIdentifier GetElementId(AutofillClient::IphFeature iph_feature) {
@@ -9,7 +9,7 @@ index 9afc7ce950aa90adeb8d1ce94d6849445050c268..b3059399e4656d3cc646ff99841a3ce5
 +  if (!FromWebContents(web_contents)) {
 +    web_contents->SetUserData(
 +        UserDataKey(),
-+        base::WrapUnique(new BraveChromeAutofillClient(web_contents)));
++        base::WrapUnique(new CruxChromeAutofillClient(web_contents)));
 +  }
 +  return;
    CHECK(web_contents, base::NotFatalUntil::M162);

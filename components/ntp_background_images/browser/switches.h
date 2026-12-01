@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SWITCHES_H_
-#define BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SWITCHES_H_
+#ifndef CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SWITCHES_H_
+#define CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SWITCHES_H_
 
 namespace ntp_background_images::switches {
 
@@ -14,4 +14,4 @@ inline constexpr char kOverrideSponsoredImagesComponentPath[] =
 
 }  // namespace ntp_background_images::switches
 
-#endif  // BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SWITCHES_H_
+#endif  // CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SWITCHES_H_

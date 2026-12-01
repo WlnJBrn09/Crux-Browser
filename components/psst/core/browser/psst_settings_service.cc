@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/psst/core/browser/psst_settings_service.h"
+#include "crux/components/psst/core/browser/psst_settings_service.h"
 
 #include "base/check.h"
 #include "base/functional/bind.h"
-#include "brave/components/psst/core/browser/pref_names.h"
+#include "crux/components/psst/core/browser/pref_names.h"
 #include "components/prefs/pref_service.h"
 #include "url/gurl.h"
 
@@ -45,7 +45,7 @@ int GetInfobarCounterValue(const url::Origin& origin,
                            std::string_view setting_key,
                            HostContentSettingsMap& host_content_settings_map) {
   auto metadata_objects = host_content_settings_map.GetWebsiteSetting(
-      origin.GetURL(), origin.GetURL(), ContentSettingsType::BRAVE_PSST);
+      origin.GetURL(), origin.GetURL(), ContentSettingsType::CRUX_PSST);
   const auto* metadata_objects_dict = metadata_objects.GetIfDict();
   if (!metadata_objects_dict) {
     return 0;
@@ -63,7 +63,7 @@ void IncrementInfobarCounter(
   }
 
   auto metadata_objects = host_content_settings_map.GetWebsiteSetting(
-      origin.GetURL(), origin.GetURL(), ContentSettingsType::BRAVE_PSST);
+      origin.GetURL(), origin.GetURL(), ContentSettingsType::CRUX_PSST);
   auto* metadata_objects_dict = metadata_objects.GetIfDict();
   base::DictValue updated_dict = metadata_objects_dict
                                      ? std::move(*metadata_objects_dict)
@@ -71,7 +71,7 @@ void IncrementInfobarCounter(
   const int count = updated_dict.FindInt(setting_key).value_or(0);
   updated_dict.Set(setting_key, count + 1);
   host_content_settings_map.SetWebsiteSettingDefaultScope(
-      origin.GetURL(), origin.GetURL(), ContentSettingsType::BRAVE_PSST,
+      origin.GetURL(), origin.GetURL(), ContentSettingsType::CRUX_PSST,
       base::Value(std::move(updated_dict)));
 }
 
@@ -104,7 +104,7 @@ std::optional<PsstWebsiteSettings> PsstSettingsService::GetPsstWebsiteSettings(
     const url::Origin& origin,
     std::string_view user_id) {
   auto metadata_objects = host_content_settings_map_->GetWebsiteSetting(
-      origin.GetURL(), origin.GetURL(), ContentSettingsType::BRAVE_PSST);
+      origin.GetURL(), origin.GetURL(), ContentSettingsType::CRUX_PSST);
   auto* metadata_objects_dict = metadata_objects.GetIfDict();
   if (!metadata_objects_dict) {
     return std::nullopt;
@@ -122,7 +122,7 @@ base::flat_map<std::string, PsstWebsiteSettingsExtended>
 PsstSettingsService::GetAllPsstWebsitesSettings() {
   ContentSettingsForOneType settings =
       host_content_settings_map_->GetSettingsForOneType(
-          ContentSettingsType::BRAVE_PSST);
+          ContentSettingsType::CRUX_PSST);
 
   base::flat_map<std::string, PsstWebsiteSettingsExtended> result;
   for (const auto& setting : settings) {
@@ -193,7 +193,7 @@ void PsstSettingsService::SetPsstWebsiteSettings(
   }
 
   auto metadata_objects = host_content_settings_map_->GetWebsiteSetting(
-      origin.GetURL(), origin.GetURL(), ContentSettingsType::BRAVE_PSST);
+      origin.GetURL(), origin.GetURL(), ContentSettingsType::CRUX_PSST);
 
   const auto user_id = psst_metadata.user_id;
   auto* metadata_objects_dict = metadata_objects.GetIfDict();
@@ -201,11 +201,11 @@ void PsstSettingsService::SetPsstWebsiteSettings(
     metadata_objects_dict->Set(
         user_id, CreatePsstSettingsObject(std::move(psst_metadata)));
     host_content_settings_map_->SetWebsiteSettingDefaultScope(
-        origin.GetURL(), origin.GetURL(), ContentSettingsType::BRAVE_PSST,
+        origin.GetURL(), origin.GetURL(), ContentSettingsType::CRUX_PSST,
         base::Value(std::move(*metadata_objects_dict)));
   } else {
     host_content_settings_map_->SetWebsiteSettingDefaultScope(
-        origin.GetURL(), origin.GetURL(), ContentSettingsType::BRAVE_PSST,
+        origin.GetURL(), origin.GetURL(), ContentSettingsType::CRUX_PSST,
         base::Value(base::DictValue().Set(
             user_id, CreatePsstSettingsObject(std::move(psst_metadata)))));
   }

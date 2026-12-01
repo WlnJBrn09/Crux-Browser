@@ -3,10 +3,10 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/global_privacy_control/global_privacy_control_utils.h"
+#include "crux/components/global_privacy_control/global_privacy_control_utils.h"
 
 #include "base/values.h"
-#include "brave/components/global_privacy_control/pref_names.h"
+#include "crux/components/global_privacy_control/pref_names.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/testing_pref_service.h"
 #include "testing/gtest/include/gtest/gtest.h"

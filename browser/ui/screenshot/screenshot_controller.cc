@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/screenshot/screenshot_controller.h"
+#include "crux/browser/ui/screenshot/screenshot_controller.h"
 
 #include <algorithm>
 #include <utility>
@@ -18,9 +18,9 @@
 #include "base/task/thread_pool.h"
 #include "base/time/time.h"
 #include "base/types/expected.h"
-#include "brave/browser/ui/screenshot/devtools_full_page_extractor.h"
-#include "brave/components/screenshot/content/pdf_utils.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/ui/screenshot/devtools_full_page_extractor.h"
+#include "crux/components/screenshot/content/pdf_utils.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/browser/download/download_prefs.h"
 #include "chrome/browser/image_editor/screenshot_flow.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
@@ -42,7 +42,7 @@
 #include "ui/shell_dialogs/selected_file_info.h"
 
 #if BUILDFLAG(ENABLE_PRINT_PREVIEW)
-#include "brave/browser/screenshot/print_preview_extractor.h"
+#include "crux/browser/screenshot/print_preview_extractor.h"
 #endif
 
 namespace screenshot {
@@ -419,7 +419,7 @@ void ScreenshotController::ShowSaveDialogWithPath(
 
   select_dialog_->SelectFile(
       ui::SelectFileDialog::SELECT_SAVEAS_FILE,
-      l10n_util::GetStringUTF16(IDS_BRAVE_SCREENSHOT_BUBBLE_TITLE),
+      l10n_util::GetStringUTF16(IDS_CRUX_SCREENSHOT_BUBBLE_TITLE),
       default_path, &file_types, /*file_type_index=*/1,
       FILE_PATH_LITERAL("png"), parent_window_getter_.Run(),
       /*params=*/nullptr);

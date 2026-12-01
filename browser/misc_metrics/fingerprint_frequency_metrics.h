@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_MISC_METRICS_FINGERPRINT_FREQUENCY_METRICS_H_
-#define BRAVE_BROWSER_MISC_METRICS_FINGERPRINT_FREQUENCY_METRICS_H_
+#ifndef CRUX_BROWSER_MISC_METRICS_FINGERPRINT_FREQUENCY_METRICS_H_
+#define CRUX_BROWSER_MISC_METRICS_FINGERPRINT_FREQUENCY_METRICS_H_
 
 #include <memory>
 #include <optional>
@@ -16,7 +16,7 @@
 #include "base/timer/timer.h"
 #include "base/timer/wall_clock_timer.h"
 #include "base/values.h"
-#include "brave/components/script_injector/common/mojom/script_injector.mojom.h"
+#include "crux/components/script_injector/common/mojom/script_injector.mojom.h"
 #include "content/public/browser/web_contents_observer.h"
 #include "mojo/public/cpp/bindings/associated_remote.h"
 
@@ -32,37 +32,37 @@ class WebContents;
 namespace misc_metrics {
 
 inline constexpr char kCanvasFingerprintHistogramName[] =
-    "Brave.Shields.FPInput.Canvas.2";
+    "Crux.Shields.FPInput.Canvas.2";
 inline constexpr char kCombinedFingerprintHistogramName[] =
-    "Brave.Shields.FPInput.Combined.2";
+    "Crux.Shields.FPInput.Combined.2";
 inline constexpr char kDeviceMemoryFingerprintHistogramName[] =
-    "Brave.Shields.FPInput.DeviceMemory.2";
+    "Crux.Shields.FPInput.DeviceMemory.2";
 inline constexpr char kDevicePixelRatioFingerprintHistogramName[] =
-    "Brave.Shields.FPInput.DevicePixelRatio.2";
+    "Crux.Shields.FPInput.DevicePixelRatio.2";
 inline constexpr char kFontsFingerprintHistogramName[] =
-    "Brave.Shields.FPInput.Fonts.2";
+    "Crux.Shields.FPInput.Fonts.2";
 inline constexpr char kHardwareConcurrencyFingerprintHistogramName[] =
-    "Brave.Shields.FPInput.HardwareConcurrency.2";
+    "Crux.Shields.FPInput.HardwareConcurrency.2";
 inline constexpr char kLanguagesFingerprintHistogramName[] =
-    "Brave.Shields.FPInput.Languages.2";
+    "Crux.Shields.FPInput.Languages.2";
 inline constexpr char kScreenAvailSizeFingerprintHistogramName[] =
-    "Brave.Shields.FPInput.ScreenAvailSize.2";
+    "Crux.Shields.FPInput.ScreenAvailSize.2";
 inline constexpr char kScreenPixelDepthFingerprintHistogramName[] =
-    "Brave.Shields.FPInput.ScreenPixelDepth.2";
+    "Crux.Shields.FPInput.ScreenPixelDepth.2";
 inline constexpr char kScreenSizeFingerprintHistogramName[] =
-    "Brave.Shields.FPInput.ScreenSize.2";
+    "Crux.Shields.FPInput.ScreenSize.2";
 inline constexpr char kTimezoneFingerprintHistogramName[] =
-    "Brave.Shields.FPInput.Timezone.2";
+    "Crux.Shields.FPInput.Timezone.2";
 inline constexpr char kUserAgentFingerprintHistogramName[] =
-    "Brave.Shields.FPInput.UserAgent.2";
+    "Crux.Shields.FPInput.UserAgent.2";
 inline constexpr char kWebAudioFingerprintHistogramName[] =
-    "Brave.Shields.FPInput.WebAudio.2";
+    "Crux.Shields.FPInput.WebAudio.2";
 inline constexpr char kWebGLExtensionsFingerprintHistogramName[] =
-    "Brave.Shields.FPInput.WebGLExtensions.2";
+    "Crux.Shields.FPInput.WebGLExtensions.2";
 inline constexpr char kWebGLRendererFingerprintHistogramName[] =
-    "Brave.Shields.FPInput.WebGLRenderer.2";
+    "Crux.Shields.FPInput.WebGLRenderer.2";
 inline constexpr char kWebGLVendorFingerprintHistogramName[] =
-    "Brave.Shields.FPInput.WebGLVendor.2";
+    "Crux.Shields.FPInput.WebGLVendor.2";
 
 // Collects and reports browser fingerprint input stability metrics over time.
 // This is for an internal privacy study. Only the number of unique fingerprint
@@ -119,4 +119,4 @@ class FingerprintFrequencyMetrics : public content::WebContentsObserver {
 
 }  // namespace misc_metrics
 
-#endif  // BRAVE_BROWSER_MISC_METRICS_FINGERPRINT_FREQUENCY_METRICS_H_
+#endif  // CRUX_BROWSER_MISC_METRICS_FINGERPRINT_FREQUENCY_METRICS_H_

@@ -11,7 +11,7 @@
 /chromium_src/components/
 /chromium_src/third_party/
 /chromium_src/ui/
-/ios/brave-ios/
+/ios/crux-ios/
 /resources
 /test
 
@@ -29,9 +29,9 @@
 .github/PULL_REQUEST_TEMPLATE.md
 CONTRIBUTING.md
 browser/ui/commander/fuzzy_finder.md
-browser/ui/views/brave_ads/overview.md
+browser/ui/views/crux_ads/overview.md
 components/ai_chat/core/browser/tools/tools.md
-browser/brave_vpn/win/brave_vpn_wireguard_service/README.md
+browser/crux_vpn/win/crux_vpn_wireguard_service/README.md
 
 # Ignored top-level files:
 .clang-tidy
@@ -44,7 +44,7 @@ snapcraft.yaml
 *.inc
 
 # Ignored minified javascript
-components/brave_wallet/resources/solana_web3_script.js
+components/crux_wallet/resources/solana_web3_script.js
 
 # Ignore JSON gen tests files for the recipes engine.
 /tools/recipes/**/*.expected/*.json
@@ -63,17 +63,17 @@ components/brave_wallet/resources/solana_web3_script.js
 /browser/resources/settings/
 
 # Ignore components folders with a lot of formatting issues
-/components/brave_new_tab_ui/
-/components/brave_rewards/resources/shared
-/components/brave_shields/resources/panel
-/components/brave_vpn/
-/components/brave_news/
+/components/crux_new_tab_ui/
+/components/crux_rewards/resources/shared
+/components/crux_shields/resources/panel
+/components/crux_vpn/
+/components/crux_news/
 /components/web-components/
-/components/brave_welcome_ui/
-/components/brave_ads/
-/components/brave_extension/
-/components/brave_perf_predictor/
-/components/brave_private_new_tab_ui/
+/components/crux_welcome_ui/
+/components/crux_ads/
+/components/crux_extension/
+/components/crux_perf_predictor/
+/components/crux_private_new_tab_ui/
 /components/policy/resources/templates/
 /components/playlist/
 /components/speedreader/

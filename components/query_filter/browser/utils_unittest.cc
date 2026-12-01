@@ -3,12 +3,12 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/query_filter/browser/utils.h"
+#include "crux/components/query_filter/browser/utils.h"
 
 #include <optional>
 
-#include "brave/components/query_filter/browser/query_filter_data.h"
-#include "brave/components/query_filter/browser/test_support/query_filter_test_helper.h"
+#include "crux/components/query_filter/browser/query_filter_data.h"
+#include "crux/components/query_filter/browser/test_support/query_filter_test_helper.h"
 #include "testing/gtest/include/gtest/gtest.h"
 #include "url/gurl.h"
 
@@ -18,7 +18,7 @@ url::Origin CreateOrigin(std::string_view url) {
 }
 }  // namespace
 
-class BraveQueryFilter_ComponentEnabled : public testing::Test {
+class CruxQueryFilter_ComponentEnabled : public testing::Test {
  public:
   void SetUp() override { filter_test_rules_.emplace(); }
 
@@ -44,7 +44,7 @@ class BraveQueryFilter_ComponentEnabled : public testing::Test {
       filter_test_rules_;
 };
 
-TEST_F(BraveQueryFilter_ComponentEnabled, FilterQueryTrackers) {
+TEST_F(CruxQueryFilter_ComponentEnabled, FilterQueryTrackers) {
   // Expect filtering `gclid` param when cross origin `initiator_url`
   // and `redirect_source_url`
   EXPECT_EQ(query_filter::MaybeApplyQueryStringFilter(
@@ -143,7 +143,7 @@ TEST_F(BraveQueryFilter_ComponentEnabled, FilterQueryTrackers) {
       "GET", false));
 }
 
-TEST_F(BraveQueryFilter_ComponentEnabled, ScopedQueryTrackingTest) {
+TEST_F(CruxQueryFilter_ComponentEnabled, ScopedQueryTrackingTest) {
   // Update with the new set of rules.
   UpdateRules(
       R"json([
@@ -251,7 +251,7 @@ TEST_F(BraveQueryFilter_ComponentEnabled, ScopedQueryTrackingTest) {
       GURL("https://theshining.com/?evil=123"), "GET", false));
 }
 
-TEST_F(BraveQueryFilter_ComponentEnabled, ConditionalFilteringTest) {
+TEST_F(CruxQueryFilter_ComponentEnabled, ConditionalFilteringTest) {
   // `ck_subscriber_id` param gets removed when `unsubscribe` not present in
   // url.
   EXPECT_EQ(query_filter::MaybeApplyQueryStringFilter(
@@ -294,7 +294,7 @@ TEST_F(BraveQueryFilter_ComponentEnabled, ConditionalFilteringTest) {
       GURL("https://test.com/emailWebview?mkt_tok=123"), "GET", false));
 }
 
-TEST_F(BraveQueryFilter_ComponentEnabled, ConditionalFilteringWithoutAnyRules) {
+TEST_F(CruxQueryFilter_ComponentEnabled, ConditionalFilteringWithoutAnyRules) {
   // We nuke the rules so we can test the hardcoded logic only.
   ResetRules();
 

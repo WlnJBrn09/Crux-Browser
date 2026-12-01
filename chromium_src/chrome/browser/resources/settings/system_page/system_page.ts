@@ -13,7 +13,7 @@ import {
   SettingsSystemPageElement as SettingsSystemPageElementChromium
 } from './system_page-chromium.js'
 
-// Declaration-merge the Brave-only members onto the upstream class type so
+// Declaration-merge the Crux-only members onto the upstream class type so
 // the lit_mangler-injected template (typed with `this: SettingsSystemPageElement`
 // via the upstream system_page.html.ts import) type-checks.
 declare module './system_page-chromium.js' {
@@ -62,7 +62,7 @@ class SettingsSystemPageElement extends SettingsSystemPageElementChromium {
 export { SettingsSystemPageElement }
 export * from './system_page-chromium.js'
 
-// Register the Brave subclass instead of the upstream class. The matching
+// Register the Crux subclass instead of the upstream class. The matching
 // `customElements.define` in upstream system_page.ts is patched out (see
 // patches/chrome-browser-resources-settings-system_page-system_page.ts.patch).
 customElements.define(

@@ -83,7 +83,7 @@
 <translation id="1143142264369994168">Podpisnik potrdila</translation>
 <translation id="1149617035358809955">preveriti, ali ste to res vi, da bo lahko vnesel podatke za plačilo</translation>
 <translation id="1150979032973867961">Strežniku ni uspelo dokazati, da je <ph name="DOMAIN"/>; operacijski sistem vašega računalnika ne zaupa njegovemu varnostnemu potrdilu. Razlog za to je lahko napačna konfiguracija ali napadalčevo prestrezanje povezave.</translation>
-<translation id="1151858212483238980">Kartice, shranjene v Brave Denarnici, lahko samodejno izpolnite</translation>
+<translation id="1151858212483238980">Kartice, shranjene v Crux Denarnici, lahko samodejno izpolnite</translation>
 <translation id="1151972924205500581">Potrebno je geslo</translation>
 <translation id="1156303062776767266">Ogledujete si lokalno datoteko ali datoteko v skupni rabi</translation>
 <translation id="1158211211994409885">Spletno mesto <ph name="HOST_NAME"/> je nepričakovano prekinilo povezavo.</translation>
@@ -120,7 +120,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="1201402288615127009">Naprej</translation>
 <translation id="1201895884277373915">Več s tega mesta</translation>
 <translation id="1204184165594298176">{0,plural, =1{Kopiranje datoteke je blokirano}one{Kopiranje <ph name="FILE_COUNT"/> datoteke je blokirano}two{Kopiranje <ph name="FILE_COUNT"/> datotek je blokirano}few{Kopiranje <ph name="FILE_COUNT"/> datotek je blokirano}other{Kopiranje <ph name="FILE_COUNT"/> datotek je blokirano}}</translation>
-<translation id="1205344127823614428">Kartice, shranjene v Brave Denarnici, lahko samodejno izpolnite.</translation>
+<translation id="1205344127823614428">Kartice, shranjene v Crux Denarnici, lahko samodejno izpolnite.</translation>
 <translation id="1206967143813997005">Neveljaven prvotni podpis</translation>
 <translation id="1209206284964581585">Zaenkrat skrij</translation>
 <translation id="121201262018556460">Poskusili ste dostopati do domene <ph name="DOMAIN"/>, vendar ima strežnik potrdilo s šibkim ključem. Napadalec je morda dešifriral zasebni ključ in strežnik morda ni tisti, ki ste ga pričakovali (morda komunicirate z napadalcem).</translation>
@@ -193,7 +193,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="1323433172918577554">Pokaži več</translation>
 <translation id="1326962902431997202">Prečrtano</translation>
 <translation id="1330449323196174374">Prepogibanje v obliki okna z leve</translation>
-<translation id="1330952240988133220">Varno shranite številko za pritožbo v Brave Denarnico</translation>
+<translation id="1330952240988133220">Varno shranite številko za pritožbo v Crux Denarnico</translation>
 <translation id="133173645041092770">Zapiranje spletnega mesta</translation>
 <translation id="7490780823719296122">Igranje igre Dino za Crux</translation>
 <translation id="1333989956347591814">Vaša dejavnost <ph name="BEGIN_EMPHASIS"/>je morda še vedno vidna<ph name="END_EMPHASIS"/>:
@@ -234,7 +234,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="1392813880755413602">Predstavitev OpenDocument</translation>
 <translation id="139305205187523129">Spletno mesto <ph name="HOST_NAME"/> ni poslalo nobenih podatkov.</translation>
 <translation id="3712921739204033421">Napadalci vas lahko na spletnem mestu, ki ste ga poskušali obiskati, zavedejo, da namestite programsko opremo ali razkrijete stvari, kot so gesla, telefonske številke ali številke kreditnih kartic. Crux močno priporoča, da se vrnete na varno. <ph name="BEGIN_LEARN_MORE_LINK"/>Več o tem opozorilu<ph name="END_LEARN_MORE_LINK"/></translation>
-<translation id="1397342126322860141">Varno dodajte osebno izkaznico v Brave Denarnico</translation>
+<translation id="1397342126322860141">Varno dodajte osebno izkaznico v Crux Denarnico</translation>
 <translation id="1398743098754840707">Tukaj dodana spletna mesta ne bodo upoštevana pri odgovorih, tudi če je zavihek odprt. Če se spletno mesto, ki ga dodate, trenutno uporablja v niti, lahko traja do 30 minut, da se nit neha sklicevati nanj.</translation>
 <translation id="1403359480263156644">Ime imetnika kartice je posodobljeno</translation>
 <translation id="1405567553485452995">Svetlo zelena</translation>
@@ -248,7 +248,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="1410306713026702438"><ph name="SUGGESTION_TITLE"/>, <ph name="SUGGESTION_DESCRIPTION"/>. <ph name="SUGGESTION_TYPE"/>. <ph name="MATCH_POSITION"/> od <ph name="NUM_MATCHES_IN_GROUP"/> v skupini <ph name="GROUP_HEADER"/>.</translation>
 <translation id="5565716707643679513">Drugi, ki uporabljajo to napravo, ne bodo videli vaše dejavnosti, zato lahko brskate bolj zasebno. To ne bo spremenilo, kako spletna mesta, ki jih obiščete, in storitve, ki jih uporabljajo, vključno z Googlom, zbirajo podatke. Prenosi, zaznamki in elementi na bralnem seznamu bodo shranjeni.</translation>
 <translation id="1410941016594047814">Kuverta za vabilo</translation>
-<translation id="1413235258620101697">Koda CVC te kartice bo šifrirana in shranjena v Brave Denarnici zaradi hitrejšega zaključka nakupa</translation>
+<translation id="1413235258620101697">Koda CVC te kartice bo šifrirana in shranjena v Crux Denarnici zaradi hitrejšega zaključka nakupa</translation>
 <translation id="1413809658975081374">Napaka zasebnosti</translation>
 <translation id="6006692928813519684">Gumb za upravljanje prenosov v Chromu, aktivirajte, če želite upravljati datoteke, ki ste jih prenesli v Chromu</translation>
 <translation id="8391202476140680728">Za to plačilo bo morda uporabljeno shranjeno plačilno sredstvo za samodejno plačevanje. Če želite izklopiti e-denarnice v Chromu, odprite <ph name="BEGIN_LINK1"/>nastavitve plačil<ph name="END_LINK1"/>.</translation>
@@ -259,7 +259,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="1422930527989633628">Lahko zahteva odkrivanje naprav Bluetooth v bližini.</translation>
 <translation id="142559998533702194">Nalaganje ni uspelo</translation>
 <translation id="1426410128494586442">Da</translation>
-<translation id="1899961398372446111">Brskalnik Brave poskuša prikazati občutljive podatke</translation>
+<translation id="1899961398372446111">Brskalnik Crux poskuša prikazati občutljive podatke</translation>
 <translation id="1428146450423315676">Zlagalnik 7</translation>
 <translation id="142858679511221695">Uporabnik v oblaku</translation>
 <translation id="1429080515485835353">Self-Adhesive Film</translation>
@@ -275,7 +275,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="1445896388055045436">Pri zaključku nakupa prikažite razpoložljive ugodnosti in nagrade kartice. Veljajo pogoji izdajatelja.</translation>
 <translation id="1447067628680007684">(x86_64)</translation>
 <translation id="1448166547804028941">Ključev »<ph name="DATA_CONTROLS_FIRST_KEY_SET"/>« ni mogoče nastaviti v istem slovarju kot tipke »<ph name="DATA_CONTROLS_SECOND_KEY_SET"/>«.</translation>
-<translation id="1449251255954293933">Shranite kontrolno številko v Brave Denarnico</translation>
+<translation id="1449251255954293933">Shranite kontrolno številko v Crux Denarnico</translation>
 <translation id="1455413310270022028">Radirka</translation>
 <translation id="1456749217800922313">Koda za preverjanje</translation>
 <translation id="1457992721081300557">{NUM_REVIEWS,plural, =0{Ogled 0 mnenj}=1{Ogled 1 mnenja}one{Ogled # mnenja}two{Ogled # mnenj}few{Ogled # mnenj}other{Ogled # mnenj}}</translation>
@@ -367,7 +367,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="1611854593425834707">Zapiranje seznama naprav za predvajanje</translation>
 <translation id="1615178538289490617">Umik dostopa za vrata <ph name="PORT_NAME"/></translation>
 <translation id="1615402009686901181">Pravilnik skrbnika onemogoča zajem zaslona, če je vidna zaupna vsebina.</translation>
-<translation id="5716510827141729993">Vprašajte Iskanje Brave o tej strani</translation>
+<translation id="3898332460588192060">Vprašajte Iskanje Crux o tej strani</translation>
 <translation id="1619007254056372606">Upravljanje podatkov spletnih mest v napravi</translation>
 <translation id="1619648179761984213">Oseba <ph name="USER_DISPLAY_NAME"/> je odstranila zavihek</translation>
 <translation id="1620510694547887537">Kamera</translation>
@@ -440,7 +440,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="173080396488393970">Ta vrsta kartice ni podprta</translation>
 <translation id="1731563515262205847">ML-DSA-65</translation>
 <translation id="1732445923934584865">Vprašaj raje osebno</translation>
-<translation id="1732796940245838248">Posodobitev številke za pritožbo v Brave Denarnici</translation>
+<translation id="1732796940245838248">Posodobitev številke za pritožbo v Crux Denarnici</translation>
 <translation id="1733064249834771892">pisave</translation>
 <translation id="1733762317901693627">Napadalci včasih ogrozijo tudi spletna mesta, ki so običajno varna. <ph name="BEGIN_LINK"/>To spletno mesto, ki ni varno<ph name="END_LINK"/>, obiščite samo, če res razumete tveganja.</translation>
 <translation id="1734864079702812349">Amex</translation>
@@ -488,7 +488,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="18139523105317219">Ime skupine EDI</translation>
 <translation id="1816436748874040213">Lahko zahteva pomikanje in povečavo/pomanjšavo deljenih zavihkov</translation>
 <translation id="1816707915923025275">Vnesite @history, če želite iskati po zgodovini brskanja.</translation>
-<translation id="1816771466809215784">Če želite, da se ime imetnika kartice za to kartico samodejno izpolni ob zaključku nakupa, ga shranite v Brave Denarnici</translation>
+<translation id="1816771466809215784">Če želite, da se ime imetnika kartice za to kartico samodejno izpolni ob zaključku nakupa, ga shranite v Crux Denarnici</translation>
 <translation id="6170014364874548690">Vloga: Nasvet za Crux. Oznaka za dostopnost: <ph name="CHROME_TIP"/></translation>
 <translation id="182139138257690338">samodejni prenosi</translation>
 <translation id="1821930232296380041">Neveljavna zahteva ali parametri zahteve</translation>
@@ -496,7 +496,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="1823768272150895732">Pisava</translation>
 <translation id="1824402189105105503">Kolut 8</translation>
 <translation id="1826516787628120939">Preverjanje</translation>
-<translation id="1829026591231985685">shranjevanje podatkov v Brave Denarnico v nastavitvah</translation>
+<translation id="1829026591231985685">shranjevanje podatkov v Crux Denarnico v nastavitvah</translation>
 <translation id="1832474362231610822">Fotografija je shranjena v OneDrive</translation>
 <translation id="1832730227369924598">Sinhronizacija namizja</translation>
 <translation id="1837606605602726453">Ocena tveganja in kategorije so prezrte, ker je skrbnik razširitev izrecno dovolil ali blokiral.</translation>
@@ -534,7 +534,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="1902576642799138955">Obdobje veljavnosti</translation>
 <translation id="1908217026282415406">Uporaba in premikanje kamere</translation>
 <translation id="1908690643053136980">Skrbnik ne dovoli dovoljenja <ph name="PERMISSION"/> za to spletno mesto</translation>
-<translation id="1912750443952232242">Shranite osebno izkaznico v Brave Denarnico</translation>
+<translation id="1912750443952232242">Shranite osebno izkaznico v Crux Denarnico</translation>
 <translation id="1913037223029790376">Uporabite kodo CVC te virtualne kartice</translation>
 <translation id="191374271204266022">Kopiraj kot JSON</translation>
 <translation id="1914326953223720820">Storitev razširjanja datotek</translation>
@@ -659,7 +659,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="6784184792058110227">Prezrto, ker je upravljanje v oblaku za brskalnik Crux onemogočeno.</translation>
 <translation id="2122214041802369259">Cena je visoka</translation>
 <translation id="2122719317867821810">Ta pravilnik deluje, kot je predvideno, vendar je nekje drugje nastavljena sporna vrednost, ki jo ta pravilnik preglasi.</translation>
-<translation id="2124081665399116863">Posodobitev vozila v Brave Denarnici</translation>
+<translation id="2124081665399116863">Posodobitev vozila v Crux Denarnici</translation>
 <translation id="2126374524350484896">Program za pretvorbo v PDF:</translation>
 <translation id="2127090458081644412">Geslo je shranjeno v tej napravi</translation>
 <translation id="2127747486437921899">Ležeče</translation>
@@ -761,7 +761,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="2268044343513325586">Izboljšaj iskanje</translation>
 <translation id="2268966938956566076">Naloži čez <ph name="MINUTES"/> min</translation>
 <translation id="2270484714375784793">Telefonska številka</translation>
-<translation id="2274179746480077483">Samodejno izpolnjevanje podatkov iz aplikacij, kot sta Gmail in Brave Foto. Uporablja tehnologijo osebne inteligence.</translation>
+<translation id="2274179746480077483">Samodejno izpolnjevanje podatkov iz aplikacij, kot sta Gmail in Crux Foto. Uporablja tehnologijo osebne inteligence.</translation>
 <translation id="2276057643614339130">Osnova za tiskanje</translation>
 <translation id="2277103315734023688">Išči naprej</translation>
 <translation id="2277753418458118549">Prikaži podrobnosti o povezavi</translation>
@@ -794,7 +794,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="2321291402658100099">Upravljanje podatkov</translation>
 <translation id="2322254345061973671">{COUNT,plural, =1{1 okna}one{# okna}two{# oken}few{# oken}other{# oken}}</translation>
 <translation id="2325722389016720813">Pritisnite puščico gor ali dol za samodokončanje. Vnesite besedilo za samodokončanje.</translation>
-<translation id="2326283484705860548">Zdaj lahko samodejno izpolnite več podatkov iz Brave Denarnice</translation>
+<translation id="2326283484705860548">Zdaj lahko samodejno izpolnite več podatkov iz Crux Denarnice</translation>
 <translation id="2326747055382936979">Upravljanje izboljšanega samodejnega izpolnjevanja</translation>
 <translation id="2328651992442742497">Dovoljeno (privzeto)</translation>
 <translation id="2330137317877982892"><ph name="CREDIT_CARD"/>, poteče <ph name="EXPIRATION_DATE_ABBR"/></translation>
@@ -840,7 +840,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="2396249848217231973">&amp;Razveljavi izbris</translation>
 <translation id="7120899293711323815">Ta številka IBAN je shranjena v računu Crux in jo lahko uporabljate v Googlovih storitvah.</translation>
 <translation id="2400263725572336749">Dodajte potni list</translation>
-<translation id="2400271059665846158">Upravljajte kartice zvestobe v Brave Denarnici</translation>
+<translation id="2400271059665846158">Upravljajte kartice zvestobe v Crux Denarnici</translation>
 <translation id="2400600116338235695">Lahko zahteva vzpostavitev povezave s serijskimi vrati.</translation>
 <translation id="2403474027143565107">Natančna</translation>
 <translation id="240450251994300576">Sekundarni logotip glave</translation>
@@ -857,7 +857,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="2438874542388153331">Četverno luknjanje na desni</translation>
 <translation id="2442033148418774391">Obvestilo o pametnejšem samodejnem izpolnjevanju, ki ostane zasebno, je zaprto</translation>
 <translation id="2448295565072560657">Zunanje naprave, priključene na to napravo, medtem ko ste prijavljeni.</translation>
-<translation id="2450019289047528273">Plačilna sredstva in drugi podatki iz Brave Denarnice</translation>
+<translation id="2450019289047528273">Plačilna sredstva in drugi podatki iz Crux Denarnice</translation>
 <translation id="2451201933352935301"><ph name="URL"/> želi upravljati okna na vseh zaslonih</translation>
 <translation id="2451607499823206582">Spremljanje</translation>
 <translation id="2452837234288608067">Pri tem vam nismo mogli pomagati. Poskusite znova.</translation>
@@ -876,7 +876,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="2469153820345007638">Vrstni red 1–N</translation>
 <translation id="24699311393038040">Paper (Coated)</translation>
 <translation id="2471632709106952369">Primerjalne tabele</translation>
-<translation id="2472396075297339227">Varno shranite številko znanega potnika v Brave Denarnico</translation>
+<translation id="2472396075297339227">Varno shranite številko znanega potnika v Crux Denarnico</translation>
 <translation id="4571781197780226095">Drugi podatki v Googlu</translation>
 <translation id="247903268499247848">Tipala gibanja in svetlobe niso dovoljena</translation>
 <translation id="2479148705183875116">V nastavitve</translation>
@@ -900,10 +900,10 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="2505063700931618106">Podatki o kartici so shranjeni</translation>
 <translation id="2505268675989099013">Zaščita računa</translation>
 <translation id="2508626115198287271"><ph name="BENEFIT_DESCRIPTION"/> (veljajo pogoji)</translation>
-<translation id="251033673027346551">Obiščite Brave Denarnico, če želite upravljati <ph name="BEGIN_LINK"/>nastavitve podatkov in zasebnosti<ph name="END_LINK"/>.</translation>
+<translation id="251033673027346551">Obiščite Crux Denarnico, če želite upravljati <ph name="BEGIN_LINK"/>nastavitve podatkov in zasebnosti<ph name="END_LINK"/>.</translation>
 <translation id="2512101340618156538">Ni dovoljeno (privzeto)</translation>
 <translation id="4242019586733557890">Gumb za nastavite Chroma kot privzeti brskalnik, pritisnite tipko Enter, če želite nastaviti Crux kot privzeti brskalnik sistema v nastavitvah sistema iOS.</translation>
-<translation id="4720335700993112610">V računu Brave so morda druge vrste zgodovine brskanja na <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, kot so obiski s samodejnim brskanjem v <ph name="BEGIN_LINK_GAA"/>dejavnosti v aplikacijah Gemini<ph name="END_LINK_GAA"/></translation>
+<translation id="4720335700993112610">V računu Crux so morda druge vrste zgodovine brskanja na <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, kot so obiski s samodejnim brskanjem v <ph name="BEGIN_LINK_GAA"/>dejavnosti v aplikacijah Gemini<ph name="END_LINK_GAA"/></translation>
 <translation id="2515629240566999685">preveriti signal na svojem območju</translation>
 <translation id="2518584823165598232">Ta kartica ni na voljo. Obrnite se na ponudnika kartice.</translation>
 <translation id="2521385132275182522">Spenjanje spodaj desno</translation>
@@ -971,7 +971,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="2625385379895617796">Ura prehiteva</translation>
 <translation id="262745152991669301">Lahko zahteva vzpostavitev povezave z napravami USB.</translation>
 <translation id="2627847595568876492">Pridobivanje besedila iz datoteke PDF …</translation>
-<translation id="6484547507342500969">Strežniku ni uspelo dokazati, da je <ph name="DOMAIN"/>, ker uporablja varnostno potrdilo, ki mu Brave ali konfiguracija sistema za šifriranje spletnega prometa ne zaupa. Razlog za to je lahko napačna konfiguracija ali napadalčevo prestrezanje povezave.</translation>
+<translation id="6484547507342500969">Strežniku ni uspelo dokazati, da je <ph name="DOMAIN"/>, ker uporablja varnostno potrdilo, ki mu Crux ali konfiguracija sistema za šifriranje spletnega prometa ne zaupa. Razlog za to je lahko napačna konfiguracija ali napadalčevo prestrezanje povezave.</translation>
 <translation id="2628224721443278970">Prijava v Microsoft OneDrive</translation>
 <translation id="2631059741268498165">Skrbnik je našel to napravo, ko je bila onemogočena. Znova je omogočena in pripravljena za uporabo.</translation>
 <translation id="2634124572758952069">Naslova IP strežnika <ph name="HOST_NAME"/> ni bilo mogoče najti.</translation>
@@ -1177,7 +1177,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="3030331669969285614">Te zastavice preprečijo ali razveljavijo spremembo, ki povzroči težave, in so na voljo samo omejen čas.</translation>
 <translation id="1164711204843767765">Domači naslov vam lahko pomaga opraviti različne stvari v Googlovih storitvah, na primer pridobiti ustreznejše rezultate iskanja in navodila za pot v Crux Zemljevidih. Naslov lahko uredite ali izbrišete <ph name="BEGIN_LINK"/>v računu Crux <ph name="ACCOUNT"/><ph name="END_LINK"/>.</translation>
 <translation id="3033777742142108756">Tipala gibanja in svetlobe so za zdaj dovoljena</translation>
-<translation id="853276203654056047">Iskanje Crux v Chromu</translation>
+<translation id="232214647395863915">Iskanje Crux v Chromu</translation>
 <translation id="3034526003882782781">Pomikanje in povečava/pomanjšava sta dovoljena</translation>
 <translation id="3037177537145227281">Spremljanje cene</translation>
 <translation id="3037605927509011580">Ti šment!</translation>
@@ -1272,7 +1272,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="3190736958609431397">Prekliči spremljanje</translation>
 <translation id="3194737229810486521"><ph name="URL"/> želi trajno shraniti podatke v vaši napravi</translation>
 <translation id="3194765668709099364">Klarna</translation>
-<translation id="3194768112587954116">Dodajte vozniško dovoljenje v Brave Denarnico</translation>
+<translation id="3194768112587954116">Dodajte vozniško dovoljenje v Crux Denarnico</translation>
 <translation id="3195213714973468956"><ph name="PRINTER_NAME"/> v strežniku <ph name="SERVER_NAME"/></translation>
 <translation id="3196374699162453920">Koda rezervacije</translation>
 <translation id="3196902089458890316">Želite vedno deliti ustrezne zavihke za boljše odgovore?</translation>
@@ -1308,7 +1308,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="323585066388831737">Svetlo rdeča</translation>
 <translation id="3235902901585019063">Lokalne datoteke bodo izbrisane dne <ph name="DATE_TIME"/>. Vse pomembne poslovne ali osebne podatke shranite na zunanji napravi.</translation>
 <translation id="3236212803136366317">Ugodnosti kartic</translation>
-<translation id="3237427677128462778">Ni bilo mogoče shraniti v Brave Denarnico</translation>
+<translation id="3237427677128462778">Ni bilo mogoče shraniti v Crux Denarnico</translation>
 <translation id="3240683217920639535"><ph name="MANAGE_CHROME_THEMES_FOCUSED_FRIENDLY_MATCH_TEXT"/>, pritisnite tabulatorko, nato Enter, če želite prilagoditi videz brskalnika.</translation>
 <translation id="3243131902823383230">Prenosnik <ph name="MANUFACTURER"/></translation>
 <translation id="3243650379537999343">Risanje</translation>
@@ -1332,7 +1332,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="6184039869475626441">Skrbnik lahko na daljavo spreminja vaš profil in brskalnik, analizira podatke o brskalniku prek poročanja in izvaja druga potrebna opravila. Dejavnost v tej napravi morda tudi upravljajo zunaj Cruxa. <ph name="BEGIN_LINK"/>Več o tem<ph name="END_LINK"/></translation>
 <translation id="3273757719652748628">Shranjevanje številke IBAN je odprto pri polni višini.</translation>
 <translation id="327455571215090823">Pametnejše samodejno izpolnjevanje, ki ostane zasebno</translation>
-<translation id="3280440382387335343">Varno posodobite potni list v Brave Denarnici</translation>
+<translation id="3280440382387335343">Varno posodobite potni list v Crux Denarnici</translation>
 <translation id="3281350579597955952">{0,plural, =1{Pravilnik skrbnika ne priporoča odpiranja te datoteke tukaj: <ph name="DESTINATION_NAME"/>.}one{Pravilnik skrbnika ne priporoča odpiranja teh datotek tukaj: <ph name="DESTINATION_NAME"/>.}two{Pravilnik skrbnika ne priporoča odpiranja teh datotek tukaj: <ph name="DESTINATION_NAME"/>.}few{Pravilnik skrbnika ne priporoča odpiranja teh datotek tukaj: <ph name="DESTINATION_NAME"/>.}other{Pravilnik skrbnika ne priporoča odpiranja teh datotek tukaj: <ph name="DESTINATION_NAME"/>.}}</translation>
 <translation id="3282085321714087552">Vaša organizacija, <ph name="ENROLLMENT_DOMAIN"/>, je poslala nekatere podatke, kot so nastavitve ali pravilniki, na ta spletna mesta.</translation>
 <translation id="3286372614333682499">pokončno</translation>
@@ -1372,7 +1372,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="3362968246557010467">Ta pravilnik je bil samodejno kopiran iz zastarelega pravilnika <ph name="OLD_POLICY"/>. Uporabite ta pravilnik.</translation>
 <translation id="3364869320075768271"><ph name="URL"/> želi uporabljati napravo in podatke za navidezno resničnost</translation>
 <translation id="3369192424181595722">Napaka ure</translation>
-<translation id="3370855919511944393">Nastavitve Brave Denarnice</translation>
+<translation id="3370855919511944393">Nastavitve Crux Denarnice</translation>
 <translation id="7303453538174689269">Nastavi Crux kot privzeti brskalnik</translation>
 <translation id="3371186787117738282">Atribut <ph name="ATTRIBUTE_NAME"/> je dodan</translation>
 <translation id="337363190475750230">Nepripravljen</translation>
@@ -1383,7 +1383,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="3380864720620200369">ID odjemalca:</translation>
 <translation id="3383566085871012386">Trenutni vrstni red prednosti</translation>
 <translation id="3383713837163550889">Lokalne datoteke bodo izbrisane čez 1 minuto</translation>
-<translation id="33837817515081754">Dodajte številko znanega potnika v Brave Denarnico</translation>
+<translation id="33837817515081754">Dodajte številko znanega potnika v Crux Denarnico</translation>
 <translation id="3384522979010096022">Vaša organizacija vam ne dovoli ogleda tega spletnega mesta</translation>
 <translation id="3391030046425686457">Naslov za dostavo</translation>
 <translation id="3391482648489541560">urejanje datotek</translation>
@@ -1406,7 +1406,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="3422472998109090673">Spletno mesto <ph name="HOST_NAME"/> trenutno ni dosegljivo.</translation>
 <translation id="3422794267539320056">Dotaknite se dinozavra ali pritisnite preslednico, če želite igrati</translation>
 <translation id="3423742043356668186">Sistemsko določeno</translation>
-<translation id="3426672782316020729">Posodobitev potnega lista v Brave Denarnici</translation>
+<translation id="3426672782316020729">Posodobitev potnega lista v Crux Denarnici</translation>
 <translation id="3427342743765426898">&amp;Uveljavi urejanje</translation>
 <translation id="3428151540071562330">Eden ali več URI-jev strežniških predlog pravilnika DnsOverHttpsTemplates je neveljaven in ne bo uporabljen.</translation>
 <translation id="3432601291244612633">Zapri stran</translation>
@@ -1455,7 +1455,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="3517264445792388751">Skrbnik je onemogočil datotečni sistem</translation>
 <translation id="3518941727116570328">Obravnava več predmetov</translation>
 <translation id="3519670528214225835">Vprašajte: <ph name="KEYWORD_SUFFIX"/></translation>
-<translation id="3520762308733579540">Dodajte vozilo v Brave Denarnico</translation>
+<translation id="3520762308733579540">Dodajte vozilo v Crux Denarnico</translation>
 <translation id="3525130752944427905">10 x 14 palcev</translation>
 <translation id="3525435918300186947">Želite dovoliti upravljanje in reprogramiranje naprav MIDI?</translation>
 <translation id="3527624163937328588">Odstranitev priloge</translation>
@@ -1481,7 +1481,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="3549904448933807997">Podatki o brskalnikih in profilih (vključno z osebnimi in delovnimi profili)</translation>
 <translation id="3552155506104542239">Opozorilo: Ta pravilnik je v sporu s pravilnikom <ph name="POLICY_NAME"/> in ne bo vplival na aplikacije za Android. Ta pravilnik drugače deluje, kot je predvideno.</translation>
 <translation id="3552297013052089404">Neserifna pisava</translation>
-<translation id="3558335486599406178">IBAN je shranjen v Brave Denarnici</translation>
+<translation id="3558335486599406178">IBAN je shranjen v Crux Denarnici</translation>
 <translation id="3558573058928565255">Dnevni čas</translation>
 <translation id="3559897352860026926">Skrbnika prosite, da preveri nastavitve konfiguracije za <ph name="CLOUD_PROVIDER"/>.</translation>
 <translation id="3560824484345057728">Ogled sorodnih spletnih mest</translation>
@@ -1599,7 +1599,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="3519972404343956940">Brskalnik Crux ne bo več zahteval vašega prstnega odtisa za samodejno izpolnjevanje gesel</translation>
 <translation id="3729811201279509483">Ročno dodajanje zavihkov</translation>
 <translation id="3732370487905329239">Predvideni datum dostave</translation>
-<translation id="8656776619448807468">Brskalnik Brave poskuša izpolniti vaše občutljive podatke v aplikaciji <ph name="APP_NAME"/>.</translation>
+<translation id="8656776619448807468">Brskalnik Crux poskuša izpolniti vaše občutljive podatke v aplikaciji <ph name="APP_NAME"/>.</translation>
 <translation id="3738166223076830879">Brskalnik upravlja vaš skrbnik.</translation>
 <translation id="3739842843727261045">S palcem gor pošljete povratne informacije, da so vam ti rezultati všeč</translation>
 <translation id="3740447166056383374">Pred kopiranjem je zahtevan pregled</translation>
@@ -1785,7 +1785,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="4059523390906550209">Preberite več o varstvu občutljivih podatkov</translation>
 <translation id="4060883793524802469">Odstrani iz tabel</translation>
 <translation id="4061573458783426621">Optičnega branja ni mogoče shraniti v OneDrive</translation>
-<translation id="7022955130848497285">Brave želi preveriti, ali ste to vi, preden spremenite nastavitve</translation>
+<translation id="7022955130848497285">Crux želi preveriti, ali ste to vi, preden spremenite nastavitve</translation>
 <translation id="4067774859633143413">Če želite zapreti celozaslonski način in si ogledati prenos, pridržite |<ph name="ACCELERATOR"/>|</translation>
 <translation id="4067947977115446013">Dodajanje veljavnega naslova</translation>
 <translation id="4072486802667267160">Pri obdelavi naročila je prišlo do napake. Poskusite znova.</translation>
@@ -1842,7 +1842,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="4140905530744469899">ID profila:</translation>
 <translation id="4142935452406587478">Pladenj 10</translation>
 <translation id="4143568335933115324">Letališče prihoda</translation>
-<translation id="4147897805161313378">Brave Foto</translation>
+<translation id="4147897805161313378">Crux Foto</translation>
 <translation id="4148925816941278100">American Express</translation>
 <translation id="4150099059797363385">Kitajska kuverta št. 4</translation>
 <translation id="4152318981910038897">{COUNT,plural, =1{1. stran}one{{COUNT}. stran}two{{COUNT}. stran}few{{COUNT}. stran}other{{COUNT}. stran}}</translation>
@@ -1855,7 +1855,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="4159784952369912983">Vijolična</translation>
 <translation id="4165422751765527461">Odpre članek v centru za pomoč na novem zavihku</translation>
 <translation id="4165986682804962316">Nastavitve spletnih mest</translation>
-<translation id="4169189393773057143">Upravljajte kartice zvestobe ali izklopite te predloge v Brave Denarnici</translation>
+<translation id="4169189393773057143">Upravljajte kartice zvestobe ali izklopite te predloge v Crux Denarnici</translation>
 <translation id="4169535189173047238">Ne dovoli</translation>
 <translation id="4170851022123611628">Seznam kartic zvestobe je zaprt.</translation>
 <translation id="4171400957073367226">Neveljavni podpis za preverjanje</translation>
@@ -1872,7 +1872,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="1438573512837613509">Gumb za ogled nasvetov za Crux, aktivirajte, če želite izvedeti več o funkcijah Chroma</translation>
 <translation id="4195643157523330669">Odpri v novem zavihku</translation>
 <translation id="4196861286325780578">&amp;Uveljavi premik</translation>
-<translation id="4199131764832701740">Dodajte potni list v Brave Denarnico</translation>
+<translation id="4199131764832701740">Dodajte potni list v Crux Denarnico</translation>
 <translation id="4202554117186904723">Kolut 5</translation>
 <translation id="4203769790323223880">Kamera ni dovoljena</translation>
 <translation id="4203896806696719780"><ph name="BEGIN_LINK"/>preveriti požarni zid in konfiguracije protivirusnega programa<ph name="END_LINK"/></translation>
@@ -1893,7 +1893,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="4231448684371260244">8 x 13 palcev</translation>
 <translation id="5557859582797810993">Plačujte s storitvijo Pix v Googlu Crux brez preklapljanja aplikacij</translation>
 <translation id="4238607350028440048">Pomagaj mi vaditi za razgovor tako, da mi postavljaš vprašanja, kot da si vodja zaposlovanja</translation>
-<translation id="4239215166147486528">Varno shranite vozniško dovoljenje v Brave Denarnico</translation>
+<translation id="4239215166147486528">Varno shranite vozniško dovoljenje v Crux Denarnico</translation>
 <translation id="4239799716689808527">Labels</translation>
 <translation id="424063167283213501">Shranite številko rednega potnika</translation>
 <translation id="4241830393007970744">Napadalci vas lahko na spletnem mestu, ki ste ga poskušali obiskati, zavedejo, da namestite programsko opremo ali razkrijete stvari, kot so gesla, telefonske številke ali številke kreditnih kartic.</translation>
@@ -2006,7 +2006,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="5751917656986650259">Zaradi varnosti vaša organizacija ne dovoljuje vnovične uporabe gesel v Chromu. Gesla v Chromu so zaradi zaščite zasebnosti uporabnikov šifrirana.</translation>
 <translation id="4409271659088619928">Vaš iskalnik je <ph name="DSE"/>. Oglejte si navodila iskalnika za brisanje zgodovine iskanja, če je na voljo.</translation>
 <translation id="4409556632583862731">Nova nit</translation>
-<translation id="4410614037742891410">Varno posodobite osebno izkaznico v Brave Denarnici</translation>
+<translation id="4410614037742891410">Varno posodobite osebno izkaznico v Crux Denarnici</translation>
 <translation id="441152911646545600"><ph name="CLOSE_ISOLATED_WINDOWS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, pritisnite tabulatorko, nato Enter, če želite zapreti vsa trenutno odprta izolirana okna</translation>
 <translation id="4412074349188076601">Ta konfiguracija je označena kot namestljiva, vendar za to arhitekturo ni bila posredovana nobena slika, zato je ni mogoče namestiti.</translation>
 <translation id="4412377069090572315">Kaj menijo drugi</translation>
@@ -2057,7 +2057,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="4506599922270137252">se obrniti na skrbnika sistema</translation>
 <translation id="4506763601327080673">Ustvari osnutek</translation>
 <translation id="450710068430902550">Deljenje s skrbnikom</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, pritisnite tabulatorko, nato Enter, če želite prevesti to stran s Prevajalnikom Brave</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, pritisnite tabulatorko, nato Enter, če želite prevesti to stran s Prevajalnikom Crux</translation>
 <translation id="4510703642214459906">Prizorišče</translation>
 <translation id="8858345265077415689">Kartice in naslovi so iz Chroma in Crux Računa (<ph name="ACCOUNT_EMAIL"/>). Upravljate jih lahko v <ph name="BEGIN_LINK"/>nastavitvah<ph name="END_LINK"/>.</translation>
 <translation id="451601984112574365">Zelena 3</translation>
@@ -2084,7 +2084,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="455113658016510503">A9</translation>
 <translation id="4556069465387849460">Zaklepanje zaslona uporabljate za izpolnjevanje gesel</translation>
 <translation id="4558551763791394412">Poskusite onemogočiti razširitve.</translation>
-<translation id="4568572491321119037">Posodobitev osebne izkaznice v Brave Denarnici</translation>
+<translation id="4568572491321119037">Posodobitev osebne izkaznice v Crux Denarnici</translation>
 <translation id="4569155249847375786">Preverjeno</translation>
 <translation id="4570008401337135432">Poravnava besedila</translation>
 <translation id="457875822857220463">Dostava</translation>
@@ -2096,7 +2096,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="4592951414987517459">Povezava z domeno <ph name="DOMAIN"/> je šifrirana s sodobno šifrirno zbirko.</translation>
 <translation id="4594403342090139922">&amp;Razveljavi izbris</translation>
 <translation id="4598556348158889687">Upravljanje shrambe</translation>
-<translation id="4599572944836204718">Če je kartica shranjena, plačujte hitreje z Googlom Pay. Podatki o kartici so šifrirani v Brave Denarnici.</translation>
+<translation id="4599572944836204718">Če je kartica shranjena, plačujte hitreje z Googlom Pay. Podatki o kartici so šifrirani v Crux Denarnici.</translation>
 <translation id="4603727370377253901">Rezervacije letov</translation>
 <translation id="4280725761104081663">Ogled nasvetov za Crux</translation>
 <translation id="460848736049414407">Blokiral skrbnik</translation>
@@ -2105,7 +2105,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="4612904677925722054">To spletno mesto morda vsebuje vsebino, neprimerno za otroke. Starš ali skrbnik mora potrditi, da lahko obiščeš to spletno mesto.</translation>
 <translation id="4613873770449493819">URL mora usmerjati na domeno <ph name="GEMINI_ENTERPRISE_PRODUCT_NAME"/>.</translation>
 <translation id="4619564267100705184">Potrditev identitete</translation>
-<translation id="4619669610757527494">Shranite vozniško dovoljenje v Brave Denarnico</translation>
+<translation id="4619669610757527494">Shranite vozniško dovoljenje v Crux Denarnico</translation>
 <translation id="4622292761762557753">Vseeno prenesi</translation>
 <translation id="4622647778991854660">Omogočite obvestila v središču za obvestila. Odprite »<ph name="LINK"/>«.</translation>
 <translation id="4623894491222334521">Identifikacijski dokumenti</translation>
@@ -2201,7 +2201,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="4766713847338118463">Dvojno spenjanje spodaj</translation>
 <translation id="4768816584204270288">Pri obročnem odplačevanju se izpolni enkratna številka navidezne kartice. Kliknite, če želite kopirati in prilepiti podrobnosti kartice za ta nakup.</translation>
 <translation id="4768864802656530630">Podrobni sistemski dnevniki. <ph name="BEGIN_LINK"/>Več o tem<ph name="END_LINK"/></translation>
-<translation id="4770909831299304090">Posodobitev KTN-ja v Brave Denarnici</translation>
+<translation id="4770909831299304090">Posodobitev KTN-ja v Crux Denarnici</translation>
 <translation id="4771973620359291008">Prišlo je do neznane napake.</translation>
 <translation id="4775456404799771098">Datoteko boste trajno izgubili</translation>
 <translation id="477945296921629067">{NUM_POPUPS,plural, =1{Pojavno okno je blokirano}one{# pojavno okno je blokirano}two{# pojavni okni sta blokirani}few{# pojavna okna so blokirana}other{# pojavnih oken je blokiranih}}</translation>
@@ -2220,10 +2220,10 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="4803924862070940586"><ph name="FORMATTED_TOTAL_AMOUNT"/> <ph name="CURRENCY_CODE"/></translation>
 <translation id="4805128460707321168">Varno posodobite osebno izkaznico</translation>
 <translation id="4807098396393229769">Ime na kartici</translation>
-<translation id="4808598252755230865">Varno dodajte številko znanega potnika v Brave Denarnico</translation>
+<translation id="4808598252755230865">Varno dodajte številko znanega potnika v Crux Denarnico</translation>
 <translation id="4809079943450490359">Navodila skrbnika naprave:</translation>
 <translation id="4811450222531576619">Preberite več o njenem viru in temi</translation>
-<translation id="4811696127853690432">Varno shranite vozilo v Brave Denarnico</translation>
+<translation id="4811696127853690432">Varno shranite vozilo v Crux Denarnico</translation>
 <translation id="4811918461974803225">Logotip Googla Pay in storitve Affirm</translation>
 <translation id="4813512666221746211">Napaka v omrežju</translation>
 <translation id="4814114628197290459">Izbrišite številko IBAN</translation>
@@ -2271,7 +2271,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="4881808915112408168">24 x 31,5 palcev</translation>
 <translation id="4882314601499260499">Ni uporabljenih uporabniških pravilnikov. Če želite dodati uporabniške pravilnike, mora organizacija <ph name="LINK_BEGIN"/>preveriti vašo domeno<ph name="LINK_END"/>.</translation>
 <translation id="4885256590493466218">Plačajte s kartico <ph name="CARD_DETAIL"/> pri dokončanju nakupa.</translation>
-<translation id="4300808005160908299">Brskalnik Brave želi preveriti, ali ste to vi, preden spremenite nastavitve</translation>
+<translation id="4300808005160908299">Brskalnik Crux želi preveriti, ali ste to vi, preden spremenite nastavitve</translation>
 <translation id="4887406273302438710">Zaščita gesel s funkcijo Windows Hello</translation>
 <translation id="4887435305021446590">Odpri Gmail</translation>
 <translation id="4887785555357166111">Shrani videosličico</translation>
@@ -2316,7 +2316,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="495170559598752135">Dejanja</translation>
 <translation id="4953689047182316270">Odzivanje na dogodke funkcij za ljudi s posebnimi potrebami</translation>
 <translation id="3984353025450778364">Zaradi zagotavljanja predlogov in izboljšanja te funkcije se URL in vsebina strani delita z Googlom</translation>
-<translation id="4954891067389874142">Plačujte hitreje, če je kartica shranjena. Podatki o kartici so šifrirani v Brave Denarnici.</translation>
+<translation id="4954891067389874142">Plačujte hitreje, če je kartica shranjena. Podatki o kartici so šifrirani v Crux Denarnici.</translation>
 <translation id="8931279326991426574">Gumb za ogled zgodovine uporabe Chroma, aktivirajte za ogled in upravljanje zgodovine brskanja v Chromovih nastavitvah</translation>
 <translation id="4957781475307065660">{DOMAIN_COUNT,plural, =1{in še 1 spletnega mesta}one{in še # spletnega mesta}two{in še # spletnih mest}few{in še # spletnih mest}other{in še # spletnih mest}}</translation>
 <translation id="4958444002117714549">Razširi seznam</translation>
@@ -2340,7 +2340,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>, pritisnite tabulatorko, nato Enter, če želite upravljati iskanje po spletnem mestu in privzeti iskalnik</translation>
 <translation id="4996709766489151157">Podatki za stik so izpolnjeni</translation>
 <translation id="4998950033665438990">Single Face</translation>
-<translation id="2033688757301422080">Način umetne inteligence v Iskanju Brave</translation>
+<translation id="2438159095029543373">Način umetne inteligence v Iskanju Crux</translation>
 <translation id="5001338033791319371">Če želite zapreti celozaslonski način in si ogledati prenos, povlecite z vrha in se dotaknite gumba za nazaj</translation>
 <translation id="5001526427543320409">Piškotki tretjih oseb</translation>
 <translation id="5007344584818503324">Dejavnost v deljenih skupinah zavihkov</translation>
@@ -2368,7 +2368,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="5026121202864677765">Napiši moje spremno pismo</translation>
 <translation id="5030338702439866405">Izdajatelj</translation>
 <translation id="503069730517007720">Korensko potrdilo za programsko opremo »<ph name="SOFTWARE_NAME"/>« je obvezno, vendar ni nameščeno. Skrbnik za IT lahko za odpravo te težave upošteva navodila za konfiguracijo za programsko opremo »<ph name="SOFTWARE_NAME"/>«. <ph name="FURTHER_EXPLANATION"/></translation>
-<translation id="5034488401832901795">Varno shranite številko znanega potnika v Brave Denarnico</translation>
+<translation id="5034488401832901795">Varno shranite številko znanega potnika v Crux Denarnico</translation>
 <translation id="503498442187459473"><ph name="HOST"/> želi uporabiti kamero in mikrofon</translation>
 <translation id="503574301575803523">SRA3</translation>
 <translation id="5039762155821394373">Velikost pisave</translation>
@@ -2379,7 +2379,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="5045550434625856497">Nepravilno geslo</translation>
 <translation id="5051254010007014901"><ph name="TOOLBELT_PRECEDING_MATCH_TEXT"/>, pritisnite tabulatorko za več bližnjic za iskanje, ki so na voljo po tem predlogu za iskanje</translation>
 <translation id="5052488928733955073">Težava pri izpolnjevanju podatkov. Preverite povezavo.</translation>
-<translation id="5053116470141135293">Pri zaključku nakupa s to kartico bo vnesena številka navidezne kartice, da bodo vaši dejanski podatki zaščiteni. Upravljajte v Brave Denarnici. <ph name="IDS_AUTOFILL_VIRTUAL_CARD_ENROLLMENT_LEARN_MORE_LINK_LABEL"/></translation>
+<translation id="5053116470141135293">Pri zaključku nakupa s to kartico bo vnesena številka navidezne kartice, da bodo vaši dejanski podatki zaščiteni. Upravljajte v Crux Denarnici. <ph name="IDS_AUTOFILL_VIRTUAL_CARD_ENROLLMENT_LEARN_MORE_LINK_LABEL"/></translation>
 <translation id="5056425809654826431">{NUM_FILES,plural, =1{Če želite to datoteko poslati z deljenjem v bližini, sprostite prostor v napravi (<ph name="DISK_SPACE_SIZE"/>).}one{Če želite te datoteke poslati z deljenjem v bližini, sprostite prostor v napravi (<ph name="DISK_SPACE_SIZE"/>).}two{Če želite te datoteke poslati z deljenjem v bližini, sprostite prostor v napravi (<ph name="DISK_SPACE_SIZE"/>).}few{Če želite te datoteke poslati z deljenjem v bližini, sprostite prostor v napravi (<ph name="DISK_SPACE_SIZE"/>).}other{Če želite te datoteke poslati z deljenjem v bližini, sprostite prostor v napravi (<ph name="DISK_SPACE_SIZE"/>).}}</translation>
 <translation id="5056587122125565772">Ustvari sliko</translation>
 <translation id="505757197798929356">Navedite razlog za odpiranje (obvezno)</translation>
@@ -2401,7 +2401,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="5089810972385038852">Država:</translation>
 <translation id="5093232627742069661">Cikcakasto prepogibanje</translation>
 <translation id="5093417502834168387">Imate težave pri prijavi? Poskusite drugače.</translation>
-<translation id="4906192414477726331">Strežniku ni uspelo dokazati, da je <ph name="DOMAIN"/>; Brave ne zaupa njegovemu varnostnemu potrdilu. Razlog za to je lahko napačna konfiguracija ali napadalčevo prestrezanje povezave.</translation>
+<translation id="4906192414477726331">Strežniku ni uspelo dokazati, da je <ph name="DOMAIN"/>; Crux ne zaupa njegovemu varnostnemu potrdilu. Razlog za to je lahko napačna konfiguracija ali napadalčevo prestrezanje povezave.</translation>
 <translation id="5096066272198024688">Shranjevanje podatkov …</translation>
 <translation id="5097099694988056070">Statistični podatki naprave, kot je uporaba CPE-ja/RAM-a</translation>
 <translation id="5097468150760963273">27 x 39 palcev</translation>
@@ -2419,7 +2419,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="5115232566827194440">Preglasitev za omejeno upravljano gostujočo sejo</translation>
 <translation id="5115563688576182185">(64-bitno)</translation>
 <translation id="5116015291385561204">Za samodejno izpolnjevanje občutljivih podatkov potrdite, da ste to vi</translation>
-<translation id="2995025030822668865">Iskanje Brave v stranskem podoknu</translation>
+<translation id="6694370391229642074">Iskanje Crux v stranskem podoknu</translation>
 <translation id="5122786942953798871">Envelope (Cotton)</translation>
 <translation id="5123063207673082822">Konec tedna</translation>
 <translation id="5124797626438336458">Zaslon z napako za »Kupi zdaj, plačaj pozneje« je odprt pri polovični višini.</translation>
@@ -2583,7 +2583,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="5396631636586785122">Robni šiv na desni</translation>
 <translation id="5396837962335265787"><ph name="ATTRIBUTE_NAME"/>, prej <ph name="OLD_ATTRIBUTE_ATTRIBUTE"/></translation>
 <translation id="5397794290049113714">Vi</translation>
-<translation id="5398461103557553443">Če želite, da se številka IBAN naslednjič izpolni samodejno, jo shranite v Brave Denarnici</translation>
+<translation id="5398461103557553443">Če želite, da se številka IBAN naslednjič izpolni samodejno, jo shranite v Crux Denarnici</translation>
 <translation id="5398772614898833570">Oglasi blokirani</translation>
 <translation id="5400836586163650660">Siva</translation>
 <translation id="540949333488055151">Plastic (Colored)</translation>
@@ -2607,12 +2607,12 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
             <ph name="LIST_ITEM"/>Piškotkov in podatkov spletnih mest
             <ph name="LIST_ITEM"/>Podatkov, vnesenih v obrazce
           <ph name="END_LIST"/></translation>
-<translation id="5434803328547504573">Za hitrejši zaključek nakupa shranite to kodo CVC v Brave Denarnici (<ph name="ACCOUNT_EMAIL"/>)</translation>
+<translation id="5434803328547504573">Za hitrejši zaključek nakupa shranite to kodo CVC v Crux Denarnici (<ph name="ACCOUNT_EMAIL"/>)</translation>
 <translation id="5436307623797390637">Aplikacije v napravi</translation>
 <translation id="543656192084990644">Tipala gibanja niso dovoljena</translation>
 <translation id="5441409130426352029"><ph name="ATTRIBUTE_VALUE"/>, prej <ph name="PREVIOUS_VALUE"/></translation>
 <translation id="5443468954631487277">V obratnem vrstnem redu s tiskom na zgornji strani</translation>
-<translation id="5447103258548475868">Shranite potni list v Brave Denarnico</translation>
+<translation id="5447103258548475868">Shranite potni list v Crux Denarnico</translation>
 <translation id="5447235695608032700">Spletnemu mestu <ph name="SITE"/> dovolite uporabo podatkov, ki jih je shranil o vas</translation>
 <translation id="5447973833955560753">Obnovitveno geslo</translation>
 <translation id="5452270690849572955">Te strani spletnega mesta <ph name="HOST_NAME"/> ni mogoče najti</translation>
@@ -2689,7 +2689,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="5561747310506483298">Osebne izkaznice</translation>
 <translation id="55635442646131152">Oris dokumenta</translation>
 <translation id="7635873558721488123">Če želite uporabljati lokacijo, omogočite Chromu dostop tukaj: <ph name="LINK"/>.</translation>
-<translation id="5565613377956908865">Dodajte osebno izkaznico v Brave Denarnico</translation>
+<translation id="5565613377956908865">Dodajte osebno izkaznico v Crux Denarnico</translation>
 <translation id="5565735124758917034">Aktivno</translation>
 <translation id="5570825185877910964">Zaščita računa</translation>
 <translation id="5571083550517324815">Prevzem na tem naslovu ni mogoč. Izberite drugega.</translation>
@@ -2719,7 +2719,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="5610142619324316209">preveriti povezavo</translation>
 <translation id="5610807607761827392">Kartice in naslove je mogoče upravljati v <ph name="BEGIN_LINK"/>nastavitvah<ph name="END_LINK"/>.</translation>
 <translation id="5611398002774823980">Shrani v račun</translation>
-<translation id="2012723355262040739">Prevajanje te strani z Brave Prevajalnikom</translation>
+<translation id="970639264920395051">Prevajanje te strani z Crux Prevajalnikom</translation>
 <translation id="5612720917913232150"><ph name="URL"/> želi uporabljati lokacijo vašega računalnika</translation>
 <translation id="5613117810542399920">Oznaka je znova uveljavljena</translation>
 <translation id="5613958591683399697">Vprašajte <ph name="ENGINE_NAME"/></translation>
@@ -2746,7 +2746,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="5648166631817621825">Zadnjih 7 dni</translation>
 <translation id="5649053991847567735">Samodejni prenosi</translation>
 <translation id="5651323159439184939">Tractor Feed</translation>
-<translation id="5653681867130739344">Varno posodobite osebno izkaznico v Brave Denarnici</translation>
+<translation id="5653681867130739344">Varno posodobite osebno izkaznico v Crux Denarnici</translation>
 <translation id="5654927323611874862">Naloženi ID poročila o zrušitvah:</translation>
 <translation id="5654965123204121933">URL ne vsebuje obveznega nadomestnega niza <ph name="SEARCH_TERMS_REPLACEMENT"/>: <ph name="SEARCH_URL"/></translation>
 <translation id="5659593005791499971">E-pošta</translation>
@@ -2775,7 +2775,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="5715150588940290235">Želite izbrisati shranjene varnostne kode?</translation>
 <translation id="5715918316982363436"><ph name="TAB_COUNT"/> iz <ph name="WINDOW_COUNT"/> v tej napravi</translation>
 <translation id="5716325061445053985">Dotaknite se, če želite odpreti zavihek v telefonu</translation>
-<translation id="5717281954932320486">Podatki o kartici se samodejno izpolnijo, ko zaključujete spletno plačilo. Kartice so varno shranjene v Brave Denarnici.</translation>
+<translation id="5717281954932320486">Podatki o kartici se samodejno izpolnijo, ko zaključujete spletno plačilo. Kartice so varno shranjene v Crux Denarnici.</translation>
 <translation id="5718326209176373202">Dodaj besedilne pripise</translation>
 <translation id="5718601519531438273">Vključuje podatke, kot so potni listi in vozniška dovoljenja</translation>
 <translation id="5720705177508910913">Trenutni uporabnik</translation>
@@ -2796,7 +2796,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="573974402615125334">Če želite deliti, se pridružiti in sodelovati v skupinah zavihkov, sinhronizirajte zgodovino in zavihke</translation>
 <translation id="5740911612628596808">Kuverta C9</translation>
 <translation id="574392208103952083">Srednji</translation>
-<translation id="5744350700955456407">Izboljšano samodejno izpolnjevanje lahko zdaj poišče in izpolni podatke, npr. številke naročil in potrditvene kode letov, iz aplikacij, kot sta Gmail in Brave Foto</translation>
+<translation id="5744350700955456407">Izboljšano samodejno izpolnjevanje lahko zdaj poišče in izpolni podatke, npr. številke naročil in potrditvene kode letov, iz aplikacij, kot sta Gmail in Crux Foto</translation>
 <translation id="6049552423945078088">Crux obdeluje naslove strani in URL-je v oblaku</translation>
 <translation id="5745733273847572235">Lahko zahteva podatke o lokaciji.</translation>
 <translation id="5750869797196646528">Sledenje potezam dlani</translation>
@@ -2841,7 +2841,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="5820751560028604030">Lokalni prenos je blokiran</translation>
 <translation id="5826507051599432481">Običajno ime (CN)</translation>
 <translation id="5830698870816298009">uporaba in premikanje kamere</translation>
-<translation id="5831217499016131155">Brave Denarnica</translation>
+<translation id="5831217499016131155">Crux Denarnica</translation>
 <translation id="5832976493438355584">Zaklenjeno</translation>
 <translation id="5837220895135257862">Sprostite prostor v storitvi <ph name="CLOUD_PROVIDER"/>, preden poskusite znova</translation>
 <translation id="5838278095973806738">Na tem spletnem mestu ne vnašajte občutljivih informacij (npr. gesel ali številk kreditnih kartic), ker jih lahko ukradejo napadalci.</translation>
@@ -2850,7 +2850,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="5841007907672481419">S spletnega mesta <ph name="TYPE_1"/></translation>
 <translation id="5843987376989109187">Ta jezik še ni podprt.
     <ph name="BEGIN_LINK"/>Več o tem<ph name="END_LINK"/></translation>
-<translation id="5848445080378515710">Ko pregledate naročilo, se morate prijaviti v račun pri ponudniku <ph name="BNPL_ISSUER_NAME"/> ali ga ustvariti. Ta račun bo samodejno povezan v Brave Denarnici.</translation>
+<translation id="5848445080378515710">Ko pregledate naročilo, se morate prijaviti v račun pri ponudniku <ph name="BNPL_ISSUER_NAME"/> ali ga ustvariti. Ta račun bo samodejno povezan v Crux Denarnici.</translation>
 <translation id="4888128565913009936">Račun Pix bo povezan z računom <ph name="ACCOUNT_EMAIL"/>. Zaznavanje kode Pix lahko izklopite v <ph name="BEGIN_LINK1"/>Chromovih nastavitvah<ph name="END_LINK1"/>.</translation>
 <translation id="5851548754964597211">Seznam zavihkov</translation>
 <translation id="5851868085455377790">Izdajatelj</translation>
@@ -2865,7 +2865,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="5866898949289125849">Ogledujete si stran z orodji za razvijalce</translation>
 <translation id="5869405914158311789">Tega spletnega mesta ni mogoče doseči</translation>
 <translation id="5869522115854928033">Shranjena gesla</translation>
-<translation id="5872115357279348603">Varno posodobite številko znanega potnika v Brave Denarnici</translation>
+<translation id="5872115357279348603">Varno posodobite številko znanega potnika v Crux Denarnici</translation>
 <translation id="5872215789867188990">Skupina zavihkov »<ph name="GROUP_TITLE"/>« ni več na voljo</translation>
 <translation id="5872692522325383488">Številka IBAN je shranjena</translation>
 <translation id="5879989559903563723">Ni dovoljeno v načinu za goste</translation>
@@ -2877,17 +2877,17 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="6041757544816602030">Če želite dostopati do zgodovine iz drugih naprav, potrdite, da ste to vi, ter sinhronizirajte zgodovino in zavihke. Sinhronizacijo lahko kadar koli ustavite v nastavitvah. Crux lahko prilagodi Iskanje Crux in druge storitve glede na vašo zgodovino.</translation>
 <translation id="5895138241574237353">Znova zaženi</translation>
 <translation id="5895187275912066135">Izdano dne</translation>
-<translation id="3476147989326158506">Brave poskuša prikazati občutljive podatke</translation>
+<translation id="3476147989326158506">Crux poskuša prikazati občutljive podatke</translation>
 <translation id="5898767305816764989">Gumb za Všeč mi je pritisnite Enter, če želite poslati povratne informacije, ki so vam všeč, <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/></translation>
 <translation id="5901630391730855834">Rumena</translation>
-<translation id="5902204772823742902">Varno dodajte vozniško dovoljenje v Brave Denarnico</translation>
+<translation id="5902204772823742902">Varno dodajte vozniško dovoljenje v Crux Denarnico</translation>
 <translation id="5903264686717710770">Naslov:</translation>
 <translation id="3490716697187977931">Službeni naslov vam lahko pomaga opraviti različne stvari v Googlovih storitvah, na primer pridobiti ustreznejše rezultate iskanja in navodila za pot v Crux Zemljevidih. Naslov lahko uredite ali izbrišete <ph name="BEGIN_LINK"/>v računu Crux <ph name="ACCOUNT"/><ph name="END_LINK"/>.</translation>
 <translation id="5908541034548427511"><ph name="TYPE_1"/> (sinhronizirano)</translation>
 <translation id="5910140988253729859">Razveljavi samodejno izpolnjevanje</translation>
 <translation id="5911110632211230665">Odpiranje je blokirano</translation>
-<translation id="5912796581727968237">Odpiranje Brave Denarnice</translation>
-<translation id="5914185423510719251">Shranite številko KTN v Brave Denarnico</translation>
+<translation id="5912796581727968237">Odpiranje Crux Denarnice</translation>
+<translation id="5914185423510719251">Shranite številko KTN v Crux Denarnico</translation>
 <translation id="5914465277418006379">Oseba <ph name="MEMBER_FIRST_NAME"/> je dodala ta zavihek</translation>
 <translation id="59174027418879706">Omogočeno</translation>
 <translation id="5917538780499455803">Varno shranite osebno izkaznico</translation>
@@ -2995,7 +2995,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="6085149458302186532">Labels (Colored)</translation>
 <translation id="6087312102907839798">Sorodna iskanja</translation>
 <translation id="7338908465647679530">Zavihki, ki jih izbrišete iz zgodovine uporabe Chroma, bodo še vedno prikazani v primerjalnih tabelah</translation>
-<translation id="6091115085465716987">Logotip Brave Denarnice</translation>
+<translation id="6091115085465716987">Logotip Crux Denarnice</translation>
 <translation id="6091691259076781835">Za hitrejši zaključek nakupa shranite to kodo CVC v napravi</translation>
 <translation id="6093599771645355227">Rumena 1</translation>
 <translation id="6093795393556121384">Vaša kartica je preverjena</translation>
@@ -3013,7 +3013,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="6107864469867367783">Oseba <ph name="USER_DISPLAY_NAME"/> je spremenila ime skupine</translation>
 <translation id="6107924765192360631">Začnite z nekaj besedami ali prvim osnutkom, če želite dobiti predloge za pisanje.</translation>
 <translation id="6108580855199168381">Podrobnosti potrdila</translation>
-<translation id="5539282829066374332">Vaš iskalnik v Braveu</translation>
+<translation id="5539282829066374332">Vaš iskalnik v Cruxu</translation>
 <translation id="1715537866439612181">Iskanja, najboljša ujemanja in njihova vsebina na strani se pošljejo Googlu in jih lahko vidijo pregledovalci zaradi izboljšanja te funkcije.</translation>
 <translation id="6111759749003439722">Lahko zahteva dostop do drugih aplikacij in storitev v tej napravi</translation>
 <translation id="6116338172782435947">ogled besedila in slik, kopiranih v odložišče</translation>
@@ -3050,7 +3050,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="6165508094623778733">Več o tem</translation>
 <translation id="6167577165590485365">Zadnji poskus pridobivanja:</translation>
 <translation id="6171968084616623939">»<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>« ni veljavna vrednost.</translation>
-<translation id="1057223975912338979">Brave poskuša preveriti, ali ste to res vi, da bo lahko vnesel podatke za plačilo.</translation>
+<translation id="1057223975912338979">Crux poskuša preveriti, ali ste to res vi, da bo lahko vnesel podatke za plačilo.</translation>
 <translation id="6175423614837252320">Fotografija je shranjena v Google Drive</translation>
 <translation id="6176387967264100435">Ta cena je visoka</translation>
 <translation id="6177128806592000436">Povezava s tem spletnim mestom ni varna</translation>
@@ -3074,7 +3074,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="5409983246084597965">Želite naslov odstraniti iz Cruxa?</translation>
 <translation id="622039917539443112">Vzporedno prepogibanje</translation>
 <translation id="6221286101741304627">Če želite zapreti celozaslonski način, pritisnite |<ph name="ACCELERATOR"/>|</translation>
-<translation id="5286511760116495417">Ali želite to kartico shraniti v račun Brave?</translation>
+<translation id="5286511760116495417">Ali želite to kartico shraniti v račun Crux?</translation>
 <translation id="6222527803348563979">Stationery</translation>
 <translation id="62231116988543150">Omogoči nameščanje spletnih aplikacij</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>, pritisnite tabulatorko, nato Enter, če želite osebno prilagoditi orodja za ljudi s posebnimi potrebami v Chromovih nastavitvah.</translation>
@@ -3095,7 +3095,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="6248988683584659830">Nastavitve iskanja</translation>
 <translation id="6251906504834538140">{0,plural, =1{Premik datoteke je blokiran}one{Premik <ph name="FILE_COUNT"/> datoteke je blokiran}two{Premik <ph name="FILE_COUNT"/> datotek je blokiran}few{Premik <ph name="FILE_COUNT"/> datotek je blokiran}other{Premik <ph name="FILE_COUNT"/> datotek je blokiran}}</translation>
 <translation id="1666940053345569128"><ph name="MANAGE_CHROME_DOWNLOADS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, pritisnite tabulatorko, nato Enter, če želite upravljati datoteke, ki ste jih prenesli v Chromu</translation>
-<translation id="6253380015872250643">Shranjevanje kartice v Brave Denarnico</translation>
+<translation id="6253380015872250643">Shranjevanje kartice v Crux Denarnico</translation>
 <translation id="6254436959401408446">Ni dovolj pomnilnika za odpiranje te strani</translation>
 <translation id="625463612687472648">Ne dovoli več</translation>
 <translation id="6259156558325130047">&amp;Uveljavi razvrstitev</translation>
@@ -3202,7 +3202,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="6412543105195503444">Pogovorno okno za odobritev staršev</translation>
 <translation id="6416877227920300343">EDP</translation>
 <translation id="6418199314628742460">Vse pomembne poslovne ali osebne podatke shranite na zunanji napravi.</translation>
-<translation id="6422648598133086441">Varno posodobite vozilo v Brave Denarnico</translation>
+<translation id="6422648598133086441">Varno posodobite vozilo v Crux Denarnico</translation>
 <translation id="6425092077175753609">Materialno</translation>
 <translation id="6427730057873428458">Prepogibanje v obliki okna</translation>
 <translation id="6429267199680088961">A4 Tab</translation>
@@ -3287,10 +3287,10 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="4826217201892043009">Gumb za upravljanje plačilnih sredstev, aktivirajte, če želite upravljati plačila in podatke o kreditnih karticah v Chromovih nastavitvah</translation>
 <translation id="6569060085658103619">Ogledujete si stran razširitve</translation>
 <translation id="6573200754375280815">Dvojno luknjanje na desni</translation>
-<translation id="2679746641101586196">Brave poskuša izpolniti vaše občutljive podatke v aplikaciji <ph name="APP_NAME"/>.</translation>
+<translation id="2679746641101586196">Crux poskuša izpolniti vaše občutljive podatke v aplikaciji <ph name="APP_NAME"/>.</translation>
 <translation id="6578434528542148658">Neveljaven ID razširitve.</translation>
 <translation id="6048680885549064377">Napadalci lahko na spletnem mestu, ki ste ga poskušali obiskati, namestijo škodljivo programsko opremo, ki ukrade ali izbriše stvari, kot so gesla, fotografije, sporočila ali številke kreditnih kartic. Crux močno priporoča, da se vrnete na varno. <ph name="BEGIN_LEARN_MORE_LINK"/>Več o tem opozorilu<ph name="END_LEARN_MORE_LINK"/></translation>
-<translation id="6583309742916093092">Shranjeno v Brave Denarnici</translation>
+<translation id="6583309742916093092">Shranjeno v Crux Denarnici</translation>
 <translation id="695814649143970687">Ta kartica je shranjena v Crux Denarnici in jo lahko uporabljate v Googlovih izdelkih.</translation>
 <translation id="6587893660316489419">Kuverta B5</translation>
 <translation id="6587923378399804057">Povezava, ki ste jo kopirali</translation>
@@ -3304,7 +3304,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="2657580905078731535">Preberite več o iskalniku v Chromu</translation>
 <translation id="6615297766614333076">Zlagalnik 2</translation>
 <translation id="6619496928666593220">Številka IBAN ni izpolnjena</translation>
-<translation id="662009501953240458">Varno dodajte vozilo v Brave Denarnico</translation>
+<translation id="662009501953240458">Varno dodajte vozilo v Crux Denarnico</translation>
 <translation id="6624427990725312378">Podatki o stiku</translation>
 <translation id="6625629379283886932">Nauči me programirati</translation>
 <translation id="6628463337424475685">Iskanje <ph name="ENGINE"/></translation>
@@ -3337,7 +3337,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="6670729408462528018">Galerija</translation>
 <translation id="6675846980676550611">Razširjena resničnost ni dovoljena</translation>
 <translation id="6677738644213083042">Preklop na ta zavihek</translation>
-<translation id="7691784300114873847">Brskalnik Brave poskuša izpolniti vaše geslo v aplikaciji <ph name="APP_NAME"/>.</translation>
+<translation id="7691784300114873847">Brskalnik Crux poskuša izpolniti vaše geslo v aplikaciji <ph name="APP_NAME"/>.</translation>
 <translation id="668132230070712111">Videoposnetek je shranjen v Google Drive</translation>
 <translation id="6681790815630918386">Koda CVC je shranjena</translation>
 <translation id="6687230248707087982">Envelope (Plain)</translation>
@@ -3486,7 +3486,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="6927878187051807444">datoteke fotoaparata in posnetki zaslona</translation>
 <translation id="8053763150868966043"><ph name="BEGIN_BOLD"/>Privzeti iskalnik omogoča iskanje v spletu in se uporablja za Chromove funkcije<ph name="END_BOLD"/>, kot je iskanje v naslovni vrstici in s slik na spletnih straneh. Funkcija morda ne bo na voljo, če je vaš iskalnik ne podpira.</translation>
 <translation id="682780861464760533">To ime je iz vašega računa za Crux</translation>
-<translation id="6935077351544118151">Zdaj lahko samodejno izpolnite kartice zvestobe iz Brave Denarnice</translation>
+<translation id="6935077351544118151">Zdaj lahko samodejno izpolnite kartice zvestobe iz Crux Denarnice</translation>
 <translation id="6935179587384421592"><ph name="SIZE"/>. Nekatera spletna mesta se bodo ob naslednjem obisku morda počasneje naložila.</translation>
 <translation id="6936976777388162184">To je paketna naprava, zato je ni mogoče včlaniti v nadgradnjo za kiosk ali reklamne napise.</translation>
 <translation id="6942444979237658241">Komentarji – <ph name="GROUP_NAME"/></translation>
@@ -3566,7 +3566,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="7058163556978339998">Brskalnik <ph name="BROWSER"/> je preveril, ali je izdajatelj <ph name="ISSUER"/> izdal potrdilo tega spletnega mesta.</translation>
 <translation id="7058774143982824355">Storitev razčlenjevanja gesel CSV</translation>
 <translation id="7059913660448028407">Trenutno ni na voljo</translation>
-<translation id="7062344833049251424">Če želite naslednjič hitreje plačati, shranite kartico in naslov za izstavitev računa v Brave Denarnici</translation>
+<translation id="7062344833049251424">Če želite naslednjič hitreje plačati, shranite kartico in naslov za izstavitev računa v Crux Denarnici</translation>
 <translation id="451301936389928787">Dodajte in upravljajte naslove v Chromovih nastavitvah.</translation>
 <translation id="7063157783216323487">Zelena 2</translation>
 <translation id="7064851114919012435">Podatki o stiku</translation>
@@ -3629,7 +3629,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 <translation id="7162277662076933695">Bralnik pametnih kartic</translation>
 <translation id="7163295244162773898">{0,plural, =1{Želite kopirati zaupno datoteko?}one{Želite kopirati zaupne datoteke?}two{Želite kopirati zaupne datoteke?}few{Želite kopirati zaupne datoteke?}other{Želite kopirati zaupne datoteke?}}</translation>
 <translation id="7168625890036931112">»<ph name="DATA_CONTROLS_RESTRICTION"/>« ni podprta omejitev na tej platformi</translation>
-<translation id="7170930892977483182">Izbrisane bodo vse varnostne kode, shranjene v napravi in Brave Denarnici</translation>
+<translation id="7170930892977483182">Izbrisane bodo vse varnostne kode, shranjene v napravi in Crux Denarnici</translation>
 <translation id="717330890047184534">ID za Gaio:</translation>
 <translation id="7173338713290252554">Zgodovina cen v spletu</translation>
 <translation id="7174545416324379297">Združeno</translation>
@@ -3673,7 +3673,7 @@ V nasprotnem primeru bodo to blokirale nastavitve zasebnosti. S tem bo vsebina, 
 Dodatne podrobnosti:
 <ph name="DEBUG_INFO"/></translation>
 <translation id="7252424535852086046">Če želite izbrisati te podatke, odprite nastavitve za njihovo upravljanje</translation>
-<translation id="7253051586755429279">Varno posodobite številko za pritožbo v Brave Denarnici</translation>
+<translation id="7253051586755429279">Varno posodobite številko za pritožbo v Crux Denarnici</translation>
 <translation id="7255540419660272073">Gumb za Ni mi všeč, pritisnite Enter, če želite odpreti obrazec za pošiljanje podrobnih povratnih informacij o tem, zakaj vam ni všeč, <ph name="THUMBS_DOWN_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/></translation>
 <translation id="7256634549594854023">Zadnji pladenj</translation>
 <translation id="725866823122871198">Zasebne povezave z domeno <ph name="BEGIN_BOLD"/><ph name="DOMAIN"/><ph name="END_BOLD"/> ni mogoče vzpostaviti, ker sta datum in ura (<ph name="DATE_AND_TIME"/>) v računalniku nepravilna.</translation>
@@ -3681,7 +3681,7 @@ Dodatne podrobnosti:
 <translation id="7261463765917514051">Varno dokončajte nakup s samodejnim izpolnjevanjem</translation>
 <translation id="7265608370113700582">Naslov je na voljo samo v tej napravi</translation>
 <translation id="7266094331715305887">aplikacije v napravi</translation>
-<translation id="7268742523336093718">Varno dodajte potni list v Brave Denarnico</translation>
+<translation id="7268742523336093718">Varno dodajte potni list v Crux Denarnico</translation>
 <translation id="7269151392155523061">Bližnjica ne sme biti enaka ključni besedi združevalnika iskanja, ki jo določa <ph name="SEARCH_AGGREGATOR_SETTINGS_POLICY"/>: <ph name="SHORTCUT_NAME"/></translation>
 <translation id="7271135282910524932">Prišlo je do napake z zaščitami ali pravilniki, ki jih je nastavila vaša organizacija. Poskusite znova pozneje ali se obrnite na skrbnika.</translation>
 <translation id="7273111226200291353">Datoteke, ki jih prenesete, so poslane v oblak Google Cloud ali drugim ponudnikom v analizo. Lahko so na primer pregledane glede tega, ali vsebujejo občutljive podatke ali zlonamerno programsko opremo, in shranjene glede na pravilnike podjetja ter vidne vašemu skrbniku.</translation>
@@ -3691,11 +3691,11 @@ Dodatne podrobnosti:
 <translation id="7286908876112207905">Lepljenje te vsebine na to spletno mesto ni dovoljeno</translation>
 <translation id="7291578327729322058">Dodajanje vozniškega dovoljenja</translation>
 <translation id="7292031607255951991">Ime prejemnika</translation>
-<translation id="7297228218361240128">Shranjevanje podatkov v Brave Denarnico s strani, ki si jih ogledujete</translation>
+<translation id="7297228218361240128">Shranjevanje podatkov v Crux Denarnico s strani, ki si jih ogledujete</translation>
 <translation id="7298195798382681320">Priporočeni</translation>
 <translation id="7299471494012161875">Priključene prikazovalne naprave</translation>
 <translation id="7299721129597238157">Izbriši zaznamek</translation>
-<translation id="7299769361777046949">Upravljanje kartic zvestobe v Brave Denarnici</translation>
+<translation id="7299769361777046949">Upravljanje kartic zvestobe v Crux Denarnici</translation>
 <translation id="7304030187361489308">Visoka</translation>
 <translation id="4395924994758366901">Upravljanje nastavitev zasebnosti v računu Crux</translation>
 <translation id="7305756307268530424">Začni počasneje</translation>
@@ -3772,7 +3772,7 @@ Dodatne podrobnosti:
       &lt;/ol&gt;</translation>
 <translation id="7410852728357935715">Predvajanje v oddaljeni napravi</translation>
 <translation id="741204030948306876">Da, sem za</translation>
-<translation id="7412081313067625215">Kartica je shranjena v Brave Denarnici, da jo lahko samodejno izpolnite pri prihodnjih nakupih</translation>
+<translation id="7412081313067625215">Kartica je shranjena v Crux Denarnici, da jo lahko samodejno izpolnite pri prihodnjih nakupih</translation>
 <translation id="7416351320495623771">Upravljaj gesla …</translation>
 <translation id="741772962178517671">Affirm</translation>
 <translation id="7419106976560586862">Pot profila</translation>
@@ -3864,10 +3864,10 @@ Dodatne podrobnosti:
 <translation id="7561202748196702434">brskanje v izoliranem načinu</translation>
 <translation id="7561784249784255101">Digital Versatile Disc</translation>
 <translation id="7567204685887185387">Strežniku ni uspelo dokazati, da je <ph name="DOMAIN"/>; njegovo varnostno potrdilo je bilo morda izdano z goljufijo. Razlog za to je lahko napačna konfiguracija ali napadalčevo prestrezanje povezave.</translation>
-<translation id="8661288256654172117">Brave poskuša izpolniti vaše geslo na <ph name="APP_NAME"/>.</translation>
+<translation id="8661288256654172117">Crux poskuša izpolniti vaše geslo na <ph name="APP_NAME"/>.</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{Noben}=1{1 zavihek v tej napravi}one{# zavihek v tej napravi}two{# zavihka v tej napravi}few{# zavihki v tej napravi}other{# zavihkov v tej napravi}}</translation>
 <translation id="7569983096843329377">Črna</translation>
-<translation id="7570524564113479209">Posodobitev osebne izkaznice v Brave Denarnici</translation>
+<translation id="7570524564113479209">Posodobitev osebne izkaznice v Crux Denarnici</translation>
 <translation id="7570862164055912832">Kontrolne številke</translation>
 <translation id="2153725407532431107">Googlov način umetne inteligence</translation>
 <translation id="7575207903026901870">Gumb za odstranitev predloga, pritisnite Enter za odstranitev tega predloga</translation>
@@ -3880,7 +3880,7 @@ Dodatne podrobnosti:
 <translation id="7584287158780898016">Omogočanje opozoril o spremljanju cen</translation>
 <translation id="7586676035079382730">Obvestila niso dovoljena</translation>
 <translation id="7588707273764747927">Transfer</translation>
-<translation id="8492508688553753267">V računu Brave je morda <ph name="BEGIN_LINK_GAA"/>dejavnost v aplikacijah Gemini<ph name="END_LINK_GAA"/></translation>
+<translation id="8492508688553753267">V računu Crux je morda <ph name="BEGIN_LINK_GAA"/>dejavnost v aplikacijah Gemini<ph name="END_LINK_GAA"/></translation>
 <translation id="7591288787774558753">Želite deliti zaupno vsebino?</translation>
 <translation id="7591636454931265313"><ph name="EMBEDDED_URL"/> želi uporabljati piškotke in podatke spletnih mest na <ph name="TOP_LEVEL_URL"/></translation>
 <translation id="7592362899630581445">Strežnikovo potrdilo krši omejitve imen.</translation>
@@ -3890,7 +3890,7 @@ Dodatne podrobnosti:
 <translation id="7599089013883397081">Časovna omejitev za prenos je potekla</translation>
 <translation id="2437899040928812010">Vprašajte Crux o tej strani</translation>
 <translation id="7606123685356405076">Modeli Geminija 3</translation>
-<translation id="760632772920590778">Shranite vozilo v Brave Denarnico</translation>
+<translation id="760632772920590778">Shranite vozilo v Crux Denarnico</translation>
 <translation id="7610193165460212391">Vrednost je zunaj obsega <ph name="VALUE"/>.</translation>
 <translation id="761261689936461781">Debelo</translation>
 <translation id="7613889955535752492">Veljavnost do: <ph name="EXPIRATION_MONTH"/>/<ph name="EXPIRATION_YEAR"/></translation>
@@ -3912,13 +3912,13 @@ Dodatne podrobnosti:
 <translation id="4982082907016489032">Želite kreditno kartico odstraniti iz Cruxa?</translation>
 <translation id="7637586430889951925">{COUNT,plural, =0{Nič}=1{1 geslo v računu (za <ph name="DOMAIN_LIST"/>)}one{# geslo v računu (za <ph name="DOMAIN_LIST"/>)}two{# gesli v računu (za <ph name="DOMAIN_LIST"/>)}few{# gesla v računu (za <ph name="DOMAIN_LIST"/>)}other{# gesel v računu (za <ph name="DOMAIN_LIST"/>)}}</translation>
 <translation id="7638605456503525968">Serijska vrata</translation>
-<translation id="7644100755247241229">Pošljite Pix prijateljem in podjetjem z Brave Denarnico</translation>
+<translation id="7644100755247241229">Pošljite Pix prijateljem in podjetjem z Crux Denarnico</translation>
 <translation id="7040150532019601592">Geslo, ki ste ga pravkar uporabili, je bilo najdeno v podatkovni kršitvi. Googlov upravitelj gesel priporoča, da geslo spremenite takoj.</translation>
 <translation id="7647206758853451655">Kakovost tiskanja</translation>
 <translation id="7648133459447652947">Če želite prikazati kazalec, preklopiti med aplikacijami, znova naložiti stran ali se vrniti nazaj</translation>
 <translation id="764847582138410250">Optično preberite za prijavo s telefonom</translation>
 <translation id="7648527891719919697">To spletno mesto bo ostalo blokirano, ker je v <ph name="BEGIN_ANDROID_SETTINGS_LINK"/>nastavitvah za Android<ph name="END_ANDROID_SETTINGS_LINK"/> vklopljena dodatna zaščita. <ph name="BEGIN_LEARN_MORE_LINK"/>Več o tem opozorilu<ph name="END_LEARN_MORE_LINK"/></translation>
-<translation id="7648900539798595789">Shranite številko rednega potnika v Brave Denarnico</translation>
+<translation id="7648900539798595789">Shranite številko rednega potnika v Crux Denarnico</translation>
 <translation id="7648992873808071793">Shranjevanje datotek v tej napravi</translation>
 <translation id="7649070708921625228">Pomoč</translation>
 <translation id="7650141368285545431">Uporabi ključ za dostop iz druge naprave</translation>
@@ -4007,7 +4007,7 @@ Dodatne podrobnosti:
 <translation id="7773005668374414287">V istem vrstnem redu s tiskom na zgornji strani</translation>
 <translation id="7779418012194492374">Umik dostopa za napravo <ph name="DEVICE_NAME"/></translation>
 <translation id="7781829728241885113">Včeraj</translation>
-<translation id="7782228658217918863">Shranite osebno izkaznico v Brave Denarnico</translation>
+<translation id="7782228658217918863">Shranite osebno izkaznico v Crux Denarnico</translation>
 <translation id="7782465647372057580">Podatki o računu so šifrirani in ostanejo zasebni</translation>
 <translation id="7785471469930192436">Oglejte si navodila iskalnika za brisanje zgodovine iskanja, če so na voljo.</translation>
 <translation id="7785790577395078482">s tem tabličnim računalnikom</translation>
@@ -4170,7 +4170,7 @@ Dodatne podrobnosti:
 <translation id="880462013002041973">Hitro ustvarjanje nove Crux Preglednice</translation>
 <translation id="8075898834294118863">Upravljanje nastavitev spletnega mesta</translation>
 <translation id="8076492880354921740">Zavihki</translation>
-<translation id="546884209099464360">V računu Brave so morda druge vrste zgodovine brskanja na <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, kot je <ph name="BEGIN_LINK_GAA"/>dejavnost v aplikacijah Gemini<ph name="END_LINK_GAA"/></translation>
+<translation id="546884209099464360">V računu Crux so morda druge vrste zgodovine brskanja na <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, kot je <ph name="BEGIN_LINK_GAA"/>dejavnost v aplikacijah Gemini<ph name="END_LINK_GAA"/></translation>
 <translation id="8077465698530018904">Odstranitev izbrane regije</translation>
 <translation id="8077669823243888800">Kitajska kuverta št. 8</translation>
 <translation id="8078006011486731853">{0,plural, =1{Želite naložiti zaupno datoteko?}one{Želite naložiti zaupne datoteke?}two{Želite naložiti zaupne datoteke?}few{Želite naložiti zaupne datoteke?}other{Želite naložiti zaupne datoteke?}}</translation>
@@ -4219,7 +4219,7 @@ Dodatne podrobnosti:
 <translation id="8155253549374198915">Zadnji odprti zavihki</translation>
 <translation id="978770609792736127">Crux ima vgrajene varnostne funkcije, ki vas ščitijo med brskanjem, na primer Crux Varno brskanje, ki je na spletnem mestu, ki ste ga poskušali obiskati, <ph name="BEGIN_LINK"/>nedavno odkrilo zlonamerno programsko opremo<ph name="END_LINK"/>.</translation>
 <translation id="8161095570253161196">Nadaljuj brskanje</translation>
-<translation id="8163468049564974856">Vklopite samodejno izpolnjevanje za varno zaključevanje spletnih plačil. Podatki o kartici so šifrirani v Brave Denarnici.</translation>
+<translation id="8163468049564974856">Vklopite samodejno izpolnjevanje za varno zaključevanje spletnih plačil. Podatki o kartici so šifrirani v Crux Denarnici.</translation>
 <translation id="8163866351304776260">Četverno luknjanje na levi</translation>
 <translation id="8164078261547504572">Želite prejemati e-poštna sporočila ob znižanju cen?</translation>
 <translation id="8169175551046720804">Ključev »<ph name="DATA_CONTROLS_KEYS"/>« ni mogoče nastaviti v istem slovarju</translation>
@@ -4239,7 +4239,7 @@ Dodatne podrobnosti:
 <translation id="8199437620497683918">Optical Disc (Glossy)</translation>
 <translation id="8202097416529803614">Povzetek naročila</translation>
 <translation id="8202370299023114387">Spor</translation>
-<translation id="912225951896594871">Podokno Iskanja Brave</translation>
+<translation id="5927072140642075206">Podokno Iskanja Crux</translation>
 <translation id="8208363704094329105">300 x 400 mm</translation>
 <translation id="8208629719488976364">Vsebina natisnjenih strani in podatki o tiskalniku so poslani v Google Cloud ali drugim ponudnikom v analizo. Lahko je na primer pregledana glede tega, ali vsebuje občutljive podatke, in shranjena glede na pravilnike podjetja ter vidna vašemu skrbniku.</translation>
 <translation id="8210490490377416373">Izberite ime pravilnika</translation>
@@ -4287,7 +4287,7 @@ Dodatne podrobnosti:
 <translation id="8280630997017109758">Pladenj 11</translation>
 <translation id="8281886186245836920">Preskoči</translation>
 <translation id="8282292167096638950">Brisanje vozniškega dovoljenja</translation>
-<translation id="828282277746732142">Shranjevanje številke IBAN v Brave Denarnico</translation>
+<translation id="828282277746732142">Shranjevanje številke IBAN v Crux Denarnico</translation>
 <translation id="8282947398454257691">podatke o edinstvenem identifikatorju naprave</translation>
 <translation id="8283946103133796868">Izračunaj moje uteženo povprečno oceno</translation>
 <translation id="8927468025532925340">Upravljajte Varno brskanje in drugo v Chromovih nastavitvah.</translation>
@@ -4306,7 +4306,7 @@ Dodatne podrobnosti:
 <translation id="8297545700510100061">Piškotke in druge podatke spletnega mesta uporabljamo, da si zapomnimo vaše podatke, na primer za prijavo ali osebno prilagajanje oglasov. Če želite upravljati piškotke za vsa spletna mesta, si oglejte <ph name="SETTINGS"/>.</translation>
 <translation id="8298115750975731693">Omrežje Wi-Fi, ki ga uporabljate (<ph name="WIFI_NAME"/>), morda zahteva, da obiščete <ph name="BEGIN_BOLD"/><ph name="LOGIN_URL"/><ph name="END_BOLD"/>.</translation>
 <translation id="8298399736867690281">Kartica je shranjena samo v napravi</translation>
-<translation id="8300302621078931927">Varno shranite osebno izkaznico v Brave Denarnico</translation>
+<translation id="8300302621078931927">Varno shranite osebno izkaznico v Crux Denarnico</translation>
 <translation id="8301894345671534559">Vnos kode</translation>
 <translation id="830342764194666561">Nastavitve spletnega mesta so spremenjene</translation>
 <translation id="830498451218851433">Prepogibanje na pol</translation>
@@ -4349,7 +4349,7 @@ Dodatne podrobnosti:
 <translation id="8371841335382565017">Prikaz seznama naprav za predvajanje</translation>
 <translation id="8371889962595521444">Korenska potrdila po meri</translation>
 <translation id="8374636051559112948">Se razlikuje</translation>
-<translation id="2790916299775928255">Stransko podokno Iskanja Brave</translation>
+<translation id="3330264575743871593">Stransko podokno Iskanja Crux</translation>
 <translation id="8377507422902936905">Naročila</translation>
 <translation id="837840316697671463">Če v napravi ne najdete datoteke, jo poiščite v storitvi <ph name="CLOUD_PROVIDER"/>.</translation>
 <translation id="8378714024927312812">Upravlja vaša organizacija</translation>
@@ -4359,7 +4359,7 @@ Dodatne podrobnosti:
 <translation id="8389532092404711541">Običajno <ph name="LOW_PRICE"/></translation>
 <translation id="8390725133630534698">Deljenje iz vira <ph name="ORIGIN_NAME"/> v navidezni računalnik <ph name="VM_NAME"/> je blokiral pravilnik skrbnika.</translation>
 <translation id="8392783408127179588">Vnovično nalaganje pravilnikov</translation>
-<translation id="8393948304336153065">Posodobitev vozniškega dovoljenja v Brave Denarnici</translation>
+<translation id="8393948304336153065">Posodobitev vozniškega dovoljenja v Crux Denarnici</translation>
 <translation id="8396522675989118466">To je <ph name="NUMBER_OF_DIGITS"/>-mestna koda na strani: <ph name="SIDE_OF_CARD"/></translation>
 <translation id="8398335999901363925">Plačilna sredstva, ki jih je mogoče izpolniti z dotikom, odprta pri polni višini.</translation>
 <translation id="8398446215576328011">Razveljavi uporabljene pravilnike</translation>
@@ -4525,7 +4525,7 @@ Dodatne podrobnosti:
 <translation id="8712637175834984815">Razumem</translation>
 <translation id="6804882040582411624">Crux je pravkar izdal opozorilo za spletno mesto, ki ste ga poskušali obiskati. Izpolnite enominutno anketo in nam pomagajte izboljšati ta opozorila.</translation>
 <translation id="8716983145825913456">Varno shranite vozilo</translation>
-<translation id="8717177139469452440">Varno shranite potni list v Brave Denarnico</translation>
+<translation id="8717177139469452440">Varno shranite potni list v Crux Denarnico</translation>
 <translation id="8718314106902482036">Plačilo ni končano</translation>
 <translation id="8719263113926255150"><ph name="ENTITY"/>, <ph name="DESCRIPTION"/>, predlog iskanja</translation>
 <translation id="8719528812645237045">Večkratno luknjanje zgoraj</translation>
@@ -4566,7 +4566,7 @@ Dodatne podrobnosti:
 <translation id="8776789089819232268">Vsa vaša naročila</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">Ko pošljete zahtevo za izboljšano samodejno izpolnjevanje, se vaši podatki o uporabi, zahteve in podrobnosti strani delijo z Googlom zaradi izboljšanja samodejnega izpolnjevanja</translation>
-<translation id="514805123051954646">Gumb za prevajanje strani, aktivirajte, če želite to stran prevesti z Brave Prevajalnikom</translation>
+<translation id="7291863172924635051">Gumb za prevajanje strani, aktivirajte, če želite to stran prevesti z Crux Prevajalnikom</translation>
 <translation id="8790007591277257123">&amp;Uveljavi izbris</translation>
 <translation id="8790668801880409584">Shranjevanje in izpolnjevanje podatkov o potovanju</translation>
 <translation id="8792272652220298572">Plastic (Glossy)</translation>
@@ -4624,7 +4624,7 @@ Dodatne podrobnosti:
 <translation id="888169490072887292">Poišči družinam prijazne restavracije z otroškimi meniji</translation>
 <translation id="8883863364960302898">Mapa za Google Drive</translation>
 <translation id="8884537526797090108">Zaupne vsebine ni mogoče posneti</translation>
-<translation id="8889525327610245418">Varno posodobite vozniško dovoljenje v Brave Denarnici</translation>
+<translation id="8889525327610245418">Varno posodobite vozniško dovoljenje v Crux Denarnici</translation>
 <translation id="8890516388109605451">Viri</translation>
 <translation id="8891031436559779793">Če se bo cena znižala na katerem koli spletnem mestu, boste prejeli obvestilo.</translation>
 <translation id="8891727572606052622">Neveljaven način strežnika proxy.</translation>
@@ -4794,7 +4794,7 @@ Dodatne podrobnosti:
 <translation id="3098241273721250508">Upravljanje plačil in podatkov o kreditnih karticah v nastavitvah v Chromu</translation>
 <translation id="9179766227052716237">Organizacija sporoča: »<ph name="CUSTOM_MESSAGE"/>«</translation>
 <translation id="9179907736442194268">Prejmite e-poštna opozorila, če se cena zniža na katerem koli spletnem mestu.</translation>
-<translation id="9183302530794969518">Brave Dokumenti</translation>
+<translation id="9183302530794969518">Crux Dokumenti</translation>
 <translation id="9183425211371246419">Spletno mesto <ph name="HOST_NAME"/> uporablja nepodprt protokol.</translation>
 <translation id="918454845714257218">Preverite kodo tukaj: <ph name="SIDE_OF_CARD"/>, nato poskusite znova.</translation>
 <translation id="6899018320627979903">Gumb za nastavite Chroma kot privzeti brskalnik, aktivirajte, če želite nastaviti Crux kot privzeti brskalnik sistema</translation>
@@ -4836,13 +4836,13 @@ Dodatne podrobnosti:
 <translation id="859960617734630289"><ph name="CREATE_GOOGLE_SITE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, pritisnite tabulatorko, nato Enter, če želite hitro ustvariti novo spletno mesto v Crux Spletnih mestih</translation>
 <translation id="949026252328034572">Toliko članov se je pridružilo skupini zavihkov »<ph name="GROUP_NAME"/>«: <ph name="MEMBER_COUNT"/></translation>
 <translation id="949314938206378263">Prosil(-a) si za dovoljenje za obisk tega spletnega mesta. Starš lahko odgovori v storitvi Family Link.</translation>
-<translation id="949484466204182817">Dodajte številko za pritožbo v Brave Denarnico</translation>
+<translation id="949484466204182817">Dodajte številko za pritožbo v Crux Denarnico</translation>
 <translation id="950533895669718124">preberete več o tej funkciji v nastavitvah</translation>
 <translation id="950736567201356821">Trojno luknjanje zgoraj</translation>
 <translation id="824628489823658384">Ključ za dostop • Googlov upravitelj gesel</translation>
 <translation id="952165179818196872">Dodajte ponudnika <ph name="PROVIDER"/>, če želite plačati brez preklapljanja aplikacij</translation>
 <translation id="955429569736351433">Navidezna resničnost je dovoljena</translation>
-<translation id="5304496750543377984">Ta pravilnik lahko onemogočite v <ph name="BEGIN_LINK"/>nastavitvah sinhronizacije za Brave<ph name="END_LINK"/>.</translation>
+<translation id="6704202444804262781">Ta pravilnik lahko onemogočite v <ph name="BEGIN_LINK"/>nastavitvah sinhronizacije za Crux<ph name="END_LINK"/>.</translation>
 <translation id="95721182352849470">Rumena 2</translation>
 <translation id="958952958906914932">Več zavihkov iz drugih naprav</translation>
 <translation id="961372935451193190">Zavihki in datoteke</translation>
@@ -4851,7 +4851,7 @@ Dodatne podrobnosti:
 <translation id="961930410699694996">Lokacija je tokrat dovoljena</translation>
 <translation id="962484866189421427">Ta vsebina lahko poskusi namestiti zavajajoče aplikacije, ki se izdajajo za kaj drugega ali zbirajo podatke, s katerimi vas je mogoče spremljati. <ph name="BEGIN_LINK"/>Vseeno pokaži<ph name="END_LINK"/></translation>
 <translation id="3964495712839163339">Crux na podlagi zakonodaje na vašem območju zahteva, da izberete privzeti iskalnik. Ti iskalniki so priljubljeni na vašem območju in so prikazani v naključnem vrstnem redu.</translation>
-<translation id="963988220224168636">Varno dodajte številko za pritožbo v Brave Denarnico</translation>
+<translation id="963988220224168636">Varno dodajte številko za pritožbo v Crux Denarnico</translation>
 <translation id="964050462028070434">Upravljanje gesel in ključev za dostop …</translation>
 <translation id="964681140808832181">Da, želim preklicati</translation>
 <translation id="969892804517981540">Uradna različica</translation>
@@ -4862,7 +4862,7 @@ Dodatne podrobnosti:
 <translation id="6993972153684926394">Samodejno izpolnjevanje te kartice za nakupe v Cruxu, ko je shranjena v Crux Denarnici</translation>
 <translation id="979107176848483472">Vaš brskalnik in profil upravlja <ph name="DOMAIN"/></translation>
 <translation id="981121421437150478">Brez povezave</translation>
-<translation id="98237783946365638">Varno shranite osebno izkaznico v Brave Denarnico</translation>
+<translation id="98237783946365638">Varno shranite osebno izkaznico v Crux Denarnico</translation>
 <translation id="983587187183716432">Gumb za <ph name="AI_ENGINE_NAME"/>, pritisnite Enter, če želite vprašati <ph name="AI_ENGINE_NAME"/></translation>
 <translation id="984275831282074731">Plačilna sredstva</translation>
 <translation id="984950103108016064">Od: <ph name="EMAIL"/></translation>

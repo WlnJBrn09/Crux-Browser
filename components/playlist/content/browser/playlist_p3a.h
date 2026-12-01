@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_P3A_H_
-#define BRAVE_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_P3A_H_
+#ifndef CRUX_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_P3A_H_
+#define CRUX_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_P3A_H_
 
 #include "base/memory/raw_ptr.h"
 #include "base/time/time.h"
@@ -16,13 +16,13 @@ class PrefService;
 namespace playlist {
 
 inline constexpr char kLastUsageTimeHistogramName[] =
-    "Brave.Playlist.LastUsageTime";
+    "Crux.Playlist.LastUsageTime";
 inline constexpr char kFirstTimeOffsetHistogramName[] =
-    "Brave.Playlist.FirstTimeOffset";
+    "Crux.Playlist.FirstTimeOffset";
 inline constexpr char kUsageDaysInWeekHistogramName[] =
-    "Brave.Playlist.UsageDaysInWeek";
+    "Crux.Playlist.UsageDaysInWeek";
 inline constexpr char kNewUserReturningHistogramName[] =
-    "Brave.Playlist.NewUserReturning";
+    "Crux.Playlist.NewUserReturning";
 
 // Manages P3A metrics for playlist
 class PlaylistP3A {
@@ -47,4 +47,4 @@ class PlaylistP3A {
 
 }  // namespace playlist
 
-#endif  // BRAVE_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_P3A_H_
+#endif  // CRUX_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_P3A_H_

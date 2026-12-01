@@ -83,7 +83,7 @@
 <translation id="1143142264369994168">الموقّع على الشهادات</translation>
 <translation id="1149617035358809955">يجب إثبات هويتك لملء معلومات الدفع.</translation>
 <translation id="1150979032973867961">هذا الخادم لم يتمكن من إثبات أن ذلك <ph name="DOMAIN"/>؛ بل إنه شهادة أمان غير موثقة من خلال نظام تشغيل الكمبيوتر. وربما يكون السبب في ذلك خطأ في التكوين أو مهاجمًا يعترض الاتصال.</translation>
-<translation id="1151858212483238980">‏يمكنك تلقائيًا ملء بيانات البطاقات المحفوظة في "محفظة Brave"</translation>
+<translation id="1151858212483238980">‏يمكنك تلقائيًا ملء بيانات البطاقات المحفوظة في "محفظة Crux"</translation>
 <translation id="1151972924205500581">كلمة المرور مطلوبة</translation>
 <translation id="1156303062776767266">يتمّ عرض ملف محلي أو مشترك.</translation>
 <translation id="1158211211994409885">أغلق <ph name="HOST_NAME"/> الاتصال على نحو غير متوقع.</translation>
@@ -120,7 +120,7 @@
 <translation id="1201402288615127009">التالي</translation>
 <translation id="1201895884277373915">المزيد من هذا الموقع</translation>
 <translation id="1204184165594298176">{0,plural, =1{تم حظر نسخ الملف}zero{تم حظر نسخ <ph name="FILE_COUNT"/> ملف}two{تم حظر نسخ ملفَين (<ph name="FILE_COUNT"/>)}few{تم حظر نسخ <ph name="FILE_COUNT"/> ملفات}many{تم حظر نسخ <ph name="FILE_COUNT"/> ملفًا}other{تم حظر نسخ <ph name="FILE_COUNT"/> ملف}}</translation>
-<translation id="1205344127823614428">‏يمكنك تلقائيًا ملء بيانات البطاقات المحفوظة في "محفظة Brave".</translation>
+<translation id="1205344127823614428">‏يمكنك تلقائيًا ملء بيانات البطاقات المحفوظة في "محفظة Crux".</translation>
 <translation id="1206967143813997005">توقيع أوَّلي سيئ</translation>
 <translation id="1209206284964581585">إخفاء الآن</translation>
 <translation id="121201262018556460">لقد حاولت الوصول إلى <ph name="DOMAIN"/>، ولكن الخادم قدّم شهادة تحتوي على مفتاح ضعيف. ربما قام أحد المهاجمين باختراق المفتاح الخاص، ولا يكون الخادم هو الخادم الذي تتوقعه (قد تكون على اتصال بأحد المهاجمين).</translation>
@@ -193,7 +193,7 @@
 <translation id="1323433172918577554">إظهار مزيد من الأقسام</translation>
 <translation id="1326962902431997202">نص مشطوب</translation>
 <translation id="1330449323196174374">الطي على شكل بوابة يسارًا</translation>
-<translation id="1330952240988133220">‏حفظ رقم الإنصاف (Redress number) بأمان في "محفظة Brave"</translation>
+<translation id="1330952240988133220">‏حفظ رقم الإنصاف (Redress number) بأمان في "محفظة Crux"</translation>
 <translation id="133173645041092770">إغلاق الموقع الإلكتروني</translation>
 <translation id="7490780823719296122">‏تشغيل لعبة الديناصور في Crux</translation>
 <translation id="1333989956347591814">قد يظل <ph name="BEGIN_EMPHASIS"/>نشاطك مرئيًا<ph name="END_EMPHASIS"/> للجهات التالية:
@@ -234,7 +234,7 @@
 <translation id="1392813880755413602">‏عرض تقديمي من OpenDocument</translation>
 <translation id="139305205187523129">لم يرسل <ph name="HOST_NAME"/> أي بيانات.</translation>
 <translation id="3712921739204033421">‏يتضمّن هذا الموقع الإلكتروني مهاجمِين قد يتمكّنون من خداعك لتثبيت برامج معيَّنة أو الكشف عن بيانات، مثل كلمات المرور أو رقم الهاتف أو أرقام بطاقات الائتمان. وينصح Crux بشدّة بالرجوع إلى وضع الأمان. <ph name="BEGIN_LEARN_MORE_LINK"/>مزيد من المعلومات حول هذا التحذير<ph name="END_LEARN_MORE_LINK"/></translation>
-<translation id="1397342126322860141">‏إضافة بطاقة التعريف بأمان إلى "محفظة Brave"</translation>
+<translation id="1397342126322860141">‏إضافة بطاقة التعريف بأمان إلى "محفظة Crux"</translation>
 <translation id="1398743098754840707">إنّ المواقع الإلكترونية المُضافة هنا لن تتم الإشارة إليها في الردود، حتى إذا كانت علامة التبويب مفتوحة. وإذا كان الموقع الإلكتروني المضاف مستخدَمًا حاليًا في سلسلة محادثات، قد يستغرق الأمر ما يصل إلى 30 دقيقة حتى تتوقف سلسلة المحادثات عن الإشارة إليه.</translation>
 <translation id="1403359480263156644">تم تعديل اسم حامل البطاقة</translation>
 <translation id="1405567553485452995">أخضر فاتح</translation>
@@ -248,7 +248,7 @@
 <translation id="1410306713026702438">‫<ph name="SUGGESTION_TITLE"/>،<ph name="SUGGESTION_DESCRIPTION"/>، <ph name="SUGGESTION_TYPE"/>، وهذا العنصر رقم <ph name="MATCH_POSITION"/> من إجمالي <ph name="NUM_MATCHES_IN_GROUP"/> في المجموعة "<ph name="GROUP_HEADER"/>"</translation>
 <translation id="5565716707643679513">‏لن يتمكّن مستخدمو هذا الجهاز الآخرون من الاطّلاع على نشاطك، لذا يمكنك التصفُّح بخصوصية تامة. ولن تتغيّر طريقة جمع البيانات، سواء من المواقع الإلكترونية التي تزورها أو من الخدمات التي تستخدمها هذه المواقع، بما في ذلك Crux. ولكن سيتم حفظ عمليات التنزيل والإشارات المرجعية وعناصر قائمة القراءة.</translation>
 <translation id="1410941016594047814">ظرف دعوة</translation>
-<translation id="1413235258620101697">‏سيتم تشفير رمز التحقق من هذه البطاقة (CVC) وحفظه في "محفظة Brave" للدفع بشكل أسرع.</translation>
+<translation id="1413235258620101697">‏سيتم تشفير رمز التحقق من هذه البطاقة (CVC) وحفظه في "محفظة Crux" للدفع بشكل أسرع.</translation>
 <translation id="1413809658975081374">خطأ في الخصوصية</translation>
 <translation id="6006692928813519684">‏زر إدارة عمليات التنزيل في Crux: انقر على هذا الزر لإدارة الملفات التي تم تنزيلها في Crux.</translation>
 <translation id="8391202476140680728">‏قد يتم استخدام طريقة الدفع التلقائي المحفوظة في إجراء عملية الدفع هذه. لإيقاف الدفع باستخدام المَحافظ الإلكترونية في Crux، يُرجى الانتقال إلى <ph name="BEGIN_LINK1"/>إعدادات الدفع<ph name="END_LINK1"/></translation>
@@ -259,7 +259,7 @@
 <translation id="1422930527989633628">السماح للموقع الإلكتروني بالعثور على الأجهزة المجاورة التي تتضمّن بلوتوث</translation>
 <translation id="142559998533702194">تعذَّر تحميل الملف</translation>
 <translation id="1426410128494586442">نعم</translation>
-<translation id="1899961398372446111">‏يحاول متصفِّح Brave عرض المعلومات الحساسة</translation>
+<translation id="1899961398372446111">‏يحاول متصفِّح Crux عرض المعلومات الحساسة</translation>
 <translation id="1428146450423315676">المكدِّس 7</translation>
 <translation id="142858679511221695">مستخدم السحابة الإلكترونية</translation>
 <translation id="1429080515485835353">شريط لاصق ذاتي</translation>
@@ -275,7 +275,7 @@
 <translation id="1445896388055045436">يتيح هذا الإعداد عرض المكافآت والمزايا المتاحة للبطاقة عند الدفع. تنطبق أحكام جهة إصدار البطاقة.</translation>
 <translation id="1447067628680007684">(x86_64)</translation>
 <translation id="1448166547804028941">لا يمكن ضبط المفاتيح "<ph name="DATA_CONTROLS_FIRST_KEY_SET"/>" في القاموس ذاته مثل مفاتيح "<ph name="DATA_CONTROLS_SECOND_KEY_SET"/>".</translation>
-<translation id="1449251255954293933">‏حفظ رقم التعويض في "محفظة Brave"</translation>
+<translation id="1449251255954293933">‏حفظ رقم التعويض في "محفظة Crux"</translation>
 <translation id="1455413310270022028">ممحاة</translation>
 <translation id="1456749217800922313">رمز التحقّق</translation>
 <translation id="1457992721081300557">{NUM_REVIEWS,plural, =0{ما مِن مراجعات لعرضها}=1{عرض مراجعة واحدة}two{عرض كل المراجعات البالغ عددها #}few{عرض كل المراجعات البالغ عددها #}many{عرض كل المراجعات البالغ عددها #}other{عرض كل المراجعات البالغ عددها #}}</translation>
@@ -367,7 +367,7 @@
 <translation id="1611854593425834707">إغلاق قائمة أجهزة البث</translation>
 <translation id="1615178538289490617">إلغاء إذن الوصول إلى <ph name="PORT_NAME"/></translation>
 <translation id="1615402009686901181">تحظر سياسة المشرف إمكانية تصوير الشاشة عند عرض محتوى سري.</translation>
-<translation id="5716510827141729993">‏طرح سؤال على "بحث Brave" حول هذه الصفحة</translation>
+<translation id="3898332460588192060">‏طرح سؤال على "بحث Crux" حول هذه الصفحة</translation>
 <translation id="1619007254056372606">إدارة بيانات الموقع الإلكتروني على الجهاز فقط</translation>
 <translation id="1619648179761984213">تمت إزالة علامة تبويب من قِبل "<ph name="USER_DISPLAY_NAME"/>"</translation>
 <translation id="1620510694547887537">الكاميرا</translation>
@@ -411,7 +411,7 @@
 <translation id="1683083957814090281">تعديل معلومات المركبة بأمان</translation>
 <translation id="168693727862418163">تعذّر التحقُّق من قيمة السياسة هذه وفقًا لمخططها وسيتم تجاهلها.</translation>
 <translation id="168841957122794586">تحتوي شهادة الخادم على مفتاح ترميز ضعيف.</translation>
-<translation id="1688718429648938412">‏حفظ بطاقة الولاء في "محفظة Brave"</translation>
+<translation id="1688718429648938412">‏حفظ بطاقة الولاء في "محفظة Crux"</translation>
 <translation id="1689333818294560261">اللقب</translation>
 <translation id="7941287604309580824">‏يمكنك الآن استخدام العناوين المحفوظة في حسابك على Crux.</translation>
 <translation id="1700542542921501212">يمكنك استخدام <ph name="SEARCH_ENGINE_NAME"/> للبحث على الويب.</translation>
@@ -424,7 +424,7 @@
 <translation id="1711234383449478798">تم تجاهل السياسة بسبب عدم ضبط <ph name="POLICY_NAME"/> على <ph name="VALUE"/>.</translation>
 <translation id="1712552549805331520">يريد <ph name="URL"/> تخزين بيانات على جهاز الكمبيوتر المحلي بشكل دائم.</translation>
 <translation id="1713628304598226412">الدُرج 2</translation>
-<translation id="1714807406136741351">‏يمكنك التغيير من وضع التصفُّح إلى وضع "نماذج Brave" لاستخدام السهم المتّجه لليسار أو اليمين لمراجعة التغييرات في الأسعار على الرسم البياني.</translation>
+<translation id="1714807406136741351">‏يمكنك التغيير من وضع التصفُّح إلى وضع "نماذج Crux" لاستخدام السهم المتّجه لليسار أو اليمين لمراجعة التغييرات في الأسعار على الرسم البياني.</translation>
 <translation id="1717218214683051432">أجهزة استشعار الحركة</translation>
 <translation id="1717494416764505390">صندوق البريد الإلكتروني 3</translation>
 <translation id="1719434663396780149">ميزة "إشعارات بانخفاض الأسعار" مفعَّلة. يمكنك إيقافها من خلال <ph name="BEGIN_LINK"/><ph name="NOTIFICATION_SETTINGS"/><ph name="END_LINK"/>.</translation>
@@ -440,7 +440,7 @@
 <translation id="173080396488393970">لا يتم دعم هذا النوع من البطاقات</translation>
 <translation id="1731563515262205847">ML-DSA-65</translation>
 <translation id="1732445923934584865">طلب الموافقة شخصيًا بدلاً من ذلك</translation>
-<translation id="1732796940245838248">‏ما رأيك في تعديل رقم الإنصاف في "محفظة Brave"؟</translation>
+<translation id="1732796940245838248">‏ما رأيك في تعديل رقم الإنصاف في "محفظة Crux"؟</translation>
 <translation id="1733064249834771892">الخطوط</translation>
 <translation id="1733762317901693627">إنّ المواقع الإلكترونية التي تكون آمنة في العادة قد تتعرض أحيانًا للاختراق من قِبل المهاجمين. يُرجى عدم الانتقال إلى <ph name="BEGIN_LINK"/>هذا الموقع الإلكتروني غير الآمن<ph name="END_LINK"/> إلا بعد التأكُّد من معرفة مخاطر ذلك.</translation>
 <translation id="1734864079702812349">Amex</translation>
@@ -483,12 +483,12 @@
 <translation id="180757923930449935">(في وضع المحاكاة لنظام 64 بت)</translation>
 <translation id="180991881384371158">‏يظهر رمز التحقّق من البطاقة (CVC) في الجهة الخلفية من بطاقتك. إنّه الرمز المكوّن من آخر 3 أرقام في أعلى يمين مربع التوقيع.</translation>
 <translation id="1810391395243432441">حماية كلمات المرور باستخدام ميزة "قفل الشاشة"</translation>
-<translation id="7568195494933907255">‏يمكنك الدفع بسرعة أكبر في حال حفظ معلومات بطاقة الدفع في متصفّح Brave على جهازك.</translation>
+<translation id="7568195494933907255">‏يمكنك الدفع بسرعة أكبر في حال حفظ معلومات بطاقة الدفع في متصفّح Crux على جهازك.</translation>
 <translation id="1812527064848182527">معالم</translation>
 <translation id="18139523105317219">‏اسم جهة تبادل البيانات الإلكتروني (EDI)</translation>
 <translation id="1816436748874040213">السماح بطلب الانتقال للأعلى أو للأسفل في محتوى علامات التبويب التي تمّت مشاركتها وتكبيره أو تصغيره</translation>
 <translation id="1816707915923025275">‏أدخِل ‎@history للبحث في سجلّ التصفّح</translation>
-<translation id="1816771466809215784">‏لملء اسم حامل هذه البطاقة تلقائيًا عند الدفع، يجب حفظه في "محفظة Brave"</translation>
+<translation id="1816771466809215784">‏لملء اسم حامل هذه البطاقة تلقائيًا عند الدفع، يجب حفظه في "محفظة Crux"</translation>
 <translation id="6170014364874548690">‏الدور: نصيحة لاستخدام Crux، تصنيف تسهيل الاستخدام: <ph name="CHROME_TIP"/></translation>
 <translation id="182139138257690338">عمليات التنزيل التلقائية</translation>
 <translation id="1821930232296380041">طلب غير صالح، أو معلمات طلب غير صالحة</translation>
@@ -496,7 +496,7 @@
 <translation id="1823768272150895732">الخطّ</translation>
 <translation id="1824402189105105503">اللفافة الثامنة</translation>
 <translation id="1826516787628120939">حساب شيكات</translation>
-<translation id="1829026591231985685">‏حفظ المعلومات في "محفظة Brave" من خلال الإعدادات</translation>
+<translation id="1829026591231985685">‏حفظ المعلومات في "محفظة Crux" من خلال الإعدادات</translation>
 <translation id="1832474362231610822">‏تم حفظ الصورة في OneDrive</translation>
 <translation id="1832730227369924598">مزامنة سطح المكتب</translation>
 <translation id="1837606605602726453">يتم تجاهُل درجة المخاطرة والفئات لأنّ المشرف سمح بالإضافة أو حظرَها بشكل صريح.</translation>
@@ -534,7 +534,7 @@
 <translation id="1902576642799138955">فترة الصلاحية</translation>
 <translation id="1908217026282415406">استخدام الكاميرا وتحريكها</translation>
 <translation id="1908690643053136980">لا يسمح المشرف باستخدام <ph name="PERMISSION"/> لهذا الموقع الإلكتروني</translation>
-<translation id="1912750443952232242">‏يجب حفظ بطاقة التعريف في "محفظة Brave"</translation>
+<translation id="1912750443952232242">‏يجب حفظ بطاقة التعريف في "محفظة Crux"</translation>
 <translation id="1913037223029790376">‏يمكنك استخدام رمز التحقُّق من البطاقة (CVC) لهذه البطاقة الافتراضية.</translation>
 <translation id="191374271204266022">‏نسخ بتنسيق JSON</translation>
 <translation id="1914326953223720820">خدمة "فك الضغط"</translation>
@@ -576,7 +576,7 @@
 <translation id="1978555033938440688">إصدار البرامج الثابتة</translation>
 <translation id="1979156660928743046">معلومات الوسائط</translation>
 <translation id="1980625250417123895">أريد تبادل الأفكار معي</translation>
-<translation id="8152900367508796729">‏يتم إرسال عمليات البحث وأفضل النتائج ومحتوى الصفحات إلى Brave. ولن يستخدم المراجعون هذه المعلومات لتحسين الذكاء الاصطناعي. وقد تغيّر مؤسستك هذه الإعدادات في أي وقت.</translation>
+<translation id="8152900367508796729">‏يتم إرسال عمليات البحث وأفضل النتائج ومحتوى الصفحات إلى Crux. ولن يستخدم المراجعون هذه المعلومات لتحسين الذكاء الاصطناعي. وقد تغيّر مؤسستك هذه الإعدادات في أي وقت.</translation>
 <translation id="1988881251331415125">إذا تم التأكُد من عدم ورود أخطاء إملائية، يُرجى <ph name="BEGIN_LINK"/>محاولة تشغيل بيانات التشخيص لمشاكل الاتصال<ph name="END_LINK"/>.</translation>
 <translation id="1991370806334788445">ننصحك بالسماح باستخدام ملفات تعريف الارتباط الخارجية. هذا يعني حصولك على مستوى حماية أقل خلال التصفّح، غير أن ميزات الموقع الإلكتروني ستعمل غالبًا على النحو المتوقّع.</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -659,7 +659,7 @@
 <translation id="6784184792058110227">‏تم تجاهل السياسة لأنّ "إدارة السحابة الإلكترونية في متصفِّح Crux" غير مفعَّلة.</translation>
 <translation id="2122214041802369259">السعر مرتفع</translation>
 <translation id="2122719317867821810">تعمل هذه السياسة على النحو المنشود، غير أنّ قيمة مُحدّدة في مكان آخر تم إلغاؤها بسبب تعارضها مع هذه السياسة.</translation>
-<translation id="2124081665399116863">‏ما رأيك في تعديل بيانات المركبة في "محفظة Brave"؟</translation>
+<translation id="2124081665399116863">‏ما رأيك في تعديل بيانات المركبة في "محفظة Crux"؟</translation>
 <translation id="2126374524350484896">‏التطبيق الذي أنشأ مستند PDF:</translation>
 <translation id="2127090458081644412">تم حفظ كلمة المرور على هذا الجهاز</translation>
 <translation id="2127747486437921899">مائل</translation>
@@ -761,7 +761,7 @@
 <translation id="2268044343513325586">تحسين</translation>
 <translation id="2268966938956566076">بدء التحميل بعد <ph name="MINUTES"/> دقيقة</translation>
 <translation id="2270484714375784793">رقم الهاتف</translation>
-<translation id="2274179746480077483">‏يمكنك ملء المعلومات تلقائيًا من تطبيقات مثل Gmail و"صور Brave". تستنِد هذه الميزة إلى "الذكاء المخصّص".</translation>
+<translation id="2274179746480077483">‏يمكنك ملء المعلومات تلقائيًا من تطبيقات مثل Gmail و"صور Crux". تستنِد هذه الميزة إلى "الذكاء المخصّص".</translation>
 <translation id="2276057643614339130">قاعدة الطباعة</translation>
 <translation id="2277103315734023688">الانتقال إلى الأمام</translation>
 <translation id="2277753418458118549">إظهار تفاصيل الاتصال</translation>
@@ -788,13 +788,13 @@
 <translation id="2310789833878085574">حفظ بيانات البطاقة وملؤها تلقائيًا</translation>
 <translation id="2316087952091171402">أقل من <ph name="UPPER_ESTIMATE"/>. قد يتم تحميل بعض المواقع بشكل أبطأ عند زيارتها في المرة القادمة.</translation>
 <translation id="2316090909467242775">يُرجى تجربة استخدام كلمة مرور الاسترداد هذه</translation>
-<translation id="2316159751672436664">‏تخصيص أدوات تسهيل الاستخدام في إعدادات نظام التشغيل Brave</translation>
+<translation id="2316159751672436664">‏تخصيص أدوات تسهيل الاستخدام في إعدادات نظام التشغيل Crux</translation>
 <translation id="2317259163369394535">يتطلَّب <ph name="DOMAIN"/> اسم مستخدم وكلمة مرور.</translation>
 <translation id="2318594867107319532">الطابع الزمني لآخر تعديل لهذه السياسة:</translation>
 <translation id="2321291402658100099">إدارة المعلومات</translation>
 <translation id="2322254345061973671">{COUNT,plural, =1{نافذة واحدة}zero{‫# نافذة}two{نافذتان}few{‫# نوافذ}many{‫# نافذة}other{‫# نافذة}}</translation>
 <translation id="2325722389016720813">يُرجى الضغط على السهم المتجه للأعلى أو للأسفل لعرض قائمة الإكمال التلقائي، أو بدء الكتابة لإكمال النص تلقائيًا.</translation>
-<translation id="2326283484705860548">‏يمكنك الآن ملء المزيد من المعلومات تلقائيًا من "محفظة Brave"</translation>
+<translation id="2326283484705860548">‏يمكنك الآن ملء المزيد من المعلومات تلقائيًا من "محفظة Crux"</translation>
 <translation id="2326747055382936979">إدارة ميزة "الملء التلقائي المحسّن"</translation>
 <translation id="2328651992442742497">مسموح به (الإعداد التلقائي)</translation>
 <translation id="2330137317877982892">تنتهي صلاحية <ph name="CREDIT_CARD"/> في <ph name="EXPIRATION_DATE_ABBR"/></translation>
@@ -840,7 +840,7 @@
 <translation id="2396249848217231973">تراجع عن الحذ&amp;ف</translation>
 <translation id="7120899293711323815">‏تم حفظ رقم الحساب بصيغة IBAN هذا في حسابك على Crux لتتمكّن من استخدامه على مختلف خدمات Crux.</translation>
 <translation id="2400263725572336749">إضافة جواز سفر</translation>
-<translation id="2400271059665846158">‏إدارة بطاقات الولاء في "محفظة Brave"</translation>
+<translation id="2400271059665846158">‏إدارة بطاقات الولاء في "محفظة Crux"</translation>
 <translation id="2400600116338235695">السماح للموقع الإلكتروني بطلب الاتصال بمنافذ تسلسلية</translation>
 <translation id="2403474027143565107">دقيق</translation>
 <translation id="240450251994300576">الشعار الثانوي للعنوان</translation>
@@ -857,7 +857,7 @@
 <translation id="2438874542388153331">عمل أربعة ثقوب يمينًا</translation>
 <translation id="2442033148418774391">تم إغلاق إشعار "ملء تلقائي أكثر ذكاءً مع الحفاظ على خصوصيتك"</translation>
 <translation id="2448295565072560657">الأجهزة الملحقة المُرفقة بهذا الجهاز عند تسجيل الدخول</translation>
-<translation id="2450019289047528273">‏طُرق الدفع ومعلومات أخرى من "محفظة Brave"</translation>
+<translation id="2450019289047528273">‏طُرق الدفع ومعلومات أخرى من "محفظة Crux"</translation>
 <translation id="2451201933352935301">يريد <ph name="URL"/> إدارة النوافذ على جميع شاشات أجهزتك</translation>
 <translation id="2451607499823206582">التتبُّع</translation>
 <translation id="2452837234288608067">لا يمكننا مساعدتك في هذا الأمر. يُرجى إعادة المحاولة.</translation>
@@ -876,7 +876,7 @@
 <translation id="2469153820345007638">طباعة الصفحات بالترتيب الأساسي</translation>
 <translation id="24699311393038040">ورق (مطلي)</translation>
 <translation id="2471632709106952369">جداول المقارنة</translation>
-<translation id="2472396075297339227">‏حفظ "رقم المسافر المعروف" بأمان في "محفظة Brave"</translation>
+<translation id="2472396075297339227">‏حفظ "رقم المسافر المعروف" بأمان في "محفظة Crux"</translation>
 <translation id="4571781197780226095">‏البيانات الأخرى على Crux</translation>
 <translation id="247903268499247848">لا يُسمح باستخدام أدوات استشعار الإضاءة والحركة</translation>
 <translation id="2479148705183875116">الانتقال إلى الإعدادات</translation>
@@ -900,10 +900,10 @@
 <translation id="2505063700931618106">تم حفظ معلومات البطاقة</translation>
 <translation id="2505268675989099013">حماية الحساب</translation>
 <translation id="2508626115198287271"><ph name="BENEFIT_DESCRIPTION"/> (تنطبق الأحكام)</translation>
-<translation id="251033673027346551">‏يُرجى الانتقال إلى "محفظة Brave" لإدارة <ph name="BEGIN_LINK"/>الإعدادات المفضَّلة للبيانات والخصوصية<ph name="END_LINK"/>.</translation>
+<translation id="251033673027346551">‏يُرجى الانتقال إلى "محفظة Crux" لإدارة <ph name="BEGIN_LINK"/>الإعدادات المفضَّلة للبيانات والخصوصية<ph name="END_LINK"/>.</translation>
 <translation id="2512101340618156538">غير مسموح به (الإعداد التلقائي)</translation>
 <translation id="4242019586733557890">‏زر ضبط Crux كمتصفِّح تلقائي، انقر على مفتاح Enter لضبط Crux كمتصفِّح تلقائي للنظام في إعدادات iOS</translation>
-<translation id="4720335700993112610">‏قد يتضمّن حسابك على Brave نماذج أخرى من سجلّ التصفّح على <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>، مثل زيارات التصفّح التلقائي في <ph name="BEGIN_LINK_GAA"/>نشاطك على تطبيقات Gemini<ph name="END_LINK_GAA"/></translation>
+<translation id="4720335700993112610">‏قد يتضمّن حسابك على Crux نماذج أخرى من سجلّ التصفّح على <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>، مثل زيارات التصفّح التلقائي في <ph name="BEGIN_LINK_GAA"/>نشاطك على تطبيقات Gemini<ph name="END_LINK_GAA"/></translation>
 <translation id="2515629240566999685">التحقّق من اتصال الإنترنت في منطقتك</translation>
 <translation id="2518584823165598232">هذه البطاقة غير متوفّرة. يُرجى التواصل مع مقدِّم البطاقة.</translation>
 <translation id="2521385132275182522">وضع دبوس أسفل اليمين</translation>
@@ -971,7 +971,7 @@
 <translation id="2625385379895617796">توقيت ساعتك متقدم عن الوقت الحالي</translation>
 <translation id="262745152991669301">‏السماح للموقع الإلكتروني بطلب الاتصال بأجهزة USB</translation>
 <translation id="2627847595568876492">‏جارٍ استخراج النص من ملف PDF…</translation>
-<translation id="6484547507342500969">‏لا يستطيع هذا الخادم إثبات أنّه <ph name="DOMAIN"/> لأنّه يستخدم شهادة أمان غير موثوق بها من قِبل Brave أو إعدادات النظام لتشفير بيانات الزيارات على الويب. وقد يعود ذلك إلى خطأ في الضبط أو مهاجم يحاول اعتراض اتصالك.</translation>
+<translation id="6484547507342500969">‏لا يستطيع هذا الخادم إثبات أنّه <ph name="DOMAIN"/> لأنّه يستخدم شهادة أمان غير موثوق بها من قِبل Crux أو إعدادات النظام لتشفير بيانات الزيارات على الويب. وقد يعود ذلك إلى خطأ في الضبط أو مهاجم يحاول اعتراض اتصالك.</translation>
 <translation id="2628224721443278970">‏تسجيل الدخول إلى Microsoft OneDrive</translation>
 <translation id="2631059741268498165">تمكّن المشرف من تحديد موقع هذا الجهاز عندما كان غير مفعّل. وقد أعاد تفعيله وأصبح جاهزًا للاستخدام.</translation>
 <translation id="2634124572758952069">‏تعذّر العثور على عنوان IP لخادم <ph name="HOST_NAME"/>.</translation>
@@ -1112,7 +1112,7 @@
 <translation id="2917630513638801879">الأزرق السماوي 1</translation>
 <translation id="2922350208395188000">لا يمكن التحقق من شهادة الخادم.</translation>
 <translation id="2922792708490674">{0,plural, =1{تم حظر تنزيل الملف}zero{تم حظر تنزيل <ph name="FILE_COUNT"/> ملف}two{تم حظر تنزيل ملفَين (<ph name="FILE_COUNT"/>)}few{تم حظر تنزيل <ph name="FILE_COUNT"/> ملفات}many{تم حظر تنزيل <ph name="FILE_COUNT"/> ملفًا}other{تم حظر تنزيل <ph name="FILE_COUNT"/> ملف}}</translation>
-<translation id="2925032407415783182">‏حفظ تذكرة حضور الفعالية في "محفظة Brave"</translation>
+<translation id="2925032407415783182">‏حفظ تذكرة حضور الفعالية في "محفظة Crux"</translation>
 <translation id="697875849730820291">‏زر إنشاء مستند: انقر على هذا الزر لإنشاء مستند Crux جديد بسرعة.</translation>
 <translation id="2925673989565098301">طريقة التسليم</translation>
 <translation id="2928426578619531300">مستخدم تابع</translation>
@@ -1169,7 +1169,7 @@
 <translation id="301521992641321250">تم الحظر تلقائيًا</translation>
 <translation id="3016780570757425217">معرفة موقعك</translation>
 <translation id="3017086357773116182">‏<ph name="REMOVE_SUGGESTION_SUFFIX"/>، اضغط على مفتاح التبويب (Tab) ثم على مفتاح Enter لإزالة هذا الاقتراح.</translation>
-<translation id="3019738915977809060">‏حفظ بطاقة صعود الطائرة في "محفظة Brave"</translation>
+<translation id="3019738915977809060">‏حفظ بطاقة صعود الطائرة في "محفظة Crux"</translation>
 <translation id="3022959067768579802">مواصلة الكتابة</translation>
 <translation id="3024663005179499861">نوع السياسة غير صحيح</translation>
 <translation id="1827459757915868680">‏رصد Crux تفاصيل شائعة في المواقع الإلكترونية المرتبطة بالتصيّد الاحتيالي أو البرامج الضارة أو عمليات الخداع. <ph name="BEGIN_LINK"/>مزيد من المعلومات<ph name="END_LINK"/></translation>
@@ -1177,7 +1177,7 @@
 <translation id="3030331669969285614">تمنع هذه الميزات التجريبية حدوث أي تغيير قد يؤدي إلى عطل أو أو تُبطله، ولن تتوفّر إلا لفترة محدودة.</translation>
 <translation id="1164711204843767765">‏يمكن أن يساعدك عنوان منزلك في إنجاز المزيد على مختلف خدمات Crux، كالحصول على نتائج بحث واتجاهات في "خرائط Crux" أكثر صلة باهتماماتك. ويمكنك تعديل عنوانك أو حذفه<ph name="BEGIN_LINK"/> في حسابك على Crux ‏(<ph name="ACCOUNT"/>)‏<ph name="END_LINK"/>.</translation>
 <translation id="3033777742142108756">تم السماح باستخدام أدوات استشعار الإضاءة والحركة في الوقت الحالي</translation>
-<translation id="853276203654056047">‏"بحث Crux" في Crux</translation>
+<translation id="232214647395863915">‏"بحث Crux" في Crux</translation>
 <translation id="3034526003882782781">يُسمح بالانتقال للأعلى أو للأسفل في المحتوى وتكبيره أو تصغيره</translation>
 <translation id="3037177537145227281">تتبُّع السعر</translation>
 <translation id="3037605927509011580">عذرًا!</translation>
@@ -1272,7 +1272,7 @@
 <translation id="3190736958609431397">إيقاف التتبُّع</translation>
 <translation id="3194737229810486521">يريد <ph name="URL"/> تخزين البيانات بشكل دائم على جهازك.</translation>
 <translation id="3194765668709099364">Klarna</translation>
-<translation id="3194768112587954116">‏إضافة رخصة القيادة إلى "محفظة Brave"</translation>
+<translation id="3194768112587954116">‏إضافة رخصة القيادة إلى "محفظة Crux"</translation>
 <translation id="3195213714973468956"><ph name="PRINTER_NAME"/> على <ph name="SERVER_NAME"/></translation>
 <translation id="3196374699162453920">رمز الحجز</translation>
 <translation id="3196902089458890316">مشاركة علامات التبويب ذات الصلة دائمًا للحصول على ردود أفضل؟</translation>
@@ -1308,7 +1308,7 @@
 <translation id="323585066388831737">أحمر فاتح</translation>
 <translation id="3235902901585019063">‏سيتم حذف الملفات المحفوظة على الجهاز في ‎<ph name="DATE_TIME"/>. يُرجى التأكّد من أنّ البيانات الشخصية أو المتعلّقة بالعمل تم تخزينها خارج الجهاز.</translation>
 <translation id="3236212803136366317">مزايا البطاقة</translation>
-<translation id="3237427677128462778">‏تعذَّر حفظ البيانات في "محفظة Brave"</translation>
+<translation id="3237427677128462778">‏تعذَّر حفظ البيانات في "محفظة Crux"</translation>
 <translation id="3240683217920639535">‏<ph name="MANAGE_CHROME_THEMES_FOCUSED_FRIENDLY_MATCH_TEXT"/>، اضغط على مفتاح Tab ثم مفتاح Enter لتخصيص مظهر المتصفِّح</translation>
 <translation id="3243131902823383230">كمبيوتر <ph name="MANUFACTURER"/> المحمول</translation>
 <translation id="3243650379537999343">رسم</translation>
@@ -1332,7 +1332,7 @@
 <translation id="6184039869475626441">‏يمكن للمشرف إجراء تغييرات على ملفك الشخصي والمتصفّح عن بُعد، وتحليل المعلومات عن المتصفّح من خلال إعداد التقارير وتنفيذ المهام الضرورية الأخرى. وقد تتم أيضًا إدارة النشاط على هذا الجهاز خارج Crux. <ph name="BEGIN_LINK"/>مزيد من المعلومات<ph name="END_LINK"/></translation>
 <translation id="3273757719652748628">‏تمّ فتح نافذة "حفظ رقم الحساب بصيغة IBAN" بطول الشاشة.</translation>
 <translation id="327455571215090823">ملء تلقائي أكثر ذكاءً مع الحفاظ على خصوصيتك</translation>
-<translation id="3280440382387335343">‏تعديل معلومات جواز السفر بأمان في "محفظة Brave"</translation>
+<translation id="3280440382387335343">‏تعديل معلومات جواز السفر بأمان في "محفظة Crux"</translation>
 <translation id="3281350579597955952">{0,plural, =1{لا تنصح سياسة المشرف بفتح هذا الملف في <ph name="DESTINATION_NAME"/>.}zero{لا تنصح سياسة المشرف بفتح هذه الملفات في <ph name="DESTINATION_NAME"/>.}two{لا تنصح سياسة المشرف بفتح هذين الملفَّين في <ph name="DESTINATION_NAME"/>.}few{لا تنصح سياسة المشرف بفتح هذه الملفات في <ph name="DESTINATION_NAME"/>.}many{لا تنصح سياسة المشرف بفتح هذه الملفات في <ph name="DESTINATION_NAME"/>.}other{لا تنصح سياسة المشرف بفتح هذه الملفات في <ph name="DESTINATION_NAME"/>.}}</translation>
 <translation id="3282085321714087552">أرسلت مؤسستك التي تمتلك النطاق <ph name="ENROLLMENT_DOMAIN"/> بعض المعلومات، مثل الإعدادات أو السياسات، إلى المواقع الإلكترونية التالية.</translation>
 <translation id="3286372614333682499">عمودي</translation>
@@ -1349,7 +1349,7 @@
 <translation id="3303855915957856445">لم يتم العثور على أي نتائج بحث</translation>
 <translation id="3304073249511302126">البحث عن أجهزة تتضمن بلوتوث</translation>
 <translation id="3304777285002411338">A2x3</translation>
-<translation id="33073482541490531">‏استُخدمت كلمة المرور التي أدخلتها للتو في عملية اختراق للبيانات، لذلك ينصح "مدير كلمات المرور" في Brave بتغيير كلمة المرور هذه الآن.</translation>
+<translation id="33073482541490531">‏استُخدمت كلمة المرور التي أدخلتها للتو في عملية اختراق للبيانات، لذلك ينصح "مدير كلمات المرور" في Crux بتغيير كلمة المرور هذه الآن.</translation>
 <translation id="6618429133304574955">‏زر تخصيص Crux: انقر على هذا الزر لتخصيص مظهر المتصفِّح.</translation>
 <translation id="3308006649705061278">‏الوحدة التنظيمية (OU)</translation>
 <translation id="3312952471765023168">تم تحميل الملف بنجاح</translation>
@@ -1372,7 +1372,7 @@
 <translation id="3362968246557010467">تم نسخ هذه السياسة تلقائيًا من السياسة المتوقفة <ph name="OLD_POLICY"/>. يمكنك استخدام هذه السياسة بدلاً من ذلك.</translation>
 <translation id="3364869320075768271">يريد <ph name="URL"/> استخدام جهاز الواقع الافتراضي وبياناته.</translation>
 <translation id="3369192424181595722">خطأ في الساعة</translation>
-<translation id="3370855919511944393">‏إعدادات "محفظة Brave"</translation>
+<translation id="3370855919511944393">‏إعدادات "محفظة Crux"</translation>
 <translation id="7303453538174689269">‏ضبط Crux كمتصفِّح تلقائي</translation>
 <translation id="3371186787117738282">تمت إضافة <ph name="ATTRIBUTE_NAME"/></translation>
 <translation id="337363190475750230">تم إلغاء التوفير</translation>
@@ -1383,7 +1383,7 @@
 <translation id="3380864720620200369">معرِّف العميل:</translation>
 <translation id="3383566085871012386">ترتيب الأولويات الحالي</translation>
 <translation id="3383713837163550889">سيتم حذف ملفاتك على الجهاز بعد دقيقة واحدة</translation>
-<translation id="33837817515081754">‏إضافة "رقم المسافر المعروف" إلى "محفظة Brave"</translation>
+<translation id="33837817515081754">‏إضافة "رقم المسافر المعروف" إلى "محفظة Crux"</translation>
 <translation id="3384522979010096022">لا تسمح لك مؤسستك بعرض هذا الموقع الإلكتروني.</translation>
 <translation id="3391030046425686457">عنوان التسليم</translation>
 <translation id="3391482648489541560">تعديل الملفات</translation>
@@ -1406,7 +1406,7 @@
 <translation id="3422472998109090673">يتعذر الوصول إلى <ph name="HOST_NAME"/> حاليًا.</translation>
 <translation id="3422794267539320056">يُرجى النقر على الديناصور أو الضغط على مفتاح المسافة لبدء اللعب</translation>
 <translation id="3423742043356668186">النظام محدّد</translation>
-<translation id="3426672782316020729">‏ما رأيك في تعديل بيانات جواز السفر في "محفظة Brave"؟</translation>
+<translation id="3426672782316020729">‏ما رأيك في تعديل بيانات جواز السفر في "محفظة Crux"؟</translation>
 <translation id="3427342743765426898">إعادة الت&amp;حرير</translation>
 <translation id="3428151540071562330">‏إنّ معرّف واحد أو أكثر من معرّفات الموارد المنتظمة (URI) لنموذج خادم DnsOverHttpsTemplates غير صالح وبالتالي لن يتم استخدامه.</translation>
 <translation id="3432601291244612633">إغلاق الصفحة</translation>
@@ -1429,7 +1429,7 @@
 <translation id="3461824795358126837">أداة تمييز</translation>
 <translation id="3462200631372590220">الإخفاء (خيار متقدم)</translation>
 <translation id="4022994569606205921">‏‫<ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/>: يمكنك الضغط على مفتاح Enter لطرح سؤال على Crux حول هذه الصفحة</translation>
-<translation id="3465972433695735758">‏لا يمكن الوصول إلى ملف PDF هذا. تم استخراج النص من خلال تكنولوجيات الذكاء الاصطناعي من Brave.</translation>
+<translation id="3465972433695735758">‏لا يمكن الوصول إلى ملف PDF هذا. تم استخراج النص من خلال تكنولوجيات الذكاء الاصطناعي من Crux.</translation>
 <translation id="3468054117417088249">‏<ph name="TAB_SWITCH_SUFFIX"/> مفتوحة الآن، يمكنك الضغط على مفتاح Tab ثم مفتاح Enter للتبديل إلى علامة التبويب المفتوحة.</translation>
 <translation id="3472469028191701821">يتم فتح الرابط في علامة تبويب جديدة.</translation>
 <translation id="1580571216315407285">‏زر تخصيص الخطوط في Crux: انقر على هذا الزر لتخصيص أحجام الخطوط وأنماطها في Crux.</translation>
@@ -1442,7 +1442,7 @@
 <translation id="3495081129428749620">البحث في الصفحة
     <ph name="PAGE_TITLE"/></translation>
 <translation id="3495818359064790343">الراتب</translation>
-<translation id="3496531230994554300">‏تم فتح البطاقة السفلية لإشعار "محفظة Brave" بطول الشاشة.</translation>
+<translation id="3496531230994554300">‏تم فتح البطاقة السفلية لإشعار "محفظة Crux" بطول الشاشة.</translation>
 <translation id="3497627066518778351">مراجعة قائمة ببيانات الموقع الإلكتروني على الجهاز في نافذة جديدة</translation>
 <translation id="3498215018399854026">لم نتمكن من الوصول إلى أحد والديك في الوقت الحالي. يُرجى إعادة المحاولة مرة أخرى.</translation>
 <translation id="350069200438440499">اسم الملفّ:</translation>
@@ -1455,7 +1455,7 @@
 <translation id="3517264445792388751">أوقف المشرف نظام الملفات</translation>
 <translation id="3518941727116570328">معالجة الأهداف المتعددة</translation>
 <translation id="3519670528214225835">طرح سؤال على <ph name="KEYWORD_SUFFIX"/></translation>
-<translation id="3520762308733579540">‏إضافة معلومات المركبة إلى "محفظة Brave"</translation>
+<translation id="3520762308733579540">‏إضافة معلومات المركبة إلى "محفظة Crux"</translation>
 <translation id="3525130752944427905">10 × 14 بوصة</translation>
 <translation id="3525435918300186947">‏هل تريد السماح للموقع الإلكتروني بالتحكُّم في أجهزة MIDI وإعادة برمجتها؟</translation>
 <translation id="3527624163937328588">إزالة المرفق</translation>
@@ -1481,7 +1481,7 @@
 <translation id="3549904448933807997">معلومات المتصفّحات والملفات الشخصية (بما في ذلك الملفات الشخصية وملفات العمل)</translation>
 <translation id="3552155506104542239">‏تحذير: تتعارض هذه السياسة مع سياسة "<ph name="POLICY_NAME"/>" ولن تؤثّر في تطبيقات Android. بخلاف ذلك، تعمل هذه السياسة على النحو المقصود.</translation>
 <translation id="3552297013052089404">‏خط Sans-serif</translation>
-<translation id="3558335486599406178">‏تم حفظ رقم الحساب بصيغة IBAN في "محفظة Brave"</translation>
+<translation id="3558335486599406178">‏تم حفظ رقم الحساب بصيغة IBAN في "محفظة Crux"</translation>
 <translation id="3558573058928565255">خلال النهار</translation>
 <translation id="3559897352860026926">يجب أن تطلب من المشرف التأكّد من صحة ضبط إعدادات <ph name="CLOUD_PROVIDER"/>.</translation>
 <translation id="3560824484345057728">عرض المواقع الإلكترونية ذات الصلة</translation>
@@ -1509,7 +1509,7 @@
 <translation id="3586931643579894722">إخفاء التفاصيل</translation>
 <translation id="3587725436724465984">حدّدت مؤسستك الموقع الإلكتروني <ph name="BEGIN_BOLD"/><ph name="DOMAIN"/><ph name="END_BOLD"/> على أنّه قد ينتهك إحدى السياسات. <ph name="BEGIN_LEARN_MORE_LINK"/>مزيد من المعلومات حول هذا التحذير<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="3587738293690942763">متوسط</translation>
-<translation id="3589519427766620380">‏طرح سؤال على "عدسة Brave" حول هذه الصفحة</translation>
+<translation id="3589519427766620380">‏طرح سؤال على "عدسة Crux" حول هذه الصفحة</translation>
 <translation id="3596918995172292499">حالة اللوحة</translation>
 <translation id="3600246354004376029"><ph name="TITLE"/>، و<ph name="DOMAIN"/>، و<ph name="TIME"/></translation>
 <translation id="4749638379274050980">‏زر إدارة إعدادات خصوصية Crux: انقر على هذا الزر للانتقال إلى إعدادات خصوصية حسابك على Crux.</translation>
@@ -1599,7 +1599,7 @@
 <translation id="3519972404343956940">‏لن يطلب متصفِّح Crux بصمة إصبعك لملء كلمات المرور تلقائيًا</translation>
 <translation id="3729811201279509483">إضافة علامات تبويب يدويًا</translation>
 <translation id="3732370487905329239">تاريخ التسليم المقدَّر</translation>
-<translation id="8656776619448807468">‏يحاول متصفِّح Brave تعبئة معلوماتك الحسّاسة على "<ph name="APP_NAME"/>".</translation>
+<translation id="8656776619448807468">‏يحاول متصفِّح Crux تعبئة معلوماتك الحسّاسة على "<ph name="APP_NAME"/>".</translation>
 <translation id="3738166223076830879">يتولّى مشرفك إدارة متصفِّحك.</translation>
 <translation id="3739842843727261045">يمكنك النقر على زر "أعجبني" إذا أعجبتك هذه النتائج</translation>
 <translation id="3740447166056383374">يجب مراجعة الملفات قبل نسخها</translation>
@@ -1785,7 +1785,7 @@
 <translation id="4059523390906550209">مزيد من المعلومات حول حماية البيانات الحسّاسة</translation>
 <translation id="4060883793524802469">إزالة من الجداول</translation>
 <translation id="4061573458783426621">‏يتعذَّر حفظ المسح الضوئي في OneDrive</translation>
-<translation id="7022955130848497285">‏يريد Brave التأكّد من هويتك قبل السماح لك بتغيير الإعدادات</translation>
+<translation id="7022955130848497285">‏يريد Crux التأكّد من هويتك قبل السماح لك بتغيير الإعدادات</translation>
 <translation id="4067774859633143413">للخروج من وضع "ملء الشاشة" والاطّلاع على عملية التنزيل، اضغط مع الاستمرار على |<ph name="ACCELERATOR"/>|</translation>
 <translation id="4067947977115446013">إضافة عنوان صالح</translation>
 <translation id="4072486802667267160">حدث خطأ أثناء معالجة طلبك. يُرجى إعادة المحاولة.</translation>
@@ -1842,7 +1842,7 @@
 <translation id="4140905530744469899">رقم تعريف الملف الشخصي:</translation>
 <translation id="4142935452406587478">الدُرج 10</translation>
 <translation id="4143568335933115324">مطار الوصول</translation>
-<translation id="4147897805161313378">‏صور Brave‏‏</translation>
+<translation id="4147897805161313378">‏صور Crux‏‏</translation>
 <translation id="4148925816941278100">American Express</translation>
 <translation id="4150099059797363385">ظرف صيني رقم 4</translation>
 <translation id="4152318981910038897">{COUNT,plural, =1{الصفحة 1}zero{الصفحة {COUNT}}two{الصفحة {COUNT}}few{الصفحة {COUNT}}many{الصفحة {COUNT}}other{الصفحة {COUNT}}}</translation>
@@ -1855,7 +1855,7 @@
 <translation id="4159784952369912983">أرجواني</translation>
 <translation id="4165422751765527461">يفتح هذا الرابط مقالة مركز المساعدة في علامة تبويب جديدة</translation>
 <translation id="4165986682804962316">إعدادات الموقع الإلكتروني</translation>
-<translation id="4169189393773057143">‏يمكنك إدارة بطاقات الولاء أو إيقاف هذه الاقتراحات في "محفظة Brave"</translation>
+<translation id="4169189393773057143">‏يمكنك إدارة بطاقات الولاء أو إيقاف هذه الاقتراحات في "محفظة Crux"</translation>
 <translation id="4169535189173047238">عدم السماح</translation>
 <translation id="4170851022123611628">تم إغلاق قائمة بطاقات الولاء.</translation>
 <translation id="4171400957073367226">توقيع تحقق سيئ</translation>
@@ -1872,7 +1872,7 @@
 <translation id="1438573512837613509">‏زر الاطّلاع على معلومات بشأن استخدام متصفّح Crux: انقر على هذا الزر للتعرّف على ميزات Crux.</translation>
 <translation id="4195643157523330669">الفتح في علامة تبويب جديدة</translation>
 <translation id="4196861286325780578">إ&amp;عادة النقل</translation>
-<translation id="4199131764832701740">‏إضافة بيانات جواز السفر إلى "محفظة Brave"</translation>
+<translation id="4199131764832701740">‏إضافة بيانات جواز السفر إلى "محفظة Crux"</translation>
 <translation id="4202554117186904723">اللفافة الخامسة</translation>
 <translation id="4203769790323223880">تم رفض طلب الوصول إلى الكاميرا.</translation>
 <translation id="4203896806696719780"><ph name="BEGIN_LINK"/>التحقق من عمليات ضبط جدار الحماية وبرامج مكافحة الفيروسات<ph name="END_LINK"/></translation>
@@ -1893,7 +1893,7 @@
 <translation id="4231448684371260244">‫8 × 13 بوصة</translation>
 <translation id="5557859582797810993">‏بإمكانك الدفع عبر Pix بدون التبديل بين التطبيقات في Crux</translation>
 <translation id="4238607350028440048">ساعدني في التدرُّب على مقابلة، من خلال طرح أسئلة عليّ كما لو أنّك مدير توظيف</translation>
-<translation id="4239215166147486528">‏حفظ معلومات رخصة القيادة بأمان في "محفظة Brave"</translation>
+<translation id="4239215166147486528">‏حفظ معلومات رخصة القيادة بأمان في "محفظة Crux"</translation>
 <translation id="4239799716689808527">تصنيفات</translation>
 <translation id="424063167283213501">حفظ رقم المسافر المعروف</translation>
 <translation id="4241830393007970744">يتضمّن هذا الموقع الإلكتروني مهاجمِين قد يتمكّنون من خداعك لتثبيت برامج معيَّنة أو الكشف عن بيانات، مثل كلمات المرور أو رقم الهاتف أو أرقام بطاقات الائتمان.</translation>
@@ -2006,7 +2006,7 @@
 <translation id="5751917656986650259">‏للحفاظ على الأمان، لا تسمح مؤسستك بإعادة استخدام كلمات المرور في Crux. ويتمّ تشفير كلمات المرور في Crux لحماية خصوصية المستخدم.</translation>
 <translation id="4409271659088619928">محرّك البحث المستخدَم لديك هو <ph name="DSE"/>. يمكنك الاطّلاع على تعليمات ذلك المحرّك حول حذف سجلّ البحث، إذا كان يوفّر هذه الميزة.</translation>
 <translation id="4409556632583862731">سلسلة محادثات جديدة</translation>
-<translation id="4410614037742891410">‏تعديل معلومات بطاقة التعريف بأمان في "محفظة Brave"</translation>
+<translation id="4410614037742891410">‏تعديل معلومات بطاقة التعريف بأمان في "محفظة Crux"</translation>
 <translation id="441152911646545600">‏‫<ph name="CLOSE_ISOLATED_WINDOWS_FOCUSED_FRIENDLY_MATCH_TEXT"/>، يجب الضغط على مفتاح Tab ثم مفتاح Enter لإغلاق جميع نوافذ التصفّح المعزول المفتوحة حاليًا</translation>
 <translation id="4412074349188076601">تم وضع علامة على هذه الإعدادات تشير إلى أنّها قابلة للتثبيت، إلا أنّه لم يتم تقديم أي نسخة لهذه البنية، لذا لا يمكن تثبيتها.</translation>
 <translation id="4412377069090572315">آراء الأشخاص</translation>
@@ -2057,7 +2057,7 @@
 <translation id="4506599922270137252">الاتصال بمشرف النظام</translation>
 <translation id="4506763601327080673">أريد إنشاء مسوّدة مخطَّط</translation>
 <translation id="450710068430902550">المشاركة مع المشرف</translation>
-<translation id="7581711177899574338">‏<ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>، اضغط على مفتاح التبويب (Tab) ثم مفتاح Enter لترجمة هذه الصفحة باستخدام "ترجمة Brave".</translation>
+<translation id="8238570619961263907">‏<ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>، اضغط على مفتاح التبويب (Tab) ثم مفتاح Enter لترجمة هذه الصفحة باستخدام "ترجمة Crux".</translation>
 <translation id="4510703642214459906">المكان</translation>
 <translation id="8858345265077415689">‏يتم أخذ البطاقات والعناوين من Crux وحسابك على Crux (<ph name="ACCOUNT_EMAIL"/>)، ويمكنك إدارتها في <ph name="BEGIN_LINK"/>الإعدادات<ph name="END_LINK"/>.</translation>
 <translation id="451601984112574365">أخضر 3</translation>
@@ -2084,7 +2084,7 @@
 <translation id="455113658016510503">A9</translation>
 <translation id="4556069465387849460">أنت تستخدم حاليًا ميزة "قفل الشاشة" لملء كلمات المرور</translation>
 <translation id="4558551763791394412">جرّب إيقاف الإضافات.</translation>
-<translation id="4568572491321119037">‏يجب تعديل بيانات بطاقة الهوية في "محفظة Brave"</translation>
+<translation id="4568572491321119037">‏يجب تعديل بيانات بطاقة الهوية في "محفظة Crux"</translation>
 <translation id="4569155249847375786">تم التحقق</translation>
 <translation id="4570008401337135432">محاذاة النص</translation>
 <translation id="457875822857220463">التسليم</translation>
@@ -2096,7 +2096,7 @@
 <translation id="4592951414987517459">يتم ترميز اتصالك بالنطاق <ph name="DOMAIN"/> باستخدام مجموعة ترميز حديثة.</translation>
 <translation id="4594403342090139922">تراجع عن الحذ&amp;ف</translation>
 <translation id="4598556348158889687">إدارة مساحة التخزين</translation>
-<translation id="4599572944836204718">‏يمكنك الدفع بسرعة أكبر باستخدام Google Pay بعد حفظ بيانات بطاقتك. وللعلم، يتم تشفير معلومات بطاقة الدفع في "محفظة Brave".</translation>
+<translation id="4599572944836204718">‏يمكنك الدفع بسرعة أكبر باستخدام Google Pay بعد حفظ بيانات بطاقتك. وللعلم، يتم تشفير معلومات بطاقة الدفع في "محفظة Crux".</translation>
 <translation id="4603727370377253901">حجوزات رحلات الطيران</translation>
 <translation id="4280725761104081663">‏الاطّلاع على معلومات بشأن استخدام متصفّح Crux</translation>
 <translation id="460848736049414407">‏حظَر المشرف عنوان URL هذا</translation>
@@ -2105,7 +2105,7 @@
 <translation id="4612904677925722054">قد يتضمّن هذا الموقع الإلكتروني محتوى للكبار. يجب أن يوافق وصيّك أو أحد والدَيك على طلبك بزيارة هذا الموقع الإلكتروني.</translation>
 <translation id="4613873770449493819">‏يجب أن يشير عنوان URL إلى نطاق في <ph name="GEMINI_ENTERPRISE_PRODUCT_NAME"/>.</translation>
 <translation id="4619564267100705184">إثبات هويّتك</translation>
-<translation id="4619669610757527494">‏حفظ رخصة القيادة في "محفظة Brave"</translation>
+<translation id="4619669610757527494">‏حفظ رخصة القيادة في "محفظة Crux"</translation>
 <translation id="4622292761762557753">النقل على أي حال</translation>
 <translation id="4622647778991854660">‏يؤدي هذا الخيار إلى تفعيل الإشعارات في "مركز الإشعارات" (Notification Center). فتح <ph name="LINK"/></translation>
 <translation id="4623894491222334521">مستندات الهوية</translation>
@@ -2201,7 +2201,7 @@
 <translation id="4766713847338118463">وضع دبوسَين بالأسفل</translation>
 <translation id="4768816584204270288">عند التقسيط، يتم ملء رقم بطاقة افتراضية لمرة واحدة. يمكنك النقر لنسخ تفاصيل البطاقة ولصقها لإكمال عملية الشراء هذه.</translation>
 <translation id="4768864802656530630">تتوفّر للمشرفين إمكانية الوصول إلى سجلّات النظام التفصيلية. <ph name="BEGIN_LINK"/>مزيد من المعلومات<ph name="END_LINK"/></translation>
-<translation id="4770909831299304090">‏ما رأيك في تعديل "رقم المسافر المعروف" (KTN) في "محفظة Brave"؟</translation>
+<translation id="4770909831299304090">‏ما رأيك في تعديل "رقم المسافر المعروف" (KTN) في "محفظة Crux"؟</translation>
 <translation id="4771973620359291008">حدث خطأ غير محدّد.</translation>
 <translation id="4775456404799771098">سيتم فقدان الملف نهائيًا</translation>
 <translation id="477945296921629067">{NUM_POPUPS,plural, =1{تم حظر نافذة منبثقة}zero{تم حظر # نافذة منبثقة}two{تم حظر نافذتين منبثقتين (#)}few{تم حظر # نوافذ منبثقة}many{تم حظر # نافذةً منبثقةً}other{تم حظر # نافذة منبثقة}}</translation>
@@ -2220,10 +2220,10 @@
 <translation id="4803924862070940586"><ph name="CURRENCY_CODE"/> <ph name="FORMATTED_TOTAL_AMOUNT"/></translation>
 <translation id="4805128460707321168">تعديل معلومات بطاقة الهوية بأمان</translation>
 <translation id="4807098396393229769">الاسم المكتوب على البطاقة</translation>
-<translation id="4808598252755230865">‏إضافة "رقم المسافر المعروف" بأمان إلى "محفظة Brave"</translation>
+<translation id="4808598252755230865">‏إضافة "رقم المسافر المعروف" بأمان إلى "محفظة Crux"</translation>
 <translation id="4809079943450490359">تعليمات من مشرف الجهاز:</translation>
 <translation id="4811450222531576619">الاطّلاع على مصدر الصفحة وموضوعها</translation>
-<translation id="4811696127853690432">‏حفظ معلومات المركبة بأمان في "محفظة Brave"</translation>
+<translation id="4811696127853690432">‏حفظ معلومات المركبة بأمان في "محفظة Crux"</translation>
 <translation id="4811918461974803225">‏شعارَي Google Pay وAffirm</translation>
 <translation id="4813512666221746211">حدث خطأ في الشبكة</translation>
 <translation id="4814114628197290459">‏حذف رقم الحساب بصيغة IBAN</translation>
@@ -2271,7 +2271,7 @@
 <translation id="4881808915112408168">24 × 31.5 بوصة</translation>
 <translation id="4882314601499260499">لم يتم تطبيق أي سياسات مستخدِم. لإضافة سياسات المستخدِم، على مؤسستك <ph name="LINK_BEGIN"/>إثبات ملكية نطاقك<ph name="LINK_END"/>.</translation>
 <translation id="4885256590493466218">الدفع باستخدام <ph name="CARD_DETAIL"/>.</translation>
-<translation id="4300808005160908299">‏يريد متصفِّح Brave التأكّد من هويتك قبل السماح لك بتغيير الإعدادات</translation>
+<translation id="4300808005160908299">‏يريد متصفِّح Crux التأكّد من هويتك قبل السماح لك بتغيير الإعدادات</translation>
 <translation id="4887406273302438710">‏حماية كلمات المرور باستخدام Windows Hello</translation>
 <translation id="4887435305021446590">‏فتح Gmail</translation>
 <translation id="4887785555357166111">حفظ إطار الفيديو</translation>
@@ -2316,7 +2316,7 @@
 <translation id="495170559598752135">إجراءات</translation>
 <translation id="4953689047182316270">الاستجابة لأحداث إمكانية الوصول</translation>
 <translation id="3984353025450778364">‏لتقديم اقتراحات وتحسين هذه الميزة، تتم مشاركة عنوان URL للصفحة ومحتواها مع Crux</translation>
-<translation id="4954891067389874142">‏يمكنك الدفع بسرعة أكبر بعد حفظ بطاقتك. وللعلم، يتم تشفير تفاصيل البطاقة في "محفظة Brave".</translation>
+<translation id="4954891067389874142">‏يمكنك الدفع بسرعة أكبر بعد حفظ بطاقتك. وللعلم، يتم تشفير تفاصيل البطاقة في "محفظة Crux".</translation>
 <translation id="8931279326991426574">‏زر عرض سجلّ Crux: انقر على هذا الزر لعرض سجلّ التصفّح وإدارته في إعدادات Crux.</translation>
 <translation id="4957781475307065660">{DOMAIN_COUNT,plural, =1{بالإضافة إلى موقع إلكتروني واحد}zero{بالإضافة إلى # موقع إلكتروني}two{بالإضافة إلى موقعَين إلكترونيَين}few{بالإضافة إلى # مواقع إلكترونية}many{بالإضافة إلى # موقعًا إلكترونيًا}other{بالإضافة إلى # موقع إلكتروني}}</translation>
 <translation id="4958444002117714549">توسيع القائمة</translation>
@@ -2340,7 +2340,7 @@
 <translation id="4995749490935861684">‏<ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>، اضغط على مفتاح Tab ثم مفتاح Enter لإدارة البحث في الموقع الإلكتروني ومحرّك البحث التلقائي.</translation>
 <translation id="4996709766489151157">تم ملء معلومات الاتصال</translation>
 <translation id="4998950033665438990">أحادي الوجه</translation>
-<translation id="2033688757301422080">‏"وضع AI" في "بحث Brave"</translation>
+<translation id="2438159095029543373">‏"وضع AI" في "بحث Crux"</translation>
 <translation id="5001338033791319371">للخروج من وضع ملء الشاشة والاطّلاع على عملية التنزيل، يمكنك السحب من أعلى الشاشة والنقر على زرّ الرجوع</translation>
 <translation id="5001526427543320409">ملفات تعريف الارتباط الخارجية</translation>
 <translation id="5007344584818503324">سجلّ نشاط مجموعات علامات التبويب المشترَكة</translation>
@@ -2368,7 +2368,7 @@
 <translation id="5026121202864677765">أريد كتابة رسالة طلب عمل</translation>
 <translation id="5030338702439866405">جهة الإصدار</translation>
 <translation id="503069730517007720">يلزم شهادة جذر لـ "<ph name="SOFTWARE_NAME"/>" ولكن لم يتم تثبيتها. ينبغي على مشرف تقنية المعلومات أن يلقي نظرة على تعليمات الإعداد لـ "<ph name="SOFTWARE_NAME"/>" لإصلاح تلك المشكلة. <ph name="FURTHER_EXPLANATION"/></translation>
-<translation id="5034488401832901795">‏حفظ "رقم المسافر المعروف" بأمان في "محفظة Brave"</translation>
+<translation id="5034488401832901795">‏حفظ "رقم المسافر المعروف" بأمان في "محفظة Crux"</translation>
 <translation id="503498442187459473">يريد <ph name="HOST"/> استخدام الكاميرا والميكروفون.</translation>
 <translation id="503574301575803523">SRA3</translation>
 <translation id="5039762155821394373">حجم الخط</translation>
@@ -2379,7 +2379,7 @@
 <translation id="5045550434625856497">كلمة مرور غير صحيحة</translation>
 <translation id="5051254010007014901">‏‫<ph name="TOOLBELT_PRECEDING_MATCH_TEXT"/>، يُرجى الضغط على مفتاح Tab للاطّلاع على المزيد من اختصارات طلبات البحث المتوفّرة بعد اقتراح البحث هذا</translation>
 <translation id="5052488928733955073">حدثت مشكلة أثناء ملء معلوماتك. يُرجى التحقُّق من الاتصال بالشبكة.</translation>
-<translation id="5053116470141135293">‏سيتم ملء رقم بطاقة افتراضية عند إتمام الدفع باستخدام هذه البطاقة لحماية تفاصيل بطاقتك الفعلية. ويمكنك إدارة البطاقة في "محفظة Brave". <ph name="IDS_AUTOFILL_VIRTUAL_CARD_ENROLLMENT_LEARN_MORE_LINK_LABEL"/></translation>
+<translation id="5053116470141135293">‏سيتم ملء رقم بطاقة افتراضية عند إتمام الدفع باستخدام هذه البطاقة لحماية تفاصيل بطاقتك الفعلية. ويمكنك إدارة البطاقة في "محفظة Crux". <ph name="IDS_AUTOFILL_VIRTUAL_CARD_ENROLLMENT_LEARN_MORE_LINK_LABEL"/></translation>
 <translation id="5056425809654826431">{NUM_FILES,plural, =1{لإرسال هذا الملف باستخدام ميزة "المشاركة عن قرب"، عليك إخلاء مساحة قدرها (<ph name="DISK_SPACE_SIZE"/>) على جهازك.}zero{لإرسال هذه الملفات باستخدام ميزة "المشاركة عن قرب"، عليك إخلاء مساحة قدرها (<ph name="DISK_SPACE_SIZE"/>) على جهازك.}two{لإرسال هذين الملفَين باستخدام ميزة "المشاركة عن قرب"، عليك إخلاء مساحة قدرها (<ph name="DISK_SPACE_SIZE"/>) على جهازك.}few{لإرسال هذه الملفات باستخدام ميزة "المشاركة عن قرب"، عليك إخلاء مساحة قدرها (<ph name="DISK_SPACE_SIZE"/>) على جهازك.}many{لإرسال هذه الملفات باستخدام ميزة "المشاركة عن قرب"، عليك إخلاء مساحة قدرها (<ph name="DISK_SPACE_SIZE"/>) على جهازك.}other{لإرسال هذه الملفات باستخدام ميزة "المشاركة عن قرب"، عليك إخلاء مساحة قدرها (<ph name="DISK_SPACE_SIZE"/>) على جهازك.}}</translation>
 <translation id="5056587122125565772">إنشاء صورة</translation>
 <translation id="505757197798929356">أدخِل سببًا للفتح (مطلوب).</translation>
@@ -2392,7 +2392,7 @@
 <translation id="5070838744279127212">اللفافة العاشرة</translation>
 <translation id="507130231501693183">صندوق البريد الإلكتروني 4</translation>
 <translation id="5077767274537436092">استخدام مفتاح مرور آخر</translation>
-<translation id="5078060223219502807">‏استُخدمت كلمة المرور التي أدخلتها للتو في عملية اختراق للبيانات. لتأمين حساباتك، ينصح "مدير كلمات المرور" في Brave بتغييرها الآن ثم التحقّق من كلمات المرور المحفوظة.</translation>
+<translation id="5078060223219502807">‏استُخدمت كلمة المرور التي أدخلتها للتو في عملية اختراق للبيانات. لتأمين حساباتك، ينصح "مدير كلمات المرور" في Crux بتغييرها الآن ثم التحقّق من كلمات المرور المحفوظة.</translation>
 <translation id="5082949343606863311">يتم تحليل بيانات النظام، بما في ذلك حقول النموذج وأداء الميزات، لتحسين الاقتراحات المستقبلية</translation>
 <translation id="5087286274860437796">شهادة الخادم ليست صالحة حاليًا.</translation>
 <translation id="5087580092889165836">إضافة بطاقة</translation>
@@ -2401,7 +2401,7 @@
 <translation id="5089810972385038852">الولاية</translation>
 <translation id="5093232627742069661">‏الطي على شكل حرف Z</translation>
 <translation id="5093417502834168387">هل هناك مشكلة في تسجيل الدخول؟ يُرجى تجربة طريقة أخرى</translation>
-<translation id="4906192414477726331">‏هذا الخادم لم يتمكن من إثبات أن ذلك <ph name="DOMAIN"/>؛ بل إنه شهادة أمان غير موثوقة من قبل Brave. وربما يكون السبب في ذلك خطأ في التكوين أو مهاجمًا يعترض الاتصال.</translation>
+<translation id="4906192414477726331">‏هذا الخادم لم يتمكن من إثبات أن ذلك <ph name="DOMAIN"/>؛ بل إنه شهادة أمان غير موثوقة من قبل Crux. وربما يكون السبب في ذلك خطأ في التكوين أو مهاجمًا يعترض الاتصال.</translation>
 <translation id="5096066272198024688">جارٍ حفظ معلوماتك...</translation>
 <translation id="5097099694988056070">‏إحصاءات الأجهزة، مثل استخدام وحدة المعالجة المركزية (CPU)/ذاكرة الوصول العشوائي (RAM)</translation>
 <translation id="5097468150760963273">27 × 39 بوصة</translation>
@@ -2419,7 +2419,7 @@
 <translation id="5115232566827194440">تجاوز جلسة الضيف المُدارة المحظورة</translation>
 <translation id="5115563688576182185">(64 بت)</translation>
 <translation id="5116015291385561204">إثبات هويتك قبل الملء التلقائي للمعلومات الحساسة</translation>
-<translation id="2995025030822668865">‏فتح "بحث Brave" في اللوحة الجانبية</translation>
+<translation id="6694370391229642074">‏فتح "بحث Crux" في اللوحة الجانبية</translation>
 <translation id="5122786942953798871">ظرف (قطني)</translation>
 <translation id="5123063207673082822">نهاية الأسبوع</translation>
 <translation id="5124797626438336458">‏تم فتح شاشة خطأ عملية "الدفع الآجل" (BNPL) في نصف الشاشة.</translation>
@@ -2464,7 +2464,7 @@
 <translation id="5190835502935405962">شريط الإشارات</translation>
 <translation id="5191315092027169558">تتم إدارة ملفك الشخصي من خلال النطاق <ph name="DOMAIN"/></translation>
 <translation id="51918995459521422">يريد <ph name="ORIGIN"/> تنزيل ملفات متعددة.</translation>
-<translation id="519528950056409240">‏السماح لـ "محفظة Brave" بمشاركة البيانات</translation>
+<translation id="519528950056409240">‏السماح لـ "محفظة Crux" بمشاركة البيانات</translation>
 <translation id="5197384040493814274">قدِّم لي بعض النصائح التي تساعدني على الترويج لعلامتي التجارية، مع تضمين نصائح حول كيفية تحسين موقعي الإلكتروني</translation>
 <translation id="5200063972779787617">حفظ العنوان في الحساب</translation>
 <translation id="5201306358585911203">تعرض صفحة مضمّنة في هذه الصفحة</translation>
@@ -2583,7 +2583,7 @@
 <translation id="5396631636586785122">خزم الحواف يمينًا</translation>
 <translation id="5396837962335265787">‏‫‎<ph name="ATTRIBUTE_NAME"/>، كان سابقًا ‎<ph name="OLD_ATTRIBUTE_ATTRIBUTE"/></translation>
 <translation id="5397794290049113714">أنت</translation>
-<translation id="5398461103557553443">‏لملء رقم الحساب بصيغة IBAN في المرة القادمة تلقائيًا، يجب حفظه في "محفظة Brave"</translation>
+<translation id="5398461103557553443">‏لملء رقم الحساب بصيغة IBAN في المرة القادمة تلقائيًا، يجب حفظه في "محفظة Crux"</translation>
 <translation id="5398772614898833570">تم حظر الإعلانات</translation>
 <translation id="5400836586163650660">رمادي</translation>
 <translation id="540949333488055151">بلاستيك (ملوّن)</translation>
@@ -2607,12 +2607,12 @@
           <ph name="LIST_ITEM"/>ملفات تعريف الارتباط وبيانات المواقع الإلكترونية
           <ph name="LIST_ITEM"/>المعلومات التي تم إدخالها في النماذج
         <ph name="END_LIST"/></translation>
-<translation id="5434803328547504573">‏لإتمام عملية الدفع بشكل أسرع، يمكنك حفظ رمز التحقق من البطاقة (CVC) هذا في "محفظة Brave" (<ph name="ACCOUNT_EMAIL"/>)</translation>
+<translation id="5434803328547504573">‏لإتمام عملية الدفع بشكل أسرع، يمكنك حفظ رمز التحقق من البطاقة (CVC) هذا في "محفظة Crux" (<ph name="ACCOUNT_EMAIL"/>)</translation>
 <translation id="5436307623797390637">التطبيقات على الجهاز</translation>
 <translation id="543656192084990644">غير مسموح باستخدام أدوات استشعار الحركة</translation>
 <translation id="5441409130426352029">‏‫‎<ph name="ATTRIBUTE_VALUE"/>، كان سابقًا ‎<ph name="PREVIOUS_VALUE"/></translation>
 <translation id="5443468954631487277">ترتيب عكسي والوجه للأعلى</translation>
-<translation id="5447103258548475868">‏حفظ جواز السفر في "محفظة Brave"</translation>
+<translation id="5447103258548475868">‏حفظ جواز السفر في "محفظة Crux"</translation>
 <translation id="5447235695608032700">السماح للموقع الإلكتروني <ph name="SITE"/> باستخدام معلوماتك المحفوظة عليه</translation>
 <translation id="5447973833955560753">كلمة مرور الاسترداد</translation>
 <translation id="5452270690849572955">لا يمكن العثور على صفحة <ph name="HOST_NAME"/> هذه.</translation>
@@ -2664,7 +2664,7 @@
 <translation id="5523588073846127669">لا يقبل التاجر هذه البطاقة الافتراضية</translation>
 <translation id="5524476634211040742">مزيد من المعلومات حول الذكاء الاصطناعي والخصوصية</translation>
 <translation id="5525755241743357906">تعمل هذه الميزة على نسخ الملف أو نقله.</translation>
-<translation id="5526617258931667850">‏<ph name="MANAGE_CHROMEOS_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>، اضغط على المفتاح Tab ثم المفتاح Enter لتخصيص أدوات تسهيل الاستخدام في إعدادات نظام التشغيل Brave.</translation>
+<translation id="5526617258931667850">‏<ph name="MANAGE_CHROMEOS_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>، اضغط على المفتاح Tab ثم المفتاح Enter لتخصيص أدوات تسهيل الاستخدام في إعدادات نظام التشغيل Crux.</translation>
 <translation id="55293785478302737">خزم الحواف</translation>
 <translation id="5534785731327961487">صفقة جيدة الآن</translation>
 <translation id="5536471014287260753">{DOMAIN_COUNT,plural, =1{بالإضافة إلى موقع إلكتروني واحد (المزيد على الأجهزة التي تمت مزامنتها)}zero{بالإضافة إلى # موقع إلكتروني (المزيد على الأجهزة التي تمت مزامنتها)}two{بالإضافة إلى موقعَين إلكترونيَين (المزيد على الأجهزة التي تمت مزامنتها)}few{بالإضافة إلى # مواقع إلكترونية (المزيد على الأجهزة التي تمت مزامنتها)}many{بالإضافة إلى # موقعًا إلكترونيًا (المزيد على الأجهزة التي تمت مزامنتها)}other{بالإضافة إلى # موقع إلكتروني (المزيد على الأجهزة التي تمت مزامنتها)}}</translation>
@@ -2689,7 +2689,7 @@
 <translation id="5561747310506483298">بطاقات الهوية</translation>
 <translation id="55635442646131152">مخطط المستند</translation>
 <translation id="7635873558721488123">‏لاستخدام موقعك الجغرافي، يجب منح Crux إذن الوصول في <ph name="LINK"/>.</translation>
-<translation id="5565613377956908865">‏إضافة بطاقة تعريف إلى "محفظة Brave"</translation>
+<translation id="5565613377956908865">‏إضافة بطاقة تعريف إلى "محفظة Crux"</translation>
 <translation id="5565735124758917034">نشط</translation>
 <translation id="5570825185877910964">حماية الحساب</translation>
 <translation id="5571083550517324815">لا يمكن الاستلام من هذا العنوان. اختَر عنوانًا آخر.</translation>
@@ -2719,7 +2719,7 @@
 <translation id="5610142619324316209">التحقق من الاتصال</translation>
 <translation id="5610807607761827392">يمكنك إدارة البطاقات والعناوين في <ph name="BEGIN_LINK"/>الإعدادات<ph name="END_LINK"/>.</translation>
 <translation id="5611398002774823980">الحفظ في الحساب</translation>
-<translation id="2012723355262040739">‏ترجمة هذه الصفحة باستخدام "ترجمة Brave"</translation>
+<translation id="970639264920395051">‏ترجمة هذه الصفحة باستخدام "ترجمة Crux"</translation>
 <translation id="5612720917913232150">يريد <ph name="URL"/> استخدام الموقع الجغرافي لجهاز الكمبيوتر.</translation>
 <translation id="5613117810542399920">تمت إعادة إجراء التعليق التوضيحي</translation>
 <translation id="5613958591683399697">طرح أسئلة على <ph name="ENGINE_NAME"/></translation>
@@ -2746,7 +2746,7 @@
 <translation id="5648166631817621825">آخر 7 أيام</translation>
 <translation id="5649053991847567735">عمليات التنزيل التلقائية</translation>
 <translation id="5651323159439184939">إدخال الورق عن طريق جرّار</translation>
-<translation id="5653681867130739344">‏تعديل معلومات بطاقة الهوية بأمان في "محفظة Brave"</translation>
+<translation id="5653681867130739344">‏تعديل معلومات بطاقة الهوية بأمان في "محفظة Crux"</translation>
 <translation id="5654927323611874862">مُعرّف تقرير الأعطال الذي تم تحميله:</translation>
 <translation id="5654965123204121933">‏لا يتضمّن عنوان URL سلسلة الاستبدال المطلوبة <ph name="SEARCH_TERMS_REPLACEMENT"/>‏: <ph name="SEARCH_URL"/></translation>
 <translation id="5659593005791499971">البريد الإلكتروني</translation>
@@ -2775,7 +2775,7 @@
 <translation id="5715150588940290235">هل تريد حذف رموز الأمان المحفوظة؟</translation>
 <translation id="5715918316982363436">‫<ph name="TAB_COUNT"/> من <ph name="WINDOW_COUNT"/> على هذا الجهاز</translation>
 <translation id="5716325061445053985">انقر لفتح علامة التبويب على هاتفك</translation>
-<translation id="5717281954932320486">‏يمكنك ملء معلومات بطاقة الدفع تلقائيًا عند إتمام الدفع على الإنترنت. وللعلم، يتم حفظ البطاقات في "محفظة Brave" بشكل آمن.</translation>
+<translation id="5717281954932320486">‏يمكنك ملء معلومات بطاقة الدفع تلقائيًا عند إتمام الدفع على الإنترنت. وللعلم، يتم حفظ البطاقات في "محفظة Crux" بشكل آمن.</translation>
 <translation id="5718326209176373202">إضافة تعليقات توضيحية نصية</translation>
 <translation id="5718601519531438273">يتم تضمين معلومات مثل جوازات السفر ورخص القيادة</translation>
 <translation id="5720705177508910913">المستخدم الحالي</translation>
@@ -2796,7 +2796,7 @@
 <translation id="573974402615125334">لمشاركة مجموعات علامات التبويب والانضمام إليها والتعاون فيها، يجب مزامنة السجلّ وعلامات التبويب</translation>
 <translation id="5740911612628596808">‏ظرف C9</translation>
 <translation id="574392208103952083">متوسط</translation>
-<translation id="5744350700955456407">‏يمكن لميزة "الملء التلقائي المحسّن" الآن العثور على المعلومات وإدخالها، مثل أرقام الطلبات ورموز تأكيد الرحلات الجوية، من تطبيقات مثل Gmail و"صور Brave"</translation>
+<translation id="5744350700955456407">‏يمكن لميزة "الملء التلقائي المحسّن" الآن العثور على المعلومات وإدخالها، مثل أرقام الطلبات ورموز تأكيد الرحلات الجوية، من تطبيقات مثل Gmail و"صور Crux"</translation>
 <translation id="6049552423945078088">‏يعالج Crux عناوين الصفحات وعناوين URL في السحابة الإلكترونية</translation>
 <translation id="5745733273847572235">السماح للموقع الإلكتروني بطلب معرفة موقعك الجغرافي</translation>
 <translation id="5750869797196646528">تتبُّع اليد</translation>
@@ -2841,7 +2841,7 @@
 <translation id="5820751560028604030">تم حظر التنزيل على الجهاز</translation>
 <translation id="5826507051599432481">‏الاسم الشائع (CN)</translation>
 <translation id="5830698870816298009">استخدام الكاميرا وتحريكها</translation>
-<translation id="5831217499016131155">‏محفظة Brave</translation>
+<translation id="5831217499016131155">‏محفظة Crux</translation>
 <translation id="5832976493438355584">تم قفلها</translation>
 <translation id="5837220895135257862">يُرجى إخلاء بعض المساحة في <ph name="CLOUD_PROVIDER"/> قبل إعادة المحاولة</translation>
 <translation id="5838278095973806738">يجب عدم إدخال معلومات حسّاسة على هذا الموقع (مثل كلمات المرور أو بطاقات الائتمان) لأنه قد تتم سرقتها من قِبل المهاجمين.</translation>
@@ -2850,7 +2850,7 @@
 <translation id="5841007907672481419">من <ph name="TYPE_1"/></translation>
 <translation id="5843987376989109187">هذه اللغة غير متوفّرة بعد.
     <ph name="BEGIN_LINK"/>مزيد من المعلومات<ph name="END_LINK"/></translation>
-<translation id="5848445080378515710">‏بعد مراجعة طلبك، عليك تسجيل الدخول أو إنشاء حساب باستخدام "<ph name="BNPL_ISSUER_NAME"/>". وسيتم ربط هذا الحساب تلقائيًا في "محفظة Brave".</translation>
+<translation id="5848445080378515710">‏بعد مراجعة طلبك، عليك تسجيل الدخول أو إنشاء حساب باستخدام "<ph name="BNPL_ISSUER_NAME"/>". وسيتم ربط هذا الحساب تلقائيًا في "محفظة Crux".</translation>
 <translation id="4888128565913009936">‏سيتم ربط حساب Pix بحساب <ph name="ACCOUNT_EMAIL"/>. لإيقاف ميزة "رصد رمز Pix"، يُرجى الانتقال إلى <ph name="BEGIN_LINK1"/>إعدادات Crux<ph name="END_LINK1"/>.</translation>
 <translation id="5851548754964597211">قائمة علامات التبويب</translation>
 <translation id="5851868085455377790">جهة الإصدار</translation>
@@ -2865,7 +2865,7 @@
 <translation id="5866898949289125849">أنت تطّلع على صفحة أدوات المطوّرين.</translation>
 <translation id="5869405914158311789">لا يمكن الوصول إلى الموقع الإلكتروني هذا</translation>
 <translation id="5869522115854928033">كلمات المرور المحفوظة</translation>
-<translation id="5872115357279348603">‏تعديل "رقم المسافر المعروف" بأمان في "محفظة Brave"</translation>
+<translation id="5872115357279348603">‏تعديل "رقم المسافر المعروف" بأمان في "محفظة Crux"</translation>
 <translation id="5872215789867188990">لم تعُد مجموعة علامات التبويب "<ph name="GROUP_TITLE"/>" متوفّرة</translation>
 <translation id="5872692522325383488">‏تم حفظ رقم الحساب بصيغة IBAN</translation>
 <translation id="5879989559903563723">غير مسموح بهذا الإذن في "وضع الضيف"</translation>
@@ -2877,17 +2877,17 @@
 <translation id="6041757544816602030">‏للحصول على السجلّ من أجهزتك الأخرى، يجب إثبات هويتك ومزامنة السجلّ وعلامات التبويب. ويمكنك إيقاف المزامنة في أي وقت من خلال الإعدادات. وقد تستخدم Crux السجلّ لتخصيص "بحث Crux" والخدمات الأخرى.</translation>
 <translation id="5895138241574237353">إعادة التشغيل</translation>
 <translation id="5895187275912066135">تاريخ الإصدار</translation>
-<translation id="3476147989326158506">‏يحاول Brave عرض المعلومات الحساسة</translation>
+<translation id="3476147989326158506">‏يحاول Crux عرض المعلومات الحساسة</translation>
 <translation id="5898767305816764989">‏الزر "يعجبني": اضغط على Enter لإرسال ملاحظات بأنّ <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/> يعجبك</translation>
 <translation id="5901630391730855834">أصفر</translation>
-<translation id="5902204772823742902">‏إضافة رخصة القيادة بأمان إلى "محفظة Brave"</translation>
+<translation id="5902204772823742902">‏إضافة رخصة القيادة بأمان إلى "محفظة Crux"</translation>
 <translation id="5903264686717710770">العنوان:</translation>
 <translation id="3490716697187977931">‏يمكن أن يساعدك عنوان عملك في إنجاز المزيد على مختلف خدمات Crux، كالحصول على نتائج بحث واتجاهات في "خرائط Crux" أكثر صلة باهتماماتك. ويمكنك تعديل عنوانك أو حذفه<ph name="BEGIN_LINK"/> في حسابك على Crux ‏(<ph name="ACCOUNT"/>)‏<ph name="END_LINK"/>.</translation>
 <translation id="5908541034548427511"><ph name="TYPE_1"/> (تمت المزامنة)</translation>
 <translation id="5910140988253729859">التراجع عن الملء التلقائي</translation>
 <translation id="5911110632211230665">فتح الملفات محظور</translation>
-<translation id="5912796581727968237">‏فتح "محفظة Brave"</translation>
-<translation id="5914185423510719251">‏يجب حفظ رقم KTN في "محفظة Brave"</translation>
+<translation id="5912796581727968237">‏فتح "محفظة Crux"</translation>
+<translation id="5914185423510719251">‏يجب حفظ رقم KTN في "محفظة Crux"</translation>
 <translation id="5914465277418006379">تمت إضافة علامة التبويب هذه من قِبل "<ph name="MEMBER_FIRST_NAME"/>"</translation>
 <translation id="59174027418879706">تم التفعيل</translation>
 <translation id="5917538780499455803">حفظ معلومات بطاقة التعريف بأمان</translation>
@@ -2995,7 +2995,7 @@
 <translation id="6085149458302186532">تصنيفات (ملوّنة)</translation>
 <translation id="6087312102907839798">عمليات البحث ذات الصلة</translation>
 <translation id="7338908465647679530">‏ستظل علامات التبويب التي تحذفها من سجلّ Crux معروضة في جداول المقارنة</translation>
-<translation id="6091115085465716987">‏شعار "محفظة Brave"</translation>
+<translation id="6091115085465716987">‏شعار "محفظة Crux"</translation>
 <translation id="6091691259076781835">‏للدفع بشكل أسرع، يمكنك حفظ رمز التحقّق من البطاقة (CVC) هذا على جهازك</translation>
 <translation id="6093599771645355227">أصفر 1</translation>
 <translation id="6093795393556121384">تم التحقق من صلاحية بطاقتك</translation>
@@ -3013,8 +3013,8 @@
 <translation id="6107864469867367783">تم تغيير اسم المجموعة من قِبل "<ph name="USER_DISPLAY_NAME"/>"</translation>
 <translation id="6107924765192360631">ابدأ بكتابة بضع كلمات أو مسودة أولية للحصول على اقتراحات الكتابة.</translation>
 <translation id="6108580855199168381">تفاصيل الشهادة</translation>
-<translation id="5539282829066374332">‏محرك البحث الخاص بك في Brave</translation>
-<translation id="1715537866439612181">‏يتم إرسال عمليات البحث وأفضل النتائج المطابِقة ومحتوى الصفحات إلى Brave، وقد يطّلع عليها فريق من المراجعين لتحسين هذه الميزة.</translation>
+<translation id="5539282829066374332">‏محرك البحث الخاص بك في Crux</translation>
+<translation id="1715537866439612181">‏يتم إرسال عمليات البحث وأفضل النتائج المطابِقة ومحتوى الصفحات إلى Crux، وقد يطّلع عليها فريق من المراجعين لتحسين هذه الميزة.</translation>
 <translation id="6111759749003439722">السماح بطلب الوصول إلى التطبيقات والخدمات الأخرى على هذا الجهاز</translation>
 <translation id="6116338172782435947">الاطلاع على النصوص والصور التي تم نسخها إلى الحافظة</translation>
 <translation id="2868380139519744269">‏زر إدارة البيانات في حسابك: يمكنك النقر عليه لإدارة معلومات Crux التي يتم حفظها في حسابك على Crux</translation>
@@ -3050,7 +3050,7 @@
 <translation id="6165508094623778733">مزيد من المعلومات</translation>
 <translation id="6167577165590485365">وقت آخر محاولة استرجاع:</translation>
 <translation id="6171968084616623939">القيمة "<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>" غير صالحة.</translation>
-<translation id="1057223975912338979">‏يحاول Brave إثبات هويتك لملء معلومات الدفع.</translation>
+<translation id="1057223975912338979">‏يحاول Crux إثبات هويتك لملء معلومات الدفع.</translation>
 <translation id="6175423614837252320">‏تم حفظ الصورة في Google Drive</translation>
 <translation id="6176387967264100435">هذا السعر مرتفع</translation>
 <translation id="6177128806592000436">إن اتصالك بهذا الموقع غير آمن</translation>
@@ -3074,7 +3074,7 @@
 <translation id="5409983246084597965">‏هل تريد إزالة العنوان من Crux؟</translation>
 <translation id="622039917539443112">الطي بشكلٍ متوازٍ</translation>
 <translation id="6221286101741304627">للخروج من وضع "ملء الشاشة"، اضغط على |<ph name="ACCELERATOR"/>|</translation>
-<translation id="5286511760116495417">‏هل تريد حفظ بيانات هذه البطاقة في حسابك على Brave؟</translation>
+<translation id="5286511760116495417">‏هل تريد حفظ بيانات هذه البطاقة في حسابك على Crux؟</translation>
 <translation id="6222527803348563979">أدوات مكتبية</translation>
 <translation id="62231116988543150">إمكانية تثبيت تطبيقات الويب</translation>
 <translation id="8830711390711536878">‏<ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>، اضغط على مفتاح Tab ثم مفتاح Enter لتخصيص أدوات تسهيل الاستخدام في إعدادات Crux</translation>
@@ -3095,7 +3095,7 @@
 <translation id="6248988683584659830">البحث في الإعدادات</translation>
 <translation id="6251906504834538140">{0,plural, =1{تم حظر نقل الملف}zero{تم حظر نقل <ph name="FILE_COUNT"/> ملف}two{تم حظر نقل ملفَين (<ph name="FILE_COUNT"/>)}few{تم حظر نقل <ph name="FILE_COUNT"/> ملفات}many{تم حظر نقل <ph name="FILE_COUNT"/> ملفًا}other{تم حظر نقل <ph name="FILE_COUNT"/> ملف}}</translation>
 <translation id="1666940053345569128">‏<ph name="MANAGE_CHROME_DOWNLOADS_FOCUSED_FRIENDLY_MATCH_TEXT"/>، اضغط على مفتاح Tab ثم مفتاح Enter لإدارة الملفات التي تم تنزيلها في Crux.</translation>
-<translation id="6253380015872250643">‏حفظ بيانات البطاقة في "محفظة Brave"</translation>
+<translation id="6253380015872250643">‏حفظ بيانات البطاقة في "محفظة Crux"</translation>
 <translation id="6254436959401408446">لا تتوفر ذاكرة كافية لفتح هذه الصفحة</translation>
 <translation id="625463612687472648">إيقاف السماح بالأذونات</translation>
 <translation id="6259156558325130047">إعادة إ&amp;جراء الترتيب</translation>
@@ -3202,7 +3202,7 @@
 <translation id="6412543105195503444">مربّع حوار موافقة أحد الوالدَين</translation>
 <translation id="6416877227920300343">EDP</translation>
 <translation id="6418199314628742460">يُرجى التأكّد من أنّ البيانات الشخصية أو المتعلّقة بالعمل تم تخزينها خارج الجهاز.</translation>
-<translation id="6422648598133086441">‏تعديل معلومات المركبة بأمان في "محفظة Brave"</translation>
+<translation id="6422648598133086441">‏تعديل معلومات المركبة بأمان في "محفظة Crux"</translation>
 <translation id="6425092077175753609">متعدد الأبعاد</translation>
 <translation id="6427730057873428458">الطي على شكل بوابة</translation>
 <translation id="6429267199680088961">A4 Tab</translation>
@@ -3287,10 +3287,10 @@
 <translation id="4826217201892043009">‏زر إدارة طرق الدفع: انقر على هذا الزر لإدارة الدفعات ومعلومات بطاقة الائتمان في إعدادات Crux.</translation>
 <translation id="6569060085658103619">أنت تعرض صفحة إضافة</translation>
 <translation id="6573200754375280815">عمل ثقبَين يمينًا</translation>
-<translation id="2679746641101586196">‏يحاول Brave تعبئة معلوماتك الحساسة على "<ph name="APP_NAME"/>".</translation>
+<translation id="2679746641101586196">‏يحاول Crux تعبئة معلوماتك الحساسة على "<ph name="APP_NAME"/>".</translation>
 <translation id="6578434528542148658">رقم تعريف الإضافة غير صالح.</translation>
 <translation id="6048680885549064377">‏يتضمّن هذا الموقع الإلكتروني مهاجمِين قد يتمكّنون من تثبيت برامج ضارة تسرق أو تحذف بيانات، مثل كلمات المرور أو الصور أو الرسائل أو أرقام بطاقات الائتمان. وينصح Crux بشدّة بالرجوع إلى وضع الأمان. <ph name="BEGIN_LEARN_MORE_LINK"/>مزيد من المعلومات حول هذا التحذير<ph name="END_LEARN_MORE_LINK"/></translation>
-<translation id="6583309742916093092">‏بيانات البطاقات المحفوظة في "محفظة Brave"</translation>
+<translation id="6583309742916093092">‏بيانات البطاقات المحفوظة في "محفظة Crux"</translation>
 <translation id="695814649143970687">‏تم حفظ بيانات هذه البطاقة في "محفظة Crux" لتسهيل استخدامها على مختلف منتجات Crux</translation>
 <translation id="6587893660316489419">‏ظرف B5</translation>
 <translation id="6587923378399804057">الرابط الذي نسخته</translation>
@@ -3304,7 +3304,7 @@
 <translation id="2657580905078731535">‏مزيد من المعلومات عن محرك البحث في Crux</translation>
 <translation id="6615297766614333076">المكدِّس 2</translation>
 <translation id="6619496928666593220">‏لم يتم إدخال رقم الحساب بصيغة IBAN</translation>
-<translation id="662009501953240458">‏إضافة معلومات المركبة بأمان إلى "محفظة Brave"</translation>
+<translation id="662009501953240458">‏إضافة معلومات المركبة بأمان إلى "محفظة Crux"</translation>
 <translation id="6624427990725312378">معلومات الاتصال</translation>
 <translation id="6625629379283886932">أريد تعلّم كيفية إنشاء التعليمات البرمجية</translation>
 <translation id="6628463337424475685">بحث <ph name="ENGINE"/></translation>
@@ -3337,7 +3337,7 @@
 <translation id="6670729408462528018">معرض الصور</translation>
 <translation id="6675846980676550611">غير مسموح باستخدام الواقع المعزَّز</translation>
 <translation id="6677738644213083042">الانتقال إلى علامة التبويب هذه</translation>
-<translation id="7691784300114873847">‏يحاول متصفِّح Brave إدخال كلمة مرورك على <ph name="APP_NAME"/>.</translation>
+<translation id="7691784300114873847">‏يحاول متصفِّح Crux إدخال كلمة مرورك على <ph name="APP_NAME"/>.</translation>
 <translation id="668132230070712111">‏تم حفظ الفيديو في Google Drive</translation>
 <translation id="6681790815630918386">‏تم حفظ رمز CVC</translation>
 <translation id="6687230248707087982">ظرف (عادي)</translation>
@@ -3443,7 +3443,7 @@
 <translation id="6860888819347870819">السماح بطلب فتح النوافذ باستخدام وضع "نافذة ضمن النافذة"</translation>
 <translation id="6864189428899665393">‏‎267 × 389 ملم</translation>
 <translation id="6865412394715372076">يتعذَّر إثبات ملكية هذه البطاقة الآن</translation>
-<translation id="6871073333584947219">‏تم إغلاق البطاقة السفلية لإشعار "محفظة Brave".</translation>
+<translation id="6871073333584947219">‏تم إغلاق البطاقة السفلية لإشعار "محفظة Crux".</translation>
 <translation id="6871813064737840684">سجلّ الأسعار على الويب لهذا الخيار</translation>
 <translation id="6873456682041376666">الدُرج العلوي</translation>
 <translation id="6874604403660855544">إعا&amp;دة الإضافة</translation>
@@ -3475,7 +3475,7 @@
 <translation id="691046363691324218">رقم التعويض</translation>
 <translation id="6915804003454593391">المستخدم:</translation>
 <translation id="6916193791494646625">أدخِل سببًا للتنزيل (مطلوب).</translation>
-<translation id="6917795328362592458">‏استُخدمت كلمة المرور التي أدخلتها للتو في عملية اختراق للبيانات. لتأمين حساباتك، ينصح "مدير كلمات المرور" في Brave بالتحقّق من كلمات المرور المحفوظة.</translation>
+<translation id="6917795328362592458">‏استُخدمت كلمة المرور التي أدخلتها للتو في عملية اختراق للبيانات. لتأمين حساباتك، ينصح "مدير كلمات المرور" في Crux بالتحقّق من كلمات المرور المحفوظة.</translation>
 <translation id="8943352116249967934">‏لمشاركة مجموعات علامات التبويب والانضمام إليها والتعاون فيها، افتح الإعدادات وفعِّل خيار "السماح بتسجيل الدخول إلى Crux"</translation>
 <translation id="6921197121276419421">يُسمح بتثبيت تطبيقات الويب</translation>
 <translation id="6922905531092220751">إزالة الصورة المُرفقة</translation>
@@ -3486,7 +3486,7 @@
 <translation id="6927878187051807444">ملفات الكاميرا ولقطات الشاشة</translation>
 <translation id="8053763150868966043">‏<ph name="BEGIN_BOLD"/>يتيح لك محرك البحث التلقائي البحث على الإنترنت ويفعِّل ميزات Crux<ph name="END_BOLD"/>، مثل البحث من شريط العناوين ومن الصور على صفحات الويب. قد لا تتوفر إحدى الميزات إذا لم يكن محرك البحث الخاص بك يتيحها.</translation>
 <translation id="682780861464760533">‏هذا الاسم من حسابك على Crux</translation>
-<translation id="6935077351544118151">‏يمكنك الآن ملء بطاقات الولاء تلقائيًا من "محفظة Brave"</translation>
+<translation id="6935077351544118151">‏يمكنك الآن ملء بطاقات الولاء تلقائيًا من "محفظة Crux"</translation>
 <translation id="6935179587384421592"><ph name="SIZE"/> قد يتم تحميل بعض المواقع بشكل أبطأ عند زيارتها في المرة القادمة.</translation>
 <translation id="6936976777388162184">‏هذا جهاز مُزوَّد بترخيص مجمّع ولا يمكن إدراجه ضمن "ترقية Kiosk and Signage".</translation>
 <translation id="6942444979237658241">التعليقات في مجموعة "<ph name="GROUP_NAME"/>"</translation>
@@ -3566,7 +3566,7 @@
 <translation id="7058163556978339998">لقد تحقّق متصفّح <ph name="BROWSER"/> من أن <ph name="ISSUER"/> أصدر شهادة الموقع الإلكتروني هذه.</translation>
 <translation id="7058774143982824355">‏خدمة التحليل اللغوي لكلمات المرور في ملف CSV</translation>
 <translation id="7059913660448028407">الخيار غير متوفّر حاليًا</translation>
-<translation id="7062344833049251424">‏يمكنك حفظ بيانات البطاقة وعنوان إرسال الفواتير في "محفظة Brave" للدفع بشكلٍ أسرع في المرة القادمة</translation>
+<translation id="7062344833049251424">‏يمكنك حفظ بيانات البطاقة وعنوان إرسال الفواتير في "محفظة Crux" للدفع بشكلٍ أسرع في المرة القادمة</translation>
 <translation id="451301936389928787">‏إضافة عناوين وإدارتها في إعدادات متصفّح Crux</translation>
 <translation id="7063157783216323487">أخضر 2</translation>
 <translation id="7064851114919012435">معلومات الاتصال</translation>
@@ -3629,7 +3629,7 @@
 <translation id="7162277662076933695">قارئ البطاقات الذكية</translation>
 <translation id="7163295244162773898">{0,plural, =1{هل تريد نسخ الملف السرّي؟}zero{هل تريد نسخ الملفات السرّية؟}two{هل تريد نسخ الملفَّين السرّيَّين؟}few{هل تريد نسخ الملفات السرّية؟}many{هل تريد نسخ الملفات السرّية؟}other{هل تريد نسخ الملفات السرّية؟}}</translation>
 <translation id="7168625890036931112">‫"<ph name="DATA_CONTROLS_RESTRICTION"/>" ليس شرطًا متوافقًا على هذا النظام الأساسي</translation>
-<translation id="7170930892977483182">‏سيتم حذف كل رموز الأمان المحفوظة على جهازك وفي "محفظة Brave"</translation>
+<translation id="7170930892977483182">‏سيتم حذف كل رموز الأمان المحفوظة على جهازك وفي "محفظة Crux"</translation>
 <translation id="717330890047184534">‏معرّف GAIA:</translation>
 <translation id="7173338713290252554">سجلّ سعر المنتج على الويب</translation>
 <translation id="7174545416324379297">تم الدمج</translation>
@@ -3673,7 +3673,7 @@
 التفاصيل الإضافية:
 <ph name="DEBUG_INFO"/></translation>
 <translation id="7252424535852086046">لحذف هذه البيانات، يُرجى الانتقال إلى إعدادات إدارتها</translation>
-<translation id="7253051586755429279">‏تعديل رقم الإنصاف (Redress number) بأمان في "محفظة Brave"</translation>
+<translation id="7253051586755429279">‏تعديل رقم الإنصاف (Redress number) بأمان في "محفظة Crux"</translation>
 <translation id="7255540419660272073">‏الزر "لا يعجبني": اضغط على مفتاح Enter لفتح نموذج لإرسال ملاحظات مفصّلة حول سبب عدم إعجابك بـ <ph name="THUMBS_DOWN_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/></translation>
 <translation id="7256634549594854023">الدُرج الخلفي</translation>
 <translation id="725866823122871198">تعذر إنشاء اتصال خاص بـ <ph name="BEGIN_BOLD"/><ph name="DOMAIN"/><ph name="END_BOLD"/> نظرًا لأن التاريخ والوقت لجهاز الكمبيوتر (<ph name="DATE_AND_TIME"/>) غير صحيحين.</translation>
@@ -3681,7 +3681,7 @@
 <translation id="7261463765917514051">إكمال عمليات الدفع بأمان باستخدام ميزة "الملء التلقائي"</translation>
 <translation id="7265608370113700582">يتوفّر العنوان على هذا الجهاز فقط.</translation>
 <translation id="7266094331715305887">التطبيقات على الجهاز</translation>
-<translation id="7268742523336093718">‏إضافة بيانات جواز السفر بأمان إلى "محفظة Brave"</translation>
+<translation id="7268742523336093718">‏إضافة بيانات جواز السفر بأمان إلى "محفظة Crux"</translation>
 <translation id="7269151392155523061">يجب ألا يكون الاختصار مطابِقًا للكلمة الرئيسية لمُجمِّع البحث التي حدّدتها <ph name="SEARCH_AGGREGATOR_SETTINGS_POLICY"/>‏: <ph name="SHORTCUT_NAME"/></translation>
 <translation id="7271135282910524932">حدث خطأ في إجراءات الحماية أو السياسات التي وضعتها مؤسستك. يُرجى إعادة المحاولة لاحقًا أو التواصل مع المشرف.</translation>
 <translation id="7273111226200291353">‏يتم إرسال الملفات التي تنزِّلها إلى Google Cloud أو جهات خارجية لتحليلها. على سبيل المثال، قد يتم فحص هذه الملفات بحثًا عن بيانات حسّاسة أو برامج ضارة وتخزينها استنادًا إلى سياسات الشركة، وقد تظهر للمشرف.</translation>
@@ -3691,11 +3691,11 @@
 <translation id="7286908876112207905">لا يُسمح بلصق هذا المحتوى في هذا الموقع الإلكتروني.</translation>
 <translation id="7291578327729322058">إضافة رخصة قيادة</translation>
 <translation id="7292031607255951991">اسم المستلم</translation>
-<translation id="7297228218361240128">‏حفظ المعلومات في "محفظة Brave" من الصفحات التي تتم زيارتها</translation>
+<translation id="7297228218361240128">‏حفظ المعلومات في "محفظة Crux" من الصفحات التي تتم زيارتها</translation>
 <translation id="7298195798382681320">موصى بها</translation>
 <translation id="7299471494012161875">أجهزة العرض الملحقة المتّصلة</translation>
 <translation id="7299721129597238157">حذف الإشارة المرجعية</translation>
-<translation id="7299769361777046949">‏إدارة بطاقات الولاء في "محفظة Brave"</translation>
+<translation id="7299769361777046949">‏إدارة بطاقات الولاء في "محفظة Crux"</translation>
 <translation id="7304030187361489308">مرتفع</translation>
 <translation id="4395924994758366901">‏إدارة إعدادات خصوصية حسابك على Crux</translation>
 <translation id="7305756307268530424">تشغيل اللعبة ببطء</translation>
@@ -3772,7 +3772,7 @@
     &lt;/ol&gt;</translation>
 <translation id="7410852728357935715">البث على جهاز</translation>
 <translation id="741204030948306876">نعم، أوافق</translation>
-<translation id="7412081313067625215">‏تم حفظ بطاقتك في "محفظة Brave"، ما يسمح لك بملء بياناتها تلقائيًا عند إجراء عمليات شراء مستقبلية</translation>
+<translation id="7412081313067625215">‏تم حفظ بطاقتك في "محفظة Crux"، ما يسمح لك بملء بياناتها تلقائيًا عند إجراء عمليات شراء مستقبلية</translation>
 <translation id="7416351320495623771">إدارة كلمات المرور…</translation>
 <translation id="741772962178517671">Affirm</translation>
 <translation id="7419106976560586862">مسار الملف الشخصي</translation>
@@ -3864,10 +3864,10 @@
 <translation id="7561202748196702434">التصفّح في "الوضع المعزول"</translation>
 <translation id="7561784249784255101">قرص رقمي متعدد الاستخدامات</translation>
 <translation id="7567204685887185387">هذا الخادم لم يتمكن من إثبات أن ذلك <ph name="DOMAIN"/>؛ بل إنه شهادة أمان تم إصدارها عن طريق الاحتيال. وربما يكون سبب ذلك خطأ في التكوين أو مهاجمًا يعترض اتصالك.</translation>
-<translation id="8661288256654172117">‏يحاول Brave إدخال كلمة مرورك في "<ph name="APP_NAME"/>".</translation>
+<translation id="8661288256654172117">‏يحاول Crux إدخال كلمة مرورك في "<ph name="APP_NAME"/>".</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{ما مِن علامات تبويب على هذا الجهاز}=1{علامة تبويب واحدة على هذا الجهاز}two{علامتا تبويب على هذا الجهاز}few{‫# علامات تبويب على هذا الجهاز}many{‫# علامة تبويب على هذا الجهاز}other{‫# علامة تبويب على هذا الجهاز}}</translation>
 <translation id="7569983096843329377">أسود</translation>
-<translation id="7570524564113479209">‏ما رأيك في تعديل بيانات بطاقة التعريف في "محفظة Brave"؟</translation>
+<translation id="7570524564113479209">‏ما رأيك في تعديل بيانات بطاقة التعريف في "محفظة Crux"؟</translation>
 <translation id="7570862164055912832">أرقام التعويض</translation>
 <translation id="2153725407532431107">‏"وضع AI" من Crux</translation>
 <translation id="7575207903026901870">‏إزالة زر "الاقتراحات"، اضغط على مفتاح Enter لإزالة هذا الاقتراح</translation>
@@ -3880,7 +3880,7 @@
 <translation id="7584287158780898016">ننصحك بتفعيل تنبيهات ميزة "تتبُّع الأسعار"</translation>
 <translation id="7586676035079382730">تم رفض طلب إرسال الإشعارات.</translation>
 <translation id="7588707273764747927">نقل</translation>
-<translation id="8492508688553753267">‏قد يتضمّن حسابك على Brave <ph name="BEGIN_LINK_GAA"/>نشاطك على تطبيقات Gemini<ph name="END_LINK_GAA"/></translation>
+<translation id="8492508688553753267">‏قد يتضمّن حسابك على Crux <ph name="BEGIN_LINK_GAA"/>نشاطك على تطبيقات Gemini<ph name="END_LINK_GAA"/></translation>
 <translation id="7591288787774558753">هل تريد مشاركة المحتوى السرّي؟</translation>
 <translation id="7591636454931265313">يحاول <ph name="EMBEDDED_URL"/> استخدام بيانات الموقع الإلكتروني وملفات تعريف الارتباط على <ph name="TOP_LEVEL_URL"/>.</translation>
 <translation id="7592362899630581445">تنتهك شهادة الخادم القيود المفروضة على الاسم.</translation>
@@ -3890,7 +3890,7 @@
 <translation id="7599089013883397081">انتهت مهلة التنزيل</translation>
 <translation id="2437899040928812010">‏طرح سؤال على Crux حول هذه الصفحة</translation>
 <translation id="7606123685356405076">‏نماذج Gemini 3</translation>
-<translation id="760632772920590778">‏حفظ معلومات المركبة في "محفظة Brave"</translation>
+<translation id="760632772920590778">‏حفظ معلومات المركبة في "محفظة Crux"</translation>
 <translation id="7610193165460212391">القيمة خارج النطاق <ph name="VALUE"/>.</translation>
 <translation id="761261689936461781">سميك</translation>
 <translation id="7613889955535752492">تاريخ انتهاء الصلاحية: <ph name="EXPIRATION_MONTH"/> / <ph name="EXPIRATION_YEAR"/></translation>
@@ -3912,13 +3912,13 @@
 <translation id="4982082907016489032">‏هل تريد إزالة بطاقة الائتمان من Crux؟</translation>
 <translation id="7637586430889951925">{COUNT,plural, =0{ما مِن كلمات مرور}=1{لديك كلمة مرور واحدة في حسابك (ضمن <ph name="DOMAIN_LIST"/>)}two{لديك كلمتا مرور في حسابك (ضمن <ph name="DOMAIN_LIST"/>)}few{لديك # كلمات مرور في حسابك (ضمن <ph name="DOMAIN_LIST"/>)}many{لديك # كلمة مرور في حسابك (ضمن <ph name="DOMAIN_LIST"/>)}other{لديك # كلمة مرور في حسابك (ضمن <ph name="DOMAIN_LIST"/>)}}</translation>
 <translation id="7638605456503525968">المنافذ التسلسلية</translation>
-<translation id="7644100755247241229">‏يمكنك إرسال الدفعات عبر Pix إلى الشركات والأصدقاء الذين يستخدمون "محفظة Brave"</translation>
+<translation id="7644100755247241229">‏يمكنك إرسال الدفعات عبر Pix إلى الشركات والأصدقاء الذين يستخدمون "محفظة Crux"</translation>
 <translation id="7040150532019601592">‏استُخدمت كلمة المرور التي أدخلتها للتو في عملية اختراق للبيانات، لذلك ينصح "مدير كلمات المرور في Crux" بتغيير كلمة مرورك الآن.</translation>
 <translation id="7647206758853451655">جودة الطباعة</translation>
 <translation id="7648133459447652947">لإظهار المؤشر، يمكنك التبديل بين التطبيقات أو إعادة تحميل الصفحة أو الرجوع</translation>
 <translation id="764847582138410250">يمكنك مسح الرمز ضوئيًا لتسجيل الدخول باستخدام هاتفك</translation>
 <translation id="7648527891719919697">‏سيظل هذا الموقع الإلكتروني محظورًا لأنّ ميزة "الحماية المتقدّمة" مفعّلة في <ph name="BEGIN_ANDROID_SETTINGS_LINK"/>إعدادات Android<ph name="END_ANDROID_SETTINGS_LINK"/>. <ph name="BEGIN_LEARN_MORE_LINK"/>مزيد من المعلومات حول هذا التحذير<ph name="END_LEARN_MORE_LINK"/></translation>
-<translation id="7648900539798595789">‏حفظ رقم المسافر المعروف في "محفظة Brave"</translation>
+<translation id="7648900539798595789">‏حفظ رقم المسافر المعروف في "محفظة Crux"</translation>
 <translation id="7648992873808071793">تخزين الملفات على هذا الجهاز</translation>
 <translation id="7649070708921625228">مساعدة</translation>
 <translation id="7650141368285545431">استخدام مفتاح مرور من جهاز آخر</translation>
@@ -4007,7 +4007,7 @@
 <translation id="7773005668374414287">نفس الترتيب والوجه للأعلى</translation>
 <translation id="7779418012194492374">إلغاء إذن الوصول إلى "<ph name="DEVICE_NAME"/>"</translation>
 <translation id="7781829728241885113">أمس</translation>
-<translation id="7782228658217918863">‏حفظ بطاقة الهوية في "محفظة Brave"</translation>
+<translation id="7782228658217918863">‏حفظ بطاقة الهوية في "محفظة Crux"</translation>
 <translation id="7782465647372057580">يتم تشفير معلومات الحساب والحفاظ على خصوصيتها</translation>
 <translation id="7785471469930192436">يمكنك الاطّلاع على تعليمات محرّك البحث بشأن حذف سجلّ البحث، إن أمكن.</translation>
 <translation id="7785790577395078482">هذا الجهاز اللوحي</translation>
@@ -4170,7 +4170,7 @@
 <translation id="880462013002041973">‏إنشاء "جدول بيانات Crux" جديد بسرعة</translation>
 <translation id="8075898834294118863">إدارة إعدادات المواقع الإلكترونية</translation>
 <translation id="8076492880354921740">علامات التبويب</translation>
-<translation id="546884209099464360">‏قد يتضمّن حسابك على Brave نماذج أخرى من سجلّ التصفّح على <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>، مثل <ph name="BEGIN_LINK_GAA"/>نشاطك على تطبيقات Gemini<ph name="END_LINK_GAA"/></translation>
+<translation id="546884209099464360">‏قد يتضمّن حسابك على Crux نماذج أخرى من سجلّ التصفّح على <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>، مثل <ph name="BEGIN_LINK_GAA"/>نشاطك على تطبيقات Gemini<ph name="END_LINK_GAA"/></translation>
 <translation id="8077465698530018904">إزالة المنطقة المحدّدة</translation>
 <translation id="8077669823243888800">ظرف صيني رقم 8</translation>
 <translation id="8078006011486731853">{0,plural, =1{هل تريد تحميل الملف السرّي؟}zero{هل تريد تحميل الملفات السرّية؟}two{هل تريد تحميل الملفَين السرّيَين؟}few{هل تريد تحميل الملفات السرّية؟}many{هل تريد تحميل الملفات السرّية؟}other{هل تريد تحميل الملفات السرّية؟}}</translation>
@@ -4219,7 +4219,7 @@
 <translation id="8155253549374198915">علامات التبويب المفتوحة مؤخرًا</translation>
 <translation id="978770609792736127">‏يتضمّن متصفِّح Crux ميزات أمان مدمجة لحمايتك أثناء التصفُّح، مثل ميزة "التصفُّح الآمن من Crux" التي <ph name="BEGIN_LINK"/>رصدت مؤخرًا برامج ضارة<ph name="END_LINK"/> على الموقع الإلكتروني الذي حاولت الانتقال إليه.</translation>
 <translation id="8161095570253161196">استئناف التصفُّح</translation>
-<translation id="8163468049564974856">‏يمكنك تفعيل ميزة "الملء التلقائي" لإكمال عمليات الدفع على الإنترنت بأمان. وللعلم، يتم تشفير معلومات بطاقة الدفع في "محفظة Brave".</translation>
+<translation id="8163468049564974856">‏يمكنك تفعيل ميزة "الملء التلقائي" لإكمال عمليات الدفع على الإنترنت بأمان. وللعلم، يتم تشفير معلومات بطاقة الدفع في "محفظة Crux".</translation>
 <translation id="8163866351304776260">عمل أربعة ثقوب يسارًا</translation>
 <translation id="8164078261547504572">هل تريد تلقّي رسائل إلكترونية عند انخفاض الأسعار؟</translation>
 <translation id="8169175551046720804">لا يمكن ضبط المفاتيح "<ph name="DATA_CONTROLS_KEYS"/>" في القاموس ذاته.</translation>
@@ -4239,7 +4239,7 @@
 <translation id="8199437620497683918">قرص ضوئي (لامع)</translation>
 <translation id="8202097416529803614">ملخص الطلب</translation>
 <translation id="8202370299023114387">تعارض</translation>
-<translation id="912225951896594871">‏لوحة "بحث Brave"</translation>
+<translation id="5927072140642075206">‏لوحة "بحث Crux"</translation>
 <translation id="8208363704094329105">300 × 400 ملم</translation>
 <translation id="8208629719488976364">‏إنّ محتوى الصفحات التي تطبعها والمعلومات المتعلّقة بطابعتك يتم إرساله إلى Google Cloud أو جهات خارجية لتحليله. على سبيل المثال، قد يتم فحص هذا المحتوى بحثًا عن بيانات حسّاسة وتخزينه استنادًا إلى سياسات الشركة، وقد يظهر للمشرف.</translation>
 <translation id="8210490490377416373">اختيار اسم السياسة</translation>
@@ -4268,7 +4268,7 @@
 <translation id="8249296373107784235">إلغاء</translation>
 <translation id="7166560490624753859">‏تم حفظ هذا العنوان حاليًا على هذا الجهاز. لاستخدامه في جميع منتجات Crux، عليك حفظه في حسابك على Crux، <ph name="ACCOUNT"/>.</translation>
 <translation id="8250533425540303610">جارٍ تثبيت <ph name="LANGUAGE"/>…</translation>
-<translation id="8252991034201168845">‏زر إدارة إعدادات تسهيل الاستخدام، اضغط على المفتاح Enter لتخصيص أدوات تسهيل الاستخدام في إعدادات نظام التشغيل Brave.</translation>
+<translation id="8252991034201168845">‏زر إدارة إعدادات تسهيل الاستخدام، اضغط على المفتاح Enter لتخصيص أدوات تسهيل الاستخدام في إعدادات نظام التشغيل Crux.</translation>
 <translation id="8253091569723639551">عنوان إرسال الفواتير مطلوب</translation>
 <translation id="8257387598443225809">هذا التطبيق مصمّم للعمل مع الأجهزة الجوّالة</translation>
 <translation id="8258311291367036761">هل يمكنك مساعدتي في التفكير مليًا في أمر ما؟</translation>
@@ -4288,7 +4288,7 @@
 <translation id="8280630997017109758">الدُرج 11</translation>
 <translation id="8281886186245836920">التخطّي</translation>
 <translation id="8282292167096638950">حذف رخصة القيادة</translation>
-<translation id="828282277746732142">‏حفظ رقم الحساب بصيغة IBAN في "محفظة Brave"</translation>
+<translation id="828282277746732142">‏حفظ رقم الحساب بصيغة IBAN في "محفظة Crux"</translation>
 <translation id="8282947398454257691">معرفة معرّف جهازك الفريد</translation>
 <translation id="8283946103133796868">‏أريد احتساب المعدّل التراكمي (GPA) المرجَّح</translation>
 <translation id="8927468025532925340">‏إدارة إعدادات التصفّح الآمن وغيرها في إعدادات متصفّح Crux</translation>
@@ -4307,7 +4307,7 @@
 <translation id="8297545700510100061">يتم استخدام ملفات تعريف الارتباط وبيانات المواقع الإلكترونية الأخرى لتذكُّر بياناتك، مثلاً بهدف تسجيل دخولك أو تقديم إعلانات مخصّصة لك. لإدارة ملفات تعريف الارتباط لجميع المواقع الإلكترونية، يمكنك الانتقال إلى <ph name="SETTINGS"/>.</translation>
 <translation id="8298115750975731693">‏قد يتتطلب Wi-Fi الذي تستخدمه (<ph name="WIFI_NAME"/>) زيارة <ph name="BEGIN_BOLD"/><ph name="LOGIN_URL"/><ph name="END_BOLD"/>.</translation>
 <translation id="8298399736867690281">تم حفظ البطاقة على الجهاز فقط</translation>
-<translation id="8300302621078931927">‏حفظ معلومات بطاقة التعريف بأمان في "محفظة Brave"</translation>
+<translation id="8300302621078931927">‏حفظ معلومات بطاقة التعريف بأمان في "محفظة Crux"</translation>
 <translation id="8301894345671534559">أدخِل الرمز</translation>
 <translation id="830342764194666561">تم تغيير إعدادات الموقع الإلكتروني</translation>
 <translation id="830498451218851433">الطي إلى نصفَين</translation>
@@ -4351,7 +4351,7 @@
 <translation id="8371841335382565017">عرض قائمة أجهزة البث</translation>
 <translation id="8371889962595521444">شهادات الجذر المُخصَّصة</translation>
 <translation id="8374636051559112948">يختلف من جهاز إلى آخر</translation>
-<translation id="2790916299775928255">‏اللوحة الجانبية لمحرك بحث Brave</translation>
+<translation id="3330264575743871593">‏اللوحة الجانبية لمحرك بحث Crux</translation>
 <translation id="8377507422902936905">الطلبات</translation>
 <translation id="837840316697671463">إذا لم تتمكن من العثور على ملف على جهازك، ابحث عنه في <ph name="CLOUD_PROVIDER"/>.</translation>
 <translation id="8378714024927312812">بإدارة مؤسستك</translation>
@@ -4361,7 +4361,7 @@
 <translation id="8389532092404711541">السعر العادي هو ‫<ph name="LOW_PRICE"/></translation>
 <translation id="8390725133630534698">تحظر سياسة المشرف إمكانية المشاركة من <ph name="ORIGIN_NAME"/> إلى <ph name="VM_NAME"/>.</translation>
 <translation id="8392783408127179588">جارٍ إعادة تحميل السياسات</translation>
-<translation id="8393948304336153065">‏ما رأيك في تعديل بيانات رخصة القيادة في "محفظة Brave"؟</translation>
+<translation id="8393948304336153065">‏ما رأيك في تعديل بيانات رخصة القيادة في "محفظة Crux"؟</translation>
 <translation id="8396522675989118466">يمكنك العثور على هذا الرمز المكوَّن من <ph name="NUMBER_OF_DIGITS"/> أرقام في <ph name="SIDE_OF_CARD"/>.</translation>
 <translation id="8398335999901363925">تم فتح قائمة طرق الدفع بطول الشاشة والتي يمكن ملء بياناتها باللمس.</translation>
 <translation id="8398446215576328011">إلغاء التغييرات الأخيرة على السياسات المطبَّقة</translation>
@@ -4400,7 +4400,7 @@
 <translation id="8449155699563577224">17 × 24 بوصة</translation>
 <translation id="8449836157089738489">فتح الكل في مجموعة علامات تبويب جديدة</translation>
 <translation id="8451518040456311377">حفظ مستندات الهوية وملؤها</translation>
-<translation id="1785963607001474601">‏يمكن للمشرف إجراء تغييرات على ملفك الشخصي والمتصفّح عن بُعد، وتحليل المعلومات عن المتصفّح من خلال إعداد التقارير وتنفيذ المهام الضرورية الأخرى. وقد تتم أيضًا إدارة النشاط على هذا الجهاز خارج Brave.  <ph name="BEGIN_LINK"/>مزيد من المعلومات<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">‏يمكن للمشرف إجراء تغييرات على ملفك الشخصي والمتصفّح عن بُعد، وتحليل المعلومات عن المتصفّح من خلال إعداد التقارير وتنفيذ المهام الضرورية الأخرى. وقد تتم أيضًا إدارة النشاط على هذا الجهاز خارج Crux.  <ph name="BEGIN_LINK"/>مزيد من المعلومات<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">تمّ إغلاق البطاقة السفلية.</translation>
 <translation id="8456775115498700722">‏يمكنك الآن ملء بيانات بطاقات <ph name="CARD_ISSUER_NAME"/> تلقائيًا لأنّ حسابك على <ph name="CARD_ISSUER_NAME"/> مرتبط بحساب Google Pay.</translation>
 <translation id="8457125768502047971">غير محدَّد</translation>
@@ -4528,7 +4528,7 @@
 <translation id="8712637175834984815">حسنًا</translation>
 <translation id="6804882040582411624">‏أبلَغ Crux للتو عن موقع إلكتروني حاولت زيارته. يُرجى مساعدتنا في تحسين هذه التحذيرات من خلال المشاركة في استطلاع يستغرق دقيقة واحدة.</translation>
 <translation id="8716983145825913456">حفظ معلومات المركبة بأمان</translation>
-<translation id="8717177139469452440">‏حفظ معلومات جواز السفر بأمان في "محفظة Brave"</translation>
+<translation id="8717177139469452440">‏حفظ معلومات جواز السفر بأمان في "محفظة Crux"</translation>
 <translation id="8718314106902482036">لم تكتمل عملية الدفع</translation>
 <translation id="8719263113926255150"><ph name="ENTITY"/>، <ph name="DESCRIPTION"/>، اقتراح البحث</translation>
 <translation id="8719528812645237045">عمل عدة ثقوب بالأعلى</translation>
@@ -4569,7 +4569,7 @@
 <translation id="8776789089819232268">جميع طلباتك</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">‏عند تفعيل ميزة "الملء التلقائي المحسّن"، تتم مشاركة بيانات الاستخدام والطلبات وتفاصيل الصفحة مع Crux لتحسين تجربة استخدام ميزة "الملء التلقائي"</translation>
-<translation id="514805123051954646">‏زر ترجمة الصفحة: انقر على هذا الزر لترجمة هذه الصفحة باستخدام "ترجمة Brave".</translation>
+<translation id="7291863172924635051">‏زر ترجمة الصفحة: انقر على هذا الزر لترجمة هذه الصفحة باستخدام "ترجمة Crux".</translation>
 <translation id="8790007591277257123">إعادة الح&amp;ذف</translation>
 <translation id="8790668801880409584">حفظ معلومات السفر وملؤها</translation>
 <translation id="8792272652220298572">بلاستيك (لامع)</translation>
@@ -4592,7 +4592,7 @@
 <translation id="926572173459708416">‏<ph name="UPDATE_CHROME_FOCUSED_FRIENDLY_MATCH_TEXT"/>، اضغط على مفتاح التبويب (Tab) ثم مفتاح Enter لتحديث Crux من إعدادات Crux.</translation>
 <translation id="8816960833040967795">يُرجى توخّي الحذر عند تصفّح هذا الموقع الإلكتروني</translation>
 <translation id="8819155700324279105">يمكنك إضافة طبقة حماية إضافية من التهديدات الإلكترونية.</translation>
-<translation id="8819855907485254989">‏حفظ تذكرة وسيلة النقل في "محفظة Brave"</translation>
+<translation id="8819855907485254989">‏حفظ تذكرة وسيلة النقل في "محفظة Crux"</translation>
 <translation id="882338992931677877">الفتحة اليدوية</translation>
 <translation id="8827067923357481311">خيارات الدفع لاحقًا</translation>
 <translation id="8828933418460119530">‏اسم نظام أسماء النطاقات (DNS)</translation>
@@ -4627,7 +4627,7 @@
 <translation id="888169490072887292">أريد البحث عن مطاعم مناسبة للعائلات وتقدّم قوائم طعام للأطفال</translation>
 <translation id="8883863364960302898">‏مجلّد Google Drive</translation>
 <translation id="8884537526797090108">لا يمكن تسجيل الشاشة بسبب المحتوى السري</translation>
-<translation id="8889525327610245418">‏تعديل معلومات رخصة القيادة بأمان في "محفظة Brave"</translation>
+<translation id="8889525327610245418">‏تعديل معلومات رخصة القيادة بأمان في "محفظة Crux"</translation>
 <translation id="8890516388109605451">المصادر</translation>
 <translation id="8891031436559779793">سيتم إرسال إشعار إليك في حال انخفاض السعر على أي موقع إلكتروني.</translation>
 <translation id="8891727572606052622">وضع الخادم الوكيل غير صالح.</translation>
@@ -4733,7 +4733,7 @@
 <translation id="9073799351042754113">لقد اخترت إيقاف تحذيرات الأمان لهذا الموقع الإلكتروني.</translation>
 <translation id="907426083053157749">هاتف <ph name="MANUFACTURER"/></translation>
 <translation id="9075717835386447447">بنّي فاتح 1</translation>
-<translation id="8582968438435503394">‏لتقديم اقتراحات وتحسين هذه الميزة، تتم مشاركة عنوان URL للصفحة ومحتواها مع Brave. يمكنك متى شئت تغيير رأيك والتعرُّف على <ph name="LEARN_MORE"/>.</translation>
+<translation id="8582968438435503394">‏لتقديم اقتراحات وتحسين هذه الميزة، تتم مشاركة عنوان URL للصفحة ومحتواها مع Crux. يمكنك متى شئت تغيير رأيك والتعرُّف على <ph name="LEARN_MORE"/>.</translation>
 <translation id="9078964945751709336">مطلوب مزيد من المعلومات</translation>
 <translation id="9080712759204168376">ملخص الطلبات</translation>
 <translation id="908365381820697818">‏يمكنك الآن العثور على المعلومات وملؤها من Gmail والمزيد</translation>
@@ -4779,7 +4779,7 @@
 <translation id="9154194610265714752">تم التحديث</translation>
 <translation id="9155211586651734179">تم ربط أجهزة صوتية ملحقة.</translation>
 <translation id="9157595877708044936">جارٍ الإعداد...</translation>
-<translation id="9158491153040481956">‏لقد غيّرْت مؤخرًا كلمة مرور تم رصدها في عملية اختراق علنية للبيانات. إذا واجهتك مشكلة، سيساعدك "مدير كلمات المرور في Brave" في تسجيل الدخول.</translation>
+<translation id="9158491153040481956">‏لقد غيّرْت مؤخرًا كلمة مرور تم رصدها في عملية اختراق علنية للبيانات. إذا واجهتك مشكلة، سيساعدك "مدير كلمات المرور في Crux" في تسجيل الدخول.</translation>
 <translation id="9161794544616754735">{0,plural, =1{قد يتضمّن الملف "<ph name="FILE_NAME"/>" محتوى حسّاسًا.}zero{قد يتضمّن <ph name="FILE_COUNT"/> ملف محتوى حسّاسًا.}two{قد يتضمّن ملفان (<ph name="FILE_COUNT"/>) محتوى حسّاسًا.}few{قد تتضمّن <ph name="FILE_COUNT"/> ملفات محتوى حسّاسًا.}many{قد يتضمّن <ph name="FILE_COUNT"/> ملفًا محتوى حسّاسًا.}other{قد يتضمّن <ph name="FILE_COUNT"/> ملف محتوى حسّاسًا.}}</translation>
 <translation id="9162097962559874470">‫<ph name="ORIGIN"/> – للخروج من وضع "ملء الشاشة"، اضغط على |<ph name="ACCELERATOR"/>|</translation>
 <translation id="9163287596625611517">‏رسالة Slack</translation>
@@ -4793,11 +4793,11 @@
 <translation id="9173995187295789444">جارٍ البحث عن أجهزة بلوتوث...</translation>
 <translation id="917450738466192189">شهادة الخادم غير صالحة.</translation>
 <translation id="9174917557437862841">‏زر التبديل بين علامات التبويب، اضغط على Enter للتبديل إلى علامة التبويب هذه</translation>
-<translation id="9177283544810807743">‏لا يمكن الوصول إلى ملف PDF هذا. يجري استخراج النص من خلال تكنولوجيات الذكاء الاصطناعي من Brave.</translation>
+<translation id="9177283544810807743">‏لا يمكن الوصول إلى ملف PDF هذا. يجري استخراج النص من خلال تكنولوجيات الذكاء الاصطناعي من Crux.</translation>
 <translation id="3098241273721250508">‏إدارة معلومات الدفعات وبطاقة الائتمان في إعدادات متصفِّح Crux</translation>
 <translation id="9179766227052716237">مؤسستك تقول: "<ph name="CUSTOM_MESSAGE"/>"</translation>
 <translation id="9179907736442194268">يمكنك الحصول على تنبيهات عبر البريد الإلكتروني في حال انخفاض السعر على أي موقع إلكتروني.</translation>
-<translation id="9183302530794969518">‏مستندات Brave</translation>
+<translation id="9183302530794969518">‏مستندات Crux</translation>
 <translation id="9183425211371246419">يستخدم <ph name="HOST_NAME"/> بروتوكول غير مدعوم.</translation>
 <translation id="918454845714257218">يُرجى التأكّد من صحة الرمز المكتوب على <ph name="SIDE_OF_CARD"/> ثم إعادة المحاولة.</translation>
 <translation id="6899018320627979903">‏زر ضبط Crux كمتصفِّح تلقائي: انقر على هذا الزر لضبط Crux كمتصفِّح تلقائي للنظام.</translation>
@@ -4839,13 +4839,13 @@
 <translation id="859960617734630289">‏<ph name="CREATE_GOOGLE_SITE_FOCUSED_FRIENDLY_MATCH_TEXT"/>: اضغط على مفتاح التبويب (Tab) ثم Enter لإنشاء موقع إلكتروني جديد في "مواقع Crux" بسرعة.</translation>
 <translation id="949026252328034572">انضمَ أعضاء يبلغ عددهم <ph name="MEMBER_COUNT"/> إلى مجموعة علامات التبويب "<ph name="GROUP_NAME"/>"</translation>
 <translation id="949314938206378263">‏لقد طلبت زيارة هذا الموقع الإلكتروني. يمكن لأحد والدَيك الرد على هذا الطلب في تطبيق Family Link.</translation>
-<translation id="949484466204182817">‏إضافة رقم الإنصاف (Redress number) إلى "محفظة Brave"</translation>
+<translation id="949484466204182817">‏إضافة رقم الإنصاف (Redress number) إلى "محفظة Crux"</translation>
 <translation id="950533895669718124">التعرّف على مزيد من المعلومات حول هذه الميزة في الإعدادات</translation>
 <translation id="950736567201356821">عمل ثلاثة ثقوب من الأعلى</translation>
 <translation id="824628489823658384">‏مفتاح المرور • مدير كلمات المرور في Crux</translation>
 <translation id="952165179818196872">يُرجى إضافة بطاقة "<ph name="PROVIDER"/>" للدفع بدون التبديل بين التطبيقات</translation>
 <translation id="955429569736351433">تم السماح باستخدام الواقع الافتراضي</translation>
-<translation id="5304496750543377984">‏يمكنك إيقاف هذه السياسة من خلال <ph name="BEGIN_LINK"/>إعدادات مزامنة Brave<ph name="END_LINK"/>.</translation>
+<translation id="6704202444804262781">‏يمكنك إيقاف هذه السياسة من خلال <ph name="BEGIN_LINK"/>إعدادات مزامنة Crux<ph name="END_LINK"/>.</translation>
 <translation id="95721182352849470">أصفر 2</translation>
 <translation id="958952958906914932">المزيد من علامات التبويب من الأجهزة الأخرى</translation>
 <translation id="961372935451193190">علامات التبويب والملفات</translation>
@@ -4854,7 +4854,7 @@
 <translation id="961930410699694996">تم السماح بتحديد الموقع الجغرافي هذه المرّة.</translation>
 <translation id="962484866189421427">قد يحاول هذا المحتوى تثبيت تطبيقات مضللة تظهر كبرامج أخرى أو تجمع بيانات قد تُستخدم لتتبعك. <ph name="BEGIN_LINK"/>العرض على أي حال<ph name="END_LINK"/></translation>
 <translation id="3964495712839163339">‏بموجب القانون الساري في منطقتك، يطلب منك Crux اختيار محرك البحث التلقائي. إنّ محركات البحث هذه رائجة في منطقتك ويتم عرضها بترتيب عشوائي.</translation>
-<translation id="963988220224168636">‏إضافة رقم الإنصاف (Redress number) بأمان إلى "محفظة Brave"</translation>
+<translation id="963988220224168636">‏إضافة رقم الإنصاف (Redress number) بأمان إلى "محفظة Crux"</translation>
 <translation id="964050462028070434">إدارة كلمات المرور ومفاتيح المرور…</translation>
 <translation id="964681140808832181">نعم، أريد الإلغاء</translation>
 <translation id="969892804517981540">البنية الرسمية</translation>
@@ -4865,7 +4865,7 @@
 <translation id="6993972153684926394">‏في حال حفظ هذه البطاقة في "محفظة Crux"، سيتم ملء بياناتها تلقائيًا لإجراء عمليات الشراء من خلال Crux</translation>
 <translation id="979107176848483472">تتم إدارة متصفِّحك وملفك الشخصي من خلال <ph name="DOMAIN"/>.</translation>
 <translation id="981121421437150478">بلا اتصال</translation>
-<translation id="98237783946365638">‏حفظ معلومات بطاقة الهوية بأمان في "محفظة Brave"</translation>
+<translation id="98237783946365638">‏حفظ معلومات بطاقة الهوية بأمان في "محفظة Crux"</translation>
 <translation id="983587187183716432">‏زر "<ph name="AI_ENGINE_NAME"/>"، يمكنك الضغط على مفتاح Enter لطرح سؤال في "<ph name="AI_ENGINE_NAME"/>"</translation>
 <translation id="984275831282074731">طرق الدفع</translation>
 <translation id="984950103108016064">من <ph name="EMAIL"/></translation>

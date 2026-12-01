@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_SKUS_BROWSER_SKUS_SERVICE_IMPL_H_
-#define BRAVE_COMPONENTS_SKUS_BROWSER_SKUS_SERVICE_IMPL_H_
+#ifndef CRUX_COMPONENTS_SKUS_BROWSER_SKUS_SERVICE_IMPL_H_
+#define CRUX_COMPONENTS_SKUS_BROWSER_SKUS_SERVICE_IMPL_H_
 
 #include <memory>
 #include <string>
@@ -15,8 +15,8 @@
 #include "base/task/single_thread_task_runner.h"
 #include "base/task/thread_pool.h"
 #include "base/threading/sequence_bound.h"
-#include "brave/components/skus/browser/rs/cxx/src/shim.h"
-#include "brave/components/skus/common/skus_sdk.mojom.h"
+#include "crux/components/skus/browser/rs/cxx/src/shim.h"
+#include "crux/components/skus/common/skus_sdk.mojom.h"
 #include "components/keyed_service/core/keyed_service.h"
 #include "mojo/public/cpp/bindings/pending_remote.h"
 #include "mojo/public/cpp/bindings/receiver_set.h"
@@ -142,4 +142,4 @@ class SkusServiceImpl : public KeyedService, public mojom::SkusService {
 
 }  // namespace skus
 
-#endif  // BRAVE_COMPONENTS_SKUS_BROWSER_SKUS_SERVICE_IMPL_H_
+#endif  // CRUX_COMPONENTS_SKUS_BROWSER_SKUS_SERVICE_IMPL_H_

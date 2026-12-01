@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/tabs/tab/alert_indicator_button.h b/chrome/browser/ui/views/tabs/tab/alert_indicator_button.h
-index 52560fbc5c5dac3403c69eef75411b82b7596ad7..08cf2a9eb1f4078ea3a777606a143f4d674227ae 100644
+index 52560fbc5c5dac3403c69eef75411b82b7596ad7..177e880efa4d5c085286d3577fa9310616352ee1 100644
 --- a/chrome/browser/ui/views/tabs/tab/alert_indicator_button.h
 +++ b/chrome/browser/ui/views/tabs/tab/alert_indicator_button.h
 @@ -37,9 +37,9 @@ enum class TabAlert;
@@ -45,7 +45,7 @@ index 52560fbc5c5dac3403c69eef75411b82b7596ad7..08cf2a9eb1f4078ea3a777606a143f4d
    gfx::ImageSkia GetImageToPaint() override;
  
   private:
-+  friend AlertIndicatorButton_BraveImpl;
++  friend AlertIndicatorButton_CruxImpl;
    friend class TabContentsTest;
    friend class TabTest;
    friend class TabViewTestBase;

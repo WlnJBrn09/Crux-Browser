@@ -3,10 +3,10 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/brave_ads/buildflags/buildflags.gni")
-import("//brave/components/brave_wallet/common/buildflags/buildflags.gni")
+import("//crux/components/crux_ads/buildflags/buildflags.gni")
+import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
 
-assert(enable_brave_ads)
+assert(enable_crux_ads)
 
 static_library("notifications") {
   sources = [
@@ -16,9 +16,9 @@ static_library("notifications") {
 
   deps = [
     "//base",
-    "//brave/browser/brave_ads",
-    "//brave/components/brave_ads/buildflags",
-    "//brave/components/brave_ads/core/browser/service",
+    "//crux/browser/crux_ads",
+    "//crux/components/crux_ads/buildflags",
+    "//crux/components/crux_ads/core/browser/service",
     "//chrome/browser/notifications",
     "//third_party/abseil-cpp:absl",
     "//url",
@@ -26,12 +26,12 @@ static_library("notifications") {
 
   if (is_android) {
     sources += [
-      "brave_notification_platform_bridge_helper_android.cc",
-      "brave_notification_platform_bridge_helper_android.h",
+      "crux_notification_platform_bridge_helper_android.cc",
+      "crux_notification_platform_bridge_helper_android.h",
     ]
 
     deps += [
-      "//brave/android:brave_android_java_enums_srcjar",
+      "//crux/android:crux_android_java_enums_srcjar",
       "//chrome/browser:browser_process",
     ]
   }

@@ -44,7 +44,7 @@ test('AssistantResponse should include expandable sources', async () => {
     selectedText: undefined,
     createdTime: { internalValue: BigInt('13278618001000000') },
     edits: undefined,
-    fromBraveSearchSERP: false,
+    fromCruxSearchSERP: false,
     uploadedFiles: undefined,
     modelKey: undefined,
     events: [
@@ -307,7 +307,7 @@ test('AssistantResponse renders a search summary for a web search tool use event
   const events = [
     getCompletionEvent('test completion'),
     getToolUseEvent({
-      toolName: Mojom.BRAVE_WEB_SEARCH_TOOL_NAME,
+      toolName: Mojom.CRUX_WEB_SEARCH_TOOL_NAME,
       id: '1',
       argumentsJson: JSON.stringify({ query: ['query one', 'query two'] }),
       output: undefined,

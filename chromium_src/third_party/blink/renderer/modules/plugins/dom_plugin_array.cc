@@ -10,8 +10,8 @@
 #include "base/check_op.h"
 #include "base/compiler_specific.h"
 #include "base/notreached.h"
-#include "brave/components/brave_shields/core/common/farbling_prng.h"
-#include "brave/third_party/blink/renderer/core/farbling/brave_session_cache.h"
+#include "crux/components/crux_shields/core/common/farbling_prng.h"
+#include "crux/third_party/blink/renderer/core/farbling/crux_session_cache.h"
 #include "third_party/blink/renderer/core/frame/local_dom_window.h"
 #include "third_party/blink/renderer/core/frame/local_frame.h"
 #include "third_party/blink/renderer/core/page/plugin_data.h"
@@ -33,12 +33,12 @@ using blink::StrCat;
 using blink::String;
 using blink::StringBuilder;
 
-namespace brave {
+namespace crux {
 
-using brave_shields::FarblingPRNG;
+using crux_shields::FarblingPRNG;
 
 String PluginReplacementName(FarblingPRNG* prng) {
-  std::vector<String> chrome{"Chrome ", "Chromium ",   "Brave ",
+  std::vector<String> chrome{"Chrome ", "Chromium ",   "Crux ",
                              "Web ",    "Browser ",    "OpenSource ",
                              "Online ", "JavaScript ", ""};
   std::vector<String> pdf{"PDF ",
@@ -67,7 +67,7 @@ MimeClassInfo* AddMimeTypeToPluginInfo(PluginInfo* plugin_info,
 }
 
 // Helper to create a fake plugin with multiple mime types
-DOMPlugin* BraveMakeFakePlugin(blink::LocalDOMWindow* window,
+DOMPlugin* CruxMakeFakePlugin(blink::LocalDOMWindow* window,
                                const String& name,
                                const String& filename,
                                const String& description,
@@ -86,22 +86,22 @@ DOMPlugin* BraveMakeFakePlugin(blink::LocalDOMWindow* window,
 void FarblePlugins(blink::LocalDOMWindow* window,
                    HeapVector<Member<DOMPlugin>>& dom_plugins) {
   // |window| might be null but function can handle it.
-  auto farbling_level = brave::GetBraveFarblingLevelFor(
-      window, ContentSettingsType::BRAVE_WEBCOMPAT_PLUGINS,
-      BraveFarblingLevel::OFF);
+  auto farbling_level = crux::GetCruxFarblingLevelFor(
+      window, ContentSettingsType::CRUX_WEBCOMPAT_PLUGINS,
+      CruxFarblingLevel::OFF);
   switch (farbling_level) {
-    case BraveFarblingLevel::OFF: {
+    case CruxFarblingLevel::OFF: {
       return;
     }
-    case BraveFarblingLevel::MAXIMUM: {
+    case CruxFarblingLevel::MAXIMUM: {
       dom_plugins.clear();
       // "Maximum" behavior is clear existing plugins + "balanced" behavior,
       // so fall through here.
       [[fallthrough]];
     }
-    case BraveFarblingLevel::BALANCED: {
+    case CruxFarblingLevel::BALANCED: {
       FarblingPRNG prng =
-          BraveSessionCache::From(*(window)).MakePseudoRandomGenerator();
+          CruxSessionCache::From(*(window)).MakePseudoRandomGenerator();
       for (unsigned index = 0; index < dom_plugins.size(); index++) {
         auto plugin = dom_plugins[index];
         String name = plugin->name();
@@ -109,42 +109,42 @@ void FarblePlugins(blink::LocalDOMWindow* window,
         // Built-in plugins get their names and descriptions farbled as well.
         if ((name == "Chrome PDF Plugin") || (name == "Chrome PDF Viewer")) {
           std::vector<const char*> mime_types{"application/pdf", "text/pdf"};
-          dom_plugins[index] = BraveMakeFakePlugin(
+          dom_plugins[index] = CruxMakeFakePlugin(
               window, PluginReplacementName(&prng),
-              BraveSessionCache::From(*window).GenerateRandomString(
+              CruxSessionCache::From(*window).GenerateRandomString(
                   plugin->filename().Ascii(), 32),
               description, mime_types, description, "pdf");
         }
       }
       // Add fake plugin #1.
-      dom_plugins.push_back(BraveMakeFakePlugin(
+      dom_plugins.push_back(CruxMakeFakePlugin(
           window,
-          BraveSessionCache::From(*window).GenerateRandomString("PLUGIN_1_NAME",
+          CruxSessionCache::From(*window).GenerateRandomString("PLUGIN_1_NAME",
                                                                 8),
-          BraveSessionCache::From(*window).GenerateRandomString(
+          CruxSessionCache::From(*window).GenerateRandomString(
               "PLUGIN_1_FILENAME", 16),
-          BraveSessionCache::From(*window).GenerateRandomString(
+          CruxSessionCache::From(*window).GenerateRandomString(
               "PLUGIN_1_DESCRIPTION", 32),
           std::vector<const char*>{"", ""},
-          BraveSessionCache::From(*window).GenerateRandomString(
+          CruxSessionCache::From(*window).GenerateRandomString(
               "MIME_1_DESCRIPTION", 32),
-          BraveSessionCache::From(*window)
+          CruxSessionCache::From(*window)
               .GenerateRandomString("PLUGIN_1_EXTENSION", 3)
               .Ascii()
               .data()));
       // Add fake plugin #2.
-      dom_plugins.push_back(BraveMakeFakePlugin(
+      dom_plugins.push_back(CruxMakeFakePlugin(
           window,
-          BraveSessionCache::From(*window).GenerateRandomString("PLUGIN_2_NAME",
+          CruxSessionCache::From(*window).GenerateRandomString("PLUGIN_2_NAME",
                                                                 7),
-          BraveSessionCache::From(*window).GenerateRandomString(
+          CruxSessionCache::From(*window).GenerateRandomString(
               "PLUGIN_2_FILENAME", 15),
-          BraveSessionCache::From(*window).GenerateRandomString(
+          CruxSessionCache::From(*window).GenerateRandomString(
               "PLUGIN_2_DESCRIPTION", 31),
           std::vector<const char*>{"", ""},
-          BraveSessionCache::From(*window).GenerateRandomString(
+          CruxSessionCache::From(*window).GenerateRandomString(
               "MIME_2_DESCRIPTION", 32),
-          BraveSessionCache::From(*window)
+          CruxSessionCache::From(*window)
               .GenerateRandomString("PLUGIN_2_EXTENSION", 3)
               .Ascii()
               .data()));
@@ -157,11 +157,11 @@ void FarblePlugins(blink::LocalDOMWindow* window,
                << std::to_underlying(farbling_level);
 }
 
-}  // namespace brave
+}  // namespace crux
 
-#define BRAVE_DOM_PLUGINS_UPDATE_PLUGIN_DATA__FARBLE_PLUGIN_DATA \
-  brave::FarblePlugins(window, dom_plugins_);
+#define CRUX_DOM_PLUGINS_UPDATE_PLUGIN_DATA__FARBLE_PLUGIN_DATA \
+  crux::FarblePlugins(window, dom_plugins_);
 
 #include <third_party/blink/renderer/modules/plugins/dom_plugin_array.cc>
 
-#undef BRAVE_DOM_PLUGINS_UPDATE_PLUGIN_DATA__FARBLE_PLUGIN_DATA
+#undef CRUX_DOM_PLUGINS_UPDATE_PLUGIN_DATA__FARBLE_PLUGIN_DATA

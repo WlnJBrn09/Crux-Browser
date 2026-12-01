@@ -4,20 +4,20 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave sources to `static_library("browser")`.
+  - description: Add the Crux sources to `static_library("browser")`.
     add_literal_to_list:
       target: browser
       list_name: sources
-      literal: brave_components_omnibox_browser_sources
+      literal: crux_components_omnibox_browser_sources
 
-  - description: Add the Brave public_deps to `static_library("browser")`.
+  - description: Add the Crux public_deps to `static_library("browser")`.
     add_literal_to_list:
       target: browser
       list_name: public_deps
-      literal: brave_components_omnibox_browser_public_deps
+      literal: crux_components_omnibox_browser_public_deps
 
-  - description: Add the Brave deps to `static_library("browser")`.
+  - description: Add the Crux deps to `static_library("browser")`.
     add_literal_to_list:
       target: browser
       list_name: deps
-      literal: brave_components_omnibox_browser_deps
+      literal: crux_components_omnibox_browser_deps

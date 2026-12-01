@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/importer/external_process_importer_client.h b/chrome/browser/importer/external_process_importer_client.h
-index 42b466d3ce66beb8cbd6af2ac11d52b4e03507d5..6c0b81714671baaa58b4a10b3a64de1c091a5d64 100644
+index 42b466d3ce66beb8cbd6af2ac11d52b4e03507d5..00c63a1eff710ec508846d87d1086420c4badb83 100644
 --- a/chrome/browser/importer/external_process_importer_client.h
 +++ b/chrome/browser/importer/external_process_importer_client.h
 @@ -48,10 +48,10 @@ class ExternalProcessImporterClient
@@ -19,7 +19,7 @@ index 42b466d3ce66beb8cbd6af2ac11d52b4e03507d5..6c0b81714671baaa58b4a10b3a64de1c
    ~ExternalProcessImporterClient() override;
  
   private:
-+  friend class BraveExternalProcessImporterClient;
++  friend class CruxExternalProcessImporterClient;
    friend class base::RefCounted<ExternalProcessImporterClient>;
  
    // Invoked if the ProfileImport service process crashes.

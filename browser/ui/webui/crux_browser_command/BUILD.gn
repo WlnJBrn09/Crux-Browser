@@ -1,0 +1,53 @@
+# Copyright (c) 2025 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/build/config.gni")
+import("//crux/components/ai_chat/core/common/buildflags/buildflags.gni")
+import("//crux/components/crux_rewards/core/buildflags/buildflags.gni")
+import("//crux/components/crux_vpn/common/buildflags/buildflags.gni")
+import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
+import("//build/config/features.gni")
+import("//chrome/common/features.gni")
+
+source_set("crux_browser_command") {
+  sources = [
+    "crux_browser_command_handler.cc",
+    "crux_browser_command_handler.h",
+  ]
+
+  deps = [
+    "//base",
+    "//crux/components/ai_chat/core/common/buildflags",
+    "//crux/components/crux_education",
+    "//crux/components/crux_rewards/core/buildflags",
+    "//crux/components/crux_vpn/common/buildflags",
+    "//crux/components/crux_wallet/common/buildflags",
+    "//crux/components/constants",
+    "//crux/ui/webui/resources/js/crux_browser_command:mojo_bindings",
+    "//chrome/browser/profiles:profile",
+    "//mojo/public/cpp/bindings",
+    "//ui/base:types",
+    "//url",
+  ]
+
+  if (enable_crux_wallet) {
+    deps += [
+      "//crux/browser/crux_wallet",
+      "//crux/components/crux_wallet/common:common_constants",
+    ]
+  }
+
+  if (enable_ai_chat) {
+    deps += [ "//crux/browser/ai_chat" ]
+  }
+
+  if (enable_crux_rewards) {
+    deps += [ "//crux/browser/crux_rewards" ]
+  }
+
+  if (enable_crux_vpn) {
+    deps += [ "//crux/browser/crux_vpn" ]
+  }
+}

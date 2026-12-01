@@ -8,7 +8,7 @@
 # Use of this source code is governed by a BSD-style license that can be
 # found in the LICENSE file.
 
-import("//brave/components/local_ai/buildflags/buildflags.gni")
+import("//crux/components/local_ai/buildflags/buildflags.gni")
 
 assert(enable_local_ai)
 
@@ -18,11 +18,11 @@ static_library("content") {
     "history_embeddings_service.h",
   ]
 
-  public_deps = [ "//brave/components/history_embeddings/core" ]
+  public_deps = [ "//crux/components/history_embeddings/core" ]
 
   deps = [
     "//base",
-    "//brave/components/history_embeddings/proto:history_embeddings_proto",
+    "//crux/components/history_embeddings/proto:history_embeddings_proto",
     "//components/history/core/browser",
     "//components/keyed_service/core",
     "//components/os_crypt/browser",
@@ -42,8 +42,8 @@ source_set("unit_tests") {
   deps = [
     ":content",
     "//base/test:test_support",
-    "//brave/components/history_embeddings/core",
-    "//brave/components/history_embeddings/proto:history_embeddings_proto",
+    "//crux/components/history_embeddings/core",
+    "//crux/components/history_embeddings/proto:history_embeddings_proto",
     "//components/history/core/browser",
     "//components/history/core/test",
     "//components/os_crypt/browser:test_support",

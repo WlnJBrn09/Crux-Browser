@@ -5,7 +5,7 @@
 
 import { mangle } from 'lit_mangler'
 
-// Puts Brave's semantic history search results above the history list. The
+// Puts Crux's semantic history search results above the history list. The
 // element is imported by the companion app.ts override. The check is at
 // runtime because build-time conditionals in mangled output are never
 // evaluated, and reads loadTimeData because the template first renders before
@@ -17,15 +17,15 @@ mangle(
     const tabsContent = element.querySelector('#tabsContent')
     if (!tabsContent) {
       throw new Error(
-        '[Brave History] Could not find #tabsContent. Has upstream changed?',
+        '[Crux History] Could not find #tabsContent. Has upstream changed?',
       )
     }
     tabsContent.insertAdjacentHTML(
       'beforebegin',
-      `\${loadTimeData.getBoolean('enableBraveHistoryEmbeddings') ? html\`
-        <brave-history-embeddings class="history-cards"
+      `\${loadTimeData.getBoolean('enableCruxHistoryEmbeddings') ? html\`
+        <crux-history-embeddings class="history-cards"
             search-query="\${this.queryState_.searchTerm}">
-        </brave-history-embeddings>
+        </crux-history-embeddings>
       \` : ''}`,
     )
   },

@@ -5,10 +5,10 @@
 
 substitutions:
   - description: |-
-      Use BraveContentSettingsAgentImpl instead of the upstream agent.
+      Use CruxContentSettingsAgentImpl instead of the upstream agent.
     regex:
       pattern: 'new content_settings::ContentSettingsAgentImpl('
-      replace: 'new content_settings::BraveContentSettingsAgentImpl('
+      replace: 'new content_settings::CruxContentSettingsAgentImpl('
 
   - description: |-
       Prevents unnecessary js console logs spam.
@@ -60,4 +60,4 @@ substitutions:
       Include what the substitutions above use
     add_include:
       header:
-        - brave/components/content_settings/renderer/brave_content_settings_agent_impl.h
+        - crux/components/content_settings/renderer/crux_content_settings_agent_impl.h

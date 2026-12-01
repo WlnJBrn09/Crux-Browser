@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_PUBLIC_COMMON_FEATURES_H_
-#define BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_PUBLIC_COMMON_FEATURES_H_
+#ifndef CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_PUBLIC_COMMON_FEATURES_H_
+#define CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_PUBLIC_COMMON_FEATURES_H_
 
 #include <third_party/blink/public/common/features.h>  // IWYU pragma: export
 
@@ -12,13 +12,13 @@ namespace blink {
 namespace features {
 
 BLINK_COMMON_EXPORT BASE_DECLARE_FEATURE(kFileSystemAccessAPI);
-BLINK_COMMON_EXPORT BASE_DECLARE_FEATURE(kBraveWebBluetoothAPI);
+BLINK_COMMON_EXPORT BASE_DECLARE_FEATURE(kCruxWebBluetoothAPI);
 BLINK_COMMON_EXPORT BASE_DECLARE_FEATURE(kNavigatorConnectionAttribute);
 BLINK_COMMON_EXPORT BASE_DECLARE_FEATURE(kPartitionBlinkMemoryCache);
 BLINK_COMMON_EXPORT BASE_DECLARE_FEATURE(kRestrictWebSocketsPool);
-BLINK_COMMON_EXPORT BASE_DECLARE_FEATURE(kBraveBlockScreenFingerprinting);
-BLINK_COMMON_EXPORT BASE_DECLARE_FEATURE(kBraveGlobalPrivacyControl);
-BLINK_COMMON_EXPORT BASE_DECLARE_FEATURE(kBraveRoundTimeStamps);
+BLINK_COMMON_EXPORT BASE_DECLARE_FEATURE(kCruxBlockScreenFingerprinting);
+BLINK_COMMON_EXPORT BASE_DECLARE_FEATURE(kCruxGlobalPrivacyControl);
+BLINK_COMMON_EXPORT BASE_DECLARE_FEATURE(kCruxRoundTimeStamps);
 BLINK_COMMON_EXPORT BASE_DECLARE_FEATURE(kRestrictEventSourcePool);
 BLINK_COMMON_EXPORT BASE_DECLARE_FEATURE(
     kWebGLBalancedFingerprintingProtection);
@@ -39,4 +39,4 @@ BLINK_COMMON_EXPORT bool IsPrerender2Enabled();
 }  // namespace features
 }  // namespace blink
 
-#endif  // BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_PUBLIC_COMMON_FEATURES_H_
+#endif  // CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_PUBLIC_COMMON_FEATURES_H_

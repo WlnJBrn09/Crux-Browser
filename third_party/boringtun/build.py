@@ -3,12 +3,12 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Build BoringTun for Brave from the pinned Cargo git dependency.
+"""Build BoringTun for Crux from the pinned Cargo git dependency.
 
 Standalone usage:
     python3 build.py --target-os <os> --target-cpu <cpu>
 
-Runs cargo with CARGO_HOME and CARGO_TARGET_DIR pinned to brave-local
+Runs cargo with CARGO_HOME and CARGO_TARGET_DIR pinned to crux-local
 paths, so the build never reads or writes Chromium's Rust caches.
 
 First-time setup needs --no-locked so cargo can generate Cargo.lock.
@@ -173,7 +173,7 @@ def _build_merged_vendor(
 def _ensure_win_clang_shim(binpath: Path, shim_dir: Path) -> Path:
     """Provide a clang executable for build scripts that look it up by name.
 
-    Brave's bundled LLVM for Windows ships only `clang-cl`. ring
+    Crux's bundled LLVM for Windows ships only `clang-cl`. ring
     (and any cc-rs consumer that wants GNU-mode clang for .S files
     or specific .c compilations) invokes literal `clang` via PATH.
     Without `clang` next to clang-cl, that lookup fails.
@@ -653,7 +653,7 @@ def _locate_cargo_and_rustc(rust_sysroot: Path | None, src_root: Path):
     Resolution order:
     1. --rust-sysroot (passed by BUILD.gn from Chromium's rust_sysroot).
     2. Auto-derive third_party/rust-toolchain from this script's location
-       (for standalone CLI runs inside a Brave checkout).
+       (for standalone CLI runs inside a Crux checkout).
 
     Never falls back to PATH: builds must use the bundled toolchain to
     guarantee a consistent Rust version across all environments. A
@@ -910,7 +910,7 @@ def main():
         win_sdk_dir,
     )
 
-    # Decide whether to compile std from source. Brave's bundled rust
+    # Decide whether to compile std from source. Crux's bundled rust
     # toolchain ships prebuilt rust-std only for the host triple per
     # platform. For cross-arch builds (mac x64 on arm64 hosts, win x86,
     # win arm64), prebuilt std isn't available and we fall back to

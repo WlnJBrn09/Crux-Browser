@@ -29,7 +29,7 @@ namespace {
 constexpr char kWp[] = "https://[*.]wp.com/*";
 constexpr char kWordpress[] = "https://[*.]wordpress.com/*";
 
-bool BraveIsAllowedThirdParty(const GURL& url,
+bool CruxIsAllowedThirdParty(const GURL& url,
                               const GURL& first_party_url,
                               const CookieSettingsBase* const cookie_settings) {
   static const base::NoDestructor<
@@ -93,7 +93,7 @@ bool CookieSettingsBase::ShouldUseEphemeralStorage(
   // setting is set and the feature is enabled.
   std::optional<CookieSettingWithMetadata> first_party_setting;
   if (base::FeatureList::IsEnabled(
-          net::features::kBraveFirstPartyEphemeralStorage)) {
+          net::features::kCruxFirstPartyEphemeralStorage)) {
     first_party_setting = GetCookieSettingInternal(
         first_party_url, net::SiteForCookies::FromUrl(first_party_url),
         first_party_url, net::CookieSettingOverrides(), nullptr);
@@ -126,7 +126,7 @@ bool CookieSettingsBase::IsMainFrameEphemeral(
     base::optional_ref<const url::Origin> top_frame_origin,
     net::CookieSettingOverrides overrides) const {
   if (!base::FeatureList::IsEnabled(
-          net::features::kBraveFirstPartyEphemeralStorage)) {
+          net::features::kCruxFirstPartyEphemeralStorage)) {
     return false;
   }
   // Ephemeral mode for the main frame can be enabled only via explicit rule.
@@ -165,14 +165,14 @@ bool CookieSettingsBase::IsFullCookieAccessAllowed(
       cookie_settings);
 
   // A nonced partition key forbids unpartitioned cookie access outright, so
-  // none of the Brave allowances below may grant it.
+  // none of the Crux allowances below may grant it.
   if (cookie_partition_key.has_value() &&
       cookie_partition_key->ForbidsUnpartitionedCookieAccess()) {
     return false;
   }
 
   const bool is_1p_ephemeral_feature_enabled = base::FeatureList::IsEnabled(
-      net::features::kBraveFirstPartyEphemeralStorage);
+      net::features::kCruxFirstPartyEphemeralStorage);
   // If 1PES feature is enabled, we should do additional checks below.
   if (allow && !is_1p_ephemeral_feature_enabled) {
     return true;
@@ -230,7 +230,7 @@ bool CookieSettingsBase::IsFullCookieAccessAllowed(
     return false;
   }
 
-  if (BraveIsAllowedThirdParty(url, first_party_url, this)) {
+  if (CruxIsAllowedThirdParty(url, first_party_url, this)) {
     return true;
   }
 
@@ -270,7 +270,7 @@ bool CookieSettingsBase::ShouldBlockThirdPartyIfSettingIsExplicit(
 // were explicit. We use explicit setting to enable 1PES mode, but in this mode
 // we still want to block 3p frames as usual and not fallback to "allow
 // everything" path.
-#define BRAVE_COOKIE_SETTINGS_BASE_DECIDE_ACCESS                              \
+#define CRUX_COOKIE_SETTINGS_BASE_DECIDE_ACCESS                              \
   const bool block_third =                                                    \
       IsAllowed(setting) && !is_explicit_setting && is_third_party_request && \
       ShouldBlockThirdPartyCookies(url::Origin::Create(first_party_url),      \
@@ -290,7 +290,7 @@ bool CookieSettingsBase::ShouldBlockThirdPartyIfSettingIsExplicit(
 // implementation. By default Chromimum allows all 3p cookies if applied
 // CookieSettingsPatterns for the URL is explicit. We use explicit setting to
 // enable 1PES mode.
-#define BRAVE_COOKIE_SETTINGS_BASE_GET_COOKIES_SETTINGS_INTERNAL_IS_EXPLICIT_SETTING \
+#define CRUX_COOKIE_SETTINGS_BASE_GET_COOKIES_SETTINGS_INTERNAL_IS_EXPLICIT_SETTING \
   if (false)
 
 #define IsFullCookieAccessAllowed IsFullCookieAccessAllowed_ChromiumImpl
@@ -300,8 +300,8 @@ bool CookieSettingsBase::ShouldBlockThirdPartyIfSettingIsExplicit(
 
 #undef IsAnyStorageAccessAllowed
 #undef IsFullCookieAccessAllowed
-#undef BRAVE_COOKIE_SETTINGS_BASE_DECIDE_ACCESS
-#undef BRAVE_COOKIE_SETTINGS_BASE_GET_COOKIES_SETTINGS_INTERNAL_IS_EXPLICIT_SETTING
+#undef CRUX_COOKIE_SETTINGS_BASE_DECIDE_ACCESS
+#undef CRUX_COOKIE_SETTINGS_BASE_GET_COOKIES_SETTINGS_INTERNAL_IS_EXPLICIT_SETTING
 
 namespace content_settings {
 

@@ -2,8 +2,8 @@ include_rules = [
   "+components/body_sniffer",
   "+components/content_settings/core",
   "+components/keyed_service",
-  "+components/grit/brave_components_resources.h",
-  "+components/grit/brave_components_strings.h",
+  "+components/grit/crux_components_resources.h",
+  "+components/grit/crux_components_strings.h",
   "+components/prefs",
   "+components/sessions/content",
   "+components/sync_preferences/testing_pref_service_syncable.h",
@@ -26,6 +26,6 @@ specific_include_rules = {
     "+third_party/re2",
   ],
   "speedreader_rewriter_unittest\\.cc": [
-    "!brave/components/constants/brave_paths.h",
+    "!crux/components/constants/crux_paths.h",
   ],
 }

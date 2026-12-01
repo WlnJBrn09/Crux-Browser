@@ -1,0 +1,46 @@
+# Copyright (c) 2025 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/ai_chat/core/common/buildflags/buildflags.gni")
+import("//crux/components/common/typescript.gni")
+
+assert(!is_android)
+
+transpile_web_ui("resources") {
+  entry_points = [ [
+        "crux_new_tab_page",
+        rebase_path("crux_new_tab_page.tsx"),
+      ] ]
+  resource_name = "crux_new_tab_page_refresh"
+  imports_from = [
+    "//crux/browser/resources/crux_new_tab_page_refresh/",
+    "//crux/components/ai_chat/resources/",
+    "//crux/components/crux_news/browser/resources/",
+    "//crux/components/crux_rewards/resources/",
+  ]
+  deps = [
+    "//crux/browser/ui/webui/crux_new_tab_page_refresh:mojom_js",
+
+    # Unconditional for gn check as typescript cannnot yet conditionally import
+    # during typecheck.
+    # TODO(https://github.com/brave/brave-browser/issues/53190): remove when
+    # fixed.
+    "//crux/components/ai_chat/core/common/mojom:mojom_js",
+    "//crux/components/crux_ads/core/mojom:mojom_js",
+    "//crux/components/crux_news/common:mojom_js",
+    "//crux/components/crux_rewards/core/mojom:webui_js",
+    "//crux/components/crux_vpn/common/mojom:mojom_js",
+    "//crux/components/ntp_background_images/browser/mojom:mojom_js",
+    "//crux/components/resources:strings",
+    "//ui/webui/resources/mojo:build_ts",
+  ]
+}
+
+pack_web_resources("generated_resources") {
+  resource_name = "crux_new_tab_page_refresh"
+  output_dir =
+      "$root_gen_dir/crux/browser/resources/crux_new_tab_page_refresh"
+  deps = [ ":resources" ]
+}

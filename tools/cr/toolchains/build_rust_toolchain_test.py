@@ -10,10 +10,10 @@
 Coverage:
 
 * `ToolchainIndexNameTest` -- the `<platform>-<upstream_stem>-
-  <brave_subrevision>.yaml` sibling-index naming.
+  <crux_subrevision>.yaml` sibling-index naming.
 * `RustToolchainExtraDepTest` -- `rust_toolchain_extra_dep` end to end: for
   every supported platform it must derive the exact sibling-index URL and
-  archive object name (`<platform>-<upstream_stem>-<brave_subrevision>
+  archive object name (`<platform>-<upstream_stem>-<crux_subrevision>
   .tar.xz`), fetch the (mocked) index, and assemble the `EXTRA_DEPS` entry.
   This is the per-platform object-name/URL derivation that used to be
   exercised (as per-platform archive downloads) in `toolchain_test.py`'s
@@ -53,7 +53,7 @@ class ToolchainIndexNameTest(unittest.TestCase):
             'linux-x64-rust-toolchain-abc-2-llvmorg-x-3.yaml',
         )
 
-    def test_distinct_brave_subrevisions_get_distinct_index_names(self):
+    def test_distinct_crux_subrevisions_get_distinct_index_names(self):
         first = m.toolchain_index_name('win', 'rust-toolchain-abc', 1)
         second = m.toolchain_index_name('win', 'rust-toolchain-abc', 2)
         self.assertNotEqual(first, second)
@@ -63,18 +63,18 @@ class RustToolchainExtraDepTest(unittest.TestCase):
     """Tests for `rust_toolchain_extra_dep`."""
 
     UPSTREAM_STEM = 'rust-toolchain-abc123def-2-llvmorg-23-init-10931-g20b6ec66'
-    BRAVE_SUBREVISION = 3
+    CRUX_SUBREVISION = 3
 
     def _expected_index_url(self, platform_prefix: str) -> str:
         return (
             f'{m.TOOLCHAIN_BUCKET_URL}/{platform_prefix}-'
-            f'{self.UPSTREAM_STEM}-{self.BRAVE_SUBREVISION}.yaml'
+            f'{self.UPSTREAM_STEM}-{self.CRUX_SUBREVISION}.yaml'
         )
 
     def _expected_object_name(self, platform_prefix: str) -> str:
         return (
             f'{platform_prefix}-{self.UPSTREAM_STEM}-'
-            f'{self.BRAVE_SUBREVISION}.tar.xz'
+            f'{self.CRUX_SUBREVISION}.tar.xz'
         )
 
     def _responses(self) -> dict[str, dict]:
@@ -105,7 +105,7 @@ class RustToolchainExtraDepTest(unittest.TestCase):
             'urllib.request.urlopen', side_effect=fake_urlopen
         ) as urlopen:
             extra_dep = m.rust_toolchain_extra_dep(
-                self.UPSTREAM_STEM, self.BRAVE_SUBREVISION
+                self.UPSTREAM_STEM, self.CRUX_SUBREVISION
             )
 
         self.assertEqual(
@@ -147,7 +147,7 @@ class RustToolchainExtraDepTest(unittest.TestCase):
             m.RUST_TOOLCHAIN_DEP_CONDITION,
         )
 
-    def test_distinct_brave_subrevisions_derive_distinct_urls(self):
+    def test_distinct_crux_subrevisions_derive_distinct_urls(self):
         seen_urls = []
 
         def fake_urlopen(url, timeout=None):
@@ -178,7 +178,7 @@ class RustToolchainExtraDepTest(unittest.TestCase):
         with mock.patch('urllib.request.urlopen', side_effect=error):
             with self.assertRaises(RuntimeError):
                 m.rust_toolchain_extra_dep(
-                    self.UPSTREAM_STEM, self.BRAVE_SUBREVISION
+                    self.UPSTREAM_STEM, self.CRUX_SUBREVISION
                 )
 
     def test_index_pointing_at_a_different_object_raises(self):
@@ -198,7 +198,7 @@ class RustToolchainExtraDepTest(unittest.TestCase):
         with mock.patch('urllib.request.urlopen', side_effect=fake_urlopen):
             with self.assertRaises(RuntimeError):
                 m.rust_toolchain_extra_dep(
-                    self.UPSTREAM_STEM, self.BRAVE_SUBREVISION
+                    self.UPSTREAM_STEM, self.CRUX_SUBREVISION
                 )
 
     def test_malformed_index_raises(self):
@@ -208,7 +208,7 @@ class RustToolchainExtraDepTest(unittest.TestCase):
         ):
             with self.assertRaises(RuntimeError):
                 m.rust_toolchain_extra_dep(
-                    self.UPSTREAM_STEM, self.BRAVE_SUBREVISION
+                    self.UPSTREAM_STEM, self.CRUX_SUBREVISION
                 )
 
 

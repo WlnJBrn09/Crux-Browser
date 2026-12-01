@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_TOR_TOR_NAVIGATION_THROTTLE_H_
-#define BRAVE_COMPONENTS_TOR_TOR_NAVIGATION_THROTTLE_H_
+#ifndef CRUX_COMPONENTS_TOR_TOR_NAVIGATION_THROTTLE_H_
+#define CRUX_COMPONENTS_TOR_TOR_NAVIGATION_THROTTLE_H_
 
 #include "base/gtest_prod_util.h"
 #include "base/memory/raw_ref.h"
-#include "brave/components/tor/tor_launcher_observer.h"
+#include "crux/components/tor/tor_launcher_observer.h"
 #include "content/public/browser/navigation_throttle.h"
 
 class TorLauncherFactory;
@@ -52,4 +52,4 @@ class TorNavigationThrottle : public content::NavigationThrottle,
 
 }  // namespace tor
 
-#endif  // BRAVE_COMPONENTS_TOR_TOR_NAVIGATION_THROTTLE_H_
+#endif  // CRUX_COMPONENTS_TOR_TOR_NAVIGATION_THROTTLE_H_

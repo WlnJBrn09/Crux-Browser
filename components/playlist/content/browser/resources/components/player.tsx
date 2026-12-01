@@ -10,7 +10,7 @@ import styled, { css } from 'styled-components'
 import {
   Playlist,
   PlaylistItem
-} from 'gen/brave/components/playlist/core/common/mojom/playlist.mojom.m.js'
+} from 'gen/crux/components/playlist/core/common/mojom/playlist.mojom.m.js'
 
 import { color, font, radius, spacing } from '@brave/nala/tokens/css/variables'
 

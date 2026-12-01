@@ -3,12 +3,12 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_STATIC_REDIRECT_HELPER_STATIC_REDIRECT_HELPER_H_
-#define BRAVE_COMPONENTS_STATIC_REDIRECT_HELPER_STATIC_REDIRECT_HELPER_H_
+#ifndef CRUX_COMPONENTS_STATIC_REDIRECT_HELPER_STATIC_REDIRECT_HELPER_H_
+#define CRUX_COMPONENTS_STATIC_REDIRECT_HELPER_STATIC_REDIRECT_HELPER_H_
 
 #include "url/gurl.h"
 
-namespace brave {
+namespace crux {
 
 inline constexpr char kSafeBrowsingTestingEndpoint[] = "test.safebrowsing.com";
 
@@ -16,6 +16,6 @@ void StaticRedirectHelper(const GURL& request_url, GURL* new_url);
 
 void SetSafeBrowsingEndpointForTesting(bool testing);
 
-}  // namespace brave
+}  // namespace crux
 
-#endif  // BRAVE_COMPONENTS_STATIC_REDIRECT_HELPER_STATIC_REDIRECT_HELPER_H_
+#endif  // CRUX_COMPONENTS_STATIC_REDIRECT_HELPER_STATIC_REDIRECT_HELPER_H_

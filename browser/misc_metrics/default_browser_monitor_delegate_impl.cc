@@ -3,9 +3,9 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/misc_metrics/default_browser_monitor_delegate_impl.h"
+#include "crux/browser/misc_metrics/default_browser_monitor_delegate_impl.h"
 
-#include "brave/browser/brave_stats/first_run_util.h"
+#include "crux/browser/crux_stats/first_run_util.h"
 #include "chrome/browser/shell_integration.h"
 
 namespace misc_metrics {
@@ -24,7 +24,7 @@ bool DefaultBrowserMonitorDelegateImpl::IsDefaultBrowser() {
 }
 
 bool DefaultBrowserMonitorDelegateImpl::IsFirstRun() {
-  return brave_stats::IsFirstRun(local_state_);
+  return crux_stats::IsFirstRun(local_state_);
 }
 
 }  // namespace misc_metrics

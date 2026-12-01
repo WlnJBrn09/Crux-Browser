@@ -5,10 +5,10 @@
 
 substitutions:
   - description: |
-      Rename the upstream class so Brave can subclass it as
+      Rename the upstream class so Crux can subclass it as
       AlertIndicatorButton.
 
-      The Brave subclass is declared in the chromium_src override of this
+      The Crux subclass is declared in the chromium_src override of this
       header.
     count: 0 # Every use of the class name, including the metadata macro.
     rename_class:
@@ -16,22 +16,22 @@ substitutions:
       rename: AlertIndicatorButtonBase
 
   - description: |
-      Let the Brave subclass reach `delegate_`.
+      Let the Crux subclass reach `delegate_`.
 
-      AlertIndicatorButton_BraveImpl is an alias to the Brave subclass,
+      AlertIndicatorButton_CruxImpl is an alias to the Crux subclass,
       declared in the chromium_src override of this header.
     add_friend:
       class_name: AlertIndicatorButtonBase
-      friend_type: AlertIndicatorButton_BraveImpl
+      friend_type: AlertIndicatorButton_CruxImpl
 
   - description: |
-      Add IsTabMuteIndicatorNotClickable to the Delegate interface so Brave can
+      Add IsTabMuteIndicatorNotClickable to the Delegate interface so Crux can
       override the behaviour for `kTabMuteIndicatorNotClickable`.
     add_to_public:
       class_name: Delegate
       code: 'virtual bool IsTabMuteIndicatorNotClickable() = 0;'
 
-  - description: Let the Brave subclass override UpdateEnabledForMuteToggle.
+  - description: Let the Crux subclass override UpdateEnabledForMuteToggle.
     make_virtual:
       class_name: AlertIndicatorButtonBase
       method_name: UpdateEnabledForMuteToggle

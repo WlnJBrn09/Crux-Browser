@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/tabs/public/tree_tab_node_tab_collection.h"
+#include "crux/components/tabs/public/tree_tab_node_tab_collection.h"
 
 #include <algorithm>
 #include <memory>
@@ -14,7 +14,7 @@
 #include "absl/functional/overload.h"
 #include "base/check_op.h"
 #include "base/containers/flat_set.h"
-#include "brave/components/tabs/public/tree_tab_node.h"
+#include "crux/components/tabs/public/tree_tab_node.h"
 #include "components/tabs/public/split_tab_collection.h"
 #include "components/tabs/public/tab_group_tab_collection.h"
 #include "components/tabs/public/tab_interface.h"

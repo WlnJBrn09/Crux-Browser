@@ -74,7 +74,7 @@ const extractParams = (currentUrl: string, route: string) => {
   const old = window.history[method]
   window.history[method] = (state, title, url) => {
     old.call(window.history, state, title, url)
-    window.dispatchEvent(new CustomEvent('brave-history-changed', {
+    window.dispatchEvent(new CustomEvent('crux-history-changed', {
       detail: {
         state,
         title,
@@ -92,10 +92,10 @@ export const useLocation = () => {
     const handler = (e: CustomEvent) => {
       setLocation(window.location.href)
     }
-    window.addEventListener('brave-history-changed', handler)
+    window.addEventListener('crux-history-changed', handler)
     window.addEventListener('popstate', handler)
     return () => {
-      window.removeEventListener('brave-history-changed', handler)
+      window.removeEventListener('crux-history-changed', handler)
       window.removeEventListener('popstate', handler)
     }
   }, [])

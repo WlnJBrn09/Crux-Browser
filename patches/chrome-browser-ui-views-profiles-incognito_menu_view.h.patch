@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/ui/views/profiles/incognito_menu_view.h b/chrome/browser/ui/views/profiles/incognito_menu_view.h
-index 0fc9f0680c107bfe43ac2641cd9aa9488743389e..baaedc48ffdabecdfdf9b703c4e24d8ed563423a 100644
+index 0fc9f0680c107bfe43ac2641cd9aa9488743389e..f7ab648c76c500ee4bb09c80b97d74e99993f65f 100644
 --- a/chrome/browser/ui/views/profiles/incognito_menu_view.h
 +++ b/chrome/browser/ui/views/profiles/incognito_menu_view.h
 @@ -32,11 +32,12 @@ class IncognitoMenuView : public ProfileMenuViewBase {
    void BuildMenu() override;
  
   private:
-+  friend class BraveIncognitoMenuView;
++  friend class CruxIncognitoMenuView;
    // views::BubbleDialogDelegateView:
    std::u16string GetAccessibleWindowTitle() const override;
  

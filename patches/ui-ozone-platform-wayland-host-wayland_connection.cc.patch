@@ -1,0 +1,20 @@
+diff --git a/ui/ozone/platform/wayland/host/wayland_connection.cc b/ui/ozone/platform/wayland/host/wayland_connection.cc
+index c9efd828a46dd194eb6a62b993ad49b348273a30..6e055631c2b1132e51cbb4cca41bd35f9848d879 100644
+--- a/ui/ozone/platform/wayland/host/wayland_connection.cc
++++ b/ui/ozone/platform/wayland/host/wayland_connection.cc
+@@ -38,6 +38,7 @@
+ #include "ui/ozone/platform/wayland/host/overlay_prioritizer.h"
+ #include "ui/ozone/platform/wayland/host/proxy/wayland_proxy_impl.h"
+ #include "ui/ozone/platform/wayland/host/single_pixel_buffer.h"
++#include "crux/ui/ozone/platform/wayland/host/crux_pointer_wayland_globals.h"
+ #include "ui/ozone/platform/wayland/host/toplevel_icon_manager.h"
+ #include "ui/ozone/platform/wayland/host/wayland_buffer_factory.h"
+ #include "ui/ozone/platform/wayland/host/wayland_buffer_manager_host.h"
+@@ -166,6 +167,7 @@ bool WaylandConnection::Initialize(bool use_threaded_polling) {
+                               &OverlayPrioritizer::Instantiate);
+   RegisterGlobalObjectFactory(SinglePixelBuffer::kInterfaceName,
+                               &SinglePixelBuffer::Instantiate);
++  CRUX_WAYLAND_CONNECTION_REGISTER_CRUX_POINTER_GLOBALS
+   RegisterGlobalObjectFactory(ToplevelIconManager::kInterfaceName,
+                               &ToplevelIconManager::Instantiate);
+   RegisterGlobalObjectFactory(WaylandCursorShape::kInterfaceName,

@@ -11,14 +11,14 @@
 
 namespace {
 
-constexpr char kPublisherKeySwitch[] = "brave-extension-publisher-key";
+constexpr char kPublisherKeySwitch[] = "crux-extension-publisher-key";
 
 // A second publisher key; Useful for when we prepare to rotate the key:
-constexpr char kAltPublisherKeySwitch[] = "brave-extension-publisher-key-alt";
+constexpr char kAltPublisherKeySwitch[] = "crux-extension-publisher-key-alt";
 
 }  // namespace
 
-#define BRAVE_CREATE_CRX(output_path, zip_path, signing_key)              \
+#define CRUX_CREATE_CRX(output_path, zip_path, signing_key)              \
   std::vector<crypto::keypair::PrivateKey> keys{signing_key};             \
   const auto* cmd = base::CommandLine::ForCurrentProcess();               \
   const char* switches[] = {kPublisherKeySwitch, kAltPublisherKeySwitch}; \
@@ -36,4 +36,4 @@ constexpr char kAltPublisherKeySwitch[] = "brave-extension-publisher-key-alt";
 
 #include <extensions/browser/extension_creator.cc>
 
-#undef BRAVE_CREATE_CRX
+#undef CRUX_CREATE_CRX

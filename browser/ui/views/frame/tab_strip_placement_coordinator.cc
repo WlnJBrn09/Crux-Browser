@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/frame/tab_strip_placement_coordinator.h"
+#include "crux/browser/ui/views/frame/tab_strip_placement_coordinator.h"
 
 #include "base/check_deref.h"
-#include "brave/browser/ui/focus_mode/focus_mode_utils.h"
-#include "brave/browser/ui/tabs/public/vertical_tab_controller.h"
+#include "crux/browser/ui/focus_mode/focus_mode_utils.h"
+#include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
 #include "ui/views/view.h"
 
 TabStripPlacementCoordinator::TabStripPlacementCoordinator(
-    base::PassKey<BraveBrowserView>,
+    base::PassKey<CruxBrowserView>,
     BrowserWindowInterface* browser_window_interface,
     views::View* tab_strip_region_view)
     : browser_window_interface_(CHECK_DEREF(browser_window_interface)),
@@ -61,7 +61,7 @@ void TabStripPlacementCoordinator::UpdatePlacement() {
 
   auto get_placement = [&]() -> const Placement& {
     if (auto* vtc = VerticalTabController::From(browser);
-        vtc && vtc->ShouldShowBraveVerticalTabs()) {
+        vtc && vtc->ShouldShowCruxVerticalTabs()) {
       auto& placement = placements_[PlacementKind::kVerticalTabStrip];
       if (can_apply_placement(placement)) {
         return placement;

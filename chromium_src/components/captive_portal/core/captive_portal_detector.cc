@@ -6,7 +6,7 @@
 #include "components/captive_portal/core/captive_portal_detector.h"
 
 namespace {
-constexpr char kBraveDefaultURL[] = "http://detectportal.brave-http-only.com/";
+constexpr char kCruxDefaultURL[] = "http://detectportal.brave-http-only.com/";
 }  // namespace
 
 #include <components/captive_portal/core/captive_portal_detector.cc>

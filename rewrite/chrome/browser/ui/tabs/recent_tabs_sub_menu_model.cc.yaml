@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Always show the "no device tabs" placeholder.
 
-      Brave doesn't offer the "sign in to see tabs from other devices" flow;
+      Crux doesn't offer the "sign in to see tabs from other devices" flow;
       always show the same placeholder regardless of sign-in state. i.e.
       always fallback to showing the "no device tabs" placeholder.
     regex:

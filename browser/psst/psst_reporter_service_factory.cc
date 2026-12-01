@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/psst/psst_reporter_service_factory.h"
+#include "crux/browser/psst/psst_reporter_service_factory.h"
 
 #include <memory>
 #include <optional>
@@ -12,10 +12,10 @@
 #include "base/functional/bind.h"
 #include "base/memory/ptr_util.h"
 #include "base/no_destructor.h"
-#include "brave/common/brave_channel_info.h"
-#include "brave/components/psst/core/browser/psst_component_installer.h"
-#include "brave/components/psst/core/browser/psst_report_uploader.h"
-#include "brave/components/psst/core/browser/psst_reporter_service.h"
+#include "crux/common/crux_channel_info.h"
+#include "crux/components/psst/core/browser/psst_component_installer.h"
+#include "crux/components/psst/core/browser/psst_report_uploader.h"
+#include "crux/components/psst/core/browser/psst_reporter_service.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/profiles/profile_selections.h"
@@ -77,7 +77,7 @@ PsstReporterServiceFactory::BuildServiceInstanceForBrowserContext(
       default_storage_partition->GetURLLoaderFactoryForBrowserProcess());
   auto cv_callback = base::BindRepeating(
       &GetPsstComponentVersion, g_browser_process->component_updater());
-  auto cn_callback = base::BindRepeating(&brave::GetChannelName);
+  auto cn_callback = base::BindRepeating(&crux::GetChannelName);
 
   return std::make_unique<psst::PsstReporterService>(
       std::move(cn_callback), std::move(cv_callback),

@@ -3,33 +3,33 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-brave_tab_search_extras_grdp =
-    "$root_gen_dir/brave/browser/resources/tab_search/brave_extras.grdp"
+crux_tab_search_extras_grdp =
+    "$root_gen_dir/crux/browser/resources/tab_search/crux_extras.grdp"
 
-brave_tab_search_static_files = [
-  "brave/tab_organizer_illustration.svg",
+crux_tab_search_static_files = [
+  "crux/tab_organizer_illustration.svg",
   # SVG and other static files
 ]
 
 # Here we could also define any .ts in relevant variables e.g.
-# brave_tab_search_web_component_files and
-# brave_tab_search_non_web_component_files when we have the need for them.
-brave_tab_search_ts_files = [
-  "brave_tab_search_app.html.ts",
-  "brave_tab_search_app.ts",
+# crux_tab_search_web_component_files and
+# crux_tab_search_non_web_component_files when we have the need for them.
+crux_tab_search_ts_files = [
+  "crux_tab_search_app.html.ts",
+  "crux_tab_search_app.ts",
   "tab_focus/tab_focus_page.html.ts",
   "tab_focus/tab_focus_page.ts",
 ]
 
-brave_tab_search_css_files = [
-  "brave_tab_search_app.css",
+crux_tab_search_css_files = [
+  "crux_tab_search_app.css",
   "tab_focus/tab_focus_page.css",
 ]
 
-brave_tab_search_preprocess_deps =
-    [ "//brave/browser/resources/tab_search:preprocess" ]
+crux_tab_search_preprocess_deps =
+    [ "//crux/browser/resources/tab_search:preprocess" ]
 
-brave_tab_search_extra_grdp_files = [ brave_tab_search_extras_grdp ]
+crux_tab_search_extra_grdp_files = [ crux_tab_search_extras_grdp ]
 
-brave_tab_search_extra_grdp_deps =
-    [ "//brave/browser/resources/tab_search:static_files" ]
+crux_tab_search_extra_grdp_deps =
+    [ "//crux/browser/resources/tab_search:static_files" ]

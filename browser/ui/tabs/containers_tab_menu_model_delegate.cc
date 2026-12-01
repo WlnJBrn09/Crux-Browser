@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/tabs/containers_tab_menu_model_delegate.h"
+#include "crux/browser/ui/tabs/containers_tab_menu_model_delegate.h"
 
-#include "brave/browser/ui/browser_commands.h"
-#include "brave/components/containers/content/browser/storage_partition_utils.h"
-#include "brave/components/containers/core/common/features.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/components/containers/content/browser/storage_partition_utils.h"
+#include "crux/components/containers/core/common/features.h"
 #include "chrome/browser/ui/views/frame/browser_view.h"
 #include "content/public/browser/security_principal.h"
 #include "content/public/browser/site_instance.h"
@@ -15,7 +15,7 @@
 #include "ui/compositor/compositor.h"
 #include "ui/views/widget/widget.h"
 
-namespace brave {
+namespace crux {
 
 ContainersTabMenuModelDelegate::ContainersTabMenuModelDelegate(
     BrowserWindowInterface* browser_window,
@@ -28,16 +28,16 @@ ContainersTabMenuModelDelegate::~ContainersTabMenuModelDelegate() = default;
 
 void ContainersTabMenuModelDelegate::OnContainerSelected(
     const containers::mojom::ContainerPtr& container) {
-  brave::OpenTabUrlsInContainer(browser_window_.get(), selected_tabs_,
+  crux::OpenTabUrlsInContainer(browser_window_.get(), selected_tabs_,
                                 container);
 }
 
 void ContainersTabMenuModelDelegate::OnNoContainerSelected() {
-  brave::OpenTabUrlsWithoutContainer(browser_window_.get(), selected_tabs_);
+  crux::OpenTabUrlsWithoutContainer(browser_window_.get(), selected_tabs_);
 }
 
 void ContainersTabMenuModelDelegate::OnNewTemporaryContainerSelected() {
-  brave::CreateTemporaryContainerAndOpenTabUrls(browser_window_.get(),
+  crux::CreateTemporaryContainerAndOpenTabUrls(browser_window_.get(),
                                                 selected_tabs_);
 }
 
@@ -82,4 +82,4 @@ float ContainersTabMenuModelDelegate::GetScaleFactor() {
   return compositor->device_scale_factor();
 }
 
-}  // namespace brave
+}  // namespace crux

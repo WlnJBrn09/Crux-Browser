@@ -1,12 +1,12 @@
 # `tools/cr/bootstrap`
 
 This path incubates a boostrap module, to provide shims as ergonomics for tools
-we use to build Brave.
+we use to build Crux.
 
 ## Install
 
 ```sh
-# From any brave-core checkout:
+# From any crux-core checkout:
 vpython3 tools/cr/bootstrap/bootstrap.py install
 ```
 
@@ -15,7 +15,7 @@ On macOS / Linux this configures your current shell (override with
 
 - **bash** → a marked block in `~/.bashrc`
 - **zsh** → a marked block in `~/.zshrc`
-- **fish** → a drop-in at `~/.config/fish/conf.d/zzz-brave-bootstrap.fish` that
+- **fish** → a drop-in at `~/.config/fish/conf.d/zzz-crux-bootstrap.fish` that
   prepends to `$PATH` directly.
 
 On Windows it adds this directory to the user `Path` under `HKCU\Environment`.
@@ -42,18 +42,18 @@ checkout than the one that was installed.
 ## Usage
 
 ```sh
-cd ~/browser/src/brave/components # anywhere inside a checkout
+cd ~/browser/src/crux/components # anywhere inside a checkout
 plaster check                     # runs that checkout's plaster.py
 brockit lift --to=1.2.3.4         # runs that checkout's brockit.py
 git cr commit -m "…"              # runs that checkout's alias/cmd.py
 ```
 
-`plaster` / `brockit` / `git cr` are resolved relative to `brave-core`, so
-calling them from a directory that is not inside `brave-core` will fail. `node`
+`plaster` / `brockit` / `git cr` are resolved relative to `crux-core`, so
+calling them from a directory that is not inside `crux-core` will fail. `node`
 / `npm` instead fall back to the system tool in that case (see below).
 
 ```sh
-cd ~/browser/src/brave
+cd ~/browser/src/crux
 node --version                    # runs third_party/node's node
 cd /tmp
 node --version                    # falls back to the system node
@@ -61,7 +61,7 @@ node --version                    # falls back to the system node
 
 ## Vendored depot_tools
 
-This process will take care of cloning `depot_tools` for `brave-core` if one is
+This process will take care of cloning `depot_tools` for `crux-core` if one is
 not present already, so all scripts run under `vpython3`.
 
 ## The chicken-and-egg `node` problem

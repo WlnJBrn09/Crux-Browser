@@ -15,20 +15,20 @@ from rich.markup import escape
 import pinned_commits
 from terminal import terminal
 
-# The basename of the brave-core directory inside chromium/src. Used where we
-# need the literal 'brave' segment, since with relative path constants the
-# expression `brave_root.relative_to(chromium_root)` is no longer a valid
+# The basename of the crux-core directory inside chromium/src. Used where we
+# need the literal 'crux' segment, since with relative path constants the
+# expression `crux_root.relative_to(chromium_root)` is no longer a valid
 # lexical operation.
-BRAVE_DIR_NAME = 'brave'
+CRUX_DIR_NAME = 'crux'
 
 
-def _compute_brave_core_path() -> Path:
-    """Returns the cwd-relative path to the brave-core repo root.
+def _compute_crux_core_path() -> Path:
+    """Returns the cwd-relative path to the crux-core repo root.
 
     Computed once at module import via `git rev-parse --show-cdup`. The
     relative form is intentional: it remains valid for the duration of the
     script even when the resolved absolute path differs (e.g. tests chdir
-    into a fake brave repo before importing tools/cr modules, and
+    into a fake crux repo before importing tools/cr modules, and
     subprocesses inherit the same cwd). This relies on the invariant that
     cwd does not change during the lifetime of a tools/cr script.
     """
@@ -36,36 +36,36 @@ def _compute_brave_core_path() -> Path:
         cdup = terminal.run_git('rev-parse', '--show-cdup')
     except (subprocess.CalledProcessError, FileNotFoundError) as e:
         raise RuntimeError(
-            'tools/cr must be invoked from within a brave-core git work tree '
+            'tools/cr must be invoked from within a crux-core git work tree '
             '(git rev-parse --show-cdup failed).'
         ) from e
-    brave_core = Path(cdup) if cdup else Path('.')
-    if brave_core.resolve().name != BRAVE_DIR_NAME:
+    crux_core = Path(cdup) if cdup else Path('.')
+    if crux_core.resolve().name != CRUX_DIR_NAME:
         raise RuntimeError(
-            f'tools/cr expected to be inside a "{BRAVE_DIR_NAME}" git work '
-            f'tree; resolved root is {brave_core.resolve()}.'
+            f'tools/cr expected to be inside a "{CRUX_DIR_NAME}" git work '
+            f'tree; resolved root is {crux_core.resolve()}.'
         )
-    if brave_core != Path('.'):
+    if crux_core != Path('.'):
         logging.debug(
-            'Running %s from relative path: brave/%s, brave-core root set as:'
+            'Running %s from relative path: crux/%s, crux-core root set as:'
             ' %s (resolves to %s)',
             (
                 Path(sys.argv[0]).name
                 if sys.argv and sys.argv[0]
                 else '<unknown>'
             ),
-            Path.cwd().relative_to(brave_core.resolve()),
-            brave_core,
-            brave_core.resolve(),
+            Path.cwd().relative_to(crux_core.resolve()),
+            crux_core,
+            crux_core.resolve(),
         )
-    return brave_core
+    return crux_core
 
 
-# The path to the brave/ directory, relative to cwd at module import.
-_BRAVE_CORE_PATH = _compute_brave_core_path()
+# The path to the crux/ directory, relative to cwd at module import.
+_CRUX_CORE_PATH = _compute_crux_core_path()
 
 # The path to chromium's src/ directory, relative to cwd at module import.
-_CHROMIUM_SRC_PATH = _BRAVE_CORE_PATH / '..'
+_CHROMIUM_SRC_PATH = _CRUX_CORE_PATH / '..'
 
 
 @dataclass(frozen=True)
@@ -86,40 +86,40 @@ class Repository:
         return self.root == _CHROMIUM_SRC_PATH
 
     @property
-    def is_brave(self) -> bool:
-        """If this repo is brave/."""
-        return self.root == _BRAVE_CORE_PATH
+    def is_crux(self) -> bool:
+        """If this repo is crux/."""
+        return self.root == _CRUX_CORE_PATH
 
     @property
     def relative_to_chromium(self) -> Path:
         """Returns the path relative to src/."""
         if self.is_chromium:
             return Path('')
-        # The brave repo's root is `Path('.')` and chromium's is `Path('..')`,
+        # The crux repo's root is `Path('.')` and chromium's is `Path('..')`,
         # which `relative_to` cannot reconcile lexically, so name it directly.
-        if self.is_brave:
-            return Path(BRAVE_DIR_NAME)
+        if self.is_crux:
+            return Path(CRUX_DIR_NAME)
         return self.root.relative_to(_CHROMIUM_SRC_PATH)
 
-    def to_brave(self) -> Path:
-        """Returns the path from the repository to brave/."""
+    def to_crux(self) -> Path:
+        """Returns the path from the repository to crux/."""
         if self.is_chromium:
-            return Path(BRAVE_DIR_NAME)
+            return Path(CRUX_DIR_NAME)
         return (
-            Path(len(self.relative_to_chromium.parts) * '../') / BRAVE_DIR_NAME
+            Path(len(self.relative_to_chromium.parts) * '../') / CRUX_DIR_NAME
         )
 
-    def from_brave(self, source: Path | None = None) -> Path:
-        """Returns the path from brave/ to the repository."""
+    def from_crux(self, source: Path | None = None) -> Path:
+        """Returns the path from crux/ to the repository."""
         if source:
             return (
-                _BRAVE_CORE_PATH
+                _CRUX_CORE_PATH
                 / Path('..')
                 / self.relative_to_chromium
                 / source
             )
 
-        return _BRAVE_CORE_PATH / Path('..') / self.relative_to_chromium
+        return _CRUX_CORE_PATH / Path('..') / self.relative_to_chromium
 
     def to_repo_relative(self, p: Path) -> Path:
         """Returns p expressed relative to this repo's root.
@@ -151,7 +151,7 @@ class Repository:
             return terminal.run_git(*cmd, no_trim=no_trim, env=env)
 
         return terminal.run_git(
-            '-C', self.from_brave(), *cmd, no_trim=no_trim, env=env
+            '-C', self.from_crux(), *cmd, no_trim=no_trim, env=env
         )
 
     def unstage_all_changes(self):
@@ -359,5 +359,5 @@ class Repository:
 # An instance to the chromium repository.
 chromium = Repository(_CHROMIUM_SRC_PATH)
 
-# An instance to the brave repository.
-brave = Repository(_BRAVE_CORE_PATH)
+# An instance to the crux repository.
+crux = Repository(_CRUX_CORE_PATH)

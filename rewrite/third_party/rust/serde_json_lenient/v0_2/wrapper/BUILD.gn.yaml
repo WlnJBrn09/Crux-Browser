@@ -12,7 +12,7 @@ substitutions:
     insert_into_list:
       target: wrapper
       list_name: sources
-      values: //brave/chromium_src/third_party/rust/serde_json_lenient/v0_2/wrapper/large_integers.rs
+      values: //crux/chromium_src/third_party/rust/serde_json_lenient/v0_2/wrapper/large_integers.rs
 
   - description: |-
       Generate C++ bindings for the large-integer bridge.
@@ -22,4 +22,4 @@ substitutions:
     insert_into_list:
       target: wrapper
       list_name: cxx_bindings
-      values: //brave/chromium_src/third_party/rust/serde_json_lenient/v0_2/wrapper/large_integers.rs
+      values: //crux/chromium_src/third_party/rust/serde_json_lenient/v0_2/wrapper/large_integers.rs

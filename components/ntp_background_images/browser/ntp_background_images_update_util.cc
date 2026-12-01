@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ntp_background_images/browser/ntp_background_images_update_util.h"
+#include "crux/components/ntp_background_images/browser/ntp_background_images_update_util.h"
 
 #include "base/functional/bind.h"
 #include "base/logging.h"
-#include "brave/components/brave_component_updater/browser/brave_on_demand_updater.h"
+#include "crux/components/crux_component_updater/browser/crux_on_demand_updater.h"
 #include "components/component_updater/component_updater_service.h"
 
 namespace ntp_background_images {
@@ -74,14 +74,14 @@ void CheckAndUpdateSponsoredImagesComponent(const std::string& component_id) {
   VLOG(6) << "Checking for updates to NTP Sponsored Images component with ID "
           << component_id;
 
-  if (brave_component_updater::BraveOnDemandUpdater::GetInstance()
+  if (crux_component_updater::CruxOnDemandUpdater::GetInstance()
           ->is_component_update_disabled()) {
     CheckAndUpdateSponsoredImagesComponentCallback(
         component_id, update_client::Error::UPDATE_CHECK_ERROR);
     return;
   }
 
-  brave_component_updater::BraveOnDemandUpdater::GetInstance()->OnDemandUpdate(
+  crux_component_updater::CruxOnDemandUpdater::GetInstance()->OnDemandUpdate(
       component_id, component_updater::OnDemandUpdater::Priority::FOREGROUND,
       base::BindOnce(&CheckAndUpdateSponsoredImagesComponentCallback,
                      component_id));

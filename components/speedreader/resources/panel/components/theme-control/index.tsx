@@ -14,23 +14,23 @@ const themeOptions = [
   {
     id: 'theme-light',
     type: Theme.kLight,
-    title: getLocale('braveReaderModeAppearanceThemeLight')
+    title: getLocale('cruxReaderModeAppearanceThemeLight')
   },
   {
     id: 'theme-sepia',
     type: Theme.kSepia,
-    title: getLocale('braveReaderModeAppearanceThemeSepia')
+    title: getLocale('cruxReaderModeAppearanceThemeSepia')
   },
   {
     id: 'theme-dark',
     type: Theme.kDark,
-    title: getLocale('braveReaderModeAppearanceThemeDark')
+    title: getLocale('cruxReaderModeAppearanceThemeDark')
   },
   {
     id: 'theme-system',
     type: Theme.kNone,
     iconName: 'theme-system',
-    title: getLocale('braveReaderModeAppearanceThemeSystem')
+    title: getLocale('cruxReaderModeAppearanceThemeSystem')
   }
 ]
 

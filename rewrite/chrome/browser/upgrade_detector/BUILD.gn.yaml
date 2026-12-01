@@ -10,5 +10,5 @@ substitutions:
     add_literal_to_list:
       target: impl
       list_name: deps
-      literal: '[ "//brave/browser/updater:buildflags" ]'
+      literal: '[ "//crux/browser/updater:buildflags" ]'
       conditional: is_mac

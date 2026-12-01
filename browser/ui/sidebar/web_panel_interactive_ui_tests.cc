@@ -7,15 +7,15 @@
 
 #include "base/test/bind.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/ui/sidebar/sidebar_browsertest_base.h"
-#include "brave/browser/ui/sidebar/sidebar_controller.h"
-#include "brave/browser/ui/sidebar/sidebar_model.h"
-#include "brave/browser/ui/sidebar/sidebar_utils.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
-#include "brave/browser/ui/views/frame/split_view/brave_multi_contents_view.h"
-#include "brave/components/sidebar/browser/pref_names.h"
-#include "brave/components/sidebar/browser/sidebar_item.h"
-#include "brave/components/sidebar/common/features.h"
+#include "crux/browser/ui/sidebar/sidebar_browsertest_base.h"
+#include "crux/browser/ui/sidebar/sidebar_controller.h"
+#include "crux/browser/ui/sidebar/sidebar_model.h"
+#include "crux/browser/ui/sidebar/sidebar_utils.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/browser/ui/views/frame/split_view/crux_multi_contents_view.h"
+#include "crux/components/sidebar/browser/pref_names.h"
+#include "crux/components/sidebar/browser/sidebar_item.h"
+#include "crux/components/sidebar/common/features.h"
 #include "build/build_config.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
@@ -55,7 +55,7 @@ class SidebarWebPanelInteractiveUITest
   // Don't send click event as it makes this test flaky on all CI.
   auto ActivatePane(content::WebContents* target_contents) {
     return Steps(Do([this, target_contents]() {
-      GetBraveMultiContentsView()->delegate_for_testing()->WebContentsFocused(
+      GetCruxMultiContentsView()->delegate_for_testing()->WebContentsFocused(
           target_contents);
     }));
   }
@@ -85,7 +85,7 @@ IN_PROC_BROWSER_TEST_F(SidebarWebPanelInteractiveUITest,
   const int web_panel_item_index =
       static_cast<int>(model()->GetAllSidebarItems().size()) - 1;
   controller()->OnItemPressed(web_panel_item_index);
-  ASSERT_TRUE(GetBraveMultiContentsView()->IsWebPanelVisible());
+  ASSERT_TRUE(GetCruxMultiContentsView()->IsWebPanelVisible());
 
   ASSERT_EQ(2, browser()->tab_strip_model()->count());
   ASSERT_EQ(1, browser()->tab_strip_model()->active_index());
@@ -103,12 +103,12 @@ IN_PROC_BROWSER_TEST_F(SidebarWebPanelInteractiveUITest,
   RunTestSequence(
       ActivatePane(web_panel_contents), WaitForActiveTabChange(0),
       Check([this]() {
-        return GetBraveMultiContentsView()->is_web_panel_active_for_testing();
+        return GetCruxMultiContentsView()->is_web_panel_active_for_testing();
       }),
 
       ActivatePane(normal_tab_contents), WaitForActiveTabChange(1),
       Check([this]() {
-        return !GetBraveMultiContentsView()->is_web_panel_active_for_testing();
+        return !GetCruxMultiContentsView()->is_web_panel_active_for_testing();
       }));
 }
 

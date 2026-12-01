@@ -3,18 +3,18 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_COSMETIC_FILTERS_BROWSER_COSMETIC_FILTERS_RESOURCES_H_
-#define BRAVE_COMPONENTS_COSMETIC_FILTERS_BROWSER_COSMETIC_FILTERS_RESOURCES_H_
+#ifndef CRUX_COMPONENTS_COSMETIC_FILTERS_BROWSER_COSMETIC_FILTERS_RESOURCES_H_
+#define CRUX_COMPONENTS_COSMETIC_FILTERS_BROWSER_COSMETIC_FILTERS_RESOURCES_H_
 
 #include <string>
 #include <vector>
 
 #include "base/memory/raw_ptr.h"
-#include "brave/components/cosmetic_filters/common/cosmetic_filters.mojom.h"
+#include "crux/components/cosmetic_filters/common/cosmetic_filters.mojom.h"
 
 class HostContentSettingsMap;
 
-namespace brave_shields {
+namespace crux_shields {
 class AdBlockEngineWrapper;
 }
 
@@ -29,7 +29,7 @@ class CosmeticFiltersResources final
   CosmeticFiltersResources(const CosmeticFiltersResources&) = delete;
   CosmeticFiltersResources& operator=(const CosmeticFiltersResources&) = delete;
   explicit CosmeticFiltersResources(
-      brave_shields::AdBlockEngineWrapper* engine_wrapper);
+      crux_shields::AdBlockEngineWrapper* engine_wrapper);
   ~CosmeticFiltersResources() override;
 
   // Sends back to renderer a response about rules that has to be applied
@@ -49,11 +49,11 @@ class CosmeticFiltersResources final
   // DanglingPtrDetection is disabled because the AdBlockService is owned by
   // the BrowserProcess and is guaranteed to be alive for the lifetime of the
   // browser process. This class however is a self-owned mojo receiver.
-  const raw_ptr<brave_shields::AdBlockEngineWrapper,
+  const raw_ptr<crux_shields::AdBlockEngineWrapper,
                 DisableDanglingPtrDetection>
       engine_wrapper_ = nullptr;
 };
 
 }  // namespace cosmetic_filters
 
-#endif  // BRAVE_COMPONENTS_COSMETIC_FILTERS_BROWSER_COSMETIC_FILTERS_RESOURCES_H_
+#endif  // CRUX_COMPONENTS_COSMETIC_FILTERS_BROWSER_COSMETIC_FILTERS_RESOURCES_H_

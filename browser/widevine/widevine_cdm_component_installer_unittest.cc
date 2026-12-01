@@ -10,8 +10,8 @@
 #include "base/test/scoped_path_override.h"
 #include "base/test/test_future.h"
 #include "base/version.h"
-#include "brave/browser/widevine/widevine_utils.h"
-#include "brave/components/widevine/constants.h"
+#include "crux/browser/widevine/widevine_utils.h"
+#include "crux/components/widevine/constants.h"
 #include "components/component_updater/component_installer.h"
 #include "components/component_updater/component_updater_paths.h"
 #include "components/component_updater/component_updater_service.h"
@@ -82,7 +82,7 @@ class WidevineCdmComponentInstallerTest : public testing::Test {
   base::ScopedPathOverride component_dir_override_{DIR_COMPONENT_USER};
 };
 
-// The Widevine CRX is fetched from Google's servers. Brave overrides upstream's
+// The Widevine CRX is fetched from Google's servers. Crux overrides upstream's
 // RequiresNetworkEncryption() so that fetch can't fall back to plaintext HTTP,
 // which would otherwise announce on the wire that this user is installing
 // Widevine. Assert on the registration itself rather than on the policy class,

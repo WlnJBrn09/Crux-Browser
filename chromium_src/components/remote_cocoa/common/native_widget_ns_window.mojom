@@ -7,7 +7,7 @@ module remote_cocoa.mojom;
 
 import "skia/public/mojom/skcolor.mojom";
 
-[BraveExtend]
+[CruxExtend]
 interface NativeWidgetNSWindow {
   SetWindowTitleVisibility(bool visible);
 

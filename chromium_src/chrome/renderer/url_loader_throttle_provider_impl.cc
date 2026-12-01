@@ -5,25 +5,25 @@
 
 #include "chrome/renderer/url_loader_throttle_provider_impl.h"
 
-#include "brave/components/body_sniffer/body_sniffer_throttle.h"
-#include "brave/components/brave_search/renderer/backup_results_url_loader_throttle.h"
-#include "brave/components/tor/buildflags/buildflags.h"
-#include "brave/renderer/brave_content_renderer_client.h"
+#include "crux/components/body_sniffer/body_sniffer_throttle.h"
+#include "crux/components/crux_search/renderer/backup_results_url_loader_throttle.h"
+#include "crux/components/tor/buildflags/buildflags.h"
+#include "crux/renderer/crux_content_renderer_client.h"
 #include "services/network/public/cpp/resource_request.h"
 #include "third_party/blink/public/common/loader/resource_type_util.h"
 #include "third_party/blink/public/web/web_local_frame.h"
 
 #if BUILDFLAG(ENABLE_TOR)
-#include "brave/components/tor/common/onion_domain_throttle.h"
+#include "crux/components/tor/common/onion_domain_throttle.h"
 #endif
 
 namespace {
 
 std::unique_ptr<blink::URLLoaderThrottle> MaybeCreateOnionDomainThrottle(
-    BraveContentRendererClient* brave_content_renderer_client) {
+    CruxContentRendererClient* crux_content_renderer_client) {
 #if BUILDFLAG(ENABLE_TOR)
   return tor::OnionDomainThrottle::MaybeCreateThrottle(
-      brave_content_renderer_client->IsOnionAllowed());
+      crux_content_renderer_client->IsOnionAllowed());
 #else
   return nullptr;
 #endif
@@ -32,15 +32,15 @@ std::unique_ptr<blink::URLLoaderThrottle> MaybeCreateOnionDomainThrottle(
 
 #define IsRequestDestinationFrame                                          \
   IsRequestDestinationFrame(request.destination);                          \
-  auto* brave_client = static_cast<BraveContentRendererClient*>(           \
+  auto* crux_client = static_cast<CruxContentRendererClient*>(           \
       chrome_content_renderer_client_);                                    \
   if (auto onion_domain_throttle =                                         \
-          MaybeCreateOnionDomainThrottle(brave_client)) {                  \
+          MaybeCreateOnionDomainThrottle(crux_client)) {                  \
     throttles.emplace_back(std::move(onion_domain_throttle));              \
   }                                                                        \
-  if (brave_client->IsBackupResultsProcess()) {                            \
+  if (crux_client->IsBackupResultsProcess()) {                            \
     throttles.emplace_back(                                                \
-        std::make_unique<brave_search::BackupResultsURLLoaderThrottle>()); \
+        std::make_unique<crux_search::BackupResultsURLLoaderThrottle>()); \
   }                                                                        \
   blink::IsRequestDestinationFrame
 

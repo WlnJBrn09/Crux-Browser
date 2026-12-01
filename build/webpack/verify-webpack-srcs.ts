@@ -40,7 +40,7 @@ export async function verifyWebpackSrcs(options: TranspileWebUiCliOptions) {
 
   const allRoots = [
     ...srcRoots,
-    '//brave/node_modules', // handled via package.json
+    '//crux/node_modules', // handled via package.json
     outDir, // generated assets are deps and handled by gn already
     ...options.extra_modules.map(makeSourceAbsolute),
   ]

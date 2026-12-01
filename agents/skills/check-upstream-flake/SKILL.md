@@ -2,7 +2,7 @@
 name: check-upstream-flake
 description:
   "Check if a failing test is a confirmed upstream flake in Chromium's LUCI
-  Analysis, per builder and OS, on the branch Brave is built from. Triggers on:
+  Analysis, per builder and OS, on the branch Crux is built from. Triggers on:
   check upstream flake, is this test flaky upstream, check luci flakiness,
   upstream flake check."
 argument-hint: <TestSuite.TestMethod>
@@ -130,7 +130,7 @@ Without `--json` the script prints tables for a human reader instead.
 | ----------- | ---------------------------------------------------------------------- | -------------------------------------------------------------------------- |
 | **FLAKY**   | At least 3 flaky verdicts within ±7 days, at least 1 within ±1 weekday | Safe to filter for that platform. Name the builders in the filter comment. |
 | **FAILING** | At least 6 of the 10 nearest runs failed, or at least 3 in a row       | Safe to filter. The test is broken upstream on that builder.               |
-| **STABLE**  | Results exist and neither criterion is met                             | Investigate Brave-specific causes.                                         |
+| **STABLE**  | Results exist and neither criterion is met                             | Investigate Crux-specific causes.                                         |
 | **NO DATA** | No results near the position                                           | Cannot determine from upstream data. Try `--ref main` or investigate.      |
 
 A flaky verdict is one where the test failed and then passed on retry in the
@@ -153,10 +153,10 @@ and are printed with every report.
 ### STABLE
 
 - The test passes reliably in Chromium CI on that branch and platform
-- Focus investigation on Brave-specific factors:
-  - Check `brave/chromium_src/` overrides in related directories
-  - Look for Brave features that change timing or behavior
-  - Check if Brave adds UI elements that affect the test
+- Focus investigation on Crux-specific factors:
+  - Check `crux/chromium_src/` overrides in related directories
+  - Look for Crux features that change timing or behavior
+  - Check if Crux adds UI elements that affect the test
 - A filter disable should be a last resort and needs strong justification
 
 ### NO DATA or nothing matched
@@ -171,7 +171,7 @@ and are printed with every report.
 
 ## Limitations
 
-- Only covers Chromium upstream data (not Brave CI)
+- Only covers Chromium upstream data (not Crux CI)
 - LUCI Analysis only keeps the 14 days before today for this query, so a
   checkout older than that has no data
 - Release branch results live in a per-milestone LUCI project (`chromium-m157`),

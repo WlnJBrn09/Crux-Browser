@@ -8,15 +8,15 @@ import("//components/gcm_driver/config.gni")
 source_set("gcm_driver") {
   if (!use_gcm_from_platform) {
     sources = [
-      "brave_gcm_channel_status.cc",
-      "brave_gcm_channel_status.h",
-      "brave_gcm_utils.cc",
-      "brave_gcm_utils.h",
+      "crux_gcm_channel_status.cc",
+      "crux_gcm_channel_status.h",
+      "crux_gcm_utils.cc",
+      "crux_gcm_utils.h",
     ]
 
     deps = [
       "//base",
-      "//brave/components/constants",
+      "//crux/components/constants",
       "//chrome/browser/gcm",
       "//chrome/browser/profiles:profile",
       "//components/gcm_driver",

@@ -5,29 +5,29 @@
 
 substitutions:
   - description: |
-      Use Brave's avatar toolbar button in ToolbarView::Init().
+      Use Crux's avatar toolbar button in ToolbarView::Init().
 
-      Brave subclasses AvatarToolbarButton; swap the concrete type created in
-      the non-WebUI avatar button branch. The Brave header is supplied by the
+      Crux subclasses AvatarToolbarButton; swap the concrete type created in
+      the non-WebUI avatar button branch. The Crux header is supplied by the
       chromium_src override.
     regex:
       re_pattern: 'std::make_unique<AvatarToolbarButton>'
-      replace: 'std::make_unique<BraveAvatarToolbarButton>'
+      replace: 'std::make_unique<CruxAvatarToolbarButton>'
 
   - description: |
-      Use Brave's browser app menu button in ToolbarView::Init().
+      Use Crux's browser app menu button in ToolbarView::Init().
 
-      Brave subclasses BrowserAppMenuButton; swap the concrete type created for
-      the app menu. The Brave header is supplied by the chromium_src override.
+      Crux subclasses BrowserAppMenuButton; swap the concrete type created for
+      the app menu. The Crux header is supplied by the chromium_src override.
     regex:
       re_pattern: 'std::make_unique<BrowserAppMenuButton>'
-      replace: 'std::make_unique<BraveBrowserAppMenuButton>'
+      replace: 'std::make_unique<CruxBrowserAppMenuButton>'
 
   - description: |
-      Declare the location bar as Brave's LocationBarView type.
+      Declare the location bar as Crux's LocationBarView type.
 
       The concrete type is selected by the LocationBarViewAlias defined in the
-      chromium_src override, which maps to BraveLocationBarView only when
+      chromium_src override, which maps to CruxLocationBarView only when
       extensions are enabled. This is why the swap cannot be a plaster on the
       type name directly - the substitution must be gated on a build flag.
     regex:
@@ -35,11 +35,11 @@ substitutions:
       replace: 'std::unique_ptr<LocationBarViewAlias>'
 
   - description: |
-      Construct the location bar as Brave's LocationBarView type.
+      Construct the location bar as Crux's LocationBarView type.
 
       Pairs with the std::unique_ptr declaration above. The concrete class comes
       from the LocationBarViewAlias defined in the chromium_src override, which
-      resolves to BraveLocationBarView only when extensions are enabled.
+      resolves to CruxLocationBarView only when extensions are enabled.
     regex:
       re_pattern: 'std::make_unique<LocationBarView>'
       replace: 'std::make_unique<LocationBarViewAlias>'

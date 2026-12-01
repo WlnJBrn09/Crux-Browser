@@ -13,12 +13,12 @@ import override_utils
 from core import path_util
 
 
-def BraveAuthTokenGeneratorCallback():
+def CruxAuthTokenGeneratorCallback():
     """A substitution for LuciAuthTokenGeneratorCallback()"""
     vpython_name = 'vpython3.bat' if sys.platform == 'win32' else 'vpython3'
     vpython_path = os.path.join(
         path_util.GetChromiumSrcDir(),
-        'brave',
+        'crux',
         'vendor',
         'depot_tools',
         vpython_name,
@@ -27,7 +27,7 @@ def BraveAuthTokenGeneratorCallback():
         vpython_path,
         os.path.join(
             path_util.GetChromiumSrcDir(),
-            'brave',
+            'crux',
             'tools',
             'perf',
             'dashboard_auth.py',
@@ -51,7 +51,7 @@ def BraveAuthTokenGeneratorCallback():
 
 @override_utils.override_function(globals())
 def SendResults(original_function, *args, **kwargs):
-    kwargs['token_generator_callback'] = BraveAuthTokenGeneratorCallback
+    kwargs['token_generator_callback'] = CruxAuthTokenGeneratorCallback
     return original_function(*args, **kwargs)
 
 

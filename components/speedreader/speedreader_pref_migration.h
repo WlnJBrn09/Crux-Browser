@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_SPEEDREADER_SPEEDREADER_PREF_MIGRATION_H_
-#define BRAVE_COMPONENTS_SPEEDREADER_SPEEDREADER_PREF_MIGRATION_H_
+#ifndef CRUX_COMPONENTS_SPEEDREADER_SPEEDREADER_PREF_MIGRATION_H_
+#define CRUX_COMPONENTS_SPEEDREADER_SPEEDREADER_PREF_MIGRATION_H_
 
 class PrefService;
 
@@ -17,4 +17,4 @@ void MigrateObsoleteProfilePrefs(PrefService* prefs);
 
 }  // namespace speedreader
 
-#endif  // BRAVE_COMPONENTS_SPEEDREADER_SPEEDREADER_PREF_MIGRATION_H_
+#endif  // CRUX_COMPONENTS_SPEEDREADER_SPEEDREADER_PREF_MIGRATION_H_

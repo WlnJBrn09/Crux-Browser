@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/extensions/api/settings_private/brave_prefs_util.h"
+#include "crux/browser/extensions/api/settings_private/crux_prefs_util.h"
 
-#define PrefsUtil BravePrefsUtil
+#define PrefsUtil CruxPrefsUtil
 #include <chrome/browser/extensions/api/settings_private/settings_private_delegate.cc>
 #undef PrefsUtil

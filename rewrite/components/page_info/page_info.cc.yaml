@@ -5,15 +5,15 @@
 
 substitutions:
   - description: |
-      Short-circuit `PageInfo::ShouldShowPermission` with a Brave hook:
+      Short-circuit `PageInfo::ShouldShowPermission` with a Crux hook:
 
-      If `delegate_->BraveShouldShowPermission(info.type)` says the
+      If `delegate_->CruxShouldShowPermission(info.type)` says the
       permission should be hidden, return `false` before the upstream
       logic runs.
     regex:
       re_pattern: '(bool PageInfo::ShouldShowPermission\([^)]*\) const \{\n)'
       replace: |
-        \1  if (!delegate_->BraveShouldShowPermission(info.type)) {
+        \1  if (!delegate_->CruxShouldShowPermission(info.type)) {
             return false;
           }
 

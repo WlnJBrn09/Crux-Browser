@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/child_process_monitor/child_process_monitor.h"
+#include "crux/components/child_process_monitor/child_process_monitor.h"
 
 #if BUILDFLAG(IS_WIN)
 #include <windows.h>
@@ -23,7 +23,7 @@
 #include "testing/gtest/include/gtest/gtest.h"
 #include "testing/multiprocess_func_list.h"
 
-namespace brave {
+namespace crux {
 namespace {
 void WaitForChildTermination(base::ProcessHandle handle) {
   int exit_code;
@@ -160,4 +160,4 @@ TEST_F(ChildProcessMonitorTest, ChildCrash) {
   WaitForChildTermination(process.Handle());
 }
 
-}  // namespace brave
+}  // namespace crux

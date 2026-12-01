@@ -8,15 +8,15 @@ toolchain, run as a recipe step.
 
 Chromium's `build/vs_toolchain.py` pins a `TOOLCHAIN_HASH` that gclient's
 `win_toolchain` hook resolves to `<TOOLCHAIN_HASH>.zip` on Google's own
-toolchain bucket. Brave republishes that same toolchain under a hash of its
+toolchain bucket. Crux republishes that same toolchain under a hash of its
 own archive's content, alongside a sibling `<TOOLCHAIN_HASH>.yaml` index
 naming it (see `tools/cr/toolchains/build_windows_toolchain.py`), since
 producing a byte-identical archive isn't guaranteed.
 
 `_GetDesiredVsToolchainHashes` in `build/vs_toolchain.py` substitutes hashes
-via `GYP_MSVS_HASH_<TOOLCHAIN_HASH>`, so setting that env var to Brave's
-published hash is what makes the hook fetch Brave's archive instead of
-failing to find upstream's on Brave's bucket.
+via `GYP_MSVS_HASH_<TOOLCHAIN_HASH>`, so setting that env var to Crux's
+published hash is what makes the hook fetch Crux's archive instead of
+failing to find upstream's on Crux's bucket.
 
 Writes `{"toolchain_hash": ..., "published_hash": ...}` as JSON to
 `--json-output`. `published_hash` is `null` if no index has been published

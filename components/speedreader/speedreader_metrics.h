@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_SPEEDREADER_SPEEDREADER_METRICS_H_
-#define BRAVE_COMPONENTS_SPEEDREADER_SPEEDREADER_METRICS_H_
+#ifndef CRUX_COMPONENTS_SPEEDREADER_SPEEDREADER_METRICS_H_
+#define CRUX_COMPONENTS_SPEEDREADER_SPEEDREADER_METRICS_H_
 
 #include "base/timer/wall_clock_timer.h"
-#include "brave/components/time_period_storage/monthly_storage.h"
+#include "crux/components/time_period_storage/monthly_storage.h"
 
 class PrefRegistrySimple;
 class PrefService;
@@ -16,9 +16,9 @@ class HostContentSettingsMap;
 namespace speedreader {
 
 inline constexpr char kSpeedreaderPageViewsHistogramName[] =
-    "Brave.Speedreader.PageViews";
+    "Crux.Speedreader.PageViews";
 inline constexpr char kSpeedreaderEnabledSitesHistogramName[] =
-    "Brave.Speedreader.EnabledSites";
+    "Crux.Speedreader.EnabledSites";
 
 class SpeedreaderMetrics {
  public:
@@ -48,4 +48,4 @@ class SpeedreaderMetrics {
 
 }  // namespace speedreader
 
-#endif  // BRAVE_COMPONENTS_SPEEDREADER_SPEEDREADER_METRICS_H_
+#endif  // CRUX_COMPONENTS_SPEEDREADER_SPEEDREADER_METRICS_H_

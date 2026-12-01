@@ -3,11 +3,11 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import '../brave_search_engines_page/brave_search_engines_page.js'
-import '../brave_search_engines_page/normal_search_engine_list_dialog.js'
-// settings-brave-search-page's own template references this, but doesn't
+import '../crux_search_engines_page/crux_search_engines_page.js'
+import '../crux_search_engines_page/normal_search_engine_list_dialog.js'
+// settings-crux-search-page's own template references this, but doesn't
 // import it itself -- it relies on whoever registers it to also pull this in.
-import '../brave_search_engines_page/private_search_engine_list_dialog.js'
+import '../crux_search_engines_page/private_search_engine_list_dialog.js'
 
 import type { Route } from '../router.js'
 
@@ -57,7 +57,7 @@ proto.onSearchEngineListDialogClose_ = function(
 export { SettingsSearchPageElement }
 export * from './search_page-chromium.js'
 
-// Register the Brave subclass instead of the upstream class. The matching
+// Register the Crux subclass instead of the upstream class. The matching
 // `customElements.define` in upstream search_page.ts is patched out.
 customElements.define(
     SettingsSearchPageElement.is, SettingsSearchPageElement)

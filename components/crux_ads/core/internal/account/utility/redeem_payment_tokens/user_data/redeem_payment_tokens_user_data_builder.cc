@@ -1,0 +1,23 @@
+/* Copyright (c) 2022 The Brave Authors. All rights reserved.
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this file,
+ * You can obtain one at https://mozilla.org/MPL/2.0/. */
+
+#include "crux/components/crux_ads/core/internal/account/utility/redeem_payment_tokens/user_data/redeem_payment_tokens_user_data_builder.h"
+
+#include "crux/components/crux_ads/core/internal/account/user_data/fixed/platform_user_data.h"
+#include "crux/components/crux_ads/core/internal/account/user_data/fixed/summary_user_data.h"
+
+namespace crux_ads {
+
+base::DictValue BuildRedeemPaymentTokensUserData(
+    const PaymentTokenList& payment_tokens) {
+  base::DictValue user_data;
+
+  user_data.Merge(BuildPlatformUserData());
+  user_data.Merge(BuildSummaryUserData(payment_tokens));
+
+  return user_data;
+}
+
+}  // namespace crux_ads

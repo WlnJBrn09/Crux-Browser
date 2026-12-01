@@ -142,7 +142,7 @@ export function tsLoaderRule({
 /**
  * Strips code behind disabled build flags (`#if`/`#endif` style comments).
  *
- * @param buildFlags The parsed contents of brave/build_flags.json.
+ * @param buildFlags The parsed contents of crux/build_flags.json.
  */
 export function ifdefLoaderRule(buildFlags: {
   [key: string]: boolean
@@ -204,11 +204,11 @@ export function onnxRuntimeWasmRule(): RuleSetRule {
   }
 }
 
-// brave-ui is compiled as a "module" so Webpack5 expects it to provide file
+// The @brave/brave-ui package is compiled as a "module" so Webpack5 expects it to provide file
 // extensions (which it does not), so we need to special case it here.
-export const braveUiFullySpecifiedRule: RuleSetRule = {
+export const cruxUiFullySpecifiedRule: RuleSetRule = {
   test: (p: string) =>
-    p.includes(path.join('@brave', 'brave-ui')) && p.endsWith('.js'),
+    p.includes('@brave/brave-ui') && p.endsWith('.js'),
   resolve: {
     fullySpecified: false,
   },

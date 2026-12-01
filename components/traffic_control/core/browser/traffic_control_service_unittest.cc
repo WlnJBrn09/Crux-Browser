@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/traffic_control/core/browser/traffic_control_service.h"
+#include "crux/components/traffic_control/core/browser/traffic_control_service.h"
 
 #include <memory>
 #include <string>
@@ -11,11 +11,11 @@
 #include <vector>
 
 #include "base/test/scoped_feature_list.h"
-#include "brave/components/traffic_control/core/browser/pref_names.h"
-#include "brave/components/traffic_control/core/browser/prefs.h"
-#include "brave/components/traffic_control/core/browser/prefs_registration.h"
-#include "brave/components/traffic_control/core/common/features.h"
-#include "brave/components/traffic_control/core/mojom/traffic_control.mojom.h"
+#include "crux/components/traffic_control/core/browser/pref_names.h"
+#include "crux/components/traffic_control/core/browser/prefs.h"
+#include "crux/components/traffic_control/core/browser/prefs_registration.h"
+#include "crux/components/traffic_control/core/common/features.h"
+#include "crux/components/traffic_control/core/mojom/traffic_control.mojom.h"
 #include "components/sync_preferences/testing_pref_service_syncable.h"
 #include "testing/gtest/include/gtest/gtest.h"
 #include "url/gurl.h"

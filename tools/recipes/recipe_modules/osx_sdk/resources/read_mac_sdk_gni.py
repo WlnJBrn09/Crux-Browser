@@ -11,7 +11,7 @@ run as a recipe step.
 auto-formats these assignments as `key = "value"`, so a simple regex recovers
 each value -- the same approach
 `tools/cr/toolchains/ephemeral_xcode.py`'s `MacSdkInfo.from_gni` takes on the
-brave-core side; a recipe module can't import that script's Python directly
+crux-core side; a recipe module can't import that script's Python directly
 (see `osx_sdk/api.py`), so this is a small, deliberate duplicate of its
 parsing that should stay in sync with it.
 

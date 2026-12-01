@@ -3,7 +3,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/tor/buildflags/buildflags.gni")
+import("//crux/components/tor/buildflags/buildflags.gni")
 import("//chrome/common/features.gni")
 
 assert(enable_tor)
@@ -25,7 +25,7 @@ source_set("constants") {
 static_library("tor") {
   public_deps = [
     ":common",
-    "//brave/components/tor/buildflags",
+    "//crux/components/tor/buildflags",
     "//ui/base/unowned_user_data",
   ]
 
@@ -37,10 +37,10 @@ static_library("tor") {
   ]
 
   sources += [
-    "brave_tor_client_updater.cc",
-    "brave_tor_client_updater.h",
-    "brave_tor_pluggable_transport_updater.cc",
-    "brave_tor_pluggable_transport_updater.h",
+    "crux_tor_client_updater.cc",
+    "crux_tor_client_updater.h",
+    "crux_tor_pluggable_transport_updater.cc",
+    "crux_tor_pluggable_transport_updater.h",
     "onion_location_navigation_throttle.cc",
     "onion_location_navigation_throttle.h",
     "onion_location_tab_helper.cc",
@@ -66,9 +66,9 @@ static_library("tor") {
 
   deps += [
     ":constants",
-    "//brave/components/brave_component_updater/browser",
-    "//brave/components/resources:strings",
-    "//brave/components/services/tor/public/interfaces",
+    "//crux/components/crux_component_updater/browser",
+    "//crux/components/resources:strings",
+    "//crux/components/services/tor/public/interfaces",
     "//components/crx_file",
     "//components/pref_registry",
     "//components/prefs",
@@ -121,9 +121,9 @@ source_set("tor_unit_tests") {
 
   deps = [
     "//base/test:test_support",
-    "//brave/components/tor",
-    "//brave/components/tor:common",
-    "//brave/components/tor:test_support",
+    "//crux/components/tor",
+    "//crux/components/tor:common",
+    "//crux/components/tor:test_support",
     "//components/prefs:test_support",
     "//content/public/browser",
     "//content/test:test_support",

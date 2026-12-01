@@ -18,6 +18,6 @@ describe('detectCI', () => {
   )
 
   it('is false under the recipes engine, even on Jenkins', () => {
-    expect(detectCI({ BUILD_ID: '177', BRAVE_RECIPES_ENGINE: '1' })).toBe(false)
+    expect(detectCI({ BUILD_ID: '177', CRUX_RECIPES_ENGINE: '1' })).toBe(false)
   })
 })

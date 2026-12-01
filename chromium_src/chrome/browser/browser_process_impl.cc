@@ -9,13 +9,13 @@
 #include <vector>
 
 #include "base/files/file_path.h"
-#include "brave/components/local_ai/buildflags/buildflags.h"
+#include "crux/components/local_ai/buildflags/buildflags.h"
 #include "build/build_config.h"
 #include "extensions/buildflags/buildflags.h"
 
 #if BUILDFLAG(ENABLE_EXTENSIONS)
-#include "brave/browser/extensions/brave_extensions_browser_client_impl.h"
-#define ChromeExtensionsBrowserClient BraveExtensionsBrowserClientImpl
+#include "crux/browser/extensions/crux_extensions_browser_client_impl.h"
+#define ChromeExtensionsBrowserClient CruxExtensionsBrowserClientImpl
 #endif
 
 #if !BUILDFLAG(IS_ANDROID) && !BUILDFLAG(IS_CHROMEOS)
@@ -25,8 +25,8 @@ namespace speech {
 
 #if BUILDFLAG(ENABLE_LOCAL_AI)
 // Forward declared to avoid adding a compile-time dependency.
-// Implementation is provided by //brave/browser/speech:chromium_impl.
-std::unique_ptr<SodaInstaller> CreateBraveSodaInstaller();
+// Implementation is provided by //crux/browser/speech:chromium_impl.
+std::unique_ptr<SodaInstaller> CreateCruxSodaInstaller();
 #else
 namespace {
 
@@ -67,7 +67,7 @@ class StubSodaInstaller final : public SodaInstaller {
 
 }  // namespace
 
-std::unique_ptr<SodaInstaller> CreateBraveSodaInstaller() {
+std::unique_ptr<SodaInstaller> CreateCruxSodaInstaller() {
   return std::make_unique<StubSodaInstaller>();
 }
 #endif  // BUILDFLAG(ENABLE_LOCAL_AI)

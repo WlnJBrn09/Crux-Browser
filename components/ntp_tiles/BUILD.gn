@@ -5,8 +5,8 @@
 
 static_library("ntp_tiles") {
   sources = [
-    "brave_popular_sites_impl.cc",
-    "brave_popular_sites_impl.h",
+    "crux_popular_sites_impl.cc",
+    "crux_popular_sites_impl.h",
   ]
 
   deps = [

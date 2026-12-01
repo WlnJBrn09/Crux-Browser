@@ -9,8 +9,8 @@
 #include "base/files/file_util.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/threading/thread_restrictions.h"
-#include "brave/components/history_embeddings/core/history_embeddings_features.h"
-#include "brave/components/history_embeddings/core/sql_database.h"
+#include "crux/components/history_embeddings/core/history_embeddings_features.h"
+#include "crux/components/history_embeddings/core/sql_database.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/test/base/in_process_browser_test.h"
 #include "content/public/test/browser_test.h"
@@ -21,7 +21,7 @@ namespace history_embeddings {
 
 namespace {
 
-constexpr char kMarker[] = "brave-history-embeddings";
+constexpr char kMarker[] = "crux-history-embeddings";
 
 }  // namespace
 

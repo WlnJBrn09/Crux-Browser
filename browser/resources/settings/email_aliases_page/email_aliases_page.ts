@@ -5,11 +5,11 @@
 
 import {PolymerElement} from 'chrome://resources/polymer/v3_0/polymer/polymer_bundled.min.js';
 import {loadTimeData} from 'chrome://resources/js/load_time_data.js';
-import '../brave_account_compact_row.js';
+import '../crux_account_compact_row.js';
 import '../controls/settings_toggle_button.js';
 import '../settings_page/settings_subpage.js';
 import '../settings_page/settings_section.js';
-import {EmailAliasesStrings} from '../brave_components_webui_strings.js'
+import {EmailAliasesStrings} from '../crux_components_webui_strings.js'
 import {getTemplate} from './email_aliases_page.html.js';
 
 // Unfortunately, our current WebPack build does not support ESModule output and
@@ -61,7 +61,7 @@ class SettingsEmailAliasesPageElement extends PolymerElement {
   override ready() {
     super.ready();
 
-    customElements.whenDefined('brave-account-compact-row').then(() => {
+    customElements.whenDefined('crux-account-compact-row').then(() => {
       const bundlePath = '/email_aliases.bundle.js'
       import(bundlePath).then(({mount}) => {
         mount(this.$.signInRoot, this.$.manageSection, {

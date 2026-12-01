@@ -31,11 +31,11 @@ import {TestPrefsBrowserProxy} from './test_prefs_browser_proxy.js'
 import {TestSyncBrowserProxy} from './test_sync_browser_proxy.js'
 import {makePasswordManagerPrefs} from './test_util.js'
 
-const FILL_ENABLED_PREF = 'brave.password_manager.fill_enabled'
+const FILL_ENABLED_PREF = 'crux.password_manager.fill_enabled'
 
-// Brave adds its autofill toggle to the settings with a lit_mangler, which
+// Crux adds its autofill toggle to the settings with a lit_mangler, which
 // applies silently if upstream changes the template.
-suite('BraveSettingsSection', () => {
+suite('CruxSettingsSection', () => {
   let prefsBrowserProxy: TestPrefsBrowserProxy
   let prefService: PrefService
 
@@ -73,7 +73,7 @@ suite('BraveSettingsSection', () => {
   ): PrefToggleButtonElement {
     const toggle =
       settings.shadowRoot.querySelector<PrefToggleButtonElement>(
-        '#braveFillToggle',
+        '#cruxFillToggle',
       )
     assertTrue(!!toggle)
     return toggle

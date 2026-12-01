@@ -3,20 +3,20 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/updater/features.h"
+#include "crux/browser/updater/features.h"
 
 #include <optional>
 
 #include "base/logging.h"
 #include "base/time/time.h"
 
-namespace brave_updater {
+namespace crux_updater {
 
-BASE_FEATURE(kBraveUseOmaha4, base::FEATURE_DISABLED_BY_DEFAULT);
+BASE_FEATURE(kCruxUseOmaha4, base::FEATURE_DISABLED_BY_DEFAULT);
 
 BASE_FEATURE_PARAM(int,
                    kLegacyFallbackIntervalDays,
-                   &kBraveUseOmaha4,
+                   &kCruxUseOmaha4,
                    "legacy-fallback-interval-days",
                    5);
 
@@ -38,7 +38,7 @@ bool ShouldUseOmaha4Impl(base::Time now, std::optional<bool>& state) {
     if (days_since_null % legacy_fallback_interval_days == 0) {
       state = false;
     } else {
-      state = base::FeatureList::IsEnabled(kBraveUseOmaha4);
+      state = base::FeatureList::IsEnabled(kCruxUseOmaha4);
     }
     VLOG(1) << "Using Omaha 4: " << state.value();
   }
@@ -55,4 +55,4 @@ bool ShouldUseOmaha4ForTesting(base::Time now, std::optional<bool>& state) {
   return ShouldUseOmaha4Impl(now, state);
 }
 
-}  // namespace brave_updater
+}  // namespace crux_updater

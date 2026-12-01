@@ -22,7 +22,7 @@ substitutions:
   - description: |
       Declare `WebUIConfig::ShouldHandleSubdomains()`.
 
-      Brave gains the capability to serve some chrome-untrusted:// WebUIs from
+      Crux gains the capability to serve some chrome-untrusted:// WebUIs from
       subdomains of their regular single-label domains, so that each instance
       gets its own origin (e.g. chrome-untrusted://<id>.leo-workspace).
       `WebUIConfigMap::GetConfig()` asks the config registered for the nearest

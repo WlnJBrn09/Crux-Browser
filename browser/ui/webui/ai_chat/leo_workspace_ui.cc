@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/webui/ai_chat/leo_workspace_ui.h"
+#include "crux/browser/ui/webui/ai_chat/leo_workspace_ui.h"
 
 #include <string>
 #include <string_view>
@@ -13,13 +13,13 @@
 #include "base/functional/bind.h"
 #include "base/logging.h"
 #include "base/strings/strcat.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/constants.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/leo_workspace_util.h"
-#include "brave/components/ai_chat/resources/grit/ai_chat_ui_generated_map.h"
-#include "brave/components/constants/webui_url_constants.h"
-#include "components/grit/brave_components_resources.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/constants.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/leo_workspace_util.h"
+#include "crux/components/ai_chat/resources/grit/ai_chat_ui_generated_map.h"
+#include "crux/components/constants/webui_url_constants.h"
+#include "components/grit/crux_components_resources.h"
 #include "components/user_prefs/user_prefs.h"
 #include "content/public/browser/browser_context.h"
 #include "content/public/browser/global_routing_id.h"

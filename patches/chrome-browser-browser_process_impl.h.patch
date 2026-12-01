@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/browser_process_impl.h b/chrome/browser/browser_process_impl.h
-index 17a0f042fe7ff038eb380869bb363c4efd8b3a65..6125f1b12c4082077939b31b42336aee7ee8eee6 100644
+index 17a0f042fe7ff038eb380869bb363c4efd8b3a65..f1797c9f6c2c9a640b65343f5fd598fde05ef991 100644
 --- a/chrome/browser/browser_process_impl.h
 +++ b/chrome/browser/browser_process_impl.h
 @@ -132,7 +132,7 @@ class BrowserProcessImpl : public BrowserProcess,
@@ -34,7 +34,7 @@ index 17a0f042fe7ff038eb380869bb363c4efd8b3a65..6125f1b12c4082077939b31b42336aee
    GlobalFeatures* GetFeatures() override;
  
   private:
-+  friend class BraveBrowserProcessImpl;
++  friend class CruxBrowserProcessImpl;
    using WebRtcEventLogManager = webrtc_event_logging::WebRtcEventLogManager;
  
    // KeepAliveStateObserver implementation

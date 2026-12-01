@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_FRAME_VERTICAL_TABS_VERTICAL_TAB_STRIP_REGION_VIEW_H_
-#define BRAVE_BROWSER_UI_VIEWS_FRAME_VERTICAL_TABS_VERTICAL_TAB_STRIP_REGION_VIEW_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_FRAME_VERTICAL_TABS_VERTICAL_TAB_STRIP_REGION_VIEW_H_
+#define CRUX_BROWSER_UI_VIEWS_FRAME_VERTICAL_TABS_VERTICAL_TAB_STRIP_REGION_VIEW_H_
 
 #include <memory>
 #include <optional>
@@ -16,7 +16,7 @@
 #include "base/scoped_observation.h"
 #include "base/timer/timer.h"
 #include "base/types/pass_key.h"
-#include "brave/browser/ui/focus_mode/focus_mode_controller.h"
+#include "crux/browser/ui/focus_mode/focus_mode_controller.h"
 #include "chrome/browser/ui/views/frame/horizontal_tab_strip_region_view.h"
 #include "components/prefs/pref_member.h"
 #include "ui/base/metadata/metadata_header_macros.h"
@@ -31,20 +31,20 @@ namespace views {
 class MenuRunner;
 }  // namespace views
 
-class BraveNewTabButton;
+class CruxNewTabButton;
 class BrowserView;
 class BrowserWindowInterface;
 class FullscreenController;
 class TabStyle;
 
 // Wraps TabStripRegion and show it vertically.
-class BraveVerticalTabStripRegionView : public views::View,
+class CruxVerticalTabStripRegionView : public views::View,
                                         public views::ResizeAreaDelegate,
                                         public views::AnimationDelegateViews,
                                         public views::WidgetObserver,
                                         public views::ContextMenuController,
                                         public FocusModeController::Observer {
-  METADATA_HEADER(BraveVerticalTabStripRegionView, views::View)
+  METADATA_HEADER(CruxVerticalTabStripRegionView, views::View)
  public:
   // We have a state machine which cycles like:
   //
@@ -61,9 +61,9 @@ class BraveVerticalTabStripRegionView : public views::View,
     kExpanded,
   };
 
-  BraveVerticalTabStripRegionView(BrowserView* browser_view,
+  CruxVerticalTabStripRegionView(BrowserView* browser_view,
                                   HorizontalTabStripRegionView* region_view);
-  ~BraveVerticalTabStripRegionView() override;
+  ~CruxVerticalTabStripRegionView() override;
 
   State state() const { return state_; }
   State last_state() const { return last_state_; }
@@ -228,7 +228,7 @@ class BraveVerticalTabStripRegionView : public views::View,
   raw_ptr<views::View> separator_ = nullptr;
 
   // New tab button created for vertical tabs
-  raw_ptr<BraveNewTabButton> new_tab_button_ = nullptr;
+  raw_ptr<CruxNewTabButton> new_tab_button_ = nullptr;
 
   raw_ptr<views::View> resize_area_ = nullptr;
   std::optional<int> resize_offset_;
@@ -276,7 +276,7 @@ class BraveVerticalTabStripRegionView : public views::View,
   // lifetime of `menu_runner_`.
   base::CallbackListSubscription browser_did_close_subscription_;
 
-  base::WeakPtrFactory<BraveVerticalTabStripRegionView> weak_factory_{this};
+  base::WeakPtrFactory<CruxVerticalTabStripRegionView> weak_factory_{this};
 };
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_FRAME_VERTICAL_TABS_VERTICAL_TAB_STRIP_REGION_VIEW_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_FRAME_VERTICAL_TABS_VERTICAL_TAB_STRIP_REGION_VIEW_H_

@@ -5,7 +5,7 @@
 
 import { mangle } from 'lit_mangler'
 
-// Brave doesn't report settings on reset, so uncheck, disable and hide the
+// Crux doesn't report settings on reset, so uncheck, disable and hide the
 // "report current settings" checkbox along with its footer. It's kept in the
 // DOM because upstream's reset_profile_dialog.ts reads it.
 mangle((root) => {

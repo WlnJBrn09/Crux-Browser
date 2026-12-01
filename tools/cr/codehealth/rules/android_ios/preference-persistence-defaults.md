@@ -4,18 +4,18 @@ rubric: android_ios
 severity: regression
 ---
 
-**Rule.** Brave's preference XMLs keep persisting the keys Brave reads after
+**Rule.** Crux's preference XMLs keep persisting the keys Crux reads after
 upstream changes how its preference widgets persist by default.
 
-**Why.** A Brave switch that relies on AndroidX writing its value to the default
+**Why.** A Crux switch that relies on AndroidX writing its value to the default
 SharedPreferences file has no code of its own that writes it. When upstream
 stops persisting by default, the switch changes nothing, and every reader gets
 the XML's `defaultValue`.
 
 **How to check.** For each candidate commit, find which widgets the new default
-applies to. List the keys of those widgets in Brave's preference XMLs
-(`android/java/brave-res/xml/`) that set no `android:persistent`. For each key,
-grep Brave's Java for a reader (`ChromeSharedPreferences`,
+applies to. List the keys of those widgets in Crux's preference XMLs
+(`android/java/crux-res/xml/`) that set no `android:persistent`. For each key,
+grep Crux's Java for a reader (`ChromeSharedPreferences`,
 `getDefaultSharedPreferences`) and a writer (an `onPreferenceChange` that stores
 it, a `write*` call). A key with a reader and no writer is broken: write it in
 the listener, or set `android:persistent="true"`. A key with neither is dead.

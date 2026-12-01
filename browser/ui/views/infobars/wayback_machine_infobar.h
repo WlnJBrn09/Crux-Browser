@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_INFOBARS_WAYBACK_MACHINE_INFOBAR_H_
-#define BRAVE_BROWSER_UI_VIEWS_INFOBARS_WAYBACK_MACHINE_INFOBAR_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_INFOBARS_WAYBACK_MACHINE_INFOBAR_H_
+#define CRUX_BROWSER_UI_VIEWS_INFOBARS_WAYBACK_MACHINE_INFOBAR_H_
 
 #include <memory>
 
@@ -48,4 +48,4 @@ class WaybackMachineInfoBar : public InfoBarView {
   raw_ptr<views::MdTextButton> redirect_button_ = nullptr;
 };
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_INFOBARS_WAYBACK_MACHINE_INFOBAR_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_INFOBARS_WAYBACK_MACHINE_INFOBAR_H_

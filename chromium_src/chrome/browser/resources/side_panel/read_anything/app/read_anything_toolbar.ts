@@ -5,7 +5,7 @@
 
 import { ReadAnythingToolbarElement } from './read_anything_toolbar-chromium.js'
 
-// Brave ships only a subset of the Read Anything fonts (and adds its own) and
+// Crux ships only a subset of the Read Anything fonts (and adds its own) and
 // does not load the upstream fonts stylesheet. Bypass font loading and notify
 // completion.
 ReadAnythingToolbarElement.prototype.loadFontsStylesheet = function (

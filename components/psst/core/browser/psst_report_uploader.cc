@@ -3,12 +3,12 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/psst/core/browser/psst_report_uploader.h"
+#include "crux/components/psst/core/browser/psst_report_uploader.h"
 
 #include "base/json/json_writer.h"
 #include "base/logging.h"
-#include "brave/components/brave_stats/browser/brave_stats_updater_util.h"
-#include "brave/components/psst/buildflags/buildflags.h"
+#include "crux/components/crux_stats/browser/crux_stats_updater_util.h"
+#include "crux/components/psst/buildflags/buildflags.h"
 #include "net/base/load_flags.h"
 #include "services/network/public/cpp/resource_request.h"
 #include "services/network/public/cpp/shared_url_loader_factory.h"
@@ -36,7 +36,7 @@ PsstErrorReportUploader::~PsstErrorReportUploader() = default;
 void PsstErrorReportUploader::Upload(
     std::optional<std::string> psst_component_version,
     const int script_version,
-    const std::string& brave_version,
+    const std::string& crux_version,
     std::optional<std::string> channel,
     base::ListValue failed_tasks,
     base::OnceCallback<void()> callback) {
@@ -45,8 +45,8 @@ void PsstErrorReportUploader::Upload(
   const GURL upload_url(BUILDFLAG(PSST_REPORT_ENDPOINT));
   base::DictValue report_details_dict;
 
-  report_details_dict.Set(kApiKeyField, base::Value(brave_stats::GetAPIKey()));
-  report_details_dict.Set(kVersionField, brave_version);
+  report_details_dict.Set(kApiKeyField, base::Value(crux_stats::GetAPIKey()));
+  report_details_dict.Set(kVersionField, crux_version);
   report_details_dict.Set(kChannelField, channel.value_or(kNotAvailable));
   report_details_dict.Set(kPsstCrxComponentVersionField,
                           psst_component_version.value_or(kNotAvailable));
@@ -89,7 +89,7 @@ void PsstErrorReportUploader::CreateAndStartURLLoader(
             failed, what step(s) failed, what the error(s) were.
             No additional user identifiers are sent."
           destination: OTHER
-          destination_other: "Brave Privacy Settings Selection for Sites
+          destination_other: "Crux Privacy Settings Selection for Sites
             Tool Component Developers"
           last_reviewed: "2026-07-14"
           user_data {

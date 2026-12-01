@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_SAFE_BUILTINS_RENDERER_SAFE_BUILTINS_HELPERS_H_
-#define BRAVE_COMPONENTS_SAFE_BUILTINS_RENDERER_SAFE_BUILTINS_HELPERS_H_
+#ifndef CRUX_COMPONENTS_SAFE_BUILTINS_RENDERER_SAFE_BUILTINS_HELPERS_H_
+#define CRUX_COMPONENTS_SAFE_BUILTINS_RENDERER_SAFE_BUILTINS_HELPERS_H_
 
 #include <string>
 
@@ -15,7 +15,7 @@ namespace blink {
 class WebLocalFrame;
 }  // namespace blink
 
-namespace brave {
+namespace crux {
 
 // Load script in a closure that will use safe builtin types to prevent
 // prototype pollution attack. When a new type is added, we need to update
@@ -24,6 +24,6 @@ v8::MaybeLocal<v8::Value> LoadScriptWithSafeBuiltins(
     blink::WebLocalFrame* web_frame,
     const std::string& script);
 
-}  //  namespace brave
+}  //  namespace crux
 
-#endif  // BRAVE_COMPONENTS_SAFE_BUILTINS_RENDERER_SAFE_BUILTINS_HELPERS_H_
+#endif  // CRUX_COMPONENTS_SAFE_BUILTINS_RENDERER_SAFE_BUILTINS_HELPERS_H_

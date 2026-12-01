@@ -233,7 +233,7 @@ class S3Uploader:
                 '--role-arn',
                 self._sign_role_arn,
                 '--role-session-name',
-                'brave-upload-sign',
+                'crux-upload-sign',
                 '--output',
                 'json',
             )

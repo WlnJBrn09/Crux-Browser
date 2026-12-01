@@ -13,7 +13,7 @@ from lib.config import SOURCE_ROOT
 
 
 EXCLUSIONS = [
-    # Already covered by brave/third_party/npm-types
+    # Already covered by crux/third_party/npm-types
     '@types/jszip',
 ]
 
@@ -23,7 +23,7 @@ def check_dependency(module_name):
         return True
 
     third_party_dir = os.path.join(
-        os.path.dirname(SOURCE_ROOT), 'brave', 'third_party'
+        os.path.dirname(SOURCE_ROOT), 'crux', 'third_party'
     )
     module_dir_name = module_name.replace('/', '_')
     readme_path = os.path.join(
@@ -46,7 +46,7 @@ def main():
 
     return_code = 0
     package_json = os.path.join(
-        os.path.dirname(SOURCE_ROOT), 'brave', 'package.json'
+        os.path.dirname(SOURCE_ROOT), 'crux', 'package.json'
     )
     with open(package_json, encoding='utf-8') as file_handle:
         dependencies = json.loads(file_handle.read())["dependencies"]

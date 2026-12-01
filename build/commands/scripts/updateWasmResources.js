@@ -9,10 +9,10 @@ import util from '../lib/util.ts'
 import { program } from '../lib/program.ts'
 
 program
-  .description('Update the wasm resources in brave/third_party/wasm')
+  .description('Update the wasm resources in crux/third_party/wasm')
   .action(() => {
     const args = [
-      path.join(config.srcDir, 'brave', 'third_party', 'wasm', 'update.py'),
+      path.join(config.srcDir, 'crux', 'third_party', 'wasm', 'update.py'),
     ]
     util.run('vpython3', args, config.defaultOptions)
   })

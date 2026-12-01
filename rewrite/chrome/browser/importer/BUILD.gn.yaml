@@ -4,30 +4,30 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave importer sources.
+  - description: Add the Crux importer sources.
     add_literal_to_list:
       target: importer
       list_name: sources
-      literal: brave_browser_importer_sources
-      import: //brave/browser/importer/sources.gni
+      literal: crux_browser_importer_sources
+      import: //crux/browser/importer/sources.gni
 
-  - description: Add the Brave importer public_deps.
+  - description: Add the Crux importer public_deps.
     add_literal_to_list:
       target: importer
       list_name: public_deps
-      literal: brave_browser_importer_public_deps
-      import: //brave/browser/importer/sources.gni
+      literal: crux_browser_importer_public_deps
+      import: //crux/browser/importer/sources.gni
 
-  - description: Add the Brave importer implementation sources.
+  - description: Add the Crux importer implementation sources.
     add_literal_to_list:
       target: impl
       list_name: sources
-      literal: brave_browser_importer_impl_sources
-      import: //brave/browser/importer/sources.gni
+      literal: crux_browser_importer_impl_sources
+      import: //crux/browser/importer/sources.gni
 
-  - description: Add the Brave importer implementation deps.
+  - description: Add the Crux importer implementation deps.
     add_literal_to_list:
       target: impl
       list_name: deps
-      literal: brave_browser_importer_impl_deps
-      import: //brave/browser/importer/sources.gni
+      literal: crux_browser_importer_impl_deps
+      import: //crux/browser/importer/sources.gni

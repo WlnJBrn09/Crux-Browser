@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ntp_background_images/browser/wallpapers/ntp_new_tab_takeover_wallpaper_provider.h"
+#include "crux/components/ntp_background_images/browser/wallpapers/ntp_new_tab_takeover_wallpaper_provider.h"
 
 #include <utility>
 
@@ -13,21 +13,21 @@
 #include "base/functional/bind.h"
 #include "base/notreached.h"
 #include "base/task/thread_pool.h"
-#include "brave/components/brave_ads/buildflags/buildflags.h"
-#include "brave/components/brave_ads/core/browser/service/ads_service.h"
-#include "brave/components/brave_ads/core/mojom/brave_ads.mojom.h"
-#include "brave/components/ntp_background_images/browser/ntp_background_images_service.h"
-#include "brave/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/ntp_sponsored_content_data.h"
-#include "brave/components/ntp_background_images/browser/url_constants.h"
-#include "brave/components/ntp_background_images/browser/view_counter_model.h"
-#include "brave/components/ntp_background_images/common/pref_names.h"
+#include "crux/components/crux_ads/buildflags/buildflags.h"
+#include "crux/components/crux_ads/core/browser/service/ads_service.h"
+#include "crux/components/crux_ads/core/mojom/crux_ads.mojom.h"
+#include "crux/components/ntp_background_images/browser/ntp_background_images_service.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/ntp_sponsored_content_data.h"
+#include "crux/components/ntp_background_images/browser/url_constants.h"
+#include "crux/components/ntp_background_images/browser/view_counter_model.h"
+#include "crux/components/ntp_background_images/common/pref_names.h"
 #include "components/content_settings/core/browser/host_content_settings_map.h"
 #include "components/content_settings/core/common/content_settings_types.h"
 #include "components/prefs/pref_service.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
-#include "brave/components/brave_ads/core/public/prefs/pref_names.h"
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+#if BUILDFLAG(ENABLE_CRUX_ADS)
+#include "crux/components/crux_ads/core/public/prefs/pref_names.h"
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
 
 namespace ntp_background_images {
 
@@ -39,7 +39,7 @@ NTPNewTabTakeoverWallpaperProvider::NTPNewTabTakeoverWallpaperProvider(
     ViewCounterModel& view_counter_model,
     HostContentSettingsMap& host_content_settings_map,
     PrefService& prefs,
-    brave_ads::AdsService& ads_service,
+    crux_ads::AdsService& ads_service,
     bool is_supported_locale)
     : background_images_service_(background_images_service),
       view_counter_model_(view_counter_model),
@@ -84,17 +84,17 @@ bool NTPNewTabTakeoverWallpaperProvider::IsShowBackgroundImageOptedIn()
 
 bool NTPNewTabTakeoverWallpaperProvider::CanShowNewTabTakeoverWallpaper()
     const {
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
-  return prefs_->GetBoolean(brave_ads::prefs::kSponsoredEnabled) &&
+#if BUILDFLAG(ENABLE_CRUX_ADS)
+  return prefs_->GetBoolean(crux_ads::prefs::kSponsoredEnabled) &&
          is_supported_locale_;
 #else
   return false;
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
 }
 
 void NTPNewTabTakeoverWallpaperProvider::MaybeServeNewTabPageAdCallback(
     NTPWallpaperProvider::MaybeGetWallpaperCallback callback,
-    brave_ads::mojom::NewTabPageAdInfoPtr ad) {
+    crux_ads::mojom::NewTabPageAdInfoPtr ad) {
   if (!ad) {
     return std::move(callback).Run(std::nullopt);
   }

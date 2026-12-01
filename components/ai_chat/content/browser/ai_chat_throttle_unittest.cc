@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/content/browser/ai_chat_throttle.h"
+#include "crux/components/ai_chat/content/browser/ai_chat_throttle.h"
 
 #include "base/strings/strcat.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/constants/webui_url_constants.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/constants/webui_url_constants.h"
 #include "build/build_config.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/testing_pref_service.h"

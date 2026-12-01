@@ -6,7 +6,7 @@
 #include "third_party/blink/renderer/platform/bindings/idl_member_installer.h"
 
 #define InstallAttributes \
-  BraveInstallAttributes<BraveNavigatorAttributeInstallerTrait>
+  CruxInstallAttributes<CruxNavigatorAttributeInstallerTrait>
 
 #include "../gen/third_party/blink/renderer/bindings/modules/v8/v8_navigator.cc"
 #undef InstallAttributes

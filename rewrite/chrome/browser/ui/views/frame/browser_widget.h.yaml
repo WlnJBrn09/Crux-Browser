@@ -9,7 +9,7 @@ substitutions:
       class_name: BrowserWidget
       method_name: SetTabDragKind
 
-  - description: 'Friend BraveBrowserWidget'
+  - description: 'Friend CruxBrowserWidget'
     add_friend:
       class_name: BrowserWidget
-      friend_type: class BraveBrowserWidget
+      friend_type: class CruxBrowserWidget

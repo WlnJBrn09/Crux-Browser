@@ -3,17 +3,17 @@
 #### Background
 
 `sources.gni` was added to work around circular dependencies. We often subclass
-upstream code, like `BraveContentBrowserClient` -> `ChromeContentBrowserClient`,
-in `//brave/browser`, and a `chromium_src` override makes upstream instantiate
-the Brave class. The Brave class depends on upstream, and upstream depends on
-the Brave class.
+upstream code, like `CruxContentBrowserClient` -> `ChromeContentBrowserClient`,
+in `//crux/browser`, and a `chromium_src` override makes upstream instantiate
+the Crux class. The Crux class depends on upstream, and upstream depends on
+the Crux class.
 
-To keep `gn check` passing, these Brave sources are collected in
-`brave_chrome_browser_sources` and compiled into `//brave/browser:core`.
+To keep `gn check` passing, these Crux sources are collected in
+`crux_chrome_browser_sources` and compiled into `//crux/browser:core`.
 `//chrome/browser:browser` is a sourceless aggregator that depends on both
-`//chrome/browser:core` (upstream's sources) and `//brave/browser:core`, the
-latter added by `rewrite/chrome/browser/BUILD.gn.yaml`. `//brave/browser:core`
-is therefore Brave's monolith, the counterpart of upstream's
+`//chrome/browser:core` (upstream's sources) and `//crux/browser:core`, the
+latter added by `rewrite/chrome/browser/BUILD.gn.yaml`. `//crux/browser:core`
+is therefore Crux's monolith, the counterpart of upstream's
 `//chrome/browser:core`. Upstream is breaking its monolith up, and we must not
 add to ours.
 

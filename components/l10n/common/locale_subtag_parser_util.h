@@ -3,18 +3,18 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_L10N_COMMON_LOCALE_SUBTAG_PARSER_UTIL_H_
-#define BRAVE_COMPONENTS_L10N_COMMON_LOCALE_SUBTAG_PARSER_UTIL_H_
+#ifndef CRUX_COMPONENTS_L10N_COMMON_LOCALE_SUBTAG_PARSER_UTIL_H_
+#define CRUX_COMPONENTS_L10N_COMMON_LOCALE_SUBTAG_PARSER_UTIL_H_
 
 #include <string>
 
-namespace brave_l10n {
+namespace crux_l10n {
 
 struct LocaleSubtagInfo;
 
 // Parses the given |locale| and returns |LocaleSubtagInfo|.
 LocaleSubtagInfo ParseLocaleSubtags(std::string_view locale);
 
-}  // namespace brave_l10n
+}  // namespace crux_l10n
 
-#endif  // BRAVE_COMPONENTS_L10N_COMMON_LOCALE_SUBTAG_PARSER_UTIL_H_
+#endif  // CRUX_COMPONENTS_L10N_COMMON_LOCALE_SUBTAG_PARSER_UTIL_H_

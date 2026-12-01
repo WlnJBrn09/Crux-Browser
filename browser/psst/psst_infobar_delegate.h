@@ -3,20 +3,20 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_PSST_PSST_INFOBAR_DELEGATE_H_
-#define BRAVE_BROWSER_PSST_PSST_INFOBAR_DELEGATE_H_
+#ifndef CRUX_BROWSER_PSST_PSST_INFOBAR_DELEGATE_H_
+#define CRUX_BROWSER_PSST_PSST_INFOBAR_DELEGATE_H_
 
 #include <memory>
 
 #include "base/functional/callback.h"
-#include "brave/components/infobars/core/brave_confirm_infobar_delegate.h"
+#include "crux/components/infobars/core/crux_confirm_infobar_delegate.h"
 #include "build/build_config.h"
 #include "ui/base/models/image_model.h"
 #include "url/gurl.h"
 
 namespace psst {
 
-class PsstInfoBarDelegate : public BraveConfirmInfoBarDelegate {
+class PsstInfoBarDelegate : public CruxConfirmInfoBarDelegate {
  public:
   using AcceptCallback = base::OnceCallback<void(const bool is_accepted)>;
 
@@ -57,4 +57,4 @@ class PsstInfoBarDelegate : public BraveConfirmInfoBarDelegate {
 
 }  // namespace psst
 
-#endif  // BRAVE_BROWSER_PSST_PSST_INFOBAR_DELEGATE_H_
+#endif  // CRUX_BROWSER_PSST_PSST_INFOBAR_DELEGATE_H_

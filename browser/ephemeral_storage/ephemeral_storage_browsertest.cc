@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ephemeral_storage/ephemeral_storage_browsertest.h"
+#include "crux/browser/ephemeral_storage/ephemeral_storage_browsertest.h"
 
 #include <memory>
 #include <string_view>
@@ -16,15 +16,15 @@
 #include "base/test/run_until.h"
 #include "base/test/test_future.h"
 #include "base/time/time.h"
-#include "brave/browser/brave_shields/brave_shields_settings_service_factory.h"
-#include "brave/browser/ephemeral_storage/ephemeral_storage_service_factory.h"
-#include "brave/browser/ephemeral_storage/ephemeral_storage_tab_helper.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_settings_service.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_utils.h"
-#include "brave/components/brave_shields/core/common/brave_shield_constants.h"
-#include "brave/components/brave_shields/core/common/features.h"
-#include "brave/components/constants/brave_paths.h"
-#include "brave/components/ephemeral_storage/ephemeral_storage_service.h"
+#include "crux/browser/crux_shields/crux_shields_settings_service_factory.h"
+#include "crux/browser/ephemeral_storage/ephemeral_storage_service_factory.h"
+#include "crux/browser/ephemeral_storage/ephemeral_storage_tab_helper.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_settings_service.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_utils.h"
+#include "crux/components/crux_shields/core/common/crux_shield_constants.h"
+#include "crux/components/crux_shields/core/common/features.h"
+#include "crux/components/constants/crux_paths.h"
+#include "crux/components/ephemeral_storage/ephemeral_storage_service.h"
 #include "chrome/browser/content_settings/cookie_settings_factory.h"
 #include "chrome/browser/content_settings/host_content_settings_map_factory.h"
 #include "chrome/browser/history/history_service_factory.h"
@@ -215,14 +215,14 @@ void EphemeralStorageBrowserTest::SetUp() {
 }
 
 void EphemeralStorageBrowserTest::TearDownOnMainThread() {
-  brave_shields_settings_service_ = nullptr;
+  crux_shields_settings_service_ = nullptr;
   InProcessBrowserTest::TearDownOnMainThread();
 }
 
 void EphemeralStorageBrowserTest::SetUpOnMainThread() {
   InProcessBrowserTest::SetUpOnMainThread();
   std::vector<base::FilePath> test_data_dirs(2);
-  base::PathService::Get(brave::DIR_TEST_DATA, &test_data_dirs[0]);
+  base::PathService::Get(crux::DIR_TEST_DATA, &test_data_dirs[0]);
   base::PathService::Get(content::DIR_TEST_DATA, &test_data_dirs[1]);
 
   https_server_.RegisterRequestHandler(base::BindRepeating(
@@ -248,10 +248,10 @@ void EphemeralStorageBrowserTest::SetUpOnMainThread() {
   a_site_ephemeral_storage_with_network_cookies_url_ = https_server_.GetURL(
       "a.com", "/ephemeral_storage_with_network_cookies.html");
 
-  brave_shields_settings_service_ =
-      BraveShieldsSettingsServiceFactory::GetForProfile(
+  crux_shields_settings_service_ =
+      CruxShieldsSettingsServiceFactory::GetForProfile(
           browser()->GetProfile());
-  ASSERT_TRUE(brave_shields_settings_service_);
+  ASSERT_TRUE(crux_shields_settings_service_);
 }
 
 void EphemeralStorageBrowserTest::SetUpCommandLine(
@@ -521,9 +521,9 @@ std::vector<net::CanonicalCookie> EphemeralStorageBrowserTest::GetAllCookies() {
   return future.Take();
 }
 
-brave_shields::BraveShieldsSettingsService*
-EphemeralStorageBrowserTest::GetBraveShieldsSettingsService() {
-  return brave_shields_settings_service_;
+crux_shields::CruxShieldsSettingsService*
+EphemeralStorageBrowserTest::GetCruxShieldsSettingsService() {
+  return crux_shields_settings_service_;
 }
 
 IN_PROC_BROWSER_TEST_F(EphemeralStorageBrowserTest, StorageIsPartitioned) {
@@ -1234,7 +1234,7 @@ class EphemeralStorageKeepAliveDisabledBrowserTest
  public:
   EphemeralStorageKeepAliveDisabledBrowserTest() {
     scoped_feature_list_.InitAndDisableFeature(
-        net::features::kBraveEphemeralStorageKeepAlive);
+        net::features::kCruxEphemeralStorageKeepAlive);
   }
 
  private:
@@ -1396,7 +1396,7 @@ class FirstPartyStorageCleanupSiteDataBrowserTest
  public:
   FirstPartyStorageCleanupSiteDataBrowserTest() {
     scoped_feature_list_.InitAndEnableFeature(
-        brave_shields::features::kBraveShredFeature);
+        crux_shields::features::kCruxShredFeature);
   }
 
   int GetHistoryCount() {
@@ -1532,7 +1532,7 @@ IN_PROC_BROWSER_TEST_F(FirstPartyStorageCleanupSiteDataBrowserTest,
   // Shred site data for site a.com
   auto* profile = browser()->GetProfile();
   // Enable shred browsing history
-  GetBraveShieldsSettingsService()->SetShredBrowsingHistory(true);
+  GetCruxShieldsSettingsService()->SetShredBrowsingHistory(true);
 
   auto storage_partition_config = site_a_tab->GetSiteInstance()
                                       ->GetSecurityPrincipal()
@@ -1677,7 +1677,7 @@ IN_PROC_BROWSER_TEST_F(FirstPartyStorageCleanupSiteDataBrowserTest,
   const auto a_a_site_ephemeral_storage_url =
       https_server_.GetURL("a.a.com", "/ephemeral_storage.html");
 
-  brave_shields::SetBraveShieldsEnabled(content_settings(), false,
+  crux_shields::SetCruxShieldsEnabled(content_settings(), false,
                                         a_a_site_ephemeral_storage_url);
 
   // Open tabs with different sites - a.com, a.a.com, b.a.com, and b.com

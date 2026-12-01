@@ -4,11 +4,11 @@
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
 #if defined(OFFICIAL_BUILD)
-#define BRAVE_CRASH_REPORTER_CLIENT_GET_UPLOAD_URL \
+#define CRUX_CRASH_REPORTER_CLIENT_GET_UPLOAD_URL \
   return "https://cr.brave.com";
 #else
-#define BRAVE_CRASH_REPORTER_CLIENT_GET_UPLOAD_URL return std::string();
+#define CRUX_CRASH_REPORTER_CLIENT_GET_UPLOAD_URL return std::string();
 #endif
 
 #include <components/crash/core/app/crash_reporter_client.cc>
-#undef BRAVE_CRASH_REPORTER_CLIENT_GET_UPLOAD_URL
+#undef CRUX_CRASH_REPORTER_CLIENT_GET_UPLOAD_URL

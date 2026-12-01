@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_AI_CHAT_AI_CHAT_AGENT_PROFILE_MANAGER_H_
-#define BRAVE_BROWSER_AI_CHAT_AI_CHAT_AGENT_PROFILE_MANAGER_H_
+#ifndef CRUX_BROWSER_AI_CHAT_AI_CHAT_AGENT_PROFILE_MANAGER_H_
+#define CRUX_BROWSER_AI_CHAT_AI_CHAT_AGENT_PROFILE_MANAGER_H_
 
 #include "base/files/file_path.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
 #include "chrome/browser/profiles/profile_attributes_storage.h"
 #include "chrome/browser/profiles/profile_manager_observer.h"
 
-static_assert(BUILDFLAG(ENABLE_BRAVE_AI_CHAT_AGENT_PROFILE));
+static_assert(BUILDFLAG(ENABLE_CRUX_AI_CHAT_AGENT_PROFILE));
 
 class ProfileManager;
 
@@ -45,4 +45,4 @@ class AIChatAgentProfileManager : public ProfileAttributesStorage::Observer,
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_BROWSER_AI_CHAT_AI_CHAT_AGENT_PROFILE_MANAGER_H_
+#endif  // CRUX_BROWSER_AI_CHAT_AI_CHAT_AGENT_PROFILE_MANAGER_H_

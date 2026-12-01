@@ -32,7 +32,7 @@ describe('updateToolUseEventInHistory', () => {
     selectedText: 'Mock selected text',
     edits: undefined,
     uploadedFiles: [],
-    fromBraveSearchSERP: false,
+    fromCruxSearchSERP: false,
     modelKey: 'mock-model',
   })
 

@@ -7,25 +7,25 @@ import("//extensions/buildflags/buildflags.gni")
 
 assert(enable_extensions_core)
 
-brave_chrome_common_extensions_public = [
-  "//brave/common/extensions/brave_extensions_api_provider.h",
-  "//brave/common/extensions/brave_extensions_client.h",
+crux_chrome_common_extensions_public = [
+  "//crux/common/extensions/crux_extensions_api_provider.h",
+  "//crux/common/extensions/crux_extensions_client.h",
 ]
 
-brave_chrome_common_extensions_sources = [
-  "//brave/common/extensions/brave_extensions_api_provider.cc",
-  "//brave/common/extensions/brave_extensions_client.cc",
+crux_chrome_common_extensions_sources = [
+  "//crux/common/extensions/crux_extensions_api_provider.cc",
+  "//crux/common/extensions/crux_extensions_client.cc",
 ]
 
-brave_chrome_common_extensions_deps = [
-  "//brave/components/https_upgrade_exceptions/browser",
-  "//brave/components/skus/common",
+crux_chrome_common_extensions_deps = [
+  "//crux/components/https_upgrade_exceptions/browser",
+  "//crux/components/skus/common",
   "//components/component_updater",
   "//extensions/common:common_constants",
 ]
 
-brave_chrome_common_extensions_public_deps = [
+crux_chrome_common_extensions_public_deps = [
   "api",
-  "//brave/common/extensions/api",
-  "//brave/common/extensions/api:extensions_features",
+  "//crux/common/extensions/api",
+  "//crux/common/extensions/api:extensions_features",
 ]

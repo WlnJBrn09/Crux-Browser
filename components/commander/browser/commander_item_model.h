@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_COMMANDER_BROWSER_COMMANDER_ITEM_MODEL_H_
-#define BRAVE_COMPONENTS_COMMANDER_BROWSER_COMMANDER_ITEM_MODEL_H_
+#ifndef CRUX_COMPONENTS_COMMANDER_BROWSER_COMMANDER_ITEM_MODEL_H_
+#define CRUX_COMPONENTS_COMMANDER_BROWSER_COMMANDER_ITEM_MODEL_H_
 
 #include <vector>
 
@@ -13,7 +13,7 @@
 
 namespace commander {
 
-// See brave/browser/ui/commander/commander_view_model.h for details on these
+// See crux/browser/ui/commander/commander_view_model.h for details on these
 // structs. They exist to get around some deps violations.
 struct COMPONENT_EXPORT(COMMANDER_BROWSER) CommandItemModel {
  public:
@@ -35,4 +35,4 @@ struct COMPONENT_EXPORT(COMMANDER_BROWSER) CommandItemModel {
 
 }  // namespace commander
 
-#endif  // BRAVE_COMPONENTS_COMMANDER_BROWSER_COMMANDER_ITEM_MODEL_H_
+#endif  // CRUX_COMPONENTS_COMMANDER_BROWSER_COMMANDER_ITEM_MODEL_H_

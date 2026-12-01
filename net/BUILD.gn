@@ -2,13 +2,13 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-import("//brave/components/tor/buildflags/buildflags.gni")
+import("//crux/components/tor/buildflags/buildflags.gni")
 import("//testing/test.gni")
 
 source_set("unit_tests") {
   testonly = true
   sources = [
-    "base/brave_host_port_pair_unittest.cc",
+    "base/crux_host_port_pair_unittest.cc",
     "decentralized_dns/constants_unittest.cc",
     "http/partitioned_host_state_map_unittest.cc",
     "http/transport_security_state_unittest.cc",
@@ -24,7 +24,7 @@ source_set("unit_tests") {
   deps = [
     "//base",
     "//base/test:test_support",
-    "//brave/net/base:unit_tests",
+    "//crux/net/base:unit_tests",
     "//net",
     "//net:test_support",
     "//net/http:transport_security_state_unittest_data_default",
@@ -34,11 +34,11 @@ source_set("unit_tests") {
   ]
 }
 
-test("brave_cert_pinning_tests") {
+test("crux_cert_pinning_tests") {
   testonly = true
   sources = [
-    "http/brave_cert_pinning_test.cc",
-    "http/brave_cert_pinning_test_main.cc",
+    "http/crux_cert_pinning_test.cc",
+    "http/crux_cert_pinning_test_main.cc",
   ]
   deps = [
     "//base",

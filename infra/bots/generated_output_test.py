@@ -73,7 +73,7 @@ class GeneratedBuilderTest(unittest.TestCase):
             self.output_dir,
             'b',
             gn_args={'gn_args': {}},
-            targets={'compile': 'brave:all', 'tests': []},
+            targets={'compile': 'crux:all', 'tests': []},
         )
         problems = self._problems()
         self.assertEqual(len(problems), 2)
@@ -186,16 +186,16 @@ class GeneratedBuilderTest(unittest.TestCase):
     def test_siso_settings_are_checked(self):
         properties_json = testing_support.properties('b')
         for siso, problem in (
-            ([], '"$brave_siso" is not an object'),
-            ({'remote_jobs': 0}, '"$brave_siso.remote_jobs" is not a positive'),
-            ({'reapi_priority': '2'}, '"$brave_siso.reapi_priority" is not'),
-            ({'project': 1}, '"$brave_siso.project" is not'),
+            ([], '"$crux_siso" is not an object'),
+            ({'remote_jobs': 0}, '"$crux_siso.remote_jobs" is not a positive'),
+            ({'reapi_priority': '2'}, '"$crux_siso.reapi_priority" is not'),
+            ({'project': 1}, '"$crux_siso.project" is not'),
         ):
             with self.subTest(siso=siso):
                 write_builder(
                     self.output_dir,
                     'b',
-                    properties_json={**properties_json, '$brave_siso': siso},
+                    properties_json={**properties_json, '$crux_siso': siso},
                 )
                 self.assertIn(problem, self._problems()[0])
         write_builder(
@@ -203,7 +203,7 @@ class GeneratedBuilderTest(unittest.TestCase):
             'b',
             properties_json={
                 **properties_json,
-                '$brave_siso': {'remote_jobs': 1440, 'reapi_priority': 2},
+                '$crux_siso': {'remote_jobs': 1440, 'reapi_priority': 2},
             },
         )
         self.assertEqual(self._problems(), [])
@@ -215,7 +215,7 @@ class GeneratedBuilderTest(unittest.TestCase):
         )
 
     def test_targets_spec_must_be_one_file(self):
-        write_builder(self.output_dir, 'b', omit=('targets/brave.test.json',))
+        write_builder(self.output_dir, 'b', omit=('targets/crux.test.json',))
         self.assertIn(
             'expected one <builder_group>.json, found 0', self._problems()[0]
         )

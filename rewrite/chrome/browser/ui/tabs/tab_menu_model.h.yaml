@@ -5,10 +5,10 @@
 
 substitutions:
   - description: |
-      Let BraveTabMenuModel reach TabMenuModel's private members.
+      Let CruxTabMenuModel reach TabMenuModel's private members.
 
-      BraveTabMenuModel subclasses TabMenuModel and accesses other private
+      CruxTabMenuModel subclasses TabMenuModel and accesses other private
       members directly.
     add_friend:
       class_name: TabMenuModel
-      friend_type: class BraveTabMenuModel
+      friend_type: class CruxTabMenuModel

@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/engine/conversation_api_client.h"
+#include "crux/components/ai_chat/core/browser/engine/conversation_api_client.h"
 
 #include <optional>
 #include <string>
@@ -22,20 +22,20 @@
 #include "base/strings/string_util.h"
 #include "base/time/time.h"
 #include "base/types/expected.h"
-#include "brave/components/ai_chat/core/browser/constants.h"
-#include "brave/components/ai_chat/core/browser/engine/deep_research_parsing.h"
-#include "brave/components/ai_chat/core/browser/engine/oai_message_utils.h"
-#include "brave/components/ai_chat/core/browser/engine/oai_parsing.h"
-#include "brave/components/ai_chat/core/browser/engine/oai_serialization_utils.h"
-#include "brave/components/ai_chat/core/browser/model_service.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/api_request_helper/api_request_helper.h"
-#include "brave/components/brave_service_keys/brave_service_key_utils.h"
-#include "brave/components/constants/brave_services_key.h"
-#include "brave/components/l10n/common/locale_util.h"
+#include "crux/components/ai_chat/core/browser/constants.h"
+#include "crux/components/ai_chat/core/browser/engine/deep_research_parsing.h"
+#include "crux/components/ai_chat/core/browser/engine/oai_message_utils.h"
+#include "crux/components/ai_chat/core/browser/engine/oai_parsing.h"
+#include "crux/components/ai_chat/core/browser/engine/oai_serialization_utils.h"
+#include "crux/components/ai_chat/core/browser/model_service.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/api_request_helper/api_request_helper.h"
+#include "crux/components/crux_service_keys/crux_service_key_utils.h"
+#include "crux/components/constants/crux_services_key.h"
+#include "crux/components/l10n/common/locale_util.h"
 #include "net/http/http_request_headers.h"
 #include "net/http/http_status_code.h"
 #include "net/traffic_annotation/network_traffic_annotation.h"
@@ -57,7 +57,7 @@ net::NetworkTrafficAnnotationTag GetNetworkTrafficAnnotationTag() {
       semantics {
         sender: "AI Chat"
         description:
-          "This is used to communicate with Brave's AI Conversation API"
+          "This is used to communicate with Crux's AI Conversation API"
           "on behalf of the user interacting with different browser AI"
           "features."
         trigger:
@@ -80,14 +80,14 @@ std::string_view GetContentBlockTypeString(
     const mojom::ContentBlockPtr& block) {
   static constexpr auto kSimpleRequestTypeMap =
       base::MakeFixedFlatMap<mojom::SimpleRequestType, std::string_view>({
-          {mojom::SimpleRequestType::kParaphrase, "brave-request-paraphrase"},
+          {mojom::SimpleRequestType::kParaphrase, "crux-request-paraphrase"},
           {mojom::SimpleRequestType::kImprove,
-           "brave-request-improve-excerpt-language"},
-          {mojom::SimpleRequestType::kShorten, "brave-request-shorten"},
-          {mojom::SimpleRequestType::kExpand, "brave-request-expansion"},
-          {mojom::SimpleRequestType::kRequestSummary, "brave-request-summary"},
+           "crux-request-improve-excerpt-language"},
+          {mojom::SimpleRequestType::kShorten, "crux-request-shorten"},
+          {mojom::SimpleRequestType::kExpand, "crux-request-expansion"},
+          {mojom::SimpleRequestType::kRequestSummary, "crux-request-summary"},
           {mojom::SimpleRequestType::kRequestQuestions,
-           "brave-request-questions"},
+           "crux-request-questions"},
       });
 
   static_assert(kSimpleRequestTypeMap.size() ==
@@ -103,34 +103,34 @@ std::string_view GetContentBlockTypeString(
     case mojom::ContentBlock::Tag::kFileContentBlock:
       return "file";
     case mojom::ContentBlock::Tag::kFileExtractedTextContentBlock:
-      return "brave-file-extracted-text";
+      return "crux-file-extracted-text";
     case mojom::ContentBlock::Tag::kPageExcerptContentBlock:
-      return "brave-page-excerpt";
+      return "crux-page-excerpt";
     case mojom::ContentBlock::Tag::kPageTextContentBlock:
-      return "brave-page-text";
+      return "crux-page-text";
     case mojom::ContentBlock::Tag::kVideoTranscriptContentBlock:
-      return "brave-video-transcript";
+      return "crux-video-transcript";
     case mojom::ContentBlock::Tag::kRequestTitleContentBlock:
-      return "brave-conversation-title";
+      return "crux-conversation-title";
     case mojom::ContentBlock::Tag::kChangeToneContentBlock:
-      return "brave-request-change-tone";
+      return "crux-request-change-tone";
     case mojom::ContentBlock::Tag::kMemoryContentBlock:
-      return "brave-user-memory";
+      return "crux-user-memory";
     case mojom::ContentBlock::Tag::kSuggestFocusTopicsContentBlock:
-      return "brave-suggest-focus-topics";
+      return "crux-suggest-focus-topics";
     case mojom::ContentBlock::Tag::kSuggestFocusTopicsWithEmojiContentBlock:
-      return "brave-suggest-focus-topics-emoji";
+      return "crux-suggest-focus-topics-emoji";
     case mojom::ContentBlock::Tag::kFilterTabsContentBlock:
-      return "brave-filter-tabs";
+      return "crux-filter-tabs";
     case mojom::ContentBlock::Tag::kReduceFocusTopicsContentBlock:
-      return "brave-reduce-focus-topics";
+      return "crux-reduce-focus-topics";
     case mojom::ContentBlock::Tag::kSimpleRequestContentBlock: {
       const auto& request = block->get_simple_request_content_block();
       auto it = kSimpleRequestTypeMap.find(request->type);
       return it->second;
     }
     case mojom::ContentBlock::Tag::kWebSourcesContentBlock:
-      return "brave-chat.webSources";
+      return "crux-chat.webSources";
   }
 }
 
@@ -389,11 +389,11 @@ std::string ConversationAPIClient::CreateJSONRequestBody(
     CHECK(capability_str) << "Missing string for capability: " << capability;
     capabilities_list.Append(*capability_str);
   }
-  dict.Set("brave_capability", std::move(capabilities_list));
+  dict.Set("crux_capability", std::move(capabilities_list));
   dict.Set("model", model_name ? *model_name : model_name_);
   dict.Set("system_language",
-           base::StrCat({brave_l10n::GetDefaultISOLanguageCodeString(), "_",
-                         brave_l10n::GetDefaultISOCountryCodeString()}));
+           base::StrCat({crux_l10n::GetDefaultISOLanguageCodeString(), "_",
+                         crux_l10n::GetDefaultISOCountryCodeString()}));
   dict.Set("stream", is_sse_enabled);
 
   if (oai_tool_definitions.has_value() && !oai_tool_definitions->empty()) {
@@ -433,10 +433,10 @@ void ConversationAPIClient::PerformRequestWithCredentials(
       std::move(messages), std::move(oai_tool_definitions), preferred_tool_name,
       conversation_capabilities, model_name, is_sse_enabled);
 
-  auto headers = GetBraveHeaders(credential);
-  const auto digest_header = brave_service_keys::GetDigestHeader(request_body);
+  auto headers = GetCruxHeaders(credential);
+  const auto digest_header = crux_service_keys::GetDigestHeader(request_body);
   headers.emplace(digest_header.first, digest_header.second);
-  auto auth_header = brave_service_keys::GetAuthorizationHeader(
+  auto auth_header = crux_service_keys::GetAuthorizationHeader(
       BUILDFLAG(SERVICE_KEY_AICHAT), headers, api_url,
       net::HttpRequestHeaders::kPostMethod, {"digest"});
   headers.emplace(auth_header.first, auth_header.second);
@@ -480,7 +480,7 @@ void ConversationAPIClient::OnQueryCompleted(
     std::optional<std::string> model_key = std::nullopt;
     const auto& headers = result.headers();
     if (const auto* header_value =
-            base::FindOrNull(headers, kBraveNearVerifiedHeader)) {
+            base::FindOrNull(headers, kCruxNearVerifiedHeader)) {
       is_near_verified = *header_value == "true";
     }
 
@@ -554,7 +554,7 @@ void ConversationAPIClient::OnQueryDataReceived(
             ParseOAICompletionResponse(result_params, model_key)) {
       callback.Run(std::move(*result_data));
     }
-  } else if (*object_type == "brave-chat.contentReceipt") {
+  } else if (*object_type == "crux-chat.contentReceipt") {
     uint64_t total_tokens = base::saturated_cast<uint64_t>(
         result_params.FindInt("total_tokens").value_or(0));
     uint64_t trimmed_tokens = base::saturated_cast<uint64_t>(
@@ -563,14 +563,14 @@ void ConversationAPIClient::OnQueryDataReceived(
         mojom::ContentReceiptEvent::New(total_tokens, trimmed_tokens));
 
     callback.Run(GenerationResultData(std::move(event), model_key));
-  } else if (*object_type == "brave-chat.toolStart") {
+  } else if (*object_type == "crux-chat.toolStart") {
     const std::string* tool_name = result_params.FindString("tool_name");
-    if (tool_name && IsBraveSearchTool(*tool_name)) {
+    if (tool_name && IsCruxSearchTool(*tool_name)) {
       auto event = mojom::ConversationEntryEvent::NewSearchStatusEvent(
           mojom::SearchStatusEvent::New(true));
       callback.Run(GenerationResultData(std::move(event), std::nullopt));
     }
-  } else if (*object_type == "brave-chat.inlineSearch") {
+  } else if (*object_type == "crux-chat.inlineSearch") {
     auto* query = result_params.FindString("query");
     auto* results = result_params.FindList("results");
     if (query && !query->empty() && results) {
@@ -580,7 +580,7 @@ void ConversationAPIClient::OnQueryDataReceived(
           mojom::InlineSearchEvent::New(*query, std::move(results_json)));
       callback.Run(GenerationResultData(std::move(event), model_key));
     }
-  } else if (base::StartsWith(*object_type, "brave-chat.deepResearch")) {
+  } else if (base::StartsWith(*object_type, "crux-chat.deepResearch")) {
     if (auto event = ParseDeepResearchEvent(*object_type, result_params)) {
       callback.Run(GenerationResultData(std::move(event), model_key));
     }

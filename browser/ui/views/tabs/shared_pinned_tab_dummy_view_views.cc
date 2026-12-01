@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/tabs/shared_pinned_tab_dummy_view_views.h"
+#include "crux/browser/ui/views/tabs/shared_pinned_tab_dummy_view_views.h"
 
 #include <memory>
 
 #include "base/check.h"
 #include "base/functional/bind.h"
-#include "brave/browser/ui/color/brave_color_id.h"
-#include "brave/browser/ui/tabs/shared_pinned_tab_dummy_view.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/browser/ui/tabs/shared_pinned_tab_dummy_view.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/browser/ui/browser_window/public/global_browser_collection.h"
 #include "chrome/browser/ui/thumbnails/thumbnail_tab_helper.h"
 #include "chrome/browser/ui/views/frame/browser_view.h"
@@ -72,7 +72,7 @@ SharedPinnedTabDummyViewViews::SharedPinnedTabDummyViewViews(
       .SetCrossAxisAlignment(views::LayoutAlignment::kCenter)
       .SetMainAxisAlignment(views::LayoutAlignment::kCenter);
   SetBackground(views::CreateSolidBackground(
-      kColorBraveSharedPinnedTabDummyViewBackground));
+      kColorCruxSharedPinnedTabDummyViewBackground));
 
   constexpr auto kTitleFontSize = 22;
   constexpr auto kDescriptionFontSize = 14;
@@ -87,7 +87,7 @@ SharedPinnedTabDummyViewViews::SharedPinnedTabDummyViewViews(
       .AddChild(views::Builder<views::View>()
                     .SetBorder(views::CreateRoundedRectBorder(
                         kThumbnailBorderThickness, kThumbnailRadius,
-                        kColorBraveSharedPinnedTabDummyViewThumbnailBorder))
+                        kColorCruxSharedPinnedTabDummyViewThumbnailBorder))
                     .SetPreferredSize(kThumbnailSize)
                     .SetLayoutManager(std::make_unique<views::FillLayout>())
                     .AddChild(views::Builder<views::ImageView>()
@@ -102,7 +102,7 @@ SharedPinnedTabDummyViewViews::SharedPinnedTabDummyViewViews(
                             .DeriveWithSizeDelta(kTitleFontSize -
                                                  gfx::FontList().GetFontSize())
                             .DeriveWithWeight(gfx::Font::Weight::SEMIBOLD))
-                    .SetEnabledColor(kColorBraveSharedPinnedTabDummyViewTitle)
+                    .SetEnabledColor(kColorCruxSharedPinnedTabDummyViewTitle)
                     .SetProperty(views::kMarginsKey, gfx::Insets().set_top(40)))
       .AddChild(
           views::Builder<views::Label>()
@@ -111,7 +111,7 @@ SharedPinnedTabDummyViewViews::SharedPinnedTabDummyViewViews(
                   IDS_SHARED_PINNED_TABS_DUMMY_TAB_VIEW_DESCRIPTION))
               .SetFontList(gfx::FontList().DeriveWithSizeDelta(
                   kDescriptionFontSize - gfx::FontList().GetFontSize()))
-              .SetEnabledColor(kColorBraveSharedPinnedTabDummyViewDescription)
+              .SetEnabledColor(kColorCruxSharedPinnedTabDummyViewDescription)
               .SetProperty(views::kMarginsKey, gfx::Insets().set_top(8)))
       .BuildChildren();
 

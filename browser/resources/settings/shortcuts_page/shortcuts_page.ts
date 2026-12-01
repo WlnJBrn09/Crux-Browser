@@ -31,4 +31,4 @@ class ShortcutsPage extends HTMLElement {
   }
 }
 
-customElements.define('settings-brave-shortcuts-page', ShortcutsPage)
+customElements.define('settings-crux-shortcuts-page', ShortcutsPage)

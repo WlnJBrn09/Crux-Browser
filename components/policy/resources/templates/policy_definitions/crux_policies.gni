@@ -1,0 +1,45 @@
+# Copyright (c) 2024 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+# Public list of Crux policy YAML files
+crux_policies = [
+  "CruxSoftware/.group.details.yaml",
+  "CruxSoftware/CruxAIChatEnabled.yaml",
+  "CruxSoftware/CruxDeAmpEnabled.yaml",
+  "CruxSoftware/CruxDebouncingEnabled.yaml",
+  "CruxSoftware/CruxGlobalPrivacyControlEnabled.yaml",
+  "CruxSoftware/CruxLocalAIEnabled.yaml",
+  "CruxSoftware/CruxNewsDisabled.yaml",
+  "CruxSoftware/CruxP3AEnabled.yaml",
+  "CruxSoftware/CruxPlaylistEnabled.yaml",
+  "CruxSoftware/CruxReduceLanguageEnabled.yaml",
+  "CruxSoftware/CruxRewardsDisabled.yaml",
+  "CruxSoftware/CruxShieldsDisabledForUrls.yaml",
+  "CruxSoftware/CruxShieldsEnabledForUrls.yaml",
+  "CruxSoftware/CruxSpeedreaderEnabled.yaml",
+  "CruxSoftware/CruxStatsPingEnabled.yaml",
+  "CruxSoftware/CruxSyncUrl.yaml",
+  "CruxSoftware/CruxTalkDisabled.yaml",
+  "CruxSoftware/CruxTrackingQueryParametersFilteringEnabled.yaml",
+  "CruxSoftware/CruxVPNDisabled.yaml",
+  "CruxSoftware/CruxWebDiscoveryEnabled.yaml",
+  "CruxSoftware/CruxWalletDisabled.yaml",
+  "CruxSoftware/CruxWaybackMachineEnabled.yaml",
+  "CruxSoftware/DefaultCruxAdblockSetting.yaml",
+  "CruxSoftware/DefaultCruxFingerprintingV2Setting.yaml",
+  "CruxSoftware/DefaultCruxHttpsUpgradeSetting.yaml",
+  "CruxSoftware/DefaultCruxReferrersSetting.yaml",
+  "CruxSoftware/DefaultCruxRemember1PStorageSetting.yaml",
+  "CruxSoftware/EmailAliasesEnabled.yaml",
+  "CruxSoftware/PsstEnabled.yaml",
+  "CruxSoftware/IPFSEnabled.yaml",
+  "CruxSoftware/TorDisabled.yaml",
+]
+
+# List Crux's policy files as inputs for policy_templates.py to trigger a
+# rebuild if changes are detected. The files are loaded in place by the
+# `policy_templates.py` chromium_src override.
+crux_generate_policy_templates_inputs =
+    get_path_info(crux_policies, "abspath")

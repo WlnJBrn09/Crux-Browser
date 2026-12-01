@@ -22,7 +22,7 @@ import * as syncUtil from '../lib/syncUtils.ts'
 import * as Log from '../lib/log.ts'
 import { isCI } from '../lib/ciDetect.ts'
 
-// Use the same filename as for Brave archive.
+// Use the same filename as for Crux archive.
 const getOutputFilename = (): string => {
   const platform = (() => {
     if (config.targetOS === 'win') {
@@ -52,7 +52,7 @@ const chromiumConfigs: Record<string, PlatformConfig> = {
       util.run(
         'python3',
         [
-          path.join(config.braveCoreDir, 'script', 'repack-archive.py'),
+          path.join(config.cruxCoreDir, 'script', 'repack-archive.py'),
           `--input=${input}`,
           `--output=${output}`,
           '--target_dir=Chrome-bin',
@@ -87,7 +87,7 @@ const chromiumConfigs: Record<string, PlatformConfig> = {
           'vpython3',
           [
             path.join(
-              config.braveCoreDir,
+              config.cruxCoreDir,
               'build',
               'mac',
               'download_hermetic_xcode.py',
@@ -119,7 +119,7 @@ const chromiumConfigs: Record<string, PlatformConfig> = {
 // A function to make gn args to build a release Chromium build.
 // There is two primarily sources:
 // 1. Chromium perf builds: tools/mb/mb_config_expectations/chromium.perf.json
-// 2. Brave Release build configuration
+// 2. Crux Release build configuration
 function getChromiumGnArgs(): Record<string, any> {
   const targetOs = config.targetOS
   const targetArch = config.targetArch
@@ -166,7 +166,7 @@ function buildChromiumRelease(
   if (!isCI && !options.force) {
     console.error(
       'Warning: the command resets all changes in src/ folder.\n'
-        + 'src/brave stays untouched. Pass --force to continue.',
+        + 'src/crux stays untouched. Pass --force to continue.',
     )
     process.exit(1)
   }
@@ -199,13 +199,13 @@ function buildChromiumRelease(
   util.runGnGen(config.outputDir, getChromiumGnArgs())
 
   Log.progressScope(`remove recursive symlinks`, () => {
-    // node_modules could have a symlink to src/brave. The recursive symlinks
+    // node_modules could have a symlink to src/crux. The recursive symlinks
     // break the logic of some chromium scripts and should be remove before
     // the build.
     const linkPath = path.join(
-      config.braveCoreDir,
+      config.cruxCoreDir,
       'node_modules',
-      'brave-core',
+      'crux-core',
     )
     if (fs.existsSync(linkPath)) {
       fs.unlinkSync(linkPath)
@@ -231,7 +231,7 @@ function buildChromiumRelease(
 program
   .description(
     'Produces a chromium release build for performance testing.\n'
-      + 'Uses the same /src directory; all brave patches are reverted.\n'
+      + 'Uses the same /src directory; all crux patches are reverted.\n'
       + 'The default build_dir is `chromium_Release(_target_arch)`.\n'
       + 'Intended for use on CI, use locally with care.',
   )

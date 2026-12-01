@@ -1,0 +1,72 @@
+# Copyright (c) 2021 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/build/config.gni")
+import("//crux/components/crux_news/common/buildflags/buildflags.gni")
+import("//testing/test.gni")
+
+assert(enable_crux_news)
+
+source_set("crux_news_unit_tests") {
+  testonly = true
+  sources = [
+    "//crux/components/crux_news/browser/background_history_querier_unittest.cc",
+    "//crux/components/crux_news/browser/crux_news_controller_unittest.cc",
+    "//crux/components/crux_news/browser/crux_news_p3a_unittest.cc",
+    "//crux/components/crux_news/browser/crux_news_pref_manager_unittest.cc",
+    "//crux/components/crux_news/browser/channels_controller_unittest.cc",
+    "//crux/components/crux_news/browser/combined_feed_parsing_unittest.cc",
+    "//crux/components/crux_news/browser/direct_feed_controller_unittest.cc",
+    "//crux/components/crux_news/browser/direct_feed_fetcher_unittest.cc",
+    "//crux/components/crux_news/browser/feed_building_unittest.cc",
+    "//crux/components/crux_news/browser/feed_fetcher_unittest.cc",
+    "//crux/components/crux_news/browser/feed_generation_info_unittest.cc",
+    "//crux/components/crux_news/browser/feed_sampling_unittest.cc",
+    "//crux/components/crux_news/browser/html_parsing_unittest.cc",
+    "//crux/components/crux_news/browser/initialization_promise_unittest.cc",
+    "//crux/components/crux_news/browser/peeking_card_unittest.cc",
+    "//crux/components/crux_news/browser/publishers_controller_unittest.cc",
+    "//crux/components/crux_news/browser/publishers_parsing_unittest.cc",
+    "//crux/components/crux_news/browser/suggestions_controller_unittest.cc",
+    "//crux/components/crux_news/browser/topics_fetcher_unittest.cc",
+  ]
+
+  deps = [
+    ":crux_news_unit_tests_support",
+    "//base/test:test_support",
+    "//crux/components/api_request_helper",
+    "//crux/components/crux_news/browser",
+    "//crux/components/crux_news/browser:rust_lib",
+    "//crux/components/crux_news/browser:unit_tests",
+    "//crux/components/crux_news/common",
+    "//crux/components/crux_news/common:mojom",
+    "//crux/components/crux_policy:policy_initialization_waiter",
+    "//crux/components/crux_rewards/core",
+    "//crux/components/l10n/common:test_support",
+    "//crux/components/time_period_storage",
+    "//components/history/core/browser",
+    "//components/history/core/test",
+    "//components/prefs",
+    "//components/prefs:test_support",
+    "//components/sync_preferences:test_support",
+    "//content/test:test_support",
+    "//net:test_support",
+    "//services/network:test_support",
+    "//testing/gmock",
+    "//testing/gtest",
+    "//url",
+  ]
+}
+
+source_set("crux_news_unit_tests_support") {
+  testonly = true
+
+  sources = [ "wait_for_callback.h" ]
+
+  deps = [
+    "//base",
+    "//base/test:test_support",
+  ]
+}

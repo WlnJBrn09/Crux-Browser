@@ -3,21 +3,21 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at http://mozilla.org/MPL/2.0/.
 
-import("//brave/components/brave_wallet/common/buildflags/buildflags.gni")
+import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
 
-brave_components_content_settings_renderer_sources = [
-  "//brave/components/content_settings/renderer/brave_content_settings_agent_impl.cc",
-  "//brave/components/content_settings/renderer/brave_content_settings_agent_impl.h",
+crux_components_content_settings_renderer_sources = [
+  "//crux/components/content_settings/renderer/crux_content_settings_agent_impl.cc",
+  "//crux/components/content_settings/renderer/crux_content_settings_agent_impl.h",
 ]
 
-brave_components_content_settings_renderer_deps = [
-  "//brave/components/brave_shields/core/common",
-  "//brave/components/brave_shields/core/common:mojom",
-  "//brave/components/brave_wallet/common/buildflags",
-  "//brave/third_party/blink/renderer",
+crux_components_content_settings_renderer_deps = [
+  "//crux/components/crux_shields/core/common",
+  "//crux/components/crux_shields/core/common:mojom",
+  "//crux/components/crux_wallet/common/buildflags",
+  "//crux/third_party/blink/renderer",
 ]
 
-if (enable_brave_wallet) {
-  brave_components_content_settings_renderer_deps +=
-      [ "//brave/components/brave_wallet/common:common_constants" ]
+if (enable_crux_wallet) {
+  crux_components_content_settings_renderer_deps +=
+      [ "//crux/components/crux_wallet/common:common_constants" ]
 }

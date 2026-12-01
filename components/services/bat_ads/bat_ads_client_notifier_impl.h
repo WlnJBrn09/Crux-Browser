@@ -3,16 +3,16 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_SERVICES_BAT_ADS_BAT_ADS_CLIENT_NOTIFIER_IMPL_H_
-#define BRAVE_COMPONENTS_SERVICES_BAT_ADS_BAT_ADS_CLIENT_NOTIFIER_IMPL_H_
+#ifndef CRUX_COMPONENTS_SERVICES_BAT_ADS_BAT_ADS_CLIENT_NOTIFIER_IMPL_H_
+#define CRUX_COMPONENTS_SERVICES_BAT_ADS_BAT_ADS_CLIENT_NOTIFIER_IMPL_H_
 
 #include <cstdint>
 #include <string>
 #include <vector>
 
-#include "brave/components/brave_ads/core/public/ads_client/ads_client_notifier.h"
-#include "brave/components/brave_ads/core/public/ads_client/ads_client_notifier_observer.h"
-#include "brave/components/services/bat_ads/public/interfaces/bat_ads.mojom.h"
+#include "crux/components/crux_ads/core/public/ads_client/ads_client_notifier.h"
+#include "crux/components/crux_ads/core/public/ads_client/ads_client_notifier_observer.h"
+#include "crux/components/services/bat_ads/public/interfaces/bat_ads.mojom.h"
 #include "mojo/public/cpp/bindings/pending_receiver.h"
 #include "mojo/public/cpp/bindings/receiver.h"
 
@@ -33,8 +33,8 @@ class BatAdsClientNotifierImpl final
 
   ~BatAdsClientNotifierImpl() override;
 
-  void AddObserver(brave_ads::AdsClientNotifierObserver* observer);
-  void RemoveObserver(brave_ads::AdsClientNotifierObserver* observer);
+  void AddObserver(crux_ads::AdsClientNotifierObserver* observer);
+  void RemoveObserver(crux_ads::AdsClientNotifierObserver* observer);
 
   void NotifyPendingObservers();
 
@@ -71,7 +71,7 @@ class BatAdsClientNotifierImpl final
   void NotifyDidSolveAdaptiveCaptcha() override;
 
  private:
-  brave_ads::AdsClientNotifier ads_client_notifier_;
+  crux_ads::AdsClientNotifier ads_client_notifier_;
 
   mojo::PendingReceiver<bat_ads::mojom::BatAdsClientNotifier>
       bat_ads_client_notifier_pending_receiver_;
@@ -81,4 +81,4 @@ class BatAdsClientNotifierImpl final
 
 }  // namespace bat_ads
 
-#endif  // BRAVE_COMPONENTS_SERVICES_BAT_ADS_BAT_ADS_CLIENT_NOTIFIER_IMPL_H_
+#endif  // CRUX_COMPONENTS_SERVICES_BAT_ADS_BAT_ADS_CLIENT_NOTIFIER_IMPL_H_

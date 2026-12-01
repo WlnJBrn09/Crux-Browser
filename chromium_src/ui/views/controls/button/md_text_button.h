@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_CHROMIUM_SRC_UI_VIEWS_CONTROLS_BUTTON_MD_TEXT_BUTTON_H_
-#define BRAVE_CHROMIUM_SRC_UI_VIEWS_CONTROLS_BUTTON_MD_TEXT_BUTTON_H_
+#ifndef CRUX_CHROMIUM_SRC_UI_VIEWS_CONTROLS_BUTTON_MD_TEXT_BUTTON_H_
+#define CRUX_CHROMIUM_SRC_UI_VIEWS_CONTROLS_BUTTON_MD_TEXT_BUTTON_H_
 
 #include "base/gtest_prod_util.h"
 #include "third_party/skia/include/core/SkColor.h"
@@ -19,7 +19,7 @@ class MdTextButton;
 
 namespace views {
 
-// Make visual changes to MdTextButton in line with Brave visual style:
+// Make visual changes to MdTextButton in line with Crux visual style:
 //  - Different hover text and boder color for non-prominent button
 //  - Different hover bg color for prominent background
 //  - No shadow for prominent background
@@ -61,7 +61,7 @@ class VIEWS_EXPORT MdTextButton : public MdTextButton_ChromiumImpl {
   FRIEND_TEST_ALL_PREFIXES(MdTextButtonTest, ButtonColorsTest);
 
   ButtonColors GetButtonColors();
-  ui::ButtonStyle GetBraveStyle() const;
+  ui::ButtonStyle GetCruxStyle() const;
 
   bool loading_ = false;
 
@@ -80,4 +80,4 @@ END_VIEW_BUILDER
 
 DEFINE_VIEW_BUILDER(VIEWS_EXPORT, MdTextButton)
 
-#endif  // BRAVE_CHROMIUM_SRC_UI_VIEWS_CONTROLS_BUTTON_MD_TEXT_BUTTON_H_
+#endif  // CRUX_CHROMIUM_SRC_UI_VIEWS_CONTROLS_BUTTON_MD_TEXT_BUTTON_H_

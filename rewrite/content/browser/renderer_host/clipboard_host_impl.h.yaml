@@ -9,7 +9,7 @@ substitutions:
   - description: |-
       Let a clipboard context sanitize URLs written via `WriteText`.
 
-      Brave sanitizes copied URLs through the embedder, which needs the
+      Crux sanitizes copied URLs through the embedder, which needs the
       document's frame, and `ClipboardHostImpl` only reaches its frame through
       `Context`. Contexts without a frame don't sanitize.
     add_to_public:

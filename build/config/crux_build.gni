@@ -1,0 +1,22 @@
+# Copyright (c) 2019 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+# Add imports here for things that need to be available in chromium code.
+# This file is included in most gn files either directly or through
+# import("//build/config/chrome_build.gni") in compiler.gni
+import("//crux/app/entitlements.gni")
+import("//crux/crux_repack_locales.gni")
+import("//crux/browser/resources/settings/sources.gni")
+import("//crux/browser/ui/color/sources.gni")
+import("//crux/build/mac/config.gni")
+import("//crux/components/content_settings/core/browser/sources.gni")
+import("//crux/components/omnibox/browser/sources.gni")
+import("//crux/components/search_engines/sources.gni")
+import("//crux/components/update_client/sources.gni")
+import("//crux/elevation_service/sources.gni")
+import("//crux/net/dns/sources.gni")
+import("//crux/net/sources.gni")
+import("//crux/resources/allowlist.gni")
+import("//crux/third_party/blink/renderer/includes.gni")

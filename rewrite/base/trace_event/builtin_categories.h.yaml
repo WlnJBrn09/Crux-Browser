@@ -5,17 +5,17 @@
 
 substitutions:
   - description: |
-      Register Brave's builtin trace categories.
+      Register Crux's builtin trace categories.
 
-      Please add all Brave categories here, keeping the list sorted:
-      * For small features use the existing 'brave' category.
+      Please add all Crux categories here, keeping the list sorted:
+      * For small features use the existing 'crux' category.
       * For new big subsystems with a lot of traces create a separate category
-        named 'brave.<feature_name>'.
+        named 'crux.<feature_name>'.
     regex:
       re_pattern: '(PERFETTO_DEFINE_CATEGORIES_IN_NAMESPACE_WITH_ATTRS\(.+?BASE_EXPORT,\n)'
       re_flags: [DOTALL]
       replace: |
-        \1    perfetto::Category("brave"),
-            perfetto::Category("brave.adblock"),
-            perfetto::Category("brave.ads"),
-            perfetto::Category("brave.news"),
+        \1    perfetto::Category("crux"),
+            perfetto::Category("crux.adblock"),
+            perfetto::Category("crux.ads"),
+            perfetto::Category("crux.news"),

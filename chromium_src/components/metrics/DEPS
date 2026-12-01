@@ -1,5 +1,5 @@
 include_rules = [
-  "+brave/components/constants",
+  "+crux/components/constants",
   "+components/prefs",
   "+components/variations",
 ]

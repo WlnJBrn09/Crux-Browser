@@ -9,7 +9,7 @@
 #include "base/test/scoped_feature_list.h"
 
 #define InitWithFeatures(...) \
-  InitWithFeaturesAndDisable(net::features::kBraveHttpsByDefault, __VA_ARGS__)
+  InitWithFeaturesAndDisable(net::features::kCruxHttpsByDefault, __VA_ARGS__)
 
 #include <chrome/browser/ssl/https_upgrades_browsertest.cc>
 #undef InitWithFeatures

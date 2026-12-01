@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/common/prefs.h"
+#include "crux/components/ai_chat/core/common/prefs.h"
 
 #include <string>
 #include <utility>
@@ -11,9 +11,9 @@
 #include "base/json/values_util.h"
 #include "base/time/time.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/customization_settings.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/customization_settings.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
 #include "components/prefs/testing_pref_service.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
@@ -42,7 +42,7 @@ TEST_F(AIChatPrefsTest, GetCustomizationsFromPrefs_WithData) {
                   .Set("job", "Software Engineer")
                   .Set("tone", "Professional")
                   .Set("other", "Loves coding");
-  pref_service_.SetDict(kBraveAIChatUserCustomizations, std::move(dict));
+  pref_service_.SetDict(kCruxAIChatUserCustomizations, std::move(dict));
 
   auto customizations = GetCustomizationsFromPrefs(pref_service_);
 
@@ -56,7 +56,7 @@ TEST_F(AIChatPrefsTest, GetCustomizationsFromPrefs_PartialData) {
   // Set up test data with only some fields
   auto dict =
       base::DictValue().Set("name", "Jane Smith").Set("job", "Designer");
-  pref_service_.SetDict(kBraveAIChatUserCustomizations, std::move(dict));
+  pref_service_.SetDict(kCruxAIChatUserCustomizations, std::move(dict));
 
   auto customizations = GetCustomizationsFromPrefs(pref_service_);
 
@@ -73,7 +73,7 @@ TEST_F(AIChatPrefsTest, SetCustomizationsToPrefs) {
   SetCustomizationsToPrefs(customizations, pref_service_);
 
   const base::DictValue& stored_dict =
-      pref_service_.GetDict(kBraveAIChatUserCustomizations);
+      pref_service_.GetDict(kCruxAIChatUserCustomizations);
   EXPECT_EQ(*stored_dict.FindString("name"), "Alice Johnson");
   EXPECT_EQ(*stored_dict.FindString("job"), "Product Manager");
   EXPECT_EQ(*stored_dict.FindString("tone"), "Friendly");
@@ -86,7 +86,7 @@ TEST_F(AIChatPrefsTest, SetCustomizationsToPrefs_EmptyValues) {
   SetCustomizationsToPrefs(customizations, pref_service_);
 
   const base::DictValue& stored_dict =
-      pref_service_.GetDict(kBraveAIChatUserCustomizations);
+      pref_service_.GetDict(kCruxAIChatUserCustomizations);
   EXPECT_EQ(*stored_dict.FindString("name"), "");
   EXPECT_EQ(*stored_dict.FindString("job"), "");
   EXPECT_EQ(*stored_dict.FindString("tone"), "");
@@ -104,15 +104,15 @@ TEST_F(AIChatPrefsTest, GetMemoriesFromPrefs_WithData) {
   auto list = base::ListValue();
   list.Append("I work as a software engineer");
   list.Append("I prefer dark mode");
-  list.Append("I use Brave browser");
-  pref_service_.SetList(kBraveAIChatUserMemories, std::move(list));
+  list.Append("I use Crux browser");
+  pref_service_.SetList(kCruxAIChatUserMemories, std::move(list));
 
   auto memories = GetMemoriesFromPrefs(pref_service_);
 
   ASSERT_EQ(memories.size(), 3u);
   EXPECT_EQ(memories[0], "I work as a software engineer");
   EXPECT_EQ(memories[1], "I prefer dark mode");
-  EXPECT_EQ(memories[2], "I use Brave browser");
+  EXPECT_EQ(memories[2], "I use Crux browser");
 }
 
 TEST_F(AIChatPrefsTest, AddMemoryToPrefs_NewMemory) {
@@ -200,8 +200,8 @@ TEST_F(AIChatPrefsTest, DeleteAllMemoriesFromPrefs) {
 
 TEST_F(AIChatPrefsTest, GetUserMemoryDictFromPrefs_BothDisabled) {
   // Both customization and memory features are disabled
-  pref_service_.SetBoolean(kBraveAIChatUserCustomizationEnabled, false);
-  pref_service_.SetBoolean(kBraveAIChatUserMemoryEnabled, false);
+  pref_service_.SetBoolean(kCruxAIChatUserCustomizationEnabled, false);
+  pref_service_.SetBoolean(kCruxAIChatUserMemoryEnabled, false);
 
   // Set up customization data
   auto customizations_dict = base::DictValue()
@@ -209,7 +209,7 @@ TEST_F(AIChatPrefsTest, GetUserMemoryDictFromPrefs_BothDisabled) {
                                  .Set("job", "Software Engineer")
                                  .Set("tone", "Professional")
                                  .Set("other", "Loves coding");
-  pref_service_.SetDict(kBraveAIChatUserCustomizations,
+  pref_service_.SetDict(kCruxAIChatUserCustomizations,
                         std::move(customizations_dict));
 
   // Set up memory data
@@ -222,8 +222,8 @@ TEST_F(AIChatPrefsTest, GetUserMemoryDictFromPrefs_BothDisabled) {
 
 TEST_F(AIChatPrefsTest, GetUserMemoryDictFromPrefs_CustomizationOnly) {
   // Only customization is enabled
-  pref_service_.SetBoolean(kBraveAIChatUserCustomizationEnabled, true);
-  pref_service_.SetBoolean(kBraveAIChatUserMemoryEnabled, false);
+  pref_service_.SetBoolean(kCruxAIChatUserCustomizationEnabled, true);
+  pref_service_.SetBoolean(kCruxAIChatUserMemoryEnabled, false);
 
   // Set up customization data
   auto customizations_dict = base::DictValue()
@@ -231,7 +231,7 @@ TEST_F(AIChatPrefsTest, GetUserMemoryDictFromPrefs_CustomizationOnly) {
                                  .Set("job", "Software Engineer")
                                  .Set("tone", "Professional")
                                  .Set("other", "Loves coding");
-  pref_service_.SetDict(kBraveAIChatUserCustomizations,
+  pref_service_.SetDict(kCruxAIChatUserCustomizations,
                         std::move(customizations_dict));
 
   // Set up memory data
@@ -249,8 +249,8 @@ TEST_F(AIChatPrefsTest, GetUserMemoryDictFromPrefs_CustomizationOnly) {
 
 TEST_F(AIChatPrefsTest, GetUserMemoryDictFromPrefs_MemoryOnly) {
   // Only memory is enabled
-  pref_service_.SetBoolean(kBraveAIChatUserCustomizationEnabled, false);
-  pref_service_.SetBoolean(kBraveAIChatUserMemoryEnabled, true);
+  pref_service_.SetBoolean(kCruxAIChatUserCustomizationEnabled, false);
+  pref_service_.SetBoolean(kCruxAIChatUserMemoryEnabled, true);
 
   // Set up customization data
   auto customizations_dict = base::DictValue()
@@ -258,14 +258,14 @@ TEST_F(AIChatPrefsTest, GetUserMemoryDictFromPrefs_MemoryOnly) {
                                  .Set("job", "Software Engineer")
                                  .Set("tone", "Professional")
                                  .Set("other", "Loves coding");
-  pref_service_.SetDict(kBraveAIChatUserCustomizations,
+  pref_service_.SetDict(kCruxAIChatUserCustomizations,
                         std::move(customizations_dict));
 
   // Set up memory data
   auto memories_list = base::ListValue();
   memories_list.Append("I work as a software engineer");
   memories_list.Append("I prefer dark mode");
-  pref_service_.SetList(kBraveAIChatUserMemories, std::move(memories_list));
+  pref_service_.SetList(kCruxAIChatUserMemories, std::move(memories_list));
 
   auto result = GetUserMemoryDictFromPrefs(pref_service_);
 
@@ -284,8 +284,8 @@ TEST_F(AIChatPrefsTest, GetUserMemoryDictFromPrefs_MemoryOnly) {
 
 TEST_F(AIChatPrefsTest, GetUserMemoryDictFromPrefs_BothEnabled) {
   // Both customization and memory are enabled
-  pref_service_.SetBoolean(kBraveAIChatUserCustomizationEnabled, true);
-  pref_service_.SetBoolean(kBraveAIChatUserMemoryEnabled, true);
+  pref_service_.SetBoolean(kCruxAIChatUserCustomizationEnabled, true);
+  pref_service_.SetBoolean(kCruxAIChatUserMemoryEnabled, true);
 
   // Empty prefs should not have any value
   auto result = GetUserMemoryDictFromPrefs(pref_service_);
@@ -297,12 +297,12 @@ TEST_F(AIChatPrefsTest, GetUserMemoryDictFromPrefs_BothEnabled) {
                                  .Set("job", "Designer")
                                  .Set("tone", "Friendly")
                                  .Set("other", "Enjoys art");
-  pref_service_.SetDict(kBraveAIChatUserCustomizations,
+  pref_service_.SetDict(kCruxAIChatUserCustomizations,
                         std::move(customizations_dict));
 
   // Set up memory data
   AddMemoryToPrefs("I love creating beautiful designs", pref_service_);
-  AddMemoryToPrefs("I use Brave browser daily", pref_service_);
+  AddMemoryToPrefs("I use Crux browser daily", pref_service_);
 
   result = GetUserMemoryDictFromPrefs(pref_service_);
 
@@ -316,13 +316,13 @@ TEST_F(AIChatPrefsTest, GetUserMemoryDictFromPrefs_BothEnabled) {
   ASSERT_TRUE(memories);
   ASSERT_EQ(memories->size(), 2u);
   EXPECT_EQ((*memories)[0].GetString(), "I love creating beautiful designs");
-  EXPECT_EQ((*memories)[1].GetString(), "I use Brave browser daily");
+  EXPECT_EQ((*memories)[1].GetString(), "I use Crux browser daily");
 }
 
 TEST_F(AIChatPrefsTest, GetUserMemoryDictFromPrefs_EmptyCustomizations) {
   // Customization enabled but with empty values
-  pref_service_.SetBoolean(kBraveAIChatUserCustomizationEnabled, true);
-  pref_service_.SetBoolean(kBraveAIChatUserMemoryEnabled, false);
+  pref_service_.SetBoolean(kCruxAIChatUserCustomizationEnabled, true);
+  pref_service_.SetBoolean(kCruxAIChatUserMemoryEnabled, false);
 
   // Set up empty customization data
   auto customizations_dict = base::DictValue()
@@ -330,7 +330,7 @@ TEST_F(AIChatPrefsTest, GetUserMemoryDictFromPrefs_EmptyCustomizations) {
                                  .Set("job", "")
                                  .Set("tone", "")
                                  .Set("other", "");
-  pref_service_.SetDict(kBraveAIChatUserCustomizations,
+  pref_service_.SetDict(kCruxAIChatUserCustomizations,
                         std::move(customizations_dict));
 
   auto result = GetUserMemoryDictFromPrefs(pref_service_);
@@ -340,8 +340,8 @@ TEST_F(AIChatPrefsTest, GetUserMemoryDictFromPrefs_EmptyCustomizations) {
 
 TEST_F(AIChatPrefsTest, GetUserMemoryDictFromPrefs_PartialCustomizations) {
   // Customization enabled but with only some fields filled
-  pref_service_.SetBoolean(kBraveAIChatUserCustomizationEnabled, true);
-  pref_service_.SetBoolean(kBraveAIChatUserMemoryEnabled, false);
+  pref_service_.SetBoolean(kCruxAIChatUserCustomizationEnabled, true);
+  pref_service_.SetBoolean(kCruxAIChatUserMemoryEnabled, false);
 
   // Set up partial customization data
   auto customizations_dict = base::DictValue()
@@ -349,7 +349,7 @@ TEST_F(AIChatPrefsTest, GetUserMemoryDictFromPrefs_PartialCustomizations) {
                                  .Set("job", "")
                                  .Set("tone", "Casual")
                                  .Set("other", "");
-  pref_service_.SetDict(kBraveAIChatUserCustomizations,
+  pref_service_.SetDict(kCruxAIChatUserCustomizations,
                         std::move(customizations_dict));
 
   auto result = GetUserMemoryDictFromPrefs(pref_service_);
@@ -363,12 +363,12 @@ TEST_F(AIChatPrefsTest, GetUserMemoryDictFromPrefs_PartialCustomizations) {
 
 TEST_F(AIChatPrefsTest, GetUserMemoryDictFromPrefs_EmptyMemories) {
   // Memory enabled but with empty list
-  pref_service_.SetBoolean(kBraveAIChatUserCustomizationEnabled, false);
-  pref_service_.SetBoolean(kBraveAIChatUserMemoryEnabled, true);
+  pref_service_.SetBoolean(kCruxAIChatUserCustomizationEnabled, false);
+  pref_service_.SetBoolean(kCruxAIChatUserMemoryEnabled, true);
 
   // Set up empty memory data
   auto memories_list = base::ListValue();
-  pref_service_.SetList(kBraveAIChatUserMemories, std::move(memories_list));
+  pref_service_.SetList(kCruxAIChatUserMemories, std::move(memories_list));
 
   auto result = GetUserMemoryDictFromPrefs(pref_service_);
 
@@ -383,8 +383,8 @@ TEST_F(AIChatPrefsTest, HasMemoryFromPrefs) {
   auto list = base::ListValue();
   list.Append("I work as a software engineer");
   list.Append("I live in San Francisco");
-  list.Append("I use Brave browser");
-  pref_service_.SetList(kBraveAIChatUserMemories, std::move(list));
+  list.Append("I use Crux browser");
+  pref_service_.SetList(kCruxAIChatUserMemories, std::move(list));
 
   // Test existing memory
   EXPECT_TRUE(HasMemoryFromPrefs("I live in San Francisco", pref_service_));
@@ -411,7 +411,7 @@ TEST_F(AIChatPrefsTest, GetSkillsFromPrefs_WithData) {
           .Set("last_used", base::TimeToValue(base::Time::Now()));
   dict.Set("test-id", std::move(skill_dict));
 
-  pref_service_.SetDict(kBraveAIChatSkills, std::move(dict));
+  pref_service_.SetDict(kCruxAIChatSkills, std::move(dict));
 
   auto skills = GetSkillsFromPrefs(pref_service_);
   ASSERT_EQ(skills.size(), 1u);
@@ -431,7 +431,7 @@ TEST_F(AIChatPrefsTest, GetSkillsFromPrefs_WithoutModel) {
           .Set("last_used", base::TimeToValue(base::Time::Now()));
   dict.Set("test-id", std::move(skill_dict));
 
-  pref_service_.SetDict(kBraveAIChatSkills, std::move(dict));
+  pref_service_.SetDict(kCruxAIChatSkills, std::move(dict));
 
   auto skills = GetSkillsFromPrefs(pref_service_);
   ASSERT_EQ(skills.size(), 1u);
@@ -456,7 +456,7 @@ TEST_F(AIChatPrefsTest, GetSkillsFromPrefs_MalformedData) {
           .Set("last_used", base::TimeToValue(base::Time::Now()));
   dict.Set("good-id", std::move(good_skill_dict));
 
-  pref_service_.SetDict(kBraveAIChatSkills, std::move(dict));
+  pref_service_.SetDict(kCruxAIChatSkills, std::move(dict));
 
   auto skills = GetSkillsFromPrefs(pref_service_);
 
@@ -477,7 +477,7 @@ TEST_F(AIChatPrefsTest, GetSkillFromPrefs_ExistingId) {
           .Set("last_used", base::TimeToValue(base::Time::Now()));
   dict.Set("single-id", std::move(skill_dict));
 
-  pref_service_.SetDict(kBraveAIChatSkills, std::move(dict));
+  pref_service_.SetDict(kCruxAIChatSkills, std::move(dict));
 
   auto skill = GetSkillFromPrefs(pref_service_, "single-id");
   ASSERT_TRUE(skill);
@@ -497,7 +497,7 @@ TEST_F(AIChatPrefsTest, GetSkillFromPrefs_MalformedData) {
   auto bad_skill_dict = base::DictValue().Set("shortcut", "test");
   dict.Set("malformed-id", std::move(bad_skill_dict));
 
-  pref_service_.SetDict(kBraveAIChatSkills, std::move(dict));
+  pref_service_.SetDict(kCruxAIChatSkills, std::move(dict));
 
   auto skill = GetSkillFromPrefs(pref_service_, "malformed-id");
   EXPECT_FALSE(skill);

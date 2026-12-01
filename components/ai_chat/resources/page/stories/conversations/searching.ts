@@ -15,7 +15,7 @@ const conversation: ConversationDataJson = {
         },
       },
       'uploadedFiles': [],
-      'fromBraveSearchSERP': false,
+      'fromCruxSearchSERP': false,
       'actionType': 5,
       'characterType': 0,
       'text': 'what is the latest macbook rumout',
@@ -26,7 +26,7 @@ const conversation: ConversationDataJson = {
       'events': [
         {
           'toolUseEvent': {
-            'toolName': 'brave_web_search',
+            'toolName': 'crux_web_search',
             'id': 'tooluse_wNoZdwGQMIU8gxUhYNSycx',
             'argumentsJson':
               '{"query": ["latest MacBook rumors 2025 2026"], "country": "US", "language": "en"}',
@@ -44,7 +44,7 @@ const conversation: ConversationDataJson = {
           '$bigint': '13422066646459906',
         },
       },
-      'fromBraveSearchSERP': false,
+      'fromCruxSearchSERP': false,
       'actionType': 1,
       'characterType': 1,
       'text': '',

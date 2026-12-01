@@ -8,7 +8,7 @@ substitutions:
       Add GetContainerCardData() to HoverCardAnchorTarget.
 
       This method is used for HoverCardBubbleView to show Container information.
-      And this method is intended to be implemented by BraveTab.
+      And this method is intended to be implemented by CruxTab.
     add_to_public:
       class_name: HoverCardAnchorTarget
       code: |

@@ -7,7 +7,7 @@ substitutions:
   - description: |
       Make ToolbarView::Init() virtual.
 
-      BraveToolbarView overrides Init() to perform its own toolbar setup, so the
+      CruxToolbarView overrides Init() to perform its own toolbar setup, so the
       upstream declaration has to be virtual.
     make_virtual:
       class_name: ToolbarView
@@ -16,18 +16,18 @@ substitutions:
   - description: |
       Make ToolbarView::Update() virtual.
 
-      BraveToolbarView overrides Update() to refresh Brave-specific toolbar
+      CruxToolbarView overrides Update() to refresh Crux-specific toolbar
       state, so the upstream declaration has to be virtual.
     make_virtual:
       class_name: ToolbarView
       method_name: Update
 
   - description: |
-      Expose the app menu button to BraveToolbarView.
+      Expose the app menu button to CruxToolbarView.
 
       `app_menu_button_` has been made private in `ToolbarView`, as upstream is
       abstracting it away due to the WebUI work, so we expose an accessor for
-      the concrete type that Brave still uses.
+      the concrete type that Crux still uses.
     add_to_public:
       class_name: ToolbarView
       code:
@@ -37,8 +37,8 @@ substitutions:
   - description: |
       Make ToolbarView::ShowBookmarkBubble() virtual.
 
-      BraveToolbarView overrides ShowBookmarkBubble() to anchor the bookmark
-      bubble to Brave's toolbar layout, so the upstream declaration has to be
+      CruxToolbarView overrides ShowBookmarkBubble() to anchor the bookmark
+      bubble to Crux's toolbar layout, so the upstream declaration has to be
       virtual.
     make_virtual:
       class_name: ToolbarView
@@ -47,29 +47,29 @@ substitutions:
   - description: |
       Make ToolbarView::LoadImages() virtual.
 
-      BraveToolbarView overrides LoadImages() to load Brave's toolbar images, so
+      CruxToolbarView overrides LoadImages() to load Crux's toolbar images, so
       the upstream declaration has to be virtual.
     make_virtual:
       class_name: ToolbarView
       method_name: LoadImages
 
   - description: |
-      Friend BraveToolbarView and its tests.
+      Friend CruxToolbarView and its tests.
 
-      BraveToolbarView and the listed browser tests need access to ToolbarView's
+      CruxToolbarView and the listed browser tests need access to ToolbarView's
       otherwise-private members. Anchored at the private: access specifier so the
       friend declarations land in private scope.
     add_friend:
       class_name: ToolbarView
-      friend_type: class BraveToolbarView
+      friend_type: class CruxToolbarView
 
-  - description: 'Friend the BraveToolbarView tests'
+  - description: 'Friend the CruxToolbarView tests'
     regex:
-      re_pattern: '(friend class BraveToolbarView;)'
+      re_pattern: '(friend class CruxToolbarView;)'
       replace: |-
         \1
-          FRIEND_TEST_ALL_PREFIXES(BraveToolbarViewTest, SplitTabsToolbarButtonTest);
-          FRIEND_TEST_ALL_PREFIXES(BraveToolbarViewTest, ToolbarCornerRadiusTest);
+          FRIEND_TEST_ALL_PREFIXES(CruxToolbarViewTest, SplitTabsToolbarButtonTest);
+          FRIEND_TEST_ALL_PREFIXES(CruxToolbarViewTest, ToolbarCornerRadiusTest);
 
   - description: 'Add getter for display_mode_'
     add_to_public:

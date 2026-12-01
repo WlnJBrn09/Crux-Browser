@@ -3,7 +3,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/psst/buildflags/buildflags.gni")
+import("//crux/components/psst/buildflags/buildflags.gni")
 
 assert(enable_psst)
 
@@ -43,11 +43,11 @@ static_library("browser") {
   ]
 
   deps = [
-    "//brave/components/brave_component_updater/browser:public",
-    "//brave/components/brave_stats/browser",
-    "//brave/components/psst/buildflags",
-    "//brave/components/psst/core/common",
-    "//brave/components/version_info",
+    "//crux/components/crux_component_updater/browser:public",
+    "//crux/components/crux_stats/browser",
+    "//crux/components/psst/buildflags",
+    "//crux/components/psst/core/common",
+    "//crux/components/version_info",
     "//components/component_updater",
     "//components/content_settings/core/browser",
     "//components/crx_file",
@@ -73,13 +73,13 @@ source_set("unit_tests") {
     "rule_data_reader_unittest.cc",
   ]
 
-  data = [ "//brave/components/test/data/psst" ]
+  data = [ "//crux/components/test/data/psst" ]
 
   deps = [
     ":browser",
     "//base/test:test_support",
-    "//brave/components/psst/core/common",
-    "//brave/components/version_info",
+    "//crux/components/psst/core/common",
+    "//crux/components/version_info",
     "//components/content_settings/core/browser",
     "//components/content_settings/core/common",
     "//components/prefs:test_support",

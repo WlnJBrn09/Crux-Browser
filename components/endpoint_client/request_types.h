@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_ENDPOINT_CLIENT_REQUEST_TYPES_H_
-#define BRAVE_COMPONENTS_ENDPOINT_CLIENT_REQUEST_TYPES_H_
+#ifndef CRUX_COMPONENTS_ENDPOINT_CLIENT_REQUEST_TYPES_H_
+#define CRUX_COMPONENTS_ENDPOINT_CLIENT_REQUEST_TYPES_H_
 
-#include "brave/components/endpoint_client/is_request_body.h"
-#include "brave/components/endpoint_client/request.h"
+#include "crux/components/endpoint_client/is_request_body.h"
+#include "crux/components/endpoint_client/request.h"
 
 namespace endpoint_client {
 
@@ -42,4 +42,4 @@ using Track = internal::Request<internal::Method::kTrack, RequestBody...>;
 
 }  // namespace endpoint_client
 
-#endif  // BRAVE_COMPONENTS_ENDPOINT_CLIENT_REQUEST_TYPES_H_
+#endif  // CRUX_COMPONENTS_ENDPOINT_CLIENT_REQUEST_TYPES_H_

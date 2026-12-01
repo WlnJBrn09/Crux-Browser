@@ -3,42 +3,42 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/local_ai/buildflags/buildflags.gni")
+import("//crux/components/local_ai/buildflags/buildflags.gni")
 
-brave_content_browser_sources =
-    [ "//brave/content/browser/devtools/adblock_devtools_instrumentation.cc" ]
+crux_content_browser_sources =
+    [ "//crux/content/browser/devtools/adblock_devtools_instrumentation.cc" ]
 
 if (is_android) {
-  brave_content_browser_sources += [
-    "//brave/content/browser/screen_orientation/brave_screen_orientation_delegate_android.cc",
-    "//brave/content/browser/screen_orientation/brave_screen_orientation_delegate_android.h",
+  crux_content_browser_sources += [
+    "//crux/content/browser/screen_orientation/crux_screen_orientation_delegate_android.cc",
+    "//crux/content/browser/screen_orientation/crux_screen_orientation_delegate_android.h",
   ]
 }
 
 # Test targets that reach into //content/browser internals, mirroring what
 # upstream lists for its own per-directory test targets.
-brave_content_browser_for_content_tests_visibility = []
+crux_content_browser_for_content_tests_visibility = []
 
-brave_content_browser_deps = [
-  "//brave/components/ai_chat/core/common/buildflags",
-  "//brave/components/brave_service_keys",
-  "//brave/components/brave_shields/core/common:mojom",
-  "//brave/components/brave_wallet/common/buildflags",
-  "//brave/components/local_ai/buildflags",
-  "//brave/components/speech_to_text",
+crux_content_browser_deps = [
+  "//crux/components/ai_chat/core/common/buildflags",
+  "//crux/components/crux_service_keys",
+  "//crux/components/crux_shields/core/common:mojom",
+  "//crux/components/crux_wallet/common/buildflags",
+  "//crux/components/local_ai/buildflags",
+  "//crux/components/speech_to_text",
 ]
 
 if (enable_local_ai) {
-  brave_content_browser_sources += [
-    "//brave/content/browser/speech/brave_on_device_speech_recognition_engine.cc",
-    "//brave/content/browser/speech/brave_on_device_speech_recognition_engine.h",
-    "//brave/content/browser/speech/brave_speech_recognition_manager_impl.cc",
-    "//brave/content/browser/speech/brave_speech_recognition_manager_impl.h",
+  crux_content_browser_sources += [
+    "//crux/content/browser/speech/crux_on_device_speech_recognition_engine.cc",
+    "//crux/content/browser/speech/crux_on_device_speech_recognition_engine.h",
+    "//crux/content/browser/speech/crux_speech_recognition_manager_impl.cc",
+    "//crux/content/browser/speech/crux_speech_recognition_manager_impl.h",
   ]
-  brave_content_browser_deps += [
-    "//brave/components/local_ai/core:features",
-    "//brave/components/local_ai/core:speech_recognition_mojom",
+  crux_content_browser_deps += [
+    "//crux/components/local_ai/core:features",
+    "//crux/components/local_ai/core:speech_recognition_mojom",
   ]
-  brave_content_browser_for_content_tests_visibility +=
-      [ "//brave/content/browser/speech:unit_tests" ]
+  crux_content_browser_for_content_tests_visibility +=
+      [ "//crux/content/browser/speech:unit_tests" ]
 }

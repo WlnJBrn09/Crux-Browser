@@ -1,0 +1,30 @@
+# Copyright (c) 2026 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
+
+assert(!is_android)
+assert(enable_crux_wallet)
+
+source_set("polkadot") {
+  sources = [
+    "polkadot_ui.cc",
+    "polkadot_ui.h",
+  ]
+  deps = [
+    "//crux/browser/ui/webui/crux_wallet/wallet_panel",
+    "//crux/components/crux_wallet/common",
+    "//crux/components/crux_wallet/common:common_constants",
+    "//crux/components/crux_wallet/common:mojom",
+    "//crux/components/crux_wallet_ui:resources",
+    "//crux/components/crux_wallet_ui/polkadot:polkadot_bridge_generated",
+    "//crux/components/resources:static_resources_grit",
+    "//content/public/browser",
+    "//mojo/public/cpp/bindings",
+    "//services/network/public/mojom",
+    "//ui/webui",
+    "//ui/webui/resources:resources_grit",
+  ]
+}

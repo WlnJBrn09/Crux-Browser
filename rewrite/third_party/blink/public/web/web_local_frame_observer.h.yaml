@@ -13,7 +13,7 @@ substitutions:
 
       The signal reaches the renderer on the document's ModelContext, which
       blink's public API doesn't expose. Surfacing it here keeps the observer,
-      //brave/components/ai_chat/renderer, on //third_party/blink/public
+      //crux/components/ai_chat/renderer, on //third_party/blink/public
       instead of reaching into blink core.
     add_to_public:
       class_name: WebLocalFrameObserver

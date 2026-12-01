@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/psst/core/browser/psst_settings_service.h"
+#include "crux/components/psst/core/browser/psst_settings_service.h"
 
 #include <memory>
 #include <string>
@@ -13,9 +13,9 @@
 #include "base/test/scoped_feature_list.h"
 #include "base/test/task_environment.h"
 #include "base/values.h"
-#include "brave/components/psst/core/browser/pref_names.h"
-#include "brave/components/psst/core/common/features.h"
-#include "brave/components/psst/core/common/psst_metadata_schema.h"
+#include "crux/components/psst/core/browser/pref_names.h"
+#include "crux/components/psst/core/common/features.h"
+#include "crux/components/psst/core/common/psst_metadata_schema.h"
 #include "components/content_settings/core/browser/host_content_settings_map.h"
 #include "components/content_settings/core/common/content_settings_types.h"
 #include "components/sync_preferences/testing_pref_service_syncable.h"
@@ -49,7 +49,7 @@ base::DictValue CreatePsstSettingsDict(
 size_t GetContentSettingsCountByOrigin(const HostContentSettingsMap* map,
                                        const url::Origin& origin) {
   auto metadata_objects = map->GetWebsiteSetting(
-      origin.GetURL(), origin.GetURL(), ContentSettingsType::BRAVE_PSST);
+      origin.GetURL(), origin.GetURL(), ContentSettingsType::CRUX_PSST);
   return metadata_objects.GetIfDict() ? metadata_objects.GetIfDict()->size()
                                       : 0;
 }
@@ -112,16 +112,16 @@ TEST_F(PsstSettingsServiceUnitTest, DontAllowToSaveMetadataForWrongSchema) {
       base::ListValue());
   ASSERT_FALSE(settings_service()->GetPsstWebsiteSettings(
       file_scheme_origin, first_metadata->user_id));
-  const url::Origin brave_scheme_origin =
-      url::Origin::Create(GURL("brave://a.test"));
+  const url::Origin crux_scheme_origin =
+      url::Origin::Create(GURL("crux://a.test"));
   ASSERT_FALSE(settings_service()->GetPsstWebsiteSettings(
-      brave_scheme_origin, first_metadata->user_id));
+      crux_scheme_origin, first_metadata->user_id));
   settings_service()->SetPsstWebsiteSettings(
-      brave_scheme_origin, first_metadata->consent_status,
+      crux_scheme_origin, first_metadata->consent_status,
       first_metadata->script_version, first_metadata->user_id,
       base::ListValue());
   ASSERT_FALSE(settings_service()->GetPsstWebsiteSettings(
-      brave_scheme_origin, first_metadata->user_id));
+      crux_scheme_origin, first_metadata->user_id));
 
   const url::Origin chrome_scheme_origin =
       url::Origin::Create(GURL("chrome://a.test"));

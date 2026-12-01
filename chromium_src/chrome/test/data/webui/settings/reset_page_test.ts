@@ -29,9 +29,9 @@ class RecordingResetBrowserProxy extends TestResetBrowserProxy {
   }
 }
 
-// Brave never sends reset settings to Google. A lit_mangler unchecks, disables
+// Crux never sends reset settings to Google. A lit_mangler unchecks, disables
 // and hides the checkbox, so check that it keeps working.
-suite('BraveResetProfileDialog', () => {
+suite('CruxResetProfileDialog', () => {
   let dialog: SettingsResetProfileDialogElement
   let resetBrowserProxy: RecordingResetBrowserProxy
 

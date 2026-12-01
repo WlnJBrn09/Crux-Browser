@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/webcompat_reporter/browser/webcompat_reporter_service.h"
+#include "crux/components/webcompat_reporter/browser/webcompat_reporter_service.h"
 
 #include <memory>
 #include <string>
@@ -13,11 +13,11 @@
 #include "base/strings/string_util.h"
 #include "base/test/task_environment.h"
 #include "base/test/test_future.h"
-#include "brave/components/version_info/version_info.h"
-#include "brave/components/webcompat_reporter/browser/webcompat_report_uploader.h"
-#include "brave/components/webcompat_reporter/common/pref_names.h"
-#include "brave/components/webcompat_reporter/common/webcompat_reporter.mojom-forward.h"
-#include "brave/components/webcompat_reporter/common/webcompat_reporter.mojom.h"
+#include "crux/components/version_info/version_info.h"
+#include "crux/components/webcompat_reporter/browser/webcompat_report_uploader.h"
+#include "crux/components/webcompat_reporter/common/pref_names.h"
+#include "crux/components/webcompat_reporter/common/webcompat_reporter.mojom-forward.h"
+#include "crux/components/webcompat_reporter/common/webcompat_reporter.mojom.h"
 #include "components/prefs/testing_pref_service.h"
 #include "testing/gmock/include/gmock/gmock.h"
 #include "testing/gtest/include/gtest/gtest.h"
@@ -110,7 +110,7 @@ class WebcompatReporterServiceUnitTest : public testing::Test {
     std::vector<uint8_t> screenshot{1, 2, 3, 4};
     std::vector<std::string> webcompat_errors{"Could not create screenshot"};
     auto report_info = webcompat_reporter::mojom::ReportInfo::New(
-        "channel", "brave_version", "https://abc.url/p1/p2", "true",
+        "channel", "crux_version", "https://abc.url/p1/p2", "true",
         /*adblock_only_mode_enabled=*/"true", "ad_block_setting",
         "fp_block_setting", "ad_block_list_names", "languages", "true", "true",
         "category", "details", contact, "block", "true", std::move(components),
@@ -119,7 +119,7 @@ class WebcompatReporterServiceUnitTest : public testing::Test {
         .Times(1)
         .WillOnce([&](webcompat_reporter::mojom::ReportInfoPtr report) {
           EXPECT_EQ(report->channel, "channel");
-          EXPECT_EQ(report->brave_version, "brave_version");
+          EXPECT_EQ(report->crux_version, "crux_version");
           EXPECT_EQ(report->report_url, "https://abc.url/p1/p2");
           EXPECT_EQ(report->shields_enabled, "true");
           EXPECT_EQ(report->adblock_only_mode_enabled, "true");
@@ -128,7 +128,7 @@ class WebcompatReporterServiceUnitTest : public testing::Test {
           EXPECT_EQ(report->ad_block_list_names, "ad_block_list_names");
           EXPECT_EQ(report->languages, "languages");
           EXPECT_EQ(report->language_farbling, "true");
-          EXPECT_EQ(report->brave_vpn_connected, "true");
+          EXPECT_EQ(report->crux_vpn_connected, "true");
           EXPECT_EQ(report->cookie_policy, "block");
           EXPECT_EQ(report->block_scripts, "true");
 
@@ -228,9 +228,9 @@ TEST_F(WebcompatReporterServiceUnitTest, SubmitReportWithNoPropsOverride) {
         // check values, which must be filled by the service
         EXPECT_TRUE(report->channel.has_value());
         EXPECT_EQ(report->channel, kChannelMockedValue);
-        EXPECT_TRUE(report->brave_version.has_value());
-        EXPECT_EQ(report->brave_version,
-                  version_info::GetBraveVersionWithoutChromiumMajorVersion());
+        EXPECT_TRUE(report->crux_version.has_value());
+        EXPECT_EQ(report->crux_version,
+                  version_info::GetCruxVersionWithoutChromiumMajorVersion());
         ASSERT_TRUE(report->ad_block_components_version);
         ASSERT_EQ(report->ad_block_components_version->size(), 1u);
         EXPECT_EQ(report->ad_block_components_version->front()->id,
@@ -252,7 +252,7 @@ TEST_F(WebcompatReporterServiceUnitTest, SubmitReportWithNoPropsOverride) {
         EXPECT_FALSE(report->fp_block_setting);
         EXPECT_FALSE(report->ad_block_setting);
         EXPECT_FALSE(report->language_farbling);
-        EXPECT_FALSE(report->brave_vpn_connected);
+        EXPECT_FALSE(report->crux_vpn_connected);
         EXPECT_FALSE(report->languages);
       });
   EXPECT_CALL(*delegate_, GetComponentInfos)

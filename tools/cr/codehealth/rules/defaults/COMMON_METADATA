@@ -1,4 +1,4 @@
-# Sweep b: Brave disablements and defaults. See
+# Sweep b: Crux disablements and defaults. See
 # tools/cr/codehealth/scripts/knowledge_base.py for the fields.
 agentic_review {
   # Flips: a changed default is both removed and added; new and deleted features only add or remove one. Tests and about_flags never count.
@@ -28,7 +28,7 @@ agentic_review {
     required_diff_patterns: "^\\+(?:\\s*|.*BASE_FEATURE_PARAM\\(bool,.*)(?:true|false)\\);"
     rules: "tools/cr/codehealth/rules/defaults/feature-flips.md"
   }
-  # New IPHs that ship enabled: Brave pins IPHs one by one, and a new feature
+  # New IPHs that ship enabled: Crux pins IPHs one by one, and a new feature
   # only adds a default, which the flips group above requires to be removed too.
   capability_groups {
     path_expression: "components/feature_engagement/public/feature_constants\\.cc"
@@ -46,36 +46,36 @@ agentic_review {
     diff_patterns: "^-.*(?:CreateForWebContents|make_unique<|::Create\\w*\\()"
     rules: "tools/cr/codehealth/rules/defaults/creation-moved-to-new-owner.md"
   }
-  # Announced removals of an old path, which a Brave stub may sit on.
+  # Announced removals of an old path, which a Crux stub may sit on.
   capability_groups {
     path_expression: ".*\\.(?:cc|h|mm)"
     path_expression_exclusion: ".*(?:_unittest|_browsertest|_test|_uitest|_test_util|_test_utils|_fuzzer|_perftest)\\.(?:cc|h|mm)|.*/test/.*|.*/testing/.*"
     diff_patterns: "^\\+.*TODO\\([^)]*\\):.*\\bremove\\b.*\\bonce\\b.*\\bno longer needed\\b"
     rules: "tools/cr/codehealth/rules/defaults/stub-on-a-path-upstream-retires.md"
   }
-  # New checks of features Brave names; tests never count.
+  # New checks of features Crux names; tests never count.
   capability_groups {
     path_expression: ".*\\.(?:cc|h|mm)"
     path_expression_exclusion: ".*(?:_unittest|_browsertest|_test|_uitest|_test_util|_test_utils|_fuzzer|_perftest)\\.(?:cc|h|mm)|.*/test/.*|.*/testing/.*"
     diff_patterns: "^\\+.*IsEnabled\\(\\s*(?:\\w+::)*k[A-Z]\\w*"
-    brave_mentions: "IsEnabled\\(\\s*(?:\\w+::)*(k[A-Z]\\w*)"
+    crux_mentions: "IsEnabled\\(\\s*(?:\\w+::)*(k[A-Z]\\w*)"
     rules: "tools/cr/codehealth/rules/defaults/disabled-flag-new-consumers.md"
   }
-  # Removed checks of features Brave names.
+  # Removed checks of features Crux names.
   capability_groups {
     path_expression: ".*\\.(?:cc|h|mm)"
     path_expression_exclusion: ".*(?:_unittest|_browsertest|_test|_uitest|_test_util|_test_utils|_fuzzer|_perftest)\\.(?:cc|h|mm)|.*/test/.*|.*/testing/.*"
     diff_patterns: "^-.*IsEnabled\\(\\s*(?:\\w+::)*k[A-Z]\\w*"
-    brave_mentions: "IsEnabled\\(\\s*(?:\\w+::)*(k[A-Z]\\w*)"
+    crux_mentions: "IsEnabled\\(\\s*(?:\\w+::)*(k[A-Z]\\w*)"
     rules: "tools/cr/codehealth/rules/defaults/pinned-features-stopped-checked.md"
   }
-  # Removed features, and ORed checks, Brave names.
+  # Removed features, and ORed checks, Crux names.
   capability_groups {
     path_expression: ".*\\.(?:cc|h|mm)"
     path_expression_exclusion: ".*(?:_unittest|_browsertest|_test|_uitest|_test_util|_test_utils|_fuzzer|_perftest)\\.(?:cc|h|mm)|.*/test/.*|.*/testing/.*"
     diff_patterns: "^-\\s*BASE_FEATURE\\(\\s*k\\w+"
     diff_patterns: "^\\+.*\\|\\|.*IsEnabled\\(|^\\+.*IsEnabled\\(.*\\|\\|"
-    brave_mentions: "(?:BASE_FEATURE\\(|IsEnabled\\()\\s*(?:\\w+::)*(k[A-Z]\\w*)"
+    crux_mentions: "(?:BASE_FEATURE\\(|IsEnabled\\()\\s*(?:\\w+::)*(k[A-Z]\\w*)"
     rules: "tools/cr/codehealth/rules/defaults/superseded-flags-and-or-predicates.md"
   }
   # Blink runtime features: names, statuses and their base features.
@@ -90,15 +90,15 @@ agentic_review {
     tool: "vpython3 tools/cr/codehealth/scripts/blink_runtime_names.py {old}..{new}"
     rules: "tools/cr/codehealth/rules/defaults/blink-runtime-features.md"
   }
-  # Reads and registrations removed for prefs Brave names.
+  # Reads and registrations removed for prefs Crux names.
   capability_groups {
     path_expression: ".*\\.(?:cc|h|mm)"
     path_expression_exclusion: ".*(?:_unittest|_browsertest|_test|_uitest|_test_util|_test_utils|_fuzzer|_perftest)\\.(?:cc|h|mm)|.*/test/.*|.*/testing/.*"
     diff_patterns: "^-.*(?:Get(?:Boolean|Integer|String|Double|Dict|List|Value|Int64|Time|TimeDelta)|FindPreference|IsManagedPreference|Register\\w*Pref)\\(\\s*(?:\\w+::)*k[A-Z]\\w*"
-    brave_mentions: "\\(\\s*(?:\\w+::)*(k[A-Z]\\w*)"
+    crux_mentions: "\\(\\s*(?:\\w+::)*(k[A-Z]\\w*)"
     rules: "tools/cr/codehealth/rules/defaults/prefs-upstream-stops-reading.md"
   }
-  # New consumers of the profile predicates Brave overrides.
+  # New consumers of the profile predicates Crux overrides.
   capability_groups {
     path_expression: ".*\\.(?:cc|h|mm)"
     path_expression_exclusion: ".*(?:_unittest|_browsertest|_test|_uitest|_test_util|_test_utils|_fuzzer|_perftest)\\.(?:cc|h|mm)|.*/test/.*|.*/testing/.*"
@@ -112,12 +112,12 @@ agentic_review {
     diff_patterns: "^[-+]\\s*k[A-Z]\\w*\\s*(?:=\\s*[^,]+)?,"
     rules: "tools/cr/codehealth/rules/defaults/profile-types-and-predicates.md"
   }
-  # New enum values in headers and mojoms Brave includes.
+  # New enum values in headers and mojoms Crux includes.
   capability_groups {
     path_expression: ".*\\.(?:h|mojom)"
     path_expression_exclusion: ".*(?:_unittest|_browsertest|_test|_uitest|_test_util|_test_utils|_fuzzer|_perftest)\\.(?:cc|h|mm)|.*/test/.*|.*/testing/.*|.*/(?:features|\\w+_features|\\w+_switches|switches|pref_names|\\w+_pref_names|url_constants|\\w+_constants|constants)\\.h|.*histogram\\w*\\.h"
     diff_patterns: "^\\+\\s*k[A-Z]\\w*\\s*(?:=\\s*[^,;]+)?,?\\s*(?://.*)?$"
-    brave_mentions: "/(\\w+)\\.(?:h|mojom)$"
+    crux_mentions: "/(\\w+)\\.(?:h|mojom)$"
     rules: "tools/cr/codehealth/rules/defaults/new-enum-values-and-id-headroom.md"
   }
   # ID headroom.
@@ -126,12 +126,12 @@ agentic_review {
     diff_patterns: "^\\+"
     rules: "tools/cr/codehealth/rules/defaults/new-enum-values-and-id-headroom.md"
   }
-  # Mixer assignments on IDs Brave names, including an ID defaulted to one.
+  # Mixer assignments on IDs Crux names, including an ID defaulted to one.
   capability_groups {
     path_expression: "(?:chrome/browser/ui/color|ui/color|ui/gtk|ui/qt|chrome/browser/themes)/.*\\.(?:cc|h)"
     path_expression_exclusion: ".*(?:_unittest|_browsertest|_test|_uitest|_test_util|_test_utils|_fuzzer|_perftest)\\.(?:cc|h|mm)|.*/test/.*|.*/testing/.*"
     diff_patterns: "^\\+.*mixer\\[(?:ui::)?k\\w+\\]"
-    brave_mentions: "(?:mixer\\[|=\\s*\\{)\\s*(?:ui::)?(k\\w+)"
+    crux_mentions: "(?:mixer\\[|=\\s*\\{)\\s*(?:ui::)?(k\\w+)"
     rules: "tools/cr/codehealth/rules/defaults/color-pins.md"
   }
   # ThemeService::GetColorProviderKey().
@@ -168,6 +168,6 @@ agentic_review {
     path_expression: ".*\\.(?:cc|mm)"
     path_expression_exclusion: ".*(?:_unittest|_browsertest|_test|_uitest|_test_util|_test_utils|_fuzzer|_perftest)\\.(?:cc|mm)|.*/test/.*|.*/testing/.*"
     diff_patterns: "^\\+.*(?:sql::Database::Delete|DeletePathRecursively|ClearPref\\(|(?i:delete (?:the )?(?:residual|deprecated|obsolete)))"
-    rules: "tools/cr/codehealth/rules/defaults/upstream-removes-feature-brave-keeps.md"
+    rules: "tools/cr/codehealth/rules/defaults/upstream-removes-feature-crux-keeps.md"
   }
 }

@@ -6,10 +6,10 @@
 ##
 
 # The test hardcodes "GoogleUpdateIsMachine" in a non-easily-replaceable way,
-# when we would need "BraveUpdateIsMachine".
+# when we would need "CruxUpdateIsMachine".
 -InitialPreferencesTest.GoogleUpdateIsMachine
 
 # This test fails because the isolation attribute name is
-# BRAVESOFTWAREBRAVE-BROWSER-DEVELOPMENT://ISOLATION (or similar) instead of
+# CRUXSOFTWARECRUX-BROWSER-DEVELOPMENT://ISOLATION (or similar) instead of
 # CHROMIUM://ISOLATION
 -IsolationSupportTest.ExpectedValue

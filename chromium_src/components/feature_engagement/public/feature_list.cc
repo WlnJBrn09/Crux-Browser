@@ -5,13 +5,13 @@
 
 #include "components/feature_engagement/public/feature_list.h"
 
-// This override adds Brave-specific IPH features to the kAllFeatures array,
+// This override adds Crux-specific IPH features to the kAllFeatures array,
 // which is used by the feature engagement tracker and GetAllFeatures().
 
 // Replaces the first entry in the kAllFeatures array with that entry, plus any
-// additional entries for Brave-specific IPH features.
+// additional entries for Crux-specific IPH features.
 #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
-#define kIPHDummyFeature kIPHDummyFeature, &kIPHBraveShieldsInPageInfoFeature
+#define kIPHDummyFeature kIPHDummyFeature, &kIPHCruxShieldsInPageInfoFeature
 #endif
 
 #include <components/feature_engagement/public/feature_list.cc>

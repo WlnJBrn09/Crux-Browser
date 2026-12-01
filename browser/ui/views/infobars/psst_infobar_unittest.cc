@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/infobars/psst_infobar.h"
+#include "crux/browser/ui/views/infobars/psst_infobar.h"
 
 #include <optional>
 #include <string>
@@ -11,9 +11,9 @@
 #include "base/check_op.h"
 #include "base/functional/bind.h"
 #include "base/functional/callback_helpers.h"
-#include "brave/browser/psst/psst_infobar_delegate.h"
-#include "brave/components/psst/core/common/constants.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/psst/psst_infobar_delegate.h"
+#include "crux/components/psst/core/common/constants.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/browser/ui/views/chrome_layout_provider.h"
 #include "chrome/test/views/chrome_views_test_base.h"
 #include "components/infobars/core/infobar.h"
@@ -83,7 +83,7 @@ TEST_F(PsstInfoBarTest, ShowsBoldTitleWithBrandedIconBadge) {
   EXPECT_TRUE(infobar->icon_for_testing()->GetBackground());
 
   ASSERT_TRUE(infobar->label_for_testing());
-  EXPECT_EQ(l10n_util::GetStringUTF16(IDS_BRAVE_PSST_INFOBAR_MESSAGE),
+  EXPECT_EQ(l10n_util::GetStringUTF16(IDS_CRUX_PSST_INFOBAR_MESSAGE),
             infobar->label_for_testing()->GetText());
   EXPECT_EQ(gfx::Font::Weight::SEMIBOLD,
             infobar->label_for_testing()->font_list().GetFontWeight());
@@ -93,15 +93,15 @@ TEST_F(PsstInfoBarTest, HidesBaseLinkInFavorOfInlineSubtitleLink) {
   FakeInfoBarManager manager;
   auto* infobar = CreateInfoBar(&manager);
 
-  // The base BraveConfirmInfoBar link is unused; "Learn more" is inline in
+  // The base CruxConfirmInfoBar link is unused; "Learn more" is inline in
   // the subtitle instead.
   ASSERT_TRUE(infobar->link_for_testing());
   EXPECT_FALSE(infobar->link_for_testing()->GetVisible());
 
   ASSERT_TRUE(infobar->subtitle_for_testing());
   const std::u16string expected_text =
-      l10n_util::GetStringUTF16(IDS_BRAVE_PSST_INFOBAR_SUBTITLE) + u" " +
-      l10n_util::GetStringUTF16(IDS_BRAVE_PSST_INFOBAR_LEARN_MORE);
+      l10n_util::GetStringUTF16(IDS_CRUX_PSST_INFOBAR_SUBTITLE) + u" " +
+      l10n_util::GetStringUTF16(IDS_CRUX_PSST_INFOBAR_LEARN_MORE);
   EXPECT_EQ(expected_text, infobar->subtitle_for_testing()->GetText());
 }
 

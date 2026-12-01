@@ -89,12 +89,12 @@ def _properties(builder) -> dict:
     """A builder's `properties.json`: the input properties of its builds.
 
     As lucicfg generates them upstream, with the builder's config under the
-    `$brave_tests_builder_config` recipe module's properties (upstream's
+    `$crux_tests_builder_config` recipe module's properties (upstream's
     `$build/chromium_tests_builder_config`), so that consumers learn what it
     builds and syncs for from here, never from its GN args.
     """
     properties = {
-        '$brave_tests_builder_config': {
+        '$crux_tests_builder_config': {
             'builder_config': {
                 'builder_db': {'entries': [_entry(builder)]},
                 'builder_ids': [_builder_id(builder)],
@@ -102,7 +102,7 @@ def _properties(builder) -> dict:
         },
         'builder_group': builder.builder_group,
     }
-    # Upstream's `$build/siso`, with the fields Brave's builders set.
+    # Upstream's `$build/siso`, with the fields Crux's builders set.
     siso = {
         key: value
         for key, value in (
@@ -112,7 +112,7 @@ def _properties(builder) -> dict:
         if value is not None
     }
     if siso:
-        properties['$brave_siso'] = siso
+        properties['$crux_siso'] = siso
     if builder.recipe:
         properties['recipe'] = builder.recipe
     return properties
@@ -131,7 +131,7 @@ def render(builder, gn_args_registry) -> dict[str, str]:
     if not builder.builder_group:
         raise ConfigError(
             'builder %r: builder_group must be set to use '
-            'brave_tests_builder_config' % builder.name
+            'crux_tests_builder_config' % builder.name
         )
     resolved = gn_args_registry.resolve(builder.name)
     check_builder_spec(builder, resolved['gn_args'])
@@ -297,7 +297,7 @@ class GeneratedBuilder:
 
         def find(properties: dict) -> Any:
             builder_config = properties.get(
-                '$brave_tests_builder_config', {}
+                '$crux_tests_builder_config', {}
             ).get('builder_config', {})
             for entry in builder_config.get('builder_db', {}).get(
                 'entries', ()
@@ -308,7 +308,7 @@ class GeneratedBuilder:
 
         def check(properties: dict) -> list[str]:
             builder_ids = (
-                properties.get('$brave_tests_builder_config', {})
+                properties.get('$crux_tests_builder_config', {})
                 .get('builder_config', {})
                 .get('builder_ids', ())
             )
@@ -342,12 +342,12 @@ class GeneratedBuilder:
                 for field in ('custom_deps', 'custom_vars')
                 if not isinstance(gclient_config.get(field), dict)
             )
-            siso = properties.get('$brave_siso', {})
+            siso = properties.get('$crux_siso', {})
             if not isinstance(siso, dict):
-                problems.append('"$brave_siso" is not an object')
+                problems.append('"$crux_siso" is not an object')
             else:
                 problems.extend(
-                    '"$brave_siso.%s" is not a positive integer' % field
+                    '"$crux_siso.%s" is not a positive integer' % field
                     for field, value in sorted(siso.items())
                     if field not in ('remote_jobs', 'reapi_priority')
                     or not isinstance(value, int)

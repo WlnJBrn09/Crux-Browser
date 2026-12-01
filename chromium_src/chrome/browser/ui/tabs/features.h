@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_TABS_FEATURES_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_TABS_FEATURES_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_TABS_FEATURES_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_TABS_FEATURES_H_
 
 #include <chrome/browser/ui/tabs/features.h>  // IWYU pragma: export
 
@@ -15,22 +15,22 @@ namespace tabs {
 #if BUILDFLAG(IS_LINUX)
 // This flag controls the behavior of browser_default::kScrollEventChangesTab,
 // which is true only when it's Linux.
-BASE_DECLARE_FEATURE(kBraveChangeActiveTabOnScrollEvent);
+BASE_DECLARE_FEATURE(kCruxChangeActiveTabOnScrollEvent);
 #endif  // BUILDFLAG(IS_LINUX)
 
-BASE_DECLARE_FEATURE(kBraveSharedPinnedTabs);
+BASE_DECLARE_FEATURE(kCruxSharedPinnedTabs);
 
-BASE_DECLARE_FEATURE(kBraveHorizontalTabsUpdate);
+BASE_DECLARE_FEATURE(kCruxHorizontalTabsUpdate);
 
-BASE_DECLARE_FEATURE(kBraveVerticalTabScrollBar);
+BASE_DECLARE_FEATURE(kCruxVerticalTabScrollBar);
 
-BASE_DECLARE_FEATURE(kBraveVerticalTabHideCompletely);
+BASE_DECLARE_FEATURE(kCruxVerticalTabHideCompletely);
 
-BASE_DECLARE_FEATURE(kBraveTreeTab);
+BASE_DECLARE_FEATURE(kCruxTreeTab);
 
-BASE_DECLARE_FEATURE(kBraveScrollableTabStrip);
+BASE_DECLARE_FEATURE(kCruxScrollableTabStrip);
 
-BASE_DECLARE_FEATURE(kBraveBringAllTabsToThisWindow);
+BASE_DECLARE_FEATURE(kCruxBringAllTabsToThisWindow);
 
 bool HorizontalTabsUpdateEnabled();
 
@@ -38,4 +38,4 @@ bool IsUpstreamVerticalTabsForceEnabled();
 
 }  // namespace tabs
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_TABS_FEATURES_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_TABS_FEATURES_H_

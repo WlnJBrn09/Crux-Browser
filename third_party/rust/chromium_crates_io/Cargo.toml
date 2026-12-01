@@ -20,8 +20,8 @@ speedreader-ffi = "0.1"
 skus-cxx = "0.1"
 json-cxx = "1"
 filecoin-cxx = "1"
-brave-news-cxx = "1"
-brave_wallet = "1"
+crux-news-cxx = "1"
+crux_wallet = "1"
 adblock-cxx = { version = "1" }
 constellation-cxx = "0.1"
 challenge-bypass-ristretto-cxx = "1"
@@ -65,16 +65,16 @@ package = "json-cxx"
 path = "../../../components/filecoin/rs"
 package = "filecoin-cxx"
 
-[patch.crates-io.brave-news-cxx_v1]
-path = "../../../components/brave_news/browser"
-package = "brave-news-cxx"
+[patch.crates-io.crux-news-cxx_v1]
+path = "../../../components/crux_news/browser"
+package = "crux-news-cxx"
 
-[patch.crates-io.brave_wallet_v1]
-path = "../../../components/brave_wallet/common"
-package = "brave_wallet"
+[patch.crates-io.crux_wallet_v1]
+path = "../../../components/crux_wallet/common"
+package = "crux_wallet"
 
 [patch.crates-io.adblock-cxx_v1]
-path = "../../../components/brave_shields/core/common/adblock/rs"
+path = "../../../components/crux_shields/core/common/adblock/rs"
 package = "adblock-cxx"
 
 [patch.crates-io.constellation-cxx_v0_1]
@@ -338,23 +338,23 @@ path = "../../../../third_party/rust/chromium_crates_io/vendor/windows-targets-v
 package = "windows-targets"
 
 [patch.crates-io.zcash_v1]
-path = "../../../components/brave_wallet/browser/zcash/rust"
+path = "../../../components/crux_wallet/browser/zcash/rust"
 package = "zcash"
 
 [patch.crates-io.zcash_protocol_v0_10]
-path = "../../../components/brave_wallet/browser/zcash/rust/librustzcash/src/components/zcash_protocol"
+path = "../../../components/crux_wallet/browser/zcash/rust/librustzcash/src/components/zcash_protocol"
 package = "zcash_protocol"
 
 [patch.crates-io.zcash_encoding_v0_4]
-path = "../../../components/brave_wallet/browser/zcash/rust/librustzcash/src/components/zcash_encoding"
+path = "../../../components/crux_wallet/browser/zcash/rust/librustzcash/src/components/zcash_encoding"
 package = "zcash_encoding"
 
 [patch.crates-io.zcash_primitives_v0_29]
-path = "../../../components/brave_wallet/browser/zcash/rust/librustzcash/src/zcash_primitives"
+path = "../../../components/crux_wallet/browser/zcash/rust/librustzcash/src/zcash_primitives"
 package = "zcash_primitives"
 
 [patch.crates-io.zcash_client_backend_v0_24]
-path = "../../../components/brave_wallet/browser/zcash/rust/librustzcash/src/zcash_client_backend"
+path = "../../../components/crux_wallet/browser/zcash/rust/librustzcash/src/zcash_client_backend"
 package = "zcash_client_backend"
 
 [patch.crates-io.zmij_v1]

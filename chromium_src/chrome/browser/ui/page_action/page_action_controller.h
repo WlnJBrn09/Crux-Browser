@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_PAGE_ACTION_PAGE_ACTION_CONTROLLER_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_PAGE_ACTION_PAGE_ACTION_CONTROLLER_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_PAGE_ACTION_PAGE_ACTION_CONTROLLER_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_PAGE_ACTION_PAGE_ACTION_CONTROLLER_H_
 
 namespace gfx {
 class Insets;
@@ -18,8 +18,8 @@ class PageActionControllerImpl;
 
 namespace page_actions {
 
-// Brave override of the upstream concrete page-action controller. Used by
-// PartitionedStoragePageActionController to drive Brave-specific page actions
+// Crux override of the upstream concrete page-action controller. Used by
+// PartitionedStoragePageActionController to drive Crux-specific page actions
 // (chip colors, label, height, triggerable event).
 class PageActionControllerImpl : public PageActionControllerImpl_ChromiumImpl {
  public:
@@ -49,4 +49,4 @@ class PageActionControllerImpl : public PageActionControllerImpl_ChromiumImpl {
 
 }  // namespace page_actions
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_PAGE_ACTION_PAGE_ACTION_CONTROLLER_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_PAGE_ACTION_PAGE_ACTION_CONTROLLER_H_

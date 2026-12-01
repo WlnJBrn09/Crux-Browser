@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/views/toolbar/screenshot_preview_dialog.h"
+#include "crux/browser/ui/views/toolbar/screenshot_preview_dialog.h"
 
 #include <memory>
 #include <utility>
@@ -11,7 +11,7 @@
 
 #include "base/containers/span.h"
 #include "base/functional/callback.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/browser/platform_util.h"
 #include "third_party/skia/include/core/SkBitmap.h"
 #include "ui/base/l10n/l10n_util.h"
@@ -71,7 +71,7 @@ class ScreenshotPreviewDialogDelegate : public views::DialogDelegate {
     SetOwnershipOfNewWidget(views::Widget::InitParams::CLIENT_OWNS_WIDGET);
     SetModalType(ui::mojom::ModalType::kWindow);
     SetTitle(
-        l10n_util::GetStringUTF16(IDS_BRAVE_SCREENSHOT_PREVIEW_DIALOG_TITLE));
+        l10n_util::GetStringUTF16(IDS_CRUX_SCREENSHOT_PREVIEW_DIALOG_TITLE));
     // Add both Download and Copy to clipboard buttons.
     // Download button is mapped to the OK button, Copy to clipboard is mapped
     // to the Cancel button.
@@ -79,10 +79,10 @@ class ScreenshotPreviewDialogDelegate : public views::DialogDelegate {
                static_cast<int>(ui::mojom::DialogButton::kCancel));
     SetButtonLabel(ui::mojom::DialogButton::kOk,
                    l10n_util::GetStringUTF16(
-                       IDS_BRAVE_SCREENSHOT_PREVIEW_DIALOG_DOWNLOAD_BUTTON));
+                       IDS_CRUX_SCREENSHOT_PREVIEW_DIALOG_DOWNLOAD_BUTTON));
     SetButtonLabel(ui::mojom::DialogButton::kCancel,
                    l10n_util::GetStringUTF16(
-                       IDS_BRAVE_SCREENSHOT_PREVIEW_DIALOG_COPY_BUTTON));
+                       IDS_CRUX_SCREENSHOT_PREVIEW_DIALOG_COPY_BUTTON));
     SetShowCloseButton(true);
 
     // Same content margins Chrome's own screenshot-captured bubble uses

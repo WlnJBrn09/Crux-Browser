@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/conversation_share_manager.h"
+#include "crux/components/ai_chat/core/browser/conversation_share_manager.h"
 
 #include <string>
 #include <utility>
@@ -13,11 +13,11 @@
 #include "base/json/json_writer.h"
 #include "base/strings/strcat.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/brave_service_keys/brave_service_key_utils.h"
-#include "brave/components/constants/brave_services_key.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/crux_service_keys/crux_service_key_utils.h"
+#include "crux/components/constants/crux_services_key.h"
 #include "net/http/http_request_headers.h"
 #include "net/http/http_status_code.h"
 #include "net/traffic_annotation/network_traffic_annotation.h"
@@ -35,7 +35,7 @@ net::NetworkTrafficAnnotationTag GetNetworkTrafficAnnotationTag() {
       semantics {
         sender: "AI Chat"
         description:
-          "Uploads an end-to-end encrypted AI Chat conversation to Brave's"
+          "Uploads an end-to-end encrypted AI Chat conversation to Crux's"
           "sharing service so the user can share a link to view it, or asks"
           "the service to delete a previously shared conversation. The"
           "service cannot read the conversation because the decryption key"
@@ -62,10 +62,10 @@ net::NetworkTrafficAnnotationTag GetNetworkTrafficAnnotationTag() {
 base::flat_map<std::string, std::string> MakeRequestHeaders(
     const GURL& api_url,
     const std::string& request_body) {
-  auto headers = GetBraveHeaders(std::nullopt);
-  const auto digest_header = brave_service_keys::GetDigestHeader(request_body);
+  auto headers = GetCruxHeaders(std::nullopt);
+  const auto digest_header = crux_service_keys::GetDigestHeader(request_body);
   headers.emplace(digest_header.first, digest_header.second);
-  auto auth_header = brave_service_keys::GetAuthorizationHeader(
+  auto auth_header = crux_service_keys::GetAuthorizationHeader(
       BUILDFLAG(SERVICE_KEY_AICHAT), headers, api_url,
       net::HttpRequestHeaders::kPostMethod, {"digest"});
   headers.emplace(auth_header.first, auth_header.second);

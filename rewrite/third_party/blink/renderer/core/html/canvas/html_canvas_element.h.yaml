@@ -7,9 +7,9 @@ blank_macros_for_ast_parsing: true
 
 substitutions:
   - description: |
-      Add Brave's synchronous toDataURL overloads.
+      Add Crux's synchronous toDataURL overloads.
 
-      Brave exposes toDataURL variants that take an explicit ScriptState so it
+      Crux exposes toDataURL variants that take an explicit ScriptState so it
       can be called off the main flow.
     add_to_public:
       class_name: HTMLCanvasElement
@@ -22,7 +22,7 @@ substitutions:
           return toDataURL(script_state, mime_type, ScriptValue(), exception_state);
         }
   - description: |
-      Hold the execution context used by Brave's farbling.
+      Hold the execution context used by Crux's farbling.
     regex:
       re_pattern: '( private:\n)'
       replace: |

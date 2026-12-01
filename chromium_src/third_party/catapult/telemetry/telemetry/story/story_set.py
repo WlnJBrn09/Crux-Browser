@@ -6,13 +6,13 @@
 import os
 from typing import Optional
 
-import brave_chromium_utils
+import crux_chromium_utils
 import override_utils
 
 from py_utils import cloud_storage
 
-with brave_chromium_utils.sys_path('//brave/tools/perf'):
-    from components.path_util import GetPageSetsDataPath, GetBraveDir
+with crux_chromium_utils.sys_path('//crux/tools/perf'):
+    from components.path_util import GetPageSetsDataPath, GetCruxDir
 
 _WPR_ARCHIVES_TO_REPLACE = [
     'system_health_desktop.json',
@@ -57,8 +57,8 @@ def __init__(
     else:
         if (
             cloud_storage_bucket != cloud_storage.PUBLIC_BUCKET
-            and not archive_path.startswith(GetBraveDir())
+            and not archive_path.startswith(GetCruxDir())
         ):
             raise RuntimeError(
-                f'No brave replacement for private WPR {archive_path}'
+                f'No crux replacement for private WPR {archive_path}'
             )

@@ -7,7 +7,7 @@ substitutions:
   - description: |
       Deny media access permission in the WebView.
 
-      Brave stubs CheckMediaAccessPermission to always return false.
+      Crux stubs CheckMediaAccessPermission to always return false.
     preempt_function_impl:
       function_name: AwWebContentsDelegate::CheckMediaAccessPermission
       code: |-

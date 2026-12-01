@@ -3,10 +3,10 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CONTENT_PUBLIC_BROWSER_CONTENT_BROWSER_CLIENT_H_
-#define BRAVE_CHROMIUM_SRC_CONTENT_PUBLIC_BROWSER_CONTENT_BROWSER_CLIENT_H_
+#ifndef CRUX_CHROMIUM_SRC_CONTENT_PUBLIC_BROWSER_CONTENT_BROWSER_CLIENT_H_
+#define CRUX_CHROMIUM_SRC_CONTENT_PUBLIC_BROWSER_CONTENT_BROWSER_CLIENT_H_
 
-#include "brave/components/brave_shields/core/common/shields_settings.mojom.h"
+#include "crux/components/crux_shields/core/common/shields_settings.mojom.h"
 #include "mojo/public/cpp/bindings/pending_remote.h"
 #include "third_party/blink/public/mojom/loader/referrer.mojom.h"
 
@@ -24,7 +24,7 @@ namespace url {
 class Origin;
 }  // namespace url
 
-// Brave-specific: allows the embedder to modify the referrer string
+// Crux-specific: allows the embedder to modify the referrer string
 // according to user preferences.
 // Allow the embedder to determine the user-agent according to user preferences.
 // Allow the embedder to control if access to privileged functions that could
@@ -39,8 +39,8 @@ class Origin;
                                             const GURL& url);                \
   virtual std::optional<base::UnguessableToken> GetEphemeralStorageToken(    \
       RenderFrameHost* render_frame_host, const url::Origin& origin);        \
-  virtual brave_shields::mojom::ShieldsSettingsPtr                           \
-  WorkerGetBraveShieldSettings(                                              \
+  virtual crux_shields::mojom::ShieldsSettingsPtr                           \
+  WorkerGetCruxShieldSettings(                                              \
       const GURL& url, BrowserContext* browser_context,                      \
       const StoragePartitionConfig* storage_partition_config);               \
   virtual std::optional<GURL> SanitizeURL(content::RenderFrameHost*,         \
@@ -57,4 +57,4 @@ class Origin;
 
 #undef SetBrowserStartupIsCompleteForTesting
 
-#endif  // BRAVE_CHROMIUM_SRC_CONTENT_PUBLIC_BROWSER_CONTENT_BROWSER_CLIENT_H_
+#endif  // CRUX_CHROMIUM_SRC_CONTENT_PUBLIC_BROWSER_CONTENT_BROWSER_CLIENT_H_

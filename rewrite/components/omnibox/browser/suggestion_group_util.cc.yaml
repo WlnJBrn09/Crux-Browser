@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Give the quick commands group its section and header.
 
-      Brave's commander provider puts its matches in GROUP_OTHER_NAVS, which
+      Crux's commander provider puts its matches in GROUP_OTHER_NAVS, which
       upstream files under the search section without a header.
     regex:
       re_pattern:
@@ -27,5 +27,5 @@ substitutions:
       Include what the substitutions above use
     add_include:
       header:
-        - brave/components/commander/common/buildflags/buildflags.h
-        - components/grit/brave_components_strings.h
+        - crux/components/commander/common/buildflags/buildflags.h
+        - components/grit/crux_components_strings.h

@@ -3,7 +3,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/speedreader/common/buildflags/buildflags.gni")
+import("//crux/components/speedreader/common/buildflags/buildflags.gni")
 import("//build/config/ui.gni")
 
 assert(enable_speedreader)
@@ -18,12 +18,12 @@ source_set("speedreader") {
   ]
 
   deps = [
-    "//brave/app:command_ids",
-    "//brave/browser/speedreader",
-    "//brave/browser/ui/speedreader",
-    "//brave/components/constants",
-    "//brave/components/resources:strings",
-    "//brave/components/vector_icons",
+    "//crux/app:command_ids",
+    "//crux/browser/speedreader",
+    "//crux/browser/ui/speedreader",
+    "//crux/components/constants",
+    "//crux/components/resources:strings",
+    "//crux/components/vector_icons",
     "//chrome/app:command_ids",
     "//chrome/app:generated_resources",
     "//chrome/browser/profiles:profile",
@@ -40,14 +40,14 @@ source_set("speedreader") {
 }
 
 source_set("bubble_impl") {
-  visibility = [ "//brave/browser:core" ]
+  visibility = [ "//crux/browser:core" ]
 
   sources = [ "speedreader_bubble.cc" ]
 
   deps = [
     ":speedreader",
-    "//brave/browser/ui/speedreader",
-    "//brave/browser/ui/views/frame/split_view",
+    "//crux/browser/ui/speedreader",
+    "//crux/browser/ui/views/frame/split_view",
     "//chrome/browser/ui/views/frame:browser_view_header",
     "//chrome/browser/ui/views/location_bar",
     "//ui/views",
@@ -55,15 +55,15 @@ source_set("bubble_impl") {
 }
 
 source_set("toolbars_impl") {
-  visibility = [ "//brave/browser:core" ]
+  visibility = [ "//crux/browser:core" ]
 
   sources = [ "reader_mode_toolbars.cc" ]
 
   deps = [
     ":speedreader",
     "//base",
-    "//brave/browser/ui/speedreader",
-    "//brave/browser/ui/views/frame/split_view",
+    "//crux/browser/ui/speedreader",
+    "//crux/browser/ui/views/frame/split_view",
     "//chrome/browser/ui/browser_window",
     "//chrome/browser/ui/tabs:tab_strip",
     "//chrome/browser/ui/views/frame:browser_view_header",

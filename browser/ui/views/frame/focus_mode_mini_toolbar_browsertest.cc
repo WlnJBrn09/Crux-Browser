@@ -8,11 +8,11 @@
 
 #include "base/test/run_until.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/ui/focus_mode/focus_mode_controller.h"
-#include "brave/browser/ui/focus_mode/focus_mode_features.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
-#include "brave/browser/ui/views/frame/focus_mode_title_bar_view.h"
-#include "brave/browser/ui/views/frame/split_view/brave_contents_container_outline.h"
+#include "crux/browser/ui/focus_mode/focus_mode_controller.h"
+#include "crux/browser/ui/focus_mode/focus_mode_features.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/browser/ui/views/frame/focus_mode_title_bar_view.h"
+#include "crux/browser/ui/views/frame/split_view/crux_contents_container_outline.h"
 #include "chrome/browser/ui/views/frame/browser_view.h"
 #include "chrome/browser/ui/views/frame/contents_container_view.h"
 #include "chrome/browser/ui/views/frame/multi_contents_view.h"
@@ -28,7 +28,7 @@
 #include "ui/views/controls/label.h"
 #include "ui/views/view_utils.h"
 
-// Tests the BraveBrowserView wiring that displays the active tab's domain in
+// Tests the CruxBrowserView wiring that displays the active tab's domain in
 // the mini toolbar while Focus Mode is enabled. The mini toolbar's own display
 // behavior is covered by the split view browser tests.
 class FocusModeMiniToolbarBrowserTestBase : public InProcessBrowserTest {
@@ -36,7 +36,7 @@ class FocusModeMiniToolbarBrowserTestBase : public InProcessBrowserTest {
   explicit FocusModeMiniToolbarBrowserTestBase(std::string_view url_display)
       : https_server_(net::EmbeddedTestServer::TYPE_HTTPS) {
     feature_list_.InitAndEnableFeatureWithParameters(
-        features::kBraveFocusMode,
+        features::kCruxFocusMode,
         {{"FocusModeUrlDisplay", std::string(url_display)}});
   }
 
@@ -55,8 +55,8 @@ class FocusModeMiniToolbarBrowserTestBase : public InProcessBrowserTest {
     ASSERT_TRUE(https_server_.Start());
   }
 
-  BraveBrowserView* browser_view() {
-    return BraveBrowserView::From(
+  CruxBrowserView* browser_view() {
+    return CruxBrowserView::From(
         BrowserView::GetBrowserViewForBrowser(browser()));
   }
 
@@ -70,8 +70,8 @@ class FocusModeMiniToolbarBrowserTestBase : public InProcessBrowserTest {
     return active_contents_container()->mini_toolbar();
   }
 
-  const BraveContentsContainerOutline* active_contents_outline() {
-    return views::AsViewClass<BraveContentsContainerOutline>(
+  const CruxContentsContainerOutline* active_contents_outline() {
+    return views::AsViewClass<CruxContentsContainerOutline>(
         active_contents_container()->contents_outline_view());
   }
 
@@ -130,7 +130,7 @@ IN_PROC_BROWSER_TEST_F(FocusModeMiniToolbarBrowserTest, MiniToolbarWiring) {
 
   // The contents aren't outlined with rounded corners off, but the toolbar is,
   // and outlining it costs the contents no room.
-  using OutlineStyle = BraveContentsContainerOutline::Style;
+  using OutlineStyle = CruxContentsContainerOutline::Style;
   EXPECT_EQ(OutlineStyle::kMiniToolbarOnly,
             active_contents_outline()->style_for_testing());
   EXPECT_TRUE(active_contents_outline()->GetVisible());

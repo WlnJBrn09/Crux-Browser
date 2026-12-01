@@ -7,8 +7,8 @@ import("//build/config/features.gni")
 
 source_set("renderer") {
   visibility = [
-    "//brave:child_dependencies",
-    "//brave/renderer/*",
+    "//crux:child_dependencies",
+    "//crux/renderer/*",
     "//chrome/renderer/*",
     "//components/content_settings/renderer/*",
   ]
@@ -22,12 +22,12 @@ source_set("renderer") {
 
   deps = [
     "//base",
-    "//brave/common:mojo_bindings",
-    "//brave/components/brave_shields/core/common",
-    "//brave/components/cosmetic_filters/common",
-    "//brave/components/cosmetic_filters/common:mojom",
-    "//brave/components/cosmetic_filters/resources/data:generated_resources",
-    "//brave/components/de_amp/common",
+    "//crux/common:mojo_bindings",
+    "//crux/components/crux_shields/core/common",
+    "//crux/components/cosmetic_filters/common",
+    "//crux/components/cosmetic_filters/common:mojom",
+    "//crux/components/cosmetic_filters/resources/data:generated_resources",
+    "//crux/components/de_amp/common",
     "//components/content_settings/renderer",
     "//content/public/renderer",
     "//gin",

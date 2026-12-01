@@ -30,7 +30,7 @@ substitutions:
       code: 'bool IsTabMuteIndicatorNotClickable() override;'
 
   - description: |-
-      Declare `ResetTabStyle`, so BraveTab can swap the tab style for
+      Declare `ResetTabStyle`, so CruxTab can swap the tab style for
       orientation changes.
     add_to_public:
       class_name: Tab
@@ -43,12 +43,12 @@ substitutions:
       class_name: Tab
       code: 'int GetTabHeight() const;'
 
-  - description: 'Let BraveTab and its test reach private members.'
+  - description: 'Let CruxTab and its test reach private members.'
     add_friend:
       class_name: Tab
       friend_type:
-        - class ::BraveTabTest
-        - class ::BraveTab
+        - class ::CruxTabTest
+        - class ::CruxTab
 
   - description: 'Make GetWidthOfLargestSelectableRegion virtual'
     make_virtual:

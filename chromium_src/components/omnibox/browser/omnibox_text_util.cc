@@ -12,11 +12,11 @@
 #endif
 
 namespace {
-void BraveAdjustTextForCopy(GURL* url) {
+void CruxAdjustTextForCopy(GURL* url) {
 #if !BUILDFLAG(IS_IOS)
   if (url->scheme() == content::kChromeUIScheme) {
     GURL::Replacements replacements;
-    replacements.SetSchemeStr(content::kBraveUIScheme);
+    replacements.SetSchemeStr(content::kCruxUIScheme);
     *url = url->ReplaceComponents(replacements);
   }
 #endif
@@ -24,8 +24,8 @@ void BraveAdjustTextForCopy(GURL* url) {
 
 }  // namespace
 
-#define BRAVE_ADJUST_TEXT_FOR_COPY BraveAdjustTextForCopy(url_from_text);
+#define CRUX_ADJUST_TEXT_FOR_COPY CruxAdjustTextForCopy(url_from_text);
 
 #include <components/omnibox/browser/omnibox_text_util.cc>
 
-#undef BRAVE_ADJUST_TEXT_FOR_COPY
+#undef CRUX_ADJUST_TEXT_FOR_COPY

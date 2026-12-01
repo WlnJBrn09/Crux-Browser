@@ -2,7 +2,7 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Base class for Brave recipe modules, plus the step placeholder protocol.
+"""Base class for Crux recipe modules, plus the step placeholder protocol.
 
 A deliberately tiny base class. Every recipe module exposes exactly one
 `RecipeApi` subclass (in its `api.py`). After constructing it, the engine attaches the

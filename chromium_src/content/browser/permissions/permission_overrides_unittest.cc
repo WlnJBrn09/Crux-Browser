@@ -8,15 +8,15 @@
 #include "third_party/blink/public/common/permissions/permission_utils.h"
 
 // Upstream hardcoded kPermissionsCount to be 40, which doesn't take into
-// account all Brave's permissions. This define is not great, but perhaps will
+// account all Crux's permissions. This define is not great, but perhaps will
 // hold. See
 // chromium_src/third_party/blink/public/common/permissions/permission_utils.h
-constexpr size_t kBraveExtraPermissionsCount =
+constexpr size_t kCruxExtraPermissionsCount =
     static_cast<size_t>(blink::PermissionType::NUM) -
-    static_cast<size_t>(blink::PermissionType::BRAVE_MIN_VALUE);
+    static_cast<size_t>(blink::PermissionType::CRUX_MIN_VALUE);
 #define SizeIs(VALUE)                                          \
   SizeIs(VALUE == kPermissionsCount                            \
-             ? kPermissionsCount + kBraveExtraPermissionsCount \
+             ? kPermissionsCount + kCruxExtraPermissionsCount \
              : VALUE)
 
 #include <content/browser/permissions/permission_overrides_unittest.cc>

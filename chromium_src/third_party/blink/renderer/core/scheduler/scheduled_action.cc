@@ -5,14 +5,14 @@
 
 #include "third_party/blink/renderer/core/scheduler/scheduled_action.h"
 
-#include "brave/components/brave_page_graph/common/buildflags.h"
-#include "brave/v8/include/v8-isolate-page-graph-utils.h"
+#include "crux/components/crux_page_graph/common/buildflags.h"
+#include "crux/v8/include/v8-isolate-page-graph-utils.h"
 #include "third_party/blink/renderer/core/probe/core_probes.h"
 #include "third_party/blink/renderer/core/script/classic_script.h"
 #include "third_party/blink/renderer/platform/loader/fetch/script_fetch_options.h"
 
-#define BRAVE_SCHEDULED_ACTION_STRING_HANDLER_CONSTRUCTOR               \
-  IF_BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH, {                               \
+#define CRUX_SCHEDULED_ACTION_STRING_HANDLER_CONSTRUCTOR               \
+  IF_BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH, {                               \
     if (!code_.empty() &&                                               \
         CoreProbeSink::HasAgentsGlobal(CoreProbeSink::kPageGraph)) {    \
       parent_script_id_ =                                               \
@@ -26,13 +26,13 @@
 #include <third_party/blink/renderer/core/scheduler/scheduled_action.cc>
 
 #undef ScriptFetchOptions
-#undef BRAVE_SCHEDULED_ACTION_STRING_HANDLER_CONSTRUCTOR
+#undef CRUX_SCHEDULED_ACTION_STRING_HANDLER_CONSTRUCTOR
 
 namespace blink {
 
 ScriptFetchOptions ScheduledAction::GetScriptFetchOptions() const {
   ScriptFetchOptions script_fetch_options;
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
   script_fetch_options.SetParentScriptId(parent_script_id_);
 #endif
   return script_fetch_options;

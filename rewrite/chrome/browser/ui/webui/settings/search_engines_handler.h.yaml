@@ -14,7 +14,7 @@ substitutions:
       class_name: SearchEnginesHandler
       method_name: CreateDictionaryForEngine
 
-  - description: 'Friend BraveSearchEnginesHandler'
+  - description: 'Friend CruxSearchEnginesHandler'
     add_friend:
       class_name: SearchEnginesHandler
-      friend_type: class BraveSearchEnginesHandler
+      friend_type: class CruxSearchEnginesHandler

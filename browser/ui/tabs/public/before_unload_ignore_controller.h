@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_TABS_PUBLIC_BEFORE_UNLOAD_IGNORE_CONTROLLER_H_
-#define BRAVE_BROWSER_UI_TABS_PUBLIC_BEFORE_UNLOAD_IGNORE_CONTROLLER_H_
+#ifndef CRUX_BROWSER_UI_TABS_PUBLIC_BEFORE_UNLOAD_IGNORE_CONTROLLER_H_
+#define CRUX_BROWSER_UI_TABS_PUBLIC_BEFORE_UNLOAD_IGNORE_CONTROLLER_H_
 
 #include "base/containers/flat_set.h"
 #include "chrome/browser/ui/tabs/tab_strip_model_observer.h"
@@ -48,4 +48,4 @@ class BeforeUnloadIgnoreController : public TabStripModelObserver {
       scoped_unowned_user_data_;
 };
 
-#endif  // BRAVE_BROWSER_UI_TABS_PUBLIC_BEFORE_UNLOAD_IGNORE_CONTROLLER_H_
+#endif  // CRUX_BROWSER_UI_TABS_PUBLIC_BEFORE_UNLOAD_IGNORE_CONTROLLER_H_

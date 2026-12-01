@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_PSST_PSST_LOG_RECEIVER_H_
-#define BRAVE_BROWSER_PSST_PSST_LOG_RECEIVER_H_
+#ifndef CRUX_BROWSER_PSST_PSST_LOG_RECEIVER_H_
+#define CRUX_BROWSER_PSST_PSST_LOG_RECEIVER_H_
 
 #include <cstddef>
 #include <optional>
@@ -12,7 +12,7 @@
 
 #include "base/memory/weak_ptr.h"
 #include "base/values.h"
-#include "brave/components/psst/core/common/psst_ui_common.mojom.h"
+#include "crux/components/psst/core/common/psst_ui_common.mojom.h"
 #include "content/public/browser/render_frame_host_receiver_set.h"
 #include "content/public/browser/web_contents_user_data.h"
 
@@ -56,4 +56,4 @@ class PsstLogReceiver : public content::WebContentsUserData<PsstLogReceiver>,
 
 }  // namespace psst
 
-#endif  // BRAVE_BROWSER_PSST_PSST_LOG_RECEIVER_H_
+#endif  // CRUX_BROWSER_PSST_PSST_LOG_RECEIVER_H_

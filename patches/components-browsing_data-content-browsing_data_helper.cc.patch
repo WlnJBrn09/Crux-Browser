@@ -1,15 +1,15 @@
 diff --git a/components/browsing_data/content/browsing_data_helper.cc b/components/browsing_data/content/browsing_data_helper.cc
-index 6e5d9b9a9d1091ae39bee080aafe183d02b3d587..2c632cbb99399bcadb9a0dba230e590387eb365e 100644
+index 6e5d9b9a9d1091ae39bee080aafe183d02b3d587..9566559598d55ea378906f7b779de458dd8fd4c0 100644
 --- a/components/browsing_data/content/browsing_data_helper.cc
 +++ b/components/browsing_data/content/browsing_data_helper.cc
-@@ -8,6 +8,7 @@
- #include <vector>
- 
- #include "base/strings/utf_string_conversions.h"
-+#include "brave/components/content_settings/core/browser/brave_content_settings_browsing_data_utils.h"
- #include "build/build_config.h"
- #include "components/content_settings/core/browser/content_settings_registry.h"
- #include "components/content_settings/core/browser/permission_settings_info.h"
+@@ -20,6 +20,7 @@
+ #include "components/site_isolation/pref_names.h"
+ #include "content/public/browser/browsing_data_filter_builder.h"
+ #include "content/public/browser/browsing_data_remover.h"
++#include "crux/components/content_settings/core/browser/crux_content_settings_browsing_data_utils.h"
+ #include "net/base/registry_controlled_domains/registry_controlled_domain.h"
+ #include "services/network/public/mojom/network_context.mojom.h"
+ #include "third_party/blink/public/public_buildflags.h"
 @@ -150,6 +151,7 @@ void RemoveEmbedderCookieData(
  void RemoveSiteSettingsData(const base::Time& delete_begin,
                              const base::Time& delete_end,
@@ -23,7 +23,7 @@ index 6e5d9b9a9d1091ae39bee080aafe183d02b3d587..2c632cbb99399bcadb9a0dba230e5903
        ContentSettingsType::SUSPICIOUS_SITE_WARNING_DATA, delete_begin,
        delete_end, HostContentSettingsMap::PatternSourcePredicate());
 +  }();
-+  BraveRemoveSiteSettingsData(delete_begin, delete_end,
++  CruxRemoveSiteSettingsData(delete_begin, delete_end,
 +                               host_content_settings_map);
  }
  

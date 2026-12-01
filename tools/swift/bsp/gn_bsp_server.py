@@ -15,7 +15,7 @@ the toolchain version, developed against Swift 6.3):
 https://github.com/swiftlang/sourcekit-lsp/blob/main/Contributor%20Documentation/BSP%20Extensions.md
 
 Log output goes to stderr, which the VS Code Swift extension shows in its
-"SourceKit Language Server" output channel. Set BRAVE_BSP_DEBUG=1 for verbose
+"SourceKit Language Server" output channel. Set CRUX_BSP_DEBUG=1 for verbose
 request logging.
 """
 
@@ -32,10 +32,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gn_swift_args  # pylint: disable=wrong-import-position
 
 BSP_VERSION = '2.2.0'
-SERVER_NAME = 'brave-gn-swift-build-server'
+SERVER_NAME = 'crux-gn-swift-build-server'
 SERVER_VERSION = '0.1.0'
 
-_DEBUG = bool(os.environ.get('BRAVE_BSP_DEBUG'))
+_DEBUG = bool(os.environ.get('CRUX_BSP_DEBUG'))
 
 
 def _log(message):
@@ -403,7 +403,7 @@ def main(argv):
         '--workspace-root',
         default=None,
         help='only advertise targets with sources under this '
-        'directory (default: the `brave` directory inside '
+        'directory (default: the `crux` directory inside '
         '--source-root). Pass --source-root to advertise every '
         'Swift target in the build.',
     )
@@ -414,7 +414,7 @@ def main(argv):
     workspace_root = (
         os.path.realpath(args.workspace_root)
         if args.workspace_root
-        else os.path.join(source_root, 'brave')
+        else os.path.join(source_root, 'crux')
     )
     BuildServer(source_root, out_dir, workspace_root).run()
     return 0

@@ -1,0 +1,905 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="ro">
+<translation id="1026101648481255140">Reia instalarea</translation>
+<translation id="7099479769133613710">Relansează pentru a actualiza sistemul de operare &amp;Crux</translation>
+<translation id="927927138331879799">Crux îți recomandă să examinezi această extensie</translation>
+<translation id="5980195582422109325">Când un site îți solicită să preîncarci în mod privat linkurile pe pagină, Crux folosește serverele Crux. Astfel, identitatea ta este ascunsă pentru site-ul preîncărcat, dar Crux află ce site-uri se preîncarcă.</translation>
+<translation id="1065672644894730302">Preferințele dvs. nu pot fi citite. Este posibil ca unele funcții să nu fie disponibile, iar modificările aduse preferințelor nu vor fi salvate.</translation>
+<translation id="4372385308332345686">Părintele tău a dezactivat opțiunea Permisiuni pentru site-uri, aplicații și extensii în Crux</translation>
+<translation id="3385591666211264678">Crux are nevoie de acces la rețeaua locală pentru a descoperi și a folosi dispozitivele din apropiere</translation>
+<translation id="8748788836467712276">Pentru a căuta o anumită funcție sau extensie Crux, introdu comanda rapidă respectivă în bara de adrese, urmată de tasta de pe tastatură selectată</translation>
+<translation id="6425875260927927303">Afișează căutarea cu Crux în bara de sistem și activează comanda rapidă de la tastatură</translation>
+<translation id="7400119398225202793">Crux vrea să îți exporte parolele. Pentru a permite asta, introdu parola pentru Windows.</translation>
+<translation id="112640046208448578">Identifică lucruri sau locuri și copiază sau tradu text. Când folosești Căutarea de imagini, se trimite la server o captură de ecran a paginii. <ph name="LEARN_MORE"/></translation>
+<translation id="1760820139517580881">Crux este browserul prestabilit</translation>
+<translation id="445496925778466439">Ca să verifici dacă parolele sunt protejate împotriva încălcării securității datelor și a altor probleme de securitate, <ph name="BEGIN_LINK"/>conectează-te la Crux<ph name="END_LINK"/>.</translation>
+<translation id="2902908574161502420">Butonul Panoul lateral Căutare Crux din bara de instrumente are o pictogramă nouă. Dă clic pe el pentru a pune întrebări în timp ce navighezi cu panoul lateral Căutare Crux.</translation>
+<translation id="3414942400265732842">Dă clic pe meniul Crux</translation>
+<translation id="3265387852639842086">Închide panoul lateral Căutare Crux</translation>
+<translation id="1157985233335035034">Limbi recente</translation>
+<translation id="1184145431117212167">Instalarea nu a reușit, deoarece versiunea ta de Windows nu este acceptată.</translation>
+<translation id="8534939204224039801">Despre Crux</translation>
+<translation id="7300211300641425187">Primește alerte de urmărire a prețurilor cu Crux pe telefon</translation>
+<translation id="1203500561924088507">Mulțumim pentru instalare. Înainte să folosești <ph name="BUNDLE_NAME"/> trebuie să repornești browserul.</translation>
+<translation id="1232234696885483911">Când deschizi Căutarea de imagini, titlul paginii, adresa URL și conținutul, inclusiv PDF-urile, vor fi trimise automat la server. <ph name="LEARN_MORE"/></translation>
+<translation id="4991721305460656589">După ce te conectezi, poți folosi parolele și alte date din Contul Crux în Crux. Pentru a modifica această setare, accesează Contul tău în Crux.</translation>
+<translation id="583633806828413086">Afișează Gemini în Crux în bara de meniu Mac</translation>
+<translation id="2890989142882076585">Pentru a selecta o parte a ecranului în Gemini în Crux, folosește comanda rapidă de la tastatură.</translation>
+<translation id="8535395645476766992">Cât timp fila a fost inactivă, memoria a fost eliberată pentru a menține viteza ridicată a browserului Crux. Poți alege ca acest site să nu fie mereu inactiv.</translation>
+<translation id="3238084502904934065">Crux a blocat descărcarea, deoarece fișierul este periculos</translation>
+<translation id="2662867211795143819">Când te conectezi la Servicii Crux, cum ar fi Gmail sau YouTube, cu <ph name="USER_EMAIL"/>, te poți conecta automat la Crux cu același cont</translation>
+<translation id="2361010885606704231">Instalează Crux pe telefon</translation>
+<translation id="1290883685122687410">Eroare de configurare: <ph name="METAINSTALLER_EXIT_CODE"/>. <ph name="WINDOWS_ERROR"/></translation>
+<translation id="5715584999096051551">Configurează noul profil Crux</translation>
+<translation id="736016619417394618">Încearcă cu Gemini în Crux</translation>
+<translation id="5790373257610503221">Crux are nevoie de acces la Bluetooth pentru a explora 
+ Dispozitive Bluetooth. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK"/></translation>
+<translation id="6502647272235385305">Conectează-te la Crux pe telefon</translation>
+<translation id="1330562121671411446">Identifică limba</translation>
+<translation id="1594861192456330921">Șterge și datele din Crux (<ph name="URL"/>)</translation>
+<translation id="1345251407431278948">S-a fixat! Poți să accesezi din nou Căutarea de imagini folosind noul buton din bara de instrumente</translation>
+<translation id="1383876407941801731">Caută</translation>
+<translation id="146602677552717416">Folosește aplicația Crux pentru a continua navigarea din mers</translation>
+<translation id="141901961143729572">Spune-ți părerea</translation>
+<translation id="5198974252529555570">Poți să redeschizi Căutarea Crux în panoul lateral pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="3999893175265527611">Pentru a permite accesul la fereastră, permite înregistrarea ecranului pentru Crux din Setări de sistem.</translation>
+<translation id="9205485849822107840">Poți să redeschizi Căutarea Crux în Crux pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="1586284627848250203">Primește ajutor pentru Crux for Testing</translation>
+<translation id="8525943359399335114">Pentru a accesa informațiile salvate și alte date de pe <ph name="DEVICE"/>, conectează-te la Crux</translation>
+<translation id="1497802159252041924">Eroare la instalare: <ph name="INSTALL_ERROR"/></translation>
+<translation id="1518627427551567882">Această pagină este protejată</translation>
+<translation id="5128994504786722809">Distribuie o filă Crux</translation>
+<translation id="8434734357425638777">Redeschide Căutarea Crux în Crux</translation>
+<translation id="4913931860675793775">Conectează-te la Crux</translation>
+<translation id="1547469039832541117">Încheie activitatea evidențiată.</translation>
+<translation id="2715794585281207974">Fixează Crux</translation>
+<translation id="5353876266893708293">Instrumentele de siguranță din Crux</translation>
+<translation id="7025819286984175903">Crux dorește să șteargă datele din Managerul de parole. Introdu parola Windows pentru a permite acest lucru.</translation>
+<translation id="4070997918496081439">Beneficiază de tot ce este mai bun la Crux cu aplicația Crux pe telefon</translation>
+<translation id="8586355657552235185">Examinează cele mai importante opțiuni de confidențialitate și de securitate din Crux</translation>
+<translation id="1640672724030957280">Se descarcă…</translation>
+<translation id="1648201623125974721">Pictogramă nouă, aceeași comandă rapidă: dă clic pentru a pune întrebări în timp ce navighezi cu Activități contextuale.</translation>
+<translation id="1665602916345474427">Te-ai conectat ca <ph name="USER_NAME"/>, <ph name="USER_EMAIL"/>, utilizatoare / utilizator cu abonament. Deschide meniul contului.</translation>
+<translation id="1627699991702262702">Poți folosi Crux oricând dai clic pe linkuri în mesaje, documente și alte aplicații. Va fi fixat și în bara de activități.</translation>
+<translation id="1709772298389099340">Oferă privilegii de nivel superior pentru <ph name="BROWSER_NAME"/>.</translation>
+<translation id="9208990226412016608">În curând, Crux va șterge datele de navigare</translation>
+<translation id="3899800932266388812">Crux va încerca să facă upgrade navigărilor la HTTPS</translation>
+<translation id="6353867001966266354">Datele Crux au fost șterse</translation>
+<translation id="3615960358336436637">Crux va reporni în <ph name="REMAINING_TIME"/></translation>
+<translation id="7892315911322540346">Când protocolul HTTPS nu este disponibil, Crux va folosi o conexiune nesecurizată fără să te avertizeze</translation>
+<translation id="6867246956836366047">Poți să redeschizi panoul Căutare Crux pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="1751162872657063370">Permiteți Crux să ruleze în fundal</translation>
+<translation id="3530000375586828097">Dă clic pe <ph name="BEGIN_BOLD"/>Da<ph name="END_BOLD"/> în notificarea Windows ca să fixezi Crux în bara de activități pentru acces rapid.</translation>
+<translation id="1119037129382418653">Reinstalați Crux</translation>
+<translation id="250518149224028031">Crux încearcă să <ph name="AUTHENTICATION_PURPOSE"/></translation>
+<translation id="2933280644695628708"><ph name="EXISTING_USER"/> s-a conectat deja. Pentru a separa navigarea, conectează-te la Crux în propriul profil ca <ph name="USER_EMAIL_ADDRESS"/>. În plus, vei putea accesa extensiile și alte date de pe <ph name="DEVICE"/>.</translation>
+<translation id="348627807205706918">Data viitoare când deschizi Crux pe <ph name="DEVICE_TYPE"/>, vei vedea o solicitare de a folosi Managerul de parole Crux.</translation>
+<translation id="1838374766361614909">Șterge căutarea</translation>
+<translation id="268406316847336049">Pentru a șterge datele de navigare doar de pe acest dispozitiv, dar nu și din Contul Crux, <ph name="BEGIN_LINK"/>deconectează-te de la Crux<ph name="END_LINK"/>.</translation>
+<translation id="9001503574808234091">Descarcă Crux pe telefon pentru a deschide sau a crea grupuri de file noi din mers.</translation>
+<translation id="1560128069653260930">Îți poți gestiona Conturile Crux la care te-ai conectat. Conturile tale Crux sunt folosite pentru browserul Crux, pentru Magazinul Play, pentru Gmail și pentru multe altele. Dacă vrei să adaugi un cont pentru altcineva, de exemplu, pentru un membru al familiei, adaugă noua persoană pe <ph name="DEVICE_TYPE"/>. <ph name="LINK_BEGIN"/>Află mai multe<ph name="LINK_END"/></translation>
+<translation id="1862852878885210965">Caută folosind Căutarea de imagini</translation>
+<translation id="5143455082214363805"><ph name="EXISTING_USER"/> s-a conectat deja. Pentru a separa navigarea, conectează-te la Crux în propriul profil ca <ph name="USER_EMAIL_ADDRESS"/>. În plus, vei putea accesa marcajele și alte date de pe <ph name="DEVICE"/>.</translation>
+<translation id="1880677175115548835">Selectează text</translation>
+<translation id="1455573410507840697">Vă conectați cu un cont gestionat și îi permiteți administratorului acestuia controlul asupra profilului dvs. Crux. Datele Crux, cum ar fi aplicațiile, marcajele, istoricul, parolele și alte setări vor fi asociate definitiv cu <ph name="USER_NAME"/>. Veți putea să ștergeți aceste date prin intermediul Tabloului de bord pentru Conturi Crux, însă nu veți putea să asociați aceste date cu alt cont. Aveți opțiunea de a crea un profil nou, pentru a păstra separat datele Crux existente. <ph name="LEARN_MORE"/></translation>
+<translation id="1216581668748007287">Crux economisește energia bateriei limitând activitatea de fundal și efectele vizuale, cum ar fi derularea lină și ratele de cadre video. <ph name="BEGIN_LINK"/>Află mai multe despre Economisirea energiei<ph name="END_LINK"/></translation>
+<translation id="1248002810312450202">Crux Updater Service</translation>
+<translation id="1285218227993861876">Dacă dezactivezi, te poți conecta la site-uri Crux ca Gmail fără a te conecta la Crux</translation>
+<translation id="5409527476169217363">Crux nu mai răspunde. Îl reporniți acum?</translation>
+<translation id="2309208960324789675">Organizația ta, <ph name="MANAGER"/>, îți solicită să te conectezi la Crux</translation>
+<translation id="4035053306113201399">Pentru a se aplica actualizarea, sistemul de operare Crux trebuie să fie repornit.</translation>
+<translation id="1767440167834058283">Crux a blocat descărcarea, deoarece tipul de fișier nu este descărcat frecvent și ar putea fi periculos</translation>
+<translation id="1953553007165777902">Se descarcă… Timp rămas: <ph name="MINUTE"/> minute</translation>
+<translation id="7940165840954128122">Crux nu poate determina sau seta browserul prestabilit</translation>
+<translation id="197326043290947695">Navigare inteligentă cu Căutarea de imagini</translation>
+<translation id="8984968463096262381">Află de ce Crux blochează unele fișiere și se deschide într-o filă nouă</translation>
+<translation id="1201268939872274810">Menține software-ul Crux actualizat. Dacă serviciul este dezactivat sau oprit, software-ul Crux nu va fi actualizat, ceea ce înseamnă că vulnerabilitățile de securitate care pot apărea nu pot fi remediate și este posibil ca unele funcții să nu fie disponibile. Serviciul se dezinstalează singur când nu este folosit de software-ul Crux.</translation>
+<translation id="1131901124965381205">Astfel, se va șterge un element de pe acest dispozitiv. Pentru a recupera datele mai târziu, conectează-te la Crux ca <ph name="USER_EMAIL"/>.</translation>
+<translation id="2018879682492276940">Nu s-a instalat. Încearcă din nou.</translation>
+<translation id="2039417478970545937">Setări.</translation>
+<translation id="7141531920531861026">Alege dacă se include istoricul Crux pentru experiențe mai personalizate în serviciile Crux</translation>
+<translation id="6449918911334528839">Încorporat în Crux pentru a te ajuta să creezi, să salvezi și să completezi automat parole puternice. Adaugă comanda rapidă pentru acces ușor.</translation>
+<translation id="6449015369770364079">Succes! Acum poți să pui cu ușurință întrebări în timp ce navighezi cu Căutarea Crux în Crux</translation>
+<translation id="7920176500909212498">Dă clic pe butonul Personalizează Crux din pagina Filă nouă pentru a-i oferi browserului Crux un nou aspect</translation>
+<translation id="7525876399994471785">Crux a blocat descărcarea, deoarece fișierul este înșelător și poate face modificări neașteptate pe dispozitiv</translation>
+<translation id="5481389795708589304">Vei vedea o solicitare de a încerca <ph name="FEATURE_NAME"/> data viitoare când deschizi Crux iOS.</translation>
+<translation id="473888036594410710">Parolele și alte date Crux pe care le-ai salvat în Contul Crux se vor elimina de pe acest dispozitiv. Pentru a le folosi din nou în Crux, conectează-te din nou.</translation>
+<translation id="4788895489207835036">{COUNT,plural, =1{Organizația ta șterge automat datele de navigare când Crux nu este folosit timp de un minut. Aici pot fi incluse istoricul, completările automate și descărcările. Filele vor rămâne deschise.}few{Organizația ta șterge automat datele de navigare când Crux nu este folosit timp de # minute. Aici pot fi incluse istoricul, completările automate și descărcările. Filele vor rămâne deschise.}other{Organizația ta șterge automat datele de navigare când Crux nu este folosit timp de # de minute. Aici pot fi incluse istoricul, completările automate și descărcările. Filele vor rămâne deschise.}}</translation>
+<translation id="2125838419757773031">Selectează regiunea ecranului pentru căutare</translation>
+<translation id="2126108037660393668">Fișierul descărcat nu a putut fi verificat.</translation>
+<translation id="2135919691573380097">Raportează acest site</translation>
+<translation id="2137162749895930932">Închide ecranul de traducere</translation>
+<translation id="2147218225094845757">Ascunde panoul lateral</translation>
+<translation id="7828649152847867638">Crux a blocat descărcarea, deoarece site-ul nu folosește o conexiune securizată și este posibil ca fișierul să fi fost modificat</translation>
+<translation id="2170098639895543546">Selectează orice din pagină</translation>
+<translation id="8526687273774240300">Personalizează Crux</translation>
+<translation id="2174917724755363426">Instalarea nu este finalizată. Sigur anulezi?</translation>
+<translation id="8745514854244955877">Crux – conectare la rețea – <ph name="PAGE_TITLE"/></translation>
+<translation id="2190166659037789668">Eroare de verificare a actualizării: <ph name="UPDATE_CHECK_ERROR"/>.</translation>
+<translation id="2058539073923004395">Elimină contul din Crux</translation>
+<translation id="5124014242129553531">Folosește aplicația Crux pentru a profita din mers de cele mai bune instrumente de cumpărături</translation>
+<translation id="7683580941289807852">Izolează Crux de alte aplicații</translation>
+<translation id="991520664944821609">Protejează-te mai bine în mișcare cu Navigarea sigură îmbunătățită în Crux pentru iOS</translation>
+<translation id="8194830051394644462">Site periculos. Crux a eliminat notificările.</translation>
+<translation id="2236949375853147973">Activitatea mea</translation>
+<translation id="1050993057058922651">Pentru a accesa adresele și alte date pe toate dispozitivele, conectează-te la Crux. Adresa se va salva în Contul Crux după ce te conectezi.</translation>
+<translation id="639917227331413963">Dacă permiteți accesul la un computer, familia și prietenii pot să navigheze separat și să configureze Crux cum doresc.</translation>
+<translation id="8479578150654408768">Abilități în Crux</translation>
+<translation id="3957193239365607923">Pictogramă nouă, aceeași comandă rapidă: dă clic pentru a pune întrebări în timp ce navighezi cu panoul lateral Căutare Crux.</translation>
+<translation id="2283803047247799269">Caută această filă cu Căutarea de imagini</translation>
+<translation id="1452742358726234974">{NUM_TABS,plural, =1{Crux recomandă să întrerupi fila care încetinește browserul}few{Crux recomandă să întrerupi filele care încetinesc browserul}other{Crux recomandă să întrerupi filele care încetinesc browserul}}</translation>
+<translation id="2307973900865360088">Păstrează în bara de andocare</translation>
+<translation id="8445025938927273153">Verifică adresele URL folosind o listă de site-uri nesigure, stocată în Crux. Dacă un site încearcă să îți fure parola sau descarci un fișier dăunător, Crux poate să trimită adresele URL, inclusiv fragmente din conținutul paginilor, către funcția Navigare sigură.</translation>
+<translation id="2356070529366658676">Întreabă-mă</translation>
+<translation id="2359808026110333948">Continuă</translation>
+<translation id="5551441575447887369">Extensia <ph name="EXTENSION_NAME"/> solicită să te conectezi la Crux</translation>
+<translation id="7017760840808989683">Dezactivează rularea Crux în fundal pentru aplicații</translation>
+<translation id="5560275872593577730">Pentru a folosi această extensie ca <ph name="USER_EMAIL_ADDRESS"/>, conectează-te la Crux.</translation>
+<translation id="8418845734693287262">Sistemul de operare Crux nu a putut sincroniza datele, deoarece detaliile de conectare pentru contul tău nu sunt actualizate.</translation>
+<translation id="1454203666046098566">{NUM_DEVICES,plural, =0{Un dispozitiv HID a fost accesat de una sau mai multe extensii Crux}=1{Un dispozitiv HID este accesat de una sau mai multe extensii Crux}few{# dispozitive HID sunt accesate de una sau mai multe extensii Crux}other{# de dispozitive HID sunt accesate de una sau mai multe extensii Crux}}</translation>
+<translation id="5358055741821248072">Crux are nevoie de acces la cameră și microfon pentru acest site</translation>
+<translation id="2403703063067034158">Eroare la pornire: se execută o altă instanță de configurare. Încearcă din nou mai târziu.</translation>
+<translation id="2148189937049403814">Deschide linkuri în Crux din orice aplicație și menține browserul accesibil în bara de activități</translation>
+<translation id="4478328282907520251">Dă clic pe butonul Rezumă pentru a trimite acest document la Gemini în Crux pentru a obține o prezentare generală rapidă și a pune întrebări suplimentare</translation>
+<translation id="4520929165224957894">Cu <ph name="BEGIN_LINK"/>instrumentele din Crux<ph name="END_LINK"/>, navighezi în siguranță și deții controlul</translation>
+<translation id="305593660807554515"><ph name="EXISTING_USER"/> s-a conectat deja. Pentru a separa navigarea, conectează-te la Crux în propriul profil ca <ph name="USER_EMAIL_ADDRESS"/>. În plus, vei putea accesa parolele și alte date pe toate dispozitivele.</translation>
+<translation id="2451727308784734061">Folosește comanda rapidă pentru a accesa rapid Managerul de parole. Poți muta comanda rapidă pe ecranul de pornire sau în lansatorul de aplicații al computerului.</translation>
+<translation id="1322390572792825407">Crux se va închide în curând</translation>
+<translation id="7341994085022883011">În Crux</translation>
+<translation id="2485422356828889247">Dezinstalează</translation>
+<translation id="2513154137948333830">Este necesară repornirea: <ph name="INSTALL_SUCCESS"/></translation>
+<translation id="5308436255297782190">Închide Modul AI în Căutarea Crux</translation>
+<translation id="2542968102051442371">Selectează text cu Căutarea de imagini</translation>
+<translation id="3367488914497607980">Crux încearcă să înlocuiască parolele existente. Introdu parola Windows pentru a permite acest lucru.</translation>
+<translation id="3524656599967475733">Pentru a descărca fișiere, Crux necesită acces la stocare</translation>
+<translation id="2171359500332477151">Crux Helper</translation>
+<translation id="2575822587468774919">Selectează orice vrei să cauți cu Căutarea de imagini</translation>
+<translation id="6133542355644462109">Pentru a accesa parolele și alte date pe toate dispozitivele, conectează-te la Crux</translation>
+<translation id="3189341608284719785">Scanează codul QR cu telefonul pentru a descărca Crux și a te conecta la Contul Crux.</translation>
+<translation id="7441631547240836546">pentru a căuta cu Crux.</translation>
+<translation id="6456255590788862355">Continuă să folosești Crux</translation>
+<translation id="259935314519650377">Programul de instalare descărcat nu a putut fi stocat în memoria cache. Eroare: <ph name="UNPACK_CACHING_ERROR_CODE"/>.</translation>
+<translation id="2620436844016719705">Sistem</translation>
+<translation id="6489655421054968610">Organizația ta poate să vadă și să gestioneze datele de navigare, cum ar fi marcajele, istoricul și parolele. Nu poate să vadă datele de navigare din alte profiluri Crux</translation>
+<translation id="980562076367129982">Confirmă-ți identitatea pentru a folosi și a salva datele Crux în contul <ph name="ACCOUNT_EMAIL"/></translation>
+<translation id="8795295856160564522">Porniți Crux</translation>
+<translation id="4471360640856508188">S-a produs o eroare de sistem de operare în timpul instalării. Descărcați din nou Crux.</translation>
+<translation id="8271565744764285555">Dacă permiți accesul la un dispozitiv, familia și prietenii pot să navigheze separat și să configureze Crux cum doresc</translation>
+<translation id="3332209137177252855">Acces ușor pentru a folosi Gemini în Crux pe dispozitiv, chiar dacă Crux este minimizat.</translation>
+<translation id="7641306502162236145">Fila Crux</translation>
+<translation id="4922712046367820050">Pentru un plus de securitate, Crux îți va cripta datele.</translation>
+<translation id="4648330730660170538">Pentru a elimina Contul Crux din Crux, deconectează-te</translation>
+<translation id="7306704962573169586">Pentru a accesa parolele, marcajele și alte date pe toate dispozitivele, conectează-te la Crux</translation>
+<translation id="2738871930057338499">Nu se poate realiza conexiunea la internet. HTTP Eroare 403 – Acces interzis. Verifică-ți configurația de proxy.</translation>
+<translation id="2753623023919742414">Dă clic pentru a căuta</translation>
+<translation id="5740699165914946030">Setează Crux ca vizualizator PDF prestabilit</translation>
+<translation id="6218447240216658612">Această extensie conține programe malware și este nesigură. Elimin-o din Crux ca să nu mai poată vedea și modifica datele tale de pe site-urile pe care le accesezi, inclusiv informațiile cu caracter personal.</translation>
+<translation id="2799223571221894425">Repornește</translation>
+<translation id="3695808650223478669">Crux</translation>
+<translation id="2816462166102338036">Caută acest videoclip cu Căutarea de imagini</translation>
+<translation id="3591113011420806127">Descoperă produse cu camera foto, urmărește scăderile de prețuri și multe altele din mers cu Crux pe iOS.</translation>
+<translation id="2841525013647267359">Tradu din</translation>
+<translation id="2846251086934905009">Eroare la instalare: programul de instalare nu a finalizat procesul. Instalarea a fost anulată.</translation>
+<translation id="4583183132984202974">Elimină din Crux...</translation>
+<translation id="8410999452410389454">Te protejează în Crux și poate fi folosită pentru a spori securitatea în alte aplicații Crux dacă te-ai conectat.</translation>
+<translation id="3375133062582363701">Redeschide panoul Căutare Crux</translation>
+<translation id="2885378588091291677">Manager de activități</translation>
+<translation id="5211799346079266037">Despre &amp;Crux</translation>
+<translation id="2915996080311180594">Repornește mai târziu</translation>
+<translation id="2551180210001344611">Datele tale sunt criptate cu expresia de acces. Introdu-o pentru a folosi și a salva datele Crux în Contul Crux.</translation>
+<translation id="2945997411976714835">Eroare la instalare: procesul programului de instalare nu a început.</translation>
+<translation id="167824898462562495">Conectează-te mai rapid la site-uri folosind parolele salvate pentru Crux pe iOS</translation>
+<translation id="5600035177477326622">Organizația ta gestionează Crux</translation>
+<translation id="59599643231544112">Crux este actualizat</translation>
+<translation id="7796822041135088351">Dacă un site încearcă să îți fure parola sau descarci un fișier dăunător, Crux poate să trimită adresele URL, inclusiv fragmente din conținutul paginilor, către funcția Navigare sigură</translation>
+<translation id="6889180742624160068">Pentru a fi mai în siguranță online cu alegerile părintelui, conectează-te la Crux</translation>
+<translation id="6138189077591365612">Protejează memoria Crux de alte aplicații de pe computer.</translation>
+<translation id="3003694935412297923">Toate activitățile</translation>
+<translation id="993580330843095861">{count,plural, =1{Crux trebuie să-ți verifice identitatea pentru ca unele date să poată fi salvate în Contul Crux și folosite pe toate dispozitivele. Dacă te deconectezi acum, aceste date (un articol) vor fi șterse.}few{Crux trebuie să-ți verifice identitatea pentru ca unele date să poată fi salvate în Contul Crux și folosite pe toate dispozitivele. Dacă te deconectezi acum, aceste date ({count} articole) vor fi șterse.}other{Crux trebuie să-ți verifice identitatea pentru ca unele date să poată fi salvate în Contul Crux și folosite pe toate dispozitivele. Dacă te deconectezi acum, aceste date ({count} de articole) vor fi șterse.}}</translation>
+<translation id="7717996104160374490">Deschide <ph name="URL"/> într-o filă nouă în Crux.</translation>
+<translation id="373832968303675599">Inovațiile AI, cum ar fi abilitățile, sunt salvate în Contul Crux și gestionate separat de sincronizarea Crux</translation>
+<translation id="5380047216699102562">Pentru a accesa extensiile și alte date pe toate dispozitivele, conectează-te la Crux</translation>
+<translation id="2664933721506421282">Se adaugă la Crux...</translation>
+<translation id="232214647395863915">Căutarea Crux în Crux</translation>
+<translation id="966868307697604491">Poți să fixezi Căutarea Crux în Crux pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="3038232873781883849">Se așteaptă instalarea…</translation>
+<translation id="3045032126857188731">Limba traducerii: <ph name="LANGUAGE"/></translation>
+<translation id="3047590466164881923">Închide dialogul de feedback</translation>
+<translation id="391815094724656224"><ph name="EXISTING_USER"/> s-a conectat deja. Pentru a separa navigarea, conectează-te la Crux în propriul profil ca <ph name="USER_EMAIL_ADDRESS"/>. În plus, vei putea accesa lista de lecturi și alte date de pe <ph name="DEVICE"/>.</translation>
+<translation id="7757513553806090001">Alte profiluri Crux</translation>
+<translation id="5678131229092643974">Extensiile sunt suplimente cu care poți personaliza Crux. De la organizare la simplificarea activităților de zi cu zi, extensiile te ajută să adaptezi browserul Crux.</translation>
+<translation id="1517627564649467754">Contribuie la îmbunătățirea proiectului Crux trimițând la Crux rapoarte de blocare și <ph name="UMA_LINK"/></translation>
+<translation id="2078676975209162028">Folosește aplicația Crux pentru a profita de siguranța oferită de Crux din mers</translation>
+<translation id="7386761096117965592">{NUM_DEVICES,plural, =0{Un dispozitiv USB a fost accesat de una sau mai multe extensii Crux}=1{Un dispozitiv USB este accesat de una sau mai multe extensii Crux}few{# dispozitive USB sunt accesate de una sau mai multe extensii Crux}other{# de dispozitive USB sunt accesate de una sau mai multe extensii Crux}}</translation>
+<translation id="2594387043720805724">Pentru a accesa lista de lecturi și alte date de pe <ph name="DEVICE"/>, conectează-te la Crux</translation>
+<translation id="161132629419422341">Istoricul Crux</translation>
+<translation id="7908125255404584455">Programul de instalare nu a putut decomprima arhiva. Descărcați din nou Crux.</translation>
+<translation id="310459126943037700">Nu s-au putut încheia sarcinile.</translation>
+<translation id="3104828284009500087">Caută orice în pagină</translation>
+<translation id="1777797743693049053">Păstrează parolele, marcajele și istoricul perfect sincronizate pe toate dispozitivele. Accesează cu ușurință funcțiile pe care le cunoști și apreciezi actualizând browserul prestabilit la Crux.</translation>
+<translation id="3970520279612730932">Crux utilizează microfonul.</translation>
+<translation id="3130333203120345554">Căutare nouă</translation>
+<translation id="3137969841538672700">Trage pentru a căuta</translation>
+<translation id="8481292952897395075">Această filă folosește resurse suplimentare. Pentru a îmbunătăți performanța, permite-i browserului Crux să le dezactiveze.</translation>
+<translation id="4278501913446407811">Pentru a permite accesul la ecran, permite înregistrarea ecranului pentru Crux din Setări de sistem</translation>
+<translation id="434202585453265842">Reporniți Crux</translation>
+<translation id="3161522574479303604">Toate limbile</translation>
+<translation id="431327951874696590">Personalizează noul profil Crux</translation>
+<translation id="6805130163072523189">Poți să conversezi în continuare prin chat cu Modul AI fără să schimbi filele. Pentru a începe, conectează-te la Crux. În plus, vei putea accesa parolele și multe altele pe toate dispozitivele.</translation>
+<translation id="850504547505473772">Pentru a elimina Contul Crux din Crux, deconectează-te de la Crux din pagina Setări</translation>
+<translation id="2833768605743526035">Ulterior, Crux te poate întreba dacă vrei să folosești informațiile salvate pentru a completa automat formulare</translation>
+<translation id="5670739032490426361">Crux nu poate citi și scrie în directorul propriu de date:
+
+<ph name="USER_DATA_DIRECTORY"/></translation>
+<translation id="46975843245684662">Folosește instrumentele tale Crux AI preferate din mers cu Crux pe iOS.</translation>
+<translation id="4067058561402485229">Pentru a accesa extensiile și alte date de pe <ph name="DEVICE"/>, conectează-te la Crux</translation>
+<translation id="3319784577457299224">{COUNT,plural, =1{Este disponibilă o nouă actualizare pentru Crux, iar aceasta va fi aplicată după ce îl relansezi. Fereastra izolată nu se va mai deschide.}few{Este disponibilă o nouă actualizare pentru Crux, iar aceasta va fi aplicată după ce îl relansezi. Cele # ferestre izolate nu se vor mai deschide.}other{Este disponibilă o nouă actualizare pentru Crux, iar aceasta va fi aplicată după ce îl relansezi. Cele # de ferestre izolate nu se vor mai deschide.}}</translation>
+<translation id="3286538390144397061">Repornește acum</translation>
+<translation id="4516295550397314406">Lipsesc chei pentru API-ul Crux. Unele funcționalități Crux vor fi dezactivate.</translation>
+<translation id="3254237758114170901">Rulați în continuare aplicații de fundal când Crux este închis</translation>
+<translation id="104253372935328588">Crux te va avertiza înainte de a încărca un site folosind o conexiune nesecurizată</translation>
+<translation id="9040650175336818180">Dacă te-ai conectat la Crux, când închizi toate ferestrele Crux fără să te deconectezi de la Contul Crux, te vei deconecta de pe majoritatea site-urilor. Pentru ca site-urile să te rețină, <ph name="SETTINGS_LINK"/>.</translation>
+<translation id="3352986031709923790">colțul din dreapta sus al zonei de căutare: dreapta <ph name="RIGHT"/> %, sus <ph name="TOP"/> %</translation>
+<translation id="3414944819218470250">Datele Crux din cont</translation>
+<translation id="3066589242556252716">Folosește-ți parolele cu Crux pe telefon</translation>
+<translation id="2645435784669275700">Sistemul de operare Crux</translation>
+<translation id="3048079990618405094">Schimbi la profilul Crux existent?</translation>
+<translation id="3412460710772753638">În Managerul de parole, pe acest dispozitiv</translation>
+<translation id="1642172973209944145">Pentru a accesa marcajele și alte date de pe <ph name="DEVICE"/>, conectează-te la Crux</translation>
+<translation id="3438772217992559640">Caută în această filă cu Căutarea de imagini</translation>
+<translation id="9125156964140304685">Extinde Navigarea sigură îmbunătățită cu Crux pe telefon</translation>
+<translation id="1560885264468818825">Se personalizează Crux...</translation>
+<translation id="1354320359722955517">Astfel, se vor șterge <ph name="ITEMS_COUNT"/> elemente de pe acest dispozitiv. Pentru a recupera datele mai târziu, conectează-te la Crux ca <ph name="USER_EMAIL"/>.</translation>
+<translation id="6041277479134153068"><ph name="SHORTCUT"/> poate comuta între profilurile Crux</translation>
+<translation id="2431522662625621653">Închideți toate ferestrele Crux și încercați din nou.</translation>
+<translation id="6403615519546797192">Pentru a permite accesul la fereastră, permite înregistrarea ecranului pentru Crux din Setări de sistem</translation>
+<translation id="4490708147410176552"><ph name="EXISTING_USER"/> s-a conectat deja.  Pentru a separa navigarea, conectează-te la Crux în propriul profil ca <ph name="USER_EMAIL_ADDRESS"/>.</translation>
+<translation id="6984642917831330000">Cod QR pentru descărcarea browserului Crux pe dispozitive mobile</translation>
+<translation id="6743320394667206268">Memento: cele mai bune funcții de siguranță de la Crux la îndemână</translation>
+<translation id="3994220597489812708">Pentru a permite accesul la ecran, permite înregistrarea ecranului pentru Crux din Setări de sistem.</translation>
+<translation id="3597003331831379823">Nu s-a putut rula configurarea cu privilegii de nivel superior. <ph name="METAINSTALLER_ERROR"/></translation>
+<translation id="8359955320646838889">Conectează-te la Crux</translation>
+<translation id="4715861697868215075">Datele de navigare ale acestei persoane vor fi șterse de pe dispozitiv. Pentru a recupera datele, conectează-te la Crux ca <ph name="USER_EMAIL"/>.</translation>
+<translation id="3667616615096815454">Nu se poate instala. Aplicația nu este cunoscută de server.</translation>
+<translation id="4600326105718788911">Folosește <ph name="BEGIN_LINK"/>propria expresie de acces<ph name="END_LINK"/> pentru a cripta toate datele Crux din Contul Crux. Metodele de plată și adresele din Google Pay nu vor fi criptate. Istoricul de navigare din Crux nu se va sincroniza.</translation>
+<translation id="1807774211756215222">Deschide linkul într-o &amp;filă Crux nouă</translation>
+<translation id="6820675497586540848">Conectează Crux și alte servicii Crux pentru personalizare și alte scopuri</translation>
+<translation id="3729187154190517324">Aprofundează căutarea adăugând mai multe file, fișiere și instrumente folosind butonul Adaugă o filă și altele.</translation>
+<translation id="6223591157147483346">Gestionează profilurile Crux</translation>
+<translation id="6301174601881454686">Află de ce Crux blochează unele descărcări</translation>
+<translation id="5072698698062057607">Crux te va anunța dacă trebuie să examinezi ceva</translation>
+<translation id="7855252214530369675">Crux preîncarcă paginile pe care este posibil să le accesezi, astfel încât să se încarce mai rapid când le accesezi</translation>
+<translation id="3810973564298564668">Gestionează</translation>
+<translation id="63179432559608555">Ca să folosești parolele salvate, urmează codul QR, descarcă browserul Crux pentru iOS și conectează-te la Contul Crux.</translation>
+<translation id="3846683726093018685">**Rezumă:** într-o propoziție cu mai puțin de 30 de cuvinte, descrie subiectul principal și scopul conținutului din captura de ecran.
+
+          **Sugerează întrebări:** generează o listă cu marcatori cu 3 – 5 întrebări care dau de gândit pe care un utilizator le-ar putea pune pentru a înțelege mai bine captura de ecran. Aceste întrebări trebuie să includă cel puțin una care să se refere în mod specific la un obiect vizual, la designul sau plasarea acestuia.</translation>
+<translation id="8967150101841516525"><ph name="PAGE_TITLE"/> - Crux</translation>
+<translation id="5320794032659389130">Pentru a accesa marcajele și alte date pe toate dispozitivele, conectează-te la Crux</translation>
+<translation id="1667951082362971938">{COUNT,plural, =1{Administratorul solicită să relansezi Crux pentru a aplica această actualizare. Fereastra izolată nu se va mai deschide.}few{Administratorul solicită să relansezi Crux pentru a aplica această actualizare. Cele # ferestre izolate nu se vor mai deschide.}other{Administratorul solicită să relansezi Crux pentru a aplica această actualizare. Cele # de ferestre izolate nu se vor mai deschide.}}</translation>
+<translation id="3885770153807205175">Selector de limbă</translation>
+<translation id="8169475317844505997">Personalizează și controlează Crux. Ceva are nevoie de atenția ta – dă clic pentru detalii.</translation>
+<translation id="5861011223535678721">Dați clic pe numele dvs. pentru a deschide Crux și a începe să navigați.</translation>
+<translation id="3892148308691398805">Copiază textul</translation>
+<translation id="6134532442918922764"><ph name="EXISTING_USER"/> s-a conectat deja la acest profil Crux. Ca să separi navigarea, poți crea propriul profil în Crux.</translation>
+<translation id="3941890832296813527">Eroare la instalare: numele de fișier al programului de instalare nu este valid sau acceptat.</translation>
+<translation id="5768034643400638618">Crux încearcă să copieze parolele. Pentru a permite acest lucru, introdu parola pentru Windows.</translation>
+<translation id="7801218800734016978">Pentru a accesa informațiile salvate și altele pe toate dispozitivele, conectează-te la Crux</translation>
+<translation id="2287021792442739546">Parolele, metodele de plată și adresele pe care le-ai salvat în Contul Crux vor fi eliminate de pe acest dispozitiv. Pentru a le folosi din nou în Crux, conectează-te din nou.</translation>
+<translation id="395904275706073188">Paginile protejate nu pot fi citite. Încearcă altă pagină.</translation>
+<translation id="4448148763028855088">Află cum te protejează Crux</translation>
+<translation id="3967822245660637423">Descărcare finalizată</translation>
+<translation id="3504721278676316571">Când introduci text în bara de adrese sau în caseta de căutare, Crux trimite ceea ce introduci către instrumentele de căutare, AI și de agent ale organizației tale pentru a primi sugestii.</translation>
+<translation id="1311808042904310985">Despre Crux for Testing</translation>
+<translation id="1401412536352561978">Folosind butonul Căutare Crux în Crux din bara de instrumente, poți să redeschizi Căutarea Crux în Crux pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="1152920704813762236">Despre sistemul de operare Crux</translation>
+<translation id="4016217212818346953">Rămâi în siguranță cu Managerul de parole</translation>
+<translation id="3703994572283698466">Sistemul de operare Crux este posibil datorită unui <ph name="BEGIN_LINK_CROS_OSS"/>software open source<ph name="END_LINK_CROS_OSS"/> suplimentar, la fel cum este și <ph name="BEGIN_LINK_LINUX_OSS"/>mediul de dezvoltare Linux<ph name="END_LINK_LINUX_OSS"/>.</translation>
+<translation id="4022972681110646219">Tradu ecranul</translation>
+<translation id="4023601594785368013">Limba originală: <ph name="LANGUAGE"/></translation>
+<translation id="5014350008636338555">Deschide linkuri în Crux din orice aplicație. În plus, pentru acces ușor, browserul se fixează în bara de activități.</translation>
+<translation id="5619393652349840200">Contribuie la îmbunătățirea browserului Crux raportând <ph name="BEGIN_LINK"/>setările actuale<ph name="END_LINK"/></translation>
+<translation id="4050175100176540509">În cea mai recentă versiune sunt disponibile îmbunătățiri de securitate și funcții noi importante.</translation>
+<translation id="4055805654398742145">M&amp;anager de parole</translation>
+<translation id="8592803269024809347">{COUNT,plural, =1{Organizația ta închide automat Crux dacă nu este folosit timp de un minut. Datele de navigare sunt șterse. Aici pot fi incluse istoricul, completările automate și descărcările.}few{Organizația ta închide automat Crux dacă nu este folosit timp de # minute. Datele de navigare sunt șterse. Aici pot fi incluse istoricul, completările automate și descărcările.}other{Organizația ta închide automat Crux dacă nu este folosit timp de # de minute. Datele de navigare sunt șterse. Aici pot fi incluse istoricul, completările automate și descărcările.}}</translation>
+<translation id="8780029207299835130">Accesează pagina Despre Crux</translation>
+<translation id="7484694363661689410">Personalizează Crux pentru a-i oferi browserului un aspect nou.</translation>
+<translation id="6742718046535588735">P&amp;ersonalizează Crux</translation>
+<translation id="4148957013307229264">Se instalează...</translation>
+<translation id="7863103288916628669">Actualizează Crux ca să rămâi în siguranță</translation>
+<translation id="4658486203392098459"><ph name="PAGE_TITLE"/> – conectare la rețea – Crux</translation>
+<translation id="673762737245031041"><ph name="EXISTING_USER"/> s-a conectat deja. Pentru a separa navigarea, conectează-te la Crux în propriul profil ca <ph name="USER_EMAIL_ADDRESS"/>. În plus, vei putea accesa lista de lecturi și alte date de pe toate dispozitivele.</translation>
+<translation id="8737702162874008010">Descoperă aplicații, jocuri, extensii și teme extraordinare pentru Crux.</translation>
+<translation id="7159041739481537654">Pentru a accesa această extensie și altele pe toate computerele, conectează-te la Crux</translation>
+<translation id="8899635562565389308">Pentru a fi mai în siguranță online cu alegerile părintelui tău, treci la profilul Crux în care te-ai conectat deja ca <ph name="USER_EMAIL_ADDRESS"/></translation>
+<translation id="4222932583846282852">Se anulează…</translation>
+<translation id="4224210481850767180">Instalarea a fost anulată.</translation>
+<translation id="7140718403556599607">Vă conectați datele Crux cu acest cont?</translation>
+<translation id="5533346104457801443">Te avertizează cu privire la site-uri periculoase, chiar și cele pe care Crux nu le cunoștea înainte, analizând mai multe date din site-uri decât Protecția standard. Poți alege să omiți avertismentele din Crux.</translation>
+<translation id="3229344665738114895">Deconectează-te de la Crux</translation>
+<translation id="3801453027443093777">Obține ajutor privind Crux</translation>
+<translation id="4275788652681621337">Închide panoul lateral</translation>
+<translation id="4281844954008187215">Condiții de furnizare a serviciilor</translation>
+<translation id="8451052931615825296">Instalarea a eșuat din cauza unei erori necunoscute. Dacă Crux rulează în acest moment, închideți-l și încercați din nou.</translation>
+<translation id="4808681675780095308">Exportă parolele din Crux</translation>
+<translation id="4304713468139749426">Manager de parole</translation>
+<translation id="4334241893986177674">Caută în această captură de ecran</translation>
+<translation id="3273779147445499462">Lansează Crux când pornește Windows</translation>
+<translation id="4400772909124543403">Nu este disponibilă nicio actualizare</translation>
+<translation id="9183662282810237335">Ieși din Crux oricum?</translation>
+<translation id="4413205837991854510">Afișează întotdeauna comanda rapidă pentru Căutarea de imagini</translation>
+<translation id="4065288863231444640">Permite Crux să ruleze în fundal</translation>
+<translation id="7600529344256374830">{NUM_EXTENSIONS,plural, =1{Crux recomandă să o elimini. <ph name="BEGIN_LINK"/>Află mai multe despre extensiile acceptate<ph name="END_LINK"/>}few{Crux recomandă să le elimini. <ph name="BEGIN_LINK"/>Află mai multe despre extensiile acceptate<ph name="END_LINK"/>}other{Crux recomandă să le elimini. <ph name="BEGIN_LINK"/>Află mai multe despre extensiile acceptate<ph name="END_LINK"/>}}</translation>
+<translation id="8760150460969153956">Personalizați și controlați Crux</translation>
+<translation id="4427306783828095590">Protecția îmbunătățită face mai multe pentru blocarea phishingului și a programelor malware</translation>
+<translation id="4434353761996769206">Eroare în programul de instalare: <ph name="INSTALLER_ERROR"/></translation>
+<translation id="2256351986673547713"><ph name="MANAGER"/> gestionează Crux</translation>
+<translation id="3579012341787637143">Adaugă un profil Crux</translation>
+<translation id="6786534271003695094">Despre Crux for Testing</translation>
+<translation id="3554849519063364190">Pentru a folosi și a salva datele Crux în Contul Crux, introdu expresia de acces</translation>
+<translation id="4493028449971051158">Eroare la pornire: rulează programul de instalare ca administrator.</translation>
+<translation id="4501471624619070934">Instalarea nu a reușit deoarece accesul este restricționat în această țară.</translation>
+<translation id="733107613827806553">Poți să fixezi Căutarea Crux în panoul lateral pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="261385861314431340">Extensia nu a publicat practici de confidențialitate, cum ar fi modul în care colectează și folosește date. Crux recomandă să o elimini.</translation>
+<translation id="7084397798469173252">Bun venit la Crux; fereastră de browser nouă deschisă</translation>
+<translation id="5743415084812330205">Crux are nevoie de permisiune pentru a mapa împrejurimile și a-ți urmări mâinile</translation>
+<translation id="1892781889393497589">Te-ai conectat deja ca <ph name="USER_EMAIL_ADDRESS"/> în alt profil Crux</translation>
+<translation id="5614598246307024318">Crux preîncarcă paginile, astfel încât navigarea și căutarea să fie mai rapide. <ph name="BEGIN_LINK"/>Află mai multe despre preîncărcarea paginilor<ph name="END_LINK"/></translation>
+<translation id="4549180975214802957">Îmbunătățește siguranța online pentru toată lumea raportând un site pe care îl consideri dăunător.</translation>
+<translation id="4294475383973673714">Crux a blocat descărcarea, deoarece ai dezactivat Navigarea sigură, iar fișierul nu poate fi confirmat</translation>
+<translation id="762086818498823563">Încearcă Google Lens cu Crux pe telefon</translation>
+<translation id="4594305310729380060">Către Managerul de parole, pe acest dispozitiv</translation>
+<translation id="6693731840905688231">Aplicații Crux</translation>
+<translation id="4598116752460667024">Caută orice proces din listă.</translation>
+<translation id="4970880042055371251">Versiunea sistemului de operare Crux</translation>
+<translation id="7156185260756779430">Aproape actualizat! Repornește Crux pentru a finaliza actualizarea.</translation>
+<translation id="7564654918609894893">Accelerează site-urile cu motorul V8 din Crux, dar reduce ușor rezistența Crux la atacuri</translation>
+<translation id="7960968658810899127">Deschide Căutarea cu Crux</translation>
+<translation id="6085682450731197648">Profil Crux</translation>
+<translation id="7900932638069870211">Dacă trimiți rapoarte privind folosirea Crux, acestea includ adresele URL pe care le accesezi</translation>
+<translation id="4673710618874938871">Te-ai conectat ca <ph name="USER_NAME"/>, utilizatoare / utilizator cu abonament. Deschide meniul contului.</translation>
+<translation id="3131908831710482135">Profilul pare să fie utilizat de alt proces Crux (<ph name="PROCESS_ID"/>), pe alt computer (<ph name="HOST_NAME"/>). Crux a blocat profilul pentru a nu se deteriora. Dacă știi sigur că profilul nu este utilizat de alte procese, poți să îl deblochezi și să relansezi Crux.</translation>
+<translation id="4680828127924988555">Anulează instalarea</translation>
+<translation id="1264605440274694308">Unele date Crux nu au fost salvate încă în Contul Crux. Așteaptă câteva minute înainte să te deconectezi. Dacă te deconectezi acum, aceste date vor fi șterse.</translation>
+<translation id="1223697995374373215">După ce te conectezi, poți folosi parolele și alte date din Contul Crux în Crux. <ph name="SHORTCUT"/> îți poate modifica setările pentru serviciile Crux.</translation>
+<translation id="1077090907886397196">Un alt utilizator s-a conectat anterior la Crux pe acest computer ca <ph name="ACCOUNT_EMAIL_LAST"/>. Creează un nou utilizator Crux pentru a-ți păstra separat datele.</translation>
+<translation id="4724676981607797757">Nu s-a instalat, din cauza unei erori de protocol neacceptat.</translation>
+<translation id="3746773853260047211">Ieși din Crux oricum?</translation>
+<translation id="1064905553558350316">Tocmai a fost aplicată o actualizare de securitate specială pentru Crux. Repornește acum, iar filele vor fi restabilite.</translation>
+<translation id="7385271578499995389">Nu ai accesat recent site-ul. Crux a eliminat <ph name="PERMISSION_1"/>, <ph name="PERMISSION_2"/> și încă <ph name="COUNT"/>.</translation>
+<translation id="1249664627508476154">Dacă Gemini în Crux este deschis, panoul lateral rămâne deschis când creezi file noi</translation>
+<translation id="4934686761106429845">Folosește același verificator ortografic folosit în Căutarea Crux. Textul pe care îl introduci în browser este trimis la Crux. Poți schimba acest comportament în setări.</translation>
+<translation id="5316926366668617296">Închide Căutarea Crux în Crux</translation>
+<translation id="2899369907387169108">Folosește Crux fără un cont</translation>
+<translation id="4839733921943823254">Fixează comanda rapidă</translation>
+<translation id="8086736333941913409">Regula de intrare pentru Crux pentru a permite traficul mDNS.</translation>
+<translation id="711601904575862069">Relansează pentru a actualiza &amp;Crux</translation>
+<translation id="4918086044614829423">Acceptă</translation>
+<translation id="4918844574251943176">Imaginea a fost copiată</translation>
+<translation id="290724999473567595">Pentru a accesa lista de lecturi și alte date pe toate dispozitivele, conectează-te la Crux</translation>
+<translation id="8473169063268598207">Crux este în modul fundal.</translation>
+<translation id="8935861979358652612">Dă clic pentru a închide dialogul de conectare la Crux</translation>
+<translation id="7988620186753787349">Cu ajutorul profilurilor Crux, poți separa toate informațiile din Crux. Creează profiluri pentru prieteni și familie sau pentru muncă și timp liber.</translation>
+<translation id="1637728288331654388">Invitații pot folosi Crux fără a lăsa nicio urmă.</translation>
+<translation id="844471735881341044">Contul tău în Crux</translation>
+<translation id="2458024341132918387">Adăugați-vă la Crux</translation>
+<translation id="2033688757301422080">Modul AI în Căutarea Crux</translation>
+<translation id="504699503110800016">Deschide meniul suplimentar</translation>
+<translation id="3068851867162685246">Accesează toate preferatele tale de la Crux cu Crux pe <ph name="DEVICE_TYPE"/></translation>
+<translation id="2995025030822668865">Căutarea Crux în panoul lateral</translation>
+<translation id="531846716219601928">Crux are nevoie de permisiune pentru a-ți urmări mâinile</translation>
+<translation id="392175957233023127">Nu ai accesat recent site-ul. Crux a eliminat <ph name="PERMISSION_1"/>, <ph name="PERMISSION_2"/>, <ph name="PERMISSION_3"/>.</translation>
+<translation id="7373252076476584049">Conectează-te la Crux</translation>
+<translation id="5174969993834422967">De obicei blochezi notificările. Ca să-i permiți acestui site să-ți trimită notificări, dă clic pe pictograma de notificare din colțul din dreapta al barei de locație.</translation>
+<translation id="5174983315706567306">Nu există suficient spațiu pe disc.</translation>
+<translation id="5856718322655582374">Este necesară reautentificarea în contul Crux</translation>
+<translation id="1151892567110270678">Reia activitatea de unde ai rămas cu Crux pe iOS.</translation>
+<translation id="8909022048239210083">Deconectează-te de la Crux</translation>
+<translation id="5234764350956374838">Închide</translation>
+<translation id="5794875214606949095">Poți să fixezi panoul lateral Căutare Crux pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="2173410094692067091">Descarcă aplicația Crux pentru a salva parole din mers</translation>
+<translation id="7049118251997629884">Pentru a aplica modificările, relansează Crux</translation>
+<translation id="5286907366254680517">Detectat</translation>
+<translation id="6733664389109213679">Descarcă browserul Crux.</translation>
+<translation id="5744850874246079398">Caută cu Crux</translation>
+<translation id="3931272093795955945">Crux Updater Internal Service</translation>
+<translation id="6079876718488407546">Folosește-le împreună cu alte funcții Gemini în Crux</translation>
+<translation id="5346389065299425353">Aprofundează căutarea adăugând mai multe file, fișiere și instrumente</translation>
+<translation id="8217567834150562001">Obține o prezentare generală rapidă a acestui document și pune întrebări cu Gemini în Crux</translation>
+<translation id="5107594889109377840">Crux a găsit câteva recomandări privind siguranța pe care să le examinezi</translation>
+<translation id="4091450636786731519">Alte profiluri Crux</translation>
+<translation id="1599069719518507429">ChromeOS nu a putut salva datele Crux în Contul Crux, deoarece detaliile de conectare pentru cont nu sunt actualizate</translation>
+<translation id="5627558010396622071">Vă conectați cu un cont gestionat și îi permiteți administratorului acestuia controlul asupra profilului dvs. Crux. Datele Crux, cum ar fi aplicațiile, marcajele, istoricul, parolele și alte setări vor fi asociate definitiv cu <ph name="USER_NAME"/>. Veți putea să ștergeți aceste date prin intermediul Tabloului de bord pentru Conturi Crux, însă nu veți putea să asociați aceste date cu alt cont. <ph name="LEARN_MORE"/></translation>
+<translation id="5368118228313795342">Cod suplimentar: <ph name="EXTRA_CODE"/>.</translation>
+<translation id="6581945942379649550">Pentru a beneficia de personalizare, include Crux în Activitatea de pe web și din aplicații</translation>
+<translation id="8095300464301457075">Deschide căutarea cu Crux</translation>
+<translation id="5015399889841079397">Află de ce Crux blochează unele fișiere</translation>
+<translation id="6606588265281163803">Crux se actualizează (<ph name="PROGRESS_PERCENT"/>)</translation>
+<translation id="9152197892188131522"><ph name="EXISTING_USER"/> s-a conectat deja. Pentru a separa navigarea, conectează-te la Crux în propriul profil ca <ph name="USER_EMAIL_ADDRESS"/>. În plus, vei putea accesa extensiile și alte date de pe toate dispozitivele.</translation>
+<translation id="2733131751314903191">Permite conectarea la Crux</translation>
+<translation id="5886267760260165836">Eliminați din Crux</translation>
+<translation id="2959974995686282411">Reduce performanța, dar face Crux mai rezistent la atacuri</translation>
+<translation id="6460610273975817655">Setați Crux ca browser prestabilit</translation>
+<translation id="8438230723705905800"><ph name="PAGE_TITLE"/> – Crux Beta</translation>
+<translation id="604223321106006231">{NUM_TABS,plural, =1{Crux recomandă să întrerupi fila care încetinește browserul}few{Crux recomandă să întrerupi filele care încetinesc browserul}other{Crux recomandă să întrerupi filele care încetinesc browserul}}</translation>
+<translation id="4945245438748940550">Este posibil ca Crux să nu funcționeze corespunzător, deoarece nu mai este acceptat pe această versiune Linux</translation>
+<translation id="6319119918127949032">Crux a blocat descărcarea deoarece fișierul poate dăuna conturilor tale personale și din rețelele sociale</translation>
+<translation id="4569358597181864422">Închide panoul Căutare Crux</translation>
+<translation id="1491554273210180094">Așteaptă până când Crux instalează cele mai recente actualizări de sistem.</translation>
+<translation id="1656660512552209571">Crux încearcă să modifice parolele. Pentru a permite acest lucru, introdu parola pentru Windows.</translation>
+<translation id="6542545316856400979">Lucrează fără întreruperi cu aplicațiile preferate, cum ar fi Google Drive și YouTube, din mers, cu Crux.</translation>
+<translation id="5524890928877629608">colțul din stânga sus al zonei de căutare: stânga <ph name="LEFT"/> %, sus <ph name="TOP"/> %</translation>
+<translation id="6431903785105489916">Deschide fișierele PDF în Crux</translation>
+<translation id="5536164441519929134">Întreabă<ph name="LINE_BREAK"/>despre această filă</translation>
+<translation id="2953787118390010158">Din motive de securitate, Crux dezactivează optimizarea JavaScript când accesezi un site pentru prima dată.
+
+Dacă această pagină nu funcționează conform așteptărilor, încearcă să permiți optimizarea.</translation>
+<translation id="7074160267408082133">Afișează Gemini în Crux în bara de meniu Mac și activează comanda rapidă de la tastatură</translation>
+<translation id="6681396493116899313"><ph name="EXISTING_USER"/> s-a conectat deja. Pentru a separa navigarea, conectează-te la Crux în propriul profil ca <ph name="USER_EMAIL_ADDRESS"/>. În plus, vei putea accesa informațiile salvate și alte date de pe <ph name="DEVICE"/>.</translation>
+<translation id="5579324208890605088">Eroare la pornire: rulează programul de instalare ca utilizator obișnuit, nu ca administrator.</translation>
+<translation id="5742148514980276317">Folosește Crux în mod prestabilit și fixează-l</translation>
+<translation id="2067403701471125384">{COUNT,plural, =1{Administratorul solicită să relansezi Crux pentru a aplica o actualizare. Fereastra izolată nu se va mai deschide.}few{Administratorul solicită să relansezi Crux pentru a aplica o actualizare. Cele # ferestre izolate nu se vor mai deschide.}other{Administratorul solicită să relansezi Crux pentru a aplica o actualizare. Cele # de ferestre izolate nu se vor mai deschide.}}</translation>
+<translation id="5596627076506792578">Mai multe opțiuni</translation>
+<translation id="5605834417512968703">Selectează orice vrei să cauți cu Căutarea de imagini sau apasă Escape pentru a ieși din Căutarea de imagini</translation>
+<translation id="1449737388636870149">O actualizare <ph name="IMPORTANT_UPDATE"/> este gata. Poți să relansezi acum sau să setezi Crux să se actualizeze data viitoare când ecranul rămâne aprins și nefolosit timp de <ph name="IDLE_DURATION"/>.</translation>
+<translation id="5618818588972826921">Selectează orice text sau imagine pentru a căuta folosind Căutarea de imagini sau apasă Escape pentru a ieși din Căutarea de imagini</translation>
+<translation id="6114894200189893660">{0,plural, =0{Este disponibilă o actualizare Crux}=1{Este disponibilă o actualizare Crux}few{O actualizare Crux este disponibilă de # zile}other{O actualizare Crux este disponibilă de # de zile}}</translation>
+<translation id="826654244509854781">Șterge întotdeauna datele privind site-urile de pe dispozitiv când închizi Crux</translation>
+<translation id="2907309840311035374">Repornește Crux acum</translation>
+<translation id="6474983757093780541">Pentru a primi actualizările Crux viitoare, vei avea nevoie de Windows 10 versiunea 1809 sau o versiune ulterioară. Acest computer folosește o versiune mai veche de Windows 10.</translation>
+<translation id="6892355369496093340">Succes! Acum poți să pui cu ușurință întrebări în timp ce navighezi cu panoul lateral Căutare Crux</translation>
+<translation id="3117204675033805491">Crux LLC</translation>
+<translation id="5256674242010163046">Afișează Crux în această limbă</translation>
+<translation id="569897634095159764">Nu se poate realiza conexiunea la internet. Pentru serverul proxy este necesară autentificarea.</translation>
+<translation id="1183436663903275677">Crux eliberează memoria din filele inactive. Astfel, filele active și alte aplicații beneficiază de mai multe resurse ale computerului și Crux funcționează rapid. Filele inactive se reactivează automat când revii la ele. <ph name="BEGIN_LINK"/>Află mai multe despre Economisirea memoriei<ph name="END_LINK"/></translation>
+<translation id="37982648192387092">Dacă uiți expresia de acces sau dorești să modifici această setare, <ph name="SETTINGS_LINK"/> datele Crux din cont</translation>
+<translation id="6496432428231122892">Personalizează și controlează Crux. Setează Crux ca prestabilit.</translation>
+<translation id="3006867070710912425">Păstrează parolele, marcajele și istoricul perfect sincronizate pe toate dispozitivele setând Crux ca browser prestabilit.</translation>
+<translation id="5809516625706423866">Nu se poate realiza conexiunea la internet. HTTP Eroare 401 – Acces neautorizat. Verifică-ți configurația de proxy.</translation>
+<translation id="4357233141939741487">Accelerează site-urile cu motorul V8 din Crux, dar reduce ușor rezistența Crux la atacuri. Setarea este dezactivată.</translation>
+<translation id="189181393319017690">Pentru a folosi și a salva datele Crux în Contul Crux, actualizează Crux</translation>
+<translation id="5824893331272123205">Nu s-a putut încărca panoul. Încearcă din nou.</translation>
+<translation id="7207456302801184289">Bun venit la Crux</translation>
+<translation id="5871205389137001634">Dă clic pentru a ieși din Căutarea de imagini</translation>
+<translation id="2841570169150499142">Crux a descoperit că următoarele elemente conțin programe malware:</translation>
+<translation id="6317307691762511721">Crux verifică periodic dacă browserul are cele mai sigure setări. Te vom anunța dacă trebuie să examinezi ceva.</translation>
+<translation id="5895138241574237353">Reîncepe</translation>
+<translation id="1693800346164681684">Gemini Enterprise în Crux</translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE"/> – conectare la rețea</translation>
+<translation id="5924017743176219022">Se conectează la internet…</translation>
+<translation id="5941711191222866238">Minimizează</translation>
+<translation id="6817360509700050713">Pentru a accesa acest marcaj și altele pe toate dispozitivele, conectează-te la Crux</translation>
+<translation id="8358992257552281597">Personalizează Crux</translation>
+<translation id="5960071705175224773">Setările au fost modificate de o aplicație necunoscută</translation>
+<translation id="8185626977310596514">{COUNT,plural, =1{Organizația ta închide automat Crux dacă nu este folosit timp de un minut.}few{Organizația ta închide automat Crux dacă nu este folosit timp de # minute.}other{Organizația ta închide automat Crux dacă nu este folosit timp de # de minute.}}</translation>
+<translation id="4824935505328440023">Actualizează Crux pentru a începe sincronizarea</translation>
+<translation id="5990360079535151574">Folosind butonul Activități contextuale din bara de instrumente, poți să redeschizi Activitățile contextuale pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="6003112304606738118">Se descarcă… Au rămas <ph name="HOURS"/> ore</translation>
+<translation id="6009821354356307391">Pune altă întrebare</translation>
+<translation id="6040143037577758943">Închide</translation>
+<translation id="4355316461031065576">Profită din plin de cumpărăturile online când folosești aplicația Crux pe <ph name="DEVICE_TYPE"/></translation>
+<translation id="5111274909618141041">Pentru a-ți proteja datele, permite browserului Crux să elimine permisiunile de pe site-urile pe care nu le-ai accesat recent. Nu oprește notificările.</translation>
+<translation id="6108870085013051624">&amp;Deschide în Crux</translation>
+<translation id="6069027071882229820">Copiază ca imagine</translation>
+<translation id="2227637324665471725">Extensia <ph name="EXTENSION_NAME"/> a fost adăugată la Crux</translation>
+<translation id="8544202331300175414">Personalizează și controlează Crux. Este disponibilă o actualizare.</translation>
+<translation id="2384462470408036561">Activată • Crux nu poate verifica de unde provine această extensie</translation>
+<translation id="1801492385073796430">Contul tău în Crux</translation>
+<translation id="683569473304300446">Permite extensiei să afișeze solicitări de acces în bara de instrumente Crux</translation>
+<translation id="1051724191135574918"><ph name="FILE_NAME"/> este periculos, așadar Crux l-a blocat.</translation>
+<translation id="4134877951993214073">În curând, Crux se va închide și va șterge datele</translation>
+<translation id="6430838767149890437">Aici poți comuta între profilurile Crux</translation>
+<translation id="4812854662745242531">Dacă permiți cookie-uri, Crux le poate folosi pentru preîncărcare</translation>
+<translation id="6165508094623778733">Află mai multe</translation>
+<translation id="2385148067273402682">Șterge datele Crux din cont</translation>
+<translation id="3595098593951803706">Fișierul poate fi periculos<ph name="LINE_BREAK"/>Crux poate verifica descărcarea dacă introduci parola. Informațiile despre fișier sunt trimise la Navigarea sigură Crux, dar conținutul și parola fișierului rămân pe dispozitiv.</translation>
+<translation id="6182736845697986886">Nu s-a instalat, din cauza unei erori interne a serverului de actualizare.</translation>
+<translation id="7160280630144873689">Asigură-te că te-ai conectat la Crux pe <ph name="TARGET_DEVICE_NAME"/> și încearcă din nou să trimiți.</translation>
+<translation id="7533261615376681547">Caută și pune întrebări de oriunde, chiar dacă Crux este minimizat. Permite ca Crux să ruleze în fundal.</translation>
+<translation id="3198092434501739035">Acest computer are deja o versiune mai recentă de Crux. Dacă software-ul nu funcționează, dezinstalați Crux și încercați din nou.</translation>
+<translation id="6674834343317525985">{0,plural, =0{Crux se va relansa acum}=1{Crux se va relansa într-o secundă}few{Crux se va relansa în # secunde}other{Crux se va relansa în # de secunde}}</translation>
+<translation id="1067668493276060947">Crux se va actualiza când ecranul nu este folosit</translation>
+<translation id="2118209887795867570">Pentru a descărca fișiere, Crux necesită permisiunea de acces la stocare</translation>
+<translation id="4671876370002336850">Verifică adresele URL folosind o listă de site-uri nesigure, stocată în Crux</translation>
+<translation id="3067121964085011295">Setați Crux ca browser prestabilit</translation>
+<translation id="6248988683584659830">Setări de căutare</translation>
+<translation id="1069816456501198519">Beneficiază de cele mai bune funcții de siguranță de la Crux din mers, cu aplicația Crux pe telefon</translation>
+<translation id="1493876212397696488">Te deconectezi de la Crux?</translation>
+<translation id="4080794466140282710">Aceste file folosesc resurse suplimentare. Pentru a îmbunătăți performanța, permite-i browserului Crux să le dezactiveze.</translation>
+<translation id="8207615854604075814">Personalizează-ți profilul Crux</translation>
+<translation id="4021463595247554288">Denumește profilul Crux</translation>
+<translation id="9183069048396182343">Cu butonul Panoul lateral Căutare Crux din bara de instrumente, poți să redeschizi panoul lateral Căutare Crux pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="8225342855247269800">O extensie solicită să te conectezi la Crux</translation>
+<translation id="3170512686800728745">Este posibil ca <ph name="FILE_NAME"/> să fie periculos, așadar Crux l-a blocat.</translation>
+<translation id="3481381799804660597">Butonul Panoul Căutare Crux din bara de instrumente are o pictogramă nouă. Dă clic pe el pentru a pune întrebări în timp ce navighezi cu panoul Căutare Crux.</translation>
+<translation id="907289010412428759">Crux utilizează camera foto.</translation>
+<translation id="6808654310801743869">O altă operație din Crux este în curs de desfășurare. Încearcă din nou mai târziu.</translation>
+<translation id="4170089732624594017">Acum este mai ușor să folosiți Crux cu Contul Crux și pe computerele utilizate în comun.</translation>
+<translation id="3347140333536981335">Accesează cu ușurință funcțiile pe care le cunoști, le apreciezi și în care ai încredere setând Crux ca browser prestabilit.</translation>
+<translation id="8478158719511672893">Comandă rapidă pentru Crux</translation>
+<translation id="8915717746157955154">Crux a blocat descărcarea, deoarece fișierul nu este descărcat frecvent și ar putea fi periculos</translation>
+<translation id="8173573245876783365">Sigur doriți să dezinstalați Crux?</translation>
+<translation id="6375219077595103062">Adaugă o comandă rapidă către Managerul de parole</translation>
+<translation id="6388799252195623474">ajută-mă cu asta</translation>
+<translation id="2787646371244561663">Pentru a continua, conectează-te la Crux ca <ph name="EMAIL"/>. Astfel, te asiguri că ai politicile organizației.</translation>
+<translation id="7089673221097159302">Sigla Crux pe un ecran de computer.</translation>
+<translation id="6373767849825830651">Crux este un browser web care rulează pagini web și aplicații cu viteza fulgerului. Este rapid, stabil și ușor de utilizat. Navigați pe web în condiții de mai multă siguranță, beneficiind de o protecție sporită, încorporată în Crux, împotriva programelor malware și a tentativelor de phishing.</translation>
+<translation id="763463904949686878">Pentru a te asigura că poți folosi și salva oricând datele Crux în Contul Crux, confirmă-ți identitatea</translation>
+<translation id="7012466031058111855">Crux rulează mai rapid și funcțiile care folosesc JavaScript ar trebui să ruleze corespunzător</translation>
+<translation id="6436260184216827876">Căutarea de imagini nu este disponibilă. Încearcă din nou mai târziu.</translation>
+<translation id="2139300032719313227">Repornește sistemul de operare Crux</translation>
+<translation id="583950576441619149">Crux preîncarcă și mai multe pagini pe care este posibil să le accesezi, astfel încât să se încarce mai rapid când le accesezi.</translation>
+<translation id="4657587172725940276">Descarcă Crux pe telefon pentru a urmări prețurile și a primi alerte atunci când scade prețul pe orice site</translation>
+<translation id="4076494832259847294">Dezactivată • Crux nu poate verifica de unde provine această extensie</translation>
+<translation id="6194743976785011691">Bun venit la profilurile Crux</translation>
+<translation id="8281717372265672890">Când vei deschide din nou Crux pe <ph name="DEVICE_TYPE"/>, vei vedea o solicitare de a folosi grupuri de file.</translation>
+<translation id="8256664954817526867">Elimină contul din Crux</translation>
+<translation id="8152914866290888470">Stabilește și ce pagină se afișează când porniți Crux.</translation>
+<translation id="648319183876919572">Navigarea sigură îmbunătățită face mai multe pentru a te proteja împotriva site-urilor și a descărcărilor periculoase</translation>
+<translation id="3930719200159509384">Dezinstalați Crux</translation>
+<translation id="7592219126930053442">Comenzile rapide se deschid în Crux</translation>
+<translation id="786036475668985451">Organizația ta închide Crux dacă nu este folosit timp de <ph name="TIMEOUT_DURATION"/>. Datele de navigare au fost șterse. Aici pot fi incluse istoricul, completările automate și descărcările.</translation>
+<translation id="5305887575972213089">Fiecare profil conține propriile informații Crux, cum ar fi marcaje, istoric, parole și altele</translation>
+<translation id="6556755379298048869">Caută folosind o comandă rapidă de la tastatură.</translation>
+<translation id="5314804765075972098">Află mai multe despre <ph name="BEGIN_LINK"/>cum îți păstrează Crux datele private<ph name="END_LINK"/></translation>
+<translation id="6606063247777771162">Modificările acestei setări se vor aplica după ce Crux repornește.</translation>
+<translation id="5833064835611964498">Gestionează extensiile dând clic pe Extensii în meniul principal Crux.</translation>
+<translation id="5156238302907107418">Poți schimba pentru a vedea parolele din alt profil Crux</translation>
+<translation id="6842502477154349979">Folosește aplicația Crux pentru a folosi cele mai bune instrumente AI din mers</translation>
+<translation id="758759243175591209">Pentru a corecta erorile de scriere, Crux trimite la Crux textul pe care îl introduci în câmpurile de text</translation>
+<translation id="5938103172960053581">Accesează setările pentru notificări Crux</translation>
+<translation id="6600016381025017075">Caută orice în această pagină</translation>
+<translation id="2601438189618122775">Modificările dvs. vor intra în vigoare următoarea dată când reporniți Crux.</translation>
+<translation id="3747021031001574118">Crux se lansează acum când pornește Windows, astfel că poți începe să navighezi instantaneu. Poți dezactiva această opțiune din setări.</translation>
+<translation id="7020571962707580945">Continuă de unde ai rămas: Crux a restabilit filele din ultima sesiune. Poți dezactiva această opțiune în</translation>
+<translation id="6308875059490397395">Crux are nevoie de acces la cameră pentru a crea o hartă 3D a lucrurilor din jurul tău</translation>
+<translation id="671098376544609914">Dacă salvezi marcajele și în Contul Crux, poți să urmărești prețurile produselor în Crux și să primești notificări când scad</translation>
+<translation id="6676384891291319759">Accesează internetul</translation>
+<translation id="1363996462118479832">Sistemul de operare Crux nu a putut sincroniza datele din cauza unei erori la conectare.</translation>
+<translation id="2212597491862278062">Elimină datele aplicației din Crux</translation>
+<translation id="3623535459613448597">Crux are nevoie de acces la microfon pentru acest site</translation>
+<translation id="6712881677154121168">Eroare la descărcare: <ph name="DOWNLOAD_ERROR"/>.</translation>
+<translation id="4986910339988424658">Profilul dvs. nu poate fi utilizat, deoarece provine de la o versiune mai nouă a sistemului de operare Crux.
+
+Este posibil ca unele funcții să nu fie disponibile. Specificați un director de profil diferit sau utilizați o versiune mai nouă de Crux.</translation>
+<translation id="3438328722637131805">Pentru a beneficia de personalizare și alte funcții, include Crux în Activitatea de pe web și din aplicații și în serviciile Crux conectate</translation>
+<translation id="7379721615457107459">Crux este instalat deja pentru toți utilizatorii de pe computerul tău.</translation>
+<translation id="7473499803734736867">Pentru a accesa marcajele și alte date pe toate dispozitivele, conectează-te la Crux. Marcajul se va salva în Contul Crux după ce te conectezi.</translation>
+<translation id="674891594898436429">Închide căutarea activă în această filă</translation>
+<translation id="6378975371608323412">Accelerează site-urile cu motorul V8 din Crux, dar reduce ușor rezistența Crux la atacuri. Setarea este activată.</translation>
+<translation id="679033889281266671">{count,plural, =1{Unele date Crux nu au fost salvate încă în Contul Crux. Așteaptă câteva minute înainte să te deconectezi. Dacă te deconectezi acum, aceste date (un articol) vor fi șterse.}few{Unele date Crux nu au fost salvate încă în Contul Crux. Așteaptă câteva minute înainte să te deconectezi. Dacă te deconectezi acum, aceste date ({count} articole) vor fi șterse.}other{Unele date Crux nu au fost salvate încă în Contul Crux. Așteaptă câteva minute înainte să te deconectezi. Dacă te deconectezi acum, aceste date ({count} de articole) vor fi șterse.}}</translation>
+<translation id="1834162840669143355">Crux îți recomandă să scanezi acest fișier, deoarece ar putea fi periculos.</translation>
+<translation id="1547295885616600893">Sistemul de operare Crux este posibil datorită unui <ph name="BEGIN_LINK_CROS_OSS"/>software open source<ph name="END_LINK_CROS_OSS"/> suplimentar.</translation>
+<translation id="6804256634866838775">Închide căutarea activă</translation>
+<translation id="6831043979455480757">Tradu</translation>
+<translation id="2383653183216139682">Crux te anunță dacă parolele tale sunt compromise</translation>
+<translation id="684888714667046800">Nu se poate realiza conexiunea la internet. Dacă folosești un firewall, verifică dacă <ph name="PRODUCT_EXE_NAME"/> se află în lista cu acces permis.</translation>
+<translation id="2041672161284699854">Crux – <ph name="PAGE_TITLE"/></translation>
+<translation id="6859580922007887573">Atinge pentru a continua</translation>
+<translation id="6862030660799253820">Caută această imagine cu Căutarea de imagini</translation>
+<translation id="6869568587896659271">Acces ușor la site-uri sub bara de adrese</translation>
+<translation id="5405147844803252873">Crux a descoperit că <ph name="EXTENSION_NAME"/> conține programe malware</translation>
+<translation id="6877155553248388166">colțul din dreapta jos al zonei de căutare: dreapta <ph name="RIGHT"/> %, jos <ph name="BOTTOM"/> %</translation>
+<translation id="6896758677409633944">Copiază</translation>
+<translation id="6898028264630240901">Poți să fixezi Activități contextuale pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="582595091319072173">Setează Crux ca browser prestabilit și fixează-l în bara de activități</translation>
+<translation id="2420631585126106317">&amp;Gestionează profilurile Crux</translation>
+<translation id="6995921847081718550">Această acțiune:
+          <ph name="LINE_BREAKS"/>
+            • va reinițializa pagina de pornire, pagina Filă nouă, motorul de căutare și filele fixate;
+            <ph name="LINE_BREAK"/>
+            • va dezactiva extensiile;
+            <ph name="LINE_BREAK"/>
+            • va șterge cookie-urile și alte date temporare privind site-urile;
+            <ph name="LINE_BREAK"/>
+            • va reinițializa comenzile rapide Crux.
+            <ph name="LINE_BREAKS"/>
+            Marcajele, istoricul și parolele salvate nu vor fi afectate.</translation>
+<translation id="1595916616078249151">Butonul Căutare Crux în Crux din bara de instrumente are o pictogramă nouă. Dă clic pe el pentru a pune întrebări în timp ce navighezi cu Căutarea Crux în Crux.</translation>
+<translation id="1297134553991087177">Ai atins limita de <ph name="BOOKMARK_LIMIT"/> marcaje pentru Crux, așadar unele dintre marcaje nu au fost salvate încă în Contul Crux.
+
+Nu poți salva marcaje noi în cont până când nu ștergi câteva. Dacă te deconectezi acum, marcajele nesalvate vor fi șterse.</translation>
+<translation id="6965382102122355670">OK</translation>
+<translation id="3453763134178591239">Condiții pentru sistemul de operare Crux</translation>
+<translation id="3451439421346807431">Introdu expresia de acces pentru a folosi și a salva datele Crux în contul <ph name="ACCOUNT_EMAIL"/></translation>
+<translation id="7011190694940573312">Nu s-a instalat deoarece această versiune a sistemului de operare nu este acceptată.</translation>
+<translation id="7024536598735240744">Eroare la despachetare: <ph name="UNPACK_ERROR"/>.</translation>
+<translation id="3680469411214687266">{COUNT,plural, =1{Protecția avansată necesită relansarea Crux pentru a aplica o actualizare. Fereastra izolată nu se va mai deschide.}few{Protecția avansată necesită relansarea Crux pentru a aplica o actualizare. Cele # ferestre izolate nu se vor mai deschide.}other{Protecția avansată necesită relansarea Crux pentru a aplica o actualizare. Cele # de ferestre izolate nu se vor mai deschide.}}</translation>
+<translation id="5229075332967791874">Personalizează Crux</translation>
+<translation id="7047386856539490735">Sunt utile aceste rezultate?</translation>
+<translation id="2632788232678949478">Actualizează Crux</translation>
+<translation id="620044288438451794">Dacă o imagine nu are o descriere utilă, Crux va încerca să o completeze. Pentru a crea descrieri, imaginile sunt trimise la Crux.</translation>
+<translation id="8578675808075837805">Profită de AI când folosești aplicația Crux pe <ph name="DEVICE_TYPE"/></translation>
+<translation id="5330147913070376678">Accesează parolele, filele și multe altele din mers cu aplicația Crux pe telefon</translation>
+<translation id="5966368554860795750">Personalizează Crux for Testing</translation>
+<translation id="4262002496323751341">Poți folosi Crux oricând dai clic pe linkuri în mesaje, documente și alte aplicații</translation>
+<translation id="8357651869992566596">Elimină <ph name="EXTENSION_NAME"/> din Crux</translation>
+<translation id="1165113871743350134">Organizația ta șterge datele Crux dacă nu sunt folosite timp de <ph name="TIMEOUT_DURATION"/>. Aici pot fi incluse istoricul, completările automate și descărcările.</translation>
+<translation id="4860452758815957968">Crux are nevoie de acces la cameră pentru acest site</translation>
+<translation id="6837470990961410732">Crux nu a putut fi lansat. Încearcă din nou.</translation>
+<translation id="7675210761093253941">Întreabă orice în locul în care te afli, cu Gemini în Crux</translation>
+<translation id="9131130106671567268">Păstrează Crux în bara de andocare pentru a-l accesa rapid oricând</translation>
+<translation id="3380646427969382238">Folosește Crux când dai clic pe linkuri în mesaje, documente și alte aplicații</translation>
+<translation id="7216228761061470870">Când folosești Căutarea de imagini pe computer, titlul paginii, adresa URL și conținutul, inclusiv PDF-urile, sunt trimise la server</translation>
+<translation id="3066270262851770733">Manager de activități - Crux</translation>
+<translation id="910468318539067171">Întreabă despre conținut din afara Crux, cum ar fi alte aplicații sau fișiere</translation>
+<translation id="1212809426790916666"><ph name="EXISTING_USER"/> s-a conectat deja. Pentru a separa navigarea, conectează-te la Crux în propriul profil ca <ph name="USER_EMAIL_ADDRESS"/>. În plus, vei putea accesa informațiile salvate și alte date pe toate dispozitivele.</translation>
+<translation id="2402156229305390984">Începe să navighezi instantaneu: Crux se poate lansa acum când pornește Windows.</translation>
+<translation id="7274695763216404502">S-a fixat! Folosește din nou Căutarea de imagini din bara de instrumente</translation>
+<translation id="7288567540154601580">File și extensii</translation>
+<translation id="7892133827991119196">Folosind butonul Panoul Căutare Crux din bara de instrumente, poți să redeschizi panoul Căutare Crux pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="4218086793151925430">{NUM_EXTENSIONS,plural, =1{Crux recomandă să o elimini}few{Crux recomandă să le elimini.}other{Crux recomandă să le elimini.}}</translation>
+<translation id="6987970746688758215">Pentru a permite accesul la conținutul audio de pe sistem, deschide Setările de sistem și permite Înregistrarea audio numai de pe sistem pentru Crux. Apoi va trebui să repornești Crux.</translation>
+<translation id="7299899569525778554">Caută de pe computer</translation>
+<translation id="4658908623713004028">Crux se actualizează</translation>
+<translation id="1547193262256824486">Fișierul de preferințe este fie deteriorat, fie nevalid.
+
+Crux nu poate recupera setările.</translation>
+<translation id="7324051657739063017">Poți să redeschizi Activitățile contextuale pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="9029090002961985915">Experiența web personalizată, marcajele și celelalte date Crux chiar aici.</translation>
+<translation id="1171005069628864221">Numai un utilizator care știe expresia ta de acces îți poate citi datele criptate. Expresia de acces nu este trimisă la sau stocată de Crux. Dacă uiți expresia de acces sau dorești să modifici această setare, va trebui să <ph name="BEGIN_LINK"/>ștergi datele Crux din cont<ph name="END_LINK"/>.</translation>
+<translation id="6229732845676135070">Administratorul sistemului a configurat Crux să deschidă <ph name="ALTERNATIVE_BROWSER_NAME"/> pentru a accesa <ph name="TARGET_URL_HOSTNAME"/>.</translation>
+<translation id="7352651011704765696">A apărut o eroare</translation>
+<translation id="8049542766420458044">Pentru a primi actualizările Crux viitoare, vei avea nevoie de macOS 13 sau o versiune ulterioară. Acest computer folosește macOS 12.</translation>
+<translation id="7736294490148484313">Poți să redeschizi panoul lateral Căutare Crux pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="5687787328574966849">Nu ai accesat recent site-ul. Crux a eliminat <ph name="PERMISSION_1"/>, <ph name="PERMISSION_2"/>.</translation>
+<translation id="4410383827288645075">Afișează Gemini în Crux în bara de sistem</translation>
+<translation id="7401687852903179959">Caută în acest videoclip cu Căutarea de imagini</translation>
+<translation id="1808338396913208317">Crux este acum browserul tău prestabilit</translation>
+<translation id="2612934670834780563">Continuă de unde ai rămas: Crux restabilește filele de fiecare dată când repornești. Pentru a dezactiva opțiunea, accesează</translation>
+<translation id="532607815474919937">Importă parolele în Crux</translation>
+<translation id="1761585261265723225">1. Dă clic pe <ph name="BUTTON_LABEL"/> mai jos.
+2. Dă clic pe <ph name="BUTTON_2"/> în setările Windows.
+3. Dă clic pe <ph name="BUTTON_3"/> în notificarea Windows ca să fixezi Crux în bara de activități pentru acces rapid.</translation>
+<translation id="3210923947245285042"><ph name="PAGE_TITLE"/> – Crux pentru dezvoltatori</translation>
+<translation id="7450541714075000668">Text copiat</translation>
+<translation id="447226621216490605">Pentru a folosi microfonul, permite accesul Crux în <ph name="BEGIN_LINK"/>setările de sistem<ph name="END_LINK"/></translation>
+<translation id="1184276725997946023">Pentru a primi actualizările Crux viitoare, vei avea nevoie de Windows 10 sau o versiune ulterioară. Acest computer folosește Windows 7.</translation>
+<translation id="7735329973452233198">Repornești Crux?</translation>
+<translation id="4166629185940773268">Nu se poate instala aceeași versiune de Crux care rulează în prezent. Închideți Crux și încercați din nou.</translation>
+<translation id="8185156733575346066">Memento: tot ce e mai bun de la Crux la îndemâna ta</translation>
+<translation id="4100765618359599718">Probabil că site-urile vor funcționa conform așteptărilor. Dacă te-ai conectat la Crux, când închizi toate ferestrele Crux fără să te deconectezi de la Contul Crux, te vei deconecta de pe majoritatea site-urilor.</translation>
+<translation id="1758792904342559509">{0,plural, =1{Crux se va relansa într-un minut}few{Crux se va relansa în # minute}other{Crux se va relansa în # de minute}}</translation>
+<translation id="7608961562954547798">Pentru a-ți proteja datele, permite browserului Crux să elimine permisiunile de pe site-urile pe care nu le-ai accesat recent.</translation>
+<translation id="6815963344553693451">Lansează automat Crux pentru a începe să navighezi instantaneu.</translation>
+<translation id="7583399374488819119">Program de instalare <ph name="COMPANY_NAME"/></translation>
+<translation id="240752840036045121">Crux utilizează camera foto și microfonul.</translation>
+<translation id="8662954870618535834">Crux a devenit și mai bun</translation>
+<translation id="9195256687760306907">Acum ai mai multe funcții disponibile în Crux</translation>
+<translation id="7624307931717240213">Folosim informații ca să îmbunătățim acest serviciu. Consultă Politica de confidențialitate și Termenii și condițiile.</translation>
+<translation id="7649070708921625228">Ajutor</translation>
+<translation id="222435847253721602">Descarcă aplicația Crux</translation>
+<translation id="7658239707568436148">Anulează</translation>
+<translation id="4647578967650348657">Crux nu este browserul prestabilit</translation>
+<translation id="3867640643346811038">Sincronizează și personalizează Crux pe toate dispozitivele</translation>
+<translation id="5582338528101584467">Actualizare Crux</translation>
+<translation id="8213702832408480829">Lucrul tău este în siguranță în Crux</translation>
+<translation id="7716950018788545737">Sarcinile s-au încheiat.</translation>
+<translation id="77283119132245232">Oferă servicii de urmărire a sistemului pentru <ph name="BROWSER_NAME"/>. Dacă acest serviciu este dezactivat, monitorizările performanței create de browser nu vor include evenimente la nivel de sistem, cum ar fi evenimentele de schimbare a contextului și de fire pregătite.</translation>
+<translation id="3521340416447706032">Astfel, se vor șterge datele de navigare de pe acest dispozitiv. Pentru a recupera datele mai târziu, conectează-te la Crux ca <ph name="USER_EMAIL"/>.</translation>
+<translation id="7747138024166251722">Programul de instalare nu a putut crea un director temporar. Verifică dacă există suficient spațiu liber și dacă ai drepturile necesare pentru a instala software-ul.</translation>
+<translation id="8117528049177682472">Revino la tema Crux prestabilită</translation>
+<translation id="7121047801526009402">Pentru a-ți proteja activitatea în Crux, organizația ta va putea să vadă sau să gestioneze anumite informații când te conectezi la Crux.</translation>
+<translation id="3276610354481400416">Setează Crux ca browser prestabilit și fixează-l în bara de activități</translation>
+<translation id="4382570135664581522">Crește eficiența în Crux</translation>
+<translation id="2767100515127652226"><ph name="PAGE_TITLE"/> – Crux Canary</translation>
+<translation id="7580050617050789361">Închide Căutarea Crux în panoul lateral</translation>
+<translation id="7400606738145418883">Pictogramă nouă, aceeași comandă rapidă: dă clic pentru a pune întrebări în timp ce navighezi cu panoul Căutare Crux.</translation>
+<translation id="632953258329759353">Împiedică persoanele care au acces la traficul tău de internet să vadă ce site-uri accesezi. Crux folosește o conexiune securizată pentru a căuta adresa IP a unui site în DNS (Sistemul denumirilor de domenii).</translation>
+<translation id="7810005234485217901">Poți să fixezi Căutarea de imagini pentru acces ușor</translation>
+<translation id="7217801150029438680">Alege la ce date permiți accesul serviciului Crux</translation>
+<translation id="6811064993536138646">Există deja un profil Crux asociat acestui cont pe dispozitiv</translation>
+<translation id="7845233973568007926">Mulțumim pentru instalare. Înainte să folosești <ph name="BUNDLE_NAME"/> trebuie să repornești computerul.</translation>
+<translation id="540505484001754817">Motorul de căutare a fost schimbat din afara browserului Crux. Pentru a te proteja, Crux l-a resetat la opțiunea prestabilită inițială. <ph name="LEARN_MORE_LINK"/></translation>
+<translation id="2706873055884297479">Personalizează Crux pentru a-i oferi un nou aspect</translation>
+<translation id="1509718136025950421">Crux nu s-a putut actualiza la cea mai recentă versiune. Astfel, pierzi noi funcții și remedieri de securitate.</translation>
+<translation id="7872446069773932638">Se descarcă… Timp rămas: <ph name="SECONDS"/> secunde</translation>
+<translation id="3310217471113173503">Dacă uiți expresia de acces sau dorești să modifici această setare, <ph name="BEGIN_LINK"/>șterge datele Crux din cont<ph name="END_LINK"/></translation>
+<translation id="4019952545950695775">Deschide rapid Gemini în Crux oricând ai nevoie</translation>
+<translation id="1645137560757985801">Setează Crux ca browser prestabilit</translation>
+<translation id="9167317264877343570">Redeschide Căutarea Crux în panoul lateral</translation>
+<translation id="2909928448914960636">Crux face automat upgrade conexiunilor nesecurizate la HTTPS, dacă este posibil</translation>
+<translation id="153559728611319505">Ai fost conectat(ă) la Crux ca <ph name="USER_EMAIL_ADDRESS"/>. Folosește același cont pentru a te conecta din nou.</translation>
+<translation id="1444625104085038432"><ph name="EXISTING_USER"/> s-a conectat deja. Pentru a separa navigarea, conectează-te la Crux în propriul profil ca <ph name="USER_EMAIL_ADDRESS"/>. În plus, vei putea accesa marcajele și alte date pe toate dispozitivele.</translation>
+<translation id="8069211414169027093">Aceasta este o instalare secundară a browserului Crux și nu poate fi setat ca browser prestabilit.</translation>
+<translation id="6660353008817271699">Beneficiază de tot ce este mai bun la Crux cu aplicația Crux pe <ph name="DEVICE_TYPE"/></translation>
+<translation id="8004582292198964060">Browser</translation>
+<translation id="8010081455002666927">Detectare automată</translation>
+<translation id="1127924506542823716">Odată ce Crux are acces, site-urile web îți vor putea solicita accesul.</translation>
+<translation id="3797872317111139164">Fixează Crux în bara de activități pentru a-l accesa rapid oricând</translation>
+<translation id="80471789339884597">Mulțumim pentru instalare. Înainte să folosești <ph name="BUNDLE_NAME"/> trebuie să repornești toate browserele.</translation>
+<translation id="8054112667659782652">Afișează întotdeauna comanda rapidă pentru Căutarea de imagini</translation>
+<translation id="8069447462453318634">Selectează Fixează în bara de instrumente</translation>
+<translation id="218328164404414238">Dezactivează rularea Crux în fundal pentru aplicații</translation>
+<translation id="80790299200510644">Căutare de imagini</translation>
+<translation id="8086881907087796310">Nu s-a instalat deoarece computerul nu îndeplinește cerințele minime de hardware.</translation>
+<translation id="8263061319795838019"><ph name="PAGE_TITLE"/> – Crux for Testing</translation>
+<translation id="4218539594875760406">Crux necesită permisiuni pentru locație pentru acest site</translation>
+<translation id="4228600124583450846">Când vei deschide din nou Crux pe <ph name="DEVICE_TYPE"/>, vei vedea o solicitare de a activa alertele de urmărire a prețurilor.</translation>
+<translation id="7531839894252438075">Primește alerte privind scăderea prețurilor la articolele care te interesează cu aplicația Crux pe telefon</translation>
+<translation id="8118331347066725040">Trimite feedback pentru căutare cu Lens</translation>
+<translation id="4900833817701222908">Personalizează Crux</translation>
+<translation id="5334309298019785904">Sistemul de operare Crux nu a putut sincroniza datele, deoarece sincronizarea nu este disponibilă pentru domeniu.</translation>
+<translation id="813913629614996137">Se inițializează...</translation>
+<translation id="4402993561566858533">Deschide Gemini în Crux cu o comandă rapidă de la tastatură.</translation>
+<translation id="1081849497974110565">Termenii și condițiile suplimentare pentru Crux</translation>
+<translation id="6605249894512725647">Fișierul este periculos, așadar Crux l-a blocat.</translation>
+<translation id="8177472873527554730">Nu se găsește conținut în pagină</translation>
+<translation id="494088114227491834">Introdu expresia de acces pentru a folosi și a salva datele Crux în contul <ph name="USER_EMAIL"/></translation>
+<translation id="912225951896594871">Panoul Căutare Crux</translation>
+<translation id="820759916613250543">Caută în această imagine cu Căutarea de imagini</translation>
+<translation id="8221491193165283816">De obicei blochezi notificările. Ca să-i permiți acestui site să îți trimită notificări, dă clic aici.</translation>
+<translation id="726572838046309756">Pentru a folosi camera foto, permite accesul Crux în <ph name="BEGIN_LINK"/>setările de sistem<ph name="END_LINK"/></translation>
+<translation id="1845359491202956714">Crux nu poate verifica de unde provine această extensie. Ar putea fi nesigură. Elimin-o din Crux ca să nu mai poată vedea și modifica datele tale de pe site-urile pe care le accesezi, inclusiv informațiile cu caracter personal.</translation>
+<translation id="196566376843249951">Dacă o imagine nu are o descriere utilă, Crux va încerca să o completeze. Pentru a crea descrieri, imaginile sunt trimise la Crux. Poți dezactiva această opțiune oricând din setări.</translation>
+<translation id="7179855736537212589">Te conectezi la Crux cu un profil nou?</translation>
+<translation id="2304457032343189168"><ph name="EXISTING_USER"/> s-a conectat deja. Pentru a separa navigarea, conectează-te la Crux în propriul profil ca <ph name="USER_EMAIL_ADDRESS"/>. În plus, vei putea accesa parolele și alte date de pe <ph name="DEVICE"/>.</translation>
+<translation id="7511659263648640997">Afișează Gemini în Crux în bara de sistem și activează comanda rapidă de la tastatură</translation>
+<translation id="9029210146665620374"><ph name="BEGIN_LINK"/>Crux te avertizează<ph name="END_LINK"/> cu privire la site-urile și descărcările nesigure</translation>
+<translation id="4752244248480989716">Nu ai accesat recent site-ul. Crux a eliminat <ph name="PERMISSION"/>.</translation>
+<translation id="8217638640779328830">Cumpără, tradu și identifică ceea ce vezi cu camera foto în Crux pentru iOS</translation>
+<translation id="6508475422237902459">Cod QR pentru conectarea la Crux ca <ph name="USER_NAME"/></translation>
+<translation id="8313851650939857356">Eroare la pornire: <ph name="STARTUP_ERROR"/>.</translation>
+<translation id="2324414572138168747">Organizația ta închide Crux dacă nu este folosit timp de <ph name="TIMEOUT_DURATION"/>.</translation>
+<translation id="4476125605937770850">Succes! Acum poți să pui cu ușurință întrebări în timp ce navighezi cu panoul Căutare Crux</translation>
+<translation id="8321888067342493336">Salvează ca imagine</translation>
+<translation id="4516358071074712349"><ph name="USER_EMAIL_ADDRESS"/> a folosit Crux anterior</translation>
+<translation id="1751190753648733707">Activează funcția Abilități în Crux</translation>
+<translation id="2021984248621183989">Actualizează Crux pentru a folosi în continuare datele Crux din Contul Crux <ph name="ACCOUNT_EMAIL"/></translation>
+<translation id="3225647001522065293">Pentru a primi actualizările Crux viitoare, vei avea nevoie de Windows 10 sau o versiune ulterioară. Acest computer folosește Windows 8.</translation>
+<translation id="8362914115861174987">Tradu în</translation>
+<translation id="8367705492654390392">Întreabă orice</translation>
+<translation id="2306398787203214634">Pentru a accesa parolele și multe altele pe toate dispozitivele, conectează-te la Crux. Parola se va salva în Contul Crux după ce te conectezi.</translation>
+<translation id="3114415548302012096">Apoi va trebui să repornești Crux.</translation>
+<translation id="2790916299775928255">Panoul lateral Căutare Crux</translation>
+<translation id="5097200488487372506">Crux recomandă să o elimini. <ph name="BEGIN_LINK"/>Află mai multe despre extensiile acceptate<ph name="END_LINK"/></translation>
+<translation id="7532185781643580968">Dezvoltatorul a anulat publicarea acestei extensii și ar putea fi nesigură. Elimin-o din Crux ca să nu mai poată vedea și modifica datele tale de pe site-urile pe care le accesezi, inclusiv informațiile cu caracter personal.</translation>
+<translation id="3585092488454683150">Cu butonul Căutare Crux în panoul lateral din bara de instrumente, poți să redeschizi Căutarea Crux în panoul lateral pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="7547771267735584070">Crux trebuie să-ți confirme identitatea pentru ca unele date să poată fi salvate în Contul Crux și folosite pe toate dispozitivele. Dacă te deconectezi acum, aceste date vor fi șterse.</translation>
+<translation id="2782106589483521825">{0,plural, =1{Relansează Crux în cel mult o zi}few{Relansează Crux în cel mult # zile}other{Relansează Crux în cel mult # de zile}}</translation>
+<translation id="8438543370129609977">Când folosești Căutarea de imagini, titlul paginii, adresa URL și conținutul, inclusiv PDF-urile, sunt trimise la server. <ph name="LEARN_MORE"/></translation>
+<translation id="4301089336224471372">Află mai multe despre Căutarea de imagini din Crux</translation>
+<translation id="6640179766687772176">Arhiva programului de instalare este deteriorată sau nevalidă. Descărcați din nou Crux.</translation>
+<translation id="6371109167565840790">Opțional: contribuie la îmbunătățirea funcțiilor și a performanței sistemului de operare Crux, trimițând automat la Crux date de diagnosticare și de utilizare.</translation>
+<translation id="2032723599775757134">Pentru a folosi și a salva datele Crux în Contul Crux, confirmă-ți identitatea</translation>
+<translation id="8920561129867483448">Afișează solicitări pentru conectarea la Crux</translation>
+<translation id="2097604701283463988">Crux nu este actualizat</translation>
+<translation id="5831474201592297003">Mulțumim că ai ales Crux ca browser prestabilit!</translation>
+<translation id="7677806737418964156">Redeschide panoul lateral din Căutarea Crux</translation>
+<translation id="7294716516034844719">Crux îți poate verifica parolele dacă le salvezi</translation>
+<translation id="8525579356836940628">Instalare oprită</translation>
+<translation id="6806351597301285981">Accesează parolele, filele și multe altele din mers cu aplicația Crux pe <ph name="DEVICE_TYPE"/></translation>
+<translation id="8555465886620020932">Eroare de serviciu: <ph name="SERVICE_ERROR"/>.</translation>
+<translation id="7977161739724997456">Unele funcții și extensii Crux au comenzi rapide. Poți alege să le reactivezi.</translation>
+<translation id="8556420416730706394">Poți să fixezi Căutarea de imagini pentru acces ușor. Dă clic pe butonul Fixează din partea de sus a panoului lateral.</translation>
+<translation id="4217246192410813907">Succes! Acum poți să pui cu ușurință întrebări în timp ce navighezi cu Căutarea Crux în panoul lateral</translation>
+<translation id="856656450041460113">Caută lista de limbi</translation>
+<translation id="9155507251055730572">Poți să fixezi panoul Căutare Crux pentru a pune întrebări în timp ce navighezi</translation>
+<translation id="2808869957567409775">Mai multe organizații gestionează Crux</translation>
+<translation id="899718691100921243">Copyright © <ph name="YEAR"/> Brave Software Inc. Toate drepturile rezervate.</translation>
+<translation id="2780543994625123896">Redeschide Modul AI în Căutarea Crux</translation>
+<translation id="6832226979463648248">Se lansează Crux...</translation>
+<translation id="8624541899164515475">Setări, se deschide într-o filă nouă.</translation>
+<translation id="5128665650717824082">Crux for Testing nu poate fi setat ca browser prestabilit.</translation>
+<translation id="1821656077008069366">Caută cu Crux de oriunde</translation>
+<translation id="897895272597281424">Butonul Căutare Crux în panoul lateral din bara de instrumente are o pictogramă nouă. Dă clic pe el pentru a pune întrebări în timp ce navighezi cu Căutarea Crux în panoul lateral.</translation>
+<translation id="5899307464911882034">Stabilește și ce pagină se afișează când porniți Crux sau când căutați din caseta polivalentă.</translation>
+<translation id="6008702122436445557">Pentru a trimite această filă pe alt dispozitiv, conectează-te la Crux pe dispozitivul respectiv</translation>
+<translation id="1666919796413715495">Acesta este browserul dvs. Crux</translation>
+<translation id="8712637175834984815">Am înțeles</translation>
+<translation id="7619356255850387443">Te conectezi la Crux?</translation>
+<translation id="8747073452963259673">colțul din stânga jos al zonei de căutare: stânga <ph name="LEFT"/> %, jos <ph name="BOTTOM"/> %</translation>
+<translation id="878572486461146056">Eroare la instalare: administratorul de rețea a aplicat o Politică de grup care împiedică instalarea: <ph name="INSTALL_ERROR"/></translation>
+<translation id="8813277370772331957">Amintește-mi mai târziu</translation>
+<translation id="8265938275543694079">Trimite acest document la Gemini în Crux pentru a obține o prezentare generală rapidă și a pune întrebări suplimentare</translation>
+<translation id="7849002835873380237">Te conectezi la Crux?</translation>
+<translation id="614883074655085163">Setează Crux ca browser prestabilit și fixează-l în bara de activități</translation>
+<translation id="8826492472752484139">Dă clic pe Manager de parole</translation>
+<translation id="6933858244219479645">Sistemul de operare Crux</translation>
+<translation id="6483826255996406254">Această limbă se folosește pentru a afișa meniuri, setări, alerte și alte texte în Crux</translation>
+<translation id="8862326446509486874">Nu ai drepturile adecvate pentru instalarea la nivel de sistem. Încearcă să rulezi din nou programul de instalare ca Administrator.</translation>
+<translation id="5206144487674289206">Adaugă un profil Crux</translation>
+<translation id="4880713767341538607">ChromeOS nu a putut salva datele Crux în Contul Crux din cauza unei erori la conectare</translation>
+<translation id="4759482952678809019">Organizația îți solicită să te conectezi la Crux</translation>
+<translation id="4629069867170579958">Pictogramă nouă, aceeași comandă rapidă: dă clic pentru a pune întrebări în timp ce navighezi cu Căutarea Crux în panoul lateral.</translation>
+<translation id="609586544665936650">Crux necesită Windows 10 versiunea 1809 sau o versiune ulterioară.</translation>
+<translation id="2284352519701711013">Crux încearcă să afișeze parolele. Pentru a permite acest lucru, introduceți parola pentru Windows.</translation>
+<translation id="8997386590985330043">Crux nu mai este browserul prestabilit. Setezi Crux ca browser prestabilit?</translation>
+<translation id="1552045472789847842">Crux nu se poate actualiza</translation>
+<translation id="8944232836376404813">Această acțiune:
+          <ph name="LINE_BREAKS"/>
+            • va reinițializa pagina de pornire, pagina Filă nouă, motorul de căutare și filele fixate;
+            <ph name="LINE_BREAK"/>
+            • va dezactiva extensiile;
+            <ph name="LINE_BREAK"/>
+            • va șterge cookie-urile și alte date temporare privind site-urile.
+            <ph name="LINE_BREAKS"/>
+            Marcajele, istoricul și parolele salvate nu vor fi afectate.</translation>
+<translation id="2801464230465557773">Afișează comenzile rapide pentru site-uri din Crux</translation>
+<translation id="2122488017109626826">Sigla Crux Enterprise</translation>
+<translation id="1534505076131321168">Profită de siguranța oferită de Crux din mers, cu aplicația Crux pe <ph name="DEVICE_TYPE"/></translation>
+<translation id="2727505787992113202">Nu se poate porni Crux, deoarece a apărut o eroare la deschiderea profilului. Repornește Crux.</translation>
+<translation id="7772645910500534018">pentru a căuta cu Crux sau a personaliza în <ph name="BEGIN_LINK"/>Setări<ph name="END_LINK"/></translation>
+<translation id="3424657754843264466">Gestionează profilurile Crux</translation>
+<translation id="5121965267138854306">Folosește tastatura pentru a naviga între Gemini în Crux și fila deschisă.</translation>
+<translation id="9018218886431812662">Instalare finalizată</translation>
+<translation id="6790630505689188859">Conectați-vă la Crux</translation>
+<translation id="7428750281620987416">Afișează căutarea cu Crux în bara de meniu Mac și activează comanda rapidă de la tastatură</translation>
+<translation id="7207058799394664785">Crux a blocat descărcarea deoarece fișierul arhivă include alte fișiere care pot ascunde programe malware</translation>
+<translation id="9071464065326672210">Păstrează parolele, marcajele și istoricul perfect sincronizate pe toate dispozitivele. Accesează cu ușurință funcțiile pe care le cunoști și apreciezi actualizând browserul prestabilit la Crux. Crux va fi fixat în bara de activități pentru acces rapid.</translation>
+<translation id="3405652821614207375">Folosește cele mai bune instrumente AI de la Crux cu aplicația Crux pe telefon</translation>
+<translation id="4271080838277755368">Pentru a accesa parolele și alte date de pe <ph name="DEVICE"/>, conectează-te la Crux</translation>
+<translation id="6444243809109728141">Conectează-te la Crux când te conectezi la alte servicii Crux</translation>
+<translation id="4548206306913630058">Succes! Acum poți să pui cu ușurință întrebări în timp ce navighezi cu Modul AI în Căutarea Crux</translation>
+<translation id="8262226452007282554">Pictogramă nouă, aceeași comandă rapidă: dă clic pentru a pune întrebări în timp ce navighezi cu Căutarea Crux în Crux.</translation>
+<translation id="5380635954763042156">Crux s-a închis automat</translation>
+<translation id="212765011900947971">Crux nu este actualizat</translation>
+<translation id="3487988176066975443">{0,plural, =1{Crux se va relansa într-o oră}few{Crux se va relansa în # ore}other{Crux se va relansa în # de ore}}</translation>
+<translation id="9106236359747881194">Selectează text pentru a căuta</translation>
+<translation id="4366658431343514749">Pentru a primi actualizările Crux viitoare, vei avea nevoie de Windows 10 sau o versiune ulterioară. Acest computer folosește Windows 8.1.</translation>
+<translation id="6241959296949025810">Deschide linkul într-o &amp;filă Crux nouă</translation>
+<translation id="911206726377975832">Ștergi și datele de navigare?</translation>
+<translation id="9118146721060781133">Butonul Activități contextuale din bara de instrumente are o pictogramă nouă. Dă clic pe el pentru a pune întrebări în timp ce navighezi cu Activități contextuale.</translation>
+<translation id="9134482777260927479">Ajutor pentru teme</translation>
+<translation id="9148058034647219655">Ieși</translation>
+<translation id="773556065202272780">Continuă de unde ai rămas: Crux poate restabili filele de fiecare dată când repornești. Pentru a activa opțiunea, accesează</translation>
+<translation id="6201395775999039176">Administratorul de sistem a configurat Crux să deschidă un browser secundar pentru a accesa <ph name="TARGET_URL_HOSTNAME"/>.</translation>
+<translation id="7902365066753170041">Relansează pentru a actualiza &amp;Crux</translation>
+<translation id="912985140215554233">Crux (mDNS-In)</translation>
+<translation id="6650324781509462315">Personalizează Crux</translation>
+<translation id="8122328278525766081">Este posibil ca Crux să nu funcționeze corespunzător, deoarece nu mai este acceptat pe Windows XP sau Windows Vista</translation>
+<translation id="1681505509647072868">Beneficiază de cele mai bune funcții de siguranță de la Crux din mers cu Crux.</translation>
+<translation id="945522503751344254">Trimite feedback</translation>
+<translation id="7954487073092891053">Cine folosește Crux?</translation>
+<translation id="6402999366637906358">Beneficiază de cel mai înalt nivel de securitate de la Crux</translation>
+<translation id="983803489796659991">Nu s-a instalat deoarece serverul de actualizare nu are date hash pentru aplicație.</translation>
+<translation id="7530396117968735009">Folosește Crux fără cont</translation>
+<translation id="8992261409816268381">Brave Software Inc</translation>
+<translation id="989970834842471429">Selectează orice text sau imagine pentru a căuta folosind Căutarea de imagini</translation>
+<translation id="3848797572637585360">Pentru a folosi locația, permite accesul Crux în <ph name="BEGIN_LINK"/>setările de sistem<ph name="END_LINK"/></translation>
+<translation id="137466361146087520">Google Chrome Beta</translation>
+<translation id="7535429826459677826">Google Chrome Dev</translation>
+<translation id="432091383087229903">Instalarea nu a reușit din cauza unei erori neprecizate. Descărcați Crux din nou.</translation>
+<translation id="3103771219143588675">Extensiile, aplicațiile și temele din surse necunoscute pot afecta dispozitivul dvs. Crux recomandă să le instalați numai din <ph name="IDS_EXTENSION_WEB_STORE_TITLE"/></translation>
+<translation id="5840822070878669614">Deschide Magazinul web Crux</translation>
+<translation id="7926397777641667295">Această extensie încalcă politica Web Store și ar putea fi nesigură. Excludeți-o din Crux ca să nu vă mai poată vedea și modifica datele de pe site-urile pe care le vizitați, inclusiv informațiile personale.</translation>
+<translation id="4152202166413768276">Avertisment: Crux nu poate împiedica extensiile să înregistreze istoricul de navigare. Pentru a dezactiva această extensie în modul incognito, debifați această opțiune.</translation>
+<translation id="1597644283424213237">Pentru mai multă siguranță în Crux, am dezactivat câteva extensii care nu sunt incluse în <ph name="IDS_EXTENSION_WEB_STORE_TITLE"/> și care este posibil să fi fost adăugate fără știrea dvs.</translation>
+<translation id="3025204128973337784">Pentru mai multă siguranță în Crux, am dezactivat următoarea extensie care nu este inclusă în <ph name="IDS_EXTENSION_WEB_STORE_TITLE"/> și care este posibil să fi fost adăugată fără știrea ta.</translation>
+<translation id="4624945300945265642">Deschide linkul într-o fereastră Crux inco&amp;gnito</translation>
+<translation id="1069969567644851798">Deschide linkul în fereastra privată a browserului Crux &amp;</translation>
+<translation id="3972067714525711875">Deschide linkul într-o fereastră Crux inco&amp;gnito</translation>
+<translation id="8274659559228306809">{COUNT,plural, =0{Este disponibilă o nouă actualizare pentru Crux, iar aceasta va fi aplicată după ce îl relansezi.}=1{Este disponibilă o nouă actualizare pentru Crux, iar aceasta va fi aplicată după ce îl relansezi. Fereastra incognito nu se va mai deschide.}few{Este disponibilă o nouă actualizare pentru Crux, iar aceasta va fi aplicată după ce îl relansezi. Cele # ferestre incognito nu se vor mai deschide.}other{Este disponibilă o nouă actualizare pentru Crux, iar aceasta va fi aplicată după ce îl relansezi. Cele # de ferestre incognito nu se vor mai deschide.}}</translation>
+<translation id="6907664471612581860">{COUNT, plural,
+          =1 {O nouă actualizare pentru Crux este disponibilă și va fi aplicată imediat ce reporniți. Există o fereastră privată sau izolată deschisă. Aceasta nu se va redeschide după repornire.}
+          one {O nouă actualizare pentru Crux este disponibilă și va fi aplicată imediat ce reporniți. Există # fereastră privată și izolată deschisă în toate profilurile. Aceasta nu se va redeschide după repornire.}
+          few {O nouă actualizare pentru Crux este disponibilă și va fi aplicată imediat ce reporniți. Există # ferestre private și izolate deschise în toate profilurile. Acestea nu se vor redeschide după repornire.}
+          other {O nouă actualizare pentru Crux este disponibilă și va fi aplicată imediat ce reporniți. Există # de ferestre private și izolate deschise în toate profilurile. Acestea nu se vor redeschide după repornire.}}</translation>
+<translation id="8837822362959773279">Aceasta vă va permite să partajați conținut din Crux pe dispozitivele dvs. locale, cum ar fi un televizor sau un difuzor.</translation>
+<translation id="9049838465812553812">{COUNT,plural, =0{Administratorul solicită să relansezi Crux pentru a aplica această actualizare}=1{Administratorul solicită să relansezi Crux pentru a aplica această actualizare. Fereastra incognito nu se va mai deschide.}few{Administratorul solicită să relansezi Crux pentru a aplica această actualizare. Cele # ferestre incognito nu se vor mai deschide.}other{Administratorul solicită să relansezi Crux pentru a aplica această actualizare. Cele # de ferestre incognito nu se vor mai deschide.}}</translation>
+<translation id="8180011569964671600">{COUNT, plural,
+              =1 {Administratorul dvs. vă cere să reporniți Crux pentru a aplica această actualizare. Există o fereastră privată sau izolată deschisă. Aceasta nu se va redeschide după repornire.}
+              one {Administratorul dvs. vă cere să reporniți Crux pentru a aplica această actualizare. Există # fereastră privată și izolată deschisă în toate profilurile. Aceasta nu se va redeschide după repornire.}
+              few {Administratorul dvs. vă cere să reporniți Crux pentru a aplica această actualizare. Există # ferestre private și izolate deschise în toate profilurile. Acestea nu se vor redeschide după repornire.}
+              other {Administratorul dvs. vă cere să reporniți Crux pentru a aplica această actualizare. Există # de ferestre private și izolate deschise în toate profilurile. Acestea nu se vor redeschide după repornire.}}</translation>
+<translation id="8679034930321206107">{COUNT,plural, =0{Administratorul solicită să relansezi Crux pentru a aplica o actualizare}=1{Administratorul solicită să relansezi Crux pentru a aplica o actualizare. Fereastra incognito nu se va mai deschide.}few{Administratorul solicită să relansezi Crux pentru a aplica o actualizare. Cele # ferestre incognito nu se vor mai deschide.}other{Administratorul solicită să relansezi Crux pentru a aplica o actualizare. Cele # de ferestre incognito nu se vor mai deschide.}}</translation>
+<translation id="6251547029273596789">{COUNT, plural,
+              =1 {Administratorul dvs. solicită să reporniți Crux pentru a aplica o actualizare. Există o fereastră privată sau izolată deschisă. Aceasta nu se va redeschide după repornire.}
+              one {Administratorul dvs. solicită să reporniți Crux pentru a aplica o actualizare. Există # fereastră privată și izolată deschisă în toate profilurile. Aceasta nu se va redeschide după repornire.}
+              few {Administratorul dvs. solicită să reporniți Crux pentru a aplica o actualizare. Există # ferestre private și izolate deschise în toate profilurile. Acestea nu se vor redeschide după repornire.}
+              other {Administratorul dvs. solicită să reporniți Crux pentru a aplica o actualizare. Există # de ferestre private și izolate deschise în toate profilurile. Acestea nu se vor redeschide după repornire.}}</translation>
+<translation id="506548151655231405">{COUNT, plural,
+              =0 {Protecția avansată necesită relansarea Crux pentru a aplica o actualizare}
+              =1 {Protecția avansată necesită relansarea Crux pentru a aplica o actualizare. Fereastra dvs. privată nu se redeschide.}
+              other {Advanced Protection necesită să reluați Crux pentru a aplica o actualizare. Ferestrele dvs. private nu se vor redeschide.}}</translation>
+<translation id="2881973634288979810">{COUNT, plural,
+              =1 {Protecția avansată necesită repornirea Crux pentru a aplica o actualizare. Există o fereastră privată sau izolată deschisă. Aceasta nu se va redeschide după repornire.}
+              one {Protecția avansată necesită repornirea Crux pentru a aplica o actualizare. Există # fereastră privată și izolată deschisă în toate profilurile. Aceasta nu se va redeschide după repornire.}
+              few {Protecția avansată necesită repornirea Crux pentru a aplica o actualizare. Există # ferestre private și izolate deschise în toate profilurile. Acestea nu se vor redeschide după repornire.}
+              other {Protecția avansată necesită repornirea Crux pentru a aplica o actualizare. Există # de ferestre private și izolate deschise în toate profilurile. Acestea nu se vor redeschide după repornire.}}</translation>
+<translation id="5749154344207139683">Ajută-ne să îmbunătățim confidențialitatea prin efectuarea acestui sondaj de 1 minut.</translation>
+<translation id="5370563329723733306">Când tastați în bara de adrese sau în caseta de căutare, Crux trimite ceea ce tastați către motorul de căutare implicit pentru a obține sugestii mai bune. Acest lucru este dezactivat în privat.</translation>
+<translation id="9119453856746216377">Crux Private</translation>
+<translation id="3719241243997646763">Când răsfoiți în modul Privat, Crux vă va avertiza înainte de a încărca un site care folosește o conexiune nesecurizată.</translation>
+</translationbundle>

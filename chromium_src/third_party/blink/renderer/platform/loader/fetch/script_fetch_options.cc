@@ -9,7 +9,7 @@
 
 namespace blink {
 
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 void ScriptFetchOptions::SetDOMNodeId(DOMNodeId dom_node_id) {
   dom_node_id_ = dom_node_id;
 }
@@ -25,6 +25,6 @@ void ScriptFetchOptions::SetParentScriptId(int parent_script_id) {
 int ScriptFetchOptions::GetParentScriptId() const {
   return parent_script_id_;
 }
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 
 }  // namespace blink

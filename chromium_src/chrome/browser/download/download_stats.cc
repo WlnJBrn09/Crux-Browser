@@ -5,7 +5,7 @@
 
 #include "chrome/browser/download/download_commands.h"
 
-// Add switch-case handling for Brave-specific commands.
+// Add switch-case handling for Crux-specific commands.
 // These cases are not used by the DownloadStats, so just fall through.
 #define EDIT_WITH_MEDIA_APP                 \
   EDIT_WITH_MEDIA_APP:                      \

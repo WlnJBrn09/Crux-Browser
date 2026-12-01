@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_FOCUS_MODE_FOCUS_MODE_FEATURES_H_
-#define BRAVE_BROWSER_UI_FOCUS_MODE_FOCUS_MODE_FEATURES_H_
+#ifndef CRUX_BROWSER_UI_FOCUS_MODE_FOCUS_MODE_FEATURES_H_
+#define CRUX_BROWSER_UI_FOCUS_MODE_FOCUS_MODE_FEATURES_H_
 
 #include "base/feature_list.h"
 
 namespace features {
 
-BASE_DECLARE_FEATURE(kBraveFocusMode);
+BASE_DECLARE_FEATURE(kCruxFocusMode);
 
 // The UI used to display the active tab's URL while Focus Mode is enabled.
 enum class FocusModeUrlDisplay {
@@ -26,4 +26,4 @@ BASE_DECLARE_FEATURE_PARAM(FocusModeUrlDisplay, kFocusModeUrlDisplay);
 
 }  // namespace features
 
-#endif  // BRAVE_BROWSER_UI_FOCUS_MODE_FOCUS_MODE_FEATURES_H_
+#endif  // CRUX_BROWSER_UI_FOCUS_MODE_FOCUS_MODE_FEATURES_H_

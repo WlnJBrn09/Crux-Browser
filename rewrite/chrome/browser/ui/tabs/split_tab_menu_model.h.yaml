@@ -12,27 +12,27 @@ substitutions:
       entries: kToggleLinkState
 
   - description: |
-      Let BraveSplitTabMenuModel reach SplitTabMenuModel's private members.
+      Let CruxSplitTabMenuModel reach SplitTabMenuModel's private members.
 
-      BraveSplitTabMenuModel subclasses SplitTabMenuModel and calls
+      CruxSplitTabMenuModel subclasses SplitTabMenuModel and calls
       GetSplitTabId() and tab_strip_model_ directly.
     add_friend:
       class_name: SplitTabMenuModel
-      friend_type: class BraveSplitTabMenuModel
+      friend_type: class CruxSplitTabMenuModel
 
   - description: |
       Friend the browser test that calls SplitTabMenuModel::GetCommandIdInt().
     regex:
-      re_pattern: '(friend class BraveSplitTabMenuModel;)'
+      re_pattern: '(friend class CruxSplitTabMenuModel;)'
       replace: |-
         \1
-          FRIEND_TEST_ALL_PREFIXES(BraveTabMenuBrowserTest,
+          FRIEND_TEST_ALL_PREFIXES(CruxTabMenuBrowserTest,
                                    SplitViewMenuCustomizationTest);
 
   - description: |
       Expose GetCommandIdEnum/GetCommandIdInt as protected statics.
 
-      BraveSplitTabMenuModel and its browser test need to convert between
+      CruxSplitTabMenuModel and its browser test need to convert between
       CommandId and its underlying int without duplicating the ID-offset
       logic.
     add_to_protected:
@@ -44,7 +44,7 @@ substitutions:
   - description: |
       Make GetReversePositionIcon virtual.
 
-      BraveSplitTabMenuModel overrides it to show a swap icon while linked.
+      CruxSplitTabMenuModel overrides it to show a swap icon while linked.
     make_virtual:
       class_name: SplitTabMenuModel
       method_name: GetReversePositionIcon

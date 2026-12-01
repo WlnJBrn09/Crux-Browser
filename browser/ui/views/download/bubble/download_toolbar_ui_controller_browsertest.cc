@@ -108,7 +108,7 @@ class DownloadToolbarInsecureIconTest : public InProcessBrowserTest {
   base::CallbackListSubscription subscription_;
 };
 
-// Verifies that UpdateIcon_BraveImpl sets / clears the toolbar button colour
+// Verifies that UpdateIcon_CruxImpl sets / clears the toolbar button colour
 // override according to the insecure-download status of the current models.
 // Covers: no insecure download, WARN status, and BLOCK status.
 IN_PROC_BROWSER_TEST_F(DownloadToolbarInsecureIconTest, InsecureDownloadIcon) {

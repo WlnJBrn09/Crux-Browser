@@ -6,9 +6,9 @@
       "--paginate",
       "--jq",
       ".[]",
-      "repos/brave/test/labels?per_page=100"
+      "repos/crux/test/labels?per_page=100"
     ],
-    "name": "list labels (brave/test)"
+    "name": "list labels (crux/test)"
   },
   {
     "cmd": [
@@ -16,11 +16,11 @@
       "api",
       "--method",
       "POST",
-      "repos/brave/test/labels",
+      "repos/crux/test/labels",
       "--input",
       "{\n  \"color\": \"ededed\",\n  \"description\": \"\",\n  \"name\": \"ci-concern\"\n}"
     ],
-    "name": "create label ci-concern (brave/test)"
+    "name": "create label ci-concern (crux/test)"
   },
   {
     "cmd": [
@@ -29,9 +29,9 @@
       "--paginate",
       "--jq",
       ".[]",
-      "repos/brave/test/issues?state=all&labels=bot%2Ftype%2Fasan&per_page=100"
+      "repos/crux/test/issues?state=all&labels=bot%2Ftype%2Fasan&per_page=100"
     ],
-    "name": "list bot/type/asan issues (brave/test)"
+    "name": "list bot/type/asan issues (crux/test)"
   },
   {
     "cmd": [
@@ -48,11 +48,11 @@
       "api",
       "--method",
       "PATCH",
-      "repos/brave/test/issues/7",
+      "repos/crux/test/issues/7",
       "--input",
       "{\n  \"state\": \"open\",\n  \"state_reason\": \"reopened\"\n}"
     ],
-    "name": "reopen issue #7 (brave/test)"
+    "name": "reopen issue #7 (crux/test)"
   },
   {
     "cmd": [
@@ -60,11 +60,11 @@
       "api",
       "--method",
       "POST",
-      "repos/brave/test/issues/7/comments",
+      "repos/crux/test/issues/7/comments",
       "--input",
       "{\n  \"body\": \"Seen again.\"\n}"
     ],
-    "name": "comment on issue #7 (brave/test)"
+    "name": "comment on issue #7 (crux/test)"
   },
   {
     "cmd": [
@@ -72,11 +72,11 @@
       "api",
       "--method",
       "POST",
-      "repos/brave/test/issues/7/labels",
+      "repos/crux/test/issues/7/labels",
       "--input",
       "{\n  \"labels\": [\n    \"ci-concern\"\n  ]\n}"
     ],
-    "name": "label issue #7 (brave/test)"
+    "name": "label issue #7 (crux/test)"
   },
   {
     "cmd": [
@@ -84,11 +84,11 @@
       "api",
       "--method",
       "POST",
-      "repos/brave/test/issues",
+      "repos/crux/test/issues",
       "--input",
       "{\n  \"assignees\": [\n    \"someone\"\n  ],\n  \"body\": \"Found.\",\n  \"labels\": [\n    \"bot/type/asan\"\n  ],\n  \"title\": \"ASan finding\"\n}"
     ],
-    "name": "create issue (brave/test)"
+    "name": "create issue (crux/test)"
   },
   {
     "cmd": [

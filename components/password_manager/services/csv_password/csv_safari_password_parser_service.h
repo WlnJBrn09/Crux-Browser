@@ -3,10 +3,10 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_PASSWORD_MANAGER_SERVICES_CSV_PASSWORD_CSV_SAFARI_PASSWORD_PARSER_SERVICE_H_
-#define BRAVE_COMPONENTS_PASSWORD_MANAGER_SERVICES_CSV_PASSWORD_CSV_SAFARI_PASSWORD_PARSER_SERVICE_H_
+#ifndef CRUX_COMPONENTS_PASSWORD_MANAGER_SERVICES_CSV_PASSWORD_CSV_SAFARI_PASSWORD_PARSER_SERVICE_H_
+#define CRUX_COMPONENTS_PASSWORD_MANAGER_SERVICES_CSV_PASSWORD_CSV_SAFARI_PASSWORD_PARSER_SERVICE_H_
 
-#include "brave/components/password_manager/services/csv_password/public/mojom/csv_safari_password_parser.mojom.h"
+#include "crux/components/password_manager/services/csv_password/public/mojom/csv_safari_password_parser.mojom.h"
 #include "mojo/public/cpp/bindings/remote.h"
 
 namespace password_manager {
@@ -20,4 +20,4 @@ LaunchCSVSafariPasswordParser();
 
 }  // namespace password_manager
 
-#endif  // BRAVE_COMPONENTS_PASSWORD_MANAGER_SERVICES_CSV_PASSWORD_CSV_SAFARI_PASSWORD_PARSER_SERVICE_H_
+#endif  // CRUX_COMPONENTS_PASSWORD_MANAGER_SERVICES_CSV_PASSWORD_CSV_SAFARI_PASSWORD_PARSER_SERVICE_H_

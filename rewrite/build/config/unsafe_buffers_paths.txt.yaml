@@ -5,9 +5,9 @@
 
 substitutions:
   - description: |
-      Unsafe buffers paths exclusions for Brave.
+      Unsafe buffers paths exclusions for Crux.
 
-      The listed directories are vendored third-party code. Brave does not
+      The listed directories are vendored third-party code. Crux does not
       maintain them, so they cannot be converted to safe buffer usage and must
       be exempt from the unsafe-buffers checks that apply to the rest of the
       tree.
@@ -20,10 +20,10 @@ substitutions:
     add_at_end_of_the_file:
       code: |-
 
-        -brave/chromium_src/../../third_party/ffmpeg
-        -brave/third_party/argon2/
-        -brave/third_party/bip39wally-core-native/
-        -brave/third_party/bitcoin-core/
-        -brave/third_party/bspatch/
-        -brave/third_party/ethash/
-        -brave/vendor/bat-native-tweetnacl/
+        -crux/chromium_src/../../third_party/ffmpeg
+        -crux/third_party/argon2/
+        -crux/third_party/bip39wally-core-native/
+        -crux/third_party/bitcoin-core/
+        -crux/third_party/bspatch/
+        -crux/third_party/ethash/
+        -crux/vendor/bat-native-tweetnacl/

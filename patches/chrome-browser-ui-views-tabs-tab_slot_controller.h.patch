@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/tabs/tab_slot_controller.h b/chrome/browser/ui/views/tabs/tab_slot_controller.h
-index 35ccad8e5d81d24b055405a292bc9d61d5737583..66381085f362506ddf17c52f0ec683cf1ce606ca 100644
+index 35ccad8e5d81d24b055405a292bc9d61d5737583..a4652ff58ba685b5c672509d52cf0048bfc6855b 100644
 --- a/chrome/browser/ui/views/tabs/tab_slot_controller.h
 +++ b/chrome/browser/ui/views/tabs/tab_slot_controller.h
 @@ -247,6 +247,50 @@ class TabSlotController {
@@ -47,7 +47,7 @@ index 35ccad8e5d81d24b055405a292bc9d61d5737583..66381085f362506ddf17c52f0ec683cf
 +      const tree_tab::TreeTabNodeId& id) const = 0;
 +
 +  // Horizontal tab minimum width mode and horizontal scroll state.
-+  virtual brave_tabs::TabMinWidthMode GetTabMinWidthMode() const = 0;
++  virtual crux_tabs::TabMinWidthMode GetTabMinWidthMode() const = 0;
 +  virtual bool IsHorizontalScrollingEnabled() const = 0;
 +
   protected:

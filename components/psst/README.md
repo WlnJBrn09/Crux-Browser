@@ -19,7 +19,7 @@ https://docs.google.com/document/d/1ccnBWBV_KkknZpZYxcOXTwtfIiaSzeLS5dMd08N2pbs/
 4. If the user is not signed in, we just break the flow.
 5. To inform the user that the PSST feature is available for a given website, we
    display an infobar:
-   `Brave can help you optimize this site's privacy settings. Would you like to review Brave's suggestions?`
+   `Crux can help you optimize this site's privacy settings. Would you like to review Crux's suggestions?`
 6. If the user accepts the infobar prompt, we pass the list of URLs further and
    display a consent modal dialog. In this dialog, the user can choose their
    preferred privacy settings and track the progress of the operation.
@@ -154,7 +154,7 @@ Both `user.js` and `policy.js` can receive input parameters. Before injecting a
 script, the browser prepends a line that defines them as a property on `window`:
 
 ```
-window.__bravePsstParams = { ... };
+window.__cruxPsstParams = { ... };
 <script content>
 ```
 
@@ -170,12 +170,12 @@ because:
 
 For backward compatibility, the policy script still supports the old way of
 receiving parameters via a `const params` variable, in addition to
-`window.__bravePsstParams`.
+`window.__cruxPsstParams`.
 
 #### Script logging
 
 Both scripts can write to the PSST diagnostics timeline, viewable at
-`brave://psst-internals`. The timeline interleaves these entries with the
+`crux://psst-internals`. The timeline interleaves these entries with the
 browser-side ones, so the whole flow can be followed in one place.
 
 Two ways to log, both available as soon as the script starts running:
@@ -197,7 +197,7 @@ display) and is ignored otherwise.
 
 Don't log user identifiers, session tokens, cookies, or page content. The
 timeline is a debugging aid that users can read and copy out of
-`brave://psst-internals`, so it should only carry what is needed to follow the
+`crux://psst-internals`, so it should only carry what is needed to follow the
 flow's decisions.
 
 `psstLog` is installed only in the isolated world the PSST scripts run in, so
@@ -213,7 +213,7 @@ windows, and when the PSST feature flag is off.
 
 Script which helps to find the user identifier for the currently-logged-in user
 on the current website. We need this in order to apply PSST. The user script
-receives `window.__bravePsstParams.countryId`, the user's country code, which
+receives `window.__cruxPsstParams.countryId`, the user's country code, which
 can be used to tailor the returned tasks per country. The output of user script
 execution is JSON, which contains the following fields: `user_id` - contains the
 identifier of the logged-in user for the current website. `site_name` - site's
@@ -242,13 +242,13 @@ Example:
 The policy script takes as parameter the list of tasks from the user script
 output and saves it to the local storage. When the policy script is executed and
 local storage already contains the tasks list it takes one task and processes
-it. The parameters are made available on `window.__bravePsstParams`, as
+it. The parameters are made available on `window.__cruxPsstParams`, as
 described in [Passing parameters to scripts](#passing-parameters-to-scripts):
 
 ##### Policy script parameters:
 
 ```
-window.__bravePsstParams = {
+window.__cruxPsstParams = {
    "tasks": [ {
       "description": "Ads Preferences",
       "url": "https://x.com/settings/ads_preferences"

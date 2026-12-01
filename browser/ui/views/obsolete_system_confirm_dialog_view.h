@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_OBSOLETE_SYSTEM_CONFIRM_DIALOG_VIEW_H_
-#define BRAVE_BROWSER_UI_VIEWS_OBSOLETE_SYSTEM_CONFIRM_DIALOG_VIEW_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_OBSOLETE_SYSTEM_CONFIRM_DIALOG_VIEW_H_
+#define CRUX_BROWSER_UI_VIEWS_OBSOLETE_SYSTEM_CONFIRM_DIALOG_VIEW_H_
 
 #include "base/functional/callback_forward.h"
 #include "ui/base/metadata/metadata_header_macros.h"
@@ -28,4 +28,4 @@ class ObsoleteSystemConfirmDialogView : public views::DialogDelegateView {
   base::OnceCallback<void(bool)> closing_callback_;
 };
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_OBSOLETE_SYSTEM_CONFIRM_DIALOG_VIEW_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_OBSOLETE_SYSTEM_CONFIRM_DIALOG_VIEW_H_

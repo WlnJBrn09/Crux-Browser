@@ -3,6 +3,6 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/toolbar/bookmark_button.h"
+#include "crux/browser/ui/views/toolbar/bookmark_button.h"
 
 #include <chrome/browser/ui/views/bookmarks/bookmark_menu_button_base.cc>

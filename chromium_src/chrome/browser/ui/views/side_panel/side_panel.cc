@@ -6,8 +6,8 @@
 #include "chrome/browser/ui/views/side_panel/side_panel.h"
 
 #include "base/i18n/rtl.h"
-#include "brave/browser/ui/color/brave_color_id.h"
-#include "brave/browser/ui/views/side_panel/side_panel_utils.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/browser/ui/views/side_panel/side_panel_utils.h"
 #include "chrome/browser/ui/color/chrome_color_id.h"
 #include "chrome/browser/ui/layout_constants.h"
 #include "ui/color/color_provider.h"
@@ -29,7 +29,7 @@ void UpdateContentWrapperChildCorners(views::View* content_parent_view,
   // ContentParentView hosts multiple content view and shows at once.
   CHECK(content_parent_view->GetUseDefaultFillLayout());
 
-  auto corners = brave::GetPanelContentsRoundedCorners(browser_view);
+  auto corners = crux::GetPanelContentsRoundedCorners(browser_view);
   for (views::View* child : content_parent_view->children()) {
     // If the child is a WebView or paints to a layer, round its corners.
     if (views::IsViewClass<views::WebView>(child)) {
@@ -57,8 +57,8 @@ void UpdateContentWrapperChildCorners(views::View* content_parent_view,
 //
 // Why this needs two separate Insets (|layout_insets_| for GetInsets(),
 // |outline_insets_| for Paint()) instead of one: `header_view_` has no layout
-// slot of its own. BraveSidePanelHeader::Layout()
-// (brave/browser/ui/views/side_panel/brave_side_panel_header.cc) derives its
+// slot of its own. CruxSidePanelHeader::Layout()
+// (crux/browser/ui/views/side_panel/crux_side_panel_header.cc) derives its
 // bounds purely by reading `parent()->GetContentsBounds()` -- i.e. this
 // SidePanel's content rect, which is `GetLocalBounds().Inset(GetInsets())`
 // (ui/views/view.cc) -- and placing itself directly *above* that:
@@ -116,7 +116,7 @@ class SidePanelOutlineBorder : public views::Border {
     }
     painter_ = views::Painter::CreateRoundRectWith1PxBorderPainter(
         color_provider->GetColor(kColorToolbar),
-        color_provider->GetColor(kColorBraveContentsOutline),
+        color_provider->GetColor(kColorCruxContentsOutline),
         outline_corner_radii_, SkBlendMode::kSrc, /*antialias=*/true,
         /*should_border_scale=*/true);
   }
@@ -146,14 +146,14 @@ void SidePanel::UpdateBorder() {
   // full margin so that, like upstream, the resize strip has a border gap to
   // lay itself out in; the main content drops its own margin on that side in
   // exchange (see
-  // BraveBrowserViewTabbedLayoutImpl::InsetContentsContainerBounds()).
+  // CruxBrowserViewTabbedLayoutImpl::InsetContentsContainerBounds()).
   const int header_top_inset =
       header_view_ ? header_view_->GetPreferredSize().height() : 0;
   gfx::Insets insets;
   insets.set_top(header_top_inset + kRoundedCornersContentsOutlineThickness);
   insets.set_bottom(kEdgeMargin);
 
-  const int outer_margin = brave::GetPanelOuterEdgeMargin(browser_view_);
+  const int outer_margin = crux::GetPanelOuterEdgeMargin(browser_view_);
   const bool is_sidebar_leading = (IsRightAligned() == base::i18n::IsRTL());
   if (is_sidebar_leading) {
     insets.set_left(outer_margin);
@@ -173,7 +173,7 @@ void SidePanel::UpdateBorder() {
   outline_insets.set_top(kRoundedCornersContentsOutlineThickness);
   SetBorder(std::make_unique<SidePanelOutlineBorder>(
       insets, outline_insets,
-      brave::GetPanelContentsRoundedCorners(browser_view_,
+      crux::GetPanelContentsRoundedCorners(browser_view_,
                                             /*flatten_top_for_header=*/false),
       GetColorProvider()));
 }

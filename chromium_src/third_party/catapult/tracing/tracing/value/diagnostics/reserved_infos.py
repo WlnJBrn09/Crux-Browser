@@ -1,11 +1,11 @@
-BRAVE_CHROME_VERSION = _Info('braveChromeVersion', 'GenericSet', str)
-BRAVE_TAG = _Info('braveTag', 'GenericSet', str)
-BRAVE_VARIATIONS_REVISIONS = _Info(
-    'braveVariationsRevisions', 'GenericSet', str
+CRUX_CHROME_VERSION = _Info('cruxChromeVersion', 'GenericSet', str)
+CRUX_TAG = _Info('cruxTag', 'GenericSet', str)
+CRUX_VARIATIONS_REVISIONS = _Info(
+    'cruxVariationsRevisions', 'GenericSet', str
 )
-BRAVE_JOB_NAME = _Info('braveJobName', 'GenericSet', str)
-BRAVE_JOB_ID = _Info('braveJobId', 'GenericSet', str)
-BRAVE_TRACE_PATH = _Info('braveTracePath', 'GenericSet', str)
+CRUX_JOB_NAME = _Info('cruxJobName', 'GenericSet', str)
+CRUX_JOB_ID = _Info('cruxJobId', 'GenericSet', str)
+CRUX_TRACE_PATH = _Info('cruxTracePath', 'GenericSet', str)
 
 # Rewrite _CACHED_INFO_TYPES
 _CACHED_INFO_TYPES = _CreateCachedInfoTypes()

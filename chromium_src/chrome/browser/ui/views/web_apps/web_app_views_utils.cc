@@ -6,7 +6,7 @@
 #include "chrome/browser/ui/views/web_apps/web_app_views_utils.h"
 
 #include "base/check.h"
-#include "brave/browser/ui/brave_scheme_utils.h"
+#include "crux/browser/ui/crux_scheme_utils.h"
 
 #define CreateOriginLabelFromStartUrl CreateOriginLabelFromStartUrl_ChromiumImpl
 #include <chrome/browser/ui/views/web_apps/web_app_views_utils.cc>
@@ -20,7 +20,7 @@ std::unique_ptr<views::Label> CreateOriginLabelFromStartUrl(
       CreateOriginLabelFromStartUrl_ChromiumImpl(start_url, is_primary_text);
   CHECK(origin_label);
   auto label_text = std::u16string(origin_label->GetText());
-  brave_utils::ReplaceChromeToBraveScheme(label_text);
+  crux_utils::ReplaceChromeToCruxScheme(label_text);
   origin_label->SetText(label_text);
 
   return origin_label;

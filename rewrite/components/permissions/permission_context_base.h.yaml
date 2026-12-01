@@ -7,7 +7,7 @@ substitutions:
   - description: |
       Rename PermissionContextBase to PermissionContextBase_ChromiumImpl
 
-      This lets Brave shadow the upstream class with its own
+      This lets Crux shadow the upstream class with its own
       `permissions::PermissionContextBase` that reuses the name and derives from
       the renamed upstream class.
     rename_class:
@@ -15,13 +15,13 @@ substitutions:
       rename: PermissionContextBase_ChromiumImpl
 
   - description:
-      'Make PermissionDecided virtual to allow Brave override in derived class'
+      'Make PermissionDecided virtual to allow Crux override in derived class'
     make_virtual:
       class_name: PermissionContextBase_ChromiumImpl
       method_name: PermissionDecided
 
   - description:
-      'Add Brave PermissionContextBase as friend of
+      'Add Crux PermissionContextBase as friend of
       PermissionContextBase_ChromiumImpl'
     add_friend:
       class_name: PermissionContextBase_ChromiumImpl

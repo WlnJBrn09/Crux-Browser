@@ -4,10 +4,10 @@
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
 #include "base/strings/string_split.h"
-#include "brave/browser/tor/tor_profile_manager.h"
-#include "brave/components/tor/onion_location_tab_helper.h"
-#include "brave/components/tor/tor_navigation_throttle.h"
-#include "brave/net/proxy_resolution/proxy_config_service_tor.h"
+#include "crux/browser/tor/tor_profile_manager.h"
+#include "crux/components/tor/onion_location_tab_helper.h"
+#include "crux/components/tor/tor_navigation_throttle.h"
+#include "crux/net/proxy_resolution/proxy_config_service_tor.h"
 #include "chrome/browser/renderer_context_menu/render_view_context_menu_test_util.h"
 #include "chrome/browser/ui/actions/chrome_action_id.h"
 #include "chrome/browser/ui/views/page_action/page_action_view.h"

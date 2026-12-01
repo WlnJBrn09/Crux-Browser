@@ -137,7 +137,7 @@ def main() -> int:
     archive = _create_archive(args.out_dir.expanduser().resolve())
 
     if args.upload:
-        result = S3Uploader(bucket='brave-build-deps-public').upload(
+        result = S3Uploader(bucket='crux-build-deps-public').upload(
             archive, prefix='ast-grep', sign=False
         )
         logging.info('Upload summary:\n%s', summarise(result))
@@ -149,7 +149,7 @@ def main() -> int:
     logging.info('ast-grep package: %s', archive)
     logging.info('  sha256: %s  (%d bytes)', sha256, size)
     logging.info(
-        'Update EXTRA_DEPS with (from src/brave):\n\n'
+        'Update EXTRA_DEPS with (from src/crux):\n\n'
         'vpython3 tools/cr/install_extra_deps.py setdep \\\n'
         '  -r %s@%s,%s,%d',
         _extra_deps_path(),

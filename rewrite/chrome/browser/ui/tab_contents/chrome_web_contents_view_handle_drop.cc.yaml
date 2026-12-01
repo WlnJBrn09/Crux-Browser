@@ -23,5 +23,5 @@ substitutions:
     preempt_function_impl:
       function_name: HandleOnPerformingDrop
       code: |-
-        callback = brave::MaybeStripImageMetadataForDrop(web_contents,
+        callback = crux::MaybeStripImageMetadataForDrop(web_contents,
                                                          std::move(callback));

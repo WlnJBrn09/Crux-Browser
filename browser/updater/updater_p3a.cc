@@ -3,30 +3,30 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/updater/updater_p3a.h"
+#include "crux/browser/updater/updater_p3a.h"
 
 #include "base/check.h"
 #include "base/metrics/histogram_macros.h"
 #include "base/time/time.h"
 
-namespace brave_updater {
+namespace crux_updater {
 
-// This pref remembers whether Brave used Omaha 4 or the legacy updater in the
+// This pref remembers whether Crux used Omaha 4 or the legacy updater in the
 // last browser launch:
 constexpr char kLastLaunchUsedOmaha4Pref[] =
-    "brave.updater_p3a.last_launch_used_omaha4";
+    "crux.updater_p3a.last_launch_used_omaha4";
 
 // This pref remembers the version of the browser that was last launched:
 constexpr char kLastLaunchVersionPref[] =
-    "brave.updater_p3a.last_launch_version";
+    "crux.updater_p3a.last_launch_version";
 
 // This pref remembers when the browser was last updated:
-constexpr char kLastUpdateTimePref[] = "brave.updater_p3a.last_update_time";
+constexpr char kLastUpdateTimePref[] = "crux.updater_p3a.last_update_time";
 
 // This pref remembers whether the last update was done with Omaha 4 or the
 // legacy updater:
 constexpr char kLastUpdateUsedOmaha4Pref[] =
-    "brave.updater_p3a.last_update_used_omaha4";
+    "crux.updater_p3a.last_update_used_omaha4";
 
 void RegisterLocalStatePrefs(PrefRegistrySimple* registry) {
   registry->RegisterStringPref(kLastLaunchVersionPref, "");
@@ -81,4 +81,4 @@ void ReportLaunch(std::string current_version,
   UMA_HISTOGRAM_ENUMERATION(kUpdateStatusHistogramName, status);
 }
 
-}  // namespace brave_updater
+}  // namespace crux_updater

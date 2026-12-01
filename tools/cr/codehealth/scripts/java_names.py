@@ -3,9 +3,9 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Resolves the upstream Java names Brave hardcodes as strings, at two tags.
+"""Resolves the upstream Java names Crux hardcodes as strings, at two tags.
 
-Brave reaches into upstream Java by name in `BraveReflectionUtil` calls and in
+Crux reaches into upstream Java by name in `CruxReflectionUtil` calls and in
 `BytecodeTest` assertions. No compiler checks those names, and neither fails
 loudly when upstream renames a member or changes its parameters, so this
 resolves each one against the upstream source at an old and a new tag, and
@@ -20,7 +20,7 @@ sorts it into a bucket:
     fixed        resolves at the new tag, not at the old one
     fine         resolves at both
 
-Classes whose name starts with `Brave` resolve against the working tree, at
+Classes whose name starts with `Crux` resolve against the working tree, at
 both ends. Declarations are read with ast-grep's Java grammar. Exits with 1
 when anything broke.
 
@@ -346,7 +346,7 @@ class JavaSource:
 
 @dataclass(frozen=True)
 class Literal:
-    """A name Brave hardcodes as a string, and what it expects of it."""
+    """A name Crux hardcodes as a string, and what it expects of it."""
 
     family: str  # 'reflection' or 'bytecode'
     kind: str  # 'method', 'constructor', 'field' or 'class'
@@ -358,14 +358,14 @@ class Literal:
     params: tuple[str, ...] = ()
     returns: str | None = None
     static: bool | None = None
-    # From an `assertFalse` assertion: Brave's bytecode deletes the member from
+    # From an `assertFalse` assertion: Crux's bytecode deletes the member from
     # the built class, so the source must still have it for that to apply.
     deleted_by_bytecode: bool = False
 
     @property
-    def brave(self) -> bool:
-        """Whether the owner is Brave's, resolved in the working tree."""
-        return self.owner.rsplit('.', 1)[-1].startswith('Brave')
+    def crux(self) -> bool:
+        """Whether the owner is Crux's, resolved in the working tree."""
+        return self.owner.rsplit('.', 1)[-1].startswith('Crux')
 
     def describe(self) -> str:
         """The literal as Java would spell it, e.g. `Foo.go(Tab, int)`."""
@@ -433,10 +433,10 @@ class Literal:
 
 
 class LiteralCollector:
-    """Collects the literals from Brave's working tree."""
+    """Collects the literals from Crux's working tree."""
 
     _REFLECTION = re.compile(
-        r'BraveReflectionUtil\.(invokeMethod|getField|setField)\s*\('
+        r'CruxReflectionUtil\.(invokeMethod|getField|setField)\s*\('
     )
     _ASSERTION = re.compile(
         r'\b(methodExists|fieldExists|constructorsMatch|classExists)\s*\('
@@ -447,18 +447,18 @@ class LiteralCollector:
         self._root = root
 
     def collect(self) -> list[Literal]:
-        """Every literal in Brave's Java sources."""
+        """Every literal in Crux's Java sources."""
         literals: list[Literal] = []
         for path in self._java_files():
             text = (self._root / path).read_bytes().decode('utf-8')
             if path == _BYTECODE_TEST:
                 literals += self._assertions(path, text)
-            if 'BraveReflectionUtil.' in text:
+            if 'CruxReflectionUtil.' in text:
                 literals += self._reflections(path, text)
         return literals
 
     def _java_files(self) -> list[Path]:
-        output = repository.brave.run_git('ls-files', '--', '*.java')
+        output = repository.crux.run_git('ls-files', '--', '*.java')
         return [Path(p) for p in output.splitlines()]
 
     @staticmethod
@@ -489,7 +489,7 @@ class LiteralCollector:
     @classmethod
     def _param_token(cls, argument: str) -> str:
         """A parameter's simple type name, or `?` when the argument computes
-        the class (e.g. `BraveFoo.getHiddenTypeClass()`)."""
+        the class (e.g. `CruxFoo.getHiddenTypeClass()`)."""
         if token := cls._class_token(argument):
             return token
         named = re.fullmatch(r'getClassForPath\(\s*"([^"]+)"\s*\)', argument)
@@ -604,7 +604,7 @@ class LiteralCollector:
 
 
 class SourceTree:
-    """The Java sources of a tree: Chromium at a tag, or Brave's checkout."""
+    """The Java sources of a tree: Chromium at a tag, or Crux's checkout."""
 
     def __init__(self, repo: repository.Repository, tag: str | None) -> None:
         self._repo = repo
@@ -703,13 +703,13 @@ class NameCheck:
     COUNTED = (*LISTED, 'reviewed', 'unresolvable', 'fixed', 'fine')
 
     def __init__(self, old: str, new: str) -> None:
-        brave = SourceTree(repository.brave, None)
+        crux = SourceTree(repository.crux, None)
         self._trees = {
             False: (
                 SourceTree(repository.chromium, old),
                 SourceTree(repository.chromium, new),
             ),
-            True: (brave, brave),
+            True: (crux, crux),
         }
 
     @staticmethod
@@ -725,7 +725,7 @@ class NameCheck:
         """Each literal's result."""
         results = []
         for literal in literals:
-            old, new = self._trees[literal.brave]
+            old, new = self._trees[literal.crux]
             results.append(
                 Result(
                     literal,
@@ -762,7 +762,7 @@ def main() -> int:
         parser.error('expected OLD..NEW')
 
     results = NameCheck(old, new).run(
-        LiteralCollector(repository.brave.root).collect()
+        LiteralCollector(repository.crux.root).collect()
     )
     counts = Counter(r.bucket for r in results)
     if args.json:

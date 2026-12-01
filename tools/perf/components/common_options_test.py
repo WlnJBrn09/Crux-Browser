@@ -36,7 +36,7 @@ class TestCommonOptions(unittest.TestCase):
     self.assertEqual(options.mode, PerfMode.RUN)
     config = load_config(options)
     self.assertEqual(
-      config['configurations'][0]['profile'], 'brave-typical-mac'
+      config['configurations'][0]['profile'], 'crux-typical-mac'
     )
 
   def test_ci_chromium(self):
@@ -67,7 +67,7 @@ class TestCommonOptions(unittest.TestCase):
     self.assertEqual(options.upload, True)
 
     self.assertTrue(
-      options.config.endswith('brave-mac-arm64-mac-mini1-sf.json5')
+      options.config.endswith('crux-mac-arm64-mac-mini1-sf.json5')
     )
     self.assertTrue(load_config(options))
 

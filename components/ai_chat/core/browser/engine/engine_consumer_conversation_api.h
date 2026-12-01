@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_ENGINE_CONSUMER_CONVERSATION_API_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_ENGINE_CONSUMER_CONVERSATION_API_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_ENGINE_CONSUMER_CONVERSATION_API_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_ENGINE_CONSUMER_CONVERSATION_API_H_
 
 #include <memory>
 #include <string>
@@ -12,10 +12,10 @@
 #include <vector>
 
 #include "base/memory/weak_ptr.h"
-#include "brave/components/ai_chat/core/browser/engine/conversation_api_client.h"
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/browser/engine/conversation_api_client.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
 
 template <class T>
 class scoped_refptr;
@@ -35,9 +35,9 @@ class LeoModelOptions;
 class ModelOptions;
 }  // namespace mojom
 
-// An AI Chat engine consumer that uses the remote HTTP Brave Conversation API
+// An AI Chat engine consumer that uses the remote HTTP Crux Conversation API
 // which is using OpenAI API format with some customization, such as a
-// customized content block type handled by Brave aichat server.
+// customized content block type handled by Crux aichat server.
 // Converts between AI Chat's Conversation actions and data model
 // (history, associated content, suggested questions, etc.) and the Conversation
 // API's request/response format.
@@ -114,4 +114,4 @@ class EngineConsumerConversationAPI : public EngineConsumer {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_ENGINE_CONSUMER_CONVERSATION_API_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_ENGINE_CONSUMER_CONVERSATION_API_H_

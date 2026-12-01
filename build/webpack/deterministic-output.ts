@@ -23,7 +23,7 @@ export const deterministicOptimization: NonNullable<
 /**
  * Generate module IDs relative to the gen dir since we want identical output
  * per-platform for mac Universal builds. If they remain relative to the
- * src/brave working directory then the paths could include the platform
+ * src/crux working directory then the paths could include the platform
  * architecture and therefore be different, e.g. ../out/Release_arm64/gen
  *
  * We can't use DeterministicModuleIdsPlugin because the concatenated modules

@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/resources/settings/clear_browsing_data_dialog/clear_browsing_data_browser_proxy.ts b/chrome/browser/resources/settings/clear_browsing_data_dialog/clear_browsing_data_browser_proxy.ts
-index dfc4a47f196c1eeee04e58d66907ce6633c868ae..ca5d1e1b82542362f8d2701441be78de8337bf2e 100644
+index dfc4a47f196c1eeee04e58d66907ce6633c868ae..3a43b930ba5dcb54439ec1a68d4f929c9d8129fb 100644
 --- a/chrome/browser/resources/settings/clear_browsing_data_dialog/clear_browsing_data_browser_proxy.ts
 +++ b/chrome/browser/resources/settings/clear_browsing_data_dialog/clear_browsing_data_browser_proxy.ts
 @@ -44,6 +44,9 @@ export enum BrowsingDataType {
@@ -7,7 +7,7 @@ index dfc4a47f196c1eeee04e58d66907ce6633c868ae..ca5d1e1b82542362f8d2701441be78de
    // TABS = 8, Not used on Desktop.
    SKILLS = 9,
 +// <if expr="enable_ai_chat">
-+  BRAVE_AI_CHAT = 10,
++  CRUX_AI_CHAT = 10,
 +// </if>
  }
  // LINT.ThenChange(/components/browsing_data/core/browsing_data_utils.h:BrowsingDataType)

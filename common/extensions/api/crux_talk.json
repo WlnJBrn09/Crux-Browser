@@ -1,0 +1,37 @@
+// This Source Code Form is subject to the terms of the Mozilla Public
+// License, v. 2.0. If a copy of the MPL was not distributed with this
+// file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+[
+  {
+    "namespace": "cruxTalk",
+    "description": "Use the <code>chrome.cruxTalk</code> API to to receive info pertaining to the Crux Talk feature.",
+    "compiler_options": {
+      "implemented_in": "crux/browser/extensions/api/crux_talk_api.h"
+    },
+    "events": [
+    ],
+    "functions": [
+      {
+        "name": "isSupported",
+        "type": "function",
+        "description": "Fetches whether or not Crux Talk is supported",
+        "parameters": [],
+        "returns_async": {
+          "name": "callback",
+          "parameters": [
+            {
+              "name": "supported",
+              "type": "boolean"
+            }
+          ],
+          "does_not_support_promises": "Requires refactoring"
+        }
+      }
+    ],
+    "types": [
+    ],
+    "properties": {
+    }
+  }
+]

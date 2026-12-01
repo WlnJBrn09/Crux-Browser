@@ -3,13 +3,13 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/brave_vpn/common/buildflags/buildflags.gni")
+import("//crux/components/crux_vpn/common/buildflags/buildflags.gni")
 import("//build/config/clang/clang.gni")
 import("//build/config/rust.gni")
 import("//build/config/sysroot.gni")
 
-assert(enable_brave_vpn_v2_apps,
-       "BoringTun is only buildable when Brave VPN apps are enabled")
+assert(enable_crux_vpn_v2_apps,
+       "BoringTun is only buildable when Crux VPN apps are enabled")
 
 action("boringtun") {
   script = "build.py"

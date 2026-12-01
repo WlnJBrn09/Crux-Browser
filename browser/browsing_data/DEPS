@@ -1,9 +1,9 @@
 include_rules = [
-  "+brave/browser/containers",
-  "+brave/components/containers/buildflags",
-  "+brave/components/containers/content/browser",
-  "+brave/components/containers/core/browser",
-  "+brave/components/containers/core/common",
-  "+brave/components/content_settings/core/browser",
-  "+brave/components/content_settings/core/common",
+  "+crux/browser/containers",
+  "+crux/components/containers/buildflags",
+  "+crux/components/containers/content/browser",
+  "+crux/components/containers/core/browser",
+  "+crux/components/containers/core/common",
+  "+crux/components/content_settings/core/browser",
+  "+crux/components/content_settings/core/common",
 ]

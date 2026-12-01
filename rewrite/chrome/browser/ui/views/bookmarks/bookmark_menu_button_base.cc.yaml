@@ -12,4 +12,4 @@ substitutions:
       own layer. Otherwise, the ink drop will be rendered over the label.
     regex:
       pattern: 'views::InstallPillHighlightPathGenerator(this);'
-      replace: 'brave::RestyleBookmarkLabel(label());'
+      replace: 'crux::RestyleBookmarkLabel(label());'

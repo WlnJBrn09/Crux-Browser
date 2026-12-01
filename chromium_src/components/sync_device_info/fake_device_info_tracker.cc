@@ -10,7 +10,7 @@ namespace syncer {
 void FakeDeviceInfoTracker::DeleteDeviceInfo(const std::string& client_id,
                                              base::OnceClosure callback) {}
 
-std::vector<DeviceInfo> FakeDeviceInfoTracker::GetAllBraveDeviceInfo() const {
+std::vector<DeviceInfo> FakeDeviceInfoTracker::GetAllCruxDeviceInfo() const {
   return std::vector<DeviceInfo>();
 }
 

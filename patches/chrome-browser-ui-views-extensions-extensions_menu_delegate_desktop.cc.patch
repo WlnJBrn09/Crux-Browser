@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/extensions/extensions_menu_delegate_desktop.cc b/chrome/browser/ui/views/extensions/extensions_menu_delegate_desktop.cc
-index 008fe2c9c727983f17c33d1c475f1ee522008996..d3f71206e97f7cf63757e80d08dced0d03639398 100644
+index 008fe2c9c727983f17c33d1c475f1ee522008996..025e6861bdb3ba6daaf195c5a2ff8d73f797a304 100644
 --- a/chrome/browser/ui/views/extensions/extensions_menu_delegate_desktop.cc
 +++ b/chrome/browser/ui/views/extensions/extensions_menu_delegate_desktop.cc
 @@ -415,7 +415,8 @@ void ExtensionsMenuDelegateDesktop::OnUserPermissionsSettingsChanged() {
@@ -8,7 +8,7 @@ index 008fe2c9c727983f17c33d1c475f1ee522008996..d3f71206e97f7cf63757e80d08dced0d
  void ExtensionsMenuDelegateDesktop::OpenMainPage() {
 -  auto main_page = std::make_unique<ExtensionsMenuMainPageView>(browser_, this);
 +  auto main_page =
-+      std::make_unique<BraveExtensionsMenuMainPageView>(browser_, this);
++      std::make_unique<CruxExtensionsMenuMainPageView>(browser_, this);
    UpdateMainPage(main_page.get());
    PopulateMainPage(main_page.get());
    if (main_page->GetMenuEntries().empty()) {

@@ -1,0 +1,136 @@
+# Copyright (c) 2024 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+static_library("browser") {
+  sources = [
+    "ad_block_component_filters_provider.cc",
+    "ad_block_component_filters_provider.h",
+    "ad_block_component_installer.cc",
+    "ad_block_component_installer.h",
+    "ad_block_component_service_manager.cc",
+    "ad_block_component_service_manager.h",
+    "ad_block_custom_filter_reset_util.cc",
+    "ad_block_custom_filter_reset_util.h",
+    "ad_block_custom_filters_provider.cc",
+    "ad_block_custom_filters_provider.h",
+    "ad_block_custom_resource_provider.cc",
+    "ad_block_custom_resource_provider.h",
+    "ad_block_dat_cache_manager.cc",
+    "ad_block_dat_cache_manager.h",
+    "ad_block_default_resource_provider.cc",
+    "ad_block_default_resource_provider.h",
+    "ad_block_engine.cc",
+    "ad_block_engine.h",
+    "ad_block_engine_wrapper.cc",
+    "ad_block_engine_wrapper.h",
+    "ad_block_filter_list_catalog_provider.cc",
+    "ad_block_filter_list_catalog_provider.h",
+    "ad_block_filters_provider.cc",
+    "ad_block_filters_provider.h",
+    "ad_block_filters_provider_manager.cc",
+    "ad_block_filters_provider_manager.h",
+    "ad_block_list_p3a.cc",
+    "ad_block_list_p3a.h",
+    "ad_block_localhost_filters_provider.cc",
+    "ad_block_localhost_filters_provider.h",
+    "ad_block_request_type.h",
+    "ad_block_resource_provider.cc",
+    "ad_block_resource_provider.h",
+    "ad_block_service.cc",
+    "ad_block_service.h",
+    "ad_block_service_helper.cc",
+    "ad_block_service_helper.h",
+    "ad_block_subscription_download_client.cc",
+    "ad_block_subscription_download_client.h",
+    "ad_block_subscription_download_manager.cc",
+    "ad_block_subscription_download_manager.h",
+    "ad_block_subscription_filters_provider.cc",
+    "ad_block_subscription_filters_provider.h",
+    "ad_block_subscription_service_manager.cc",
+    "ad_block_subscription_service_manager.h",
+    "ad_block_subscription_service_manager_observer.h",
+    "crux_shields_locale_utils.cc",
+    "crux_shields_locale_utils.h",
+    "crux_shields_p3a.cc",
+    "crux_shields_p3a.h",
+    "crux_shields_settings_service.cc",
+    "crux_shields_settings_service.h",
+    "crux_shields_utils.cc",
+    "crux_shields_utils.h",
+    "filter_list_catalog_entry.cc",
+    "filter_list_catalog_entry.h",
+  ]
+  deps = [
+    "//base",
+    "//crux/components/crux_component_updater/browser",
+    "//crux/components/crux_shields/core/common",
+    "//crux/components/crux_shields/core/common:mojom",
+    "//crux/components/constants",
+    "//crux/components/content_settings/core/common",
+    "//crux/components/https_upgrade_exceptions/browser",
+    "//crux/components/p3a",
+    "//crux/components/p3a_utils",
+    "//crux/components/query_filter/common",
+    "//crux/components/webcompat/core/common",
+    "//components/component_updater",
+    "//components/content_settings/core/browser",
+    "//components/content_settings/core/browser:cookie_settings",
+    "//components/content_settings/core/common",
+    "//components/crx_file",
+    "//components/download/public/background_service:public",
+    "//components/keyed_service/core",
+    "//components/pref_registry",
+    "//components/prefs",
+    "//components/value_store",
+    "//crypto",
+    "//net",
+    "//services/network/public/cpp",
+    "//url",
+  ]
+  public_deps = [
+    "//base",
+    "//crux/components/crux_shields/core/common/adblock",
+  ]
+}
+
+source_set("unit_tests") {
+  testonly = true
+
+  sources = [
+    "ad_block_custom_resource_provider_unittest.cc",
+    "crux_shields_locale_utils_unittest.cc",
+    "crux_shields_settings_service_unittest.cc",
+  ]
+
+  deps = [
+    ":browser",
+    ":test_support",
+    "//base/test:test_support",
+    "//crux/components/crux_shields/core/common",
+    "//crux/components/crux_shields/core/common/adblock",
+    "//crux/components/constants",
+    "//crux/components/query_filter/common",
+    "//components/content_settings/core/browser",
+    "//components/content_settings/core/common",
+    "//components/content_settings/core/test:test_support",
+    "//components/prefs",
+    "//components/prefs:test_support",
+    "//components/sync_preferences:test_support",
+    "//testing/gtest",
+    "//url",
+  ]
+}
+
+static_library("test_support") {
+  testonly = true
+  sources = [
+    "crux_shields_test_utils.cc",
+    "crux_shields_test_utils.h",
+  ]
+  deps = [
+    ":browser",
+    "//base",
+  ]
+}

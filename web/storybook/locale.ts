@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import braveComponentsStrings from 'gen/components/grit/brave_components_webui_mock_strings'
+import cruxComponentsStrings from 'gen/components/grit/crux_components_webui_mock_strings'
 
 // When building Storybook in transpileOnly mode `const enums` are not
 // preserved - to get around this we create a proxy which will return the
@@ -18,13 +18,13 @@ import braveComponentsStrings from 'gen/components/grit/brave_components_webui_m
 )
 
 let locale: Record<string, string> = {
-  ...braveComponentsStrings,
+  ...cruxComponentsStrings,
   about: 'about',
   accept: 'Accept',
   activityCopy:
-    ' Brave Software. Brave is a registered trademark of Brave Software. Site names may be trademarks or registered trademarks of the site owner.',
+    ' Brave Software. Crux is a registered trademark of Brave Software. Site names may be trademarks or registered trademarks of the site owner.',
   activityNote:
-    'To protect your privacy, this Brave Rewards statement is not saved, recorded or logged anywhere other than on your device (this computer). It cannot be retrieved from Brave in the event of data loss on your device.',
+    'To protect your privacy, this Crux Rewards statement is not saved, recorded or logged anywhere other than on your device (this computer). It cannot be retrieved from Crux in the event of data loss on your device.',
   ads: 'Ads',
   ad: 'Ad',
   adsCurrentlyViewing: 'Your setting: maximum ads per hour: ',
@@ -42,21 +42,21 @@ let locale: Record<string, string> = {
   backupWalletTitle: 'Backup Wallet',
   balanceUnavailable: 'Unavailable',
   bat: 'BAT',
-  braveAdsDesc:
+  cruxAdsDesc:
     'No action required. Just collect tokens. Your data is safe with our Shields.',
-  braveAdsTitle: 'Brave Ads',
-  braveAdsLaunchTitle: 'Brave Ads has arrived!',
-  braveContributeDesc:
+  cruxAdsTitle: 'Crux Ads',
+  cruxAdsLaunchTitle: 'Crux Ads has arrived!',
+  cruxContributeDesc:
     'Set budget and browse normally. Your favorite sites get paid automatically.',
-  braveContributeTitle: 'Auto-Contribute',
-  braveRewards: 'Brave Rewards',
-  braveRewardsDesc:
+  cruxContributeTitle: 'Auto-Contribute',
+  cruxRewards: 'Crux Rewards',
+  cruxRewardsDesc:
     'Earn tokens for viewing privacy-respecting ads, and pay it forward by supporting content creators you love!',
-  braveRewardsOptInText: "Yes, I'm In!",
-  braveRewardsSubTitle: 'Get Rewarded for Browsing!',
-  braveRewardsTeaser: 'How it works...',
-  braveRewardsTitle: 'Brave Rewards',
-  braveVerified: 'Verified Creators',
+  cruxRewardsOptInText: "Yes, I'm In!",
+  cruxRewardsSubTitle: 'Get Rewarded for Browsing!',
+  cruxRewardsTeaser: 'How it works...',
+  cruxRewardsTitle: 'Crux Rewards',
+  cruxVerified: 'Verified Creators',
   cancel: 'Cancel',
   category: 'Category',
   changeAmount: 'Change amount',
@@ -72,12 +72,12 @@ let locale: Record<string, string> = {
   disabledPanelOff: 'Off',
   disabledPanelSettings: 'Settings.',
   disabledPanelPrivateText:
-    'Brave Rewards is not available while in a Private Window.',
+    'Crux Rewards is not available while in a Private Window.',
   disabledPanelText:
     'You are not currently accruing any Rewards benefits while browsing. Turn Rewards back on in',
   disabledPanelTextTwo:
     'Earn by viewing privacy-respecting ads, and pay it forward to support content creators you love.',
-  disabledPanelTitle: 'Brave Rewards is',
+  disabledPanelTitle: 'Crux Rewards is',
   dismiss: 'Closed',
   dndCaptchaText1: 'Drag and drop the token logo onto the',
   dndCaptchaText2: 'target',
@@ -87,7 +87,7 @@ let locale: Record<string, string> = {
   downloadPDF: 'Download as PDF',
   earningsAds: 'Earnings from Ads',
   earningsViewDepositHistory: 'View deposit history',
-  enableRewards: 'Enable Brave Rewards',
+  enableRewards: 'Enable Crux Rewards',
   excludeSite: 'Exclude this site',
   excludedSites: 'Sites Excluded',
   excludedSitesText: 'Sites excluded from Auto-Contributions:',
@@ -118,7 +118,7 @@ let locale: Record<string, string> = {
   monthlyTipsBang: 'Monthly Contributions!',
   nextContribution: 'Next Contribution',
   noActivity: 'No activities yet…',
-  noAdsHistory: 'There is currently no Brave Ads history',
+  noAdsHistory: 'There is currently no Crux Ads history',
   notEnoughTokens: 'Not enough tokens.',
   off: 'off',
   ok: 'ok',
@@ -150,19 +150,19 @@ let locale: Record<string, string> = {
   recurringDonations: 'Monthly Contributions',
   relaunch: 'Relaunch',
   remove: 'remove',
-  resetWallet: 'Reset Brave Rewards',
+  resetWallet: 'Reset Crux Rewards',
   removeAdFromSaved: 'Remove From Saved',
   clearExcludeList: 'Clear exclude list',
   removeFromExcluded: 'Remove from excluded',
   reviewSitesMsg: 'Your pinned sites have been moved to',
   rewardsBannerText1:
-    'Thanks for stopping by. We joined Brave’s vision of protecting your privacy because we believe that fans like you would support us in our effort to keep the web a clean and safe place to be.',
+    'Thanks for stopping by. We joined Crux’s vision of protecting your privacy because we believe that fans like you would support us in our effort to keep the web a clean and safe place to be.',
   rewardsContribute: 'Auto-Contribute',
   rewardsContributeAttention: 'Attention',
   rewardsExcludedText1: "You've excluded",
   rewardsExcludedText2: 'sites from Auto-Contribute.',
   rewardsSummary: 'Rewards Summary',
-  rewardsWidgetBraveRewards: 'Brave Rewards',
+  rewardsWidgetCruxRewards: 'Crux Rewards',
   saveAd: 'Save',
   saved: 'Saved',
   seeAllItems: 'See all {{numItems}} items',
@@ -170,9 +170,9 @@ let locale: Record<string, string> = {
   sendDonation: 'Send my donation',
   sendTip: 'Send my Contribution',
   serviceText:
-    "By clicking 'Enable Brave Rewards', you indicate that you have read and agree to the",
+    "By clicking 'Enable Crux Rewards', you indicate that you have read and agree to the",
   serviceTextToggle:
-    'By turning on Brave Rewards, you indicate that you have read and agree to the',
+    'By turning on Crux Rewards, you indicate that you have read and agree to the',
   serviceTextPanelWelcome:
     'By clicking ‘Join Rewards’, you indicate that you have read and agree to the',
   serviceTextWelcome:
@@ -200,7 +200,7 @@ let locale: Record<string, string> = {
   transactions: 'Transactions',
   turnOnAds: 'Turn on Ads',
   turnOnRewardsDesc:
-    'This enables both Brave Ads and Auto-Contribute. You can always opt out each any time.',
+    'This enables both Crux Ads and Auto-Contribute. You can always opt out each any time.',
   turnOnRewardsTitle: 'Turn on Rewards',
   tweetNow: 'Tweet',
   type: 'Type',
@@ -208,7 +208,7 @@ let locale: Record<string, string> = {
   unVerifiedCheck: 'Refresh status',
   unVerifiedPublisher: 'Unverified',
   unVerifiedText:
-    'This creator has not yet signed up to receive contributions from Brave users.',
+    'This creator has not yet signed up to receive contributions from Crux users.',
   unVerifiedTextMore: 'Learn more.',
   verifiedPublisher: 'Verified Creator',
   verifyWalletTitle: 'Verify your wallet',
@@ -226,7 +226,7 @@ let locale: Record<string, string> = {
   walletFailedText: 'Please check your internet connection.',
   walletGoToVerifyPage: 'Complete wallet verification',
   walletGoToUphold: 'Go to your Uphold account',
-  walletDisconnect: 'Log out from Brave Rewards',
+  walletDisconnect: 'Log out from Crux Rewards',
   walletVerificationButton: 'Verify wallet',
   walletVerificationFooter: 'Our wallet service is provided by Uphold',
   walletVerificationList1:
@@ -234,7 +234,7 @@ let locale: Record<string, string> = {
   walletVerificationList2:
     'Purchase additional BAT with credit cards and other sources',
   walletVerificationList3:
-    'Withdraw BAT that you may have previously added to your Brave Rewards wallet',
+    'Withdraw BAT that you may have previously added to your Crux Rewards wallet',
   walletVerificationListHeader: 'Benefits of verifying',
   walletVerificationNote1:
     'Uphold may require you to verify your identity based on services requested.',
@@ -247,19 +247,19 @@ let locale: Record<string, string> = {
   welcomeButtonTextOne: 'Start Earning Now!',
   welcomeButtonTextTwo: 'Join Rewards',
   welcomeDescOne:
-    'You can now earn tokens for watching privacy focused Brave Ads. Your contribution stays the same.',
+    'You can now earn tokens for watching privacy focused Crux Ads. Your contribution stays the same.',
   welcomeDescTwo:
     'Earn tokens for watching Ads and pay it forward to your favorite content creators.',
   welcomeFooterTextOne: 'Check out what’s improved',
   welcomeFooterTextTwo: 'Learn More',
-  welcomeHeaderOne: 'Brave Payments is now Brave Rewards with many upgrades.',
+  welcomeHeaderOne: 'Crux Payments is now Crux Rewards with many upgrades.',
   welcomeHeaderTwo:
-    'You are about to start a very Brave way to browse the web.',
-  whyBraveRewards: 'Why Brave Rewards?',
-  whyBraveRewardsDesc1:
+    'You are about to start a very Crux way to browse the web.',
+  whyCruxRewards: 'Why Crux Rewards?',
+  whyCruxRewardsDesc1:
     'With conventional browsers, you pay to browse the web by viewing ads with your valuable attention, spending your valuable time downloading invasive ad technology, that transmits your valuable private data to advertisers — without your consent.',
-  whyBraveRewardsDesc2:
-    "Well, you've come to the right place. Brave welcomes you to the new internet. One where your time is valued, your personal data is kept private, and you actually get paid for your attention.",
+  whyCruxRewardsDesc2:
+    "Well, you've come to the right place. Crux welcomes you to the new internet. One where your time is valued, your personal data is kept private, and you actually get paid for your attention.",
   whyHow: 'Why & How',
   yourWallet: 'Your wallet',
   // New Tab Page
@@ -275,8 +275,8 @@ let locale: Record<string, string> = {
   hide: 'Hide',
   dashboardSettingsTitle: 'Customize Dashboard',
   showBackgroundImg: 'Show background image',
-  showBraveStats: 'Show Brave Stats',
-  braveTalkWidgetTitle: 'Brave Talk',
+  showCruxStats: 'Show Crux Stats',
+  cruxTalkWidgetTitle: 'Crux Talk',
   showClock: 'Show Clock',
   showTopSites: 'Show Top Sites',
   showRewards: 'Show Rewards',

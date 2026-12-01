@@ -67,17 +67,17 @@ class CmdDescribeTest(unittest.TestCase):
             self._describe('nope')
 
     def test_human_report_never_prints_secret_values(self):
-        testing_support.use_dotenv(self, 'brave_services_key=super-secret\n')
+        testing_support.use_dotenv(self, 'crux_services_key=super-secret\n')
         write_builder(
             self.output_dir,
             'b',
             gn_args={
                 **testing_support.GN_ARGS,
-                'secrets': {'brave_services_key': 'BRAVE_SERVICES_KEY'},
+                'secrets': {'crux_services_key': 'CRUX_SERVICES_KEY'},
             },
         )
         output = self._describe('b')
-        self.assertIn('secrets: brave_services_key', output)
+        self.assertIn('secrets: crux_services_key', output)
         self.assertNotIn('super-secret', output)
 
     def test_human_report_separates_build_and_sync_targets(self):

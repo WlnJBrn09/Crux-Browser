@@ -70,7 +70,7 @@ import gitiles  # pylint: disable=wrong-import-position
 import toolchain_publish  # pylint: disable=wrong-import-position
 from upload import sha256_file  # pylint: disable=wrong-import-position
 
-TOOLCHAIN_BUCKET = 'brave-build-deps-internal'
+TOOLCHAIN_BUCKET = 'crux-build-deps-internal'
 TOOLCHAIN_BUCKET_PREFIX = 'windows-hermetic-toolchain'
 PACKAGE_DOWNLOAD_URL_BASE = (
     'https://vhemnu34de4lf5cj6bx2wwshyy0egdxk.lambda-url.us-west-2.on.aws/'
@@ -298,7 +298,7 @@ class ToolchainBuilder:
     3. **Package** (`_build_archive`): runs depot_tools'
        `win_toolchain/package_from_installed.py` to produce a content-hash-named
        `<toolchain_hash>.zip`.
-    4. **Index** (`_write_index`): writes Brave's sibling YAML index, named
+    4. **Index** (`_write_index`): writes Crux's sibling YAML index, named
        after the upstream `TOOLCHAIN_HASH` pin so it is queryable by what
        `build/vs_toolchain.py` pins.
     """
@@ -324,7 +324,7 @@ class ToolchainBuilder:
 
     @property
     def _index_path(self) -> Path:
-        """Path of Brave's sibling YAML index. See `toolchain_index_name`."""
+        """Path of Crux's sibling YAML index. See `toolchain_index_name`."""
         if self._upstream_sdk_info is None:
             raise RuntimeError(
                 '_load_upstream_sdk_info() must run before _index_path'
@@ -607,7 +607,7 @@ class ToolchainBuilder:
         )[0]
 
     def _write_index(self, archive: Path) -> None:
-        """Write Brave's sibling `<toolchain_hash>.yaml` bucket index."""
+        """Write Crux's sibling `<toolchain_hash>.yaml` bucket index."""
         assert self._upstream_sdk_info is not None
         sdk_info = self._upstream_sdk_info
         vswhere_instance = self._installed_vs_instance()
@@ -628,7 +628,7 @@ class ToolchainBuilder:
             'installed_vs_display_name': vswhere_instance['displayName'],
             'chromium_tag': self._chromium_tag,
         }
-        index['brave_core_commit'] = toolchain_publish.brave_core_commit()
+        index['crux_core_commit'] = toolchain_publish.crux_core_commit()
 
         toolchain_publish.write_index_file(self._index_path, index)
 

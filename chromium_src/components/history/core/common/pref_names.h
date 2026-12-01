@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_HISTORY_CORE_COMMON_PREF_NAMES_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_HISTORY_CORE_COMMON_PREF_NAMES_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_HISTORY_CORE_COMMON_PREF_NAMES_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_HISTORY_CORE_COMMON_PREF_NAMES_H_
 
 #include <components/history/core/common/pref_names.h>  // IWYU pragma: export
 
 namespace prefs {
 
 // Number of days to retain browsing history. -1 keeps history forever.
-inline constexpr char kBraveHistoryRetentionDays[] =
-    "brave.history.retention_days";
+inline constexpr char kCruxHistoryRetentionDays[] =
+    "crux.history.retention_days";
 
 }  // namespace prefs
 
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_HISTORY_CORE_COMMON_PREF_NAMES_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_HISTORY_CORE_COMMON_PREF_NAMES_H_

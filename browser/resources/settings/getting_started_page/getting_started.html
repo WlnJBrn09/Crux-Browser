@@ -2,22 +2,22 @@
 </style>
 
 <template is="dom-if" if="[[accountState_]]">
-  <settings-section page-title="[[getBraveAccountSectionTitle_()]]">
+  <settings-section page-title="[[getCruxAccountSectionTitle_()]]">
     <template is="dom-if" if="[[isLoggedOutWithoutVerification_]]">
-      <brave-account-logged-out-row
+      <crux-account-logged-out-row
           browser-proxy="[[accountBrowserProxy_]]"
           state="[[accountState_.loggedOut]]">
-      </brave-account-logged-out-row>
+      </crux-account-logged-out-row>
     </template>
     <template is="dom-if" if="[[!isLoggedOutWithoutVerification_]]">
-      <brave-account-compact-row></brave-account-compact-row>
+      <crux-account-compact-row></crux-account-compact-row>
     </template>
   </settings-section>
 </template>
 
 <settings-section
   id="getStarted"
-  page-title="$i18n{braveCustomizeBraveTitle}">
+  page-title="$i18n{cruxCustomizeCruxTitle}">
   <settings-people-page
     page-visibility="[[pageVisibility]]">
   </settings-people-page>

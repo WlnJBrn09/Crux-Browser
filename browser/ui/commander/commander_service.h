@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_COMMANDER_COMMANDER_SERVICE_H_
-#define BRAVE_BROWSER_UI_COMMANDER_COMMANDER_SERVICE_H_
+#ifndef CRUX_BROWSER_UI_COMMANDER_COMMANDER_SERVICE_H_
+#define CRUX_BROWSER_UI_COMMANDER_COMMANDER_SERVICE_H_
 
 #include <memory>
 #include <string>
@@ -13,10 +13,10 @@
 #include "base/memory/weak_ptr.h"
 #include "base/observer_list.h"
 #include "base/scoped_observation.h"
-#include "brave/browser/ui/commander/command_source.h"
-#include "brave/browser/ui/commander/ranker.h"
-#include "brave/components/commander/browser/commander_frontend_delegate.h"
-#include "brave/components/commander/browser/commander_item_model.h"
+#include "crux/browser/ui/commander/command_source.h"
+#include "crux/browser/ui/commander/ranker.h"
+#include "crux/components/commander/browser/commander_frontend_delegate.h"
+#include "crux/components/commander/browser/commander_item_model.h"
 #include "chrome/browser/ui/browser_window/public/browser_collection_observer.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "components/keyed_service/core/keyed_service.h"
@@ -109,4 +109,4 @@ class CommanderService : public CommanderFrontendDelegate,
 };
 }  // namespace commander
 
-#endif  // BRAVE_BROWSER_UI_COMMANDER_COMMANDER_SERVICE_H_
+#endif  // CRUX_BROWSER_UI_COMMANDER_COMMANDER_SERVICE_H_

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/speedreader/speedreader_rewriter_service.h"
+#include "crux/components/speedreader/speedreader_rewriter_service.h"
 
 #include <string_view>
 
@@ -20,11 +20,11 @@
 #include "base/task/bind_post_task.h"
 #include "base/task/sequenced_task_runner.h"
 #include "base/task/thread_pool.h"
-#include "brave/components/speedreader/common/features.h"
-#include "brave/components/speedreader/common/url_readable_hints.h"
-#include "brave/components/speedreader/rust/ffi/speedreader.h"
-#include "brave/components/speedreader/speedreader_util.h"
-#include "components/grit/brave_components_resources.h"
+#include "crux/components/speedreader/common/features.h"
+#include "crux/components/speedreader/common/url_readable_hints.h"
+#include "crux/components/speedreader/rust/ffi/speedreader.h"
+#include "crux/components/speedreader/speedreader_util.h"
+#include "components/grit/crux_components_resources.h"
 #include "crypto/hash.h"
 #include "ui/base/resource/resource_bundle.h"
 #include "url/gurl.h"
@@ -52,12 +52,12 @@ std::string WrapStylesheetWithCSP(const std::string& stylesheet,
   const auto make_style_data = [](std::string_view id, std::string_view data) {
     const std::string sha256 = base::Base64Encode(crypto::hash::Sha256(data));
 
-    return base::StrCat({"<script type=\"brave-style-data\" id=\"", id,
+    return base::StrCat({"<script type=\"crux-style-data\" id=\"", id,
                          "\" integrity=\"", sha256, "\">", data, "</script>"});
   };
 
   return base::StrCat({kCSP,
-                       make_style_data("brave_speedreader_style", stylesheet),
+                       make_style_data("crux_speedreader_style", stylesheet),
                        make_style_data("atkinson_hyperligible_font", atkinson),
                        make_style_data("open_dyslexic_font", open_dyslexic)});
 }

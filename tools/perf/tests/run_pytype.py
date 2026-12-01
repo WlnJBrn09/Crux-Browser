@@ -41,9 +41,9 @@ def main() -> int:
   os.environ["PATH"] = python3_dir_path + os.pathsep + os.environ["PATH"]
 
   # set PYTHONPATH explicitly to avoid issues with src/third_party/depot_tools
-  brave_script_dir = os.path.join(TESTING_DIR, os.pardir, os.pardir, 'script')
-  assert os.path.exists(brave_script_dir)
-  os.environ['PYTHONPATH'] = brave_script_dir
+  crux_script_dir = os.path.join(TESTING_DIR, os.pardir, os.pardir, 'script')
+  assert os.path.exists(crux_script_dir)
+  os.environ['PYTHONPATH'] = crux_script_dir
 
   args = [sys.executable, '-m', 'pytype', '.', '--keep-going', '--jobs=auto']
   try:

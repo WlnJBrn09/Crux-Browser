@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_SERVICE_DELEGATE_H_
-#define BRAVE_COMPONENTS_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_SERVICE_DELEGATE_H_
+#ifndef CRUX_COMPONENTS_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_SERVICE_DELEGATE_H_
+#define CRUX_COMPONENTS_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_SERVICE_DELEGATE_H_
 
 #include "base/functional/callback.h"
-#include "brave/components/brave_shields/core/common/shields_settings.mojom-data-view.h"
-#include "brave/components/ephemeral_storage/ephemeral_storage_types.h"
+#include "crux/components/crux_shields/core/common/shields_settings.mojom-data-view.h"
+#include "crux/components/ephemeral_storage/ephemeral_storage_types.h"
 #include "url/gurl.h"
 
 namespace ephemeral_storage {
@@ -36,7 +36,7 @@ class EphemeralStorageServiceDelegate {
   // Returns the AutoShredMode configuration for the given URL when the
   // auto-shred feature is enabled by feature flags, otherwise returns
   // std::nullopt.
-  virtual std::optional<brave_shields::mojom::AutoShredMode> GetAutoShredMode(
+  virtual std::optional<crux_shields::mojom::AutoShredMode> GetAutoShredMode(
       const GURL& url) = 0;
 #if BUILDFLAG(IS_ANDROID)
   // Triggers notification of current app state on Android. We need to call it
@@ -48,4 +48,4 @@ class EphemeralStorageServiceDelegate {
 
 }  // namespace ephemeral_storage
 
-#endif  // BRAVE_COMPONENTS_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_SERVICE_DELEGATE_H_
+#endif  // CRUX_COMPONENTS_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_SERVICE_DELEGATE_H_

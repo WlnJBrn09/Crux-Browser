@@ -18,7 +18,7 @@ substitutions:
   - description: |
       Suppress static-table shortcuts managed by commands::AcceleratorService.
 
-      When kBraveCommands is enabled, the shortcuts that aren't backed by a
+      When kCruxCommands is enabled, the shortcuts that aren't backed by a
       main menu item are registered with the browser's FocusManager instead,
       so users can customize or remove them. Returning NoCommand() avoids
       double handling and honors those customizations. The helper is defined

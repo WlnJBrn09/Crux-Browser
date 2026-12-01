@@ -124,7 +124,7 @@ export default function PlayerControls ({ videoElement, className }: Props) {
         <Control
           iconName='previous-outline'
           visibility='normal'
-          title={getLocalizedString('bravePlaylistTooltipPrevious')}
+          title={getLocalizedString('cruxPlaylistTooltipPrevious')}
           kind='plain-faint'
           onClick={() => {
             if (!videoElement) return
@@ -139,7 +139,7 @@ export default function PlayerControls ({ videoElement, className }: Props) {
         <Control
           iconName='rewind-15'
           visibility='normal'
-          title={getLocalizedString('bravePlaylistTooltipRewind')}
+          title={getLocalizedString('cruxPlaylistTooltipRewind')}
           kind='plain-faint'
           onClick={() => videoElement && (videoElement.currentTime -= 15)}
         />
@@ -147,7 +147,7 @@ export default function PlayerControls ({ videoElement, className }: Props) {
           <Control
             iconName='pause-filled'
             visibility='both'
-            title={getLocalizedString('bravePlaylistTooltipPause')}
+            title={getLocalizedString('cruxPlaylistTooltipPause')}
             kind='plain-faint'
             onClick={() => videoElement?.pause()}
           />
@@ -155,7 +155,7 @@ export default function PlayerControls ({ videoElement, className }: Props) {
           <Control
             iconName='play-filled'
             visibility='both'
-            title={getLocalizedString('bravePlaylistTooltipPlay')}
+            title={getLocalizedString('cruxPlaylistTooltipPlay')}
             kind='plain-faint'
             onClick={() => videoElement?.play()}
           />
@@ -163,21 +163,21 @@ export default function PlayerControls ({ videoElement, className }: Props) {
         <Control
           iconName='forward-15'
           visibility='normal'
-          title={getLocalizedString('bravePlaylistTooltipForward')}
+          title={getLocalizedString('cruxPlaylistTooltipForward')}
           kind='plain-faint'
           onClick={() => videoElement && (videoElement.currentTime += 15)}
         />
         <Control
           iconName='next-outline'
           visibility='normal'
-          title={getLocalizedString('bravePlaylistTooltipNext')}
+          title={getLocalizedString('cruxPlaylistTooltipNext')}
           kind='plain-faint'
           onClick={() => getPlayerActions().playNextItem()}
         />
         <Control
           iconName='close'
           visibility='mini'
-          title={getLocalizedString('bravePlaylistTooltipClose')}
+          title={getLocalizedString('cruxPlaylistTooltipClose')}
           kind='plain-faint'
           onClick={() => getPlayerActions().unloadPlaylist()}
         />
@@ -186,7 +186,7 @@ export default function PlayerControls ({ videoElement, className }: Props) {
         <Control
           iconName={isMuted ? 'volume-off' : 'volume-on'}
           visibility='normal'
-          title={getLocalizedString('bravePlaylistTooltipToggleMuted')}
+          title={getLocalizedString('cruxPlaylistTooltipToggleMuted')}
           kind={'plain-faint'}
           onClick={() => {
             if (videoElement) videoElement.muted = !isMuted
@@ -195,7 +195,7 @@ export default function PlayerControls ({ videoElement, className }: Props) {
         <Control
           iconName={shuffleEnabled ? 'shuffle-toggle-on' : 'shuffle-off'}
           visibility='normal'
-          title={getLocalizedString('bravePlaylistTooltipShuffle')}
+          title={getLocalizedString('cruxPlaylistTooltipShuffle')}
           kind={shuffleEnabled ? 'plain' : 'plain-faint'}
           onClick={() => getPlayerActions().toggleShuffle()}
         />
@@ -210,10 +210,10 @@ export default function PlayerControls ({ videoElement, className }: Props) {
           visibility='normal'
           title={getLocalizedString(
             !loopMode
-              ? 'bravePlaylistTooltipLoopOff'
+              ? 'cruxPlaylistTooltipLoopOff'
               : loopMode === 'single-item'
-              ? 'bravePlaylistTooltipLoopOne'
-              : 'bravePlaylistTooltipLoopAll'
+              ? 'cruxPlaylistTooltipLoopOne'
+              : 'cruxPlaylistTooltipLoopAll'
           )}
           kind={loopMode ? 'plain' : 'plain-faint'}
           onClick={() => getPlayerActions().advanceLoopMode()}

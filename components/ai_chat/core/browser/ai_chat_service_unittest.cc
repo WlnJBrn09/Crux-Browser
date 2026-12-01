@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/ai_chat_service.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_service.h"
 
 #include <array>
 #include <cstddef>
@@ -36,27 +36,27 @@
 #include "base/test/test_future.h"
 #include "base/time/time.h"
 #include "base/types/expected.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_credential_manager.h"
-#include "brave/components/ai_chat/core/browser/associated_content_manager.h"
-#include "brave/components/ai_chat/core/browser/conversation_handler.h"
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer.h"
-#include "brave/components/ai_chat/core/browser/engine/mock_engine_consumer.h"
-#include "brave/components/ai_chat/core/browser/mock_conversation_handler_observer.h"
-#include "brave/components/ai_chat/core/browser/model_service.h"
-#include "brave/components/ai_chat/core/browser/tab_tracker_service.h"
-#include "brave/components/ai_chat/core/browser/test/mock_associated_content.h"
-#include "brave/components/ai_chat/core/browser/test_utils.h"
-#include "brave/components/ai_chat/core/browser/tools/mock_tool.h"
-#include "brave/components/ai_chat/core/browser/tools/mock_tool_provider.h"
-#include "brave/components/ai_chat/core/browser/tools/tool.h"
-#include "brave/components/ai_chat/core/browser/types.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/constants.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/ai_chat/core/common/prefs.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_credential_manager.h"
+#include "crux/components/ai_chat/core/browser/associated_content_manager.h"
+#include "crux/components/ai_chat/core/browser/conversation_handler.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer.h"
+#include "crux/components/ai_chat/core/browser/engine/mock_engine_consumer.h"
+#include "crux/components/ai_chat/core/browser/mock_conversation_handler_observer.h"
+#include "crux/components/ai_chat/core/browser/model_service.h"
+#include "crux/components/ai_chat/core/browser/tab_tracker_service.h"
+#include "crux/components/ai_chat/core/browser/test/mock_associated_content.h"
+#include "crux/components/ai_chat/core/browser/test_utils.h"
+#include "crux/components/ai_chat/core/browser/tools/mock_tool.h"
+#include "crux/components/ai_chat/core/browser/tools/mock_tool_provider.h"
+#include "crux/components/ai_chat/core/browser/tools/tool.h"
+#include "crux/components/ai_chat/core/browser/types.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/constants.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/common/prefs.h"
 #include "components/os_crypt/async/browser/os_crypt_async.h"
 #include "components/os_crypt/async/browser/test_utils.h"
 #include "components/sync/model/data_type_controller_delegate.h"
@@ -404,7 +404,7 @@ class AIChatServiceUnitTest : public testing::Test,
 #if BUILDFLAG(IS_IOS)
     // On iOS the default for this pref is based on WebUI being enabled, for the
     // purpose of this test suite, enable it by default regardless
-    prefs_.SetBoolean(prefs::kBraveChatStorageEnabled, true);
+    prefs_.SetBoolean(prefs::kCruxChatStorageEnabled, true);
 #endif
 
     os_crypt_ = os_crypt_async::GetTestOSCryptAsyncForTesting(
@@ -1028,7 +1028,7 @@ TEST_P(AIChatServiceUnitTest, MaybeInitStorage_DisableStoragePref) {
   ExpectConversationsSize(FROM_HERE, 3);
 
   // Disable storage
-  prefs_.SetBoolean(prefs::kBraveChatStorageEnabled, false);
+  prefs_.SetBoolean(prefs::kCruxChatStorageEnabled, false);
 
   WaitForConversationUnload();
 
@@ -1048,7 +1048,7 @@ TEST_P(AIChatServiceUnitTest, MaybeInitStorage_DisableStoragePref) {
   ExpectConversationsSize(FROM_HERE, 0);
 
   // Re-enable storage preference
-  prefs_.SetBoolean(prefs::kBraveChatStorageEnabled, true);
+  prefs_.SetBoolean(prefs::kCruxChatStorageEnabled, true);
   // Conversations are no longer in persistant storage
   ExpectConversationsSize(FROM_HERE, 0);
 }
@@ -1084,8 +1084,8 @@ TEST_P(AIChatServiceUnitTest, GetConversations_AgainFromLoadCallback) {
 TEST_P(AIChatServiceUnitTest, SyncBackendSurvivesStorageToggle) {
   base::test::ScopedFeatureList sync_features;
   sync_features.InitWithFeatures(
-      {features::kAIChatHistory, features::kBraveSyncAIChat}, {});
-  prefs_.SetBoolean(prefs::kBraveChatStorageEnabled, true);
+      {features::kAIChatHistory, features::kCruxSyncAIChat}, {});
+  prefs_.SetBoolean(prefs::kCruxChatStorageEnabled, true);
   // Rebuild the service so it picks up the sync feature and installs a bridge
   // on the database sequence.
   ResetService();
@@ -1105,8 +1105,8 @@ TEST_P(AIChatServiceUnitTest, SyncBackendSurvivesStorageToggle) {
   }
 
   // Toggle storage off then on.
-  prefs_.SetBoolean(prefs::kBraveChatStorageEnabled, false);
-  prefs_.SetBoolean(prefs::kBraveChatStorageEnabled, true);
+  prefs_.SetBoolean(prefs::kCruxChatStorageEnabled, false);
+  prefs_.SetBoolean(prefs::kCruxChatStorageEnabled, true);
   WaitForSyncBridgeReady();
 
   // The sync engine retains the original delegate across storage toggles.
@@ -1129,7 +1129,7 @@ TEST_P(AIChatServiceUnitTest, GetConversations_StorageTurnedOffWhileLoading) {
 
   base::test::TestFuture<std::vector<mojom::ConversationPtr>> future;
   ai_chat_service_->GetConversations(future.GetCallback());
-  prefs_.SetBoolean(prefs::kBraveChatStorageEnabled, false);
+  prefs_.SetBoolean(prefs::kCruxChatStorageEnabled, false);
   // The conversation, still open, is listed from memory.
   EXPECT_EQ(future.Take().size(), 1u);
 }
@@ -1619,7 +1619,7 @@ TEST_P(AIChatServiceUnitTest, GetSuggestedTopics_ModelChangeDropsCache) {
 
   // Topics describe what one model made of the tabs, so picking a different
   // model for tab focus has to ask again rather than reuse them.
-  prefs_.SetString(prefs::kBraveAIChatTabOrganizationModelKey,
+  prefs_.SetString(prefs::kCruxAIChatTabOrganizationModelKey,
                    kClaudeSonnetModelKey);
 
   ai_chat_service_->SetTabOrganizationEngineForTesting(
@@ -1651,7 +1651,7 @@ TEST_P(AIChatServiceUnitTest,
 
   // Whether page excerpts went out is part of what the model was asked, so
   // changing it has to ask again rather than reuse the previous answer.
-  prefs_.SetBoolean(prefs::kBraveAIChatTabOrganizationSendPageContent, true);
+  prefs_.SetBoolean(prefs::kCruxAIChatTabOrganizationSendPageContent, true);
 
   TestGetSuggestedTopics(topics2);
 }
@@ -1703,7 +1703,7 @@ TEST_P(AIChatServiceUnitTest, GetFocusTabs_EmptyTabs) {
 TEST_P(AIChatServiceUnitTest,
        CreateTabOrganizationEngineIfNeeded_InvalidModelKey) {
   // Set the pref to a key that doesn't resolve to any valid model.
-  prefs_.SetString(prefs::kBraveAIChatTabOrganizationModelKey,
+  prefs_.SetString(prefs::kCruxAIChatTabOrganizationModelKey,
                    "nonexistent-model");
 
   // Call CreateTabOrganizationEngineIfNeeded directly to verify the fallback
@@ -1821,7 +1821,7 @@ TEST_P(AIChatServiceUnitTest,
 
 TEST_P(AIChatServiceUnitTest, InitializeTools_MemoryDisabled) {
   // Test that no memory tool is created when memory is disabled
-  prefs_.SetBoolean(prefs::kBraveAIChatUserMemoryEnabled, false);
+  prefs_.SetBoolean(prefs::kCruxAIChatUserMemoryEnabled, false);
   ResetService();
 
   EXPECT_FALSE(ai_chat_service_->GetMemoryToolForTesting());
@@ -1829,7 +1829,7 @@ TEST_P(AIChatServiceUnitTest, InitializeTools_MemoryDisabled) {
 
 TEST_P(AIChatServiceUnitTest, InitializeTools_MemoryEnabled) {
   // Test that memory tool is created when memory is enabled
-  prefs_.SetBoolean(prefs::kBraveAIChatUserMemoryEnabled, true);
+  prefs_.SetBoolean(prefs::kCruxAIChatUserMemoryEnabled, true);
   ResetService();
 
   EXPECT_TRUE(ai_chat_service_->GetMemoryToolForTesting());
@@ -1837,14 +1837,14 @@ TEST_P(AIChatServiceUnitTest, InitializeTools_MemoryEnabled) {
 
 TEST_P(AIChatServiceUnitTest, OnMemoryEnabledChanged_EnabledToDisabled) {
   // Start with memory enabled
-  prefs_.SetBoolean(prefs::kBraveAIChatUserMemoryEnabled, true);
+  prefs_.SetBoolean(prefs::kCruxAIChatUserMemoryEnabled, true);
   ResetService();
 
   // Verify memory tool exists
   EXPECT_TRUE(ai_chat_service_->GetMemoryToolForTesting());
 
   // Disable memory
-  prefs_.SetBoolean(prefs::kBraveAIChatUserMemoryEnabled, false);
+  prefs_.SetBoolean(prefs::kCruxAIChatUserMemoryEnabled, false);
 
   // Verify memory tool is removed
   EXPECT_FALSE(ai_chat_service_->GetMemoryToolForTesting());
@@ -1852,14 +1852,14 @@ TEST_P(AIChatServiceUnitTest, OnMemoryEnabledChanged_EnabledToDisabled) {
 
 TEST_P(AIChatServiceUnitTest, OnMemoryEnabledChanged_DisabledToEnabled) {
   // Start with memory disabled
-  prefs_.SetBoolean(prefs::kBraveAIChatUserMemoryEnabled, false);
+  prefs_.SetBoolean(prefs::kCruxAIChatUserMemoryEnabled, false);
   ResetService();
 
   // Verify no memory tool exists
   EXPECT_FALSE(ai_chat_service_->GetMemoryToolForTesting());
 
   // Enable memory
-  prefs_.SetBoolean(prefs::kBraveAIChatUserMemoryEnabled, true);
+  prefs_.SetBoolean(prefs::kCruxAIChatUserMemoryEnabled, true);
 
   // Verify memory tool is added
   EXPECT_TRUE(ai_chat_service_->GetMemoryToolForTesting());
@@ -2114,7 +2114,7 @@ TEST_P(AIChatServiceUnitTest,
 
   // Turning history off drops the unloaded conversation, and its state with it.
   ExpectGenerationIdle(*client_, uuid, base::BindLambdaForTesting([&] {
-    prefs_.SetBoolean(prefs::kBraveChatStorageEnabled, false);
+    prefs_.SetBoolean(prefs::kCruxChatStorageEnabled, false);
   }));
 }
 

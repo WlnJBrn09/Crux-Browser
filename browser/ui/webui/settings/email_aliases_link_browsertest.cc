@@ -4,8 +4,8 @@
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
 #include "base/test/scoped_feature_list.h"
-#include "brave/components/brave_account/features.h"
-#include "brave/components/email_aliases/features.h"
+#include "crux/components/crux_account/features.h"
+#include "crux/components/email_aliases/features.h"
 #include "chrome/browser/ui/chrome_pages.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
 #include "chrome/test/base/in_process_browser_test.h"
@@ -13,11 +13,11 @@
 #include "content/public/test/browser_test.h"
 #include "content/public/test/browser_test_utils.h"
 
-class BraveSettingsEmailAliasesRowBrowserTest
+class CruxSettingsEmailAliasesRowBrowserTest
     : public InProcessBrowserTest,
       public testing::WithParamInterface<bool> {
  public:
-  BraveSettingsEmailAliasesRowBrowserTest() {
+  CruxSettingsEmailAliasesRowBrowserTest() {
     scoped_feature_list_.InitWithFeatureState(
         email_aliases::features::kEmailAliases, GetParam());
   }
@@ -30,14 +30,14 @@ class BraveSettingsEmailAliasesRowBrowserTest
   bool FeatureEnabled() { return GetParam(); }
 
  private:
-  base::test::ScopedFeatureList brave_account_feature_list_{
-      brave_account::features::BraveAccountFeatureForTesting()};
+  base::test::ScopedFeatureList crux_account_feature_list_{
+      crux_account::features::CruxAccountFeatureForTesting()};
   base::test::ScopedFeatureList scoped_feature_list_;
 };
 
 // Tests that the Email Aliases card is visible only if the feature is
 // enabled and that clicking on it navigates to the Email Aliases page.
-IN_PROC_BROWSER_TEST_P(BraveSettingsEmailAliasesRowBrowserTest,
+IN_PROC_BROWSER_TEST_P(CruxSettingsEmailAliasesRowBrowserTest,
                        EmailAliasesRow_VisibilityAndNavigation) {
   ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(),
                                            chrome::GetSettingsUrl("autofill")));
@@ -82,5 +82,5 @@ IN_PROC_BROWSER_TEST_P(BraveSettingsEmailAliasesRowBrowserTest,
 }
 
 INSTANTIATE_TEST_SUITE_P(All,
-                         BraveSettingsEmailAliasesRowBrowserTest,
+                         CruxSettingsEmailAliasesRowBrowserTest,
                          testing::Bool());

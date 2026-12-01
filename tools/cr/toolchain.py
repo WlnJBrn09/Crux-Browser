@@ -49,8 +49,8 @@ from versioning import Version
 # `ToolchainSpec` is a thin typed view over one entry.
 # ---------------------------------------------------------------------------
 
-# The default starting point for rust/wasm brave subrevisions.
-FIRST_BRAVE_SUBREVISION = 1
+# The default starting point for rust/wasm crux subrevisions.
+FIRST_CRUX_SUBREVISION = 1
 
 TOOLCHAINS = {
     'windows': {
@@ -117,13 +117,13 @@ TOOLCHAINS = {
         'ci': {
             'jobs': (
                 'https://ci.brave.com/view/toolchains/job/'
-                'brave-browser-rust-toolchain-aux-build-linux-x64/',
+                'crux-browser-rust-toolchain-aux-build-linux-x64/',
                 'https://ci.brave.com/view/toolchains/job/'
-                'brave-browser-rust-toolchain-aux-build-macos-arm64/',
+                'crux-browser-rust-toolchain-aux-build-macos-arm64/',
                 'https://ci.brave.com/view/toolchains/job/'
-                'brave-browser-rust-toolchain-aux-build-windows-x64/',
+                'crux-browser-rust-toolchain-aux-build-windows-x64/',
             ),
-            'properties': ('brave_subrevision', 'chromium_ref'),
+            'properties': ('crux_subrevision', 'chromium_ref'),
         },
         'publish': {
             'url': (
@@ -174,7 +174,7 @@ class ToolchainSpec:
     #   build_param -- the tag is sent in this Jenkins build parameter.
     #   properties  -- the job takes no build parameter and instead reads a JSON
     #                  `PROPERTIES` payload; this is the tuple of field names it
-    #                  expects (e.g. `('brave_subrevision', 'chromium_ref')`).
+    #                  expects (e.g. `('crux_subrevision', 'chromium_ref')`).
     build_param: str | None = None
     properties: tuple[str, ...] | None = None
 
@@ -182,8 +182,8 @@ class ToolchainSpec:
     published_url: str | None = None
 
     # Repin particulars (absent for toolchains with no automated repin):
-    #   installer            -- Brave file whose pin the Rust `repin` rewrites.
-    #   script               -- Brave file whose pin the Xcode/Windows `repin`
+    #   installer            -- Crux file whose pin the Rust `repin` rewrites.
+    #   script               -- Crux file whose pin the Xcode/Windows `repin`
     #                           rewrites.
     #   upstream_min_os_file -- Chromium file the Xcode `repin` mirrors the
     #                           `MAC_MINIMUM_OS_VERSION` block from.
@@ -460,8 +460,8 @@ class Toolchain:
         if 'chromium_ref' in self.spec.properties:
             # Recipes take fully-qualified refs, never a bare tag.
             payload.setdefault('chromium_ref', f'refs/tags/{version}')
-        if 'brave_subrevision' in self.spec.properties:
-            payload.setdefault('brave_subrevision', FIRST_BRAVE_SUBREVISION)
+        if 'crux_subrevision' in self.spec.properties:
+            payload.setdefault('crux_subrevision', FIRST_CRUX_SUBREVISION)
         if set(payload) != set(self.spec.properties):
             raise InvalidInputException(
                 f'The {self.spec.label} toolchain requires the properties '
@@ -495,7 +495,7 @@ class Toolchain:
         """Repins the in-tree pin to the published toolchain and commits it.
 
         `**kwargs` absorbs toolchain-specific repin arguments (e.g. Rust's
-        `brave_subrevision`) so callers that dispatch generically across
+        `crux_subrevision`) so callers that dispatch generically across
         toolchains (see `_RepinToolchainTask` in brockit.py) can forward them
         uniformly.
         """
@@ -588,7 +588,7 @@ class RustToolchain(Toolchain):
         We build the title to show the new toolchain's relevant details, being
         the rust version, and the clang revision it was built with. The
         trailing `sub` is the upstream rust sub revision (RUST_SUB_REVISION),
-        not Brave's respin counter. The result is something like this:
+        not Crux's respin counter. The result is something like this:
 
           Rust/WASM toolchain (4c4205163abc-5, llvmorg-23-init-10931-g20b6ec77,
           sub 5)
@@ -599,7 +599,7 @@ class RustToolchain(Toolchain):
         name = objects[0]['object_name'].removesuffix('.tar.xz')
         match = re.search(
             r'rust-toolchain-(?P<rust>[0-9a-f]+)-(?P<sub>\d+)-'
-            r'(?P<clang>llvmorg-.+)-(?P<brave>\d+)$',
+            r'(?P<clang>llvmorg-.+)-(?P<crux>\d+)$',
             name,
         )
         if not match:
@@ -615,7 +615,7 @@ class RustToolchain(Toolchain):
         version: Version,
         culprit: str | None = None,
         *,
-        brave_subrevision: int = FIRST_BRAVE_SUBREVISION,
+        crux_subrevision: int = FIRST_CRUX_SUBREVISION,
     ) -> None:
         """Repins the Rust/WASM `EXTRA_DEPS` entry and commits it."""
         self._require_no_staged_files()
@@ -628,7 +628,7 @@ class RustToolchain(Toolchain):
 
         try:
             extra_dep = build_rust_toolchain.rust_toolchain_extra_dep(
-                upstream_stem, brave_subrevision
+                upstream_stem, crux_subrevision
             )
         except RuntimeError as e:
             raise BadOutcomeException(str(e)) from e
@@ -637,7 +637,7 @@ class RustToolchain(Toolchain):
         ]
 
         installer = self.spec.installer
-        path = repository.brave.root / installer
+        path = repository.crux.root / installer
         revision = install_extra_deps.format_setdep_revision(
             build_rust_toolchain.RUST_TOOLCHAIN_DEP_PATH, objects
         )
@@ -655,8 +655,8 @@ class RustToolchain(Toolchain):
             return
 
         commit_hash = self.find_culprit(ref, culprit)
-        repository.brave.run_git('add', installer)
-        repository.brave.git_commit(
+        repository.crux.run_git('add', installer)
+        repository.crux.git_commit(
             self._commit_title(objects),
             env={
                 **os.environ,
@@ -755,7 +755,7 @@ class XcodeToolchain(Toolchain):
         already pinned to these exact values (so the caller can skip
         committing).
         """
-        script_path = repository.brave.root / self.spec.script
+        script_path = repository.crux.root / self.spec.script
         original = script_path.read_bytes().decode('utf-8')
         sdk_version = sdk_info.sdk_version
         build_version = sdk_info.product_build_version
@@ -849,8 +849,8 @@ class XcodeToolchain(Toolchain):
         title = (
             f'Switch to Xcode {index["xcode_version"]} {index["xcode_build"]}'
         )
-        repository.brave.run_git('add', self.spec.script)
-        repository.brave.git_commit(
+        repository.crux.run_git('add', self.spec.script)
+        repository.crux.git_commit(
             title,
             env={
                 **os.environ,
@@ -898,7 +898,7 @@ class WindowsToolchain(Toolchain):
         already pinned to these exact values (so the caller can skip
         committing).
         """
-        script_path = repository.brave.root / self.spec.script
+        script_path = repository.crux.root / self.spec.script
         original = script_path.read_bytes().decode('utf-8')
         replacement = (
             f"env.GYP_MSVS_HASH_{sdk_info.toolchain_hash} = '{index['hash']}'"
@@ -955,8 +955,8 @@ class WindowsToolchain(Toolchain):
 
         commit_hash = self.find_culprit(ref, culprit)
         title = f'Switch to Windows SDK {sdk_info.sdk_version_in_comment}'
-        repository.brave.run_git('add', self.spec.script)
-        repository.brave.git_commit(
+        repository.crux.run_git('add', self.spec.script)
+        repository.crux.git_commit(
             title,
             env={
                 **os.environ,

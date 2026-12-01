@@ -3,16 +3,16 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/psst/psst_infobar_delegate.h"
+#include "crux/browser/psst/psst_infobar_delegate.h"
 
 #include <memory>
 #include <utility>
 
 #include "base/memory/ptr_util.h"
-#include "brave/app/vector_icons/vector_icons.h"
-#include "brave/components/psst/core/common/constants.h"
-#include "brave/grit/brave_generated_resources.h"
-#include "brave/ui/color/nala/nala_color_id.h"
+#include "crux/app/vector_icons/vector_icons.h"
+#include "crux/components/psst/core/common/constants.h"
+#include "crux/grit/crux_generated_resources.h"
+#include "crux/ui/color/nala/nala_color_id.h"
 #include "chrome/browser/infobars/confirm_infobar_creation_allowlist.h"
 #include "chrome/browser/infobars/confirm_infobar_creator.h"
 #include "components/infobars/core/infobar.h"
@@ -75,7 +75,7 @@ void PsstInfoBarDelegate::InfoBarDismissed() {
 
 infobars::InfoBarDelegate::InfoBarIdentifier
 PsstInfoBarDelegate::GetIdentifier() const {
-  return BRAVE_PSST_INFOBAR_DELEGATE;
+  return CRUX_PSST_INFOBAR_DELEGATE;
 }
 
 ui::ImageModel PsstInfoBarDelegate::GetIcon() const {
@@ -85,7 +85,7 @@ ui::ImageModel PsstInfoBarDelegate::GetIcon() const {
 }
 
 std::u16string PsstInfoBarDelegate::GetMessageText() const {
-  return l10n_util::GetStringUTF16(IDS_BRAVE_PSST_INFOBAR_MESSAGE);
+  return l10n_util::GetStringUTF16(IDS_CRUX_PSST_INFOBAR_MESSAGE);
 }
 
 int PsstInfoBarDelegate::GetButtons() const {
@@ -93,7 +93,7 @@ int PsstInfoBarDelegate::GetButtons() const {
 }
 
 std::u16string PsstInfoBarDelegate::GetButtonLabel(InfoBarButton button) const {
-  return l10n_util::GetStringUTF16(IDS_BRAVE_PSST_INFO_BAR_REVIEW_SUGGESTIONS);
+  return l10n_util::GetStringUTF16(IDS_CRUX_PSST_INFO_BAR_REVIEW_SUGGESTIONS);
 }
 
 GURL PsstInfoBarDelegate::GetLinkURL() const {

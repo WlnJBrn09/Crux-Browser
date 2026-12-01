@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_WEBUI_AI_CHAT_CODE_SANDBOX_UI_H_
-#define BRAVE_BROWSER_UI_WEBUI_AI_CHAT_CODE_SANDBOX_UI_H_
+#ifndef CRUX_BROWSER_UI_WEBUI_AI_CHAT_CODE_SANDBOX_UI_H_
+#define CRUX_BROWSER_UI_WEBUI_AI_CHAT_CODE_SANDBOX_UI_H_
 
 #include <memory>
 #include <string>
@@ -48,4 +48,4 @@ class CodeSandboxUI : public ui::UntrustedWebUIController {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_BROWSER_UI_WEBUI_AI_CHAT_CODE_SANDBOX_UI_H_
+#endif  // CRUX_BROWSER_UI_WEBUI_AI_CHAT_CODE_SANDBOX_UI_H_

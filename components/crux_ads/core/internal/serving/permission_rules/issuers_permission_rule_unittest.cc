@@ -1,0 +1,39 @@
+/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this file,
+ * You can obtain one at https://mozilla.org/MPL/2.0/. */
+
+#include "crux/components/crux_ads/core/internal/serving/permission_rules/issuers_permission_rule.h"
+
+#include "crux/components/crux_ads/core/internal/account/issuers/test/issuers_test_util.h"
+#include "crux/components/crux_ads/core/internal/common/test/test_base.h"
+#include "crux/components/crux_ads/core/internal/settings/test/settings_test_util.h"
+
+// pnpm test crux_unit_tests --filter=CruxAds*
+
+namespace crux_ads {
+
+class CruxAdsIssuersPermissionRuleTest : public test::TestBase {};
+
+TEST_F(CruxAdsIssuersPermissionRuleTest, ShouldAllowForRewardsUser) {
+  // Arrange
+  test::BuildAndSetIssuers();
+
+  // Act & Assert
+  EXPECT_TRUE(HasIssuersPermission());
+}
+
+TEST_F(CruxAdsIssuersPermissionRuleTest, ShouldAlwaysAllowForNonRewardsUser) {
+  // Arrange
+  test::DisableCruxRewards();
+
+  // Act & Assert
+  EXPECT_TRUE(HasIssuersPermission());
+}
+
+TEST_F(CruxAdsIssuersPermissionRuleTest, ShouldNotAllowIfNoIssuers) {
+  // Act & Assert
+  EXPECT_FALSE(HasIssuersPermission());
+}
+
+}  // namespace crux_ads

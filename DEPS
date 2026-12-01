@@ -58,7 +58,7 @@ deps = {
   "third_party/reclient_configs/src": "https://github.com/EngFlow/reclient-configs.git@21c8fe69ff771956c179847b8c1d9fd216181967",
   "third_party/playlist_component/src": "https://github.com/brave/playlist-component.git@673d40f017a1559bb685a15cf608ad1d4a94f8fb",
   "third_party/rust/futures_retry/v0_5/crate": "https://github.com/brave-intl/futures-retry.git@2aaaafbc3d394661534d4dbd14159d164243c20e",
-  "components/brave_wallet/browser/zcash/rust/librustzcash/src": "https://github.com/brave/librustzcash.git@f01f50d64214278552edbe4a34b9049244ce03c1", # brave_ironwood_support
+  "components/crux_wallet/browser/zcash/rust/librustzcash/src": "https://github.com/brave/librustzcash.git@f01f50d64214278552edbe4a34b9049244ce03c1", # crux_ironwood_support
 }
 
 recursedeps = [
@@ -67,7 +67,7 @@ recursedeps = [
 
 hooks = [
   {
-    # Link Brave's checked-in agent skills (agents/skills/) into the Claude Code
+    # Link Crux's checked-in agent skills (agents/skills/) into the Claude Code
     # discovery dir (.claude/skills/) so every developer discovers them with no
     # manual step. Idempotent; the generated links are gitignored. See
     # agents/skills/setup.py.
@@ -93,15 +93,15 @@ hooks = [
     'pattern': '.',
     'action': ['python3', 'third_party/reclient_configs/src/configure_reclient.py',
                '--src_dir=..',
-               '--custom_py=third_party/reclient_configs/brave_custom/brave_custom.py'],
+               '--custom_py=third_party/reclient_configs/crux_custom/crux_custom.py'],
   },
   {
-    'name': 'hardlink_brave_siso_config',
+    'name': 'hardlink_crux_siso_config',
     'pattern': '.',
     'action': [
       'python3', 'build/hardlink_file.py',
-      'build/config/siso/brave_siso_config.star',
-      '../build/config/siso/brave_siso_config.star'
+      'build/config/siso/crux_siso_config.star',
+      '../build/config/siso/crux_siso_config.star'
     ],
   },
   {
@@ -120,9 +120,9 @@ hooks = [
     'action': ['vpython3',
                'tools/cr/install_extra_deps.py',
                'sync',
-               'src/brave/third_party/updater/mac',
-               'src/third_party/updater/chromium_mac_amd64/cipd/BraveUpdater_test.app',
-               'src/third_party/updater/chromium_mac_arm64/cipd/BraveUpdater_test.app']
+               'src/crux/third_party/updater/mac',
+               'src/third_party/updater/chromium_mac_amd64/cipd/CruxUpdater_test.app',
+               'src/third_party/updater/chromium_mac_arm64/cipd/CruxUpdater_test.app']
   },
   {
     # Remove files and directories no longer needed, whose leftover copies
@@ -146,7 +146,7 @@ hooks = [
     'action': ['vpython3',
                'tools/cr/install_extra_deps.py',
                'sync',
-               'src/brave/third_party/brave-vpn-wireguard-nt-dlls']
+               'src/crux/third_party/crux-vpn-wireguard-nt-dlls']
   },
   {
     'name': 'wireguard_tunnel',
@@ -155,14 +155,14 @@ hooks = [
     'action': ['vpython3',
                'tools/cr/install_extra_deps.py',
                'sync',
-               'src/brave/third_party/brave-vpn-wireguard-tunnel-dlls']
+               'src/crux/third_party/crux-vpn-wireguard-tunnel-dlls']
   },
   {
     'name': 'download_wintun',
     'pattern': '.',
     'condition': 'checkout_win',
     'action': ['vpython3', 'build/win/download_wintun.py',
-               'wintun/wintun-0.14.1.zip', '//brave/third_party/wintun',
+               'wintun/wintun-0.14.1.zip', '//crux/third_party/wintun',
                '07c256185d6ee3652e09fa55c0b673e2624b565e02c4b9091c79ca7d2f24ef51'],
   },
   {
@@ -183,8 +183,8 @@ hooks = [
     'action': ['vpython3', 'script/generate_licenses.py'],
   },
   {
-    # Overwrite Chromium's LASTCHANGE using the latest Brave version commit.
-    'name': 'brave_lastchange',
+    # Overwrite Chromium's LASTCHANGE using the latest Crux version commit.
+    'name': 'crux_lastchange',
     'pattern': '.',
     'action': ['python3', '../build/util/lastchange.py',
                '--output', '../build/util/LASTCHANGE',
@@ -192,8 +192,8 @@ hooks = [
                '--filter', r'^[0-9]\{{1,\}}\.[0-9]\{{1,\}}\.[0-9]\{{1,\}}$'],
   },
   {
-    # Generate //brave/build/version.gni from chrome/VERSION.
-    'name': 'brave_version_gni',
+    # Generate //crux/build/version.gni from chrome/VERSION.
+    'name': 'crux_version_gni',
     'pattern': '.',
     'action': ['python3', 'build/util/version.py', 'gen', '../chrome/VERSION'],
   },
@@ -214,7 +214,7 @@ hooks = [
   },
   {
     # We only need a custom .clang-format in chromium_src. It was previously
-    # generated in the root of brave/, so we remove it now. This hook can be
+    # generated in the root of crux/, so we remove it now. This hook can be
     # removed after 08/2025.
     'name': 'remove_stale_clang_format',
     'pattern': '.',
@@ -246,10 +246,10 @@ hooks = [
     'action': ['vpython3',
                'tools/cr/install_extra_deps.py',
                'sync',
-               'src/brave/third_party/ast-grep/ast-grep-linux',
-               'src/brave/third_party/ast-grep/ast-grep-mac',
-               'src/brave/third_party/ast-grep/ast-grep-mac_arm64',
-               'src/brave/third_party/ast-grep/ast-grep-win']
+               'src/crux/third_party/ast-grep/ast-grep-linux',
+               'src/crux/third_party/ast-grep/ast-grep-mac',
+               'src/crux/third_party/ast-grep/ast-grep-mac_arm64',
+               'src/crux/third_party/ast-grep/ast-grep-win']
   },
   {
     'name': 'download_node',
@@ -257,19 +257,19 @@ hooks = [
     'action': ['vpython3',
                'tools/cr/install_extra_deps.py',
                'sync',
-               'src/brave/third_party/node/node-linux-x64',
-               'src/brave/third_party/node/node-mac-x64',
-               'src/brave/third_party/node/node-mac-arm64',
-               'src/brave/third_party/node/node-win-x64']
+               'src/crux/third_party/node/node-linux-x64',
+               'src/crux/third_party/node/node-mac-x64',
+               'src/crux/third_party/node/node-mac-arm64',
+               'src/crux/third_party/node/node-win-x64']
   },
 ]
 
 include_rules = [
   "-chrome",
-  "-brave",
+  "-crux",
   "-third_party/rust",
 
   # Everybody can use some things.
-  "+brave/base",
-  "+brave/brave_domains",
+  "+crux/base",
+  "+crux/crux_domains",
 ]

@@ -5,14 +5,14 @@
 
 module tab_search.mojom;
 
-[BraveAdd]
+[CruxAdd]
 struct RateLimitedInfo {
   // Provide premium status for front end to determine if we need to show
   // premium purchase button.
   bool is_premium;
 };
 
-[BraveAdd]
+[CruxAdd]
 struct Error {  // Error struct to propagate error to tab organization UI.
   string message;
   // Extra information used for rate limited error, will be non-null if the
@@ -20,7 +20,7 @@ struct Error {  // Error struct to propagate error to tab organization UI.
   RateLimitedInfo? rate_limited_info;
 };
 
-[BraveExtend]
+[CruxExtend]
 interface PageHandler {
   // APIs for tab organization feature using Leo.
   // GetSuggestedTopics get all tabs (HTTPS/HTTP only) in the same profile
@@ -51,7 +51,7 @@ interface PageHandler {
   SearchTabsByContent(string query) => (array<int32> tab_ids);
 };
 
-[BraveExtend]
+[CruxExtend]
 interface Page {
   // Called when FRE visibility should change based on pref state.
   TabFocusShowFREChanged(bool show);

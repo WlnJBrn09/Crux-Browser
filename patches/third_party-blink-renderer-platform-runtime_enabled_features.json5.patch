@@ -1,15 +1,15 @@
 diff --git a/third_party/blink/renderer/platform/runtime_enabled_features.json5 b/third_party/blink/renderer/platform/runtime_enabled_features.json5
-index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0396faf22 100644
+index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..5555eea7dc88af51a80cfba776a7550d2c862275 100644
 --- a/third_party/blink/renderer/platform/runtime_enabled_features.json5
 +++ b/third_party/blink/renderer/platform/runtime_enabled_features.json5
 @@ -185,6 +185,14 @@
        default: "enabled_or_overridden",
      },
  
-+    // Brave: the base::Feature has a default state Brave overrides at
++    // Crux: the base::Feature has a default state Crux overrides at
 +    // compile time, so it is reported as overridden and its state is
 +    // always copied into the flag.
-+    brave_base_feature_overridden: {
++    crux_base_feature_overridden: {
 +      default: false,
 +      value_type: "bool",
 +    },
@@ -21,7 +21,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
      },
      {
        name: "AIDecisionModelAPI",
-+      brave_base_feature_overridden: true,
++      crux_base_feature_overridden: true,
 +      base_feature_status: "disabled",
        status: {
          "Win": "experimental",
@@ -30,7 +30,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
      },
      {
        name: "AIDecisionModelAPIForWorkers",
-+      brave_base_feature_overridden: true,
++      crux_base_feature_overridden: true,
 +      base_feature_status: "disabled",
        status: "test",
      },
@@ -40,7 +40,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
        origin_trial_os: ["win", "mac", "linux", "chromeos"],
        origin_trial_allows_third_party: true,
 -      base_feature_status: "enabled",
-+      brave_base_feature_overridden: true,
++      crux_base_feature_overridden: true,
 +      base_feature_status: "disabled",
        copied_from_base_feature_if: "overridden",
      },
@@ -49,7 +49,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
      },
      {
        name: "AIPromptAPI",
-+      brave_base_feature_overridden: true,
++      crux_base_feature_overridden: true,
 +      base_feature_status: "disabled",
        public: true,
        status: {
@@ -58,7 +58,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
      },
      {
        name: "AIPromptAPIMultimodalInput",
-+      brave_base_feature_overridden: true,
++      crux_base_feature_overridden: true,
 +      base_feature_status: "disabled",
        status: {
          "Win": "stable",
@@ -68,7 +68,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
        origin_trial_os: ["win", "mac", "linux", "chromeos"],
        origin_trial_allows_third_party: true,
 -      base_feature_status: "enabled",
-+      brave_base_feature_overridden: true,
++      crux_base_feature_overridden: true,
 +      base_feature_status: "disabled",
        copied_from_base_feature_if: "overridden",
      },
@@ -78,7 +78,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
        origin_trial_os: ["win", "mac", "linux", "chromeos"],
        origin_trial_allows_third_party: true,
 -      base_feature_status: "enabled",
-+      brave_base_feature_overridden: true,
++      crux_base_feature_overridden: true,
 +      base_feature_status: "disabled",
        copied_from_base_feature_if: "overridden",
      },
@@ -87,7 +87,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
      },
      {
        name: "AISummarizationAPI",
-+      brave_base_feature_overridden: true,
++      crux_base_feature_overridden: true,
 +      base_feature_status: "disabled",
        status: {
          "Win": "stable",
@@ -97,7 +97,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
        origin_trial_os: ["win", "mac", "linux", "chromeos"],
        origin_trial_allows_third_party: true,
 -      base_feature_status: "enabled",
-+      brave_base_feature_overridden: true,
++      crux_base_feature_overridden: true,
 +      base_feature_status: "disabled",
        copied_from_base_feature_if: "overridden",
      },
@@ -106,7 +106,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
      {
        // Gates the returned accuracyMode parameter upon permissions.query({name: "geolocation"})
        name: "ApproximateGeolocationPermissionAccuracyMode",
-+      brave_base_feature_overridden: true,
++      crux_base_feature_overridden: true,
 +      base_feature_status: "enabled",
        depends_on: ["ApproximateGeolocationPermission"],
      },
@@ -116,7 +116,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
        // [1] https://drafts.csswg.org/css-animations-2/#timeline-triggers
        name: "CompositorTimelineTrigger",
 -      status: "stable",
-+      status: "experimental", // Brave: revert when crbug.com/541924666 is fixed.
++      status: "experimental", // Crux: revert when crbug.com/541924666 is fixed.
      },
      {
        name: "CompressionDictionaryTransport",
@@ -124,7 +124,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
        // https://github.com/WICG/controlled-frame/blob/main/README.md for more
        // info.
        name: "ControlledFrame",
-+      brave_base_feature_overridden: true,
++      crux_base_feature_overridden: true,
 +      base_feature_status: "disabled",
        public: true,
        status: "stable",
@@ -133,7 +133,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
      },
      {
        name: "ExtensionScriptTagging",
-+      brave_base_feature_overridden: true,
++      crux_base_feature_overridden: true,
 +      base_feature_status: "disabled",
        public: true,
        status: "stable",
@@ -143,7 +143,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
      {
        name: "FencedFrames",
 -      base_feature: "none",
-+      brave_base_feature_overridden: true,
++      crux_base_feature_overridden: true,
 +      base_feature_status: "disabled",
 +      base_feature: "FencedFramesRuntime",
        // This helps enable and expose the <fencedframe> element, but note that
@@ -169,7 +169,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
      {
        // https://chromestatus.com/feature/5152834368700416
        name: "InstallElement",
-+      brave_base_feature_overridden: true,
++      crux_base_feature_overridden: true,
 +      base_feature_status: "disabled",
        status: {
          "Android": "",
@@ -179,7 +179,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
          "default": "",
        },
 -      base_feature_status: "enabled",
-+      brave_base_feature_overridden: true,
++      crux_base_feature_overridden: true,
 +      base_feature_status: "disabled",
        copied_from_base_feature_if: "overridden",
      },
@@ -188,7 +188,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
        //
        // It also has some feature params defined throughout the codebase.
        name: "Prerender2",
-+      brave_base_feature_overridden: true,
++      crux_base_feature_overridden: true,
 +      base_feature_status: "disabled",
        status: "stable",
      },
@@ -197,7 +197,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
      },
      {
        name: "ProfilerAPI",
-+      brave_base_feature_overridden: true,
++      crux_base_feature_overridden: true,
 +      base_feature_status: "disabled",
        status: "stable",
      },
@@ -206,7 +206,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
      // but we still keep this flag for future phase tests.
      {
        name: "ReduceUserAgentMinorVersion",
-+      brave_base_feature_overridden: true,
++      crux_base_feature_overridden: true,
 +      base_feature_status: "enabled",
        status: "stable",
      },
@@ -216,7 +216,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
          "default": "",
        },
 -      base_feature_status: "enabled",
-+      brave_base_feature_overridden: true,
++      crux_base_feature_overridden: true,
 +      base_feature_status: "disabled",
        copied_from_base_feature_if: "overridden",
      },
@@ -225,7 +225,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
      },
      {
        name: "UserMediaElement",
-+      brave_base_feature_overridden: true,
++      crux_base_feature_overridden: true,
 +      base_feature_status: "disabled",
        status: "stable",
        public: true,
@@ -234,7 +234,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
      {
        // https://chromestatus.com/feature/5183481574850560
        name: "WebAppInstallation",
-+      brave_base_feature_overridden: true,
++      crux_base_feature_overridden: true,
 +      base_feature_status: "disabled",
        status: {
          "Android": "",
@@ -243,7 +243,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
        origin_trial_feature_name: "WebMCP",
        origin_trial_allows_third_party: true,
        public: true,
-+      brave_base_feature_overridden: true,
++      crux_base_feature_overridden: true,
        base_feature_status: "enabled",
        copied_from_base_feature_if: "overridden",
        // Note that `depends_on` isn't supported by origin trials.
@@ -261,7 +261,7 @@ index 62c811fd9675eda3821c2d46eacece2cbda9ebe1..3c1a1fbf1e4f5279dcb2f3574ebec0d0
        name: "XSLTSpecialTrial",
      },
 +    {
-+      name: "BraveIsInTorContext",
++      name: "CruxIsInTorContext",
 +      public: true,
 +      base_feature: "none",
 +    },

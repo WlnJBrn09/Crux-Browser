@@ -8,7 +8,7 @@
 #include "base/strings/strcat.h"
 
 namespace {
-std::string GetBraveTrustedTypesValue(
+std::string GetCruxTrustedTypesValue(
     network::mojom::CSPDirectiveName directive,
     std::string_view value) {
   if (directive == network::mojom::CSPDirectiveName::TrustedTypes &&

@@ -5,9 +5,9 @@
 
 substitutions:
   - description: |
-      Add Brave's `confirmed_to_close` accessors to `UnloadController`
+      Add Crux's `confirmed_to_close` accessors to `UnloadController`
 
-      Brave's window-closing confirmation flow needs to remember whether the
+      Crux's window-closing confirmation flow needs to remember whether the
       user has already allowed the window to close.
     regex:
       re_pattern: '(  ~UnloadController\(\) override;\n)'
@@ -16,7 +16,7 @@ substitutions:
           bool confirmed_to_close() const { return confirmed_to_close_; }
           void set_confirmed_to_close(bool close) { confirmed_to_close_ = close; }
   - description: |
-      Add Brave's `confirmed_to_close_` member to `UnloadController`
+      Add Crux's `confirmed_to_close_` member to `UnloadController`
 
       Backs the accessors above. Set to true once the user has allowed the
       window to close (so the closing-confirm dialog is skipped for that

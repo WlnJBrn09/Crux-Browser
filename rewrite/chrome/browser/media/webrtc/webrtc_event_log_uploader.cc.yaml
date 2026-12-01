@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Disable WebRTC event log uploads.
 
-      Brave never uploads WebRTC event logs to Google. The log file is not read,
+      Crux never uploads WebRTC event logs to Google. The log file is not read,
       so the constructor reports the upload as failed and deletes the file,
       which lets the log manager release the uploader and move on.
     preempt_function_impl:

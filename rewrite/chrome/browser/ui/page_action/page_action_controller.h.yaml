@@ -7,7 +7,7 @@ substitutions:
   - description: |
       Rename PageActionControllerImpl to PageActionControllerImpl_ChromiumImpl.
 
-      This lets Brave shadow the concrete controller with its own
+      This lets Crux shadow the concrete controller with its own
       `page_actions::PageActionControllerImpl` that reuses the name and derives
       from the renamed upstream class. The abstract PageActionController base
       and other free declarations keep their names.
@@ -18,14 +18,14 @@ substitutions:
   - description: |
       Make CreateModel virtual
 
-      This allows the brave PageActionControllerImpl override to replace model
-      construction with the brave PageActionModel.
+      This allows the crux PageActionControllerImpl override to replace model
+      construction with the crux PageActionModel.
     make_virtual:
       class_name: PageActionControllerImpl_ChromiumImpl
       method_name: CreateModel
 
   - description: |
-      Friend the brave page_actions::PageActionControllerImpl
+      Friend the crux page_actions::PageActionControllerImpl
 
       This is done so it can reach the private members it relies on
       (FindPageActionModel, page_action_model_factory_).

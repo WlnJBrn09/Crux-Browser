@@ -3,16 +3,16 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_CONTAINERS_CONTAINERS_MENU_MODEL_H_
-#define BRAVE_BROWSER_UI_CONTAINERS_CONTAINERS_MENU_MODEL_H_
+#ifndef CRUX_BROWSER_UI_CONTAINERS_CONTAINERS_MENU_MODEL_H_
+#define CRUX_BROWSER_UI_CONTAINERS_CONTAINERS_MENU_MODEL_H_
 
 #include <string>
 #include <vector>
 
 #include "base/containers/flat_set.h"
 #include "base/memory/raw_ref.h"
-#include "brave/browser/ui/containers/container_model.h"
-#include "brave/components/containers/core/mojom/containers.mojom.h"
+#include "crux/browser/ui/containers/container_model.h"
+#include "crux/components/containers/core/mojom/containers.mojom.h"
 #include "ui/menus/simple_menu_model.h"
 
 class BrowserWindowInterface;
@@ -71,4 +71,4 @@ class ContainersMenuModel : public ui::SimpleMenuModel,
 
 }  // namespace containers
 
-#endif  // BRAVE_BROWSER_UI_CONTAINERS_CONTAINERS_MENU_MODEL_H_
+#endif  // CRUX_BROWSER_UI_CONTAINERS_CONTAINERS_MENU_MODEL_H_

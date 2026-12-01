@@ -3,10 +3,10 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_STARTUP_STARTUP_BROWSER_CREATOR_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_STARTUP_STARTUP_BROWSER_CREATOR_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_STARTUP_STARTUP_BROWSER_CREATOR_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_STARTUP_STARTUP_BROWSER_CREATOR_H_
 
-// Adds _ChromiumImpl method declarations alongside the originals, so the Brave
+// Adds _ChromiumImpl method declarations alongside the originals, so the Crux
 // Origin startup dialog can intercept the startup flow in the .cc override.
 // Start() is only called from chrome_browser_main.cc (a different translation
 // unit) so the #define in the .cc does not affect its external callers.
@@ -22,4 +22,4 @@
 #undef ProcessCommandLineAlreadyRunning
 #undef Start
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_STARTUP_STARTUP_BROWSER_CREATOR_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_STARTUP_STARTUP_BROWSER_CREATOR_H_

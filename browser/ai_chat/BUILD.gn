@@ -3,9 +3,9 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/ai_chat/core/common/buildflags/buildflags.gni")
-import("//brave/components/containers/buildflags/buildflags.gni")
-import("//brave/components/local_ai/buildflags/buildflags.gni")
+import("//crux/components/ai_chat/core/common/buildflags/buildflags.gni")
+import("//crux/components/containers/buildflags/buildflags.gni")
+import("//crux/components/local_ai/buildflags/buildflags.gni")
 import("//build/buildflag_header.gni")
 import("//pdf/features.gni")
 import("//printing/buildflags/buildflags.gni")
@@ -49,27 +49,27 @@ static_library("ai_chat") {
     sources += [ "tools/tab_management_tool.h" ]
   }
 
-  public_deps = [ "//brave/components/restricted_web_contents_delegate" ]
+  public_deps = [ "//crux/components/restricted_web_contents_delegate" ]
 
   deps = [
-    "//brave/brave_domains",
-    "//brave/browser:browser_process",
-    "//brave/browser:tab_helpers_header",
-    "//brave/browser/misc_metrics",
-    "//brave/browser/skus",
-    "//brave/common:webui_url_constants",
-    "//brave/components/ai_chat/content/browser",
-    "//brave/components/ai_chat/core/browser",
-    "//brave/components/ai_chat/core/common",
-    "//brave/components/ai_chat/core/common/buildflags",
-    "//brave/components/ai_chat/core/common/mojom",
-    "//brave/components/constants",
-    "//brave/components/local_ai/buildflags",
-    "//brave/components/resources:static_resources_grit",
-    "//brave/components/resources:strings_grit",
-    "//brave/components/script_injector/common/mojom",
-    "//brave/components/web_mcp/core/browser",
-    "//brave/net/base:utils",
+    "//crux/crux_domains",
+    "//crux/browser:browser_process",
+    "//crux/browser:tab_helpers_header",
+    "//crux/browser/misc_metrics",
+    "//crux/browser/skus",
+    "//crux/common:webui_url_constants",
+    "//crux/components/ai_chat/content/browser",
+    "//crux/components/ai_chat/core/browser",
+    "//crux/components/ai_chat/core/common",
+    "//crux/components/ai_chat/core/common/buildflags",
+    "//crux/components/ai_chat/core/common/mojom",
+    "//crux/components/constants",
+    "//crux/components/local_ai/buildflags",
+    "//crux/components/resources:static_resources_grit",
+    "//crux/components/resources:strings_grit",
+    "//crux/components/script_injector/common/mojom",
+    "//crux/components/web_mcp/core/browser",
+    "//crux/net/base:utils",
     "//chrome/browser:browser_process",
     "//chrome/browser/actor",
     "//chrome/browser/profiles:profile",
@@ -90,7 +90,7 @@ static_library("ai_chat") {
   if (is_android) {
     sources += [ "android/ai_chat_utils_android.cc" ]
     deps += [
-      "//brave/build/android:jni_headers",
+      "//crux/build/android:jni_headers",
       "//chrome/android:chrome_jni_headers",
       "//components/tabs:public",
     ]
@@ -103,11 +103,11 @@ static_library("ai_chat") {
     ]
 
     # history_search_tool.h includes history_embeddings_search.h.
-    public_deps += [ "//brave/components/history_embeddings/core" ]
+    public_deps += [ "//crux/components/history_embeddings/core" ]
 
     deps += [
-      "//brave/browser/history_embeddings:service",
-      "//brave/components/history_embeddings/content",
+      "//crux/browser/history_embeddings:service",
+      "//crux/components/history_embeddings/content",
     ]
   }
   if (!is_android) {
@@ -129,7 +129,7 @@ static_library("ai_chat") {
     deps += [ "//components/pdf/browser" ]
   }
 
-  if (enable_brave_ai_chat_agent_profile) {
+  if (enable_crux_ai_chat_agent_profile) {
     sources += [
       "content_agent_task_provider.h",
       "content_agent_tool_provider.h",
@@ -158,7 +158,7 @@ static_library("ai_chat") {
     ]
 
     deps += [
-      "//brave/components/containers/buildflags",
+      "//crux/components/containers/buildflags",
       "//chrome/browser/actor/ui",
       "//components/actor/core:task_id",
       "//components/optimization_guide/content/browser",
@@ -172,8 +172,8 @@ static_library("ai_chat") {
       "print_preview_extraction_delegate_impl.h",
     ]
     deps += [
-      "//brave/browser/screenshot",
-      "//brave/components/screenshot/content",
+      "//crux/browser/screenshot",
+      "//crux/components/screenshot/content",
       "//chrome/browser/ui/webui/print_preview",
     ]
   }
@@ -184,7 +184,7 @@ if (enable_ai_chat_tab_management_tool) {
     visibility = [
       ":browser_tests",
       ":unit_tests",
-      "//brave/browser:core",
+      "//crux/browser:core",
     ]
 
     sources = [ "tools/tab_management_tool.cc" ]
@@ -193,10 +193,10 @@ if (enable_ai_chat_tab_management_tool) {
 
     deps = [
       "//base",
-      "//brave/components/ai_chat/core/browser",
-      "//brave/components/ai_chat/core/common/mojom",
-      "//brave/components/local_ai/buildflags",
-      "//brave/components/resources:strings_grit",
+      "//crux/components/ai_chat/core/browser",
+      "//crux/components/ai_chat/core/common/mojom",
+      "//crux/components/local_ai/buildflags",
+      "//crux/components/resources:strings_grit",
       "//chrome/browser/history",
       "//chrome/browser/profiles:profile",
       "//chrome/browser/profiles:profile_util",
@@ -214,28 +214,28 @@ if (enable_ai_chat_tab_management_tool) {
 
     if (enable_local_ai) {
       deps += [
-        "//brave/browser/history_embeddings:service",
-        "//brave/components/history_embeddings:open_tab_passages",
-        "//brave/components/history_embeddings/content",
+        "//crux/browser/history_embeddings:service",
+        "//crux/components/history_embeddings:open_tab_passages",
+        "//crux/components/history_embeddings/content",
       ]
     }
   }
 }
 
-if (enable_brave_ai_chat_agent_profile) {
+if (enable_crux_ai_chat_agent_profile) {
   source_set("ai_chat_agent_profile") {
     sources = [ "ai_chat_agent_profile_helper.h" ]
 
     deps = [
       "//base",
-      "//brave/components/ai_chat/core/common/buildflags",
+      "//crux/components/ai_chat/core/common/buildflags",
     ]
   }
 
   source_set("ai_chat_agent_profile_impl") {
     visibility = [
       ":browser_tests",
-      "//brave/browser:core",
+      "//crux/browser:core",
     ]
 
     sources = [
@@ -248,14 +248,14 @@ if (enable_brave_ai_chat_agent_profile) {
     public_deps = [ ":ai_chat_agent_profile" ]
 
     deps = [
-      "//brave/browser/ai_chat",
-      "//brave/components/ai_chat/content/browser",
-      "//brave/components/ai_chat/core/browser",
-      "//brave/components/ai_chat/core/common",
-      "//brave/components/ai_chat/core/common/buildflags",
-      "//brave/components/ai_chat/core/common/mojom",
-      "//brave/components/brave_origin",
-      "//brave/components/containers/buildflags",
+      "//crux/browser/ai_chat",
+      "//crux/components/ai_chat/content/browser",
+      "//crux/components/ai_chat/core/browser",
+      "//crux/components/ai_chat/core/common",
+      "//crux/components/ai_chat/core/common/buildflags",
+      "//crux/components/ai_chat/core/common/mojom",
+      "//crux/components/crux_origin",
+      "//crux/components/containers/buildflags",
       "//chrome/browser:browser_process",
       "//chrome/browser/actor",
       "//chrome/browser/actor:types",
@@ -272,11 +272,11 @@ if (enable_brave_ai_chat_agent_profile) {
 
     if (enable_containers) {
       deps += [
-        "//brave/browser/containers",
-        "//brave/components/containers/content/browser",
-        "//brave/components/containers/core/browser",
-        "//brave/components/containers/core/mojom",
-        "//brave/components/resources:strings_grit",
+        "//crux/browser/containers",
+        "//crux/components/containers/content/browser",
+        "//crux/components/containers/core/browser",
+        "//crux/components/containers/core/mojom",
+        "//crux/components/resources:strings_grit",
         "//content/public/browser",
         "//ui/base",
       ]
@@ -294,7 +294,7 @@ if (enable_brave_ai_chat_agent_profile) {
   }
 }
 
-if (enable_brave_ai_chat_agent_profile) {
+if (enable_crux_ai_chat_agent_profile) {
   source_set("content_agent_test_support") {
     testonly = true
     sources = [
@@ -310,10 +310,10 @@ if (enable_brave_ai_chat_agent_profile) {
     deps = [
       "//base",
       "//base/test:test_support",
-      "//brave/browser/ai_chat",
-      "//brave/components/ai_chat/content/browser:test_support",
-      "//brave/components/ai_chat/core/browser",
-      "//brave/components/ai_chat/core/common/mojom",
+      "//crux/browser/ai_chat",
+      "//crux/components/ai_chat/content/browser:test_support",
+      "//crux/components/ai_chat/core/browser",
+      "//crux/components/ai_chat/core/common/mojom",
       "//chrome/browser/actor:types",
       "//chrome/common",
       "//components/actor/core:task_id",
@@ -326,19 +326,19 @@ if (enable_brave_ai_chat_agent_profile) {
 source_set("unit_tests") {
   testonly = true
   sources = [
-    "brave_open_ai_chat_permission_context_unittest.cc",
+    "crux_open_ai_chat_permission_context_unittest.cc",
     "tools/attach_workspace_tool_unittest.cc",
   ]
 
   deps = [
     "//base",
     "//base/test:test_support",
-    "//brave/browser/ai_chat",
-    "//brave/components/ai_chat/content/browser",
-    "//brave/components/ai_chat/core/browser",
-    "//brave/components/ai_chat/core/common",
-    "//brave/components/ai_chat/core/common/mojom",
-    "//brave/components/constants",
+    "//crux/browser/ai_chat",
+    "//crux/components/ai_chat/content/browser",
+    "//crux/components/ai_chat/core/browser",
+    "//crux/components/ai_chat/core/common",
+    "//crux/components/ai_chat/core/common/mojom",
+    "//crux/components/constants",
     "//chrome/common",
     "//chrome/test:test_support",
     "//chrome/test/base:chrome_render_view_host_test_harness",
@@ -355,14 +355,14 @@ source_set("unit_tests") {
   if (enable_local_ai) {
     sources += [ "tools/history_search_tool_unittest.cc" ]
     deps += [
-      "//brave/components/history_embeddings/content",
-      "//brave/components/history_embeddings/core",
+      "//crux/components/history_embeddings/content",
+      "//crux/components/history_embeddings/core",
     ]
   }
 
   if (enable_ai_chat_tab_management_tool) {
     sources += [ "tools/tab_management_tool_unittest.cc" ]
-    deps += [ "//brave/browser/ai_chat:ai_chat_tab_management_tool_impl" ]
+    deps += [ "//crux/browser/ai_chat:ai_chat_tab_management_tool_impl" ]
   }
 
   if (!is_android) {
@@ -373,7 +373,7 @@ source_set("unit_tests") {
     sources += [ "pdf_text_extractor_unittest.cc" ]
   }
 
-  if (enable_brave_ai_chat_agent_profile) {
+  if (enable_crux_ai_chat_agent_profile) {
     sources += [
       "content_agent_tool_provider_unittest.cc",
       "tools/click_tool_unittest.cc",
@@ -392,8 +392,8 @@ source_set("unit_tests") {
 
     deps += [
       ":content_agent_test_support",
-      "//brave/components/ai_chat/core/browser",
-      "//brave/components/ai_chat/core/common:test_support",
+      "//crux/components/ai_chat/core/browser",
+      "//crux/components/ai_chat/core/common:test_support",
       "//chrome/browser/actor",
       "//chrome/browser/actor:test_support",
       "//chrome/browser/actor/ui:test_support",
@@ -412,7 +412,7 @@ source_set("browser_tests") {
     sources = [
       "//chrome/browser/renderer_context_menu/render_view_context_menu_browsertest_util.cc",
       "//chrome/browser/renderer_context_menu/render_view_context_menu_browsertest_util.h",
-      "ai_chat_brave_search_throttle_browsertest.cc",
+      "ai_chat_crux_search_throttle_browsertest.cc",
       "ai_chat_browsertest.cc",
       "ai_chat_conversation_entries_browsertest.cc",
       "ai_chat_conversation_task_browsertest.cc",
@@ -437,28 +437,28 @@ source_set("browser_tests") {
       sources += [ "pdf_text_extractor_browsertest.cc" ]
     }
     deps = [
-      "//brave/app:generate_command_metadata",
-      "//brave/browser/ai_chat",
-      "//brave/browser/misc_metrics",
-      "//brave/browser/ui",
-      "//brave/browser/ui/side_panel/ai_chat",
-      "//brave/browser/ui/sidebar",
-      "//brave/browser/ui/sidebar:sidebar_impl",
-      "//brave/browser/ui/views/side_panel/ai_chat",
-      "//brave/browser/ui/webui/ai_chat",
-      "//brave/components/ai_chat/content/browser",
-      "//brave/components/ai_chat/core/browser",
-      "//brave/components/ai_chat/core/browser:test_support",
-      "//brave/components/ai_chat/core/common",
-      "//brave/components/ai_chat/core/common/buildflags",
-      "//brave/components/ai_chat/core/common/mojom",
-      "//brave/components/constants",
-      "//brave/components/l10n/common:test_support",
-      "//brave/components/resources:strings_grit",
-      "//brave/components/sidebar/browser",
-      "//brave/components/speedreader/common/buildflags",
-      "//brave/components/text_recognition/common/buildflags",
-      "//brave/components/tor/buildflags",
+      "//crux/app:generate_command_metadata",
+      "//crux/browser/ai_chat",
+      "//crux/browser/misc_metrics",
+      "//crux/browser/ui",
+      "//crux/browser/ui/side_panel/ai_chat",
+      "//crux/browser/ui/sidebar",
+      "//crux/browser/ui/sidebar:sidebar_impl",
+      "//crux/browser/ui/views/side_panel/ai_chat",
+      "//crux/browser/ui/webui/ai_chat",
+      "//crux/components/ai_chat/content/browser",
+      "//crux/components/ai_chat/core/browser",
+      "//crux/components/ai_chat/core/browser:test_support",
+      "//crux/components/ai_chat/core/common",
+      "//crux/components/ai_chat/core/common/buildflags",
+      "//crux/components/ai_chat/core/common/mojom",
+      "//crux/components/constants",
+      "//crux/components/l10n/common:test_support",
+      "//crux/components/resources:strings_grit",
+      "//crux/components/sidebar/browser",
+      "//crux/components/speedreader/common/buildflags",
+      "//crux/components/text_recognition/common/buildflags",
+      "//crux/components/tor/buildflags",
       "//chrome/browser",
       "//chrome/browser/glic",
       "//chrome/browser/glic/actor",
@@ -484,9 +484,9 @@ source_set("browser_tests") {
     if (enable_local_ai) {
       sources += [ "tools/history_search_tool_browsertest.cc" ]
       deps += [
-        "//brave/components/history_embeddings:test_support",
-        "//brave/components/history_embeddings/core",
-        "//brave/components/local_ai/core",
+        "//crux/components/history_embeddings:test_support",
+        "//crux/components/history_embeddings/core",
+        "//crux/components/local_ai/core",
         "//components/prefs",
       ]
     }
@@ -495,7 +495,7 @@ source_set("browser_tests") {
       sources += [ "tools/tab_management_tool_browsertest.cc" ]
       deps += [
         ":ai_chat_tab_management_tool_impl",
-        "//brave/components/local_ai/buildflags",
+        "//crux/components/local_ai/buildflags",
         "//chrome/browser/ui:browser_tabstrip",
         "//chrome/browser/ui:browser_window_header",
         "//chrome/browser/ui/tabs:tabs_public",
@@ -515,19 +515,19 @@ source_set("browser_tests") {
     }
 
     data = [
-      "//brave/test/data/ai_chat/initial.xml",
-      "//brave/test/data/ai_chat/navigated.xml",
-      "//brave/test/data/ai_chat/youtube.html",
-      "//brave/test/data/ai_chat/youtube-fallback.html",
-      "//brave/test/data/ai_chat/youtubei/v1/player_dir/default.json",
-      "//brave/test/data/ai_chat/youtubei/v1/player_dir/video_id_001.json",
-      "//brave/test/data/ai_chat/youtubei/v1/player_dir/video_id_002.json",
-      "//brave/test/data/leo/content_agent_form.html",
-      "//brave/test/data/leo/dummy.html",
-      "//brave/test/data/leo/web_mcp_tools.html",
+      "//crux/test/data/ai_chat/initial.xml",
+      "//crux/test/data/ai_chat/navigated.xml",
+      "//crux/test/data/ai_chat/youtube.html",
+      "//crux/test/data/ai_chat/youtube-fallback.html",
+      "//crux/test/data/ai_chat/youtubei/v1/player_dir/default.json",
+      "//crux/test/data/ai_chat/youtubei/v1/player_dir/video_id_001.json",
+      "//crux/test/data/ai_chat/youtubei/v1/player_dir/video_id_002.json",
+      "//crux/test/data/leo/content_agent_form.html",
+      "//crux/test/data/leo/dummy.html",
+      "//crux/test/data/leo/web_mcp_tools.html",
     ]
 
-    if (enable_brave_ai_chat_agent_profile) {
+    if (enable_crux_ai_chat_agent_profile) {
       sources += [
         "ai_chat_agent_profile_browsertest.cc",
         "content_agent_tool_provider_browsertest.cc",
@@ -536,12 +536,12 @@ source_set("browser_tests") {
 
       deps += [
         ":content_agent_test_support",
-        "//brave/browser/ai_chat:ai_chat_agent_profile",
-        "//brave/browser/ui/webui/ai_chat",
-        "//brave/components/ai_chat/core/common",
-        "//brave/components/ai_chat/core/common:test_support",
-        "//brave/components/brave_origin",
-        "//brave/components/containers/buildflags",
+        "//crux/browser/ai_chat:ai_chat_agent_profile",
+        "//crux/browser/ui/webui/ai_chat",
+        "//crux/components/ai_chat/core/common",
+        "//crux/components/ai_chat/core/common:test_support",
+        "//crux/components/crux_origin",
+        "//crux/components/containers/buildflags",
         "//chrome/browser/actor",
         "//chrome/browser/actor/ui",
         "//chrome/browser/ui:browser_window_header",
@@ -551,11 +551,11 @@ source_set("browser_tests") {
 
       if (enable_containers) {
         deps += [
-          "//brave/browser/containers",
-          "//brave/components/containers/content/browser",
-          "//brave/components/containers/core/browser",
-          "//brave/components/containers/core/mojom",
-          "//brave/components/resources:strings_grit",
+          "//crux/browser/containers",
+          "//crux/components/containers/content/browser",
+          "//crux/components/containers/core/browser",
+          "//crux/components/containers/core/mojom",
+          "//crux/components/resources:strings_grit",
           "//ui/base",
         ]
       }

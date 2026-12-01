@@ -16,28 +16,28 @@ const mainButtonsOptions = [
     id: 'tune',
     type: MainButtonType.Tune,
     iconName: 'tune',
-    title: getLocale('braveReaderModeTune')
+    title: getLocale('cruxReaderModeTune')
   },
   {
     id: 'appearance',
     type: MainButtonType.Appearance,
     iconName: 'characters',
-    title: getLocale('braveReaderModeAppearance')
+    title: getLocale('cruxReaderModeAppearance')
   },
   {
     id: 'tts',
     type: MainButtonType.TextToSpeech,
     iconName: 'headphones',
     hidden: !loadTimeData.getBoolean('ttsEnabled'),
-    title: getLocale('braveReaderModeTextToSpeech')
+    title: getLocale('cruxReaderModeTextToSpeech')
   }
 // <if expr="enable_ai_chat">
   ,{
     id: 'ai',
     type: MainButtonType.AI,
-    iconName: 'product-brave-leo',
+    iconName: 'leo-chat',
     hidden: !loadTimeData.getBoolean('aiChatFeatureEnabled'),
-    title: getLocale('braveReaderModeAI')
+    title: getLocale('cruxReaderModeAI')
   }
 // </if>
 ]
@@ -47,25 +47,25 @@ const fontStyleOptions = [
     id: 'font-sans',
     family: FontFamily.kSans,
     iconName: 'readermode-sans',
-    title: getLocale('braveReaderModeAppearanceFontSans')
+    title: getLocale('cruxReaderModeAppearanceFontSans')
   },
   {
     id: 'font-serif',
     family: FontFamily.kSerif,
     iconName: 'readermode-serif',
-    title: getLocale('braveReaderModeAppearanceFontSerif')
+    title: getLocale('cruxReaderModeAppearanceFontSerif')
   },
   {
     id: 'font-mono',
     family: FontFamily.kMono,
     iconName: 'readermode-mono',
-    title: getLocale('braveReaderModeAppearanceFontMono')
+    title: getLocale('cruxReaderModeAppearanceFontMono')
   },
   {
     id: 'font-dyslexic',
     family: FontFamily.kDyslexic,
     iconName: 'readermode-dislexyc',
-    title: getLocale('braveReaderModeAppearanceFontDyslexic')
+    title: getLocale('cruxReaderModeAppearanceFontDyslexic')
   }
 ]
 
@@ -74,13 +74,13 @@ const columnWidthOptions = [
     id: 'column-width-narrow',
     columnWidth: ColumnWidth.kNarrow,
     iconName: 'readermode-column-default',
-    title: getLocale('braveReaderModeAppearanceColumnWidthNarrow')
+    title: getLocale('cruxReaderModeAppearanceColumnWidthNarrow')
   },
   {
     id: 'column-width-wide',
     columnWidth: ColumnWidth.kWide,
     iconName: 'readermode-column-wide',
-    title: getLocale('braveReaderModeAppearanceColumnWidthWide')
+    title: getLocale('cruxReaderModeAppearanceColumnWidthWide')
   }
 ]
 
@@ -243,7 +243,7 @@ export function FontSizeList(props: FontSizeListProps) {
         id='font-size-decrease'
         inGroup={true}
         isSelected={false}
-        title={getLocale('braveReaderModeFontSizeDecrease')}
+        title={getLocale('cruxReaderModeFontSizeDecrease')}
         onClick={() => updateSize(ActionType.Dec)}
       >
         <Icon name='minus' />
@@ -256,7 +256,7 @@ export function FontSizeList(props: FontSizeListProps) {
         id='font-size-increase'
         inGroup={true}
         isSelected={false}
-        title={getLocale('braveReaderModeFontSizeIncrease')}
+        title={getLocale('cruxReaderModeFontSizeIncrease')}
         onClick={() => updateSize(ActionType.Inc)}
       >
         <Icon name='plus-add' />
@@ -284,7 +284,7 @@ export function PlaybackControl(props: PlaybackControlProps) {
       <ControlButton
         inGroup={true}
         isSelected={false}
-        title={getLocale('braveReaderModeTtsRewind')}
+        title={getLocale('cruxReaderModeTtsRewind')}
         onClick={() => { props.onClick?.(Playback.Rewind) }}
       >
         <Icon name='rewind-outline' />
@@ -292,7 +292,7 @@ export function PlaybackControl(props: PlaybackControlProps) {
       <ControlButton
         inGroup={true}
         isSelected={false}
-        title={getLocale('braveReaderModeTtsPlayPause')}
+        title={getLocale('cruxReaderModeTtsPlayPause')}
         onClick={() => {
           switch (props.playbackState) {
             case PlaybackState.kPlayingThisPage:
@@ -316,7 +316,7 @@ export function PlaybackControl(props: PlaybackControlProps) {
       <ControlButton
         inGroup={true}
         isSelected={false}
-        title={getLocale('braveReaderModeTtsForward')}
+        title={getLocale('cruxReaderModeTtsForward')}
         onClick={() => { props.onClick?.(Playback.Forward) }}
       >
         <Icon name='forward-outline' />
@@ -352,7 +352,7 @@ export function PlaybackSpeedControl(props: PlaybackSpeedControlProps) {
       <ControlButton
         inGroup={true}
         isSelected={false}
-        title={getLocale('braveReaderModeTtsSpeedDecrease')}
+        title={getLocale('cruxReaderModeTtsSpeedDecrease')}
         onClick={() => updateSpeed(ActionType.Dec)}
       >
         <Icon name='minus' />
@@ -364,7 +364,7 @@ export function PlaybackSpeedControl(props: PlaybackSpeedControlProps) {
       <ControlButton
         inGroup={true}
         isSelected={false}
-        title={getLocale('braveReaderModeTtsSpeedIncrease')}
+        title={getLocale('cruxReaderModeTtsSpeedIncrease')}
         onClick={() => updateSpeed(ActionType.Inc)}
       >
         <Icon name='plus-add' />

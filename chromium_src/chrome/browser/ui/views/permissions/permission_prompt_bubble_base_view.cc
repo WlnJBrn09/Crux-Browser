@@ -12,23 +12,23 @@
 #include "base/feature_list.h"
 #include "base/memory/raw_ptr.h"
 #include "base/memory/raw_ref.h"
-#include "brave/browser/ui/geolocation/brave_geolocation_permission_tab_helper.h"
-#include "brave/browser/ui/geolocation/geolocation_utils.h"
-#include "brave/browser/ui/views/dialog_footnote_utils.h"
-#include "brave/browser/ui/views/infobars/custom_styled_label.h"
-#include "brave/components/constants/url_constants.h"
-#include "brave/components/constants/webui_url_constants.h"
-#include "brave/components/local_ai/buildflags/buildflags.h"
-#include "brave/components/permissions/permission_lifetime_utils.h"
-#include "brave/components/permissions/permission_widevine_utils.h"
-#include "brave/components/vector_icons/vector_icons.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/ui/geolocation/crux_geolocation_permission_tab_helper.h"
+#include "crux/browser/ui/geolocation/geolocation_utils.h"
+#include "crux/browser/ui/views/dialog_footnote_utils.h"
+#include "crux/browser/ui/views/infobars/custom_styled_label.h"
+#include "crux/components/constants/url_constants.h"
+#include "crux/components/constants/webui_url_constants.h"
+#include "crux/components/local_ai/buildflags/buildflags.h"
+#include "crux/components/permissions/permission_lifetime_utils.h"
+#include "crux/components/permissions/permission_widevine_utils.h"
+#include "crux/components/vector_icons/vector_icons.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/browser/ui/browser_tabstrip.h"
 #include "chrome/browser/ui/chrome_pages.h"
 #include "chrome/browser/ui/views/chrome_layout_provider.h"
 #include "chrome/common/webui_url_constants.h"
 #include "chrome/grit/generated_resources.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/permissions/features.h"
 #include "components/permissions/permission_prompt.h"
 #include "components/permissions/permission_request.h"
@@ -55,7 +55,7 @@
 #include "ui/views/window/dialog_delegate.h"
 
 #if BUILDFLAG(ENABLE_WIDEVINE)
-#include "brave/browser/widevine/widevine_permission_request.h"
+#include "crux/browser/widevine/widevine_permission_request.h"
 #endif
 
 namespace {
@@ -110,7 +110,7 @@ bool IsOnDeviceSpeechModelRequest(
   // The request is never grouped with another.
   return requests.size() == 1 &&
          requests[0]->request_type() ==
-             permissions::RequestType::kBraveOnDeviceSpeechModel;
+             permissions::RequestType::kCruxOnDeviceSpeechModel;
 }
 #endif  // BUILDFLAG(ENABLE_LOCAL_AI)
 
@@ -336,7 +336,7 @@ void AddGeolocationDescriptionIfNeeded(
   bool enable_high_accuracy = false;
   if (auto* web_contents = delegate->GetAssociatedWebContents()) {
     if (auto* geolocation_tab_helper =
-            BraveGeolocationPermissionTabHelper::From(
+            CruxGeolocationPermissionTabHelper::From(
                 tabs::TabInterface::MaybeGetFromContents(web_contents))) {
       enable_high_accuracy = geolocation_tab_helper->enable_high_accuracy();
     }

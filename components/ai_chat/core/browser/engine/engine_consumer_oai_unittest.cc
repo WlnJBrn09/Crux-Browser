@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer_oai.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer_oai.h"
 
 #include <optional>
 #include <string>
@@ -24,20 +24,20 @@
 #include "base/test/values_test_util.h"
 #include "base/time/time.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/browser/associated_content_delegate.h"
-#include "brave/components/ai_chat/core/browser/associated_content_manager.h"
-#include "brave/components/ai_chat/core/browser/constants.h"
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer.h"
-#include "brave/components/ai_chat/core/browser/engine/oai_message_utils.h"
-#include "brave/components/ai_chat/core/browser/engine/test_utils.h"
-#include "brave/components/ai_chat/core/browser/tools/mock_tool.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/customization_settings.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/ai_chat/core/common/prefs.h"
-#include "brave/components/ai_chat/core/common/test_utils.h"
-#include "components/grit/brave_components_strings.h"
+#include "crux/components/ai_chat/core/browser/associated_content_delegate.h"
+#include "crux/components/ai_chat/core/browser/associated_content_manager.h"
+#include "crux/components/ai_chat/core/browser/constants.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer.h"
+#include "crux/components/ai_chat/core/browser/engine/oai_message_utils.h"
+#include "crux/components/ai_chat/core/browser/engine/test_utils.h"
+#include "crux/components/ai_chat/core/browser/tools/mock_tool.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/customization_settings.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/common/prefs.h"
+#include "crux/components/ai_chat/core/common/test_utils.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/prefs/testing_pref_service.h"
 #include "services/network/public/cpp/network_context_getter.h"
 #include "testing/gmock/include/gmock/gmock.h"
@@ -452,7 +452,7 @@ TEST_F(EngineConsumerOAIUnitTest,
       std::nullopt,                    // No message edits
       std::nullopt,                    // No uploaded images
       nullptr,                         // No skill
-      false,                           // Not from Brave SERP
+      false,                           // Not from Crux SERP
       std::nullopt,                    // No model_key
       nullptr,                         // near_verification_status
       std::vector<std::string>{}       // child_thread_uuids

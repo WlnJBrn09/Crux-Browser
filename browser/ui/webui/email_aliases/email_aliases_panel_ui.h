@@ -3,11 +3,11 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_WEBUI_EMAIL_ALIASES_EMAIL_ALIASES_PANEL_UI_H_
-#define BRAVE_BROWSER_UI_WEBUI_EMAIL_ALIASES_EMAIL_ALIASES_PANEL_UI_H_
+#ifndef CRUX_BROWSER_UI_WEBUI_EMAIL_ALIASES_EMAIL_ALIASES_PANEL_UI_H_
+#define CRUX_BROWSER_UI_WEBUI_EMAIL_ALIASES_EMAIL_ALIASES_PANEL_UI_H_
 
-#include "brave/components/brave_account/mojom/brave_account.mojom-forward.h"
-#include "brave/components/email_aliases/email_aliases.mojom.h"
+#include "crux/components/crux_account/mojom/crux_account.mojom-forward.h"
+#include "crux/components/email_aliases/email_aliases.mojom.h"
 #include "chrome/browser/ui/webui/constrained_web_dialog_ui.h"
 #include "content/public/browser/webui_config.h"
 #include "mojo/public/cpp/bindings/pending_receiver.h"
@@ -36,7 +36,7 @@ class EmailAliasesPanelUI
           receiver);
 
   void BindInterface(
-      mojo::PendingReceiver<brave_account::mojom::Authentication> receiver);
+      mojo::PendingReceiver<crux_account::mojom::Authentication> receiver);
 
  private:
   void OnAliasCreated(const std::string& email) override;
@@ -56,4 +56,4 @@ class EmailAliasesPanelUIConfig
   EmailAliasesPanelUIConfig();
 };
 
-#endif  // BRAVE_BROWSER_UI_WEBUI_EMAIL_ALIASES_EMAIL_ALIASES_PANEL_UI_H_
+#endif  // CRUX_BROWSER_UI_WEBUI_EMAIL_ALIASES_EMAIL_ALIASES_PANEL_UI_H_

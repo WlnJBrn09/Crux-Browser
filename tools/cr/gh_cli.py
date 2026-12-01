@@ -20,7 +20,7 @@ class GhCli:
     """Wraps the `gh` command-line tool.
 
     Methods are thin: they build the `gh` argument list, run it, and parse the
-    output. Brave-specific policy (which labels/assignees to use, how to match
+    output. Crux-specific policy (which labels/assignees to use, how to match
     an issue by title, etc.) is left to the caller.
     """
 

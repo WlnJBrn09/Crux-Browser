@@ -1,15 +1,15 @@
 diff --git a/chrome/renderer/chrome_content_renderer_client.cc b/chrome/renderer/chrome_content_renderer_client.cc
-index 52f120d73c45b9a7be1486e8c9c5de5cbf4e1a05..d03131140b5c2258fc58778259521131bd10e156 100644
+index 52f120d73c45b9a7be1486e8c9c5de5cbf4e1a05..00bc85baa4e099762fd2a1e7dabdccec397d6eca 100644
 --- a/chrome/renderer/chrome_content_renderer_client.cc
 +++ b/chrome/renderer/chrome_content_renderer_client.cc
-@@ -30,6 +30,7 @@
- #include "base/threading/thread_restrictions.h"
- #include "base/time/time.h"
- #include "base/values.h"
-+#include "brave/components/content_settings/renderer/brave_content_settings_agent_impl.h"
- #include "build/branding_buildflags.h"
- #include "build/build_config.h"
- #include "chrome/common/buildflags.h"
+@@ -143,6 +143,7 @@
+ #include "content/public/renderer/render_frame.h"
+ #include "content/public/renderer/render_frame_visitor.h"
+ #include "content/public/renderer/worker_thread.h"
++#include "crux/components/content_settings/renderer/crux_content_settings_agent_impl.h"
+ #include "extensions/buildflags/buildflags.h"
+ #include "extensions/renderer/extensions_renderer_api_provider.h"
+ #include "media/base/media_switches.h"
 @@ -403,7 +404,9 @@ ChromeContentRendererClient::ChromeContentRendererClient(
  #endif
  }
@@ -26,7 +26,7 @@ index 52f120d73c45b9a7be1486e8c9c5de5cbf4e1a05..d03131140b5c2258fc58778259521131
  #endif
    content_settings::ContentSettingsAgentImpl* content_settings =
 -      new content_settings::ContentSettingsAgentImpl(
-+      new content_settings::BraveContentSettingsAgentImpl(
++      new content_settings::CruxContentSettingsAgentImpl(
            render_frame, std::move(content_settings_delegate));
    if (chrome_observer_.get()) {
      if (chrome_observer_->content_settings_manager()) {

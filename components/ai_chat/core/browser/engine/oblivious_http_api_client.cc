@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/engine/oblivious_http_api_client.h"
+#include "crux/components/ai_chat/core/browser/engine/oblivious_http_api_client.h"
 
 #include <utility>
 
@@ -11,13 +11,13 @@
 #include "base/json/json_writer.h"
 #include "base/task/thread_pool.h"
 #include "base/types/expected.h"
-#include "brave/components/ai_chat/core/browser/engine/oai_parsing.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/api_request_helper/utils.h"
+#include "crux/components/ai_chat/core/browser/engine/oai_parsing.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/api_request_helper/utils.h"
 #include "mojo/public/cpp/bindings/pending_remote.h"
 #include "net/base/net_errors.h"
 #include "net/http/http_request_headers.h"
@@ -42,7 +42,7 @@ net::NetworkTrafficAnnotationTag GetOHTTPTrafficAnnotationTag() {
   return net::DefineNetworkTrafficAnnotation("ai_chat_ohttp", R"cpp(
     semantics{
       sender : "AI Chat (OHTTP)" description :
-          "Used to communicate with Brave AI Chat private inference models "
+          "Used to communicate with Crux AI Chat private inference models "
           "via Oblivious HTTP. The inner request body contains an "
           "OpenAI-compatible chat completion request and is encrypted to the "
           "OHTTP gateway. The relay (AI Chat server) only sees outer headers "
@@ -54,7 +54,7 @@ net::NetworkTrafficAnnotationTag GetOHTTPTrafficAnnotationTag() {
           "Conversational messages input by the user as well as associated "
           "content. Encrypted via OHTTP between this client and the "
           "gateway. Outer headers include a Leo premium SKU credential "
-          "and the Brave services key." destination : WEBSITE
+          "and the Crux services key." destination : WEBSITE
     } policy{
       cookies_allowed : NO policy_exception_justification : "Not implemented."
     }
@@ -313,11 +313,11 @@ void ObliviousHttpAPIClient::DispatchOHTTPRequest(
   // Build outer (relay) request headers. These are sent to the relay in the
   // clear and are NOT encapsulated in the encrypted bhttp inner request.
   net::HttpRequestHeaders relay_headers;
-  for (auto [name, value] : GetBraveHeaders(credential)) {
+  for (auto [name, value] : GetCruxHeaders(credential)) {
     relay_headers.SetHeader(name, std::move(value));
   }
   ohttp_request->relay_request_headers = std::move(relay_headers);
-  ohttp_request->brave_services_key = BUILDFLAG(SERVICE_KEY_AICHAT);
+  ohttp_request->crux_services_key = BUILDFLAG(SERVICE_KEY_AICHAT);
 
   // Reserve a stable slot in the list so we can capture the iterator into
   // the dispatch callback before constructing the InnerClient.

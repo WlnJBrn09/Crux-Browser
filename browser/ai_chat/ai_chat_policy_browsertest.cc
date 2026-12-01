@@ -6,16 +6,16 @@
 #include <algorithm>
 
 #include "base/test/scoped_feature_list.h"
-#include "brave/app/brave_command_ids.h"
-#include "brave/browser/ui/browser_commands.h"
-#include "brave/browser/ui/sidebar/sidebar_controller.h"
-#include "brave/browser/ui/sidebar/sidebar_model.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/constants/webui_url_constants.h"
-#include "brave/components/sidebar/browser/sidebar_item.h"
-#include "brave/components/speedreader/common/buildflags/buildflags.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/browser/ui/sidebar/sidebar_controller.h"
+#include "crux/browser/ui/sidebar/sidebar_model.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/constants/webui_url_constants.h"
+#include "crux/components/sidebar/browser/sidebar_item.h"
+#include "crux/components/speedreader/common/buildflags/buildflags.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/renderer_context_menu/render_view_context_menu_test_util.h"
 #include "chrome/browser/ui/browser_command_controller.h"
@@ -62,7 +62,7 @@ class AIChatPolicyTest : public InProcessBrowserTest,
         .WillRepeatedly(testing::Return(true));
     BrowserPolicyConnector::SetPolicyProviderForTesting(&provider_);
     PolicyMap policies;
-    policies.Set(key::kBraveAIChatEnabled, POLICY_LEVEL_MANDATORY,
+    policies.Set(key::kCruxAIChatEnabled, POLICY_LEVEL_MANDATORY,
                  POLICY_SCOPE_USER, POLICY_SOURCE_PLATFORM,
                  base::Value(IsAIChatEnabledTest()), nullptr);
     provider_.UpdateChromePolicy(policies);
@@ -148,7 +148,7 @@ IN_PROC_BROWSER_TEST_P(AIChatPolicyTest, Autocomplete) {
   const auto& providers = autocomplete_controller->providers();
   bool is_in_providers =
       std::ranges::any_of(providers, [](const auto& provider) {
-        return provider->type() == AutocompleteProvider::Type::kBraveLeo;
+        return provider->type() == AutocompleteProvider::Type::kCruxLeo;
       });
   if (IsAIChatEnabledTest()) {
     EXPECT_TRUE(is_in_providers);
@@ -161,7 +161,7 @@ IN_PROC_BROWSER_TEST_P(AIChatPolicyTest, ContextMenu) {
   content::ContextMenuParams params;
   params.is_editable = false;
   params.page_url = GURL("http://test.page/");
-  params.selection_text = u"brave";
+  params.selection_text = u"crux";
   TestRenderViewContextMenu menu(*web_contents()->GetPrimaryMainFrame(),
                                  params);
   menu.Init();

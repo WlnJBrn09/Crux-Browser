@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/extensions/chrome_component_extension_resource_manager.cc b/chrome/browser/extensions/chrome_component_extension_resource_manager.cc
-index 2f5f748741ce0c0359f7a2197325e42456ea3f3c..07a1f99767511c75011b1f42adc3597b3e8d7db4 100644
+index 2f5f748741ce0c0359f7a2197325e42456ea3f3c..f0203031ea199e1e680e698e087674d9a08588fa 100644
 --- a/chrome/browser/extensions/chrome_component_extension_resource_manager.cc
 +++ b/chrome/browser/extensions/chrome_component_extension_resource_manager.cc
 @@ -108,6 +108,8 @@ class ChromeComponentExtensionResourceManager::Data {
@@ -30,8 +30,8 @@ index 2f5f748741ce0c0359f7a2197325e42456ea3f3c..07a1f99767511c75011b1f42adc3597b
  #endif
 +  }();
 +  #if BUILDFLAG(ENABLE_EXTENSIONS)
-+  AddComponentResourceEntries(kBraveExtension);
-+  AddComponentResourceEntries(kBraveExtensionGenerated);
++  AddComponentResourceEntries(kCruxExtension);
++  AddComponentResourceEntries(kCruxExtensionGenerated);
 +  #endif
  }
  

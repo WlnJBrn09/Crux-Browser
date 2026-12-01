@@ -6,7 +6,7 @@
 
 from lib.config import targets
 
-# Brave's ASan test runs leave ODR violations undetected.
+# Crux's ASan test runs leave ODR violations undetected.
 targets.mixin(
     name='asan_no_odr_violation_detection',
     args=['--asan-detect-odr-violation=0'],

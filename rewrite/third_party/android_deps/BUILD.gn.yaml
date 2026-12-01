@@ -4,16 +4,16 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Let Brave depend on the datatransport CCT backend.
+  - description: Let Crux depend on the datatransport CCT backend.
     add_literal_to_list:
       target: google_android_datatransport_transport_backend_cct_java
       list_name: visibility
-      literal: brave_third_party_android_deps_visibility
-      import: //brave/third_party/android_deps/sources.gni
+      literal: crux_third_party_android_deps_visibility
+      import: //crux/third_party/android_deps/sources.gni
 
-  - description: Let Brave depend on the datatransport runtime.
+  - description: Let Crux depend on the datatransport runtime.
     add_literal_to_list:
       target: google_android_datatransport_transport_runtime_java
       list_name: visibility
-      literal: brave_third_party_android_deps_visibility
-      import: //brave/third_party/android_deps/sources.gni
+      literal: crux_third_party_android_deps_visibility
+      import: //crux/third_party/android_deps/sources.gni

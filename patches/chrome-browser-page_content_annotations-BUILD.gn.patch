@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/page_content_annotations/BUILD.gn b/chrome/browser/page_content_annotations/BUILD.gn
-index 64ff3172c9581a35a953f8bac8ada85eced360f7..ab4f7f6e27dde1b8d24529529b02e8e4cb7a41fa 100644
+index 64ff3172c9581a35a953f8bac8ada85eced360f7..d5494502807e29236e410ccc89fdfd28117f83c6 100644
 --- a/chrome/browser/page_content_annotations/BUILD.gn
 +++ b/chrome/browser/page_content_annotations/BUILD.gn
 @@ -2,6 +2,7 @@
  # Use of this source code is governed by a BSD-style license that can be
  # found in the LICENSE file.
  
-+import("//brave/chromium_src/chrome/browser/page_content_annotations/sources.gni")
++import("//crux/chromium_src/chrome/browser/page_content_annotations/sources.gni")
  import("//pdf/features.gni")
  
  if (is_android) {
@@ -14,7 +14,7 @@ index 64ff3172c9581a35a953f8bac8ada85eced360f7..ab4f7f6e27dde1b8d24529529b02e8e4
      "//components/search_engines",
      "//components/variations/service",
    ]
-+  deps += brave_chromium_src_chrome_browser_page_content_annotations_deps
++  deps += crux_chromium_src_chrome_browser_page_content_annotations_deps
    if (enable_pdf) {
      public_deps += [ "//components/pdf/browser" ]
    }
@@ -22,7 +22,7 @@ index 64ff3172c9581a35a953f8bac8ada85eced360f7..ab4f7f6e27dde1b8d24529529b02e8e4
      "//chrome/common:chrome_features",
      "//components/page_content_annotations/content",
    ]
-+  deps += brave_chromium_src_chrome_browser_page_content_annotations_deps
++  deps += crux_chromium_src_chrome_browser_page_content_annotations_deps
    if (is_android) {
      sources += [
        "android/page_content_extraction_service_android.cc",

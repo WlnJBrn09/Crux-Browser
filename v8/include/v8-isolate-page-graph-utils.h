@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_V8_INCLUDE_V8_ISOLATE_PAGE_GRAPH_UTILS_H_
-#define BRAVE_V8_INCLUDE_V8_ISOLATE_PAGE_GRAPH_UTILS_H_
+#ifndef CRUX_V8_INCLUDE_V8_ISOLATE_PAGE_GRAPH_UTILS_H_
+#define CRUX_V8_INCLUDE_V8_ISOLATE_PAGE_GRAPH_UTILS_H_
 
 #include <string>
 #include <vector>
 
-#include "brave/components/brave_page_graph/common/buildflags.h"
+#include "crux/components/crux_page_graph/common/buildflags.h"
 #include "v8/include/v8-context.h"
 #include "v8/include/v8-isolate.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 namespace v8::page_graph {
 
 struct V8_EXPORT ExecutingScript {
@@ -28,12 +28,12 @@ class V8_EXPORT PageGraphDelegate {
   virtual void OnEvalScriptCompiled(Isolate* isolate,
                                     const int script_id,
                                     Local<String> source) = 0;
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH_WEBAPI_PROBES)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH_WEBAPI_PROBES)
   virtual void OnBuiltinCall(Local<Context> context,
                              const char* builtin_name,
                              const std::vector<std::string>& args,
                              const std::string* result) = 0;
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH_WEBAPI_PROBES)
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH_WEBAPI_PROBES)
 };
 
 V8_EXPORT ExecutingScript GetExecutingScript(Isolate*,
@@ -47,6 +47,6 @@ V8_EXPORT Local<Value> SerializeValue(Local<Context> context,
                                       Local<Value> value);
 
 }  // namespace v8::page_graph
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 
-#endif  // BRAVE_V8_INCLUDE_V8_ISOLATE_PAGE_GRAPH_UTILS_H_
+#endif  // CRUX_V8_INCLUDE_V8_ISOLATE_PAGE_GRAPH_UTILS_H_

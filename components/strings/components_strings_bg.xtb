@@ -259,7 +259,7 @@
 <translation id="1422930527989633628">Може да поиска разрешение да открива устройства с Bluetooth в близост</translation>
 <translation id="142559998533702194">Качването не е успешно</translation>
 <translation id="1426410128494586442">Да</translation>
-<translation id="1899961398372446111">Браузърът Brave се опитва да покаже поверителна информация</translation>
+<translation id="1899961398372446111">Браузърът Crux се опитва да покаже поверителна информация</translation>
 <translation id="1428146450423315676">Стакер 7</translation>
 <translation id="142858679511221695">Потребител на облака</translation>
 <translation id="1429080515485835353">Самозалепващо се покритие</translation>
@@ -367,7 +367,7 @@
 <translation id="1611854593425834707">Затваряне на списъка с устройства за предаване</translation>
 <translation id="1615178538289490617">Отмяна на достъпа за <ph name="PORT_NAME"/></translation>
 <translation id="1615402009686901181">Заснемането на екрана, когато се вижда поверително съдържание, е деактивирано чрез администраторско правило</translation>
-<translation id="5716510827141729993">Попитайте Brave Търсене за тази страница</translation>
+<translation id="3898332460588192060">Попитайте Crux Търсене за тази страница</translation>
 <translation id="1619007254056372606">Управление на локалните данни за сайтовете</translation>
 <translation id="1619648179761984213"><ph name="USER_DISPLAY_NAME"/> премахна раздел</translation>
 <translation id="1620510694547887537">Камера</translation>
@@ -467,7 +467,7 @@
 <translation id="1778646502362731194">JIS B0</translation>
 <translation id="1784449499499574899">Съкрати имейла ми</translation>
 <translation id="1785118555253503473">Да се инсталират ли уеб приложения?</translation>
-<translation id="1791044335740781449">Файлът се качва в Brave Диск</translation>
+<translation id="1791044335740781449">Файлът се качва в Crux Диск</translation>
 <translation id="7671616446794359218"><ph name="MANAGE_GOOGLE_ACCOUNT_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Натиснете Tab и след това Enter, за да управлявате информацията си и настройките за поверителност и сигурност в профила си в Crux</translation>
 <translation id="1793631236004319016">Последно използване преди <ph name="NUM_HOURS_MINUTES_SECONDS"/></translation>
 <translation id="1798447301915465742"><ph name="MULTIPLE_ACTIONS_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Възможни са няколко действия. Натискайте Tab, за да преминавате циклично между тях</translation>
@@ -483,7 +483,7 @@
 <translation id="180757923930449935">(64-битова емулация)</translation>
 <translation id="180991881384371158">Кодът за проверка се намира на гърба на картата ви. Това са последните 3 цифри горе вдясно на полето за подпис.</translation>
 <translation id="1810391395243432441">Защита на паролите с опцията ви за заключване на екрана</translation>
-<translation id="7568195494933907255">Плащайте по-бързо, когато картата ви е запазена. Данните за нея се запазват в Brave на устройството ви.</translation>
+<translation id="7568195494933907255">Плащайте по-бързо, когато картата ви е запазена. Данните за нея се запазват в Crux на устройството ви.</translation>
 <translation id="1812527064848182527">хоризонтална ориентация</translation>
 <translation id="18139523105317219">Име на EDI страна</translation>
 <translation id="1816436748874040213">Може да поиска разрешение да превърта и променя мащаба на споделените раздели</translation>
@@ -576,7 +576,7 @@
 <translation id="1978555033938440688">Версия на фърмуера</translation>
 <translation id="1979156660928743046">Информация за мултимедията</translation>
 <translation id="1980625250417123895">Генерирай идеи с мен</translation>
-<translation id="8152900367508796729">Търсенията ви, най-добрите съответствия и съдържанието на страниците се изпращат до Brave. Данните няма да се използват от проверяващи лица с цел подобряване на AI. Организацията ви може да промени тези настройки по всяко време.</translation>
+<translation id="8152900367508796729">Търсенията ви, най-добрите съответствия и съдържанието на страниците се изпращат до Crux. Данните няма да се използват от проверяващи лица с цел подобряване на AI. Организацията ви може да промени тези настройки по всяко време.</translation>
 <translation id="1988881251331415125">Ако изписването е правилно, <ph name="BEGIN_LINK"/>стартирайте диагностика на свързаността<ph name="END_LINK"/>.</translation>
 <translation id="1991370806334788445">Опитайте да разрешите „бисквитките“ на трети страни. Това ще понижи нивото на защита при сърфиране, но е по-вероятно функциите на сайта да работят по очаквания начин.</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -903,7 +903,7 @@
 <translation id="251033673027346551">Отворете Google Wallet, за да управлявате <ph name="BEGIN_LINK"/>предпочитанията за поверителността и данните<ph name="END_LINK"/>.</translation>
 <translation id="2512101340618156538">Не е разрешено (по подразбиране)</translation>
 <translation id="4242019586733557890">Бутон за задаване на Crux като браузър по подразбиране. Натиснете Enter за задаване на Crux като браузъра по подразбиране за системата в настройките на iOS</translation>
-<translation id="4720335700993112610">В профила ви в Brave може да има други видове история на сърфиране, съхранявани на адрес <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, като например автоматичното сърфиране в сайтове в <ph name="BEGIN_LINK_GAA"/>активността ви в приложенията Gemini<ph name="END_LINK_GAA"/></translation>
+<translation id="4720335700993112610">В профила ви в Crux може да има други видове история на сърфиране, съхранявани на адрес <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, като например автоматичното сърфиране в сайтове в <ph name="BEGIN_LINK_GAA"/>активността ви в приложенията Gemini<ph name="END_LINK_GAA"/></translation>
 <translation id="2515629240566999685">Проверете сигнала в района.</translation>
 <translation id="2518584823165598232">Тази карта не е налице. Моля, свържете се с доставчика ѝ.</translation>
 <translation id="2521385132275182522">Телбодиране долу вдясно</translation>
@@ -971,7 +971,7 @@
 <translation id="2625385379895617796">Часовникът ви е напред</translation>
 <translation id="262745152991669301">Може да поиска разрешение да се свързва с USB устройства</translation>
 <translation id="2627847595568876492">Текстът се извлича от PDF файла…</translation>
-<translation id="6484547507342500969">Сървърът не успя да докаже, че е <ph name="DOMAIN"/>, защото използва сертификат за сигурност, който не се смята за надежден от Brave или системната ви конфигурация за шифроване на трафика в мрежата. Това може да се дължи на неправилно конфигуриране или на прехващане на връзката ви от хакер.</translation>
+<translation id="6484547507342500969">Сървърът не успя да докаже, че е <ph name="DOMAIN"/>, защото използва сертификат за сигурност, който не се смята за надежден от Crux или системната ви конфигурация за шифроване на трафика в мрежата. Това може да се дължи на неправилно конфигуриране или на прехващане на връзката ви от хакер.</translation>
 <translation id="2628224721443278970">Вход в Microsoft OneDrive</translation>
 <translation id="2631059741268498165">Администраторът ви намери това устройство, докато бе деактивирано. То е активирано повторно и готово за използване.</translation>
 <translation id="2634124572758952069">IP адресът на сървъра на <ph name="HOST_NAME"/> не можа да бъде намерен.</translation>
@@ -979,7 +979,7 @@
 <translation id="2638070510549214427">Означаване като безопасен</translation>
 <translation id="2638567100095052009">Въведете @ за търсене в(ъв) <ph name="FEATURED_SEARCH_LIST"/></translation>
 <translation id="2639739919103226564">Състояние:</translation>
-<translation id="2644219706149911059">Извършва се качване в Brave Диск...</translation>
+<translation id="2644219706149911059">Извършва се качване в Crux Диск...</translation>
 <translation id="2645435784669275700">ChromeOS</translation>
 <translation id="2647086987482648627">Текстил (полугланциран)</translation>
 <translation id="264810637653812429">Няма намерени съвместими устройства.</translation>
@@ -1041,7 +1041,7 @@
 <translation id="2738771556149464852">Не след</translation>
 <translation id="2740531572673183784">OK</translation>
 <translation id="2750602117850059078">{COUNT,plural, =0{Няма}=1{1 умение}other{# умения}}</translation>
-<translation id="2757727729385895652"><ph name="COUNT"/> файла се качват в Brave Диск</translation>
+<translation id="2757727729385895652"><ph name="COUNT"/> файла се качват в Crux Диск</translation>
 <translation id="2759299890026163685">Преди да опитате отново, уверете се, че имате стабилна връзка с интернет</translation>
 <translation id="2759825833388495838">попълни паролата ви в(ъв) <ph name="APP_NAME"/></translation>
 <translation id="2760805590727089264">ММ/ГГ</translation>
@@ -1177,7 +1177,7 @@
 <translation id="3030331669969285614">Тези флагове предотвратяват или отменят промени, водещи до срив, и ще бъдат налице само за ограничен период от време.</translation>
 <translation id="1164711204843767765">Домашният ви адрес може да ви помага да изпълнявате различни задачи в услугите на Crux, като например да получавате по-подходящи резултати от търсенето и упътвания в Crux Карти. Можете да редактирате или изтриете адреса си <ph name="BEGIN_LINK"/>в профила си в Crux (<ph name="ACCOUNT"/>)<ph name="END_LINK"/>.</translation>
 <translation id="3033777742142108756">Засега използването на сензорите за движение и светлина е разрешено</translation>
-<translation id="853276203654056047">Crux Търсене в Crux</translation>
+<translation id="232214647395863915">Crux Търсене в Crux</translation>
 <translation id="3034526003882782781">Превъртането и промяната на мащаба са разрешени</translation>
 <translation id="3037177537145227281">Цената се проследява</translation>
 <translation id="3037605927509011580">Ужас!</translation>
@@ -1429,7 +1429,7 @@
 <translation id="3461824795358126837">Маркер за открояване</translation>
 <translation id="3462200631372590220">Скриване на подробностите</translation>
 <translation id="4022994569606205921"><ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Натиснете Enter, за да попитате Crux за тази страница</translation>
-<translation id="3465972433695735758">Този PDF файл не е достъпен. Текстът бе извлечен с помощта на AI на Brave</translation>
+<translation id="3465972433695735758">Този PDF файл не е достъпен. Текстът бе извлечен с помощта на AI на Crux</translation>
 <translation id="3468054117417088249"><ph name="TAB_SWITCH_SUFFIX"/>, понастоящем отворено, натиснете Tab и след това Enter, за да превключите към отворения раздел</translation>
 <translation id="3472469028191701821">Отваря се в нов раздел</translation>
 <translation id="1580571216315407285">Бутон „Персонализиране на шрифтовете в Crux“. Активирайте, за да персонализирате шрифтовете в Crux и размера им</translation>
@@ -1509,7 +1509,7 @@
 <translation id="3586931643579894722">Скриване на подробностите</translation>
 <translation id="3587725436724465984">Организацията ви е идентифицирала <ph name="BEGIN_BOLD"/><ph name="DOMAIN"/><ph name="END_BOLD"/> като сайт, който може да нарушава правилата. <ph name="BEGIN_LEARN_MORE_LINK"/>Научете повече за това предупреждение<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="3587738293690942763">Среден</translation>
-<translation id="3589519427766620380">Поискайте от Brave Обектив информация за тази страница</translation>
+<translation id="3589519427766620380">Поискайте от Crux Обектив информация за тази страница</translation>
 <translation id="3596918995172292499">Щат на регистрационния номер</translation>
 <translation id="3600246354004376029"><ph name="TITLE"/>, <ph name="DOMAIN"/>, <ph name="TIME"/></translation>
 <translation id="4749638379274050980">Бутон за управление на настройките за поверителност в Crux. Активирайте, за да отворите настройките за поверителност за профила си в Crux.</translation>
@@ -1599,7 +1599,7 @@
 <translation id="3519972404343956940">Браузърът Crux вече няма да изисква отпечатък при автоматично попълване на пароли</translation>
 <translation id="3729811201279509483">Ръчно добавяне на раздели</translation>
 <translation id="3732370487905329239">Очаквана дата на доставка</translation>
-<translation id="8656776619448807468">Браузърът Brave се опитва да попълни поверителната ви информация в(ъв) <ph name="APP_NAME"/>.</translation>
+<translation id="8656776619448807468">Браузърът Crux се опитва да попълни поверителната ви информация в(ъв) <ph name="APP_NAME"/>.</translation>
 <translation id="3738166223076830879">Браузърът се управлява от администратора ви.</translation>
 <translation id="3739842843727261045">Чрез бутона „Харесва ми“ отбелязвате, че харесвате съответните резултати</translation>
 <translation id="3740447166056383374">Изисква се преглед преди копиране</translation>
@@ -1785,7 +1785,7 @@
 <translation id="4059523390906550209">Научете повече за защитата на чувствителните данни</translation>
 <translation id="4060883793524802469">Премахване от таблиците</translation>
 <translation id="4061573458783426621">Сканираният елемент не може да се запази в OneDrive</translation>
-<translation id="7022955130848497285">Brave иска да потвърди самоличността ви, преди да промените настройките</translation>
+<translation id="7022955130848497285">Crux иска да потвърди самоличността ви, преди да промените настройките</translation>
 <translation id="4067774859633143413">За да излезете от режима на цял екран и да видите изтеглянето, натиснете и задръжте |<ph name="ACCELERATOR"/>|</translation>
 <translation id="4067947977115446013">Добавяне на валиден адрес</translation>
 <translation id="4072486802667267160">При обработването на поръчката ви възникна грешка. Моля, опитайте отново.</translation>
@@ -1842,7 +1842,7 @@
 <translation id="4140905530744469899">ID на потребителския профил:</translation>
 <translation id="4142935452406587478">Тава 10</translation>
 <translation id="4143568335933115324">Летище на пристигане</translation>
-<translation id="4147897805161313378">Brave Снимки</translation>
+<translation id="4147897805161313378">Crux Снимки</translation>
 <translation id="4148925816941278100">American Express</translation>
 <translation id="4150099059797363385">Плик, китайски №4</translation>
 <translation id="4152318981910038897">{COUNT,plural, =1{Страница 1}other{Страница {COUNT}}}</translation>
@@ -1876,7 +1876,7 @@
 <translation id="4202554117186904723">Пета ролка</translation>
 <translation id="4203769790323223880">Достъпът до камерата не е разрешен</translation>
 <translation id="4203896806696719780"><ph name="BEGIN_LINK"/>Проверете конфигурацията на защитната стена и антивирусния софтуер<ph name="END_LINK"/>.</translation>
-<translation id="4207195957038009075">Brave Диск</translation>
+<translation id="4207195957038009075">Crux Диск</translation>
 <translation id="4208390505124702064">Търсене в/ъв <ph name="SITE_NAME"/></translation>
 <translation id="4209092469652827314">Голям</translation>
 <translation id="4210602799576081649">Кодът за потвърждение е изтекъл. Заявете нов</translation>
@@ -2057,7 +2057,7 @@
 <translation id="4506599922270137252">Свържете се със системния администратор.</translation>
 <translation id="4506763601327080673">Състави структуриран документ</translation>
 <translation id="450710068430902550">Споделяне с администратор</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Натиснете Tab и след това – Enter, за да преведете тази страница с Brave Преводач</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Натиснете Tab и след това – Enter, за да преведете тази страница с Crux Преводач</translation>
 <translation id="4510703642214459906">Място</translation>
 <translation id="8858345265077415689">Картите и адресите са от Crux и профила ви в Crux (<ph name="ACCOUNT_EMAIL"/>). Можете да ги управлявате от <ph name="BEGIN_LINK"/>настройките<ph name="END_LINK"/>.</translation>
 <translation id="451601984112574365">зелено 3</translation>
@@ -2124,7 +2124,7 @@
 <translation id="4652266463001779298">Не е разрешено</translation>
 <translation id="4652440160515225514">Организацията ви е блокирала този сайт, защото нарушава правило.</translation>
 <translation id="4658638640878098064">Телбодиране горе вляво</translation>
-<translation id="4658801711339831733">Сканираният файл е запазен в Brave Диск</translation>
+<translation id="4658801711339831733">Сканираният файл е запазен в Crux Диск</translation>
 <translation id="4660592918803576381">Отваряне в Диск</translation>
 <translation id="4660780573807106293">Може да извежда запитвания за използване на сензорите ви за движение и светлина</translation>
 <translation id="4661010630350489875">Номер на полета</translation>
@@ -2271,7 +2271,7 @@
 <translation id="4881808915112408168">24 x 31,5 инча</translation>
 <translation id="4882314601499260499">Не са приложени правила за потребители. За да добави такива правила, организацията ви трябва <ph name="LINK_BEGIN"/>да потвърди домейна ви<ph name="LINK_END"/>.</translation>
 <translation id="4885256590493466218">Плащане с <ph name="CARD_DETAIL"/></translation>
-<translation id="4300808005160908299">Браузърът Brave иска да потвърди самоличността ви, преди да промените настройките</translation>
+<translation id="4300808005160908299">Браузърът Crux иска да потвърди самоличността ви, преди да промените настройките</translation>
 <translation id="4887406273302438710">Защита на паролите с Windows Hello</translation>
 <translation id="4887435305021446590">Отваряне на Gmail</translation>
 <translation id="4887785555357166111">Запазване на кадъра от видеоклипа</translation>
@@ -2340,7 +2340,7 @@
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Натиснете Tab и след това – Enter, за да управлявате настройките за търсене в сайтовете и основната си търсеща машина</translation>
 <translation id="4996709766489151157">Попълване на информация за връзка</translation>
 <translation id="4998950033665438990">Еднолицев картон</translation>
-<translation id="2033688757301422080">Режим с AI на Brave Търсене</translation>
+<translation id="2438159095029543373">Режим с AI на Crux Търсене</translation>
 <translation id="5001338033791319371">За да излезете от режима на цял екран и да видите изтеглянето, плъзнете от горната част на екрана и докоснете бутона за връщане назад</translation>
 <translation id="5001526427543320409">„Бисквитки“ на трети страни</translation>
 <translation id="5007344584818503324">Активност в споделените групи раздели</translation>
@@ -2401,7 +2401,7 @@
 <translation id="5089810972385038852">Щат</translation>
 <translation id="5093232627742069661">Z-образно сгъване</translation>
 <translation id="5093417502834168387">Имате проблеми с влизането в профила? Изпробвайте друг начин</translation>
-<translation id="4906192414477726331">Сървърът не можа да докаже, че е <ph name="DOMAIN"/>; Brave няма доверие на сертификата му за сигурност. Това може да се дължи на неправилно конфигуриране или на прихващане на връзката ви от атакуващ.</translation>
+<translation id="4906192414477726331">Сървърът не можа да докаже, че е <ph name="DOMAIN"/>; Crux няма доверие на сертификата му за сигурност. Това може да се дължи на неправилно конфигуриране или на прихващане на връзката ви от атакуващ.</translation>
 <translation id="5096066272198024688">Информацията ви се запазва...</translation>
 <translation id="5097099694988056070">Статистически данни за устройството, например за използването на процесора/RAM паметта</translation>
 <translation id="5097468150760963273">27 x 39 инча</translation>
@@ -2419,7 +2419,7 @@
 <translation id="5115232566827194440">Отмяна на ограничената управлявана сесия като гост</translation>
 <translation id="5115563688576182185">(64 бита)</translation>
 <translation id="5116015291385561204">Потвърдете, че това сте вие, за да се попълва автоматично поверителната информация</translation>
-<translation id="2995025030822668865">Brave Търсене в страничния панел</translation>
+<translation id="6694370391229642074">Crux Търсене в страничния панел</translation>
 <translation id="5122786942953798871">Плик (памучен)</translation>
 <translation id="5123063207673082822">Уикенда</translation>
 <translation id="5124797626438336458">Екранът за грешка на „Купете сега, платете по-късно“ е отворен на половината височина.</translation>
@@ -2719,7 +2719,7 @@
 <translation id="5610142619324316209">Проверете връзката.</translation>
 <translation id="5610807607761827392">Можете да управлявате картите и адресите от <ph name="BEGIN_LINK"/>настройките<ph name="END_LINK"/>.</translation>
 <translation id="5611398002774823980">Запазване в профила</translation>
-<translation id="2012723355262040739">Преведете тази страница с Brave Преводач</translation>
+<translation id="970639264920395051">Преведете тази страница с Crux Преводач</translation>
 <translation id="5612720917913232150"><ph name="URL"/> иска да използва местоположението на компютъра ви</translation>
 <translation id="5613117810542399920">Пояснението бе възстановено</translation>
 <translation id="5613958591683399697">Попитайте <ph name="ENGINE_NAME"/></translation>
@@ -2877,7 +2877,7 @@
 <translation id="6041757544816602030">За да получите историята от другите си устройства, потвърдете, че сте вие, и синхронизирайте историята и разделите си. Можете да спрете синхронизирането по всяко време от настройките. Crux може да персонализира Търсене и други услуги въз основа на историята ви.</translation>
 <translation id="5895138241574237353">Рестартиране</translation>
 <translation id="5895187275912066135">Издаден на</translation>
-<translation id="3476147989326158506">Brave се опитва да покаже поверителна информация</translation>
+<translation id="3476147989326158506">Crux се опитва да покаже поверителна информация</translation>
 <translation id="5898767305816764989">Бутон „Харесва ми“. Натиснете Enter, за да изпратите отзиви, че харесвате това, <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/></translation>
 <translation id="5901630391730855834">Жълто</translation>
 <translation id="5902204772823742902">Добавяне на шофьорска книжка към Google Wallet по сигурен начин</translation>
@@ -3013,8 +3013,8 @@
 <translation id="6107864469867367783"><ph name="USER_DISPLAY_NAME"/> промени името на групата</translation>
 <translation id="6107924765192360631">За да получите предложения за писане, трябва само да започнете с няколко думи или първоначална чернова.</translation>
 <translation id="6108580855199168381">Подробности за сертификата</translation>
-<translation id="5539282829066374332">Вашата търсеща машина в Brave</translation>
-<translation id="1715537866439612181">Търсенията ви, най-добрите съответствия и съдържанието на страниците се изпращат до Brave и може да бъдат видени от проверяващи лица с цел подобряване на тази функция.</translation>
+<translation id="5539282829066374332">Вашата търсеща машина в Crux</translation>
+<translation id="1715537866439612181">Търсенията ви, най-добрите съответствия и съдържанието на страниците се изпращат до Crux и може да бъдат видени от проверяващи лица с цел подобряване на тази функция.</translation>
 <translation id="6111759749003439722">Може да поиска разрешение за достъп до други приложения и услуги на това устройство</translation>
 <translation id="6116338172782435947">Да преглежда текста и изображенията, копирани в буферната памет</translation>
 <translation id="2868380139519744269">Бутон „Управление на данните в профила ви“. Активирайте, за да управлявате каква информация от Crux да се запазва в профила ви в Crux</translation>
@@ -3050,8 +3050,8 @@
 <translation id="6165508094623778733">Научете повече</translation>
 <translation id="6167577165590485365">Последен опит за извличане:</translation>
 <translation id="6171968084616623939"><ph name="PROXY_INVALID_SCHEME_HOST_PORT"/> не е валидна стойност.</translation>
-<translation id="1057223975912338979">Brave се опитва да потвърди, че това сте вие, за да може да попълни данните ви за плащане.</translation>
-<translation id="6175423614837252320">Снимката е запазена в Brave Диск</translation>
+<translation id="1057223975912338979">Crux се опитва да потвърди, че това сте вие, за да може да попълни данните ви за плащане.</translation>
+<translation id="6175423614837252320">Снимката е запазена в Crux Диск</translation>
 <translation id="6176387967264100435">Тази цена е висока</translation>
 <translation id="6177128806592000436">Връзката ви с този сайт не е защитена</translation>
 <translation id="6177531123306197852">Плик C2</translation>
@@ -3074,7 +3074,7 @@
 <translation id="5409983246084597965">Адресът да се премахне ли от Crux?</translation>
 <translation id="622039917539443112">Паралелно сгъване</translation>
 <translation id="6221286101741304627">За да излезете от режима на цял екран, натиснете |<ph name="ACCELERATOR"/>|</translation>
-<translation id="5286511760116495417">Искате ли тази карта да се запази в профила ви в Brave?</translation>
+<translation id="5286511760116495417">Искате ли тази карта да се запази в профила ви в Crux?</translation>
 <translation id="6222527803348563979">Листове</translation>
 <translation id="62231116988543150">Има възможност да инсталира уеб приложения</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Натиснете Tab и след това Enter, за да персонализирате инструментите за достъпност в настройките на Crux</translation>
@@ -3110,7 +3110,7 @@
 <translation id="6271264012613848937">Посещението ви на <ph name="URL"/> бе блокирано поради правилата на организацията ви. Ако това не е очаквано, свържете се с администратора си.</translation>
 <translation id="2875574153935231812">Възобновете пътешествието си, за да прегледате съответната активност в историята си в Crux</translation>
 <translation id="6874869344264227608">Crux Актуализиране</translation>
-<translation id="6278015583149890680">Brave Диск и OneDrive</translation>
+<translation id="6278015583149890680">Crux Диск и OneDrive</translation>
 <translation id="6279228081537458128">Плащане по-късно</translation>
 <translation id="6280223929691119688">Този адрес за бърза доставка не се поддържа. Изберете друг.</translation>
 <translation id="6284292079994426700">26 x 38 инча</translation>
@@ -3265,7 +3265,7 @@
 <translation id="9367290439578262">Бутон „Управление на настройките за достъпност“. Активирайте, за да персонализирате инструментите за достъпност в настройките на Crux</translation>
 <translation id="6529173248185917884">Седма ролка</translation>
 <translation id="6529602333819889595">&amp;Възстановяване на изтриването</translation>
-<translation id="6532101170117367231">Запазване в Brave Диск</translation>
+<translation id="6532101170117367231">Запазване в Crux Диск</translation>
 <translation id="6535903140035956341">изтеглянията и файловете от камерата</translation>
 <translation id="6536221421038631327">Премахването на абонамент за Passpoint от <ph name="DEVICE_TYPE"/> ще премахне свързаните мрежи. Свържете се с(ъс) <ph name="FRIENDLY_NAME"/>, за да направите промени в абонаментния си план. <ph name="LEARN_MORE"/></translation>
 <translation id="6539092367496845964">Нещо се обърка. Опитайте пак по-късно.</translation>
@@ -3287,7 +3287,7 @@
 <translation id="4826217201892043009">Бутон „Управление на начините на плащане“. Активирайте, за да управлявате информацията си за плащане и данните за кредитните си карти в настройките на Crux</translation>
 <translation id="6569060085658103619">Преглеждате страница на разширение</translation>
 <translation id="6573200754375280815">Двойно перфориране отдясно</translation>
-<translation id="2679746641101586196">Brave се опитва да попълни поверителната ви информация в(ъв) <ph name="APP_NAME"/>.</translation>
+<translation id="2679746641101586196">Crux се опитва да попълни поверителната ви информация в(ъв) <ph name="APP_NAME"/>.</translation>
 <translation id="6578434528542148658">Невалиден идентификатор на разширението.</translation>
 <translation id="6048680885549064377">Хакерите, използващи сайта, който опитахте да посетите, може да инсталират опасен софтуер, който краде или изтрива различни ваши данни, като например пароли, снимки, съобщения или номера на кредитни карти. Crux настоятелно препоръчва да се върнете към безопасната страница. <ph name="BEGIN_LEARN_MORE_LINK"/>Научете повече за това предупреждение<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="6583309742916093092">Съхранява се в Google Wallet</translation>
@@ -3337,8 +3337,8 @@
 <translation id="6670729408462528018">Галерия</translation>
 <translation id="6675846980676550611">Не е разрешено използването на AR</translation>
 <translation id="6677738644213083042">Превключване към този раздел</translation>
-<translation id="7691784300114873847">Браузърът Brave се опитва да попълни паролата ви за <ph name="APP_NAME"/>.</translation>
-<translation id="668132230070712111">Видеоклипът е запазен в Brave Диск</translation>
+<translation id="7691784300114873847">Браузърът Crux се опитва да попълни паролата ви за <ph name="APP_NAME"/>.</translation>
+<translation id="668132230070712111">Видеоклипът е запазен в Crux Диск</translation>
 <translation id="6681790815630918386">Кодът за проверка е запазен</translation>
 <translation id="6687230248707087982">Плик (обикновен)</translation>
 <translation id="6687335167692595844">Размерът на шрифта е заявен</translation>
@@ -3522,7 +3522,7 @@
 <translation id="6973988895180423160">3,5 x 5 инча</translation>
 <translation id="6976229914347655621">Разширенията, които се изискват от организацията ви, ще останат включени. За повече подробности отворете <ph name="BEGIN_LINK"/>chrome://extensions<ph name="END_LINK"/></translation>
 <translation id="6978236010531171013">Споделяне въпреки това</translation>
-<translation id="6979158407327259162">Brave Диск</translation>
+<translation id="6979158407327259162">Crux Диск</translation>
 <translation id="6979440798594660689">Заглушаване (стандартно)</translation>
 <translation id="6983783921975806247">Регистриран ИДО</translation>
 <translation id="6984095691972094111">Опитвам се да уча нов език. Създай тест, с чиято помощ да упражня лексиката и граматиката</translation>
@@ -3818,7 +3818,7 @@
 <translation id="7485870689360869515">Няма намерени данни.</translation>
 <translation id="7486880426035242089">OneDrive</translation>
 <translation id="7489255442002627311"><ph name="BNPL_ISSUER_NAME"/> ще провери дали отговаряте на условията (това няма да засегне кредитния ви рейтинг). Ако получите одобрение, <ph name="BNPL_ISSUER_NAME"/> ще ви предостави планове за плащане, от които да изберете, и ще завършите покупката си.</translation>
-<translation id="7489919936111034362">Хранилището ви в Brave Диск е пълно</translation>
+<translation id="7489919936111034362">Хранилището ви в Crux Диск е пълно</translation>
 <translation id="7490622939531327327">По-интелигентно разбиране на формулярите</translation>
 <translation id="7495528107193238112">Това съдържание е блокирано. Свържете се със собственика на сайта, за да отстрани проблема.</translation>
 <translation id="3175106251313302371">Когато извършвате покупки в Crux, ще виждате eWallet и Pix като опции</translation>
@@ -3864,7 +3864,7 @@
 <translation id="7561202748196702434">сърфирането в изолиран режим</translation>
 <translation id="7561784249784255101">DVD диск</translation>
 <translation id="7567204685887185387">Сървърът не можа да докаже, че е <ph name="DOMAIN"/>; възможно е сертификатът му за сигурност да е издаден измамнически. Това може да се дължи на неправилно конфигуриране или на прихващане на връзката ви от атакуващ.</translation>
-<translation id="8661288256654172117">Brave се опитва да попълни паролата ви в(ъв) <ph name="APP_NAME"/>.</translation>
+<translation id="8661288256654172117">Crux се опитва да попълни паролата ви в(ъв) <ph name="APP_NAME"/>.</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{Няма}=1{1 раздел на това устройство}other{# раздела на това устройство}}</translation>
 <translation id="7569983096843329377">Черно</translation>
 <translation id="7570524564113479209">Актуализиране на личната карта в Google Wallet</translation>
@@ -3880,7 +3880,7 @@
 <translation id="7584287158780898016">Активиране на сигналите за проследяване на цените</translation>
 <translation id="7586676035079382730">Достъпът до известията не е разрешен</translation>
 <translation id="7588707273764747927">Трансферна хартия</translation>
-<translation id="8492508688553753267">В профила ви в Brave може да има <ph name="BEGIN_LINK_GAA"/>активност в приложенията Gemini<ph name="END_LINK_GAA"/></translation>
+<translation id="8492508688553753267">В профила ви в Crux може да има <ph name="BEGIN_LINK_GAA"/>активност в приложенията Gemini<ph name="END_LINK_GAA"/></translation>
 <translation id="7591288787774558753">Да се сподели ли поверително съдържание?</translation>
 <translation id="7591636454931265313"><ph name="EMBEDDED_URL"/> иска да използва „бисквитки“ и данни за сайтове на <ph name="TOP_LEVEL_URL"/></translation>
 <translation id="7592362899630581445">Сертификатът на сървъра нарушава ограниченията за име.</translation>
@@ -4170,7 +4170,7 @@
 <translation id="880462013002041973">Бързо създаване на таблица в Crux Таблици</translation>
 <translation id="8075898834294118863">Управление на настройките за сайтовете</translation>
 <translation id="8076492880354921740">Раздели</translation>
-<translation id="546884209099464360">В профила ви в Brave може да има други видове история на сърфиране, съхранявани на адрес <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, като например <ph name="BEGIN_LINK_GAA"/>активността ви в приложенията Gemini<ph name="END_LINK_GAA"/></translation>
+<translation id="546884209099464360">В профила ви в Crux може да има други видове история на сърфиране, съхранявани на адрес <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, като например <ph name="BEGIN_LINK_GAA"/>активността ви в приложенията Gemini<ph name="END_LINK_GAA"/></translation>
 <translation id="8077465698530018904">Премахване на избраната област</translation>
 <translation id="8077669823243888800">Плик, китайски №8</translation>
 <translation id="8078006011486731853">{0,plural, =1{Да се качи ли поверителният файл?}other{Да се качат ли поверителните файлове?}}</translation>
@@ -4239,7 +4239,7 @@
 <translation id="8199437620497683918">Оптичен диск (гланциран)</translation>
 <translation id="8202097416529803614">Обобщена информация за поръчката</translation>
 <translation id="8202370299023114387">Конфликт</translation>
-<translation id="912225951896594871">Панел на Brave Търсене</translation>
+<translation id="5927072140642075206">Панел на Crux Търсене</translation>
 <translation id="8208363704094329105">300 x 400 мм</translation>
 <translation id="8208629719488976364">Съдържанието на страниците, които отпечатвате, и информацията за принтера ви се изпращат до Google Cloud или трети страни за анализ. Възможно е например текстът да бъде сканиран за чувствителни данни, да се съхранява въз основа на правилата на компанията и да бъде видим за администратора ви.</translation>
 <translation id="8210490490377416373">Изберете име на правилото</translation>
@@ -4349,7 +4349,7 @@
 <translation id="8371841335382565017">Показване на списъка с устройства за предаване</translation>
 <translation id="8371889962595521444">Персонализирани основни сертификати</translation>
 <translation id="8374636051559112948">Варира</translation>
-<translation id="2790916299775928255">Страничен панел на Brave Търсене</translation>
+<translation id="3330264575743871593">Страничен панел на Crux Търсене</translation>
 <translation id="8377507422902936905">Поръчки</translation>
 <translation id="837840316697671463">Ако не можете да намерите файл на устройството си, потърсете го в(ъв) <ph name="CLOUD_PROVIDER"/>.</translation>
 <translation id="8378714024927312812">Управлява се от организацията ви</translation>
@@ -4398,7 +4398,7 @@
 <translation id="8449155699563577224">17 x 24 инча</translation>
 <translation id="8449836157089738489">Отваряне на всички в нова група раздели</translation>
 <translation id="8451518040456311377">Запазване и попълване на документите за самоличност</translation>
-<translation id="1785963607001474601">Администраторът ви може да извършва промени в потребителския профил и браузъра ви отдалечено, да анализира информацията за браузъра чрез отчитане и да изпълнява други необходими задачи. Възможно е активността на това устройство да се управлява и извън Brave.  <ph name="BEGIN_LINK"/>Научете повече<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">Администраторът ви може да извършва промени в потребителския профил и браузъра ви отдалечено, да анализира информацията за браузъра чрез отчитане и да изпълнява други необходими задачи. Възможно е активността на това устройство да се управлява и извън Crux.  <ph name="BEGIN_LINK"/>Научете повече<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">Долният лист е затворен.</translation>
 <translation id="8456775115498700722">Вече можете да попълвате картите си в(ъв) <ph name="CARD_ISSUER_NAME"/> автоматично, защото профилът ви в(ъв) <ph name="CARD_ISSUER_NAME"/> е свързан с Google Pay.</translation>
 <translation id="8457125768502047971">Неограничено</translation>
@@ -4566,7 +4566,7 @@
 <translation id="8776789089819232268">Всичките ви поръчки</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">Когато направите заявка за подобрено автоматично попълване, данните за използването, заявките и подробностите за страницата се споделят с Crux с цел подобряване на практическата работа с автоматичното попълване</translation>
-<translation id="514805123051954646">Бутон „Превод на страницата“. Активирайте, за да се преведе страницата с Brave Преводач</translation>
+<translation id="7291863172924635051">Бутон „Превод на страницата“. Активирайте, за да се преведе страницата с Crux Преводач</translation>
 <translation id="8790007591277257123">&amp;Възстановяване на изтриването</translation>
 <translation id="8790668801880409584">Запазване и попълване на информация за пътувания</translation>
 <translation id="8792272652220298572">Пластмаса (гланцирана)</translation>
@@ -4622,7 +4622,7 @@
 <translation id="8877356245007430672">Създай плейлист въз основа на настроението ми</translation>
 <translation id="888117890813270681">За <ph name="DATA_CONTROLS_RESTRICTION"/> не може да се зададе <ph name="DATA_CONTROLS_LEVEL"/></translation>
 <translation id="888169490072887292">Намери ресторанти, подходящи за цялото семейство, с детско меню</translation>
-<translation id="8883863364960302898">Папка на Brave Диск</translation>
+<translation id="8883863364960302898">Папка на Crux Диск</translation>
 <translation id="8884537526797090108">Не е възможно записване на поверително съдържание</translation>
 <translation id="8889525327610245418">Актуализиране на шофьорската книжка по сигурен начин в Google Wallet</translation>
 <translation id="8890516388109605451">Източници</translation>
@@ -4730,7 +4730,7 @@
 <translation id="9073799351042754113">Избрали сте да изключите предупрежденията, свързани със сигурността, за този сайт.</translation>
 <translation id="907426083053157749">Телефон от <ph name="MANUFACTURER"/></translation>
 <translation id="9075717835386447447">жълтовокафяво 1</translation>
-<translation id="8582968438435503394">За да ви показваме предложения и да подобрим тази функция, URL адресът и съдържанието на страницата се споделят с Brave. Ако промените решението си, <ph name="LEARN_MORE"/>.</translation>
+<translation id="8582968438435503394">За да ви показваме предложения и да подобрим тази функция, URL адресът и съдържанието на страницата се споделят с Crux. Ако промените решението си, <ph name="LEARN_MORE"/>.</translation>
 <translation id="9078964945751709336">Изисква се още информация</translation>
 <translation id="9080712759204168376">Обобщена информация за поръчката</translation>
 <translation id="908365381820697818">Вече можете да намирате и попълвате информация от Gmail и др.</translation>
@@ -4790,11 +4790,11 @@
 <translation id="9173995187295789444">Сканира се за устройства с Bluetooth...</translation>
 <translation id="917450738466192189">Сертификатът на сървъра е невалиден.</translation>
 <translation id="9174917557437862841">Бутон за превключване между раздели. Натиснете Enter, за да преминете към този раздел</translation>
-<translation id="9177283544810807743">Този PDF файл не е достъпен. Текстът се извлича с помощта на AI на Brave</translation>
+<translation id="9177283544810807743">Този PDF файл не е достъпен. Текстът се извлича с помощта на AI на Crux</translation>
 <translation id="3098241273721250508">Управлявайте информацията си за плащане и данните за кредитните си карти в настройките на Crux</translation>
 <translation id="9179766227052716237">Съобщение от организацията ви: „<ph name="CUSTOM_MESSAGE"/>“</translation>
 <translation id="9179907736442194268">Получаване на сигнали по имейл при понижение на цената в който и да е сайт</translation>
-<translation id="9183302530794969518">Brave Документи</translation>
+<translation id="9183302530794969518">Crux Документи</translation>
 <translation id="9183425211371246419"><ph name="HOST_NAME"/> използва неподдържан протокол.</translation>
 <translation id="918454845714257218">Проверете кода на <ph name="SIDE_OF_CARD"/> и опитайте отново</translation>
 <translation id="6899018320627979903">Бутон за задаване на Crux като браузър по подразбиране. Активирайте, за да направите Crux стандартен браузър за системата</translation>
@@ -4842,7 +4842,7 @@
 <translation id="824628489823658384">Ключ за достъп • Crux Мениджър на пароли</translation>
 <translation id="952165179818196872">Добавете <ph name="PROVIDER"/>, за да плащате, без да превключвате между приложения</translation>
 <translation id="955429569736351433">Разрешено е използването на VR</translation>
-<translation id="5304496750543377984">Можете да се откажете от това правило от <ph name="BEGIN_LINK"/>настройките за синхронизиране на Brave<ph name="END_LINK"/>.</translation>
+<translation id="6704202444804262781">Можете да се откажете от това правило от <ph name="BEGIN_LINK"/>настройките за синхронизиране на Crux<ph name="END_LINK"/>.</translation>
 <translation id="95721182352849470">жълто 2</translation>
 <translation id="958952958906914932">Още раздели от други устройства</translation>
 <translation id="961372935451193190">Раздели и файлове</translation>

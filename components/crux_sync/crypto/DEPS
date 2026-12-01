@@ -1,0 +1,4 @@
+include_rules = [
+  "+crux/vendor/bat-native-tweetnacl",
+  "+crypto",
+]

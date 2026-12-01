@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/content/browser/page_content_fetcher.h"
+#include "crux/components/ai_chat/content/browser/page_content_fetcher.h"
 
 #include <memory>
 #include <optional>
@@ -20,7 +20,7 @@
 #include "base/test/test_future.h"
 #include "base/test/values_test_util.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/common/mojom/page_content_extractor.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/page_content_extractor.mojom.h"
 #include "content/public/browser/web_contents.h"
 #include "content/public/test/test_renderer_host.h"
 #include "net/http/http_response_headers.h"
@@ -165,7 +165,7 @@ class PageContentFetcherTest : public content::RenderViewHostTestHarness {
   using SearchHelperCallback =
       base::OnceCallback<void(const std::optional<std::string>&)>;
 
-  // The Brave Search helpers must answer "no result" (nullopt) when the
+  // The Crux Search helpers must answer "no result" (nullopt) when the
   // extractor closes its pipe before replying, as the renderer's receiver reset
   // does. `expect_request` sets the expectation for the helper under test and
   // saves its reply callback in `pending_reply`; `call_fetcher` calls the
@@ -787,7 +787,7 @@ TEST_F(PageContentFetcherTest, CallbackRunWhenExtractorDisconnects) {
   EXPECT_TRUE(invalidation_token.empty());
 }
 
-// The Brave Search helpers must also answer when the extractor disconnects
+// The Crux Search helpers must also answer when the extractor disconnects
 // before replying. Callers read "no result" as nullopt.
 TEST_F(PageContentFetcherTest, SearchSummarizerKeyRunWhenExtractorDisconnects) {
   NavigateAndCommit(GURL("https://search.brave.com/search?q=query"));

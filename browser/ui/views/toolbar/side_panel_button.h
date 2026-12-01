@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_TOOLBAR_SIDE_PANEL_BUTTON_H_
-#define BRAVE_BROWSER_UI_VIEWS_TOOLBAR_SIDE_PANEL_BUTTON_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_TOOLBAR_SIDE_PANEL_BUTTON_H_
+#define CRUX_BROWSER_UI_VIEWS_TOOLBAR_SIDE_PANEL_BUTTON_H_
 
 #include "base/memory/raw_ref.h"
-#include "brave/components/sidebar/browser/sidebar_service.h"
+#include "crux/components/sidebar/browser/sidebar_service.h"
 #include "chrome/browser/ui/views/toolbar/toolbar_button.h"
 #include "components/prefs/pref_member.h"
 #include "ui/base/metadata/metadata_header_macros.h"
@@ -57,4 +57,4 @@ class SidePanelButton : public ToolbarButton,
       sidebar_service_observation_{this};
 };
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_TOOLBAR_SIDE_PANEL_BUTTON_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_TOOLBAR_SIDE_PANEL_BUTTON_H_

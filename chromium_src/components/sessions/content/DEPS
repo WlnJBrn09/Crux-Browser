@@ -1,5 +1,5 @@
 include_rules = [
-  "+brave/components/containers/buildflags",
-  "+brave/components/containers/content/browser",
-  "+brave/components/containers/core/common",
+  "+crux/components/containers/buildflags",
+  "+crux/components/containers/content/browser",
+  "+crux/components/containers/core/common",
 ]

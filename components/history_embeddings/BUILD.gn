@@ -3,7 +3,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/local_ai/buildflags/buildflags.gni")
+import("//crux/components/local_ai/buildflags/buildflags.gni")
 
 assert(enable_local_ai)
 
@@ -14,8 +14,8 @@ static_library("open_tab_passages") {
   public_deps = [ "//base" ]
 
   deps = [
-    "//brave/components/history_embeddings/content",
-    "//brave/components/history_embeddings/core",
+    "//crux/components/history_embeddings/content",
+    "//crux/components/history_embeddings/core",
     "//components/history/core/browser",
     "//url",
   ]
@@ -29,8 +29,8 @@ source_set("unit_tests") {
     ":open_tab_passages",
     "//base",
     "//base/test:test_support",
-    "//brave/components/history_embeddings/content",
-    "//brave/components/history_embeddings/core",
+    "//crux/components/history_embeddings/content",
+    "//crux/components/history_embeddings/core",
     "//components/history/core/browser",
     "//components/history/core/test",
     "//components/os_crypt/async/browser:test_support",
@@ -50,7 +50,7 @@ source_set("test_support") {
     "test/fake_history_embeddings_search.h",
   ]
   public_deps = [
-    "//brave/components/history_embeddings/core",
+    "//crux/components/history_embeddings/core",
     "//components/history/core/browser",
   ]
   deps = [

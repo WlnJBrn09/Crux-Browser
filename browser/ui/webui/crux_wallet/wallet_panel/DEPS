@@ -1,0 +1,4 @@
+include_rules = [
+  "+crux/components/permissions/contexts",
+  "+crux/components/crux_wallet_panel/resources",
+]

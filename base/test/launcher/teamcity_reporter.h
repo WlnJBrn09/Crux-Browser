@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BASE_TEST_LAUNCHER_TEAMCITY_REPORTER_H_
-#define BRAVE_BASE_TEST_LAUNCHER_TEAMCITY_REPORTER_H_
+#ifndef CRUX_BASE_TEST_LAUNCHER_TEAMCITY_REPORTER_H_
+#define CRUX_BASE_TEST_LAUNCHER_TEAMCITY_REPORTER_H_
 
 #include <map>
 #include <memory>
@@ -14,7 +14,7 @@
 #include <string_view>
 
 #include "base/test/launcher/test_result.h"
-#include "brave/base/test/launcher/teamcity_service_messages.h"
+#include "crux/base/test/launcher/teamcity_service_messages.h"
 
 namespace base {
 
@@ -103,4 +103,4 @@ class TeamcityReporter {
 
 }  // namespace base
 
-#endif  // BRAVE_BASE_TEST_LAUNCHER_TEAMCITY_REPORTER_H_
+#endif  // CRUX_BASE_TEST_LAUNCHER_TEAMCITY_REPORTER_H_

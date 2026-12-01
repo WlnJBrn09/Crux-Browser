@@ -6,13 +6,13 @@
 #include "chrome/browser/policy/chrome_browser_policy_connector.h"
 
 // Forward declare functions that will be implemented in
-// brave_browser_policy_provider.cc This is done so that we don't need to depend
-// on anything in the brave layer here. Otherwise we'd have a circular
+// crux_browser_policy_provider.cc This is done so that we don't need to depend
+// on anything in the crux layer here. Otherwise we'd have a circular
 // dependency.
-namespace brave_policy {
+namespace crux_policy {
 std::unique_ptr<policy::ConfigurationPolicyProvider>
-CreateBraveBrowserPolicyProvider();
-}  // namespace brave_policy
+CreateCruxBrowserPolicyProvider();
+}  // namespace crux_policy
 
 // Rename CreatePolicyProviders to CreatePolicyProviders_ChromiumImpl
 #define CreatePolicyProviders CreatePolicyProviders_ChromiumImpl
@@ -29,10 +29,10 @@ ChromeBrowserPolicyConnector::CreatePolicyProviders() {
   auto providers =
       ChromeBrowserPolicyConnector::CreatePolicyProviders_ChromiumImpl();
   // Add browser policy provider for browser-level (local state) policies
-  auto brave_browser_provider =
-      ::brave_policy::CreateBraveBrowserPolicyProvider();
-  // providers takes ownership of brave_browser_provider
-  providers.push_back(std::move(brave_browser_provider));
+  auto crux_browser_provider =
+      ::crux_policy::CreateCruxBrowserPolicyProvider();
+  // providers takes ownership of crux_browser_provider
+  providers.push_back(std::move(crux_browser_provider));
   return providers;
 }
 

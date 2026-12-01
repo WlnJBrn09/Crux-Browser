@@ -499,11 +499,11 @@ const int kMaxRetries = 3;
 }
 
 // ✅ CORRECT
-namespace brave_stats {
+namespace crux_stats {
 namespace {
 constexpr int kMaxRetries = 3;
 }  // namespace
-}  // namespace brave_stats
+}  // namespace crux_stats
 ```
 
 ---
@@ -1024,10 +1024,10 @@ for appending one collection to another.**
 ```cpp
 // ❌ WRONG - verbose
 accelerator_list.insert(accelerator_list.end(),
-    brave_accelerators.begin(), brave_accelerators.end());
+    crux_accelerators.begin(), crux_accelerators.end());
 
 // ✅ CORRECT
-base::Extend(accelerator_list, base::span(kBraveAcceleratorMap));
+base::Extend(accelerator_list, base::span(kCruxAcceleratorMap));
 ```
 
 ---
@@ -1066,10 +1066,10 @@ all platforms, use `kOsAll`** instead of listing individual platform constants.
 
 ```cpp
 // ❌ WRONG - listing platforms individually
-{"brave-my-feature", ..., kOsDesktop | kOsAndroid}
+{"crux-my-feature", ..., kOsDesktop | kOsAndroid}
 
 // ✅ CORRECT - use kOsAll
-{"brave-my-feature", ..., kOsAll}
+{"crux-my-feature", ..., kOsAll}
 ```
 
 ---
@@ -1163,10 +1163,10 @@ than creating a single-value enum.** Enums are for sets of related values.
 
 ```cpp
 // ❌ WRONG - enum for a single value
-enum { kBravePolicySource = 10 };
+enum { kCruxPolicySource = 10 };
 
 // ✅ CORRECT - constexpr int
-constexpr int kBravePolicySource = 10;
+constexpr int kCruxPolicySource = 10;
 ```
 
 ---
@@ -1201,7 +1201,7 @@ break serialization, persistence, or IPC.
 // ❌ WRONG - values shift when kTalk is compiled out
 enum class SidebarItem {
   kBookmarks,
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
+#if BUILDFLAG(ENABLE_CRUX_TALK)
   kTalk,
 #endif
   kHistory,  // value changes depending on build flag!
@@ -1210,7 +1210,7 @@ enum class SidebarItem {
 // ✅ CORRECT - explicit values prevent shifts
 enum class SidebarItem {
   kBookmarks = 0,
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
+#if BUILDFLAG(ENABLE_CRUX_TALK)
   kTalk = 1,
 #endif
   kHistory = 2,
@@ -1674,10 +1674,10 @@ from `std::u16string`, not an alias. See
 
 ```cpp
 // ❌ WRONG - wstring in cross-platform code
-std::wstring title = L"Brave";
+std::wstring title = L"Crux";
 
 // ✅ CORRECT
-std::u16string title = u"Brave";
+std::u16string title = u"Crux";
 ```
 
 **For non-ASCII characters, use the literal character or a `\uXXXX` /

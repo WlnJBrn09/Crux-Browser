@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_TOR_TOR_LAUNCHER_FACTORY_H_
-#define BRAVE_COMPONENTS_TOR_TOR_LAUNCHER_FACTORY_H_
+#ifndef CRUX_COMPONENTS_TOR_TOR_LAUNCHER_FACTORY_H_
+#define CRUX_COMPONENTS_TOR_TOR_LAUNCHER_FACTORY_H_
 
 #include <map>
 #include <memory>
@@ -17,9 +17,9 @@
 #include "base/memory/weak_ptr.h"
 #include "base/observer_list.h"
 #include "base/sequence_checker.h"
-#include "brave/components/services/tor/public/interfaces/tor.mojom.h"
-#include "brave/components/tor/tor_control.h"
-#include "brave/components/tor/tor_utils.h"
+#include "crux/components/services/tor/public/interfaces/tor.mojom.h"
+#include "crux/components/tor/tor_control.h"
+#include "crux/components/tor/tor_utils.h"
 #include "mojo/public/cpp/bindings/remote.h"
 
 namespace base {
@@ -125,4 +125,4 @@ class TorLauncherFactory : public tor::TorControl::Delegate {
   base::WeakPtrFactory<TorLauncherFactory> weak_ptr_factory_{this};
 };
 
-#endif  // BRAVE_COMPONENTS_TOR_TOR_LAUNCHER_FACTORY_H_
+#endif  // CRUX_COMPONENTS_TOR_TOR_LAUNCHER_FACTORY_H_

@@ -1,12 +1,12 @@
 diff --git a/components/sync/protocol/proto_visitors.h b/components/sync/protocol/proto_visitors.h
-index 97fd212dbec78763ccc702cbd6254d396892fac3..2e73cdd47b03902110681f2b323e66018ab552c9 100644
+index 97fd212dbec78763ccc702cbd6254d396892fac3..f3ae7b558c9da35d796d465d2ae0dfd3d97a7aed 100644
 --- a/components/sync/protocol/proto_visitors.h
 +++ b/components/sync/protocol/proto_visitors.h
 @@ -624,6 +624,7 @@ VISIT_PROTO_FIELDS(const sync_pb::DeviceInfoSpecifics& proto) {
    VISIT(signin_scoped_device_id);
    VISIT(last_updated_timestamp);
    VISIT(feature_fields);
-+  BRAVE_VISIT_DEVICE_INFO_SPECIFICS_BRAVE_FIELDS
++  CRUX_VISIT_DEVICE_INFO_SPECIFICS_CRUX_FIELDS
    VISIT(sharing_fields);
    VISIT(model);
    VISIT(manufacturer);
@@ -14,7 +14,7 @@ index 97fd212dbec78763ccc702cbd6254d396892fac3..2e73cdd47b03902110681f2b323e6601
    VISIT_REP(glic_experimental_triggering_capabilities);
  }
  
-+BRAVE_VISIT_PROTO_FIELDS_BRAVE_SPECIFIC_FIELD
++CRUX_VISIT_PROTO_FIELDS_CRUX_SPECIFIC_FIELD
  VISIT_PROTO_FIELDS(const sync_pb::SharingSpecificFields& proto) {
    VISIT_REP(enabled_features);
    VISIT(sender_id_fcm_token_v2);

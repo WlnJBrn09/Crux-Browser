@@ -2,7 +2,7 @@
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
-#include "brave/browser/image_metadata_stripper/file_upload_controller.h"
+#include "crux/browser/image_metadata_stripper/file_upload_controller.h"
 
 #include "base/feature.h"
 #include "base/files/file_util.h"
@@ -14,10 +14,10 @@
 #include "base/strings/string_number_conversions.h"
 #include "base/task/task_traits.h"
 #include "base/task/thread_pool.h"
-#include "brave/browser/brave_browser_process.h"
-#include "brave/browser/misc_metrics/process_misc_metrics.h"
-#include "brave/components/image_metadata_stripper/common/features.h"
-#include "brave/components/misc_metrics/image_metadata_stripper_metrics.h"
+#include "crux/browser/crux_browser_process.h"
+#include "crux/browser/misc_metrics/process_misc_metrics.h"
+#include "crux/components/image_metadata_stripper/common/features.h"
+#include "crux/components/misc_metrics/image_metadata_stripper_metrics.h"
 #include "chrome/browser/ui/tabs/contents_observing_tab_feature.h"
 #include "chrome/common/chrome_paths.h"
 #include "components/tabs/public/tab_interface.h"
@@ -194,12 +194,12 @@ void FileUploadController::OnStripped(
 
   // Record the metrics. A non-null copy means the image carried FBMD metadata
   // that was stripped.
-  if (g_brave_browser_process &&
-      g_brave_browser_process->process_misc_metrics() &&
-      g_brave_browser_process->process_misc_metrics()
+  if (g_crux_browser_process &&
+      g_crux_browser_process->process_misc_metrics() &&
+      g_crux_browser_process->process_misc_metrics()
           ->image_metadata_stripper_metrics()) {
     auto* stripper_metrics_reporter =
-        g_brave_browser_process->process_misc_metrics()
+        g_crux_browser_process->process_misc_metrics()
             ->image_metadata_stripper_metrics();
     for (const auto& copy : copies) {
       if (copy.has_value()) {

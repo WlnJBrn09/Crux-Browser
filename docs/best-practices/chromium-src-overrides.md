@@ -5,13 +5,13 @@
 ## ✅ Avoid Modifying Chromium Source When Possible
 
 **Changes to Chromium code in `src/` should be avoided whenever possible.**
-Implement features and fixes entirely within brave-core (`src/brave/`) using
-Brave's own code and APIs.
+Implement features and fixes entirely within crux-core (`src/crux/`) using
+Crux's own code and APIs.
 
 When Chromium changes are unavoidable, follow this preference order:
 
 1. **chromium_src overrides** (strongly preferred) — Override files in
-   `src/brave/chromium_src/` that replace or wrap upstream behavior at compile
+   `src/crux/chromium_src/` that replace or wrap upstream behavior at compile
    time. See the sections below for patterns and conventions.
 
 2. **Patches** (last resort) — When a chromium_src override is not feasible
@@ -20,12 +20,12 @@ When Chromium changes are unavoidable, follow this preference order:
    patches:
 
    ```bash
-   cd src/brave
+   cd src/crux
    pnpm run update_patches
    ```
 
    This reads the changes you made to files in `src/` and updates the
-   corresponding patch files in `src/brave/patches/`. Always keep patches
+   corresponding patch files in `src/crux/patches/`. Always keep patches
    minimal — one-line additions are ideal.
 
 ---
@@ -36,8 +36,8 @@ When Chromium changes are unavoidable, follow this preference order:
 
 **Never use `#define TestName DISABLED_TestName` in chromium_src overrides to
 disable upstream tests.** Use filter files in `test/filters/` instead, and move
-any Brave-specific replacement tests into the appropriate Brave test target
-(`brave_unit_tests`, `brave_browser_tests`, `brave_components_unittests`).
+any Crux-specific replacement tests into the appropriate Crux test target
+(`crux_unit_tests`, `crux_browser_tests`, `crux_components_unittests`).
 
 ---
 
@@ -85,11 +85,11 @@ header files should be added through chromium_src overrides, not patches.
 ```cpp
 // ❌ WRONG - adding a patch to include a header
 // In patches/chromium/some_patch.patch
-+#include "brave/components/my_feature/my_header.h"
++#include "crux/components/my_feature/my_header.h"
 
 // ✅ CORRECT - chromium_src override
 // In chromium_src/chrome/browser/some_file.cc
-#include "brave/components/my_feature/my_header.h"
+#include "crux/components/my_feature/my_header.h"
 ```
 
 When you need to add virtual to a method, add a class method, or intercept
@@ -134,11 +134,11 @@ of patching.** This applies to both C++ and Java.
 
 ```cpp
 // ❌ WRONG - patching tab_strip.cc to change behavior
-+  BraveNewTabButton* new_tab_button = new BraveNewTabButton(...);
++  CruxNewTabButton* new_tab_button = new CruxNewTabButton(...);
 
 // ✅ CORRECT - chromium_src override that changes the class name
 // In chromium_src/chrome/browser/ui/views/tabs/tab_strip.cc
-#define NewTabButton BraveNewTabButton
+#define NewTabButton CruxNewTabButton
 ```
 
 **Java example - subclassing instead of patching:**
@@ -146,7 +146,7 @@ of patching.** This applies to both C++ and Java.
 ```java
 // ❌ WRONG - patching IncognitoNewTabPageView directly
 
-// ✅ CORRECT - create BraveIncognitoNewTabPage as subclass
+// ✅ CORRECT - create CruxIncognitoNewTabPage as subclass
 // Patch only changes the superclass reference
 ```
 
@@ -165,7 +165,7 @@ chromium_src version.**
 
 ```cpp
 // ❌ WRONG
-#include "brave/chromium_src/net/proxy_resolution/proxy_resolution_service.h"
+#include "crux/chromium_src/net/proxy_resolution/proxy_resolution_service.h"
 
 // ✅ CORRECT
 #include "net/proxy_resolution/proxy_resolution_service.h"
@@ -215,7 +215,7 @@ override.**
 ```yaml
 # ✅ CORRECT - rewrite/path/to/original_header.h.yaml
 substitutions:
-  - description: 'Let BraveSomeClass override SomeMethod.'
+  - description: 'Let CruxSomeClass override SomeMethod.'
     make_virtual:
       class_name: SomeClass
       method_name: SomeMethod
@@ -266,7 +266,7 @@ implementation file, not inline in the macro expansion.
 ```cpp
 // chromium_src/chrome/browser/ui/views/tabs/tab_view.cc
 
-// Add Brave-specific tab context menu items. The upstream class doesn't
+// Add Crux-specific tab context menu items. The upstream class doesn't
 // support extensibility here, so we replace the menu construction logic.
 void TabView::BuildContextMenu() {
   ...
@@ -281,7 +281,7 @@ void TabView::BuildContextMenu() {
 
 **When adding new `#include` directives in chromium_src override files, verify
 they have required GN dependencies.** The override file is compiled as part of
-the upstream target, which may not have deps on your Brave headers.
+the upstream target, which may not have deps on your Crux headers.
 
 **How to verify:** Temporarily add the same headers to the original upstream
 file and run `gn check`. If it fails, the upstream target needs the dependency
@@ -297,34 +297,34 @@ gn check out/Default
 
 <a id="CSRC-019"></a>
 
-## ❌ chromium_src Should Avoid Depending on Brave Targets
+## ❌ chromium_src Should Avoid Depending on Crux Targets
 
 **A chromium_src override should avoid adding a GN dependency on, or a direct
-`#include` of, any downstream `//brave/...` target** (`//brave/components/...`,
-`//brave/browser/...`, `//brave/chrome/...`, etc.). The override is compiled as
-part of the upstream target, so pulling a Brave target into it creates an
-upstream → Brave dependency that breaks whenever upstream modularizes, grows the
-patched target's dependency graph, and forces us to patch Brave deps into the
+`#include` of, any downstream `//crux/...` target** (`//crux/components/...`,
+`//crux/browser/...`, `//crux/chrome/...`, etc.). The override is compiled as
+part of the upstream target, so pulling a Crux target into it creates an
+upstream → Crux dependency that breaks whenever upstream modularizes, grows the
+patched target's dependency graph, and forces us to patch Crux deps into the
 upstream GN config.
 
 Prefer keeping the override minimal: **forward-declare a free function** (or
 factory) in the override and call it. Put the hook implementation in a matching
-Brave source file outside `chromium_src` (for example,
-`brave/browser/ui/window_feature_controller/window_feature_controller.cc`) and
-put that source in a dedicated Brave target in the same directory. That target
-owns the Brave `#include` and its implementation dependencies. Finally, make the
-relevant existing top-level Brave target (for example, `//brave/browser:core`)
+Crux source file outside `chromium_src` (for example,
+`crux/browser/ui/window_feature_controller/window_feature_controller.cc`) and
+put that source in a dedicated Crux target in the same directory. That target
+owns the Crux `#include` and its implementation dependencies. Finally, make the
+relevant existing top-level Crux target (for example, `//crux/browser:core`)
 depend on the dedicated implementation target so the hook is linked into the
-same binary as the upstream target. The override itself should include no Brave
-header and the upstream target should not need a patched dependency on Brave
+same binary as the upstream target. The override itself should include no Crux
+header and the upstream target should not need a patched dependency on Crux
 implementation details.
 
 **BAD:**
 
 ```cpp
-// ❌ WRONG - the override includes Brave implementation details
+// ❌ WRONG - the override includes Crux implementation details
 // chromium_src/chrome/browser/ui/window_feature_controller/window_feature_controller.cc
-#include "brave/browser/ui/views/tabs/vertical_tab_utils.h"
+#include "crux/browser/ui/views/tabs/vertical_tab_utils.h"
 
 bool WindowFeatureController::UsesImmersiveFullscreenMode() const {
   if (tabs::utils::ShouldUseImmersiveFullscreen(browser_)) {
@@ -335,7 +335,7 @@ bool WindowFeatureController::UsesImmersiveFullscreenMode() const {
 ```
 
 ```diff
-# ❌ WRONG - the upstream GN file knows about Brave implementation dependencies
+# ❌ WRONG - the upstream GN file knows about Crux implementation dependencies
 # chrome/browser/ui/window_feature_controller/BUILD.gn (patched upstream file)
  source_set("window_feature_controller") {
    sources = [
@@ -347,7 +347,7 @@ bool WindowFeatureController::UsesImmersiveFullscreenMode() const {
    deps = [
      ...
    ]
-+  deps += [ "//brave/browser/ui/views/tabs" ]
++  deps += [ "//crux/browser/ui/views/tabs" ]
  }
 ```
 
@@ -358,21 +358,21 @@ bool WindowFeatureController::UsesImmersiveFullscreenMode() const {
 // chromium_src/chrome/browser/ui/window_feature_controller/window_feature_controller.cc
 class Browser;
 
-std::optional<bool> BraveUsesImmersiveFullscreenMode(bool disabled_at_startup,
+std::optional<bool> CruxUsesImmersiveFullscreenMode(bool disabled_at_startup,
                                                      Browser* browser);
 
 bool WindowFeatureController::UsesImmersiveFullscreenMode() const {
   if (auto result =
-          BraveUsesImmersiveFullscreenMode(disabled_at_startup_, browser_)) {
+          CruxUsesImmersiveFullscreenMode(disabled_at_startup_, browser_)) {
     return *result;
   }
   return WindowFeatureController::UsesImmersiveFullscreenMode_ChromiumImpl();
 }
 
-// brave/browser/ui/window_feature_controller/window_feature_controller.cc
-#include "brave/browser/ui/views/tabs/vertical_tab_utils.h"
+// crux/browser/ui/window_feature_controller/window_feature_controller.cc
+#include "crux/browser/ui/views/tabs/vertical_tab_utils.h"
 
-std::optional<bool> BraveUsesImmersiveFullscreenMode(bool disabled_at_startup,
+std::optional<bool> CruxUsesImmersiveFullscreenMode(bool disabled_at_startup,
                                                      Browser* browser) {
   if (!disabled_at_startup &&
       tabs::utils::ShouldUseImmersiveFullscreen(browser)) {
@@ -383,22 +383,22 @@ std::optional<bool> BraveUsesImmersiveFullscreenMode(bool disabled_at_startup,
 ```
 
 ```gn
-# ✅ CORRECT - a Brave target owns the include and dependency wiring
-# brave/browser/ui/window_feature_controller/BUILD.gn
+# ✅ CORRECT - a Crux target owns the include and dependency wiring
+# crux/browser/ui/window_feature_controller/BUILD.gn
 source_set("chromium_impl") {
   sources = [
     "window_feature_controller.cc",
   ]
   deps = [
-    "//brave/browser/ui/views/tabs",
+    "//crux/browser/ui/views/tabs",
   ]
 }
 
-# brave/browser/BUILD.gn
+# crux/browser/BUILD.gn
 source_set("core") {
   ...
   deps += [
-    "//brave/browser/ui/window_feature_controller:chromium_impl",
+    "//crux/browser/ui/window_feature_controller:chromium_impl",
   ]
 }
 ```
@@ -434,9 +434,9 @@ value clashes when upstream adds new values.
 
 ```cpp
 // ✅ CORRECT - protected against upstream changes
-constexpr int kBravePolicySource = 10;
-static_assert(static_cast<int>(policy::POLICY_SOURCE_COUNT) <= kBravePolicySource,
-              "Upstream added new policy sources - update kBravePolicySource");
+constexpr int kCruxPolicySource = 10;
+static_assert(static_cast<int>(policy::POLICY_SOURCE_COUNT) <= kCruxPolicySource,
+              "Upstream added new policy sources - update kCruxPolicySource");
 ```
 
 ---
@@ -445,7 +445,7 @@ static_assert(static_cast<int>(policy::POLICY_SOURCE_COUNT) <= kBravePolicySourc
 
 ## ✅ Use `runtime_enabled_features.override.json5` for Blink Features
 
-**When adding Brave-specific Blink runtime-enabled features, add them to
+**When adding Crux-specific Blink runtime-enabled features, add them to
 `runtime_enabled_features.override.json5` instead of patching
 `runtime_enabled_features.json5`.** The override file is designed for downstream
 additions and never changes upstream, preventing patch conflicts.
@@ -456,7 +456,7 @@ additions and never changes upstream, preventing patch conflicts.
 // ✅ CORRECT - add to override file
 // third_party/blink/renderer/platform/runtime_enabled_features.override.json5
 {
-  name: "BraveGlobalPrivacyControl",
+  name: "CruxGlobalPrivacyControl",
   public: true,
   base_feature: "none",
 },
@@ -489,7 +489,7 @@ void PrivateHelper() { ... }  // Cannot override via chromium_src
 
 ## ⚠️ Override Replacement Strings Must Have Compatible Placeholders
 
-**When creating a Brave replacement string that is substituted for an upstream
+**When creating a Crux replacement string that is substituted for an upstream
 string via `#undef`/`#define`, the replacement string must have compatible
 placeholders.** The upstream code calling the string supplies specific
 placeholder values (`$1`, `$2`, etc.). If your replacement string has fewer
@@ -516,7 +516,7 @@ safety net.
 #endif
 #undef IDS_PASSWORD_MANAGER_UI_EMPTY_STATE_SYNCING_USERS
 #define IDS_PASSWORD_MANAGER_UI_EMPTY_STATE_SYNCING_USERS \
-  IDS_BRAVE_PASSWORD_MANAGER_UI_EMPTY_STATE
+  IDS_CRUX_PASSWORD_MANAGER_UI_EMPTY_STATE
 ```
 
 ---
@@ -532,12 +532,12 @@ a `#define` rename that changes the class hierarchy).
 
 ```cpp
 // ❌ WRONG - calls wrong base class (should be ChromiumImpl, not original)
-SkColor BraveProvider::GetColor(int id) {
+SkColor CruxProvider::GetColor(int id) {
   return ChromeTypographyProvider::GetColor(id);  // wrong!
 }
 
 // ✅ CORRECT - calls the right base class
-SkColor BraveProvider::GetColor(int id) {
+SkColor CruxProvider::GetColor(int id) {
   return ChromiumImpl::GetColor(id);  // correct fallback
 }
 ```

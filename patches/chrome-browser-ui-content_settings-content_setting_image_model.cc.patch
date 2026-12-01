@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/ui/content_settings/content_setting_image_model.cc b/chrome/browser/ui/content_settings/content_setting_image_model.cc
-index 2dd48797c714d7d740931692fde53c783e9d6993..6c8dffd73f314f4157d4aa64498078be219f90e2 100644
+index 2dd48797c714d7d740931692fde53c783e9d6993..edf412e0066a98c9b7e833d7ec8e471b9932f249 100644
 --- a/chrome/browser/ui/content_settings/content_setting_image_model.cc
 +++ b/chrome/browser/ui/content_settings/content_setting_image_model.cc
 @@ -646,6 +646,7 @@ void GetIconFromType(ContentSettingsType type,
                       bool blocked,
                       raw_ptr<const gfx::VectorIcon>* icon,
                       raw_ptr<const gfx::VectorIcon>* badge) {
-+  if (BraveGetIconFromType(type, blocked, icon, badge)) return;
++  if (CruxGetIconFromType(type, blocked, icon, badge)) return;
    *badge = &gfx::VectorIcon::EmptyIcon();
    GetIconChromeRefresh(type, blocked, icon);
  }
@@ -23,14 +23,14 @@ index 2dd48797c714d7d740931692fde53c783e9d6993..6c8dffd73f314f4157d4aa64498078be
  
    return result;
 +  }();
-+  BraveGenerateContentSettingImageModels(&models);
++  CruxGenerateContentSettingImageModels(&models);
 +  return models;
  }
  
  // static
  base::span<const ui::ElementIdentifier>
  ContentSettingImageModel::GetAllElementIdentifiers() {
-+  if ((true)) return BraveGetAllElementIdentifiers<kContentSettingImageOrder, GetElementIdentifierForType>();
++  if ((true)) return CruxGetAllElementIdentifiers<kContentSettingImageOrder, GetElementIdentifierForType>();
    static constexpr auto kAllElementIdentifiers = []() consteval {
      std::array<ui::ElementIdentifier, kContentSettingImageOrder.size()> result;
      std::ranges::transform(kContentSettingImageOrder, result.begin(),

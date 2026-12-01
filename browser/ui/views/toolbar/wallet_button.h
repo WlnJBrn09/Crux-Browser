@@ -3,24 +3,24 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_TOOLBAR_WALLET_BUTTON_H_
-#define BRAVE_BROWSER_UI_VIEWS_TOOLBAR_WALLET_BUTTON_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_TOOLBAR_WALLET_BUTTON_H_
+#define CRUX_BROWSER_UI_VIEWS_TOOLBAR_WALLET_BUTTON_H_
 
 #include <memory>
 #include <string>
 
 #include "base/gtest_prod_util.h"
 #include "base/memory/raw_ptr.h"
-#include "brave/browser/ui/views/toolbar/wallet_button_notification_source.h"
+#include "crux/browser/ui/views/toolbar/wallet_button_notification_source.h"
 #include "chrome/browser/ui/views/toolbar/toolbar_button.h"
 #include "ui/base/interaction/element_identifier.h"
 #include "ui/base/metadata/metadata_header_macros.h"
 #include "ui/views/controls/button/menu_button_controller.h"
 
-namespace brave_wallet {
+namespace crux_wallet {
 FORWARD_DECLARE_TEST(WalletButtonButtonBrowserTest,
                      SizeIsNotEmptyWithAndWithoutBadge);
-}  // namespace brave_wallet
+}  // namespace crux_wallet
 
 class BrowserWindowInterface;
 class PrefService;
@@ -54,7 +54,7 @@ class WalletButton : public ToolbarButton {
   views::View* GetAsAnchorView();
 
  private:
-  FRIEND_TEST_ALL_PREFIXES(brave_wallet::WalletButtonButtonBrowserTest,
+  FRIEND_TEST_ALL_PREFIXES(crux_wallet::WalletButtonButtonBrowserTest,
                            SizeIsNotEmptyWithAndWithoutBadge);
 
   // views::View:
@@ -72,7 +72,7 @@ class WalletButton : public ToolbarButton {
   raw_ptr<views::MenuButtonController> menu_button_controller_ = nullptr;
   raw_ptr<views::View> backup_anchor_view_ = nullptr;
 
-  std::unique_ptr<brave_wallet::WalletButtonNotificationSource>
+  std::unique_ptr<crux_wallet::WalletButtonNotificationSource>
       notification_source_;
 
   size_t counter_ = 0;
@@ -81,4 +81,4 @@ class WalletButton : public ToolbarButton {
   base::WeakPtrFactory<WalletButton> weak_ptr_factory_{this};
 };
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_TOOLBAR_WALLET_BUTTON_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_TOOLBAR_WALLET_BUTTON_H_

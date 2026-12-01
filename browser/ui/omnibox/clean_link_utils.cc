@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/omnibox/clean_link_utils.h"
+#include "crux/browser/ui/omnibox/clean_link_utils.h"
 
 #include <string>
 
@@ -11,7 +11,7 @@
 #include "chrome/browser/ui/omnibox/omnibox_view.h"
 #include "ui/gfx/range/range.h"
 
-namespace brave {
+namespace crux {
 
 std::optional<GURL> GetSelectedURLForCleanLink(const OmniboxView& omnibox_view,
                                                OmniboxEditModel& edit_model) {
@@ -28,4 +28,4 @@ std::optional<GURL> GetSelectedURLForCleanLink(const OmniboxView& omnibox_view,
   return url;
 }
 
-}  // namespace brave
+}  // namespace crux

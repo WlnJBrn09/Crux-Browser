@@ -14,9 +14,9 @@ namespace {
 // when farbling is "on". This class helps to keep the position same to remove
 // farbling detection by sites.
 // See https://github.com/brave/brave-browser/issues/55271 for more details.
-class BraveAcceptLanguageHttpHeaderReposition {
+class CruxAcceptLanguageHttpHeaderReposition {
  public:
-  explicit BraveAcceptLanguageHttpHeaderReposition(
+  explicit CruxAcceptLanguageHttpHeaderReposition(
       HttpRequestHeaders& headers) {
     // We try and move the position of the Accept-Language header to the end.
     auto modified_language_value =
@@ -30,7 +30,7 @@ class BraveAcceptLanguageHttpHeaderReposition {
     }
   }
 
-  ~BraveAcceptLanguageHttpHeaderReposition() = default;
+  ~CruxAcceptLanguageHttpHeaderReposition() = default;
 };
 }  // namespace
 }  // namespace net

@@ -17,7 +17,7 @@ const patchExtension = '.patch'
 const PLASTER_GITATTRIBUTES_PATH = path.join(
   rootDir,
   'src',
-  'brave',
+  'crux',
   'tools',
   'cr',
   'plaster_gitattributes',

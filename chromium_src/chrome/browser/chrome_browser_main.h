@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_CHROME_BROWSER_MAIN_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_CHROME_BROWSER_MAIN_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_CHROME_BROWSER_MAIN_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_CHROME_BROWSER_MAIN_H_
 
 #define ChromeBrowserMainParts ChromeBrowserMainParts_ChromiumImpl
 #include <chrome/browser/chrome_browser_main.h>  // IWYU pragma: export
@@ -29,4 +29,4 @@ class ChromeBrowserMainParts : public ChromeBrowserMainParts_ChromiumImpl {
   friend class ChromeBrowserMainExtraPartsTor;
 };
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_CHROME_BROWSER_MAIN_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_CHROME_BROWSER_MAIN_H_

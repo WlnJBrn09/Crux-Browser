@@ -5,9 +5,9 @@
 
 import { mangle } from 'lit_mangler'
 
-// Removes rows Brave either doesn't want, or already shows elsewhere (its own
+// Removes rows Crux either doesn't want, or already shows elsewhere (its own
 // toolbar settings, side panel section, or the Tabs settings page), and
-// appends <settings-brave-appearance-toolbar>, which holds the settings that
+// appends <settings-crux-appearance-toolbar>, which holds the settings that
 // used to live inline here (e.g. "Use wide address bar").
 mangle((root) => {
   const removeElementWithId = (id: string) => {
@@ -19,7 +19,7 @@ mangle((root) => {
   }
 
   // Home button toggle & its options are shown in
-  // <settings-brave-appearance-toolbar> instead. The two `div.hr` separators
+  // <settings-crux-appearance-toolbar> instead. The two `div.hr` separators
   // immediately surrounding it (and its home-button-options block, which
   // sits between them as an inert `${...}` expression, not a DOM sibling)
   // become redundant once it's removed.
@@ -39,7 +39,7 @@ mangle((root) => {
   // from the template would break that. See the CSS added by the companion
   // chromium_src/.../appearance_page.ts override.
 
-  // Remove the side panel position section entirely; Brave has its own
+  // Remove the side panel position section entirely; Crux has its own
   // separate side panel settings section.
   const sidePanelPosition = root.getElementById('sidePanelPosition')
   if (!sidePanelPosition) {
@@ -78,7 +78,7 @@ mangle((root) => {
   tabStripPositionRow.remove()
 
   // showSavedTabGroups and autoPinNewTabGroups are shown in
-  // <settings-brave-appearance-toolbar> instead, after the bookmark bar
+  // <settings-crux-appearance-toolbar> instead, after the bookmark bar
   // setting.
   removeElementWithId('showSavedTabGroups')
   removeElementWithId('autoPinNewTabGroups')
@@ -106,7 +106,7 @@ mangle((root) => {
   }
   section.insertAdjacentHTML(
     'beforeend',
-    '<settings-brave-appearance-toolbar></settings-brave-appearance-toolbar>')
+    '<settings-crux-appearance-toolbar></settings-crux-appearance-toolbar>')
 })
 
 // Remove the home page options (radio group for NTP vs custom URL). It's
@@ -118,14 +118,14 @@ mangle(
   (t) => t.text.includes('id="home-button-options"'),
 )
 
-// Remove the old-style bookmark bar toggle; Brave's own toolbar settings
+// Remove the old-style bookmark bar toggle; Crux's own toolbar settings
 // area has the replacement (a dropdown with an NTP-only option).
 mangle(
   (element) => { element.textContent = '' },
   (t) => t.text.includes('id="showBookmarksBar"'),
 )
 
-// Remove the hover card image/memory-usage toggles; Brave shows the
+// Remove the hover card image/memory-usage toggles; Crux shows the
 // equivalent (memory usage only) on the Tabs settings page instead.
 mangle(
   (element) => { element.textContent = '' },
@@ -137,7 +137,7 @@ mangle(
       && !t.text.includes('hoverCardImagesToggle'),
 )
 
-// Remove upstream's Ctrl+Tab MRU toggle; Brave drives the same
+// Remove upstream's Ctrl+Tab MRU toggle; Crux drives the same
 // browser.ctrl_tab_mru pref from its own toggle on the Content page.
 mangle(
   (element) => { element.textContent = '' },

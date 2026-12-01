@@ -18,27 +18,27 @@
 #include "base/test/scoped_feature_list.h"
 #include "base/test/test_timeouts.h"
 #include "base/time/time.h"
-#include "brave/app/brave_command_ids.h"
-#include "brave/browser/brave_browser_features.h"
-#include "brave/browser/speedreader/page_distiller.h"
-#include "brave/browser/speedreader/speedreader_service_factory.h"
-#include "brave/browser/ui/browser_commands.h"
-#include "brave/browser/ui/speedreader/speedreader_tab_helper.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
-#include "brave/browser/ui/views/frame/split_view/brave_contents_container_view.h"
-#include "brave/browser/ui/views/frame/split_view/brave_multi_contents_view.h"
-#include "brave/browser/ui/views/speedreader/reader_mode_bubble.h"
-#include "brave/browser/ui/webui/speedreader/speedreader_toolbar_data_handler_impl.h"
-#include "brave/common/pref_names.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/brave_wallet/browser/brave_wallet_utils.h"
-#include "brave/components/constants/brave_paths.h"
-#include "brave/components/speedreader/common/features.h"
-#include "brave/components/speedreader/common/speedreader.mojom.h"
-#include "brave/components/speedreader/common/speedreader_toolbar.mojom.h"
-#include "brave/components/speedreader/speedreader_pref_names.h"
-#include "brave/components/speedreader/speedreader_service.h"
-#include "brave/components/speedreader/speedreader_util.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/browser/crux_browser_features.h"
+#include "crux/browser/speedreader/page_distiller.h"
+#include "crux/browser/speedreader/speedreader_service_factory.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/browser/ui/speedreader/speedreader_tab_helper.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/browser/ui/views/frame/split_view/crux_contents_container_view.h"
+#include "crux/browser/ui/views/frame/split_view/crux_multi_contents_view.h"
+#include "crux/browser/ui/views/speedreader/reader_mode_bubble.h"
+#include "crux/browser/ui/webui/speedreader/speedreader_toolbar_data_handler_impl.h"
+#include "crux/common/pref_names.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/crux_wallet/browser/crux_wallet_utils.h"
+#include "crux/components/constants/crux_paths.h"
+#include "crux/components/speedreader/common/features.h"
+#include "crux/components/speedreader/common/speedreader.mojom.h"
+#include "crux/components/speedreader/common/speedreader_toolbar.mojom.h"
+#include "crux/components/speedreader/speedreader_pref_names.h"
+#include "crux/components/speedreader/speedreader_service.h"
+#include "crux/components/speedreader/speedreader_util.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/resource_coordinator/lifecycle_unit_state.mojom.h"
 #include "chrome/browser/resource_coordinator/tab_lifecycle_unit_external.h"
@@ -82,7 +82,7 @@
 #include "ui/views/view.h"
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
-#include "brave/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/features.h"
 #endif
 
 constexpr char kTestHost[] = "a.test";
@@ -113,7 +113,7 @@ class SpeedReaderBrowserTest : public InProcessBrowserTest {
   SpeedReaderBrowserTest()
       : https_server_(net::EmbeddedTestServer::TYPE_HTTPS) {
     feature_list_.InitWithFeaturesAndParameters(
-        {{features::kBraveRoundedCornersByDefault, {}},
+        {{features::kCruxRoundedCornersByDefault, {}},
          {speedreader::features::kSpeedreaderFeature,
           {{speedreader::features::kSpeedreaderTTS.name, "true"}}}
 #if BUILDFLAG(ENABLE_AI_CHAT)
@@ -155,7 +155,7 @@ class SpeedReaderBrowserTest : public InProcessBrowserTest {
 
     https_server_.RegisterDefaultHandler(base::BindRepeating(redirector));
     https_server_.ServeFilesFromDirectory(
-        base::PathService::CheckedGet(brave::DIR_TEST_DATA));
+        base::PathService::CheckedGet(crux::DIR_TEST_DATA));
     https_server_.StartAcceptingConnections();
     host_resolver()->AddRule("*", "127.0.0.1");
   }
@@ -382,9 +382,9 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, DisableSiteWorks) {
 // check of the feature.
 IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, DISABLED_SmokeTest) {
   // Solana web3.js console warning will interfere with console observer
-  brave_wallet::SetDefaultSolanaWallet(
+  crux_wallet::SetDefaultSolanaWallet(
       browser()->GetProfile()->GetPrefs(),
-      brave_wallet::mojom::DefaultWallet::None);
+      crux_wallet::mojom::DefaultWallet::None);
 
   const std::string kGetContentLength = "document.body.innerHTML.length";
 
@@ -395,7 +395,7 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, DISABLED_SmokeTest) {
   const auto first_load_page_length =
       content::EvalJs(ActiveWebContents(), kGetContentLength,
                       content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                      ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                      ISOLATED_WORLD_ID_CRUX_INTERNAL)
           .ExtractInt();
   EXPECT_LT(83000, first_load_page_length);
 
@@ -411,7 +411,7 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, DISABLED_SmokeTest) {
                               ui::mojom::WindowOpenDisposition::kCurrentTab);
 
   const std::string kGetStyleLength =
-      "document.getElementById('brave_speedreader_style').innerHTML.length";
+      "document.getElementById('crux_speedreader_style').innerHTML.length";
   const std::string kGetFontsExists =
       "!!(document.getElementById('atkinson_hyperligible_font') && "
       "document.getElementById('open_dyslexic_font'))";
@@ -428,25 +428,25 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, DISABLED_SmokeTest) {
   // speedreader style is injected.
   EXPECT_LT(0, content::EvalJs(ActiveWebContents(), kGetStyleLength,
                                content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                               ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                               ISOLATED_WORLD_ID_CRUX_INTERNAL)
                    .ExtractInt());
   EXPECT_TRUE(content::EvalJs(ActiveWebContents(), kGetFontsExists,
                               content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                              ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                              ISOLATED_WORLD_ID_CRUX_INTERNAL)
                   .ExtractBool());
   EXPECT_TRUE(content::EvalJs(ActiveWebContents(), kCheckReferrer,
                               content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                              ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                              ISOLATED_WORLD_ID_CRUX_INTERNAL)
                   .ExtractBool());
   EXPECT_TRUE(content::EvalJs(ActiveWebContents(), kCheckResources,
                               content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                              ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                              ISOLATED_WORLD_ID_CRUX_INTERNAL)
                   .ExtractBool());
 
   const auto speedreaded_length =
       content::EvalJs(ActiveWebContents(), kGetContentLength,
                       content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                      ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                      ISOLATED_WORLD_ID_CRUX_INTERNAL)
           .ExtractInt();
   EXPECT_GT(17750, speedreaded_length);
 
@@ -459,7 +459,7 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, DISABLED_SmokeTest) {
   auto second_load_page_length =
       content::EvalJs(ActiveWebContents(), kGetContentLength,
                       content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                      ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                      ISOLATED_WORLD_ID_CRUX_INTERNAL)
           .ExtractInt();
   if (second_load_page_length == 1) {
     // TODO(issues/36355): Sometimes browser failed to load this page.
@@ -469,7 +469,7 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, DISABLED_SmokeTest) {
     second_load_page_length =
         content::EvalJs(ActiveWebContents(), kGetContentLength,
                         content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                        ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                        ISOLATED_WORLD_ID_CRUX_INTERNAL)
             .ExtractInt();
   }
 
@@ -487,11 +487,11 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, Redirect) {
   NavigateToPageSynchronously(kTestPageRedirect + ("?" + redirect_url.spec()));
 
   const std::string kCheckNoStyle =
-      "!document.getElementById('brave_speedreader_style')";
+      "!document.getElementById('crux_speedreader_style')";
 
   EXPECT_TRUE(content::EvalJs(ActiveWebContents(), kCheckNoStyle,
                               content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                              ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                              ISOLATED_WORLD_ID_CRUX_INTERNAL)
                   .ExtractBool());
 }
 
@@ -543,12 +543,12 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, OnDemandReader) {
   // Check title on the distilled page.
   static constexpr char kCheckContent[] =
       R"js(
-        !!document.getElementById('brave_speedreader_style') &&
+        !!document.getElementById('crux_speedreader_style') &&
         (document.title === 'Title was changed by javascript')
       )js";
   EXPECT_TRUE(content::EvalJs(ActiveWebContents(), kCheckContent,
                               content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                              ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                              ISOLATED_WORLD_ID_CRUX_INTERNAL)
                   .ExtractBool());
 }
 
@@ -562,7 +562,7 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, OnDemandReaderEncoding) {
       R"js( document.querySelector('#par-to-check').innerText.length )js";
   EXPECT_EQ(92, content::EvalJs(ActiveWebContents(), kCheckText,
                                 content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                                ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                                ISOLATED_WORLD_ID_CRUX_INTERNAL)
                     .ExtractInt());
 }
 
@@ -686,7 +686,7 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, ShowOriginalPage) {
     NonBlockingDelay(base::Milliseconds(10));
     if (content::EvalJs(web_contents, kCheckLinkExists,
                         content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                        ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                        ISOLATED_WORLD_ID_CRUX_INTERNAL)
             .ExtractBool()) {
       break;
     }
@@ -708,7 +708,7 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, ShowOriginalPage) {
   EXPECT_EQ("View original",
             content::EvalJs(web_contents, kClickLinkAndGetTitle,
                             content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                            ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                            ISOLATED_WORLD_ID_CRUX_INTERNAL)
                 .ExtractString());
   content::WaitForLoadStop(web_contents);
   auto* tab_helper = speedreader::SpeedreaderTabHelper::From(
@@ -734,7 +734,7 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, ShowOriginalPageOnUnreadable) {
 
   EXPECT_TRUE(content::EvalJs(web_contents, kCheckNoElement,
                               content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                              ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                              ISOLATED_WORLD_ID_CRUX_INTERNAL)
                   .ExtractBool());
 
   static constexpr char kCheckNoApi[] =
@@ -744,7 +744,7 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, ShowOriginalPageOnUnreadable) {
 
   EXPECT_TRUE(content::EvalJs(web_contents, kCheckNoApi,
                               content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                              ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                              ISOLATED_WORLD_ID_CRUX_INTERNAL)
                   .ExtractBool());
 }
 
@@ -776,7 +776,7 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, SetDataAttributes) {
   EXPECT_EQ(base::Value(),
             content::EvalJs(contents, GetDataAttribute("data-theme"),
                             content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                            ISOLATED_WORLD_ID_BRAVE_INTERNAL));
+                            ISOLATED_WORLD_ID_CRUX_INTERNAL));
   speedreader_service()->SetAppearanceSettings(
       speedreader::mojom::AppearanceSettings(
           speedreader::mojom::Theme::kDark, speedreader::mojom::FontSize::k130,
@@ -786,7 +786,7 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, SetDataAttributes) {
   auto EvalAttr = [&](content::WebContents* contents, const std::string& attr) {
     return content::EvalJs(contents, GetDataAttribute(attr),
                            content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                           ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                           ISOLATED_WORLD_ID_CRUX_INTERNAL)
         .ExtractString();
   };
 
@@ -835,7 +835,7 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, Toolbar) {
       NonBlockingDelay(base::Milliseconds(10));
       auto eval = content::EvalJs(contents, GetDataAttribute(attr),
                                   content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                                  ISOLATED_WORLD_ID_BRAVE_INTERNAL);
+                                  ISOLATED_WORLD_ID_CRUX_INTERNAL);
       // The attribute is removed, not emptied, when the value is the default,
       // so a null result means the empty value. is_string() is also false for
       // error results, hence the explicit is_ok() check.
@@ -867,7 +867,7 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, Toolbar) {
               contents,
               base::ReplaceStringPlaceholders(kWaitElement, {elem}, nullptr),
               content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-              ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+              ISOLATED_WORLD_ID_CRUX_INTERNAL)
               .ExtractBool()) {
         return testing::AssertionSuccess();
       }
@@ -904,7 +904,7 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, Toolbar) {
   ASSERT_TRUE(WaitDistilled());
 
   auto* page = ActiveWebContents();
-  auto* toolbar_view = BraveBrowserView::GetBrowserViewForBrowser(browser())
+  auto* toolbar_view = CruxBrowserView::GetBrowserViewForBrowser(browser())
                            ->reader_mode_toolbar();
   // The toolbar contents are created by ReaderModeToolbarView::SetVisible(),
   // so wait for the toolbar itself rather than assuming distillation already
@@ -996,7 +996,7 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, ToolbarProcessesAccelerators) {
   NavigateToPageSynchronously(kTestPageReadable);
   ASSERT_TRUE(WaitDistilled());
 
-  auto* toolbar_view = BraveBrowserView::GetBrowserViewForBrowser(browser())
+  auto* toolbar_view = CruxBrowserView::GetBrowserViewForBrowser(browser())
                            ->reader_mode_toolbar();
   ASSERT_TRUE(WaitToolbarVisibility(toolbar_view, true));
   ASSERT_TRUE(toolbar_view->GetWebContentsForTesting());
@@ -1019,7 +1019,7 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, ToolbarLangs) {
   EnableSpeedreaderAllowedForAllSites();
   NavigateToPageSynchronously(kTestPageReadable);
 
-  auto* toolbar_view = BraveBrowserView::GetBrowserViewForBrowser(browser())
+  auto* toolbar_view = CruxBrowserView::GetBrowserViewForBrowser(browser())
                            ->reader_mode_toolbar();
   auto* toolbar = toolbar_view->GetWebContentsForTesting();
 
@@ -1035,12 +1035,12 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, RSS) {
   EXPECT_FALSE(GetReaderButton().GetVisible());
 
   const std::string kNoStyleInjected =
-      R"js(document.getElementById('brave_speedreader_style'))js";
+      R"js(document.getElementById('crux_speedreader_style'))js";
 
   EXPECT_EQ(base::Value(),
             content::EvalJs(ActiveWebContents(), kNoStyleInjected,
                             content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                            ISOLATED_WORLD_ID_BRAVE_INTERNAL));
+                            ISOLATED_WORLD_ID_CRUX_INTERNAL));
 }
 
 IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, TTS) {
@@ -1056,7 +1056,7 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, TTS) {
     SCOPED_TRACE(page);
     EXPECT_EQ(7, content::EvalJs(ActiveWebContents(), kCheckTtsParagraphs,
                                  content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                                 ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                                 ISOLATED_WORLD_ID_CRUX_INTERNAL)
                      .ExtractInt());
   }
 }
@@ -1106,7 +1106,7 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, Csp) {
     EXPECT_EQ(true,
               content::EvalJs(ActiveWebContents(), kCheckNoMaliciousContent,
                               content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                              ISOLATED_WORLD_ID_BRAVE_INTERNAL));
+                              ISOLATED_WORLD_ID_CRUX_INTERNAL));
 
     EXPECT_TRUE(console_observer.Wait());
   }
@@ -1147,7 +1147,7 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, CspInBody) {
 
   EXPECT_EQ(true, content::EvalJs(ActiveWebContents(), kCheckCsp,
                                   content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                                  ISOLATED_WORLD_ID_BRAVE_INTERNAL));
+                                  ISOLATED_WORLD_ID_CRUX_INTERNAL));
 }
 
 IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest,
@@ -1212,7 +1212,7 @@ IN_PROC_BROWSER_TEST_F(SpeedReaderBrowserTest, ToolbarWithRoundedCorners) {
   const bool rounded_contents =
       browser()->GetProfile()->GetPrefs()->GetBoolean(kWebViewRoundedCorners);
 
-  auto* browser_view = BraveBrowserView::GetBrowserViewForBrowser(browser());
+  auto* browser_view = CruxBrowserView::GetBrowserViewForBrowser(browser());
   EXPECT_EQ(browser_view->reader_mode_toolbar()->rounded_corners_.IsEmpty(),
             !rounded_contents);
   chrome::NewSplitTab(browser(), split_tabs::SplitTabLayout::kSideBySide,
@@ -1286,13 +1286,13 @@ class SpeedReaderContentSpoofBrowserTest : public SpeedReaderBrowserTest {
     EXPECT_EQ(kVictimPageTitle,
               content::EvalJs(ActiveWebContents(), "document.title",
                               content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                              ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                              ISOLATED_WORLD_ID_CRUX_INTERNAL)
                   .ExtractString());
     EXPECT_FALSE(
         content::EvalJs(ActiveWebContents(),
-                        "!!document.getElementById('brave_speedreader_style')",
+                        "!!document.getElementById('crux_speedreader_style')",
                         content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                        ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                        ISOLATED_WORLD_ID_CRUX_INTERNAL)
             .ExtractBool());
     EXPECT_FALSE(speedreader::IsDistilled(tab_helper()->PageDistillState()));
     // The pending distillation is dropped together with the content, so
@@ -1454,27 +1454,27 @@ class SpeedReaderWithSplitViewBrowserTest : public SpeedReaderBrowserTest {
                         split_tabs::SplitTabCreatedSource::kTabContextMenu);
   }
 
-  BraveBrowserView* brave_browser_view() {
-    return BraveBrowserView::GetBrowserViewForBrowser(browser());
+  CruxBrowserView* crux_browser_view() {
+    return CruxBrowserView::GetBrowserViewForBrowser(browser());
   }
 
   // Don't cache as it changes whenever active tab changes.
   ReaderModeToolbarView* GetPrimaryToolbar() {
-    return brave_browser_view()->reader_mode_toolbar();
+    return crux_browser_view()->reader_mode_toolbar();
   }
 
   // Don't cache as it changes whenever active tab changes.
   ReaderModeToolbarView* GetSecondaryToolbar() {
-    return BraveContentsContainerView::From(
-               brave_browser_view()
-                   ->GetBraveMultiContentsView()
+    return CruxContentsContainerView::From(
+               crux_browser_view()
+                   ->GetCruxMultiContentsView()
                    ->GetInactiveContentsContainerView())
         ->reader_mode_toolbar();
   }
 
   views::View* GetSecondaryContentsContainer() {
-    return brave_browser_view()
-        ->GetBraveMultiContentsView()
+    return crux_browser_view()
+        ->GetCruxMultiContentsView()
         ->GetInactiveContentsContainerView();
   }
 

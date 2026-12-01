@@ -12,6 +12,6 @@ substitutions:
       re_flags: [DOTALL]
       replace: |-
         \1
-            {90, brave_shields::prefs::kAdBlockDeveloperMode,
+            {90, crux_shields::prefs::kAdBlockDeveloperMode,
              EnforcementLevel::ENFORCE_ON_LOAD, PrefTrackingStrategy::ATOMIC,
              ValueType::IMPERSONAL},\2

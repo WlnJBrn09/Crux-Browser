@@ -68,7 +68,7 @@ function TtsControl(props: TtsControlProps) {
         }}
       />
       <S.Voice>
-        <span>{getLocale('braveReaderModeVoice')}</span>
+        <span>{getLocale('cruxReaderModeVoice')}</span>
         <span>
           <select
             key={props.ttsSettings.voice}
@@ -86,7 +86,7 @@ function TtsControl(props: TtsControlProps) {
         </span>
       </S.Voice>
       <S.CloseButton onClick={props.onClose}>
-        {getLocale('braveReaderModeClose')}
+        {getLocale('cruxReaderModeClose')}
       </S.CloseButton>
     </S.Box>
   )

@@ -1,4 +1,4 @@
 include_rules = [
-  "+brave/components/web_discovery/buildflags",
-  "+brave/components/web_discovery/common",
+  "+crux/components/web_discovery/buildflags",
+  "+crux/components/web_discovery/common",
 ]

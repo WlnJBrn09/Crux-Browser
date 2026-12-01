@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/toolbar/wallet_button_notification_source.h"
+#include "crux/browser/ui/views/toolbar/wallet_button_notification_source.h"
 
 #include <memory>
 #include <optional>
@@ -14,11 +14,11 @@
 #include "base/test/run_until.h"
 #include "base/test/test_future.h"
 #include "base/test/values_test_util.h"
-#include "brave/browser/brave_wallet/brave_wallet_service_factory.h"
-#include "brave/components/brave_wallet/browser/brave_wallet_service.h"
-#include "brave/components/brave_wallet/browser/json_rpc_service.h"
-#include "brave/components/brave_wallet/browser/test_utils.h"
-#include "brave/components/brave_wallet/common/brave_wallet.mojom.h"
+#include "crux/browser/crux_wallet/crux_wallet_service_factory.h"
+#include "crux/components/crux_wallet/browser/crux_wallet_service.h"
+#include "crux/components/crux_wallet/browser/json_rpc_service.h"
+#include "crux/components/crux_wallet/browser/test_utils.h"
+#include "crux/components/crux_wallet/common/crux_wallet.mojom.h"
 #include "chrome/test/base/in_process_browser_test.h"
 #include "content/public/test/browser_test.h"
 #include "content/public/test/browser_test_utils.h"
@@ -27,7 +27,7 @@
 #include "services/network/public/cpp/network_switches.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
-namespace brave_wallet {
+namespace crux_wallet {
 
 class WalletButtonNotificationSourceTest : public InProcessBrowserTest {
  public:
@@ -63,20 +63,20 @@ class WalletButtonNotificationSourceTest : public InProcessBrowserTest {
     InProcessBrowserTest::TearDownInProcessBrowserTestFixture();
   }
 
-  BraveWalletService* brave_wallet_service() {
-    return BraveWalletServiceFactory::GetServiceForContext(
+  CruxWalletService* crux_wallet_service() {
+    return CruxWalletServiceFactory::GetServiceForContext(
         browser()->GetProfile());
   }
 
   KeyringService* keyring_service() {
-    return brave_wallet_service()->keyring_service();
+    return crux_wallet_service()->keyring_service();
   }
 
   JsonRpcService* json_rpc_service() {
-    return brave_wallet_service()->json_rpc_service();
+    return crux_wallet_service()->json_rpc_service();
   }
 
-  TxService* tx_service() { return brave_wallet_service()->tx_service(); }
+  TxService* tx_service() { return crux_wallet_service()->tx_service(); }
 
   AccountUtils GetAccountUtils() { return AccountUtils(keyring_service()); }
 
@@ -384,7 +384,7 @@ IN_PROC_BROWSER_TEST_F(WalletButtonNotificationSourceTest,
 
     base::test::TestFuture<bool, std::string, std::string> add_future;
     tx_service()->AddUnapprovedSolanaTransaction(
-        std::move(tx_data), brave_wallet::mojom::kSolanaMainnet,
+        std::move(tx_data), crux_wallet::mojom::kSolanaMainnet,
         from_account->account_id.Clone(), nullptr,
         add_future.GetCallback<bool, const std::string&, const std::string&>());
     auto [success, id, err_message] = add_future.Take();
@@ -511,4 +511,4 @@ IN_PROC_BROWSER_TEST_F(WalletButtonNotificationSourceTest,
   }
 }
 
-}  // namespace brave_wallet
+}  // namespace crux_wallet

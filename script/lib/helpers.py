@@ -8,8 +8,8 @@ from builtins import range
 import os
 from .config import get_raw_version
 
-BRAVE_REPO = "brave/brave-browser"
-BRAVE_CORE_REPO = "brave/brave-core"
+CRUX_REPO = "brave/brave-browser"
+CRUX_CORE_REPO = "brave/brave-core"
 
 
 def channels():

@@ -5,16 +5,16 @@
 
 substitutions:
   - description: |
-      Rename RenderViewContextMenu to allow a Brave subclass replacement
+      Rename RenderViewContextMenu to allow a Crux subclass replacement
 
-      Brave customizations for RenderViewContextMenu are done primarily through
+      Crux customizations for RenderViewContextMenu are done primarily through
       subclassing which assumes the name of the original Chromium class.
     rename_class:
       class_name: RenderViewContextMenu
       rename: RenderViewContextMenu_Chromium
 
   - description:
-      Allow the Brave subclass to access private state of the base class.
+      Allow the Crux subclass to access private state of the base class.
     add_friend:
       class_name: RenderViewContextMenu_Chromium
       friend_type: class ::RenderViewContextMenu

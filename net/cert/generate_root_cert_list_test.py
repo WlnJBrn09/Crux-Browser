@@ -7,9 +7,9 @@
 Uses a vendored test_data/out/pyproto/root_store_pb2.py so presubmit doesn't
 need a build. If parsing root_store.textproto fails, refresh it from
 out/<dir>/pyproto/net/cert/root_store_proto_full/ after building
-//brave/net/cert:root_cert_list.
+//crux/net/cert:root_cert_list.
 
-python3 brave/net/cert/generate_root_cert_list_test.py
+python3 crux/net/cert/generate_root_cert_list_test.py
 """
 
 import base64

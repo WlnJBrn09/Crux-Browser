@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_OAI_SERIALIZATION_UTILS_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_OAI_SERIALIZATION_UTILS_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_OAI_SERIALIZATION_UTILS_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_OAI_SERIALIZATION_UTILS_H_
 
 // Shared utilities for serializing OAI content block types (mojom) to
 // base::DictValue.
 
 #include "base/values.h"
-#include "brave/components/ai_chat/core/browser/engine/oai_message_utils.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom-forward.h"
+#include "crux/components/ai_chat/core/browser/engine/oai_message_utils.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom-forward.h"
 
 namespace ai_chat {
 
@@ -32,4 +32,4 @@ void SerializeToolCallsOnMessageDict(const OAIMessage& message,
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_OAI_SERIALIZATION_UTILS_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_OAI_SERIALIZATION_UTILS_H_

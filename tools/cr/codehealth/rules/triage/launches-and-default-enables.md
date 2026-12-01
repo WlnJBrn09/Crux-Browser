@@ -5,14 +5,14 @@ severity: regression
 ---
 
 **Rule.** Launches, "Enable X by default" and "Default-enable X" subjects get
-checked against what Brave disables, hides or pins.
+checked against what Crux disables, hides or pins.
 
-**Why.** A launch can bring back a feature Brave turned off, through a new entry
-point or a new feature name that Brave's pins don't cover.
+**Why.** A launch can bring back a feature Crux turned off, through a new entry
+point or a new feature name that Crux's pins don't cover.
 
 **How to check.** For each candidate, find the feature it enables and look for
-Brave's disablement of it, or of the UI it replaces, as in sweep
-[b](../../SKILL.md#b-brave-disablements-and-defaults). A launch Brave neither
+Crux's disablement of it, or of the UI it replaces, as in sweep
+[b](../../SKILL.md#b-crux-disablements-and-defaults). A launch Crux neither
 disables nor wants to keep is a privacy review entry.
 
 ## Examples

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/serp_metrics/serp_metrics.h"
+#include "crux/components/serp_metrics/serp_metrics.h"
 
 #include <memory>
 #include <string>
@@ -11,11 +11,11 @@
 #include "base/test/scoped_feature_list.h"
 #include "base/test/task_environment.h"
 #include "base/time/time.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/serp_metrics/pref_names.h"
-#include "brave/components/serp_metrics/serp_metric_type.h"
-#include "brave/components/serp_metrics/serp_metrics_feature.h"
-#include "brave/components/serp_metrics/test/fake_serp_metrics_time_period_store.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/serp_metrics/pref_names.h"
+#include "crux/components/serp_metrics/serp_metric_type.h"
+#include "crux/components/serp_metrics/serp_metrics_feature.h"
+#include "crux/components/serp_metrics/test/fake_serp_metrics_time_period_store.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/testing_pref_service.h"
 #include "testing/gtest/include/gtest/gtest.h"
@@ -85,7 +85,7 @@ class SerpMetricsTest : public testing::Test {
 
 TEST_F(SerpMetricsTest, NoSearchCountsWhenNoSearchesRecorded) {
   EXPECT_EQ(0U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(0U,
             serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kGoogle));
   EXPECT_EQ(0U,
@@ -93,37 +93,37 @@ TEST_F(SerpMetricsTest, NoSearchCountsWhenNoSearchesRecorded) {
   EXPECT_EQ(0U, serp_metrics_->GetSearchCountForStalePeriod());
 }
 
-TEST_F(SerpMetricsTest, NoBraveSearchCountForYesterday) {
+TEST_F(SerpMetricsTest, NoCruxSearchCountForYesterday) {
   // Day 0: Stale
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextDay();
 
   // Day 1: Yesterday (no searches)
   AdvanceClockToNextDay();
 
   // Day 2: Today
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
 
   EXPECT_EQ(0U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
 }
 
-TEST_F(SerpMetricsTest, BraveSearchCountForYesterday) {
+TEST_F(SerpMetricsTest, CruxSearchCountForYesterday) {
   // Day 0: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextDay();
 
   // Day 1: Today
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
 
   EXPECT_EQ(2U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
 }
 
 TEST_F(SerpMetricsTest, NoGoogleSearchCountForYesterday) {
@@ -194,7 +194,7 @@ TEST_F(SerpMetricsTest, OtherSearchCountForYesterday) {
 
 TEST_F(SerpMetricsTest, SearchCountForYesterday) {
   // Day 0: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_->RecordSearch(SerpMetricType::kOther);
@@ -203,12 +203,12 @@ TEST_F(SerpMetricsTest, SearchCountForYesterday) {
   AdvanceClockToNextDay();
 
   // Day 1: Today
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_->RecordSearch(SerpMetricType::kOther);
 
   EXPECT_EQ(1U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(2U,
             serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kGoogle));
   EXPECT_EQ(3U,
@@ -217,7 +217,7 @@ TEST_F(SerpMetricsTest, SearchCountForYesterday) {
 
 TEST_F(SerpMetricsTest, SearchCountForYesterdayOnCuspOfDayRollover) {
   // Day 0: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_->RecordSearch(SerpMetricType::kOther);
@@ -226,13 +226,13 @@ TEST_F(SerpMetricsTest, SearchCountForYesterdayOnCuspOfDayRollover) {
   AdvanceClockToNextDay();
 
   // Day 1: Today
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_->RecordSearch(SerpMetricType::kOther);
 
   AdvanceClockToJustBeforeNextUTCMidnight();
   EXPECT_EQ(1U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(2U,
             serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kGoogle));
   EXPECT_EQ(3U,
@@ -241,7 +241,7 @@ TEST_F(SerpMetricsTest, SearchCountForYesterdayOnCuspOfDayRollover) {
 
 TEST_F(SerpMetricsTest, SearchCountForYesterdayWhenTodayHasNoRecordedSearches) {
   // Day 0: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_->RecordSearch(SerpMetricType::kOther);
@@ -252,7 +252,7 @@ TEST_F(SerpMetricsTest, SearchCountForYesterdayWhenTodayHasNoRecordedSearches) {
   // Day 1: Today (no searches)
 
   EXPECT_EQ(1U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(2U,
             serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kGoogle));
   EXPECT_EQ(3U,
@@ -264,42 +264,42 @@ TEST_F(SerpMetricsTest, DailyUsagePingIncludesYesterdayCounts) {
   // ping was sent on the previous day.
 
   // Day 0: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_->RecordSearch(SerpMetricType::kOther);
   local_state_.SetTime(prefs::kLastReportedAt, base::Time::Now());
   AdvanceClockToNextDay();
 
   // Day 1: Today
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_->RecordSearch(SerpMetricType::kOther);
 
   EXPECT_EQ(1U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(1U,
             serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kGoogle));
   EXPECT_EQ(1U,
             serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kOther));
 }
 
-TEST_F(SerpMetricsTest, BraveSearchCountForStalePeriod) {
+TEST_F(SerpMetricsTest, CruxSearchCountForStalePeriod) {
   // Day 0: Stale
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextDay();
 
   // Day 1: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextDay();
 
   // Day 2: Today
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
 
   EXPECT_EQ(2U, serp_metrics_->GetSearchCountForStalePeriod());
 }
@@ -348,7 +348,7 @@ TEST_F(SerpMetricsTest, OtherSearchCountForStalePeriod) {
 
 TEST_F(SerpMetricsTest, StaleCountIsZeroWhenNoSearchesPrecedeYesterday) {
   // Day 0: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   AdvanceClockToNextDay();
 
@@ -360,7 +360,7 @@ TEST_F(SerpMetricsTest, StaleCountIsZeroWhenNoSearchesPrecedeYesterday) {
 
 TEST_F(SerpMetricsTest, SearchCountForStalePeriodAcrossMultipleDays) {
   // Day 0: Stale
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   AdvanceClockToNextDay();
 
@@ -375,13 +375,13 @@ TEST_F(SerpMetricsTest, SearchCountForStalePeriodAcrossMultipleDays) {
   AdvanceClockToNextDay();
 
   // Day 3: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_->RecordSearch(SerpMetricType::kOther);
   AdvanceClockToNextDay();
 
   // Day 4: Today
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_->RecordSearch(SerpMetricType::kOther);
 
@@ -390,14 +390,14 @@ TEST_F(SerpMetricsTest, SearchCountForStalePeriodAcrossMultipleDays) {
 
 TEST_F(SerpMetricsTest, SearchCountsForYesterdayAndStalePeriod) {
   // Day 0: Stale
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_->RecordSearch(SerpMetricType::kOther);
   AdvanceClockToNextDay();
 
   // Day 1: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kOther);
   serp_metrics_->RecordSearch(SerpMetricType::kOther);
   AdvanceClockToNextDay();
@@ -406,7 +406,7 @@ TEST_F(SerpMetricsTest, SearchCountsForYesterdayAndStalePeriod) {
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
 
   EXPECT_EQ(1U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(0U,
             serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kGoogle));
   EXPECT_EQ(2U,
@@ -416,18 +416,18 @@ TEST_F(SerpMetricsTest, SearchCountsForYesterdayAndStalePeriod) {
 
 TEST_F(SerpMetricsTest, SearchCountForStalePeriodOnCuspOfDayRollover) {
   // Day 0: Stale
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_->RecordSearch(SerpMetricType::kOther);
   AdvanceClockToNextDay();
 
   // Day 1: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   AdvanceClockToNextDay();
 
   // Day 2: Today
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_->RecordSearch(SerpMetricType::kOther);
 
@@ -440,7 +440,7 @@ TEST_F(SerpMetricsTest, DoNotCountSearchesBeforeLastDailyUsagePingWasSent) {
   // and prevents re-reporting older searches.
 
   // Day 0: Stale
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   AdvanceClockToNextDay();
 
@@ -456,7 +456,7 @@ TEST_F(SerpMetricsTest, DoNotCountSearchesBeforeLastDailyUsagePingWasSent) {
   AdvanceClockToNextDay();
 
   // Day 3: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   const base::Time second_daily_usage_ping_at = base::Time::Now();
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
@@ -466,13 +466,13 @@ TEST_F(SerpMetricsTest, DoNotCountSearchesBeforeLastDailyUsagePingWasSent) {
   AdvanceClockToNextDay();
 
   // Day 4: Today
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
 
   // First daily usage ping. Searches from Day 0 have already been reported.
   // Searches from Day 1, Day 2, and yesterday are counted.
   local_state_.SetTime(prefs::kLastReportedAt, first_daily_usage_ping_at);
   EXPECT_EQ(1U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(2U,
             serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kGoogle));
   EXPECT_EQ(3U,
@@ -483,7 +483,7 @@ TEST_F(SerpMetricsTest, DoNotCountSearchesBeforeLastDailyUsagePingWasSent) {
   // reported. Only yesterday's searches are counted.
   local_state_.SetTime(prefs::kLastReportedAt, second_daily_usage_ping_at);
   EXPECT_EQ(1U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(2U,
             serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kGoogle));
   EXPECT_EQ(3U,
@@ -494,7 +494,7 @@ TEST_F(SerpMetricsTest, DoNotCountSearchesBeforeLastDailyUsagePingWasSent) {
   // all caught up. Nothing else to include.
   local_state_.SetTime(prefs::kLastReportedAt, base::Time::Now());
   EXPECT_EQ(0U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(0U,
             serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kGoogle));
   EXPECT_EQ(0U,
@@ -504,25 +504,25 @@ TEST_F(SerpMetricsTest, DoNotCountSearchesBeforeLastDailyUsagePingWasSent) {
 
 TEST_F(SerpMetricsTest, DailyPingTodaySuppressesBothYesterdayAndStaleCounts) {
   // Day 0: Stale (no searches)
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextDay();
 
   // Day 1: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextDay();
 
   // Day 2: Today
   local_state_.SetTime(prefs::kLastReportedAt, base::Time::Now());
 
   EXPECT_EQ(0U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(0U, serp_metrics_->GetSearchCountForStalePeriod());
 }
 
 TEST_F(SerpMetricsTest, CountAllSearchesIfDailyUsagePingWasNeverSent) {
   // Day 0: Stale
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextDay();
 
   // Day 1: Stale
@@ -531,17 +531,17 @@ TEST_F(SerpMetricsTest, CountAllSearchesIfDailyUsagePingWasNeverSent) {
   AdvanceClockToNextDay();
 
   // Day 2: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_->RecordSearch(SerpMetricType::kOther);
   AdvanceClockToNextDay();
 
   // Day 3: Today
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
 
   local_state_.SetString(kLastCheckYMD, "");  // Never checked.
   EXPECT_EQ(1U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(1U,
             serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kGoogle));
   EXPECT_EQ(1U,
@@ -551,7 +551,7 @@ TEST_F(SerpMetricsTest, CountAllSearchesIfDailyUsagePingWasNeverSent) {
 
 TEST_F(SerpMetricsTest, DontCountSearchesIfLegacyDateIsUnparseable) {
   // Day 0: Stale
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextDay();
 
   // Day 1: Stale
@@ -560,17 +560,17 @@ TEST_F(SerpMetricsTest, DontCountSearchesIfLegacyDateIsUnparseable) {
   AdvanceClockToNextDay();
 
   // Day 2: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_->RecordSearch(SerpMetricType::kOther);
   AdvanceClockToNextDay();
 
   // Day 3: Today
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
 
   local_state_.SetString(kLastCheckYMD, "invalid");
   EXPECT_EQ(0U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(0U,
             serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kGoogle));
   EXPECT_EQ(0U,
@@ -580,7 +580,7 @@ TEST_F(SerpMetricsTest, DontCountSearchesIfLegacyDateIsUnparseable) {
 
 TEST_F(SerpMetricsTest, DoNotCountSearchesWhenLastCheckedDateIsInFuture) {
   // Day 0: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   AdvanceClockToNextDay();
 
@@ -592,7 +592,7 @@ TEST_F(SerpMetricsTest, DoNotCountSearchesWhenLastCheckedDateIsInFuture) {
       base::Time::Now() +
           base::Days(365));  // Time travel for testing purposes only.
   EXPECT_EQ(0U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(0U,
             serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kGoogle));
   EXPECT_EQ(0U,
@@ -602,7 +602,7 @@ TEST_F(SerpMetricsTest, DoNotCountSearchesWhenLastCheckedDateIsInFuture) {
 
 TEST_F(SerpMetricsTest, DoNotCountSearchesOutsideGivenRetentionPeriod) {
   // Day 0: Stale
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_->RecordSearch(SerpMetricType::kOther);
   AdvanceClockByRetentionPeriod();
@@ -612,7 +612,7 @@ TEST_F(SerpMetricsTest, DoNotCountSearchesOutsideGivenRetentionPeriod) {
   AdvanceClockToNextDay();
 
   // Day 8: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_->RecordSearch(SerpMetricType::kOther);
   AdvanceClockToNextDay();
@@ -620,7 +620,7 @@ TEST_F(SerpMetricsTest, DoNotCountSearchesOutsideGivenRetentionPeriod) {
   // Day 9: Today (no searches)
 
   EXPECT_EQ(1U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(1U,
             serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kGoogle));
   EXPECT_EQ(1U,
@@ -630,9 +630,9 @@ TEST_F(SerpMetricsTest, DoNotCountSearchesOutsideGivenRetentionPeriod) {
 
 TEST_F(SerpMetricsTest, ClearHistoryClearsAllSearchCounts) {
   // Day 0: Stale
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   ASSERT_EQ(1U,
-            serp_metrics_->GetSearchCountForTesting(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForTesting(SerpMetricType::kCrux));
   AdvanceClockToNextDay();
 
   // Day 1: Yesterday
@@ -648,7 +648,7 @@ TEST_F(SerpMetricsTest, ClearHistoryClearsAllSearchCounts) {
 
   serp_metrics_->ClearHistory();
   EXPECT_EQ(0U,
-            serp_metrics_->GetSearchCountForTesting(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForTesting(SerpMetricType::kCrux));
   EXPECT_EQ(0U,
             serp_metrics_->GetSearchCountForTesting(SerpMetricType::kGoogle));
   EXPECT_EQ(0U,
@@ -657,9 +657,9 @@ TEST_F(SerpMetricsTest, ClearHistoryClearsAllSearchCounts) {
 
 TEST_F(SerpMetricsTest, ClearHistoryDoesNotRestoreClearedSearchCounts) {
   // Day 0: Stale
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   ASSERT_EQ(1U,
-            serp_metrics_->GetSearchCountForTesting(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForTesting(SerpMetricType::kCrux));
   AdvanceClockToNextDay();
 
   // Day 1: Yesterday
@@ -675,7 +675,7 @@ TEST_F(SerpMetricsTest, ClearHistoryDoesNotRestoreClearedSearchCounts) {
 
   serp_metrics_->ClearHistory();
   EXPECT_EQ(0U,
-            serp_metrics_->GetSearchCountForTesting(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForTesting(SerpMetricType::kCrux));
   EXPECT_EQ(0U,
             serp_metrics_->GetSearchCountForTesting(SerpMetricType::kGoogle));
   EXPECT_EQ(0U,
@@ -683,7 +683,7 @@ TEST_F(SerpMetricsTest, ClearHistoryDoesNotRestoreClearedSearchCounts) {
 
   serp_metrics_->RecordSearch(SerpMetricType::kOther);
   EXPECT_EQ(0U,
-            serp_metrics_->GetSearchCountForTesting(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForTesting(SerpMetricType::kCrux));
   EXPECT_EQ(0U,
             serp_metrics_->GetSearchCountForTesting(SerpMetricType::kGoogle));
   EXPECT_EQ(1U,
@@ -695,7 +695,7 @@ TEST_F(SerpMetricsTest, ClearHistoryWithNoSearchesRecorded) {
 
   serp_metrics_->ClearHistory();
   EXPECT_EQ(0U,
-            serp_metrics_->GetSearchCountForTesting(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForTesting(SerpMetricType::kCrux));
   EXPECT_EQ(0U,
             serp_metrics_->GetSearchCountForTesting(SerpMetricType::kGoogle));
   EXPECT_EQ(0U,
@@ -703,14 +703,14 @@ TEST_F(SerpMetricsTest, ClearHistoryWithNoSearchesRecorded) {
 }
 
 TEST_F(SerpMetricsTest, ClearHistoryDoesNotAffectDailyUsagePing) {
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextDay();
 
   const base::Time ping_time = base::Time::Now();
   local_state_.SetTime(prefs::kLastReportedAt, ping_time);
   AdvanceClockToNextDay();
 
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
 
   serp_metrics_->ClearHistory();
   EXPECT_EQ(ping_time, local_state_.GetTime(prefs::kLastReportedAt));
@@ -729,44 +729,44 @@ TEST_F(SerpMetricsTest, ClearHistoryIsIdempotent) {
 TEST_F(SerpMetricsTest, SearchRecordedJustBeforeUTCMidnightCountsAsYesterday) {
   // Day 0: Yesterday
   AdvanceClockToJustBeforeNextUTCMidnight();
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
 
   // Day 1: Today
   task_environment_.AdvanceClock(base::Milliseconds(1));
 
   EXPECT_EQ(1U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
 }
 
 TEST_F(SerpMetricsTest, SearchRecordedAtExactUTCMidnightCountsAsToday) {
   // Day 0: Today
   AdvanceClockToNextUTCMidnight();
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
 
   EXPECT_EQ(0U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
 }
 
 TEST_F(SerpMetricsTest, SearchRecordedJustAfterUTCMidnightCountsAsToday) {
   // Day 0: Today
   AdvanceClockToNextUTCMidnight();
   task_environment_.AdvanceClock(base::Milliseconds(1));
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
 
   EXPECT_EQ(0U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
 }
 
 TEST_F(SerpMetricsTest, SearchRecordedAtMiddayCountsAsYesterdayAfterMidnight) {
   // Day 0: Yesterday
   task_environment_.AdvanceClock(base::Hours(12));
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
 
   // Day 1: Today
   AdvanceClockToNextDay();
 
   EXPECT_EQ(1U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
 }
 
 TEST_F(SerpMetricsTest, SearchAtUTCMidnightEndsUpInYesterdayNotStale) {
@@ -775,19 +775,19 @@ TEST_F(SerpMetricsTest, SearchAtUTCMidnightEndsUpInYesterdayNotStale) {
   AdvanceClockToNextUTCMidnight();
 
   // Day 1: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextDay();
 
   // Day 2: Today
   EXPECT_EQ(1U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(0U, serp_metrics_->GetSearchCountForStalePeriod());
 }
 
 TEST_F(SerpMetricsTest, SearchJustBeforeUTCMidnightEndsUpInStaleNotYesterday) {
   // Day 0: Stale
   AdvanceClockToJustBeforeNextUTCMidnight();
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
 
   // Day 1: Yesterday
   task_environment_.AdvanceClock(base::Milliseconds(1));
@@ -796,17 +796,17 @@ TEST_F(SerpMetricsTest, SearchJustBeforeUTCMidnightEndsUpInStaleNotYesterday) {
   AdvanceClockToNextDay();
 
   EXPECT_EQ(0U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(1U, serp_metrics_->GetSearchCountForStalePeriod());
 }
 
 TEST_F(SerpMetricsTest, LastCheckedAtOnYesterdayMidnightYieldsZeroStale) {
   // Day 0: Stale
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextDay();
 
   // Day 1: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   local_state_.SetTime(prefs::kLastReportedAt, base::Time::Now());
   AdvanceClockToNextDay();
 
@@ -817,12 +817,12 @@ TEST_F(SerpMetricsTest, LastCheckedAtOnYesterdayMidnightYieldsZeroStale) {
 TEST_F(SerpMetricsTest,
        LastCheckedAtJustBeforeYesterdayMidnightYieldsOneStaleDay) {
   // Day 0: Stale
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextDay();
 
   // Day 1: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextDay();
 
   // Day 2: Today
@@ -840,12 +840,12 @@ TEST_F(SerpMetricsTest,
   task_environment_.AdvanceClock(time - base::Time::Now());
 
   // Day 0: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextDay();
 
   // Day 1: Today
   EXPECT_EQ(1U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(0U, serp_metrics_->GetSearchCountForStalePeriod());
 }
 
@@ -856,36 +856,36 @@ TEST_F(SerpMetricsTest,
   task_environment_.AdvanceClock(time - base::Time::Now());
 
   // Day 0: Yesterday (leap day)
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextUTCMidnight();
 
   // Day 1: Today
   EXPECT_EQ(1U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(0U, serp_metrics_->GetSearchCountForStalePeriod());
 }
 
 TEST_F(SerpMetricsTest, YesterdayUsesExplicitCutoff) {
   // Day 0: Today — record searches.
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
 
   // Day 1: Yesterday.
   AdvanceClockToNextUTCMidnight();
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
 
   // Day 2: Today. Without an explicit cutoff (kLastReportedAt null,
   // kLastCheckYMD empty → migration returns epoch), yesterday (Day 1) has
-  // 1 Brave search.
+  // 1 Crux search.
   AdvanceClockToNextUTCMidnight();
   EXPECT_EQ(1U, serp_metrics_->GetSearchCountForYesterday(
-                    SerpMetricType::kBrave, /*last_reported_at=*/std::nullopt));
+                    SerpMetricType::kCrux, /*last_reported_at=*/std::nullopt));
 
   // If we set the cutoff to the start of today (Day 2), yesterday is fully
   // covered by the cutoff — nothing remains to report.
   const base::Time today_start = base::Time::Now().UTCMidnight();
   EXPECT_EQ(0U, serp_metrics_->GetSearchCountForYesterday(
-                    SerpMetricType::kBrave, today_start));
+                    SerpMetricType::kCrux, today_start));
   // Stale is also empty because the cutoff (Day 2) is after the end of the
   // stale period (end of Day 0).
   EXPECT_EQ(0U, serp_metrics_->GetSearchCountForStalePeriod(today_start));
@@ -893,13 +893,13 @@ TEST_F(SerpMetricsTest, YesterdayUsesExplicitCutoff) {
 
 TEST_F(SerpMetricsTest, StalePeriodUsesExplicitCutoff) {
   // Day 0: Stale.
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_->RecordSearch(SerpMetricType::kOther);
   AdvanceClockToNextUTCMidnight();
 
   // Day 1: Yesterday.
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextUTCMidnight();
 
   // Day 2: Today. Without an explicit cutoff, kLastReportedAt is null and
@@ -918,7 +918,7 @@ TEST_F(SerpMetricsTest, StalePeriodUsesExplicitCutoff) {
 
 TEST_F(SerpMetricsTest, ExplicitCutoffOverridesKLastReportedAt) {
   // Day 0: Today — record searches.
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
 
   // Set kLastReportedAt to now (Day 0). The default cutoff uses this:
   // stale_start = Day 0 midnight, so Day 0 is within the unreported window.
@@ -930,13 +930,13 @@ TEST_F(SerpMetricsTest, ExplicitCutoffOverridesKLastReportedAt) {
   // Default cutoff (kLastReportedAt = Day 0): Day 0 is unreported, so it
   // counts as yesterday.
   EXPECT_EQ(1U, serp_metrics_->GetSearchCountForYesterday(
-                    SerpMetricType::kBrave, /*last_reported_at=*/std::nullopt));
+                    SerpMetricType::kCrux, /*last_reported_at=*/std::nullopt));
 
   // Explicit cutoff at today start (Day 1 midnight): Day 0 was already
   // reported, so yesterday returns 0.
   const base::Time today_start = base::Time::Now().UTCMidnight();
   EXPECT_EQ(0U, serp_metrics_->GetSearchCountForYesterday(
-                    SerpMetricType::kBrave, today_start));
+                    SerpMetricType::kCrux, today_start));
 }
 
 }  // namespace serp_metrics

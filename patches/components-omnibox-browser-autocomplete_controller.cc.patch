@@ -1,5 +1,5 @@
 diff --git a/components/omnibox/browser/autocomplete_controller.cc b/components/omnibox/browser/autocomplete_controller.cc
-index 60fd8cd4ddbc8c71ebe2959ec1da1eb04d9678d5..3268fd8c3608003dae1e3bc7e521075d8f7ae06b 100644
+index 60fd8cd4ddbc8c71ebe2959ec1da1eb04d9678d5..33c5ccc823c90fddbc7ebb357f9cbaac41562a6d 100644
 --- a/components/omnibox/browser/autocomplete_controller.cc
 +++ b/components/omnibox/browser/autocomplete_controller.cc
 @@ -894,7 +894,8 @@ void AutocompleteController::OnProviderUpdate(
@@ -16,7 +16,7 @@ index 60fd8cd4ddbc8c71ebe2959ec1da1eb04d9678d5..3268fd8c3608003dae1e3bc7e521075d
  
  bool AutocompleteController::ShouldRunProvider(
      const AutocompleteProvider* provider) const {
-+  if (auto run = BraveShouldRunProvider(provider, input_,
++  if (auto run = CruxShouldRunProvider(provider, input_,
 +                                        template_url_service_)) {
 +    return *run;
 +  }
@@ -27,7 +27,7 @@ index 60fd8cd4ddbc8c71ebe2959ec1da1eb04d9678d5..3268fd8c3608003dae1e3bc7e521075d
          base::MakeRefCounted<SearchProvider>(provider_client_.get(), this);
      search_provider_ = search_provider.get();
      providers_.push_back(std::move(search_provider));
-+    BRAVE_AUTOCOMPLETE_CONTROLLER_AUTOCOMPLETE_CONTROLLER
++    CRUX_AUTOCOMPLETE_CONTROLLER_AUTOCOMPLETE_CONTROLLER
    }
    // Providers run in the order they're added.  Add `HistoryURLProvider` after
    // `SearchProvider` because:
@@ -35,7 +35,7 @@ index 60fd8cd4ddbc8c71ebe2959ec1da1eb04d9678d5..3268fd8c3608003dae1e3bc7e521075d
      StartStopTimer();
    }
  
-+  BRAVE_AUTOCOMPLETE_CONTROLLER_UPDATE_RESULT
++  CRUX_AUTOCOMPLETE_CONTROLLER_UPDATE_RESULT
    PostProcessMatches();
    // TODO (crbug.com/555355466): Refactor or remove this logic when we remove
    // OB simplification code paths.

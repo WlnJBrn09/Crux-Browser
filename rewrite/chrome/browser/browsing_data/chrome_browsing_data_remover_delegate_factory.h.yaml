@@ -5,7 +5,7 @@
 
 substitutions:
   - description:
-      'Have the factory build and return BraveBrowsingDataRemoverDelegate.'
+      'Have the factory build and return CruxBrowsingDataRemoverDelegate.'
     rename_class:
       class_name: ChromeBrowsingDataRemoverDelegate
-      rename: BraveBrowsingDataRemoverDelegate
+      rename: CruxBrowsingDataRemoverDelegate

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<grit-part>
+  <if expr="not is_android">
+    <include name="IDR_CRUX_NEW_TAB_PAGE_HTML" file="../../browser/resources/crux_new_tab_page_refresh/crux_new_tab_page.html" type="BINDATA" />
+  </if>
+</grit-part>

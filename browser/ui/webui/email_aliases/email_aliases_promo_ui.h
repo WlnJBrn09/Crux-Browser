@@ -3,10 +3,10 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_WEBUI_EMAIL_ALIASES_EMAIL_ALIASES_PROMO_UI_H_
-#define BRAVE_BROWSER_UI_WEBUI_EMAIL_ALIASES_EMAIL_ALIASES_PROMO_UI_H_
+#ifndef CRUX_BROWSER_UI_WEBUI_EMAIL_ALIASES_EMAIL_ALIASES_PROMO_UI_H_
+#define CRUX_BROWSER_UI_WEBUI_EMAIL_ALIASES_EMAIL_ALIASES_PROMO_UI_H_
 
-#include "brave/components/email_aliases/email_aliases.mojom.h"
+#include "crux/components/email_aliases/email_aliases.mojom.h"
 #include "chrome/browser/ui/webui/constrained_web_dialog_ui.h"
 #include "content/public/browser/webui_config.h"
 #include "mojo/public/cpp/bindings/pending_receiver.h"
@@ -44,4 +44,4 @@ class EmailAliasesPromoUIConfig
   EmailAliasesPromoUIConfig();
 };
 
-#endif  // BRAVE_BROWSER_UI_WEBUI_EMAIL_ALIASES_EMAIL_ALIASES_PROMO_UI_H_
+#endif  // CRUX_BROWSER_UI_WEBUI_EMAIL_ALIASES_EMAIL_ALIASES_PROMO_UI_H_

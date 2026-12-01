@@ -44,7 +44,7 @@ when dealing with pure strings.
 Don't:
 
 ```python
-src = os.path.join(root, 'src', 'brave')
+src = os.path.join(root, 'src', 'crux')
 if os.path.isdir(src):
     parent = os.path.dirname(src)
 ```
@@ -52,7 +52,7 @@ if os.path.isdir(src):
 Do:
 
 ```python
-src = root / 'src' / 'brave'
+src = root / 'src' / 'crux'
 if src.is_dir():
     parent = src.parent
 ```

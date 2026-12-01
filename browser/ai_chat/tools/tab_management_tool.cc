@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ai_chat/tools/tab_management_tool.h"
+#include "crux/browser/ai_chat/tools/tab_management_tool.h"
 
 #include <algorithm>
 #include <memory>
@@ -37,13 +37,13 @@
 #include "base/time/time.h"
 #include "base/timer/timer.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/browser/constants.h"
-#include "brave/components/ai_chat/core/browser/tools/tool_input_properties.h"
-#include "brave/components/ai_chat/core/browser/tools/tool_utils.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/local_ai/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/browser/constants.h"
+#include "crux/components/ai_chat/core/browser/tools/tool_input_properties.h"
+#include "crux/components/ai_chat/core/browser/tools/tool_utils.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/local_ai/buildflags/buildflags.h"
 #include "chrome/browser/history/history_service_factory.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
@@ -53,7 +53,7 @@
 #include "chrome/browser/ui/tabs/tab_group_model.h"
 #include "chrome/browser/ui/tabs/tab_model.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/keyed_service/core/service_access_type.h"
 #include "components/tab_groups/tab_group_color.h"
 #include "components/tab_groups/tab_group_id.h"
@@ -66,10 +66,10 @@
 #include "ui/base/l10n/l10n_util.h"
 
 #if BUILDFLAG(ENABLE_LOCAL_AI)
-#include "brave/browser/history_embeddings/history_embeddings_service_factory.h"
-#include "brave/browser/history_embeddings/history_embeddings_utils.h"
-#include "brave/components/history_embeddings/content/history_embeddings_service.h"
-#include "brave/components/history_embeddings/content/open_tab_passages.h"
+#include "crux/browser/history_embeddings/history_embeddings_service_factory.h"
+#include "crux/browser/history_embeddings/history_embeddings_utils.h"
+#include "crux/components/history_embeddings/content/history_embeddings_service.h"
+#include "crux/components/history_embeddings/content/open_tab_passages.h"
 #endif  // BUILDFLAG(ENABLE_LOCAL_AI)
 
 static_assert(BUILDFLAG(ENABLE_AI_CHAT_TAB_MANAGEMENT_TOOL));

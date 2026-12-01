@@ -5,11 +5,11 @@
 
 #include "base/memory/raw_ptr.h"
 #include "base/test/run_until.h"
-#include "brave/browser/widevine/brave_drm_tab_helper.h"
-#include "brave/browser/widevine/widevine_permission_request.h"
-#include "brave/browser/widevine/widevine_utils.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/permissions/permission_widevine_utils.h"
+#include "crux/browser/widevine/crux_drm_tab_helper.h"
+#include "crux/browser/widevine/widevine_permission_request.h"
+#include "crux/browser/widevine/widevine_utils.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/permissions/permission_widevine_utils.h"
 #include "chrome/browser/download/download_permission_request.h"
 #include "chrome/test/base/chrome_render_view_host_test_harness.h"
 #include "chrome/test/base/testing_browser_process.h"
@@ -52,14 +52,14 @@ class WidevinePermissionAndroidTest : public ChromeRenderViewHostTestHarness {
 
   void SimulateNavigation() {
     content::MockNavigationHandle test_handle(web_contents());
-    brave_drm_tab_helper()->DidStartNavigation(&test_handle);
+    crux_drm_tab_helper()->DidStartNavigation(&test_handle);
   }
 
-  // BraveDrmTabHelper::OnWidevineKeySystemAccessRequest() can only resolve the
+  // CruxDrmTabHelper::OnWidevineKeySystemAccessRequest() can only resolve the
   // requesting frame while a mojo message is being dispatched, so tests that
   // don't go through the renderer name the frame explicitly.
   void SimulateWidevineKeySystemAccessRequest() {
-    brave_drm_tab_helper()->OnWidevineKeySystemAccessRequestForFrame(
+    crux_drm_tab_helper()->OnWidevineKeySystemAccessRequestForFrame(
         web_contents()->GetPrimaryMainFrame());
   }
 
@@ -77,7 +77,7 @@ class WidevinePermissionAndroidTest : public ChromeRenderViewHostTestHarness {
 
     ON_CALL(tab_, GetContents())
         .WillByDefault(testing::Return(web_contents_.get()));
-    tab_helper_ = std::make_unique<BraveDrmTabHelper>(tab_);
+    tab_helper_ = std::make_unique<CruxDrmTabHelper>(tab_);
     permissions::PermissionRequestManager::CreateForWebContents(
         web_contents_.get());
     permission_request_manager_ =
@@ -103,29 +103,29 @@ class WidevinePermissionAndroidTest : public ChromeRenderViewHostTestHarness {
   }
   Profile* profile() { return profile_; }
   content::WebContents* web_contents() const { return web_contents_.get(); }
-  BraveDrmTabHelper* brave_drm_tab_helper() const { return tab_helper_.get(); }
+  CruxDrmTabHelper* crux_drm_tab_helper() const { return tab_helper_.get(); }
 
  private:
   std::unique_ptr<TestingProfileManager> profile_manager_;
   raw_ptr<TestingProfile> profile_ = nullptr;
   std::unique_ptr<content::WebContents> web_contents_;
   tabs::MockTabInterface tab_;
-  std::unique_ptr<BraveDrmTabHelper> tab_helper_;
+  std::unique_ptr<CruxDrmTabHelper> tab_helper_;
   raw_ptr<permissions::PermissionRequestManager> permission_request_manager_ =
       nullptr;
   std::unique_ptr<permissions::MockPermissionPromptFactory> prompt_factory_;
 };
 
-TEST_F(WidevinePermissionAndroidTest, BraveDrmTabHelperTest) {
+TEST_F(WidevinePermissionAndroidTest, CruxDrmTabHelperTest) {
   SanityCheck();
 
-  EXPECT_FALSE(brave_drm_tab_helper()->ShouldShowWidevineOptIn());
+  EXPECT_FALSE(crux_drm_tab_helper()->ShouldShowWidevineOptIn());
 
   SimulateWidevineKeySystemAccessRequest();
   // PermissionRequestManager shows the prompt from a posted task.
   ASSERT_TRUE(
       base::test::RunUntil([&]() { return prompt_factory()->is_visible(); }));
-  EXPECT_TRUE(brave_drm_tab_helper()->ShouldShowWidevineOptIn());
+  EXPECT_TRUE(crux_drm_tab_helper()->ShouldShowWidevineOptIn());
 
   EXPECT_EQ(prompt_factory()->show_count(), 1);
   EXPECT_TRUE(
@@ -133,13 +133,13 @@ TEST_F(WidevinePermissionAndroidTest, BraveDrmTabHelperTest) {
 
   // After navigation
   SimulateNavigation();
-  EXPECT_FALSE(brave_drm_tab_helper()->ShouldShowWidevineOptIn());
+  EXPECT_FALSE(crux_drm_tab_helper()->ShouldShowWidevineOptIn());
   SimulateWidevineKeySystemAccessRequest();
-  EXPECT_TRUE(brave_drm_tab_helper()->ShouldShowWidevineOptIn());
+  EXPECT_TRUE(crux_drm_tab_helper()->ShouldShowWidevineOptIn());
 
   // Dont ask again
   profile()->GetPrefs()->SetBoolean(kAskEnableWidvine, false);
-  EXPECT_FALSE(brave_drm_tab_helper()->ShouldShowWidevineOptIn());
+  EXPECT_FALSE(crux_drm_tab_helper()->ShouldShowWidevineOptIn());
 }
 
 TEST_F(WidevinePermissionAndroidTest, WidevineUtilsTest) {

@@ -5,7 +5,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 """Uploads a `cr<N>` branch's own commits to Gerrit as a relation chain of CLs.
 
-Run after autolift has published `cr<N>` to GitHub and brave-core has been
+Run after autolift has published `cr<N>` to GitHub and crux-core has been
 mirrored into Gerrit, in the checkout the lift ran in. The chain is
 `<start>..<head>`, the branch's own commits, `<start>` being where brockit finds
 they start; what is below it is the base, `master` or `cr<N-1>`, which Gerrit

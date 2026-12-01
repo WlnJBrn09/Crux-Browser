@@ -3,7 +3,7 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""A very small recipe engine for Brave.
+"""A very small recipe engine for Crux.
 
 Loads a recipe, resolves its `DEPS` (recursively, with caching and cycle
 detection), instantiates each recipe module's `RecipeApi`, wires dependencies
@@ -15,7 +15,7 @@ Run a recipe directly (recipe names are `/`-separated paths under recipes/).
 
     python3 engine.py toolchains/rust/package_rust \\
         --properties '{"chromium_ref": "refs/tags/151.0.7917.1",
-                       "brave_subrevision": 1}'
+                       "crux_subrevision": 1}'
 
 `--properties-file` reads the properties from a file instead. `--output`
 writes the final build (status, summary and output properties), and
@@ -63,8 +63,8 @@ RECIPES_PKG = 'recipes'
 # then `TEMP`; Chromium on Mac reads `MAC_CHROMIUM_TMPDIR`.
 TEMP_DIR_ENV_VARS = ('MAC_CHROMIUM_TMPDIR', 'TEMP', 'TEMPDIR', 'TMP', 'TMPDIR')
 
-# Set for every step, so Brave's build tooling can tell a recipe from other CI.
-RECIPES_ENGINE_ENV_VAR = 'BRAVE_RECIPES_ENGINE'
+# Set for every step, so Crux's build tooling can tell a recipe from other CI.
+RECIPES_ENGINE_ENV_VAR = 'CRUX_RECIPES_ENGINE'
 
 
 def _ensure_on_sys_path() -> None:
@@ -82,7 +82,7 @@ def _ensure_protos() -> None:
     """Compile the repo's `.proto` files and make the `PB` package importable.
 
     Recipes import their typed `PROPERTIES`/`ENV_PROPERTIES` messages from `PB`
-    (e.g. `from PB.recipes.brave... import InputProperties`), so this must run
+    (e.g. `from PB.recipes.crux... import InputProperties`), so this must run
     before any recipe is imported. Idempotent: the compile is a no-op fast path
     when nothing changed, and `PB` is added to `sys.path` exactly once.
     """
@@ -724,7 +724,7 @@ def main(argv: list[str] | None = None) -> int:
         runner = importlib.import_module('recipe_test_runner')
         return runner.main(argv[1:])
 
-    parser = argparse.ArgumentParser(description='Run a Brave recipe.')
+    parser = argparse.ArgumentParser(description='Run a Crux recipe.')
     parser.add_argument(
         'recipe',
         help='Recipe name under recipes/ (e.g. toolchains/rust/package_rust)',

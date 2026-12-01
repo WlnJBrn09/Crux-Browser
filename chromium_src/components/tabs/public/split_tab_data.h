@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_TABS_PUBLIC_SPLIT_TAB_DATA_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_TABS_PUBLIC_SPLIT_TAB_DATA_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_TABS_PUBLIC_SPLIT_TAB_DATA_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_TABS_PUBLIC_SPLIT_TAB_DATA_H_
 
 #define ListTabs(...)            \
   ListTabs(__VA_ARGS__) const;   \
@@ -24,4 +24,4 @@
 #include <components/tabs/public/split_tab_data.h>  // IWYU pragma: export
 
 #undef ListTabs
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_TABS_PUBLIC_SPLIT_TAB_DATA_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_TABS_PUBLIC_SPLIT_TAB_DATA_H_

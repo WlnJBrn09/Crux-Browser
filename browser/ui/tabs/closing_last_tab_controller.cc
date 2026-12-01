@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/tabs/public/closing_last_tab_controller.h"
+#include "crux/browser/ui/tabs/public/closing_last_tab_controller.h"
 
 #include <optional>
 
 #include "base/functional/bind.h"
 #include "base/task/sequenced_task_runner.h"
 #include "base/types/to_address.h"
-#include "brave/browser/ui/sidebar/sidebar_utils.h"
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
+#include "crux/browser/ui/sidebar/sidebar_utils.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_tabstrip.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
@@ -69,7 +69,7 @@ void ClosingLastTabController::OnTabStripModelChanged(
   // A window whose tabs all went to another window has nothing to replace, so
   // it closes despite the pref.
   if (!browser_->GetProfile()->GetPrefs()->GetBoolean(
-          brave_tabs::kEnableClosingLastTab) &&
+          crux_tabs::kEnableClosingLastTab) &&
       tab_strip_model->empty() && WasTabMovedToOtherWindow(change)) {
     ignore_enable_closing_last_tab_pref_ = true;
   }
@@ -87,7 +87,7 @@ void ClosingLastTabController::OnTabStripModelChanged(
 
 bool ClosingLastTabController::ShouldCloseWindowWhenTabStripEmpty() const {
   return browser_->GetProfile()->GetPrefs()->GetBoolean(
-             brave_tabs::kEnableClosingLastTab) ||
+             crux_tabs::kEnableClosingLastTab) ||
          browser_->GetType() != BrowserWindowInterface::Type::TYPE_NORMAL ||
          ignore_enable_closing_last_tab_pref_;
 }

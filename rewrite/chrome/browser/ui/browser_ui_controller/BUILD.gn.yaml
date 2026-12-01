@@ -5,10 +5,10 @@
 
 substitutions:
   - description: |-
-      The chromium_src override of browser_ui_controller.cc includes Brave
+      The chromium_src override of browser_ui_controller.cc includes Crux
       sidebar headers, which pull in generated buildflags. Depend on
-      //brave/browser/ui/sidebar so those headers exist at compile time.
+      //crux/browser/ui/sidebar so those headers exist at compile time.
     insert_into_list:
       target: impl
       list_name: deps
-      values: //brave/browser/ui/sidebar
+      values: //crux/browser/ui/sidebar

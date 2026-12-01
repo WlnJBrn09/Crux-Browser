@@ -15,7 +15,7 @@ substitutions:
       class_name: OpaqueBrowserFrameView
       method_name: UpdateCaptionButtonPlaceholderContainerBackground
 
-  - description: 'Friend BraveOpaqueBrowserFrameView'
+  - description: 'Friend CruxOpaqueBrowserFrameView'
     add_friend:
       class_name: OpaqueBrowserFrameView
-      friend_type: class BraveOpaqueBrowserFrameView
+      friend_type: class CruxOpaqueBrowserFrameView

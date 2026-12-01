@@ -3,21 +3,21 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_SERVICES_BAT_ADS_BAT_ADS_IMPL_H_
-#define BRAVE_COMPONENTS_SERVICES_BAT_ADS_BAT_ADS_IMPL_H_
+#ifndef CRUX_COMPONENTS_SERVICES_BAT_ADS_BAT_ADS_IMPL_H_
+#define CRUX_COMPONENTS_SERVICES_BAT_ADS_BAT_ADS_IMPL_H_
 
 #include <memory>
 #include <optional>
 #include <string>
 
 #include "base/task/sequenced_task_runner.h"
-#include "brave/components/brave_ads/core/mojom/brave_ads.mojom-forward.h"
-#include "brave/components/services/bat_ads/public/interfaces/bat_ads.mojom.h"
+#include "crux/components/crux_ads/core/mojom/crux_ads.mojom-forward.h"
+#include "crux/components/services/bat_ads/public/interfaces/bat_ads.mojom.h"
 
-namespace brave_ads {
+namespace crux_ads {
 class Ads;
 struct NewTabPageAdInfo;
-}  // namespace brave_ads
+}  // namespace crux_ads
 
 namespace bat_ads {
 
@@ -40,15 +40,15 @@ class BatAdsImpl final : public mojom::BatAds {
   void AddBatAdsObserver(mojo::PendingRemote<mojom::BatAdsObserver>
                              bat_ads_observer_pending_remote) override;
 
-  void SetSysInfo(brave_ads::mojom::SysInfoPtr mojom_sys_info) override;
+  void SetSysInfo(crux_ads::mojom::SysInfoPtr mojom_sys_info) override;
   void SetBuildChannel(
-      brave_ads::mojom::BuildChannelInfoPtr mojom_build_channel) override;
-  void SetCommandLineSwitches(brave_ads::mojom::CommandLineSwitchesPtr
+      crux_ads::mojom::BuildChannelInfoPtr mojom_build_channel) override;
+  void SetCommandLineSwitches(crux_ads::mojom::CommandLineSwitchesPtr
                                   mojom_command_line_switches) override;
   void SetContentSettings(
-      brave_ads::mojom::ContentSettingsPtr mojom_content_settings) override;
+      crux_ads::mojom::ContentSettingsPtr mojom_content_settings) override;
 
-  void Initialize(brave_ads::mojom::WalletInfoPtr mojom_wallet,
+  void Initialize(crux_ads::mojom::WalletInfoPtr mojom_wallet,
                   InitializeCallback callback) override;
   void Shutdown(ShutdownCallback callback) override;
 
@@ -71,48 +71,48 @@ class BatAdsImpl final : public mojom::BatAds {
   void TriggerNewTabPageAdEvent(
       const std::string& placement_id,
       const std::string& creative_instance_id,
-      brave_ads::mojom::NewTabPageAdMetricType mojom_ad_metric_type,
-      brave_ads::mojom::NewTabPageAdEventType mojom_ad_event_type,
+      crux_ads::mojom::NewTabPageAdMetricType mojom_ad_metric_type,
+      crux_ads::mojom::NewTabPageAdEventType mojom_ad_event_type,
       TriggerNewTabPageAdEventCallback callback) override;
 
   void MaybeGetNotificationAd(const std::string& placement_id,
                               MaybeGetNotificationAdCallback callback) override;
   void TriggerNotificationAdEvent(
       const std::string& placement_id,
-      brave_ads::mojom::NotificationAdEventType mojom_ad_event_type,
+      crux_ads::mojom::NotificationAdEventType mojom_ad_event_type,
       TriggerNotificationAdEventCallback callback) override;
 
   void MaybeGetSearchResultAd(const std::string& placement_id,
                               MaybeGetSearchResultAdCallback callback) override;
   void TriggerSearchResultAdEvent(
-      brave_ads::mojom::CreativeSearchResultAdInfoPtr mojom_creative_ad,
-      brave_ads::mojom::SearchResultAdEventType mojom_ad_event_type,
+      crux_ads::mojom::CreativeSearchResultAdInfoPtr mojom_creative_ad,
+      crux_ads::mojom::SearchResultAdEventType mojom_ad_event_type,
       TriggerSearchResultAdEventCallback callback) override;
 
   void PurgeOrphanedAdEventsForType(
-      brave_ads::mojom::AdType mojom_ad_type,
+      crux_ads::mojom::AdType mojom_ad_type,
       PurgeOrphanedAdEventsForTypeCallback callback) override;
 
   void GetAdHistory(base::Time from_time,
                     base::Time to_time,
                     GetAdHistoryCallback callback) override;
 
-  void ToggleLikeAd(brave_ads::mojom::ReactionInfoPtr reaction,
+  void ToggleLikeAd(crux_ads::mojom::ReactionInfoPtr reaction,
                     ToggleLikeAdCallback callback) override;
-  void ToggleDislikeAd(brave_ads::mojom::ReactionInfoPtr reaction,
+  void ToggleDislikeAd(crux_ads::mojom::ReactionInfoPtr reaction,
                        ToggleDislikeAdCallback callback) override;
-  void ToggleLikeSegment(brave_ads::mojom::ReactionInfoPtr reaction,
+  void ToggleLikeSegment(crux_ads::mojom::ReactionInfoPtr reaction,
                          ToggleLikeSegmentCallback callback) override;
-  void ToggleDislikeSegment(brave_ads::mojom::ReactionInfoPtr reaction,
+  void ToggleDislikeSegment(crux_ads::mojom::ReactionInfoPtr reaction,
                             ToggleDislikeSegmentCallback callback) override;
-  void ToggleSaveAd(brave_ads::mojom::ReactionInfoPtr reaction,
+  void ToggleSaveAd(crux_ads::mojom::ReactionInfoPtr reaction,
                     ToggleSaveAdCallback callback) override;
   void ToggleMarkAdAsInappropriate(
-      brave_ads::mojom::ReactionInfoPtr reaction,
+      crux_ads::mojom::ReactionInfoPtr reaction,
       ToggleMarkAdAsInappropriateCallback callback) override;
 
  private:
-  brave_ads::Ads* GetAds();
+  crux_ads::Ads* GetAds();
 
   class AdsInstance;
   std::unique_ptr<AdsInstance, base::OnTaskRunnerDeleter> ads_instance_;
@@ -120,4 +120,4 @@ class BatAdsImpl final : public mojom::BatAds {
 
 }  // namespace bat_ads
 
-#endif  // BRAVE_COMPONENTS_SERVICES_BAT_ADS_BAT_ADS_IMPL_H_
+#endif  // CRUX_COMPONENTS_SERVICES_BAT_ADS_BAT_ADS_IMPL_H_

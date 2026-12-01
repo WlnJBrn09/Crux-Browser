@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ntp_background_images/browser/wallpapers/ntp_new_tab_takeover_wallpaper_provider.h"
+#include "crux/components/ntp_background_images/browser/wallpapers/ntp_new_tab_takeover_wallpaper_provider.h"
 
 #include <memory>
 
@@ -11,13 +11,13 @@
 #include "base/test/gmock_callback_support.h"
 #include "base/test/task_environment.h"
 #include "base/test/test_future.h"
-#include "brave/components/brave_ads/core/browser/service/test/ads_service_mock.h"
-#include "brave/components/brave_ads/core/public/prefs/pref_names.h"
-#include "brave/components/brave_ads/core/public/prefs/pref_registry.h"
-#include "brave/components/ntp_background_images/browser/test/fake_ntp_background_images_service.h"
-#include "brave/components/ntp_background_images/browser/view_counter_model.h"
-#include "brave/components/ntp_background_images/common/pref_names.h"
-#include "brave/components/ntp_background_images/common/view_counter_pref_registry.h"
+#include "crux/components/crux_ads/core/browser/service/test/ads_service_mock.h"
+#include "crux/components/crux_ads/core/public/prefs/pref_names.h"
+#include "crux/components/crux_ads/core/public/prefs/pref_registry.h"
+#include "crux/components/ntp_background_images/browser/test/fake_ntp_background_images_service.h"
+#include "crux/components/ntp_background_images/browser/view_counter_model.h"
+#include "crux/components/ntp_background_images/common/pref_names.h"
+#include "crux/components/ntp_background_images/common/view_counter_pref_registry.h"
 #include "components/content_settings/core/browser/host_content_settings_map.h"
 #include "components/sync_preferences/testing_pref_service_syncable.h"
 #include "testing/gmock/include/gmock/gmock.h"
@@ -73,9 +73,9 @@ constexpr char kSponsoredImageCampaignsJson[] = R"(
 
 // Only used by the DUMP_WILL_BE_NOTREACHED()-guarded test below.
 #if defined(OFFICIAL_BUILD) && !DCHECK_IS_ON()
-brave_ads::mojom::NewTabPageAdInfoPtr BuildNewTabPageAd() {
-  brave_ads::mojom::NewTabPageAdInfoPtr ad =
-      brave_ads::mojom::NewTabPageAdInfo::New();
+crux_ads::mojom::NewTabPageAdInfoPtr BuildNewTabPageAd() {
+  crux_ads::mojom::NewTabPageAdInfoPtr ad =
+      crux_ads::mojom::NewTabPageAdInfo::New();
   ad->creative_instance_id = kCreativeInstanceId;
   ad->creative_set_id = "6690ad47-d0af-4dbb-a2dd-c7a678b2b83b";
   ad->campaign_id = "fb7ee174-5430-4fb9-8e97-29bf14e8d828";
@@ -93,7 +93,7 @@ class NTPNewTabTakeoverWallpaperProviderTest : public testing::Test {
   NTPNewTabTakeoverWallpaperProviderTest() = default;
 
   void SetUp() override {
-    brave_ads::RegisterProfilePrefs(prefs_.registry());
+    crux_ads::RegisterProfilePrefs(prefs_.registry());
     RegisterProfilePrefs(prefs_.registry());
     HostContentSettingsMap::RegisterProfilePrefs(prefs_.registry());
 
@@ -124,7 +124,7 @@ class NTPNewTabTakeoverWallpaperProviderTest : public testing::Test {
   void MakeEligible() {
     background_images_service_->OnGetSponsoredComponentJsonData(
         kSponsoredImageCampaignsJson);
-    prefs_.SetBoolean(brave_ads::prefs::kSponsoredEnabled, true);
+    prefs_.SetBoolean(crux_ads::prefs::kSponsoredEnabled, true);
     prefs_.SetBoolean(prefs::kNewTabPageShowBackgroundImage, true);
     view_counter_model_->SetCampaignsTotalNewTabTakeoverCreativeCount({1});
     view_counter_model_->RegisterPageView();
@@ -136,7 +136,7 @@ class NTPNewTabTakeoverWallpaperProviderTest : public testing::Test {
   scoped_refptr<HostContentSettingsMap> host_content_settings_map_;
   std::unique_ptr<FakeNTPBackgroundImagesService> background_images_service_;
   std::unique_ptr<ViewCounterModel> view_counter_model_;
-  brave_ads::AdsServiceMock ads_service_mock_;
+  crux_ads::AdsServiceMock ads_service_mock_;
 };
 
 TEST_F(NTPNewTabTakeoverWallpaperProviderTest,
@@ -149,7 +149,7 @@ TEST_F(NTPNewTabTakeoverWallpaperProviderTest,
 TEST_F(NTPNewTabTakeoverWallpaperProviderTest, NotEligibleWhenOptedOut) {
   background_images_service_->OnGetSponsoredComponentJsonData(
       kSponsoredImageCampaignsJson);
-  prefs_.SetBoolean(brave_ads::prefs::kSponsoredEnabled, false);
+  prefs_.SetBoolean(crux_ads::prefs::kSponsoredEnabled, false);
   auto wallpaper_provider = CreateWallpaperProvider();
 
   EXPECT_FALSE(wallpaper_provider->IsEligible());
@@ -159,7 +159,7 @@ TEST_F(NTPNewTabTakeoverWallpaperProviderTest,
        NotEligibleWhenBackgroundImagesOptedOut) {
   background_images_service_->OnGetSponsoredComponentJsonData(
       kSponsoredImageCampaignsJson);
-  prefs_.SetBoolean(brave_ads::prefs::kSponsoredEnabled, true);
+  prefs_.SetBoolean(crux_ads::prefs::kSponsoredEnabled, true);
   prefs_.SetBoolean(prefs::kNewTabPageShowBackgroundImage, false);
   auto wallpaper_provider = CreateWallpaperProvider();
 
@@ -177,7 +177,7 @@ TEST_F(NTPNewTabTakeoverWallpaperProviderTest,
        NotEligibleForUnsupportedLocale) {
   background_images_service_->OnGetSponsoredComponentJsonData(
       kSponsoredImageCampaignsJson);
-  prefs_.SetBoolean(brave_ads::prefs::kSponsoredEnabled, true);
+  prefs_.SetBoolean(crux_ads::prefs::kSponsoredEnabled, true);
   prefs_.SetBoolean(prefs::kNewTabPageShowBackgroundImage, true);
   auto wallpaper_provider =
       CreateWallpaperProvider(/*is_supported_locale=*/false);
@@ -200,7 +200,7 @@ TEST_F(NTPNewTabTakeoverWallpaperProviderTest,
        NoWallpaperOrAdRequestWhenOptedOut) {
   background_images_service_->OnGetSponsoredComponentJsonData(
       kSponsoredImageCampaignsJson);
-  prefs_.SetBoolean(brave_ads::prefs::kSponsoredEnabled, false);
+  prefs_.SetBoolean(crux_ads::prefs::kSponsoredEnabled, false);
   auto wallpaper_provider = CreateWallpaperProvider();
 
   EXPECT_CALL(ads_service_mock_, MaybeServeNewTabPageAd).Times(0);

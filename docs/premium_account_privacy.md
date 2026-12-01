@@ -1,6 +1,6 @@
 # Privacy-Preserving Subscription Credentials
 
-Brave's premium services (VPN, Leo, Search Premium, etc.) use a blind token
+Crux's premium services (VPN, Leo, Search Premium, etc.) use a blind token
 protocol based on [Privacy Pass](https://privacypass.github.io/) to decouple
 **payment identity** from **service usage**. When you use a premium feature, the
 service verifies you have a valid subscription without learning who you are.
@@ -140,7 +140,7 @@ right credential for the current time period and track usage.
 
 | Party                                            | Knows                                                                 | Does not know                                                                    |
 | ------------------------------------------------ | --------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| **Payment provider** (Stripe, Apple, Google)     | Your payment identity and that you purchased a Brave subscription     | Which credentials you use or when you use services                               |
+| **Payment provider** (Stripe, Apple, Google)     | Your payment identity and that you purchased a Crux subscription     | Which credentials you use or when you use services                               |
 | **Subscription service** (payment.bsg.brave.com) | Your account, order, and that blinded tokens were requested           | The original token values; cannot link signing requests to presented credentials |
 | **Premium service** (Leo, VPN, Search, etc.)     | That a valid credential was presented                                 | Who presented it -- no account or payment info is included                       |
 | **CBR** (blind signer)                           | That it signed some blinded tokens and that some tokens were redeemed | Cannot link signing to redemption due to the blinding step                       |
@@ -154,4 +154,4 @@ right credential for the current time period and track usage.
 | Credential presentation    | `components/skus/browser/rs/lib/src/sdk/credentials/present.rs`            |
 | Data models                | `components/skus/browser/rs/lib/src/models.rs`                             |
 | SKUs C++ service           | `components/skus/browser/skus_service_impl.cc`                             |
-| VPN credential integration | `components/brave_vpn/browser/connection/brave_vpn_region_data_manager.cc` |
+| VPN credential integration | `components/crux_vpn/browser/connection/crux_vpn_region_data_manager.cc` |

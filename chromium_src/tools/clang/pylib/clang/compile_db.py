@@ -38,7 +38,7 @@ def _FilterFlags(original_function, command, additional_filtered_flags):
     flags = original_function(command, additional_filtered_flags)
     flags_to_restore = [
         ' -Xclang -fexperimental-max-bitint-width=256',
-        ' -Xclang -iquote../../brave/chromium_src',
+        ' -Xclang -iquote../../crux/chromium_src',
     ]
 
     for flag_to_restore in flags_to_restore:
@@ -52,17 +52,17 @@ def _ProcessEntry(original_function, entry, filtered_args, target_os):
     entry = original_function(entry, filtered_args, target_os)
 
     entry_file = entry['file']
-    brave_chromium_src_file = re.sub(
-        r'^(\.\./\.\./|gen/)', '../../brave/chromium_src/', entry_file
+    crux_chromium_src_file = re.sub(
+        r'^(\.\./\.\./|gen/)', '../../crux/chromium_src/', entry_file
     )
-    if brave_chromium_src_file != entry_file:
-        abs_brave_chromium_src_file = os.path.join(
-            entry['directory'], brave_chromium_src_file
+    if crux_chromium_src_file != entry_file:
+        abs_crux_chromium_src_file = os.path.join(
+            entry['directory'], crux_chromium_src_file
         )
-        if os.path.exists(abs_brave_chromium_src_file):
+        if os.path.exists(abs_crux_chromium_src_file):
             entry['command'] = entry['command'].replace(
-                entry_file, brave_chromium_src_file
+                entry_file, crux_chromium_src_file
             )
-            entry['file'] = brave_chromium_src_file
+            entry['file'] = crux_chromium_src_file
 
     return entry

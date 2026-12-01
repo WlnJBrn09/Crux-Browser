@@ -1,12 +1,12 @@
 diff --git a/content/browser/speech/speech_recognition_manager_impl.cc b/content/browser/speech/speech_recognition_manager_impl.cc
-index ceecca8afdd3a69529d7c32a3f4d43373ffd06a5..98aac20e6f014740705bac4bf96d3ccfc83fef60 100644
+index ceecca8afdd3a69529d7c32a3f4d43373ffd06a5..2eaa4d861fcd9eca1fb1b815665daa7171ff6be5 100644
 --- a/content/browser/speech/speech_recognition_manager_impl.cc
 +++ b/content/browser/speech/speech_recognition_manager_impl.cc
 @@ -344,6 +344,9 @@ int SpeechRecognitionManagerImpl::GetSessionTrackerCountForTesting(  // IN-TEST
  // static
  bool SpeechRecognitionManagerImpl::IsOptimizationGuideSpeechModel(
      const SpeechRecognitionSessionConfig& config) {
-+  if (IsBraveOnDeviceSpeechRecognitionEnabled()) {
++  if (IsCruxOnDeviceSpeechRecognitionEnabled()) {
 +    return true;
 +  }
    const bool use_gemini_nano =
@@ -17,7 +17,7 @@ index ceecca8afdd3a69529d7c32a3f4d43373ffd06a5..98aac20e6f014740705bac4bf96d3ccf
        base::FeatureList::IsEnabled(media::kOnDeviceWebSpeechSmallExpertModel) &&
        config.quality == media::mojom::SpeechRecognitionQuality::kDictation;
 -  const bool uses_optimization_guide_model = use_gemini_nano || use_tinygemma;
-+  const bool uses_optimization_guide_model = IsBraveOnDeviceSpeechRecognitionEnabled() || use_gemini_nano || use_tinygemma;
++  const bool uses_optimization_guide_model = IsCruxOnDeviceSpeechRecognitionEnabled() || use_gemini_nano || use_tinygemma;
    if (UseOnDeviceSpeechRecognition(config) &&
        audio_forwarder_config.has_value() && !uses_optimization_guide_model) {
      CHECK_GT(audio_forwarder_config.value().channel_count, 0);

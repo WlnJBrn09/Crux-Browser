@@ -5,6 +5,6 @@
 
 substitutions:
   - description: |
-      Load Brave's personalization options, which this page hosts.
+      Load Crux's personalization options, which this page hosts.
     add_import:
       entry: import './personalization_options.js';

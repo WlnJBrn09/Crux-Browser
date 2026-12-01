@@ -3,13 +3,13 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/variations/command_line_utils.h"
+#include "crux/components/variations/command_line_utils.h"
 
 #include <string>
 
 #include "base/command_line.h"
-#include "brave/components/variations/buildflags.h"
-#include "brave/components/variations/switches.h"
+#include "crux/components/variations/buildflags.h"
+#include "crux/components/variations/switches.h"
 #include "components/variations/variations_switches.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
@@ -17,14 +17,14 @@ namespace variations {
 
 TEST(VariationsCommandLineUtils, DefaultVariationsServerUrl) {
   base::CommandLine command_line(base::CommandLine::NO_PROGRAM);
-  AppendBraveCommandLineOptions(command_line);
+  AppendCruxCommandLineOptions(command_line);
 
   EXPECT_EQ(command_line.GetSwitchValueASCII(
                 variations::switches::kVariationsServerURL),
-            BUILDFLAG(BRAVE_VARIATIONS_SERVER_URL));
+            BUILDFLAG(CRUX_VARIATIONS_SERVER_URL));
   EXPECT_EQ(command_line.GetSwitchValueASCII(
                 variations::switches::kVariationsInsecureServerURL),
-            BUILDFLAG(BRAVE_VARIATIONS_SERVER_URL));
+            BUILDFLAG(CRUX_VARIATIONS_SERVER_URL));
   EXPECT_FALSE(command_line.HasSwitch(
       variations::switches::kAcceptEmptySeedSignatureForTesting));
   EXPECT_FALSE(command_line.HasSwitch(
@@ -40,7 +40,7 @@ TEST(VariationsCommandLineUtils, OverrideVariationsServerUrl) {
   command_line.AppendSwitchASCII(
       variations::switches::kVariationsInsecureServerURL,
       override_insecure_variations_url);
-  AppendBraveCommandLineOptions(command_line);
+  AppendCruxCommandLineOptions(command_line);
 
   EXPECT_EQ(override_variations_url,
             command_line.GetSwitchValueASCII(
@@ -53,7 +53,7 @@ TEST(VariationsCommandLineUtils, OverrideVariationsServerUrl) {
 TEST(VariationsCommandLineUtils, SetVariationsPrParameter) {
   base::CommandLine command_line(base::CommandLine::NO_PROGRAM);
   command_line.AppendSwitchASCII(variations::switches::kVariationsPR, "1234");
-  AppendBraveCommandLineOptions(command_line);
+  AppendCruxCommandLineOptions(command_line);
 
   EXPECT_EQ(command_line.GetSwitchValueASCII(
                 variations::switches::kVariationsServerURL),

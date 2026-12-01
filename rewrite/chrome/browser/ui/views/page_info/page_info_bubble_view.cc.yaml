@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |-
-      Instantiate `BravePageInfoBubbleView` rather than `PageInfoBubbleView`
+      Instantiate `CruxPageInfoBubbleView` rather than `PageInfoBubbleView`
     regex:
       pattern: 'new PageInfoBubbleView('
-      replace: 'new BravePageInfoBubbleView('
+      replace: 'new CruxPageInfoBubbleView('

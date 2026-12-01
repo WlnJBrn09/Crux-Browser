@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_TEST_BASE_CHROME_TEST_SUITE_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_TEST_BASE_CHROME_TEST_SUITE_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_TEST_BASE_CHROME_TEST_SUITE_H_
+#define CRUX_CHROMIUM_SRC_CHROME_TEST_BASE_CHROME_TEST_SUITE_H_
 
-#include "brave/components/brave_shields/core/browser/brave_shields_test_utils.h"
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_test_utils.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-#include "brave/browser/brave_wallet/brave_wallet_service_delegate_base.h"
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+#include "crux/browser/crux_wallet/crux_wallet_service_delegate_base.h"
 #endif
 
 #define ChromeTestSuite ChromeTestSuite_ChromiumImpl
@@ -27,16 +27,16 @@ class ChromeTestSuite : public ChromeTestSuite_ChromiumImpl {
   void Initialize() override;
 
  private:
-  // Use stable farbling both in Brave and Chromium tests.
-  brave_shields::ScopedStableFarblingTokensForTesting
+  // Use stable farbling both in Crux and Chromium tests.
+  crux_shields::ScopedStableFarblingTokensForTesting
       scoped_stable_farbling_tokens_{1, base::Token()};
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
   // We don't want to lock wallet by timeout in tests. It may cause intermittent
   // CI failures.
   base::AutoReset<bool> scoped_disable_wallet_autolock_{
-      brave_wallet::BraveWalletServiceDelegateBase::
+      crux_wallet::CruxWalletServiceDelegateBase::
           GetScopedDisableAutolockForTesting()};
 #endif
 };
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_TEST_BASE_CHROME_TEST_SUITE_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_TEST_BASE_CHROME_TEST_SUITE_H_

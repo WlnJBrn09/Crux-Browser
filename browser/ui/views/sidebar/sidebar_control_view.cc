@@ -3,19 +3,19 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/sidebar/sidebar_control_view.h"
+#include "crux/browser/ui/views/sidebar/sidebar_control_view.h"
 
 #include "base/check.h"
-#include "brave/app/brave_command_ids.h"
-#include "brave/browser/ui/color/brave_color_id.h"
-#include "brave/browser/ui/sidebar/sidebar_controller.h"
-#include "brave/browser/ui/sidebar/sidebar_service_factory.h"
-#include "brave/browser/ui/sidebar/sidebar_utils.h"
-#include "brave/browser/ui/views/sidebar/sidebar_item_add_button.h"
-#include "brave/browser/ui/views/sidebar/sidebar_items_scroll_view.h"
-#include "brave/components/sidebar/browser/sidebar_service.h"
-#include "brave/components/vector_icons/vector_icons.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/browser/ui/sidebar/sidebar_controller.h"
+#include "crux/browser/ui/sidebar/sidebar_service_factory.h"
+#include "crux/browser/ui/sidebar/sidebar_utils.h"
+#include "crux/browser/ui/views/sidebar/sidebar_item_add_button.h"
+#include "crux/browser/ui/views/sidebar/sidebar_items_scroll_view.h"
+#include "crux/components/sidebar/browser/sidebar_service.h"
+#include "crux/components/vector_icons/vector_icons.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_command_controller.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_features.h"
@@ -192,7 +192,7 @@ void SidebarControlView::OnButtonPressed(views::View* view) {
   if (view == sidebar_settings_view_) {
     ShowSingletonTabOverwritingNTP(
         browser_,
-        GURL("brave://settings?search=" +
+        GURL("crux://settings?search=" +
              l10n_util::GetStringUTF8(
                  IDS_SETTINGS_APPEARNCE_SETTINGS_SIDEBAR_PART_TITLE)));
   }

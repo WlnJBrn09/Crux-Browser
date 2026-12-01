@@ -8,7 +8,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from PB.recipe_modules.brave.step.tests.output_properties import (
+from PB.recipe_modules.crux.step.tests.output_properties import (
     Artefact,
     InputProperties,
 )

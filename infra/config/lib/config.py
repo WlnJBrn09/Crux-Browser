@@ -8,7 +8,7 @@
 # Copyright 2015 The LUCI Authors
 # Use of this source code is governed under the Apache License, Version 2.0
 # that can be found in the LICENSE file.
-"""Host for `brave/infra/config`'s named, composable GN-arg configs.
+"""Host for `crux/infra/config`'s named, composable GN-arg configs.
 
 A config is a node with `args` (GN arg values), `configs` (names of other
 configs it includes) and `args_file` (one `.gni` it imports). `resolve()`
@@ -27,13 +27,13 @@ Example:
         name = "asan",
         configs = ["linux", "x64"],
         args = {"is_asan": True, "is_lsan": True},
-        secrets = {"brave_services_key": "BRAVE_SERVICES_KEY"},
+        secrets = {"crux_services_key": "CRUX_SERVICES_KEY"},
     )
 
     gn_args.resolve("asan")
     # {"gn_args": {"target_os": "linux", "target_cpu": "x64",
     #              "is_asan": True, "is_lsan": True},
-    #  "secrets": {"brave_services_key": "BRAVE_SERVICES_KEY"}}
+    #  "secrets": {"crux_services_key": "CRUX_SERVICES_KEY"}}
 """
 
 from __future__ import annotations
@@ -414,7 +414,7 @@ _host_platform = _Enum(
     MAC='mac',
 )
 
-# The CPUs Brave builds for, by their gclient (and GN) names.
+# The CPUs Crux builds for, by their gclient (and GN) names.
 _GCLIENT_CPUS = (
     'arm',
     'arm64',
@@ -709,7 +709,7 @@ class Binary:
         # The ninja target name, which tests refer to the binary by.
         self.name = name
 
-        # The GN label of the target, e.g. "//brave/test:brave_unit_tests".
+        # The GN label of the target, e.g. "//crux/test:crux_unit_tests".
         self.label = label
 
         # "console_test_launcher", or "windowed_test_launcher" for a binary
@@ -1043,10 +1043,10 @@ class Builder:
         # The name it was registered under; also its `gn_args` node name.
         self.name = name
 
-        # The builder group it belongs to, e.g. "brave.sanitisers".
+        # The builder group it belongs to, e.g. "crux.sanitisers".
         self.builder_group = builder_group
 
-        # The recipe its builds run, e.g. "brave_builder".
+        # The recipe its builds run, e.g. "crux_builder".
         self.recipe = recipe
 
         # How long the pipeline may run before it's killed.

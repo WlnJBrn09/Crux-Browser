@@ -5,10 +5,10 @@
 
 substitutions:
   - description: |-
-      Declare Brave overrides in BrowserViewLayoutDelegateImpl
+      Declare Crux overrides in BrowserViewLayoutDelegateImpl
 
       Implements the methods added to BrowserViewLayoutDelegate for
-      BraveBrowserViewTabbedLayoutImpl (see the matching rewrite for
+      CruxBrowserViewTabbedLayoutImpl (see the matching rewrite for
       browser_view_layout_delegate.h).
     add_to_public:
       class_name: BrowserViewLayoutDelegateImpl
@@ -16,7 +16,7 @@ substitutions:
         bool ShouldShowVerticalTabs() const override;
         bool ShouldShowWindowTitleForVerticalTabs() const override;
         bool IsVerticalTabOnRight() const override;
-        bool ShouldUseBraveWebViewRoundedCornersForContents() const override;
+        bool ShouldUseCruxWebViewRoundedCornersForContents() const override;
         int GetRoundedCornersWebViewMargin() const override;
         bool IsBookmarkBarOnByPref() const override;
         bool IsContentTypeSidePanelVisible() const override;

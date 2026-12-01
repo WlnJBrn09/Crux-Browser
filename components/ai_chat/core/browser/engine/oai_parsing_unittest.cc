@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/engine/oai_parsing.h"
+#include "crux/components/ai_chat/core/browser/engine/oai_parsing.h"
 
 #include <memory>
 #include <string>
@@ -12,13 +12,13 @@
 
 #include "base/test/values_test_util.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer.h"
-#include "brave/components/ai_chat/core/browser/tools/mock_tool.h"
-#include "brave/components/ai_chat/core/browser/tools/tool.h"
-#include "brave/components/ai_chat/core/browser/tools/tool_input_properties.h"
-#include "brave/components/ai_chat/core/common/constants.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/ai_chat/core/common/test_utils.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer.h"
+#include "crux/components/ai_chat/core/browser/tools/mock_tool.h"
+#include "crux/components/ai_chat/core/browser/tools/tool.h"
+#include "crux/components/ai_chat/core/browser/tools/tool_input_properties.h"
+#include "crux/components/ai_chat/core/common/constants.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/common/test_utils.h"
 #include "testing/gmock/include/gmock/gmock.h"
 #include "testing/gtest/include/gtest/gtest.h"
 #include "third_party/abseil-cpp/absl/strings/str_format.h"
@@ -26,7 +26,7 @@
 namespace ai_chat {
 
 constexpr char kDefaultFaviconUrl[] =
-    "chrome-untrusted://resources/brave-icons/globe.svg";
+    "chrome-untrusted://resources/crux-icons/globe.svg";
 
 // Tests for ParseToolCallRequest
 
@@ -374,7 +374,7 @@ TEST(OaiParsingTest, ParseToolCallResult_WebSourcesOutput) {
     "id": "call_search",
     "output_content": [
       {
-        "type": "brave-chat.webSources",
+        "type": "crux-chat.webSources",
         "sources": [
           {
             "title": "Example Site",
@@ -425,7 +425,7 @@ TEST(OaiParsingTest, ParseToolCallResult_MixedOutputContent) {
         "text": "Search results:"
       },
       {
-        "type": "brave-chat.webSources",
+        "type": "crux-chat.webSources",
         "sources": [
           {
             "title": "Result 1",
@@ -530,7 +530,7 @@ TEST(OaiParsingTest, ParseContentBlockFromDict_TextTypeMissingText) {
 
 TEST(OaiParsingTest, ParseContentBlockFromDict_WebSourcesType) {
   constexpr char kBlockJson[] = R"({
-    "type": "brave-chat.webSources",
+    "type": "crux-chat.webSources",
     "sources": [
       {
         "title": "Site 1",
@@ -596,7 +596,7 @@ TEST(OaiParsingTest, ParseContentBlockFromDict_WebSourcesType) {
 TEST(OaiParsingTest, ParseContentBlockFromDict_WebSourcesInvalidFavicon) {
   // Favicon from disallowed host should cause source to be skipped
   constexpr char kBlockJson[] = R"({
-    "type": "brave-chat.webSources",
+    "type": "crux-chat.webSources",
     "sources": [
       {
         "title": "Valid Source",
@@ -632,7 +632,7 @@ TEST(OaiParsingTest, ParseContentBlockFromDict_WebSourcesEmptyFavicon) {
   // Empty favicon string should use the default globe icon,
   // not cause the source to be dropped.
   constexpr char kBlockJson[] = R"({
-    "type": "brave-chat.webSources",
+    "type": "crux-chat.webSources",
     "sources": [
       {
         "title": "Empty Favicon",
@@ -656,7 +656,7 @@ TEST(OaiParsingTest, ParseContentBlockFromDict_WebSourcesEmptyFavicon) {
 
 TEST(OaiParsingTest, ParseContentBlockFromDict_WebSourcesEmptySources) {
   constexpr char kBlockJson[] = R"({
-    "type": "brave-chat.webSources",
+    "type": "crux-chat.webSources",
     "sources": []
   })";
 
@@ -669,7 +669,7 @@ TEST(OaiParsingTest, ParseContentBlockFromDict_WebSourcesEmptySources) {
 
 TEST(OaiParsingTest, ParseContentBlockFromDict_WebSourcesQueryOnly) {
   constexpr char kBlockJson[] = R"({
-    "type": "brave-chat.webSources",
+    "type": "crux-chat.webSources",
     "sources": [],
     "query": "search term"
   })";
@@ -687,7 +687,7 @@ TEST(OaiParsingTest, ParseContentBlockFromDict_WebSourcesQueryOnly) {
 
 TEST(OaiParsingTest, ParseContentBlockFromDict_WebSourcesQueryArray) {
   constexpr char kBlockJson[] = R"({
-    "type": "brave-chat.webSources",
+    "type": "crux-chat.webSources",
     "sources": [],
     "query": ["query one", "query two"]
   })";
@@ -704,7 +704,7 @@ TEST(OaiParsingTest, ParseContentBlockFromDict_WebSourcesQueryArray) {
 
 TEST(OaiParsingTest, ParseContentBlockFromDict_WebSourcesQueryEmptyArray) {
   constexpr char kBlockJson[] = R"({
-    "type": "brave-chat.webSources",
+    "type": "crux-chat.webSources",
     "sources": [
       {
         "title": "Site",
@@ -726,7 +726,7 @@ TEST(OaiParsingTest, ParseContentBlockFromDict_WebSourcesQueryEmptyArray) {
 
 TEST(OaiParsingTest, ParseContentBlockFromDict_WebSourcesQueryArrayMixedTypes) {
   constexpr char kBlockJson[] = R"({
-    "type": "brave-chat.webSources",
+    "type": "crux-chat.webSources",
     "sources": [],
     "query": ["valid query", 123, "", "another query"]
   })";
@@ -746,7 +746,7 @@ TEST(OaiParsingTest,
      ParseContentBlockFromDict_WebSourcesMissingRequiredFields) {
   // Sources missing title or url should be skipped
   constexpr char kBlockJson[] = R"({
-    "type": "brave-chat.webSources",
+    "type": "crux-chat.webSources",
     "sources": [
       {
         "url": "https://notitle.com"
@@ -776,7 +776,7 @@ TEST(OaiParsingTest,
      ParseContentBlockFromDict_WebSourcesSkipsNonDictSourceItems) {
   // Non-dict items in sources list should be skipped
   constexpr char kBlockJson[] = R"({
-    "type": "brave-chat.webSources",
+    "type": "crux-chat.webSources",
     "sources": [
       "invalid string",
       123,
@@ -801,7 +801,7 @@ TEST(OaiParsingTest,
 
 TEST(OaiParsingTest, ParseContentBlockFromDict_WebSourcesInvalidUrl) {
   constexpr char kBlockJson[] = R"({
-    "type": "brave-chat.webSources",
+    "type": "crux-chat.webSources",
     "sources": [
       {
         "title": "Invalid URL",
@@ -825,7 +825,7 @@ TEST(OaiParsingTest, ParseContentBlockFromDict_WebSourcesInvalidUrl) {
 
 TEST(OaiParsingTest, ParseContentBlockFromDict_WebSourcesWithRichResults) {
   constexpr char kBlockJson[] = R"({
-    "type": "brave-chat.webSources",
+    "type": "crux-chat.webSources",
     "sources": [
       {
         "title": "Example Source",
@@ -875,7 +875,7 @@ TEST(OaiParsingTest, ParseContentBlockFromDict_WebSourcesWithRichResults) {
 TEST(OaiParsingTest,
      ParseContentBlockFromDict_WebSourcesWithInvalidRichResultsItems) {
   constexpr char kBlockJson[] = R"({
-    "type": "brave-chat.webSources",
+    "type": "crux-chat.webSources",
     "sources": [
       {"title": "Example", "url": "https://example.com"}
     ],
@@ -900,7 +900,7 @@ TEST(OaiParsingTest,
 
 TEST(OaiParsingTest, ParseContentBlockFromDict_WebSourcesWithEmptyRichResults) {
   constexpr char kBlockJson[] = R"({
-    "type": "brave-chat.webSources",
+    "type": "crux-chat.webSources",
     "sources": [
       {"title": "Example", "url": "https://example.com"}
     ],
@@ -1417,7 +1417,7 @@ TEST(OaiParsingTest, ParseToolCallsFromOAIResponse_ToolRequest) {
             "id": "call_123",
             "type": "function",
             "function": {
-              "name": "brave_web_search",
+              "name": "crux_web_search",
               "arguments": "{\"query\":\"weather today\"}"
             }
           }
@@ -1436,7 +1436,7 @@ TEST(OaiParsingTest, ParseToolCallsFromOAIResponse_ToolRequest) {
 
   auto expected_event =
       mojom::ConversationEntryEvent::NewToolUseEvent(mojom::ToolUseEvent::New(
-          "brave_web_search", "call_123", "{\"query\":\"weather today\"}",
+          "crux_web_search", "call_123", "{\"query\":\"weather today\"}",
           std::nullopt, std::nullopt, nullptr, false));
   EXPECT_MOJOM_EQ(results[0].event, expected_event);
   EXPECT_EQ(results[0].model_key, kChatAutomaticModelKey);
@@ -1468,7 +1468,7 @@ TEST(OaiParsingTest, ParseToolCallsFromOAIResponse_ToolResult) {
               "id": "call_123",
               "output_content": [
                 {
-                  "type": "brave-chat.webSources",
+                  "type": "crux-chat.webSources",
                   "sources": [
                     {
                       "title": "Weather.com",

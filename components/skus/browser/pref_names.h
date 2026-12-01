@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_SKUS_BROWSER_PREF_NAMES_H_
-#define BRAVE_COMPONENTS_SKUS_BROWSER_PREF_NAMES_H_
+#ifndef CRUX_COMPONENTS_SKUS_BROWSER_PREF_NAMES_H_
+#define CRUX_COMPONENTS_SKUS_BROWSER_PREF_NAMES_H_
 
 namespace skus {
 namespace prefs {
@@ -18,4 +18,4 @@ inline constexpr char kSkusStateMigratedToLocalState[] =
 }  // namespace prefs
 }  // namespace skus
 
-#endif  // BRAVE_COMPONENTS_SKUS_BROWSER_PREF_NAMES_H_
+#endif  // CRUX_COMPONENTS_SKUS_BROWSER_PREF_NAMES_H_

@@ -4,7 +4,7 @@
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
 chromium::import! {
-    "//brave/components/speedreader/rust/lib:lib" as speedreader_lib;
+    "//crux/components/speedreader/rust/lib:lib" as speedreader_lib;
 }
 
 use libc::{c_char, c_int, size_t};

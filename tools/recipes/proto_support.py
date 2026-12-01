@@ -8,8 +8,8 @@ Recipes declare typed properties in a sibling `.proto` file and import the
 generated message from the `PB` namespace, e.g.
 
     # recipes/toolchains/rust/package_rust.proto  ->  package
-    # recipes.brave.toolchains.rust.package_rust
-    from PB.recipes.brave.toolchains.rust.package_rust import InputProperties
+    # recipes.crux.toolchains.rust.package_rust
+    from PB.recipes.crux.toolchains.rust.package_rust import InputProperties
 
 Protos the engine itself defines live in `recipe_engine/`, as
 `PB.recipe_engine`.
@@ -49,7 +49,7 @@ PROTOC_VERSION = google.protobuf.__version__.encode('utf-8')
 
 # Namespace name this single repo's protos live under, e.g. a recipe proto at
 # `recipes/foo/bar.proto` compiles to package `recipes.<REPO_NAME>.foo.bar`.
-REPO_NAME = 'brave'
+REPO_NAME = 'crux'
 
 
 class BadProtoDefinitions(Exception):
@@ -125,7 +125,7 @@ class _ProtoInfo:
           * scan_relpath - The fwd-slash-delimited base path we were scanning
             (relative to `RECIPES_ROOT`), e.g. 'recipes/'.
           * dest_namespace - The fwd-slash-delimited path prefix for the
-            destination proto, e.g. 'recipes/brave/'.
+            destination proto, e.g. 'recipes/crux/'.
           * relpath - The fwd-slash-delimited relative path from `RECIPES_ROOT`
             to where we found the proto, e.g. 'recipes/subdir/something.proto'.
         """
@@ -268,7 +268,7 @@ def _check_package(modulebody: str, relpath_base: str) -> str | None:
       * modulebody - The contents of the _pb2.py file.
       * relpath_base - The native-slash-delimited relative path to the
         destination `PB` folder of the generated proto file, minus the '.py'
-        extension, e.g. "recipes/brave/subpath".
+        extension, e.g. "recipes/crux/subpath".
 
     Returns None if there's no error, or an error string otherwise.
     """

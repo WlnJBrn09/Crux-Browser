@@ -4,23 +4,23 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave renderer sources.
+  - description: Add the Crux renderer sources.
     add_literal_to_list:
       target: renderer
       list_name: sources
-      literal: brave_chrome_renderer_sources
-      import: //brave/renderer/sources.gni
+      literal: crux_chrome_renderer_sources
+      import: //crux/renderer/sources.gni
 
-  - description: Add the Brave renderer deps.
+  - description: Add the Crux renderer deps.
     add_literal_to_list:
       target: renderer
       list_name: deps
-      literal: brave_chrome_renderer_deps
-      import: //brave/renderer/sources.gni
+      literal: crux_chrome_renderer_deps
+      import: //crux/renderer/sources.gni
 
-  - description: Add the Brave renderer public_deps.
+  - description: Add the Crux renderer public_deps.
     add_literal_to_list:
       target: renderer
       list_name: public_deps
-      literal: brave_chrome_renderer_public_deps
-      import: //brave/renderer/sources.gni
+      literal: crux_chrome_renderer_public_deps
+      import: //crux/renderer/sources.gni

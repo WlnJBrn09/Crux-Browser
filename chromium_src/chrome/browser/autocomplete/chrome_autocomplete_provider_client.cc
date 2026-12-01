@@ -5,8 +5,8 @@
 
 #include "base/check.h"
 #include "base/strings/utf_string_conversions.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/commander/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/commander/common/buildflags/buildflags.h"
 #include "build/build_config.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
@@ -17,48 +17,48 @@
 #include "ui/base/page_transition_types.h"
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
-#include "brave/browser/ai_chat/ai_chat_service_factory.h"
-#include "brave/components/ai_chat/content/browser/ai_chat_tab_helper.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_metrics.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_service.h"
-#include "brave/components/ai_chat/core/browser/conversation_handler.h"
-#include "brave/components/ai_chat/core/common/ai_chat_urls.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
+#include "crux/browser/ai_chat/ai_chat_service_factory.h"
+#include "crux/components/ai_chat/content/browser/ai_chat_tab_helper.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_metrics.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_service.h"
+#include "crux/components/ai_chat/core/browser/conversation_handler.h"
+#include "crux/components/ai_chat/core/common/ai_chat_urls.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
 #endif
 
 #if !BUILDFLAG(IS_ANDROID)
-#include "brave/browser/misc_metrics/profile_misc_metrics_service.h"
-#include "brave/browser/misc_metrics/profile_misc_metrics_service_factory.h"
-#include "brave/browser/ui/sidebar/sidebar_controller.h"
+#include "crux/browser/misc_metrics/profile_misc_metrics_service.h"
+#include "crux/browser/misc_metrics/profile_misc_metrics_service_factory.h"
+#include "crux/browser/ui/sidebar/sidebar_controller.h"
 #include "chrome/browser/ui/side_panel/side_panel_ui.h"
 #endif  // BUILDFLAG(!IS_ANDROID)
 
 #if BUILDFLAG(ENABLE_COMMANDER)
-#include "brave/browser/ui/commander/commander_service_factory.h"
-#include "brave/components/commander/browser/commander_frontend_delegate.h"
+#include "crux/browser/ui/commander/commander_service_factory.h"
+#include "crux/components/commander/browser/commander_frontend_delegate.h"
 #endif  // BUILDFLAG(ENABLE_COMMANDER)
 
-#include "brave/components/local_ai/buildflags/buildflags.h"
+#include "crux/components/local_ai/buildflags/buildflags.h"
 
 #if BUILDFLAG(ENABLE_LOCAL_AI)
 namespace history_embeddings {
 class HistoryEmbeddingsSearch;
 }  // namespace history_embeddings
 
-// Implemented in //brave/browser/history_embeddings:service. Returns the
+// Implemented in //crux/browser/history_embeddings:service. Returns the
 // profile's HistoryEmbeddingsService, or null when it was not built. Forward
-// declared to keep this override free of a compile-time dependency on //brave.
-history_embeddings::HistoryEmbeddingsSearch* BraveGetHistoryEmbeddingsSearch(
+// declared to keep this override free of a compile-time dependency on //crux.
+history_embeddings::HistoryEmbeddingsSearch* CruxGetHistoryEmbeddingsSearch(
     Profile* profile);
 #endif  // BUILDFLAG(ENABLE_LOCAL_AI)
 
 #include <chrome/browser/autocomplete/chrome_autocomplete_provider_client.cc>
 
 history_embeddings::HistoryEmbeddingsSearch*
-ChromeAutocompleteProviderClient::GetBraveHistoryEmbeddingsSearch() {
+ChromeAutocompleteProviderClient::GetCruxHistoryEmbeddingsSearch() {
 #if BUILDFLAG(ENABLE_LOCAL_AI)
-  return BraveGetHistoryEmbeddingsSearch(profile_);
+  return CruxGetHistoryEmbeddingsSearch(profile_);
 #else
   return nullptr;
 #endif  // BUILDFLAG(ENABLE_LOCAL_AI)
@@ -147,7 +147,7 @@ void ChromeAutocompleteProviderClient::OpenLeo(const std::u16string& query) {
           std::nullopt /* selected_text */, std::nullopt /* events */,
           base::Time::Now(), std::nullopt /* edits */,
           std::nullopt /* uploaded_files */, nullptr /* skill */,
-          false /* from_brave_search_SERP */, std::nullopt /* model_key */,
+          false /* from_crux_search_SERP */, std::nullopt /* model_key */,
           nullptr /* near_verification_status */,
           std::vector<std::string>{} /* child_thread_uuids */);
 
@@ -170,7 +170,7 @@ bool ChromeAutocompleteProviderClient::IsLeoProviderEnabled() {
 #else
   return profile_->IsRegularProfile() &&
          GetPrefs()->GetBoolean(
-             ai_chat::prefs::kBraveChatAutocompleteProviderEnabled);
+             ai_chat::prefs::kCruxChatAutocompleteProviderEnabled);
 #endif
 }
 #endif

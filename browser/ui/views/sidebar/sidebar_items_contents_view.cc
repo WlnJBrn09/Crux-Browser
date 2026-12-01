@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/sidebar/sidebar_items_contents_view.h"
+#include "crux/browser/ui/views/sidebar/sidebar_items_contents_view.h"
 
 #include <optional>
 #include <string>
@@ -16,26 +16,26 @@
 #include "base/i18n/case_conversion.h"
 #include "base/notreached.h"
 #include "base/strings/utf_string_conversions.h"
-#include "brave/app/vector_icons/vector_icons.h"
-#include "brave/browser/profiles/profile_util.h"
-#include "brave/browser/ui/color/brave_color_id.h"
-#include "brave/browser/ui/color/color_palette.h"
-#include "brave/browser/ui/sidebar/sidebar_controller.h"
-#include "brave/browser/ui/sidebar/sidebar_model.h"
-#include "brave/browser/ui/sidebar/sidebar_service_factory.h"
-#include "brave/browser/ui/views/sidebar/sidebar_edit_item_bubble_delegate_view.h"
-#include "brave/browser/ui/views/sidebar/sidebar_item_added_feedback_bubble.h"
-#include "brave/browser/ui/views/sidebar/sidebar_item_view.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/brave_news/common/buildflags/buildflags.h"
-#include "brave/components/brave_talk/buildflags/buildflags.h"
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
-#include "brave/components/playlist/core/common/buildflags/buildflags.h"
-#include "brave/components/sidebar/browser/pref_names.h"
-#include "brave/components/sidebar/browser/sidebar_item.h"
-#include "brave/components/sidebar/browser/sidebar_service.h"
-#include "brave/components/vector_icons/vector_icons.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/app/vector_icons/vector_icons.h"
+#include "crux/browser/profiles/profile_util.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/browser/ui/color/color_palette.h"
+#include "crux/browser/ui/sidebar/sidebar_controller.h"
+#include "crux/browser/ui/sidebar/sidebar_model.h"
+#include "crux/browser/ui/sidebar/sidebar_service_factory.h"
+#include "crux/browser/ui/views/sidebar/sidebar_edit_item_bubble_delegate_view.h"
+#include "crux/browser/ui/views/sidebar/sidebar_item_added_feedback_bubble.h"
+#include "crux/browser/ui/views/sidebar/sidebar_item_view.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/crux_news/common/buildflags/buildflags.h"
+#include "crux/components/crux_talk/buildflags/buildflags.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
+#include "crux/components/playlist/core/common/buildflags/buildflags.h"
+#include "crux/components/sidebar/browser/pref_names.h"
+#include "crux/components/sidebar/browser/sidebar_item.h"
+#include "crux/components/sidebar/browser/sidebar_service.h"
+#include "crux/components/vector_icons/vector_icons.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/app/vector_icons/vector_icons.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_features.h"
@@ -157,12 +157,12 @@ void SidebarItemsContentsView::UpdateAllItemsViewState() {
   const size_t items_num = items.size();
   for (size_t item_index = 0; item_index < items_num; ++item_index) {
     const auto item = items[item_index];
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-    // If browser window has tab that loads brave talk, brave talk item icon
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+    // If browser window has tab that loads crux talk, crux talk item icon
     // will use colored one for normal state also.
     if (!item.opens_in_panel() &&
         item.built_in_item_type ==
-            sidebar::SidebarItem::BuiltInItemType::kBraveTalk) {
+            sidebar::SidebarItem::BuiltInItemType::kCruxTalk) {
       UpdateItemViewStateAt(item_index,
                             sidebar::SidebarController::From(browser_)
                                 ->DoesBrowserHaveOpenedTabForItem(item));
@@ -422,7 +422,7 @@ void SidebarItemsContentsView::SetImageForItem(const sidebar::SidebarItem& item,
       views::Button::STATE_DISABLED,
       ui::ImageModel::FromImageSkia(
           gfx::ImageSkiaOperations::CreateTransparentImage(
-              resized, kBraveDisabledControlAlpha / 255.0)));
+              resized, kCruxDisabledControlAlpha / 255.0)));
 }
 
 void SidebarItemsContentsView::ClearDragIndicator() {
@@ -562,13 +562,13 @@ ui::ImageModel SidebarItemsContentsView::GetImageForBuiltInItems(
   };
 
   switch (type) {
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
     case sidebar::SidebarItem::BuiltInItemType::kWallet:
-      return get_image_model(kLeoProductBraveWalletIcon, state);
+      return get_image_model(kLeoCryptoWalletsIcon, state);
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-    case sidebar::SidebarItem::BuiltInItemType::kBraveTalk:
-      return get_image_model(kLeoProductBraveTalkIcon, state);
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+    case sidebar::SidebarItem::BuiltInItemType::kCruxTalk:
+      return get_image_model(kLeoVideoCameraIcon, state);
 #endif
     case sidebar::SidebarItem::BuiltInItemType::kBookmarks:
       return get_image_model(kLeoProductBookmarksIcon, state);
@@ -582,11 +582,11 @@ ui::ImageModel SidebarItemsContentsView::GetImageForBuiltInItems(
 #endif
 #if BUILDFLAG(ENABLE_AI_CHAT)
     case sidebar::SidebarItem::BuiltInItemType::kChatUI:
-      return get_image_model(kLeoProductBraveLeoIcon, state);
+      return get_image_model(kLeoLeoChatIcon, state);
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-    case sidebar::SidebarItem::BuiltInItemType::kBraveNews:
-      return get_image_model(kLeoProductBraveNewsIcon, state);
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+    case sidebar::SidebarItem::BuiltInItemType::kCruxNews:
+      return get_image_model(kLeoRssIcon, state);
 #endif
     default:
       break;

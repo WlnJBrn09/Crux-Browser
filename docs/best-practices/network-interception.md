@@ -9,7 +9,7 @@ redirect, or modify network requests or responses.
 
 **Do not add new `*_network_delegate_helper` callbacks or add functionality to
 existing network-delegate helpers. Do not extend
-`BraveProxyingURLLoaderFactory`, `BraveProxyingWebSocket`, or their shared
+`CruxProxyingURLLoaderFactory`, `CruxProxyingWebSocket`, or their shared
 dispatcher for new features.** Do not replace them with another general-purpose
 interception framework. Reuse upstream behavior first, then choose an
 integration that supports the feature's required stage and request types.
@@ -27,9 +27,9 @@ integration that supports the feature's required stage and request types.
 
 | Need                                                | Bad choice                                               | Good choice                                       |
 | --------------------------------------------------- | -------------------------------------------------------- | ------------------------------------------------- |
-| Require consent before navigation                   | Add consent handling to `BraveProxyingURLLoaderFactory`. | `content::NavigationThrottle`.                    |
+| Require consent before navigation                   | Add consent handling to `CruxProxyingURLLoaderFactory`. | `content::NavigationThrottle`.                    |
 | Change a resource request header                    | Add functionality to a network-delegate helper.          | `blink::URLLoaderThrottle`.                       |
-| Block subresources using compatible filtering rules | Add blocking to `BraveProxyingURLLoaderFactory`.         | Rulesets consumed by `DocumentSubresourceFilter`. |
+| Block subresources using compatible filtering rules | Add blocking to `CruxProxyingURLLoaderFactory`.         | Rulesets consumed by `DocumentSubresourceFilter`. |
 
 Choose based on the traffic the feature must cover. A navigation-only
 integration is insufficient for subresources or worker fetches. Keepalive,

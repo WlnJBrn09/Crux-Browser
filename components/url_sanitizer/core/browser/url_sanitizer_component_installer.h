@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_URL_SANITIZER_CORE_BROWSER_URL_SANITIZER_COMPONENT_INSTALLER_H_
-#define BRAVE_COMPONENTS_URL_SANITIZER_CORE_BROWSER_URL_SANITIZER_COMPONENT_INSTALLER_H_
+#ifndef CRUX_COMPONENTS_URL_SANITIZER_CORE_BROWSER_URL_SANITIZER_COMPONENT_INSTALLER_H_
+#define CRUX_COMPONENTS_URL_SANITIZER_CORE_BROWSER_URL_SANITIZER_COMPONENT_INSTALLER_H_
 
 #include <memory>
 #include <optional>
@@ -17,15 +17,15 @@
 #include "base/observer_list.h"
 #include "base/observer_list_types.h"
 #include "base/values.h"
-#include "brave/components/brave_component_updater/browser/local_data_files_observer.h"
+#include "crux/components/crux_component_updater/browser/local_data_files_observer.h"
 
-namespace brave {
+namespace crux {
 
 class URLSanitizerComponentInstaller
-    : public brave_component_updater::LocalDataFilesObserver {
+    : public crux_component_updater::LocalDataFilesObserver {
  public:
   explicit URLSanitizerComponentInstaller(
-      brave_component_updater::LocalDataFilesService* local_data_files_service);
+      crux_component_updater::LocalDataFilesService* local_data_files_service);
   URLSanitizerComponentInstaller(const URLSanitizerComponentInstaller&) =
       delete;
   URLSanitizerComponentInstaller& operator=(
@@ -48,7 +48,7 @@ class URLSanitizerComponentInstaller
     virtual void OnConfigReady(const RawConfig& config) = 0;
   };
 
-  // Implementation of brave_component_updater::LocalDataFilesObserver
+  // Implementation of crux_component_updater::LocalDataFilesObserver
   void OnComponentReady(const std::string& component_id,
                         const base::FilePath& install_dir,
                         const std::string& manifest) override;
@@ -67,6 +67,6 @@ class URLSanitizerComponentInstaller
   base::WeakPtrFactory<URLSanitizerComponentInstaller> weak_factory_{this};
 };
 
-}  // namespace brave
+}  // namespace crux
 
-#endif  // BRAVE_COMPONENTS_URL_SANITIZER_CORE_BROWSER_URL_SANITIZER_COMPONENT_INSTALLER_H_
+#endif  // CRUX_COMPONENTS_URL_SANITIZER_CORE_BROWSER_URL_SANITIZER_COMPONENT_INSTALLER_H_

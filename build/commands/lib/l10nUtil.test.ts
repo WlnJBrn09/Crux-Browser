@@ -30,37 +30,37 @@ afterEach(() => {
   fs.rmSync(root, { recursive: true, force: true })
 })
 
-test('deletes the Brave copies of the parts upstream dropped', () => {
+test('deletes the Crux copies of the parts upstream dropped', () => {
   const mapping = {
-    [write('chromium/kept.grdp', [])]: write('brave/kept.grdp', []),
-    [write('chromium/sub.grdp', [])]: write('brave/sub.grdp', ['dropped.grdp']),
-    [write('chromium/other.grdp', [])]: write('brave/moved.grdp', []),
-    // New upstream: no Brave copy yet.
-    [write('chromium/new.grdp', [])]: path.join(root, 'brave/new.grdp'),
+    [write('chromium/kept.grdp', [])]: write('crux/kept.grdp', []),
+    [write('chromium/sub.grdp', [])]: write('crux/sub.grdp', ['dropped.grdp']),
+    [write('chromium/other.grdp', [])]: write('crux/moved.grdp', []),
+    // New upstream: no Crux copy yet.
+    [write('chromium/new.grdp', [])]: path.join(root, 'crux/new.grdp'),
     [write('chromium/x.grd', ['kept.grdp', 'sub.grdp', 'new.grdp'], 'grit')]:
       write(
-        'brave/x.grd',
+        'crux/x.grd',
         ['kept.grdp', 'sub.grdp', 'gone.grdp', 'moved.grdp'],
         'grit',
       ),
   }
-  write('brave/dropped.grdp', [])
-  write('brave/gone.grdp', ['gone_child.grdp'])
-  write('brave/gone_child.grdp', [])
+  write('crux/dropped.grdp', [])
+  write('crux/gone.grdp', ['gone_child.grdp'])
+  write('crux/gone_child.grdp', [])
 
   const removed = l10nUtil.getRemovedGRDParts(mapping)
   expect([...removed.entries()]).toEqual([
-    [path.join(root, 'brave/sub.grdp'), new Set(['dropped.grdp'])],
-    [path.join(root, 'brave/x.grd'), new Set(['gone.grdp', 'moved.grdp'])],
+    [path.join(root, 'crux/sub.grdp'), new Set(['dropped.grdp'])],
+    [path.join(root, 'crux/x.grd'), new Set(['gone.grdp', 'moved.grdp'])],
   ])
 
   const deleted = l10nUtil.deleteRemovedGRDParts(removed, mapping)
   expect(deleted.sort()).toEqual(
-    ['brave/dropped.grdp', 'brave/gone.grdp', 'brave/gone_child.grdp'].map(
+    ['crux/dropped.grdp', 'crux/gone.grdp', 'crux/gone_child.grdp'].map(
       (p) => path.join(root, p),
     ),
   )
   // Still written by the mapping, from another upstream file.
-  expect(fs.existsSync(path.join(root, 'brave/moved.grdp'))).toBe(true)
-  expect(fs.existsSync(path.join(root, 'brave/kept.grdp'))).toBe(true)
+  expect(fs.existsSync(path.join(root, 'crux/moved.grdp'))).toBe(true)
+  expect(fs.existsSync(path.join(root, 'crux/kept.grdp'))).toBe(true)
 })

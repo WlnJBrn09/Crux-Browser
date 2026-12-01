@@ -12,14 +12,14 @@
 // background updates on macOS. But we do not have background updates on macOS
 // yet - see github.com/brave/brave-browser/issues/45086. Under these
 // circumstances, the "reinstall" prompt is very confusing, especially because
-// it is likely that Brave is just downloading an update in the background. To
+// it is likely that Crux is just downloading an update in the background. To
 // work around this, we disable outdated build detection until we also have
 // background updates on macOS.
-#define BRAVE_UPGRADE_DETECTOR_IMPL_START_OUTDATED_BUILD_DETECTOR return;
+#define CRUX_UPGRADE_DETECTOR_IMPL_START_OUTDATED_BUILD_DETECTOR return;
 #else
-#define BRAVE_UPGRADE_DETECTOR_IMPL_START_OUTDATED_BUILD_DETECTOR
+#define CRUX_UPGRADE_DETECTOR_IMPL_START_OUTDATED_BUILD_DETECTOR
 #endif  // BUILDFLAG(IS_MAC)
 
 #include <chrome/browser/upgrade_detector/upgrade_detector_impl.cc>
 
-#undef BRAVE_UPGRADE_DETECTOR_IMPL_START_OUTDATED_BUILD_DETECTOR
+#undef CRUX_UPGRADE_DETECTOR_IMPL_START_OUTDATED_BUILD_DETECTOR

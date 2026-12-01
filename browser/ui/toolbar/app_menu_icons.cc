@@ -3,14 +3,14 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/toolbar/app_menu_icons.h"
+#include "crux/browser/ui/toolbar/app_menu_icons.h"
 
 #include "base/containers/fixed_flat_map.h"
 #include "base/containers/map_util.h"
 #include "base/no_destructor.h"
-#include "brave/app/brave_command_ids.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/vector_icons/vector_icons.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/vector_icons/vector_icons.h"
 #include "chrome/app/chrome_command_ids.h"
 #include "ui/base/models/image_model.h"
 #include "ui/color/color_id.h"
@@ -30,12 +30,12 @@ constexpr auto kCommandIcons =
         {IDC_NEW_INCOGNITO_WINDOW, &kLeoWindowTabPrivateIcon},
         {IDC_NEW_TOR_CONNECTION_FOR_SITE, &kLeoWindowTabTorIcon},
         {IDC_NEW_OFFTHERECORD_WINDOW_TOR, &kLeoWindowTabTorIcon},
-        {IDC_SHOW_BRAVE_REWARDS, &kLeoProductBatOutlineIcon},
-        {IDC_SHOW_BRAVE_WALLET, &kLeoProductBraveWalletIcon},
+        {IDC_SHOW_CRUX_REWARDS, &kLeoProductBatOutlineIcon},
+        {IDC_SHOW_CRUX_WALLET, &kLeoCryptoWalletsIcon},
 #if BUILDFLAG(ENABLE_AI_CHAT)
-        {IDC_TOGGLE_AI_CHAT, &kLeoProductBraveLeoIcon},
+        {IDC_TOGGLE_AI_CHAT, &kLeoLeoChatIcon},
 #endif
-        {IDC_BRAVE_VPN_MENU, &kLeoProductVpnIcon},
+        {IDC_CRUX_VPN_MENU, &kLeoProductVpnIcon},
         {IDC_PASSWORDS_AND_AUTOFILL_MENU, &kLeoKeyIcon},
         {IDC_RECENT_TABS_MENU, &kLeoHistoryIcon},
         {IDC_BOOKMARKS_MENU, &kLeoProductBookmarksIcon},
@@ -53,12 +53,12 @@ constexpr auto kCommandIcons =
         {IDC_EXIT, &kLeoCloseIcon},
 
         // The `VPN` submenu
-        {IDC_TOGGLE_BRAVE_VPN, &kLeoProductVpnIcon},
-        {IDC_TOGGLE_BRAVE_VPN_TOOLBAR_BUTTON, &kLeoEyeOnIcon},
-        {IDC_SHOW_BRAVE_VPN_PANEL, &kLeoProductVpnIcon},
-        {IDC_SEND_BRAVE_VPN_FEEDBACK, &kLeoMessageBubbleHeartIcon},
-        {IDC_MANAGE_BRAVE_VPN_PLAN, &kLeoLaunchIcon},
-        {IDC_ABOUT_BRAVE_VPN, &kLeoInfoOutlineIcon},
+        {IDC_TOGGLE_CRUX_VPN, &kLeoProductVpnIcon},
+        {IDC_TOGGLE_CRUX_VPN_TOOLBAR_BUTTON, &kLeoEyeOnIcon},
+        {IDC_SHOW_CRUX_VPN_PANEL, &kLeoProductVpnIcon},
+        {IDC_SEND_CRUX_VPN_FEEDBACK, &kLeoMessageBubbleHeartIcon},
+        {IDC_MANAGE_CRUX_VPN_PLAN, &kLeoLaunchIcon},
+        {IDC_ABOUT_CRUX_VPN, &kLeoInfoOutlineIcon},
 
         // The `Bookmarks` submenu
         {IDC_BOOKMARK_THIS_TAB, &kLeoBrowserBookmarkAddIcon},
@@ -75,9 +75,9 @@ constexpr auto kCommandIcons =
         {IDC_RECENT_TABS_NO_DEVICE_TABS, &kLeoSmartphoneLaptopIcon},
 
         // The `Help` submenu
-        {IDC_ABOUT, &kLeoBraveIconMonochromeIcon},
+        {IDC_ABOUT, &kLeoInfoOutlineIcon},
         {IDC_HELP_PAGE_VIA_MENU, &kLeoHelpOutlineIcon},
-        {IDC_SHOW_BRAVE_WEBCOMPAT_REPORTER, &kLeoWarningTriangleOutlineIcon},
+        {IDC_SHOW_CRUX_WEBCOMPAT_REPORTER, &kLeoWarningTriangleOutlineIcon},
 
         // The `Passwords and autofill` submenu
         {IDC_SHOW_PASSWORD_MANAGER, &kLeoKeyIcon},
@@ -115,7 +115,7 @@ constexpr auto kCommandIcons =
         {IDC_PERFORMANCE, &kLeoNetworkSpeedFastIcon},
         {IDC_DEV_TOOLS, &kLeoCodeIcon},
         {IDC_TASK_MANAGER_APP_MENU, &kLeoWindowTaskManagerIcon},
-        {IDC_SHOW_BRAVE_SYNC, &kLeoProductSyncIcon},
+        {IDC_SHOW_CRUX_SYNC, &kLeoProductSyncIcon},
         {IDC_ROUTE_MEDIA, &kLeoChromeCastIcon},
         {IDC_SIDEBAR_SHOW_OPTION_MENU, &kLeoBrowserSidebarRightIcon},
     });

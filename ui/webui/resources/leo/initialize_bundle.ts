@@ -35,11 +35,11 @@ const scheme = chromeSchemes.includes(window.location.protocol)
   ? `${window.location.protocol}//`
   : 'chrome://'
 
-setIconBasePath(`${scheme}resources/brave-icons`)
+setIconBasePath(`${scheme}resources/crux-icons`)
 
 // In Chromium UI Nala variables haven't necessarily been included. We
 // make sure the variables are imported so the controls look correct.
-const variablesUrl = `resources/brave/css/nala.css`
+const variablesUrl = `resources/crux/css/nala.css`
 const variablesLink = document.querySelector(`link[rel=stylesheet][href$="//${variablesUrl}"]`)
 if (!variablesLink) {
   const link = document.createElement('link')

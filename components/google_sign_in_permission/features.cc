@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/google_sign_in_permission/features.h"
+#include "crux/components/google_sign_in_permission/features.h"
 
 #include "build/build_config.h"
 
 namespace google_sign_in_permission::features {
 
-// When enabled, Brave will prompt for permission on sites which want to use
+// When enabled, Crux will prompt for permission on sites which want to use
 // Google Sign In.
-BASE_FEATURE(kBraveGoogleSignInPermission,
+BASE_FEATURE(kCruxGoogleSignInPermission,
              base::FEATURE_ENABLED_BY_DEFAULT);
 
 }  // namespace google_sign_in_permission::features

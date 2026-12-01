@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_NET_DECENTRALIZED_DNS_NETWORK_DELEGATE_HELPER_H_
-#define BRAVE_BROWSER_NET_DECENTRALIZED_DNS_NETWORK_DELEGATE_HELPER_H_
+#ifndef CRUX_BROWSER_NET_DECENTRALIZED_DNS_NETWORK_DELEGATE_HELPER_H_
+#define CRUX_BROWSER_NET_DECENTRALIZED_DNS_NETWORK_DELEGATE_HELPER_H_
 
 #include <memory>
 #include <optional>
@@ -12,13 +12,13 @@
 #include <vector>
 
 #include "base/types/expected.h"
-#include "brave/browser/net/url_context.h"
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
+#include "crux/browser/net/url_context.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
 #include "net/base/completion_once_callback.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-#include "brave/components/brave_wallet/common/brave_wallet.mojom.h"
-#endif  // BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+#include "crux/components/crux_wallet/common/crux_wallet.mojom.h"
+#endif  // BUILDFLAG(ENABLE_CRUX_WALLET)
 
 namespace decentralized_dns {
 
@@ -26,34 +26,34 @@ namespace decentralized_dns {
 // decentralized DNS records, and redirect URL requests based on them.
 template <template <typename> class T>
 int OnBeforeURLRequest_DecentralizedDnsPreRedirectWork(
-    const brave::ResponseCallback& next_callback,
-    T<brave::BraveRequestInfo> ctx);
+    const crux::ResponseCallback& next_callback,
+    T<crux::CruxRequestInfo> ctx);
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
 template <template <typename> class T>
 void OnBeforeURLRequest_UnstoppableDomainsRedirectWork(
-    const brave::ResponseCallback& next_callback,
-    T<brave::BraveRequestInfo> ctx,
+    const crux::ResponseCallback& next_callback,
+    T<crux::CruxRequestInfo> ctx,
     const std::optional<GURL>& url,
-    brave_wallet::mojom::ProviderError error,
+    crux_wallet::mojom::ProviderError error,
     const std::string& error_message);
 
 template <template <typename> class T>
 void OnBeforeURLRequest_EnsRedirectWork(
-    const brave::ResponseCallback& next_callback,
-    T<brave::BraveRequestInfo> ctx,
+    const crux::ResponseCallback& next_callback,
+    T<crux::CruxRequestInfo> ctx,
     const std::vector<uint8_t>& content_hash,
     bool require_offchain_consent,
-    brave_wallet::mojom::ProviderError error,
+    crux_wallet::mojom::ProviderError error,
     const std::string& error_message);
 
 template <template <typename> class T>
 void OnBeforeURLRequest_SnsRedirectWork(
-    const brave::ResponseCallback& next_callback,
-    T<brave::BraveRequestInfo> ctx,
+    const crux::ResponseCallback& next_callback,
+    T<crux::CruxRequestInfo> ctx,
     const std::optional<GURL>& url);
-#endif  // BUILDFLAG(ENABLE_BRAVE_WALLET)
+#endif  // BUILDFLAG(ENABLE_CRUX_WALLET)
 
 }  // namespace decentralized_dns
 
-#endif  // BRAVE_BROWSER_NET_DECENTRALIZED_DNS_NETWORK_DELEGATE_HELPER_H_
+#endif  // CRUX_BROWSER_NET_DECENTRALIZED_DNS_NETWORK_DELEGATE_HELPER_H_

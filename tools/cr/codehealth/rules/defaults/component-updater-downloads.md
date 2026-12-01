@@ -4,10 +4,10 @@ rubric: defaults
 severity: regression
 ---
 
-**Rule.** Fetches Brave stubs out don't come back through a new component
+**Rule.** Fetches Crux stubs out don't come back through a new component
 installer.
 
-**Why.** A flag flip can route a fetch Brave stubs out (e.g.
+**Why.** A flag flip can route a fetch Crux stubs out (e.g.
 `PredictionManager`) through a new component instead, which only
 `kDisallowedComponents` blocks.
 

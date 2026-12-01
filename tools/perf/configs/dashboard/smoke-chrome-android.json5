@@ -14,7 +14,7 @@
       'pageset-repeat': 1,
       'stories': [
         'load:site:example:2023',
-        'load:site:brave_search:2023',
+        'load:site:crux_search:2023',
         'load:site:wikipedia:2023',
         'load:site:cnn:2023',
         'load:site:bbc:2023',
@@ -25,7 +25,7 @@
       'pageset-repeat': 1,
       'stories': [
         'load:site:example:2023',
-        'load:site:brave_search:2023',
+        'load:site:crux_search:2023',
         'load:site:wikipedia:2023',
         'load:site:cnn:2023',
         'load:site:bbc:2023',

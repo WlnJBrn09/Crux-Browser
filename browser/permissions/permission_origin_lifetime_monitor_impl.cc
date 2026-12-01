@@ -3,19 +3,19 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/permissions/permission_origin_lifetime_monitor_impl.h"
+#include "crux/browser/permissions/permission_origin_lifetime_monitor_impl.h"
 
 #include <utility>
 
 #include "base/check.h"
-#include "brave/browser/ephemeral_storage/ephemeral_storage_service_factory.h"
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
-#include "brave/components/ephemeral_storage/ephemeral_storage_service.h"
+#include "crux/browser/ephemeral_storage/ephemeral_storage_service_factory.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
+#include "crux/components/ephemeral_storage/ephemeral_storage_service.h"
 #include "components/permissions/request_type.h"
 #include "net/base/url_util.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-#include "brave/components/brave_wallet/browser/permission_utils.h"
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+#include "crux/components/crux_wallet/browser/permission_utils.h"
 #endif
 
 namespace permissions {
@@ -44,12 +44,12 @@ PermissionOriginLifetimeMonitorImpl::SubscribeToPermissionOriginDestruction(
     ephemeral_storage_observation_.Observe(ephemeral_storage_service);
   }
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
   url::Origin sub_request_origin;
   bool is_sub_request_origin = false;
-  for (auto type : {RequestType::kBraveEthereum, RequestType::kBraveSolana,
-                    RequestType::kBraveCardano, RequestType::kBravePolkadot}) {
-    if (brave_wallet::ParseRequestingOriginFromSubRequest(
+  for (auto type : {RequestType::kCruxEthereum, RequestType::kCruxSolana,
+                    RequestType::kCruxCardano, RequestType::kCruxPolkadot}) {
+    if (crux_wallet::ParseRequestingOriginFromSubRequest(
             type, url::Origin::Create(requesting_origin), &sub_request_origin,
             nullptr)) {
       is_sub_request_origin = true;

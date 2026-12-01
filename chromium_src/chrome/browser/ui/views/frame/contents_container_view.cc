@@ -5,16 +5,16 @@
 
 #include "chrome/browser/ui/views/frame/contents_container_view.h"
 
-// Forward declared to avoid adding a compile-time dependency on Brave's views.
-// Implementations are provided by //brave/browser/ui/views/frame/split_view.
+// Forward declared to avoid adding a compile-time dependency on Crux's views.
+// Implementations are provided by //crux/browser/ui/views/frame/split_view.
 //
 // These are free functions rather than virtual methods on purpose: the
 // constructor below creates these views, and a virtual call during base-class
 // construction would silently resolve back to upstream's implementation.
-std::unique_ptr<MultiContentsViewMiniToolbar> CreateBraveMiniToolbar(
+std::unique_ptr<MultiContentsViewMiniToolbar> CreateCruxMiniToolbar(
     BrowserView* browser_view,
     ContentsWebView* contents_view);
-std::unique_ptr<ContentsContainerOutline> CreateBraveContainerOutline(
+std::unique_ptr<ContentsContainerOutline> CreateCruxContainerOutline(
     views::View* mini_toolbar);
 
 #include <chrome/browser/ui/views/frame/contents_container_view.cc>

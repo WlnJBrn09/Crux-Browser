@@ -10,9 +10,9 @@
 #include "base/test/metrics/histogram_tester.h"
 #include "base/test/run_until.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/components/local_ai/core/features.h"
-#include "brave/components/local_ai/core/url_constants.h"
-#include "brave/components/local_ai/resources/grit/on_device_speech_recognition_worker_generated_map.h"
+#include "crux/components/local_ai/core/features.h"
+#include "crux/components/local_ai/core/url_constants.h"
+#include "crux/components/local_ai/resources/grit/on_device_speech_recognition_worker_generated_map.h"
 #include "chrome/test/base/in_process_browser_test.h"
 #include "chrome/test/base/ui_test_utils.h"
 #include "content/public/browser/render_frame_host.h"
@@ -44,7 +44,7 @@ class OnDeviceSpeechRecognitionWorkerUIBrowserTest
     : public InProcessBrowserTest {
  public:
   OnDeviceSpeechRecognitionWorkerUIBrowserTest() {
-    feature_list_.InitAndEnableFeature(kBraveOnDeviceSpeechRecognition);
+    feature_list_.InitAndEnableFeature(kCruxOnDeviceSpeechRecognition);
   }
 
  protected:

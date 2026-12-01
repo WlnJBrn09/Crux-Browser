@@ -3,12 +3,12 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/common/proto_conversion.h"
+#include "crux/components/ai_chat/core/common/proto_conversion.h"
 
 #include <utility>
 #include <vector>
 
-#include "brave/components/ai_chat/core/common/test_utils.h"
+#include "crux/components/ai_chat/core/common/test_utils.h"
 #include "testing/gmock/include/gmock/gmock.h"
 #include "testing/gtest/include/gtest/gtest.h"
 #include "url/gurl.h"
@@ -358,7 +358,7 @@ TEST(ProtoConversionTest, DeserializeToolUseEvent_InvalidContentBlocks) {
 TEST(ProtoConversionTest, SerializeDeserializeToolUseEvent_IsServerResult) {
   // Test is_server_result = true
   auto mojom_event_server = mojom::ToolUseEvent::New(
-      "brave_web_search", "tooluse_server", R"({"query": "test"})",
+      "crux_web_search", "tooluse_server", R"({"query": "test"})",
       std::nullopt, std::nullopt, nullptr, true);
 
   store::ToolUseEventProto proto_event;
@@ -385,7 +385,7 @@ TEST(ProtoConversionTest,
      SerializeDeserializeToolUseEvent_WithWebSourcesContentBlock) {
   // Create mojom ToolUseEvent with WebSourcesContentBlock output
   auto mojom_event = mojom::ToolUseEvent::New(
-      "brave_web_search", "tooluse_search123",
+      "crux_web_search", "tooluse_search123",
       R"({"query": "weather", "country": "US"})",
       std::vector<mojom::ContentBlockPtr>(), std::nullopt, nullptr, false);
 
@@ -416,7 +416,7 @@ TEST(ProtoConversionTest,
   bool success = SerializeToolUseEvent(mojom_event, &proto_event);
 
   EXPECT_TRUE(success);
-  EXPECT_EQ(proto_event.tool_name(), "brave_web_search");
+  EXPECT_EQ(proto_event.tool_name(), "crux_web_search");
   EXPECT_EQ(proto_event.id(), "tooluse_search123");
   ASSERT_EQ(proto_event.output_size(), 1);
 
@@ -448,7 +448,7 @@ TEST(ProtoConversionTest,
      SerializeDeserializeToolUseEvent_WebSourcesContentBlockWithoutQuery) {
   // Create mojom ToolUseEvent with WebSourcesContentBlock without query
   auto mojom_event = mojom::ToolUseEvent::New(
-      "brave_web_search", "tooluse_456", R"({"query": "test"})",
+      "crux_web_search", "tooluse_456", R"({"query": "test"})",
       std::vector<mojom::ContentBlockPtr>(), std::nullopt, nullptr, false);
 
   auto web_sources_block = mojom::WebSourcesContentBlock::New();
@@ -526,7 +526,7 @@ TEST(ProtoConversionTest,
      SerializeToolUseEvent_WebSourcesContentBlockInvalidUrls) {
   // Test that invalid URLs in WebSourcesContentBlock are skipped
   auto mojom_event = mojom::ToolUseEvent::New(
-      "brave_web_search", "tooluse_789", "{}",
+      "crux_web_search", "tooluse_789", "{}",
       std::vector<mojom::ContentBlockPtr>(), std::nullopt, nullptr, false);
 
   auto web_sources_block = mojom::WebSourcesContentBlock::New();
@@ -579,7 +579,7 @@ TEST(ProtoConversionTest,
   // Test that invalid URLs in WebSourcesContentBlock are skipped during
   // deserialization
   store::ToolUseEventProto proto_event;
-  proto_event.set_tool_name("brave_web_search");
+  proto_event.set_tool_name("crux_web_search");
   proto_event.set_id("tooluse_789");
 
   auto* proto_block = proto_event.add_output();
@@ -626,7 +626,7 @@ TEST(ProtoConversionTest,
   // Create mojom ToolUseEvent with WebSourcesContentBlock containing
   // page_content and extra_snippets in various combinations
   auto mojom_event = mojom::ToolUseEvent::New(
-      "brave_web_search", "tooluse_page_content",
+      "crux_web_search", "tooluse_page_content",
       R"({"query": "test page content"})",
       std::vector<mojom::ContentBlockPtr>(), std::nullopt, nullptr, false);
 
@@ -698,12 +698,12 @@ TEST(ProtoConversionTest,
 
 TEST(ProtoConversionTest, SerializeDeserializeInlineSearchEvent_ValidData) {
   auto mojom_event = mojom::InlineSearchEvent::New(
-      "brave search", R"([{"title":"Result 1","url":"https://example.com"}])");
+      "crux search", R"([{"title":"Result 1","url":"https://example.com"}])");
 
   store::InlineSearchEventProto proto_event;
   SerializeInlineSearchEvent(mojom_event, &proto_event);
 
-  EXPECT_EQ(proto_event.query(), "brave search");
+  EXPECT_EQ(proto_event.query(), "crux search");
   EXPECT_EQ(proto_event.results_json(),
             R"([{"title":"Result 1","url":"https://example.com"}])");
 

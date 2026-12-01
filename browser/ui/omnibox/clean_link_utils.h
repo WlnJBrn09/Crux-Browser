@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_OMNIBOX_CLEAN_LINK_UTILS_H_
-#define BRAVE_BROWSER_UI_OMNIBOX_CLEAN_LINK_UTILS_H_
+#ifndef CRUX_BROWSER_UI_OMNIBOX_CLEAN_LINK_UTILS_H_
+#define CRUX_BROWSER_UI_OMNIBOX_CLEAN_LINK_UTILS_H_
 
 #include <optional>
 
@@ -13,7 +13,7 @@
 class OmniboxEditModel;
 class OmniboxView;
 
-namespace brave {
+namespace crux {
 
 // Returns the URL that "Copy Clean Link" would clean and copy from the
 // omnibox's selected text, or nullopt when the selection does not copy as a
@@ -21,6 +21,6 @@ namespace brave {
 std::optional<GURL> GetSelectedURLForCleanLink(const OmniboxView& omnibox_view,
                                                OmniboxEditModel& edit_model);
 
-}  // namespace brave
+}  // namespace crux
 
-#endif  // BRAVE_BROWSER_UI_OMNIBOX_CLEAN_LINK_UTILS_H_
+#endif  // CRUX_BROWSER_UI_OMNIBOX_CLEAN_LINK_UTILS_H_

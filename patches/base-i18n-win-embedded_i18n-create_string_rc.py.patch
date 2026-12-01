@@ -1,5 +1,5 @@
 diff --git a/base/i18n/win/embedded_i18n/create_string_rc.py b/base/i18n/win/embedded_i18n/create_string_rc.py
-index 5dec2d2876573f031863cc765776563b1917b869..636caabcba70dea2ecfd82149f57ec4f060277d7 100755
+index 5dec2d2876573f031863cc765776563b1917b869..e5012477c65401f61e2c6dc0ae480cf7b68680e3 100755
 --- a/base/i18n/win/embedded_i18n/create_string_rc.py
 +++ b/base/i18n/win/embedded_i18n/create_string_rc.py
 @@ -418,7 +418,13 @@ Extra input files:
@@ -10,7 +10,7 @@ index 5dec2d2876573f031863cc765776563b1917b869..636caabcba70dea2ecfd82149f57ec4f
 +    # A base name is calculated from grd_file so that's why we don't
 +    # just change that from chrome/installer/util/BUILD.gn
 +    if "chromium_strings" in grd_file:
-+      sax_parser.parse("../../chrome/app/brave_strings.grd")
++      sax_parser.parse("../../chrome/app/crux_strings.grd")
 +    else:
 +      sax_parser.parse(grd_file)
 +

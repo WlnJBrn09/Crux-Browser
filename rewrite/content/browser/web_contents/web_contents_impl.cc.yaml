@@ -7,7 +7,7 @@ substitutions:
   - description: |
       Turn learning off when Windows Recall is disabled.
 
-      Windows Recall and Brave's on-device learning both retain user
+      Windows Recall and Crux's on-device learning both retain user
       activity locally, so disabling Recall should disable this too.
     after_function_impl:
       function_name: WebContentsImpl::ShouldDoLearning
@@ -19,7 +19,7 @@ substitutions:
   - description: |
       Inherit the opener's storage partition for opener-suppressed windows.
 
-      This lets Brave's Containers carry over on `noopener` navigations and
+      This lets Crux's Containers carry over on `noopener` navigations and
       new tabs, instead of falling back to the default partition.
     regex:
       re_pattern:
@@ -38,7 +38,7 @@ substitutions:
   - description: |
       Don't show the new window when JavaScript access to it is denied.
 
-      Brave denies script access (`no_javascript_access`) to windows opened
+      Crux denies script access (`no_javascript_access`) to windows opened
       from an OTR tab. That makes upstream treat the popup as living in a new
       BrowsingInstance, so its widget is created browser-initiated and never
       gets its `blink::mojom::Widget` bound by the opener's renderer. Showing

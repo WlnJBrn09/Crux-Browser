@@ -8,7 +8,7 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#include "brave/components/history_embeddings/core/vector_database.h"
+#include "crux/components/history_embeddings/core/vector_database.h"
 
 #include <atomic>
 #include <cstdint>
@@ -21,7 +21,7 @@
 #include "base/path_service.h"
 #include "base/time/time.h"
 #include "base/timer/elapsed_timer.h"
-#include "brave/components/history_embeddings/proto/history_embeddings.pb.h"
+#include "crux/components/history_embeddings/proto/history_embeddings.pb.h"
 #include "components/passage_embeddings/core/passage_embeddings_types.h"
 #include "testing/gmock/include/gmock/gmock.h"
 #include "testing/gtest/include/gtest/gtest.h"
@@ -419,7 +419,7 @@ TEST(HistoryEmbeddingsVectorDatabaseTest, DISABLED_ManyVectorsAreFastEnough) {
 base::FilePath GetWordMatchBoostTestDataPath() {
   return base::PathService::CheckedGet(base::DIR_SRC_TEST_DATA_ROOT)
       .AppendASCII(
-          "brave/components/test/data/history_embeddings/"
+          "crux/components/test/data/history_embeddings/"
           "word_match_boost_test_data");
 }
 

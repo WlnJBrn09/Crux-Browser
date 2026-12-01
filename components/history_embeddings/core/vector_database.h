@@ -8,14 +8,14 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef BRAVE_COMPONENTS_HISTORY_EMBEDDINGS_CORE_VECTOR_DATABASE_H_
-#define BRAVE_COMPONENTS_HISTORY_EMBEDDINGS_CORE_VECTOR_DATABASE_H_
+#ifndef CRUX_COMPONENTS_HISTORY_EMBEDDINGS_CORE_VECTOR_DATABASE_H_
+#define CRUX_COMPONENTS_HISTORY_EMBEDDINGS_CORE_VECTOR_DATABASE_H_
 
 #include <optional>
 #include <vector>
 
 #include "base/time/time.h"
-#include "brave/components/history_embeddings/proto/history_embeddings.pb.h"
+#include "crux/components/history_embeddings/proto/history_embeddings.pb.h"
 #include "components/history/core/browser/history_types.h"
 #include "components/keyed_service/core/keyed_service.h"
 #include "components/passage_embeddings/core/passage_embeddings_types.h"
@@ -252,4 +252,4 @@ void EraseNonAsciiCharacters(std::vector<std::string>& passages);
 
 }  // namespace history_embeddings
 
-#endif  // BRAVE_COMPONENTS_HISTORY_EMBEDDINGS_CORE_VECTOR_DATABASE_H_
+#endif  // CRUX_COMPONENTS_HISTORY_EMBEDDINGS_CORE_VECTOR_DATABASE_H_

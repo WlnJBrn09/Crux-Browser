@@ -3,16 +3,16 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_RENDERER_WORKER_CONTENT_SETTINGS_CLIENT_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_RENDERER_WORKER_CONTENT_SETTINGS_CLIENT_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_RENDERER_WORKER_CONTENT_SETTINGS_CLIENT_H_
+#define CRUX_CHROMIUM_SRC_CHROME_RENDERER_WORKER_CONTENT_SETTINGS_CLIENT_H_
 
 #include "third_party/blink/public/platform/web_content_settings_client.h"
 
-class WorkerContentSettingsClient_BraveImpl;
+class WorkerContentSettingsClient_CruxImpl;
 
 #define EnsureContentSettingsManager()          \
   EnsureContentSettingsManager_NotUsed();       \
-  friend WorkerContentSettingsClient_BraveImpl; \
+  friend WorkerContentSettingsClient_CruxImpl; \
   void EnsureContentSettingsManager()
 
 #define WorkerContentSettingsClient WorkerContentSettingsClient_ChromiumImpl
@@ -22,29 +22,29 @@ class WorkerContentSettingsClient_BraveImpl;
 #undef EnsureContentSettingsManager
 #undef WorkerContentSettingsClient
 
-class WorkerContentSettingsClient_BraveImpl
+class WorkerContentSettingsClient_CruxImpl
     : public WorkerContentSettingsClient_ChromiumImpl {
  public:
-  explicit WorkerContentSettingsClient_BraveImpl(
+  explicit WorkerContentSettingsClient_CruxImpl(
       content::RenderFrame* render_frame);
-  ~WorkerContentSettingsClient_BraveImpl() override;
+  ~WorkerContentSettingsClient_CruxImpl() override;
 
   // WebContentSettingsClient:
   std::unique_ptr<blink::WebContentSettingsClient> Clone() override;
-  brave_shields::mojom::ShieldsSettingsPtr GetBraveShieldsSettings(
+  crux_shields::mojom::ShieldsSettingsPtr GetCruxShieldsSettings(
       ContentSettingsType webcompat_settings_type) override;
   blink::WebSecurityOrigin GetEphemeralStorageOriginSync() override;
   bool HasContentSettingsRules() const override;
 
  private:
-  WorkerContentSettingsClient_BraveImpl(
-      const WorkerContentSettingsClient_BraveImpl& other);
+  WorkerContentSettingsClient_CruxImpl(
+      const WorkerContentSettingsClient_CruxImpl& other);
 
   void EnsureShieldsSettings();
 
-  brave_shields::mojom::ShieldsSettingsPtr shields_settings_;
+  crux_shields::mojom::ShieldsSettingsPtr shields_settings_;
 };
 
-using WorkerContentSettingsClient = WorkerContentSettingsClient_BraveImpl;
+using WorkerContentSettingsClient = WorkerContentSettingsClient_CruxImpl;
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_RENDERER_WORKER_CONTENT_SETTINGS_CLIENT_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_RENDERER_WORKER_CONTENT_SETTINGS_CLIENT_H_

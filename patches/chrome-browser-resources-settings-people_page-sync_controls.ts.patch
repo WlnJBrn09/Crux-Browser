@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/resources/settings/people_page/sync_controls.ts b/chrome/browser/resources/settings/people_page/sync_controls.ts
-index 92ecdf08dc486d871f854e41dc5f2ab23bf44984..300632289e096c49f7efeb38ba35aa8bb844539d 100644
+index 92ecdf08dc486d871f854e41dc5f2ab23bf44984..b4487da52d97db480f3f5359b73d2fa4d96ea7e5 100644
 --- a/chrome/browser/resources/settings/people_page/sync_controls.ts
 +++ b/chrome/browser/resources/settings/people_page/sync_controls.ts
 @@ -102,6 +102,9 @@ export class SettingsSyncControlsElement extends
@@ -17,8 +17,8 @@ index 92ecdf08dc486d871f854e41dc5f2ab23bf44984..300632289e096c49f7efeb38ba35aa8b
        window.trustedTypes!.emptyHTML;
  
 +  protected accessor isAiChatSyncEnabled_: boolean =
-+      loadTimeData.valueExists('isBraveSyncAIChatEnabled') &&
-+      loadTimeData.getBoolean('isBraveSyncAIChatEnabled');
++      loadTimeData.valueExists('isCruxSyncAIChatEnabled') &&
++      loadTimeData.getBoolean('isCruxSyncAIChatEnabled');
 +  protected accessor aiChatCheckboxLabel_: string =
 +      this.isAiChatSyncEnabled_ ?
 +      loadTimeData.getString('aiChatCheckboxLabel') :
@@ -32,7 +32,7 @@ index 92ecdf08dc486d871f854e41dc5f2ab23bf44984..300632289e096c49f7efeb38ba35aa8b
      const router = Router.getInstance();
      const currentRoute = router.getCurrentRoute();
 -    if (currentRoute === routes.SYNC_ADVANCED) {
-+    if (currentRoute === routes.BRAVE_SYNC_SETUP) {
++    if (currentRoute === routes.CRUX_SYNC_SETUP) {
        this.syncBrowserProxy_.didNavigateToSyncPage();
      }
      if (currentRoute === routes.ACCOUNT) {

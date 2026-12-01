@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/speedreader/speedreader_bubble_view.h"
-#include "brave/browser/ui/speedreader/speedreader_tab_helper.h"
-#include "brave/browser/ui/views/frame/split_view/brave_contents_container_view.h"
-#include "brave/browser/ui/views/speedreader/reader_mode_bubble.h"
-#include "brave/browser/ui/views/speedreader/reader_mode_toolbar_view.h"
+#include "crux/browser/ui/speedreader/speedreader_bubble_view.h"
+#include "crux/browser/ui/speedreader/speedreader_tab_helper.h"
+#include "crux/browser/ui/views/frame/split_view/crux_contents_container_view.h"
+#include "crux/browser/ui/views/speedreader/reader_mode_bubble.h"
+#include "crux/browser/ui/views/speedreader/reader_mode_toolbar_view.h"
 #include "chrome/browser/ui/views/frame/browser_view.h"
 #include "chrome/browser/ui/views/location_bar/location_bar_view.h"
 #include "ui/views/bubble/bubble_border.h"
@@ -32,7 +32,7 @@ SpeedreaderBubbleView* ShowSpeedreaderBubble(
       arrow = views::BubbleBorder::TOP_RIGHT;
       break;
     case SpeedreaderBubbleLocation::kToolbar:
-      anchor = BraveContentsContainerView::From(
+      anchor = CruxContentsContainerView::From(
                    browser_view->GetActiveContentsContainerView())
                    ->reader_mode_toolbar()
                    ->toolbar();

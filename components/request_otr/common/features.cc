@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/request_otr/common/features.h"
+#include "crux/components/request_otr/common/features.h"
 
 namespace request_otr::features {
 
-// When enabled, Brave will block domains listed in the Brave-maintained
+// When enabled, Crux will block domains listed in the Crux-maintained
 // request-OTR ('off-the-record') list, or any server that responds with a
 // 'X-Request-OTR: 1' HTTP header, and present a security interstitial with
 // choice to proceed normally or in an off-the-record context.
-BASE_FEATURE(kBraveRequestOTRTab,
+BASE_FEATURE(kCruxRequestOTRTab,
              base::FEATURE_DISABLED_BY_DEFAULT);
 
 }  // namespace request_otr::features

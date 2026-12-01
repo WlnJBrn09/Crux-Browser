@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/frame/browser_frame_view_linux.h b/chrome/browser/ui/views/frame/browser_frame_view_linux.h
-index 382436b045585da44597845a9f2b74434673b2b1..7c1a2d19767742b64d48301ee211f83d86480438 100644
+index 382436b045585da44597845a9f2b74434673b2b1..da2310d9e21b7ffdde27d38f67c8cf6b67f203d0 100644
 --- a/chrome/browser/ui/views/frame/browser_frame_view_linux.h
 +++ b/chrome/browser/ui/views/frame/browser_frame_view_linux.h
 @@ -17,9 +17,9 @@ class LinuxUi;
@@ -7,10 +7,10 @@ index 382436b045585da44597845a9f2b74434673b2b1..7c1a2d19767742b64d48301ee211f83d
  // A specialization of OpaqueBrowserFrameView that is also able to
  // render client side decorations (shadow, border, and rounded corners).
 -class BrowserFrameViewLinux : public OpaqueBrowserFrameView,
-+class BrowserFrameViewLinux : public BraveOpaqueBrowserFrameView,
++class BrowserFrameViewLinux : public CruxOpaqueBrowserFrameView,
                                public ui::WindowButtonOrderObserver {
 -  METADATA_HEADER(BrowserFrameViewLinux, OpaqueBrowserFrameView)
-+  METADATA_HEADER(BrowserFrameViewLinux, BraveOpaqueBrowserFrameView)
++  METADATA_HEADER(BrowserFrameViewLinux, CruxOpaqueBrowserFrameView)
  
   public:
    BrowserFrameViewLinux(BrowserWidget* widget,

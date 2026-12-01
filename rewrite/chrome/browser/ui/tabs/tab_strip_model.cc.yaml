@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |
-      Append Brave-specific entries to switch statements in TabStripModel::IsContextMenuCommandEnabled().
+      Append Crux-specific entries to switch statements in TabStripModel::IsContextMenuCommandEnabled().
 
       Avoids enumeration values not handled in switch error.
     regex:
@@ -25,7 +25,7 @@ substitutions:
               NOTREACHED();\n
 
   - description: |
-      Append Brave-specific entries to switch statements in TabStripModel::ExecuteContextMenuCommand().
+      Append Crux-specific entries to switch statements in TabStripModel::ExecuteContextMenuCommand().
 
       Avoids enumeration values not handled in switch error.
     regex:
@@ -45,9 +45,9 @@ substitutions:
               NOTREACHED();\n
 
   - description: |
-      Add Brave's ContextMenuCommand entries to ShouldActivateWindowForContextMenuCommand().
+      Add Crux's ContextMenuCommand entries to ShouldActivateWindowForContextMenuCommand().
 
-      Avoids enumeration values not handled in switch error. Brave's tab menu
+      Avoids enumeration values not handled in switch error. Crux's tab menu
       model executes these commands itself, so they never reach
       TabStripModel::ExecuteContextMenuCommand().
     regex:
@@ -70,7 +70,7 @@ substitutions:
   - description: |
       Rename `DraggingTabsSession` to `DraggingTabsSession_ChromiumImpl`.
 
-      This avoids a name collision with Brave's `DraggingTabsSession` class.
+      This avoids a name collision with Crux's `DraggingTabsSession` class.
     rename_class:
       class_name: DraggingTabsSession
       rename: DraggingTabsSession_ChromiumImpl

@@ -5,30 +5,30 @@
 
 substitutions:
   - description: |-
-      Replace BrowserFrameViewWin with BraveBrowserFrameViewWin
+      Replace BrowserFrameViewWin with CruxBrowserFrameViewWin
 
-      This will create BraveBrowserFrameViewWin instead of
+      This will create CruxBrowserFrameViewWin instead of
       BrowserFrameViewWin in a factory function.
     rename_class:
       class_name: BrowserFrameViewWin
-      rename: BraveBrowserFrameViewWin
+      rename: CruxBrowserFrameViewWin
 
   - description: |-
-      Use BraveOpaqueBrowserFrameView for the opaque frame views
+      Use CruxOpaqueBrowserFrameView for the opaque frame views
 
-      Brave customizes the opaque frame view. This also changes the return type
+      Crux customizes the opaque frame view. This also changes the return type
       of CreateOpaqueBrowserFrameViewLinux, which must match because
-      BrowserFrameViewLinux derives from BraveOpaqueBrowserFrameView (checked by
+      BrowserFrameViewLinux derives from CruxOpaqueBrowserFrameView (checked by
       a static_assert in the shadow).
     rename_class:
       class_name: OpaqueBrowserFrameView
-      rename: BraveOpaqueBrowserFrameView
+      rename: CruxOpaqueBrowserFrameView
 
   - description: |-
-      Replace BrowserFrameViewLinuxNative with BraveBrowserFrameViewLinuxNative
+      Replace BrowserFrameViewLinuxNative with CruxBrowserFrameViewLinuxNative
 
-      This will create BraveBrowserFrameViewLinuxNative instead of
+      This will create CruxBrowserFrameViewLinuxNative instead of
       BrowserFrameViewLinuxNative in a factory function.
     rename_class:
       class_name: BrowserFrameViewLinuxNative
-      rename: BraveBrowserFrameViewLinuxNative
+      rename: CruxBrowserFrameViewLinuxNative

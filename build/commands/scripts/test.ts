@@ -48,45 +48,45 @@ async function runTests(
 
   // Run the tests
   testSuitesToRun.every((testSuite) => {
-    if (testSuite === 'brave_unit_tests' && isTeamcity && !config.isMobile()) {
+    if (testSuite === 'crux_unit_tests' && isTeamcity && !config.isMobile()) {
       runChromiumTestLauncherTeamcityReporterIntegrationTests()
     }
 
     const isJunitTestSuite = testSuite.endsWith('_junit_tests')
 
-    let braveArgs: string[] = []
+    let cruxArgs: string[] = []
 
     if (!isJunitTestSuite) {
-      braveArgs.push('--enable-logging=stderr')
+      cruxArgs.push('--enable-logging=stderr')
     }
 
     // Android and ios don't support --v
     if (!config.isMobile()) {
-      braveArgs.push('--v=' + options.v)
+      cruxArgs.push('--v=' + options.v)
 
       if (options.vmodule) {
-        braveArgs.push('--vmodule=' + options.vmodule)
+        cruxArgs.push('--vmodule=' + options.vmodule)
       }
     }
 
     if (options.filter) {
-      braveArgs.push('--gtest_filter=' + options.filter)
+      cruxArgs.push('--gtest_filter=' + options.filter)
     }
 
     if (options.run_disabled_tests) {
       if (config.isIOS()) {
-        braveArgs.push('--gtest_also_run_disabled_tests')
+        cruxArgs.push('--gtest_also_run_disabled_tests')
       } else {
-        braveArgs.push('--output-disabled-tests')
+        cruxArgs.push('--output-disabled-tests')
       }
     }
 
-    if (options.disable_brave_extension && !config.isIOS()) {
-      braveArgs.push('--disable-brave-extension')
+    if (options.disable_crux_extension && !config.isIOS()) {
+      cruxArgs.push('--disable-crux-extension')
     }
 
     if (options.single_process && !config.isIOS()) {
-      braveArgs.push('--single_process')
+      cruxArgs.push('--single_process')
     }
 
     if (!isJunitTestSuite) {
@@ -95,20 +95,20 @@ async function runTests(
         // --clones doesn't produce any test results and fails with AppLaunchError
         && !config.isIOS()
       ) {
-        braveArgs.push('--test-launcher-jobs=' + options.test_launcher_jobs)
+        cruxArgs.push('--test-launcher-jobs=' + options.test_launcher_jobs)
       }
-      braveArgs = braveArgs.concat(passthroughArgs)
+      cruxArgs = cruxArgs.concat(passthroughArgs)
     } else {
       // Retain --json-results-file for junit tests.
       const jsonResultsArg = passthroughArgs.find((arg) =>
         arg.startsWith('--json-results-file='),
       )
       if (jsonResultsArg) {
-        braveArgs.push(jsonResultsArg)
+        cruxArgs.push(jsonResultsArg)
       }
     }
 
-    let runArgs = braveArgs.slice()
+    let runArgs = cruxArgs.slice()
     let runOptions = config.defaultOptions
 
     // Upstream tests expect to be run from the output directory
@@ -129,7 +129,7 @@ async function runTests(
     }
     if (config.isLsan() && !runOptions.env.LSAN_OPTIONS) {
       const suppressionsFilePath = path.join(
-        config.braveCoreDir,
+        config.cruxCoreDir,
         'test',
         'sanitizers',
         'lsan_suppressions.cfg',
@@ -137,7 +137,7 @@ async function runTests(
       runOptions.env.LSAN_OPTIONS = `suppressions=${suppressionsFilePath}`
     }
 
-    // Filter out upstream tests that are known to fail for Brave
+    // Filter out upstream tests that are known to fail for Crux
     const filterFilePaths = getApplicableFilters(config, testSuite)
     if (filterFilePaths.length > 0) {
       runArgs.push(`--test-launcher-filter-file=${filterFilePaths.join(';')}`)
@@ -259,7 +259,7 @@ async function runTests(
           ],
           {
             ...runOptions,
-            cwd: config.braveCoreDir,
+            cwd: config.cruxCoreDir,
           },
         )
       }
@@ -290,7 +290,7 @@ async function runTests(
           [path.join('script', 'json2xunit.py')],
           {
             ...runOptions,
-            cwd: config.braveCoreDir,
+            cwd: config.cruxCoreDir,
             stdio: [
               fs.openSync(inputFilename, 'r'),
               fs.openSync(`${outputFilename}.xml`, 'w'),

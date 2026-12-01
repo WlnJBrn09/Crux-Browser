@@ -1,0 +1,23 @@
+diff --git a/third_party/blink/renderer/core/input/scroll_manager.cc b/third_party/blink/renderer/core/input/scroll_manager.cc
+index c148c7d92128cbf75a027a01af41db8fffc60bed..67b3cabda5d23f6e89d908ff151e3e15aea1027e 100644
+--- a/third_party/blink/renderer/core/input/scroll_manager.cc
++++ b/third_party/blink/renderer/core/input/scroll_manager.cc
+@@ -27,6 +27,7 @@
+ #include "third_party/blink/renderer/core/scroll/scrollbar.h"
+ #include "third_party/blink/renderer/platform/runtime_enabled_features.h"
+ #include "ui/gfx/geometry/point_conversions.h"
++#include "crux/third_party/blink/renderer/core/crux/crux_arrow_scroll.h"
+ 
+ namespace blink {
+ 
+@@ -301,7 +302,9 @@ LogicalScrollResult ScrollManager::LogicalScroll(
+             &(frame_->GetEventHandler().GetKeyboardEventManager())),
+         scrolling_via_key));
+     ScrollConsumption result = scrollable_area->UserScroll(
+-        granularity, ToScrollDelta(physical_direction, 1), source_type,
++        granularity,
++        ToScrollDelta(physical_direction, arrow_scroll::CurrentArrowScrollMultiplier()),
++        source_type,
+         std::move(callback));
+ 
+     if (result.DidScroll()) {

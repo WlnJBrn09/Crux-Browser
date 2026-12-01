@@ -5,7 +5,7 @@
 
 // Implements the hooks that the chromium_src override of
 // `chrome/browser/speech/on_device_speech_recognition_impl.cc` forward
-// declares, for builds without local AI. Those builds ship no Brave model.
+// declares, for builds without local AI. Those builds ship no Crux model.
 
 #include "chrome/browser/speech/on_device_speech_recognition_impl.h"
 
@@ -17,14 +17,14 @@
 
 namespace speech {
 
-// With no Brave model, there is no upstream branch to send `kDictation` down.
-media::mojom::SpeechRecognitionQuality ToBraveOnDeviceSpeechQuality(
+// With no Crux model, there is no upstream branch to send `kDictation` down.
+media::mojom::SpeechRecognitionQuality ToCruxOnDeviceSpeechQuality(
     media::mojom::SpeechRecognitionQuality quality) {
   return quality;
 }
 
-// With no Brave model, just fall through to upstream.
-bool MaybePromptOrCancelBraveOnDeviceSpeechInstall(
+// With no Crux model, just fall through to upstream.
+bool MaybePromptOrCancelCruxOnDeviceSpeechInstall(
     bool frame_can_use_on_device_speech,
     base::WeakPtr<OnDeviceSpeechRecognitionImpl> impl,
     const std::vector<std::string>& languages,

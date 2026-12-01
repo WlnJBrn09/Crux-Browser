@@ -3,10 +3,10 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at http://mozilla.org/MPL/2.0/.
 
-import("//brave/components/ai_chat/core/common/buildflags/buildflags.gni")
-import("//brave/components/commander/common/buildflags/buildflags.gni")
-import("//brave/components/local_ai/buildflags/buildflags.gni")
-import("//brave/components/omnibox/buildflags/buildflags.gni")
+import("//crux/components/ai_chat/core/common/buildflags/buildflags.gni")
+import("//crux/components/commander/common/buildflags/buildflags.gni")
+import("//crux/components/local_ai/buildflags/buildflags.gni")
+import("//crux/components/omnibox/buildflags/buildflags.gni")
 
 # Only reachable from the strict query check, which stands in for the suggest
 # results it withholds.
@@ -28,36 +28,36 @@ source_set("unit_tests") {
   testonly = true
 
   sources = [
-    "//brave/components/omnibox/browser/brave_bookmark_provider_unittest.cc",
-    "//brave/components/omnibox/browser/brave_fake_autocomplete_provider_client.cc",
-    "//brave/components/omnibox/browser/brave_fake_autocomplete_provider_client.h",
-    "//brave/components/omnibox/browser/brave_featured_search_provider_unittest.cc",
-    "//brave/components/omnibox/browser/brave_history_quick_provider_unittest.cc",
-    "//brave/components/omnibox/browser/brave_history_url_provider_unittest.cc",
-    "//brave/components/omnibox/browser/brave_local_history_zero_suggest_provider_unittest.cc",
-    "//brave/components/omnibox/browser/brave_search_provider_unittest.cc",
-    "//brave/components/omnibox/browser/brave_shortcuts_provider_unittest.cc",
-    "//brave/components/omnibox/browser/omnibox_autocomplete_unittest.cc",
-    "//brave/components/omnibox/browser/on_device_head_provider_unittest.cc",
-    "brave_autocomplete_result_unittest.cc",
-    "brave_on_device_head_provider_unittest.cc",
+    "//crux/components/omnibox/browser/crux_bookmark_provider_unittest.cc",
+    "//crux/components/omnibox/browser/crux_fake_autocomplete_provider_client.cc",
+    "//crux/components/omnibox/browser/crux_fake_autocomplete_provider_client.h",
+    "//crux/components/omnibox/browser/crux_featured_search_provider_unittest.cc",
+    "//crux/components/omnibox/browser/crux_history_quick_provider_unittest.cc",
+    "//crux/components/omnibox/browser/crux_history_url_provider_unittest.cc",
+    "//crux/components/omnibox/browser/crux_local_history_zero_suggest_provider_unittest.cc",
+    "//crux/components/omnibox/browser/crux_search_provider_unittest.cc",
+    "//crux/components/omnibox/browser/crux_shortcuts_provider_unittest.cc",
+    "//crux/components/omnibox/browser/omnibox_autocomplete_unittest.cc",
+    "//crux/components/omnibox/browser/on_device_head_provider_unittest.cc",
+    "crux_autocomplete_result_unittest.cc",
+    "crux_on_device_head_provider_unittest.cc",
     "promotion_unittest.cc",
   ]
 
   if (enable_ai_chat) {
-    sources += [ "//brave/components/omnibox/browser/leo_provider_unittest.cc" ]
+    sources += [ "//crux/components/omnibox/browser/leo_provider_unittest.cc" ]
   }
 
   deps = [
     "//base",
     "//base/test:test_support",
-    "//brave/components/ai_chat/core/common/buildflags",
-    "//brave/components/brave_origin/buildflags",
-    "//brave/components/brave_search_conversion",
-    "//brave/components/constants",
-    "//brave/components/l10n/common:test_support",
-    "//brave/components/omnibox/buildflags",
-    "//brave/components/search_engines",
+    "//crux/components/ai_chat/core/common/buildflags",
+    "//crux/components/crux_origin/buildflags",
+    "//crux/components/crux_search_conversion",
+    "//crux/components/constants",
+    "//crux/components/l10n/common:test_support",
+    "//crux/components/omnibox/buildflags",
+    "//crux/components/search_engines",
     "//components/bookmarks/browser",
     "//components/bookmarks/test",
     "//components/omnibox/browser",
@@ -73,13 +73,13 @@ source_set("unit_tests") {
   ]
 
   if (enable_ai_chat) {
-    deps += [ "//brave/components/ai_chat/core/common" ]
+    deps += [ "//crux/components/ai_chat/core/common" ]
   }
 
   if (enable_local_ai) {
-    sources += [ "//brave/components/omnibox/browser/brave_history_embeddings_provider_unittest.cc" ]
+    sources += [ "//crux/components/omnibox/browser/crux_history_embeddings_provider_unittest.cc" ]
     deps += [
-      "//brave/components/history_embeddings/core",
+      "//crux/components/history_embeddings/core",
       "//components/history/core/browser",
       "//components/history/core/test",
       "//components/passage_embeddings/core",
@@ -104,24 +104,24 @@ source_set("unit_tests") {
 
   if (enable_strict_query_check_for_search_suggestions) {
     sources += [
-      "//brave/components/omnibox/browser/arithmetic_evaluator_unittest.cc",
+      "//crux/components/omnibox/browser/arithmetic_evaluator_unittest.cc",
     ]
 
     deps += [
       "//base:i18n",
-      "//brave/components/omnibox/browser:arithmetic_evaluator",
-      "//brave/components/omnibox/browser/search_suggestions",
+      "//crux/components/omnibox/browser:arithmetic_evaluator",
+      "//crux/components/omnibox/browser/search_suggestions",
     ]
   }
 
   if (enable_commander) {
     sources +=
-        [ "//brave/components/omnibox/browser/commander_provider_unittest.cc" ]
+        [ "//crux/components/omnibox/browser/commander_provider_unittest.cc" ]
 
     deps += [
-      "//brave/components/commander/browser",
-      "//brave/components/resources:strings",
-      "//brave/components/vector_icons",
+      "//crux/components/commander/browser",
+      "//crux/components/resources:strings",
+      "//crux/components/vector_icons",
       "//third_party/omnibox_proto",
       "//ui/base",
     ]

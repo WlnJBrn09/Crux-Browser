@@ -6,7 +6,7 @@
 """Integration tests for commit.py.
 
 All tests run cmd.py as a subprocess against a FakeChromiumRepo, which stands
-in as the brave checkout that `repository.brave.root` resolves to.  Shared
+in as the crux checkout that `repository.crux.root` resolves to.  Shared
 sandbox/runner infrastructure is imported from cmd_test.
 """
 
@@ -144,7 +144,7 @@ class TestCommitIntegration(unittest.TestCase):
         msg = self._sandbox.last_commit_message()
         self.assertIn('Resolves', msg)
         self.assertIn('1234', msg)
-        self.assertIn('brave-browser/issues/1234', msg)
+        self.assertIn('crux-browser/issues/1234', msg)
 
     def test_issue_multiple_numbers(self) -> None:
         """--issue 11,22 adds Resolves links for both issues."""
@@ -481,11 +481,11 @@ class TestCulpritLinks(unittest.TestCase):
         if tag_both:
             git(['tag', '158.0.8127.4'], repo.chromium)
         commits['after'] = self._commit_in('After', repo.chromium)
-        repo.update_brave_version('158.0.8127.2')
-        git(['branch', 'base'], repo.brave)
-        git(['checkout', '-q', '-b', 'cr158'], repo.brave)
-        git(['branch', '--set-upstream-to=base'], repo.brave)
-        repo.update_brave_version('158.0.8127.4')
+        repo.update_crux_version('158.0.8127.2')
+        git(['branch', 'base'], repo.crux)
+        git(['checkout', '-q', '-b', 'cr158'], repo.crux)
+        git(['branch', '--set-upstream-to=base'], repo.crux)
+        repo.update_crux_version('158.0.8127.4')
         return commits
 
     def _commit_with_culprit(self, culprit: str, in_range: bool = True):
@@ -780,7 +780,7 @@ class TestChangeId(unittest.TestCase):
         self.assertNotEqual(result.returncode, 0)
 
     def test_cherry_pick_in_a_worktree_is_left_alone(self) -> None:
-        worktree = self._sandbox.root.parent / 'brave-worktree'
+        worktree = self._sandbox.root.parent / 'crux-worktree'
         self._git('worktree', 'add', '-q', '--detach', str(worktree))
         cherry_pick_head = Path(
             self._git(

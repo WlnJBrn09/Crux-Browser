@@ -3,10 +3,10 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_WEBCOMPAT_REPORTER_BROWSER_FIELDS_H_
-#define BRAVE_COMPONENTS_WEBCOMPAT_REPORTER_BROWSER_FIELDS_H_
+#ifndef CRUX_COMPONENTS_WEBCOMPAT_REPORTER_BROWSER_FIELDS_H_
+#define CRUX_COMPONENTS_WEBCOMPAT_REPORTER_BROWSER_FIELDS_H_
 
-#include "brave/components/brave_shields/core/common/shields_settings.mojom.h"
+#include "crux/components/crux_shields/core/common/shields_settings.mojom.h"
 
 namespace webcompat_reporter {
 
@@ -19,7 +19,7 @@ inline constexpr char kShieldsEnabledField[] = "shieldsEnabled";
 inline constexpr char kAdblockOnlyModeEnabledField[] = "adblockOnlyModeEnabled";
 inline constexpr char kLanguagesField[] = "languages";
 inline constexpr char kLanguageFarblingField[] = "languageFarblingEnabled";
-inline constexpr char kBraveVPNEnabledField[] = "braveVPNEnabled";
+inline constexpr char kCruxVPNEnabledField[] = "cruxVPNEnabled";
 inline constexpr char kChannelField[] = "channel";
 inline constexpr char kVersionField[] = "version";
 inline constexpr char kCookiePolicyField[] = "cookie_policy";
@@ -39,10 +39,10 @@ inline constexpr char kUISourceField[] = "ui_source";
 inline constexpr char kIsErrorPage[] = "isErrorPage";
 
 const char* GetAdBlockModeString(
-    brave_shields::mojom::AdBlockMode ad_block_mode);
+    crux_shields::mojom::AdBlockMode ad_block_mode);
 const char* GetFingerprintModeString(
-    brave_shields::mojom::FingerprintMode fp_block_mode);
+    crux_shields::mojom::FingerprintMode fp_block_mode);
 
 }  // namespace webcompat_reporter
 
-#endif  // BRAVE_COMPONENTS_WEBCOMPAT_REPORTER_BROWSER_FIELDS_H_
+#endif  // CRUX_COMPONENTS_WEBCOMPAT_REPORTER_BROWSER_FIELDS_H_

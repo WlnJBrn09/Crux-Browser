@@ -11,10 +11,10 @@
 #include "base/strings/utf_string_conversions.h"
 #include "base/threading/scoped_blocking_call.h"
 #include "base/values.h"
-#include "brave/common/importer/chrome_importer_utils.h"
-#include "brave/common/importer/importer_constants.h"
-#include "brave/components/brave_origin/buildflags/buildflags.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/common/importer/chrome_importer_utils.h"
+#include "crux/common/importer/importer_constants.h"
+#include "crux/components/crux_origin/buildflags/buildflags.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/grit/generated_resources.h"
 #include "components/user_data_importer/common/importer_type.h"
 #include "ui/base/l10n/l10n_util.h"
@@ -132,17 +132,17 @@ void DetectChromeProfiles(
       user_data_importer::TYPE_OPERA);
 #endif
 
-#if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
+#if BUILDFLAG(IS_CRUX_ORIGIN_BRANDED)
   AddChromeToProfiles(
       profiles,
-      GetChromeSourceProfiles(GetBraveUserDataFolder().Append(
+      GetChromeSourceProfiles(GetCruxUserDataFolder().Append(
           base::FilePath::StringType(FILE_PATH_LITERAL("Local State")))),
-      GetBraveUserDataFolder(), kBraveBrowser, user_data_importer::TYPE_BRAVE);
+      GetCruxUserDataFolder(), kCruxBrowser, user_data_importer::TYPE_CRUX);
 #endif
 }
 
 }  // namespace
 
-// IDS_BRAVE_IMPORT_FROM_EDGE (substituted into the upstream source by plaster)
-// is defined in brave/grit/brave_generated_resources.h, included above.
+// IDS_CRUX_IMPORT_FROM_EDGE (substituted into the upstream source by plaster)
+// is defined in crux/grit/crux_generated_resources.h, included above.
 #include <chrome/browser/importer/importer_list.cc>

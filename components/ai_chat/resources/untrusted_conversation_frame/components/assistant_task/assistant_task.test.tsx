@@ -289,8 +289,8 @@ describe('AssistantTask', () => {
   })
 
   test('should pass inline search events to AssistantResponse in Progress panel', async () => {
-    const searchQuery = 'brave browser'
-    const searchResultTitle = 'Brave Browser Result'
+    const searchQuery = 'crux browser'
+    const searchResultTitle = 'Crux Browser Result'
     const searchResults = [
       {
         type: 'search_result',
@@ -407,7 +407,7 @@ describe('AssistantTask web sources', () => {
       characterType: Mojom.CharacterType.ASSISTANT,
       events: [
         getToolUseEvent({
-          toolName: Mojom.BRAVE_WEB_SEARCH_TOOL_NAME,
+          toolName: Mojom.CRUX_WEB_SEARCH_TOOL_NAME,
           id: '1',
           argumentsJson: JSON.stringify({ query: ['test'] }),
           output: undefined,

@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Never use ephemeral storage in TestCookieAccessDelegate.
 
-      Brave adds CookieAccessDelegate::ShouldUseEphemeralStorage(), whose base
+      Crux adds CookieAccessDelegate::ShouldUseEphemeralStorage(), whose base
       implementation is NOTREACHED(), so every delegate must override it. Tests
       that install this delegate exercise upstream cookie semantics, which have
       no ephemeral storage.

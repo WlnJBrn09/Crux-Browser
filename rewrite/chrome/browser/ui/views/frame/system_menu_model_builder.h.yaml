@@ -14,7 +14,7 @@ substitutions:
       class_name: SystemMenuModelBuilder
       method_name: ~SystemMenuModelBuilder
 
-  - description: 'Friend BraveSystemMenuModelBuilder'
+  - description: 'Friend CruxSystemMenuModelBuilder'
     add_friend:
       class_name: SystemMenuModelBuilder
-      friend_type: class BraveSystemMenuModelBuilder
+      friend_type: class CruxSystemMenuModelBuilder

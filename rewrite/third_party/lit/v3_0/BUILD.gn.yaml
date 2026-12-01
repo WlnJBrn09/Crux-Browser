@@ -4,17 +4,17 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Let the settings and Brave WebUI resources use lit.
+  - description: Let the settings and Crux WebUI resources use lit.
     insert_into_list:
       target: build_ts
       list_name: visibility
       values:
-        - //brave/ui/webui/resources:build_ts
+        - //crux/ui/webui/resources:build_ts
         - //chrome/browser/resources/settings:build_ts
 
-  - description: Let the other Brave WebUI targets use lit.
+  - description: Let the other Crux WebUI targets use lit.
     add_literal_to_list:
       target: build_ts
       list_name: visibility
-      literal: brave_lit_build_ts_visibility
-      import: //brave/third_party/lit/v3_0/sources.gni
+      literal: crux_lit_build_ts_visibility
+      import: //crux/third_party/lit/v3_0/sources.gni

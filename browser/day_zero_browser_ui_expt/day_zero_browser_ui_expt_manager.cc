@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/day_zero_browser_ui_expt/day_zero_browser_ui_expt_manager.h"
+#include "crux/browser/day_zero_browser_ui_expt/day_zero_browser_ui_expt_manager.h"
 
 #include <optional>
 
 #include "base/check.h"
 #include "base/functional/bind.h"
 #include "base/logging.h"
-#include "brave/browser/brave_browser_features.h"
-#include "brave/browser/brave_stats/first_run_util.h"
-#include "brave/browser/day_zero_browser_ui_expt/pref_names.h"
-#include "brave/components/p3a/pref_names.h"
+#include "crux/browser/crux_browser_features.h"
+#include "crux/browser/crux_stats/first_run_util.h"
+#include "crux/browser/day_zero_browser_ui_expt/pref_names.h"
+#include "crux/components/p3a/pref_names.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/profiles/profile_manager.h"
@@ -25,7 +25,7 @@
 
 #include "base/android/jni_android.h"
 #include "base/android/jni_string.h"
-#include "brave/build/android/jni_headers/DayZeroHelper_jni.h"
+#include "crux/build/android/jni_headers/DayZeroHelper_jni.h"
 #endif  // #BUILDFLAG(IS_ANDROID)
 
 // static
@@ -36,8 +36,8 @@ void DayZeroBrowserUIExptManager::RegisterLocalStatePrefs(
 
 std::optional<std::string> DayZeroBrowserUIExptManager::GetDayZeroVariant() {
   std::optional<std::string> day_zero_variant;
-  if (base::FeatureList::IsEnabled(features::kBraveDayZeroExperiment)) {
-    day_zero_variant = features::kBraveDayZeroExperimentVariant.Get();
+  if (base::FeatureList::IsEnabled(features::kCruxDayZeroExperiment)) {
+    day_zero_variant = features::kCruxDayZeroExperimentVariant.Get();
   }
 
   return day_zero_variant;
@@ -46,7 +46,7 @@ std::optional<std::string> DayZeroBrowserUIExptManager::GetDayZeroVariant() {
 // static
 std::unique_ptr<DayZeroBrowserUIExptManager>
 DayZeroBrowserUIExptManager::Create(ProfileManager* profile_manager) {
-  if (!base::FeatureList::IsEnabled(features::kBraveDayZeroExperiment)) {
+  if (!base::FeatureList::IsEnabled(features::kCruxDayZeroExperiment)) {
     return nullptr;
   }
 
@@ -64,7 +64,7 @@ DayZeroBrowserUIExptManager::Create(ProfileManager* profile_manager) {
     return nullptr;
   }
 
-  if (brave_stats::IsFirstRun(local_state)) {
+  if (crux_stats::IsFirstRun(local_state)) {
     VLOG(2) << __func__ << ": Set Day zero experiment to this fresh user.";
     local_state->SetBoolean(kDayZeroExperimentTargetInstall, true);
   }

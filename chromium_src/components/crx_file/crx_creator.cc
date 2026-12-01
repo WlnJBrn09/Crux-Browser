@@ -11,7 +11,7 @@ namespace crx_file {
 
 class CrxFileHeader;
 
-std::string GetCrxId_BraveImpl(base::span<const uint8_t> key,
+std::string GetCrxId_CruxImpl(base::span<const uint8_t> key,
                                CrxFileHeader* header);
 
 }  // namespace crx_file
@@ -22,7 +22,7 @@ namespace crx_file {
 
 // Override for GetCrxId() in SignArchiveAndCreateHeader() to generate the
 // correct signed data for the second signature.
-std::string GetCrxId_BraveImpl(base::span<const uint8_t> key,
+std::string GetCrxId_CruxImpl(base::span<const uint8_t> key,
                                CrxFileHeader* header) {
   if (header->sha256_with_rsa_size() > 0) {
     const AsymmetricKeyProof& first_proof = header->sha256_with_rsa()[0];

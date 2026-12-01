@@ -10,9 +10,9 @@
       "--branch",
       "master",
       "git@github.com:brave/brave-core.git",
-      "[WORKSPACE]\\b\\src\\brave"
+      "[WORKSPACE]\\b\\src\\crux"
     ],
-    "name": "clone brave-core (shallow, sparse)"
+    "name": "clone crux-core (shallow, sparse)"
   },
   {
     "cmd": [
@@ -20,7 +20,7 @@
       "sparse-checkout",
       "list"
     ],
-    "cwd": "[WORKSPACE]\\b\\src\\brave",
+    "cwd": "[WORKSPACE]\\b\\src\\crux",
     "name": "sparse-checkout list"
   },
   {
@@ -30,7 +30,7 @@
       "add",
       "tools/cr"
     ],
-    "cwd": "[WORKSPACE]\\b\\src\\brave",
+    "cwd": "[WORKSPACE]\\b\\src\\crux",
     "name": "sparse-checkout add"
   },
   {
@@ -53,7 +53,7 @@
   {
     "cmd": [
       "[WORKSPACE]\\b\\src\\third_party\\depot_tools\\vpython3.bat",
-      "[WORKSPACE]\\b\\src\\brave\\tools\\cr\\toolchains\\build_windows_toolchain.py",
+      "[WORKSPACE]\\b\\src\\crux\\tools\\cr\\toolchains\\build_windows_toolchain.py",
       "--out-dir",
       "[WORKSPACE]\\out",
       "--chromium-tag",

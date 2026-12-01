@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_TOR_MOCK_TOR_LAUNCHER_FACTORY_H_
-#define BRAVE_COMPONENTS_TOR_MOCK_TOR_LAUNCHER_FACTORY_H_
+#ifndef CRUX_COMPONENTS_TOR_MOCK_TOR_LAUNCHER_FACTORY_H_
+#define CRUX_COMPONENTS_TOR_MOCK_TOR_LAUNCHER_FACTORY_H_
 
 #include <string>
 
 #include "base/functional/callback.h"
 #include "base/no_destructor.h"
-#include "brave/components/tor/tor_launcher_factory.h"
+#include "crux/components/tor/tor_launcher_factory.h"
 #include "testing/gmock/include/gmock/gmock.h"
 
 class MockTorLauncherFactory : public TorLauncherFactory {
@@ -40,4 +40,4 @@ class MockTorLauncherFactory : public TorLauncherFactory {
   MockTorLauncherFactory& operator=(const MockTorLauncherFactory&) = delete;
 };
 
-#endif  // BRAVE_COMPONENTS_TOR_MOCK_TOR_LAUNCHER_FACTORY_H_
+#endif  // CRUX_COMPONENTS_TOR_MOCK_TOR_LAUNCHER_FACTORY_H_

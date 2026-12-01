@@ -138,17 +138,17 @@ class Patchfile:
         where git, and `apply_patches` cannot provide the source file name.
 
         e.g. "patches/build-android-gyp-dex.py.patch" ->
-             "brave/build/android/gyp/dex.py"
+             "crux/build/android/gyp/dex.py"
         """
         return self.path.name[: -len(".patch")].replace('-', '/')
 
-    def source_from_brave(self) -> Path:
-        """The source file path relative to the `brave/` directory."""
-        return self.repository.from_brave() / self.source
+    def source_from_crux(self) -> Path:
+        """The source file path relative to the `crux/` directory."""
+        return self.repository.from_crux() / self.source
 
     def path_from_repo(self) -> Path:
         """The patch path relative to the repository source belongs."""
-        return self.repository.to_brave() / self.path
+        return self.repository.to_crux() / self.path
 
     def apply(self) -> ApplyStatus:
         """Applies the patch file with `git apply --3way`."""

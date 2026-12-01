@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |-
-      Use Brave's "unvetted extension" install prompt title.
+      Use Crux's "unvetted extension" install prompt title.
     regex:
       pattern: 'IDS_EXTENSION_INSTALL_PROMPT_TITLE'
       replace: 'IDS_UNVETTED_EXTENSION_INSTALL_PROMPT_TITLE'

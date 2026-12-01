@@ -11,9 +11,9 @@
 
 namespace {
 
-// Brave offers the share omnibox icon only on web pages, and only while the
+// Crux offers the share omnibox icon only on web pages, and only while the
 // share menu button is pinned.
-bool ShouldOfferBraveShareIcon(content::WebContents& web_contents) {
+bool ShouldOfferCruxShareIcon(content::WebContents& web_contents) {
   const GURL url = web_contents.GetLastCommittedURL();
   if (url.is_valid() && !url.SchemeIsHTTPOrHTTPS()) {
     return false;

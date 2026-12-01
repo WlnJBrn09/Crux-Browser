@@ -9,7 +9,7 @@
 
 #include <string_view>
 
-#include "brave/components/translate/core/common/brave_translate_features.h"
+#include "crux/components/translate/core/common/crux_translate_features.h"
 
 #define TranslatePrefs TranslatePrefs_ChromiumImpl
 #include <components/translate/core/browser/translate_prefs.cc>
@@ -19,7 +19,7 @@ namespace translate {
 
 bool TranslatePrefs::ShouldAutoTranslate(std::string_view source_language,
                                          std::string* target_language) {
-  if (!IsBraveAutoTranslateEnabled()) {
+  if (!IsCruxAutoTranslateEnabled()) {
     return false;
   }
 

@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_SPEEDREADER_PAGE_DISTILLER_H_
-#define BRAVE_BROWSER_SPEEDREADER_PAGE_DISTILLER_H_
+#ifndef CRUX_BROWSER_SPEEDREADER_PAGE_DISTILLER_H_
+#define CRUX_BROWSER_SPEEDREADER_PAGE_DISTILLER_H_
 
 #include <string>
 
@@ -14,7 +14,7 @@
 #include "base/observer_list.h"
 #include "base/observer_list_types.h"
 #include "base/values.h"
-#include "brave/components/speedreader/speedreader_util.h"
+#include "crux/components/speedreader/speedreader_util.h"
 #include "content/public/browser/weak_document_ptr.h"
 
 namespace content {
@@ -93,4 +93,4 @@ class PageDistiller {
 
 }  // namespace speedreader
 
-#endif  // BRAVE_BROWSER_SPEEDREADER_PAGE_DISTILLER_H_
+#endif  // CRUX_BROWSER_SPEEDREADER_PAGE_DISTILLER_H_

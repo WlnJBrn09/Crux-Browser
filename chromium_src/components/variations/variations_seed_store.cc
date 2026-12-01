@@ -45,7 +45,7 @@ const crypto::keypair::PublicKey& PublicKeyWrapper::GetPublicKey(
     return public_key;
   }
 
-  static constexpr uint8_t kBravePublicKeyBytes[] = {
+  static constexpr uint8_t kCruxPublicKeyBytes[] = {
       0x30, 0x59, 0x30, 0x13, 0x06, 0x07, 0x2a, 0x86, 0x48, 0xce, 0x3d, 0x02,
       0x01, 0x06, 0x08, 0x2a, 0x86, 0x48, 0xce, 0x3d, 0x03, 0x01, 0x07, 0x03,
       0x42, 0x00, 0x04, 0xbb, 0x6e, 0xed, 0x61, 0xf1, 0xfb, 0xf5, 0x4c, 0xfe,
@@ -56,18 +56,18 @@ const crypto::keypair::PublicKey& PublicKeyWrapper::GetPublicKey(
       0x88, 0xf9, 0xa1, 0x60, 0xc2, 0x6f, 0x84,
   };
 
-  static const base::NoDestructor<crypto::keypair::PublicKey> kBravePublicKey(
+  static const base::NoDestructor<crypto::keypair::PublicKey> kCruxPublicKey(
       [] {
-        auto brave_public_key =
+        auto crux_public_key =
             crypto::keypair::PublicKey::FromSubjectPublicKeyInfo(
-                kBravePublicKeyBytes);
-        DCHECK(brave_public_key);
-        return std::move(*brave_public_key);
+                kCruxPublicKeyBytes);
+        DCHECK(crux_public_key);
+        return std::move(*crux_public_key);
       }());
 
-  return *kBravePublicKey;
+  return *kCruxPublicKey;
 }
 
 }  // namespace variations
 
-#undef BRAVE_K_PUBLIC_KEY
+#undef CRUX_K_PUBLIC_KEY

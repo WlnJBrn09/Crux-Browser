@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Don't require accepting terms of service at first run on Linux.
 
-      Brave doesn't need to show terms-of-service dialog as terms are presented
+      Crux doesn't need to show terms-of-service dialog as terms are presented
       by onboarding. Upstream's dialog only populates the content string for
       the dialog (IDS_TERMS_TXT) in Chrome-branded builds. First run blocks in
       a nested run loop showing an empty modal dialog, which also hangs any

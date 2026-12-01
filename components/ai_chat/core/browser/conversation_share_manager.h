@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_CONVERSATION_SHARE_MANAGER_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_CONVERSATION_SHARE_MANAGER_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_CONVERSATION_SHARE_MANAGER_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_CONVERSATION_SHARE_MANAGER_H_
 
 #include <memory>
 #include <optional>
@@ -13,7 +13,7 @@
 #include "base/functional/callback.h"
 #include "base/memory/scoped_refptr.h"
 #include "base/memory/weak_ptr.h"
-#include "brave/components/api_request_helper/api_request_helper.h"
+#include "crux/components/api_request_helper/api_request_helper.h"
 #include "url/gurl.h"
 
 namespace network {
@@ -33,7 +33,7 @@ struct ConversationShareResult {
   std::string deletion_id;
 };
 
-// Uploads client-encrypted conversation contents to the Brave sharing server
+// Uploads client-encrypted conversation contents to the Crux sharing server
 // and builds the shareable viewer URL from the returned share id. The key used
 // to encrypt the contents never reaches this class or the server; the UI keeps
 // it and appends it to the returned URL as a fragment.
@@ -85,4 +85,4 @@ class ConversationShareManager {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_CONVERSATION_SHARE_MANAGER_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_CONVERSATION_SHARE_MANAGER_H_

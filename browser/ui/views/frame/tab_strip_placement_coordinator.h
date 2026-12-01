@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_FRAME_TAB_STRIP_PLACEMENT_COORDINATOR_H_
-#define BRAVE_BROWSER_UI_VIEWS_FRAME_TAB_STRIP_PLACEMENT_COORDINATOR_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_FRAME_TAB_STRIP_PLACEMENT_COORDINATOR_H_
+#define CRUX_BROWSER_UI_VIEWS_FRAME_TAB_STRIP_PLACEMENT_COORDINATOR_H_
 
 #include <optional>
 
@@ -13,7 +13,7 @@
 #include "base/memory/raw_ref.h"
 #include "base/types/pass_key.h"
 
-class BraveBrowserView;
+class CruxBrowserView;
 class BrowserWindowInterface;
 
 namespace views {
@@ -27,8 +27,8 @@ class View;
 class TabStripPlacementCoordinator {
  public:
   // Creates an instance for the specified browser view and tab strip region
-  // view. Instances may only be created and owned by BraveBrowserView.
-  TabStripPlacementCoordinator(base::PassKey<BraveBrowserView>,
+  // view. Instances may only be created and owned by CruxBrowserView.
+  TabStripPlacementCoordinator(base::PassKey<CruxBrowserView>,
                                BrowserWindowInterface* browser_window_interface,
                                views::View* tab_strip_region_view);
 
@@ -71,4 +71,4 @@ class TabStripPlacementCoordinator {
 
 using TabStripPlacementKind = TabStripPlacementCoordinator::PlacementKind;
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_FRAME_TAB_STRIP_PLACEMENT_COORDINATOR_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_FRAME_TAB_STRIP_PLACEMENT_COORDINATOR_H_

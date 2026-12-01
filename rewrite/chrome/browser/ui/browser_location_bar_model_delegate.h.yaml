@@ -8,9 +8,9 @@ substitutions:
       Rename ChromeLocationBarModelDelegate to
       ChromeLocationBarModelDelegate_ChromiumImpl.
 
-      This lets Brave shadow the upstream class with its own
+      This lets Crux shadow the upstream class with its own
       `BrowserLocationBarModelDelegate` that reuses the name and derives from
       the renamed upstream class.
     rename_class:
       class_name: ChromeLocationBarModelDelegate
-      rename: BraveLocationBarModelDelegate
+      rename: CruxLocationBarModelDelegate

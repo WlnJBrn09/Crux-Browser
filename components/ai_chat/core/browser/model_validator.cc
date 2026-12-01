@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/model_validator.h"
+#include "crux/components/ai_chat/core/browser/model_validator.h"
 
 #include "base/logging.h"
 #include "base/numerics/safe_math.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/net/base/url_util.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/net/base/url_util.h"
 #include "net/base/ip_address.h"
 
 class GURL;

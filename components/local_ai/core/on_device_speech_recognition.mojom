@@ -50,7 +50,7 @@ interface SpeechRecognitionFactoryHost {
 };
 
 // Browser-implemented, the engine's entry point. It is 1:1 with one
-// recognition. Brave's on-device speech recognition engine holds this remote
+// recognition. Crux's on-device speech recognition engine holds this remote
 // for the session's lifetime. The controller queues Start until the worker and
 // model are ready, then forwards to SpeechRecognitionFactory.CreateAsrStream.
 // Afterwards the AsrStream pipe runs between engine and worker directly.

@@ -9,9 +9,9 @@ import { Provider } from 'react-redux'
 import { bindActionCreators } from 'redux'
 import StyledComponentsProvider from '$web-common/StyledComponentsProvider'
 
-import Theme from 'brave-ui/theme/brave-default'
-import DarkTheme from 'brave-ui/theme/brave-dark'
-import BraveCoreThemeProvider from '../../common/BraveCoreThemeProvider'
+import Theme from 'crux-ui/theme/crux-default'
+import DarkTheme from 'crux-ui/theme/crux-dark'
+import CruxCoreThemeProvider from '../../common/CruxCoreThemeProvider'
 
 // Containers
 import App from './containers/App'
@@ -63,12 +63,12 @@ function initialize () {
   createRoot(document.getElementById('root')!).render(
     <StyledComponentsProvider>
       <Provider store={store}>
-        <BraveCoreThemeProvider
+        <CruxCoreThemeProvider
           dark={DarkTheme}
           light={Theme}
         >
           <App />
-        </BraveCoreThemeProvider>
+        </CruxCoreThemeProvider>
       </Provider>
     </StyledComponentsProvider>
   )

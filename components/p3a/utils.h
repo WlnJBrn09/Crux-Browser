@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_P3A_UTILS_H_
-#define BRAVE_COMPONENTS_P3A_UTILS_H_
+#ifndef CRUX_COMPONENTS_P3A_UTILS_H_
+#define CRUX_COMPONENTS_P3A_UTILS_H_
 
 #include "base/metrics/histogram_functions.h"
 #include "components/prefs/pref_service.h"
@@ -31,4 +31,4 @@ void RecordValueIfGreater(Enumeration value,
 
 }  // namespace p3a
 
-#endif  // BRAVE_COMPONENTS_P3A_UTILS_H_
+#endif  // CRUX_COMPONENTS_P3A_UTILS_H_

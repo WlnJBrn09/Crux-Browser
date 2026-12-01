@@ -87,7 +87,7 @@ class IncendiaryErrorHandler(_PresetLoggingHandler):
 
 
 # Baseline logging config installed at import time. Without this, debug
-# logs emitted during module import (e.g. `_compute_brave_core_path` in
+# logs emitted during module import (e.g. `_compute_crux_core_path` in
 # repository.py) would be dropped because entry-point `main()` functions
 # only call `logging.basicConfig` *after* their imports finish. Entry
 # points can still override this with `logging.basicConfig(..., force=True)`

@@ -11,7 +11,7 @@ import {microtasksFinished} from 'chrome://webui-test/test_util.js'
 
 import {TestPrefsBrowserProxy} from './test_prefs_browser_proxy.js'
 
-// The `*_on_exit` prefs that Brave registers in
+// The `*_on_exit` prefs that Crux registers in
 // chromium_src/components/browsing_data/core/pref_names.h.
 const ON_EXIT_PREF_KEYS = [
   'browser.clear_data.browsing_history_on_exit',
@@ -22,7 +22,7 @@ const ON_EXIT_PREF_KEYS = [
   'browser.clear_data.form_data_on_exit',
   'browser.clear_data.hosted_apps_data_on_exit',
   'browser.clear_data.site_settings_on_exit',
-  'browser.clear_data.brave_leo_on_exit',
+  'browser.clear_data.crux_leo_on_exit',
 ]
 
 interface OnExitPage extends HTMLElement {
@@ -32,7 +32,7 @@ interface OnExitPage extends HTMLElement {
 // The page lists upstream's data types, so a new one gets a checkbox bound to
 // an `_on_exit` pref that doesn't exist, which throws when the page reads it.
 // Check that every rendered checkbox has a registered pref.
-suite('BraveClearBrowsingDataOnExitPage', () => {
+suite('CruxClearBrowsingDataOnExitPage', () => {
   let page: OnExitPage
 
   setup(async () => {
@@ -48,7 +48,7 @@ suite('BraveClearBrowsingDataOnExitPage', () => {
     await PrefService.getInstance().whenInitialized()
 
     page = document.createElement(
-              'settings-brave-clear-browsing-data-on-exit-page') as OnExitPage
+              'settings-crux-clear-browsing-data-on-exit-page') as OnExitPage
     document.body.appendChild(page)
     await microtasksFinished()
   })

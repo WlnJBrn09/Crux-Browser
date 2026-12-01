@@ -8,7 +8,7 @@
 #include "base/base_paths.h"
 #include "base/path_service.h"
 #include "base/time/time.h"
-#include "brave/components/tor/tor_file_watcher.h"
+#include "crux/components/tor/tor_file_watcher.h"
 #include "build/build_config.h"
 #include "content/public/test/browser_task_environment.h"
 #include "testing/gtest/include/gtest/gtest.h"
@@ -68,7 +68,7 @@ class TorFileWatcherTest : public testing::Test {
   void SetUp() override {
     testing::Test::SetUp();
     test_data_dir_ = base::PathService::CheckedGet(base::DIR_SRC_TEST_DATA_ROOT)
-                         .Append(FILE_PATH_LITERAL("brave"))
+                         .Append(FILE_PATH_LITERAL("crux"))
                          .Append(FILE_PATH_LITERAL("test"))
                          .Append(FILE_PATH_LITERAL("data"));
   }

@@ -8,9 +8,9 @@
 #include <array>
 
 #include "base/compiler_specific.h"
-#include "brave/components/brave_shields/core/common/farbling_prng.h"
-#include "brave/third_party/blink/renderer/brave_farbling_constants.h"
-#include "brave/third_party/blink/renderer/core/farbling/brave_session_cache.h"
+#include "crux/components/crux_shields/core/common/farbling_prng.h"
+#include "crux/third_party/blink/renderer/crux_farbling_constants.h"
+#include "crux/third_party/blink/renderer/core/farbling/crux_session_cache.h"
 #include "third_party/blink/public/platform/web_content_settings_client.h"
 
 #define OnSetVoiceList OnSetVoiceList_ChromiumImpl
@@ -22,16 +22,16 @@ namespace blink {
 void SpeechSynthesis::OnSetVoiceList(
     Vector<mojom::blink::SpeechSynthesisVoicePtr> mojom_voices) {
   voice_list_.clear();
-  BraveFarblingLevel farbling_level = brave::GetBraveFarblingLevelFor(
+  CruxFarblingLevel farbling_level = crux::GetCruxFarblingLevelFor(
       GetExecutionContext(),
-      ContentSettingsType::BRAVE_WEBCOMPAT_SPEECH_SYNTHESIS,
-      BraveFarblingLevel::OFF);
-  if (farbling_level == BraveFarblingLevel::OFF) {
+      ContentSettingsType::CRUX_WEBCOMPAT_SPEECH_SYNTHESIS,
+      CruxFarblingLevel::OFF);
+  if (farbling_level == CruxFarblingLevel::OFF) {
     // farbling off -> call upstream function
     OnSetVoiceList_ChromiumImpl(std::move(mojom_voices));
     return;
   }
-  if (farbling_level == BraveFarblingLevel::MAXIMUM) {
+  if (farbling_level == CruxFarblingLevel::MAXIMUM) {
     // maximum farbling -> return empty voice list
     VoicesDidChange();
     return;
@@ -43,8 +43,8 @@ void SpeechSynthesis::OnSetVoiceList(
       if (ExecutionContext* context = GetExecutionContext()) {
         fake_voice = mojom_voice.Clone();
         fake_voice->is_default = false;
-        brave_shields::FarblingPRNG prng =
-            brave::BraveSessionCache::From(*context)
+        crux_shields::FarblingPRNG prng =
+            crux::CruxSessionCache::From(*context)
                 .MakePseudoRandomGenerator();
         auto kFakeNames = std::to_array<const char*>(
             {"Hubert", "Vernon", "Rudolph", "Clayton", "Irving", "Wilson",

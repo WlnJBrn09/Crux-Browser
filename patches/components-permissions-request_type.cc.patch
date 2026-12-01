@@ -1,27 +1,27 @@
 diff --git a/components/permissions/request_type.cc b/components/permissions/request_type.cc
-index 0d93a4cd0462538ca0a10bfd5cacbb4a39a9a520..907fdb0ffc3239748e740a5e9867a9bdce56842f 100644
+index 0d93a4cd0462538ca0a10bfd5cacbb4a39a9a520..a2bbeade6cbedaf3c9b61fc4cda894fdefb2207f 100644
 --- a/components/permissions/request_type.cc
 +++ b/components/permissions/request_type.cc
-@@ -10,6 +10,7 @@
- #include "base/containers/fixed_flat_set.h"
- #include "base/feature_list.h"
- #include "base/notreached.h"
-+#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
- #include "build/build_config.h"
- #include "components/content_settings/core/common/content_settings_utils.h"
- #include "components/content_settings/core/common/features.h"
+@@ -16,6 +16,7 @@
+ #include "components/permissions/features.h"
+ #include "components/permissions/permission_request.h"
+ #include "components/permissions/permissions_client.h"
++#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
+ #include "third_party/blink/public/public_buildflags.h"
+ #include "ui/base/ui_base_features.h"
+ 
 @@ -74,6 +75,15 @@ int GetIconIdAndroid(RequestType type) {
        return IDR_ANDROID_STORAGE_ACCESS;
      case RequestType::kWindowManagement:
        return IDR_ANDROID_INFOBAR_WINDOW_MANAGEMENT;
 +    case RequestType::kWidevine:
-+    case RequestType::kBraveEthereum:
-+    case RequestType::kBraveSolana:
-+    case RequestType::kBraveCardano:
-+    case RequestType::kBravePolkadot:
-+    case RequestType::kBraveGoogleSignInPermission:
-+    case RequestType::kBraveOnDeviceSpeechModel:
-+    case RequestType::kBraveOpenAIChat:
++    case RequestType::kCruxEthereum:
++    case RequestType::kCruxSolana:
++    case RequestType::kCruxCardano:
++    case RequestType::kCruxPolkadot:
++    case RequestType::kCruxGoogleSignInPermission:
++    case RequestType::kCruxOnDeviceSpeechModel:
++    case RequestType::kCruxOpenAIChat:
 +      return IDR_ANDROID_INFOBAR_PERMISSION_COOKIE;
    }
    NOTREACHED();
@@ -31,13 +31,13 @@ index 0d93a4cd0462538ca0a10bfd5cacbb4a39a9a520..907fdb0ffc3239748e740a5e9867a9bd
                   ? vector_icons::kFolderFilledIcon
                   : vector_icons::kFolderOldIcon;
 +    case RequestType::kWidevine:
-+    case RequestType::kBraveEthereum:
-+    case RequestType::kBraveSolana:
-+    case RequestType::kBraveCardano:
-+    case RequestType::kBravePolkadot:
-+    case RequestType::kBraveGoogleSignInPermission:
-+    case RequestType::kBraveOnDeviceSpeechModel:
-+    case RequestType::kBraveOpenAIChat:
++    case RequestType::kCruxEthereum:
++    case RequestType::kCruxSolana:
++    case RequestType::kCruxCardano:
++    case RequestType::kCruxPolkadot:
++    case RequestType::kCruxGoogleSignInPermission:
++    case RequestType::kCruxOnDeviceSpeechModel:
++    case RequestType::kCruxOpenAIChat:
 +      return vector_icons::kExtensionOldIcon;
    }
    NOTREACHED();
@@ -46,20 +46,20 @@ index 0d93a4cd0462538ca0a10bfd5cacbb4a39a9a520..907fdb0ffc3239748e740a5e9867a9bd
  #endif
      case ContentSettingsType::FEDERATED_IDENTITY_API:
        return RequestType::kIdentityProvider;
-+#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-+    case ContentSettingsType::BRAVE_ETHEREUM:
-+      return RequestType::kBraveEthereum;
-+    case ContentSettingsType::BRAVE_SOLANA:
-+      return RequestType::kBraveSolana;
-+    case ContentSettingsType::BRAVE_CARDANO:
-+      return RequestType::kBraveCardano;
-+    case ContentSettingsType::BRAVE_POLKADOT:
-+      return RequestType::kBravePolkadot;
++#if BUILDFLAG(ENABLE_CRUX_WALLET)
++    case ContentSettingsType::CRUX_ETHEREUM:
++      return RequestType::kCruxEthereum;
++    case ContentSettingsType::CRUX_SOLANA:
++      return RequestType::kCruxSolana;
++    case ContentSettingsType::CRUX_CARDANO:
++      return RequestType::kCruxCardano;
++    case ContentSettingsType::CRUX_POLKADOT:
++      return RequestType::kCruxPolkadot;
 +#endif
-+    case ContentSettingsType::BRAVE_GOOGLE_SIGN_IN:
-+      return RequestType::kBraveGoogleSignInPermission;
-+    case ContentSettingsType::BRAVE_OPEN_AI_CHAT:
-+      return RequestType::kBraveOpenAIChat;
++    case ContentSettingsType::CRUX_GOOGLE_SIGN_IN:
++      return RequestType::kCruxGoogleSignInPermission;
++    case ContentSettingsType::CRUX_OPEN_AI_CHAT:
++      return RequestType::kCruxOpenAIChat;
 +    case ContentSettingsType::DEFAULT:
 +      return RequestType::kWidevine;
      default:
@@ -69,20 +69,20 @@ index 0d93a4cd0462538ca0a10bfd5cacbb4a39a9a520..907fdb0ffc3239748e740a5e9867a9bd
      case RequestType::kWebAppInstallation:
        return ContentSettingsType::WEB_APP_INSTALLATION;
  #endif  // !BUILDFLAG(IS_ANDROID) && !BUILDFLAG(IS_IOS)
-+    case RequestType::kBraveGoogleSignInPermission:
-+      return ContentSettingsType::BRAVE_GOOGLE_SIGN_IN;
-+#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-+    case RequestType::kBraveEthereum:
-+      return ContentSettingsType::BRAVE_ETHEREUM;
-+    case RequestType::kBraveSolana:
-+      return ContentSettingsType::BRAVE_SOLANA;
-+    case RequestType::kBraveCardano:
-+      return ContentSettingsType::BRAVE_CARDANO;
-+    case RequestType::kBravePolkadot:
-+      return ContentSettingsType::BRAVE_POLKADOT;
++    case RequestType::kCruxGoogleSignInPermission:
++      return ContentSettingsType::CRUX_GOOGLE_SIGN_IN;
++#if BUILDFLAG(ENABLE_CRUX_WALLET)
++    case RequestType::kCruxEthereum:
++      return ContentSettingsType::CRUX_ETHEREUM;
++    case RequestType::kCruxSolana:
++      return ContentSettingsType::CRUX_SOLANA;
++    case RequestType::kCruxCardano:
++      return ContentSettingsType::CRUX_CARDANO;
++    case RequestType::kCruxPolkadot:
++      return ContentSettingsType::CRUX_POLKADOT;
 +#endif
-+    case RequestType::kBraveOpenAIChat:
-+      return ContentSettingsType::BRAVE_OPEN_AI_CHAT;
++    case RequestType::kCruxOpenAIChat:
++      return ContentSettingsType::CRUX_OPEN_AI_CHAT;
        // Not associated with a ContentSettingsType.
  #if !BUILDFLAG(IS_ANDROID) && !BUILDFLAG(IS_IOS)
      case RequestType::kAmbientLogin:
@@ -91,12 +91,12 @@ index 0d93a4cd0462538ca0a10bfd5cacbb4a39a9a520..907fdb0ffc3239748e740a5e9867a9bd
      case RequestType::kRegisterProtocolHandler:
  #endif  // !BUILDFLAG(IS_ANDROID) && !BUILDFLAG(IS_IOS)
 +    case RequestType::kWidevine:
-+    case RequestType::kBraveOnDeviceSpeechModel:
-+#if !BUILDFLAG(ENABLE_BRAVE_WALLET)
-+    case RequestType::kBraveEthereum:
-+    case RequestType::kBraveSolana:
-+    case RequestType::kBraveCardano:
-+    case RequestType::kBravePolkadot:
++    case RequestType::kCruxOnDeviceSpeechModel:
++#if !BUILDFLAG(ENABLE_CRUX_WALLET)
++    case RequestType::kCruxEthereum:
++    case RequestType::kCruxSolana:
++    case RequestType::kCruxCardano:
++    case RequestType::kCruxPolkadot:
 +#endif
        return std::nullopt;
    }
@@ -107,28 +107,28 @@ index 0d93a4cd0462538ca0a10bfd5cacbb4a39a9a520..907fdb0ffc3239748e740a5e9867a9bd
        return "identity_provider";
 +    case permissions::RequestType::kWidevine:
 +      return "widevine";
-+#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-+    case permissions::RequestType::kBraveEthereum:
-+      return "brave_ethereum";
-+    case permissions::RequestType::kBraveSolana:
-+      return "brave_solana";
-+    case permissions::RequestType::kBraveCardano:
-+      return "brave_cardano";
-+    case permissions::RequestType::kBravePolkadot:
-+      return "brave_polkadot";
++#if BUILDFLAG(ENABLE_CRUX_WALLET)
++    case permissions::RequestType::kCruxEthereum:
++      return "crux_ethereum";
++    case permissions::RequestType::kCruxSolana:
++      return "crux_solana";
++    case permissions::RequestType::kCruxCardano:
++      return "crux_cardano";
++    case permissions::RequestType::kCruxPolkadot:
++      return "crux_polkadot";
 +#else
-+    case permissions::RequestType::kBraveEthereum:
-+    case permissions::RequestType::kBraveSolana:
-+    case permissions::RequestType::kBraveCardano:
-+    case permissions::RequestType::kBravePolkadot:
++    case permissions::RequestType::kCruxEthereum:
++    case permissions::RequestType::kCruxSolana:
++    case permissions::RequestType::kCruxCardano:
++    case permissions::RequestType::kCruxPolkadot:
 +      NOTREACHED();
 +#endif
-+    case permissions::RequestType::kBraveGoogleSignInPermission:
-+      return "brave_google_sign_in";
-+    case permissions::RequestType::kBraveOnDeviceSpeechModel:
-+      return "brave_on_device_speech_model";
-+    case permissions::RequestType::kBraveOpenAIChat:
-+      return "brave_ai_chat";
++    case permissions::RequestType::kCruxGoogleSignInPermission:
++      return "crux_google_sign_in";
++    case permissions::RequestType::kCruxOnDeviceSpeechModel:
++      return "crux_on_device_speech_model";
++    case permissions::RequestType::kCruxOpenAIChat:
++      return "crux_ai_chat";
    }
  
    return nullptr;

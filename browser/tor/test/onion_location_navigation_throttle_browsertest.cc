@@ -6,13 +6,13 @@
 #include <memory>
 
 #include "base/test/run_until.h"
-#include "brave/browser/tor/tor_profile_manager.h"
-#include "brave/browser/tor/tor_profile_service_factory.h"
-#include "brave/browser/ui/browser_commands.h"
-#include "brave/components/tor/onion_location_tab_helper.h"
-#include "brave/components/tor/tor_navigation_throttle.h"
-#include "brave/grit/brave_generated_resources.h"
-#include "brave/net/proxy_resolution/proxy_config_service_tor.h"
+#include "crux/browser/tor/tor_profile_manager.h"
+#include "crux/browser/tor/tor_profile_service_factory.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/components/tor/onion_location_tab_helper.h"
+#include "crux/components/tor/tor_navigation_throttle.h"
+#include "crux/grit/crux_generated_resources.h"
+#include "crux/net/proxy_resolution/proxy_config_service_tor.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/resource_coordinator/lifecycle_unit_state.mojom.h"
 #include "chrome/browser/resource_coordinator/tab_lifecycle_unit_external.h"
@@ -42,7 +42,7 @@ constexpr char kTestOnionPath[] = "/onion";
 constexpr char kTestOnionURL[] = "https://brave.onion/,https://brave2.onion";
 constexpr char kTestOnionURL2[] = "https://brave3.onion/";
 constexpr char kTestInvalidScheme[] = "/invalid_scheme";
-constexpr char kTestInvalidSchemeURL[] = "brave://brave.onion";
+constexpr char kTestInvalidSchemeURL[] = "crux://brave.onion";
 constexpr char kTestNotOnion[] = "/not_onion";
 constexpr char kTestNotOnionURL[] = "https://brave.com";
 constexpr char kTestErrorPage[] = "/errorpage";

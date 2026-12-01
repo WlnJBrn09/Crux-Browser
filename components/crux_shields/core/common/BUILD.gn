@@ -1,0 +1,78 @@
+# Copyright (c) 2023 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//mojo/public/tools/bindings/mojom.gni")
+
+static_library("common") {
+  sources = [
+    "crux_shield_constants.h",
+    "crux_shield_utils.cc",
+    "crux_shield_utils.h",
+    "crux_shields_settings_values.h",
+    "farbling_prng.h",
+    "features.cc",
+    "features.h",
+    "pref_names.h",
+  ]
+
+  if (!is_android) {
+    sources += [ "crux_shield_localized_strings.h" ]
+  }
+
+  public_deps = [ "//crux/components/resources:strings" ]
+
+  deps = [
+    "//base",
+    "//crux/components/crux_shields/core/common:mojom",
+    "//crux/components/crux_shields/core/common:mojom_shared__generator",
+    "//crux/components/webcompat/core/common",
+    "//components/content_settings/core/common",
+    "//crypto",
+    "//net",
+    "//ui/base",
+    "//url",
+  ]
+}
+
+mojom_component("mojom") {
+  output_prefix = "crux_shields_mojom"
+  macro_prefix = "CRUX_SHIELDS_MOJOM"
+
+  generate_java = true
+  sources = [
+    "crux_shields.mojom",
+    "crux_shields_panel.mojom",
+    "filter_list.mojom",
+    "shields_settings.mojom",
+  ]
+
+  deps = [
+    "//components/content_settings/core/common:content_settings_types",
+    "//components/content_settings/core/common:mojo_bindings",
+  ]
+
+  public_deps = [
+    "//mojo/public/mojom/base",
+    "//ui/gfx/geometry/mojom",
+    "//url/mojom:url_mojom_gurl",
+  ]
+
+  generate_blink = true
+  export_class_attribute_blink = "BLINK_PLATFORM_EXPORT"
+  export_define_blink = "BLINK_PLATFORM_IMPLEMENTATION=1"
+  export_header_blink = "third_party/blink/public/platform/web_common.h"
+}
+
+source_set("unit_tests") {
+  testonly = true
+
+  sources = [ "crux_shields_settings_values_unittest.cc" ]
+
+  deps = [
+    ":common",
+    "//base",
+    "//testing/gtest",
+  ]
+}

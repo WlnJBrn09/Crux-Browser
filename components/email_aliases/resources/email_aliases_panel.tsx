@@ -20,10 +20,10 @@ import {
   EmailAliasesService,
   EmailAliasesPanelHandlerInterface,
   EmailAliasesPanelHandler,
-} from 'gen/brave/components/email_aliases/email_aliases.mojom-webui.js'
+} from 'gen/crux/components/email_aliases/email_aliases.mojom-webui.js'
 import {
   useEmailAliases,
-  useBraveAccountState,
+  useCruxAccountState,
   getLoggedInEmail,
   isAccountLoggedIn,
 } from './content/use_email_aliases'
@@ -75,7 +75,7 @@ export const EmailAliasesPanel = ({
   emailAliasesPanelHandler: EmailAliasesPanelHandlerInterface
   bindObserver: (observer: EmailAliasesServiceObserverInterface) => () => void
 }) => {
-  const accountState = useBraveAccountState()
+  const accountState = useCruxAccountState()
   if (!isAccountLoggedIn(accountState)) {
     return null
   }
@@ -99,7 +99,7 @@ const mount = () => {
     emailAliasesService.addObserver(observerRemote)
     return () => observerReceiver.$.close()
   }
-  setIconBasePath('//resources/brave-icons')
+  setIconBasePath('//resources/crux-icons')
   createRoot(rootElement).render(
     <StyleSheetManager shouldForwardProp={shouldForwardProp}>
       <EmailAliasesPanel

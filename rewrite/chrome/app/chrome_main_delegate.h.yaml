@@ -5,16 +5,16 @@
 
 substitutions:
   - description: |
-      Give ChromeMainDelegate a BraveContentClient
+      Give ChromeMainDelegate a CruxContentClient
 
-      Brave subclasses ChromeContentClient as BraveContentClient, so the
+      Crux subclasses ChromeContentClient as CruxContentClient, so the
       content client member should be ours instead of upstream's.
     rename_class:
       class_name: ChromeContentClient
-      rename: BraveContentClient
+      rename: CruxContentClient
 
   - description: |-
       Include what the substitutions above use
     add_include:
       header:
-        - brave/common/brave_content_client.h
+        - crux/common/crux_content_client.h

@@ -3,11 +3,11 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_COMMANDS_DEFAULT_ACCELERATORS_H_
-#define BRAVE_BROWSER_UI_COMMANDS_DEFAULT_ACCELERATORS_H_
+#ifndef CRUX_BROWSER_UI_COMMANDS_DEFAULT_ACCELERATORS_H_
+#define CRUX_BROWSER_UI_COMMANDS_DEFAULT_ACCELERATORS_H_
 
 #include "base/containers/flat_set.h"
-#include "brave/components/commands/browser/accelerator_pref_manager.h"
+#include "crux/components/commands/browser/accelerator_pref_manager.h"
 #include "build/build_config.h"
 #include "ui/base/accelerators/accelerator.h"
 
@@ -54,4 +54,4 @@ const DefaultAccelerators& GetGlobalAccelerators();
 
 }  // namespace commands
 
-#endif  // BRAVE_BROWSER_UI_COMMANDS_DEFAULT_ACCELERATORS_H_
+#endif  // CRUX_BROWSER_UI_COMMANDS_DEFAULT_ACCELERATORS_H_

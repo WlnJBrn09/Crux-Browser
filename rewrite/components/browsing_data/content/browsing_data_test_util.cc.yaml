@@ -7,7 +7,7 @@ substitutions:
   - description: |
       Verify a cookie write landed before SetDataForType(WebContents*) returns.
 
-      Brave disables Chromium's cookie IPC cache optimization (Ephemeral
+      Crux disables Chromium's cookie IPC cache optimization (Ephemeral
       Storage can switch the cookie backend at runtime), so document.cookie
       always goes through IPC. Without a round trip through
       RestrictedCookieManager, a set() immediately followed by a read on a

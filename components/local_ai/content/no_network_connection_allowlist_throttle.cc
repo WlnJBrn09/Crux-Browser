@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/local_ai/content/no_network_connection_allowlist_throttle.h"
+#include "crux/components/local_ai/content/no_network_connection_allowlist_throttle.h"
 
 #include "base/check.h"
 #include "base/feature_list.h"
-#include "brave/components/local_ai/core/url_constants.h"
+#include "crux/components/local_ai/core/url_constants.h"
 #include "content/public/common/url_constants.h"
 #include "net/http/http_response_headers.h"
 #include "services/network/public/cpp/connection_allowlist_parser.h"

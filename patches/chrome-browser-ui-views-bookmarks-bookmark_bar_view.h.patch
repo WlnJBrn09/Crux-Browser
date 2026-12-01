@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/ui/views/bookmarks/bookmark_bar_view.h b/chrome/browser/ui/views/bookmarks/bookmark_bar_view.h
-index 8f00550c7d1aa85e38961ffde5af0b3e64edd74e..3b2f23859f446b136787e05bc6c253b2099bf15f 100644
+index 8f00550c7d1aa85e38961ffde5af0b3e64edd74e..eaf55074bba1453e578a48876ff58e18951676ef 100644
 --- a/chrome/browser/ui/views/bookmarks/bookmark_bar_view.h
 +++ b/chrome/browser/ui/views/bookmarks/bookmark_bar_view.h
 @@ -264,6 +264,7 @@ class BookmarkBarView
        int available_width);
  
   private:
-+  friend class BraveBookmarkBarView;
++  friend class CruxBookmarkBarView;
    using BookmarkButtonAndNode =
        std::pair<raw_ptr<views::LabelButton>,
                  raw_ptr<const bookmarks::BookmarkNode>>;

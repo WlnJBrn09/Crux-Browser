@@ -5,17 +5,17 @@
 
 #include "chrome/browser/ui/webui/settings/site_settings_handler.h"
 
-#include "brave/browser/ui/webui/settings/brave_site_settings_handler.h"
+#include "crux/browser/ui/webui/settings/crux_site_settings_handler.h"
 
-#define SiteSettingsHandler BraveSiteSettingsHandler
+#define SiteSettingsHandler CruxSiteSettingsHandler
 #include <chrome/browser/ui/webui/settings/site_settings_handler_unittest.cc>
 #undef SiteSettingsHandler
 
 namespace settings {
 
 // Confirm that when the user clears unpartitioned storage, or the eTLD+1 group,
-// Brave Shields Metadata is also cleared.
-TEST_F(SiteSettingsHandlerTest, ClearBraveShieldMetadata) {
+// Crux Shields Metadata is also cleared.
+TEST_F(SiteSettingsHandlerTest, ClearCruxShieldMetadata) {
   const GURL urls[] = {
       GURL("https://example.com/"),
       GURL("https://www.example.com"),
@@ -32,7 +32,7 @@ TEST_F(SiteSettingsHandlerTest, ClearBraveShieldMetadata) {
   // Add metadata for the hosts.
   for (const auto& url : urls) {
     host_content_settings_map->SetWebsiteSettingDefaultScope(
-        url, url, ContentSettingsType::BRAVE_SHIELDS_METADATA,
+        url, url, ContentSettingsType::CRUX_SHIELDS_METADATA,
         base::Value(shields_metadata.Clone()));
   }
 
@@ -40,7 +40,7 @@ TEST_F(SiteSettingsHandlerTest, ClearBraveShieldMetadata) {
   // present.
   EXPECT_EQ(2U, host_content_settings_map
                     ->GetSettingsForOneType(
-                        ContentSettingsType::BRAVE_SHIELDS_METADATA)
+                        ContentSettingsType::CRUX_SHIELDS_METADATA)
                     .size());
 
   // Clear at the eTLD+1 level and ensure affected origins are cleared.
@@ -49,7 +49,7 @@ TEST_F(SiteSettingsHandlerTest, ClearBraveShieldMetadata) {
   handler()->HandleClearSiteGroupDataAndCookies(args);
   ContentSettingsForOneType shields_metadata_settings =
       host_content_settings_map->GetSettingsForOneType(
-          ContentSettingsType::BRAVE_SHIELDS_METADATA);
+          ContentSettingsType::CRUX_SHIELDS_METADATA);
   ASSERT_EQ(1U, shields_metadata_settings.size());
 
   // Expect www.google.com to be the remaining entry.
@@ -66,7 +66,7 @@ TEST_F(SiteSettingsHandlerTest, ClearBraveShieldMetadata) {
 
   // Validate the shields metadata has been cleared.
   shields_metadata_settings = host_content_settings_map->GetSettingsForOneType(
-      ContentSettingsType::BRAVE_SHIELDS_METADATA);
+      ContentSettingsType::CRUX_SHIELDS_METADATA);
   EXPECT_EQ(0U, shields_metadata_settings.size());
 }
 

@@ -1,0 +1,28 @@
+# Copyright (c) 2026 The Crux Browser Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+# Stateless helpers only, so linking this into several components (browser,
+# Blink) in component builds is safe.
+static_library("common") {
+  sources = [
+    "crux_mouse_math.cc",
+    "crux_mouse_math.h",
+  ]
+  public_deps = [
+    "//base",
+    "//ui/gfx/geometry",
+  ]
+}
+
+source_set("unit_tests") {
+  testonly = true
+  sources = [ "crux_mouse_unittest.cc" ]
+  deps = [
+    ":common",
+    "//base",
+    "//testing/gtest",
+    "//ui/gfx:test_support",
+  ]
+}

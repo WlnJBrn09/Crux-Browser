@@ -3,14 +3,14 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_PSST_PSST_UI_DESKTOP_PRESENTER_H_
-#define BRAVE_BROWSER_PSST_PSST_UI_DESKTOP_PRESENTER_H_
+#ifndef CRUX_BROWSER_PSST_PSST_UI_DESKTOP_PRESENTER_H_
+#define CRUX_BROWSER_PSST_PSST_UI_DESKTOP_PRESENTER_H_
 
 #include "base/memory/raw_ptr.h"
 #include "base/memory/raw_ref.h"
 #include "base/memory/weak_ptr.h"
-#include "brave/browser/psst/psst_ui_presenter.h"
-#include "brave/browser/ui/views/page_action/psst_action_controller.h"
+#include "crux/browser/psst/psst_ui_presenter.h"
+#include "crux/browser/ui/views/page_action/psst_action_controller.h"
 #include "chrome/browser/ui/dialogs/browser_dialogs.h"
 #include "ui/web_dialogs/web_dialog_delegate.h"
 
@@ -105,4 +105,4 @@ class PsstUiDesktopPresenter
 
 }  // namespace psst
 
-#endif  // BRAVE_BROWSER_PSST_PSST_UI_DESKTOP_PRESENTER_H_
+#endif  // CRUX_BROWSER_PSST_PSST_UI_DESKTOP_PRESENTER_H_

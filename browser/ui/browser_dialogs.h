@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_BROWSER_DIALOGS_H_
-#define BRAVE_BROWSER_UI_BROWSER_DIALOGS_H_
+#ifndef CRUX_BROWSER_UI_BROWSER_DIALOGS_H_
+#define CRUX_BROWSER_UI_BROWSER_DIALOGS_H_
 
 #include "base/functional/callback_forward.h"
-#include "brave/components/brave_vpn/common/buildflags/buildflags.h"
-#include "brave/components/text_recognition/common/buildflags/buildflags.h"
+#include "crux/components/crux_vpn/common/buildflags/buildflags.h"
+#include "crux/components/text_recognition/common/buildflags/buildflags.h"
 
 class BrowserWindowInterface;
 class SkBitmap;
@@ -17,7 +17,7 @@ namespace content {
 class WebContents;
 }  // namespace content
 
-namespace brave {
+namespace crux {
 
 // Tab restore dialog will be launched after ask dialog is closed.
 void ShowCrashReportPermissionAskDialog(BrowserWindowInterface* browser);
@@ -31,9 +31,9 @@ void ShowTextRecognitionDialog(content::WebContents* web_contents,
                                const SkBitmap& image);
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
-void ShowBraveVpnIKEv2FallbackDialog();
+#if BUILDFLAG(ENABLE_CRUX_VPN)
+void ShowCruxVpnIKEv2FallbackDialog();
 #endif
-}  // namespace brave
+}  // namespace crux
 
-#endif  // BRAVE_BROWSER_UI_BROWSER_DIALOGS_H_
+#endif  // CRUX_BROWSER_UI_BROWSER_DIALOGS_H_

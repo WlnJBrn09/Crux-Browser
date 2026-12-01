@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_PSST_CORE_BROWSER_PSST_SETTINGS_SERVICE_H_
-#define BRAVE_COMPONENTS_PSST_CORE_BROWSER_PSST_SETTINGS_SERVICE_H_
+#ifndef CRUX_COMPONENTS_PSST_CORE_BROWSER_PSST_SETTINGS_SERVICE_H_
+#define CRUX_COMPONENTS_PSST_CORE_BROWSER_PSST_SETTINGS_SERVICE_H_
 
 #include <string>
 
@@ -13,7 +13,7 @@
 #include "base/memory/raw_ref.h"
 #include "base/memory/weak_ptr.h"
 #include "base/observer_list.h"
-#include "brave/components/psst/core/common/psst_metadata_schema.h"
+#include "crux/components/psst/core/common/psst_metadata_schema.h"
 #include "components/content_settings/core/browser/host_content_settings_map.h"
 #include "components/keyed_service/core/keyed_service.h"
 #include "components/prefs/pref_change_registrar.h"
@@ -72,12 +72,12 @@ class PsstSettingsService : public KeyedService {
   int GetInfobarDeclinedCount(const url::Origin& origin);
 
   // Records that the PSST infobar was shown for `origin`. No-op unless `origin`
-  // is https. The count is persisted in the origin's BRAVE_PSST website
+  // is https. The count is persisted in the origin's CRUX_PSST website
   // setting.
   void IncrementInfobarShownCount(const url::Origin& origin);
 
   // Records that the PSST infobar was declined for `origin`. No-op unless
-  // `origin` is https. The count is persisted in the origin's BRAVE_PSST
+  // `origin` is https. The count is persisted in the origin's CRUX_PSST
   // website setting.
   void IncrementInfobarDeclineCount(const url::Origin& origin);
 
@@ -97,4 +97,4 @@ class PsstSettingsService : public KeyedService {
 
 }  // namespace psst
 
-#endif  // BRAVE_COMPONENTS_PSST_CORE_BROWSER_PSST_SETTINGS_SERVICE_H_
+#endif  // CRUX_COMPONENTS_PSST_CORE_BROWSER_PSST_SETTINGS_SERVICE_H_

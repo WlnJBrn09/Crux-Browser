@@ -10,7 +10,7 @@
 #   'lxml==4.9.3'
 # ]
 # ///
-"""Fails if an upstream GRD/GRDP file has strings that Brave rebrands but is
+"""Fails if an upstream GRD/GRDP file has strings that Crux rebrands but is
 not in the localization mapping. Reads pristine files from Chromium's HEAD."""
 
 import argparse
@@ -18,10 +18,10 @@ import os
 import subprocess
 import sys
 
-BRAVE_SOURCE_ROOT = os.path.abspath(os.path.dirname(os.path.dirname(__file__)))
-SRC_SOURCE_ROOT = os.path.dirname(BRAVE_SOURCE_ROOT)
+CRUX_SOURCE_ROOT = os.path.abspath(os.path.dirname(os.path.dirname(__file__)))
+SRC_SOURCE_ROOT = os.path.dirname(CRUX_SOURCE_ROOT)
 
-sys.path.insert(0, os.path.join(BRAVE_SOURCE_ROOT, 'script'))
+sys.path.insert(0, os.path.join(CRUX_SOURCE_ROOT, 'script'))
 
 from lib.l10n.grd_coverage import find_unmapped  # pylint: disable=wrong-import-position  # noqa: E402
 
@@ -54,7 +54,7 @@ def main():
         return 0
 
     print(
-        'These upstream files have strings that Brave rebrands but are not in '
+        'These upstream files have strings that Crux rebrands but are not in '
         'the localization mapping (build/commands/lib/l10nUtil.ts). Add them '
         'there and in build/commands/lib/branding.js, or allowlist them with '
         'a reason in script/lib/l10n/grd_coverage.py:'

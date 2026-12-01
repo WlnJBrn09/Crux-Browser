@@ -3,9 +3,9 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/tabs/brave_tab_hover_card_controller.h"
+#include "crux/browser/ui/views/tabs/crux_tab_hover_card_controller.h"
 #include "chrome/browser/ui/views/tabs/tab_strip.h"
 
-#define TabHoverCardController BraveTabHoverCardController
+#define TabHoverCardController CruxTabHoverCardController
 #include <chrome/browser/ui/views/tabs/tab_unittest.cc>
 #undef TabHoverCardController

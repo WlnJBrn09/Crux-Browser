@@ -3,13 +3,13 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at http://mozilla.org/MPL/2.0/.
 
-import("//brave/components/brave_page_graph/common/buildflags.gni")
+import("//crux/components/crux_page_graph/common/buildflags.gni")
 
-brave_v8_headers_sources = []
-brave_v8_headers_public_deps =
-    [ "//brave/components/brave_page_graph/common:buildflags" ]
+crux_v8_headers_sources = []
+crux_v8_headers_public_deps =
+    [ "//crux/components/crux_page_graph/common:buildflags" ]
 
-if (enable_brave_page_graph) {
-  brave_v8_headers_sources +=
-      [ "//brave/v8/include/v8-isolate-page-graph-utils.h" ]
+if (enable_crux_page_graph) {
+  crux_v8_headers_sources +=
+      [ "//crux/v8/include/v8-isolate-page-graph-utils.h" ]
 }

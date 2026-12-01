@@ -1,0 +1,21 @@
+diff --git a/ui/platform_window/extensions/wayland_extension.h b/ui/platform_window/extensions/wayland_extension.h
+index 2fba9cd0d61e21124fd500307a6bede882ab2a54..5852595d3b697762c6d536d6cd2816fbbbf2e354 100644
+--- a/ui/platform_window/extensions/wayland_extension.h
++++ b/ui/platform_window/extensions/wayland_extension.h
+@@ -8,6 +8,7 @@
+ #include "base/component_export.h"
+ #include "ui/base/dragdrop/mojom/drag_drop_types.mojom-shared.h"
+ #include "ui/platform_window/platform_window_delegate.h"
++#include "crux/ui/platform_window/extensions/crux_pointer_extension.h"
+ 
+ namespace ui {
+ 
+@@ -68,6 +69,8 @@ class COMPONENT_EXPORT(PLATFORM_WINDOW) WaylandToplevelExtension {
+   // Unsets the appmenu associated with this toplevel.
+   virtual void UnsetAppmenu() = 0;
+ 
++  CRUX_WAYLAND_TOPLEVEL_EXTENSION_CRUX_POINTER
++
+  protected:
+   virtual ~WaylandToplevelExtension();
+ 

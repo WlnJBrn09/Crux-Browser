@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/policy/profile_policy_connector.cc b/chrome/browser/policy/profile_policy_connector.cc
-index 1a3c8edd28e1b4f3b532ccf14d41bc050aa857da..7f7a94873e9a95dfed156fc36ef10aed2c9555e0 100644
+index 1a3c8edd28e1b4f3b532ccf14d41bc050aa857da..641197df3ba1fe7316d2ae5a1707feef52b5afb9 100644
 --- a/chrome/browser/policy/profile_policy_connector.cc
 +++ b/chrome/browser/policy/profile_policy_connector.cc
 @@ -585,6 +585,7 @@ void ProfilePolicyConnector::Init(
    }
  #endif
  
-+  BRAVE_PROFILE_POLICY_CONNECTOR_INIT
++  CRUX_PROFILE_POLICY_CONNECTOR_INIT
    std::vector<std::unique_ptr<PolicyMigrator>> migrators;
  #if BUILDFLAG(IS_WIN)
    migrators.push_back(

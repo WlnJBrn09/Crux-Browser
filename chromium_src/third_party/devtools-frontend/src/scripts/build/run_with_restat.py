@@ -8,31 +8,31 @@ import os
 import re
 import sys
 
-import brave_chromium_utils
+import crux_chromium_utils
 import override_utils
 
 from response_file import expand_response_files
 
-with brave_chromium_utils.sys_path('//brave/tools/typescript'):
+with crux_chromium_utils.sys_path('//crux/tools/typescript'):
     import tsc_timeout_retry
     from chromium_src_hardlink import ensure_hardlink
 
 
-# Brave's own DevTools sources live in //brave/third_party/devtools-frontend,
+# Crux's own DevTools sources live in //crux/third_party/devtools-frontend,
 # but every file a ts_library target compiles has to sit under that target's
 # rootDir, so it is named as if it sat next to the upstream sources it extends
 # (see the scripts-build-typescript-typescript.gni patch). Put the real file
-# there. See //brave/docs/devtools_frontend_patching.md.
-def hardlink_brave_sources(sources):
-    src_dir = brave_chromium_utils.get_src_dir()
+# there. See //crux/docs/devtools_frontend_patching.md.
+def hardlink_crux_sources(sources):
+    src_dir = crux_chromium_utils.get_src_dir()
     for source in sources:
-        brave_source = brave_chromium_utils.wspath(
-            f'//brave/{os.path.relpath(source, src_dir)}'
+        crux_source = crux_chromium_utils.wspath(
+            f'//crux/{os.path.relpath(source, src_dir)}'
         )
-        if os.path.exists(brave_source):
+        if os.path.exists(crux_source):
             # Unconditionally, so that a leftover copy from a previous
             # mechanism doesn't shadow the real file.
-            ensure_hardlink(brave_source, source)
+            ensure_hardlink(crux_source, source)
 
 
 # tsc can't resolve a `*.patch.js` import added by a chromium_src override
@@ -42,7 +42,7 @@ def hardlink_chromium_src_overrides(sources):
     for source in sources:
         if not os.path.exists(source):
             continue
-        override = brave_chromium_utils.get_chromium_src_override(source)
+        override = crux_chromium_utils.get_chromium_src_override(source)
         if os.path.exists(override):
             ensure_hardlink(override, re.sub(r'\.ts$', '.patch.ts', source))
 
@@ -78,8 +78,8 @@ def main(original_function):
     args = expand_response_files(sys.argv[1:])
     if '--' in args:
         sources = sources_to_compile(args[args.index('--') + 1 :])
-        # Brave sources first: the chromium_src lookup needs them in place.
-        hardlink_brave_sources(sources)
+        # Crux sources first: the chromium_src lookup needs them in place.
+        hardlink_crux_sources(sources)
         hardlink_chromium_src_overrides(sources)
 
     with tsc_timeout_retry.patch_subprocess_with_timeout_retry():

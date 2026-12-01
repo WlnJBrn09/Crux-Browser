@@ -2,7 +2,7 @@
 
 ## Overview
 
-This document describes the design for persisting Brave's `TreeTabNode`
+This document describes the design for persisting Crux's `TreeTabNode`
 hierarchy across browser sessions. Two distinct scenarios require handling:
 
 1. **Browser restart** — closing all windows and reopening; uses
@@ -52,7 +52,7 @@ groups and split tabs — using a layered approach:
    to fresh ones.
 
 Tree tab restoration follows the same five-layer pattern, with one key
-difference: since `tree_tab::TreeTabNodeId` is a Brave-specific type, we use the
+difference: since `tree_tab::TreeTabNodeId` is a Crux-specific type, we use the
 existing
 **[`kCommandAddTabExtraData`](https://source.chromium.org/chromium/chromium/src/+/main:components/sessions/core/session_service_commands.h;l=111;drc=f9d29b4ce34d252f7a124d326331901c3b942ee5)**
 mechanism (id=33) rather than adding new fields to Chromium's `session_types.h`.
@@ -73,16 +73,16 @@ Three keys are written into `SessionTab::extra_data` (and
 
 | Key                         | Value                                         | Notes                                                                                                                                                           |
 | --------------------------- | --------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `brave_tree_node_id`        | `TreeTabNodeId` serialized as base::Token hex | The node this tab belongs to                                                                                                                                    |
-| `brave_tree_parent_node_id` | Parent's token hex, or `""` for a root node   | Encodes the parent-child edge                                                                                                                                   |
-| `brave_tree_node_collapsed` | `"1"` or `"0"`                                | Written only on the primary tab of each node (the tab that is the direct `current_value` of the `TreeTabNodeTabCollection`, i.e. `current_value_type_ == kTab`) |
+| `crux_tree_node_id`        | `TreeTabNodeId` serialized as base::Token hex | The node this tab belongs to                                                                                                                                    |
+| `crux_tree_parent_node_id` | Parent's token hex, or `""` for a root node   | Encodes the parent-child edge                                                                                                                                   |
+| `crux_tree_node_collapsed` | `"1"` or `"0"`                                | Written only on the primary tab of each node (the tab that is the direct `current_value` of the `TreeTabNodeTabCollection`, i.e. `current_value_type_ == kTab`) |
 
 For tree nodes whose `current_value` is a `TabGroupTabCollection` or
-`SplitTabCollection`, `brave_tree_node_id` and `brave_tree_parent_node_id` are
-written on the first tab in the group/split, and `brave_tree_node_collapsed` is
+`SplitTabCollection`, `crux_tree_node_id` and `crux_tree_parent_node_id` are
+written on the first tab in the group/split, and `crux_tree_node_collapsed` is
 omitted (group/split nodes cannot be individually collapsed today).
 
-Keys are defined in `brave/browser/sessions/brave_session_keys.h`.
+Keys are defined in `crux/browser/sessions/crux_session_keys.h`.
 
 The helper `TreeTabNodeTabCollection::GetTreeTabNodeCollection(tab)` returns the
 nearest `TreeTabNodeTabCollection` ancestor for a given `TabInterface*`. It was
@@ -126,7 +126,7 @@ traversal logic.
 │    → BuildCommandsFromBrowsers                                      │
 │        → BuildCommandsForBrowser (loop per browser)                 │
 │            → BuildCommandsForTab(...)                               │
-│            → BRAVE_BUILD_COMMANDS_FOR_TREE_TAB                      │
+│            → CRUX_BUILD_COMMANDS_FOR_TREE_TAB                      │
 │               walks tab_interface->GetParentCollection() hierarchy  │
 │               to find enclosing TREE_NODE collection, then calls    │
 │               AppendRebuildCommand(CreateAddTabExtraDataCommand)    │
@@ -147,9 +147,9 @@ traversal logic.
 │              ▼ (tail of AddRestoredTab, plaster-injected)           │
 │  MaybeRestoreTabTreeHierarchy(browser, web_contents, extra_data)    │
 │  → TreeTabSessionManager::MaybeRestoreTabTreeHierarchy              │
-│    1. Read kBraveTreeNodeIdKey → call SetNodeId on the collection   │
+│    1. Read kCruxTreeNodeIdKey → call SetNodeId on the collection   │
 │       (fires on_remove_ for generated ID, on_create_ for saved ID)  │
-│    2. Read kBraveTreeParentNodeIdKey                                 │
+│    2. Read kCruxTreeParentNodeIdKey                                 │
 │    3. Scan strip for live collection whose node ID == parent id     │
 │    4. MaybeRemoveCollection + AddCollection to reparent             │
 └─────────────────────────────────────────────────────────────────────┘
@@ -158,9 +158,9 @@ traversal logic.
 │               SAVE PATH — Close Tab (Ctrl+w)                        │
 │                                                                     │
 │  BrowserLiveTabContext::GetExtraDataForTab                          │
-│  (BRAVE_GET_EXTRA_DATA_FOR_TAB chromium_src override)               │
-│    → BravePopulateTreeTabExtraData                                  │
-│      writes brave_tree_node_id + brave_tree_parent_node_id          │
+│  (CRUX_GET_EXTRA_DATA_FOR_TAB chromium_src override)               │
+│    → CruxPopulateTreeTabExtraData                                  │
+│      writes crux_tree_node_id + crux_tree_parent_node_id          │
 │              │                                                      │
 │              ▼                                                      │
 │          tab_restore::Tab::extra_data (in-memory)                   │
@@ -174,7 +174,7 @@ traversal logic.
 │              ▼ (tail of ReplaceRestoredTab, plaster-injected)       │
 │  MaybeRestoreTabTreeHierarchy(browser, web_contents, extra_data)    │
 │  → TreeTabSessionManager::MaybeRestoreTabTreeHierarchy              │
-│    1. Read kBraveTreeNodeIdKey → SetNodeId on the collection        │
+│    1. Read kCruxTreeNodeIdKey → SetNodeId on the collection        │
 │    2. Scan strip for parent collection by saved parent node ID      │
 │    3. MaybeRemoveCollection + AddCollection to reparent             │
 │    (if parent was also closed, step 3 is skipped gracefully)        │
@@ -216,14 +216,14 @@ changes at runtime (node created, reparented, or collapsed). These commands are
 flushed to disk by the save timer and survive across ordinary page navigations
 and tab movements.
 
-### Full rebuild path (`BRAVE_BUILD_COMMANDS_FOR_TREE_TAB`)
+### Full rebuild path (`CRUX_BUILD_COMMANDS_FOR_TREE_TAB`)
 
 `SessionService::ScheduleResetCommands` — called during
 `MoveCurrentSessionToLastSession` and on any rebuild trigger — **clears all
 pending commands** before rebuilding from scratch. If only the incremental path
 existed, tree data would be lost from the session file every time a full rebuild
 occurred (including on every normal browser shutdown that saves the session).
-The `BRAVE_BUILD_COMMANDS_FOR_TREE_TAB` macro fills this gap by reading the live
+The `CRUX_BUILD_COMMANDS_FOR_TREE_TAB` macro fills this gap by reading the live
 tab-collection hierarchy directly during the rebuild loop and writing
 `AppendRebuildCommand` entries for each tab's tree membership.
 
@@ -245,5 +245,5 @@ not** write any clearing commands here, for two reasons:
 2. **Stale data is safe**: If tree tabs are disabled mid-session (pref toggled
    off), the incremental tree data remains in `pending_commands_` but the next
    full rebuild (`ScheduleResetCommands`) will naturally omit tree data because
-   `BRAVE_BUILD_COMMANDS_FOR_TREE_TAB` walks the live collection tree and finds
+   `CRUX_BUILD_COMMANDS_FOR_TREE_TAB` walks the live collection tree and finds
    no `TREE_NODE` parents.

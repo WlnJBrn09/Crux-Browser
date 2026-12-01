@@ -2,7 +2,7 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""git_cr commit — wraps `git commit` with brave-core hook environment flags.
+"""git_cr commit — wraps `git commit` with crux-core hook environment flags.
 
 Forwards user-specified tags, issues, and culprit commit hashes to the
 commit-msg hook via environment variables. All other arguments pass through
@@ -289,7 +289,7 @@ def cmd_commit(args: list[str]) -> int:
 
     parser = argparse.ArgumentParser(
         prog='git cr commit',
-        description='git commit wrapper with brave-core hook flags',
+        description='git commit wrapper with crux-core hook flags',
         epilog='All other arguments are forwarded verbatim to git commit.',
     )
     parser.add_argument(

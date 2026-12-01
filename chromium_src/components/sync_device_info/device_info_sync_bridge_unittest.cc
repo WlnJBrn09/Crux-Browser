@@ -111,7 +111,7 @@ TEST_F(DeviceInfoSyncBridgeTest, LocalDeleteWhenOffline) {
 }
 
 TEST_F(DeviceInfoSyncBridgeTest,
-       BraveApplyIncrementalSyncChangesForLocalDelete) {
+       CruxApplyIncrementalSyncChangesForLocalDelete) {
   InitializeAndMergeInitialData(SyncMode::kFull);
   ASSERT_EQ(1, change_count());
 
@@ -126,7 +126,7 @@ TEST_F(DeviceInfoSyncBridgeTest,
 }
 
 TEST_F(DeviceInfoSyncBridgeTest,
-       BraveShouldReuploadAfterLocalDeviceInfoTombstone) {
+       CruxShouldReuploadAfterLocalDeviceInfoTombstone) {
   InitializeAndMergeInitialData(SyncMode::kFull);
   ASSERT_EQ(1u, bridge()->GetAllDeviceInfo().size());
 
@@ -145,7 +145,7 @@ TEST_F(DeviceInfoSyncBridgeTest,
   EXPECT_EQ(0u, bridge()->GetAllDeviceInfo().size());
 }
 
-TEST_F(DeviceInfoSyncBridgeTest, BraveExpireOldEntriesUponStartup) {
+TEST_F(DeviceInfoSyncBridgeTest, CruxExpireOldEntriesUponStartup) {
   InitializeAndMergeInitialData(SyncMode::kFull);
   ASSERT_EQ(1u, bridge()->GetAllDeviceInfo().size());
   ASSERT_EQ(1, change_count());
@@ -171,7 +171,7 @@ TEST_F(DeviceInfoSyncBridgeTest, BraveExpireOldEntriesUponStartup) {
                   Pair(specifics_old.cache_guid(), _)));
 }
 
-TEST_F(DeviceInfoSyncBridgeTest, BraveResetsProgressMarkerOnce) {
+TEST_F(DeviceInfoSyncBridgeTest, CruxResetsProgressMarkerOnce) {
   const DeviceInfoSpecifics specifics = CreateLocalDeviceSpecifics();
   DataTypeState data_type_state = StateWithEncryption("ekn");
   data_type_state.mutable_progress_marker()->set_token("ABC");

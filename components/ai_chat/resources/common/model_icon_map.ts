@@ -4,14 +4,14 @@
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
 // Maps `model.key` to a Leo icon name. Shared with chrome://settings/leo via
-// a preprocess_if_expr step in //brave/browser/resources/settings/BUILD.gn.
+// a preprocess_if_expr step in //crux/browser/resources/settings/BUILD.gn.
 export const modelIcons: Record<string, string> = {
-  'chat-automatic': 'product-brave-leo',
+  'chat-automatic': 'leo-chat',
   'chat-near-glm-5-1': 'zai-color',
   'chat-claude-instant': 'anthropic-color',
   'chat-claude-sonnet': 'anthropic-color',
   'chat-qwen': 'qwen-color',
-  'chat-brave-summary': 'social-brave-release-favicon-fullheight-color',
+  'chat-crux-summary': 'social-crux-release-favicon-fullheight-color',
   'chat-glm-4-7-flash': 'zai-color',
   'chat-gpt-5-6-luna-bedrock': 'openai',
   'chat-gpt-5-6-terra-bedrock': 'openai',
@@ -23,4 +23,4 @@ export const modelIcons: Record<string, string> = {
   'chat-claude-opus': 'anthropic-color',
 }
 
-export const fallbackModelIcon = 'product-brave-leo'
+export const fallbackModelIcon = 'leo-chat'

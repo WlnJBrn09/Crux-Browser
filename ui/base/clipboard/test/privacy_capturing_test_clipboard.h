@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_UI_BASE_CLIPBOARD_TEST_PRIVACY_CAPTURING_TEST_CLIPBOARD_H_
-#define BRAVE_UI_BASE_CLIPBOARD_TEST_PRIVACY_CAPTURING_TEST_CLIPBOARD_H_
+#ifndef CRUX_UI_BASE_CLIPBOARD_TEST_PRIVACY_CAPTURING_TEST_CLIPBOARD_H_
+#define CRUX_UI_BASE_CLIPBOARD_TEST_PRIVACY_CAPTURING_TEST_CLIPBOARD_H_
 
 #include <cstdint>
 #include <memory>
@@ -14,7 +14,7 @@
 #include "ui/base/clipboard/clipboard.h"
 #include "ui/base/clipboard/test/test_clipboard.h"
 
-namespace brave {
+namespace crux {
 
 // Records the `privacy_types` bitmask that reaches the platform clipboard so
 // tests can assert how a write was marked (off-the-record, confidential, ...).
@@ -62,6 +62,6 @@ class ScopedPrivacyCapturingTestClipboard {
   raw_ptr<PrivacyCapturingTestClipboard> clipboard_ = nullptr;
 };
 
-}  // namespace brave
+}  // namespace crux
 
-#endif  // BRAVE_UI_BASE_CLIPBOARD_TEST_PRIVACY_CAPTURING_TEST_CLIPBOARD_H_
+#endif  // CRUX_UI_BASE_CLIPBOARD_TEST_PRIVACY_CAPTURING_TEST_CLIPBOARD_H_

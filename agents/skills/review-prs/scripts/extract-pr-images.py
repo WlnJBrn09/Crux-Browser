@@ -68,7 +68,7 @@ def get_repo_dir():
 
 def get_org_members():
     """Load org members from cache file."""
-    env_path = os.environ.get("BRAVE_ORG_MEMBERS_PATH")
+    env_path = os.environ.get("CRUX_ORG_MEMBERS_PATH")
     if env_path:
         cache_file = Path(env_path)
     else:
@@ -76,7 +76,7 @@ def get_org_members():
     if not cache_file.exists():
         print(
             f"ERROR: org members file not found at {cache_file}\n"
-            "Set BRAVE_ORG_MEMBERS_PATH to the correct location.",
+            "Set CRUX_ORG_MEMBERS_PATH to the correct location.",
             file=sys.stderr,
         )
         sys.exit(1)
@@ -184,7 +184,7 @@ def download_image(url, dest_path):
         req = urllib.request.Request(
             url,
             headers={
-                "User-Agent": "brave-core-review/1.0",
+                "User-Agent": "crux-core-review/1.0",
                 "Accept": "image/*",
             },
         )

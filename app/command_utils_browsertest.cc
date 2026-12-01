@@ -3,13 +3,13 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/app/command_utils.h"
+#include "crux/app/command_utils.h"
 
 #include "base/containers/fixed_flat_set.h"
 #include "base/logging.h"
 #include "base/test/run_until.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/components/commands/common/features.h"
+#include "crux/components/commands/common/features.h"
 #include "build/buildflag.h"
 #include "chrome/app/chrome_command_ids.h"
 #include "chrome/browser/ui/browser_commands.h"
@@ -43,7 +43,7 @@ class CommandUtilsBrowserTest : public InProcessBrowserTest {
   ~CommandUtilsBrowserTest() override = default;
 
   void SetUp() override {
-    features_.InitAndEnableFeature(commands::features::kBraveCommands);
+    features_.InitAndEnableFeature(commands::features::kCruxCommands);
     InProcessBrowserTest::SetUp();
   }
 

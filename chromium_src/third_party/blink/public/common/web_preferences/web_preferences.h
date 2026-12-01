@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_PUBLIC_COMMON_WEB_PREFERENCES_WEB_PREFERENCES_H_
-#define BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_PUBLIC_COMMON_WEB_PREFERENCES_WEB_PREFERENCES_H_
+#ifndef CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_PUBLIC_COMMON_WEB_PREFERENCES_WEB_PREFERENCES_H_
+#define CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_PUBLIC_COMMON_WEB_PREFERENCES_WEB_PREFERENCES_H_
 
 #define WebPreferences WebPreferences_ChromiumImpl
 
@@ -29,10 +29,14 @@ struct BLINK_COMMON_EXPORT WebPreferences : public WebPreferences_ChromiumImpl {
   bool page_in_reader_mode = false;
   bool is_tor_window = false;
   bool global_privacy_control_enabled = true;
+  // Crux accelerated Up/Down arrow scrolling (step multipliers).
+  bool crux_arrow_scroll_acceleration_enabled = true;
+  double crux_arrow_scroll_base_speed = 1.0;
+  double crux_arrow_scroll_max_speed = 4.5;
 };
 
 }  // namespace web_pref
 
 }  // namespace blink
 
-#endif  // BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_PUBLIC_COMMON_WEB_PREFERENCES_WEB_PREFERENCES_H_
+#endif  // CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_PUBLIC_COMMON_WEB_PREFERENCES_WEB_PREFERENCES_H_

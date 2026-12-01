@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/misc_metrics/new_tab_metrics.h"
+#include "crux/components/misc_metrics/new_tab_metrics.h"
 
 #include <utility>
 
 #include "base/metrics/histogram_macros.h"
-#include "brave/components/brave_new_tab_ui/brave_new_tab_page.mojom.h"
-#include "brave/components/misc_metrics/pref_names.h"
-#include "brave/components/p3a_utils/bucket.h"
-#include "brave/components/search_engines/brave_prepopulated_engines.h"
+#include "crux/components/crux_new_tab_ui/crux_new_tab_page.mojom.h"
+#include "crux/components/misc_metrics/pref_names.h"
+#include "crux/components/p3a_utils/bucket.h"
+#include "crux/components/search_engines/crux_prepopulated_engines.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/pref_service.h"
 
@@ -20,7 +20,7 @@ namespace misc_metrics {
 namespace {
 
 enum class NTPSearchEngine {
-  kBrave = 0,
+  kCrux = 0,
   kGoogle,
   kDDG,
   kQwant,
@@ -35,7 +35,7 @@ constexpr int kUsageBuckets[] = {10, 30, 40};
 
 }  // namespace
 
-using TemplateURLPrepopulateData::BravePrepopulatedEngineID;
+using TemplateURLPrepopulateData::CruxPrepopulatedEngineID;
 
 NewTabMetrics::NewTabMetrics(PrefService* local_state)
     : usage_storage_(local_state, kMiscMetricsNTPWidgetUsageStorage) {
@@ -48,7 +48,7 @@ void NewTabMetrics::RegisterPrefs(PrefRegistrySimple* registry) {
 }
 
 void NewTabMetrics::Bind(
-    mojo::PendingReceiver<brave_new_tab_page::mojom::NewTabMetrics> receiver) {
+    mojo::PendingReceiver<crux_new_tab_page::mojom::NewTabMetrics> receiver) {
   receivers_.Add(this, std::move(receiver));
 }
 
@@ -62,27 +62,27 @@ void NewTabMetrics::ReportNTPSearchDefaultEngine(
   NTPSearchEngine search_engine = NTPSearchEngine::kOther;
 
   switch (*prepopulate_id) {
-    case BravePrepopulatedEngineID::PREPOPULATED_ENGINE_ID_DUCKDUCKGO:
-    case BravePrepopulatedEngineID::PREPOPULATED_ENGINE_ID_DUCKDUCKGO_DE:
-    case BravePrepopulatedEngineID::PREPOPULATED_ENGINE_ID_DUCKDUCKGO_AU_NZ_IE:
+    case CruxPrepopulatedEngineID::PREPOPULATED_ENGINE_ID_DUCKDUCKGO:
+    case CruxPrepopulatedEngineID::PREPOPULATED_ENGINE_ID_DUCKDUCKGO_DE:
+    case CruxPrepopulatedEngineID::PREPOPULATED_ENGINE_ID_DUCKDUCKGO_AU_NZ_IE:
       search_engine = NTPSearchEngine::kDDG;
       break;
-    case BravePrepopulatedEngineID::PREPOPULATED_ENGINE_ID_BRAVE:
-      search_engine = NTPSearchEngine::kBrave;
+    case CruxPrepopulatedEngineID::PREPOPULATED_ENGINE_ID_CRUX:
+      search_engine = NTPSearchEngine::kCrux;
       break;
-    case BravePrepopulatedEngineID::PREPOPULATED_ENGINE_ID_BING:
+    case CruxPrepopulatedEngineID::PREPOPULATED_ENGINE_ID_BING:
       search_engine = NTPSearchEngine::kBing;
       break;
-    case BravePrepopulatedEngineID::PREPOPULATED_ENGINE_ID_QWANT:
+    case CruxPrepopulatedEngineID::PREPOPULATED_ENGINE_ID_QWANT:
       search_engine = NTPSearchEngine::kQwant;
       break;
-    case BravePrepopulatedEngineID::PREPOPULATED_ENGINE_ID_STARTPAGE:
+    case CruxPrepopulatedEngineID::PREPOPULATED_ENGINE_ID_STARTPAGE:
       search_engine = NTPSearchEngine::kStartpage;
       break;
-    case BravePrepopulatedEngineID::PREPOPULATED_ENGINE_ID_ECOSIA:
+    case CruxPrepopulatedEngineID::PREPOPULATED_ENGINE_ID_ECOSIA:
       search_engine = NTPSearchEngine::kEcosia;
       break;
-    case BravePrepopulatedEngineID::PREPOPULATED_ENGINE_ID_GOOGLE:
+    case CruxPrepopulatedEngineID::PREPOPULATED_ENGINE_ID_GOOGLE:
       search_engine = NTPSearchEngine::kGoogle;
       break;
   }
@@ -92,7 +92,7 @@ void NewTabMetrics::ReportNTPSearchDefaultEngine(
 
 void NewTabMetrics::ReportNTPSearchUsage(int64_t prepopulate_id) {
   if (prepopulate_id ==
-      BravePrepopulatedEngineID::PREPOPULATED_ENGINE_ID_GOOGLE) {
+      CruxPrepopulatedEngineID::PREPOPULATED_ENGINE_ID_GOOGLE) {
     UMA_HISTOGRAM_BOOLEAN(kNTPGoogleWidgetUsageHistogramName, true);
   }
   usage_storage_.AddDelta(1);

@@ -3,14 +3,14 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_CONTAINERS_CONTAINER_MODEL_H_
-#define BRAVE_BROWSER_UI_CONTAINERS_CONTAINER_MODEL_H_
+#ifndef CRUX_BROWSER_UI_CONTAINERS_CONTAINER_MODEL_H_
+#define CRUX_BROWSER_UI_CONTAINERS_CONTAINER_MODEL_H_
 
 #include <string>
 #include <string_view>
 #include <vector>
 
-#include "brave/components/containers/core/mojom/containers.mojom.h"
+#include "crux/components/containers/core/mojom/containers.mojom.h"
 #include "ui/base/models/image_model.h"
 
 namespace containers {
@@ -65,4 +65,4 @@ ContainerModel GetRuntimeContainerModel(const ContainersService& service,
 
 }  // namespace containers
 
-#endif  // BRAVE_BROWSER_UI_CONTAINERS_CONTAINER_MODEL_H_
+#endif  // CRUX_BROWSER_UI_CONTAINERS_CONTAINER_MODEL_H_

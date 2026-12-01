@@ -3,24 +3,24 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_POLICY_PROFILE_POLICY_CONNECTOR_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_POLICY_PROFILE_POLICY_CONNECTOR_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_POLICY_PROFILE_POLICY_CONNECTOR_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_POLICY_PROFILE_POLICY_CONNECTOR_H_
 
 // Don't apply the renames to these files
 #include "components/policy/core/common/policy_service_impl.h"
 
 #define UseLocalTestPolicyProvider \
   UseLocalTestPolicyProvider();    \
-  raw_ptr<policy::ConfigurationPolicyProvider> GetBraveProfilePolicyProvider
+  raw_ptr<policy::ConfigurationPolicyProvider> GetCruxProfilePolicyProvider
 
-// Add in brave_profile_policy_provider_ so we can pass it the profile ID
+// Add in crux_profile_policy_provider_ so we can pass it the profile ID
 #define local_test_policy_provider_      \
   local_test_policy_provider_ = nullptr; \
-  raw_ptr<policy::ConfigurationPolicyProvider> brave_profile_policy_provider_
+  raw_ptr<policy::ConfigurationPolicyProvider> crux_profile_policy_provider_
 
 #include <chrome/browser/policy/profile_policy_connector.h>  // IWYU pragma: export
 
 #undef UseLocalTestPolicyProvider
 #undef local_test_policy_provider_
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_POLICY_PROFILE_POLICY_CONNECTOR_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_POLICY_PROFILE_POLICY_CONNECTOR_H_

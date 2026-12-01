@@ -14,7 +14,7 @@ upstream deletes them: dead constants and functions nothing compiles against.
 `vpython3 tools/cr/codehealth/scripts/obsolete.py removed-names`: for each
 replacing header, the constant and function names the original lacks at the new
 tag, split into `deleted in range` and `not upstream` (deleted before the range,
-or Brave's own: counted, listed with `--debt`).
+or Crux's own: counted, listed with `--debt`).
 
 ## Examples
 

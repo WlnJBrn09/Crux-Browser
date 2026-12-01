@@ -3,10 +3,10 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Lists the commits of a range that change the upstream originals of Brave's
-forks, so that each Brave copy can be checked for the same fix.
+"""Lists the commits of a range that change the upstream originals of Crux's
+forks, so that each Crux copy can be checked for the same fix.
 
-A fork is Brave code that copies upstream code rather than wrapping it:
+A fork is Crux code that copies upstream code rather than wrapping it:
 
     comment      a "copied from", "taken from", "adapted from" or "kept in
                  sync with" comment naming an upstream file, or a class whose
@@ -16,7 +16,7 @@ A fork is Brave code that copies upstream code rather than wrapping it:
                  points at
 
 A function a `chromium_src` file renames to `<name>_ChromiumImpl`, and no
-override of that file calls, is Brave's replacement of it. For the upstream
+override of that file calls, is Crux's replacement of it. For the upstream
 files the range changed, it lists the range's change to each such function.
 
 It also diffs each function a verbatim comment fork copies against the
@@ -59,9 +59,9 @@ _SUFFIX_ALTERNATION = '|'.join(s[1:] for s in _SOURCE_SUFFIXES)
 
 @dataclass(frozen=True)
 class Fork:
-    """A Brave copy of an upstream file, and how it was found."""
+    """A Crux copy of an upstream file, and how it was found."""
 
-    brave: str  # `path:line` in Brave.
+    crux: str  # `path:line` in Crux.
     original: str  # The upstream path.
     kind: str
     # A "copied from", "taken from" or "kept in sync with" comment: the copy
@@ -70,15 +70,15 @@ class Fork:
 
 
 class ForkIndex:
-    """Brave's forks of upstream files, resolved against an upstream tag."""
+    """Crux's forks of upstream files, resolved against an upstream tag."""
 
-    # Forks nothing in the code points at. Brave path -> upstream original.
+    # Forks nothing in the code points at. Crux path -> upstream original.
     KNOWN = {
-        'browser/net/brave_proxying_url_loader_factory.cc': (
+        'browser/net/crux_proxying_url_loader_factory.cc': (
             'extensions/browser/api/web_request/'
             'web_request_proxying_url_loader_factory.cc'
         ),
-        'browser/ui/webui/settings/brave_search_engines_handler.cc': (
+        'browser/ui/webui/settings/crux_search_engines_handler.cc': (
             'chrome/browser/ui/webui/settings/search_engines_handler.cc'
         ),
         'chromium_src/chrome/common/channel_info_posix.cc': (
@@ -123,8 +123,8 @@ class ForkIndex:
         """Every fork: the known ones, then the commented, then the
         replacements."""
         forks = [
-            Fork(brave, original, 'known')
-            for brave, original in self.KNOWN.items()
+            Fork(crux, original, 'known')
+            for crux, original in self.KNOWN.items()
         ]
         forks += self._comment_forks()
         forks += self._replacements()
@@ -152,7 +152,7 @@ class ForkIndex:
         return None
 
     def _comment_forks(self) -> list[Fork]:
-        output = repository.brave.run_git(
+        output = repository.crux.run_git(
             'grep',
             '-n',
             '-A1',
@@ -165,7 +165,7 @@ class ForkIndex:
             ':!vendor',
             ':!chromium_src',
             ':!test/data',
-            # Brave's own tooling, whose test fixtures read like forks.
+            # Crux's own tooling, whose test fixtures read like forks.
             ':!tools/cr',
             no_trim=True,
         )
@@ -200,9 +200,9 @@ class ForkIndex:
         return None
 
     def _replacements(self) -> list[Fork]:
-        root = repository.brave.root
+        root = repository.crux.root
         forks = []
-        for path in repository.brave.run_git(
+        for path in repository.crux.run_git(
             'ls-files',
             '--',
             'chromium_src/*.cc',
@@ -279,7 +279,7 @@ def body_diff(ours: str, theirs: str) -> list[str]:
         difflib.unified_diff(
             ours.splitlines(),
             theirs.splitlines(),
-            'brave',
+            'crux',
             'upstream',
             n=0,
             lineterm='',
@@ -328,12 +328,12 @@ class ForkReport:
             lines.append('')
             lines.append(original)
             for fork in by_original[original]:
-                lines.append(f'  <- {fork.brave} ({fork.kind})')
+                lines.append(f'  <- {fork.crux} ({fork.kind})')
             lines += [f'  {c[:120]}' for c in commits[original]]
         reimplemented = self._reimplemented()
         lines.append('')
         lines.append(
-            f'{len(reimplemented)} functions Brave renames to `_ChromiumImpl` '
+            f'{len(reimplemented)} functions Crux renames to `_ChromiumImpl` '
             'and never calls, whose original the range changed:'
         )
         for override, name, original, diff in reimplemented:
@@ -365,7 +365,7 @@ class ForkReport:
         lines = []
         for fork, name, diff, _ in diverged:
             lines.append('')
-            lines.append(f'{fork.brave} {name}() <- {fork.original}')
+            lines.append(f'{fork.crux} {name}() <- {fork.original}')
             lines += [f'  {d[:120]}' for d in diff]
         return lines
 
@@ -375,12 +375,12 @@ class ForkReport:
         """Verbatim copies of a function that no longer match the original at
         the new tag, each with whether the range changed the original's
         function."""
-        root = repository.brave.root
+        root = repository.crux.root
         diverged = []
         for fork in forks:
             if fork.kind != 'comment' or not fork.verbatim:
                 continue
-            path, line = fork.brave.rsplit(':', 1)
+            path, line = fork.crux.rsplit(':', 1)
             text = (root / path).read_bytes().decode('utf-8', 'replace')
             copied = copied_function(text, int(line))
             if copied is None:
@@ -404,11 +404,11 @@ class ForkReport:
     def _reimplemented(self) -> list[tuple[str, str, str, list[str]]]:
         """`(override, name, original, upstream's change)` for each function
         a `chromium_src` file renames to `<name>_ChromiumImpl` and that no
-        override of the same file calls, so Brave's `<name>` replaces it,
+        override of the same file calls, so Crux's `<name>` replaces it,
         where the range changed the original's function.
 
         Only the upstream files the range changed are read."""
-        root = repository.brave.root
+        root = repository.crux.root
         listed = subprocess.run(
             ['git', '-C', str(root), 'grep', '-l', '-E']
             + [

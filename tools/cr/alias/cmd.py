@@ -3,13 +3,13 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""git_cr — brave-core git helper.
+"""git_cr — crux-core git helper.
 
 Subcommands:
-  - commit          Commit with brave-core hook flags.
-  - follow-renames  Repair brave-core artefacts after upstream Chromium
+  - commit          Commit with crux-core hook flags.
+  - follow-renames  Repair crux-core artefacts after upstream Chromium
                     renames.
-  - mv              Move a file/directory in brave-core and repair every
+  - mv              Move a file/directory in crux-core and repair every
                     downstream artefact.
   - install-hook    Install the commit-msg hook from
                     tools/cr/alias/commit-msg.py.
@@ -24,12 +24,12 @@ Getting `git cr`
 Installing the alias (alternative)
 ----------------------------------
   If you would rather not modify $PATH, register a per-repository alias.
-  From inside the brave-core repository, run once:
+  From inside the crux-core repository, run once:
     vpython3 tools/cr/alias/cmd.py setup-alias
 
 Installing the hook
 -------------------
-  From inside the brave-core repository, run once:
+  From inside the crux-core repository, run once:
     git cr install-hook
   This creates a symlink so that future updates to commit-msg.py are
   reflected automatically without re-running this command.
@@ -131,7 +131,7 @@ def cmd_setup_alias() -> int:
         f'!cd "${{GIT_PREFIX:-.}}" && "{_VPYTHON3_PATH}" "{_SCRIPT_PATH}"'
     )
     try:
-        repository.brave.run_git('config', '--local', 'alias.cr', alias_value)
+        repository.crux.run_git('config', '--local', 'alias.cr', alias_value)
     except subprocess.CalledProcessError as e:
         raise UserValidationError(f'git_cr: {e.stderr.strip()}') from e
     print('Installed: git alias.cr')

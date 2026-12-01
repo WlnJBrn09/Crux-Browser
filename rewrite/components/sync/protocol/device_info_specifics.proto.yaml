@@ -5,13 +5,13 @@
 
 substitutions:
   - description: |
-      Import Brave's device info specifics.
+      Import Crux's device info specifics.
     regex:
       re_pattern: '(import "components/sync/protocol/sync_enums.proto";\n)'
       replace: |
-        \1import "brave/components/sync/protocol/brave_device_info_specifics.proto";
+        \1import "crux/components/sync/protocol/crux_device_info_specifics.proto";
   - description: |
-      Add Brave's fields as the last entry of DeviceInfoSpecifics.
+      Add Crux's fields as the last entry of DeviceInfoSpecifics.
 
       Anchored on the message and its closing brace (at column 0, so the nested
       oneof's indented brace is skipped) so the field is always appended last.
@@ -19,5 +19,5 @@ substitutions:
       re_pattern: '(message DeviceInfoSpecifics \{.+?\n)(\})'
       re_flags: [DOTALL]
       replace: |-
-        \1  optional BraveSpecificFields brave_fields = 1000;
+        \1  optional CruxSpecificFields crux_fields = 1000;
         \2

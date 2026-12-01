@@ -44,11 +44,11 @@ declare global {
   // Alias so the `react` module augmentation below can reference the global
   // JSX.IntrinsicElements (the name `JSX` inside `declare module 'react'`
   // would otherwise resolve to React's own JSX namespace).
-  type BraveGlobalJSXIntrinsicElements = JSX.IntrinsicElements
+  type CruxGlobalJSXIntrinsicElements = JSX.IntrinsicElements
 }
 
 declare module 'react' {
   namespace JSX {
-    interface IntrinsicElements extends BraveGlobalJSXIntrinsicElements {}
+    interface IntrinsicElements extends CruxGlobalJSXIntrinsicElements {}
   }
 }

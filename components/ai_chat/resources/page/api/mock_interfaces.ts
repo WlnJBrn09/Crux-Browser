@@ -84,7 +84,7 @@ const emptyTurn: Mojom.ConversationTurn = {
   createdTime: { internalValue: BigInt(0) },
   events: [],
   uploadedFiles: [],
-  fromBraveSearchSERP: false,
+  fromCruxSearchSERP: false,
   skill: undefined,
   modelKey: '',
   nearVerificationStatus: undefined,

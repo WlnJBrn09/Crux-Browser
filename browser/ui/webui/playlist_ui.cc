@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/webui/playlist_ui.h"
+#include "crux/browser/ui/webui/playlist_ui.h"
 
 #include <memory>
 #include <utility>
@@ -11,21 +11,21 @@
 #include "base/check.h"
 #include "base/functional/bind.h"
 #include "base/strings/strcat.h"
-#include "brave/browser/playlist/playlist_service_factory.h"
-#include "brave/browser/ui/browser_commands.h"
-#include "brave/browser/ui/playlist/playlist_dialogs.h"
-#include "brave/browser/ui/webui/brave_webui_source.h"
-#include "brave/browser/ui/webui/playlist_active_tab_tracker.h"
-#include "brave/components/constants/webui_url_constants.h"
-#include "brave/components/playlist/content/browser/playlist_service.h"
-#include "brave/components/playlist/content/browser/resources/grit/playlist_generated_map.h"
-#include "brave/components/playlist/core/browser/utils.h"
-#include "brave/components/playlist/core/common/pref_names.h"
+#include "crux/browser/playlist/playlist_service_factory.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/browser/ui/playlist/playlist_dialogs.h"
+#include "crux/browser/ui/webui/crux_webui_source.h"
+#include "crux/browser/ui/webui/playlist_active_tab_tracker.h"
+#include "crux/components/constants/webui_url_constants.h"
+#include "crux/components/playlist/content/browser/playlist_service.h"
+#include "crux/components/playlist/content/browser/resources/grit/playlist_generated_map.h"
+#include "crux/components/playlist/core/browser/utils.h"
+#include "crux/components/playlist/core/common/pref_names.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/webui/theme_source.h"
 #include "chrome/grit/generated_resources.h"
-#include "components/grit/brave_components_resources.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_resources.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/prefs/pref_service.h"
 #include "components/sessions/content/session_tab_helper.h"
 #include "components/user_prefs/user_prefs.h"
@@ -44,49 +44,49 @@ namespace {
 
 void AddLocalizedStrings(content::WebUIDataSource* source) {
   static constexpr webui::LocalizedString kLocalizedStrings[] = {
-      {"braveDefaultPlaylistName", IDS_PLAYLIST_DEFAULT_PLAYLIST_NAME},
-      {"bravePlaylistContextMenuEdit", IDS_PLAYLIST_CONTEXT_MENU_EDIT},
-      {"bravePlaylistContextMenuShare", IDS_PLAYLIST_CONTEXT_MENU_SHARE},
-      {"bravePlaylistContextMenuKeepForOfflinePlaying",
+      {"cruxDefaultPlaylistName", IDS_PLAYLIST_DEFAULT_PLAYLIST_NAME},
+      {"cruxPlaylistContextMenuEdit", IDS_PLAYLIST_CONTEXT_MENU_EDIT},
+      {"cruxPlaylistContextMenuShare", IDS_PLAYLIST_CONTEXT_MENU_SHARE},
+      {"cruxPlaylistContextMenuKeepForOfflinePlaying",
        IDS_PLAYLIST_CONTEXT_MENU_KEEP_FOR_OFFLINE_PLAYING},
-      {"bravePlaylistContextMenuRemovePlayedContents",
+      {"cruxPlaylistContextMenuRemovePlayedContents",
        IDS_PLAYLIST_CONTEXT_MENU_REMOVE_PLAYED_CONTENTS},
-      {"bravePlaylistContextMenuMove", IDS_PLAYLIST_CONTEXT_MENU_MOVE},
-      {"bravePlaylistContextMenuRemoveOfflineData",
+      {"cruxPlaylistContextMenuMove", IDS_PLAYLIST_CONTEXT_MENU_MOVE},
+      {"cruxPlaylistContextMenuRemoveOfflineData",
        IDS_PLAYLIST_CONTEXT_MENU_REMOVE_OFFLINE_DATA},
-      {"bravePlaylistContextMenuRemoveFromPlaylist",
+      {"cruxPlaylistContextMenuRemoveFromPlaylist",
        IDS_PLAYLIST_CONTEXT_MENU_REMOVE_FROM_PLAYLIST},
-      {"bravePlaylistContextMenuRenamePlaylist",
+      {"cruxPlaylistContextMenuRenamePlaylist",
        IDS_PLAYLIST_CONTEXT_MENU_RENAME_PLAYLIST},
-      {"bravePlaylistContextMenuDeletePlaylist",
+      {"cruxPlaylistContextMenuDeletePlaylist",
        IDS_PLAYLIST_CONTEXT_MENU_DELETE_PLAYLIST},
-      {"bravePlaylistContextMenuViewOriginalPage",
+      {"cruxPlaylistContextMenuViewOriginalPage",
        IDS_PLAYLIST_CONTEXT_MENU_VIEW_ORIGINAL_PAGE},
-      {"bravePlaylistEmptyFolderMessage", IDS_PLAYLIST_EMPTY_FOLDER_MESSAGE},
-      {"bravePlaylistTooltipCreatePlaylistFolder",
+      {"cruxPlaylistEmptyFolderMessage", IDS_PLAYLIST_EMPTY_FOLDER_MESSAGE},
+      {"cruxPlaylistTooltipCreatePlaylistFolder",
        IDS_PLAYLIST_TOOLTIP_CREATE_PLAYLIST_FOLDER},
-      {"bravePlaylistTooltipOpenPlaylistSettings",
+      {"cruxPlaylistTooltipOpenPlaylistSettings",
        IDS_PLAYLIST_TOOLTIP_OPEN_PLAYLIST_SETTINGS},
-      {"bravePlaylistTooltipClosePanel",
+      {"cruxPlaylistTooltipClosePanel",
        IDS_SIDEBAR_PANEL_CLOSE_BUTTON_TOOLTIP},
-      {"bravePlaylistTooltipPlay", IDS_PLAYLIST_TOOLTIP_PLAY},
-      {"bravePlaylistTooltipPause", IDS_PLAYLIST_TOOLTIP_PAUSE},
-      {"bravePlaylistTooltipNext", IDS_PLAYLIST_TOOLTIP_NEXT},
-      {"bravePlaylistTooltipPrevious", IDS_PLAYLIST_TOOLTIP_PREVIOUS},
-      {"bravePlaylistTooltipShuffle", IDS_PLAYLIST_TOOLTIP_SHUFFLE},
-      {"bravePlaylistTooltipToggleMuted", IDS_PLAYLIST_TOOLTIP_TOGGLE_MUTED},
-      {"bravePlaylistTooltipRewind", IDS_PLAYLIST_TOOLTIP_REWIND},
-      {"bravePlaylistTooltipForward", IDS_PLAYLIST_TOOLTIP_FORWARD},
-      {"bravePlaylistTooltipClose", IDS_PLAYLIST_TOOLTIP_CLOSE},
-      {"bravePlaylistTooltipLoopOff", IDS_PLAYLIST_TOOLTIP_LOOP_OFF},
-      {"bravePlaylistTooltipLoopOne", IDS_PLAYLIST_TOOLTIP_LOOP_ONE},
-      {"bravePlaylistTooltipLoopAll", IDS_PLAYLIST_TOOLTIP_LOOP_ALL},
-      {"bravePlaylistFailedToPlayTitle", IDS_PLAYLIST_FAILED_TO_PLAY_TITLE},
-      {"bravePlaylistFailedToPlayDescription",
+      {"cruxPlaylistTooltipPlay", IDS_PLAYLIST_TOOLTIP_PLAY},
+      {"cruxPlaylistTooltipPause", IDS_PLAYLIST_TOOLTIP_PAUSE},
+      {"cruxPlaylistTooltipNext", IDS_PLAYLIST_TOOLTIP_NEXT},
+      {"cruxPlaylistTooltipPrevious", IDS_PLAYLIST_TOOLTIP_PREVIOUS},
+      {"cruxPlaylistTooltipShuffle", IDS_PLAYLIST_TOOLTIP_SHUFFLE},
+      {"cruxPlaylistTooltipToggleMuted", IDS_PLAYLIST_TOOLTIP_TOGGLE_MUTED},
+      {"cruxPlaylistTooltipRewind", IDS_PLAYLIST_TOOLTIP_REWIND},
+      {"cruxPlaylistTooltipForward", IDS_PLAYLIST_TOOLTIP_FORWARD},
+      {"cruxPlaylistTooltipClose", IDS_PLAYLIST_TOOLTIP_CLOSE},
+      {"cruxPlaylistTooltipLoopOff", IDS_PLAYLIST_TOOLTIP_LOOP_OFF},
+      {"cruxPlaylistTooltipLoopOne", IDS_PLAYLIST_TOOLTIP_LOOP_ONE},
+      {"cruxPlaylistTooltipLoopAll", IDS_PLAYLIST_TOOLTIP_LOOP_ALL},
+      {"cruxPlaylistFailedToPlayTitle", IDS_PLAYLIST_FAILED_TO_PLAY_TITLE},
+      {"cruxPlaylistFailedToPlayDescription",
        IDS_PLAYLIST_FAILED_TO_PLAY_DESCRIPTION},
-      {"bravePlaylistFailedToPlayRecover", IDS_PLAYLIST_FAILED_TO_PLAY_RECOVER},
-      {"bravePlaylistAddMediaFromPage", IDS_PLAYLIST_ADD_MEDIA_FROM_PAGE},
-      {"bravePlaylistAlertDismiss", IDS_PLAYLIST_ALERT_DISMISS},
+      {"cruxPlaylistFailedToPlayRecover", IDS_PLAYLIST_FAILED_TO_PLAY_RECOVER},
+      {"cruxPlaylistAddMediaFromPage", IDS_PLAYLIST_ADD_MEDIA_FROM_PAGE},
+      {"cruxPlaylistAlertDismiss", IDS_PLAYLIST_ALERT_DISMISS},
   };
 
   for (const auto& [name, id] : kLocalizedStrings) {
@@ -104,7 +104,7 @@ UntrustedPlayerUI::UntrustedPlayerUI(content::WebUI* web_ui)
   source->OverrideContentSecurityPolicy(
       network::mojom::CSPDirectiveName::ScriptSrc,
       std::string("script-src 'self' chrome-untrusted://resources "
-                  "chrome-untrusted://brave-resources;"));
+                  "chrome-untrusted://crux-resources;"));
   source->OverrideContentSecurityPolicy(
       network::mojom::CSPDirectiveName::MediaSrc,
       std::string("media-src 'self' chrome-untrusted://playlist-data "
@@ -112,7 +112,7 @@ UntrustedPlayerUI::UntrustedPlayerUI(content::WebUI* web_ui)
   source->OverrideContentSecurityPolicy(
       network::mojom::CSPDirectiveName::StyleSrc,
       std::string("style-src chrome-untrusted://resources "
-                  "chrome-untrusted://brave-resources chrome-untrusted://theme "
+                  "chrome-untrusted://crux-resources chrome-untrusted://theme "
                   "'unsafe-inline';"));
   source->OverrideContentSecurityPolicy(
       network::mojom::CSPDirectiveName::ImgSrc,

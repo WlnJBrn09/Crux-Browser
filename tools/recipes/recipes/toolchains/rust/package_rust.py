@@ -8,10 +8,10 @@ from __future__ import annotations
 from dataclasses import dataclass
 
 import post_process
-from PB.recipes.brave.toolchains.rust.package_rust import InputProperties
+from PB.recipes.crux.toolchains.rust.package_rust import InputProperties
 from recipe_api import RecipeScriptApi
 from recipe_modules import (
-    brave_core_checkout,
+    crux_core_checkout,
     chromium_checkout,
     depot_tools,
     osx_sdk,
@@ -24,7 +24,7 @@ from recipe_test_api import RecipeTestApi
 
 @dataclass
 class DEPS(RecipeScriptApi):
-    brave_core_checkout: brave_core_checkout.API
+    crux_core_checkout: crux_core_checkout.API
     chromium_checkout: chromium_checkout.API
     depot_tools: depot_tools.API
     osx_sdk: osx_sdk.API
@@ -34,7 +34,7 @@ class DEPS(RecipeScriptApi):
 
 @dataclass
 class TEST_DEPS(RecipeTestApi):
-    brave_core_checkout: brave_core_checkout.TEST_API
+    crux_core_checkout: crux_core_checkout.TEST_API
     chromium_checkout: chromium_checkout.TEST_API
     osx_sdk: osx_sdk.TEST_API
     platform: platform.TEST_API
@@ -52,18 +52,18 @@ def RunSteps(api: DEPS, properties: InputProperties) -> None:
         ref=properties.chromium_ref
     )
 
-    brave_core_root = api.brave_core_checkout.deploy('tools/cr')
+    crux_core_root = api.crux_core_checkout.deploy('tools/cr')
 
     vpython3 = api.depot_tools.vpython3()
     cmd = [
         vpython3,
-        brave_core_root / 'tools/cr/toolchains/build_rust_toolchain.py',
+        crux_core_root / 'tools/cr/toolchains/build_rust_toolchain.py',
         '--out-dir',
         api.path.out,
         '--chromium-src',
         chromium_src,
-        '--brave-subrevision',
-        str(properties.brave_subrevision),
+        '--crux-subrevision',
+        str(properties.crux_subrevision),
         '--clear',
         '--no-full-toolchain',
         '--upload',
@@ -81,16 +81,16 @@ def RunSteps(api: DEPS, properties: InputProperties) -> None:
 def GenTests(api: TEST_DEPS):
     # Happy path: checkout (with a seeded git cache), deploy the build scripts,
     # then build. `with_git_cache`/`deployed` seed chromium_checkout's and
-    # brave_core_checkout's preconditions. Non-mac: osx_sdk.ensure() is a
+    # crux_core_checkout's preconditions. Non-mac: osx_sdk.ensure() is a
     # no-op, so no Xcode install/reset around the build step.
     yield api.test(
         'linux',
         api.platform.name('linux'),
         api.chromium_checkout.with_git_cache(),
         api.chromium_checkout.git_cache_populated(),
-        api.brave_core_checkout.deployed('tools/cr'),
+        api.crux_core_checkout.deployed('tools/cr'),
         api.properties(
-            brave_subrevision=1, chromium_ref='refs/tags/151.0.7917.1'
+            crux_subrevision=1, chromium_ref='refs/tags/151.0.7917.1'
         ),
         api.post_process(post_process.MustRun, 'clone from git cache'),
         api.post_process(post_process.MustRun, 'checkout tag'),
@@ -101,7 +101,7 @@ def GenTests(api: TEST_DEPS):
         api.post_process(
             post_process.StepCommandContains,
             'build rust toolchain',
-            ['--brave-subrevision', '1'],
+            ['--crux-subrevision', '1'],
         ),
         api.post_process(
             post_process.StepCommandContains,
@@ -122,9 +122,9 @@ def GenTests(api: TEST_DEPS):
         api.platform.name('linux'),
         api.chromium_checkout.with_git_cache(),
         api.chromium_checkout.git_cache_populated(),
-        api.brave_core_checkout.deployed('tools/cr'),
+        api.crux_core_checkout.deployed('tools/cr'),
         api.properties(
-            brave_subrevision=1,
+            crux_subrevision=1,
             chromium_ref='refs/tags/151.0.7917.1',
             build_rustc_from_scratch=True,
         ),
@@ -143,10 +143,10 @@ def GenTests(api: TEST_DEPS):
         api.platform.name('mac'),
         api.chromium_checkout.with_git_cache(),
         api.chromium_checkout.git_cache_populated(),
-        api.brave_core_checkout.deployed('tools/cr'),
+        api.crux_core_checkout.deployed('tools/cr'),
         api.osx_sdk.installed(),
         api.properties(
-            brave_subrevision=1, chromium_ref='refs/tags/151.0.7917.1'
+            crux_subrevision=1, chromium_ref='refs/tags/151.0.7917.1'
         ),
         api.post_process(post_process.MustRun, 'install xcode'),
         api.post_process(post_process.MustRun, 'build rust toolchain'),
@@ -157,7 +157,7 @@ def GenTests(api: TEST_DEPS):
     yield api.test(
         'no git cache',
         api.properties(
-            brave_subrevision=1, chromium_ref='refs/tags/151.0.7917.1'
+            crux_subrevision=1, chromium_ref='refs/tags/151.0.7917.1'
         ),
         api.post_process(post_process.StatusException),
         api.post_process(post_process.DropExpectation),
@@ -168,7 +168,7 @@ def GenTests(api: TEST_DEPS):
         'no chromium_ref',
         api.platform.name('linux'),
         api.chromium_checkout.with_git_cache(),
-        api.properties(brave_subrevision=1),
+        api.properties(crux_subrevision=1),
         api.post_process(post_process.DoesNotRun, 'clone from git cache'),
         api.post_process(post_process.StatusException),
         api.post_process(post_process.DropExpectation),

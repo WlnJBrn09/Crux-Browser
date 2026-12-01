@@ -204,14 +204,14 @@ def main():
     components_dir = os.path.join(SOURCE_ROOT, 'components')
     third_party_dir = os.path.join(components_dir, 'third_party')
 
-    # Brave Ad Block component
+    # Crux Ad Block component
     adblock_dir = os.path.join(third_party_dir, 'adblock')
     adblock_lists_dir = os.path.join(adblock_dir, 'lists')
     adblock_preamble = (
         'These licenses do not apply to any of the code '
-        'shipped with the Brave Browser, but may apply to lists downloaded '
-        'after installation for use with the Brave Shields feature. The '
-        'Brave Browser and such lists are separate and independent works.'
+        'shipped with the Crux Browser, but may apply to lists downloaded '
+        'after installation for use with the Crux Shields feature. The '
+        'Crux Browser and such lists are separate and independent works.'
     )
 
     adblock_components = list_sub_components(adblock_lists_dir)
@@ -224,14 +224,14 @@ def main():
             'adblock/LICENSE'
         )
 
-    # Brave Local Data component
+    # Crux Local Data component
     local_data_dir = os.path.join(third_party_dir, 'local_data')
     local_data_lists_dir = os.path.join(local_data_dir, 'lists')
     local_data_preamble = (
         'These licenses do not apply to any of the code '
-        'shipped with the Brave Browser, but may apply to data files '
-        'downloaded after installation for use with various Brave features. '
-        'The Brave Browser and such data files are separate and independent '
+        'shipped with the Crux Browser, but may apply to data files '
+        'downloaded after installation for use with various Crux features. '
+        'The Crux Browser and such data files are separate and independent '
         'works.'
     )
 
@@ -247,19 +247,19 @@ def main():
             'local_data/LICENSE'
         )
 
-    # Brave New Tab Page UI component
+    # Crux New Tab Page UI component
     ntp_backgrounds_dir = os.path.join(
         SOURCE_ROOT,
         'browser',
         'resources',
-        'brave_new_tab_page_refresh',
+        'crux_new_tab_page_refresh',
         'state',
         'background_images',
     )
     ntp_backgrounds_preamble = (
         'These licenses do not apply to any of the '
-        'code shipped with the Brave Browser and instead apply to '
-        'background images used on the new tab page. The Brave Browser and '
+        'code shipped with the Crux Browser and instead apply to '
+        'background images used on the new tab page. The Crux Browser and '
         'such data files are separate and independent works.'
     )
 
@@ -272,7 +272,7 @@ def main():
     ):
         print(
             f'- {len(ntp_backgrounds)} sub-components added in '
-            'brave_new_tab_refresh/state/background_images/LICENSE'
+            'crux_new_tab_refresh/state/background_images/LICENSE'
         )
 
 

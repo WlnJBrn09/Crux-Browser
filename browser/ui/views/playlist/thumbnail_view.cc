@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/playlist/thumbnail_view.h"
+#include "crux/browser/ui/views/playlist/thumbnail_view.h"
 
 #include <memory>
 
 #include "base/auto_reset.h"
-#include "brave/grit/brave_theme_resources.h"
-#include "brave/ui/color/nala/nala_color_id.h"
+#include "crux/grit/crux_theme_resources.h"
+#include "crux/ui/color/nala/nala_color_id.h"
 #include "ui/base/metadata/metadata_impl_macros.h"
 #include "ui/color/color_provider.h"
 #include "ui/gfx/canvas.h"

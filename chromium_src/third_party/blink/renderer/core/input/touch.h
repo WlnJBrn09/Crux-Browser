@@ -3,23 +3,23 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_CORE_INPUT_TOUCH_H_
-#define BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_CORE_INPUT_TOUCH_H_
+#ifndef CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_CORE_INPUT_TOUCH_H_
+#define CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_CORE_INPUT_TOUCH_H_
 
-#include "brave/third_party/blink/renderer/core/farbling/brave_session_cache.h"
+#include "crux/third_party/blink/renderer/core/farbling/crux_session_cache.h"
 
 #define screenX                                                                \
   screenX() const {                                                            \
-    return brave::FarbledPointerScreenCoordinate(                              \
-        target()->ToDOMWindow(), brave::FarbleKey::kPointerScreenX, clientX(), \
+    return crux::FarbledPointerScreenCoordinate(                              \
+        target()->ToDOMWindow(), crux::FarbleKey::kPointerScreenX, clientX(), \
         screenX_ChromiumImpl());                                               \
   }                                                                            \
   double screenX_ChromiumImpl
 
 #define screenY                                                                \
   screenY() const {                                                            \
-    return brave::FarbledPointerScreenCoordinate(                              \
-        target()->ToDOMWindow(), brave::FarbleKey::kPointerScreenY, clientY(), \
+    return crux::FarbledPointerScreenCoordinate(                              \
+        target()->ToDOMWindow(), crux::FarbleKey::kPointerScreenY, clientY(), \
         screenY_ChromiumImpl());                                               \
   }                                                                            \
   double screenY_ChromiumImpl
@@ -29,4 +29,4 @@
 #undef screenX
 #undef screenY
 
-#endif  // BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_CORE_INPUT_TOUCH_H_
+#endif  // CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_CORE_INPUT_TOUCH_H_

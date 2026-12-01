@@ -219,17 +219,17 @@ def parse_jenkins_url(link):
     """Parse a Jenkins build URL into components.
 
     Example input:
-        https://<jenkins>/job/brave-core-build-pr-linux-x64/\
+        https://<jenkins>/job/crux-core-build-pr-linux-x64/\
 job/PR-33936/2/
     Returns:
-        ("brave-core-build-pr-linux-x64", "PR-33936", "2")
+        ("crux-core-build-pr-linux-x64", "PR-33936", "2")
     """
     parsed = urlparse(link)
     path = parsed.path.rstrip("/")
     parts = path.split("/")
 
     # Expected: /job/<job-name>/job/<branch>/<build-number>
-    # parts: ['', 'job', 'brave-core-build-pr-linux-x64',
+    # parts: ['', 'job', 'crux-core-build-pr-linux-x64',
     #         'job', 'PR-33936', '2']
     job_name = None
     branch = None
@@ -339,12 +339,12 @@ def is_test_stage(stage_name):
 def extract_platform_from_job(job_name):
     """Extract platform string from a Jenkins job name.
 
-    Example: 'brave-core-build-pr-linux-x64' -> 'linux-x64'
+    Example: 'crux-core-build-pr-linux-x64' -> 'linux-x64'
     """
     if not job_name:
         return "unknown"
     # Strip common prefixes to get the platform suffix
-    for prefix in ("brave-core-build-pr-", "brave-core-build-"):
+    for prefix in ("crux-core-build-pr-", "crux-core-build-"):
         if job_name.startswith(prefix):
             return job_name[len(prefix) :]
     return job_name
@@ -455,7 +455,7 @@ def extract_test_failures(console_text):
 def _resolve_src_dir():
     """Resolve the path to the chromium src directory relative to this script.
 
-    The script is at: src/brave/.claude/skills/make-ci-green/retrigger-ci.py
+    The script is at: src/crux/.claude/skills/make-ci-green/retrigger-ci.py
     The src dir is at: src/ (4 levels up from the script dir)
     """
     script_dir = os.path.dirname(os.path.abspath(__file__))
@@ -463,35 +463,35 @@ def _resolve_src_dir():
 
 
 def find_test_location(test_class_name):
-    """Determine if a test is a Brave test or Chromium test.
+    """Determine if a test is a Crux test or Chromium test.
 
-    Runs git grep in src/brave/ first, then in src/ (excluding brave/).
+    Runs git grep in src/crux/ first, then in src/ (excluding crux/).
 
     Returns:
-        'brave', 'chromium', or 'unknown'
+        'crux', 'chromium', or 'unknown'
     """
     src_dir = _resolve_src_dir()
-    brave_dir = os.path.join(src_dir, "brave")
+    crux_dir = os.path.join(src_dir, "crux")
 
-    # Check src/brave/ first
+    # Check src/crux/ first
     try:
         result = subprocess.run(
             ["git", "grep", "-l", test_class_name],
-            cwd=brave_dir,
+            cwd=crux_dir,
             capture_output=True,
             text=True,
             timeout=30,
             check=False,
         )
         if result.returncode == 0 and result.stdout.strip():
-            return "brave"
+            return "crux"
     except (subprocess.TimeoutExpired, FileNotFoundError):
         pass
 
-    # Check src/ excluding brave/
+    # Check src/ excluding crux/
     try:
         result = subprocess.run(
-            ["git", "grep", "-l", test_class_name, "--", ".", ":!brave"],
+            ["git", "grep", "-l", test_class_name, "--", ".", ":!crux"],
             cwd=src_dir,
             capture_output=True,
             text=True,
@@ -510,7 +510,7 @@ def get_test_source_files(test_class_name):
     """Find source files containing a test class.
 
     Returns:
-        List of file paths relative to src/ (e.g., ['brave/browser/test.cc',
+        List of file paths relative to src/ (e.g., ['crux/browser/test.cc',
         'chrome/browser/test.cc']).
     """
     src_dir = _resolve_src_dir()
@@ -631,7 +631,7 @@ def is_upstream_flake(test_name, platform):
             return {
                 "verdict": "not_confirmed_upstream",
                 "recommendation": (
-                    "Investigate Brave-specific causes -- LUCI Analysis does"
+                    "Investigate Crux-specific causes -- LUCI Analysis does"
                     f" not confirm this test as unstable upstream on"
                     f" {data['ref']}."
                 ),
@@ -651,7 +651,7 @@ def get_pr_changed_files(pr_number):
     """Get the list of files changed in a PR. Results are cached.
 
     Returns:
-        List of file paths relative to the brave-core repo root.
+        List of file paths relative to the crux-core repo root.
     """
     if pr_number in _pr_files_cache:
         return _pr_files_cache[pr_number]
@@ -695,9 +695,9 @@ def assess_pr_correlation(pr_files, test_source_files, test_location):
     """Determine if a test failure is likely related to PR changes.
 
     Args:
-        pr_files: Files changed in the PR (relative to brave-core root).
+        pr_files: Files changed in the PR (relative to crux-core root).
         test_source_files: Files containing the test class (relative to src/).
-        test_location: 'brave', 'chromium', or 'unknown'.
+        test_location: 'crux', 'chromium', or 'unknown'.
 
     Returns:
         Tuple of (assessment, reason). Assessment is one of:
@@ -709,7 +709,7 @@ def assess_pr_correlation(pr_files, test_source_files, test_location):
         return "unknown", "Could not determine PR changed files"
 
     # Build sets of directories from PR files for quick lookup.
-    # PR files are relative to brave-core root, which maps to src/brave/.
+    # PR files are relative to crux-core root, which maps to src/crux/.
     pr_dirs = set()
     pr_file_set = set(pr_files)
     for f in pr_files:
@@ -722,10 +722,10 @@ def assess_pr_correlation(pr_files, test_source_files, test_location):
                 pr_dirs.add(parent[0])
 
     for test_file in test_source_files:
-        if test_file.startswith("brave/"):
-            # Brave test: PR files map to paths under brave/.
-            # Strip "brave/" prefix to compare with PR file paths.
-            test_in_repo = test_file[len("brave/") :]
+        if test_file.startswith("crux/"):
+            # Crux test: PR files map to paths under crux/.
+            # Strip "crux/" prefix to compare with PR file paths.
+            test_in_repo = test_file[len("crux/") :]
 
             # Direct match: PR modifies the test file
             if test_in_repo in pr_file_set:

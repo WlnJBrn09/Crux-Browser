@@ -5,8 +5,8 @@
 
 source_set("bluetooth") {
   sources = [
-    "brave_bluetooth_delegate.cc",
-    "brave_bluetooth_delegate.h",
+    "crux_bluetooth_delegate.cc",
+    "crux_bluetooth_delegate.h",
   ]
   deps = [ "//chrome/browser/bluetooth" ]
 }

@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/request_otr/request_otr_tab_helper.h"
+#include "crux/browser/request_otr/request_otr_tab_helper.h"
 
 #include "base/check.h"
-#include "brave/components/request_otr/browser/request_otr_storage_tab_helper.h"
+#include "crux/components/request_otr/browser/request_otr_storage_tab_helper.h"
 #include "content/public/browser/navigation_handle.h"
 #include "content/public/browser/web_contents.h"
 
 #if defined(TOOLKIT_VIEWS)
-#include "brave/browser/infobars/request_otr_infobar_delegate.h"
+#include "crux/browser/infobars/request_otr_infobar_delegate.h"
 #include "components/infobars/content/content_infobar_manager.h"
 #include "components/infobars/core/infobar.h"
 #endif

@@ -5,8 +5,8 @@
 
 #include "chrome/browser/ui/views/toolbar/browser_app_menu_button.h"
 
-#include "brave/browser/ui/toolbar/brave_app_menu_model.h"
+#include "crux/browser/ui/toolbar/crux_app_menu_model.h"
 
-#define AppMenuModel BraveAppMenuModel
+#define AppMenuModel CruxAppMenuModel
 #include <chrome/browser/ui/views/toolbar/browser_app_menu_button.cc>
 #undef AppMenuModel

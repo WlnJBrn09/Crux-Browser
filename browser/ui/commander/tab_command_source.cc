@@ -8,7 +8,7 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#include "brave/browser/ui/commander/tab_command_source.h"
+#include "crux/browser/ui/commander/tab_command_source.h"
 
 #include <algorithm>
 #include <memory>
@@ -20,9 +20,9 @@
 #include "base/check.h"
 #include "base/functional/bind.h"
 #include "base/strings/utf_string_conversions.h"
-#include "brave/app/command_utils.h"
-#include "brave/browser/ui/commander/entity_match.h"
-#include "brave/browser/ui/commander/fuzzy_finder.h"
+#include "crux/app/command_utils.h"
+#include "crux/browser/ui/commander/entity_match.h"
+#include "crux/browser/ui/commander/fuzzy_finder.h"
 #include "chrome/app/chrome_command_ids.h"
 #include "chrome/browser/send_tab_to_self/send_tab_to_self_util.h"
 #include "chrome/browser/ui/accelerator_utils.h"
@@ -33,7 +33,7 @@
 #include "chrome/browser/ui/tabs/tab_group_model.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
 #include "chrome/grit/generated_resources.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/sessions/content/session_tab_helper.h"
 #include "ui/base/l10n/l10n_util.h"
 #include "ui/base/models/list_selection_model.h"

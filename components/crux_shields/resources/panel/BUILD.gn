@@ -1,0 +1,24 @@
+# Copyright (c) 2021 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# you can obtain one at http://mozilla.org/MPL/2.0/.
+
+import("//crux/components/common/typescript.gni")
+import("//mojo/public/tools/bindings/mojom.gni")
+
+transpile_web_ui("crux_shields_panel_ui") {
+  output_module = false
+  entry_points = [ [
+        "crux_shields_panel",
+        rebase_path("shields_panel.tsx"),
+      ] ]
+  resource_name = "crux_shields_panel"
+  imports_from = [ "//crux/components/crux_shields/resources/panel/" ]
+  deps = [ "//crux/components/crux_shields/core/common:mojom_js" ]
+}
+
+pack_web_resources("crux_shields_panel_generated") {
+  resource_name = "crux_shields_panel"
+  output_dir = "$root_gen_dir/crux/components/crux_shields/resources/panel"
+  deps = [ ":crux_shields_panel_ui" ]
+}

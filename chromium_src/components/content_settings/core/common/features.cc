@@ -11,13 +11,13 @@
 
 namespace content_settings {
 
-// Brave implements a strictier policy to not leak blocked permissions into
+// Crux implements a strictier policy to not leak blocked permissions into
 // incognito profiles. This feature (when enabled) restores the original
 // Chromium implementation which makes INHERIT_IF_LESS_PERMISSIVE inherit
 // blocked permissions in incognito profile.
 // TODO(https://github.com/brave/brave-browser/issues/59219): Remove this
 // override and the feature if we decide not to add a corresponding setting
-// in brave://settings.
+// in crux://settings.
 BASE_FEATURE(kAllowIncognitoPermissionInheritance,
              base::FEATURE_ENABLED_BY_DEFAULT);
 

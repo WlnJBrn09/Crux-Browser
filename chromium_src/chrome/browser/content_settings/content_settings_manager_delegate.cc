@@ -6,20 +6,20 @@
 #include <string>
 #include <string_view>
 
-#include "brave/browser/brave_shields/brave_shields_settings_service_factory.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_settings_service.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_utils.h"
-#include "brave/components/brave_shields/core/common/shields_settings.mojom-shared.h"
-#include "brave/components/brave_user_agent/browser/brave_user_agent_exceptions.h"
-#include "brave/components/containers/buildflags/buildflags.h"
+#include "crux/browser/crux_shields/crux_shields_settings_service_factory.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_settings_service.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_utils.h"
+#include "crux/components/crux_shields/core/common/shields_settings.mojom-shared.h"
+#include "crux/components/crux_user_agent/browser/crux_user_agent_exceptions.h"
+#include "crux/components/containers/buildflags/buildflags.h"
 #include "chrome/browser/content_settings/host_content_settings_map_factory.h"
 #include "components/user_prefs/user_prefs.h"
 #include "content/public/browser/web_contents.h"
 
 #if BUILDFLAG(ENABLE_CONTAINERS)
 #include "base/feature_list.h"
-#include "brave/components/containers/content/browser/storage_partition_utils.h"
-#include "brave/components/containers/core/common/features.h"
+#include "crux/components/containers/content/browser/storage_partition_utils.h"
+#include "crux/components/containers/core/common/features.h"
 #endif
 
 #include <chrome/browser/content_settings/content_settings_manager_delegate.cc>
@@ -30,7 +30,7 @@ bool IsJsBlockingEnforced(content::BrowserContext* browser_context,
                           const GURL& url) {
   Profile* profile = Profile::FromBrowserContext(browser_context);
   auto* settings_service =
-      BraveShieldsSettingsServiceFactory::GetForProfile(profile);
+      CruxShieldsSettingsServiceFactory::GetForProfile(profile);
   if (!settings_service) {
     return false;
   }
@@ -38,23 +38,23 @@ bool IsJsBlockingEnforced(content::BrowserContext* browser_context,
   return settings_service->IsJsBlockingEnforced(url);
 }
 
-brave_shields::mojom::ShieldsSettingsPtr GetBraveShieldsSettingsOnUI(
+crux_shields::mojom::ShieldsSettingsPtr GetCruxShieldsSettingsOnUI(
     const content::GlobalRenderFrameHostToken& frame_token) {
   content::RenderFrameHost* rfh =
       content::RenderFrameHost::FromFrameToken(frame_token);
   if (!rfh) {
-    return brave_shields::mojom::ShieldsSettings::New();
+    return crux_shields::mojom::ShieldsSettings::New();
   }
   content::RenderFrameHost* top_frame_rfh = rfh->GetOutermostMainFrame();
   if (!top_frame_rfh) {
-    return brave_shields::mojom::ShieldsSettings::New();
+    return crux_shields::mojom::ShieldsSettings::New();
   }
 
   const GURL& top_frame_url = top_frame_rfh->GetLastCommittedURL();
 
   content::BrowserContext* browser_context = rfh->GetBrowserContext();
-  const brave_shields::mojom::FarblingLevel farbling_level =
-      brave_shields::GetFarblingLevel(
+  const crux_shields::mojom::FarblingLevel farbling_level =
+      crux_shields::GetFarblingLevel(
           HostContentSettingsMapFactory::GetForProfile(browser_context),
           top_frame_url);
   std::string additional_entropy;
@@ -68,30 +68,30 @@ brave_shields::mojom::ShieldsSettingsPtr GetBraveShieldsSettingsOnUI(
   }
 #endif
   auto* shields_settings_service =
-      BraveShieldsSettingsServiceFactory::GetForProfile(
+      CruxShieldsSettingsServiceFactory::GetForProfile(
           Profile::FromBrowserContext(browser_context));
   const base::Token farbling_token =
-      farbling_level != brave_shields::mojom::FarblingLevel::OFF &&
+      farbling_level != crux_shields::mojom::FarblingLevel::OFF &&
               shields_settings_service
           ? shields_settings_service->GetFarblingToken(
                 top_frame_url, base::as_byte_span(additional_entropy))
           : base::Token();
   PrefService* pref_service = user_prefs::UserPrefs::Get(browser_context);
 
-  return brave_shields::mojom::ShieldsSettings::New(
+  return crux_shields::mojom::ShieldsSettings::New(
       farbling_level, farbling_token, std::vector<std::string>(),
-      brave_shields::IsReduceLanguageEnabledForProfile(pref_service),
+      crux_shields::IsReduceLanguageEnabledForProfile(pref_service),
       IsJsBlockingEnforced(browser_context, top_frame_url),
-      brave_user_agent::ShouldHideBraveBrand(top_frame_url));
+      crux_user_agent::ShouldHideCruxBrand(top_frame_url));
 }
 
 }  // namespace
 
-void ContentSettingsManagerDelegate::GetBraveShieldsSettings(
+void ContentSettingsManagerDelegate::GetCruxShieldsSettings(
     const content::GlobalRenderFrameHostToken& frame_token,
     content_settings::mojom::ContentSettingsManager::
-        GetBraveShieldsSettingsCallback callback) {
+        GetCruxShieldsSettingsCallback callback) {
   content::GetUIThreadTaskRunner({})->PostTaskAndReplyWithResult(
-      FROM_HERE, base::BindOnce(&GetBraveShieldsSettingsOnUI, frame_token),
+      FROM_HERE, base::BindOnce(&GetCruxShieldsSettingsOnUI, frame_token),
       std::move(callback));
 }

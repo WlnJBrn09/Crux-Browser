@@ -7,7 +7,7 @@
 #
 # prune_test_filters.py
 #
-# Safely detect and optionally remove obsolete test filters in Brave. Only
+# Safely detect and optionally remove obsolete test filters in Crux. Only
 # filters for the current platform are processed; others are skipped.
 #
 # Arguments:
@@ -24,8 +24,8 @@ from pathlib import Path
 from collections import defaultdict
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-BRAVE_ROOT = SCRIPT_DIR.parent.parent
-FILTER_DIR = BRAVE_ROOT / "test" / "filters"
+CRUX_ROOT = SCRIPT_DIR.parent.parent
+FILTER_DIR = CRUX_ROOT / "test" / "filters"
 
 # Filters listed here (with or without *) are never removed
 PROTECTED_FILTERS = [

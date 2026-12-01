@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_UI_VIEWS_WIDGET_WIDGET_DELEGATE_H_
-#define BRAVE_CHROMIUM_SRC_UI_VIEWS_WIDGET_WIDGET_DELEGATE_H_
+#ifndef CRUX_CHROMIUM_SRC_UI_VIEWS_WIDGET_WIDGET_DELEGATE_H_
+#define CRUX_CHROMIUM_SRC_UI_VIEWS_WIDGET_WIDGET_DELEGATE_H_
 
 #define set_desired_bounds_delegate                                 \
   set_desired_bounds_delegate_unused();                             \
@@ -13,20 +13,20 @@
   }                                                                 \
   void set_desired_bounds_delegate
 
-namespace brave_ads {
+namespace crux_ads {
 class NotificationAdPopup;
-}  // namespace brave_ads
+}  // namespace crux_ads
 
-namespace brave_tooltips {
-class BraveTooltipPopup;
-}  // namespace brave_tooltips
+namespace crux_tooltips {
+class CruxTooltipPopup;
+}  // namespace crux_tooltips
 
 class MenuButtonDelegate;
 
 #define CreatePassKey                                \
   CreatePassKey_Unused();                            \
-  friend class ::brave_ads::NotificationAdPopup;     \
-  friend class ::brave_tooltips::BraveTooltipPopup;  \
+  friend class ::crux_ads::NotificationAdPopup;     \
+  friend class ::crux_tooltips::CruxTooltipPopup;  \
   friend class ::MenuButtonDelegate;                 \
   static WdvPassKey CreatePassKey
 
@@ -35,4 +35,4 @@ class MenuButtonDelegate;
 #undef set_desired_bounds_delegate
 #undef CreatePassKey
 
-#endif  // BRAVE_CHROMIUM_SRC_UI_VIEWS_WIDGET_WIDGET_DELEGATE_H_
+#endif  // CRUX_CHROMIUM_SRC_UI_VIEWS_WIDGET_WIDGET_DELEGATE_H_

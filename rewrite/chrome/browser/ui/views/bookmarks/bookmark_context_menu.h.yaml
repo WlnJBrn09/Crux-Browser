@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |-
-      Rename BookmarkContextMenuController to BraveBookmarkContextMenuController
+      Rename BookmarkContextMenuController to CruxBookmarkContextMenuController
     rename_class:
       class_name: 'BookmarkContextMenuController'
-      rename: 'BraveBookmarkContextMenuController'
+      rename: 'CruxBookmarkContextMenuController'

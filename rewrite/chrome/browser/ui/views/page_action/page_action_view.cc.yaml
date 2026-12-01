@@ -8,18 +8,18 @@ substitutions:
       Also show the page action label when it must always be shown.
 
       Upstream only animates the chip in when it is acting as a suggestion
-      chip. Brave has page actions whose label must remain visible regardless,
+      chip. Crux has page actions whose label must remain visible regardless,
       so we widen the condition to also cover `model.GetAlwaysShowLabel()`.
     regex:
       re_pattern: 'if \((model.ShouldShowSuggestionChip\(\))\)'
       replace: 'if (\1 || model.GetAlwaysShowLabel())'
 
   - description: |
-      Let Brave adjust the border insets before UpdateBorder() applies them.
+      Let Crux adjust the border insets before UpdateBorder() applies them.
 
       UpdateBorder() computes `border_insets` and hands them straight to
       SetBorder(). Inserting a MaybeOverrideBorder() hook just before that call
-      gives Brave a chance to tweak the insets without duplicating the whole
+      gives Crux a chance to tweak the insets without duplicating the whole
       method.
     regex:
       re_pattern: '(void PageActionView::UpdateBorder\(\).*?)(SetBorder\()'
@@ -32,8 +32,8 @@ substitutions:
       Propagate the click event flags through the page action invocation.
 
       Upstream's ActionInvocationContext does not carry the originating event's
-      modifier flags, so Brave action handlers cannot tell e.g. a plain click
-      from a ctrl/shift click. We attach them via `kBravePageActionEventFlagKey`
+      modifier flags, so Crux action handlers cannot tell e.g. a plain click
+      from a ctrl/shift click. We attach them via `kCruxPageActionEventFlagKey`
       on the builder in NotifyClick() right before it is invoked.
     regex:
       re_pattern: |-
@@ -42,33 +42,33 @@ substitutions:
       replace: |-
         \1
           builder = std::move(builder).SetProperty(
-              kBravePageActionEventFlagKey,
+              kCruxPageActionEventFlagKey,
               event.IsMouseEvent() ? event.flags() : ui::EF_NONE);\2
 
   - description: |
-      Give page action chips a Brave-controlled background.
+      Give page action chips a Crux-controlled background.
 
-      Early-return from GetBackgroundColor() via the GetBraveBackgroundColor()
+      Early-return from GetBackgroundColor() via the GetCruxBackgroundColor()
       hook (defined in the chromium_src override), which honours the model's
       SkColor override and otherwise keeps chips transparent.
     preempt_function_impl:
       function_name: PageActionView::GetBackgroundColor
       code: |-
-        if (auto color = GetBraveBackgroundColor(observation_.GetSource())) {
+        if (auto color = GetCruxBackgroundColor(observation_.GetSource())) {
           return *color;
         }
 
   - description: |
-      Give page action chips a Brave-controlled foreground color.
+      Give page action chips a Crux-controlled foreground color.
 
-      Early-return from GetForegroundColor() via the GetBraveForegroundColor()
+      Early-return from GetForegroundColor() via the GetCruxForegroundColor()
       hook (defined in the chromium_src override), which honours the model's
       SkColor override and otherwise falls through to Chromium's own logic
       (including internal callers such as UpdateIconImage()).
     preempt_function_impl:
       function_name: PageActionView::GetForegroundColor
       code: |-
-        if (auto color = GetBraveForegroundColor(observation_.GetSource())) {
+        if (auto color = GetCruxForegroundColor(observation_.GetSource())) {
           return *color;
         }
 
@@ -80,7 +80,7 @@ substitutions:
       replace: 'SetUseTonalColorsWhenExpanded(false)'
 
   - description: |
-      Let Brave override the page action's minimum size and label width.
+      Let Crux override the page action's minimum size and label width.
 
       GetOverrideHeight()/ShouldAlwaysShowLabel() (declared in
       page_action_view.h.yaml) are driven by the model's height override and
@@ -99,7 +99,7 @@ substitutions:
         return size;
 
   - description: |
-      Refresh Brave's model-driven visual state after activating a
+      Refresh Crux's model-driven visual state after activating a
       controller.
     after_function_impl:
       function_name: PageActionView::OnNewActiveController

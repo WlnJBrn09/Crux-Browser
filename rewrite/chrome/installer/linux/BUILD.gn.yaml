@@ -4,12 +4,12 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Make the Brave build config available.
+  - description: Make the Crux build config available.
     add_import:
-      import: //brave/build/config.gni
+      import: //crux/build/config.gni
 
   - description: |-
-      Package the Brave executables
+      Package the Crux executables
 
       Adjusted before the binaries list is derived from them.
     add_before_line:
@@ -18,50 +18,50 @@ substitutions:
         packaging_files_shlibs
       code: |
         packaging_files_executables -= excluded_packaging_files_executables
-        packaging_files_executables += brave_packaging_files_executables
+        packaging_files_executables += crux_packaging_files_executables
 
-  - description: Strip the Brave binary.
+  - description: Strip the Crux binary.
     append_to_target:
       target: strip_chrome_binary
       code: |-
-        binary_input = "$root_out_dir/brave"
-        symbol_output = "$root_out_dir/brave.debug"
-        stripped_binary_output = "$root_out_dir/brave.stripped"
+        binary_input = "$root_out_dir/crux"
+        symbol_output = "$root_out_dir/crux.debug"
+        stripped_binary_output = "$root_out_dir/crux.stripped"
 
-  - description: Build the Brave binary before stripping it.
+  - description: Build the Crux binary before stripping it.
     add_literal_to_list:
       target: strip_chrome_binary
       list_name: deps
       literal: strip_chrome_binary_deps
 
-  - description: Strip the Brave sandbox.
+  - description: Strip the Crux sandbox.
     append_to_target:
       target: strip_chrome_sandbox
       code: |-
-        binary_input = "$root_out_dir/brave_sandbox"
-        symbol_output = "$root_out_dir/brave_sandbox.debug"
-        stripped_binary_output = "$root_out_dir/brave_sandbox.stripped"
+        binary_input = "$root_out_dir/crux_sandbox"
+        symbol_output = "$root_out_dir/crux_sandbox.debug"
+        stripped_binary_output = "$root_out_dir/crux_sandbox.stripped"
 
-  - description: Build the Brave sandbox before stripping it.
+  - description: Build the Crux sandbox before stripping it.
     add_literal_to_list:
       target: strip_chrome_sandbox
       list_name: deps
       literal: strip_chrome_sandbox_deps
 
-  - description: Swap the upstream packaging files Brave replaces for its own.
+  - description: Swap the upstream packaging files Crux replaces for its own.
     append_to_target:
       target: common_packaging_files
       code: |-
         sources -= common_packaging_files_excluded_sources
         sources += common_packaging_files_sources
 
-  - description: Add the Brave installer deps.
+  - description: Add the Crux installer deps.
     add_literal_to_list:
       target: installer_deps
       list_name: public_deps
-      literal: brave_installer_deps
+      literal: crux_installer_deps
 
-  - description: Name the unstable channel dev, as Brave ships it.
+  - description: Name the unstable channel dev, as Crux ships it.
     add_after_line:
       line: channel = invoker.channel
       code: |2-
@@ -69,15 +69,15 @@ substitutions:
             channel = "dev"
           }
 
-  - description: Name and version the package as Brave.
+  - description: Name and version the package as Crux.
     add_after_line:
       line: package = "chromium-browser"
       code: |2-
-            package = brave_linux_package_name
-            chrome_version_full = brave_version
+            package = crux_linux_package_name
+            chrome_version_full = crux_version
 
   - description: |-
-      Name the Debian package as Brave does
+      Name the Debian package as Crux does
 
       No channel suffix on stable, and no package revision on any channel.
     add_after_line:

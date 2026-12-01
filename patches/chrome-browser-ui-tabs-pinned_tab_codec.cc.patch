@@ -1,19 +1,19 @@
 diff --git a/chrome/browser/ui/tabs/pinned_tab_codec.cc b/chrome/browser/ui/tabs/pinned_tab_codec.cc
-index cc444160cbba45a26dd68a86e2617b8ebd9da0a1..1d3b3b47ddc815cfc29517a1e085959eee398a71 100644
+index cc444160cbba45a26dd68a86e2617b8ebd9da0a1..415d394b0c27652e83f8c5891076937a4ad10381 100644
 --- a/chrome/browser/ui/tabs/pinned_tab_codec.cc
 +++ b/chrome/browser/ui/tabs/pinned_tab_codec.cc
 @@ -45,10 +45,14 @@ void EncodePinnedTabs(BrowserWindowInterface* browser,
      }
  
      content::WebContents* web_contents = tab->GetContents();
-+    if (BraveShouldSkipPinnedTab(browser, web_contents)) {
++    if (CruxShouldSkipPinnedTab(browser, web_contents)) {
 +      continue;
 +    }
      NavigationEntry* entry =
          web_contents->GetController().GetLastCommittedEntry();
      if (entry) {
        serialized_tabs.Append(EncodeTab(entry->GetURL()));
-+      BraveModifyEncodedPinnedTab(web_contents, serialized_tabs.back());
++      CruxModifyEncodedPinnedTab(web_contents, serialized_tabs.back());
      }
    }
  }
@@ -21,7 +21,7 @@ index cc444160cbba45a26dd68a86e2617b8ebd9da0a1..1d3b3b47ddc815cfc29517a1e085959e
      }
      std::optional<StartupTab> tab = DecodeTab(serialized_tab.GetDict());
      if (tab.has_value()) {
-+      BraveModifyDecodedPinnedTab(serialized_tab, tab.value());
++      CruxModifyDecodedPinnedTab(serialized_tab, tab.value());
        results.push_back(tab.value());
      }
    }

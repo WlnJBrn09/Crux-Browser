@@ -5,7 +5,7 @@
 
 module blink.mojom;
 
-[BraveExtend]
+[CruxExtend]
 struct WebPreferences {
   // If |force_cosmetic_filters| is true, cosmetic filters will be applied to
   // regardless of contents settings. This is used for Playlist so that it can
@@ -14,4 +14,7 @@ struct WebPreferences {
   bool page_in_reader_mode = false;
   bool is_tor_window = false;
   bool global_privacy_control_enabled = true;
+  bool crux_arrow_scroll_acceleration_enabled = true;
+  double crux_arrow_scroll_base_speed = 1.0;
+  double crux_arrow_scroll_max_speed = 4.5;
 };

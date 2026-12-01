@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/permissions/permission_lifetime_utils.h"
+#include "crux/components/permissions/permission_lifetime_utils.h"
 
 #include <algorithm>
 #include <optional>
@@ -15,7 +15,7 @@
 #include "base/logging.h"
 #include "base/strings/string_number_conversions.h"
 #include "base/strings/utf_string_conversions.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/permissions/features.h"
 #include "components/permissions/permission_request.h"
 #include "third_party/abseil-cpp/absl/strings/str_format.h"

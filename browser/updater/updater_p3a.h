@@ -3,22 +3,22 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UPDATER_UPDATER_P3A_H_
-#define BRAVE_BROWSER_UPDATER_UPDATER_P3A_H_
+#ifndef CRUX_BROWSER_UPDATER_UPDATER_P3A_H_
+#define CRUX_BROWSER_UPDATER_UPDATER_P3A_H_
 
 #include <string>
 
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/pref_service.h"
 
-// We're migrating Brave's auto-update mechanism to Omaha 4. As we do this, we
+// We're migrating Crux's auto-update mechanism to Omaha 4. As we do this, we
 // want to compare the success rates of the Omaha 4 and legacy implementations.
 // The functions in this file achieve this by reporting UMA events when the
 // browser was (or was not) updated.
 
-namespace brave_updater {
+namespace crux_updater {
 
-inline constexpr char kUpdateStatusHistogramName[] = "Brave.Update.Status";
+inline constexpr char kUpdateStatusHistogramName[] = "Crux.Update.Status";
 
 enum class UpdateStatus {
   kNoUpdateWithLegacy = 0,
@@ -41,6 +41,6 @@ void ReportLaunch(std::string current_version,
 // Register the prefs for use by ReportLaunch(...) above.
 void RegisterLocalStatePrefs(PrefRegistrySimple* registry);
 
-}  // namespace brave_updater
+}  // namespace crux_updater
 
-#endif  // BRAVE_BROWSER_UPDATER_UPDATER_P3A_H_
+#endif  // CRUX_BROWSER_UPDATER_UPDATER_P3A_H_

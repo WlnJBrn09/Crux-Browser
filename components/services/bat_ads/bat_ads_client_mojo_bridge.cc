@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/services/bat_ads/bat_ads_client_mojo_bridge.h"
+#include "crux/components/services/bat_ads/bat_ads_client_mojo_bridge.h"
 
 #include <utility>
 
-#include "brave/components/brave_ads/core/mojom/brave_ads.mojom.h"
-#include "brave/components/brave_ads/core/public/ads_client/ads_client_notifier_observer.h"
+#include "crux/components/crux_ads/core/mojom/crux_ads.mojom.h"
+#include "crux/components/crux_ads/core/public/ads_client/ads_client_notifier_observer.h"
 #include "net/base/net_errors.h"
 
 namespace bat_ads {
@@ -28,12 +28,12 @@ BatAdsClientMojoBridge::BatAdsClientMojoBridge(
 BatAdsClientMojoBridge::~BatAdsClientMojoBridge() = default;
 
 void BatAdsClientMojoBridge::AddObserver(
-    brave_ads::AdsClientNotifierObserver* observer) {
+    crux_ads::AdsClientNotifierObserver* observer) {
   bat_ads_client_notifier_impl_.AddObserver(observer);
 }
 
 void BatAdsClientMojoBridge::RemoveObserver(
-    brave_ads::AdsClientNotifierObserver* observer) {
+    crux_ads::AdsClientNotifierObserver* observer) {
   bat_ads_client_notifier_impl_.RemoveObserver(observer);
 }
 
@@ -86,7 +86,7 @@ bool BatAdsClientMojoBridge::IsBrowserInFullScreenMode() const {
 }
 
 void BatAdsClientMojoBridge::ShowNotificationAd(
-    brave_ads::mojom::NotificationAdInfoPtr ad) {
+    crux_ads::mojom::NotificationAdInfoPtr ad) {
   if (bat_ads_client_associated_remote_.is_bound()) {
     bat_ads_client_associated_remote_->ShowNotificationAd(std::move(ad));
   }
@@ -110,9 +110,9 @@ void BatAdsClientMojoBridge::CloseNotificationAd(
 }
 
 void OnUrlRequest(
-    brave_ads::UrlRequestCallback callback,
-    const brave_ads::mojom::UrlResponseInfoPtr mojom_url_response_ptr) {
-  brave_ads::mojom::UrlResponseInfo mojom_url_response;
+    crux_ads::UrlRequestCallback callback,
+    const crux_ads::mojom::UrlResponseInfoPtr mojom_url_response_ptr) {
+  crux_ads::mojom::UrlResponseInfo mojom_url_response;
 
   if (!mojom_url_response_ptr) {
     mojom_url_response.code = net::ERR_FAILED;
@@ -128,10 +128,10 @@ void OnUrlRequest(
 }
 
 void BatAdsClientMojoBridge::UrlRequest(
-    brave_ads::mojom::UrlRequestInfoPtr mojom_url_request,
-    brave_ads::UrlRequestCallback callback) {
+    crux_ads::mojom::UrlRequestInfoPtr mojom_url_request,
+    crux_ads::UrlRequestCallback callback) {
   if (!bat_ads_client_associated_remote_.is_bound()) {
-    brave_ads::mojom::UrlResponseInfo mojom_url_response;
+    crux_ads::mojom::UrlResponseInfo mojom_url_response;
     mojom_url_response.url = mojom_url_request->url;
     mojom_url_response.code = net::ERR_FAILED;
     std::move(callback).Run(mojom_url_response);
@@ -145,7 +145,7 @@ void BatAdsClientMojoBridge::UrlRequest(
 
 void BatAdsClientMojoBridge::Save(const std::string& name,
                                   const std::string& value,
-                                  brave_ads::ResultCallback callback) {
+                                  crux_ads::ResultCallback callback) {
   if (!bat_ads_client_associated_remote_.is_bound()) {
     std::move(callback).Run(/*success*/ false);
     return;
@@ -155,7 +155,7 @@ void BatAdsClientMojoBridge::Save(const std::string& name,
 }
 
 void BatAdsClientMojoBridge::Remove(const std::string& name,
-                                    brave_ads::ResultCallback callback) {
+                                    crux_ads::ResultCallback callback) {
   if (!bat_ads_client_associated_remote_.is_bound()) {
     std::move(callback).Run(/*success=*/false);
     return;
@@ -167,7 +167,7 @@ void BatAdsClientMojoBridge::Remove(const std::string& name,
 void BatAdsClientMojoBridge::LoadResourceComponent(
     const std::string& id,
     int version,
-    brave_ads::LoadResourceComponentCallback callback) {
+    crux_ads::LoadResourceComponentCallback callback) {
   if (!bat_ads_client_associated_remote_.is_bound()) {
     std::move(callback).Run(base::File(), /*exists=*/true);
     return;
@@ -180,7 +180,7 @@ void BatAdsClientMojoBridge::LoadResourceComponent(
 void BatAdsClientMojoBridge::GetSiteHistory(
     int max_count,
     int days_ago,
-    brave_ads::GetSiteHistoryCallback callback) {
+    crux_ads::GetSiteHistoryCallback callback) {
   if (!bat_ads_client_associated_remote_.is_bound()) {
     std::move(callback).Run({});
     return;
@@ -191,7 +191,7 @@ void BatAdsClientMojoBridge::GetSiteHistory(
 }
 
 void BatAdsClientMojoBridge::Load(const std::string& name,
-                                  brave_ads::LoadCallback callback) {
+                                  crux_ads::LoadCallback callback) {
   if (!bat_ads_client_associated_remote_.is_bound()) {
     std::move(callback).Run(/*value*/ std::nullopt);
     return;

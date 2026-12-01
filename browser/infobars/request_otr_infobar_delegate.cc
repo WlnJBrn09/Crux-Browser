@@ -3,19 +3,19 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/infobars/request_otr_infobar_delegate.h"
+#include "crux/browser/infobars/request_otr_infobar_delegate.h"
 
 #include <memory>
 
 #include "base/check_op.h"
 #include "base/memory/ptr_util.h"
-#include "brave/components/request_otr/browser/request_otr_storage_tab_helper.h"
+#include "crux/components/request_otr/browser/request_otr_storage_tab_helper.h"
 #include "build/build_config.h"
 #include "chrome/browser/infobars/confirm_infobar_creation_allowlist.h"
 #include "chrome/browser/infobars/confirm_infobar_creator.h"
 #include "chrome/grit/generated_resources.h"
-#include "components/grit/brave_components_resources.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_resources.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/infobars/content/content_infobar_manager.h"
 #include "components/infobars/core/infobar.h"
 #include "components/vector_icons/vector_icons.h"
@@ -42,7 +42,7 @@ RequestOTRInfoBarDelegate::~RequestOTRInfoBarDelegate() {}
 
 infobars::InfoBarDelegate::InfoBarIdentifier
 RequestOTRInfoBarDelegate::GetIdentifier() const {
-  return BRAVE_REQUEST_OTR_INFOBAR_DELEGATE;
+  return CRUX_REQUEST_OTR_INFOBAR_DELEGATE;
 }
 
 const gfx::VectorIcon& RequestOTRInfoBarDelegate::GetVectorIcon() const {

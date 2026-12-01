@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/email_aliases/email_aliases_service.h"
+#include "crux/components/email_aliases/email_aliases_service.h"
 
 #include <optional>
 #include <string>
@@ -19,17 +19,17 @@
 #include "base/test/test_future.h"
 #include "base/types/expected.h"
 #include "base/values.h"
-#include "brave/components/brave_account/features.h"
-#include "brave/components/brave_account/mock_brave_account_authentication.h"
-#include "brave/components/brave_account/mojom/get_service_token.mojom.h"
-#include "brave/components/brave_account/prefs.h"
-#include "brave/components/constants/brave_services_key.h"
-#include "brave/components/constants/network_constants.h"
-#include "brave/components/email_aliases/email_aliases_notes.h"
-#include "brave/components/email_aliases/features.h"
-#include "brave/components/email_aliases/pref_names.h"
-#include "brave/components/email_aliases/test_utils.h"
-#include "components/grit/brave_components_strings.h"
+#include "crux/components/crux_account/features.h"
+#include "crux/components/crux_account/mock_crux_account_authentication.h"
+#include "crux/components/crux_account/mojom/get_service_token.mojom.h"
+#include "crux/components/crux_account/prefs.h"
+#include "crux/components/constants/crux_services_key.h"
+#include "crux/components/constants/network_constants.h"
+#include "crux/components/email_aliases/email_aliases_notes.h"
+#include "crux/components/email_aliases/features.h"
+#include "crux/components/email_aliases/pref_names.h"
+#include "crux/components/email_aliases/test_utils.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/prefs/testing_pref_service.h"
 #include "mojo/public/cpp/bindings/remote.h"
 #include "net/base/net_errors.h"
@@ -189,28 +189,28 @@ class EmailAliasesAPITest : public ::testing::Test {
  protected:
   void SetUp() override {
     EmailAliasesService::RegisterProfilePrefs(prefs_.registry());
-    brave_account::prefs::RegisterPrefs(prefs_.registry());
+    crux_account::prefs::RegisterPrefs(prefs_.registry());
 
-    brave_account_auth_ = std::make_unique<
-        testing::NiceMock<brave_account::MockBraveAccountAuthentication>>();
-    ON_CALL(*brave_account_auth_,
-            GetServiceToken(brave_account::mojom::Service::kEmailAliases, _))
+    crux_account_auth_ = std::make_unique<
+        testing::NiceMock<crux_account::MockCruxAccountAuthentication>>();
+    ON_CALL(*crux_account_auth_,
+            GetServiceToken(crux_account::mojom::Service::kEmailAliases, _))
         .WillByDefault([](auto service, auto callback) {
-          auto token = brave_account::mojom::GetServiceTokenResult::New();
+          auto token = crux_account::mojom::GetServiceTokenResult::New();
           token->serviceToken = "email-aliases-token";
           std::move(callback).Run(base::ok(std::move(token)));
         });
 
-    EXPECT_CALL(*brave_account_auth_, AddObserver(testing::_))
+    EXPECT_CALL(*crux_account_auth_, AddObserver(testing::_))
         .Times(1)
         .WillOnce(
             [this](mojo::PendingRemote<
-                   brave_account::mojom::AuthenticationObserver> observer) {
+                   crux_account::mojom::AuthenticationObserver> observer) {
               email_aliases_auth_observer_remote_.Bind(std::move(observer));
             });
 
     service_ = std::make_unique<EmailAliasesService>(
-        brave_account_auth_->BindAndGetRemote(),
+        crux_account_auth_->BindAndGetRemote(),
         url_loader_factory_.GetSafeWeakWrapper(), prefs_);
 
     ASSERT_TRUE(base::test::RunUntil(
@@ -221,8 +221,8 @@ class EmailAliasesAPITest : public ::testing::Test {
     AddRefreshResponseFor();
 
     email_aliases_auth_observer_remote_->OnAccountStateChanged(
-        brave_account::mojom::AccountState::NewLoggedIn(
-            brave_account::mojom::LoggedInState::New("test@login.com",
+        crux_account::mojom::AccountState::NewLoggedIn(
+            crux_account::mojom::LoggedInState::New("test@login.com",
                                                      nullptr)));
     email_aliases_auth_observer_remote_.FlushForTesting();
 
@@ -236,16 +236,16 @@ class EmailAliasesAPITest : public ::testing::Test {
     observer_.ResetForTesting();
   }
 
-  base::test::ScopedFeatureList brave_account_feature_list_{
-      brave_account::features::BraveAccountFeatureForTesting()};
+  base::test::ScopedFeatureList crux_account_feature_list_{
+      crux_account::features::CruxAccountFeatureForTesting()};
   base::test::ScopedFeatureList feature_list_{features::kEmailAliases};
   base::test::TaskEnvironment task_environment_;
   network::TestURLLoaderFactory url_loader_factory_;
   TestingPrefServiceSimple prefs_;
   std::unique_ptr<
-      testing::NiceMock<brave_account::MockBraveAccountAuthentication>>
-      brave_account_auth_;
-  mojo::Remote<brave_account::mojom::AuthenticationObserver>
+      testing::NiceMock<crux_account::MockCruxAccountAuthentication>>
+      crux_account_auth_;
+  mojo::Remote<crux_account::mojom::AuthenticationObserver>
       email_aliases_auth_observer_remote_;
   std::unique_ptr<EmailAliasesService> service_;
   AliasObserver observer_;
@@ -488,7 +488,7 @@ TEST_F(EmailAliasesAPITest, ApiFetch_AttachesAuthTokenAndAPIKeyHeaders) {
           if (auto v = request.headers.GetHeader("Authorization")) {
             seen_authorization = *v;
           }
-          if (auto v = request.headers.GetHeader(kBraveServicesKeyHeader)) {
+          if (auto v = request.headers.GetHeader(kCruxServicesKeyHeader)) {
             seen_api_key = *v;
           }
         }
@@ -504,7 +504,7 @@ TEST_F(EmailAliasesAPITest, ApiFetch_AttachesAuthTokenAndAPIKeyHeaders) {
   // The helper enqueues the request body separately; here we just ensure it
   // ran. Validate headers captured by the interceptor.
   EXPECT_EQ(seen_authorization, "Bearer email-aliases-token");
-  EXPECT_EQ(seen_api_key, BUILDFLAG(BRAVE_SERVICES_KEY));
+  EXPECT_EQ(seen_api_key, BUILDFLAG(CRUX_SERVICES_KEY));
 }
 
 TEST_F(EmailAliasesAPITest, Notes) {
@@ -580,20 +580,20 @@ TEST_F(EmailAliasesAPITest, CachedAliases_ClearedOnSignOut) {
   ASSERT_TRUE(result.has_value());
   ASSERT_EQ(service_->GetCachedAliases().size(), 1u);
 
-  ON_CALL(*brave_account_auth_,
-          GetServiceToken(brave_account::mojom::Service::kEmailAliases, _))
+  ON_CALL(*crux_account_auth_,
+          GetServiceToken(crux_account::mojom::Service::kEmailAliases, _))
       .WillByDefault([](auto service, auto callback) {
         std::move(callback).Run(base::unexpected(
-            brave_account::mojom::GetServiceTokenError::NewClientError(
-                brave_account::mojom::GetServiceTokenClientError::New(
-                    brave_account::mojom::GetServiceTokenClientErrorCode::
+            crux_account::mojom::GetServiceTokenError::NewClientError(
+                crux_account::mojom::GetServiceTokenClientError::New(
+                    crux_account::mojom::GetServiceTokenClientErrorCode::
                         kUnexpected))));
       });
 
   observer_.ResetForTesting();
   email_aliases_auth_observer_remote_->OnAccountStateChanged(
-      brave_account::mojom::AccountState::NewLoggedOut(
-          brave_account::mojom::LoggedOutState::New(nullptr)));
+      crux_account::mojom::AccountState::NewLoggedOut(
+          crux_account::mojom::LoggedOutState::New(nullptr)));
   email_aliases_auth_observer_remote_.FlushForTesting();
 
   ASSERT_TRUE(

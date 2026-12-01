@@ -5,13 +5,13 @@
 
 #include "chrome/browser/ui/webui/policy_indicator_localized_strings_provider.h"
 
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/grit/generated_resources.h"
 
 // CHROMIUM_SRC_INTERNAL_USE
 #define IDS_CONTROLLED_SETTING_POLICY_SAVE IDS_CONTROLLED_SETTING_POLICY
 #undef IDS_CONTROLLED_SETTING_POLICY
-#define IDS_CONTROLLED_SETTING_POLICY IDS_BRAVE_CONTROLLED_SETTING_POLICY
+#define IDS_CONTROLLED_SETTING_POLICY IDS_CRUX_CONTROLLED_SETTING_POLICY
 
 #include <chrome/browser/ui/webui/policy_indicator_localized_strings_provider.cc>
 

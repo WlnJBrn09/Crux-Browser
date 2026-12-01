@@ -5,10 +5,10 @@
 
 substitutions:
   - description: |-
-      Use Brave's gradient colors and stops for the handoff button shadow.
+      Use Crux's gradient colors and stops for the handoff button shadow.
 
       Replaces both branches of upstream's `kActorUiThemed` feature flag with an
-      unconditional Brave sweep gradient. Anchors on the `colors` declaration
+      unconditional Crux sweep gradient. Anchors on the `colors` declaration
       and the `pos` array name (not their values) so upstream tweaks to the
       stop positions don't break the match.
     regex:
@@ -40,7 +40,7 @@ substitutions:
       Anchors on the `HandoffButtonController::GetHandoffButtonBounds()`
       function signature and its return statement. The body between them is
       captured and emitted verbatim via `\1`; only the return is rewritten to
-      wrap `y` with the Brave offset, conditioned on the function-local
+      wrap `y` with the Crux offset, conditioned on the function-local
       `is_tab_strip_visible`. This keeps the substitution scoped to one
       specific function and one specific statement, so unrelated returns of
       the same shape elsewhere in the file can't be mis-targeted.

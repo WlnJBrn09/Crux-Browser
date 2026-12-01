@@ -8,13 +8,13 @@ import {
   AccountState,
   Authentication,
   AuthenticationObserverCallbackRouter,
-} from 'gen/brave/components/brave_account/mojom/brave_account.mojom-webui.js'
+} from 'gen/crux/components/crux_account/mojom/crux_account.mojom-webui.js'
 import {
   AliasesUpdate,
   AliasesAccountUpdate,
   DEFAULT_MAX_ALIASES,
   EmailAliasesServiceObserverInterface,
-} from 'gen/brave/components/email_aliases/email_aliases.mojom-webui.js'
+} from 'gen/crux/components/email_aliases/email_aliases.mojom-webui.js'
 
 const emptyAliasesUpdate = {
   aliases: [],
@@ -40,7 +40,7 @@ export function getLoggedInEmail(
   return accountState!.loggedIn!.email
 }
 
-export function useBraveAccountState() {
+export function useCruxAccountState() {
   const [accountState, setAccountState] = React.useState<
     AccountState | undefined
   >(undefined)

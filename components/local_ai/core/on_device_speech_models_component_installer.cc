@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/local_ai/core/on_device_speech_models_component_installer.h"
+#include "crux/components/local_ai/core/on_device_speech_models_component_installer.h"
 
 #include <array>
 #include <cstdint>
@@ -26,10 +26,10 @@
 #include "base/task/bind_post_task.h"
 #include "base/values.h"
 #include "base/version.h"
-#include "brave/components/brave_component_updater/browser/brave_on_demand_updater.h"
-#include "brave/components/local_ai/core/on_device_speech_models_state.h"
-#include "brave/components/local_ai/core/pref_names.h"
-#include "brave/components/local_ai/core/utils.h"
+#include "crux/components/crux_component_updater/browser/crux_on_demand_updater.h"
+#include "crux/components/local_ai/core/on_device_speech_models_state.h"
+#include "crux/components/local_ai/core/pref_names.h"
+#include "crux/components/local_ai/core/utils.h"
 #include "components/component_updater/component_installer.h"
 #include "components/component_updater/component_updater_service.h"
 #include "components/prefs/pref_change_registrar.h"
@@ -58,8 +58,8 @@ const ComponentConfig& GetComponentConfig(OnDeviceSpeechModel model) {
                             0x3e, 0xa8, 0x1a, 0xe4, 0x6f, 0xf0, 0xd1, 0x10,
                             0xac, 0xaa, 0x39, 0x3b, 0x03, 0xcd, 0xf1, 0x10,
                             0x04, 0x5e, 0xf9, 0x33, 0xf5, 0xe9, 0x6c, 0x4d},
-      .install_dir = FILE_PATH_LITERAL("BraveOnDeviceSpeechModels"),
-      .name = "Brave On-Device Speech Models",
+      .install_dir = FILE_PATH_LITERAL("CruxOnDeviceSpeechModels"),
+      .name = "Crux On-Device Speech Models",
   };
   static constexpr ComponentConfig kMultilingualConfig = {
       .id = kOnDeviceSpeechMultilingualModelComponentId,
@@ -67,8 +67,8 @@ const ComponentConfig& GetComponentConfig(OnDeviceSpeechModel model) {
                             0xc8, 0x0b, 0x29, 0x33, 0x2d, 0xbe, 0x43, 0x89,
                             0x49, 0xe0, 0xcc, 0xf8, 0x75, 0x76, 0x26, 0x41,
                             0xcd, 0xaf, 0xbf, 0x64, 0xfb, 0x20, 0xfe, 0x70},
-      .install_dir = FILE_PATH_LITERAL("BraveOnDeviceSpeechMultilingualModels"),
-      .name = "Brave On-Device Speech Multilingual Models",
+      .install_dir = FILE_PATH_LITERAL("CruxOnDeviceSpeechMultilingualModels"),
+      .name = "Crux On-Device Speech Multilingual Models",
   };
   switch (model) {
     case OnDeviceSpeechModel::kEnglish:
@@ -104,7 +104,7 @@ class ModelComponentRegistrar : public component_updater::ServiceObserver {
     cus_ = cus;
     pref_change_registrar_.Init(local_state);
     pref_change_registrar_.Add(
-        prefs::kBraveLocalAIEnabled,
+        prefs::kCruxLocalAIEnabled,
         base::BindRepeating(&ModelComponentRegistrar::Sync,
                             base::Unretained(this)));
     pref_change_registrar_.Add(
@@ -188,8 +188,8 @@ class ModelComponentRegistrar : public component_updater::ServiceObserver {
     }
     // Registering already published whatever was on disk. Only the download is
     // refused, which is what --disable-component-update forbids and what trips
-    // a DCHECK in BraveOnDemandUpdater.
-    if (brave_component_updater::BraveOnDemandUpdater::GetInstance()
+    // a DCHECK in CruxOnDemandUpdater.
+    if (crux_component_updater::CruxOnDemandUpdater::GetInstance()
             ->is_component_update_disabled()) {
       SettlePendingRequests();
       return;
@@ -201,7 +201,7 @@ class ModelComponentRegistrar : public component_updater::ServiceObserver {
     if (!cus_observation_.IsObserving()) {
       cus_observation_.Observe(cus_);
     }
-    brave_component_updater::BraveOnDemandUpdater::GetInstance()
+    crux_component_updater::CruxOnDemandUpdater::GetInstance()
         ->EnsureInstalled(
             std::string(config().id),
             base::BindOnce(&ModelComponentRegistrar::OnEnsureInstalled,
@@ -303,7 +303,7 @@ class ModelComponentRegistrar : public component_updater::ServiceObserver {
   scoped_refptr<component_updater::ComponentInstaller> installer_;
 };
 
-// Singleton holding the registrar of each of Brave's on-device speech
+// Singleton holding the registrar of each of Crux's on-device speech
 // recognition models.
 class OnDeviceSpeechModelsComponentRegistrar {
  public:
@@ -425,7 +425,7 @@ OnDeviceSpeechModelsComponentInstallerPolicy::GetInstallerAttributes() const {
   return update_client::InstallerAttributes();
 }
 
-bool OnDeviceSpeechModelsComponentInstallerPolicy::IsBraveComponent() const {
+bool OnDeviceSpeechModelsComponentInstallerPolicy::IsCruxComponent() const {
   return true;
 }
 

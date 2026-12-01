@@ -11,8 +11,8 @@
 #include "base/memory/raw_ptr.h"
 #include "base/strings/strcat.h"
 #include "base/test/bind.h"
-#include "brave/components/de_amp/common/features.h"
-#include "brave/components/de_amp/common/pref_names.h"
+#include "crux/components/de_amp/common/features.h"
+#include "crux/components/de_amp/common/pref_names.h"
 #include "build/build_config.h"
 #include "chrome/browser/profiles/keep_alive/profile_keep_alive_types.h"
 #include "chrome/browser/profiles/keep_alive/scoped_profile_keep_alive.h"
@@ -120,7 +120,7 @@ class DeAmpBrowserTest : public InProcessBrowserTest {
     disabled_features.push_back({features::kBackForwardCache});
 #endif  // BUILDFLAG(IS_MAC)
     feature_list_.InitWithFeatures(
-        /*enabled_features*/ {de_amp::features::kBraveDeAMP},
+        /*enabled_features*/ {de_amp::features::kCruxDeAMP},
         disabled_features);
 
     https_server_ = std::make_unique<net::EmbeddedTestServer>(
@@ -457,7 +457,7 @@ IN_PROC_BROWSER_TEST_F(DeAmpBrowserTest, CanonicalJSRedirectsToAmp) {
 
 IN_PROC_BROWSER_TEST_F(DeAmpBrowserTest, NonHttpScheme) {
   TogglePref(true);
-  SetRequestHandler(kTestAmpPage, Amp(GURL("brave://settings")));
+  SetRequestHandler(kTestAmpPage, Amp(GURL("crux://settings")));
   StartServer();
 
   NavigateToURLAndWaitForRedirects(kTestAmpPage, kTestAmpPage);
@@ -603,7 +603,7 @@ class DeAmpBrowserTestBaseFeatureDisabled : public DeAmpBrowserTest {
  public:
   DeAmpBrowserTestBaseFeatureDisabled() {
     feature_list_.Reset();
-    feature_list_.InitAndDisableFeature(de_amp::features::kBraveDeAMP);
+    feature_list_.InitAndDisableFeature(de_amp::features::kCruxDeAMP);
   }
 };
 

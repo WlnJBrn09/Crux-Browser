@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |-
-      Add new members to BrowserViewLayoutViews for Brave specific layout
+      Add new members to BrowserViewLayoutViews for Crux specific layout
     regex:
       re_pattern: |-
         (struct BrowserViewLayoutViews {)
@@ -16,7 +16,7 @@ substitutions:
           raw_ptr<SidebarContainerView> sidebar_container = nullptr;
 
   - description: |-
-      Add setters for the Brave specific BrowserViewLayoutViews members
+      Add setters for the Crux specific BrowserViewLayoutViews members
 
       Counterpart of the members added to BrowserViewLayoutViews.
     add_to_public:

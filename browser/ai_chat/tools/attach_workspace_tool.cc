@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ai_chat/tools/attach_workspace_tool.h"
+#include "crux/browser/ai_chat/tools/attach_workspace_tool.h"
 
 #include <algorithm>
 #include <memory>
@@ -13,13 +13,13 @@
 #include <utility>
 
 #include "base/functional/bind.h"
-#include "brave/browser/brave_tab_helpers.h"
-#include "brave/components/ai_chat/content/browser/workspace_associated_content.h"
-#include "brave/components/ai_chat/core/browser/associated_content_manager.h"
-#include "brave/components/ai_chat/core/browser/conversation_handler.h"
-#include "brave/components/ai_chat/core/browser/tools/tool_utils.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/browser/crux_tab_helpers.h"
+#include "crux/components/ai_chat/content/browser/workspace_associated_content.h"
+#include "crux/components/ai_chat/core/browser/associated_content_manager.h"
+#include "crux/components/ai_chat/core/browser/conversation_handler.h"
+#include "crux/components/ai_chat/core/browser/tools/tool_utils.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
 #include "content/public/browser/browser_context.h"
 
 namespace ai_chat {
@@ -79,7 +79,7 @@ void AttachWorkspaceTool::UseTool(const std::string& input_json,
 
   auto workspace = std::make_unique<WorkspaceAssociatedContent>(
       /*folder_path=*/std::nullopt, &browser_context_.get(),
-      base::BindOnce(&brave::AttachPrivacySensitiveTabHelpers));
+      base::BindOnce(&crux::AttachPrivacySensitiveTabHelpers));
   const std::string content_uuid = workspace->uuid();
 
   // A workspace's workspace:// URL isn't in |kAllowedContentSchemes|, so attach

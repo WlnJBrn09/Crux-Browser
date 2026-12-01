@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/sidebar/sidebar_browsertest_base.h"
+#include "crux/browser/ui/sidebar/sidebar_browsertest_base.h"
 
 #include <algorithm>
 #include <optional>
@@ -18,20 +18,20 @@
 #include "base/test/run_until.h"
 #include "base/time/time.h"
 #include "base/timer/timer.h"
-#include "brave/browser/ui/sidebar/sidebar_model.h"
-#include "brave/browser/ui/sidebar/sidebar_service_factory.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
-#include "brave/browser/ui/views/frame/split_view/brave_multi_contents_view.h"
-#include "brave/browser/ui/views/sidebar/sidebar_container_view.h"
-#include "brave/browser/ui/views/sidebar/sidebar_control_view.h"
-#include "brave/browser/ui/views/sidebar/sidebar_items_contents_view.h"
-#include "brave/browser/ui/views/sidebar/sidebar_items_scroll_view.h"
-#include "brave/browser/ui/views/toolbar/brave_toolbar_view.h"
-#include "brave/browser/ui/views/toolbar/side_panel_button.h"
-#include "brave/components/brave_origin/buildflags/buildflags.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/sidebar/browser/sidebar_item.h"
-#include "brave/components/sidebar/browser/sidebar_service.h"
+#include "crux/browser/ui/sidebar/sidebar_model.h"
+#include "crux/browser/ui/sidebar/sidebar_service_factory.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/browser/ui/views/frame/split_view/crux_multi_contents_view.h"
+#include "crux/browser/ui/views/sidebar/sidebar_container_view.h"
+#include "crux/browser/ui/views/sidebar/sidebar_control_view.h"
+#include "crux/browser/ui/views/sidebar/sidebar_items_contents_view.h"
+#include "crux/browser/ui/views/sidebar/sidebar_items_scroll_view.h"
+#include "crux/browser/ui/views/toolbar/crux_toolbar_view.h"
+#include "crux/browser/ui/views/toolbar/side_panel_button.h"
+#include "crux/components/crux_origin/buildflags/buildflags.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/sidebar/browser/sidebar_item.h"
+#include "crux/components/sidebar/browser/sidebar_service.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/side_panel/side_panel_ui.h"
 #include "chrome/browser/ui/views/frame/browser_view.h"
@@ -67,7 +67,7 @@ void SidebarBrowserTest::SetUpOnMainThread() {
 
   // Start test with visible toolbar button.
   // It's hidden by default in origin build.
-#if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
+#if BUILDFLAG(IS_CRUX_ORIGIN_BRANDED)
   auto* prefs = browser()->GetProfile()->GetPrefs();
   prefs->SetBoolean(kShowSidePanelButton, true);
 #endif
@@ -78,14 +78,14 @@ bool SidebarBrowserTest::ShouldForceShowAlwaysOption() const {
 }
 
 SidePanelButton* SidebarBrowserTest::GetSidePanelToolbarButton() const {
-  return static_cast<BraveToolbarView*>(
+  return static_cast<CruxToolbarView*>(
              BrowserView::GetBrowserViewForBrowser(browser())->toolbar())
       ->side_panel_button();
 }
 
 views::View* SidebarBrowserTest::GetVerticalTabsContainer() const {
   auto* view = BrowserView::GetBrowserViewForBrowser(browser());
-  return static_cast<BraveBrowserView*>(view)->vertical_tab_strip_host_view_;
+  return static_cast<CruxBrowserView*>(view)->vertical_tab_strip_host_view_;
 }
 
 raw_ptr<SidebarItemsContentsView>
@@ -254,12 +254,12 @@ int SidebarBrowserTest::GetFirstWebItemIndex() {
   return std::distance(items.cbegin(), iter);
 }
 
-BraveMultiContentsView* SidebarBrowserTest::GetBraveMultiContentsView() {
-  return browser_view()->GetBraveMultiContentsView();
+CruxMultiContentsView* SidebarBrowserTest::GetCruxMultiContentsView() {
+  return browser_view()->GetCruxMultiContentsView();
 }
 
-BraveBrowserView* SidebarBrowserTest::browser_view() {
-  return BraveBrowserView::From(
+CruxBrowserView* SidebarBrowserTest::browser_view() {
+  return CruxBrowserView::From(
       BrowserView::GetBrowserViewForBrowser(browser()));
 }
 

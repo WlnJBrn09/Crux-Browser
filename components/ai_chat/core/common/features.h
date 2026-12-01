@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_COMMON_FEATURES_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_COMMON_FEATURES_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_COMMON_FEATURES_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_COMMON_FEATURES_H_
 
 #include <string>
 
@@ -12,7 +12,7 @@
 #include "base/feature_list.h"
 #include "base/metrics/field_trial_params.h"
 #include "base/time/time.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
 
 static_assert(BUILDFLAG(ENABLE_AI_CHAT));
 
@@ -140,8 +140,8 @@ BASE_DECLARE_FEATURE(kAllowPrivateIPs);
 COMPONENT_EXPORT(AI_CHAT_COMMON) bool IsAllowPrivateIPsEnabled();
 
 COMPONENT_EXPORT(AI_CHAT_COMMON)
-BASE_DECLARE_FEATURE(kOpenAIChatFromBraveSearch);
-COMPONENT_EXPORT(AI_CHAT_COMMON) bool IsOpenAIChatFromBraveSearchEnabled();
+BASE_DECLARE_FEATURE(kOpenAIChatFromCruxSearch);
+COMPONENT_EXPORT(AI_CHAT_COMMON) bool IsOpenAIChatFromCruxSearchEnabled();
 
 COMPONENT_EXPORT(AI_CHAT_COMMON)
 BASE_DECLARE_FEATURE(kPageContextEnabledInitially);
@@ -161,8 +161,8 @@ BASE_DECLARE_FEATURE(kNEARModels);
 COMPONENT_EXPORT(AI_CHAT_COMMON) bool IsNEARModelsEnabled();
 
 COMPONENT_EXPORT(AI_CHAT_COMMON)
-BASE_DECLARE_FEATURE(kBraveSummaryModel);
-COMPONENT_EXPORT(AI_CHAT_COMMON) bool IsBraveSummaryModelEnabled();
+BASE_DECLARE_FEATURE(kCruxSummaryModel);
+COMPONENT_EXPORT(AI_CHAT_COMMON) bool IsCruxSummaryModelEnabled();
 
 // Whether we should show rich search widgets in the conversation.
 COMPONENT_EXPORT(AI_CHAT_COMMON) BASE_DECLARE_FEATURE(kRichSearchWidgets);
@@ -191,8 +191,8 @@ COMPONENT_EXPORT(AI_CHAT_COMMON)
 BASE_DECLARE_FEATURE(kAIChatDeepResearch);
 COMPONENT_EXPORT(AI_CHAT_COMMON) bool IsAIChatDeepResearchEnabled();
 
-COMPONENT_EXPORT(AI_CHAT_COMMON) BASE_DECLARE_FEATURE(kBraveSyncAIChat);
-COMPONENT_EXPORT(AI_CHAT_COMMON) bool IsBraveSyncAIChatEnabled();
+COMPONENT_EXPORT(AI_CHAT_COMMON) BASE_DECLARE_FEATURE(kCruxSyncAIChat);
+COMPONENT_EXPORT(AI_CHAT_COMMON) bool IsCruxSyncAIChatEnabled();
 
 // Enables conversation threads, which allow new conversations to be branched
 // off from an existing conversation entry.
@@ -236,4 +236,4 @@ BASE_DECLARE_FEATURE(kAIChatMathRendering);
 
 }  // namespace ai_chat::features
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_COMMON_FEATURES_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_COMMON_FEATURES_H_

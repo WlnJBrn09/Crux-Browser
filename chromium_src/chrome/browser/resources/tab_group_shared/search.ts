@@ -9,7 +9,7 @@ import type { SearchOptions } from './search-chromium.js'
 // The local `search` takes precedence over the star export's.
 export * from './search-chromium.js'
 
-// Lets BraveTabSearchPageElement inject semantic matches into the open-tab
+// Lets CruxTabSearchPageElement inject semantic matches into the open-tab
 // list without patching upstream's `updateFilteredTabs_`.
 // Only calls passing the records that match `getOpenTabsRecords()` are
 // augmented, so the media-tabs and recently-closed `search()` calls are

@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |-
-      Some updater_tests run against previously released updater builds. Brave
+      Some updater_tests run against previously released updater builds. Crux
       has none yet, which makes the test binary crash. This substitution fixes
       the problem by reporting to upstream that we have no previous builds.
     preempt_function_impl:
@@ -15,7 +15,7 @@ substitutions:
 
   - description: |-
       Some updater_tests suites run once per previously released updater
-      build. Brave has none yet, so these suites are empty, and the test
+      build. Crux has none yet, so these suites are empty, and the test
       launcher then refuses to run any tests. This substitution fixes the
       problem by declaring that the suites may be empty.
     add_at_end_of_the_file:

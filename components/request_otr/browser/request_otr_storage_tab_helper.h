@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_REQUEST_OTR_BROWSER_REQUEST_OTR_STORAGE_TAB_HELPER_H_
-#define BRAVE_COMPONENTS_REQUEST_OTR_BROWSER_REQUEST_OTR_STORAGE_TAB_HELPER_H_
+#ifndef CRUX_COMPONENTS_REQUEST_OTR_BROWSER_REQUEST_OTR_STORAGE_TAB_HELPER_H_
+#define CRUX_COMPONENTS_REQUEST_OTR_BROWSER_REQUEST_OTR_STORAGE_TAB_HELPER_H_
 
-#include "brave/components/brave_shields/content/browser/blocked_domain_1pes_lifetime.h"
+#include "crux/components/crux_shields/content/browser/blocked_domain_1pes_lifetime.h"
 #include "content/public/browser/web_contents_user_data.h"
 
-using brave_shields::BlockedDomain1PESLifetime;
+using crux_shields::BlockedDomain1PESLifetime;
 
 namespace content {
 class WebContents;
@@ -69,4 +69,4 @@ class RequestOTRStorageTabHelper
 
 }  // namespace request_otr
 
-#endif  // BRAVE_COMPONENTS_REQUEST_OTR_BROWSER_REQUEST_OTR_STORAGE_TAB_HELPER_H_
+#endif  // CRUX_COMPONENTS_REQUEST_OTR_BROWSER_REQUEST_OTR_STORAGE_TAB_HELPER_H_

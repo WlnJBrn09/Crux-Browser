@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/serp_metrics/serp_metrics.h"
+#include "crux/components/serp_metrics/serp_metrics.h"
 
 #include <algorithm>
 #include <utility>
@@ -12,12 +12,12 @@
 #include "base/check_op.h"
 #include "base/feature_list.h"
 #include "base/time/time.h"
-#include "brave/components/serp_metrics/pref_names.h"
-#include "brave/components/serp_metrics/serp_metrics_feature.h"
-#include "brave/components/serp_metrics/serp_metrics_migration.h"
-#include "brave/components/serp_metrics/time_period_storage/serp_metrics_time_period_storage.h"
-#include "brave/components/serp_metrics/time_period_storage/serp_metrics_time_period_store.h"
-#include "brave/components/serp_metrics/time_period_storage/serp_metrics_time_period_store_factory.h"
+#include "crux/components/serp_metrics/pref_names.h"
+#include "crux/components/serp_metrics/serp_metrics_feature.h"
+#include "crux/components/serp_metrics/serp_metrics_migration.h"
+#include "crux/components/serp_metrics/time_period_storage/serp_metrics_time_period_storage.h"
+#include "crux/components/serp_metrics/time_period_storage/serp_metrics_time_period_store.h"
+#include "crux/components/serp_metrics/time_period_storage/serp_metrics_time_period_store_factory.h"
 #include "components/prefs/pref_service.h"
 
 namespace serp_metrics {
@@ -30,8 +30,8 @@ struct TimePeriodStorageInfo {
 };
 
 constexpr TimePeriodStorageInfo kTimePeriodStorages[] = {
-    {.serp_metric_type = SerpMetricType::kBrave,
-     .pref_key = "brave_search_engine"},
+    {.serp_metric_type = SerpMetricType::kCrux,
+     .pref_key = "crux_search_engine"},
     {.serp_metric_type = SerpMetricType::kGoogle,
      .pref_key = "google_search_engine"},
     {.serp_metric_type = SerpMetricType::kOther,

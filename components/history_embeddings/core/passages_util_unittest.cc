@@ -8,7 +8,7 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#include "brave/components/history_embeddings/core/passages_util.h"
+#include "crux/components/history_embeddings/core/passages_util.h"
 
 #include <memory>
 
@@ -17,7 +17,7 @@
 #include "base/strings/string_split.h"
 #include "base/strings/string_util.h"
 #include "base/timer/elapsed_timer.h"
-#include "brave/components/history_embeddings/proto/history_embeddings.pb.h"
+#include "crux/components/history_embeddings/proto/history_embeddings.pb.h"
 #include "components/os_crypt/async/browser/test_utils.h"
 #include "testing/gtest/include/gtest/gtest.h"
 

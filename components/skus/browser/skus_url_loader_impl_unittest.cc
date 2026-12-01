@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/skus/browser/skus_url_loader_impl.h"
+#include "crux/components/skus/browser/skus_url_loader_impl.h"
 
 #include <utility>
 
@@ -11,7 +11,7 @@
 #include "base/test/task_environment.h"
 #include "base/test/test_future.h"
 #include "base/values.h"
-#include "brave/components/skus/browser/rs/cxx/src/lib.rs.h"
+#include "crux/components/skus/browser/rs/cxx/src/lib.rs.h"
 #include "services/network/public/cpp/weak_wrapper_shared_url_loader_factory.h"
 #include "services/network/test/test_url_loader_factory.h"
 #include "testing/gtest/include/gtest/gtest.h"

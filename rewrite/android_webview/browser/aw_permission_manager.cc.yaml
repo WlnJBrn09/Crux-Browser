@@ -7,7 +7,7 @@ substitutions:
   - description: |
       Stub out enumerate-devices label caching in the WebView.
 
-      Brave never records whether an origin can read enumerate-devices audio
+      Crux never records whether an origin can read enumerate-devices audio
       labels, so the setter is a no-op.
     preempt_function_impl:
       function_name: AwPermissionManager::SetOriginCanReadEnumerateDevicesAudioLabels
@@ -25,25 +25,25 @@ substitutions:
         }
 
   - description: |
-      Handle Brave-specific PermissionType values alongside PermissionType::NUM
+      Handle Crux-specific PermissionType values alongside PermissionType::NUM
     count: 3
     regex:
       re_pattern: '(\n)( *)(case (?:blink::)?PermissionType::NUM:)'
       replace: |-
-        \1\2case PermissionType::BRAVE_ADS:
-        \2case PermissionType::BRAVE_TRACKERS:
-        \2case PermissionType::BRAVE_HTTP_UPGRADABLE_RESOURCES:
-        \2case PermissionType::BRAVE_FINGERPRINTING_V2:
-        \2case PermissionType::BRAVE_SHIELDS:
-        \2case PermissionType::BRAVE_REFERRERS:
-        \2case PermissionType::BRAVE_COOKIES:
-        \2case PermissionType::BRAVE_SPEEDREADER:
-        #if BUILDFLAG(ENABLE_BRAVE_WALLET)
-        \2case PermissionType::BRAVE_ETHEREUM:
-        \2case PermissionType::BRAVE_SOLANA:
-        \2case PermissionType::BRAVE_CARDANO:
-        \2case PermissionType::BRAVE_POLKADOT:
+        \1\2case PermissionType::CRUX_ADS:
+        \2case PermissionType::CRUX_TRACKERS:
+        \2case PermissionType::CRUX_HTTP_UPGRADABLE_RESOURCES:
+        \2case PermissionType::CRUX_FINGERPRINTING_V2:
+        \2case PermissionType::CRUX_SHIELDS:
+        \2case PermissionType::CRUX_REFERRERS:
+        \2case PermissionType::CRUX_COOKIES:
+        \2case PermissionType::CRUX_SPEEDREADER:
+        #if BUILDFLAG(ENABLE_CRUX_WALLET)
+        \2case PermissionType::CRUX_ETHEREUM:
+        \2case PermissionType::CRUX_SOLANA:
+        \2case PermissionType::CRUX_CARDANO:
+        \2case PermissionType::CRUX_POLKADOT:
         #endif
-        \2case PermissionType::BRAVE_GOOGLE_SIGN_IN:
-        \2case PermissionType::BRAVE_OPEN_AI_CHAT:
+        \2case PermissionType::CRUX_GOOGLE_SIGN_IN:
+        \2case PermissionType::CRUX_OPEN_AI_CHAT:
         \2\3

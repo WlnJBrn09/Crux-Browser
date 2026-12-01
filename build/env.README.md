@@ -1,6 +1,6 @@
-# Brave environment setup helpers
+# Crux environment setup helpers
 
-The directory contains shell helpers to set Brave-specific environment
+The directory contains shell helpers to set Crux-specific environment
 variables. These variables allows you to run `gn`, `autoninja`, `gclient` and
 other tools directly.
 

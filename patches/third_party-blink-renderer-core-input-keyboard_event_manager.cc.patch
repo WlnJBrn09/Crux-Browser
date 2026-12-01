@@ -1,0 +1,29 @@
+diff --git a/third_party/blink/renderer/core/input/keyboard_event_manager.cc b/third_party/blink/renderer/core/input/keyboard_event_manager.cc
+index d7d595f50be279f46ea5f6fe425aa7a84402e27b..fb455ebb6d895dccc19333680c51af65cfdf075d 100644
+--- a/third_party/blink/renderer/core/input/keyboard_event_manager.cc
++++ b/third_party/blink/renderer/core/input/keyboard_event_manager.cc
+@@ -39,6 +39,7 @@
+ #include "third_party/blink/renderer/platform/widget/frame_widget.h"
+ #include "third_party/blink/renderer/platform/windows_keyboard_codes.h"
+ #include "ui/events/keycodes/dom/keycode_converter.h"
++#include "crux/third_party/blink/renderer/core/crux/crux_arrow_scroll.h"
+ 
+ #if BUILDFLAG(IS_WIN)
+ #include <windows.h>
+@@ -474,6 +475,7 @@ void KeyboardEventManager::DefaultKeyboardEventHandler(
+       DefaultSpaceEventHandler(event, possible_focused_node);
+     }
+   } else if (event->type() == event_type_names::kKeyup) {
++    arrow_scroll::OnArrowKeyUp(event->keyCode());
+     if (event->DefaultHandled())
+       return;
+     if (event->key() == keywords::kCapitalEnter) {
+@@ -562,6 +564,8 @@ void KeyboardEventManager::DefaultNavigationKeyEventHandler(
+   // See KeyboardEventManager::DefaultSpaceEventHandler for the reason for
+   // this Clear.
+   scrollend_event_target_.Clear();
++  arrow_scroll::ScopedArrowScroll crux_arrow_scroll(*event, possible_focused_node,
++                                            scroll_granularity);
+   if (scroll_manager_->BubblingScroll(scroll_direction, scroll_granularity,
+                                       nullptr, possible_focused_node, true)) {
+     UseCounter::Count(frame_->GetDocument(), scroll_use_uma);

@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/tabs/tab_group_header.h b/chrome/browser/ui/views/tabs/tab_group_header.h
-index fa992cc2f8a2babda43685ea077bc4b14c759a70..c701b01c40e630b7f1d8c0934f5f13305757430d 100644
+index fa992cc2f8a2babda43685ea077bc4b14c759a70..04ab5ef1b1a8d78b4ce0e6e565ac419abf18864e 100644
 --- a/chrome/browser/ui/views/tabs/tab_group_header.h
 +++ b/chrome/browser/ui/views/tabs/tab_group_header.h
 @@ -108,7 +108,7 @@ class TabGroupHeader : public TabSlotView,
@@ -15,7 +15,7 @@ index fa992cc2f8a2babda43685ea077bc4b14c759a70..c701b01c40e630b7f1d8c0934f5f1330
    }
  
   private:
-+  friend class BraveTabGroupHeader;
++  friend class CruxTabGroupHeader;
    friend class TabGroupEditorBubbleViewDialogBrowserTest;
    FRIEND_TEST_ALL_PREFIXES(TabStripSaveBrowsertest, AttentionIndicatorIsShown);
  

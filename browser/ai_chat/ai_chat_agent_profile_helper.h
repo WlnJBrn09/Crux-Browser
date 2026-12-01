@@ -3,13 +3,13 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_AI_CHAT_AI_CHAT_AGENT_PROFILE_HELPER_H_
-#define BRAVE_BROWSER_AI_CHAT_AI_CHAT_AGENT_PROFILE_HELPER_H_
+#ifndef CRUX_BROWSER_AI_CHAT_AI_CHAT_AGENT_PROFILE_HELPER_H_
+#define CRUX_BROWSER_AI_CHAT_AI_CHAT_AGENT_PROFILE_HELPER_H_
 
 #include "base/functional/callback.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
 
-static_assert(BUILDFLAG(ENABLE_BRAVE_AI_CHAT_AGENT_PROFILE));
+static_assert(BUILDFLAG(ENABLE_CRUX_AI_CHAT_AGENT_PROFILE));
 
 class BrowserWindowInterface;
 class Profile;
@@ -39,4 +39,4 @@ void OpenBrowserWindowForAIChatAgentProfileForTesting(
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_BROWSER_AI_CHAT_AI_CHAT_AGENT_PROFILE_HELPER_H_
+#endif  // CRUX_BROWSER_AI_CHAT_AI_CHAT_AGENT_PROFILE_HELPER_H_

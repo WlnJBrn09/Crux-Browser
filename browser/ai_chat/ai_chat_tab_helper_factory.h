@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_AI_CHAT_AI_CHAT_TAB_HELPER_FACTORY_H_
-#define BRAVE_BROWSER_AI_CHAT_AI_CHAT_TAB_HELPER_FACTORY_H_
+#ifndef CRUX_BROWSER_AI_CHAT_AI_CHAT_TAB_HELPER_FACTORY_H_
+#define CRUX_BROWSER_AI_CHAT_AI_CHAT_TAB_HELPER_FACTORY_H_
 
 #include <memory>
 
@@ -22,4 +22,4 @@ std::unique_ptr<AIChatTabHelper> MaybeCreateAIChatTabHelper(
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_BROWSER_AI_CHAT_AI_CHAT_TAB_HELPER_FACTORY_H_
+#endif  // CRUX_BROWSER_AI_CHAT_AI_CHAT_TAB_HELPER_FACTORY_H_

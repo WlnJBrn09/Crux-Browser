@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |
-      Rename RenderViewContextMenu to allow a Brave subclass replacement
+      Rename RenderViewContextMenu to allow a Crux subclass replacement
 
       See matching plaster for header.
     rename_class:
@@ -15,34 +15,34 @@ substitutions:
   - description: |
       Disable the upstream RegisterMenuShownCallbackForTesting.
 
-      Brave's `RenderViewContextMenu` hides this static with one that takes a
-      Brave-typed callback and stores it separately. A callback registered here
+      Crux's `RenderViewContextMenu` hides this static with one that takes a
+      Crux-typed callback and stores it separately. A callback registered here
       would never run, so the definition is removed to turn any stray reference
       into a link error.
 
       The only likely regression would be if Chromium introduces an unqualified
       reference to `RegisterMenuShownCallbackForTesting` that resolves to the
-      Chromium declaration rather than Brave's subclass.
+      Chromium declaration rather than Crux's subclass.
     regex:
       re_pattern:
         '(//
         static\n[^\n]*\bRenderViewContextMenu_Chromium::RegisterMenuShownCallbackForTesting\(.*?\{.*?\n\})'
       re_flags: [DOTALL]
       replace: |-
-        #if 0  // Brave's RenderViewContextMenu hides this static with its own.
+        #if 0  // Crux's RenderViewContextMenu hides this static with its own.
         \1
         #endif
 
-  - description: Use a Brave replacement for SpellingOptionsSubMenuObserver
+  - description: Use a Crux replacement for SpellingOptionsSubMenuObserver
     regex:
       re_pattern: '\bSpellingOptionsSubMenuObserver\b'
-      replace: 'BraveSpellingOptionsSubMenuObserver'
+      replace: 'CruxSpellingOptionsSubMenuObserver'
 
   - description: |
-      Let Brave resolve the selection navigation URL.
+      Let Crux resolve the selection navigation URL.
 
       This makes it so that off-the-record profiles get a URL built based on
-      its own profile's settings, e.g. search engine selection. Brave offers
+      its own profile's settings, e.g. search engine selection. Crux offers
       customization for off-the-record profiles, where Chromium just uses the
       base profile's settings.
 
@@ -51,5 +51,5 @@ substitutions:
     regex:
       pattern: 'selection_navigation_url_ = match.destination_url;'
       replace: |-
-        selection_navigation_url_ = BraveResolveSelectionNavigationURL(
+        selection_navigation_url_ = CruxResolveSelectionNavigationURL(
             GetProfile(), params_.selection_text, match.destination_url);

@@ -23,9 +23,9 @@ class DefinesTest(unittest.TestCase):
     def test_defines(self) -> None:
         text = (
             '#ifndef FOO_H_\n#define FOO_H_\n'
-            '#define Foo BraveFoo\n'
+            '#define Foo CruxFoo\n'
             '#define Bar(x) Bar_ChromiumImpl(x)\n'
-            '#define BRAVE_FOO_EXTRA x\n'
+            '#define CRUX_FOO_EXTRA x\n'
             '#define FLAG\n'
             '#define HELPER(x) x\n'
             'HELPER(1)\n'
@@ -36,11 +36,11 @@ class DefinesTest(unittest.TestCase):
             DefineReach('a', 'b').defines(text),
         )
 
-    def test_helpers_used_by_an_included_brave_file(self) -> None:
+    def test_helpers_used_by_an_included_crux_file(self) -> None:
         text = (
             '#define X(name) name,\n'
-            '#include "brave/base/list.inc"\n#undef X\n'
-            '#define Foo BraveFoo\n'
+            '#include "crux/base/list.inc"\n#undef X\n'
+            '#define Foo CruxFoo\n'
         )
         self.assertEqual(
             [('X', True), ('Foo', False)],
@@ -51,7 +51,7 @@ class DefinesTest(unittest.TestCase):
         text = (
             '#define IMPL_0(...)\n#define IMPL_1(...) __VA_ARGS__\n'
             '#define IMPL_CAT(v) CAT(IMPL_, v)\n'
-            '#define Foo_Bar BraveFoo_Bar\n'
+            '#define Foo_Bar CruxFoo_Bar\n'
         )
         self.assertEqual(
             [
@@ -66,10 +66,10 @@ class DefinesTest(unittest.TestCase):
     def test_patched_words_are_from_added_lines(self) -> None:
         patch = (
             '--- a/x.cc\n+++ b/x.cc\n'
-            ' context Ctx\n-removed Gone\n+  BRAVE_HOOK(Added);\n'
+            ' context Ctx\n-removed Gone\n+  CRUX_HOOK(Added);\n'
         )
         self.assertEqual(
-            {'BRAVE_HOOK', 'Added'}, DefineReach.patched_words([patch])
+            {'CRUX_HOOK', 'Added'}, DefineReach.patched_words([patch])
         )
 
     def test_upstream_files(self) -> None:
@@ -92,7 +92,7 @@ class DefinesTest(unittest.TestCase):
 
 
 class RunTest(unittest.TestCase):
-    """A Chromium repository with two tags, and a Brave override."""
+    """A Chromium repository with two tags, and a Crux override."""
 
     @staticmethod
     def _git(cwd: Path, *args: str) -> None:
@@ -118,7 +118,7 @@ class RunTest(unittest.TestCase):
         stack = contextlib.ExitStack()
         self.addCleanup(stack.close)
         root = Path(stack.enter_context(tempfile.TemporaryDirectory()))
-        chromium, brave = root / 'src', root / 'brave'
+        chromium, crux = root / 'src', root / 'crux'
         (chromium / 'a').mkdir(parents=True)
         self._git(chromium, 'init', '-q', '-b', 'main')
         self._write(chromium / 'a/b.h', 'void Old();\nvoid Same();\n')
@@ -130,14 +130,14 @@ class RunTest(unittest.TestCase):
         self._write(chromium / 'a/b.cc', 'void New() {}\nvoid Same() {}\n')
         self._git(chromium, 'commit', '-q', '-am', 'new')
         self._git(chromium, 'tag', 'new')
-        (brave / 'chromium_src/a').mkdir(parents=True)
+        (crux / 'chromium_src/a').mkdir(parents=True)
         self._write(
-            brave / 'chromium_src/a/b.h',
-            '#define Old BraveOld\n#define Same BraveSame\n'
+            crux / 'chromium_src/a/b.h',
+            '#define Old CruxOld\n#define Same CruxSame\n'
             '#include <a/b.h>\n#undef Old\n#undef Same\n',
         )
-        self._write(brave / 'chromium_src/a/brave_only.h', '#define X Y\n')
-        for name, path in (('chromium', chromium), ('brave', brave)):
+        self._write(crux / 'chromium_src/a/crux_only.h', '#define X Y\n')
+        for name, path in (('chromium', chromium), ('crux', crux)):
             self.enterContext(
                 mock.patch.object(
                     define_reach.repository, name, SimpleNamespace(root=path)
@@ -151,8 +151,8 @@ class RunTest(unittest.TestCase):
 
     def test_counts_the_cc_of_a_header_that_keeps_its_define(self) -> None:
         self._write(
-            define_reach.repository.brave.root / 'chromium_src/a/b.h',
-            '#define Old BraveOld\n#include <a/b.h>\n',
+            define_reach.repository.crux.root / 'chromium_src/a/b.h',
+            '#define Old CruxOld\n#include <a/b.h>\n',
         )
         self.assertEqual(
             [Reach('a/b.h', 'Old', 2, 0)], DefineReach('old', 'new').run()
@@ -163,15 +163,15 @@ class RunTest(unittest.TestCase):
             DefineReach('unfetched', 'new').run()
 
     def test_skips_dead_tokens_a_patch_adds(self) -> None:
-        brave = define_reach.repository.brave.root
+        crux = define_reach.repository.crux.root
         self._write(
-            brave / 'chromium_src/a/b.cc',
-            '#define HOOK Brave()\n#define Gone BraveGone\n'
+            crux / 'chromium_src/a/b.cc',
+            '#define HOOK Crux()\n#define Gone CruxGone\n'
             '#include <a/b.cc>\n#undef HOOK\n#undef Gone\n',
         )
-        (brave / 'patches').mkdir()
+        (crux / 'patches').mkdir()
         self._write(
-            brave / 'patches/a-b.cc.patch',
+            crux / 'patches/a-b.cc.patch',
             '--- a/a/b.cc\n+++ b/a/b.cc\n+HOOK;\n',
         )
         self.assertEqual(

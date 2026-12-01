@@ -5,25 +5,25 @@
 
 substitutions:
   - description: |
-      Add Brave's providers.
+      Add Crux's providers.
 
       Placed right after `SearchProvider`, so `PromotionProvider` can follow
       the search results it promotes.
     add_after_line:
       line: 'providers_.push_back(std::move(search_provider));'
-      code: '    BRAVE_AUTOCOMPLETE_CONTROLLER_AUTOCOMPLETE_CONTROLLER'
+      code: '    CRUX_AUTOCOMPLETE_CONTROLLER_AUTOCOMPLETE_CONTROLLER'
 
   - description: |
-      Sort Brave's matches after `SortAndCull()` but before listeners are
+      Sort Crux's matches after `SortAndCull()` but before listeners are
       notified.
     add_before_line:
       line: 'PostProcessMatches();'
-      code: '  BRAVE_AUTOCOMPLETE_CONTROLLER_UPDATE_RESULT'
+      code: '  CRUX_AUTOCOMPLETE_CONTROLLER_UPDATE_RESULT'
 
   - description: |-
       Let semantic history search update results after the stop timer.
 
-      `BraveHistoryEmbeddingsProvider` ignores the stop timer, as a search can
+      `CruxHistoryEmbeddingsProvider` ignores the stop timer, as a search can
       outlast it while the embedder starts, so its late results must not trip
       the post-done check.
     regex:
@@ -33,11 +33,11 @@ substitutions:
         ||\n       '
 
   - description: |
-      Run Brave's semantic history search only in the @history scope.
+      Run Crux's semantic history search only in the @history scope.
     preempt_function_impl:
       function_name: AutocompleteController::ShouldRunProvider
       code: |-
-        if (auto run = BraveShouldRunProvider(provider, input_,
+        if (auto run = CruxShouldRunProvider(provider, input_,
                                               template_url_service_)) {
           return *run;
         }

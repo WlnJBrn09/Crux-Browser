@@ -17,7 +17,7 @@ substitutions:
         \2UpdateTabIsHiddenWithTabActivationState();
 
   - description: |-
-      Skip the requesting origin check for grouped Brave Wallet requests.
+      Skip the requesting origin check for grouped Crux Wallet requests.
 
       Wallet sub-requests carry their account in the requesting origin, so
       grouped requests from the same site have different origins.
@@ -31,7 +31,7 @@ substitutions:
         \2  \3
 
   - description: |-
-      Keep Brave Wallet requests out of the `<permission>` element prompt flow.
+      Keep Crux Wallet requests out of the `<permission>` element prompt flow.
 
       Wallet requests are flagged as embedded permission element initiated
       only to keep the request queue FIFO; they have their own prompt.
@@ -43,7 +43,7 @@ substitutions:
       re_flags: [DOTALL]
       replace: |-
         \1 &&
-              !IsCurrentRequestBraveWalletInitiated()
+              !IsCurrentRequestCruxWalletInitiated()
 
   - description: |-
       Let Google sign-in prompts show while a navigation is uncommitted.

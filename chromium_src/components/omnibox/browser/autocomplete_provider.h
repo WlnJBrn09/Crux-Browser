@@ -3,13 +3,13 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_OMNIBOX_BROWSER_AUTOCOMPLETE_PROVIDER_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_OMNIBOX_BROWSER_AUTOCOMPLETE_PROVIDER_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_OMNIBOX_BROWSER_AUTOCOMPLETE_PROVIDER_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_OMNIBOX_BROWSER_AUTOCOMPLETE_PROVIDER_H_
 
-// Note: We go negative with the BraveAutoCompleteTypes, so we don't conflict if
+// Note: We go negative with the CruxAutoCompleteTypes, so we don't conflict if
 // Chromium adds something new.
-#define kBookmark kBraveCommander = -1 << 0, kBraveLeo = -1 << 1, kBookmark
+#define kBookmark kCruxCommander = -1 << 0, kCruxLeo = -1 << 1, kBookmark
 #include <components/omnibox/browser/autocomplete_provider.h>  // IWYU pragma: export
 #undef kBookmark
 
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_OMNIBOX_BROWSER_AUTOCOMPLETE_PROVIDER_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_OMNIBOX_BROWSER_AUTOCOMPLETE_PROVIDER_H_

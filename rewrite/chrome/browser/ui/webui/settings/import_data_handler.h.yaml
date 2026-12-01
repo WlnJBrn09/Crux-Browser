@@ -9,7 +9,7 @@ substitutions:
       class_name: ImportDataHandler
       method_name: StartImport
 
-  - description: 'Friend BraveImportDataHandler'
+  - description: 'Friend CruxImportDataHandler'
     add_friend:
       class_name: ImportDataHandler
-      friend_type: class BraveImportDataHandler
+      friend_type: class CruxImportDataHandler

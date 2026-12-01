@@ -11,15 +11,15 @@
 
 #undef SplitTabsToolbarButton
 
-// defined at brave_split_tab_menu_model.cc to avoid BraveSplitTabMenuModel
+// defined at crux_split_tab_menu_model.cc to avoid CruxSplitTabMenuModel
 // dependency here.
-std::unique_ptr<SplitTabMenuModel> CreateBraveSplitTabMenuModel(
+std::unique_ptr<SplitTabMenuModel> CreateCruxSplitTabMenuModel(
     TabStripModel* tab_strip_model,
     SplitTabMenuModel::MenuSource source);
 
 SplitTabsToolbarButton::SplitTabsToolbarButton(BrowserWindowInterface* browser)
     : SplitTabsToolbarButton_ChromiumImpl(browser) {
-  split_tab_menu_ = CreateBraveSplitTabMenuModel(
+  split_tab_menu_ = CreateCruxSplitTabMenuModel(
       browser_->tab_strip_model(),
       SplitTabMenuModel::MenuSource::kToolbarButton);
 }

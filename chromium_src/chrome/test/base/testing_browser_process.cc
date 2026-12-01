@@ -5,21 +5,21 @@
 
 #include "chrome/test/base/testing_browser_process.h"
 
-#include "brave/test/base/testing_brave_browser_process.h"
+#include "crux/test/base/testing_crux_browser_process.h"
 
-// These overrides are used to make sure a TestingBraveBrowserProcess instance
+// These overrides are used to make sure a TestingCruxBrowserProcess instance
 // has a its life time matching the one for the global instance of
-// `TestingBraveBrowserProcess`. Therefore, we override all the methods involved
+// `TestingCruxBrowserProcess`. Therefore, we override all the methods involved
 // with creating and destroying the upstream instance.
-#define BRAVE_TESTING_BROWSER_PROCESS_CREATE_INSTANCE \
-  TestingBraveBrowserProcess::CreateInstance();
-#define BRAVE_TESTING_BROWSER_PROCESS_DELETE_INSTANCE \
-  TestingBraveBrowserProcess::DeleteInstance();
-#define BRAVE_TESTING_BROWSER_PROCESS_TEAR_DOWN_AND_DELETE_INSTANCE \
-  TestingBraveBrowserProcess::TearDownAndDeleteInstance();
+#define CRUX_TESTING_BROWSER_PROCESS_CREATE_INSTANCE \
+  TestingCruxBrowserProcess::CreateInstance();
+#define CRUX_TESTING_BROWSER_PROCESS_DELETE_INSTANCE \
+  TestingCruxBrowserProcess::DeleteInstance();
+#define CRUX_TESTING_BROWSER_PROCESS_TEAR_DOWN_AND_DELETE_INSTANCE \
+  TestingCruxBrowserProcess::TearDownAndDeleteInstance();
 
 #include <chrome/test/base/testing_browser_process.cc>
 
-#undef BRAVE_TESTING_BROWSER_PROCESS_CREATE_INSTANCE
-#undef BRAVE_TESTING_BROWSER_PROCESS_DELETE_INSTANCE
-#undef BRAVE_TESTING_BROWSER_PROCESS_TEAR_DOWN_AND_DELETE_INSTANCE
+#undef CRUX_TESTING_BROWSER_PROCESS_CREATE_INSTANCE
+#undef CRUX_TESTING_BROWSER_PROCESS_DELETE_INSTANCE
+#undef CRUX_TESTING_BROWSER_PROCESS_TEAR_DOWN_AND_DELETE_INSTANCE

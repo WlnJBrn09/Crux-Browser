@@ -80,12 +80,12 @@ class EntryLineParseTest(unittest.TestCase):
         `rewrite_plan` to orphan-drop the reassign."""
         entry_line = rebase.EntryLine.parse(
             'pick 04d3a656bb1 # reassign!859ab9caa74! [cr150][ios] Add '
-            '//brave/ios/browser/svg to visibility for //third_party/expat\n'
+            '//crux/ios/browser/svg to visibility for //third_party/expat\n'
         )
         self.assertEqual(entry_line.subcommand, ['reassign', '859ab9caa74'])
         self.assertEqual(
             entry_line.message,
-            '[cr150][ios] Add //brave/ios/browser/svg to visibility for '
+            '[cr150][ios] Add //crux/ios/browser/svg to visibility for '
             '//third_party/expat',
         )
         self.assertEqual(entry_line.reassign_target_hash, '859ab9caa74')
@@ -103,7 +103,7 @@ class EntryLineParseTest(unittest.TestCase):
     def test_is_orphan_true_for_pick_autosquash_markers(self):
         """A `pick` line still carrying an autosquash prefix is orphaned."""
         orphans = [
-            'pick c8350895147 # fixup! [iOS] Dont inject Brave SKUs javascript '
+            'pick c8350895147 # fixup! [iOS] Dont inject Crux SKUs javascript '
             'handlers in private tabs (#37860) # empty',
             'pick aaa # amend! [cr149] Some subject',
             'pick bbb # squash! [cr149] Some subject',
@@ -815,10 +815,10 @@ class RewritePlanTest(unittest.TestCase):
         silently dropped and the target was left untouched."""
         path = self._todo(
             'pick 7606227b5da # [cr150][ios] Add backend promo provider\n'
-            'pick 859ab9caa74 # [cr150][ios] Add //brave/ios/browser/svg '
+            'pick 859ab9caa74 # [cr150][ios] Add //crux/ios/browser/svg '
             'to visibility for //third_party/expat\n'
             'pick 04d3a656bb1 # reassign!859ab9caa74! [cr150][ios] Add '
-            '//brave/ios/browser/svg to visibility for '
+            '//crux/ios/browser/svg to visibility for '
             '//third_party/expat # empty\n'
             'pick 9c160e03412 # [cr150] wip-reassing-bug\n'
         )
@@ -829,9 +829,9 @@ class RewritePlanTest(unittest.TestCase):
             path.read_text(),
             'pick 7606227b5da # [cr150][ios] Add backend promo provider\n'
             'pick 04d3a656bb1 # reassign!859ab9caa74! [cr150][ios] Add '
-            '//brave/ios/browser/svg to visibility for '
+            '//crux/ios/browser/svg to visibility for '
             '//third_party/expat # empty\n'
-            'squash 859ab9caa74 # [cr150][ios] Add //brave/ios/browser/svg '
+            'squash 859ab9caa74 # [cr150][ios] Add //crux/ios/browser/svg '
             'to visibility for //third_party/expat\n'
             'pick 9c160e03412 # [cr150] wip-reassing-bug\n',
         )
@@ -1810,31 +1810,31 @@ class RebaseExecuteTest(unittest.TestCase):
         self.repo = FakeChromiumRepo()
         self.repo.setup()
         self.addCleanup(self.repo.cleanup)
-        self.repo.create_brave_remote()
+        self.repo.create_crux_remote()
         self._commit_counter = 0
 
     def _seed_bump_branch(self) -> dict:
         """Builds a small branch: v100 → v101 (master) → feature → v102
         (master continues). Returns the relevant hashes."""
-        brave = self.repo.brave
-        v100 = self.repo.update_brave_version('1.0.0.0')
-        v101 = self.repo.update_brave_version('1.0.0.1')
-        self.repo._run_git_command(['checkout', '-b', 'feature-branch'], brave)
+        crux = self.repo.crux
+        v100 = self.repo.update_crux_version('1.0.0.0')
+        v101 = self.repo.update_crux_version('1.0.0.1')
+        self.repo._run_git_command(['checkout', '-b', 'feature-branch'], crux)
         self.repo.write_and_stage_file(
-            'feature.txt', 'feature content\n', brave
+            'feature.txt', 'feature content\n', crux
         )
-        feature = self.repo.commit('Add brave-only feature.txt', brave)
+        feature = self.repo.commit('Add crux-only feature.txt', crux)
         self.repo._run_git_command(
-            ['push', '--set-upstream', 'origin', 'feature-branch'], brave
+            ['push', '--set-upstream', 'origin', 'feature-branch'], crux
         )
-        self.repo._run_git_command(['checkout', 'master'], brave)
-        v102 = self.repo.update_brave_version('1.0.0.2')
-        self.repo._run_git_command(['checkout', 'feature-branch'], brave)
+        self.repo._run_git_command(['checkout', 'master'], crux)
+        v102 = self.repo.update_crux_version('1.0.0.2')
+        self.repo._run_git_command(['checkout', 'feature-branch'], crux)
         return {'v100': v100, 'v101': v101, 'v102': v102, 'feature': feature}
 
     def _git_log_subjects(self, ref: str = 'HEAD') -> list:
         out = self.repo._run_git_command(
-            ['log', '--reverse', '--format=%s', ref], self.repo.brave
+            ['log', '--reverse', '--format=%s', ref], self.repo.crux
         )
         return out.splitlines() if out else []
 
@@ -1845,9 +1845,9 @@ class RebaseExecuteTest(unittest.TestCase):
         self.repo.write_and_stage_file(
             f'gen-{self._commit_counter}.txt',
             f'content {self._commit_counter}\n',
-            self.repo.brave,
+            self.repo.crux,
         )
-        return self.repo.commit(message, self.repo.brave)
+        return self.repo.commit(message, self.repo.crux)
 
     def test_no_flags_is_a_passthrough_rebase(self):
         """No flags: no plan transform, history preserved on the new
@@ -1863,10 +1863,10 @@ class RebaseExecuteTest(unittest.TestCase):
         )
 
         self.assertEqual(
-            self._git_log_subjects()[-1], 'Add brave-only feature.txt'
+            self._git_log_subjects()[-1], 'Add crux-only feature.txt'
         )
         parent = self.repo._run_git_command(
-            ['rev-parse', 'HEAD^'], self.repo.brave
+            ['rev-parse', 'HEAD^'], self.repo.crux
         )
         self.assertEqual(parent, scenario['v102'])
 
@@ -1876,7 +1876,7 @@ class RebaseExecuteTest(unittest.TestCase):
             'Update patches from Chromium 1.0.0.1 to Chromium 1.0.0.2.'
         )
         self._commit_with_file('Updated strings for Chromium 1.0.0.2.')
-        self._commit_with_file('[cr148] Another brave-only feature.')
+        self._commit_with_file('[cr148] Another crux-only feature.')
 
         brockit.Rebase().execute(
             from_ref=scenario['v101'],
@@ -1890,8 +1890,8 @@ class RebaseExecuteTest(unittest.TestCase):
         self.assertEqual(
             subjects,
             [
-                'Add brave-only feature.txt',
-                '[cr148] Another brave-only feature.',
+                'Add crux-only feature.txt',
+                '[cr148] Another crux-only feature.',
             ],
         )
 
@@ -1922,7 +1922,7 @@ class RebaseExecuteTest(unittest.TestCase):
             subjects,
             [
                 'Update from Chromium 1.0.0.3 to Chromium 1.0.0.4',
-                'Add brave-only feature.txt',
+                'Add crux-only feature.txt',
                 '[cr148] Some unrelated feature commit',
             ],
         )
@@ -1938,13 +1938,13 @@ class RebaseExecuteTest(unittest.TestCase):
         self.repo.write_and_stage_file(
             f'gen-{self._commit_counter}.txt',
             f'fixup {self._commit_counter}\n',
-            self.repo.brave,
+            self.repo.crux,
         )
         self.repo._run_git_command(
-            ['commit', f'--fixup={target}'], self.repo.brave
+            ['commit', f'--fixup={target}'], self.repo.crux
         )
         return self.repo._run_git_command(
-            ['rev-parse', 'HEAD'], self.repo.brave
+            ['rev-parse', 'HEAD'], self.repo.crux
         )
 
     def test_squash_minor_bumps_with_stacked_fixup_commits(self):
@@ -1983,7 +1983,7 @@ class RebaseExecuteTest(unittest.TestCase):
             [
                 'Conflict-resolved patches from Chromium 1.0.0.2 to '
                 'Chromium 1.0.0.3.',
-                'Add brave-only feature.txt',
+                'Add crux-only feature.txt',
             ],
         )
 
@@ -2001,7 +2001,7 @@ class RebaseExecuteTest(unittest.TestCase):
 
     def _subject_of(self, ref: str) -> str:
         return self.repo._run_git_command(
-            ['log', '-1', '--format=%s', ref], self.repo.brave
+            ['log', '-1', '--format=%s', ref], self.repo.crux
         )
 
     def _squash_and_get_pinned_message(self, scenario: dict) -> str:
@@ -2016,11 +2016,11 @@ class RebaseExecuteTest(unittest.TestCase):
         )
         first_rebased = self.repo._run_git_command(
             ['rev-list', '--reverse', scenario['v102'] + '..HEAD'],
-            self.repo.brave,
+            self.repo.crux,
         ).splitlines()[0]
         return _without_change_id(
             self.repo._run_git_command(
-                ['log', '-1', '--format=%B', first_rebased], self.repo.brave
+                ['log', '-1', '--format=%B', first_rebased], self.repo.crux
             )
         )
 
@@ -2031,7 +2031,7 @@ class RebaseExecuteTest(unittest.TestCase):
         scenario = self._seed_two_apply_fixed()
         self._commit_counter += 1
         self.repo.write_and_stage_file(
-            f'gen-{self._commit_counter}.txt', 'fixup\n', self.repo.brave
+            f'gen-{self._commit_counter}.txt', 'fixup\n', self.repo.crux
         )
         self.repo._run_git_command(
             [
@@ -2040,7 +2040,7 @@ class RebaseExecuteTest(unittest.TestCase):
                 '-m',
                 'Co-Authored-By: Someone <someone@example.com>',
             ],
-            self.repo.brave,
+            self.repo.crux,
         )
 
         self.assertEqual(
@@ -2054,14 +2054,14 @@ class RebaseExecuteTest(unittest.TestCase):
         scenario = self._seed_two_apply_fixed()
         self._commit_counter += 1
         self.repo.write_and_stage_file(
-            f'gen-{self._commit_counter}.txt', 'amend\n', self.repo.brave
+            f'gen-{self._commit_counter}.txt', 'amend\n', self.repo.crux
         )
         # Same message `--fixup=amend:` produces, without needing an editor.
         self.repo.commit(
             f'amend! {self._subject_of(scenario["last"])}\n\n'
             'Apply-fixed 🩹 patches from Chromium 1.0.0.2 to Chromium 1.0.0.3.'
             '\n\nAmended body.',
-            self.repo.brave,
+            self.repo.crux,
         )
 
         self.assertEqual(
@@ -2083,7 +2083,7 @@ class RebaseExecuteTest(unittest.TestCase):
                 'Apply-fixed 🩹 patches from Chromium 1.0.0.2 to Chromium '
                 '1.0.0.3.\n\nReworded body.',
             ],
-            self.repo.brave,
+            self.repo.crux,
         )
 
         self.assertEqual(
@@ -2098,7 +2098,7 @@ class RebaseExecuteTest(unittest.TestCase):
         subject."""
         scenario = self._seed_bump_branch()
         before = self.repo._run_git_command(
-            ['rev-parse', 'HEAD'], self.repo.brave
+            ['rev-parse', 'HEAD'], self.repo.crux
         )
 
         brockit.Rebase().execute(
@@ -2110,14 +2110,14 @@ class RebaseExecuteTest(unittest.TestCase):
         )
 
         after = self.repo._run_git_command(
-            ['rev-parse', 'HEAD'], self.repo.brave
+            ['rev-parse', 'HEAD'], self.repo.crux
         )
         self.assertNotEqual(after, before)
         self.assertEqual(
-            self._git_log_subjects()[-1], 'Add brave-only feature.txt'
+            self._git_log_subjects()[-1], 'Add crux-only feature.txt'
         )
         parent = self.repo._run_git_command(
-            ['rev-parse', 'HEAD^'], self.repo.brave
+            ['rev-parse', 'HEAD^'], self.repo.crux
         )
         self.assertEqual(parent, scenario['v102'])
 
@@ -2127,7 +2127,7 @@ class RebaseExecuteTest(unittest.TestCase):
         remains the feature commit."""
         scenario = self._seed_bump_branch()
         head_before = self.repo._run_git_command(
-            ['rev-parse', 'HEAD'], self.repo.brave
+            ['rev-parse', 'HEAD'], self.repo.crux
         )
 
         brockit.Rebase().execute(
@@ -2139,7 +2139,7 @@ class RebaseExecuteTest(unittest.TestCase):
         )
 
         head_after = self.repo._run_git_command(
-            ['rev-parse', 'HEAD'], self.repo.brave
+            ['rev-parse', 'HEAD'], self.repo.crux
         )
         self.assertEqual(head_after, head_before)
 
@@ -2159,7 +2159,7 @@ class RebaseExecuteTest(unittest.TestCase):
     def test_rebase_in_progress_raises(self):
         """An in-progress rebase is rejected before starting a new one."""
         scenario = self._seed_bump_branch()
-        brave = self.repo.brave
+        crux = self.repo.crux
         self._commit_with_file('First feature change')
         self._commit_with_file('Second feature change')
         # Start an interactive rebase that stops on an `edit` command.
@@ -2169,7 +2169,7 @@ class RebaseExecuteTest(unittest.TestCase):
         }
         subprocess.run(
             ['git', 'rebase', '-i', 'HEAD~2'],
-            cwd=brave,
+            cwd=crux,
             env=env,
             capture_output=True,
             text=True,
@@ -2187,7 +2187,7 @@ class RebaseExecuteTest(unittest.TestCase):
         finally:
             subprocess.run(
                 ['git', 'rebase', '--abort'],
-                cwd=brave,
+                cwd=crux,
                 capture_output=True,
                 check=False,
             )
@@ -2234,11 +2234,11 @@ class RebaseExecuteTest(unittest.TestCase):
 
     def test_no_upstream_raises(self):
         """A branch with no `origin/...` upstream cannot use `to_ref=None`."""
-        brave = self.repo.brave
-        self.repo.update_brave_version('1.0.0.0')
-        self.repo._run_git_command(['checkout', '-b', 'no-upstream'], brave)
-        self.repo.write_and_stage_file('x.txt', 'x', brave)
-        self.repo.commit('Add x', brave)
+        crux = self.repo.crux
+        self.repo.update_crux_version('1.0.0.0')
+        self.repo._run_git_command(['checkout', '-b', 'no-upstream'], crux)
+        self.repo.write_and_stage_file('x.txt', 'x', crux)
+        self.repo.commit('Add x', crux)
 
         with self.assertRaises(brockit.InvalidInputException):
             brockit.Rebase().execute(
@@ -2299,10 +2299,10 @@ class RebaseExecuteTest(unittest.TestCase):
 
         self.assertEqual(len(rebase_calls), 1)
         to_ref, from_ref, branch = self._parse_rebase_cmd(rebase_calls[0])
-        # `_solve_brave_ref` returns a relative form like `<hash>~1`; resolve
+        # `_solve_crux_ref` returns a relative form like `<hash>~1`; resolve
         # it back to a full hash for comparison.
         resolved = self.repo._run_git_command(
-            ['rev-parse', from_ref], self.repo.brave
+            ['rev-parse', from_ref], self.repo.crux
         )
         self.assertEqual(to_ref, scenario['v102'])
         self.assertEqual(resolved, scenario['v100'])
@@ -2312,28 +2312,28 @@ class RebaseExecuteTest(unittest.TestCase):
         """When the target is on a different major version, `from_ref=None`
         resolves via `@previous-major` -- which walks back over commits of
         the same major and returns the parent of the major-bump commit."""
-        brave = self.repo.brave
-        self.repo.update_brave_version('1.0.0.0')
-        v200 = self.repo.update_brave_version('2.0.0.0')
+        crux = self.repo.crux
+        self.repo.update_crux_version('1.0.0.0')
+        v200 = self.repo.update_crux_version('2.0.0.0')
 
-        # Feature branch off v200; the brave-only commit doesn't touch
+        # Feature branch off v200; the crux-only commit doesn't touch
         # package.json, so HEAD's pjs is still at major 2.
-        self.repo._run_git_command(['checkout', '-b', 'feature-major'], brave)
-        self.repo.write_and_stage_file('feature.txt', 'feature\n', brave)
-        self.repo.commit('Add brave-only feature.txt', brave)
+        self.repo._run_git_command(['checkout', '-b', 'feature-major'], crux)
+        self.repo.write_and_stage_file('feature.txt', 'feature\n', crux)
+        self.repo.commit('Add crux-only feature.txt', crux)
         self.repo._run_git_command(
-            ['push', '--set-upstream', 'origin', 'feature-major'], brave
+            ['push', '--set-upstream', 'origin', 'feature-major'], crux
         )
 
         # Master advances to a new major.
-        self.repo._run_git_command(['checkout', 'master'], brave)
-        v300 = self.repo.update_brave_version('3.0.0.0')
-        self.repo._run_git_command(['checkout', 'feature-major'], brave)
+        self.repo._run_git_command(['checkout', 'master'], crux)
+        v300 = self.repo.update_crux_version('3.0.0.0')
+        self.repo._run_git_command(['checkout', 'feature-major'], crux)
 
         # @previous-major walks v200 -> v100 (different major, break), and
         # returns v200~1, which resolves to the v100 commit.
         expected_resolved = self.repo._run_git_command(
-            ['rev-parse', f'{v200}~1'], brave
+            ['rev-parse', f'{v200}~1'], crux
         )
 
         ctx, rebase_calls = self._intercept_rebase()
@@ -2348,7 +2348,7 @@ class RebaseExecuteTest(unittest.TestCase):
 
         self.assertEqual(len(rebase_calls), 1)
         to_ref, from_ref, branch = self._parse_rebase_cmd(rebase_calls[0])
-        resolved = self.repo._run_git_command(['rev-parse', from_ref], brave)
+        resolved = self.repo._run_git_command(['rev-parse', from_ref], crux)
         self.assertEqual(to_ref, v300)
         self.assertEqual(resolved, expected_resolved)
         self.assertEqual(branch, 'feature-major')
@@ -2357,7 +2357,7 @@ class RebaseExecuteTest(unittest.TestCase):
         """A rebase git refuses to start (here, over unstaged changes) is
         translated into `InvalidInputException`."""
         scenario = self._seed_bump_branch()
-        (self.repo.brave / 'feature.txt').write_text('unstaged\n')
+        (self.repo.crux / 'feature.txt').write_text('unstaged\n')
 
         with self.assertRaises(brockit.InvalidInputException):
             brockit.Rebase().execute(
@@ -2367,7 +2367,7 @@ class RebaseExecuteTest(unittest.TestCase):
                 discard_regen_changes=False,
                 squash_minor_bumps=False,
             )
-        self.assertFalse(repository.brave.is_rebase_in_progress())
+        self.assertFalse(repository.crux.is_rebase_in_progress())
 
 
 # A raw patch, which a rule takes from the commit when the base only moved
@@ -2393,7 +2393,7 @@ def _raw_patch(context: str) -> str:
         '+++ b/chrome/browser/bar.cc\n'
         '@@ -1,2 +1,2 @@\n'
         '-  ChromeThing thing;\n'
-        '+  BraveThing thing;\n'
+        '+  CruxThing thing;\n'
         f' {context}\n'
     )
 
@@ -2428,12 +2428,12 @@ class RebaseStopTest(unittest.TestCase):
         self.addCleanup(patcher.stop)
 
     def git(self, *args: str) -> str:
-        return self.repo._run_git_command(list(args), self.repo.brave)
+        return self.repo._run_git_command(list(args), self.repo.crux)
 
     def commit(self, subject: str, files: dict[str, str]) -> str:
         for path, contents in files.items():
-            self.repo.write_and_stage_file(path, contents, self.repo.brave)
-        return self.repo.commit(subject, self.repo.brave)
+            self.repo.write_and_stage_file(path, contents, self.repo.crux)
+        return self.repo.commit(subject, self.repo.crux)
 
     def build(
         self,
@@ -2486,14 +2486,14 @@ class RebaseStopTest(unittest.TestCase):
 
     def resolve_data(self) -> None:
         """Resolves the `DATA` conflict, as the user would."""
-        self.repo.write_and_stage_file(DATA, 'resolved\n', self.repo.brave)
+        self.repo.write_and_stage_file(DATA, 'resolved\n', self.repo.crux)
 
     def conflicted(self) -> list[str]:
         return self.git('diff', '--name-only', '--diff-filter=U').splitlines()
 
     def committed(self, path: str) -> str:
         return self.repo._run_git_command(
-            ['show', f'HEAD:{path}'], self.repo.brave, strip=False
+            ['show', f'HEAD:{path}'], self.repo.crux, strip=False
         )
 
     def subjects(self) -> list[str]:
@@ -2593,7 +2593,7 @@ class RebaseStopTest(unittest.TestCase):
 
         self.rebase(fork)
 
-        self.assertFalse(repository.brave.is_rebase_in_progress())
+        self.assertFalse(repository.crux.is_rebase_in_progress())
         self.assertEqual(['Add a feature'], self.subjects())
         self.assertEqual('tracked\nticked\n', self.committed(DATA))
         self.assertIn(
@@ -2615,7 +2615,7 @@ class RebaseStopTest(unittest.TestCase):
 
         self.rebase(fork, squash_minor_bumps=True)
 
-        self.assertFalse(repository.brave.is_rebase_in_progress())
+        self.assertFalse(repository.crux.is_rebase_in_progress())
         self.assertEqual(['Add a feature'], self.subjects())
         self.assertEqual('b\nc\n', self.committed('tool'))
         self.assertIn(
@@ -2649,7 +2649,7 @@ class RebaseStopTest(unittest.TestCase):
 
         self.rebase(fork)
 
-        self.assertFalse(repository.brave.is_rebase_in_progress())
+        self.assertFalse(repository.crux.is_rebase_in_progress())
         self.assertEqual(self.subjects(), ['Regenerate the patch'])
         self.assertEqual(self.committed(RAW_PATCH), _raw_patch('// commit'))
         self.assertIn(
@@ -2661,7 +2661,7 @@ class RebaseStopTest(unittest.TestCase):
     def test_stops_on_a_conflict_without_a_fixed_answer(self):
         subject = self.stop_on_data()
 
-        self.assertTrue(repository.brave.is_rebase_in_progress())
+        self.assertTrue(repository.crux.is_rebase_in_progress())
         # The patch is resolved and staged, and the data is left.
         self.assertEqual(self.conflicted(), [DATA])
         self.assertIn(f'    ✔ {RAW_PATCH}', self.console.text)
@@ -2671,7 +2671,7 @@ class RebaseStopTest(unittest.TestCase):
             rf'\(action needed\):\n    ✘ {DATA}',
         )
         self.vscode.return_value.open_file.assert_called_once_with(
-            [repository.brave.root / DATA]
+            [repository.crux.root / DATA]
         )
 
     def test_continue_finishes_once_the_user_resolved_the_rest(self):
@@ -2681,7 +2681,7 @@ class RebaseStopTest(unittest.TestCase):
 
         brockit.Rebase().execute(is_continuation=True)
 
-        self.assertFalse(repository.brave.is_rebase_in_progress())
+        self.assertFalse(repository.crux.is_rebase_in_progress())
         self.assertEqual(self.subjects(), [subject])
         self.assertEqual(self.committed(DATA), 'resolved\n')
         # The patch resolved before the stop is reported with the rest.
@@ -2962,7 +2962,7 @@ class RebaseStopTest(unittest.TestCase):
 
         brockit.Rebase().execute(is_continuation=True)
 
-        self.assertFalse(repository.brave.is_rebase_in_progress())
+        self.assertFalse(repository.crux.is_rebase_in_progress())
         self.assertEqual(
             self.git('log', '-1', '--format=%B'),
             f'Add the tool, reworded\n\nChange-Id: {self._FIRST_ID}',
@@ -2996,7 +2996,7 @@ class RebaseStopTest(unittest.TestCase):
 
         brockit.Rebase().execute(skip=True)
 
-        self.assertFalse(repository.brave.is_rebase_in_progress())
+        self.assertFalse(repository.crux.is_rebase_in_progress())
         self.assertEqual(self.subjects(), [last])
         self.assertEqual(self.committed(DATA), 'base\n')
         self.assertEqual(self.committed('first.txt'), 'first\n')
@@ -3017,7 +3017,7 @@ class RebaseStopTest(unittest.TestCase):
 
         brockit.Rebase().execute(skip=True)
 
-        self.assertFalse(repository.brave.is_rebase_in_progress())
+        self.assertFalse(repository.crux.is_rebase_in_progress())
         self.assertEqual(self.subjects(), [tracker])
         self.assertEqual(
             self.git('log', '-1', '--format=%B'),
@@ -3030,12 +3030,12 @@ class RebaseStopTest(unittest.TestCase):
         rule resolves, so it is reported rather than retried."""
         self.stop_on_data()
         self.resolve_data()
-        (self.repo.brave / 'README.md').write_text('unstaged\n')
+        (self.repo.crux / 'README.md').write_text('unstaged\n')
 
         with self.assertRaises(brockit.InvalidInputException):
             brockit.Rebase().execute(is_continuation=True)
 
-        self.assertTrue(repository.brave.is_rebase_in_progress())
+        self.assertTrue(repository.crux.is_rebase_in_progress())
 
     def test_continue_without_a_rebase_raises(self):
         for resumption in ({'is_continuation': True}, {'skip': True}):
@@ -3092,7 +3092,7 @@ class RebaseStopTest(unittest.TestCase):
 
         brockit.Rebase().execute(is_continuation=True)
 
-        self.assertFalse(repository.brave.is_rebase_in_progress())
+        self.assertFalse(repository.crux.is_rebase_in_progress())
         self.assertEqual(self.committed(DATA), 'resolved\n')
 
     def test_state_lasts_as_long_as_the_rebase(self):

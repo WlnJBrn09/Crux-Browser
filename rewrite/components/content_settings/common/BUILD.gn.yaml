@@ -4,9 +4,9 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave content settings mojom deps.
+  - description: Add the Crux content settings mojom deps.
     add_literal_to_list:
       target: mojom
       list_name: deps
-      literal: brave_components_content_settings_common_mojom_deps
-      import: //brave/components/content_settings/sources.gni
+      literal: crux_components_content_settings_common_mojom_deps
+      import: //crux/components/content_settings/sources.gni

@@ -1197,7 +1197,7 @@ nthChild:
 
         # Both ops below set a feature entry's `base_feature_status`, which is
         # what forces the default state of the `base::Feature` the entry
-        # generates, and mark the entry `brave_base_feature_overridden`, which
+        # generates, and mark the entry `crux_base_feature_overridden`, which
         # generates that `base::Feature` with `BASE_OVERRIDDEN_FEATURE`. Blink
         # copies a `base::Feature` into its runtime flag only when it is
         # enabled or overridden, so without the mark a disabled default leaves
@@ -1223,7 +1223,7 @@ nthChild:
                     "(?![\\s\\S]*?(?<![A-Za-z0-9_])base_feature_status:)",
                 "replace":
                     "\\1\\2\\n"
-                    "\\1brave_base_feature_overridden: true,\\n"
+                    "\\1crux_base_feature_overridden: true,\\n"
                     "\\1base_feature_status: \"{value}\",",
             },
             "result": {
@@ -1242,10 +1242,10 @@ nthChild:
             "replace": {
                 "re_pattern":
                     "([ \\t]*)"
-                    "(?:brave_base_feature_overridden: true,\\n[ \\t]*)?"
+                    "(?:crux_base_feature_overridden: true,\\n[ \\t]*)?"
                     "((?<![A-Za-z0-9_])base_feature_status:\\s*\")[^\"]*(\",)",
                 "replace":
-                    "\\1brave_base_feature_overridden: true,\\n"
+                    "\\1crux_base_feature_overridden: true,\\n"
                     "\\1\\2{value}\\3",
             },
             "result": {
@@ -1433,7 +1433,7 @@ nthChild:
         },
 
         # The custom element registration removed outright, so the tag name it
-        # claimed is left free for a Brave subclass in `chromium_src/` to
+        # claimed is left free for a Crux subclass in `chromium_src/` to
         # register instead.
         #
         # `consume_after` folds in the newline ending the statement's line, so
@@ -1532,18 +1532,18 @@ indentation.
 
 ```yaml
 substitutions:
-  - description: Declare the Brave hook at the top of the namespace.
+  - description: Declare the Crux hook at the top of the namespace.
     add_after_line:
       line: 'namespace content {'
       code: |-
 
-        void BraveOnNavigationStarted();
+        void CruxOnNavigationStarted();
 ```
 
 ```diff
  namespace content {
 +
-+void BraveOnNavigationStarted();
++void CruxOnNavigationStarted();
 
  class NavigationHandle;
 ```
@@ -1573,15 +1573,15 @@ indentation.
 
 ```yaml
 substitutions:
-  - description: Let Brave observe the tab first.
+  - description: Let Crux observe the tab first.
     add_before_line:
       line: 'tab_strip_model_->AddObserver(this);'
       code: |-
-        brave::AttachTabObserver(tab_strip_model_);
+        crux::AttachTabObserver(tab_strip_model_);
 ```
 
 ```diff
-+  brave::AttachTabObserver(tab_strip_model_);
++  crux::AttachTabObserver(tab_strip_model_);
    tab_strip_model_->AddObserver(this);
 ```
 """,
@@ -1648,15 +1648,15 @@ Append code at the end of a file.
 
 ```yaml
 substitutions:
-  - description: Load the Brave chromium_src override.
+  - description: Load the Crux chromium_src override.
     add_at_end_of_the_file:
       code: |-
-        from brave_chromium_utils import inline_chromium_src_override; inline_chromium_src_override(globals(), locals())
+        from crux_chromium_utils import inline_chromium_src_override; inline_chromium_src_override(globals(), locals())
 ```
 
 ```diff
        raise Exception('Unknown build')
-+from brave_chromium_utils import inline_chromium_src_override; inline_chromium_src_override(globals(), locals())
++from crux_chromium_utils import inline_chromium_src_override; inline_chromium_src_override(globals(), locals())
 ```
 """,
             "inputs": [
@@ -1679,7 +1679,7 @@ string keeps the quotes a `gn` string needs.
 
 ```yaml
 substitutions:
-  - description: Let Brave depend on the crate outside tests.
+  - description: Let Crux depend on the crate outside tests.
     set_attribute:
       target: lib
       attribute: allow_unsafe
@@ -1716,7 +1716,7 @@ Removes an attribute from a target entirely.
 
 ```yaml
 substitutions:
-  - description: Let Brave depend on the crate outside tests.
+  - description: Let Crux depend on the crate outside tests.
     remove_attribute:
       target: lib
       attribute: testonly
@@ -1752,19 +1752,19 @@ target has none.
 
 ```yaml
 substitutions:
-  - description: Depend on the Brave omnibox additions.
+  - description: Depend on the Crux omnibox additions.
     insert_into_list:
       target: browser
       list_name: deps
       values:
-        - //brave/components/omnibox/browser
-        - //brave/components/omnibox/common
+        - //crux/components/omnibox/browser
+        - //crux/components/omnibox/common
 ```
 
 ```diff
    deps = [
-+    "//brave/components/omnibox/browser",
-+    "//brave/components/omnibox/common",
++    "//crux/components/omnibox/browser",
++    "//crux/components/omnibox/common",
      "//build:branding_buildflags",
 ```
 """,
@@ -1779,7 +1779,7 @@ substitutions:
                 },
                 {
                     "name": "values",
-                    "description": "The value(s) to insert, e.g. `//brave/components/omnibox/browser`.",
+                    "description": "The value(s) to insert, e.g. `//crux/components/omnibox/browser`.",
                     "variadic": True,
                 },
             ],

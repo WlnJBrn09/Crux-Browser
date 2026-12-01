@@ -4,7 +4,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: 'Convert brave scheme to chrome'
+  - description: 'Convert crux scheme to chrome'
     regex:
       re_pattern: '(\s+)(url_cache_.Put\(base_url_override, url, result\);)'
-      replace: '\1result = RewriteBraveToChrome(result);\1\2'
+      replace: '\1result = RewriteCruxToChrome(result);\1\2'

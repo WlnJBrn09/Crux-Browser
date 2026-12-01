@@ -30,7 +30,7 @@ dependencies. **Code in a lower layer must never depend on a higher layer.**
   — but never on embedder code (`//chrome`, `//android_webview`)
 - Components shared with iOS must either have **zero `//content` dependencies**
   or use a **layered component structure** (`core/` + `content/`)
-- In Brave: `brave/browser/` is the embedder layer, `brave/components/` is the
+- In Crux: `crux/browser/` is the embedder layer, `crux/components/` is the
   components layer. The same downward-only rules apply.
 
 ---
@@ -40,7 +40,7 @@ dependencies. **Code in a lower layer must never depend on a higher layer.**
 ## ❌ No Layering Violations - Components Cannot Depend on Browser
 
 **Code in `components/` must never use `g_browser_process` or depend on
-`brave/browser/`.**
+`crux/browser/`.**
 
 This is a Chromium layering violation. Components are lower-level and must not
 reference browser-layer code. Fix by passing dependencies via injection
@@ -68,14 +68,14 @@ void P3AService::Init(
 }
 ```
 
-Similarly, code in `components/safe_browsing/` cannot have `brave/browser/`
+Similarly, code in `components/safe_browsing/` cannot have `crux/browser/`
 deps. Separate browser-dependent callbacks from component code.
 
 **Specific rules:**
 
 - Never use `Profile` in components - pass `PrefService` instead (use
   `user_prefs::UserPrefs::Get(browser_context)`)
-- Never include `brave/browser/` or `chrome/browser/` from `components/`
+- Never include `crux/browser/` or `chrome/browser/` from `components/`
 - Use `BrowserContext` instead of `Profile` in components
 
 ---
@@ -108,16 +108,16 @@ depend on `Profile`, only on the service.
 
 ```cpp
 // ❌ WRONG - holding Profile only to fetch another service
-BraveExtensionService::BraveExtensionService(Profile* profile)
+CruxExtensionService::CruxExtensionService(Profile* profile)
     : profile_(profile) {}
 
-void BraveExtensionService::OnMalwareListUpdated() {
+void CruxExtensionService::OnMalwareListUpdated() {
   ExtensionSystem* extension_system = ExtensionSystem::Get(profile_);
   // ...only ever used to reach extension_system
 }
 
 // ✅ CORRECT - inject the service actually needed
-BraveExtensionService::BraveExtensionService(ExtensionSystem* extension_system)
+CruxExtensionService::CruxExtensionService(ExtensionSystem* extension_system)
     : extension_system_(extension_system) {}
 ```
 
@@ -148,7 +148,7 @@ burden.
 
 ```cpp
 // ❌ WRONG - external ifdef guards everywhere
-#if BUILDFLAG(BRAVE_REWARDS_ENABLED)
+#if BUILDFLAG(CRUX_REWARDS_ENABLED)
   auto* rewards_service = RewardsServiceFactory::GetForProfile(profile);
   rewards_service->DoSomething();
 #endif
@@ -219,16 +219,16 @@ ad-block and shields services.
 
 ## ❌ Never Access Internal/Vendor Headers Directly
 
-**Never use `#include "brave/vendor/..."` to access internal headers.** Internal
+**Never use `#include "crux/vendor/..."` to access internal headers.** Internal
 headers are not part of the public API and should not be accessed using full
 paths to bypass visibility.
 
 ```cpp
 // ❌ WRONG - accessing internal vendor headers directly
-#include "brave/vendor/brave_base/random.h"
+#include "crux/vendor/crux_base/random.h"
 
 // ✅ CORRECT - use the public component API header
-#include "brave/components/brave_rewards/core/engine/util/random_util.h"
+#include "crux/components/crux_rewards/core/engine/util/random_util.h"
 ```
 
 ---
@@ -321,13 +321,13 @@ abstract base class in components and implement it in browser.**
 
 ```cpp
 // ✅ In components/ - abstract interface
-class BraveOmniboxClient {
+class CruxOmniboxClient {
  public:
   virtual bool IsAutocompleteEnabled() = 0;
 };
 
 // ✅ In browser/ - concrete implementation
-class BraveOmniboxClientImpl : public BraveOmniboxClient {
+class CruxOmniboxClientImpl : public CruxOmniboxClient {
   bool IsAutocompleteEnabled() override { ... }
 };
 ```
@@ -369,7 +369,7 @@ content::BrowserContext* GetBrowserContextToUse(
 
 **Check for existing services and singletons before creating new ones.** Don't
 create duplicate singletons for the same purpose (e.g., don't create a new
-locale helper when `brave_ads::LocaleHelper` already exists).
+locale helper when `crux_ads::LocaleHelper` already exists).
 
 **Use observers for decoupled notifications instead of adding direct
 cross-service calls.**
@@ -399,14 +399,14 @@ tor_client_updater()->Cleanup();
 ## ✅ File Organization by Component
 
 **Group files by component, not by platform.** For example,
-`brave_rewards/android/` is preferred over `android/rewards/`.
+`crux_rewards/android/` is preferred over `android/rewards/`.
 
 ```
 # ❌ WRONG
-brave/browser/android/rewards/brave_rewards_native_worker.cc
+crux/browser/android/rewards/crux_rewards_native_worker.cc
 
 # ✅ CORRECT
-brave/browser/brave_rewards/android/brave_rewards_native_worker.cc
+crux/browser/crux_rewards/android/crux_rewards_native_worker.cc
 ```
 
 This keeps related code together and is consistent with Chromium patterns like
@@ -428,7 +428,7 @@ source_set("wallet_api") {
 }
 
 # ✅ CORRECT - entire API excluded
-if (brave_wallet_enabled) {
+if (crux_wallet_enabled) {
   source_set("wallet_api") {
     sources = [ "wallet_api.cc" ]
   }
@@ -457,7 +457,7 @@ public:
 
 // ✅ CORRECT - friend class
 private:
-  friend class BraveExternalProcessImporterBridge;
+  friend class CruxExternalProcessImporterBridge;
   void InternalMethod();
 ```
 
@@ -469,7 +469,7 @@ existing method name:
 // chromium_src/chrome/browser/extensions/component_loader.h
 #define AddNetworkSpeechSynthesisExtension    \
   AddNetworkSpeechSynthesisExtensionUnused(); \
-  friend class BraveComponentLoader;          \
+  friend class CruxComponentLoader;          \
   void AddNetworkSpeechSynthesisExtension
 
 #include <chrome/browser/extensions/component_loader.h>  // IWYU pragma: export
@@ -519,11 +519,11 @@ the component's public API types (e.g., Mojo types) instead.
 
 ```cpp
 // ❌ WRONG - internal database types in public rewards header
-#include "brave/components/brave_rewards/core/engine/database/database_publisher_info.h"
+#include "crux/components/crux_rewards/core/engine/database/database_publisher_info.h"
 void DoSomething(internal::database::DatabasePublisherInfo info);
 
 // ✅ CORRECT - use public Mojo types
-#include "brave/components/brave_rewards/core/mojom/rewards.mojom.h"
+#include "crux/components/crux_rewards/core/mojom/rewards.mojom.h"
 void DoSomething(mojom::PublisherInfoPtr info);
 ```
 
@@ -538,13 +538,13 @@ predictable and readable.
 
 ```gn
 # ❌ WRONG
-# In brave/components/brave_referrals/BUILD.gn
+# In crux/components/crux_referrals/BUILD.gn
 source_set("referrals") { ... }
-# Referenced as //brave/components/brave_referrals:referrals
+# Referenced as //crux/components/crux_referrals:referrals
 
 # ✅ CORRECT
 source_set("browser") { ... }
-# Referenced as //brave/components/brave_referrals/browser
+# Referenced as //crux/components/crux_referrals/browser
 ```
 
 ---
@@ -560,7 +560,7 @@ null is a valid production state.
 
 ```cpp
 // ❌ WRONG - ambiguous null check
-if (!g_brave_browser_process->speedreader_rewriter_service())
+if (!g_crux_browser_process->speedreader_rewriter_service())
   return;
 
 // ✅ CORRECT - explicit test-only guard
@@ -582,13 +582,13 @@ dependencies explicit and avoids confusing initialization ordering.
 
 ```cpp
 // ❌ WRONG - setting callback from an unrelated factory
-void BraveVpnServiceFactory::BuildServiceInstanceFor(...) {
-  auto* manager = BraveVPNConnectionManager::GetInstance();
+void CruxVpnServiceFactory::BuildServiceInstanceFor(...) {
+  auto* manager = CruxVPNConnectionManager::GetInstance();
   manager->SetInstallSystemServiceCallback(base::BindRepeating(...));
 }
 
 // ✅ CORRECT - pass dependency via constructor
-BraveVPNConnectionManager::BraveVPNConnectionManager(
+CruxVPNConnectionManager::CruxVPNConnectionManager(
     base::RepeatingCallback<void()> install_callback)
     : install_system_service_callback_(std::move(install_callback)) {}
 ```
@@ -646,8 +646,8 @@ if (!service)
 
 **This applies only to helpers that must be attached to the `WebContents`
 itself, because they also run on WebContents that are not tabs** (see
-[ARCH-074](#ARCH-074)). Tab-scoped features belong in `BraveTabFeatures`
-instead, where the same guards go in `BraveTabFeatures::Init()`.
+[ARCH-074](#ARCH-074)). Tab-scoped features belong in `CruxTabFeatures`
+instead, where the same guards go in `CruxTabFeatures::Init()`.
 
 **When such a helper should not be attached to all web contents (e.g., skipped
 for incognito or when a feature is disabled), use a static
@@ -678,7 +678,7 @@ static void MaybeCreateForWebContents(content::WebContents* web_contents) {
 
 **New keyed service factories on desktop should inherit from
 `ProfileKeyedServiceFactory`** rather than the older
-`BrowserContextKeyedServiceFactory`. See the Brave keyed services documentation.
+`BrowserContextKeyedServiceFactory`. See the Crux keyed services documentation.
 
 ---
 
@@ -847,7 +847,7 @@ struct ModelConfig {
 
 ## ❌ No Content-Layer Dependencies for iOS-Targeted Components
 
-**Components that must build for iOS (like `brave_wallet`) cannot depend on
+**Components that must build for iOS (like `crux_wallet`) cannot depend on
 content-layer types** (`content::WebContents`, `content::BrowserContext`). iOS
 uses WebKit, not Chromium's content layer. Pass specific dependencies
 (`PrefService*`, `URLLoaderFactory`) instead.
@@ -864,7 +864,7 @@ no `//content` dependency) and `content/` (uses `//content` APIs). This follows
 the Chromium componentization cookbook pattern.
 
 ```
-components/brave_shields/
+components/crux_shields/
 ├── core/           # iOS-compatible code, no //content deps
 │   ├── browser/    # Browser-process logic (no content types)
 │   ├── common/     # Shared across processes
@@ -958,15 +958,15 @@ dependency direction must be respected:
 
 ```
 # ❌ WRONG - utility process service depending on browser/ code
-# In components/services/brave_shields/BUILD.gn
+# In components/services/crux_shields/BUILD.gn
 deps = [
-  "//brave/components/brave_shields/core/browser/adblock",  # Browser-only!
+  "//crux/components/crux_shields/core/browser/adblock",  # Browser-only!
 ]
 
 # ✅ CORRECT - shared code moved to common/
-# In components/services/brave_shields/BUILD.gn
+# In components/services/crux_shields/BUILD.gn
 deps = [
-  "//brave/components/brave_shields/core/common/adblock",  # Shared!
+  "//crux/components/crux_shields/core/common/adblock",  # Shared!
 ]
 ```
 
@@ -1201,22 +1201,22 @@ independently.
 
 <a id="ARCH-054"></a>
 
-## ✅ Shared URL Constants Belong in `brave_domains`
+## ✅ Shared URL Constants Belong in `crux_domains`
 
 **When a URL constant or URL-building function (like a service endpoint) is
 shared across multiple components with no clear single owner, place it in the
-`brave_domains:urls` target.** Don't duplicate it in each component, and don't
-add it to the legacy `brave_constants.h`. For environment-aware URLs, use
-`GetServicesDomain()` from `brave_domains/service_domains.h`.
+`crux_domains:urls` target.** Don't duplicate it in each component, and don't
+add it to the legacy `crux_constants.h`. For environment-aware URLs, use
+`GetServicesDomain()` from `crux_domains/service_domains.h`.
 
 ```cpp
 // ❌ WRONG - duplicated across components
-// components/brave_rewards/common/constants.h
+// components/crux_rewards/common/constants.h
 inline constexpr char kGate3Url[] = "https://gate3.brave.com";
-// components/brave_wallet/common/constants.h
+// components/crux_wallet/common/constants.h
 inline constexpr char kGate3Url[] = "https://gate3.brave.com";
 
-// ✅ CORRECT - shared via brave_domains/urls.h
+// ✅ CORRECT - shared via crux_domains/urls.h
 GURL GetGate3URL();  // environment-aware, uses GetServicesDomain()
 ```
 
@@ -1266,7 +1266,7 @@ feature's data and lifetime requirements. See
 
 | Scope              | Owner                               | Examples                                  |
 | ------------------ | ----------------------------------- | ----------------------------------------- |
-| **Tab**            | `TabFeatures` (`BraveTabFeatures`)  | Find-in-page, print preview, page actions |
+| **Tab**            | `TabFeatures` (`CruxTabFeatures`)  | Find-in-page, print preview, page actions |
 | **Browser Window** | `BrowserWindowFeatures`             | Omnibox, bookmarks bar, vertical tabs     |
 | **Profile**        | `BrowserContextKeyedServiceFactory` | Rewards, Wallet, sync services            |
 | **Global**         | `GlobalFeatures`                    | Process-wide features spanning profiles   |
@@ -1376,7 +1376,7 @@ class MyServiceFactory : public ProfileKeyedServiceFactory {
 };
 ```
 
-For tab/window features, create them in `BraveTabFeatures::Init()` (see
+For tab/window features, create them in `CruxTabFeatures::Init()` (see
 [ARCH-074](#ARCH-074)) or `BrowserWindowFeatures::Init()` respectively.
 
 <a id="ARCH-068"></a>
@@ -1467,7 +1467,7 @@ should be covered by unit tests or browser tests appropriate to the code.
 validate.**
 
 **Exception:** This rule targets native (Views) UI that `InteractiveBrowserTest`
-can drive. **NEVER require a CUJ test for WebUI pages such as `brave://settings`
+can drive. **NEVER require a CUJ test for WebUI pages such as `crux://settings`
 or `chrome://history`, where `InteractiveBrowserTest`-style testing is not
 available, nor for trivial UI with no meaningful logic to test (e.g. a toggle
 wired to a pref), nor for changes that follow an existing untested pattern in
@@ -1562,12 +1562,12 @@ for background.
 
 **Simple `unique_ptr` member** — Use when the feature is **self-contained**
 (observes events internally, doesn't need to be looked up by other code). Owned
-as a `unique_ptr` member of `BraveTabFeatures` / `BraveBrowserWindowFeatures`.
+as a `unique_ptr` member of `CruxTabFeatures` / `CruxBrowserWindowFeatures`.
 Upstream example: `JsOptimizationsPageActionController` takes its dependencies
 in the constructor and is simply instantiated in `TabFeatures::Init()`:
 
 ```cpp
-// In BraveTabFeatures:
+// In CruxTabFeatures:
 std::unique_ptr<MyTabFeature> my_tab_feature_;
 ```
 
@@ -1630,7 +1630,7 @@ my_tab_feature_ = GetUserDataFactory().CreateInstance<MyTabFeature>(
 ```
 
 On Android, `TabFeatures::GetUserDataFactory()` is private to upstream, so
-`BraveTabFeatures` creates the feature with `std::make_unique`.
+`CruxTabFeatures` creates the feature with `std::make_unique`.
 
 **Production retrieval:**
 
@@ -1796,30 +1796,30 @@ Callers also start to defensively null-check what should be a stable handle.
 ```cpp
 // ❌ WRONG - factory result depends on a runtime-toggleable pref
 std::unique_ptr<KeyedService>
-BraveWalletServiceFactory::BuildServiceInstanceForBrowserContext(
+CruxWalletServiceFactory::BuildServiceInstanceForBrowserContext(
     content::BrowserContext* context) const {
   PrefService* prefs = user_prefs::UserPrefs::Get(context);
-  if (!prefs->GetBoolean(kBraveWalletEnabledPref)) {
+  if (!prefs->GetBoolean(kCruxWalletEnabledPref)) {
     return nullptr;  // User toggling the pref now requires a restart
   }
-  return std::make_unique<BraveWalletService>(...);
+  return std::make_unique<CruxWalletService>(...);
 }
 
 // ❌ ALSO WRONG - same anti-pattern, just moved into the accessor
 // static
-BraveWalletService* BraveWalletServiceFactory::GetForProfile(Profile* profile) {
-  if (!profile->GetPrefs()->GetBoolean(kBraveWalletEnabledPref)) {
+CruxWalletService* CruxWalletServiceFactory::GetForProfile(Profile* profile) {
+  if (!profile->GetPrefs()->GetBoolean(kCruxWalletEnabledPref)) {
     return nullptr;  // Pref toggle still requires a restart to take effect
   }
-  return static_cast<BraveWalletService*>(
+  return static_cast<CruxWalletService*>(
       GetInstance()->GetServiceForBrowserContext(profile, true));
 }
 
 // ✅ CORRECT - factory always builds; the service reads the pref at runtime
 std::unique_ptr<KeyedService>
-BraveWalletServiceFactory::BuildServiceInstanceForBrowserContext(
+CruxWalletServiceFactory::BuildServiceInstanceForBrowserContext(
     content::BrowserContext* context) const {
-  return std::make_unique<BraveWalletService>(
+  return std::make_unique<CruxWalletService>(
       user_prefs::UserPrefs::Get(context), ...);
 }
 ```
@@ -1835,7 +1835,7 @@ BraveWalletServiceFactory::BuildServiceInstanceForBrowserContext(
 **Invalid bases:**
 
 - Any user-toggleable pref (e.g. `kPlaylistEnabledPref`,
-  `kBraveWalletEnabledPref`)
+  `kCruxWalletEnabledPref`)
 - Any state that can change while the browser is running
 
 If a feature must be fully disable-able at runtime, the service should remain
@@ -1920,34 +1920,34 @@ FooFeature(Profile& profile) : profile_(profile) {}
 
 <a id="ARCH-074"></a>
 
-## ✅ Own Tab-Scoped Features in `BraveTabFeatures`
+## ✅ Own Tab-Scoped Features in `CruxTabFeatures`
 
-**A Brave feature scoped to a tab is a plain class held as a `std::unique_ptr`
-member of `BraveTabFeatures` and created in its `Init()`, not a
-`WebContentsUserData` tab helper attached in `brave::AttachTabHelpers()`.**
+**A Crux feature scoped to a tab is a plain class held as a `std::unique_ptr`
+member of `CruxTabFeatures` and created in its `Init()`, not a
+`WebContentsUserData` tab helper attached in `crux::AttachTabHelpers()`.**
 Upstream is moving every desktop tab helper this way
 ([crbug.com/540709814](https://crbug.com/540709814)), and per the
 [Chromium Browser Design Principles](https://chromium.googlesource.com/chromium/src/+/main/docs/chrome_browser_design_principles.md)
 `TabHelpers::AttachTabHelpers` becomes remove-only on desktop.
 
-- Desktop: `browser/ui/tabs/brave_tab_features.cc`.
-- Android: `browser/android/brave_tab_features.cc`, when the feature also runs
+- Desktop: `browser/ui/tabs/crux_tab_features.cc`.
+- Android: `browser/android/crux_tab_features.cc`, when the feature also runs
   on Android.
 - If other code needs to reach the feature, expose it with UnownedUserData
   (`X::From(tab)`), not `X::FromWebContents()` (see [ARCH-064](#ARCH-064)).
 - When the feature sits behind a buildflag, guard its member and accessor in
-  `brave_tab_features.h` with the same buildflag as its creation, and put the
+  `crux_tab_features.h` with the same buildflag as its creation, and put the
   feature in its own gn target that asserts the buildflag, so builds without the
   feature (such as Origin) do not compile it.
 
 ```cpp
 // ❌ WRONG - a tab-scoped feature attached to the WebContents
-// browser/brave_tab_helpers.cc
+// browser/crux_tab_helpers.cc
 FooTabHelper::MaybeCreateForWebContents(web_contents);
 
-// ✅ CORRECT - owned by BraveTabFeatures
-// browser/ui/tabs/brave_tab_features.cc
-void BraveTabFeatures::Init(TabInterface& tab, Profile* profile) {
+// ✅ CORRECT - owned by CruxTabFeatures
+// browser/ui/tabs/crux_tab_features.cc
+void CruxTabFeatures::Init(TabInterface& tab, Profile* profile) {
   TabFeatures::Init(tab, profile);
   if (base::FeatureList::IsEnabled(kFoo)) {
     foo_ = std::make_unique<FooTabFeature>(tab);
@@ -1955,11 +1955,11 @@ void BraveTabFeatures::Init(TabInterface& tab, Profile* profile) {
 }
 ```
 
-`brave::AttachTabHelpers()` and `brave::AttachPrivacySensitiveTabHelpers()`
+`crux::AttachTabHelpers()` and `crux::AttachPrivacySensitiveTabHelpers()`
 remain only for helpers that must also attach to WebContents that are not tabs
 (for example, AI chat's associated contents or background contents), which is
 the same exception upstream allows. A presubmit check rejects `CreateFor*` calls
-in `brave_tab_features.cc` and new ones in `brave_tab_helpers.cc` unless the
+in `crux_tab_features.cc` and new ones in `crux_tab_helpers.cc` unless the
 helper is on its allowlist.
 
 ---

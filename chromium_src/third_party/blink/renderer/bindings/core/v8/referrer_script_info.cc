@@ -7,27 +7,27 @@
 
 #include "base/check_op.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 #define FromV8HostDefinedOptions FromV8HostDefinedOptions_ChromiumImpl
 #define ToV8HostDefinedOptions ToV8HostDefinedOptions_ChromiumImpl
-#define BRAVE_REFERRER_SCRIPT_INFO_IS_DEFAULT_VALUE \
+#define CRUX_REFERRER_SCRIPT_INFO_IS_DEFAULT_VALUE \
   (dom_node_id_ == kInvalidDOMNodeId && parent_script_id_ == 0)
 #else
-#define BRAVE_REFERRER_SCRIPT_INFO_IS_DEFAULT_VALUE true
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#define CRUX_REFERRER_SCRIPT_INFO_IS_DEFAULT_VALUE true
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 
 #include <third_party/blink/renderer/bindings/core/v8/referrer_script_info.cc>
-#undef BRAVE_REFERRER_SCRIPT_INFO_IS_DEFAULT_VALUE
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#undef CRUX_REFERRER_SCRIPT_INFO_IS_DEFAULT_VALUE
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 #undef ToV8HostDefinedOptions
 #undef FromV8HostDefinedOptions
 
 namespace blink {
 
-static constexpr size_t kBraveAddedFieldsCount = 2;
+static constexpr size_t kCruxAddedFieldsCount = 2;
 
 static_assert(ReferrerScriptInfo::HostDefinedOptionsIndex::kLength ==
-                  HostDefinedOptionsIndex::kLength + kBraveAddedFieldsCount,
+                  HostDefinedOptionsIndex::kLength + kCruxAddedFieldsCount,
               "Please sync blink::ReferrerScriptInfo::HostDefinedOptionsIndex "
               "with blink::HostDefinedOptionsIndex");
 
@@ -94,4 +94,4 @@ v8::Local<v8::Data> ReferrerScriptInfo::ToV8HostDefinedOptions(
 
 }  // namespace blink
 
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)

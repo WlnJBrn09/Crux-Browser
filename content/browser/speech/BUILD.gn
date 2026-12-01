@@ -3,12 +3,12 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/local_ai/buildflags/buildflags.gni")
+import("//crux/components/local_ai/buildflags/buildflags.gni")
 
 assert(enable_local_ai)
 
-# Brave sources compiled into //content/browser through
-# brave_content_browser_sources, so this target holds only their tests.
+# Crux sources compiled into //content/browser through
+# crux_content_browser_sources, so this target holds only their tests.
 source_set("unit_tests") {
   testonly = true
 
@@ -19,16 +19,16 @@ source_set("unit_tests") {
   }
 
   sources = [
-    "brave_on_device_speech_recognition_engine_unittest.cc",
-    "brave_speech_recognition_manager_impl_unittest.cc",
+    "crux_on_device_speech_recognition_engine_unittest.cc",
+    "crux_speech_recognition_manager_impl_unittest.cc",
   ]
 
   deps = [
     "//base",
     "//base/test:test_support",
-    "//brave/components/local_ai/core:features",
-    "//brave/components/local_ai/core:speech_recognition_mojom",
-    "//brave/components/local_ai/core:test_support",
+    "//crux/components/local_ai/core:features",
+    "//crux/components/local_ai/core:speech_recognition_mojom",
+    "//crux/components/local_ai/core:test_support",
     "//components/speech",
     "//content/browser:for_content_tests",
     "//content/public/browser",

@@ -4,6 +4,6 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Free `settings-search-page` for a Brave subclass to register.
+  - description: Free `settings-search-page` for a Crux subclass to register.
     drop_custom_element_registration:
       class_name: SettingsSearchPageElement

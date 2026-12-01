@@ -14,10 +14,10 @@
 namespace syncer {
 
 DataTypeSet EncryptableUserTypes() {
-  // Brave's sync chain is always in encrypt-everything mode, so subtract from
+  // Crux's sync chain is always in encrypt-everything mode, so subtract from
   // every user type instead of following upstream's EncryptionPolicy. Its
   // kNeverEncrypted rationales are written for a server that reads and writes
-  // the data, which Brave's never does, so a type upstream adds or switches to
+  // the data, which Crux's never does, so a type upstream adds or switches to
   // kNeverEncrypted stays encrypted here by default.
   DataTypeSet encryptable_user_types =
       base::Difference(UserTypes(), CommitOnlyTypes());

@@ -8,14 +8,14 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef BRAVE_BROWSER_UI_WEBUI_HISTORY_EMBEDDINGS_HISTORY_EMBEDDINGS_HANDLER_H_
-#define BRAVE_BROWSER_UI_WEBUI_HISTORY_EMBEDDINGS_HISTORY_EMBEDDINGS_HANDLER_H_
+#ifndef CRUX_BROWSER_UI_WEBUI_HISTORY_EMBEDDINGS_HISTORY_EMBEDDINGS_HANDLER_H_
+#define CRUX_BROWSER_UI_WEBUI_HISTORY_EMBEDDINGS_HISTORY_EMBEDDINGS_HANDLER_H_
 
 #include <memory>
 
 #include "base/memory/weak_ptr.h"
-#include "brave/browser/ui/webui/history_embeddings/history_embeddings.mojom.h"
-#include "brave/components/history_embeddings/core/history_embeddings_search.h"
+#include "crux/browser/ui/webui/history_embeddings/history_embeddings.mojom.h"
+#include "crux/components/history_embeddings/core/history_embeddings_search.h"
 #include "content/public/browser/document_user_data.h"
 #include "mojo/public/cpp/bindings/pending_receiver.h"
 #include "mojo/public/cpp/bindings/pending_remote.h"
@@ -60,7 +60,7 @@ class HistoryEmbeddingsHandler : public history_embeddings::mojom::PageHandler {
   base::WeakPtrFactory<HistoryEmbeddingsHandler> weak_ptr_factory_{this};
 };
 
-// Creates the brave://history document's HistoryEmbeddingsHandler. Owned by
+// Creates the crux://history document's HistoryEmbeddingsHandler. Owned by
 // that document, so the handler goes away with it.
 class HistoryEmbeddingsPageHandlerFactory
     : public content::DocumentUserData<HistoryEmbeddingsPageHandlerFactory>,
@@ -72,7 +72,7 @@ class HistoryEmbeddingsPageHandlerFactory
       const HistoryEmbeddingsPageHandlerFactory&) = delete;
   ~HistoryEmbeddingsPageHandlerFactory() override;
 
-  // Binds `receiver` for `render_frame_host` if it hosts brave://history and
+  // Binds `receiver` for `render_frame_host` if it hosts crux://history and
   // the profile's HistoryEmbeddingsService was built.
   static void BindForFrame(
       content::RenderFrameHost* render_frame_host,
@@ -96,4 +96,4 @@ class HistoryEmbeddingsPageHandlerFactory
 
 }  // namespace history_embeddings
 
-#endif  // BRAVE_BROWSER_UI_WEBUI_HISTORY_EMBEDDINGS_HISTORY_EMBEDDINGS_HANDLER_H_
+#endif  // CRUX_BROWSER_UI_WEBUI_HISTORY_EMBEDDINGS_HISTORY_EMBEDDINGS_HANDLER_H_

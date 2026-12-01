@@ -24,14 +24,14 @@ import re
 import os
 import sys
 import textwrap
-import brave_chromium_utils
+import crux_chromium_utils
 # Look for potential problems in chromium_src overrides.
 
-BRAVE_SRC = os.path.abspath(
+CRUX_SRC = os.path.abspath(
     os.path.dirname(os.path.dirname(os.path.dirname(__file__)))
 )
-BRAVE_CHROMIUM_SRC = os.path.join(BRAVE_SRC, 'chromium_src')
-CHROMIUM_SRC = os.path.abspath(os.path.dirname(BRAVE_SRC))
+CRUX_CHROMIUM_SRC = os.path.join(CRUX_SRC, 'chromium_src')
+CHROMIUM_SRC = os.path.abspath(os.path.dirname(CRUX_SRC))
 
 # Capture group 1: the name of the macro
 # Capture group 2: opening parenthesis if the macro is function-like
@@ -58,7 +58,7 @@ def is_header_guard_define(override_filepath, target):
     Checks if the target define is the header guard for the override file path
     """
     guard_string = (
-        "BRAVE_CHROMIUM_SRC_"
+        "CRUX_CHROMIUM_SRC_"
         + override_filepath.replace('\\', '/')
         .replace('/', '_')
         .replace('-', '_')
@@ -94,9 +94,9 @@ def filter_chromium_src_filepaths(affected_paths, exclude_regexp=None):
     """
     result = []
     for path in affected_paths:
-        # Strip the BRAVE_CHROMIUM_SRC prefix to match against the
+        # Strip the CRUX_CHROMIUM_SRC prefix to match against the
         # list of relative paths to be included and/or excluded
-        relative_path = path.replace(BRAVE_CHROMIUM_SRC, '')[1:]
+        relative_path = path.replace(CRUX_CHROMIUM_SRC, '')[1:]
 
         # Normalize back slashes to forward slashes just in case we're in
         # Windows before trying to match them against a regular expression.
@@ -114,17 +114,17 @@ def filter_chromium_src_filepaths(affected_paths, exclude_regexp=None):
 
 def filter_all_chromium_src_filepaths(exclude_regexp):
     """
-    Return a list of paths pointing to the files in |BRAVE_CHROMIUM_SRC|
+    Return a list of paths pointing to the files in |CRUX_CHROMIUM_SRC|
     after filtering out the exclusions.
     """
     result = []
-    for dir_path, _dirnames, filenames in os.walk(BRAVE_CHROMIUM_SRC):
+    for dir_path, _dirnames, filenames in os.walk(CRUX_CHROMIUM_SRC):
         for filename in filenames:
             full_path = os.path.join(dir_path, filename)
 
-            # Strip the BRAVE_CHROMIUM_SRC prefix to match against the
+            # Strip the CRUX_CHROMIUM_SRC prefix to match against the
             # list of relative paths to be included and/or excluded
-            relative_path = full_path.replace(BRAVE_CHROMIUM_SRC, '')[1:]
+            relative_path = full_path.replace(CRUX_CHROMIUM_SRC, '')[1:]
 
             # Normalize back slashes to forward slashes just in case we're in
             # Windows before trying to match them against a regular expression.
@@ -501,7 +501,7 @@ class ChromiumSrcOverridesChecker:
             )
             if not os.path.isfile(original_filepath):
                 additional_extensions = (
-                    brave_chromium_utils.get_additional_extensions()
+                    crux_chromium_utils.get_additional_extensions()
                 )
                 if any(
                     override_filepath.endswith(ext)
@@ -538,7 +538,7 @@ class ChromiumSrcOverridesChecker:
                     f"No source for override {display_override_filepath}. "
                     + "If this is not a true override, then add the path to "
                     + "the `path_excludes` in "
-                    + "//brave/chromium_src/check_chromium_src_config.json5."
+                    + "//crux/chromium_src/check_chromium_src_config.json5."
                     + "Otherwise, the upstream file is gone and a fix "
                     + "is required."
                 )
@@ -552,14 +552,14 @@ class ChromiumSrcOverridesChecker:
         """
         Validates that the exclusion file path exists.
         """
-        override_path = os.path.join(BRAVE_CHROMIUM_SRC, path)
+        override_path = os.path.join(CRUX_CHROMIUM_SRC, path)
         if not os.path.isfile(override_path):
             self.add_error(
                 "Path listed in "
-                + "//brave/chromium_src/check_chromium_src_config.json5 "
+                + "//crux/chromium_src/check_chromium_src_config.json5 "
                 + f"cannot be found: chromium_src/{path}. If the file was "
                 + "removed then also remove it from the list in "
-                + "//brave/chromium_src/check_chromium_src_config.json5"
+                + "//crux/chromium_src/check_chromium_src_config.json5"
             )
             return False
         return True
@@ -579,7 +579,7 @@ class ChromiumSrcOverridesChecker:
 
     def load_exclusions(self):
         config_path = os.path.join(
-            BRAVE_CHROMIUM_SRC, 'check_chromium_src_config.json5'
+            CRUX_CHROMIUM_SRC, 'check_chromium_src_config.json5'
         )
         if not os.path.isfile(config_path):
             self.add_error(f"Unable to load config file {config_path}.")
@@ -612,7 +612,7 @@ class ChromiumSrcOverridesChecker:
             return self.messages
 
         # Change into the chromium_src directory for convenience.
-        os.chdir(BRAVE_CHROMIUM_SRC)
+        os.chdir(CRUX_CHROMIUM_SRC)
 
         # Build filters
         exclude_regexp = None
@@ -668,7 +668,7 @@ def main():
     )
 
     # Check that the required directories exist.
-    for directory in [BRAVE_SRC, gen_buildir]:
+    for directory in [CRUX_SRC, gen_buildir]:
         if not os.path.isdir(directory):
             print(f"ERROR: {directory} is not a valid directory.")
             return 1

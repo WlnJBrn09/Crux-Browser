@@ -19,7 +19,7 @@ the Linux build and the push (see
 [Maintenance run without a lift](#maintenance-run-without-a-lift)). A run with
 nothing worth rebasing or lifting becomes an autofix run, which only fixes the
 branch's failing CI (see [autofix.md](autofix.md)). A run given a Chromium tag
-instead of a milestone bumps Brave's release channels to it (see
+instead of a milestone bumps Crux's release channels to it (see
 [channel_bump.md](channel_bump.md)).
 
 Every run reads this file; a run of `cr<N>` also reads `autofix.md`, and a
@@ -41,11 +41,11 @@ rerun. `status` says when a run is one. Once asked to publish what the dry run
 made, run `publish` with `--end-dry-run`, rather than starting over; `publish`
 then opens the version issue the dry run's lift didn't.
 
-Commands below run from `src/brave` unless they say otherwise. `..` is `src/`,
+Commands below run from `src/crux` unless they say otherwise. `..` is `src/`,
 the Chromium checkout, where the upstream history lives. Every command starts in
-`src/brave`: CI returns the shell there after each one. Write one that runs from
+`src/crux`: CI returns the shell there after each one. Write one that runs from
 `src/` as `cd .. && <command>`, and run the `tools/cr` scripts (`autolift.py`,
-`brockit`, `plaster`) only from inside `src/brave`: they find the checkout from
+`brockit`, `plaster`) only from inside `src/crux`: they find the checkout from
 the working directory, and fail from `src/`.
 
 Run Python scripts and their tests with `vpython3`, never `python3`: the system
@@ -104,7 +104,7 @@ These apply to every step. The reason is given so that edge cases can be judged.
   base has the cause as it is: an upstream culprit that predates the branch
   range (in the base's Chromium tag:
   `git -C .. merge-base --is-ancestor <culprit> <base's tag>` succeeds), or
-  Brave code no `<base>..HEAD` commit touches. Judge it from the culprit, not
+  Crux code no `<base>..HEAD` commit touches. Judge it from the culprit, not
   from the base's CI, whose state can differ for reasons the run doesn't know. A
   base change that breaks only with this branch's Chromium (its culprit is in
   the branch range), or that clashes with a `cr<N>` commit, is this branch's to
@@ -119,7 +119,7 @@ These apply to every step. The reason is given so that edge cases can be judged.
 ### Decisions without a human
 
 When a fix needs a judgement call that would normally go to a reviewer (several
-viable designs, a behaviour change, new third-party deps, dropping a Brave
+viable designs, a behaviour change, new third-party deps, dropping a Crux
 feature), pick the most conservative option that keeps the build going, commit
 it with `--tagged=WIP`, and explain the concern and the alternatives in the
 commit body and in the report. Then carry on.
@@ -152,15 +152,15 @@ commit body and in the report. Then carry on.
 - `git cr commit` commits everything staged, and `follow-renames` and `git mv`
   stage as they go. Check `git status --short` and `git diff --cached --stat`
   before each commit.
-- A fix without an upstream culprit (a latent Brave bug that only now shows up)
+- A fix without an upstream culprit (a latent Crux bug that only now shows up)
   is committed without `--culprit`; say why in the body. Before concluding there
   is none, widen the search past the bump range: what builds on the previous
   milestone's branch but breaks here has its culprit in the branch range, which
   can predate this bump when a base change unmasks it (the rebase brought in a
-  Brave commit that removed a path the code also relied on). If a branch commit
+  Crux commit that removed a path the code also relied on). If a branch commit
   already cites that culprit, the fix is a `--fixup` to it. Never commit "no
   culprit" from a bump-range search alone.
-- Simple IWYU fixes, adding an include that a Brave file used to get
+- Simple IWYU fixes, adding an include that a Crux file used to get
   transitively, don't need a culprit hunt. Collect them in one commit,
   `git commit -m 'IWYU fixes.'`, with no body, culprit or tags (the subject is
   pinned, so rebases squash repeats). A fix that needs more than the include (a
@@ -168,7 +168,7 @@ commit body and in the report. Then carry on.
   fix.
 - Updates to the upstream test exclusions in `test/filters/` go in a pinned
   commit too: `git commit -m 'Disable failing upstream tests.'` for entries
-  added or retargeted (an upstream test that fails because of what Brave
+  added or retargeted (an upstream test that fails because of what Crux
   changes, one renamed upstream), and
   `git commit -m 'Remove dead upstream tests from filters.'` for entries whose
   tests upstream deleted. No culprit or tags; say why each entry is needed in
@@ -181,7 +181,7 @@ commit body and in the report. Then carry on.
   the group, and the entries above it lose their reason. Nor add one under
   "Tests below this point have not been diagnosed": find its reason first. The
   exception is an entry added or removed because of a browser change in the same
-  commit (a fix that makes a filtered test pass again, a Brave change that makes
+  commit (a fix that makes a filtered test pass again, a Crux change that makes
   an upstream test fail by design): it stays in that change's commit, or its
   fixup, so the two land and revert together.
 - A plastered patch regenerated from its unchanged yaml (`plaster apply <yaml>`
@@ -214,11 +214,11 @@ commit body and in the report. Then carry on.
   yamls and upstream files. CI approves the Edit and Write tools for anything in
   the checkout, so their edits skip the permission review. A command that
   rewrites files goes through that review instead, which can't see that a change
-  only carries a Brave customisation onto new upstream code, and blocks it.
+  only carries a Crux customisation onto new upstream code, and blocks it.
   Tools that write files themselves (`plaster apply`, `brockit`, `git`, the
   `pnpm run` commands) are fine. If the review still denies an action, don't try
   another way to get the same result: stop, and record it in the report.
-- Upstream files (anything in `src/` outside `src/brave`) change only through
+- Upstream files (anything in `src/` outside `src/crux`) change only through
   plaster or a patch. Never run a formatter over them.
 - Before writing or editing the run's first plaster yaml, read `docs/plaster.md`
   and `docs/plaster_dos_and_donts.md` in full yourself, with the Read tool: not
@@ -275,7 +275,7 @@ commit body and in the report. Then carry on.
   json5 plaster, its `RUNTIME_FLAG` in
   `third_party/blink/renderer/platform/runtime_enabled_features_unittest.cc`,
   `WebRuntimeFeatures::Enable<Name>()` and `EnableFeatureFromString("<Name>")`
-  calls (no build step checks those strings) and Brave's disabled origin trials
+  calls (no build step checks those strings) and Crux's disabled origin trials
   (`chromium_src/third_party/blink/common/origin_trials/origin_trials.cc`).
   `git grep -w <Name>` before committing, with the feature's string name, not
   the C++ constant: `-w kEnterpriseReleaseNotes` doesn't match
@@ -283,7 +283,7 @@ commit body and in the report. Then carry on.
 - Pin a Blink runtime feature that has a `base::Feature` (a
   `runtime_enabled_features.json5` entry without `base_feature: "none"`) with
   the json5 plaster's `set_blink_runtime_enabled_feature_state`. It marks the
-  entry `brave_base_feature_overridden`, so the runtime flag follows Brave's
+  entry `crux_base_feature_overridden`, so the runtime flag follows Crux's
   state instead of its `status`. Add the name to
   `base/compile_overridden_features.inc` (the build fails without it), a
   `RUNTIME_FLAG` to `runtime_enabled_features_unittest.cc`, and an entry to
@@ -292,7 +292,7 @@ commit body and in the report. Then carry on.
   with `base_feature: "none"`, which the plaster can't pin, and drop the string
   of a feature the plaster pins.
 
-### Writing Brave code
+### Writing Crux code
 
 - Before writing a fix, read the `docs/best_practices.md` topics it touches
   (`chromium-src-overrides.md` for shadows, `build-system.md` for GN,
@@ -303,15 +303,15 @@ commit body and in the report. Then carry on.
 - Check each fix against Chromium's review rules in
   `../agents/knowledge_base/rules/`, picked by each directory's
   `COMMON_METADATA`, plus `general/` for the language. Its paths never name
-  `brave/`, so match the upstream path a Brave file stands for
+  `crux/`, so match the upstream path a Crux file stands for
   (`chromium_src/<path>` and `rewrite/<path>.yaml` to `<path>`, a patch to its
-  file, `brave/browser/` to `chrome/browser/`). Treat `severity: should_fix`
+  file, `crux/browser/` to `chrome/browser/`). Treat `severity: should_fix`
   rules as review findings.
-- If upstream code builds in Chromium but not in Brave, find the Brave
+- If upstream code builds in Chromium but not in Crux, find the Crux
   discrepancy instead of plastering upstream. The usual leak is
-  `-iquote //brave/chromium_src`: every quoted include of an upstream header
-  resolves to Brave's shadow, so a Brave header can reach upstream translation
-  units several includes deep. For name-lookup errors, look for a Brave nested
+  `-iquote //crux/chromium_src`: every quoted include of an upstream header
+  resolves to Crux's shadow, so a Crux header can reach upstream translation
+  units several includes deep. For name-lookup errors, look for a Crux nested
   namespace that shadows a global one. The build environment is another source
   (see [Build system and environment](#build-system-and-environment)). Confirm a
   suspected mechanism with a small standalone repro compiled with
@@ -320,14 +320,14 @@ commit body and in the report. Then carry on.
   only worked around it: the yaml, its `.patch`, and the upstream file's changes
   (`git -C .. checkout <path>`).
 - Don't add null checks for values that can't be null at the call site, even if
-  existing Brave or upstream code does. Use `CHECK()` for a real invariant.
-- Don't add `DanglingUntriaged` to Brave code. Fix a pointer that can dangle by
+  existing Crux or upstream code does. Use `CHECK()` for a real invariant.
+- Don't add `DanglingUntriaged` to Crux code. Fix a pointer that can dangle by
   `../docs/dangling_ptr_guide.md`: find why it outlives its object and make the
   invariant hold. A `base::WeakPtr` or a handle is no substitute for knowing the
   lifetime: where the pointer being valid is an invariant, it hides the bug.
-- Run `pnpm run format --base=HEAD` before every commit of Brave files: code,
+- Run `pnpm run format --base=HEAD` before every commit of Crux files: code,
   tooling, this document and the tracker alike. It formats only the changed
-  lines of Brave files. Revert what it reformats in lines the base has, but keep
+  lines of Crux files. Revert what it reformats in lines the base has, but keep
   its reflow of lines a branch commit added: the presubmit formats against the
   base and flags them.
 - In a `chromium_src` header that must include something before the upstream
@@ -368,10 +368,10 @@ commit body and in the report. Then carry on.
   overlapped). Before starting one, check that no earlier build is still running
   there: `pgrep -af "siso|autoninja" | grep "$(realpath ..)"`. A build from
   another checkout is harmless.
-- `brave/build/config/siso/brave_siso_config.star` is hardlinked into
+- `crux/build/config/siso/crux_siso_config.star` is hardlinked into
   `src/build/config/siso/`. Editing tools that write atomically break the link,
   and the build then reads a stale copy. After editing it, run
-  `vpython3 build/hardlink_file.py build/config/siso/brave_siso_config.star ../build/config/siso/brave_siso_config.star`
+  `vpython3 build/hardlink_file.py build/config/siso/crux_siso_config.star ../build/config/siso/crux_siso_config.star`
   and check that both paths have the same inode (`stat -c '%i %n'`).
 
 ## Tooling
@@ -451,7 +451,7 @@ vpython3 tools/cr/autolift/autolift.py publish 159 --no-rebase
 
 # Where the run is, and the step to carry on with; record a step as it ends.
 vpython3 tools/cr/autolift/autolift.py status
-vpython3 tools/cr/autolift/autolift.py step 3 --done '`brave:all` builds; 4 fixes'
+vpython3 tools/cr/autolift/autolift.py step 3 --done '`crux:all` builds; 4 fixes'
 
 # Channel bump: branch the channels off for the tag (step 1); `publish`,
 # `autofix`, `ci-failures` and `status` take the tag too. On a lower
@@ -460,7 +460,7 @@ vpython3 tools/cr/autolift/autolift.py prepare 157.0.8103.38
 vpython3 .autolift/tooling/cr/autolift/autolift.py channel-picks
 ```
 
-The run keeps its logs and its report in `.autolift/cr<N>/` in `src/brave`
+The run keeps its logs and its report in `.autolift/cr<N>/` in `src/crux`
 (git-ignored): inside the workspace, and outside `out/`, so that a clean rebuild
 (`rm -fr ../out`) doesn't wipe them. `prepare` and `lift` write there
 themselves; send build logs there too. Other scratch files (message drafts,
@@ -497,7 +497,7 @@ only takes effect once merged there.
 
 Once a step is done, record it with
 `vpython3 tools/cr/autolift/autolift.py step <n> --done '<outcome>'`, the
-outcome in a line or two (for step 3: "`brave:all` builds; 4 fixes"), or
+outcome in a line or two (for step 3: "`crux:all` builds; 4 fixes"), or
 `--skipped '<why>'`. It writes the `## Step <n> done: <title>` heading `status`
 reads; don't write those headings by hand.
 
@@ -545,7 +545,7 @@ lacks), stop and report it rather than passing `--force`.
 Brockit only regenerates a conflicted patch from its plaster when the Chromium
 checkout is on the version rebased so far. Before a `brockit rebase` you start
 by hand, check the committed version, `git -C .. show HEAD:chrome/VERSION`, not
-the working copy, which Brave's patches rewrite with Brave's own version.
+the working copy, which Crux's patches rewrite with Crux's own version.
 
 For a new milestone, with no `origin/cr<N>` yet, it creates `cr<N>` from the
 base (for 159: from `origin/cr158`), sets the same upstream, and skips the
@@ -624,7 +624,7 @@ brockit rebase --continue
 Mid-rebase, Brockit and the todo's `exec` lines run the base's `tools/cr`. If
 `--continue` crashes in code the branch changed (cr160: "Cannot parse TODO
 line"), extract the pre-rebase tip's `tools/cr` (`origin/cr<N>`'s lacks synced
-tooling) to `$TMPDIR/tc/src/brave/`, symlink `EXTRA_DEPS`, `vendor`,
+tooling) to `$TMPDIR/tc/src/crux/`, symlink `EXTRA_DEPS`, `vendor`,
 `third_party` and `src/third_party` beside it, point the `exec` lines at it and
 continue with its `brockit.py`.
 
@@ -669,7 +669,7 @@ rule. Recipes for what it leaves:
   keep the newer of the two `PinsListTimestamp` values with its "Last updated"
   comment, so pins never move back in time. Resolve the rest on the merits.
 - **Raw patches** (no yaml) that the base changed beyond their context: merge
-  Brave's lines by hand. Brockit lists the raw patches it took the commit's
+  Crux's lines by hand. Brockit lists the raw patches it took the commit's
   version of at the end of the rebase. Raw patches should be rare. A patch can
   look raw only at that point in history, because a later commit on the branch
   adds its yaml: after the rebase, check whether the branch tip has a yaml for
@@ -749,9 +749,9 @@ Then fix:
 
 - **Files that cannot be patched anymore: renamed or moved.** Run
   `git cr follow-renames <full culprit hash>`. It moves patches, yamls and
-  `chromium_src` files (per-branding copies in Brave-only subdirectories
+  `chromium_src` files (per-branding copies in Crux-only subdirectories
   included), and updates C++ includes, GN labels and Java class names (ProGuard
-  flags included), and moves Brave's Java subclasses of a class that changed
+  flags included), and moves Crux's Java subclasses of a class that changed
   package along with it, but not namespaces or GN target labels that changed
   with the move. Grep for the old package, path and symbol names in Java, C++,
   GN, DEPS, `test/filters` and `app/feature_defaults_unittest.cc`, and fix what
@@ -761,32 +761,32 @@ Then fix:
   must stay inside `getHtml()`'s template literal.
 - **Files that cannot be patched anymore: deleted.** Find where the code went.
   When a class is folded into its base (cr158: `TabContainerImpl` into
-  `TabContainer`), the Brave subclass rebases onto the new class. Every method
+  `TabContainer`), the Crux subclass rebases onto the new class. Every method
   the subclass overrides that is no longer virtual needs `make_virtual`, plus
-  `add_friend` for the subclass. A `#define Old Brave` that swapped in the
+  `add_friend` for the subclass. A `#define Old Crux` that swapped in the
   subclass now matches nothing, and the build gives no error. Replace it with a
   plaster on the factory (`std::make_unique<TabContainer>(` →
-  `std::make_unique<BraveTabContainer>(`). Delete the old patches and yamls.
+  `std::make_unique<CruxTabContainer>(`). Delete the old patches and yamls.
 - **Plaster failed to fix patches.** Read what the substitution targets and what
   the culprit did to it. In order of likelihood:
   - the target moved: move the yaml. A feature gone from its file may only have
     moved to another (cr160: `kGlicTextSelectionContextMenu` to
     `provider_features.cc`): `git -C .. grep -n 'BASE_FEATURE(<name>' <new tag>`
     before treating it as gone;
-  - upstream did the same thing: delete the yaml and its patch; when what Brave
+  - upstream did the same thing: delete the yaml and its patch; when what Crux
     carried was a backport of that upstream CL, revert the whole backport (see
     [Backports that landed upstream](#backports-that-landed-upstream));
   - the feature is gone: drop that substitution and every other mention of its
     name (see [Editing upstream code](#editing-upstream-code));
   - the code changed shape: rewrite the substitution.
 - **Manually resolve conflicts for.** Open the upstream file in `src/`.
-  - _Minor_ (context drift, the Brave hook still has a home): resolve the
+  - _Minor_ (context drift, the Crux hook still has a home): resolve the
     markers and stop. `--continue` refreshes the patch, so don't regenerate or
     commit it.
   - _Non-trivial_ (the code the hook targeted is gone or moved): resolve it,
     rebuild the customisation on the new code, regenerate or delete the patch
     with `pnpm run update_patches <path>`, and commit with the culprit. Read the
-    whole culprit, not just the conflicting hunk: it can change more that Brave
+    whole culprit, not just the conflicting hunk: it can change more that Crux
     relies on elsewhere.
   - Either way the patch is raw, with no `rewrite/<path>.yaml`, and conflicts
     again at the next bump. Once the lift is done, convert each one the
@@ -816,12 +816,12 @@ After `--continue` (or the first `lift`, when nothing needed action):
 - "❌ GNRT rerun. Please investigate it." Brockit prints no error: rerun
   `vpython3 ./tools/crates/run_gnrt.py vendor` (then `gen`) from `src/` into a
   log in `.autolift/cr<N>/`. A `[patch.crates-io]` entry in
-  `brave/third_party/rust/chromium_crates_io/Cargo.toml` whose upstream
+  `crux/third_party/rust/chromium_crates_io/Cargo.toml` whose upstream
   `vendor/` copy is gone ("does not contain packages matching") means upstream
-  rolled a crate Brave's crates still need at the old version: drop the patch
-  entry so `gnrt vendor` fetches the crate into Brave's own `vendor/`, let
-  `gnrt gen` write `brave/third_party/rust/<crate>/<epoch>/BUILD.gn`, and point
-  Brave GN deps at the `//brave/third_party/rust/...` target. A Brave-owned copy
+  rolled a crate Crux's crates still need at the old version: drop the patch
+  entry so `gnrt vendor` fetches the crate into Crux's own `vendor/`, let
+  `gnrt gen` write `crux/third_party/rust/<crate>/<epoch>/BUILD.gn`, and point
+  Crux GN deps at the `//crux/third_party/rust/...` target. A Crux-owned copy
   is a `--tagged=WIP` decision. Once `vendor` and `gen` run clean with no diff,
   the lift is done (no `gnrt` commit). A `vendor` stopped by a base cause still
   updates `Cargo.lock`: commit it with the roll's culprit.
@@ -864,7 +864,7 @@ message stays as it is: its `[cr<N+1>]` prefix and its culprit, the main commit,
 are fine on `cr<N>`, so don't reword them. On a conflict, it stops: resolve it,
 `git add` the files, and run `git cherry-pick --continue`. The newer branch's
 fix may rely on code `cr<N>` doesn't have (other upstream changes, or other
-Brave commits): keep only what this bump needs while resolving, and say in the
+Crux commits): keep only what this bump needs while resolving, and say in the
 report what was left out. A fix spread over several commits is picked one commit
 at a time, in order.
 
@@ -877,7 +877,7 @@ culprit.
 ### 3. Linux build
 
 ```sh
-pnpm run build --target=brave:all \
+pnpm run build --target=crux:all \
     --gn=enable_updater:true --gn=use_prebuilt_omaha4:false \
     > .autolift/cr<N>/build-linux.log 2>&1
 ```
@@ -900,16 +900,16 @@ and later errors often only follow from it. Loop:
    Independent groups can be researched in parallel, by subagents that only
    research. Edits and commits stay in the main agent so they don't race.
 4. Commit each fix with its culprit, re-run `pnpm run format --base=HEAD` on
-   Brave files, and rebuild. For a changed upstream signature, `git grep` every
-   Brave caller first and fix them together: the build stops at the first
+   Crux files, and rebuild. For a changed upstream signature, `git grep` every
+   Crux caller first and fix them together: the build stops at the first
    object, so each missed caller costs a round.
 
 To check one fix quickly, build just the targets it touches with the same
-command and flags, e.g. `--target=brave_unit_tests`,
+command and flags, e.g. `--target=crux_unit_tests`,
 `--target=chrome/browser/resources/settings:lint_ts` or
 `--target=chrome/test/data/webui/tab_search:build_ts`. Several targets go in one
 comma-separated `--target=unit_tests,browser_tests`: a repeated `--target` keeps
-only the last. A full `brave:all` build is still what closes the step.
+only the last. A full `crux:all` build is still what closes the step.
 
 A green build doesn't show a `chromium_src` `#define` whose target upstream
 removed: it just matches nothing. Once the build is green, run
@@ -929,34 +929,34 @@ vpython3 tools/recipes/runtest.py --build-dir ../out/Component \
     <binary> --no-sandbox --gtest_filter='<Suite>.*'
 ```
 
-It runs the suite as upstream's bots and Brave's CI do, so a test that fails on
+It runs the suite as upstream's bots and Crux's CI do, so a test that fails on
 CI fails here too. `--no-sandbox` is for hosts that restrict unprivileged user
 namespaces (Ubuntu 23.10+). It applies the filters `pnpm run test` does
 (`test/filters/` and `generated/`, by suite, OS, CPU and sanitizer) along with
 upstream's for the suite: a filtered test doesn't run. Pass `--no-test-filters`
 before the binary to run it anyway (after it, the flag goes to the binary).
 
-The binary is a name relative to `--build-dir` (`brave_unit_tests`,
-`brave_browser_tests`, `brave_cert_pinning_tests`, upstream `unit_tests`; tests
-of `brave/components/` are in `brave_components_unittests`). Check that the
+The binary is a name relative to `--build-dir` (`crux_unit_tests`,
+`crux_browser_tests`, `crux_cert_pinning_tests`, upstream `unit_tests`; tests
+of `crux/components/` are in `crux_components_unittests`). Check that the
 filter matched something: "Tests took 0 seconds" or `[0/0]` means it didn't
 (fixture names are case-sensitive: `SpeedReaderBrowserTest`, not
 `SpeedreaderBrowserTest`).
 
 Finding coverage:
 
-- Search Brave test files for the class or function a fix touches, a fix that
-  deletes a plaster or shadow included: a Brave test may assert the behaviour it
+- Search Crux test files for the class or function a fix touches, a fix that
+  deletes a plaster or shadow included: a Crux test may assert the behaviour it
   dropped. Feature default pins are covered by `FeatureDefaultsTest.*` in
-  `brave_unit_tests`.
-- Brave tests of overridden upstream code live at the matching
+  `crux_unit_tests`.
+- Crux tests of overridden upstream code live at the matching
   `chromium_src/.../*_unittest.cc` path and are listed in `test/BUILD.gn`'s
-  `brave_unit_tests` sources. A `chromium_src` shadow of an upstream unittest
+  `crux_unit_tests` sources. A `chromium_src` shadow of an upstream unittest
   can include it and reuse its fixtures and helpers.
-- A Brave suite added to an upstream WebUI mocha file through a `chromium_src`
-  shadow (`chrome/test/data/webui/settings/*_test.ts`) runs from a Brave browser
+- A Crux suite added to an upstream WebUI mocha file through a `chromium_src`
+  shadow (`chrome/test/data/webui/settings/*_test.ts`) runs from a Crux browser
   test calling `RunTest("<file>.js", "runMochaSuite('<suite>')")`
-  (`browser/ui/webui/settings/brave_settings_toggle_browsertest.cc`), not from
+  (`browser/ui/webui/settings/crux_settings_toggle_browsertest.cc`), not from
   upstream's fixture: `--gtest_filter` on that one matches nothing.
 - A new test must fail without the fix. Assert behaviour, not a value you just
   set; a test that fails with the fix may be showing the fix is wrong. For a
@@ -973,10 +973,10 @@ Finding coverage:
 
 Known environment-only failures, not lift regressions:
 
-- `BraveFontWhitelistTest.*` fails on Linux distros that `GetLinuxDistro()`
+- `CruxFontWhitelistTest.*` fails on Linux distros that `GetLinuxDistro()`
   doesn't recognise (e.g. Ubuntu 26.04).
 - Tests that pass on retry are flaky; report them, don't fix.
-- An upstream test that checks behaviour Brave disables may already be in
+- An upstream test that checks behaviour Crux disables may already be in
   `test/filters/*.filter`. Check before investigating.
 
 ### 5. Lit mangler snapshot
@@ -1010,7 +1010,7 @@ gclient's `target_os` for every sync, so build it without syncing again.
 
 ```sh
 pnpm run build Static --target_os=android --target_arch=x64 \
-    --target=brave:all --gn=android_static_analysis:on \
+    --target=crux:all --gn=android_static_analysis:on \
     > .autolift/cr<N>/build-android.log 2>&1
 ```
 
@@ -1021,9 +1021,9 @@ checks as blocking build steps, so their findings fail this build; by default
 `../out/android_Static`. The build starts with `gn gen --check`, which catches
 deps that a Linux-only `gn check` missed; when a lift changes GN deps, expect
 Android to need its own. A "GN build args with no effect" line in
-`build-summary` names an arg Brave sets that upstream removed; the build stays
+`build-summary` names an arg Crux sets that upstream removed; the build stays
 green without it, so treat it as a failure. Like the Linux build, it stops at
-the first failure. After changing `brave/DEPS`, run `pnpm run sync`, which also
+the first failure. After changing `crux/DEPS`, run `pnpm run sync`, which also
 checks that the new deps sync. All Android fixes get `--tagged=Android`.
 
 For tests, run only the Android tests for code touched by Android fixes, with
@@ -1035,8 +1035,8 @@ vpython3 tools/recipes/runtest.py --build-dir ../out/android_Static \
     > .autolift/cr<N>/test-android.log 2>&1
 ```
 
-The suite is named as its `bin/run_<suite>`: `brave_junit_tests` (Robolectric,
-on the host, under a minute) or `brave_java_unit_tests` (instrumentation tests,
+The suite is named as its `bin/run_<suite>`: `crux_junit_tests` (Robolectric,
+on the host, under a minute) or `crux_java_unit_tests` (instrumentation tests,
 such as `BytecodeTest`). Instrumentation tests run on an x64 emulator that the
 test runner installs and starts itself; the first run downloads several GB.
 Check that the filter matched something, as for Linux tests. If the harness
@@ -1075,7 +1075,7 @@ accepts any line with `std::`, so name the type in the comment above the
 upstream include. For a `chromium_src` override of a generated file, it asks for
 `check_chromium_src.py`: run it as
 `PYTHONPATH=$PWD/script vpython3 tools/chromium_src/check_chromium_src.py Component`
-(without the path it fails on `brave_chromium_utils`), into a log. List each
+(without the path it fails on `crux_chromium_utils`), into a log. List each
 warning left alone, and why, in the report.
 
 Then run the build scripts' checks (`tsc`, `eslint` and `jest` over `build/`),
@@ -1147,7 +1147,7 @@ tag, for a new tracker) to the new tag (`158.0.8127.2..159.0.8131.1` for a first
 lift, `159.0.8135.1..159.0.8136.1` for a later bump). Write its dump to
 `.autolift/cr<N>/codehealth_<new tag>`, not the temp dir, so a resumed run can
 reuse it. It writes or updates `tools/cr/codehealth/M<N>.md` with what fails
-silently: overrides that stopped applying, re-enabled features, Brave copies
+silently: overrides that stopped applying, re-enabled features, Crux copies
 that missed upstream fixes. Follow its own instructions (subagents, static
 verification only), and commit what changed under `tools/cr/codehealth/` as
 `Version CodeHealth tracker`.
@@ -1195,7 +1195,7 @@ cherry-pick touches what it describes. Each item also has its state (`open`,
 that changed a file the item names, when it doesn't. For each item of notice:
 
 - Check that it applies to `cr<N>`: the cherry-pick may carry only part of the
-  main commit, and the Brave code the item names may differ on `cr<N>`.
+  main commit, and the Crux code the item names may differ on `cr<N>`.
 - If the newer branch has fixed it, pick the fix:
   `autolift.py pick-fix <fix commit>`, without a culprit, as the fix answers the
   item rather than citing one (or with the cherry-pick's hash, when `next-fixes`
@@ -1271,7 +1271,7 @@ only checks that the rebase onto the base broke nothing, with the Linux build
 alone. After step 1:
 
 1. Skip step 2: `autolift.py step 2 --skipped 'no lift'`.
-2. Sync the Chromium checkout and Brave's patches to the rebased branch, in the
+2. Sync the Chromium checkout and Crux's patches to the rebased branch, in the
    background. If `prepare` said the base moved, the rebase ran with
    `--discard-regen-changes` and dropped the regen commits, so regenerate them;
    `brockit regen` runs `pnpm run init` itself, so there is nothing else to
@@ -1322,7 +1322,7 @@ you what upstream intended.
 
 ### Backports that landed upstream
 
-Brave's master often carries upstream Chromium CLs ahead of their release,
+Crux's master often carries upstream Chromium CLs ahead of their release,
 cherry-picked as patches or plasters. Once the Chromium version a branch is on
 has the CL itself, the backport conflicts: in a `brockit rebase`, when the cr
 branch's tag already contains the CL the base backported, or in a lift, when the
@@ -1331,7 +1331,7 @@ number of matches" because the source already reads as the replacement, or a
 patch whose hunks upstream already has.
 
 - Find the backport: `git log -S'<the changed text>' -- patches rewrite` in
-  `src/brave`, then its body or PR (cr159: "Backports https://crrev.com/c/…").
+  `src/crux`, then its body or PR (cr159: "Backports https://crrev.com/c/…").
   Find the upstream commit that landed it in the range:
   `git log --grep='c/chromium/src/+/<CL number>' <old tag>..<new tag>` in
   `src/`.
@@ -1357,7 +1357,7 @@ patch whose hunks upstream already has.
   `browser_actuator::transport`): update the qualified name, the include, the GN
   dep and the `DEPS` include rule.
 - **Enum renames** (`WindowOpenDisposition::CURRENT_TAB` → `kCurrentTab`, no
-  aliases): one mechanical rename across Brave in a single commit. Map every
+  aliases): one mechanical rename across Crux in a single commit. Map every
   value, update comments that name the old values, then format. Check Java and
   TS separately (mojom Java bindings kept the old names). Code the base gains
   later still uses the old names: fix it as a `--fixup` to the rename commit.
@@ -1366,45 +1366,45 @@ patch whose hunks upstream already has.
 
 - **A notification split out of a catch-all observer callback** (cr160: tab
   audio moved from `TabStripModelObserver::OnTabChangedAt()` to
-  `OnTabAudioChanged()`): no build error, but Brave observers that reacted to it
-  in the old callback go stale. Grep every Brave override of the old callback
+  `OnTabAudioChanged()`): no build error, but Crux observers that reacted to it
+  in the old callback go stale. Grep every Crux override of the old callback
   for what reads the moved state, and override the new one in each.
-- **A new non-virtual entry point beside a virtual Brave overrides** (cr160:
+- **A new non-virtual entry point beside a virtual Crux overrides** (cr160:
   `TabStripCollection::RemoveTab()`, a static `PaintSeparators()` overload):
-  Brave's override silently stops running. Find what callers use instead, make
+  Crux's override silently stops running. Find what callers use instead, make
   it virtual and override it too (`make_virtual` matches static overloads: use a
   regex).
-- **Brave overrides of a changed signature.** When a Brave `#define` declares an
+- **Crux overrides of a changed signature.** When a Crux `#define` declares an
   `_Unused` duplicate of an upstream method (`UpdateKeyPinsList`), update both
   declarations. If the new signature has a reply callback, run it, or callers
   waiting on the reply hang.
 - **Classes replaced by free functions** (`SessionCrashedBubble` →
-  `ShowSessionCrashedBubbleIfNotOffTheRecordProfile()`): a Brave `#define` on
-  the old method name compiles nothing and silently drops Brave's hook (here,
+  `ShowSessionCrashedBubbleIfNotOffTheRecordProfile()`): a Crux `#define` on
+  the old method name compiles nothing and silently drops Crux's hook (here,
   the crash report permission dialog). Re-route with a plaster at the call site,
-  and declare the Brave wrapper in the `chromium_src` header.
-- **Upstream deletes machinery a Brave feature relies on**, as the last user of
+  and declare the Crux wrapper in the `chromium_src` header.
+- **Upstream deletes machinery a Crux feature relies on**, as the last user of
   a generic hook goes (cr159: `PermissionRequestDescription::requesting_origin`,
-  which Brave Wallet keys account permissions on). Read why Brave used it before
-  dropping the call. Restore only what Brave calls, as a defaulted virtual on
+  which Crux Wallet keys account permissions on). Read why Crux used it before
+  dropping the call. Restore only what Crux calls, as a defaulted virtual on
   the interface so the other delegates need nothing, implemented by the one
-  class Brave reaches, and run the feature's browser tests. It is a
+  class Crux reaches, and run the feature's browser tests. It is a
   `--tagged=WIP` decision.
 - **Windows-only undefined symbols from a type rename** (cr160:
-  `#define TestingProfile BraveTestingProfile` in a test shadow, then upstream
+  `#define TestingProfile CruxTestingProfile` in a test shadow, then upstream
   calling `TestingProfileManager::CreateGuestProfile()`): the `#define` rewrites
   return types in headers the upstream file includes, and only MSVC mangling
   includes them, so Linux links. Replace the `#define` with a plaster on the one
-  site that needs the Brave type.
-- **Brave appends to an upstream enum after `kMaxValue`** (`DownloadCommands`):
-  when upstream adds a value, renumber Brave's values past it and update the
-  `static_assert`. Check first that Brave's values aren't persisted or recorded
+  site that needs the Crux type.
+- **Crux appends to an upstream enum after `kMaxValue`** (`DownloadCommands`):
+  when upstream adds a value, renumber Crux's values past it and update the
+  `static_assert`. Check first that Crux's values aren't persisted or recorded
   in histograms.
 
 ### Lost transitive includes
 
-Upstream forward-declares something (`base::OneShotTimer`, `GURL`) and a Brave
-file that relied on the old include chain breaks. Add the include to the Brave
+Upstream forward-declares something (`base::OneShotTimer`, `GURL`) and a Crux
+file that relied on the old include chain breaks. Add the include to the Crux
 file; don't plaster upstream. When adding the include is the whole fix, commit
 it with the run's other such fixes as `git commit -m 'IWYU fixes.'` (see
 [Commits](#commits)), without naming a culprit. When the fix needs more, or the
@@ -1423,13 +1423,13 @@ headers that lost the include
   `import("//out/Component/args_generated.gni")` plus `use_remoteexec = false`
   (remote builds assert on a dir outside `src/`), and run
   `buildtools/linux64/gn gen $TMPDIR/<dir> --check --error-limit=5000` from
-  `src/`. Android needs `PYTHONPATH=$(realpath brave/script)` in front.
+  `src/`. Android needs `PYTHONPATH=$(realpath crux/script)` in front.
 - **Scripts moved into `.pyz` archives**: the `create_pyz.py` plaster bundles
   their Python overrides, which `inline_chromium_src_override()` reads from the
-  archive. An override that fails remotely on another `brave/chromium_src` path
+  archive. An override that fails remotely on another `crux/chromium_src` path
   read from disk can't assume it is on the worker.
 - **Lost public include paths** (`gn check`: "Can't include this header from
-  here" in a Brave target whose deps didn't change): a public chain to the
+  here" in a Crux target whose deps didn't change): a public chain to the
   header's target was cut. Find the commit that dropped it with
   `git -C .. log <branch range> -G'<header target>' -- '*BUILD.gn' '*.gni'`,
   then confirm the target reached the edited target publicly with a read-only
@@ -1439,40 +1439,40 @@ headers that lost the include
   dependencies", or "Can't include this header from here" through a
   `check_includes_strict` target's `public_deps`; cr159:
   `build/strict_deps_failures.gni` lost its `//*` exception). Exempt the
-  includer directory in `build/strict_deps_failures_brave.gni` rather than
-  fixing Brave's targets during the lift.
-- **Undefined Brave symbols in an upstream test binary's link** (cr160:
-  `ScopedStableFarblingTokensForTesting` from `chrome_test_suite.o`): Brave's
+  includer directory in `build/strict_deps_failures_crux.gni` rather than
+  fixing Crux's targets during the lift.
+- **Undefined Crux symbols in an upstream test binary's link** (cr160:
+  `ScopedStableFarblingTokensForTesting` from `chrome_test_suite.o`): Crux's
   test deps reach binaries through `//chrome/test:test_support`
   (`chromium_src/chrome/test/sources.gni`), which the Bedrock campaign keeps
-  removing. Make the target that compiles the Brave code (here
+  removing. Make the target that compiles the Crux code (here
   `//chrome/test/base:chrome_test_suite`) depend on it with
   `add_literal_to_list`.
 - **Target turned into a `group`** ("Assignment had no effect" on `sources` at
   `gn gen`; cr159: `//chrome/test:test_support`): move the injected sources to a
-  Brave target, or reuse one that already builds them, and add it to the group's
+  Crux target, or reuse one that already builds them, and add it to the group's
   `public_deps` with plaster `add_literal_to_list`.
-- **Brave-only environment leaks**: an upstream action that works in Chromium
-  but fails in Brave can be Brave's `pnpm run build` environment
+- **Crux-only environment leaks**: an upstream action that works in Chromium
+  but fails in Crux can be Crux's `pnpm run build` environment
   (`build/commands/lib/config.ts` putting a directory on `PYTHONPATH` whose
   modules shadow an upstream package's). Confirm by running the action's import
   with and without the variable. Fix at the source: drop the entry and make its
   last user add the path itself.
 - **"Dependency not allowed" from new `base_module_java__*` subtargets**
-  (cr160): add them to `brave_third_party_android_deps_visibility`.
+  (cr160): add them to `crux_third_party_android_deps_visibility`.
 - **"Unexpected failure during lint analysis"** (cr160): fix the finding lint
   printed before it (`AnnotateVersionCheck`: `@ChecksSdkIntAtLeast`).
-- **Upstream drops a library Brave uses** (Android-tools jars in the
-  `android_deps` CIPD bundle): Brave's `DEPS` can declare per-library CIPD
+- **Upstream drops a library Crux uses** (Android-tools jars in the
+  `android_deps` CIPD bundle): Crux's `DEPS` can declare per-library CIPD
   packages (`"dep_type": "cipd"`, `"condition": "checkout_android"`), fetched
   into a git-ignored directory. Look for them with
   `cipd ls chromium/third_party/android_deps/libs` and
   `cipd describe <package> -version latest`. Check the package layout with
   `cipd export` into a scratch directory. A new dependency source is a
   `--tagged=WIP` decision.
-- **Stale Brave workarounds**: when an upstream change fixes what a Brave
+- **Stale Crux workarounds**: when an upstream change fixes what a Crux
   workaround worked around, the workaround can become the bug (a `dex.py`
-  plaster keeping a prebuilt out of intermediate dexing). Look for a Brave
+  plaster keeping a prebuilt out of intermediate dexing). Look for a Crux
   plaster or patch on the failing tool before suspecting upstream. Reproduce by
   replaying the action's exact command (from the `rule ... command =` line in
   the out dir's `.ninja` files), with its outputs redirected to a scratch
@@ -1488,7 +1488,7 @@ headers that lost the include
 - **Hand-written browser proxies replaced by generated ones**
   (`CustomizeChromeApiProxy` → `browserProxyFactory` from `*.mojom-webui.js`):
   update overrides and the JS strings inside browser tests, which no build step
-  checks. The generated handler includes Brave's mojom additions, so a Brave
+  checks. The generated handler includes Crux's mojom additions, so a Crux
   proxy override that only forwarded them can go; upstream's test proxies then
   need stubs for those methods.
 - **Elements migrated from Polymer to Lit**: a
@@ -1501,7 +1501,7 @@ headers that lost the include
   `getHtml`; with neither a Polymer nor a `lit_overriding.js` import, it emits a
   native one, so delete an override left only re-exporting upstream (cr159:
   `settings_section.ts`). Port its styles to `injectStyle` from
-  `//resources/brave/lit_overriding.js`, and keep importing the elements the
+  `//resources/crux/lit_overriding.js`, and keep importing the elements the
   template uses, or `lint_ts` reports `web-component-missing-deps`. A
   `RegisterPolymerComponentReplacement` subclass no longer applies either: add
   the methods the mangled template binds to the upstream class's prototype from
@@ -1510,19 +1510,19 @@ headers that lost the include
   `RegisterPolymerComponentToIgnore`, a no-op for Lit.
 - **Templates restructured into nested `${...}` templates**: a mangler can't
   move elements between templates. Remove upstream's element where it is
-  (`mangleAll` with a predicate on the nested template) and insert Brave's own
+  (`mangleAll` with a predicate on the nested template) and insert Crux's own
   where it wants it.
 - **Deleted `chromium_src` TS overrides and lit_manglers leave stale build
   output**: the preprocessed file in `gen/` keeps the override or the mangled
   template (as when moving a mangler aside to check that a test fails without
   it), and `html_to_wrapper`'s template detection reads it. `touch` the upstream
   file (an mtime change only) so the step reruns.
-- **New lint rules** (`@webui-eslint/lit-element-expressions`): fix every Brave
+- **New lint rules** (`@webui-eslint/lit-element-expressions`): fix every Crux
   template, including strings that lit_manglers inject into upstream templates.
   Boolean attributes set by a mangler use `''`, not `'true'`.
   `@webui-eslint/no-re-exports` (cr159) rejects named re-exports outside barrel
   files: an override re-exports upstream with `export *` (its own exports still
-  win), and Brave code imports from the original module.
+  win), and Crux code imports from the original module.
 
 ### Android bytecode redirects
 
@@ -1530,12 +1530,12 @@ headers that lost the include
 When upstream adds a method of the same name (an instance overload), the
 redirect rewrites its calls too, and the `__tracerefs` step fails with "DEX
 contains references to non-existent symbols". Check whether upstream now does
-what the Brave redirect added; if so remove the redirect, its target class, its
+what the Crux redirect added; if so remove the redirect, its target class, its
 `BytecodeTest` check and its `apk_for_test.flags` keep rule.
 
-When upstream changes the constructor of a class Brave's bytecode adapters
+When upstream changes the constructor of a class Crux's bytecode adapters
 replace with a subclass (`super(` "cannot be applied to given types" in a
-`Brave*.java`), change the subclass's signature to match, and the class pair's
+`Crux*.java`), change the subclass's signature to match, and the class pair's
 `constructorsMatch` list in `android/javatests/.../BytecodeTest.java`: no build
 step checks it.
 
@@ -1589,7 +1589,7 @@ or it is lost to the next run.
   Brockit, Plaster, `git cr` or another tool, file it under Tooling TODOs (see
   [Tooling](#tooling)).
 - **Misses.** Problems in a range a run already lifted that surfaced later,
-  through a later rebase, CI or a bug report. Look in `src/brave` history for
+  through a later rebase, CI or a bug report. Look in `src/crux` history for
   fixes whose "Chromium changes:" link names an upstream commit from an
   already-lifted range, and add what would have caught each one.
 
@@ -1600,7 +1600,7 @@ or it is lost to the next run.
   doesn't need crowds out what it does. Leave out what an agent works out by
   itself from the error, the code or the culprit: general C++, GN or language
   rules, how to apply a single upstream API change, and steps already covered by
-  a rule here. Keep what it got wrong, what is specific to Brave's setup, and
+  a rule here. Keep what it got wrong, what is specific to Crux's setup, and
   what no error points at.
 - Put a rule under the ground rule or procedure step it belongs to, and a fix
   under the [Fix patterns](#fix-patterns) heading for its mechanism. Write one

@@ -3,32 +3,32 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/dynamic/ntp_dynamic_new_tab_takeover_ad_event_handler.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/dynamic/ntp_dynamic_new_tab_takeover_ad_event_handler.h"
 
 #include <utility>
 
 #include "base/functional/callback_helpers.h"
 #include "base/notreached.h"
-#include "brave/components/brave_ads/core/browser/service/ads_service.h"
-#include "brave/components/brave_ads/core/mojom/brave_ads.mojom.h"
+#include "crux/components/crux_ads/core/browser/service/ads_service.h"
+#include "crux/components/crux_ads/core/mojom/crux_ads.mojom.h"
 
 namespace ntp_background_images {
 
 namespace {
 
 bool ShouldReportNewTabPageAdEvent(
-    brave_ads::mojom::NewTabPageAdEventType mojom_ad_event_type) {
+    crux_ads::mojom::NewTabPageAdEventType mojom_ad_event_type) {
   switch (mojom_ad_event_type) {
-    case brave_ads::mojom::NewTabPageAdEventType::kClicked:
-    case brave_ads::mojom::NewTabPageAdEventType::kInteraction:
-    case brave_ads::mojom::NewTabPageAdEventType::kMediaPlay:
-    case brave_ads::mojom::NewTabPageAdEventType::kMedia25:
-    case brave_ads::mojom::NewTabPageAdEventType::kMedia100: {
+    case crux_ads::mojom::NewTabPageAdEventType::kClicked:
+    case crux_ads::mojom::NewTabPageAdEventType::kInteraction:
+    case crux_ads::mojom::NewTabPageAdEventType::kMediaPlay:
+    case crux_ads::mojom::NewTabPageAdEventType::kMedia25:
+    case crux_ads::mojom::NewTabPageAdEventType::kMedia100: {
       return true;
     }
 
-    case brave_ads::mojom::NewTabPageAdEventType::kServedImpression:
-    case brave_ads::mojom::NewTabPageAdEventType::kViewedImpression: {
+    case crux_ads::mojom::NewTabPageAdEventType::kServedImpression:
+    case crux_ads::mojom::NewTabPageAdEventType::kViewedImpression: {
       // Handled in `view_counter_service`.
       return false;
     }
@@ -41,7 +41,7 @@ bool ShouldReportNewTabPageAdEvent(
 }  // namespace
 
 NTPDynamicNewTabTakeoverAdEventHandler::NTPDynamicNewTabTakeoverAdEventHandler(
-    brave_ads::AdsService* ads_service)
+    crux_ads::AdsService* ads_service)
     : ads_service_(ads_service) {}
 
 NTPDynamicNewTabTakeoverAdEventHandler::
@@ -57,8 +57,8 @@ void NTPDynamicNewTabTakeoverAdEventHandler::Bind(
 void NTPDynamicNewTabTakeoverAdEventHandler::MaybeReportSponsoredContentAdEvent(
     const std::string& placement_id,
     const std::string& creative_instance_id,
-    brave_ads::mojom::NewTabPageAdMetricType mojom_ad_metric_type,
-    brave_ads::mojom::NewTabPageAdEventType mojom_ad_event_type) {
+    crux_ads::mojom::NewTabPageAdMetricType mojom_ad_metric_type,
+    crux_ads::mojom::NewTabPageAdEventType mojom_ad_event_type) {
   if (!ShouldReportNewTabPageAdEvent(mojom_ad_event_type)) {
     return;
   }

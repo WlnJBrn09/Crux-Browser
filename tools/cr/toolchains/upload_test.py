@@ -162,7 +162,7 @@ class SummariseTest(unittest.TestCase):
     @staticmethod
     def _result(**overrides):
         base = {
-            'bucket': 'brave-build-deps-public',
+            'bucket': 'crux-build-deps-public',
             'key': 'nodejs/node_modules.tar.gz',
             'url': 'https://brave-build-deps-public.s3.brave.com/'
             'nodejs/node_modules.tar.gz',

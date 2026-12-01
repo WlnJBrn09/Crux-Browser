@@ -7,7 +7,7 @@ substitutions:
   - description: |
       Show the toolbar button while a download is in progress.
 
-      After the upstream UpdateToolbarButtonState runs, Brave also shows the
+      After the upstream UpdateToolbarButtonState runs, Crux also shows the
       toolbar button when there's at least one in-progress download item. The
       decision is computed by ShouldShowToolbarButtonForInProgressDownload,
       defined in the chromium_src override.

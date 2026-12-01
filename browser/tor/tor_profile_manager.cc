@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/tor/tor_profile_manager.h"
+#include "crux/browser/tor/tor_profile_manager.h"
 
 #include <algorithm>
 #include <optional>
@@ -13,12 +13,12 @@
 #include "base/feature_list.h"
 #include "base/functional/callback_helpers.h"
 #include "base/scoped_observation.h"
-#include "brave/browser/tor/tor_profile_service_factory.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/tor/tor_constants.h"
-#include "brave/components/tor/tor_launcher_factory.h"
-#include "brave/components/tor/tor_launcher_observer.h"
-#include "brave/components/tor/tor_profile_service.h"
+#include "crux/browser/tor/tor_profile_service_factory.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/tor/tor_constants.h"
+#include "crux/components/tor/tor_launcher_factory.h"
+#include "crux/components/tor/tor_launcher_observer.h"
+#include "crux/components/tor/tor_profile_service.h"
 #include "chrome/browser/lifetime/application_lifetime_desktop.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_commands.h"
@@ -280,7 +280,7 @@ void TorProfileManager::InitTorProfileUserPrefs(Profile* profile) {
   pref_service->SetString(prefs::kWebRTCIPHandlingPolicy,
                           blink::kWebRTCIPHandlingDisableNonProxiedUdp);
   pref_service->SetBoolean(prefs::kSafeBrowsingEnabled, false);
-  if (base::FeatureList::IsEnabled(net::features::kBraveTorWindowsHttpsOnly)) {
+  if (base::FeatureList::IsEnabled(net::features::kCruxTorWindowsHttpsOnly)) {
     pref_service->SetBoolean(prefs::kHttpsOnlyModeEnabled, true);
   }
 

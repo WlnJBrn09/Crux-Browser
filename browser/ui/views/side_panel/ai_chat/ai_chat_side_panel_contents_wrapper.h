@@ -3,11 +3,11 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_SIDE_PANEL_AI_CHAT_AI_CHAT_SIDE_PANEL_CONTENTS_WRAPPER_H_
-#define BRAVE_BROWSER_UI_VIEWS_SIDE_PANEL_AI_CHAT_AI_CHAT_SIDE_PANEL_CONTENTS_WRAPPER_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_SIDE_PANEL_AI_CHAT_AI_CHAT_SIDE_PANEL_CONTENTS_WRAPPER_H_
+#define CRUX_BROWSER_UI_VIEWS_SIDE_PANEL_AI_CHAT_AI_CHAT_SIDE_PANEL_CONTENTS_WRAPPER_H_
 
 #include "base/functional/callback.h"
-#include "brave/browser/ui/webui/ai_chat/ai_chat_ui.h"
+#include "crux/browser/ui/webui/ai_chat/ai_chat_ui.h"
 #include "chrome/browser/ui/webui/top_chrome/webui_contents_wrapper.h"
 #include "url/gurl.h"
 
@@ -43,4 +43,4 @@ class AIChatSidePanelContentsWrapper : public WebUIContentsWrapperT<AIChatUI> {
   base::RepeatingCallback<void(const GURL&)> target_url_changed_callback_;
 };
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_SIDE_PANEL_AI_CHAT_AI_CHAT_SIDE_PANEL_CONTENTS_WRAPPER_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_SIDE_PANEL_AI_CHAT_AI_CHAT_SIDE_PANEL_CONTENTS_WRAPPER_H_

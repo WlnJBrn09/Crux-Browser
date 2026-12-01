@@ -4,9 +4,9 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 declare_args() {
-  brave_variations_server_url = "https://variations.brave.com/seed"
+  crux_variations_server_url = "https://variations.brave.com/seed"
 }
 
 if (is_official_build) {
-  assert(brave_variations_server_url != "")
+  assert(crux_variations_server_url != "")
 }

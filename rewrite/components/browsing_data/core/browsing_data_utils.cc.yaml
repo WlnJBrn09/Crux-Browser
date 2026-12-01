@@ -5,10 +5,10 @@
 
 substitutions:
   - description: |
-      Handle BRAVE_AI_CHAT in the pref-to-type switch.
+      Handle CRUX_AI_CHAT in the pref-to-type switch.
 
       Guarded by ENABLE_AI_CHAT. Inserted at the top of the switch, rather
-      than as a case grouped with an existing entry, since BRAVE_AI_CHAT's
+      than as a case grouped with an existing entry, since CRUX_AI_CHAT's
       pref doesn't belong with any of them and a default: clause may or may
       not follow.
     regex:
@@ -16,13 +16,13 @@ substitutions:
       replace: |-
         \1
         #if BUILDFLAG(ENABLE_AI_CHAT)
-            case BrowsingDataType::BRAVE_AI_CHAT:
-              *out_pref = prefs::kDeleteBraveLeoHistory;
+            case BrowsingDataType::CRUX_AI_CHAT:
+              *out_pref = prefs::kDeleteCruxLeoHistory;
               return true;
         #endif
 
   - description: |
-      Map the Brave Leo deletion prefs back to BRAVE_AI_CHAT.
+      Map the Crux Leo deletion prefs back to CRUX_AI_CHAT.
 
       Guarded by ENABLE_AI_CHAT. GetAIChatDataTypeFromDeletionPreference
       comes from the chromium_src override's anonymous namespace.

@@ -7,7 +7,7 @@ import type {PolymerElement} from 'chrome://resources/polymer/v3_0/polymer/polym
 import {dedupingMixin} from 'chrome://resources/polymer/v3_0/polymer/polymer_bundled.min.js'
 import {loadTimeData} from '../i18n_setup.js'
 
-const AD_BLOCK_ONLY_MODE_ENABLED_PREF = 'brave.shields.adblock_only_mode_enabled'
+const AD_BLOCK_ONLY_MODE_ENABLED_PREF = 'crux.shields.adblock_only_mode_enabled'
 
 type Constructor<T> = new (...args: any[]) => T;
 

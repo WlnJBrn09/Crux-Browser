@@ -6,7 +6,7 @@
 #include "base/memory/raw_ptr.h"
 #include "base/strings/utf_string_conversions.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/ui/base/clipboard/test/privacy_capturing_test_clipboard.h"
+#include "crux/ui/base/clipboard/test/privacy_capturing_test_clipboard.h"
 #include "chrome/browser/download/download_item_model.h"
 #include "chrome/browser/download/download_ui_context_menu.h"
 #include "chrome/browser/ui/download/download_bubble_info_utils.h"
@@ -232,7 +232,7 @@ TEST_F(DownloadBubbleTest,
 }
 
 TEST_F(DownloadBubbleTest, DownloadCommands_CopyDownloadLink) {
-  brave::ScopedPrivacyCapturingTestClipboard fake_clipboard;
+  crux::ScopedPrivacyCapturingTestClipboard fake_clipboard;
 
   AttachProfileToDownloadItem(profile_);
   SetupDownloadItemDefaults();
@@ -260,7 +260,7 @@ TEST_F(DownloadBubbleTest, DownloadCommands_CopyDownloadLink) {
 // A download link copied from a private/Tor window must not leak into the OS
 // clipboard history or cloud clipboard sync.
 TEST_F(DownloadBubbleTest, DownloadCommands_CopyDownloadLinkOffTheRecord) {
-  brave::ScopedPrivacyCapturingTestClipboard fake_clipboard;
+  crux::ScopedPrivacyCapturingTestClipboard fake_clipboard;
 
   Profile* otr_profile =
       profile_->GetPrimaryOTRProfile(/*create_if_needed=*/true);

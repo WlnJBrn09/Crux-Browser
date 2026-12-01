@@ -3,23 +3,23 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/common/utils.h"
+#include "crux/components/ai_chat/core/common/utils.h"
 
 #include <string_view>
 
-#include "brave/brave_domains/service_domains.h"
-#include "brave/components/ai_chat/core/common/constants.h"
+#include "crux/crux_domains/service_domains.h"
+#include "crux/components/ai_chat/core/common/constants.h"
 #include "url/gurl.h"
 #include "url/url_constants.h"
 
 namespace ai_chat {
 
-bool IsBraveSearchURL(const GURL& url) {
+bool IsCruxSearchURL(const GURL& url) {
   return url.is_valid() && url.SchemeIs(url::kHttpsScheme) &&
-         url.host() == brave_domains::GetServicesDomain(kBraveSearchURLPrefix);
+         url.host() == crux_domains::GetServicesDomain(kCruxSearchURLPrefix);
 }
 
-bool IsOpenAIChatButtonFromBraveSearchURL(const GURL& url) {
+bool IsOpenAIChatButtonFromCruxSearchURL(const GURL& url) {
   // Use search.brave.com in all cases because href on search site is
   // hardcoded to search.brave.com for all environments.
   return url.is_valid() && url.SchemeIs(url::kHttpsScheme) &&

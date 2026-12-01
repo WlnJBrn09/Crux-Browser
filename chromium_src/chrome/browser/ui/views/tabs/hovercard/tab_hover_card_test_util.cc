@@ -8,8 +8,8 @@
 // TabHoverCardController* hover_card_controller_for_testing() method to
 // TabStrip class, which is called in this file.But, we use chromium_src
 // override on TabStrip to replace TabHoverCardController with
-// BraveTabHoverCardController, so we need to add the header to avoid the
+// CruxTabHoverCardController, so we need to add the header to avoid the
 // member access into incomplete type error.
-#include "brave/browser/ui/views/tabs/brave_tab_hover_card_controller.h"
+#include "crux/browser/ui/views/tabs/crux_tab_hover_card_controller.h"
 
 #include <chrome/browser/ui/views/tabs/hovercard/tab_hover_card_test_util.cc>

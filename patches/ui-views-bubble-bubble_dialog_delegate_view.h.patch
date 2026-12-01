@@ -1,13 +1,13 @@
 diff --git a/ui/views/bubble/bubble_dialog_delegate_view.h b/ui/views/bubble/bubble_dialog_delegate_view.h
-index 234d2e1a6a954f64872df368ca28fc474464c0c6..188330aff8cfd0d1f182a0f744d4ad9d2769cde1 100644
+index 234d2e1a6a954f64872df368ca28fc474464c0c6..1653b0b2b9c85cbc5e3197f3ca138709c55470a3 100644
 --- a/ui/views/bubble/bubble_dialog_delegate_view.h
 +++ b/ui/views/bubble/bubble_dialog_delegate_view.h
 @@ -46,6 +46,20 @@
  #include "ui/base/cocoa/bubble_closer.h"
  #endif
  
-+class BraveNewsBubbleView;
-+class BraveHelpBubbleDelegateView;
++class CruxNewsBubbleView;
++class CruxHelpBubbleDelegateView;
 +class SplitViewMenuBubble;
 +class WaybackMachineBubbleView;
 +class SidebarItemAddedFeedbackBubble;
@@ -17,7 +17,7 @@ index 234d2e1a6a954f64872df368ca28fc474464c0c6..188330aff8cfd0d1f182a0f744d4ad9d
 +class PlaylistBubbleView;
 +}  // namespace playlist
 +namespace views {
-+class BraveBubbleDialogDelegateView;
++class CruxBubbleDialogDelegateView;
 +}
 +
  class AccountChooserDialogView;
@@ -36,15 +36,15 @@ index 234d2e1a6a954f64872df368ca28fc474464c0c6..188330aff8cfd0d1f182a0f744d4ad9d
    gfx::Size GetMaximumSize() const final;
  
   private:
-+  friend class ::BraveNewsBubbleView;
-+  friend class ::BraveHelpBubbleDelegateView;
++  friend class ::CruxNewsBubbleView;
++  friend class ::CruxHelpBubbleDelegateView;
 +  friend class ::WaybackMachineBubbleView;
 +  friend class ::playlist::PlaylistBubbleView;
 +  friend class ::SplitViewMenuBubble;
 +  friend class ::SidebarItemAddedFeedbackBubble;
 +  friend class ::SidebarEditItemBubbleDelegateView;
 +  friend class ::SidebarAddItemBubbleDelegateView;
-+  friend class ::views::BraveBubbleDialogDelegateView;
++  friend class ::views::CruxBubbleDialogDelegateView;
    FRIEND_TEST_ALL_PREFIXES(BubbleDelegateTest, CreateDelegate);
    FRIEND_TEST_ALL_PREFIXES(BubbleDelegateTest, NonClientHitTest);
  

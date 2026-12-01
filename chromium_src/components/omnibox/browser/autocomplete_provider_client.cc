@@ -6,6 +6,6 @@
 #include <components/omnibox/browser/autocomplete_provider_client.cc>
 
 history_embeddings::HistoryEmbeddingsSearch*
-AutocompleteProviderClient::GetBraveHistoryEmbeddingsSearch() {
+AutocompleteProviderClient::GetCruxHistoryEmbeddingsSearch() {
   return nullptr;
 }

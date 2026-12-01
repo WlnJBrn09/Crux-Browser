@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/extensions/icon_with_badge_image_source.h b/chrome/browser/ui/extensions/icon_with_badge_image_source.h
-index e9cb1be92f1f08c376c4b94ca9b98569319587a8..0810ba0f195abbcf876752f9a83d2b467810e45a 100644
+index e9cb1be92f1f08c376c4b94ca9b98569319587a8..689921eacd27375d56546bfdc6e8f930dbebff7c 100644
 --- a/chrome/browser/ui/extensions/icon_with_badge_image_source.h
 +++ b/chrome/browser/ui/extensions/icon_with_badge_image_source.h
 @@ -5,6 +5,7 @@
@@ -14,8 +14,8 @@ index e9cb1be92f1f08c376c4b94ca9b98569319587a8..0810ba0f195abbcf876752f9a83d2b46
  #include "ui/gfx/image/canvas_image_source.h"
  #include "ui/gfx/image/image.h"
  
-+namespace brave {
-+class BraveIconWithBadgeImageSource;
++namespace crux {
++class CruxIconWithBadgeImageSource;
 +}
 +
  namespace gfx {
@@ -32,7 +32,7 @@ index e9cb1be92f1f08c376c4b94ca9b98569319587a8..0810ba0f195abbcf876752f9a83d2b46
 +  void ApplyCustomGraphicOffsets(int& x_offset, int& y_offset);
 +
   private:
-+  friend class brave::BraveIconWithBadgeImageSource;
++  friend class crux::CruxIconWithBadgeImageSource;
    // gfx::CanvasImageSource:
    void Draw(gfx::Canvas* canvas) override;
  

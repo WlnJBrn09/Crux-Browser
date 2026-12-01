@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/webui/about_ui.h"
+#include "crux/components/webui/about_ui.h"
 
 #include <string_view>
 
@@ -12,32 +12,32 @@
 #include "base/strings/string_util.h"
 #include "third_party/re2/src/re2/re2.h"
 
-namespace brave {
+namespace crux {
 
 std::string ReplaceAboutUIChromeURLs(std::string chrome_urls) {
-  // Replace Chrome -> Brave.
+  // Replace Chrome -> Crux.
   constexpr std::string_view kChromeHeader = "Chrome URLs";
-  constexpr std::string_view kBraveHeader = "Brave URLs";
+  constexpr std::string_view kCruxHeader = "Crux URLs";
   constexpr std::string_view kChromePagesHeader = "List of Chrome URLs";
-  constexpr std::string_view kBravePagesHeader = "List of Brave URLs";
+  constexpr std::string_view kCruxPagesHeader = "List of Crux URLs";
   constexpr std::string_view kChromeInternalPagesHeader =
       "List of chrome://internals pages";
-  constexpr std::string_view kBraveInternalPagesHeader =
-      "List of brave://internals pages";
+  constexpr std::string_view kCruxInternalPagesHeader =
+      "List of crux://internals pages";
   constexpr std::string_view kChromeURLList = ">chrome://";
-  constexpr std::string_view kBraveURLList = ">brave://";
+  constexpr std::string_view kCruxURLList = ">crux://";
 
-  RE2::GlobalReplace(&chrome_urls, kChromeHeader, kBraveHeader);
-  RE2::GlobalReplace(&chrome_urls, kChromePagesHeader, kBravePagesHeader);
+  RE2::GlobalReplace(&chrome_urls, kChromeHeader, kCruxHeader);
+  RE2::GlobalReplace(&chrome_urls, kChromePagesHeader, kCruxPagesHeader);
   RE2::GlobalReplace(&chrome_urls, kChromeInternalPagesHeader,
-                     kBraveInternalPagesHeader);
-  RE2::GlobalReplace(&chrome_urls, kChromeURLList, kBraveURLList);
+                     kCruxInternalPagesHeader);
+  RE2::GlobalReplace(&chrome_urls, kChromeURLList, kCruxURLList);
 
   // Remove some URLs.
   auto html_lines = base::SplitStringPiece(
       chrome_urls, "\n", base::KEEP_WHITESPACE, base::SPLIT_WANT_ALL);
   constexpr auto kURLsToRemove = base::MakeFixedFlatSet<std::string_view>({
-      "brave://memories",
+      "crux://memories",
   });
   // URLs in html should be sorted so it's okay to iterate over sorted
   // kURLsToRemove.
@@ -56,4 +56,4 @@ std::string ReplaceAboutUIChromeURLs(std::string chrome_urls) {
   return base::JoinString(html_lines, "\n");
 }
 
-}  // namespace brave
+}  // namespace crux

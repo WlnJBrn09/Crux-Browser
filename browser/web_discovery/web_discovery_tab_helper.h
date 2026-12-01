@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_WEB_DISCOVERY_WEB_DISCOVERY_TAB_HELPER_H_
-#define BRAVE_BROWSER_WEB_DISCOVERY_WEB_DISCOVERY_TAB_HELPER_H_
+#ifndef CRUX_BROWSER_WEB_DISCOVERY_WEB_DISCOVERY_TAB_HELPER_H_
+#define CRUX_BROWSER_WEB_DISCOVERY_WEB_DISCOVERY_TAB_HELPER_H_
 
 #include <memory>
 
 #include "base/gtest_prod_util.h"
-#include "brave/components/web_discovery/buildflags/buildflags.h"
+#include "crux/components/web_discovery/buildflags/buildflags.h"
 #include "chrome/browser/ui/tabs/contents_observing_tab_feature.h"
 #include "ui/base/unowned_user_data/scoped_unowned_user_data.h"
 
@@ -22,8 +22,8 @@ class TabInterface;
 
 namespace web_discovery {
 
-// Offers Web Discovery on Brave Search pages, and extracts page data for it.
-// Owned by BraveTabFeatures.
+// Offers Web Discovery on Crux Search pages, and extracts page data for it.
+// Owned by CruxTabFeatures.
 class WebDiscoveryTabHelper : public tabs::ContentsObservingTabFeature {
  public:
   DECLARE_USER_DATA(WebDiscoveryTabHelper);
@@ -61,4 +61,4 @@ class WebDiscoveryTabHelper : public tabs::ContentsObservingTabFeature {
 
 }  // namespace web_discovery
 
-#endif  // BRAVE_BROWSER_WEB_DISCOVERY_WEB_DISCOVERY_TAB_HELPER_H_
+#endif  // CRUX_BROWSER_WEB_DISCOVERY_WEB_DISCOVERY_TAB_HELPER_H_

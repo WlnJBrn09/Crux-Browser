@@ -535,10 +535,10 @@ bottomConstraint = view.bottomAnchor.constraint(
 
 <a id="IOS-027"></a>
 
-## ✅ Use Brave Design System Colors
+## ✅ Use Crux Design System Colors
 
-**Use `UIColor(braveSystemName:)` for colors, not hard-coded values.** This
-ensures consistency with the Brave design system and proper dark mode support.
+**Use `UIColor(cruxSystemName:)` for colors, not hard-coded values.** This
+ensures consistency with the Crux design system and proper dark mode support.
 
 Using system colors is acceptable in settings-like screens where we expect to
 match the default styling of iOS.
@@ -548,7 +548,7 @@ match the default styling of iOS.
 view.backgroundColor = UIColor(red: 0.2, green: 0.4, blue: 0.8, alpha: 1)
 
 // ✅ CORRECT - design system color
-view.backgroundColor = UIColor(braveSystemName: .primary20)
+view.backgroundColor = UIColor(cruxSystemName: .primary20)
 ```
 
 ---
@@ -600,7 +600,7 @@ nullable parameters.**
 // ✅ CORRECT
 NS_ASSUME_NONNULL_BEGIN
 
-@interface BraveManager : NSObject
+@interface CruxManager : NSObject
 - (void)loadURL:(NSURL *)url completion:(nullable CompletionBlock)completion;
 @end
 
@@ -618,7 +618,7 @@ mark `init` as `NS_UNAVAILABLE`.** Marking `new` is not necessary since most
 Objective-C usage is from Swift, which does not call `new`.
 
 ```objc
-@interface BraveUtils : NSObject
+@interface CruxUtils : NSObject
 + (NSString *)userAgent;
 - (instancetype)init NS_UNAVAILABLE;
 @end
@@ -716,11 +716,11 @@ initializers, method parameters, or the `Tab`/`TabHelper` extension pattern.
 
 ```swift
 // ❌ WRONG - singleton access
-let controller = BraveRewardsViewController.shared
+let controller = CruxRewardsViewController.shared
 controller.fetchBalance()
 
 // ✅ CORRECT - dependency injection
-init(rewardsController: BraveRewardsViewController) {
+init(rewardsController: CruxRewardsViewController) {
   self.rewardsController = rewardsController
 }
 ```
@@ -864,9 +864,9 @@ store state that must survive app restarts in the caches directory.
 
 <a id="IOS-053"></a>
 
-## ✅ New Strings Go in `BraveStrings`, Not `SharedStrings.swift`
+## ✅ New Strings Go in `CruxStrings`, Not `SharedStrings.swift`
 
-**Add new user-facing strings to `BraveStrings`, not `SharedStrings.swift`.**
+**Add new user-facing strings to `CruxStrings`, not `SharedStrings.swift`.**
 SharedStrings is for legacy/shared strings only.
 
 ---
@@ -886,7 +886,7 @@ need a shared module for new code, create a new module instead. Existing
 ## ✅ Tests Mirror Source Modules
 
 **Test files should be organized to mirror the source module structure.** A
-class in `BraveCore/Wallet/` should have tests in `BraveCoreTests/Wallet/`.
+class in `CruxCore/Wallet/` should have tests in `CruxCoreTests/Wallet/`.
 
 ---
 
@@ -925,8 +925,8 @@ cross-platform interfaces.
 ## ✅ Use `Impl` Suffix for Concrete Implementations
 
 **Name concrete implementations with the `Impl` suffix, not a platform suffix
-like `_ios`.** For example: `BraveWalletServiceImpl`, not
-`BraveWalletServiceIOS`.
+like `_ios`.** For example: `CruxWalletServiceImpl`, not
+`CruxWalletServiceIOS`.
 
 ---
 
@@ -1055,11 +1055,11 @@ the design specifically calls for it.
 
 **When overriding iOS Chromium classes via chromium_src, prefer subclassing over
 code duplication.** Use the `#define`/`#include`/`#undef` pattern to substitute
-Brave subclasses.
+Crux subclasses.
 
 ```cpp
 // chromium_src/ios/chrome/browser/some_file.mm
-#define ChromeViewController BraveViewController
+#define ChromeViewController CruxViewController
 
 #include <ios/chrome/browser/some_file.mm>
 
@@ -1082,9 +1082,9 @@ defaults.** This allows build-time configuration and reduces `#ifdef` clutter.
 
 <a id="IOS-075"></a>
 
-## ✅ Include All iOS Test Targets in `brave_all_unit_tests`
+## ✅ Include All iOS Test Targets in `crux_all_unit_tests`
 
-**Every new iOS test target must be included in `brave_all_unit_tests`.** Tests
+**Every new iOS test target must be included in `crux_all_unit_tests`.** Tests
 that are not included will never run on CI.
 
 ---
@@ -1131,14 +1131,14 @@ ensures accessibility information is provided automatically.
 Button {
   // ...
 } label: {
-  Image(braveSystemName: "leo.trash")
+  Image(cruxSystemName: "leo.trash")
 }
 
 // ✅ CORRECT - accessible icon-only button
 Button {
   // ...
 } label: {
-  Label("Delete", braveSystemImage: "leo.trash")
+  Label("Delete", cruxSystemImage: "leo.trash")
     .labelStyle(.iconOnly)
 }
 ```
@@ -1149,8 +1149,8 @@ Button {
 
 ## ✅ Use Nala Design System Icons Over Apple's System Icons
 
-**Use `Image(braveSystemName:)` with Nala (Leo) icons instead of Apple's
-`Image(systemName:)`.** Nala icons ensure visual consistency with the Brave
+**Use `Image(cruxSystemName:)` with Nala (Leo) icons instead of Apple's
+`Image(systemName:)`.** Nala icons ensure visual consistency with the Crux
 design system.
 
 ```swift
@@ -1158,7 +1158,7 @@ design system.
 Image(systemName: "trash")
 
 // ✅ CORRECT - Nala design system icon
-Image(braveSystemName: "leo.trash")
+Image(cruxSystemName: "leo.trash")
 ```
 
 ---
@@ -1172,12 +1172,12 @@ images.** Size them with `.font()`, not `.resizable().frame()`.
 
 ```swift
 // ❌ WRONG - treating icon like an image
-Image(braveSystemName: "leo.trash")
+Image(cruxSystemName: "leo.trash")
   .resizable()
   .frame(width: 24, height: 24)
 
 // ✅ CORRECT - sizing with font
-Image(braveSystemName: "leo.trash")
+Image(cruxSystemName: "leo.trash")
   .font(.title3)
 ```
 

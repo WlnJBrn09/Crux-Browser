@@ -3,19 +3,19 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/frame/focus_mode_top_overlay.h"
+#include "crux/browser/ui/views/frame/focus_mode_top_overlay.h"
 
 #include "base/files/file_path.h"
 #include "base/test/run_until.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/time/time.h"
-#include "brave/browser/ui/focus_mode/focus_mode_controller.h"
-#include "brave/browser/ui/focus_mode/focus_mode_features.h"
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
-#include "brave/browser/ui/views/tabs/vertical_tab_utils.h"
-#include "brave/browser/ui/views/toolbar/bookmark_button.h"
-#include "brave/browser/ui/views/toolbar/brave_toolbar_view.h"
+#include "crux/browser/ui/focus_mode/focus_mode_controller.h"
+#include "crux/browser/ui/focus_mode/focus_mode_features.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/browser/ui/views/tabs/vertical_tab_utils.h"
+#include "crux/browser/ui/views/toolbar/bookmark_button.h"
+#include "crux/browser/ui/views/toolbar/crux_toolbar_view.h"
 #include "build/build_config.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_commands.h"
@@ -67,7 +67,7 @@ class FocusModeTopOverlayBrowserTest : public InProcessBrowserTest {
   FocusModeTopOverlayBrowserTest()
       : https_server_(net::EmbeddedTestServer::TYPE_HTTPS),
         https_server_expired_(net::EmbeddedTestServer::TYPE_HTTPS) {
-    feature_list_.InitAndEnableFeature(features::kBraveFocusMode);
+    feature_list_.InitAndEnableFeature(features::kCruxFocusMode);
   }
 
   void SetUpOnMainThread() override {
@@ -89,13 +89,13 @@ class FocusModeTopOverlayBrowserTest : public InProcessBrowserTest {
     ASSERT_TRUE(https_server_expired_.Start());
   }
 
-  BraveBrowserView* browser_view() {
-    return BraveBrowserView::From(
+  CruxBrowserView* browser_view() {
+    return CruxBrowserView::From(
         BrowserView::GetBrowserViewForBrowser(browser()));
   }
 
-  BraveToolbarView* toolbar() {
-    return views::AsViewClass<BraveToolbarView>(browser_view()->toolbar());
+  CruxToolbarView* toolbar() {
+    return views::AsViewClass<CruxToolbarView>(browser_view()->toolbar());
   }
 
   FocusModeController* focus_mode_controller() {
@@ -413,8 +413,8 @@ IN_PROC_BROWSER_TEST_F(FocusModeTopOverlayBrowserTest,
   // The caption-button border only applies with vertical tabs enabled and the
   // window title hidden.
   auto* prefs = browser()->GetProfile()->GetPrefs();
-  prefs->SetBoolean(brave_tabs::kVerticalTabsEnabled, true);
-  prefs->SetBoolean(brave_tabs::kVerticalTabsShowTitleOnWindow, false);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsEnabled, true);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsShowTitleOnWindow, false);
 
   auto* overlay = browser_view()->focus_mode_top_overlay();
   ASSERT_TRUE(overlay);

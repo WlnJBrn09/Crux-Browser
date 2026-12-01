@@ -3,14 +3,14 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/brave_wallet/common/buildflags/buildflags.gni")
+import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
 
 assert(!is_android)
 
 source_set("hid") {
   sources = [
-    "brave_hid_delegate.cc",
-    "brave_hid_delegate.h",
+    "crux_hid_delegate.cc",
+    "crux_hid_delegate.h",
   ]
 
   public_deps = [
@@ -19,9 +19,9 @@ source_set("hid") {
     "//content/public/common",
   ]
 
-  deps = [ "//brave/components/brave_wallet/common/buildflags" ]
+  deps = [ "//crux/components/crux_wallet/common/buildflags" ]
 
-  if (enable_brave_wallet) {
-    deps += [ "//brave/browser/brave_wallet:brave_wallet_hid_chooser" ]
+  if (enable_crux_wallet) {
+    deps += [ "//crux/browser/crux_wallet:crux_wallet_hid_chooser" ]
   }
 }

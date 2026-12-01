@@ -1,0 +1,51 @@
+# Copyright (c) 2024 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/crux_ads/buildflags/buildflags.gni")
+
+assert(enable_crux_ads)
+
+source_set("internals") {
+  sources = [
+    "ads_internals_handler.cc",
+    "ads_internals_handler.h",
+  ]
+
+  deps = [
+    "//crux/components/crux_ads/core/browser/service",
+    "//crux/components/ntp_background_images/common",
+    "//components/variations/service",
+  ]
+
+  public_deps = [
+    "//base",
+    "//crux/components/crux_ads/buildflags",
+    "//crux/components/crux_ads/core/public:headers",
+    "//crux/components/crux_rewards/core",
+    "//crux/components/services/bat_ads/public/interfaces",
+    "//components/prefs",
+    "//mojo/public/cpp/bindings",
+  ]
+}
+
+source_set("unit_tests") {
+  testonly = true
+
+  sources = [ "ads_internals_handler_unittest.cc" ]
+
+  deps = [
+    ":internals",
+    "//base/test:test_support",
+    "//crux/components/crux_ads/core/browser/service:test_support",
+    "//crux/components/crux_ads/core/public:headers",
+    "//crux/components/crux_rewards/core",
+    "//crux/components/services/bat_ads/public/interfaces",
+    "//components/prefs",
+    "//components/prefs:test_support",
+    "//mojo/public/cpp/bindings",
+    "//testing/gmock",
+    "//testing/gtest",
+  ]
+}

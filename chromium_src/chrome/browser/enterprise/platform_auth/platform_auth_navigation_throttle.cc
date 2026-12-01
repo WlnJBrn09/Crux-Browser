@@ -9,11 +9,11 @@ namespace content {
 class NavigationThrottleRegistry;
 }  // namespace content
 
-namespace brave {
+namespace crux {
 
-// Implemented in brave/browser/enterprise/platform_auth_helper.cc
+// Implemented in crux/browser/enterprise/platform_auth_helper.cc
 bool ShouldSkipPlatformAuth(content::NavigationThrottleRegistry& registry);
 
-}  // namespace brave
+}  // namespace crux
 
 #include <chrome/browser/enterprise/platform_auth/platform_auth_navigation_throttle.cc>

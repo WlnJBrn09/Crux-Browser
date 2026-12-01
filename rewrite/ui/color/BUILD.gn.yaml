@@ -4,30 +4,30 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave sources to `component("color")`.
+  - description: Add the Crux sources to `component("color")`.
     add_literal_to_list:
       target: color
       list_name: sources
-      literal: brave_ui_color_sources
-      import: //brave/ui/color/sources.gni
+      literal: crux_ui_color_sources
+      import: //crux/ui/color/sources.gni
 
-  - description: Add the Brave public_deps to `component("color")`.
+  - description: Add the Crux public_deps to `component("color")`.
     add_literal_to_list:
       target: color
       list_name: public_deps
-      literal: brave_ui_color_public_deps
-      import: //brave/ui/color/sources.gni
+      literal: crux_ui_color_public_deps
+      import: //crux/ui/color/sources.gni
 
-  - description: Add the Brave mixer sources to `component("mixers")`.
+  - description: Add the Crux mixer sources to `component("mixers")`.
     add_literal_to_list:
       target: mixers
       list_name: sources
-      literal: brave_ui_color_mixer_sources
-      import: //brave/ui/color/sources.gni
+      literal: crux_ui_color_mixer_sources
+      import: //crux/ui/color/sources.gni
 
-  - description: Add the Brave mixer public_deps to `component("mixers")`.
+  - description: Add the Crux mixer public_deps to `component("mixers")`.
     add_literal_to_list:
       target: mixers
       list_name: public_deps
-      literal: brave_ui_color_mixer_public_deps
-      import: //brave/ui/color/sources.gni
+      literal: crux_ui_color_mixer_public_deps
+      import: //crux/ui/color/sources.gni

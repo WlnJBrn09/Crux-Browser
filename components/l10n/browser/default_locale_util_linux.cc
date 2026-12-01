@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/l10n/browser/default_locale_util.h"
+#include "crux/components/l10n/browser/default_locale_util.h"
 
 #include <optional>
 #include <string>
 
 #include "base/environment.h"
 
-namespace brave_l10n {
+namespace crux_l10n {
 
 namespace {
 
@@ -33,4 +33,4 @@ std::optional<std::string> MaybeGetDefaultLocaleString() {
   return language;
 }
 
-}  // namespace brave_l10n
+}  // namespace crux_l10n

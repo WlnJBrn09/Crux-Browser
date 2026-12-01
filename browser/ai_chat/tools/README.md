@@ -1,7 +1,7 @@
 # AI Chat Browser Tools
 
 Place subclasses of ai_chat::Tool here that require access to things in
-{chrome,brave}/browser.
+{chrome,crux}/browser.
 
 ## Content Agent Tools
 

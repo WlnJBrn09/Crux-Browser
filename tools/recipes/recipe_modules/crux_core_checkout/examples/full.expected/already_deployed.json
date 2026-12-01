@@ -1,0 +1,65 @@
+[
+  {
+    "cmd": [
+      "git",
+      "clone",
+      "--depth",
+      "2",
+      "--filter=blob:none",
+      "--sparse",
+      "--branch",
+      "master",
+      "git@github.com:brave/brave-core.git",
+      "[WORKSPACE]/b/src/crux"
+    ],
+    "name": "clone crux-core (shallow, sparse)"
+  },
+  {
+    "cmd": [
+      "git",
+      "sparse-checkout",
+      "list"
+    ],
+    "cwd": "[WORKSPACE]/b/src/crux",
+    "name": "sparse-checkout list"
+  },
+  {
+    "cmd": [
+      "git",
+      "clone",
+      "--depth",
+      "2",
+      "--filter=blob:none",
+      "--sparse",
+      "--branch",
+      "master",
+      "git@github.com:brave/brave-core.git",
+      "[WORKSPACE]/b/src/crux"
+    ],
+    "name": "clone crux-core (shallow, sparse) (2)"
+  },
+  {
+    "cmd": [
+      "git",
+      "sparse-checkout",
+      "list"
+    ],
+    "cwd": "[WORKSPACE]/b/src/crux",
+    "name": "sparse-checkout list (2)"
+  },
+  {
+    "cmd": [
+      "npm",
+      "--version"
+    ],
+    "env_prefixes": {
+      "PATH": [
+        "[WORKSPACE]/b/src/crux/tools/cr/bootstrap"
+      ]
+    },
+    "name": "npm version"
+  },
+  {
+    "name": "$result"
+  }
+]

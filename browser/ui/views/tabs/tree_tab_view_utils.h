@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_TABS_TREE_TAB_VIEW_UTILS_H_
-#define BRAVE_BROWSER_UI_VIEWS_TABS_TREE_TAB_VIEW_UTILS_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_TABS_TREE_TAB_VIEW_UTILS_H_
+#define CRUX_BROWSER_UI_VIEWS_TABS_TREE_TAB_VIEW_UTILS_H_
 
 #include <functional>
 #include <string>
@@ -28,7 +28,7 @@ class View;
 // splits are as they are. The tree hierarchy is then expressed by indentation.
 // TabCollectionNode and RootTabCollectionNode don't know about tree tabs: they
 // read the hierarchy through GetUnwrappedChildren(), and
-// BraveTabStripCollection notifies them of the changes of the unwrapped
+// CruxTabStripCollection notifies them of the changes of the unwrapped
 // hierarchy.
 namespace tree_tab_view_utils {
 
@@ -74,4 +74,4 @@ void ExpandCollapsedTreeTabAncestorsAsync(tabs::TabInterface* tab);
 
 }  // namespace tree_tab_view_utils
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_TABS_TREE_TAB_VIEW_UTILS_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_TABS_TREE_TAB_VIEW_UTILS_H_

@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_COMMON_AI_CHAT_URLS_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_COMMON_AI_CHAT_URLS_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_COMMON_AI_CHAT_URLS_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_COMMON_AI_CHAT_URLS_H_
 
 #include <string_view>
 
@@ -28,4 +28,4 @@ std::string_view ConversationUUIDFromURL(const GURL& url);
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_COMMON_AI_CHAT_URLS_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_COMMON_AI_CHAT_URLS_H_

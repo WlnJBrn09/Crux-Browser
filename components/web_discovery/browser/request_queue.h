@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_REQUEST_QUEUE_H_
-#define BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_REQUEST_QUEUE_H_
+#ifndef CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_REQUEST_QUEUE_H_
+#define CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_REQUEST_QUEUE_H_
 
 #include <string_view>
 
@@ -12,7 +12,7 @@
 #include "base/memory/raw_ptr.h"
 #include "base/timer/timer.h"
 #include "base/values.h"
-#include "brave/components/web_discovery/browser/pref_names.h"
+#include "crux/components/web_discovery/browser/pref_names.h"
 #include "net/base/backoff_entry.h"
 
 class PrefService;
@@ -65,4 +65,4 @@ class RequestQueue {
 
 }  // namespace web_discovery
 
-#endif  // BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_REQUEST_QUEUE_H_
+#endif  // CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_REQUEST_QUEUE_H_

@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/views/page_action/speedreader_page_action_controller.h"
+#include "crux/browser/ui/views/page_action/speedreader_page_action_controller.h"
 
 #include <memory>
 #include <vector>
@@ -11,14 +11,14 @@
 #include "base/functional/callback_helpers.h"
 #include "base/scoped_observation.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/speedreader/speedreader_service_factory.h"
-#include "brave/browser/ui/speedreader/speedreader_tab_helper.h"
-#include "brave/browser/ui/views/page_action/page_action_test_observer.h"
-#include "brave/browser/ui/views/page_action/test_tab_interface.h"
-#include "brave/components/speedreader/common/features.h"
-#include "brave/components/speedreader/speedreader_pref_names.h"
-#include "brave/components/speedreader/speedreader_service.h"
-#include "brave/components/speedreader/speedreader_util.h"
+#include "crux/browser/speedreader/speedreader_service_factory.h"
+#include "crux/browser/ui/speedreader/speedreader_tab_helper.h"
+#include "crux/browser/ui/views/page_action/page_action_test_observer.h"
+#include "crux/browser/ui/views/page_action/test_tab_interface.h"
+#include "crux/components/speedreader/common/features.h"
+#include "crux/components/speedreader/speedreader_pref_names.h"
+#include "crux/components/speedreader/speedreader_service.h"
+#include "crux/components/speedreader/speedreader_util.h"
 #include "chrome/browser/ui/actions/chrome_action_id.h"
 #include "chrome/browser/ui/page_action/page_action_controller.h"
 #include "chrome/browser/ui/page_action/page_action_icon_type.h"
@@ -27,7 +27,7 @@
 #include "chrome/browser/ui/page_action/test_support/test_page_action_properties_provider.h"
 #include "chrome/browser/ui/toolbar/pinned_toolbar/pinned_toolbar_actions_model.h"
 #include "chrome/test/base/testing_profile.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/prefs/pref_service.h"
 #include "content/public/browser/web_contents.h"
 #include "content/public/test/browser_task_environment.h"
@@ -48,7 +48,7 @@ class SpeedreaderPageActionControllerTest : public testing::Test {
             kActionShowSpeedreader,
             PageActionProperties{
                 .histogram_name = "Speedreader",
-                .type = PageActionIconType::kBraveSpeedreader,
+                .type = PageActionIconType::kCruxSpeedreader,
             },
         }}) {}
 

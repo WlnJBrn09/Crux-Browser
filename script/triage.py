@@ -15,7 +15,7 @@ import argparse
 import os
 import sys
 
-from lib.helpers import BRAVE_REPO, BRAVE_CORE_REPO
+from lib.helpers import CRUX_REPO, CRUX_CORE_REPO
 from lib.github import GitHub, parse_user_logins
 
 
@@ -84,7 +84,7 @@ config = TriageConfig()
 
 def parse_args():
     parser = argparse.ArgumentParser(
-        description='automation for triaging `brave-browser` issues'
+        description='automation for triaging `crux-browser` issues'
     )
 
     # team report
@@ -183,7 +183,7 @@ def get_issues_for_team_member(login):
     try:
         # most efficient API for searching for count
         get_data = {
-            'q': 'repo:' + BRAVE_REPO + ' is:issue is:open assignee:' + login
+            'q': 'repo:' + CRUX_REPO + ' is:issue is:open assignee:' + login
         }
         response = (
             GitHub(config.github_token).search().issues().get(params=get_data)
@@ -193,7 +193,7 @@ def get_issues_for_team_member(login):
         # this can happen if account is set as private
         # if person has > 100, we'd need to page to find count
         get_data = {'assignee': login, 'state': 'open', 'per_page': 100}
-        repo = GitHub(config.github_token).repos(BRAVE_REPO)
+        repo = GitHub(config.github_token).repos(CRUX_REPO)
         response = repo.issues().get(params=get_data)
         total_count = len(response)
         # TODO: put count of P1 and P2 issues!
@@ -209,7 +209,7 @@ def get_prs_for_team_member(login):
     try:
         # Most efficient API for searching for count
         get_data = {
-            'q': 'repo:' + BRAVE_CORE_REPO + ' is:pr is:open assignee:' + login
+            'q': 'repo:' + CRUX_CORE_REPO + ' is:pr is:open assignee:' + login
         }
         response = (
             GitHub(config.github_token).search().issues().get(params=get_data)
@@ -219,7 +219,7 @@ def get_prs_for_team_member(login):
         # This condition can be hit if the GitHub account is set as private.
         # NOTE: If person has > 100 open issues, we'd need to implement paging.
         get_data = {'assignee': login, 'state': 'open', 'per_page': 100}
-        repo = GitHub(config.github_token).repos(BRAVE_CORE_REPO)
+        repo = GitHub(config.github_token).repos(CRUX_CORE_REPO)
         response = repo.issues().get(params=get_data)
         total_count = len(response)
     print(
@@ -238,7 +238,7 @@ def get_stale_issues(page=1):
         'per_page': 100,
         'page': page,
     }
-    repo = GitHub(config.github_token).repos(BRAVE_REPO)
+    repo = GitHub(config.github_token).repos(CRUX_REPO)
 
     get_headers = {}
     response = repo.issues().get(params=get_data, headers=get_headers)
@@ -364,7 +364,7 @@ def get_stale_issues(page=1):
 
 
 def process_stale_issue(issue_number):
-    repo = GitHub(config.github_token).repos(BRAVE_REPO)
+    repo = GitHub(config.github_token).repos(CRUX_REPO)
     response = repo.issues(issue_number).get()
 
     print('\nProcessing ' + str(response['html_url']))

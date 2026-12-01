@@ -10,15 +10,15 @@ mangle(
     const name = element.querySelector('#name-and-version')
     if (!name) {
       throw new Error(
-        '[Brave Extensions Overrides] '
+        '[Crux Extensions Overrides] '
           + 'Could not find element. Has the ID changed?',
       )
     }
     name.insertAdjacentHTML(
       'afterend',
-      `<div ?hidden="\${!this.isBraveHosted_(this.data.id)}"
-            class="brave-hosted">
-          \$i18n{braveHosted}
+      `<div ?hidden="\${!this.isCruxHosted_(this.data.id)}"
+            class="crux-hosted">
+          \$i18n{cruxHosted}
        </div>`,
     )
   },
@@ -30,16 +30,16 @@ mangle(
     const warning = element.querySelector('#blocklisted-warning')
     if (!warning) {
       throw new Error(
-        '[Brave Extensions Overrides] '
+        '[Crux Extensions Overrides] '
           + 'Could not find #blocklisted-warning. Has the ID changed?',
       )
     }
     warning.insertAdjacentHTML(
       'afterend',
-      `<a id="brave-socket-learn-more" target="_blank"
+      `<a id="crux-socket-learn-more" target="_blank"
           ?hidden="\${!this.isFlaggedBySocket_(this.data.blocklistText)}"
-          href="$i18n{braveBlocklistedMalwareSocketLearnMoreUrl}"
-          aria-label="$i18n{braveBlocklistedMalwareSocketLearnMore}">
+          href="$i18n{cruxBlocklistedMalwareSocketLearnMoreUrl}"
+          aria-label="$i18n{cruxBlocklistedMalwareSocketLearnMore}">
         $i18n{learnMore}
       </a>`,
     )

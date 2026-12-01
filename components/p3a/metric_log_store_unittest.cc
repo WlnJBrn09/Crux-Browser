@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/p3a/metric_log_store.h"
+#include "crux/components/p3a/metric_log_store.h"
 
 #include <memory>
 #include <string>
@@ -12,16 +12,16 @@
 
 #include "base/containers/flat_set.h"
 #include "base/strings/string_number_conversions.h"
-#include "brave/components/p3a/metric_log_type.h"
-#include "brave/components/p3a/metric_names.h"
+#include "crux/components/p3a/metric_log_type.h"
+#include "crux/components/p3a/metric_names.h"
 #include "components/prefs/testing_pref_service.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
 namespace p3a {
 
-constexpr char kTestExpressMetric[] = "Brave.Test.ExpressMetric";
-constexpr char kTestUnknownMetric[] = "Brave.Test.UnknownMetric";
-constexpr char kTestDeferredMetric[] = "Brave.Test.DeferredMetric";
+constexpr char kTestExpressMetric[] = "Crux.Test.ExpressMetric";
+constexpr char kTestUnknownMetric[] = "Crux.Test.UnknownMetric";
+constexpr char kTestDeferredMetric[] = "Crux.Test.DeferredMetric";
 
 class P3AMetricLogStoreTest : public testing::Test,
                               public MetricLogStore::Delegate {

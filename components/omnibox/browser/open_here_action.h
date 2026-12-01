@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_OMNIBOX_BROWSER_OPEN_HERE_ACTION_H_
-#define BRAVE_COMPONENTS_OMNIBOX_BROWSER_OPEN_HERE_ACTION_H_
+#ifndef CRUX_COMPONENTS_OMNIBOX_BROWSER_OPEN_HERE_ACTION_H_
+#define CRUX_COMPONENTS_OMNIBOX_BROWSER_OPEN_HERE_ACTION_H_
 
 #include "components/omnibox/browser/actions/omnibox_action.h"
 #include "components/omnibox/browser/actions/omnibox_action_concepts.h"
@@ -26,4 +26,4 @@ class OpenHereAction : public OmniboxAction {
   ~OpenHereAction() override;
 };
 
-#endif  // BRAVE_COMPONENTS_OMNIBOX_BROWSER_OPEN_HERE_ACTION_H_
+#endif  // CRUX_COMPONENTS_OMNIBOX_BROWSER_OPEN_HERE_ACTION_H_

@@ -3,10 +3,10 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/brave_page_graph/common/buildflags.h"
+#include "crux/components/crux_page_graph/common/buildflags.h"
 
-#define BRAVE_COMPILER_GET_FUNCTION_FROM_EVAL                   \
-  IF_BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH, {                       \
+#define CRUX_COMPILER_GET_FUNCTION_FROM_EVAL                   \
+  IF_BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH, {                       \
     auto* page_graph_delegate = isolate->page_graph_delegate(); \
     if (V8_UNLIKELY(page_graph_delegate)) {                     \
       Tagged<Object> maybe_script = result->shared()->script(); \
@@ -21,4 +21,4 @@
 
 #include <v8/src/codegen/compiler.cc>
 
-#undef BRAVE_COMPILER_GET_FUNCTION_FROM_EVAL
+#undef CRUX_COMPILER_GET_FUNCTION_FROM_EVAL

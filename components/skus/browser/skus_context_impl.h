@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_SKUS_BROWSER_SKUS_CONTEXT_IMPL_H_
-#define BRAVE_COMPONENTS_SKUS_BROWSER_SKUS_CONTEXT_IMPL_H_
+#ifndef CRUX_COMPONENTS_SKUS_BROWSER_SKUS_CONTEXT_IMPL_H_
+#define CRUX_COMPONENTS_SKUS_BROWSER_SKUS_CONTEXT_IMPL_H_
 
 #include <memory>
 #include <string>
@@ -12,8 +12,8 @@
 #include "base/memory/raw_ref.h"
 #include "base/memory/scoped_refptr.h"
 #include "base/sequence_checker.h"
-#include "brave/components/skus/browser/rs/cxx/src/shim.h"
-#include "brave/components/skus/browser/skus_service_impl.h"
+#include "crux/components/skus/browser/rs/cxx/src/shim.h"
+#include "crux/components/skus/browser/skus_service_impl.h"
 #include "services/network/public/cpp/shared_url_loader_factory.h"
 #include "third_party/rust/cxx/v1/cxx.h"
 
@@ -72,4 +72,4 @@ class SkusContextImpl : public SkusContext {
 
 }  // namespace skus
 
-#endif  // BRAVE_COMPONENTS_SKUS_BROWSER_SKUS_CONTEXT_IMPL_H_
+#endif  // CRUX_COMPONENTS_SKUS_BROWSER_SKUS_CONTEXT_IMPL_H_

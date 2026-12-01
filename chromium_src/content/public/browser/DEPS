@@ -1,5 +1,5 @@
 include_rules = [
-  "+brave/components/brave_shields/core/common",
+  "+crux/components/crux_shields/core/common",
   "+components/services/storage/public/mojom/blob_storage_context.mojom.h",
   "+content/browser",
   "+content/common",

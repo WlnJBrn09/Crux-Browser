@@ -5,10 +5,10 @@
 
 substitutions:
   - description: |
-      Let BraveAvatarToolbarButton access AvatarToolbarButton's private state.
+      Let CruxAvatarToolbarButton access AvatarToolbarButton's private state.
 
-      Brave subclasses AvatarToolbarButton, so it needs friend access to the
+      Crux subclasses AvatarToolbarButton, so it needs friend access to the
       private members.
     add_friend:
       class_name: AvatarToolbarButton
-      friend_type: class BraveAvatarToolbarButton
+      friend_type: class CruxAvatarToolbarButton

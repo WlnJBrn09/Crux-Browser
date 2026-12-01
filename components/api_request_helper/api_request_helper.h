@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_API_REQUEST_HELPER_API_REQUEST_HELPER_H_
-#define BRAVE_COMPONENTS_API_REQUEST_HELPER_API_REQUEST_HELPER_H_
+#ifndef CRUX_COMPONENTS_API_REQUEST_HELPER_API_REQUEST_HELPER_H_
+#define CRUX_COMPONENTS_API_REQUEST_HELPER_API_REQUEST_HELPER_H_
 
 #include <memory>
 #include <optional>
@@ -19,7 +19,7 @@
 #include "base/time/time.h"
 #include "base/types/expected.h"
 #include "base/values.h"
-#include "brave/components/api_request_helper/sse_parser.h"
+#include "crux/components/api_request_helper/sse_parser.h"
 #include "net/traffic_annotation/network_traffic_annotation.h"
 #include "services/network/public/cpp/simple_url_loader.h"
 #include "services/network/public/cpp/simple_url_loader_stream_consumer.h"
@@ -284,4 +284,4 @@ void ParseJsonNonBlocking(std::string json,
 
 }  // namespace api_request_helper
 
-#endif  // BRAVE_COMPONENTS_API_REQUEST_HELPER_API_REQUEST_HELPER_H_
+#endif  // CRUX_COMPONENTS_API_REQUEST_HELPER_API_REQUEST_HELPER_H_

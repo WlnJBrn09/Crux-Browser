@@ -12,13 +12,13 @@
 #include "base/test/scoped_feature_list.h"
 #include "base/test/test_future.h"
 #include "base/values.h"
-#include "brave/browser/ai_chat/ai_chat_agent_profile_helper.h"
-#include "brave/browser/ai_chat/content_agent_tool_provider.h"
-#include "brave/browser/ai_chat/tools/target_test_util.h"
-#include "brave/components/ai_chat/core/browser/tools/tool.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/test_utils.h"
+#include "crux/browser/ai_chat/ai_chat_agent_profile_helper.h"
+#include "crux/browser/ai_chat/content_agent_tool_provider.h"
+#include "crux/browser/ai_chat/tools/target_test_util.h"
+#include "crux/components/ai_chat/core/browser/tools/tool.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/test_utils.h"
 #include "chrome/browser/actor/actor_keyed_service.h"
 #include "chrome/browser/actor/actor_keyed_service_factory.h"
 #include "chrome/browser/actor/actor_task.h"
@@ -50,7 +50,7 @@ const char kToolResultSuccessSubstring[] = "successful";
 // These tests verify, end to end, that the various content tools utilize
 // the Chromium actor framework successfully. They do not need to test all
 // edge cases with either the actor framework or the tool param parsing, since
-// that is covered by the chromium actor browser tests and the brave tool unit
+// that is covered by the chromium actor browser tests and the crux tool unit
 // tests. They are largely duplicates of the most simple test case in each
 // tool's Chromium actor browser test.
 class ContentAgentToolsTest : public InProcessBrowserTest {
@@ -402,7 +402,7 @@ IN_PROC_BROWSER_TEST_F(ContentAgentToolsTest, BlockExtensionStore) {
   // Also verify that other actions won't be able to execute against tabs
   // already on an extension store URL. Upstream moved the URL gating check into
   // ExecutionEngine (crrev.com/c/8111120), so we exercise it directly. The
-  // extension-store URL is rejected by the BRAVE_MAY_ACT_ON_URL_INTERNAL hook
+  // extension-store URL is rejected by the CRUX_MAY_ACT_ON_URL_INTERNAL hook
   // in the execution_engine.cc override.
   base::test::TestFuture<actor::MayActOnUrlBlockReason> block_reason;
   auto* actor_service =
@@ -417,7 +417,7 @@ IN_PROC_BROWSER_TEST_F(ContentAgentToolsTest, BlockExtensionStore) {
 
 // Companion to BlockExtensionStore that covers the page-action entry point
 // (the inlined page-action check in SafetyChecksForNextAction) rather than
-// the navigation one. Both share the BRAVE_MAY_ACT_ON_URL_INTERNAL hook in the
+// the navigation one. Both share the CRUX_MAY_ACT_ON_URL_INTERNAL hook in the
 // execution_engine.cc override, but they are separate call sites, so each is
 // exercised on its own. Upstream removed the standalone MayActOnTab method
 // (crrev.com/c/8151383), so this is now exercised end to end via a tool call
@@ -445,7 +445,7 @@ IN_PROC_BROWSER_TEST_F(ContentAgentToolsTest, BlockExtensionStorePageAction) {
   input.Set("click_count", "single");
 
   // A page action against a tab already on an extension store URL must be
-  // rejected by the page-action BRAVE_MAY_ACT_ON_URL_INTERNAL hook in the
+  // rejected by the page-action CRUX_MAY_ACT_ON_URL_INTERNAL hook in the
   // execution_engine.cc override.
   auto result = ExecuteToolAndWait(click_tool, *base::WriteJson(input),
                                    /*verify_success=*/false);

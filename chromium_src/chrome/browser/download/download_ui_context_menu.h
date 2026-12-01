@@ -3,20 +3,20 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_DOWNLOAD_DOWNLOAD_UI_CONTEXT_MENU_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_DOWNLOAD_DOWNLOAD_UI_CONTEXT_MENU_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_DOWNLOAD_DOWNLOAD_UI_CONTEXT_MENU_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_DOWNLOAD_DOWNLOAD_UI_CONTEXT_MENU_H_
 
 // Scrubs out code for histogram.
 #define RecordCommandsEnabled(...)      \
   RecordCommandsEnabled(__VA_ARGS__) {} \
   void RecordCommandsEnabled_Unused(__VA_ARGS__)
 
-// Add Brave's unittest as friend.
+// Add Crux's unittest as friend.
 #define DetachFromDownloadItem() \
   DetachFromDownloadItem();      \
   friend class DownloadBubbleTest
 
-// Add a decorator around upstream's GetMenuModel to insert Brave-specific
+// Add a decorator around upstream's GetMenuModel to insert Crux-specific
 // commands.
 #define GetMenuModel       \
   GetMenuModel_Chromium(); \
@@ -28,4 +28,4 @@
 #undef DetachFromDownloadItem
 #undef RecordCommandsEnabled
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_DOWNLOAD_DOWNLOAD_UI_CONTEXT_MENU_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_DOWNLOAD_DOWNLOAD_UI_CONTEXT_MENU_H_

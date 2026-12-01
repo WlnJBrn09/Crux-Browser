@@ -4,8 +4,8 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Exclude the Brave resources from every bundle.
+  - description: Exclude the Crux resources from every bundle.
     add_literal_to_variable:
       variable: BUNDLE_JS_EXCLUDES
-      literal: brave_resource_tools_extra_excludes
-      import: //brave/ui/webui/resources/tools/sources.gni
+      literal: crux_resource_tools_extra_excludes
+      import: //crux/ui/webui/resources/tools/sources.gni

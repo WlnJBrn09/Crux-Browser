@@ -3,26 +3,26 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/p3a/p3a_message.h"
+#include "crux/components/p3a/p3a_message.h"
 
 #include "base/time/time.h"
-#include "brave/components/p3a/metric_config.h"
-#include "brave/components/p3a/pref_names.h"
-#include "brave/components/p3a/uploader.h"
+#include "crux/components/p3a/metric_config.h"
+#include "crux/components/p3a/pref_names.h"
+#include "crux/components/p3a/uploader.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/scoped_user_pref_update.h"
 #include "components/prefs/testing_pref_service.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
 #if !BUILDFLAG(IS_IOS)
-#include "brave/components/brave_referrals/common/pref_names.h"
+#include "crux/components/crux_referrals/common/pref_names.h"
 #endif  // !BUILDFLAG(IS_IOS)
 
 namespace p3a {
 
 namespace {
 
-constexpr char kTestMetricName[] = "Brave.Test.Message";
+constexpr char kTestMetricName[] = "Crux.Test.Message";
 constexpr uint64_t kTestMetricValue = 3;
 
 }  // namespace
@@ -59,7 +59,7 @@ TEST_F(P3AMessageTest, Basic) {
       kTestMetricName, kTestMetricValue, meta_, kP3AUploadType, &kConfig);
 
   EXPECT_EQ(message,
-            "metric_name|Brave.Test.Message"
+            "metric_name|Crux.Test.Message"
             ";metric_value|3"
             ";channel|release"
             ";dtoi|none");
@@ -75,7 +75,7 @@ TEST_F(P3AMessageTest, Basic) {
                                       kP3AUploadType, &kNullAttrConfig);
 
   EXPECT_EQ(message_null_attr,
-            "metric_name|Brave.Test.Message"
+            "metric_name|Crux.Test.Message"
             ";metric_value|3"
             ";channel|release"
             ";dtoi|none");
@@ -102,7 +102,7 @@ TEST_F(P3AMessageTest, CustomAttributes) {
       kTestMetricName, kTestMetricValue, meta_, kP3AUploadType, &kConfig);
 
   EXPECT_EQ(message,
-            "metric_name|Brave.Test.Message"
+            "metric_name|Crux.Test.Message"
             ";metric_value|3"
             ";custom_color|blue"
             ";custom_size|large"
@@ -121,7 +121,7 @@ TEST_F(P3AMessageTest, CustomAttributes) {
                                       kP3AUploadType, &kMissingFirstConfig);
 
   EXPECT_EQ(message_missing_first,
-            "metric_name|Brave.Test.Message"
+            "metric_name|Crux.Test.Message"
             ";metric_value|3"
             ";custom_color|blue"
             ";dtoi|none");
@@ -138,7 +138,7 @@ TEST_F(P3AMessageTest, CustomAttributes) {
                                       kP3AUploadType, &kAllMissingConfig);
 
   EXPECT_EQ(message_all_missing,
-            "metric_name|Brave.Test.Message"
+            "metric_name|Crux.Test.Message"
             ";metric_value|3"
             ";dtoi|none");
 }

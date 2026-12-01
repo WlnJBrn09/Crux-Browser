@@ -4,13 +4,13 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: 'Make RequestAccessTokenNow virtual for BraveSyncAuthManager.'
+  - description: 'Make RequestAccessTokenNow virtual for CruxSyncAuthManager.'
     make_virtual:
       class_name: SyncAuthManager
       method_name: RequestAccessTokenNow
 
   - description: |-
-      Declare DetermineAccountToUse() for BraveSyncAuthManager to override.
+      Declare DetermineAccountToUse() for CruxSyncAuthManager to override.
 
       The base implementation, in the chromium_src .cc, falls back on the
       function of the same name in the .cc's anonymous namespace, which this
@@ -21,7 +21,7 @@ substitutions:
         virtual SyncAccountInfo DetermineAccountToUse(
             const signin::IdentityManager* identity_manager) const;
 
-  - description: 'Let BraveSyncAuthManager reach private members.'
+  - description: 'Let CruxSyncAuthManager reach private members.'
     add_friend:
       class_name: SyncAuthManager
-      friend_type: class BraveSyncAuthManager
+      friend_type: class CruxSyncAuthManager

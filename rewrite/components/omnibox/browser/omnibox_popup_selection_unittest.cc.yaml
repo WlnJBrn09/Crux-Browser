@@ -8,7 +8,7 @@ substitutions:
       Update the two EXPECT_EQ pairs that assert thumbs up/down
       selections are reachable.
 
-      Brave hides those buttons unconditionally on HISTORY_EMBEDDINGS matches
+      Crux hides those buttons unconditionally on HISTORY_EMBEDDINGS matches
       (see omnibox_popup_selection.cc.yaml), so the popup selection traversal
       wraps to (line=0, kNormal) instead of stepping into a thumbs button.
       The surrounding test structure — including the third sub-block that

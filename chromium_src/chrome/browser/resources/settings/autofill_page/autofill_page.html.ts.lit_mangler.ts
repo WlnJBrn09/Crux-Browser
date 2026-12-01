@@ -29,7 +29,7 @@ mangle((root) => {
   query(root, '#travelManagerButton').setAttribute('hidden', '')
 
   // Hide the whole "Related services" section, which only links to services
-  // Brave doesn't offer. Its rows stay in the DOM, since upstream resolves
+  // Crux doesn't offer. Its rows stay in the DOM, since upstream resolves
   // #passwordManagerButton as the control its passkeys child view is associated
   // with. <settings-section> sets `display: flex` on its host, which wins over
   // the `hidden` attribute, hence the inline style.
@@ -55,7 +55,7 @@ mangle((root) => {
   }
   autofillSettingsSection.setAttribute('style', 'display: none')
 
-  // Everything Brave adds becomes a row of the single category card.
+  // Everything Crux adds becomes a row of the single category card.
   // Email Aliases gets its own card, just before Payment methods. Its label is
   // only registered when the feature is enabled, which `$i18n{}` can't handle.
   query(root, '#paymentManagerButton').insertAdjacentHTML(
@@ -67,13 +67,13 @@ mangle((root) => {
         </category-reference-card>
       \` : ''}`)
 
-  // Brave supports autofill in private windows, so that toggle becomes the last
+  // Crux supports autofill in private windows, so that toggle becomes the last
   // row of the card rather than sitting under a header of its own.
   query(root, '.card-container').insertAdjacentHTML(
       'beforeend',
       `<settings-toggle-button id="autofillPrivateWindowsToggle"
           label="$i18n{autofillInPrivateSettingLabel}"
           sub-label="$i18n{autofillInPrivateSettingDesc}"
-          pref-key="brave.autofill_private_windows">
+          pref-key="crux.autofill_private_windows">
       </settings-toggle-button>`)
 })

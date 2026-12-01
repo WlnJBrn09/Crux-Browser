@@ -13,9 +13,9 @@ source_set("debounce") {
 
   deps = [
     "//base",
-    "//brave/browser:browser_process",
-    "//brave/components/debounce/core/browser",
-    "//brave/components/debounce/core/common",
+    "//crux/browser:browser_process",
+    "//crux/components/debounce/core/browser",
+    "//crux/components/debounce/core/common",
     "//chrome/browser/profiles",
     "//chrome/browser/profiles:profile",
     "//components/keyed_service/core",

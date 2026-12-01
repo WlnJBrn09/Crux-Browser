@@ -3,20 +3,20 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/infobars/web_discovery_infobar_content_view.h"
+#include "crux/browser/ui/views/infobars/web_discovery_infobar_content_view.h"
 
 #include <array>
 #include <limits>
 #include <utility>
 #include <vector>
 
-#include "brave/app/vector_icons/vector_icons.h"
-#include "brave/browser/ui/color/brave_color_id.h"
-#include "brave/browser/ui/views/infobars/custom_styled_label.h"
-#include "brave/browser/web_discovery/web_discovery_infobar_delegate.h"
-#include "brave/components/constants/url_constants.h"
-#include "brave/grit/brave_generated_resources.h"
-#include "brave/grit/brave_theme_resources.h"
+#include "crux/app/vector_icons/vector_icons.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/browser/ui/views/infobars/custom_styled_label.h"
+#include "crux/browser/web_discovery/web_discovery_infobar_delegate.h"
+#include "crux/components/constants/url_constants.h"
+#include "crux/grit/crux_generated_resources.h"
+#include "crux/grit/crux_theme_resources.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface_iterator.h"
 #include "chrome/browser/ui/singleton_tabs.h"
@@ -131,8 +131,8 @@ class WebDiscoveryInfoBarContentViewBackground : public views::Background {
             *rb.GetImageSkiaNamed(
                 view->GetWidget()->GetColorMode() ==
                         ui::ColorProviderKey::ColorMode::kDark
-                    ? IDR_BRAVE_WEB_DISCOVERY_INFOBAR_BG_GRAPHIC_DARK
-                    : IDR_BRAVE_WEB_DISCOVERY_INFOBAR_BG_GRAPHIC),
+                    ? IDR_CRUX_WEB_DISCOVERY_INFOBAR_BG_GRAPHIC_DARK
+                    : IDR_CRUX_WEB_DISCOVERY_INFOBAR_BG_GRAPHIC),
             skia::ImageOperations::RESIZE_BEST, view->size()),
         0, 0);
   }
@@ -165,7 +165,7 @@ void WebDiscoveryInfoBarContentView::OnThemeChanged() {
 
 void WebDiscoveryInfoBarContentView::AddedToWidget() {
   // When active tab is changed to others, infobar is also hidden.
-  // And it's added to widget again when brave search tab is activated.
+  // And it's added to widget again when crux search tab is activated.
   // When activated, infobar should be switched to proper layout again.
   SwitchChildLayout();
 }
@@ -331,25 +331,25 @@ void WebDiscoveryInfoBarContentView::InitChildrenForNarrowLayout() {
 std::unique_ptr<views::View> WebDiscoveryInfoBarContentView::GetMessage(
     int order,
     int line_height) {
-  const std::u16string brave_search_text =
-      l10n_util::GetStringUTF16(IDS_WEB_DISCOVERY_INFOBAR_MESSAGE_BRAVE_SEARCH);
+  const std::u16string crux_search_text =
+      l10n_util::GetStringUTF16(IDS_WEB_DISCOVERY_INFOBAR_MESSAGE_CRUX_SEARCH);
   const std::u16string more_info_text =
       l10n_util::GetStringUTF16(IDS_WEB_DISCOVERY_INFOBAR_MESSAGE_MORE_INFO);
   std::vector<size_t> offsets;
   const std::u16string message_text =
       l10n_util::GetStringFUTF16(IDS_WEB_DISCOVERY_INFOBAR_MESSAGE,
-                                 brave_search_text, more_info_text, &offsets);
+                                 crux_search_text, more_info_text, &offsets);
   auto message_label = std::make_unique<InfoBarStyledLabel>();
   message_label->SetLineHeight(line_height);
   message_label->SetText(message_text);
 
-  views::StyledLabel::RangeStyleInfo brave_search_style;
-  brave_search_style.custom_font = gfx::FontList("Poppins, Semi-Bold 14px");
-  brave_search_style.override_color =
+  views::StyledLabel::RangeStyleInfo crux_search_style;
+  crux_search_style.custom_font = gfx::FontList("Poppins, Semi-Bold 14px");
+  crux_search_style.override_color =
       GetColorProvider()->GetColor(kColorWebDiscoveryInfoBarMessage);
   message_label->AddStyleRange(
-      gfx::Range(offsets[0], offsets[0] + brave_search_text.length()),
-      brave_search_style);
+      gfx::Range(offsets[0], offsets[0] + crux_search_text.length()),
+      crux_search_style);
 
   views::StyledLabel::RangeStyleInfo more_info_style =
       views::StyledLabel::RangeStyleInfo::CreateForLink(
@@ -367,7 +367,7 @@ std::unique_ptr<views::View> WebDiscoveryInfoBarContentView::GetMessage(
       GetColorProvider()->GetColor(kColorWebDiscoveryInfoBarMessage);
   message_label->AddStyleRange(gfx::Range(0, offsets[0]), default_style);
   message_label->AddStyleRange(
-      gfx::Range(offsets[0] + brave_search_text.length(),
+      gfx::Range(offsets[0] + crux_search_text.length(),
                  message_text.length() - more_info_text.length()),
       default_style);
   message_label->SetProperty(
@@ -382,7 +382,7 @@ std::unique_ptr<views::View> WebDiscoveryInfoBarContentView::GetIcon(
     int order) {
   ui::ResourceBundle& rb = ui::ResourceBundle::GetSharedInstance();
   auto icon = std::make_unique<views::ImageView>(ui::ImageModel::FromImageSkia(
-      *rb.GetImageSkiaNamed(IDR_BRAVE_WEB_DISCOVERY_INFOBAR_ICON)));
+      *rb.GetImageSkiaNamed(IDR_CRUX_WEB_DISCOVERY_INFOBAR_ICON)));
   icon->SetProperty(
       views::kFlexBehaviorKey,
       views::FlexSpecification(views::MinimumFlexSizeRule::kPreferred,

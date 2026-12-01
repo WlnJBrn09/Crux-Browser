@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CONTENT_BROWSER_CONTENT_TOOL_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CONTENT_BROWSER_CONTENT_TOOL_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CONTENT_BROWSER_CONTENT_TOOL_H_
+#define CRUX_COMPONENTS_AI_CHAT_CONTENT_BROWSER_CONTENT_TOOL_H_
 
 #include <optional>
 #include <string>
 #include <vector>
 
-#include "brave/components/ai_chat/core/browser/tools/tool.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom-shared.h"
+#include "crux/components/ai_chat/core/browser/tools/tool.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom-shared.h"
 #include "content/public/browser/weak_document_ptr.h"
 #include "third_party/blink/public/mojom/content_extraction/script_tools.mojom-forward.h"
 
@@ -73,4 +73,4 @@ class ContentTool : public Tool {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CONTENT_BROWSER_CONTENT_TOOL_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CONTENT_BROWSER_CONTENT_TOOL_H_

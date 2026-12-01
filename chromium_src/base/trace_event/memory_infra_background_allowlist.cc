@@ -9,9 +9,9 @@ namespace base::trace_event {
 
 namespace {
 
-bool IsMemoryAllocatorDumpNameInBraveAllowlist(const std::string& name) {
+bool IsMemoryAllocatorDumpNameInCruxAllowlist(const std::string& name) {
   if (name.starts_with(
-          "extensions/value_store/Extensions.Database.Open.BraveWallet/")) {
+          "extensions/value_store/Extensions.Database.Open.CruxWallet/")) {
     return true;
   }
   if (name.starts_with("extensions/value_store/"

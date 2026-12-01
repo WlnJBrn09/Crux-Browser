@@ -3,9 +3,9 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-# NOTE: The Brave `TestLauncher` subclass method definitions stay in the
+# NOTE: The Crux `TestLauncher` subclass method definitions stay in the
 # chromium_src wrapper. This plaster renames the upstream method definitions to
-# `TestLauncher_ChromiumImpl` and routes results through the Brave `OnTestResult`
+# `TestLauncher_ChromiumImpl` and routes results through the Crux `OnTestResult`
 # hook, replacing the two `#define`s the wrapper used to apply around its
 # `#include` of this source.
 substitutions:
@@ -16,7 +16,7 @@ substitutions:
       rename: TestLauncher_ChromiumImpl
 
   - description: |
-      Route recorded results through the Brave OnTestResult hook
+      Route recorded results through the Crux OnTestResult hook
 
       OnTestResult is the virtual injected into TestLauncher_ChromiumImpl; being
       called here (from base-class code) is why it must exist on the base.

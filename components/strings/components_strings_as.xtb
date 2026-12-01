@@ -260,7 +260,7 @@
 <translation id="1422930527989633628">নিকটৱৰ্তী ডিভাইচ ব্লুটুথ ডিভাইচসমূহ বিচাৰিবলৈ অনুমতি বিচাৰিব পাৰে</translation>
 <translation id="142559998533702194">আপল’ড বিফল হ’ল</translation>
 <translation id="1426410128494586442">হয়</translation>
-<translation id="1899961398372446111">Brave ব্ৰাউজাৰে সংবেদনশীল তথ্য দেখুৱাবলৈ চেষ্টা কৰি আছে</translation>
+<translation id="1899961398372446111">Crux ব্ৰাউজাৰে সংবেদনশীল তথ্য দেখুৱাবলৈ চেষ্টা কৰি আছে</translation>
 <translation id="1428146450423315676">ষ্টেকাৰ ৭</translation>
 <translation id="142858679511221695">ক্লাউড ব্যৱহাৰকাৰী</translation>
 <translation id="1429080515485835353">ছেল্ফ-এডহেছিভ ফিল্ম</translation>
@@ -368,7 +368,7 @@
 <translation id="1611854593425834707">কাষ্ট কৰিবলৈ ডিভাইচৰ সূচী বন্ধ কৰক</translation>
 <translation id="1615178538289490617"><ph name="PORT_NAME"/>ৰ এক্সেছ প্ৰত্যাহাৰ কৰক</translation>
 <translation id="1615402009686901181">প্ৰশাসকৰ নীতিয়ে গোপনীয় সমল দৃশ্যমান হৈ থাকোঁতে স্ক্ৰীন কেপচাৰ অক্ষম কৰে</translation>
-<translation id="5716510827141729993">এই পৃষ্ঠাখন সম্পৰ্কে Brave Searchক সোধক</translation>
+<translation id="3898332460588192060">এই পৃষ্ঠাখন সম্পৰ্কে Crux Searchক সোধক</translation>
 <translation id="1619007254056372606">ডিভাইচত থকা ছাইটৰ ডেটা পৰিচালনা কৰক</translation>
 <translation id="1619648179761984213"><ph name="USER_DISPLAY_NAME"/>এ এটা টেব আঁতৰাইছে</translation>
 <translation id="1620510694547887537">কেমেৰা</translation>
@@ -484,7 +484,7 @@
 <translation id="180757923930449935">(৬৪-বিট এমুলে’ট কৰা)</translation>
 <translation id="180991881384371158">আপোনাৰ CVC আপোনাৰ কাৰ্ডৰ পিছফালে আছে। এইটো স্বাক্ষৰ বাকচৰ একেবাৰে ওপৰৰ সোঁফালে থকা অন্তিম ৩ টা অংক।</translation>
 <translation id="1810391395243432441">আপোনাৰ স্ক্ৰীন লকৰ জৰিয়তে পাছৱৰ্ড সুৰক্ষিত কৰক</translation>
-<translation id="7568195494933907255">আপুনি কাৰ্ডখন ছেভ কৰি থোৱা থাকিলে ক্ষিপ্ৰভাৱে পৰিশোধ কৰক। কাৰ্ডৰ সবিশেষ আপোনাৰ ডিভাইচৰ Braveত ছেভ কৰা হয়।</translation>
+<translation id="7568195494933907255">আপুনি কাৰ্ডখন ছেভ কৰি থোৱা থাকিলে ক্ষিপ্ৰভাৱে পৰিশোধ কৰক। কাৰ্ডৰ সবিশেষ আপোনাৰ ডিভাইচৰ Cruxত ছেভ কৰা হয়।</translation>
 <translation id="1812527064848182527">লেণ্ডস্কে’প</translation>
 <translation id="18139523105317219">EDI পাৰ্টিৰ নাম</translation>
 <translation id="1816436748874040213">শ্বেয়াৰ কৰা টেবসমূহ স্ক্ৰল আৰু জুম কৰিবলৈ ক’ব পাৰে</translation>
@@ -577,7 +577,7 @@
 <translation id="1978555033938440688">ফাৰ্মৱেৰৰ সংস্কৰণ</translation>
 <translation id="1979156660928743046">মিডিয়াৰ তথ্য</translation>
 <translation id="1980625250417123895">মোৰ সৈতে ব্ৰেইনষ্টৰ্ম কৰক</translation>
-<translation id="8152900367508796729">আপোনাৰ সন্ধান, শ্ৰেষ্ঠ মিল আৰু সেইসমূহৰ পৃষ্ঠাত থকা সমল Braveলৈ পঠিওৱা হয়। এয়া মানৱ পৰ্যালোচকে AI উন্নত কৰিবলৈ ব্যৱহাৰ নকৰে। আপোনাৰ প্ৰতিষ্ঠানে এই ছেটিংসমূহ যিকোনো সময়তে সলনি কৰিব পাৰে।</translation>
+<translation id="8152900367508796729">আপোনাৰ সন্ধান, শ্ৰেষ্ঠ মিল আৰু সেইসমূহৰ পৃষ্ঠাত থকা সমল Cruxলৈ পঠিওৱা হয়। এয়া মানৱ পৰ্যালোচকে AI উন্নত কৰিবলৈ ব্যৱহাৰ নকৰে। আপোনাৰ প্ৰতিষ্ঠানে এই ছেটিংসমূহ যিকোনো সময়তে সলনি কৰিব পাৰে।</translation>
 <translation id="1988881251331415125">যদি বানান ঠিকে আছে, <ph name="BEGIN_LINK"/>সংযোগ সম্পৰ্কীয় ডায়গন’ষ্টিক্স চলাই চাওক<ph name="END_LINK"/>।</translation>
 <translation id="1991370806334788445">তৃতীয় পক্ষৰ কুকিসমূহক অনুমতি দি চাওক, যাৰ ফলত ব্ৰাউজিং সুৰক্ষিত হ’ব কিন্তু ছাইটৰ সুবিধাসমূহে আশা কৰা কাম কৰাৰ সম্ভাৱনা অধিক থাকে।</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -906,7 +906,7 @@
 <translation id="251033673027346551"><ph name="BEGIN_LINK"/>ডেটা আৰু গোপনীয়তাৰ অগ্ৰাধিকাৰ<ph name="END_LINK"/> পৰিচালনা কৰিবলৈ Google Walletলৈ যাওক।</translation>
 <translation id="2512101340618156538">অনুমতি নাই (ডিফ’ল্ট)</translation>
 <translation id="4242019586733557890">Cruxক ডিফ’ল্ট ব্ৰাউজাৰ বুটাম হিচাপে ছেট কৰক, iOS ছেটিঙত Cruxক ছিষ্টেমৰ ডিফ’ল্ট ব্ৰাউজাৰ হিচাপে ছেট কৰিবলৈ এণ্টাৰ টিপক</translation>
-<translation id="4720335700993112610"><ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>ত আপোনাৰ Brave একাউণ্টৰ অন্য ধৰণৰ ব্ৰাউজিঙৰ ইতিহাস থাকিব পাৰে, যেনে - আপোনাৰ <ph name="BEGIN_LINK_GAA"/>Gemini এপৰ কাৰ্যকলাপ<ph name="END_LINK_GAA"/>ত স্বয়ংক্ৰিয় ব্ৰাউজৰ বাবে চোৱাৰ কাৰ্য</translation>
+<translation id="4720335700993112610"><ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>ত আপোনাৰ Crux একাউণ্টৰ অন্য ধৰণৰ ব্ৰাউজিঙৰ ইতিহাস থাকিব পাৰে, যেনে - আপোনাৰ <ph name="BEGIN_LINK_GAA"/>Gemini এপৰ কাৰ্যকলাপ<ph name="END_LINK_GAA"/>ত স্বয়ংক্ৰিয় ব্ৰাউজৰ বাবে চোৱাৰ কাৰ্য</translation>
 <translation id="2515629240566999685">আপোনাৰ অঞ্চলৰ ছিংগনেল পৰীক্ষা কৰি থকা হৈছে</translation>
 <translation id="2518584823165598232">এই কাৰ্ডখন উপলব্ধ নহয়। অনুগ্ৰহ কৰি আপোনাৰ কাৰ্ড প্ৰদানকাৰীৰ সৈতে যোগাযোগ কৰক।</translation>
 <translation id="2521385132275182522">তলৰ অংশৰ সোঁফালে ষ্টে'পল কৰক</translation>
@@ -976,7 +976,7 @@
 <translation id="2625385379895617796">আপোনাৰ ঘড়ীৰ সময় আগবাঢ়ি আছে</translation>
 <translation id="262745152991669301">ইউএছবি ডিভাইচৰ সৈতে সংযোগ কৰিবলৈ বিচাৰিব পাৰে</translation>
 <translation id="2627847595568876492">PDFৰ পৰা পাঠ আহৰণ কৰি থকা হৈছে...</translation>
-<translation id="6484547507342500969">এই ছাৰ্ভাৰটোৱে এইটো <ph name="DOMAIN"/> বুলি প্ৰমাণ কৰিব নোৱাৰিলে, কিয়নো ই এনে এখন সুৰক্ষা সম্পৰ্কীয় প্ৰমাণপত্ৰ ব্যৱহাৰ কৰি আছে যিখন Brave বা আপোনাৰ ছিষ্টেমৰ কনফিগাৰেশ্বনে ৱেব ট্ৰেফিক এনক্ৰিপশ্বনৰ বাবে বিশ্বাসযোগ্য বুলি গণ্য নকৰে। এয়া কোনো ভুল কনফিগাৰেশ্বনৰ বাবে বা কোনো আক্ৰমণকাৰীয়ে আপোনাৰ সংযোগ অৱৰোধ কৰাৰ বাবে হ’ব পাৰে।</translation>
+<translation id="6484547507342500969">এই ছাৰ্ভাৰটোৱে এইটো <ph name="DOMAIN"/> বুলি প্ৰমাণ কৰিব নোৱাৰিলে, কিয়নো ই এনে এখন সুৰক্ষা সম্পৰ্কীয় প্ৰমাণপত্ৰ ব্যৱহাৰ কৰি আছে যিখন Crux বা আপোনাৰ ছিষ্টেমৰ কনফিগাৰেশ্বনে ৱেব ট্ৰেফিক এনক্ৰিপশ্বনৰ বাবে বিশ্বাসযোগ্য বুলি গণ্য নকৰে। এয়া কোনো ভুল কনফিগাৰেশ্বনৰ বাবে বা কোনো আক্ৰমণকাৰীয়ে আপোনাৰ সংযোগ অৱৰোধ কৰাৰ বাবে হ’ব পাৰে।</translation>
 <translation id="2628224721443278970">Microsoft OneDriveত ছাইন ইন কৰক</translation>
 <translation id="2631059741268498165">আপোনাৰ প্ৰশাসকে এই ডিভাইচটো অক্ষম হৈ থকাৰ সময়ত ইয়াৰ অৱস্থান নিৰ্ধাৰণ কৰিছে। এইটো পুনৰ সক্ষম কৰা হৈছে আৰু এইটো ব্যৱহাৰ কৰিবলৈ সাজু।</translation>
 <translation id="2634124572758952069"><ph name="HOST_NAME"/>ৰ ছাৰ্ভাৰৰ IP ঠিকনাটো বিচাৰি পোৱা নগ’ল।</translation>
@@ -1186,7 +1186,7 @@
 <translation id="3030331669969285614">এই ফ্লেগসমূহে কোনো উল্লেখনীয় সালসলনি কৰাত বাধা দিয়ে অথবা সেয়া পূৰ্বাৱস্থালৈ নিয়ে আৰু সেইটো এক সীমিত সময়ৰ বাবেহে উপলব্ধ হ’ব।</translation>
 <translation id="1164711204843767765">আপোনাৰ ঘৰৰ ঠিকনাটোৱে সমগ্ৰ Crux সেৱাত আপোনাৰ কামসমূহ কৰাত আপোনাক সহায় কৰিব পাৰে, যেনে, অধিক প্ৰাসংগিক Search ফলাফল আৰু Crux Mapsত দিক্-নিৰ্দেশনা লাভ কৰা। আপুনি <ph name="BEGIN_LINK"/>আপোনাৰ Crux একাউণ্ট <ph name="ACCOUNT"/><ph name="END_LINK"/>ত নিজৰ ঠিকনা সম্পাদনা কৰিব বা মচিব পাৰে।</translation>
 <translation id="3033777742142108756">বৰ্তমান ম’শ্বন আৰু পোহৰৰ ছেন্সৰৰ অনুমতি দিয়া হৈছে</translation>
-<translation id="853276203654056047">Cruxত Brave Search</translation>
+<translation id="232214647395863915">Cruxত Crux Search</translation>
 <translation id="3034526003882782781">স্ক্ৰ’ল কৰা আৰু জুম কৰাৰ অনুমতি দিয়া আছে</translation>
 <translation id="3037177537145227281">মূল্য ট্ৰেক কৰি থকা হৈছে</translation>
 <translation id="3037605927509011580">আমি দুঃখিত!</translation>
@@ -1253,7 +1253,7 @@
 <translation id="4830477757371297830">এই ছেটিংসমূহ সক্ষম কৰিবলৈ আৰু আপোনাৰ Crux একাউণ্টৰ পৰা তথ্য ব্যৱহাৰ কৰিবলৈ স্বয়ংক্ৰিয়ভাৱে পূৰ হোৱা সুবিধাৰ ছেটিঙলৈ যাওক</translation>
 <translation id="3141093262818886744">তথাপি খোলক</translation>
 <translation id="3141337053413339205">এই টেবটোলৈ যাওক।</translation>
-<translation id="3144458715650412431">পৰীক্ষামূলক নীতি প্ৰয়োগ কৰা হৈছে। Braveত সেয়া পৰ্যালোচনা আৰু ৰিছেট কৰক://policy/test. প্ৰশাসকৰ নীতি প্ৰয়োগ কৰা নহ’ব।</translation>
+<translation id="3144458715650412431">পৰীক্ষামূলক নীতি প্ৰয়োগ কৰা হৈছে। Cruxত সেয়া পৰ্যালোচনা আৰু ৰিছেট কৰক://policy/test. প্ৰশাসকৰ নীতি প্ৰয়োগ কৰা নহ’ব।</translation>
 <translation id="3145945101586104090">সঁহাৰি ডিক’ড কৰিবলৈ সক্ষম নহ’ল</translation>
 <translation id="3150653042067488994">ছাৰ্ভাৰৰ অস্থায়ী আসোঁৱাহ</translation>
 <translation id="4238461807095247643">শ্বীট সৃষ্টি কৰাৰ বুটাম, এখন নতুন Crux Sheet ক্ষিপ্ৰতাৰে সৃষ্টি কৰিবলৈ সক্ৰিয় কৰক</translation>
@@ -1437,7 +1437,7 @@
 <translation id="3461824795358126837">হাইলাইটাৰ</translation>
 <translation id="3462200631372590220">এডভাঞ্চখিনি লুকুৱাওক</translation>
 <translation id="4022994569606205921"><ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Cruxক এই পৃষ্ঠাখনৰ বিষয়ে সুধিবলৈ এণ্টাৰ টিপক</translation>
-<translation id="3465972433695735758">এই PDFটো এক্সেছ কৰিব নোৱাৰি। পাঠখিনি আহৰণ কৰা হ’ল, Brave AIএ সঞ্চালন কৰা</translation>
+<translation id="3465972433695735758">এই PDFটো এক্সেছ কৰিব নোৱাৰি। পাঠখিনি আহৰণ কৰা হ’ল, Crux AIএ সঞ্চালন কৰা</translation>
 <translation id="3468054117417088249"><ph name="TAB_SWITCH_SUFFIX"/>, বৰ্তমান খোলা আছে, খোলা থকা টেবটোলৈ যাবলৈ টেব আৰু তাৰ পাছত এণ্টাৰ দবাওক</translation>
 <translation id="710569555563138608"><ph name="CLOSE_INCOGNITO_WINDOWS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, বৰ্তমান খোল খাই থকা আটাইবোৰ ইনক’গনিট’ ৱিণ্ড’ বন্ধ কৰিবলৈ টেব টিপক আৰু তাৰ পাছত এণ্টাৰ টিপক</translation>
 <translation id="3472469028191701821">নতুন টেবত খোলে</translation>
@@ -1608,7 +1608,7 @@
 <translation id="3519972404343956940">Cruxক পাছৱৰ্ডসমূহ স্বয়ংক্রিয়ভাৱে পূৰ কৰিবলৈ আপোনাৰ ফিংগাৰপ্ৰিণ্টৰ আৰু প্ৰয়োজন নাই</translation>
 <translation id="3729811201279509483">মেনুৱেলী টেব যোগ দিয়ক</translation>
 <translation id="3732370487905329239">আনুমানিক ডেলিভাৰীৰ তাৰিখ</translation>
-<translation id="8656776619448807468">Brave ব্ৰাউজাৰে <ph name="APP_NAME"/>ত আপোনাৰ সংবেদনশীল তথ্য পূৰ কৰিবলৈ চেষ্টা কৰি আছে।</translation>
+<translation id="8656776619448807468">Crux ব্ৰাউজাৰে <ph name="APP_NAME"/>ত আপোনাৰ সংবেদনশীল তথ্য পূৰ কৰিবলৈ চেষ্টা কৰি আছে।</translation>
 <translation id="3738166223076830879">আপোনাৰ প্ৰশাসকে আপোনাৰ ব্ৰাউজাৰটো পৰিচালনা কৰে।</translation>
 <translation id="3739842843727261045">থাম্বছ আপে আপুনি এই ফলাফলসমূহ লাইক কৰা বুলি মতামত দাখিল কৰে</translation>
 <translation id="3740447166056383374">প্ৰতিলিপি কৰাৰ আগতে পৰ্যালোচনাৰ প্ৰয়োজন</translation>
@@ -1794,7 +1794,7 @@
 <translation id="4059523390906550209">সংবেদনশীল ডেটা সুৰক্ষাৰ বিষয়ে অধিক জানক</translation>
 <translation id="4060883793524802469">তালিকাৰ পৰা আঁতৰাওক</translation>
 <translation id="4061573458783426621">স্কেনটো OneDriveত ছেভ কৰিব নোৱাৰি</translation>
-<translation id="7022955130848497285">আপুনি ছেটিং সলনি কৰাৰ আগতে Braveএ এয়া আপুনিয়েই বুলি সত্যাপন কৰিব বিচাৰে</translation>
+<translation id="7022955130848497285">আপুনি ছেটিং সলনি কৰাৰ আগতে Cruxএ এয়া আপুনিয়েই বুলি সত্যাপন কৰিব বিচাৰে</translation>
 <translation id="4067774859633143413">পূৰ্ণ স্ক্ৰীনৰ পৰা বাহিৰ হ'বলৈ আৰু ডাউনল'ড চাবলৈ, |<ph name="ACCELERATOR"/>| টিপি হেঁচি ৰাখক</translation>
 <translation id="4067947977115446013">মান্য ঠিকনা দিয়ক</translation>
 <translation id="4072486802667267160">আপোনাৰ অৰ্ডাৰ প্ৰক্ৰিয়া চলি থকা অৱস্থাত কোনো আসোঁৱাহ হৈছে। অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক।</translation>
@@ -2083,7 +2083,7 @@
 <translation id="4506599922270137252">ছিষ্টেমৰ প্ৰশাসকৰ সৈতে সংযোগ কৰি থকা হৈছে</translation>
 <translation id="4506763601327080673">এটা ৰূপৰেখাৰ খচৰা প্ৰস্তুত কৰক</translation>
 <translation id="450710068430902550">প্ৰশাসকৰ সৈতে শ্বেয়াৰ কৰি থকা হৈছে</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, এই পৃষ্ঠাখন Brave Translateৰ জৰিয়তে অনুবাদ কৰিবলৈ প্ৰথমে টেব আৰু তাৰ পাছত এণ্টাৰ টিপক</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, এই পৃষ্ঠাখন Crux Translateৰ জৰিয়তে অনুবাদ কৰিবলৈ প্ৰথমে টেব আৰু তাৰ পাছত এণ্টাৰ টিপক</translation>
 <translation id="4510703642214459906">স্থান</translation>
 <translation id="8858345265077415689">Crux আৰু আপোনাৰ Crux একাউণ্ট (<ph name="ACCOUNT_EMAIL"/>)ৰ কার্ড আৰু ঠিকনাসমূহ। আপুনি সেইবোৰ <ph name="BEGIN_LINK"/>ছেটিংসমূহ<ph name="END_LINK"/>ত পৰিচালনা কৰক।</translation>
 <translation id="451601984112574365">সেউজীয়া ৩</translation>
@@ -2299,7 +2299,7 @@
 <translation id="4881808915112408168">২৪ x ৩১.৫ ইঞ্চি</translation>
 <translation id="4882314601499260499">কোনো ব্যৱহাৰকাৰীৰ নীতি প্ৰয়োগ কৰা হোৱা নাই। ব্যৱহাৰকাৰীৰ নীতি ব্যৱহাৰ কৰিবলৈ, আপোনাৰ প্ৰতিষ্ঠানে <ph name="LINK_BEGIN"/>আপোনাৰ ড’মেইনটো সত্যাপন কৰিব<ph name="LINK_END"/>ই লাগিব।</translation>
 <translation id="4885256590493466218">চেকআউট কৰাৰ সময়ত <ph name="CARD_DETAIL"/>ৰ জৰিয়তে পৰিশোধ কৰক</translation>
-<translation id="4300808005160908299">আপুনি ছেটিং সলনি কৰাৰ আগতে Brave ব্ৰাউজাৰে এয়া আপুনিয়েই বুলি সত্যাপন কৰিব বিচাৰে</translation>
+<translation id="4300808005160908299">আপুনি ছেটিং সলনি কৰাৰ আগতে Crux ব্ৰাউজাৰে এয়া আপুনিয়েই বুলি সত্যাপন কৰিব বিচাৰে</translation>
 <translation id="4887406273302438710">Windows Helloৰ জৰিয়তে পাছৱৰ্ড সুৰক্ষিত কৰক</translation>
 <translation id="4887435305021446590">Gmail খোলক</translation>
 <translation id="4887785555357166111">ভিডিঅ’ ফ্ৰে’ম ছেভ কৰক</translation>
@@ -2368,7 +2368,7 @@
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Site Search আৰু আপোনাৰ ডিফ’ল্ট সন্ধান ইঞ্জিন পৰিচালনা কৰিবলৈ প্ৰথমে টেব আৰু তাৰ পাছত এণ্টাৰ টিপক</translation>
 <translation id="4996709766489151157">যোগাযোগৰ তথ্য পূৰ কৰা হৈছে</translation>
 <translation id="4998950033665438990">একক মুখাৱয়ব</translation>
-<translation id="2033688757301422080">Brave Searchৰ AI ম’ড</translation>
+<translation id="2438159095029543373">Crux Searchৰ AI ম’ড</translation>
 <translation id="5001338033791319371">পূৰ্ণ স্ক্ৰীনৰ পৰা বাহিৰ হ’বলৈ আৰু ডাউনল’ড চাবলৈ, একেবাৰে ওপৰৰ পৰা টানি আনক আৰু উভতি যোৱাৰ বুটামটো স্পৰ্শ কৰক</translation>
 <translation id="5001526427543320409">তৃতীয় পক্ষৰ কুকি</translation>
 <translation id="5007344584818503324">শ্বেয়াৰ কৰা টেবৰ গোটৰ কাৰ্যকলাপ</translation>
@@ -2429,7 +2429,7 @@
 <translation id="5089810972385038852">ৰাজ্য</translation>
 <translation id="5093232627742069661">Z-ফ'ল্ড</translation>
 <translation id="5093417502834168387">ছাইন ইন কৰোঁতে সমস্যা হৈছে নেকি? অন্য ধৰণে চেষ্টা কৰক</translation>
-<translation id="4906192414477726331">এই ছাৰ্ভাৰটোৱে এয়া <ph name="DOMAIN"/> বুলি প্ৰমাণ কৰিব নোৱাৰিলে; ইয়াৰ সুৰক্ষা সম্পৰ্কীয় প্ৰমাণপত্ৰ Braveএ বিশ্বাস নকৰে। এয়া কোনো ভুল কনফিগাৰেশ্বনৰ বাবে বা কোনো আক্ৰমণকাৰীয়ে আপোনাৰ সংযোগ অৱৰোধ কৰাৰ বাবে হ’ব পাৰে।</translation>
+<translation id="4906192414477726331">এই ছাৰ্ভাৰটোৱে এয়া <ph name="DOMAIN"/> বুলি প্ৰমাণ কৰিব নোৱাৰিলে; ইয়াৰ সুৰক্ষা সম্পৰ্কীয় প্ৰমাণপত্ৰ Cruxএ বিশ্বাস নকৰে। এয়া কোনো ভুল কনফিগাৰেশ্বনৰ বাবে বা কোনো আক্ৰমণকাৰীয়ে আপোনাৰ সংযোগ অৱৰোধ কৰাৰ বাবে হ’ব পাৰে।</translation>
 <translation id="5096066272198024688">আপোনাৰ তথ্য ছেভ কৰি থকা হৈছে...</translation>
 <translation id="5097099694988056070">PU/RAMৰ ব্যৱহাৰৰ দৰে ডিভাইচৰ পৰিসংখ্যা</translation>
 <translation id="5097468150760963273">২৭ x ৩৯ ইঞ্চি</translation>
@@ -2447,7 +2447,7 @@
 <translation id="5115232566827194440">সীমাবদ্ধ পৰিচালিত অতিথিৰ ছেশ্বন অ’ভাৰৰাইড</translation>
 <translation id="5115563688576182185">(৬৪ বিট)</translation>
 <translation id="5116015291385561204">সংবেদনশীল তথ্য স্বয়ংক্ৰিয়ভাৱে পূৰ হ’বলৈ এয়া আপুনিয়েই বুলি সত্যাপন কৰক</translation>
-<translation id="2995025030822668865">Brave Searchৰ ফলাফল ছাইডৰ পেনেলত উপলব্ধ</translation>
+<translation id="6694370391229642074">Crux Searchৰ ফলাফল ছাইডৰ পেনেলত উপলব্ধ</translation>
 <translation id="5122786942953798871">এনভেল’প (কপাহী)</translation>
 <translation id="5123063207673082822">সপ্তাহৰ অন্ত</translation>
 <translation id="5124797626438336458">এতিয়া ক্ৰয় কৰি পাছত পৰিশোধ কৰকৰ আসোঁৱাহ দেখুওৱা স্ক্ৰীন অৰ্ধ উচ্চতাত খোলা হৈছে।</translation>
@@ -2750,7 +2750,7 @@
 <translation id="5610142619324316209">সংযোগ পৰীক্ষা কৰক</translation>
 <translation id="5610807607761827392">আপুনি কার্ড আৰু ঠিকনাসমূহ <ph name="BEGIN_LINK"/>ছেটিংসমূহ<ph name="END_LINK"/>ত পৰিচালনা কৰিব পাৰে।</translation>
 <translation id="5611398002774823980">একাউণ্টত ছেভ কৰক</translation>
-<translation id="2012723355262040739">Brave Translateৰ জৰিয়তে এই পৃষ্ঠাখন অনুবাদ কৰক</translation>
+<translation id="970639264920395051">Crux Translateৰ জৰিয়তে এই পৃষ্ঠাখন অনুবাদ কৰক</translation>
 <translation id="5612720917913232150"><ph name="URL"/>এ আপোনাৰ কম্পিউটাৰৰ অৱস্থান জানিব খোজে</translation>
 <translation id="5613117810542399920">এন’টেশ্বন পুনৰ কৰা হৈছে</translation>
 <translation id="5613958591683399697"><ph name="ENGINE_NAME"/>ক সোধক</translation>
@@ -2908,7 +2908,7 @@
 <translation id="6041757544816602030">আপোনাৰ অন্য ডিভাইচসমূহৰ ইতিহাস পাবলৈ এইগৰাকী আপুনি বুলি সত্যাপন কৰক আৰু আপোনাৰ ইতিহাস আৰু টেব ছিংক কৰক। আপুনি যিকোনো সময়তে ছেটিঙত ছিংক কৰা বন্ধ কৰিব পাৰে। Cruxএ আপোনাৰ ইতিহাসৰ ওপৰত ভিত্তি কৰি Search আৰু অন্য সেৱা ব্যক্তিগতকৰণ কৰিব পাৰে।</translation>
 <translation id="5895138241574237353">ৰিষ্টাৰ্ট কৰক</translation>
 <translation id="5895187275912066135">জাৰি কৰা তাৰিখ</translation>
-<translation id="3476147989326158506">Braveএ সংবেদনশীল তথ্য দেখুৱাবলৈ চেষ্টা কৰি আছে</translation>
+<translation id="3476147989326158506">Cruxএ সংবেদনশীল তথ্য দেখুৱাবলৈ চেষ্টা কৰি আছে</translation>
 <translation id="5898767305816764989">থাম্বছ আপ বুটাম, আপুনি <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/> ভাল পাইছে বুলি মতামত দাখিল কৰিবলৈ Enter টিপক</translation>
 <translation id="5901630391730855834">হালধীয়া</translation>
 <translation id="5902204772823742902">Google Walletত সুৰক্ষিতভাৱে চালকৰ অনুজ্ঞাপত্ৰ যোগ দিয়ক</translation>
@@ -3044,8 +3044,8 @@
 <translation id="6107864469867367783"><ph name="USER_DISPLAY_NAME"/>এ গোটৰ নামটো সলনি কৰিছে</translation>
 <translation id="6107924765192360631">লিখাৰ পৰামৰ্শ লাভ কৰিবলৈ মাত্ৰ কেইটামান শব্দ অথবা প্ৰথম খচৰাৰে আৰম্ভ কৰক।</translation>
 <translation id="6108580855199168381">প্ৰমাণপত্ৰৰ সবিশেষ</translation>
-<translation id="5539282829066374332">Braveত আপোনাৰ সন্ধান ইঞ্জিন</translation>
-<translation id="1715537866439612181">আপোনাৰ সন্ধান, শ্ৰেষ্ঠ মিল আৰু সেইসমূহৰ পৃষ্ঠাত থকা সমল Braveলৈ পঠিওৱা হয় আৰু সেয়া এই সুবিধাটো উন্নত কৰিবলৈ মানৱ পৰ্যালোচকে চাব পাৰে।</translation>
+<translation id="5539282829066374332">Cruxত আপোনাৰ সন্ধান ইঞ্জিন</translation>
+<translation id="1715537866439612181">আপোনাৰ সন্ধান, শ্ৰেষ্ঠ মিল আৰু সেইসমূহৰ পৃষ্ঠাত থকা সমল Cruxলৈ পঠিওৱা হয় আৰু সেয়া এই সুবিধাটো উন্নত কৰিবলৈ মানৱ পৰ্যালোচকে চাব পাৰে।</translation>
 <translation id="6111759749003439722">এই ডিভাইচটোত অন্য এপ্‌ আৰু সেৱা এক্সেছ কৰিবলৈ বিচাৰিব পাৰে</translation>
 <translation id="6116338172782435947">ক্লিপব’ৰ্ডলৈ প্ৰতিলিপি কৰা পাঠ আৰু প্ৰতিচ্ছবি চাওক</translation>
 <translation id="2868380139519744269">আপোনাৰ একাউণ্টত ডেটা পৰিচালনা কৰাৰ বুটাম, আপুনি আপোনাৰ Crux একাউণ্টত Cruxৰ কি তথ্য ছেভ কৰে সেয়া পৰিচালনা কৰিবলৈ সক্ৰিয় কৰক</translation>
@@ -3080,7 +3080,7 @@
 <translation id="6165508094623778733">অধিক জানক</translation>
 <translation id="6167577165590485365">শেষবাৰ আহৰণ কৰাৰ প্ৰয়াস:</translation>
 <translation id="6171968084616623939">“<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>” এটা মান্য মান নহয়।</translation>
-<translation id="1057223975912338979">Braveএ এইগৰাকী আপুনিয়েই বুলি সত্যাপন কৰিবলৈ চেষ্টা কৰি আছে যাতে এইটোৱে আপোনাৰ পৰিশোধৰ তথ্য পূৰ কৰিব পাৰে।</translation>
+<translation id="1057223975912338979">Cruxএ এইগৰাকী আপুনিয়েই বুলি সত্যাপন কৰিবলৈ চেষ্টা কৰি আছে যাতে এইটোৱে আপোনাৰ পৰিশোধৰ তথ্য পূৰ কৰিব পাৰে।</translation>
 <translation id="6175423614837252320">ফট’খন Google Driveত ছেভ কৰা হৈছে</translation>
 <translation id="6176387967264100435">এয়া বেছি মূল্যৰ</translation>
 <translation id="6177128806592000436">এই ছাইটলৈ থকা আপোনাৰ সংযোগটো সুৰক্ষিত নহয়</translation>
@@ -3104,7 +3104,7 @@
 <translation id="5409983246084597965">Cruxৰ পৰা ঠিকনা আঁতৰাবনে?</translation>
 <translation id="622039917539443112">সমান্তৰালকৈ ফ'ল্ড কৰক</translation>
 <translation id="6221286101741304627">পূৰ্ণ স্ক্ৰীনৰ পৰা বাহিৰ হ'বলৈ, |<ph name="ACCELERATOR"/>| টিপক</translation>
-<translation id="5286511760116495417">আপুনি এই কাৰ্ড নিজৰ Brave একাউণ্টত ছেভ কৰিব খোজেনে?</translation>
+<translation id="5286511760116495417">আপুনি এই কাৰ্ড নিজৰ Crux একাউণ্টত ছেভ কৰিব খোজেনে?</translation>
 <translation id="6222527803348563979">লেখন সামগ্ৰী</translation>
 <translation id="62231116988543150">ৱেব এপ্‌ ইনষ্টল কৰিবলৈ সক্ষম হ’ব</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Cruxৰ ছেটিঙত আপোনাৰ সাধ্য সুবিধাৰ সঁজুলি ব্যক্তিগতকৰণ কৰিবলৈ টেব টিপক আৰু তাৰ পাছত এণ্টাৰ টিপক</translation>
@@ -3318,7 +3318,7 @@
 <translation id="4826217201892043009">পৰিশোধ পদ্ধতিসমূহ পৰিচালনা কৰাৰ বুটাম, Cruxৰ ছেটিঙত আপোনাৰ পৰিশোধসমূহ আৰু ক্ৰেডিট কাৰ্ডৰ তথ্য পৰিচালনা কৰিবলৈ সক্ৰিয় কৰক</translation>
 <translation id="6569060085658103619">আপুনি কোনো এক্সটেনশ্বনৰ পৃষ্ঠা চাই আছে</translation>
 <translation id="6573200754375280815">সোঁফালে দুবাৰ পাঞ্চ কৰক</translation>
-<translation id="2679746641101586196">Braveএ <ph name="APP_NAME"/>ত আপোনাৰ সংবেদনশীল তথ্য পূৰ কৰিবলৈ চেষ্টা কৰি আছে।</translation>
+<translation id="2679746641101586196">Cruxএ <ph name="APP_NAME"/>ত আপোনাৰ সংবেদনশীল তথ্য পূৰ কৰিবলৈ চেষ্টা কৰি আছে।</translation>
 <translation id="6578434528542148658">এক্সটেনশ্বন আইডি মান্য নহয়।</translation>
 <translation id="6048680885549064377">আপুনি চাবলৈ চেষ্টা কৰা ছাইটটোৰ আক্ৰমণকাৰীসকলে ক্ষতিকাৰক ছফ্টৱেৰ ইনষ্টল কৰিব পাৰে যিয়ে আপোনাৰ পাছৱৰ্ড, ফট’, বাৰ্তা বা ক্ৰেডিট কাৰ্ডৰ নম্বৰৰ দৰে তথ্য চুৰি কৰে বা মচি পেলায়। Cruxএ পুনৰ সুৰক্ষা ব্যৱস্থা গ্ৰহণ কৰিবলৈ দৃঢ়ভাৱে চুপাৰিছ কৰে। <ph name="BEGIN_LEARN_MORE_LINK"/>এই সকীয়নিৰ বিষয়ে অধিক জানক<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="6583309742916093092">Google Walletত ষ্ট’ৰ কৰা আছে</translation>
@@ -3368,7 +3368,7 @@
 <translation id="6670729408462528018">গেলাৰী</translation>
 <translation id="6675846980676550611">ARৰ অনুমতি নাই</translation>
 <translation id="6677738644213083042">এই টেবটোলৈ যাওক</translation>
-<translation id="7691784300114873847">Brave ব্ৰাউজাৰে <ph name="APP_NAME"/>ত আপোনাৰ পাছৱৰ্ড পূৰ কৰিবলৈ চেষ্টা কৰি আছে।</translation>
+<translation id="7691784300114873847">Crux ব্ৰাউজাৰে <ph name="APP_NAME"/>ত আপোনাৰ পাছৱৰ্ড পূৰ কৰিবলৈ চেষ্টা কৰি আছে।</translation>
 <translation id="668132230070712111">ভিডিঅ’ Google Driveত ছেভ কৰা হৈছে</translation>
 <translation id="6681790815630918386">CVC ছেভ কৰা হৈছে</translation>
 <translation id="6687230248707087982">এনভেল’প (উকা)</translation>
@@ -3900,7 +3900,7 @@
 <translation id="7561202748196702434">আইছ'লেটেড ম’ডত ব্ৰাউজ কৰি থকা হৈছে</translation>
 <translation id="7561784249784255101">ডিজিটেল ভাৰ্ছেটাইল ডিস্ক</translation>
 <translation id="7567204685887185387">এই ছার্ভাৰটোৱে নিজকে <ph name="DOMAIN"/> বুলি প্ৰমাণ কৰিব নোৱাৰিলে; ইয়াৰ সুৰক্ষাৰ প্ৰমাণপত্ৰ ভুৱাকৈ দিয়া হ'ব পাৰে। এয়া কোনো ভুল কনফিগাৰেশ্বনৰ বাবে বা কোনো আক্ৰমণকাৰীয়ে আপোনাৰ সংযোগ অৱৰোধ কৰাৰ বাবে হ'ব পাৰে।</translation>
-<translation id="8661288256654172117">Braveএ <ph name="APP_NAME"/>ত আপোনাৰ পাছৱৰ্ড পূৰ কৰিবলৈ চেষ্টা কৰি আছে।</translation>
+<translation id="8661288256654172117">Cruxএ <ph name="APP_NAME"/>ত আপোনাৰ পাছৱৰ্ড পূৰ কৰিবলৈ চেষ্টা কৰি আছে।</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{একো নাই}=1{এই ডিভাইচটোত থকা ১ টা টেব}one{এই ডিভাইচটোত থকা # টা টেব}other{এই ডিভাইচটোত থকা # টা টেব}}</translation>
 <translation id="7569983096843329377">ক'লা</translation>
 <translation id="7570524564113479209">Google Walletত আইডি কাৰ্ড আপডে’ট কৰক</translation>
@@ -3916,7 +3916,7 @@
 <translation id="7584287158780898016">মূল্য ট্ৰেকিঙৰ সতৰ্কবাৰ্তা সক্ষম কৰক</translation>
 <translation id="7586676035079382730">জাননীৰ অনুমতি নাই</translation>
 <translation id="7588707273764747927">স্থানান্তৰ কৰা</translation>
-<translation id="8492508688553753267">আপোনাৰ Brave একাউণ্টত আপোনাৰ <ph name="BEGIN_LINK_GAA"/>Gemini এপৰ কাৰ্যকলাপ<ph name="END_LINK_GAA"/> থাকিব পাৰে</translation>
+<translation id="8492508688553753267">আপোনাৰ Crux একাউণ্টত আপোনাৰ <ph name="BEGIN_LINK_GAA"/>Gemini এপৰ কাৰ্যকলাপ<ph name="END_LINK_GAA"/> থাকিব পাৰে</translation>
 <translation id="7591288787774558753">গোপনীয় সমল শ্বেয়াৰ কৰিবনে?</translation>
 <translation id="7591636454931265313"><ph name="EMBEDDED_URL"/>এ <ph name="TOP_LEVEL_URL"/>ত কুকীসমূহ আৰু ছাইটৰ ডেটা ব্যৱহাৰ কৰিবলৈ বিচাৰিছে</translation>
 <translation id="7592362899630581445">ছার্ভাৰৰ প্ৰমাণপত্ৰই নাম সম্পর্কীয় সীমাবদ্ধতাসমূহ উলংঘন কৰে।</translation>
@@ -4207,7 +4207,7 @@
 <translation id="880462013002041973">ক্ষিপ্ৰতাৰে এখন নতুন Crux Sheet সৃষ্টি কৰক</translation>
 <translation id="8075898834294118863">ছাইটৰ ছেটিং পৰিচালনা কৰক</translation>
 <translation id="8076492880354921740">টেব</translation>
-<translation id="546884209099464360">আপোনাৰ Brave একাউণ্টৰ <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>ত অন্য ধৰণৰ ব্ৰাউজিঙৰ ইতিহাস থাকিব পাৰে, যেনে আপোনাৰ <ph name="BEGIN_LINK_GAA"/>Gemini এপৰ কাৰ্যকলাপ<ph name="END_LINK_GAA"/></translation>
+<translation id="546884209099464360">আপোনাৰ Crux একাউণ্টৰ <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>ত অন্য ধৰণৰ ব্ৰাউজিঙৰ ইতিহাস থাকিব পাৰে, যেনে আপোনাৰ <ph name="BEGIN_LINK_GAA"/>Gemini এপৰ কাৰ্যকলাপ<ph name="END_LINK_GAA"/></translation>
 <translation id="8077465698530018904">বাছনি কৰা এলেকা আঁতৰাওক</translation>
 <translation id="8077669823243888800">এনভেল’প চীনা #৮</translation>
 <translation id="8078006011486731853">{0,plural, =1{গোপনীয় ফাইলটো আপল’ড কৰিবনে?}one{গোপনীয় ফাইলসমূহ আপল’ড কৰিবনে?}other{গোপনীয় ফাইলসমূহ আপল’ড কৰিবনে?}}</translation>
@@ -4276,7 +4276,7 @@
 <translation id="8199437620497683918">অপ্টিকেল ডিস্ক (গ্লছযুক্ত)</translation>
 <translation id="8202097416529803614">অ’ৰ্ডাৰৰ সাৰাংশ</translation>
 <translation id="8202370299023114387">সংঘাত</translation>
-<translation id="912225951896594871">Brave Searchৰ পেনেল</translation>
+<translation id="5927072140642075206">Crux Searchৰ পেনেল</translation>
 <translation id="8208363704094329105">৩০০ x ৪০০ মি.মি.</translation>
 <translation id="8208629719488976364">আপুনি প্ৰিণ্ট কৰা পৃষ্ঠাখনৰ সমল আৰু আপোনাৰ প্ৰিণ্টাৰটোৰ বিষয়ে তথ্য বিশ্লেষণ কৰাৰ বাবে Google Cloud বা তৃতীয় পক্ষসমূহলৈ পঠিওৱা হয়। উদাহৰণস্বৰূপে, এইটো সংবেদনশীল ডেটাৰ বাবে স্কেন কৰা হ’ব পাৰে আৰু কোম্পানীৰ নীতিৰ ওপৰত ভিত্তি কৰি ষ্ট’ৰ কৰা হ’ব পাৰে আৰু প্ৰশাসকৰ বাবে দৃশ্যমান হ’ব পাৰে।</translation>
 <translation id="8210490490377416373">নীতিৰ নাম বাছনি কৰক</translation>
@@ -4387,7 +4387,7 @@
 <translation id="8371841335382565017">কাষ্ট কৰিবলৈ ডিভাইচৰ সূচী দেখুৱাওক</translation>
 <translation id="8371889962595521444">কাষ্টম ৰুট প্ৰমাণপত্ৰ</translation>
 <translation id="8374636051559112948">ভিন্ন হয়</translation>
-<translation id="2790916299775928255">Brave Searchৰ ছাইডৰ পেনেল</translation>
+<translation id="3330264575743871593">Crux Searchৰ ছাইডৰ পেনেল</translation>
 <translation id="8377507422902936905">অৰ্ডাৰ</translation>
 <translation id="837840316697671463">যদি আপুনি আপোনাৰ ডিভাইচত এটা ফাইল বিচাৰি পোৱা নাই, তেন্তে সেইটো <ph name="CLOUD_PROVIDER"/>ত বিচাৰক।</translation>
 <translation id="8378714024927312812">আপোনাৰ প্ৰতিষ্ঠানৰ দ্বাৰা পৰিচালিত</translation>
@@ -4436,7 +4436,7 @@
 <translation id="8449155699563577224">১৭ x ২৪ ইঞ্চি</translation>
 <translation id="8449836157089738489">নতুন টেবৰ গোটত আটাইবোৰ খোলক</translation>
 <translation id="8451518040456311377">পৰিচয়ৰ নথি ছেভ কৰক আৰু পূৰ কৰক</translation>
-<translation id="1785963607001474601">আপোনাৰ প্ৰশাসকে দূৰৰ পৰা আপোনাৰ প্ৰ’ফাইল আৰু ব্ৰাউজাৰৰ সালসলনি কৰিব পাৰে, ৰিপ’ৰ্টিঙৰ জৰিয়তে ব্ৰাউজাৰৰ বিষয়ে তথ্য বিশ্লেষণ কৰিব পাৰে আৰু অন্য আৱশ্যকীয় কাৰ্যসমূহ কৰিব পাৰে। এই ডিভাইচটোত কৰা কাৰ্যকলাপ Braveৰ বাহিৰৰ পৰাও পৰিচালনা কৰা হ’ব পাৰে।  <ph name="BEGIN_LINK"/>অধিক জানক<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">আপোনাৰ প্ৰশাসকে দূৰৰ পৰা আপোনাৰ প্ৰ’ফাইল আৰু ব্ৰাউজাৰৰ সালসলনি কৰিব পাৰে, ৰিপ’ৰ্টিঙৰ জৰিয়তে ব্ৰাউজাৰৰ বিষয়ে তথ্য বিশ্লেষণ কৰিব পাৰে আৰু অন্য আৱশ্যকীয় কাৰ্যসমূহ কৰিব পাৰে। এই ডিভাইচটোত কৰা কাৰ্যকলাপ Cruxৰ বাহিৰৰ পৰাও পৰিচালনা কৰা হ’ব পাৰে।  <ph name="BEGIN_LINK"/>অধিক জানক<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">তলৰ শ্বীট বন্ধ কৰা আছে।</translation>
 <translation id="8456775115498700722">এতিয়া আপুনি আপোনাৰ <ph name="CARD_ISSUER_NAME"/> কাৰ্ডসমূহ স্বয়ংক্ৰিয়ভাৱে পূৰ কৰিব পাৰে কাৰণ আপোনাৰ <ph name="CARD_ISSUER_NAME"/> একাউণ্টটো Google Payৰ সৈতে লিংক কৰা আছে।</translation>
 <translation id="8457125768502047971">অনিৰ্ধাৰিত</translation>
@@ -4606,7 +4606,7 @@
 <translation id="8776789089819232268">আপোনাৰ আটাইবোৰ অৰ্ডাৰ</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">আপুনি অধিক উন্নত অট’ফিলৰ বাবে অনুৰোধ কৰিলে, স্বয়ংক্ৰিয়ভাৱে পূৰ হোৱাৰ অভিজ্ঞতা উন্নত কৰিবলৈ আপোনাৰ ব্যৱহাৰৰ ডেটা, অনুৰোধ আৰু পৃষ্ঠাৰ সবিশেষ Cruxৰ সৈতে শ্বেয়াৰ কৰা হয়</translation>
-<translation id="514805123051954646">পৃষ্ঠা অনুবাদ কৰাৰ বুটাম, Brave Translateৰ জৰিয়তে এই পৃষ্ঠাখন অনুবাদ কৰিবলৈ সক্ৰিয় কৰক</translation>
+<translation id="7291863172924635051">পৃষ্ঠা অনুবাদ কৰাৰ বুটাম, Crux Translateৰ জৰিয়তে এই পৃষ্ঠাখন অনুবাদ কৰিবলৈ সক্ৰিয় কৰক</translation>
 <translation id="8790007591277257123">মচা কার্য &amp;ৰিডু কৰক</translation>
 <translation id="8790668801880409584">ভ্ৰমণৰ তথ্য ছেভ কৰক আৰু পূৰ কৰক</translation>
 <translation id="8792272652220298572">প্লাষ্টিক (গ্লছযুক্ত)</translation>
@@ -4772,7 +4772,7 @@
 <translation id="9073799351042754113">আপুনি এই ছাইটটোৰ বাবে সুৰক্ষা সকীয়নি অফ কৰিবলৈ বাছনি কৰিছে।</translation>
 <translation id="907426083053157749"><ph name="MANUFACTURER"/> ফ’ন</translation>
 <translation id="9075717835386447447">টেন ১</translation>
-<translation id="8582968438435503394">পৰামৰ্শ আগবঢ়োৱাৰ বাবে আৰু এই সুবিধাটো উন্নত কৰাৰ বাবে, পৃষ্ঠাখনৰ URL আৰু সমল Braveৰ সৈতে শ্বেয়াৰ কৰা হৈছে। আপোনাৰ সিদ্ধান্ত যিকোনো সময়তে সলনি কৰক আৰু <ph name="LEARN_MORE"/>।</translation>
+<translation id="8582968438435503394">পৰামৰ্শ আগবঢ়োৱাৰ বাবে আৰু এই সুবিধাটো উন্নত কৰাৰ বাবে, পৃষ্ঠাখনৰ URL আৰু সমল Cruxৰ সৈতে শ্বেয়াৰ কৰা হৈছে। আপোনাৰ সিদ্ধান্ত যিকোনো সময়তে সলনি কৰক আৰু <ph name="LEARN_MORE"/>।</translation>
 <translation id="9078964945751709336">অধিক তথ্য আৱশ্যক</translation>
 <translation id="9080712759204168376">অ’ৰ্ডাৰৰ সাৰাংশ</translation>
 <translation id="908365381820697818">আপুনি এতিয়া Gmail আৰু অধিক সেৱাৰ পৰা তথ্য বিচাৰি পাব পাৰে আৰু সেয়া পূৰ কৰিব পাৰে</translation>
@@ -4832,7 +4832,7 @@
 <translation id="9173995187295789444">ব্লুটুথ ডিভাইচ স্কেন কৰি থকা হৈছে...</translation>
 <translation id="917450738466192189">ছাৰ্ভাৰৰ প্ৰমাণপত্ৰ অমান্য।</translation>
 <translation id="9174917557437862841">টেব সলনি কৰা বুটাম, এই টেবটো ব্যৱহাৰ কৰিবলৈ এণ্টাৰ টিপক</translation>
-<translation id="9177283544810807743">এই PDFটো এক্সেছ কৰিব নোৱাৰি। পাঠ আহৰণ কৰি থকা হৈছে, Brave AIএ সঞ্চালন কৰা</translation>
+<translation id="9177283544810807743">এই PDFটো এক্সেছ কৰিব নোৱাৰি। পাঠ আহৰণ কৰি থকা হৈছে, Crux AIএ সঞ্চালন কৰা</translation>
 <translation id="3098241273721250508">Cruxৰ ছেটিংসমূহত আপোনাৰ পৰিশোধ আৰু ক্ৰেডিট কাৰ্ডৰ তথ্য পৰিচালনা কৰক</translation>
 <translation id="9179766227052716237">আপোনাৰ প্ৰতিষ্ঠানে কৈছে: "<ph name="CUSTOM_MESSAGE"/>"</translation>
 <translation id="9179907736442194268">কোনো ছাইটত মূল্য কমিলে ইমেইলৰ জৰিয়তে সতৰ্কবাৰ্তা পাওক</translation>
@@ -4884,7 +4884,7 @@
 <translation id="824628489823658384">পাছকী • Crux Password Manager</translation>
 <translation id="952165179818196872">এপ্‌ সলনি নকৰাকৈ পৰিশোধ কৰিবলৈ <ph name="PROVIDER"/> যোগ দিয়ক</translation>
 <translation id="955429569736351433">VRৰ অনুমতি আছে</translation>
-<translation id="5304496750543377984">আপুনি <ph name="BEGIN_LINK"/>Brave ছিংকৰ ছেটিঙ<ph name="END_LINK"/>ত এই নীতিটোৰ পৰা অপ্ট আউট কৰিব পাৰে।</translation>
+<translation id="6704202444804262781">আপুনি <ph name="BEGIN_LINK"/>Crux ছিংকৰ ছেটিঙ<ph name="END_LINK"/>ত এই নীতিটোৰ পৰা অপ্ট আউট কৰিব পাৰে।</translation>
 <translation id="95721182352849470">হালধীয়া ২</translation>
 <translation id="958952958906914932">অন্য ডিভাইচৰ পৰা অধিক টেব</translation>
 <translation id="961372935451193190">টেব আৰু ফাইল</translation>

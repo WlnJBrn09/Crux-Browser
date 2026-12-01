@@ -5,13 +5,13 @@
 
 #include "chrome/browser/browsing_data/counters/site_settings_counter.h"
 
-#include "brave/components/content_settings/core/browser/brave_content_settings_utils.h"
+#include "crux/components/content_settings/core/browser/crux_content_settings_utils.h"
 #include "components/content_settings/core/browser/permission_settings_registry.h"
 
 namespace {
 
 template <typename Iterator>
-void ProcessBraveTypes(Iterator&& iterate_content_settings_list,
+void ProcessCruxTypes(Iterator&& iterate_content_settings_list,
                        HostContentSettingsMap* map,
                        int& empty_host_pattern) {
   auto* registry = content_settings::PermissionSettingsRegistry::GetInstance();
@@ -34,9 +34,9 @@ void ProcessBraveTypes(Iterator&& iterate_content_settings_list,
   for (const auto type : content_settings::GetShieldsContentSettingsTypes()) {
     fix_empty_host_pattern(type);
   }
-  // This is required because we override COOKIES with BRAVE_COOKIES and it's
+  // This is required because we override COOKIES with CRUX_COOKIES and it's
   // counted twice.
-  fix_empty_host_pattern(ContentSettingsType::BRAVE_COOKIES);
+  fix_empty_host_pattern(ContentSettingsType::CRUX_COOKIES);
 }
 
 }  // namespace

@@ -4,12 +4,12 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: 'Grant //brave/ios/browser/svg visibility into expat on iOS.'
+  - description: 'Grant //crux/ios/browser/svg visibility into expat on iOS.'
     regex:
       re_pattern: '(expat_visibility = \[.*?\])'
       re_flags: [DOTALL]
       replace: |-
         \1
         if (is_ios) {
-          expat_visibility += ["//brave/ios/browser/svg:*" ]
+          expat_visibility += ["//crux/ios/browser/svg:*" ]
         }

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/engine/oai_message_utils.h"
+#include "crux/components/ai_chat/core/browser/engine/oai_message_utils.h"
 
 #include <string>
 #include <vector>
@@ -11,16 +11,16 @@
 #include "base/strings/string_number_conversions.h"
 #include "base/strings/string_util.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/components/ai_chat/core/browser/associated_content_delegate.h"
-#include "brave/components/ai_chat/core/browser/associated_content_manager.h"
-#include "brave/components/ai_chat/core/browser/constants.h"
-#include "brave/components/ai_chat/core/browser/engine/test_utils.h"
-#include "brave/components/ai_chat/core/browser/test_utils.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/ai_chat/core/common/prefs.h"
-#include "brave/components/ai_chat/core/common/test_utils.h"
+#include "crux/components/ai_chat/core/browser/associated_content_delegate.h"
+#include "crux/components/ai_chat/core/browser/associated_content_manager.h"
+#include "crux/components/ai_chat/core/browser/constants.h"
+#include "crux/components/ai_chat/core/browser/engine/test_utils.h"
+#include "crux/components/ai_chat/core/browser/test_utils.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/common/prefs.h"
+#include "crux/components/ai_chat/core/common/test_utils.h"
 #include "components/sync_preferences/testing_pref_service_syncable.h"
 #include "testing/gtest/include/gtest/gtest.h"
 #include "url/gurl.h"
@@ -680,18 +680,18 @@ TEST_F(OAIMessageUtilsTest, BuildOAIMessages_TextFileDefaultFilename) {
 
 TEST_F(OAIMessageUtilsTest, BuildOAIMessages_Memory_Excluded) {
   // Enable customization and set data
-  prefs_.SetBoolean(prefs::kBraveAIChatUserCustomizationEnabled, true);
+  prefs_.SetBoolean(prefs::kCruxAIChatUserCustomizationEnabled, true);
   base::DictValue customizations_dict;
   customizations_dict.Set("name", "John Doe");
   customizations_dict.Set("job", "Software Engineer");
-  prefs_.SetDict(prefs::kBraveAIChatUserCustomizations,
+  prefs_.SetDict(prefs::kCruxAIChatUserCustomizations,
                  std::move(customizations_dict));
 
   // Enable memory and set data
-  prefs_.SetBoolean(prefs::kBraveAIChatUserMemoryEnabled, true);
+  prefs_.SetBoolean(prefs::kCruxAIChatUserMemoryEnabled, true);
   base::ListValue memories;
   memories.Append("I prefer concise explanations");
-  prefs_.SetList(prefs::kBraveAIChatUserMemories, std::move(memories));
+  prefs_.SetList(prefs::kCruxAIChatUserMemories, std::move(memories));
 
   // Verify no memory when exclude memory is true
   TestNoMemoryInMessages(FROM_HERE, &prefs_, true);
@@ -703,26 +703,26 @@ TEST_F(OAIMessageUtilsTest, BuildOAIMessages_Memory_NullPrefs) {
 
 TEST_F(OAIMessageUtilsTest, BuildOAIMessages_Memory_Disabled) {
   // Disable both customization and memory prefs
-  prefs_.SetBoolean(prefs::kBraveAIChatUserCustomizationEnabled, false);
-  prefs_.SetBoolean(prefs::kBraveAIChatUserMemoryEnabled, false);
+  prefs_.SetBoolean(prefs::kCruxAIChatUserCustomizationEnabled, false);
+  prefs_.SetBoolean(prefs::kCruxAIChatUserMemoryEnabled, false);
 
   TestNoMemoryInMessages(FROM_HERE, &prefs_, false);
 }
 
 TEST_F(OAIMessageUtilsTest, BuildOAIMessages_Memory) {
   // Enable customization and set data
-  prefs_.SetBoolean(prefs::kBraveAIChatUserCustomizationEnabled, true);
+  prefs_.SetBoolean(prefs::kCruxAIChatUserCustomizationEnabled, true);
   base::DictValue customizations_dict;
   customizations_dict.Set("name", "John Doe");
   customizations_dict.Set("job", "Software Engineer");
-  prefs_.SetDict(prefs::kBraveAIChatUserCustomizations,
+  prefs_.SetDict(prefs::kCruxAIChatUserCustomizations,
                  std::move(customizations_dict));
 
   // Enable memory and set data
-  prefs_.SetBoolean(prefs::kBraveAIChatUserMemoryEnabled, true);
+  prefs_.SetBoolean(prefs::kCruxAIChatUserMemoryEnabled, true);
   base::ListValue memories;
   memories.Append("I prefer concise explanations");
-  prefs_.SetList(prefs::kBraveAIChatUserMemories, std::move(memories));
+  prefs_.SetList(prefs::kCruxAIChatUserMemories, std::move(memories));
 
   // Create history with 2 human turns and 1 assistant turns
   auto history = CreateSampleChatHistory(2);
@@ -775,19 +775,19 @@ TEST_F(OAIMessageUtilsTest, BuildOAIMessages_Memory) {
 
 TEST_F(OAIMessageUtilsTest, BuildOAIMessages_Memory_HTMLEscaping) {
   // Enable customization with HTML tags that need escaping
-  prefs_.SetBoolean(prefs::kBraveAIChatUserCustomizationEnabled, true);
+  prefs_.SetBoolean(prefs::kCruxAIChatUserCustomizationEnabled, true);
   base::DictValue customizations_dict;
   customizations_dict.Set("name", "John <tag>Doe</tag>");
   customizations_dict.Set("other", "<user_memory>special</user_memory>");
-  prefs_.SetDict(prefs::kBraveAIChatUserCustomizations,
+  prefs_.SetDict(prefs::kCruxAIChatUserCustomizations,
                  std::move(customizations_dict));
 
   // Enable memory with HTML/script tags that need escaping
-  prefs_.SetBoolean(prefs::kBraveAIChatUserMemoryEnabled, true);
+  prefs_.SetBoolean(prefs::kCruxAIChatUserMemoryEnabled, true);
   base::ListValue memories;
   memories.Append("I like <b>bold</b> text");
   memories.Append("<script>alert('xss')</script>");
-  prefs_.SetList(prefs::kBraveAIChatUserMemories, std::move(memories));
+  prefs_.SetList(prefs::kCruxAIChatUserMemories, std::move(memories));
 
   // Create simple history with 1 human turn
   auto history = CreateSampleChatHistory(1);

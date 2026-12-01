@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/psst/core/browser/psst_component_installer.h"
+#include "crux/components/psst/core/browser/psst_component_installer.h"
 
 #include <memory>
 #include <string>
@@ -11,15 +11,15 @@
 
 #include "base/functional/bind.h"
 #include "base/path_service.h"
-#include "brave/components/brave_component_updater/browser/brave_on_demand_updater.h"
-#include "brave/components/psst/core/browser/psst_rule_registry.h"
-#include "brave/components/psst/core/common/features.h"
+#include "crux/components/crux_component_updater/browser/crux_on_demand_updater.h"
+#include "crux/components/psst/core/browser/psst_rule_registry.h"
+#include "crux/components/psst/core/common/features.h"
 #include "components/component_updater/component_installer.h"
 #include "components/component_updater/component_updater_service.h"
 #include "components/crx_file/id_util.h"
 #include "components/prefs/pref_service.h"
 
-using brave_component_updater::BraveOnDemandUpdater;
+using crux_component_updater::CruxOnDemandUpdater;
 
 namespace psst {
 
@@ -61,7 +61,7 @@ class PsstComponentInstallerPolicy
   void GetHash(std::vector<uint8_t>* hash) const override;
   std::string GetName() const override;
   update_client::InstallerAttributes GetInstallerAttributes() const override;
-  bool IsBraveComponent() const override;
+  bool IsCruxComponent() const override;
 
  private:
   const std::string component_name_;
@@ -119,7 +119,7 @@ PsstComponentInstallerPolicy::GetInstallerAttributes() const {
   return update_client::InstallerAttributes();
 }
 
-bool PsstComponentInstallerPolicy::IsBraveComponent() const {
+bool PsstComponentInstallerPolicy::IsCruxComponent() const {
   return true;
 }
 
@@ -133,7 +133,7 @@ void RegisterPsstComponent(component_updater::ComponentUpdateService* cus) {
   installer->Register(
       // After Register, run the callback with component id.
       cus, base::BindOnce([]() {
-        brave_component_updater::BraveOnDemandUpdater::GetInstance()
+        crux_component_updater::CruxOnDemandUpdater::GetInstance()
             ->EnsureInstalled(crx_file::id_util::GenerateIdFromHash(
                 kPsstComponentPublicKeySHA256));
       }));

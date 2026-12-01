@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/web_discovery/browser/content_scraper.h"
+#include "crux/components/web_discovery/browser/content_scraper.h"
 
 #include <memory>
 #include <vector>
@@ -15,11 +15,11 @@
 #include "base/test/scoped_feature_list.h"
 #include "base/test/test_future.h"
 #include "base/test/values_test_util.h"
-#include "brave/components/constants/brave_paths.h"
-#include "brave/components/web_discovery/browser/patterns.h"
-#include "brave/components/web_discovery/browser/server_config_loader.h"
-#include "brave/components/web_discovery/common/features.h"
-#include "brave/components/web_discovery/common/web_discovery.mojom.h"
+#include "crux/components/constants/crux_paths.h"
+#include "crux/components/web_discovery/browser/patterns.h"
+#include "crux/components/web_discovery/browser/server_config_loader.h"
+#include "crux/components/web_discovery/common/features.h"
+#include "crux/components/web_discovery/common/web_discovery.mojom.h"
 #include "chrome/test/base/chrome_test_utils.h"
 #include "content/public/browser/web_contents.h"
 #include "content/public/test/browser_test.h"
@@ -45,13 +45,13 @@ namespace web_discovery {
 class WebDiscoveryContentScraperTest : public PlatformBrowserTest {
  public:
   WebDiscoveryContentScraperTest()
-      : scoped_features_(features::kBraveWebDiscoveryNative) {}
+      : scoped_features_(features::kCruxWebDiscoveryNative) {}
 
   // PlatformBrowserTest:
   void SetUpOnMainThread() override {
     PlatformBrowserTest::SetUpOnMainThread();
     base::FilePath data_path =
-        base::PathService::CheckedGet(brave::DIR_TEST_DATA);
+        base::PathService::CheckedGet(crux::DIR_TEST_DATA);
     data_path = data_path.AppendASCII("web_discovery");
 
     host_resolver()->AddRule("*", "127.0.0.1");

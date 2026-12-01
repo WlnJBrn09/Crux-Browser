@@ -29,7 +29,7 @@ describe('ModelSelector', () => {
         customModelOptions: undefined,
         leoModelOptions: {
           name: 'A model',
-          displayMaker: 'Brave',
+          displayMaker: 'Crux',
           category: Mojom.ModelCategory.CHAT,
           longConversationWarningCharacterLimit: 1,
           maxAssociatedContentLength: 2,
@@ -49,7 +49,7 @@ describe('ModelSelector', () => {
         customModelOptions: undefined,
         leoModelOptions: {
           name: 'A model',
-          displayMaker: 'Brave',
+          displayMaker: 'Crux',
           category: Mojom.ModelCategory.CHAT,
           longConversationWarningCharacterLimit: 1,
           maxAssociatedContentLength: 2,
@@ -69,7 +69,7 @@ describe('ModelSelector', () => {
         customModelOptions: undefined,
         leoModelOptions: {
           name: 'A model',
-          displayMaker: 'Brave',
+          displayMaker: 'Crux',
           category: Mojom.ModelCategory.CHAT,
           longConversationWarningCharacterLimit: 1,
           maxAssociatedContentLength: 2,
@@ -89,7 +89,7 @@ describe('ModelSelector', () => {
         customModelOptions: undefined,
         leoModelOptions: {
           name: 'A model',
-          displayMaker: 'Brave',
+          displayMaker: 'Crux',
           category: Mojom.ModelCategory.CHAT,
           longConversationWarningCharacterLimit: 1,
           maxAssociatedContentLength: 2,
@@ -109,7 +109,7 @@ describe('ModelSelector', () => {
         customModelOptions: undefined,
         leoModelOptions: {
           name: 'A model',
-          displayMaker: 'Brave',
+          displayMaker: 'Crux',
           category: Mojom.ModelCategory.CHAT,
           longConversationWarningCharacterLimit: 1,
           maxAssociatedContentLength: 2,
@@ -118,8 +118,8 @@ describe('ModelSelector', () => {
       },
     },
     {
-      key: 'chat-brave-summary',
-      displayName: 'Brave Summary',
+      key: 'chat-crux-summary',
+      displayName: 'Crux Summary',
       isSuggestedModel: false,
       isNearModel: false,
       visionSupport: true,
@@ -129,7 +129,7 @@ describe('ModelSelector', () => {
         customModelOptions: undefined,
         leoModelOptions: {
           name: 'A summary model',
-          displayMaker: 'Brave',
+          displayMaker: 'Crux',
           longConversationWarningCharacterLimit: 1,
           maxAssociatedContentLength: 2,
           category: Mojom.ModelCategory.SUMMARY,
@@ -259,7 +259,7 @@ describe('ModelSelector', () => {
     )
 
     // Check that all model items are visible (wait for re-render).
-    // SUMMARY category (chat-brave-summary) is hidden, so 6 models + footer = 7 items.
+    // SUMMARY category (chat-crux-summary) is hidden, so 6 models + footer = 7 items.
     await waitFor(() => {
       const allMenuItems =
         document.querySelectorAll<HTMLElement>('leo-menu-item')
@@ -305,14 +305,14 @@ describe('ModelSelector', () => {
     })
 
     const menu = getMenu()
-    expect(menu).not.toHaveTextContent('Brave Ocelot')
+    expect(menu).not.toHaveTextContent('Crux Ocelot')
 
     const showAllModelsButton = getShowAllModelsButton()
     await act(async () => {
       showAllModelsButton?.click()
     })
 
-    expect(menu).not.toHaveTextContent('Brave Ocelot')
+    expect(menu).not.toHaveTextContent('Crux Ocelot')
   })
 
   it('should call setCurrentModel when a model is clicked', async () => {

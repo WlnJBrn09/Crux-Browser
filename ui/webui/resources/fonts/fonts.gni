@@ -3,7 +3,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # you can obtain one at http://mozilla.org/MPL/2.0/.
 
-brave_font_files = [
+crux_font_files = [
   "fonts/third_party/inter/inter-cyrillic-100.woff2",
   "fonts/third_party/inter/inter-latin-ext-100.woff2",
   "fonts/third_party/inter/inter-latin-ext-700.woff2",

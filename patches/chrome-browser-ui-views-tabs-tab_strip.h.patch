@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/tabs/tab_strip.h b/chrome/browser/ui/views/tabs/tab_strip.h
-index f0ddafa5fe695b4b749e816be5c6c61fd27e6839..e6320af26dd328f0f581f0975a226c2ac243623f 100644
+index f0ddafa5fe695b4b749e816be5c6c61fd27e6839..b2137d55d68d6e366731e080c4f852686b4dad20 100644
 --- a/chrome/browser/ui/views/tabs/tab_strip.h
 +++ b/chrome/browser/ui/views/tabs/tab_strip.h
 @@ -41,7 +41,7 @@
@@ -7,7 +7,7 @@ index f0ddafa5fe695b4b749e816be5c6c61fd27e6839..e6320af26dd328f0f581f0975a226c2a
  class Tab;
  class TabGroup;
 -class TabHoverCardController;
-+class BraveTabHoverCardController;
++class CruxTabHoverCardController;
  class TabStripController;
  class TabStripObserver;
  class TabStyle;
@@ -16,7 +16,7 @@ index f0ddafa5fe695b4b749e816be5c6c61fd27e6839..e6320af26dd328f0f581f0975a226c2a
   public:
    TabStrip(std::unique_ptr<TabStripController> tab_strip_controller,
 -           std::unique_ptr<TabHoverCardController> hover_card_controller);
-+           std::unique_ptr<BraveTabHoverCardController> hover_card_controller);
++           std::unique_ptr<CruxTabHoverCardController> hover_card_controller);
  
    TabStrip(const TabStrip&) = delete;
    TabStrip& operator=(const TabStrip&) = delete;
@@ -56,7 +56,7 @@ index f0ddafa5fe695b4b749e816be5c6c61fd27e6839..e6320af26dd328f0f581f0975a226c2a
  
    void DisableTabStripEditingForTesting();
 -  TabHoverCardController* hover_card_controller() {
-+  BraveTabHoverCardController* hover_card_controller() {
++  CruxTabHoverCardController* hover_card_controller() {
      return hover_card_controller_.get();
    }
  
@@ -76,14 +76,14 @@ index f0ddafa5fe695b4b749e816be5c6c61fd27e6839..e6320af26dd328f0f581f0975a226c2a
 +                               bool collapsed) override {}
 +  bool IsInCollapsedTreeTabNode(
 +      const tree_tab::TreeTabNodeId& id) const override;
-+  brave_tabs::TabMinWidthMode GetTabMinWidthMode() const override;
++  crux_tabs::TabMinWidthMode GetTabMinWidthMode() const override;
 +  bool IsHorizontalScrollingEnabled() const override;
 +
   private:
-+  friend class BraveTabDragContext;
-+  friend class BraveTabHoverTest;
-+  friend class BraveTabStrip;
-+  friend class BraveVerticalTabStripRegionView;
++  friend class CruxTabDragContext;
++  friend class CruxTabHoverTest;
++  friend class CruxTabStrip;
++  friend class CruxVerticalTabStripRegionView;
    class TabDragContextImpl;
  
    friend class TabDragControllerTest;
@@ -92,7 +92,7 @@ index f0ddafa5fe695b4b749e816be5c6c61fd27e6839..e6320af26dd328f0f581f0975a226c2a
    std::unique_ptr<TabStripController> controller_;
  
 -  std::unique_ptr<TabHoverCardController> hover_card_controller_;
-+  std::unique_ptr<BraveTabHoverCardController> hover_card_controller_;
++  std::unique_ptr<CruxTabHoverCardController> hover_card_controller_;
  
    raw_ref<TabDragContextImpl, AcrossTasksDanglingUntriaged> drag_context_;
  

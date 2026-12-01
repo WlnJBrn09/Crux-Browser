@@ -6,25 +6,25 @@
 #include "chrome/browser/download/background_download_service_factory.h"
 
 #include "base/functional/bind.h"
-#include "brave/components/brave_shields/core/browser/ad_block_subscription_download_client.h"
+#include "crux/components/crux_shields/core/browser/ad_block_subscription_download_client.h"
 #include "chrome/browser/download/deferred_client_wrapper.h"
 #include "components/download/content/factory/download_service_factory_helper.h"
 #include "components/download/public/background_service/background_download_service.h"
 #include "components/download/public/task/task_scheduler.h"
 
-namespace brave_shields {
+namespace crux_shields {
 class AdBlockSubscriptionServiceManager;
-// Defined in //brave/browser/download:chromium_impl.
+// Defined in //crux/browser/download:chromium_impl.
 AdBlockSubscriptionServiceManager* GetAdBlockSubscriptionServiceManager();
-}  // namespace brave_shields
+}  // namespace crux_shields
 
 namespace {
 
 std::unique_ptr<download::Client> CreateAdBlockSubscriptionDownloadClient(
     Profile* profile) {
-  return std::make_unique<brave_shields::AdBlockSubscriptionDownloadClient>(
+  return std::make_unique<crux_shields::AdBlockSubscriptionDownloadClient>(
       base::BindRepeating(
-          &brave_shields::GetAdBlockSubscriptionServiceManager));
+          &crux_shields::GetAdBlockSubscriptionServiceManager));
 }
 
 }  // namespace

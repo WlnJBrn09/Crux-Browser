@@ -8,7 +8,7 @@ module network.mojom;
 // How a network context treats Tor and .onion hostnames. Mirrors
 // net::URLRequestContext::TorMode. Builds without Tor ignore it and never
 // block .onion.
-[BraveAdd]
+[CruxAdd]
 enum TorMode {
   // The context belongs to a Tor profile. .onion requests go through the Tor
   // proxy, so the host resolver does not block them.
@@ -18,7 +18,7 @@ enum TorMode {
   kDisabled,
 };
 
-[BraveExtend]
+[CruxExtend]
 struct NetworkContextParams {
   // kDisabled by default so that only contexts the embedder marks as Tor can
   // send .onion names to a DNS resolver.

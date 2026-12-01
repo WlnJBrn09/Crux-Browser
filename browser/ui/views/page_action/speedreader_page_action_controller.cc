@@ -3,19 +3,19 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/views/page_action/speedreader_page_action_controller.h"
+#include "crux/browser/ui/views/page_action/speedreader_page_action_controller.h"
 
 #include "base/feature_list.h"
 #include "base/functional/bind.h"
-#include "brave/browser/ui/color/brave_color_id.h"
-#include "brave/components/speedreader/common/features.h"
-#include "brave/components/speedreader/speedreader_pref_names.h"
-#include "brave/components/speedreader/speedreader_util.h"
-#include "brave/components/vector_icons/vector_icons.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/components/speedreader/common/features.h"
+#include "crux/components/speedreader/speedreader_pref_names.h"
+#include "crux/components/speedreader/speedreader_util.h"
+#include "crux/components/vector_icons/vector_icons.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/actions/chrome_action_id.h"
 #include "chrome/browser/ui/color/chrome_color_id.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/prefs/pref_service.h"
 #include "content/public/browser/web_contents.h"
 #include "third_party/skia/include/core/SkColor.h"

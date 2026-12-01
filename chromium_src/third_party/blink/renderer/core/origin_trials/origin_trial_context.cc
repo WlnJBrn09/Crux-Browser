@@ -15,7 +15,7 @@ namespace blink {
 
 // AddFeature doesn't check if origin_trials::IsTrialValid.
 void OriginTrialContext::AddFeature(blink::mojom::OriginTrialFeature feature) {
-  if (origin_trials::IsTrialDisabledInBrave(feature))
+  if (origin_trials::IsTrialDisabledInCrux(feature))
     return;
 
   AddFeature_ChromiumImpl(feature);
@@ -25,7 +25,7 @@ void OriginTrialContext::AddFeature(blink::mojom::OriginTrialFeature feature) {
 void OriginTrialContext::AddForceEnabledTrials(
     const Vector<String>& trial_names) {
   for (const String& trial_name : trial_names) {
-    if (origin_trials::IsTrialDisabledInBrave(trial_name.Utf8()))
+    if (origin_trials::IsTrialDisabledInCrux(trial_name.Utf8()))
       return;
   }
 

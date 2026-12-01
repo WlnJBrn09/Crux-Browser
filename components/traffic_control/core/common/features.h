@@ -3,12 +3,12 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_TRAFFIC_CONTROL_CORE_COMMON_FEATURES_H_
-#define BRAVE_COMPONENTS_TRAFFIC_CONTROL_CORE_COMMON_FEATURES_H_
+#ifndef CRUX_COMPONENTS_TRAFFIC_CONTROL_CORE_COMMON_FEATURES_H_
+#define CRUX_COMPONENTS_TRAFFIC_CONTROL_CORE_COMMON_FEATURES_H_
 
 #include "base/component_export.h"
 #include "base/feature.h"
-#include "brave/components/traffic_control/buildflags/buildflags.h"
+#include "crux/components/traffic_control/buildflags/buildflags.h"
 
 static_assert(BUILDFLAG(ENABLE_TRAFFIC_CONTROL));
 
@@ -19,4 +19,4 @@ BASE_DECLARE_FEATURE(kTrafficControl);
 
 }  // namespace traffic_control::features
 
-#endif  // BRAVE_COMPONENTS_TRAFFIC_CONTROL_CORE_COMMON_FEATURES_H_
+#endif  // CRUX_COMPONENTS_TRAFFIC_CONTROL_CORE_COMMON_FEATURES_H_

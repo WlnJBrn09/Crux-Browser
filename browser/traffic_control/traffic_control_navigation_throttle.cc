@@ -3,17 +3,17 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/traffic_control/traffic_control_navigation_throttle.h"
+#include "crux/browser/traffic_control/traffic_control_navigation_throttle.h"
 
 #include <vector>
 
 #include "base/functional/bind.h"
 #include "base/task/sequenced_task_runner.h"
 #include "base/types/optional_ref.h"
-#include "brave/browser/traffic_control/traffic_control_apply.h"
-#include "brave/browser/traffic_control/traffic_control_tab_utils.h"
-#include "brave/components/traffic_control/core/browser/traffic_control_service.h"
-#include "brave/components/traffic_control/core/mojom/traffic_control.mojom.h"
+#include "crux/browser/traffic_control/traffic_control_apply.h"
+#include "crux/browser/traffic_control/traffic_control_tab_utils.h"
+#include "crux/components/traffic_control/core/browser/traffic_control_service.h"
+#include "crux/components/traffic_control/core/mojom/traffic_control.mojom.h"
 #include "content/public/browser/navigation_handle.h"
 #include "content/public/browser/navigation_throttle_registry.h"
 #include "content/public/browser/site_instance.h"

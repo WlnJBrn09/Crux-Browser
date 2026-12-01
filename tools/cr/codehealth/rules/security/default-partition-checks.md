@@ -4,10 +4,10 @@ rubric: security
 severity: regression
 ---
 
-**Rule.** Upstream checks against the default storage partition keep Brave's
+**Rule.** Upstream checks against the default storage partition keep Crux's
 container partitions working.
 
-**Why.** Brave exempts container partitions in
+**Why.** Crux exempts container partitions in
 `PermissionUtil::IsPermissionBlockedInPartition`, but upstream hardening often
 compares against `GetDefaultStoragePartition()` directly, which bypasses it.
 

@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/frame/layout/browser_view_layout_delegate.h b/chrome/browser/ui/views/frame/layout/browser_view_layout_delegate.h
-index 2d92bee805b7e8fca4d72b4ce594f2c7db0b166a..68028aa81549c2258e019478777e369825a413a0 100644
+index 2d92bee805b7e8fca4d72b4ce594f2c7db0b166a..c8e3323fd638091a5e1abc89b2cee780ff67ab97 100644
 --- a/chrome/browser/ui/views/frame/layout/browser_view_layout_delegate.h
 +++ b/chrome/browser/ui/views/frame/layout/browser_view_layout_delegate.h
 @@ -8,6 +8,7 @@
@@ -17,7 +17,7 @@ index 2d92bee805b7e8fca4d72b4ce594f2c7db0b166a..68028aa81549c2258e019478777e3698
 +  virtual bool ShouldShowVerticalTabs() const = 0;
 +  virtual bool ShouldShowWindowTitleForVerticalTabs() const = 0;
 +  virtual bool IsVerticalTabOnRight() const = 0;
-+  virtual bool ShouldUseBraveWebViewRoundedCornersForContents() const = 0;
++  virtual bool ShouldUseCruxWebViewRoundedCornersForContents() const = 0;
 +  virtual int GetRoundedCornersWebViewMargin() const = 0;
 +  virtual bool IsBookmarkBarOnByPref() const = 0;
 +  virtual bool IsContentTypeSidePanelVisible() const = 0;

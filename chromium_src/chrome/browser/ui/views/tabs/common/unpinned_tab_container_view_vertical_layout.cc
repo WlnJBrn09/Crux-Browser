@@ -11,8 +11,8 @@ namespace views {
 class View;
 }  // namespace views
 
-// Tree tab hooks. Defined in brave/browser/ui/views/tabs/tree_tab_view_utils.cc
-// so that this upstream target doesn't depend on Brave targets.
+// Tree tab hooks. Defined in crux/browser/ui/views/tabs/tree_tab_view_utils.cc
+// so that this upstream target doesn't depend on Crux targets.
 namespace tree_tab_view_utils {
 int GetTreeTabIndent(
     const views::View* view,

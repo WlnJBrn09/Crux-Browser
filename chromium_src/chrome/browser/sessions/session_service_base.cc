@@ -3,9 +3,9 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/sessions/brave_session_keys.h"
-#include "brave/components/tabs/public/tree_tab_node.h"
-#include "brave/components/tabs/public/tree_tab_node_tab_collection.h"
+#include "crux/browser/sessions/crux_session_keys.h"
+#include "crux/components/tabs/public/tree_tab_node.h"
+#include "crux/components/tabs/public/tree_tab_node_tab_collection.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
 #include "components/sessions/content/session_tab_helper.h"
 #include "components/sessions/core/command_storage_manager.h"
@@ -16,7 +16,7 @@ namespace {
 
 // Constructs commands for tree tab metadata. We walk up the tab-collection
 // hierarchy to find an enclosing TREE_NODE collection and, if found, append
-// AddTabExtraData commands for the three brave tree-node keys.
+// AddTabExtraData commands for the three crux tree-node keys.
 void BuildCommandsForTreeTab(
     const tabs::TabInterface* tab_interface,
     sessions::CommandStorageManager* command_storage_manager) {
@@ -35,14 +35,14 @@ void BuildCommandsForTreeTab(
   const std::string parent_id =
       parent_node_id ? parent_node_id->ToString() : "";
   command_storage_manager->AppendRebuildCommand(
-      sessions::CreateAddTabExtraDataCommand(session_id, kBraveTreeNodeIdKey,
+      sessions::CreateAddTabExtraDataCommand(session_id, kCruxTreeNodeIdKey,
                                              node_id));
   command_storage_manager->AppendRebuildCommand(
       sessions::CreateAddTabExtraDataCommand(
-          session_id, kBraveTreeParentNodeIdKey, parent_id));
+          session_id, kCruxTreeParentNodeIdKey, parent_id));
   command_storage_manager->AppendRebuildCommand(
       sessions::CreateAddTabExtraDataCommand(session_id,
-                                             kBraveTreeNodeCollapsedKey,
+                                             kCruxTreeNodeCollapsedKey,
                                              node.collapsed() ? "1" : "0"));
 }
 

@@ -5,7 +5,7 @@
 
 import { mangle } from 'lit_mangler'
 
-// Change the icon of the add current tab button to the Brave one (without an outline).
+// Change the icon of the add current tab button to the Crux one (without an outline).
 mangle(
   (element) => {
     const buttonIcon = element.querySelector('#addCurrentTabButton [slot=prefix-icon]')

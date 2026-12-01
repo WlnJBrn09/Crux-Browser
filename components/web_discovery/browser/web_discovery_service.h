@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_WEB_DISCOVERY_SERVICE_H_
-#define BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_WEB_DISCOVERY_SERVICE_H_
+#ifndef CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_WEB_DISCOVERY_SERVICE_H_
+#define CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_WEB_DISCOVERY_SERVICE_H_
 
 #include <memory>
 #include <optional>
@@ -12,12 +12,12 @@
 
 #include "base/files/file_path.h"
 #include "base/memory/raw_ptr.h"
-#include "brave/components/web_discovery/browser/content_scraper.h"
-#include "brave/components/web_discovery/browser/credential_manager.h"
-#include "brave/components/web_discovery/browser/double_fetcher.h"
-#include "brave/components/web_discovery/browser/reporter.h"
-#include "brave/components/web_discovery/browser/server_config_loader.h"
-#include "brave/components/web_discovery/common/web_discovery.mojom.h"
+#include "crux/components/web_discovery/browser/content_scraper.h"
+#include "crux/components/web_discovery/browser/credential_manager.h"
+#include "crux/components/web_discovery/browser/double_fetcher.h"
+#include "crux/components/web_discovery/browser/reporter.h"
+#include "crux/components/web_discovery/browser/server_config_loader.h"
+#include "crux/components/web_discovery/common/web_discovery.mojom.h"
 #include "components/keyed_service/core/keyed_service.h"
 #include "components/prefs/pref_change_registrar.h"
 #include "mojo/public/cpp/bindings/remote_set.h"
@@ -33,9 +33,9 @@ namespace network {
 class SharedURLLoaderFactory;
 }  // namespace network
 
-namespace brave_search {
+namespace crux_search {
 class BackupResultsService;
-}  // namespace brave_search
+}  // namespace crux_search
 
 namespace web_discovery {
 
@@ -48,7 +48,7 @@ class WebDiscoveryService : public KeyedService {
       PrefService* profile_prefs,
       base::FilePath user_data_dir,
       scoped_refptr<network::SharedURLLoaderFactory> shared_url_loader_factory,
-      brave_search::BackupResultsService* backup_results_service);
+      crux_search::BackupResultsService* backup_results_service);
   ~WebDiscoveryService() override;
 
   WebDiscoveryService(const WebDiscoveryService&) = delete;
@@ -108,7 +108,7 @@ class WebDiscoveryService : public KeyedService {
   base::FilePath user_data_dir_;
 
   scoped_refptr<network::SharedURLLoaderFactory> shared_url_loader_factory_;
-  raw_ptr<brave_search::BackupResultsService> backup_results_service_;
+  raw_ptr<crux_search::BackupResultsService> backup_results_service_;
 
   mojo::RemoteSet<mojom::DocumentExtractor> document_extractor_remotes_;
 
@@ -125,4 +125,4 @@ class WebDiscoveryService : public KeyedService {
 
 }  // namespace web_discovery
 
-#endif  // BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_WEB_DISCOVERY_SERVICE_H_
+#endif  // CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_WEB_DISCOVERY_SERVICE_H_

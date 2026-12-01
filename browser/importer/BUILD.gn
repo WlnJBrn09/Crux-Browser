@@ -7,8 +7,8 @@ import("//build/config/features.gni")
 
 source_set("importer") {
   sources = [
-    "brave_importer_p3a.cc",
-    "brave_importer_p3a.h",
+    "crux_importer_p3a.cc",
+    "crux_importer_p3a.h",
   ]
 
   deps = [
@@ -20,17 +20,17 @@ if (!is_android) {
   source_set("unit_tests") {
     testonly = true
     sources = [
-      "brave_external_process_importer_host_unittest.cc",
-      "brave_importer_p3a_unittest.cc",
-      "brave_importer_type_unittest.cc",
-      "brave_password_importer_unittest.cc",
+      "crux_external_process_importer_host_unittest.cc",
+      "crux_importer_p3a_unittest.cc",
+      "crux_importer_type_unittest.cc",
+      "crux_password_importer_unittest.cc",
     ]
 
     deps = [
       ":importer",
       "//base",
       "//base/test:test_support",
-      "//brave/common/importer",
+      "//crux/common/importer",
       "//chrome/browser",
       "//chrome/browser/importer",
       "//chrome/browser/importer:impl",
@@ -59,11 +59,11 @@ if (!is_android) {
     testonly = true
     defines = [ "HAS_OUT_OF_PROC_TEST_RUNNER" ]
 
-    sources = [ "brave_importer_browsertest.cc" ]
+    sources = [ "crux_importer_browsertest.cc" ]
 
     deps = [
       "//base",
-      "//brave/common/importer",
+      "//crux/common/importer",
       "//chrome/browser/importer",
       "//chrome/browser/importer:impl",
       "//chrome/common:constants",

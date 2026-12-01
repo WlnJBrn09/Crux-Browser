@@ -7,10 +7,10 @@ Subject: [PATCH] remove rustversion dependency
  .../vendor/parity-scale-codec-v3/build.rs                  | 7 +------
  1 file changed, 1 insertion(+), 6 deletions(-)
 
-diff --git a/brave/third_party/rust/chromium_crates_io/vendor/parity-scale-codec-v3/build.rs b/brave/third_party/rust/chromium_crates_io/vendor/parity-scale-codec-v3/build.rs
+diff --git a/crux/third_party/rust/chromium_crates_io/vendor/parity-scale-codec-v3/build.rs b/crux/third_party/rust/chromium_crates_io/vendor/parity-scale-codec-v3/build.rs
 index 76854863a24..f328e4d9d04 100644
---- a/brave/third_party/rust/chromium_crates_io/vendor/parity-scale-codec-v3/build.rs
-+++ b/brave/third_party/rust/chromium_crates_io/vendor/parity-scale-codec-v3/build.rs
+--- a/crux/third_party/rust/chromium_crates_io/vendor/parity-scale-codec-v3/build.rs
++++ b/crux/third_party/rust/chromium_crates_io/vendor/parity-scale-codec-v3/build.rs
 @@ -1,6 +1 @@
 -fn main() {
 -	println!("cargo:rustc-check-cfg=cfg(nightly)");

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/playlist/core/browser/playlist_exclusions_component_installer.h"
+#include "crux/components/playlist/core/browser/playlist_exclusions_component_installer.h"
 
 #include <stdint.h>
 
@@ -18,14 +18,14 @@
 #include "base/files/file_util.h"
 #include "base/functional/bind.h"
 #include "base/functional/callback_helpers.h"
-#include "brave/components/brave_component_updater/browser/brave_on_demand_updater.h"
-#include "brave/components/playlist/core/browser/playlist_exclusions.h"
-#include "brave/components/playlist/core/common/constants.h"
-#include "brave/components/playlist/core/common/features.h"
+#include "crux/components/crux_component_updater/browser/crux_on_demand_updater.h"
+#include "crux/components/playlist/core/browser/playlist_exclusions.h"
+#include "crux/components/playlist/core/common/constants.h"
+#include "crux/components/playlist/core/common/features.h"
 #include "components/component_updater/component_installer.h"
 #include "components/component_updater/component_updater_service.h"
 
-using brave_component_updater::BraveOnDemandUpdater;
+using crux_component_updater::CruxOnDemandUpdater;
 
 namespace playlist {
 
@@ -64,7 +64,7 @@ class PlaylistExclusionsComponentInstallerPolicy
   void GetHash(std::vector<uint8_t>* hash) const override;
   std::string GetName() const override;
   update_client::InstallerAttributes GetInstallerAttributes() const override;
-  bool IsBraveComponent() const override;
+  bool IsCruxComponent() const override;
 };
 
 PlaylistExclusionsComponentInstallerPolicy::
@@ -128,7 +128,7 @@ PlaylistExclusionsComponentInstallerPolicy::GetInstallerAttributes() const {
   return update_client::InstallerAttributes();
 }
 
-bool PlaylistExclusionsComponentInstallerPolicy::IsBraveComponent() const {
+bool PlaylistExclusionsComponentInstallerPolicy::IsCruxComponent() const {
   return true;
 }
 
@@ -143,7 +143,7 @@ void MaybeRegisterPlaylistExclusionsComponent(
   auto installer = base::MakeRefCounted<component_updater::ComponentInstaller>(
       std::make_unique<PlaylistExclusionsComponentInstallerPolicy>());
   installer->Register(cus, base::BindOnce([]() {
-                        BraveOnDemandUpdater::GetInstance()->EnsureInstalled(
+                        CruxOnDemandUpdater::GetInstance()->EnsureInstalled(
                             kPlaylistExclusionsComponentId);
                       }));
 }

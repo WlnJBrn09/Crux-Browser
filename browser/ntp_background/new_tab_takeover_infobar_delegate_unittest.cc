@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ntp_background/new_tab_takeover_infobar_delegate.h"
+#include "crux/browser/ntp_background/new_tab_takeover_infobar_delegate.h"
 
-#include "brave/components/brave_rewards/core/pref_names.h"
-#include "brave/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/new_tab_takeover_infobar_util.h"
-#include "brave/components/ntp_background_images/common/infobar_constants.h"
-#include "brave/components/ntp_background_images/common/pref_names.h"
+#include "crux/components/crux_rewards/core/pref_names.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/new_tab_takeover_infobar_util.h"
+#include "crux/components/ntp_background_images/common/infobar_constants.h"
+#include "crux/components/ntp_background_images/common/pref_names.h"
 #include "chrome/test/base/chrome_render_view_host_test_harness.h"
 #include "components/infobars/content/content_infobar_manager.h"
 #include "components/infobars/core/infobar.h"
@@ -58,7 +58,7 @@ class NewTabTakeoverInfoBarDelegateTest
   }
 
   void SetRewardsEnabled(bool enabled) {
-    GetPrefs()->SetBoolean(brave_rewards::prefs::kEnabled, enabled);
+    GetPrefs()->SetBoolean(crux_rewards::prefs::kEnabled, enabled);
   }
 
  private:

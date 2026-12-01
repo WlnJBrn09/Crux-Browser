@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/containers/containers_bookmark_menu_model_delegate.h"
+#include "crux/browser/ui/containers/containers_bookmark_menu_model_delegate.h"
 
 #include "base/check.h"
 #include "base/check_is_test.h"
-#include "brave/browser/ui/browser_commands.h"
-#include "brave/components/containers/core/common/features.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/components/containers/core/common/features.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/views/frame/browser_view.h"
 #include "ui/compositor/compositor.h"
@@ -29,18 +29,18 @@ ContainersBookmarkMenuModelDelegate::~ContainersBookmarkMenuModelDelegate() =
 void ContainersBookmarkMenuModelDelegate::OnContainerSelected(
     const mojom::ContainerPtr& container) {
   CHECK(browser_);
-  brave::OpenUrlInContainer(base::to_address(browser_), bookmark_url_,
+  crux::OpenUrlInContainer(base::to_address(browser_), bookmark_url_,
                             container);
 }
 
 void ContainersBookmarkMenuModelDelegate::OnNoContainerSelected() {
   CHECK(browser_);
-  brave::OpenUrlWithoutContainer(base::to_address(browser_), bookmark_url_);
+  crux::OpenUrlWithoutContainer(base::to_address(browser_), bookmark_url_);
 }
 
 void ContainersBookmarkMenuModelDelegate::OnNewTemporaryContainerSelected() {
   CHECK(browser_);
-  brave::CreateTemporaryContainerAndOpenUrl(base::to_address(browser_),
+  crux::CreateTemporaryContainerAndOpenUrl(base::to_address(browser_),
                                             bookmark_url_);
 }
 

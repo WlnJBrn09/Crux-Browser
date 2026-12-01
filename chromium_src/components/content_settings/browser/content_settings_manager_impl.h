@@ -3,19 +3,19 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_BROWSER_CONTENT_SETTINGS_MANAGER_IMPL_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_BROWSER_CONTENT_SETTINGS_MANAGER_IMPL_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_BROWSER_CONTENT_SETTINGS_MANAGER_IMPL_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_BROWSER_CONTENT_SETTINGS_MANAGER_IMPL_H_
 
 #include "base/containers/flat_map.h"
-#include "brave/components/brave_shields/core/common/shields_settings.mojom.h"
+#include "crux/components/crux_shields/core/common/shields_settings.mojom.h"
 #include "components/content_settings/common/content_settings_manager.mojom.h"
 
 // Extend ContentSettingsManagerImpl::Delegate.
 #define GetCookieSettings(...)                                \
   GetCookieSettings(__VA_ARGS__) = 0;                         \
-  virtual void GetBraveShieldsSettings(                       \
+  virtual void GetCruxShieldsSettings(                       \
       const content::GlobalRenderFrameHostToken& frame_token, \
-      GetBraveShieldsSettingsCallback callback)
+      GetCruxShieldsSettingsCallback callback)
 
 // Extend ContentSettingsManagerImpl.
 #define OnContentBlocked                                                    \
@@ -25,8 +25,8 @@
       const net::SiteForCookies& site_for_cookies,                          \
       const url::Origin& top_frame_origin,                                  \
       AllowEphemeralStorageAccessCallback callback) override;               \
-  void GetBraveShieldsSettings(const blink::LocalFrameToken& frame_token,   \
-                               GetBraveShieldsSettingsCallback callback)    \
+  void GetCruxShieldsSettings(const blink::LocalFrameToken& frame_token,   \
+                               GetCruxShieldsSettingsCallback callback)    \
       override;                                                             \
   void OnContentBlocked
 
@@ -35,4 +35,4 @@
 #undef OnContentBlocked
 #undef GetCookieSettings
 
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_BROWSER_CONTENT_SETTINGS_MANAGER_IMPL_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_BROWSER_CONTENT_SETTINGS_MANAGER_IMPL_H_

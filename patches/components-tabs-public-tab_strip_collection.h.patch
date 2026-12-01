@@ -1,5 +1,5 @@
 diff --git a/components/tabs/public/tab_strip_collection.h b/components/tabs/public/tab_strip_collection.h
-index 8e9717922fe779ae432a0c2df38609547108aefc..2f606accbe7fd09fff3a5a2206c7e6d155686b00 100644
+index 8e9717922fe779ae432a0c2df38609547108aefc..4bc2a0a285807c817e325c8cad94ed021acded53 100644
 --- a/components/tabs/public/tab_strip_collection.h
 +++ b/components/tabs/public/tab_strip_collection.h
 @@ -16,6 +16,13 @@
@@ -100,7 +100,7 @@ index 8e9717922fe779ae432a0c2df38609547108aefc..2f606accbe7fd09fff3a5a2206c7e6d1
 +      tab_groups::TabGroupId group_id) const;
 +
   private:
-+  friend class BraveTabStripCollection;
++  friend class CruxTabStripCollection;
    // Removes the group collection with `group_id` from
    // `detached_group_collections_`.
    std::unique_ptr<tabs::TabGroupTabCollection> PopDetachedGroupCollection(

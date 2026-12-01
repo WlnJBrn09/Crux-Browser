@@ -10,7 +10,7 @@ mangle((root) => {
   const checkup = root.querySelector('#checkup')
   if (!checkup) {
     throw new Error(
-      `[Brave Password Manager Overrides] Could not find '#checkup'`,
+      `[Crux Password Manager Overrides] Could not find '#checkup'`,
     )
   }
   checkup.remove()

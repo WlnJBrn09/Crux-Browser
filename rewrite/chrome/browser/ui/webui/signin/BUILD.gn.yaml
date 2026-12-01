@@ -6,7 +6,7 @@
 substitutions:
   - description: Import the custom profile image availability flag.
     add_import:
-      import: //brave/ui/webui/custom_profile_image/buildflags/buildflags.gni
+      import: //crux/ui/webui/custom_profile_image/buildflags/buildflags.gni
   - description: |-
       Add custom image feature and string dependencies to profile_impl.
 
@@ -15,10 +15,10 @@ substitutions:
     append_to_target:
       target: profile_impl
       code: |-
-        deps += [ "//brave/ui/webui/custom_profile_image/buildflags" ]
-        if (enable_brave_custom_profile_image_webui) {
+        deps += [ "//crux/ui/webui/custom_profile_image/buildflags" ]
+        if (enable_crux_custom_profile_image_webui) {
           deps += [
-            "//brave/browser/ui/webui/custom_profile_image",
-            "//brave/app:brave_generated_resources_grit",
+            "//crux/browser/ui/webui/custom_profile_image",
+            "//crux/app:crux_generated_resources_grit",
           ]
         }

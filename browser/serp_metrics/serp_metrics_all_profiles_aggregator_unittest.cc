@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/serp_metrics/serp_metrics_all_profiles_aggregator.h"
+#include "crux/browser/serp_metrics/serp_metrics_all_profiles_aggregator.h"
 
 #include <optional>
 
 #include "base/files/file_path.h"
 #include "base/time/time.h"
-#include "brave/browser/serp_metrics/profile_attributes_time_period_store_factory.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/serp_metrics/pref_names.h"
-#include "brave/components/serp_metrics/serp_metric_type.h"
-#include "brave/components/serp_metrics/serp_metrics.h"
+#include "crux/browser/serp_metrics/profile_attributes_time_period_store_factory.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/serp_metrics/pref_names.h"
+#include "crux/components/serp_metrics/serp_metric_type.h"
+#include "crux/components/serp_metrics/serp_metrics.h"
 #include "chrome/browser/profiles/profile_attributes_storage.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/testing_pref_service.h"
@@ -81,7 +81,7 @@ TEST_F(SerpMetricsAllProfilesAggregatorTest,
   SerpMetricsAllProfilesAggregator aggregator(local_state(),
                                               profile_attributes_storage());
   EXPECT_EQ(0U, aggregator.GetSearchCountForYesterday(
-                    SerpMetricType::kBrave, /*last_reported_at=*/std::nullopt));
+                    SerpMetricType::kCrux, /*last_reported_at=*/std::nullopt));
   EXPECT_EQ(0U,
             aggregator.GetSearchCountForYesterday(
                 SerpMetricType::kGoogle, /*last_reported_at=*/std::nullopt));
@@ -101,11 +101,11 @@ TEST_F(SerpMetricsAllProfilesAggregatorTest,
                          profile_path, profile_attributes_storage()));
 
   // Day 0: Stale
-  serp_metrics->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextDay();
 
   // Day 1: Yesterday
-  serp_metrics->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics->RecordSearch(SerpMetricType::kCrux);
   serp_metrics->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics->RecordSearch(SerpMetricType::kOther);
   AdvanceClockToNextDay();
@@ -116,7 +116,7 @@ TEST_F(SerpMetricsAllProfilesAggregatorTest,
   SerpMetricsAllProfilesAggregator aggregator(local_state(),
                                               profile_attributes_storage());
   EXPECT_EQ(1U, aggregator.GetSearchCountForYesterday(
-                    SerpMetricType::kBrave, /*last_reported_at=*/std::nullopt));
+                    SerpMetricType::kCrux, /*last_reported_at=*/std::nullopt));
   EXPECT_EQ(1U,
             aggregator.GetSearchCountForYesterday(
                 SerpMetricType::kGoogle, /*last_reported_at=*/std::nullopt));
@@ -134,13 +134,13 @@ TEST_F(SerpMetricsAllProfilesAggregatorTest,
                          profile_path, profile_attributes_storage()));
 
   // Day 0: Stale
-  serp_metrics->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics->RecordSearch(SerpMetricType::kCrux);
   serp_metrics->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics->RecordSearch(SerpMetricType::kOther);
   AdvanceClockToNextDay();
 
   // Day 1: Yesterday
-  serp_metrics->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextDay();
 
   // Day 2: Today
@@ -162,7 +162,7 @@ TEST_F(SerpMetricsAllProfilesAggregatorTest,
                          profile_path, profile_attributes_storage()));
 
   // Day 1: Yesterday — record a search.
-  serp_metrics->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextDay();
 
   // Day 2: Today.
@@ -172,12 +172,12 @@ TEST_F(SerpMetricsAllProfilesAggregatorTest,
   // If the metric was last reported yesterday, the whole yesterday window is
   // after the cutoff, so Day 1's search is counted.
   EXPECT_EQ(1U, aggregator.GetSearchCountForYesterday(
-                    SerpMetricType::kBrave,
+                    SerpMetricType::kCrux,
                     /*last_reported_at=*/base::Time::Now() - base::Days(1)));
   // If the metric was already reported today, the cutoff falls after
   // yesterday's end, so nothing is counted.
   EXPECT_EQ(0U, aggregator.GetSearchCountForYesterday(
-                    SerpMetricType::kBrave,
+                    SerpMetricType::kCrux,
                     /*last_reported_at=*/base::Time::Now()));
 }
 
@@ -194,7 +194,7 @@ TEST_F(SerpMetricsAllProfilesAggregatorTest,
                                               profile_attributes_storage());
 
   EXPECT_EQ(0U, aggregator.GetSearchCountForYesterday(
-                    SerpMetricType::kBrave, /*last_reported_at=*/std::nullopt));
+                    SerpMetricType::kCrux, /*last_reported_at=*/std::nullopt));
   EXPECT_EQ(0U, aggregator.GetSearchCountForStalePeriod(
                     /*last_reported_at=*/std::nullopt));
 }
@@ -215,15 +215,15 @@ TEST_F(SerpMetricsAllProfilesAggregatorTest,
                          profile_path_2, profile_attributes_storage()));
 
   // Day 0: Stale
-  serp_metrics_1->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_1->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_2->RecordSearch(SerpMetricType::kGoogle);
   AdvanceClockToNextDay();
 
   // Day 1: Yesterday
-  serp_metrics_1->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_1->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_1->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_1->RecordSearch(SerpMetricType::kOther);
-  serp_metrics_2->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_2->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_2->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_2->RecordSearch(SerpMetricType::kOther);
   AdvanceClockToNextDay();
@@ -235,7 +235,7 @@ TEST_F(SerpMetricsAllProfilesAggregatorTest,
   SerpMetricsAllProfilesAggregator aggregator(local_state(),
                                               profile_attributes_storage());
   EXPECT_EQ(2U, aggregator.GetSearchCountForYesterday(
-                    SerpMetricType::kBrave, /*last_reported_at=*/std::nullopt));
+                    SerpMetricType::kCrux, /*last_reported_at=*/std::nullopt));
   EXPECT_EQ(2U,
             aggregator.GetSearchCountForYesterday(
                 SerpMetricType::kGoogle, /*last_reported_at=*/std::nullopt));
@@ -259,16 +259,16 @@ TEST_F(SerpMetricsAllProfilesAggregatorTest,
                          profile_path_2, profile_attributes_storage()));
 
   // Day 0: Stale
-  serp_metrics_1->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_1->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_1->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_1->RecordSearch(SerpMetricType::kOther);
-  serp_metrics_2->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_2->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_2->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics_2->RecordSearch(SerpMetricType::kOther);
   AdvanceClockToNextDay();
 
   // Day 1: Yesterday
-  serp_metrics_1->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_1->RecordSearch(SerpMetricType::kCrux);
   serp_metrics_2->RecordSearch(SerpMetricType::kGoogle);
   AdvanceClockToNextDay();
 

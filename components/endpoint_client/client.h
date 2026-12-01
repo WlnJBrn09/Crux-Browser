@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_ENDPOINT_CLIENT_CLIENT_H_
-#define BRAVE_COMPONENTS_ENDPOINT_CLIENT_CLIENT_H_
+#ifndef CRUX_COMPONENTS_ENDPOINT_CLIENT_CLIENT_H_
+#define CRUX_COMPONENTS_ENDPOINT_CLIENT_CLIENT_H_
 
 #include <concepts>
 #include <memory>
@@ -19,13 +19,13 @@
 #include "base/memory/scoped_refptr.h"
 #include "base/task/sequenced_task_runner.h"
 #include "base/types/is_instantiation.h"
-#include "brave/components/endpoint_client/is_endpoint.h"
-#include "brave/components/endpoint_client/is_request.h"
-#include "brave/components/endpoint_client/is_response.h"
-#include "brave/components/endpoint_client/maybe_strip_with_headers.h"
-#include "brave/components/endpoint_client/request_handle.h"
-#include "brave/components/endpoint_client/request_options.h"
-#include "brave/components/endpoint_client/with_headers.h"
+#include "crux/components/endpoint_client/is_endpoint.h"
+#include "crux/components/endpoint_client/is_request.h"
+#include "crux/components/endpoint_client/is_response.h"
+#include "crux/components/endpoint_client/maybe_strip_with_headers.h"
+#include "crux/components/endpoint_client/request_handle.h"
+#include "crux/components/endpoint_client/request_options.h"
+#include "crux/components/endpoint_client/with_headers.h"
 #include "net/base/net_errors.h"
 #include "net/http/http_request_headers.h"
 #include "net/http/http_response_headers.h"
@@ -33,7 +33,7 @@
 #include "services/network/public/mojom/url_loader_factory.mojom-forward.h"
 #include "url/gurl.h"
 
-// See //brave/components/endpoint_client/README.md
+// See //crux/components/endpoint_client/README.md
 // for design, motivation, usage, and examples.
 
 namespace endpoint_client {
@@ -163,4 +163,4 @@ class Client {
 
 }  // namespace endpoint_client
 
-#endif  // BRAVE_COMPONENTS_ENDPOINT_CLIENT_CLIENT_H_
+#endif  // CRUX_COMPONENTS_ENDPOINT_CLIENT_CLIENT_H_

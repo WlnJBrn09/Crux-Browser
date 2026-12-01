@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/frame/multi_contents_view_mini_toolbar.h b/chrome/browser/ui/views/frame/multi_contents_view_mini_toolbar.h
-index de2fb5ff5f7f6fc249f729731fe9e2dd7038c2ae..c64f6e584813d1a4557610660734bf31449e2620 100644
+index de2fb5ff5f7f6fc249f729731fe9e2dd7038c2ae..e0a4b0850265fc102013374f6d88db9e65ba211f 100644
 --- a/chrome/browser/ui/views/frame/multi_contents_view_mini_toolbar.h
 +++ b/chrome/browser/ui/views/frame/multi_contents_view_mini_toolbar.h
 @@ -41,15 +41,23 @@ class MultiContentsViewMiniToolbar : public views::View {
@@ -17,13 +17,13 @@ index de2fb5ff5f7f6fc249f729731fe9e2dd7038c2ae..c64f6e584813d1a4557610660734bf31
    views::ImageButton* close_button_for_testing() { return close_button_; }
  
 +  static const gfx::VectorIcon& GetMoreVerticalIcon();
-+  static std::unique_ptr<SplitTabMenuModel> CreateBraveSplitTabMenuModel(
++  static std::unique_ptr<SplitTabMenuModel> CreateCruxSplitTabMenuModel(
 +      TabStripModel* tab_strip_model,
 +      SplitTabMenuModel::MenuSource source,
 +      int split_tab_index);
 +
   private:
-+  friend class BraveMultiContentsViewMiniToolbar;
++  friend class CruxMultiContentsViewMiniToolbar;
 +  FRIEND_TEST_ALL_PREFIXES(SplitViewBrowserTest, SelectTabTest);
    // View:
    void OnPaint(gfx::Canvas* canvas) override;

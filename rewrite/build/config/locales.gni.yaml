@@ -4,15 +4,15 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Make the Brave locale exclusions available.
+  - description: Make the Crux locale exclusions available.
     add_import:
-      import: //brave/build/config/locales.gni
+      import: //crux/build/config/locales.gni
 
   - description: |-
-      Drop the extended locales Brave does not ship
+      Drop the extended locales Crux does not ship
 
       Subtracted before `platform_pak_locales` is derived from the list, so
       desktop keeps these locales in its paks.
     add_before_line:
       line: platform_pak_locales = all_chrome_locales
-      code: extended_locales -= brave_extended_locales_exclusions
+      code: extended_locales -= crux_extended_locales_exclusions

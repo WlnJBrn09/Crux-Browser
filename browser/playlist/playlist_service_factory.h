@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_PLAYLIST_PLAYLIST_SERVICE_FACTORY_H_
-#define BRAVE_BROWSER_PLAYLIST_PLAYLIST_SERVICE_FACTORY_H_
+#ifndef CRUX_BROWSER_PLAYLIST_PLAYLIST_SERVICE_FACTORY_H_
+#define CRUX_BROWSER_PLAYLIST_PLAYLIST_SERVICE_FACTORY_H_
 
 #include <memory>
 
 #include "components/keyed_service/content/browser_context_keyed_service_factory.h"
 
 #if BUILDFLAG(IS_ANDROID)
-#include "brave/components/playlist/core/common/mojom/playlist.mojom.h"
+#include "crux/components/playlist/core/common/mojom/playlist.mojom.h"
 #include "mojo/public/cpp/bindings/pending_remote.h"
 #endif  // BUILDFLAG(IS_ANDROID)
 
@@ -66,4 +66,4 @@ class PlaylistServiceFactory : public BrowserContextKeyedServiceFactory {
 
 }  // namespace playlist
 
-#endif  // BRAVE_BROWSER_PLAYLIST_PLAYLIST_SERVICE_FACTORY_H_
+#endif  // CRUX_BROWSER_PLAYLIST_PLAYLIST_SERVICE_FACTORY_H_

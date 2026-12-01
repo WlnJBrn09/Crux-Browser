@@ -10,24 +10,24 @@
 
 #include <memory>
 
-#include "brave/components/brave_perf_predictor/browser/perf_predictor_page_metrics_observer.h"
+#include "crux/components/crux_perf_predictor/browser/perf_predictor_page_metrics_observer.h"
 #include "chrome/browser/profiles/profile.h"
 
 // Forward-declared to avoid adding a compile-time dependency.
-// impl target is //brave/browser/misc_metrics:misc_metrics_impl.
+// impl target is //crux/browser/misc_metrics:misc_metrics_impl.
 // Returns a nullptr for non-regular profile.
 std::unique_ptr<page_load_metrics::PageLoadMetricsObserverInterface>
-BraveCreateCaptchaPageLoadMetricsObserver(Profile* profile);
+CruxCreateCaptchaPageLoadMetricsObserver(Profile* profile);
 
 namespace {
 
-class BravePageLoadMetricsEmbedder : public PageLoadMetricsEmbedder {
+class CruxPageLoadMetricsEmbedder : public PageLoadMetricsEmbedder {
  public:
-  explicit BravePageLoadMetricsEmbedder(content::WebContents* web_contents);
-  BravePageLoadMetricsEmbedder(const BravePageLoadMetricsEmbedder&) = delete;
-  BravePageLoadMetricsEmbedder& operator=(const BravePageLoadMetricsEmbedder&) =
+  explicit CruxPageLoadMetricsEmbedder(content::WebContents* web_contents);
+  CruxPageLoadMetricsEmbedder(const CruxPageLoadMetricsEmbedder&) = delete;
+  CruxPageLoadMetricsEmbedder& operator=(const CruxPageLoadMetricsEmbedder&) =
       delete;
-  ~BravePageLoadMetricsEmbedder() override;
+  ~CruxPageLoadMetricsEmbedder() override;
 
  protected:
   // page_load_metrics::PageLoadMetricsEmbedderBase:
@@ -35,24 +35,24 @@ class BravePageLoadMetricsEmbedder : public PageLoadMetricsEmbedder {
                          content::NavigationHandle* navigation_handle) override;
 };
 
-BravePageLoadMetricsEmbedder::BravePageLoadMetricsEmbedder(
+CruxPageLoadMetricsEmbedder::CruxPageLoadMetricsEmbedder(
     content::WebContents* web_contents)
     : PageLoadMetricsEmbedder(web_contents) {}
 
-BravePageLoadMetricsEmbedder::~BravePageLoadMetricsEmbedder() = default;
+CruxPageLoadMetricsEmbedder::~CruxPageLoadMetricsEmbedder() = default;
 
-void BravePageLoadMetricsEmbedder::RegisterObservers(
+void CruxPageLoadMetricsEmbedder::RegisterObservers(
     page_load_metrics::PageLoadTracker* tracker,
     content::NavigationHandle* navigation_handle) {
   PageLoadMetricsEmbedder::RegisterObservers(tracker, navigation_handle);
 
   tracker->AddObserver(
       std::make_unique<
-          brave_perf_predictor::PerfPredictorPageMetricsObserver>());
+          crux_perf_predictor::PerfPredictorPageMetricsObserver>());
 
   auto* profile =
       Profile::FromBrowserContext(web_contents()->GetBrowserContext());
-  if (auto observer = BraveCreateCaptchaPageLoadMetricsObserver(profile)) {
+  if (auto observer = CruxCreateCaptchaPageLoadMetricsObserver(profile)) {
     tracker->AddObserver(std::move(observer));
   }
 }
@@ -67,5 +67,5 @@ void InitializePageLoadMetricsForWebContents(
   // as well to register Page Load Metrics Observers
   page_load_metrics::MetricsWebContentsObserver::CreateForWebContents(
       web_contents,
-      std::make_unique<BravePageLoadMetricsEmbedder>(web_contents));
+      std::make_unique<CruxPageLoadMetricsEmbedder>(web_contents));
 }

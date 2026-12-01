@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/tor/tor_utils.h"
+#include "crux/components/tor/tor_utils.h"
 
 #include <string>
 #include <string_view>
@@ -233,7 +233,7 @@ TEST(TorUtilsTest, FilterBridgeLinesHandlesEmptyResult) {
 TEST(TorUtilsTest, SubmittedBridgeListsAreLoadedVerbatim) {
   // The settings page writes back whatever it reads, so filtering here would
   // erase a rejected line from the user's settings instead of ignoring it.
-  // BraveTorHandler::SetBridgesConfig() refuses to store one in the first
+  // CruxTorHandler::SetBridgesConfig() refuses to store one in the first
   // place, and TorControl::SetupBridges() drops it at the point of use.
   const std::vector<std::string> input = {kValidBridge, kInvalidBridge,
                                           kAnotherValidBridge};

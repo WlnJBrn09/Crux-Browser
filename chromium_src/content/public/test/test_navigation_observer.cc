@@ -9,8 +9,8 @@
 
 namespace {
 
-GURL* RewriteExpectedURLBraveToChrome(GURL* url) {
-  if (url && url->SchemeIs(content::kBraveUIScheme)) {
+GURL* RewriteExpectedURLCruxToChrome(GURL* url) {
+  if (url && url->SchemeIs(content::kCruxUIScheme)) {
     GURL::Replacements replacements;
     replacements.SetSchemeStr(content::kChromeUIScheme);
     *url = url->ReplaceComponents(replacements);
@@ -20,14 +20,14 @@ GURL* RewriteExpectedURLBraveToChrome(GURL* url) {
 
 }  // namespace
 
-// brave:// is a display-only scheme that maps to chrome:// internally.
-// When tests navigate to brave:// URLs using
+// crux:// is a display-only scheme that maps to chrome:// internally.
+// When tests navigate to crux:// URLs using
 // NavigateToURLBlockUntilNavigationsComplete or similar, the actual committed
 // URL will chrome://. We need to fix up the expected URL before comparing so
-// that navigation observers correctly match brave:// URLs with their chrome://
+// that navigation observers correctly match crux:// URLs with their chrome://
 // equivalents.
 #define RewriteURLIfNecessary(URL, BROWSER_CONTEXT) \
-  RewriteURLIfNecessary(RewriteExpectedURLBraveToChrome(URL), BROWSER_CONTEXT)
+  RewriteURLIfNecessary(RewriteExpectedURLCruxToChrome(URL), BROWSER_CONTEXT)
 
 #include <content/public/test/test_navigation_observer.cc>
 

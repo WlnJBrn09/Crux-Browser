@@ -12,7 +12,7 @@ substitutions:
       replace: '[ "components_chromium_strings_{{source_name_part}}.xtb" ]'
 
   - description: |-
-      Drop the extended locales Brave does not ship
+      Drop the extended locales Crux does not ship
 
       Right after the list is declared, before anything derives from it.
     regex:
@@ -20,11 +20,11 @@ substitutions:
         '(\n( *)_xtb_locales = all_chrome_locales - extended_locales -
         \[[^\]]*\]\n)'
       replace: |
-        \1\2_xtb_locales -= brave_extended_locales_exclusions
+        \1\2_xtb_locales -= crux_extended_locales_exclusions
 
-  - description: Build the Brave locale settings strings with Chromium's.
+  - description: Build the Crux locale settings strings with Chromium's.
     insert_into_list:
       target: components_locale_settings
       list_name: deps
       values:
-        - //brave/components/resources:strings
+        - //crux/components/resources:strings

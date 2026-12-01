@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<grit-part>
+    <include name="IDR_CRUX_BLANK_NEW_TAB_HTML" file="../crux_blank_page/resources/crux_blank_new_tab.html" type="BINDATA" />
+</grit-part>

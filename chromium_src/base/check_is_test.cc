@@ -8,22 +8,22 @@
 #include <base/check_is_test.cc>
 
 namespace {
-bool g_this_is_a_brave_test = false;
+bool g_this_is_a_crux_test = false;
 }
 
 namespace base {
 namespace test {
 
-BASE_EXPORT void SetTestVendorIsBraveForTesting() {
-  g_this_is_a_brave_test = true;
+BASE_EXPORT void SetTestVendorIsCruxForTesting() {
+  g_this_is_a_crux_test = true;
 }
 
 }  // namespace test
 
 // static
 TestVendor CurrentTestVendor::Get() {
-  if (g_this_is_a_brave_test) {
-    return TestVendor::kBrave;
+  if (g_this_is_a_crux_test) {
+    return TestVendor::kCrux;
   }
   if (g_this_is_a_test) {
     return TestVendor::kChromium;

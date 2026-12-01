@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_AI_CHAT_TOOLS_CODE_EXECUTION_TOOL_H_
-#define BRAVE_BROWSER_AI_CHAT_TOOLS_CODE_EXECUTION_TOOL_H_
+#ifndef CRUX_BROWSER_AI_CHAT_TOOLS_CODE_EXECUTION_TOOL_H_
+#define CRUX_BROWSER_AI_CHAT_TOOLS_CODE_EXECUTION_TOOL_H_
 
 #include <list>
 #include <memory>
@@ -17,9 +17,9 @@
 #include "base/memory/weak_ptr.h"
 #include "base/timer/timer.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/browser/tools/code_plugin.h"
-#include "brave/components/ai_chat/core/browser/tools/tool.h"
-#include "brave/components/script_injector/common/mojom/script_injector.mojom.h"
+#include "crux/components/ai_chat/core/browser/tools/code_plugin.h"
+#include "crux/components/ai_chat/core/browser/tools/tool.h"
+#include "crux/components/script_injector/common/mojom/script_injector.mojom.h"
 #include "content/public/browser/web_contents_observer.h"
 #include "mojo/public/cpp/bindings/associated_remote.h"
 #include "third_party/blink/public/mojom/devtools/console_message.mojom.h"
@@ -125,4 +125,4 @@ class CodeExecutionTool : public Tool {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_BROWSER_AI_CHAT_TOOLS_CODE_EXECUTION_TOOL_H_
+#endif  // CRUX_BROWSER_AI_CHAT_TOOLS_CODE_EXECUTION_TOOL_H_

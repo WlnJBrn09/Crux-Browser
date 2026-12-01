@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ntp_background_images/browser/view_counter_model.h"
+#include "crux/components/ntp_background_images/browser/view_counter_model.h"
 
 #include <cstddef>
 
 #include "base/test/bind.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/test/task_environment.h"
-#include "brave/components/ntp_background_images/browser/features.h"
-#include "brave/components/ntp_background_images/common/view_counter_pref_registry.h"
+#include "crux/components/ntp_background_images/browser/features.h"
+#include "crux/components/ntp_background_images/common/view_counter_pref_registry.h"
 #include "components/sync_preferences/testing_pref_service_syncable.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
@@ -43,7 +43,7 @@ class ViewCounterModelTest : public testing::Test {
     std::vector<base::test::FeatureRefAndParams> enabled_features;
     parameters[features::kInitialCountToNewTabTakeoverWallpaper.name] = "2";
     parameters[features::kCountToNewTabTakeoverWallpaper.name] = "4";
-    enabled_features.emplace_back(features::kBraveNTPNewTabTakeoverWallpaper,
+    enabled_features.emplace_back(features::kCruxNTPNewTabTakeoverWallpaper,
                                   parameters);
     feature_list_.InitWithFeaturesAndParameters(enabled_features, {});
   }

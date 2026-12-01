@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/cosmetic_filters/renderer/cosmetic_filters_js_handler.h"
+#include "crux/components/cosmetic_filters/renderer/cosmetic_filters_js_handler.h"
 
 #include <optional>
 #include <utility>
@@ -17,10 +17,10 @@
 #include "base/no_destructor.h"
 #include "base/trace_event/trace_event.h"
 #include "base/values.h"
-#include "brave/components/brave_shields/core/common/features.h"
-#include "brave/components/content_settings/renderer/brave_content_settings_agent_impl.h"
-#include "brave/components/cosmetic_filters/common/scriptlet_constants.h"
-#include "brave/components/cosmetic_filters/resources/grit/cosmetic_filters_generated.h"
+#include "crux/components/crux_shields/core/common/features.h"
+#include "crux/components/content_settings/renderer/crux_content_settings_agent_impl.h"
+#include "crux/components/cosmetic_filters/common/scriptlet_constants.h"
+#include "crux/components/cosmetic_filters/resources/grit/cosmetic_filters_generated.h"
 #include "content/public/renderer/render_frame.h"
 #include "gin/converter.h"
 #include "gin/function_template.h"
@@ -44,7 +44,7 @@ namespace {
 
 constexpr auto kVettedSearchEngines = base::MakeFixedFlatSet<std::string_view>(
     {"duckduckgo", "qwant", "bing", "startpage", "google", "yandex", "ecosia",
-     "brave"});
+     "crux"});
 
 // Entry point to content_cosmetic.ts script.
 constexpr char kObservingScriptletEntryPoint[] =
@@ -114,7 +114,7 @@ constexpr char kHideSelectorsInjectScript[] =
                 }
                 nextIndex++;
               } catch (e) {
-                console.warn('Brave Shields ignored an invalid CSS injection: ' + rule)
+                console.warn('Crux Shields ignored an invalid CSS injection: ' + rule)
               }
             }
           });
@@ -172,7 +172,7 @@ int MakeUniquePerfId() {
   return counter;
 }
 
-constexpr const char TRACE_CATEGORY[] = "brave.adblock";
+constexpr const char TRACE_CATEGORY[] = "crux.adblock";
 
 // Gets content settings for a given frame's security origin, accounting for
 // intermediaries like `about:blank`.
@@ -225,7 +225,7 @@ namespace cosmetic_filters {
 
 // A class to record performance events from content_filter.ts.
 // The events are reported as async traces and/or UMAs and can be retrived by
-// brave://tracing & brave://histograms.
+// crux://tracing & crux://histograms.
 class CosmeticFilterPerfTracker {
  public:
   int OnHandleMutationsBegin() {
@@ -271,7 +271,7 @@ CosmeticFiltersJSHandler::CosmeticFiltersJSHandler(
           &CosmeticFiltersJSHandler::Bind, weak_ptr_factory_.GetWeakPtr()));
 
   const bool perf_tracker_enabled = base::FeatureList::IsEnabled(
-      brave_shields::features::kCosmeticFilteringExtraPerfMetrics);
+      crux_shields::features::kCosmeticFilteringExtraPerfMetrics);
   if (perf_tracker_enabled) {
     perf_tracker_ = std::make_unique<CosmeticFilterPerfTracker>();
   }
@@ -644,17 +644,17 @@ bool CosmeticFiltersJSHandler::ProcessURL(
 
   if (callback.has_value()) {
     SCOPED_UMA_HISTOGRAM_TIMER_MICROS(
-        "Brave.CosmeticFilters.UrlCosmeticResources");
-    TRACE_EVENT1("brave.adblock", "UrlCosmeticResources", "url", url_.spec());
+        "Crux.CosmeticFilters.UrlCosmeticResources");
+    TRACE_EVENT1("crux.adblock", "UrlCosmeticResources", "url", url_.spec());
     cosmetic_filters_resources_->UrlCosmeticResources(
         url_.spec(), enabled_1st_party_cf_,
         base::BindOnce(&CosmeticFiltersJSHandler::OnUrlCosmeticResources,
                        base::Unretained(this), std::move(callback.value())));
   } else {
-    TRACE_EVENT1("brave.adblock", "UrlCosmeticResourcesSync", "url",
+    TRACE_EVENT1("crux.adblock", "UrlCosmeticResourcesSync", "url",
                  url_.spec());
     SCOPED_UMA_HISTOGRAM_TIMER_MICROS(
-        "Brave.CosmeticFilters.UrlCosmeticResourcesSync");
+        "Crux.CosmeticFilters.UrlCosmeticResourcesSync");
     base::Value result;
     cosmetic_filters_resources_->UrlCosmeticResources(
         url_.spec(), enabled_1st_party_cf_, &result);
@@ -685,8 +685,8 @@ void CosmeticFiltersJSHandler::ApplyRules(bool de_amp_enabled) {
   if (!resources_dict_ || web_frame->IsProvisional())
     return;
 
-  SCOPED_UMA_HISTOGRAM_TIMER_MICROS("Brave.CosmeticFilters.ApplyRules");
-  TRACE_EVENT1("brave.adblock", "ApplyRules", "url", url_.spec());
+  SCOPED_UMA_HISTOGRAM_TIMER_MICROS("Crux.CosmeticFilters.ApplyRules");
+  TRACE_EVENT1("crux.adblock", "ApplyRules", "url", url_.spec());
 
   std::string scriptlet_script;
   base::Value* injected_script = resources_dict_->Find("injected_script");
@@ -694,7 +694,7 @@ void CosmeticFiltersJSHandler::ApplyRules(bool de_amp_enabled) {
   if (injected_script &&
       base::JSONWriter::Write(*injected_script, &scriptlet_script)) {
     const bool scriptlet_debug_enabled = base::FeatureList::IsEnabled(
-        brave_shields::features::kBraveAdblockScriptletDebugLogs);
+        crux_shields::features::kCruxAdblockScriptletDebugLogs);
 
     const std::string scriptlet_globals = GetScriptletGlobalsScript(
         de_amp_enabled, /*can_debug=*/scriptlet_debug_enabled);
@@ -710,7 +710,7 @@ void CosmeticFiltersJSHandler::ApplyRules(bool de_amp_enabled) {
 
   // Working on css rules
   generichide_ = resources_dict_->FindBool("generichide").value_or(false);
-  namespace bf = brave_shields::features;
+  namespace bf = crux_shields::features;
   std::string cosmetic_filtering_init_script = absl::StrFormat(
       kCosmeticFilteringInitScript, enabled_1st_party_cf_ ? "true" : "false",
       generichide_ ? "true" : "false",
@@ -758,8 +758,8 @@ void CosmeticFiltersJSHandler::ApplyRules(bool de_amp_enabled) {
 
 void CosmeticFiltersJSHandler::CSSRulesRoutine(
     const base::DictValue& resources_dict) {
-  SCOPED_UMA_HISTOGRAM_TIMER_MICROS("Brave.CosmeticFilters.CSSRulesRoutine");
-  TRACE_EVENT1("brave.adblock", "CSSRulesRoutine", "url", url_.spec());
+  SCOPED_UMA_HISTOGRAM_TIMER_MICROS("Crux.CosmeticFilters.CSSRulesRoutine");
+  TRACE_EVENT1("crux.adblock", "CSSRulesRoutine", "url", url_.spec());
 
   blink::WebLocalFrame* web_frame = render_frame_->GetWebFrame();
   const auto* cf_exceptions_list = resources_dict.FindList("exceptions");
@@ -830,8 +830,8 @@ void CosmeticFiltersJSHandler::OnHiddenClassIdSelectors(
   }
 
   SCOPED_UMA_HISTOGRAM_TIMER_MICROS(
-      "Brave.CosmeticFilters.OnHiddenClassIdSelectors");
-  TRACE_EVENT1("brave.adblock", "OnHiddenClassIdSelectors", "url", url_.spec());
+      "Crux.CosmeticFilters.OnHiddenClassIdSelectors");
+  TRACE_EVENT1("crux.adblock", "OnHiddenClassIdSelectors", "url", url_.spec());
 
   base::ListValue* hide_selectors = result.FindList("hide_selectors");
   if (!hide_selectors) {
@@ -893,8 +893,8 @@ void CosmeticFiltersJSHandler::ExecuteObservingBundleEntryPoint() {
 
   if (!bundle_injected_) {
     SCOPED_UMA_HISTOGRAM_TIMER_MICROS(
-        "Brave.CosmeticFilters.ExecuteObservingBundleEntryPoint");
-    TRACE_EVENT1("brave.adblock", "ExecuteObservingBundleEntryPoint", "url",
+        "Crux.CosmeticFilters.ExecuteObservingBundleEntryPoint");
+    TRACE_EVENT1("crux.adblock", "ExecuteObservingBundleEntryPoint", "url",
                  url_.spec());
 
     static base::NoDestructor<std::string> s_observing_script(

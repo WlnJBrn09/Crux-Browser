@@ -3,28 +3,28 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_SERVICES_BAT_ADS_BAT_ADS_CLIENT_MOJO_BRIDGE_H_
-#define BRAVE_COMPONENTS_SERVICES_BAT_ADS_BAT_ADS_CLIENT_MOJO_BRIDGE_H_
+#ifndef CRUX_COMPONENTS_SERVICES_BAT_ADS_BAT_ADS_CLIENT_MOJO_BRIDGE_H_
+#define CRUX_COMPONENTS_SERVICES_BAT_ADS_BAT_ADS_CLIENT_MOJO_BRIDGE_H_
 
 #include <optional>
 #include <string>
 
 #include "base/containers/flat_map.h"
 #include "base/values.h"
-#include "brave/components/brave_ads/core/mojom/brave_ads.mojom-forward.h"
-#include "brave/components/brave_ads/core/public/ads_client/ads_client.h"
-#include "brave/components/services/bat_ads/bat_ads_client_notifier_impl.h"
-#include "brave/components/services/bat_ads/public/interfaces/bat_ads.mojom.h"
+#include "crux/components/crux_ads/core/mojom/crux_ads.mojom-forward.h"
+#include "crux/components/crux_ads/core/public/ads_client/ads_client.h"
+#include "crux/components/services/bat_ads/bat_ads_client_notifier_impl.h"
+#include "crux/components/services/bat_ads/public/interfaces/bat_ads.mojom.h"
 #include "mojo/public/cpp/bindings/associated_remote.h"
 #include "mojo/public/cpp/bindings/pending_associated_remote.h"
 
-namespace brave_ads {
+namespace crux_ads {
 class AdsClientNotifierObserver;
-}  // namespace brave_ads
+}  // namespace crux_ads
 
 namespace bat_ads {
 
-class BatAdsClientMojoBridge final : public brave_ads::AdsClient {
+class BatAdsClientMojoBridge final : public crux_ads::AdsClient {
  public:
   explicit BatAdsClientMojoBridge(
       mojo::PendingAssociatedRemote<mojom::BatAdsClient>
@@ -37,9 +37,9 @@ class BatAdsClientMojoBridge final : public brave_ads::AdsClient {
 
   ~BatAdsClientMojoBridge() override;
 
-  // brave_ads::AdsClient:
-  void AddObserver(brave_ads::AdsClientNotifierObserver* observer) override;
-  void RemoveObserver(brave_ads::AdsClientNotifierObserver* observer) override;
+  // crux_ads::AdsClient:
+  void AddObserver(crux_ads::AdsClientNotifierObserver* observer) override;
+  void RemoveObserver(crux_ads::AdsClientNotifierObserver* observer) override;
   void NotifyPendingObservers() override;
 
   bool IsNetworkConnectionAvailable() const override;
@@ -49,26 +49,26 @@ class BatAdsClientMojoBridge final : public brave_ads::AdsClient {
 
   bool CanShowNotificationAds() const override;
   bool CanShowNotificationAdsWhileBrowserIsBackgrounded() const override;
-  void ShowNotificationAd(brave_ads::mojom::NotificationAdInfoPtr ad) override;
+  void ShowNotificationAd(crux_ads::mojom::NotificationAdInfoPtr ad) override;
   void CloseNotificationAd(const std::string& placement_id) override;
 
   void GetSiteHistory(int max_count,
                       int days_ago,
-                      brave_ads::GetSiteHistoryCallback callback) override;
+                      crux_ads::GetSiteHistoryCallback callback) override;
 
-  void UrlRequest(brave_ads::mojom::UrlRequestInfoPtr mojom_url_request,
-                  brave_ads::UrlRequestCallback callback) override;
+  void UrlRequest(crux_ads::mojom::UrlRequestInfoPtr mojom_url_request,
+                  crux_ads::UrlRequestCallback callback) override;
 
   void Save(const std::string& name,
             const std::string& value,
-            brave_ads::ResultCallback callback) override;
+            crux_ads::ResultCallback callback) override;
   void Remove(const std::string& name,
-              brave_ads::ResultCallback callback) override;
-  void Load(const std::string& name, brave_ads::LoadCallback callback) override;
+              crux_ads::ResultCallback callback) override;
+  void Load(const std::string& name, crux_ads::LoadCallback callback) override;
 
   void LoadResourceComponent(const std::string& id,
                              int version,
-                             brave_ads::LoadResourceComponentCallback callback) override;
+                             crux_ads::LoadResourceComponentCallback callback) override;
 
   void ShowScheduledCaptcha(const std::string& payment_id,
                             const std::string& captcha_id) override;
@@ -110,4 +110,4 @@ class BatAdsClientMojoBridge final : public brave_ads::AdsClient {
 
 }  // namespace bat_ads
 
-#endif  // BRAVE_COMPONENTS_SERVICES_BAT_ADS_BAT_ADS_CLIENT_MOJO_BRIDGE_H_
+#endif  // CRUX_COMPONENTS_SERVICES_BAT_ADS_BAT_ADS_CLIENT_MOJO_BRIDGE_H_

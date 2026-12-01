@@ -10,8 +10,8 @@ Shipped: yes
 
 Description:
 This is Chrome's locally patched copy of Colin Percival's bspatch tool. It used
-to be in Chromium and had to be restored in Brave to support delta updates on
-Windows until Brave is on Omaha 4. See github.com/brave/brave-core/pull/31937.
+to be in Chromium and had to be restored in Crux to support delta updates on
+Windows until Crux is on Omaha 4. See github.com/brave/brave-core/pull/31937.
 
 Originally obtained from Mozilla's local copy/fork of bspatch; see:
 

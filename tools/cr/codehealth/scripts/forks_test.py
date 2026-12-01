@@ -62,7 +62,7 @@ class ForkIndexTest(unittest.TestCase):
         (root / 'chromium_src/chrome/browser/bar.cc').write_text(
             'int bar;\n', encoding='utf-8', newline=''
         )
-        brave_git = {
+        crux_git = {
             'grep': _GREP,
             'ls-files': 'chromium_src/chrome/browser/foo.cc\n'
             'chromium_src/chrome/browser/bar.cc\n'
@@ -76,9 +76,9 @@ class ForkIndexTest(unittest.TestCase):
             ),
             mock.patch.object(
                 forks.repository,
-                'brave',
+                'crux',
                 SimpleNamespace(
-                    root=root, run_git=lambda *a, **k: brave_git[a[0]]
+                    root=root, run_git=lambda *a, **k: crux_git[a[0]]
                 ),
             ),
         )
@@ -111,7 +111,7 @@ class ForkIndexTest(unittest.TestCase):
         self.assertEqual(
             len(ForkIndex.KNOWN), sum(f.kind == 'known' for f in found)
         )
-        verbatim = {f.brave: f.verbatim for f in found if f.kind == 'comment'}
+        verbatim = {f.crux: f.verbatim for f in found if f.kind == 'comment'}
         self.assertEqual(
             {
                 'browser/x.cc:10': True,
@@ -122,7 +122,7 @@ class ForkIndexTest(unittest.TestCase):
         )
 
 
-_BRAVE_COPY = '''namespace {
+_CRUX_COPY = '''namespace {
 
 // Copied from extensions/common/url_pattern.cc
 std::string_view Canonicalize(std::string_view host) {
@@ -153,13 +153,13 @@ std::string_view Canonicalize(std::string_view host) {
 
 class FunctionCopyTest(unittest.TestCase):
     def test_copied_function_is_the_definition_after_the_comment(self) -> None:
-        name, body = forks.copied_function(_BRAVE_COPY, 3)
+        name, body = forks.copied_function(_CRUX_COPY, 3)
         self.assertEqual('Canonicalize', name)
         self.assertTrue(body.startswith('std::string_view Canonicalize('))
         self.assertTrue(body.endswith('return host;\n}'))
 
     def test_a_copied_snippet_has_no_function(self) -> None:
-        self.assertIsNone(forks.copied_function(_BRAVE_COPY, 12))
+        self.assertIsNone(forks.copied_function(_CRUX_COPY, 12))
 
     def test_function_body_skips_declarations(self) -> None:
         self.assertEqual(
@@ -188,7 +188,7 @@ class ForkReportTest(unittest.TestCase):
         stack = contextlib.ExitStack()
         self.addCleanup(stack.close)
         root = Path(stack.enter_context(tempfile.TemporaryDirectory()))
-        (root / 'x.cc').write_text(_BRAVE_COPY, encoding='utf-8', newline='')
+        (root / 'x.cc').write_text(_CRUX_COPY, encoding='utf-8', newline='')
         copied = Fork('x.cc:3', 'a/orig.cc', 'comment', verbatim=True)
         adapted = Fork('x.cc:3', 'a/orig.cc', 'comment')
 
@@ -207,7 +207,7 @@ class ForkReportTest(unittest.TestCase):
                 SimpleNamespace(run_git=chromium_git),
             ),
             mock.patch.object(
-                forks.repository, 'brave', SimpleNamespace(root=root)
+                forks.repository, 'crux', SimpleNamespace(root=root)
             ),
         ):
             return ForkReport('old', 'new', debt).lines()
@@ -261,7 +261,7 @@ class ForkReportTest(unittest.TestCase):
                 '  <- browser/x.cc:10 (comment)',
                 '  111 Fix orig',
                 '',
-                '0 functions Brave renames to `_ChromiumImpl` and never calls, '
+                '0 functions Crux renames to `_ChromiumImpl` and never calls, '
                 'whose original the range changed:',
             ],
             lines,
@@ -304,7 +304,7 @@ class ForkReportTest(unittest.TestCase):
 
             with (
                 mock.patch.object(
-                    forks.repository, 'brave', SimpleNamespace(root=root)
+                    forks.repository, 'crux', SimpleNamespace(root=root)
                 ),
                 mock.patch.object(
                     forks.repository,

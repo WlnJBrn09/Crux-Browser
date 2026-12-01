@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UPGRADE_WHEN_IDLE_UPGRADE_WHEN_IDLE_H_
-#define BRAVE_BROWSER_UPGRADE_WHEN_IDLE_UPGRADE_WHEN_IDLE_H_
+#ifndef CRUX_BROWSER_UPGRADE_WHEN_IDLE_UPGRADE_WHEN_IDLE_H_
+#define CRUX_BROWSER_UPGRADE_WHEN_IDLE_UPGRADE_WHEN_IDLE_H_
 
 #include <utility>
 
@@ -14,7 +14,7 @@
 #include "chrome/browser/profiles/profile_manager.h"
 #include "chrome/browser/upgrade_detector/upgrade_observer.h"
 
-namespace brave {
+namespace crux {
 
 // This class relaunches the browser to apply a pending update when certain
 // conditions are met:
@@ -58,6 +58,6 @@ class UpgradeWhenIdle : public UpgradeObserver {
   base::OnceClosure check_idle_callback_for_testing_;
 };
 
-}  // namespace brave
+}  // namespace crux
 
-#endif  // BRAVE_BROWSER_UPGRADE_WHEN_IDLE_UPGRADE_WHEN_IDLE_H_
+#endif  // CRUX_BROWSER_UPGRADE_WHEN_IDLE_UPGRADE_WHEN_IDLE_H_

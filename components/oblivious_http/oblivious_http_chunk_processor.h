@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_OBLIVIOUS_HTTP_OBLIVIOUS_HTTP_CHUNK_PROCESSOR_H_
-#define BRAVE_COMPONENTS_OBLIVIOUS_HTTP_OBLIVIOUS_HTTP_CHUNK_PROCESSOR_H_
+#ifndef CRUX_COMPONENTS_OBLIVIOUS_HTTP_OBLIVIOUS_HTTP_CHUNK_PROCESSOR_H_
+#define CRUX_COMPONENTS_OBLIVIOUS_HTTP_OBLIVIOUS_HTTP_CHUNK_PROCESSOR_H_
 
 #include <memory>
 #include <optional>
@@ -42,7 +42,7 @@ class ObliviousHttpChunkProcessor
   // |on_request_complete| maps directly to OnRequestComplete: called with
   // std::nullopt on stream failure (so the existing error-extraction path via
   // loader->NetError() runs) and with "" on success (so the chunked
-  // completion path in BRAVE_OBLIVIOUS_HTTP_MAYBE_NOTIFY_COMPLETE_FROM_CHUNKS
+  // completion path in CRUX_OBLIVIOUS_HTTP_MAYBE_NOTIFY_COMPLETE_FROM_CHUNKS
   // runs).
   static std::unique_ptr<ObliviousHttpChunkProcessor> Create(
       const std::string& key_config_str,
@@ -112,4 +112,4 @@ class ObliviousHttpChunkProcessor
 
 }  // namespace oblivious_http
 
-#endif  // BRAVE_COMPONENTS_OBLIVIOUS_HTTP_OBLIVIOUS_HTTP_CHUNK_PROCESSOR_H_
+#endif  // CRUX_COMPONENTS_OBLIVIOUS_HTTP_OBLIVIOUS_HTTP_CHUNK_PROCESSOR_H_

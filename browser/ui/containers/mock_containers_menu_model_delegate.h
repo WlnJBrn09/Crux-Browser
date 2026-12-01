@@ -3,12 +3,12 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_CONTAINERS_MOCK_CONTAINERS_MENU_MODEL_DELEGATE_H_
-#define BRAVE_BROWSER_UI_CONTAINERS_MOCK_CONTAINERS_MENU_MODEL_DELEGATE_H_
+#ifndef CRUX_BROWSER_UI_CONTAINERS_MOCK_CONTAINERS_MENU_MODEL_DELEGATE_H_
+#define CRUX_BROWSER_UI_CONTAINERS_MOCK_CONTAINERS_MENU_MODEL_DELEGATE_H_
 
 #include <string>
 
-#include "brave/browser/ui/containers/containers_menu_model.h"
+#include "crux/browser/ui/containers/containers_menu_model.h"
 #include "testing/gmock/include/gmock/gmock.h"
 
 class MockContainersMenuModelDelegate
@@ -37,4 +37,4 @@ class MockContainersMenuModelDelegate
   MOCK_METHOD(float, GetScaleFactor, (), (override));
 };
 
-#endif  // BRAVE_BROWSER_UI_CONTAINERS_MOCK_CONTAINERS_MENU_MODEL_DELEGATE_H_
+#endif  // CRUX_BROWSER_UI_CONTAINERS_MOCK_CONTAINERS_MENU_MODEL_DELEGATE_H_

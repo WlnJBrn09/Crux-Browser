@@ -13,7 +13,7 @@ with path_util.SysPath(path_util.GetDepotToolsDir()):
   # pylint: disable=import-error
   from download_from_google_storage import get_sha1
 
-_CLOUD_BUCKET = 'brave-perf-data'
+_CLOUD_BUCKET = 'crux-perf-data'
 _CLOUD_HTTPS_URL = 'https://perf-data.s3.brave.com'
 
 

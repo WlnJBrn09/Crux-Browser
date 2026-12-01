@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_P3A_SWITCHES_H_
-#define BRAVE_COMPONENTS_P3A_SWITCHES_H_
+#ifndef CRUX_COMPONENTS_P3A_SWITCHES_H_
+#define CRUX_COMPONENTS_P3A_SWITCHES_H_
 
 namespace p3a {
 namespace switches {
@@ -56,4 +56,4 @@ inline constexpr char kP3AStarRandomnessHost[] = "p3a-star-randomness-host";
 }  // namespace switches
 }  // namespace p3a
 
-#endif  // BRAVE_COMPONENTS_P3A_SWITCHES_H_
+#endif  // CRUX_COMPONENTS_P3A_SWITCHES_H_

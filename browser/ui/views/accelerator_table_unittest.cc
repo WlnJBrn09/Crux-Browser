@@ -8,7 +8,7 @@
 #include <vector>
 
 #include "base/containers/flat_set.h"
-#include "brave/app/brave_command_ids.h"
+#include "crux/app/crux_command_ids.h"
 #include "chrome/app/chrome_command_ids.h"
 #include "testing/gtest/include/gtest/gtest.h"
 #include "ui/base/accelerators/accelerator.h"
@@ -27,7 +27,7 @@ bool HasCommandID(int command_id) {
 
 }  // namespace
 
-TEST(AcceleratorTableTest, CheckBraveAccelerators) {
+TEST(AcceleratorTableTest, CheckCruxAccelerators) {
   EXPECT_TRUE(HasCommandID(IDC_NEW_OFFTHERECORD_WINDOW_TOR));
   EXPECT_TRUE(HasCommandID(IDC_TOGGLE_SIDEBAR));
   EXPECT_TRUE(HasCommandID(IDC_NEW_SPLIT_TAB));

@@ -12,7 +12,7 @@ from unittest import mock
 
 import polymer_tags
 from polymer_tags import (
-    BraveRegistrations,
+    CruxRegistrations,
     Registration,
     Result,
     TagCheck,
@@ -21,7 +21,7 @@ from polymer_tags import (
 
 _SOURCE = """\
 import {RegisterStyleOverride, RegisterPolymerTemplateModifications}
-    from 'chrome://resources/brave/polymer_overriding.js'
+    from 'chrome://resources/crux/polymer_overriding.js'
 
 RegisterStyleOverride('all-sites', html`<style>
   :host { --x: 'not-a-tag'; }
@@ -40,7 +40,7 @@ somethingElse('not-registered')
 """
 
 
-class BraveRegistrationsTest(unittest.TestCase):
+class CruxRegistrationsTest(unittest.TestCase):
     """Real ast-grep runs."""
 
     def test_call_arguments_and_map_keys(self) -> None:
@@ -64,7 +64,7 @@ class BraveRegistrationsTest(unittest.TestCase):
                 ),
             ],
             sorted(
-                BraveRegistrations.parse(_SOURCE, 'br/x.ts'),
+                CruxRegistrations.parse(_SOURCE, 'br/x.ts'),
                 key=lambda r: int(r.where.split(':')[1]),
             ),
         )

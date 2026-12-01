@@ -1,0 +1,57 @@
+# Copyright (c) 2026 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/crux_origin/buildflags/buildflags.gni")
+
+assert(is_crux_origin_branded)
+
+source_set("crux_origin_startup") {
+  sources = [
+    "crux_origin_startup_handler.cc",
+    "crux_origin_startup_handler.h",
+    "crux_origin_startup_ui.cc",
+    "crux_origin_startup_ui.h",
+  ]
+
+  public_deps = [
+    "//crux/components/crux_origin/buildflags",
+    "//crux/components/crux_origin/mojom",
+    "//crux/components/skus/common:mojom",
+    "//mojo/public/cpp/bindings",
+  ]
+
+  deps = [
+    "//crux/crux_domains",
+    "//crux/browser/resources/crux_origin_startup:pack_js_resources",
+    "//crux/browser/resources/crux_origin_startup:pack_static_resources",
+    "//crux/browser/skus",
+    "//crux/components/crux_origin:pref_names",
+    "//crux/components/resources:strings_grit",
+    "//crux/components/skus/browser",
+    "//chrome/browser:browser_process",
+    "//chrome/browser/profiles:profile",
+    "//components/prefs",
+    "//content/public/browser",
+    "//ui/webui",
+    "//url",
+  ]
+}
+
+source_set("unit_tests") {
+  testonly = true
+
+  sources = [ "crux_origin_startup_handler_unittest.cc" ]
+
+  deps = [
+    ":crux_origin_startup",
+    "//base/test:test_support",
+    "//crux/components/crux_origin:pref_names",
+    "//crux/components/resources:strings_grit",
+    "//crux/components/skus/browser:test_support",
+    "//components/prefs:test_support",
+    "//content/test:test_support",
+    "//testing/gtest",
+  ]
+}

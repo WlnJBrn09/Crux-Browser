@@ -259,7 +259,7 @@
 <translation id="1422930527989633628">በአቅራቢያ ያሉ የብሉቱዝ መሣሪያዎችን ለማግኘት መጠየቅ ይችላል</translation>
 <translation id="142559998533702194">ሰቀላ አልተሳካም</translation>
 <translation id="1426410128494586442">አዎ</translation>
-<translation id="1899961398372446111">Brave አሳሽ ልዩ ጥንቃቄ የሚያስፈልገው መረጃን ለማሳየት እየሞከረ ነው</translation>
+<translation id="1899961398372446111">Crux አሳሽ ልዩ ጥንቃቄ የሚያስፈልገው መረጃን ለማሳየት እየሞከረ ነው</translation>
 <translation id="1428146450423315676">ቁልል 7</translation>
 <translation id="142858679511221695">የደመና ተጠቃሚ</translation>
 <translation id="1429080515485835353">በራስ የሚለጠፍ ፊልም</translation>
@@ -367,7 +367,7 @@
 <translation id="1611854593425834707">cast ለማድረግ የመሣሪያ ዝርዝርን ይዝጉ</translation>
 <translation id="1615178538289490617">ለ<ph name="PORT_NAME"/> መዳረሻን ሻር</translation>
 <translation id="1615402009686901181">ሚስጥራዊ ይዘት በሚታይበት ጊዜ የአስተዳዳሪ መመሪያ የማያ ገፅ ማንሳትን ያሰናክላል</translation>
-<translation id="5716510827141729993">ስለ እዚህ ገፅ Brave ፍለጋን ይጠይቁ</translation>
+<translation id="3898332460588192060">ስለ እዚህ ገፅ Crux ፍለጋን ይጠይቁ</translation>
 <translation id="1619007254056372606">በመሣሪያ ላይ የጣቢያ ውሂብን ያስተዳድሩ</translation>
 <translation id="1619648179761984213"><ph name="USER_DISPLAY_NAME"/> ይህን ትር አስወግደዋል</translation>
 <translation id="1620510694547887537">ካሜራ</translation>
@@ -483,7 +483,7 @@
 <translation id="180757923930449935">(64-ቢት የተመሳሰለ)</translation>
 <translation id="180991881384371158">ካርድ ማረጋገጫ ኮድዎ በካርድዎ ጀርባ ላይ ነው። ከፊርማ ሳጥኑ አናት በስተቀኝ በኩል የመጨረሻዎቹ 3 አሃዞች ናቸው።</translation>
 <translation id="1810391395243432441">በማያ ገፅ መቆለፊያዎ ለይለፍ ቃላት ጥበቃ ያድርጉ</translation>
-<translation id="7568195494933907255">ካርድዎ ሲቀመጥ በፍጥነት ይክፈሉ። የካርድ ዝርዝሮች በመሣሪያዎ ላይ ወደ Brave ይቀመጣሉ።</translation>
+<translation id="7568195494933907255">ካርድዎ ሲቀመጥ በፍጥነት ይክፈሉ። የካርድ ዝርዝሮች በመሣሪያዎ ላይ ወደ Crux ይቀመጣሉ።</translation>
 <translation id="1812527064848182527">የመሬት ገጽታ</translation>
 <translation id="18139523105317219">EDI ፓርቲ ስም</translation>
 <translation id="1816436748874040213">የተጋሩ ትሮችን ለማሸብለል እና ለማጉላት መጠየቅ ይችላል</translation>
@@ -576,7 +576,7 @@
 <translation id="1978555033938440688">የጽኑ ትዕዛዝ ስሪት</translation>
 <translation id="1979156660928743046">የሚዲያ መረጃ</translation>
 <translation id="1980625250417123895">ከእኔ ጋር ሐሳብ አፍልቅ</translation>
-<translation id="8152900367508796729">የእርስዎ ፍለጋዎች፣ የተሻለ ተዛማጆች እና የገፅ ይዘታቸው ወደ Brave ይላካሉ። AI ለማሻሻል በሰው ገምጋሚዎች ጥቅም ላይ አይውልም። ድርጅትዎ በማንኛውም ጊዜ እነዚህን ቅንብሮች ሊለውጥ ይችላል።</translation>
+<translation id="8152900367508796729">የእርስዎ ፍለጋዎች፣ የተሻለ ተዛማጆች እና የገፅ ይዘታቸው ወደ Crux ይላካሉ። AI ለማሻሻል በሰው ገምጋሚዎች ጥቅም ላይ አይውልም። ድርጅትዎ በማንኛውም ጊዜ እነዚህን ቅንብሮች ሊለውጥ ይችላል።</translation>
 <translation id="1988881251331415125">የፊደል አጻጻፉ ትክክል ከሆነ <ph name="BEGIN_LINK"/>የተገናኝነት ምርመራን ለማስኬድ ይሞክሩ<ph name="END_LINK"/>።</translation>
 <translation id="1991370806334788445">የሦስተኛ ወገን ኩኪዎችን ለመፍቀድ ይሞክሩ፣ ይህ ማለት ያነሰ የአሰሳ ጥበቃ ነው ነገር ግን የጣቢያ ባህሪያት እንደተጠበቀው የመሥራት ዕድላቸው ከፍተኛ ነው።</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -903,7 +903,7 @@
 <translation id="251033673027346551"><ph name="BEGIN_LINK"/>የውሂብ እና የግላዊነት ምርጫዎችን<ph name="END_LINK"/> ለማስተዳደር Google Walletን ይጎብኙ።</translation>
 <translation id="2512101340618156538">አልተፈቀደም (ነባሪ)</translation>
 <translation id="4242019586733557890">Cruxን እንደ ነባሪ አሳሽ አዝራር ያዋቅሩ፣ Cruxን በiOS ቅንብሮች ውስጥ የስርዓቱ ነባሪ አሳሽ ለማዋቀር አስገባን ይጫኑ</translation>
-<translation id="4720335700993112610">የእርስዎ Brave መለያ <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> ላይ እንደ እርስዎ <ph name="BEGIN_LINK_GAA"/>የGemini መተግበሪያዎች እንቅስቃሴ<ph name="END_LINK_GAA"/> ውስጥ ያሉ የራስ-ሰር አሰሳ ጉብኝቶች ያለ የአሰሳ ታሪክ ሌሎች ቅርጾች ሊኖረው ይችላል</translation>
+<translation id="4720335700993112610">የእርስዎ Crux መለያ <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> ላይ እንደ እርስዎ <ph name="BEGIN_LINK_GAA"/>የGemini መተግበሪያዎች እንቅስቃሴ<ph name="END_LINK_GAA"/> ውስጥ ያሉ የራስ-ሰር አሰሳ ጉብኝቶች ያለ የአሰሳ ታሪክ ሌሎች ቅርጾች ሊኖረው ይችላል</translation>
 <translation id="2515629240566999685">በእርስዎ አካባቢ ያለውን ሲግናል መፈተሽ</translation>
 <translation id="2518584823165598232">ይህ ካርድ አይገኝም። እባክዎ የእርስዎን ካርድ አቅራቢ ያነጋግሩ።</translation>
 <translation id="2521385132275182522">ከግራጌ በቀኝ በኩል ስቴፕለር ምታ</translation>
@@ -971,7 +971,7 @@
 <translation id="2625385379895617796">የእርስዎ ሰዓት ገና የወደፊት ነው</translation>
 <translation id="262745152991669301">ከዩኤስቢ መሣሪያዎች ጋር ለመገናኘት መጠየቅ ይችላል</translation>
 <translation id="2627847595568876492">ከPDF ላይ ጽሁፍ በማውጣት ላይ...</translation>
-<translation id="6484547507342500969">ይህ አገልጋይ ለድር ትራፊክ ምሥጠራ በBrave ወይም በእርስዎ የሥርዓት ውቅረት ተዓማኒነት የሌለው የደኅንነት የዕውቅና ማረጋገጫ እየተጠቀመ ስለሆነ <ph name="DOMAIN"/> መሆኑን ማረጋገጥ አልቻለም። ይህ በተሳሳተ አወቃቀር ወይም አንድ አጥቂ ግንኙነትዎን በመጥለፉ የተከሰተ ሊሆን ይችላል።</translation>
+<translation id="6484547507342500969">ይህ አገልጋይ ለድር ትራፊክ ምሥጠራ በCrux ወይም በእርስዎ የሥርዓት ውቅረት ተዓማኒነት የሌለው የደኅንነት የዕውቅና ማረጋገጫ እየተጠቀመ ስለሆነ <ph name="DOMAIN"/> መሆኑን ማረጋገጥ አልቻለም። ይህ በተሳሳተ አወቃቀር ወይም አንድ አጥቂ ግንኙነትዎን በመጥለፉ የተከሰተ ሊሆን ይችላል።</translation>
 <translation id="2628224721443278970">ወደ Microsoft OneDrive ይግቡ</translation>
 <translation id="2631059741268498165">ይህ መሣሪያ ተሰናክሎ ሳለ አስተዳዳሪዎ አግኝተውታል። እንደገና ነቅቷል እና ለመጠቀም ዝግጁ ነው።</translation>
 <translation id="2634124572758952069">የ<ph name="HOST_NAME"/> አገልጋይ አይፒ አድራሻ ሊገኝ አልቻለም።</translation>
@@ -1177,7 +1177,7 @@
 <translation id="3030331669969285614">እነዚህ ጠቋሚዎች ሰበር ለውጥን ይከላከላሉ ወይም ያድህራሉ እና ለተገደበ ጊዜ ብቻ ይገኛሉ።</translation>
 <translation id="1164711204843767765">የቤት አድራሻዎ በመላው የCrux አገልግሎቶች ላይ እንደ የበለጠ አግባብነት ያላቸው የፍለጋ ውጤቶች እና Crux ካርታዎች ውስጥ አቅጣጫዎችን ማግኘት ያሉ ነገሮችን እንዲያደርጉ ሊያግዝዎ ይችላል። በእርስዎ <ph name="BEGIN_LINK"/>Crux መለያ <ph name="ACCOUNT"/> ውስጥ<ph name="END_LINK"/> አድራሻዎን ማርትዕ ወይም መሰረዝ ይችላሉ።</translation>
 <translation id="3033777742142108756">የእንቅስቃሴ እና የብርሃን ዳሳሾች ለጊዜው ተፈቅደዋል</translation>
-<translation id="853276203654056047">Crux ፍለጋ በCrux</translation>
+<translation id="232214647395863915">Crux ፍለጋ በCrux</translation>
 <translation id="3034526003882782781">ማሸብለል እና ማጉላት ተፈቅዷል</translation>
 <translation id="3037177537145227281">ዋጋዎችን በመከታተል ላይ</translation>
 <translation id="3037605927509011580">ውይ፣ ተሰናከለ!</translation>
@@ -1410,7 +1410,7 @@
 <translation id="3428151540071562330">አንድ ወይም ተጨማሪ የDnsOverHttpsTemplates አገልጋይ ቅንብር ደንብ ዩአርአዮች ልክ ያልሆኑ ናቸው፣ እና ሥራ ላይ አይውሉም።</translation>
 <translation id="3432601291244612633">ገፅ ይዝጉ</translation>
 <translation id="8740622971871699419">Crux የይለፍ ቃል አስተዳዳሪ ተጨማሪ መዳረሻ ያስፈልገዋል</translation>
-<translation id="343474037147570563">እርስዎ የሚሰቅሏቸው ወይም ዓባሪ የሚያደርጓቸው ፋይሎች ለትንታኔ ወደ Brave ደመና ወይም ሦስተኛ ወገኖች ይላካሉ። ለምሳሌ፣ አደጋ ሊያስከትል ለሚችል ውሂብ ወይም ለተንኮል አዘል ዌር ሊቃኙ ይችላሉ እና በኩባንያ መመሪያ መሠረት ሊከማቹ እና ለአስተዳዳሪዎ የሚታዩ ሊሆኑ ይችላሉ።</translation>
+<translation id="343474037147570563">እርስዎ የሚሰቅሏቸው ወይም ዓባሪ የሚያደርጓቸው ፋይሎች ለትንታኔ ወደ Crux ደመና ወይም ሦስተኛ ወገኖች ይላካሉ። ለምሳሌ፣ አደጋ ሊያስከትል ለሚችል ውሂብ ወይም ለተንኮል አዘል ዌር ሊቃኙ ይችላሉ እና በኩባንያ መመሪያ መሠረት ሊከማቹ እና ለአስተዳዳሪዎ የሚታዩ ሊሆኑ ይችላሉ።</translation>
 <translation id="3435557549311968410">ቀጣይነት ያለው (አጭር)</translation>
 <translation id="3435738964857648380">የደህንነት ጥበቃ</translation>
 <translation id="3436125638121079308">በዚህ ተከታታይ ውስጥ ለተሻሉ ምላሾች አግባብነት ያላቸው ትሮች በራስ-ሰር ይጋሩ?</translation>
@@ -1428,7 +1428,7 @@
 <translation id="3461824795358126837">ማድመቂያ</translation>
 <translation id="3462200631372590220">የላቁ ደብቅ</translation>
 <translation id="4022994569606205921"><ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/>፣ ስለ እዚህ ገፅ Cruxን ለመጠየቅ አስገባ የሚለውን ይጫኑ</translation>
-<translation id="3465972433695735758">ይህ PDF ተደራሽ አይደለም። ጽሁፍ ወጥቷል፣ በBrave ሰው ሠራሽ አስተውሎት የተጎላበተ</translation>
+<translation id="3465972433695735758">ይህ PDF ተደራሽ አይደለም። ጽሁፍ ወጥቷል፣ በCrux ሰው ሠራሽ አስተውሎት የተጎላበተ</translation>
 <translation id="3468054117417088249"><ph name="TAB_SWITCH_SUFFIX"/>፣ በአሁኑ ጊዜ ክፍት፣ ወደ ክፍቱ ትር ለመቀየር ከዚያ Enter ይጫኑ</translation>
 <translation id="3472469028191701821">በአዲስ ትር ውስጥ ይከፍታል</translation>
 <translation id="1580571216315407285">በCrux አዝራር ውስጥ ቅርጸ-ቁምፊዎችን ያብጁ፣ በCrux ውስጥ የቅርጸ-ቁምፊ መጠኖችን እና መልከ ቁምፊዎችን ለማበጀት ያግብሩ</translation>
@@ -1508,7 +1508,7 @@
 <translation id="3586931643579894722">ዝርዝር ደብቅ</translation>
 <translation id="3587725436724465984">የእርስዎ ድርጅት <ph name="BEGIN_BOLD"/><ph name="DOMAIN"/><ph name="END_BOLD"/> መመሪያ ሊጥስ የሚችል ጣቢያ እንደሆነ ለይቶታል። <ph name="BEGIN_LEARN_MORE_LINK"/>ስለዚህ ማስጠንቀቂያ የበለጠ ይረዱ<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="3587738293690942763">መሃል</translation>
-<translation id="3589519427766620380">ስለ እዚህ ገፅ Brave ሌንስን ይጠይቁ</translation>
+<translation id="3589519427766620380">ስለ እዚህ ገፅ Crux ሌንስን ይጠይቁ</translation>
 <translation id="3596918995172292499">የሰሌዳ ሁኔታ</translation>
 <translation id="3600246354004376029"><ph name="TITLE"/>፣ <ph name="DOMAIN"/>፣ <ph name="TIME"/></translation>
 <translation id="4749638379274050980">የCrux ግላዊነት ቅንብሮችን ቁልፍ አዝራርን ያስተዳድሩ፣ የCrux መለያዎን የግላዊነት ቅንብሮች ለመጎብኘት ያግብሩ</translation>
@@ -1598,7 +1598,7 @@
 <translation id="3519972404343956940">የCrux አሳሽ የይለፍ ቃላትን በራስ-ሰር ለመሙላት የጣት አሻራዎን አይፈልግም</translation>
 <translation id="3729811201279509483">ትሮችን በእጅ ያክሉ</translation>
 <translation id="3732370487905329239">የተገመተው የማስረከቢያ ቀን</translation>
-<translation id="8656776619448807468">Brave አሳሽ <ph name="APP_NAME"/> ላይ የእርስዎን ልዩ ጥንቃቄ የሚያስፈልገው መረጃ ለመሙላት እየሞከረ ነው።</translation>
+<translation id="8656776619448807468">Crux አሳሽ <ph name="APP_NAME"/> ላይ የእርስዎን ልዩ ጥንቃቄ የሚያስፈልገው መረጃ ለመሙላት እየሞከረ ነው።</translation>
 <translation id="3738166223076830879">የእርስዎ አሳሽ በእርስዎ አስተዳዳሪ የሚተዳደር ነው።</translation>
 <translation id="3739842843727261045">አሪፍ የሚለው እርስዎ እነዚህን ውጤቶች እንደወደዱ ግብረመልስ ያቀርባል</translation>
 <translation id="3740447166056383374">ከመቅዳት በፊት ግምገማ ያስፈልጋል</translation>
@@ -1784,7 +1784,7 @@
 <translation id="4059523390906550209">ስለ አደጋ ሊያስከትል የሚችል ውሂብ ጥበቃ የበለጠ ለመረዳት</translation>
 <translation id="4060883793524802469">ከሠንጠረዦች ያስወግዱ</translation>
 <translation id="4061573458783426621">ቅኝትን ወደ OneDrive ማስቀመጥ አልተቻለም</translation>
-<translation id="7022955130848497285">ቅንብሮችን ከመለወጥዎ በፊት Brave እርስዎ መሆንዎን ማረጋገጥ ይፈልጋል</translation>
+<translation id="7022955130848497285">ቅንብሮችን ከመለወጥዎ በፊት Crux እርስዎ መሆንዎን ማረጋገጥ ይፈልጋል</translation>
 <translation id="4067774859633143413">ከሙሉ ማያ ገጽ ለመውጣት እና ውርዱን ለማየት |<ph name="ACCELERATOR"/>|ን ተጭነው ይያዙ</translation>
 <translation id="4067947977115446013">የሚሰራ አድራሻ ያስገቡ</translation>
 <translation id="4072486802667267160">የእርስዎን ትዕዛዝ መሥራት ላይ የሆነ ስህተት ነበር። እባክዎ እንደገና ይሞክሩ።</translation>
@@ -1841,7 +1841,7 @@
 <translation id="4140905530744469899">የመገለጫ መታወቂያ፦</translation>
 <translation id="4142935452406587478">መሳቢያ 10</translation>
 <translation id="4143568335933115324">መድረሻ አየር ማረፊያ</translation>
-<translation id="4147897805161313378">Brave ፎቶዎች</translation>
+<translation id="4147897805161313378">Crux ፎቶዎች</translation>
 <translation id="4148925816941278100">American Express</translation>
 <translation id="4150099059797363385">#4 የቻይና ፖስታ</translation>
 <translation id="4152318981910038897">{COUNT,plural, =1{ገፅ 1}one{ገፅ {COUNT}}other{ገፅ {COUNT}}}</translation>
@@ -1914,7 +1914,7 @@
 <translation id="4265635050210404830">የእርስዎ የታማኝነት ካርዶች</translation>
 <translation id="4265872034478892965">በእርስዎ አስተዳዳሪ የተፈቀደ</translation>
 <translation id="6358056233957658004">ታሪክዎን ከሌሎች መሣሪያዎችዎ ለማግኘት ይግቡ እና ታሪክን ያሥምሩ። እንዲሁም የይለፍ ቃላትዎን እና ሌሎችንም በሁሉም መሣሪያዎችዎ ላይ ያገኛሉ። ቅንብሮች ውስጥ በማንኛውም ጊዜ ማሥመር ማቆም ይችላሉ። Crux በእርስዎ ታሪክ ላይ በመመሥረት ፍለጋን እና ሌሎች አገልግሎቶችን ግላዊ ሊያደርግ ይችላል።</translation>
-<translation id="4267837382000002014">የሚጎበኟቸው ገጾች ዩአርኤልዎች እና ርዕሶች ወደ Brave ደመና ወይም ሦስተኛ ወገኖች ለትንታኔ ይላካሉ እና ለአስተዳዳሪዎ ሊታዩ ይችላሉ። ለምሳሌ በአስተዳዳሪው በተቀናበሩ ደንቦች ላይ በመመሥረት ደኅንነታቸው ያልተጠበቁ ድር ጣቢያዎችን ወይም ማጣሪያ ድር ጣቢያዎችን ለመለየት ሊቃኙ ይችላሉ።</translation>
+<translation id="4267837382000002014">የሚጎበኟቸው ገጾች ዩአርኤልዎች እና ርዕሶች ወደ Crux ደመና ወይም ሦስተኛ ወገኖች ለትንታኔ ይላካሉ እና ለአስተዳዳሪዎ ሊታዩ ይችላሉ። ለምሳሌ በአስተዳዳሪው በተቀናበሩ ደንቦች ላይ በመመሥረት ደኅንነታቸው ያልተጠበቁ ድር ጣቢያዎችን ወይም ማጣሪያ ድር ጣቢያዎችን ለመለየት ሊቃኙ ይችላሉ።</translation>
 <translation id="4268025649754414643">የቀልፍ ሚስጥራዊነት</translation>
 <translation id="4269599248168651462">የአገልጋይ የዕውቅና ማረጋገጫው የተሰጠው ልዩ ላልሆነ ስም ነው።</translation>
 <translation id="4270541775497538019">ቁልል 6</translation>
@@ -2056,7 +2056,7 @@
 <translation id="4506599922270137252">የሥርዓት አስተዳዳሪውን ማነጋገር</translation>
 <translation id="4506763601327080673">ቢጋር አርቅቅ</translation>
 <translation id="450710068430902550">ከአስተዳዳሪ ጋር ማጋራት</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>፣ ትርን ይጫኑ በመቀጠል በBrave ትርጉም ይህን ገፅ ለመተርጎም አስገባን ይጫኑ</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>፣ ትርን ይጫኑ በመቀጠል በCrux ትርጉም ይህን ገፅ ለመተርጎም አስገባን ይጫኑ</translation>
 <translation id="4510703642214459906">ቦታ</translation>
 <translation id="8858345265077415689">ካርዶች እና አድራሻዎች ከCrux እና ከCrux መለያዎ (<ph name="ACCOUNT_EMAIL"/>) የተገኙ ናቸው። በ<ph name="BEGIN_LINK"/>ቅንብሮች<ph name="END_LINK"/> ውስጥ ሊያቀናብሯቸው ይችላሉ።</translation>
 <translation id="451601984112574365">አረንጓዴ 3</translation>
@@ -2270,7 +2270,7 @@
 <translation id="4881808915112408168">24 x 31.5 ኢንች</translation>
 <translation id="4882314601499260499">ምንም የተጠቃሚ መመሪያዎች አልተተገበሩም። የተጠቃሚ መመሪያዎችን ለማከል ድርጅትዎ <ph name="LINK_BEGIN"/>የእርስዎን ጎራ ማረጋገጥ<ph name="LINK_END"/> አለበት።</translation>
 <translation id="4885256590493466218">ከፍሎ መውጫው ላይ በ<ph name="CARD_DETAIL"/> ይክፈሉ</translation>
-<translation id="4300808005160908299">የBrave አሳሽ ቅንብሮችን ከመለወጥዎ በፊት እርስዎ መሆንዎን ማረጋገጥ ይፈልጋል</translation>
+<translation id="4300808005160908299">የCrux አሳሽ ቅንብሮችን ከመለወጥዎ በፊት እርስዎ መሆንዎን ማረጋገጥ ይፈልጋል</translation>
 <translation id="4887406273302438710">በWindows Hello የይለፍ ቃላትን ይጠብቁ</translation>
 <translation id="4887435305021446590">Gmail ክፈት</translation>
 <translation id="4887785555357166111">የቪድዮ ፍሬምን አስቀምጥ</translation>
@@ -2300,7 +2300,7 @@
 <translation id="4930153903256238152">ትልቅ የመያዝ አቅም</translation>
 <translation id="4930714375720679147">አብራ</translation>
 <translation id="4931347573573430180">የተሰጠበት ቀን</translation>
-<translation id="4932035752129140860">እርስዎ የሚለጥፉት ወይም ዓባሪ የሚያያይዙት ጽሁፍ ወደ Brave ደመና ወይም ሦስተኛ ወገኖች ለትንታኔ ይላካል። ለምሳሌ፣ አደጋ ሊያስከትል ለሚችል ውሂብ ሊቃኝ እና በኩባንያ መመሪያዎች መሠረት ሊከማች እና ለአስተዳዳሪዎ የሚታይ ሊሆን ይችላል።</translation>
+<translation id="4932035752129140860">እርስዎ የሚለጥፉት ወይም ዓባሪ የሚያያይዙት ጽሁፍ ወደ Crux ደመና ወይም ሦስተኛ ወገኖች ለትንታኔ ይላካል። ለምሳሌ፣ አደጋ ሊያስከትል ለሚችል ውሂብ ሊቃኝ እና በኩባንያ መመሪያዎች መሠረት ሊከማች እና ለአስተዳዳሪዎ የሚታይ ሊሆን ይችላል።</translation>
 <translation id="4932733599132424254">ቀን</translation>
 <translation id="4933788293078559286">በPix ይክፈሉ</translation>
 <translation id="4934780484581617878">የመስኮት አስተዳደር</translation>
@@ -2311,7 +2311,7 @@
 <translation id="4943620199112228840">ማይክሮፎኖቾን መጠቀም</translation>
 <translation id="4943872375798546930">ውጤቶች የሉም</translation>
 <translation id="494701040141924538">ገባኝ፣ ማሳወቂያን ዝጋ</translation>
-<translation id="4951038790614970523">እርስዎ ወደ ቅንጥብ ሰሌዳው የቆረጡት ወይም የቀዱት ጽሑፍ ለትንታኔ ወደ Brave ደመና ወይም ሦስተኛ ወገኖች ይላካል። ለምሳሌ፣ ልዩ ጥንቃቄ ለሚያስፈልገው ውሂብ ሊቃኝ እና በኩባንያ መመሪያዎች መሠረት ሊከማች እና ለአስተዳዳሪዎ የሚታይ ሊሆን ይችላል።</translation>
+<translation id="4951038790614970523">እርስዎ ወደ ቅንጥብ ሰሌዳው የቆረጡት ወይም የቀዱት ጽሑፍ ለትንታኔ ወደ Crux ደመና ወይም ሦስተኛ ወገኖች ይላካል። ለምሳሌ፣ ልዩ ጥንቃቄ ለሚያስፈልገው ውሂብ ሊቃኝ እና በኩባንያ መመሪያዎች መሠረት ሊከማች እና ለአስተዳዳሪዎ የሚታይ ሊሆን ይችላል።</translation>
 <translation id="495170559598752135">እርምጃዎች</translation>
 <translation id="4953689047182316270">ለተደራሽነት ክስተቶች ምላሽ መስጠት</translation>
 <translation id="3984353025450778364">ጥቆማዎችን ለማቅረብ እና ይህን ባህሪ ለማሻሻል የገፁ ዩአርኤል እና ይዘት ከCrux ጋር ይጋራሉ</translation>
@@ -2339,7 +2339,7 @@
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>፣ ከዚያ የጣቢያ ፍለጋን እና ነባሪ የፍለጋ ፕሮግራምዎን ለማቀናበር ትርን ከዚያ አስገባን ይጫኑ</translation>
 <translation id="4996709766489151157">የዕውቂያ መረጃ ተሞልቷል</translation>
 <translation id="4998950033665438990">ነጠላ መልክ</translation>
-<translation id="2033688757301422080">የBrave ፍለጋ ሰው ሠራሽ አስተውሎት ሁነታ</translation>
+<translation id="2438159095029543373">የCrux ፍለጋ ሰው ሠራሽ አስተውሎት ሁነታ</translation>
 <translation id="5001338033791319371">ከሙሉ ገጽ ዕይታ ለመውጣት እና ውርድን ለመመልከት ከላይ ይጎትቱ እና የተመለስ አዝራርን ይንኩ</translation>
 <translation id="5001526427543320409">የሦስተኛ ወገን ኩኪዎች</translation>
 <translation id="5007344584818503324">የተጋሩ የትር ቡድኖች እንቅስቃሴ</translation>
@@ -2400,7 +2400,7 @@
 <translation id="5089810972385038852">ግዛት</translation>
 <translation id="5093232627742069661">Z-እጥፋት</translation>
 <translation id="5093417502834168387">በመግባት ላይ ችግር አጋጠመዎት? ሌላ መንገድ ይሞክሩ</translation>
-<translation id="4906192414477726331">ይህ አገልጋይ <ph name="DOMAIN"/> መሆኑን ሊያረጋግጥ አልቻለም፤ የደህንነት እውቅና ማረጋገጫው በBrave የሚታመን አይደለም። ይሄ በተሳሳተ አወቃቀር ወይም አንድ አጥቂ ግንኙነትዎን በመጥለፉ የተከሰተ ሊሆን ይችላል።</translation>
+<translation id="4906192414477726331">ይህ አገልጋይ <ph name="DOMAIN"/> መሆኑን ሊያረጋግጥ አልቻለም፤ የደህንነት እውቅና ማረጋገጫው በCrux የሚታመን አይደለም። ይሄ በተሳሳተ አወቃቀር ወይም አንድ አጥቂ ግንኙነትዎን በመጥለፉ የተከሰተ ሊሆን ይችላል።</translation>
 <translation id="5096066272198024688">መረጃዎን በማስቀመጥ ላይ...</translation>
 <translation id="5097099694988056070">እንደ የሲፒዩ/ራም አጠቃቀም ያለ የመሣሪያ ስታቲስቲክስ</translation>
 <translation id="5097468150760963273">27 x 39 ኢንች</translation>
@@ -2418,7 +2418,7 @@
 <translation id="5115232566827194440">የተገደበ የሚተዳደር የእንግዳ ክፍለ ጊዜ መሻር</translation>
 <translation id="5115563688576182185">(64-ቢት)</translation>
 <translation id="5116015291385561204">ልዩ ጥንቃቄ የሚያስፈልገው መረጃን በራስ-ሰር ለመሙላት እርስዎ መሆንዎን ያረጋግጡ</translation>
-<translation id="2995025030822668865">የጎን ፓነል ውስጥ ያለ Brave ፍለጋ</translation>
+<translation id="6694370391229642074">የጎን ፓነል ውስጥ ያለ Crux ፍለጋ</translation>
 <translation id="5122786942953798871">ፖስታ (ጥጥ)</translation>
 <translation id="5123063207673082822">የሳምንት እረፍት ቀን</translation>
 <translation id="5124797626438336458">የአሁን ይግዙ፣ በኋላ ይክፈሉ ስሕተት ማያ ገጽ በግማሽ ቁመት ተከፍቷል።</translation>
@@ -2718,7 +2718,7 @@
 <translation id="5610142619324316209">ግንኙነቱን መፈተሽ</translation>
 <translation id="5610807607761827392">ካርዶችን እና አድራሻዎችን በ<ph name="BEGIN_LINK"/>ቅንብሮች<ph name="END_LINK"/> ውስጥ ማቀናበር ይችላሉ።</translation>
 <translation id="5611398002774823980">በመለያ ውስጥ አስቀምጥ</translation>
-<translation id="2012723355262040739">በBrave ትርጉም አማካኝነት ይህን ገፅ ይተርጉሙ</translation>
+<translation id="970639264920395051">በCrux ትርጉም አማካኝነት ይህን ገፅ ይተርጉሙ</translation>
 <translation id="5612720917913232150"><ph name="URL"/> የኮምፒውተርዎን አካባቢ መጠቀም ይፈልጋል</translation>
 <translation id="5613117810542399920">ማብራሪያ ተደግሟል</translation>
 <translation id="5613958591683399697"><ph name="ENGINE_NAME"/> ይጠይቁ</translation>
@@ -2876,7 +2876,7 @@
 <translation id="6041757544816602030">ታሪክዎን ከሌሎች መሣሪያዎችዎ ለማግኘት፣ እርስዎ መሆንዎን ያረጋግጡ እና የእርስዎን ታሪክ እና ትሮች ያሥምሩ። ቅንብሮች ውስጥ በማንኛውም ጊዜ ማስመር ማቆም ይችላሉ። Crux በእርስዎ ታሪክ ላይ በመመሥረት ፍለጋን እና ሌሎች አገልግሎቶችን ግላዊነት ሊያላብስ ይችላል።</translation>
 <translation id="5895138241574237353">እንደገና ጀምር</translation>
 <translation id="5895187275912066135">በዚህ ቀን ቀርቧል</translation>
-<translation id="3476147989326158506">Brave ልዩ ጥንቃቄ የሚያስፈልገው መረጃን ለማሳየት እየሞከረ ነው</translation>
+<translation id="3476147989326158506">Crux ልዩ ጥንቃቄ የሚያስፈልገው መረጃን ለማሳየት እየሞከረ ነው</translation>
 <translation id="5898767305816764989">አሪፍ አዝራር፣ የሚወዱትን ግብረመልስ ለማስገባት አስገባን ይጫኑ፣ <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/></translation>
 <translation id="5901630391730855834">ቢጫ</translation>
 <translation id="5902204772823742902">የመንጃ ፈቃድን ደኅንነቱ በተጠበቀ ሁኔታ ወደ Google Wallet ያክሉ</translation>
@@ -3012,8 +3012,8 @@
 <translation id="6107864469867367783"><ph name="USER_DISPLAY_NAME"/> የቡድኑን ስም ለውጠዋል</translation>
 <translation id="6107924765192360631">የጽሑፍ ጥቆማዎችን ለማግኘት በጥቂት ቃላት ወይም በመጀመሪያ ረቂቅ ይጀምሩ።</translation>
 <translation id="6108580855199168381">የዕውቅና ማረጋገጫ ዝርዝሮች</translation>
-<translation id="5539282829066374332">በBrave ውስጥ የእርስዎ የፍለጋ ፕሮግራም</translation>
-<translation id="1715537866439612181">የእርስዎ ፍለጋዎች፣ የተሻለ ተዛማጆች፣ እና የገጽ ይዘታቸው ወደ Brave ይላካሉ እና ይህንን ባህሪ ለማሻሻል በሰው ገምጋሚዎች ሊታዩ ይችላሉ።</translation>
+<translation id="5539282829066374332">በCrux ውስጥ የእርስዎ የፍለጋ ፕሮግራም</translation>
+<translation id="1715537866439612181">የእርስዎ ፍለጋዎች፣ የተሻለ ተዛማጆች፣ እና የገጽ ይዘታቸው ወደ Crux ይላካሉ እና ይህንን ባህሪ ለማሻሻል በሰው ገምጋሚዎች ሊታዩ ይችላሉ።</translation>
 <translation id="6111759749003439722">በዚህ መሣሪያ ላይ ሌሎች መተግበሪያዎችን እና አገልግሎቶችን ለመድረስ መጠየቅ ይችላል</translation>
 <translation id="6116338172782435947">ወደ ቅንጥብ ሰሌዳው የተቀዱ ጽሁፍ እና ምስሎችን ይመልከቱ</translation>
 <translation id="2868380139519744269">በመለያዎ አዝራር ውስጥ ያለውን ውሂብ ያስተዳድሩ፣ Crux መለያዎ ውስጥ ምን የCrux መረጃ እንደሚያስቀምጡ ለማስተዳደር ያግብሩ</translation>
@@ -3049,7 +3049,7 @@
 <translation id="6165508094623778733">የበለጠ ለመረዳት</translation>
 <translation id="6167577165590485365">ለመጨረሻ ጊዜ ለማምጣት የተሞከረው፡-</translation>
 <translation id="6171968084616623939">«<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>» ትክክለኛ እሴት አይደለም።</translation>
-<translation id="1057223975912338979">Brave የክፍያ መረጃዎን መሙላት እንዲችል እርስዎ መሆንዎን ለማረጋገጥ እየሞከረ ነው።</translation>
+<translation id="1057223975912338979">Crux የክፍያ መረጃዎን መሙላት እንዲችል እርስዎ መሆንዎን ለማረጋገጥ እየሞከረ ነው።</translation>
 <translation id="6175423614837252320">ፎቶ ወደ Google Drive ተቀምጧል</translation>
 <translation id="6176387967264100435">ይህ ዋጋ ከፍተኛ ነው</translation>
 <translation id="6177128806592000436">ወደዚህ ጣቢያ ያልዎት ግንኙነት ደህንነቱ አስተማማኝ አይደለም</translation>
@@ -3073,7 +3073,7 @@
 <translation id="5409983246084597965">ከCrux ላይ አድራሻ ይወገድ?</translation>
 <translation id="622039917539443112">ትይዩ እጥፋት</translation>
 <translation id="6221286101741304627">ከሙሉ ማያ ገጽ ለመውጣት |<ph name="ACCELERATOR"/>|ን ይጫኑ</translation>
-<translation id="5286511760116495417">ይህን ካርድ በBrave መለያዎ ውስጥ ማስቀመጥ ይፈልጋሉ?</translation>
+<translation id="5286511760116495417">ይህን ካርድ በCrux መለያዎ ውስጥ ማስቀመጥ ይፈልጋሉ?</translation>
 <translation id="6222527803348563979">ቋሚ ገጽታዎች</translation>
 <translation id="62231116988543150">የድር መተግበሪያዎችን መጫን መቻል</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>፣ በCrux ቅንብሮች ውስጥ የተደራሽነት መሣሪያዎችዎን ግላዊነት ለማላበስ ትርን ከዚያ አስገባን ይጫኑ</translation>
@@ -3286,7 +3286,7 @@
 <translation id="4826217201892043009">የመክፈያ ዘዴዎች አዝራርን ያስተዳድሩ፣ የእርስዎን ክፍያዎች እና የክሬዲት ካርድ መረጃ በCrux ቅንብሮች ውስጥ ለማስተዳደር ያግብሩ</translation>
 <translation id="6569060085658103619">የቅጥያ ገፅ እየተመለከቱ ነው</translation>
 <translation id="6573200754375280815">ድርብ ብስ ቀኝ</translation>
-<translation id="2679746641101586196">Brave <ph name="APP_NAME"/> ላይ የእርስዎን ልዩ ጥንቃቄ የሚያስፈልገው መረጃ ለመሙላት እየሞከረ ነው።</translation>
+<translation id="2679746641101586196">Crux <ph name="APP_NAME"/> ላይ የእርስዎን ልዩ ጥንቃቄ የሚያስፈልገው መረጃ ለመሙላት እየሞከረ ነው።</translation>
 <translation id="6578434528542148658">ልክ ያልሆነ የቅጥያ መታወቂያ።</translation>
 <translation id="6048680885549064377">እርስዎ ለመጎብኘት በሞከሩት ጣቢያ ላይ ያሉ አጥቂዎች እንደ የእርስዎ የይለፍ ቃሎች፣ ፎቶዎች፣ መልዕክቶች ወይም የክሬዲት ካርድ ቁጥሮች ያሉ ነገሮችን የሚሰርቅ ወይም የሚሰርዝ ጎጂ ሶፍትዌርን ሊጭኑ ይችላሉ። Crux ደህንነቱ ወደተጠበቀ ቦታ እንዲመለሱ አጥብቆ ይመክራል። <ph name="BEGIN_LEARN_MORE_LINK"/>ስለዚህ ማስጠንቀቂያ የበለጠ ለመረዳት<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="6583309742916093092">በGoogle Wallet ውስጥ ተከማችቷል</translation>
@@ -3336,7 +3336,7 @@
 <translation id="6670729408462528018">ማዕከለ-ሥዕላት</translation>
 <translation id="6675846980676550611">የላቀ እውነታ አይፈቀድም</translation>
 <translation id="6677738644213083042">ወደዚህ ትር ቀይር</translation>
-<translation id="7691784300114873847">Brave አሳሽ የይለፍ ቃልዎን በ<ph name="APP_NAME"/> ላይ ለመሙላት እየሞከረ ነው።</translation>
+<translation id="7691784300114873847">Crux አሳሽ የይለፍ ቃልዎን በ<ph name="APP_NAME"/> ላይ ለመሙላት እየሞከረ ነው።</translation>
 <translation id="668132230070712111">ቪድዮ ወደ Google Drive ተቀምጧል</translation>
 <translation id="6681790815630918386">ካርድ ማረጋገጫ ኮድ ተቀምጧል</translation>
 <translation id="6687230248707087982">ፖስታ (ምንም የሌለበት)</translation>
@@ -3683,7 +3683,7 @@
 <translation id="7268742523336093718">ፓስፖርትን ደኅንነቱ በተጠበቀ ሁኔታ ወደ Google Wallet ያክሉ</translation>
 <translation id="7269151392155523061">አቋራጭ በ<ph name="SEARCH_AGGREGATOR_SETTINGS_POLICY"/> ከተገለፀው የፍለጋ ሰብሳቢ ቁልፍ ቃል ጋር ተመሳሳይ መሆን አይችልም፦ <ph name="SHORTCUT_NAME"/></translation>
 <translation id="7271135282910524932">በድርጅትዎ በተቀናበሩ ጥበቃዎች ወይም መመሪያዎች ላይ የሆነ ስሕተት ተከስቷል። በኋላ ላይ እንደገና ይሞክሩ ወይም አስተዳዳሪዎን ያነጋግሩ።</translation>
-<translation id="7273111226200291353">እርስዎ የሚያወርዷቸው ፋይሎች ወደ Brave ደመና ወይም ሦስተኛ ወገኖች ለትንታኔ ይላካሉ። ለምሳሌ፣ አደጋ ሊያስከትል ለሚችል ውሂብ ወይም ለተንኮል አዘል ዌር ሊቃኙ ይችላሉ እና በኩባንያ መመሪያ መሠረት ሊከማቹ እና ለአስተዳዳሪዎ የሚታዩ ሊሆኑ ይችላሉ።</translation>
+<translation id="7273111226200291353">እርስዎ የሚያወርዷቸው ፋይሎች ወደ Crux ደመና ወይም ሦስተኛ ወገኖች ለትንታኔ ይላካሉ። ለምሳሌ፣ አደጋ ሊያስከትል ለሚችል ውሂብ ወይም ለተንኮል አዘል ዌር ሊቃኙ ይችላሉ እና በኩባንያ መመሪያ መሠረት ሊከማቹ እና ለአስተዳዳሪዎ የሚታዩ ሊሆኑ ይችላሉ።</translation>
 <translation id="7275334191706090484">የተዳደሩ እልባቶች</translation>
 <translation id="7278933725460302617">አሁን በገለልተኛ ሁነታ ውስጥ ነዎት</translation>
 <translation id="2857715230968711382"><ph name="CHANGE_GOOGLE_PASSWORD_FOCUSED_FRIENDLY_MATCH_TEXT"/>፣ የCrux መለያ የይለፍ ቃልዎን ለመቀየር ትርን ከዚያ አስገባን ይጫኑ</translation>
@@ -3863,7 +3863,7 @@
 <translation id="7561202748196702434">በገለልተኛ ሁነታ ውስጥ በማሰስ ላይ</translation>
 <translation id="7561784249784255101">ዲጂታል ቨርሳታይል ዲስክ</translation>
 <translation id="7567204685887185387">ይህ አገልጋይ <ph name="DOMAIN"/> መሆኑን ሊያረጋግጥ አልቻለም፤ የደህንነት እውቅና ማረጋገጫው በተጭበረበረ ሁኔታ ተሰጥቶ ሊሆን ይችላል። ይሄ በተሳሳተ አወቃቀር ወይም አንድ አጥቂ ግንኙነትዎን በመጥለፉ የተከሰተ ሊሆን ይችላል።</translation>
-<translation id="8661288256654172117">Brave <ph name="APP_NAME"/> ላይ የይለፍ ቃልህን ለመሙላት እየሞከረ ነው።</translation>
+<translation id="8661288256654172117">Crux <ph name="APP_NAME"/> ላይ የይለፍ ቃልህን ለመሙላት እየሞከረ ነው።</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{ምንም}=1{በዚህ መሣሪያ ላይ 1 ትር}one{በዚህ መሣሪያ ላይ # ትር}other{በዚህ መሣሪያ ላይ # ትሮች}}</translation>
 <translation id="7569983096843329377">ጥቁር</translation>
 <translation id="7570524564113479209">የመታወቂያ ካርድን በGoogle Wallet ውስጥ ያዘምኑ</translation>
@@ -3879,7 +3879,7 @@
 <translation id="7584287158780898016">የዋጋ ክትትል ማንቂያዎችን ያንቁ</translation>
 <translation id="7586676035079382730">ማሳወቂያዎች አይፈቀዱም</translation>
 <translation id="7588707273764747927">አስተላልፍ</translation>
-<translation id="8492508688553753267">የእርስዎ Brave መለያ የእርስዎ <ph name="BEGIN_LINK_GAA"/>የGemini መተግበሪያዎች እንቅስቃሴ<ph name="END_LINK_GAA"/> ሊኖረው ይችላል</translation>
+<translation id="8492508688553753267">የእርስዎ Crux መለያ የእርስዎ <ph name="BEGIN_LINK_GAA"/>የGemini መተግበሪያዎች እንቅስቃሴ<ph name="END_LINK_GAA"/> ሊኖረው ይችላል</translation>
 <translation id="7591288787774558753">ሚስጥራዊ ይዘት ይጋራ?</translation>
 <translation id="7591636454931265313"><ph name="EMBEDDED_URL"/> በ<ph name="TOP_LEVEL_URL"/> ላይ ኩኪዎችን እና የጣቢያ ውሂብን መጠቀም ይፈልጋል</translation>
 <translation id="7592362899630581445">የአገልጋዩ እውቅና ማረጋገጫ አንዳንድ ገደቦችን ይጥሳል።</translation>
@@ -3964,7 +3964,7 @@
 <translation id="7704050614460855821"><ph name="BEGIN_LINK"/>ወደ <ph name="SITE"/> ቀጥል (ደህንነቱ ያልተጠበቀ)<ph name="END_LINK"/></translation>
 <translation id="7705085181312584869">ለመጻፍ አግዘኝ</translation>
 <translation id="7705992072972338699">ኦፕቲካል ዲስክ (በከፍተኛው አንጸባራቂ)</translation>
-<translation id="7706689436519265630">እርስዎ የቀዷቸው ወይም የወሰዷቸው ፋይሎች ለትንታኔ ወደ Brave ደመና ወይም ሶስተኛ ወገኖች ይላካሉ። ለምሳሌ፣ አደጋ ሊያስከትል ለሚችል ውሂብ ወይም ለተንኮል አዘል ዌር ሊቃኙ እና ምናልባት በኩባንያ መመሪያዎች መሰረት ሊከማቹ ይችላሉ።</translation>
+<translation id="7706689436519265630">እርስዎ የቀዷቸው ወይም የወሰዷቸው ፋይሎች ለትንታኔ ወደ Crux ደመና ወይም ሶስተኛ ወገኖች ይላካሉ። ለምሳሌ፣ አደጋ ሊያስከትል ለሚችል ውሂብ ወይም ለተንኮል አዘል ዌር ሊቃኙ እና ምናልባት በኩባንያ መመሪያዎች መሰረት ሊከማቹ ይችላሉ።</translation>
 <translation id="7709934467582922028">ኢሜይልን አረጋግጥ ጥያቄው ተዘግቷል</translation>
 <translation id="7714351089363296478">አሁን ጎብኝተውታል</translation>
 <translation id="7714404809393719981">ፎቶ (በግማሽ አንጸባራቂ)</translation>
@@ -4169,7 +4169,7 @@
 <translation id="880462013002041973">አዲስ Crux ሉህ በፍጥነት ፍጠር</translation>
 <translation id="8075898834294118863">የጣቢያ ቅንብሮችን ያቀናብሩ</translation>
 <translation id="8076492880354921740">ትሮች</translation>
-<translation id="546884209099464360">የእርስዎ Brave መለያ <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> ላይ እንደ እርስዎ <ph name="BEGIN_LINK_GAA"/>የGemini መተግበሪያዎች እንቅስቃሴ<ph name="END_LINK_GAA"/> ያለ የአሰሳ ታሪክ ሌሎች ቅርጾች ሊኖረው ይችላል</translation>
+<translation id="546884209099464360">የእርስዎ Crux መለያ <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> ላይ እንደ እርስዎ <ph name="BEGIN_LINK_GAA"/>የGemini መተግበሪያዎች እንቅስቃሴ<ph name="END_LINK_GAA"/> ያለ የአሰሳ ታሪክ ሌሎች ቅርጾች ሊኖረው ይችላል</translation>
 <translation id="8077465698530018904">የተመረጠውን ክልል አስወግድ</translation>
 <translation id="8077669823243888800">#8 የቻይና ፖስታ</translation>
 <translation id="8078006011486731853">{0,plural, =1{ምስጢራዊ ፋይል ይሰቀል?}one{ምስጢራዊ ፋይል ይሰቀል?}other{ምስጢራዊ ፋይሎች ይሰቀሉ?}}</translation>
@@ -4238,9 +4238,9 @@
 <translation id="8199437620497683918">ኦፕቲካል ዲስክ (አንጸባራቂ)</translation>
 <translation id="8202097416529803614">የትዕዛዝ ማጠቃለያ</translation>
 <translation id="8202370299023114387">ግጭት</translation>
-<translation id="912225951896594871">የBrave ፍለጋ ፓነል</translation>
+<translation id="5927072140642075206">የCrux ፍለጋ ፓነል</translation>
 <translation id="8208363704094329105">300 x 400 ሚሜ</translation>
-<translation id="8208629719488976364">እርስዎ የሚያትሟቸው ገፆች ይዘት እና ስለአታሚዎ መረጃ ለትንተና ወደ Brave ደመና ወይም ሦስተኛ ወገኖች ይላካል። ለምሳሌ፣ አደጋ ሊያስከትል ለሚችል ውሂብ ሊቃኝ እና በኩባንያ መመሪያዎች መሠረት ሊከማች እና ለአስተዳዳሪዎ የሚታይ ሊሆን ይችላል።</translation>
+<translation id="8208629719488976364">እርስዎ የሚያትሟቸው ገፆች ይዘት እና ስለአታሚዎ መረጃ ለትንተና ወደ Crux ደመና ወይም ሦስተኛ ወገኖች ይላካል። ለምሳሌ፣ አደጋ ሊያስከትል ለሚችል ውሂብ ሊቃኝ እና በኩባንያ መመሪያዎች መሠረት ሊከማች እና ለአስተዳዳሪዎ የሚታይ ሊሆን ይችላል።</translation>
 <translation id="8210490490377416373">የመመሪያ ስም ይምረጡ</translation>
 <translation id="8211406090763984747">ግንኙነት ደኅንነቱ የተጠበቀ ነው</translation>
 <translation id="8213803874191593803">{NUM_SOURCES,plural, =1{+ 1 ሌላ ምንጭ}one{+ # ሌላ ምንጭ}other{+ # ሌሎች ምንጮች}}</translation>
@@ -4348,7 +4348,7 @@
 <translation id="8371841335382565017">cast ማድረጊያ የመሣሪያ ዝርዝርን አሳይ</translation>
 <translation id="8371889962595521444">ብጁ የስር ቅንብሮች</translation>
 <translation id="8374636051559112948">ይለያያል</translation>
-<translation id="2790916299775928255">የBrave ፍለጋ የጎን ፓነል</translation>
+<translation id="3330264575743871593">የCrux ፍለጋ የጎን ፓነል</translation>
 <translation id="8377507422902936905">ትዕዛዞች</translation>
 <translation id="837840316697671463">በመሣሪያዎ ላይ ፋይል ማግኘት ካልቻሉ <ph name="CLOUD_PROVIDER"/> ላይ ይፈልጉት።</translation>
 <translation id="8378714024927312812">በእርስዎ ድርጅት የሚተዳደር</translation>
@@ -4397,7 +4397,7 @@
 <translation id="8449155699563577224">17 x 24 ኢንች</translation>
 <translation id="8449836157089738489">ሁሉንም በአዲስ ትር ቡድን ውስጥ ይክፈቱ</translation>
 <translation id="8451518040456311377">የማንነት ሰነዶችን ያስቀምጡ እና ይሙሉ</translation>
-<translation id="1785963607001474601">አስተዳዳሪዎ በመገለጫዎ ላይ በርቀት ለውጦችን ማድረግ፣ ሪፖርት በማድረግ ስለአሳሹ መረጃን መተንተን እና ሌሎች አስፈላጊ ተግባራትን ማከናወን ይችላል። በዚህ መሣሪያ ላይ ያለ እንቅስቃሴ ከBrave ውጭም ሊስተዳደር ይችላል።  <ph name="BEGIN_LINK"/>የበለጠ ለመረዳት<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">አስተዳዳሪዎ በመገለጫዎ ላይ በርቀት ለውጦችን ማድረግ፣ ሪፖርት በማድረግ ስለአሳሹ መረጃን መተንተን እና ሌሎች አስፈላጊ ተግባራትን ማከናወን ይችላል። በዚህ መሣሪያ ላይ ያለ እንቅስቃሴ ከCrux ውጭም ሊስተዳደር ይችላል።  <ph name="BEGIN_LINK"/>የበለጠ ለመረዳት<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">የግርጌ ሉህ ዝግ ነው።</translation>
 <translation id="8456775115498700722">አሁን የእርስዎ <ph name="CARD_ISSUER_NAME"/> መለያ ከGoogle Pay ጋር ስለተገናኘ የእርስዎን <ph name="CARD_ISSUER_NAME"/> ካርዶች ራስ-ሙላ ማድረግ ይችላሉ።</translation>
 <translation id="8457125768502047971">ያልተወሰነ</translation>
@@ -4566,7 +4566,7 @@
 <translation id="8776789089819232268">ሁሉም ትዕዛዞችዎ</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">የተሻሻለ ራስ-ሙላ ጥያቄ ሲያቀርቡ የራስ-ሙላ ተሞክሮውን ለማሻሻል የእርስዎ የአጠቃቀም ውሂብ፣ ጥያቄዎች እና የገጽ ዝርዝሮች ለCrux ይጋራሉ</translation>
-<translation id="514805123051954646">የገፅ መተርጎሚያ አዝራር፣ ይህን ገፅ በBrave ትርጉም ለመተርጎም ያግብሩ</translation>
+<translation id="7291863172924635051">የገፅ መተርጎሚያ አዝራር፣ ይህን ገፅ በCrux ትርጉም ለመተርጎም ያግብሩ</translation>
 <translation id="8790007591277257123">&amp;ሰርዝን ድገም</translation>
 <translation id="8790668801880409584">የጉዞ መረጃን ያስቀምጡ እና ይሙሉ</translation>
 <translation id="8792272652220298572">ፕላስቲክ (አንጸባራቂ)</translation>
@@ -4730,7 +4730,7 @@
 <translation id="9073799351042754113">ለዚህ ጣቢያ የደህንነት ማስጠንቀቂያዎችን ማጥፋት መርጠዋል።</translation>
 <translation id="907426083053157749"><ph name="MANUFACTURER"/> ስልክ</translation>
 <translation id="9075717835386447447">ነጣ ያለ ቡኒ 1</translation>
-<translation id="8582968438435503394">ጥቆማዎችን ለማቅረብ እና ይህን ባህሪ ለማሻሻል የገፁ ዩአርኤል እና ይዘት ከBrave ጋር ይጋራሉ። በማንኛውም ጊዜ ሐሳብዎን ይለውጡ እና <ph name="LEARN_MORE"/>።</translation>
+<translation id="8582968438435503394">ጥቆማዎችን ለማቅረብ እና ይህን ባህሪ ለማሻሻል የገፁ ዩአርኤል እና ይዘት ከCrux ጋር ይጋራሉ። በማንኛውም ጊዜ ሐሳብዎን ይለውጡ እና <ph name="LEARN_MORE"/>።</translation>
 <translation id="9078964945751709336">ተጨማሪ መረጃ ያስፈልጋል</translation>
 <translation id="9080712759204168376">የትዕዛዝ ማጠቃለያ</translation>
 <translation id="908365381820697818">አሁን ከGmail እና ሌሎችም መረጃ ማግኘት እና መሙላት ይችላሉ</translation>
@@ -4790,11 +4790,11 @@
 <translation id="9173995187295789444">የብሉቱዝ መሣሪያዎችን በመቃኘት ላይ...</translation>
 <translation id="917450738466192189">የአገልጋይ እውቅና ማረጋገጫ ልክ ያልኾነ ነው።</translation>
 <translation id="9174917557437862841">የማብሪያ ማጥፊያ አዝራር ትር፣ ወደዚህ ትር ለመቀየር Enter ይጫኑ</translation>
-<translation id="9177283544810807743">ይህ PDF ተደራሽ አይደለም። ጽሁፍን በማውጣት ላይ፣ በBrave ሰው ሠራሽ አስተውሎት የተጎላበተ</translation>
+<translation id="9177283544810807743">ይህ PDF ተደራሽ አይደለም። ጽሁፍን በማውጣት ላይ፣ በCrux ሰው ሠራሽ አስተውሎት የተጎላበተ</translation>
 <translation id="3098241273721250508">በCrux ቅንብሮች ውስጥ የእርስዎን ክፍያዎች እና የክሬዲት ካርድ መረጃ ያስተዳድሩ</translation>
 <translation id="9179766227052716237">ድርጅትዎ የሚከተለውን ይላል፦ «<ph name="CUSTOM_MESSAGE"/>»</translation>
 <translation id="9179907736442194268">በማንኛውም ጣቢያ ላይ ዋጋው ቢቀንስ የኢሜይል ማንቂያዎችን ያግኙ</translation>
-<translation id="9183302530794969518">Brave ሰነድ</translation>
+<translation id="9183302530794969518">Crux ሰነድ</translation>
 <translation id="9183425211371246419"><ph name="HOST_NAME"/> የማይጠቀም ፕሮቶኮል ይጠቀማል።</translation>
 <translation id="918454845714257218">በ<ph name="SIDE_OF_CARD"/> ላይ ያለውን ኮድ ይመልከቱ እና እንደገና ይሞክሩ</translation>
 <translation id="6899018320627979903">Cruxን እንደ ነባሪ የአሳሽ አዝራር ያቀናብሩ፣ Cruxን እንደ የሥርዓቱ ነባር አሳሽ ለማቀናበር ያግብሩ</translation>
@@ -4842,7 +4842,7 @@
 <translation id="824628489823658384">የይለፍ ቁልፍ • Crux የይለፍ ቃል አስተዳዳሪ</translation>
 <translation id="952165179818196872">መተግበሪያዎችን ሳይቀይሩ ለመክፈል <ph name="PROVIDER"/> ያክሉ</translation>
 <translation id="955429569736351433">ምናባዊ እውነታ ተፈቅዷል</translation>
-<translation id="5304496750543377984"><ph name="BEGIN_LINK"/>Brave ሥምረት ቅንብሮች<ph name="END_LINK"/> ውስጥ ከዚህ መመሪያ መርጠው መውጣት ይችላሉ።</translation>
+<translation id="6704202444804262781"><ph name="BEGIN_LINK"/>Crux ሥምረት ቅንብሮች<ph name="END_LINK"/> ውስጥ ከዚህ መመሪያ መርጠው መውጣት ይችላሉ።</translation>
 <translation id="95721182352849470">ቢጫ 2</translation>
 <translation id="958952958906914932">ከሌሎች መሣሪያዎች ተጨማሪ ትሮች</translation>
 <translation id="961372935451193190">ትሮች እና ፋይሎች</translation>

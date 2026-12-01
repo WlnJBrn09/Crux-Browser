@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ntp_background_images/browser/sponsored_content/site/ntp_sponsored_sites_data.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/site/ntp_sponsored_sites_data.h"
 
 #include "base/base_paths.h"
 #include "base/files/file_path.h"
@@ -19,7 +19,7 @@ namespace {
 
 base::FilePath GetTestDataDir() {
   return base::PathService::CheckedGet(base::DIR_SRC_TEST_DATA_ROOT)
-      .AppendASCII("brave")
+      .AppendASCII("crux")
       .AppendASCII("test")
       .AppendASCII("data")
       .AppendASCII("components")

@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_SERVICES_PASSAGE_EMBEDDINGS_LITERT_MODEL_RUNNER_H_
-#define BRAVE_SERVICES_PASSAGE_EMBEDDINGS_LITERT_MODEL_RUNNER_H_
+#ifndef CRUX_SERVICES_PASSAGE_EMBEDDINGS_LITERT_MODEL_RUNNER_H_
+#define CRUX_SERVICES_PASSAGE_EMBEDDINGS_LITERT_MODEL_RUNNER_H_
 
 #include <cstdint>
 #include <memory>
@@ -72,4 +72,4 @@ class LitertModelRunner {
 
 }  // namespace passage_embeddings
 
-#endif  // BRAVE_SERVICES_PASSAGE_EMBEDDINGS_LITERT_MODEL_RUNNER_H_
+#endif  // CRUX_SERVICES_PASSAGE_EMBEDDINGS_LITERT_MODEL_RUNNER_H_

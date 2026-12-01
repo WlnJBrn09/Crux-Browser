@@ -6,13 +6,13 @@
 // <if expr="not is_android and not is_ios">
 import { CrIconElement } from './cr_icon-chromium.js'
 import { css } from '//resources/lit/v3_0/lit.rollup.js'
-import { injectStyle } from '//resources/brave/lit_overriding.js'
+import { injectStyle } from '//resources/crux/lit_overriding.js'
 
-import '//resources/brave/leo.bundle.js';
+import '//resources/crux/leo.bundle.js';
 
 const leoIcons = (window as unknown as {leoIcons: Set<string>}).leoIcons
 
-// Maps Chromium icons to their equivalent Brave icons.
+// Maps Chromium icons to their equivalent Crux icons.
 const iconMap: { [key: string]: string } = {
     // chrome://app-settings icons
     'app-management:location': 'location-on',
@@ -113,7 +113,7 @@ const iconMap: { [key: string]: string } = {
     'bookmarks:bookmarks-bar': 'window',
     'bookmarks:visual-view': 'list-bullet-default',
     'bookmarks:compact-view': 'content-compact',
-    'tab-search:auto-tab-groups': 'product-brave-leo',  // tab organization
+    'tab-search:auto-tab-groups': 'leo-chat',  // tab organization
 
     // Read Anything icons
     'read-anything:settings': 'settings',

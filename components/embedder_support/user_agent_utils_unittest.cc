@@ -33,7 +33,7 @@ TEST(UserAgentUtilsTest, UserAgentMetadata) {
   auto metadata = GetUserAgentMetadata();
 
   const std::string major_version = version_info::GetMajorVersionNumber();
-  const blink::UserAgentBrandVersion product_brand_version = {"Brave",
+  const blink::UserAgentBrandVersion product_brand_version = {"Crux",
                                                               major_version};
   EXPECT_TRUE(
       ContainsBrandVersion(metadata.brand_version_list, product_brand_version));
@@ -48,11 +48,11 @@ TEST(UserAgentUtilsTest, UserAgentFromCommandLine) {
                                                           kCmdUserAgentValue);
   base::test::ScopedFeatureList feature_list(
       blink::features::kUACHOverrideBlank);
-  const auto brave_metadata = GetUserAgentMetadata();
+  const auto crux_metadata = GetUserAgentMetadata();
   const blink::UserAgentMetadata empty_metadata;
 
   EXPECT_EQ(GetUserAgent(), kCmdUserAgentValue);
-  EXPECT_EQ(brave_metadata, empty_metadata);
+  EXPECT_EQ(crux_metadata, empty_metadata);
 }
 
 }  // namespace embedder_support

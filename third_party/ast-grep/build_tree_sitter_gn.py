@@ -16,12 +16,12 @@ from pathlib import Path
 import build_utils
 from build_utils import (
     AST_GREP_PLATFORM_DIR,
-    BRAVE_ROOT,
+    CRUX_ROOT,
     CHROMIUM_ROOT,
     THIRD_PARTY,
 )
 
-sys.path.insert(0, str(BRAVE_ROOT / 'tools' / 'cr' / 'toolchains'))
+sys.path.insert(0, str(CRUX_ROOT / 'tools' / 'cr' / 'toolchains'))
 
 from cherry_picks import _check_call
 
@@ -37,10 +37,10 @@ TREE_SITTER_GN_SRC_DIR: Path = THIRD_PARTY / 'tree-sitter-gn-src'
 GN_OUT_DIR: Path = CHROMIUM_ROOT / 'out' / 'ast-grep-tree-sitter-gn'
 
 # the target for the tree-sitter shared library
-GN_LABEL = '//brave/third_party/ast-grep:tree_sitter_gn'
+GN_LABEL = '//crux/third_party/ast-grep:tree_sitter_gn'
 
 # the target for the unit test.
-GN_TEST_LABEL = '//brave/third_party/ast-grep:tree_sitter_gn_unittests'
+GN_TEST_LABEL = '//crux/third_party/ast-grep:tree_sitter_gn_unittests'
 
 _GN_ARGS = ' '.join(
     [

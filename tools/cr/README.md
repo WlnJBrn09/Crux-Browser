@@ -1,7 +1,7 @@
 # `tools/cr`
 
 Python tooling maintained by the Chromium Rebase team to support upgrading
-`brave-core` to new Chromium versions and to manage the patches and shadow files
+`crux-core` to new Chromium versions and to manage the patches and shadow files
 that live on top of upstream.
 
 All scripts here are intended to run via `vpython3`; the `vpython.toml` spec in
@@ -42,7 +42,7 @@ These are the user-facing scripts in this directory:
 
 Shared abstractions used by the entry points and tests:
 
-- `repository.py` — `Repository` instances (`repository.brave`,
+- `repository.py` — `Repository` instances (`repository.crux`,
   `repository.chromium`) for paths and for running git commands at any repo.
 - `terminal.py` — Rich console, baseline logging config, and subprocess
   utilities.
@@ -131,7 +131,7 @@ Shared abstractions used by the entry points and tests:
   and `TEAMCITY_TOKEN`.
 - `test/` — Shared test fixtures:
   - `fake_chromium_repo.py` — `FakeChromiumRepo`, a real git checkout shaped
-    like `src/` with brave inside it, plus an emulation of the `pnpm run` build
+    like `src/` with crux inside it, plus an emulation of the `pnpm run` build
     commands (`init`, `apply_patches`, `update_patches`, `chromium_rebase_l10n`,
     `gnrt`) over it.
   - `fake_terminal.py` — `FakeTerminal`, which routes `terminal.run` so that git
@@ -150,7 +150,7 @@ utilities from the repo root.
 Tests should keep mock use to a minimum. Make sure to always use
 `FakeChromiumRepo` to provide a test enviroment. Scripts tested with
 `FakeChromiumRepo` should rely always on relative paths derived from
-`Repository.brave.root` to permit tests to be run in integration with the
+`Repository.crux.root` to permit tests to be run in integration with the
 repository sandbox provided with `FakeChromiumRepo`.
 
 A command can also be driven end to end, with `main()` called on an argument

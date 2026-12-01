@@ -32,13 +32,13 @@
 # These tests fail because RankerURLFetcher::Request no longer performs a
 # real network fetch; it synchronously returns false and never invokes its
 # callback, see
-# brave/chromium_src/components/assist_ranker/ranker_url_fetcher.cc. This
+# crux/chromium_src/components/assist_ranker/ranker_url_fetcher.cc. This
 # also covers our own RankerModelLoaderImplTest.LoadRemoteRankerNoFetch in
-# brave/components/assist_ranker/ranker_model_loader_impl_unittest.cc, which
+# crux/components/assist_ranker/ranker_model_loader_impl_unittest.cc, which
 # shares the fixture name with the upstream tests below.
 -RankerModelLoaderImplTest.*
 
-# `HashAffiliationFetcher::StartRequest` is stubbed off in Brave (see
+# `HashAffiliationFetcher::StartRequest` is stubbed off in Crux (see
 # chromium_src/components/affiliations/core/browser/hash_affiliation_fetcher.cc),
 # so none of this fixture's tests exercise real behavior any more. Covered
 # instead by DisabledHashAffiliationFetcherTest in
@@ -73,12 +73,12 @@
 # disalow component installation.
 -AmountExtractionHeuristicRegexesInstallerPolicyTest.ComponentRegistered
 
-# This test crashes due to sequence check in BraveSearchProvider::DoHistoryQuery
+# This test crashes due to sequence check in CruxSearchProvider::DoHistoryQuery
 # https://github.com/brave/brave-browser/issues/47218
 -OmniboxTextUtilTest.AdjustTextForCopy
 
 # The following tests use Chromium's list of "starter pack engines", which
-# includes entries not supported by Brave (i.e. "@gemini" and "@aimode").
+# includes entries not supported by Crux (i.e. "@gemini" and "@aimode").
 -AutocompleteControllerTest.ContextualSearchActionAttachedPageKeywordMode
 -AutocompleteControllerTest.ContextualSearchOpenLensActionAttachedPageKeywordMode
 -AutocompleteControllerTest.ExtraHeaders
@@ -104,7 +104,7 @@
 # These tests enable kPredictionModelComponentDelivery and expect a component
 # config, but we make optimization_guide::GetPredictionModelComponentConfig
 # always return std::nullopt (see
-# brave/rewrite/components/optimization_guide/core/delivery/prediction_mod
+# crux/rewrite/components/optimization_guide/core/delivery/prediction_mod
 # el_component_configs.cc.yaml).
 -PredictionModelComponentConfigsTest.*
 -PredictionModelComponentInstallerTest.*
@@ -119,8 +119,8 @@
 
 # These tests fail because we force a resolved (non-managed) consumer status in
 # SyncAuthManager::ActiveAccount::StartDeterminingAccountType, skipping
-# AccountManagedStatusFinder, since Brave Sync uses a fake account with no
-# refresh token. See brave/rewrite/components/sync/service/sync_auth_manager.cc.yaml.
+# AccountManagedStatusFinder, since Crux Sync uses a fake account with no
+# refresh token. See crux/rewrite/components/sync/service/sync_auth_manager.cc.yaml.
 -SyncAuthManagerTest.AccountChangeWhileDeterminingAccountType
 -SyncAuthManagerTest.DeterminesAccountTypeAsynchronously
 -SyncAuthManagerTest.DeterminesAccountTypeSynchronously
@@ -129,7 +129,7 @@
 -SearchEngineChoiceEligibilityTest.ChoiceScreenConditions_SkipFor3p_Waffle
 
 # These tests assume Google is the default search engine for the JP test
-# fixture, but Brave overrides the per-country default DSE (see
+# fixture, but Crux overrides the per-country default DSE (see
 # regional_capabilities_utils.cc's JP entry in the default-engine map and
 # template_url_prepopulate_data_resolver.cc's GetPrepopulatedFallbackSearch
 # override), so JP resolves to a Yahoo JP engine instead. That engine also
@@ -177,7 +177,7 @@
 -WebSigninTrackerTest.KnownResultShouldNotBeTriggeredBeforeStart
 
 # These tests fail because we do not record permissions UKM, see
-# brave/chromium_src/components/permissions/permission_uma_util.cc
+# crux/chromium_src/components/permissions/permission_uma_util.cc
 # GetUkmSourceId override.
 -PermissionsDelegationUmaUtilTest.PermissionAiRelevanceModelUkmTest
 
@@ -196,7 +196,7 @@
 -MostVisitedSitesWithEnterpriseShortcutsTest.ShouldMixEnterpriseShortcutsAndTopSites
 
 # These tests fail because we do not record permissions UKM, see
-# brave/chromium_src/components/permissions/permission_uma_util.cc
+# crux/chromium_src/components/permissions/permission_uma_util.cc
 # GetUkmSourceId override.
 -Accuracies/PermissionRequestManagerApproximateGeolocationTest.ReportAccuracyInUma*
 
@@ -236,7 +236,7 @@
 -TriggerManagerTest.UserOptsInToESB_DataCollected_ReportSent
 -TriggerManagerTest.UserOptsOutOfSBER_DataCollected_ReportSent_WithSBERDeprecation
 
-# These tests fail because the text contains "Google" instead of "Brave" (the
+# These tests fail because the text contains "Google" instead of "Crux" (the
 # string is hard-coded into the test)
 -BnplUtilTest.GetBnplUiFooterTextForAi_AiTerms*
 
@@ -250,7 +250,7 @@
 
 # These tests fail because they use raw
 # TemplateURLPrepopulateData::kCurrentDataVersion to compare with the version
-# that is overridden to add Brave's version bump.
+# that is overridden to add Crux's version bump.
 -TemplateURLPrepopulateDataUpdateRequirementsTest.ComputeDatabaseUpdateRequirements/DbMoreRecentWithEngineMigrationDowngrade
 -TemplateURLPrepopulateDataUpdateRequirementsTest.ComputeDatabaseUpdateRequirements/EngineMigrationRollbackWithShadowVariantsUpgrade
 -TemplateURLPrepopulateDataUpdateRequirementsTest.ComputeDatabaseUpdateRequirements/UpgradeToBoth
@@ -262,7 +262,7 @@
 # These tests fail because we disable kAimEnabled.
 -AimEligibilityServiceTest.*
 
-# These tests fail because the default search engine is Brave instead of Google.
+# These tests fail because the default search engine is Crux instead of Google.
 -DefaultSearchManagerTest.DefaultSearchOverridesIgnoredWhenFlagEnabled
 -SearchEngineSettingsDataProviderNonSplitRegionTest.GetAllPrepopulatedSearchEngines_CuratesTheCatalog
 
@@ -270,13 +270,13 @@
 -ActorSafetyListsComponentInstallerPolicyTest.ComponentRegistered
 
 # This test verifies that {google:searchSource} expands to source=chrome.ob /
-# source=chrome.rb, but Brave suppresses that Chrome-specific attribution.
+# source=chrome.rb, but Crux suppresses that Chrome-specific attribution.
 -TemplateURLTest.URLRefTestSearchSource
 
 # These tests assume the upstream 3-day significance/autocomplete age threshold
-# (kLowQualityMatchAgeLimitInDays). Brave raises that threshold to one year in
+# (kLowQualityMatchAgeLimitInDays). Crux raises that threshold to one year in
 # chromium_src/components/history/core/browser/url_database.cc when
-# history::kHistoryMoreSearchResults is enabled (the Brave default), so URLs the
+# history::kHistoryMoreSearchResults is enabled (the Crux default), so URLs the
 # tests seed as old-but-insignificant now qualify as significant.
 -BatchRecentVisitsTest.ExcludesInsignificantURLs
 -HistoryURLProviderTest.PromoteShorterURLs
@@ -288,14 +288,14 @@
 # on PersonalContextService.
 -PersonalContextFetcherTest.*
 
-# This test fails because brave.omnibox.history_suggestions_enabled is not
+# This test fails because crux.omnibox.history_suggestions_enabled is not
 # registered.
 -SearchboxUtilsTest.CanPasteAndGo
 -SearchboxUtilsTest.ClassifyStringSearchQuery
 -SearchboxUtilsTest.ClassifyStringUrl
 
 # This test fails because its message is hardcoded to look for "Google Search"
-# instead of "Brave Search"
+# instead of "Crux Search"
 -AiModeButtonServiceTest.ConfigWithGoogleDse
 
 # These tests fail because we use our own hardcoded CUP signing key (see
@@ -304,7 +304,7 @@
 # upstream key selection never holds in our builds.
 -All/RequestSenderTest.CupKeySelection/*
 
-# Brave ships blink::features::kPrerender2 disabled.
+# Crux ships blink::features::kPrerender2 disabled.
 -PageLoadTrackerTest.PrerenderActivationInBackgroundTab
 -RecordReplayDriverFactoryTest.GetActiveDrivers
 -ContentAutofillDriverTest_Prerender.BadMessageIfPrerendering
@@ -328,8 +328,8 @@
 -EmailVerifierDelegateTestBase.ThirdPartyOriginTrialEnabled
 
 # These tests enable kReplaceSyncPromos* via ScopedFeatureList and assert
-# the sign-in-promo behavior that Brave unconditionally disables,
-# brave-browser#58511
+# the sign-in-promo behavior that Crux unconditionally disables,
+# crux-browser#58511
 -AccountCheckerTest.TestFetchPriceEmailPref
 -AccountCheckerTest.TestSendPriceEmailPrefOnPrefChange
 -All/PrimaryAccountManagerExplicitSigninNewFeatureTest.*
@@ -358,7 +358,7 @@
 -ContextualSearchDelegateImplTest.DiscourseContextHeaderRemovedOnCrossOriginRedirect_GoogleDSE
 -LogoServiceImplTest.IncludesVariationsHeaderWhenDSEIsGoogle
 
-# brave/build/config/locales.gni re-enables desktop UI support for az, bs, ka,
+# crux/build/config/locales.gni re-enables desktop UI support for az, bs, ka,
 # kk, km, lo, mk, mn, my, si, sq, uz (upstream's `extended_locales` excludes
 # them from desktop). Upstream never exercises these locales in this test on
 # desktop as a result. But third_party/icu/filters/common.json (unmodified by

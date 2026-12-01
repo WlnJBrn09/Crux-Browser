@@ -8,5 +8,5 @@ import("buildflags.gni")
 
 buildflag_header("buildflags") {
   header = "buildflags.h"
-  flags = [ "ENABLE_BRAVE_THEME_SERVICE=$enable_brave_theme_service" ]
+  flags = [ "ENABLE_CRUX_THEME_SERVICE=$enable_crux_theme_service" ]
 }

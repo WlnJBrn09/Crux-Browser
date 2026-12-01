@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/chromium_src/components/browsing_data/core/pref_names.h"
+#include "crux/chromium_src/components/browsing_data/core/pref_names.h"
 
 #include "components/pref_registry/pref_registry_syncable.h"
 
 namespace {
 
-void RegisterBraveUserPrefs(user_prefs::PrefRegistrySyncable* registry) {
+void RegisterCruxUserPrefs(user_prefs::PrefRegistrySyncable* registry) {
   registry->RegisterBooleanPref(
       browsing_data::prefs::kDeleteBrowsingHistoryOnExit, false);
   registry->RegisterBooleanPref(
@@ -26,10 +26,10 @@ void RegisterBraveUserPrefs(user_prefs::PrefRegistrySyncable* registry) {
       browsing_data::prefs::kDeleteHostedAppsDataOnExit, false);
   registry->RegisterBooleanPref(browsing_data::prefs::kDeleteSiteSettingsOnExit,
                                 false);
-  registry->RegisterBooleanPref(browsing_data::prefs::kDeleteBraveLeoHistory,
+  registry->RegisterBooleanPref(browsing_data::prefs::kDeleteCruxLeoHistory,
                                 false);
   registry->RegisterBooleanPref(
-      browsing_data::prefs::kDeleteBraveLeoHistoryOnExit, false);
+      browsing_data::prefs::kDeleteCruxLeoHistoryOnExit, false);
 }
 
 }  // namespace

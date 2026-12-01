@@ -7,8 +7,8 @@ substitutions:
   - description: |
       Disable the mac_toolchain hook by neutralising its condition.
 
-      Brave has its own script to download the hermetic toolchain,
-      brave/build/mac/download_hermetic_xcode.py, so it is okay to disable the
+      Crux has its own script to download the hermetic toolchain,
+      crux/build/mac/download_hermetic_xcode.py, so it is okay to disable the
       upstream hook as it causes confusing output to be printed to the user.
     regex:
       re_pattern: |-

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/tor/tor_profile_service_impl.h"
+#include "crux/components/tor/tor_profile_service_impl.h"
 
 #include <memory>
 #include <optional>
@@ -17,11 +17,11 @@
 #include "base/json/json_reader.h"
 #include "base/logging.h"
 #include "base/task/thread_pool.h"
-#include "brave/components/tor/brave_tor_pluggable_transport_updater.h"
-#include "brave/components/tor/pref_names.h"
-#include "brave/components/tor/tor_constants.h"
-#include "brave/components/tor/tor_utils.h"
-#include "brave/net/proxy_resolution/proxy_config_service_tor.h"
+#include "crux/components/tor/crux_tor_pluggable_transport_updater.h"
+#include "crux/components/tor/pref_names.h"
+#include "crux/components/tor/tor_constants.h"
+#include "crux/components/tor/tor_utils.h"
+#include "crux/net/proxy_resolution/proxy_config_service_tor.h"
 #include "components/prefs/pref_change_registrar.h"
 #include "components/prefs/pref_service.h"
 #include "content/public/browser/browser_context.h"
@@ -125,7 +125,7 @@ constexpr const char kTorBuiltinBridgesFetchUrl[] =
     "https://bridges.torproject.org/moat/circumvention/builtin";
 
 constexpr net::NetworkTrafficAnnotationTag kTorBuiltinBridgesMoatAnnotation =
-    net::DefineNetworkTrafficAnnotation("brave_tor_bridges", R"(
+    net::DefineNetworkTrafficAnnotation("crux_tor_bridges", R"(
     semantics {
       sender:
         "Built-in Bridges Request"
@@ -216,8 +216,8 @@ TorProfileServiceImpl::TorProfileServiceImpl(
     scoped_refptr<network::SharedURLLoaderFactory> direct_url_loader_factory,
     content::BrowserContext* context,
     PrefService* local_state,
-    BraveTorClientUpdater* tor_client_updater,
-    BraveTorPluggableTransportUpdater* tor_pluggable_transport_updater)
+    CruxTorClientUpdater* tor_client_updater,
+    CruxTorPluggableTransportUpdater* tor_pluggable_transport_updater)
     : direct_url_loader_factory_(std::move(direct_url_loader_factory)),
       context_(context),
       local_state_(local_state),

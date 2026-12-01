@@ -13,7 +13,7 @@ version = "0.0.0"
 edition = "2021"
 publish = false
 license = "MPL-2.0"
-description = "Internal pin of cloudflare/boringtun for Brave's vendored cdylib build."
+description = "Internal pin of cloudflare/boringtun for Crux's vendored cdylib build."
 
 [lib]
 path = "src/lib.rs"

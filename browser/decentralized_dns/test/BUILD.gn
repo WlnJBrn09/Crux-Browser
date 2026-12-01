@@ -3,12 +3,12 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-import("//brave/build/config.gni")
-import("//brave/components/brave_wallet/common/buildflags/buildflags.gni")
-import("//brave/components/tor/buildflags/buildflags.gni")
+import("//crux/build/config.gni")
+import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
+import("//crux/components/tor/buildflags/buildflags.gni")
 import("//testing/test.gni")
 
-assert(enable_brave_wallet)
+assert(enable_crux_wallet)
 
 source_set("browser_tests") {
   testonly = true
@@ -18,10 +18,10 @@ source_set("browser_tests") {
     sources = [ "decentralized_dns_navigation_throttle_browsertest.cc" ]
     deps = [
       "//base/test:test_support",
-      "//brave/components/brave_wallet/browser",
-      "//brave/components/brave_wallet/common",
-      "//brave/components/decentralized_dns/content",
-      "//brave/components/decentralized_dns/core",
+      "//crux/components/crux_wallet/browser",
+      "//crux/components/crux_wallet/common",
+      "//crux/components/decentralized_dns/content",
+      "//crux/components/decentralized_dns/core",
       "//chrome/browser:browser_process",
       "//chrome/test:test_support",
       "//chrome/test:test_support_ui",
@@ -38,23 +38,23 @@ source_set("browser_tests") {
 source_set("unit_tests") {
   testonly = true
   sources = [
-    "//brave/browser/net/decentralized_dns_network_delegate_helper_unittest.cc",
+    "//crux/browser/net/decentralized_dns_network_delegate_helper_unittest.cc",
     "decentralized_dns_navigation_throttle_unittest.cc",
   ]
 
   deps = [
     "//base",
     "//base/test:test_support",
-    "//brave/browser/brave_wallet",
-    "//brave/browser/net:features",
-    "//brave/components/brave_wallet/browser",
-    "//brave/components/brave_wallet/browser:pref_names",
-    "//brave/components/brave_wallet/browser:test_support",
-    "//brave/components/brave_wallet/browser:utils",
-    "//brave/components/brave_wallet/common:mojom",
-    "//brave/components/decentralized_dns/content",
-    "//brave/components/decentralized_dns/core",
-    "//brave/components/tor/buildflags",
+    "//crux/browser/crux_wallet",
+    "//crux/browser/net:features",
+    "//crux/components/crux_wallet/browser",
+    "//crux/components/crux_wallet/browser:pref_names",
+    "//crux/components/crux_wallet/browser:test_support",
+    "//crux/components/crux_wallet/browser:utils",
+    "//crux/components/crux_wallet/common:mojom",
+    "//crux/components/decentralized_dns/content",
+    "//crux/components/decentralized_dns/core",
+    "//crux/components/tor/buildflags",
     "//chrome/test:test_support",
     "//chrome/test/base:testing_browser_process",
     "//components/prefs",
@@ -65,6 +65,6 @@ source_set("unit_tests") {
   ]
 
   if (enable_tor) {
-    deps += [ "//brave/browser/tor" ]
+    deps += [ "//crux/browser/tor" ]
   }
 }  # source_set("unit_tests")

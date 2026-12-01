@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/frame/system_menu_model_builder.h b/chrome/browser/ui/views/frame/system_menu_model_builder.h
-index ee3e4c24425626006772267288b9d9191ddc7622..00dd568444ed00afeed6ae8a1d005f924d0100de 100644
+index ee3e4c24425626006772267288b9d9191ddc7622..885a197bac910e8b9cbcd444956dafe361b1ce9d 100644
 --- a/chrome/browser/ui/views/frame/system_menu_model_builder.h
 +++ b/chrome/browser/ui/views/frame/system_menu_model_builder.h
 @@ -37,7 +37,7 @@ class SystemMenuModelBuilder {
@@ -15,7 +15,7 @@ index ee3e4c24425626006772267288b9d9191ddc7622..00dd568444ed00afeed6ae8a1d005f92
    ui::MenuModel* menu_model() { return menu_model_.get(); }
  
   private:
-+  friend class BraveSystemMenuModelBuilder;
++  friend class CruxSystemMenuModelBuilder;
    BrowserWindowInterface* browser() { return menu_delegate_.browser(); }
  
    // Populates |model| with the appropriate contents.

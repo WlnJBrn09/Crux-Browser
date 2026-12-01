@@ -24,7 +24,7 @@
 
 namespace {
 
-class BraveChromeTestSetupHelper : public testing::EmptyTestEventListener {
+class CruxChromeTestSetupHelper : public testing::EmptyTestEventListener {
  public:
   struct TestAdjustments {
     std::vector<std::string_view> test_patterns;
@@ -33,14 +33,14 @@ class BraveChromeTestSetupHelper : public testing::EmptyTestEventListener {
     std::vector<std::string> disable_features;
   };
 
-  BraveChromeTestSetupHelper() = default;
-  ~BraveChromeTestSetupHelper() override = default;
+  CruxChromeTestSetupHelper() = default;
+  ~CruxChromeTestSetupHelper() override = default;
 
   // testing::EmptyTestEventListener:
   void OnTestStart(const testing::TestInfo& test_info) override {
     static const base::NoDestructor<std::vector<TestAdjustments>>
         kTestAdjustments({
-            // We allow FileSystem API via brave://flags, so enable it here for
+            // We allow FileSystem API via crux://flags, so enable it here for
             // upstream tests.
             {
                 .test_patterns =
@@ -61,7 +61,7 @@ class BraveChromeTestSetupHelper : public testing::EmptyTestEventListener {
                         "WebAudioBrowserTest."
                         "VerifyDynamicsCompressorFingerprint",
                     },
-                .disable_features = {"BraveFarbling"},
+                .disable_features = {"CruxFarbling"},
             },
         });
 
@@ -124,5 +124,5 @@ void ChromeTestSuite::Initialize() {
   testing::TestEventListeners& listeners =
       testing::UnitTest::GetInstance()->listeners();
   // TestEventListeners owns listeners and deletes on shutdown.
-  listeners.Append(new BraveChromeTestSetupHelper());
+  listeners.Append(new CruxChromeTestSetupHelper());
 }

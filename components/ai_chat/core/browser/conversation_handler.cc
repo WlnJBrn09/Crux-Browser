@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/conversation_handler.h"
+#include "crux/components/ai_chat/core/browser/conversation_handler.h"
 
 #include <stddef.h>
 
@@ -39,22 +39,22 @@
 #include "base/time/time.h"
 #include "base/uuid.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_feedback_api.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_service.h"
-#include "brave/components/ai_chat/core/browser/associated_content_manager.h"
-#include "brave/components/ai_chat/core/browser/conversation_tools.h"
-#include "brave/components/ai_chat/core/browser/model_service.h"
-#include "brave/components/ai_chat/core/browser/model_validator.h"
-#include "brave/components/ai_chat/core/browser/tools/tool.h"
-#include "brave/components/ai_chat/core/browser/types.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/constants.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/ai_chat/core/common/prefs.h"
-#include "brave/components/api_request_helper/api_request_helper.h"
-#include "components/grit/brave_components_strings.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_feedback_api.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_service.h"
+#include "crux/components/ai_chat/core/browser/associated_content_manager.h"
+#include "crux/components/ai_chat/core/browser/conversation_tools.h"
+#include "crux/components/ai_chat/core/browser/model_service.h"
+#include "crux/components/ai_chat/core/browser/model_validator.h"
+#include "crux/components/ai_chat/core/browser/tools/tool.h"
+#include "crux/components/ai_chat/core/browser/types.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/constants.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/common/prefs.h"
+#include "crux/components/api_request_helper/api_request_helper.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/prefs/pref_service.h"
 #include "mojo/public/cpp/bindings/clone_traits.h"
 #include "mojo/public/cpp/bindings/message.h"
@@ -484,7 +484,7 @@ bool ConversationHandler::HasAnyHistory() {
   // If any entry is not staged, then we have history
   return std::ranges::any_of(chat_history_,
                              [](const mojom::ConversationTurnPtr& turn) {
-                               return !turn->from_brave_search_SERP;
+                               return !turn->from_crux_search_SERP;
                              });
 }
 
@@ -542,7 +542,7 @@ const mojom::Model& ConversationHandler::GetCurrentModel() {
   }
   if (!model) {
     // Automatic must always be present in the built-in model list.
-    SCOPED_CRASH_KEY_STRING1024("BraveAIChatModel", "key",
+    SCOPED_CRASH_KEY_STRING1024("CruxAIChatModel", "key",
                                 kChatAutomaticModelKey);
     DUMP_WILL_BE_NOTREACHED();
     const auto& all_models = model_service_->GetModels();
@@ -2125,7 +2125,7 @@ void ConversationHandler::MaybeFetchOrClearContentStagedConversation() {
     // content with this conversation
     size_t num_entries = chat_history_.size();
     std::erase_if(chat_history_, [](const mojom::ConversationTurnPtr& turn) {
-      return turn->from_brave_search_SERP;
+      return turn->from_crux_search_SERP;
     });
     if (num_entries != chat_history_.size()) {
       OnHistoryUpdate(nullptr);
@@ -2148,7 +2148,7 @@ void ConversationHandler::OnGetStagedEntriesFromContent(
 
   // Clear previous staged entries.
   std::erase_if(chat_history_, [](const mojom::ConversationTurnPtr& turn) {
-    return turn->from_brave_search_SERP;
+    return turn->from_crux_search_SERP;
   });
 
   // Add the query & summary pairs to the conversation history and notify
@@ -2672,7 +2672,7 @@ void ConversationHandler::OnConversationEntryAdded(
   }
 
   // Only notify about staged entries once we have the first staged entry
-  if (entry->from_brave_search_SERP) {
+  if (entry->from_crux_search_SERP) {
     OnHistoryUpdate(nullptr);
     return;
   }
@@ -2684,11 +2684,11 @@ void ConversationHandler::OnConversationEntryAdded(
   }
   // If this is the first entry that isn't staged, notify about all previous
   // staged entries
-  if (!entry->from_brave_search_SERP &&
+  if (!entry->from_crux_search_SERP &&
       std::ranges::all_of(chat_history_,
                           [&entry](mojom::ConversationTurnPtr& history_entry) {
                             return history_entry == entry ||
-                                   history_entry->from_brave_search_SERP;
+                                   history_entry->from_crux_search_SERP;
                           })) {
     // Notify every item in chat history
     for (auto& observer : observers_) {

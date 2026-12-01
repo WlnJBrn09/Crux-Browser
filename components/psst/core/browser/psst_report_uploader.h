@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_PSST_CORE_BROWSER_PSST_REPORT_UPLOADER_H_
-#define BRAVE_COMPONENTS_PSST_CORE_BROWSER_PSST_REPORT_UPLOADER_H_
+#ifndef CRUX_COMPONENTS_PSST_CORE_BROWSER_PSST_REPORT_UPLOADER_H_
+#define CRUX_COMPONENTS_PSST_CORE_BROWSER_PSST_REPORT_UPLOADER_H_
 
 #include <string>
 
@@ -35,7 +35,7 @@ class PsstErrorReportUploader {
   // Virtual for testing.
   virtual void Upload(std::optional<std::string> psst_component_version,
                       const int script_version,
-                      const std::string& brave_version,
+                      const std::string& crux_version,
                       std::optional<std::string> channel,
                       base::ListValue failed_tasks,
                       base::OnceCallback<void()> callback);
@@ -55,4 +55,4 @@ class PsstErrorReportUploader {
 
 }  // namespace psst
 
-#endif  // BRAVE_COMPONENTS_PSST_CORE_BROWSER_PSST_REPORT_UPLOADER_H_
+#endif  // CRUX_COMPONENTS_PSST_CORE_BROWSER_PSST_REPORT_UPLOADER_H_

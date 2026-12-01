@@ -1,12 +1,12 @@
 diff --git a/third_party/blink/renderer/modules/peerconnection/BUILD.gn b/third_party/blink/renderer/modules/peerconnection/BUILD.gn
-index 261d8764225ebe5718182d3e24f9cee95a0fed0a..44263cb60ecb3ca442d6d75535d063577bf20af6 100644
+index 261d8764225ebe5718182d3e24f9cee95a0fed0a..c83d9fb2c9e53c3b6a6e180a0d6a369a30e2576e 100644
 --- a/third_party/blink/renderer/modules/peerconnection/BUILD.gn
 +++ b/third_party/blink/renderer/modules/peerconnection/BUILD.gn
 @@ -2,6 +2,7 @@
  # Use of this source code is governed by a BSD-style license that can be
  # found in the LICENSE file.
  
-+import("//brave/components/ai_chat/sources.gni")
++import("//crux/components/ai_chat/sources.gni")
  import("//third_party/blink/renderer/modules/modules.gni")
  
  blink_modules_sources("peerconnection") {
@@ -14,7 +14,7 @@ index 261d8764225ebe5718182d3e24f9cee95a0fed0a..44263cb60ecb3ca442d6d75535d06357
      "//third_party/blink/renderer/modules/permissions",
      "//third_party/blink/renderer/modules/webrtc",
    ]
-+  deps += brave_blink_renderer_modules_peerconnection_ai_chat_deps  # Brave
++  deps += crux_blink_renderer_modules_peerconnection_ai_chat_deps  # Crux
  
    allow_circular_includes_from =
        [ "//third_party/blink/renderer/modules/mediastream" ]

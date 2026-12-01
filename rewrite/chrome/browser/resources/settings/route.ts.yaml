@@ -5,20 +5,20 @@
 
 substitutions:
   - description: |
-      Import Brave's routes so the Brave sections can be added to the router.
+      Import Crux's routes so the Crux sections can be added to the router.
     add_import:
-      entry: import addBraveRoutes from './brave_routes.js'
+      entry: import addCruxRoutes from './crux_routes.js'
 
   - description: |
-      Wire Brave's routes into the router `createRoutes()` builds.
+      Wire Crux's routes into the router `createRoutes()` builds.
     regex:
       pattern: '  return r as unknown as SettingsRoutes;'
-      replace: "  addBraveRoutes(r);\n  return r as unknown as SettingsRoutes;"
+      replace: "  addCruxRoutes(r);\n  return r as unknown as SettingsRoutes;"
 
   - description: |
-      Make Brave's get-started route the top level route for non-guests.
+      Make Crux's get-started route the top level route for non-guests.
 
-      Brave has no People section; its profile and import routes live under
+      Crux has no People section; its profile and import routes live under
       `GET_STARTED`.
     regex:
       re_pattern: '(function getTopLevelRoute\(\).*?)routes\.PEOPLE;'

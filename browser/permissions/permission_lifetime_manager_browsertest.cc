@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/permissions/permission_lifetime_manager.h"
+#include "crux/components/permissions/permission_lifetime_manager.h"
 
 #include <memory>
 #include <optional>
@@ -18,13 +18,13 @@
 #include "base/test/scoped_mock_time_message_loop_task_runner.h"
 #include "base/test/test_mock_time_task_runner.h"
 #include "base/time/time.h"
-#include "brave/browser/ephemeral_storage/ephemeral_storage_service_factory.h"
-#include "brave/browser/permissions/mock_permission_lifetime_prompt_factory.h"
-#include "brave/browser/permissions/permission_lifetime_manager_factory.h"
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
-#include "brave/components/ephemeral_storage/ephemeral_storage_service.h"
-#include "brave/components/permissions/contexts/brave_wallet_permission_context.h"
-#include "brave/components/permissions/permission_lifetime_pref_names.h"
+#include "crux/browser/ephemeral_storage/ephemeral_storage_service_factory.h"
+#include "crux/browser/permissions/mock_permission_lifetime_prompt_factory.h"
+#include "crux/browser/permissions/permission_lifetime_manager_factory.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
+#include "crux/components/ephemeral_storage/ephemeral_storage_service.h"
+#include "crux/components/permissions/contexts/crux_wallet_permission_context.h"
+#include "crux/components/permissions/permission_lifetime_pref_names.h"
 #include "chrome/browser/content_settings/host_content_settings_map_factory.h"
 #include "chrome/browser/permissions/permission_manager_factory.h"
 #include "chrome/browser/profiles/profile.h"
@@ -50,8 +50,8 @@
 #include "url/gurl.h"
 #include "url/origin.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-#include "brave/components/brave_wallet/browser/permission_utils.h"
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+#include "crux/components/crux_wallet/browser/permission_utils.h"
 #endif
 
 using testing::_;
@@ -69,14 +69,14 @@ struct TestCase {
 
 constexpr TestCase kTestCases[] = {
     {nullptr, ContentSettingsType::GEOLOCATION, std::nullopt},
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
     {"0xaf5Ad1E10926C0Ee4af4eDAC61DD60E853753f8A",
-     ContentSettingsType::BRAVE_ETHEREUM,
-     blink::PermissionType::BRAVE_ETHEREUM},
+     ContentSettingsType::CRUX_ETHEREUM,
+     blink::PermissionType::CRUX_ETHEREUM},
     {"BrG44HdsEhzapvs8bEqzvkq4egwevS3fRE6ze2ENo6S8",
-     ContentSettingsType::BRAVE_SOLANA, blink::PermissionType::BRAVE_SOLANA},
-    {"1815_0_0_0", ContentSettingsType::BRAVE_CARDANO,
-     blink::PermissionType::BRAVE_CARDANO}
+     ContentSettingsType::CRUX_SOLANA, blink::PermissionType::CRUX_SOLANA},
+    {"1815_0_0_0", ContentSettingsType::CRUX_CARDANO,
+     blink::PermissionType::CRUX_CARDANO}
 #endif
 };
 
@@ -91,10 +91,10 @@ std::string GetContentSettingTypeString(ContentSettingsType type) {
     break;
 
     TYPE_CASE(ContentSettingsType::GEOLOCATION)
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-    TYPE_CASE(ContentSettingsType::BRAVE_ETHEREUM)
-    TYPE_CASE(ContentSettingsType::BRAVE_SOLANA)
-    TYPE_CASE(ContentSettingsType::BRAVE_CARDANO)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+    TYPE_CASE(ContentSettingsType::CRUX_ETHEREUM)
+    TYPE_CASE(ContentSettingsType::CRUX_SOLANA)
+    TYPE_CASE(ContentSettingsType::CRUX_CARDANO)
 #endif
 
 #undef TYPE_CASE
@@ -209,16 +209,16 @@ class PermissionLifetimeManagerBrowserTest : public InProcessBrowserTest {
   }
 
   GURL RequestPermission(const TestCase& entry, const GURL& url) {
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
     if (entry.address && entry.permission) {
       auto last_committed_origin =
           url::Origin::Create(active_web_contents()->GetLastCommittedURL());
 
-      BraveWalletPermissionContext::RequestWalletPermissions(
+      CruxWalletPermissionContext::RequestWalletPermissions(
           {entry.address}, *entry.permission, url::Origin::Create(url),
           active_web_contents()->GetPrimaryMainFrame(), base::DoNothing());
 
-      auto sub_request_origin = brave_wallet::GetSubRequestOrigin(
+      auto sub_request_origin = crux_wallet::GetSubRequestOrigin(
           ContentSettingsTypeToRequestType(entry.type), last_committed_origin,
           entry.address);
       EXPECT_TRUE(sub_request_origin);

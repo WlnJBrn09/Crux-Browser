@@ -3,18 +3,18 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/brave_page_graph/common/buildflags.h"
+#include "crux/components/crux_page_graph/common/buildflags.h"
 
 #include <third_party/blink/renderer/core/inspector/inspector_page_agent.cc>
 
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
-#include "brave/third_party/blink/renderer/core/brave_page_graph/page_graph.h"
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
+#include "crux/third_party/blink/renderer/core/crux_page_graph/page_graph.h"
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 
 namespace blink {
 
 protocol::Response InspectorPageAgent::generatePageGraph(String* data) {
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
   LocalFrame* main_frame = inspected_frames_->Root();
   if (!main_frame) {
     return protocol::Response::ServerError("No main frame found");
@@ -29,13 +29,13 @@ protocol::Response InspectorPageAgent::generatePageGraph(String* data) {
   return protocol::Response::Success();
 #else
   return protocol::Response::ServerError("Page Graph buildflag is disabled");
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 }
 
 protocol::Response InspectorPageAgent::generatePageGraphNodeReport(
     int node_id,
     std::unique_ptr<protocol::Array<String>>* report) {
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
   LocalFrame* main_frame = inspected_frames_->Root();
   if (!main_frame) {
     return protocol::Response::ServerError("No main frame found");
@@ -51,7 +51,7 @@ protocol::Response InspectorPageAgent::generatePageGraphNodeReport(
   return protocol::Response::Success();
 #else
   return protocol::Response::ServerError("Page Graph buildflag is disabled");
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 }
 
 }  // namespace blink

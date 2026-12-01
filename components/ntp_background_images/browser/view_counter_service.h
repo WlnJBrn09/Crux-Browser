@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_VIEW_COUNTER_SERVICE_H_
-#define BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_VIEW_COUNTER_SERVICE_H_
+#ifndef CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_VIEW_COUNTER_SERVICE_H_
+#define CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_VIEW_COUNTER_SERVICE_H_
 
 #include <memory>
 #include <optional>
@@ -17,12 +17,12 @@
 #include "base/scoped_observation.h"
 #include "base/timer/wall_clock_timer.h"
 #include "base/values.h"
-#include "brave/components/brave_ads/core/browser/service/ads_service.h"
-#include "brave/components/brave_ads/core/browser/service/ads_service_observer.h"
-#include "brave/components/brave_ads/core/mojom/brave_ads.mojom-forward.h"
-#include "brave/components/ntp_background_images/browser/ntp_background_images_service.h"
-#include "brave/components/ntp_background_images/browser/view_counter_model.h"
-#include "brave/components/ntp_background_images/buildflags/buildflags.h"
+#include "crux/components/crux_ads/core/browser/service/ads_service.h"
+#include "crux/components/crux_ads/core/browser/service/ads_service_observer.h"
+#include "crux/components/crux_ads/core/mojom/crux_ads.mojom-forward.h"
+#include "crux/components/ntp_background_images/browser/ntp_background_images_service.h"
+#include "crux/components/ntp_background_images/browser/view_counter_model.h"
+#include "crux/components/ntp_background_images/buildflags/buildflags.h"
 #include "components/content_settings/core/browser/content_settings_observer.h"
 #include "components/content_settings/core/browser/host_content_settings_map.h"
 #include "components/keyed_service/core/keyed_service.h"
@@ -35,23 +35,23 @@ class DailyStorage;
 
 namespace ntp_background_images {
 
-class BraveNTPCustomBackgroundService;
+class CruxNTPCustomBackgroundService;
 
 struct NTPBackgroundImagesData;
 struct NTPSponsoredContentData;
 
 inline constexpr char kNewTabsCreatedDailyHistogramName[] =
-    "Brave.NTP.NewTabsCreatedDaily";
+    "Crux.NTP.NewTabsCreatedDaily";
 
 class ViewCounterService : public KeyedService,
                            public content_settings::Observer,
                            public NTPBackgroundImagesService::Observer,
-                           public brave_ads::AdsServiceObserver {
+                           public crux_ads::AdsServiceObserver {
  public:
   ViewCounterService(HostContentSettingsMap* host_content_settings,
                      NTPBackgroundImagesService* background_images_service,
-                     BraveNTPCustomBackgroundService* custom_background_service,
-                     brave_ads::AdsService* ads_service,
+                     CruxNTPCustomBackgroundService* custom_background_service,
+                     crux_ads::AdsService* ads_service,
                      PrefService* prefs,
                      PrefService* local_state,
                      bool is_supported_locale);
@@ -68,12 +68,12 @@ class ViewCounterService : public KeyedService,
   void RecordViewedAdEvent(
       const std::string& placement_id,
       const std::string& creative_instance_id,
-      brave_ads::mojom::NewTabPageAdMetricType mojom_ad_metric_type);
+      crux_ads::mojom::NewTabPageAdMetricType mojom_ad_metric_type);
   void RecordClickedAdEvent(
       const std::string& placement_id,
       const std::string& creative_instance_id,
       const std::string& target_url,
-      brave_ads::mojom::NewTabPageAdMetricType mojom_ad_metric_type);
+      crux_ads::mojom::NewTabPageAdMetricType mojom_ad_metric_type);
 
   std::optional<base::DictValue> GetNextWallpaperForDisplay();
   void GetCurrentWallpaperForDisplay(
@@ -127,7 +127,7 @@ class ViewCounterService : public KeyedService,
 
   void OnPreferenceChanged(const std::string& pref_name);
 
-  // brave_ads::AdsServiceObserver:
+  // crux_ads::AdsServiceObserver:
   void OnDidInitializeAdsService() override;
   void OnDidClearAdsServiceData() override;
 
@@ -183,19 +183,19 @@ class ViewCounterService : public KeyedService,
       bool file_exists);
   void GetNewTabTakeoverWallpaperFromAdsServiceCallback(
       base::OnceCallback<void(std::optional<base::DictValue>)> callback,
-      brave_ads::mojom::NewTabPageAdInfoPtr ad);
+      crux_ads::mojom::NewTabPageAdInfoPtr ad);
 
   void MaybeTriggerNewTabPageAdEvent(
       const std::string& placement_id,
       const std::string& creative_instance_id,
-      brave_ads::mojom::NewTabPageAdMetricType mojom_ad_metric_type,
-      brave_ads::mojom::NewTabPageAdEventType mojom_ad_event_type);
+      crux_ads::mojom::NewTabPageAdMetricType mojom_ad_metric_type,
+      crux_ads::mojom::NewTabPageAdEventType mojom_ad_event_type);
 
   void UpdateP3AValues();
 
   const raw_ptr<HostContentSettingsMap> host_content_settings_map_ = nullptr;
   raw_ptr<NTPBackgroundImagesService> background_images_service_ = nullptr;
-  const raw_ptr<brave_ads::AdsService> ads_service_ = nullptr;
+  const raw_ptr<crux_ads::AdsService> ads_service_ = nullptr;
   const raw_ptr<PrefService> prefs_ = nullptr;
   const raw_ptr<PrefService> local_state_ = nullptr;
   bool is_supported_locale_ = false;
@@ -205,7 +205,7 @@ class ViewCounterService : public KeyedService,
   base::WallClockTimer p3a_update_timer_;
 
   // Can be null if custom background is not supported.
-  const raw_ptr<BraveNTPCustomBackgroundService> custom_background_service_ =
+  const raw_ptr<CruxNTPCustomBackgroundService> custom_background_service_ =
       nullptr;
 
   // If P3A is enabled, these will track number of tabs created
@@ -214,7 +214,7 @@ class ViewCounterService : public KeyedService,
   std::unique_ptr<DailyStorage> new_tab_count_daily_state_;
   std::unique_ptr<WeeklyStorage> new_tab_takeover_count_state_;
 
-  base::ScopedObservation<brave_ads::AdsService, brave_ads::AdsServiceObserver>
+  base::ScopedObservation<crux_ads::AdsService, crux_ads::AdsServiceObserver>
       ads_service_observation_{this};
   base::ScopedObservation<HostContentSettingsMap, content_settings::Observer>
       host_content_settings_map_observation_{this};
@@ -227,4 +227,4 @@ class ViewCounterService : public KeyedService,
 
 }  // namespace ntp_background_images
 
-#endif  // BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_VIEW_COUNTER_SERVICE_H_
+#endif  // CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_VIEW_COUNTER_SERVICE_H_

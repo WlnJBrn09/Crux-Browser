@@ -119,7 +119,7 @@ substitutions:
       class_name: TabContainer
       method_name: ShouldTabBeVisible
 
-  - description: 'Friend BraveTabContainer'
+  - description: 'Friend CruxTabContainer'
     add_friend:
       class_name: TabContainer
-      friend_type: class BraveTabContainer
+      friend_type: class CruxTabContainer

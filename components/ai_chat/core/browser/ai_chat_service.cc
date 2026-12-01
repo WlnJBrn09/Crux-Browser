@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/ai_chat_service.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_service.h"
 
 #include <algorithm>
 #include <functional>
@@ -27,27 +27,27 @@
 #include "base/task/thread_pool.h"
 #include "base/time/time.h"
 #include "base/uuid.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_credential_manager.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_database.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_metrics.h"
-#include "brave/components/ai_chat/core/browser/associated_content_delegate.h"
-#include "brave/components/ai_chat/core/browser/associated_content_manager.h"
-#include "brave/components/ai_chat/core/browser/constants.h"
-#include "brave/components/ai_chat/core/browser/conversation_handler.h"
-#include "brave/components/ai_chat/core/browser/conversation_share_manager.h"
-#include "brave/components/ai_chat/core/browser/conversation_tools.h"
-#include "brave/components/ai_chat/core/browser/model_service.h"
-#include "brave/components/ai_chat/core/browser/sync/ai_chat_sync_backend.h"
-#include "brave/components/ai_chat/core/browser/sync/ai_chat_sync_bridge.h"
-#include "brave/components/ai_chat/core/browser/tab_tracker_service.h"
-#include "brave/components/ai_chat/core/browser/tools/memory_storage_tool.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/constants.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/ai_chat/core/common/prefs.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_credential_manager.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_database.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_metrics.h"
+#include "crux/components/ai_chat/core/browser/associated_content_delegate.h"
+#include "crux/components/ai_chat/core/browser/associated_content_manager.h"
+#include "crux/components/ai_chat/core/browser/constants.h"
+#include "crux/components/ai_chat/core/browser/conversation_handler.h"
+#include "crux/components/ai_chat/core/browser/conversation_share_manager.h"
+#include "crux/components/ai_chat/core/browser/conversation_tools.h"
+#include "crux/components/ai_chat/core/browser/model_service.h"
+#include "crux/components/ai_chat/core/browser/sync/ai_chat_sync_backend.h"
+#include "crux/components/ai_chat/core/browser/sync/ai_chat_sync_bridge.h"
+#include "crux/components/ai_chat/core/browser/tab_tracker_service.h"
+#include "crux/components/ai_chat/core/browser/tools/memory_storage_tool.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/constants.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/common/prefs.h"
 #include "build/build_config.h"
 #include "components/os_crypt/async/browser/os_crypt_async.h"
 #include "components/prefs/pref_service.h"
@@ -164,7 +164,7 @@ AIChatService::AIChatService(
       base::BindRepeating(&AIChatService::OnUserOptedIn,
                           weak_ptr_factory_.GetWeakPtr()));
   pref_change_registrar_.Add(
-      prefs::kBraveChatStorageEnabled,
+      prefs::kCruxChatStorageEnabled,
       base::BindRepeating(&AIChatService::MaybeInitStorage,
                           weak_ptr_factory_.GetWeakPtr()));
   pref_change_registrar_.Add(
@@ -176,19 +176,19 @@ AIChatService::AIChatService(
       base::BindRepeating(&AIChatService::OnStateChanged,
                           weak_ptr_factory_.GetWeakPtr()));
   pref_change_registrar_.Add(
-      prefs::kBraveAIChatUserMemoryEnabled,
+      prefs::kCruxAIChatUserMemoryEnabled,
       base::BindRepeating(&AIChatService::OnMemoryEnabledChanged,
                           weak_ptr_factory_.GetWeakPtr()));
   pref_change_registrar_.Add(
-      prefs::kBraveAIChatSkills,
+      prefs::kCruxAIChatSkills,
       base::BindRepeating(&AIChatService::OnSkillsChanged,
                           weak_ptr_factory_.GetWeakPtr()));
   pref_change_registrar_.Add(
-      prefs::kBraveAIChatTabOrganizationModelKey,
+      prefs::kCruxAIChatTabOrganizationModelKey,
       base::BindRepeating(&AIChatService::OnTabOrganizationModelPrefChanged,
                           weak_ptr_factory_.GetWeakPtr()));
   pref_change_registrar_.Add(
-      prefs::kBraveAIChatTabOrganizationSendPageContent,
+      prefs::kCruxAIChatTabOrganizationSendPageContent,
       base::BindRepeating(
           &AIChatService::OnTabOrganizationSendPageContentPrefChanged,
           weak_ptr_factory_.GetWeakPtr()));
@@ -307,7 +307,7 @@ MemoryStorageTool* AIChatService::GetMemoryToolForTesting() {
 
 void AIChatService::OnMemoryEnabledChanged() {
   bool memory_enabled =
-      profile_prefs_->GetBoolean(prefs::kBraveAIChatUserMemoryEnabled);
+      profile_prefs_->GetBoolean(prefs::kCruxAIChatUserMemoryEnabled);
 
   if (memory_enabled && !memory_tool_) {
     // Memory enabled but tool doesn't exist, add it.
@@ -320,7 +320,7 @@ void AIChatService::OnMemoryEnabledChanged() {
 
 void AIChatService::InitializeTools() {
   // Add memory storage tool if memory is enabled.
-  if (profile_prefs_->GetBoolean(prefs::kBraveAIChatUserMemoryEnabled)) {
+  if (profile_prefs_->GetBoolean(prefs::kCruxAIChatUserMemoryEnabled)) {
     memory_tool_ = std::make_unique<MemoryStorageTool>(profile_prefs_);
   }
 }
@@ -542,7 +542,7 @@ void AIChatService::MaybeInitStorage() {
            base::TaskPriority::USER_BLOCKING,
            base::TaskShutdownBehavior::BLOCK_SHUTDOWN});
     }
-    if (!sync_backend_ && features::IsBraveSyncAIChatEnabled()) {
+    if (!sync_backend_ && features::IsCruxSyncAIChatEnabled()) {
       sync_backend_ = base::MakeRefCounted<AIChatSyncBackend>(db_task_runner_);
       // Install the bridge (and its change processor) now, before the database
       // exists. This is what the ProxyDataTypeControllerDelegate resolves to,
@@ -603,7 +603,7 @@ void AIChatService::OnOsCryptAsyncReady(
       << "MaybeInitStorage() must run before the os_crypt callback";
   os_crypt_init_pending_ = false;
   // Pref might have changed since we started this process
-  if (!profile_prefs_->GetBoolean(prefs::kBraveChatStorageEnabled)) {
+  if (!profile_prefs_->GetBoolean(prefs::kCruxChatStorageEnabled)) {
     return;
   }
   ai_chat_db_ = base::SequenceBound<AIChatDatabase>(
@@ -802,7 +802,7 @@ void AIChatService::MarkAgreementAccepted() {
 }
 
 void AIChatService::EnableStoragePref() {
-  profile_prefs_->SetBoolean(prefs::kBraveChatStorageEnabled, true);
+  profile_prefs_->SetBoolean(prefs::kCruxChatStorageEnabled, true);
 }
 
 void AIChatService::DismissStorageNotice() {
@@ -1018,7 +1018,7 @@ void AIChatService::OnPremiumStatusReceived(GetPremiumStatusCallback callback,
   // There is no UI for android to "refresh" with an iAP - we are likely still
   // authenticating after first iAP, so we should show as active.
   if (status == mojom::PremiumStatus::ActiveDisconnected &&
-      profile_prefs_->GetBoolean(prefs::kBraveChatSubscriptionActiveAndroid)) {
+      profile_prefs_->GetBoolean(prefs::kCruxChatSubscriptionActiveAndroid)) {
     status = mojom::PremiumStatus::Active;
   }
 #endif
@@ -1153,7 +1153,7 @@ mojom::ServiceStatePtr AIChatService::BuildState() {
       last_accepted_disclaimer < base::Time::Now() - base::Days(1);
 
   bool is_storage_enabled =
-      profile_prefs_->GetBoolean(prefs::kBraveChatStorageEnabled);
+      profile_prefs_->GetBoolean(prefs::kCruxChatStorageEnabled);
 
   mojom::ServiceStatePtr state = mojom::ServiceState::New();
   state->has_accepted_agreement = is_user_opted_in;
@@ -1182,7 +1182,7 @@ void AIChatService::OnSkillsChanged() {
 
 bool AIChatService::IsAIChatHistoryEnabled() {
   return (features::IsAIChatHistoryEnabled() &&
-          profile_prefs_->GetBoolean(prefs::kBraveChatStorageEnabled));
+          profile_prefs_->GetBoolean(prefs::kCruxChatStorageEnabled));
 }
 
 std::unique_ptr<AssociatedContentDelegate>
@@ -1656,10 +1656,10 @@ void AIChatService::OpenConversationWithStagedEntries(
 
 #if !BUILDFLAG(IS_ANDROID) && !BUILDFLAG(IS_IOS)
   if (ai_chat_metrics_ != nullptr) {
-    ai_chat_metrics_->HandleOpenViaEntryPoint(EntryPoint::kBraveSearch);
+    ai_chat_metrics_->HandleOpenViaEntryPoint(EntryPoint::kCruxSearch);
   }
 #endif
-  // Open AI Chat and trigger a fetch of staged conversations from Brave Search.
+  // Open AI Chat and trigger a fetch of staged conversations from Crux Search.
   std::move(open_ai_chat).Run();
   conversation->MaybeFetchOrClearContentStagedConversation();
 }
@@ -1792,7 +1792,7 @@ void AIChatService::CreateTabOrganizationEngineIfNeeded() {
   }
 
   std::string target_key =
-      profile_prefs_->GetString(prefs::kBraveAIChatTabOrganizationModelKey);
+      profile_prefs_->GetString(prefs::kCruxAIChatTabOrganizationModelKey);
   if (!model_service_->GetModel(target_key)) {
     target_key = kChatAutomaticModelKey;
   }

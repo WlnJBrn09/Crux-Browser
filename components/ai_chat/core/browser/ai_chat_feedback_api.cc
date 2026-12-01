@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/ai_chat_feedback_api.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_feedback_api.h"
 
 #include <string_view>
 #include <utility>
@@ -15,9 +15,9 @@
 #include "base/strings/strcat.h"
 #include "base/time/time.h"
 #include "base/values.h"
-#include "brave/brave_domains/service_domains.h"
-#include "brave/components/brave_stats/browser/brave_stats_updater_util.h"
-#include "brave/components/l10n/common/locale_util.h"
+#include "crux/crux_domains/service_domains.h"
+#include "crux/components/crux_stats/browser/crux_stats_updater_util.h"
+#include "crux/components/l10n/common/locale_util.h"
 #include "mojo/public/cpp/bindings/struct_ptr.h"
 #include "net/traffic_annotation/network_traffic_annotation.h"
 #include "services/network/public/cpp/shared_url_loader_factory.h"
@@ -60,7 +60,7 @@ std::string CreateJSONRequestBody(base::ValueView node) {
 }
 
 const GURL GetEndpointBaseUrl() {
-  auto domain = brave_domains::GetServicesDomain(kFeedbackHostnamePart);
+  auto domain = crux_domains::GetServicesDomain(kFeedbackHostnamePart);
 
   static base::NoDestructor<GURL> url{
       base::StrCat({url::kHttpsScheme, url::kStandardSchemeSeparator, domain})};
@@ -100,14 +100,14 @@ void AIChatFeedbackAPI::SendRating(
   }
 
   payload.Set("chat", std::move(chat));
-  payload.Set("ymd", brave_stats::GetDateAsYMD(base::Time::Now()));
+  payload.Set("ymd", crux_stats::GetDateAsYMD(base::Time::Now()));
   payload.Set("model", model_name);
   payload.Set("locale",
-              base::StrCat({brave_l10n::GetDefaultISOLanguageCodeString(), "_",
-                            brave_l10n::GetDefaultISOCountryCodeString()}));
+              base::StrCat({crux_l10n::GetDefaultISOLanguageCodeString(), "_",
+                            crux_l10n::GetDefaultISOCountryCodeString()}));
   payload.Set("rating", static_cast<int>(is_liked));
   payload.Set("channel", channel_name_);
-  payload.Set("platform", brave_stats::GetPlatformIdentifier());
+  payload.Set("platform", crux_stats::GetPlatformIdentifier());
   payload.Set("is_premium", is_premium);
 
   base::flat_map<std::string, std::string> headers;
@@ -128,13 +128,13 @@ void AIChatFeedbackAPI::SendFeedback(
     api_request_helper::APIRequestHelper::ResultCallback on_complete_callback) {
   base::DictValue dict;
 
-  dict.Set("ymd", brave_stats::GetDateAsYMD(base::Time::Now()));
+  dict.Set("ymd", crux_stats::GetDateAsYMD(base::Time::Now()));
   dict.Set("category", category);
   dict.Set("feedback", feedback);
   dict.Set("rating_id", rating_id);
   dict.Set("locale",
-           base::StrCat({brave_l10n::GetDefaultISOLanguageCodeString(), "_",
-                         brave_l10n::GetDefaultISOCountryCodeString()}));
+           base::StrCat({crux_l10n::GetDefaultISOLanguageCodeString(), "_",
+                         crux_l10n::GetDefaultISOCountryCodeString()}));
 
   if (hostname.has_value()) {
     dict.Set("domain", hostname.value());

@@ -11,45 +11,45 @@
 # So we define our values in a scope here, then use forward_variables_from(...)
 # in upstream's .gni file to apply the changes from this scope.
 
-import("//brave/components/brave_origin/buildflags/buildflags.gni")
+import("//crux/components/crux_origin/buildflags/buildflags.gni")
 import("//build/config/chrome_build.gni")
 import("//build/util/branding.gni")
 
-brave_updater_branding = {
-  browser_name = "Brave"
+crux_updater_branding = {
+  browser_name = "Crux"
   browser_product_name = chrome_product_full_name
-  crash_product_name = "BraveUpdater"
+  crash_product_name = "CruxUpdater"
   crash_upload_url = "https://cr.brave.com"
   help_center_url = "https://support.brave.app/hc/sections/360003286112"
   updater_company_full_name = "Brave Software, Inc"
-  updater_company_short_name = "BraveSoftware"
-  updater_company_short_name_lowercase = "bravesoftware"
-  updater_company_short_name_uppercase = "BRAVESOFTWARE"
+  updater_company_short_name = "CruxSoftware"
+  updater_company_short_name_lowercase = "cruxsoftware"
+  updater_company_short_name_uppercase = "CRUXSOFTWARE"
   updater_copyright = "Copyright 2024 The Brave Authors. All rights reserved."
-  updater_product_full_name = "BraveUpdater"
-  updater_product_full_name_dashed_lowercase = "brave-updater"
-  updater_product_full_display_name = "Brave Updater"
-  updater_metainstaller_name = "Brave Updater Setup"
+  updater_product_full_name = "CruxUpdater"
+  updater_product_full_name_dashed_lowercase = "crux-updater"
+  updater_product_full_display_name = "Crux Updater"
+  updater_metainstaller_name = "Crux Updater Setup"
   mac_team_identifier = "KL8N8XSYF4"
-  grdfile_name = "brave_strings"
+  grdfile_name = "crux_strings"
 
   # SHA-256 of the public key that signs our CRX files, base64-encoded. Same as
-  # kBravePublisherKeyHash in chromium_src/components/crx_file/crx_verifier.cc.
+  # kCruxPublisherKeyHash in chromium_src/components/crx_file/crx_verifier.cc.
   crx_pkhash = "uLnThdUdN52SVqDwp/UbsI4+tWSrhb0Z1v9JpzUZhPc="
 
-  # The updater (Omaha 4) is shared between Brave Browser and Brave Origin.
+  # The updater (Omaha 4) is shared between Crux Browser and Crux Origin.
   # It manages multiple applications, so we don't need separate updater
   # installations - just different app registrations within the same updater.
   # The following vars are intentionally the same for both brands:
-  keystone_app_name = "BraveSoftwareUpdate"
+  keystone_app_name = "CruxSoftwareUpdate"
   keystone_bundle_identifier = "com.brave.Keystone"
-  mac_updater_bundle_identifier = "com.brave.BraveUpdater"
-  privileged_helper_bundle_name = "BraveUpdaterPrivilegedHelper"
-  updater_app_icon_path = "//brave/app/theme/brave/mac/app.icns"
+  mac_updater_bundle_identifier = "com.brave.CruxUpdater"
+  privileged_helper_bundle_name = "CruxUpdaterPrivilegedHelper"
+  updater_app_icon_path = "//crux/app/theme/crux/mac/app.icns"
 
-  # Brave Origin uses a separate browser bundle identifier for side-by-side
-  # installation with Brave Browser.
-  if (is_brave_origin_branded) {
+  # Crux Origin uses a separate browser bundle identifier for side-by-side
+  # installation with Crux Browser.
+  if (is_crux_origin_branded) {
     mac_browser_bundle_identifier = "com.brave.Browser.origin"
   } else {
     mac_browser_bundle_identifier = "com.brave.Browser"
@@ -58,7 +58,7 @@ brave_updater_branding = {
       "${mac_browser_bundle_identifier}.UpdaterPrivilegedHelper"
 
   # The following values come from our Omaha 3 implementation:
-  legacy_service_name_prefix = "brave"
+  legacy_service_name_prefix = "crux"
   UpdaterLegacyLibGUID = "6FF4F468-0B5A-4878-ACEB-86263DAAD877"
   GoogleUpdate3WebUserClassGUID = "2F78AECB-0A7F-4474-89D5-C325293DE960"
   GoogleUpdate3WebSystemClassGUID = "00B16F95-319A-4F01-AC81-CE69B8F4E387"

@@ -11,7 +11,7 @@ import { Provider } from 'react-redux'
 import App from './components/app'
 import StyledComponentsProvider from '$web-common/StyledComponentsProvider'
 import { ThemeProvider } from 'styled-components'
-import Theme from 'brave-ui/theme/brave-default'
+import Theme from 'crux-ui/theme/crux-default'
 
 // Utils
 import store from './store'

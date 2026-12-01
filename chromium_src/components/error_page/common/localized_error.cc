@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/url_formatter/url_formatter.h"
 #include "url/gurl.h"
 
@@ -20,13 +20,13 @@ std::u16string GetFailedUrlString(GURL failed_url);
 
 namespace error_page {
 namespace {
-constexpr char kBraveUIScheme[] = "brave";
+constexpr char kCruxUIScheme[] = "crux";
 }
 
 std::u16string GetFailedUrlString(GURL failed_url) {
   if (failed_url.scheme() == kChromeUIScheme) {
     GURL::Replacements replacements;
-    replacements.SetSchemeStr(kBraveUIScheme);
+    replacements.SetSchemeStr(kCruxUIScheme);
 
     failed_url = failed_url.ReplaceComponents(replacements);
   }

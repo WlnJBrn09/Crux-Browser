@@ -5,9 +5,9 @@ Gives editors that use
 [Swift extension](https://github.com/swiftlang/vscode-swift), Neovim, Emacs,
 Zed, ...) working autocomplete, jump-to-definition and diagnostics for Swift
 files compiled by GN/ninja — including symbols coming from imported modules such
-as `BraveCore` and C++ modules exposed through `cxx_import_deps`.
+as `CruxCore` and C++ modules exposed through `cxx_import_deps`.
 
-This does not cover `ios/brave-ios`, which is built by Xcode; use a tool like
+This does not cover `ios/crux-ios`, which is built by Xcode; use a tool like
 [xcode-build-server](https://github.com/SolaWing/xcode-build-server) for that.
 
 ## Setup
@@ -16,17 +16,17 @@ This does not cover `ios/brave-ios`, which is built by Xcode; use a tool like
     compiler arguments come from the generated ninja files, and imported modules
     have to exist on disk before they can be resolved.
 
-2.  Create `buildServer.json` in `src/brave` (the directory the editor is opened
+2.  Create `buildServer.json` in `src/crux` (the directory the editor is opened
     at). It is ignored by git, so it can hold absolute local paths:
 
     ```json
     {
-      "name": "brave-gn-swift-build-server",
+      "name": "crux-gn-swift-build-server",
       "version": "0.1.0",
       "bspVersion": "2.2.0",
       "languages": ["swift"],
       "argv": [
-        "/abs/path/to/src/brave/tools/swift/bsp/gn_bsp_server.py",
+        "/abs/path/to/src/crux/tools/swift/bsp/gn_bsp_server.py",
         "--source-root",
         "/abs/path/to/src",
         "--out-dir",
@@ -178,7 +178,7 @@ python3 tools/swift/bsp/gn_swift_args.py --out-dir out/ios_current_link \
 ```
 
 The server logs to stderr, which the VS Code Swift extension shows in its
-"SourceKit Language Server" output channel. Set `BRAVE_BSP_DEBUG=1` in the
+"SourceKit Language Server" output channel. Set `CRUX_BSP_DEBUG=1` in the
 environment for per-request logging.
 
 Common failures:

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/webcompat_reporter/browser/fields.h"
+#include "crux/components/webcompat_reporter/browser/fields.h"
 
 #include "base/notreached.h"
 
@@ -18,26 +18,26 @@ constexpr char kAllow[] = "allow";
 }  // namespace
 
 const char* GetAdBlockModeString(
-    brave_shields::mojom::AdBlockMode ad_block_mode) {
+    crux_shields::mojom::AdBlockMode ad_block_mode) {
   switch (ad_block_mode) {
-    case brave_shields::mojom::AdBlockMode::AGGRESSIVE:
+    case crux_shields::mojom::AdBlockMode::AGGRESSIVE:
       return kAggressive;
-    case brave_shields::mojom::AdBlockMode::STANDARD:
+    case crux_shields::mojom::AdBlockMode::STANDARD:
       return kStandard;
-    case brave_shields::mojom::AdBlockMode::ALLOW:
+    case crux_shields::mojom::AdBlockMode::ALLOW:
       return kAllow;
   }
   NOTREACHED();
 }
 
 const char* GetFingerprintModeString(
-    brave_shields::mojom::FingerprintMode fp_block_mode) {
+    crux_shields::mojom::FingerprintMode fp_block_mode) {
   switch (fp_block_mode) {
-    case brave_shields::mojom::FingerprintMode::STRICT_MODE:
+    case crux_shields::mojom::FingerprintMode::STRICT_MODE:
       return kAggressive;
-    case brave_shields::mojom::FingerprintMode::STANDARD_MODE:
+    case crux_shields::mojom::FingerprintMode::STANDARD_MODE:
       return kStandard;
-    case brave_shields::mojom::FingerprintMode::ALLOW_MODE:
+    case crux_shields::mojom::FingerprintMode::ALLOW_MODE:
       return kAllow;
   }
   NOTREACHED();

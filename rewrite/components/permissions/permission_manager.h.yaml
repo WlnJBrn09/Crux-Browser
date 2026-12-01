@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Implement `GetPermissionResultForEmbeddedRequester()`.
 
-      Brave Wallet reads its account permissions through it. Defined in the
+      Crux Wallet reads its account permissions through it. Defined in the
       `chromium_src` override.
     add_to_public:
       class_name: PermissionManager

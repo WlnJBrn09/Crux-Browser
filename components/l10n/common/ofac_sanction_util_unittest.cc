@@ -3,18 +3,18 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/l10n/common/ofac_sanction_util.h"
+#include "crux/components/l10n/common/ofac_sanction_util.h"
 
 #include <string>
 
 #include "base/strings/string_util.h"
-#include "brave/components/l10n/common/locale_util.h"
+#include "crux/components/l10n/common/locale_util.h"
 #include "testing/gtest/include/gtest/gtest.h"
 #include "third_party/abseil-cpp/absl/strings/str_format.h"
 
-// npm run test -- brave_unit_tests --filter=OFACSanctionUtilTest*
+// npm run test -- crux_unit_tests --filter=OFACSanctionUtilTest*
 
-namespace brave_l10n {
+namespace crux_l10n {
 
 namespace {
 
@@ -201,4 +201,4 @@ INSTANTIATE_TEST_SUITE_P(,
                          testing::ValuesIn(kTests),
                          TestParamToString);
 
-}  // namespace brave_l10n
+}  // namespace crux_l10n

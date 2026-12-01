@@ -1,6 +1,6 @@
 # 🩹 _Plaster_ and semantical patching
 
-_Plaster_ is an experimental tool being introduced in Brave to allow us to apply
+_Plaster_ is an experimental tool being introduced in Crux to allow us to apply
 changes to upstream sources files, by relying on regex transformations to search
 for patterns and apply substitutions.
 
@@ -16,7 +16,7 @@ for patterns and apply substitutions.
 The two traditional approaches to introduce changes to Chromium have been `git`
 patches (i.e. `patches/`), and language overrides (i.e. `chromium_src/`). The
 use of patches is in general avoided whenever possible, as they tend to easily
-run into conflicts when rebasing Brave onto a newer Chromium version. With
+run into conflicts when rebasing Crux onto a newer Chromium version. With
 language overrides, although more flexible than patches, they tend to be
 invisible in the source code target, hard to interpret, and lead to many cases
 of unintended replacements.
@@ -40,19 +40,19 @@ are supposed to match the path for the file being plastered.
 Each plaster file will be used to apply changes into a given source, and then
 generate a patch for the effected changes.
 
-For example, imagine you want to append Brave-specific entries to the upstream
+For example, imagine you want to append Crux-specific entries to the upstream
 `RequestType` enum in `components/permissions/request_type.h`. You would care
 about the following files.
 
-- **Plaster file:** `brave/rewrite/components/permissions/request_type.h.yaml`
+- **Plaster file:** `crux/rewrite/components/permissions/request_type.h.yaml`
 - **Source file:** `components/permissions/request_type.h`
-- **Patch file:** `brave/patches/components-permissions-request_type.h.patch`
+- **Patch file:** `crux/patches/components-permissions-request_type.h.patch`
 
 ### Creating a plaster file
 
 A plaster file is a YAML file that lists substitutions to be applied to the
 corresponding source, based on its path. The following plaster appends
-Brave-specific values to the upstream `RequestType` enum.
+Crux-specific values to the upstream `RequestType` enum.
 
 Creating the source file with `vscode`:
 
@@ -61,7 +61,7 @@ code rewrite/components/permissions/request_type.h.yaml
 ```
 
 We can use a regex that anchors on the enum's outer braces and on the existing
-`kMaxValue = <something>` line, and then inserts the Brave entries plus a new
+`kMaxValue = <something>` line, and then inserts the Crux entries plus a new
 `kMaxValue` just before the closing `}`:
 
 ```yaml
@@ -72,7 +72,7 @@ We can use a regex that anchors on the enum's outer braces and on the existing
 
 substitutions:
   - description: |
-      Append Brave-specific entries to `RequestType`
+      Append Crux-specific entries to `RequestType`
 
       This plaster is generic enough to guarantee that our entries are always last,
       and that they also become the new kMaxValue.
@@ -82,14 +82,14 @@ substitutions:
       replace: |-
         \1
           kWidevine,
-          kBraveEthereum,
-          kBraveSolana,
-          kBraveOpenAIChat,
-          kBraveGoogleSignInPermission,
-          kBraveCardano,
-          kBraveMinValue = kWidevine,
-          kBraveMaxValue = kBraveCardano,
-          kMaxValue = kBraveCardano
+          kCruxEthereum,
+          kCruxSolana,
+          kCruxOpenAIChat,
+          kCruxGoogleSignInPermission,
+          kCruxCardano,
+          kCruxMinValue = kWidevine,
+          kCruxMaxValue = kCruxCardano,
+          kMaxValue = kCruxCardano
 ```
 
 _Plaster_ substitutions are listed under `substitutions:`. _Plaster_ loads the
@@ -211,19 +211,19 @@ index 00000000000..bec88027991
 +   kWindowManagement,
 +-  kMaxValue = kWindowManagement,
 ++  kWidevine,
-++  kBraveEthereum,
-++  kBraveSolana,
-++  kBraveOpenAIChat,
-++  kBraveGoogleSignInPermission,
-++  kBraveCardano,
-++  kBraveMinValue = kWidevine,
-++  kBraveMaxValue = kBraveCardano,
-++  kMaxValue = kBraveCardano,
+++  kCruxEthereum,
+++  kCruxSolana,
+++  kCruxOpenAIChat,
+++  kCruxGoogleSignInPermission,
+++  kCruxCardano,
+++  kCruxMinValue = kWidevine,
+++  kCruxMaxValue = kCruxCardano,
+++  kMaxValue = kCruxCardano,
 + };
 ```
 
 So at the end, you get a regular patch, and everything works as usual with how
-our Brave machinery handles patch files.
+our Crux machinery handles patch files.
 
 There is also `plaster check`, which is a dry-run mode of `plaster apply`.
 

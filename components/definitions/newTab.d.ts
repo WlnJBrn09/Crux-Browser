@@ -11,15 +11,15 @@ declare namespace NewTab {
     random?: boolean
   }
 
-  // Backgrounds based on image. Custom image background or Brave background.
+  // Backgrounds based on image. Custom image background or Crux background.
   export type ImageBackground = {
     type: 'image'
     wallpaperImageUrl: string
     random?: boolean
   }
 
-  export type BraveBackground = Omit<ImageBackground, 'type'> & {
-    type: 'brave'
+  export type CruxBackground = Omit<ImageBackground, 'type'> & {
+    type: 'crux'
     author: string
     link?: string
     originalUrl?: string
@@ -30,7 +30,7 @@ declare namespace NewTab {
     random?: boolean
   }
 
-  export type BackgroundWallpaper = ColorBackground | ImageBackground | BraveBackground
+  export type BackgroundWallpaper = ColorBackground | ImageBackground | CruxBackground
 
   export type BrandedWallpaperLogo = {
     image: string
@@ -39,7 +39,7 @@ declare namespace NewTab {
     destinationUrl: string
   }
 
-  type NewTabPageAdMetricType = import('gen/brave/components/brave_ads/core/mojom/brave_ads.mojom.m.js').NewTabPageAdMetricType
+  type NewTabPageAdMetricType = import('gen/crux/components/crux_ads/core/mojom/crux_ads.mojom.m.js').NewTabPageAdMetricType
 
   export type BrandedWallpaper = {
     type: string
@@ -88,7 +88,7 @@ declare namespace NewTab {
     url: string
   }
 
-  export type StackWidget = 'rewards' | 'braveTalk' | 'braveVPN' | 'bitcoinDotCom' | ''
+  export type StackWidget = 'rewards' | 'cruxTalk' | 'cruxVPN' | 'bitcoinDotCom' | ''
 
   export interface GridSitesState {
     removedSites: Site[]
@@ -105,8 +105,8 @@ declare namespace NewTab {
   }
 
   export interface PersistentState {
-    braveRewardsSupported: boolean
-    braveTalkSupported: boolean
+    cruxRewardsSupported: boolean
+    cruxTalkSupported: boolean
     bitcoinDotComSupported: boolean
     showEmptyPage: boolean
     rewardsState: RewardsWidgetState
@@ -124,25 +124,25 @@ declare namespace NewTab {
     clockFormat: string
     showTopSites: boolean
     showRewards: boolean
-    showBraveTalk: boolean
-    showBraveVPN: boolean
+    showCruxTalk: boolean
+    showCruxVPN: boolean
     showSearchBox: boolean
     lastUsedNtpSearchEngine: string
     promptEnableSearchSuggestions: boolean
     searchSuggestionsEnabled: boolean
     hideAllWidgets: boolean
-    isBraveNewsOptedIn: boolean
-    isBraveNewsDisabledByPolicy: boolean
-    isBraveTalkDisabledByPolicy: boolean
+    isCruxNewsOptedIn: boolean
+    isCruxNewsDisabledByPolicy: boolean
+    isCruxTalkDisabledByPolicy: boolean
     isBrandedWallpaperNotificationDismissed: boolean
   }
 
   export type EphemeralState = Preferences & {
     initialDataLoaded: boolean
     textDirection: string
-    featureFlagBraveNTPSponsoredImagesWallpaper: boolean
-    featureFlagBraveNewsPromptEnabled: boolean
-    featureFlagBraveNewsFeedV2Enabled: boolean
+    featureFlagCruxNTPSponsoredImagesWallpaper: boolean
+    featureFlagCruxNewsPromptEnabled: boolean
+    featureFlagCruxNewsFeedV2Enabled: boolean
     searchPromotionEnabled: boolean
     featureCustomBackgroundEnabled: boolean
     isIncognito: boolean

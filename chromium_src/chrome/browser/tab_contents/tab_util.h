@@ -3,10 +3,10 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_TAB_CONTENTS_TAB_UTIL_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_TAB_CONTENTS_TAB_UTIL_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_TAB_CONTENTS_TAB_UTIL_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_TAB_CONTENTS_TAB_UTIL_H_
 
-#include "brave/components/containers/buildflags/buildflags.h"
+#include "crux/components/containers/buildflags/buildflags.h"
 #include "content/public/browser/storage_partition_config.h"
 
 #if BUILDFLAG(ENABLE_CONTAINERS)
@@ -22,4 +22,4 @@
 #undef GetSiteInstanceForNewTab
 #endif  // BUILDFLAG(ENABLE_CONTAINERS)
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_TAB_CONTENTS_TAB_UTIL_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_TAB_CONTENTS_TAB_UTIL_H_

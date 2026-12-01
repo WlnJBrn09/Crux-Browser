@@ -14,6 +14,6 @@ substitutions:
             }
 
   - description:
-      Replace the Chrome logo next to the Settings title with Brave's.
+      Replace the Chrome logo next to the Settings title with Crux's.
     add_import:
       entry: import './SettingsScreen.patch.js';

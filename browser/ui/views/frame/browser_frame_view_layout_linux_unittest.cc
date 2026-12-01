@@ -65,7 +65,7 @@ static int ComputeExtraTopThickness(
   return layout->NonClientExtraTopThickness();
 }
 
-// With Brave vertical tabs: IsTabStripVisible()=false but
+// With Crux vertical tabs: IsTabStripVisible()=false but
 // IsToolbarVisible()=true. The 3px extra border must be suppressed so no
 // spurious strip appears above the toolbar.
 TEST(BrowserFrameViewLayoutLinuxTest,
@@ -77,7 +77,7 @@ TEST(BrowserFrameViewLayoutLinuxTest,
 }
 
 // Normal browser window: both tab strip and toolbar visible. Upstream already
-// returns 0 for this case; the brave override must not regress it.
+// returns 0 for this case; the crux override must not regress it.
 TEST(BrowserFrameViewLayoutLinuxTest,
      NonClientExtraTopThicknessZeroWithTabStripAndToolbar) {
   testing::NiceMock<MockOpaqueLayoutDelegate> mock;

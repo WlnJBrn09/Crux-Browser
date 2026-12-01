@@ -1,6 +1,6 @@
 include_rules = [
-  "+brave/components/constants",
-  "+brave/components/sync/test",
+  "+crux/components/constants",
+  "+crux/components/sync/test",
   "+components/network_time",
   "+components/os_crypt/async",
   "+components/prefs",

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/playlist/playlist_action_dialogs.h"
+#include "crux/browser/ui/views/playlist/playlist_action_dialogs.h"
 
 #include <algorithm>
 #include <string>
@@ -16,15 +16,15 @@
 #include "base/logging.h"
 #include "base/notreached.h"
 #include "base/strings/utf_string_conversions.h"
-#include "brave/browser/playlist/playlist_service_factory.h"
-#include "brave/browser/ui/color/brave_color_id.h"
-#include "brave/browser/ui/playlist/playlist_browser_finder.h"
-#include "brave/browser/ui/views/location_bar/brave_location_bar_view.h"
-#include "brave/browser/ui/views/playlist/playlist_bubbles_controller.h"
-#include "brave/browser/ui/views/playlist/thumbnail_view.h"
-#include "brave/browser/ui/views/side_panel/playlist/playlist_side_panel_coordinator.h"
-#include "brave/components/playlist/content/browser/playlist_service.h"
-#include "brave/components/playlist/content/browser/playlist_tab_helper.h"
+#include "crux/browser/playlist/playlist_service_factory.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/browser/ui/playlist/playlist_browser_finder.h"
+#include "crux/browser/ui/views/location_bar/crux_location_bar_view.h"
+#include "crux/browser/ui/views/playlist/playlist_bubbles_controller.h"
+#include "crux/browser/ui/views/playlist/thumbnail_view.h"
+#include "crux/browser/ui/views/side_panel/playlist/playlist_side_panel_coordinator.h"
+#include "crux/components/playlist/content/browser/playlist_service.h"
+#include "crux/components/playlist/content/browser/playlist_tab_helper.h"
 #include "chrome/browser/ui/side_panel/side_panel_ui.h"
 #include "chrome/browser/ui/singleton_tabs.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
@@ -74,7 +74,7 @@ class TiledItemsView : public views::BoxLayoutView {
 
     SetPreferredSize(gfx::Size(464, 72));
     SetBorder(views::CreateRoundedRectBorder(
-        /*thickness=*/1, kCornerRadius, kColorBravePlaylistListBorder));
+        /*thickness=*/1, kCornerRadius, kColorCruxPlaylistListBorder));
     SetInsideBorderInsets(gfx::Insets(8));
     SetBetweenChildSpacing(16);
 
@@ -231,7 +231,7 @@ void ShowPlaylistSettings(content::WebContents* contents) {
   auto* browser_view = FindBrowserViewFromWebContents(contents);
   CHECK(browser_view);
   ShowSingletonTab(browser_view->browser(),
-                   GURL("brave://settings/braveContent#playlist-section"));
+                   GURL("crux://settings/cruxContent#playlist-section"));
 }
 
 void ShowPlaylistAddBubble(content::WebContents* contents) {
@@ -246,7 +246,7 @@ void ShowPlaylistAddBubble(content::WebContents* contents) {
     return;
   }
 
-  static_cast<BraveLocationBarView*>(browser_view->GetLocationBarView())
+  static_cast<CruxLocationBarView*>(browser_view->GetLocationBarView())
       ->ShowPlaylistBubble(PlaylistBubblesController::BubbleType::kAdd);
 }
 
@@ -268,7 +268,7 @@ class PlaylistLabelButton : public views::LabelButton {
   PlaylistLabelButton(views::Button::PressedCallback callback = {},
                       const std::u16string& text = std::u16string())
       : LabelButton(std::move(callback), text) {
-    SetEnabledTextColors(kColorBravePlaylistTextInteractive);
+    SetEnabledTextColors(kColorCruxPlaylistTextInteractive);
     const int size_diff = 13 - label()->font_list().GetFontSize();
     label()->SetFontList(label()->font_list().Derive(
         size_diff, gfx::Font::FontStyle::NORMAL, gfx::Font::Weight::SEMIBOLD));
@@ -347,7 +347,7 @@ PlaylistNewPlaylistDialog::PlaylistNewPlaylistDialog(
 
   auto* name_field_container = AddChildView(
       create_container(this, IDS_PLAYLIST_NEW_PLAYLIST_DIALOG_NAME_TEXTFIELD,
-                       kColorBravePlaylistNewPlaylistDialogNameLabel,
+                       kColorCruxPlaylistNewPlaylistDialogNameLabel,
                        /* container_label_font_size=*/13));
   name_textfield_ = name_field_container->AddChildView(
       std::make_unique<BoundedTextfield>(/* max_length= */ 30u));
@@ -365,7 +365,7 @@ PlaylistNewPlaylistDialog::PlaylistNewPlaylistDialog(
   if (movable_items.size()) {
     auto* items_list_view_container = AddChildView(create_container(
         this, IDS_PLAYLIST_NEW_PLAYLIST_DIALOG_SELECTABLE_ITEMS,
-        kColorBravePlaylistNewPlaylistDialogItemsLabel,
+        kColorCruxPlaylistNewPlaylistDialogItemsLabel,
         /* container_label_font_size=*/14));
 
     auto* scroll_view = items_list_view_container->AddChildView(
@@ -374,7 +374,7 @@ PlaylistNewPlaylistDialog::PlaylistNewPlaylistDialog(
     scroll_view->SetDrawOverflowIndicator(false);
     scroll_view->SetBorder(views::CreateRoundedRectBorder(
         /*thickness=*/1,
-        /*corner_radius=*/4.f, kColorBravePlaylistListBorder));
+        /*corner_radius=*/4.f, kColorCruxPlaylistListBorder));
 
     items_list_view_ =
         scroll_view->SetContents(std::make_unique<SelectableItemsView>(
@@ -554,7 +554,7 @@ void PlaylistMoveDialog::EnterChoosePlaylistMode() {
   auto* description = contents_container_->AddChildView(
       std::make_unique<views::Label>(l10n_util::GetStringUTF16(
           IDS_PLAYLIST_MOVE_MEDIA_DIALOG_DESCRIPTION)));
-  description->SetEnabledColor(kColorBravePlaylistMoveDialogDescription);
+  description->SetEnabledColor(kColorCruxPlaylistMoveDialogDescription);
   description->SetPreferredSize(gfx::Size(kContentsWidth, 17));
   description->SetHorizontalAlignment(gfx::HorizontalAlignment::ALIGN_LEFT);
 
@@ -564,7 +564,7 @@ void PlaylistMoveDialog::EnterChoosePlaylistMode() {
   scroll_view->SetDrawOverflowIndicator(false);
   scroll_view->SetBorder(views::CreateRoundedRectBorder(
       /*thickness=*/1,
-      /*corner_radius=*/4.f, kColorBravePlaylistListBorder));
+      /*corner_radius=*/4.f, kColorCruxPlaylistListBorder));
   list_view_ =
       scroll_view->SetContents(std::make_unique<SelectablePlaylistsView>(
           thumbnail_provider_.get(),
@@ -620,7 +620,7 @@ void PlaylistMoveDialog::EnterCreatePlaylistMode() {
       std::make_unique<views::Label>(l10n_util::GetStringUTF16(
           IDS_PLAYLIST_MOVE_MEDIA_DIALOG_PLAYLIST_NAME)));
   title->SetEnabledColor(
-      kColorBravePlaylistMoveDialogCreatePlaylistAndMoveTitle);
+      kColorCruxPlaylistMoveDialogCreatePlaylistAndMoveTitle);
   title->SetHorizontalAlignment(gfx::HorizontalAlignment::ALIGN_LEFT);
 
   new_playlist_name_textfield_ =

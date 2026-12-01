@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/debounce/core/browser/debounce_component_installer.h"
+#include "crux/components/debounce/core/browser/debounce_component_installer.h"
 
 #include <utility>
 
@@ -13,11 +13,11 @@
 #include "base/logging.h"
 #include "base/task/thread_pool.h"
 #include "base/types/expected.h"
-#include "brave/components/brave_component_updater/browser/dat_file_util.h"
-#include "brave/components/brave_component_updater/browser/local_data_files_service.h"
+#include "crux/components/crux_component_updater/browser/dat_file_util.h"
+#include "crux/components/crux_component_updater/browser/local_data_files_service.h"
 
-using brave_component_updater::LocalDataFilesObserver;
-using brave_component_updater::LocalDataFilesService;
+using crux_component_updater::LocalDataFilesObserver;
+using crux_component_updater::LocalDataFilesService;
 
 namespace debounce {
 
@@ -31,7 +31,7 @@ void DebounceComponentInstaller::LoadDirectlyFromResourcePath() {
   base::FilePath dat_file_path = resource_dir_.AppendASCII(kDebounceConfigFile);
   base::ThreadPool::PostTaskAndReplyWithResult(
       FROM_HERE, {base::MayBlock()},
-      base::BindOnce(&brave_component_updater::GetDATFileAsString,
+      base::BindOnce(&crux_component_updater::GetDATFileAsString,
                      dat_file_path),
       base::BindOnce(&DebounceComponentInstaller::OnDATFileDataReady,
                      weak_factory_.GetWeakPtr()));

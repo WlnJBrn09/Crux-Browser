@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#define BRAVE_SYNCER_PROTO_UTIL_POST_CLIENT_TO_SERVER_MESSAGE \
+#define CRUX_SYNCER_PROTO_UTIL_POST_CLIENT_TO_SERVER_MESSAGE \
   SaveServerErrorMessage(response, cycle->mutable_status_controller());
 
 #include <components/sync/engine/syncer_proto_util.cc>
 
-#undef BRAVE_SYNCER_PROTO_UTIL_POST_CLIENT_TO_SERVER_MESSAGE
+#undef CRUX_SYNCER_PROTO_UTIL_POST_CLIENT_TO_SERVER_MESSAGE
 
 namespace syncer {
 

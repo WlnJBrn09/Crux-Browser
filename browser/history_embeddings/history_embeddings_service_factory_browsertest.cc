@@ -3,11 +3,11 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/history_embeddings/history_embeddings_service_factory.h"
+#include "crux/browser/history_embeddings/history_embeddings_service_factory.h"
 
 #include "base/test/scoped_feature_list.h"
-#include "brave/components/history_embeddings/core/history_embeddings_features.h"
-#include "brave/components/local_ai/core/pref_names.h"
+#include "crux/components/history_embeddings/core/history_embeddings_features.h"
+#include "crux/components/local_ai/core/pref_names.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/test/base/in_process_browser_test.h"
 #include "components/prefs/pref_service.h"
@@ -30,14 +30,14 @@ class HistoryEmbeddingsServiceFactoryBrowserTest : public InProcessBrowserTest {
 IN_PROC_BROWSER_TEST_F(HistoryEmbeddingsServiceFactoryBrowserTest,
                        PRE_ServiceIsBuiltWithSettingOn) {
   browser()->GetProfile()->GetPrefs()->SetBoolean(
-      local_ai::prefs::kBraveHistoryEmbeddingsEnabled, true);
+      local_ai::prefs::kCruxHistoryEmbeddingsEnabled, true);
 }
 
 IN_PROC_BROWSER_TEST_F(HistoryEmbeddingsServiceFactoryBrowserTest,
                        ServiceIsBuiltWithSettingOn) {
   Profile* profile = browser()->GetProfile();
   ASSERT_TRUE(profile->GetPrefs()->GetBoolean(
-      local_ai::prefs::kBraveHistoryEmbeddingsEnabled));
+      local_ai::prefs::kCruxHistoryEmbeddingsEnabled));
 
   EXPECT_TRUE(HistoryEmbeddingsServiceFactory::GetForProfile(profile));
 }

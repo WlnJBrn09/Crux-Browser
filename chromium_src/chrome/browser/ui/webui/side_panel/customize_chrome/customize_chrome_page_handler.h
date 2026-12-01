@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_WEBUI_SIDE_PANEL_CUSTOMIZE_CHROME_CUSTOMIZE_CHROME_PAGE_HANDLER_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_WEBUI_SIDE_PANEL_CUSTOMIZE_CHROME_CUSTOMIZE_CHROME_PAGE_HANDLER_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_WEBUI_SIDE_PANEL_CUSTOMIZE_CHROME_CUSTOMIZE_CHROME_PAGE_HANDLER_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_WEBUI_SIDE_PANEL_CUSTOMIZE_CHROME_CUSTOMIZE_CHROME_PAGE_HANDLER_H_
 
 #include "chrome/browser/ui/webui/side_panel/customize_chrome/customize_chrome.mojom.h"
 
 // Declares our own version of CustomizeChromePageHandler before replacing
 // Chromium's class name in order to avoid name conflicts.
 class CustomizeChromePageHandler;
-using BraveCustomizeChromePageHandler = CustomizeChromePageHandler;
+using CruxCustomizeChromePageHandler = CustomizeChromePageHandler;
 
 namespace side_panel::mojom {
 using CustomizeChromePageHandler_Chromium = CustomizeChromePageHandler;
@@ -25,7 +25,7 @@ using CustomizeChromePageHandler_Chromium = CustomizeChromePageHandler;
 // Add friend declaration
 #define ScrollToSection                   \
   ScrollToSection_Unused() {}             \
-  friend BraveCustomizeChromePageHandler; \
+  friend CruxCustomizeChromePageHandler; \
   void ScrollToSection
 
 #include <chrome/browser/ui/webui/side_panel/customize_chrome/customize_chrome_page_handler.h>  // IWYU pragma: export
@@ -71,4 +71,4 @@ class CustomizeChromePageHandler : public CustomizeChromePageHandler_Chromium {
   base::WeakPtr<CustomizeChromeUI> customize_chrome_ui_;
 };
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_WEBUI_SIDE_PANEL_CUSTOMIZE_CHROME_CUSTOMIZE_CHROME_PAGE_HANDLER_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_WEBUI_SIDE_PANEL_CUSTOMIZE_CHROME_CUSTOMIZE_CHROME_PAGE_HANDLER_H_

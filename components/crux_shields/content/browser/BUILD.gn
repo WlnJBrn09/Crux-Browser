@@ -1,0 +1,59 @@
+# Copyright (c) 2022 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+static_library("browser") {
+  sources = [
+    "ad_block_pref_service.cc",
+    "ad_block_pref_service.h",
+    "ad_block_request_type_util.cc",
+    "ad_block_request_type_util.h",
+    "adblock_stub_response.cc",
+    "adblock_stub_response.h",
+    "blocked_domain_1pes_lifetime.cc",
+    "blocked_domain_1pes_lifetime.h",
+    "crux_shields_util.cc",
+    "crux_shields_util.h",
+    "domain_block_controller_client.cc",
+    "domain_block_controller_client.h",
+    "domain_block_navigation_throttle.cc",
+    "domain_block_navigation_throttle.h",
+    "domain_block_page.cc",
+    "domain_block_page.h",
+    "domain_block_tab_storage.cc",
+    "domain_block_tab_storage.h",
+    "filter_list_service.cc",
+    "filter_list_service.h",
+  ]
+
+  deps = [
+    "//base",
+    "//crux/components/crux_component_updater/browser",
+    "//crux/components/crux_shields/core/browser",
+    "//crux/components/crux_shields/core/common",
+    "//crux/components/crux_shields/core/common:mojom",
+    "//crux/components/crux_shields/core/common/adblock",
+    "//crux/components/constants",
+    "//crux/components/content_settings/core/common",
+    "//crux/components/ephemeral_storage",
+    "//crux/components/https_upgrade_exceptions/browser",
+    "//crux/components/p3a",
+    "//crux/components/p3a_utils",
+    "//crux/components/resources:static_resources_grit",
+    "//components/component_updater",
+    "//components/content_settings/core/browser",
+    "//components/content_settings/core/browser:cookie_settings",
+    "//components/content_settings/core/common",
+    "//components/pref_registry",
+    "//components/prefs",
+    "//components/proxy_config",
+    "//components/security_interstitials/content:security_interstitial_page",
+    "//components/security_interstitials/core",
+    "//components/user_prefs",
+    "//content/public/browser",
+    "//mojo/public/cpp/bindings",
+    "//third_party/blink/public/mojom:mojom_platform_headers",
+    "//url",
+  ]
+}

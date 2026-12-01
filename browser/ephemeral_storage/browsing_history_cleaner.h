@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_EPHEMERAL_STORAGE_BROWSING_HISTORY_CLEANER_H_
-#define BRAVE_BROWSER_EPHEMERAL_STORAGE_BROWSING_HISTORY_CLEANER_H_
+#ifndef CRUX_BROWSER_EPHEMERAL_STORAGE_BROWSING_HISTORY_CLEANER_H_
+#define CRUX_BROWSER_EPHEMERAL_STORAGE_BROWSING_HISTORY_CLEANER_H_
 
 #include <string>
 
@@ -57,4 +57,4 @@ class BrowsingHistoryCleaner : public ProfileBasedBrowsingHistoryDriver {
 
 }  // namespace ephemeral_storage
 
-#endif  // BRAVE_BROWSER_EPHEMERAL_STORAGE_BROWSING_HISTORY_CLEANER_H_
+#endif  // CRUX_BROWSER_EPHEMERAL_STORAGE_BROWSING_HISTORY_CLEANER_H_

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/playlist/content/browser/playlist_media_handler.h"
+#include "crux/components/playlist/content/browser/playlist_media_handler.h"
 
 #include <type_traits>
 #include <utility>
@@ -11,8 +11,8 @@
 #include "base/run_loop.h"
 #include "base/test/mock_callback.h"
 #include "base/values.h"
-#include "brave/components/playlist/core/common/mojom/playlist.mojom.h"
-#include "brave/components/playlist/core/common/playlist_render_frame_observer_helper.h"
+#include "crux/components/playlist/core/common/mojom/playlist.mojom.h"
+#include "crux/components/playlist/core/common/playlist_render_frame_observer_helper.h"
 #include "content/public/test/test_renderer_host.h"
 #include "mojo/public/cpp/bindings/associated_remote.h"
 #include "testing/gmock/include/gmock/gmock.h"

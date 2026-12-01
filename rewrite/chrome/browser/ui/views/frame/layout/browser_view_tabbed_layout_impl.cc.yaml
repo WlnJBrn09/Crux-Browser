@@ -5,16 +5,16 @@
 
 substitutions:
   - description: |-
-      Skip the leading-exclusion reservation when Brave vertical tabs are on.
+      Skip the leading-exclusion reservation when Crux vertical tabs are on.
 
-      With Brave vertical tabs, the leading exclusion is owned by the
+      With Crux vertical tabs, the leading exclusion is owned by the
       vertical tab strip itself rather than by the horizontal layout, so
       the top container should not also reserve space for it.
     regex:
       re_pattern: '(bool needs_exclusion =)\ true;'
       replace: '\1 !delegate().ShouldShowVerticalTabs();'
 
-  - description: Get CollapsedWidth dynamically based on Brave vertical tabs
+  - description: Get CollapsedWidth dynamically based on Crux vertical tabs
     regex:
       pattern: 'tabs::kVerticalTabStripCollapsedWidth'
       replace: 'views().vertical_tab_strip_region_view->GetCollapsedWidth()'

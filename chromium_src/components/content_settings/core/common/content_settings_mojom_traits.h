@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_COMMON_CONTENT_SETTINGS_MOJOM_TRAITS_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_COMMON_CONTENT_SETTINGS_MOJOM_TRAITS_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_COMMON_CONTENT_SETTINGS_MOJOM_TRAITS_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_COMMON_CONTENT_SETTINGS_MOJOM_TRAITS_H_
 
 #include "components/content_settings/core/common/content_settings.h"
 #include "components/content_settings/core/common/content_settings.mojom.h"
@@ -32,9 +32,9 @@ struct StructTraits<
       const RendererContentSettingRules& r) {
     return r.fingerprinting_rules;
   }
-  static const std::vector<ContentSettingPatternSource>& brave_shields_rules(
+  static const std::vector<ContentSettingPatternSource>& crux_shields_rules(
       const RendererContentSettingRules& r) {
-    return r.brave_shields_rules;
+    return r.crux_shields_rules;
   }
   static const std::vector<ContentSettingPatternSource>&
   cosmetic_filtering_rules(const RendererContentSettingRules& r) {
@@ -53,4 +53,4 @@ struct StructTraits<
 
 }  // namespace mojo
 
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_COMMON_CONTENT_SETTINGS_MOJOM_TRAITS_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_COMMON_CONTENT_SETTINGS_MOJOM_TRAITS_H_

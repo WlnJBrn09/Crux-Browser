@@ -11,11 +11,11 @@ import platform
 import stat
 import sys
 
-# Add script directory to path for brave_chromium_utils import
+# Add script directory to path for crux_chromium_utils import
 _SCRIPT_DIR = os.path.join(os.path.dirname(__file__), '..', '..', 'script')
 sys.path.insert(0, os.path.abspath(_SCRIPT_DIR))
 
-import brave_chromium_utils
+import crux_chromium_utils
 import deps
 
 # Configuration
@@ -46,8 +46,8 @@ BINARY_CHECKSUMS = {
     ),
 }
 
-# Download directory (relative to brave core)
-INSTALL_DIR = brave_chromium_utils.wspath('//brave/third_party/opengrep/bin')
+# Download directory (relative to crux core)
+INSTALL_DIR = crux_chromium_utils.wspath('//crux/third_party/opengrep/bin')
 
 
 def GetPlatformDistName():

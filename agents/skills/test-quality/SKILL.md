@@ -1,7 +1,7 @@
 ---
 name: test-quality
 description:
-  'Audit Brave tests two ways: for ones that would still pass if the code they
+  'Audit Crux tests two ways: for ones that would still pass if the code they
   test broke (effectiveness), and for ones that break the documented test best
   practices (best-practices). Independently verifies every finding and drafts
   one GitHub issue per test file (plus production-bug issues found along the
@@ -41,13 +41,13 @@ lane has its own work dir and runs the same phases.
 - `$2` — optional lane: `effectiveness`, `best-practices` or `all` (default). If
   `$2` is anything else, it is the first path and the lane is `all`.
 - `[path ...]` — optional path prefixes to limit the sweep, e.g.
-  `components/brave_wallet browser/brave_wallet`.
+  `components/crux_wallet browser/crux_wallet`.
 
 `/test-quality unittest` runs both lanes;
-`/test-quality unittest best-practices components/brave_wallet` runs just the
+`/test-quality unittest best-practices components/crux_wallet` runs just the
 rules lane on one component.
 
-`TQ=agents/skills/test-quality/tq.py` below; run it from `src/brave`.
+`TQ=agents/skills/test-quality/tq.py` below; run it from `src/crux`.
 
 ---
 
@@ -113,22 +113,22 @@ finishes.
 
 Agent prompt, `effectiveness` lane:
 
-> You are auditing shard NN of Brave's <type name> for weak tests: for each
+> You are auditing shard NN of Crux's <type name> for weak tests: for each
 > test, "if the base functionality this test covers broke, would the test fail?"
 > Read-only audit — don't modify repo files, build, run tests, or post anywhere.
 > Read DIR/AUDIT_BRIEF.md first and follow it exactly. NN = <NN>: file list
 > DIR/audit/shards/shard-NN.txt, results file DIR/audit/results/shard-NN.jsonl.
-> cwd is the brave-core repo root. Review every file in your list, reading the
+> cwd is the crux-core repo root. Review every file in your list, reading the
 > production code under test, not just the test.
 
 Agent prompt, `best-practices` lane:
 
-> You are auditing shard NN of Brave's <type name> against the project's test
+> You are auditing shard NN of Crux's <type name> against the project's test
 > best practices: for each test file, does it break any rule in
 > DIR/PRACTICES.md? Read-only audit — don't modify repo files, build, run tests,
 > or post anywhere. Read DIR/AUDIT_BRIEF.md first and follow it exactly. NN =
 > <NN>: file list DIR/audit/shards/shard-NN.txt, results file
-> DIR/audit/results/shard-NN.jsonl. cwd is the brave-core repo root. Review
+> DIR/audit/results/shard-NN.jsonl. cwd is the crux-core repo root. Review
 > every file in your list, including its fixtures and helpers.
 
 Check progress from the results files, not the agents' summaries:
@@ -155,23 +155,23 @@ its first-pass confidence; in the reference run the `effectiveness` audit's
 
 Agent prompt, `effectiveness` lane:
 
-> You are independently verifying "weak test" findings in Brave's <type name>
+> You are independently verifying "weak test" findings in Crux's <type name>
 > before they become public GitHub issues (shard NN). For each finding decide
 > CONFIRMED, NARROWED, REFUTED or UNCERTAIN. Assume the audit made mistakes.
 > Read-only: don't modify repo files, build, run tests, or post anywhere. Read
 > DIR/VERIFY_BRIEF.md first and follow it exactly. NN = <NN>: work file
 > DIR/verify/work/shard-NN.json, results file DIR/verify/results/shard-NN.jsonl.
-> cwd is the brave-core repo root. Verify every finding id in the work file.
+> cwd is the crux-core repo root. Verify every finding id in the work file.
 
 Agent prompt, `best-practices` lane:
 
 > You are independently verifying "breaks a test best practice" findings in
-> Brave's <type name> before they become public GitHub issues (shard NN). For
+> Crux's <type name> before they become public GitHub issues (shard NN). For
 > each finding decide CONFIRMED, NARROWED, REFUTED or UNCERTAIN. Assume the
 > audit made mistakes. Read-only: don't modify repo files, build, run tests, or
 > post anywhere. Read DIR/VERIFY_BRIEF.md first and follow it exactly. NN =
 > <NN>: work file DIR/verify/work/shard-NN.json, results file
-> DIR/verify/results/shard-NN.jsonl. cwd is the brave-core repo root. Verify
+> DIR/verify/results/shard-NN.jsonl. cwd is the crux-core repo root. Verify
 > every finding id in the work file.
 
 In the `effectiveness` reference run ~17% of findings were refuted here, mostly
@@ -192,7 +192,7 @@ python3 $TQ bug-work <out>
 ```
 
 > Verify the suspected production bugs listed in DIR/bugs/candidates.json. Read
-> DIR/BUG_BRIEF.md first and follow it exactly. cwd is the brave-core repo root.
+> DIR/BUG_BRIEF.md first and follow it exactly. cwd is the crux-core repo root.
 
 Read the code yourself for every `high`-severity `REAL` bug before it goes in a
 report.
@@ -215,14 +215,14 @@ issues by top severity, the most serious findings, and the production bugs.
 Include the finding count by severity so they can choose a cutoff, and for the
 `best-practices` lane by rule. Production bugs from the two lanes can describe
 the same defect in different words, so skim both lists for duplicates. Issue
-bodies pin line links to the current brave-core commit.
+bodies pin line links to the current crux-core commit.
 
 ---
 
 ## Phase 5: Post (only with explicit approval)
 
 Never post without the user's explicit go-ahead for this run. Issues go to
-`brave/brave-browser` (brave-core has issues disabled).
+`brave/brave-browser` (crux-core has issues disabled).
 
 1. Labels: test issues get `tests`, `tests/test-quality`, `QA/No`,
    `release-notes/exclude`, then for `effectiveness` `tests/false-positive` /

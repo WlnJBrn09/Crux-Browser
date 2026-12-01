@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/speech/on_device_speech_model_permission_request.h"
+#include "crux/browser/speech/on_device_speech_model_permission_request.h"
 
 #include <memory>
 #include <variant>
 
 #include "base/test/test_future.h"
-#include "brave/components/local_ai/core/pref_names.h"
+#include "crux/components/local_ai/core/pref_names.h"
 #include "components/prefs/testing_pref_service.h"
 #include "testing/gtest/include/gtest/gtest.h"
 #include "url/gurl.h"

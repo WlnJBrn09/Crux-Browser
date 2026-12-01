@@ -31,8 +31,8 @@ mangle((root) => {
     'beforeend',
     `<div slot="sub-label"
         ?hidden="\${!loadTimeData.getBoolean('isExtensionMalwareBlocklistEnabled')}">
-      $i18n{braveSafeBrowsingExtensionMalwareBlocklistDesc}
-      <a href="$i18n{braveSafeBrowsingLearnMoreURL}" target="_blank">$i18n{learnMore}</a>
+      $i18n{cruxSafeBrowsingExtensionMalwareBlocklistDesc}
+      <a href="$i18n{cruxSafeBrowsingLearnMoreURL}" target="_blank">$i18n{learnMore}</a>
     </div>`,
   )
 })
@@ -42,7 +42,7 @@ mangleAll(
   (t) => t.text.includes('id="safeBrowsingReportingToggle"'),
 )
 
-// Brave's HTTPS upgrade setting supersedes the HTTPS-only mode toggle.
+// Crux's HTTPS upgrade setting supersedes the HTTPS-only mode toggle.
 mangleAll(
   (root) => {
     const toggle = root.querySelector('#httpsOnlyModeToggle')

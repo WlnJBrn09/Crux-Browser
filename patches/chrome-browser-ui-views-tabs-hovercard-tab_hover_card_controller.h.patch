@@ -1,13 +1,13 @@
 diff --git a/chrome/browser/ui/views/tabs/hovercard/tab_hover_card_controller.h b/chrome/browser/ui/views/tabs/hovercard/tab_hover_card_controller.h
-index da8ead1e7cf6e71e5460c4a194df4e91d97e8c9c..5810bb96071218eaebca0b4bdaeae12b6b88498d 100644
+index da8ead1e7cf6e71e5460c4a194df4e91d97e8c9c..096619af758f53229791ca4bef06c221d1d7d1e7 100644
 --- a/chrome/browser/ui/views/tabs/hovercard/tab_hover_card_controller.h
 +++ b/chrome/browser/ui/views/tabs/hovercard/tab_hover_card_controller.h
 @@ -80,6 +80,8 @@ class TabHoverCardController : public views::ViewObserver,
    TabHoverCardController();  // For testing only
  
   private:
-+  friend class BraveTabHoverCardController;
-+  friend class BraveTabHoverTest;
++  friend class CruxTabHoverCardController;
++  friend class CruxTabHoverTest;
    FRIEND_TEST_ALL_PREFIXES(TabHoverCardControllerTest, ShowWrongTabDoesntCrash);
    FRIEND_TEST_ALL_PREFIXES(TabHoverCardControllerTest,
                             SetPreviewWithNoHoverCardDoesntCrash);

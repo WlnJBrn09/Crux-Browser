@@ -3,9 +3,9 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-// Provides the Brave managed pref names referenced by entries that plaster
+// Provides the Crux managed pref names referenced by entries that plaster
 // inserts into the managed content-settings arrays below.
-#include "brave/components/constants/pref_names.h"
+#include "crux/components/constants/pref_names.h"
 #include "components/content_settings/core/common/pref_names.h"
 
 #include <components/content_settings/core/browser/content_settings_policy_provider.cc>

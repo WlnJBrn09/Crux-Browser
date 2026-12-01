@@ -3,9 +3,9 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/net/dns/onion_hostname_resolution.h"
+#include "crux/net/dns/onion_hostname_resolution.h"
 
-#include "brave/components/tor/buildflags/buildflags.h"
+#include "crux/components/tor/buildflags/buildflags.h"
 #include "net/base/url_util.h"
 #include "net/dns/resolve_context.h"
 #include "net/url_request/url_request_context.h"

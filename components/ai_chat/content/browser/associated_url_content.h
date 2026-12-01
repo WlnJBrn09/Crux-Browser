@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CONTENT_BROWSER_ASSOCIATED_URL_CONTENT_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CONTENT_BROWSER_ASSOCIATED_URL_CONTENT_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CONTENT_BROWSER_ASSOCIATED_URL_CONTENT_H_
+#define CRUX_COMPONENTS_AI_CHAT_CONTENT_BROWSER_ASSOCIATED_URL_CONTENT_H_
 
 #include <memory>
 #include <string>
@@ -12,7 +12,7 @@
 #include "base/memory/weak_ptr.h"
 #include "base/one_shot_event.h"
 #include "base/timer/timer.h"
-#include "brave/components/ai_chat/core/browser/associated_content_delegate.h"
+#include "crux/components/ai_chat/core/browser/associated_content_delegate.h"
 #include "content/public/browser/web_contents_observer.h"
 #include "url/gurl.h"
 
@@ -76,4 +76,4 @@ class AssociatedURLContent : public AssociatedContentDelegate,
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CONTENT_BROWSER_ASSOCIATED_URL_CONTENT_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CONTENT_BROWSER_ASSOCIATED_URL_CONTENT_H_

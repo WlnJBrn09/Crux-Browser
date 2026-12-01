@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ntp_background_images/browser/view_counter_service.h"
+#include "crux/components/ntp_background_images/browser/view_counter_service.h"
 
 #include <memory>
 #include <optional>
@@ -19,21 +19,21 @@
 #include "base/test/task_environment.h"
 #include "base/test/test_future.h"
 #include "base/test/values_test_util.h"
-#include "brave/components/brave_ads/core/browser/service/test/ads_service_mock.h"
-#include "brave/components/brave_ads/core/public/prefs/pref_names.h"
-#include "brave/components/brave_ads/core/public/prefs/pref_registry.h"
-#include "brave/components/brave_rewards/core/pref_names.h"
-#include "brave/components/brave_rewards/core/pref_registry.h"
-#include "brave/components/ntp_background_images/browser/features.h"
-#include "brave/components/ntp_background_images/browser/ntp_background_images_data.h"
-#include "brave/components/ntp_background_images/browser/ntp_background_images_service.h"
-#include "brave/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/ntp_sponsored_content_data.h"
-#include "brave/components/ntp_background_images/browser/test/fake_ntp_background_images_service.h"
-#include "brave/components/ntp_background_images/browser/url_constants.h"
-#include "brave/components/ntp_background_images/browser/view_counter_model.h"
-#include "brave/components/ntp_background_images/buildflags/buildflags.h"
-#include "brave/components/ntp_background_images/common/pref_names.h"
-#include "brave/components/ntp_background_images/common/view_counter_pref_registry.h"
+#include "crux/components/crux_ads/core/browser/service/test/ads_service_mock.h"
+#include "crux/components/crux_ads/core/public/prefs/pref_names.h"
+#include "crux/components/crux_ads/core/public/prefs/pref_registry.h"
+#include "crux/components/crux_rewards/core/pref_names.h"
+#include "crux/components/crux_rewards/core/pref_registry.h"
+#include "crux/components/ntp_background_images/browser/features.h"
+#include "crux/components/ntp_background_images/browser/ntp_background_images_data.h"
+#include "crux/components/ntp_background_images/browser/ntp_background_images_service.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/ntp_sponsored_content_data.h"
+#include "crux/components/ntp_background_images/browser/test/fake_ntp_background_images_service.h"
+#include "crux/components/ntp_background_images/browser/url_constants.h"
+#include "crux/components/ntp_background_images/browser/view_counter_model.h"
+#include "crux/components/ntp_background_images/buildflags/buildflags.h"
+#include "crux/components/ntp_background_images/common/pref_names.h"
+#include "crux/components/ntp_background_images/common/view_counter_pref_registry.h"
 #include "build/build_config.h"
 #include "components/content_settings/core/browser/host_content_settings_map.h"
 #include "components/content_settings/core/common/content_settings_types.h"
@@ -42,9 +42,9 @@
 #include "testing/gtest/include/gtest/gtest.h"
 
 #if BUILDFLAG(ENABLE_CUSTOM_BACKGROUND)
-#include "brave/components/ntp_background_images/browser/brave_ntp_custom_background_service.h"
-#include "brave/components/ntp_background_images/browser/wallpapers/ntp_custom_background_delegate.h"
-#include "brave/components/ntp_background_images/browser/wallpapers/test/fake_ntp_custom_background_delegate.h"
+#include "crux/components/ntp_background_images/browser/crux_ntp_custom_background_service.h"
+#include "crux/components/ntp_background_images/browser/wallpapers/ntp_custom_background_delegate.h"
+#include "crux/components/ntp_background_images/browser/wallpapers/test/fake_ntp_custom_background_delegate.h"
 #endif  // BUILDFLAG(ENABLE_CUSTOM_BACKGROUND)
 
 namespace ntp_background_images {
@@ -126,9 +126,9 @@ constexpr char kSponsoredRichMediaCampaignsJson[] = R"(
       ]
     })";
 
-brave_ads::mojom::NewTabPageAdInfoPtr BuildNewTabPageAd() {
-  brave_ads::mojom::NewTabPageAdInfoPtr mojom_ad =
-      brave_ads::mojom::NewTabPageAdInfo::New();
+crux_ads::mojom::NewTabPageAdInfoPtr BuildNewTabPageAd() {
+  crux_ads::mojom::NewTabPageAdInfoPtr mojom_ad =
+      crux_ads::mojom::NewTabPageAdInfo::New();
   mojom_ad->placement_id = kPlacementId;
   mojom_ad->creative_instance_id = kCreativeInstanceId;
   mojom_ad->creative_set_id = kCreativeSetId;
@@ -154,8 +154,8 @@ class ViewCounterServiceTest : public testing::Test {
   ~ViewCounterServiceTest() override = default;
 
   void SetUp() override {
-    brave_rewards::RegisterProfilePrefs(prefs_.registry());
-    brave_ads::RegisterProfilePrefs(prefs_.registry());
+    crux_rewards::RegisterProfilePrefs(prefs_.registry());
+    crux_ads::RegisterProfilePrefs(prefs_.registry());
     RegisterProfilePrefs(prefs_.registry());
     HostContentSettingsMap::RegisterProfilePrefs(prefs_.registry());
 
@@ -175,7 +175,7 @@ class ViewCounterServiceTest : public testing::Test {
         std::make_unique<test::FakeNTPCustomBackgroundDelegate>();
     custom_background_delegate_ = custom_background_delegate.get();
     custom_background_service_ =
-        std::make_unique<BraveNTPCustomBackgroundService>(
+        std::make_unique<CruxNTPCustomBackgroundService>(
             std::move(custom_background_delegate));
 #endif  // BUILDFLAG(ENABLE_CUSTOM_BACKGROUND)
 
@@ -198,7 +198,7 @@ class ViewCounterServiceTest : public testing::Test {
   void SimulateShutdown() { view_counter_service_->Shutdown(); }
 
   void CreateViewCounterService() {
-    BraveNTPCustomBackgroundService* custom_background_service = nullptr;
+    CruxNTPCustomBackgroundService* custom_background_service = nullptr;
 #if BUILDFLAG(ENABLE_CUSTOM_BACKGROUND)
     custom_background_service = custom_background_service_.get();
 #endif
@@ -209,7 +209,7 @@ class ViewCounterServiceTest : public testing::Test {
   }
 
   void SetNewTabTakeoverVisibility(bool should_show) {
-    prefs_.SetBoolean(brave_ads::prefs::kSponsoredEnabled, should_show);
+    prefs_.SetBoolean(crux_ads::prefs::kSponsoredEnabled, should_show);
   }
 
   void InstallNewTabTakeover(WallpaperType wallpaper_type) {
@@ -254,7 +254,7 @@ class ViewCounterServiceTest : public testing::Test {
   void InstallBackgroundImagesData() {
     auto images_data = std::make_unique<NTPBackgroundImagesData>();
     images_data->backgrounds = {
-        {base::FilePath(FILE_PATH_LITERAL("wallpaper1.jpg")), "Brave",
+        {base::FilePath(FILE_PATH_LITERAL("wallpaper1.jpg")), "Crux",
          "https://brave.com/"}};
 
     background_images_service_->background_images_data_ =
@@ -315,11 +315,11 @@ class ViewCounterServiceTest : public testing::Test {
   void VerifyDoNotGetNewTabTakeoverWallpaperExpectation() {
     EXPECT_EQ(base::test::ParseJsonDict(R"JSON(
       {
-        "author": "Brave",
+        "author": "Crux",
         "isBackground": true,
         "link": "https://brave.com/",
         "random": true,
-        "type": "brave",
+        "type": "crux",
         "wallpaperImagePath": "wallpaper1.jpg",
         "wallpaperImageUrl": "chrome://background-wallpaper/wallpaper1.jpg"
       })JSON"),
@@ -338,12 +338,12 @@ class ViewCounterServiceTest : public testing::Test {
   std::unique_ptr<FakeNTPBackgroundImagesService> background_images_service_;
 
 #if BUILDFLAG(ENABLE_CUSTOM_BACKGROUND)
-  std::unique_ptr<BraveNTPCustomBackgroundService> custom_background_service_;
+  std::unique_ptr<CruxNTPCustomBackgroundService> custom_background_service_;
   raw_ptr<test::FakeNTPCustomBackgroundDelegate>
       custom_background_delegate_ = nullptr;
 #endif  // BUILDFLAG(ENABLE_CUSTOM_BACKGROUND)
 
-  brave_ads::AdsServiceMock ads_service_mock_;
+  crux_ads::AdsServiceMock ads_service_mock_;
 
   std::unique_ptr<ViewCounterService> view_counter_service_;
   base::HistogramTester histogram_tester_;
@@ -447,11 +447,11 @@ TEST_F(ViewCounterServiceTest, GetCurrentWallpaper) {
 
   EXPECT_EQ(base::test::ParseJsonDict(R"JSON(
       {
-        "author": "Brave",
+        "author": "Crux",
         "isBackground": true,
         "link": "https://brave.com/",
         "random": true,
-        "type": "brave",
+        "type": "crux",
         "wallpaperImagePath": "wallpaper1.jpg",
         "wallpaperImageUrl": "chrome://background-wallpaper/wallpaper1.jpg"
       })JSON"),
@@ -473,11 +473,11 @@ TEST_F(ViewCounterServiceTest, GetCurrentWallpaper) {
       ->set_is_custom_image_background_enabled(false);
   EXPECT_EQ(base::test::ParseJsonDict(R"JSON(
       {
-        "author": "Brave",
+        "author": "Crux",
         "isBackground": true,
         "link": "https://brave.com/",
         "random": true,
-        "type": "brave",
+        "type": "crux",
         "wallpaperImagePath": "wallpaper1.jpg",
         "wallpaperImageUrl": "chrome://background-wallpaper/wallpaper1.jpg"
       })JSON"),
@@ -500,7 +500,7 @@ TEST_F(ViewCounterServiceTest, GetCurrentWallpaper) {
 TEST_F(
     ViewCounterServiceTest,
     AllowNewTabTakeoverWithRichMediaIfJavaScriptContentSettingIsSetToAllowed) {
-  prefs_.SetBoolean(brave_rewards::prefs::kEnabled, false);
+  prefs_.SetBoolean(crux_rewards::prefs::kEnabled, false);
 
   host_content_settings_map_->SetDefaultContentSetting(
       ContentSettingsType::JAVASCRIPT, CONTENT_SETTING_ALLOW);
@@ -509,7 +509,7 @@ TEST_F(
       kSponsoredRichMediaCampaignsJson);
   ASSERT_TRUE(view_counter_service_->CanShowNewTabTakeover());
 
-  brave_ads::mojom::NewTabPageAdInfoPtr ad = BuildNewTabPageAd();
+  crux_ads::mojom::NewTabPageAdInfoPtr ad = BuildNewTabPageAd();
   EXPECT_CALL(ads_service_mock_, MaybeServeNewTabPageAd)
       .WillOnce(base::test::RunOnceCallback<0>(std::move(ad)));
   EXPECT_TRUE(GetNewTabTakeoverWallpaper());
@@ -518,7 +518,7 @@ TEST_F(
 TEST_F(
     ViewCounterServiceTest,
     BlockNewTabTakeoverWithRichMediaIfJavaScriptContentSettingIsSetToBlocked) {
-  prefs_.SetBoolean(brave_rewards::prefs::kEnabled, false);
+  prefs_.SetBoolean(crux_rewards::prefs::kEnabled, false);
 
   host_content_settings_map_->SetDefaultContentSetting(
       ContentSettingsType::JAVASCRIPT, CONTENT_SETTING_BLOCK);
@@ -533,7 +533,7 @@ TEST_F(
 
 TEST_F(ViewCounterServiceTest,
        AllowNewTabTakeoverWithImageIfJavaScriptContentSettingIsSetToAllowed) {
-  prefs_.SetBoolean(brave_rewards::prefs::kEnabled, false);
+  prefs_.SetBoolean(crux_rewards::prefs::kEnabled, false);
 
   host_content_settings_map_->SetDefaultContentSetting(
       ContentSettingsType::JAVASCRIPT, CONTENT_SETTING_ALLOW);
@@ -542,7 +542,7 @@ TEST_F(ViewCounterServiceTest,
       kSponsoredImageCampaignsJson);
   ASSERT_TRUE(view_counter_service_->CanShowNewTabTakeover());
 
-  brave_ads::mojom::NewTabPageAdInfoPtr ad = BuildNewTabPageAd();
+  crux_ads::mojom::NewTabPageAdInfoPtr ad = BuildNewTabPageAd();
   EXPECT_CALL(ads_service_mock_, MaybeServeNewTabPageAd)
       .WillOnce(base::test::RunOnceCallback<0>(std::move(ad)));
   EXPECT_TRUE(GetNewTabTakeoverWallpaper());
@@ -550,7 +550,7 @@ TEST_F(ViewCounterServiceTest,
 
 TEST_F(ViewCounterServiceTest,
        AllowNewTabTakeoverWithImageIfJavaScriptContentSettingIsSetToBlocked) {
-  prefs_.SetBoolean(brave_rewards::prefs::kEnabled, false);
+  prefs_.SetBoolean(crux_rewards::prefs::kEnabled, false);
 
   host_content_settings_map_->SetDefaultContentSetting(
       ContentSettingsType::JAVASCRIPT, CONTENT_SETTING_BLOCK);
@@ -559,7 +559,7 @@ TEST_F(ViewCounterServiceTest,
       kSponsoredImageCampaignsJson);
   ASSERT_TRUE(view_counter_service_->CanShowNewTabTakeover());
 
-  brave_ads::mojom::NewTabPageAdInfoPtr ad = BuildNewTabPageAd();
+  crux_ads::mojom::NewTabPageAdInfoPtr ad = BuildNewTabPageAd();
   EXPECT_CALL(ads_service_mock_, MaybeServeNewTabPageAd)
       .WillOnce(base::test::RunOnceCallback<0>(std::move(ad)));
   EXPECT_TRUE(GetNewTabTakeoverWallpaper());
@@ -567,11 +567,11 @@ TEST_F(ViewCounterServiceTest,
 
 TEST_F(ViewCounterServiceTest,
        DoNotGetNewTabTakeoverWallpaperForMissingCreativeInstanceId) {
-  prefs_.SetBoolean(brave_rewards::prefs::kEnabled, true);
+  prefs_.SetBoolean(crux_rewards::prefs::kEnabled, true);
 
   EnableSponsoredAndBackgroundImages();
 
-  brave_ads::mojom::NewTabPageAdInfoPtr ad = BuildNewTabPageAd();
+  crux_ads::mojom::NewTabPageAdInfoPtr ad = BuildNewTabPageAd();
   ad->creative_instance_id = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx";
 
   EXPECT_CALL(ads_service_mock_, MaybeServeNewTabPageAd)

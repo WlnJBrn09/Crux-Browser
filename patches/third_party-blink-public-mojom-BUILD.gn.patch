@@ -1,12 +1,12 @@
 diff --git a/third_party/blink/public/mojom/BUILD.gn b/third_party/blink/public/mojom/BUILD.gn
-index 08a4ca9e430569eb39ab7e9202a64f620d57678f..162282ae42daff165dfefa95d73dbcabff09b0c6 100644
+index 08a4ca9e430569eb39ab7e9202a64f620d57678f..70beec46c85da8a1b1793175e4130e15a989a7d6 100644
 --- a/third_party/blink/public/mojom/BUILD.gn
 +++ b/third_party/blink/public/mojom/BUILD.gn
 @@ -2,6 +2,7 @@
  # Use of this source code is governed by a BSD-style license that can be
  # found in the LICENSE file.
  
-+import("//brave/third_party/blink/public/mojom/sources.gni")
++import("//crux/third_party/blink/public/mojom/sources.gni")
  import("//build/config/features.gni")
  import("//build/config/ui.gni")
  import("//mojo/public/tools/bindings/mojom.gni")
@@ -14,7 +14,7 @@ index 08a4ca9e430569eb39ab7e9202a64f620d57678f..162282ae42daff165dfefa95d73dbcab
      "//url/mojom:url_mojom_origin",
      "//url/mojom:url_mojom_scheme_host_port",
    ]
-+  public_deps += brave_third_party_blink_public_mojom_platform_public_deps
++  public_deps += crux_third_party_blink_public_mojom_platform_public_deps
  
    if (!is_android) {
      sources += [

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/playlist/playlist_service_factory.h"
+#include "crux/browser/playlist/playlist_service_factory.h"
 
 #include <algorithm>
 #include <memory>
@@ -19,15 +19,15 @@
 #include "base/memory/scoped_refptr.h"
 #include "base/no_destructor.h"
 #include "base/task/thread_pool.h"
-#include "brave/browser/brave_stats/first_run_util.h"
-#include "brave/components/playlist/content/browser/media_detector_component_manager.h"
-#include "brave/components/playlist/content/browser/playlist_constants.h"
-#include "brave/components/playlist/content/browser/playlist_p3a.h"
-#include "brave/components/playlist/content/browser/playlist_service.h"
-#include "brave/components/playlist/content/browser/type_converter.h"
-#include "brave/components/playlist/core/common/buildflags/buildflags.h"
-#include "brave/components/playlist/core/common/features.h"
-#include "brave/components/playlist/core/common/pref_names.h"
+#include "crux/browser/crux_stats/first_run_util.h"
+#include "crux/components/playlist/content/browser/media_detector_component_manager.h"
+#include "crux/components/playlist/content/browser/playlist_constants.h"
+#include "crux/components/playlist/content/browser/playlist_p3a.h"
+#include "crux/components/playlist/content/browser/playlist_service.h"
+#include "crux/components/playlist/content/browser/type_converter.h"
+#include "crux/components/playlist/core/common/buildflags/buildflags.h"
+#include "crux/components/playlist/core/common/features.h"
+#include "crux/components/playlist/core/common/pref_names.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile.h"
 #include "components/keyed_service/content/browser_context_dependency_manager.h"
@@ -43,8 +43,8 @@
 #include "chrome/browser/ui/android/tab_model/tab_model.h"
 #include "chrome/browser/ui/android/tab_model/tab_model_list.h"
 #else
-#include "brave/browser/ui/sidebar/sidebar_service_factory.h"
-#include "brave/components/sidebar/browser/sidebar_service.h"
+#include "crux/browser/ui/sidebar/sidebar_service_factory.h"
+#include "crux/components/sidebar/browser/sidebar_service.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/browser_window/public/global_browser_collection.h"
 #include "chrome/browser/ui/browser_window/public/profile_browser_collection.h"
@@ -53,7 +53,7 @@
 #endif
 
 #if BUILDFLAG(ENABLE_PLAYLIST_WEBUI)
-#include "brave/browser/playlist/playlist_data_source.h"
+#include "crux/browser/playlist/playlist_data_source.h"
 #endif
 
 namespace playlist {
@@ -289,7 +289,7 @@ PlaylistServiceFactory::BuildServiceInstanceForBrowserContext(
   auto service = std::make_unique<PlaylistService>(
       context, local_state, media_detector_component_manager_.get(),
       std::make_unique<PlaylistServiceDelegateImpl>(profile),
-      brave_stats::GetFirstRunTime(local_state));
+      crux_stats::GetFirstRunTime(local_state));
 
 #if BUILDFLAG(ENABLE_PLAYLIST_WEBUI)
   content::URLDataSource::Add(

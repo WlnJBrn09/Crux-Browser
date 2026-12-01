@@ -37,7 +37,7 @@
 <translation id="2327492829706409234">Povoliť aplikáciu</translation>
 <translation id="2350172092385603347">Lokalizácia sa použila, parameter default_locale však nebol v manifeste určený.</translation>
 <translation id="2576842806987913196">Súbor CRX s týmto názvom už existuje.</translation>
-<translation id="8808478386290700967">Brave Web Store</translation>
+<translation id="8808478386290700967">Crux Web Store</translation>
 <translation id="2678063897982469759">Znova povoliť</translation>
 <translation id="2743583586211388067">Prístup k tomuto rozšíreniu je blokovaný na základe pravidiel vašej organizácie týkajúcich sa rizík rozšírení.</translation>
 <translation id="2766161002040448006">Opýtať sa rodiča</translation>
@@ -51,7 +51,7 @@
 <translation id="3144135466825225871">Súbor crx sa nepodarilo nahradiť. Skontrolujte, či je súbor používaný.</translation>
 <translation id="3163201441334626963">Neznámy produkt <ph name="PRODUCT_ID"/> od dodávateľa <ph name="VENDOR_ID"/></translation>
 <translation id="3174723475300476613">Prístup k tomuto rozšíreniu blokuje vaša organizácia.</translation>
-<translation id="3242289508736283383">Aplikácia s atribútom manifestu „kiosk_only“ musí byť nainštalovaná v režime verejného terminálu systému Brave OS</translation>
+<translation id="3242289508736283383">Aplikácia s atribútom manifestu „kiosk_only“ musí byť nainštalovaná v režime verejného terminálu systému Crux OS</translation>
 <translation id="3364986687961713424">Od správcu: <ph name="ADMIN_MESSAGE"/></translation>
 <translation id="3393440416772303020"><ph name="PRODUCT_NAME"/> (sériové číslo: <ph name="SERIAL_NUMBER"/>)</translation>
 <translation id="3466070586188012397"><ph name="PRODUCT_NAME"/> od dodávateľa <ph name="VENDOR_ID"/> (sériové číslo: <ph name="SERIAL_NUMBER"/>)</translation>

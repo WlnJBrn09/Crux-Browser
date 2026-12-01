@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/misc_metrics/page_metrics.h"
+#include "crux/components/misc_metrics/page_metrics.h"
 
 #include <array>
 #include <string_view>
@@ -13,12 +13,12 @@
 #include "base/logging.h"
 #include "base/metrics/histogram_macros.h"
 #include "base/time/time.h"
-#include "brave/components/brave_rewards/core/pref_names.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_utils.h"
-#include "brave/components/misc_metrics/pref_names.h"
-#include "brave/components/p3a_utils/bucket.h"
-#include "brave/components/p3a_utils/custom_attributes.h"
-#include "brave/components/time_period_storage/weekly_storage.h"
+#include "crux/components/crux_rewards/core/pref_names.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_utils.h"
+#include "crux/components/misc_metrics/pref_names.h"
+#include "crux/components/p3a_utils/bucket.h"
+#include "crux/components/p3a_utils/custom_attributes.h"
+#include "crux/components/time_period_storage/weekly_storage.h"
 #include "components/bookmarks/browser/bookmark_model.h"
 #include "components/browsing_data/core/counters/bookmark_counter.h"
 #include "components/content_settings/core/browser/host_content_settings_map.h"
@@ -85,7 +85,7 @@ PageMetrics::PageMetrics(PrefService* local_state,
       history_service_(history_service),
       first_run_time_callback_(first_run_time_callback),
       default_browser_monitor_(default_browser_monitor),
-      brave_search_metrics_(local_state, template_url_service),
+      crux_search_metrics_(local_state, template_url_service),
       navigation_source_metrics_(local_state) {
   DCHECK(local_state);
   DCHECK(history_service);
@@ -131,11 +131,11 @@ PageMetrics::PageMetrics(PrefService* local_state,
 
   pref_change_registrar_.Init(profile_prefs_);
   pref_change_registrar_.Add(
-      brave_rewards::prefs::kEnabled,
+      crux_rewards::prefs::kEnabled,
       base::BindRepeating(&PageMetrics::ReportPagesLoaded,
                           base::Unretained(this)));
   pref_change_registrar_.Add(
-      brave_rewards::prefs::kExternalWalletType,
+      crux_rewards::prefs::kExternalWalletType,
       base::BindRepeating(&PageMetrics::ReportPagesLoaded,
                           base::Unretained(this)));
 }
@@ -186,7 +186,7 @@ void PageMetrics::RegisterPrefs(PrefRegistrySimple* registry) {
   registry->RegisterBooleanPref(kMiscMetricsCombinedSearchStudySearchMade,
                                 false);
   registry->RegisterTimeDeltaPref(kMiscMetricsCombinedSearchStudyMediaTime, {});
-  BraveSearchMetrics::RegisterPrefs(registry);
+  CruxSearchMetrics::RegisterPrefs(registry);
   NavigationSourceMetrics::RegisterPrefs(registry);
 }
 
@@ -251,7 +251,7 @@ void PageMetrics::ReportAllMetrics() {
   ReportPagesLoaded();
   ReportFailedHTTPSUpgrades();
   ReportBookmarkCount();
-  brave_search_metrics_.ReportAllMetrics();
+  crux_search_metrics_.ReportAllMetrics();
   navigation_source_metrics_.ReportAllMetrics();
   ReportCombinedSearchStudy();
   periodic_report_timer_.Start(
@@ -283,8 +283,8 @@ void PageMetrics::ReportPagesLoaded() {
   // Report based on Rewards status
   const char* pages_loaded_histogram_name = nullptr;
 
-  if (profile_prefs_->GetBoolean(brave_rewards::prefs::kEnabled)) {
-    if (profile_prefs_->GetString(brave_rewards::prefs::kExternalWalletType)
+  if (profile_prefs_->GetBoolean(crux_rewards::prefs::kEnabled)) {
+    if (profile_prefs_->GetString(crux_rewards::prefs::kExternalWalletType)
             .empty()) {
       pages_loaded_histogram_name = kPagesLoadedRewardsHistogramName;
     } else {
@@ -313,10 +313,10 @@ void PageMetrics::ReportPagesLoaded() {
 }
 
 void PageMetrics::ReportFailedHTTPSUpgrades() {
-  brave_shields::ControlType https_upgrade_settings =
-      brave_shields::GetHttpsUpgradeControlType(host_content_settings_map_,
+  crux_shields::ControlType https_upgrade_settings =
+      crux_shields::GetHttpsUpgradeControlType(host_content_settings_map_,
                                                 GURL());
-  if (https_upgrade_settings == brave_shields::ControlType::ALLOW) {
+  if (https_upgrade_settings == crux_shields::ControlType::ALLOW) {
     if (local_state_->HasPrefPath(
             kMiscMetricsFailedHTTPSUpgradeMetricAddedTime)) {
       // If the metric was recorded in the past, but HTTPS-First or HTTPS-Only

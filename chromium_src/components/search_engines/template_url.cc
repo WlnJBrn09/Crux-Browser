@@ -5,18 +5,18 @@
 
 #include "components/search_engines/search_engine_type.h"
 
-// Add case statements to return the engine type for any Brave-defined starter
+// Add case statements to return the engine type for any Crux-defined starter
 // packs.
 #define KEYWORD_MODE_STARTER_PACK_AI_MODE                              \
   KEYWORD_MODE_STARTER_PACK_AI_MODE;                                   \
-  case template_url_starter_pack_data::StarterPackId::kAskBraveSearch: \
-    return KEYWORD_MODE_STARTER_PACK_ASK_BRAVE_SEARCH
+  case template_url_starter_pack_data::StarterPackId::kAskCruxSearch: \
+    return KEYWORD_MODE_STARTER_PACK_ASK_CRUX_SEARCH
 
 // Suppress Chrome-specific source attribution (chrome.ob/chrome.rb) in Google
 // search.
-#define BRAVE_TEMPLATE_URL_REPLACE_PARAMETER return true;
+#define CRUX_TEMPLATE_URL_REPLACE_PARAMETER return true;
 
 #include <components/search_engines/template_url.cc>
 
-#undef BRAVE_TEMPLATE_URL_REPLACE_PARAMETER
+#undef CRUX_TEMPLATE_URL_REPLACE_PARAMETER
 #undef KEYWORD_MODE_STARTER_PACK_AI_MODE

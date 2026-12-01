@@ -15,7 +15,7 @@ import ContextualMenuAnchorButton from './contextualMenu'
 import {
   Playlist,
   PlaylistItem as PlaylistItemMojo
-} from 'gen/brave/components/playlist/core/common/mojom/playlist.mojom.m.js'
+} from 'gen/crux/components/playlist/core/common/mojom/playlist.mojom.m.js'
 import {
   formatTimeInSeconds,
   microSecondsToSeconds
@@ -310,7 +310,7 @@ export function PlaylistItem ({
         visible={(hovered || focused || showingMenu) && !isEditing}
         items={[
           {
-            name: getLocalizedString('bravePlaylistContextMenuMove'),
+            name: getLocalizedString('cruxPlaylistContextMenuMove'),
             iconName: 'folder-exchange',
             onClick: () =>
               getPlaylistAPI().moveItemFromPlaylist(playlist.id!, [id])
@@ -318,7 +318,7 @@ export function PlaylistItem ({
           cached
             ? {
                 name: getLocalizedString(
-                  'bravePlaylistContextMenuRemoveOfflineData'
+                  'cruxPlaylistContextMenuRemoveOfflineData'
                 ),
                 iconName: 'cloud-off',
                 onClick: () => getPlaylistAPI().removeLocalData(id)
@@ -327,14 +327,14 @@ export function PlaylistItem ({
             ? undefined // TODO(sko) We may want to have "cancel caching".
             : {
                 name: getLocalizedString(
-                  'bravePlaylistContextMenuKeepForOfflinePlaying'
+                  'cruxPlaylistContextMenuKeepForOfflinePlaying'
                 ),
                 iconName: 'cloud-download',
                 onClick: () => getPlaylistAPI().recoverLocalData(id)
               },
           {
             name: getLocalizedString(
-              'bravePlaylistContextMenuRemoveFromPlaylist'
+              'cruxPlaylistContextMenuRemoveFromPlaylist'
             ),
             iconName: 'trash',
             onClick: () =>
@@ -342,7 +342,7 @@ export function PlaylistItem ({
           },
           {
             name: getLocalizedString(
-              'bravePlaylistContextMenuViewOriginalPage'
+              'cruxPlaylistContextMenuViewOriginalPage'
             ),
             iconName: 'link-normal',
             onClick: () =>

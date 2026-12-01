@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_MISC_METRICS_THEME_METRICS_H_
-#define BRAVE_BROWSER_MISC_METRICS_THEME_METRICS_H_
+#ifndef CRUX_BROWSER_MISC_METRICS_THEME_METRICS_H_
+#define CRUX_BROWSER_MISC_METRICS_THEME_METRICS_H_
 
 #include "base/memory/raw_ptr.h"
 #include "base/scoped_observation.h"
@@ -15,9 +15,9 @@ class ThemeService;
 namespace misc_metrics {
 
 inline constexpr char kBrowserColorSchemeHistogramName[] =
-    "Brave.Theme.BrowserColorScheme";
+    "Crux.Theme.BrowserColorScheme";
 inline constexpr char kThemeColorDefaultHistogramName[] =
-    "Brave.Theme.ThemeColorDefault";
+    "Crux.Theme.ThemeColorDefault";
 
 class ThemeMetrics : public ThemeServiceObserver {
  public:
@@ -40,4 +40,4 @@ class ThemeMetrics : public ThemeServiceObserver {
 
 }  // namespace misc_metrics
 
-#endif  // BRAVE_BROWSER_MISC_METRICS_THEME_METRICS_H_
+#endif  // CRUX_BROWSER_MISC_METRICS_THEME_METRICS_H_

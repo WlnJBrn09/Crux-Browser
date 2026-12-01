@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_MEDIA_FILE_DOWNLOADER_H_
-#define BRAVE_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_MEDIA_FILE_DOWNLOADER_H_
+#ifndef CRUX_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_MEDIA_FILE_DOWNLOADER_H_
+#define CRUX_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_MEDIA_FILE_DOWNLOADER_H_
 
 #include <list>
 #include <memory>
@@ -17,7 +17,7 @@
 #include "base/scoped_multi_source_observation.h"
 #include "base/scoped_observation.h"
 #include "base/values.h"
-#include "brave/components/playlist/core/common/mojom/playlist.mojom.h"
+#include "crux/components/playlist/core/common/mojom/playlist.mojom.h"
 #include "components/download/public/common/download_item.h"
 #include "components/download/public/common/simple_download_manager.h"
 
@@ -156,4 +156,4 @@ class PlaylistMediaFileDownloader
 
 }  // namespace playlist
 
-#endif  // BRAVE_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_MEDIA_FILE_DOWNLOADER_H_
+#endif  // CRUX_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_MEDIA_FILE_DOWNLOADER_H_

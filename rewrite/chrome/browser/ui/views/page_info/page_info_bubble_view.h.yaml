@@ -13,7 +13,7 @@ substitutions:
       class_name: PageInfoBubbleView
       method_name: AnnouncePageOpened
 
-  - description: 'Friend BravePageInfoBubbleView'
+  - description: 'Friend CruxPageInfoBubbleView'
     add_friend:
       class_name: PageInfoBubbleView
-      friend_type: class BravePageInfoBubbleView
+      friend_type: class CruxPageInfoBubbleView

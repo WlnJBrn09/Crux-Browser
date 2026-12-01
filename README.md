@@ -1,28 +1,28 @@
-![Brave Browser](./docs/images/brave.svg)
+![Crux Browser](./docs/images/crux.svg)
 
-# Brave Core
+# Crux Core
 
-Brave Core is a set of changes, APIs, and scripts used for customizing Chromium
-to make the Brave browser. Please also check
+Crux Core is a set of changes, APIs, and scripts used for customizing Chromium
+to make the Crux browser. Please also check
 https://github.com/brave/brave-browser which only holds the issues, releases and
 the wiki.
 
 ## Overview
 
-This repository holds the build tools needed to build the Brave desktop browser
+This repository holds the build tools needed to build the Crux desktop browser
 for all platforms. In particular, it fetches and syncs code from the projects
-defined in `package.json` and `src/brave/DEPS`:
+defined in `package.json` and `src/crux/DEPS`:
 
 - [Chromium](https://chromium.googlesource.com/chromium/src.git)
   - Fetches code via `depot_tools`.
   - Sets the branch for Chromium (ex: 65.0.3325.181).
-- [brave-core](https://github.com/brave/brave-core)
-  - Mounted at `src/brave`.
+- [crux-core](https://github.com/brave/brave-core)
+  - Mounted at `src/crux`.
   - Maintains patches for 3rd party Chromium code.
 - [adblock-rust](https://github.com/brave/adblock-rust)
-  - Implements Brave's adblock engine.
+  - Implements Crux's adblock engine.
   - Linked through
-    [brave/adblock-rust-ffi](https://github.com/brave/brave-core/tree/master/components/adblock_rust_ffi).
+    [crux/adblock-rust-ffi](https://github.com/brave/brave-core/tree/master/components/adblock_rust_ffi).
 
 ## Resources
 
@@ -50,20 +50,20 @@ Please see the [security policy](./SECURITY.md).
 ## Community
 
 [Join the Q&A community](https://community.brave.app/) if you'd like to get more
-involved with Brave. You can
+involved with Crux. You can
 [ask for help](https://community.brave.app/c/support-and-troubleshooting),
 [discuss features you'd like to see](https://community.brave.app/c/brave-feature-requests),
 and a lot more. We'd love to have your help so that we can continue improving
-Brave.
+Crux.
 
 You can also ask questions and interact in the
 [`community-guest`](https://bravesoftware.slack.com) channel on Brave Software's
 Slack.
 
-Help us translate Brave to your language by submitting translations at
+Help us translate Crux to your language by submitting translations at
 https://explore.transifex.com/brave/brave_en/.
 
-Follow [@brave](https://x.com/brave) on X for important news and announcements.
+Follow [@crux](https://x.com/brave) on X for important news and announcements.
 
 ## Install prerequisites
 
@@ -80,12 +80,12 @@ Follow the instructions for your platform:
 Once you have the prerequisites installed, you can get the code and initialize
 the build environment.
 
-**Clone the repo.** `brave-core` must be checked out into `./src/brave` within a
+**Clone the repo.** `crux-core` must be checked out into `./src/crux` within a
 pre-existing project folder:
 
 ```bash
-git clone git@github.com:brave/brave-core.git path-to-your-project-folder/src/brave
-cd path-to-your-project-folder/src/brave
+git clone git@github.com:brave/brave-core.git path-to-your-project-folder/src/crux
+cd path-to-your-project-folder/src/crux
 ```
 
 **Initialize the build environment.** This step will download the Chromium
@@ -109,7 +109,7 @@ https://github.com/brave/brave-browser/wiki/Build-configuration
 Internal developers can find more information at
 https://github.com/brave/internal/wiki/Build-configuration
 
-## Build Brave
+## Build Crux
 
 The default build type is component.
 
@@ -125,11 +125,11 @@ To do a release build:
 pnpm run build Release
 ```
 
-brave-core based android builds should use
+crux-core based android builds should use
 `pnpm run build --target_os=android --target_arch=arm`
 
-brave-core based iOS builds should use the Xcode project found in
-`ios/brave-ios/App`. You can open this project directly or run
+crux-core based iOS builds should use the Xcode project found in
+`ios/crux-ios/App`. You can open this project directly or run
 `pnpm run ios_bootstrap --open_xcodeproj` to have it opened in Xcode. See the
 [iOS Developer Environment](https://github.com/brave/brave-browser/wiki/iOS-Development-Environment#Building)
 for more information on iOS builds.
@@ -154,22 +154,22 @@ pnpm run build Debug
 NOTE: the build will take a while to complete. Depending on your processor and
 memory, it could potentially take a few hours.
 
-## Run Brave
+## Run Crux
 
 To start the build:
 
 `pnpm start [Release|Component|Static|Debug]`
 
-## Update Brave
+## Update Crux
 
-`pnpm run sync [--force] [--init] [--create] [brave_core_ref]`
+`pnpm run sync [--force] [--init] [--create] [crux_core_ref]`
 
-**This will attempt to stash your local changes in brave-core, but it's safer to
+**This will attempt to stash your local changes in crux-core, but it's safer to
 commit local changes before running this**
 
 `pnpm run sync` will (depending on the below flags):
 
-1. 📥 Update sub-projects (chromium, brave-core) to latest commit of a git ref
+1. 📥 Update sub-projects (chromium, crux-core) to latest commit of a git ref
    (e.g. tag or branch)
 2. 🤕 Apply patches
 3. 🔄 Update gclient DEPS dependencies
@@ -178,12 +178,12 @@ commit local changes before running this**
 | flag                           | Description                                                                                                                                                                                                                                                                                                                                                                |
 | ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `[no flags]`                   | updates chromium if needed and re-applies patches. If the chromium version did not change, it will only re-apply patches that have changed. Will update child dependencies **only if any project needed updating during this script run**. <br> **Use this if you want the script to manage keeping you up to date instead of pulling or switching branches manually. **   |
-| `--force`                      | updates both _Chromium_ and _brave-core_ to the latest remote commit for the current brave-core branch and the _Chromium_ ref specified in brave-core/package.json (e.g. `master` or `74.0.0.103`). Will re-apply all patches. Will force update all child dependencies. <br> **Use this if you're having trouble and want to force the branches back to a known state. ** |
-| `--init`                       | force update both _Chromium_ and _brave-core_ to the versions specified in brave-core/package.json and force updates all dependent repos - same as `pnpm run init`                                                                                                                                                                                                         |
+| `--force`                      | updates both _Chromium_ and _crux-core_ to the latest remote commit for the current crux-core branch and the _Chromium_ ref specified in crux-core/package.json (e.g. `master` or `74.0.0.103`). Will re-apply all patches. Will force update all child dependencies. <br> **Use this if you're having trouble and want to force the branches back to a known state. ** |
+| `--init`                       | force update both _Chromium_ and _crux-core_ to the versions specified in crux-core/package.json and force updates all dependent repos - same as `pnpm run init`                                                                                                                                                                                                         |
 | `--sync_chromium (true/false)` | Will force or skip the chromium version update when applicable. Useful if you want to avoid a minor update when not ready for the larger build time a chromium update may result in. A warning will be output about the current code state expecting a different chromium version. Your build may fail as a result.                                                        |
 | `-D, --delete_unused_deps`     | Will delete from the working copy any dependencies that have been removed since the last sync. Mimics `gclient sync -D`.                                                                                                                                                                                                                                                   |
 
-Run `pnpm run sync brave_core_ref` to checkout the specified _brave-core_ ref
+Run `pnpm run sync crux_core_ref` to checkout the specified _crux-core_ ref
 and update all dependent repos including chromium if needed.
 
 ## Scenarios
@@ -191,16 +191,16 @@ and update all dependent repos including chromium if needed.
 #### Create a new branch:
 
 ```bash
-> cd src/brave
-src/brave> git checkout -b branch_name
+> cd src/crux
+src/crux> git checkout -b branch_name
 ```
 
 #### Checkout an existing branch or tag:
 
 ```bash
-src/brave> git fetch origin
-src/brave> git checkout [-b] branch_name
-src/brave> pnpm run sync
+src/crux> git fetch origin
+src/crux> git checkout [-b] branch_name
+src/crux> pnpm run sync
 ...Updating 2 patches...
 ...Updating child dependencies...
 ...Running hooks...
@@ -209,27 +209,27 @@ src/brave> pnpm run sync
 #### Update the current branch to the latest remote:
 
 ```bash
-src/brave> git pull
-src/brave> pnpm run sync
+src/crux> git pull
+src/crux> pnpm run sync
 ...Updating 2 patches...
 ...Updating child dependencies...
 ...Running hooks...
 ```
 
-#### Reset to latest brave-core master (via `init`, will always result in a longer build and will remove any pending changes in your brave-core working directory):
+#### Reset to latest crux-core master (via `init`, will always result in a longer build and will remove any pending changes in your crux-core working directory):
 
 ```bash
-src/brave> git checkout master
-src/brave> git pull
-src/brave> pnpm run sync --init
+src/crux> git checkout master
+src/crux> git pull
+src/crux> pnpm run sync --init
 ```
 
 #### When you know that DEPS didn't change, but .patch files did (quickest attempt to perform a mini-sync before a build):
 
 ```bash
-src/brave> git checkout featureB
-src/brave> git pull
-src/brave> pnpm run apply_patches
+src/crux> git checkout featureB
+src/crux> git pull
+src/crux> pnpm run apply_patches
 ...Applying 2 patches...
 ```
 
@@ -247,7 +247,7 @@ src/brave> pnpm run apply_patches
 - [IPC review guidelines](https://chromium.googlesource.com/chromium/src/+/HEAD/docs/security/ipc-reviews.md)
   (in particular
   [this reference](https://docs.google.com/document/d/1Kw4aTuISF7csHnjOpDJGc7JYIjlvOAKRprCTBVWw_E4/edit#heading=h.84bpc1e9z1bg))
-- [Brave's internal security guidelines](https://github.com/brave/internal/wiki/Pull-request-security-audit-checklist)
+- [Crux's internal security guidelines](https://github.com/brave/internal/wiki/Pull-request-security-audit-checklist)
   (for employees only)
 - [Rust usage](https://github.com/brave/brave-core/blob/master/docs/rust.md)
 

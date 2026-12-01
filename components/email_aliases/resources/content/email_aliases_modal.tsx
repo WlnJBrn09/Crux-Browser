@@ -24,7 +24,7 @@ import styled from 'styled-components'
 import {
   Alias,
   EmailAliasesServiceInterface,
-} from 'gen/brave/components/email_aliases/email_aliases.mojom-webui.js'
+} from 'gen/crux/components/email_aliases/email_aliases.mojom-webui.js'
 import { EmailAliasLimitReached } from './email_alias_limit_reached'
 import './strings'
 

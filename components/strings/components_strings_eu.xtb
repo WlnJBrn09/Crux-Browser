@@ -259,7 +259,7 @@ Bestela, pribatutasun-ezarpenek blokeatu egingo dute baimen hori. Baimen honekin
 <translation id="1422930527989633628">Inguruko Bluetooth bidezko gailuak bilatzea eska dezake</translation>
 <translation id="142559998533702194">Ezin izan da kargatu</translation>
 <translation id="1426410128494586442">Bai</translation>
-<translation id="1899961398372446111">Brave arakatzailea kontuzko informazioa erakusten saiatzen ari da</translation>
+<translation id="1899961398372446111">Crux arakatzailea kontuzko informazioa erakusten saiatzen ari da</translation>
 <translation id="1428146450423315676">7. pilatzailea</translation>
 <translation id="142858679511221695">Hodeiko erabiltzailea</translation>
 <translation id="1429080515485835353">Film autoitsasgarria</translation>
@@ -367,7 +367,7 @@ Bestela, pribatutasun-ezarpenek blokeatu egingo dute baimen hori. Baimen honekin
 <translation id="1611854593425834707">Itxi edukia igortzeko gailuen zerrenda</translation>
 <translation id="1615178538289490617">Kendu <ph name="PORT_NAME"/> serieko atakarako sarbidea</translation>
 <translation id="1615402009686901181">Administratzailearen gidalerroek pantaila-kapturak ateratzea eragozten dute isilpeko edukia ikusgai dagoenean</translation>
-<translation id="5716510827141729993">Galdetu Brave Bilaketa zerbitzuari orri honi buruz</translation>
+<translation id="3898332460588192060">Galdetu Crux Bilaketa zerbitzuari orri honi buruz</translation>
 <translation id="1619007254056372606">Kudeatu gailuan gordetako webguneetako datuak</translation>
 <translation id="1619648179761984213"><ph name="USER_DISPLAY_NAME"/> erabiltzaileak fitxa bat kendu du</translation>
 <translation id="1620510694547887537">Kamera</translation>
@@ -483,7 +483,7 @@ Bestela, pribatutasun-ezarpenek blokeatu egingo dute baimen hori. Baimen honekin
 <translation id="180757923930449935">(64 bitekoa, emulatua)</translation>
 <translation id="180991881384371158">CVCa txartelaren atzealdean dago. Sinaduraren eremuaren gainean, eskuinaldean dauden azken hiru digituak dira.</translation>
 <translation id="1810391395243432441">Babestu pasahitzak pantailaren blokeoaren bidez</translation>
-<translation id="7568195494933907255">Ordaindu bizkorrago txartela gordeta edukita. Txartelaren xehetasunak Brave-n gordetzen dira, gailuan.</translation>
+<translation id="7568195494933907255">Ordaindu bizkorrago txartela gordeta edukita. Txartelaren xehetasunak Crux-n gordetzen dira, gailuan.</translation>
 <translation id="1812527064848182527">horizontala</translation>
 <translation id="18139523105317219">EDI alderdiaren izena</translation>
 <translation id="1816436748874040213">Fitxa partekatuetan gora/behera egiteko eta zooma erabiltzeko eska dezake</translation>
@@ -576,7 +576,7 @@ Bestela, pribatutasun-ezarpenek blokeatu egingo dute baimen hori. Baimen honekin
 <translation id="1978555033938440688">Firmware-bertsioa</translation>
 <translation id="1979156660928743046">Multimedia-informazioa</translation>
 <translation id="1980625250417123895">Egin ideia-jasa nirekin</translation>
-<translation id="8152900367508796729">Zure bilaketak, bat-etortzerik onenak eta haien orrien edukiak Brave-ra bidaltzen dira. Gizakiak diren berrikusleek ez dituzte erabiliko AA hobetzeko. Ezarpen horiek edonoiz alda ditzake erakundeak.</translation>
+<translation id="8152900367508796729">Zure bilaketak, bat-etortzerik onenak eta haien orrien edukiak Crux-ra bidaltzen dira. Gizakiak diren berrikusleek ez dituzte erabiliko AA hobetzeko. Ezarpen horiek edonoiz alda ditzake erakundeak.</translation>
 <translation id="1988881251331415125">Behar bezala idatzita badago, <ph name="BEGIN_LINK"/>exekutatu konexio-diagnostikoak<ph name="END_LINK"/>.</translation>
 <translation id="1991370806334788445">Eman hirugarrenen cookieak erabiltzeko baimena. Babes txikiagoa izango duzu arakatzean, baina webgunearen eginbideek espero bezala funtzionatzeko probabilitate handiagoa izango dute.</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -903,7 +903,7 @@ Bestela, pribatutasun-ezarpenek blokeatu egingo dute baimen hori. Baimen honekin
 <translation id="251033673027346551">Joan Google Wallet-era <ph name="BEGIN_LINK"/>datuen eta pribatutasunaren hobespenak<ph name="END_LINK"/> kudeatzeko.</translation>
 <translation id="2512101340618156538">Baimenik gabe (lehenetsia)</translation>
 <translation id="4242019586733557890">Crux arakatzaile lehenetsi gisa ezartzeko botoia: sakatu "Sartu" Crux sistemaren arakatzaile lehenetsi gisa ezartzeko iOS-en ezarpenetan</translation>
-<translation id="4720335700993112610">Brave-ko kontuko historia arakatzeko beste modu batzuk aurkitu nahi izanez gero (adibidez, <ph name="BEGIN_LINK_GAA"/>Gemini-ren aplikazioetako jardueretako<ph name="END_LINK_GAA"/> arakatze automatikoko bisitak), joan <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> helbidera</translation>
+<translation id="4720335700993112610">Crux-ko kontuko historia arakatzeko beste modu batzuk aurkitu nahi izanez gero (adibidez, <ph name="BEGIN_LINK_GAA"/>Gemini-ren aplikazioetako jardueretako<ph name="END_LINK_GAA"/> arakatze automatikoko bisitak), joan <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> helbidera</translation>
 <translation id="2515629240566999685">Seinalea egiaztatu.</translation>
 <translation id="2518584823165598232">Txartel hau ez dago erabilgarri. Jarri txartelaren hornitzailearekin harremanetan.</translation>
 <translation id="2521385132275182522">Grapa bat behean, eskuinetara</translation>
@@ -971,7 +971,7 @@ Bestela, pribatutasun-ezarpenek blokeatu egingo dute baimen hori. Baimen honekin
 <translation id="2625385379895617796">Erlojua aurreratuta duzu</translation>
 <translation id="262745152991669301">USB bidezko gailuetara konektatzea eska dezake</translation>
 <translation id="2627847595568876492">PDFtik testua ateratzen…</translation>
-<translation id="6484547507342500969">Zerbitzariak ezin izan du frogatu <ph name="DOMAIN"/> denik, Brave-k edo zure sareko trafikoa enkriptatzeko sistema-konfigurazioak fidagarritzat hartzen ez duen segurtasun-ziurtagiri bat darabilelako. Baliteke oker konfiguratuta dagoelako edo erasotzaile batek zure konexioa atzeman duelako izatea.</translation>
+<translation id="6484547507342500969">Zerbitzariak ezin izan du frogatu <ph name="DOMAIN"/> denik, Crux-k edo zure sareko trafikoa enkriptatzeko sistema-konfigurazioak fidagarritzat hartzen ez duen segurtasun-ziurtagiri bat darabilelako. Baliteke oker konfiguratuta dagoelako edo erasotzaile batek zure konexioa atzeman duelako izatea.</translation>
 <translation id="2628224721443278970">Hasi saioa Microsoft OneDrive-n</translation>
 <translation id="2631059741268498165">Desgaituta zegoela aurkitu du gailua administratzaileak. Berriro gaitu da, eta erabiltzeko prest dago.</translation>
 <translation id="2634124572758952069">Ezin izan da aurkitu <ph name="HOST_NAME"/> ostalariaren IP helbidea.</translation>
@@ -1177,7 +1177,7 @@ Bestela, pribatutasun-ezarpenek blokeatu egingo dute baimen hori. Baimen honekin
 <translation id="3030331669969285614">Eginbide esperimental hauek hutsegiteak sor ditzaketen aldaketak ekiditen edo desegiten dituzte, eta epe mugatu batean soilik egongo dira erabilgarri.</translation>
 <translation id="1164711204843767765">Etxeko helbideak gauzak erraztuko dizkizu Crux-ren zerbitzuetan; adibidez, egokiagoak izango dira bilaketa-emaitzak eta Crux Maps-eko jarraibideak. Helbidea editatzeko edo ezabatzeko, joan <ph name="BEGIN_LINK"/><ph name="ACCOUNT"/> Crux-ko kontura<ph name="END_LINK"/>.</translation>
 <translation id="3033777742142108756">Oraingoz, eman da mugimendu- eta argi-sentsoreak erabiltzeko baimena</translation>
-<translation id="853276203654056047">Crux-ko Crux Bilaketa</translation>
+<translation id="232214647395863915">Crux-ko Crux Bilaketa</translation>
 <translation id="3034526003882782781">Gora/Behera egin, eta zooma erabil daiteke</translation>
 <translation id="3037177537145227281">Prezioaren jarraipena egiten ari zara</translation>
 <translation id="3037605927509011580">Hutsegite bat izan da.</translation>
@@ -1346,7 +1346,7 @@ Geroago ordaintzeko aukerak ezkutatzeko, joan <ph name="BEGIN_LINK"/>Ordainketa-
 <translation id="3303855915957856445">Ez da aurkitu bilaketa-emaitzarik</translation>
 <translation id="3304073249511302126">Bluetooth bidezko bilaketa</translation>
 <translation id="3304777285002411338">A2x3</translation>
-<translation id="33073482541490531">Erabili berri duzun pasahitza datuen isilpekotasunaren urratze batean aurkitu da. Brave-ren Pasahitz-kudeatzailea aplikazioak pasahitza orain aldatzea gomendatzen du.</translation>
+<translation id="33073482541490531">Erabili berri duzun pasahitza datuen isilpekotasunaren urratze batean aurkitu da. Crux-ren Pasahitz-kudeatzailea aplikazioak pasahitza orain aldatzea gomendatzen du.</translation>
 <translation id="6618429133304574955">Crux pertsonalizatzeko botoia: aktiba ezazu arakatzailearen itxura pertsonalizatzeko</translation>
 <translation id="3308006649705061278">Erakundeko unitatea</translation>
 <translation id="3312952471765023168">Kargatu da</translation>
@@ -1426,7 +1426,7 @@ Geroago ordaintzeko aukerak ezkutatzeko, joan <ph name="BEGIN_LINK"/>Ordainketa-
 <translation id="3461824795358126837">Nabarmentze-tresna</translation>
 <translation id="3462200631372590220">Ezkutatu xehetasun aurreratuak</translation>
 <translation id="4022994569606205921"><ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, sakatu "Sartu" Crux-ri orri honi buruz zerbait galdetzeko</translation>
-<translation id="3465972433695735758">PDFa ez da erabilerraza. Atera da testua, Brave-ren AA erabilita.</translation>
+<translation id="3465972433695735758">PDFa ez da erabilerraza. Atera da testua, Crux-ren AA erabilita.</translation>
 <translation id="3468054117417088249">Une honetan irekita dago <ph name="TAB_SWITCH_SUFFIX"/>. Irekita dagoen fitxara joateko, sakatu tabulazio-tekla eta, ondoren, sakatu Sartu.</translation>
 <translation id="3472469028191701821">Beste fitxa batean irekiko da</translation>
 <translation id="1580571216315407285">Crux-n letrak pertsonalizatzeko botoia: aktiba ezazu letren tamaina eta tipoa pertsonalizatzeko Crux-n</translation>
@@ -1595,7 +1595,7 @@ Geroago ordaintzeko aukerak ezkutatzeko, joan <ph name="BEGIN_LINK"/>Ordainketa-
 <translation id="3519972404343956940">Crux arakatzaileak jada ez dizu eskatuko hatz-marka pasahitzak automatikoki betetzeko</translation>
 <translation id="3729811201279509483">Gehitu fitxak eskuz</translation>
 <translation id="3732370487905329239">Gutxi gorabeherako entrega-data</translation>
-<translation id="8656776619448807468">Brave arakatzailea <ph name="APP_NAME"/> webgunean kontuzko informazioa betetzen saiatzen ari da.</translation>
+<translation id="8656776619448807468">Crux arakatzailea <ph name="APP_NAME"/> webgunean kontuzko informazioa betetzen saiatzen ari da.</translation>
 <translation id="3738166223076830879">Administratzaileak kudeatzen du arakatzailea.</translation>
 <translation id="3739842843727261045">"Gustatu zait" sakatuta, emaitza hauek gustatu zaizkizula esaten duen ohar bat bidaliko da</translation>
 <translation id="3740447166056383374">Kopiatu aurretik, berrikusi egin behar da</translation>
@@ -1781,7 +1781,7 @@ Geroago ordaintzeko aukerak ezkutatzeko, joan <ph name="BEGIN_LINK"/>Ordainketa-
 <translation id="4059523390906550209">Lortu kontuzko datuak babesteari buruzko informazio gehiago</translation>
 <translation id="4060883793524802469">Kendu tauletatik</translation>
 <translation id="4061573458783426621">Ezin da gorde eskaneatzea OneDrive-n</translation>
-<translation id="7022955130848497285">Ezarpenak aldatu aurretik, zeu zarela egiaztatu behar du Brave-k</translation>
+<translation id="7022955130848497285">Ezarpenak aldatu aurretik, zeu zarela egiaztatu behar du Crux-k</translation>
 <translation id="4067774859633143413">Pantaila osotik irten eta deskarga ikusteko, eduki sakatuta |<ph name="ACCELERATOR"/>|</translation>
 <translation id="4067947977115446013">Gehitu balio duen helbide bat</translation>
 <translation id="4072486802667267160">Errore bat gertatu da eskaera prozesatzean. Saiatu berriro.</translation>
@@ -1838,7 +1838,7 @@ Geroago ordaintzeko aukerak ezkutatzeko, joan <ph name="BEGIN_LINK"/>Ordainketa-
 <translation id="4140905530744469899">Profil-identifikatzailea:</translation>
 <translation id="4142935452406587478">10. erretilua</translation>
 <translation id="4143568335933115324">Iritsierako hiria</translation>
-<translation id="4147897805161313378">Brave Argazkiak</translation>
+<translation id="4147897805161313378">Crux Argazkiak</translation>
 <translation id="4148925816941278100">American Express</translation>
 <translation id="4150099059797363385">Gutun-azal txinatarra 4</translation>
 <translation id="4152318981910038897">{COUNT,plural, =1{1. orria}other{{COUNT}. orria}}</translation>
@@ -2053,7 +2053,7 @@ Geroago ordaintzeko aukerak ezkutatzeko, joan <ph name="BEGIN_LINK"/>Ordainketa-
 <translation id="4506599922270137252">Sistemaren administratzailearekin harremanetan jarri.</translation>
 <translation id="4506763601327080673">Egin eskema baten zirriborroa</translation>
 <translation id="450710068430902550">Administratzailearekin partekatzea</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>: sakatu tabuladorea eta, ondoren, sakatu Sartu orri hau Brave Translate-rekin itzultzeko</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>: sakatu tabuladorea eta, ondoren, sakatu Sartu orri hau Crux Translate-rekin itzultzeko</translation>
 <translation id="4510703642214459906">Tokia</translation>
 <translation id="8858345265077415689">Crux-tik eta zure Crux-ko kontutik (<ph name="ACCOUNT_EMAIL"/>) hartu dira txartelak eta helbideak. Kudeatu nahi badituzu, joan <ph name="BEGIN_LINK"/>Ezarpenak<ph name="END_LINK"/> atalera.</translation>
 <translation id="451601984112574365">Berde iluna</translation>
@@ -2267,7 +2267,7 @@ Geroago ordaintzeko aukerak ezkutatzeko, joan <ph name="BEGIN_LINK"/>Ordainketa-
 <translation id="4881808915112408168">60,96 × 80,01 cm (24 × 31,5 in)</translation>
 <translation id="4882314601499260499">Ez da aplikatu erabiltzaile-gidalerrorik. Erabiltzaile-gidalerroak gehitzeko, erakundeak <ph name="LINK_BEGIN"/>domeinua egiaztatu<ph name="LINK_END"/> behar du.</translation>
 <translation id="4885256590493466218">Ordaintzerakoan, erabili <ph name="CARD_DETAIL"/> txartela</translation>
-<translation id="4300808005160908299">Ezarpenak aldatu aurretik, zeu zarela egiaztatu behar du Brave arakatzaileak</translation>
+<translation id="4300808005160908299">Ezarpenak aldatu aurretik, zeu zarela egiaztatu behar du Crux arakatzaileak</translation>
 <translation id="4887406273302438710">Babestu pasahitzak Windows Hello erabilita</translation>
 <translation id="4887435305021446590">Ireki Gmail</translation>
 <translation id="4887785555357166111">Gorde bideo-fotograma</translation>
@@ -2336,7 +2336,7 @@ Geroago ordaintzeko aukerak ezkutatzeko, joan <ph name="BEGIN_LINK"/>Ordainketa-
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>: sakatu tabuladorea eta, ondoren, sakatu "Sartu" webguneen bilaketa eta bilatzaile lehenetsia kudeatzeko</translation>
 <translation id="4996709766489151157">Harremanetarako informazioa bete da</translation>
 <translation id="4998950033665438990">Aurpegi bakarrekoa</translation>
-<translation id="2033688757301422080">Brave Bilaketa zerbitzuaren AA modua</translation>
+<translation id="2438159095029543373">Crux Bilaketa zerbitzuaren AA modua</translation>
 <translation id="5001338033791319371">Pantaila osoko ikuspegitik irteteko eta deskargak ikusteko, arrastatu goitik eta sakatu atzera egiteko botoia</translation>
 <translation id="5001526427543320409">Hirugarrenen cookieak</translation>
 <translation id="5007344584818503324">Partekatutako fitxa taldearen jarduerak</translation>
@@ -2397,7 +2397,7 @@ Geroago ordaintzeko aukerak ezkutatzeko, joan <ph name="BEGIN_LINK"/>Ordainketa-
 <translation id="5089810972385038852">Estatua</translation>
 <translation id="5093232627742069661">Z-erako tolestura</translation>
 <translation id="5093417502834168387">Arazoak dituzu saioa hasteko? Erabili beste modu bat</translation>
-<translation id="4906192414477726331">Zerbitzari honek ezin izan du egiaztatu <ph name="DOMAIN"/> domeinua denik. Brave ez da bere segurtasun-ziurtagiriaz fidatzen. Baliteke gaizki konfiguratuta dagoelako izatea edo erasotzaile batek zure konexioa atzeman duelako izatea.</translation>
+<translation id="4906192414477726331">Zerbitzari honek ezin izan du egiaztatu <ph name="DOMAIN"/> domeinua denik. Crux ez da bere segurtasun-ziurtagiriaz fidatzen. Baliteke gaizki konfiguratuta dagoelako izatea edo erasotzaile batek zure konexioa atzeman duelako izatea.</translation>
 <translation id="5096066272198024688">Informazioa gordetzen…</translation>
 <translation id="5097099694988056070">Gailuaren estatistikak, hala nola CPU/RAM erabilera</translation>
 <translation id="5097468150760963273">68,58 × 99,06 cm (27 × 39 in)</translation>
@@ -2415,7 +2415,7 @@ Geroago ordaintzeko aukerak ezkutatzeko, joan <ph name="BEGIN_LINK"/>Ordainketa-
 <translation id="5115232566827194440">Kudeatutako gonbidatuentzako saio murriztuaren ordezkapena</translation>
 <translation id="5115563688576182185">(64 bit)</translation>
 <translation id="5116015291385561204">Kontuzko informazioa automatikoki betetzeko, egiaztatu zeu zarela</translation>
-<translation id="2995025030822668865">Brave Bilaketa alboko panelean</translation>
+<translation id="6694370391229642074">Crux Bilaketa alboko panelean</translation>
 <translation id="5122786942953798871">Gutun-azala (kotoia)</translation>
 <translation id="5123063207673082822">Asteburua</translation>
 <translation id="5124797626438336458">Epekako ordainketaren errorearen pantaila altuera erdian irekita dago.</translation>
@@ -2715,7 +2715,7 @@ Geroago ordaintzeko aukerak ezkutatzeko, joan <ph name="BEGIN_LINK"/>Ordainketa-
 <translation id="5610142619324316209">Konexioa egiaztatu.</translation>
 <translation id="5610807607761827392"><ph name="BEGIN_LINK"/>Ezarpenak<ph name="END_LINK"/> atalean kudea ditzakezu txartelak eta helbideak.</translation>
 <translation id="5611398002774823980">Gorde kontuan</translation>
-<translation id="2012723355262040739">Itzuli orria Brave Translate-rekin</translation>
+<translation id="970639264920395051">Itzuli orria Crux Translate-rekin</translation>
 <translation id="5612720917913232150"><ph name="URL"/> webguneak ordenagailuaren kokapena erabili nahi du</translation>
 <translation id="5613117810542399920">Berregin da oharpena</translation>
 <translation id="5613958591683399697">Galdetu <ph name="ENGINE_NAME"/> zerbitzuari</translation>
@@ -2873,7 +2873,7 @@ Geroago ordaintzeko aukerak ezkutatzeko, joan <ph name="BEGIN_LINK"/>Ordainketa-
 <translation id="6041757544816602030">Beste gailuetako historia lortzeko, egiaztatu zeu zarela eta sinkronizatu historia eta fitxak. Sinkronizatzeari uzteko, joan ezarpenetara. Baliteke Crux-k Bilaketa eta beste zerbitzu batzuk pertsonalizatzea zure historiaren arabera.</translation>
 <translation id="5895138241574237353">Berrabiarazi</translation>
 <translation id="5895187275912066135">Jaulkitze-data</translation>
-<translation id="3476147989326158506">Brave kontuzko informazioa erakusten saiatzen ari da</translation>
+<translation id="3476147989326158506">Crux kontuzko informazioa erakusten saiatzen ari da</translation>
 <translation id="5898767305816764989">Gustatu zaizula adierazteko botoia. <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/> gustatu zaizula aditzera emateko, sakatu Sartu.</translation>
 <translation id="5901630391730855834">Horia</translation>
 <translation id="5902204772823742902">Gehitu gidabaimena modu seguruan Google Wallet-en</translation>
@@ -3009,8 +3009,8 @@ Geroago ordaintzeko aukerak ezkutatzeko, joan <ph name="BEGIN_LINK"/>Ordainketa-
 <translation id="6107864469867367783"><ph name="USER_DISPLAY_NAME"/> erabiltzaileak taldearen izena aldatu du</translation>
 <translation id="6107924765192360631">Idazteko iradokizunak jasotzeko, hasi hitz batzuk edo lehenengo zirriborroa idazten.</translation>
 <translation id="6108580855199168381">Ziurtagiriaren xehetasunak</translation>
-<translation id="5539282829066374332">Brave-eko bilatzailea</translation>
-<translation id="1715537866439612181">Zure bilaketak, bat-etortzerik onenak eta haien orrien edukiak Brave-ra bidaltzen dira, eta baliteke gizakiak diren berrikusleek ikustea, eginbidea hobetzeko.</translation>
+<translation id="5539282829066374332">Crux-eko bilatzailea</translation>
+<translation id="1715537866439612181">Zure bilaketak, bat-etortzerik onenak eta haien orrien edukiak Crux-ra bidaltzen dira, eta baliteke gizakiak diren berrikusleek ikustea, eginbidea hobetzeko.</translation>
 <translation id="6111759749003439722">Gailuko beste aplikazio eta zerbitzu batzuk erabiltzeko baimena eska dezake</translation>
 <translation id="6116338172782435947">Arbelean kopiatzen ditudan testuak eta irudiak ikusi.</translation>
 <translation id="2868380139519744269">Kontuko datuak kudeatzeko botoia. Aktiba ezazu Crux-ko kontuan Crux-ko zein informazio gordetzen duzun kudeatzeko.</translation>
@@ -3045,7 +3045,7 @@ Geroago ordaintzeko aukerak ezkutatzeko, joan <ph name="BEGIN_LINK"/>Ordainketa-
 <translation id="6165508094623778733">Lortu informazio gehiago</translation>
 <translation id="6167577165590485365">Eskuratzeko azken saiakera:</translation>
 <translation id="6171968084616623939">"<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>" ez da balio duen balio bat.</translation>
-<translation id="1057223975912338979">Brave-k zu zaren egiaztatu nahi du, zure ordainketa-informazioa betetzeko.</translation>
+<translation id="1057223975912338979">Crux-k zu zaren egiaztatu nahi du, zure ordainketa-informazioa betetzeko.</translation>
 <translation id="6175423614837252320">Gorde da argazkia Google Drive-n</translation>
 <translation id="6176387967264100435">Garestia da prezioa</translation>
 <translation id="6177128806592000436">Webgune honetarako konexioa ez da guztiz segurua</translation>
@@ -3069,7 +3069,7 @@ Geroago ordaintzeko aukerak ezkutatzeko, joan <ph name="BEGIN_LINK"/>Ordainketa-
 <translation id="5409983246084597965">Helbidea Crux-etik kendu nahi duzu?</translation>
 <translation id="622039917539443112">Tolestura paraleloa</translation>
 <translation id="6221286101741304627">Pantaila osotik irteteko, sakatu |<ph name="ACCELERATOR"/>|</translation>
-<translation id="5286511760116495417">Txartela Brave-ko kontuan gorde nahi duzu?</translation>
+<translation id="5286511760116495417">Txartela Crux-ko kontuan gorde nahi duzu?</translation>
 <translation id="6222527803348563979">Paper-gaiak</translation>
 <translation id="62231116988543150">Sareko aplikazioak instalatu</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>: sakatu tabuladorea eta, ondoren, sakatu "Sartu" tekla Crux-ren ezarpenetan erabilerraztasun-tresnak pertsonalizatzeko</translation>
@@ -3282,7 +3282,7 @@ Geroago ordaintzeko aukerak ezkutatzeko, joan <ph name="BEGIN_LINK"/>Ordainketa-
 <translation id="4826217201892043009">Ordainketa-metodoak kudeatzeko botoia: aktiba ezazu ordainketak eta kreditu-txartelaren informazioa kudeatzeko Crux-ren ezarpenetan</translation>
 <translation id="6569060085658103619">Luzapen baten orria ari zara ikusten</translation>
 <translation id="6573200754375280815">Bi zulo eskuinean</translation>
-<translation id="2679746641101586196">Brave <ph name="APP_NAME"/> webgunean kontuzko informazioa betetzen saiatzen ari da.</translation>
+<translation id="2679746641101586196">Crux <ph name="APP_NAME"/> webgunean kontuzko informazioa betetzen saiatzen ari da.</translation>
 <translation id="6578434528542148658">Luzapenaren identifikatzaileak ez du balio.</translation>
 <translation id="6048680885549064377">Baliteke bisitatu nahi duzun webguneko erasotzaileak software kaltegarria instalatzea, pasahitzak, argazkiak, mezuak, kreditu-txartelen zenbakiak edo beste zerbait lapurtzeko edo ezabatzeko asmoz. Crux-k atzera egitea gomendatzen dizu, zeure burua babesteko. <ph name="BEGIN_LEARN_MORE_LINK"/>Lortu abisu honi buruzko informazio gehiago<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="6583309742916093092">Google Wallet-en gordeta</translation>
@@ -3332,7 +3332,7 @@ Geroago ordaintzeko aukerak ezkutatzeko, joan <ph name="BEGIN_LINK"/>Ordainketa-
 <translation id="6670729408462528018">Galeria</translation>
 <translation id="6675846980676550611">EA ezin da erabili</translation>
 <translation id="6677738644213083042">Aldatu fitxa honetara</translation>
-<translation id="7691784300114873847">Brave arakatzailea <ph name="APP_NAME"/> aplikazioko pasahitza betetzen saiatzen ari da.</translation>
+<translation id="7691784300114873847">Crux arakatzailea <ph name="APP_NAME"/> aplikazioko pasahitza betetzen saiatzen ari da.</translation>
 <translation id="668132230070712111">Gorde da bideoa Google Drive-n</translation>
 <translation id="6681790815630918386">CVCa gorde da</translation>
 <translation id="6687230248707087982">Gutun-azala (arrunta)</translation>
@@ -3858,7 +3858,7 @@ Xehetasun gehiago:
 <translation id="7561202748196702434">modu isolatuan arakatzea</translation>
 <translation id="7561784249784255101">DVDa</translation>
 <translation id="7567204685887185387">Zerbitzari honek ezin izan du egiaztatu <ph name="DOMAIN"/> domeinua denik. Bere segurtasun-ziurtagiria iruzurrezko moduan igorrita egon liteke. Baliteke gaizki konfiguratuta dagoelako izatea edo erasotzaile batek zure konexioa atzeman duelako izatea.</translation>
-<translation id="8661288256654172117"><ph name="APP_NAME"/> aplikazioko pasahitza betetzen saiatzen ari da Brave.</translation>
+<translation id="8661288256654172117"><ph name="APP_NAME"/> aplikazioko pasahitza betetzen saiatzen ari da Crux.</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{Bat ere ez}=1{Gailu honetako fitxa bat}other{Gailu honetako # fitxa}}</translation>
 <translation id="7569983096843329377">Beltza</translation>
 <translation id="7570524564113479209">Eguneratu nortasun-agiria Google Wallet-en</translation>
@@ -3874,7 +3874,7 @@ Xehetasun gehiago:
 <translation id="7584287158780898016">Gaitu prezioen jarraipenari buruzko alertak</translation>
 <translation id="7586676035079382730">Ukatu da jakinarazpenak bidaltzeko baimena</translation>
 <translation id="7588707273764747927">Transferentzia</translation>
-<translation id="8492508688553753267">Baliteke Brave-ko kontuak <ph name="BEGIN_LINK_GAA"/>Gemini-ren aplikazioetako jarduerak<ph name="END_LINK_GAA"/> edukitzea</translation>
+<translation id="8492508688553753267">Baliteke Crux-ko kontuak <ph name="BEGIN_LINK_GAA"/>Gemini-ren aplikazioetako jarduerak<ph name="END_LINK_GAA"/> edukitzea</translation>
 <translation id="7591288787774558753">Isilpeko edukia partekatu nahi duzu?</translation>
 <translation id="7591636454931265313"><ph name="EMBEDDED_URL"/> webguneak <ph name="TOP_LEVEL_URL"/> webguneko cookieak eta datuak erabili nahi ditu</translation>
 <translation id="7592362899630581445">Zerbitzariaren ziurtagiriak izen-murriztapenak urratzen ditu.</translation>
@@ -4164,7 +4164,7 @@ Xehetasun gehiago:
 <translation id="880462013002041973">Sortu bizkor Crux-ko kalkulu-orri bat</translation>
 <translation id="8075898834294118863">Kudeatu webguneen ezarpenak</translation>
 <translation id="8076492880354921740">Fitxak</translation>
-<translation id="546884209099464360">Brave-ko kontuko historia arakatzeko beste modu batzuk aurkitu nahi izanez gero (<ph name="BEGIN_LINK_GAA"/>Gemini-ren aplikazioetako jarduerak<ph name="END_LINK_GAA"/>, esaterako), joan <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> helbidera</translation>
+<translation id="546884209099464360">Crux-ko kontuko historia arakatzeko beste modu batzuk aurkitu nahi izanez gero (<ph name="BEGIN_LINK_GAA"/>Gemini-ren aplikazioetako jarduerak<ph name="END_LINK_GAA"/>, esaterako), joan <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> helbidera</translation>
 <translation id="8077465698530018904">Kendu hautatutako eremua</translation>
 <translation id="8077669823243888800">Gutun-azal txinatarra 8</translation>
 <translation id="8078006011486731853">{0,plural, =1{Isilpeko fitxategia kargatu nahi duzu?}other{Isilpeko fitxategiak kargatu nahi dituzu?}}</translation>
@@ -4233,7 +4233,7 @@ Xehetasun gehiago:
 <translation id="8199437620497683918">Disko optikoa (distiratsua)</translation>
 <translation id="8202097416529803614">Eskaeraren laburpena</translation>
 <translation id="8202370299023114387">Gatazka</translation>
-<translation id="912225951896594871">Brave Bilaketa zerbitzuaren panela</translation>
+<translation id="5927072140642075206">Crux Bilaketa zerbitzuaren panela</translation>
 <translation id="8208363704094329105">300 × 400 mm</translation>
 <translation id="8208629719488976364">Inprimatzen dituzun orrietako edukia eta inprimagailuari buruzko informazioa Google Cloud-i edo hirugarrenei bidaltzen zaizkie, eduki hori azter dezaten. Adibidez, baliteke testuetan kontuzko datuak edo malwarea bilatzea, eta agian enpresaren gidalerroen arabera gordeko dira baita zure administratzailearentzat ikusgai egon ere.</translation>
 <translation id="8210490490377416373">Hautatu gidalerroaren izena</translation>
@@ -4343,7 +4343,7 @@ Xehetasun gehiago:
 <translation id="8371841335382565017">Erakutsi edukia igortzeko gailuen zerrenda</translation>
 <translation id="8371889962595521444">Erroko ziurtagiri pertsonalizatuak</translation>
 <translation id="8374636051559112948">Aldakorra</translation>
-<translation id="2790916299775928255">Brave Bilaketa zerbitzuaren alboko panela</translation>
+<translation id="3330264575743871593">Crux Bilaketa zerbitzuaren alboko panela</translation>
 <translation id="8377507422902936905">Eskaerak</translation>
 <translation id="837840316697671463">Fitxategi bat gailuan aurkitzen ez baduzu, bila ezazu <ph name="CLOUD_PROVIDER"/> zerbitzuan.</translation>
 <translation id="8378714024927312812">Erakundeak kudeatzen du</translation>
@@ -4392,7 +4392,7 @@ Xehetasun gehiago:
 <translation id="8449155699563577224">43,18 × 60,96 cm (17 × 24 in)</translation>
 <translation id="8449836157089738489">Ireki guztiak beste fitxa talde batean</translation>
 <translation id="8451518040456311377">Gorde eta bete nortasun-agiriak</translation>
-<translation id="1785963607001474601">Administratzaileak profilean eta arakatzailean aldaketak egin ditzake, baita txostenen bidez arakatzaileari buruzko informazioa aztertu eta beharrezko beste zeregin batzuk gauzatu ere. Baliteke gailu honetako jarduerak Brave-tik kanpo ere kudeatzea.  <ph name="BEGIN_LINK"/>Lortu informazio gehiago<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">Administratzaileak profilean eta arakatzailean aldaketak egin ditzake, baita txostenen bidez arakatzaileari buruzko informazioa aztertu eta beharrezko beste zeregin batzuk gauzatu ere. Baliteke gailu honetako jarduerak Crux-tik kanpo ere kudeatzea.  <ph name="BEGIN_LINK"/>Lortu informazio gehiago<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">Pantailaren behealdean ainguratutako orria itxita dago.</translation>
 <translation id="8456775115498700722">Orain, <ph name="CARD_ISSUER_NAME"/> zerbitzuko txartelak automatikoki bete ditzakezu, <ph name="CARD_ISSUER_NAME"/> zerbitzuko kontua Google Pay-rekin lotuta dagoelako.</translation>
 <translation id="8457125768502047971">Zehaztugabea</translation>
@@ -4560,7 +4560,7 @@ Xehetasun gehiago:
 <translation id="8776789089819232268">Zure eskaera guztiak</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">Betetze automatiko hobetua erabiltzeko eskaera bat egiten duzunean, erabilera-datuak, eskaerak eta orriaren xehetasunak Crux-rekin partekatzen dira, betetze automatikoaren erabilera hobetzeko</translation>
-<translation id="514805123051954646">Orria itzultzeko botoia: aktiba ezazu orria Brave Translate-rekin itzultzeko</translation>
+<translation id="7291863172924635051">Orria itzultzeko botoia: aktiba ezazu orria Crux Translate-rekin itzultzeko</translation>
 <translation id="8790007591277257123">&amp;Berregin ezabatzea</translation>
 <translation id="8790668801880409584">Gorde eta bete bidaiari buruzko informazioa</translation>
 <translation id="8792272652220298572">Plastikoa (distiratsua)</translation>
@@ -4724,7 +4724,7 @@ Xehetasun gehiago:
 <translation id="9073799351042754113">Webgune honi buruzko segurtasun-abisuak desaktibatzea aukeratu duzu.</translation>
 <translation id="907426083053157749"><ph name="MANUFACTURER"/> fabrikatzaileko telefonoa</translation>
 <translation id="9075717835386447447">Marroi argia</translation>
-<translation id="8582968438435503394">Iradokizunak eskaintzeko eta eginbidea hobetzeko, orriaren URLa eta edukia Brave-rekin partekatzen dira. Edonoiz alda dezakezu iritziz. <ph name="LEARN_MORE"/>.</translation>
+<translation id="8582968438435503394">Iradokizunak eskaintzeko eta eginbidea hobetzeko, orriaren URLa eta edukia Crux-rekin partekatzen dira. Edonoiz alda dezakezu iritziz. <ph name="LEARN_MORE"/>.</translation>
 <translation id="9078964945751709336">Informazio gehiago behar da</translation>
 <translation id="9080712759204168376">Eskaeraren laburpena</translation>
 <translation id="908365381820697818">Orain, Gmail-eko eta beste zerbitzu batzuetako informazioa aurkitu eta bete dezakezu</translation>
@@ -4783,11 +4783,11 @@ Xehetasun gehiago:
 <translation id="9173995187295789444">Bluetooth bidezko gailuak bilatzen…</translation>
 <translation id="917450738466192189">Zerbitzariaren ziurtagiriak ez du balio.</translation>
 <translation id="9174917557437862841">Fitxa aldatzeko botoia. Fitxa honetara joateko, sakatu Sartu.</translation>
-<translation id="9177283544810807743">PDFa ez da erabilerraza. Testua ateratzen, Brave-ren AA erabilita.</translation>
+<translation id="9177283544810807743">PDFa ez da erabilerraza. Testua ateratzen, Crux-ren AA erabilita.</translation>
 <translation id="3098241273721250508">Kudeatu ordainketak eta kreditu-txartelari buruzko informazioa Crux-ren ezarpenetan</translation>
 <translation id="9179766227052716237">Zure erakundearen mezua: "<ph name="CUSTOM_MESSAGE"/>"</translation>
 <translation id="9179907736442194268">Jaso posta elektroniko bidezko alertak webguneren batean prezioa jaisten bada</translation>
-<translation id="9183302530794969518">Brave Dokumentuak</translation>
+<translation id="9183302530794969518">Crux Dokumentuak</translation>
 <translation id="9183425211371246419">Onartzen ez den protokolo bat darabil <ph name="HOST_NAME"/> webguneak.</translation>
 <translation id="918454845714257218">Begiratu <ph name="SIDE_OF_CARD"/>n dagoen kodeari eta saiatu berriro</translation>
 <translation id="6899018320627979903">Crux arakatzaile lehenetsi gisa ezartzeko botoia: aktiba ezazu Crux sistemaren arakatzaile lehenetsi gisa ezartzeko</translation>
@@ -4835,7 +4835,7 @@ Xehetasun gehiago:
 <translation id="824628489823658384">Sarbide-gakoa • Crux Password Manager</translation>
 <translation id="952165179818196872">Gehitu <ph name="PROVIDER"/> aplikazioz aldatu gabe ordaintzeko</translation>
 <translation id="955429569736351433">EBa erabil daiteke</translation>
-<translation id="5304496750543377984">Gidalerro honi lotuta ez egotea aukeratu nahi baduzu, joan <ph name="BEGIN_LINK"/>Brave-ren sinkronizazioaren ezarpenetara<ph name="END_LINK"/>.</translation>
+<translation id="6704202444804262781">Gidalerro honi lotuta ez egotea aukeratu nahi baduzu, joan <ph name="BEGIN_LINK"/>Crux-ren sinkronizazioaren ezarpenetara<ph name="END_LINK"/>.</translation>
 <translation id="95721182352849470">Horia</translation>
 <translation id="958952958906914932">Beste gailuetako fitxa gehiago</translation>
 <translation id="961372935451193190">Fitxak eta fitxategiak</translation>

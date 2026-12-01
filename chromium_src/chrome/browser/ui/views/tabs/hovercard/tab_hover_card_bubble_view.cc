@@ -8,7 +8,7 @@
 #include <string>
 
 #include "base/strings/strcat.h"
-#include "brave/browser/ui/brave_scheme_utils.h"
+#include "crux/browser/ui/crux_scheme_utils.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/color/chrome_color_id.h"
 #include "chrome/browser/ui/layout_constants.h"
@@ -24,13 +24,13 @@
 
 #include <chrome/browser/ui/views/tabs/hovercard/tab_hover_card_bubble_view.cc>
 
-// BraveTabCardView ------------------------------------------------------------
-class BraveTabCardView
+// CruxTabCardView ------------------------------------------------------------
+class CruxTabCardView
     : public TabHoverCardBubbleView_ChromiumImpl::TabCardView {
-  METADATA_HEADER(BraveTabCardView,
+  METADATA_HEADER(CruxTabCardView,
                   TabHoverCardBubbleView_ChromiumImpl::TabCardView)
  public:
-  explicit BraveTabCardView(TabHoverCardBubbleView_ChromiumImpl* bubble_view)
+  explicit CruxTabCardView(TabHoverCardBubbleView_ChromiumImpl* bubble_view)
       : TabCardView(bubble_view) {
     auto domain_label_index = GetIndexOf(domain_label_);
     CHECK(domain_label_index);
@@ -50,7 +50,7 @@ class BraveTabCardView
     container_label_->SetBorder(
         views::CreateEmptyBorder(gfx::Insets::TLBR(2, 4, 2, 7)));
   }
-  ~BraveTabCardView() override = default;
+  ~CruxTabCardView() override = default;
 
   void UpdateContent(const HoverCardAnchorTarget* anchor_target) override {
     TabCardView::UpdateContent(anchor_target);
@@ -90,30 +90,30 @@ class BraveTabCardView
   raw_ptr<views::LabelButton> container_label_ = nullptr;
 };
 
-BEGIN_METADATA(BraveTabCardView)
+BEGIN_METADATA(CruxTabCardView)
 END_METADATA
 
 // TabHoverCardBubbleView_ChromiumImpl -----------------------------------------
 std::unique_ptr<TabHoverCardBubbleView_ChromiumImpl::TabCardView>
 TabHoverCardBubbleView_ChromiumImpl::CreateTabCardView() {
   // Called from the constructor before anything reads `corner_radius_`. Match
-  // the tab radius instead of Emphasis::kHigh, which Brave keeps at 4 for the
+  // the tab radius instead of Emphasis::kHigh, which Crux keeps at 4 for the
   // Linux window corners.
   corner_radius_ = tabs::kTabBorderRadius;
-  return std::make_unique<BraveTabCardView>(this);
+  return std::make_unique<CruxTabCardView>(this);
 }
 
 bool TabHoverCardBubbleView_ChromiumImpl::HasThumbnailView() const {
   return tab_card_view_->thumbnail_view() != nullptr;
 }
 
-void TabHoverCardBubbleView_ChromiumImpl::BraveUpdateCardContent(
+void TabHoverCardBubbleView_ChromiumImpl::CruxUpdateCardContent(
     const HoverCardAnchorTarget* anchor_target) {
   TabHoverCardBubbleView_ChromiumImpl::UpdateCardContent(anchor_target);
-  // Replace chrome:// with brave://. Since this is purely in the UI we can
+  // Replace chrome:// with crux://. Since this is purely in the UI we can
   // just do a sub-string replacement instead of parsing into GURL.
   auto domain = std::u16string(tab_card_view_->domain_label()->GetText());
-  if (brave_utils::ReplaceChromeToBraveScheme(domain)) {
+  if (crux_utils::ReplaceChromeToCruxScheme(domain)) {
     tab_card_view_->domain_label()->SetData({domain, /*is_filename*/ false});
   }
 }
@@ -121,7 +121,7 @@ void TabHoverCardBubbleView_ChromiumImpl::BraveUpdateCardContent(
 // TabHoverCardBubbleView ------------------------------------------------------
 void TabHoverCardBubbleView::UpdateCardContent(
     const HoverCardAnchorTarget* anchor_target) {
-  BraveUpdateCardContent(anchor_target);
+  CruxUpdateCardContent(anchor_target);
 }
 
 void TabHoverCardBubbleView::SetTargetTabImage(gfx::ImageSkia preview_image) {
@@ -142,7 +142,7 @@ BEGIN_METADATA(TabHoverCardBubbleView)
 END_METADATA
 
 views::LabelButton* TabHoverCardBubbleView::GetContainerLabelForTesting() {
-  return views::AsViewClass<BraveTabCardView>(
+  return views::AsViewClass<CruxTabCardView>(
              GetTabCardViewForTesting())  // IN-TEST
       ->container_label_for_testing();    // IN-TEST
 }

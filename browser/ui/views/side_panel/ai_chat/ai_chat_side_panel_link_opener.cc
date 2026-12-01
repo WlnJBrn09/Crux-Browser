@@ -3,12 +3,12 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/views/side_panel/ai_chat/ai_chat_side_panel_link_opener.h"
+#include "crux/browser/ui/views/side_panel/ai_chat/ai_chat_side_panel_link_opener.h"
 
 #include <memory>
 #include <utility>
 
-#include "brave/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/features.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/navigator/browser_navigator.h"
 #include "chrome/browser/ui/navigator/browser_navigator_params.h"

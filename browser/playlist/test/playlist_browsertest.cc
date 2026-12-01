@@ -14,24 +14,24 @@
 #include "base/test/run_until.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/test/test_future.h"
-#include "brave/app/brave_command_ids.h"
-#include "brave/browser/playlist/playlist_service_factory.h"
-#include "brave/browser/ui/sidebar/sidebar_service_factory.h"
-#include "brave/browser/ui/views/location_bar/brave_location_bar_view.h"
-#include "brave/browser/ui/views/playlist/playlist_add_bubble_view.h"
-#include "brave/browser/ui/views/playlist/playlist_bubble_view.h"
-#include "brave/browser/ui/views/playlist/playlist_bubbles_controller.h"
-#include "brave/browser/ui/views/side_panel/playlist/playlist_side_panel_coordinator.h"
-#include "brave/components/constants/brave_paths.h"
-#include "brave/components/playlist/content/browser/media_detector_component_manager.h"
-#include "brave/components/playlist/content/browser/playlist_constants.h"
-#include "brave/components/playlist/content/browser/playlist_media_handler.h"
-#include "brave/components/playlist/content/browser/playlist_service.h"
-#include "brave/components/playlist/content/browser/playlist_tab_helper.h"
-#include "brave/components/playlist/core/common/features.h"
-#include "brave/components/playlist/core/common/mojom/playlist.mojom.h"
-#include "brave/components/playlist/core/common/pref_names.h"
-#include "brave/components/sidebar/browser/sidebar_service.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/browser/playlist/playlist_service_factory.h"
+#include "crux/browser/ui/sidebar/sidebar_service_factory.h"
+#include "crux/browser/ui/views/location_bar/crux_location_bar_view.h"
+#include "crux/browser/ui/views/playlist/playlist_add_bubble_view.h"
+#include "crux/browser/ui/views/playlist/playlist_bubble_view.h"
+#include "crux/browser/ui/views/playlist/playlist_bubbles_controller.h"
+#include "crux/browser/ui/views/side_panel/playlist/playlist_side_panel_coordinator.h"
+#include "crux/components/constants/crux_paths.h"
+#include "crux/components/playlist/content/browser/media_detector_component_manager.h"
+#include "crux/components/playlist/content/browser/playlist_constants.h"
+#include "crux/components/playlist/content/browser/playlist_media_handler.h"
+#include "crux/components/playlist/content/browser/playlist_service.h"
+#include "crux/components/playlist/content/browser/playlist_tab_helper.h"
+#include "crux/components/playlist/core/common/features.h"
+#include "crux/components/playlist/core/common/mojom/playlist.mojom.h"
+#include "crux/components/playlist/core/common/pref_names.h"
+#include "crux/components/sidebar/browser/sidebar_service.h"
 #include "chrome/app/chrome_command_ids.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/resource_coordinator/lifecycle_unit_state.mojom.h"
@@ -140,7 +140,7 @@ class PlaylistBrowserTest : public PlatformBrowserTest {
 
   virtual void SetUpHTTPSServer() {
     base::FilePath test_data_dir;
-    ASSERT_TRUE(base::PathService::Get(brave::DIR_TEST_DATA, &test_data_dir));
+    ASSERT_TRUE(base::PathService::Get(crux::DIR_TEST_DATA, &test_data_dir));
 
     https_server_ = std::make_unique<net::EmbeddedTestServer>(
         net::test_server::EmbeddedTestServer::TYPE_HTTPS);
@@ -243,7 +243,7 @@ IN_PROC_BROWSER_TEST_F(PlaylistBrowserTest, AddItemsToList) {
                                      GetURL("/playlist/site_with_video.html")));
 
   BrowserView* browser_view = BrowserView::GetBrowserViewForBrowser(browser());
-  auto* location_bar_view = views::AsViewClass<BraveLocationBarView>(
+  auto* location_bar_view = views::AsViewClass<CruxLocationBarView>(
       browser_view->GetLocationBarView());
   auto playlist_icon = GetPlaylistIcon();
   // Checks if the page action icon shows up on a site with videos.
@@ -536,7 +536,7 @@ IN_PROC_BROWSER_TEST_F(
       )html");
 
   auto* browser_view = BrowserView::GetBrowserViewForBrowser(browser());
-  auto* location_bar_view = views::AsViewClass<BraveLocationBarView>(
+  auto* location_bar_view = views::AsViewClass<CruxLocationBarView>(
       browser_view->GetLocationBarView());
   auto playlist_icon = GetPlaylistIcon();
   auto* playlist_tab_helper = playlist::PlaylistTabHelper::From(
@@ -584,7 +584,7 @@ IN_PROC_BROWSER_TEST_F(PlaylistBrowserTestWithSitesUsingMediaSource,
       )html");
 
   auto* browser_view = BrowserView::GetBrowserViewForBrowser(browser());
-  auto* location_bar_view = views::AsViewClass<BraveLocationBarView>(
+  auto* location_bar_view = views::AsViewClass<CruxLocationBarView>(
       browser_view->GetLocationBarView());
   auto playlist_icon = GetPlaylistIcon();
   auto* playlist_tab_helper = playlist::PlaylistTabHelper::From(
@@ -637,7 +637,7 @@ IN_PROC_BROWSER_TEST_F(
       )html");
 
   auto* browser_view = BrowserView::GetBrowserViewForBrowser(browser());
-  auto* location_bar_view = views::AsViewClass<BraveLocationBarView>(
+  auto* location_bar_view = views::AsViewClass<CruxLocationBarView>(
       browser_view->GetLocationBarView());
   auto playlist_icon = GetPlaylistIcon();
   auto* playlist_tab_helper = playlist::PlaylistTabHelper::From(

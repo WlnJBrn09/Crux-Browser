@@ -10,13 +10,13 @@
 #include "components/search_engines/template_url_starter_pack_data.h"
 #include "ui/gfx/vector_icon_types.h"
 
-// Defined in brave/browser/ui/views/location_bar.
-const gfx::VectorIcon& GetAskBraveSearchStarterPackIcon();
+// Defined in crux/browser/ui/views/location_bar.
+const gfx::VectorIcon& GetAskCruxSearchStarterPackIcon();
 
-// Sets the icon that is displayed when a Brave-defined starter pack engine is
+// Sets the icon that is displayed when a Crux-defined starter pack engine is
 // active.
-#define kAiMode kAskBraveSearch) {                              \
-    vector_icon = &GetAskBraveSearchStarterPackIcon();          \
+#define kAiMode kAskCruxSearch) {                              \
+    vector_icon = &GetAskCruxSearchStarterPackIcon();          \
     /* NOLINTNEXTLINE */                                        \
   } else if (template_url && template_url->starter_pack_id() == \
                                  template_url_starter_pack_data::StarterPackId::kAiMode

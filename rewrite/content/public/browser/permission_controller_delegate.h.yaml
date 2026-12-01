@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Declare `GetPermissionResultForEmbeddedRequester()`.
 
-      Brave Wallet reads its account permissions for a per-account origin
+      Crux Wallet reads its account permissions for a per-account origin
       derived from the frame's, with the frame's own checks (permissions
       policy, document state). Only `permissions::PermissionManager`
       implements it; the default, in the `chromium_src` override, denies.

@@ -12,24 +12,24 @@
 // rewrite/chrome/browser/passage_embeddings/
 // passage_embedder_model_observer_factory.cc.yaml.
 
-#include "brave/components/local_ai/buildflags/buildflags.h"
+#include "crux/components/local_ai/buildflags/buildflags.h"
 #include "chrome/browser/profiles/profile.h"
 #include "content/public/browser/browser_context.h"
 
 #if BUILDFLAG(ENABLE_LOCAL_AI)
-// Implemented in //brave/browser/history_embeddings:status. Returns the setting
+// Implemented in //crux/browser/history_embeddings:status. Returns the setting
 // the profile's embedding services were built with. Forward declared to keep
-// this override free of a compile-time dependency on //brave.
-bool BraveHistoryEmbeddingsEnabledAtStartup(Profile* profile);
+// this override free of a compile-time dependency on //crux.
+bool CruxHistoryEmbeddingsEnabledAtStartup(Profile* profile);
 #endif  // BUILDFLAG(ENABLE_LOCAL_AI)
 
 namespace passage_embeddings {
 namespace {
 
-bool BraveShouldBuildPassageEmbedderModelObserver(
+bool CruxShouldBuildPassageEmbedderModelObserver(
     content::BrowserContext* context) {
 #if BUILDFLAG(ENABLE_LOCAL_AI)
-  return BraveHistoryEmbeddingsEnabledAtStartup(
+  return CruxHistoryEmbeddingsEnabledAtStartup(
       Profile::FromBrowserContext(context));
 #else
   return false;

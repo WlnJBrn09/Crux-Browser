@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_IPFS_IPFS_UTILS_H_
-#define BRAVE_COMPONENTS_IPFS_IPFS_UTILS_H_
+#ifndef CRUX_COMPONENTS_IPFS_IPFS_UTILS_H_
+#define CRUX_COMPONENTS_IPFS_IPFS_UTILS_H_
 
 #include "base/containers/span.h"
 #include "build/build_config.h"
@@ -20,4 +20,4 @@ bool TranslateIPFSURI(const GURL& url, GURL* new_url, bool use_subdomain);
 GURL ContentHashToCIDv1URL(base::span<const uint8_t> contenthash);
 }  // namespace ipfs
 
-#endif  // BRAVE_COMPONENTS_IPFS_IPFS_UTILS_H_
+#endif  // CRUX_COMPONENTS_IPFS_IPFS_UTILS_H_

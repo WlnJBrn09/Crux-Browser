@@ -12,7 +12,7 @@ namespace {
 constexpr base::TimeDelta kMaxCookieExpiration =
     base::Days(30 * 6);  // 6 months
 
-base::Time BraveCanonExpiration(const base::Time& expiry_date,
+base::Time CruxCanonExpiration(const base::Time& expiry_date,
                                 const base::Time& creation_date) {
   const base::Time max_expiration = creation_date + kMaxCookieExpiration;
 
@@ -21,9 +21,9 @@ base::Time BraveCanonExpiration(const base::Time& expiry_date,
 
 }  // namespace
 
-#define BRAVE_CANONICAL_COOKIE_VALIDATE_AND_ADJUST_EXPIRY_DATE \
+#define CRUX_CANONICAL_COOKIE_VALIDATE_AND_ADJUST_EXPIRY_DATE \
   if ((true))                                                  \
-    return BraveCanonExpiration(expiry_date, fixed_creation_date);
+    return CruxCanonExpiration(expiry_date, fixed_creation_date);
 
 #include <net/cookies/canonical_cookie.cc>
-#undef BRAVE_CANONICAL_COOKIE_VALIDATE_AND_ADJUST_EXPIRY_DATE
+#undef CRUX_CANONICAL_COOKIE_VALIDATE_AND_ADJUST_EXPIRY_DATE

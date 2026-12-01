@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/tabs/dragging/dragging_tabs_session.h b/chrome/browser/ui/views/tabs/dragging/dragging_tabs_session.h
-index 395eb062b3e95e4fcba3d112206a86456526a63e..d7298891751c366624d2d762b2daabc019f6fa13 100644
+index 395eb062b3e95e4fcba3d112206a86456526a63e..618299d91a2d24ef6bfe217a593d328f76d8844b 100644
 --- a/chrome/browser/ui/views/tabs/dragging/dragging_tabs_session.h
 +++ b/chrome/browser/ui/views/tabs/dragging/dragging_tabs_session.h
 @@ -14,7 +14,7 @@
@@ -32,7 +32,7 @@ index 395eb062b3e95e4fcba3d112206a86456526a63e..d7298891751c366624d2d762b2daabc0
 +  base::PassKey<DraggingTabsSession_ChromiumImpl> GetPassKey();
  
   private:
-+  friend DraggingTabsSessionBrave;
++  friend DraggingTabsSessionCrux;
    void MoveAttachedImpl(gfx::Point point_in_screen, bool just_attached);
  
    // Retrieves the bounds of the dragged tabs relative to the attached

@@ -14,10 +14,10 @@
 namespace speech {
 
 // Forward declared to avoid adding a compile-time dependency.
-// Implementation is provided by //brave/browser/speech:chromium_impl.
-media::mojom::SpeechRecognitionQuality ToBraveOnDeviceSpeechQuality(
+// Implementation is provided by //crux/browser/speech:chromium_impl.
+media::mojom::SpeechRecognitionQuality ToCruxOnDeviceSpeechQuality(
     media::mojom::SpeechRecognitionQuality quality);
-bool MaybePromptOrCancelBraveOnDeviceSpeechInstall(
+bool MaybePromptOrCancelCruxOnDeviceSpeechInstall(
     bool frame_can_use_on_device_speech,
     base::WeakPtr<OnDeviceSpeechRecognitionImpl> impl,
     const std::vector<std::string>& languages,

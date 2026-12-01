@@ -1,5 +1,5 @@
 diff --git a/components/browsing_data/core/browsing_data_utils.cc b/components/browsing_data/core/browsing_data_utils.cc
-index f7f199c48fd54b209c23f8d55acd4f481731eb3e..7b5a2a71260ca6e9ebcda02e4755045dbf6bd355 100644
+index f7f199c48fd54b209c23f8d55acd4f481731eb3e..af529c7ae63f352e8213139406ff6272653b2833 100644
 --- a/components/browsing_data/core/browsing_data_utils.cc
 +++ b/components/browsing_data/core/browsing_data_utils.cc
 @@ -370,6 +370,11 @@ const char* GetTimePeriodPreferenceName() {
@@ -7,8 +7,8 @@ index f7f199c48fd54b209c23f8d55acd4f481731eb3e..7b5a2a71260ca6e9ebcda02e4755045d
                                         std::string* out_pref) {
    switch (data_type) {
 +#if BUILDFLAG(ENABLE_AI_CHAT)
-+    case BrowsingDataType::BRAVE_AI_CHAT:
-+      *out_pref = prefs::kDeleteBraveLeoHistory;
++    case BrowsingDataType::CRUX_AI_CHAT:
++      *out_pref = prefs::kDeleteCruxLeoHistory;
 +      return true;
 +#endif
      case BrowsingDataType::HISTORY:

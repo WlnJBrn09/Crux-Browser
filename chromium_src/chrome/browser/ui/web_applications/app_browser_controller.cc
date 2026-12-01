@@ -5,7 +5,7 @@
 
 #include "chrome/browser/ui/web_applications/app_browser_controller.h"
 
-#include "brave/browser/ui/brave_scheme_utils.h"
+#include "crux/browser/ui/crux_scheme_utils.h"
 
 #define FormatUrlOrigin FormatUrlOrigin_ChromiumImpl
 #include <chrome/browser/ui/web_applications/app_browser_controller.cc>
@@ -18,7 +18,7 @@ std::u16string AppBrowserController::FormatUrlOrigin(
     const GURL& url,
     url_formatter::FormatUrlTypes format_types) {
   std::u16string url_string = FormatUrlOrigin_ChromiumImpl(url, format_types);
-  brave_utils::ReplaceChromeToBraveScheme(url_string);
+  crux_utils::ReplaceChromeToCruxScheme(url_string);
 
   return url_string;
 }

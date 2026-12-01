@@ -14,8 +14,8 @@
 #include "base/task/single_thread_task_runner.h"
 #include "base/test/test_timeouts.h"
 #include "base/time/time.h"
-#include "brave/browser/ephemeral_storage/ephemeral_storage_browsertest.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_utils.h"
+#include "crux/browser/ephemeral_storage/ephemeral_storage_browsertest.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_utils.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/tabs/tab_enums.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
@@ -360,7 +360,7 @@ IN_PROC_BROWSER_TEST_F(BlobUrlPartitionEnabledBrowserTest,
 
 // Tests for the blob: URL scheme, originally implemented in
 // content/browser/blob_storage/blob_url_browsertest.cc,
-// migrated from content_browsertests to brave_browser_tests.
+// migrated from content_browsertests to crux_browser_tests.
 class BlobUrlBrowserTest : public BlobUrlBrowserTestBase,
                            public testing::WithParamInterface<bool> {
  public:

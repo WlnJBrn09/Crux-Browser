@@ -3,14 +3,14 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
 
-#include "brave/components/de_amp/common/features.h"
+#include "crux/components/de_amp/common/features.h"
 
 #include "build/build_config.h"
 
 namespace de_amp::features {
 
-// When enabled, Brave will try to de-AMP a page i.e. load the canonical,
+// When enabled, Crux will try to de-AMP a page i.e. load the canonical,
 // non-AMP version if the page is an AMP page.
-BASE_FEATURE(kBraveDeAMP, base::FEATURE_ENABLED_BY_DEFAULT);
+BASE_FEATURE(kCruxDeAMP, base::FEATURE_ENABLED_BY_DEFAULT);
 
 }  // namespace de_amp::features

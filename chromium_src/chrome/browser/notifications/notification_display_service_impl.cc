@@ -7,32 +7,32 @@
 
 #include <memory>
 
-#include "brave/components/brave_ads/buildflags/buildflags.h"
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
+#include "crux/components/crux_ads/buildflags/buildflags.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
 #include "build/build_config.h"
 #include "chrome/browser/profiles/profile.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
-#include "brave/browser/notifications/ads_notification_handler.h"
+#if BUILDFLAG(ENABLE_CRUX_ADS)
+#include "crux/browser/notifications/ads_notification_handler.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET) && !BUILDFLAG(IS_ANDROID)
-#include "brave/browser/brave_wallet/notifications/brave_wallet_notification_handler.h"
+#if BUILDFLAG(ENABLE_CRUX_WALLET) && !BUILDFLAG(IS_ANDROID)
+#include "crux/browser/crux_wallet/notifications/crux_wallet_notification_handler.h"
 #endif
 
 namespace {
 
-void AddBraveNotificationHandlers(NotificationDisplayServiceImpl& service,
+void AddCruxNotificationHandlers(NotificationDisplayServiceImpl& service,
                                   Profile& profile) {
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
+#if BUILDFLAG(ENABLE_CRUX_ADS)
   service.AddNotificationHandler(
-      NotificationHandler::Type::BRAVE_ADS,
-      std::make_unique<brave_ads::AdsNotificationHandler>(profile));
+      NotificationHandler::Type::CRUX_ADS,
+      std::make_unique<crux_ads::AdsNotificationHandler>(profile));
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_WALLET) && !BUILDFLAG(IS_ANDROID)
+#if BUILDFLAG(ENABLE_CRUX_WALLET) && !BUILDFLAG(IS_ANDROID)
   service.AddNotificationHandler(
-      NotificationHandler::Type::BRAVE_WALLET,
-      std::make_unique<brave_wallet::BraveWalletNotificationHandler>(profile));
+      NotificationHandler::Type::CRUX_WALLET,
+      std::make_unique<crux_wallet::CruxWalletNotificationHandler>(profile));
 #endif
 }
 

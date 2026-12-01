@@ -8,7 +8,7 @@ import './config.js'
 import {
   RegisterPolymerComponentReplacement,
   RegisterPolymerTemplateModifications
-} from 'chrome://resources/brave/polymer_overriding.js'
+} from 'chrome://resources/crux/polymer_overriding.js'
 import {getTrustedHTML} from 'chrome://resources/js/static_types.js'
 
 import {loadTimeData} from '../i18n_setup.js'
@@ -39,7 +39,7 @@ RegisterPolymerTemplateModifications({
       'afterend',
       getTrustedHTML`
         <div class="cr-row first line-only">
-          <h2 id="braveShields"></h2>
+          <h2 id="cruxShields"></h2>
         </div>
         <settings-site-settings-list id="basicShieldsList"
           category-list="[[lists_.shieldsBasic]]"
@@ -47,7 +47,7 @@ RegisterPolymerTemplateModifications({
         </settings-site-settings-list>
       `)
     const siteSettingsShieldsTitle =
-      templateContent.getElementById('braveShields')
+      templateContent.getElementById('cruxShields')
     if (!siteSettingsShieldsTitle) {
       console.error('[Settings] Couldn\'t find shields title')
     } else {
@@ -59,7 +59,7 @@ RegisterPolymerTemplateModifications({
 
 RegisterPolymerComponentReplacement(
   'settings-site-settings-page',
-  class BraveSiteSettingsComponent extends SettingsSiteSettingsPageElement {
+  class CruxSiteSettingsComponent extends SettingsSiteSettingsPageElement {
     static override get properties() {
       const properties = SettingsSiteSettingsPageElement.properties
       if (!properties || !properties.lists_ || !properties.lists_.value) {
@@ -127,28 +127,28 @@ RegisterPolymerComponentReplacement(
                 googleSignInItem)
             }
             // <if expr="enable_ai_chat">
-            const isOpenAIChatFromBraveSearchEnabled =
-              loadTimeData.getBoolean('isOpenAIChatFromBraveSearchEnabled')
-            if (isOpenAIChatFromBraveSearchEnabled) {
+            const isOpenAIChatFromCruxSearchEnabled =
+              loadTimeData.getBoolean('isOpenAIChatFromCruxSearchEnabled')
+            if (isOpenAIChatFromCruxSearchEnabled) {
               currentIndex++
               const AIChatItem = {
-                route: routes.SITE_SETTINGS_BRAVE_OPEN_AI_CHAT,
-                id: ContentSettingsTypes.BRAVE_OPEN_AI_CHAT,
-                label: 'siteSettingsBraveOpenAIChat',
-                icon: 'product-brave-leo',
-                enabledLabel: 'siteSettingsBraveOpenAIChatAsk',
-                disabledLabel: 'siteSettingsBraveOpenAIChatBlock'
+                route: routes.SITE_SETTINGS_CRUX_OPEN_AI_CHAT,
+                id: ContentSettingsTypes.CRUX_OPEN_AI_CHAT,
+                label: 'siteSettingsCruxOpenAIChat',
+                icon: 'leo-chat',
+                enabledLabel: 'siteSettingsCruxOpenAIChatAsk',
+                disabledLabel: 'siteSettingsCruxOpenAIChatBlock'
               }
               lists.permissionsAdvanced.splice(currentIndex, 0,
                 AIChatItem)
             }
             // </if>
-            // <if expr="enable_brave_wallet">
+            // <if expr="enable_crux_wallet">
             const isCardanoDappSupportFeatureEnabled =
               loadTimeData.getBoolean('isCardanoDappSupportFeatureEnabled')
-            const isBraveWalletAllowed =
-              loadTimeData.getBoolean('isBraveWalletAllowed')
-            if (isBraveWalletAllowed) {
+            const isCruxWalletAllowed =
+              loadTimeData.getBoolean('isCruxWalletAllowed')
+            if (isCruxWalletAllowed) {
               currentIndex++
               const ethereumItem = {
                 route: routes.SITE_SETTINGS_ETHEREUM,
@@ -188,7 +188,7 @@ RegisterPolymerComponentReplacement(
         ;(lists as unknown as {shieldsBasic: unknown[]}).shieldsBasic = [
           {
             route: routes.SITE_SETTINGS_SHIELDS_STATUS,
-            id: ContentSettingsTypes.BRAVE_SHIELDS,
+            id: ContentSettingsTypes.CRUX_SHIELDS,
             label: 'siteSettingsShieldsStatus',
             icon: 'shield-done',
             enabledLabel: 'siteSettingsShieldsDescription',

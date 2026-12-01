@@ -10,7 +10,7 @@ substitutions:
       migrated image search to Lens. We disable the lense so the upstream code
       falls through to the no longer working URL. Override the condition to
       always use the new Lens URL even though the Lens feature is turned off in
-      Brave.
+      Crux.
 
     regex:
       re_pattern:

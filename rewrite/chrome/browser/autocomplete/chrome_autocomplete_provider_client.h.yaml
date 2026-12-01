@@ -4,9 +4,9 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Return the profile's Brave semantic history search.
+  - description: Return the profile's Crux semantic history search.
     add_to_public:
       class_name: ChromeAutocompleteProviderClient
       code: |-
         history_embeddings::HistoryEmbeddingsSearch*
-        GetBraveHistoryEmbeddingsSearch() override;
+        GetCruxHistoryEmbeddingsSearch() override;

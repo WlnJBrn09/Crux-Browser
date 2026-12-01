@@ -3,18 +3,18 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_SIDE_PANEL_SIDE_PANEL_WEB_UI_VIEW_UTILS_H_
-#define BRAVE_BROWSER_UI_VIEWS_SIDE_PANEL_SIDE_PANEL_WEB_UI_VIEW_UTILS_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_SIDE_PANEL_SIDE_PANEL_WEB_UI_VIEW_UTILS_H_
+#define CRUX_BROWSER_UI_VIEWS_SIDE_PANEL_SIDE_PANEL_WEB_UI_VIEW_UTILS_H_
 
 class GURL;
 
-namespace brave {
+namespace crux {
 
 // Helper function to determine if context menus should be enabled for the given
 // URL Returns true for AI Chat URLs to enable features like spell check,
 // copy/paste, etc.
 bool ShouldEnableContextMenu(const GURL& url);
 
-}  // namespace brave
+}  // namespace crux
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_SIDE_PANEL_SIDE_PANEL_WEB_UI_VIEW_UTILS_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_SIDE_PANEL_SIDE_PANEL_WEB_UI_VIEW_UTILS_H_

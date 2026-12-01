@@ -8,7 +8,7 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#include "brave/components/history_embeddings/core/history_embeddings_search.h"
+#include "crux/components/history_embeddings/core/history_embeddings_search.h"
 
 #include <algorithm>
 #include <tuple>

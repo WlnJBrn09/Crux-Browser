@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_P3A_REGION_H_
-#define BRAVE_COMPONENTS_P3A_REGION_H_
+#ifndef CRUX_COMPONENTS_P3A_REGION_H_
+#define CRUX_COMPONENTS_P3A_REGION_H_
 
 #include <string_view>
 
@@ -19,4 +19,4 @@ RegionIdentifiers GetRegionIdentifiers(std::string_view country_code);
 
 }  // namespace p3a
 
-#endif  // BRAVE_COMPONENTS_P3A_REGION_H_
+#endif  // CRUX_COMPONENTS_P3A_REGION_H_

@@ -1,7 +1,7 @@
 include_rules = [
   "+components/history/core",
-  "+brave/components/history_embeddings/core",
-  "+brave/components/history_embeddings/proto",
+  "+crux/components/history_embeddings/core",
+  "+crux/components/history_embeddings/proto",
   "+components/keyed_service/core",
   "+components/os_crypt/async",
   "+components/page_content_annotations/content",

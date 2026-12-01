@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_PLATFORM_FONTS_FONT_FALLBACK_LIST_H_
-#define BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_PLATFORM_FONTS_FONT_FALLBACK_LIST_H_
+#ifndef CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_PLATFORM_FONTS_FONT_FALLBACK_LIST_H_
+#define CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_PLATFORM_FONTS_FONT_FALLBACK_LIST_H_
 
 #include <third_party/blink/renderer/platform/fonts/font_fallback_list.h>  // IWYU pragma: export
 
@@ -16,7 +16,7 @@ namespace blink {
 class ExecutionContext;
 }
 
-namespace brave {
+namespace crux {
 
 typedef base::RepeatingCallback<bool(blink::ExecutionContext*,
                                      const blink::AtomicString&)>
@@ -25,6 +25,6 @@ typedef base::RepeatingCallback<bool(blink::ExecutionContext*,
 PLATFORM_EXPORT void RegisterAllowFontFamilyCallback(
     AllowFontFamilyCallback callback);
 
-}  // namespace brave
+}  // namespace crux
 
-#endif  // BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_PLATFORM_FONTS_FONT_FALLBACK_LIST_H_
+#endif  // CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_PLATFORM_FONTS_FONT_FALLBACK_LIST_H_

@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/playlist/content/browser/playlist_background_web_contents_helper.h"
+#include "crux/components/playlist/content/browser/playlist_background_web_contents_helper.h"
 
 #include <vector>
 
 #include "base/functional/bind.h"
 #include "base/run_loop.h"
 #include "base/test/gmock_callback_support.h"
-#include "brave/browser/playlist/playlist_service_factory.h"
-#include "brave/browser/playlist/test/mock_playlist_render_frame_observer_configurator.h"
-#include "brave/browser/playlist/test/playlist_unittest_base.h"
-#include "brave/components/playlist/core/common/mojom/playlist.mojom.h"
+#include "crux/browser/playlist/playlist_service_factory.h"
+#include "crux/browser/playlist/test/mock_playlist_render_frame_observer_configurator.h"
+#include "crux/browser/playlist/test/playlist_unittest_base.h"
+#include "crux/components/playlist/core/common/mojom/playlist.mojom.h"
 #include "content/public/browser/render_frame_host.h"
 #include "testing/gmock/include/gmock/gmock.h"
 #include "testing/gtest/include/gtest/gtest.h"

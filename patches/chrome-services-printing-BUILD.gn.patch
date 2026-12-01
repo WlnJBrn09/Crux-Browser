@@ -1,12 +1,12 @@
 diff --git a/chrome/services/printing/BUILD.gn b/chrome/services/printing/BUILD.gn
-index 5faeaee7bf536e2b10bc426490a577f2b1014538..688d40205a65732078bb6ff8d068f13111e26903 100644
+index 5faeaee7bf536e2b10bc426490a577f2b1014538..dce0a8f0d15ad5e05ea2b304ee74741e3789c315 100644
 --- a/chrome/services/printing/BUILD.gn
 +++ b/chrome/services/printing/BUILD.gn
 @@ -2,6 +2,7 @@
  # Use of this source code is governed by a BSD-style license that can be
  # found in the LICENSE file.
  
-+import("//brave/services/printing/sources.gni")
++import("//crux/services/printing/sources.gni")
  import("//printing/buildflags/buildflags.gni")
  import("//testing/test.gni")
  
@@ -14,7 +14,7 @@ index 5faeaee7bf536e2b10bc426490a577f2b1014538..688d40205a65732078bb6ff8d068f131
      "printing_service.cc",
      "printing_service.h",
    ]
-+  sources += brave_services_printing_sources
++  sources += crux_services_printing_sources
  
    deps = [
      "//components/discardable_memory/client",
@@ -22,7 +22,7 @@ index 5faeaee7bf536e2b10bc426490a577f2b1014538..688d40205a65732078bb6ff8d068f131
      "//content/public/utility",
      "//printing",
    ]
-+  deps += brave_services_printing_deps
++  deps += crux_services_printing_deps
  
    public_deps = [
      "//base",

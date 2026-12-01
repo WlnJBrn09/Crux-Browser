@@ -3,23 +3,23 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_TOOLBAR_BOOKMARK_BUTTON_H_
-#define BRAVE_BROWSER_UI_VIEWS_TOOLBAR_BOOKMARK_BUTTON_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_TOOLBAR_BOOKMARK_BUTTON_H_
+#define CRUX_BROWSER_UI_VIEWS_TOOLBAR_BOOKMARK_BUTTON_H_
 
 #include "chrome/browser/ui/views/toolbar/toolbar_button.h"
 #include "ui/base/metadata/metadata_header_macros.h"
 
-namespace brave {
+namespace crux {
 void RestyleBookmarkLabel(views::Label* label);
-}  // namespace brave
+}  // namespace crux
 
-class BraveBookmarkButton : public ToolbarButton {
-  METADATA_HEADER(BraveBookmarkButton, ToolbarButton)
+class CruxBookmarkButton : public ToolbarButton {
+  METADATA_HEADER(CruxBookmarkButton, ToolbarButton)
  public:
-  explicit BraveBookmarkButton(PressedCallback callback);
-  BraveBookmarkButton(const BraveBookmarkButton&) = delete;
-  BraveBookmarkButton& operator=(const BraveBookmarkButton&) = delete;
-  ~BraveBookmarkButton() override;
+  explicit CruxBookmarkButton(PressedCallback callback);
+  CruxBookmarkButton(const CruxBookmarkButton&) = delete;
+  CruxBookmarkButton& operator=(const CruxBookmarkButton&) = delete;
+  ~CruxBookmarkButton() override;
 
   void SetToggled(bool on);
   void UpdateImageAndText();
@@ -31,4 +31,4 @@ class BraveBookmarkButton : public ToolbarButton {
   bool active_ = false;
 };
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_TOOLBAR_BOOKMARK_BUTTON_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_TOOLBAR_BOOKMARK_BUTTON_H_

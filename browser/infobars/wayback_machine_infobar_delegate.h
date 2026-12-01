@@ -3,14 +3,14 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_INFOBARS_WAYBACK_MACHINE_INFOBAR_DELEGATE_H_
-#define BRAVE_BROWSER_INFOBARS_WAYBACK_MACHINE_INFOBAR_DELEGATE_H_
+#ifndef CRUX_BROWSER_INFOBARS_WAYBACK_MACHINE_INFOBAR_DELEGATE_H_
+#define CRUX_BROWSER_INFOBARS_WAYBACK_MACHINE_INFOBAR_DELEGATE_H_
 
 #include <string>
 
 #include "base/functional/callback.h"
 #include "base/timer/timer.h"
-#include "brave/components/brave_wayback_machine/wayback_snapshot_info.h"
+#include "crux/components/crux_wayback_machine/wayback_snapshot_info.h"
 #include "components/infobars/core/infobar_delegate.h"
 
 namespace content {
@@ -86,4 +86,4 @@ class WaybackMachineInfoBarDelegate : public infobars::InfoBarDelegate {
   base::RepeatingClosure countdown_changed_callback_;
 };
 
-#endif  // BRAVE_BROWSER_INFOBARS_WAYBACK_MACHINE_INFOBAR_DELEGATE_H_
+#endif  // CRUX_BROWSER_INFOBARS_WAYBACK_MACHINE_INFOBAR_DELEGATE_H_

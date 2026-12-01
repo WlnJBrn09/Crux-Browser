@@ -4,16 +4,16 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave content settings renderer sources.
+  - description: Add the Crux content settings renderer sources.
     add_literal_to_list:
       target: renderer
       list_name: sources
-      literal: brave_components_content_settings_renderer_sources
-      import: //brave/components/content_settings/renderer/sources.gni
+      literal: crux_components_content_settings_renderer_sources
+      import: //crux/components/content_settings/renderer/sources.gni
 
-  - description: Add the Brave content settings renderer deps.
+  - description: Add the Crux content settings renderer deps.
     add_literal_to_list:
       target: renderer
       list_name: deps
-      literal: brave_components_content_settings_renderer_deps
-      import: //brave/components/content_settings/renderer/sources.gni
+      literal: crux_components_content_settings_renderer_deps
+      import: //crux/components/content_settings/renderer/sources.gni

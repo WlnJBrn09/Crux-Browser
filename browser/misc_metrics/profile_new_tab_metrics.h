@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_MISC_METRICS_PROFILE_NEW_TAB_METRICS_H_
-#define BRAVE_BROWSER_MISC_METRICS_PROFILE_NEW_TAB_METRICS_H_
+#ifndef CRUX_BROWSER_MISC_METRICS_PROFILE_NEW_TAB_METRICS_H_
+#define CRUX_BROWSER_MISC_METRICS_PROFILE_NEW_TAB_METRICS_H_
 
 #include "components/prefs/pref_change_registrar.h"
 
@@ -13,12 +13,12 @@ class PrefService;
 namespace misc_metrics {
 
 inline constexpr char kNewTabPageDefaultHistogramName[] =
-    "Brave.NTP.DefaultPage";
+    "Crux.NTP.DefaultPage";
 
 enum class NewTabPageDefaultType {
   kDashboard = 0,
   kBlank = 1,
-  kHomepageBraveSearch = 2,
+  kHomepageCruxSearch = 2,
   kHomepageGoogle = 3,
   kHomepageDuckDuckGo = 4,
   kHomepageOther = 5,
@@ -42,4 +42,4 @@ class ProfileNewTabMetrics {
 
 }  // namespace misc_metrics
 
-#endif  // BRAVE_BROWSER_MISC_METRICS_PROFILE_NEW_TAB_METRICS_H_
+#endif  // CRUX_BROWSER_MISC_METRICS_PROFILE_NEW_TAB_METRICS_H_

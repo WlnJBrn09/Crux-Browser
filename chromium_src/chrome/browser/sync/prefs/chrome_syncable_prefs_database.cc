@@ -10,7 +10,7 @@
 #include "base/containers/fixed_flat_map.h"
 
 namespace {
-namespace brave_syncable_prefs_ids {
+namespace crux_syncable_prefs_ids {
 enum {
   // Starts at 300000 to avoid clashing with the Chromium's syncable_prefs_ids:
   // chrome_syncable_prefs_database.cc starts at 100000
@@ -23,8 +23,8 @@ enum {
   kProfileContentSettingsExceptionsShieldsCookiesV3 = 300005,
   kProfileContentSettingsExceptionsCosmeticFiltering = 300006,
   kProfileContentSettingsExceptionsFingerprintingV2 = 300007,
-  kProfileContentSettingsExceptionsBraveShields = 300008,
-  kProfileContentSettingsExceptionsBraveSpeedreader = 300009,
+  kProfileContentSettingsExceptionsCruxShields = 300008,
+  kProfileContentSettingsExceptionsCruxSpeedreader = 300009,
   kProfileDefaultContentSettingValuesShieldsAds = 300010,
   kProfileDefaultContentSettingValuesTrackers = 300011,
   kProfileDefaultContentSettingValuesHttpsUpgrades = 300012,
@@ -33,8 +33,8 @@ enum {
   kProfileDefaultContentSettingValuesShieldsCookiesV3 = 300015,
   kProfileDefaultContentSettingValuesCosmeticFiltering = 300016,
   kProfileDefaultContentSettingValuesFingerprintingV2 = 300017,
-  kProfileDefaultContentSettingValuesBraveShields = 300018,
-  kProfileDefaultContentSettingValuesBraveSpeedreader = 300019,
+  kProfileDefaultContentSettingValuesCruxShields = 300018,
+  kProfileDefaultContentSettingValuesCruxSpeedreader = 300019,
   kProfileContentSettingsPartitionedExceptionsShieldsAds = 300020,
   kProfileContentSettingsPartitionedExceptionsTrackers = 300021,
   kProfileContentSettingsPartitionedExceptionsHttpsUpgrades = 300022,
@@ -43,190 +43,190 @@ enum {
   kProfileContentSettingsPartitionedExceptionsShieldsCookiesV3 = 300025,
   kProfileContentSettingsPartitionedExceptionsCosmeticFiltering = 300026,
   kProfileContentSettingsPartitionedExceptionsFingerprintingV2 = 300027,
-  kProfileContentSettingsPartitionedExceptionsBraveShields = 300028,
-  kProfileContentSettingsPartitionedExceptionsBraveSpeedreader = 300029,
+  kProfileContentSettingsPartitionedExceptionsCruxShields = 300028,
+  kProfileContentSettingsPartitionedExceptionsCruxSpeedreader = 300029,
 };
-}  // namespace brave_syncable_prefs_ids
+}  // namespace crux_syncable_prefs_ids
 
-const auto& BraveSyncablePreferences() {
-  static constexpr auto kBraveSyncablePrefsAllowList = base::MakeFixedFlatMap<
+const auto& CruxSyncablePreferences() {
+  static constexpr auto kCruxSyncablePrefsAllowList = base::MakeFixedFlatMap<
       std::string_view, sync_preferences::SyncablePrefMetadata>({
-      {"profile.content_settings.exceptions.braveShields",
-       {brave_syncable_prefs_ids::kProfileContentSettingsExceptionsBraveShields,
+      {"profile.content_settings.exceptions.cruxShields",
+       {crux_syncable_prefs_ids::kProfileContentSettingsExceptionsCruxShields,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kMergeableDict,
         sync_preferences::WriteBehavior::kWriteToBoth}},
-      {"profile.content_settings.exceptions.braveSpeedreader",
-       {brave_syncable_prefs_ids::
-            kProfileContentSettingsExceptionsBraveSpeedreader,
+      {"profile.content_settings.exceptions.cruxSpeedreader",
+       {crux_syncable_prefs_ids::
+            kProfileContentSettingsExceptionsCruxSpeedreader,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kMergeableDict,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.content_settings.exceptions.cosmeticFilteringV2",
-       {brave_syncable_prefs_ids::
+       {crux_syncable_prefs_ids::
             kProfileContentSettingsExceptionsCosmeticFiltering,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kMergeableDict,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.content_settings.exceptions.fingerprintingV2",
-       {brave_syncable_prefs_ids::
+       {crux_syncable_prefs_ids::
             kProfileContentSettingsExceptionsFingerprintingV2,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kMergeableDict,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.content_settings.exceptions.httpUpgradableResources",
-       {brave_syncable_prefs_ids::
+       {crux_syncable_prefs_ids::
             kProfileContentSettingsExceptionsHttpUpgradableResources,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kMergeableDict,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.content_settings.exceptions.httpsUpgrades",
-       {brave_syncable_prefs_ids::
+       {crux_syncable_prefs_ids::
             kProfileContentSettingsExceptionsHttpsUpgrades,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kMergeableDict,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.content_settings.exceptions.referrers",
-       {brave_syncable_prefs_ids::kProfileContentSettingsExceptionsReferrers,
+       {crux_syncable_prefs_ids::kProfileContentSettingsExceptionsReferrers,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kMergeableDict,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.content_settings.exceptions.shieldsAds",
-       {brave_syncable_prefs_ids::kProfileContentSettingsExceptionsShieldsAds,
+       {crux_syncable_prefs_ids::kProfileContentSettingsExceptionsShieldsAds,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kMergeableDict,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.content_settings.exceptions.shieldsCookiesV3",
-       {brave_syncable_prefs_ids::
+       {crux_syncable_prefs_ids::
             kProfileContentSettingsExceptionsShieldsCookiesV3,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kMergeableDict,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.content_settings.exceptions.trackers",
-       {brave_syncable_prefs_ids::kProfileContentSettingsExceptionsTrackers,
+       {crux_syncable_prefs_ids::kProfileContentSettingsExceptionsTrackers,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kMergeableDict,
         sync_preferences::WriteBehavior::kWriteToBoth}},
-      {"profile.default_content_setting_values.braveShields",
-       {brave_syncable_prefs_ids::
-            kProfileDefaultContentSettingValuesBraveShields,
+      {"profile.default_content_setting_values.cruxShields",
+       {crux_syncable_prefs_ids::
+            kProfileDefaultContentSettingValuesCruxShields,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kNone,
         sync_preferences::WriteBehavior::kWriteToBoth}},
-      {"profile.default_content_setting_values.braveSpeedreader",
-       {brave_syncable_prefs_ids::
-            kProfileDefaultContentSettingValuesBraveSpeedreader,
+      {"profile.default_content_setting_values.cruxSpeedreader",
+       {crux_syncable_prefs_ids::
+            kProfileDefaultContentSettingValuesCruxSpeedreader,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kNone,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.default_content_setting_values.cosmeticFilteringV2",
-       {brave_syncable_prefs_ids::
+       {crux_syncable_prefs_ids::
             kProfileDefaultContentSettingValuesCosmeticFiltering,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kNone,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.default_content_setting_values.fingerprintingV2",
-       {brave_syncable_prefs_ids::
+       {crux_syncable_prefs_ids::
             kProfileDefaultContentSettingValuesFingerprintingV2,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kNone,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.default_content_setting_values.httpUpgradableResources",
-       {brave_syncable_prefs_ids::
+       {crux_syncable_prefs_ids::
             kProfileDefaultContentSettingValuesHttpUpgradableResources,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kNone,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.default_content_setting_values.httpsUpgrades",
-       {brave_syncable_prefs_ids::
+       {crux_syncable_prefs_ids::
             kProfileDefaultContentSettingValuesHttpsUpgrades,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kNone,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.default_content_setting_values.referrers",
-       {brave_syncable_prefs_ids::kProfileDefaultContentSettingValuesReferrers,
+       {crux_syncable_prefs_ids::kProfileDefaultContentSettingValuesReferrers,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kNone,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.default_content_setting_values.shieldsAds",
-       {brave_syncable_prefs_ids::kProfileDefaultContentSettingValuesShieldsAds,
+       {crux_syncable_prefs_ids::kProfileDefaultContentSettingValuesShieldsAds,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kNone,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.default_content_setting_values.shieldsCookiesV3",
-       {brave_syncable_prefs_ids::
+       {crux_syncable_prefs_ids::
             kProfileDefaultContentSettingValuesShieldsCookiesV3,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kNone,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.default_content_setting_values.trackers",
-       {brave_syncable_prefs_ids::kProfileDefaultContentSettingValuesTrackers,
+       {crux_syncable_prefs_ids::kProfileDefaultContentSettingValuesTrackers,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kNone,
         sync_preferences::WriteBehavior::kWriteToBoth}},
-      {"profile.content_settings.partitioned_exceptions.braveShields",
-       {brave_syncable_prefs_ids::
-            kProfileContentSettingsPartitionedExceptionsBraveShields,
+      {"profile.content_settings.partitioned_exceptions.cruxShields",
+       {crux_syncable_prefs_ids::
+            kProfileContentSettingsPartitionedExceptionsCruxShields,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kMergeableDict,
         sync_preferences::WriteBehavior::kWriteToBoth}},
-      {"profile.content_settings.partitioned_exceptions.braveSpeedreader",
-       {brave_syncable_prefs_ids::
-            kProfileContentSettingsPartitionedExceptionsBraveSpeedreader,
+      {"profile.content_settings.partitioned_exceptions.cruxSpeedreader",
+       {crux_syncable_prefs_ids::
+            kProfileContentSettingsPartitionedExceptionsCruxSpeedreader,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kMergeableDict,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.content_settings.partitioned_exceptions.cosmeticFilteringV2",
-       {brave_syncable_prefs_ids::
+       {crux_syncable_prefs_ids::
             kProfileContentSettingsPartitionedExceptionsCosmeticFiltering,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kMergeableDict,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.content_settings.partitioned_exceptions.fingerprintingV2",
-       {brave_syncable_prefs_ids::
+       {crux_syncable_prefs_ids::
             kProfileContentSettingsPartitionedExceptionsFingerprintingV2,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kMergeableDict,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.content_settings.partitioned_exceptions."
        "httpUpgradableResources",
-       {brave_syncable_prefs_ids::
+       {crux_syncable_prefs_ids::
             kProfileContentSettingsPartitionedExceptionsHttpUpgradableResources,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kMergeableDict,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.content_settings.partitioned_exceptions.httpsUpgrades",
-       {brave_syncable_prefs_ids::
+       {crux_syncable_prefs_ids::
             kProfileContentSettingsPartitionedExceptionsHttpsUpgrades,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kMergeableDict,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.content_settings.partitioned_exceptions.referrers",
-       {brave_syncable_prefs_ids::
+       {crux_syncable_prefs_ids::
             kProfileContentSettingsPartitionedExceptionsReferrers,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kMergeableDict,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.content_settings.partitioned_exceptions.shieldsAds",
-       {brave_syncable_prefs_ids::
+       {crux_syncable_prefs_ids::
             kProfileContentSettingsPartitionedExceptionsShieldsAds,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kMergeableDict,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.content_settings.partitioned_exceptions.shieldsCookiesV3",
-       {brave_syncable_prefs_ids::
+       {crux_syncable_prefs_ids::
             kProfileContentSettingsPartitionedExceptionsShieldsCookiesV3,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kMergeableDict,
         sync_preferences::WriteBehavior::kWriteToBoth}},
       {"profile.content_settings.partitioned_exceptions.trackers",
-       {brave_syncable_prefs_ids::
+       {crux_syncable_prefs_ids::
             kProfileContentSettingsPartitionedExceptionsTrackers,
         syncer::PREFERENCES, sync_preferences::PrefSensitivity::kNone,
         sync_preferences::MergeBehavior::kMergeableDict,
         sync_preferences::WriteBehavior::kWriteToBoth}},
   });
-  return kBraveSyncablePrefsAllowList;
+  return kCruxSyncablePrefsAllowList;
 }
 }  // namespace
 
@@ -237,8 +237,8 @@ const auto& BraveSyncablePreferences() {
 const sync_preferences::SyncablePrefMetadata*
 ChromeSyncablePrefsDatabase::GetSyncablePrefMetadata(
     std::string_view pref_name) const {
-  const auto it = BraveSyncablePreferences().find(pref_name);
-  if (it != BraveSyncablePreferences().end()) {
+  const auto it = CruxSyncablePreferences().find(pref_name);
+  if (it != CruxSyncablePreferences().end()) {
     return &it->second;
   }
   return GetSyncablePrefMetadata_ChromiumImpl(pref_name);

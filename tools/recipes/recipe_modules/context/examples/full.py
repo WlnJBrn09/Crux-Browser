@@ -34,7 +34,7 @@ def RunSteps(api: DEPS):
     node_bin = api.path.workspace / 'node' / 'bin'
 
     # Prepend a dir to PATH and override a var for steps in this scope.
-    with api.context(env_prefixes={'PATH': [node_bin]}, env={'CI': 'brave'}):
+    with api.context(env_prefixes={'PATH': [node_bin]}, env={'CI': 'crux'}):
         api.step('inside context', ['node', '--version'])
 
         # Nested contexts compose: a second PATH prefix stacks in front, and

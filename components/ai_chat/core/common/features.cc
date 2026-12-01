@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/features.h"
 
 #include <string>
 
@@ -11,9 +11,9 @@
 #include "base/feature_list.h"
 #include "base/metrics/field_trial_params.h"
 #include "base/time/time.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/ai_chat/core/common/constants.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/constants.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
 #include "build/build_config.h"
 #include "components/prefs/pref_service.h"
 
@@ -90,7 +90,7 @@ const base::FeatureParam<bool> kWorkspaceNativeDirectories{
 BASE_FEATURE(kAIChatAgentProfile, base::FEATURE_DISABLED_BY_DEFAULT);
 
 bool IsAIChatAgentProfileEnabled() {
-#if BUILDFLAG(ENABLE_BRAVE_AI_CHAT_AGENT_PROFILE)
+#if BUILDFLAG(ENABLE_CRUX_AI_CHAT_AGENT_PROFILE)
   return base::FeatureList::IsEnabled(features::kAIChatAgentProfile);
 #else
   return false;
@@ -139,15 +139,15 @@ bool IsAllowPrivateIPsEnabled() {
   return base::FeatureList::IsEnabled(features::kAllowPrivateIPs);
 }
 
-BASE_FEATURE(kOpenAIChatFromBraveSearch,
+BASE_FEATURE(kOpenAIChatFromCruxSearch,
 #if !BUILDFLAG(IS_ANDROID) && !BUILDFLAG(IS_IOS)
              base::FEATURE_ENABLED_BY_DEFAULT);
 #else
              base::FEATURE_DISABLED_BY_DEFAULT);
 #endif
 
-bool IsOpenAIChatFromBraveSearchEnabled() {
-  return base::FeatureList::IsEnabled(features::kOpenAIChatFromBraveSearch);
+bool IsOpenAIChatFromCruxSearchEnabled() {
+  return base::FeatureList::IsEnabled(features::kOpenAIChatFromCruxSearch);
 }
 
 BASE_FEATURE(kPageContextEnabledInitially, base::FEATURE_ENABLED_BY_DEFAULT);
@@ -157,7 +157,7 @@ bool IsPageContextEnabledInitially() {
 }
 
 BASE_FEATURE(kTabOrganization,
-             "BraveTabOrganization",
+             "CruxTabOrganization",
              base::FEATURE_ENABLED_BY_DEFAULT);
 
 bool IsTabOrganizationEnabled() {
@@ -166,7 +166,7 @@ bool IsTabOrganizationEnabled() {
 
 #if BUILDFLAG(ENABLE_AI_CHAT_TAB_MANAGEMENT_TOOL)
 BASE_FEATURE(kTabManagementTool,
-             "BraveTabManagementTool",
+             "CruxTabManagementTool",
              base::FEATURE_ENABLED_BY_DEFAULT);
 #endif
 
@@ -178,12 +178,12 @@ bool IsNEARModelsEnabled() {
   return base::FeatureList::IsEnabled(features::kNEARModels);
 }
 
-BASE_FEATURE(kBraveSummaryModel,
-             "AIChatBraveSummaryModel",
+BASE_FEATURE(kCruxSummaryModel,
+             "AIChatCruxSummaryModel",
              base::FEATURE_ENABLED_BY_DEFAULT);
 
-bool IsBraveSummaryModelEnabled() {
-  return base::FeatureList::IsEnabled(features::kBraveSummaryModel);
+bool IsCruxSummaryModelEnabled() {
+  return base::FeatureList::IsEnabled(features::kCruxSummaryModel);
 }
 
 BASE_FEATURE(kRichSearchWidgets, base::FEATURE_ENABLED_BY_DEFAULT);
@@ -241,10 +241,10 @@ bool IsAIChatDeepResearchEnabled() {
   return base::FeatureList::IsEnabled(features::kAIChatDeepResearch);
 }
 
-BASE_FEATURE(kBraveSyncAIChat, base::FEATURE_DISABLED_BY_DEFAULT);
+BASE_FEATURE(kCruxSyncAIChat, base::FEATURE_DISABLED_BY_DEFAULT);
 
-bool IsBraveSyncAIChatEnabled() {
-  return base::FeatureList::IsEnabled(features::kBraveSyncAIChat);
+bool IsCruxSyncAIChatEnabled() {
+  return base::FeatureList::IsEnabled(features::kCruxSyncAIChat);
 }
 
 BASE_FEATURE(kAIChatThreads, base::FEATURE_DISABLED_BY_DEFAULT);

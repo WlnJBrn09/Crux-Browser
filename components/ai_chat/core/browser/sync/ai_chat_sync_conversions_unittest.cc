@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/sync/ai_chat_sync_conversions.h"
+#include "crux/components/ai_chat/core/browser/sync/ai_chat_sync_conversions.h"
 
 #include <cstdint>
 #include <optional>
@@ -16,10 +16,10 @@
 #include "base/location.h"
 #include "base/numerics/byte_conversions.h"
 #include "base/time/time.h"
-#include "brave/components/ai_chat/core/browser/test_utils.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/sync/protocol/ai_chat_specifics.pb.h"
+#include "crux/components/ai_chat/core/browser/test_utils.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/sync/protocol/ai_chat_specifics.pb.h"
 #include "components/sync/protocol/entity_data.h"
 #include "components/sync/protocol/entity_specifics.pb.h"
 #include "testing/gmock/include/gmock/gmock.h"
@@ -789,7 +789,7 @@ TEST(AIChatSyncConversionsTest, EntryRoundTripAllFields) {
       std::nullopt /* edits (not synced) */,
       std::move(uploaded_files) /* uploaded_files */,
       mojom::SkillEntry::New("/skill", "skill prompt") /* skill */,
-      false /* from_brave_search_SERP (not synced) */,
+      false /* from_crux_search_SERP (not synced) */,
       "model-key" /* model_key */,
       mojom::NEARVerificationStatus::New(true) /* near_verification_status */,
       std::vector<std::string>{} /* child_thread_uuids */);

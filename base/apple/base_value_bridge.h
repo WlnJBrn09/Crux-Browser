@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BASE_APPLE_BASE_VALUE_BRIDGE_H_
-#define BRAVE_BASE_APPLE_BASE_VALUE_BRIDGE_H_
+#ifndef CRUX_BASE_APPLE_BASE_VALUE_BRIDGE_H_
+#define CRUX_BASE_APPLE_BASE_VALUE_BRIDGE_H_
 
 #import <Foundation/Foundation.h>
 
@@ -52,4 +52,4 @@ NS_SWIFT_NAME(BaseValue)
 
 NS_ASSUME_NONNULL_END
 
-#endif  // BRAVE_BASE_APPLE_BASE_VALUE_BRIDGE_H_
+#endif  // CRUX_BASE_APPLE_BASE_VALUE_BRIDGE_H_

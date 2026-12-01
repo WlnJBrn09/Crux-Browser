@@ -3,23 +3,23 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_CONSTANTS_NETWORK_CONSTANTS_H_
-#define BRAVE_COMPONENTS_CONSTANTS_NETWORK_CONSTANTS_H_
+#ifndef CRUX_COMPONENTS_CONSTANTS_NETWORK_CONSTANTS_H_
+#define CRUX_COMPONENTS_CONSTANTS_NETWORK_CONSTANTS_H_
 
 inline constexpr char kExtensionUpdaterDomain[] = "extensionupdater.brave.com";
 
-inline constexpr char kBraveUsageStandardPath[] = "/1/usage/brave-core";
+inline constexpr char kCruxUsageStandardPath[] = "/1/usage/crux-core";
 
-inline constexpr char kBraveReferralsInitPath[] = "/promo/initialize/nonua";
-inline constexpr char kBraveReferralsActivityPath[] = "/promo/activity";
-inline constexpr char kBraveConversionPath[] = "/1/conversion";
+inline constexpr char kCruxReferralsInitPath[] = "/promo/initialize/nonua";
+inline constexpr char kCruxReferralsActivityPath[] = "/promo/activity";
+inline constexpr char kCruxConversionPath[] = "/1/conversion";
 
-inline constexpr char kBraveSafeBrowsing2Proxy[] = "safebrowsing2.brave.com";
-inline constexpr char kBraveSafeBrowsingSslProxy[] = "sb-ssl.brave.com";
-inline constexpr char kBraveRedirectorProxy[] = "redirector.brave.com";
-inline constexpr char kBraveClients4Proxy[] = "clients4.brave.com";
-inline constexpr char kBraveStaticProxy[] = "static1.brave.com";
-inline constexpr char kBraveFaviconsProxy[] = "favicons.proxy.brave.com";
+inline constexpr char kCruxSafeBrowsing2Proxy[] = "safebrowsing2.brave.com";
+inline constexpr char kCruxSafeBrowsingSslProxy[] = "sb-ssl.brave.com";
+inline constexpr char kCruxRedirectorProxy[] = "redirector.brave.com";
+inline constexpr char kCruxClients4Proxy[] = "clients4.brave.com";
+inline constexpr char kCruxStaticProxy[] = "static1.brave.com";
+inline constexpr char kCruxFaviconsProxy[] = "favicons.proxy.brave.com";
 
 inline constexpr char kAutofillPrefix[] = "https://www.gstatic.com/autofill/*";
 inline constexpr char kClients4Prefix[] = "*://clients4.google.com/";
@@ -55,11 +55,11 @@ inline constexpr char kWidevineGoogleDlPrefix[] =
     "*://dl.google.com/*oimompecagnajdejgnnjijobebaeigek*";
 
 inline constexpr char kUserAgentHeader[] = "User-Agent";
-inline constexpr char kBraveServicesKeyHeader[] = "BraveServiceKey";
+inline constexpr char kCruxServicesKeyHeader[] = "BraveServiceKey";
 
 inline constexpr char kBittorrentMimeType[] = "application/x-bittorrent";
 inline constexpr char kOctetStreamMimeType[] = "application/octet-stream";
 
 inline constexpr char kSecGpcHeader[] = "Sec-GPC";
 
-#endif  // BRAVE_COMPONENTS_CONSTANTS_NETWORK_CONSTANTS_H_
+#endif  // CRUX_COMPONENTS_CONSTANTS_NETWORK_CONSTANTS_H_

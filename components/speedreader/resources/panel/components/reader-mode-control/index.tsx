@@ -18,9 +18,9 @@ function ReaderModeControl(props: ReaderModeControlProps) {
     <S.Box>
       <S.Caption>
         <Icon name='product-speedreader' />
-        {getLocale('braveReaderModeCaption')}
+        {getLocale('cruxReaderModeCaption')}
       </S.Caption>
-      <S.CloseButton id="close" onClick={() => { props.onClose?.() }} title={getLocale('braveReaderModeExit')}>
+      <S.CloseButton id="close" onClick={() => { props.onClose?.() }} title={getLocale('cruxReaderModeExit')}>
         <Icon name='close' />
       </S.CloseButton>
     </S.Box>

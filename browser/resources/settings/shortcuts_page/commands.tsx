@@ -10,7 +10,7 @@ import './strings'
 // by the main page.
 import '$web-common/disableDuplicateSvelteTrustedPolicies'
 
-import * as CommandsMojo from 'gen/brave/components/commands/common/commands.mojom.m.js'
+import * as CommandsMojo from 'gen/crux/components/commands/common/commands.mojom.m.js'
 import * as React from 'react'
 import { createRoot } from 'react-dom/client'
 import styled, { StyleSheetManager } from 'styled-components'
@@ -23,7 +23,7 @@ import { getLocale } from '$web-common/locale'
 import Icon, { setIconBasePath } from '@brave/nala/react/icon'
 import { color, font, radius, spacing } from '@brave/nala/tokens/css/variables'
 import Button from '@brave/nala/react/button'
-setIconBasePath('chrome://resources/brave-icons')
+setIconBasePath('chrome://resources/crux-icons')
 
 const Container = styled.div`
   padding: ${spacing['2Xl']};

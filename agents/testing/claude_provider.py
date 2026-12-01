@@ -6,7 +6,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 """A promptfoo `python:` provider that drives Claude Code for skill evals.
 
-This is the Brave/Claude-Code analog of chromium's `gemini_provider.py`. It
+This is the Crux/Claude-Code analog of chromium's `gemini_provider.py`. It
 mirrors that contract — reads `config.skills`, `config.changes`,
 `config.timeoutSeconds` — but the agent under test is the Claude Code CLI, since
 our skills use Claude Code-only frontmatter and are not runnable under
@@ -26,7 +26,7 @@ Per-test provider `config` keys:
                            run never touches real GitHub.
 
 Isolation notes:
-  * The run executes with cwd = brave-core root so the skill's repo-root
+  * The run executes with cwd = crux-core root so the skill's repo-root
     detection and docs/best-practices lookups resolve correctly.
   * TMPDIR and REVIEW_PRS_WORK_DIR point at a fresh per-run dir, so the
     skill's work dir lands inside it and we can harvest its validated results
@@ -52,8 +52,8 @@ import time
 from pathlib import Path
 
 _TESTING_DIR = Path(__file__).resolve().parent
-_BRAVE_SRC = _TESTING_DIR.parents[1]  # .../src/brave
-_SKILLS_SRC = _BRAVE_SRC / 'agents' / 'skills'
+_CRUX_SRC = _TESTING_DIR.parents[1]  # .../src/crux
+_SKILLS_SRC = _CRUX_SRC / 'agents' / 'skills'
 _LAST_RUN_DIR = _TESTING_DIR / '.last_run'
 _SETUP_PY = _SKILLS_SRC / 'setup.py'
 
@@ -91,7 +91,7 @@ def _ensure_skills_linked(skills):
     if _SETUP_PY.exists():
         subprocess.run(
             [sys.executable, str(_SETUP_PY), 'link', '-q'],
-            cwd=str(_BRAVE_SRC),
+            cwd=str(_CRUX_SRC),
             check=False,
         )
     missing = [s for s in (skills or []) if not (_SKILLS_SRC / s).is_dir()]
@@ -118,12 +118,12 @@ def _resolve_diff_file(path):
 
     Tries: the path as given / relative to cwd, then relative to each eval
     directory. This lets both `run_evals.py` (cwd = config dir) and a direct
-    `npx promptfoo eval -c <file>` from src/brave find the fixture.
+    `npx promptfoo eval -c <file>` from src/crux find the fixture.
     """
     if os.path.isabs(path) and os.path.exists(path):
         return path
     candidates = [path]
-    for d in (_BRAVE_SRC / 'agents' / 'prompts' / 'eval').glob('**/'):
+    for d in (_CRUX_SRC / 'agents' / 'prompts' / 'eval').glob('**/'):
         candidates.append(str(d / path))
     for c in candidates:
         if os.path.exists(c):
@@ -210,7 +210,7 @@ def call_api(prompt, options, context):  # pylint: disable=unused-argument
     except FileNotFoundError as e:
         return {'error': str(e)}
 
-    run_dir = Path(tempfile.mkdtemp(prefix='brave-skill-eval-'))
+    run_dir = Path(tempfile.mkdtemp(prefix='crux-skill-eval-'))
     env = os.environ.copy()
     env['TMPDIR'] = str(run_dir)
     env['REVIEW_PRS_WORK_DIR'] = str(run_dir)
@@ -235,13 +235,13 @@ def call_api(prompt, options, context):  # pylint: disable=unused-argument
         # skips org filtering anyway), so point it at an empty temp file.
         org_members_file = run_dir / 'org-members.txt'
         org_members_file.write_text('', encoding='utf-8')
-        env['BRAVE_ORG_MEMBERS_PATH'] = str(org_members_file)
+        env['CRUX_ORG_MEMBERS_PATH'] = str(org_members_file)
         # The fake PR head can't be fetched, so review-prs reads this tree
         # instead of a worktree at the PR head.
-        env['REVIEW_PRS_SOURCE_PATH'] = str(_BRAVE_SRC)
+        env['REVIEW_PRS_SOURCE_PATH'] = str(_CRUX_SRC)
 
     try:
-        _apply_changes(config.get('changes'), cwd=str(_BRAVE_SRC))
+        _apply_changes(config.get('changes'), cwd=str(_CRUX_SRC))
     except (subprocess.CalledProcessError, ValueError) as e:
         return {'error': f'failed to apply changes: {e}'}
 
@@ -261,7 +261,7 @@ def call_api(prompt, options, context):  # pylint: disable=unused-argument
         # nosemgrep: python.lang.security.audit.dangerous-subprocess-use-tainted-env-args.dangerous-subprocess-use-tainted-env-args
         proc = subprocess.run(
             cmd,
-            cwd=str(_BRAVE_SRC),
+            cwd=str(_CRUX_SRC),
             env=env,
             text=True,
             capture_output=True,

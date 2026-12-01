@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_QUERY_FILTER_BROWSER_QUERY_FILTER_DATA_H_
-#define BRAVE_COMPONENTS_QUERY_FILTER_BROWSER_QUERY_FILTER_DATA_H_
+#ifndef CRUX_COMPONENTS_QUERY_FILTER_BROWSER_QUERY_FILTER_DATA_H_
+#define CRUX_COMPONENTS_QUERY_FILTER_BROWSER_QUERY_FILTER_DATA_H_
 
 #include <string>
 #include <string_view>
@@ -12,7 +12,7 @@
 
 #include "base/no_destructor.h"
 #include "base/version.h"
-#include "brave/components/query_filter/common/schema.h"
+#include "crux/components/query_filter/common/schema.h"
 
 namespace query_filter {
 
@@ -63,4 +63,4 @@ class QueryFilterData {
 
 }  // namespace query_filter
 
-#endif  // BRAVE_COMPONENTS_QUERY_FILTER_BROWSER_QUERY_FILTER_DATA_H_
+#endif  // CRUX_COMPONENTS_QUERY_FILTER_BROWSER_QUERY_FILTER_DATA_H_

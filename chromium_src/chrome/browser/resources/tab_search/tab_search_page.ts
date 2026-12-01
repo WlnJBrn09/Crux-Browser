@@ -15,9 +15,9 @@ import { browserProxyFactory } from './tab_search.mojom-webui.js'
 // responses when the user types faster than the on-device ranker completes.
 // Results land via a side channel in our `search()` chromium_src override
 // so no patching of upstream's `updateFilteredTabs_` is needed.
-class BraveTabSearchPageElement extends TabSearchPageElement {
+class CruxTabSearchPageElement extends TabSearchPageElement {
   static override get is() {
-    return 'brave-tab-search-page'
+    return 'crux-tab-search-page'
   }
 
   private semanticSearchToken_: number = 0
@@ -88,11 +88,11 @@ class BraveTabSearchPageElement extends TabSearchPageElement {
 
 declare global {
   interface HTMLElementTagNameMap {
-    'brave-tab-search-page': BraveTabSearchPageElement
+    'crux-tab-search-page': CruxTabSearchPageElement
   }
 }
 
 customElements.define(
-    BraveTabSearchPageElement.is, BraveTabSearchPageElement)
+    CruxTabSearchPageElement.is, CruxTabSearchPageElement)
 
 export * from './tab_search_page-chromium.js'

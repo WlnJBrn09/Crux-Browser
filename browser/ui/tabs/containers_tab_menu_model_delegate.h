@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_TABS_CONTAINERS_TAB_MENU_MODEL_DELEGATE_H_
-#define BRAVE_BROWSER_UI_TABS_CONTAINERS_TAB_MENU_MODEL_DELEGATE_H_
+#ifndef CRUX_BROWSER_UI_TABS_CONTAINERS_TAB_MENU_MODEL_DELEGATE_H_
+#define CRUX_BROWSER_UI_TABS_CONTAINERS_TAB_MENU_MODEL_DELEGATE_H_
 
 #include <vector>
 
-#include "brave/browser/ui/containers/containers_menu_model.h"
+#include "crux/browser/ui/containers/containers_menu_model.h"
 #include "components/tabs/public/tab_interface.h"
 
 class BrowserWindowInterface;
 
-namespace brave {
+namespace crux {
 
 class ContainersTabMenuModelDelegate
     : public containers::ContainersMenuModel::Delegate {
@@ -39,6 +39,6 @@ class ContainersTabMenuModelDelegate
   std::vector<tabs::TabHandle> selected_tabs_;
 };
 
-}  // namespace brave
+}  // namespace crux
 
-#endif  // BRAVE_BROWSER_UI_TABS_CONTAINERS_TAB_MENU_MODEL_DELEGATE_H_
+#endif  // CRUX_BROWSER_UI_TABS_CONTAINERS_TAB_MENU_MODEL_DELEGATE_H_

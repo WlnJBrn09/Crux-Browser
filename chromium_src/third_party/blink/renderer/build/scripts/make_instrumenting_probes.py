@@ -3,16 +3,16 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-import brave_chromium_utils
+import crux_chromium_utils
 import override_utils
 
 # Get gn arg to enable PageGraph.
-_IS_PG_ENABLED = brave_chromium_utils.get_json_value(
-    "gn_args_page_graph.json", "enable_brave_page_graph"
+_IS_PG_ENABLED = crux_chromium_utils.get_json_value(
+    "gn_args_page_graph.json", "enable_crux_page_graph"
 )
 # Get gn arg to enable WebAPI probes.
-_IS_PG_WEBAPI_PROBES_ENABLED = brave_chromium_utils.get_json_value(
-    "gn_args_page_graph.json", "enable_brave_page_graph_webapi_probes"
+_IS_PG_WEBAPI_PROBES_ENABLED = crux_chromium_utils.get_json_value(
+    "gn_args_page_graph.json", "enable_crux_page_graph_webapi_probes"
 )
 
 should_apply_pg_changes = False
@@ -20,7 +20,7 @@ should_apply_pg_changes = False
 
 def _add_page_graph_to_config(config):
     config["observers"]["PageGraph"] = {
-        "include_path": "brave/third_party/blink/renderer/core/brave_page_graph",
+        "include_path": "crux/third_party/blink/renderer/core/crux_page_graph",
         "probes": [
             "NodeCreated",
             "DidCommitLoad",
@@ -49,8 +49,8 @@ def _add_page_graph_to_config(config):
     if _IS_PG_WEBAPI_PROBES_ENABLED:
         config["settings"]["includes"].extend(
             [
-                "brave/third_party/blink/renderer/core/brave_page_graph/blink_converters.h",
-                "brave/third_party/blink/renderer/core/brave_page_graph/blink_probe_types.h",
+                "crux/third_party/blink/renderer/core/crux_page_graph/blink_converters.h",
+                "crux/third_party/blink/renderer/core/crux_page_graph/blink_probe_types.h",
             ]
         )
         config["observers"]["PageGraph"]["probes"].extend(

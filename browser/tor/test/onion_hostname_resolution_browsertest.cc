@@ -6,9 +6,9 @@
 #include <string_view>
 #include <utility>
 
-#include "brave/browser/tor/tor_profile_manager.h"
-#include "brave/components/tor/tor_navigation_throttle.h"
-#include "brave/net/proxy_resolution/proxy_config_service_tor.h"
+#include "crux/browser/tor/tor_profile_manager.h"
+#include "crux/components/tor/tor_navigation_throttle.h"
+#include "crux/net/proxy_resolution/proxy_config_service_tor.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/net/system_network_context_manager.h"
 #include "chrome/browser/profiles/profile.h"

@@ -5,10 +5,10 @@
 
 substitutions:
   - description:
-      'Replace kLeadingHorizontalTabstrip condition with use_brave_vertical_tab_
-      so the tab search bubble uses TOP_LEFT only for Brave vertical tabs and
+      'Replace kLeadingHorizontalTabstrip condition with use_crux_vertical_tab_
+      so the tab search bubble uses TOP_LEFT only for Crux vertical tabs and
       upstream vertical tabstrip; horizontal tab strip uses TOP_RIGHT so the
       bubble opens to the left of the trailing-edge combo button.'
     regex:
       pattern: 'position == tabs::TabSearchPosition::kLeadingHorizontalTabstrip'
-      replace: 'use_brave_vertical_tab_'
+      replace: 'use_crux_vertical_tab_'

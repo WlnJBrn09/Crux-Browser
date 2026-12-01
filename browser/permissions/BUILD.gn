@@ -3,7 +3,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/brave_wallet/common/buildflags/buildflags.gni")
+import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
 
 source_set("permissions") {
   sources = [
@@ -14,36 +14,36 @@ source_set("permissions") {
   ]
 
   public_deps = [
-    "//brave/components/ephemeral_storage",
+    "//crux/components/ephemeral_storage",
     "//components/keyed_service/content",
     "//components/permissions",
   ]
 
   deps = [
     "//base",
-    "//brave/browser/ephemeral_storage",
-    "//brave/components/brave_wallet/common/buildflags",
+    "//crux/browser/ephemeral_storage",
+    "//crux/components/crux_wallet/common/buildflags",
     "//chrome/browser/content_settings:content_settings_factory",
     "//chrome/browser/profiles",
     "//chrome/browser/profiles:profile",
     "//net",
   ]
 
-  if (enable_brave_wallet) {
-    deps += [ "//brave/components/brave_wallet/browser:permission_utils" ]
+  if (enable_crux_wallet) {
+    deps += [ "//crux/components/crux_wallet/browser:permission_utils" ]
   }
 
-  if (is_android && enable_brave_wallet) {
+  if (is_android && enable_crux_wallet) {
     sources += [
-      "brave_dapp_permission_prompt_dialog_controller_android.cc",
-      "brave_dapp_permission_prompt_dialog_controller_android.h",
-      "brave_wallet_permission_prompt_android.cc",
-      "brave_wallet_permission_prompt_android.h",
+      "crux_dapp_permission_prompt_dialog_controller_android.cc",
+      "crux_dapp_permission_prompt_dialog_controller_android.h",
+      "crux_wallet_permission_prompt_android.cc",
+      "crux_wallet_permission_prompt_android.h",
       "connect_account_android.cc",
     ]
-    public_deps += [ "//brave/components/brave_wallet/common:mojom" ]
+    public_deps += [ "//crux/components/crux_wallet/common:mojom" ]
     deps += [
-      "//brave/components/brave_wallet/browser:utils",
+      "//crux/components/crux_wallet/browser:utils",
       "//chrome/android:chrome_jni_headers",
       "//content/public/browser",
       "//content/public/common",
@@ -70,18 +70,18 @@ if (!is_android) {
     ]
 
     deps = [
-      "//brave/browser",
-      "//brave/browser:browser_process",
-      "//brave/browser/brave_shields:test_support",
-      "//brave/browser/ephemeral_storage",
-      "//brave/browser/permissions",
-      "//brave/components/brave_component_updater/browser",
-      "//brave/components/brave_shields/content/browser",
-      "//brave/components/brave_shields/core/browser",
-      "//brave/components/brave_shields/core/common",
-      "//brave/components/brave_wallet/common/buildflags",
-      "//brave/components/ephemeral_storage",
-      "//brave/components/google_sign_in_permission",
+      "//crux/browser",
+      "//crux/browser:browser_process",
+      "//crux/browser/crux_shields:test_support",
+      "//crux/browser/ephemeral_storage",
+      "//crux/browser/permissions",
+      "//crux/components/crux_component_updater/browser",
+      "//crux/components/crux_shields/content/browser",
+      "//crux/components/crux_shields/core/browser",
+      "//crux/components/crux_shields/core/common",
+      "//crux/components/crux_wallet/common/buildflags",
+      "//crux/components/ephemeral_storage",
+      "//crux/components/google_sign_in_permission",
       "//chrome/browser",
       "//chrome/browser/content_settings:content_settings_factory",
       "//chrome/browser/permissions",
@@ -94,13 +94,13 @@ if (!is_android) {
       "//services/network/public/cpp:ip_address_space_overrides_test_utils",
     ]
 
-    if (enable_brave_wallet) {
-      sources += [ "brave_wallet_permission_context_browsertest.cc" ]
+    if (enable_crux_wallet) {
+      sources += [ "crux_wallet_permission_context_browsertest.cc" ]
       deps += [
-        "//brave/browser/brave_wallet",
-        "//brave/components/brave_wallet/browser",
-        "//brave/components/brave_wallet/browser:permission_utils",
-        "//brave/components/brave_wallet/common",
+        "//crux/browser/crux_wallet",
+        "//crux/components/crux_wallet/browser",
+        "//crux/components/crux_wallet/browser:permission_utils",
+        "//crux/components/crux_wallet/common",
       ]
     }
   }
@@ -127,8 +127,8 @@ source_set("unit_tests") {
     "//testing/gtest",
   ]
 
-  if (enable_brave_wallet) {
-    sources += [ "brave_wallet_permission_context_unittest.cc" ]
-    deps += [ "//brave/components/brave_wallet/browser:permission_utils" ]
+  if (enable_crux_wallet) {
+    sources += [ "crux_wallet_permission_context_unittest.cc" ]
+    deps += [ "//crux/components/crux_wallet/browser:permission_utils" ]
   }
 }

@@ -1,6 +1,6 @@
 include_rules = [
-  "+brave/components/brave_ads/core/browser/service",
-  "+brave/components/brave_new_tab/resources",
-  "+brave/components/brave_perf_predictor/common",
-  "+brave/components/time_period_storage",
+  "+crux/components/crux_ads/core/browser/service",
+  "+crux/components/crux_new_tab/resources",
+  "+crux/components/crux_perf_predictor/common",
+  "+crux/components/time_period_storage",
 ]

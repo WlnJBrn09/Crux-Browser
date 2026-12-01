@@ -227,7 +227,7 @@ base::PlatformThread::Sleep(base::Milliseconds(100));
 // calling IsConnected() synchronously ensures Init() completed first
 // (since mojo processes messages in order on a given interface)
 EXPECT_EQ(true, content::EvalJs(web_contents,
-    "window.braveSolana.isConnected"));
+    "window.cruxSolana.isConnected"));
 ```
 
 ---

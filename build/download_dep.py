@@ -6,7 +6,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 from argparse import ArgumentParser
-from brave_chromium_utils import wspath
+from crux_chromium_utils import wspath
 from deps_config import DEPS_PACKAGES_URL
 
 import deps

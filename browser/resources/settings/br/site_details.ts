@@ -5,10 +5,10 @@
 
 import type { SiteDetailsPermissionElement } from '../site_settings/site_details_permission.js'
 
-import { RegisterPolymerTemplateModifications, html } from 'chrome://resources/brave/polymer_overriding.js'
+import { RegisterPolymerTemplateModifications, html } from 'chrome://resources/crux/polymer_overriding.js'
 import { loadTimeData } from '../i18n_setup.js'
 
-import 'chrome://resources/brave/leo.bundle.js'
+import 'chrome://resources/crux/leo.bundle.js'
 
 const insertBefore = (element: Element, newElement: Element | Node) => {
   if (!element.parentNode) {
@@ -83,31 +83,31 @@ RegisterPolymerTemplateModifications({
       }
       // <if expr="enable_ai_chat">
       // AI Chat feature
-      const isOpenAIChatFromBraveSearchEnabled =
-        loadTimeData.getBoolean('isOpenAIChatFromBraveSearchEnabled')
-      if (isOpenAIChatFromBraveSearchEnabled) {
+      const isOpenAIChatFromCruxSearchEnabled =
+        loadTimeData.getBoolean('isOpenAIChatFromCruxSearchEnabled')
+      if (isOpenAIChatFromCruxSearchEnabled) {
         insertBefore(firstPermissionItem, html`<site-details-permission
-             category="[[contentSettingsTypesEnum_.BRAVE_OPEN_AI_CHAT]]"
+             category="[[contentSettingsTypesEnum_.CRUX_OPEN_AI_CHAT]]"
              icon="user">
            </site-details-permission>`)
-        const braveAIChatSettings = templateContent.querySelector(
+        const cruxAIChatSettings = templateContent.querySelector(
           `div.list-frame > site-details-permission:nth-child(${curChild})`)
-        if (!braveAIChatSettings) {
-          console.error('[Settings] Couldn\'t find Brave AI chat settings')
+        if (!cruxAIChatSettings) {
+          console.error('[Settings] Couldn\'t find Crux AI chat settings')
         } else {
-          braveAIChatSettings.setAttribute(
-            'label', loadTimeData.getString('siteSettingsBraveOpenAIChat'))
+          cruxAIChatSettings.setAttribute(
+            'label', loadTimeData.getString('siteSettingsCruxOpenAIChat'))
         }
         curChild++
       }
       // </if>
 
-      // <if expr="enable_brave_wallet">
+      // <if expr="enable_crux_wallet">
       const isCardanoDappSupportFeatureEnabled =
           loadTimeData.getBoolean('isCardanoDappSupportFeatureEnabled')
-      const isBraveWalletAllowed =
-          loadTimeData.getBoolean('isBraveWalletAllowed')
-      if (isBraveWalletAllowed) {
+      const isCruxWalletAllowed =
+          loadTimeData.getBoolean('isCruxWalletAllowed')
+      if (isCruxWalletAllowed) {
         insertBefore(firstPermissionItem, html`<site-details-permission
              category="[[contentSettingsTypesEnum_.ETHEREUM]]"
              icon="ethereum-on">

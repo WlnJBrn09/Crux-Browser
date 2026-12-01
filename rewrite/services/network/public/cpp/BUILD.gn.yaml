@@ -4,9 +4,9 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Depend on the Brave network service public additions.
+  - description: Depend on the Crux network service public additions.
     insert_into_list:
       target: cpp
       list_name: public_deps
       values:
-        - //brave/services/network/public/cpp
+        - //crux/services/network/public/cpp

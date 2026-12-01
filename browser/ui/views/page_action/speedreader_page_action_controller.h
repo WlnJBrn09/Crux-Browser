@@ -3,13 +3,13 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_PAGE_ACTION_SPEEDREADER_PAGE_ACTION_CONTROLLER_H_
-#define BRAVE_BROWSER_UI_VIEWS_PAGE_ACTION_SPEEDREADER_PAGE_ACTION_CONTROLLER_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_PAGE_ACTION_SPEEDREADER_PAGE_ACTION_CONTROLLER_H_
+#define CRUX_BROWSER_UI_VIEWS_PAGE_ACTION_SPEEDREADER_PAGE_ACTION_CONTROLLER_H_
 
 #include "base/callback_list.h"
 #include "base/memory/raw_ref.h"
 #include "base/scoped_observation.h"
-#include "brave/browser/ui/speedreader/speedreader_tab_helper.h"
+#include "crux/browser/ui/speedreader/speedreader_tab_helper.h"
 #include "chrome/browser/ui/page_action/page_action_controller.h"
 #include "components/tabs/public/tab_interface.h"
 
@@ -62,4 +62,4 @@ class SpeedreaderPageActionController
 
 }  // namespace page_actions
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_PAGE_ACTION_SPEEDREADER_PAGE_ACTION_CONTROLLER_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_PAGE_ACTION_SPEEDREADER_PAGE_ACTION_CONTROLLER_H_

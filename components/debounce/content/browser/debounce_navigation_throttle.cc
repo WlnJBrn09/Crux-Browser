@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/debounce/content/browser/debounce_navigation_throttle.h"
+#include "crux/components/debounce/content/browser/debounce_navigation_throttle.h"
 
 #include <memory>
 #include <string>
@@ -14,7 +14,7 @@
 #include "base/logging.h"
 #include "base/memory/weak_ptr.h"
 #include "base/task/sequenced_task_runner.h"
-#include "brave/components/debounce/core/browser/debounce_service.h"
+#include "crux/components/debounce/core/browser/debounce_service.h"
 #include "content/public/browser/browser_context.h"
 #include "content/public/browser/navigation_entry.h"
 #include "content/public/browser/navigation_handle.h"
@@ -87,7 +87,7 @@ void ClearRedirectChain(NavigationHandle* navigation_handle) {
 void DebounceNavigationThrottle::MaybeCreateAndAdd(
     content::NavigationThrottleRegistry& registry,
     DebounceService* debounce_service) {
-  // If debouncing is disabled in brave://flags, debounce service will
+  // If debouncing is disabled in crux://flags, debounce service will
   // never be created (will be null) so we won't create the throttle
   // either. Caller must nullcheck this.
   if (!debounce_service) {

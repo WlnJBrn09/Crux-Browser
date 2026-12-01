@@ -15,7 +15,7 @@ import tempfile
 from typing import Optional
 
 from components.perf_test_utils import GetProcessOutput
-from components.version import BraveVersion
+from components.version import CruxVersion
 from components import git_tools
 
 
@@ -57,7 +57,7 @@ def MakeFieldTrials(
   mode: FieldTrialsMode,
   variations_channel: Optional[str],
   artifacts_dir: str,
-  version: Optional[BraveVersion],
+  version: Optional[CruxVersion],
   variations_repo_dir: Optional[str],
 ) -> FieldTrialConfig:
   if mode != FieldTrialsMode.GRIFFIN:
@@ -68,10 +68,10 @@ def MakeFieldTrials(
 
   if variations_repo_dir is None:
     variations_repo_dir = os.path.join(
-      tempfile.gettempdir(), 'brave-variations'
+      tempfile.gettempdir(), 'crux-variations'
     )
     git_tools.EnsureRepositoryUpdated(
-      git_tools.GH_BRAVE_VARIATIONS_GIT_URL, 'main', variations_repo_dir
+      git_tools.GH_CRUX_VARIATIONS_GIT_URL, 'main', variations_repo_dir
     )
 
   sha1 = git_tools.GetRevisionFromDate(

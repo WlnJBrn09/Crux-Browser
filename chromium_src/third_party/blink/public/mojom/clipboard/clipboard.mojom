@@ -5,7 +5,7 @@
 
 module blink.mojom;
 
-[BraveExtend]
+[CruxExtend]
 interface ClipboardHost {
   SanitizeOnNextWriteText();
 };

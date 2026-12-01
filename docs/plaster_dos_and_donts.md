@@ -123,7 +123,7 @@ substitutions:
   - description: |-
       Force ranker querying off.
 
-      Brave never downloads or uses a translate ranker model, regardless of
+      Crux never downloads or uses a translate ranker model, regardless of
       the upstream field trial state, so RankerModelLoaderImpl must never be
       reached.
     ...
@@ -134,7 +134,7 @@ Don't:
 ```yaml
 substitutions:
   - description: |-
-      Force ranker querying off: Brave never downloads or uses a translate
+      Force ranker querying off: Crux never downloads or uses a translate
       ranker model, regardless of the upstream field trial state.
     ...
 ```
@@ -154,20 +154,20 @@ Do:
 
 ```yaml
 substitutions:
-  - description: 'Let the Brave subclass reach private members.'
+  - description: 'Let the Crux subclass reach private members.'
     add_friend:
       class_name: MultiContentsView
-      friend_type: class BraveMultiContentsView
+      friend_type: class CruxMultiContentsView
 ```
 
 Don't:
 
 ```yaml
 substitutions:
-  - description: 'Let the Brave subclass reach private members.'
+  - description: 'Let the Crux subclass reach private members.'
     regex:
       re_pattern: '( private:)'
-      replace: '\1\n  friend class BraveMultiContentsView;'
+      replace: '\1\n  friend class CruxMultiContentsView;'
 ```
 
 ## Don't rename a function to `_ChromiumImpl`
@@ -187,7 +187,7 @@ Do — a single substitution, in the file that holds the definition:
 ```yaml
 # rewrite/foo/foo.cc.yaml
 substitutions:
-  - description: 'Leave DoSomething alone when Brave has the feature off.'
+  - description: 'Leave DoSomething alone when Crux has the feature off.'
     preempt_function_impl:
       function_name: Foo::DoSomething
       code: |-
@@ -224,7 +224,7 @@ void Foo::DoSomething() {
 ## Prefer inserting in place to subclassing, where appropriate
 
 Subclassing carries a comparable cost. Making a method virtual, dropping
-`final`, befriending the Brave class and then arranging for the subclass to be
+`final`, befriending the Crux class and then arranging for the subclass to be
 constructed in place of the original is a good deal of apparatus, and where its
 whole purpose is to bracket one upstream method, the same thing can be said in
 place instead.
@@ -234,7 +234,7 @@ Do — state the one thing we add, where the upstream body ends:
 ```yaml
 # rewrite/chrome/browser/download/bubble/download_display_controller.cc.yaml
 substitutions:
-  - description: 'Show the toolbar button for in-progress Brave downloads.'
+  - description: 'Show the toolbar button for in-progress Crux downloads.'
     after_function_impl:
       function_name: DownloadDisplayController::UpdateToolbarButtonState
       code: |-
@@ -258,14 +258,14 @@ substitutions:
 
   - add_friend:
       class_name: DownloadDisplayController
-      friend_type: class BraveDownloadDisplayController
+      friend_type: class CruxDownloadDisplayController
 ```
 
 ```cpp
-// brave/browser/download/bubble/brave_download_display_controller.cc
-void BraveDownloadDisplayController::UpdateToolbarButtonState(...) {
+// crux/browser/download/bubble/crux_download_display_controller.cc
+void CruxDownloadDisplayController::UpdateToolbarButtonState(...) {
   DownloadDisplayController::UpdateToolbarButtonState(...);
-  // ... the one thing Brave actually wanted ...
+  // ... the one thing Crux actually wanted ...
 }
 ```
 
@@ -302,12 +302,12 @@ Do:
 
 ```cpp
 // chromium_src/foo/foo.cc
-#include "brave/bar/bar.h"
+#include "crux/bar/bar.h"
 
 namespace {
 
-bool IsBraveFoo(const Foo& foo) {
-  return bar::IsBraveUrl(foo.url());
+bool IsCruxFoo(const Foo& foo) {
+  return bar::IsCruxUrl(foo.url());
 }
 
 }  // namespace
@@ -320,13 +320,13 @@ Don't:
 ```yaml
 # rewrite/foo/foo.cc.yaml
 substitutions:
-  - description: Add the Brave check for Foo.
+  - description: Add the Crux check for Foo.
     add_after_includes:
       code: |-
         namespace {
 
-        bool IsBraveFoo(const Foo& foo) {
-          return bar::IsBraveUrl(foo.url());
+        bool IsCruxFoo(const Foo& foo) {
+          return bar::IsCruxUrl(foo.url());
         }
 
         }  // namespace
@@ -348,14 +348,14 @@ substitutions:
       header:
         - <memory>
 
-  - description: Forward declare the Brave delegate the hook below takes.
+  - description: Forward declare the Crux delegate the hook below takes.
     add_after_includes:
-      code: class BraveFooDelegate;
+      code: class CruxFooDelegate;
 
-  - description: Let the Brave delegate observe Foo.
+  - description: Let the Crux delegate observe Foo.
     add_to_public:
       class_name: Foo
-      code: void SetBraveDelegate(std::unique_ptr<BraveFooDelegate> delegate);
+      code: void SetCruxDelegate(std::unique_ptr<CruxFooDelegate> delegate);
 ```
 
 ## Use `chromium_src` to host substantive C++
@@ -429,7 +429,7 @@ Do — let the plaster carry the change directly:
 ```yaml
 # rewrite/chrome/browser/ssl/ask_before_http_dialog_controller.cc.yaml
 substitutions:
-  - description: 'Point the Learn More link at the Brave support article.'
+  - description: 'Point the Learn More link at the Crux support article.'
     regex:
       re_pattern: '(kLearnMoreLink[^=]*=\s*)(?:"[^"]*"\s*)+;'
       replace: '\1"https://support.brave.app/hc/en-us/articles/15513090104717";'
@@ -441,7 +441,7 @@ Don't — split a one-line substitution across two files:
 // chromium_src/chrome/browser/ssl/ask_before_http_dialog_controller.cc
 namespace {
 
-constexpr char kBraveLearnMoreLink[] =
+constexpr char kCruxLearnMoreLink[] =
     "https://support.brave.app/hc/en-us/articles/15513090104717";
 
 }  // namespace
@@ -452,10 +452,10 @@ constexpr char kBraveLearnMoreLink[] =
 ```yaml
 # rewrite/chrome/browser/ssl/ask_before_http_dialog_controller.cc.yaml
 substitutions:
-  - description: 'Alias kLearnMoreLink to kBraveLearnMoreLink.'
+  - description: 'Alias kLearnMoreLink to kCruxLearnMoreLink.'
     regex:
       re_pattern: '^[^\n]*kLearnMoreLink\[\] =[^;]*;'
-      replace: 'inline constexpr auto& kLearnMoreLink = kBraveLearnMoreLink;'
+      replace: 'inline constexpr auto& kLearnMoreLink = kCruxLearnMoreLink;'
       re_flags: [MULTILINE]
 ```
 
@@ -508,13 +508,13 @@ Prefer `add_enum_entries` for a C++ enum extended at its end:
 
 ```yaml
 substitutions:
-  - description: 'Add the Brave properties, keeping kMaxValue last.'
+  - description: 'Add the Crux properties, keeping kMaxValue last.'
     add_enum_entries:
       enum_name: RequestType
       max_value: kMaxValue
       entries:
-        - kBraveOne
-        - kBraveTwo
+        - kCruxOne
+        - kCruxTwo
 ```
 
 This rewriter does not cover every reasonable way of extending an enum, and a
@@ -534,13 +534,13 @@ Do:
 
 ```yaml
 substitutions:
-  - description: 'Prepend Brave entries to RequestType'
+  - description: 'Prepend Crux entries to RequestType'
     regex:
       re_pattern: '(enum class RequestType \{)'
       replace: |-
         \1
-          kBraveOne,
-          kBraveTwo,
+          kCruxOne,
+          kCruxTwo,
 ```
 
 Don't:
@@ -548,13 +548,13 @@ Don't:
 ```yaml
 # bad - anchors on a specific key, that could very well be removed later on.
 substitutions:
-  - description: 'Append Brave entries after kStorageAccess'
+  - description: 'Append Crux entries after kStorageAccess'
     regex:
       re_pattern: '(kStorageAccess,)'
       replace: |-
         \1
-          kBraveOne,
-          kBraveTwo,
+          kCruxOne,
+          kCruxTwo,
 ```
 
 ## Extending switch statements
@@ -648,13 +648,13 @@ various functions.
 
 ```yaml
 substitutions:
-  - description: 'Group kBraveOnly with kStorageAccess wherever it is handled.'
+  - description: 'Group kCruxOnly with kStorageAccess wherever it is handled.'
     count: 3 # RequestType is switched on in three places in this file.
     regex:
       re_pattern: '(case RequestType::kStorageAccess:)'
       replace: |-
         \1
-          case RequestType::kBraveOnly:
+          case RequestType::kCruxOnly:
 ```
 
 ## Use `count: 0` only when you have a very good reason

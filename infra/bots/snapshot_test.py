@@ -51,8 +51,8 @@ def _make_registries():
     builders_registry = BuildersRegistry(gn_args_registry, targets_registry)
     builders_registry.builder(
         name='test-builder',
-        builder_group='brave.test',
-        recipe='brave_builder',
+        builder_group='crux.test',
+        recipe='crux_builder',
         siso_remote_jobs=500,
         siso_reapi_priority=2,
         builder_spec=builder_config.builder_spec(
@@ -92,7 +92,7 @@ class ComputeFreshOutputTest(unittest.TestCase):
                 'test-builder/properties.json',
                 'test-builder/sync.json',
                 'test-builder/targets.json',
-                'test-builder/targets/brave.test.json',
+                'test-builder/targets/crux.test.json',
             },
         )
 
@@ -113,7 +113,7 @@ class ComputeFreshOutputTest(unittest.TestCase):
         )
         builders_registry.builder(
             name='mismatched',
-            builder_group='brave.test',
+            builder_group='crux.test',
             builder_spec=builder_config.builder_spec(
                 gclient_config=builder_config.gclient_config(),
                 chromium_config=builder_config.chromium_config(
@@ -136,7 +136,7 @@ class ComputeFreshOutputTest(unittest.TestCase):
         self.assertEqual(
             output.builder_spec,
             {
-                'builder_group': 'brave.test',
+                'builder_group': 'crux.test',
                 # Unset fields (build_config, host_platform) are left out.
                 'chromium_config': {
                     'target_arch': 'intel',
@@ -166,13 +166,13 @@ class ComputeFreshOutputTest(unittest.TestCase):
                 'test-builder/properties.json'
             ]
         )
-        self.assertEqual(properties['builder_group'], 'brave.test')
-        self.assertEqual(properties['recipe'], 'brave_builder')
+        self.assertEqual(properties['builder_group'], 'crux.test')
+        self.assertEqual(properties['recipe'], 'crux_builder')
         self.assertIn(
-            'builder_config', properties['$brave_tests_builder_config']
+            'builder_config', properties['$crux_tests_builder_config']
         )
         self.assertEqual(
-            properties['$brave_siso'], {'remote_jobs': 500, 'reapi_priority': 2}
+            properties['$crux_siso'], {'remote_jobs': 500, 'reapi_priority': 2}
         )
 
     def test_properties_json_needs_a_builder_group(self):
@@ -200,7 +200,7 @@ class ComputeFreshOutputTest(unittest.TestCase):
         builders_registry, gn_args_registry = _make_registries()
         builders_registry.builder(
             name='no-recipe',
-            builder_group='brave.test',
+            builder_group='crux.test',
             builder_spec=builder_config.builder_spec(
                 gclient_config=builder_config.gclient_config(),
                 chromium_config=builder_config.chromium_config(
@@ -238,7 +238,7 @@ class ComputeFreshOutputTest(unittest.TestCase):
         )
         # The test's arguments, then its bundle's mixin's.
         self.assertEqual(
-            json.loads(fresh['test-builder/targets/brave.test.json']),
+            json.loads(fresh['test-builder/targets/crux.test.json']),
             {
                 'test-builder': {
                     'additional_compile_targets': ['chrome'],
@@ -283,7 +283,7 @@ class WriteSnapshotTest(unittest.TestCase):
                     'test-builder/properties.json',
                     'test-builder/sync.json',
                     'test-builder/targets.json',
-                    'test-builder/targets/brave.test.json',
+                    'test-builder/targets/crux.test.json',
                 ],
             )
             self.assertEqual(
@@ -312,7 +312,7 @@ class WriteSnapshotTest(unittest.TestCase):
                     'test-builder/properties.json',
                     'test-builder/sync.json',
                     'test-builder/targets.json',
-                    'test-builder/targets/brave.test.json',
+                    'test-builder/targets/crux.test.json',
                 ],
             )
 

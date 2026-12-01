@@ -1,0 +1,54 @@
+<style include="settings-shared">
+  cr-view-manager [hidden-by-search],
+  cr-view-manager[show-all] [slot=view][data-parent-view-id] {
+    display: none;
+  }
+
+  cr-view-manager [slot=view]:not(.closing) {
+    position: initial;
+  }
+</style>
+
+<cr-view-manager id="viewManager" class="cr-centered-card-container"
+    show-all$="[[shouldShowAll]]">
+  <settings-crux-content-content slot="view" id="parent">
+  </settings-crux-content-content>
+
+  <template is="dom-if" if="[[showPage_(pageVisibility_.containers)]]">
+    <settings-crux-content-containers
+      id="containers"
+      slot="view"
+      in-search-mode="[[inSearchMode_]]">
+    </settings-crux-content-containers>
+  </template>
+
+  <template is="dom-if" if="[[showPage_(pageVisibility_.trafficControl)]]">
+    <settings-crux-content-traffic-control
+      id="trafficControl"
+      slot="view"
+      in-search-mode="[[inSearchMode_]]">
+    </settings-crux-content-traffic-control>
+  </template>
+
+  <template is="dom-if" if="[[showPage_(pageVisibility_.playlist)]]">
+    <settings-crux-content-playlist
+      id="playlist"
+      slot="view"
+      in-search-mode="[[inSearchMode_]]">
+    </settings-crux-content-playlist>
+  </template>
+
+  <if expr="enable_speedreader">
+    <template is="dom-if" if="[[showPage_(pageVisibility_.speedreader)]]">
+      <settings-crux-content-speedreader
+        id="speedreader"
+        slot="view"
+          in-search-mode="[[inSearchMode_]]">
+      </settings-crux-content-speedreader>
+    </template>
+  </if>
+
+  <settings-appearance-fonts-page slot="view" id="fonts"
+      data-parent-view-id="parent">
+  </settings-appearance-fonts-page>
+</cr-view-manager>

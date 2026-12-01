@@ -55,7 +55,7 @@ program
   .action(sync)
   .parse()
 
-function syncBrave(options) {
+function syncCrux(options) {
   let args = ['sync', '--nohooks']
   const syncWithForce = options.init || options.force
   if (syncWithForce) {
@@ -80,8 +80,8 @@ function syncBrave(options) {
 
   util.runGclient(
     args,
-    { cwd: config.braveCoreDir },
-    path.join(config.braveCoreDir, '.brave_gclient'),
+    { cwd: config.cruxCoreDir },
+    path.join(config.cruxCoreDir, '.crux_gclient'),
   )
 }
 
@@ -125,8 +125,8 @@ async function sync(options) {
   Log.progressScope('gclient sync', () => {
     const didSyncChromium = syncUtil.syncChromium(options)
     if (!didSyncChromium || options.delete_unused_deps) {
-      // If no Chromium sync was done, run sync inside `brave` to sync Brave DEPS.
-      syncBrave(options)
+      // If no Chromium sync was done, run sync inside `crux` to sync Crux DEPS.
+      syncCrux(options)
     }
   })
 
@@ -140,7 +140,7 @@ async function sync(options) {
         'The internal dependencies endpoint is unreachable, which may block toolchain downloads. Please check your VPN connection.',
       )
     }
-    // Run hooks for the root .gclient, this will include Chromium and Brave
+    // Run hooks for the root .gclient, this will include Chromium and Crux
     // hooks. Don't cache the result, just always rerun this step, because it's
     // pretty quick in a no-op scenario.
     Log.progressScope('gclient runhooks', () => {

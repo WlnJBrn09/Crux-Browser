@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |-
-      Only offer the Read Anything fonts that ship with Brave.
+      Only offer the Read Anything fonts that ship with Crux.
     after_function_impl:
       function_name: GetSupportedFonts
       result_var: font_choices

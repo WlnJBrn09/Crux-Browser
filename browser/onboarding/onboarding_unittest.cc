@@ -12,8 +12,8 @@
 #include "base/test/scoped_path_override.h"
 #include "base/time/time.h"
 #include "base/time/time_override.h"
-#include "brave/browser/onboarding/onboarding_tab_helper.h"
-#include "brave/browser/onboarding/pref_names.h"
+#include "crux/browser/onboarding/onboarding_tab_helper.h"
+#include "crux/browser/onboarding/pref_names.h"
 #include "chrome/browser/first_run/first_run.h"
 #include "chrome/common/chrome_constants.h"
 #include "chrome/common/chrome_paths.h"
@@ -68,7 +68,7 @@ class OnboardingTest : public testing::Test {
     first_run::ResetCachedSentinelDataForTesting();
   }
 
-  // Creates the first run sentinel, which dates Brave's install to now.
+  // Creates the first run sentinel, which dates Crux's install to now.
   void CreateSentinel() {
     ASSERT_TRUE(
         base::WriteFile(base::PathService::CheckedGet(chrome::DIR_USER_DATA)
@@ -149,11 +149,11 @@ TEST_F(OnboardingTest, HelperCreationTestForNonFirstRun) {
   auto tab_helper = MaybeCreateAndWait();
   ASSERT_TRUE(tab_helper);
   EXPECT_TRUE(tab_helper->can_highlight_);
-  ASSERT_TRUE(tab_helper->CanHighlightBraveShields());
+  ASSERT_TRUE(tab_helper->CanHighlightCruxShields());
 
   // Check exiting tab doesn't give highlight when 7 days passed.
   const auto time_override = AdvanceTimeNow(base::Days(8));
-  EXPECT_FALSE(tab_helper->CanHighlightBraveShields());
+  EXPECT_FALSE(tab_helper->CanHighlightCruxShields());
 
   // Check a new tab stops observing once the check finds 7 days passed.
   tab_helper = MaybeCreateAndWait();

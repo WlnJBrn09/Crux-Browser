@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_L10N_COMMON_LOCALE_UTIL_H_
-#define BRAVE_COMPONENTS_L10N_COMMON_LOCALE_UTIL_H_
+#ifndef CRUX_COMPONENTS_L10N_COMMON_LOCALE_UTIL_H_
+#define CRUX_COMPONENTS_L10N_COMMON_LOCALE_UTIL_H_
 
 #include <optional>
 #include <string>
 
-namespace brave_l10n {
+namespace crux_l10n {
 
 // IMPORTANT: When the locale should match the application locale or an eligible
 // string pack for localization use the canonicalized
@@ -43,6 +43,6 @@ std::string GetISOCountryCode(std::string_view locale);
 // https://en.wikipedia.org/wiki/UN_M49.
 std::string GetDefaultISOCountryCodeString();
 
-}  // namespace brave_l10n
+}  // namespace crux_l10n
 
-#endif  // BRAVE_COMPONENTS_L10N_COMMON_LOCALE_UTIL_H_
+#endif  // CRUX_COMPONENTS_L10N_COMMON_LOCALE_UTIL_H_

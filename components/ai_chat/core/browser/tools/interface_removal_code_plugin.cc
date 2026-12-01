@@ -3,9 +3,9 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/tools/interface_removal_code_plugin.h"
+#include "crux/components/ai_chat/core/browser/tools/interface_removal_code_plugin.h"
 
-#include "components/grit/brave_components_resources.h"
+#include "components/grit/crux_components_resources.h"
 #include "ui/base/resource/resource_bundle.h"
 
 namespace ai_chat {

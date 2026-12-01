@@ -259,7 +259,7 @@ Du wirst sonst gemäß deinen Datenschutzeinstellungen blockiert. Wenn Cookies u
 <translation id="1422930527989633628">Darf nachfragen, wenn sie nach Bluetooth-Geräten in der Nähe suchen möchte</translation>
 <translation id="142559998533702194">Upload fehlgeschlagen</translation>
 <translation id="1426410128494586442">Ja</translation>
-<translation id="1899961398372446111">Der Brave-Browser versucht, vertrauliche Daten anzuzeigen</translation>
+<translation id="1899961398372446111">Der Crux-Browser versucht, vertrauliche Daten anzuzeigen</translation>
 <translation id="1428146450423315676">Stapelfach 7</translation>
 <translation id="142858679511221695">Cloud-Nutzer</translation>
 <translation id="1429080515485835353">Selbstklebender Film</translation>
@@ -367,7 +367,7 @@ Du wirst sonst gemäß deinen Datenschutzeinstellungen blockiert. Wenn Cookies u
 <translation id="1611854593425834707">Geräteliste für das Streamen schließen</translation>
 <translation id="1615178538289490617">Zugriff für <ph name="PORT_NAME"/> widerrufen</translation>
 <translation id="1615402009686901181">Die Administratorrichtlinie blockiert die Bildschirmaufnahme, wenn vertrauliche Inhalte sichtbar sind</translation>
-<translation id="5716510827141729993">Der Brave Suche eine Frage zu dieser Seite stellen</translation>
+<translation id="3898332460588192060">Der Crux Suche eine Frage zu dieser Seite stellen</translation>
 <translation id="1619007254056372606">Websitedaten auf dem Gerät verwalten</translation>
 <translation id="1619648179761984213"><ph name="USER_DISPLAY_NAME"/> hat einen Tab entfernt</translation>
 <translation id="1620510694547887537">Kamera</translation>
@@ -483,7 +483,7 @@ Du wirst sonst gemäß deinen Datenschutzeinstellungen blockiert. Wenn Cookies u
 <translation id="180757923930449935">(64-Bit-Emulation)</translation>
 <translation id="180991881384371158">Der CVC befindet sich auf der Rückseite deiner Karte. Er besteht aus den letzten drei Ziffern rechts oben über dem Unterschriftenfeld.</translation>
 <translation id="1810391395243432441">Passwörter mit der Displaysperre schützen</translation>
-<translation id="7568195494933907255">Wenn du deine Karte speicherst, kannst du schneller bezahlen. Die Kartendetails werden in deinem Brave-Konto verschlüsselt.</translation>
+<translation id="7568195494933907255">Wenn du deine Karte speicherst, kannst du schneller bezahlen. Die Kartendetails werden in deinem Crux-Konto verschlüsselt.</translation>
 <translation id="1812527064848182527">Querformat</translation>
 <translation id="18139523105317219">Name der EDI-Partei</translation>
 <translation id="1816436748874040213">Darf nachfragen, ob auf geteilten Tabs gescrollt und gezoomt werden darf</translation>
@@ -576,7 +576,7 @@ Du wirst sonst gemäß deinen Datenschutzeinstellungen blockiert. Wenn Cookies u
 <translation id="1978555033938440688">Firmwareversion</translation>
 <translation id="1979156660928743046">Medieninformationen</translation>
 <translation id="1980625250417123895">Brainstorme mit mir</translation>
-<translation id="8152900367508796729">Deine Suchanfragen, die besten Ergebnisse und die zugehörigen Seiteninhalte werden an Brave gesendet. Sie werden nicht von Prüfern verwendet, um die KI zu verbessern. Diese Einstellungen können jederzeit von deiner Organisation geändert werden.</translation>
+<translation id="8152900367508796729">Deine Suchanfragen, die besten Ergebnisse und die zugehörigen Seiteninhalte werden an Crux gesendet. Sie werden nicht von Prüfern verwendet, um die KI zu verbessern. Diese Einstellungen können jederzeit von deiner Organisation geändert werden.</translation>
 <translation id="1988881251331415125">Wenn die URL keinen Tippfehler enthält, <ph name="BEGIN_LINK"/>kannst du die Verbindungsdiagnose durchführen<ph name="END_LINK"/>.</translation>
 <translation id="1991370806334788445">Versuche, Drittanbieter-Cookies zuzulassen. Das bedeutet zwar weniger Schutz beim Surfen, aber dadurch erhöht sich die Wahrscheinlichkeit, dass Websites wie erwartet funktionieren.</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -761,7 +761,7 @@ Du wirst sonst gemäß deinen Datenschutzeinstellungen blockiert. Wenn Cookies u
 <translation id="2268044343513325586">Verfeinern</translation>
 <translation id="2268966938956566076">In <ph name="MINUTES"/> Min. hochladen</translation>
 <translation id="2270484714375784793">Telefonnummer</translation>
-<translation id="2274179746480077483">Informationen aus Apps wie Gmail und Brave Fotos automatisch einfügen. Basierend auf Personal Intelligence.</translation>
+<translation id="2274179746480077483">Informationen aus Apps wie Gmail und Crux Fotos automatisch einfügen. Basierend auf Personal Intelligence.</translation>
 <translation id="2276057643614339130">Druckbasis</translation>
 <translation id="2277103315734023688">Vorwärts springen</translation>
 <translation id="2277753418458118549">Verbindungsdetails anzeigen</translation>
@@ -788,7 +788,7 @@ Du wirst sonst gemäß deinen Datenschutzeinstellungen blockiert. Wenn Cookies u
 <translation id="2310789833878085574">Speichern und automatisch einfügen</translation>
 <translation id="2316087952091171402">Weniger als <ph name="UPPER_ESTIMATE"/>. Einige Websites werden beim nächsten Besuch möglicherweise langsamer geladen.</translation>
 <translation id="2316090909467242775">Wiederherstellungspasswort probieren</translation>
-<translation id="2316159751672436664">Bedienungshilfen in den Brave OS-Einstellungen personalisieren</translation>
+<translation id="2316159751672436664">Bedienungshilfen in den Crux OS-Einstellungen personalisieren</translation>
 <translation id="2317259163369394535">Für <ph name="DOMAIN"/> sind ein Nutzername und ein Passwort erforderlich.</translation>
 <translation id="2318594867107319532">Letzter Richtlinien-Zeitstempel:</translation>
 <translation id="2321291402658100099">Informationen verwalten</translation>
@@ -903,7 +903,7 @@ Du wirst sonst gemäß deinen Datenschutzeinstellungen blockiert. Wenn Cookies u
 <translation id="251033673027346551">In Google Wallet kannst du deine <ph name="BEGIN_LINK"/>Daten- und Datenschutzeinstellungen<ph name="END_LINK"/> verwalten.</translation>
 <translation id="2512101340618156538">Nicht zugelassen (Standardeinstellung)</translation>
 <translation id="4242019586733557890">Button „Crux als Standardbrowser festlegen“ – drücke die Eingabetaste, um Crux in den iOS-Einstellungen als Standardbrowser für das System festzulegen</translation>
-<translation id="4720335700993112610">Unter <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> sind möglicherweise weitere Arten von Browserverlaufsdaten für dein Brave-Konto gespeichert, z. B. Besuche im Rahmen des automatischen Browsens in deinem <ph name="BEGIN_LINK_GAA"/>Aktivitätsverlauf in Gemini-Apps<ph name="END_LINK_GAA"/></translation>
+<translation id="4720335700993112610">Unter <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> sind möglicherweise weitere Arten von Browserverlaufsdaten für dein Crux-Konto gespeichert, z. B. Besuche im Rahmen des automatischen Browsens in deinem <ph name="BEGIN_LINK_GAA"/>Aktivitätsverlauf in Gemini-Apps<ph name="END_LINK_GAA"/></translation>
 <translation id="2515629240566999685">Signal an deinem Standort prüfen</translation>
 <translation id="2518584823165598232">Diese Karte ist nicht verfügbar. Bitte wende dich an deinen Kartenanbieter.</translation>
 <translation id="2521385132275182522">Heftklammer unten rechts</translation>
@@ -971,7 +971,7 @@ Du wirst sonst gemäß deinen Datenschutzeinstellungen blockiert. Wenn Cookies u
 <translation id="2625385379895617796">Deine Uhr geht vor</translation>
 <translation id="262745152991669301">Darf nachfragen, wenn sie eine Verbindung mit USB-Geräten herstellen möchte</translation>
 <translation id="2627847595568876492">Text wird aus PDF extrahiert…</translation>
-<translation id="6484547507342500969">Dieser Server konnte nicht beweisen, dass er <ph name="DOMAIN"/> ist, da er ein Sicherheitszertifikat verwendet, das von Brave oder deiner Systemkonfiguration für die Verschlüsselung von Web-Traffic nicht als vertrauenswürdig eingestuft wird. Mögliche Gründe sind eine fehlerhafte Konfiguration oder ein Angreifer, der deine Verbindung abfängt.</translation>
+<translation id="6484547507342500969">Dieser Server konnte nicht beweisen, dass er <ph name="DOMAIN"/> ist, da er ein Sicherheitszertifikat verwendet, das von Crux oder deiner Systemkonfiguration für die Verschlüsselung von Web-Traffic nicht als vertrauenswürdig eingestuft wird. Mögliche Gründe sind eine fehlerhafte Konfiguration oder ein Angreifer, der deine Verbindung abfängt.</translation>
 <translation id="2628224721443278970">In Microsoft OneDrive anmelden</translation>
 <translation id="2631059741268498165">Dein Administrator hat dieses Gerät gefunden, während es deaktiviert war. Es wurde wieder aktiviert und ist einsatzbereit.</translation>
 <translation id="2634124572758952069">Die Server-IP-Adresse von <ph name="HOST_NAME"/> wurde nicht gefunden.</translation>
@@ -1428,7 +1428,7 @@ Wenn du die Optionen für „Später bezahlen“ ausblenden möchtest, rufe die 
 <translation id="3461824795358126837">Textmarker</translation>
 <translation id="3462200631372590220">Erweiterte Informationen ausblenden</translation>
 <translation id="4022994569606205921"><ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/> – drücke die Eingabetaste, um Crux Fragen zu dieser Seite zu stellen</translation>
-<translation id="3465972433695735758">Auf diese PDF-Datei kann nicht zugegriffen werden. Text extrahiert mit Brave AI.</translation>
+<translation id="3465972433695735758">Auf diese PDF-Datei kann nicht zugegriffen werden. Text extrahiert mit Crux AI.</translation>
 <translation id="3468054117417088249"><ph name="TAB_SWITCH_SUFFIX"/>, derzeit geöffnet, Tabulatortaste und dann Eingabetaste drücken, um zum offenen Tab zu wechseln</translation>
 <translation id="3472469028191701821">Wird in neuem Tab geöffnet</translation>
 <translation id="1580571216315407285">Button „Schriftarten anpassen“ – aktivieren, um Schriftgrößen und Schriftarten in Crux anzupassen</translation>
@@ -1596,7 +1596,7 @@ Wenn du die Optionen für „Später bezahlen“ ausblenden möchtest, rufe die 
 <translation id="3519972404343956940">Der Crux-Browser benötigt deinen Fingerabdruck nicht mehr, um Passwörter automatisch einzufügen</translation>
 <translation id="3729811201279509483">Tabs manuell hinzufügen</translation>
 <translation id="3732370487905329239">Voraussichtlicher Liefertermin</translation>
-<translation id="8656776619448807468">Der Brave-Browser versucht, deine vertraulichen Daten auf <ph name="APP_NAME"/> auszufüllen.</translation>
+<translation id="8656776619448807468">Der Crux-Browser versucht, deine vertraulichen Daten auf <ph name="APP_NAME"/> auszufüllen.</translation>
 <translation id="3738166223076830879">Dein Browser wird von deinem Administrator verwaltet.</translation>
 <translation id="3739842843727261045">Mit „Mag ich“ gibst du an, dass dir diese Ergebnisse gefallen.</translation>
 <translation id="3740447166056383374">Vor dem Kopieren ist eine Überprüfung erforderlich</translation>
@@ -1782,7 +1782,7 @@ Wenn du die Optionen für „Später bezahlen“ ausblenden möchtest, rufe die 
 <translation id="4059523390906550209">Weitere Informationen zu Sensitive Data Protection</translation>
 <translation id="4060883793524802469">Aus Tabellen entfernen</translation>
 <translation id="4061573458783426621">Scan kann nicht in OneDrive gespeichert werden</translation>
-<translation id="7022955130848497285">Brave möchte deine Identität bestätigen, bevor du Einstellungen änderst</translation>
+<translation id="7022955130848497285">Crux möchte deine Identität bestätigen, bevor du Einstellungen änderst</translation>
 <translation id="4067774859633143413">Zum Beenden des Vollbildmodus und Ansehen des Downloads |<ph name="ACCELERATOR"/>| gedrückt halten</translation>
 <translation id="4067947977115446013">Gültige Adresse hinzufügen</translation>
 <translation id="4072486802667267160">Bei der Verarbeitung deiner Bestellung ist ein Fehler aufgetreten. Bitte versuche es noch einmal.</translation>
@@ -1839,7 +1839,7 @@ Wenn du die Optionen für „Später bezahlen“ ausblenden möchtest, rufe die 
 <translation id="4140905530744469899">Profil-ID:</translation>
 <translation id="4142935452406587478">Fach 10</translation>
 <translation id="4143568335933115324">Ankunftsflughafen</translation>
-<translation id="4147897805161313378">Brave Fotos</translation>
+<translation id="4147897805161313378">Crux Fotos</translation>
 <translation id="4148925816941278100">American Express</translation>
 <translation id="4150099059797363385">Umschlag Chinesisch Nr. 4</translation>
 <translation id="4152318981910038897">{COUNT,plural, =1{Seite 1}other{Seite {COUNT}}}</translation>
@@ -2054,7 +2054,7 @@ Wenn du die Optionen für „Später bezahlen“ ausblenden möchtest, rufe die 
 <translation id="4506599922270137252">Kontakt mit dem Systemadministrator aufnehmen</translation>
 <translation id="4506763601327080673">Entwirf eine Gliederung</translation>
 <translation id="450710068430902550">Datenfreigabe an Administrator</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/> – drücke die Tabulatortaste und dann die Eingabetaste, um diese Seite mit Brave Übersetzer übersetzen zu lassen</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/> – drücke die Tabulatortaste und dann die Eingabetaste, um diese Seite mit Crux Übersetzer übersetzen zu lassen</translation>
 <translation id="4510703642214459906">Veranstaltungsort</translation>
 <translation id="8858345265077415689">Karten und Adressen stammen aus Crux und aus deinem Crux-Konto (<ph name="ACCOUNT_EMAIL"/>). Du kannst sie in den <ph name="BEGIN_LINK"/>Einstellungen<ph name="END_LINK"/> verwalten.</translation>
 <translation id="451601984112574365">Grün 3</translation>
@@ -2268,7 +2268,7 @@ Wenn du die Optionen für „Später bezahlen“ ausblenden möchtest, rufe die 
 <translation id="4881808915112408168">24 × 31,5 Zoll</translation>
 <translation id="4882314601499260499">Keine Nutzerrichtlinien angewendet. Wenn du Nutzerrichtlinien hinzufügen möchtest, muss deine Organisation <ph name="LINK_BEGIN"/>deine Domain bestätigen<ph name="LINK_END"/>.</translation>
 <translation id="4885256590493466218">An der Kasse mit <ph name="CARD_DETAIL"/> zahlen</translation>
-<translation id="4300808005160908299">Der Brave-Browser möchte deine Identität bestätigen, bevor du Einstellungen änderst</translation>
+<translation id="4300808005160908299">Der Crux-Browser möchte deine Identität bestätigen, bevor du Einstellungen änderst</translation>
 <translation id="4887406273302438710">Passwörter mit Windows Hello schützen</translation>
 <translation id="4887435305021446590">Gmail öffnen</translation>
 <translation id="4887785555357166111">Videoframe speichern</translation>
@@ -2337,7 +2337,7 @@ Wenn du die Optionen für „Später bezahlen“ ausblenden möchtest, rufe die 
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/> – drücke die Tabulatortaste und dann die Eingabetaste, um die Website-Suche und deine Standardsuchmaschine zu verwalten</translation>
 <translation id="4996709766489151157">Kontaktdaten ausgefüllt</translation>
 <translation id="4998950033665438990">Einseitig</translation>
-<translation id="2033688757301422080">KI-Modus der Brave Suche</translation>
+<translation id="2438159095029543373">KI-Modus der Crux Suche</translation>
 <translation id="5001338033791319371">Zum Beenden des Vollbildmodus und Ansehen des Downloads: von oben ziehen und auf den Button „Zurück“ tippen</translation>
 <translation id="5001526427543320409">Drittanbieter-Cookies</translation>
 <translation id="5007344584818503324">Aktivitäten in geteilten Tabgruppen</translation>
@@ -2398,7 +2398,7 @@ Wenn du die Optionen für „Später bezahlen“ ausblenden möchtest, rufe die 
 <translation id="5089810972385038852">Bundesstaat/-land</translation>
 <translation id="5093232627742069661">Z-Faltung</translation>
 <translation id="5093417502834168387">Anmeldeprobleme? Andere Option wählen</translation>
-<translation id="4906192414477726331">Dieser Server konnte nicht beweisen, dass er <ph name="DOMAIN"/> ist. Sein Sicherheitszertifikat wird von Brave als nicht vertrauenswürdig eingestuft. Mögliche Gründe sind eine fehlerhafte Konfiguration oder ein Angreifer, der deine Verbindung abfängt.</translation>
+<translation id="4906192414477726331">Dieser Server konnte nicht beweisen, dass er <ph name="DOMAIN"/> ist. Sein Sicherheitszertifikat wird von Crux als nicht vertrauenswürdig eingestuft. Mögliche Gründe sind eine fehlerhafte Konfiguration oder ein Angreifer, der deine Verbindung abfängt.</translation>
 <translation id="5096066272198024688">Informationen werden gespeichert…</translation>
 <translation id="5097099694988056070">Gerätestatistiken, z. B. CPU/RAM-Nutzung</translation>
 <translation id="5097468150760963273">27 x 39 Zoll</translation>
@@ -2416,7 +2416,7 @@ Wenn du die Optionen für „Später bezahlen“ ausblenden möchtest, rufe die 
 <translation id="5115232566827194440">Eingeschränkte verwaltete Gastsitzung überschreiben</translation>
 <translation id="5115563688576182185">(64-Bit)</translation>
 <translation id="5116015291385561204">Vor Autofill von vertraulichen Daten Identität bestätigen</translation>
-<translation id="2995025030822668865">Brave Suche in der Seitenleiste</translation>
+<translation id="6694370391229642074">Crux Suche in der Seitenleiste</translation>
 <translation id="5122786942953798871">Umschlag (Baumwolle)</translation>
 <translation id="5123063207673082822">Wochenende</translation>
 <translation id="5124797626438336458">Der Fehlerbildschirm für „Jetzt kaufen, später bezahlen“ ist halb geöffnet.</translation>
@@ -2661,7 +2661,7 @@ Wenn du die Optionen für „Später bezahlen“ ausblenden möchtest, rufe die 
 <translation id="5523588073846127669">Der Händler akzeptiert diese virtuelle Karte nicht</translation>
 <translation id="5524476634211040742">Weitere Informationen zu KI und zum Datenschutz</translation>
 <translation id="5525755241743357906">Datei wird kopiert oder verschoben</translation>
-<translation id="5526617258931667850"><ph name="MANAGE_CHROMEOS_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/> – drücke die Tabulatortaste und dann die Eingabetaste, um die Bedienungshilfen in den Brave OS-Einstellungen zu personalisieren</translation>
+<translation id="5526617258931667850"><ph name="MANAGE_CHROMEOS_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/> – drücke die Tabulatortaste und dann die Eingabetaste, um die Bedienungshilfen in den Crux OS-Einstellungen zu personalisieren</translation>
 <translation id="55293785478302737">Mehrere Heftklammern</translation>
 <translation id="5534785731327961487">Aktuell gutes Angebot</translation>
 <translation id="5536471014287260753">{DOMAIN_COUNT,plural, =1{+ 1 Website (weitere auf synchronisierten Geräten)}other{+ # Websites (weitere auf synchronisierten Geräten)}}</translation>
@@ -2716,7 +2716,7 @@ Wenn du die Optionen für „Später bezahlen“ ausblenden möchtest, rufe die 
 <translation id="5610142619324316209">Verbindung prüfen</translation>
 <translation id="5610807607761827392"><ph name="BEGIN_LINK"/>Karten und Adressen kannst du in den Einstellungen verwalten.<ph name="END_LINK"/></translation>
 <translation id="5611398002774823980">Im Konto speichern</translation>
-<translation id="2012723355262040739">Diese Seite mit Brave Übersetzer übersetzen</translation>
+<translation id="970639264920395051">Diese Seite mit Crux Übersetzer übersetzen</translation>
 <translation id="5612720917913232150"><ph name="URL"/> möchte den Standort deines Computers nutzen</translation>
 <translation id="5613117810542399920">Anmerkung wieder hinzugefügt</translation>
 <translation id="5613958591683399697"><ph name="ENGINE_NAME"/> fragen</translation>
@@ -2793,7 +2793,7 @@ Wenn du die Optionen für „Später bezahlen“ ausblenden möchtest, rufe die 
 <translation id="573974402615125334">Wenn du Tabgruppen teilen, ihnen beitreten und gemeinsam mit anderen an ihnen arbeiten möchtest, synchronisiere deinen Verlauf und deine Tabs</translation>
 <translation id="5740911612628596808">Umschlag C9</translation>
 <translation id="574392208103952083">Mittel</translation>
-<translation id="5744350700955456407">Mit der Funktion „Erweitertes Autofill“ kannst du jetzt Informationen wie Bestellnummern und Bestätigungscodes für Flüge aus Apps wie Gmail und Brave Fotos abrufen und einfügen</translation>
+<translation id="5744350700955456407">Mit der Funktion „Erweitertes Autofill“ kannst du jetzt Informationen wie Bestellnummern und Bestätigungscodes für Flüge aus Apps wie Gmail und Crux Fotos abrufen und einfügen</translation>
 <translation id="6049552423945078088">Crux verarbeitet Seitentitel und URLs in der Cloud</translation>
 <translation id="5745733273847572235">Darf nach meinem Standort fragen</translation>
 <translation id="5750869797196646528">Handtracking</translation>
@@ -2874,7 +2874,7 @@ Wenn du die Optionen für „Später bezahlen“ ausblenden möchtest, rufe die 
 <translation id="6041757544816602030">Wenn du deinen Verlauf von deinen anderen Geräten abrufen möchtest, bestätige deine Identität und synchronisiere dann deinen Verlauf und deine Tabs. Du kannst die Synchronisierung jederzeit in den Einstellungen beenden. Crux kann die Crux Suche und andere Dienste auf der Grundlage deines Verlaufs personalisieren.</translation>
 <translation id="5895138241574237353">Neu starten</translation>
 <translation id="5895187275912066135">Ausgestellt am</translation>
-<translation id="3476147989326158506">Brave versucht, vertrauliche Daten anzuzeigen</translation>
+<translation id="3476147989326158506">Crux versucht, vertrauliche Daten anzuzeigen</translation>
 <translation id="5898767305816764989">Button „Mag ich“ – Eingabetaste drücken, um positives Feedback zu <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/> zu senden</translation>
 <translation id="5901630391730855834">Gelb</translation>
 <translation id="5902204772823742902">Führerschein sicher zu Google Wallet hinzufügen</translation>
@@ -3010,8 +3010,8 @@ Wenn du die Optionen für „Später bezahlen“ ausblenden möchtest, rufe die 
 <translation id="6107864469867367783"><ph name="USER_DISPLAY_NAME"/> hat den Gruppennamen geändert</translation>
 <translation id="6107924765192360631">Beginne einfach mit ein paar Wörtern oder einem ersten Entwurf, um Textvorschläge zu erhalten.</translation>
 <translation id="6108580855199168381">Zertifikatdetails</translation>
-<translation id="5539282829066374332">Deine Suchmaschine in Brave</translation>
-<translation id="1715537866439612181">Deine Suchanfragen, die besten Ergebnisse und die zugehörigen Seiteninhalte werden an Brave gesendet und möglicherweise von Prüfern gelesen, um diese Funktion zu verbessern.</translation>
+<translation id="5539282829066374332">Deine Suchmaschine in Crux</translation>
+<translation id="1715537866439612181">Deine Suchanfragen, die besten Ergebnisse und die zugehörigen Seiteninhalte werden an Crux gesendet und möglicherweise von Prüfern gelesen, um diese Funktion zu verbessern.</translation>
 <translation id="6111759749003439722">Kann anfragen, ob auf andere Apps und Dienste auf diesem Gerät zugegriffen werden darf</translation>
 <translation id="6116338172782435947">Texte und Bilder aus der Zwischenablage abrufen</translation>
 <translation id="2868380139519744269">Button „Daten in deinem Konto verwalten“ – auswählen, um festzulegen, welche Crux-Daten in deinem Crux-Konto gespeichert werden sollen</translation>
@@ -3047,7 +3047,7 @@ Wenn du die Optionen für „Später bezahlen“ ausblenden möchtest, rufe die 
 <translation id="6165508094623778733">Weitere Informationen</translation>
 <translation id="6167577165590485365">Letzter Abrufversuch:</translation>
 <translation id="6171968084616623939">„<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>“ ist kein gültiger Wert.</translation>
-<translation id="1057223975912338979">Brave versucht, deine Identität zu bestätigen, damit du die Zahlungsinformationen eingeben kannst.</translation>
+<translation id="1057223975912338979">Crux versucht, deine Identität zu bestätigen, damit du die Zahlungsinformationen eingeben kannst.</translation>
 <translation id="6175423614837252320">Foto in Google Drive gespeichert</translation>
 <translation id="6176387967264100435">Dieser Preis ist hoch</translation>
 <translation id="6177128806592000436">Die Verbindung zu dieser Website ist nicht sicher</translation>
@@ -3071,7 +3071,7 @@ Wenn du die Optionen für „Später bezahlen“ ausblenden möchtest, rufe die 
 <translation id="5409983246084597965">Adresse aus Crux entfernen?</translation>
 <translation id="622039917539443112">Parallele Faltung</translation>
 <translation id="6221286101741304627">Zum Beenden des Vollbildmodus |<ph name="ACCELERATOR"/>| drücken</translation>
-<translation id="5286511760116495417">Möchtest du diese Karte in deinem Brave-Konto speichern?</translation>
+<translation id="5286511760116495417">Möchtest du diese Karte in deinem Crux-Konto speichern?</translation>
 <translation id="6222527803348563979">Briefpapier</translation>
 <translation id="62231116988543150">Web-Apps installieren können</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/> – drücke die Tabulatortaste und dann die Eingabetaste, um die Bedienungshilfen in den Crux-Einstellungen zu personalisieren</translation>
@@ -3283,7 +3283,7 @@ Wenn du die Optionen für „Später bezahlen“ ausblenden möchtest, rufe die 
 <translation id="4826217201892043009">Button „Zahlungsmethoden verwalten“ – aktivieren, um Zahlungen und Kreditkartendaten in den Crux-Einstellungen zu verwalten</translation>
 <translation id="6569060085658103619">Dies ist eine Erweiterungsseite</translation>
 <translation id="6573200754375280815">Doppelte Lochung rechts</translation>
-<translation id="2679746641101586196">Brave versucht, deine vertraulichen Daten auf <ph name="APP_NAME"/> auszufüllen.</translation>
+<translation id="2679746641101586196">Crux versucht, deine vertraulichen Daten auf <ph name="APP_NAME"/> auszufüllen.</translation>
 <translation id="6578434528542148658">Ungültige Erweiterungs-ID.</translation>
 <translation id="6048680885549064377">Auf dieser Website besteht die Gefahr, dass Angreifer Schadsoftware installieren, mit der beispielsweise Passwörter, Fotos, Nachrichten oder Kreditkartennummern gestohlen oder gelöscht werden können. Crux rät dringend dazu, auf den Button „Zurück zu sicherer Website“ zu klicken. <ph name="BEGIN_LEARN_MORE_LINK"/>Weitere Informationen zu dieser Warnung<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="6583309742916093092">In Google Wallet gespeichert</translation>
@@ -3333,7 +3333,7 @@ Wenn du die Optionen für „Später bezahlen“ ausblenden möchtest, rufe die 
 <translation id="6670729408462528018">Galerie</translation>
 <translation id="6675846980676550611">AR-Berechtigung nicht gewährt</translation>
 <translation id="6677738644213083042">Zu diesem Tab wechseln</translation>
-<translation id="7691784300114873847">Der Brave-Browser versucht, dein Passwort auf <ph name="APP_NAME"/> auszufüllen.</translation>
+<translation id="7691784300114873847">Der Crux-Browser versucht, dein Passwort auf <ph name="APP_NAME"/> auszufüllen.</translation>
 <translation id="668132230070712111">Video in Google Drive gespeichert</translation>
 <translation id="6681790815630918386">CVC gespeichert</translation>
 <translation id="6687230248707087982">Umschlag (unbedruckt)</translation>
@@ -3860,7 +3860,7 @@ Weitere Details:
 <translation id="7561202748196702434">Surfen im isolierten Modus</translation>
 <translation id="7561784249784255101">Digital Versatile Disc</translation>
 <translation id="7567204685887185387">Dieser Server konnte nicht beweisen, dass er <ph name="DOMAIN"/> ist. Sein Sicherheitszertifikat wurde möglicherweise in betrügerischer Absicht ausgegeben. Mögliche Gründe sind eine fehlerhafte Konfiguration oder ein Angreifer, der deine Verbindung abfängt.</translation>
-<translation id="8661288256654172117">Brave versucht, dein Passwort auf <ph name="APP_NAME"/> auszufüllen.</translation>
+<translation id="8661288256654172117">Crux versucht, dein Passwort auf <ph name="APP_NAME"/> auszufüllen.</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{Keine}=1{1 Tab auf diesem Gerät}other{# Tabs auf diesem Gerät}}</translation>
 <translation id="7569983096843329377">Schwarz</translation>
 <translation id="7570524564113479209">Personalausweis in Google Wallet aktualisieren</translation>
@@ -3876,7 +3876,7 @@ Weitere Details:
 <translation id="7584287158780898016">Preis-Tracking-Benachrichtigungen aktivieren</translation>
 <translation id="7586676035079382730">Benachrichtigungen nicht zulässig</translation>
 <translation id="7588707273764747927">Transfer</translation>
-<translation id="8492508688553753267">In deinem Brave-Konto ist möglicherweise dein <ph name="BEGIN_LINK_GAA"/>Aktivitätsverlauf in Gemini-Apps<ph name="END_LINK_GAA"/> gespeichert</translation>
+<translation id="8492508688553753267">In deinem Crux-Konto ist möglicherweise dein <ph name="BEGIN_LINK_GAA"/>Aktivitätsverlauf in Gemini-Apps<ph name="END_LINK_GAA"/> gespeichert</translation>
 <translation id="7591288787774558753">Vertrauliche Inhalte freigeben?</translation>
 <translation id="7591636454931265313"><ph name="EMBEDDED_URL"/> möchte Cookies und Websitedaten auf <ph name="TOP_LEVEL_URL"/> verwenden</translation>
 <translation id="7592362899630581445">Das Serverzertifikat verstößt gegen Namensbeschränkungen.</translation>
@@ -4166,7 +4166,7 @@ Weitere Details:
 <translation id="880462013002041973">Schnell eine neue Crux-Tabelle erstellen</translation>
 <translation id="8075898834294118863">Website-Einstellungen verwalten</translation>
 <translation id="8076492880354921740">Tabs</translation>
-<translation id="546884209099464360">Unter <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> sind möglicherweise weitere Arten von Browserverlaufsdaten für dein Brave-Konto gespeichert, z. B. dein <ph name="BEGIN_LINK_GAA"/>Aktivitätsverlauf in Gemini-Apps<ph name="END_LINK_GAA"/></translation>
+<translation id="546884209099464360">Unter <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> sind möglicherweise weitere Arten von Browserverlaufsdaten für dein Crux-Konto gespeichert, z. B. dein <ph name="BEGIN_LINK_GAA"/>Aktivitätsverlauf in Gemini-Apps<ph name="END_LINK_GAA"/></translation>
 <translation id="8077465698530018904">Ausgewählten Bereich entfernen</translation>
 <translation id="8077669823243888800">Umschlag Chinesisch Nr. 8</translation>
 <translation id="8078006011486731853">{0,plural, =1{Vertrauliche Datei hochladen?}other{Vertrauliche Dateien hochladen?}}</translation>
@@ -4262,7 +4262,7 @@ Weitere Details:
 <translation id="8249296373107784235">Abbrechen</translation>
 <translation id="7166560490624753859">Diese Adresse ist momentan auf diesem Gerät gespeichert. Wenn du sie in allen Crux-Produkten verwenden möchtest, speichere sie in deinem Crux-Konto (<ph name="ACCOUNT"/>).</translation>
 <translation id="8250533425540303610">„<ph name="LANGUAGE"/>“ wird installiert…</translation>
-<translation id="8252991034201168845">Button „Einstellungen für Bedienungshilfen verwalten“ – drücke die Eingabetaste, um die Bedienungshilfen in den Brave OS-Einstellungen zu personalisieren</translation>
+<translation id="8252991034201168845">Button „Einstellungen für Bedienungshilfen verwalten“ – drücke die Eingabetaste, um die Bedienungshilfen in den Crux OS-Einstellungen zu personalisieren</translation>
 <translation id="8253091569723639551">Rechnungsadresse ist erforderlich</translation>
 <translation id="8257387598443225809">Diese App wurde für Mobilgeräte entwickelt</translation>
 <translation id="8258311291367036761">Kannst du mir helfen, etwas zu durchdenken?</translation>
@@ -4344,7 +4344,7 @@ Weitere Details:
 <translation id="8371841335382565017">Geräteliste für das Streamen anzeigen</translation>
 <translation id="8371889962595521444">Benutzerdefinierte Root-Zertifikate</translation>
 <translation id="8374636051559112948">Variiert</translation>
-<translation id="2790916299775928255">Seitenleiste der Brave Suche</translation>
+<translation id="3330264575743871593">Seitenleiste der Crux Suche</translation>
 <translation id="8377507422902936905">Bestellungen</translation>
 <translation id="837840316697671463">Wenn du eine Datei auf deinem Gerät nicht findest, suche in <ph name="CLOUD_PROVIDER"/> danach.</translation>
 <translation id="8378714024927312812">Von deiner Organisation verwaltet</translation>
@@ -4393,7 +4393,7 @@ Weitere Details:
 <translation id="8449155699563577224">17 × 24 Zoll</translation>
 <translation id="8449836157089738489">Alle in neuer Tabgruppe öffnen</translation>
 <translation id="8451518040456311377">Ausweisdokumente für Autofill speichern</translation>
-<translation id="1785963607001474601">Dein Administrator kann Änderungen an deinem Profil und Browser per Fernzugriff vornehmen, Informationen über den Browser durch Berichte analysieren und andere notwendige Aufgaben ausführen. Aktivitäten auf diesem Gerät können auch außerhalb von Brave verwaltet werden.  <ph name="BEGIN_LINK"/>Weitere Informationen<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">Dein Administrator kann Änderungen an deinem Profil und Browser per Fernzugriff vornehmen, Informationen über den Browser durch Berichte analysieren und andere notwendige Aufgaben ausführen. Aktivitäten auf diesem Gerät können auch außerhalb von Crux verwaltet werden.  <ph name="BEGIN_LINK"/>Weitere Informationen<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">Die Ansicht am unteren Rand ist geschlossen.</translation>
 <translation id="8456775115498700722">Deine Karteninformationen von <ph name="CARD_ISSUER_NAME"/> können jetzt automatisch eingefügt werden, weil dein <ph name="CARD_ISSUER_NAME"/>-Konto mit Google Pay verknüpft ist.</translation>
 <translation id="8457125768502047971">Unbestimmt</translation>
@@ -4562,7 +4562,7 @@ Weitere Details:
 <translation id="8776789089819232268">Alle meine Bestellungen</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">Wenn du eine Anfrage für das erweiterte Autofill stellst, werden deine Nutzungsdaten, Anfragen und Seitendetails an Crux weitergegeben, um das automatische Ausfüllen zu verbessern</translation>
-<translation id="514805123051954646">Button „Seite übersetzen“ – aktivieren, um diese Seite mit Brave Übersetzer übersetzen zu lassen</translation>
+<translation id="7291863172924635051">Button „Seite übersetzen“ – aktivieren, um diese Seite mit Crux Übersetzer übersetzen zu lassen</translation>
 <translation id="8790007591277257123">&amp;Löschen wiederholen</translation>
 <translation id="8790668801880409584">Reiseinformationen für Autofill speichern</translation>
 <translation id="8792272652220298572">Kunststoff (glänzend)</translation>
@@ -4727,7 +4727,7 @@ Weitere Details:
 <translation id="9073799351042754113">Du hast die Sicherheitswarnungen für diese Website deaktiviert.</translation>
 <translation id="907426083053157749"><ph name="MANUFACTURER"/>-Smartphone</translation>
 <translation id="9075717835386447447">Lederbraun 1</translation>
-<translation id="8582968438435503394">Damit du Vorschläge erhalten kannst und diese Funktion verbessert werden kann, werden die URL und die Inhalte der Seite an Brave gesendet. Du kannst deine Meinung jederzeit ändern oder <ph name="LEARN_MORE"/>.</translation>
+<translation id="8582968438435503394">Damit du Vorschläge erhalten kannst und diese Funktion verbessert werden kann, werden die URL und die Inhalte der Seite an Crux gesendet. Du kannst deine Meinung jederzeit ändern oder <ph name="LEARN_MORE"/>.</translation>
 <translation id="9078964945751709336">Weitere Informationen erforderlich</translation>
 <translation id="9080712759204168376">Bestellübersicht</translation>
 <translation id="908365381820697818">Jetzt kannst du Informationen aus Gmail und mehr suchen und einfügen</translation>
@@ -4772,7 +4772,7 @@ Weitere Details:
 <translation id="9154194610265714752">Aktualisiert</translation>
 <translation id="9155211586651734179">Verbundene Audio-Peripheriegeräte</translation>
 <translation id="9157595877708044936">Einrichtung läuft...</translation>
-<translation id="9158491153040481956">Du hast vor Kurzem ein Passwort geändert, das in einer öffentlichen Datenpanne gefunden wurde. Bei Problemen kann der Brave Passwortmanager dir bei der Anmeldung helfen.</translation>
+<translation id="9158491153040481956">Du hast vor Kurzem ein Passwort geändert, das in einer öffentlichen Datenpanne gefunden wurde. Bei Problemen kann der Crux Passwortmanager dir bei der Anmeldung helfen.</translation>
 <translation id="9161794544616754735">{0,plural, =1{<ph name="FILE_NAME"/> enthält möglicherweise sensible Inhalte}other{<ph name="FILE_COUNT"/> Dateien enthalten möglicherweise sensible Inhalte}}</translation>
 <translation id="9162097962559874470"><ph name="ORIGIN"/> – Zum Beenden des Vollbildmodus |<ph name="ACCELERATOR"/>| drücken</translation>
 <translation id="9163287596625611517">Slack-Nachricht</translation>
@@ -4786,7 +4786,7 @@ Weitere Details:
 <translation id="9173995187295789444">Nach Bluetooth-Geräten wird gesucht…</translation>
 <translation id="917450738466192189">Das Serverzertifikat ist ungültig.</translation>
 <translation id="9174917557437862841">Button zum Wechseln des Tabs, Eingabetaste drücken, um zu diesem Tab zu wechseln</translation>
-<translation id="9177283544810807743">Auf diese PDF-Datei kann nicht zugegriffen werden. Text wird extrahiert mit Brave AI.</translation>
+<translation id="9177283544810807743">Auf diese PDF-Datei kann nicht zugegriffen werden. Text wird extrahiert mit Crux AI.</translation>
 <translation id="3098241273721250508">Zahlungsmethoden und Kreditkartendaten in den Crux-Einstellungen verwalten</translation>
 <translation id="9179766227052716237">Die Fehlermeldung deiner Organisation lautet: „<ph name="CUSTOM_MESSAGE"/>“</translation>
 <translation id="9179907736442194268">Du wirst bei einem Preisnachlass auf einer Website per E-Mail benachrichtigt</translation>
@@ -4838,7 +4838,7 @@ Weitere Details:
 <translation id="824628489823658384">Passkey • Crux Passwortmanager</translation>
 <translation id="952165179818196872"><ph name="PROVIDER"/> hinzufügen, um zu bezahlen, ohne die App zu wechseln</translation>
 <translation id="955429569736351433">VR-Berechtigung gewährt</translation>
-<translation id="5304496750543377984">Du kannst diese Richtlinie in den <ph name="BEGIN_LINK"/>Einstellungen für die Brave-Synchronisierung<ph name="END_LINK"/> deaktivieren.</translation>
+<translation id="6704202444804262781">Du kannst diese Richtlinie in den <ph name="BEGIN_LINK"/>Einstellungen für die Crux-Synchronisierung<ph name="END_LINK"/> deaktivieren.</translation>
 <translation id="95721182352849470">Gelb 2</translation>
 <translation id="958952958906914932">Weitere Tabs von anderen Geräten</translation>
 <translation id="961372935451193190">Tabs und Dateien</translation>

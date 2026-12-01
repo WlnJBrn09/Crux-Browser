@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_SERVICES_TOR_TOR_LAUNCHER_IMPL_H_
-#define BRAVE_COMPONENTS_SERVICES_TOR_TOR_LAUNCHER_IMPL_H_
+#ifndef CRUX_COMPONENTS_SERVICES_TOR_TOR_LAUNCHER_IMPL_H_
+#define CRUX_COMPONENTS_SERVICES_TOR_TOR_LAUNCHER_IMPL_H_
 
 #include <memory>
 
@@ -12,8 +12,8 @@
 #include "base/memory/weak_ptr.h"
 #include "base/process/process.h"
 #include "base/sequence_checker.h"
-#include "brave/components/child_process_monitor/child_process_monitor.h"
-#include "brave/components/services/tor/public/interfaces/tor.mojom.h"
+#include "crux/components/child_process_monitor/child_process_monitor.h"
+#include "crux/components/services/tor/public/interfaces/tor.mojom.h"
 #include "mojo/public/cpp/bindings/pending_receiver.h"
 #include "mojo/public/cpp/bindings/receiver.h"
 
@@ -37,7 +37,7 @@ class TorLauncherImpl : public tor::mojom::TorLauncher {
   void Cleanup();
 
   SetCrashHandlerCallback crash_handler_callback_;
-  std::unique_ptr<brave::ChildProcessMonitor> child_monitor_;
+  std::unique_ptr<crux::ChildProcessMonitor> child_monitor_;
   mojo::Receiver<tor::mojom::TorLauncher> receiver_;
   bool in_shutdown_ = false;
   base::FilePath tor_watch_path_;
@@ -49,4 +49,4 @@ class TorLauncherImpl : public tor::mojom::TorLauncher {
 
 }  // namespace tor
 
-#endif  // BRAVE_COMPONENTS_SERVICES_TOR_TOR_LAUNCHER_IMPL_H_
+#endif  // CRUX_COMPONENTS_SERVICES_TOR_TOR_LAUNCHER_IMPL_H_

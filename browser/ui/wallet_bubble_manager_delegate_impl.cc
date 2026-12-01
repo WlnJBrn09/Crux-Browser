@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/wallet_bubble_manager_delegate_impl.h"
+#include "crux/browser/ui/wallet_bubble_manager_delegate_impl.h"
 
 #include <memory>
 #include <optional>
@@ -14,9 +14,9 @@
 #include "base/memory/raw_ptr.h"
 #include "base/memory/scoped_refptr.h"
 #include "base/memory/weak_ptr.h"
-#include "brave/browser/brave_wallet/brave_wallet_context_utils.h"
-#include "brave/browser/ui/views/toolbar/wallet_button.h"
-#include "brave/browser/ui/webui/brave_wallet/wallet_panel/wallet_panel_ui.h"
+#include "crux/browser/crux_wallet/crux_wallet_context_utils.h"
+#include "crux/browser/ui/views/toolbar/wallet_button.h"
+#include "crux/browser/ui/webui/crux_wallet/wallet_panel/wallet_panel_ui.h"
 #include "chrome/browser/file_select_helper.h"
 #include "chrome/browser/picture_in_picture/picture_in_picture_occlusion_observer.h"
 #include "chrome/browser/picture_in_picture/scoped_picture_in_picture_occlusion_observation.h"
@@ -26,7 +26,7 @@
 #include "chrome/browser/ui/views/bubble/webui_bubble_manager.h"
 #include "chrome/browser/ui/views/frame/browser_view.h"
 #include "chrome/browser/ui/views/frame/top_container_view.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "content/public/browser/web_contents.h"
 #include "ui/base/metadata/metadata_header_macros.h"
 #include "ui/base/metadata/metadata_impl_macros.h"
@@ -34,7 +34,7 @@
 #include "ui/views/widget/widget.h"
 #include "url/gurl.h"
 
-namespace brave_wallet {
+namespace crux_wallet {
 
 class WalletWebUIBubbleDialogView : public WebUIBubbleDialogView,
                                     public PictureInPictureOcclusionObserver {
@@ -246,7 +246,7 @@ WalletBubbleManagerDelegateImpl::WalletBubbleManagerDelegateImpl(
   DCHECK(anchor_view);
   webui_bubble_manager_ = std::make_unique<WalletWebUIBubbleManager>(
       anchor_view, browser, web_contents_, webui_url,
-      IDS_ACCNAME_BRAVE_WALLET_BUTTON,
+      IDS_ACCNAME_CRUX_WALLET_BUTTON,
       /*force_load_on_create=*/false);
 }
 
@@ -285,4 +285,4 @@ views::Widget* WalletBubbleManagerDelegateImpl::GetBubbleWidgetForTesting() {
   return webui_bubble_manager_->GetBubbleWidgetForTesting();  // IN-TEST
 }
 
-}  // namespace brave_wallet
+}  // namespace crux_wallet

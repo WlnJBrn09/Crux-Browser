@@ -4,20 +4,20 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave update client sources.
+  - description: Add the Crux update client sources.
     add_literal_to_list:
       target: update_client
       list_name: sources
-      literal: brave_components_update_client_sources
+      literal: crux_components_update_client_sources
 
-  - description: Add the Brave update client deps.
+  - description: Add the Crux update client deps.
     add_literal_to_list:
       target: update_client
       list_name: deps
-      literal: brave_components_update_client_deps
+      literal: crux_components_update_client_deps
 
-  - description: Add the Brave update client public_deps.
+  - description: Add the Crux update client public_deps.
     add_literal_to_list:
       target: update_client
       list_name: public_deps
-      literal: brave_components_update_client_public_deps
+      literal: crux_components_update_client_public_deps

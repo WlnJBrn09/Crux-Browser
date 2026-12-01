@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_AI_CHAT_TOOLS_TAB_MANAGEMENT_TOOL_H_
-#define BRAVE_BROWSER_AI_CHAT_TOOLS_TAB_MANAGEMENT_TOOL_H_
+#ifndef CRUX_BROWSER_AI_CHAT_TOOLS_TAB_MANAGEMENT_TOOL_H_
+#define CRUX_BROWSER_AI_CHAT_TOOLS_TAB_MANAGEMENT_TOOL_H_
 
 #include <optional>
 #include <string>
@@ -14,7 +14,7 @@
 #include "base/functional/callback.h"
 #include "base/task/cancelable_task_tracker.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/browser/tools/tool.h"
+#include "crux/components/ai_chat/core/browser/tools/tool.h"
 #include "components/tabs/public/tab_interface.h"
 #include "url/gurl.h"
 
@@ -136,4 +136,4 @@ class TabManagementTool : public Tool {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_BROWSER_AI_CHAT_TOOLS_TAB_MANAGEMENT_TOOL_H_
+#endif  // CRUX_BROWSER_AI_CHAT_TOOLS_TAB_MANAGEMENT_TOOL_H_

@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ntp_background_images/browser/features.h"
+#include "crux/components/ntp_background_images/browser/features.h"
 
 namespace ntp_background_images::features {
 
-BASE_FEATURE(kBraveNTPNewTabTakeoverWallpaper,
-             "BraveNTPBrandedWallpaper",
+BASE_FEATURE(kCruxNTPNewTabTakeoverWallpaper,
+             "CruxNTPBrandedWallpaper",
              base::FEATURE_DISABLED_BY_DEFAULT);
 
 BASE_FEATURE(kCenterNttCtaButton, base::FEATURE_DISABLED_BY_DEFAULT);

@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_MODULES_SERVICE_WORKER_SERVICE_WORKER_CONTENT_SETTINGS_PROXY_H_
-#define BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_MODULES_SERVICE_WORKER_SERVICE_WORKER_CONTENT_SETTINGS_PROXY_H_
+#ifndef CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_MODULES_SERVICE_WORKER_SERVICE_WORKER_CONTENT_SETTINGS_PROXY_H_
+#define CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_MODULES_SERVICE_WORKER_SERVICE_WORKER_CONTENT_SETTINGS_PROXY_H_
 
-#include "brave/third_party/blink/renderer/brave_farbling_constants.h"
+#include "crux/third_party/blink/renderer/crux_farbling_constants.h"
 #include "third_party/blink/public/platform/web_content_settings_client.h"
 
 #define AllowStorageAccessSync                                      \
   UnusedFunction() {                                                \
     return false;                                                   \
   }                                                                 \
-  brave_shields::mojom::ShieldsSettingsPtr GetBraveShieldsSettings( \
+  crux_shields::mojom::ShieldsSettingsPtr GetCruxShieldsSettings( \
       ContentSettingsType webcompat_settings_type) override;        \
   bool AllowStorageAccessSync
 
@@ -21,4 +21,4 @@
 
 #undef AllowStorageAccessSync
 
-#endif  // BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_MODULES_SERVICE_WORKER_SERVICE_WORKER_CONTENT_SETTINGS_PROXY_H_
+#endif  // CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_MODULES_SERVICE_WORKER_SERVICE_WORKER_CONTENT_SETTINGS_PROXY_H_

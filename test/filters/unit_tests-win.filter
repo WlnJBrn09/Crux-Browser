@@ -31,17 +31,17 @@
 # anymore, so on CI bots the live WinRT AppCapability check can return a
 # different AppCapabilityAccessStatus between the two calls. 0% flaky before
 # 2026-07-24, ~0.26% since, per LUCI Analysis (60-day lookback) -- confirms this
-# is an upstream regression, not a Brave-specific issue (no chromium_src
+# is an upstream regression, not a Crux-specific issue (no chromium_src
 # overrides or patches touch this file).
 -SystemMediaSourceWinTest.ConstructionDoesNotCrash
 
 # Same root cause as the ColorProviderTest.SystemThemeUsesNativeUserColor
-# entries in unit_tests.filter: BraveThemeService::GetIsGrayscale() returns true
+# entries in unit_tests.filter: CruxThemeService::GetIsGrayscale() returns true
 # for the baseline theme, so key.user_color_source is kGrayscale instead of the
 # kBaseline the test expects. On Windows,
 # IsSystemThemeDistinctFromDefaultTheme() is false so the SystemTheme variants
 # take the same path as the default ones. Deterministic failure caused by an
-# intentional Brave divergence, not a flake.
+# intentional Crux divergence, not a flake.
 -ColorProviderTest.SystemThemeUsesNativeUserColor/DarkSystemTheme
 -ColorProviderTest.SystemThemeUsesNativeUserColor/DarkHighContrastSystemTheme
 -ColorProviderTest.SystemThemeUsesNativeUserColor/LightSystemTheme

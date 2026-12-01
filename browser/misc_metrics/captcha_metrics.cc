@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/misc_metrics/captcha_metrics.h"
+#include "crux/browser/misc_metrics/captcha_metrics.h"
 
 #include <array>
 #include <optional>
@@ -14,12 +14,12 @@
 #include "base/notreached.h"
 #include "base/time/time.h"
 #include "base/values.h"
-#include "brave/browser/brave_browser_process.h"
-#include "brave/browser/brave_stats/brave_stats_updater_params.h"
-#include "brave/browser/misc_metrics/process_misc_metrics.h"
-#include "brave/components/misc_metrics/pref_names.h"
-#include "brave/components/p3a_utils/bucket.h"
-#include "brave/components/p3a_utils/custom_attributes.h"
+#include "crux/browser/crux_browser_process.h"
+#include "crux/browser/crux_stats/crux_stats_updater_params.h"
+#include "crux/browser/misc_metrics/process_misc_metrics.h"
+#include "crux/components/misc_metrics/pref_names.h"
+#include "crux/components/p3a_utils/bucket.h"
+#include "crux/components/p3a_utils/custom_attributes.h"
 #include "chrome/browser/page_load_metrics/observers/captcha_provider_manager.h"
 #include "chrome/browser/profiles/profile.h"
 #include "components/page_load_metrics/browser/page_load_metrics_observer.h"
@@ -53,7 +53,7 @@ struct CaptchaProviderMetricDetails {
 };
 
 namespace {
-// kMiscMetricsCaptchaDictionaryPref "brave.misc_metrics.captcha_dict" is the
+// kMiscMetricsCaptchaDictionaryPref "crux.misc_metrics.captcha_dict" is the
 // root dictionary that we write to the local state whose values contains
 // another dictionary where the "key" corresponds to the captcha provider we
 // support collecting metrics on, and the value corresponds to the various
@@ -112,27 +112,27 @@ constexpr auto kCaptchaProvidersToReport =
 
 }  // namespace
 
-class BraveCaptchaPageLoadMetricsObserver
+class CruxCaptchaPageLoadMetricsObserver
     : public page_load_metrics::PageLoadMetricsObserver {
  public:
-  explicit BraveCaptchaPageLoadMetricsObserver(CaptchaMetrics* captcha_metrics)
+  explicit CruxCaptchaPageLoadMetricsObserver(CaptchaMetrics* captcha_metrics)
       : captcha_metrics_(captcha_metrics) {}
 
  private:
   ObservePolicy OnPrerenderStart(content::NavigationHandle*,
                                  const GURL&) override {
-    // Brave disables prerender. If this runs, captcha metrics need a real
+    // Crux disables prerender. If this runs, captcha metrics need a real
     // prerender policy instead of ignoring the page.
-    DCHECK(false) << "OnPrerenderStart called; prerender is disabled in Brave.";
+    DCHECK(false) << "OnPrerenderStart called; prerender is disabled in Crux.";
     return STOP_OBSERVING;
   }
 
   ObservePolicy OnFencedFramesStart(content::NavigationHandle*,
                                     const GURL&) override {
-    // Brave disables fenced frames. If this runs, captcha metrics need a real
+    // Crux disables fenced frames. If this runs, captcha metrics need a real
     // fenced-frame policy instead of ignoring the page.
     DCHECK(false)
-        << "OnFencedFramesStart called; fenced frames are disabled in Brave.";
+        << "OnFencedFramesStart called; fenced frames are disabled in Crux.";
     return STOP_OBSERVING;
   }
 
@@ -212,13 +212,13 @@ CaptchaMetrics::CloudflareJsDetectionTabHelper::MaybeCreate(
     return nullptr;
   }
 
-  if (!g_brave_browser_process ||
-      !g_brave_browser_process->process_misc_metrics()) {
+  if (!g_crux_browser_process ||
+      !g_crux_browser_process->process_misc_metrics()) {
     return nullptr;
   }
 
   CaptchaMetrics* captcha_metrics =
-      g_brave_browser_process->process_misc_metrics()->captcha_metrics();
+      g_crux_browser_process->process_misc_metrics()->captcha_metrics();
   if (!captcha_metrics) {
     return nullptr;
   }
@@ -238,7 +238,7 @@ void CaptchaMetrics::CloudflareJsDetectionTabHelper::ResourceLoadComplete(
   }
 
   // A committed frame whose URL matches a provider is already recorded by
-  // BraveCaptchaPageLoadMetricsObserver, and this callback also sees that
+  // CruxCaptchaPageLoadMetricsObserver, and this callback also sees that
   // document request. Same-origin javascript-detection scripts do not match a
   // provider.
   if (page_load_metrics::CaptchaProviderManager::GetInstance()
@@ -299,15 +299,15 @@ CaptchaMetrics::CreatePageLoadMetricsObserver(Profile* profile) {
     return nullptr;
   }
 
-  if (!g_brave_browser_process ||
-      !g_brave_browser_process->process_misc_metrics() ||
-      !g_brave_browser_process->process_misc_metrics()->captcha_metrics()) {
+  if (!g_crux_browser_process ||
+      !g_crux_browser_process->process_misc_metrics() ||
+      !g_crux_browser_process->process_misc_metrics()->captcha_metrics()) {
     return nullptr;
   }
 
   EnsureDefaultCaptchaProviders();
-  return std::make_unique<BraveCaptchaPageLoadMetricsObserver>(
-      g_brave_browser_process->process_misc_metrics()->captcha_metrics());
+  return std::make_unique<CruxCaptchaPageLoadMetricsObserver>(
+      g_crux_browser_process->process_misc_metrics()->captcha_metrics());
 }
 
 // static
@@ -316,7 +316,7 @@ void CaptchaMetrics::EnsureDefaultCaptchaProviders() {
   if (!manager->empty()) {
     return;
   }
-  // List taken from Chromium's Captcha Providers component. Brave blocks that
+  // List taken from Chromium's Captcha Providers component. Crux blocks that
   // CRX, so load the same URL patterns locally.
   //
   // Note, we differ from the upstream by not intercepting the bframe for
@@ -429,7 +429,7 @@ void CaptchaMetrics::MaybeReportProvider(
   const int total = provider->FindInt(kCaptchaDictValueTotalKey).value_or(0);
   p3a_utils::SetCustomAttribute(
       kCaptchaCustomAttributeBotName,
-      brave_stats::IsHeadlessOrAutomationMode() ? "true" : "false");
+      crux_stats::IsHeadlessOrAutomationMode() ? "true" : "false");
   if (total > 0) {
     p3a_utils::RecordToHistogramBucket(provider_details.total_histogram_name,
                                        kCaptchaCountBuckets, total);
@@ -447,6 +447,6 @@ void CaptchaMetrics::MaybeReportProvider(
 }  // namespace misc_metrics
 
 std::unique_ptr<page_load_metrics::PageLoadMetricsObserverInterface>
-BraveCreateCaptchaPageLoadMetricsObserver(Profile* profile) {
+CruxCreateCaptchaPageLoadMetricsObserver(Profile* profile) {
   return misc_metrics::CaptchaMetrics::CreatePageLoadMetricsObserver(profile);
 }

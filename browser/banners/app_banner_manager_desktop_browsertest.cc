@@ -5,7 +5,7 @@
 
 #include "chrome/browser/banners/app_banner_manager_desktop.h"
 
-#include "brave/components/constants/webui_url_constants.h"
+#include "crux/components/constants/webui_url_constants.h"
 #include "chrome/browser/banners/test_app_banner_manager_desktop.h"
 #include "chrome/test/base/in_process_browser_test.h"
 #include "chrome/test/base/ui_test_utils.h"
@@ -15,15 +15,15 @@
 
 namespace webapps {
 
-class AppBannerManagerDesktopBrowserTest_Brave : public InProcessBrowserTest {
+class AppBannerManagerDesktopBrowserTest_Crux : public InProcessBrowserTest {
  public:
-  AppBannerManagerDesktopBrowserTest_Brave() = default;
-  ~AppBannerManagerDesktopBrowserTest_Brave() override = default;
+  AppBannerManagerDesktopBrowserTest_Crux() = default;
+  ~AppBannerManagerDesktopBrowserTest_Crux() override = default;
 
-  AppBannerManagerDesktopBrowserTest_Brave(
-      const AppBannerManagerDesktopBrowserTest_Brave&) = delete;
-  AppBannerManagerDesktopBrowserTest_Brave& operator=(
-      const AppBannerManagerDesktopBrowserTest_Brave&) = delete;
+  AppBannerManagerDesktopBrowserTest_Crux(
+      const AppBannerManagerDesktopBrowserTest_Crux&) = delete;
+  AppBannerManagerDesktopBrowserTest_Crux& operator=(
+      const AppBannerManagerDesktopBrowserTest_Crux&) = delete;
 
   void SetUp() override {
     TestAppBannerManagerDesktop::SetUp();
@@ -31,7 +31,7 @@ class AppBannerManagerDesktopBrowserTest_Brave : public InProcessBrowserTest {
   }
 };
 
-IN_PROC_BROWSER_TEST_F(AppBannerManagerDesktopBrowserTest_Brave,
+IN_PROC_BROWSER_TEST_F(AppBannerManagerDesktopBrowserTest_Crux,
                        InstallableWebUI) {
   TestAppBannerManagerDesktop* manager =
       TestAppBannerManagerDesktop::FromWebContents(

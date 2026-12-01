@@ -1,6 +1,6 @@
-# Brave Browser Best Practices
+# Crux Browser Best Practices
 
-This document is an index of best practices for the Brave Browser codebase,
+This document is an index of best practices for the Crux Browser codebase,
 discovered from code reviews, test fixes, and development experience. Each
 section links to a detailed document.
 
@@ -14,7 +14,7 @@ section links to a detailed document.
 - **[Architecture and Code Organization](./best-practices/architecture.md)** -
   Layering violations, dependency injection, factory patterns, pref management
 - **[Network Interception](./best-practices/network-interception.md)** -
-  Choosing Chromium hooks, throttles, and rulesets instead of Brave proxying
+  Choosing Chromium hooks, throttles, and rulesets instead of Crux proxying
   classes
 - **[C++ Coding Standards](./best-practices/coding-standards.md)** - IWYU,
   naming conventions, CHECK vs DCHECK, style, comments, logging
@@ -27,7 +27,7 @@ section links to a detailed document.
 - **[Localization & String Resources](./best-practices/localization.md)** -
   GRD/GRDP conventions, string descriptions, placeholders, UI text voice, i18n
   patterns
-- **[Brave Style Guide](./best-practices/style-guide.md)** - Voice,
+- **[Crux Style Guide](./best-practices/style-guide.md)** - Voice,
   capitalization, punctuation, product naming, accessibility, privacy/security
   terms, product messaging
 - **[Front-End (TypeScript/React)](./best-practices/frontend.md)** - Component
@@ -80,7 +80,7 @@ Before writing async tests, verify:
 - [ ] Using manual polling loops for JavaScript conditions
 - [ ] Using `base::test::RunUntil()` only for C++ conditions
 - [ ] Waiting for specific completion signals, not arbitrary timeouts
-- [ ] Using isolated worlds (`ISOLATED_WORLD_ID_BRAVE_INTERNAL`) for test JS
+- [ ] Using isolated worlds (`ISOLATED_WORLD_ID_CRUX_INTERNAL`) for test JS
 - [ ] Per-resource expected values for HTTP request testing
 - [ ] Large throttle windows for throttle behavior tests
 - [ ] Proper observers for same-document navigation

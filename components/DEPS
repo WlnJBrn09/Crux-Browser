@@ -1,5 +1,5 @@
 include_rules = [
-  # Do not add chrome/ or brave/ as an allowed include.
+  # Do not add chrome/ or crux/ as an allowed include.
 
   # Individual components must explicitly declare their dependencies
   # on other components. Cycles in the dependency graph within
@@ -16,29 +16,29 @@ include_rules = [
   "-ipc",
 
   # In most cases you want l10n_util - see comments in the source
-  "-brave/components/l10n",
+  "-crux/components/l10n",
 
   # This is equivalent to chrome/test/base
-  "-brave/test/base",
+  "-crux/test/base",
 
-  # This should only be used in brave equivalents to chrome/* directories. Use
+  # This should only be used in crux equivalents to chrome/* directories. Use
   # `base::DIR_SRC_TEST_DATA_ROOT` instead
-  "-brave/components/constants/brave_paths.h",
+  "-crux/components/constants/crux_paths.h",
 ]
 
 specific_include_rules = {
   # IMPORTANT: Do not add new browser tests that depend on //chrome or
-  # //brave/browser/ to //brave/components.
+  # //crux/browser/ to //crux/components.
   #
   # This is an exclusion list for browser tests written before proper dependency
   # checking was implemented. These tests should be migrated out of
-  # //brave/components into //brave/browser eventually.
-  "brave_content_settings_agent_impl_browsertest\\.cc": [
+  # //crux/components into //crux/browser eventually.
+  "crux_content_settings_agent_impl_browsertest\\.cc": [
     "+chrome",
     "+content",
   ],
-  "brave_wayback_machine_browsertest\\.cc": [
-    "+brave/browser",
+  "crux_wayback_machine_browsertest\\.cc": [
+    "+crux/browser",
     "+chrome",
   ],
   "de_amp_browsertest\\.cc": [
@@ -46,18 +46,18 @@ specific_include_rules = {
     "+content",
   ],
   "perf_predictor_tab_helper_browsertest\\.cc": [
-    "+brave/browser",
+    "+crux/browser",
     "+chrome",
   ],
   "webcompat_exceptions_unittest\\.cc": [
     "+chrome",
     "+content",
-    "!brave/components/constants/brave_paths.h",
+    "!crux/components/constants/crux_paths.h",
   ],
-  # brave_paths.h overrides
+  # crux_paths.h overrides
   ".*browsertest.*\\.cc": [
-    # browser tests that are still in components can use brave_paths because
-    # they belong in brave/browser
-    "+brave/components/constants/brave_paths.h",
+    # browser tests that are still in components can use crux_paths because
+    # they belong in crux/browser
+    "+crux/components/constants/crux_paths.h",
   ],
 }

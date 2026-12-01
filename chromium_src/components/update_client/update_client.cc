@@ -13,7 +13,7 @@
 
 namespace update_client {
 
-bool CrxInstaller::IsBraveComponent() const {
+bool CrxInstaller::IsCruxComponent() const {
   return false;
 }
 

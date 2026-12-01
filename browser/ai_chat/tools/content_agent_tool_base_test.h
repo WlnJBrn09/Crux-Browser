@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_AI_CHAT_TOOLS_CONTENT_AGENT_TOOL_BASE_TEST_H_
-#define BRAVE_BROWSER_AI_CHAT_TOOLS_CONTENT_AGENT_TOOL_BASE_TEST_H_
+#ifndef CRUX_BROWSER_AI_CHAT_TOOLS_CONTENT_AGENT_TOOL_BASE_TEST_H_
+#define CRUX_BROWSER_AI_CHAT_TOOLS_CONTENT_AGENT_TOOL_BASE_TEST_H_
 
 #include <memory>
 #include <string>
 
 #include "base/location.h"
-#include "brave/browser/ai_chat/tools/mock_content_agent_task_provider.h"
-#include "brave/components/ai_chat/core/browser/tools/tool.h"
+#include "crux/browser/ai_chat/tools/mock_content_agent_task_provider.h"
+#include "crux/components/ai_chat/core/browser/tools/tool.h"
 #include "chrome/browser/actor/tools/tool_request.h"
 #include "components/optimization_guide/proto/features/actions_data.pb.h"
 #include "content/public/test/browser_task_environment.h"
@@ -58,4 +58,4 @@ class ContentAgentToolBaseTest : public testing::Test {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_BROWSER_AI_CHAT_TOOLS_CONTENT_AGENT_TOOL_BASE_TEST_H_
+#endif  // CRUX_BROWSER_AI_CHAT_TOOLS_CONTENT_AGENT_TOOL_BASE_TEST_H_

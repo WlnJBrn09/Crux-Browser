@@ -39,7 +39,7 @@ from upload import (  # pylint: disable=wrong-import-position
 # published?" probe.
 DEFAULT_TIMEOUT_SECS = 30
 
-# Brave MPL license header prepended to every published YAML index.
+# Crux MPL license header prepended to every published YAML index.
 INDEX_LICENSE_HEADER_TEMPLATE = (
     '# Copyright (c) {year} The Brave Authors. All rights reserved.\n'
     '# This Source Code Form is subject to the terms of the Mozilla Public\n'
@@ -49,10 +49,10 @@ INDEX_LICENSE_HEADER_TEMPLATE = (
 )
 
 
-def brave_core_commit() -> str:
-    """Return the brave-core HEAD commit this script was run from.
+def crux_core_commit() -> str:
+    """Return the crux-core HEAD commit this script was run from.
 
-    Every toolchain builder lives in brave-core, so its repository HEAD
+    Every toolchain builder lives in crux-core, so its repository HEAD
     identifies the exact version that produced the archive -- recorded in
     the index for provenance.
     """
@@ -106,7 +106,7 @@ def fetch_index(
 
 
 def write_index_file(index_path: Path, index: dict) -> None:
-    """Write *index* as a Brave-MPL-licensed YAML file at *index_path*.
+    """Write *index* as a Crux-MPL-licensed YAML file at *index_path*.
 
     Every sibling index a toolchain builder publishes is written the same
     way: a license header followed by the mapping dumped with stable

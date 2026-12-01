@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/sidebar/sidebar_container_view.h"
+#include "crux/browser/ui/views/sidebar/sidebar_container_view.h"
 
 #include <algorithm>
 #include <limits>
@@ -16,20 +16,20 @@
 #include "base/logging.h"
 #include "base/strings/string_number_conversions.h"
 #include "base/time/time.h"
-#include "brave/browser/ui/color/brave_color_id.h"
-#include "brave/browser/ui/focus_mode/focus_mode_controller.h"
-#include "brave/browser/ui/focus_mode/focus_mode_utils.h"
-#include "brave/browser/ui/sidebar/sidebar_controller.h"
-#include "brave/browser/ui/sidebar/sidebar_service_factory.h"
-#include "brave/browser/ui/sidebar/sidebar_utils.h"
-#include "brave/browser/ui/tabs/public/vertical_tab_controller.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
-#include "brave/browser/ui/views/frame/brave_contents_view_util.h"
-#include "brave/browser/ui/views/frame/layout/brave_browser_view_tabbed_layout_impl.h"
-#include "brave/browser/ui/views/sidebar/sidebar_control_view.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/playlist/core/common/buildflags/buildflags.h"
-#include "brave/components/sidebar/browser/sidebar_item.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/browser/ui/focus_mode/focus_mode_controller.h"
+#include "crux/browser/ui/focus_mode/focus_mode_utils.h"
+#include "crux/browser/ui/sidebar/sidebar_controller.h"
+#include "crux/browser/ui/sidebar/sidebar_service_factory.h"
+#include "crux/browser/ui/sidebar/sidebar_utils.h"
+#include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/browser/ui/views/frame/crux_contents_view_util.h"
+#include "crux/browser/ui/views/frame/layout/crux_browser_view_tabbed_layout_impl.h"
+#include "crux/browser/ui/views/sidebar/sidebar_control_view.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/playlist/core/common/buildflags/buildflags.h"
+#include "crux/components/sidebar/browser/sidebar_item.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_window.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
@@ -39,7 +39,7 @@
 #include "chrome/browser/ui/tabs/features.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
 #include "chrome/browser/ui/views/frame/browser_view.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/input/native_web_keyboard_event.h"
 #include "content/public/browser/browser_context.h"
 #include "content/public/browser/web_contents.h"
@@ -58,7 +58,7 @@
 #include "ui/views/widget/widget.h"
 
 #if BUILDFLAG(ENABLE_PLAYLIST)
-#include "brave/browser/ui/views/side_panel/playlist/playlist_side_panel_coordinator.h"
+#include "crux/browser/ui/views/side_panel/playlist/playlist_side_panel_coordinator.h"
 #endif
 
 namespace {
@@ -160,18 +160,18 @@ void SidebarContainerView::ShowSidebarOnMouseOver(
     return;
   }
 
-  auto* brave_browser_view =
-      BraveBrowserView::From(BrowserView::GetBrowserViewForBrowser(browser_));
+  auto* crux_browser_view =
+      CruxBrowserView::From(BrowserView::GetBrowserViewForBrowser(browser_));
   gfx::RectF mouse_event_detect_bounds(
-      brave_browser_view->GetBoundingBoxInScreenForMouseOverHandling());
+      crux_browser_view->GetBoundingBoxInScreenForMouseOverHandling());
 
   // The vertical tab strip is laid out outside the sidebar when both are on the
   // same side, so the sidebar's hot corner has to start where the strip ends.
   auto* vertical_tab_controller = VerticalTabController::From(browser_);
-  if (vertical_tab_controller->ShouldShowBraveVerticalTabs() &&
+  if (vertical_tab_controller->ShouldShowCruxVerticalTabs() &&
       vertical_tab_controller->IsVerticalTabOnRight() != sidebar_on_left_) {
     const auto vertical_tab_width =
-        brave_browser_view->GetVerticalTabStripWidthAtWindowEdge();
+        crux_browser_view->GetVerticalTabStripWidthAtWindowEdge();
     if (!vertical_tab_width) {
       // 'Hide completely when collapsed' is active, and the vertical tab width
       // is zero.

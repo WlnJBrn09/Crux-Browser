@@ -107,8 +107,8 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
              \${this.data.version}
            </span>
 -        </div>
-+        </div><div ?hidden="\${!this.isBraveHosted_(this.data.id)}" class="brave-hosted">
-+          $i18n{braveHosted}
++        </div><div ?hidden="\${!this.isCruxHosted_(this.data.id)}" class="crux-hosted">
++          $i18n{cruxHosted}
 +       </div>
        </div>
 -      <div id="description" class="cr-secondary-text multiline-clippable-text"
@@ -147,7 +147,7 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
 -       --></span>
 -          <span id="unsupported-developer-extension-warning"
 -              class="cr-secondary-text" ?hidden="\${
-+       --></span><a id="brave-socket-learn-more" target="_blank" ?hidden="\${!this.isFlaggedBySocket_(this.data.blocklistText)}" href="$i18n{braveBlocklistedMalwareSocketLearnMoreUrl}" aria-label="$i18n{braveBlocklistedMalwareSocketLearnMore}">
++       --></span><a id="crux-socket-learn-more" target="_blank" ?hidden="\${!this.isFlaggedBySocket_(this.data.blocklistText)}" href="$i18n{cruxBlocklistedMalwareSocketLearnMoreUrl}" aria-label="$i18n{cruxBlocklistedMalwareSocketLearnMore}">
 +        $i18n{learnMore}
 +      </a>
 +          <span id="unsupported-developer-extension-warning" class="cr-secondary-text" ?hidden="\${
@@ -306,9 +306,9 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
 -              @pending-delete-changed="\${this.onListPendingDeleteChanged_}"
 -              path="history" .scrollTarget="\${this.scrollTarget_}">
 +
-+        \${loadTimeData.getBoolean('enableBraveHistoryEmbeddings') ? html\`
-+        <brave-history-embeddings class="history-cards" search-query="\${this.queryState_.searchTerm}">
-+        </brave-history-embeddings>
++        \${loadTimeData.getBoolean('enableCruxHistoryEmbeddings') ? html\`
++        <crux-history-embeddings class="history-cards" search-query="\${this.queryState_.searchTerm}">
++        </crux-history-embeddings>
 +      \` : ''}<cr-page-selector id="tabsContent" attr-for-selected="path" selected="\${this.tabsContentPage_}" @iron-select="\${this.onTabsContentIronSelect_}">
 +          <history-list id="history" .queryState="\${this.queryState_}" ?is-active="\${this.getShowHistoryList_()}" searched-term="\${this.queryResult_.info?.term}" ?pending-delete="\${this.pendingDelete_}" @pending-delete-changed="\${this.onListPendingDeleteChanged_}" path="history" .scrollTarget="\${this.scrollTarget_}">
            </history-list>
@@ -959,7 +959,7 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
 -  </settings-toggle-button>
 -</settings-section>
 +  
-+<settings-brave-appearance-toolbar></settings-brave-appearance-toolbar></settings-section>
++<settings-crux-appearance-toolbar></settings-crux-appearance-toolbar></settings-section>
  \${this.showManagedThemeDialog_ ? html\`
    <managed-dialog @close="\${this.onManagedDialogClose_}"
        title="$i18n{themeManagedDialogTitle}"
@@ -989,10 +989,10 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
 +  <settings-appearance-fonts-page slot="view" id="fonts" data-parent-view-id="parent" route-path="\${this.routes_.FONTS.path}">
    </settings-appearance-fonts-page>
 -</cr-view-manager>
-+<settings-brave-appearance-tabs id="tabs" slot="view">
-+     </settings-brave-appearance-tabs>
-+     <settings-brave-appearance-sidebar id="sidebar" slot="view">
-+     </settings-brave-appearance-sidebar></cr-view-manager>
++<settings-crux-appearance-tabs id="tabs" slot="view">
++     </settings-crux-appearance-tabs>
++     <settings-crux-appearance-sidebar id="sidebar" slot="view">
++     </settings-crux-appearance-sidebar></cr-view-manager>
  <!--_html_template_end_-->\`;
  }
 "
@@ -1061,7 +1061,7 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
      </div>
    \` : ''}
 -</div>
-+<settings-toggle-button id="autofillPrivateWindowsToggle" label="$i18n{autofillInPrivateSettingLabel}" sub-label="$i18n{autofillInPrivateSettingDesc}" pref-key="brave.autofill_private_windows">
++<settings-toggle-button id="autofillPrivateWindowsToggle" label="$i18n{autofillInPrivateSettingLabel}" sub-label="$i18n{autofillInPrivateSettingDesc}" pref-key="crux.autofill_private_windows">
 +      </settings-toggle-button></div>
  
 -<settings-section page-title="$i18n{yourSavedInfoAutofillSettingsLabel}">
@@ -1366,7 +1366,7 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
 -        @selected-time-period-change="\${this.onSelectedTimePeriodChange_}">
 +<cr-dialog id="deleteBrowsingDataDialog" close-text="$i18n{close}" show-on-attach="" ignore-popstate="" ignore-enter-key="" ?hidden="\${this.showOtherGoogleDataDialog_}" @cancel="\${this.onDialogCancel_}">
 +  <div slot="title" class="dialog-title" hidden="">$i18n{clearBrowsingData}</div><div slot="header">
-+       \${this.renderBraveTabs_()}
++       \${this.renderCruxTabs_()}
 +       <div id="tabsDivider"></div>
 +     </div>
 +  <div ?hidden="\${!(this.isDeleteNowTabSelected_())}" slot="header">
@@ -1403,17 +1403,17 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
 +    
 +    
 +  </div><div slot="body" id="onExitBody" ?hidden="\${!this.isOnExitTabSelected_()}">
-+       <settings-brave-clear-browsing-data-on-exit-page id="onExitTab" @clear-data-on-exit-page-change="\${this.onClearDataOnExitPageChange_}">
-+       </settings-brave-clear-browsing-data-on-exit-page>
++       <settings-crux-clear-browsing-data-on-exit-page id="onExitTab" @clear-data-on-exit-page-change="\${this.onClearDataOnExitPageChange_}">
++       </settings-crux-clear-browsing-data-on-exit-page>
 +     </div>
-+  \${this.showBraveDataOptions_ ? html\`
-+       <div slot="body" id="braveDataOptions">
-+         <a id="clearBraveAdsData" href="chrome://settings/privacy" ?hidden="\${this.braveRewardsEnabled_}" @click="\${this.onClearBraveAdsDataClick_}">
-+           <span id="clearBraveAdsDataLabel">$i18n{clearBraveAdsData}</span>
++  \${this.showCruxDataOptions_ ? html\`
++       <div slot="body" id="cruxDataOptions">
++         <a id="clearCruxAdsData" href="chrome://settings/privacy" ?hidden="\${this.cruxRewardsEnabled_}" @click="\${this.onClearCruxAdsDataClick_}">
++           <span id="clearCruxAdsDataLabel">$i18n{clearCruxAdsData}</span>
 +         </a>
-+         <a id="resetBraveRewardsData" href="chrome://rewards/#reset" ?hidden="\${!this.braveRewardsEnabled_}">
++         <a id="resetCruxRewardsData" href="chrome://rewards/#reset" ?hidden="\${!this.cruxRewardsEnabled_}">
 +           <leo-icon name="product-bat-outline"></leo-icon>
-+           <span id="resetBraveRewardsDataLabel">$i18n{resetRewardsData}</span>
++           <span id="resetCruxRewardsDataLabel">$i18n{resetRewardsData}</span>
 +           <leo-icon name="launch"></leo-icon>
 +         </a>
 +       </div>
@@ -2259,7 +2259,7 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
 -      role-description="$i18n{subpageArrowRoleDescription}">
 -  </cr-link-row>
 +  <cr-link-row id="siteSettingsLinkRow" start-icon="privacy:page-info" class="hr" label="$i18n{siteSettings}" sub-label="$i18n{siteSettingsSublabel}" @click="\${this.onSiteSettingsLinkRowClick_}" role-description="$i18n{subpageArrowRoleDescription}">
-+  </cr-link-row><settings-brave-personalization-options></settings-brave-personalization-options>
++  </cr-link-row><settings-crux-personalization-options></settings-crux-personalization-options>
    <cr-toast id="deleteBrowsingDataToast" duration="5000">
      <div>\${this.dbdDeletionConfirmationToastLabel_}</div>
    </cr-toast>
@@ -2341,8 +2341,8 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
            \` : ''}
          </div>
 +      <div slot="sub-label" ?hidden="\${!loadTimeData.getBoolean('isExtensionMalwareBlocklistEnabled')}">
-+      $i18n{braveSafeBrowsingExtensionMalwareBlocklistDesc}
-+      <a href="$i18n{braveSafeBrowsingLearnMoreURL}" target="_blank">$i18n{learnMore}</a>
++      $i18n{cruxSafeBrowsingExtensionMalwareBlocklistDesc}
++      <a href="$i18n{cruxSafeBrowsingLearnMoreURL}" target="_blank">$i18n{learnMore}</a>
 +    </div></settings-collapse-radio-button>
 +      <settings-collapse-radio-button id="safeBrowsingDisabled" no-collapse="" name="\${SafeBrowsingSetting.DISABLED}" pref-key="generated.safe_browsing" label="$i18n{safeBrowsingNone}" sub-label="$i18n{safeBrowsingNoneDesc}" indicator-aria-label="$i18n{controlledSettingPolicy}">
        </settings-collapse-radio-button>
@@ -2571,7 +2571,7 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
 -          label="$i18n{searchEnginesManageSiteSearch}"
 -          @click="\${this.onManageSearchEnginesClick_}"
 -          role-description="$i18n{subpageArrowRoleDescription}">
-+      <settings-brave-search-page></settings-brave-search-page><cr-link-row class="hr" id="enginesSubpageTrigger" label="$i18n{searchEnginesManageSiteSearch}" @click="\${this.onManageSearchEnginesClick_}" role-description="$i18n{subpageArrowRoleDescription}">
++      <settings-crux-search-page></settings-crux-search-page><cr-link-row class="hr" id="enginesSubpageTrigger" label="$i18n{searchEnginesManageSiteSearch}" @click="\${this.onManageSearchEnginesClick_}" role-description="$i18n{subpageArrowRoleDescription}">
        </cr-link-row>
      \` : ''}
    </div>
@@ -2656,7 +2656,7 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
      <div slot="view" id="system">
        \${this.renderPlugin_(this.routes_.SYSTEM) ? html\`
 -        <settings-system-page></settings-system-page>
-+        <settings-brave-system-page-index></settings-brave-system-page-index>
++        <settings-crux-system-page-index></settings-crux-system-page-index>
        \` : ''}
      </div>
    \` : ''}
@@ -2682,13 +2682,13 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
 +  \` : ''}\${this.showPage_(this.pageVisibility_?.origin) ? html\`
 +    <div slot="view" id="origin">
 +      \${this.renderPlugin_(this.routes_.ORIGIN) ? html\`
-+        <settings-brave-origin-page class="cr-centered-card-container" ?in-search-mode="\${this.inSearchMode_}"></settings-brave-origin-page>
++        <settings-crux-origin-page class="cr-centered-card-container" ?in-search-mode="\${this.inSearchMode_}"></settings-crux-origin-page>
 +      \` : ''}
 +    </div>
 +  \` : ''}\${this.showPage_(this.pageVisibility_?.content) ? html\`
 +    <div slot="view" id="content">
-+      \${this.renderPlugin_(this.routes_.BRAVE_CONTENT) ? html\`
-+        <settings-brave-content-page-index ?in-search-mode="\${this.inSearchMode_}"></settings-brave-content-page-index>
++      \${this.renderPlugin_(this.routes_.CRUX_CONTENT) ? html\`
++        <settings-crux-content-page-index ?in-search-mode="\${this.inSearchMode_}"></settings-crux-content-page-index>
 +      \` : ''}
 +    </div>
 +  \` : ''}\${this.showPage_(this.pageVisibility_?.shields) ? html\`
@@ -2697,28 +2697,28 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
 +        <settings-shields-page-index ?in-search-mode="\${this.inSearchMode_}"></settings-shields-page-index>
 +      \` : ''}
 +    </div>
-+  \` : ''}\${this.showPage_(this.pageVisibility_?.braveWallet) ? html\`
++  \` : ''}\${this.showPage_(this.pageVisibility_?.cruxWallet) ? html\`
 +    <div slot="view" id="web3">
-+      \${this.renderPlugin_(this.routes_.BRAVE_WEB3) ? html\`
++      \${this.renderPlugin_(this.routes_.CRUX_WEB3) ? html\`
 +        <settings-wallet-page-index ?in-search-mode="\${this.inSearchMode_}"></settings-wallet-page-index>
 +      \` : ''}
 +    </div>
 +  \` : ''}\${this.showPage_(this.pageVisibility_?.leoAssistant) ? html\`
 +    <div slot="view" id="leoAssistant">
-+      \${this.renderPlugin_(this.routes_.BRAVE_LEO_ASSISTANT) ? html\`
-+        <settings-brave-leo-assistant-page-index ?in-search-mode="\${this.inSearchMode_}"></settings-brave-leo-assistant-page-index>
++      \${this.renderPlugin_(this.routes_.CRUX_LEO_ASSISTANT) ? html\`
++        <settings-crux-leo-assistant-page-index ?in-search-mode="\${this.inSearchMode_}"></settings-crux-leo-assistant-page-index>
 +      \` : ''}
 +    </div>
-+  \` : ''}\${this.showPage_(this.pageVisibility_?.braveSync) ? html\`
-+    <div slot="view" id="braveSync">
-+      \${this.renderPlugin_(this.routes_.BRAVE_SYNC) ? html\`
-+        <settings-brave-sync-page-index ?in-search-mode="\${this.inSearchMode_}"></settings-brave-sync-page-index>
++  \` : ''}\${this.showPage_(this.pageVisibility_?.cruxSync) ? html\`
++    <div slot="view" id="cruxSync">
++      \${this.renderPlugin_(this.routes_.CRUX_SYNC) ? html\`
++        <settings-crux-sync-page-index ?in-search-mode="\${this.inSearchMode_}"></settings-crux-sync-page-index>
 +      \` : ''}
 +    </div>
 +  \` : ''}\${this.showPage_(this.pageVisibility_?.extensions) ? html\`
 +      <div slot="view" id="extensions">
-+        <settings-brave-extensions-page-index ?in-search-mode="\${this.inSearchMode_}">
-+        </settings-brave-extensions-page-index>
++        <settings-crux-extensions-page-index ?in-search-mode="\${this.inSearchMode_}">
++        </settings-crux-extensions-page-index>
 +      </div>
 +    \` : ''}</cr-view-manager>
  <!--_html_template_end_-->\`;
@@ -2741,18 +2741,18 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
 +  <cr-menu-selector id="menu" selectable="a:not(#extensionsLink)" attr-for-selected="href" @iron-activate="\${this.onIronActivate_}" @click="\${this.onLinkClick_}" selected-attribute="selected"><a role="menuitem" id="getStarted" href="/getStarted" class="cr-nav-menu-item" ?hidden="\${this.shouldHideMenuItem_(
 +          this.pageVisibility_?.getStarted)}">
 +    <cr-icon icon="rocket"></cr-icon>
-+    <span class="menu-label">$i18n{braveGetStartedTitle}</span>
++    <span class="menu-label">$i18n{cruxGetStartedTitle}</span>
 +    <cr-ripple></cr-ripple>
 +  </a><a role="menuitem" id="origin" href="/origin" class="cr-nav-menu-item" ?hidden="\${this.shouldHideMenuItem_(
 +          this.pageVisibility_?.origin)}">
 +    <cr-icon icon="product-origin"></cr-icon>
-+    <span class="menu-label">$i18n{braveOriginTitle}</span>
++    <span class="menu-label">$i18n{cruxOriginTitle}</span>
 +    <cr-ripple></cr-ripple>
 +  </a><a role="menuitem" id="appearance" href="/appearance" ?hidden="\${this.shouldHideMenuItem_(this.pageVisibility_?.appearance)}" class="cr-nav-menu-item">
 +      <cr-icon icon="settings:palette"></cr-icon>
 +      <span class="menu-label">$i18n{appearancePageTitle}</span>
 +      <cr-ripple></cr-ripple>
-+    </a><a role="menuitem" id="content" href="/braveContent" class="cr-nav-menu-item" ?hidden="\${this.shouldHideMenuItem_(
++    </a><a role="menuitem" id="content" href="/cruxContent" class="cr-nav-menu-item" ?hidden="\${this.shouldHideMenuItem_(
 +          this.pageVisibility_?.content)}">
 +    <cr-icon icon="window-content"></cr-icon>
 +    <span class="menu-label">$i18n{contentSettingsContentSection}</span>
@@ -2760,26 +2760,26 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
 +  </a><a role="menuitem" id="shields" href="/shields" class="cr-nav-menu-item" ?hidden="\${this.shouldHideMenuItem_(
 +          this.pageVisibility_?.shields)}">
 +    <cr-icon icon="shield-done"></cr-icon>
-+    <span class="menu-label">$i18n{braveShieldsTitle}</span>
++    <span class="menu-label">$i18n{cruxShieldsTitle}</span>
 +    <cr-ripple></cr-ripple>
 +  </a><a role="menuitem" id="privacy" href="/privacy" ?hidden="\${this.shouldHideMenuItem_(this.pageVisibility_?.privacy)}" class="cr-nav-menu-item">
 +      <cr-icon icon="settings:security"></cr-icon>
 +      <span class="menu-label">$i18n{privacyPageTitle}</span>
 +      <cr-ripple></cr-ripple>
-+    </a><a role="menuitem" id="braveWallet" href="/web3" class="cr-nav-menu-item" ?hidden="\${this.shouldHideMenuItem_(
-+          this.pageVisibility_?.braveWallet)}">
-+    <cr-icon icon="product-brave-wallet"></cr-icon>
-+    <span class="menu-label">$i18n{braveWeb3}</span>
++    </a><a role="menuitem" id="cruxWallet" href="/web3" class="cr-nav-menu-item" ?hidden="\${this.shouldHideMenuItem_(
++          this.pageVisibility_?.cruxWallet)}">
++    <cr-icon icon="crypto-wallets"></cr-icon>
++    <span class="menu-label">$i18n{cruxWeb3}</span>
 +    <cr-ripple></cr-ripple>
 +  </a><a role="menuitem" id="leoAssistant" href="/leo-ai" class="cr-nav-menu-item" ?hidden="\${this.shouldHideMenuItem_(
 +          this.pageVisibility_?.leoAssistant)}">
-+    <cr-icon icon="product-brave-leo"></cr-icon>
++    <cr-icon icon="leo-chat"></cr-icon>
 +    <span class="menu-label">$i18n{leoAssistant}</span>
 +    <cr-ripple></cr-ripple>
-+  </a><a role="menuitem" id="braveSync" href="/braveSync" class="cr-nav-menu-item" ?hidden="\${this.shouldHideMenuItem_(
-+          this.pageVisibility_?.braveSync)}">
++  </a><a role="menuitem" id="cruxSync" href="/cruxSync" class="cr-nav-menu-item" ?hidden="\${this.shouldHideMenuItem_(
++          this.pageVisibility_?.cruxSync)}">
 +    <cr-icon icon="product-sync"></cr-icon>
-+    <span class="menu-label">$i18n{braveSync}</span>
++    <span class="menu-label">$i18n{cruxSync}</span>
 +    <cr-ripple></cr-ripple>
 +  </a><a role="menuitem" id="search" href="/search" class="cr-nav-menu-item">
 +      <cr-icon icon="settings:search"></cr-icon>
@@ -2788,7 +2788,7 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
 +    </a><a role="menuitem" id="extensions" href="/extensions" class="cr-nav-menu-item" ?hidden="\${this.shouldHideMenuItem_(
 +          this.pageVisibility_?.extensions)}">
 +    <cr-icon icon="browser-extensions"></cr-icon>
-+    <span class="menu-label">$i18n{braveDefaultExtensions}</span>
++    <span class="menu-label">$i18n{cruxDefaultExtensions}</span>
 +    <cr-ripple></cr-ripple>
 +  </a>
      \${this.settingsRefresh2026Enabled_ ? html\`
@@ -2951,15 +2951,15 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
 -      <cr-ripple></cr-ripple>
 +    
 +    <a role="menuitem" id="about-menu" href="/help">
-+      <div class="brave-about-graphic">
++      <div class="crux-about-graphic">
 +        <img srcset="chrome://theme/current-channel-logo@1x,
 +                     chrome://theme/current-channel-logo@2x 2x" width="20px" height="20px">
 +      </div>
-+      <div class="brave-about-meta">
-+        <span class="brave-about-item brave-about-menu-link-text">
++      <div class="crux-about-meta">
++        <span class="crux-about-item crux-about-menu-link-text">
 +          $i18n{aboutPageTitle}</span>
-+        <span class="brave-about-item brave-about-menu-version">
-+          v $i18n{braveProductVersion}</span>
++        <span class="crux-about-item crux-about-menu-version">
++          v $i18n{cruxProductVersion}</span>
 +      </div>
      </a>
 -    <a role="menuitem" id="about-menu" href="/help" class="cr-nav-menu-item">
@@ -2990,7 +2990,7 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
 -            autofocus></cr-input>
 -        <cr-checkbox id="incognito"
 -            ?hidden="\${!this.showIncognitoSessionOnly_()}">
-+        <cr-input id="site" label="$i18n{addSite}" placeholder="\${this.category === 'braveShields' ? '$i18n{braveShieldsExampleTemplate}' : '$i18n{addSiteExceptionPlaceholder}'}" .value="\${this.site_}" @input="\${this.onInput_}" error-message="\${this.errorMessage_}" spellcheck="false" autofocus=""></cr-input>
++        <cr-input id="site" label="$i18n{addSite}" placeholder="\${this.category === 'cruxShields' ? '$i18n{cruxShieldsExampleTemplate}' : '$i18n{addSiteExceptionPlaceholder}'}" .value="\${this.site_}" @input="\${this.onInput_}" error-message="\${this.errorMessage_}" spellcheck="false" autofocus=""></cr-input>
 +        <cr-checkbox id="incognito" ?hidden="\${!this.showIncognitoSessionOnly_()}">
            $i18n{incognitoSiteOnly}
          </cr-checkbox>
@@ -3052,7 +3052,7 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
 -  <settings-toggle-button
 -      pref-key="background_mode.enabled"
 -      label="$i18n{backgroundAppsLabel}">
-+<settings-section page-title="$i18n{systemPageTitle}" class=""><cr-link-row id="shortcutsButton" class="hr" ?hidden="\${!this.shortcutsSupported_}" label="$i18n{braveShortcutsPage}" role-description="$i18n{subpageArrowRoleDescription}" @click="\${this.onShortcutsClick_}">
++<settings-section page-title="$i18n{systemPageTitle}" class=""><cr-link-row id="shortcutsButton" class="hr" ?hidden="\${!this.shortcutsSupported_}" label="$i18n{cruxShortcutsPage}" role-description="$i18n{subpageArrowRoleDescription}" @click="\${this.onShortcutsClick_}">
 +     </cr-link-row>
 +
 +  <settings-toggle-button pref-key="background_mode.enabled" label="$i18n{backgroundAppsLabel}">
@@ -3161,10 +3161,10 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
    \` : ''}
 -</settings-section>
 +<div class="hr"></div>
-+     <settings-toggle-button pref-key="brave.enable_closing_last_tab" label="$i18n{braveClosingLastTab}">
++     <settings-toggle-button pref-key="crux.enable_closing_last_tab" label="$i18n{cruxClosingLastTab}">
 +     </settings-toggle-button>
 +     <div class="hr"></div>
-+     <settings-toggle-button pref-key="brave.enable_window_closing_confirm" label="$i18n{braveWarnBeforeClosingWindow}">
++     <settings-toggle-button pref-key="crux.enable_window_closing_confirm" label="$i18n{cruxWarnBeforeClosingWindow}">
 +     </settings-toggle-button>
 +     \${this.isMac_ ? html\`
 +       <div class="hr"></div>
@@ -3172,7 +3172,7 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
 +       </settings-toggle-button>
 +     \` : ''}
 +     <div class="hr"></div>
-+     <settings-toggle-button pref-key="brave.show_fullscreen_reminder" label="$i18n{braveShowFullscreenReminder}">
++     <settings-toggle-button pref-key="crux.show_fullscreen_reminder" label="$i18n{cruxShowFullscreenReminder}">
 +     </settings-toggle-button></settings-section>
  <!--_html_template_end_-->\`;
    // clang-format on
@@ -3344,7 +3344,7 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
        </customize-chrome-appearance>
 -    </div>
 +    
-+      <brave-darker-theme-toggle></brave-darker-theme-toggle></div>
++      <crux-darker-theme-toggle></crux-darker-theme-toggle></div>
      <hr class="sp-cards-separator">
      \${this.toolbarCustomizationEnabled_ ? html\`
 -      <cr-button id="toolbarButton" class="section sp-card"
@@ -3356,7 +3356,7 @@ exports[`mangled files should have up to date snapshots ./chromium_src/chrome/br
 -          </h2>
 +      <cr-button id="toolbarButton" class="section sp-card" @click="\${this.onToolbarCustomizationButtonClick_}">
 +        <sp-heading hide-back-button="" id="toolbar-customization-heading">
-+          <h2 slot="heading" id="toolbar-customization-inner-heading" aria-label="$i18n{toolbarButtonA11yLabel}">$i18n{braveCustomizeMenuToolbarLabel}</h2>
++          <h2 slot="heading" id="toolbar-customization-inner-heading" aria-label="$i18n{toolbarButtonA11yLabel}">$i18n{cruxCustomizeMenuToolbarLabel}</h2>
          </sp-heading>
 -        <cr-icon icon="cr:chevron-right" slot="suffix-icon"></cr-icon>
 +        <cr-icon icon="window-edit" slot="prefix-icon"></cr-icon>
@@ -3740,17 +3740,17 @@ exports[`mangled files should have up to date snapshots ./chromium_src/component
    // clang-format off
    return html\`
 -<h2>List of Chrome URLs</h2>
-+<h2>List of Brave URLs</h2>
++<h2>List of Crux URLs</h2>
  <ul>
    \${this.webuiUrlInfos_.map(info => html\`
      \${this.isChromeUrlsUrl_(info) ?
 -      html\`<li><a href="#">chrome://chrome-urls</a></li>\` :
-+      html\`<li><a href="#">brave://chrome-urls</a></li>\` :
++      html\`<li><a href="#">crux://chrome-urls</a></li>\` :
        html\`\${info.enabled ?
 -        html\`<li><a href="\${info.url}">\${info.url}</a></li>\` :
 -        html\`<li>\${info.url}</li>\`
-+        html\`<li><a href="\${info.url}">\${info.url.replace(/chrome:/, "brave:")}</a></li>\` :
-+        html\`<li>\${info.url.replace(/chrome:/, "brave:")}</li>\`
++        html\`<li><a href="\${info.url}">\${info.url.replace(/chrome:/, "crux:")}</a></li>\` :
++        html\`<li>\${info.url.replace(/chrome:/, "crux:")}</li>\`
        }\`
      }\`)}
  </ul>
@@ -3762,8 +3762,8 @@ exports[`mangled files should have up to date snapshots ./chromium_src/component
        \${this.isInternalUiEnabled_(info) ?
 -        html\`<li><a href="\${info.url}">\${info.url}</a></li>\` :
 -        html\`<li>\${info.url}</li>\`
-+        html\`<li><a href="\${info.url}">\${info.url.replace(/chrome:/, "brave:")}</a></li>\` :
-+        html\`<li>\${info.url.replace(/chrome:/, "brave:")}</li>\`
++        html\`<li><a href="\${info.url}">\${info.url.replace(/chrome:/, "crux:")}</a></li>\` :
++        html\`<li>\${info.url.replace(/chrome:/, "crux:")}</li>\`
        }\`)}
    </ul>\` : ''}
  \${this.commandUrls_.length ? html\`
@@ -3774,7 +3774,7 @@ exports[`mangled files should have up to date snapshots ./chromium_src/component
    </p>
    <ul>
 -    \${this.commandUrls_.map(url => html\`<li>\${url}</li>\`)}
-+    \${this.commandUrls_.map(url => html\`<li>\${url.replace(/chrome:/, "brave:")}</li>\`)}
++    \${this.commandUrls_.map(url => html\`<li>\${url.replace(/chrome:/, "crux:")}</li>\`)}
    </ul>\` : ''}\`;
  }
 "

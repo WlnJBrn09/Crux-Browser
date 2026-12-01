@@ -3,22 +3,22 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/webcompat_reporter/webcompat_reporter_service_delegate.h"
+#include "crux/browser/webcompat_reporter/webcompat_reporter_service_delegate.h"
 
 #include <optional>
 #include <utility>
 
 #include "base/check.h"
 #include "base/memory/scoped_refptr.h"
-#include "brave/common/brave_channel_info.h"
-#include "brave/components/brave_shields/core/browser/ad_block_component_service_manager.h"
-#include "brave/components/brave_shields/core/browser/ad_block_service.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_locale_utils.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_utils.h"
-#include "brave/components/brave_shields/core/browser/filter_list_catalog_entry.h"
-#include "brave/components/brave_shields/core/common/features.h"
-#include "brave/components/brave_shields/core/common/pref_names.h"
-#include "brave/components/webcompat_reporter/browser/webcompat_reporter_utils.h"
+#include "crux/common/crux_channel_info.h"
+#include "crux/components/crux_shields/core/browser/ad_block_component_service_manager.h"
+#include "crux/components/crux_shields/core/browser/ad_block_service.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_locale_utils.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_utils.h"
+#include "crux/components/crux_shields/core/browser/filter_list_catalog_entry.h"
+#include "crux/components/crux_shields/core/common/features.h"
+#include "crux/components/crux_shields/core/common/pref_names.h"
+#include "crux/components/webcompat_reporter/browser/webcompat_reporter_utils.h"
 #include "components/component_updater/component_updater_service.h"
 #include "components/prefs/pref_service.h"
 
@@ -28,7 +28,7 @@ WebcompatReporterServiceDelegateImpl::WebcompatReporterServiceDelegateImpl(
     PrefService& local_state,
     const std::string& application_locale,
     component_updater::ComponentUpdateService* component_update_service,
-    brave_shields::AdBlockService* adblock_service,
+    crux_shields::AdBlockService* adblock_service,
     scoped_refptr<HostContentSettingsMap> host_content_settings_map,
     scoped_refptr<content_settings::CookieSettings> content_settings)
     : WebcompatReporterServiceDelegateBase(component_update_service),
@@ -48,10 +48,10 @@ WebcompatReporterServiceDelegateImpl::GetAdblockFilterListNames() const {
   }
 
   std::vector<std::string> ad_block_list_names;
-  brave_shields::AdBlockComponentServiceManager* service_manager =
+  crux_shields::AdBlockComponentServiceManager* service_manager =
       adblock_service_->component_service_manager();
   CHECK(service_manager);
-  for (const brave_shields::FilterListCatalogEntry& entry :
+  for (const crux_shields::FilterListCatalogEntry& entry :
        service_manager->GetFilterListCatalog()) {
     if (service_manager->IsFilterListEnabled(entry.uuid)) {
       ad_block_list_names.push_back(entry.title);
@@ -67,7 +67,7 @@ WebcompatReporterServiceDelegateImpl::GetAdblockFilterListNames() const {
 
 std::optional<std::string>
 WebcompatReporterServiceDelegateImpl::GetChannelName() const {
-  return brave::GetChannelName();
+  return crux::GetChannelName();
 }
 
 std::optional<std::string>
@@ -79,7 +79,7 @@ WebcompatReporterServiceDelegateImpl::GetCookiePolicy(
     return std::nullopt;
   }
 
-  return brave_shields::ControlTypeToString(brave_shields::GetCookieControlType(
+  return crux_shields::ControlTypeToString(crux_shields::GetCookieControlType(
       host_content_settings_map_.get(), cookie_settings_.get(),
       GURL(current_url.value())));
 }
@@ -94,22 +94,22 @@ WebcompatReporterServiceDelegateImpl::GetScriptBlockingFlag(
   }
 
   return BoolToString(
-      brave_shields::GetNoScriptControlType(host_content_settings_map_.get(),
+      crux_shields::GetNoScriptControlType(host_content_settings_map_.get(),
                                             GURL(current_url.value())) ==
-      brave_shields::ControlType::BLOCK);
+      crux_shields::ControlType::BLOCK);
 }
 
 std::optional<std::string>
 WebcompatReporterServiceDelegateImpl::GetAdblockOnlyModeEnabled() const {
   if (!base::FeatureList::IsEnabled(
-          brave_shields::features::kAdblockOnlyMode) ||
-      !brave_shields::IsAdblockOnlyModeSupportedForLocale(
+          crux_shields::features::kAdblockOnlyMode) ||
+      !crux_shields::IsAdblockOnlyModeSupportedForLocale(
           application_locale_)) {
     return std::nullopt;
   }
 
   return BoolToString(
-      local_state_->GetBoolean(brave_shields::prefs::kAdBlockOnlyModeEnabled));
+      local_state_->GetBoolean(crux_shields::prefs::kAdBlockOnlyModeEnabled));
 }
 
 }  // namespace webcompat_reporter

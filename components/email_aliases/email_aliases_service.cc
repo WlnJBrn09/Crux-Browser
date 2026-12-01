@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/email_aliases/email_aliases_service.h"
+#include "crux/components/email_aliases/email_aliases_service.h"
 
 #include <utility>
 
@@ -13,16 +13,16 @@
 #include "base/strings/utf_string_conversions.h"
 #include "base/types/expected.h"
 #include "base/values.h"
-#include "brave/components/constants/brave_services_key.h"
-#include "brave/components/constants/network_constants.h"
-#include "brave/components/email_aliases/email_aliases.mojom.h"
-#include "brave/components/email_aliases/email_aliases_api.h"
-#include "brave/components/email_aliases/email_aliases_metrics.h"
-#include "brave/components/email_aliases/email_aliases_notes.h"
-#include "brave/components/email_aliases/features.h"
-#include "brave/components/email_aliases/pref_names.h"
-#include "brave/components/endpoint_client/client.h"
-#include "components/grit/brave_components_strings.h"
+#include "crux/components/constants/crux_services_key.h"
+#include "crux/components/constants/network_constants.h"
+#include "crux/components/email_aliases/email_aliases.mojom.h"
+#include "crux/components/email_aliases/email_aliases_api.h"
+#include "crux/components/email_aliases/email_aliases_metrics.h"
+#include "crux/components/email_aliases/email_aliases_notes.h"
+#include "crux/components/email_aliases/features.h"
+#include "crux/components/email_aliases/pref_names.h"
+#include "crux/components/endpoint_client/client.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/pref_service.h"
 #include "mojo/public/cpp/bindings/callback_helpers.h"
@@ -37,14 +37,14 @@ namespace email_aliases {
 namespace {
 
 const net::NetworkTrafficAnnotationTag kTrafficAnnotation =
-    net::DefineNetworkTrafficAnnotation("brave_email_aliases_service", R"(
+    net::DefineNetworkTrafficAnnotation("crux_email_aliases_service", R"(
       semantics {
         sender: "Email Aliases Service"
         description:
           "Call to Email Aliases Service API"
         trigger:
           "When the user communicates with Email Aliases"
-        destination: BRAVE_OWNED_SERVICE
+        destination: CRUX_OWNED_SERVICE
       }
       policy {
         cookies_allowed: YES
@@ -86,8 +86,8 @@ auto MakeRequest(const std::string& bearer_token) {
   request.network_traffic_annotation_tag =
       net::MutableNetworkTrafficAnnotationTag(kTrafficAnnotation);
   endpoint_client::SetBearerToken(request, bearer_token);
-  request.headers.SetHeader(kBraveServicesKeyHeader,
-                            BUILDFLAG(BRAVE_SERVICES_KEY));
+  request.headers.SetHeader(kCruxServicesKeyHeader,
+                            BUILDFLAG(CRUX_SERVICES_KEY));
   return request;
 }
 
@@ -110,18 +110,18 @@ void NotifyObserversAliasesAccountUpdated(
 }  // namespace
 
 EmailAliasesService::EmailAliasesService(
-    mojo::PendingRemote<brave_account::mojom::Authentication>
-        brave_account_auth,
+    mojo::PendingRemote<crux_account::mojom::Authentication>
+        crux_account_auth,
     scoped_refptr<network::SharedURLLoaderFactory> url_loader_factory,
     PrefService& pref_service)
     : url_loader_factory_(url_loader_factory),
       pref_service_(pref_service),
       metrics_(pref_service) {
   CHECK(base::FeatureList::IsEnabled(email_aliases::features::kEmailAliases));
-  CHECK(brave_account_auth);
+  CHECK(crux_account_auth);
   CHECK(url_loader_factory_);
 
-  auth_.emplace(std::move(brave_account_auth),
+  auth_.emplace(std::move(crux_account_auth),
                 base::BindRepeating(&EmailAliasesService::OnAuthChanged,
                                     weak_factory_.GetWeakPtr()));
 }

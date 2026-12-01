@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/content/browser/associated_web_contents_content.h"
+#include "crux/components/ai_chat/content/browser/associated_web_contents_content.h"
 
 #include <cstdint>
 #include <memory>
@@ -24,17 +24,17 @@
 #include "base/strings/utf_string_conversions.h"
 #include "base/types/fixed_array.h"
 #include "base/uuid.h"
-#include "brave/components/ai_chat/content/browser/ai_page_content_fetcher.h"
-#include "brave/components/ai_chat/content/browser/content_tool.h"
-#include "brave/components/ai_chat/content/browser/page_content_fetcher.h"
-#include "brave/components/ai_chat/core/browser/associated_content_driver.h"
-#include "brave/components/ai_chat/core/browser/constants.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/page_content_extractor.mojom.h"
-#include "brave/components/screenshot/content/pdf_utils.h"
+#include "crux/components/ai_chat/content/browser/ai_page_content_fetcher.h"
+#include "crux/components/ai_chat/content/browser/content_tool.h"
+#include "crux/components/ai_chat/content/browser/page_content_fetcher.h"
+#include "crux/components/ai_chat/core/browser/associated_content_driver.h"
+#include "crux/components/ai_chat/core/browser/constants.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/page_content_extractor.mojom.h"
+#include "crux/components/screenshot/content/pdf_utils.h"
 #include "content/public/browser/browser_accessibility_state.h"
 #include "content/public/browser/browser_context.h"
 #include "content/public/browser/navigation_details.h"
@@ -56,7 +56,7 @@
 #include "third_party/blink/public/common/permissions/permission_utils.h"
 
 #if BUILDFLAG(ENABLE_PDF)
-#include "brave/components/ai_chat/content/browser/pdf_text_helper.h"
+#include "crux/components/ai_chat/content/browser/pdf_text_helper.h"
 #include "components/pdf/browser/pdf_document_helper.h"
 #endif  // BUILDFLAG(ENABLE_PDF)
 
@@ -370,7 +370,7 @@ void AssociatedWebContentsContent::OnAIPageContentResult(
 
 void AssociatedWebContentsContent::GetSearchSummarizerKey(
     GetSearchSummarizerKeyCallback callback) {
-  if (!IsBraveSearchSERP(web_contents()->GetLastCommittedURL())) {
+  if (!IsCruxSearchSERP(web_contents()->GetLastCommittedURL())) {
     std::move(callback).Run(std::nullopt);
     return;
   }
@@ -458,7 +458,7 @@ bool AssociatedWebContentsContent::HasOpenAIChatPermission() const {
       permission_controller->GetPermissionResultForCurrentDocument(
           content::PermissionDescriptorUtil::
               CreatePermissionDescriptorForPermissionType(
-                  blink::PermissionType::BRAVE_OPEN_AI_CHAT),
+                  blink::PermissionType::CRUX_OPEN_AI_CHAT),
           rfh);
   return permission_status.status == content::PermissionStatus::GRANTED;
 }

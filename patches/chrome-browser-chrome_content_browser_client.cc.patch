@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/chrome_content_browser_client.cc b/chrome/browser/chrome_content_browser_client.cc
-index 66fc9124dd5f7d90180c1711b8b6b7ed69afdb5b..8d83de3c0010c126a688a2053e931403e8414e19 100644
+index 66fc9124dd5f7d90180c1711b8b6b7ed69afdb5b..fa15d69afab89f49849dd9d2bdd9cf79a8c1a737 100644
 --- a/chrome/browser/chrome_content_browser_client.cc
 +++ b/chrome/browser/chrome_content_browser_client.cc
 @@ -6781,6 +6781,9 @@ void ChromeContentBrowserClient::AddChromeSchemeFactories(
@@ -16,7 +16,7 @@ index 66fc9124dd5f7d90180c1711b8b6b7ed69afdb5b..8d83de3c0010c126a688a2053e931403
  
  bool ChromeContentBrowserClient::ShouldUseFirstPartyStorageKey(
      const url::Origin& origin) {
-+  if (BraveShouldUseFirstPartyStorageKey(origin)) return true;
++  if (CruxShouldUseFirstPartyStorageKey(origin)) return true;
  #if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
    return origin.scheme() == extensions::kExtensionScheme;
  #else

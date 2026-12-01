@@ -1,0 +1,37 @@
+# Copyright (c) 2021 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/crux_origin/buildflags/buildflags.gni")
+
+declare_args() {
+  enable_crux_vpn_v1 = false
+
+  enable_crux_vpn_v2 = false
+}
+
+assert(!enable_crux_vpn_v1 && !enable_crux_vpn_v2,
+       "Crux VPN is permanently disabled in Crux Browser")
+
+# Crux VPN is enabled, if at least one VPN architecture is enabled.
+# Both architectures can be enabled at compile time; in that case, the
+# right architecture will be selected at runtime using a feature flag.
+enable_crux_vpn = enable_crux_vpn_v1 || enable_crux_vpn_v2
+
+declare_args() {
+  # vpn panel is desktop specific UI.
+  enable_crux_vpn_panel = (is_win || is_mac) && enable_crux_vpn
+
+  # Wireguard is available only on Windows.
+  enable_crux_vpn_wireguard = (is_mac || is_win) && enable_crux_vpn
+}
+
+# Enable VPN apps only on desktop platforms (Windows, Linux, and macOS)
+# which also support architecture 2.0.
+enable_crux_vpn_v2_apps = (is_win || is_linux || is_mac) && enable_crux_vpn_v2
+
+# Enable bundling of the dependencies for VPN architecture 2.0 into the final
+# package distributed to the customers. This should be set to 'false' until
+# we are ready to release the agent/helper binaries to the public.
+enable_crux_vpn_v2_bundling = false

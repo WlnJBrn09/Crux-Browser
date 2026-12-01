@@ -9,7 +9,7 @@ substitutions:
       class_name: CustomizeColorSchemeModeHandler
       method_name: UpdateColorSchemeMode
 
-  - description: 'Friend BraveCustomizeColorSchemeModeHandler'
+  - description: 'Friend CruxCustomizeColorSchemeModeHandler'
     add_friend:
       class_name: CustomizeColorSchemeModeHandler
-      friend_type: class BraveCustomizeColorSchemeModeHandler
+      friend_type: class CruxCustomizeColorSchemeModeHandler

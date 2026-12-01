@@ -22,7 +22,7 @@ from vpython_utils import VPYTHON3_PATH
 
 
 class _Base(unittest.TestCase):
-    """Shared fixture: a fresh fake brave-core repo for every test method."""
+    """Shared fixture: a fresh fake crux-core repo for every test method."""
 
     def setUp(self) -> None:
         self._repo = FakeChromiumRepo()
@@ -35,30 +35,30 @@ class _Base(unittest.TestCase):
         self.addCleanup(patch.stopall)
 
     @property
-    def _brave(self) -> Path:
-        return self._repo.brave
+    def _crux(self) -> Path:
+        return self._repo.crux
 
-    def _brave_rel(self, rel: str) -> str:
-        """Returns a brave-relative path expressed from the *current* cwd.
+    def _crux_rel(self, rel: str) -> str:
+        """Returns a crux-relative path expressed from the *current* cwd.
 
         FakeChromiumRepo.setup chdirs to a mirror of the test-runner's cwd
-        inside the fake brave (e.g. `fake_brave/tools/cr/alias/` when invoked
-        from `brave/tools/cr/alias/`). Tests pass brave-relative paths like
+        inside the fake crux (e.g. `fake_crux/tools/cr/alias/` when invoked
+        from `crux/tools/cr/alias/`). Tests pass crux-relative paths like
         `foo/bar.h` to `cmd_mv`, which resolves them against cwd; prepending
-        `repository.brave.root` makes those resolve to `fake_brave/foo/bar.h`
+        `repository.crux.root` makes those resolve to `fake_crux/foo/bar.h`
         regardless of where the test runner was invoked.
         """
-        return str(repository.brave.root / rel)
+        return str(repository.crux.root / rel)
 
     def _commit(self, rel: str, content: str) -> Path:
-        """Write, stage, and commit a file in the brave repo."""
-        self._repo.write_and_stage_file(rel, content, self._brave)
-        self._repo.commit(f'Add {rel}', self._brave)
-        return self._brave / rel
+        """Write, stage, and commit a file in the crux repo."""
+        self._repo.write_and_stage_file(rel, content, self._crux)
+        self._repo.commit(f'Add {rel}', self._crux)
+        return self._crux / rel
 
     def _write(self, rel: str, content: str) -> Path:
         """Write a file without staging (for --no-git tests)."""
-        path = self._brave / rel
+        path = self._crux / rel
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding='utf-8')
         return path
@@ -75,7 +75,7 @@ class ValidationTest(_Base):
     def test_source_not_found(self) -> None:
         with self.assertRaises(UserValidationError):
             cmd_mv(
-                [self._brave_rel('nonexistent.h'), self._brave_rel('dest.h')]
+                [self._crux_rel('nonexistent.h'), self._crux_rel('dest.h')]
             )
 
     def test_dest_parent_missing_no_mkdir(self) -> None:
@@ -83,8 +83,8 @@ class ValidationTest(_Base):
         with self.assertRaises(UserValidationError):
             cmd_mv(
                 [
-                    self._brave_rel('src.h'),
-                    self._brave_rel('missing_dir/dest.h'),
+                    self._crux_rel('src.h'),
+                    self._crux_rel('missing_dir/dest.h'),
                 ]
             )
 
@@ -93,20 +93,20 @@ class ValidationTest(_Base):
         cmd_mv(
             [
                 '--mkdir',
-                self._brave_rel('src.h'),
-                self._brave_rel('new_dir/dest.h'),
+                self._crux_rel('src.h'),
+                self._crux_rel('new_dir/dest.h'),
             ]
         )
-        self.assertTrue((self._brave / 'new_dir' / 'dest.h').exists())
-        self.assertFalse((self._brave / 'src.h').exists())
+        self.assertTrue((self._crux / 'new_dir' / 'dest.h').exists())
+        self.assertFalse((self._crux / 'src.h').exists())
 
     def test_dest_exists_as_file(self) -> None:
         self._commit('src.h', '// src\n')
         self._commit('dest.h', '// dest\n')
         with self.assertRaises(UserValidationError):
-            cmd_mv([self._brave_rel('src.h'), self._brave_rel('dest.h')])
+            cmd_mv([self._crux_rel('src.h'), self._crux_rel('dest.h')])
 
-    def test_cwd_outside_brave_core(self) -> None:
+    def test_cwd_outside_crux_core(self) -> None:
         saved = os.getcwd()
         try:
             os.chdir(tempfile.gettempdir())
@@ -120,8 +120,8 @@ class ValidationTest(_Base):
         with self.assertRaises(UserValidationError):
             cmd_mv(
                 [
-                    self._brave_rel('rewrite/A/foo.h.yaml'),
-                    self._brave_rel('other/foo.h.yaml'),
+                    self._crux_rel('rewrite/A/foo.h.yaml'),
+                    self._crux_rel('other/foo.h.yaml'),
                 ]
             )
 
@@ -140,26 +140,26 @@ class GuardTest(_Base):
             'foo/bar.h',
             (
                 '// Copyright\n'
-                '#ifndef BRAVE_FOO_BAR_H_\n'
-                '#define BRAVE_FOO_BAR_H_\n'
+                '#ifndef CRUX_FOO_BAR_H_\n'
+                '#define CRUX_FOO_BAR_H_\n'
                 '\n'
                 'class Foo {};\n'
                 '\n'
-                '#endif  // BRAVE_FOO_BAR_H_\n'
+                '#endif  // CRUX_FOO_BAR_H_\n'
             ),
         )
         cmd_mv(
             [
                 '--mkdir',
-                self._brave_rel('foo/bar.h'),
-                self._brave_rel('baz/bar.h'),
+                self._crux_rel('foo/bar.h'),
+                self._crux_rel('baz/bar.h'),
             ]
         )
-        new_content = (self._brave / 'baz' / 'bar.h').read_text(
+        new_content = (self._crux / 'baz' / 'bar.h').read_text(
             encoding='utf-8'
         )
-        self.assertEqual(new_content.count('BRAVE_BAZ_BAR_H_'), 3)
-        self.assertNotIn('BRAVE_FOO_BAR_H_', new_content)
+        self.assertEqual(new_content.count('CRUX_BAZ_BAR_H_'), 3)
+        self.assertNotIn('CRUX_FOO_BAR_H_', new_content)
 
     def test_guard_count_warning_but_file_written(self) -> None:
         """Moving a .h with 4 guard occurrences warns but writes the file."""
@@ -167,26 +167,26 @@ class GuardTest(_Base):
         self._commit(
             'foo/bar.h',
             (
-                '// Ref: BRAVE_FOO_BAR_H_\n'
-                '#ifndef BRAVE_FOO_BAR_H_\n'
-                '#define BRAVE_FOO_BAR_H_\n'
-                '#endif  // BRAVE_FOO_BAR_H_\n'
+                '// Ref: CRUX_FOO_BAR_H_\n'
+                '#ifndef CRUX_FOO_BAR_H_\n'
+                '#define CRUX_FOO_BAR_H_\n'
+                '#endif  // CRUX_FOO_BAR_H_\n'
             ),
         )
         with self.assertLogs(level=logging.WARNING):
             cmd_mv(
                 [
                     '--mkdir',
-                    self._brave_rel('foo/bar.h'),
-                    self._brave_rel('baz/bar.h'),
+                    self._crux_rel('foo/bar.h'),
+                    self._crux_rel('baz/bar.h'),
                 ]
             )
-        new_content = (self._brave / 'baz' / 'bar.h').read_text(
+        new_content = (self._crux / 'baz' / 'bar.h').read_text(
             encoding='utf-8'
         )
         # The replacement ran (old guard gone, new guard present).
-        self.assertNotIn('BRAVE_FOO_BAR_H_', new_content)
-        self.assertIn('BRAVE_BAZ_BAR_H_', new_content)
+        self.assertNotIn('CRUX_FOO_BAR_H_', new_content)
+        self.assertIn('CRUX_BAZ_BAR_H_', new_content)
 
     def test_guard_inserted_when_absent(self) -> None:
         """Moving a .h with no guard inserts a complete guard block."""
@@ -194,20 +194,20 @@ class GuardTest(_Base):
         cmd_mv(
             [
                 '--mkdir',
-                self._brave_rel('foo/bar.h'),
-                self._brave_rel('baz/bar.h'),
+                self._crux_rel('foo/bar.h'),
+                self._crux_rel('baz/bar.h'),
             ]
         )
-        new_content = (self._brave / 'baz' / 'bar.h').read_text(
+        new_content = (self._crux / 'baz' / 'bar.h').read_text(
             encoding='utf-8'
         )
-        self.assertIn('#ifndef BRAVE_BAZ_BAR_H_', new_content)
-        self.assertIn('#define BRAVE_BAZ_BAR_H_', new_content)
-        self.assertIn('#endif  // BRAVE_BAZ_BAR_H_', new_content)
+        self.assertIn('#ifndef CRUX_BAZ_BAR_H_', new_content)
+        self.assertIn('#define CRUX_BAZ_BAR_H_', new_content)
+        self.assertIn('#endif  // CRUX_BAZ_BAR_H_', new_content)
         # Original body still present.
         self.assertIn('class Foo {};', new_content)
         # Guard comes before the class.
-        guard_pos = new_content.index('#ifndef BRAVE_BAZ_BAR_H_')
+        guard_pos = new_content.index('#ifndef CRUX_BAZ_BAR_H_')
         class_pos = new_content.index('class Foo {};')
         self.assertLess(guard_pos, class_pos)
 
@@ -218,11 +218,11 @@ class GuardTest(_Base):
         cmd_mv(
             [
                 '--mkdir',
-                self._brave_rel('foo/bar.cc'),
-                self._brave_rel('baz/bar.cc'),
+                self._crux_rel('foo/bar.cc'),
+                self._crux_rel('baz/bar.cc'),
             ]
         )
-        new_content = (self._brave / 'baz' / 'bar.cc').read_text(
+        new_content = (self._crux / 'baz' / 'bar.cc').read_text(
             encoding='utf-8'
         )
         self.assertNotIn('#ifndef', new_content)
@@ -243,22 +243,22 @@ class ShadowIncludeTest(_Base):
             'chromium_src/A/foo.h',
             (
                 '// Shadow\n'
-                '#ifndef BRAVE_CHROMIUM_SRC_A_FOO_H_\n'
-                '#define BRAVE_CHROMIUM_SRC_A_FOO_H_\n'
+                '#ifndef CRUX_CHROMIUM_SRC_A_FOO_H_\n'
+                '#define CRUX_CHROMIUM_SRC_A_FOO_H_\n'
                 '\n'
                 '#include <A/foo.h>\n'
                 '\n'
-                '#endif  // BRAVE_CHROMIUM_SRC_A_FOO_H_\n'
+                '#endif  // CRUX_CHROMIUM_SRC_A_FOO_H_\n'
             ),
         )
         cmd_mv(
             [
                 '--mkdir',
-                self._brave_rel('chromium_src/A/foo.h'),
-                self._brave_rel('chromium_src/B/foo.h'),
+                self._crux_rel('chromium_src/A/foo.h'),
+                self._crux_rel('chromium_src/B/foo.h'),
             ]
         )
-        new_content = (self._brave / 'chromium_src' / 'B' / 'foo.h').read_text(
+        new_content = (self._crux / 'chromium_src' / 'B' / 'foo.h').read_text(
             encoding='utf-8'
         )
         self.assertIn('#include <B/foo.h>', new_content)
@@ -268,20 +268,20 @@ class ShadowIncludeTest(_Base):
         """Moving a shadow file without the upstream include is a no-op."""
         original = (
             '// No upstream include\n'
-            '#ifndef BRAVE_CHROMIUM_SRC_A_BAR_H_\n'
-            '#define BRAVE_CHROMIUM_SRC_A_BAR_H_\n'
+            '#ifndef CRUX_CHROMIUM_SRC_A_BAR_H_\n'
+            '#define CRUX_CHROMIUM_SRC_A_BAR_H_\n'
             '// code\n'
-            '#endif  // BRAVE_CHROMIUM_SRC_A_BAR_H_\n'
+            '#endif  // CRUX_CHROMIUM_SRC_A_BAR_H_\n'
         )
         self._commit('chromium_src/A/bar.h', original)
         cmd_mv(
             [
                 '--mkdir',
-                self._brave_rel('chromium_src/A/bar.h'),
-                self._brave_rel('chromium_src/B/bar.h'),
+                self._crux_rel('chromium_src/A/bar.h'),
+                self._crux_rel('chromium_src/B/bar.h'),
             ]
         )
-        new_content = (self._brave / 'chromium_src' / 'B' / 'bar.h').read_text(
+        new_content = (self._crux / 'chromium_src' / 'B' / 'bar.h').read_text(
             encoding='utf-8'
         )
         # No angle-bracket include of A/bar.h should appear.
@@ -294,23 +294,23 @@ class ShadowIncludeTest(_Base):
         cmd_mv(
             [
                 '--mkdir',
-                self._brave_rel('chromium_src/A/script.py'),
-                self._brave_rel('chromium_src/B/script.py'),
+                self._crux_rel('chromium_src/A/script.py'),
+                self._crux_rel('chromium_src/B/script.py'),
             ]
         )
         new_content = (
-            self._brave / 'chromium_src' / 'B' / 'script.py'
+            self._crux / 'chromium_src' / 'B' / 'script.py'
         ).read_text(encoding='utf-8')
         self.assertEqual(new_content, original)
 
 
 # ---------------------------------------------------------------------------
-# Cross-brave-core reference rewriting tests (Step 4)
+# Cross-crux-core reference rewriting tests (Step 4)
 # ---------------------------------------------------------------------------
 
 
 class ReferencesTest(_Base):
-    """Reference rewriting across brave-core (spec §6.2 Step 4)."""
+    """Reference rewriting across crux-core (spec §6.2 Step 4)."""
 
     def _setup_source_file(self) -> None:
         """Create and commit the file that will be moved."""
@@ -319,80 +319,80 @@ class ReferencesTest(_Base):
     def test_quoted_include_in_h_and_cc_updated(self) -> None:
         self._setup_source_file()
         # Files that reference the moved file.
-        self._commit('other/user.h', '#include "brave/foo/bar.h"\n')
-        self._commit('other/user.cc', '#include "brave/foo/bar.h"\n')
+        self._commit('other/user.h', '#include "crux/foo/bar.h"\n')
+        self._commit('other/user.cc', '#include "crux/foo/bar.h"\n')
 
         cmd_mv(
             [
                 '--mkdir',
-                self._brave_rel('foo/bar.h'),
-                self._brave_rel('baz/bar.h'),
+                self._crux_rel('foo/bar.h'),
+                self._crux_rel('baz/bar.h'),
             ]
         )
 
-        h_content = (self._brave / 'other' / 'user.h').read_text(
+        h_content = (self._crux / 'other' / 'user.h').read_text(
             encoding='utf-8'
         )
-        cc_content = (self._brave / 'other' / 'user.cc').read_text(
+        cc_content = (self._crux / 'other' / 'user.cc').read_text(
             encoding='utf-8'
         )
-        self.assertIn('#include "brave/baz/bar.h"', h_content)
-        self.assertNotIn('#include "brave/foo/bar.h"', h_content)
-        self.assertIn('#include "brave/baz/bar.h"', cc_content)
-        self.assertNotIn('#include "brave/foo/bar.h"', cc_content)
+        self.assertIn('#include "crux/baz/bar.h"', h_content)
+        self.assertNotIn('#include "crux/foo/bar.h"', h_content)
+        self.assertIn('#include "crux/baz/bar.h"', cc_content)
+        self.assertNotIn('#include "crux/foo/bar.h"', cc_content)
 
     def test_import_in_mm_updated(self) -> None:
         self._setup_source_file()
-        self._commit('other/user.mm', '#import "brave/foo/bar.h"\n')
+        self._commit('other/user.mm', '#import "crux/foo/bar.h"\n')
 
         cmd_mv(
             [
                 '--mkdir',
-                self._brave_rel('foo/bar.h'),
-                self._brave_rel('baz/bar.h'),
+                self._crux_rel('foo/bar.h'),
+                self._crux_rel('baz/bar.h'),
             ]
         )
 
-        mm_content = (self._brave / 'other' / 'user.mm').read_text(
+        mm_content = (self._crux / 'other' / 'user.mm').read_text(
             encoding='utf-8'
         )
-        self.assertIn('#import "brave/baz/bar.h"', mm_content)
-        self.assertNotIn('#import "brave/foo/bar.h"', mm_content)
+        self.assertIn('#import "crux/baz/bar.h"', mm_content)
+        self.assertNotIn('#import "crux/foo/bar.h"', mm_content)
 
     def test_comment_reference_updated(self) -> None:
         self._setup_source_file()
         self._commit(
-            'other/user.cc', '// See brave/foo/bar.h for details\nvoid f() {}\n'
+            'other/user.cc', '// See crux/foo/bar.h for details\nvoid f() {}\n'
         )
 
         cmd_mv(
             [
                 '--mkdir',
-                self._brave_rel('foo/bar.h'),
-                self._brave_rel('baz/bar.h'),
+                self._crux_rel('foo/bar.h'),
+                self._crux_rel('baz/bar.h'),
             ]
         )
 
-        cc_content = (self._brave / 'other' / 'user.cc').read_text(
+        cc_content = (self._crux / 'other' / 'user.cc').read_text(
             encoding='utf-8'
         )
-        self.assertIn('brave/baz/bar.h', cc_content)
-        self.assertNotIn('brave/foo/bar.h', cc_content)
+        self.assertIn('crux/baz/bar.h', cc_content)
+        self.assertNotIn('crux/foo/bar.h', cc_content)
 
     def test_build_gn_entry_updated(self) -> None:
         self._setup_source_file()
-        # BUILD.gn at brave_root — entry uses path relative to brave_root.
+        # BUILD.gn at crux_root — entry uses path relative to crux_root.
         self._commit('BUILD.gn', 'sources = [\n  "foo/bar.h",\n]\n')
 
         cmd_mv(
             [
                 '--mkdir',
-                self._brave_rel('foo/bar.h'),
-                self._brave_rel('baz/bar.h'),
+                self._crux_rel('foo/bar.h'),
+                self._crux_rel('baz/bar.h'),
             ]
         )
 
-        build_content = (self._brave / 'BUILD.gn').read_text(encoding='utf-8')
+        build_content = (self._crux / 'BUILD.gn').read_text(encoding='utf-8')
         self.assertIn('"baz/bar.h"', build_content)
         self.assertNotIn('"foo/bar.h"', build_content)
 
@@ -403,12 +403,12 @@ class ReferencesTest(_Base):
         cmd_mv(
             [
                 '--mkdir',
-                self._brave_rel('foo/bar.h'),
-                self._brave_rel('baz/bar.h'),
+                self._crux_rel('foo/bar.h'),
+                self._crux_rel('baz/bar.h'),
             ]
         )
 
-        cc_content = (self._brave / 'other' / 'user.cc').read_text(
+        cc_content = (self._crux / 'other' / 'user.cc').read_text(
             encoding='utf-8'
         )
         self.assertIn('#include <base/feature_list.h>', cc_content)
@@ -431,7 +431,7 @@ class ReferencesTest(_Base):
         # Consumer at an unrelated dir uses a root reference.
         self._commit(
             'browser/BUILD.gn',
-            'deps = [ "//brave/components/api_request_helper:test_support" ]\n',
+            'deps = [ "//crux/components/api_request_helper:test_support" ]\n',
         )
         # Sibling under components/ uses a relative reference.
         self._commit(
@@ -442,21 +442,21 @@ class ReferencesTest(_Base):
         cmd_mv(
             [
                 '--mkdir',
-                self._brave_rel('components/api_request_helper'),
-                self._brave_rel('components/api_test'),
+                self._crux_rel('components/api_request_helper'),
+                self._crux_rel('components/api_test'),
             ]
         )
 
-        browser_content = (self._brave / 'browser' / 'BUILD.gn').read_text(
+        browser_content = (self._crux / 'browser' / 'BUILD.gn').read_text(
             encoding='utf-8'
         )
         self.assertIn(
-            '"//brave/components/api_test:test_support"', browser_content
+            '"//crux/components/api_test:test_support"', browser_content
         )
         self.assertNotIn('api_request_helper', browser_content)
 
         sibling_content = (
-            self._brave / 'components' / 'ai_chat' / 'BUILD.gn'
+            self._crux / 'components' / 'ai_chat' / 'BUILD.gn'
         ).read_text(encoding='utf-8')
         self.assertIn('"../api_test"', sibling_content)
         self.assertNotIn('api_request_helper', sibling_content)
@@ -465,7 +465,7 @@ class ReferencesTest(_Base):
         # the declaration and same-file label refs. The `api_request_helper.cc`
         # source-list entry is a stable same-dir reference and must remain.
         moved_content = (
-            self._brave / 'components' / 'api_test' / 'BUILD.gn'
+            self._crux / 'components' / 'api_test' / 'BUILD.gn'
         ).read_text(encoding='utf-8')
         self.assertIn('static_library("api_test")', moved_content)
         self.assertIn(':api_test"', moved_content)
@@ -489,30 +489,30 @@ class PlasterTest(_Base):
         cmd_mv(
             [
                 '--mkdir',
-                self._brave_rel('rewrite/A/foo.h.yaml'),
-                self._brave_rel('rewrite/B/foo.h.yaml'),
+                self._crux_rel('rewrite/A/foo.h.yaml'),
+                self._crux_rel('rewrite/B/foo.h.yaml'),
             ]
         )
 
-        self.assertFalse((self._brave / 'patches' / 'A-foo.h.patch').exists())
-        self.assertTrue((self._brave / 'rewrite' / 'B' / 'foo.h.yaml').exists())
+        self.assertFalse((self._crux / 'patches' / 'A-foo.h.patch').exists())
+        self.assertTrue((self._crux / 'rewrite' / 'B' / 'foo.h.yaml').exists())
 
     def test_patchinfo_deleted_with_patch(self) -> None:
         """Sibling .patchinfo is removed when the patch is deleted."""
         self._commit('rewrite/A/foo.h.yaml', 'substitutions:\n')
         self._commit('patches/A-foo.h.patch', 'diff --git a/foo\n')
-        patchinfo = self._brave / 'patches' / 'A-foo.h.patchinfo'
+        patchinfo = self._crux / 'patches' / 'A-foo.h.patchinfo'
         patchinfo.write_text('{}', encoding='utf-8')
 
         cmd_mv(
             [
                 '--mkdir',
-                self._brave_rel('rewrite/A/foo.h.yaml'),
-                self._brave_rel('rewrite/B/foo.h.yaml'),
+                self._crux_rel('rewrite/A/foo.h.yaml'),
+                self._crux_rel('rewrite/B/foo.h.yaml'),
             ]
         )
 
-        self.assertFalse((self._brave / 'patches' / 'A-foo.h.patch').exists())
+        self.assertFalse((self._crux / 'patches' / 'A-foo.h.patch').exists())
         self.assertFalse(patchinfo.exists())
 
     def test_missing_patch_warns_no_error(self) -> None:
@@ -523,12 +523,12 @@ class PlasterTest(_Base):
             cmd_mv(
                 [
                     '--mkdir',
-                    self._brave_rel('rewrite/A/foo.h.yaml'),
-                    self._brave_rel('rewrite/B/foo.h.yaml'),
+                    self._crux_rel('rewrite/A/foo.h.yaml'),
+                    self._crux_rel('rewrite/B/foo.h.yaml'),
                 ]
             )
         # Command completed; YAML is at new location.
-        self.assertTrue((self._brave / 'rewrite' / 'B' / 'foo.h.yaml').exists())
+        self.assertTrue((self._crux / 'rewrite' / 'B' / 'foo.h.yaml').exists())
 
     def test_directory_move_handles_all_yamls(self) -> None:
         """Moving a rewrite/ directory moves all YAMLs and deletes patches."""
@@ -537,12 +537,12 @@ class PlasterTest(_Base):
         self._commit('patches/A-foo.h.patch', 'diff\n')
         self._commit('patches/A-bar.h.patch', 'diff\n')
 
-        cmd_mv([self._brave_rel('rewrite/A'), self._brave_rel('rewrite/B')])
+        cmd_mv([self._crux_rel('rewrite/A'), self._crux_rel('rewrite/B')])
 
-        self.assertFalse((self._brave / 'patches' / 'A-foo.h.patch').exists())
-        self.assertFalse((self._brave / 'patches' / 'A-bar.h.patch').exists())
-        self.assertTrue((self._brave / 'rewrite' / 'B' / 'foo.h.yaml').exists())
-        self.assertTrue((self._brave / 'rewrite' / 'B' / 'bar.h.yaml').exists())
+        self.assertFalse((self._crux / 'patches' / 'A-foo.h.patch').exists())
+        self.assertFalse((self._crux / 'patches' / 'A-bar.h.patch').exists())
+        self.assertTrue((self._crux / 'rewrite' / 'B' / 'foo.h.yaml').exists())
+        self.assertTrue((self._crux / 'rewrite' / 'B' / 'bar.h.yaml').exists())
 
 
 # ---------------------------------------------------------------------------
@@ -558,11 +558,11 @@ class CwdRelativeTest(_Base):
 
         Spawned as a subprocess so the child imports `repository` with cwd
         already inside the subdir; the cdup-derived relative path then
-        correctly points at the fake brave root. An in-process `os.chdir`
-        wouldn't update the parent's already-captured `_BRAVE_CORE_PATH`.
+        correctly points at the fake crux root. An in-process `os.chdir`
+        wouldn't update the parent's already-captured `_CRUX_CORE_PATH`.
         """
         self._commit('foo/bar.h', '// header\n')
-        (self._brave / 'baz').mkdir(exist_ok=True)
+        (self._crux / 'baz').mkdir(exist_ok=True)
 
         cmd_py = Path(__file__).resolve().parent.parent / 'alias' / 'cmd.py'
         result = subprocess.run(
@@ -574,7 +574,7 @@ class CwdRelativeTest(_Base):
                 'bar.h',
                 '../baz/bar.h',
             ],
-            cwd=self._brave / 'foo',
+            cwd=self._crux / 'foo',
             capture_output=True,
             text=True,
             check=False,
@@ -582,8 +582,8 @@ class CwdRelativeTest(_Base):
         self.assertEqual(
             result.returncode, 0, f'git cr mv failed: {result.stderr}'
         )
-        self.assertTrue((self._brave / 'baz' / 'bar.h').exists())
-        self.assertFalse((self._brave / 'foo' / 'bar.h').exists())
+        self.assertTrue((self._crux / 'baz' / 'bar.h').exists())
+        self.assertFalse((self._crux / 'foo' / 'bar.h').exists())
 
 
 # ---------------------------------------------------------------------------
@@ -598,27 +598,27 @@ class NoGitTest(_Base):
         """--no-git moves the file without staging the change."""
         self._commit('src.h', '// content\n')
 
-        cmd_mv(['--no-git', self._brave_rel('src.h'), self._brave_rel('dst.h')])
+        cmd_mv(['--no-git', self._crux_rel('src.h'), self._crux_rel('dst.h')])
 
-        self.assertTrue((self._brave / 'dst.h').exists())
-        self.assertFalse((self._brave / 'src.h').exists())
+        self.assertTrue((self._crux / 'dst.h').exists())
+        self.assertFalse((self._crux / 'src.h').exists())
         # Nothing should be staged.
-        staged = repository.brave.run_git('diff', '--cached', '--name-only')
+        staged = repository.crux.run_git('diff', '--cached', '--name-only')
         self.assertEqual(staged, '')
 
     def test_no_git_patch_deletion_uses_unlink(self) -> None:
         """--no-git deletes the patch with Path.unlink() rather than git rm."""
         self._commit('rewrite/A/foo.h.yaml', 'substitutions:\n')
         # Patch written but not committed — git rm would fail on it.
-        patch_file = self._brave / 'patches' / 'A-foo.h.patch'
+        patch_file = self._crux / 'patches' / 'A-foo.h.patch'
         patch_file.write_text('dummy\n', encoding='utf-8')
 
-        (self._brave / 'rewrite' / 'B').mkdir(parents=True, exist_ok=True)
+        (self._crux / 'rewrite' / 'B').mkdir(parents=True, exist_ok=True)
         cmd_mv(
             [
                 '--no-git',
-                self._brave_rel('rewrite/A/foo.h.yaml'),
-                self._brave_rel('rewrite/B/foo.h.yaml'),
+                self._crux_rel('rewrite/A/foo.h.yaml'),
+                self._crux_rel('rewrite/B/foo.h.yaml'),
             ]
         )
 
@@ -631,24 +631,24 @@ class NoGitTest(_Base):
 
 
 class SubdirPatchDeletionTest(_Base):
-    """git rm for patch deletion must succeed when CWD is not brave root."""
+    """git rm for patch deletion must succeed when CWD is not crux root."""
 
     def test_patch_deleted_from_subdirectory(self) -> None:
-        """Moving a YAML from a brave subdirectory deletes the patch file.
+        """Moving a YAML from a crux subdirectory deletes the patch file.
 
-        Regression for the bug where _step5_plaster passed a brave-root-relative
+        Regression for the bug where _step5_plaster passed a crux-root-relative
         path to `git rm` but git ran from CWD (a subdirectory), causing git rm
         to look for the file relative to the subdirectory and fail.
 
         Runs `git cr mv` as a subprocess from the subdirectory so the spawned
         process imports `repository` with cwd already inside the subdir; the
-        cdup-derived relative path then correctly points at the brave root
+        cdup-derived relative path then correctly points at the crux root
         (matching production semantics, where the user's shell invocation is
         what sets cwd).
         """
         self._commit('rewrite/A/foo.h.yaml', 'substitutions:\n')
         self._commit('patches/A-foo.h.patch', 'diff --git a/foo\n')
-        subdir = self._brave / 'chromium_src'
+        subdir = self._crux / 'chromium_src'
         subdir.mkdir(exist_ok=True)
 
         cmd_py = Path(__file__).resolve().parent.parent / 'alias' / 'cmd.py'
@@ -670,8 +670,8 @@ class SubdirPatchDeletionTest(_Base):
         self.assertEqual(
             result.returncode, 0, f'git cr mv failed: {result.stderr}'
         )
-        self.assertTrue((self._brave / 'rewrite' / 'B' / 'foo.h.yaml').exists())
-        self.assertFalse((self._brave / 'patches' / 'A-foo.h.patch').exists())
+        self.assertTrue((self._crux / 'rewrite' / 'B' / 'foo.h.yaml').exists())
+        self.assertFalse((self._crux / 'patches' / 'A-foo.h.patch').exists())
 
 
 # ---------------------------------------------------------------------------
@@ -704,19 +704,19 @@ class PlasterApplyTest(_Base):
         cmd_mv(
             [
                 '--mkdir',
-                self._brave_rel('rewrite/A/foo.cc.yaml'),
-                self._brave_rel('rewrite/B/foo.cc.yaml'),
+                self._crux_rel('rewrite/A/foo.cc.yaml'),
+                self._crux_rel('rewrite/B/foo.cc.yaml'),
             ]
         )
 
-        old_patch = self._brave / 'patches' / 'A-foo.cc.patch'
-        new_patch = self._brave / 'patches' / 'B-foo.cc.patch'
+        old_patch = self._crux / 'patches' / 'A-foo.cc.patch'
+        new_patch = self._crux / 'patches' / 'B-foo.cc.patch'
         self.assertFalse(old_patch.exists())
         self.assertTrue(new_patch.exists())
         content = new_patch.read_text(encoding='utf-8')
         self.assertIn('-void old_func() {}', content)
         self.assertIn('+void new_func() {}', content)
-        staged = repository.brave.run_git('diff', '--cached', '--name-only')
+        staged = repository.crux.run_git('diff', '--cached', '--name-only')
         self.assertIn('patches/B-foo.cc.patch', staged)
 
     def test_no_upstream_source_logs_warning(self) -> None:
@@ -730,16 +730,16 @@ class PlasterApplyTest(_Base):
             cmd_mv(
                 [
                     '--mkdir',
-                    self._brave_rel('rewrite/A/foo.cc.yaml'),
-                    self._brave_rel('rewrite/B/foo.cc.yaml'),
+                    self._crux_rel('rewrite/A/foo.cc.yaml'),
+                    self._crux_rel('rewrite/B/foo.cc.yaml'),
                 ]
             )
 
         self.assertTrue(any('plaster failed' in msg for msg in cm.output))
         self.assertTrue(
-            (self._brave / 'rewrite' / 'B' / 'foo.cc.yaml').exists()
+            (self._crux / 'rewrite' / 'B' / 'foo.cc.yaml').exists()
         )
-        self.assertFalse((self._brave / 'patches' / 'B-foo.cc.patch').exists())
+        self.assertFalse((self._crux / 'patches' / 'B-foo.cc.patch').exists())
 
     def test_no_run_plaster_skips_patch_creation(self) -> None:
         """--no-run-plaster: no new patch file is created after YAML move."""
@@ -751,12 +751,12 @@ class PlasterApplyTest(_Base):
             [
                 '--mkdir',
                 '--no-run-plaster',
-                self._brave_rel('rewrite/A/foo.cc.yaml'),
-                self._brave_rel('rewrite/B/foo.cc.yaml'),
+                self._crux_rel('rewrite/A/foo.cc.yaml'),
+                self._crux_rel('rewrite/B/foo.cc.yaml'),
             ]
         )
 
-        self.assertFalse((self._brave / 'patches' / 'B-foo.cc.patch').exists())
+        self.assertFalse((self._crux / 'patches' / 'B-foo.cc.patch').exists())
 
 
 # ---------------------------------------------------------------------------
@@ -772,8 +772,8 @@ class FormatTest(_Base):
         cmd_mv(
             [
                 '--mkdir',
-                self._brave_rel('foo/bar.h'),
-                self._brave_rel('baz/bar.h'),
+                self._crux_rel('foo/bar.h'),
+                self._crux_rel('baz/bar.h'),
             ]
         )
         self._format_mock.assert_called_once()
@@ -784,8 +784,8 @@ class FormatTest(_Base):
             [
                 '--mkdir',
                 '--no-format',
-                self._brave_rel('foo/bar.h'),
-                self._brave_rel('baz/bar.h'),
+                self._crux_rel('foo/bar.h'),
+                self._crux_rel('baz/bar.h'),
             ]
         )
         self._format_mock.assert_not_called()

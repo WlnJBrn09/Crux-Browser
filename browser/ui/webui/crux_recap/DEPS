@@ -1,0 +1,4 @@
+include_rules = [
+  "+crux/components/crux_perf_predictor/common",
+  "+crux/components/crux_recap/common",
+]

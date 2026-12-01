@@ -1,12 +1,12 @@
 diff --git a/build/config/BUILDCONFIG.gn b/build/config/BUILDCONFIG.gn
-index 7e5ebec4198e7df69fd63fee7ceb56d88d3df360..4a08f8c801bd84063e2c0cb523e05d8f0660b775 100644
+index 7e5ebec4198e7df69fd63fee7ceb56d88d3df360..dee88a33df2d05003de37078dbf6ab2364301508 100644
 --- a/build/config/BUILDCONFIG.gn
 +++ b/build/config/BUILDCONFIG.gn
 @@ -392,6 +392,7 @@ default_compiler_configs = [
    "//build/config/sanitizers:default_sanitizer_flags",
    "//build/config:feature_flags",
  ]
-+default_compiler_configs += [ "//brave/build:compiler" ]
++default_compiler_configs += [ "//crux/build:compiler" ]
  
  if (is_win) {
    default_compiler_configs += [

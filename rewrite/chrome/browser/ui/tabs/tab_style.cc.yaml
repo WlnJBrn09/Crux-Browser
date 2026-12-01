@@ -4,7 +4,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: 'Replacing TabStyle with BraveTabStyle'
+  - description: 'Replacing TabStyle with CruxTabStyle'
     regex:
       pattern: 'static_cast<TabStyle*>(new TabStyle())'
-      replace: 'static_cast<TabStyle*>(new BraveTabStyle())'
+      replace: 'static_cast<TabStyle*>(new CruxTabStyle())'

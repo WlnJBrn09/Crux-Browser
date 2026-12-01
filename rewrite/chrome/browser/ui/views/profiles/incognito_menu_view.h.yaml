@@ -9,7 +9,7 @@ substitutions:
       class_name: IncognitoMenuView
       method_name: OnExitButtonClicked
 
-  - description: 'Friend BraveIncognitoMenuView'
+  - description: 'Friend CruxIncognitoMenuView'
     add_friend:
       class_name: IncognitoMenuView
-      friend_type: class BraveIncognitoMenuView
+      friend_type: class CruxIncognitoMenuView

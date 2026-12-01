@@ -5,7 +5,7 @@
 
 substitutions:
   - description:
-      'Insert Brave page actions, with chip priorities, before
+      'Insert Crux page actions, with chip priorities, before
       kActionVirtualCardEnroll'
     regex:
       pattern: 'kActionVirtualCardEnroll,'
@@ -13,7 +13,7 @@ substitutions:
         kActionShowPartitionedStorage,
                 {
                     .histogram_name = "PartitionedStorage",
-                    .type = PageActionIconType::kBravePartitionedStorage,
+                    .type = PageActionIconType::kCruxPartitionedStorage,
                     .priority = page_actions::PageActionPriorityCategory::
                         kSecurityTrustAndPermissions,
                 },
@@ -22,7 +22,7 @@ substitutions:
                 kActionShowPsstIcon,
                 {
                    .histogram_name = "PsstIcon",
-                   .type = PageActionIconType::kBravePsst,
+                   .type = PageActionIconType::kCruxPsst,
                    .priority = page_actions::PageActionPriorityCategory::
                        kProactiveSuggestion,
                 },
@@ -31,7 +31,7 @@ substitutions:
                 kActionShowSpeedreader,
                 {
                     .histogram_name = "Speedreader",
-                    .type = PageActionIconType::kBraveSpeedreader,
+                    .type = PageActionIconType::kCruxSpeedreader,
                     .priority = page_actions::PageActionPriorityCategory::kQuietUtility,
                 },
             },
@@ -39,7 +39,7 @@ substitutions:
                 kActionShowWaybackMachine,
                 {
                     .histogram_name = "WaybackMachine",
-                    .type = PageActionIconType::kBraveWaybackMachine,
+                    .type = PageActionIconType::kCruxWaybackMachine,
                     .priority = page_actions::PageActionPriorityCategory::
                         kProactiveSuggestion,
                 },
@@ -48,7 +48,7 @@ substitutions:
                 kActionShowPlaylistPageAction,
                 {
                     .histogram_name = "Playlist",
-                    .type = PageActionIconType::kBravePlaylist,
+                    .type = PageActionIconType::kCruxPlaylist,
                     .priority = page_actions::PageActionPriorityCategory::kQuietUtility,
                 },
             },
@@ -56,16 +56,16 @@ substitutions:
                 kActionShowOnionLocation,
                 {
                     .histogram_name = "OnionLocation",
-                    .type = PageActionIconType::kBraveOnionLocation,
+                    .type = PageActionIconType::kCruxOnionLocation,
                     .priority = page_actions::PageActionPriorityCategory::
                         kSecurityTrustAndPermissions,
                 },
             },
             {
-                kActionShowBraveNews,
+                kActionShowCruxNews,
                 {
-                    .histogram_name = "BraveNews",
-                    .type = PageActionIconType::kBraveNews,
+                    .histogram_name = "CruxNews",
+                    .type = PageActionIconType::kCruxNews,
                     .priority = page_actions::PageActionPriorityCategory::kQuietUtility,
                 },
             },

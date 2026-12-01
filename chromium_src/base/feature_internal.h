@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_BASE_FEATURE_INTERNAL_H_
-#define BRAVE_CHROMIUM_SRC_BASE_FEATURE_INTERNAL_H_
+#ifndef CRUX_CHROMIUM_SRC_BASE_FEATURE_INTERNAL_H_
+#define CRUX_CHROMIUM_SRC_BASE_FEATURE_INTERNAL_H_
 
 #include <base/feature_internal.h>  // IWYU pragma: export
 
@@ -20,7 +20,7 @@ inline constexpr auto kCompileOverriddenFeatures =
                                              {
 // CHROMIUM_SRC_NOLINT
 #define X(name) name,
-#include "brave/base/compile_overridden_features.inc"
+#include "crux/base/compile_overridden_features.inc"
 #undef X
                                              });
 
@@ -34,7 +34,7 @@ constexpr bool IsCompileOverriddenFeature(std::string_view feature_name) {
 #define BASE_OVERRIDDEN_FEATURE_INTERNAL_IS_LISTED_CHECK(name) \
   static_assert(                                               \
       ::base::internal::IsCompileOverriddenFeature(name),      \
-      "Feature is not listed in brave/base/compile_overridden_features.inc")
+      "Feature is not listed in crux/base/compile_overridden_features.inc")
 
 // CHROMIUM_SRC_NOLINT
 #define BASE_OVERRIDDEN_FEATURE_INTERNAL_3_ARGS(feature, name, default_state) \
@@ -48,9 +48,9 @@ constexpr bool IsCompileOverriddenFeature(std::string_view feature_name) {
   BASE_FEATURE(feature, default_state)
 
 // Same as BASE_FEATURE, but marks the feature as having a default state that
-// Brave overrides at compile time. Such features are reported as overridden by
+// Crux overrides at compile time. Such features are reported as overridden by
 // FeatureList::IsFeatureOverridden and FeatureList::GetStateIfOverridden, and
-// must be listed in brave/base/compile_overridden_features.inc.
+// must be listed in crux/base/compile_overridden_features.inc.
 // CHROMIUM_SRC_NOLINT
 #define BASE_OVERRIDDEN_FEATURE(...)                        \
   BASE_FEATURE_INTERNAL_GET_FEATURE_MACRO(                  \
@@ -58,4 +58,4 @@ constexpr bool IsCompileOverriddenFeature(std::string_view feature_name) {
       BASE_OVERRIDDEN_FEATURE_INTERNAL_2_ARGS)              \
   (__VA_ARGS__)
 
-#endif  // BRAVE_CHROMIUM_SRC_BASE_FEATURE_INTERNAL_H_
+#endif  // CRUX_CHROMIUM_SRC_BASE_FEATURE_INTERNAL_H_

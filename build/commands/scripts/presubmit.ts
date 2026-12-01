@@ -16,7 +16,7 @@ const program = new Command()
   .option('--base <base branch>', 'set the destination branch for the PR')
   .option(
     '--all [mode]',
-    'run presubmit on all files: brave (default, specific checks) '
+    'run presubmit on all files: crux (default, specific checks) '
       + 'or chromium (all checks)',
   )
   .option(
@@ -37,21 +37,21 @@ function runPresubmit(options: ReturnType<typeof program.opts>) {
     options.base = 'origin/master'
   }
   // Temporary cleanup call, should be removed when everyone will remove
-  // 'gerrit.host' from their brave checkout.
+  // 'gerrit.host' from their crux checkout.
   util.runGit(
-    config.braveCoreDir,
+    config.cruxCoreDir,
     ['config', '--unset-all', 'gerrit.host'],
     true,
   )
-  const cmdOptions = util.mergeWithDefault({ cwd: config.braveCoreDir })
+  const cmdOptions = util.mergeWithDefault({ cwd: config.cruxCoreDir })
 
   // --upload mode is similar to `git cl upload`. Non-upload mode covers less
   // checks.
   const args = ['cl', 'presubmit', options.base, '--force', '--upload']
 
   if (options.all) {
-    if (options.all === 'brave' || options.all === true /* default value */) {
-      cmdOptions.env.PRESUBMIT_ALL_BRAVE = '1'
+    if (options.all === 'crux' || options.all === true /* default value */) {
+      cmdOptions.env.PRESUBMIT_ALL_CRUX = '1'
     } else if (options.all === 'chromium') {
       args.push('--all')
     } else {

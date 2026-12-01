@@ -8,7 +8,7 @@ import '$test-utils/disable_custom_elements'
 import * as React from 'react'
 import { act, render, waitFor } from '@testing-library/react'
 import { clearAllDataForTesting } from '$web-common/api'
-import { ContentType } from 'gen/brave/components/ai_chat/core/common/mojom/common.mojom.m.js'
+import { ContentType } from 'gen/crux/components/ai_chat/core/common/mojom/common.mojom.m.js'
 import * as Mojom from '../../../common/mojom'
 import { MockContext, MockContextProps } from '../../state/mock_context'
 import TabsMenu from './attachments_menu'
@@ -266,7 +266,7 @@ describe('TabsMenu', () => {
             bookmarks: [
               {
                 id: BigInt(1),
-                title: 'Brave Browser',
+                title: 'Crux Browser',
                 url: { url: 'https://brave.com' },
               },
               {
@@ -279,7 +279,7 @@ describe('TabsMenu', () => {
       },
     })
 
-    expect(await findByText('Brave Browser')).toBeInTheDocument()
+    expect(await findByText('Crux Browser')).toBeInTheDocument()
     expect(await findByText('MDN Web Docs')).toBeInTheDocument()
   })
 
@@ -287,7 +287,7 @@ describe('TabsMenu', () => {
     const onFetch = jest.fn()
 
     const { container } = await renderOpenedMenu({
-      conversationOverrides: { inputText: ['@brave'] },
+      conversationOverrides: { inputText: ['@crux'] },
       bookmarksService: {
         getBookmarks: () => {
           onFetch()
@@ -295,7 +295,7 @@ describe('TabsMenu', () => {
             bookmarks: [
               {
                 id: BigInt(1),
-                title: 'Brave Browser',
+                title: 'Crux Browser',
                 url: { url: 'https://brave.com' },
               },
               {
@@ -314,7 +314,7 @@ describe('TabsMenu', () => {
     await waitFor(() => {
       const matches = Array.from(container.querySelectorAll('.matchedText'))
       expect(matches).toHaveLength(1)
-      expect(matches[0]).toHaveTextContent('Brave')
+      expect(matches[0]).toHaveTextContent('Crux')
     })
   })
 
@@ -327,7 +327,7 @@ describe('TabsMenu', () => {
             history: [
               {
                 id: BigInt(1),
-                title: 'Brave Search',
+                title: 'Crux Search',
                 url: { url: 'https://search.brave.com' },
               },
               {
@@ -340,7 +340,7 @@ describe('TabsMenu', () => {
       },
     })
 
-    expect(await findByText('Brave Search')).toBeInTheDocument()
+    expect(await findByText('Crux Search')).toBeInTheDocument()
     expect(await findByText('GitHub')).toBeInTheDocument()
   })
 
@@ -353,7 +353,7 @@ describe('TabsMenu', () => {
           history: [
             {
               id: BigInt(1),
-              title: 'Brave Search',
+              title: 'Crux Search',
               url: { url: 'https://search.brave.com' },
             },
             {
@@ -428,7 +428,7 @@ describe('TabsMenu', () => {
             {
               conversationTurnUuid: undefined,
               contentId: 1,
-              title: 'Brave Search',
+              title: 'Crux Search',
               url: {
                 url: 'https://search.brave.com',
               },
@@ -446,7 +446,7 @@ describe('TabsMenu', () => {
             history: [
               {
                 id: BigInt(1),
-                title: 'Brave Search',
+                title: 'Crux Search',
                 url: { url: 'https://search.brave.com' },
               },
               {
@@ -460,7 +460,7 @@ describe('TabsMenu', () => {
     })
 
     expect(await findByText('GitHub')).toBeInTheDocument()
-    expect(queryByText('Brave Search')).not.toBeInTheDocument()
+    expect(queryByText('Crux Search')).not.toBeInTheDocument()
   })
 
   describe('attachment insertion', () => {

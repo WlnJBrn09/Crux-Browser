@@ -45,7 +45,7 @@ substitutions:
   - description: |
       Pin every menu-row vertical margin to 8px.
 
-      Brave uses a fixed vertical margin regardless of the value upstream
+      Crux uses a fixed vertical margin regardless of the value upstream
       computes, at both set_vertical_margin() call sites.
     count: 2
     regex:

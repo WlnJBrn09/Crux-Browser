@@ -5,7 +5,7 @@
 
 #include "third_party/blink/public/common/features.h"
 
-#define BRAVE_CLIENT_HINTS_IS_CLIENT_HINT_SENT_BY_DEFAULT \
+#define CRUX_CLIENT_HINTS_IS_CLIENT_HINT_SENT_BY_DEFAULT \
   switch (type) {                                         \
     case network::mojom::WebClientHintsType::kUA:         \
     case network::mojom::WebClientHintsType::kUAMobile:   \
@@ -16,4 +16,4 @@
   }
 
 #include <third_party/blink/common/client_hints/client_hints.cc>
-#undef BRAVE_CLIENT_HINTS_IS_CLIENT_HINT_SENT_BY_DEFAULT
+#undef CRUX_CLIENT_HINTS_IS_CLIENT_HINT_SENT_BY_DEFAULT

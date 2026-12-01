@@ -8,7 +8,7 @@ substitutions:
     add_after_line:
       line: 'content::WebContents* web_contents = tab->GetContents();'
       code: |2-
-            if (BraveShouldSkipPinnedTab(browser, web_contents)) {
+            if (CruxShouldSkipPinnedTab(browser, web_contents)) {
               continue;
             }
 
@@ -18,12 +18,12 @@ substitutions:
         (.+)(serialized_tabs.Append\(EncodeTab.*)
       replace: |-
         \1\2
-        \1BraveModifyEncodedPinnedTab(web_contents, serialized_tabs.back());
+        \1CruxModifyEncodedPinnedTab(web_contents, serialized_tabs.back());
 
   - description: 'Add handler to modify decoded pinned tab'
     regex:
       re_pattern: |-
         (.+)(results.push_back\(tab.value.*)
       replace: |-
-        \1BraveModifyDecodedPinnedTab(serialized_tab, tab.value());
+        \1CruxModifyDecodedPinnedTab(serialized_tab, tab.value());
         \1\2

@@ -187,7 +187,7 @@
 <translation id="1128591060186966949">Arama motorunu düzenleyin</translation>
 <translation id="1129348283834595293">Cyberpunk</translation>
 <translation id="1129420403709586868">Telefonunuzdaki fotoğrafları ve medya içeriklerini görün</translation>
-<translation id="3124093716955985063">Brave'a Bu Görsel Hakkında Soru Sorun</translation>
+<translation id="3124093716955985063">Crux'a Bu Görsel Hakkında Soru Sorun</translation>
 <translation id="1129850422003387628">Uygulamaları yönet</translation>
 <translation id="1130116586186908674">Bölünmüş görünüm oluştur</translation>
 <translation id="1130589222747246278"><ph name="WINDOW_TITLE"/> - <ph name="GROUP_NAME"/> grubunun parçası</translation>
@@ -225,7 +225,7 @@
 <translation id="2677077244135067027">Crux Gelişmiş Koruma Programı</translation>
 <translation id="1153802775114315167">Uzantıları kullanmaya başlama</translation>
 <translation id="1155816283571436363">Telefonunuza bağlanılıyor</translation>
-<translation id="3265387852639842086">Brave Arama yan panelini kapatın</translation>
+<translation id="3265387852639842086">Crux Arama yan panelini kapatın</translation>
 <translation id="1158080958325422608">Büyük Harf Yap</translation>
 <translation id="1313576820583665285">Crux'da Gemini</translation>
 <translation id="1159879754517035595">Uzantı ayarlarını yönet</translation>
@@ -243,7 +243,7 @@
 <translation id="1167008614036441342">Yakın zamanda kullanmadığınız için kart kaldırıldı</translation>
 <translation id="1168020859489941584"><ph name="TIME_REMAINING"/> içinde açılacak...</translation>
 <translation id="1168704243733734901"><ph name="STYLE"/> stilini ve <ph name="MOOD"/> ruh halini içeren son <ph name="SUBJECT"/> yapay zeka temasından <ph name="INDEX"/>.</translation>
-<translation id="3650394793235683541">Brave'a önceki sayfa hakkında soru sor</translation>
+<translation id="3650394793235683541">Crux'a önceki sayfa hakkında soru sor</translation>
 <translation id="116896278675803795">Dili, seçilen içerikle eşleşecek şekilde otomatik olarak değiştir</translation>
 <translation id="1169496364218149825">{NUM_SITES,plural, =1{1 sitenin incelemesi tamamlandı}other{{NUM_SITES} sitenin incelemesi tamamlandı}}</translation>
 <translation id="1171515578268894665"><ph name="ORIGIN"/> bir HID cihazına bağlanmak istiyor</translation>
@@ -252,7 +252,7 @@
 <translation id="1173332155861271669">Passpoint sağlayıcısı ile ilgili ayrıntılar</translation>
 <translation id="1173894706177603556">Yeniden adlandır</translation>
 <translation id="1174073918202301297">Kısayol eklendi</translation>
-<translation id="4720923867206970346">Brave size aksini söylemedikçe bağlantınız her zaman güvenlidir</translation>
+<translation id="4720923867206970346">Crux size aksini söylemedikçe bağlantınız her zaman güvenlidir</translation>
 <translation id="5406524350816866271">Crux'a git</translation>
 <translation id="1175131936083782305">Yöneticiniz bu özelliği devre dışı bıraktı.</translation>
 <translation id="1175277108283187866">Adres çubuğundan bir siteyi ziyaret edin veya arama yapın</translation>
@@ -264,7 +264,7 @@
 <translation id="1177548198167638471">Tekrar Sorma</translation>
 <translation id="1177863135347784049">Özel</translation>
 <translation id="1178093605842850860">Bu siteyi okumasına ve değiştirmesine izin veriliyor</translation>
-<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Sekmeler, daha alakalı yanıtlar vermek için paylaşılır.<ph name="END_BOLD"/> Brave, yeni bir sohbet başlattığınızda açık olan sekmenizin içeriğini ve URL'sini kullanır. Bu ayarı dilediğiniz zaman değiştirebilirsiniz.</translation>
+<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Sekmeler, daha alakalı yanıtlar vermek için paylaşılır.<ph name="END_BOLD"/> Crux, yeni bir sohbet başlattığınızda açık olan sekmenizin içeriğini ve URL'sini kullanır. Bu ayarı dilediğiniz zaman değiştirebilirsiniz.</translation>
 <translation id="1178581264944972037">Duraklat</translation>
 <translation id="117916940443676133">Güvenlik anahtarınız PIN ile korunmuyor. Oturum açma verilerini yönetmek için önce PIN oluşturun.</translation>
 <translation id="1179400851034021914">IBAN geçersiz</translation>
@@ -381,8 +381,8 @@
 <translation id="1264781984427545059">{NUM_SITES,plural, =1{Çok sayıda bildirim gönderen 1 site bulundu}other{Çok sayıda bildirim gönderen {NUM_SITES} site bulundu}}</translation>
 <translation id="1264956950255940376">Sol gözünüzü kısın</translation>
 <translation id="1265094893042958831">Bu sayfa için öneriler oluşturuluyor…</translation>
-<translation id="1220306721041152328">Uygulamalarınız ve ayarlarınız, Brave hesabınızla oturum açtığınız tüm ChromeOS Flex cihazlarda senkronize edilir. Tarayıcı senkronizasyon seçenekleri için <ph name="LINK_BEGIN"/>Brave ayarlarına<ph name="LINK_END"/> gidin.</translation>
-<translation id="1267081565119405990">Ekran görüntüsü aldıktan veya ekranınızda arama yaptıktan sonra, "Takvim'e ekle", "Brave Dokümanı oluştur" vb. daha fazla eylem görün.</translation>
+<translation id="1220306721041152328">Uygulamalarınız ve ayarlarınız, Crux hesabınızla oturum açtığınız tüm ChromeOS Flex cihazlarda senkronize edilir. Tarayıcı senkronizasyon seçenekleri için <ph name="LINK_BEGIN"/>Crux ayarlarına<ph name="LINK_END"/> gidin.</translation>
+<translation id="1267081565119405990">Ekran görüntüsü aldıktan veya ekranınızda arama yaptıktan sonra, "Takvim'e ekle", "Crux Dokümanı oluştur" vb. daha fazla eylem görün.</translation>
 <translation id="126710816202626562">Çeviri dili:</translation>
 <translation id="1267649802567297774"><ph name="STYLE"/> stilini ve <ph name="MOOD"/> ruh halini içeren <ph name="SUBJECT"/> resimden <ph name="INDEX"/>. resim oluşturuldu</translation>
 <translation id="126768002343224824">16x</translation>
@@ -507,7 +507,7 @@
 <translation id="1378613616312864539">Bu ayarı, <ph name="NAME"/> adlı uzantı kontrol ediyor</translation>
 <translation id="1378715594598306389">Diğer sekmeleri göster</translation>
 <translation id="1380028686461971526">Ağa otomatik olarak bağlan</translation>
-<translation id="3390076845266164299"><ph name="LANGUAGE"/> konuşmalar, işlenmek üzere Brave'a gönderilir</translation>
+<translation id="3390076845266164299"><ph name="LANGUAGE"/> konuşmalar, işlenmek üzere Crux'a gönderilir</translation>
 <translation id="138181280295369883">Kayıtlı bilgilerinize ve daha fazlasına tüm cihazlarınızdan ulaşmak için oturum açın</translation>
 <translation id="1382174183118245544">Kredi Kartı Numaraları</translation>
 <translation id="1383065744946263511">Araç Çubuğuna Sabitle</translation>
@@ -515,7 +515,7 @@
 <translation id="1383597849754832576">Canlı Altyazı dosyaları indirilemiyor. Daha sonra tekrar deneyin.</translation>
 <translation id="1383861834909034572">Tamamlandığında açılacak</translation>
 <translation id="1383876407941801731">Ara</translation>
-<translation id="6782559435608225642">Diğer dillerdeki web siteleri için Brave Çeviri'yi teklif et</translation>
+<translation id="8524475968826094866">Diğer dillerdeki web siteleri için Crux Çeviri'yi teklif et</translation>
 <translation id="1384959399684842514">İndirme işlemi duraklatıldı</translation>
 <translation id="1386966479075994683">Sekmeleri Genişlet</translation>
 <translation id="1388253969141979417">Mikrofonunuzu kullanmasına izin verilenler</translation>
@@ -676,7 +676,7 @@
 <translation id="151501797353681931">Safari'den Aktarıldı</translation>
 <translation id="2105853210427947841">Kod kullanarak yayınlamak için Crux tarayıcı senkronizasyon ayarlarını etkinleştirin</translation>
 <translation id="1521442365706402292">Sertifikaları yönet</translation>
-<translation id="1521655867290435174">Brave E-Tablolar</translation>
+<translation id="1521655867290435174">Crux E-Tablolar</translation>
 <translation id="1521933835545997395">Android telefona bağlanıldı</translation>
 <translation id="1523279371236772909">Geçen ay görüntülendi</translation>
 <translation id="1523978563989812243">Metin okuma motorları</translation>
@@ -697,7 +697,7 @@
 <translation id="1535753739390684432">Seçilen metni sesli dinleyin. Ekranın alt kısmındaki Seç ve Dinle simgesini seçtikten sonra metni vurgulayın.</translation>
 <translation id="1536754031901697553">Bağlantı kesiliyor...</translation>
 <translation id="1536883206862903762">Bu işlem, uzantıları devre dışı bırakır ve ayarlarınızı güvenli varsayılan ayarlara sıfırlar. Sekmeler, dosyalar ve çerezler korunur. <ph name="LINK_BEGIN"/>Daha fazla bilgi<ph name="LINK_END"/></translation>
-<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Sekmeler, daha alakalı yanıtlar vermek için paylaşılır.<ph name="END_BOLD_1"/> Brave, yeni bir sohbet başlattığınızda açık olan sekmenizin içeriğini ve URL'sini kullanır. Bu ayarı dilediğiniz zaman değiştirebilirsiniz. <ph name="BEGIN_BOLD_2"/>Kuruluş verilerinizin gizliliği ve güvenliği sağlanır.<ph name="END_BOLD_2"/> Üretken yapay zeka modellerini daha iyi hale getirmek için kullanılmaz.</translation>
+<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Sekmeler, daha alakalı yanıtlar vermek için paylaşılır.<ph name="END_BOLD_1"/> Crux, yeni bir sohbet başlattığınızda açık olan sekmenizin içeriğini ve URL'sini kullanır. Bu ayarı dilediğiniz zaman değiştirebilirsiniz. <ph name="BEGIN_BOLD_2"/>Kuruluş verilerinizin gizliliği ve güvenliği sağlanır.<ph name="END_BOLD_2"/> Üretken yapay zeka modellerini daha iyi hale getirmek için kullanılmaz.</translation>
 <translation id="1537254971476575106">Tam ekran büyüteci</translation>
 <translation id="1538808328818992871">En az <ph name="MIN_LENGTH"/> karakter olmalı</translation>
 <translation id="1539248305642687917">Sitelerin klavye girişimi geçersiz kılmasına izin verme</translation>
@@ -866,7 +866,7 @@
 <translation id="165448107578581061">Gemini, göreviniz üzerinde çalışıyor...</translation>
 <translation id="1654580009054503925">İstek göstermesine izin verilmeyen siteler</translation>
 <translation id="1656528038316521561">Arka plan opaklığı</translation>
-<translation id="4711067597921221305">Brave'a otomatik olarak kullanım istatistikleri ve kilitlenme raporları göndererek <ph name="PRODUCT_NAME"/> ürününü iyileştirmemize yardımcı olun.</translation>
+<translation id="4711067597921221305">Crux'a otomatik olarak kullanım istatistikleri ve kilitlenme raporları göndererek <ph name="PRODUCT_NAME"/> ürününü iyileştirmemize yardımcı olun.</translation>
 <translation id="1657937299377480641">Eğitim kaynaklarına erişmek üzere tekrar oturum açmak için ebeveyninizden size izin vermesini isteyin</translation>
 <translation id="1658424621194652532">Bu sayfa mikrofonunuza erişiyor.</translation>
 <translation id="1660405268563702784"><ph name="APP_NAME"/> için güncelleme mevcut</translation>
@@ -993,7 +993,7 @@
 <translation id="1763808908432309942">Yeni bir sekmede açılır</translation>
 <translation id="1764226536771329714">beta</translation>
 <translation id="1766575458646819543">Tam ekrandan çıkıldı</translation>
-<translation id="2780099046045177382">Şifrelerinizi Brave Hesabınızda güvenle kaydederek bir daha hiç yazmak zorunda kalmayın</translation>
+<translation id="2780099046045177382">Şifrelerinizi Crux Hesabınızda güvenle kaydederek bir daha hiç yazmak zorunda kalmayın</translation>
 <translation id="1767043563165955993">Android uygulamalarıyla kullan</translation>
 <translation id="1767508543310534319">Noktalama yansıtma</translation>
 <translation id="1768212860412467516"><ph name="EXPERIMENT_NAME"/> için geri bildirim gönderin.</translation>
@@ -1165,7 +1165,7 @@
 <translation id="1892453608039100484">1. Aşağıdaki <ph name="BUTTON_LABEL"/> düğmesini tıklayın.
 2. Windows ayarlarınızda <ph name="BUTTON_2"/> düğmesini tıklayın.</translation>
 <translation id="1895658205118569222">Kapat</translation>
-<translation id="1896353439080510710">Sohbetler incelenir ve Brave AI'ı daha iyi hale getirmek için kullanılır. Gemini bir yapay zeka modeli olduğu için hata yapabilir. Konumunuzla ilgili bilgiler de dahil olmak üzere <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>etkinliğinizi yönetebilirsiniz<ph name="END_LINK_MANAGE_ACTIVITY"/>. <ph name="BEGIN_LINK_LEARN_MORE"/>Seçenekleriniz hakkında daha fazla bilgi edinin<ph name="END_LINK_LEARN_MORE"/>.</translation>
+<translation id="1896353439080510710">Sohbetler incelenir ve Crux AI'ı daha iyi hale getirmek için kullanılır. Gemini bir yapay zeka modeli olduğu için hata yapabilir. Konumunuzla ilgili bilgiler de dahil olmak üzere <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>etkinliğinizi yönetebilirsiniz<ph name="END_LINK_MANAGE_ACTIVITY"/>. <ph name="BEGIN_LINK_LEARN_MORE"/>Seçenekleriniz hakkında daha fazla bilgi edinin<ph name="END_LINK_LEARN_MORE"/>.</translation>
 <translation id="1897120393475391208">Güçlü şifre kullan</translation>
 <translation id="1897860317037652061">Tarama başarısız oldu</translation>
 <translation id="1898804291554630487">Bu sayfa hakkında soru sorun</translation>
@@ -1206,7 +1206,7 @@
 <translation id="192494336144674234">Birlikte aç</translation>
 <translation id="1925017091976104802">Yapıştırmak için <ph name="MODIFIER_KEY_DESCRIPTION"/> tuşuna basın</translation>
 <translation id="1925021887439448749">Özel web adresini girin</translation>
-<translation id="8049922435917813862">Brave Uygulamalarının eski sürümleri Aralık 2022'den sonra Windows cihazlarda açılmayacaktır. Yeni bir sürümün olup olmadığını kontrol edebilirsiniz.</translation>
+<translation id="8049922435917813862">Crux Uygulamalarının eski sürümleri Aralık 2022'den sonra Windows cihazlarda açılmayacaktır. Yeni bir sürümün olup olmadığını kontrol edebilirsiniz.</translation>
 <translation id="1925907592956229423">İşe yaramadı mı?</translation>
 <translation id="1926339101652878330">Bu ayarlar kurumsal politika tarafından denetleniyor. Lütfen daha fazla bilgi için yöneticinizle bağlantı kurun.</translation>
 <translation id="1926887872692564784">İmleç</translation>
@@ -1255,7 +1255,7 @@
 <translation id="1956167375087861299">Korumalı içerikleri oynatmak için kimlik kullanımına izin verilmeyenler</translation>
 <translation id="1956390763342388273">Bu işlem, "<ph name="FOLDER_PATH"/>" klasöründeki tüm dosyaları yükleyecek. Bunu yalnızca siteye güveniyorsanız yapın.</translation>
 <translation id="1956890443345590119">{NUM_EXTENSIONS,plural, =1{1 uzantı incelendi}other{{NUM_EXTENSIONS} uzantı incelendi}}</translation>
-<translation id="2359369082067086431">Brave'a önceki sekme hakkında soru sor</translation>
+<translation id="2359369082067086431">Crux'a önceki sekme hakkında soru sor</translation>
 <translation id="1959421829481337178">Lütfen operatörünüz tarafından sağlanan etkinleştirme kodunu girin.</translation>
 <translation id="1960211333621141174">Uçurum</translation>
 <translation id="1962356719152496092">Klavye kısayolunu buradan özelleştirebilirsiniz</translation>
@@ -1349,7 +1349,7 @@
 <translation id="2031487800375552010">Beceriler, tekrarlanan görevlerle ilgili istemleri kolayca yeniden kullanmanıza olanak tanır</translation>
 <translation id="2031914984822377766">Tercih ettiğiniz <ph name="LINK_BEGIN"/>web sitesi dillerini<ph name="LINK_END"/> ekleyin. Çeviriler için listede ilk sırada bulunan dil kullanılır.</translation>
 <translation id="2034346955588403444">Başka kablosuz ağ ekle</translation>
-<translation id="2037445849770872822">Bu Brave Hesabı için denetim kuruldu. Diğer ebeveyn denetimlerini kurmak için Devam'ı seçin.
+<translation id="2037445849770872822">Bu Crux Hesabı için denetim kuruldu. Diğer ebeveyn denetimlerini kurmak için Devam'ı seçin.
 
 Aksi takdirde, bu hesaptaki değişikliklerin bu cihazda geçerli olması için şimdi oturumu kapatın.
 
@@ -1381,7 +1381,7 @@ Cihazınızda Family Link uygulamasını yükleyerek bu hesabın ayarlarını y�
 <translation id="2061366302742593739">Gösterilecek bir şey yok</translation>
 <translation id="206308717637808771">Tüm pencereleri kapattığınızda verileri silin. Veriler, görüntülediğiniz siteyle aynı şekilde işlenir</translation>
 <translation id="2066700471214517561">Chromebook'u kullanan kişinin sesinin net duyulmasını sağlayan beamforming mikrofonu.</translation>
-<translation id="2067778293100584091"><ph name="BEGIN_LINK1"/>Veri ve gizlilik tercihlerini<ph name="END_LINK1"/> kontrol etmek veya <ph name="BEGIN_LINK2"/>ödeme yöntemlerini<ph name="END_LINK2"/> ve bağlılık kartları, kimlikler ve teklifler gibi <ph name="BEGIN_LINK3"/>kartları<ph name="END_LINK3"/> yönetmek için Brave Cüzdan'ı ziyaret edin.</translation>
+<translation id="2067778293100584091"><ph name="BEGIN_LINK1"/>Veri ve gizlilik tercihlerini<ph name="END_LINK1"/> kontrol etmek veya <ph name="BEGIN_LINK2"/>ödeme yöntemlerini<ph name="END_LINK2"/> ve bağlılık kartları, kimlikler ve teklifler gibi <ph name="BEGIN_LINK3"/>kartları<ph name="END_LINK3"/> yönetmek için Crux Cüzdan'ı ziyaret edin.</translation>
 <translation id="2068581968816126410">Yer işaretlerini cihazlarınız arasında kullanın</translation>
 <translation id="2069020119963193894">&amp;Boyutunu değiştir</translation>
 <translation id="2071393345806050157">Yerel günlük dosyası yok.</translation>
@@ -1469,7 +1469,7 @@ Cihazınızda Family Link uygulamasını yükleyerek bu hesabın ayarlarını y�
 <translation id="2139919072249842737">Kurulum düğmesi</translation>
 <translation id="2140788884185208305">Pil Sağlığı</translation>
 <translation id="2142328300403846845">Bağlantıyı Farklı Aç</translation>
-<translation id="7156117418108654782">Son açılan Crux sekmelerini görmek için <ph name="LINK1_BEGIN"/>Crux Senkronizasyonu<ph name="LINK1_END"/>'nu açın. <ph name="LINK2_BEGIN"/>Daha Fazla Bilgi<ph name="LINK2_END"/></translation>
+<translation id="9115204715486011718">Son açılan Crux sekmelerini görmek için <ph name="LINK1_BEGIN"/>Crux Senkronizasyonu<ph name="LINK1_END"/>'nu açın. <ph name="LINK2_BEGIN"/>Daha Fazla Bilgi<ph name="LINK2_END"/></translation>
 <translation id="2142826581348795579">Sekme grubunun odağı kaldırıldı</translation>
 <translation id="2143089736086572103">Bazı kişiler görebilir</translation>
 <translation id="2143765403545170146">Tam Ekranda Araç Çubuğunu Her Zaman Göster</translation>
@@ -1483,7 +1483,7 @@ Cihazınızda Family Link uygulamasını yükleyerek bu hesabın ayarlarını y�
 <translation id="2146263598007866206">Zamandan tasarruf etmeniz için siteler ilgili dosyaları otomatik olarak indirebilir</translation>
 <translation id="2147218225094845757">Yan paneli gizle</translation>
 <translation id="2147282432401652483">command</translation>
-<translation id="2147402320887035428">Bu dosya kötü amaçlı yazılım olabilir.<ph name="LINE_BREAK"/>Brave Güvenli Tarama bu dosyanın güvenli olup olmadığını kontrol ediyor. Tarama işlemi genellikle birkaç saniye sürer.</translation>
+<translation id="2147402320887035428">Bu dosya kötü amaçlı yazılım olabilir.<ph name="LINE_BREAK"/>Crux Güvenli Tarama bu dosyanın güvenli olup olmadığını kontrol ediyor. Tarama işlemi genellikle birkaç saniye sürer.</translation>
 <translation id="2147584561902725329">Son Periyodik Görev Çalıştırma:</translation>
 <translation id="2148212683005708350"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="MODIFIER_THREE"/> + <ph name="KEY"/></translation>
 <translation id="2148219725039824548">Paylaşım eklenirken hata oluştu. Belirtilen paylaşım ağda bulunamadı.</translation>
@@ -1758,7 +1758,7 @@ Cihazınızda Family Link uygulamasını yükleyerek bu hesabın ayarlarını y�
 <translation id="2359345697448000899">Araçlar menüsünden Uzantılar'ı tıklayarak uzantılarınızı yönetin.</translation>
 <translation id="2359808026110333948">Devam</translation>
 <translation id="2360047907847684514">Uzantılar ve temalarla tarayıcınızı güçlendirin</translation>
-<translation id="5184079355364489096">Sayfa özetini, ilgili aramaları ve bu sayfa hakkındaki diğer faydalı bilgileri almak için araç çubuğunda Brave Arama yan panel düğmesini seçin</translation>
+<translation id="5184079355364489096">Sayfa özetini, ilgili aramaları ve bu sayfa hakkındaki diğer faydalı bilgileri almak için araç çubuğunda Crux Arama yan panel düğmesini seçin</translation>
 <translation id="236117173274098341">Optimize et</translation>
 <translation id="2361340419970998028">Geri bildirim gönderiliyor...</translation>
 <translation id="236141728043665931">Mikrofon erişimini her zaman engelle</translation>
@@ -1876,7 +1876,7 @@ Cihazınızda Family Link uygulamasını yükleyerek bu hesabın ayarlarını y�
 <translation id="2457246892030921239"><ph name="APP_NAME"/>, <ph name="VOLUME_NAME"/> birimindeki dosyaları kopyalamak istiyor.</translation>
 <translation id="2457842160081795172">Şu anda <ph name="CHANNEL_NAME"/> kanalında</translation>
 <translation id="2458379781610688953"><ph name="EMAIL"/> hesabını güncelle</translation>
-<translation id="5926798067502023280">Sekmeler, daha alakalı yanıtlar vermek için paylaşılır. Brave, yeni bir sohbet başlattığınızda açık olan sekmenizin içeriğini ve URL'sini kullanır. Bu ayarı dilediğiniz zaman değiştirebilirsiniz. Kuruluş verilerinizin gizliliği ve güvenliği sağlanır. Üretken yapay zeka modellerini daha iyi hale getirmek için kullanılmaz.</translation>
+<translation id="5926798067502023280">Sekmeler, daha alakalı yanıtlar vermek için paylaşılır. Crux, yeni bir sohbet başlattığınızda açık olan sekmenizin içeriğini ve URL'sini kullanır. Bu ayarı dilediğiniz zaman değiştirebilirsiniz. Kuruluş verilerinizin gizliliği ve güvenliği sağlanır. Üretken yapay zeka modellerini daha iyi hale getirmek için kullanılmaz.</translation>
 <translation id="2459703812219683497">Etkinleştirme kodu algılandı</translation>
 <translation id="2459706890611560967">Sekmeyi <ph name="DEVICE_NAME"/> adlı cihazda yayınlamaya devam edin</translation>
 <translation id="245979889539926662">Ekran görüntüsü paylaş</translation>
@@ -2182,7 +2182,7 @@ Cihazınızda Family Link uygulamasını yükleyerek bu hesabın ayarlarını y�
 <translation id="2682498795777673382">Ebeveyniniz güncelleme yaptı</translation>
 <translation id="2683638487103917598">Klasör sıralandı</translation>
 <translation id="2685193395980129388">İzin veriliyor: <ph name="PERMISSION_DETAILS"/></translation>
-<translation id="4772325112693163883">Bu şifreyi hatırlamanız gerekmez. <ph name="ACCOUNT"/> için Brave Şifre Yöneticisi'ne kaydedilir.</translation>
+<translation id="4772325112693163883">Bu şifreyi hatırlamanız gerekmez. <ph name="ACCOUNT"/> için Crux Şifre Yöneticisi'ne kaydedilir.</translation>
 <translation id="2690024944919328218">Dil seçeneklerini göster</translation>
 <translation id="2691385045260836588">Model</translation>
 <translation id="2692503699962701720">Öğe türlerini ve biçimlendirilmiş metni seslendirirken ses tonunu değiştirin</translation>
@@ -2335,7 +2335,7 @@ Cihazınızda Family Link uygulamasını yükleyerek bu hesabın ayarlarını y�
 <translation id="2789486458103222910">Tamam</translation>
 <translation id="2790112944253231361">Bu sekme değiştirildi</translation>
 <translation id="2791529110887957050">Linux'u kaldır</translation>
-<translation id="3807389006914195744">Telefonunuzda son kullandığınız Crux sekmelerini görmek için Crux Senkronizasyonu'nu açın</translation>
+<translation id="6247637977456292120">Telefonunuzda son kullandığınız Crux sekmelerini görmek için Crux Senkronizasyonu'nu açın</translation>
 <translation id="2792697226874849938">Kısıtlama resmi</translation>
 <translation id="2794522004398861033">eSIM'i kurmak için kablosuz ağa veya Ethernet'e bağlanın</translation>
 <translation id="2794977172822818797">Geçerli siteleri ekleyin</translation>
@@ -2368,7 +2368,7 @@ Cihazınızda Family Link uygulamasını yükleyerek bu hesabın ayarlarını y�
 <translation id="2811205483104563968">Hesaplar</translation>
 <translation id="2813094189969465044">Ebeveyn denetimleri</translation>
 <translation id="2814489978934728345">Bu sayfayı yüklemeyi durdur</translation>
-<translation id="2576226373705473566">Şifreleri Brave Hesabınıza kaydetmek için senkronizasyonu açın.</translation>
+<translation id="2576226373705473566">Şifreleri Crux Hesabınıza kaydetmek için senkronizasyonu açın.</translation>
 <translation id="281678554528702272">Not: Bu site erişim ayarları, kurumsal politikalar veya güçlü API'ler tarafından geçersiz kılınabilir.</translation>
 <translation id="2817435998497102771">Duvar kağıdı ve stilinizi ayarlayın</translation>
 <translation id="2817861546829549432">"Do Not Track" etkinleştirildiğinde, göz atma trafiğinize bir istek eklenir. Her türlü etki, bir web sitesinin isteğe cevap verip vermemesine ve isteğin nasıl yorumlandığına bağlıdır. Örneğin bazı web siteleri bu isteği size daha önce gezdiğiniz web sitelerine dayalı olmayan reklamları göstererek yanıtlayabilir. Web sitelerinin çoğu, (örneğin güvenliği iyileştirmek, içerik hizmetleri sağlamak, reklamlar, kendi web sayfaları için öneriler ve raporlama istatistikleri oluşturmak gibi amaçlarla) göz atma verilerinizi toplayıp kullanmayı yine de sürdürecektir.</translation>
@@ -2446,7 +2446,7 @@ Cihazınızda Family Link uygulamasını yükleyerek bu hesabın ayarlarını y�
 <translation id="2873956234023215251">Uygulama yüklenemiyor. Bir hata oluştu.</translation>
 <translation id="2874939134665556319">Önceki parça</translation>
 <translation id="8838970305210595370">(Crux hata sayfaları)</translation>
-<translation id="2876369937070532032">Güvenliğiniz risk altında olduğunda ziyaret ettiğiniz bazı sayfaların URL'lerini Brave'a gönderir</translation>
+<translation id="2876369937070532032">Güvenliğiniz risk altında olduğunda ziyaret ettiğiniz bazı sayfaların URL'lerini Crux'a gönderir</translation>
 <translation id="2876484123356705658">Zaman aralığı seçin</translation>
 <translation id="2876556152483133018">Site arama</translation>
 <translation id="2877467134191447552">Web sitelerine ve uygulamalara erişmek için ek hesaplarınızı ekleyebilirsiniz.</translation>
@@ -2472,7 +2472,7 @@ Cihazınızda Family Link uygulamasını yükleyerek bu hesabın ayarlarını y�
 <translation id="2894757982205307093">Grupta yeni sekme</translation>
 <translation id="289695669188700754">Anahtar Kimliği: <ph name="KEY_ID"/></translation>
 <translation id="2897878306272793870"><ph name="TAB_COUNT"/> sekmeyi açmak istediğinizden emin misiniz?</translation>
-<translation id="2900247416110050639">Brave Dokümanlar, E-Tablolar ve Slaytlar için dosyaların Google Drive'da depolanması gerekir. Yerel dosyalar taşınacak ve diğer konumlardaki dosyalar kopyalanacak. Dosyalarınızı, Dosyalar uygulamasındaki Google Drive klasöründe bulabilirsiniz.</translation>
+<translation id="2900247416110050639">Crux Dokümanlar, E-Tablolar ve Slaytlar için dosyaların Google Drive'da depolanması gerekir. Yerel dosyalar taşınacak ve diğer konumlardaki dosyalar kopyalanacak. Dosyalarınızı, Dosyalar uygulamasındaki Google Drive klasöründe bulabilirsiniz.</translation>
 <translation id="290105521672621980">Dosyada desteklenmeyen özellikler kullanılıyor</translation>
 <translation id="2901348420151309559">Son fotoğraflar ve uygulamalar</translation>
 <translation id="2901431118738474110">Bu geçiş anahtarı artık kullanılamıyor. Geçiş anahtarı, <ph name="RPID"/> web sitesinden silinmiş olup yakında buradan da silinecektir. &lt;a href='https://support.google.com/chrome/?p=passkeys'&gt;Geçiş anahtarları hakkında&lt;/a&gt;</translation>
@@ -2535,7 +2535,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="2946119680249604491">Bağlantı ekle</translation>
 <translation id="2946190589196900944">Görüntüleme sınırları</translation>
 <translation id="2946640296642327832">Bluetooth'u etkinleştir</translation>
-<translation id="1130593361639324030">Sekme gruplarını paylaşmak veya bunlara katılmak için Brave'da oturum açabilmeniz gerekir</translation>
+<translation id="1130593361639324030">Sekme gruplarını paylaşmak veya bunlara katılmak için Crux'da oturum açabilmeniz gerekir</translation>
 <translation id="2947605845283690091">Web'de gezinmek hızlı olmalı. <ph name="BEGIN_LINK"/>Kullandığınız uzantıları kontrol etmek<ph name="END_LINK"/> için şimdi bir dakikanızı ayırın.</translation>
 <translation id="2948287943780377675">{FILE_COUNT,plural, =1{Dosyayı buraya bırakın}other{Dosyaları buraya bırakın}}</translation>
 <translation id="2948300991547862301">Şuraya git: <ph name="PAGE_TITLE"/></translation>
@@ -2547,7 +2547,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="2957987442574819977">Gemini'dan beklenmedik sonuçlar</translation>
 <translation id="2958721676848865875">Uzantı paketleme uyarısı</translation>
 <translation id="2959127025785722291">Bir sorun oluştu. Tarama tamamlanamadı. Lütfen tekrar deneyin.</translation>
-<translation id="2959474507964749987">Bu şifrelenmiş dosya, virüs veya kötü amaçlı yazılım olabilir.<ph name="LINE_BREAK"/>Güvenli olup olmadığını kontrol etmek için dosyayı ve şifreyi Brave Güvenli Tarama'ya gönderebilirsiniz. Taramalar genellikle birkaç saniye sürer.<ph name="LINE_BREAK"/>Taramak için dosyanın şifresini ekleyin.</translation>
+<translation id="2959474507964749987">Bu şifrelenmiş dosya, virüs veya kötü amaçlı yazılım olabilir.<ph name="LINE_BREAK"/>Güvenli olup olmadığını kontrol etmek için dosyayı ve şifreyi Crux Güvenli Tarama'ya gönderebilirsiniz. Taramalar genellikle birkaç saniye sürer.<ph name="LINE_BREAK"/>Taramak için dosyanın şifresini ekleyin.</translation>
 <translation id="2960942820860729477">Yenileme hızı</translation>
 <translation id="2960950037335552881">Yer işaretleriniz, şifreleriniz ve diğer öğelerinize hareket halindeyken erişmek için telefonunuzla bu kodu tarayın</translation>
 <translation id="2961040541145689181">Yeni sohbet</translation>
@@ -2577,7 +2577,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="2979893796619951531">Siteyi hariç tut</translation>
 <translation id="2981113813906970160">Büyük fare imleci göster</translation>
 <translation id="2981728693230031897">Bu sayfayı Gemini ile özetleyin</translation>
-<translation id="2796865350547626179">Brave Arama'da AI Modu'na sorun</translation>
+<translation id="3534754793500896704">Crux Arama'da AI Modu'na sorun</translation>
 <translation id="2983373101216420412">Kılıfın pil seviyesi %<ph name="PERCENTAGE"/>.</translation>
 <translation id="2983818520079887040">Ayarlar...</translation>
 <translation id="2984727013951557074">Dosya hâlâ Drive ile senkronize ediliyor.</translation>
@@ -2668,7 +2668,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="3032204772252313646">Otomatik altyazı</translation>
 <translation id="3032272345862007156">Son yapay zeka teması <ph name="INDEX"/></translation>
 <translation id="3033167916029856961">Rahatsız Etmeyin modu etkin</translation>
-<translation id="2503604114553969437">Brave'da Brave Arama</translation>
+<translation id="2503604114553969437">Crux'da Crux Arama</translation>
 <translation id="3036546437875325427">Flash'ı etkinleştir</translation>
 <translation id="3036602651971781493">Siteler, telif hakkıyla korunan içerikleri oynatmak veya kullandığınız tarayıcıyı kontrol etmek için içerik koruma hizmeti kullanabilir</translation>
 <translation id="3036907164806060573">Rüya</translation>
@@ -2676,7 +2676,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="3038612606416062604">Manuel olarak yazıcı ekleyin</translation>
 <translation id="3038628620670416486">Farenizdeki düğmeleri bulun</translation>
 <translation id="303955801043931176">Sekme kapatıldı</translation>
-<translation id="3040435070100611531">Brave Cüzdan kartlarınız</translation>
+<translation id="3040435070100611531">Crux Cüzdan kartlarınız</translation>
 <translation id="304169924727249890"><ph name="OWNER_FIRST_NAME"/> kullanıcısının bulunduğu sekme grubuna katılın</translation>
 <translation id="3042097545107738107">Optimize edilmiş şarj stratejisini değiştirin.</translation>
 <translation id="3043016484125065343">Yer işaretlerinizi görmek için oturum açın</translation>
@@ -2703,7 +2703,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="3060694926634506594">Skills</translation>
 <translation id="3060952009917586498">Cihaz dilini değiştirin. Mevcut dil: <ph name="LANGUAGE"/>.</translation>
 <translation id="3060987956645097882">Telefonunuzla bağlantı kuramadık. Telefonunuzun yakında bulunduğundan, kilidinin ve Bluetooth ile Kablosuz bağlantının da açık olduğundan emin olun.</translation>
-<translation id="501178722143848696">Metin, işlenmek üzere Brave'a gönderilecek.</translation>
+<translation id="501178722143848696">Metin, işlenmek üzere Crux'a gönderilecek.</translation>
 <translation id="306166624240243643">Ad ve URL güncellemelerini inceleyin</translation>
 <translation id="3062037978804523418"><ph name="TASK_TITLE"/>: Yakında yanıt vermezseniz Gemini, pil tasarrufu için bu görev üzerinde çalışmayı durduracak</translation>
 <translation id="3062655045399308513">Tarama Verilerini Sil</translation>
@@ -2742,7 +2742,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="3094080575472025333">Uygulamaları engelleme</translation>
 <translation id="3094521107841754472"><ph name="PREVIOUS_PRICE"/> olan fiyat <ph name="CURRENT_PRICE"/> olarak değişti.</translation>
 <translation id="3095871294753148861">Yer işaretleri, şifreler ve diğer tarayıcı verileri, birincil hesapla senkronize edilir.</translation>
-<translation id="5953727807257924988">Uygulamalarınız ve ayarlarınız, Brave Hesabınızla oturum açtığınız tüm ChromeOS Flex cihazlarda senkronize edilir. Brave Hesabınıza kaydedilen tarayıcı verilerini yönetmek için <ph name="LINK_BEGIN"/>Brave ayarlarına<ph name="LINK_END"/> gidin.</translation>
+<translation id="5953727807257924988">Uygulamalarınız ve ayarlarınız, Crux Hesabınızla oturum açtığınız tüm ChromeOS Flex cihazlarda senkronize edilir. Crux Hesabınıza kaydedilen tarayıcı verilerini yönetmek için <ph name="LINK_BEGIN"/>Crux ayarlarına<ph name="LINK_END"/> gidin.</translation>
 <translation id="3099754485438181407">Ayarlarda yeni stili deneyin. Dilediğiniz zaman klasik görünüme geri dönebilirsiniz.</translation>
 <translation id="3101126716313987672">Loş ışık</translation>
 <translation id="3101709781009526431">Tarih ve saat</translation>
@@ -2832,14 +2832,14 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="3165390001037658081">Bazı operatörler bu özelliği engelleyebilir.</translation>
 <translation id="316542773973815724">Gezinme</translation>
 <translation id="3165734944977250074">Dosya artık mevcut olmadığı için taşınamıyor</translation>
-<translation id="7022835003517353063">Brave Arama'yı doğrudan tarayıcınızın adres çubuğundan ve yeni bir sekme açtığınızda kullanın.</translation>
+<translation id="2348849367147649268">Crux Arama'yı doğrudan tarayıcınızın adres çubuğundan ve yeni bir sekme açtığınızda kullanın.</translation>
 <translation id="3166443275568926403">Performans ve Pil Durumu</translation>
 <translation id="3167446923957429259">Ağzınızı sola doğru hareket ettirin</translation>
 <translation id="3167562202484086668">Tüm <ph name="BRAND"/> verilerini sil</translation>
 <translation id="3175067642577044620">Metin</translation>
 <translation id="3175862692832442091">Orman</translation>
 <translation id="3176347586396987181">Bir fare düğmesini basılı tutmak için "z" tuşunu kullanın</translation>
-<translation id="2317361289446458781">Brave Arama'yı Edge'e taşıyın</translation>
+<translation id="5574719510353856321">Crux Arama'yı Edge'e taşıyın</translation>
 <translation id="3177338796769255211">Yer işaretlerinize ve daha fazlasına tüm cihazlarınızdan ulaşmak için oturum açın</translation>
 <translation id="3177430966804511955">Yalıtılmış web uygulamalarını yönet (Beta)</translation>
 <translation id="31774765611822736">Sola yeni sekme</translation>
@@ -2957,7 +2957,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="3261798996834477302">Alttaki Sitenin Sesini Aç</translation>
 <translation id="3261832505033014216"><ph name="USER_EMAIL"/> için geçiş anahtarı</translation>
 <translation id="3262261769033093854">Sitelerin fare girişimi yakalamasına ve kullanmasına izin verme</translation>
-<translation id="2255934964289231599">Bu hesap, <ph name="DOMAIN"/> tarafından yönetildiği için Brave Hesabınızın oturumu kapatılmaz. Yer işaretleriniz, geçmişiniz, şifreleriniz ve diğer ayarlarınız artık senkronize edilmez. Ancak daha önce senkronize edilmiş verileriniz Brave Hesabınızda saklanmaya devam eder ve <ph name="BEGIN_LINK"/>Brave Hesap Özeti<ph name="END_LINK"/>'nde yönetilebilir.</translation>
+<translation id="2255934964289231599">Bu hesap, <ph name="DOMAIN"/> tarafından yönetildiği için Crux Hesabınızın oturumu kapatılmaz. Yer işaretleriniz, geçmişiniz, şifreleriniz ve diğer ayarlarınız artık senkronize edilmez. Ancak daha önce senkronize edilmiş verileriniz Crux Hesabınızda saklanmaya devam eder ve <ph name="BEGIN_LINK"/>Crux Hesap Özeti<ph name="END_LINK"/>'nde yönetilebilir.</translation>
 <translation id="3262986719682892278">Çok büyük</translation>
 <translation id="3264544094376351444">Sans-serif yazı tipi</translation>
 <translation id="3264582393905923483">Bağlam</translation>
@@ -3067,7 +3067,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="3348973040180736882">Sıkıştırılmış dosya açılıyor</translation>
 <translation id="3349933790966648062">Kullanılan Bellek Miktarı</translation>
 <translation id="3351472127384196879">Kaleminizdeki düğmeleri ekleyin veya bulun</translation>
-<translation id="2198340416484774609">Brave Uygulamalarının eski sürümleri Aralık 2022'den sonra Mac cihazlarda açılmayacaktır. Yeni bir sürümün olup olmadığını kontrol edebilirsiniz.</translation>
+<translation id="2198340416484774609">Crux Uygulamalarının eski sürümleri Aralık 2022'den sonra Mac cihazlarda açılmayacaktır. Yeni bir sürümün olup olmadığını kontrol edebilirsiniz.</translation>
 <translation id="3354972872297836698"><ph name="DEVICE_NAME"/> cihazıyla eşlenemedi; Tekrar denemek için cihaz seçin</translation>
 <translation id="335581015389089642">Konuşma</translation>
 <translation id="3355936511340229503">Bağlantı hatası</translation>
@@ -3170,7 +3170,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="3431715928297727378"><ph name="WINDOW_TITLE"/> - <ph name="MEMORY_VALUE"/> yer açıldı</translation>
 <translation id="3432762828853624962">Ortak Çalışanlar</translation>
 <translation id="3433507769937235446">Ekran başından ayrılınca kilitle</translation>
-<translation id="3044702330949941099">Brave Şifre Yöneticisi'nin daha fazla erişime ihtiyacı var</translation>
+<translation id="3044702330949941099">Crux Şifre Yöneticisi'nin daha fazla erişime ihtiyacı var</translation>
 <translation id="3434107140712555581">%<ph name="BATTERY_PERCENTAGE"/></translation>
 <translation id="3434475275396485144">Bu ayar, telefon yöneticiniz tarafından yönetilir</translation>
 <translation id="3434512374684753970">Ses ve Video</translation>
@@ -3477,7 +3477,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="3652181838577940678">Kaleminizdeki düğmeleri bulun</translation>
 <translation id="3653160965917900914">Ağ dosya paylaşımları</translation>
 <translation id="3653227677390502622">Duyarlı</translation>
-<translation id="3653887973853407813">Bu uzantıyı kullanamazsınız. Anne veya babanız ya da veliniz Brave için "Siteler, uygulamalar ve uzantılar için izinler"i devre dışı bıraktı.</translation>
+<translation id="3653887973853407813">Bu uzantıyı kullanamazsınız. Anne veya babanız ya da veliniz Crux için "Siteler, uygulamalar ve uzantılar için izinler"i devre dışı bıraktı.</translation>
 <translation id="3653999333232393305">Mikrofonuma <ph name="HOST"/> tarafından erişilmesine izin vermeye devam et</translation>
 <translation id="3654045516529121250">Erişilebilirlik ayarlarınızı okuma</translation>
 <translation id="3654682977761834281">Yerleştirilmiş sitelerdeki veriler</translation>
@@ -3591,7 +3591,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="3727473233247516571">Geri/İleri Önbelleğe Alınmış Alt Çerçeve: <ph name="BACK_FORWARD_CACHE_PAGE_URL"/></translation>
 <translation id="3727558469988088200">Geçiş anahtarı kullan</translation>
 <translation id="3727843212509629024">Yanlış PIN. Tekrar deneyin.</translation>
-<translation id="8077319455765501118">Brave Şifre Yöneticisi'ni macOS Anahtar Zinciri ile kullanmak için Brave'u yeniden başlatıp Anahtar Zinciri'ne erişim izni verin. Brave yeniden başlatıldıktan sonra sekmeleriniz tekrar açılır.</translation>
+<translation id="8077319455765501118">Crux Şifre Yöneticisi'ni macOS Anahtar Zinciri ile kullanmak için Crux'u yeniden başlatıp Anahtar Zinciri'ne erişim izni verin. Crux yeniden başlatıldıktan sonra sekmeleriniz tekrar açılır.</translation>
 <translation id="3728188878314831180">Telefonunuzdan bildirimleri yansıtır</translation>
 <translation id="3728572446941976198">İçeriğiniz, yapay zekayı iyileştirmek için inceleme uzmanları tarafından kullanılmaz. Kuruluşunuz istediği zaman bu ayarları değiştirebilir</translation>
 <translation id="3728681439294129328">Ağ adreslerini yapılandır</translation>
@@ -3711,7 +3711,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="380329542618494757">Ad</translation>
 <translation id="3803345858388753269">Video Kalitesi</translation>
 <translation id="3803367742635802571">Ziyaret ettiğiniz siteler tasarlandığı şekilde çalışmayabilir</translation>
-<translation id="380408572480438692">Performans verilerinin toplanmasını etkinleştirmek, Brave'ın zaman içinde sistemi iyileştirmesine yardımcı olur. Siz bir geri bildirim raporu oluşturup (Alt-ÜstKrktr-I) performans verilerini ekleyene kadar hiçbir veri gönderilmez. Veri toplamayı devre dışı bırakmak için istediğiniz zaman bu ekrana dönebilirsiniz.</translation>
+<translation id="380408572480438692">Performans verilerinin toplanmasını etkinleştirmek, Crux'ın zaman içinde sistemi iyileştirmesine yardımcı olur. Siz bir geri bildirim raporu oluşturup (Alt-ÜstKrktr-I) performans verilerini ekleyene kadar hiçbir veri gönderilmez. Veri toplamayı devre dışı bırakmak için istediğiniz zaman bu ekrana dönebilirsiniz.</translation>
 <translation id="3805079316250491151">Yeni düğme adı</translation>
 <translation id="3807249107536149332"><ph name="EXTENSION_NAME"/> adlı uzantıya (uzantı kimliği: "<ph name="EXTENSION_ID"/>") giriş ekranında izin verilmiyor.</translation>
 <translation id="3807747707162121253">&amp;İptal</translation>
@@ -3750,7 +3750,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="3825635794653163640">Uygulama simgesinde, uygulama uyarıları için nokta göster</translation>
 <translation id="3826071569074535339">Hareket sensörlerini kullanmasına izin verilenler</translation>
 <translation id="3826086052025847742">ChromeOS Flex Günlükleri</translation>
-<translation id="3826440694796503677">Yöneticiniz başka Brave Hesaplarının eklenmesini devre dışı bıraktı</translation>
+<translation id="3826440694796503677">Yöneticiniz başka Crux Hesaplarının eklenmesini devre dışı bıraktı</translation>
 <translation id="3827548509471720579">Ekran parlaklığı</translation>
 <translation id="3827774300009121996">&amp;Tam Ekran</translation>
 <translation id="3828029223314399057">Yer işaretlerinde arayın</translation>
@@ -3824,11 +3824,11 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="3877209288227498506">Sekme önizleme bilgi kutucuğunda bellek kullanımını ve resimleri göstermeyi seçin</translation>
 <translation id="3879748587602334249">İndirme yöneticisi</translation>
 <translation id="3880513902716032002">Ziyaret ettiğiniz sayfaların bazıları önceden yüklenir</translation>
-<translation id="6655425225434903659">Bu Sayfada Brave'la Ara</translation>
+<translation id="6655425225434903659">Bu Sayfada Crux'la Ara</translation>
 <translation id="3884152383786131369">Birden fazla dilde sunulan web içeriği bu listedeki desteklenen ilk dili kullanır. Bu tercihler, tarayıcı ayarlarınızla senkronize edilir. <ph name="BEGIN_LINK_LEARN_MORE"/>Daha fazla bilgi<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="3885112598747515383">Güncellemeler yöneticiniz tarafından yönetilmektedir</translation>
 <translation id="3888501106166145415">İlişkili kablosuz ağlar</translation>
-<translation id="3518294595762833244">Wi-Fi Senkronizasyonu'nu kullanmak için Brave Senkronizasyonu'nu açın</translation>
+<translation id="9187973175391273789">Wi-Fi Senkronizasyonu'nu kullanmak için Crux Senkronizasyonu'nu açın</translation>
 <translation id="389313931326656921">"Sonraki"ye anahtar atayın</translation>
 <translation id="3893268973182382220">Bu panel şu anda yüklenemiyor</translation>
 <translation id="3893536212201235195">Erişilebilirlik ayarlarınızı okuma ve değiştirme</translation>
@@ -3863,7 +3863,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="3917644013202553949">Dosyalarınızı senkronize etmek için yeterli depolama alanı yok. Depolama alanında yer açmayı deneyin.</translation>
 <translation id="3919145445993746351">Uzantıları tüm bilgisayarlarınızda almak için senkronizasyonu açın</translation>
 <translation id="3919229493046408863">Cihazlar yakındayken bildirimi kapatın</translation>
-<translation id="3937043680469836680">Brave Uygulamalarının eski sürümleri Aralık 2022'den sonra Mac cihazlarda açılmayacaktır. Yeni sürüme güncellemek veya bu uygulamayı kaldırmak için yöneticinizle iletişime geçin.</translation>
+<translation id="3937043680469836680">Crux Uygulamalarının eski sürümleri Aralık 2022'den sonra Mac cihazlarda açılmayacaktır. Yeni sürüme güncellemek veya bu uygulamayı kaldırmak için yöneticinizle iletişime geçin.</translation>
 <translation id="3919376399641777316">Google Drive depolama alanını kullanır</translation>
 <translation id="3919798653937160644">Bu pencerede görüntülediğiniz sayfalar, tarama geçmişinde görünmez ve açık olan tüm Misafir pencerelerini kapattığınızda bilgisayarda çerez gibi başka izler bırakmaz. Ancak indirdiğiniz dosyalar saklanır.</translation>
 <translation id="3920909973552939961">Ödeme işleyici yüklemesine izin verilmeyenler</translation>
@@ -4036,7 +4036,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="4048295959689903187">Ses Çıkışını Seçin</translation>
 <translation id="4048384495227695211"><ph name="FILE_NAME"/> dosyasını klasörde göster</translation>
 <translation id="404894744863342743">İndirilen dosyayla işiniz bittiğinde bu cihazı kullanan diğer kişilerin şifrelerinizi görmesini önlemek için dosyayı silin.</translation>
-<translation id="6514195189436761077">{COUNT,plural, =1{# kişiye bağlanılamıyor. Yakındakilerle Paylaş özelliğini bu kişilerle kullanabilmek için bu kişilerin Brave Hesaplarıyla ilişkilendirilmiş e-posta adreslerini kişilerinize ekleyin.}other{# kişiye bağlanılamıyor. Yakındakilerle Paylaş özelliğini bu kişilerle kullanabilmek için bu kişilerin Brave Hesaplarıyla ilişkilendirilmiş e-posta adreslerini kişilerinize ekleyin.}}</translation>
+<translation id="6514195189436761077">{COUNT,plural, =1{# kişiye bağlanılamıyor. Yakındakilerle Paylaş özelliğini bu kişilerle kullanabilmek için bu kişilerin Crux Hesaplarıyla ilişkilendirilmiş e-posta adreslerini kişilerinize ekleyin.}other{# kişiye bağlanılamıyor. Yakındakilerle Paylaş özelliğini bu kişilerle kullanabilmek için bu kişilerin Crux Hesaplarıyla ilişkilendirilmiş e-posta adreslerini kişilerinize ekleyin.}}</translation>
 <translation id="4050225813016893843">Kimlik doğrulama yöntemi</translation>
 <translation id="4050379682069019014">"<ph name="MAIN_GESTURE"/>", "<ph name="CONFLICTING_GESTURE"/>" ile çakışıyor olabilir. Mümkünse farklı bir hareket seçin.</translation>
 <translation id="4050534976465737778">Her iki cihazın da kilidinin açık ve birbirine yakın olduğundan, Bluetooth ayarlarının etkin olduğundan emin olun. Kişi listenizde yer almayan bir Chromebook ile paylaşımda bulunuyorsanız Yakındakiler görünürlüğünün açık olduğundan emin olun (durum alanını açtıktan sonra Yakındakiler görünürlüğünü etkinleştirin). <ph name="LINK_BEGIN"/>Daha fazla bilgi<ph name="LINK_END"/></translation>
@@ -4093,7 +4093,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="4095507791297118304">Birincil ekran</translation>
 <translation id="4096421352214844684">Telefonunuzun hotspot'una otomatik olarak bağlanın.</translation>
 <translation id="4096797685681362305">Geçen hafta görüntülendi</translation>
-<translation id="4888839742663123585">Brave’da Ara</translation>
+<translation id="4888839742663123585">Crux’da Ara</translation>
 <translation id="4098667039111970300">Araç çubuğunda ekran kalemi araçları</translation>
 <translation id="4100020874626534113">Esnek aksan atamasına izin verin. Örneğin, "anhs" veya "asnh" ile "ánh" yazabilirsiniz.</translation>
 <translation id="4100733287846229632">Cihazda kullanılabilir alan kritik düzeyde az</translation>
@@ -4334,7 +4334,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="429344752071832554">Grubun odağını kaldır</translation>
 <translation id="4294392694389031609"><ph name="FILE_NAME"/>, indirme geçmişinden silindi ancak cihazınızdan silinmedi</translation>
 <translation id="429530814437327574">Yığın olarak göster</translation>
-<translation id="4295979599050707005"><ph name="USER_EMAIL"/> hesabınızın Brave'da ve Google Play'de web siteleri, uygulamalar ve uzantılarla kullanılabileceğini onaylamak için lütfen tekrar oturum açın. İsterseniz bu hesabı kaldırabilirsiniz. <ph name="LINK_BEGIN"/>Daha fazla bilgi<ph name="LINK_END"/></translation>
+<translation id="4295979599050707005"><ph name="USER_EMAIL"/> hesabınızın Crux'da ve Google Play'de web siteleri, uygulamalar ve uzantılarla kullanılabileceğini onaylamak için lütfen tekrar oturum açın. İsterseniz bu hesabı kaldırabilirsiniz. <ph name="LINK_BEGIN"/>Daha fazla bilgi<ph name="LINK_END"/></translation>
 <translation id="4296632172536745000">Bu site için kullandığınız orijinal şifrenin herkese açık bir veri ihlaline karıştığı belirlendi. <ph name="DATE"/> tarihinde <ph name="BRAND"/> uygulamasından şifrenizi sizin için otomatik olarak değiştirmesini istediniz.</translation>
 <translation id="4297219207642690536">Yeniden başlat ve sıfırla</translation>
 <translation id="4297813521149011456">Ekran döndürme</translation>
@@ -4419,7 +4419,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="4363262124589131906">Drive'ım bölümündeki yeni dosyalar artık bu Chromebook ile otomatik olarak senkronize edilmeyecek</translation>
 <translation id="4364129298304269786">Siteler, telif hakkıyla korunan içerikleri oynatmak için içerik koruma hizmeti kullanabilir</translation>
 <translation id="4364327530094270451">Kavun</translation>
-<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 öğe yalnızca bu cihazda kayıtlı. Diğer cihazlarınızda kullanmak için Brave Hesabınıza kaydedin.}other{{ITEM_COUNT} öğe yalnızca bu cihazda kayıtlı. Diğer cihazlarınızda kullanmak için Brave Hesabınıza kaydedin.}}</translation>
+<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 öğe yalnızca bu cihazda kayıtlı. Diğer cihazlarınızda kullanmak için Crux Hesabınıza kaydedin.}other{{ITEM_COUNT} öğe yalnızca bu cihazda kayıtlı. Diğer cihazlarınızda kullanmak için Crux Hesabınıza kaydedin.}}</translation>
 <translation id="4364567974334641491"><ph name="APP_NAME"/>, bir pencereyi paylaşıyor.</translation>
 <translation id="4364830672918311045">Bildirimleri görüntüleme</translation>
 <translation id="4367971618859387374">Görünen ad</translation>
@@ -4439,7 +4439,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="4378363201814870400">Daha hızlı göz atmak için otomatik doldurma bilgilerinizi (ör. şifreler, ödeme yöntemleri, adresler ve kimlik kartları) yönetin</translation>
 <translation id="4378551569595875038">Bağlanıyor...</translation>
 <translation id="4378589147979399051">Fare imlecini birincil klavyenizle kontrol edin</translation>
-<translation id="30088850081141729">Brave'a "<ph name="SEARCH_TERMS"/>" hakkında soru sorun</translation>
+<translation id="30088850081141729">Crux'a "<ph name="SEARCH_TERMS"/>" hakkında soru sorun</translation>
 <translation id="4379097572583973456">Bir site, diğer sitelerdeki resim, reklam ve metin gibi içerikleri de yerleştirebilir. Bahsi geçen diğer siteler de veri kaydedebilir.</translation>
 <translation id="4379281552162875326">"<ph name="APP_NAME"/>" kaldırılsın mı?</translation>
 <translation id="4379623957571212011">Temayı anında uygulamak için bir resim seçin</translation>
@@ -4499,7 +4499,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="44137799675104237">Metni doğal sesle dinle</translation>
 <translation id="4414051792721275732">Tıklama hareketi yaptığınızda daha fazla kontrol sağlamak için fare hızı azalır. Tıklama işlemini tamamlamak için hareketi tekrarlayın.</translation>
 <translation id="441418754432585599"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="KEY"/></translation>
-<translation id="5749788945734786627">Brave Hesabınızı yönetin</translation>
+<translation id="5749788945734786627">Crux Hesabınızı yönetin</translation>
 <translation id="4415815425191869676">Her zaman etkin kalacak siteler</translation>
 <translation id="4416582610654027550">Geçerli bir URL yazın</translation>
 <translation id="4417555042033340400">{NUM_TABS,plural, =1{Bu Sekmeyi Duraklat}other{Bu Sekmeleri Duraklat}}</translation>
@@ -4649,7 +4649,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="4553526521109675518">Cihaz dilini değiştirmek için Chromebook'unuzu yeniden başlatmanız gerekir. <ph name="BEGIN_LINK_LEARN_MORE"/>Daha fazla bilgi<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="4553807334824079753">Bu uygulamanın yeni bir sürümü gerekiyor</translation>
 <translation id="4555769855065597957">Gölge</translation>
-<translation id="4808253054156608144">Şifreleri Brave Hesabınıza kaydetmek için oturum açın ve senkronizasyonu etkinleştirin.</translation>
+<translation id="4808253054156608144">Şifreleri Crux Hesabınıza kaydetmek için oturum açın ve senkronizasyonu etkinleştirin.</translation>
 <translation id="4556072422434361369"><ph name="SENDER_NAME"/> sizinle <ph name="WEBSITE_NAME"/> için bir şifre paylaştı. Bu şifreyi, oturum açma formunda kullanabilirsiniz.</translation>
 <translation id="4558542033859106586"><ph name="TARGET_APP"/> içinde açılacak</translation>
 <translation id="4558946868955275132">Yalnızca dil seçimini destekleyen uygulamalar burada görünür</translation>
@@ -4701,7 +4701,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="4589197033939192905"><ph name="PASSWORD_DOMAIN"/> ve <ph name="DOMAIN"/> ilişkili görünüyor. Şifrenizi kullanmadan önce <ph name="DOMAIN"/> web sitesine güvendiğinizden emin olun.</translation>
 <translation id="4589713469967853491">Günlükler, İndirilenler dizinine yazıldı.</translation>
 <translation id="459204634473266369"><ph name="PRIMARY_EMAIL"/> hesabına kayıtlı cihaz yok</translation>
-<translation id="1653778465074725875">Brave'a bu görsel hakkında soru sorun</translation>
+<translation id="1653778465074725875">Crux'a bu görsel hakkında soru sorun</translation>
 <translation id="4592891116925567110">Ekran kalemiyle çizim uygulaması</translation>
 <translation id="4593021220803146968"><ph name="URL"/> adresine &amp;git</translation>
 <translation id="4593962599442730215">Tercihlerinizi değiştirin</translation>
@@ -4723,7 +4723,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="4608500690299898628">&amp;Bul...</translation>
 <translation id="4609164937357979319">Hesap seçimi</translation>
 <translation id="4610022258080608778">Seçimi düzenleme kısayolu</translation>
-<translation id="5734301252738777383">Bu sayfada Brave'la ara</translation>
+<translation id="5734301252738777383">Bu sayfada Crux'la ara</translation>
 <translation id="4610493438923139095">Güvenilir değil</translation>
 <translation id="4610637590575890427"><ph name="SITE"/> sitesine mi gitmek istediniz?</translation>
 <translation id="4611619000650855880">Sol fare düğmesi seçiliyken çift tıklamak için "/" tuşunu kullanın</translation>
@@ -4738,7 +4738,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="4619910360235236556">Seçili Metni &amp;Yazdır...</translation>
 <translation id="4620757807254334872">fare</translation>
 <translation id="4620809267248568679">Bu ayar bir uzantı tarafından zorunlu tutuluyor.</translation>
-<translation id="6043913159431614914">Faydalı ek bilgiler için bu sayfada Brave ile arama yapabilirsiniz</translation>
+<translation id="6043913159431614914">Faydalı ek bilgiler için bu sayfada Crux ile arama yapabilirsiniz</translation>
 <translation id="4622051949285931942">Otomatik güncellemeler kapatılsın mı?</translation>
 <translation id="4623167406982293031">Hesabı doğrulama</translation>
 <translation id="4623894491222334521">Kimlik belgeleri</translation>
@@ -4809,7 +4809,7 @@ Sunucunun mesajı: <ph name="SERVER_MSG"/></translation>
 <translation id="4676595058027112862">Telefon Merkezi, Daha Fazla Bilgi</translation>
 <translation id="4676616966096505747">Bazı veriler henüz hesabınıza kaydedilmedi</translation>
 <translation id="4677772697204437347">GPU belleği</translation>
-<translation id="467809019005607715">Brave Slaytlar</translation>
+<translation id="467809019005607715">Crux Slaytlar</translation>
 <translation id="4678848110205818817">Kredi/Banka Kartı</translation>
 <translation id="4679018849559620189">Böylece, kayıtlı geçiş anahtarlarınıza herhangi bir cihazdan erişebilirsiniz</translation>
 <translation id="467907880657121641">iPhone</translation>
@@ -4990,7 +4990,7 @@ Uzaklaştırmak için Ctrl + Alt + Parlaklığı Azalt tuşlarını kullanın.</
 <translation id="4814114628197290459">IBAN'ı silin</translation>
 <translation id="4814378367953456825">Bu parmak izi için bir ad girin</translation>
 <translation id="4816336393325437908">{COUNT,plural, =1{1 yer işareti silindi}other{{COUNT} yer işareti silindi}}</translation>
-<translation id="481689174647911539">Bu dosya virüs veya kötü amaçlı yazılım olabilir.<ph name="LINE_BREAK"/>Güvenli olup olmadığını kontrol etmek için Brave Güvenli Tarama'ya gönderebilirsiniz. Taramalar genellikle birkaç saniye sürer.</translation>
+<translation id="481689174647911539">Bu dosya virüs veya kötü amaçlı yazılım olabilir.<ph name="LINE_BREAK"/>Güvenli olup olmadığını kontrol etmek için Crux Güvenli Tarama'ya gönderebilirsiniz. Taramalar genellikle birkaç saniye sürer.</translation>
 <translation id="4818449958253566215">Başlat menüsüne ekleniyor</translation>
 <translation id="481852950686014162">Gemini ve AI Modu'nda kaldığınız yerden devam edin</translation>
 <translation id="4819323978093861656">{0,plural, =0{Şimdi kapatılıyor.}=1{1 saniye sonra kapatılacak}other{# saniye sonra kapatılacak}}</translation>
@@ -5002,7 +5002,7 @@ Uzaklaştırmak için Ctrl + Alt + Parlaklığı Azalt tuşlarını kullanın.</
 <translation id="4823484602432206655">Kullanıcı ve cihaz ayarlarını okuma ve değiştirme</translation>
 <translation id="4824037980212326045">Linux yedekleme ve geri yükleme</translation>
 <translation id="4824263260587281352"><ph name="KEY_COMBINATION"/> tuş kombinasyonunu değiştir</translation>
-<translation id="8721059978774585764">Brave Hesabı: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
+<translation id="8721059978774585764">Crux Hesabı: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
 <translation id="4824958205181053313">Senkronizasyon iptal edilsin mi?</translation>
 <translation id="5987361654425302510">Yeni bir sekmede Crux Root Store hakkında daha fazla bilgi edinin.</translation>
 <translation id="4825532258163983651">Geçiş anahtarı silinemiyor</translation>
@@ -5011,7 +5011,7 @@ Uzaklaştırmak için Ctrl + Alt + Parlaklığı Azalt tuşlarını kullanın.</
       içerir ve sürekli olarak incelenir.</translation>
 <translation id="4827283332383516812">Kartı sil</translation>
 <translation id="4827675678516992122">Bağlanılamadı</translation>
-<translation id="4536267179863600153">Brave tarayıcı için gelişmiş yazım denetimi (metin, yazım önerileri için Brave'a gönderilir)</translation>
+<translation id="4536267179863600153">Crux tarayıcı için gelişmiş yazım denetimi (metin, yazım önerileri için Crux'a gönderilir)</translation>
 <translation id="4827904420700932487">Bu resim için QR Kodu oluştur</translation>
 <translation id="4827970183019354123">URL Denetleyicisi</translation>
 <translation id="4828567746430452681">"<ph name="EXTENSION_NAME"/>" artık desteklenmiyor</translation>
@@ -5022,7 +5022,7 @@ Uzaklaştırmak için Ctrl + Alt + Parlaklığı Azalt tuşlarını kullanın.</
 <translation id="4835598628985424375">Dudaklarınızı büzün</translation>
 <translation id="4835677468087803981">PIN'i gizle</translation>
 <translation id="4836504898754963407">Parmak izi yönetimi</translation>
-<translation id="7528143959514158804">Brave Arama’ya geri dönmek ister misiniz?</translation>
+<translation id="5874707827918919153">Crux Arama’ya geri dönmek ister misiniz?</translation>
 <translation id="4838170306476614339">Telefonunuzdaki fotoğrafları, medya içeriklerini ve bildirimleri görün.</translation>
 <translation id="4838327282952368871">Hayalperest</translation>
 <translation id="4838836835474292213">Pano okuma erişimine izin verildi</translation>
@@ -5058,7 +5058,7 @@ Uzaklaştırmak için Ctrl + Alt + Parlaklığı Azalt tuşlarını kullanın.</
 <translation id="4854603338816296098">Adres kaldırıldı</translation>
 <translation id="485480310608090163">Diğer ayarlar ve izinler</translation>
 <translation id="4857304314344645169">Herhangi bir sorunun adım adım çözümünü inceleyin</translation>
-<translation id="1913048435257025864">Brave'a önceki sayfa hakkında soru sor: <ph name="PAGE_TITLE"/></translation>
+<translation id="1913048435257025864">Crux'a önceki sayfa hakkında soru sor: <ph name="PAGE_TITLE"/></translation>
 <translation id="485806788160414322">Medyayı oynatın veya duraklatın</translation>
 <translation id="4858913220355269194">Futbolcu</translation>
 <translation id="4860012864737017059">Son Kullanılanlar sekmesi</translation>
@@ -5230,7 +5230,7 @@ Uzaklaştırmak için Ctrl + Alt + Parlaklığı Azalt tuşlarını kullanın.</
 <translation id="4980805016576257426">Bu uzantı kötü amaçlı yazılım içeriyor.</translation>
 <translation id="1155815349907965796">Şifreniz paylaşılamadı. İnternet bağlantınızı kontrol edin ve Crux'da oturum açtığınızdan emin olun. Daha sonra tekrar deneyin.</translation>
 <translation id="498624032394115435">Bağlantıya sahip olan herkes tüm sekmeleri düzenleyebilir.</translation>
-<translation id="6814280300414171363">Neyin senkronize edileceğini istediğiniz zaman ayarlardan seçebilirsiniz. Brave, geçmişinize dayalı olarak Arama'yı ve diğer hizmetleri kişiselleştirebilir.</translation>
+<translation id="6814280300414171363">Neyin senkronize edileceğini istediğiniz zaman ayarlardan seçebilirsiniz. Crux, geçmişinize dayalı olarak Arama'yı ve diğer hizmetleri kişiselleştirebilir.</translation>
 <translation id="4986728572522335985">Bu işlem, PIN'i de dahil olmak üzere güvenlik anahtarındaki tüm verileri silecek.</translation>
 <translation id="4988526792673242964">Sayfalar</translation>
 <translation id="4989479404508898003">Tarama geçmişinizde yalnızca sayfa başlığı ve URL'sine değil, genel sayfa içeriğine göre de arama yapabilir ve daha iyi sonuçlar elde edebilirsiniz.</translation>
@@ -5249,7 +5249,7 @@ Uzaklaştırmak için Ctrl + Alt + Parlaklığı Azalt tuşlarını kullanın.</
 <translation id="4997086284911172121">İnternet bağlantısı yok.</translation>
 <translation id="4998430619171209993">Açık</translation>
 <translation id="4999804342505941663">Rahatsız Etmeyin özelliğini aç</translation>
-<translation id="2033688757301422080">Brave Arama AI Modu</translation>
+<translation id="2033688757301422080">Crux Arama AI Modu</translation>
 <translation id="5001526427543320409">Üçüncü taraf çerezleri</translation>
 <translation id="5003070249435823986">Kaydırma moduna girmek için hareketi kullandıktan sonra başınızı, ekranı kaydırmak istediğiniz yöne doğru hareket ettirin. Kaydırma modundan çıkmak için hareketi tekrar yapın.</translation>
 <translation id="5003993274120026347">Sonraki cümle</translation>
@@ -5280,7 +5280,7 @@ Uzaklaştırmak için Ctrl + Alt + Parlaklığı Azalt tuşlarını kullanın.</
 <translation id="5022206631034207923">Kilit ekranı, denetimler</translation>
 <translation id="5024511550058813796">Geçmiş bilgilerinizi senkronize edilmiş tüm cihazlarınızda bulabilirsiniz. Bu şekilde, son bıraktığınız yerden devam edebilirsiniz</translation>
 <translation id="5024992827689317672">Veriler silindi</translation>
-<translation id="5026492829171796515">Brave hesabı eklemek için oturum açın</translation>
+<translation id="5026492829171796515">Crux hesabı eklemek için oturum açın</translation>
 <translation id="5026806129670917316">Kablosuz bağlantıyı aç</translation>
 <translation id="5026874946691314267">Bu mesajı tekrar gösterme</translation>
 <translation id="5027550639139316293">E-posta Sertifikası</translation>
@@ -5288,7 +5288,7 @@ Uzaklaştırmak için Ctrl + Alt + Parlaklığı Azalt tuşlarını kullanın.</
 <translation id="5031769842769721381">{SELECTED_ITEMS,plural, =0{Adresler}=1{Adresler ({SELECTED_ITEMS})}other{Adresler ({SELECTED_ITEMS})}}</translation>
 <translation id="5032430150487044192">QR Kodu oluşturulamıyor</translation>
 <translation id="5033137252639132982">Hareket sensörlerini kullanmasına izin verilmeyenler</translation>
-<translation id="4823808348311910890"><ph name="ACTOR_NAME"/>, sizin yerinize oturum açmak için Brave Şifre Yöneticisi'ni kullanabilir. <ph name="BEGIN_LINK"/><ph name="ACTOR_NAME"/> tarafından verilerinizin nasıl işlendiğini öğrenin<ph name="END_LINK"/></translation>
+<translation id="4823808348311910890"><ph name="ACTOR_NAME"/>, sizin yerinize oturum açmak için Crux Şifre Yöneticisi'ni kullanabilir. <ph name="BEGIN_LINK"/><ph name="ACTOR_NAME"/> tarafından verilerinizin nasıl işlendiğini öğrenin<ph name="END_LINK"/></translation>
 <translation id="5035846135112863536"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/> ile ilgili daha fazla bilgi edinmek için aşağıda "Diğer ayrıntılar"ı seçin.</translation>
 <translation id="5037676449506322593">Tümünü Seç</translation>
 <translation id="5038621320029329200">Güvenilen Sertifikalar</translation>
@@ -5403,7 +5403,7 @@ Uzaklaştırmak için Ctrl + Alt + Parlaklığı Azalt tuşlarını kullanın.</
 <translation id="5119173345047096771">Mozilla Firefox</translation>
 <translation id="5120886753782992638"><ph name="APPROVED_URL"/> adresini ziyaret etmek için burayı tıklayın</translation>
 <translation id="5121130586824819730">Sabit diskiniz dolu. Lütfen başka bir yere kaydedin veya sabit diskinizde yer açın.</translation>
-<translation id="2995025030822668865">Yan panelde Brave Arama</translation>
+<translation id="2995025030822668865">Yan panelde Crux Arama</translation>
 <translation id="5123433949759960244">Basketbol</translation>
 <translation id="5125714798187802869">Etkinleştir</translation>
 <translation id="5125751979347152379">Geçersiz URL.</translation>
@@ -5418,11 +5418,11 @@ Uzaklaştırmak için Ctrl + Alt + Parlaklığı Azalt tuşlarını kullanın.</
 <translation id="5130080518784460891">Eten</translation>
 <translation id="5130675701626084557">Profil indirilemedi. Lütfen daha sonra tekrar deneyin veya yardım için operatörle iletişim kurun.</translation>
 <translation id="5131591206283983824">Dokunmatik alana dokunarak sürükleme</translation>
-<translation id="112893101983775894">Google Drive içeriğinize yalnızca bu dosya arama özelliğini sunmak için erişilir. Brave Arama'yı iyileştirmek için kullanılmaz. Brave, açıkça dosya yüklemediğiniz sürece Google Drive içeriğinize erişmez.</translation>
+<translation id="112893101983775894">Google Drive içeriğinize yalnızca bu dosya arama özelliğini sunmak için erişilir. Crux Arama'yı iyileştirmek için kullanılmaz. Crux, açıkça dosya yüklemediğiniz sürece Google Drive içeriğinize erişmez.</translation>
 <translation id="5133035646508467110">Bu cihazı başkalarıyla paylaşıyorsanız kayıtlı bir şifre kullandığınızda kimliğinizi doğrulamak için parmak izinizi kullanabilirsiniz</translation>
 <translation id="5135533361271311778">Yer işareti öğesi oluşturulamadı.</translation>
 <translation id="513555878193063507">Yeni APN ekle</translation>
-<translation id="3013375958255760305">Bu resmi Brave'da ara</translation>
+<translation id="3013375958255760305">Bu resmi Crux'da ara</translation>
 <translation id="5136343472380336530">Her iki cihazın da kilidinin açık ve birbirine yakın olduğundan, Bluetooth ayarlarının etkin olduğundan emin olun. <ph name="LINK_BEGIN"/>Daha fazla bilgi<ph name="LINK_END"/></translation>
 <translation id="5136529877787728692">F7</translation>
 <translation id="5138227688689900538">Daha az</translation>
@@ -5636,7 +5636,7 @@ Uzaklaştırmak için Ctrl + Alt + Parlaklığı Azalt tuşlarını kullanın.</
 <translation id="5298315677001348398">Devam etmek ve bu yazılımın cihazınızda değişiklik yapmasına izin vermek istiyor musunuz?</translation>
 <translation id="5299109548848736476">Do Not Track</translation>
 <translation id="5299558715747014286">Sekme gruplarınızı görüntüleyip yönetin</translation>
-<translation id="5300667117276823109">Gemini ile sohbetleriniz ya da <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Brave Workspace verileriniz<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> incelenmez veya üretken yapay zeka modellerini daha iyi hale getirmek için kullanılmaz. Gemini bir yapay zeka modeli olduğu için hata yapabilir.</translation>
+<translation id="5300667117276823109">Gemini ile sohbetleriniz ya da <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Crux Workspace verileriniz<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> incelenmez veya üretken yapay zeka modellerini daha iyi hale getirmek için kullanılmaz. Gemini bir yapay zeka modeli olduğu için hata yapabilir.</translation>
 <translation id="5301398529256275325">"Bu sayfayı özetle" gibi bir istekte bulunun veya kendi sorunuzu sorun.</translation>
 <translation id="5301954838959518834">Tamam, anladım</translation>
 <translation id="5302032366299160685">Tekrar denemeden önce dosyanın açılmasını bekleyin</translation>
@@ -5894,7 +5894,7 @@ Bu işleme birden fazla anahtar atayabilirsiniz.</translation>
 <translation id="5501809658163361512">{COUNT,plural, =1{<ph name="ATTACHMENTS"/>, <ph name="DEVICE_NAME"/> adlı cihazdan alınamadı}other{<ph name="ATTACHMENTS"/>, <ph name="DEVICE_NAME"/> adlı cihazdan alınamadı}}</translation>
 <translation id="5501979953419946416">Yeni bir şey yazın</translation>
 <translation id="5502500733115278303">Firefox'tan Aktarıldı</translation>
-<translation id="8276179085852351028">Bu resmi Brave'da ara</translation>
+<translation id="8276179085852351028">Bu resmi Crux'da ara</translation>
 <translation id="5503910407200952415">{NUM_PROFILES,plural, =1{&amp;Bu profili kapat}other{&amp;Bu profili kapat (# pencere)}}</translation>
 <translation id="5503982651688210506"><ph name="HOST"/> sitesine hem kameramı kullanması, hareket ettirmesi hem de mikrofonumu kullanması için izni vermeye devam et</translation>
 <translation id="5505307013568720083">Mürekkep bitti</translation>
@@ -6069,7 +6069,7 @@ Hassas bilgileri vermediğinizden emin olun.</translation>
 <translation id="5645369002069651355">E-posta adresi doğrulanıyor</translation>
 <translation id="5646376287012673985">Konum</translation>
 <translation id="5646558797914161501">İş adamı</translation>
-<translation id="3783963471691739258">Brave'da "<ph name="SEARCH_TERMS"/>" için arama yap</translation>
+<translation id="3783963471691739258">Crux'da "<ph name="SEARCH_TERMS"/>" için arama yap</translation>
 <translation id="5647989922796038257">Tüm ses çıkışlarını da paylaş</translation>
 <translation id="5648021990716966815">Mikrofon jakı</translation>
 <translation id="5648166631817621825">Son 7 gün</translation>
@@ -6079,7 +6079,7 @@ Hassas bilgileri vermediğinizden emin olun.</translation>
 <translation id="565461030474814383">Hesaba kaydedilsin mi?</translation>
 <translation id="5654751240928365405">Bu uzantı artık desteklenmediği için kapatıldı</translation>
 <translation id="5655823808357523308">Renklerin ekranınızda nasıl görüneceğini düzenleyin</translation>
-<translation id="4196805003686694274">Brave'a Geri Bildirim gönder</translation>
+<translation id="4196805003686694274">Crux'a Geri Bildirim gönder</translation>
 <translation id="5656944594833183876">Görevlerinizle ilgili yardım alın</translation>
 <translation id="5659593005791499971">E-posta</translation>
 <translation id="5663459693447872156">Yarım genişliğe otomatik olarak geç</translation>
@@ -6148,7 +6148,7 @@ Hassas bilgileri vermediğinizden emin olun.</translation>
 <translation id="5724723163580775373">Büyük odak</translation>
 <translation id="5725112283692663422">Yapay zeka ile tema üretme hakkında geri bildirim gönderin</translation>
 <translation id="5727728807527375859">Uzantılar, uygulamalar ve temalar bilgisayarınıza zarar verebilir. Devam etmek istediğinizden emin misiniz?</translation>
-<translation id="5538728979139612034">Sekmeler, daha alakalı yanıtlar vermek için paylaşılır. Brave, yeni bir sohbet başlattığınızda açık olan sekmenizin içeriğini ve URL'sini kullanır. Bu ayarı dilediğiniz zaman değiştirebilirsiniz.</translation>
+<translation id="5538728979139612034">Sekmeler, daha alakalı yanıtlar vermek için paylaşılır. Crux, yeni bir sohbet başlattığınızda açık olan sekmenizin içeriğini ve URL'sini kullanır. Bu ayarı dilediğiniz zaman değiştirebilirsiniz.</translation>
 <translation id="2107224060567800228">Bağlı Crux hizmetleri</translation>
 <translation id="5729712731028706266">&amp;Görüntüle</translation>
 <translation id="5731247495086897348">Ya&amp;pıştır ve Git</translation>
@@ -6184,7 +6184,7 @@ Hassas bilgileri vermediğinizden emin olun.</translation>
 <translation id="5758631781033351321">Okuma listenizi burada bulabilirsiniz</translation>
 <translation id="5759397201362801675">Bir ruh hali seçin</translation>
 <translation id="5759728514498647443"><ph name="APP_NAME"/> aracılığıyla yazdırılmaları için gönderdiğiniz dokümanlar <ph name="APP_NAME"/> tarafından okunabilir.</translation>
-<translation id="479627652412010603">Ayrıca tarama verilerini (<ph name="URL"/>) sil. Bu işlem Brave.com oturumunuzu kapatabilir. <ph name="LEARN_MORE"/></translation>
+<translation id="1078284875970359597">Ayrıca tarama verilerini (<ph name="URL"/>) sil. Bu işlem Crux.com oturumunuzu kapatabilir. <ph name="LEARN_MORE"/></translation>
 <translation id="576283132499202180">Anne veya babanızın seçimleriyle internette daha güvende olmak için kendi profilinizde <ph name="USER_EMAIL"/> olarak oturum açın</translation>
 <translation id="5763175484528521679">Güncelleme Hatası</translation>
 <translation id="5763751966069581670">USB cihazı bulunamadı</translation>
@@ -6204,7 +6204,7 @@ Hassas bilgileri vermediğinizden emin olun.</translation>
 <translation id="5776450228446082914">Her iki tarayıcıda da açılabilen web sitelerinin listesi.</translation>
 <translation id="5776571780337000608">Bu uygulamayı kullanarak, desteklenen dosyaları dosya tarayıcınızdan veya diğer uygulamalardan açıp düzenleyebilirsiniz. Bu uygulamada varsayılan olarak hangi dosyaların açılacağını kontrol etmek için <ph name="BEGIN_LINK"/>cihazınızda varsayılan uygulamaları nasıl ayarlayacağınızı öğrenin<ph name="END_LINK"/>.</translation>
 <translation id="4846204067081059585">Crux'u aç</translation>
-<translation id="5778491106820461378">Oturum açılmış Brave Hesaplarınızı <ph name="LINK_BEGIN"/>Ayarlar<ph name="LINK_END"/>'dan yönetebilirsiniz. Web sitelerine ve uygulamalara verdiğiniz izinler, tüm hesaplar için geçerli olabilir. Sitelerin veya uygulamaların hesap bilgilerinize erişmesini istemiyorsanız <ph name="DEVICE_TYPE"/> cihazınızda misafir olarak oturum açabilirsiniz.</translation>
+<translation id="5778491106820461378">Oturum açılmış Crux Hesaplarınızı <ph name="LINK_BEGIN"/>Ayarlar<ph name="LINK_END"/>'dan yönetebilirsiniz. Web sitelerine ve uygulamalara verdiğiniz izinler, tüm hesaplar için geçerli olabilir. Sitelerin veya uygulamaların hesap bilgilerinize erişmesini istemiyorsanız <ph name="DEVICE_TYPE"/> cihazınızda misafir olarak oturum açabilirsiniz.</translation>
 <translation id="5780011244986845107">Seçtiğiniz klasör hassas dosyalar içeriyor. "<ph name="APP_NAME"/>" uygulamasına bu klasör için kalıcı okuma erişimi vermek istediğinizden emin misiniz?</translation>
 <translation id="5780973441651030252">Süreç önceliği</translation>
 <translation id="5781120434102258025">Okul hesabı verilerinizi kişisel hesabınıza taşıyın</translation>
@@ -6215,7 +6215,7 @@ Hassas bilgileri vermediğinizden emin olun.</translation>
 <translation id="5784291589716625675">Uygulama dilini değiştir</translation>
 <translation id="8024630983852630925">Crux Dosya Yardımcı Programları</translation>
 <translation id="5787420647064736989">Cihaz adı</translation>
-<translation id="5787582109651427233"><ph name="BEGIN_LINK_LOYALTY_CARDS"/>Bağlılık kartları<ph name="END_LINK_LOYALTY_CARDS"/> veya Google Pay <ph name="BEGIN_LINK_PAYMENT_METHODS"/>ödeme yöntemleri<ph name="END_LINK_PAYMENT_METHODS"/> eklemek ya da bunları yönetmek için Brave Cüzdan'ı ziyaret edin</translation>
+<translation id="5787582109651427233"><ph name="BEGIN_LINK_LOYALTY_CARDS"/>Bağlılık kartları<ph name="END_LINK_LOYALTY_CARDS"/> veya Google Pay <ph name="BEGIN_LINK_PAYMENT_METHODS"/>ödeme yöntemleri<ph name="END_LINK_PAYMENT_METHODS"/> eklemek ya da bunları yönetmek için Crux Cüzdan'ı ziyaret edin</translation>
 <translation id="5789581866075720267">Şifreleri bu cihazdaki <ph name="BRAND"/> hizmetine aktarmak için bir CSV dosyası seçin</translation>
 <translation id="5790085346892983794">Başarılı</translation>
 <translation id="5790651917470750848">Bağlantı noktası yönlendirme zaten var</translation>
@@ -6272,9 +6272,9 @@ Hassas bilgileri vermediğinizden emin olun.</translation>
 <translation id="5828545842856466741">Profil ekle...</translation>
 <translation id="5828633471261496623">Yazdırılıyor...</translation>
 <translation id="5829214552954466783"><ph name="USER_EMAIL"/> kullanıcı adı için <ph name="CREDENTIAL_TYPE"/> bilgisini paylaş</translation>
-<translation id="5829544019044013776">Brave Cüzdan'daki ödeme yöntemleriniz</translation>
+<translation id="5829544019044013776">Crux Cüzdan'daki ödeme yöntemleriniz</translation>
 <translation id="5830512293931520102">Şifreniz şifrelenir ve başkaları tarafından görülmez</translation>
-<translation id="5831217499016131155">Brave Cüzdan</translation>
+<translation id="5831217499016131155">Crux Cüzdan</translation>
 <translation id="583179300286794292"><ph name="SPAN_START"/><ph name="DRIVE_ACCOUNT_EMAIL"/><ph name="SPAN_END"/> olarak oturum açıldı</translation>
 <translation id="5831950941058843834"><ph name="SITE_NAME"/> sitesi, buna bağlı tüm siteler ve yüklü uygulamasındaki site verileri ile izinler silinsin mi?</translation>
 <translation id="583281660410589416">Bilinmiyor</translation>
@@ -6381,7 +6381,7 @@ Hassas bilgileri vermediğinizden emin olun.</translation>
 <translation id="5906974869830879618">Lütfen bir PIN girin</translation>
 <translation id="5908474332780919512">Oturum Açtığımda Uygulamayı Başlat</translation>
 <translation id="5910363049092958439">Resmi Farklı Ka&amp;ydet...</translation>
-<translation id="2862917592194634846">Brave Çeviri</translation>
+<translation id="3401744624913381325">Crux Çeviri</translation>
 <translation id="5911497236110691522">Sonraki giriş yöntemine geçmek için <ph name="KEY_CODES"/> tuşuna basın.</translation>
 <translation id="5911545422157959623">Yer işaretleri, misafir modunda kullanılamaz</translation>
 <translation id="5914016309240354769">Doğa</translation>
@@ -6419,7 +6419,7 @@ Hassas bilgileri vermediğinizden emin olun.</translation>
 <translation id="594048410531370124">Tuş tanınamadı. <ph name="RESPONSE"/> için herhangi bir tuşa basın.</translation>
 <translation id="5940614040566393493">Tavsiye alın</translation>
 <translation id="5941711191222866238">Küçült</translation>
-<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 şifre yalnızca bu cihazda kayıtlı. Diğer cihazlarınızda kullanmak için Brave Hesabınıza kaydedin.}other{{PASSWORD_COUNT} şifre yalnızca bu cihazda kayıtlı. Diğer cihazlarınızda kullanmak için Brave Hesabınıza kaydedin.}}</translation>
+<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 şifre yalnızca bu cihazda kayıtlı. Diğer cihazlarınızda kullanmak için Crux Hesabınıza kaydedin.}other{{PASSWORD_COUNT} şifre yalnızca bu cihazda kayıtlı. Diğer cihazlarınızda kullanmak için Crux Hesabınıza kaydedin.}}</translation>
 <translation id="594221546068848596">Sayfada <ph name="VISUAL_SEARCH_PROVIDER"/> ile arama yap</translation>
 <translation id="5942779427914696408">Cihaz görünürlüğü</translation>
 <translation id="5943127421590245687">Doğrulama işleminiz başarıyla tamamlandı. Kilidini açıp yerel verilerinizi geri yüklemek için lütfen eski <ph name="DEVICE_TYPE"/> cihazınızın şifresini girin.</translation>
@@ -6490,7 +6490,7 @@ Hassas bilgileri vermediğinizden emin olun.</translation>
 <translation id="5987624353990540124">{COUNT,plural, =1{Yeniden başlatırsanız yalıtılmış pencereniz açılmaz}other{Yeniden başlatırsanız {COUNT} yalıtılmış pencereniz tekrar açılmaz}}</translation>
 <translation id="598810097218913399">Atamayı kaldır</translation>
 <translation id="5988563937187882754">Sağa bakın</translation>
-<translation id="1269111638239876694">Göz attığınız sitelerin sayfa içerikleri şifrelenerek cihazınıza kaydedilir. Bu durum Brave'un performansını etkileyebilir</translation>
+<translation id="1269111638239876694">Göz attığınız sitelerin sayfa içerikleri şifrelenerek cihazınıza kaydedilir. Bu durum Crux'un performansını etkileyebilir</translation>
 <translation id="5990266201903445068">Yalnızca kablosuz</translation>
 <translation id="5990386583461751448">Çevrildi</translation>
 <translation id="5991039386730545918">Seçtiğiniz sayfa rengi teması yalnızca sistem yüksek kontrastı açıkken kullanılır</translation>
@@ -6515,7 +6515,7 @@ Hassas bilgileri vermediğinizden emin olun.</translation>
 <translation id="6007053304250788613">Ayna modunda yalnızca bir ekran hariç tutulabilir</translation>
 <translation id="6007240208646052708">Sesli arama özelliği dilinizde kullanılamaz.</translation>
 <translation id="6007858579659393165">Sekmeler artık şeffaf yeni bir görünüme sahip</translation>
-<translation id="2626511583221319874">Bu ayar açıkken Brave Çeviri, siteleri tercih ettiğiniz dile çevirmeyi önerir. Ayrıca, siteleri otomatik olarak da çevirebilir.</translation>
+<translation id="228427071357084599">Bu ayar açıkken Crux Çeviri, siteleri tercih ettiğiniz dile çevirmeyi önerir. Ayrıca, siteleri otomatik olarak da çevirebilir.</translation>
 <translation id="6011193465932186973">Parmak izi</translation>
 <translation id="6011308810877101166">Arama önerilerini iyileştir</translation>
 <translation id="6011908034087870826">Bağlantı <ph name="DEVICE_NAME"/> adlı cihaza gönderiliyor</translation>
@@ -6557,7 +6557,7 @@ Hassas bilgileri vermediğinizden emin olun.</translation>
 <translation id="6052488962264772833">Yayınlamaya başlamak için erişim kodunu girin</translation>
 <translation id="6052557981901634648">Plan yapın</translation>
 <translation id="6052976518993719690">SSL Sertifika Yetkilisi</translation>
-<translation id="5270972322901415631">Bu Sayfayı Brave'da A&amp;ra...</translation>
+<translation id="5270972322901415631">Bu Sayfayı Crux'da A&amp;ra...</translation>
 <translation id="6054284857788651331">Son Kapatılan Sekme Grubu</translation>
 <translation id="6054819000749443354">Sistem Ayarları'nı aç</translation>
 <translation id="6054961935262556546">Görünürlüğü değiştir</translation>
@@ -6635,7 +6635,7 @@ Hassas bilgileri vermediğinizden emin olun.</translation>
 <translation id="6110794992500777605">Kısayollarım ve sitelerim</translation>
 <translation id="611080676871930948">Okuma modu hakkında geri bildirim gönder</translation>
 <translation id="6111718295497931251">Google Drive erişimini kaldır</translation>
-<translation id="934027498329250030">Brave'a "<ph name="SEARCH_TERMS"/>" hakkında soru sorun</translation>
+<translation id="934027498329250030">Crux'a "<ph name="SEARCH_TERMS"/>" hakkında soru sorun</translation>
 <translation id="6112727384379533756">Bilet ekle</translation>
 <translation id="7676995779436500297">Crux tarayıcı ve <ph name="DEVICE_TYPE"/> Başlatıcı için varsayılan arama motorunuzu ayarlayın</translation>
 <translation id="6113832060210023016">başlatıcı + tıklama</translation>
@@ -6770,7 +6770,7 @@ Hassas bilgileri vermediğinizden emin olun.</translation>
 <translation id="6212168817037875041">Ekranı kapat</translation>
 <translation id="6212752530110374741">Bağlantıyı E-posta ile Gönder</translation>
 <translation id="6214106213498203737">Sulu boya</translation>
-<translation id="6214157047210274853">Brave Cüzdan'da düzenle</translation>
+<translation id="6214157047210274853">Crux Cüzdan'da düzenle</translation>
 <translation id="621470880408090483">Sitelerin Bluetooth cihazlara bağlanmasına izin verme</translation>
 <translation id="6215039389782910006">{1,plural, =1{<ph name="BRAND"/>, şifrelerinizin güvenliğini sağlamak için 1 dakika işlem yapılmadığında kilitlenir}other{<ph name="BRAND"/>, şifrelerinizin güvenliğini sağlamak için # dakika işlem yapılmadığında kilitlenir}}</translation>
 <translation id="6216154119179790291">İlk sekmeye git</translation>
@@ -6803,7 +6803,7 @@ Hassas bilgileri vermediğinizden emin olun.</translation>
 <translation id="6239558157302047471">Ç&amp;erçeveyi yeniden yükle</translation>
 <translation id="6240637845286751292">İzin veriliyor. <ph name="LINK_BEGIN"/>Sistem konum erişimini<ph name="LINK_END"/> açın.</translation>
 <translation id="6240821072888636753">Her zaman sor</translation>
-<translation id="4174528239215311406">Brave Şifre Yöneticisi'ni işletim sisteminizle kullanmak için Brave'u yeniden başlatıp bilgisayarınızın şifre yöneticisine erişim izni verin. Brave yeniden başlatıldıktan sonra sekmeleriniz tekrar açılır.</translation>
+<translation id="4174528239215311406">Crux Şifre Yöneticisi'ni işletim sisteminizle kullanmak için Crux'u yeniden başlatıp bilgisayarınızın şifre yöneticisine erişim izni verin. Crux yeniden başlatıldıktan sonra sekmeleriniz tekrar açılır.</translation>
 <translation id="6241530762627360640">Sisteminizle eşlenen Bluetooth cihazlarıyla ilgili bilgilere erişme ve yakındaki Bluetooth cihazlarını keşfetme.</translation>
 <translation id="6241844896329831164">Erişim gerekmiyor</translation>
 <translation id="6242589501614145408">Güvenlik anahtarınızı sıfırlama</translation>
@@ -6812,7 +6812,7 @@ Hassas bilgileri vermediğinizden emin olun.</translation>
 <translation id="6243774244933267674">Sunucu kullanılamıyor</translation>
 <translation id="6244245036423700521">ONC Dosyasını İçe Aktar</translation>
 <translation id="6244558433635108262">{COUNT,plural, =1{Yalıtılmış pencereniz yeniden açılmayacak.}other{# yalıtılmış pencereniz yeniden açılmayacak.}}</translation>
-<translation id="5455369595872837596">Brave Şifre Yöneticisi'nden erişebilirsiniz.</translation>
+<translation id="5455369595872837596">Crux Şifre Yöneticisi'nden erişebilirsiniz.</translation>
 <translation id="2608597470221789302">Crux Şifre Yöneticisi</translation>
 <translation id="6247620186971210352">Uygulama bulunamadı</translation>
 <translation id="6247708409970142803">%<ph name="PERCENTAGE"/></translation>
@@ -6839,7 +6839,7 @@ Hassas bilgileri vermediğinizden emin olun.</translation>
 <translation id="6264485186158353794">Güvenliğe geri dön</translation>
 <translation id="6264636978858465832">Şifre Yöneticisi'nin daha fazla erişime ihtiyacı var</translation>
 <translation id="626495329434552273">Klavye girişinizi geçersiz kılmasına izin verilen siteler</translation>
-<translation id="4597203564165191879">Oturumunuz açıkken Brave Hesabınızda kayıtlı yer işaretleri, uzantılar ve diğer öğeleri tüm cihazlarınızda kullanabilirsiniz</translation>
+<translation id="4597203564165191879">Oturumunuz açıkken Crux Hesabınızda kayıtlı yer işaretleri, uzantılar ve diğer öğeleri tüm cihazlarınızda kullanabilirsiniz</translation>
 <translation id="6265159465845424232">Microsoft dosyalarını Microsoft OneDrive'a kopyalamadan veya taşımadan önce sor</translation>
 <translation id="6265687851677020761">Bağlantı noktasını kaldır</translation>
 <translation id="6266532094411434237"><ph name="DEVICE"/> cihazına bağlanılıyor</translation>
@@ -6972,7 +6972,7 @@ Hassas bilgileri vermediğinizden emin olun.</translation>
 <translation id="6372413553057593904">"<ph name="WINDOW_TITLE"/>" penceresinde etkin olmayan sekme</translation>
 <translation id="6374077068638737855">Iceweasel</translation>
 <translation id="6374469231428023295">Tekrar Dene</translation>
-<translation id="3816315808514424202">Brave Uygulamalarının eski sürümleri Aralık 2022'den sonra Linux cihazlarda açılmayacaktır. Yeni sürüme güncellemek veya bu uygulamayı kaldırmak için yöneticinizle iletişime geçin.</translation>
+<translation id="3816315808514424202">Crux Uygulamalarının eski sürümleri Aralık 2022'den sonra Linux cihazlarda açılmayacaktır. Yeni sürüme güncellemek veya bu uygulamayı kaldırmak için yöneticinizle iletişime geçin.</translation>
 <translation id="6377268785556383139">"<ph name="SEARCH_TEXT"/>" için bulunan 1 sonuç gösteriliyor</translation>
 <translation id="6378392501584240055">Kablosuz ağları aç</translation>
 <translation id="6379228010899751161"><ph name="ACCOUNT_EMAIL"/> hesabınızdaki şifreleri her zaman kullanabilmek için kimliğinizi doğrulayın</translation>
@@ -7016,7 +7016,7 @@ Hassas bilgileri vermediğinizden emin olun.</translation>
 <translation id="6410257289063177456">Resim Dosyaları</translation>
 <translation id="6410328738210026208">Kanal değiştir ve Powerwash işlemini yap</translation>
 <translation id="6410390304316730527">Güvenli Tarama, sizi yanıltarak kötü amaçlı yazılım yüklemek veya kişisel bilgilerinizi (örneğin, şifreler, telefon numaraları veya kredi kartları) ifşa etmek gibi tehlikeli bir şey yapmanıza neden olabilecek saldırganlara karşı korur. Bu özelliği kapatırsanız tanıdık olmayan veya saygınlığı şüpheli sitelere göz atarken dikkatli olun.</translation>
-<translation id="6953547846348320454">Oturumunuz açıkken Brave Hesabınızda temalar, ayarlar ve diğer öğeleri tüm cihazlarınızda kullanabilirsiniz.</translation>
+<translation id="6953547846348320454">Oturumunuz açıkken Crux Hesabınızda temalar, ayarlar ve diğer öğeleri tüm cihazlarınızda kullanabilirsiniz.</translation>
 <translation id="6411135999030237579">Tuşun otomatik olarak tekrarlanması için basılı tutun</translation>
 <translation id="6415757856498750027">"ư" karakterini kullanmak için "w" yazın</translation>
 <translation id="6415900369006735853">Telefonunuz üzerinden internete bağlanın</translation>
@@ -7136,7 +7136,7 @@ Hassas bilgileri vermediğinizden emin olun.</translation>
 <translation id="6508261954199872201">Uygulama: <ph name="APP_NAME"/></translation>
 <translation id="6511827214781912955">Bu cihazı kullanan diğer kişilerin şifrelerinizi görmemesi için <ph name="FILENAME"/> dosyasını silebilirsiniz.</translation>
 <translation id="6512759338201777379"><ph name="MOOD"/> ruh hali içeren <ph name="SUBJECT"/> resimden <ph name="INDEX"/>. resim oluşturuldu.</translation>
-<translation id="6513247462497316522">Başka bir ağa bağlı değilseniz Brave mobil verileri kullanır.</translation>
+<translation id="6513247462497316522">Başka bir ağa bağlı değilseniz Crux mobil verileri kullanır.</translation>
 <translation id="6514010653036109809">Kullanılabilir cihaz:</translation>
 <translation id="6516990372629061585">Linux'tan içe aktarılan sertifikaları görüntüleyin</translation>
 <translation id="6517382055541687102">Seçilen cihaz <ph name="DEVICE_NAME"/> olarak değiştirildi</translation>
@@ -7164,7 +7164,7 @@ Hassas bilgileri vermediğinizden emin olun.</translation>
 <translation id="6532101170117367231">Google Drive'a Kaydet</translation>
 <translation id="6532106788206463496">Değişiklikleri kaydet</translation>
 <translation id="6532663472409656417">Kurumsal Olarak Kayıtlı</translation>
-<translation id="2326703104633309781">Brave Çeviri'yi kullan</translation>
+<translation id="8098455589568010142">Crux Çeviri'yi kullan</translation>
 <translation id="65334502113648172">Görüntüleme alanını daraltmak veya genişletmek için ok tuşlarına basın. Görüntü alanını taşımak için üst karakter ve + tuşlarına basın, ardından ok tuşlarını kullanın.</translation>
 <translation id="6534018044332449019">Yüklü uygulama yok.</translation>
 <translation id="6535331821390304775">Bu tür bağlantıları ilişkilendirilmiş uygulamada açması için <ph name="ORIGIN"/> sitesine her zaman izin ver</translation>
@@ -7183,7 +7183,7 @@ Hassas bilgileri vermediğinizden emin olun.</translation>
 <translation id="6547354035488017500">En az 512 MB alan boşaltmazsanız cihazınız yanıt vermemeye başlayacaktır. Yer açmak için cihazın depolama alanındaki dosyaları silin.</translation>
 <translation id="6548240707386871455">Gelişmiş otomatik doldurma kısayolu</translation>
 <translation id="654871471440386944">Klavyeyle göz atma açılsın mı?</translation>
-<translation id="2892841437207418944">Brave Arama yan panelini açın</translation>
+<translation id="2892841437207418944">Crux Arama yan panelini açın</translation>
 <translation id="6549038875972762904">Kurulumu yeniden yap</translation>
 <translation id="6550675742724504774">Seçenekler</translation>
 <translation id="6550790536557204077"><ph name="BEGIN_LINK"/>Profiliniz<ph name="END_LINK"/> <ph name="MANAGER"/> tarafından yönetiliyor</translation>
@@ -7281,7 +7281,7 @@ Sızdırılmış # şifreniz daha var. Crux Şifre Yöneticisi bu şifreleri hem
 <translation id="6613267708691765962">Kötü amaçlı yazılım taranıyor...</translation>
 <translation id="6614219106064338118">Sohbet başlat</translation>
 <translation id="6615455863669487791">Göster</translation>
-<translation id="5146630705831894319">Diğer dillerdeki web siteleri ve PDF'ler için Brave Çeviri'yi teklif et</translation>
+<translation id="3900309297645615926">Diğer dillerdeki web siteleri ve PDF'ler için Crux Çeviri'yi teklif et</translation>
 <translation id="6618013221808317456">Sitelerin JavaScript optimizasyonunu kullanmasına izin verme</translation>
 <translation id="6618154741503063152">Yüklenemiyor. Eklere izin verilmiyor.</translation>
 <translation id="6619058681307408113">Satır Yazıcı Arka Plan Programı (LPD)</translation>
@@ -7375,7 +7375,7 @@ Sızdırılmış # şifreniz daha var. Crux Şifre Yöneticisi bu şifreleri hem
 <translation id="6686665106869989887">Sekme sağa taşındı</translation>
 <translation id="6686676261102452995">Bugün açtınız</translation>
 <translation id="6686817083349815241">Şifrenizi kaydedin</translation>
-<translation id="8244419959467378067">Brave Şifre Yöneticisi PIN'ini değiştir</translation>
+<translation id="8244419959467378067">Crux Şifre Yöneticisi PIN'ini değiştir</translation>
 <translation id="6687079240787935001">Gizle: <ph name="MODULE_TITLE"/></translation>
 <translation id="6689092196793298127">Düzenleyici</translation>
 <translation id="6689948774466767379">Fare tuşları</translation>
@@ -7401,7 +7401,7 @@ Sızdırılmış # şifreniz daha var. Crux Şifre Yöneticisi bu şifreleri hem
 <translation id="6707389671160270963">SSL İstemci Sertifikası</translation>
 <translation id="6707671917294473995">Web sitelerinin kameranızı kullanmasına izin verilmiyor</translation>
 <translation id="6709002550153567782">{NUM_PAGES,plural, =0{<ph name="PAGE_TITLE"/>}=1{<ph name="PAGE_TITLE"/> ve 1 Sekme Daha}other{<ph name="PAGE_TITLE"/> ve # Sekme Daha}}</translation>
-<translation id="8994139474789535427">Brave hizmetleri ayarları</translation>
+<translation id="8994139474789535427">Crux hizmetleri ayarları</translation>
 <translation id="6710213216561001401">Önceki</translation>
 <translation id="6710394144992407503">Web sayfalarında metin yazarken yazım hatalarını kontrol et</translation>
 <translation id="6711236403841768371"><ph name="END_DATE"/> öncesi</translation>
@@ -7488,7 +7488,7 @@ Sızdırılmış # şifreniz daha var. Crux Şifre Yöneticisi bu şifreleri hem
 <translation id="6777817260680419853">Yönlendirme engellendi</translation>
 <translation id="6777845730143344223">Passpoint abonelikleri hakkında daha fazla bilgi</translation>
 <translation id="6779092717724412415">Buna benzer vurgulamalar yapmak için herhangi bir metni seçip sağ tıklayın.</translation>
-<translation id="4302311572898487420">Brave Şifre Yöneticisi'nin MacOS Anahtar Zinciri'ne erişmesi gerekiyor</translation>
+<translation id="4302311572898487420">Crux Şifre Yöneticisi'nin MacOS Anahtar Zinciri'ne erişmesi gerekiyor</translation>
 <translation id="677965093459947883">Çok küçük</translation>
 <translation id="6781005693196527806">Arama motorlarını &amp;yönet...</translation>
 <translation id="6781284683813954823">Doodle Bağlantısı</translation>
@@ -7565,7 +7565,7 @@ Sızdırılmış # şifreniz daha var. Crux Şifre Yöneticisi bu şifreleri hem
 <translation id="6825184156888454064">Ada göre sırala</translation>
 <translation id="6827121912381363404">Tüm uzantılara <ph name="PERMITTED_SITE"/> sitesini okuma ve değiştirme izni ver</translation>
 <translation id="1553548525520681305">Uygulamalarınız ve ayarlarınız, Crux hesabınızla oturum açtığınız tüm ChromeOS cihazlarda senkronize edilir. Tarayıcı senkronizasyon seçenekleri için <ph name="LINK_BEGIN"/>Crux ayarlarına<ph name="LINK_END"/> gidin.</translation>
-<translation id="8295391943105726234">Brave Uygulamalarının eski sürümleri Aralık 2022'den sonra Windows cihazlarda açılmayacaktır. Yeni sürüme güncellemek veya bu uygulamayı kaldırmak için yöneticinizle iletişime geçin.</translation>
+<translation id="8295391943105726234">Crux Uygulamalarının eski sürümleri Aralık 2022'den sonra Windows cihazlarda açılmayacaktır. Yeni sürüme güncellemek veya bu uygulamayı kaldırmak için yöneticinizle iletişime geçin.</translation>
 <translation id="6828182567531805778">Verilerinizi senkronize etmek için parolanızı girin</translation>
 <translation id="6828860976882136098">Otomatik güncellemeler tüm kullanıcılar için ayarlanamadı (yayın öncesi yürütme hatası: <ph name="ERROR_NUMBER"/>)</translation>
 <translation id="3612701497488177767">Takviminiz, Crux Takvim'de bir sonraki etkinliğinize kolayca gitmenize yardımcı olmak için gösteriliyor.
@@ -7637,7 +7637,7 @@ Sızdırılmış # şifreniz daha var. Crux Şifre Yöneticisi bu şifreleri hem
 <translation id="6871644448911473373">OCSP Yanıtlayanı: <ph name="LOCATION"/></translation>
 <translation id="6871860225073478239">Diller</translation>
 <translation id="6873156759937047811">PIN:</translation>
-<translation id="5189979109199910058">Bu ayar açıkken Brave Çeviri, siteleri ve PDF'leri tercih ettiğiniz dile çevirmeyi önerir. Ayrıca, siteleri otomatik olarak da çevirebilir.</translation>
+<translation id="1461267037776518038">Bu ayar açıkken Crux Çeviri, siteleri ve PDF'leri tercih ettiğiniz dile çevirmeyi önerir. Ayrıca, siteleri otomatik olarak da çevirebilir.</translation>
 <translation id="6873571253135628430">Site izinlerini değiştir</translation>
 <translation id="6874986444867497677">Yükleme işlemi tamamlanamadı. Lütfen tekrar deneyin veya bu pencereyi kapatın.</translation>
 <translation id="6876155724392614295">Bisiklet</translation>
@@ -7670,7 +7670,7 @@ Sızdırılmış # şifreniz daha var. Crux Şifre Yöneticisi bu şifreleri hem
 <translation id="6900654715912436255">Bu arama motorunu silmek istediğinizden emin misiniz?</translation>
 <translation id="6900883974539674431">Tüm cihazlarınızda otomatik olarak kaydedilen ve güncellenen sekme grupları oluşturun</translation>
 <translation id="6901024547292737736"><ph name="ACTUAL_CHAR_COUNT"/>/<ph name="MAX_CHAR_COUNT"/></translation>
-<translation id="726370530125960771">Tarama geçmişinde arama yaptığınızda geçmiş aramalarınız, en iyi eşleşmelerin sayfa içeriği ve üretilen model çıktıları Brave'a gönderilir</translation>
+<translation id="726370530125960771">Tarama geçmişinde arama yaptığınızda geçmiş aramalarınız, en iyi eşleşmelerin sayfa içeriği ve üretilen model çıktıları Crux'a gönderilir</translation>
 <translation id="6902066522699286937">Önizlenecek ses</translation>
 <translation id="6902336033320348843">Bölüm desteklenmiyor: <ph name="ERROR_LINE"/></translation>
 <translation id="7118551257572502094">Bu hesap için senkronizasyonu açtığınız tüm Crux tarayıcılarda verileriniz senkronize edilir. ChromeOS senkronizasyon seçenekleri için <ph name="LINK_BEGIN"/>ChromeOS ayarlarına<ph name="LINK_END"/> gidin.</translation>
@@ -7739,7 +7739,7 @@ Sızdırılmış # şifreniz daha var. Crux Şifre Yöneticisi bu şifreleri hem
 <translation id="695817292005698051">Hareket algılama eşiği</translation>
 <translation id="6959882218873172284">POST İsteği</translation>
 <translation id="6960133692707095572">Bilet olmadan ziyaret et</translation>
-<translation id="8979541182892637256"><ph name="LANGUAGE"/> konuşma dosyaları indirilemedi. İndirme işlemi daha sonra tekrar denenecek. Konuşma, indirme işlemi tamamlanana kadar işlenmek üzere Brave'a gönderilir.</translation>
+<translation id="8979541182892637256"><ph name="LANGUAGE"/> konuşma dosyaları indirilemedi. İndirme işlemi daha sonra tekrar denenecek. Konuşma, indirme işlemi tamamlanana kadar işlenmek üzere Crux'a gönderilir.</translation>
 <translation id="6961327401577924850">Düşük enerjili işaretçileri, sağlık veya fitness takip cihazlarını veya akıllı ampulleri kurmak veya senkronize etmek gibi özelliklerin kullanılması için siteler genellikle Bluetooth cihazları arar</translation>
 <translation id="6963772203726867701">Algılanmadı</translation>
 <translation id="6963872466817251924">Metin imleci vurgulama</translation>
@@ -7843,7 +7843,7 @@ Sızdırılmış # şifreniz daha var. Crux Şifre Yöneticisi bu şifreleri hem
 <translation id="7030304022046916278">URL'leri kontrol etmek için Güvenli Tarama'ya gönderir</translation>
 <translation id="7030695672997239647">Bir sekmeyi sağ tıklayıp "Sekmeyi Gruba Ekle"yi ve ardından "Yeni Grup"u seçin</translation>
 <translation id="7031608529463141342"><ph name="WINDOW_TITLE"/> - Seri bağlantı noktası bağlandı</translation>
-<translation id="7014059615108255384">Brave Hesabı: <ph name="USER_EMAIL"/></translation>
+<translation id="7014059615108255384">Crux Hesabı: <ph name="USER_EMAIL"/></translation>
 <translation id="7033616203784997570">Yapacağınız giriş en fazla 62 karakter olabilir</translation>
 <translation id="7033731598469029604">Otomatik Gezinme</translation>
 <translation id="70356134210715500">Geçiş anahtarlarınızı kullanın</translation>
@@ -7853,7 +7853,7 @@ Sızdırılmış # şifreniz daha var. Crux Şifre Yöneticisi bu şifreleri hem
 <translation id="7037509989619051237">Önizlenecek metin</translation>
 <translation id="7037633074390821254">DNS veya CIDR kısıtlaması</translation>
 <translation id="7038632520572155338">Anahtar erişimi</translation>
-<translation id="7038710352229712897"><ph name="USER_NAME"/> için başka bir Brave Hesabı ekleyin</translation>
+<translation id="7038710352229712897"><ph name="USER_NAME"/> için başka bir Crux Hesabı ekleyin</translation>
 <translation id="7039326228527141150"><ph name="VENDOR_NAME"/> tedarikçisinin USB cihazlarına erişme</translation>
 <translation id="7039697949826432881">Yüklenemiyor. Dosya, desteklenen <ph name="MAX_FILE_SIZE"/> MB'lık maksimum boyutu aşıyor.</translation>
 <translation id="7039912931802252762">Microsoft Akıllı Kart Oturumu Açma</translation>
@@ -7907,7 +7907,7 @@ Sızdırılmış # şifreniz daha var. Crux Şifre Yöneticisi bu şifreleri hem
 <translation id="5104901478213157523">Crux'a bu sayfa hakkında soru sorun: <ph name="PAGE_TITLE"/></translation>
 <translation id="708550780726587276">(yapılandırılmamış)</translation>
 <translation id="7086377898680121060">Parlaklığı artır</translation>
-<translation id="7086672505018440886">Brave günlük dosyalarını arşive dahil et.</translation>
+<translation id="7086672505018440886">Crux günlük dosyalarını arşive dahil et.</translation>
 <translation id="7088434364990739311">Güncelleme denetimi başlatılamadı (hata kodu <ph name="ERROR"/>).</translation>
 <translation id="7088960765736518739">Anahtar Erişimi</translation>
 <translation id="7089253021944603172">Sekme yeniden etkin</translation>
@@ -8173,7 +8173,7 @@ Sızdırılmış # şifreniz daha var. Crux Şifre Yöneticisi bu şifreleri hem
 <translation id="7292195267473691167"><ph name="LOCALE"/> (<ph name="VARIANT"/>)</translation>
 <translation id="7293774463163321848">Arama geçmişi, Gemini geçmişi ve şifreler, kendi yönetim ayarlarından silinebilir.</translation>
 <translation id="7296503797589217366"><ph name="FOLDER_TITLE"/> klasörünü seçin</translation>
-<translation id="7297228218361240128">Görüntülediğiniz sayfalardaki bilgileri Brave Cüzdan'a kaydedin</translation>
+<translation id="7297228218361240128">Görüntülediğiniz sayfalardaki bilgileri Crux Cüzdan'a kaydedin</translation>
 <translation id="7297726121602187087">Koyu yeşil</translation>
 <translation id="7298195798382681320">Önerilenler</translation>
 <translation id="7299515639584427954">Desteklenen bağlantılar için varsayılan uygulama değiştirilsin mi?</translation>
@@ -8308,7 +8308,7 @@ Sızdırılmış # şifreniz daha var. Crux Şifre Yöneticisi bu şifreleri hem
 <translation id="7395774987022469191">Tüm ekran</translation>
 <translation id="7396017167185131589">Paylaşılan klasörler burada görünür</translation>
 <translation id="7396845648024431313"><ph name="APP_NAME"/>, sistem açıldığında başlayacak ve diğer tüm <ph name="PRODUCT_NAME"/> pencerelerini kapatsanız da arka planda çalışmaya devam edecektir.</translation>
-<translation id="7398815534290329738">Sohbetler incelenir ve Brave AI'ı daha iyi hale getirmek için kullanılır. Gemini bir yapay zeka modeli olduğu için hata yapabilir. Bazı içerikler herkese uygun olmayabilir. Konumunuzla ilgili bilgiler de dahil olmak üzere <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>etkinliğinizi yönetebilirsiniz<ph name="END_LINK_MANAGE_ACTIVITY"/>. <ph name="BEGIN_LINK_LEARN_MORE"/>Seçenekleriniz hakkında daha fazla bilgi edinin<ph name="END_LINK_LEARN_MORE"/>.</translation>
+<translation id="7398815534290329738">Sohbetler incelenir ve Crux AI'ı daha iyi hale getirmek için kullanılır. Gemini bir yapay zeka modeli olduğu için hata yapabilir. Bazı içerikler herkese uygun olmayabilir. Konumunuzla ilgili bilgiler de dahil olmak üzere <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>etkinliğinizi yönetebilirsiniz<ph name="END_LINK_MANAGE_ACTIVITY"/>. <ph name="BEGIN_LINK_LEARN_MORE"/>Seçenekleriniz hakkında daha fazla bilgi edinin<ph name="END_LINK_LEARN_MORE"/>.</translation>
 <translation id="7399045143794278225">Senkronizasyonu özelleştir</translation>
 <translation id="7399616692258236448">Konum istekleri, izin verdikleriniz dışındaki tüm siteler için otomatik olarak engellenir</translation>
 <translation id="7399802613464275309">Güvenlik Kontrolü</translation>
@@ -8377,12 +8377,12 @@ Sızdırılmış # şifreniz daha var. Crux Şifre Yöneticisi bu şifreleri hem
 <translation id="7434969625063495310">Yazdırma sunucusu eklenemedi. Lütfen sunucunun yapılandırmasını kontrol edip tekrar deneyin.</translation>
 <translation id="7435500219604275502">Güncellemeyi uygula</translation>
 <translation id="7439519621174723623">Devam etmek için bir cihaz adı ekleyin</translation>
-<translation id="7404610376221341525">Brave Arama</translation>
+<translation id="2774602160722289395">Crux Arama</translation>
 <translation id="7441736921018636843">Bu ayarı değiştirmek için <ph name="BEGIN_LINK"/>senkronizasyonu sıfırlayarak<ph name="END_LINK"/> senkronizasyon parolanızı kaldırın</translation>
 <translation id="7441830548568730290">Diğer kullanıcılar</translation>
 <translation id="744341768939279100">Yeni profil oluştur</translation>
 <translation id="744366959743242014">Veriler yükleniyor. Bu işlem birkaç saniye sürebilir.</translation>
-<translation id="6470635120107893736">Brave Hesabınıza her giriş yaptığınızda şifrelerinize erişin</translation>
+<translation id="6470635120107893736">Crux Hesabınıza her giriş yaptığınızda şifrelerinize erişin</translation>
 <translation id="7444176988908839653">{COUNT,plural, =0{Çerezler bugün tekrar engellenecek}=1{Çerezler yarın tekrar engellenecek}other{Çerezlerin tekrar engellenmesine # gün kaldı}}</translation>
 <translation id="7448430327655618736">Uygulamaları otomatik olarak yükle</translation>
 <translation id="7448664748118305024">Sitelerin cihazıma kaydettiği veriler tüm pencereleri kapattığımda silinsin</translation>
@@ -8529,7 +8529,7 @@ Sızdırılmış # şifreniz daha var. Crux Şifre Yöneticisi bu şifreleri hem
 <translation id="7563576896417108627"><ph name="APP_NAME"/> uygulamasını özelleştirin ve denetleyin. Güncelleme mevcut.</translation>
 <translation id="756445078718366910">Tarayıcı Penceresini Aç</translation>
 <translation id="7564847347806291057">İşlemi bitir</translation>
-<translation id="756503097602602175">Oturum açılmış Brave Hesaplarınızı <ph name="LINK_BEGIN"/>Ayarlar<ph name="LINK_END"/>'dan yönetebilirsiniz. Web sitelerine ve uygulamalara verdiğiniz izinler, tüm hesaplar için geçerli olabilir. Sitelerin veya uygulamaların hesap bilgilerinize erişmesini istemiyorsanız <ph name="DEVICE_TYPE"/> cihazınızda misafir olarak oturum açabilir ya da internette gezinmek için <ph name="LINK_2_BEGIN"/>Gizli pencere<ph name="LINK_2_END"/> kullanabilirsiniz.</translation>
+<translation id="756503097602602175">Oturum açılmış Crux Hesaplarınızı <ph name="LINK_BEGIN"/>Ayarlar<ph name="LINK_END"/>'dan yönetebilirsiniz. Web sitelerine ve uygulamalara verdiğiniz izinler, tüm hesaplar için geçerli olabilir. Sitelerin veya uygulamaların hesap bilgilerinize erişmesini istemiyorsanız <ph name="DEVICE_TYPE"/> cihazınızda misafir olarak oturum açabilir ya da internette gezinmek için <ph name="LINK_2_BEGIN"/>Gizli pencere<ph name="LINK_2_END"/> kullanabilirsiniz.</translation>
 <translation id="7566723889363720618">F12</translation>
 <translation id="7566969018588966785">Tuş kombinasyonu oluştur</translation>
 <translation id="7567100268516475532">Sekmeyi Bölünmüş Görünüme Taşı</translation>
@@ -8586,7 +8586,7 @@ Sızdırılmış # şifreniz daha var. Crux Şifre Yöneticisi bu şifreleri hem
 <translation id="7612497353238585898">Etkin site</translation>
 <translation id="7612655942094160088">Bağlı telefon özelliklerini etkinleştir.</translation>
 <translation id="7612989789287281429">Oturum açılıyor…</translation>
-<translation id="4524799076012309153">Microsoft Edge için Brave Arama uzantısını yükleyin</translation>
+<translation id="3918784458766456893">Microsoft Edge için Crux Arama uzantısını yükleyin</translation>
 <translation id="7615365294369022248">Hesap eklenirken bir hata oluştu</translation>
 <translation id="7616964248951412133">Siteler, örneğin oyunlarda veya uzaktan masaüstü uygulamalarında fare girişinizi yakalamak ve kullanmak için bu özellikten yararlanır</translation>
 <translation id="7617263010641145920">Play Store'u aç</translation>
@@ -8771,7 +8771,7 @@ Yüklü yazılımlar, dosyalar, tarayıcınız, cihazın işletim sistemi ve IP 
 Atamayı kaldırmak için atanmış bir anahtara veya tuşa basın.</translation>
 <translation id="7745554356330788383">Güncellenen "<ph name="EXTENSION_NAME"/>" ayarlarınızı bu siteye uygulamak için sayfayı yeniden yükleyin</translation>
 <translation id="7745677556280361868">Bu ağ, Passpoint abonelik sayfasından kaldırılsın mı?</translation>
-<translation id="240347841419137708">Brave, Dolandırıcılık Tespiti gibi özellikleri desteklemek için doğrudan cihazınızda çalışan yapay zeka modellerini kullanabilir. Bu ayar kapalıyken bu özellikler çalışmayabilir. <ph name="BEGIN_LINK"/>Cihaz üzerinde yapay zeka hakkında daha fazla bilgi edinin<ph name="END_LINK"/>.</translation>
+<translation id="240347841419137708">Crux, Dolandırıcılık Tespiti gibi özellikleri desteklemek için doğrudan cihazınızda çalışan yapay zeka modellerini kullanabilir. Bu ayar kapalıyken bu özellikler çalışmayabilir. <ph name="BEGIN_LINK"/>Cihaz üzerinde yapay zeka hakkında daha fazla bilgi edinin<ph name="END_LINK"/>.</translation>
 <translation id="7750228210027921155">Pencere içinde pencere</translation>
 <translation id="7751260505918304024">Tümünü göster</translation>
 <translation id="7752832973194460442">Android Uygulama Bilgileri</translation>
@@ -8819,7 +8819,7 @@ Atamayı kaldırmak için atanmış bir anahtara veya tuşa basın.</translation
 <translation id="7777624210360383048"><ph name="EXTENSION_NAME"/> için <ph name="SHORTCUT"/> kısayolu</translation>
 <translation id="777852709704682967">&amp;Yer işareti yöneticisini aç</translation>
 <translation id="7779840061887151693">ekran</translation>
-<translation id="7780716468751073938">Gemini ile sohbetleriniz ya da <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Brave Workspace verileriniz<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> incelenmez veya üretken yapay zeka modellerini daha iyi hale getirmek için kullanılmaz. Gemini bir yapay zeka modeli olduğu için hata yapabilir. Bazı içerikler herkese uygun olmayabilir.</translation>
+<translation id="7780716468751073938">Gemini ile sohbetleriniz ya da <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Crux Workspace verileriniz<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> incelenmez veya üretken yapay zeka modellerini daha iyi hale getirmek için kullanılmaz. Gemini bir yapay zeka modeli olduğu için hata yapabilir. Bazı içerikler herkese uygun olmayabilir.</translation>
 <translation id="7780992949171378848">Sitelere, verilerinizin kullanımıyla ilgili kapsam dışında kalma isteği gönderin</translation>
 <translation id="7133029962458727180">Crux'dan başka öneri yok</translation>
 <translation id="7782717250816686129">Kalıcı verileri giriş ekranında depolama ve kimlik bilgilerini oturuma ekleme.</translation>
@@ -9006,7 +9006,7 @@ Atamayı kaldırmak için atanmış bir anahtara veya tuşa basın.</translation
 <translation id="7935072572536724392">Otomatik şifre değişikliği başarısız oldu</translation>
 <translation id="7936195481975600746">Ekranınızı paylaşmak için sisteminizin ekran seçicisini kullanın</translation>
 <translation id="7937809006412909895">Teşhis verileri toplanıyor</translation>
-<translation id="7938881824185772026">Brave Labs</translation>
+<translation id="7938881824185772026">Crux Labs</translation>
 <translation id="793923212791838">Cihazınız bu sitede kullanılamaz</translation>
 <translation id="7939328347457537652">Cihaz sertifikalarını yönet</translation>
 <translation id="7939918959917132075">Uzantı tarafından ayarlandı</translation>
@@ -9222,7 +9222,7 @@ Anahtar dosyanızı güvenli bir yerde saklayın. Uzantınızın yeni sürümler
 <translation id="8084417885464859041">Gemini'ı güvenli bir şekilde kullanın</translation>
 <translation id="8084429490152575036">Hücresel APN ayarları</translation>
 <translation id="8084628902026812045">Bu sitede güvenli bir bağlantı kullanılmadığı için dosyayla oynanmış olabilir</translation>
-<translation id="808488435221187916">Oturum açılmış tüm cihazlarda Brave Cüzdan'dan bilgilerinize erişebilirsiniz.</translation>
+<translation id="808488435221187916">Oturum açılmış tüm cihazlarda Crux Cüzdan'dan bilgilerinize erişebilirsiniz.</translation>
 <translation id="8086015605808120405"><ph name="PRINTER_NAME"/> yapılandırılıyor...</translation>
 <translation id="8086121155774250556">Bu sekme, ekranınızı paylaşıyor</translation>
 <translation id="80866457114322936">{NUM_FILES,plural, =1{Bu dosya şifrelenmiş. Dosyanın sahibinden şifreyi çözmesini isteyin.}other{Bu dosyaların bazıları şifrelenmiş. Dosyaların sahibinden şifreleri çözmesini isteyin.}}</translation>
@@ -9261,7 +9261,7 @@ Anahtar dosyanızı güvenli bir yerde saklayın. Uzantınızın yeni sürümler
 <translation id="8109991406044913868">Yapay zeka tarafından üretilmiş tema</translation>
 <translation id="8110393529211831722">Abonelik yalnızca bu cihaza yüklenir ve hesabınızın altındaki diğer cihazlarla senkronize edilmez. <ph name="LINK_BEGIN"/>Daha fazla bilgi<ph name="LINK_END"/></translation>
 <translation id="8110489095782891123">Kişi listesi indiriliyor...</translation>
-<translation id="8110781914702267195"><ph name="BEGIN_LINK1"/>Veri ve gizlilik tercihlerinizi<ph name="END_LINK1"/> kontrol etmek veya <ph name="BEGIN_LINK2"/>ödeme yöntemlerini<ph name="END_LINK2"/> ve bağlılık kartları gibi <ph name="BEGIN_LINK3"/>kartları<ph name="END_LINK3"/> yönetmek için Brave Cüzdan'ı ziyaret edin</translation>
+<translation id="8110781914702267195"><ph name="BEGIN_LINK1"/>Veri ve gizlilik tercihlerinizi<ph name="END_LINK1"/> kontrol etmek veya <ph name="BEGIN_LINK2"/>ödeme yöntemlerini<ph name="END_LINK2"/> ve bağlılık kartları gibi <ph name="BEGIN_LINK3"/>kartları<ph name="END_LINK3"/> yönetmek için Crux Cüzdan'ı ziyaret edin</translation>
 <translation id="8114925369073821854"><ph name="APP_NAME"/> mikrofon izni</translation>
 <translation id="8116497846156149">Anne veya babanızdan onay isteyin</translation>
 <translation id="8118276691321086429"><ph name="PASSWORD_MANAGER_BRAND"/>, nasıl oturum açtığınızı hatırlar ve mümkün olduğunda oturumunuzu otomatik olarak açar. Bu özellik kapalıyken her defasında işlemi onaylamanız istenir.</translation>
@@ -9310,7 +9310,7 @@ Anahtar dosyanızı güvenli bir yerde saklayın. Uzantınızın yeni sürümler
 <translation id="814870937590541483">Google Drive Dosyaları için diğer işlemler</translation>
 <translation id="8148760431881541277">Oturum açmayı sınırla</translation>
 <translation id="8149596686567059924">Güncelleme paketi açılamadı.</translation>
-<translation id="932155016683443951">Kayıtlı şifrelerinizi telefonunuzda kullanmak için iOS için Brave'u indirip Brave Hesabınızda oturum açın.</translation>
+<translation id="932155016683443951">Kayıtlı şifrelerinizi telefonunuzda kullanmak için iOS için Crux'u indirip Crux Hesabınızda oturum açın.</translation>
 <translation id="8150396590017071059">Şifre Yöneticisi PIN'ini değiştir</translation>
 <translation id="8151057139207656239">Derleme ayrıntıları kopyalandı</translation>
 <translation id="815114315010033526">Bunun yerine QR kodu kullan</translation>
@@ -9367,7 +9367,7 @@ Anahtar dosyanızı güvenli bir yerde saklayın. Uzantınızın yeni sürümler
 <translation id="8199300056570174101">Ağ (Hizmet) ve Cihaz özellikleri</translation>
 <translation id="8200772114523450471">Sürdür</translation>
 <translation id="8202827109322349110">Temel düzenleyicide aç</translation>
-<translation id="912225951896594871">Brave Arama paneli</translation>
+<translation id="912225951896594871">Crux Arama paneli</translation>
 <translation id="8203152941016626022">Yakındakilerle Paylaş cihaz adı</translation>
 <translation id="8203732864715032075">Size bildirimler gönderir ve Mesajlar uygulaması için bu bilgisayarın hatırlanmasını varsayılan ayar yapar. <ph name="LINK_BEGIN"/>Daha fazla bilgi<ph name="LINK_END"/></translation>
 <translation id="8203795194971602413">Sağ tıklama</translation>
@@ -9603,7 +9603,7 @@ Anahtar dosyanızı güvenli bir yerde saklayın. Uzantınızın yeni sürümler
 <translation id="8376451933628734023">Farklı bir uygulama olduğunu düşünmeniz için sizi kandırmaya çalışıyorsa bu web uygulamasını kaldırın.</translation>
 <translation id="8376532149031784008"><ph name="DOMAIN"/> yeniden yükleniyor...</translation>
 <translation id="8376610503048439696">Yöneticiniz tarafından yüklenen uzantılar, bu siteyi okumaya ve değiştirmeye devam edebilir</translation>
-<translation id="2790916299775928255">Brave Arama yan paneli</translation>
+<translation id="2790916299775928255">Crux Arama yan paneli</translation>
 <translation id="837790003026572432">Sekme sesinin yayınlanması bu cihazda desteklenmiyor</translation>
 <translation id="8378714024927312812">Kuruluşunuz tarafından yönetiliyor</translation>
 <translation id="8379988659465232385">Ad boş bırakılamaz</translation>
@@ -9642,7 +9642,7 @@ Anahtar dosyanızı güvenli bir yerde saklayın. Uzantınızın yeni sürümler
 <translation id="8410133743809404768">Adres çubuğuna "@history" yazarak ve Geçmiş sayfasından arama yapabilirsiniz</translation>
 <translation id="8411043186249152291">tam ekran</translation>
 <translation id="8412136526970428322">İzin verildi: <ph name="PERMISSION"/> ve <ph name="COUNT"/> daha</translation>
-<translation id="4079543638040839237"><ph name="BEGIN_LINK1"/>Brave Şartları<ph name="END_LINK1"/> ve <ph name="BEGIN_LINK2"/>Gemini Uygulamaları Gizlilik Uyarısı<ph name="END_LINK2"/> geçerlidir.</translation>
+<translation id="4079543638040839237"><ph name="BEGIN_LINK1"/>Crux Şartları<ph name="END_LINK1"/> ve <ph name="BEGIN_LINK2"/>Gemini Uygulamaları Gizlilik Uyarısı<ph name="END_LINK2"/> geçerlidir.</translation>
 <translation id="3557744942374560988">Tehlikeli olduğu bilinen web siteleri, indirmeler ve uzantılara karşı koruma sağlar. Bir siteyi ziyaret ettiğinizde Crux, IP adresinizi gizleyen bir gizlilik sunucusu aracılığıyla URL'nin kodu karartılmış bir kısmını Crux'a gönderir. Site şüpheli bir işlem gerçekleştirirse tam URL'ler ve sayfa içeriğinin bir kısmı da gönderilir.</translation>
 <translation id="8414396119627470038"><ph name="SITE_ETLD_PLUS_ONE"/> oturumunu <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/> ile açın</translation>
 <translation id="8415120635186642416">Herhangi bir konuda araştırma yapın</translation>
@@ -9845,7 +9845,7 @@ Anahtar dosyanızı güvenli bir yerde saklayın. Uzantınızın yeni sürümler
 <translation id="8571213806525832805">Son 4 hafta</translation>
 <translation id="8571323456914890254">Bölünmüş görünümde aç</translation>
 <translation id="8571687764447439720">Kerberos bileti ekle</translation>
-<translation id="8572052284359771939">Ziyaret ettiğiniz sitelerin URL'lerinin yanı sıra sayfa içeriği, indirmeler, uzantı etkinliği ve sistem bilgilerinin küçük bir örneğini Brave Güvenli Tarama'ya göndererek bunların zararlı olup olmadığını kontrol eder.</translation>
+<translation id="8572052284359771939">Ziyaret ettiğiniz sitelerin URL'lerinin yanı sıra sayfa içeriği, indirmeler, uzantı etkinliği ve sistem bilgilerinin küçük bir örneğini Crux Güvenli Tarama'ya göndererek bunların zararlı olup olmadığını kontrol eder.</translation>
 <translation id="8573111744706778015">"ươ" karakterlerini kullanmak için "uo7" yazın</translation>
 <translation id="8574990355410201600"><ph name="HOST"/> sitesinde sese her zaman izin ver</translation>
 <translation id="8575286410928791436">Çıkmak için <ph name="KEY_EQUIVALENT"/> tuşunu basılı tutun.</translation>
@@ -9900,7 +9900,7 @@ Anahtar dosyanızı güvenli bir yerde saklayın. Uzantınızın yeni sürümler
 <translation id="8619803522055190423">Gölge</translation>
 <translation id="8620206585293032550">Etkin olmayan sekmelerin görünümü</translation>
 <translation id="8621979332865976405">Tüm ekranınızı paylaşın</translation>
-<translation id="6089523089512126744">Brave Arama AI Modu ve bağlı uygulamalar</translation>
+<translation id="6565234141488818996">Crux Arama AI Modu ve bağlı uygulamalar</translation>
 <translation id="8624944202475729958"><ph name="PROFILE_NAME"/>: <ph name="ERROR_DESCRIPTION"/></translation>
 <translation id="8625124982056504555">ChromeOS cihaz ve bileşen seri numaralarını okuma</translation>
 <translation id="862542460444371744">&amp;Uzantılar</translation>
@@ -9915,7 +9915,7 @@ Anahtar dosyanızı güvenli bir yerde saklayın. Uzantınızın yeni sürümler
 <translation id="8631032106121706562">Çiçek</translation>
 <translation id="8632104508818855045">Daha Önce <ph name="ORIGIN"/> Adresinde Uzantılara İzin Vermemeyi Seçtiniz</translation>
 <translation id="8633025649649592204">Son işlem</translation>
-<translation id="423702950449472136">Brave Uygulamalarının eski sürümleri Aralık 2022'den sonra Linux cihazlarda açılmayacaktır. Yeni bir sürümün olup olmadığını kontrol edebilirsiniz.</translation>
+<translation id="423702950449472136">Crux Uygulamalarının eski sürümleri Aralık 2022'den sonra Linux cihazlarda açılmayacaktır. Yeni bir sürümün olup olmadığını kontrol edebilirsiniz.</translation>
 <translation id="8634348081024879304">Sanal kartınızı artık Google Pay'de kullanamazsınız. <ph name="BEGIN_LINK"/>Sanal kartlar hakkında bilgi<ph name="END_LINK"/></translation>
 <translation id="8634703204743010992">ChromeOS Sanal Klavye</translation>
 <translation id="8635399646025169806">Sekme grubu tutulsun mu?</translation>
@@ -9930,7 +9930,7 @@ Anahtar dosyanızı güvenli bir yerde saklayın. Uzantınızın yeni sürümler
 <translation id="8642577642520207435"><ph name="APP_NAME"/> kamera izni</translation>
 <translation id="8642900771896232685">2 saniye</translation>
 <translation id="8642947597466641025">Metni Büyüt</translation>
-<translation id="6529597483902964581"><ph name="FILE_NAME"/> tehlikeli olabilir. Dosya taranmak üzere Brave Gelişmiş Koruma'ya gönderilsin mi?</translation>
+<translation id="6529597483902964581"><ph name="FILE_NAME"/> tehlikeli olabilir. Dosya taranmak üzere Crux Gelişmiş Koruma'ya gönderilsin mi?</translation>
 <translation id="864423554496711319">Hesabınıza kaydedilen cihazlar</translation>
 <translation id="8644655801811752511">Bu güvenlik anahtarı sıfırlanamıyor Anahtarı, takar takmaz hemen sıfırlamayı deneyin.</translation>
 <translation id="8645354835496065562">Sensör erişimine izin vermeye devam et</translation>
@@ -9961,7 +9961,7 @@ Anahtar dosyanızı güvenli bir yerde saklayın. Uzantınızın yeni sürümler
 <translation id="8662671328352114214"><ph name="TYPE"/> ağına katılın</translation>
 <translation id="8662795692588422978">Kişi</translation>
 <translation id="8662911384982557515">Ana sayfanızı <ph name="HOME_PAGE"/> olarak değiştirme</translation>
-<translation id="8662978096466608964">Brave duvar kağıdını ayarlayamıyor.</translation>
+<translation id="8662978096466608964">Crux duvar kağıdını ayarlayamıyor.</translation>
 <translation id="8663099077749055505"><ph name="HOST"/> ana makinesinde otomatik olarak birden fazla dosya indirmeyi her zaman engelle</translation>
 <translation id="8664389313780386848">&amp;Sayfa kaynağını görüntüle</translation>
 <translation id="8665110742939124773">Girdiğiniz erişim kodu yanlış. Tekrar deneyin.</translation>
@@ -9989,7 +9989,7 @@ Anahtar dosyanızı güvenli bir yerde saklayın. Uzantınızın yeni sürümler
 <translation id="8678538439778360739">Veriler, <ph name="TIME"/> itibarıyla senkronizasyon parolanızla şifrelendi. Google Pay'deki adresler ve ödeme yöntemleri bu kapsamda değildir.</translation>
 <translation id="8678933587484842200">Bu uygulamanın nasıl başlatılmasını istersiniz?</translation>
 <translation id="8679054765393461130">Ağ seçim listesi oluşturmak kablosuz ağdan sık sık tarama yapılmasını tetikleyerek kablosuz ağınızın performansını etkileyebilir.</translation>
-<translation id="4251909665067750757">Tüm cihazlarınızdaki sekmeleri, geçmişi ve diğer ayarları almak için oturum açın. Brave hizmetlerinizde de otomatik olarak oturum açarsınız.</translation>
+<translation id="4251909665067750757">Tüm cihazlarınızdaki sekmeleri, geçmişi ve diğer ayarları almak için oturum açın. Crux hizmetlerinizde de otomatik olarak oturum açarsınız.</translation>
 <translation id="8681886425883659911">Araya giren veya yanıltıcı reklamlar gösterdiği bilinen sitelerdeki reklamlar engellenir</translation>
 <translation id="8682730193597992579"><ph name="PRINTER_NAME"/> bağlandı ve hazır</translation>
 <translation id="8683720831806477407">Güncelleyici Kapsamı</translation>
@@ -10252,7 +10252,7 @@ Yüklü yazılımlar, dosyalar, tarayıcınız, cihazın işletim sistemi ve IP 
 <translation id="8877448029301136595">[üst dizin]</translation>
 <translation id="8879284080359814990">&amp;Sekme Olarak Göster</translation>
 <translation id="8879921471468674457">Oturum açma bilgilerini hatırla.</translation>
-<translation id="1470846537074844955">Bu sayfayı Brave'da a&amp;ra...</translation>
+<translation id="1470846537074844955">Bu sayfayı Crux'da a&amp;ra...</translation>
 <translation id="8880054210564666174">Kişi listesi indirilemedi. Lütfen ağ bağlantınızı kontrol edip <ph name="LINK_BEGIN"/>tekrar deneyin<ph name="LINK_END"/>.</translation>
 <translation id="8881020143150461183">Lütfen tekrar deneyin. Teknik destek için <ph name="CARRIER_NAME"/> ile iletişime geçin.</translation>
 <translation id="8881641623099832249">Bu hesapla Gemini kullanılamaz</translation>
@@ -10355,7 +10355,7 @@ Yüklü yazılımlar, dosyalar, tarayıcınız, cihazın işletim sistemi ve IP 
 <translation id="8963117664422609631">Site ayarlarına gidin</translation>
 <translation id="8964927371396953727">Şifreleri kullanmak ve <ph name="ACCOUNT_EMAIL"/> hesabınıza kaydetmek için kimliğinizi doğrulayın</translation>
 <translation id="8965037249707889821">Eski şifreyi girin</translation>
-<translation id="3683930175091707015">Uzantı mı geliştiriyorsunuz? Brave uzantısı geliştirici belgeleri ile <ph name="BEGIN_LINK"/>Yenilikler<ph name="END_LINK"/>'den haberdar olun.</translation>
+<translation id="3683930175091707015">Uzantı mı geliştiriyorsunuz? Crux uzantısı geliştirici belgeleri ile <ph name="BEGIN_LINK"/>Yenilikler<ph name="END_LINK"/>'den haberdar olun.</translation>
 <translation id="8967427617812342790">Okuma listesine ekle</translation>
 <translation id="8968527460726243404">ChromeOS Sistemi Görsel Yazıcı</translation>
 <translation id="8968766641738584599">Kartı kaydet</translation>
@@ -10434,7 +10434,7 @@ Yüklü yazılımlar, dosyalar, tarayıcınız, cihazın işletim sistemi ve IP 
 <translation id="9011393886518328654">Sürüm notları</translation>
 <translation id="9012013036616593083">Gemini şu anda kullanılamıyor. Daha sonra tekrar deneyin.</translation>
 <translation id="9012122671773859802">Fare hareket ederken ekranı sürekli olarak taşı</translation>
-<translation id="9012585441087414258">Tehlikeli olduğu bilinen web siteleri, indirmeler ve uzantılara karşı koruma sağlar. Bir sayfa şüpheli işlem gerçekleştirirse URL'ler ve sayfa içeriğinin bir kısmı Brave Güvenli Tarama'ya gönderilir.</translation>
+<translation id="9012585441087414258">Tehlikeli olduğu bilinen web siteleri, indirmeler ve uzantılara karşı koruma sağlar. Bir sayfa şüpheli işlem gerçekleştirirse URL'ler ve sayfa içeriğinin bir kısmı Crux Güvenli Tarama'ya gönderilir.</translation>
 <translation id="9014206344398081366">ChromeVox eğitimi</translation>
 <translation id="9014674417732091912"><ph name="ROW_NUMBER"/>. satıra taşındı</translation>
 <translation id="9015111999662965458">Kuruluşunuzun, bu cihazın güvenli bir şekilde kullanıldığından emin olmak için işletim sistemi, tarayıcısı, ayarları ve cihazda hangi yazılımların yüklü olduğu ile ilgili bilgileri görmesi gerekebilir</translation>
@@ -10478,7 +10478,7 @@ Yüklü yazılımlar, dosyalar, tarayıcınız, cihazın işletim sistemi ve IP 
 <translation id="9042827002460091668">İnternet bağlantınızı kontrol edip tekrar deneyin</translation>
 <translation id="9042893549633094279">Gizlilik ve güvenlik</translation>
 <translation id="9043264199499366189">ChromeOS Flex sistem etkinliklerine abone olma</translation>
-<translation id="41663655423711542">Brave Engelliler İçin Destek Ekibi'ne ulaşın</translation>
+<translation id="41663655423711542">Crux Engelliler İçin Destek Ekibi'ne ulaşın</translation>
 <translation id="9044646465488564462">Şu ağa bağlanamadı: <ph name="DETAILS"/></translation>
 <translation id="9045160989383249058">Okuma listeniz yeni yan panele taşındı. Buradan deneyin.</translation>
 <translation id="9048745018038487540">Tüm yazı tiplerini seç</translation>
@@ -10612,7 +10612,7 @@ Yüklü yazılımlar, dosyalar, tarayıcınız, cihazın işletim sistemi ve IP 
 <translation id="9148058034647219655">Çıkış</translation>
 <translation id="9148126808321036104">Tekrar oturum açın</translation>
 <translation id="9148963623915467028">Bu site konumunuza erişebilir.</translation>
-<translation id="8612843065211540810">Brave'a Bu Sayfa Hakkında Soru Sor</translation>
+<translation id="8612843065211540810">Crux'a Bu Sayfa Hakkında Soru Sor</translation>
 <translation id="9149866541089851383">Düzenle...</translation>
 <translation id="9150045010208374699">Kameranızı kullanma</translation>
 <translation id="9150079578948279438">Profil kaldırılamadı. Lütfen tekrar deneyin veya teknik destek için operatörünüzle iletişime geçin.</translation>
@@ -10631,7 +10631,7 @@ Yüklü yazılımlar, dosyalar, tarayıcınız, cihazın işletim sistemi ve IP 
     <ph name="BEGIN_LIST"/>
       <ph name="LIST_ITEM"/>Ağ kablolarını, modemi ve yönlendiriciyi kontrol etme
       <ph name="LIST_ITEM"/>Kablosuz ağa tekrar bağlanma
-      <ph name="LIST_ITEM"/>Brave Bağlantı Teşhisi'ni çalıştırma
+      <ph name="LIST_ITEM"/>Crux Bağlantı Teşhisi'ni çalıştırma
     <ph name="END_LIST"/></translation>
 <translation id="9161172953291434881">Verilerinize erişmesi konusunda bu siteye güveniyor musunuz?</translation>
 <translation id="9165856803582999927"><ph name="APP_NAME"/> için geçiş anahtarınızı oluşturup kaydetmek istediğiniz cihazın kamerasıyla bu QR kodunu tarayın</translation>
@@ -10657,14 +10657,14 @@ Yüklü yazılımlar, dosyalar, tarayıcınız, cihazın işletim sistemi ve IP 
 <translation id="9179524979050048593">Oturum açma ekranı kullanıcı adı</translation>
 <translation id="9180380851667544951">Site, ekranınızı paylaşabilir</translation>
 <translation id="9180847522826713506">Şifrenizi görüntülemek ya da bununla ilgili bir not eklemek için anahtar simgesini tıklayın</translation>
-<translation id="9183302530794969518">Brave Dokümanlar</translation>
+<translation id="9183302530794969518">Crux Dokümanlar</translation>
 <translation id="918352324374649435">{COUNT,plural, =1{Uygulama}other{# uygulama}}</translation>
 <translation id="9185698642371842814">AI Modu'nda sor</translation>
 <translation id="9186743636216815027">{NUM_APPS,plural,offset:2 =1{Yöneticiniz, <ph name="APP0_NAME"/> ile ekranınızı kaydedebilir. Kayıt başladığında bilgilendirilmezsiniz.}=2{Yöneticiniz, <ph name="APP0_NAME"/> ve <ph name="APP1_NAME"/> ile ekranınızı kaydedebilir. Kayıt başladığında bilgilendirilmezsiniz.}=3{Yöneticiniz <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> ve diğer 1 uygulamayla ekranınızı kaydedebilir. Kayıt başladığında bilgilendirilmezsiniz.}other{Yöneticiniz <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> ve diğer # uygulamayla ekranınızı kaydedebilir. Kayıt başladığında bilgilendirilmezsiniz.}}</translation>
 <translation id="9187967020623675250">Tuşlar eşleşmiyor. <ph name="RESPONSE"/> için herhangi bir tuşa basın.</translation>
 <translation id="9192019773545828776">Cihazınızı ekrana bakmadan kullanabilmek için sözlü geri bildirimleri dinleyin. Braille geri bildirimi, bağlı bir cihazla kullanılabilir. ChromeVox'u açmak ve kapatmak için Ctrl + Alt + Z tuşlarını kullanın. Gezinmek için Arama + Sol ok veya Sağ ok tuşlarını kullanın. Seçmek (etkinleştirmek) için Arama + Boşluk tuşlarını kullanın.</translation>
-<translation id="6436745840109002184">Kuruluşunuz, Brave Hesabınıza kaydetme işlemini kısıtladığında sekme gruplarını paylaşamaz veya bunlara katılamazsınız</translation>
-<translation id="9197456336762295195">Brave.com için geçiş anahtarınızın bulunduğu cihazın kamerasıyla bu QR kodunu tarayın</translation>
+<translation id="6436745840109002184">Kuruluşunuz, Crux Hesabınıza kaydetme işlemini kısıtladığında sekme gruplarını paylaşamaz veya bunlara katılamazsınız</translation>
+<translation id="9197456336762295195">Crux.com için geçiş anahtarınızın bulunduğu cihazın kamerasıyla bu QR kodunu tarayın</translation>
 <translation id="919840898042157087">Statik hareket</translation>
 <translation id="9199503643457729322">Gizlilik Rehberi'nden ayrılmak için tıklayın.</translation>
 <translation id="9199695835892108985">Tüm seri bağlantı noktası izinleri sıfırlansın mı?</translation>
@@ -10743,15 +10743,15 @@ Yüklü yazılımlar, dosyalar, tarayıcınız, cihazın işletim sistemi ve IP 
 <translation id="961856697154696964">Tarama verilerini sil</translation>
 <translation id="962802172452141067">Yer işareti klasör ağacı</translation>
 <translation id="963000966785016697">Resmi <ph name="VISUAL_SEARCH_PROVIDER"/> ile ara</translation>
-<translation id="964286338916298286">BT yöneticiniz cihazınızda Brave Ekstraları'nı devre dışı bırakmış.</translation>
+<translation id="964286338916298286">BT yöneticiniz cihazınızda Crux Ekstraları'nı devre dışı bırakmış.</translation>
 <translation id="964790508619473209">Ekran düzenlemesi</translation>
-<translation id="1959581454088301212">Brave'a önceki sekme hakkında soru sor: <ph name="TAB_TITLE"/></translation>
+<translation id="1959581454088301212">Crux'a önceki sekme hakkında soru sor: <ph name="TAB_TITLE"/></translation>
 <translation id="2319987523713598165">Crux Cast ile ilgili bir sorun bildir</translation>
 <translation id="966588271015727539">Bluetooth braille ekran seçin</translation>
 <translation id="96756691973639907"><ph name="MODULE_NAME"/> ile ilgili diğer işlemler</translation>
 <translation id="967624055006145463">Depolanan veriler</translation>
 <translation id="96774243435178359">Yönetilen yazıcılar</translation>
-<translation id="967745417352972504"><ph name="BEGIN_LINK_PAYMENT_METHODS"/>Ödeme yöntemlerini<ph name="END_LINK_PAYMENT_METHODS"/> ve bağlılık kartları, kimlikler ve teklifler gibi <ph name="BEGIN_LINK_PASSES"/>kartları<ph name="END_LINK_PASSES"/> eklemek veya yönetmek için Brave Cüzdan'ı ziyaret edin</translation>
+<translation id="967745417352972504"><ph name="BEGIN_LINK_PAYMENT_METHODS"/>Ödeme yöntemlerini<ph name="END_LINK_PAYMENT_METHODS"/> ve bağlılık kartları, kimlikler ve teklifler gibi <ph name="BEGIN_LINK_PASSES"/>kartları<ph name="END_LINK_PASSES"/> eklemek veya yönetmek için Crux Cüzdan'ı ziyaret edin</translation>
 <translation id="968000525894980488">Google Play hizmetlerini açın.</translation>
 <translation id="968037381421390582">Ya&amp;pıştır ve “<ph name="SEARCH_TERMS"/>” Sorgusunu Ara</translation>
 <translation id="969096075394517431">Dilleri değiştir</translation>
@@ -10789,7 +10789,7 @@ Yüklü yazılımlar, dosyalar, tarayıcınız, cihazın işletim sistemi ve IP 
 <translation id="995755448277384931">IBAN ekleyin</translation>
 <translation id="996250603853062861">Güvenli bağlantı oluşturuluyor...</translation>
 <translation id="997143476478634194">Ziyaret ettiğinizde siteler otomatik olarak bu ayarı uygular. Siteler genellikle son dakika haberleri veya sohbet mesajları konusunda sizi bilgilendirmek için bildirim gönderir.</translation>
-<translation id="3285581355655524751">Wi-Fi Senkronizasyonu'nu kullanmak için <ph name="LINK1_BEGIN"/>Brave Senkronizasyonu<ph name="LINK1_END"/>'nu açın. <ph name="LINK2_BEGIN"/>Daha fazla bilgi<ph name="LINK2_END"/></translation>
+<translation id="6403455764917686926">Wi-Fi Senkronizasyonu'nu kullanmak için <ph name="LINK1_BEGIN"/>Crux Senkronizasyonu<ph name="LINK1_END"/>'nu açın. <ph name="LINK2_BEGIN"/>Daha fazla bilgi<ph name="LINK2_END"/></translation>
 <translation id="998347228911661591">Sekme gruplarınızı senkronize edin</translation>
 <translation id="998747458861718449">İ&amp;ncele</translation>
 <translation id="998852291477823323">Yapılandırılmış politikalar nedeniyle işleme izin verilmedi.</translation>

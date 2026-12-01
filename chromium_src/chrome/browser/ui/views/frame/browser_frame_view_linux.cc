@@ -3,6 +3,6 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/frame/brave_opaque_browser_frame_view.h"
+#include "crux/browser/ui/views/frame/crux_opaque_browser_frame_view.h"
 
 #include <chrome/browser/ui/views/frame/browser_frame_view_linux.cc>

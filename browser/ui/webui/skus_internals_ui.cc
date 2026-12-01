@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/webui/skus_internals_ui.h"
+#include "crux/browser/ui/webui/skus_internals_ui.h"
 
 #include <memory>
 #include <string_view>
@@ -18,28 +18,28 @@
 #include "base/notimplemented.h"
 #include "base/strings/utf_string_conversions.h"
 #include "base/task/thread_pool.h"
-#include "brave/browser/brave_browser_process.h"
-#include "brave/browser/skus/skus_service_factory.h"
-#include "brave/browser/ui/webui/brave_webui_source.h"
-#include "brave/components/brave_vpn/common/buildflags/buildflags.h"
-#include "brave/components/skus/browser/pref_names.h"
-#include "brave/components/skus/browser/resources/grit/skus_internals_generated_map.h"
-#include "brave/components/skus/common/skus_sdk.mojom.h"
+#include "crux/browser/crux_browser_process.h"
+#include "crux/browser/skus/skus_service_factory.h"
+#include "crux/browser/ui/webui/crux_webui_source.h"
+#include "crux/components/crux_vpn/common/buildflags/buildflags.h"
+#include "crux/components/skus/browser/pref_names.h"
+#include "crux/components/skus/browser/resources/grit/skus_internals_generated_map.h"
+#include "crux/components/skus/common/skus_sdk.mojom.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/select_file_policy/chrome_select_file_policy.h"
-#include "components/grit/brave_components_resources.h"
+#include "components/grit/crux_components_resources.h"
 #include "components/prefs/pref_service.h"
 #include "content/public/browser/web_contents.h"
 #include "content/public/browser/web_ui.h"
 #include "ui/base/clipboard/scoped_clipboard_writer.h"
 #include "ui/shell_dialogs/selected_file_info.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
-#include "brave/browser/brave_vpn/brave_vpn_service_factory.h"
-#include "brave/components/brave_vpn/browser/brave_vpn_service.h"
-#include "brave/components/brave_vpn/common/brave_vpn_utils.h"
-#include "brave/components/brave_vpn/common/pref_names.h"
+#if BUILDFLAG(ENABLE_CRUX_VPN)
+#include "crux/browser/crux_vpn/crux_vpn_service_factory.h"
+#include "crux/components/crux_vpn/browser/crux_vpn_service.h"
+#include "crux/components/crux_vpn/common/crux_vpn_utils.h"
+#include "crux/components/crux_vpn/common/pref_names.h"
 #endif
 
 namespace {
@@ -88,17 +88,17 @@ void SkusInternalsUI::GetSkusState(GetSkusStateCallback callback) {
 
 void SkusInternalsUI::GetVpnState(GetVpnStateCallback callback) {
   base::DictValue dict;
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
+#if BUILDFLAG(ENABLE_CRUX_VPN)
 #if !BUILDFLAG(IS_ANDROID)
   dict.Set("Last connection error", GetLastVPNConnectionError());
 #endif
   auto* profile = Profile::FromWebUI(web_ui());
-  if (!brave_vpn::IsBraveVPNEnabled(profile->GetPrefs())) {
+  if (!crux_vpn::IsCruxVPNEnabled(profile->GetPrefs())) {
     dict.Set("Order", base::DictValue());
   } else {
     auto order_info = GetOrderInfo("vpn.");
     order_info.Set(
-        "env", local_state_->GetString(brave_vpn::prefs::kBraveVPNEnvironment));
+        "env", local_state_->GetString(crux_vpn::prefs::kCruxVPNEnvironment));
     dict.Set("Order", std::move(order_info));
   }
 #endif
@@ -163,15 +163,15 @@ base::DictValue SkusInternalsUI::GetOrderInfo(
 }
 
 void SkusInternalsUI::ResetSkusState() {
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
+#if BUILDFLAG(ENABLE_CRUX_VPN)
   // VPN service caches credentials. It should be cleared also
   // when skus state is reset. Otherwise, vpn service is still
   // in purchased state.
   auto* profile = Profile::FromWebUI(web_ui());
-  if (brave_vpn::IsBraveVPNEnabled(profile->GetPrefs())) {
-    brave_vpn::ClearSubscriberCredential(local_state_);
+  if (crux_vpn::IsCruxVPNEnabled(profile->GetPrefs())) {
+    crux_vpn::ClearSubscriberCredential(local_state_);
     if (auto* service =
-            brave_vpn::BraveVpnServiceFactory::GetForProfile(profile)) {
+            crux_vpn::CruxVpnServiceFactory::GetForProfile(profile)) {
       service->ReloadPurchasedState();
     }
   }
@@ -230,10 +230,10 @@ void SkusInternalsUI::FileSelectionCanceled() {
 
 std::string SkusInternalsUI::GetLastVPNConnectionError() const {
   std::string error;
-#if BUILDFLAG(ENABLE_BRAVE_VPN) && !BUILDFLAG(IS_ANDROID)
+#if BUILDFLAG(ENABLE_CRUX_VPN) && !BUILDFLAG(IS_ANDROID)
   auto* profile = Profile::FromWebUI(web_ui());
   if (auto* service =
-          brave_vpn::BraveVpnServiceFactory::GetForProfile(profile)) {
+          crux_vpn::CruxVpnServiceFactory::GetForProfile(profile)) {
     error = service->GetLastConnectionError();
   }
 #endif
@@ -244,11 +244,11 @@ std::string SkusInternalsUI::GetSkusStateAsString() const {
   const auto& skus_state = local_state_->GetDict(skus::prefs::kSkusState);
   base::DictValue dict;
 
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
+#if BUILDFLAG(ENABLE_CRUX_VPN)
   auto* profile = Profile::FromWebUI(web_ui());
-  if (brave_vpn::IsBraveVPNEnabled(profile->GetPrefs())) {
+  if (crux_vpn::IsCruxVPNEnabled(profile->GetPrefs())) {
     dict.Set("env",
-             local_state_->GetString(brave_vpn::prefs::kBraveVPNEnvironment));
+             local_state_->GetString(crux_vpn::prefs::kCruxVPNEnvironment));
   }
 #endif
 

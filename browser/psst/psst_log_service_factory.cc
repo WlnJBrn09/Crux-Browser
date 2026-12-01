@@ -3,12 +3,12 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/psst/psst_log_service_factory.h"
+#include "crux/browser/psst/psst_log_service_factory.h"
 
 #include "base/feature_list.h"
 #include "base/no_destructor.h"
-#include "brave/components/psst/core/browser/psst_log_service.h"
-#include "brave/components/psst/core/common/features.h"
+#include "crux/components/psst/core/browser/psst_log_service.h"
+#include "crux/components/psst/core/common/features.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/profiles/profile_selections.h"
 #include "content/public/browser/browser_context.h"

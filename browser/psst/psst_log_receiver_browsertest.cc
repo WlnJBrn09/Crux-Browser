@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/psst/psst_log_receiver.h"
+#include "crux/browser/psst/psst_log_receiver.h"
 
 #include <string>
 #include <vector>
@@ -13,10 +13,10 @@
 #include "base/test/run_until.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/test/values_test_util.h"
-#include "brave/browser/psst/psst_log_service_factory.h"
-#include "brave/components/psst/core/browser/psst_log_service.h"
-#include "brave/components/psst/core/common/constants.h"
-#include "brave/components/psst/core/common/features.h"
+#include "crux/browser/psst/psst_log_service_factory.h"
+#include "crux/components/psst/core/browser/psst_log_service.h"
+#include "crux/components/psst/core/common/constants.h"
+#include "crux/components/psst/core/common/features.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/common/chrome_isolated_world_ids.h"
 #include "chrome/test/base/chrome_test_utils.h"
@@ -82,7 +82,7 @@ class PsstLogReceiverBrowserTest : public PlatformBrowserTest {
       const std::string& script) {
     return content::EvalJs(target, script,
                            content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                           ISOLATED_WORLD_ID_BRAVE_PSST);
+                           ISOLATED_WORLD_ID_CRUX_PSST);
   }
 
   // The native half of the flow logs to the same timeline while navigating, so

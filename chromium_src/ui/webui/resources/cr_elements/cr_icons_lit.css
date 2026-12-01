@@ -11,9 +11,9 @@
  * #css_wrapper_metadata_end */
 
 .icon-folder-open {
-  --cr-icon-image: url(//resources/brave-icons/folder.svg);
+  --cr-icon-image: url(//resources/crux-icons/folder.svg);
 }
 
 .icon-edit {
-  --cr-icon-image: url(//resources/brave-icons/edit-pencil.svg);
+  --cr-icon-image: url(//resources/crux-icons/edit-pencil.svg);
 }

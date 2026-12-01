@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_LOCAL_AI_CORE_ON_DEVICE_SPEECH_MODELS_COMPONENT_INSTALLER_H_
-#define BRAVE_COMPONENTS_LOCAL_AI_CORE_ON_DEVICE_SPEECH_MODELS_COMPONENT_INSTALLER_H_
+#ifndef CRUX_COMPONENTS_LOCAL_AI_CORE_ON_DEVICE_SPEECH_MODELS_COMPONENT_INSTALLER_H_
+#define CRUX_COMPONENTS_LOCAL_AI_CORE_ON_DEVICE_SPEECH_MODELS_COMPONENT_INSTALLER_H_
 
 #include <cstdint>
 #include <string>
@@ -14,7 +14,7 @@
 #include "base/functional/callback.h"
 #include "base/memory/raw_ptr.h"
 #include "base/values.h"
-#include "brave/components/local_ai/core/on_device_speech_models_state.h"
+#include "crux/components/local_ai/core/on_device_speech_models_state.h"
 #include "components/component_updater/component_installer.h"
 #include "components/component_updater/component_updater_service.h"
 #include "components/update_client/update_client.h"
@@ -31,14 +31,14 @@ class ComponentUpdateService;
 
 namespace local_ai {
 
-// Component ids of Brave's on-device speech recognition models, each derived
+// Component ids of Crux's on-device speech recognition models, each derived
 // from the public key its component is signed with.
 inline constexpr char kOnDeviceSpeechEnglishModelComponentId[] =
     "nhkekccefdppopbldokibkoegppanbba";
 inline constexpr char kOnDeviceSpeechMultilingualModelComponentId[] =
     "gcanmpgghlnodnjdmialcjddcnloedij";
 
-// Component Updater policy for one of Brave's on-device speech recognition
+// Component Updater policy for one of Crux's on-device speech recognition
 // models. Exposed for testing - follows upstream Chromium pattern.
 class OnDeviceSpeechModelsComponentInstallerPolicy
     : public component_updater::ComponentInstallerPolicy {
@@ -70,7 +70,7 @@ class OnDeviceSpeechModelsComponentInstallerPolicy
   void GetHash(std::vector<uint8_t>* hash) const override;
   std::string GetName() const override;
   update_client::InstallerAttributes GetInstallerAttributes() const override;
-  bool IsBraveComponent() const override;
+  bool IsCruxComponent() const override;
 
  private:
   const OnDeviceSpeechModel model_;
@@ -78,16 +78,16 @@ class OnDeviceSpeechModelsComponentInstallerPolicy
 };
 
 // Called once, while components are registered at startup. Sets up a
-// registrar per model, which from then on follows the `kBraveLocalAIEnabled`
-// master switch, `kBraveOnDeviceSpeechRecognition` and the model's own enabled
+// registrar per model, which from then on follows the `kCruxLocalAIEnabled`
+// master switch, `kCruxOnDeviceSpeechRecognition` and the model's own enabled
 // pref (`GetOnDeviceSpeechModelEnabledPref`) for the rest of the session. The
-// multilingual registrar also follows `kBraveOnDeviceSpeechMultilingual`. Each
+// multilingual registrar also follows `kCruxOnDeviceSpeechMultilingual`. Each
 // registers its model only while that model is enabled, and otherwise takes
-// it back off disk. Turning the switch or `kBraveOnDeviceSpeechRecognition` off
-// also clears both enabled prefs. `kBraveOnDeviceSpeechMultilingual` off clears
+// it back off disk. Turning the switch or `kCruxOnDeviceSpeechRecognition` off
+// also clears both enabled prefs. `kCruxOnDeviceSpeechMultilingual` off clears
 // only the multilingual pref.
 //
-// Brave Origin manages the switch and verifies the purchase asynchronously, so
+// Crux Origin manages the switch and verifies the purchase asynchronously, so
 // its value can land after components are registered, which is why the switch
 // is followed rather than read once.
 //
@@ -108,7 +108,7 @@ void ShutdownOnDeviceSpeechModelsComponentRegistration();
 // the updater to download one that is not. Safe to call repeatedly.
 // `callback` runs once, asynchronously, with whether `model` ended up
 // installed, even when nothing is registered, which is the case while the
-// feature or the master switch is off, while `kBraveOnDeviceSpeechMultilingual`
+// feature or the master switch is off, while `kCruxOnDeviceSpeechMultilingual`
 // is off for the multilingual model, while `model` is not enabled
 // (`GetOnDeviceSpeechModelEnabledPref`), or before
 // `ManageOnDeviceSpeechModelsComponentRegistration` has run.
@@ -118,4 +118,4 @@ void MaybeRegisterOnDeviceSpeechModelsComponent(
 
 }  // namespace local_ai
 
-#endif  // BRAVE_COMPONENTS_LOCAL_AI_CORE_ON_DEVICE_SPEECH_MODELS_COMPONENT_INSTALLER_H_
+#endif  // CRUX_COMPONENTS_LOCAL_AI_CORE_ON_DEVICE_SPEECH_MODELS_COMPONENT_INSTALLER_H_

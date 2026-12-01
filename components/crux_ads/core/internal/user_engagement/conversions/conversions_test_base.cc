@@ -1,0 +1,51 @@
+/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this file,
+ * You can obtain one at https://mozilla.org/MPL/2.0/. */
+
+#include "crux/components/crux_ads/core/internal/user_engagement/conversions/conversions_test_base.h"
+
+#include <utility>
+
+#include "base/test/gmock_callback_support.h"
+#include "crux/components/crux_ads/core/internal/common/test/test_base.h"
+#include "crux/components/crux_ads/core/internal/user_engagement/ad_events/test/ad_event_test_util.h"
+#include "crux/components/crux_ads/core/internal/user_engagement/conversions/conversion/conversion_info.h"  // IWYU pragma: keep
+#include "crux/components/crux_ads/core/internal/user_engagement/conversions/conversions.h"
+#include "crux/components/crux_ads/core/public/ad_units/ad_info.h"
+
+namespace crux_ads::test {
+
+CruxAdsConversionsTestBase::CruxAdsConversionsTestBase() = default;
+
+CruxAdsConversionsTestBase::~CruxAdsConversionsTestBase() = default;
+
+void CruxAdsConversionsTestBase::SetUp() {
+  TestBase::SetUp();
+
+  conversions_ = std::make_unique<Conversions>();
+  conversions_->AddObserver(&conversions_observer_mock_);
+}
+
+void CruxAdsConversionsTestBase::TearDown() {
+  conversions_->RemoveObserver(&conversions_observer_mock_);
+
+  TestBase::TearDown();
+}
+
+void CruxAdsConversionsTestBase::VerifyOnDidConvertAdExpectation(
+    const AdInfo& ad,
+    ConversionActionType action_type,
+    base::OnceClosure did_convert_ad_closure) {
+  EXPECT_CALL(conversions_observer_mock_,
+              OnDidConvertAd(/*conversion=*/::testing::FieldsAre(
+                  ad.type, ad.creative_instance_id, ad.creative_set_id,
+                  ad.campaign_id, ad.advertiser_id, ad.segment, action_type)))
+      .WillOnce(base::test::RunOnceClosure(std::move(did_convert_ad_closure)));
+}
+
+void CruxAdsConversionsTestBase::VerifyOnDidNotConvertAdExpectation() {
+  EXPECT_CALL(conversions_observer_mock_, OnDidConvertAd).Times(0);
+}
+
+}  // namespace crux_ads::test

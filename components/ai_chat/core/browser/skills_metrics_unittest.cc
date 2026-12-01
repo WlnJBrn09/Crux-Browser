@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/skills_metrics.h"
+#include "crux/components/ai_chat/core/browser/skills_metrics.h"
 
 #include <map>
 #include <optional>
@@ -14,9 +14,9 @@
 #include "base/test/metrics/histogram_tester.h"
 #include "base/test/task_environment.h"
 #include "base/time/time.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/ai_chat/core/common/prefs.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/common/prefs.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/scoped_user_pref_update.h"
 #include "components/prefs/testing_pref_service.h"
@@ -31,9 +31,9 @@ class AIChatSkillsMetricsUnitTest : public testing::Test {
 
   void SetUp() override {
     SkillsMetrics::RegisterPrefs(local_state_.registry());
-    local_state_.registry()->RegisterDictionaryPref(prefs::kBraveAIChatSkills);
+    local_state_.registry()->RegisterDictionaryPref(prefs::kCruxAIChatSkills);
     profile_prefs_.registry()->RegisterDictionaryPref(
-        prefs::kBraveAIChatSkills);
+        prefs::kCruxAIChatSkills);
 
     skills_metrics_ = std::make_unique<SkillsMetrics>(
         &local_state_, &profile_prefs_, &delegate_);
@@ -333,7 +333,7 @@ TEST_F(AIChatSkillsMetricsUnitTest, SkillsCount) {
   histogram_tester_.ExpectBucketCount(kSkillsCountHistogramName, 2, 1);
 
   {
-    ScopedDictPrefUpdate update(&profile_prefs_, prefs::kBraveAIChatSkills);
+    ScopedDictPrefUpdate update(&profile_prefs_, prefs::kCruxAIChatSkills);
     update->Remove(update->begin()->first);
   }
 

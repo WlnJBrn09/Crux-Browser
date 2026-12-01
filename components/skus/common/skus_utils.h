@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_SKUS_COMMON_SKUS_UTILS_H_
-#define BRAVE_COMPONENTS_SKUS_COMMON_SKUS_UTILS_H_
+#ifndef CRUX_COMPONENTS_SKUS_COMMON_SKUS_UTILS_H_
+#define CRUX_COMPONENTS_SKUS_COMMON_SKUS_UTILS_H_
 
 #include <array>
 #include <string>
@@ -21,10 +21,10 @@ inline constexpr auto kSafeOrigins = std::to_array<std::string_view>({
 
 // This version is safe for use outside the renderer. The internal
 // `IsSameOriginWith` check is different than the version in
-// `//brave/components/skus/renderer/skus_utils.h`
+// `//crux/components/skus/renderer/skus_utils.h`
 //
 // See //url/origin.cc
 bool IsSafeOrigin(const GURL& origin);
 }  // namespace skus
 
-#endif  // BRAVE_COMPONENTS_SKUS_COMMON_SKUS_UTILS_H_
+#endif  // CRUX_COMPONENTS_SKUS_COMMON_SKUS_UTILS_H_

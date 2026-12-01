@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/playlist/playlist_add_bubble_view.h"
+#include "crux/browser/ui/views/playlist/playlist_add_bubble_view.h"
 
 #include <utility>
 
@@ -14,12 +14,12 @@
 #include "base/task/sequenced_task_runner.h"
 #include "base/task/task_runner.h"
 #include "base/time/time.h"
-#include "brave/browser/ui/color/brave_color_id.h"
-#include "brave/browser/ui/views/playlist/playlist_bubbles_controller.h"
-#include "brave/browser/ui/views/playlist/playlist_edit_bubble_view.h"
-#include "brave/browser/ui/views/playlist/thumbnail_provider.h"
-#include "brave/components/playlist/content/browser/playlist_tab_helper.h"
-#include "brave/ui/color/nala/nala_color_id.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/browser/ui/views/playlist/playlist_bubbles_controller.h"
+#include "crux/browser/ui/views/playlist/playlist_edit_bubble_view.h"
+#include "crux/browser/ui/views/playlist/thumbnail_provider.h"
+#include "crux/components/playlist/content/browser/playlist_tab_helper.h"
+#include "crux/ui/color/nala/nala_color_id.h"
 #include "chrome/grit/generated_resources.h"
 #include "third_party/skia/include/core/SkColor.h"
 #include "ui/base/l10n/l10n_util.h"
@@ -134,7 +134,7 @@ PlaylistAddBubbleView::PlaylistAddBubbleView(
   scroll_view_->SetDrawOverflowIndicator(false);
   scroll_view_->SetBorder(views::CreateRoundedRectBorder(
       /*thickness=*/1,
-      /*corner_radius=*/4.f, kColorBravePlaylistListBorder));
+      /*corner_radius=*/4.f, kColorCruxPlaylistListBorder));
   scroll_view_->SetVisible(false);
   scroll_view_->SetContents(std::make_unique<views::View>());
   // Fix preferred width. This is for ignoring insets that could be added by

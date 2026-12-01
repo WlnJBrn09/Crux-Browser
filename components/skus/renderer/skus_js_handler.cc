@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/skus/renderer/skus_js_handler.h"
+#include "crux/components/skus/renderer/skus_js_handler.h"
 
 #include <optional>
 #include <tuple>
@@ -23,8 +23,8 @@
 #include "v8/include/cppgc/allocation.h"
 #include "v8/include/v8-cppgc.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
-#include "brave/components/brave_vpn/common/brave_vpn_utils.h"
+#if BUILDFLAG(ENABLE_CRUX_VPN)
+#include "crux/components/crux_vpn/common/crux_vpn_utils.h"
 #endif
 
 namespace skus {
@@ -40,8 +40,8 @@ bool SkusJSHandler::EnsureConnected() {
         skus_service_.BindNewPipeAndPassReceiver());
   }
   bool result = skus_service_.is_bound();
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
-  if (brave_vpn::IsBraveVPNFeatureEnabled()) {
+#if BUILDFLAG(ENABLE_CRUX_VPN)
+  if (crux_vpn::IsCruxVPNFeatureEnabled()) {
     if (!vpn_service_.is_bound()) {
       render_frame()->GetBrowserInterfaceBroker().GetInterface(
           vpn_service_.BindNewPipeAndPassReceiver());
@@ -79,7 +79,7 @@ void SkusJSHandler::Install(content::RenderFrame* render_frame) {
     chrome_obj = chrome_value->ToObject(context).ToLocalChecked();
   }
 
-  // window.chrome.braveSkus
+  // window.chrome.cruxSkus
   SkusJSHandler* handler = cppgc::MakeGarbageCollected<SkusJSHandler>(
       isolate->GetCppHeap()->GetAllocationHandle(), render_frame);
 
@@ -89,14 +89,14 @@ void SkusJSHandler::Install(content::RenderFrame* render_frame) {
 
   chrome_obj
       ->DefineProperty(isolate->GetCurrentContext(),
-                       gin::StringToV8(isolate, "braveSkus"), skus_desc)
+                       gin::StringToV8(isolate, "cruxSkus"), skus_desc)
       .Check();
 }
 
 void SkusJSHandler::OnDestruct() {
 }
 
-// window.chrome.braveSkus.refresh_order
+// window.chrome.cruxSkus.refresh_order
 v8::Local<v8::Promise> SkusJSHandler::RefreshOrder(v8::Isolate* isolate,
                                                    std::string order_id) {
   auto host = render_frame()->GetWebFrame()->GetSecurityOrigin().Host().Utf8();
@@ -151,7 +151,7 @@ void SkusJSHandler::OnRefreshOrder(
   std::ignore = resolver->Resolve(context, local_result);
 }
 
-// window.chrome.braveSkus.fetch_order_credentials
+// window.chrome.cruxSkus.fetch_order_credentials
 v8::Local<v8::Promise> SkusJSHandler::FetchOrderCredentials(
     v8::Isolate* isolate,
     std::string order_id) {
@@ -201,7 +201,7 @@ void SkusJSHandler::OnFetchOrderCredentials(
   }
 }
 
-// window.chrome.braveSkus.prepare_credentials_presentation
+// window.chrome.cruxSkus.prepare_credentials_presentation
 v8::Local<v8::Promise> SkusJSHandler::PrepareCredentialsPresentation(
     v8::Isolate* isolate,
     std::string domain,
@@ -248,7 +248,7 @@ void SkusJSHandler::OnPrepareCredentialsPresentation(
   std::ignore = resolver->Resolve(context, result);
 }
 
-// window.chrome.braveSkus.credential_summary
+// window.chrome.cruxSkus.credential_summary
 v8::Local<v8::Promise> SkusJSHandler::CredentialSummary(v8::Isolate* isolate,
                                                         std::string domain) {
   if (!EnsureConnected())
@@ -299,7 +299,7 @@ void SkusJSHandler::OnCredentialSummary(
     return;
   }
 
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
+#if BUILDFLAG(ENABLE_CRUX_VPN)
   if (vpn_service_.is_bound()) {
     vpn_service_->LoadPurchasedState(domain);
   }

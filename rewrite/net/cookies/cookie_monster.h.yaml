@@ -7,7 +7,7 @@ substitutions:
   - description: |
       Rename CookieMonster to CookieMonster_ChromiumImpl
 
-      This lets Brave shadow the upstream class with its own `net::CookieMonster`
+      This lets Crux shadow the upstream class with its own `net::CookieMonster`
       that reuses the name and derives from the renamed upstream class.
     rename_class:
       class_name: CookieMonster

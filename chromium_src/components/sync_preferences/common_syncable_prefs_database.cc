@@ -9,27 +9,27 @@
 
 #include "base/containers/fixed_flat_map.h"
 #include "base/containers/map_util.h"
-#include "brave/components/containers/buildflags/buildflags.h"
-#include "brave/components/email_aliases/buildflags/buildflags.h"
-#include "brave/components/traffic_control/buildflags/buildflags.h"
+#include "crux/components/containers/buildflags/buildflags.h"
+#include "crux/components/email_aliases/buildflags/buildflags.h"
+#include "crux/components/traffic_control/buildflags/buildflags.h"
 #include "components/search_engines/search_engines_pref_names.h"
 
 #if BUILDFLAG(ENABLE_CONTAINERS)
-#include "brave/components/containers/core/browser/pref_names.h"
+#include "crux/components/containers/core/browser/pref_names.h"
 #endif
 
 #if BUILDFLAG(ENABLE_EMAIL_ALIASES)
-#include "brave/components/email_aliases/pref_names.h"
+#include "crux/components/email_aliases/pref_names.h"
 #endif
 
 #if BUILDFLAG(ENABLE_TRAFFIC_CONTROL)
-#include "brave/components/traffic_control/core/browser/pref_names.h"
+#include "crux/components/traffic_control/core/browser/pref_names.h"
 #endif
 
 namespace sync_preferences {
 namespace {
 
-namespace brave_syncable_prefs_ids {
+namespace crux_syncable_prefs_ids {
 enum {
   kSyncedDefaultPrivateSearchProviderGUID = 1000,
   kSyncedDefaultPrivateSearchProviderData = 1001,
@@ -43,15 +43,15 @@ enum {
   kTrafficControlList = 1004,
 #endif
 };
-}  // namespace brave_syncable_prefs_ids
+}  // namespace crux_syncable_prefs_ids
 
-constexpr auto kBraveCommonSyncablePrefsAllowlist = base::MakeFixedFlatMap<
+constexpr auto kCruxCommonSyncablePrefsAllowlist = base::MakeFixedFlatMap<
     std::string_view,
     SyncablePrefMetadata>({
     {
         prefs::kSyncedDefaultPrivateSearchProviderGUID,
         {
-            brave_syncable_prefs_ids::kSyncedDefaultPrivateSearchProviderGUID,
+            crux_syncable_prefs_ids::kSyncedDefaultPrivateSearchProviderGUID,
             syncer::PREFERENCES,
             sync_preferences::PrefSensitivity::kNone,
             MergeBehavior::kNone,
@@ -61,7 +61,7 @@ constexpr auto kBraveCommonSyncablePrefsAllowlist = base::MakeFixedFlatMap<
     {
         prefs::kSyncedDefaultPrivateSearchProviderData,
         {
-            brave_syncable_prefs_ids::kSyncedDefaultPrivateSearchProviderData,
+            crux_syncable_prefs_ids::kSyncedDefaultPrivateSearchProviderData,
             syncer::PREFERENCES,
             sync_preferences::PrefSensitivity::kNone,
             MergeBehavior::kNone,
@@ -72,7 +72,7 @@ constexpr auto kBraveCommonSyncablePrefsAllowlist = base::MakeFixedFlatMap<
     {
         containers::prefs::kContainersList,
         {
-            brave_syncable_prefs_ids::kContainersList,
+            crux_syncable_prefs_ids::kContainersList,
             syncer::PREFERENCES,
             sync_preferences::PrefSensitivity::kNone,
             MergeBehavior::kNone,
@@ -84,7 +84,7 @@ constexpr auto kBraveCommonSyncablePrefsAllowlist = base::MakeFixedFlatMap<
     {
         email_aliases::prefs::kEmailAliasesNotes,
         {
-            brave_syncable_prefs_ids::kEmailAliasesNotes,
+            crux_syncable_prefs_ids::kEmailAliasesNotes,
             syncer::PREFERENCES,
             sync_preferences::PrefSensitivity::kNone,
             MergeBehavior::kNone,
@@ -96,7 +96,7 @@ constexpr auto kBraveCommonSyncablePrefsAllowlist = base::MakeFixedFlatMap<
     {
         traffic_control::prefs::kTrafficControlList,
         {
-            brave_syncable_prefs_ids::kTrafficControlList,
+            crux_syncable_prefs_ids::kTrafficControlList,
             syncer::PREFERENCES,
             sync_preferences::PrefSensitivity::kNone,
             MergeBehavior::kNone,
@@ -127,7 +127,7 @@ const SyncablePrefMetadata*
 CommonSyncablePrefsDatabase::GetSyncablePrefMetadata(
     std::string_view pref_name) const {
   const auto* metadata =
-      base::FindOrNull(kBraveCommonSyncablePrefsAllowlist, pref_name);
+      base::FindOrNull(kCruxCommonSyncablePrefsAllowlist, pref_name);
   if (metadata) {
     return metadata;
   }

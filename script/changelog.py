@@ -11,8 +11,8 @@ from lib.changelog import download_from_url, render_html, render_markdown
 
 def main():
     """
-    Download the brave-browser/CHANGELOG.md file, parse it, and
-    return either markdown or html for a particular Brave tag.
+    Download the crux-browser/CHANGELOG.md file, parse it, and
+    return either markdown or html for a particular Crux tag.
 
     Example:
     python script/changelog.py -t refs/tags/v1.5.51 \
@@ -20,7 +20,7 @@ def main():
 
     ## [1.5.51](https://github.com/brave/brave-browser/releases/tag/v1.5.51)
 
-    - Added new setting that allows Brave Rewards icon in the URL to be hidden if Rewards \
+    - Added new setting that allows Crux Rewards icon in the URL to be hidden if Rewards \
         is inactive. ([#2975](https://github.com/brave/brave-browser/issues/2975))
 
     """
@@ -65,7 +65,7 @@ def main():
 
 
 def parse_args():
-    desc = "Parse Brave Browser changelog and return changes for a tag"
+    desc = "Parse Crux Browser changelog and return changes for a tag"
 
     parser = argparse.ArgumentParser(
         description=desc, formatter_class=RawTextHelpFormatter
@@ -82,13 +82,13 @@ def parse_args():
     parser.add_argument(
         '-t',
         '--tag',
-        help='Brave version tag (allowed format: "v1.5.45" or "refs/tags/v1.5.45") (required)',
+        help='Crux version tag (allowed format: "v1.5.45" or "refs/tags/v1.5.45") (required)',
         required=True,
     )
     parser.add_argument(
         '-u',
         '--url',
-        help='URL for Brave Browser raw markdown file (required)',
+        help='URL for Crux Browser raw markdown file (required)',
         required=True,
     )
     return parser.parse_args()

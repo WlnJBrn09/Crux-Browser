@@ -3,9 +3,9 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/commander/common/pref_names.h"
+#include "crux/components/commander/common/pref_names.h"
 
 namespace commander::prefs {
 
-constexpr char kCommanderFrecencies[] = "brave.commander.command_frecencies";
+constexpr char kCommanderFrecencies[] = "crux.commander.command_frecencies";
 }

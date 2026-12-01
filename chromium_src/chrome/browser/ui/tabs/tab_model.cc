@@ -5,7 +5,7 @@
 
 #include "chrome/browser/ui/tabs/tab_model.h"
 
-#include "brave/browser/ui/tabs/public/brave_tab_features.h"
+#include "crux/browser/ui/tabs/public/crux_tab_features.h"
 #include "components/tabs/public/tab_collection.h"
 
 #include <chrome/browser/ui/tabs/tab_model.cc>  // IWYU pragma: export

@@ -302,13 +302,13 @@ const SAMPLE_TABS: Mojom.TabData[] = [
     id: 3,
     contentId: 3,
     url: { url: 'https://brave.com' },
-    title: 'Brave',
+    title: 'Crux',
   },
   {
     id: 4,
     contentId: 4,
     url: { url: 'https://search.brave.com' },
-    title: 'Brave Search',
+    title: 'Crux Search',
   },
 ]
 
@@ -530,7 +530,7 @@ async function getConversationContent(
   // When adding new varieties of conversation content, add it to one of these
   // cases or create a new case for any sub-variations of the content's rendering.
   // These files are created from real data by enabling the
-  // brave://flags/#brave-ai-chat-export-json feature flag and clicking the
+  // crux://flags/#crux-ai-chat-export-json feature flag and clicking the
   // "Copy entire conversation" menu item with alt+meta keys pressed.
   // Then get the content in devtools with `copy(JSON.parse(_your_pasted_content_.data))`
   // and paste it as the ConversationDataJson literal of a new file in

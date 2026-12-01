@@ -3,22 +3,22 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/url_sanitizer/url_sanitizer_service_factory.h"
+#include "crux/browser/url_sanitizer/url_sanitizer_service_factory.h"
 
 #include <memory>
 #include <string>
 
 #include "base/feature_list.h"
 #include "base/no_destructor.h"
-#include "brave/browser/brave_browser_process.h"
-#include "brave/components/url_sanitizer/core/browser/url_sanitizer_component_installer.h"
-#include "brave/components/url_sanitizer/core/browser/url_sanitizer_service.h"
+#include "crux/browser/crux_browser_process.h"
+#include "crux/components/url_sanitizer/core/browser/url_sanitizer_component_installer.h"
+#include "crux/components/url_sanitizer/core/browser/url_sanitizer_service.h"
 #include "chrome/browser/profiles/incognito_helpers.h"
 #include "chrome/browser/profiles/profile.h"
 #include "components/keyed_service/content/browser_context_dependency_manager.h"
 #include "components/keyed_service/core/keyed_service.h"
 
-namespace brave {
+namespace crux {
 
 // static
 URLSanitizerServiceFactory* URLSanitizerServiceFactory::GetInstance() {
@@ -57,9 +57,9 @@ std::unique_ptr<KeyedService>
 URLSanitizerServiceFactory::BuildServiceInstanceForBrowserContext(
     content::BrowserContext* context) const {
   auto service = std::make_unique<URLSanitizerService>();
-  if (g_brave_browser_process &&
-      g_brave_browser_process->URLSanitizerComponentInstaller()) {
-    g_brave_browser_process->URLSanitizerComponentInstaller()->AddObserver(
+  if (g_crux_browser_process &&
+      g_crux_browser_process->URLSanitizerComponentInstaller()) {
+    g_crux_browser_process->URLSanitizerComponentInstaller()->AddObserver(
         service.get());
   }
   return service;
@@ -78,4 +78,4 @@ content::BrowserContext* URLSanitizerServiceFactory::GetBrowserContextToUse(
   return GetBrowserContextRedirectedInIncognito(context);
 }
 
-}  // namespace brave
+}  // namespace crux

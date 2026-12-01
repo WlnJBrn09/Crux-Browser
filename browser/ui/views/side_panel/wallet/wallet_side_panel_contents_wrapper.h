@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_SIDE_PANEL_WALLET_WALLET_SIDE_PANEL_CONTENTS_WRAPPER_H_
-#define BRAVE_BROWSER_UI_VIEWS_SIDE_PANEL_WALLET_WALLET_SIDE_PANEL_CONTENTS_WRAPPER_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_SIDE_PANEL_WALLET_WALLET_SIDE_PANEL_CONTENTS_WRAPPER_H_
+#define CRUX_BROWSER_UI_VIEWS_SIDE_PANEL_WALLET_WALLET_SIDE_PANEL_CONTENTS_WRAPPER_H_
 
 #include "base/memory/weak_ptr.h"
 #include "chrome/browser/ui/webui/top_chrome/webui_contents_wrapper.h"
@@ -35,4 +35,4 @@ class WalletSidePanelContentsWrapper : public WebUIContentsWrapper {
   base::WeakPtrFactory<WalletSidePanelContentsWrapper> weak_ptr_factory_{this};
 };
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_SIDE_PANEL_WALLET_WALLET_SIDE_PANEL_CONTENTS_WRAPPER_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_SIDE_PANEL_WALLET_WALLET_SIDE_PANEL_CONTENTS_WRAPPER_H_

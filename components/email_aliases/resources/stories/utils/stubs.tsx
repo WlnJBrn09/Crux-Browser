@@ -10,23 +10,23 @@ import {
   EmailAliasesServiceInterface,
   EmailAliasesServiceObserverInterface,
   EmailAliasesServiceObserverRemote,
-} from 'gen/brave/components/email_aliases/email_aliases.mojom-webui.js'
+} from 'gen/crux/components/email_aliases/email_aliases.mojom-webui.js'
 
 export const demoData = {
   email: 'aguscr182@gmail.com',
   aliases: [
     {
-      email: 'horse.radish.record57@bravealias.com',
+      email: 'horse.radish.record57@alias.example',
       note: 'Alias for all my newsletters',
       domains: null,
     },
     {
-      email: 'start.plane.division.laser42@bravealias.com',
+      email: 'start.plane.division.laser42@alias.example',
       domains: ['x.com'],
       note: 'Twitter account',
     },
     {
-      email: 'racoon.pencil.test14@bravealias.com',
+      email: 'racoon.pencil.test14@alias.example',
       note: 'Marketplace email for Facebook',
       domains: null,
     },
@@ -109,7 +109,7 @@ export class StubEmailAliasesService implements EmailAliasesServiceInterface {
     let aliasEmail: string = ''
     do {
       aliasEmail =
-        'mock-' + Math.random().toString().slice(2, 6) + '@bravealias.com'
+        'mock-' + Math.random().toString().slice(2, 6) + '@alias.example'
     } while (this.aliases.has(aliasEmail))
 
     return aliasEmail

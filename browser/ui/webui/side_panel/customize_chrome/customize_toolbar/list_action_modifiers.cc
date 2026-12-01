@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/webui/side_panel/customize_chrome/customize_toolbar/list_action_modifiers.h"
+#include "crux/browser/ui/webui/side_panel/customize_chrome/customize_toolbar/list_action_modifiers.h"
 
 #include <utility>
 #include <vector>
@@ -11,15 +11,15 @@
 #include "base/check_is_test.h"
 #include "base/containers/fixed_flat_set.h"
 #include "base/strings/utf_string_conversions.h"
-#include "brave/browser/ui/screenshot/features.h"
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
-#include "brave/browser/ui/webui/side_panel/customize_chrome/customize_toolbar/brave_action.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/brave_news/common/buildflags/buildflags.h"
-#include "brave/components/brave_rewards/core/buildflags/buildflags.h"
-#include "brave/components/brave_vpn/common/buildflags/buildflags.h"
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
-#include "brave/components/speedreader/common/buildflags/buildflags.h"
+#include "crux/browser/ui/screenshot/features.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/browser/ui/webui/side_panel/customize_chrome/customize_toolbar/crux_action.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/crux_news/common/buildflags/buildflags.h"
+#include "crux/components/crux_rewards/core/buildflags/buildflags.h"
+#include "crux/components/crux_vpn/common/buildflags/buildflags.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
+#include "crux/components/speedreader/common/buildflags/buildflags.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/sharing_hub/sharing_hub_features.h"
 #include "chrome/browser/ui/webui/util/image_util.h"
@@ -35,27 +35,27 @@
 #include "ui/gfx/image/image_skia.h"
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
-#include "brave/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
 #endif  // BUILDFLAG(ENABLE_AI_CHAT)
 
-#if BUILDFLAG(ENABLE_BRAVE_REWARDS)
-#include "brave/browser/brave_rewards/rewards_util.h"
+#if BUILDFLAG(ENABLE_CRUX_REWARDS)
+#include "crux/browser/crux_rewards/rewards_util.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-#include "brave/components/brave_news/common/pref_names.h"
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+#include "crux/components/crux_news/common/pref_names.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
-#include "brave/browser/brave_vpn/vpn_utils.h"
-#endif  // BUILDFLAG(ENABLE_BRAVE_VPN)
+#if BUILDFLAG(ENABLE_CRUX_VPN)
+#include "crux/browser/crux_vpn/vpn_utils.h"
+#endif  // BUILDFLAG(ENABLE_CRUX_VPN)
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-#include "brave/browser/brave_wallet/brave_wallet_context_utils.h"
-#endif  // BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+#include "crux/browser/crux_wallet/crux_wallet_context_utils.h"
+#endif  // BUILDFLAG(ENABLE_CRUX_WALLET)
 
 #if BUILDFLAG(ENABLE_SPEEDREADER)
-#include "brave/components/speedreader/common/features.h"
+#include "crux/components/speedreader/common/features.h"
 #endif
 
 namespace customize_chrome {
@@ -63,22 +63,22 @@ namespace customize_chrome {
 namespace {
 
 void AddActionsForAddressBarCategory(Profile* profile,
-                                     std::vector<BraveAction>& brave_actions) {
-#if BUILDFLAG(ENABLE_BRAVE_REWARDS)
-  if (brave_rewards::IsSupportedForProfile(profile)) {
-    brave_actions.push_back(kShowReward);
+                                     std::vector<CruxAction>& crux_actions) {
+#if BUILDFLAG(ENABLE_CRUX_REWARDS)
+  if (crux_rewards::IsSupportedForProfile(profile)) {
+    crux_actions.push_back(kShowReward);
   }
-#endif  // BUILDFLAG(ENABLE_BRAVE_REWARDS)
+#endif  // BUILDFLAG(ENABLE_CRUX_REWARDS)
 
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
   if (!profile->GetPrefs()->GetBoolean(
-          brave_news::prefs::kBraveNewsDisabledByPolicy)) {
-    brave_actions.push_back(kShowBraveNews);
+          crux_news::prefs::kCruxNewsDisabledByPolicy)) {
+    crux_actions.push_back(kShowCruxNews);
   }
-#endif  // BUILDFLAG(ENABLE_BRAVE_NEWS)
+#endif  // BUILDFLAG(ENABLE_CRUX_NEWS)
 
   // PWA install button is always available (pref controls visibility)
-  brave_actions.push_back(kShowPwaInstallAction);
+  crux_actions.push_back(kShowPwaInstallAction);
 }
 
 }  // namespace
@@ -89,7 +89,7 @@ using side_panel::customize_chrome::mojom::Category;
 using side_panel::customize_chrome::mojom::CategoryId;
 using side_panel::customize_chrome::mojom::CategoryPtr;
 
-std::vector<CategoryPtr> AppendBraveSpecificCategories(
+std::vector<CategoryPtr> AppendCruxSpecificCategories(
     content::WebContents* web_contents,
     std::vector<CategoryPtr> categories) {
   if (!web_contents) {
@@ -97,12 +97,12 @@ std::vector<CategoryPtr> AppendBraveSpecificCategories(
   }
 
   // Add a new "Address bar" category.
-  std::vector<BraveAction> brave_actions;
+  std::vector<CruxAction> crux_actions;
   AddActionsForAddressBarCategory(
       Profile::FromBrowserContext(web_contents->GetBrowserContext()),
-      brave_actions);
-  if (brave_actions.empty()) {
-    // In case we don't have any Brave actions for Address bar category, we
+      crux_actions);
+  if (crux_actions.empty()) {
+    // In case we don't have any Crux actions for Address bar category, we
     // don't need to add the category.
     return categories;
   }
@@ -135,7 +135,7 @@ std::vector<ActionPtr> FilterUnsupportedChromiumActions(
   return actions;
 }
 
-std::vector<ActionPtr> ApplyBraveSpecificModifications(
+std::vector<ActionPtr> ApplyCruxSpecificModifications(
     content::WebContents* web_contents,
     std::vector<ActionPtr> actions) {
   using side_panel::customize_chrome::mojom::Action;
@@ -209,8 +209,8 @@ std::vector<ActionPtr> ApplyBraveSpecificModifications(
     (*read_anything_it)->icon_url = get_icon_url(kLeoProductSpeedreaderIcon);
   }
 
-  // 3. Add Brave specific actions.
-  // Brave specific actions
+  // 3. Add Crux specific actions.
+  // Crux specific actions
   // Navigation
   //   kShowAddBookmarkButton,
   //   kShowVerticalTabToggleButtonAction,
@@ -221,26 +221,26 @@ std::vector<ActionPtr> ApplyBraveSpecificModifications(
   //   kShowScreenshot,
   // Address bar
   //   kShowReward
-  //   kShowBraveNews
+  //   kShowCruxNews
   auto* prefs = user_prefs::UserPrefs::Get(web_contents->GetBrowserContext());
   CHECK(prefs) << "Browser context does not have prefs";
 
-  auto brave_actions = ListBraveSpecificActions(web_contents);
+  auto crux_actions = ListCruxSpecificActions(web_contents);
 
-  for (const auto& brave_action : brave_actions) {
+  for (const auto& crux_action : crux_actions) {
     // Find the anchor action. If anchor action is not found, just append to the
     // end of the list.
     auto anchor_it =
-        std::ranges::find(actions, brave_action.anchor, get_action_id);
+        std::ranges::find(actions, crux_action.anchor, get_action_id);
 
     // Create the new action.
     auto new_action = Action::New(
-        brave_action.id,
+        crux_action.id,
         base::UTF16ToUTF8(
-            l10n_util::GetStringUTF16(brave_action.display_name_resource_id)),
-        /*pinned=*/prefs->GetBoolean(brave_action.pref_name),
-        /*has_enterprise_controlled_pinned_state=*/false, brave_action.category,
-        get_icon_url(brave_action.icon));
+            l10n_util::GetStringUTF16(crux_action.display_name_resource_id)),
+        /*pinned=*/prefs->GetBoolean(crux_action.pref_name),
+        /*has_enterprise_controlled_pinned_state=*/false, crux_action.category,
+        get_icon_url(crux_action.icon));
 
     // Insert the new action after the anchor or end of the list.
     actions.insert(anchor_it == actions.end() ? actions.end() : anchor_it + 1,
@@ -250,48 +250,48 @@ std::vector<ActionPtr> ApplyBraveSpecificModifications(
   return actions;
 }
 
-std::vector<BraveAction> ListBraveSpecificActions(
+std::vector<CruxAction> ListCruxSpecificActions(
     content::WebContents* web_contents) {
   auto* prefs = user_prefs::UserPrefs::Get(web_contents->GetBrowserContext());
   CHECK(prefs) << "Browser context does not have prefs";
 
-  std::vector<BraveAction> brave_actions;
-  brave_actions.push_back(kShowAddBookmarkButton);
-  if (prefs->GetBoolean(brave_tabs::kVerticalTabsEnabled)) {
-    brave_actions.push_back(kShowVerticalTabToggleButtonAction);
+  std::vector<CruxAction> crux_actions;
+  crux_actions.push_back(kShowAddBookmarkButton);
+  if (prefs->GetBoolean(crux_tabs::kVerticalTabsEnabled)) {
+    crux_actions.push_back(kShowVerticalTabToggleButtonAction);
   }
 
-  brave_actions.push_back(kShowSidePanelAction);
+  crux_actions.push_back(kShowSidePanelAction);
 
   // Followings are dynamic actions: anchor to TabSearchButton and append to
   // action list in reverse order.
   if (screenshot::features::IsScreenshotEnabled()) {
-    brave_actions.push_back(kShowScreenshotAction);
+    crux_actions.push_back(kShowScreenshotAction);
   }
 
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
-  if (brave_vpn::IsBraveVPNEnabled(web_contents->GetBrowserContext())) {
-    brave_actions.push_back(kShowVPNAction);
+#if BUILDFLAG(ENABLE_CRUX_VPN)
+  if (crux_vpn::IsCruxVPNEnabled(web_contents->GetBrowserContext())) {
+    crux_actions.push_back(kShowVPNAction);
   }
-#endif  // BUILDFLAG(ENABLE_BRAVE_VPN)
+#endif  // BUILDFLAG(ENABLE_CRUX_VPN)
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
   if (ai_chat::IsAIChatEnabled(prefs)) {
-    brave_actions.push_back(kShowAIChatAction);
+    crux_actions.push_back(kShowAIChatAction);
   }
 #endif  // BUILDFLAG(ENABLE_AI_CHAT)
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-  if (brave_wallet::IsAllowedForContext(web_contents->GetBrowserContext())) {
-    brave_actions.push_back(kShowWalletAction);
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+  if (crux_wallet::IsAllowedForContext(web_contents->GetBrowserContext())) {
+    crux_actions.push_back(kShowWalletAction);
   }
-#endif  // BUILDFLAG(ENABLE_BRAVE_WALLET)
+#endif  // BUILDFLAG(ENABLE_CRUX_WALLET)
 
   AddActionsForAddressBarCategory(
       Profile::FromBrowserContext(web_contents->GetBrowserContext()),
-      brave_actions);
+      crux_actions);
 
-  return brave_actions;
+  return crux_actions;
 }
 
 }  // namespace customize_chrome

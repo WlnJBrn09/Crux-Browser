@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/tabs/fake_tab_slot_controller.h b/chrome/browser/ui/views/tabs/fake_tab_slot_controller.h
-index 6921834b69a8a646d8d4b24aea0119461dc2edfe..1e2d68efda16591c2b67be840efe29c60371a8d8 100644
+index 6921834b69a8a646d8d4b24aea0119461dc2edfe..d0b899c9242186ba19dfad6bdc5da9e7c2cca18c 100644
 --- a/chrome/browser/ui/views/tabs/fake_tab_slot_controller.h
 +++ b/chrome/browser/ui/views/tabs/fake_tab_slot_controller.h
 @@ -102,6 +102,47 @@ class FakeTabSlotController : public TabSlotController {
@@ -32,19 +32,19 @@ index 6921834b69a8a646d8d4b24aea0119461dc2edfe..1e2d68efda16591c2b67be840efe29c6
 +  bool IsInCollapsedTreeTabNode(
 +      const tree_tab::TreeTabNodeId& id) const override;
 +
-+  void set_tab_min_width_mode(brave_tabs::TabMinWidthMode mode) {
++  void set_tab_min_width_mode(crux_tabs::TabMinWidthMode mode) {
 +    tab_min_width_mode_ = mode;
 +  }
 +  void set_horizontal_scrolling_enabled(bool enabled) {
 +    horizontal_scrolling_enabled_ = enabled;
 +  }
-+  brave_tabs::TabMinWidthMode GetTabMinWidthMode() const override;
++  crux_tabs::TabMinWidthMode GetTabMinWidthMode() const override;
 +  bool IsHorizontalScrollingEnabled() const override;
 +
 + protected:
 +  bool should_always_hide_close_button_ = false;
 +  bool can_close_tab_via_middle_button_click_ = true;
-+  brave_tabs::TabMinWidthMode tab_min_width_mode_{};
++  crux_tabs::TabMinWidthMode tab_min_width_mode_{};
 +  bool horizontal_scrolling_enabled_ = false;
 +
   private:

@@ -8,8 +8,8 @@
 // At Connection::PostRequestAndDownloadResponse upstream expects access_token
 // just as a single string with a single token.
 // We add own authorization, so `access_token` for us looks as
-// `token==\r\nBraveServiceKey: braveToken`, see
-// `BraveSyncAuthManager::GenerateAccessToken`. The new upstream implementation
+// `token==\r\nBraveServiceKey: cruxToken`, see
+// `CruxSyncAuthManager::GenerateAccessToken`. The new upstream implementation
 // is not tolerant to `\r\n`.
 // The override here below uses
 // `HttpRequestHeaders::AddHeadersFromString` which splits the headers separated

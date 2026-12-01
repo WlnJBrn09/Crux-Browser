@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/extensions/updater/features.h"
+#include "crux/browser/extensions/updater/features.h"
 
 namespace extensions::features {
 
@@ -11,7 +11,7 @@ namespace extensions::features {
 // via component updater on a regular frequency.
 //
 // Can be disabled to prevent automatic extension updates. Folks can still
-// update them manually from the brave://extensions page.
-BASE_FEATURE(kBraveAutoUpdateExtensions, base::FEATURE_ENABLED_BY_DEFAULT);
+// update them manually from the crux://extensions page.
+BASE_FEATURE(kCruxAutoUpdateExtensions, base::FEATURE_ENABLED_BY_DEFAULT);
 
 }  // namespace extensions::features

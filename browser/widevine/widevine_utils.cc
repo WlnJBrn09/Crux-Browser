@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/widevine/widevine_utils.h"
+#include "crux/browser/widevine/widevine_utils.h"
 
 #include <string>
 
-#include "brave/browser/widevine/widevine_permission_request.h"
-#include "brave/components/brave_component_updater/browser/brave_on_demand_updater.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/widevine/constants.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/widevine/widevine_permission_request.h"
+#include "crux/components/crux_component_updater/browser/crux_on_demand_updater.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/widevine/constants.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "build/build_config.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/component_updater/widevine_cdm_component_installer.h"
@@ -26,7 +26,7 @@ namespace {
 
 #if BUILDFLAG(ENABLE_WIDEVINE_CDM_COMPONENT)
 void InstallWidevineOnceRegistered() {
-  brave_component_updater::BraveOnDemandUpdater::GetInstance()->EnsureInstalled(
+  crux_component_updater::CruxOnDemandUpdater::GetInstance()->EnsureInstalled(
       kWidevineComponentId);
 }
 #endif

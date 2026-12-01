@@ -3,13 +3,13 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/ai_chat/core/common/buildflags/buildflags.gni")
-import("//brave/components/common/typescript.gni")
-import("//brave/resources/brave_grit.gni")
+import("//crux/components/ai_chat/core/common/buildflags/buildflags.gni")
+import("//crux/components/common/typescript.gni")
+import("//crux/resources/crux_grit.gni")
 import("//tools/grit/repack.gni")
 import("//ui/webui/resources/tools/generate_grd.gni")
 
-assert(enable_brave_ai_chat_agent_profile)
+assert(enable_crux_ai_chat_agent_profile)
 
 resource_name = "ai_chat_agent_new_tab_page"
 
@@ -20,11 +20,11 @@ transpile_web_ui("js_resources") {
         rebase_path("ai_chat_agent_new_tab_page.tsx"),
       ] ]
 
-  imports_from = [ "//brave/browser/resources/ai_chat_agent_new_tab_page/" ]
+  imports_from = [ "//crux/browser/resources/ai_chat_agent_new_tab_page/" ]
 
   resource_name = resource_name
 
-  deps = [ "//brave/components/resources:strings" ]
+  deps = [ "//crux/components/resources:strings" ]
 }
 
 pack_web_resources("pack_js_resources") {
@@ -43,7 +43,7 @@ generate_grd("static_resources_grd") {
   input_files_base_dir = rebase_path(".", "//")
 }
 
-brave_grit("pack_static_resources") {
+crux_grit("pack_static_resources") {
   source = static_grd_path
   outputs = [
     "grit/${resource_name}_static_resources.h",
@@ -61,7 +61,7 @@ repack("ai_chat_agent_new_tab_page") {
     "$target_gen_dir/${resource_name}_generated.pak",
     "$target_gen_dir/${resource_name}_static_resources.pak",
   ]
-  output = "$root_gen_dir/brave/browser/resources/ai_chat_agent_new_tab_page/${resource_name}_all.pak"
+  output = "$root_gen_dir/crux/browser/resources/ai_chat_agent_new_tab_page/${resource_name}_all.pak"
   deps = [
     ":pack_js_resources",
     ":pack_static_resources",

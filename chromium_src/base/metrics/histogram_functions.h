@@ -3,20 +3,20 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_BASE_METRICS_HISTOGRAM_FUNCTIONS_H_
-#define BRAVE_CHROMIUM_SRC_BASE_METRICS_HISTOGRAM_FUNCTIONS_H_
+#ifndef CRUX_CHROMIUM_SRC_BASE_METRICS_HISTOGRAM_FUNCTIONS_H_
+#define CRUX_CHROMIUM_SRC_BASE_METRICS_HISTOGRAM_FUNCTIONS_H_
 
-// We use negative integers when defining Brave-specific PageActionIconType
+// We use negative integers when defining Crux-specific PageActionIconType
 // values to avoid conflicting with upstream values. However,
 // UmaHistogramEnumeration performs a DCHECK_LE to confirm that all
 // PageActionIconType values are less than T::kMaxValue and it casts the sample
 // to an unsigned int, so we fail the DCHECK. This override only performs the
 // DCHECK if the sample is non-negative.
-#define BRAVE_HISTOGRAM_FUNCTIONS_UMA_HISTOGRAM_ENUMERATION \
+#define CRUX_HISTOGRAM_FUNCTIONS_UMA_HISTOGRAM_ENUMERATION \
   if (static_cast<intmax_t>(sample) >= 0)
 
 #include <base/metrics/histogram_functions.h>  // IWYU pragma: export
 
-#undef BRAVE_HISTOGRAM_FUNCTIONS_UMA_HISTOGRAM_ENUMERATION
+#undef CRUX_HISTOGRAM_FUNCTIONS_UMA_HISTOGRAM_ENUMERATION
 
-#endif  // BRAVE_CHROMIUM_SRC_BASE_METRICS_HISTOGRAM_FUNCTIONS_H_
+#endif  // CRUX_CHROMIUM_SRC_BASE_METRICS_HISTOGRAM_FUNCTIONS_H_

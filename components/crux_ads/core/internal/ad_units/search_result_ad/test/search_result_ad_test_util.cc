@@ -1,0 +1,21 @@
+/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this file,
+ * You can obtain one at https://mozilla.org/MPL/2.0/. */
+
+#include "crux/components/crux_ads/core/internal/ad_units/search_result_ad/test/search_result_ad_test_util.h"
+
+#include "crux/components/crux_ads/core/internal/ad_units/search_result_ad/search_result_ad_builder.h"
+#include "crux/components/crux_ads/core/internal/ad_units/search_result_ad/search_result_ad_info.h"
+#include "crux/components/crux_ads/core/internal/creatives/search_result_ads/test/creative_search_result_ad_test_util.h"
+#include "crux/components/crux_ads/core/mojom/crux_ads.mojom.h"
+
+namespace crux_ads::test {
+
+SearchResultAdInfo BuildSearchResultAd(bool use_random_uuids) {
+  const mojom::CreativeSearchResultAdInfoPtr mojom_creative_ad =
+      BuildCreativeSearchResultAd(use_random_uuids);
+  return FromMojomBuildSearchResultAd(mojom_creative_ad);
+}
+
+}  // namespace crux_ads::test

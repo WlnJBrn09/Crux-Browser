@@ -9,7 +9,7 @@ substitutions:
       class_name: OTRProfileID
       friend_type: class TorProfileManager
 
-  - description: Brave Profile::OTRProfileID extensions.
+  - description: Crux Profile::OTRProfileID extensions.
     add_to_public:
       class_name: OTRProfileID
       code: |-
@@ -18,7 +18,7 @@ substitutions:
         static const OTRProfileID TorID();
         bool IsSearchBackupResults() const;
 
-  - description: Brave Profile overrides.
+  - description: Crux Profile overrides.
     add_to_public:
       class_name: Profile
       code: |-

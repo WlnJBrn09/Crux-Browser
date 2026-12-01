@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/frame/browser_widget.h b/chrome/browser/ui/views/frame/browser_widget.h
-index 9305b87522ecbd56b675aa3b92746c96ba3f2725..5e06740560be6fe4374eb2883716f0528c4975b4 100644
+index 9305b87522ecbd56b675aa3b92746c96ba3f2725..4f3d55fe17ebc669ac7cebc7cc2d7f68ba266162 100644
 --- a/chrome/browser/ui/views/frame/browser_widget.h
 +++ b/chrome/browser/ui/views/frame/browser_widget.h
 @@ -129,7 +129,7 @@ class BrowserWidget : public views::Widget,
@@ -15,7 +15,7 @@ index 9305b87522ecbd56b675aa3b92746c96ba3f2725..5e06740560be6fe4374eb2883716f052
    ui::ColorProviderKey GetColorProviderKey() const override;
  
   private:
-+  friend class BraveBrowserWidget;
++  friend class CruxBrowserWidget;
    const ui::ThemeProvider* GetBaseThemeProvider() const;
  
    void OnTouchUiChanged();

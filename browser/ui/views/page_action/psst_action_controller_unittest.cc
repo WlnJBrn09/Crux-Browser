@@ -3,17 +3,17 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/views/page_action/psst_action_controller.h"
+#include "crux/browser/ui/views/page_action/psst_action_controller.h"
 
 #include <memory>
 #include <vector>
 
 #include "base/scoped_observation.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/app/brave_command_ids.h"
-#include "brave/browser/ui/views/page_action/page_action_test_observer.h"
-#include "brave/components/psst/core/common/features.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/browser/ui/views/page_action/page_action_test_observer.h"
+#include "crux/components/psst/core/common/features.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "build/build_config.h"
 #include "build/config/linux/dbus/buildflags.h"
 #include "chrome/browser/ui/actions/chrome_action_id.h"
@@ -71,7 +71,7 @@ class PsstActionControllerTest : public testing::Test {
             kActionShowPsstIcon,
             PageActionProperties{
                 .histogram_name = "PsstIcon",
-                .type = PageActionIconType::kBravePsst,
+                .type = PageActionIconType::kCruxPsst,
             },
         }}) {}
 

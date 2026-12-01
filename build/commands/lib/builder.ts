@@ -19,7 +19,7 @@ import type { GclientTargets } from './syncTypes.ts'
 export const buildersDir = path.join(
   rootDir,
   'src',
-  'brave',
+  'crux',
   'infra',
   'config',
   'generated',
@@ -30,10 +30,10 @@ export const buildersDir = path.join(
 const BUILDER_NAME_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/
 
 // A builder's `properties.json`: the input properties of its builds, with its
-// spec in the builder database of the `brave_tests_builder_config` recipe
+// spec in the builder database of the `crux_tests_builder_config` recipe
 // module's properties, as upstream's `chromium_tests_builder_config` has it.
 interface BuilderProperties {
-  '$brave_tests_builder_config': {
+  '$crux_tests_builder_config': {
     builder_config: {
       builder_db: {
         entries: {
@@ -91,7 +91,7 @@ function readBuilderSpec(
   properties: BuilderProperties,
 ): BuilderSpec {
   const entry = properties[
-    '$brave_tests_builder_config'
+    '$crux_tests_builder_config'
   ]?.builder_config?.builder_db?.entries?.find(
     ({ builder_id: builderId }) => builderId?.builder === name,
   )

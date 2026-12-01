@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/tabs/public/vertical_tab_controller.h"
+#include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
 
 #include <utility>
 
 #include "base/command_line.h"
 #include "base/functional/bind.h"
-#include "brave/browser/ui/focus_mode/focus_mode_controller.h"
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
-#include "brave/browser/ui/tabs/public/switches.h"
+#include "crux/browser/ui/focus_mode/focus_mode_controller.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/browser/ui/tabs/public/switches.h"
 #include "build/build_config.h"
 #include "chrome/browser/ui/exclusive_access/fullscreen_controller.h"
 #include "chrome/browser/ui/tabs/features.h"
@@ -50,7 +50,7 @@ VerticalTabController::VerticalTabController(
 
 VerticalTabController::~VerticalTabController() = default;
 
-bool VerticalTabController::SupportsBraveVerticalTabs() const {
+bool VerticalTabController::SupportsCruxVerticalTabs() const {
   if (base::CommandLine::ForCurrentProcess()->HasSwitch(
           tabs::switches::kDisableVerticalTabsSwitch)) {
     return false;
@@ -58,7 +58,7 @@ bool VerticalTabController::SupportsBraveVerticalTabs() const {
 
   if (tabs::IsUpstreamVerticalTabsForceEnabled()) {
     // In case that Chromium's vertical tabs are enabled, we should not show
-    // Brave's vertical tabs.
+    // Crux's vertical tabs.
     return false;
   }
 
@@ -75,16 +75,16 @@ bool VerticalTabController::SupportsBraveVerticalTabs() const {
   return type_ == BrowserWindowInterface::TYPE_NORMAL;
 }
 
-bool VerticalTabController::ShouldShowBraveVerticalTabs() const {
-  if (!SupportsBraveVerticalTabs()) {
+bool VerticalTabController::ShouldShowCruxVerticalTabs() const {
+  if (!SupportsCruxVerticalTabs()) {
     return false;
   }
 
-  return prefs_->GetBoolean(brave_tabs::kVerticalTabsEnabled);
+  return prefs_->GetBoolean(crux_tabs::kVerticalTabsEnabled);
 }
 
 bool VerticalTabController::ShouldShowWindowTitleForVerticalTabs() const {
-  if (!ShouldShowBraveVerticalTabs()) {
+  if (!ShouldShowCruxVerticalTabs()) {
     return false;
   }
 
@@ -92,11 +92,11 @@ bool VerticalTabController::ShouldShowWindowTitleForVerticalTabs() const {
     return false;
   }
 
-  return prefs_->GetBoolean(brave_tabs::kVerticalTabsShowTitleOnWindow);
+  return prefs_->GetBoolean(crux_tabs::kVerticalTabsShowTitleOnWindow);
 }
 
 bool VerticalTabController::IsFloatingVerticalTabsEnabled() const {
-  if (!ShouldShowBraveVerticalTabs()) {
+  if (!ShouldShowCruxVerticalTabs()) {
     return false;
   }
 
@@ -113,26 +113,26 @@ bool VerticalTabController::IsFloatingVerticalTabsEnabled() const {
     return true;
   }
 
-  return prefs_->GetBoolean(brave_tabs::kVerticalTabsFloatingEnabled);
+  return prefs_->GetBoolean(crux_tabs::kVerticalTabsFloatingEnabled);
 }
 
 bool VerticalTabController::IsVerticalTabOnRight() const {
-  return prefs_->GetBoolean(brave_tabs::kVerticalTabsOnRight);
+  return prefs_->GetBoolean(crux_tabs::kVerticalTabsOnRight);
 }
 
 bool VerticalTabController::ShouldHideVerticalTabsCompletelyWhenCollapsed()
     const {
-  return base::FeatureList::IsEnabled(tabs::kBraveVerticalTabHideCompletely) &&
+  return base::FeatureList::IsEnabled(tabs::kCruxVerticalTabHideCompletely) &&
          prefs_->GetBoolean(
-             brave_tabs::kVerticalTabsHideCompletelyWhenCollapsed);
+             crux_tabs::kVerticalTabsHideCompletelyWhenCollapsed);
 }
 
 bool VerticalTabController::ShouldShowVerticalTabToggleButton() const {
-  if (!ShouldShowBraveVerticalTabs()) {
+  if (!ShouldShowCruxVerticalTabs()) {
     return false;
   }
 
-  return prefs_->GetBoolean(brave_tabs::kVerticalTabsShowToggleButton);
+  return prefs_->GetBoolean(crux_tabs::kVerticalTabsShowToggleButton);
 }
 
 void VerticalTabController::ListenFullscreenChanges(

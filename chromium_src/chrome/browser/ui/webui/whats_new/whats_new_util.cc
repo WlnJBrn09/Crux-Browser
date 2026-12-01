@@ -5,7 +5,7 @@
 
 #include "chrome/browser/ui/webui/whats_new/whats_new_util.h"
 
-#include "brave/browser/ui/whats_new/whats_new_util.h"
+#include "crux/browser/ui/whats_new/whats_new_util.h"
 
 #define ShouldShowForState ShouldShowForState_UnUsed
 #include <chrome/browser/ui/webui/whats_new/whats_new_util.cc>
@@ -15,7 +15,7 @@ namespace whats_new {
 
 bool ShouldShowForState(PrefService* local_state,
                         bool promotional_tabs_enabled) {
-  return ShouldShowBraveWhatsNewForState(local_state);
+  return ShouldShowCruxWhatsNewForState(local_state);
 }
 
 }  // namespace whats_new

@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/webui/settings/import_data_handler.h b/chrome/browser/ui/webui/settings/import_data_handler.h
-index 89cd5efda8587ca522e7d1b96c7b219654d20865..fc536970a5282ff04897c22b0dfe1fa33c6bd057 100644
+index 89cd5efda8587ca522e7d1b96c7b219654d20865..5abb99981557a44706138a1045979607b009ca01 100644
 --- a/chrome/browser/ui/webui/settings/import_data_handler.h
 +++ b/chrome/browser/ui/webui/settings/import_data_handler.h
 @@ -38,7 +38,8 @@ class ImportDataHandler : public SettingsPageUIHandler,
@@ -7,7 +7,7 @@ index 89cd5efda8587ca522e7d1b96c7b219654d20865..fc536970a5282ff04897c22b0dfe1fa3
  
   private:
 -  void StartImport(const user_data_importer::SourceProfile& source_profile,
-+  friend class BraveImportDataHandler;
++  friend class CruxImportDataHandler;
 +  virtual void StartImport(const user_data_importer::SourceProfile& source_profile,
                     uint16_t imported_items);
  

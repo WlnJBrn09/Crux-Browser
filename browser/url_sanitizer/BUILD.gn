@@ -13,8 +13,8 @@ source_set("url_sanitizer") {
 
   deps = [
     "//base",
-    "//brave/browser:browser_process",
-    "//brave/components/url_sanitizer/core/browser",
+    "//crux/browser:browser_process",
+    "//crux/components/url_sanitizer/core/browser",
     "//chrome/browser/profiles",
     "//chrome/browser/profiles:profile",
     "//components/keyed_service/core",
@@ -24,7 +24,7 @@ source_set("url_sanitizer") {
     sources += [ "android/url_sanitizer_service_factory_android.cc" ]
 
     deps += [
-      "//brave/browser/url_sanitizer/android:jni_headers",
+      "//crux/browser/url_sanitizer/android:jni_headers",
       "//mojo/public/cpp/bindings",
     ]
   }
@@ -37,8 +37,8 @@ source_set("browser_tests") {
   sources = [ "url_sanitizer_browsertest.cc" ]
   deps = [
     ":url_sanitizer",
-    "//brave/browser:brave_browser_features",
-    "//brave/components/url_sanitizer/core/browser",
+    "//crux/browser:crux_browser_features",
+    "//crux/components/url_sanitizer/core/browser",
     "//chrome/browser",
     "//chrome/browser/profiles:profile",
     "//chrome/test:test_support",

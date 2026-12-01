@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_DEVTOOLS_DEVTOOLS_UI_CONTROLLER_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_DEVTOOLS_DEVTOOLS_UI_CONTROLLER_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_DEVTOOLS_DEVTOOLS_UI_CONTROLLER_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_DEVTOOLS_DEVTOOLS_UI_CONTROLLER_H_
 
 // Add method to make sure controller exists for the given view.
 // This is neede because we can't pass split view's secondary
@@ -18,4 +18,4 @@
 
 #undef TearDown
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_DEVTOOLS_DEVTOOLS_UI_CONTROLLER_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_DEVTOOLS_DEVTOOLS_UI_CONTROLLER_H_

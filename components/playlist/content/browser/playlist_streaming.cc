@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/playlist/content/browser/playlist_streaming.h"
+#include "crux/components/playlist/content/browser/playlist_streaming.h"
 
 #include <utility>
 
@@ -19,7 +19,7 @@ net::NetworkTrafficAnnotationTag GetNetworkTrafficAnnotationTagForURLLoad() {
   return net::DefineNetworkTrafficAnnotation("playlist_streaming",
                                              R"(
       semantics {
-        sender: "Brave playlist streaming"
+        sender: "Crux playlist streaming"
         description:
           "Fetching the playlist content"
         trigger:

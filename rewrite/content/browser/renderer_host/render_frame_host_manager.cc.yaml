@@ -15,5 +15,5 @@ substitutions:
         (\(!last_successful_url\.is_empty\(\) &&\s+!last_successful_url\.IsAboutBlank\(\)\))
       replace: |-
         \1 ||
-                      BraveShouldUseLastSuccessfulUrl(render_frame_host_.get(),
+                      CruxShouldUseLastSuccessfulUrl(render_frame_host_.get(),
                                                       dest_url_info.url)

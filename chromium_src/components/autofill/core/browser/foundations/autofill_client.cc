@@ -11,12 +11,12 @@
 
 namespace autofill {
 
-void AutofillClient::BraveAddSuggestions(
+void AutofillClient::CruxAddSuggestions(
     const PasswordFormClassification& form_classification,
     const FormFieldData& field,
     std::vector<Suggestion>& chromium_suggestions) {}
 
-bool AutofillClient::BraveHandleSuggestion(
+bool AutofillClient::CruxHandleSuggestion(
     const Suggestion& suggestion,
     const autofill::FieldGlobalId& field) {
   return false;

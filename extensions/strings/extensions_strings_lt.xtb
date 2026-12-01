@@ -37,7 +37,7 @@
 <translation id="2327492829706409234">Įgalinti programą</translation>
 <translation id="2350172092385603347">Naudotas lokalizavimas, bet deklaracijoje nenurodyta numatytoji lokalė.</translation>
 <translation id="2576842806987913196">CRX failas tokiu pavadinimu jau yra.</translation>
-<translation id="8808478386290700967">Brave Web Store</translation>
+<translation id="8808478386290700967">Crux Web Store</translation>
 <translation id="2678063897982469759">Iš naujo įgalinti</translation>
 <translation id="2743583586211388067">Prieiga prie šio plėtinio blokuojama pagal organizacijos plėtinių rizikos politiką.</translation>
 <translation id="2766161002040448006">Paprašyti vieno iš tėvų</translation>
@@ -51,7 +51,7 @@
 <translation id="3144135466825225871">Nepavyko pakeisti CRX failo. Patikrinkite, ar failas naudojamas.</translation>
 <translation id="3163201441334626963">Nežinomas produktas „<ph name="PRODUCT_ID"/>“ iš teikėjo „<ph name="VENDOR_ID"/>“</translation>
 <translation id="3174723475300476613">Prieigą prie šio plėtinio užblokavo jūsų organizacija.</translation>
-<translation id="3242289508736283383">Programa su aprašo atributu „kiosk_only“ turi būti įdiegta „Brave“ OS viešojo terminalo režimu</translation>
+<translation id="3242289508736283383">Programa su aprašo atributu „kiosk_only“ turi būti įdiegta „Crux“ OS viešojo terminalo režimu</translation>
 <translation id="3364986687961713424">Iš administratoriaus: <ph name="ADMIN_MESSAGE"/></translation>
 <translation id="3393440416772303020">„<ph name="PRODUCT_NAME"/>“ (serijos numeris: <ph name="SERIAL_NUMBER"/>)</translation>
 <translation id="3466070586188012397">„<ph name="PRODUCT_NAME"/>“ iš teikėjo „<ph name="VENDOR_ID"/>“ (serijos numeris: <ph name="SERIAL_NUMBER"/>)</translation>

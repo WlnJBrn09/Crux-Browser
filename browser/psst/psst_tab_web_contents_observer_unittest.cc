@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/psst/psst_tab_web_contents_observer.h"
+#include "crux/browser/psst/psst_tab_web_contents_observer.h"
 
 #include <algorithm>
 #include <memory>
@@ -26,12 +26,12 @@
 #include "base/test/test_future.h"
 #include "base/time/time.h"
 #include "base/values.h"
-#include "brave/browser/psst/psst_settings_service_factory.h"
-#include "brave/components/psst/core/browser/pref_names.h"
-#include "brave/components/psst/core/browser/psst_log_service.h"
-#include "brave/components/psst/core/browser/psst_rule_registry.h"
-#include "brave/components/psst/core/common/features.h"
-#include "brave/components/psst/core/common/psst_script_responses.h"
+#include "crux/browser/psst/psst_settings_service_factory.h"
+#include "crux/components/psst/core/browser/pref_names.h"
+#include "crux/components/psst/core/browser/psst_log_service.h"
+#include "crux/components/psst/core/browser/psst_rule_registry.h"
+#include "crux/components/psst/core/common/features.h"
+#include "crux/components/psst/core/common/psst_script_responses.h"
 #include "build/build_config.h"
 #include "chrome/test/base/chrome_render_view_host_test_harness.h"
 #include "components/metrics/metrics_state_manager.h"
@@ -79,7 +79,7 @@ MATCHER_P4(PsstWebsiteSettingsEq,
 std::string WithCountryIdParams(const std::string& script,
                                 const std::string& country_id = "") {
   return base::StrCat(
-      {"window.__bravePsstParams = ",
+      {"window.__cruxPsstParams = ",
        base::WriteJsonWithOptions(
            base::Value(base::DictValue().Set("countryId", country_id)),
            base::JSONWriter::OPTIONS_PRETTY_PRINT)
@@ -108,7 +108,7 @@ base::Value CreateUserScriptResult(const std::string& user_id,
 
 std::string WithPsstParams(const base::Value& params,
                            const std::string& script) {
-  return base::StrCat({"window.__bravePsstParams = ",
+  return base::StrCat({"window.__cruxPsstParams = ",
                        base::WriteJsonWithOptions(
                            params, base::JSONWriter::OPTIONS_PRETTY_PRINT)
                            .value(),
@@ -1003,7 +1003,7 @@ TEST_F(PsstTabWebContentsObserverUnitTest,
                              expected_uids_to_perform));
 
   const auto script_with_parameters = base::StrCat(
-      {"window.__bravePsstParams = ",
+      {"window.__cruxPsstParams = ",
        base::WriteJsonWithOptions(script_params.Clone(),
                                   base::JSONWriter::OPTIONS_PRETTY_PRINT)
            .value(),
@@ -1204,7 +1204,7 @@ TEST_F(PsstTabWebContentsObserverUnitTest, UiDelegateUpdateTasksCalled) {
                              expected_uids_to_perform));
 
   const auto policy_script_with_parameters = base::StrCat(
-      {"window.__bravePsstParams = ",
+      {"window.__cruxPsstParams = ",
        base::WriteJsonWithOptions(script_params.Clone(),
                                   base::JSONWriter::OPTIONS_PRETTY_PRINT)
            .value(),
@@ -1348,7 +1348,7 @@ TEST_F(PsstTabWebContentsObserverUnitTest,
   auto expected_policy_params = script_params.Clone();
   expected_policy_params.GetDict().Set("initial_execution", true);
   const auto script_with_parameters = base::StrCat(
-      {"window.__bravePsstParams = ",
+      {"window.__cruxPsstParams = ",
        base::WriteJsonWithOptions(expected_policy_params,
                                   base::JSONWriter::OPTIONS_PRETTY_PRINT)
            .value(),

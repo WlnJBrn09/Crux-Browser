@@ -8,7 +8,7 @@ import os
 
 import override_utils
 
-from brave_chromium_utils import get_webui_overridden_but_referenced_files
+from crux_chromium_utils import get_webui_overridden_but_referenced_files
 
 
 @override_utils.override_method(argparse.ArgumentParser)

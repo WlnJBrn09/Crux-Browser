@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_TABS_MOCK_BROWSER_WINDOW_INTERFACE_WITH_VERTICAL_TAB_CONTROLLER_H_
-#define BRAVE_BROWSER_UI_VIEWS_TABS_MOCK_BROWSER_WINDOW_INTERFACE_WITH_VERTICAL_TAB_CONTROLLER_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_TABS_MOCK_BROWSER_WINDOW_INTERFACE_WITH_VERTICAL_TAB_CONTROLLER_H_
+#define CRUX_BROWSER_UI_VIEWS_TABS_MOCK_BROWSER_WINDOW_INTERFACE_WITH_VERTICAL_TAB_CONTROLLER_H_
 
 #include <memory>
 
-#include "brave/browser/ui/focus_mode/focus_mode_controller.h"
+#include "crux/browser/ui/focus_mode/focus_mode_controller.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_features.h"
 #include "chrome/browser/ui/browser_window/test/mock_browser_window_interface.h"
 
@@ -29,4 +29,4 @@ class MockBrowserWindowInterfaceWithVerticalTabController
   BrowserWindowFeatures features_;
 };
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_TABS_MOCK_BROWSER_WINDOW_INTERFACE_WITH_VERTICAL_TAB_CONTROLLER_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_TABS_MOCK_BROWSER_WINDOW_INTERFACE_WITH_VERTICAL_TAB_CONTROLLER_H_

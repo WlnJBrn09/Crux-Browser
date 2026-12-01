@@ -17,7 +17,7 @@
 #include "testing/gmock/include/gmock/gmock.h"
 
 // Upstream's "Relaunch to update" app menu command relaunches straight away on
-// desktop, without the update dialog Brave used to go through. With no Sparkle
+// desktop, without the update dialog Crux used to go through. With no Sparkle
 // update pending, macOS relaunches the same way.
 class RelaunchToUpdateBrowserTest : public InProcessBrowserTest {
  protected:

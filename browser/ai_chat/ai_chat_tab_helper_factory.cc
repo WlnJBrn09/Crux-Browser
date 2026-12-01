@@ -3,10 +3,10 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ai_chat/ai_chat_tab_helper_factory.h"
+#include "crux/browser/ai_chat/ai_chat_tab_helper_factory.h"
 
-#include "brave/browser/ai_chat/ai_chat_utils.h"
-#include "brave/components/ai_chat/content/browser/ai_chat_tab_helper.h"
+#include "crux/browser/ai_chat/ai_chat_utils.h"
+#include "crux/components/ai_chat/content/browser/ai_chat_tab_helper.h"
 #include "components/tabs/public/tab_interface.h"
 #include "content/public/browser/web_contents.h"
 #include "printing/buildflags/buildflags.h"
@@ -15,8 +15,8 @@
 #include "base/containers/flat_map.h"
 #include "base/functional/bind.h"
 #include "base/unguessable_token.h"
-#include "brave/browser/ai_chat/print_preview_extraction_delegate_impl.h"
-#include "brave/browser/screenshot/print_preview_extractor_factory.h"
+#include "crux/browser/ai_chat/print_preview_extraction_delegate_impl.h"
+#include "crux/browser/screenshot/print_preview_extractor_factory.h"
 #include "chrome/browser/ui/webui/print_preview/print_preview_ui.h"
 #endif  // BUILDFLAG(ENABLE_PRINT_PREVIEW)
 

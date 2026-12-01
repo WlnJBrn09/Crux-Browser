@@ -5,8 +5,8 @@
 
 module ai_chat.mojom;
 
-import "brave/components/ai_chat/core/common/mojom/common.mojom";
-import "brave/components/ai_chat/core/common/mojom/tab_tracker.mojom";
+import "crux/components/ai_chat/core/common/mojom/common.mojom";
+import "crux/components/ai_chat/core/common/mojom/tab_tracker.mojom";
 
 // Interfaces for communication between the untrusted content frame and both
 // the Browser and the parent trusted UI frame.
@@ -166,7 +166,7 @@ interface UntrustedUIHandler {
   // Open a URL for the web search query the assistant used for a response
   OpenSearchURL(string query);
 
-  OpenLearnMoreAboutBraveSearchWithLeo();
+  OpenLearnMoreAboutCruxSearchWithLeo();
 
   // Open AI Chat customization settings page
   OpenAIChatCustomizationSettings();

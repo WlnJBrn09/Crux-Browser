@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/brave_shields/brave_shields_settings_service_factory.h"
-#include "brave/browser/ephemeral_storage/ephemeral_storage_browsertest.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_settings_service.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_utils.h"
-#include "brave/components/brave_shields/core/common/features.h"
+#include "crux/browser/crux_shields/crux_shields_settings_service_factory.h"
+#include "crux/browser/ephemeral_storage/ephemeral_storage_browsertest.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_settings_service.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_utils.h"
+#include "crux/components/crux_shields/core/common/features.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/test/base/chrome_test_utils.h"
 #include "chrome/test/base/ui_test_utils.h"
@@ -24,8 +24,8 @@ class EphemeralStorageAutoShredBrowserTest
  public:
   EphemeralStorageAutoShredBrowserTest() {
     scoped_feature_list_.InitWithFeatures(
-        {brave_shields::features::kBraveShredFeature,
-         net::features::kBraveForgetFirstPartyStorage},
+        {crux_shields::features::kCruxShredFeature,
+         net::features::kCruxForgetFirstPartyStorage},
         {});
   }
   ~EphemeralStorageAutoShredBrowserTest() override = default;
@@ -34,17 +34,17 @@ class EphemeralStorageAutoShredBrowserTest
     EphemeralStorageBrowserTest::SetUpOnMainThread();
 
     auto* profile = browser()->GetProfile();
-    brave_shields_settings_ =
-        BraveShieldsSettingsServiceFactory::GetForProfile(profile);
+    crux_shields_settings_ =
+        CruxShieldsSettingsServiceFactory::GetForProfile(profile);
   }
 
   void TearDownOnMainThread() override {
     EphemeralStorageBrowserTest::TearDownOnMainThread();
-    brave_shields_settings_ = nullptr;
+    crux_shields_settings_ = nullptr;
   }
 
  protected:
-  raw_ptr<brave_shields::BraveShieldsSettingsService> brave_shields_settings_ =
+  raw_ptr<crux_shields::CruxShieldsSettingsService> crux_shields_settings_ =
       nullptr;
   base::test::ScopedFeatureList scoped_feature_list_;
 };
@@ -61,10 +61,10 @@ IN_PROC_BROWSER_TEST_F(EphemeralStorageAutoShredBrowserTest,
       "https://c.com/set-cookie?name=ccom;path=/"
       ";SameSite=None;Secure;Max-Age=600");
 
-  brave_shields_settings_->SetAutoShredMode(
-      brave_shields::mojom::AutoShredMode::APP_EXIT, a_site_set_cookie_url);
-  brave_shields_settings_->SetAutoShredMode(
-      brave_shields::mojom::AutoShredMode::APP_EXIT, b_site_set_cookie_url);
+  crux_shields_settings_->SetAutoShredMode(
+      crux_shields::mojom::AutoShredMode::APP_EXIT, a_site_set_cookie_url);
+  crux_shields_settings_->SetAutoShredMode(
+      crux_shields::mojom::AutoShredMode::APP_EXIT, b_site_set_cookie_url);
 
   // Cookies should NOT exist for a.com, b.com, c.com.
   EXPECT_EQ(0u, GetAllCookies().size());
@@ -96,11 +96,11 @@ IN_PROC_BROWSER_TEST_F(EphemeralStorageAutoShredBrowserTest,
       ";SameSite=None;Secure;Max-Age=600");
 
   // Set a global auto-shred
-  brave_shields_settings_->SetAutoShredMode(
-      brave_shields::mojom::AutoShredMode::APP_EXIT, GURL());
+  crux_shields_settings_->SetAutoShredMode(
+      crux_shields::mojom::AutoShredMode::APP_EXIT, GURL());
   // Set b.com to be never shredded
-  brave_shields_settings_->SetAutoShredMode(
-      brave_shields::mojom::AutoShredMode::NEVER, b_site_set_cookie_url);
+  crux_shields_settings_->SetAutoShredMode(
+      crux_shields::mojom::AutoShredMode::NEVER, b_site_set_cookie_url);
 
   // Cookies should NOT exist for a.com, b.com, c.com.
   EXPECT_EQ(0u, GetAllCookies().size());

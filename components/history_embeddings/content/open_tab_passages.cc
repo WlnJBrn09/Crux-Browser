@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/history_embeddings/content/open_tab_passages.h"
+#include "crux/components/history_embeddings/content/open_tab_passages.h"
 
 #include <optional>
 #include <string_view>
@@ -17,8 +17,8 @@
 #include "base/location.h"
 #include "base/strings/string_util.h"
 #include "base/task/sequenced_task_runner.h"
-#include "brave/components/history_embeddings/content/history_embeddings_service.h"
-#include "brave/components/history_embeddings/core/vector_database.h"
+#include "crux/components/history_embeddings/content/history_embeddings_service.h"
+#include "crux/components/history_embeddings/core/vector_database.h"
 #include "components/history/core/browser/history_service.h"
 #include "url/gurl.h"
 

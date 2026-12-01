@@ -15,21 +15,21 @@ didn't, or matches nothing after a rename.
 count in the pristine upstream file differs between the tags. A count of 0 at
 the new tag means upstream renamed the function, and the `#define` now matches
 nothing. For `Foo` → `Foo_ChromiumImpl` renames, look for upstream calls to
-`Foo()` inside the same file: those skip Brave's wrapper, and a default flip can
+`Foo()` inside the same file: those skip Crux's wrapper, and a default flip can
 make a dormant one live. A private method may never reach the wrapper at all,
-and neither does a function in an anonymous namespace: Brave's wrapper is then a
+and neither does a function in an anonymous namespace: Crux's wrapper is then a
 different function that nothing calls. When upstream adds a post-processing pass
-inside a function Brave extends, check whether Brave's additions land before or
+inside a function Crux extends, check whether Crux's additions land before or
 after it.
 
 ## Examples
 
-- `#define AppMenu BraveAppMenu` also rewrote `GetAppMenu()` after upstream
+- `#define AppMenu CruxAppMenu` also rewrote `GetAppMenu()` after upstream
   moved it.
-- M157, 8094.1: a new internal `FormatUrlOrigin()` call skipped Brave's scheme
+- M157, 8094.1: a new internal `FormatUrlOrigin()` call skipped Crux's scheme
   swap.
 - M158, 8109.1: `CreateLocalBlockingJsonRuleList` →
-  `CreateAppSpecificURLsJsonRuleList` on iOS re-enabled the rule list Brave
+  `CreateAppSpecificURLsJsonRuleList` on iOS re-enabled the rule list Crux
   empties.
 - M158: `ShouldTypeExpireActively()` and `kActiveContentSettingExpiry`, a
   dormant call made live by a default flip.
@@ -37,4 +37,4 @@ after it.
 - M158, 8111.0: the commander group in `BuildDefaultGroups()`, in an anonymous
   namespace, dead since M131.
 - A miss, found in the rebase: accelerators got action IDs in a loop that runs
-  before Brave's `GetAcceleratorList()` appends its own.
+  before Crux's `GetAcceleratorList()` appends its own.

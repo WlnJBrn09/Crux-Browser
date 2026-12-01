@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_MISC_METRICS_QUICK_SEARCH_METRICS_H_
-#define BRAVE_COMPONENTS_MISC_METRICS_QUICK_SEARCH_METRICS_H_
+#ifndef CRUX_COMPONENTS_MISC_METRICS_QUICK_SEARCH_METRICS_H_
+#define CRUX_COMPONENTS_MISC_METRICS_QUICK_SEARCH_METRICS_H_
 
 #include <memory>
 #include <string>
@@ -21,7 +21,7 @@ class WeeklyStorage;
 namespace misc_metrics {
 
 inline constexpr char kQuickSearchMostUsedActionHistogramName[] =
-    "Brave.Search.QuickMostUsedAction";
+    "Crux.Search.QuickMostUsedAction";
 
 enum class Action {
   kLeo = 1,
@@ -33,7 +33,7 @@ enum class Action {
   kDuckDuckGo = 7,
   kQwant = 8,
   kStartpage = 9,
-  kBrave = 10,
+  kCrux = 10,
   kOther = 11,
   kMaxValue = kOther,
 };
@@ -67,4 +67,4 @@ class QuickSearchMetrics {
 
 }  // namespace misc_metrics
 
-#endif  // BRAVE_COMPONENTS_MISC_METRICS_QUICK_SEARCH_METRICS_H_
+#endif  // CRUX_COMPONENTS_MISC_METRICS_QUICK_SEARCH_METRICS_H_

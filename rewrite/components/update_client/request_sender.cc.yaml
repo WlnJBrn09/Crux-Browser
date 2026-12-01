@@ -5,13 +5,13 @@
 
 substitutions:
   - description: |
-      Sign update_client requests with Brave's CUP key.
+      Sign update_client requests with Crux's CUP key.
 
       Upstream's BuildSigner() selects between Google's ECDSA and ML-DSA-44 keys
-      based on a feature flag. Brave has its own CUP key, so early-return the
-      signer built from `kBraveKeyVersion` / `kBravePublicKey`.
+      based on a feature flag. Crux has its own CUP key, so early-return the
+      signer built from `kCruxKeyVersion` / `kCruxPublicKey`.
     preempt_function_impl:
       function_name: BuildSigner
       code: |-
-        if ((true)) return client_update_protocol::Cup(kBraveKeyVersion,
-                                           base::as_byte_span(kBravePublicKey));
+        if ((true)) return client_update_protocol::Cup(kCruxKeyVersion,
+                                           base::as_byte_span(kCruxPublicKey));

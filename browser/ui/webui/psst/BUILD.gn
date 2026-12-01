@@ -3,31 +3,31 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/psst/buildflags/buildflags.gni")
+import("//crux/components/psst/buildflags/buildflags.gni")
 
 assert(enable_psst)
 
 static_library("psst") {
   sources = [
-    "brave_psst_dialog_handler.cc",
-    "brave_psst_dialog_handler.h",
-    "brave_psst_dialog_ui.cc",
-    "brave_psst_dialog_ui.h",
+    "crux_psst_dialog_handler.cc",
+    "crux_psst_dialog_handler.h",
+    "crux_psst_dialog_ui.cc",
+    "crux_psst_dialog_ui.h",
   ]
 
   public_deps = [
-    "//brave/browser/psst",
-    "//brave/components/psst/core/common",
-    "//brave/components/psst/core/common:mojom",
+    "//crux/browser/psst",
+    "//crux/components/psst/core/common",
+    "//crux/components/psst/core/common:mojom",
   ]
 
   deps = [
-    "//brave/browser/ui",
-    "//brave/browser/ui/tabs:tabs_public",
-    "//brave/browser/ui/webui:brave_webui_source",
-    "//brave/components/psst/resources:psst_dialog_generated_resources_grit",
-    "//brave/components/psst/resources:static_resources_grit",
-    "//brave/components/resources:strings_grit",
+    "//crux/browser/ui",
+    "//crux/browser/ui/tabs:tabs_public",
+    "//crux/browser/ui/webui:crux_webui_source",
+    "//crux/components/psst/resources:psst_dialog_generated_resources_grit",
+    "//crux/components/psst/resources:static_resources_grit",
+    "//crux/components/resources:strings_grit",
     "//chrome/browser/ui:browser_window_header",
     "//chrome/browser/ui/browser_window",
     "//chrome/browser/ui/tabs",
@@ -44,10 +44,10 @@ source_set("browser_tests") {
   testonly = true
   defines = [ "HAS_OUT_OF_PROC_TEST_RUNNER" ]
 
-  sources = [ "brave_psst_dialog_ui_browsertest.cc" ]
+  sources = [ "crux_psst_dialog_ui_browsertest.cc" ]
 
   deps = [
-    "//brave/components/psst/core/common",
+    "//crux/components/psst/core/common",
     "//chrome/test:test_support",
     "//content/public/browser",
     "//content/test:test_support",

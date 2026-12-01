@@ -9,7 +9,7 @@ namespace history {
 namespace {
 
 TEST_F(HistoryDeleteDirectiveHandlerTest,
-       BraveCreateUrlDeleteDirectiveReturnsFalse) {
+       CruxCreateUrlDeleteDirectiveReturnsFalse) {
   EXPECT_FALSE(handler()->CreateUrlDeleteDirective(GURL("https://brave.com")));
 }
 

@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_MISC_METRICS_MEDIA_SESSION_METRICS_H_
-#define BRAVE_COMPONENTS_MISC_METRICS_MEDIA_SESSION_METRICS_H_
+#ifndef CRUX_COMPONENTS_MISC_METRICS_MEDIA_SESSION_METRICS_H_
+#define CRUX_COMPONENTS_MISC_METRICS_MEDIA_SESSION_METRICS_H_
 
 #include "base/observer_list_types.h"
 #include "base/time/time.h"
@@ -30,4 +30,4 @@ class MediaSessionMetrics {
 
 }  // namespace misc_metrics
 
-#endif  // BRAVE_COMPONENTS_MISC_METRICS_MEDIA_SESSION_METRICS_H_
+#endif  // CRUX_COMPONENTS_MISC_METRICS_MEDIA_SESSION_METRICS_H_

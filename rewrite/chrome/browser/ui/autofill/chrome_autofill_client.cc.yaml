@@ -5,9 +5,9 @@
 
 substitutions:
   - description: |-
-      Construct BraveChromeAutofillClient instead of ChromeAutofillClient.
+      Construct CruxChromeAutofillClient instead of ChromeAutofillClient.
 
-      BraveChromeAutofillClient is defined earlier in the chromium_src
+      CruxChromeAutofillClient is defined earlier in the chromium_src
       override, ahead of this file's #include of the upstream .cc.
     preempt_function_impl:
       function_name: ChromeAutofillClient::CreateForWebContents
@@ -15,6 +15,6 @@ substitutions:
         if (!FromWebContents(web_contents)) {
           web_contents->SetUserData(
               UserDataKey(),
-              base::WrapUnique(new BraveChromeAutofillClient(web_contents)));
+              base::WrapUnique(new CruxChromeAutofillClient(web_contents)));
         }
         return;

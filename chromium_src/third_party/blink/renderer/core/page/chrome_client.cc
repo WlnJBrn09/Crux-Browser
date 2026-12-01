@@ -7,7 +7,7 @@
 
 namespace blink {
 
-const display::ScreenInfos& ChromeClient::BraveGetScreenInfos(
+const display::ScreenInfos& ChromeClient::CruxGetScreenInfos(
     LocalFrame& frame) const {
   return this->GetScreenInfos(frame);
 }

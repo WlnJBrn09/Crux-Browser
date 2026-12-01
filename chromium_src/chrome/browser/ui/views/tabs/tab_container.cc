@@ -10,12 +10,12 @@
 
 namespace {
 
-// Brave uses a smaller window drag handle extension for compact horizontal
+// Crux uses a smaller window drag handle extension for compact horizontal
 // tabs. Upstream used to expose this through
 // TabStyle::GetDragHandleExtension(), which we overrode, but that method was
 // removed and its value inlined as a constant, so we adjust it here at its
 // point of use instead.
-int GetBraveDragHandleExtension(int drag_handle_extension) {
+int GetCruxDragHandleExtension(int drag_handle_extension) {
   if (!tabs::HorizontalTabsUpdateEnabled()) {
     return drag_handle_extension;
   }

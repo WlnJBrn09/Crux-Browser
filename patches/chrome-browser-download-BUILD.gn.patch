@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/download/BUILD.gn b/chrome/browser/download/BUILD.gn
-index e53bae850645e3a7960eebbbf744badedb1154db..021cc8f6d9bda98c83dbc13834589e10e3138f88 100644
+index e53bae850645e3a7960eebbbf744badedb1154db..8cf2e87068c37843fa458cfc173f7c12e9242d7f 100644
 --- a/chrome/browser/download/BUILD.gn
 +++ b/chrome/browser/download/BUILD.gn
 @@ -237,6 +237,7 @@ source_set("impl") {
      "//ui/base/unowned_user_data",
      "//url",
    ]
-+  deps += [ "//brave/components/brave_shields/core/browser" ]
++  deps += [ "//crux/components/crux_shields/core/browser" ]
  
    if (is_android) {
      sources += [

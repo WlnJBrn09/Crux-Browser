@@ -55,7 +55,7 @@ describe('loadBuilder', () => {
       name: 'fake-builder',
       spec: mockBuilderSpec,
       buildTarget: { targetOS: 'linux', targetArch: 'x64' },
-      targets: { compile: ['brave:all'], tests: ['brave_unit_tests'] },
+      targets: { compile: ['crux:all'], tests: ['crux_unit_tests'] },
     })
   })
 
@@ -187,10 +187,10 @@ describe('getBuilderGclientTargets', () => {
   const builder = (gclientConfig: BuilderSpec['gclient_config']): Builder => ({
     name: 'fake-builder',
     spec: {
-      builder_group: 'brave.test',
+      builder_group: 'crux.test',
       chromium_config: { target_platform: 'android' },
       gclient_config: gclientConfig,
-      brave_config: mockBuilderSpec.brave_config,
+      crux_config: mockBuilderSpec.crux_config,
     },
     buildTarget: { targetOS: 'android', targetArch: 'arm64' },
     targets: { compile: [], tests: [] },

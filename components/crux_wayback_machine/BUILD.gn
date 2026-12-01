@@ -1,0 +1,67 @@
+# Copyright (c) 2019 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/crux_wayback_machine/buildflags/buildflags.gni")
+import("//testing/test.gni")
+
+assert(enable_crux_wayback_machine)
+
+static_library("crux_wayback_machine") {
+  assert_no_deps = [ "//chrome/*" ]
+
+  sources = [
+    "crux_wayback_machine_tab_helper.cc",
+    "crux_wayback_machine_tab_helper.h",
+    "crux_wayback_machine_utils.cc",
+    "crux_wayback_machine_utils.h",
+    "features.cc",
+    "features.h",
+    "pref_names.h",
+    "url_constants.h",
+    "wayback_machine_url_fetcher.cc",
+    "wayback_machine_url_fetcher.h",
+    "wayback_snapshot_info.h",
+    "wayback_state.h",
+  ]
+
+  deps = [
+    "//base",
+    "//crux/components/api_request_helper",
+    "//crux/components/constants",
+    "//components/prefs",
+    "//components/tabs:public",
+    "//components/user_prefs",
+    "//content/public/browser",
+    "//content/public/common",
+    "//net",
+    "//services/network/public/cpp",
+    "//url",
+  ]
+
+  public_deps = [ "//ui/base/unowned_user_data" ]
+}
+
+source_set("unit_tests") {
+  testonly = true
+  sources = [
+    "crux_wayback_machine_policy_unittest.cc",
+    "crux_wayback_machine_utils_unittest.cc",
+    "wayback_machine_url_fetcher_unittest.cc",
+  ]
+
+  deps = [
+    ":crux_wayback_machine",
+    "//base",
+    "//base/test:test_support",
+    "//components/sync_preferences",
+    "//components/sync_preferences:test_support",
+    "//net",
+    "//services/network:network_service",
+    "//services/network:test_support",
+    "//services/network/public/cpp",
+    "//testing/gtest",
+    "//url",
+  ]
+}

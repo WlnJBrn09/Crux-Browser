@@ -187,7 +187,7 @@
 <translation id="1128591060186966949">עריכת מנוע חיפוש</translation>
 <translation id="1129348283834595293">סייברפאנק</translation>
 <translation id="1129420403709586868">הצגת המדיה והתמונות שבטלפון</translation>
-<translation id="3124093716955985063">‏שאלה ל-Brave לגבי התמונה הזו</translation>
+<translation id="3124093716955985063">‏שאלה ל-Crux לגבי התמונה הזו</translation>
 <translation id="1129850422003387628">ניהול אפליקציות</translation>
 <translation id="1130116586186908674">יצירת תצוגה מפוצלת</translation>
 <translation id="1130589222747246278"><ph name="WINDOW_TITLE"/> – חלק מהקבוצה <ph name="GROUP_NAME"/></translation>
@@ -225,7 +225,7 @@
 <translation id="2677077244135067027">‏תוכנית ההגנה המתקדמת של Crux</translation>
 <translation id="1153802775114315167">להתחיל עם תוספים</translation>
 <translation id="1155816283571436363">מתבצע חיבור לטלפון שלך</translation>
-<translation id="3265387852639842086">‏סגירת החלונית הצדדית של חיפוש Brave</translation>
+<translation id="3265387852639842086">‏סגירת החלונית הצדדית של חיפוש Crux</translation>
 <translation id="1158080958325422608">שינוי לאותיות גדולות</translation>
 <translation id="1313576820583665285">‏‫Gemini ב-Crux</translation>
 <translation id="1159879754517035595">ניהול ההגדרות של התוספים</translation>
@@ -243,7 +243,7 @@
 <translation id="1167008614036441342">הכרטיס הוסר כי לא השתמשת בו לאחרונה</translation>
 <translation id="1168020859489941584">הפתיחה תתבצע בעוד <ph name="TIME_REMAINING"/>...</translation>
 <translation id="1168704243733734901">‏עיצוב <ph name="INDEX"/> מהזמן האחרון של <ph name="SUBJECT"/> שנוצר על ידי AI, בסגנון <ph name="STYLE"/>, באווירה <ph name="MOOD"/>.</translation>
-<translation id="3650394793235683541">‏אפשר לשאול את Brave לגבי הדף הקודם</translation>
+<translation id="3650394793235683541">‏אפשר לשאול את Crux לגבי הדף הקודם</translation>
 <translation id="116896278675803795">שינוי השפה באופן אוטומטי כך שתתאים לתוכן הנבחר</translation>
 <translation id="1169496364218149825">{NUM_SITES,plural, =1{הושלמה הבדיקה של אתר אחד}one{הושלמה הבדיקה של {NUM_SITES} אתרים}two{הושלמה הבדיקה של {NUM_SITES} אתרים}other{הושלמה הבדיקה של {NUM_SITES} אתרים}}</translation>
 <translation id="1171515578268894665">‏האתר <ph name="ORIGIN"/> רוצה להתחבר למכשיר HID</translation>
@@ -252,7 +252,7 @@
 <translation id="1173332155861271669">‏פרטי הספק של Passpoint</translation>
 <translation id="1173894706177603556">שינוי שם</translation>
 <translation id="1174073918202301297">קיצור הדרך התווסף</translation>
-<translation id="4720923867206970346">‏החיבור שלך תמיד מאובטח, אלא אם תתקבל הודעה שונה מ-Brave</translation>
+<translation id="4720923867206970346">‏החיבור שלך תמיד מאובטח, אלא אם תתקבל הודעה שונה מ-Crux</translation>
 <translation id="5406524350816866271">‏אל Crux</translation>
 <translation id="1175131936083782305">התכונה הזו הושבתה על ידי האדמין.</translation>
 <translation id="1175277108283187866">אפשר לבקר באתר או להתחיל חיפוש בסרגל הכתובות</translation>
@@ -264,7 +264,7 @@
 <translation id="1177548198167638471">לא צריך לשאול שוב</translation>
 <translation id="1177863135347784049">מותאם אישית</translation>
 <translation id="1178093605842850860">יש הרשאה לקריאה ולשינוי של האתר הזה</translation>
-<translation id="2130013283534074693">‏<ph name="BEGIN_BOLD"/>כרטיסיות ישותפו כדי לתת תשובות רלוונטיות יותר.<ph name="END_BOLD"/> כשמתחילים שיחה חדשה, Brave משתמשת בתוכן ובכתובת ה-URL של הכרטיסייה הפתוחה. אפשר לשנות את ההגדרה הזו בכל שלב.</translation>
+<translation id="2130013283534074693">‏<ph name="BEGIN_BOLD"/>כרטיסיות ישותפו כדי לתת תשובות רלוונטיות יותר.<ph name="END_BOLD"/> כשמתחילים שיחה חדשה, Crux משתמשת בתוכן ובכתובת ה-URL של הכרטיסייה הפתוחה. אפשר לשנות את ההגדרה הזו בכל שלב.</translation>
 <translation id="1178581264944972037">השהיה</translation>
 <translation id="117916940443676133">מפתח האבטחה שלך אינו מוגן באמצעות קוד אימות. כדי לנהל את פרטי הכניסה, צריך תחילה ליצור קוד אימות.</translation>
 <translation id="1179400851034021914">‏מספר ה-IBAN לא תקין</translation>
@@ -380,8 +380,8 @@
 <translation id="1264781984427545059">{NUM_SITES,plural, =1{נמצא אתר אחד עם הרבה התראות}one{נמצאו {NUM_SITES} אתרים עם הרבה התראות}two{נמצאו {NUM_SITES} אתרים עם הרבה התראות}other{נמצאו {NUM_SITES} אתרים עם הרבה התראות}}</translation>
 <translation id="1264956950255940376">מצמצמים את העין השמאלית</translation>
 <translation id="1265094893042958831">המערכת יוצרת הצעות לגבי הדף הזה…</translation>
-<translation id="1220306721041152328">‏האפליקציות וההגדרות שלך יסתנכרנו בין כל מכשירי ChromeOS Flex שאליהם נכנסת עם חשבון Brave שלך. כדי לראות את אפשרויות סנכרון הדפדפן, יש לעבור אל <ph name="LINK_BEGIN"/>הגדרות Brave<ph name="LINK_END"/>.</translation>
-<translation id="1267081565119405990">‏אחרי שמצלמים את המסך או מחפשים בו, מוצגות פעולות נוספות כמו הוספה ליומן Brave, יצירת מסמך ב-Google Docs ועוד.</translation>
+<translation id="1220306721041152328">‏האפליקציות וההגדרות שלך יסתנכרנו בין כל מכשירי ChromeOS Flex שאליהם נכנסת עם חשבון Crux שלך. כדי לראות את אפשרויות סנכרון הדפדפן, יש לעבור אל <ph name="LINK_BEGIN"/>הגדרות Crux<ph name="LINK_END"/>.</translation>
+<translation id="1267081565119405990">‏אחרי שמצלמים את המסך או מחפשים בו, מוצגות פעולות נוספות כמו הוספה ליומן Crux, יצירת מסמך ב-Google Docs ועוד.</translation>
 <translation id="126710816202626562">שפת תרגום:</translation>
 <translation id="1267649802567297774">תמונה <ph name="INDEX"/> של <ph name="SUBJECT"/> שנוצרה, בסגנון <ph name="STYLE"/>, באווירה <ph name="MOOD"/>.</translation>
 <translation id="126768002343224824">16x</translation>
@@ -506,7 +506,7 @@
 <translation id="1378613616312864539">ההגדרה הזו נקבעת על ידי <ph name="NAME"/></translation>
 <translation id="1378715594598306389">הצגת כרטיסיות נוספות</translation>
 <translation id="1380028686461971526">התחברות אוטומטית לרשת</translation>
-<translation id="3390076845266164299">‏הדיבור ב<ph name="LANGUAGE"/> נשלח אל Brave לעיבוד.</translation>
+<translation id="3390076845266164299">‏הדיבור ב<ph name="LANGUAGE"/> נשלח אל Crux לעיבוד.</translation>
 <translation id="138181280295369883">רוצה לקבל את הנתונים השמורים שלך ועוד? עליך להיכנס לחשבון</translation>
 <translation id="1382174183118245544">מספרים של כרטיסי אשראי</translation>
 <translation id="1383065744946263511">הצמדה לסרגל הכלים</translation>
@@ -514,7 +514,7 @@
 <translation id="1383597849754832576">אין אפשרות להוריד קובצי דיבור. יש לנסות שוב מאוחר יותר.</translation>
 <translation id="1383861834909034572">פתיחה בסיום</translation>
 <translation id="1383876407941801731">חיפוש</translation>
-<translation id="6782559435608225642">‏הצעה להפעיל את Brave Translate באתרים בשפות אחרות</translation>
+<translation id="8524475968826094866">‏הצעה להפעיל את Crux Translate באתרים בשפות אחרות</translation>
 <translation id="1384959399684842514">ההורדה הושהתה</translation>
 <translation id="1386966479075994683">הרחבת הכרטיסיות</translation>
 <translation id="1388253969141979417">מורשים להשתמש במיקרופון</translation>
@@ -676,7 +676,7 @@
 <translation id="151501797353681931">‏יובא מ-Safari</translation>
 <translation id="2105853210427947841">‏כדי להתשמש בקוד לצורך הפעלת Cast, צריך להפעיל את הגדרות הסנכרון של דפדפן Crux</translation>
 <translation id="1521442365706402292">ניהול אישורים</translation>
-<translation id="1521655867290435174">Brave Sheets</translation>
+<translation id="1521655867290435174">Crux Sheets</translation>
 <translation id="1521933835545997395">‏מחובר לטלפון Android</translation>
 <translation id="1523279371236772909">נצפה בחודש האחרון</translation>
 <translation id="1523978563989812243">‏מנוע המרת טקסט לדיבור (TTS)</translation>
@@ -696,7 +696,7 @@
 <translation id="1535753739390684432">האזנה להקראת טקסט ספציפי. קודם לוחצים על סמל ההקראה בתחתית המסך ואז מדגישים את הטקסט.</translation>
 <translation id="1536754031901697553">מתנתק...</translation>
 <translation id="1536883206862903762">‏הפעולה הזו תשבית תוספים ותאפס את ההגדרות לברירות מחדל בטוחות. הכרטיסיות, הקבצים וקובצי ה-Cookie יישמרו. <ph name="LINK_BEGIN"/>מידע נוסף<ph name="LINK_END"/></translation>
-<translation id="1492280160841369791">‏<ph name="BEGIN_BOLD_1"/>כרטיסיות ישותפו כדי לתת תשובות רלוונטיות יותר.<ph name="END_BOLD_1"/> כשמתחילים שיחה חדשה, Brave משתמשת בתוכן ובכתובת ה-URL של הכרטיסייה הפתוחה. אפשר לשנות את ההגדרה הזו בכל שלב. <ph name="BEGIN_BOLD_2"/>נתוני הארגון פרטיים ומאובטחים.<ph name="END_BOLD_2"/> לא נשתמש בהם כדי לשפר מודלים של AI גנרטיבי.</translation>
+<translation id="1492280160841369791">‏<ph name="BEGIN_BOLD_1"/>כרטיסיות ישותפו כדי לתת תשובות רלוונטיות יותר.<ph name="END_BOLD_1"/> כשמתחילים שיחה חדשה, Crux משתמשת בתוכן ובכתובת ה-URL של הכרטיסייה הפתוחה. אפשר לשנות את ההגדרה הזו בכל שלב. <ph name="BEGIN_BOLD_2"/>נתוני הארגון פרטיים ומאובטחים.<ph name="END_BOLD_2"/> לא נשתמש בהם כדי לשפר מודלים של AI גנרטיבי.</translation>
 <translation id="1537254971476575106">מגדיל למסך מלא</translation>
 <translation id="1538808328818992871">הסיסמה חייבת להכיל לפחות <ph name="MIN_LENGTH"/> תווים</translation>
 <translation id="1539248305642687917">לא לאפשר לאתרים לשנות את ברירת המחדל של קלט המקלדת</translation>
@@ -864,7 +864,7 @@
 <translation id="165448107578581061">‏‫Gemini עובד על המשימה…</translation>
 <translation id="1654580009054503925">אין הרשאה להציג בקשות</translation>
 <translation id="1656528038316521561">שקיפות רקע</translation>
-<translation id="4711067597921221305">‏רוצה לעזור לנו לשפר את <ph name="PRODUCT_NAME"/> על ידי שליחה אוטומטית של נתוני שימוש ודוחות קריסה אל Brave?</translation>
+<translation id="4711067597921221305">‏רוצה לעזור לנו לשפר את <ph name="PRODUCT_NAME"/> על ידי שליחה אוטומטית של נתוני שימוש ודוחות קריסה אל Crux?</translation>
 <translation id="1657937299377480641">כדי להיכנס מחדש לצורך גישה למקורות מידע חינוכיים, יש לבקש הרשאה מהורה</translation>
 <translation id="1658424621194652532">דף זה ניגש למיקרופון שלך.</translation>
 <translation id="1660405268563702784">יש עדכון לאפליקציה <ph name="APP_NAME"/></translation>
@@ -999,7 +999,7 @@
 <translation id="1763808908432309942">פתיחה בכרטיסייה חדשה</translation>
 <translation id="1764226536771329714">ביטא</translation>
 <translation id="1766575458646819543">התבצעה יציאה ממסך מלא</translation>
-<translation id="2780099046045177382">‏אפשר לשמור סיסמאות בצורה בטוחה בחשבון Brave, כך שלאחר מכן לא יהיה יותר צורך להקליד אותן ידנית</translation>
+<translation id="2780099046045177382">‏אפשר לשמור סיסמאות בצורה בטוחה בחשבון Crux, כך שלאחר מכן לא יהיה יותר צורך להקליד אותן ידנית</translation>
 <translation id="1767043563165955993">‏שימוש באפליקציות ל-Android</translation>
 <translation id="1767508543310534319">הד של סימני פיסוק</translation>
 <translation id="1768212860412467516">שליחת משוב בנושא <ph name="EXPERIMENT_NAME"/>.</translation>
@@ -1171,7 +1171,7 @@
 <translation id="1892341345406963517">שלום <ph name="PARENT_NAME"/></translation>
 <translation id="1892453608039100484">‏1. לוחצים על <ph name="BUTTON_LABEL"/> למטה לוחצים על <ph name="BUTTON_2"/> בהגדרות של Windows</translation>
 <translation id="1895658205118569222">כיבוי</translation>
-<translation id="1896353439080510710">‏השיחות ייבדקו וישמשו כדי לשפר את Brave AI. ‫Gemini מבוסס על AI ויכול לטעות. יש לך אפשרות <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>לשנות את הגדרות הפעילות<ph name="END_LINK_MANAGE_ACTIVITY"/>, כולל מידע על המיקום שלך. <ph name="BEGIN_LINK_LEARN_MORE"/>מידע נוסף על האפשרויות שלך<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="1896353439080510710">‏השיחות ייבדקו וישמשו כדי לשפר את Crux AI. ‫Gemini מבוסס על AI ויכול לטעות. יש לך אפשרות <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>לשנות את הגדרות הפעילות<ph name="END_LINK_MANAGE_ACTIVITY"/>, כולל מידע על המיקום שלך. <ph name="BEGIN_LINK_LEARN_MORE"/>מידע נוסף על האפשרויות שלך<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="1897120393475391208">שימוש בסיסמה חזקה</translation>
 <translation id="1897860317037652061">הסריקה נכשלה</translation>
 <translation id="1898804291554630487">כאן שואלים שאלה לגבי הדף הזה</translation>
@@ -1212,7 +1212,7 @@
 <translation id="192494336144674234">פתיחה באמצעות</translation>
 <translation id="1925017091976104802">יש ללחוץ על <ph name="MODIFIER_KEY_DESCRIPTION"/> כדי להדביק</translation>
 <translation id="1925021887439448749">יש להזין כתובת אינטרנט מותאמת אישית</translation>
-<translation id="8049922435917813862">‏גרסאות ישנות של אפליקציות Brave לא ייפתחו במכשירי Windows אחרי דצמבר 2022. ניתן לבדוק אם יש גרסה חדשה להורדה.</translation>
+<translation id="8049922435917813862">‏גרסאות ישנות של אפליקציות Crux לא ייפתחו במכשירי Windows אחרי דצמבר 2022. ניתן לבדוק אם יש גרסה חדשה להורדה.</translation>
 <translation id="1925907592956229423">לא הצלחת?</translation>
 <translation id="1926339101652878330">ההגדרות האלה נשלטות על פי מדיניות הארגון. יש ליצור קשר עם מנהל המערכת לקבלת מידע נוסף.</translation>
 <translation id="1926887872692564784">סמן</translation>
@@ -1260,7 +1260,7 @@
 <translation id="1956167375087861299">לא מורשים להשתמש במזהים כדי להפעיל תוכן מוגן</translation>
 <translation id="1956390763342388273">הפעולה הזו תעלה את כל הקבצים מ-"<ph name="FOLDER_PATH"/>". יש לעשות זאת רק אם סומכים על האתר.</translation>
 <translation id="1956890443345590119">{NUM_EXTENSIONS,plural, =1{תוסף אחד נבדק}one{{NUM_EXTENSIONS} תוספים נבדקו}two{{NUM_EXTENSIONS} תוספים נבדקו}other{{NUM_EXTENSIONS} תוספים נבדקו}}</translation>
-<translation id="2359369082067086431">‏אפשר לשאול את Brave לגבי הכרטיסייה הקודמת</translation>
+<translation id="2359369082067086431">‏אפשר לשאול את Crux לגבי הכרטיסייה הקודמת</translation>
 <translation id="1959421829481337178">עליך להזין את קוד ההפעלה שקיבלת מהספק.</translation>
 <translation id="1960211333621141174">צוק</translation>
 <translation id="1962356719152496092">כאן אפשר להתאים אישית את מקשי הקיצור</translation>
@@ -1354,7 +1354,7 @@
 <translation id="2031487800375552010">המיומנויות עוזרות להשתמש שוב ושוב בפרומפטים למשימות שחוזרות על עצמן</translation>
 <translation id="2031914984822377766">יש להוסיף את <ph name="LINK_BEGIN"/>שפות האתר<ph name="LINK_END"/> המועדפות. השפה המובילה מהרשימה תשמש לתרגומים.</translation>
 <translation id="2034346955588403444">‏הוספת עוד רשת Wi-Fi</translation>
-<translation id="2037445849770872822">‏הוגדר פיקוח על חשבון Brave הזה. כדי להגדיר עוד אפשרויות של בקרת הורים יש ללחוץ על 'המשך'.
+<translation id="2037445849770872822">‏הוגדר פיקוח על חשבון Crux הזה. כדי להגדיר עוד אפשרויות של בקרת הורים יש ללחוץ על 'המשך'.
 
 אחרת, יש לצאת עכשיו כדי שהשינויים בחשבון יופיעו במכשיר הזה.
 
@@ -1474,7 +1474,7 @@
 <translation id="2139919072249842737">כפתור ההגדרה</translation>
 <translation id="2140788884185208305">תקינות הסוללה</translation>
 <translation id="2142328300403846845">פתיחת קישור בתור</translation>
-<translation id="7156117418108654782">‏יש להפעיל את <ph name="LINK1_BEGIN"/>סנכרון Crux<ph name="LINK1_END"/> כדי לצפות בכרטיסיות האחרונות ב-Crux. <ph name="LINK2_BEGIN"/>מידע נוסף<ph name="LINK2_END"/></translation>
+<translation id="9115204715486011718">‏יש להפעיל את <ph name="LINK1_BEGIN"/>סנכרון Crux<ph name="LINK1_END"/> כדי לצפות בכרטיסיות האחרונות ב-Crux. <ph name="LINK2_BEGIN"/>מידע נוסף<ph name="LINK2_END"/></translation>
 <translation id="2142826581348795579">קבוצת הכרטיסיות לא נמצאת במיקוד</translation>
 <translation id="2143089736086572103">במצב גלוי לאנשי קשר מסוימים</translation>
 <translation id="2143765403545170146">הצגה תמיד של סרגל הכלים במצב מסך מלא</translation>
@@ -1488,7 +1488,7 @@
 <translation id="2146263598007866206">כדי לחסוך זמן, אתרים עשויים להוריד קבצים קשורים יחד, באופן אוטומטי</translation>
 <translation id="2147218225094845757">הסתרת החלונית הצדדית</translation>
 <translation id="2147282432401652483">‏מקש Command</translation>
-<translation id="2147402320887035428">‏יכול להיות שהקובץ הזה הוא תוכנה זדונית.<ph name="LINE_BREAK"/>הגלישה הבטוחה של Brave בודקת אם הקובץ הזה לא בטוח – הסריקה נמשכת בדרך כלל כמה שניות.</translation>
+<translation id="2147402320887035428">‏יכול להיות שהקובץ הזה הוא תוכנה זדונית.<ph name="LINE_BREAK"/>הגלישה הבטוחה של Crux בודקת אם הקובץ הזה לא בטוח – הסריקה נמשכת בדרך כלל כמה שניות.</translation>
 <translation id="2147584561902725329">הרצת המשימות התקופתית האחרונה:</translation>
 <translation id="2148212683005708350"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="MODIFIER_THREE"/> + <ph name="KEY"/></translation>
 <translation id="2148219725039824548">קרתה שגיאה בטעינת התקן הרשת לשיתוף קבצים. ההתקן שצוין לא נמצא ברשת.</translation>
@@ -1766,7 +1766,7 @@
 <translation id="2359345697448000899">ניהול התוספים שלך על ידי לחיצה על 'תוספים' בתפריט כלים.</translation>
 <translation id="2359808026110333948">המשך</translation>
 <translation id="2360047907847684514">משפרים את הדפדפן בעזרת תוספים ועיצובים</translation>
-<translation id="5184079355364489096">‏כדי לקבל סיכום של הדף, חיפושים קשורים ומידע שימושי נוסף על הדף הזה, צריך ללחוץ על כפתור החלונית הצדדית של חיפוש Brave בסרגל הכלים</translation>
+<translation id="5184079355364489096">‏כדי לקבל סיכום של הדף, חיפושים קשורים ומידע שימושי נוסף על הדף הזה, צריך ללחוץ על כפתור החלונית הצדדית של חיפוש Crux בסרגל הכלים</translation>
 <translation id="236117173274098341">אופטימיזציה</translation>
 <translation id="2361340419970998028">המשוב מיד יישלח…</translation>
 <translation id="236141728043665931">תמיד לחסום גישה למיקרופון</translation>
@@ -1884,7 +1884,7 @@
 <translation id="2457246892030921239"><ph name="APP_NAME"/> רוצה להעתיק קבצים מ-<ph name="VOLUME_NAME"/>.</translation>
 <translation id="2457842160081795172">בערוץ <ph name="CHANNEL_NAME"/> כרגע</translation>
 <translation id="2458379781610688953">עדכון חשבון, <ph name="EMAIL"/></translation>
-<translation id="5926798067502023280">‏כרטיסיות ישותפו כדי לתת תשובות רלוונטיות יותר. כשמתחילים שיחה חדשה, Brave משתמשת בתוכן ובכתובת ה-URL של הכרטיסייה הפתוחה. אפשר לשנות את ההגדרה הזו בכל שלב. נתוני הארגון פרטיים ומאובטחים. לא נשתמש בהם כדי לשפר מודלים של AI גנרטיבי.</translation>
+<translation id="5926798067502023280">‏כרטיסיות ישותפו כדי לתת תשובות רלוונטיות יותר. כשמתחילים שיחה חדשה, Crux משתמשת בתוכן ובכתובת ה-URL של הכרטיסייה הפתוחה. אפשר לשנות את ההגדרה הזו בכל שלב. נתוני הארגון פרטיים ומאובטחים. לא נשתמש בהם כדי לשפר מודלים של AI גנרטיבי.</translation>
 <translation id="2459703812219683497">זוהה קוד הפעלה</translation>
 <translation id="2459706890611560967">המשך ההעברה של הכרטיסייה אל <ph name="DEVICE_NAME"/></translation>
 <translation id="245979889539926662">שיתוף של צילום מסך</translation>
@@ -2190,7 +2190,7 @@
 <translation id="2682498795777673382">בוצע עדכון על-ידי הורה</translation>
 <translation id="2683638487103917598">התיקייה מוינה</translation>
 <translation id="2685193395980129388">הגישה מותרת – <ph name="PERMISSION_DETAILS"/></translation>
-<translation id="4772325112693163883">‏אין צורך לזכור את הסיסמה הזו. היא תישמר במנהל הסיסמאות של Brave בחשבון <ph name="ACCOUNT"/>.</translation>
+<translation id="4772325112693163883">‏אין צורך לזכור את הסיסמה הזו. היא תישמר במנהל הסיסמאות של Crux בחשבון <ph name="ACCOUNT"/>.</translation>
 <translation id="2690024944919328218">הצגת אפשרויות שפה</translation>
 <translation id="2691385045260836588">דגם</translation>
 <translation id="2692503699962701720">שינוי גובה הצליל כשמזכירים סוגים שונים של רכיבים וטקסט מעוצב</translation>
@@ -2343,7 +2343,7 @@
 <translation id="2789486458103222910">אישור</translation>
 <translation id="2790112944253231361">שינוי הכרטיסייה הזו</translation>
 <translation id="2791529110887957050">‏הסרה של Linux</translation>
-<translation id="3807389006914195744">‏יש להפעיל את סנכרון Crux כדי לצפות בכרטיסיות האחרונות ב-Crux בטלפון</translation>
+<translation id="6247637977456292120">‏יש להפעיל את סנכרון Crux כדי לצפות בכרטיסיות האחרונות ב-Crux בטלפון</translation>
 <translation id="2792697226874849938">תמונת הגבלה</translation>
 <translation id="2794522004398861033">‏יש להתחבר לרשת Wi-Fi או אתרנט כדי להגדיר eSIM</translation>
 <translation id="2794977172822818797">הוספת האתרים שפתוחים כרגע</translation>
@@ -2376,7 +2376,7 @@
 <translation id="2811205483104563968">חשבונות</translation>
 <translation id="2813094189969465044">בקרת הורים</translation>
 <translation id="2814489978934728345">הפסקת טעינת הדף</translation>
-<translation id="2576226373705473566">‏כדי לשמור סיסמאות בחשבון Brave, יש להפעיל את הסנכרון.</translation>
+<translation id="2576226373705473566">‏כדי לשמור סיסמאות בחשבון Crux, יש להפעיל את הסנכרון.</translation>
 <translation id="281678554528702272">‏הערה: יכול להיות שכללי מדיניות ארגוניים או ממשקי API חזקים יבטלו את הגדרות הגישה האלה לאתר.</translation>
 <translation id="2817435998497102771">הגדרה של הטפט והסגנון שלך</translation>
 <translation id="2817861546829549432">הפעלת התכונה 'ללא מעקב' תגרום להכללת בקשה בתנועת הגלישה שלך. ההשפעה שלה תלויה בנכונות של אתר להגיב לבקשה, ובאופן שבו הבקשה תפורש. לדוגמה, אתרים מסוימים עשויים להגיב לבקשה זו על ידי הצגת מודעות שאינן מבוססות על אתרים אחרים שבהם ביקרת. אתרי אינטרנט רבים עדיין יאספו את נתוני הגלישה שלך וישתמשו בהם - למשל, כדי לשפר את האבטחה, לספק תוכן, שירותים, מודעות והמלצות באתרי האינטרנט שלהם ולהפיק סטטיסטיקת דיווח.</translation>
@@ -2454,7 +2454,7 @@
 <translation id="2873956234023215251">משהו השתבש, לא ניתן להתקין את האפליקציה.</translation>
 <translation id="2874939134665556319">הרצועה הקודמת</translation>
 <translation id="8838970305210595370">‏(דפי שגיאה ב-Crux)</translation>
-<translation id="2876369937070532032">‏שולחת ל-Brave כתובות URL של חלק מהדפים שאליהם נכנסת, אם מתגלה סיכון אבטחה</translation>
+<translation id="2876369937070532032">‏שולחת ל-Crux כתובות URL של חלק מהדפים שאליהם נכנסת, אם מתגלה סיכון אבטחה</translation>
 <translation id="2876484123356705658">בחירת טווח הזמן</translation>
 <translation id="2876556152483133018">חיפוש באתרים ספציפיים</translation>
 <translation id="2877467134191447552">אפשר להוסיף עוד חשבונות כדי לגשת לאתרים ולאפליקציות.</translation>
@@ -2543,7 +2543,7 @@
 <translation id="2946119680249604491">הוספת חיבור</translation>
 <translation id="2946190589196900944">גבולות התצוגה</translation>
 <translation id="2946640296642327832">‏הפעלת Bluetooth</translation>
-<translation id="1130593361639324030">‏כדי לשתף קבוצות של כרטיסיות או להצטרף אליהן, צריכה להיות לך אפשרות להיכנס ל-Brave</translation>
+<translation id="1130593361639324030">‏כדי לשתף קבוצות של כרטיסיות או להצטרף אליהן, צריכה להיות לך אפשרות להיכנס ל-Crux</translation>
 <translation id="2947605845283690091">הגלישה באינטרנט צריכה להיות מהירה. כדאי להקדיש כמה רגעים כדי <ph name="BEGIN_LINK"/>לבדוק עכשיו את התוספים<ph name="END_LINK"/>.</translation>
 <translation id="2948287943780377675">{FILE_COUNT,plural, =1{אפשר לשחרר את הקובץ כאן}one{אפשר לשחרר את הקבצים כאן}two{אפשר לשחרר את הקבצים כאן}other{אפשר לשחרר את הקבצים כאן}}</translation>
 <translation id="2948300991547862301">מעבר אל <ph name="PAGE_TITLE"/></translation>
@@ -2555,7 +2555,7 @@
 <translation id="2957987442574819977">‏תוצאות לא צפויות מ-Gemini</translation>
 <translation id="2958721676848865875">אזהרת 'אריזת תוסף'</translation>
 <translation id="2959127025785722291">משהו השתבש. לא ניתן היה להשלים את הסריקה. יש לנסות שוב.</translation>
-<translation id="2959474507964749987">‏יכול להיות שהקובץ המוצפן הזה הוא וירוס או תוכנה זדונית.<ph name="LINE_BREAK"/>אפשר לשלוח את הקובץ והסיסמה לגלישה הבטוחה של Brave כדי לבדוק אם הוא לא בטוח. בדרך כלל סריקות נמשכות כמה שניות.<ph name="LINE_BREAK"/>כדי להפעיל סריקה, צריך להוסיף את הסיסמה של הקובץ.</translation>
+<translation id="2959474507964749987">‏יכול להיות שהקובץ המוצפן הזה הוא וירוס או תוכנה זדונית.<ph name="LINE_BREAK"/>אפשר לשלוח את הקובץ והסיסמה לגלישה הבטוחה של Crux כדי לבדוק אם הוא לא בטוח. בדרך כלל סריקות נמשכות כמה שניות.<ph name="LINE_BREAK"/>כדי להפעיל סריקה, צריך להוסיף את הסיסמה של הקובץ.</translation>
 <translation id="2960942820860729477">קצב הרענון</translation>
 <translation id="2960950037335552881">כדי לקבל גישה לסימניות, לסיסמאות ולנתונים נוספים מכל מקום, צריך לסרוק את הקוד הזה בטלפון</translation>
 <translation id="2961040541145689181">שיחה חדשה</translation>
@@ -2585,7 +2585,7 @@
 <translation id="2979893796619951531">החרגת האתר</translation>
 <translation id="2981113813906970160">הצגת סמן עכבר גדול</translation>
 <translation id="2981728693230031897">‏יצירת סיכום של הדף הזה בעזרת Gemini</translation>
-<translation id="2796865350547626179">‏איך משתמשים במצב AI בחיפוש Brave</translation>
+<translation id="3534754793500896704">‏איך משתמשים במצב AI בחיפוש Crux</translation>
 <translation id="2983373101216420412">רמת טעינת הסוללה של הנרתיק %<ph name="PERCENTAGE"/>.</translation>
 <translation id="2983818520079887040">הגדרות...</translation>
 <translation id="2984727013951557074">‏הקובץ עדיין מסתנכרן עם Drive.</translation>
@@ -2710,7 +2710,7 @@
 <translation id="3060694926634506594">מיומנויות</translation>
 <translation id="3060952009917586498">שינוי השפה במכשיר. השפה הנוכחית היא <ph name="LANGUAGE"/>.</translation>
 <translation id="3060987956645097882">‏לא הצלחנו להתחבר לטלפון שלך. יש לוודא שהטלפון נמצא בסביבה, אינו נעול, ושה-Bluetooth וה-Wi-Fi פועלים.</translation>
-<translation id="501178722143848696">‏הטקסט יישלח אל Brave לעיבוד.</translation>
+<translation id="501178722143848696">‏הטקסט יישלח אל Crux לעיבוד.</translation>
 <translation id="306166624240243643">‏בדיקת עדכוני השם וכתובת ה-URL</translation>
 <translation id="3062037978804523418">‏‫<ph name="TASK_TITLE"/>: אם לא תתקבל ממך תגובה בקרוב, Gemini יפסיק לעבוד על המשימה הזו כדי לחסוך בסוללה</translation>
 <translation id="3062655045399308513">מחיקת נתוני הגלישה מתבצעת…</translation>
@@ -2749,7 +2749,7 @@
 <translation id="3094080575472025333">חסימת אפליקציות</translation>
 <translation id="3094521107841754472">המחיר השתנה מ-<ph name="PREVIOUS_PRICE"/> ל-<ph name="CURRENT_PRICE"/>.</translation>
 <translation id="3095871294753148861">סימניות, סיסמאות ונתוני דפדפן אחרים מסונכרנים עם החשבון הראשי.</translation>
-<translation id="5953727807257924988">‏האפליקציות וההגדרות שלך יסתנכרנו בין כל מכשירי ChromeOS Flex שבהם התחברת לחשבון שלך ב-Brave. כדי לקבוע אילו נתונים מהדפדפן יישמרו בחשבון, צריך לעבור אל <ph name="LINK_BEGIN"/>הגדרות Brave<ph name="LINK_END"/>.</translation>
+<translation id="5953727807257924988">‏האפליקציות וההגדרות שלך יסתנכרנו בין כל מכשירי ChromeOS Flex שבהם התחברת לחשבון שלך ב-Crux. כדי לקבוע אילו נתונים מהדפדפן יישמרו בחשבון, צריך לעבור אל <ph name="LINK_BEGIN"/>הגדרות Crux<ph name="LINK_END"/>.</translation>
 <translation id="3099754485438181407">כדאי לנסות את הסגנון החדש בהגדרות. תמיד אפשר לחזור למראה הקלאסי.</translation>
 <translation id="3101126716313987672">עמעום תאורת המסך</translation>
 <translation id="3101709781009526431">תאריך ושעה</translation>
@@ -2839,14 +2839,14 @@
 <translation id="3165390001037658081">ייתכן שספקים מסוימים חוסמים את התכונה הזו.</translation>
 <translation id="316542773973815724">ניווט</translation>
 <translation id="3165734944977250074">לא ניתן להעביר את הקובץ כי הוא כבר לא קיים</translation>
-<translation id="7022835003517353063">‏אפשר להשתמש בחיפוש Brave ישירות מסרגל הכתובות של הדפדפן וכשפותחים כרטיסייה חדשה.</translation>
+<translation id="2348849367147649268">‏אפשר להשתמש בחיפוש Crux ישירות מסרגל הכתובות של הדפדפן וכשפותחים כרטיסייה חדשה.</translation>
 <translation id="3166443275568926403">ביצועים ומצב הסוללה</translation>
 <translation id="3167446923957429259">מזיזים את הפה שמאלה</translation>
 <translation id="3167562202484086668">מחיקת כל הנתונים מ<ph name="BRAND"/></translation>
 <translation id="3175067642577044620">גוף ההודעה</translation>
 <translation id="3175862692832442091">יער</translation>
 <translation id="3176347586396987181">‏משתמשים במקש Z כדי ללחוץ לחיצה ארוכה על כפתור העכבר</translation>
-<translation id="2317361289446458781">‏הוספת חיפוש Brave ל-Edge</translation>
+<translation id="5574719510353856321">‏הוספת חיפוש Crux ל-Edge</translation>
 <translation id="3177338796769255211">לאחר הכניסה לחשבון, הסימניות ונתונים נוספים יופיעו בכל המכשירים שלך</translation>
 <translation id="3177430966804511955">‏ניהול אפליקציות אינטרנט מבודדות (IWA) (בטא)</translation>
 <translation id="31774765611822736">כרטיסייה חדשה מצד שמאל</translation>
@@ -2966,7 +2966,7 @@
 <translation id="3261798996834477302">ביטול ההשתקה של האתר התחתון</translation>
 <translation id="3261832505033014216">מפתח הגישה של <ph name="USER_EMAIL"/></translation>
 <translation id="3262261769033093854">אין הרשאה לאתרים לתעד את קלט העכבר ולהשתמש בו</translation>
-<translation id="2255934964289231599">‏החשבון הזה מנוהל על ידי <ph name="DOMAIN"/>, לכן לא תתבצע יציאה מחשבון Brave שלך. לא יתבצע יותר סנכרון של הסימניות, ההיסטוריה, הסיסמאות והגדרות אחרות. עם זאת, הנתונים שסונכרנו בעבר עדיין שמורים בחשבון Brave ואפשר לנהל אותם ב<ph name="BEGIN_LINK"/>מרכז השליטה של Brave<ph name="END_LINK"/>.</translation>
+<translation id="2255934964289231599">‏החשבון הזה מנוהל על ידי <ph name="DOMAIN"/>, לכן לא תתבצע יציאה מחשבון Crux שלך. לא יתבצע יותר סנכרון של הסימניות, ההיסטוריה, הסיסמאות והגדרות אחרות. עם זאת, הנתונים שסונכרנו בעבר עדיין שמורים בחשבון Crux ואפשר לנהל אותם ב<ph name="BEGIN_LINK"/>מרכז השליטה של Crux<ph name="END_LINK"/>.</translation>
 <translation id="3262986719682892278">גדול מדי</translation>
 <translation id="3264544094376351444">‏גופן Sans-Serif</translation>
 <translation id="3264582393905923483">הקשר</translation>
@@ -3076,7 +3076,7 @@
 <translation id="3348973040180736882">חילוץ</translation>
 <translation id="3349933790966648062">הזיכרון שבשימוש</translation>
 <translation id="3351472127384196879">הוספה או זיהוי כפתורים בעט</translation>
-<translation id="2198340416484774609">‏גרסאות ישנות של אפליקציות Brave לא ייפתחו במכשירי Mac אחרי דצמבר 2022. ניתן לבדוק אם יש גרסה חדשה להורדה.</translation>
+<translation id="2198340416484774609">‏גרסאות ישנות של אפליקציות Crux לא ייפתחו במכשירי Mac אחרי דצמבר 2022. ניתן לבדוק אם יש גרסה חדשה להורדה.</translation>
 <translation id="3354972872297836698">לא ניתן היה לבצע התאמה למכשיר <ph name="DEVICE_NAME"/>. יש לבחור מכשיר כדי לנסות שוב</translation>
 <translation id="335581015389089642">דיבור</translation>
 <translation id="3355936511340229503">שגיאת חיבור</translation>
@@ -3179,7 +3179,7 @@
 <translation id="3431715928297727378"><ph name="WINDOW_TITLE"/> – הנפח שהתפנה: <ph name="MEMORY_VALUE"/></translation>
 <translation id="3432762828853624962">Shared Workers</translation>
 <translation id="3433507769937235446">נעילה ביציאה</translation>
-<translation id="3044702330949941099">‏למנהל הסיסמאות של Brave נדרשת עוד גישה</translation>
+<translation id="3044702330949941099">‏למנהל הסיסמאות של Crux נדרשת עוד גישה</translation>
 <translation id="3434107140712555581">‎<ph name="BATTERY_PERCENTAGE"/>%‎</translation>
 <translation id="3434475275396485144">ההגדרה הזו מנוהלת על ידי האדמין של הטלפון</translation>
 <translation id="3434512374684753970">אודיו ווידאו</translation>
@@ -3484,7 +3484,7 @@
 <translation id="3652181838577940678">איתור כפתורים בעט</translation>
 <translation id="3653160965917900914">התקני רשת לשיתוף קבצים</translation>
 <translation id="3653227677390502622">רספונסיבית</translation>
-<translation id="3653887973853407813">‏אי אפשר להשתמש בתוסף הזה. ההגדרה 'הרשאות לאתרים, אפליקציות ותוספים' הושבתה ב-Brave על ידי הורה או אפוטרופוס.</translation>
+<translation id="3653887973853407813">‏אי אפשר להשתמש בתוסף הזה. ההגדרה 'הרשאות לאתרים, אפליקציות ותוספים' הושבתה ב-Crux על ידי הורה או אפוטרופוס.</translation>
 <translation id="3653999333232393305">להמשיך לאפשר ל-<ph name="HOST"/> לגשת למיקרופון</translation>
 <translation id="3654045516529121250">קריאת הגדרות הנגישות שלך</translation>
 <translation id="3654682977761834281">נתונים מאתרים מוטמעים</translation>
@@ -3570,7 +3570,7 @@
 <translation id="3711945201266135623">נמצאו <ph name="NUM_PRINTERS"/> מדפסות המשויכות לשרת ההדפסה</translation>
 <translation id="3712143870407382523">בחירת חלון לצד הזה</translation>
 <translation id="3712897371525859903">שמירת דף &amp;בשם...</translation>
-<translation id="3712966523643024813">‏מה חדש ב-Brave</translation>
+<translation id="3712966523643024813">‏מה חדש ב-Crux</translation>
 <translation id="371300529209814631">הקודם/הבא</translation>
 <translation id="371302509916403935">קו תחתון</translation>
 <translation id="3713047097299026954">אין פרטי כניסה במפתח האבטחה הזה</translation>
@@ -3597,7 +3597,7 @@
 <translation id="3727473233247516571">תת-המסגרת השמורה במטמון לדף הקודם/הבא: <ph name="BACK_FORWARD_CACHE_PAGE_URL"/></translation>
 <translation id="3727558469988088200">למפתחות גישה</translation>
 <translation id="3727843212509629024">קוד האימות שגוי. יש לנסות שוב</translation>
-<translation id="8077319455765501118">‏כדי להשתמש במנהל הסיסמאות של Brave עם מערכת 'צרור מפתחות של macOS', צריך להפעיל מחדש את Brave ולהתיר גישה אל 'צרור מפתחות'. הכרטיסיות ייפתחו מחדש אחרי ההפעלה.</translation>
+<translation id="8077319455765501118">‏כדי להשתמש במנהל הסיסמאות של Crux עם מערכת 'צרור מפתחות של macOS', צריך להפעיל מחדש את Crux ולהתיר גישה אל 'צרור מפתחות'. הכרטיסיות ייפתחו מחדש אחרי ההפעלה.</translation>
 <translation id="3728188878314831180">שיקוף התראות מהטלפון</translation>
 <translation id="3728572446941976198">‏בודקים אנושיים לא ישתמשו בתוכן שלך כדי לשפר את ה-AI. הארגון שלך יכול לשנות את ההגדרות האלה בכל שלב</translation>
 <translation id="3728681439294129328">הגדרת כתובת הרשת</translation>
@@ -3717,7 +3717,7 @@
 <translation id="380329542618494757">שם</translation>
 <translation id="3803345858388753269">איכות הווידאו</translation>
 <translation id="3803367742635802571">יכול להיות שאתרים שביקרת בהם יפסיקו לפעול כמו שצריך</translation>
-<translation id="380408572480438692">‏הפעלת האפשרות לאיסוף נתוני ביצועים תסייע ל-Brave לשפר את המערכת עם הזמן. הנתונים נשלחים רק לאחר שמגישים דוח משוב (Alt-Shift-I) וכוללים את נתוני הביצועים. ניתן לחזור למסך זה כדי להשבית את איסוף הנתונים בכל עת.</translation>
+<translation id="380408572480438692">‏הפעלת האפשרות לאיסוף נתוני ביצועים תסייע ל-Crux לשפר את המערכת עם הזמן. הנתונים נשלחים רק לאחר שמגישים דוח משוב (Alt-Shift-I) וכוללים את נתוני הביצועים. ניתן לחזור למסך זה כדי להשבית את איסוף הנתונים בכל עת.</translation>
 <translation id="3805079316250491151">השם החדש לכפתור</translation>
 <translation id="3807249107536149332">לא ניתן להשתמש ב-<ph name="EXTENSION_NAME"/> (מזהה תוסף "<ph name="EXTENSION_ID"/>") במסך התחברות.</translation>
 <translation id="3807747707162121253">&amp;ביטול</translation>
@@ -3756,7 +3756,7 @@
 <translation id="3825635794653163640">הצגת נקודה בסמל האפליקציה לציון קבלת התראות מהאפליקציות</translation>
 <translation id="3826071569074535339">מורשים להשתמש בחיישני תנועה</translation>
 <translation id="3826086052025847742">‏יומנים של ChromeOS Flex</translation>
-<translation id="3826440694796503677">‏מנהל המערכת השבית את האפשרות להוסיף חשבונות Brave</translation>
+<translation id="3826440694796503677">‏מנהל המערכת השבית את האפשרות להוסיף חשבונות Crux</translation>
 <translation id="3827548509471720579">בהירות התצוגה</translation>
 <translation id="3827774300009121996">&amp;מסך מלא</translation>
 <translation id="3828029223314399057">חיפוש סימניות</translation>
@@ -3830,11 +3830,11 @@
 <translation id="3877209288227498506">אפשר לבחור אם להציג שימוש בזיכרון ותמונות בכרטיס התצוגה המקדימה שמופיע כשמעבירים את העכבר מעל לכרטיסייה</translation>
 <translation id="3879748587602334249">מנהל ההורדות</translation>
 <translation id="3880513902716032002">חלק מהדפים שאליהם עוברים נטענים מראש</translation>
-<translation id="6655425225434903659">‏חיפוש בדף הזה באמצעות Brave</translation>
+<translation id="6655425225434903659">‏חיפוש בדף הזה באמצעות Crux</translation>
 <translation id="3884152383786131369">תוכן אינטרנט שזמין במספר שפות יוצג בשפה הנתמכת הראשונה ברשימה הזו. ההעדפות האלה מסונכרנות עם הגדרות הדפדפן. <ph name="BEGIN_LINK_LEARN_MORE"/>מידע נוסף<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="3885112598747515383">העדכונים מנוהלים על ידי מנהל המערכת</translation>
 <translation id="3888501106166145415">‏רשתות ה-Wi-Fi המשויכות</translation>
-<translation id="3518294595762833244">‏צריך להפעיל סנכרון Brave כדי להשתמש בסנכרון Wi-Fi</translation>
+<translation id="9187973175391273789">‏צריך להפעיל סנכרון Crux כדי להשתמש בסנכרון Wi-Fi</translation>
 <translation id="389313931326656921">הקצאת מתג לפעולה "הבא"</translation>
 <translation id="3893268973182382220">אי אפשר לטעון את החלונית כרגע</translation>
 <translation id="3893536212201235195">קריאה ושינוי של הגדרות הנגישות שלך</translation>
@@ -3869,7 +3869,7 @@
 <translation id="3917644013202553949">אין מספיק נפח אחסון לסנכרון הקבצים. כדאי לפנות מקום.</translation>
 <translation id="3919145445993746351">כדי לקבל גישה אל התוספים שלך בכל המחשבים שברשותך, יש להפעיל את הסנכרון</translation>
 <translation id="3919229493046408863">השבתת ההתראות כשמזוהים מכשירים קרובים</translation>
-<translation id="3937043680469836680">‏גרסאות ישנות של אפליקציות Brave לא ייפתחו במכשירי Mac אחרי דצמבר 2022. עליך לפנות לאדמין כדי לעדכן לגרסה חדשה או להסיר את האפליקציה הזו.</translation>
+<translation id="3937043680469836680">‏גרסאות ישנות של אפליקציות Crux לא ייפתחו במכשירי Mac אחרי דצמבר 2022. עליך לפנות לאדמין כדי לעדכן לגרסה חדשה או להסיר את האפליקציה הזו.</translation>
 <translation id="3919376399641777316">‏נעשה שימוש בנפח האחסון ב-Google Drive</translation>
 <translation id="3919798653937160644">‏הדפים המוצגים בחלון זה לא יופיעו בהיסטוריית הדפדפן, ולאחר סגירת כל חלונות האורח הפתוחים, לא יותירו במחשב עקבות, כמו קובצי Cookie. עם זאת, כל הקבצים שיורדו יישמרו.</translation>
 <translation id="3920909973552939961">‏לא מורשים להתקין רכיבי handler של תשלומים</translation>
@@ -4042,7 +4042,7 @@
 <translation id="4048295959689903187">בחירת פלט אודיו</translation>
 <translation id="4048384495227695211">הצגה של <ph name="FILE_NAME"/> בתיקייה</translation>
 <translation id="404894744863342743">כשמסיימים להשתמש בקובץ שהורד צריך למחוק אותו, כדי שאנשים אחרים שמשתמשים במכשיר לא יוכלו לראות את הסיסמאות שבו.</translation>
-<translation id="6514195189436761077">{COUNT,plural, =1{‏איש קשר אחד לא זמין. כדי להשתמש ב'שיתוף מהיר' עם אנשי הקשר שלך, יש להוסיף להם את כתובת האימייל שמשויכת לחשבון Brave שלהם.}one{‏# אנשי קשר אינם זמינים. כדי להשתמש ב'שיתוף מהיר' עם אנשי הקשר שלך, יש להוסיף להם את כתובות האימייל שמשויכות לחשבונות Brave שלהם.}two{‏# אנשי קשר אינם זמינים. כדי להשתמש ב'שיתוף מהיר' עם אנשי הקשר שלך, יש להוסיף להם את כתובות האימייל שמשויכות לחשבונות Brave שלהם.}other{‏# אנשי קשר אינם זמינים. כדי להשתמש ב'שיתוף מהיר' עם אנשי הקשר שלך, יש להוסיף להם את כתובות האימייל שמשויכות לחשבונות Brave שלהם.}}</translation>
+<translation id="6514195189436761077">{COUNT,plural, =1{‏איש קשר אחד לא זמין. כדי להשתמש ב'שיתוף מהיר' עם אנשי הקשר שלך, יש להוסיף להם את כתובת האימייל שמשויכת לחשבון Crux שלהם.}one{‏# אנשי קשר אינם זמינים. כדי להשתמש ב'שיתוף מהיר' עם אנשי הקשר שלך, יש להוסיף להם את כתובות האימייל שמשויכות לחשבונות Crux שלהם.}two{‏# אנשי קשר אינם זמינים. כדי להשתמש ב'שיתוף מהיר' עם אנשי הקשר שלך, יש להוסיף להם את כתובות האימייל שמשויכות לחשבונות Crux שלהם.}other{‏# אנשי קשר אינם זמינים. כדי להשתמש ב'שיתוף מהיר' עם אנשי הקשר שלך, יש להוסיף להם את כתובות האימייל שמשויכות לחשבונות Crux שלהם.}}</translation>
 <translation id="4050225813016893843">שיטת אימות</translation>
 <translation id="4050379682069019014">יכול להיות שהתנועה '<ph name="MAIN_GESTURE"/>' חופפת לתנועה '<ph name="CONFLICTING_GESTURE"/>'. אם אפשר, כדאי לבחור תנועה אחרת.</translation>
 <translation id="4050534976465737778">‏יש לוודא ששני המכשירים אינם נעולים, שהם קרובים זה לזה ושבשניהם מופעל Bluetooth. אם השיתוף נעשה עם Chromebook שאינו רשום באנשי הקשר שלך, יש לוודא שהופעלו הרשאות הגישה למכשירים בסביבה (יש לפתוח את אזור הסטטוס ואז להפעיל את הרשאות הגישה למכשירים בסביבה). <ph name="LINK_BEGIN"/>מידע נוסף<ph name="LINK_END"/></translation>
@@ -4099,7 +4099,7 @@
 <translation id="4095507791297118304">צג ראשי</translation>
 <translation id="4096421352214844684">‏להתחבר באופן אוטומטי לנקודה לשיתוף אינטרנט (Hotspot) בטלפון.</translation>
 <translation id="4096797685681362305">נצפה בשבוע האחרון</translation>
-<translation id="4888839742663123585">‏חיפוש ב-Brave</translation>
+<translation id="4888839742663123585">‏חיפוש ב-Crux</translation>
 <translation id="4098667039111970300">כלי סטיילוס בסרגל הכלים</translation>
 <translation id="4100020874626534113">‏הפעלת ההקצאה הגמישה של סימנים דיאקריטיים. לדוגמה, אפשר להקליד anhs או asnh כדי לקבל ánh.</translation>
 <translation id="4100733287846229632">נפח האחסון במכשיר כמעט נגמר</translation>
@@ -4340,7 +4340,7 @@
 <translation id="429344752071832554">ביטול ההתמקדות בקבוצה</translation>
 <translation id="4294392694389031609">מחקת את <ph name="FILE_NAME"/> מהיסטוריית ההורדות, אבל הקובץ עדיין שמור במכשיר</translation>
 <translation id="429530814437327574">פתיחת התצוגות זו מעל זו</translation>
-<translation id="4295979599050707005">‏יש להיכנס שוב כדי לאשר את השימוש בחשבון שלך, <ph name="USER_EMAIL"/>, ביחד עם אתרים, אפליקציות ותוספים ב-Brave וב-Google Play. ניתן גם להסיר את החשבון הזה. <ph name="LINK_BEGIN"/>מידע נוסף<ph name="LINK_END"/></translation>
+<translation id="4295979599050707005">‏יש להיכנס שוב כדי לאשר את השימוש בחשבון שלך, <ph name="USER_EMAIL"/>, ביחד עם אתרים, אפליקציות ותוספים ב-Crux וב-Google Play. ניתן גם להסיר את החשבון הזה. <ph name="LINK_BEGIN"/>מידע נוסף<ph name="LINK_END"/></translation>
 <translation id="4296632172536745000">הסיסמה המקורית שלך לאתר הזה נמצאה בפרצה ציבורית באבטחת מידע. בתאריך <ph name="DATE"/> ביקשת מ-<ph name="BRAND"/> לשנות באופן אוטומטי את הסיסמה שלך.</translation>
 <translation id="4297219207642690536">הפעלה מחדש ואתחול</translation>
 <translation id="4297813521149011456">סיבוב מסך</translation>
@@ -4425,7 +4425,7 @@
 <translation id="4363262124589131906">‏הסנכרון האוטומטי של קבצים חדשים ב'אחסון שלי' יופסק ב-Chromebook הזה</translation>
 <translation id="4364129298304269786">אתרים עשויים להשתמש בשירות להגנת תוכן כדי להפעיל תוכן שמוגן בזכויות יוצרים</translation>
 <translation id="4364327530094270451">מלון</translation>
-<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{‏פריט אחד שמור רק במכשיר הזה. כדי להשתמש בו במכשירים אחרים, צריך לשמור אותו בחשבון Brave.}one{‏‫{ITEM_COUNT} פריטים שמורים רק במכשיר הזה. כדי להשתמש בהם במכשירים אחרים, צריך לשמור אותם בחשבון Brave.}two{‏‫{ITEM_COUNT} פריטים שמורים רק במכשיר הזה. כדי להשתמש בהם במכשירים אחרים, צריך לשמור אותם בחשבון Brave.}other{‏‫{ITEM_COUNT} פריטים שמורים רק במכשיר הזה. כדי להשתמש בהם במכשירים אחרים, צריך לשמור אותם בחשבון Brave.}}</translation>
+<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{‏פריט אחד שמור רק במכשיר הזה. כדי להשתמש בו במכשירים אחרים, צריך לשמור אותו בחשבון Crux.}one{‏‫{ITEM_COUNT} פריטים שמורים רק במכשיר הזה. כדי להשתמש בהם במכשירים אחרים, צריך לשמור אותם בחשבון Crux.}two{‏‫{ITEM_COUNT} פריטים שמורים רק במכשיר הזה. כדי להשתמש בהם במכשירים אחרים, צריך לשמור אותם בחשבון Crux.}other{‏‫{ITEM_COUNT} פריטים שמורים רק במכשיר הזה. כדי להשתמש בהם במכשירים אחרים, צריך לשמור אותם בחשבון Crux.}}</translation>
 <translation id="4364567974334641491"><ph name="APP_NAME"/> משתף חלון.</translation>
 <translation id="4364830672918311045">הצגת הודעות</translation>
 <translation id="4367971618859387374">השם המוצג</translation>
@@ -4445,7 +4445,7 @@
 <translation id="4378363201814870400">אפשר לנהל את המידע למילוי אוטומטי כדי לגלוש מהר יותר – מידע כמו סיסמאות, אמצעי תשלום, כתובות ותעודות מזהות</translation>
 <translation id="4378551569595875038">התחברות...</translation>
 <translation id="4378589147979399051">איך לשלוט בסמן העכבר באמצעות המקלדת הראשית</translation>
-<translation id="30088850081141729">‏שאלה ל-Brave לגבי "<ph name="SEARCH_TERMS"/>"</translation>
+<translation id="30088850081141729">‏שאלה ל-Crux לגבי "<ph name="SEARCH_TERMS"/>"</translation>
 <translation id="4379097572583973456">לאתרים יש גם אפשרות להטמיע תוכן מאתרים אחרים, כמו תמונות, מודעות וטקסט. האתרים האלה יכולים גם לשמור נתונים.</translation>
 <translation id="4379281552162875326">להסיר את "<ph name="APP_NAME"/>"?</translation>
 <translation id="4379623957571212011">כדי שהעיצוב החדש יופעל מיידית, צריך לבחור תמונה</translation>
@@ -4506,7 +4506,7 @@
 <translation id="44137799675104237">האזנה לטקסט בקול טבעי</translation>
 <translation id="4414051792721275732">כשמבצעים תנועה כדי ללחוץ, המהירות של העכבר יורדת כדי לאפשר שליטה טובה יותר. צריך לבצע את התנועה שוב כדי להשלים את הלחיצה.</translation>
 <translation id="441418754432585599"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="KEY"/></translation>
-<translation id="5749788945734786627">‏לניהול החשבון שלך ב-Brave</translation>
+<translation id="5749788945734786627">‏לניהול החשבון שלך ב-Crux</translation>
 <translation id="4415815425191869676">האתרים האלה תמיד יישארו פעילים</translation>
 <translation id="4416582610654027550">יש להקליד כתובת אתר חוקית</translation>
 <translation id="4417555042033340400">{NUM_TABS,plural, =1{השהיית הכרטיסייה הזו}one{השהיית הכרטיסיות האלה}two{השהיית הכרטיסיות האלה}other{השהיית הכרטיסיות האלה}}</translation>
@@ -4656,7 +4656,7 @@
 <translation id="4553526521109675518">‏כדי לשנות את שפת המכשיר, עליך להפעיל את Chromebook מחדש. <ph name="BEGIN_LINK_LEARN_MORE"/>מידע נוסף<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="4553807334824079753">צריך להתקין גרסה חדשה של האפליקציה הזו</translation>
 <translation id="4555769855065597957">צל</translation>
-<translation id="4808253054156608144">‏כדי לשמור סיסמאות בחשבון Brave, יש להיכנס ולהפעיל את הסנכרון.</translation>
+<translation id="4808253054156608144">‏כדי לשמור סיסמאות בחשבון Crux, יש להיכנס ולהפעיל את הסנכרון.</translation>
 <translation id="4556072422434361369">שותפה איתך סיסמה עבור <ph name="WEBSITE_NAME"/> על ידי <ph name="SENDER_NAME"/>. אפשר להשתמש בה בטופס הכניסה לחשבון.</translation>
 <translation id="4558542033859106586">מתבצעת פתיחה ב-<ph name="TARGET_APP"/></translation>
 <translation id="4558946868955275132">מוצגות כאן רק אפליקציות שתומכות בבחירת שפה</translation>
@@ -4708,7 +4708,7 @@
 <translation id="4589197033939192905">נראה ש-<ph name="PASSWORD_DOMAIN"/> ו-<ph name="DOMAIN"/> קשורים. חשוב לוודא את המהימנות של <ph name="DOMAIN"/> לפני שמשתמשים בסיסמה.</translation>
 <translation id="4589713469967853491">היומנים נכתבו בהצלחה בספרייה 'הורדות'.</translation>
 <translation id="459204634473266369">לא נשמרו מכשירים לחשבון <ph name="PRIMARY_EMAIL"/></translation>
-<translation id="1653778465074725875">‏אפשר לשאול את Brave על התמונה הזו</translation>
+<translation id="1653778465074725875">‏אפשר לשאול את Crux על התמונה הזו</translation>
 <translation id="4592891116925567110">אפליקציה לציור עם סטיילוס</translation>
 <translation id="4593021220803146968">&amp;מעבר אל <ph name="URL"/></translation>
 <translation id="4593962599442730215">לשינוי ההעדפות</translation>
@@ -4730,7 +4730,7 @@
 <translation id="4608500690299898628">&amp;חיפוש...</translation>
 <translation id="4609164937357979319">בחירת חשבון</translation>
 <translation id="4610022258080608778">עריכת מקש הקיצור לבחירה</translation>
-<translation id="5734301252738777383">‏חיפוש בדף הזה באמצעות Brave</translation>
+<translation id="5734301252738777383">‏חיפוש בדף הזה באמצעות Crux</translation>
 <translation id="4610493438923139095">לא מהימן</translation>
 <translation id="4610637590575890427">האם התכוונת לעבור אל <ph name="SITE"/>?</translation>
 <translation id="4611619000650855880">כשבוחרים בכפתור השמאלי של העכבר, משתמשים במקש ”/” כדי ללחוץ לחיצה כפולה</translation>
@@ -4745,7 +4745,7 @@
 <translation id="4619910360235236556">&amp;הדפסת הטקסט שנבחר…</translation>
 <translation id="4620757807254334872">עכבר</translation>
 <translation id="4620809267248568679">הגדרה זו נאכפת על ידי תוסף.</translation>
-<translation id="6043913159431614914">‏אפשר לחפש את הדף הזה ב-Brave כדי לקבל עוד מידע שימושי</translation>
+<translation id="6043913159431614914">‏אפשר לחפש את הדף הזה ב-Crux כדי לקבל עוד מידע שימושי</translation>
 <translation id="4622051949285931942">להשבית את כל העדכונים האוטומטיים?</translation>
 <translation id="4623167406982293031">יש לאמת את החשבון</translation>
 <translation id="4623894491222334521">תעודות מזהות</translation>
@@ -4815,7 +4815,7 @@
 <translation id="4676595058027112862">‏Phone Hub, מידע נוסף</translation>
 <translation id="4676616966096505747">חלק מהנתונים עדיין לא נשמרו בחשבון שלך</translation>
 <translation id="4677772697204437347">‏זיכרון GPU</translation>
-<translation id="467809019005607715">Brave Slides</translation>
+<translation id="467809019005607715">Crux Slides</translation>
 <translation id="4678848110205818817">כרטיס אשראי או כרטיס חיוב מיידי</translation>
 <translation id="4679018849559620189">הפעולה הזו עוזרת לך לגשת למפתחות הגישה השמורים בכל מכשיר</translation>
 <translation id="467907880657121641">אייפון</translation>
@@ -4996,7 +4996,7 @@
 <translation id="4814114628197290459">‏מחיקת מספר IBAN</translation>
 <translation id="4814378367953456825">יש לתת שם לטביעת האצבע הזו</translation>
 <translation id="4816336393325437908">{COUNT,plural, =1{סימנייה אחת נמחקה}one{סימנייה {COUNT} נמחקה}two{{COUNT} סימניות נמחקו}other{{COUNT} סימניות נמחקו}}</translation>
-<translation id="481689174647911539">‏יכול להיות שהקובץ הזה הוא וירוס או תוכנה זדונית.<ph name="LINE_BREAK"/>אפשר לשלוח אותו לגלישה הבטוחה של Brave כדי לבדוק אם הוא לא בטוח. בדרך כלל סריקות נמשכות כמה שניות.</translation>
+<translation id="481689174647911539">‏יכול להיות שהקובץ הזה הוא וירוס או תוכנה זדונית.<ph name="LINE_BREAK"/>אפשר לשלוח אותו לגלישה הבטוחה של Crux כדי לבדוק אם הוא לא בטוח. בדרך כלל סריקות נמשכות כמה שניות.</translation>
 <translation id="4818449958253566215">הוספת קיצור דרך לתפריט ההתחלה</translation>
 <translation id="481852950686014162">‏יש לך אפשרות להמשיך מהמקום שבו הפסקת ב-Gemini ובמצב AI</translation>
 <translation id="4819323978093861656">{0,plural, =0{כל הדפדפנים ייסגרו עכשיו}=1{כל הדפדפנים ייסגרו בעוד: שנייה אחת}one{כל הדפדפנים ייסגרו בעוד: # שניות}two{כל הדפדפנים ייסגרו בעוד: # שניות}other{כל הדפדפנים ייסגרו בעוד: # שניות}}</translation>
@@ -5016,7 +5016,7 @@
       Chrome Root Program, והיא נבדקת באופן קבוע.</translation>
 <translation id="4827283332383516812">מחיקת הכרטיס</translation>
 <translation id="4827675678516992122">לא ניתן להתחבר</translation>
-<translation id="4536267179863600153">‏בדיקת איות משופרת בדפדפן Brave (הטקסט נשלח ל-Brave לקבלת הצעות איות)</translation>
+<translation id="4536267179863600153">‏בדיקת איות משופרת בדפדפן Crux (הטקסט נשלח ל-Crux לקבלת הצעות איות)</translation>
 <translation id="4827904420700932487">‏יצירת קוד QR לתמונה הזו</translation>
 <translation id="4827970183019354123">‏הכלי לבדיקת כתובות URL</translation>
 <translation id="4828567746430452681">אין יותר תמיכה בערך '<ph name="EXTENSION_NAME"/>'.</translation>
@@ -5027,7 +5027,7 @@
 <translation id="4835598628985424375">מצמידים ומכווצים את השפתיים</translation>
 <translation id="4835677468087803981">הסתרת קוד האימות</translation>
 <translation id="4836504898754963407">ניהול של טביעות אצבעות</translation>
-<translation id="7528143959514158804">‏לשנות חזרה אל Brave Search?</translation>
+<translation id="5874707827918919153">‏לשנות חזרה אל Crux Search?</translation>
 <translation id="4838170306476614339">הצגת התמונות, המדיה וההתראות שבטלפון</translation>
 <translation id="4838327282952368871">חלומי</translation>
 <translation id="4838836835474292213">גישת הקריאה אל הלוח מותרת</translation>
@@ -5063,7 +5063,7 @@
 <translation id="4854603338816296098">הכתובת הוסרה</translation>
 <translation id="485480310608090163">עוד הגדרות והרשאות</translation>
 <translation id="4857304314344645169">אפשר לראות הסבר של כל בעיה, שלב אחר שלב</translation>
-<translation id="1913048435257025864">‏אפשר לשאול את Brave לגבי הדף הקודם: <ph name="PAGE_TITLE"/></translation>
+<translation id="1913048435257025864">‏אפשר לשאול את Crux לגבי הדף הקודם: <ph name="PAGE_TITLE"/></translation>
 <translation id="485806788160414322">הפעלה או השהיה של המדיה</translation>
 <translation id="4858913220355269194">מסי</translation>
 <translation id="4860012864737017059">פעילה לאחרונה</translation>
@@ -5235,7 +5235,7 @@
 <translation id="4980805016576257426">התוסף הזה מכיל תוכנה זדונית.</translation>
 <translation id="1155815349907965796">‏הסיסמה שלך לא שותפה. רצוי לבדוק את החיבור לאינטרנט ולוודא שנכנסת לחשבון ב-Crux. אחר כך אפשר לנסות שוב.</translation>
 <translation id="498624032394115435">כל מי שיש לו את הקישור יכול לערוך את כל הכרטיסיות.</translation>
-<translation id="6814280300414171363">‏אפשר לבחור מה לסנכרן בכל שלב דרך ההגדרות. Brave עשויה להתאים אישית את החיפוש ושירותים נוספים על סמך ההיסטוריה שלך.</translation>
+<translation id="6814280300414171363">‏אפשר לבחור מה לסנכרן בכל שלב דרך ההגדרות. Crux עשויה להתאים אישית את החיפוש ושירותים נוספים על סמך ההיסטוריה שלך.</translation>
 <translation id="4986728572522335985">הפעולה הזו תמחק את כל הנתונים במפתח האבטחה, כולל קוד האימות שלו</translation>
 <translation id="4988526792673242964">דפים</translation>
 <translation id="4989479404508898003">‏אפשר לחפש בהיסטוריית הגלישה על סמך התוכן הכללי של הדף, ולא רק על סמך כותרת הדף וכתובת ה-URL שלו, ולקבל תוצאות משופרות</translation>
@@ -5254,7 +5254,7 @@
 <translation id="4997086284911172121">אין חיבור לאינטרנט.</translation>
 <translation id="4998430619171209993">מופעל</translation>
 <translation id="4999804342505941663">הפעלת המצב 'נא לא להפריע'</translation>
-<translation id="2033688757301422080">‏מצב AI בחיפוש Brave</translation>
+<translation id="2033688757301422080">‏מצב AI בחיפוש Crux</translation>
 <translation id="5001526427543320409">‏קובצי cookie של צד שלישי</translation>
 <translation id="5003070249435823986">משתמשים בתנועה כדי להיכנס למצב גלילה, ואז מזיזים את הראש לכיוון שאליו רוצים לגלול. כדי לצאת ממצב הגלילה, צריך להשתמש בתנועה שוב.</translation>
 <translation id="5003993274120026347">המשפט הבא</translation>
@@ -5285,7 +5285,7 @@
 <translation id="5022206631034207923">נעילת מסך, פקדים</translation>
 <translation id="5024511550058813796">תהיה לך גישה להיסטוריה שלך בכל המכשירים המסונכרנים, כך שתהיה לך אפשרות להמשיך מהמקום שבו הפסקת.</translation>
 <translation id="5024992827689317672">הנתונים נמחקו</translation>
-<translation id="5026492829171796515">‏יש להיכנס לחשבון כדי להוסיף חשבון Brave</translation>
+<translation id="5026492829171796515">‏יש להיכנס לחשבון כדי להוסיף חשבון Crux</translation>
 <translation id="5026806129670917316">‏הפעלת Wi-Fi</translation>
 <translation id="5026874946691314267">אני לא רוצה לראות את ההודעה הזו שוב</translation>
 <translation id="5027550639139316293">אישור אימייל</translation>
@@ -5293,7 +5293,7 @@
 <translation id="5031769842769721381">{SELECTED_ITEMS,plural, =0{כתובות}=1{כתובות ({SELECTED_ITEMS})}one{Addresses ({SELECTED_ITEMS})}two{כתובות ({SELECTED_ITEMS})}other{כתובות ({SELECTED_ITEMS})}}</translation>
 <translation id="5032430150487044192">‏לא ניתן ליצור קוד QR</translation>
 <translation id="5033137252639132982">לא מורשים להשתמש בחיישני תנועה</translation>
-<translation id="4823808348311910890">‏‫<ph name="ACTOR_NAME"/> יכול להשתמש במנהל הסיסמאות של Brave כדי להכניס אותך לחשבון. <ph name="BEGIN_LINK"/>איך <ph name="ACTOR_NAME"/> מטפל בנתונים שלך<ph name="END_LINK"/></translation>
+<translation id="4823808348311910890">‏‫<ph name="ACTOR_NAME"/> יכול להשתמש במנהל הסיסמאות של Crux כדי להכניס אותך לחשבון. <ph name="BEGIN_LINK"/>איך <ph name="ACTOR_NAME"/> מטפל בנתונים שלך<ph name="END_LINK"/></translation>
 <translation id="5035846135112863536">לקבלת מידע נוסף מ-<ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/>, צריך לבחור באפשרות 'פרטים נוספים' למטה.</translation>
 <translation id="5037676449506322593">הכול</translation>
 <translation id="5038621320029329200">אישורים מהימנים</translation>
@@ -5408,7 +5408,7 @@
 <translation id="5119173345047096771">Mozilla Firefox</translation>
 <translation id="5120886753782992638">אפשר ללחוץ כאן כדי לעבור אל <ph name="APPROVED_URL"/></translation>
 <translation id="5121130586824819730">הדיסק הקשיח מלא. יש לשמור במיקום אחר או לפנות מקום בדיסק הקשיח.</translation>
-<translation id="2995025030822668865">‏חיפוש Brave בחלונית הצדדית</translation>
+<translation id="2995025030822668865">‏חיפוש Crux בחלונית הצדדית</translation>
 <translation id="5123433949759960244">כדורסל</translation>
 <translation id="5125714798187802869">הפעלה</translation>
 <translation id="5125751979347152379">כתובת אתר לא חוקית.</translation>
@@ -5423,11 +5423,11 @@
 <translation id="5130080518784460891">Eten</translation>
 <translation id="5130675701626084557">לא ניתן היה להוריד את הפרופיל. יש לנסות שוב מאוחר יותר או לפנות לספק לקבלת עזרה.</translation>
 <translation id="5131591206283983824">לחיצה וגרירה בלוח מגע</translation>
-<translation id="112893101983775894">‏הגישה לתוכן שלך ב-Google Drive מתבצעת רק כדי לספק את תכונת החיפוש הזו של קבצים. היא לא משמשת לשיפור חיפוש Brave. ‫Brave לא תיגש לתוכן שלך ב-Google Drive אלא אם העלית קובץ באופן מפורש.</translation>
+<translation id="112893101983775894">‏הגישה לתוכן שלך ב-Google Drive מתבצעת רק כדי לספק את תכונת החיפוש הזו של קבצים. היא לא משמשת לשיפור חיפוש Crux. ‫Crux לא תיגש לתוכן שלך ב-Google Drive אלא אם העלית קובץ באופן מפורש.</translation>
 <translation id="5133035646508467110">אם המכשיר הזה משותף עם אחרים, יש לך אפשרות להשתמש בטביעת האצבע כדי לאמת את זהותך בכל שימוש בסיסמה שמורה</translation>
 <translation id="5135533361271311778">לא ניתן ליצור פריט סימנייה.</translation>
 <translation id="513555878193063507">‏הוספה של APN חדש</translation>
-<translation id="3013375958255760305">‏חיפוש התמונה הזו באמצעות Brave</translation>
+<translation id="3013375958255760305">‏חיפוש התמונה הזו באמצעות Crux</translation>
 <translation id="5136343472380336530">‏יש לוודא ששני המכשירים אינם נעולים, שהם קרובים זה לזה ושבשניהם מופעל Bluetooth. <ph name="LINK_BEGIN"/>מידע נוסף<ph name="LINK_END"/></translation>
 <translation id="5136529877787728692">F7</translation>
 <translation id="5138227688689900538">פחות</translation>
@@ -5524,7 +5524,7 @@
 <translation id="5205484256512407285">אף פעם אין להשתמש בנתונים סלולריים להעברה</translation>
 <translation id="520568280985468584">הרשת נוספה בהצלחה. ייתכן שיחלפו מספר דקות עד שהרשת הסלולרית תהיה פעילה.</translation>
 <translation id="5206980963892466043">השימוש כפוף <ph name="BEGIN_LINK_TERMS"/>לתנאים<ph name="END_LINK_TERMS"/>, <ph name="BEGIN_LINK_LOCATION_TERMS"/>לתנאים לגבי מיקום למשתמשים מקוריאה<ph name="END_LINK_LOCATION_TERMS"/> ו<ph name="BEGIN_LINK_PRIVACY"/>להודעת הפרטיות<ph name="END_LINK_PRIVACY"/> שלנו.</translation>
-<translation id="5207395053540207113">‏רוצה לתת לחיפוש Brave גישה לתוכן ב-Drive?</translation>
+<translation id="5207395053540207113">‏רוצה לתת לחיפוש Crux גישה לתוכן ב-Drive?</translation>
 <translation id="5207949376430453814">הדגשה של סמן הטקסט</translation>
 <translation id="520840839826327499">‏<ph name="SERVICE_NAME"/> רוצה לוודא שמכשיר ה-ChromeOS שלך כשיר.</translation>
 <translation id="5208926629108082192">פרטי הרשת הסלולרית של המכשיר</translation>
@@ -5642,7 +5642,7 @@
 <translation id="5298315677001348398">רוצה להמשיך ולאפשר לתוכנה הזו לבצע שינויים במכשיר שלך?</translation>
 <translation id="5299109548848736476">‏לא לעקוב (DNT)</translation>
 <translation id="5299558715747014286">הצגה וניהול של קבוצות הכרטיסיות</translation>
-<translation id="5300667117276823109">‏השיחות שלך עם Gemini <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>והנתונים שלך ב-Brave Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> לא ייבדקו, ולא נשתמש בהם כדי לשפר מודלים של AI גנרטיבי. ‫Gemini מבוסס על AI ועלול לטעות.</translation>
+<translation id="5300667117276823109">‏השיחות שלך עם Gemini <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>והנתונים שלך ב-Crux Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> לא ייבדקו, ולא נשתמש בהם כדי לשפר מודלים של AI גנרטיבי. ‫Gemini מבוסס על AI ועלול לטעות.</translation>
 <translation id="5301398529256275325">אפשר לנסות לבקש דברים כמו "אני רוצה סיכום של הדף הזה" או לשאול שאלה כלשהי.</translation>
 <translation id="5301954838959518834">בסדר, הבנתי</translation>
 <translation id="5302032366299160685">צריך להמתין לפתיחה של הקובץ לפני שמנסים שוב</translation>
@@ -5899,7 +5899,7 @@
 <translation id="5501809658163361512">{COUNT,plural, =1{לא ניתן היה לקבל <ph name="ATTACHMENTS"/> מהמכשיר <ph name="DEVICE_NAME"/>}one{לא ניתן היה לקבל <ph name="ATTACHMENTS"/> מהמכשיר <ph name="DEVICE_NAME"/>}two{לא ניתן היה לקבל <ph name="ATTACHMENTS"/> מהמכשיר <ph name="DEVICE_NAME"/>}other{לא ניתן היה לקבל <ph name="ATTACHMENTS"/> מהמכשיר <ph name="DEVICE_NAME"/>}}</translation>
 <translation id="5501979953419946416">אני רוצה לכתוב משהו חדש</translation>
 <translation id="5502500733115278303">‏ייבוא מ-Firefox</translation>
-<translation id="8276179085852351028">‏חיפוש התמונה הזו באמצעות Brave</translation>
+<translation id="8276179085852351028">‏חיפוש התמונה הזו באמצעות Crux</translation>
 <translation id="5503910407200952415">{NUM_PROFILES,plural, =1{&amp;סגירת הפרופיל הזה}one{&amp;סגירת הפרופיל הזה (# חלונות)}two{&amp;סגירת הפרופיל הזה (# חלונות)}other{&amp;סגירת הפרופיל הזה (# חלונות)}}</translation>
 <translation id="5503982651688210506">זה בסדר, אפשר להמשיך להרשות לאתר <ph name="HOST"/> להשתמש במצלמה ולהזיז אותה, ולהשתמש במיקרופון</translation>
 <translation id="5505307013568720083">הדיו נגמר</translation>
@@ -6072,7 +6072,7 @@
 <translation id="5645369002069651355">כתובת האימייל בתהליך אימות</translation>
 <translation id="5646376287012673985">מיקום</translation>
 <translation id="5646558797914161501">איש עסקים</translation>
-<translation id="3783963471691739258">‏חיפוש של "<ph name="SEARCH_TERMS"/>" ב-Brave</translation>
+<translation id="3783963471691739258">‏חיפוש של "<ph name="SEARCH_TERMS"/>" ב-Crux</translation>
 <translation id="5647989922796038257">שיתוף גם של כל פלטי האודיו</translation>
 <translation id="5648021990716966815">שקע מיקרופון</translation>
 <translation id="5648166631817621825">מהשבוע האחרון</translation>
@@ -6082,7 +6082,7 @@
 <translation id="565461030474814383">לשמור בחשבון?</translation>
 <translation id="5654751240928365405">התוסף הזה הושבת כי הוא כבר לא נתמך</translation>
 <translation id="5655823808357523308">שינוי של תצוגת הצבעים במסך</translation>
-<translation id="4196805003686694274">‏שליחת משוב ל-Brave</translation>
+<translation id="4196805003686694274">‏שליחת משוב ל-Crux</translation>
 <translation id="5656944594833183876">קבלת עזרה במשימות</translation>
 <translation id="5659593005791499971">אימייל</translation>
 <translation id="5663459693447872156">עבור באופן אוטומטי לחצי רוחב</translation>
@@ -6150,8 +6150,8 @@
 <translation id="5723508132121499792">אין יישומים פועלים ברקע</translation>
 <translation id="5724723163580775373">מיקוד גדול</translation>
 <translation id="5725112283692663422">‏שליחת משוב בנושא יצירת עיצוב באמצעות AI</translation>
-<translation id="5727728807527375859">‏תוספים, Brave Apps ועיצובים עלולים לפגוע במחשב שלך. להמשיך?</translation>
-<translation id="5538728979139612034">‏כרטיסיות ישותפו כדי לתת תשובות רלוונטיות יותר. כשמתחילים שיחה חדשה, Brave משתמשת בתוכן ובכתובת ה-URL של הכרטיסייה הפתוחה. אפשר לשנות את ההגדרה הזו בכל שלב.</translation>
+<translation id="5727728807527375859">‏תוספים, Crux Apps ועיצובים עלולים לפגוע במחשב שלך. להמשיך?</translation>
+<translation id="5538728979139612034">‏כרטיסיות ישותפו כדי לתת תשובות רלוונטיות יותר. כשמתחילים שיחה חדשה, Crux משתמשת בתוכן ובכתובת ה-URL של הכרטיסייה הפתוחה. אפשר לשנות את ההגדרה הזו בכל שלב.</translation>
 <translation id="2107224060567800228">‏שירותי Crux מקושרים</translation>
 <translation id="5729712731028706266">&amp;הצגה</translation>
 <translation id="5731247495086897348">הד&amp;בקה ומעבר אל</translation>
@@ -6187,7 +6187,7 @@
 <translation id="5758631781033351321">רשימת הקריאה זמינה כאן</translation>
 <translation id="5759397201362801675">בחירת מצב רוח</translation>
 <translation id="5759728514498647443">ניתן להשתמש ב-<ph name="APP_NAME"/> כדי לקרוא מסמכים ששולחים להדפסה באמצעות <ph name="APP_NAME"/>.</translation>
-<translation id="479627652412010603">‏גם נתוני הגלישה (<ph name="URL"/>) יימחקו. הפעולה הזו עשויה לנתק אותך מ-Brave.com. <ph name="LEARN_MORE"/></translation>
+<translation id="1078284875970359597">‏גם נתוני הגלישה (<ph name="URL"/>) יימחקו. הפעולה הזו עשויה לנתק אותך מ-Crux.com. <ph name="LEARN_MORE"/></translation>
 <translation id="576283132499202180">כדי לשמור על הבטיחות אונליין בהתאם לאפשרויות שנבחרו על ידי ההורה שלך, עליך להיכנס לפרופיל שלך עם האימייל <ph name="USER_EMAIL"/></translation>
 <translation id="5763175484528521679">שגיאת עדכון</translation>
 <translation id="5763751966069581670">‏לא נמצאו התקני USB</translation>
@@ -6207,7 +6207,7 @@
 <translation id="5776450228446082914">רשימת האתרים שניתן לפתוח בכל דפדפן.</translation>
 <translation id="5776571780337000608">יש לך אפשרות לפתוח ולערוך קבצים נתמכים באמצעות האפליקציה הזו מתוך מנהל הקבצים והתיקיות או באמצעות אפליקציות אחרות. כדי לקבוע אילו קבצים יפתחו את האפליקציה הזו כברירת מחדל, <ph name="BEGIN_LINK"/>כאן אפשר לקרוא איך להגדיר אפליקציות כברירת מחדל במכשיר שלך<ph name="END_LINK"/>.</translation>
 <translation id="4846204067081059585">‏פתיחת Crux</translation>
-<translation id="5778491106820461378">‏ב<ph name="LINK_BEGIN"/>הגדרות<ph name="LINK_END"/> אפשר לנהל את חשבונות Brave המחוברים. ייתכן שהרשאות שנתת לאתרים ולאפליקציות יחולו על כל החשבונות. אם אינך רוצה שלאתרים או לאפליקציות תהיה גישה לפרטי החשבון שלך, ניתן להיכנס אל <ph name="DEVICE_TYPE"/> כאורח/ת.</translation>
+<translation id="5778491106820461378">‏ב<ph name="LINK_BEGIN"/>הגדרות<ph name="LINK_END"/> אפשר לנהל את חשבונות Crux המחוברים. ייתכן שהרשאות שנתת לאתרים ולאפליקציות יחולו על כל החשבונות. אם אינך רוצה שלאתרים או לאפליקציות תהיה גישה לפרטי החשבון שלך, ניתן להיכנס אל <ph name="DEVICE_TYPE"/> כאורח/ת.</translation>
 <translation id="5780011244986845107">התיקייה שבחרת מכילה קבצים רגישים. האפליקציה <ph name="APP_NAME"/> תקבל הרשאת קריאה קבועה לתיקייה הזו. להמשיך?</translation>
 <translation id="5780973441651030252">עדיפות תהליך</translation>
 <translation id="5781120434102258025">העברת הנתונים מהחשבון הבית ספרי שלך לחשבון האישי שלך</translation>
@@ -6384,7 +6384,7 @@
 <translation id="5906974869830879618">יש להזין קוד אימות</translation>
 <translation id="5908474332780919512">הפעלת האפליקציה בזמן הכניסה</translation>
 <translation id="5910363049092958439">שמ&amp;ירת תמונה בשם...</translation>
-<translation id="2862917592194634846">Brave Translate</translation>
+<translation id="3401744624913381325">Crux Translate</translation>
 <translation id="5911497236110691522">כדי לעבור לשיטת הקלט הבאה, לוחצים על <ph name="KEY_CODES"/></translation>
 <translation id="5911545422157959623">הסימניות לא זמינות במצב אורח</translation>
 <translation id="5914016309240354769">טבע</translation>
@@ -6422,7 +6422,7 @@
 <translation id="594048410531370124">מתג לא מזוהה. יש להקיש על מקש כלשהו כדי <ph name="RESPONSE"/>.</translation>
 <translation id="5940614040566393493">אני רוצה להתייעץ</translation>
 <translation id="5941711191222866238">מזעור</translation>
-<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{‏סיסמה אחת שמורה רק במכשיר הזה. כדי להשתמש בה במכשירים אחרים, צריך לשמור אותה בחשבון Brave.}one{‏‫{PASSWORD_COUNT} סיסמאות שמורות רק במכשיר הזה. כדי להשתמש בהן במכשירים אחרים, צריך לשמור אותן בחשבון Brave.}two{‏‫{PASSWORD_COUNT} סיסמאות שמורות רק במכשיר הזה. כדי להשתמש בהן במכשירים אחרים, צריך לשמור אותן בחשבון Brave.}other{‏‫{PASSWORD_COUNT} סיסמאות שמורות רק במכשיר הזה. כדי להשתמש בהן במכשירים אחרים, צריך לשמור אותן בחשבון Brave.}}</translation>
+<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{‏סיסמה אחת שמורה רק במכשיר הזה. כדי להשתמש בה במכשירים אחרים, צריך לשמור אותה בחשבון Crux.}one{‏‫{PASSWORD_COUNT} סיסמאות שמורות רק במכשיר הזה. כדי להשתמש בהן במכשירים אחרים, צריך לשמור אותן בחשבון Crux.}two{‏‫{PASSWORD_COUNT} סיסמאות שמורות רק במכשיר הזה. כדי להשתמש בהן במכשירים אחרים, צריך לשמור אותן בחשבון Crux.}other{‏‫{PASSWORD_COUNT} סיסמאות שמורות רק במכשיר הזה. כדי להשתמש בהן במכשירים אחרים, צריך לשמור אותן בחשבון Crux.}}</translation>
 <translation id="594221546068848596">חיפוש בדף באמצעות <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
 <translation id="5942779427914696408">הרשאות גישה למכשיר</translation>
 <translation id="5943127421590245687">האימות הסתיים בהצלחה. כדי לבטל את הנעילה של הנתונים המקומיים ולשחזר אותם, יש להזין את הסיסמה הקודמת שלך עבור <ph name="DEVICE_TYPE"/>.</translation>
@@ -6492,7 +6492,7 @@
 <translation id="5987624353990540124">{COUNT,plural, =1{החלון המבודד לא ייפתח שוב אחרי ההפעלה מחדש}one{‫{COUNT} החלונות המבודדים לא ייפתחו שוב אחרי ההפעלה מחדש}two{‫{COUNT} החלונות המבודדים לא ייפתחו שוב אחרי ההפעלה מחדש}other{‫{COUNT} החלונות המבודדים לא ייפתחו שוב אחרי ההפעלה מחדש}}</translation>
 <translation id="598810097218913399">הסרת ההקצאה</translation>
 <translation id="5988563937187882754">מביטים ימינה</translation>
-<translation id="1269111638239876694">‏כשגולשים באתרים, תוכן הדפים שלהם מוצפן ונשמר במכשיר. יכול להיות שהביצועים של Brave יושפעו מכך</translation>
+<translation id="1269111638239876694">‏כשגולשים באתרים, תוכן הדפים שלהם מוצפן ונשמר במכשיר. יכול להיות שהביצועים של Crux יושפעו מכך</translation>
 <translation id="5990266201903445068">‏Wi-Fi בלבד</translation>
 <translation id="5990386583461751448">מתורגם</translation>
 <translation id="5991039386730545918">ערכת הצבעים שנבחרה לדף משמשת רק כשהניגודיות הגבוהה של המערכת מופעלת</translation>
@@ -6517,7 +6517,7 @@
 <translation id="6007053304250788613">ניתן לא לכלול רק מסך אחד במצב השתקפות במראה</translation>
 <translation id="6007240208646052708">לא ניתן לבצע חיפוש קולי בשפה שלך.</translation>
 <translation id="6007858579659393165">לכרטיסיות יש עיצוב שקוף חדש</translation>
-<translation id="2626511583221319874">‏כשההגדרה מופעלת, Brave Translate יציע לתרגם אתרים לשפה המועדפת עליכם. אפשר גם לתרגם אתרים באופן אוטומטי באמצעות השירות.</translation>
+<translation id="228427071357084599">‏כשההגדרה מופעלת, Crux Translate יציע לתרגם אתרים לשפה המועדפת עליכם. אפשר גם לתרגם אתרים באופן אוטומטי באמצעות השירות.</translation>
 <translation id="6011193465932186973">טביעת אצבע</translation>
 <translation id="6011308810877101166">שיפור של ההצעות לחיפוש</translation>
 <translation id="6011908034087870826">שליחת הקישור אל <ph name="DEVICE_NAME"/> מתבצעת</translation>
@@ -6559,7 +6559,7 @@
 <translation id="6052488962264772833">‏צריך להזין את קוד הגישה כדי להתחיל הפעלת Cast</translation>
 <translation id="6052557981901634648">רוצה להכין תוכנית?</translation>
 <translation id="6052976518993719690">‏רשות אישורי SSL </translation>
-<translation id="5270972322901415631">‏חיפוש בדף הזה באמצעות Brave…</translation>
+<translation id="5270972322901415631">‏חיפוש בדף הזה באמצעות Crux…</translation>
 <translation id="6054284857788651331">קבוצת כרטיסיות שנסגרה לאחרונה</translation>
 <translation id="6054819000749443354">להגדרות המערכת</translation>
 <translation id="6054961935262556546">שינוי הרשאות הגישה</translation>
@@ -6636,7 +6636,7 @@
 <translation id="6108952804512516814">‏יצירה בעזרת AI</translation>
 <translation id="6110794992500777605">קיצורי הדרך והאתרים שלי</translation>
 <translation id="6111718295497931251">‏הסרת הגישה ל-Google Drive</translation>
-<translation id="934027498329250030">‏שאלה ל-Brave לגבי "<ph name="SEARCH_TERMS"/>"</translation>
+<translation id="934027498329250030">‏שאלה ל-Crux לגבי "<ph name="SEARCH_TERMS"/>"</translation>
 <translation id="6112727384379533756">הוספת כרטיס</translation>
 <translation id="7676995779436500297">‏עליך להגדיר את מנוע החיפוש שיוגדר כברירת המחדל לדפדפן Crux ולמרכז האפליקציות של <ph name="DEVICE_TYPE"/></translation>
 <translation id="6113832060210023016">מרכז האפליקציות + לחיצה</translation>
@@ -6804,7 +6804,7 @@
 <translation id="6239558157302047471">טעינת ה&amp;מסגרת מחדש</translation>
 <translation id="6240637845286751292">יש הרשאה. צריך להפעיל את ה<ph name="LINK_BEGIN"/>גישה למיקום המערכת<ph name="LINK_END"/>.</translation>
 <translation id="6240821072888636753">לשאול בכל פעם</translation>
-<translation id="4174528239215311406">‏כדי להשתמש במנהל הסיסמאות של Brave עם מערכת ההפעלה, צריך להפעיל מחדש את Brave ולאפשר גישה למנהל הסיסמאות במחשב. הכרטיסיות ייפתחו מחדש אחרי ההפעלה.</translation>
+<translation id="4174528239215311406">‏כדי להשתמש במנהל הסיסמאות של Crux עם מערכת ההפעלה, צריך להפעיל מחדש את Crux ולאפשר גישה למנהל הסיסמאות במחשב. הכרטיסיות ייפתחו מחדש אחרי ההפעלה.</translation>
 <translation id="6241530762627360640">‏פרטי גישה של מכשירי Bluetooth המותאמים למערכת שלך ומגלים מכשירי Bluetooth קרובים.</translation>
 <translation id="6241844896329831164">אין צורך בגישה</translation>
 <translation id="6242589501614145408">איפוס מפתח האבטחה</translation>
@@ -6813,7 +6813,7 @@
 <translation id="6243774244933267674">השרת אינו זמין</translation>
 <translation id="6244245036423700521">‏ייבוא קובץ ONC</translation>
 <translation id="6244558433635108262">{COUNT,plural, =1{החלון המבודד לא ייפתח מחדש.}one{‫# החלונות המבודדים לא ייפתחו מחדש.}two{‫# החלונות המבודדים לא ייפתחו מחדש.}other{‫# החלונות המבודדים לא ייפתחו מחדש.}}</translation>
-<translation id="5455369595872837596">‏אפשר לגשת לסיסמה במנהל הסיסמאות של Brave.</translation>
+<translation id="5455369595872837596">‏אפשר לגשת לסיסמה במנהל הסיסמאות של Crux.</translation>
 <translation id="2608597470221789302">‏מנהל הסיסמאות של Crux</translation>
 <translation id="6247620186971210352">לא נמצאו אפליקציות</translation>
 <translation id="6247708409970142803">%<ph name="PERCENTAGE"/></translation>
@@ -6840,7 +6840,7 @@
 <translation id="6264485186158353794">חזרה לחוף מבטחים</translation>
 <translation id="6264636978858465832">למנהל הסיסמאות נדרשת עוד גישה</translation>
 <translation id="626495329434552273">יש הרשאה לשנות את ברירת המחדל של קלט המקלדת</translation>
-<translation id="4597203564165191879">‏אם התחברת לחשבון, יש לך אפשרות להשתמש בסימניות, בתוספים ובנתונים נוספים ששמורים בחשבון Brave בכל המכשירים</translation>
+<translation id="4597203564165191879">‏אם התחברת לחשבון, יש לך אפשרות להשתמש בסימניות, בתוספים ובנתונים נוספים ששמורים בחשבון Crux בכל המכשירים</translation>
 <translation id="6265159465845424232">‏צריך לשאול לפני שמעתיקים או מעבירים קובצי Microsoft ל-Microsoft OneDrive</translation>
 <translation id="6265687851677020761">הסרת היציאה</translation>
 <translation id="6266532094411434237">מתבצעת התחברות אל <ph name="DEVICE"/></translation>
@@ -6973,7 +6973,7 @@
 <translation id="6372413553057593904">כרטיסייה לא פעילה בחלון "<ph name="WINDOW_TITLE"/>"</translation>
 <translation id="6374077068638737855">Iceweasel</translation>
 <translation id="6374469231428023295">ניסיון נוסף</translation>
-<translation id="3816315808514424202">‏גרסאות ישנות של אפליקציות Brave לא ייפתחו במכשירי Linux אחרי דצמבר 2022. עליך לפנות לאדמין כדי לעדכן לגרסה חדשה או להסיר את האפליקציה הזו.</translation>
+<translation id="3816315808514424202">‏גרסאות ישנות של אפליקציות Crux לא ייפתחו במכשירי Linux אחרי דצמבר 2022. עליך לפנות לאדמין כדי לעדכן לגרסה חדשה או להסיר את האפליקציה הזו.</translation>
 <translation id="6377268785556383139">תוצאה אחת בשביל '<ph name="SEARCH_TEXT"/>'</translation>
 <translation id="6378392501584240055">‏פתיחה ברשתות ה-Wi-Fi</translation>
 <translation id="6379228010899751161">כדי לוודא שתמיד תהיה לך אפשרות להשתמש בסיסמאות בחשבון <ph name="ACCOUNT_EMAIL"/>, עליך לאמת את הזהות שלך</translation>
@@ -7016,7 +7016,7 @@
 <translation id="6410257289063177456">קובצי תמונה</translation>
 <translation id="6410328738210026208">‏מעבר לערוץ אחר וביצוע Powerwash</translation>
 <translation id="6410390304316730527">גלישה בטוחה מגינה עליך מפני תוקפים שעשויים להטעות אותך כדי לגרום לך לבצע פעולה מסוכנת. למשל, התקנה של תוכנה זדונית או חשיפת מידע אישי, כמו סיסמאות, מספרי טלפון או כרטיסי אשראי. אם תשביתו את הגלישה הבטוחה, יש לנקוט זהירות בעת הגלישה באתרים לא מוכרים או בעלי מוניטין בעייתי.</translation>
-<translation id="6953547846348320454">‏אחרי הכניסה לחשבון, אפשר להשתמש בעיצובים, בהגדרות ובנתונים נוספים ששמורים בחשבון Brave בכל המכשירים</translation>
+<translation id="6953547846348320454">‏אחרי הכניסה לחשבון, אפשר להשתמש בעיצובים, בהגדרות ובנתונים נוספים ששמורים בחשבון Crux בכל המכשירים</translation>
 <translation id="6411135999030237579">צריך ללחוץ לחיצה ארוכה כדי לחזור על המקש באופן אוטומטי</translation>
 <translation id="6415757856498750027">‏אפשר להקליד w כדי לקבל ư</translation>
 <translation id="6415900369006735853">חיבור לאינטרנט דרך הטלפון</translation>
@@ -7135,7 +7135,7 @@
 <translation id="6508261954199872201">יישום: <ph name="APP_NAME"/></translation>
 <translation id="6511827214781912955">כדאי למחוק את <ph name="FILENAME"/> כדי שמשתמשים אחרים במכשיר לא יוכלו לראות את הסיסמאות שלך</translation>
 <translation id="6512759338201777379">תמונה <ph name="INDEX"/> של <ph name="SUBJECT"/> שנוצרה, באווירה <ph name="MOOD"/>.</translation>
-<translation id="6513247462497316522">‏Brave ישתמש בחבילת הגלישה אם אין לך חיבור לרשת אחרת.</translation>
+<translation id="6513247462497316522">‏Crux ישתמש בחבילת הגלישה אם אין לך חיבור לרשת אחרת.</translation>
 <translation id="6514010653036109809">מכשיר זמין:</translation>
 <translation id="6516990372629061585">‏הצגת אישורים שיובאו מ-Linux</translation>
 <translation id="6517382055541687102">המכשיר שנבחר הוחלף במכשיר <ph name="DEVICE_NAME"/></translation>
@@ -7163,7 +7163,7 @@
 <translation id="6532101170117367231">‏שמירה ב-Google Drive</translation>
 <translation id="6532106788206463496">שמירת השינויים</translation>
 <translation id="6532663472409656417">רשום בארגון</translation>
-<translation id="2326703104633309781">‏שימוש ב-Brave Translate</translation>
+<translation id="8098455589568010142">‏שימוש ב-Crux Translate</translation>
 <translation id="65334502113648172">‏כדי לכווץ או להרחיב את אזור התצוגה, מקישים על מקשי החיצים. כדי להזיז את אזור התצוגה, מקישים על Shift ו-+ ואז משתמשים במקשי החיצים.</translation>
 <translation id="6534018044332449019">לא הותקנו אפליקציות.</translation>
 <translation id="6535331821390304775">תמיד יש לאפשר ל-<ph name="ORIGIN"/> לפתוח קישורים מהסוג הזה באפליקציה המשויכת להם</translation>
@@ -7182,7 +7182,7 @@
 <translation id="6547354035488017500">‏עליך לפנות ‎512MB לפחות מנפח האחסון במכשיר, אחרת הוא יפסיק להגיב. כדי לפנות נפח אחסון, יש למחוק קבצים מאחסון המכשיר.</translation>
 <translation id="6548240707386871455">מקשי הקיצור למילוי אוטומטי משופר</translation>
 <translation id="654871471440386944">להפעיל את הגלישה באמצעות סמן הטקסט?</translation>
-<translation id="2892841437207418944">‏פתיחת החלונית הצדדית של חיפוש Brave</translation>
+<translation id="2892841437207418944">‏פתיחת החלונית הצדדית של חיפוש Crux</translation>
 <translation id="6549038875972762904">ביצוע ההגדרה מחדש</translation>
 <translation id="6550675742724504774">אפשרויות</translation>
 <translation id="6550790536557204077"><ph name="BEGIN_LINK"/>הפרופיל שלך מנוהל<ph name="END_LINK"/> על ידי <ph name="MANAGER"/></translation>
@@ -7284,7 +7284,7 @@
 <translation id="6613267708691765962">מתבצעת סריקה לאיתור תוכנה זדונית…</translation>
 <translation id="6614219106064338118">שיחה חדשה</translation>
 <translation id="6615455863669487791">איך עושים את זה?</translation>
-<translation id="5146630705831894319">‏הצעה לתרגם אתרים וקובצי PDF בעזרת Brave Translate</translation>
+<translation id="3900309297645615926">‏הצעה לתרגם אתרים וקובצי PDF בעזרת Crux Translate</translation>
 <translation id="6618013221808317456">‏אין הרשאה לאתרים להשתמש באופטימיזציה של JavaScript</translation>
 <translation id="6618154741503063152">אין אפשרות העלאה. אסור לצרף קבצים.</translation>
 <translation id="6619058681307408113">‎Line Printer Daemon (LPD)‎</translation>
@@ -7378,7 +7378,7 @@
 <translation id="6686665106869989887">הכרטיסייה הועברה שמאלה</translation>
 <translation id="6686676261102452995">פתחת את המסמך היום</translation>
 <translation id="6686817083349815241">שמירת הסיסמה שלך</translation>
-<translation id="8244419959467378067">‏שינוי קוד האימות של מנהל הסיסמאות של Brave</translation>
+<translation id="8244419959467378067">‏שינוי קוד האימות של מנהל הסיסמאות של Crux</translation>
 <translation id="6687079240787935001">הסתרה של <ph name="MODULE_TITLE"/></translation>
 <translation id="6689092196793298127">מארגן</translation>
 <translation id="6689948774466767379">שליטה בעכבר מהמקלדת</translation>
@@ -7404,7 +7404,7 @@
 <translation id="6707389671160270963">‏אישור לקוח SSL</translation>
 <translation id="6707671917294473995">לאתרים אין הרשאה להשתמש במצלמה</translation>
 <translation id="6709002550153567782">{NUM_PAGES,plural, =0{<ph name="PAGE_TITLE"/>}=1{<ph name="PAGE_TITLE"/> וכרטיסייה נוספת אחת}one{<ph name="PAGE_TITLE"/> ו-# כרטיסיות נוספות}two{<ph name="PAGE_TITLE"/> ו-# כרטיסיות נוספות}other{<ph name="PAGE_TITLE"/> ו-# כרטיסיות נוספות}}</translation>
-<translation id="8994139474789535427">‏ההגדרות של שירותי Brave</translation>
+<translation id="8994139474789535427">‏ההגדרות של שירותי Crux</translation>
 <translation id="6710213216561001401">הקודם</translation>
 <translation id="6710394144992407503">בדיקה של שגיאות איות תוך כדי הקלדה של טקסט בדפי אינטרנט</translation>
 <translation id="6711236403841768371">לפני <ph name="END_DATE"/></translation>
@@ -7491,7 +7491,7 @@
 <translation id="6777817260680419853">הפניה לכתובת אתר אחרת נחסמה</translation>
 <translation id="6777845730143344223">‏מידע נוסף על מינויים ל-Passpoint</translation>
 <translation id="6779092717724412415">כדי ליצור הדגשה דומה, בוחרים טקסט כלשהו ולוחצים לחיצה ימנית.</translation>
-<translation id="4302311572898487420">‏למנהל הסיסמאות של Brave נדרשת גישה אל 'צרור מפתחות של macOS'</translation>
+<translation id="4302311572898487420">‏למנהל הסיסמאות של Crux נדרשת גישה אל 'צרור מפתחות של macOS'</translation>
 <translation id="677965093459947883">קטן מאוד</translation>
 <translation id="6781005693196527806">&amp;ניהול מנועי החיפוש…</translation>
 <translation id="6781284683813954823">‏קישור אל ה-Doodle</translation>
@@ -7568,7 +7568,7 @@
 <translation id="6825184156888454064">מיון לפי שם</translation>
 <translation id="6827121912381363404">מתן הרשאה לכל התוספים לקרוא את האתר <ph name="PERMITTED_SITE"/> ולשנות אותו</translation>
 <translation id="1553548525520681305">‏האפליקציות וההגדרות שלך יסתנכרנו בין כל מכשירי ChromeOS שאליהם נכנסת עם חשבון Crux שלך. כדי לראות את אפשרויות סנכרון הדפדפן, יש לעבור אל <ph name="LINK_BEGIN"/>הגדרות Crux<ph name="LINK_END"/>.</translation>
-<translation id="8295391943105726234">‏גרסאות ישנות של אפליקציות Brave לא ייפתחו במכשירי Windows אחרי דצמבר 2022. עליך לפנות לאדמין כדי לעדכן לגרסה חדשה או להסיר את האפליקציה הזו.</translation>
+<translation id="8295391943105726234">‏גרסאות ישנות של אפליקציות Crux לא ייפתחו במכשירי Windows אחרי דצמבר 2022. עליך לפנות לאדמין כדי לעדכן לגרסה חדשה או להסיר את האפליקציה הזו.</translation>
 <translation id="6828182567531805778">כדי לסנכרן את הנתונים יש להזין את הסיסמה</translation>
 <translation id="6828860976882136098">הגדרת עדכונים אוטומטיים לכל המשתמשים נכשלה (שגיאת קדם-הפעלה: <ph name="ERROR_NUMBER"/>)</translation>
 <translation id="3612701497488177767">‏היומן שלך מוצג כרגע כדי לעזור לך לעבור בקלות לאירוע הבא ביומן Crux.
@@ -7640,7 +7640,7 @@
 <translation id="6871644448911473373">‏מגיב OCSP: <ph name="LOCATION"/></translation>
 <translation id="6871860225073478239">שפות...</translation>
 <translation id="6873156759937047811">קוד האימות:</translation>
-<translation id="5189979109199910058">‏כשהאפשרות מופעלת,‏ Brave Translate יציע לתרגם אתרים וקובצי PDF לשפה המועדפת עליך. הוא יכול גם לתרגם אתרים באופן אוטומטי.</translation>
+<translation id="1461267037776518038">‏כשהאפשרות מופעלת,‏ Crux Translate יציע לתרגם אתרים וקובצי PDF לשפה המועדפת עליך. הוא יכול גם לתרגם אתרים באופן אוטומטי.</translation>
 <translation id="6873571253135628430">שינוי ההרשאות לאתרים</translation>
 <translation id="6874986444867497677">ההתקנה לא הצליחה. אפשר לנסות שוב או לסגור את החלון הזה.</translation>
 <translation id="6876155724392614295">אופניים</translation>
@@ -7673,7 +7673,7 @@
 <translation id="6900654715912436255">בחרת למחוק את מנוע החיפוש הזה. להמשיך?</translation>
 <translation id="6900883974539674431">אפשר ליצור קבוצות של כרטיסיות שנשמרות באופן אוטומטי ומתעדכנות בכל המכשירים</translation>
 <translation id="6901024547292737736"><ph name="MAX_CHAR_COUNT"/>/<ph name="ACTUAL_CHAR_COUNT"/></translation>
-<translation id="726370530125960771">‏כשמחפשים בהיסטוריית הגלישה, היסטוריית החיפוש תוכן הדפים של ההתאמות הטובות ביותר והפלטים מהמודלים שנוצרו נשלחים אל Brave</translation>
+<translation id="726370530125960771">‏כשמחפשים בהיסטוריית הגלישה, היסטוריית החיפוש תוכן הדפים של ההתאמות הטובות ביותר והפלטים מהמודלים שנוצרו נשלחים אל Crux</translation>
 <translation id="6902066522699286937">קול להשמעה מקדימה</translation>
 <translation id="6902336033320348843">הקטע לא נתמך: <ph name="ERROR_LINE"/></translation>
 <translation id="7118551257572502094">‏הנתונים שלך יסונכרנו בכל דפדפני Crux שבהם הפעלת את הסנכרון עם החשבון הזה. <ph name="LINK_BEGIN"/>בהגדרות של ChromeOS<ph name="LINK_END"/> ניתן לראות את אפשרויות הסנכרון של ChromeOS.</translation>
@@ -7742,7 +7742,7 @@
 <translation id="695817292005698051">הסף לזיהוי תנועה</translation>
 <translation id="6959882218873172284">‏בקשת POST</translation>
 <translation id="6960133692707095572">ביקור בדף בלי כרטיס</translation>
-<translation id="8979541182892637256">‏לא ניתן היה להוריד את קובצי הדיבור של <ph name="LANGUAGE"/>. יתבצע ניסיון הורדה מאוחר יותר. הדיבור יישלח אל Brave לעיבוד עד שההורדה תושלם.</translation>
+<translation id="8979541182892637256">‏לא ניתן היה להוריד את קובצי הדיבור של <ph name="LANGUAGE"/>. יתבצע ניסיון הורדה מאוחר יותר. הדיבור יישלח אל Crux לעיבוד עד שההורדה תושלם.</translation>
 <translation id="6961327401577924850">‏בדרך כלל, אתרים מאתרים מכשירי Bluetooth כדי לתמוך בתכונות כמו הגדרת איתות Bluetooth בעל מתח נמוך או סנכרון עם איתות כזה, מכשיר למעקב אחר נתוני בריאות או כושר, או נורה חכמה.</translation>
 <translation id="6963772203726867701">התנועה לא זוהתה</translation>
 <translation id="6963872466817251924">הדגשת סמן הטקסט</translation>
@@ -7855,7 +7855,7 @@
 <translation id="7037509989619051237">טקסט לתצוגה מקדימה</translation>
 <translation id="7037633074390821254">‏מגבלת DNS או CIDR</translation>
 <translation id="7038632520572155338">גישה באמצעות מתג</translation>
-<translation id="7038710352229712897">‏הוספה של חשבון Brave נוסף עבור <ph name="USER_NAME"/></translation>
+<translation id="7038710352229712897">‏הוספה של חשבון Crux נוסף עבור <ph name="USER_NAME"/></translation>
 <translation id="7039326228527141150">‏גישה למכשירי USB של <ph name="VENDOR_NAME"/></translation>
 <translation id="7039697949826432881">‏לא ניתן להעלות את הקובץ. הקובץ חורג מהגודל המקסימלי הנתמך של ‎<ph name="MAX_FILE_SIZE"/>MB.</translation>
 <translation id="7039912931802252762">‏כניסה של כרטיס חכם של Microsoft </translation>
@@ -7909,7 +7909,7 @@
 <translation id="5104901478213157523">‏אפשר לשאול את Crux לגבי הדף הזה: <ph name="PAGE_TITLE"/></translation>
 <translation id="708550780726587276">(לא מוגדרת)</translation>
 <translation id="7086377898680121060">הגברת הבהירות</translation>
-<translation id="7086672505018440886">‏הכללה של קובצי יומן Brave בארכיון.</translation>
+<translation id="7086672505018440886">‏הכללה של קובצי יומן Crux בארכיון.</translation>
 <translation id="7088434364990739311">הייתה בעיה וחיפוש העדכונים לא התחיל (קוד שגיאה <ph name="ERROR"/>).</translation>
 <translation id="7088960765736518739">גישה באמצעות מתג</translation>
 <translation id="7089253021944603172">הכרטיסייה פעילה שוב</translation>
@@ -8309,7 +8309,7 @@
 <translation id="7395774987022469191">כל המסך</translation>
 <translation id="7396017167185131589">התיקיות המשותפות יופיעו כאן</translation>
 <translation id="7396845648024431313"><ph name="APP_NAME"/> יופעל עם אתחול המערכת וימשיך לפעול ברקע גם כשסוגרים את כל החלונות האחרים של <ph name="PRODUCT_NAME"/>.</translation>
-<translation id="7398815534290329738">‏השיחות ייבדקו וישמשו כדי לשפר את Brave AI. ‫Gemini מבוסס על AI ויכול לטעות. יכול להיות שחלק מהתוכן לא מתאים לכולם. יש לך אפשרות <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>לשנות את הגדרות הפעילות<ph name="END_LINK_MANAGE_ACTIVITY"/>, כולל מידע על המיקום שלך. <ph name="BEGIN_LINK_LEARN_MORE"/>מידע נוסף על האפשרויות שלך<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="7398815534290329738">‏השיחות ייבדקו וישמשו כדי לשפר את Crux AI. ‫Gemini מבוסס על AI ויכול לטעות. יכול להיות שחלק מהתוכן לא מתאים לכולם. יש לך אפשרות <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>לשנות את הגדרות הפעילות<ph name="END_LINK_MANAGE_ACTIVITY"/>, כולל מידע על המיקום שלך. <ph name="BEGIN_LINK_LEARN_MORE"/>מידע נוסף על האפשרויות שלך<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="7399045143794278225">התאמה אישית של הסנכרון</translation>
 <translation id="7399616692258236448">בקשות המיקום חסומות באופן אוטומטי בכל האתרים, מלבד האתרים שאישרת</translation>
 <translation id="7399802613464275309">בדיקת אבטחה</translation>
@@ -8379,12 +8379,12 @@
 <translation id="7434969625063495310">לא ניתן היה להוסיף את שרת ההדפסה. יש לבדוק את הגדרת השרת ולנסות שוב.</translation>
 <translation id="7435500219604275502">עדכון</translation>
 <translation id="7439519621174723623">יש להוסיף את שם המכשיר כדי להמשיך</translation>
-<translation id="7404610376221341525">‏חיפוש Brave</translation>
+<translation id="2774602160722289395">‏חיפוש Crux</translation>
 <translation id="7441736921018636843">כדי לשנות את ההגדרה הזאת, צריך להסיר את ביטוי הסיסמה של הסנכרון על ידי <ph name="BEGIN_LINK"/>איפוס הסנכרון<ph name="END_LINK"/></translation>
 <translation id="7441830548568730290">משתמשים אחרים</translation>
 <translation id="744341768939279100">יצירת פרופיל חדש</translation>
 <translation id="744366959743242014">המערכת טוענת נתונים. הפעולה הזו עשויה להימשך כמה שניות.</translation>
-<translation id="6470635120107893736">‏לאחר שנכנסת לחשבון Brave, הסיסמאות שלך תמיד זמינות</translation>
+<translation id="6470635120107893736">‏לאחר שנכנסת לחשבון Crux, הסיסמאות שלך תמיד זמינות</translation>
 <translation id="7444176988908839653">{COUNT,plural, =0{‏קובצי cookie ייחסמו היום שוב}=1{‏קובצי cookie ייחסמו מחר שוב}one{‏יש עוד # ימים עד שקובצי cookie ייחסמו שוב}two{‏יש עוד יומיים עד שקובצי cookie ייחסמו שוב}other{‏יש עוד # ימים עד שקובצי cookie ייחסמו שוב}}</translation>
 <translation id="7448430327655618736">התקנה אוטומטית של אפליקציות</translation>
 <translation id="7448664748118305024">מחיקת כל הנתונים מאתרים שמורים במכשיר כשסוגרים את כל החלונות</translation>
@@ -8531,7 +8531,7 @@
 <translation id="7563576896417108627">התאמה אישית ושליטה באפליקציית <ph name="APP_NAME"/>. יש עדכון זמין.</translation>
 <translation id="756445078718366910">פתיחת חלון דפדפן</translation>
 <translation id="7564847347806291057">סיום התהליך</translation>
-<translation id="756503097602602175">‏ב<ph name="LINK_BEGIN"/>הגדרות<ph name="LINK_END"/> אפשר לנהל את חשבונות Brave המחוברים. ייתכן שהרשאות שנתת לאתרים ולאפליקציות יחולו על כל החשבונות. אם אינך רוצה שלאתרים או לאפליקציות תהיה גישה לפרטי החשבון שלך, ניתן להיכנס אל <ph name="DEVICE_TYPE"/> כאורח או לגלוש באינטרנט ב<ph name="LINK_2_BEGIN"/>חלון אנונימי<ph name="LINK_2_END"/>.</translation>
+<translation id="756503097602602175">‏ב<ph name="LINK_BEGIN"/>הגדרות<ph name="LINK_END"/> אפשר לנהל את חשבונות Crux המחוברים. ייתכן שהרשאות שנתת לאתרים ולאפליקציות יחולו על כל החשבונות. אם אינך רוצה שלאתרים או לאפליקציות תהיה גישה לפרטי החשבון שלך, ניתן להיכנס אל <ph name="DEVICE_TYPE"/> כאורח או לגלוש באינטרנט ב<ph name="LINK_2_BEGIN"/>חלון אנונימי<ph name="LINK_2_END"/>.</translation>
 <translation id="7566723889363720618">F12</translation>
 <translation id="7566969018588966785">יצירת שילוב מקשים</translation>
 <translation id="7567100268516475532">העברת הכרטיסייה לתצוגה מפוצלת</translation>
@@ -8588,7 +8588,7 @@
 <translation id="7612497353238585898">אתר פעיל</translation>
 <translation id="7612655942094160088">הפעלת תכונות הטלפון המקושר.</translation>
 <translation id="7612989789287281429">מתבצעת כניסה לחשבון…</translation>
-<translation id="4524799076012309153">‏התקנת התוסף "חיפוש Brave ל-Microsoft Edge"</translation>
+<translation id="3918784458766456893">‏התקנת התוסף "חיפוש Crux ל-Microsoft Edge"</translation>
 <translation id="7615365294369022248">אירעה שגיאה בהוספת חשבון</translation>
 <translation id="7616964248951412133">‏התכונה הזו מאפשרת לאתרים לתעד את קלט העכבר ולהשתמש בו, למשל במשחקים או באפליקציות Remote desktop</translation>
 <translation id="7617263010641145920">‏הפעלה של חנות Play</translation>
@@ -8772,7 +8772,7 @@
 כדי להסיר את ההקצאה, מקישים על מתג או מקש במקלדת שהוקצו.</translation>
 <translation id="7745554356330788383">צריך לטעון מחדש את הדף כדי להחיל את ההגדרות המעודכנות של <ph name="EXTENSION_NAME"/> על האתר הזה</translation>
 <translation id="7745677556280361868">‏להסיר את הרשת הזו בדף המינוי ל-Passpoint?</translation>
-<translation id="240347841419137708">‏כדי להפעיל תכונות כמו זיהוי תרמיות, דפדפן Brave יכול להשתמש במודלים של AI שפועלים ישירות במכשיר שלך. התכונות האלה לא פועלות כשההגדרה מושבתת. <ph name="BEGIN_LINK"/>מידע נוסף על AI במכשיר<ph name="END_LINK"/></translation>
+<translation id="240347841419137708">‏כדי להפעיל תכונות כמו זיהוי תרמיות, דפדפן Crux יכול להשתמש במודלים של AI שפועלים ישירות במכשיר שלך. התכונות האלה לא פועלות כשההגדרה מושבתת. <ph name="BEGIN_LINK"/>מידע נוסף על AI במכשיר<ph name="END_LINK"/></translation>
 <translation id="7750228210027921155">תמונה בתוך תמונה</translation>
 <translation id="7751260505918304024">הצגת הכול</translation>
 <translation id="7752832973194460442">‏מידע על אפליקציות ל-Android</translation>
@@ -8820,7 +8820,7 @@
 <translation id="7777624210360383048">קיצור דרך <ph name="SHORTCUT"/> עבור <ph name="EXTENSION_NAME"/></translation>
 <translation id="777852709704682967">&amp;פתיחת ניהול הסימניות</translation>
 <translation id="7779840061887151693">מסך</translation>
-<translation id="7780716468751073938">‏השיחות שלך עם Gemini <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>והנתונים שלך ב-Brave Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> לא ייבדקו, ולא נשתמש בהם כדי לשפר מודלים של AI גנרטיבי. ‫Gemini מבוסס על AI ועלול לטעות. יכול להיות שחלק מהתוכן לא מתאים לכולם.</translation>
+<translation id="7780716468751073938">‏השיחות שלך עם Gemini <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>והנתונים שלך ב-Crux Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> לא ייבדקו, ולא נשתמש בהם כדי לשפר מודלים של AI גנרטיבי. ‫Gemini מבוסס על AI ועלול לטעות. יכול להיות שחלק מהתוכן לא מתאים לכולם.</translation>
 <translation id="7780992949171378848">שליחת בקשה לאתרים לבטל את ההסכמה לשימוש בנתונים האישיים שלך</translation>
 <translation id="7133029962458727180">‏אין יותר הצעות מ-Crux</translation>
 <translation id="7782717250816686129">אחסון נתונים קבועים במסך ההתחברות והזנה אוטומטית של פרטי הכניסה בסשן.</translation>
@@ -9007,7 +9007,7 @@
 <translation id="7935072572536724392">שינוי הסיסמה האוטומטי נכשל</translation>
 <translation id="7936195481975600746">כדי לשתף את המסך, צריך להשתמש בכלי לבחירת המסכים של המערכת</translation>
 <translation id="7937809006412909895">איסוף נתוני אבחון</translation>
-<translation id="7938881824185772026">Brave Labs</translation>
+<translation id="7938881824185772026">Crux Labs</translation>
 <translation id="793923212791838">לא ניתן להשתמש במכשיר שלך במסגרת האתר הזה</translation>
 <translation id="7939328347457537652">ניהול אישורי מכשירים</translation>
 <translation id="7939918959917132075">נבחר כברירת המחדל על ידי התוסף</translation>
@@ -9311,7 +9311,7 @@
 <translation id="814870937590541483">‏פעולות נוספות לקובצי Google Drive</translation>
 <translation id="8148760431881541277">הגבלת כניסה</translation>
 <translation id="8149596686567059924">חבילת העדכון לא נפתחה.</translation>
-<translation id="932155016683443951">‏כדי להשתמש בטלפון בסיסמאות השמורות, סורקים את קוד ה-QR, מורידים את Brave ל-iOS ונכנסים לחשבון Brave.</translation>
+<translation id="932155016683443951">‏כדי להשתמש בטלפון בסיסמאות השמורות, סורקים את קוד ה-QR, מורידים את Crux ל-iOS ונכנסים לחשבון Crux.</translation>
 <translation id="8150396590017071059">שינוי קוד האימות של מנהל הסיסמאות</translation>
 <translation id="8151057139207656239">‏פרטי ה-build הועתקו</translation>
 <translation id="815114315010033526">‏שימוש בקוד QR במקום זאת</translation>
@@ -9602,7 +9602,7 @@
 <translation id="8376451933628734023">אם אפליקציית האינטרנט הזו מנסה להטעות אותך ולחשוב שמדובר באפליקציה אחרת, צריך להסיר אותה.</translation>
 <translation id="8376532149031784008"><ph name="DOMAIN"/> בטעינה מחדש…</translation>
 <translation id="8376610503048439696">לתוספים שהותקנו על ידי האדמין עדיין יש הרשאה לקרוא ולשנות את האתר הזה</translation>
-<translation id="2790916299775928255">‏החלונית הצדדית של חיפוש Brave</translation>
+<translation id="2790916299775928255">‏החלונית הצדדית של חיפוש Crux</translation>
 <translation id="837790003026572432">המכשיר הזה לא תומך בהעברת האודיו של הכרטיסייה</translation>
 <translation id="8378714024927312812">מנוהל על-ידי הארגון</translation>
 <translation id="8379988659465232385">שדה השם לא יכול להישאר ריק</translation>
@@ -9641,7 +9641,7 @@
 <translation id="8410133743809404768">‏אפשר לחפש בסרגל הכתובות וגם בדף "היסטוריה" באמצעות ‎@history</translation>
 <translation id="8411043186249152291">מסך מלא</translation>
 <translation id="8412136526970428322">יש אישור להרשאות <ph name="PERMISSION"/> ועוד <ph name="COUNT"/></translation>
-<translation id="4079543638040839237">‏בכפוף <ph name="BEGIN_LINK1"/>לתנאים של Brave<ph name="END_LINK1"/> ו<ph name="BEGIN_LINK2"/>להודעת הפרטיות של ממשקי Gemini<ph name="END_LINK2"/>.</translation>
+<translation id="4079543638040839237">‏בכפוף <ph name="BEGIN_LINK1"/>לתנאים של Crux<ph name="END_LINK1"/> ו<ph name="BEGIN_LINK2"/>להודעת הפרטיות של ממשקי Gemini<ph name="END_LINK2"/>.</translation>
 <translation id="3557744942374560988">‏הגנה מפני אתרים, הורדות ותוספים שידועים כמסוכנים. כשמבקרים באתר מסוים, Crux שולח ל-Crux קטע קוד מעורפל מכתובת ה-URL דרך שרת פרטיות שמסתיר את כתובת ה-IP. אם האתר פועל באופן שמעורר חשד, נשלחות גם כתובות URL מלאות וקטעי תוכן מדפים.</translation>
 <translation id="8414396119627470038">כניסה אל <ph name="SITE_ETLD_PLUS_ONE"/> באמצעות <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/></translation>
 <translation id="8415120635186642416">אפשר לחפש מידע על כל דבר</translation>
@@ -9844,7 +9844,7 @@
 <translation id="8571213806525832805">מארבעת השבועות האחרונים</translation>
 <translation id="8571323456914890254">פתיחה בתצוגה מפוצלת</translation>
 <translation id="8571687764447439720">‏הוספה של כרטיס Kerberos</translation>
-<translation id="8572052284359771939">‏כתובות ה-URL של אתרים שבהן ביקרת ודגימה קטנה של תוכן מהדפים, הורדות, פעילות של תוספים ופרטי מערכת נשלחים אל הגלישה הבטוחה של Brave כדי לבדוק אם הם מזיקים.</translation>
+<translation id="8572052284359771939">‏כתובות ה-URL של אתרים שבהן ביקרת ודגימה קטנה של תוכן מהדפים, הורדות, פעילות של תוספים ופרטי מערכת נשלחים אל הגלישה הבטוחה של Crux כדי לבדוק אם הם מזיקים.</translation>
 <translation id="8573111744706778015">‏אפשר להקליד uo7 כדי לקבל ươ</translation>
 <translation id="8574990355410201600">יש להתיר תמיד השמעת צלילים ב-<ph name="HOST"/></translation>
 <translation id="8575286410928791436">כדי לצאת, צריך ללחוץ לחיצה ארוכה על <ph name="KEY_EQUIVALENT"/>.</translation>
@@ -9899,7 +9899,7 @@
 <translation id="8619803522055190423">הטלת צללית</translation>
 <translation id="8620206585293032550">מראה הכרטיסיות הלא פעילות</translation>
 <translation id="8621979332865976405">שיתוף המסך כולו</translation>
-<translation id="6089523089512126744">‏מצב AI בחיפוש Brave ואפליקציות מחוברות</translation>
+<translation id="6565234141488818996">‏מצב AI בחיפוש Crux ואפליקציות מחוברות</translation>
 <translation id="8624944202475729958"><ph name="PROFILE_NAME"/>: <ph name="ERROR_DESCRIPTION"/></translation>
 <translation id="8625124982056504555">‏קריאת מספרים סידוריים של מכשירי ChromeOS והרכיבים</translation>
 <translation id="862542460444371744">&amp;תוספים</translation>
@@ -9914,7 +9914,7 @@
 <translation id="8631032106121706562">עלי כותרת</translation>
 <translation id="8632104508818855045">בחרת בעבר לא לתת הרשאה לשום תוסף ב‑<ph name="ORIGIN"/></translation>
 <translation id="8633025649649592204">פעילות אחרונה</translation>
-<translation id="423702950449472136">‏גרסאות ישנות של אפליקציות Brave לא ייפתחו במכשירי Linux אחרי דצמבר 2022. ניתן לבדוק אם יש גרסה חדשה להורדה.</translation>
+<translation id="423702950449472136">‏גרסאות ישנות של אפליקציות Crux לא ייפתחו במכשירי Linux אחרי דצמבר 2022. ניתן לבדוק אם יש גרסה חדשה להורדה.</translation>
 <translation id="8634348081024879304">‏לא תהיה לך יותר אפשרות להשתמש בכרטיס הווירטואלי באמצעות Google Pay. <ph name="BEGIN_LINK"/>מידע על כרטיסים וירטואליים<ph name="END_LINK"/></translation>
 <translation id="8634703204743010992">‏המקלדת הווירטואלית של ChromeOS</translation>
 <translation id="8635399646025169806">לשמור את קבוצת הכרטיסיות?</translation>
@@ -9929,7 +9929,7 @@
 <translation id="8642577642520207435">הרשאת גישה למצלמה לאפליקציה <ph name="APP_NAME"/></translation>
 <translation id="8642900771896232685">שתי שניות</translation>
 <translation id="8642947597466641025">הגדלת טקסט</translation>
-<translation id="6529597483902964581">‏הקובץ <ph name="FILE_NAME"/> עשוי להיות מסוכן. האם לשלוח אותו לסריקה באמצעות ההגנה המתקדמת של Brave?</translation>
+<translation id="6529597483902964581">‏הקובץ <ph name="FILE_NAME"/> עשוי להיות מסוכן. האם לשלוח אותו לסריקה באמצעות ההגנה המתקדמת של Crux?</translation>
 <translation id="864423554496711319">מכשירים שנשמרו בחשבון שלך</translation>
 <translation id="8644655801811752511">לא ניתן לאפס את מפתח האבטחה הזה. צריך לנסות לאפס אותו מיד אחרי החיבור.</translation>
 <translation id="8645354835496065562">המשך התרת הגישה לחיישנים</translation>
@@ -9960,7 +9960,7 @@
 <translation id="8662671328352114214">התחברות לרשת <ph name="TYPE"/></translation>
 <translation id="8662795692588422978">אנשים</translation>
 <translation id="8662911384982557515">שינוי של דף הבית ל: <ph name="HOME_PAGE"/></translation>
-<translation id="8662978096466608964">‏Brave אינו יכול להגדיר טפט.</translation>
+<translation id="8662978096466608964">‏Crux אינו יכול להגדיר טפט.</translation>
 <translation id="8663099077749055505">יש לחסום תמיד הורדות מרובות אוטומטיות ב-<ph name="HOST"/></translation>
 <translation id="8664389313780386848">&amp;הצגת מקור הדף</translation>
 <translation id="8665110742939124773">הזנת קוד גישה שגוי. עליך לנסות שוב.</translation>
@@ -9987,7 +9987,7 @@
 <translation id="8678538439778360739">‏הנתונים הוצפנו באמצעות ביטוי הסיסמה שלך לסנכרון בשעה <ph name="TIME"/>. הנתונים המוצפנים לא כוללים אמצעי תשלום וכתובות מ-Google Pay.</translation>
 <translation id="8678933587484842200">איך להפעיל את האפליקציה הזו?</translation>
 <translation id="8679054765393461130">‏לפי הרשימה של עיבוד בחירת הרשת, יופעל Wi-Fi לסריקות בתדירות גבוהה. יכול להיות שתהיה לכך השפעה על הביצועים ברשת ה-Wi-Fi.</translation>
-<translation id="4251909665067750757">‏יש להיכנס כדי לקבל גישה אל הסימניות, ההיסטוריה, הסיסמאות והגדרות נוספות בכל המכשירים שברשותך. בנוסף, תחובר אוטומטית אל שירותי Brave.</translation>
+<translation id="4251909665067750757">‏יש להיכנס כדי לקבל גישה אל הסימניות, ההיסטוריה, הסיסמאות והגדרות נוספות בכל המכשירים שברשותך. בנוסף, תחובר אוטומטית אל שירותי Crux.</translation>
 <translation id="8681886425883659911">הצגת המודעות חסומה באתרים שידוע שמוצגות בהם מודעות שמפריעות או מודעות מטעות</translation>
 <translation id="8682730193597992579">המדפסת <ph name="PRINTER_NAME"/> מחוברת ומוכנה</translation>
 <translation id="8683720831806477407">היקף העדכון</translation>
@@ -10248,7 +10248,7 @@
 <translation id="8877448029301136595">[ספריית אב]</translation>
 <translation id="8879284080359814990">הצ&amp;גה ככרטיסייה</translation>
 <translation id="8879921471468674457">שמירת פרטי הכניסה</translation>
-<translation id="1470846537074844955">‏חיפוש בדף הזה באמצעות Brave…</translation>
+<translation id="1470846537074844955">‏חיפוש בדף הזה באמצעות Crux…</translation>
 <translation id="8880054210564666174">לא ניתן להוריד את רשימת אנשי הקשר. יש לבדוק את החיבור לרשת, או <ph name="LINK_BEGIN"/>לנסות שוב<ph name="LINK_END"/>.</translation>
 <translation id="8881020143150461183">יש לנסות שוב. לתמיכה טכנית יש לפנות אל <ph name="CARRIER_NAME"/>.</translation>
 <translation id="8881641623099832249">‏אי אפשר להשתמש ב-Gemini בחשבון הזה</translation>
@@ -10351,9 +10351,9 @@
 <translation id="8963117664422609631">כניסה להגדרות האתר</translation>
 <translation id="8964927371396953727">עליך לאמת את הזהות שלך כדי להשתמש בסיסמאות ולשמור אותן בחשבון <ph name="ACCOUNT_EMAIL"/></translation>
 <translation id="8965037249707889821">יש להזין את הסיסמה הישנה</translation>
-<translation id="3683930175091707015">‏מפתחים תוספים? אפשר לגלות <ph name="BEGIN_LINK"/>מה חדש<ph name="END_LINK"/> במאמרי העזרה למפתחים של תוספים ל-Brave.</translation>
+<translation id="3683930175091707015">‏מפתחים תוספים? אפשר לגלות <ph name="BEGIN_LINK"/>מה חדש<ph name="END_LINK"/> במאמרי העזרה למפתחים של תוספים ל-Crux.</translation>
 <translation id="8967427617812342790">הוספה לרשימת הקריאה</translation>
-<translation id="8968527460726243404">‏כותב תמונת המערכת של מערכת ההפעלה של Brave</translation>
+<translation id="8968527460726243404">‏כותב תמונת המערכת של מערכת ההפעלה של Crux</translation>
 <translation id="8968766641738584599">שמירת הכרטיס</translation>
 <translation id="8970232194848546151">שליחת קישור למכשיר אחר</translation>
 <translation id="8970887620466824814">משהו השתבש.</translation>
@@ -10430,7 +10430,7 @@
 <translation id="9011393886518328654">נתוני גרסה</translation>
 <translation id="9012013036616593083">‏אין גישה אל Gemini כרגע. אפשר לנסות שוב אחר כך.</translation>
 <translation id="9012122671773859802">המסך יזוז ברצף כשהעכבר זז</translation>
-<translation id="9012585441087414258">‏הגנה מפני אתרים, הורדות ותוספים שידועים כמסוכנים. אם בדף כלשהו מתבצעת פעולה חשודה, כתובות URL וקטעים מהתוכן בדף נשלחים אל הגלישה הבטוחה של Brave.</translation>
+<translation id="9012585441087414258">‏הגנה מפני אתרים, הורדות ותוספים שידועים כמסוכנים. אם בדף כלשהו מתבצעת פעולה חשודה, כתובות URL וקטעים מהתוכן בדף נשלחים אל הגלישה הבטוחה של Crux.</translation>
 <translation id="9014206344398081366">‏מדריך של ChromeVox</translation>
 <translation id="9014674417732091912">הועבר לשורה <ph name="ROW_NUMBER"/></translation>
 <translation id="9015111999662965458">כדי לוודא שאפשר להשתמש במכשיר באופן בטוח, האדמין של הארגון צריך לקבל מידע על מערכת ההפעלה, הדפדפן וההגדרות של המכשיר, וגם על התוכנה שמותקנת בו.</translation>
@@ -10474,7 +10474,7 @@
 <translation id="9042827002460091668">מומלץ לבדוק את החיבור לאינטרנט ולנסות שוב</translation>
 <translation id="9042893549633094279">פרטיות ואבטחה</translation>
 <translation id="9043264199499366189">‏הרשמה לאירועי מערכת של ChromeOS Flex</translation>
-<translation id="41663655423711542">‏פנייה לתמיכה של Brave באנשים עם מוגבלויות</translation>
+<translation id="41663655423711542">‏פנייה לתמיכה של Crux באנשים עם מוגבלויות</translation>
 <translation id="9044646465488564462">ההתחברות לרשת נכשלה: <ph name="DETAILS"/></translation>
 <translation id="9045160989383249058">רשימת הקריאה שלך עברה לחלונית הצדדית החדשה. כאן לוחצים כדי לפתוח אותה.</translation>
 <translation id="9048745018038487540">בחירת כל הגופנים</translation>
@@ -10608,7 +10608,7 @@
 <translation id="9148058034647219655">יציאה</translation>
 <translation id="9148126808321036104">כניסה חוזרת</translation>
 <translation id="9148963623915467028">האתר הזה קיבל גישה למיקום שלך.</translation>
-<translation id="8612843065211540810">‏שאלה ל-Brave לגבי הדף הזה</translation>
+<translation id="8612843065211540810">‏שאלה ל-Crux לגבי הדף הזה</translation>
 <translation id="9149866541089851383">עריכה…</translation>
 <translation id="9150045010208374699">להשתמש במצלמה</translation>
 <translation id="9150079578948279438">לא ניתן היה להסיר את הפרופיל. יש לנסות שוב, או לפנות לספק לקבלת תמיכה טכנית.</translation>
@@ -10627,7 +10627,7 @@
     <ph name="BEGIN_LIST"/>
       <ph name="LIST_ITEM"/>לבדוק את הכבלים, המודם והנתב שדרכם מתבצע החיבור לרשת
       <ph name="LIST_ITEM"/>להתחבר מחדש לרשת ה-Wi-Fi
-      <ph name="LIST_ITEM"/>להפעיל את Brave Connectivity Diagnostics
+      <ph name="LIST_ITEM"/>להפעיל את Crux Connectivity Diagnostics
     <ph name="END_LIST"/></translation>
 <translation id="9161172953291434881">האם לדעתך הנתונים שלך יהיו בטוחים באתר הזה?</translation>
 <translation id="9165856803582999927">‏צריך לסרוק את קוד ה-QR הזה באמצעות המצלמה במכשיר שבו רוצים ליצור ולשמור את מפתח הגישה ל-<ph name="APP_NAME"/></translation>
@@ -10659,7 +10659,7 @@
 <translation id="9186743636216815027">{NUM_APPS,plural,offset:2 =1{האדמין יכול להקליט את המסך שלך באמצעות <ph name="APP0_NAME"/>. לא תישלח לך התראה כשההקלטה תתחיל.}=2{האדמין יכול להקליט את המסך שלך באמצעות <ph name="APP0_NAME"/> ו-<ph name="APP1_NAME"/>. לא תישלח לך התראה כשההקלטה תתחיל.}=3{האדמין יכול להקליט את המסך שלך באמצעות <ph name="APP0_NAME"/>, ‏ <ph name="APP1_NAME"/> ואפליקציה אחת נוספת. לא תישלח לך התראה כשההקלטה תתחיל.}one{האדמין יכול להקליט את המסך שלך באמצעות <ph name="APP0_NAME"/>, ‏<ph name="APP1_NAME"/> ועוד # אפליקציות. לא תישלח לך התראה כשההקלטה תתחיל.}other{האדמין יכול להקליט את המסך שלך באמצעות <ph name="APP0_NAME"/>, ‏<ph name="APP1_NAME"/> ועוד # אפליקציות. לא תישלח לך התראה כשההקלטה תתחיל.}}</translation>
 <translation id="9187967020623675250">המקשים לא תואמים. צריך להקיש על מקש כלשהו כדי <ph name="RESPONSE"/>.</translation>
 <translation id="9192019773545828776">‏אפשר להאזין לקורא מסך קולי כדי להשתמש במכשיר בלי להסתכל במסך. ניתן לקבל משוב ברייל ממכשיר מחובר. כדי להפעיל או להשבית את ChromeVox, מקישים על Ctrl‏ + Alt‏ + Z. כדי לנווט, מקישים על מקש החיפוש + חץ שמאלה או חץ ימינה. כדי לבחור (להפעיל), מקישים על מקש החיפוש + מקש הרווח.</translation>
-<translation id="6436745840109002184">‏כשהארגון מגביל את האפשרות לשמור בחשבון Brave, לא ניתן לשתף קבוצות של כרטיסיות או להצטרף אליהן</translation>
+<translation id="6436745840109002184">‏כשהארגון מגביל את האפשרות לשמור בחשבון Crux, לא ניתן לשתף קבוצות של כרטיסיות או להצטרף אליהן</translation>
 <translation id="9197456336762295195">‏צריך לסרוק את קוד ה-QR הזה באמצעות המצלמה במכשיר שמכיל את מפתח הגישה ל-google.com</translation>
 <translation id="919840898042157087">מצב סטטי באפשרויות התנועה</translation>
 <translation id="9199503643457729322">אפשר ללחוץ על הלחצן הזה כדי לצאת מהמדריך בנושא פרטיות.</translation>
@@ -10739,9 +10739,9 @@
 <translation id="961856697154696964">מחיקת נתוני הגלישה</translation>
 <translation id="962802172452141067">עץ תיקיות של סימניות</translation>
 <translation id="963000966785016697">חיפוש התמונה באמצעות <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
-<translation id="964286338916298286">‏מנהל המערכת שלך השבית את ההטבות של Brave בשביל המכשיר שלך.</translation>
+<translation id="964286338916298286">‏מנהל המערכת שלך השבית את ההטבות של Crux בשביל המכשיר שלך.</translation>
 <translation id="964790508619473209">פריסת מסכים</translation>
-<translation id="1959581454088301212">‏אפשר לשאול את Brave לגבי הכרטיסייה הקודמת: <ph name="TAB_TITLE"/></translation>
+<translation id="1959581454088301212">‏אפשר לשאול את Crux לגבי הכרטיסייה הקודמת: <ph name="TAB_TITLE"/></translation>
 <translation id="2319987523713598165">‏דיווח על בעיה ב-Crux Cast</translation>
 <translation id="966588271015727539">‏בחירת צג ברייל תואם Bluetooth</translation>
 <translation id="96756691973639907">עוד פעולות לגבי <ph name="MODULE_NAME"/></translation>
@@ -10785,7 +10785,7 @@
 <translation id="995755448277384931">‏הוספת IBAN</translation>
 <translation id="996250603853062861">יוצר חיבור מאובטח...</translation>
 <translation id="997143476478634194">אתרים יפעלו לפי ההגדרה הזו באופן אוטומטי בזמן הביקור בהם. בדרך כלל, אתרים שולחים התראות כדי לאפשר לך להתעדכן במבזקי החדשות או לקבל הודעות בצ'אט.</translation>
-<translation id="3285581355655524751">‏יש להפעיל <ph name="LINK1_BEGIN"/>סנכרון Brave<ph name="LINK1_END"/> כדי להשתמש בסנכרון Wi-Fi. <ph name="LINK2_BEGIN"/>מידע נוסף<ph name="LINK2_END"/></translation>
+<translation id="6403455764917686926">‏יש להפעיל <ph name="LINK1_BEGIN"/>סנכרון Crux<ph name="LINK1_END"/> כדי להשתמש בסנכרון Wi-Fi. <ph name="LINK2_BEGIN"/>מידע נוסף<ph name="LINK2_END"/></translation>
 <translation id="998347228911661591">סנכרון קבוצות הכרטיסיות</translation>
 <translation id="998747458861718449">&amp;בדיקה</translation>
 <translation id="998852291477823323">כללי המדיניות שהוגדרו אוסרים על ביצוע הפעולה הזאת.</translation>
@@ -10817,8 +10817,8 @@
 <translation id="5263632074804780211">חלון גלישה בסתר מאפשר לגלוש בלי לשמור את היסטוריית הגלישה</translation>
 <translation id="1989101205350450024">האם זהו מחשב משותף? כדאי לפתוח חלון גלישה בסתר.</translation>
 <translation id="1507871044612694155">כדי לגלוש באופן פרטי, יש ללחוץ על תפריט סמל הנקודות ולפתוח חלון גלישה בסתר</translation>
-<translation id="8839398440242019256">‏לא מחנות האינטרנט של Brave.</translation>
-<translation id="6945695820322143954">‏התוסף מפר את המדיניות בחנות האינטרנט של Brave.</translation>
+<translation id="8839398440242019256">‏לא מחנות האינטרנט של Crux.</translation>
+<translation id="6945695820322143954">‏התוסף מפר את המדיניות בחנות האינטרנט של Crux.</translation>
 <translation id="1676595396635191120">חלון נסתר חדש</translation>
 <translation id="7880076834790511518">{COUNT, plural,
           =1 {החלון הפרטי שלך לא ייפתח שוב.}
@@ -10861,7 +10861,7 @@
 <translation id="11067762610839657">{COUNT, plural,
         =1 {יש {COUNT} חלון פרטי או מבודד פתוח. הוא לא ייפתח שוב לאחר הפעלה מחדש}
         other {יש {COUNT} חלונות פרטיים ומבודדים פתוחים בכל הפרופילים. הם לא ייפתחו שוב לאחר הפעלה מחדש}}</translation>
-<translation id="5840822070878669614">‏פתח את חנות האינטרנט של Brave</translation>
+<translation id="5840822070878669614">‏פתח את חנות האינטרנט של Crux</translation>
 <translation id="3497049935870467874">ראה אזהרות לפני מעבר לאתרים לא מאובטחים במצב פרטי</translation>
 <translation id="6710473112951410470">הפעלה נוכחית בלבד במצב גלישה בסתר</translation>
 <translation id="8148807910118761153">ההגדרה המותאמת תוסר אחרי שתסגרו את כל החלונות הפרטיים שלכם.</translation>

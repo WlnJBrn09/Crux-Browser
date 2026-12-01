@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_NET_STUB_RESOLVER_CONFIG_READER_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_NET_STUB_RESOLVER_CONFIG_READER_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_NET_STUB_RESOLVER_CONFIG_READER_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_NET_STUB_RESOLVER_CONFIG_READER_H_
 
 #define StubResolverConfigReader StubResolverConfigReader_ChromiumImpl
 #include <chrome/browser/net/stub_resolver_config_reader.h>  // IWYU pragma: export
@@ -19,4 +19,4 @@ class StubResolverConfigReader : public StubResolverConfigReader_ChromiumImpl {
   bool ShouldDisableDohForManaged() override;
 };
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_NET_STUB_RESOLVER_CONFIG_READER_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_NET_STUB_RESOLVER_CONFIG_READER_H_

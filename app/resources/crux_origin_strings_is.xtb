@@ -1,0 +1,887 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="is">
+<translation id="1026101648481255140">Halda uppsetningu áfram</translation>
+<translation id="7099479769133613710">Endurræstu til að uppfæra &amp;ChromeOS</translation>
+<translation id="927927138331879799">Crux mælir með að þú farir yfir þessa viðbót</translation>
+<translation id="3814674848168165531">Þegar vefsvæði biður um að forhlaða tenglum á lokaðan hátt á síðunni sinni notar Crux Crux-þjóna. Þetta kemur í veg fyrir að forhlaðna vefsvæðið geti auðkennt þig en Crux lærir að þekkja hvaða vefsvæðum er forhlaðið.</translation>
+<translation id="5749154344207139683">Taktu þátt í örstuttri könnun til að hjálpa okkur að bæta huliðsstillingu.</translation>
+<translation id="1065672644894730302">Ekki er tókst að lesa kjörstillingarnar þínar.
+
+Sumir eiginleikar kunna að vera óaðgengilegir og breytingar á kjörstillingum verða ekki vistaðar.</translation>
+<translation id="4372385308332345686">Foreldri þitt hefur slökkt á „Heimildum fyrir vefsvæði, forrit og viðbætur" fyrir Crux</translation>
+<translation id="3385591666211264678">Crux þarf aðgang að staðarnetinu þínu til að finna og nota nálæg tæki</translation>
+<translation id="8748788836467712276">Til að leita að tilteknum eiginleika eða viðbót Crux skaltu slá flýtileiðina inn í veffangastikuna og ýta svo á valinn flýtilykil</translation>
+<translation id="6425875260927927303">Sýna leit með Crux í kerfisbakka og kveikja á flýtilykli</translation>
+<translation id="7400119398225202793">Crux vill flytja út aðgangsorðin þín. Sláðu inn Windows-aðgangsorðið þitt til að leyfa það.</translation>
+<translation id="112640046208448578">Berðu kennsl á hluti eða staði og afritaðu eða þýddu texta. Þegar þú notar myndaleit er skjámynd af síðunni send til þjónsins. <ph name="LEARN_MORE"/></translation>
+<translation id="5468853758063275923">Crux er sjálfgefni vafrinn þinn</translation>
+<translation id="8522292744959221145"><ph name="BEGIN_LINK"/>Skráðu þig inn á Crux<ph name="END_LINK"/> til að athuga hvort aðgangsorðin þín séu óhult fyrir öryggisbrotum og öðrum öryggisvandamálum.</translation>
+<translation id="8180011569964671600">{COUNT,plural, =1{Kerfisstjórinn þinn vill að þú endurræsir Crux til að setja upp þessa uppfærslu. Huliðsgluggi eða einangraður gluggi er opinn. Hann opnast ekki aftur að endurræsingu lokinni.}one{Kerfisstjórinn þinn vill að þú endurræsir Crux til að setja upp þessa uppfærslu. # gluggi (huliðsgluggar og einangraðir gluggar) er opinn á prófílum. Þessi gluggar opnast ekki aftur eftir endurræsingu.}other{Kerfisstjórinn þinn vill að þú endurræsir Crux til að setja upp þessa uppfærslu. # huliðsgluggar og einangraðir gluggar eru opnir á prófílum. Þessi gluggar opnast ekki aftur eftir endurræsingu.}}</translation>
+<translation id="2902908574161502420">Hnappurinn „Crux-leit í hliðarglugga“ á tækjastikunni er með nýtt tákn. Smelltu á það til að spyrja spurninga á meðan þú vafrar með hliðarglugga Crux-leitar.</translation>
+<translation id="3414942400265732842">Smelltu á Crux-valmyndina</translation>
+<translation id="3265387852639842086">Loka hliðarglugga Crux-leitar</translation>
+<translation id="1157985233335035034">Nýleg tungumál</translation>
+<translation id="1184145431117212167">Uppsetning mistókst því að þín útgáfa af Windows er ekki studd.</translation>
+<translation id="8541922081612557424">Um Crux</translation>
+<translation id="7300211300641425187">Fáðu verðrakningartilkynningar með Crux í símanum þínum</translation>
+<translation id="1203500561924088507">Takk fyrir að setja upp. Þú þarft að endurræsa vafrann áður en þú getur notað <ph name="BUNDLE_NAME"/>.</translation>
+<translation id="1232234696885483911">Þegar þú opnar myndaleit eru titill síðu, vefslóð og innihald, þ.m.t. PDF-skjöl, sjálfkrafa send til þjónsins. <ph name="LEARN_MORE"/></translation>
+<translation id="4991721305460656589">Á meðan þú ert innskráð(ur) geturðu notað aðgangsorðin þín og fleira af Crux-reikningnum þínum í Crux. Til að breyta þessu skaltu fara í „Reikningurinn þinn í Crux“.</translation>
+<translation id="583633806828413086">Sýna Gemini í Crux á Mac-valmyndarstiku</translation>
+<translation id="2890989142882076585">Notaðu flýtilykil til að velja hluta af skjánum í Gemini í Crux.</translation>
+<translation id="8535395645476766992">Meðan þessi flipi var óvirkur var losað um minni til að gera Crux hraðari. Þú getur valið að undanskilja þetta vefsvæði alltaf frá því að vera óvirkt.</translation>
+<translation id="3238084502904934065">Crux lokaði á þetta niðurhal vegna þess að skráin er hættuleg</translation>
+<translation id="3256289531845594061">Þegar þú skráir þig inn í Crux-þjónustu á borð við Gmail eða YouTube með <ph name="USER_EMAIL"/> geturðu skráð þig sjálfkrafa inn í Crux með sama reikningi</translation>
+<translation id="2361010885606704231">Fáðu Crux í símann þinn</translation>
+<translation id="1290883685122687410">Villa við uppsetningu: <ph name="METAINSTALLER_EXIT_CODE"/>. <ph name="WINDOWS_ERROR"/></translation>
+<translation id="5715584999096051551">Settu upp nýja Crux prófílinn þinn</translation>
+<translation id="736016619417394618">Prófaðu með Gemini í Crux</translation>
+<translation id="5790373257610503221">Crux þarf aðgang að Bluetooth til að kanna 
+ Bluetooth-tæki. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK"/></translation>
+<translation id="6502647272235385305">Skráðu þig inn í Crux í símanum þínum</translation>
+<translation id="1330562121671411446">Greina tungumál</translation>
+<translation id="1594861192456330921">Eyða einnig gögnum úr Crux (<ph name="URL"/>)</translation>
+<translation id="2881973634288979810">{COUNT,plural, =1{Ítarleg vernd krefst þess að þú endurræsir Crux til að setja upp uppfærslu. Huliðsgluggi eða einangraður gluggi er opinn. Hann opnast ekki aftur að endurræsingu lokinni.}one{Ítarleg vernd krefst þess að þú endurræsir Crux til að setja upp uppfærslu. # gluggi (huliðsgluggar og einangraðir gluggar) er opinn á prófílum. Þessi gluggar opnast ekki aftur eftir endurræsingu.}other{Ítarleg vernd krefst þess að þú endurræsir Crux til að setja upp uppfærslu. # huliðsgluggar og einangraðir gluggar eru opnir á prófílum. Þessi gluggar opnast ekki aftur eftir endurræsingu.}}</translation>
+<translation id="1345251407431278948">Fest! Nú geturðu opnað myndaleit aftur með því að ýta á nýja hnappinn á tækjastikunni</translation>
+<translation id="1383876407941801731">Leita</translation>
+<translation id="146602677552717416">Notaðu Crux-forritið til að halda áfram að vafra á ferðinni</translation>
+<translation id="141901961143729572">Segðu skoðun þína</translation>
+<translation id="5198974252529555570">Þú getur opnað Crux-leit aftur í hliðarglugga til að spyrja spurninga á meðan þú vafrar</translation>
+<translation id="3999893175265527611">Leyfðu skjáupptöku í Crux í kerfisstillingunum til að deila glugganum þínum.</translation>
+<translation id="9205485849822107840">Þú getur opnað Crux-leit aftur í Crux til að spyrja spurninga á meðan þú vafrar</translation>
+<translation id="1586284627848250203">Fá hjálp með Crux for Testing</translation>
+<translation id="8525943359399335114">Skráðu þig inn á Crux til að fá vistuðu upplýsingarnar þínar og fleira í <ph name="DEVICE"/></translation>
+<translation id="1497802159252041924">Uppsetningarvilla: <ph name="INSTALL_ERROR"/></translation>
+<translation id="1518627427551567882">Þessi síða er varin</translation>
+<translation id="5128994504786722809">Deila Crux flipa</translation>
+<translation id="8434734357425638777">Opna Crux-leit aftur í Crux</translation>
+<translation id="4913931860675793775">Skráðu þig inn á Crux</translation>
+<translation id="1547469039832541117">Lýkur völdu verkefni.</translation>
+<translation id="2715794585281207974">Festa Crux</translation>
+<translation id="6570689355868013775">Öryggisverkfæri Crux</translation>
+<translation id="7025819286984175903">Crux vill eyða gögnum Aðgangsorðastjórnunar. Sláðu inn Windows-aðgangsorðið þitt til að leyfa það.</translation>
+<translation id="8679034930321206107">{COUNT,plural, =0{Kerfisstjórinn þinn gerir kröfu um að þú endurræsir Crux til að setja upp uppfærslu}=1{Kerfisstjórinn þinn gerir kröfu um að þú endurræsir Crux til að setja upp uppfærslu. Huliðsglugginn enduropnast ekki.}one{Kerfisstjórinn þinn gerir kröfu um að þú endurræsir Crux til að setja upp uppfærslu. # huliðsgluggi enduropnast ekki.}other{Kerfisstjórinn þinn gerir kröfu um að þú endurræsir Crux til að setja upp uppfærslu. # huliðsgluggar enduropnast ekki.}}</translation>
+<translation id="4070997918496081439">Fáðu það besta frá Crux með Crux-forritinu í símanum þínum</translation>
+<translation id="4449148723378534338">Farðu yfir helstu öryggis- og persónuverndarstýringar í Crux</translation>
+<translation id="1640672724030957280">Sækir...</translation>
+<translation id="1648201623125974721">Nýtt tákn, sami flýtilykill: Smelltu til að spyrja spurninga á meðan þú vafrar með samhengismiðuðum verkefnum.</translation>
+<translation id="1665602916345474427">Skráð(ur) inn sem <ph name="USER_NAME"/>, <ph name="USER_EMAIL"/>, aðild. Opna reikningsvalmyndina</translation>
+<translation id="509363484780540563">Þú getur notað Crux þegar þú smellir á tengla í skilaboðum, skjölum og öðrum forritum. Það verður einnig fest á forritastikuna.</translation>
+<translation id="1709772298389099340">Veitir auknar heimildir fyrir <ph name="BROWSER_NAME"/>.</translation>
+<translation id="8837822362959773279">Þetta gerir þér kleift að velja á milli tiltækra tækja og efnis á skjá þeirra.</translation>
+<translation id="9208990226412016608">Crux mun eyða vefskoðunargögnum bráðlega</translation>
+<translation id="4197839351786449392">Crux mun reyna að uppfæra flettingar þínar í HTTPS</translation>
+<translation id="6353867001966266354">Hreinsaði gögn Crux</translation>
+<translation id="3615960358336436637">Crux endurræsist eftir <ph name="REMAINING_TIME"/></translation>
+<translation id="5524150602137990006">Ef HTTPS er ekki í boði mun Crux notast við ótrygga tengingu án þess að vara þig við</translation>
+<translation id="6867246956836366047">Þú getur opnað Crux-leitargluggann aftur til að spyrja spurninga á meðan þú vafrar</translation>
+<translation id="1751162872657063370">Leyfa Crux að keyra í bakgrunni</translation>
+<translation id="1597644283424213237">Til að gera Crux öruggara höfum við slökkt á vissum viðbótum sem ekki eru á skrá hjá <ph name="IDS_EXTENSION_WEB_STORE_TITLE"/> og kann að hafa verið bætt við án þinnar vitneskju.</translation>
+<translation id="3530000375586828097">Smelltu á <ph name="BEGIN_BOLD"/>Já<ph name="END_BOLD"/> í Windows-tilkynningunni til að festa Crux við forritastikuna þína til að auðvelda aðgang.</translation>
+<translation id="1119037129382418653">Setja Crux upp aftur</translation>
+<translation id="250518149224028031">Crux er að reyna að <ph name="AUTHENTICATION_PURPOSE"/></translation>
+<translation id="2933280644695628708"><ph name="EXISTING_USER"/> er þegar innskráð(ur). Til að halda vefskoðun aðskilinni skaltu skrá þig inn á Crux með þínum eigin prófíl sem <ph name="USER_EMAIL_ADDRESS"/>. Þú færð einnig viðbæturnar þínar og fleira úr <ph name="DEVICE"/>.</translation>
+<translation id="348627807205706918">Næst þegar þú opnar Crux í <ph name="DEVICE_TYPE"/> muntu sjá ábendingu um að nota Crux-aðgangsorðastjórnun.</translation>
+<translation id="1838374766361614909">Hreinsa leit</translation>
+<translation id="268406316847336049"><ph name="BEGIN_LINK"/>Skráðu þig út af Crux<ph name="END_LINK"/> til að eyða vefskoðunargögnum aðeins úr þessu tæki en ekki af Crux-reikningnum þínum.</translation>
+<translation id="9001503574808234091">Sæktu Crux í símann þinn til að opna eða búa til nýja flipahópa á ferðinni.</translation>
+<translation id="4559627161887338743">Þú getur stjórnað innskráðum Crux reikningum þínum. Crux reikningarnir þínir eru notaðir fyrir Crux vafrann, Play Store, Gmail og fleira. Ef þú vilt bæta við reikningi fyrir einhvern annan, t.d. fjölskyldumeðlim, skaltu frekar bæta nýjum einstaklingi við <ph name="DEVICE_TYPE"/>. <ph name="LINK_BEGIN"/>Frekari upplýsingar<ph name="LINK_END"/></translation>
+<translation id="1862852878885210965">Leitaðu með myndaleit</translation>
+<translation id="5143455082214363805"><ph name="EXISTING_USER"/> er þegar innskráð(ur). Til að halda vefskoðun aðskilinni skaltu skrá þig inn á Crux með þínum eigin prófíl sem <ph name="USER_EMAIL_ADDRESS"/>. Þú færð einnig bókamerkin þín og fleira úr <ph name="DEVICE"/>.</translation>
+<translation id="1880677175115548835">Velja texta</translation>
+<translation id="1455573410507840697">Þú ert að skrá þig inn með stýrðum reikningi og veitir stjórnanda hans vald yfir Crux-prófílnum þínum. Crux-gögnin þín, s.s. forrit, bókamerki, ferill, aðgangsorð og aðrar stillingar, verða tengd varanlega við <ph name="USER_NAME"/>. Þú getur eytt þessum gögnum á stjórnborði Crux-reikninga en getur ekki tengt þau öðrum reikningi. Þér er frjálst að búa til nýjan prófíl til að halda fyrirliggjandi Crux-gögnum aðskildum. <ph name="LEARN_MORE"/></translation>
+<translation id="2207454583030080759">Crux sparar rafhlöðuna með því að takmarka bakgrunnsvirkni og myndáhrif, s.s. mjúkflettingu og vídeórammatíðni. <ph name="BEGIN_LINK"/>Nánar um orkusparnað<ph name="END_LINK"/></translation>
+<translation id="1248002810312450202">Uppfærsluþjónusta Crux</translation>
+<translation id="1649714546770135458">Með því að slökkva á þessu geturðu skráð þig inn á Crux vefsvæði eins og Gmail án þess að skrá þig inn í Crux</translation>
+<translation id="5409527476169217363">Crux svarar ekki. Viltu endurræsa núna?</translation>
+<translation id="2309208960324789675">Fyrirtækið þitt, <ph name="MANAGER"/>, krefst þess að þú skráir þig inn í Crux</translation>
+<translation id="4035053306113201399">Endurræsa þarf ChromeOS til að nota uppfærsluna.</translation>
+<translation id="1767440167834058283">Crux lokaði á þetta niðurhal vegna þess að skráargerðin er ekki sótt oft og gæti verið hættuleg</translation>
+<translation id="1953553007165777902">Sækir... <ph name="MINUTE"/> mín. eftir</translation>
+<translation id="1775322105159056176">Crux getur ekki ákvarðað eða stillt sjálfgefinn vafra</translation>
+<translation id="197326043290947695">Vafraðu snjallar með myndaleit</translation>
+<translation id="8984968463096262381">Kynntu þér hvers vegna Crux lokar fyrir vissar skrár (opnast í nýjum flipa)</translation>
+<translation id="1201268939872274810">Heldur Crux-hugbúnaðinum þínum uppfærðum. Ef slökkt er á þessari þjónustu eða hún stöðvuð verður Crux-hugbúnaðinum þínum ekki haldið uppfærðum sem þýðir að ekki verður hægt að lagfæra öryggisveikleika sem kunna að koma upp og tilteknir eiginleikar virka hugsanlega ekki sem skyldi. Þjónustan fjarlægist sjálfkrafa ef enginn Crux-hugbúnaður er að nota hana.</translation>
+<translation id="9220324636239049437">Þetta mun eyða einu atriði úr þessu tæki. Skráðu þig inn í Crux sem <ph name="USER_EMAIL"/> til að endurheimta gögnin síðar.</translation>
+<translation id="2018879682492276940">Uppsetning mistókst. Reyndu aftur.</translation>
+<translation id="2039417478970545937">Stillingar.</translation>
+<translation id="5499149312981370855">Veldu hvort Crux-ferill á að fylgja með til að fá sérsniðnari upplifun í Crux-þjónustum</translation>
+<translation id="6449918911334528839">Innbyggt í Crux til að auðvelda þér að búa til, vista og færa sjálfkrafa inn traust aðgangsorð. Bættu flýtileiðinni við til að hafa greiðan aðgang.</translation>
+<translation id="6449015369770364079">Þetta tókst! Nú getur þú spurt spurninga á auðveldan hátt á meðan þú vafrar með Crux-leit í Crux</translation>
+<translation id="7920176500909212498">Smelltu á hnappinn „Sérsníða Crux“ á síðu nýrra flipa til að gefa Crux nýtt útlit</translation>
+<translation id="7525876399994471785">Crux lokaði á þetta niðurhal vegna þess að skráin er blekkjandi og gæti gert óvæntar breytingar á tækinu þínu</translation>
+<translation id="5481389795708589304">Þú munt sjá ábendingu um að prófa <ph name="FEATURE_NAME"/> næst þegar þú opnar Crux iOS.</translation>
+<translation id="473888036594410710">Lykilorðið þitt og önnur Crux-gögn sem þú vistaðir á Crux-reikningnum þínum verða fjarlægð úr þessu tæki. Til að nota þau aftur í Crux skaltu skrá þig aftur inn.</translation>
+<translation id="4788895489207835036">{COUNT,plural, =1{Fyrirtækið eyðir vefskoðunargögnum sjálfkrafa þegar Crux er ekki notað í 1 mínútu. Þetta getur falið í sér feril, sjálfvirka útfyllingu og niðurhal. Flipar verða áfram opnir.}one{Fyrirtækið eyðir vefskoðunargögnum sjálfkrafa þegar Crux er ekki notað í # mínútu. Þetta getur falið í sér feril, sjálfvirka útfyllingu og niðurhal. Flipar verða áfram opnir.}other{Fyrirtækið eyðir vefskoðunargögnum sjálfkrafa þegar Crux er ekki notað í # mínútur. Þetta getur falið í sér feril, sjálfvirka útfyllingu og niðurhal. Flipar verða áfram opnir.}}</translation>
+<translation id="2125838419757773031">Veldu svæði á skjánum til að leita á</translation>
+<translation id="2126108037660393668">Ekki tókst að staðfesta skrána sem var sótt.</translation>
+<translation id="2135919691573380097">Tilkynna þetta vefsvæði</translation>
+<translation id="2137162749895930932">Loka hnappinum „þýða skjá“</translation>
+<translation id="2147218225094845757">Fela hliðarglugga</translation>
+<translation id="7828649152847867638">Crux lokaði á þetta niðurhal vegna þess að vefsvæðið notar ekki örugga tengingu og hugsanlega er búið að eiga við skrána</translation>
+<translation id="2170098639895543546">Velja hvað sem er á síðu</translation>
+<translation id="8526687273774240300">Sérsníða Crux</translation>
+<translation id="2174917724755363426">Uppsetningunni er ekki lokið. Ertu viss um að þú viljir hætta við?</translation>
+<translation id="8841019650931243995">Crux Origin – innskráning á net – <ph name="PAGE_TITLE"/></translation>
+<translation id="2190166659037789668">Villa við uppfærsluleit: <ph name="UPDATE_CHECK_ERROR"/>.</translation>
+<translation id="2058539073923004395">Fjarlægja reikning úr Crux</translation>
+<translation id="5124014242129553531">Notaðu Crux-forritið til að hafa bestu innkaupaverkfærin með þér á ferðinni</translation>
+<translation id="2762169539198217373">Einangra Crux frá öðrum forritum</translation>
+<translation id="991520664944821609">Vertu öruggari á ferðinni með Enn öruggari vefskoðun í Crux fyrir iOS</translation>
+<translation id="6677253423995557759">Skaðlegt vefsvæði. Crux fjarlægði tilkynningar.</translation>
+<translation id="2236949375853147973">Mín virkni</translation>
+<translation id="1050993057058922651">Skráðu þig inn á Crux til að fá aðgang að heimilisföngum og fleiru í öllum tækjunum þínum Þetta heimilisfang verður vistað á Crux-reikningnum þínum eftir að þú skráir þig inn.</translation>
+<translation id="639917227331413963">Ef nokkrir eru um sömu tölvu geta vinir og fjölskyldumeðlimir vafrað hver á sínum prófíl og sett Crux upp eins og hverjum og einum líkar best.</translation>
+<translation id="2752319862668322390">Færni í Crux</translation>
+<translation id="3957193239365607923">Nýtt tákn, sama flýtileið: Smelltu til að spyrja spurninga á meðan þú vafrar með hliðarglugga Crux-leitar.</translation>
+<translation id="2283803047247799269">Leita á þessum flipa með myndaleit</translation>
+<translation id="1452742358726234974">{NUM_TABS,plural, =1{Crux mælir með því að gera hlé á flipanum sem er að hægja á vafranum þínum}one{Crux mælir með því að gera hlé á flipunum sem eru að hægja á vafranum þínum}other{Crux mælir með því að gera hlé á flipunum sem eru að hægja á vafranum þínum}}</translation>
+<translation id="2307973900865360088">Hafa í dokku</translation>
+<translation id="7810992039564280750">Ber vefslóðir saman við lista yfir óörugg vefsvæði sem er vistaður í Crux. Ef vefsvæði reynir að stela aðgangsorðinu þínu, eða ef þú sækir skaðlega skrá, gæti Crux einnig sent vefslóðir í Örugga vefskoðun, þar á meðal hluta af innihaldi síðna.</translation>
+<translation id="2356070529366658676">Spyrja</translation>
+<translation id="2359808026110333948">Halda áfram</translation>
+<translation id="5551441575447887369">Viðbótin „<ph name="EXTENSION_NAME"/>“ vill að þú skráir þig inn á Crux</translation>
+<translation id="7017760840808989683">Ekki leyfa Crux að keyra forrit í bakgrunni</translation>
+<translation id="5560275872593577730">Skráðu þig inn á Crux til að nota þessa viðbót sem <ph name="USER_EMAIL_ADDRESS"/>.</translation>
+<translation id="8418845734693287262">ChromeOS gat ekki samstillt gögnin vegna þess að innskráningarupplýsingar reikningsins þíns eru úreltar.</translation>
+<translation id="1454203666046098566">{NUM_DEVICES,plural, =0{Ein eða fleiri Crux-viðbætur fengu aðgang að 1 HID-tæki}=1{Ein eða fleiri Crux-viðbætur hafa aðgang að 1 HID-tæki}one{Ein eða fleiri Crux-viðbætur hafa aðgang að # HID-tæki}other{Ein eða fleiri Crux-viðbætur hafa aðgang að # HID-tækjum}}</translation>
+<translation id="5358055741821248072">Crux verður að fá leyfi fyrir myndavél og hljóðnema fyrir þetta vefsvæði</translation>
+<translation id="2403703063067034158">Villa í ræsingu: annað tilvik af uppsetningu er í keyrslu, reyndu aftur síðar.</translation>
+<translation id="2148189937049403814">Opnaðu tengla í Crux úr hvaða forriti sem er og hafðu vafrann aðgengilegan á forritastikunni</translation>
+<translation id="4478328282907520251">Smelltu á hnappinn „Taka saman“ til að deila þessu skjali með Gemini í Crux til að fá snöggt yfirlit og spyrja frekari spurninga</translation>
+<translation id="2118275934191847461"><ph name="BEGIN_LINK"/>Verkfæri Crux<ph name="END_LINK"/> gera þér kleift að vafra á öruggan hátt og vera við stjórnvölinn</translation>
+<translation id="305593660807554515"><ph name="EXISTING_USER"/> er þegar innskráð(ur). Til að halda vefskoðun aðskilinni skaltu skrá þig inn á Crux með þínum eigin prófíl sem <ph name="USER_EMAIL_ADDRESS"/>. Þú færð einnig aðgangsorðin þín og fleira í öllum tækjunum þínum.</translation>
+<translation id="2451727308784734061">Notaðu flýtileiðina til að komast í Aðgangsorðastjórnun á skjótan hátt. Þú getur fært flýtileiðina á heimaskjá tölvunnar eða í ræsiforritið.</translation>
+<translation id="1322390572792825407">Crux lokast bráðlega</translation>
+<translation id="7341994085022883011">í Crux</translation>
+<translation id="2485422356828889247">Fjarlægja</translation>
+<translation id="2513154137948333830">Endurræsingar er krafist: <ph name="INSTALL_SUCCESS"/></translation>
+<translation id="5308436255297782190">Loka gervigreindarstillingu Crux-leitar</translation>
+<translation id="2542968102051442371">Veldu texta fyrir myndaleit</translation>
+<translation id="3367488914497607980">Crux er að reyna að skipta núverandi aðgangsorðum út. Sláðu inn Windows-aðgangsorðið þitt til að leyfa það.</translation>
+<translation id="3524656599967475733">Crux þarf aðgang að geymslu til að geta sótt skrár</translation>
+<translation id="7520758463966024292">Hjálparforrit Crux Origin</translation>
+<translation id="2575822587468774919">Veldu hvað sem er til að leita með myndaleit</translation>
+<translation id="6133542355644462109">Skráðu þig inn á Crux til að fá aðgang að aðgangsorðum og fleiru í öllum tækjunum þínum</translation>
+<translation id="3189341608284719785">Skannaðu QR-kóðann með símanum þínum til að sækja Crux og skrá þig inn á Crux-reikninginn þinn.</translation>
+<translation id="7441631547240836546">til að leita með Crux.</translation>
+<translation id="6456255590788862355">Halda áfram að nota Crux</translation>
+<translation id="259935314519650377">Ekki tókst að vista uppsetningarforrit sem var sótt í skyndiminni. Villa: <ph name="UNPACK_CACHING_ERROR_CODE"/>.</translation>
+<translation id="2620436844016719705">Kerfi</translation>
+<translation id="6489655421054968610">Fyrirtækið þitt getur séð og stjórnað vefskoðunargögnunum þínum, s.s. bókamerkjum, ferli og aðgangsorðum. Það getur ekki séð vefskoðunargögn á öðrum Crux-prófílum</translation>
+<translation id="980562076367129982">Staðfestu að þetta sért þú til að nota og vista Crux-gögn á reikningnum þínum, <ph name="ACCOUNT_EMAIL"/></translation>
+<translation id="506548151655231405">{COUNT,plural, =0{Ítarleg vernd krefst þess að þú endurræsir Crux til að setja upp uppfærslu}=1{Ítarleg vernd krefst þess að þú endurræsir Crux til að setja upp uppfærslu. Huliðsglugginn enduropnast ekki.}one{Ítarleg vernd krefst þess að þú endurræsir Crux til að setja upp uppfærslu. # huliðsgluggi enduropnast ekki.}other{Ítarleg vernd krefst þess að þú endurræsir Crux til að setja upp uppfærslu. # huliðsgluggar enduropnast ekki.}}</translation>
+<translation id="8795295856160564522">Ræsa Crux</translation>
+<translation id="4471360640856508188">Stýrikerfisvilla kom upp við uppsetningu. Sæktu Crux aftur.</translation>
+<translation id="8271565744764285555">Ef nokkrir deila sama tæki geta vinir og fjölskyldumeðlimir vafrað hver á sínum prófíl og sett Crux upp eins og hverjum og einum líkar best</translation>
+<translation id="3332209137177252855">Auðvelt aðgengi að Gemini í Crux í öðrum tækjum, jafnvel þó Crux sé minnkað.</translation>
+<translation id="7641306502162236145">Crux flipi</translation>
+<translation id="8372880274820509128">Crux dulkóðar gögnin þín til að auka öryggið.</translation>
+<translation id="4648330730660170538">Skráðu þig út til að fjarlægja Crux-reikninginn þinn af Crux</translation>
+<translation id="7306704962573169586">Skráðu þig inn á Crux til að fá aðgang að aðgangsorðum, bókamerkjum og fleiru í öllum tækjunum þínum</translation>
+<translation id="2738871930057338499">Ekki er hægt að tengjast internetinu. HTTP 403 bannað. Kannaðu uppsetningu staðgengilsþjóna.</translation>
+<translation id="2753623023919742414">Smelltu til að leita</translation>
+<translation id="5740699165914946030">Stilltu Crux sem sjálfgefinn PDF-lesara</translation>
+<translation id="6218447240216658612">Þessi viðbót inniheldur spilliforrit og er ekki örugg. Fjarlægðu hana úr Crux svo hún geti ekki lengur séð og breytt gögnum á vefsvæðum sem þú heimsækir, þ.m.t. persónuupplýsingum þínum.</translation>
+<translation id="2799223571221894425">Endurræsa</translation>
+<translation id="3695808650223478669">Crux-prófíllinn þinn</translation>
+<translation id="2816462166102338036">Leita í þessu vídeói með Myndaleit</translation>
+<translation id="3591113011420806127">Uppgötvaðu vörur með myndavélinni þinni, fylgstu með verðlækkunum og margt fleira á ferðinni með Crux í iOS.</translation>
+<translation id="2841525013647267359">Þýða úr</translation>
+<translation id="2846251086934905009">Uppsetningarvilla: Uppsetningarforrit lauk ekki verki sínu. Hætt var við uppsetningu.</translation>
+<translation id="4583183132984202974">Fjarlægja úr Crux...</translation>
+<translation id="5265419033369521352">Tryggir öryggi þitt í Crux og kann að vera notað til að auka öryggi þitt í öðrum Crux-forritum þegar þú hefur skráð þig inn.</translation>
+<translation id="3375133062582363701">Opna Crux-leitarsvæði aftur</translation>
+<translation id="2885378588091291677">Verkstjórn</translation>
+<translation id="5211799346079266037">Um &amp;Crux</translation>
+<translation id="2915996080311180594">Endurræsa seinna</translation>
+<translation id="2551180210001344611">Gögnin þín eru dulkóðuð með aðgangsorði. Sláðu það inn til að nota og vista Crux-gögn á Crux-reikningnum þínum.</translation>
+<translation id="2945997411976714835">Uppsetningarvilla: Ekki tókst að ræsa ferli uppsetningarforrits.</translation>
+<translation id="167824898462562495">Vertu fljótari að skrá þig inn á vefsvæði með því að nota vistuð aðgangsorð fyrir Crux í iOS</translation>
+<translation id="5600035177477326622">Fyrirtækið þitt hefur umsjón með Crux</translation>
+<translation id="8208853227947884571">Crux er uppfært</translation>
+<translation id="5122472867956731189">Ef vefsvæði reynir að stela aðgangsorðinu þínu, eða ef þú sækir skaðlega skrá, gæti Crux einnig sent vefslóðir í örugga vefskoðun, þar á meðal hluta af innihaldi síðna</translation>
+<translation id="6889180742624160068">Til að vera öruggari á netinu með vali foreldra þinna skaltu skrá þig inn í Crux</translation>
+<translation id="2899063771693709315">Verndar minni Crux gegn öðrum forritum í tölvunni þinni.</translation>
+<translation id="3003694935412297923">Öll verkefni</translation>
+<translation id="993580330843095861">{count,plural, =1{Crux þarf að staðfesta að þetta sért þú svo að þú getir vistað tiltekin gögn á Crux-reikningnum þínum og notað þau í öllum tækjunum þínum. Ef þú skráir þig út núna verður þessum gögnum (1 atriði) eytt.}one{Crux þarf að staðfesta að þetta sért þú svo að þú getir vistað tiltekin gögn á Crux-reikningnum þínum og notað þau í öllum tækjunum þínum. Ef þú skráir þig út núna verður þessum gögnum ({count} atriði) eytt.}other{Crux þarf að staðfesta að þetta sért þú svo að þú getir vistað tiltekin gögn á Crux-reikningnum þínum og notað þau í öllum tækjunum þínum. Ef þú skráir þig út núna verður þessum gögnum ({count} atriði) eytt.}}</translation>
+<translation id="7717996104160374490">Opna <ph name="URL"/> í nýjum flipa í Crux.</translation>
+<translation id="1266825212217391702">Gervigreindarnýjungar á borð við færni eru vistaðar á Crux-reikningnum þínum og stjórnað sérstaklega í Crux-samstillingu</translation>
+<translation id="5380047216699102562">Skráðu þig inn í Crux til að sækja viðbæturnar þínar og fleira í öllum tækjunum þínum</translation>
+<translation id="2664933721506421282">Bætir við Crux...</translation>
+<translation id="2503604114553969437">Crux-leit í Crux</translation>
+<translation id="966868307697604491">Þú getur fest Crux-leit í Crux til að spyrja spurninga á meðan þú vafrar</translation>
+<translation id="3038232873781883849">Bíður eftir uppsetningu...</translation>
+<translation id="3045032126857188731">Þýtt tungumál: <ph name="LANGUAGE"/></translation>
+<translation id="3047590466164881923">Loka ábendingaglugga</translation>
+<translation id="391815094724656224"><ph name="EXISTING_USER"/> er þegar innskráð(ur). Til að halda vefskoðun aðskilinni skaltu skrá þig inn á Crux með þínum eigin prófíl sem <ph name="USER_EMAIL_ADDRESS"/>. Þú færð einnig leslistann þinn og fleira úr <ph name="DEVICE"/>.</translation>
+<translation id="7757513553806090001">Aðrir Crux-prófílar</translation>
+<translation id="5678131229092643974">Viðbætur gera þér kleift að sérsníða Crux. Viðbætur hjálpa þér að gera Crux að þínum eigin vafra, allt frá því að halda skipulagi til að einfalda dagleg verkefni.</translation>
+<translation id="1517627564649467754">Hjálpaðu til við að bæta Crux með því að senda tilkynningar um hrun og <ph name="UMA_LINK"/> til Crux</translation>
+<translation id="2078676975209162028">Notaðu Crux-forritið til að tryggja þér öryggi Crux á ferðinni</translation>
+<translation id="7386761096117965592">{NUM_DEVICES,plural, =0{Ein eða fleiri Crux-viðbætur fengu aðgang að 1 USB-tæki}=1{Ein eða fleiri Crux-viðbætur hafa aðgang að 1 USB-tæki}one{Ein eða fleiri Crux-viðbætur hafa aðgang að # USB-tæki}other{Ein eða fleiri Crux-viðbætur hafa aðgang að # USB-tækjum}}</translation>
+<translation id="2594387043720805724">Skráðu þig inn á Crux til að fá aðgang að leslistanum þínum og fleiru í <ph name="DEVICE"/></translation>
+<translation id="161132629419422341">Crux-ferill</translation>
+<translation id="7908125255404584455">Uppsetningarforritinu mistókst að afþjappa safnskránni. Sæktu Crux aftur.</translation>
+<translation id="310459126943037700">Ekki tókst að ljúka verkefni/verkefnum.</translation>
+<translation id="3104828284009500087">Leitaðu að hverju sem er á síðunni</translation>
+<translation id="1777797743693049053">Haltu aðgangsorðunum þínum, bókamerkjum og ferli fullkomlega samstilltum á milli tækja. Fáðu greiðan aðgang að eiginleikunum sem þú þekkir og elskar með því að uppfæra sjálfgefna vafrann þinn í Crux.</translation>
+<translation id="3970520279612730932">Crux er að nota hljóðnemann þinn.</translation>
+<translation id="3130333203120345554">Ný leit</translation>
+<translation id="3137969841538672700">Dragðu til að leita</translation>
+<translation id="8481292952897395075">Þessi flipi notar aukagögn. Leyfðu Crux að óvirkja hann til að bæta afköstin.</translation>
+<translation id="4278501913446407811">Leyfðu skjáupptöku í Crux í kerfisstillingunum til að deila skjánum þínum.</translation>
+<translation id="434202585453265842">Endurræsa Crux</translation>
+<translation id="3161522574479303604">Öll tungumál</translation>
+<translation id="3972067714525711875">Opna ten&amp;gil í huliðsglugga í Crux</translation>
+<translation id="431327951874696590">Sérsníddu nýja Crux prófílinn þinn</translation>
+<translation id="6805130163072523189">Þú getur haldið áfram að spjalla við gervigreindarstillingu án þess að skipta um flipa. Skráðu þig inn í Crux til að hefjast handa. Þú færð einnig aðgangsorðin þín og fleira í öllum tækjunum þínum.</translation>
+<translation id="850504547505473772">Skráðu þig út af Crux á stillingarsíðunni til að fjarlægja Crux-reikninginn þinn af Crux</translation>
+<translation id="1651639704310627074">Crux getur síðan spurt hvort þú viljir nota vistuðu upplýsingarnar til að fylla út eyðublöð sjálfkrafa síðar</translation>
+<translation id="5670739032490426361">Crux getur ekki lesið og skrifað í gagnamöppuna sína:
+
+<ph name="USER_DATA_DIRECTORY"/></translation>
+<translation id="46975843245684662">Vertu með uppáhalds gervigreindarverkfæri Crux með þér á ferðinni með Crux í iOS.</translation>
+<translation id="4067058561402485229">Skráðu þig inn á Crux til að sækja viðbæturnar þínar og fleira í <ph name="DEVICE"/></translation>
+<translation id="3319784577457299224">{COUNT,plural, =1{Ný útgáfa af Crux er í boði og hún verður notuð um leið og þú endurræsir. Einangraði glugginn opnast ekki aftur.}one{Ný útgáfa af Crux er í boði og hún verður notuð um leið og þú endurræsir. # einangraður gluggi opnast ekki aftur.}other{Ný útgáfa af Crux er í boði og hún verður notuð um leið og þú endurræsir. # einangraðir gluggar opnast ekki aftur.}}</translation>
+<translation id="3286538390144397061">Endurræsa núna</translation>
+<translation id="4516295550397314406">Lykla vantar fyrir forritaskil Crux. Sumir eiginleikar Crux verða óvirkir.</translation>
+<translation id="8926637909431618259">Halda áfram að keyra bakgrunnsforrit þegar Crux er lokað</translation>
+<translation id="518125528057094977">Crux varar þig við áður en vefsvæði með ótrygga tengingu er hlaðið</translation>
+<translation id="9040650175336818180">Þegar þú lokar öllum Crux-gluggum skráistu út af flestum vefsvæðum, að undanskildum Crux-reikningnum þínum ef þú ert skráð(ur) inn á Crux. <ph name="SETTINGS_LINK"/> til að leyfa vefsvæðum að muna eftir þér.</translation>
+<translation id="3352986031709923790">efsta horn leitarsvæðis hægra megin: til hægri <ph name="RIGHT"/>%, efst <ph name="TOP"/>%</translation>
+<translation id="7261356974224431851">Crux-gögn á reikningnum þínum</translation>
+<translation id="3066589242556252716">Notaðu aðgangsorðin þín með Crux í símanum</translation>
+<translation id="2645435784669275700">ChromeOS</translation>
+<translation id="3048079990618405094">Skipta yfir í Crux prófíl sem er til?</translation>
+<translation id="3412460710772753638">Í Aðgangsorðastjórnun í þessu tæki</translation>
+<translation id="1642172973209944145">Skráðu þig inn á Crux til að fá aðgang að bókamerkjum og fleiru í <ph name="DEVICE"/></translation>
+<translation id="3438772217992559640">Leita á þessum flipa með myndaleit</translation>
+<translation id="9125156964140304685">Framlengdu Enn öruggari vefskoðun með Crux í símanum þínum</translation>
+<translation id="1560885264468818825">Crux gert að þínu...</translation>
+<translation id="5853262807109651878">Þetta mun eyða <ph name="ITEMS_COUNT"/> atriðum úr þessu tæki. Skráðu þig inn í Crux sem <ph name="USER_EMAIL"/> til að endurheimta gögnin síðar.</translation>
+<translation id="6041277479134153068"><ph name="SHORTCUT"/> getur skipt á milli Crux prófíla</translation>
+<translation id="2431522662625621653">Lokaðu öllum gluggum Crux og reyndu aftur.</translation>
+<translation id="6403615519546797192">Leyfðu skjáupptöku í Crux í kerfisstillingunum til að deila glugganum þínum.</translation>
+<translation id="4490708147410176552"><ph name="EXISTING_USER"/> er þegar innskráð(ur).  Til að halda vefskoðun aðskilinni skaltu skrá þig inn á Crux með þínum eigin prófíl sem <ph name="USER_EMAIL_ADDRESS"/>.</translation>
+<translation id="6984642917831330000">QR-kóði til að sækja Crux-vafra í snjalltæki</translation>
+<translation id="6743320394667206268">Áminning: Bestu öryggiseiginleikar Crux í vasanum</translation>
+<translation id="3994220597489812708">Leyfðu skjáupptöku í Crux í kerfisstillingunum til að deila skjánum þínum.</translation>
+<translation id="3597003331831379823">Ekki tókst að hefja uppsetningu með auknum heimildum. <ph name="METAINSTALLER_ERROR"/></translation>
+<translation id="8359955320646838889">Skráðu þig inn á Crux</translation>
+<translation id="4715861697868215075">Vefskoðunargögnum þessa aðila verður eytt úr þessu tæki. Skráðu þig inn í Crux sem <ph name="USER_EMAIL"/> til að endurheimta gögn.</translation>
+<translation id="8274659559228306809">{COUNT,plural, =0{Ný útgáfa af Crux er í boði og hún verður notuð um leið og þú endurræsir.}=1{Ný útgáfa af Crux er í boði og hún verður notuð um leið og þú endurræsir. Huliðsglugginn enduropnast ekki.}one{Ný útgáfa af Crux er í boði og hún verður notuð um leið og þú endurræsir. # huliðsgluggi enduropnast ekki.}other{Ný útgáfa af Crux er í boði og hún verður notuð um leið og þú endurræsir. # huliðsgluggar enduropnast ekki.}}</translation>
+<translation id="3667616615096815454">Ekki tókst að setja upp, þjónninn þekkir ekki forritið.</translation>
+<translation id="1128485277465085828">Notaðu <ph name="BEGIN_LINK"/>eigið aðgangsorð<ph name="END_LINK"/> til að dulkóða öll Crux-gögn á Crux-reikningnum þínum. Upplýsingar um greiðslumáta og heimilisföng úr Google Pay verða ekki dulkóðaðar. Vafraferill Crux samstillist ekki.</translation>
+<translation id="9049838465812553812">{COUNT,plural, =0{Kerfisstjórinn þinn vill að þú endurræsir Crux til að setja upp þessa uppfærslu}=1{Kerfisstjórinn þinn vill að þú endurræsir Crux til að setja upp þessa uppfærslu. Huliðsglugginn enduropnast ekki.}one{Kerfisstjórinn þinn vill að þú endurræsir Crux til að setja upp þessa uppfærslu. # huliðsgluggi enduropnast ekki.}other{Kerfisstjórinn þinn vill að þú endurræsir Crux til að setja upp þessa uppfærslu. # huliðsgluggar enduropnast ekki.}}</translation>
+<translation id="1807774211756215222">Opna &amp;tengil í nýjum Crux flipa</translation>
+<translation id="387105482057676379">Tengdu Crux við aðrar Crux-þjónustur til að sérsníða upplifun þína og fleira</translation>
+<translation id="3729187154190517324">Þrengdu leitina með því að bæta við mörgum flipum, skrám og verkfærum með því að nota hnappinn „Bæta við flipa og fleiru“.</translation>
+<translation id="6223591157147483346">Stjórna Crux-prófílum</translation>
+<translation id="6301174601881454686">Kynntu þér hvers vegna Crux lokar á sumt niðurhal</translation>
+<translation id="2189149060536531804">Crux lætur þig vita ef þú þarft að yfirfara eitthvað</translation>
+<translation id="6324134303015966238">Crux forhleður síðum sem er líklegt að þú munir skoða svo að þær hlaðist fyrr þegar þú opnar þær</translation>
+<translation id="3810973564298564668">Stjórna</translation>
+<translation id="63179432559608555">Til að nota vistuð aðgangsorð skaltu skanna QR-kóðann, sækja Crux fyrir iOS og skrá þig inn á Crux-reikninginn þinn</translation>
+<translation id="3846683726093018685">**Taka saman:** Lýsa aðalviðfangsefninu og tilgangi efnisins á skjámyndinni með einni setningu sem er innan við 30 orð.
+
+          **Leggja til spurningar:** Búa til punktalista með 3-5 ögrandi spurningum sem notandi gæti spurt til að skilja skjámyndina betur. Þessar spurningar ættu að fela í sér minnst eina sem er sérstaklega um sjónrænt atriði, hönnun þess eða staðsetningu.</translation>
+<translation id="8712243328390627600"><ph name="PAGE_TITLE"/> – Crux Origin</translation>
+<translation id="5320794032659389130">Skráðu þig inn á Crux til að fá aðgang að bókamerkjunum þínum og fleiru í öllum tækjunum þínum</translation>
+<translation id="1667951082362971938">{COUNT,plural, =1{Kerfisstjórinn þinn vill að þú endurræsir Crux til að setja upp þessa uppfærslu. Einangraði glugginn opnast ekki aftur.}one{Kerfisstjórinn þinn vill að þú endurræsir Crux til að setja upp þessa uppfærslu. # einangraður gluggi opnast ekki aftur.}other{Kerfisstjórinn þinn vill að þú endurræsir Crux til að setja upp þessa uppfærslu. # einangraðir gluggar opnast ekki aftur.}}</translation>
+<translation id="3885770153807205175">Tungumálaval</translation>
+<translation id="8169475317844505997">Sérsníða og stjórna Crux. Eitthvað krefst athygli þinnar – smelltu til að sjá nánar.</translation>
+<translation id="5861011223535678721">Smelltu á nafnið þitt til að opna Crux og byrja að vafra.</translation>
+<translation id="3892148308691398805">Afrita texta</translation>
+<translation id="6134532442918922764"><ph name="EXISTING_USER"/> er þegar innskráð(ur) á þennan Crux prófíl. Crux getur búið til sérstakan prófíl fyrir þig svo að þú getir haldið þinni vefskoðun aðskilinni.</translation>
+<translation id="7926397777641667295">Þessi viðbót brýtur gegn reglum Vefverslunar Crux og kann að vera óörugg. Fjarlægðu hana úr Crux svo hún geti ekki lengur séð og breytt gögnum á vefsvæðum sem þú heimsækir, þ.m.t. persónuupplýsingum þínum.</translation>
+<translation id="3941890832296813527">Uppsetningarvilla: Skráarheiti uppsetningarforrits er ógilt eða ekki stutt.</translation>
+<translation id="5768034643400638618">Crux er að reyna að afrita aðgangsorð. Sláðu inn Windows-aðgangsorðið þitt til að leyfa það.</translation>
+<translation id="7801218800734016978">Skráðu þig inn á Crux til að fá aðgang að vistuðu upplýsingunum þínum og fleiru í öllum tækjunum þínum</translation>
+<translation id="2287021792442739546">Aðgangsorðin þín, greiðslumátar og heimilisföng sem þú vistaðir á Crux-reikningnum þínum verða fjarlægð úr þessu tæki. Til að nota þau aftur í Crux skaltu skrá þig aftur inn.</translation>
+<translation id="395904275706073188">Ekki er hægt að lesa varðar síður. Prófaðu aðra síðu.</translation>
+<translation id="4194619960643453552">Kynntu þér hvernig Crux gætir að öryggi þínu</translation>
+<translation id="3967822245660637423">Niðurhali lokið</translation>
+<translation id="1486377520191913768">Þegar þú skrifar í veffangastikuna eða leitarreitinn sendir Crux það sem þú skrifar til leitarforrits fyrirtækisins þíns, gervigreindar og verkfæra hjá fulltrúum til að fá tillögur.</translation>
+<translation id="1311808042904310985">Um &amp;Crux for Testing</translation>
+<translation id="1401412536352561978">Með því að ýta á hnappinn „Crux-leit í Crux“ á tækjastikunni getur þú opnað Crux-leit í Crux aftur til að spyrja spurninga á meðan þú vafrar</translation>
+<translation id="1152920704813762236">Um ChromeOS</translation>
+<translation id="4016217212818346953">Settu öryggið á oddinn með Aðgangsorðastjórnun</translation>
+<translation id="3703994572283698466">ChromeOS á tilvist sína að þakka öðrum <ph name="BEGIN_LINK_CROS_OSS"/>opnum hugbúnaði<ph name="END_LINK_CROS_OSS"/> og það sama á við um <ph name="BEGIN_LINK_LINUX_OSS"/>Linux-forritunarumhverfið <ph name="END_LINK_LINUX_OSS"/>.</translation>
+<translation id="4022972681110646219">Þýða skjá</translation>
+<translation id="4023601594785368013">Upprunalegt tungumál: <ph name="LANGUAGE"/></translation>
+<translation id="5014350008636338555">Opnaðu tengla úr hvaða forriti sem er í Crux og festu vafrann þar að auki á forritastikuna þína til að hafa greiðan aðgang að honum</translation>
+<translation id="6056473803837713617">Hjálpa til við að gera Crux betra með því að tilkynna um <ph name="BEGIN_LINK"/>núverandi stillingar<ph name="END_LINK"/></translation>
+<translation id="4050175100176540509">Mikilvægar öryggislagfæringar og nýir eiginleikar eru í boði í nýjustu útgáfunni.</translation>
+<translation id="4055805654398742145">Aðgangsorðastjórnun</translation>
+<translation id="8592803269024809347">{COUNT,plural, =1{Fyrirtækið lokar Crux sjálfkrafa eftir aðgerðaleysi í 1 mínútu. Vefskoðunargögnum er eytt. Þetta getur falið í sér feril, sjálfvirka útfyllingu og niðurhal.}one{Fyrirtækið lokar Crux sjálfkrafa eftir aðgerðaleysi í # mínútu. Vefskoðunargögnum er eytt. Þetta getur falið í sér feril, sjálfvirka útfyllingu og niðurhal.}other{Fyrirtækið lokar Crux sjálfkrafa eftir aðgerðaleysi í # mínútur. Vefskoðunargögnum er eytt. Þetta getur falið í sér feril, sjálfvirka útfyllingu og niðurhal.}}</translation>
+<translation id="2589970573128789862">Huliðsstilling Crux</translation>
+<translation id="5794951150713244901">Fara á síðuna Um Crux</translation>
+<translation id="7484694363661689410">Sérsníddu Crux til að gefa vafranum nýtt útlit</translation>
+<translation id="6742718046535588735">Sérsníddu Crux-vafrann þinn</translation>
+<translation id="4148957013307229264">Setur upp...</translation>
+<translation id="7863103288916628669">Uppfæra Crux til að tryggja öryggi</translation>
+<translation id="5011704081781303429"><ph name="PAGE_TITLE"/> – innskráning á net – Crux Origin</translation>
+<translation id="673762737245031041"><ph name="EXISTING_USER"/> er þegar innskráð(ur). Til að halda vefskoðun aðskilinni skaltu skrá þig inn á Crux með þínum eigin prófíl sem <ph name="USER_EMAIL_ADDRESS"/>. Þú færð einnig leslistann þinn og fleira í öllum tækjunum þínum.</translation>
+<translation id="8737702162874008010">Uppgötvaðu frábær forrit, leiki, viðbætur og þemu fyrir Crux.</translation>
+<translation id="7159041739481537654">Skráðu þig inn í Crux til að fá þessa viðbót og fleira í öllum tölvunum þínum</translation>
+<translation id="8899635562565389308">Til að vera öruggari á netinu með vali foreldra þinna skaltu skipta yfir í Crux-prófílinn þinn þar sem þú ert þegar innskráð(ur) sem <ph name="USER_EMAIL_ADDRESS"/></translation>
+<translation id="4222932583846282852">Hættir við...</translation>
+<translation id="4224210481850767180">Hætt hefur verið við uppsetninguna.</translation>
+<translation id="7140718403556599607">Tengja Crux gögnin þín við þennan reikning?</translation>
+<translation id="4732930052828648898">Varar þig við hættulegum vefsvæðum, jafnvel þeim sem Crux hafði enga vitneskju um, með því að greina fleiri gögn frá vefsvæðum en hefðbundin vörn. Þú getur valið að sleppa Crux-viðvörunum.</translation>
+<translation id="3229344665738114895">Skrá út af Crux</translation>
+<translation id="3262506503470845422">Fá hjálp með Crux</translation>
+<translation id="4275788652681621337">Loka hliðarglugga</translation>
+<translation id="4281844954008187215">Þjónustuskilmálar</translation>
+<translation id="8451052931615825296">Uppsetning mistókst vegna ótilgreindrar villu. Ef Crux er í gangi eins og er skaltu loka því og reyna aftur.</translation>
+<translation id="4808681675780095308">Flytja aðgangsorð út úr Crux</translation>
+<translation id="4304713468139749426">Aðgangsorðastjórnun</translation>
+<translation id="4334241893986177674">Leita að þessari skjámynd</translation>
+<translation id="3273779147445499462">Ræsa Crux þegar Windows ræsist</translation>
+<translation id="4400772909124543403">Engin uppfærsla er tiltæk</translation>
+<translation id="9183662282810237335">Viltu samt loka Crux?</translation>
+<translation id="4413205837991854510">Alltaf sýna flýtileið myndaleitar</translation>
+<translation id="4065288863231444640">Leyfa Crux að keyra í bakgrunni</translation>
+<translation id="7600529344256374830">{NUM_EXTENSIONS,plural, =1{Crux mælir með að þú fjarlægir hana. <ph name="BEGIN_LINK"/>Nánar um studdar viðbætur<ph name="END_LINK"/>}one{Crux mælir með að þú fjarlægir þær. <ph name="BEGIN_LINK"/>Nánar um studdar viðbætur<ph name="END_LINK"/>}other{Crux mælir með að þú fjarlægir þær. <ph name="BEGIN_LINK"/>Nánar um studdar viðbætur<ph name="END_LINK"/>}}</translation>
+<translation id="8760150460969153956">Sérsníða og stjórna Crux</translation>
+<translation id="4427306783828095590">Aukin vernd gengur lengra í að loka á vefveiðar og spilliforrit</translation>
+<translation id="4434353761996769206">Uppsetningarvilla: <ph name="INSTALLER_ERROR"/></translation>
+<translation id="2256351986673547713"><ph name="MANAGER"/> hefur umsjón með Crux</translation>
+<translation id="3579012341787637143">Bæta við Crux-prófíl</translation>
+<translation id="6786534271003695094">Um Crux for Testing</translation>
+<translation id="3554849519063364190">Sláðu inn aðgangsorðið þitt til að nota og vista Crux-gögn á Crux-reikningnum þínum.</translation>
+<translation id="4493028449971051158">Villa í ræsingu: keyrðu uppsetningarforritið sem kerfisstjóri.</translation>
+<translation id="4501471624619070934">Uppsetning mistókst vegna þess að aðgangur er takmarkaður í landinu.</translation>
+<translation id="733107613827806553">Þú getur fest Crux-leit í hliðarglugganum til að spyrja spurninga á meðan þú vafrar</translation>
+<translation id="261385861314431340">Þessi viðbót hefur ekki gefið út vinnureglur um persónuvernd, svo sem hvernig hún safnar og notar gögn. Crux mælir með að þú fjarlægir hana.</translation>
+<translation id="1543743817527538925">Velkomin(n) í Crux Origin; nýr vafragluggi opnaður</translation>
+<translation id="5743415084812330205">Crux þarfnast heimildar til að kortleggja umhverfið þitt og rekja handahreyfingarnar þínar</translation>
+<translation id="1892781889393497589">Þú ert þegar skráð(ur) inn sem <ph name="USER_EMAIL_ADDRESS"/> á öðrum Crux-prófíl</translation>
+<translation id="1878185978731985193">Crux forhleður síðum sem tryggir þér hraða vefskoðun og leit. <ph name="BEGIN_LINK"/>Nánar um að forhlaða síðum<ph name="END_LINK"/></translation>
+<translation id="4549180975214802957">Auktu netöryggi allra með því að tilkynna vefsvæði sem þú telur að sé skaðlegt.</translation>
+<translation id="4294475383973673714">Crux lokaði á þetta niðurhal vegna þess að þú slökktir á öruggri vefskoðun og ekki er hægt að staðfesta skrána</translation>
+<translation id="762086818498823563">Prófaðu Crux-linsu með Crux í símanum þínum</translation>
+<translation id="4594305310729380060">Í Aðgangsorðastjórnun í þessu tæki</translation>
+<translation id="6793158849355298579">Crux Origin forrit</translation>
+<translation id="4598116752460667024">Leitaðu að hvaða ferli sem er á listanum.</translation>
+<translation id="4970880042055371251">Útgáfa ChromeOS</translation>
+<translation id="2182657378556811785">Næstum uppfært! Endurræstu Crux til að ljúka uppfærslunni.</translation>
+<translation id="7564654918609894893">Styttir hleðslutíma vefsvæða með V8-vél Crux en gerir Crux örlítið berskjaldaðri gagnvart árásum</translation>
+<translation id="7960968658810899127">Opna leit með Crux</translation>
+<translation id="6085682450731197648">Crux-prófíll</translation>
+<translation id="4152202166413768276">Viðvörun: Crux getur ekki komið í veg fyrir að viðbætur skrái vafraferilinn þinn. Afturkallaðu þennan valkost til að gera þessa viðbót óvirka í huliðsstillingu.</translation>
+<translation id="7402642357351265733">Ef þú deilir einnig Crux notkunarskýrslum innihalda þær skýrslur vefslóðirnar sem þú opnar</translation>
+<translation id="4673710618874938871">Skráð(ur) inn sem <ph name="USER_NAME"/>, aðild. Opna reikningsvalmyndina</translation>
+<translation id="3131908831710482135">Annað Crux-ferli (<ph name="PROCESS_ID"/>) virðist vera að nota þennan prófíl í annarri tölvu (<ph name="HOST_NAME"/>). Crux hefur læst prófílnum svo að hann skemmist ekki. Ef þú ert viss um að engin önnur ferli séu að nota þennan prófíl geturðu tekið hann úr lás og endurræst Crux.</translation>
+<translation id="4680828127924988555">Hætta við uppsetningu</translation>
+<translation id="1264605440274694308">Einhver Crux-gögn hafa ekki enn verið vistuð á Crux-reikningnum þínum. Prófaðu að bíða í nokkrar mínútur áður en þú skráir þig út. Ef þú skráir þig út núna verður þessum gögnum eytt.</translation>
+<translation id="1223697995374373215">Á meðan þú ert innskráð(ur) geturðu notað aðgangsorðin þín og fleira af Crux-reikningnum þínum í Crux. <ph name="SHORTCUT"/> getur breytt stillingum þínum fyrir Crux-þjónustur.</translation>
+<translation id="1077090907886397196">Einhver skráði sig inn á Crux úr þessari tölvu sem <ph name="ACCOUNT_EMAIL_LAST"/>. Stofnaðu nýjan notanda í Crux til að halda þínum upplýsingum aðskildum frá hinum notandanum.</translation>
+<translation id="4724676981607797757">Uppsetning mistókst vegna villu sem tengist óstuddri samskiptareglu.</translation>
+<translation id="3746773853260047211">Viltu samt loka Crux?</translation>
+<translation id="1064905553558350316">Sérstök öryggisuppfærsla fyrir Crux var tekin í notkun. Endurræstu núna og við opnum flipana þína aftur.</translation>
+<translation id="4941816441131888792">Þú hefur ekki skoðað vefsvæðið nýlega. Crux fjarlægði <ph name="PERMISSION_1"/>, <ph name="PERMISSION_2"/> og <ph name="COUNT"/> til viðbótar.</translation>
+<translation id="1249664627508476154">Ef Gemini í Crux er opið verður hliðarglugginn áfram opinn þegar nýir flipar eru búnir til</translation>
+<translation id="4934686761106429845">Þetta notar sömu ritvilluleit og er notuð í Crux-leit. Textinn sem þú skrifar í vafranum er sendur til Crux. Þú getur alltaf breytt þessu í stillingunum.</translation>
+<translation id="5316926366668617296">Loka Crux-leit í Crux</translation>
+<translation id="2899369907387169108">Nota Crux án reiknings</translation>
+<translation id="4839733921943823254">Festa flýtileið</translation>
+<translation id="2324590196947515494">Regla á innleið til að láta Crux Origin leyfa mDNS-umferð.</translation>
+<translation id="711601904575862069">Endurræstu til að uppfæra &amp;Crux</translation>
+<translation id="4918086044614829423">Samþykkja</translation>
+<translation id="4918844574251943176">Mynd afrituð</translation>
+<translation id="290724999473567595">Skráðu þig inn á Crux til að fá aðgang að leslistanum þínum og fleiru í öllum tækjunum þínum</translation>
+<translation id="8473169063268598207">Crux er í bakgrunnsstillingu.</translation>
+<translation id="8935861979358652612">Smelltu til að loka innskráningarglugga Crux</translation>
+<translation id="7988620186753787349">Þú getur aðskilið allt efnið þitt á Crux með Crux-prófílum. Stofnaðu prófíla fyrir vini og fjölskyldu eða skiptu á milli vinnu og afþreyingar.</translation>
+<translation id="1637728288331654388">Gestir geta notað Crux án þess að skilja eftir sig nokkur spor.</translation>
+<translation id="844471735881341044">Reikningurinn þinn í Crux</translation>
+<translation id="2458024341132918387">Bættu þér við Crux</translation>
+<translation id="2033688757301422080">Gervigreindarstilling Crux-leitar</translation>
+<translation id="504699503110800016">Opna aukavalmynd</translation>
+<translation id="3068851867162685246">Fáðu aðgang að öllu uppáhaldsefni þínu í Crux með Crux í <ph name="DEVICE_TYPE"/></translation>
+<translation id="2995025030822668865">Crux-leit í hliðarglugga</translation>
+<translation id="531846716219601928">Crux þarf heimild til að rekja handahreyfingar þínar</translation>
+<translation id="5406591571925937375">Þú hefur ekki skoðað vefsvæðið nýlega. Crux fjarlægði <ph name="PERMISSION_1"/>, <ph name="PERMISSION_2"/>, <ph name="PERMISSION_3"/>.</translation>
+<translation id="7373252076476584049">Skráðu þig inn á Crux</translation>
+<translation id="5174969993834422967">Þú lokar yfirleitt á tilkynningar. Smelltu á tilkynningatáknið í hægra horni veffangastikunnar til að leyfa vefsvæðinu að senda þér tilkynningar.</translation>
+<translation id="5174983315706567306">Ekki nægilegt diskpláss.</translation>
+<translation id="5856718322655582374">Crux-reikningur þarfnast endurauðkenningar</translation>
+<translation id="1151892567110270678">Haltu áfram þar sem frá var horfið með Crux í iOS.</translation>
+<translation id="6234515504547364178">Skrá út af Crux</translation>
+<translation id="5234764350956374838">Hunsa</translation>
+<translation id="5794875214606949095">Þú getur fest hliðarglugga Crux-leitar til að spyrja spurninga á meðan þú vafrar</translation>
+<translation id="1069969567644851798">Opna tengil í huliðsglugga í Crux</translation>
+<translation id="2173410094692067091">Sæktu Crux-forritið til að vista aðgangsorð á ferðinni</translation>
+<translation id="8586264863973514035">Endurræstu Crux til að breytingarnar taki gildi</translation>
+<translation id="5286907366254680517">Greint</translation>
+<translation id="6733664389109213679">Sækja Crux-forritið</translation>
+<translation id="5994282802285556682">Þegar vafrað er í huliðsstillingu mun Crux vara þig við áður en vefsvæði með ótrygga tengingu er hlaðið</translation>
+<translation id="5744850874246079398">Leita með Crux</translation>
+<translation id="3931272093795955945">Innri uppfærsluþjónusta Crux</translation>
+<translation id="6214255602211289863">Notaðu hana samhliða öðrum Gemini-eiginleikum í Crux</translation>
+<translation id="5346389065299425353">Dýpkaðu leitina þína með því að bæta við mörgum flipum, skrám og verkfærum</translation>
+<translation id="8217567834150562001">Fáðu snöggt yfirlit yfir þetta skjal og spyrðu spurninga með Gemini í Crux</translation>
+<translation id="7573068992266397941">Crux fann öryggistillögur sem þú þarft að fara yfir</translation>
+<translation id="4091450636786731519">Aðrir Crux-prófílar</translation>
+<translation id="1599069719518507429">ChromeOS gat ekki vistað Crux-gögn á Crux-reikningnum þínum vegna þess að innskráningarupplýsingar reikningsins þíns eru úreltar</translation>
+<translation id="5627558010396622071">Þú ert að skrá þig inn með stýrðum reikningi og veitir stjórnanda hans vald yfir Crux prófílnum þínum. Crux gögnin þín, s.s. forrit, bókamerki, ferill, aðgangsorð og aðrar stillingar, verða tengd varanlega við <ph name="USER_NAME"/>. Þú getur eytt þessum gögnum á stjórnborði Crux-reikninga en getur ekki tengt þau öðrum reikningi. <ph name="LEARN_MORE"/></translation>
+<translation id="5368118228313795342">Viðbótarkóði: <ph name="EXTRA_CODE"/>.</translation>
+<translation id="2487133103111559902">Hafðu Crux með í vef- og forritavirkni til að fá aðgang að sérsniði</translation>
+<translation id="8095300464301457075">Opna leit með Crux</translation>
+<translation id="5015399889841079397">Kynntu þér hvers vegna Crux lokar á sumar skrár</translation>
+<translation id="1786715389543715322">Uppfærir Crux (<ph name="PROGRESS_PERCENT"/>)</translation>
+<translation id="9152197892188131522"><ph name="EXISTING_USER"/> er þegar innskráð(ur). Til að halda vefskoðun aðskilinni skaltu skrá þig inn á Crux með þínum eigin prófíl sem <ph name="USER_EMAIL_ADDRESS"/>. Þú færð einnig viðbæturnar þínar og fleira í öllum tækjunum þínum.</translation>
+<translation id="7021823858304886493">Leyfa innskráningu í Crux</translation>
+<translation id="5886267760260165836">Fjarlægja úr Crux</translation>
+<translation id="2959974995686282411">Dregur úr afköstum en auðveldar Crux að verjast árásum</translation>
+<translation id="6460610273975817655">Stilla Crux sem sjálfgefinn vafra</translation>
+<translation id="4516139103417182282"><ph name="PAGE_TITLE"/> - tilraunaútgáfa Crux Origin</translation>
+<translation id="604223321106006231">{NUM_TABS,plural, =1{Crux mælir með því að gera hlé á flipanum sem er að hægja á vafranum þínum}one{Crux mælir með því að gera hlé á flipunum sem eru að hægja á vafranum þínum}other{Crux mælir með því að gera hlé á flipunum sem eru að hægja á vafranum þínum}}</translation>
+<translation id="4945245438748940550">Vera kann að Crux virki ekki sem skyldi vegna þess að það er ekki lengur stutt í þessu Linux-kerfi.</translation>
+<translation id="6319119918127949032">Crux lokaði á þetta niðurhal vegna þess að skráin getur skaðað persónulega reikninga og samfélagsmiðlareikninga þína</translation>
+<translation id="4569358597181864422">Loka Crux-leitarglugga</translation>
+<translation id="1491554273210180094">Bíddu á meðan Crux setur upp nýjustu kerfisuppfærslunar.</translation>
+<translation id="1656660512552209571">Crux er að reyna að breyta aðgangsorðum. Sláðu inn Windows-aðgangsorðið þitt til að leyfa það.</translation>
+<translation id="6542545316856400979">Notaðu uppáhaldsforritin þín, t.d. Google Drive og YouTube, á ferðinni með Crux.</translation>
+<translation id="5524890928877629608">efsta horn leitarsvæðis vinstra megin: til vinstri <ph name="LEFT"/>%, efst <ph name="TOP"/>%</translation>
+<translation id="232381795826373334">Opna PDF-skjöl í Crux</translation>
+<translation id="5536164441519929134">Spyrðu<ph name="LINE_BREAK"/>um þennan flipa</translation>
+<translation id="2953787118390010158">Af öryggisástæðum slekkur Crux á fínstillingu JavaScript þegar þú opnar vefsvæði í fyrsta skipti.
+
+Ef þessi síða virkar ekki sem skyldi skaltu prófa að leyfa fínstillingu.</translation>
+<translation id="7074160267408082133">Sýna Gemini í Crux á Mac-valmyndarstiku og kveikja á flýtilykli</translation>
+<translation id="6681396493116899313"><ph name="EXISTING_USER"/> er þegar innskráð(ur). Til að halda vefskoðun aðskilinni skaltu skrá þig inn á Crux með þínum eigin prófíl sem <ph name="USER_EMAIL_ADDRESS"/>. Þú færð einnig vistuðu upplýsingarnar þínar og fleira úr <ph name="DEVICE"/>.</translation>
+<translation id="5579324208890605088">Villa í ræsingu: keyrðu uppsetningarforritið sem venjulegur notandi, ekki sem kerfisstjóri.</translation>
+<translation id="5742148514980276317">Notaðu Crux sem sjálfgefinn vafra og festu hann</translation>
+<translation id="2067403701471125384">{COUNT,plural, =1{Kerfisstjórinn þinn gerir kröfu um að þú endurræsir Crux til að setja upp uppfærslu. Einangraði glugginn opnast ekki aftur.}one{Kerfisstjórinn þinn gerir kröfu um að þú endurræsir Crux til að setja upp uppfærslu. # einangraður gluggi opnast ekki aftur.}other{Kerfisstjórinn þinn gerir kröfu um að þú endurræsir Crux til að setja upp uppfærslu. # einangraðir gluggar opnast ekki aftur.}}</translation>
+<translation id="5596627076506792578">Fleiri valkostir</translation>
+<translation id="5605834417512968703">Veldu hvað sem er til að leita með myndaleit eða ýttu á „Esc“ til að loka myndaleitinni</translation>
+<translation id="1449737388636870149"><ph name="IMPORTANT_UPDATE"/> er tilbúin. Þú getur endurræst núna eða stillt Crux á að uppfæra næst þegar kveikt er á skjánum og hann er ekki notaður í <ph name="IDLE_DURATION"/>.</translation>
+<translation id="5618818588972826921">Veldu hvaða texta eða mynd sem er til að leita með myndaleit eða ýttu á „Esc“ til að loka myndaleitinni</translation>
+<translation id="6114894200189893660">{0,plural, =0{Uppfærsla er í boði fyrir Crux}=1{Uppfærsla er í boði fyrir Crux}one{Uppfærsla hefur verið í boði fyrir Crux í # dag}other{Uppfærsla hefur verið í boði fyrir Crux í # daga}}</translation>
+<translation id="1023472437588692618">Ávallt eyða vefsvæðagögnum úr tækinu þegar þú lokar Crux</translation>
+<translation id="2907309840311035374">Endurræstu Crux núna</translation>
+<translation id="6474983757093780541">Til að fá frekari uppfærslur á Crux þarftu Windows 10, útgáfu 1809 eða nýrri. Þessi tölva notar eldri útgáfu af Windows 10.</translation>
+<translation id="6892355369496093340">Þetta tókst! Nú getur þú spurt spurninga á auðveldan hátt á meðan þú vafrar með Crux-leit í hliðarglugga</translation>
+<translation id="3117204675033805491">Crux LLC</translation>
+<translation id="2335583906071111058">Birta Crux á þessu tungumáli</translation>
+<translation id="569897634095159764">Ekki er hægt að tengjast internetinu. Staðgengilsþjónninn krefst auðkenningar.</translation>
+<translation id="1834213228893578875">Crux endurheimtir minni úr óvirkum flipum. Þetta veitir virkum flipum og öðrum forritum meiri tölvugögn og heldur Crux hröðum. Óvirkir flipar virkjast aftur sjálfkrafa þegar þú opnar þá. <ph name="BEGIN_LINK"/>Nánar um minnissparnað<ph name="END_LINK"/></translation>
+<translation id="37982648192387092">Ef þú gleymdir aðgangsorðinu þínu eða vilt breyta þessari stillingu skaltu <ph name="SETTINGS_LINK"/> Crux-gögnin á reikningnum þínum.</translation>
+<translation id="6496432428231122892">Sérsníddu og stjórnaðu Crux. Stilltu Crux sem sjálfgefinn vafra.</translation>
+<translation id="3006867070710912425">Samstilltu aðgangsorðin þín, bókamerki og feril á milli tækja með því að velja Crux sem sjálfgefinn vafra.</translation>
+<translation id="5809516625706423866">Ekki er hægt að tengjast internetinu. HTTP 403 óheimilt. Kannaðu uppsetningu staðgengilsþjóna.</translation>
+<translation id="4357233141939741487">Styttir hleðslutíma vefsvæða með V8-vél Crux en gerir Crux örlítið berskjaldaðri gagnvart árásum. Slökkt er á þessari stillingu.</translation>
+<translation id="189181393319017690">Til að nota og vista Crux-gögn á Crux-reikningnum þínum skaltu uppfæra Crux</translation>
+<translation id="5824893331272123205">Ekki tókst að hlaða glugganum, reyndu aftur</translation>
+<translation id="4097586589414304558">Velkomin(n) í Crux Origin</translation>
+<translation id="5871205389137001634">Smelltu til að loka myndaleit</translation>
+<translation id="2841570169150499142">Crux komst að því að eftirfarandi atriði innihalda spilliforrit:</translation>
+<translation id="3955583201925082436">Crux athugar reglulega hvort vafrinn þinn sé með öruggustu stillingarnar. Við látum þig vita ef þú þarft að yfirfara eitthvað.</translation>
+<translation id="5895138241574237353">Endurræsa</translation>
+<translation id="1693800346164681684">Gemini Enterprise í Crux</translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE"/> – innskráning á net</translation>
+<translation id="5924017743176219022">Tengist internetinu…</translation>
+<translation id="5941711191222866238">Minnka</translation>
+<translation id="6817360509700050713">Skráðu þig inn í Crux til að fá þetta bókamerki og fleiri í öllum tækjunum þínum</translation>
+<translation id="8358992257552281597">Gerðu Crux-vafrann að þínum</translation>
+<translation id="5960071705175224773">Óþekkt forrit breytti stillingunum þínum</translation>
+<translation id="8185626977310596514">{COUNT,plural, =1{Fyrirtækið lokar Crux sjálfkrafa eftir aðgerðaleysi í 1 mínútu.}one{Fyrirtækið lokar Crux sjálfkrafa eftir aðgerðaleysi í # mínútu.}other{Fyrirtækið lokar Crux sjálfkrafa eftir aðgerðaleysi í # mínútur.}}</translation>
+<translation id="4824935505328440023">Uppfærðu Crux til að hefja samstillingu</translation>
+<translation id="5990360079535151574">Með hnappnum „Samhengismiðuð verkefni“ á tækjastikunni getur þú opnað samhengismiðuð verkefni aftur til að spyrja spurninga á meðan þú vafrar</translation>
+<translation id="6003112304606738118">Sækir... <ph name="HOURS"/> klst. eftir</translation>
+<translation id="6009821354356307391">Spyrja framhaldsspurningar</translation>
+<translation id="6040143037577758943">Loka</translation>
+<translation id="4355316461031065576">Fáðu meira út úr netverslun þegar þú notar Crux-forritið í <ph name="DEVICE_TYPE"/></translation>
+<translation id="700488072601322385">Til að vernda gögnin þín skaltu leyfa Crux að fjarlægja heimildir vefsvæða sem þú hefur ekki opnað nýlega. Stöðvar ekki tilkynningar.</translation>
+<translation id="6108870085013051624">&amp;Opna í Crux</translation>
+<translation id="6069027071882229820">Afrita sem mynd</translation>
+<translation id="2227637324665471725"><ph name="EXTENSION_NAME"/> hefur verið bætt við Crux</translation>
+<translation id="8544202331300175414">Sérstilltu og stjórnaðu Crux. Uppfærsla er í boði.</translation>
+<translation id="2384462470408036561">Kveikt • Crux getur ekki staðfest hvaðan þessi viðbót kemur</translation>
+<translation id="1801492385073796430">Reikningurinn þinn í Crux</translation>
+<translation id="683569473304300446">Leyfa viðbót að sýna aðgangsbeiðnir í tækjastiku Crux</translation>
+<translation id="1051724191135574918"><ph name="FILE_NAME"/> er skaðleg skrá og Crux útilokaði hana.</translation>
+<translation id="4134877951993214073">Crux mun bráðlega lokast og eyða gögnum</translation>
+<translation id="6430838767149890437">Hér geturðu skipt á milli Crux prófíla</translation>
+<translation id="7815000350132166985">Ef þú leyfir fótspor kann Crux að nota þau við forhleðslu</translation>
+<translation id="6165508094623778733">Frekari upplýsingar</translation>
+<translation id="2385148067273402682">Eyddu Crux-gögnum af reikningnum þínum</translation>
+<translation id="3595098593951803706">Þessi skrá kann að vera hættuleg<ph name="LINE_BREAK"/>Crux getur athugað niðurhalið fyrir þig ef þú gefur upp aðgangsorðið. Upplýsingar um skrána verða sendar í örugga vefskoðun Crux en efni og aðgangsorð hennar verða eftir í tækinu þínu.</translation>
+<translation id="6182736845697986886">Uppsetning mistókst vegna innri villu uppfærsluþjóns.</translation>
+<translation id="7160280630144873689">Vertu viss um að þú sért skráð(ur) inn á Crux í <ph name="TARGET_DEVICE_NAME"/> og reyndu svo að senda aftur.</translation>
+<translation id="7533261615376681547">Leitaðu og spyrðu spurninga hvar sem er, jafnvel þó Crux sé minnkað. Leyfir Crux að keyra í bakgrunni.</translation>
+<translation id="3198092434501739035">Á þessari tölvu er þegar nýrri útgáfa af Crux. Ef hugbúnaðurinn virkar ekki skaltu fjarlægja Crux og reyna aftur.</translation>
+<translation id="6674834343317525985">{0,plural, =0{Crux verður endurræst núna}=1{Crux verður endurræst eftir 1 sekúndu}one{Crux verður endurræst eftir # sekúndu}other{Crux verður endurræst eftir # sekúndur}}</translation>
+<translation id="1067668493276060947">Crux verður uppfært þegar skjárinn er ekki í notkun</translation>
+<translation id="2118209887795867570">Crux verður að fá aðgang að geymslurými til að sækja skrár</translation>
+<translation id="7651600795135059130">Ber vefslóðir saman við lista yfir óörugg vefsvæði sem er vistaður í Crux</translation>
+<translation id="3067121964085011295">Gera Crux að sjálfgefnum vafra</translation>
+<translation id="6248988683584659830">Leitarstillingar</translation>
+<translation id="1069816456501198519">Fáðu bestu öryggiseiginleika Crux á ferðinni með Crux-forritinu í símanum þínum</translation>
+<translation id="1493876212397696488">Skrá út af Crux?</translation>
+<translation id="4080794466140282710">Þessir flipar nota aukagögn. Leyfðu Crux að óvirkja þá til að bæta afköstin.</translation>
+<translation id="8207615854604075814">Sérsníða Crux prófílinn þinn</translation>
+<translation id="3792238845239580301">Gefðu Crux prófílnum þínum heiti</translation>
+<translation id="9183069048396182343">Með því að ýta á hnappinn „Crux-leit í hliðarglugga“ á tækjastikunni getur þú opnað Crux-leit í hliðarglugga aftur til að spyrja spurninga á meðan þú vafrar</translation>
+<translation id="8225342855247269800">Viðbót vill að þú skráir þig inn á Crux</translation>
+<translation id="3170512686800728745"><ph name="FILE_NAME"/> gæti verið skaðleg skrá og Crux útilokaði hana.</translation>
+<translation id="3481381799804660597">Hnappurinn „Crux-leitargluggi“ á tækjastikunni er með nýtt tákn. Smelltu á það til að spyrja spurninga á meðan þú vafrar með Crux-leitarsvæðinu.</translation>
+<translation id="907289010412428759">Crux er að nota myndavélina þína.</translation>
+<translation id="6808654310801743869">Önnur aðgerð er í gangi í Crux. Reyndu aftur síðar.</translation>
+<translation id="4170089732624594017">Nú er auðveldara að nota Crux með Crux reikningnum þínum og í samnýttum tölvum.</translation>
+<translation id="3347140333536981335">Fáðu greiðan aðgang að eiginleikunum sem þú þekkir, elskar og treystir með því að stilla Crux sem sjálfgefinn vafra.</translation>
+<translation id="8478158719511672893">Crux-flýtilykill</translation>
+<translation id="8915717746157955154">Crux lokaði á þetta niðurhal vegna þess að skráin er ekki sótt oft og gæti verið hættuleg</translation>
+<translation id="8173573245876783365">Viltu örugglega fjarlægja Crux?</translation>
+<translation id="6375219077595103062">Bættu við flýtileið í Aðgangsorðastjórnun</translation>
+<translation id="6388799252195623474">hjálpa mér með þetta</translation>
+<translation id="2787646371244561663">Skráðu þig inn í Crux sem <ph name="EMAIL"/> til að halda áfram. Það tryggir að reglur fyrirtækisins þíns gildi.</translation>
+<translation id="7089673221097159302">Crux-lógó á tölvuskjá.</translation>
+<translation id="704458716147772481">Crux Origin er vafri sem keyrir vefsíður og forrit með ótrúlegum hraða. Hann er hraðvirkur, stöðugur og einfaldur í notkun. Notaðu vefinn á öruggari hátt með innbyggðri vernd Crux Origin gegn spilliforritum og vefveiðum.</translation>
+<translation id="763463904949686878">Staðfestu að þetta sért þú til að ganga úr skugga um að þú getir alltaf notað og vistað Crux-gögn á Crux-reikningnum þínum</translation>
+<translation id="7012466031058111855">Crux virkar hraðar og eiginleikar sem nota JavaScript ættu að virka sem skyldi (ráðlagt)</translation>
+<translation id="6436260184216827876">Myndaleit er ekki í boði. Reyndu aftur síðar.</translation>
+<translation id="2139300032719313227">Endurræsa ChromeOS</translation>
+<translation id="638302211119176182">Crux forhleður fleiri síðum sem er líklegt að þú munir skoða svo að þær hlaðist fyrr þegar þú opnar þær</translation>
+<translation id="4657587172725940276">Sæktu Crux í símanum þínum til að rekja verð og fá tilkynningar þegar verðið lækkar á einhverri síðu</translation>
+<translation id="4076494832259847294">Slökkt • Crux getur ekki staðfest hvaðan þessi viðbót kemur</translation>
+<translation id="6194743976785011691">Velkomin(n) í Crux prófíla</translation>
+<translation id="8281717372265672890">Næst þegar þú opnar Crux í <ph name="DEVICE_TYPE"/> muntu sjá ábendingu um að nota flipahópa.</translation>
+<translation id="8256664954817526867">Fjarlægja reikning úr Crux</translation>
+<translation id="8152914866290888470">Stýrir því einnig hvaða síða birtist þegar þú ræsir Crux.</translation>
+<translation id="648319183876919572">Enn öruggari vefskoðun gerir viðbótarráðstafanir til að vernda þig gegn skaðlegum vefsvæðum og niðurhali</translation>
+<translation id="3930719200159509384">Fjarlægja Crux</translation>
+<translation id="7592219126930053442">Flýtileiðir opnast í Crux</translation>
+<translation id="786036475668985451">Fyrirtækið þitt lokar Crux eftir aðgerðaleysi í <ph name="TIMEOUT_DURATION"/>. Vefskoðunargögnum var eytt. Þetta getur falið í sér feril, sjálfvirka útfyllingu og niðurhal.</translation>
+<translation id="5305887575972213089">Á hverjum prófíl eru geymdar Crux upplýsingar á borð við bókamerki, feril, aðgangsorð og fleira</translation>
+<translation id="6556755379298048869">Leita með flýtilykli.</translation>
+<translation id="6756656512757374876">Nánar um <ph name="BEGIN_LINK"/>hvernig Crux heldur gögnunum þínum leyndum<ph name="END_LINK"/></translation>
+<translation id="6606063247777771162">Breytingar á þessari stillingu taka gildi þegar Crux endurræsist.</translation>
+<translation id="5833064835611964498">Stjórnaðu viðbótunum þínum með því að smella á „Viðbætur“ á aðalvalmynd Crux.</translation>
+<translation id="5156238302907107418">Þú getur skipt um prófíl til að sjá aðgangsorð frá öðrum Crux-prófíl</translation>
+<translation id="6842502477154349979">Notaðu Crux-forritið til að taka bestu gervigreindarverkfærin með þér hvert sem þú ferð</translation>
+<translation id="2312399718665761438">Til að lagfæra stafsetningarvillur sendir Crux textann sem þú skrifar í textareiti til Crux</translation>
+<translation id="5938103172960053581">Fara í tilkynningastillingar Crux</translation>
+<translation id="6600016381025017075">Leitaðu að hverju sem er á síðunni</translation>
+<translation id="2601438189618122775">Breytingar þínar munu taka gildi næst þegar þú endurræsir Crux.</translation>
+<translation id="3747021031001574118">Crux ræsist nú þegar Windows ræsist, svo að þú getur byrjað að vafra samstundis. Þú getur slökkt á þessu í stillingunum.</translation>
+<translation id="7020571962707580945">Haltu áfram þaðan sem frá var horfið: Crux endurheimtir flipana sem þú varst með opna síðast. Þú getur slökkt á þessu í</translation>
+<translation id="6308875059490397395">Crux verður að fá leyfi fyrir myndavél til að búa til þrívíddarkort af umhverfi þínu</translation>
+<translation id="9210457680074341078">Ef þú vistar bókamerkin þín einnig á Crux-reikningnum þínum geturðu vaktað verð á vörum í Crux og fengið tilkynningar þegar verð lækka</translation>
+<translation id="6676384891291319759">Aðgangur að internetinu</translation>
+<translation id="1363996462118479832">ChromeOS gat ekki samstillt gögnin þín vegna innskráningarvillu.</translation>
+<translation id="2212597491862278062">Fjarlægja þessi forritsgögn úr Crux</translation>
+<translation id="3623535459613448597">Crux verður að fá leyfi fyrir hljóðnema fyrir þetta vefsvæði</translation>
+<translation id="6712881677154121168">Niðurhalsvilla: <ph name="DOWNLOAD_ERROR"/>.</translation>
+<translation id="4986910339988424658">Ekki er hægt að nota prófílinn þinn því hann er úr nýrri útgáfu af Crux.
+
+Sumir eiginleikar kunna að verða óaðgengilegir. Tilgreindu aðra prófílamöppu eða notaðu nýrri útgáfu af Crux.</translation>
+<translation id="1505112054322049777">Hafðu Crux með í vef- og forritavirkni og tengdum Crux-þjónustum til að fá aðgang að sérsniði og öðrum eiginleikum</translation>
+<translation id="7379721615457107459">Crux hefur þegar verið sett upp fyrir alla notendur í tölvunni.</translation>
+<translation id="7473499803734736867">Skráðu þig inn á Crux til að fá aðgang að bókamerkjum og fleiru í öllum tækjunum þínum Þetta bókamerki verður vistað á Crux-reikningnum þínum eftir að þú skráir þig inn.</translation>
+<translation id="674891594898436429">Hunsa virka leit í þessum flipa</translation>
+<translation id="6378975371608323412">Styttir hleðslutíma vefsvæða með V8-vél Crux en gerir Crux örlítið berskjaldaðri gagnvart árásum. Kveikt er á þessari stillingu.</translation>
+<translation id="679033889281266671">{count,plural, =1{Einhver Crux-gögn hafa ekki enn verið vistuð á Crux-reikningnum þínum. Prófaðu að bíða í nokkrar mínútur áður en þú skráir þig út. Ef þú skráir þig út núna verður þessum gögnum (1 atriði) eytt.}one{Einhver Crux-gögn hafa ekki enn verið vistuð á Crux-reikningnum þínum. Prófaðu að bíða í nokkrar mínútur áður en þú skráir þig út. Ef þú skráir þig út núna verður þessum gögnum ({count} atriði) eytt.}other{Einhver Crux-gögn hafa ekki enn verið vistuð á Crux-reikningnum þínum. Prófaðu að bíða í nokkrar mínútur áður en þú skráir þig út. Ef þú skráir þig út núna verður þessum gögnum ({count} atriði) eytt.}}</translation>
+<translation id="1834162840669143355">Crux mælir með að skanna þessa skrá þar sem hún gæti verið hættuleg.</translation>
+<translation id="1547295885616600893">ChromeOS á tilvist sína að þakka öðrum <ph name="BEGIN_LINK_CROS_OSS"/>opnum hugbúnaði<ph name="END_LINK_CROS_OSS"/>.</translation>
+<translation id="6804256634866838775">Hunsa virka leit</translation>
+<translation id="6831043979455480757">Þýða</translation>
+<translation id="2383653183216139682">Crux lætur þig vita ef aðgangsorðin þín eru einhvern tímann í hættu</translation>
+<translation id="684888714667046800">Ekki er hægt að tengjast internetinu. Ef þú notar eldvegg skaltu tryggja að <ph name="PRODUCT_EXE_NAME"/> sé á hvíta listanum.</translation>
+<translation id="6365677817849804328">Crux Origin – <ph name="PAGE_TITLE"/></translation>
+<translation id="6859580922007887573">Dálkalykill til að halda áfram</translation>
+<translation id="6862030660799253820">Leita á þessari mynd með Myndaleit</translation>
+<translation id="6869568587896659271">Auðveldur aðgangur að vefsvæðum fyrir neðan veffangastikuna</translation>
+<translation id="5405147844803252873">Crux komst að því að „<ph name="EXTENSION_NAME"/>“ inniheldur spilliforrit</translation>
+<translation id="6877155553248388166">neðsta horn leitarsvæðis hægra megin: til hægri <ph name="RIGHT"/>%, neðst <ph name="BOTTOM"/>%</translation>
+<translation id="6896758677409633944">Afrita</translation>
+<translation id="6898028264630240901">Þú getur fest samhengismiðuð verkefni til að spyrja spurninga á meðan þú vafrar</translation>
+<translation id="582595091319072173">Stilltu Crux sem sjálfgefinn vafra og festu hann við forritastikuna</translation>
+<translation id="2420631585126106317">&amp;Stjórna Crux-prófílum</translation>
+<translation id="6995921847081718550">Þessi aðgerð mun:
+          <ph name="LINE_BREAKS"/>
+            • Endurstilla ræsisíðuna þína, síðu nýrra flipa, leitarvél og festa flipa
+            <ph name="LINE_BREAK"/>
+            • Slökkva á viðbótum
+            <ph name="LINE_BREAK"/>
+            • Eyða fótsporum og öðrum tímabundnum vefsvæðisgögnum
+            <ph name="LINE_BREAK"/>
+            • Endurstilla flýtileiðir Crux
+            <ph name="LINE_BREAKS"/>
+            Þetta hefur ekki áhrif á bókamerki, feril og vistuð aðgangsorð.</translation>
+<translation id="1595916616078249151">Hnappurinn „Crux-leit í Crux“ á tækjastikunni er með nýtt tákn. Smelltu á það til að spyrja spurninga á meðan þú vafrar með Crux-leit í Crux.</translation>
+<translation id="1297134553991087177">Þú náðir hámarksfjölda bókamerkja í Crux (<ph name="BOOKMARK_LIMIT"/>) svo að sum bókamerkin þín hafa ekki verið vistuð á Crux-reikningnum þínum enn sem komið er.
+
+Ekki er hægt að vista ný bókamerki á reikningnum þínum fyrr en þú eyðir einhverjum. Ef þú skráir þig út núna verður óvistuðum bókamerkjum eytt.</translation>
+<translation id="4624945300945265642">Opna tengil í &amp;huliðsglugga í Crux</translation>
+<translation id="6965382102122355670">Í lagi</translation>
+<translation id="3453763134178591239">Skilmálar ChromeOS</translation>
+<translation id="3451439421346807431">Sláðu inn aðgangsorðið þitt til að nota og vista Crux-gögn á reikningnum þínum, <ph name="ACCOUNT_EMAIL"/></translation>
+<translation id="7011190694940573312">Uppsetning mistókst vegna þess að þessi útgáfa af stýrikerfinu er ekki studd.</translation>
+<translation id="7024536598735240744">Villa við afpökkun: <ph name="UNPACK_ERROR"/>.</translation>
+<translation id="3680469411214687266">{COUNT,plural, =1{Ítarleg vernd krefst þess að þú endurræsir Crux til að setja upp uppfærslu. Einangraði glugginn opnast ekki aftur.}one{Ítarleg vernd krefst þess að þú endurræsir Crux til að setja upp uppfærslu. # einangraður gluggi opnast ekki aftur.}other{Ítarleg vernd krefst þess að þú endurræsir Crux til að setja upp uppfærslu. # einangraðir gluggar opnast ekki aftur.}}</translation>
+<translation id="5229075332967791874">Lagaðu Crux að þínum þörfum</translation>
+<translation id="7047386856539490735">Eru þessar niðurstöður gagnlegar?</translation>
+<translation id="2632788232678949478">Uppfæra Crux</translation>
+<translation id="620044288438451794">Ef gagnlega lýsingu vantar við mynd reynir Crux að útvega þér lýsingu. Til að búa til lýsingar eru myndir sendar til Crux.</translation>
+<translation id="8578675808075837805">Nýttu þér mátt gervigreindar þegar þú notar Crux-forritið í <ph name="DEVICE_TYPE"/></translation>
+<translation id="5330147913070376678">Hafðu aðgangsorðin þín, flipa og fleira með þér á ferðinni með Crux-forritinu í símanum</translation>
+<translation id="5966368554860795750">Sérsníða Crux for Testing</translation>
+<translation id="792838367208896130">Þú getur notað Crux hvenær sem þú smellir á tengla í skilaboðum, skjölum og öðrum forritum</translation>
+<translation id="8357651869992566596">Fjarlægja <ph name="EXTENSION_NAME"/> úr Crux</translation>
+<translation id="1165113871743350134">Fyrirtækið þitt eyðir Crux-gögnum þegar þau eru ekki notuð í <ph name="TIMEOUT_DURATION"/>. Þetta getur falið í sér feril, sjálfvirka útfyllingu og niðurhal.</translation>
+<translation id="4860452758815957968">Crux verður að fá leyfi fyrir myndavél fyrir þetta vefsvæði</translation>
+<translation id="6837470990961410732">Ekki var hægt að ræsa Crux. Reyndu aftur.</translation>
+<translation id="7675210761093253941">Spyrðu að hverju sem er, hvar sem er, með Gemini í Crux</translation>
+<translation id="9131130106671567268">Hafðu Crux í dokkunni þinni til að hafa það ávallt við höndina</translation>
+<translation id="3380646427969382238">Notaðu Crux þegar þú smellir á tengla í skilaboðum, skjölum og öðrum forritum</translation>
+<translation id="7216228761061470870">Þegar þú notar myndaleit í tölvu verða titill síðu, vefslóð og innihald, að meðtöldum PDF-skjölum, send til þjónsins</translation>
+<translation id="3066270262851770733">Verkstjórn – Crux</translation>
+<translation id="910468318539067171">Spyrja um efni utan Crux, eins og önnur forrit eða skrár</translation>
+<translation id="1212809426790916666"><ph name="EXISTING_USER"/> er þegar innskráð(ur). Til að halda vefskoðun aðskilinni skaltu skrá þig inn á Crux með þínum eigin prófíl sem <ph name="USER_EMAIL_ADDRESS"/>. Þú færð einnig vistuðu upplýsingarnar þínar og fleira í öllum tækjunum þínum.</translation>
+<translation id="2402156229305390984">Byrjaðu að vafra samstundis: Nú getur Crux ræst þegar Windows ræsist.</translation>
+<translation id="7274695763216404502">Fest! Opnaðu myndaleit aftur af tækjastikunni</translation>
+<translation id="7288567540154601580">Flipar og viðbætur</translation>
+<translation id="7892133827991119196">Með því að ýta á hnappinn „Crux-leitarsvæði“ á tækjastikunni getur þú opnað Crux-leitarsvæðið aftur til að spyrja spurninga á meðan þú vafrar</translation>
+<translation id="4218086793151925430">{NUM_EXTENSIONS,plural, =1{Crux mælir með að þú fjarlægir hana}one{Crux mælir með að þú fjarlægir þær}other{Crux mælir með að þú fjarlægir þær}}</translation>
+<translation id="6987970746688758215">Til að deila kerfishljóði skaltu opna kerfisstillingarnar og leyfa „Aðeins upptaka kerfishljóðs“ fyrir Crux. Þú þarft að endurræsa Crux í kjölfarið.</translation>
+<translation id="7299899569525778554">Leita úr tölvu</translation>
+<translation id="1864557848095568223">Uppfærir Crux</translation>
+<translation id="1547193262256824486">Kjörstillingaskráin þín er skemmd eða ógild.
+
+Crux getur ekki endurheimt stillingarnar þínar.</translation>
+<translation id="7324051657739063017">Þú getur opnað samhengismiðuð verkefni aftur til að spyrja spurninga á meðan þú vafrar</translation>
+<translation id="9029090002961985915">Hér er vefefnið þitt, bókamerkin og annað dót úr Crux.</translation>
+<translation id="1754899895078387289">Aðeins einstaklingar sem eru með aðgangsorðið þitt geta lesið dulkóðuðu gögnin þín. Aðgangsorðið er hvorki sent til né vistað hjá Crux. Ef þú gleymir aðgangsorðinu eða vilt breyta þessari stillingu þarftu að <ph name="BEGIN_LINK"/>eyða Crux-gögnunum á reikningnum þínum<ph name="END_LINK"/>.</translation>
+<translation id="6229732845676135070">Kerfisstjórinn hefur stillt Crux Crux á að opna <ph name="ALTERNATIVE_BROWSER_NAME"/> til að fá aðgang að <ph name="TARGET_URL_HOSTNAME"/>.</translation>
+<translation id="7352651011704765696">Eitthvað fór úrskeiðis</translation>
+<translation id="8049542766420458044">Til að halda áfram að fá uppfærslur fyrir Crux þarftu macOS 13 eða nýrri útgáfu. Þessi tölva notar macOS 12.</translation>
+<translation id="7736294490148484313">Þú getur opnað hliðarglugga Crux-leitar aftur til að spyrja spurninga á meðan þú vafrar</translation>
+<translation id="2865744782251083875">Þú hefur ekki skoðað vefsvæðið nýlega. Crux fjarlægði <ph name="PERMISSION_1"/>, <ph name="PERMISSION_2"/></translation>
+<translation id="5840822070878669614">Opna vefverslun Crux</translation>
+<translation id="4410383827288645075">Sýna Gemini í Crux í kerfisbakka</translation>
+<translation id="7401687852903179959">Leita í þessu vídeói með Myndaleit</translation>
+<translation id="1808338396913208317">Crux er nú sjálfgefni vafrinn þinn</translation>
+<translation id="2612934670834780563">Haltu áfram þaðan sem frá var horfið: Crux endurheimtir flipana þína í hvert skipti sem þú hefst handa. Þú getur slökkt á þessu í</translation>
+<translation id="532607815474919937">Flytja aðgangsorð inn í Crux</translation>
+<translation id="1761585261265723225">1. Smelltu á <ph name="BUTTON_LABEL"/> hér fyrir neðan
+2. Smelltu á <ph name="BUTTON_2"/> í Windows-stillingunum Smelltu á <ph name="BUTTON_3"/> í Windows-tilkynningunni til að festa Crux við forritastikuna þína til að auðvelda aðgang</translation>
+<translation id="6597428930698428005"><ph name="PAGE_TITLE"/> - Crux Origin Dev</translation>
+<translation id="7450541714075000668">Texti afritaður</translation>
+<translation id="7129342855140808694">Veittu Crux aðgang að hljóðnemanum þínum í <ph name="BEGIN_LINK"/>kerfisstillingum<ph name="END_LINK"/> til að geta notað hann</translation>
+<translation id="1184276725997946023">Til að fá frekari uppfærslur á Crux þarftu Windows 10 eða nýrri útgáfu. Þessi tölva notar Windows 7.</translation>
+<translation id="3962395975456095331">Endurræsa Crux?</translation>
+<translation id="4166629185940773268">Ekki er hægt að setja upp sömu útgáfu Crux og er nú þegar í gangi. Lokaðu Crux og reyndu aftur.</translation>
+<translation id="8185156733575346066">Áminning: Bestu eiginleikar Crux í vasanum</translation>
+<translation id="5337027666828618338">Vefsvæði munu líklega virka sem skyldi. Þú skráist út af flestum vefsvæðum þegar þú lokar öllum Crux-gluggum en ekki út af Crux-reikningnum þínum ef þú hefur skráð þig inn á Crux.</translation>
+<translation id="1758792904342559509">{0,plural, =1{Crux verður endurræst eftir 1 mínútu}one{Crux verður endurræst eftir # mínútu}other{Crux verður endurræst eftir # mínútur}}</translation>
+<translation id="552342471964912391">Til að vernda gögnin þín skaltu leyfa Crux að fjarlægja heimildir vefsvæða sem þú hefur ekki opnað nýlega.</translation>
+<translation id="6815963344553693451">Ræstu Crux sjálfkrafa til að byrja að skoða vefinn í hvelli.</translation>
+<translation id="7583399374488819119">Uppsetningarforrit <ph name="COMPANY_NAME"/></translation>
+<translation id="240752840036045121">Crux er að nota myndavélina þína og hljóðnema.</translation>
+<translation id="8662954870618535834">Crux er nú enn betra</translation>
+<translation id="9195256687760306907">Nú standa fleiri eiginleikar þér til boða í Crux</translation>
+<translation id="7624307931717240213">Við notum upplýsingar til að bæta þessa þjónustu. Sjá persónuverndarstefnu og þjónustuskilmála.</translation>
+<translation id="7649070708921625228">Hjálp</translation>
+<translation id="222435847253721602">Sækja Crux-forritið</translation>
+<translation id="7658239707568436148">Hætta við</translation>
+<translation id="4647578967650348657">Crux er ekki sjálfgefinn vafri</translation>
+<translation id="3867640643346811038">Samstilltu Crux á milli tækja og gerðu það að þínu</translation>
+<translation id="2339273275658335597">Crux-uppfærsla</translation>
+<translation id="8213702832408480829">Vinnan þín er örugg í Crux</translation>
+<translation id="7716950018788545737">Verkefni/verkefnum lauk.</translation>
+<translation id="77283119132245232">Sér <ph name="BROWSER_NAME"/> fyrir kerfisrakningarþjónustu. Ef slökkt er á þessari þjónustu munu afkastaspor sem búin eru til af vafranum ekki innihalda viðburði úr öllu kerfinu eins og samhengisskipti og tilbúna þráðarviðburði.</translation>
+<translation id="4784414698887946907">Þetta mun eyða vefskoðunargögnunum þínum úr þessu tæki. Skráðu þig inn í Crux sem <ph name="USER_EMAIL"/> til að endurheimta gögnin síðar.</translation>
+<translation id="7747138024166251722">Uppsetningarforritið gat ekki búið til tímabundna möppu. Athugaðu laust diskpláss og heimildir fyrir uppsetningu hugbúnaðar.</translation>
+<translation id="8117528049177682472">Endurstilla á sjálfgefið Crux</translation>
+<translation id="7121047801526009402">Til að tryggja öryggi vinnu þinnar í Crux mun fyrirtækið þitt geta skoðað eða stjórnað tilteknum upplýsingum þegar þú ert skráð(ur) inn á Crux.</translation>
+<translation id="3276610354481400416">Stilltu Crux sem sjálfgefinn vafra og festu hann við forritastikuna</translation>
+<translation id="4382570135664581522">Láttu Crux vinna hraðar</translation>
+<translation id="8318949537949724568"><ph name="PAGE_TITLE"/> - Crux Origin Canary</translation>
+<translation id="7580050617050789361">Loka Crux-leit í hliðarglugga</translation>
+<translation id="7400606738145418883">Nýtt tákn, sama flýtileið: Smelltu til að spyrja spurninga á meðan þú vafrar með Crux-leitarsvæðinu.</translation>
+<translation id="2684504034454188774">Gerðu fólki með aðgang að netumferðinni þinni erfiðara fyrir að sjá hvaða vefsvæði þú skoðar. Crux notar örugga tengingu til að finna IP-tölu vefsvæðis í DNS (nafnakerfi léna).</translation>
+<translation id="7810005234485217901">Þú getur fest myndaleit til að hafa greiðan aðgang að henni</translation>
+<translation id="6907664471612581860">{COUNT,plural, =1{Ný útgáfa af Crux er í boði og hún verður notuð um leið og þú endurræsir. Huliðsgluggi eða einangraður gluggi er opinn. Hann opnast ekki aftur að endurræsingu lokinni.}one{Ný útgáfa af Crux er í boði og hún verður notuð um leið og þú endurræsir. # gluggi (huliðsgluggar og einangraðir gluggar) er opinn á prófílum. Þessi gluggar opnast ekki aftur eftir endurræsingu.}other{Ný útgáfa af Crux er í boði og hún verður notuð um leið og þú endurræsir. # huliðsgluggar og einangraðir gluggar eru opnir á prófílum. Þessi gluggar opnast ekki aftur eftir endurræsingu.}}</translation>
+<translation id="7217801150029438680">Veldu hverju á að deila með Crux</translation>
+<translation id="6811064993536138646">Crux prófíll með þessum reikningi er þegar til í þessu tæki</translation>
+<translation id="7845233973568007926">Takk fyrir að setja upp. Þú þarft að endurræsa tölvuna áður en þú getur notað <ph name="BUNDLE_NAME"/>.</translation>
+<translation id="540505484001754817">Leitarvélinni þinni var breytt utan Crux. Crux endurstillti hana á upphafleg sjálfgefin gildi til að vernda þig. <ph name="LEARN_MORE_LINK"/></translation>
+<translation id="2706873055884297479">Sérsníddu Crux til að gefa honum nýtt útlit</translation>
+<translation id="79269250264141507">Þegar þú skrifar í veffangastiku eða leitarreit sendir Crux það sem þú skrifar á sjálfgefna leitarvél til að fá betri tillögur. Slökkt er á þessu í huliðsstillingu.</translation>
+<translation id="1509718136025950421">Ekki var hægt að uppfæra Crux í nýjustu útgáfu og þú ferð því á mis við nýja eiginleika og öryggislagfæringar.</translation>
+<translation id="7872446069773932638">Sækir... <ph name="SECONDS"/> sek. eftir</translation>
+<translation id="5545136190679883344">Ef þú gleymdir aðgangsorðinu eða vilt breyta þessari stillingu skaltu <ph name="BEGIN_LINK"/>eyða Crux-gögnunum á reikningnum þínum<ph name="END_LINK"/></translation>
+<translation id="4019952545950695775">Opnaðu Gemini hratt í Crux hvenær sem þú þarft</translation>
+<translation id="1645137560757985801">Stilltu Crux sem sjálfgefinn vafra</translation>
+<translation id="9167317264877343570">Opna Crux-leit aftur í hliðarglugga</translation>
+<translation id="6396151137840491551">Crux uppfærir óöruggar tengingar sjálfkrafa í HTTPS þegar hægt er</translation>
+<translation id="153559728611319505">Þú varst skráð(ur) inn í Crux sem <ph name="USER_EMAIL_ADDRESS"/>. Notaðu sama reikning til að skrá þig inn aftur.</translation>
+<translation id="1444625104085038432"><ph name="EXISTING_USER"/> er þegar innskráð(ur). Til að halda vefskoðun aðskilinni skaltu skrá þig inn á Crux með þínum eigin prófíl sem <ph name="USER_EMAIL_ADDRESS"/>. Þú færð einnig bókamerkin þín og fleira í öllum tækjunum þínum.</translation>
+<translation id="6915252145142862992">Þetta er aukaleg uppsetning á Crux sem ekki er hægt að gera að sjálfgefnum vafra.</translation>
+<translation id="3103771219143588675">Viðbætur, forrit og þemu frá óþekktum uppruna geta skaðað tækið þitt. Crux mælir með að sækja slíkar skrár aðeins í <ph name="IDS_EXTENSION_WEB_STORE_TITLE"/></translation>
+<translation id="6660353008817271699">Fáðu það besta frá Crux með Crux-forritinu í <ph name="DEVICE_TYPE"/></translation>
+<translation id="8004582292198964060">Vafri</translation>
+<translation id="8010081455002666927">Greina sjálfkrafa</translation>
+<translation id="1127924506542823716">Þegar Crux hefur aðgang munu vefsvæði geta beðið þig um aðgang.</translation>
+<translation id="3797872317111139164">Festu Crux við forritastikuna til að hafa það ávallt við höndina</translation>
+<translation id="80471789339884597">Takk fyrir að setja upp. Þú þarft að endurræsa alla vafra áður en þú getur notað <ph name="BUNDLE_NAME"/>.</translation>
+<translation id="8054112667659782652">Alltaf sýna flýtileið myndaleitar</translation>
+<translation id="8069447462453318634">Veldu „Festa við verkfæri“</translation>
+<translation id="218328164404414238">Ekki leyfa Crux að keyra forrit í bakgrunni</translation>
+<translation id="80790299200510644">Myndaleit</translation>
+<translation id="8086881907087796310">Uppsetning mistókst vegna þess að tölvan þín uppfyllir ekki lágmarksskilyrði um vélbúnað.</translation>
+<translation id="5528402763209637578"><ph name="PAGE_TITLE"/> - Crux Origin for Testing</translation>
+<translation id="4218539594875760406">Crux verður að fá staðsetningarheimild fyrir þetta vefsvæði</translation>
+<translation id="4228600124583450846">Næst þegar þú opnar Crux í <ph name="DEVICE_TYPE"/> muntu sjá ábendingu um að kveikja á verðrakningartilkynningum.</translation>
+<translation id="7531839894252438075">Fáðu tilkynningar um verðlækkanir á vörum sem þú hefur áhuga á með Crux-forritinu í símanum þínum</translation>
+<translation id="8118331347066725040">Senda ábendingu vegna leitar með Linsu</translation>
+<translation id="4900833817701222908">Gerðu Crux-vafrann að þínum</translation>
+<translation id="5334309298019785904">ChromeOS gat ekki samstillt gögnin þín vegna þess að samstilling er ekki í boði fyrir lénið þitt.</translation>
+<translation id="813913629614996137">Frumstillir...</translation>
+<translation id="4402993561566858533">Opnaðu Gemini í Crux með flýtilykli.</translation>
+<translation id="6862816444180277179">Viðbótarþjónustuskilmálar Crux</translation>
+<translation id="6251547029273596789">{COUNT,plural, =1{Kerfisstjórinn þinn gerir kröfu um að þú endurræsir Crux til að setja upp uppfærslu. Huliðsgluggi eða einangraður gluggi er opinn. Hann opnast ekki aftur að endurræsingu lokinni.}one{Kerfisstjórinn þinn gerir kröfu um að þú endurræsir Crux til að setja upp uppfærslu. # gluggi (huliðsgluggar og einangraðir gluggar) er opinn á prófílum. Þessi gluggar opnast ekki aftur eftir endurræsingu.}other{Kerfisstjórinn þinn gerir kröfu um að þú endurræsir Crux til að setja upp uppfærslu. # huliðsgluggar og einangraðir gluggar eru opnir á prófílum. Þessi gluggar opnast ekki aftur eftir endurræsingu.}}</translation>
+<translation id="6605249894512725647">Þessi skrá er hættuleg og þess vegna útilokaði Crux hana.</translation>
+<translation id="8177472873527554730">Ekki tókst að finna efni á síðu</translation>
+<translation id="6219250889396046657">Sláðu inn aðgangsorðið þitt til að nota og vista Crux-gögn á reikningnum þínum, <ph name="USER_EMAIL"/></translation>
+<translation id="912225951896594871">Crux-leitarsvæði</translation>
+<translation id="820759916613250543">Leita að þessari mynd með myndaleit</translation>
+<translation id="8221491193165283816">Þú lokar yfirleitt á tilkynningar. Ef þú vilt leyfa þessu vefsvæði að birta þér tilkynningar skaltu smella hér.</translation>
+<translation id="8377926237617998195">Veittu Crux aðgang að myndavélinni þinni í <ph name="BEGIN_LINK"/>kerfisstillingum<ph name="END_LINK"/> til að geta notað hana</translation>
+<translation id="1845359491202956714">Crux getur ekki staðfest hvaðan þessi viðbót kemur og hún gæti verið óörugg. Fjarlægðu hana úr Crux svo hún geti ekki lengur séð og breytt gögnum á vefsvæðum sem þú heimsækir, þ.m.t. persónuupplýsingum.</translation>
+<translation id="196566376843249951">Ef gagnlega lýsingu vantar við mynd reynir Crux að útvega þér lýsingu. Til að búa til lýsingar eru myndir sendar til Crux. Þú getur slökkt á þessu hvenær sem er í stillingunum.</translation>
+<translation id="7179855736537212589">Skrá þig inn á Crux með nýjum prófíl?</translation>
+<translation id="2304457032343189168"><ph name="EXISTING_USER"/> er þegar innskráð(ur). Til að halda vefskoðun aðskilinni skaltu skrá þig inn á Crux með þínum eigin prófíl sem <ph name="USER_EMAIL_ADDRESS"/>. Þú færð einnig aðgangsorðin þín og fleira úr <ph name="DEVICE"/>.</translation>
+<translation id="7511659263648640997">Sýna Gemini í Crux í kerfisbakka og kveikja á flýtilykli</translation>
+<translation id="976541154724186511"><ph name="BEGIN_LINK"/>Crux varar þig við<ph name="END_LINK"/> ótraustum vefsvæðum og niðurhali</translation>
+<translation id="8060549744348950090">Þú hefur ekki skoðað vefsvæðið nýlega. Crux fjarlægði <ph name="PERMISSION"/>.</translation>
+<translation id="8217638640779328830">Notaðu myndavélina þína í Crux iOS-forritinu til að versla, þýða og bera kennsl á það sem þú sérð</translation>
+<translation id="6508475422237902459">QR-kóði til að skrá þig inn í Crux sem <ph name="USER_NAME"/></translation>
+<translation id="8313851650939857356">Villa í ræsingu: <ph name="STARTUP_ERROR"/>.</translation>
+<translation id="2324414572138168747">Fyrirtækið þitt lokar Crux eftir aðgerðaleysi í <ph name="TIMEOUT_DURATION"/>.</translation>
+<translation id="4476125605937770850">Þetta tókst! Nú geturðu spurt spurninga á auðveldan hátt á meðan þú vafrar með Crux-leitarsvæðinu</translation>
+<translation id="8321888067342493336">Vista sem mynd</translation>
+<translation id="4516358071074712349"><ph name="USER_EMAIL_ADDRESS"/> var áður að nota Crux</translation>
+<translation id="6771602601399828881">Kveikja á færni í Crux</translation>
+<translation id="2021984248621183989">Uppfærðu Crux til að halda áfram að nota Crux-gögnin á Crux-reikningnum þínum, <ph name="ACCOUNT_EMAIL"/></translation>
+<translation id="3225647001522065293">Til að fá frekari uppfærslur á Crux þarftu Windows 10 eða nýrri útgáfu. Þessi tölva notar Windows 8.</translation>
+<translation id="8362914115861174987">Þýða yfir á</translation>
+<translation id="8367705492654390392">Spurðu að hverju sem er</translation>
+<translation id="2306398787203214634">Skráðu þig inn á Crux til að fá aðgang að aðgangsorðum og fleiru í öllum tækjunum þínum. Þetta aðgangsorð verður vistað á Crux-reikningnum þínum eftir að þú skráir þig inn.</translation>
+<translation id="3114415548302012096">Þú þarft að endurræsa Crux í kjölfarið.</translation>
+<translation id="2790916299775928255">Hliðargluggi í Crux-leit</translation>
+<translation id="5097200488487372506">Crux mælir með að þú fjarlægir hana. <ph name="BEGIN_LINK"/>Nánar um studdar viðbætur<ph name="END_LINK"/></translation>
+<translation id="7532185781643580968">Útgefandi þessarar viðbótar afturkallaði hana og hún kann að vera óörugg. Fjarlægðu hana úr Crux svo hún geti ekki lengur séð og breytt gögnum á vefsvæðum sem þú heimsækir, þ.m.t. persónuupplýsingum þínum.</translation>
+<translation id="3585092488454683150">Með því að ýta á hnappinn „Crux-leit í hliðarglugga“ á tækjastikunni getur þú opnað Crux-leit í hliðarglugga aftur til að spyrja spurninga á meðan þú vafrar</translation>
+<translation id="7547771267735584070">Crux þarf að staðfesta að þetta sért þú svo að þú getir vistað tiltekin gögn á Crux-reikningnum þínum og notað þau í öllum tækjunum þínum. Ef þú skráir þig út núna verður þessum gögnum eytt.</translation>
+<translation id="2782106589483521825">{0,plural, =1{Endurræstu Crux innan dags}one{Endurræstu Crux innan # dags}other{Endurræstu Crux innan # daga}}</translation>
+<translation id="8438543370129609977">Þegar þú notar myndaleit verða titill síðu, vefslóð og innihald, að meðtöldum PDF-skjölum, send til þjónsins. <ph name="LEARN_MORE"/></translation>
+<translation id="4301089336224471372">Nánar um myndaleit í Crux</translation>
+<translation id="6640179766687772176">Uppsetningarsafnskráin er skemmd eða ógild. Sæktu Crux aftur.</translation>
+<translation id="6371109167565840790">Valfrjálst: Hjálpa til við að bæta eiginleika og afköst ChromeOS með því að senda greiningar- og notkunargögn sjálfkrafa til Crux.</translation>
+<translation id="2032723599775757134">Staðfestu að þetta sért þú til að nota og vista Crux-gögn á Crux-reikningnum þínum</translation>
+<translation id="3251012123600267109">Sýna innskráningartilkynningar í Crux</translation>
+<translation id="2097604701283463988">Crux er úrelt</translation>
+<translation id="6080203201796279095">Takk fyrir að velja Crux sem sjálfgefinn vafra!</translation>
+<translation id="7677806737418964156">Opna hliðarglugga Crux-leitar aftur</translation>
+<translation id="871233388178581868">Crux getur athugað aðgangsorðin þín þegar þú vistar þau</translation>
+<translation id="8525579356836940628">Uppsetning var stöðvuð</translation>
+<translation id="6806351597301285981">Hafðu aðgangsorðin þín, flipa og fleira með þér á ferðinni með Crux-forritinu í <ph name="DEVICE_TYPE"/></translation>
+<translation id="8555465886620020932">Þjónustuvilla: <ph name="SERVICE_ERROR"/>.</translation>
+<translation id="7977161739724997456">Sumir eiginleikar og viðbætur Crux eru með flýtileiðir. Þú getur valið að kveikja aftur á þeim.</translation>
+<translation id="8556420416730706394">Þú getur fest myndaleit til að hafa greiðan aðgang að henni: Smelltu á hnappinn „Festa“ efst í hliðarglugganum</translation>
+<translation id="4217246192410813907">Þetta tókst! Nú getur þú spurt spurninga á auðveldan hátt á meðan þú vafrar með Crux-leit í hliðarglugga</translation>
+<translation id="856656450041460113">Leita í lista tungumála</translation>
+<translation id="9155507251055730572">Þú getur fest Crux-leitarsvæðið til að spyrja spurninga á meðan þú vafrar</translation>
+<translation id="2808869957567409775">Mörg fyrirtæki hafa umsjón með Crux</translation>
+<translation id="899718691100921243">Höfundarréttur <ph name="YEAR"/> höfundar Crux. Allur réttur áskilinn.</translation>
+<translation id="2780543994625123896">Opna aftur gervigreindarstillingu Crux-leitar</translation>
+<translation id="6832226979463648248">Ræsir Crux...</translation>
+<translation id="8624541899164515475">Stillingar, opnast í nýjum flipa.</translation>
+<translation id="5128665650717824082">Ekki er hægt að gera Crux for Testing að sjálfgefna vafranum þínum.</translation>
+<translation id="1821656077008069366">Leitaðu með Crux hvar sem er</translation>
+<translation id="897895272597281424">Hnappurinn „Crux-leit í hliðarglugga“ á tækjastikunni er með nýtt tákn. Smelltu á hann til að spyrja spurninga á meðan þú vafrar með Crux-leit í hliðarglugga.</translation>
+<translation id="5899307464911882034">Það stýrir því einnig hvaða síða opnast þegar þú ræsir Crux eða leitar í veffangastikunni.</translation>
+<translation id="6008702122436445557">Til að senda þennan flipa í annað tæki þarftu að skrá þig inn í Crux í því tæki</translation>
+<translation id="1666919796413715495">Crux er þitt</translation>
+<translation id="8712637175834984815">Ég skil</translation>
+<translation id="7619356255850387443">Skrá þig inn á Crux?</translation>
+<translation id="8747073452963259673">neðsta horn leitarsvæðis vinstra megin: til vinstri <ph name="LEFT"/>%, neðst <ph name="BOTTOM"/>%</translation>
+<translation id="878572486461146056">Uppsetningarvilla: Kerfisstjórinn hefur notað hópreglu sem kemur í veg fyrir uppsetningu: <ph name="INSTALL_ERROR"/></translation>
+<translation id="8813277370772331957">Minna mig á seinna</translation>
+<translation id="8265938275543694079">Deildu þessu skjali með Gemini í Crux til að fá snöggt yfirlit og spyrja frekari spurninga</translation>
+<translation id="7849002835873380237">Skrá þig inn í Crux?</translation>
+<translation id="7447364954121496869">Gerðu Crux að sjálfgefnum vafra og festu hann á forritastikuna</translation>
+<translation id="8826492472752484139">Smelltu á „Aðgangsorðastjórnun“</translation>
+<translation id="6933858244219479645">ChromeOS kerfi</translation>
+<translation id="9084132286318231275">Þetta tungumál er notað til að birta valmyndir, stillingar, viðvaranir og annan texta í Crux</translation>
+<translation id="8862326446509486874">Þú hefur ekki tilskilin réttindi til uppsetningar fyrir kerfið allt. Prófaðu að keyra uppsetningarforritið aftur sem stjórnandi.</translation>
+<translation id="5206144487674289206">Bæta við Crux-prófíl</translation>
+<translation id="4880713767341538607">ChromeOS gat ekki vistað Crux-gögn á Crux-reikningnum þínum vegna innskráningarvillu</translation>
+<translation id="4759482952678809019">Fyrirtækið þitt krefst þess að þú skráir þig inn í Crux</translation>
+<translation id="4629069867170579958">Nýtt tákn, sama flýtileið: Smelltu til að spyrja spurninga á meðan þú vafrar með Crux-leit í hliðarglugga.</translation>
+<translation id="609586544665936650">Crux krefst Windows 10 útgáfu 1809 eða nýrri.</translation>
+<translation id="2284352519701711013">Crux er að reyna að sýna aðgangsorð. Sláðu inn Windows-aðgangsorðið þitt til að heimila þetta.</translation>
+<translation id="8997386590985330043">Crux er ekki lengur sjálfgefni vafrinn þinn. Gera Crux að sjálfgefnum vafra?</translation>
+<translation id="1552045472789847842">Ekki var hægt að uppfæra Crux</translation>
+<translation id="8944232836376404813">Þessi aðgerð mun:
+          <ph name="LINE_BREAKS"/>
+            • Endurstilla ræsisíðuna, síðu nýrra flipa, leitarvél og festa flipa
+            <ph name="LINE_BREAK"/>
+            • Slökkva á viðbótum
+            <ph name="LINE_BREAK"/>
+            • Eyða fótsporum og öðrum tímabundnum vefsvæðisgögnum
+            <ph name="LINE_BREAKS"/>
+            Þetta hefur ekki áhrif á bókamerki, feril og vistuð aðgangsorð.</translation>
+<translation id="2801464230465557773">Sýna flýtileiðir á Crux-vefsvæði</translation>
+<translation id="2122488017109626826">Lógó Crux Enterprise</translation>
+<translation id="1534505076131321168">Nýttu þér öryggi Crux á ferðinni með Crux-forritinu í <ph name="DEVICE_TYPE"/></translation>
+<translation id="2727505787992113202">Gat ekki ræst Crux þar sem eitthvað fór úrskeiðis við að opna prófílinn þinn Prófaðu að endurræsa Crux.</translation>
+<translation id="7772645910500534018">til að leita með Crux eða sérsníða í <ph name="BEGIN_LINK"/>stillingunum<ph name="END_LINK"/></translation>
+<translation id="3424657754843264466">Stjórna Crux-prófílum</translation>
+<translation id="5121965267138854306">Notaðu lyklaborðið til að fletta á milli Gemini í Crux og opna flipans.</translation>
+<translation id="9018218886431812662">Uppsetningu lokið</translation>
+<translation id="3025204128973337784">Til að gera Crux öruggara höfum við slökkt á eftirfarandi viðbót sem ekki er á skrá hjá <ph name="IDS_EXTENSION_WEB_STORE_TITLE"/> og kann að hafa verið bætt við án þinnar vitneskju.</translation>
+<translation id="6790630505689188859">Skráðu þig inn á Crux</translation>
+<translation id="7428750281620987416">Sýna leit með Crux á Mac-valmyndarstiku og kveikja á flýtilykli</translation>
+<translation id="7207058799394664785">Crux lokaði á þetta niðurhal vegna þess að safnskráin getur innihaldið aðrar skrár sem geta falið spilliforrit</translation>
+<translation id="9071464065326672210">Haltu aðgangsorðunum þínum, bókamerkjum og ferli fullkomlega samstilltum á milli tækja. Fáðu greiðan aðgang að eiginleikunum sem þú þekkir og elskar með því að uppfæra sjálfgefna vafrann þinn í Crux. Crux verður festur við forritastikuna þína til að auðvelda aðgang.</translation>
+<translation id="3405652821614207375">Notaðu bestu gervigreindarverkfæri Crux með Crux-forritinu í símanum þínum</translation>
+<translation id="4271080838277755368">Skráðu þig inn á Crux til að fá aðgang að aðgangsorðum og fleiru í <ph name="DEVICE"/></translation>
+<translation id="9049928023195059068">Skráðu þig inn í Crux þegar þú skráir þig inn í aðrar Crux-þjónustur</translation>
+<translation id="4548206306913630058">Þetta tókst! Nú geturðu spurt spurninga á auðveldan hátt á meðan þú vafrar með gervigreindarstillingu Crux-leitar</translation>
+<translation id="8262226452007282554">Nýtt tákn, sami flýtilykill: Smelltu til að spyrja spurninga á meðan þú vafrar með Crux-leit í Crux.</translation>
+<translation id="5380635954763042156">Crux var lokað sjálfkrafa</translation>
+<translation id="212765011900947971">Crux er úrelt</translation>
+<translation id="3487988176066975443">{0,plural, =1{Crux verður endurræst eftir klukkustund}one{Crux verður endurræst eftir # klukkustund}other{Crux verður endurræst eftir # klukkustundir}}</translation>
+<translation id="9106236359747881194">Veldu texta til að leita</translation>
+<translation id="4366658431343514749">Til að fá frekari uppfærslur á Crux þarftu Windows 10 eða nýrri útgáfu. Þessi tölva notar Windows 8.1.</translation>
+<translation id="6241959296949025810">Opna tengil í nýjum Crux &amp;flipa</translation>
+<translation id="911206726377975832">Eyða líka vafragögnum?</translation>
+<translation id="9118146721060781133">Hnappurinn „Samhengismiðuð verkefni“ á tækjastikunni er með nýtt tákn. Smelltu á það til að spyrja spurninga á meðan þú vafrar með samhengismiðuðum verkefnum.</translation>
+<translation id="9134482777260927479">Aðstoð með heimanám</translation>
+<translation id="9148058034647219655">Hætta</translation>
+<translation id="773556065202272780">Haltu áfram þaðan sem frá var horfið: Crux getur endurheimt flipana þína í hvert skipti sem þú hefst handa. Þú getur kveikt á þessu í</translation>
+<translation id="6201395775999039176">Kerfisstjórinn þinn hefur stillt Crux á að opna annan vafra fyrir <ph name="TARGET_URL_HOSTNAME"/>.</translation>
+<translation id="7902365066753170041">Endurræstu til að uppfæra &amp;Crux</translation>
+<translation id="6643043278866726647">Crux Origin (mDNS-inn)</translation>
+<translation id="296137235951584143">Lagaðu Crux að þínum þörfum</translation>
+<translation id="8122328278525766081">Vera kann að Crux virki ekki sem skyldi vegna þess að vafrinn er ekki lengur studdur á Windows XP eða Windows Vista</translation>
+<translation id="1681505509647072868">Fáðu bestu öryggiseiginleika Crux á ferðinni með Crux.</translation>
+<translation id="945522503751344254">Senda ábendingu</translation>
+<translation id="7954487073092891053">Hver er að nota Crux?</translation>
+<translation id="6402999366637906358">Njóttu hámarksöryggis Crux</translation>
+<translation id="983803489796659991">Uppsetning mistókst vegna þess að uppfærsluþjónninn er ekki með tætigögn fyrir forritið.</translation>
+<translation id="7530396117968735009">Nota Crux án reiknings</translation>
+<translation id="8992261409816268381">Höfundar Crux</translation>
+<translation id="989970834842471429">Veldu hvaða texta eða mynd sem er til að leita með myndaleit</translation>
+<translation id="3146636448190445245">Veittu Crux aðgang að staðsetningunni þinni í <ph name="BEGIN_LINK"/>kerfisstillingum<ph name="END_LINK"/> til að geta notað hana</translation>
+<translation id="137466361146087520">Google Chrome Beta</translation>
+<translation id="7535429826459677826">Google Chrome Dev</translation>
+<translation id="432091383087229903">Uppsetning mistókst vegna ótilgreindrar villu. Sæktu Crux aftur.</translation>
+</translationbundle>

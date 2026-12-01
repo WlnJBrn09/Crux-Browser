@@ -5,29 +5,29 @@
 
 substitutions:
   - description: |-
-      Use Brave's own default favicon resource names, instead of shadowing
+      Use Crux's own default favicon resource names, instead of shadowing
       the real ones.
     regex:
       pattern: IDR_DEFAULT_FAVICON_DARK_64
-      replace: BRAVE_IDR_DEFAULT_FAVICON_DARK_64
+      replace: CRUX_IDR_DEFAULT_FAVICON_DARK_64
 
   - description: |-
-      Use Brave's own default favicon resource names, instead of shadowing
+      Use Crux's own default favicon resource names, instead of shadowing
       the real ones.
     regex:
       pattern: IDR_DEFAULT_FAVICON_64
-      replace: BRAVE_IDR_DEFAULT_FAVICON_64
+      replace: CRUX_IDR_DEFAULT_FAVICON_64
 
   - description: |-
-      Use Brave's own default favicon resource names, instead of shadowing
+      Use Crux's own default favicon resource names, instead of shadowing
       the real ones.
     regex:
       pattern: IDR_DEFAULT_FAVICON_DARK_32
-      replace: BRAVE_IDR_DEFAULT_FAVICON_DARK_32
+      replace: CRUX_IDR_DEFAULT_FAVICON_DARK_32
 
   - description: |-
-      Use Brave's own default favicon resource names, instead of shadowing
+      Use Crux's own default favicon resource names, instead of shadowing
       the real ones.
     regex:
       pattern: IDR_DEFAULT_FAVICON_32
-      replace: BRAVE_IDR_DEFAULT_FAVICON_32
+      replace: CRUX_IDR_DEFAULT_FAVICON_32

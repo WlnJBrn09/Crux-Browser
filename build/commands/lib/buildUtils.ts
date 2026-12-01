@@ -17,7 +17,7 @@ import * as Log from './log.ts'
 export function ensureVsFilesMount() {
   if (
     isCI
-    && config.useBraveHermeticToolchain
+    && config.useCruxHermeticToolchain
     && config.targetOS === 'win'
     && config.hostOS !== 'win'
   ) {
@@ -53,7 +53,7 @@ export function ensureVsFilesMount() {
   }
 }
 
-// Ensures the src/chrome/VERSION matches brave-core's package.json version.
+// Ensures the src/chrome/VERSION matches crux-core's package.json version.
 export function checkVersionsMatch() {
   const srcChromeVersionDir = path.resolve(
     path.join(config.srcDir, 'chrome', 'VERSION'),
@@ -64,14 +64,14 @@ export function checkVersionsMatch() {
   if (!found) {
     throw new Error('Failed to parse version from src/chrome/VERSION')
   }
-  const braveVersionFromChromeFile = `${found[2]}.${found[3]}.${found[4]}`
-  if (braveVersionFromChromeFile !== config.braveVersion) {
+  const cruxVersionFromChromeFile = `${found[2]}.${found[3]}.${found[4]}`
+  if (cruxVersionFromChromeFile !== config.cruxVersion) {
     // Only a warning. The CI environment will choose to proceed or not within
     // its own script.
     Log.warn(
       `Version files do not match!\n`
-        + `src/chrome/VERSION: ${braveVersionFromChromeFile}\n`
-        + `brave-core configured version: ${config.braveVersion}\n`
+        + `src/chrome/VERSION: ${cruxVersionFromChromeFile}\n`
+        + `crux-core configured version: ${config.cruxVersion}\n`
         + `Did you forget to sync?`,
     )
   }

@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_STARTUP_FIRST_RUN_SERVICE_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_STARTUP_FIRST_RUN_SERVICE_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_STARTUP_FIRST_RUN_SERVICE_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_STARTUP_FIRST_RUN_SERVICE_H_
 
 // Make FirstRunServiceTest a friend class, to give it access to
 // TryMarkFirstRunAlreadyFinished private method.
@@ -15,4 +15,4 @@
 #include <chrome/browser/ui/startup/first_run_service.h>  // IWYU pragma: export
 #undef resume_task_callback_
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_STARTUP_FIRST_RUN_SERVICE_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_STARTUP_FIRST_RUN_SERVICE_H_

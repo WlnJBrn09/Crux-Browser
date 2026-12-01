@@ -4,7 +4,7 @@ rubric: webui
 severity: regression
 ---
 
-**Rule.** Brave binds no `pref=` on a control that is on
+**Rule.** Crux binds no `pref=` on a control that is on
 `PrefKeyObserverMixinLit` at the new tag, and lists its `pref=` bindings on a
 control upstream announces it will migrate.
 
@@ -15,12 +15,12 @@ two.
 
 **How to check.** List the controls on the mixin at the new tag
 (`git grep -l 'PrefKeyObserverMixinLit(' $B -- chrome/browser/resources`), and
-grep Brave's templates for a `pref=` binding on each tag, including attributes
-on later lines. For a candidate that announces a migration, list Brave's `pref=`
+grep Crux's templates for a `pref=` binding on each tag, including attributes
+on later lines. For a candidate that announces a migration, list Crux's `pref=`
 bindings on that tag as a deprecation.
 
 ## Examples
 
 - M158, 8113.1: the Tor bridges radios bound a fake pref.
 - M158: announced at 8117.1, and at 8127.2 `settings-toggle-button` went Lit, so
-  17 Brave toggles throw.
+  17 Crux toggles throw.

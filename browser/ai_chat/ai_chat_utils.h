@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_AI_CHAT_AI_CHAT_UTILS_H_
-#define BRAVE_BROWSER_AI_CHAT_AI_CHAT_UTILS_H_
+#ifndef CRUX_BROWSER_AI_CHAT_AI_CHAT_UTILS_H_
+#define CRUX_BROWSER_AI_CHAT_AI_CHAT_UTILS_H_
 
 #include "content/public/browser/browser_context.h"
 
@@ -17,4 +17,4 @@ bool IsAllowedForContext(content::BrowserContext* context,
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_BROWSER_AI_CHAT_AI_CHAT_UTILS_H_
+#endif  // CRUX_BROWSER_AI_CHAT_AI_CHAT_UTILS_H_

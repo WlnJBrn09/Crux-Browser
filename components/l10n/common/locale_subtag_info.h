@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_L10N_COMMON_LOCALE_SUBTAG_INFO_H_
-#define BRAVE_COMPONENTS_L10N_COMMON_LOCALE_SUBTAG_INFO_H_
+#ifndef CRUX_COMPONENTS_L10N_COMMON_LOCALE_SUBTAG_INFO_H_
+#define CRUX_COMPONENTS_L10N_COMMON_LOCALE_SUBTAG_INFO_H_
 
 #include <string>
 
-namespace brave_l10n {
+namespace crux_l10n {
 
 struct LocaleSubtagInfo final {
   LocaleSubtagInfo();
@@ -49,6 +49,6 @@ struct LocaleSubtagInfo final {
 
 bool operator==(const LocaleSubtagInfo& lhs, const LocaleSubtagInfo& rhs);
 
-}  // namespace brave_l10n
+}  // namespace crux_l10n
 
-#endif  // BRAVE_COMPONENTS_L10N_COMMON_LOCALE_SUBTAG_INFO_H_
+#endif  // CRUX_COMPONENTS_L10N_COMMON_LOCALE_SUBTAG_INFO_H_

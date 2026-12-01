@@ -3,8 +3,8 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/ai_chat/core/common/buildflags/buildflags.gni")
-import("//brave/components/commander/common/buildflags/buildflags.gni")
+import("//crux/components/ai_chat/core/common/buildflags/buildflags.gni")
+import("//crux/components/commander/common/buildflags/buildflags.gni")
 import("//testing/libfuzzer/fuzzer_test.gni")
 
 assert(enable_commander)
@@ -35,7 +35,7 @@ source_set("commander") {
 
   public_deps = [
     "//base",
-    "//brave/components/commander/browser",
+    "//crux/components/commander/browser",
     "//chrome/browser/profiles:profile",
     "//chrome/browser/ui/browser_window",
     "//components/keyed_service/core",
@@ -45,11 +45,11 @@ source_set("commander") {
 
   deps = [
     ":fuzzy_finder",
-    "//brave/app:command_ids",
-    "//brave/browser/misc_metrics",
-    "//brave/components/ai_chat/core/common/buildflags",
-    "//brave/components/commander/common",
-    "//brave/components/resources:strings",
+    "//crux/app:command_ids",
+    "//crux/browser/misc_metrics",
+    "//crux/components/ai_chat/core/common/buildflags",
+    "//crux/components/commander/common",
+    "//crux/components/resources:strings",
     "//chrome/app:command_ids",
     "//chrome/app:generated_resources",
     "//chrome/browser/bookmarks",
@@ -82,7 +82,7 @@ source_set("commander") {
   ]
 
   if (enable_ai_chat) {
-    deps += [ "//brave/components/ai_chat/core/browser" ]
+    deps += [ "//crux/components/ai_chat/core/browser" ]
   }
 }
 
@@ -95,10 +95,10 @@ source_set("browser_tests") {
   deps = [
     ":commander",
     "//base",
-    "//brave/browser/ui",
-    "//brave/components/commander/browser",
-    "//brave/components/containers/core/common:features",
-    "//brave/components/resources:strings_grit",
+    "//crux/browser/ui",
+    "//crux/components/commander/browser",
+    "//crux/components/containers/core/common:features",
+    "//crux/components/resources:strings_grit",
     "//chrome/browser/profiles",
     "//chrome/browser/profiles:profile",
     "//chrome/browser/ui/location_bar",
@@ -120,8 +120,8 @@ source_set("interactive_ui_tests") {
   deps = [
     ":commander",
     "//base",
-    "//brave/browser/ui",
-    "//brave/components/commander/browser",
+    "//crux/browser/ui",
+    "//crux/components/commander/browser",
     "//chrome/browser/profiles:profile",
     "//chrome/browser/ui:browser_window_header",
     "//chrome/browser/ui/location_bar",
@@ -144,8 +144,8 @@ source_set("unit_tests") {
     ":commander",
     ":fuzzy_finder",
     "//base",
-    "//brave/browser/ui",
-    "//brave/components/commander/browser",
+    "//crux/browser/ui",
+    "//crux/components/commander/browser",
     "//chrome/browser/ui/window_metadata",
     "//chrome/test:test_support",
     "//chrome/test/base:browser_with_test_window_test",

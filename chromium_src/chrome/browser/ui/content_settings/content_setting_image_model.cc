@@ -10,15 +10,15 @@
 
 #include "base/check_op.h"
 #include "base/containers/span.h"
-#include "brave/browser/ui/content_settings/brave_content_setting_image_models.h"
-#include "brave/components/vector_icons/vector_icons.h"
+#include "crux/browser/ui/content_settings/crux_content_setting_image_models.h"
+#include "crux/components/vector_icons/vector_icons.h"
 #include "components/vector_icons/vector_icons.h"
 #include "ui/gfx/vector_icon_types.h"
 
 namespace {
 
-// Returns whether `type` uses a Brave icon, setting `icon` and `badge` if so.
-bool BraveGetIconFromType(ContentSettingsType type,
+// Returns whether `type` uses a Crux icon, setting `icon` and `badge` if so.
+bool CruxGetIconFromType(ContentSettingsType type,
                           bool blocked,
                           raw_ptr<const gfx::VectorIcon>* icon,
                           raw_ptr<const gfx::VectorIcon>* badge) {
@@ -31,22 +31,22 @@ bool BraveGetIconFromType(ContentSettingsType type,
   return true;
 }
 
-constexpr bool IsShownByBrave(ContentSettingImageModel::ImageType type) {
-  return !std::ranges::contains(kBraveRemovedContentSettingImageTypes, type);
+constexpr bool IsShownByCrux(ContentSettingImageModel::ImageType type) {
+  return !std::ranges::contains(kCruxRemovedContentSettingImageTypes, type);
 }
 
 // Returns the element identifiers of `kImageOrder`, less the image models
-// Brave removes. Brave's autoplay model reuses kMediaStream's image type, so it
+// Crux removes. Crux's autoplay model reuses kMediaStream's image type, so it
 // adds no identifier of its own.
 template <const auto& kImageOrder, auto kGetElementIdentifier>
-base::span<const ui::ElementIdentifier> BraveGetAllElementIdentifiers() {
+base::span<const ui::ElementIdentifier> CruxGetAllElementIdentifiers() {
   static constexpr auto kIdentifiers = []() consteval {
     std::array<ui::ElementIdentifier,
-               std::ranges::count_if(kImageOrder, IsShownByBrave)>
+               std::ranges::count_if(kImageOrder, IsShownByCrux)>
         result;
     size_t i = 0;
     for (ContentSettingImageModel::ImageType type : kImageOrder) {
-      if (IsShownByBrave(type)) {
+      if (IsShownByCrux(type)) {
         result[i++] = kGetElementIdentifier(type);
       }
     }

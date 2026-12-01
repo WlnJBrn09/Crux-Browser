@@ -4,9 +4,9 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave content public browser sources.
+  - description: Add the Crux content public browser sources.
     add_literal_to_list:
       target: browser_sources
       list_name: sources
-      literal: brave_content_public_browser_sources
-      import: //brave/content/public/browser/sources.gni
+      literal: crux_content_public_browser_sources
+      import: //crux/content/public/browser/sources.gni

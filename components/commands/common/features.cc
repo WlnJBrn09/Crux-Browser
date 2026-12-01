@@ -3,13 +3,13 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/commands/common/features.h"
+#include "crux/components/commands/common/features.h"
 
 namespace commands::features {
 
-// This feature enables a page a brave://commands which lists all available
-// commands in Brave, and the shortcut for executing them. In future, this will
+// This feature enables a page a crux://commands which lists all available
+// commands in Crux, and the shortcut for executing them. In future, this will
 // allow configuring the shortcuts for various commands.
-BASE_FEATURE(kBraveCommands, base::FEATURE_ENABLED_BY_DEFAULT);
+BASE_FEATURE(kCruxCommands, base::FEATURE_ENABLED_BY_DEFAULT);
 
 }  // namespace commands::features

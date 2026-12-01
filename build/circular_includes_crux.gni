@@ -1,0 +1,20 @@
+# Copyright (c) 2026 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+# Crux counterpart to Chromium's `allow_circular_includes_from_untriaged`.
+allow_circular_includes_from_crux = [
+  # //crux/browser:core's allow_circular_includes_from pulls in
+  # //crux/browser/tor:impl, which depends back on
+  # //crux/browser:browser_process.
+  "//crux/browser:core",
+
+  # crux_prefs_util_impl depends back on //crux/browser/extensions:extensions.
+  "//crux/browser/extensions:extensions",
+
+  # crux_ui_allow_circular_includes_from lists sub-targets (e.g.
+  # //crux/browser/ui/crux_origin) that depend back on
+  # //crux/browser/ui:ui.
+  "//crux/browser/ui:ui",
+]

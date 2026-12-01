@@ -5,7 +5,7 @@
 
 module network.mojom;
 
-[BraveExtend]
+[CruxExtend]
 struct HostPortPair {
   string username;
   string password;

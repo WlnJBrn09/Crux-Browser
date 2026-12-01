@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/google_sign_in_permission/google_sign_in_permission_util.h"
+#include "crux/components/google_sign_in_permission/google_sign_in_permission_util.h"
 
 #include <utility>
 #include <vector>
@@ -14,7 +14,7 @@
 #include "base/functional/callback_forward.h"
 #include "base/memory/weak_ptr.h"
 #include "base/no_destructor.h"
-#include "brave/components/google_sign_in_permission/features.h"
+#include "crux/components/google_sign_in_permission/features.h"
 #include "components/content_settings/core/common/content_settings_pattern.h"
 #include "content/public/browser/browser_context.h"
 #include "content/public/browser/navigation_controller.h"
@@ -101,7 +101,7 @@ bool IsGoogleAuthRelatedRequest(const GURL& request_url,
 }
 
 bool IsGoogleSignInFeatureEnabled() {
-  return base::FeatureList::IsEnabled(features::kBraveGoogleSignInPermission);
+  return base::FeatureList::IsEnabled(features::kCruxGoogleSignInPermission);
 }
 
 blink::mojom::PermissionStatus GetCurrentGoogleSignInPermissionStatus(
@@ -112,7 +112,7 @@ blink::mojom::PermissionStatus GetCurrentGoogleSignInPermissionStatus(
       ->GetPermissionResultForCurrentDocument(
           content::PermissionDescriptorUtil::
               CreatePermissionDescriptorForPermissionType(
-                  blink::PermissionType::BRAVE_GOOGLE_SIGN_IN),
+                  blink::PermissionType::CRUX_GOOGLE_SIGN_IN),
           contents->GetPrimaryMainFrame(),
           /*should_include_device_status=*/false)
       .status;
@@ -136,7 +136,7 @@ void CreateGoogleSignInPermissionRequest(
       content::PermissionRequestDescription(
           content::PermissionDescriptorUtil::
               CreatePermissionDescriptorForPermissionType(
-                  blink::PermissionType::BRAVE_GOOGLE_SIGN_IN),
+                  blink::PermissionType::CRUX_GOOGLE_SIGN_IN),
           /*user_gesture*/ true),
       std::move(callback));
 }

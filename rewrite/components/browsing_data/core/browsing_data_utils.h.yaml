@@ -5,9 +5,9 @@
 
 substitutions:
   - description: |
-      Add BRAVE_AI_CHAT to BrowsingDataType, keeping MAX_VALUE last.
+      Add CRUX_AI_CHAT to BrowsingDataType, keeping MAX_VALUE last.
 
-      Guarded by ENABLE_AI_CHAT: builds without Brave Leo keep MAX_VALUE
+      Guarded by ENABLE_AI_CHAT: builds without Crux Leo keep MAX_VALUE
       pointed at the last upstream entry.
     regex:
       re_pattern: '(enum class BrowsingDataType \{.+?,)\s+MAX_VALUE = (\w+),'
@@ -15,8 +15,8 @@ substitutions:
       replace: |-
         \1
         #if BUILDFLAG(ENABLE_AI_CHAT)
-          BRAVE_AI_CHAT = \2 + 1,
-          MAX_VALUE = BRAVE_AI_CHAT,
+          CRUX_AI_CHAT = \2 + 1,
+          MAX_VALUE = CRUX_AI_CHAT,
         #else
           MAX_VALUE = \2,
         #endif
@@ -25,4 +25,4 @@ substitutions:
       Include what the substitutions above use
     add_include:
       header:
-        - brave/components/ai_chat/core/common/buildflags/buildflags.h
+        - crux/components/ai_chat/core/common/buildflags/buildflags.h

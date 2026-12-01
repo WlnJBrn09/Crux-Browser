@@ -5,7 +5,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 # update.py vendors the CLI tools in versions.py and their deps.
-# Run this script via npm run update_brave_tools_crates
+# Run this script via npm run update_crux_tools_crates
 # whenever you need to add a new CLI tool,
 # or bump the version of an existing one.
 
@@ -25,10 +25,10 @@ import toml
 import urllib.parse
 import urllib.request
 
-import brave_chromium_utils
+import crux_chromium_utils
 import versions
 
-with brave_chromium_utils.sys_path('//tools/rust'):
+with crux_chromium_utils.sys_path('//tools/rust'):
     import update_rust
 
     CARGO = os.path.join(
@@ -84,7 +84,7 @@ def setup_workspace():
     # Write content to Cargo.toml
     cargo_toml = {
         'package': {
-            'name': 'brave-tools-crates',
+            'name': 'crux-tools-crates',
             'version': '0.1.0',
             'edition': '2021',
         }
@@ -134,7 +134,7 @@ def update_crate(crate_name, precise_version):
         urllib.parse.quote(p, safe='') for p in (crate_name, precise_version)
     )
     req = urllib.request.Request(
-        index_url, headers={'User-Agent': 'brave-tools-crates'}
+        index_url, headers={'User-Agent': 'crux-tools-crates'}
     )
     with _safe_urlopen(req) as resp:
         index_data = json.loads(resp.read())

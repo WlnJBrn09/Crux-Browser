@@ -8,7 +8,7 @@
   const D = W.document
   const L = D.location
   const O = Object
-  const BU = W.BRAVE
+  const BU = W.CRUX
   const exceptionEncoding = '*exception*'
 
   const storageSettingSelect = D.getElementById('ephemeral-storage-setting')

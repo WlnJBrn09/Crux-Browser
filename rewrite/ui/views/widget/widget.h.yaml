@@ -9,7 +9,7 @@ substitutions:
   - description: |
       Make Widget::Init virtual
 
-      Allows BraveVideoOverlayWindowViews to adjust InitParams before the
+      Allows CruxVideoOverlayWindowViews to adjust InitParams before the
       widget is initialized.
     make_virtual:
       class_name: Widget

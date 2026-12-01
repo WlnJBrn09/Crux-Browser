@@ -9,7 +9,7 @@ substitutions:
       class_name: ExtensionsMenuEntryView
       method_name: UpdateContextMenuButton
 
-  - description: 'Friend BraveExtensionsMenuEntryView'
+  - description: 'Friend CruxExtensionsMenuEntryView'
     add_friend:
       class_name: ExtensionsMenuEntryView
-      friend_type: class BraveExtensionsMenuEntryView
+      friend_type: class CruxExtensionsMenuEntryView

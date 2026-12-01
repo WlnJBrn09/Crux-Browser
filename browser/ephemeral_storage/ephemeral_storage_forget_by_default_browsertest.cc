@@ -4,10 +4,10 @@
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
 #include "base/strings/string_util.h"
-#include "brave/browser/brave_shields/brave_shields_settings_service_factory.h"
-#include "brave/browser/ephemeral_storage/ephemeral_storage_browsertest.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_settings_service.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_utils.h"
+#include "crux/browser/crux_shields/crux_shields_settings_service_factory.h"
+#include "crux/browser/ephemeral_storage/ephemeral_storage_browsertest.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_settings_service.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_utils.h"
 #include "chrome/browser/content_settings/cookie_settings_factory.h"
 #include "chrome/browser/content_settings/host_content_settings_map_factory.h"
 #include "chrome/browser/profiles/profile.h"
@@ -36,7 +36,7 @@ class EphemeralStorageForgetByDefaultBrowserTest
  public:
   EphemeralStorageForgetByDefaultBrowserTest() {
     scoped_feature_list_.InitAndEnableFeature(
-        net::features::kBraveForgetFirstPartyStorage);
+        net::features::kCruxForgetFirstPartyStorage);
   }
 
   ~EphemeralStorageForgetByDefaultBrowserTest() override = default;
@@ -45,13 +45,13 @@ class EphemeralStorageForgetByDefaultBrowserTest
     EphemeralStorageBrowserTest::SetUpOnMainThread();
 
     auto* profile = browser()->GetProfile();
-    brave_shields_settings_ =
-        BraveShieldsSettingsServiceFactory::GetForProfile(profile);
+    crux_shields_settings_ =
+        CruxShieldsSettingsServiceFactory::GetForProfile(profile);
   }
 
   void TearDownOnMainThread() override {
     EphemeralStorageBrowserTest::TearDownOnMainThread();
-    brave_shields_settings_ = nullptr;
+    crux_shields_settings_ = nullptr;
   }
 
   void SetAndCheckValuesInFrames(WebContents* web_contents,
@@ -74,7 +74,7 @@ class EphemeralStorageForgetByDefaultBrowserTest
   }
 
  protected:
-  raw_ptr<brave_shields::BraveShieldsSettingsService> brave_shields_settings_ =
+  raw_ptr<crux_shields::CruxShieldsSettingsService> crux_shields_settings_ =
       nullptr;
   base::test::ScopedFeatureList scoped_feature_list_;
 };
@@ -82,13 +82,13 @@ class EphemeralStorageForgetByDefaultBrowserTest
 IN_PROC_BROWSER_TEST_F(EphemeralStorageForgetByDefaultBrowserTest,
                        ForgetFirstParty) {
   EXPECT_EQ(
-      brave_shields::GetCookieControlType(
+      crux_shields::GetCookieControlType(
           content_settings(),
           CookieSettingsFactory::GetForProfile(browser()->GetProfile()).get(),
           a_site_ephemeral_storage_url_),
-      brave_shields::ControlType::BLOCK_THIRD_PARTY);
+      crux_shields::ControlType::BLOCK_THIRD_PARTY);
 
-  brave_shields_settings_->SetForgetFirstPartyStorageEnabled(
+  crux_shields_settings_->SetForgetFirstPartyStorageEnabled(
       true, a_site_ephemeral_storage_url_);
 
   WebContents* first_party_tab = LoadURLInNewTab(a_site_ephemeral_storage_url_);
@@ -110,13 +110,13 @@ IN_PROC_BROWSER_TEST_F(EphemeralStorageForgetByDefaultBrowserTest,
 IN_PROC_BROWSER_TEST_F(EphemeralStorageForgetByDefaultBrowserTest,
                        ForgetFirstPartyOnSubdomain) {
   EXPECT_EQ(
-      brave_shields::GetCookieControlType(
+      crux_shields::GetCookieControlType(
           content_settings(),
           CookieSettingsFactory::GetForProfile(browser()->GetProfile()).get(),
           a_site_ephemeral_storage_url_),
-      brave_shields::ControlType::BLOCK_THIRD_PARTY);
+      crux_shields::ControlType::BLOCK_THIRD_PARTY);
 
-  brave_shields_settings_->SetForgetFirstPartyStorageEnabled(
+  crux_shields_settings_->SetForgetFirstPartyStorageEnabled(
       true, a_site_ephemeral_storage_url_);
 
   const GURL sub_a_site_ephemeral_storage_url =
@@ -143,13 +143,13 @@ IN_PROC_BROWSER_TEST_F(EphemeralStorageForgetByDefaultBrowserTest,
   const GURL sub_a_site_ephemeral_storage_url =
       https_server_.GetURL("sub.a.com", "/ephemeral_storage.html");
   EXPECT_EQ(
-      brave_shields::GetCookieControlType(
+      crux_shields::GetCookieControlType(
           content_settings(),
           CookieSettingsFactory::GetForProfile(browser()->GetProfile()).get(),
           sub_a_site_ephemeral_storage_url),
-      brave_shields::ControlType::BLOCK_THIRD_PARTY);
+      crux_shields::ControlType::BLOCK_THIRD_PARTY);
 
-  brave_shields_settings_->SetForgetFirstPartyStorageEnabled(
+  crux_shields_settings_->SetForgetFirstPartyStorageEnabled(
       true, sub_a_site_ephemeral_storage_url);
 
   WebContents* first_party_tab = LoadURLInNewTab(a_site_ephemeral_storage_url_);
@@ -173,13 +173,13 @@ IN_PROC_BROWSER_TEST_F(EphemeralStorageForgetByDefaultBrowserTest,
   const GURL sub_a_site_ephemeral_storage_url =
       https_server_.GetURL("sub.a.com", "/ephemeral_storage.html");
   EXPECT_EQ(
-      brave_shields::GetCookieControlType(
+      crux_shields::GetCookieControlType(
           content_settings(),
           CookieSettingsFactory::GetForProfile(browser()->GetProfile()).get(),
           sub_a_site_ephemeral_storage_url),
-      brave_shields::ControlType::BLOCK_THIRD_PARTY);
+      crux_shields::ControlType::BLOCK_THIRD_PARTY);
 
-  brave_shields_settings_->SetForgetFirstPartyStorageEnabled(
+  crux_shields_settings_->SetForgetFirstPartyStorageEnabled(
       true, sub_a_site_ephemeral_storage_url);
 
   WebContents* sub_first_party_tab =
@@ -204,18 +204,18 @@ IN_PROC_BROWSER_TEST_F(EphemeralStorageForgetByDefaultBrowserTest,
                        ForgetFirstPartyInheritedInIncognito) {
   BrowserWindowInterface* incognito_browser = CreateIncognitoBrowser(nullptr);
   EXPECT_EQ(
-      brave_shields::GetCookieControlType(
+      crux_shields::GetCookieControlType(
           HostContentSettingsMapFactory::GetForProfile(
               incognito_browser->GetProfile()),
           CookieSettingsFactory::GetForProfile(incognito_browser->GetProfile())
               .get(),
           a_site_ephemeral_storage_url_),
-      brave_shields::ControlType::BLOCK_THIRD_PARTY);
+      crux_shields::ControlType::BLOCK_THIRD_PARTY);
 
-  brave_shields_settings_->SetForgetFirstPartyStorageEnabled(
+  crux_shields_settings_->SetForgetFirstPartyStorageEnabled(
       true, a_site_ephemeral_storage_url_);
 
-  EXPECT_TRUE(brave_shields_settings_->GetForgetFirstPartyStorageEnabled(
+  EXPECT_TRUE(crux_shields_settings_->GetForgetFirstPartyStorageEnabled(
       a_site_ephemeral_storage_url_));
 
   ASSERT_TRUE(ui_test_utils::NavigateToURL(incognito_browser,
@@ -239,9 +239,9 @@ IN_PROC_BROWSER_TEST_F(EphemeralStorageForgetByDefaultBrowserTest,
 
 IN_PROC_BROWSER_TEST_F(EphemeralStorageForgetByDefaultBrowserTest,
                        NavigationCookiesAreCleared) {
-  brave_shields_settings_->SetForgetFirstPartyStorageEnabled(
+  crux_shields_settings_->SetForgetFirstPartyStorageEnabled(
       true, a_site_ephemeral_storage_url_);
-  brave_shields_settings_->SetForgetFirstPartyStorageEnabled(
+  crux_shields_settings_->SetForgetFirstPartyStorageEnabled(
       true, b_site_ephemeral_storage_url_);
 
   const GURL a_site_set_cookie_url = https_server_.GetURL(
@@ -294,7 +294,7 @@ IN_PROC_BROWSER_TEST_F(EphemeralStorageForgetByDefaultBrowserTest,
 
 IN_PROC_BROWSER_TEST_F(EphemeralStorageForgetByDefaultBrowserTest,
                        NavigationRedirectCookiesAreCleared) {
-  brave_shields_settings_->SetForgetFirstPartyStorageEnabled(true, GURL());
+  crux_shields_settings_->SetForgetFirstPartyStorageEnabled(true, GURL());
 
   const GURL a_site_url =
       https_server_.GetURL("0.com",
@@ -339,7 +339,7 @@ IN_PROC_BROWSER_TEST_F(EphemeralStorageForgetByDefaultBrowserTest,
   const GURL a_site_set_cookie_url(
       "https://a.com/set-cookie?name=acom;path=/"
       ";SameSite=None;Secure;Max-Age=600");
-  brave_shields_settings_->SetForgetFirstPartyStorageEnabled(
+  crux_shields_settings_->SetForgetFirstPartyStorageEnabled(
       true, a_site_set_cookie_url);
 
   // Cookies should NOT exist for a.com.
@@ -366,7 +366,7 @@ IN_PROC_BROWSER_TEST_F(EphemeralStorageForgetByDefaultBrowserTest,
   const GURL a_site_set_cookie_url(
       "https://a.com/set-cookie?name=acom;path=/"
       ";SameSite=None;Secure;Max-Age=600");
-  brave_shields_settings_->SetForgetFirstPartyStorageEnabled(
+  crux_shields_settings_->SetForgetFirstPartyStorageEnabled(
       true, a_site_set_cookie_url);
 
   // Cookies should NOT exist for a.com.
@@ -395,9 +395,9 @@ IN_PROC_BROWSER_TEST_F(EphemeralStorageForgetByDefaultBrowserTest,
 
 IN_PROC_BROWSER_TEST_F(EphemeralStorageForgetByDefaultBrowserTest,
                        DisabledShieldsDontForgetFirstParty) {
-  brave_shields_settings_->SetForgetFirstPartyStorageEnabled(
+  crux_shields_settings_->SetForgetFirstPartyStorageEnabled(
       true, a_site_ephemeral_storage_url_);
-  brave_shields::SetBraveShieldsEnabled(content_settings(), false,
+  crux_shields::SetCruxShieldsEnabled(content_settings(), false,
                                         a_site_ephemeral_storage_url_);
 
   // Navigate to a.com which includes b.com.
@@ -450,9 +450,9 @@ IN_PROC_BROWSER_TEST_F(EphemeralStorageForgetByDefaultBrowserTest,
       https_server_.GetURL("sub.a.com", "/ephemeral_storage.html");
   const GURL a_com_simple_url = https_server_.GetURL("a.com", "/simple.html");
 
-  brave_shields_settings_->SetForgetFirstPartyStorageEnabled(
+  crux_shields_settings_->SetForgetFirstPartyStorageEnabled(
       true, sub_a_site_set_cookie_url);
-  brave_shields::SetBraveShieldsEnabled(content_settings(), false,
+  crux_shields::SetCruxShieldsEnabled(content_settings(), false,
                                         sub_a_site_set_cookie_url);
 
   WebContents* sub_site_a_tab_network_cookies =
@@ -507,8 +507,8 @@ class EphemeralStorageForgetByDefaultIsDefaultBrowserTest
  public:
   EphemeralStorageForgetByDefaultIsDefaultBrowserTest() {
     scoped_feature_list_.InitAndEnableFeatureWithParameters(
-        net::features::kBraveForgetFirstPartyStorage,
-        {{"BraveForgetFirstPartyStorageByDefault", "true"}});
+        net::features::kCruxForgetFirstPartyStorage,
+        {{"CruxForgetFirstPartyStorageByDefault", "true"}});
   }
   ~EphemeralStorageForgetByDefaultIsDefaultBrowserTest() override = default;
 
@@ -521,9 +521,9 @@ IN_PROC_BROWSER_TEST_F(EphemeralStorageForgetByDefaultIsDefaultBrowserTest,
   const GURL a_site_set_cookie_url(
       "https://a.com/set-cookie?name=acom;path=/"
       ";SameSite=None;Secure;Max-Age=600");
-  EXPECT_TRUE(brave_shields_settings_->GetForgetFirstPartyStorageEnabled(
+  EXPECT_TRUE(crux_shields_settings_->GetForgetFirstPartyStorageEnabled(
       a_site_set_cookie_url));
-  EXPECT_TRUE(brave_shields_settings_->GetForgetFirstPartyStorageEnabled(
+  EXPECT_TRUE(crux_shields_settings_->GetForgetFirstPartyStorageEnabled(
       b_site_ephemeral_storage_url_));
   // Cookies should NOT exist for a.com.
   EXPECT_EQ(0u, GetAllCookies().size());
@@ -550,10 +550,10 @@ class EphemeralStorageForgetByDefaultDisabledBrowserTest
   EphemeralStorageForgetByDefaultDisabledBrowserTest() {
     if (IsPreTest()) {
       scoped_feature_list_.InitAndEnableFeature(
-          net::features::kBraveForgetFirstPartyStorage);
+          net::features::kCruxForgetFirstPartyStorage);
     } else {
       scoped_feature_list_.InitWithFeatures(
-          {}, {net::features::kBraveForgetFirstPartyStorage,
+          {}, {net::features::kCruxForgetFirstPartyStorage,
                net::features::kThirdPartyStoragePartitioning});
     }
   }
@@ -563,13 +563,13 @@ class EphemeralStorageForgetByDefaultDisabledBrowserTest
     EphemeralStorageBrowserTest::SetUpOnMainThread();
 
     auto* profile = browser()->GetProfile();
-    brave_shields_settings_ =
-        BraveShieldsSettingsServiceFactory::GetForProfile(profile);
+    crux_shields_settings_ =
+        CruxShieldsSettingsServiceFactory::GetForProfile(profile);
   }
 
   void TearDownOnMainThread() override {
     EphemeralStorageBrowserTest::TearDownOnMainThread();
-    brave_shields_settings_ = nullptr;
+    crux_shields_settings_ = nullptr;
   }
 
   static bool IsPreTest() {
@@ -579,7 +579,7 @@ class EphemeralStorageForgetByDefaultDisabledBrowserTest
   }
 
  protected:
-  raw_ptr<brave_shields::BraveShieldsSettingsService> brave_shields_settings_ =
+  raw_ptr<crux_shields::CruxShieldsSettingsService> crux_shields_settings_ =
       nullptr;
   base::test::ScopedFeatureList scoped_feature_list_;
 };
@@ -589,9 +589,9 @@ IN_PROC_BROWSER_TEST_F(EphemeralStorageForgetByDefaultDisabledBrowserTest,
   const GURL a_site_set_cookie_url(
       "https://a.com/set-cookie?name=acom;path=/"
       ";SameSite=None;Secure;Max-Age=600");
-  brave_shields_settings_->SetForgetFirstPartyStorageEnabled(
+  crux_shields_settings_->SetForgetFirstPartyStorageEnabled(
       true, a_site_set_cookie_url);
-  EXPECT_TRUE(brave_shields_settings_->GetForgetFirstPartyStorageEnabled(
+  EXPECT_TRUE(crux_shields_settings_->GetForgetFirstPartyStorageEnabled(
       a_site_set_cookie_url));
 }
 
@@ -602,11 +602,11 @@ IN_PROC_BROWSER_TEST_F(EphemeralStorageForgetByDefaultDisabledBrowserTest,
       ";SameSite=None;Secure;Max-Age=600");
   const GURL a_com_empty("https://a.com/empty.html");
   EXPECT_EQ(
-      brave_shields::GetCookieControlType(
+      crux_shields::GetCookieControlType(
           content_settings(),
           CookieSettingsFactory::GetForProfile(browser()->GetProfile()).get(),
           a_site_set_cookie_url),
-      brave_shields::ControlType::BLOCK_THIRD_PARTY);
+      crux_shields::ControlType::BLOCK_THIRD_PARTY);
 
   EXPECT_EQ(0u, GetAllCookies().size());
   EXPECT_TRUE(LoadURLInNewTab(a_site_set_cookie_url));
@@ -626,9 +626,9 @@ IN_PROC_BROWSER_TEST_F(EphemeralStorageForgetByDefaultDisabledBrowserTest,
   const GURL a_site_set_cookie_url(
       "https://a.com/set-cookie?name=acom;path=/"
       ";SameSite=None;Secure;Max-Age=600");
-  brave_shields_settings_->SetForgetFirstPartyStorageEnabled(
+  crux_shields_settings_->SetForgetFirstPartyStorageEnabled(
       true, a_site_set_cookie_url);
-  EXPECT_TRUE(brave_shields_settings_->GetForgetFirstPartyStorageEnabled(
+  EXPECT_TRUE(crux_shields_settings_->GetForgetFirstPartyStorageEnabled(
       a_site_set_cookie_url));
 
   ASSERT_TRUE(LoadURLInNewTab(a_site_set_cookie_url));
@@ -642,11 +642,11 @@ IN_PROC_BROWSER_TEST_F(EphemeralStorageForgetByDefaultDisabledBrowserTest,
                        ForgetFirstPartyDoesntClearIfWasActive) {
   const GURL a_com_empty("https://a.com/empty.html");
   EXPECT_EQ(
-      brave_shields::GetCookieControlType(
+      crux_shields::GetCookieControlType(
           content_settings(),
           CookieSettingsFactory::GetForProfile(browser()->GetProfile()).get(),
           a_com_empty),
-      brave_shields::ControlType::BLOCK_THIRD_PARTY);
+      crux_shields::ControlType::BLOCK_THIRD_PARTY);
 
   EXPECT_EQ(1u, GetAllCookies().size());
 }
@@ -656,7 +656,7 @@ class EphemeralStorageForgetByDefaultIncognitoBrowserTest
  public:
   EphemeralStorageForgetByDefaultIncognitoBrowserTest() {
     scoped_feature_list_.InitAndEnableFeature(
-        net::features::kBraveForgetFirstPartyStorage);
+        net::features::kCruxForgetFirstPartyStorage);
   }
   ~EphemeralStorageForgetByDefaultIncognitoBrowserTest() override = default;
 
@@ -684,7 +684,7 @@ IN_PROC_BROWSER_TEST_F(EphemeralStorageForgetByDefaultIncognitoBrowserTest,
   const GURL a_site_set_cookie_url(
       "https://a.com/set-cookie?name=acom;path=/"
       ";SameSite=None;Secure;Max-Age=600");
-  brave_shields_settings_->SetForgetFirstPartyStorageEnabled(
+  crux_shields_settings_->SetForgetFirstPartyStorageEnabled(
       true, a_site_set_cookie_url);
 
   // Cookies should NOT exist for a.com.
@@ -747,7 +747,7 @@ class EphemeralStorageForgetByDefaultDisabledByPolicyTest
  private:
   void DisableForgetFirstPartyByPolicy() {
     policy::PolicyMap policies;
-    policies.Set(policy::key::kDefaultBraveRemember1PStorageSetting,
+    policies.Set(policy::key::kDefaultCruxRemember1PStorageSetting,
                  policy::POLICY_LEVEL_MANDATORY, policy::POLICY_SCOPE_USER,
                  policy::POLICY_SOURCE_PLATFORM,
                  base::Value(CONTENT_SETTING_ALLOW), nullptr);
@@ -765,7 +765,7 @@ IN_PROC_BROWSER_TEST_F(EphemeralStorageForgetByDefaultDisabledByPolicyTest,
 
   // This call is ignored because Forget First Party Storage functionality is
   // disabled by policy.
-  brave_shields_settings_->SetForgetFirstPartyStorageEnabled(
+  crux_shields_settings_->SetForgetFirstPartyStorageEnabled(
       true, a_site_set_cookie_url);
 
   // Cookies should NOT exist for a.com.

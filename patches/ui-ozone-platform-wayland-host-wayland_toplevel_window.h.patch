@@ -1,0 +1,20 @@
+diff --git a/ui/ozone/platform/wayland/host/wayland_toplevel_window.h b/ui/ozone/platform/wayland/host/wayland_toplevel_window.h
+index 662461840b82fcfc2b5a9dd753d88b0d03f5046e..0e02050db805906477b27a23e846545a91924fcf 100644
+--- a/ui/ozone/platform/wayland/host/wayland_toplevel_window.h
++++ b/ui/ozone/platform/wayland/host/wayland_toplevel_window.h
+@@ -18,6 +18,7 @@
+ #include "ui/display/types/native_display_delegate.h"
+ #include "ui/gfx/geometry/size.h"
+ #include "ui/gfx/geometry/vector2d.h"
++#include "crux/ui/ozone/platform/wayland/host/crux_pointer_wayland.h"
+ #include "ui/ozone/platform/wayland/host/wayland_window.h"
+ #include "ui/ozone/platform/wayland/host/xdg_session.h"
+ #include "ui/ozone/public/platform_session_manager.h"
+@@ -140,6 +141,7 @@ class WaylandToplevelWindow : public WaylandWindow,
+   void SetAppmenu(const std::string& service_name,
+                   const std::string& object_path) override;
+   void UnsetAppmenu() override;
++  CRUX_WAYLAND_TOPLEVEL_WINDOW_CRUX_POINTER_OVERRIDES
+ 
+   // WorkspaceExtension:
+   std::string GetWorkspace() const override;

@@ -1,0 +1,19 @@
+include_rules = [
+  "+crux/components/api_request_helper",
+  "+crux/components/permissions",
+  "+crux/components/version_info",
+]
+
+specific_include_rules = {
+  "external_wallets_importer\\.cc": [
+    "+third_party/boringssl/src/include/openssl/digest.h",
+    "+third_party/boringssl/src/include/openssl/hkdf.h",
+    "+crux/third_party/argon2/src/include/argon2.h",
+  ],
+  "solana_provider_browsertest\\.cc": [
+    "!crux/components/crux_wallet/renderer/resource_helper.h",
+  ],
+  "solana_provider_renderer_browsertest\\.cc": [
+    "!crux/components/crux_wallet/renderer/resource_helper.h",
+  ],
+}

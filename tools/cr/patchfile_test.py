@@ -50,7 +50,7 @@ class PatchfileTest(unittest.TestCase):
                 dex_py, 'original\n', repo
             )
             self.fake_chromium_src.commit('Add dex.py', repo)
-            (repo / dex_py).write_text('original\nbrave_change\n')
+            (repo / dex_py).write_text('original\ncrux_change\n')
         self.fake_chromium_src.run_update_patches()
 
         patchfile = Patchfile(
@@ -90,7 +90,7 @@ class PatchfileTest(unittest.TestCase):
                 dex_py, 'original\n', repo
             )
             self.fake_chromium_src.commit('Add dex.py', repo)
-            (repo / dex_py).write_text('original\nbrave_change\n')
+            (repo / dex_py).write_text('original\ncrux_change\n')
         self.fake_chromium_src.run_update_patches()
 
         patchfile = Patchfile(
@@ -152,7 +152,7 @@ class PatchfileTest(unittest.TestCase):
         target_file = self.fake_chromium_src.chromium / test_idl
         target_file.write_text(
             target_file.read_text().replace(
-                'FROM_STORE', 'FROM_STORE,\n    FROM_BRAVE_STORE'
+                'FROM_STORE', 'FROM_STORE,\n    FROM_CRUX_STORE'
             )
         )
         self.fake_chromium_src.run_update_patches()
@@ -161,7 +161,7 @@ class PatchfileTest(unittest.TestCase):
         self.fake_chromium_src._run_git_command(
             ["checkout", "."], self.fake_chromium_src.chromium
         )
-        self.assertNotIn('FROM_BRAVE_STORE', target_file.read_text())
+        self.assertNotIn('FROM_CRUX_STORE', target_file.read_text())
 
         # Adding an upstream chromium change that should conflict with our
         # patch
@@ -177,7 +177,7 @@ class PatchfileTest(unittest.TestCase):
             self.fake_chromium_src.chromium,
         )
 
-        self.assertNotIn('FROM_BRAVE_STORE', target_file.read_text())
+        self.assertNotIn('FROM_CRUX_STORE', target_file.read_text())
         patchfile = Patchfile(
             path=self.fake_chromium_src.get_patchfile_path_for_source(
                 self.fake_chromium_src.chromium, test_idl
@@ -221,7 +221,7 @@ class PatchfileTest(unittest.TestCase):
         target_file = self.fake_chromium_src.chromium / test_idl
         target_file.write_text(
             target_file.read_text().replace(
-                'FROM_STORE', 'FROM_STORE,\n    FROM_BRAVE_STORE'
+                'FROM_STORE', 'FROM_STORE,\n    FROM_CRUX_STORE'
             )
         )
 
@@ -236,7 +236,7 @@ class PatchfileTest(unittest.TestCase):
         self.fake_chromium_src._run_git_command(
             ["checkout", "."], self.fake_chromium_src.chromium
         )
-        self.assertNotIn('FROM_BRAVE_STORE', target_file.read_text())
+        self.assertNotIn('FROM_CRUX_STORE', target_file.read_text())
 
         # Adding an upstream chromium change that should conflict with our
         # patch
@@ -252,7 +252,7 @@ class PatchfileTest(unittest.TestCase):
             self.fake_chromium_src.chromium,
         )
 
-        self.assertNotIn('FROM_BRAVE_STORE', target_file.read_text())
+        self.assertNotIn('FROM_CRUX_STORE', target_file.read_text())
         patchfile = Patchfile(
             path=self.fake_chromium_src.get_patchfile_path_for_source(
                 self.fake_chromium_src.chromium, test_idl
@@ -294,7 +294,7 @@ class PatchfileTest(unittest.TestCase):
         target_file = self.fake_chromium_src.chromium / test_idl
         target_file.write_text(
             target_file.read_text().replace(
-                'FROM_STORE', 'FROM_STORE,\n    FROM_BRAVE_STORE'
+                'FROM_STORE', 'FROM_STORE,\n    FROM_CRUX_STORE'
             ),
             newline='\n',
         )
@@ -347,7 +347,7 @@ class PatchfileTest(unittest.TestCase):
             self.fake_chromium_src.chromium,
         )
 
-        self.assertNotIn('FROM_BRAVE_STORE', target_file.read_text())
+        self.assertNotIn('FROM_CRUX_STORE', target_file.read_text())
         patchfile = Patchfile(
             path=self.fake_chromium_src.get_patchfile_path_for_source(
                 self.fake_chromium_src.chromium, test_idl
@@ -355,7 +355,7 @@ class PatchfileTest(unittest.TestCase):
         )
         status = patchfile.apply()
         self.assertEqual(status, Patchfile.ApplyStatus.CLEAN)
-        self.assertIn('FROM_BRAVE_STORE', target_file.read_text())
+        self.assertIn('FROM_CRUX_STORE', target_file.read_text())
 
     def test_apply_broken(self):
         '''Tests the behavior when applying a broken patchfile.'''
@@ -395,7 +395,7 @@ class PatchfileTest(unittest.TestCase):
 
         # A simple strip over the contents of the patch should break it
         target_patch = (
-            self.fake_chromium_src.brave
+            self.fake_chromium_src.crux
             / self.fake_chromium_src.get_patchfile_path_for_source(
                 self.fake_chromium_src.chromium, test_idl
             )
@@ -515,8 +515,8 @@ class PatchfileTest(unittest.TestCase):
         status = patchfile.apply()
         self.assertEqual(status, Patchfile.ApplyStatus.DELETED)
 
-    def test_source_from_brave(self):
-        """Tests the source_from_brave method of Patchfile."""
+    def test_source_from_crux(self):
+        """Tests the source_from_crux method of Patchfile."""
         dex_py = Path('build/android/gyp/dex.py')
         devtools_ts = Path(
             'front_end/panels/timeline/components/LiveMetricsView.ts'
@@ -534,19 +534,19 @@ class PatchfileTest(unittest.TestCase):
                 source, 'original\n', repo
             )
             self.fake_chromium_src.commit(f'Add {source.name}', repo)
-            (repo / source).write_text('original\nbrave_change\n')
+            (repo / source).write_text('original\ncrux_change\n')
         self.fake_chromium_src.run_update_patches()
 
         self.assertEqual(
             Patchfile(
                 path=Path('patches/v8/build-android-gyp-dex.py.patch')
-            ).source_from_brave(),
+            ).source_from_crux(),
             repository.chromium.root / 'v8' / 'build/android/gyp/dex.py',
         )
         self.assertEqual(
             Patchfile(
                 path=Path('patches/build-android-gyp-dex.py.patch')
-            ).source_from_brave(),
+            ).source_from_crux(),
             repository.chromium.root / 'build/android/gyp/dex.py',
         )
 
@@ -559,7 +559,7 @@ class PatchfileTest(unittest.TestCase):
             'front_end/panels/timeline/components/LiveMetricsView.ts'
         )
         self.assertEqual(
-            Patchfile(path=Path(_devtools_patch)).source_from_brave(),
+            Patchfile(path=Path(_devtools_patch)).source_from_crux(),
             repository.chromium.root
             / 'third_party/devtools-frontend/src'
             / _devtools_source,
@@ -576,21 +576,21 @@ class PatchfileTest(unittest.TestCase):
                 dex_py, 'original\n', repo
             )
             self.fake_chromium_src.commit('Add dex.py', repo)
-            (repo / dex_py).write_text('original\nbrave_change\n')
+            (repo / dex_py).write_text('original\ncrux_change\n')
         self.fake_chromium_src.run_update_patches()
 
         self.assertEqual(
             Patchfile(
                 path=Path('patches/v8/build-android-gyp-dex.py.patch')
             ).path_from_repo(),
-            Repository(repository.chromium.root / 'v8').to_brave()
+            Repository(repository.chromium.root / 'v8').to_crux()
             / 'patches/v8/build-android-gyp-dex.py.patch',
         )
         self.assertEqual(
             Patchfile(
                 path=Path('patches/build-android-gyp-dex.py.patch')
             ).path_from_repo(),
-            repository.chromium.to_brave()
+            repository.chromium.to_crux()
             / 'patches/build-android-gyp-dex.py.patch',
         )
 
@@ -828,12 +828,12 @@ class PatchfileTest(unittest.TestCase):
             'Add foo.cc', self.fake_chromium_src.chromium
         )
         (self.fake_chromium_src.chromium / test_file).write_text(
-            'original\nbrave_change\n'
+            'original\ncrux_change\n'
         )
         self.fake_chromium_src.run_update_patches()
 
         plaster_path = (
-            self.fake_chromium_src.brave / 'rewrite/chrome/browser/foo.cc.yaml'
+            self.fake_chromium_src.crux / 'rewrite/chrome/browser/foo.cc.yaml'
         )
         plaster_path.parent.mkdir(parents=True, exist_ok=True)
         plaster_path.write_text('')
@@ -855,7 +855,7 @@ class PatchfileTest(unittest.TestCase):
             'Add foo.cc', self.fake_chromium_src.chromium
         )
         (self.fake_chromium_src.chromium / test_file).write_text(
-            'original\nbrave_change\n'
+            'original\ncrux_change\n'
         )
         self.fake_chromium_src.run_update_patches()
 
@@ -872,13 +872,13 @@ class PatchfileTest(unittest.TestCase):
         v8 = self.fake_chromium_src.chromium / 'v8'
         self.fake_chromium_src.write_and_stage_file(test_file, 'original\n', v8)
         self.fake_chromium_src.commit('Add foo.cc', v8)
-        (v8 / test_file).write_text('original\nbrave_change\n')
+        (v8 / test_file).write_text('original\ncrux_change\n')
         self.fake_chromium_src.run_update_patches()
 
         # A yaml that would match if the repository were listed. The fixture
         # lists `src` alone, so this patch is nobody's plaster.
         plaster_path = (
-            self.fake_chromium_src.brave / 'rewrite/v8/src/foo.cc.yaml'
+            self.fake_chromium_src.crux / 'rewrite/v8/src/foo.cc.yaml'
         )
         plaster_path.parent.mkdir(parents=True, exist_ok=True)
         plaster_path.write_text('')
@@ -897,11 +897,11 @@ class PatchfileTest(unittest.TestCase):
         v8 = self.fake_chromium_src.chromium / 'v8'
         self.fake_chromium_src.write_and_stage_file(test_file, 'original\n', v8)
         self.fake_chromium_src.commit('Add foo.cc', v8)
-        (v8 / test_file).write_text('original\nbrave_change\n')
+        (v8 / test_file).write_text('original\ncrux_change\n')
         self.fake_chromium_src.run_update_patches()
 
         plaster_path = (
-            self.fake_chromium_src.brave / 'rewrite/v8/src/foo.cc.yaml'
+            self.fake_chromium_src.crux / 'rewrite/v8/src/foo.cc.yaml'
         )
         plaster_path.parent.mkdir(parents=True, exist_ok=True)
         plaster_path.write_text('')
@@ -926,11 +926,11 @@ class PatchfileTest(unittest.TestCase):
         v8 = self.fake_chromium_src.chromium / 'v8'
         self.fake_chromium_src.write_and_stage_file(test_file, 'original\n', v8)
         self.fake_chromium_src.commit('Add foo.cc', v8)
-        (v8 / test_file).write_text('original\nbrave_change\n')
+        (v8 / test_file).write_text('original\ncrux_change\n')
         self.fake_chromium_src.run_update_patches()
 
         plaster_path = (
-            self.fake_chromium_src.brave / 'rewrite/v8/src/foo.cc.yaml'
+            self.fake_chromium_src.crux / 'rewrite/v8/src/foo.cc.yaml'
         )
         plaster_path.parent.mkdir(parents=True, exist_ok=True)
         plaster_path.write_text('')
@@ -946,7 +946,7 @@ class PatchfileTest(unittest.TestCase):
         # And the patch plaster would write is the patch that was read.
         self.assertEqual(
             target.patch.resolve(),
-            (self.fake_chromium_src.brave / patchfile.path).resolve(),
+            (self.fake_chromium_src.crux / patchfile.path).resolve(),
         )
 
 
@@ -972,7 +972,7 @@ class PatchfilePlasterApplyTest(unittest.TestCase):
     _SOURCE_FILE = Path('chrome/browser/foo.cc')
 
     _BASE_CONTENT = 'void old_func() {}\nstatic int x = 0;\n'
-    _BRAVE_CONTENT = 'void old_func() {}\nstatic int x = 1;\n'
+    _CRUX_CONTENT = 'void old_func() {}\nstatic int x = 1;\n'
     _UPSTREAM_CONTENT = 'void old_func() {}\nstatic int x = 2;\n'
 
     # count = 0 means "replace all matches, bypass count validation".
@@ -1003,7 +1003,7 @@ class PatchfilePlasterApplyTest(unittest.TestCase):
     def _write_plaster_yaml(self, content: str) -> None:
         """Writes the plaster under its repository's prefix in `rewrite/`."""
         yaml_path = (
-            self.fake_chromium_src.brave
+            self.fake_chromium_src.crux
             / 'rewrite'
             / self._REPOSITORY
             / self._SOURCE_FILE.parent
@@ -1013,7 +1013,7 @@ class PatchfilePlasterApplyTest(unittest.TestCase):
         yaml_path.write_text(content)
 
     def _commit_base_and_generate_patch(self) -> None:
-        """Commits BASE_CONTENT and generates a brave patch (x=0 -> 1)."""
+        """Commits BASE_CONTENT and generates a crux patch (x=0 -> 1)."""
         self.fake_chromium_src.write_and_stage_file(
             self._SOURCE_FILE, self._BASE_CONTENT, self.repo_path
         )
@@ -1021,7 +1021,7 @@ class PatchfilePlasterApplyTest(unittest.TestCase):
             f'Add {self._SOURCE_FILE.name}', self.repo_path
         )
 
-        (self.repo_path / self._SOURCE_FILE).write_text(self._BRAVE_CONTENT)
+        (self.repo_path / self._SOURCE_FILE).write_text(self._CRUX_CONTENT)
         self.fake_chromium_src.run_update_patches()
         self.fake_chromium_src._run_git_command(
             ['checkout', '.'], self.repo_path
@@ -1036,7 +1036,7 @@ class PatchfilePlasterApplyTest(unittest.TestCase):
         )
 
     def _setup_conflict_and_patchfile(self) -> Patchfile:
-        """Generates a brave patch, then commits UPSTREAM_CONTENT (x=0 -> 2)
+        """Generates a crux patch, then commits UPSTREAM_CONTENT (x=0 -> 2)
         so that applying the patch hits the conflict path in apply().
 
         Must be called after _write_plaster_yaml so the Patchfile constructor
@@ -1050,7 +1050,7 @@ class PatchfilePlasterApplyTest(unittest.TestCase):
         return self._patchfile()
 
     def _setup_broken_and_patchfile(self) -> tuple[Patchfile, Path]:
-        """Generates a valid brave patch.  Returns the Patchfile and the
+        """Generates a valid crux patch.  Returns the Patchfile and the
         absolute path to the patch file on disk.
 
         Strip the patch file after this call to trigger the broken-patch path
@@ -1058,7 +1058,7 @@ class PatchfilePlasterApplyTest(unittest.TestCase):
         """
         self._commit_base_and_generate_patch()
         patchfile = self._patchfile()
-        return patchfile, self.fake_chromium_src.brave / patchfile.path
+        return patchfile, self.fake_chromium_src.crux / patchfile.path
 
     def test_the_patch_is_recognised_as_plaster_managed(self):
         """The patch finds its plaster under its repository's prefix."""
@@ -1111,7 +1111,7 @@ class PatchfilePlasterApplyTest(unittest.TestCase):
         self._write_plaster_yaml(self._WORKING_YAML)
         patchfile = self._setup_conflict_and_patchfile()
         self.assertEqual(patchfile.apply(), Patchfile.ApplyStatus.PLASTER_FIXED)
-        patch_path = self.fake_chromium_src.brave / patchfile.path
+        patch_path = self.fake_chromium_src.crux / patchfile.path
         self.assertTrue(patch_path.exists())
         # Taken in the repository holding the source, so it names the source
         # the way that repository does, carrying no prefix of its own.
@@ -1119,12 +1119,12 @@ class PatchfilePlasterApplyTest(unittest.TestCase):
             f'a/{self._SOURCE_FILE.as_posix()}', patch_path.read_text()
         )
 
-    def test_source_from_brave_points_into_the_repository(self):
+    def test_source_from_crux_points_into_the_repository(self):
         """The path brockit reports for conflicts reaches the real source."""
         self._write_plaster_yaml(self._WORKING_YAML)
         patchfile = self._setup_conflict_and_patchfile()
         self.assertEqual(
-            patchfile.source_from_brave().resolve(),
+            patchfile.source_from_crux().resolve(),
             self.repo_path / self._SOURCE_FILE,
         )
 

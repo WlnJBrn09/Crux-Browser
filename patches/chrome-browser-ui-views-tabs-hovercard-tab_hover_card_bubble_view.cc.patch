@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/tabs/hovercard/tab_hover_card_bubble_view.cc b/chrome/browser/ui/views/tabs/hovercard/tab_hover_card_bubble_view.cc
-index e582c70239cba9924f189579ff12977660bb485b..5221b83879b0522310cc935582b445ce83fc93b6 100644
+index e582c70239cba9924f189579ff12977660bb485b..23cd3cafa5f999854256dbdd84d607cd5a46f101 100644
 --- a/chrome/browser/ui/views/tabs/hovercard/tab_hover_card_bubble_view.cc
 +++ b/chrome/browser/ui/views/tabs/hovercard/tab_hover_card_bubble_view.cc
 @@ -100,13 +100,13 @@ gfx::Size GetPreviewImageSize(gfx::Size preview_size,
@@ -60,7 +60,7 @@ index e582c70239cba9924f189579ff12977660bb485b..5221b83879b0522310cc935582b445ce
    }
  
   private:
-+  friend class BraveTabCardView;
++  friend class CruxTabCardView;
    raw_ptr<FadeLabelView> title_label_ = nullptr;
    raw_ptr<FadeLabelView> domain_label_ = nullptr;
    raw_ptr<FooterView> footer_view_ = nullptr;

@@ -19,7 +19,7 @@ substitutions:
 
   - description: |
       Create the tab menu model through the virtual CreateTabMenuModel() so
-      the Brave subclass can return BraveTabMenuModel.
+      the Crux subclass can return CruxTabMenuModel.
     regex:
       pattern: 'std::make_unique<TabMenuModel>('
       replace: 'CreateTabMenuModel('

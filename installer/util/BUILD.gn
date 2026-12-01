@@ -5,8 +5,8 @@
 
 source_set("util") {
   sources = [
-    "brave_shell_util.cc",
-    "brave_shell_util.h",
+    "crux_shell_util.cc",
+    "crux_shell_util.h",
   ]
 
   deps = [

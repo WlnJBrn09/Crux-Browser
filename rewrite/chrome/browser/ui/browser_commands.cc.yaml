@@ -5,15 +5,15 @@
 
 substitutions:
   - description: |-
-      Call BraveMaybeHandleReloadBypassingCache() in ReloadBypassingCache()
+      Call CruxMaybeHandleReloadBypassingCache() in ReloadBypassingCache()
 
       Before reloading, check if the browser is a Tor profile by calling
-      BraveMaybeHandleReloadBypassingCache() to handle the reload. If so,
+      CruxMaybeHandleReloadBypassingCache() to handle the reload. If so,
       return early.
 
     preempt_function_impl:
       function_name: ReloadBypassingCache
-      return_if: 'BraveMaybeHandleReloadBypassingCache(browser)'
+      return_if: 'CruxMaybeHandleReloadBypassingCache(browser)'
 
   - description:
       Replace chrome::kChromeUISplitViewNewTabPageURL to kChromeUINewTabURL in
@@ -37,7 +37,7 @@ substitutions:
       re_flags: [DOTALL]
       replace: |-
         \1#if BUILDFLAG(ENABLE_CONTAINERS)
-          if (!brave::MaybeAddTabAtInheritingActiveContainer(
+          if (!crux::MaybeAddTabAtInheritingActiveContainer(
               browser, new_tab_url, active_index + 1, true,
               tab_strip_model->GetTabGroupForTab(active_index),
               tab_strip_model->IsTabPinned(active_index)))
@@ -83,7 +83,7 @@ substitutions:
       replace: |-
         \1
           if (multiple_ui_tabs_selected &&
-              static_cast<BraveTabStripModel*>(tab_strip_model)
+              static_cast<CruxTabStripModel*>(tab_strip_model)
                   ->IsOnlyActiveTabAndTreeDescendantsSelected()) {
             multiple_ui_tabs_selected = false;
           }
@@ -101,7 +101,7 @@ substitutions:
       re_flags: [DOTALL]
       replace: |-
         \1 ||
-              static_cast<BraveTabStripModel*>(browser->GetTabStripModel())
+              static_cast<CruxTabStripModel*>(browser->GetTabStripModel())
                   ->IsOnlyActiveTabAndTreeDescendantsSelected()) {
 
   - description: |-
@@ -112,9 +112,9 @@ substitutions:
       When duplicating a non-active tab (e.g. via the tab context menu), the
       active tab is unrelated to the duplicated tab, and using it as the opener
       can place the new tab in a wrong tree in tree tab mode.
-      BraveInsertDuplicatedTab() sets the tab being duplicated as the opener in
+      CruxInsertDuplicatedTab() sets the tab being duplicated as the opener in
       that case when tree tabs are enabled.
     regex:
       re_pattern: '(content::WebContents\*\s+DuplicateTabAt\(.*?)tab_strip_model->InsertWebContentsAt\('
       re_flags: [DOTALL]
-      replace: '\1BraveInsertDuplicatedTab(tab_strip_model, index, '
+      replace: '\1CruxInsertDuplicatedTab(tab_strip_model, index, '

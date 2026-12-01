@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ntp_background_images/browser/sponsored_content/ntp_sponsored_images_component_installer.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/ntp_sponsored_images_component_installer.h"
 
 #include <memory>
 #include <utility>
@@ -11,12 +11,12 @@
 #include "base/containers/span.h"
 #include "base/files/file_path.h"
 #include "base/functional/bind.h"
-#include "brave/components/brave_component_updater/browser/brave_on_demand_updater.h"
-#include "brave/components/ntp_background_images/browser/ntp_background_images_update_util.h"
+#include "crux/components/crux_component_updater/browser/crux_on_demand_updater.h"
+#include "crux/components/ntp_background_images/browser/ntp_background_images_update_util.h"
 #include "components/component_updater/component_updater_service.h"
 #include "components/crx_file/id_util.h"
 
-using brave_component_updater::BraveOnDemandUpdater;
+using crux_component_updater::CruxOnDemandUpdater;
 
 namespace ntp_background_images {
 
@@ -95,7 +95,7 @@ NTPSponsoredImagesComponentInstallerPolicy::GetInstallerAttributes() const {
   return update_client::InstallerAttributes();
 }
 
-bool NTPSponsoredImagesComponentInstallerPolicy::IsBraveComponent() const {
+bool NTPSponsoredImagesComponentInstallerPolicy::IsCruxComponent() const {
   return true;
 }
 
@@ -105,7 +105,7 @@ void RegisterNTPSponsoredImagesComponent(
     const std::string& component_name,
     ComponentReadyCallback callback) {
   if (!component_update_service ||
-      BraveOnDemandUpdater::GetInstance()->is_component_update_disabled()) {
+      CruxOnDemandUpdater::GetInstance()->is_component_update_disabled()) {
     // In test, `component_update_service` could be nullptr.
     return;
   }

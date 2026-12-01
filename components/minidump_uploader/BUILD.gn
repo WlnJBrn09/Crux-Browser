@@ -18,7 +18,7 @@ robolectric_library("junit") {
     "//third_party/junit",
   ]
   sources = [
-    "android/javatests/src/org/chromium/components/minidump_uploader/BraveHttpURLConnectionFactoryImplTest.java",
-    "android/javatests/src/org/chromium/components/minidump_uploader/BraveMinidumpUploaderTest.java",
+    "android/javatests/src/org/chromium/components/minidump_uploader/CruxHttpURLConnectionFactoryImplTest.java",
+    "android/javatests/src/org/chromium/components/minidump_uploader/CruxMinidumpUploaderTest.java",
   ]
 }

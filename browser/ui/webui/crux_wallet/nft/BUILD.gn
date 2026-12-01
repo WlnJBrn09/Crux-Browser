@@ -1,0 +1,28 @@
+# Copyright (c) 2026 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
+
+assert(enable_crux_wallet)
+
+source_set("nft") {
+  sources = [
+    "nft_ui.cc",
+    "nft_ui.h",
+  ]
+  deps = [
+    "//crux/browser/ui/webui:untrusted_sanitized_image_source",
+    "//crux/components/crux_wallet/browser:constants",
+    "//crux/components/crux_wallet/common:common_constants",
+    "//crux/components/crux_wallet_ui:resources",
+    "//crux/components/crux_wallet_ui/nft:nft_display_generated",
+    "//crux/components/resources:static_resources_grit",
+    "//crux/components/resources:strings",
+    "//chrome/browser/profiles",
+    "//content/public/browser",
+    "//ui/webui",
+    "//ui/webui/resources:resources_grit",
+  ]
+}

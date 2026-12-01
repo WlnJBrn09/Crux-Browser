@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/ui/views/frame/layout/browser_view_tabbed_layout_impl.h b/chrome/browser/ui/views/frame/layout/browser_view_tabbed_layout_impl.h
-index 462a89218b72ff56237a4cdddfdad9b080bc64aa..3bdebf4a97bf5bd92ee2473ff077d00804de74a1 100644
+index 462a89218b72ff56237a4cdddfdad9b080bc64aa..53981dea969c70e0bd08ba86ec17b64b897b2f5d 100644
 --- a/chrome/browser/ui/views/frame/layout/browser_view_tabbed_layout_impl.h
 +++ b/chrome/browser/ui/views/frame/layout/browser_view_tabbed_layout_impl.h
 @@ -49,6 +49,7 @@ class BrowserViewTabbedLayoutImpl : public BrowserViewLayoutImpl {
    void DoPostLayoutCleanup() override;
  
   private:
-+  friend class BraveBrowserViewTabbedLayoutImpl;
++  friend class CruxBrowserViewTabbedLayoutImpl;
    struct HorizontalLayout;
    struct SeparatorInfo;
    struct SidePanelContentAnimation;

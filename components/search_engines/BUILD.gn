@@ -10,10 +10,10 @@ group("search_engines") {
 source_set("unit_tests") {
   testonly = true
 
-  sources = [ "brave_prepopulated_engines_unittest.cc" ]
+  sources = [ "crux_prepopulated_engines_unittest.cc" ]
 
   deps = [
-    "//brave/components/search_engines",
+    "//crux/components/search_engines",
     "//components/search_engines",
     "//components/search_engines:test_support",
     "//testing/gtest",

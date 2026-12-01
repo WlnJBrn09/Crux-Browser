@@ -6,7 +6,7 @@
 ##
 
 # Upstream Chromium test. The failure filtered here occurs only under
-# LeakSanitizer, and it is not caused by Brave: there is no chromium_src
+# LeakSanitizer, and it is not caused by Crux: there is no chromium_src
 # override and no patch under components/ui_devtools.
 #
 # The leak is in upstream production code. When a widget is torn down while the
@@ -38,8 +38,8 @@
 # failures on the non-sanitizer builders above are a separate, ongoing flake
 # that cannot be this leak. A LeakSanitizer report is only produced by an
 # LSAN-enabled build, so the failure mode tracked here is unreachable outside
-# ASAN/LSAN, and it is the only mode Brave CI has observed for this test. If a
-# non-sanitizer failure does show up in Brave CI it is a different root cause
+# ASAN/LSAN, and it is the only mode Crux CI has observed for this test. If a
+# non-sanitizer failure does show up in Crux CI it is a different root cause
 # and belongs in its own entry with its own root-cause comment, rather than
 # being pre-emptively covered here, which would drop coverage of this CSP
 # regression test on every Linux build.

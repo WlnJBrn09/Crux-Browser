@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_TIME_PERIOD_STORAGE_PREF_TIME_PERIOD_STORE_H_
-#define BRAVE_COMPONENTS_TIME_PERIOD_STORAGE_PREF_TIME_PERIOD_STORE_H_
+#ifndef CRUX_COMPONENTS_TIME_PERIOD_STORAGE_PREF_TIME_PERIOD_STORE_H_
+#define CRUX_COMPONENTS_TIME_PERIOD_STORAGE_PREF_TIME_PERIOD_STORE_H_
 
 #include "base/memory/raw_ptr.h"
-#include "brave/components/time_period_storage/time_period_store.h"
+#include "crux/components/time_period_storage/time_period_store.h"
 
 class PrefService;
 
@@ -43,4 +43,4 @@ class PrefTimePeriodStore : public TimePeriodStore {
   const char* dict_key_ = nullptr;
 };
 
-#endif  // BRAVE_COMPONENTS_TIME_PERIOD_STORAGE_PREF_TIME_PERIOD_STORE_H_
+#endif  // CRUX_COMPONENTS_TIME_PERIOD_STORAGE_PREF_TIME_PERIOD_STORE_H_

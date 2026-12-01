@@ -23,13 +23,13 @@
 #include "base/strings/utf_string_conversions.h"
 #include "base/test/task_environment.h"
 #include "base/test/test_future.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_credential_manager.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_service.h"
-#include "brave/components/ai_chat/core/browser/conversation_share_manager.h"
-#include "brave/components/ai_chat/core/browser/model_service.h"
-#include "brave/components/ai_chat/core/browser/tab_tracker_service.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_credential_manager.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_service.h"
+#include "crux/components/ai_chat/core/browser/conversation_share_manager.h"
+#include "crux/components/ai_chat/core/browser/model_service.h"
+#include "crux/components/ai_chat/core/browser/tab_tracker_service.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
 #include "components/os_crypt/async/browser/os_crypt_async.h"
 #include "components/os_crypt/async/browser/test_utils.h"
 #include "components/sync_preferences/testing_pref_service_syncable.h"
@@ -109,7 +109,7 @@ class AIChatServiceShareConversationTest : public testing::Test {
     // These tests exercise only ShareConversation, which is independent of
     // conversation storage. Keep storage disabled so the service starts no
     // async database work that would otherwise need draining at teardown.
-    prefs_.SetBoolean(prefs::kBraveChatStorageEnabled, false);
+    prefs_.SetBoolean(prefs::kCruxChatStorageEnabled, false);
 
     os_crypt_ = os_crypt_async::GetTestOSCryptAsyncForTesting(
         /*is_sync_for_unittests=*/true);

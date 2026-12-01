@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/url_sanitizer/core/browser/url_sanitizer_service.h"
+#include "crux/components/url_sanitizer/core/browser/url_sanitizer_service.h"
 
 #include <vector>
 
@@ -13,7 +13,7 @@
 #include "testing/gtest/include/gtest/gtest.h"
 #include "url/gurl.h"
 
-namespace brave {
+namespace crux {
 
 namespace {
 constexpr char kTestPatterns[] = R"(
@@ -45,8 +45,8 @@ constexpr char kTestPatterns[] = R"(
       "https://dev-pages.bravesoftware.com/clean-urls/exempted/*"
     ],
     "params": [
-      "brave_testing1",
-      "brave_testing2"
+      "crux_testing1",
+      "crux_testing2"
     ]
   }
 ])";
@@ -62,7 +62,7 @@ class URLSanitizerServiceUnitTest : public testing::Test,
   void WaitInitialization(const std::string& json) {
     base::RunLoop loop;
     SetInitializationCallbackForTesting(loop.QuitClosure());
-    brave::URLSanitizerComponentInstaller::RawConfig config;
+    crux::URLSanitizerComponentInstaller::RawConfig config;
     config.matchers = json;
     OnConfigReady(config);
     loop.Run();
@@ -99,18 +99,18 @@ TEST_F(URLSanitizerServiceUnitTest, ClearURLS) {
       SanitizeURL(
           GURL("https://dev-pages.bravesoftware.com/clean-urls/"
                "exempted/"
-               "?brave_testing1=foo&brave_testing2=bar&brave_testing3=keep&&;b&"
+               "?crux_testing1=foo&crux_testing2=bar&crux_testing3=keep&&;b&"
                "d&utm_content=removethis&e=&f=g&=end")),
       GURL("https://dev-pages.bravesoftware.com/clean-urls/"
-           "exempted/?brave_testing1=foo&brave_testing2=bar&brave_"
+           "exempted/?crux_testing1=foo&crux_testing2=bar&crux_"
            "testing3=keep&&;b&d&e=&f=g&=end"));
   EXPECT_EQ(
       SanitizeURL(GURL(
           "https://dev-pages.bravesoftware.com/clean-urls/"
-          "?brave_testing1=foo&brave_testing2=bar&brave_testing3=keep&&;b&d&"
+          "?crux_testing1=foo&crux_testing2=bar&crux_testing3=keep&&;b&d&"
           "utm_content=removethis&e=&f=g&=end")),
       GURL("https://dev-pages.bravesoftware.com/clean-urls/"
-           "?brave_testing3=keep&&;b&d&e=&f=g&=end"));
+           "?crux_testing3=keep&&;b&d&e=&f=g&=end"));
 
   WaitInitialization(R"([
     { "include": [ "*://*/*"], "params": ["query"] }
@@ -156,4 +156,4 @@ TEST_F(URLSanitizerServiceUnitTest, ClearURLS) {
             GURL("ws://localhost:8080/?utm_source=web"));
 }
 
-}  // namespace brave
+}  // namespace crux

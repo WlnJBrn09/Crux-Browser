@@ -5,10 +5,10 @@
 
 #include "chrome/browser/ui/tabs/pinned_tab_codec.h"
 
-#include "brave/components/containers/buildflags/buildflags.h"
+#include "crux/components/containers/buildflags/buildflags.h"
 
 #if BUILDFLAG(ENABLE_CONTAINERS)
-#include "brave/browser/containers/container_specifier_utils.h"
+#include "crux/browser/containers/container_specifier_utils.h"
 #endif
 
 class BrowserWindowInterface;
@@ -31,19 +31,19 @@ bool IsWebPanelTab(BrowserWindowInterface* browser,
 
 namespace {
 
-bool BraveShouldSkipPinnedTab(BrowserWindowInterface* browser,
+bool CruxShouldSkipPinnedTab(BrowserWindowInterface* browser,
                               content::WebContents* web_contents) {
   return sidebar::IsWebPanelTab(browser, web_contents);
 }
 
-void BraveModifyEncodedPinnedTab(content::WebContents* web_contents,
+void CruxModifyEncodedPinnedTab(content::WebContents* web_contents,
                                  base::Value& value) {
 #if BUILDFLAG(ENABLE_CONTAINERS)
   containers::SerializeContainerSpecifier(web_contents, value);
 #endif
 }
 
-void BraveModifyDecodedPinnedTab(const base::Value& value, StartupTab& tab) {
+void CruxModifyDecodedPinnedTab(const base::Value& value, StartupTab& tab) {
 #if BUILDFLAG(ENABLE_CONTAINERS)
   containers::DeserializeContainerSpecifier(value, tab.container);
 #endif

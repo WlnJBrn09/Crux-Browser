@@ -28,10 +28,10 @@ void GetRendererContentSettingRules(const HostContentSettingsMap* map,
   GetRendererContentSettingRules_ChromiumImpl(map, rules);
   std::pair<ContentSettingsType, ContentSettingsForOneType*> settings[] = {
       {ContentSettingsType::AUTOPLAY, &rules->autoplay_rules},
-      {ContentSettingsType::BRAVE_FINGERPRINTING_V2,
+      {ContentSettingsType::CRUX_FINGERPRINTING_V2,
        &rules->fingerprinting_rules},
-      {ContentSettingsType::BRAVE_SHIELDS, &rules->brave_shields_rules},
-      {ContentSettingsType::BRAVE_COSMETIC_FILTERING,
+      {ContentSettingsType::CRUX_SHIELDS, &rules->crux_shields_rules},
+      {ContentSettingsType::CRUX_COSMETIC_FILTERING,
        &rules->cosmetic_filtering_rules},
   };
   for (const auto& setting : settings) {
@@ -39,8 +39,8 @@ void GetRendererContentSettingRules(const HostContentSettingsMap* map,
         RendererContentSettingRules::IsRendererContentSetting(setting.first));
     *setting.second = map->GetSettingsForOneType(setting.first);
   }
-  for (auto webcompat_settings_type = ContentSettingsType::BRAVE_WEBCOMPAT_NONE;
-       webcompat_settings_type != ContentSettingsType::BRAVE_WEBCOMPAT_ALL;
+  for (auto webcompat_settings_type = ContentSettingsType::CRUX_WEBCOMPAT_NONE;
+       webcompat_settings_type != ContentSettingsType::CRUX_WEBCOMPAT_ALL;
        webcompat_settings_type = static_cast<ContentSettingsType>(
            static_cast<int32_t>(webcompat_settings_type) + 1)) {
     rules->webcompat_rules[webcompat_settings_type] =

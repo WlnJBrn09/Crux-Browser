@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_ENDPOINT_CLIENT_IS_ENDPOINT_H_
-#define BRAVE_COMPONENTS_ENDPOINT_CLIENT_IS_ENDPOINT_H_
+#ifndef CRUX_COMPONENTS_ENDPOINT_CLIENT_IS_ENDPOINT_H_
+#define CRUX_COMPONENTS_ENDPOINT_CLIENT_IS_ENDPOINT_H_
 
 #include <concepts>
 
-#include "brave/components/endpoint_client/is_request.h"
-#include "brave/components/endpoint_client/is_response.h"
+#include "crux/components/endpoint_client/is_request.h"
+#include "crux/components/endpoint_client/is_response.h"
 #include "url/gurl.h"
 
 namespace endpoint_client {
@@ -27,4 +27,4 @@ concept IsEndpoint =
 
 }  // namespace endpoint_client
 
-#endif  // BRAVE_COMPONENTS_ENDPOINT_CLIENT_IS_ENDPOINT_H_
+#endif  // CRUX_COMPONENTS_ENDPOINT_CLIENT_IS_ENDPOINT_H_

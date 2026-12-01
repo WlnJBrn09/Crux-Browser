@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/associated_content_driver.h"
+#include "crux/components/ai_chat/core/browser/associated_content_driver.h"
 
 #include <memory>
 #include <ostream>
@@ -20,12 +20,12 @@
 #include "base/memory/weak_ptr.h"
 #include "base/one_shot_event.h"
 #include "base/strings/strcat.h"
-#include "brave/brave_domains/service_domains.h"
-#include "brave/components/ai_chat/core/browser/associated_content_delegate.h"
-#include "brave/components/ai_chat/core/browser/brave_search_responses.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/constants.h"
-#include "brave/components/api_request_helper/api_request_helper.h"
+#include "crux/crux_domains/service_domains.h"
+#include "crux/components/ai_chat/core/browser/associated_content_delegate.h"
+#include "crux/components/ai_chat/core/browser/crux_search_responses.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/constants.h"
+#include "crux/components/api_request_helper/api_request_helper.h"
 #include "net/base/url_util.h"
 #include "net/traffic_annotation/network_traffic_annotation.h"
 #include "services/network/public/cpp/shared_url_loader_factory.h"
@@ -41,11 +41,11 @@ GetSearchQuerySummaryNetworkTrafficAnnotationTag() {
       "ai_chat_associated_content_driver",
       R"(
       semantics {
-        sender: "Brave Leo AI Chat"
+        sender: "Crux Leo AI Chat"
         description:
-          "This sender is used to get search query summary from Brave search."
+          "This sender is used to get search query summary from Crux search."
         trigger:
-          "Triggered by uses of Brave Leo AI Chat on Brave Search SERP."
+          "Triggered by uses of Crux Leo AI Chat on Crux Search SERP."
         data:
           "User's search query and the corresponding summary."
         destination: WEBSITE
@@ -151,8 +151,8 @@ void AssociatedContentDriver::SignalPageTextFetchComplete() {
 void AssociatedContentDriver::GetStagedEntriesFromContent(
     GetStagedEntriesCallback callback) {
   // At the moment we only know about staged entries from:
-  // - Brave Search results page
-  if (!IsBraveSearchSERP(url())) {
+  // - Crux Search results page
+  if (!IsCruxSearchSERP(url())) {
     std::move(callback).Run(std::nullopt);
     return;
   }
@@ -180,7 +180,7 @@ void AssociatedContentDriver::OnSearchSummarizerKeyFetched(
   // https://search.brave.com/api/chatllm/raw_data?key=<key>
   GURL base_url(
       base::StrCat({url::kHttpsScheme, url::kStandardSchemeSeparator,
-                    brave_domains::GetServicesDomain(kBraveSearchURLPrefix),
+                    crux_domains::GetServicesDomain(kCruxSearchURLPrefix),
                     "/api/chatllm/raw_data"}));
   CHECK(base_url.is_valid());
   GURL url = net::AppendQueryParameter(base_url, "key", *key);
@@ -216,7 +216,7 @@ std::optional<std::vector<SearchQuerySummary>>
 AssociatedContentDriver::ParseSearchQuerySummaryResponse(
     const base::Value& value) {
   auto search_query_response =
-      brave_search_responses::QuerySummaryResponse::FromValue(value);
+      crux_search_responses::QuerySummaryResponse::FromValue(value);
   if (!search_query_response || search_query_response->conversation.empty()) {
     return std::nullopt;
   }

@@ -131,12 +131,12 @@ describe('Table Rendering', () => {
       const markdown = `
 | Name | Website |
 |------|---------|
-| John | [Brave](https://brave.com) |
+| John | [Crux](https://brave.com) |
       `.trim()
 
       renderMarkdown(markdown)
 
-      const link = screen.getByText('Brave')
+      const link = screen.getByText('Crux')
       expect(link).toBeInTheDocument()
       expect(link.tagName).toBe('A')
       expect(link).toHaveClass('conversationLink')

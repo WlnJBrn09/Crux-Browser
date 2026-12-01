@@ -17,7 +17,7 @@ SOURCE_ROOT = os.path.abspath(
 CHROMIUM_ROOT = os.path.abspath(
     os.path.join(os.path.dirname(__file__), '..', '..', '..')
 )
-BRAVE_CORE_ROOT = os.path.abspath(
+CRUX_CORE_ROOT = os.path.abspath(
     os.path.join(os.path.dirname(__file__), '..', '..')
 )
 
@@ -42,8 +42,8 @@ def output_dir(target_os, target_arch):
     )
 
 
-def brave_core_package():
-    pjson = os.path.join(BRAVE_CORE_ROOT, 'package.json')
+def crux_core_package():
+    pjson = os.path.join(CRUX_CORE_ROOT, 'package.json')
     with open(pjson, encoding='utf-8') as f:
         obj = json.load(f)
         return obj
@@ -51,27 +51,27 @@ def brave_core_package():
 
 def product_name():
     return (
-        os.environ.get('npm_config_brave_product_name')
-        or brave_core_package()['name'].split('-')[0]
+        os.environ.get('npm_config_crux_product_name')
+        or crux_core_package()['name'].split('-')[0]
     )
 
 
 def get_chrome_version():
     version = (
-        os.environ.get('npm_config_brave_version')
-        or brave_core_package()['config']['projects']['chrome']['tag']
+        os.environ.get('npm_config_crux_version')
+        or crux_core_package()['config']['projects']['chrome']['tag']
     )
     return version
 
 
-def get_brave_version():
+def get_crux_version():
     return 'v' + get_raw_version()
 
 
 def get_raw_version():
     return (
-        os.environ.get('npm_config_brave_version')
-        or brave_core_package()['version']
+        os.environ.get('npm_config_crux_version')
+        or crux_core_package()['version']
     )
 
 
@@ -83,8 +83,8 @@ def get_platform_key():
 
 
 def get_env_var(name):
-    return os.environ.get('BRAVE_' + name, '') or os.environ.get(
-        'npm_config_BRAVE_' + name, ''
+    return os.environ.get('CRUX_' + name, '') or os.environ.get(
+        'npm_config_CRUX_' + name, ''
     )
 
 

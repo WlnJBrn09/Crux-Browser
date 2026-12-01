@@ -9,7 +9,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 
 import post_process
-from PB.recipe_modules.brave.chromium_checkout.examples.full import (
+from PB.recipe_modules.crux.chromium_checkout.examples.full import (
     InputProperties,
 )
 from recipe_api import RecipeScriptApi
@@ -267,7 +267,7 @@ def GenTests(api: TEST_DEPS):
         api.post_process(post_process.DoesNotRun, 'win toolchain hash env'),
         api.post_process(post_process.StatusSuccess),
     )
-    # Brave has already republished a toolchain for the upstream hash ->
+    # Crux has already republished a toolchain for the upstream hash ->
     # GYP_MSVS_HASH_<upstream hash> gets pinned to the published one.
     yield api.test(
         'windows toolchain hash pinned',

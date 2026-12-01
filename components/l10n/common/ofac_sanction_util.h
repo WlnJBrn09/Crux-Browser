@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_L10N_COMMON_OFAC_SANCTION_UTIL_H_
-#define BRAVE_COMPONENTS_L10N_COMMON_OFAC_SANCTION_UTIL_H_
+#ifndef CRUX_COMPONENTS_L10N_COMMON_OFAC_SANCTION_UTIL_H_
+#define CRUX_COMPONENTS_L10N_COMMON_OFAC_SANCTION_UTIL_H_
 
 #include <string_view>
 
-namespace brave_l10n {
+namespace crux_l10n {
 
 // Returns |true| if the given |country_code| is on the OFAC sanctioned list,
 // otherwise |false|. |country_code| supports ISO 3166-1 alpha-2, ISO 3166-1
@@ -26,6 +26,6 @@ bool IsISOCountryCodeOFACSanctioned(std::string_view country_code);
 // part of the same code.
 bool IsUNM49CodeOFACSanctioned(std::string_view code);
 
-}  // namespace brave_l10n
+}  // namespace crux_l10n
 
-#endif  // BRAVE_COMPONENTS_L10N_COMMON_OFAC_SANCTION_UTIL_H_
+#endif  // CRUX_COMPONENTS_L10N_COMMON_OFAC_SANCTION_UTIL_H_

@@ -21,10 +21,10 @@ namespace blink {
 
 namespace {
 
-constexpr int kBraveTimerResolutionMicroseconds = 1000;
+constexpr int kCruxTimerResolutionMicroseconds = 1000;
 
 bool ShouldRound() {
-  return base::FeatureList::IsEnabled(features::kBraveRoundTimeStamps);
+  return base::FeatureList::IsEnabled(features::kCruxRoundTimeStamps);
 }
 
 }  // namespace
@@ -37,19 +37,19 @@ double TimeClamper::MaybeRoundMilliseconds(double value) {
 // static
 base::TimeDelta TimeClamper::MaybeRoundTimeDelta(base::TimeDelta value) {
   return ShouldRound() ? value.RoundToMultiple(base::Microseconds(
-                             kBraveTimerResolutionMicroseconds))
+                             kCruxTimerResolutionMicroseconds))
                        : value;
 }
 
 // static
 int TimeClamper::FineResolutionMicroseconds() {
-  return ShouldRound() ? kBraveTimerResolutionMicroseconds
+  return ShouldRound() ? kCruxTimerResolutionMicroseconds
                        : kFineResolutionMicroseconds_ChromiumImpl;
 }
 
 // static
 int TimeClamper::CoarseResolutionMicroseconds() {
-  return ShouldRound() ? kBraveTimerResolutionMicroseconds
+  return ShouldRound() ? kCruxTimerResolutionMicroseconds
                        : kCoarseResolutionMicroseconds_ChromiumImpl;
 }
 

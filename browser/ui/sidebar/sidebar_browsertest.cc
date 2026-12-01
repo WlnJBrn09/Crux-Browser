@@ -22,47 +22,47 @@
 #include "base/test/run_until.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/test/test_timeouts.h"
-#include "brave/app/brave_command_ids.h"
-#include "brave/browser/ui/browser_commands.h"
-#include "brave/browser/ui/focus_mode/focus_mode_controller.h"
-#include "brave/browser/ui/focus_mode/focus_mode_features.h"
-#include "brave/browser/ui/sidebar/sidebar_browsertest_base.h"
-#include "brave/browser/ui/sidebar/sidebar_controller.h"
-#include "brave/browser/ui/sidebar/sidebar_model.h"
-#include "brave/browser/ui/sidebar/sidebar_service_factory.h"
-#include "brave/browser/ui/sidebar/sidebar_utils.h"
-#include "brave/browser/ui/sidebar/sidebar_web_panel_controller.h"
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
-#include "brave/browser/ui/tabs/public/vertical_tab_controller.h"
-#include "brave/browser/ui/views/brave_layout_provider.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
-#include "brave/browser/ui/views/frame/brave_contents_view_util.h"
-#include "brave/browser/ui/views/frame/split_view/brave_contents_container_view.h"
-#include "brave/browser/ui/views/frame/split_view/brave_multi_contents_view.h"
-#include "brave/browser/ui/views/frame/split_view/brave_multi_contents_view_mini_toolbar.h"
-#include "brave/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_container_view.h"
-#include "brave/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_region_view.h"
-#include "brave/browser/ui/views/side_panel/brave_side_panel_header.h"
-#include "brave/browser/ui/views/side_panel/side_panel_utils.h"
-#include "brave/browser/ui/views/sidebar/sidebar_container_view.h"
-#include "brave/browser/ui/views/sidebar/sidebar_control_view.h"
-#include "brave/browser/ui/views/sidebar/sidebar_item_view.h"
-#include "brave/browser/ui/views/sidebar/sidebar_items_contents_view.h"
-#include "brave/browser/ui/views/sidebar/sidebar_items_scroll_view.h"
-#include "brave/browser/ui/views/toolbar/brave_toolbar_view.h"
-#include "brave/browser/ui/views/toolbar/side_panel_button.h"
-#include "brave/common/pref_names.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/brave_talk/buildflags/buildflags.h"
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
-#include "brave/components/constants/brave_switches.h"
-#include "brave/components/playlist/core/common/buildflags/buildflags.h"
-#include "brave/components/sidebar/browser/constants.h"
-#include "brave/components/sidebar/browser/pref_names.h"
-#include "brave/components/sidebar/browser/sidebar_item.h"
-#include "brave/components/sidebar/browser/sidebar_service.h"
-#include "brave/components/sidebar/common/features.h"
-#include "brave/components/tor/buildflags/buildflags.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/browser/ui/focus_mode/focus_mode_controller.h"
+#include "crux/browser/ui/focus_mode/focus_mode_features.h"
+#include "crux/browser/ui/sidebar/sidebar_browsertest_base.h"
+#include "crux/browser/ui/sidebar/sidebar_controller.h"
+#include "crux/browser/ui/sidebar/sidebar_model.h"
+#include "crux/browser/ui/sidebar/sidebar_service_factory.h"
+#include "crux/browser/ui/sidebar/sidebar_utils.h"
+#include "crux/browser/ui/sidebar/sidebar_web_panel_controller.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
+#include "crux/browser/ui/views/crux_layout_provider.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/browser/ui/views/frame/crux_contents_view_util.h"
+#include "crux/browser/ui/views/frame/split_view/crux_contents_container_view.h"
+#include "crux/browser/ui/views/frame/split_view/crux_multi_contents_view.h"
+#include "crux/browser/ui/views/frame/split_view/crux_multi_contents_view_mini_toolbar.h"
+#include "crux/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_container_view.h"
+#include "crux/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_region_view.h"
+#include "crux/browser/ui/views/side_panel/crux_side_panel_header.h"
+#include "crux/browser/ui/views/side_panel/side_panel_utils.h"
+#include "crux/browser/ui/views/sidebar/sidebar_container_view.h"
+#include "crux/browser/ui/views/sidebar/sidebar_control_view.h"
+#include "crux/browser/ui/views/sidebar/sidebar_item_view.h"
+#include "crux/browser/ui/views/sidebar/sidebar_items_contents_view.h"
+#include "crux/browser/ui/views/sidebar/sidebar_items_scroll_view.h"
+#include "crux/browser/ui/views/toolbar/crux_toolbar_view.h"
+#include "crux/browser/ui/views/toolbar/side_panel_button.h"
+#include "crux/common/pref_names.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/crux_talk/buildflags/buildflags.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
+#include "crux/components/constants/crux_switches.h"
+#include "crux/components/playlist/core/common/buildflags/buildflags.h"
+#include "crux/components/sidebar/browser/constants.h"
+#include "crux/components/sidebar/browser/pref_names.h"
+#include "crux/components/sidebar/browser/sidebar_item.h"
+#include "crux/components/sidebar/browser/sidebar_service.h"
+#include "crux/components/sidebar/common/features.h"
+#include "crux/components/tor/buildflags/buildflags.h"
 #include "build/build_config.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/search_engines/template_url_service_factory.h"
@@ -119,20 +119,20 @@
 #include "ui/views/widget/widget_utils.h"
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
-#include "brave/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/features.h"
 #endif
 
 #if BUILDFLAG(ENABLE_PLAYLIST)
-#include "brave/components/playlist/core/common/features.h"
+#include "crux/components/playlist/core/common/features.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-#include "brave/components/brave_wallet/common/features.h"
-#include "brave/components/brave_wallet/common/web_ui_constants.h"
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+#include "crux/components/crux_wallet/common/features.h"
+#include "crux/components/crux_wallet/common/web_ui_constants.h"
 #endif
 
 #if BUILDFLAG(ENABLE_TOR)
-#include "brave/browser/tor/tor_profile_manager.h"
+#include "crux/browser/tor/tor_profile_manager.h"
 #endif
 
 using ::testing::Eq;
@@ -186,7 +186,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, BasicTest) {
   EXPECT_TRUE(controller()->IsActiveIndex(first_panel_item_index));
 
   // Get first index of item that opens in a new tab (not panel).
-  // Note: Web-type items (e.g., kBraveTalk) may not exist if their
+  // Note: Web-type items (e.g., kCruxTalk) may not exist if their
   // respective features are disabled.
   const size_t first_web_item_index = GetFirstWebItemIndex();
   int active_item_index = first_panel_item_index;
@@ -230,13 +230,13 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, BasicTest) {
 
   // Navigate to a non-NTP page first to ensure we can add it to sidebar
   ASSERT_TRUE(
-      ui_test_utils::NavigateToURL(browser(), GURL("brave://settings/")));
+      ui_test_utils::NavigateToURL(browser(), GURL("crux://settings/")));
 
   // If current active tab is not NTP, we can add current url to sidebar.
   EXPECT_TRUE(CanAddCurrentActiveTabToSidebar(browser()));
 
   // If current active tab is NTP, we can't add current url to sidebar.
-  ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), GURL("brave://newtab/")));
+  ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), GURL("crux://newtab/")));
   EXPECT_FALSE(CanAddCurrentActiveTabToSidebar(browser()));
 
   // Check |BrowserView::find_bar_host_view_| is the last child view.
@@ -254,7 +254,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, WebTypePanelTest) {
 
   // Add an item
   ASSERT_TRUE(
-      ui_test_utils::NavigateToURL(browser(), GURL("brave://settings/")));
+      ui_test_utils::NavigateToURL(browser(), GURL("crux://settings/")));
   int current_tab_index = tab_model()->active_index();
   EXPECT_EQ(0, current_tab_index);
   EXPECT_TRUE(CanAddCurrentActiveTabToSidebar(browser()));
@@ -264,13 +264,13 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, WebTypePanelTest) {
 
   // Load NTP in a new tab and activate it. (tab index 1)
   ASSERT_TRUE(ui_test_utils::NavigateToURLWithDisposition(
-      browser(), GURL("brave://newtab/"),
+      browser(), GURL("crux://newtab/"),
       ui::mojom::WindowOpenDisposition::kNewForegroundTab,
       ui_test_utils::BROWSER_TEST_WAIT_FOR_LOAD_STOP));
   current_tab_index = tab_model()->active_index();
   EXPECT_EQ(1, current_tab_index);
 
-  // Activate sidebar item(brave://settings) and check existing first tab is
+  // Activate sidebar item(crux://settings) and check existing first tab is
   // activated.
   auto items = model()->GetAllSidebarItems();
   auto iter =
@@ -280,7 +280,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, WebTypePanelTest) {
   EXPECT_EQ(0, tab_model()->active_index());
   EXPECT_EQ(tab_model()->GetWebContentsAt(0)->GetVisibleURL(), iter->url);
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
   // Activate second sidebar item(wallet) and check it's loaded at current tab.
   iter = std::ranges::find(items, SidebarItem::BuiltInItemType::kWallet,
                            &SidebarItem::built_in_item_type);
@@ -294,14 +294,14 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, WebTypePanelTest) {
   EXPECT_EQ(2, tab_model()->count());
 }
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-// Wallet sidebar tests with kBraveWalletSidePanel enabled: wallet item
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+// Wallet sidebar tests with kCruxWalletSidePanel enabled: wallet item
 // opens as a side panel instead of navigating a tab.
 class SidebarBrowserTestWalletSidePanel : public SidebarBrowserTest {
  public:
   SidebarBrowserTestWalletSidePanel() {
     wallet_feature_.InitAndEnableFeature(
-        brave_wallet::features::kBraveWalletSidePanel);
+        crux_wallet::features::kCruxWalletSidePanel);
   }
 
  protected:
@@ -358,7 +358,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTestWalletSidePanel,
   ASSERT_TRUE(wallet_item_index.has_value());
 
   ASSERT_TRUE(ui_test_utils::NavigateToURLWithDisposition(
-      browser(), GURL("brave://newtab/"),
+      browser(), GURL("crux://newtab/"),
       ui::mojom::WindowOpenDisposition::kNewForegroundTab,
       ui_test_utils::BROWSER_TEST_WAIT_FOR_LOAD_STOP));
   ASSERT_EQ(2, tab_model()->count());
@@ -375,7 +375,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTestWalletSidePanel,
 }
 
 // Built-in Wallet keeps its page URL even when it opens a side panel, so the
-// + bubble does not offer the current brave://wallet tab as a web shortcut.
+// + bubble does not offer the current crux://wallet tab as a web shortcut.
 IN_PROC_BROWSER_TEST_F(SidebarBrowserTestWalletSidePanel,
                        CannotAddWalletPageWhenBuiltInItemExists) {
   const auto items = model()->GetAllSidebarItems();
@@ -383,13 +383,13 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTestWalletSidePanel,
       std::ranges::find(items, SidebarItem::BuiltInItemType::kWallet,
                         &SidebarItem::built_in_item_type);
   ASSERT_NE(wallet_item_iter, items.cend());
-  EXPECT_EQ(GURL(kBraveUIWalletPageURL), wallet_item_iter->url);
+  EXPECT_EQ(GURL(kCruxUIWalletPageURL), wallet_item_iter->url);
   EXPECT_TRUE(wallet_item_iter->is_side_panel_type());
 
-  ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), GURL("brave://wallet/")));
+  ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), GURL("crux://wallet/")));
   EXPECT_FALSE(CanAddCurrentActiveTabToSidebar(browser()));
 }
-#endif  // BUILDFLAG(ENABLE_BRAVE_WALLET)
+#endif  // BUILDFLAG(ENABLE_CRUX_WALLET)
 
 IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, PRE_LastlyUsedSidePanelItemTest) {
   auto* panel_ui = SidePanelUI::From(browser());
@@ -486,19 +486,19 @@ class SidebarBrowserWithSplitViewTest
   // Use this when left split view is active.
   views::View* GetStartSplitContentsView() {
     return browser_view()
-        ->GetBraveMultiContentsView()
+        ->GetCruxMultiContentsView()
         ->GetActiveContentsContainerView();
   }
 
   // Use this when left split view is active.
   views::View* GetEndSplitContentsView() {
     return browser_view()
-        ->GetBraveMultiContentsView()
+        ->GetCruxMultiContentsView()
         ->GetInactiveContentsContainerView();
   }
 
-  BraveBrowserView* browser_view() {
-    return BraveBrowserView::From(
+  CruxBrowserView* browser_view() {
+    return CruxBrowserView::From(
         BrowserView::GetBrowserViewForBrowser(browser()));
   }
 
@@ -519,7 +519,7 @@ IN_PROC_BROWSER_TEST_P(SidebarBrowserWithSplitViewTest,
   // To put sidebar right position after changing show option.
   browser_view()->DeprecatedLayoutImmediately();
 
-  auto* browser_view = BraveBrowserView::GetBrowserViewForBrowser(browser());
+  auto* browser_view = CruxBrowserView::GetBrowserViewForBrowser(browser());
 
   auto* prefs = browser()->GetProfile()->GetPrefs();
   auto* sidebar_container = GetSidebarContainerView();
@@ -624,7 +624,7 @@ class SidebarBrowserTestWithVerticalTabs : public SidebarBrowserTest {
   SidebarBrowserTestWithVerticalTabs() {
     // The "hide completely when collapsed" pref is only registered behind this
     // flag.
-    feature_list_.InitAndEnableFeature(tabs::kBraveVerticalTabHideCompletely);
+    feature_list_.InitAndEnableFeature(tabs::kCruxVerticalTabHideCompletely);
   }
   ~SidebarBrowserTestWithVerticalTabs() override = default;
 
@@ -634,9 +634,9 @@ class SidebarBrowserTestWithVerticalTabs : public SidebarBrowserTest {
     SidebarServiceFactory::GetForProfile(browser()->GetProfile())
         ->SetSidebarShowOption(
             SidebarService::ShowSidebarOption::kShowOnMouseOver);
-    brave::ToggleVerticalTabStrip(browser());
+    crux::ToggleVerticalTabStrip(browser());
     ASSERT_TRUE(
-        VerticalTabController::From(browser())->ShouldShowBraveVerticalTabs());
+        VerticalTabController::From(browser())->ShouldShowCruxVerticalTabs());
     RunScheduledLayouts();
   }
 
@@ -649,7 +649,7 @@ class SidebarBrowserTestWithVerticalTabs : public SidebarBrowserTest {
   }
 
   void SetVerticalTabOnRight(bool on_right) {
-    GetPrefs()->SetBoolean(brave_tabs::kVerticalTabsOnRight, on_right);
+    GetPrefs()->SetBoolean(crux_tabs::kVerticalTabsOnRight, on_right);
     RunScheduledLayouts();
   }
 
@@ -659,7 +659,7 @@ class SidebarBrowserTestWithVerticalTabs : public SidebarBrowserTest {
     return browser_view()->vertical_tab_strip_container_view()->width();
   }
 
-  BraveVerticalTabStripRegionView* GetVerticalTabStripRegionView() {
+  CruxVerticalTabStripRegionView* GetVerticalTabStripRegionView() {
     return browser_view()
         ->vertical_tab_strip_container_view()
         ->vertical_tab_strip_region_view();
@@ -695,7 +695,7 @@ class SidebarBrowserTestWithVerticalTabs : public SidebarBrowserTest {
         browser_view()->GetBoundsInScreen().CenterPoint());
     HandleBrowserWindowMouseEvent();
     RunScheduledLayouts();
-    ASSERT_EQ(BraveVerticalTabStripRegionView::State::kCollapsed,
+    ASSERT_EQ(CruxVerticalTabStripRegionView::State::kCollapsed,
               GetVerticalTabStripRegionView()->state());
   }
 
@@ -753,9 +753,9 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTestWithVerticalTabs,
   SetVerticalTabOnRight(false);
   SetSidebarOnRight(false);
 
-  GetPrefs()->SetBoolean(brave_tabs::kVerticalTabsHideCompletelyWhenCollapsed,
+  GetPrefs()->SetBoolean(crux_tabs::kVerticalTabsHideCompletelyWhenCollapsed,
                          true);
-  GetPrefs()->SetBoolean(brave_tabs::kVerticalTabsCollapsed, true);
+  GetPrefs()->SetBoolean(crux_tabs::kVerticalTabsCollapsed, true);
   RunScheduledLayouts();
   ASSERT_EQ(0, GetVerticalTabStripWidth());
 
@@ -766,10 +766,10 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTestWithVerticalTabs,
 // width from them, so it covers where the sidebar's hot corner sits at rest.
 IN_PROC_BROWSER_TEST_F(SidebarBrowserTestWithVerticalTabs,
                        HotCornerYieldsToFloatedOpenVerticalTabStripTest) {
-  GetPrefs()->SetBoolean(brave_tabs::kVerticalTabsFloatingEnabled, true);
-  GetPrefs()->SetBoolean(brave_tabs::kVerticalTabsHideCompletelyWhenCollapsed,
+  GetPrefs()->SetBoolean(crux_tabs::kVerticalTabsFloatingEnabled, true);
+  GetPrefs()->SetBoolean(crux_tabs::kVerticalTabsHideCompletelyWhenCollapsed,
                          false);
-  GetPrefs()->SetBoolean(brave_tabs::kVerticalTabsCollapsed, true);
+  GetPrefs()->SetBoolean(crux_tabs::kVerticalTabsCollapsed, true);
 
   for (const bool on_right : {false, true}) {
     SCOPED_TRACE(on_right ? "both on right" : "both on left");
@@ -784,7 +784,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTestWithVerticalTabs,
     // the strip open over the contents.
     EXPECT_FALSE(RevealsSidebarAtOffsetFromEdge(2));
     RunScheduledLayouts();
-    ASSERT_EQ(BraveVerticalTabStripRegionView::State::kFloating,
+    ASSERT_EQ(CruxVerticalTabStripRegionView::State::kFloating,
               GetVerticalTabStripRegionView()->state());
     ASSERT_GT(GetVerticalTabStripWidth(), collapsed_width);
 
@@ -804,8 +804,8 @@ class SidebarBrowserWithWebPanelTest
   }
   ~SidebarBrowserWithWebPanelTest() override = default;
 
-  BraveMultiContentsView* GetBraveMultiContentsView() {
-    return browser_view()->GetBraveMultiContentsView();
+  CruxMultiContentsView* GetCruxMultiContentsView() {
+    return browser_view()->GetCruxMultiContentsView();
   }
 
   bool IsWebPanelEnabled() const {
@@ -824,7 +824,7 @@ IN_PROC_BROWSER_TEST_P(SidebarBrowserWithWebPanelTest, WebPanelTest) {
   // The container is created on first use, so it doesn't exist yet regardless
   // of the feature state.
   EXPECT_FALSE(
-      GetBraveMultiContentsView()->contents_container_view_for_web_panel_);
+      GetCruxMultiContentsView()->contents_container_view_for_web_panel_);
 
   if (!IsWebPanelEnabled()) {
     // Even web panel feature is disabled, sidebar could have web panel
@@ -854,30 +854,30 @@ IN_PROC_BROWSER_TEST_P(SidebarBrowserWithWebPanelTest, WebPanelTest) {
     return;
   }
 
-  GetBraveMultiContentsView()->UseContentsContainerViewForWebPanel();
+  GetCruxMultiContentsView()->UseContentsContainerViewForWebPanel();
   auto contents_container_view_for_web_panel =
-      GetBraveMultiContentsView()->contents_container_view_for_web_panel_;
+      GetCruxMultiContentsView()->contents_container_view_for_web_panel_;
   ASSERT_TRUE(contents_container_view_for_web_panel);
   EXPECT_FALSE(contents_container_view_for_web_panel->GetVisible());
-  EXPECT_GT(GetBraveMultiContentsView()->web_panel_width_for_testing(), 0);
-  EXPECT_EQ(GetBraveMultiContentsView()->GetWebPanelWidth(), 0);
+  EXPECT_GT(GetCruxMultiContentsView()->web_panel_width_for_testing(), 0);
+  EXPECT_EQ(GetCruxMultiContentsView()->GetWebPanelWidth(), 0);
   EXPECT_EQ(contents_container_view_for_web_panel->width(), 0);
-  EXPECT_FALSE(GetBraveMultiContentsView()->web_panel_on_left_);
+  EXPECT_FALSE(GetCruxMultiContentsView()->web_panel_on_left_);
   EXPECT_EQ(
-      GetBraveMultiContentsView()->width(),
-      GetBraveMultiContentsView()->GetActiveContentsContainerView()->width());
+      GetCruxMultiContentsView()->width(),
+      GetCruxMultiContentsView()->GetActiveContentsContainerView()->width());
 
   contents_container_view_for_web_panel->SetVisible(true);
-  EXPECT_GT(GetBraveMultiContentsView()->GetWebPanelWidth(), 0);
-  GetBraveMultiContentsView()->InvalidateLayout();
+  EXPECT_GT(GetCruxMultiContentsView()->GetWebPanelWidth(), 0);
+  GetCruxMultiContentsView()->InvalidateLayout();
   ASSERT_TRUE(base::test::RunUntil([&]() {
     return contents_container_view_for_web_panel->width() ==
-           GetBraveMultiContentsView()->web_panel_width_for_testing();
+           GetCruxMultiContentsView()->web_panel_width_for_testing();
   }));
   // The resize area sits between the contents area and the panel.
   const int resize_area_width =
-      GetBraveMultiContentsView()->web_panel_resize_area_for_testing()->width();
-  gfx::Point expected_panel_origin = GetBraveMultiContentsView()
+      GetCruxMultiContentsView()->web_panel_resize_area_for_testing()->width();
+  gfx::Point expected_panel_origin = GetCruxMultiContentsView()
                                          ->GetActiveContentsContainerView()
                                          ->bounds()
                                          .top_right();
@@ -885,12 +885,12 @@ IN_PROC_BROWSER_TEST_P(SidebarBrowserWithWebPanelTest, WebPanelTest) {
   EXPECT_EQ(contents_container_view_for_web_panel->bounds().origin(),
             expected_panel_origin);
 
-  GetBraveMultiContentsView()->SetWebPanelOnLeft(true);
+  GetCruxMultiContentsView()->SetWebPanelOnLeft(true);
   ASSERT_TRUE(base::test::RunUntil([&]() {
     gfx::Point expected_contents_origin =
         contents_container_view_for_web_panel->bounds().top_right();
     expected_contents_origin.Offset(resize_area_width, 0);
-    return expected_contents_origin == GetBraveMultiContentsView()
+    return expected_contents_origin == GetCruxMultiContentsView()
                                            ->GetActiveContentsContainerView()
                                            ->bounds()
                                            .origin();
@@ -911,7 +911,7 @@ IN_PROC_BROWSER_TEST_P(SidebarBrowserWithWebPanelTest, WebPanelTest) {
       browser(), GURL("https://basicattentiontoken.com/")));
   EXPECT_TRUE(CanAddCurrentActiveTabToSidebar(browser()));
   controller()->AddItemWithCurrentTab();
-  EXPECT_FALSE(GetBraveMultiContentsView()->IsWebPanelVisible());
+  EXPECT_FALSE(GetCruxMultiContentsView()->IsWebPanelVisible());
 
   // Activate web panel item and check panel gets visible.
   // We have 1 tabs now and will check another pinned tab is created for web
@@ -926,13 +926,13 @@ IN_PROC_BROWSER_TEST_P(SidebarBrowserWithWebPanelTest, WebPanelTest) {
                   ->GetAllSidebarItems()[web_panel_item_index - 1]
                   .is_web_panel_type());
   controller()->OnItemPressed(web_panel_item_index - 1);
-  EXPECT_TRUE(GetBraveMultiContentsView()->IsWebPanelVisible());
+  EXPECT_TRUE(GetCruxMultiContentsView()->IsWebPanelVisible());
   EXPECT_TRUE(
       contents_container_view_for_web_panel->mini_toolbar()->GetVisible());
 
   // Activate another web panel and check panel is still visible.
   controller()->OnItemPressed(web_panel_item_index);
-  EXPECT_TRUE(GetBraveMultiContentsView()->IsWebPanelVisible());
+  EXPECT_TRUE(GetCruxMultiContentsView()->IsWebPanelVisible());
   EXPECT_TRUE(
       contents_container_view_for_web_panel->mini_toolbar()->GetVisible());
 
@@ -947,12 +947,12 @@ IN_PROC_BROWSER_TEST_P(SidebarBrowserWithWebPanelTest, WebPanelTest) {
   // Toggle web panel item and check panel gets hidden.
   controller()->OnItemPressed(web_panel_item_index);
   EXPECT_FALSE(web_panel_controller()->panel_contents());
-  EXPECT_FALSE(GetBraveMultiContentsView()->IsWebPanelVisible());
+  EXPECT_FALSE(GetCruxMultiContentsView()->IsWebPanelVisible());
   EXPECT_EQ(1, tab_strip_model->count());
 
   // Open web panel.
   controller()->OnItemPressed(web_panel_item_index);
-  EXPECT_TRUE(GetBraveMultiContentsView()->IsWebPanelVisible());
+  EXPECT_TRUE(GetCruxMultiContentsView()->IsWebPanelVisible());
   EXPECT_EQ(2, tab_strip_model->count());
   tab_for_web_panel = tab_strip_model->GetTabAtIndex(0);
   EXPECT_EQ(tab_for_web_panel->GetContents(),
@@ -972,28 +972,28 @@ IN_PROC_BROWSER_TEST_P(SidebarBrowserWithWebPanelTest, WebPanelTest) {
   EXPECT_EQ(2, tab_strip_model->active_index());
   EXPECT_TRUE(tab_strip_model->GetTabAtIndex(1)->IsSplit());
   EXPECT_TRUE(tab_strip_model->GetTabAtIndex(2)->IsSplit());
-  EXPECT_FALSE(GetBraveMultiContentsView()->is_web_panel_active_for_testing());
+  EXPECT_FALSE(GetCruxMultiContentsView()->is_web_panel_active_for_testing());
 
   // Cache current inactive split tab contents and check it's not changed for
   // inactive contents view when web panel is activated. Only active contents
   // view is changed to panel's contents as
-  // BraveMultiContentsView::GetActiveContentsView() will give panel's contents.
+  // CruxMultiContentsView::GetActiveContentsView() will give panel's contents.
   auto* inactive_split_tab_contents =
-      GetBraveMultiContentsView()->GetInactiveContentsView()->GetWebContents();
+      GetCruxMultiContentsView()->GetInactiveContentsView()->GetWebContents();
   tab_strip_model->ActivateTabAt(0);
-  EXPECT_TRUE(GetBraveMultiContentsView()->is_web_panel_active_for_testing());
+  EXPECT_TRUE(GetCruxMultiContentsView()->is_web_panel_active_for_testing());
   EXPECT_EQ(0, tab_strip_model->active_index());
   EXPECT_EQ(
       web_panel_controller()->panel_contents(),
-      GetBraveMultiContentsView()->GetActiveContentsView()->GetWebContents());
+      GetCruxMultiContentsView()->GetActiveContentsView()->GetWebContents());
   EXPECT_EQ(
       inactive_split_tab_contents,
-      GetBraveMultiContentsView()->GetInactiveContentsView()->GetWebContents());
+      GetCruxMultiContentsView()->GetInactiveContentsView()->GetWebContents());
 
   // Check web panel is closed by closing its pinned tab.
   tab_for_web_panel->Close();
   EXPECT_FALSE(web_panel_controller()->panel_contents());
-  EXPECT_FALSE(GetBraveMultiContentsView()->IsWebPanelVisible());
+  EXPECT_FALSE(GetCruxMultiContentsView()->IsWebPanelVisible());
   EXPECT_EQ(2, tab_strip_model->count());
 }
 
@@ -1371,7 +1371,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTestWithTabSpecificAIChat,
   ASSERT_TRUE(tab_specific_item_index.has_value());
 
   ASSERT_TRUE(ui_test_utils::NavigateToURLWithDisposition(
-      browser(), GURL("brave://newtab/"),
+      browser(), GURL("crux://newtab/"),
       ui::mojom::WindowOpenDisposition::kNewForegroundTab,
       ui_test_utils::BROWSER_TEST_WAIT_FOR_LOAD_STOP));
   ASSERT_EQ(tab_model()->count(), 2);
@@ -1388,11 +1388,11 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTestWithTabSpecificAIChat,
 
   // Create two more tab for test below.
   ASSERT_TRUE(ui_test_utils::NavigateToURLWithDisposition(
-      browser(), GURL("brave://newtab/"),
+      browser(), GURL("crux://newtab/"),
       ui::mojom::WindowOpenDisposition::kNewForegroundTab,
       ui_test_utils::BROWSER_TEST_WAIT_FOR_LOAD_STOP));
   ASSERT_TRUE(ui_test_utils::NavigateToURLWithDisposition(
-      browser(), GURL("brave://newtab/"),
+      browser(), GURL("crux://newtab/"),
       ui::mojom::WindowOpenDisposition::kNewForegroundTab,
       ui_test_utils::BROWSER_TEST_WAIT_FOR_LOAD_STOP));
   ASSERT_EQ(tab_model()->count(), 3);
@@ -1428,11 +1428,11 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTestWithTabSpecificAIChat,
   ASSERT_TRUE(tab_specific_item_index.has_value());
   // Open 2 more tabs
   ASSERT_TRUE(ui_test_utils::NavigateToURLWithDisposition(
-      browser(), GURL("brave://newtab/"),
+      browser(), GURL("crux://newtab/"),
       ui::mojom::WindowOpenDisposition::kNewForegroundTab,
       ui_test_utils::BROWSER_TEST_WAIT_FOR_LOAD_STOP));
   ASSERT_TRUE(ui_test_utils::NavigateToURLWithDisposition(
-      browser(), GURL("brave://newtab/"),
+      browser(), GURL("crux://newtab/"),
       ui::mojom::WindowOpenDisposition::kNewForegroundTab,
       ui_test_utils::BROWSER_TEST_WAIT_FOR_LOAD_STOP));
   ASSERT_EQ(tab_model()->count(), 3);
@@ -1500,11 +1500,11 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTestWithTabSpecificAIChat,
   ASSERT_TRUE(tab_specific_item_index.has_value());
   // Open 2 more tabs
   ASSERT_TRUE(ui_test_utils::NavigateToURLWithDisposition(
-      browser(), GURL("brave://newtab/"),
+      browser(), GURL("crux://newtab/"),
       ui::mojom::WindowOpenDisposition::kNewForegroundTab,
       ui_test_utils::BROWSER_TEST_WAIT_FOR_LOAD_STOP));
   ASSERT_TRUE(ui_test_utils::NavigateToURLWithDisposition(
-      browser(), GURL("brave://newtab/"),
+      browser(), GURL("crux://newtab/"),
       ui::mojom::WindowOpenDisposition::kNewForegroundTab,
       ui_test_utils::BROWSER_TEST_WAIT_FOR_LOAD_STOP));
   ASSERT_EQ(tab_model()->count(), 3);
@@ -1535,9 +1535,9 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, SidebarRightSideTest) {
   // Sidebar is on right by default
   EXPECT_FALSE(IsSidebarUIOnLeft());
 
-  brave::ToggleVerticalTabStrip(browser());
+  crux::ToggleVerticalTabStrip(browser());
   ASSERT_TRUE(
-      VerticalTabController::From(browser())->ShouldShowBraveVerticalTabs());
+      VerticalTabController::From(browser())->ShouldShowCruxVerticalTabs());
 
   auto* prefs = browser()->GetProfile()->GetPrefs();
   auto* vertical_tabs_container = GetVerticalTabsContainer();
@@ -1553,7 +1553,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, SidebarRightSideTest) {
   EXPECT_TRUE(IsSidebarUIOnLeft());
 
   int expected_sidebar_x = vertical_tabs_container->GetBoundsInScreen().right();
-  if (BraveContentsViewUtil::GetRoundedCornersWebViewMargin(browser())) {
+  if (CruxContentsViewUtil::GetRoundedCornersWebViewMargin(browser())) {
     expected_sidebar_x += 1;
   }
 
@@ -1574,7 +1574,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, SidebarRightSideTest) {
 //   - SetMirrored(false) on SidebarControlView prevents
 //     the Views framework from flipping internal layout in RTL.
 //   - SetFlipCanvasOnPaintForRTLUI(false) on buttons prevents icon flipping.
-//   - BraveBrowserViewTabbedLayoutImpl flips the alignment pref into a
+//   - CruxBrowserViewTabbedLayoutImpl flips the alignment pref into a
 //     leading-edge boolean in stored coordinates (IsSideBarLeading), so the
 //     sidebar renders on the visual side the user chose in RTL.
 IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, SidebarLayoutInRTLTest) {
@@ -1661,7 +1661,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, PanelPositionTest) {
       [&]() { return panel->bounds().right() == sidebar->bounds().x(); }));
 
   // Panel top must align with the contents container — the upstream layout
-  // offsets the panel -1px to overlap the toolbar separator; Brave removes
+  // offsets the panel -1px to overlap the toolbar separator; Crux removes
   // that offset so the separator is fully visible.
   ASSERT_TRUE(base::test::RunUntil(
       [&]() { return panel->bounds().y() == contents->bounds().y(); }));
@@ -1686,9 +1686,9 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, PanelPositionTest) {
   // left). Before the fix, the panel was misplaced by vtab_width, leaving a gap
   // between the panel and the contents container.
   prefs->SetBoolean(prefs::kSidePanelHorizontalAlignment, false);
-  brave::ToggleVerticalTabStrip(browser());
+  crux::ToggleVerticalTabStrip(browser());
   ASSERT_TRUE(
-      VerticalTabController::From(browser())->ShouldShowBraveVerticalTabs());
+      VerticalTabController::From(browser())->ShouldShowCruxVerticalTabs());
   // VT defaults to left (kVerticalTabsOnRight = false).
   ASSERT_FALSE(VerticalTabController::From(browser())->IsVerticalTabOnRight());
   RunScheduledLayouts();
@@ -1706,7 +1706,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, PanelPositionTest) {
 
   // --- VT and sidebar on the same right side (VT right, sidebar right).
   prefs->SetBoolean(prefs::kSidePanelHorizontalAlignment, true);
-  prefs->SetBoolean(brave_tabs::kVerticalTabsOnRight, true);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsOnRight, true);
   ASSERT_TRUE(VerticalTabController::From(browser())->IsVerticalTabOnRight());
   RunScheduledLayouts();
 
@@ -1727,7 +1727,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, PanelPositionTest) {
 // - When the side panel is opened or closed via the side panel UI directly
 //   (e.g. toolbar toggle button), which bypasses SidebarController.
 //   SidebarContainerView does not monitor panel show/hide events, so
-//   BraveSidePanelCoordinator updates the active state in Show() and Close().
+//   CruxSidePanelCoordinator updates the active state in Show() and Close().
 IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, SidebarActiveItemStateSync) {
   auto* panel_ui = SidePanelUI::From(browser());
   panel_ui->DisableAnimationsForTesting();
@@ -1766,7 +1766,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, SidebarActiveItemStateSync) {
       [&]() { return controller()->IsActiveIndex(bookmark_item_index); }));
 
   // Wait for the panel to be fully shown before toggling closed, so that
-  // BraveSidePanelCoordinator::Toggle() sees IsSidePanelShowing() == true
+  // CruxSidePanelCoordinator::Toggle() sees IsSidePanelShowing() == true
   // and takes the close branch instead of the show branch.
   ASSERT_TRUE(
       base::test::RunUntil([&]() { return panel_ui->IsSidePanelShowing(); }));
@@ -1777,41 +1777,41 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, SidebarActiveItemStateSync) {
       [&]() { return !model()->active_index().has_value(); }));
 }
 
-// Verify the Brave-styled side panel header is attached for reading list and
+// Verify the Crux-styled side panel header is attached for reading list and
 // bookmarks and absent for other entries.
-IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, BraveSidePanelHeaderTest) {
+IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, CruxSidePanelHeaderTest) {
   auto* panel_ui = SidePanelUI::From(browser());
   auto* browser_view = BrowserView::GetBrowserViewForBrowser(browser());
   auto* side_panel = browser_view->side_panel();
   side_panel->DisableAnimationsForTesting();
 
-  // Reading list: Brave header attached.
+  // Reading list: Crux header attached.
   panel_ui->Show(SidePanelEntryId::kReadingList);
   ASSERT_TRUE(base::test::RunUntil([&]() {
     return panel_ui->IsSidePanelEntryShowing(
         SidePanelEntry::Key(SidePanelEntryId::kReadingList));
   }));
-  EXPECT_NE(nullptr, side_panel->GetHeaderView<BraveSidePanelHeader>())
-      << "BraveSidePanelHeader should be attached for the reading list panel";
+  EXPECT_NE(nullptr, side_panel->GetHeaderView<CruxSidePanelHeader>())
+      << "CruxSidePanelHeader should be attached for the reading list panel";
 
-  // Bookmarks: Brave header attached.
+  // Bookmarks: Crux header attached.
   panel_ui->Show(SidePanelEntryId::kBookmarks);
   ASSERT_TRUE(base::test::RunUntil([&]() {
     return panel_ui->IsSidePanelEntryShowing(
         SidePanelEntry::Key(SidePanelEntryId::kBookmarks));
   }));
-  EXPECT_NE(nullptr, side_panel->GetHeaderView<BraveSidePanelHeader>())
-      << "BraveSidePanelHeader should be attached for the bookmarks panel";
+  EXPECT_NE(nullptr, side_panel->GetHeaderView<CruxSidePanelHeader>())
+      << "CruxSidePanelHeader should be attached for the bookmarks panel";
 
-  // CustomizeChrome: no Brave header (the previous one must be cleared when
-  // switching to an entry that doesn't request a Brave header).
+  // CustomizeChrome: no Crux header (the previous one must be cleared when
+  // switching to an entry that doesn't request a Crux header).
   panel_ui->Show(SidePanelEntryId::kCustomizeChrome);
   ASSERT_TRUE(base::test::RunUntil([&]() {
     return panel_ui->IsSidePanelEntryShowing(
         SidePanelEntry::Key(SidePanelEntryId::kCustomizeChrome));
   }));
-  EXPECT_EQ(nullptr, side_panel->GetHeaderView<BraveSidePanelHeader>())
-      << "BraveSidePanelHeader should not be attached for CustomizeChrome";
+  EXPECT_EQ(nullptr, side_panel->GetHeaderView<CruxSidePanelHeader>())
+      << "CruxSidePanelHeader should not be attached for CustomizeChrome";
 }
 
 namespace {
@@ -1862,37 +1862,37 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest,
 
   // (a) Panel type change -----------------------------------------------
 
-  // Bookmarks has a Brave header → top corners must be flat.
+  // Bookmarks has a Crux header → top corners must be flat.
   panel_ui->Show(SidePanelEntryId::kBookmarks);
   wait_for_entry(SidePanelEntryId::kBookmarks);
   EXPECT_NE(nullptr, side_panel->GetHeaderView<views::View>());
-  EXPECT_EQ(flat_top, brave::GetPanelContentsRoundedCorners(browser_view()));
+  EXPECT_EQ(flat_top, crux::GetPanelContentsRoundedCorners(browser_view()));
   ExpectContentChildLayerCorners(side_panel, flat_top);
 
-  // CustomizeChrome has no Brave header → all corners must be round.
+  // CustomizeChrome has no Crux header → all corners must be round.
   panel_ui->Show(SidePanelEntryId::kCustomizeChrome);
   wait_for_entry(SidePanelEntryId::kCustomizeChrome);
   EXPECT_EQ(nullptr, side_panel->GetHeaderView<views::View>());
-  EXPECT_EQ(all_round, brave::GetPanelContentsRoundedCorners(browser_view()));
+  EXPECT_EQ(all_round, crux::GetPanelContentsRoundedCorners(browser_view()));
   ExpectContentChildLayerCorners(side_panel, all_round);
 
   // Back to bookmarks → flat top again.
   panel_ui->Show(SidePanelEntryId::kBookmarks);
   wait_for_entry(SidePanelEntryId::kBookmarks);
   EXPECT_NE(nullptr, side_panel->GetHeaderView<views::View>());
-  EXPECT_EQ(flat_top, brave::GetPanelContentsRoundedCorners(browser_view()));
+  EXPECT_EQ(flat_top, crux::GetPanelContentsRoundedCorners(browser_view()));
   ExpectContentChildLayerCorners(side_panel, flat_top);
 
   // (b) Pref change while panel is open ---------------------------------
 
   // Pref OFF: the panel's corners don't depend on the pref.
   prefs->SetBoolean(kWebViewRoundedCorners, false);
-  EXPECT_EQ(flat_top, brave::GetPanelContentsRoundedCorners(browser_view()));
+  EXPECT_EQ(flat_top, crux::GetPanelContentsRoundedCorners(browser_view()));
   ExpectContentChildLayerCorners(side_panel, flat_top);
 
   // Pref ON again: unchanged.
   prefs->SetBoolean(kWebViewRoundedCorners, true);
-  EXPECT_EQ(flat_top, brave::GetPanelContentsRoundedCorners(browser_view()));
+  EXPECT_EQ(flat_top, crux::GetPanelContentsRoundedCorners(browser_view()));
   ExpectContentChildLayerCorners(side_panel, flat_top);
 
   // (c) Panel reopened after pref changed while closed ------------------
@@ -1906,13 +1906,13 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest,
   // Reopen with the pref off: the corners come back unchanged.
   panel_ui->Show(SidePanelEntryId::kBookmarks);
   wait_for_entry(SidePanelEntryId::kBookmarks);
-  EXPECT_EQ(flat_top, brave::GetPanelContentsRoundedCorners(browser_view()));
+  EXPECT_EQ(flat_top, crux::GetPanelContentsRoundedCorners(browser_view()));
   ExpectContentChildLayerCorners(side_panel, flat_top);
 }
 
 // Verify that toggling the sidebar UI's visibility while a panel is open
 // re-applies the panel's content corners. SidebarContainerView runs a
-// visibility-changed callback (wired to BraveBrowserView::UpdateBorder() on the
+// visibility-changed callback (wired to CruxBrowserView::UpdateBorder() on the
 // panel), so the inner bottom corner flips between the regular radius (sidebar
 // visible) and the window-corner radius (sidebar hidden, panel flush with the
 // window edge) without any other trigger. The inner bottom corner is the
@@ -1934,7 +1934,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest,
   const int rw = views::LayoutProvider::Get()->GetCornerRadiusMetric(
       kRoundedCornersBorderRadiusAtWindowCorner);
 
-  // Open a panel with a Brave header, so the top corners are flat and only the
+  // Open a panel with a Crux header, so the top corners are flat and only the
   // inner bottom corner varies with sidebar visibility.
   panel_ui->Show(SidePanelEntryId::kBookmarks);
   ASSERT_TRUE(base::test::RunUntil([&]() {
@@ -1947,7 +1947,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest,
   auto expect_corners = [&](const gfx::RoundedCornersF& expected,
                             const base::Location& loc = FROM_HERE) {
     SCOPED_TRACE(loc.ToString());
-    EXPECT_EQ(expected, brave::GetPanelContentsRoundedCorners(browser_view()));
+    EXPECT_EQ(expected, crux::GetPanelContentsRoundedCorners(browser_view()));
     ExpectContentChildLayerCorners(side_panel, expected);
   };
 
@@ -2039,7 +2039,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, PanelResizeAreaPosition) {
   RunScheduledLayouts();
   verify_state();
 
-  // Switch to another panel that has brave panel header.
+  // Switch to another panel that has crux panel header.
   panel_ui->Show(SidePanelEntryId::kBookmarks);
   ASSERT_TRUE(base::test::RunUntil([&]() {
     return panel_ui->IsSidePanelEntryShowing(
@@ -2048,7 +2048,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, PanelResizeAreaPosition) {
   RunScheduledLayouts();
   verify_state();
 
-  // Switch to another panel that doesn't have brave panel header.
+  // Switch to another panel that doesn't have crux panel header.
   panel_ui->Show(SidePanelEntryId::kCustomizeChrome);
   ASSERT_TRUE(base::test::RunUntil([&]() {
     return panel_ui->IsSidePanelEntryShowing(
@@ -2060,7 +2060,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, PanelResizeAreaPosition) {
 
 // Verify that the panel border insets follow the sidebar's horizontal
 // alignment, in both LTR and RTL. Flipping kSidePanelHorizontalAlignment runs
-// through BraveBrowserView::UpdateSideBarHorizontalAlignment() and ends up in
+// through CruxBrowserView::UpdateSideBarHorizontalAlignment() and ends up in
 // SidePanel::UpdateBorder(). The content-facing edge owns the resize strip's
 // gap and the outer edge owns the rounded-corner gap.
 IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, PanelBorderInsetsFollowAlignment) {
@@ -2129,7 +2129,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, PanelBorderInsetsFollowAlignment) {
 
 // The top container separator follows the rounded-corners state, not the side
 // panel's visibility. Upstream clears `top_container_separator` whenever there
-// is no infobar, and BraveBrowserViewTabbedLayoutImpl::CalculateSeparatorInfo()
+// is no infobar, and CruxBrowserViewTabbedLayoutImpl::CalculateSeparatorInfo()
 // promotes it back to true only while the contents are square -- once the
 // rounded shape is in use it provides the divider itself. Since an open panel
 // is a rounded-corners trigger, opening one hides the separator even with the
@@ -2148,12 +2148,12 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest,
   ASSERT_THAT(infobar_manager->infobars(), testing::IsEmpty());
   RunScheduledLayouts();
 
-  auto* brave_view =
-      BraveBrowserView::From(BrowserView::GetBrowserViewForBrowser(browser()));
-  auto* separator = brave_view->top_container_separator_for_testing();
+  auto* crux_view =
+      CruxBrowserView::From(BrowserView::GetBrowserViewForBrowser(browser()));
+  auto* separator = crux_view->top_container_separator_for_testing();
   ASSERT_TRUE(separator);
   EXPECT_TRUE(separator->GetVisible())
-      << "square contents: Brave supplies the separator upstream omits";
+      << "square contents: Crux supplies the separator upstream omits";
 
   auto* panel_ui = SidePanelUI::From(browser());
   panel_ui->Show(SidePanelEntryId::kBookmarks);
@@ -2166,7 +2166,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest,
 
   panel_ui->Close();
   ASSERT_TRUE(base::test::RunUntil(
-      [&]() { return !brave_view->side_panel()->GetVisible(); }));
+      [&]() { return !crux_view->side_panel()->GetVisible(); }));
   RunScheduledLayouts();
 
   EXPECT_TRUE(separator->GetVisible());
@@ -2425,7 +2425,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest,
 //     outline has room to show on all four sides, and
 //   * the outer edge reserves either the slim gap or the wider window margin
 //     depending on whether the sidebar is between the panel and the window
-//     edge (see brave::GetPanelOuterEdgeMargin()).
+//     edge (see crux::GetPanelOuterEdgeMargin()).
 IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, PanelRoundedOutline) {
   auto* panel_ui = SidePanelUI::From(browser());
   auto* side_panel = browser_view()->side_panel();
@@ -2441,7 +2441,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, PanelRoundedOutline) {
 
   // If panel has header, top insets include the header height.
   int header_height = 0;
-  if (auto* header = side_panel->GetHeaderView<BraveSidePanelHeader>()) {
+  if (auto* header = side_panel->GetHeaderView<CruxSidePanelHeader>()) {
     header_height = header->height();
   }
 
@@ -2577,9 +2577,9 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, SidebarButtonsStayWithinClipBounds) {
   auto* prefs = browser()->GetProfile()->GetPrefs();
   prefs->SetBoolean(kWebViewRoundedCorners, true);
 
-  brave::ToggleVerticalTabStrip(browser());
+  crux::ToggleVerticalTabStrip(browser());
   ASSERT_TRUE(
-      VerticalTabController::From(browser())->ShouldShowBraveVerticalTabs());
+      VerticalTabController::From(browser())->ShouldShowCruxVerticalTabs());
 
   auto* control_view = GetSidebarControlView();
   auto* scroll_view = GetSidebarItemsScrollView(controller());
@@ -2616,7 +2616,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, SidebarButtonsStayWithinClipBounds) {
                                    sidebar_on_left, vtab_on_right));
 
       prefs->SetBoolean(prefs::kSidePanelHorizontalAlignment, !sidebar_on_left);
-      prefs->SetBoolean(brave_tabs::kVerticalTabsOnRight, vtab_on_right);
+      prefs->SetBoolean(crux_tabs::kVerticalTabsOnRight, vtab_on_right);
       RunScheduledLayouts();
       ASSERT_EQ(sidebar_on_left, IsSidebarUIOnLeft());
       ASSERT_TRUE(GetSidebarContainerView()->IsSidebarVisible());
@@ -2671,7 +2671,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, SidebarButtonsStayWithinClipBounds) {
 class SidebarBrowserTestWithFocusMode : public SidebarBrowserTest {
  public:
   SidebarBrowserTestWithFocusMode() {
-    feature_list_.InitAndEnableFeature(::features::kBraveFocusMode);
+    feature_list_.InitAndEnableFeature(::features::kCruxFocusMode);
   }
   ~SidebarBrowserTestWithFocusMode() override = default;
 

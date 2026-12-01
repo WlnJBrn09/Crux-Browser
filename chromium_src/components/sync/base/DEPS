@@ -1,1 +1,1 @@
-include_rules = ['+brave/components/brave_sync/buildflags.h']
+include_rules = ['+crux/components/crux_sync/buildflags.h']

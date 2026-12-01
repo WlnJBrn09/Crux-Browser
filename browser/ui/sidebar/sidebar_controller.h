@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_SIDEBAR_SIDEBAR_CONTROLLER_H_
-#define BRAVE_BROWSER_UI_SIDEBAR_SIDEBAR_CONTROLLER_H_
+#ifndef CRUX_BROWSER_UI_SIDEBAR_SIDEBAR_CONTROLLER_H_
+#define CRUX_BROWSER_UI_SIDEBAR_SIDEBAR_CONTROLLER_H_
 
 #include <memory>
 #include <optional>
@@ -12,8 +12,8 @@
 
 #include "base/memory/raw_ptr.h"
 #include "base/scoped_observation.h"
-#include "brave/components/sidebar/browser/sidebar_item.h"
-#include "brave/components/sidebar/browser/sidebar_service.h"
+#include "crux/components/sidebar/browser/sidebar_item.h"
+#include "crux/components/sidebar/browser/sidebar_service.h"
 #include "chrome/browser/ui/tabs/tab_strip_model_observer.h"
 #include "ui/base/mojom/window_open_disposition.mojom.h"
 #include "ui/base/unowned_user_data/scoped_unowned_user_data.h"
@@ -68,12 +68,12 @@ class SidebarController : public SidebarService::Observer,
                          ui::mojom::WindowOpenDisposition::kCurrentTab);
   void AddItemWithCurrentTab();
 
-  // Called by BraveSidePanelCoordinator when a side panel entry is shown or
+  // Called by CruxSidePanelCoordinator when a side panel entry is shown or
   // hidden, so the sidebar can mirror which item is active.
   void HandleSidePanelOpened(SidePanelEntryId id);
   void HandleSidePanelClosed();
 
-  // Called by BraveSidePanelCoordinator before showing an entry. True when a
+  // Called by CruxSidePanelCoordinator before showing an entry. True when a
   // surface the side panel is about to replace is already on screen, so the
   // open should not animate.
   bool ShouldSuppressSidePanelOpenAnimation() const;
@@ -159,4 +159,4 @@ class SidebarController : public SidebarService::Observer,
 
 }  // namespace sidebar
 
-#endif  // BRAVE_BROWSER_UI_SIDEBAR_SIDEBAR_CONTROLLER_H_
+#endif  // CRUX_BROWSER_UI_SIDEBAR_SIDEBAR_CONTROLLER_H_

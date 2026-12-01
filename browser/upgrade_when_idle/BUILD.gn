@@ -11,7 +11,7 @@ source_set("upgrade_when_idle") {
 
   deps = [
     "//base",
-    "//brave/browser/browsing_data:clear_browsing_data",
+    "//crux/browser/browsing_data:clear_browsing_data",
     "//chrome/browser/first_run",
     "//chrome/browser/lifetime",
     "//chrome/browser/profiles:profile_manager",

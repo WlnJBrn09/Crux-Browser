@@ -17,7 +17,7 @@
 #if defined(OFFICIAL_BUILD)
 #undef BUILDFLAG_INTERNAL_GOOGLE_CHROME_BRANDING
 #define BUILDFLAG_INTERNAL_GOOGLE_CHROME_BRANDING() (1)
-#include "chrome/install_static/brave_stash_google_update_integration.h"
+#include "chrome/install_static/crux_stash_google_update_integration.h"
 // CHROMIUM_SRC_NOLINT
 #define BUILDFLAG_INTERNAL_USE_GOOGLE_UPDATE_INTEGRATION() (1)
 #endif
@@ -30,7 +30,7 @@
 
 #if defined(OFFICIAL_BUILD)
 #undef BUILDFLAG_INTERNAL_GOOGLE_CHROME_BRANDING
-#include "chrome/install_static/brave_restore_google_update_integration.h"
+#include "chrome/install_static/crux_restore_google_update_integration.h"
 #endif
 
 namespace install_static {

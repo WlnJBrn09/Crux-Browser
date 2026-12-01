@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/tools/memory_storage_tool.h"
+#include "crux/components/ai_chat/core/browser/tools/memory_storage_tool.h"
 
 #include <utility>
 
@@ -11,10 +11,10 @@
 #include "base/strings/strcat.h"
 #include "base/strings/string_number_conversions.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/browser/tools/tool_input_properties.h"
-#include "brave/components/ai_chat/core/browser/tools/tool_utils.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/prefs.h"
+#include "crux/components/ai_chat/core/browser/tools/tool_input_properties.h"
+#include "crux/components/ai_chat/core/browser/tools/tool_utils.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/prefs.h"
 #include "build/build_config.h"
 #include "build/buildflag.h"
 #include "components/prefs/pref_service.h"

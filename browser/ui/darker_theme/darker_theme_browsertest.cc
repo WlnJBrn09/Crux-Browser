@@ -4,11 +4,11 @@
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/ui/color/brave_color_id.h"
-#include "brave/browser/ui/color/color_palette.h"
-#include "brave/browser/ui/darker_theme/features.h"
-#include "brave/browser/ui/darker_theme/pref_names.h"
-#include "brave/browser/ui/views/frame/brave_browser_widget.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/browser/ui/color/color_palette.h"
+#include "crux/browser/ui/darker_theme/features.h"
+#include "crux/browser/ui/darker_theme/pref_names.h"
+#include "crux/browser/ui/views/frame/crux_browser_widget.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/themes/theme_service.h"
 #include "chrome/browser/themes/theme_service_factory.h"
@@ -25,13 +25,13 @@ IN_PROC_BROWSER_TEST_F(DarkerThemeWithFlagDisabledBrowserTest,
                        FeatureFlagEnabledByDefault) {
   // By default, the darker theme feature flag should be enabled.
   EXPECT_TRUE(
-      base::FeatureList::IsEnabled(darker_theme::features::kBraveDarkerTheme));
+      base::FeatureList::IsEnabled(darker_theme::features::kCruxDarkerTheme));
 }
 
 class DarkerThemeBrowserTest : public InProcessBrowserTest {
  public:
   DarkerThemeBrowserTest()
-      : scoped_feature_list_(darker_theme::features::kBraveDarkerTheme) {}
+      : scoped_feature_list_(darker_theme::features::kCruxDarkerTheme) {}
   ~DarkerThemeBrowserTest() override = default;
 
  private:
@@ -41,12 +41,12 @@ class DarkerThemeBrowserTest : public InProcessBrowserTest {
 IN_PROC_BROWSER_TEST_F(DarkerThemeBrowserTest, EnableDarkerMode) {
   // By default, the darker theme should be off.
   ASSERT_FALSE(browser()->GetProfile()->GetPrefs()->GetBoolean(
-      darker_theme::prefs::kBraveDarkerMode));
+      darker_theme::prefs::kCruxDarkerMode));
 
   auto* browser_view =
       static_cast<BrowserView*>(BrowserWindow::FromBrowser(browser()));
   auto* browser_widget =
-      static_cast<BraveBrowserWidget*>(browser_view->browser_widget());
+      static_cast<CruxBrowserWidget*>(browser_view->browser_widget());
   auto* theme_service =
       ThemeServiceFactory::GetForProfile(browser()->GetProfile());
   ASSERT_TRUE(theme_service);
@@ -59,7 +59,7 @@ IN_PROC_BROWSER_TEST_F(DarkerThemeBrowserTest, EnableDarkerMode) {
 
   auto* prefs = browser()->GetProfile()->GetPrefs();
   // Enable the darker theme.
-  prefs->SetBoolean(darker_theme::prefs::kBraveDarkerMode, true);
+  prefs->SetBoolean(darker_theme::prefs::kCruxDarkerMode, true);
   color_provider_key = browser_widget->GetColorProviderKey();
   ASSERT_TRUE(color_provider_key.scheme_variant.has_value());
   EXPECT_EQ(*color_provider_key.scheme_variant,
@@ -70,7 +70,7 @@ IN_PROC_BROWSER_TEST_F(DarkerThemeBrowserTest, EnableDarkerMode) {
   EXPECT_EQ(color_provider->GetColor(kColorForTest), kDarkerColorForTest);
 
   // Disable the darker theme.
-  prefs->SetBoolean(darker_theme::prefs::kBraveDarkerMode, false);
+  prefs->SetBoolean(darker_theme::prefs::kCruxDarkerMode, false);
   color_provider_key = browser_widget->GetColorProviderKey();
   EXPECT_FALSE(color_provider_key.scheme_variant.has_value());
 
@@ -84,12 +84,12 @@ class DarkerThemeFeatureToggleOffBrowserTest : public InProcessBrowserTest {
     if (GetTestPreCount()) {
       // If this is a PRE_ test, we want to enable the feature flag.
       scoped_feature_list_.InitAndEnableFeature(
-          darker_theme::features::kBraveDarkerTheme);
+          darker_theme::features::kCruxDarkerTheme);
     } else {
       // When this is a main test that runs after the PRE_ test, disable the
       // feature flag.
       scoped_feature_list_.InitAndDisableFeature(
-          darker_theme::features::kBraveDarkerTheme);
+          darker_theme::features::kCruxDarkerTheme);
     }
   }
   ~DarkerThemeFeatureToggleOffBrowserTest() override = default;
@@ -100,31 +100,31 @@ class DarkerThemeFeatureToggleOffBrowserTest : public InProcessBrowserTest {
 IN_PROC_BROWSER_TEST_F(DarkerThemeFeatureToggleOffBrowserTest,
                        PRE_FeatureDisabledByUsers) {
   ASSERT_TRUE(
-      base::FeatureList::IsEnabled(darker_theme::features::kBraveDarkerTheme))
+      base::FeatureList::IsEnabled(darker_theme::features::kCruxDarkerTheme))
       << "Feature flag should be disabled from PRE_FeatureDisabledByUsers.";
 
   // In this PRE_ test, we turns on Darker theme preference and then turns off
   // the feature flag.
   auto* prefs = browser()->GetProfile()->GetPrefs();
-  prefs->SetBoolean(darker_theme::prefs::kBraveDarkerMode, true);
+  prefs->SetBoolean(darker_theme::prefs::kCruxDarkerMode, true);
 }
 
 IN_PROC_BROWSER_TEST_F(DarkerThemeFeatureToggleOffBrowserTest,
                        FeatureDisabledByUsers) {
   ASSERT_FALSE(
-      base::FeatureList::IsEnabled(darker_theme::features::kBraveDarkerTheme))
+      base::FeatureList::IsEnabled(darker_theme::features::kCruxDarkerTheme))
       << "Feature flag should be disabled from PRE_FeatureDisabledByUsers.";
 
   // After the feature flag is turned off, the preference should be removed.
   auto* prefs = browser()->GetProfile()->GetPrefs();
-  EXPECT_FALSE(prefs->FindPreference(darker_theme::prefs::kBraveDarkerMode));
+  EXPECT_FALSE(prefs->FindPreference(darker_theme::prefs::kCruxDarkerMode));
 
   // Even if the preference was previously set to true, the darker theme
   // should not be applied when the feature flag is off.
   auto* browser_view =
       static_cast<BrowserView*>(BrowserWindow::FromBrowser(browser()));
   auto* browser_widget =
-      static_cast<BraveBrowserWidget*>(browser_view->browser_widget());
+      static_cast<CruxBrowserWidget*>(browser_view->browser_widget());
   auto* theme_service =
       ThemeServiceFactory::GetForProfile(browser()->GetProfile());
   ASSERT_TRUE(theme_service);

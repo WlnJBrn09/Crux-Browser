@@ -5,8 +5,8 @@
 
 source_set("file_select") {
   sources = [
-    "brave_file_select_image_metadata_stripper.cc",
-    "brave_file_select_image_metadata_stripper.h",
+    "crux_file_select_image_metadata_stripper.cc",
+    "crux_file_select_image_metadata_stripper.h",
   ]
 
   public_deps = [
@@ -15,9 +15,9 @@ source_set("file_select") {
   ]
 
   deps = [
-    "//brave/browser/image_metadata_stripper",
-    "//brave/components/image_metadata_stripper",
-    "//brave/components/image_metadata_stripper/common",
+    "//crux/browser/image_metadata_stripper",
+    "//crux/components/image_metadata_stripper",
+    "//crux/components/image_metadata_stripper/common",
     "//content/public/browser",
   ]
 }
@@ -28,17 +28,17 @@ if (!is_android) {
   source_set("browser_tests") {
     testonly = true
 
-    sources = [ "brave_file_select_image_metadata_stripper_browsertest.cc" ]
+    sources = [ "crux_file_select_image_metadata_stripper_browsertest.cc" ]
 
     deps = [
       ":file_select",
       "//base",
       "//base/test:test_support",
-      "//brave/browser/image_metadata_stripper",
-      "//brave/browser/misc_metrics",
-      "//brave/components/image_metadata_stripper/common",
-      "//brave/components/misc_metrics",
-      "//brave/components/misc_metrics:test_support",
+      "//crux/browser/image_metadata_stripper",
+      "//crux/browser/misc_metrics",
+      "//crux/components/image_metadata_stripper/common",
+      "//crux/components/misc_metrics",
+      "//crux/components/misc_metrics:test_support",
       "//chrome/browser/ui/tabs:tab_enums",
       "//chrome/browser/ui/tabs:tab_strip",
       "//chrome/common:constants",
@@ -53,7 +53,7 @@ if (!is_android) {
       "//url",
     ]
 
-    data = [ "//brave/test/data/image_metadata_stripper/" ]
+    data = [ "//crux/test/data/image_metadata_stripper/" ]
 
     defines = [ "HAS_OUT_OF_PROC_TEST_RUNNER" ]
   }
@@ -62,14 +62,14 @@ if (!is_android) {
 source_set("unit_tests") {
   testonly = true
 
-  sources = [ "brave_file_select_image_metadata_stripper_unittest.cc" ]
+  sources = [ "crux_file_select_image_metadata_stripper_unittest.cc" ]
 
   deps = [
     ":file_select",
     "//base",
     "//base/test:test_support",
-    "//brave/browser/image_metadata_stripper",
-    "//brave/components/image_metadata_stripper/common",
+    "//crux/browser/image_metadata_stripper",
+    "//crux/components/image_metadata_stripper/common",
     "//chrome/common:constants",
     "//components/tabs:impl",
     "//components/tabs:test_support",
@@ -80,5 +80,5 @@ source_set("unit_tests") {
     "//url",
   ]
 
-  data = [ "//brave/test/data/image_metadata_stripper/" ]
+  data = [ "//crux/test/data/image_metadata_stripper/" ]
 }

@@ -326,7 +326,7 @@ class GetConfigForVariantTest(unittest.TestCase):
             "win-asan",
         )
 
-    def test_platforms_brave_does_not_build_are_dropped(self) -> None:
+    def test_platforms_crux_does_not_build_are_dropped(self) -> None:
         for builder in (
             "android-x86-rel",
             "chromeos-amd64-generic-rel",

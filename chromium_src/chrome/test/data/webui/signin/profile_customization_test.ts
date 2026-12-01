@@ -10,11 +10,11 @@
 // Keep upstream profile-creation coverage alongside tests of the shared image row.
 import './profile_customization_test-chromium.js'
 
-// <if expr="enable_brave_custom_profile_image_webui">
+// <if expr="enable_crux_custom_profile_image_webui">
 
 import type {ProfileCustomizationAppElement} from 'chrome://profile-customization/profile_customization_app.js'
 import {ProfileCustomizationBrowserProxyImpl} from 'chrome://profile-customization/profile_customization_browser_proxy.js'
-import type {BrCustomProfileImageRowElement} from 'chrome://resources/brave/custom_profile_image_row.js'
+import type {BrCustomProfileImageRowElement} from 'chrome://resources/crux/custom_profile_image_row.js'
 import {loadTimeData} from 'chrome://resources/js/load_time_data.js'
 import {
   assertEquals,
@@ -219,8 +219,8 @@ function profileCustomizationTests() {
 
 suite(
   featureEnabled
-    ? 'BraveProfileCustomizationFeatureEnabledTests'
-    : 'BraveProfileCustomizationFeatureDisabledTests',
+    ? 'CruxProfileCustomizationFeatureEnabledTests'
+    : 'CruxProfileCustomizationFeatureDisabledTests',
   profileCustomizationTests,
 )
 

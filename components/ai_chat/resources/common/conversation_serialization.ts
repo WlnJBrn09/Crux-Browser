@@ -21,7 +21,7 @@ export type ConversationData = {
 
 export interface SerializedConversation {
   /**
-   * The version of the Brave client that produced this serialized conversation.
+   * The version of the Crux client that produced this serialized conversation.
    */
   version: string
 
@@ -200,9 +200,9 @@ export function serializeConversationForSharing(
   // the parsing of the conversation data, the above algorithm of which may
   // change over time, and will be deployed with that version of the UI code.
   const payload: SerializedConversation = {
-    // The Brave client version that produced this payload, so the viewer can
+    // The Crux client version that produced this payload, so the viewer can
     // choose the correct parsing algorithm for the data below.
-    version: loadTimeData.getString('braveVersion'),
+    version: loadTimeData.getString('cruxVersion'),
     data: stringifyConversationData(data),
   }
 

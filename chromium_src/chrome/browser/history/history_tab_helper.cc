@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/request_otr/common/buildflags/buildflags.h"
+#include "crux/components/request_otr/common/buildflags/buildflags.h"
 #include "build/build_config.h"
 
 #if BUILDFLAG(ENABLE_REQUEST_OTR)
 
 #include "chrome/browser/history/history_tab_helper.h"
 
-#include "brave/components/request_otr/browser/request_otr_storage_tab_helper.h"
+#include "crux/components/request_otr/browser/request_otr_storage_tab_helper.h"
 #include "chrome/browser/profiles/profile.h"
 #include "components/keyed_service/content/browser_context_keyed_service_factory.h"
 #include "components/keyed_service/core/keyed_service_factory.h"
@@ -22,7 +22,7 @@
 
 namespace {
 
-bool BraveTabRequestedOffTheRecord(content::WebContents* web_contents) {
+bool CruxTabRequestedOffTheRecord(content::WebContents* web_contents) {
 #if BUILDFLAG(ENABLE_REQUEST_OTR)
   if (request_otr::RequestOTRStorageTabHelper* tab_storage =
           request_otr::RequestOTRStorageTabHelper::FromWebContents(

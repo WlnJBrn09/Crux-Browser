@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/web_discovery/browser/util.h"
+#include "crux/components/web_discovery/browser/util.h"
 
 #include <utility>
 
 #include "base/command_line.h"
-#include "brave/brave_domains/service_domains.h"
-#include "brave/components/web_discovery/common/features.h"
+#include "crux/crux_domains/service_domains.h"
+#include "crux/components/web_discovery/common/features.h"
 #include "third_party/abseil-cpp/absl/strings/str_format.h"
 #include "url/url_util.h"
 
@@ -33,12 +33,12 @@ std::string GetAnonymousHPNHost() {
     return cmd_line->GetSwitchValueASCII(kCollectorHostSwitch);
   }
   return base::StrCat({url::kHttpsScheme, url::kStandardSchemeSeparator,
-                       brave_domains::GetServicesDomain(kCollectorHostPrefix)});
+                       crux_domains::GetServicesDomain(kCollectorHostPrefix)});
 }
 
 std::string GetQuorumHost() {
   return base::StrCat({url::kHttpsScheme, url::kStandardSchemeSeparator,
-                       brave_domains::GetServicesDomain(kQuorumHostPrefix)});
+                       crux_domains::GetServicesDomain(kQuorumHostPrefix)});
 }
 
 GURL GetPatternsEndpoint() {
@@ -53,7 +53,7 @@ GURL GetPatternsEndpoint() {
     }
     patterns_url_str =
         base::StrCat({url::kHttpsScheme, url::kStandardSchemeSeparator,
-                      brave_domains::GetServicesDomain(kPatternsHostPrefix),
+                      crux_domains::GetServicesDomain(kPatternsHostPrefix),
                       "/", patterns_path});
   }
 

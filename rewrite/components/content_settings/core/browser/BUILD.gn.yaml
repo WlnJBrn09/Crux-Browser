@@ -4,14 +4,14 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave content settings sources.
+  - description: Add the Crux content settings sources.
     add_literal_to_list:
       target: browser
       list_name: sources
-      literal: brave_components_content_settings_core_browser_sources
+      literal: crux_components_content_settings_core_browser_sources
 
-  - description: Add the Brave content settings deps.
+  - description: Add the Crux content settings deps.
     add_literal_to_list:
       target: browser
       list_name: deps
-      literal: brave_components_content_settings_core_browser_deps
+      literal: crux_components_content_settings_core_browser_deps

@@ -3,9 +3,9 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
 
 #include <array>
 #include <ranges>
@@ -14,9 +14,9 @@
 #include "base/memory/raw_ptr.h"
 #include "base/test/run_until.h"
 #include "base/test/test_future.h"
-#include "brave/components/brave_wallet/browser/permission_utils.h"
-#include "brave/components/brave_wallet/common/brave_wallet.mojom.h"
-#include "brave/components/permissions/contexts/brave_wallet_permission_context.h"
+#include "crux/components/crux_wallet/browser/permission_utils.h"
+#include "crux/components/crux_wallet/common/crux_wallet.mojom.h"
+#include "crux/components/permissions/contexts/crux_wallet_permission_context.h"
 #include "chrome/browser/content_settings/host_content_settings_map_factory.h"
 #include "chrome/browser/permissions/permission_manager_factory.h"
 #include "chrome/browser/profiles/profile.h"
@@ -127,15 +127,15 @@ IN_PROC_BROWSER_TEST_F(PermissionManagerBrowserTest, RequestPermissions) {
   auto cases = std::to_array<TestEntries>(
       {{{"0xaf5Ad1E10926C0Ee4af4eDAC61DD60E853753f8A",
          "0xaf5Ad1E10926C0Ee4af4eDAC61DD60E853753f8B"},
-        ContentSettingsType::BRAVE_ETHEREUM,
-        blink::PermissionType::BRAVE_ETHEREUM},
+        ContentSettingsType::CRUX_ETHEREUM,
+        blink::PermissionType::CRUX_ETHEREUM},
        {{"BrG44HdsEhzapvs8bEqzvkq4egwevS3fRE6ze2ENo6S8",
          "JDqrvDz8d8tFCADashbUKQDKfJZFobNy13ugN65t1wvV"},
-        ContentSettingsType::BRAVE_SOLANA,
-        blink::PermissionType::BRAVE_SOLANA},
+        ContentSettingsType::CRUX_SOLANA,
+        blink::PermissionType::CRUX_SOLANA},
        {{"1815_0_0_0", "1815_1_0_0"},
-        ContentSettingsType::BRAVE_CARDANO,
-        blink::PermissionType::BRAVE_CARDANO}});
+        ContentSettingsType::CRUX_CARDANO,
+        blink::PermissionType::CRUX_CARDANO}});
   for (auto& test_case : cases) {
     SCOPED_TRACE(testing::Message() << test_case.type);
 
@@ -145,7 +145,7 @@ IN_PROC_BROWSER_TEST_F(PermissionManagerBrowserTest, RequestPermissions) {
     std::vector<url::Origin> sub_request_origins;
     for (auto& address : addresses) {
       SCOPED_TRACE(testing::Message() << address);
-      auto sub_request_origin = brave_wallet::GetSubRequestOrigin(
+      auto sub_request_origin = crux_wallet::GetSubRequestOrigin(
           request_type, GetLastCommitedOrigin(), address);
       ASSERT_TRUE(sub_request_origin) << address;
       sub_request_origins.push_back(*sub_request_origin);
@@ -155,7 +155,7 @@ IN_PROC_BROWSER_TEST_F(PermissionManagerBrowserTest, RequestPermissions) {
         permission_request_manager);
 
     TestFuture<std::vector<std::string>> request_permissions_future;
-    BraveWalletPermissionContext::RequestWalletPermissions(
+    CruxWalletPermissionContext::RequestWalletPermissions(
         addresses, test_case.permission, url::Origin::Create(url),
         web_contents()->GetPrimaryMainFrame(),
         request_permissions_future.GetCallback());
@@ -180,7 +180,7 @@ IN_PROC_BROWSER_TEST_F(PermissionManagerBrowserTest, RequestPermissions) {
     }
 
     // Test dismissing request.
-    permissions::BraveWalletPermissionContext::Cancel(web_contents());
+    permissions::CruxWalletPermissionContext::Cancel(web_contents());
     EXPECT_TRUE(request_permissions_future.Take().empty());
     EXPECT_TRUE(observer->IsRequestsFinalized());
     EXPECT_TRUE(!observer->IsShowingBubble());
@@ -196,7 +196,7 @@ IN_PROC_BROWSER_TEST_F(PermissionManagerBrowserTest, RequestPermissions) {
     }
 
     observer->Reset();
-    BraveWalletPermissionContext::RequestWalletPermissions(
+    CruxWalletPermissionContext::RequestWalletPermissions(
         addresses, test_case.permission, url::Origin::Create(url),
         web_contents()->GetPrimaryMainFrame(),
         request_permissions_future.GetCallback());
@@ -220,9 +220,9 @@ IN_PROC_BROWSER_TEST_F(PermissionManagerBrowserTest, RequestPermissions) {
     }
 
     // Test accepting request with one of the address.
-    permissions::BraveWalletPermissionContext::AcceptOrCancel(
+    permissions::CruxWalletPermissionContext::AcceptOrCancel(
         std::vector<std::string>{test_case.addresses[1]},
-        brave_wallet::mojom::PermissionLifetimeOption::kForever,
+        crux_wallet::mojom::PermissionLifetimeOption::kForever,
         web_contents());
     EXPECT_THAT(request_permissions_future.Take(),
                 ElementsAreArray({test_case.addresses[1]}));
@@ -257,15 +257,15 @@ IN_PROC_BROWSER_TEST_F(PermissionManagerBrowserTest,
   auto cases = std::to_array<TestEntries>(
       {{{"0xaf5Ad1E10926C0Ee4af4eDAC61DD60E853753f8C",
          "0xaf5Ad1E10926C0Ee4af4eDAC61DD60E853753f8D"},
-        ContentSettingsType::BRAVE_ETHEREUM,
-        blink::PermissionType::BRAVE_ETHEREUM},
+        ContentSettingsType::CRUX_ETHEREUM,
+        blink::PermissionType::CRUX_ETHEREUM},
        {{"BrG44HdsEhzapvs8bEqzvkq4egwevS3fRE6ze2ENo6S8",
          "JDqrvDz8d8tFCADashbUKQDKfJZFobNy13ugN65t1wvV"},
-        ContentSettingsType::BRAVE_SOLANA,
-        blink::PermissionType::BRAVE_SOLANA},
+        ContentSettingsType::CRUX_SOLANA,
+        blink::PermissionType::CRUX_SOLANA},
        {{"1815_1_1_0"},
-        ContentSettingsType::BRAVE_CARDANO,
-        blink::PermissionType::BRAVE_CARDANO}});
+        ContentSettingsType::CRUX_CARDANO,
+        blink::PermissionType::CRUX_CARDANO}});
   for (auto& test_case : cases) {
     SCOPED_TRACE(testing::Message() << test_case.type);
 
@@ -281,7 +281,7 @@ IN_PROC_BROWSER_TEST_F(PermissionManagerBrowserTest,
     std::vector<url::Origin> sub_request_origins;
     for (const auto& address : test_case.addresses) {
       url::Origin origin;
-      auto sub_request_origin = brave_wallet::GetSubRequestOrigin(
+      auto sub_request_origin = crux_wallet::GetSubRequestOrigin(
           request_type, GetLastCommitedOrigin(), address);
       ASSERT_TRUE(sub_request_origin) << address;
       sub_request_origins.push_back(*sub_request_origin);
@@ -290,7 +290,7 @@ IN_PROC_BROWSER_TEST_F(PermissionManagerBrowserTest,
     auto observer = std::make_unique<PermissionRequestManagerObserver>(
         permission_request_manager);
 
-    BraveWalletPermissionContext::RequestWalletPermissions(
+    CruxWalletPermissionContext::RequestWalletPermissions(
         addresses, test_case.permission, url::Origin::Create(url),
         web_contents()->GetPrimaryMainFrame(), base::DoNothing());
     ASSERT_TRUE(
@@ -334,19 +334,19 @@ IN_PROC_BROWSER_TEST_F(PermissionManagerBrowserTest, GetCanonicalOrigin) {
   auto cases = std::to_array<TestEntries>(
       {{{"0xaf5Ad1E10926C0Ee4af4eDAC61DD60E853753f8A",
          "0xaf5Ad1E10926C0Ee4af4eDAC61DD60E853753f8B"},
-        ContentSettingsType::BRAVE_ETHEREUM},
+        ContentSettingsType::CRUX_ETHEREUM},
        {{"BrG44HdsEhzapvs8bEqzvkq4egwevS3fRE6ze2ENo6S8",
          "JDqrvDz8d8tFCADashbUKQDKfJZFobNy13ugN65t1wvV"},
-        ContentSettingsType::BRAVE_SOLANA},
+        ContentSettingsType::CRUX_SOLANA},
        {{"addr1q8gg2r3vf9zggn48g7m8vx62rwf6warcs4k7ej8mdzmqmesj30jz7psduyk6n4n2"
          "qrud2xlv9fgj53n6ds3t8cs4fvzs05yzmz",
          "Ae2tdPwUPEZFSi1cTyL1ZL6bgixhc2vSy5heg6Zg9uP7PpumkAJ82Qprt8b"},
-        ContentSettingsType::BRAVE_CARDANO}});
+        ContentSettingsType::CRUX_CARDANO}});
   for (auto& test_case : cases) {
     SCOPED_TRACE(testing::Message() << test_case.type);
 
     for (auto& address : test_case.addresses) {
-      auto origin = brave_wallet::GetSubRequestOrigin(
+      auto origin = crux_wallet::GetSubRequestOrigin(
           ContentSettingsTypeToRequestType(test_case.type),
           GetLastCommitedOrigin(), address);
       ASSERT_TRUE(origin);
@@ -388,12 +388,12 @@ class PermissionManagerIncognitoBrowserTest : public InProcessBrowserTest {
         url::Origin::Create(web_contents->GetLastCommittedURL());
 
     const std::string address = "0xaf5Ad1E10926C0Ee4af4eDAC61DD60E853753f8A";
-    ContentSettingsType type = ContentSettingsType::BRAVE_ETHEREUM;
-    blink::PermissionType permission = blink::PermissionType::BRAVE_ETHEREUM;
+    ContentSettingsType type = ContentSettingsType::CRUX_ETHEREUM;
+    blink::PermissionType permission = blink::PermissionType::CRUX_ETHEREUM;
 
     RequestType request_type = ContentSettingsTypeToRequestType(type);
     auto sub_request_origin =
-        brave_wallet::GetSubRequestOrigin(request_type, active_origin, address);
+        crux_wallet::GetSubRequestOrigin(request_type, active_origin, address);
     ASSERT_TRUE(sub_request_origin);
 
     auto observer = std::make_unique<PermissionRequestManagerObserver>(
@@ -401,15 +401,15 @@ class PermissionManagerIncognitoBrowserTest : public InProcessBrowserTest {
 
     TestFuture<std::vector<std::string>> request_permissions_future;
 
-    BraveWalletPermissionContext::RequestWalletPermissions(
+    CruxWalletPermissionContext::RequestWalletPermissions(
         {address}, permission, active_origin,
         web_contents->GetPrimaryMainFrame(),
         request_permissions_future.GetCallback());
 
     ASSERT_TRUE(
         base::test::RunUntil([&] { return observer->IsShowingBubble(); }));
-    permissions::BraveWalletPermissionContext::AcceptOrCancel(
-        {address}, brave_wallet::mojom::PermissionLifetimeOption::kForever,
+    permissions::CruxWalletPermissionContext::AcceptOrCancel(
+        {address}, crux_wallet::mojom::PermissionLifetimeOption::kForever,
         web_contents);
 
     EXPECT_THAT(request_permissions_future.Take(), ElementsAreArray({address}));
@@ -454,4 +454,4 @@ IN_PROC_BROWSER_TEST_F(PermissionManagerIncognitoBrowserTest,
 
 }  // namespace permissions
 
-#endif  // BUILDFLAG(ENABLE_BRAVE_WALLET)
+#endif  // BUILDFLAG(ENABLE_CRUX_WALLET)

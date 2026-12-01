@@ -11,16 +11,16 @@
 #include "base/test/scoped_feature_list.h"
 #include "base/test/test_future.h"
 #include "base/time/time.h"
-#include "brave/browser/brave_browser_process.h"
-#include "brave/browser/brave_content_browser_client.h"
-#include "brave/browser/extensions/brave_base_local_data_files_browsertest.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_utils.h"
-#include "brave/components/brave_shields/core/common/features.h"
-#include "brave/components/constants/brave_paths.h"
-#include "brave/components/request_otr/browser/request_otr_component_installer.h"
-#include "brave/components/request_otr/browser/request_otr_service.h"
-#include "brave/components/request_otr/common/features.h"
-#include "brave/components/request_otr/common/pref_names.h"
+#include "crux/browser/crux_browser_process.h"
+#include "crux/browser/crux_content_browser_client.h"
+#include "crux/browser/extensions/crux_base_local_data_files_browsertest.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_utils.h"
+#include "crux/components/crux_shields/core/common/features.h"
+#include "crux/components/constants/crux_paths.h"
+#include "crux/components/request_otr/browser/request_otr_component_installer.h"
+#include "crux/components/request_otr/browser/request_otr_service.h"
+#include "crux/components/request_otr/common/features.h"
+#include "crux/components/request_otr/common/pref_names.h"
 #include "chrome/browser/extensions/extension_browsertest.h"
 #include "chrome/browser/history/history_service_factory.h"
 #include "chrome/browser/interstitials/security_interstitial_page_test_utils.h"
@@ -77,7 +77,7 @@ std::unique_ptr<net::test_server::HttpResponse> RespondWithCustomHeader(
 
 }  // namespace
 
-using request_otr::features::kBraveRequestOTRTab;
+using request_otr::features::kCruxRequestOTRTab;
 
 namespace request_otr {
 
@@ -115,15 +115,15 @@ class RequestOTRBrowserTestBase : public BaseLocalDataFilesBrowserTest {
   // BaseLocalDataFilesBrowserTest overrides
   const char* test_data_directory() override { return kTestDataDirectory; }
   const char* embedded_test_server_directory() override { return ""; }
-  brave_component_updater::LocalDataFilesObserver* service() override {
-    return g_brave_browser_process->request_otr_component_installer();
+  crux_component_updater::LocalDataFilesObserver* service() override {
+    return g_crux_browser_process->request_otr_component_installer();
   }
 
   void WaitForService() override {
     // Wait for request-otr component installer to load and parse its
     // configuration file.
     request_otr::RequestOTRComponentInstallerPolicy* component_installer =
-        g_brave_browser_process->request_otr_component_installer();
+        g_crux_browser_process->request_otr_component_installer();
     RequestOTRComponentInstallerPolicyWaiter(component_installer).Wait();
   }
 
@@ -184,7 +184,7 @@ class RequestOTRBrowserTest : public RequestOTRBrowserTestBase {
  public:
   RequestOTRBrowserTest() {
     feature_list_.InitWithFeatures(
-        {kBraveRequestOTRTab, net::features::kBraveFirstPartyEphemeralStorage},
+        {kCruxRequestOTRTab, net::features::kCruxFirstPartyEphemeralStorage},
         {});
   }
 
@@ -400,7 +400,7 @@ IN_PROC_BROWSER_TEST_F(RequestOTRBrowserTest,
 class RequestOTRDisabledBrowserTest : public RequestOTRBrowserTestBase {
  public:
   RequestOTRDisabledBrowserTest() {
-    feature_list_.InitAndDisableFeature(kBraveRequestOTRTab);
+    feature_list_.InitAndDisableFeature(kCruxRequestOTRTab);
   }
 
  private:

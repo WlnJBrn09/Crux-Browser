@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_REPORTER_H_
-#define BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_REPORTER_H_
+#ifndef CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_REPORTER_H_
+#define CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_REPORTER_H_
 
 #include <memory>
 #include <optional>
@@ -13,10 +13,10 @@
 
 #include "base/memory/raw_ptr.h"
 #include "base/values.h"
-#include "brave/components/web_discovery/browser/credential_signer.h"
-#include "brave/components/web_discovery/browser/ecdh_aes.h"
-#include "brave/components/web_discovery/browser/request_queue.h"
-#include "brave/components/web_discovery/browser/server_config_loader.h"
+#include "crux/components/web_discovery/browser/credential_signer.h"
+#include "crux/components/web_discovery/browser/ecdh_aes.h"
+#include "crux/components/web_discovery/browser/request_queue.h"
+#include "crux/components/web_discovery/browser/server_config_loader.h"
 #include "net/http/http_response_headers.h"
 
 class PrefService;
@@ -82,4 +82,4 @@ class Reporter {
 
 }  // namespace web_discovery
 
-#endif  // BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_REPORTER_H_
+#endif  // CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_REPORTER_H_

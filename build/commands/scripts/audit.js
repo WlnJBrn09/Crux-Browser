@@ -10,7 +10,7 @@ import { getBuildArgs } from '../lib/buildArgs.ts'
 import { program } from '../lib/program.ts'
 
 program
-  .description('Build the brave:audit_deps target in its own build directory')
+  .description('Build the crux:audit_deps target in its own build directory')
   .allowUnknownOption()
   .allowExcessArguments()
   .action(() => {
@@ -28,7 +28,7 @@ program
     let ninjaOpts = [
       '-C',
       outputDir,
-      'brave:audit_deps',
+      'crux:audit_deps',
       ...config.extraNinjaOpts,
     ]
     util.run('autoninja', ninjaOpts, options)

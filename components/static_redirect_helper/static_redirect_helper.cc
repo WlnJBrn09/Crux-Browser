@@ -3,17 +3,17 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/static_redirect_helper/static_redirect_helper.h"
+#include "crux/components/static_redirect_helper/static_redirect_helper.h"
 
 #include <string_view>
 
 #include "base/no_destructor.h"
-#include "brave/components/constants/network_constants.h"
-#include "brave/components/geolocation/brave_geolocation_buildflags.h"
-#include "brave/components/safebrowsing/buildflags.h"
+#include "crux/components/constants/network_constants.h"
+#include "crux/components/geolocation/crux_geolocation_buildflags.h"
+#include "crux/components/safebrowsing/buildflags.h"
 #include "extensions/common/url_pattern.h"
 
-namespace brave {
+namespace crux {
 
 namespace {
 
@@ -89,27 +89,27 @@ void StaticRedirectHelper(const GURL& request_url, GURL* new_url) {
 
   if (!safebrowsing_endpoint.empty() &&
       safebrowsingfilecheck_pattern->MatchesHost(request_url)) {
-    replacements.SetHostStr(kBraveSafeBrowsingSslProxy);
+    replacements.SetHostStr(kCruxSafeBrowsingSslProxy);
     *new_url = request_url.ReplaceComponents(replacements);
     return;
   }
 
   if (!safebrowsing_endpoint.empty() &&
       safebrowsingcrxlist_pattern->MatchesHost(request_url)) {
-    replacements.SetHostStr(kBraveSafeBrowsing2Proxy);
+    replacements.SetHostStr(kCruxSafeBrowsing2Proxy);
     *new_url = request_url.ReplaceComponents(replacements);
     return;
   }
 
   if (autofill_pattern->MatchesURL(request_url)) {
     replacements.SetSchemeStr("https");
-    replacements.SetHostStr(kBraveStaticProxy);
+    replacements.SetHostStr(kCruxStaticProxy);
     *new_url = request_url.ReplaceComponents(replacements);
     return;
   }
 
   if (favicon_pattern->MatchesURL(request_url)) {
-    replacements.SetHostStr(kBraveFaviconsProxy);
+    replacements.SetHostStr(kCruxFaviconsProxy);
     *new_url = request_url.ReplaceComponents(replacements);
     return;
   }
@@ -144,17 +144,17 @@ void StaticRedirectHelper(const GURL& request_url, GURL* new_url) {
 
   if (gvt1_pattern->MatchesURL(request_url)) {
     replacements.SetSchemeStr("https");
-    replacements.SetHostStr(kBraveRedirectorProxy);
+    replacements.SetHostStr(kCruxRedirectorProxy);
     *new_url = request_url.ReplaceComponents(replacements);
     return;
   }
 
   if (googleDl_pattern->MatchesURL(request_url)) {
     replacements.SetSchemeStr("https");
-    replacements.SetHostStr(kBraveRedirectorProxy);
+    replacements.SetHostStr(kCruxRedirectorProxy);
     *new_url = request_url.ReplaceComponents(replacements);
     return;
   }
 }
 
-}  // namespace brave
+}  // namespace crux

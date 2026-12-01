@@ -7,20 +7,20 @@
 #include <string>
 
 #include "base/feature_list.h"
-#include "brave/browser/ui/tabs/tree_tab_session_manager.h"
+#include "crux/browser/ui/tabs/tree_tab_session_manager.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/tabs/features.h"
 
 namespace {
 
 // Called from BrowserLiveTabContext::GetExtraDataForTab to record the tree-tab
-// position of the tab being closed. Writes kBraveTreeNodeIdKey and
-// kBraveTreeParentNodeIdKey, and kBraveTreeNodeCollapsedKey into |extra_data|.
+// position of the tab being closed. Writes kCruxTreeNodeIdKey and
+// kCruxTreeParentNodeIdKey, and kCruxTreeNodeCollapsedKey into |extra_data|.
 void MaybePopulateTreeTabExtraData(
     BrowserWindowInterface& browser,
     int index,
     std::map<std::string, std::string>& extra_data) {
-  if (!base::FeatureList::IsEnabled(tabs::kBraveTreeTab)) {
+  if (!base::FeatureList::IsEnabled(tabs::kCruxTreeTab)) {
     return;
   }
 

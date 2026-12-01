@@ -1,0 +1,37 @@
+# Copyright (c) 2021 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# you can obtain one at http://mozilla.org/MPL/2.0/.
+
+import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
+
+assert(enable_crux_wallet)
+import("//crux/components/common/typescript.gni")
+import("//mojo/public/tools/bindings/mojom.gni")
+
+transpile_web_ui("crux_wallet_panel_ui") {
+  output_module = false
+  entry_points = [ [
+        "crux_wallet_panel",
+        rebase_path("wallet_panel.tsx"),
+      ] ]
+  resource_name = "crux_wallet_panel"
+
+  imports_from = [
+    "//crux/components/crux_rewards/resources/",
+    "//crux/components/crux_wallet_ui/",
+  ]
+
+  deps = [
+    "//crux/components/crux_rewards/core/mojom:webui_js",
+    "//crux/components/crux_wallet/common:mojom_js",
+    "//crux/components/crux_wallet/common:preprocess_mojo",
+    "//crux/components/resources:strings",
+  ]
+}
+
+pack_web_resources("crux_wallet_panel_generated") {
+  resource_name = "crux_wallet_panel"
+  output_dir = "$root_gen_dir/crux/components/crux_wallet_panel/resources"
+  deps = [ ":crux_wallet_panel_ui" ]
+}

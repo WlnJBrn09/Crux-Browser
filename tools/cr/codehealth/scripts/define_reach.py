@@ -5,14 +5,14 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 """Lists `chromium_src` `#define` tokens whose reach changed between two tags.
 
-A `chromium_src` override's `#define Foo BraveFoo` rewrites every `Foo` in the
+A `chromium_src` override's `#define Foo CruxFoo` rewrites every `Foo` in the
 upstream file it wraps. The count of `Foo` in the pristine upstream file (and,
 for a header that doesn't `#undef` it, its `.cc`) at each tag stands for that
 reach: a different count
 means the define rewrites different code, and 0 at the new tag means it now
 matches nothing. Tokens that reach nothing at both tags are listed too, unless
-they are Brave's helpers (used by the override or a Brave file it includes, or
-token-pasted) or a Brave patch adds them upstream.
+they are Crux's helpers (used by the override or a Crux file it includes, or
+token-pasted) or a Crux patch adds them upstream.
 
     vpython3 tools/cr/codehealth/scripts/define_reach.py OLD..NEW
 """
@@ -53,20 +53,20 @@ class DefineReach:
     _DEFINE = re.compile(
         r'^\s*#\s*define\s+([A-Za-z_]\w*)(?:\(|[ \t]+\S)', re.M
     )
-    _OWN = re.compile(r'^(?:BRAVE_|brave_|BUILDFLAG_INTERNAL_)|_H_$|_BRAVE\b')
+    _OWN = re.compile(r'^(?:CRUX_|crux_|BUILDFLAG_INTERNAL_)|_H_$|_CRUX\b')
 
     def __init__(self, old: str, new: str) -> None:
         self._old, self._new = old, new
 
-    _BRAVE_INCLUDE = re.compile(r'^\s*#\s*include\s+"brave/([^"]+)"', re.M)
+    _CRUX_INCLUDE = re.compile(r'^\s*#\s*include\s+"crux/([^"]+)"', re.M)
     _WORD = re.compile(r'\b[A-Za-z_]\w*\b')
 
     def defines(
         self, text: str, included: Sequence[str] = ()
     ) -> list[tuple[str, bool]]:
-        """The tokens `text` defines, its own `BRAVE_` macros left out, and
-        whether each is a helper of Brave's: used beyond its definition in
-        `text` or in the `included` Brave files, or pasted onto a prefix
+        """The tokens `text` defines, its own `CRUX_` macros left out, and
+        whether each is a helper of Crux's: used beyond its definition in
+        `text` or in the `included` Crux files, or pasted onto a prefix
         (`CAT(IMPL_, x)` reaching `IMPL_0`)."""
         tokens = []
         for token in self._DEFINE.findall(text):
@@ -97,7 +97,7 @@ class DefineReach:
 
     @classmethod
     def patched_words(cls, patches: Sequence[str]) -> set[str]:
-        """The words on lines Brave's patches add to upstream files."""
+        """The words on lines Crux's patches add to upstream files."""
         words = set()
         for patch in patches:
             for line in patch.splitlines():
@@ -153,16 +153,16 @@ class DefineReach:
                 check=False,
             ).returncode:
                 raise LookupError(f'{tag} is not in the Chromium checkout')
-        brave = repository.brave.root
-        chromium_src = brave / 'chromium_src'
+        crux = repository.crux.root
+        chromium_src = crux / 'chromium_src'
         overrides = {}
         for path in sorted(chromium_src.rglob('*')):
             if path.suffix in _SUFFIXES and path.is_file():
                 text = path.read_bytes().decode('utf-8', 'replace')
                 included = [
-                    (brave / name).read_bytes().decode('utf-8', 'replace')
-                    for name in self._BRAVE_INCLUDE.findall(text)
-                    if (brave / name).is_file()
+                    (crux / name).read_bytes().decode('utf-8', 'replace')
+                    for name in self._CRUX_INCLUDE.findall(text)
+                    if (crux / name).is_file()
                 ]
                 tokens = [
                     (token, helper, self.undefined(token, text))
@@ -185,7 +185,7 @@ class DefineReach:
         patched = self.patched_words(
             [
                 p.read_bytes().decode('utf-8', 'replace')
-                for p in (brave / 'patches').rglob('*.patch')
+                for p in (crux / 'patches').rglob('*.patch')
             ]
         )
         changed = []
@@ -194,7 +194,7 @@ class DefineReach:
             old = [texts[(self._old, f)] for f in files]
             new = [texts[(self._new, f)] for f in files]
             if not any(old) and not any(new):
-                continue  # A Brave-only file.
+                continue  # A Crux-only file.
             for token, helper, undefined in tokens:
                 # Only the override's own file, when it ends the define.
                 reached = 1 if undefined else len(files)

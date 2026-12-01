@@ -1,15 +1,15 @@
 diff --git a/net/dns/host_resolver_manager.cc b/net/dns/host_resolver_manager.cc
-index f848fce78743e93f519b3a133ed7ac4326df4582..ca769bc5d446ec9519f9426f2195ce9a2b583d47 100644
+index f848fce78743e93f519b3a133ed7ac4326df4582..b6a4457e5e06f6eea102edf69469427e9b4766c3 100644
 --- a/net/dns/host_resolver_manager.cc
 +++ b/net/dns/host_resolver_manager.cc
-@@ -61,6 +61,7 @@
- #include "base/trace_event/trace_event.h"
+@@ -62,6 +62,7 @@
  #include "base/types/optional_util.h"
  #include "base/values.h"
-+#include "brave/net/dns/onion_hostname_resolution.h"
  #include "build/build_config.h"
++#include "crux/net/dns/onion_hostname_resolution.h"
  #include "net/base/address_family.h"
  #include "net/base/address_list.h"
+ #include "net/base/completion_once_callback.h"
 @@ -989,6 +990,11 @@ HostCache::Entry HostResolverManager::ResolveLocally(
      }
    }

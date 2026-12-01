@@ -11,9 +11,9 @@ from unittest import mock
 
 # Append paths needed to import presubmit modules and shared test mocks.
 BROWSER_PATH = PurePath(__file__).parent
-BRAVE_PATH = BROWSER_PATH.parent
-CHROMIUM_SRC_PATH = BRAVE_PATH.parent
-sys.path.append(str(BRAVE_PATH / 'script'))
+CRUX_PATH = BROWSER_PATH.parent
+CHROMIUM_SRC_PATH = CRUX_PATH.parent
+sys.path.append(str(CRUX_PATH / 'script'))
 sys.path.append(str(CHROMIUM_SRC_PATH))
 sys.path.insert(0, str(BROWSER_PATH))
 
@@ -22,16 +22,16 @@ import PRESUBMIT  # noqa: E402
 from PRESUBMIT_test_mocks import MockAffectedFile  # noqa: E402
 from PRESUBMIT_test_mocks import MockInputApi, MockOutputApi  # noqa: E402
 
-_DESKTOP_TAB_FEATURES = 'browser/ui/tabs/brave_tab_features.cc'
-_ANDROID_TAB_FEATURES = 'browser/android/brave_tab_features.cc'
-_TAB_HELPERS = 'browser/brave_tab_helpers.cc'
+_DESKTOP_TAB_FEATURES = 'browser/ui/tabs/crux_tab_features.cc'
+_ANDROID_TAB_FEATURES = 'browser/android/crux_tab_features.cc'
+_TAB_HELPERS = 'browser/crux_tab_helpers.cc'
 
 
-class CheckNoCreateForInBraveTabFeaturesTest(unittest.TestCase):
+class CheckNoCreateForInCruxTabFeaturesTest(unittest.TestCase):
     def _Check(self, files):
         input_api = MockInputApi()
         input_api.files = files
-        return PRESUBMIT.CheckNoCreateForInBraveTabFeatures(
+        return PRESUBMIT.CheckNoCreateForInCruxTabFeatures(
             input_api, MockOutputApi()
         )
 
@@ -101,9 +101,9 @@ class CheckNoCreateForInBraveTabFeaturesTest(unittest.TestCase):
         self.assertEqual(0, len(errors))
 
 
-class CheckNoNewTabHelpersInBraveTabHelpersTest(unittest.TestCase):
+class CheckNoNewTabHelpersInCruxTabHelpersTest(unittest.TestCase):
     _OLD_CONTENTS = [
-        '  brave_wallet::BraveWalletTabHelper::CreateForWebContents(',
+        '  crux_wallet::CruxWalletTabHelper::CreateForWebContents(',
         '      web_contents);',
     ]
 
@@ -117,7 +117,7 @@ class CheckNoNewTabHelpersInBraveTabHelpersTest(unittest.TestCase):
                 action='M',
             )
         ]
-        return PRESUBMIT.CheckNoNewTabHelpersInBraveTabHelpers(
+        return PRESUBMIT.CheckNoNewTabHelpersInCruxTabHelpers(
             input_api, MockOutputApi()
         )
 
@@ -141,7 +141,7 @@ class CheckNoNewTabHelpersInBraveTabHelpersTest(unittest.TestCase):
     def testAllowsExistingHelperMovedOrReformatted(self):
         errors = self._Check(
             [
-                '  brave_wallet::BraveWalletTabHelper::CreateForWebContents('
+                '  crux_wallet::CruxWalletTabHelper::CreateForWebContents('
                 'web_contents);',
             ]
         )

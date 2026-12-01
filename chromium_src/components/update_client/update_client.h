@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_UPDATE_CLIENT_UPDATE_CLIENT_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_UPDATE_CLIENT_UPDATE_CLIENT_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_UPDATE_CLIENT_UPDATE_CLIENT_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_UPDATE_CLIENT_UPDATE_CLIENT_H_
 
 #define Uninstall(...)      \
-  IsBraveComponent() const; \
+  IsCruxComponent() const; \
   virtual bool Uninstall(__VA_ARGS__)
 
 #include <components/update_client/update_client.h>  // IWYU pragma: export
@@ -22,4 +22,4 @@ scoped_refptr<UpdateClient> SequentialUpdateClientFactory(
 
 }  // namespace update_client
 
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_UPDATE_CLIENT_UPDATE_CLIENT_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_UPDATE_CLIENT_UPDATE_CLIENT_H_

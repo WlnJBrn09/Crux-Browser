@@ -5,8 +5,8 @@
 
 #include "chrome/browser/ui/views/tabs/tab_group_style_views.h"
 
-#include "brave/browser/ui/tabs/public/vertical_tab_controller.h"
-#include "brave/browser/ui/views/tabs/brave_tab_group_underline.h"
+#include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
+#include "crux/browser/ui/views/tabs/crux_tab_group_underline.h"
 #include "chrome/browser/ui/layout_constants.h"
 #include "chrome/browser/ui/tabs/features.h"
 #include "third_party/skia/include/core/SkPathBuilder.h"
@@ -26,7 +26,7 @@ bool TabGroupStyleViews::TabGroupUnderlineShouldBeHidden(
 }
 
 SkPath TabGroupStyleViews::GetUnderlinePath(gfx::Rect local_bounds) const {
-  if (!ShouldShowBraveVerticalTabs()) {
+  if (!ShouldShowCruxVerticalTabs()) {
     return TabGroupStyleViews_ChromiumImpl::GetUnderlinePath(local_bounds);
   }
 
@@ -57,9 +57,9 @@ SkPath TabGroupStyleViews::GetUnderlinePath(gfx::Rect local_bounds) const {
       .detach();
 }
 
-bool TabGroupStyleViews::ShouldShowBraveVerticalTabs() const {
+bool TabGroupStyleViews::ShouldShowCruxVerticalTabs() const {
   auto* vertical_tab_controller = VerticalTabController::From(
       tab_group_views_->GetBrowserWindowInterface());
   return vertical_tab_controller &&
-         vertical_tab_controller->ShouldShowBraveVerticalTabs();
+         vertical_tab_controller->ShouldShowCruxVerticalTabs();
 }

@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ai_chat/tools/history_search_tool.h"
+#include "crux/browser/ai_chat/tools/history_search_tool.h"
 
 #include <memory>
 #include <string>
@@ -16,11 +16,11 @@
 #include "base/test/test_future.h"
 #include "base/test/values_test_util.h"
 #include "base/time/time.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/history_embeddings/content/history_embeddings_service.h"
-#include "brave/components/history_embeddings/core/history_embeddings_features.h"
-#include "brave/components/history_embeddings/core/history_embeddings_search.h"
-#include "brave/components/history_embeddings/core/vector_database.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/history_embeddings/content/history_embeddings_service.h"
+#include "crux/components/history_embeddings/core/history_embeddings_features.h"
+#include "crux/components/history_embeddings/core/history_embeddings_search.h"
+#include "crux/components/history_embeddings/core/vector_database.h"
 #include "chrome/test/base/testing_profile.h"
 #include "components/history/core/browser/url_row.h"
 #include "components/passage_embeddings/core/passage_embeddings_types.h"
@@ -106,7 +106,7 @@ TEST_F(HistorySearchToolTest, RequiresUserInteractionBeforeHandling) {
   mojom::ToolUseEvent event(tool->Name().data(), "1", "{}", std::nullopt,
                             std::nullopt, nullptr, false);
   // Before permission is granted: returns a PermissionChallenge so the
-  // user can confirm that history results may be sent to Brave AI. The
+  // user can confirm that history results may be sent to Crux AI. The
   // user-facing wording lives in `get_tool_permission_implications.tsx`,
   // so the challenge itself just needs to be a non-null sentinel here.
   auto result = tool->RequiresUserInteractionBeforeHandling(event);

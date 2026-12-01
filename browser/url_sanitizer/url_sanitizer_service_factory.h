@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_URL_SANITIZER_URL_SANITIZER_SERVICE_FACTORY_H_
-#define BRAVE_BROWSER_URL_SANITIZER_URL_SANITIZER_SERVICE_FACTORY_H_
+#ifndef CRUX_BROWSER_URL_SANITIZER_URL_SANITIZER_SERVICE_FACTORY_H_
+#define CRUX_BROWSER_URL_SANITIZER_URL_SANITIZER_SERVICE_FACTORY_H_
 
 #include <memory>
 
 #include "components/keyed_service/content/browser_context_keyed_service_factory.h"
 
 #if BUILDFLAG(IS_ANDROID)
-#include "brave/components/url_sanitizer/core/common/mojom/url_sanitizer.mojom.h"
+#include "crux/components/url_sanitizer/core/common/mojom/url_sanitizer.mojom.h"
 #include "mojo/public/cpp/bindings/pending_remote.h"
 #endif  // # BUILDFLAG(IS_ANDROID)
 
@@ -21,7 +21,7 @@ class NoDestructor;
 }  // namespace base
 class Profile;
 
-namespace brave {
+namespace crux {
 
 class URLSanitizerService;
 
@@ -54,6 +54,6 @@ class URLSanitizerServiceFactory : public BrowserContextKeyedServiceFactory {
       delete;
 };
 
-}  // namespace brave
+}  // namespace crux
 
-#endif  // BRAVE_BROWSER_URL_SANITIZER_URL_SANITIZER_SERVICE_FACTORY_H_
+#endif  // CRUX_BROWSER_URL_SANITIZER_URL_SANITIZER_SERVICE_FACTORY_H_

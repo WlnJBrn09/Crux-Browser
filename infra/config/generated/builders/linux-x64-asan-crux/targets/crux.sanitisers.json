@@ -1,0 +1,60 @@
+{
+  "linux-x64-asan-crux": {
+    "additional_compile_targets": [
+      "crux"
+    ],
+    "gtest_tests": [
+      {
+        "args": [
+          "--asan-detect-odr-violation=0"
+        ],
+        "name": "crux_components_unittests",
+        "test": "crux_components_unittests"
+      },
+      {
+        "args": [
+          "--asan-detect-odr-violation=0"
+        ],
+        "name": "crux_unit_tests",
+        "test": "crux_unit_tests"
+      },
+      {
+        "args": [
+          "--asan-detect-odr-violation=0"
+        ],
+        "name": "crux_installer_unittests",
+        "test": "crux_installer_unittests"
+      },
+      {
+        "args": [
+          "--asan-detect-odr-violation=0"
+        ],
+        "name": "crux_updater_unittests",
+        "test": "crux_updater_unittests"
+      },
+      {
+        "args": [
+          "--asan-detect-odr-violation=0"
+        ],
+        "name": "crux_browser_tests",
+        "test": "crux_browser_tests"
+      },
+      {
+        "args": [
+          "--asan-detect-odr-violation=0"
+        ],
+        "name": "crux_interactive_ui_tests",
+        "test": "crux_interactive_ui_tests"
+      },
+      {
+        "args": [
+          "--ui-test-action-timeout=320000",
+          "--test-launcher-timeout=2200000",
+          "--asan-detect-odr-violation=0"
+        ],
+        "name": "crux_network_audit_tests",
+        "test": "crux_network_audit_tests"
+      }
+    ]
+  }
+}

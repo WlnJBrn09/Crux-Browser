@@ -5,11 +5,11 @@
 
 substitutions:
   - description: |
-      Override BraveShouldShowPermission on ChromePageInfoDelegate.
+      Override CruxShouldShowPermission on ChromePageInfoDelegate.
 
       This is the derived-class override of the base interface method added in
       the sibling rewrite/components/page_info/page_info_delegate.h.yaml.
     add_to_public:
       class_name: ChromePageInfoDelegate
       code: |
-        bool BraveShouldShowPermission(ContentSettingsType type) override;
+        bool CruxShouldShowPermission(ContentSettingsType type) override;

@@ -9,7 +9,7 @@ import re
 import override_utils
 
 
-# If source file has a brave/chromium_src patch we should add
+# If source file has a crux/chromium_src patch we should add
 # the result of tsc compilation in the grd file.
 @override_utils.override_function(globals())
 def parse_args(original_func, *args, **kwargs):

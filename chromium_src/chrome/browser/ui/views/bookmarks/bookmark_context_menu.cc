@@ -5,8 +5,8 @@
 
 #include "chrome/browser/ui/views/bookmarks/bookmark_context_menu.h"
 
-#include "brave/app/brave_command_ids.h"
-#include "brave/browser/ui/toolbar/brave_bookmark_context_menu_controller.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/browser/ui/toolbar/crux_bookmark_context_menu_controller.h"
 #include "ui/base/models/menu_model.h"
 #include "ui/views/controls/menu/menu_item_view.h"
 #include "ui/views/controls/menu/menu_model_adapter.h"

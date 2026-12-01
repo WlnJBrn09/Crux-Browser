@@ -16,31 +16,31 @@ import {microtasksFinished} from 'chrome://webui-test/test_util.js'
 
 import {TestPrefsBrowserProxy} from './test_prefs_browser_proxy.js'
 
-// Upstream removed the top-level `prefs` object, so Brave pages bind their
+// Upstream removed the top-level `prefs` object, so Crux pages bind their
 // toggles by `pref-key`. Check that clicking one writes through to the
 // backend.
-suite('BraveSettingsToggleButtonPrefKey', () => {
+suite('CruxSettingsToggleButtonPrefKey', () => {
   let prefsBrowserProxy: TestPrefsBrowserProxy
   let page: HTMLElement
 
   const initialPrefs = [
     {
-      key: 'brave.google_login_default',
+      key: 'crux.google_login_default',
       type: chrome.settingsPrivate.PrefType.BOOLEAN,
       value: true,
     },
     {
-      key: 'brave.shields.fb_embed_default',
+      key: 'crux.shields.fb_embed_default',
       type: chrome.settingsPrivate.PrefType.BOOLEAN,
       value: true,
     },
     {
-      key: 'brave.shields.twitter_embed_default',
+      key: 'crux.shields.twitter_embed_default',
       type: chrome.settingsPrivate.PrefType.BOOLEAN,
       value: true,
     },
     {
-      key: 'brave.shields.linkedin_embed_default',
+      key: 'crux.shields.linkedin_embed_default',
       type: chrome.settingsPrivate.PrefType.BOOLEAN,
       value: false,
     },
@@ -80,9 +80,9 @@ suite('BraveSettingsToggleButtonPrefKey', () => {
     toggle.click()
     assertFalse(toggle.checked)
     assertFalse(PrefService.getInstance()
-                    .getPref<boolean>('brave.shields.fb_embed_default').value)
+                    .getPref<boolean>('crux.shields.fb_embed_default').value)
     const pref =
-        await prefsBrowserProxy.getPref('brave.shields.fb_embed_default')
+        await prefsBrowserProxy.getPref('crux.shields.fb_embed_default')
     assertEquals(false, pref.value)
   })
 
@@ -91,65 +91,65 @@ suite('BraveSettingsToggleButtonPrefKey', () => {
     assertFalse(toggle.checked)
 
     PrefService.getInstance().setPrefValue(
-        'brave.shields.linkedin_embed_default', true)
+        'crux.shields.linkedin_embed_default', true)
     await microtasksFinished()
     assertTrue(toggle.checked)
   })
 })
 
-// Prefs that Brave's settings pages read when they render.
+// Prefs that Crux's settings pages read when they render.
 const B = chrome.settingsPrivate.PrefType.BOOLEAN
 const N = chrome.settingsPrivate.PrefType.NUMBER
 const S = chrome.settingsPrivate.PrefType.STRING
 
 const pageInitialPrefs: Array<[string, chrome.settingsPrivate.PrefType,
                            boolean|number|string]> = [
-  ['brave.ad_block.developer_mode', B, false],
-  ['brave.ai_chat.context_menu_enabled', B, true],
-  ['brave.ai_chat.tab_organization_enabled', B, true],
-  ['brave.ai_chat.tab_organization_send_page_content', B, false],
-  ['brave.brave_ads.sponsored.enabled', B, true],
-  ['brave.brave_vpn.wireguard_enabled', B, false],
-  ['brave.de_amp.enabled', B, true],
-  ['brave.debounce.enabled', B, true],
-  ['brave.enable_media_router_on_restart', B, false],
-  ['brave.gcm.channel_status', B, false],
-  ['brave.history_embeddings_enabled', B, false],
-  ['brave.history.retention_days', N, 0],
-  ['brave.psst.settings.enable_psst', B, true],
-  ['brave.reduce_language', B, true],
-  ['brave.request_otr.request_otr_action_option', N, 0],
-  ['brave.shields.stats_badge_visible', B, true],
-  ['brave.wallet.default_base_cryptocurrency', S, 'BTC'],
-  ['brave.wallet.default_base_currency', S, 'USD'],
-  ['brave.wallet.default_cardano_wallet', N, 0],
-  ['brave.wallet.default_solana_wallet', N, 0],
-  ['brave.wallet.default_wallet2', N, 0],
-  ['brave.wallet.nft_discovery_enabled', B, false],
-  ['brave.wallet.transaction_simulation_opt_in_status', N, 0],
+  ['crux.ad_block.developer_mode', B, false],
+  ['crux.ai_chat.context_menu_enabled', B, true],
+  ['crux.ai_chat.tab_organization_enabled', B, true],
+  ['crux.ai_chat.tab_organization_send_page_content', B, false],
+  ['crux.crux_ads.sponsored.enabled', B, true],
+  ['crux.crux_vpn.wireguard_enabled', B, false],
+  ['crux.de_amp.enabled', B, true],
+  ['crux.debounce.enabled', B, true],
+  ['crux.enable_media_router_on_restart', B, false],
+  ['crux.gcm.channel_status', B, false],
+  ['crux.history_embeddings_enabled', B, false],
+  ['crux.history.retention_days', N, 0],
+  ['crux.psst.settings.enable_psst', B, true],
+  ['crux.reduce_language', B, true],
+  ['crux.request_otr.request_otr_action_option', N, 0],
+  ['crux.shields.stats_badge_visible', B, true],
+  ['crux.wallet.default_base_cryptocurrency', S, 'BTC'],
+  ['crux.wallet.default_base_currency', S, 'USD'],
+  ['crux.wallet.default_cardano_wallet', N, 0],
+  ['crux.wallet.default_solana_wallet', N, 0],
+  ['crux.wallet.default_wallet2', N, 0],
+  ['crux.wallet.nft_discovery_enabled', B, false],
+  ['crux.wallet.transaction_simulation_opt_in_status', N, 0],
   ['signin.allowed_on_next_startup', B, true],
   ['tor.onion_only_in_tor_windows', B, true],
   ['webrtc.ip_handling_policy', S, 'default'],
-  ['brave.local_ai.on_device_speech_model_enabled', B, false],
-  ['brave.shields.fb_embed_default', B, true],
+  ['crux.local_ai.on_device_speech_model_enabled', B, false],
+  ['crux.shields.fb_embed_default', B, true],
 ]
 const pagePrefObjects =
     pageInitialPrefs.map(([key, type, value]) => ({key, type, value}))
 
-// Brave pages used to bind a computed `pref` object, which `settings-toggle-
+// Crux pages used to bind a computed `pref` object, which `settings-toggle-
 // button` asserts against once it became Lit. Rendering each page surfaces
 // those errors.
-suite('BraveSettingsToggleButtonPagesRender', () => {
+suite('CruxSettingsToggleButtonPagesRender', () => {
   const pages = [
-    'settings-brave-data-collection-subpage',
-    'settings-brave-default-extensions-page',
-    'brave-extensions-v2-subpage',
-    'settings-brave-leo-assistant-page',
-    'settings-brave-personalization-options',
-    'settings-brave-vpn-page',
-    'settings-brave-tor-subpage',
-    'settings-brave-wallet-page',
-    'settings-default-brave-shields-page',
+    'settings-crux-data-collection-subpage',
+    'settings-crux-default-extensions-page',
+    'crux-extensions-v2-subpage',
+    'settings-crux-leo-assistant-page',
+    'settings-crux-personalization-options',
+    'settings-crux-vpn-page',
+    'settings-crux-tor-subpage',
+    'settings-crux-wallet-page',
+    'settings-default-crux-shields-page',
   ]
 
   setup(async () => {
@@ -177,9 +177,9 @@ suite('BraveSettingsToggleButtonPagesRender', () => {
   }
 })
 
-// Brave's Polymer pages `include="md-select"`, whose rules Brave overrides in
+// Crux's Polymer pages `include="md-select"`, whose rules Crux overrides in
 // chromium_src/chrome/browser/resources/settings_shared/md_select.css.
-suite('BraveMdSelectStyle', () => {
+suite('CruxMdSelectStyle', () => {
   setup(async () => {
     PrefsBrowserProxy.setInstance(new TestPrefsBrowserProxy(pagePrefObjects))
     PrefService.resetInstanceForTesting()
@@ -187,8 +187,8 @@ suite('BraveMdSelectStyle', () => {
     document.body.replaceChildren()
   })
 
-  test('Polymer page selects use Brave\'s md-select style', async () => {
-    const page = document.createElement('settings-default-brave-shields-page')
+  test('Polymer page selects use Crux\'s md-select style', async () => {
+    const page = document.createElement('settings-default-crux-shields-page')
     document.body.appendChild(page)
     await microtasksFinished()
 
@@ -196,7 +196,7 @@ suite('BraveMdSelectStyle', () => {
         page.shadowRoot!.querySelector<HTMLSelectElement>('#adControlType')
     assertTrue(!!select)
     const style = getComputedStyle(select)
-    // Brave's rules.
+    // Crux's rules.
     assertEquals('base-select', style.appearance)
     assertEquals('none', style.backgroundImage)
     // Upstream's rules still apply underneath.

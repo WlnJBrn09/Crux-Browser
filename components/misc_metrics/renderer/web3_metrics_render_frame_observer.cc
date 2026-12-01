@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/misc_metrics/renderer/web3_metrics_render_frame_observer.h"
+#include "crux/components/misc_metrics/renderer/web3_metrics_render_frame_observer.h"
 
 #include <utility>
 
 #include "base/check.h"
 #include "base/functional/bind.h"
 #include "base/strings/strcat.h"
-#include "brave/components/safe_builtins/renderer/safe_builtins_helpers.h"
-#include "components/grit/brave_components_resources.h"
+#include "crux/components/safe_builtins/renderer/safe_builtins_helpers.h"
+#include "components/grit/crux_components_resources.h"
 #include "content/public/renderer/render_frame.h"
 #include "gin/function_template.h"
 #include "third_party/blink/public/platform/browser_interface_broker_proxy.h"
@@ -95,7 +95,7 @@ void Web3MetricsRenderFrameObserver::DidClearWindowObject() {
 
   // Load the installer function in a safe-builtins closure.
   v8::Local<v8::Value> installer_value;
-  if (!brave::LoadScriptWithSafeBuiltins(web_frame, install_proxy_script_)
+  if (!crux::LoadScriptWithSafeBuiltins(web_frame, install_proxy_script_)
            .ToLocal(&installer_value) ||
       !installer_value->IsFunction()) {
     return;

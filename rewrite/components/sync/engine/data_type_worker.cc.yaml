@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Drop any entity about to be committed with unencrypted specifics.
 
-      Brave's sync chain is always in encrypt-everything mode, so an upstream
+      Crux's sync chain is always in encrypt-everything mode, so an upstream
       type whose EncryptionPolicy is kNeverEncrypted commits plain text
       silently. This is the last point where the list is still mutable: the
       worker has just encrypted it, and CommitContributionImpl maps its entries
@@ -36,4 +36,4 @@ substitutions:
       Include what the substitutions above use
     add_include:
       header:
-        - brave/components/sync/engine/brave_commit_encryption_check.h
+        - crux/components/sync/engine/crux_commit_encryption_check.h

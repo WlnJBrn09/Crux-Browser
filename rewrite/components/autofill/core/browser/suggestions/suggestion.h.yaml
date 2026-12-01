@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Add a flag identifying a new-email-alias suggestion.
 
-      Set and read in brave/chromium_src/chrome/browser/ui/autofill/
+      Set and read in crux/chromium_src/chrome/browser/ui/autofill/
       chrome_autofill_client.cc and .../views/autofill/popup/
       popup_row_factory_utils.cc. Suggestion is a plain struct with no
       explicit `public:` label for add_to_public to anchor on, so this
@@ -16,6 +16,6 @@ substitutions:
       re_pattern: '(struct Suggestion \{.+?\n)\};'
       re_flags: [DOTALL]
       replace: |-
-        \1  bool brave_new_email_alias_suggestion = false;
-          bool brave_email_alias_suggestion = false;
+        \1  bool crux_new_email_alias_suggestion = false;
+          bool crux_email_alias_suggestion = false;
         };

@@ -6,32 +6,32 @@
 blank_metadata_header_macros: true
 
 substitutions:
-  - description: Add BraveTabCardView as a friend class to TabCardView
+  - description: Add CruxTabCardView as a friend class to TabCardView
     add_friend:
       class_name: TabHoverCardBubbleView::TabCardView
-      friend_type: class BraveTabCardView
+      friend_type: class CruxTabCardView
 
   - description: |-
       Replace std::make_unique<TabCardView> with a factory method.
 
       The factory method will be overriden in chromium_src to create
-      BraveTabCardView instead of TabCardView.
+      CruxTabCardView instead of TabCardView.
 
     regex:
       pattern: 'std::make_unique<TabCardView>(this)'
       replace: 'CreateTabCardView()'
 
   - description: |
-      Make TabCardView::UpdateContent virtual for BraveTabCardView.
+      Make TabCardView::UpdateContent virtual for CruxTabCardView.
 
     make_virtual:
       class_name: TabHoverCardBubbleView::TabCardView
       method_name: UpdateContent
 
   - description: |
-      Rename the class so the Brave subclass can reuse the name.
+      Rename the class so the Crux subclass can reuse the name.
 
-      The Brave TabHoverCardBubbleView subclass is defined in the
+      The Crux TabHoverCardBubbleView subclass is defined in the
       chromium_src override of this file.
     rename_class:
       class_name: TabHoverCardBubbleView

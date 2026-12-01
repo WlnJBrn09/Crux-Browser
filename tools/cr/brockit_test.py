@@ -34,20 +34,20 @@ class BrockitTest(unittest.TestCase):
         self.fake_chromium_src.add_dep('v8')
         self.fake_chromium_src.add_dep('third_party/test1')
 
-        # Patch VERSION_UPGRADE_FILE to be under self.fake_chromium_src.brave
+        # Patch VERSION_UPGRADE_FILE to be under self.fake_chromium_src.crux
         brockit.VERSION_UPGRADE_FILE = (
-            self.fake_chromium_src.brave / '.version_upgrade'
+            self.fake_chromium_src.crux / '.version_upgrade'
         )
 
         self.addCleanup(self.fake_chromium_src.cleanup)
 
     def test_get_current_branch_upstream_name(self):
         """Test that the upstream branch name is correctly retrieved."""
-        # Create a remote for the Brave repository
-        self.fake_chromium_src.create_brave_remote()
+        # Create a remote for the Crux repository
+        self.fake_chromium_src.create_crux_remote()
 
         # Set the upstream branch for the current branch
-        repo_path = self.fake_chromium_src.brave
+        repo_path = self.fake_chromium_src.crux
         self.fake_chromium_src._run_git_command(
             ['checkout', '-b', 'test-branch'], repo_path
         )
@@ -62,7 +62,7 @@ class BrockitTest(unittest.TestCase):
     def test_get_current_branch_upstream_name_no_upstream(self):
         """Test when there's no upstream branch."""
         # Create a branch without setting an upstream
-        repo_path = self.fake_chromium_src.brave
+        repo_path = self.fake_chromium_src.crux
         self.fake_chromium_src._run_git_command(
             ['checkout', '-b', 'no-upstream-branch'], repo_path
         )
@@ -80,7 +80,7 @@ class BrockitTest(unittest.TestCase):
             'input_file_parsers.cc'
         ).resolve()
         test_pinslist_path = (
-            self.fake_chromium_src.brave
+            self.fake_chromium_src.crux
             / 'chromium_src/net/tools/transport_security_state_generator/'
             'input_file_parsers.cc'
         )
@@ -88,13 +88,13 @@ class BrockitTest(unittest.TestCase):
         test_pinslist_path.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy(original_pinslist_path, test_pinslist_path)
 
-        # Stage and commit the file to the Brave fake repository
+        # Stage and commit the file to the Crux fake repository
         self.fake_chromium_src._run_git_command(
-            ['add', str(test_pinslist_path)], self.fake_chromium_src.brave
+            ['add', str(test_pinslist_path)], self.fake_chromium_src.crux
         )
         self.fake_chromium_src._run_git_command(
             ['commit', '-m', 'Add pinslist file for testing'],
-            self.fake_chromium_src.brave,
+            self.fake_chromium_src.crux,
         )
 
         # Ensure there is an empty line at the end of the file before the update
@@ -255,7 +255,7 @@ class BrockitTest(unittest.TestCase):
 
         # Verify that the listed patches are staged
         staged_files = self.fake_chromium_src._run_git_command(
-            ['diff', '--cached', '--name-only'], self.fake_chromium_src.brave
+            ['diff', '--cached', '--name-only'], self.fake_chromium_src.crux
         )
         self.assertIn(
             Path(
@@ -460,7 +460,7 @@ class BrockitTest(unittest.TestCase):
         """Test Versioned without target_version (defaults to HEAD)."""
         # Set up a specific version in the test repository
         test_version = "135.0.7037.1"
-        self.fake_chromium_src.update_brave_version(test_version)
+        self.fake_chromium_src.update_crux_version(test_version)
 
         base_version = brockit.Version('134.0.7035.0')
 
@@ -510,7 +510,7 @@ class BrockitTest(unittest.TestCase):
         # Set up a version in HEAD that's lower than base - should raise
         # exception
         head_version = "133.0.7000.0"
-        self.fake_chromium_src.update_brave_version(head_version)
+        self.fake_chromium_src.update_crux_version(head_version)
 
         base_version = brockit.Version('134.0.7035.0')  # Higher than HEAD
 
@@ -537,10 +537,10 @@ class BrockitTest(unittest.TestCase):
         )
 
         # Create some patch files in the patches directory
-        patch1_path = self.fake_chromium_src.brave_patches / 'test1.patch'
-        patch2_path = self.fake_chromium_src.brave_patches / 'test2.patch'
+        patch1_path = self.fake_chromium_src.crux_patches / 'test1.patch'
+        patch2_path = self.fake_chromium_src.crux_patches / 'test2.patch'
         patch3_path = (
-            self.fake_chromium_src.brave_patches / 'v8' / 'test3.patch'
+            self.fake_chromium_src.crux_patches / 'v8' / 'test3.patch'
         )
 
         # Create patch files with content
@@ -551,16 +551,16 @@ class BrockitTest(unittest.TestCase):
 
         # Stage and commit the initial patches
         self.fake_chromium_src._run_git_command(
-            ['add', str(patch1_path)], self.fake_chromium_src.brave
+            ['add', str(patch1_path)], self.fake_chromium_src.crux
         )
         self.fake_chromium_src._run_git_command(
-            ['add', str(patch2_path)], self.fake_chromium_src.brave
+            ['add', str(patch2_path)], self.fake_chromium_src.crux
         )
         self.fake_chromium_src._run_git_command(
-            ['add', str(patch3_path)], self.fake_chromium_src.brave
+            ['add', str(patch3_path)], self.fake_chromium_src.crux
         )
         self.fake_chromium_src.commit(
-            'Add initial patches', self.fake_chromium_src.brave
+            'Add initial patches', self.fake_chromium_src.crux
         )
 
         # Modify the patch files (this simulates updated patches)
@@ -570,7 +570,7 @@ class BrockitTest(unittest.TestCase):
 
         # Add a non-patch file to ensure it's not included
         non_patch_path = (
-            self.fake_chromium_src.brave_patches / 'not_a_patch.txt'
+            self.fake_chromium_src.crux_patches / 'not_a_patch.txt'
         )
         non_patch_path.write_text('not a patch file')
 
@@ -579,7 +579,7 @@ class BrockitTest(unittest.TestCase):
 
         # Verify the commit was created with the correct message
         log_output = self.fake_chromium_src._run_git_command(
-            ['log', '-1', '--pretty=format:%s'], self.fake_chromium_src.brave
+            ['log', '-1', '--pretty=format:%s'], self.fake_chromium_src.crux
         )
         expected_message = (
             f'Update patches from Chromium {base_version} to '
@@ -590,13 +590,13 @@ class BrockitTest(unittest.TestCase):
         # Verify that the patch files were staged and committed
         # Check that there are no unstaged changes for patch files
         diff_output = self.fake_chromium_src._run_git_command(
-            ['diff', '--name-only', '*.patch'], self.fake_chromium_src.brave
+            ['diff', '--name-only', '*.patch'], self.fake_chromium_src.crux
         )
         self.assertEqual(diff_output, '')
 
         # Verify that the non-patch file was not staged
         status_output = self.fake_chromium_src._run_git_command(
-            ['status', '--porcelain'], self.fake_chromium_src.brave
+            ['status', '--porcelain'], self.fake_chromium_src.crux
         )
         self.assertIn('?? patches/not_a_patch.txt', status_output)
 
@@ -614,17 +614,17 @@ class BrockitTest(unittest.TestCase):
         # Adding a single patch because otherwise the command to add *.patch
         # files errors out as git doesn't see a single patch file in the repo.
         # This should have no effect overall.
-        patchfile = self.fake_chromium_src.brave_patches / 'test1.patch'
+        patchfile = self.fake_chromium_src.crux_patches / 'test1.patch'
         patchfile.write_text('test patch content')
         self.fake_chromium_src._run_git_command(
-            ['add', str(patchfile)], self.fake_chromium_src.brave
+            ['add', str(patchfile)], self.fake_chromium_src.crux
         )
         self.fake_chromium_src.commit(
-            'Add initial patches', self.fake_chromium_src.brave
+            'Add initial patches', self.fake_chromium_src.crux
         )
 
         last_commit_log = self.fake_chromium_src._run_git_command(
-            ['log', '-1', '--pretty=format:%s'], self.fake_chromium_src.brave
+            ['log', '-1', '--pretty=format:%s'], self.fake_chromium_src.crux
         )
 
         # Call _save_updated_patches with nothing should have no effect to the
@@ -634,15 +634,15 @@ class BrockitTest(unittest.TestCase):
             last_commit_log,
             self.fake_chromium_src._run_git_command(
                 ['log', '-1', '--pretty=format:%s'],
-                self.fake_chromium_src.brave,
+                self.fake_chromium_src.crux,
             ),
         )
 
         untracked_patch1 = (
-            self.fake_chromium_src.brave_patches / 'untracked1.patch'
+            self.fake_chromium_src.crux_patches / 'untracked1.patch'
         )
         untracked_patch2 = (
-            self.fake_chromium_src.brave_patches / 'v8' / 'untracked2.patch'
+            self.fake_chromium_src.crux_patches / 'v8' / 'untracked2.patch'
         )
 
         untracked_patch1.write_text('untracked patch content 1')
@@ -656,11 +656,11 @@ class BrockitTest(unittest.TestCase):
             last_commit_log,
             self.fake_chromium_src._run_git_command(
                 ['log', '-1', '--pretty=format:%s'],
-                self.fake_chromium_src.brave,
+                self.fake_chromium_src.crux,
             ),
         )
 
-        non_patch_file = self.fake_chromium_src.brave / 'foo.txt'
+        non_patch_file = self.fake_chromium_src.crux / 'foo.txt'
         non_patch_file.write_text('not a patch file')
 
         # Untracked non-patch file should have no effect when calling
@@ -670,7 +670,7 @@ class BrockitTest(unittest.TestCase):
             last_commit_log,
             self.fake_chromium_src._run_git_command(
                 ['log', '-1', '--pretty=format:%s'],
-                self.fake_chromium_src.brave,
+                self.fake_chromium_src.crux,
             ),
         )
 
@@ -688,9 +688,9 @@ class BrockitTest(unittest.TestCase):
         # Adding l10n files because otherwise the command to add *.grd, *.grdp,
         #  *.xtb files errors out as git doesn't see any l10n files in the repo.
         # This should have no effect overall.
-        grd_file = self.fake_chromium_src.brave / 'test_strings.grd'
-        grdp_file = self.fake_chromium_src.brave / 'test_strings.grdp'
-        xtb_file = self.fake_chromium_src.brave / 'test_strings.xtb'
+        grd_file = self.fake_chromium_src.crux / 'test_strings.grd'
+        grdp_file = self.fake_chromium_src.crux / 'test_strings.grdp'
+        xtb_file = self.fake_chromium_src.crux / 'test_strings.xtb'
 
         grd_file.write_text('<grd>test l10n content</grd>')
         grdp_file.write_text('<grdp>test l10n content</grdp>')
@@ -699,20 +699,20 @@ class BrockitTest(unittest.TestCase):
         )
 
         self.fake_chromium_src._run_git_command(
-            ['add', str(grd_file)], self.fake_chromium_src.brave
+            ['add', str(grd_file)], self.fake_chromium_src.crux
         )
         self.fake_chromium_src._run_git_command(
-            ['add', str(grdp_file)], self.fake_chromium_src.brave
+            ['add', str(grdp_file)], self.fake_chromium_src.crux
         )
         self.fake_chromium_src._run_git_command(
-            ['add', str(xtb_file)], self.fake_chromium_src.brave
+            ['add', str(xtb_file)], self.fake_chromium_src.crux
         )
         self.fake_chromium_src.commit(
-            'Add initial l10n files', self.fake_chromium_src.brave
+            'Add initial l10n files', self.fake_chromium_src.crux
         )
 
         last_commit_log = self.fake_chromium_src._run_git_command(
-            ['log', '-1', '--pretty=format:%s'], self.fake_chromium_src.brave
+            ['log', '-1', '--pretty=format:%s'], self.fake_chromium_src.crux
         )
 
         # Call _save_rebased_l10n with nothing should have no effect to the
@@ -722,12 +722,12 @@ class BrockitTest(unittest.TestCase):
             last_commit_log,
             self.fake_chromium_src._run_git_command(
                 ['log', '-1', '--pretty=format:%s'],
-                self.fake_chromium_src.brave,
+                self.fake_chromium_src.crux,
             ),
         )
 
         # Create untracked non-l10n files
-        non_l10n_file = self.fake_chromium_src.brave / 'foo.txt'
+        non_l10n_file = self.fake_chromium_src.crux / 'foo.txt'
         non_l10n_file.write_text('not an l10n file')
 
         # Untracked non-l10n file should have no effect when calling
@@ -737,7 +737,7 @@ class BrockitTest(unittest.TestCase):
             last_commit_log,
             self.fake_chromium_src._run_git_command(
                 ['log', '-1', '--pretty=format:%s'],
-                self.fake_chromium_src.brave,
+                self.fake_chromium_src.crux,
             ),
         )
 
@@ -753,9 +753,9 @@ class BrockitTest(unittest.TestCase):
         )
 
         # Create some tracked l10n files and commit them
-        grd_file = self.fake_chromium_src.brave / 'test_strings.grd'
-        grdp_file = self.fake_chromium_src.brave / 'test_strings.grdp'
-        xtb_file = self.fake_chromium_src.brave / 'test_strings.xtb'
+        grd_file = self.fake_chromium_src.crux / 'test_strings.grd'
+        grdp_file = self.fake_chromium_src.crux / 'test_strings.grdp'
+        xtb_file = self.fake_chromium_src.crux / 'test_strings.xtb'
 
         grd_file.write_text('<grd>initial grd content</grd>')
         grdp_file.write_text('<grdp>initial grdp content</grdp>')
@@ -764,16 +764,16 @@ class BrockitTest(unittest.TestCase):
         )
 
         self.fake_chromium_src._run_git_command(
-            ['add', str(grd_file)], self.fake_chromium_src.brave
+            ['add', str(grd_file)], self.fake_chromium_src.crux
         )
         self.fake_chromium_src._run_git_command(
-            ['add', str(grdp_file)], self.fake_chromium_src.brave
+            ['add', str(grdp_file)], self.fake_chromium_src.crux
         )
         self.fake_chromium_src._run_git_command(
-            ['add', str(xtb_file)], self.fake_chromium_src.brave
+            ['add', str(xtb_file)], self.fake_chromium_src.crux
         )
         self.fake_chromium_src.commit(
-            'Add initial l10n files', self.fake_chromium_src.brave
+            'Add initial l10n files', self.fake_chromium_src.crux
         )
 
         # Modify the tracked l10n files
@@ -786,9 +786,9 @@ class BrockitTest(unittest.TestCase):
 
         # Create untracked l10n files (these should also be staged since git
         #  add uses patterns, not -u)
-        untracked_grd = self.fake_chromium_src.brave / 'untracked.grd'
-        untracked_grdp = self.fake_chromium_src.brave / 'untracked.grdp'
-        untracked_xtb = self.fake_chromium_src.brave / 'untracked.xtb'
+        untracked_grd = self.fake_chromium_src.crux / 'untracked.grd'
+        untracked_grdp = self.fake_chromium_src.crux / 'untracked.grdp'
+        untracked_xtb = self.fake_chromium_src.crux / 'untracked.xtb'
 
         untracked_grd.write_text('<grd>untracked grd content</grd>')
         untracked_grdp.write_text('<grdp>untracked grdp content</grdp>')
@@ -798,7 +798,7 @@ class BrockitTest(unittest.TestCase):
         )
 
         # Add a non-l10n file to ensure it's not included
-        non_l10n_file = self.fake_chromium_src.brave / 'not_l10n.txt'
+        non_l10n_file = self.fake_chromium_src.crux / 'not_l10n.txt'
         non_l10n_file.write_text('not an l10n file')
 
         # Call _save_rebased_l10n
@@ -806,7 +806,7 @@ class BrockitTest(unittest.TestCase):
 
         # Verify the commit was created with the correct message
         log_output = self.fake_chromium_src._run_git_command(
-            ['log', '-1', '--pretty=format:%s'], self.fake_chromium_src.brave
+            ['log', '-1', '--pretty=format:%s'], self.fake_chromium_src.crux
         )
         expected_message = f'Updated strings for Chromium {target_version}.'
         self.assertEqual(log_output, expected_message)
@@ -814,7 +814,7 @@ class BrockitTest(unittest.TestCase):
         # Verify that both tracked and untracked l10n files were staged and
         # committed. Check that there are no unstaged changes for l10n files.
         status_output = self.fake_chromium_src._run_git_command(
-            ['status', '--porcelain'], self.fake_chromium_src.brave
+            ['status', '--porcelain'], self.fake_chromium_src.crux
         )
 
         # All l10n files should be committed, so no changes should show for them
@@ -832,7 +832,7 @@ class BrockitTest(unittest.TestCase):
         committed_files = (
             self.fake_chromium_src._run_git_command(
                 ['show', '--name-only', '--pretty=format:'],
-                self.fake_chromium_src.brave,
+                self.fake_chromium_src.crux,
             )
             .strip()
             .split('\n')
@@ -861,17 +861,17 @@ class MarkChangeTaskTest(unittest.TestCase):
         self.fake_chromium_src = FakeChromiumRepo()
         self.fake_chromium_src.setup()
         self.addCleanup(self.fake_chromium_src.cleanup)
-        self.brave = self.fake_chromium_src.brave
+        self.crux = self.fake_chromium_src.crux
 
     def _git(self, *args: str) -> str:
-        return self.fake_chromium_src._run_git_command(list(args), self.brave)
+        return self.fake_chromium_src._run_git_command(list(args), self.crux)
 
     def _make_target(self, subject: str) -> str:
         """Commits a change with `subject` and returns its `%h` short hash."""
         self.fake_chromium_src.write_and_stage_file(
-            'foo.txt', 'content', self.brave
+            'foo.txt', 'content', self.crux
         )
-        self.fake_chromium_src.commit(subject, self.brave)
+        self.fake_chromium_src.commit(subject, self.crux)
         return self._git('log', '-1', '--format=%h')
 
     def _assert_marks_change(self, task, prefix: str) -> None:
@@ -898,7 +898,7 @@ class MarkChangeTaskTest(unittest.TestCase):
         """Marking refuses to run while there are staged changes."""
         self._make_target('A change to mark')
         self.fake_chromium_src.write_and_stage_file(
-            'staged.txt', 'wip', self.brave
+            'staged.txt', 'wip', self.crux
         )
         with self.assertRaises(brockit.InvalidInputException):
             brockit.Drop().execute(change='HEAD')
@@ -909,9 +909,9 @@ class MarkChangeTaskTest(unittest.TestCase):
         short_hash = self._make_target('A change to drop')
         full_hash = self._git('rev-parse', 'HEAD')
         self.fake_chromium_src.write_and_stage_file(
-            'later.txt', 'later', self.brave
+            'later.txt', 'later', self.crux
         )
-        self.fake_chromium_src.commit('A later change', self.brave)
+        self.fake_chromium_src.commit('A later change', self.crux)
 
         brockit.Drop(revert=True).execute(change=short_hash)
 
@@ -932,9 +932,9 @@ class MarkChangeTaskTest(unittest.TestCase):
         short_hash = self._make_target('A change to drop')
         full_hash = self._git('rev-parse', 'HEAD')
         self.fake_chromium_src.write_and_stage_file(
-            'foo.txt', 'fixed', self.brave
+            'foo.txt', 'fixed', self.crux
         )
-        self.fake_chromium_src.commit('fixup! A change to drop', self.brave)
+        self.fake_chromium_src.commit('fixup! A change to drop', self.crux)
         fixup = self._git('rev-parse', 'HEAD')
         self._git(
             'commit',
@@ -944,9 +944,9 @@ class MarkChangeTaskTest(unittest.TestCase):
             'amend! A change to drop\n\nA better message',
         )
         self.fake_chromium_src.write_and_stage_file(
-            'later.txt', 'later', self.brave
+            'later.txt', 'later', self.crux
         )
-        self.fake_chromium_src.commit('A later change', self.brave)
+        self.fake_chromium_src.commit('A later change', self.crux)
 
         brockit.Drop(revert=True).execute(change=short_hash)
 
@@ -968,9 +968,9 @@ class MarkChangeTaskTest(unittest.TestCase):
         branch is left as it was."""
         short_hash = self._make_target('A change to drop')
         self.fake_chromium_src.write_and_stage_file(
-            'foo.txt', 'changed again', self.brave
+            'foo.txt', 'changed again', self.crux
         )
-        self.fake_chromium_src.commit('A later change', self.brave)
+        self.fake_chromium_src.commit('A later change', self.crux)
         head = self._git('rev-parse', 'HEAD')
 
         with self.assertRaises(brockit.InvalidInputException):
@@ -1002,7 +1002,7 @@ class GitHubIssueTest(unittest.TestCase):
         self.fake_chromium_src = FakeChromiumRepo()
         self.fake_chromium_src.setup()
         brockit.VERSION_UPGRADE_FILE = (
-            self.fake_chromium_src.brave / '.version_upgrade'
+            self.fake_chromium_src.crux / '.version_upgrade'
         )
         self.addCleanup(self.fake_chromium_src.cleanup)
 
@@ -1127,7 +1127,7 @@ class GitHubIssueTest(unittest.TestCase):
 
     def test_create_push_request_raises_on_detached_head(self):
         """A detached HEAD has no branch to open a PR from."""
-        repo = self.fake_chromium_src.brave
+        repo = self.fake_chromium_src.crux
         head = self.fake_chromium_src._run_git_command(
             ['rev-parse', 'HEAD'], repo
         )
@@ -1138,7 +1138,7 @@ class GitHubIssueTest(unittest.TestCase):
 
     def test_create_push_request_raises_without_upstream(self):
         """A branch without an upstream cannot resolve a PR base."""
-        repo = self.fake_chromium_src.brave
+        repo = self.fake_chromium_src.crux
         self.fake_chromium_src._run_git_command(
             ['checkout', '-b', 'no-upstream'], repo
         )
@@ -1403,30 +1403,30 @@ class MergeTest(unittest.TestCase):
         self.fake_chromium_src = FakeChromiumRepo()
         self.fake_chromium_src.setup()
         self.addCleanup(self.fake_chromium_src.cleanup)
-        self.brave = self.fake_chromium_src.brave
-        self.remote = self.fake_chromium_src.remote / 'brave'
+        self.crux = self.fake_chromium_src.crux
+        self.remote = self.fake_chromium_src.remote / 'crux'
 
     def _git(self, *args: str, repo: Path | None = None) -> str:
         return self.fake_chromium_src._run_git_command(
-            list(args), repo or self.brave
+            list(args), repo or self.crux
         )
 
     def _setup_upstream(self) -> None:
         """Wires up an `origin/master` upstream for a fresh `cr149` branch,
         already bumped from `_BASE_VERSION` to `_TARGET_VERSION`.
         """
-        self.fake_chromium_src.create_brave_remote()
+        self.fake_chromium_src.create_crux_remote()
         self._git(
             'config', 'receive.denyCurrentBranch', 'ignore', repo=self.remote
         )
-        self.fake_chromium_src.update_brave_version(self._BASE_VERSION)
+        self.fake_chromium_src.update_crux_version(self._BASE_VERSION)
         # The freshly-initialised remote carries its own unrelated "Initial
         # commit" on `master`; force-push so `origin/master` starts from this
         # repo's history and later fast-forwards line up.
         self._git('push', '--force', 'origin', 'HEAD:master')
         self._git('checkout', '-b', 'cr149')
         self._git('branch', '--set-upstream-to=origin/master')
-        self.fake_chromium_src.update_brave_version(self._TARGET_VERSION)
+        self.fake_chromium_src.update_crux_version(self._TARGET_VERSION)
 
     def _advance_upstream(self, relative_path: str, content: str) -> str:
         """Adds a commit to `origin/master` that `cr149` does not have.
@@ -1437,10 +1437,10 @@ class MergeTest(unittest.TestCase):
         """
         self._git('checkout', '-b', '_tmp_upstream', 'origin/master')
         self.fake_chromium_src.write_and_stage_file(
-            relative_path, content, self.brave
+            relative_path, content, self.crux
         )
         self.fake_chromium_src.commit(
-            f'Upstream change to {relative_path}', self.brave
+            f'Upstream change to {relative_path}', self.crux
         )
         self._git('push', 'origin', 'HEAD:master')
         self._git('checkout', 'cr149')
@@ -1465,22 +1465,22 @@ class MergeTest(unittest.TestCase):
         """Wires up an `origin/master` remote for a fresh `cr149` branch,
         already bumped from `_BASE_VERSION` to `_TARGET_VERSION`, but leaves
         the branch without any upstream set."""
-        self.fake_chromium_src.create_brave_remote()
+        self.fake_chromium_src.create_crux_remote()
         self._git(
             'config', 'receive.denyCurrentBranch', 'ignore', repo=self.remote
         )
-        self.fake_chromium_src.update_brave_version(self._BASE_VERSION)
+        self.fake_chromium_src.update_crux_version(self._BASE_VERSION)
         self._git('push', '--force', 'origin', 'HEAD:master')
         self._git('checkout', '-b', 'cr149')
-        self.fake_chromium_src.update_brave_version(self._TARGET_VERSION)
+        self.fake_chromium_src.update_crux_version(self._TARGET_VERSION)
 
     def test_merge_with_base_branch_without_upstream(self):
         """`--base-branch` allows merging when no upstream is set."""
         self._setup_remote_without_upstream()
         self.fake_chromium_src.write_and_stage_file(
-            'foo.txt', 'one', self.brave
+            'foo.txt', 'one', self.crux
         )
-        self.fake_chromium_src.commit('Branch change', self.brave)
+        self.fake_chromium_src.commit('Branch change', self.crux)
         head = self._git('rev-parse', 'HEAD')
 
         brockit.Merge.create(base_branch='origin/master').execute()
@@ -1496,9 +1496,9 @@ class MergeTest(unittest.TestCase):
         self._git('push', 'origin', 'HEAD:cr149')
         self._git('branch', '--set-upstream-to=origin/cr149')
         self.fake_chromium_src.write_and_stage_file(
-            'foo.txt', 'one', self.brave
+            'foo.txt', 'one', self.crux
         )
-        self.fake_chromium_src.commit('Branch change', self.brave)
+        self.fake_chromium_src.commit('Branch change', self.crux)
 
         with self.assertRaises(brockit.InvalidInputException):
             brockit.Merge.create().execute()
@@ -1510,9 +1510,9 @@ class MergeTest(unittest.TestCase):
         self._git('push', 'origin', 'HEAD:cr149')
         self._git('branch', '--set-upstream-to=origin/cr149')
         self.fake_chromium_src.write_and_stage_file(
-            'foo.txt', 'one', self.brave
+            'foo.txt', 'one', self.crux
         )
-        self.fake_chromium_src.commit('Branch change', self.brave)
+        self.fake_chromium_src.commit('Branch change', self.crux)
         head = self._git('rev-parse', 'HEAD')
 
         brockit.Merge.create(base_branch='origin/master').execute()
@@ -1527,9 +1527,9 @@ class MergeTest(unittest.TestCase):
         self._git('push', 'origin', 'HEAD:bogus')
         self._git('branch', '--set-upstream-to=origin/bogus')
         self.fake_chromium_src.write_and_stage_file(
-            'foo.txt', 'one', self.brave
+            'foo.txt', 'one', self.crux
         )
-        self.fake_chromium_src.commit('Branch change', self.brave)
+        self.fake_chromium_src.commit('Branch change', self.crux)
         head = self._git('rev-parse', 'HEAD')
 
         brockit.Merge.create(base_branch='origin/master').execute()
@@ -1545,9 +1545,9 @@ class MergeTest(unittest.TestCase):
         self._git('push', 'origin', 'HEAD:cr149')
         self._git('branch', '--set-upstream-to=origin/cr149')
         self.fake_chromium_src.write_and_stage_file(
-            'foo.txt', 'one', self.brave
+            'foo.txt', 'one', self.crux
         )
-        self.fake_chromium_src.commit('Branch change', self.brave)
+        self.fake_chromium_src.commit('Branch change', self.crux)
         head = self._git('rev-parse', 'HEAD')
 
         gh = gh_cls.return_value
@@ -1565,9 +1565,9 @@ class MergeTest(unittest.TestCase):
         back to the configured upstream."""
         self._setup_upstream()
         self.fake_chromium_src.write_and_stage_file(
-            'foo.txt', 'one', self.brave
+            'foo.txt', 'one', self.crux
         )
-        self.fake_chromium_src.commit('Branch change', self.brave)
+        self.fake_chromium_src.commit('Branch change', self.crux)
         head = self._git('rev-parse', 'HEAD')
 
         gh = gh_cls.return_value
@@ -1589,11 +1589,11 @@ class MergeTest(unittest.TestCase):
     def test_merge_raises_on_dirty_tree(self):
         self._setup_upstream()
         self.fake_chromium_src.write_and_stage_file(
-            'foo.txt', 'wip', self.brave
+            'foo.txt', 'wip', self.crux
         )
-        self.fake_chromium_src.commit('A branch change', self.brave)
+        self.fake_chromium_src.commit('A branch change', self.crux)
         # Leave an uncommitted modification behind.
-        (self.brave / 'foo.txt').write_text('dirty')
+        (self.crux / 'foo.txt').write_text('dirty')
         with self.assertRaises(brockit.InvalidInputException):
             brockit.Merge.create().execute()
 
@@ -1601,15 +1601,15 @@ class MergeTest(unittest.TestCase):
         """A leftover `MERGE_HEAD` is rejected rather than being concluded."""
         self._setup_upstream()
         self.fake_chromium_src.write_and_stage_file(
-            'conflict.txt', 'branch', self.brave
+            'conflict.txt', 'branch', self.crux
         )
-        self.fake_chromium_src.commit('Branch side', self.brave)
+        self.fake_chromium_src.commit('Branch side', self.crux)
         self._advance_upstream('conflict.txt', 'upstream')
         # Kick off a conflicting merge and leave it unresolved.
         with self.assertRaises(subprocess.CalledProcessError):
             self._git('merge', 'origin/master')
         self.assertTrue(
-            brockit.repository.brave.is_valid_git_reference('MERGE_HEAD')
+            brockit.repository.crux.is_valid_git_reference('MERGE_HEAD')
         )
 
         with self.assertRaises(brockit.InvalidInputException):
@@ -1618,8 +1618,8 @@ class MergeTest(unittest.TestCase):
     def test_merge_rejects_when_rebase_in_progress(self):
         """A half-finished rebase blocks the merge until it is concluded."""
         self._setup_upstream()
-        self.fake_chromium_src.commit_empty('[cr149] Feature A', self.brave)
-        self.fake_chromium_src.commit_empty('[cr149] Feature B', self.brave)
+        self.fake_chromium_src.commit_empty('[cr149] Feature A', self.crux)
+        self.fake_chromium_src.commit_empty('[cr149] Feature B', self.crux)
         # Start an interactive rebase that stops on an `edit` command.
         env = {
             **os.environ,
@@ -1627,13 +1627,13 @@ class MergeTest(unittest.TestCase):
         }
         subprocess.run(
             ['git', 'rebase', '-i', 'HEAD~2'],
-            cwd=self.brave,
+            cwd=self.crux,
             env=env,
             capture_output=True,
             text=True,
             check=True,
         )
-        self.assertTrue(brockit.repository.brave.is_rebase_in_progress())
+        self.assertTrue(brockit.repository.crux.is_rebase_in_progress())
 
         try:
             with self.assertRaises(brockit.InvalidInputException):
@@ -1641,7 +1641,7 @@ class MergeTest(unittest.TestCase):
         finally:
             subprocess.run(
                 ['git', 'rebase', '--abort'],
-                cwd=self.brave,
+                cwd=self.crux,
                 capture_output=True,
                 check=False,
             )
@@ -1651,13 +1651,13 @@ class MergeTest(unittest.TestCase):
         commit."""
         self._setup_upstream()
         self.fake_chromium_src.write_and_stage_file(
-            'foo.txt', 'one', self.brave
+            'foo.txt', 'one', self.crux
         )
-        self.fake_chromium_src.commit('First branch change', self.brave)
+        self.fake_chromium_src.commit('First branch change', self.crux)
         self.fake_chromium_src.write_and_stage_file(
-            'bar.txt', 'two', self.brave
+            'bar.txt', 'two', self.crux
         )
-        self.fake_chromium_src.commit('Second branch change', self.brave)
+        self.fake_chromium_src.commit('Second branch change', self.crux)
         head = self._git('rev-parse', 'HEAD')
 
         brockit.Merge.create().execute()
@@ -1671,9 +1671,9 @@ class MergeTest(unittest.TestCase):
         """When histories diverge, a merge commit is created and pushed."""
         self._setup_upstream()
         self.fake_chromium_src.write_and_stage_file(
-            'branch.txt', 'branch', self.brave
+            'branch.txt', 'branch', self.crux
         )
-        self.fake_chromium_src.commit('Branch change', self.brave)
+        self.fake_chromium_src.commit('Branch change', self.crux)
         self._advance_upstream('upstream.txt', 'upstream')
 
         brockit.Merge.create().execute()
@@ -1704,9 +1704,9 @@ class MergeTest(unittest.TestCase):
         """Merge conflicts roll the merge back and fail without pushing."""
         self._setup_upstream()
         self.fake_chromium_src.write_and_stage_file(
-            'conflict.txt', 'branch', self.brave
+            'conflict.txt', 'branch', self.crux
         )
-        self.fake_chromium_src.commit('Branch side', self.brave)
+        self.fake_chromium_src.commit('Branch side', self.crux)
         head_before = self._git('rev-parse', 'HEAD')
         upstream_master = self._advance_upstream('conflict.txt', 'upstream')
 
@@ -1716,7 +1716,7 @@ class MergeTest(unittest.TestCase):
         # The merge was aborted: no leftover merge state, the branch tip is
         # unchanged, and nothing was pushed.
         self.assertFalse(
-            brockit.repository.brave.is_valid_git_reference('MERGE_HEAD')
+            brockit.repository.crux.is_valid_git_reference('MERGE_HEAD')
         )
         self.assertEqual(self._git('rev-parse', 'HEAD'), head_before)
         self.assertEqual(self._remote_master(), upstream_master)
@@ -1725,10 +1725,10 @@ class MergeTest(unittest.TestCase):
         """Two un-squashed minor bumps mean the branch still needs a rebase."""
         self._setup_upstream()
         self.fake_chromium_src.commit_empty(
-            'Update from Chromium 1.0.0.0 to Chromium 1.0.0.1.', self.brave
+            'Update from Chromium 1.0.0.0 to Chromium 1.0.0.1.', self.crux
         )
         self.fake_chromium_src.commit_empty(
-            'Update from Chromium 1.0.0.1 to Chromium 1.0.0.2.', self.brave
+            'Update from Chromium 1.0.0.1 to Chromium 1.0.0.2.', self.crux
         )
         master_before = self._remote_master()
 
@@ -1741,9 +1741,9 @@ class MergeTest(unittest.TestCase):
     def test_merge_blocks_on_pending_fixup(self):
         """A pending `fixup!` commit blocks the merge until it is squashed."""
         self._setup_upstream()
-        self.fake_chromium_src.commit_empty('[cr149] Feature A', self.brave)
+        self.fake_chromium_src.commit_empty('[cr149] Feature A', self.crux)
         self.fake_chromium_src.commit_empty(
-            'fixup! [cr149] Feature A', self.brave
+            'fixup! [cr149] Feature A', self.crux
         )
         master_before = self._remote_master()
 
@@ -1760,9 +1760,9 @@ class MergeTest(unittest.TestCase):
         differs from the identity plan.
         """
         self._setup_upstream()
-        self.fake_chromium_src.commit_empty('[cr149] Feature A', self.brave)
+        self.fake_chromium_src.commit_empty('[cr149] Feature A', self.crux)
         self.fake_chromium_src.commit_empty(
-            'fixup! [cr149] A commit that is not on this branch', self.brave
+            'fixup! [cr149] A commit that is not on this branch', self.crux
         )
         master_before = self._remote_master()
 
@@ -1774,8 +1774,8 @@ class MergeTest(unittest.TestCase):
     def _assert_tag_blocks_merge(self, subject: str) -> None:
         """Asserts a commit with `subject` blocks the merge without pushing."""
         self._setup_upstream()
-        self.fake_chromium_src.commit_empty('[cr149] Feature A', self.brave)
-        self.fake_chromium_src.commit_empty(subject, self.brave)
+        self.fake_chromium_src.commit_empty('[cr149] Feature A', self.crux)
+        self.fake_chromium_src.commit_empty(subject, self.crux)
         master_before = self._remote_master()
 
         with self.assertRaises(brockit.InvalidInputException):
@@ -1832,7 +1832,7 @@ class MergeTest(unittest.TestCase):
         """A plain "WIP" word (no `[wip]` tag) does not block the merge."""
         self._setup_upstream()
         self.fake_chromium_src.commit_empty(
-            '[cr149] Rework WIP handling', self.brave
+            '[cr149] Rework WIP handling', self.crux
         )
         head = self._git('rev-parse', 'HEAD')
 
@@ -1845,7 +1845,7 @@ class MergeTest(unittest.TestCase):
         self._setup_upstream()
         # `_setup_upstream` already left a single pinned "Update from
         # Chromium" commit on the branch; add just the feature commit on top.
-        self.fake_chromium_src.commit_empty('[cr149] Feature A', self.brave)
+        self.fake_chromium_src.commit_empty('[cr149] Feature A', self.crux)
         head = self._git('rev-parse', 'HEAD')
 
         brockit.Merge.create().execute()
@@ -1855,7 +1855,7 @@ class MergeTest(unittest.TestCase):
     def test_merge_dry_run_does_not_push(self):
         """`--dry-run` validates a ready branch but pushes nothing."""
         self._setup_upstream()
-        self.fake_chromium_src.commit_empty('[cr149] Feature A', self.brave)
+        self.fake_chromium_src.commit_empty('[cr149] Feature A', self.crux)
         head_before = self._git('rev-parse', 'HEAD')
         master_before = self._remote_master()
 
@@ -1868,9 +1868,9 @@ class MergeTest(unittest.TestCase):
     def test_merge_dry_run_still_reports_unready_branch(self):
         """`--dry-run` runs the readiness pre-check and still errors."""
         self._setup_upstream()
-        self.fake_chromium_src.commit_empty('[cr149] Feature A', self.brave)
+        self.fake_chromium_src.commit_empty('[cr149] Feature A', self.crux)
         self.fake_chromium_src.commit_empty(
-            'fixup! [cr149] Feature A', self.brave
+            'fixup! [cr149] Feature A', self.crux
         )
 
         with self.assertRaises(brockit.InvalidInputException):
@@ -1884,25 +1884,25 @@ class RebasePlanTest(unittest.TestCase):
         self.fake_chromium_src = FakeChromiumRepo()
         self.fake_chromium_src.setup()
         self.addCleanup(self.fake_chromium_src.cleanup)
-        self.brave = self.fake_chromium_src.brave
-        self.fake_chromium_src.update_brave_version('151.0.7049.1')
+        self.crux = self.fake_chromium_src.crux
+        self.fake_chromium_src.update_crux_version('151.0.7049.1')
         self.base = self._git('rev-parse', 'HEAD')
         self._git('checkout', '-b', 'cr149')
-        self.fake_chromium_src.update_brave_version('152.0.7204.1')
+        self.fake_chromium_src.update_crux_version('152.0.7204.1')
 
     def _git(self, *args: str) -> str:
-        return self.fake_chromium_src._run_git_command(list(args), self.brave)
+        return self.fake_chromium_src._run_git_command(list(args), self.crux)
 
     def _commit(self, *subjects: str) -> None:
         for subject in subjects:
-            self.fake_chromium_src.commit_empty(subject, self.brave)
+            self.fake_chromium_src.commit_empty(subject, self.crux)
 
     def _capture(self, **kwargs) -> brockit.RebasePlan:
         head = self._git('rev-parse', 'HEAD')
         plan = brockit.RebasePlan.capture(self.base, 'cr149', **kwargs)
         # Capturing never touches the branch.
         self.assertEqual(self._git('rev-parse', 'HEAD'), head)
-        self.assertFalse(brockit.repository.brave.is_rebase_in_progress())
+        self.assertFalse(brockit.repository.crux.is_rebase_in_progress())
         return plan
 
     @staticmethod
@@ -1969,22 +1969,22 @@ class RebaseDryRunTest(unittest.TestCase):
         self.fake_chromium_src = FakeChromiumRepo()
         self.fake_chromium_src.setup()
         self.addCleanup(self.fake_chromium_src.cleanup)
-        self.brave = self.fake_chromium_src.brave
-        self.remote = self.fake_chromium_src.remote / 'brave'
+        self.crux = self.fake_chromium_src.crux
+        self.remote = self.fake_chromium_src.remote / 'crux'
         # A `cr149` branch on `origin/master`, with its single version bump.
-        self.fake_chromium_src.create_brave_remote()
+        self.fake_chromium_src.create_crux_remote()
         self._git(
             'config', 'receive.denyCurrentBranch', 'ignore', repo=self.remote
         )
-        self.fake_chromium_src.update_brave_version('151.0.7049.1')
+        self.fake_chromium_src.update_crux_version('151.0.7049.1')
         self._git('push', '--force', 'origin', 'HEAD:master')
         self._git('checkout', '-b', 'cr149')
         self._git('branch', '--set-upstream-to=origin/master')
-        self.fake_chromium_src.update_brave_version('152.0.7204.1')
+        self.fake_chromium_src.update_crux_version('152.0.7204.1')
 
     def _git(self, *args: str, repo: Path | None = None) -> str:
         return self.fake_chromium_src._run_git_command(
-            list(args), repo or self.brave
+            list(args), repo or self.crux
         )
 
     def _dry_run(self, **kwargs) -> None:
@@ -1994,16 +1994,16 @@ class RebaseDryRunTest(unittest.TestCase):
         finally:
             # Nothing is rebased, either way.
             self.assertEqual(self._git('rev-parse', 'HEAD'), head)
-            self.assertFalse(brockit.repository.brave.is_rebase_in_progress())
+            self.assertFalse(brockit.repository.crux.is_rebase_in_progress())
 
     def test_canonical_branch_needs_no_rebase(self):
-        self.fake_chromium_src.commit_empty('[cr149] Feature A', self.brave)
+        self.fake_chromium_src.commit_empty('[cr149] Feature A', self.crux)
         self._dry_run(squash_minor_bumps=True)
 
     def test_unsquashed_minor_bumps_need_a_rebase(self):
         self.fake_chromium_src.commit_empty(
             'Update from Chromium 152.0.7204.1 to Chromium 152.0.7204.2.',
-            self.brave,
+            self.crux,
         )
         with self.assertRaises(brockit.RebaseNeededException):
             self._dry_run(squash_minor_bumps=True)
@@ -2011,35 +2011,35 @@ class RebaseDryRunTest(unittest.TestCase):
     def test_minor_bumps_stay_without_squash_minor_bumps(self):
         self.fake_chromium_src.commit_empty(
             'Update from Chromium 152.0.7204.1 to Chromium 152.0.7204.2.',
-            self.brave,
+            self.crux,
         )
         self._dry_run()
 
     def test_pending_fixup_needs_a_rebase(self):
-        self.fake_chromium_src.commit_empty('[cr149] Feature A', self.brave)
+        self.fake_chromium_src.commit_empty('[cr149] Feature A', self.crux)
         self.fake_chromium_src.commit_empty(
-            'fixup! [cr149] Feature A', self.brave
+            'fixup! [cr149] Feature A', self.crux
         )
         with self.assertRaises(brockit.RebaseNeededException):
             self._dry_run(squash_minor_bumps=True)
 
     def test_commit_with_another_branchs_tag_needs_a_rebase(self):
-        self.fake_chromium_src.commit_empty('[cr150] Feature A', self.brave)
+        self.fake_chromium_src.commit_empty('[cr150] Feature A', self.crux)
         with self.assertRaises(brockit.RebaseNeededException):
             self._dry_run(squash_minor_bumps=True)
         self._dry_run()
 
     def test_wip_commit_needs_no_rebase(self):
-        self.fake_chromium_src.commit_empty('[cr149] Feature A', self.brave)
+        self.fake_chromium_src.commit_empty('[cr149] Feature A', self.crux)
         self.fake_chromium_src.commit_empty(
-            '[cr149][WIP] Not done yet', self.brave
+            '[cr149][WIP] Not done yet', self.crux
         )
         self._dry_run(squash_minor_bumps=True)
 
     def test_moved_base_needs_a_rebase(self):
-        self.fake_chromium_src.commit_empty('[cr149] Feature A', self.brave)
+        self.fake_chromium_src.commit_empty('[cr149] Feature A', self.crux)
         self._git('checkout', '-b', '_tmp_upstream', 'origin/master')
-        self.fake_chromium_src.commit_empty('Upstream change', self.brave)
+        self.fake_chromium_src.commit_empty('Upstream change', self.crux)
         self._git('push', 'origin', 'HEAD:master')
         self._git('fetch', 'origin')
         self._git('checkout', 'cr149')
@@ -2141,7 +2141,7 @@ class ShowTest(unittest.TestCase):
             setattr(args, key, value)
         with (
             patch.object(
-                brockit, '_solve_brave_ref', side_effect=lambda ref: ref
+                brockit, '_solve_crux_ref', side_effect=lambda ref: ref
             ) as solve,
             patch.object(
                 brockit.Version,
@@ -2165,8 +2165,8 @@ class ShowTest(unittest.TestCase):
         self.assertEqual(self._show(), [])
 
     def test_from_ref_hash_prints_the_full_hash(self):
-        brave = MagicMock(run_git=lambda *args: f'full-{args[-1]}')
-        with patch.object(brockit.repository, 'brave', brave):
+        crux = MagicMock(run_git=lambda *args: f'full-{args[-1]}')
+        with patch.object(brockit.repository, 'crux', crux):
             lines = self._show(from_ref_hash='@previous-major')
         self.assertEqual(['base commit: full-@previous-major'], lines)
         self.assertEqual(self.solved_refs, ['@previous-major'])
@@ -2255,17 +2255,17 @@ class ChangeIdGenTest(unittest.TestCase):
         self.repo = FakeChromiumRepo()
         self.repo.setup()
         self.addCleanup(self.repo.cleanup)
-        self.repo.update_brave_version('1.0.0.0')
+        self.repo.update_crux_version('1.0.0.0')
         self._git('checkout', '-q', '-b', 'cr2')
 
     def _git(self, *args: str) -> str:
-        return self.repo._run_git_command(list(args), self.repo.brave)
+        return self.repo._run_git_command(list(args), self.repo.crux)
 
     def _commit(self, message: str, name: str | None = None) -> str:
         if name is None:
             self._git('commit', '-q', '--allow-empty', '-m', message)
         else:
-            self.repo.write_and_stage_file(name, f'{name}\n', self.repo.brave)
+            self.repo.write_and_stage_file(name, f'{name}\n', self.repo.crux)
             self._git('commit', '-q', '-m', message)
         return self._git('rev-parse', 'HEAD')
 
@@ -2274,7 +2274,7 @@ class ChangeIdGenTest(unittest.TestCase):
         return [
             subprocess.run(
                 ['git', 'cat-file', 'commit', commit],
-                cwd=self.repo.brave,
+                cwd=self.repo.crux,
                 capture_output=True,
                 text=True,
                 check=True,
@@ -2285,7 +2285,7 @@ class ChangeIdGenTest(unittest.TestCase):
         ]
 
     def test_adds_change_ids_only_where_missing(self):
-        bump = self.repo.update_brave_version('2.0.0.0')
+        bump = self.repo.update_crux_version('2.0.0.0')
         bump_subject = self._git('log', '-1', '--format=%s', bump)
         plain = self._commit('Add own.txt\n\nWith a body.', 'own.txt')
         self._commit('Add kept.txt\n\nChange-Id: I' + 'a' * 40, 'kept.txt')
@@ -2293,7 +2293,7 @@ class ChangeIdGenTest(unittest.TestCase):
         self._commit(f'drop!{plain[:12]}! Add own.txt')
         self._commit(f'reassign!{plain[:12]}! Add own.txt')
         trees = self._git('log', '--format=%T %an %ae %ad', 'master..HEAD')
-        self.repo.write_file('dirty.txt', 'dirty\n', self.repo.brave)
+        self.repo.write_file('dirty.txt', 'dirty\n', self.repo.crux)
 
         brockit.ChangeIdGen().execute(to_ref='master')
 
@@ -2317,7 +2317,7 @@ class ChangeIdGenTest(unittest.TestCase):
             self._git('log', '--format=%T %an %ae %ad', 'master..HEAD'), trees
         )
         self.assertEqual(
-            (self.repo.brave / 'dirty.txt').read_text(encoding='utf-8'),
+            (self.repo.crux / 'dirty.txt').read_text(encoding='utf-8'),
             'dirty\n',
         )
 
@@ -2340,7 +2340,7 @@ class ChangeIdGenTest(unittest.TestCase):
         )
 
     def test_indents_culprits_quoted_without_it(self):
-        self.repo.update_brave_version('2.0.0.0')
+        self.repo.update_crux_version('2.0.0.0')
         commit = self._commit(self._culprit_message(''), 'own.txt')
 
         brockit.ChangeIdGen().execute(to_ref='master')
@@ -2354,7 +2354,7 @@ class ChangeIdGenTest(unittest.TestCase):
     def test_rebase_steps_indent_culprits_quoted_without_it(self):
         """`brockit rebase`'s plan counts such a commit as having no
         Change-Id, and its `exec` step indents the quote and gives one."""
-        self.repo.update_brave_version('2.0.0.0')
+        self.repo.update_crux_version('2.0.0.0')
         commit = self._commit(self._culprit_message(''), 'own.txt')
         self.assertFalse(brockit.Rebase.has_change_id(commit))
 

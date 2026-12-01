@@ -10,9 +10,9 @@
 #include "base/memory/raw_ptr.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/time/time.h"
-#include "brave/browser/brave_shields/brave_shields_settings_service_factory.h"
-#include "brave/browser/ephemeral_storage/ephemeral_storage_browsertest.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_settings_service.h"
+#include "crux/browser/crux_shields/crux_shields_settings_service_factory.h"
+#include "crux/browser/ephemeral_storage/ephemeral_storage_browsertest.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_settings_service.h"
 #include "chrome/browser/prefs/session_startup_pref.h"
 #include "chrome/browser/profiles/keep_alive/profile_keep_alive_types.h"
 #include "chrome/browser/profiles/keep_alive/scoped_profile_keep_alive.h"
@@ -44,26 +44,26 @@ class EphemeralStorageStartupTabsBrowserTest
  public:
   EphemeralStorageStartupTabsBrowserTest() {
     scoped_feature_list_.InitAndEnableFeature(
-        net::features::kBraveForgetFirstPartyStorage);
+        net::features::kCruxForgetFirstPartyStorage);
   }
   ~EphemeralStorageStartupTabsBrowserTest() override = default;
 
   void SetUpOnMainThread() override {
     EphemeralStorageBrowserTest::SetUpOnMainThread();
-    brave_shields_settings_service_ =
-        BraveShieldsSettingsServiceFactory::GetForProfile(
+    crux_shields_settings_service_ =
+        CruxShieldsSettingsServiceFactory::GetForProfile(
             browser()->GetProfile());
   }
 
   void TearDownOnMainThread() override {
-    brave_shields_settings_service_ = nullptr;
+    crux_shields_settings_service_ = nullptr;
     EphemeralStorageBrowserTest::TearDownOnMainThread();
   }
 
   // Enables Forgetful Mode for `url`'s domain and queues it for the ephemeral
   // storage cleanup without waiting for the keep-alive timer.
   void EnableForgetfulModeAndScheduleCleanup(const GURL& url) {
-    brave_shields_settings_service_->SetForgetFirstPartyStorageEnabled(true,
+    crux_shields_settings_service_->SetForgetFirstPartyStorageEnabled(true,
                                                                        url);
     CloseWebContents(LoadURLInNewTab(url));
   }
@@ -133,8 +133,8 @@ class EphemeralStorageStartupTabsBrowserTest
   }
 
  protected:
-  raw_ptr<brave_shields::BraveShieldsSettingsService>
-      brave_shields_settings_service_ = nullptr;
+  raw_ptr<crux_shields::CruxShieldsSettingsService>
+      crux_shields_settings_service_ = nullptr;
 
  private:
   base::test::ScopedFeatureList scoped_feature_list_;
@@ -145,7 +145,7 @@ class EphemeralStorageStartupTabsBrowserTest
 IN_PROC_BROWSER_TEST_F(EphemeralStorageStartupTabsBrowserTest,
                        SessionRestoreSkipsSoleForgetfulTab) {
   Profile* profile = browser()->GetProfile();
-  brave_shields_settings_service_->SetForgetFirstPartyStorageEnabled(
+  crux_shields_settings_service_->SetForgetFirstPartyStorageEnabled(
       true, a_site_ephemeral_storage_url_);
   SessionStartupPref::SetStartupPref(
       profile, SessionStartupPref(SessionStartupPref::LAST));
@@ -166,7 +166,7 @@ IN_PROC_BROWSER_TEST_F(EphemeralStorageStartupTabsBrowserTest,
 IN_PROC_BROWSER_TEST_F(EphemeralStorageStartupTabsBrowserTest,
                        SessionRestoreSkipsForgetfulTabAmongSeveral) {
   Profile* profile = browser()->GetProfile();
-  brave_shields_settings_service_->SetForgetFirstPartyStorageEnabled(
+  crux_shields_settings_service_->SetForgetFirstPartyStorageEnabled(
       true, a_site_ephemeral_storage_url_);
   SessionStartupPref::SetStartupPref(
       profile, SessionStartupPref(SessionStartupPref::LAST));
@@ -239,7 +239,7 @@ IN_PROC_BROWSER_TEST_F(
     EphemeralStorageStartupTabsBrowserTest,
     SessionRestoreActivatesFirstTabWhenActiveForgetfulTabSkipped) {
   Profile* profile = browser()->GetProfile();
-  brave_shields_settings_service_->SetForgetFirstPartyStorageEnabled(
+  crux_shields_settings_service_->SetForgetFirstPartyStorageEnabled(
       true, c_site_ephemeral_storage_url_);
   SessionStartupPref::SetStartupPref(
       profile, SessionStartupPref(SessionStartupPref::LAST));
@@ -268,7 +268,7 @@ IN_PROC_BROWSER_TEST_F(
     EphemeralStorageStartupTabsBrowserTest,
     SessionRestoreKeepsActiveTabWhenInactiveForgetfulTabSkipped) {
   Profile* profile = browser()->GetProfile();
-  brave_shields_settings_service_->SetForgetFirstPartyStorageEnabled(
+  crux_shields_settings_service_->SetForgetFirstPartyStorageEnabled(
       true, c_site_ephemeral_storage_url_);
   SessionStartupPref::SetStartupPref(
       profile, SessionStartupPref(SessionStartupPref::LAST));

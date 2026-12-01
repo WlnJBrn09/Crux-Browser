@@ -2,9 +2,9 @@
 
 Read with [SKILL.md](SKILL.md), whose ground rules and Procedure this changes.
 
-Given a Chromium tag (`157.0.8103.38`), the run bumps Brave's release channels
+Given a Chromium tag (`157.0.8103.38`), the run bumps Crux's release channels
 to it: master (nightly), and the beta and release `1.<minor>.x` branches below
-master's Brave version, each one that is on the tag's milestone M<N> and behind
+master's Crux version, each one that is on the tag's milestone M<N> and behind
 it. Each gets a branch off the channel, with the channel as upstream (`cr157.x`
 off `origin/master`, `cr157.x-on-1.100.x` off `origin/1.100.x`), and a pull
 request against it. The run keeps its report and logs in `.autolift/cr<N>.x/`.

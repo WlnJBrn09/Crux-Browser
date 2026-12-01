@@ -3,14 +3,14 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/variations/command_line_utils.h"
+#include "crux/components/variations/command_line_utils.h"
 
 #include <string>
 
 #include "base/command_line.h"
 #include "base/strings/string_util.h"
-#include "brave/components/variations/buildflags.h"
-#include "brave/components/variations/switches.h"
+#include "crux/components/variations/buildflags.h"
+#include "crux/components/variations/switches.h"
 #include "components/variations/variations_switches.h"
 
 namespace variations {
@@ -25,8 +25,8 @@ constexpr char kVariationsPrTestSeedUrlTemplate[] =
 
 }  // namespace
 
-void AppendBraveCommandLineOptions(base::CommandLine& command_line) {
-  std::string variations_server_url = BUILDFLAG(BRAVE_VARIATIONS_SERVER_URL);
+void AppendCruxCommandLineOptions(base::CommandLine& command_line) {
+  std::string variations_server_url = BUILDFLAG(CRUX_VARIATIONS_SERVER_URL);
 
   if (command_line.HasSwitch(switches::kVariationsPR)) {
     variations_server_url = base::ReplaceStringPlaceholders(

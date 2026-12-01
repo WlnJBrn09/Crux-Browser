@@ -5,6 +5,6 @@
 
 #include <components/omnibox/browser/search_provider.cc>
 
-class BraveSearchProvider* SearchProvider::AsBraveSearchProvider() {
-  NOTREACHED() << "We replaces SearchProvider with BraveSearchProvider";
+class CruxSearchProvider* SearchProvider::AsCruxSearchProvider() {
+  NOTREACHED() << "We replaces SearchProvider with CruxSearchProvider";
 }

@@ -19,15 +19,15 @@ source_set("day_zero_browser_ui_expt") {
   ]
 
   deps = [
-    "//brave/browser:brave_browser_features",
-    "//brave/browser/brave_stats:first_run_util",
-    "//brave/components/p3a",
+    "//crux/browser:crux_browser_features",
+    "//crux/browser/crux_stats:first_run_util",
+    "//crux/components/p3a",
     "//chrome/browser:browser_process",
     "//chrome/browser/profiles:profile",
   ]
 
   if (is_android) {
-    deps += [ "//brave/build/android:jni_headers" ]
+    deps += [ "//crux/build/android:jni_headers" ]
   }
 }
 
@@ -40,8 +40,8 @@ if (is_win) {
     deps = [
       ":day_zero_browser_ui_expt",
       "//base",
-      "//brave/browser:brave_browser_features",
-      "//brave/components/p3a",
+      "//crux/browser:crux_browser_features",
+      "//crux/components/p3a",
       "//chrome/test:test_support",
       "//chrome/test/base:testing_browser_process",
       "//components/prefs",

@@ -37,11 +37,11 @@ bool IsOnion(const T& obj) {
 }  // namespace
 }  // namespace blink
 
-#define BRAVE_MIXED_CONTENT_CHECKER_IS_MIXED_CONTENT              \
+#define CRUX_MIXED_CONTENT_CHECKER_IS_MIXED_CONTENT              \
   if (auto result = IsMixedContentForOnion(security_origin, url)) \
     return *result;
 
-#define BRAVE_MIXED_CONTENT_CHECKER_IS_MIXED_CONTENT_RESTRICTED_IN_FRAME_CONTEXT \
+#define CRUX_MIXED_CONTENT_CHECKER_IS_MIXED_CONTENT_RESTRICTED_IN_FRAME_CONTEXT \
   if (IsOnion(*top.GetSecurityContext()                                          \
                    ->GetSecurityOrigin()                                         \
                    ->GetOriginOrPrecursorOriginIfOpaque()) ||                    \
@@ -57,9 +57,9 @@ bool IsOnion(const T& obj) {
 
 #undef UpgradeInsecureRequest
 
-#undef BRAVE_MIXED_CONTENT_CHECKER_IS_MIXED_CONTENT_RESTRICTED_IN_FRAME_CONTEXT
+#undef CRUX_MIXED_CONTENT_CHECKER_IS_MIXED_CONTENT_RESTRICTED_IN_FRAME_CONTEXT
 
-#undef BRAVE_MIXED_CONTENT_CHECKER_IS_MIXED_CONTENT
+#undef CRUX_MIXED_CONTENT_CHECKER_IS_MIXED_CONTENT
 
 namespace blink {
 // static

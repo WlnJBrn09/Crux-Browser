@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_LOCAL_AI_BACKGROUND_WEB_CONTENTS_FACTORY_H_
-#define BRAVE_BROWSER_LOCAL_AI_BACKGROUND_WEB_CONTENTS_FACTORY_H_
+#ifndef CRUX_BROWSER_LOCAL_AI_BACKGROUND_WEB_CONTENTS_FACTORY_H_
+#define CRUX_BROWSER_LOCAL_AI_BACKGROUND_WEB_CONTENTS_FACTORY_H_
 
 #include <memory>
 #include <optional>
 
 #include "base/functional/callback.h"
 #include "base/memory/weak_ptr.h"
-#include "brave/components/local_ai/core/background_web_contents.h"
+#include "crux/components/local_ai/core/background_web_contents.h"
 #include "services/network/public/mojom/web_sandbox_flags.mojom-shared.h"
 
 class GURL;
@@ -46,4 +46,4 @@ void CreateBackgroundWebContents(
 
 }  // namespace local_ai
 
-#endif  // BRAVE_BROWSER_LOCAL_AI_BACKGROUND_WEB_CONTENTS_FACTORY_H_
+#endif  // CRUX_BROWSER_LOCAL_AI_BACKGROUND_WEB_CONTENTS_FACTORY_H_

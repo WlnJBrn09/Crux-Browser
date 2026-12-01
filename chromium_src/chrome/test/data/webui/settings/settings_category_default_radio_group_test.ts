@@ -24,14 +24,14 @@ import {
 } from './test_util.js'
 
 // `PrefService` only creates the synthetic default pref for listed categories,
-// so Brave's categories must be listed for their radios to show and save.
-suite('BraveSettingsCategoryDefaultRadioGroup', () => {
+// so Crux's categories must be listed for their radios to show and save.
+suite('CruxSettingsCategoryDefaultRadioGroup', () => {
   let proxy: TestSiteSettingsBrowserProxy
   let element: SettingsCategoryDefaultRadioGroupElement
 
   const categories = [
     ContentSettingsTypes.AUTOPLAY,
-    ContentSettingsTypes.BRAVE_OPEN_AI_CHAT,
+    ContentSettingsTypes.CRUX_OPEN_AI_CHAT,
     ContentSettingsTypes.CARDANO,
     ContentSettingsTypes.ETHEREUM,
     ContentSettingsTypes.GOOGLE_SIGN_IN,

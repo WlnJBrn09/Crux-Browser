@@ -12,7 +12,7 @@
 
 namespace {
 
-// Brave disables the brandcode config fetch: tell the caller it's done,
+// Crux disables the brandcode config fetch: tell the caller it's done,
 // asynchronously as a real fetch would.
 void ReportFetchSkipped(BrandcodeConfigFetcher::FetchCallback& callback) {
   base::SequencedTaskRunner::GetCurrentDefault()->PostTask(

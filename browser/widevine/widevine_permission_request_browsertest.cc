@@ -3,22 +3,22 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/widevine/widevine_permission_request.h"
+#include "crux/browser/widevine/widevine_permission_request.h"
 
 #include <memory>
 
 #include "base/auto_reset.h"
 #include "base/path_service.h"
 #include "base/test/run_until.h"
-#include "brave/browser/ui/browser_commands.h"
-#include "brave/browser/widevine/brave_drm_tab_helper.h"
-#include "brave/browser/widevine/widevine_utils.h"
-#include "brave/components/constants/brave_paths.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/permissions/permission_widevine_utils.h"
-#include "brave/components/tor/buildflags/buildflags.h"
-#include "brave/components/widevine/constants.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/browser/widevine/crux_drm_tab_helper.h"
+#include "crux/browser/widevine/widevine_utils.h"
+#include "crux/components/constants/crux_paths.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/permissions/permission_widevine_utils.h"
+#include "crux/components/tor/buildflags/buildflags.h"
+#include "crux/components/widevine/constants.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "build/build_config.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/resource_coordinator/lifecycle_unit_state.mojom.h"
@@ -99,15 +99,15 @@ class WidevinePermissionRequestBrowserTest : public InProcessBrowserTest {
         GetActiveWebContents());
   }
 
-  BraveDrmTabHelper* GetBraveDrmTabHelper() {
-    return BraveDrmTabHelper::From(browser()->GetActiveTabInterface());
+  CruxDrmTabHelper* GetCruxDrmTabHelper() {
+    return CruxDrmTabHelper::From(browser()->GetActiveTabInterface());
   }
 
-  // BraveDrmTabHelper::OnWidevineKeySystemAccessRequest() can only resolve the
+  // CruxDrmTabHelper::OnWidevineKeySystemAccessRequest() can only resolve the
   // requesting frame while a mojo message is being dispatched, so tests that
   // don't go through the renderer name the frame explicitly.
   void SimulateWidevineKeySystemAccessRequest() {
-    GetBraveDrmTabHelper()->OnWidevineKeySystemAccessRequestForFrame(
+    GetCruxDrmTabHelper()->OnWidevineKeySystemAccessRequestForFrame(
         GetActiveWebContents()->GetPrimaryMainFrame());
   }
 
@@ -238,7 +238,7 @@ IN_PROC_BROWSER_TEST_F(WidevinePermissionRequestBrowserTest,
   update_client::CrxUpdateItem item;
   item.id = kWidevineComponentId;
   item.state = update_client::ComponentState::kUpdated;
-  GetBraveDrmTabHelper()->OnEvent(item);
+  GetCruxDrmTabHelper()->OnEvent(item);
 
   // Check two permission bubble are created.
   ASSERT_TRUE(base::test::RunUntil([&] { return observer.added_count_ == 2; }));
@@ -261,7 +261,7 @@ IN_PROC_BROWSER_TEST_F(WidevinePermissionRequestBrowserTest,
   ASSERT_TRUE(base::test::RunUntil([&] { return observer.bubble_added_; }));
 
   ui_test_utils::BrowserCreatedObserver tor_browser_creation_observer;
-  brave::NewOffTheRecordWindowTor(browser());
+  crux::NewOffTheRecordWindowTor(browser());
   BrowserWindowInterface* tor_browser = tor_browser_creation_observer.Wait();
   ASSERT_TRUE(tor_browser);
   ASSERT_TRUE(tor_browser->GetProfile()->IsTor());
@@ -274,7 +274,7 @@ IN_PROC_BROWSER_TEST_F(WidevinePermissionRequestBrowserTest,
   tor_permission_request_manager->AddObserver(&tor_observer);
 
   auto* tor_drm_tab_helper =
-      BraveDrmTabHelper::From(tor_browser->GetActiveTabInterface());
+      CruxDrmTabHelper::From(tor_browser->GetActiveTabInterface());
   ASSERT_TRUE(tor_drm_tab_helper);
   // Both the Tor check and the queueing in AddRequest() are synchronous, so
   // the manager's state can be asserted right away.
@@ -421,7 +421,7 @@ IN_PROC_BROWSER_TEST_F(ScriptTriggerWidevinePermissionRequestBrowserTest,
 
   // `encrypted-media` has a default allowlist of `self`, so without the
   // `allow` grant requestMediaKeySystemAccess() throws a SecurityError before
-  // Brave is ever notified. The attribute is set before the frame is inserted
+  // Crux is ever notified. The attribute is set before the frame is inserted
   // because the container policy is computed when the frame navigates.
   const GURL subframe_url = https_server_.GetURL("b.com", "/simple.html");
   const std::string add_subframe_js = R"(
@@ -442,7 +442,7 @@ IN_PROC_BROWSER_TEST_F(ScriptTriggerWidevinePermissionRequestBrowserTest,
             subframe->GetLastCommittedOrigin().GetURL());
 
   // Whether the promise resolves depends on whether a CDM is available, which
-  // varies by platform and build config. Brave is notified synchronously inside
+  // varies by platform and build config. Crux is notified synchronously inside
   // requestMediaKeySystemAccess() either way, so swallow the rejection rather
   // than asserting on it. A synchronous throw still fails the test, which is
   // what should happen if the permissions policy grant above stops working.
@@ -474,7 +474,7 @@ IN_PROC_BROWSER_TEST_F(ScriptTriggerWidevinePermissionRequestBrowserTest,
   TabStripModel* const tab_strip_model = browser()->tab_strip_model();
   const int index = tab_strip_model->count() - 1;
   tabs::TabInterface* const tab = tab_strip_model->GetTabAtIndex(index);
-  auto* const tab_helper = BraveDrmTabHelper::From(tab);
+  auto* const tab_helper = CruxDrmTabHelper::From(tab);
   ASSERT_TRUE(tab_helper);
 
   auto* const lifecycle_unit =
@@ -483,7 +483,7 @@ IN_PROC_BROWSER_TEST_F(ScriptTriggerWidevinePermissionRequestBrowserTest,
   ASSERT_TRUE(lifecycle_unit);
   ASSERT_TRUE(
       lifecycle_unit->DiscardTab(::mojom::LifecycleUnitDiscardReason::URGENT));
-  EXPECT_EQ(tab_helper, BraveDrmTabHelper::From(tab));
+  EXPECT_EQ(tab_helper, CruxDrmTabHelper::From(tab));
 
   content::TestNavigationObserver navigation_observer(tab->GetContents());
   tab_strip_model->ActivateTabAt(index);

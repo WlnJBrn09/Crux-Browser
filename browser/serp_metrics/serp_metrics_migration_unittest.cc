@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/serp_metrics/serp_metrics_migration.h"
+#include "crux/browser/serp_metrics/serp_metrics_migration.h"
 
 #include <memory>
 #include <utility>
@@ -12,11 +12,11 @@
 #include "base/files/file_path.h"
 #include "base/test/task_environment.h"
 #include "base/time/time.h"
-#include "brave/browser/serp_metrics/profile_attributes_time_period_store_factory.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/serp_metrics/pref_names.h"
-#include "brave/components/serp_metrics/serp_metrics.h"
-#include "brave/components/serp_metrics/time_period_storage/serp_metrics_pref_time_period_store_factory.h"
+#include "crux/browser/serp_metrics/profile_attributes_time_period_store_factory.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/serp_metrics/pref_names.h"
+#include "crux/components/serp_metrics/serp_metrics.h"
+#include "crux/components/serp_metrics/time_period_storage/serp_metrics_pref_time_period_store_factory.h"
 #include "chrome/browser/profiles/profile_attributes_entry.h"
 #include "chrome/browser/profiles/profile_attributes_storage.h"
 #include "components/prefs/pref_registry_simple.h"
@@ -108,7 +108,7 @@ TEST_F(SerpMetricsMigrationTest, MigrateFromEmptySerpMetrics) {
   ASSERT_TRUE(serp_metrics);
 
   EXPECT_EQ(0U,
-            serp_metrics->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(0U,
             serp_metrics->GetSearchCountForYesterday(SerpMetricType::kGoogle));
   EXPECT_EQ(0U,
@@ -123,19 +123,19 @@ TEST_F(SerpMetricsMigrationTest, MigrateFromNonEmptySerpMetrics) {
   ASSERT_TRUE(prefs_serp_metrics);
 
   // Day 0: Stale
-  prefs_serp_metrics->RecordSearch(SerpMetricType::kBrave);
+  prefs_serp_metrics->RecordSearch(SerpMetricType::kCrux);
   prefs_serp_metrics->RecordSearch(SerpMetricType::kGoogle);
   prefs_serp_metrics->RecordSearch(SerpMetricType::kOther);
   AdvanceClockToNextDay();
 
   // Day 1: Yesterday
-  prefs_serp_metrics->RecordSearch(SerpMetricType::kBrave);
+  prefs_serp_metrics->RecordSearch(SerpMetricType::kCrux);
   prefs_serp_metrics->RecordSearch(SerpMetricType::kGoogle);
   prefs_serp_metrics->RecordSearch(SerpMetricType::kOther);
   AdvanceClockToNextDay();
 
   // Day 2: Today
-  prefs_serp_metrics->RecordSearch(SerpMetricType::kBrave);
+  prefs_serp_metrics->RecordSearch(SerpMetricType::kCrux);
   prefs_serp_metrics->RecordSearch(SerpMetricType::kGoogle);
   prefs_serp_metrics->RecordSearch(SerpMetricType::kOther);
 
@@ -152,7 +152,7 @@ TEST_F(SerpMetricsMigrationTest, MigrateFromNonEmptySerpMetrics) {
   ASSERT_TRUE(serp_metrics);
 
   EXPECT_EQ(1U,
-            serp_metrics->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(1U,
             serp_metrics->GetSearchCountForYesterday(SerpMetricType::kGoogle));
   EXPECT_EQ(1U,
@@ -168,13 +168,13 @@ TEST_F(SerpMetricsMigrationTest,
   ASSERT_TRUE(prefs_serp_metrics);
 
   // Day 0: Stale
-  prefs_serp_metrics->RecordSearch(SerpMetricType::kBrave);
+  prefs_serp_metrics->RecordSearch(SerpMetricType::kCrux);
   prefs_serp_metrics->RecordSearch(SerpMetricType::kGoogle);
   prefs_serp_metrics->RecordSearch(SerpMetricType::kOther);
   AdvanceClockToNextDay();
 
   // Day 1: Yesterday
-  prefs_serp_metrics->RecordSearch(SerpMetricType::kBrave);
+  prefs_serp_metrics->RecordSearch(SerpMetricType::kCrux);
   prefs_serp_metrics->RecordSearch(SerpMetricType::kGoogle);
   prefs_serp_metrics->RecordSearch(SerpMetricType::kOther);
 
@@ -193,12 +193,12 @@ TEST_F(SerpMetricsMigrationTest,
   AdvanceClockToNextDay();
 
   // Day 2: Today
-  serp_metrics->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics->RecordSearch(SerpMetricType::kCrux);
   serp_metrics->RecordSearch(SerpMetricType::kGoogle);
   serp_metrics->RecordSearch(SerpMetricType::kOther);
 
   EXPECT_EQ(1U,
-            serp_metrics->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(1U,
             serp_metrics->GetSearchCountForYesterday(SerpMetricType::kGoogle));
   EXPECT_EQ(1U,
@@ -212,13 +212,13 @@ TEST_F(SerpMetricsMigrationTest, DoubleMigrationIsNoOp) {
   ASSERT_TRUE(prefs_serp_metrics);
 
   // Day 0: Stale
-  prefs_serp_metrics->RecordSearch(SerpMetricType::kBrave);
+  prefs_serp_metrics->RecordSearch(SerpMetricType::kCrux);
   prefs_serp_metrics->RecordSearch(SerpMetricType::kGoogle);
   prefs_serp_metrics->RecordSearch(SerpMetricType::kOther);
   AdvanceClockToNextDay();
 
   // Day 1: Yesterday
-  prefs_serp_metrics->RecordSearch(SerpMetricType::kBrave);
+  prefs_serp_metrics->RecordSearch(SerpMetricType::kCrux);
   prefs_serp_metrics->RecordSearch(SerpMetricType::kGoogle);
   prefs_serp_metrics->RecordSearch(SerpMetricType::kOther);
   AdvanceClockToNextDay();
@@ -236,7 +236,7 @@ TEST_F(SerpMetricsMigrationTest, DoubleMigrationIsNoOp) {
   ASSERT_TRUE(serp_metrics);
 
   EXPECT_EQ(1U,
-            serp_metrics->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(1U,
             serp_metrics->GetSearchCountForYesterday(SerpMetricType::kGoogle));
   EXPECT_EQ(1U,
@@ -248,7 +248,7 @@ TEST_F(SerpMetricsMigrationTest, DoubleMigrationIsNoOp) {
                                              profile_attributes_entry());
 
   EXPECT_EQ(1U,
-            serp_metrics->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(1U,
             serp_metrics->GetSearchCountForYesterday(SerpMetricType::kGoogle));
   EXPECT_EQ(1U,

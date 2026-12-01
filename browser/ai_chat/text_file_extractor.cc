@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ai_chat/text_file_extractor.h"
+#include "crux/browser/ai_chat/text_file_extractor.h"
 
 #include <utility>
 
@@ -44,7 +44,7 @@ void TextFileExtractor::OnDocumentReady() {
       u"document.body.innerText",
       base::BindOnce(&TextFileExtractor::OnTextExtracted,
                      weak_ptr_factory_.GetWeakPtr()),
-      ISOLATED_WORLD_ID_BRAVE_INTERNAL);
+      ISOLATED_WORLD_ID_CRUX_INTERNAL);
 }
 
 void TextFileExtractor::OnTextExtracted(base::Value result) {

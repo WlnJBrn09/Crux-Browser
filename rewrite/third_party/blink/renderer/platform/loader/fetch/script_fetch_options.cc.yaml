@@ -13,9 +13,9 @@ substitutions:
         (FetchParameters ScriptFetchOptions::CreateFetchParameters\((?:(?!\n\}\n).)*?\n)(  return params;\n\})
       re_flags: [DOTALL]
       replace: |-
-        \1#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+        \1#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
           params.MutableOptions().initiator_info.dom_node_id = dom_node_id_;
           params.MutableOptions().initiator_info.parent_script_id = parent_script_id_;
-        #endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+        #endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 
         \2

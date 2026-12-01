@@ -14,17 +14,17 @@
 
 namespace {
 
-constexpr char kBraveStubSessionTag[] = "brave_stub_more_session_tag";
-constexpr char kBraveSyncedTabsUrl[] = "brave://history/syncedTabs";
+constexpr char kCruxStubSessionTag[] = "crux_stub_more_session_tag";
+constexpr char kCruxSyncedTabsUrl[] = "crux://history/syncedTabs";
 
 }  //  namespace
 
-#include "brave/browser/ui/toolbar/brave_recent_tabs_sub_menu_model.h"
+#include "crux/browser/ui/toolbar/crux_recent_tabs_sub_menu_model.h"
 
 #include <chrome/browser/ui/tabs/recent_tabs_sub_menu_model.cc>
 
-// Methods of BraveRecentTabsSubMenuModel are implemented below instead of
-// brave_recent_tabs_sub_menu_model.cc to have the access to functions in
+// Methods of CruxRecentTabsSubMenuModel are implemented below instead of
+// crux_recent_tabs_sub_menu_model.cc to have the access to functions in
 // anonymous namespace in recent_tabs_sub_menu_model.cc
 void RecentTabsSubMenuModel::MaybeAppendOverflowStubTab(
     std::vector<const sessions::SessionTab*>& tabs_in_session,
@@ -39,31 +39,31 @@ void RecentTabsSubMenuModel::MaybeAppendOverflowStubTab(
     sessions::SerializedNavigationEntry stub_nav_entry;
     stub_nav_entry.set_title(
         l10n_util::GetStringUTF16(IDS_OPEN_MORE_OTHER_DEVICES_SESSIONS));
-    stub_nav_entry.set_virtual_url(GURL(kBraveSyncedTabsUrl));
+    stub_nav_entry.set_virtual_url(GURL(kCruxSyncedTabsUrl));
     stub_tab_->navigations.push_back(stub_nav_entry);
     stub_tab_->tab_id = SessionID::NewUnique();
   }
   tabs_in_session[max_tabs_to_show] = stub_tab_.get();
-  BuildOtherDevicesTabItem(device_menu_model, kBraveStubSessionTag,
+  BuildOtherDevicesTabItem(device_menu_model, kCruxStubSessionTag,
                            *tabs_in_session[max_tabs_to_show]);
 }
 
-BraveRecentTabsSubMenuModel::BraveRecentTabsSubMenuModel(
+CruxRecentTabsSubMenuModel::CruxRecentTabsSubMenuModel(
     ui::AcceleratorProvider* accelerator_provider,
     BrowserWindowInterface* browser)
     : RecentTabsSubMenuModel(accelerator_provider, browser) {}
 
-BraveRecentTabsSubMenuModel::~BraveRecentTabsSubMenuModel() {}
+CruxRecentTabsSubMenuModel::~CruxRecentTabsSubMenuModel() {}
 
-void BraveRecentTabsSubMenuModel::ExecuteCommand(int command_id,
+void CruxRecentTabsSubMenuModel::ExecuteCommand(int command_id,
                                                  int event_flags) {
   if (IsCommandType(CommandType::Tab, command_id)) {
     const TabItems& tab_items = *GetTabVectorForCommandId(command_id);
     const TabItem& item = tab_items.at(command_id);
     DCHECK(item.tab_id.is_valid() && item.url.is_valid());
 
-    if (item.session_tag == kBraveStubSessionTag) {
-      ShowSingletonTabOverwritingNTP(browser_, GURL(kBraveSyncedTabsUrl));
+    if (item.session_tag == kCruxStubSessionTag) {
+      ShowSingletonTabOverwritingNTP(browser_, GURL(kCruxSyncedTabsUrl));
       return;
     }
   }

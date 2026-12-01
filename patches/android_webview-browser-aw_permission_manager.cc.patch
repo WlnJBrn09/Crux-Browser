@@ -1,27 +1,27 @@
 diff --git a/android_webview/browser/aw_permission_manager.cc b/android_webview/browser/aw_permission_manager.cc
-index 5f721a88482564baa95133fe37e1c2f3a594b5d7..211d22fd161931407037fceadae40aed7ff17c05 100644
+index 5f721a88482564baa95133fe37e1c2f3a594b5d7..ccc8fd9dfd7ef673c0e9b56a6428746cdae5d4c6 100644
 --- a/android_webview/browser/aw_permission_manager.cc
 +++ b/android_webview/browser/aw_permission_manager.cc
 @@ -446,6 +446,22 @@ void AwPermissionManager::RequestPermissionsFromCurrentDocument(
              permissions[i],
              content::PermissionResult(PermissionStatus::GRANTED));
          break;
-+      case PermissionType::BRAVE_ADS:
-+      case PermissionType::BRAVE_TRACKERS:
-+      case PermissionType::BRAVE_HTTP_UPGRADABLE_RESOURCES:
-+      case PermissionType::BRAVE_FINGERPRINTING_V2:
-+      case PermissionType::BRAVE_SHIELDS:
-+      case PermissionType::BRAVE_REFERRERS:
-+      case PermissionType::BRAVE_COOKIES:
-+      case PermissionType::BRAVE_SPEEDREADER:
-+#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-+      case PermissionType::BRAVE_ETHEREUM:
-+      case PermissionType::BRAVE_SOLANA:
-+      case PermissionType::BRAVE_CARDANO:
-+      case PermissionType::BRAVE_POLKADOT:
++      case PermissionType::CRUX_ADS:
++      case PermissionType::CRUX_TRACKERS:
++      case PermissionType::CRUX_HTTP_UPGRADABLE_RESOURCES:
++      case PermissionType::CRUX_FINGERPRINTING_V2:
++      case PermissionType::CRUX_SHIELDS:
++      case PermissionType::CRUX_REFERRERS:
++      case PermissionType::CRUX_COOKIES:
++      case PermissionType::CRUX_SPEEDREADER:
++#if BUILDFLAG(ENABLE_CRUX_WALLET)
++      case PermissionType::CRUX_ETHEREUM:
++      case PermissionType::CRUX_SOLANA:
++      case PermissionType::CRUX_CARDANO:
++      case PermissionType::CRUX_POLKADOT:
 +#endif
-+      case PermissionType::BRAVE_GOOGLE_SIGN_IN:
-+      case PermissionType::BRAVE_OPEN_AI_CHAT:
++      case PermissionType::CRUX_GOOGLE_SIGN_IN:
++      case PermissionType::CRUX_OPEN_AI_CHAT:
        case PermissionType::NUM:
          NOTREACHED() << "PermissionType::NUM was not expected here.";
      }
@@ -29,22 +29,22 @@ index 5f721a88482564baa95133fe37e1c2f3a594b5d7..211d22fd161931407037fceadae40aed
      case blink::PermissionType::LOCAL_FONTS:
      case blink::PermissionType::NFC:
      case blink::PermissionType::NOTIFICATIONS:
-+    case PermissionType::BRAVE_ADS:
-+    case PermissionType::BRAVE_TRACKERS:
-+    case PermissionType::BRAVE_HTTP_UPGRADABLE_RESOURCES:
-+    case PermissionType::BRAVE_FINGERPRINTING_V2:
-+    case PermissionType::BRAVE_SHIELDS:
-+    case PermissionType::BRAVE_REFERRERS:
-+    case PermissionType::BRAVE_COOKIES:
-+    case PermissionType::BRAVE_SPEEDREADER:
-+#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-+    case PermissionType::BRAVE_ETHEREUM:
-+    case PermissionType::BRAVE_SOLANA:
-+    case PermissionType::BRAVE_CARDANO:
-+    case PermissionType::BRAVE_POLKADOT:
++    case PermissionType::CRUX_ADS:
++    case PermissionType::CRUX_TRACKERS:
++    case PermissionType::CRUX_HTTP_UPGRADABLE_RESOURCES:
++    case PermissionType::CRUX_FINGERPRINTING_V2:
++    case PermissionType::CRUX_SHIELDS:
++    case PermissionType::CRUX_REFERRERS:
++    case PermissionType::CRUX_COOKIES:
++    case PermissionType::CRUX_SPEEDREADER:
++#if BUILDFLAG(ENABLE_CRUX_WALLET)
++    case PermissionType::CRUX_ETHEREUM:
++    case PermissionType::CRUX_SOLANA:
++    case PermissionType::CRUX_CARDANO:
++    case PermissionType::CRUX_POLKADOT:
 +#endif
-+    case PermissionType::BRAVE_GOOGLE_SIGN_IN:
-+    case PermissionType::BRAVE_OPEN_AI_CHAT:
++    case PermissionType::CRUX_GOOGLE_SIGN_IN:
++    case PermissionType::CRUX_OPEN_AI_CHAT:
      case blink::PermissionType::NUM:
      case blink::PermissionType::PAYMENT_HANDLER:
      case blink::PermissionType::PERIODIC_BACKGROUND_SYNC:
@@ -52,22 +52,22 @@ index 5f721a88482564baa95133fe37e1c2f3a594b5d7..211d22fd161931407037fceadae40aed
        case PermissionType::LOOPBACK_NETWORK:
          // There is nothing to cancel so this is simply ignored.
          break;
-+      case PermissionType::BRAVE_ADS:
-+      case PermissionType::BRAVE_TRACKERS:
-+      case PermissionType::BRAVE_HTTP_UPGRADABLE_RESOURCES:
-+      case PermissionType::BRAVE_FINGERPRINTING_V2:
-+      case PermissionType::BRAVE_SHIELDS:
-+      case PermissionType::BRAVE_REFERRERS:
-+      case PermissionType::BRAVE_COOKIES:
-+      case PermissionType::BRAVE_SPEEDREADER:
-+#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-+      case PermissionType::BRAVE_ETHEREUM:
-+      case PermissionType::BRAVE_SOLANA:
-+      case PermissionType::BRAVE_CARDANO:
-+      case PermissionType::BRAVE_POLKADOT:
++      case PermissionType::CRUX_ADS:
++      case PermissionType::CRUX_TRACKERS:
++      case PermissionType::CRUX_HTTP_UPGRADABLE_RESOURCES:
++      case PermissionType::CRUX_FINGERPRINTING_V2:
++      case PermissionType::CRUX_SHIELDS:
++      case PermissionType::CRUX_REFERRERS:
++      case PermissionType::CRUX_COOKIES:
++      case PermissionType::CRUX_SPEEDREADER:
++#if BUILDFLAG(ENABLE_CRUX_WALLET)
++      case PermissionType::CRUX_ETHEREUM:
++      case PermissionType::CRUX_SOLANA:
++      case PermissionType::CRUX_CARDANO:
++      case PermissionType::CRUX_POLKADOT:
 +#endif
-+      case PermissionType::BRAVE_GOOGLE_SIGN_IN:
-+      case PermissionType::BRAVE_OPEN_AI_CHAT:
++      case PermissionType::CRUX_GOOGLE_SIGN_IN:
++      case PermissionType::CRUX_OPEN_AI_CHAT:
        case PermissionType::NUM:
          NOTREACHED() << "PermissionType::NUM was not expected here.";
      }

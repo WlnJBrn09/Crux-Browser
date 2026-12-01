@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |
-      Treat features selected by Brave at compile time as overridden.
+      Treat features selected by Crux at compile time as overridden.
     preempt_function_impl:
       function_name: FeatureList::IsFeatureOverridden
       code: |-

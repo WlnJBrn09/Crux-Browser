@@ -3,17 +3,17 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ai_chat/ai_chat_agent_profile_manager.h"
+#include "crux/browser/ai_chat/ai_chat_agent_profile_manager.h"
 
 #include <string>
 
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/brave_origin/brave_origin_policy_manager.h"
-#include "brave/components/brave_origin/brave_origin_utils.h"
-#include "brave/components/brave_origin/profile_id.h"
-#include "brave/components/constants/brave_constants.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/crux_origin/crux_origin_policy_manager.h"
+#include "crux/components/crux_origin/crux_origin_utils.h"
+#include "crux/components/crux_origin/profile_id.h"
+#include "crux/components/constants/crux_constants.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/profiles/profile_manager.h"
@@ -25,7 +25,7 @@
 #include "chrome/browser/themes/theme_service_factory.h"
 #endif
 
-static_assert(BUILDFLAG(ENABLE_BRAVE_AI_CHAT_AGENT_PROFILE));
+static_assert(BUILDFLAG(ENABLE_CRUX_AI_CHAT_AGENT_PROFILE));
 
 namespace ai_chat {
 
@@ -55,7 +55,7 @@ AIChatAgentProfileManager::~AIChatAgentProfileManager() {
 
 void AIChatAgentProfileManager::OnProfileAdded(
     const base::FilePath& profile_path) {
-  if (profile_path.BaseName().value() == brave::kAIChatAgentProfileDir) {
+  if (profile_path.BaseName().value() == crux::kAIChatAgentProfileDir) {
     // Some actions we might want to do only if the profile is new, but we
     // can't access the Profile here yet. Wait for ProfileManager to call
     // OnProfileAdded(Profile*) and remember it's new.
@@ -68,7 +68,7 @@ void AIChatAgentProfileManager::OnProfileAdded(Profile* profile) {
     return;
   }
 
-  // Brave Origin manages AI Chat as a profile-scoped policy that might default
+  // Crux Origin manages AI Chat as a profile-scoped policy that might default
   // to disabled for newly-created profiles. The agent profile is only ever
   // opened from a source profile that already has AI Chat enabled, so ensure AI
   // Chat is enabled for the agent profile here. This runs every time the agent
@@ -76,11 +76,11 @@ void AIChatAgentProfileManager::OnProfileAdded(Profile* profile) {
   // agent profiles created before this fix shipped with AI Chat left disabled.
   // Without it the agent profile's AIChatService would be null. The value is
   // persisted per profile id in local state.
-  if (brave_origin::IsBraveOriginPurchased()) {
+  if (crux_origin::IsCruxOriginPurchased()) {
     auto* policy_manager =
-        brave_origin::BraveOriginPolicyManager::GetInstance();
+        crux_origin::CruxOriginPolicyManager::GetInstance();
     const std::string profile_id =
-        brave_origin::GetProfileId(profile->GetPath());
+        crux_origin::GetProfileId(profile->GetPath());
     // Only write when it isn't already enabled. OnProfileAdded runs on every
     // agent profile load, and SetPolicyValue() always notifies observers (which
     // triggers a policy refresh), so avoid the redundant notification when the
@@ -88,9 +88,9 @@ void AIChatAgentProfileManager::OnProfileAdded(Profile* profile) {
     // optional<bool> return is for unknown policy keys, not for unset values,
     // so we can safely assume GetPolicyValue will return the set value or the
     // default value itself.
-    if (policy_manager->GetPolicyValue(policy::key::kBraveAIChatEnabled,
+    if (policy_manager->GetPolicyValue(policy::key::kCruxAIChatEnabled,
                                        profile_id) == false) {
-      policy_manager->SetPolicyValue(policy::key::kBraveAIChatEnabled,
+      policy_manager->SetPolicyValue(policy::key::kCruxAIChatEnabled,
                                      /*value=*/true, profile_id);
     }
   }

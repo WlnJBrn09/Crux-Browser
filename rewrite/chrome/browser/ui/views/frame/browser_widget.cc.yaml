@@ -5,9 +5,9 @@
 
 substitutions:
   - description: |-
-      Replace SystemMenuModelBuilder with BraveSystemMenuModelBuilder
+      Replace SystemMenuModelBuilder with CruxSystemMenuModelBuilder
 
-      This will create BraveSystemMenuModelBuilder instead of SystemMenuModelBuilder
+      This will create CruxSystemMenuModelBuilder instead of SystemMenuModelBuilder
     rename_class:
       class_name: SystemMenuModelBuilder
-      rename: BraveSystemMenuModelBuilder
+      rename: CruxSystemMenuModelBuilder

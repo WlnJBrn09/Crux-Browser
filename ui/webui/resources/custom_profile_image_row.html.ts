@@ -3,12 +3,12 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import '//resources/brave/leo.bundle.js'
+import '//resources/crux/leo.bundle.js'
 
 import {loadTimeData} from '//resources/js/load_time_data.js'
 import {html, nothing} from '//resources/lit/v3_0/lit.rollup.js'
 
-import {CustomProfileImageStrings as S} from './brave_generated_resources_webui_strings.js'
+import {CustomProfileImageStrings as S} from './crux_generated_resources_webui_strings.js'
 import type {BrCustomProfileImageRowElement} from './custom_profile_image_row.js'
 
 export function getHtml(this: BrCustomProfileImageRowElement) {

@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_TOR_TOR_CONTROL_H_
-#define BRAVE_COMPONENTS_TOR_TOR_CONTROL_H_
+#ifndef CRUX_COMPONENTS_TOR_TOR_CONTROL_H_
+#define CRUX_COMPONENTS_TOR_TOR_CONTROL_H_
 
 #include <map>
 #include <memory>
@@ -19,7 +19,7 @@
 #include "base/memory/scoped_refptr.h"
 #include "base/memory/weak_ptr.h"
 #include "base/sequence_checker.h"
-#include "brave/components/tor/tor_control_event.h"
+#include "crux/components/tor/tor_control_event.h"
 
 namespace base {
 class SequencedTaskRunner;
@@ -256,4 +256,4 @@ class TorControl {
 
 }  // namespace tor
 
-#endif  // BRAVE_COMPONENTS_TOR_TOR_CONTROL_H_
+#endif  // CRUX_COMPONENTS_TOR_TOR_CONTROL_H_

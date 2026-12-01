@@ -1,0 +1,6 @@
+include_rules = [
+  "+crux/components/crux_origin",
+  "+components/prefs",
+  "+components/search_engines",
+  "+content/public/test",
+]

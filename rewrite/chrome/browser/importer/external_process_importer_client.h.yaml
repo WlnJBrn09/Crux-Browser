@@ -19,7 +19,7 @@ substitutions:
       class_name: ExternalProcessImporterClient
       method_name: CloseMojoHandles
 
-  - description: 'Friend BraveExternalProcessImporterClient'
+  - description: 'Friend CruxExternalProcessImporterClient'
     add_friend:
       class_name: ExternalProcessImporterClient
-      friend_type: class BraveExternalProcessImporterClient
+      friend_type: class CruxExternalProcessImporterClient

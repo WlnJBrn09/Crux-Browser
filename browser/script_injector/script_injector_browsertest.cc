@@ -9,8 +9,8 @@
 #include "base/strings/utf_string_conversions.h"
 #include "base/test/mock_callback.h"
 #include "base/test/test_future.h"
-#include "brave/browser/brave_content_browser_client.h"
-#include "brave/components/script_injector/common/mojom/script_injector.mojom.h"
+#include "crux/browser/crux_content_browser_client.h"
+#include "crux/components/script_injector/common/mojom/script_injector.mojom.h"
 #include "chrome/common/chrome_isolated_world_ids.h"
 #include "chrome/test/base/chrome_test_utils.h"
 #include "chrome/test/base/platform_browser_test.h"
@@ -98,7 +98,7 @@ class ScriptInjectorBrowserTest : public PlatformBrowserTest {
   net::EmbeddedTestServer https_server_;
 
  private:
-  BraveContentBrowserClient client_;
+  CruxContentBrowserClient client_;
   content::ContentMockCertVerifier mock_cert_verifier_;
 };
 
@@ -110,7 +110,7 @@ IN_PROC_BROWSER_TEST_F(ScriptInjectorBrowserTest, InjectScriptAwaitPromise) {
   ASSERT_TRUE(content::NavigateToURL(web_contents(), url));
   auto remote = GetRemote(web_contents()->GetPrimaryMainFrame());
   remote->RequestAsyncExecuteScript(
-      ISOLATED_WORLD_ID_BRAVE_INTERNAL, base::UTF8ToUTF16(std::string(script)),
+      ISOLATED_WORLD_ID_CRUX_INTERNAL, base::UTF8ToUTF16(std::string(script)),
       blink::mojom::UserActivationOption::kDoNotActivate,
       blink::mojom::PromiseResultOption::kAwait, future.GetCallback());
   // Wait until the callback is called.
@@ -128,7 +128,7 @@ IN_PROC_BROWSER_TEST_F(ScriptInjectorBrowserTest, InjectedScriptReturnsDict) {
   ASSERT_TRUE(content::NavigateToURL(web_contents(), url));
   auto remote = GetRemote(web_contents()->GetPrimaryMainFrame());
   remote->RequestAsyncExecuteScript(
-      ISOLATED_WORLD_ID_BRAVE_INTERNAL, base::UTF8ToUTF16(std::string(script)),
+      ISOLATED_WORLD_ID_CRUX_INTERNAL, base::UTF8ToUTF16(std::string(script)),
       blink::mojom::UserActivationOption::kDoNotActivate,
       blink::mojom::PromiseResultOption::kAwait, future.GetCallback());
   base::Value value = future.Take();
@@ -149,7 +149,7 @@ IN_PROC_BROWSER_TEST_F(ScriptInjectorBrowserTest,
   ASSERT_TRUE(content::NavigateToURL(web_contents(), url));
   auto remote = GetRemote(web_contents()->GetPrimaryMainFrame());
   remote->RequestAsyncExecuteScript(
-      ISOLATED_WORLD_ID_BRAVE_INTERNAL, base::UTF8ToUTF16(std::string(script)),
+      ISOLATED_WORLD_ID_CRUX_INTERNAL, base::UTF8ToUTF16(std::string(script)),
       blink::mojom::UserActivationOption::kDoNotActivate,
       blink::mojom::PromiseResultOption::kDoNotWait, std::move(cb));
   // Test will not wait for the promise.

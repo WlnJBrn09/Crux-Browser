@@ -5,16 +5,16 @@
 
 #include <v8/src/builtins/builtins.cc>
 
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH_WEBAPI_PROBES)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH_WEBAPI_PROBES)
 #include "src/api/api-inl.h"
 #include "src/builtins/builtins-inl.h"
 #include "src/builtins/builtins-utils-inl.h"
 #include "src/builtins/builtins-utils.h"
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH_WEBAPI_PROBES)
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH_WEBAPI_PROBES)
 
 namespace v8::internal {
 
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH_WEBAPI_PROBES)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH_WEBAPI_PROBES)
 static std::string ToPageGraphArg(Isolate* isolate, Handle<Object> object) {
 #ifdef OBJECT_PRINT  // Enabled with v8_enable_object_print=true gn arg.
   std::ostringstream stream;
@@ -71,6 +71,6 @@ void ReportBuiltinCallAndResponse(Isolate* isolate,
   isolate->page_graph_delegate()->OnBuiltinCall(context, builtin_name, args,
                                                 result ? &*result : nullptr);
 }
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH_WEBAPI_PROBES)
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH_WEBAPI_PROBES)
 
 }  // namespace v8::internal

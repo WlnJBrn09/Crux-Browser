@@ -49,8 +49,8 @@ export function getHtml(this: TabFocusPageElement) {
       `
     : html`<!--_html_template_start_-->
         <div
-          id="brave-tab-focus"
-          class="brave-tab-focus"
+          id="crux-tab-focus"
+          class="crux-tab-focus"
         >
           <div
             id="header"

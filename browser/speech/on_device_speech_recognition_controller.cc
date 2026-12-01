@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/speech/on_device_speech_recognition_controller.h"
+#include "crux/browser/speech/on_device_speech_recognition_controller.h"
 
 #include <optional>
 #include <string>
@@ -17,12 +17,12 @@
 #include "base/no_destructor.h"
 #include "base/task/sequenced_task_runner.h"
 #include "base/task/thread_pool.h"
-#include "brave/browser/local_ai/background_web_contents_factory.h"
-#include "brave/components/local_ai/core/on_device_speech_locales.h"
-#include "brave/components/local_ai/core/on_device_speech_models_state.h"
-#include "brave/components/local_ai/core/url_constants.h"
-#include "brave/components/local_ai/core/utils.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/local_ai/background_web_contents_factory.h"
+#include "crux/components/local_ai/core/on_device_speech_locales.h"
+#include "crux/components/local_ai/core/on_device_speech_models_state.h"
+#include "crux/components/local_ai/core/url_constants.h"
+#include "crux/components/local_ai/core/utils.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/profiles/profile_manager.h"

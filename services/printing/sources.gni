@@ -3,12 +3,12 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-brave_services_printing_sources = [
-  "//brave/services/printing/pdf_to_bitmap_converter.cc",
-  "//brave/services/printing/pdf_to_bitmap_converter.h",
+crux_services_printing_sources = [
+  "//crux/services/printing/pdf_to_bitmap_converter.cc",
+  "//crux/services/printing/pdf_to_bitmap_converter.h",
 ]
 
-brave_services_printing_deps = [
+crux_services_printing_deps = [
   "//components/discardable_memory/client",
   "//printing:printing_base",
 ]

@@ -8,10 +8,10 @@
 
 #include "base/strings/string_number_conversions.h"
 #include "base/test/values_test_util.h"
-#include "brave/components/json/json_helper.h"
+#include "crux/components/json/json_helper.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
-namespace brave_wallet {
+namespace crux_wallet {
 
 TEST(JsonParser, ConvertUint64ToString) {
   std::string json =
@@ -538,4 +538,4 @@ TEST(JsonParser, ConvertAllNumbersToStringAndRemoveNullValues) {
             base::test::ParseJsonDict(json));
 }
 
-}  // namespace brave_wallet
+}  // namespace crux_wallet

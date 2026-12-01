@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/omnibox/omnibox_result_view.h b/chrome/browser/ui/views/omnibox/omnibox_result_view.h
-index dbcf3ac6ee149301d23177047e6f49bbbc4f2d3f..bfa4b15873f6d3482f2634de9bec502ad2929bc3 100644
+index dbcf3ac6ee149301d23177047e6f49bbbc4f2d3f..75d2ca2e926b435966ec4def678fc00d3e0dc822 100644
 --- a/chrome/browser/ui/views/omnibox/omnibox_result_view.h
 +++ b/chrome/browser/ui/views/omnibox/omnibox_result_view.h
 @@ -59,14 +59,14 @@ class OmniboxResultView : public views::View {
@@ -23,7 +23,7 @@ index dbcf3ac6ee149301d23177047e6f49bbbc4f2d3f..bfa4b15873f6d3482f2634de9bec502a
    void OnThemeChanged() override;
  
   private:
-+  friend class BraveOmniboxResultView;
++  friend class CruxOmniboxResultView;
    FRIEND_TEST_ALL_PREFIXES(OmniboxPopupViewViewsTest, DeleteSuggestion);
    FRIEND_TEST_ALL_PREFIXES(OmniboxResultViewTest, ContextualSecondaryText);
  

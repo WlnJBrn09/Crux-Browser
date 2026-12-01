@@ -4,9 +4,9 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Depend on the Brave notifications java library.
+  - description: Depend on the Crux notifications java library.
     insert_into_list:
       target: java
       list_name: deps
       values:
-        - //brave/browser/notifications/android:brave_java
+        - //crux/browser/notifications/android:crux_java

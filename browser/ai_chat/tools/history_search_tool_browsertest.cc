@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ai_chat/tools/history_search_tool.h"
+#include "crux/browser/ai_chat/tools/history_search_tool.h"
 
 #include <memory>
 #include <optional>
@@ -22,18 +22,18 @@
 #include "base/test/values_test_util.h"
 #include "base/time/time.h"
 #include "base/values.h"
-#include "brave/browser/ai_chat/ai_chat_conversation_ui_browsertest_base.h"
-#include "brave/browser/ai_chat/browser_tool_provider.h"
-#include "brave/components/ai_chat/core/browser/conversation_handler.h"
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer.h"
-#include "brave/components/ai_chat/core/browser/engine/mock_engine_consumer.h"
-#include "brave/components/ai_chat/core/browser/tools/tool_provider.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/history_embeddings/core/history_embeddings_features.h"
-#include "brave/components/history_embeddings/core/history_embeddings_search.h"
-#include "brave/components/history_embeddings/core/vector_database.h"
-#include "brave/components/history_embeddings/test/fake_history_embeddings_search.h"
-#include "brave/components/local_ai/core/pref_names.h"
+#include "crux/browser/ai_chat/ai_chat_conversation_ui_browsertest_base.h"
+#include "crux/browser/ai_chat/browser_tool_provider.h"
+#include "crux/components/ai_chat/core/browser/conversation_handler.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer.h"
+#include "crux/components/ai_chat/core/browser/engine/mock_engine_consumer.h"
+#include "crux/components/ai_chat/core/browser/tools/tool_provider.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/history_embeddings/core/history_embeddings_features.h"
+#include "crux/components/history_embeddings/core/history_embeddings_search.h"
+#include "crux/components/history_embeddings/core/vector_database.h"
+#include "crux/components/history_embeddings/test/fake_history_embeddings_search.h"
+#include "crux/components/local_ai/core/pref_names.h"
 #include "chrome/browser/profiles/profile.h"
 #include "components/history/core/browser/url_row.h"
 #include "components/prefs/pref_service.h"
@@ -76,11 +76,11 @@ class HistorySearchToolBrowserTest
 
   void SetUpOnMainThread() override {
     // IsHistoryEmbeddingsEnabledForProfile gates the tool on both the
-    // brave-history-embeddings feature flag and a Brave-owned pref. Enable
+    // crux-history-embeddings feature flag and a Crux-owned pref. Enable
     // the pref so BrowserToolProvider::CreateTools actually constructs the
     // HistorySearchTool we're exercising here.
     browser()->GetProfile()->GetPrefs()->SetBoolean(
-        local_ai::prefs::kBraveHistoryEmbeddingsEnabled, true);
+        local_ai::prefs::kCruxHistoryEmbeddingsEnabled, true);
     AIChatConversationUIBrowserTestBase::SetUpOnMainThread();
   }
 

@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/associated_content_driver.h"
+#include "crux/components/ai_chat/core/browser/associated_content_driver.h"
 
 #include <optional>
 #include <string_view>
@@ -18,9 +18,9 @@
 #include "base/test/task_environment.h"
 #include "base/test/test_future.h"
 #include "base/test/values_test_util.h"
-#include "brave/components/ai_chat/core/browser/conversation_handler.h"
-#include "brave/components/ai_chat/core/browser/types.h"
-#include "brave/components/ai_chat/core/common/mojom/page_content_extractor.mojom.h"
+#include "crux/components/ai_chat/core/browser/conversation_handler.h"
+#include "crux/components/ai_chat/core/browser/types.h"
+#include "crux/components/ai_chat/core/common/mojom/page_content_extractor.mojom.h"
 #include "services/network/public/cpp/resource_request.h"
 #include "services/network/public/cpp/shared_url_loader_factory.h"
 #include "services/network/public/cpp/weak_wrapper_shared_url_loader_factory.h"
@@ -145,9 +145,9 @@ TEST_F(AssociatedContentDriverUnitTest, GetStagedEntriesFromContent) {
 }
 
 TEST_F(AssociatedContentDriverUnitTest,
-       GetStagedEntriesFromContent_NotBraveSearchSERP) {
+       GetStagedEntriesFromContent_NotCruxSearchSERP) {
   SetSearchQuerySummaryInterceptor(true);
-  // Fetch should not be called if page URL is not Brave Search SERP, staged
+  // Fetch should not be called if page URL is not Crux Search SERP, staged
   // query and summary will be cleared.
   associated_content_driver_->SetUrl(GURL("https://search.brave.com"));
   EXPECT_CALL(*associated_content_driver_, GetSearchSummarizerKey).Times(0);

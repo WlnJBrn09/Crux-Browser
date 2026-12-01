@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/misc_metrics/menu_metrics.h"
+#include "crux/components/misc_metrics/menu_metrics.h"
 
 #include <algorithm>
 
@@ -12,8 +12,8 @@
 #include "base/notreached.h"
 #include "base/time/time.h"
 #include "base/values.h"
-#include "brave/components/misc_metrics/pref_names.h"
-#include "brave/components/p3a_utils/bucket.h"
+#include "crux/components/misc_metrics/pref_names.h"
+#include "crux/components/p3a_utils/bucket.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/pref_service.h"
 #include "components/prefs/scoped_user_pref_update.h"
@@ -23,7 +23,7 @@ namespace misc_metrics {
 namespace {
 
 constexpr char kTabWindowPrefKey[] = "tab_window";
-constexpr char kBraveFeaturesPrefKey[] = "brave_features";
+constexpr char kCruxFeaturesPrefKey[] = "crux_features";
 constexpr char kBrowserViewsPrefKey[] = "browser_views";
 
 constexpr base::TimeDelta kUpdateInterval = base::Days(1);
@@ -34,8 +34,8 @@ const char* GetMenuGroupPrefKey(MenuGroup group) {
   switch (group) {
     case MenuGroup::kTabWindow:
       return kTabWindowPrefKey;
-    case MenuGroup::kBraveFeatures:
-      return kBraveFeaturesPrefKey;
+    case MenuGroup::kCruxFeatures:
+      return kCruxFeaturesPrefKey;
     case MenuGroup::kBrowserViews:
       return kBrowserViewsPrefKey;
   }
@@ -86,9 +86,9 @@ void MenuMetrics::RecordMenuGroupAction(MenuGroup group) {
     if (result->first == kTabWindowPrefKey) {
       histogram_value = 0;
       current_max_group_ = std::make_pair(MenuGroup::kTabWindow, 0);
-    } else if (result->first == kBraveFeaturesPrefKey) {
+    } else if (result->first == kCruxFeaturesPrefKey) {
       histogram_value = 1;
-      current_max_group_ = std::make_pair(MenuGroup::kBraveFeatures, 1);
+      current_max_group_ = std::make_pair(MenuGroup::kCruxFeatures, 1);
     } else if (result->first == kBrowserViewsPrefKey) {
       histogram_value = 2;
       current_max_group_ = std::make_pair(MenuGroup::kBrowserViews, 2);

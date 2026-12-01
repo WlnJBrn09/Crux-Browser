@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_MISC_METRICS_AUTOFILL_METRICS_H_
-#define BRAVE_COMPONENTS_MISC_METRICS_AUTOFILL_METRICS_H_
+#ifndef CRUX_COMPONENTS_MISC_METRICS_AUTOFILL_METRICS_H_
+#define CRUX_COMPONENTS_MISC_METRICS_AUTOFILL_METRICS_H_
 
 #include "base/memory/raw_ptr.h"
 #include "base/scoped_observation.h"
@@ -17,7 +17,7 @@ class PersonalDataManager;
 namespace misc_metrics {
 
 inline constexpr char kPaymentMethodPresentHistogramName[] =
-    "Brave.Autofill.PaymentMethodPresent";
+    "Crux.Autofill.PaymentMethodPresent";
 
 // Reports broad metrics regarding autofill settings.
 // Currently this reports a simple boolean metric regarding
@@ -44,4 +44,4 @@ class AutofillMetrics : public autofill::PersonalDataManagerObserver {
 
 }  // namespace misc_metrics
 
-#endif  // BRAVE_COMPONENTS_MISC_METRICS_AUTOFILL_METRICS_H_
+#endif  // CRUX_COMPONENTS_MISC_METRICS_AUTOFILL_METRICS_H_

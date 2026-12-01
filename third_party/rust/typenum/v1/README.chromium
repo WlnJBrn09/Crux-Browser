@@ -3,7 +3,7 @@ URL: https://crates.io/crates/typenum
 Version: 1.20.1
 Revision: 0db9a0f731981f29266b63586c29fa07e4477b1a
 License: Apache-2.0
-License File: //brave/third_party/rust/chromium_crates_io/vendor/typenum-v1/LICENSE-APACHE
+License File: //crux/third_party/rust/chromium_crates_io/vendor/typenum-v1/LICENSE-APACHE
 Shipped: yes
 Security Critical: yes
 

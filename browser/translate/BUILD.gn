@@ -7,10 +7,10 @@ import("//extensions/buildflags/buildflags.gni")
 
 source_set("translate") {
   sources = [
-    "brave_translate_prefs_migration.cc",
-    "brave_translate_prefs_migration.h",
-    "brave_translate_utils.cc",
-    "brave_translate_utils.h",
+    "crux_translate_prefs_migration.cc",
+    "crux_translate_prefs_migration.h",
+    "crux_translate_utils.cc",
+    "crux_translate_utils.h",
   ]
 
   deps = [
@@ -23,7 +23,7 @@ source_set("translate") {
 
   # //chrome/browser/profiles:profile privately depends on //extensions/browser
   # on any config where enable_extensions_core is on (e.g. Android), so
-  # brave_translate_utils.cc's #include of extensions/browser and
+  # crux_translate_utils.cc's #include of extensions/browser and
   # extensions/common headers needs a direct dep here too, even though the
   # code they guard is still ENABLE_EXTENSIONS-only (dead on Android for now).
   if (enable_extensions_core) {

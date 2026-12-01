@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_WEBCOMPAT_REPORTER_BROWSER_WEBCOMPAT_REPORTER_SERVICE_DELEGATE_BASE_H_
-#define BRAVE_COMPONENTS_WEBCOMPAT_REPORTER_BROWSER_WEBCOMPAT_REPORTER_SERVICE_DELEGATE_BASE_H_
+#ifndef CRUX_COMPONENTS_WEBCOMPAT_REPORTER_BROWSER_WEBCOMPAT_REPORTER_SERVICE_DELEGATE_BASE_H_
+#define CRUX_COMPONENTS_WEBCOMPAT_REPORTER_BROWSER_WEBCOMPAT_REPORTER_SERVICE_DELEGATE_BASE_H_
 
 #include <vector>
 
-#include "brave/components/webcompat_reporter/browser/webcompat_reporter_service.h"
+#include "crux/components/webcompat_reporter/browser/webcompat_reporter_service.h"
 
 namespace component_updater {
 class ComponentUpdateService;
@@ -37,4 +37,4 @@ class WebcompatReporterServiceDelegateBase : public WebCompatServiceDelegate {
 
 }  // namespace webcompat_reporter
 
-#endif  // BRAVE_COMPONENTS_WEBCOMPAT_REPORTER_BROWSER_WEBCOMPAT_REPORTER_SERVICE_DELEGATE_BASE_H_
+#endif  // CRUX_COMPONENTS_WEBCOMPAT_REPORTER_BROWSER_WEBCOMPAT_REPORTER_SERVICE_DELEGATE_BASE_H_

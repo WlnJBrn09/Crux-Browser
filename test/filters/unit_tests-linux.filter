@@ -11,7 +11,7 @@
 
 # These fail because OsIntegrationTestOverride::GetShortcutPath and
 # OsIntegrationTestOverride::IsRunOnOsLoginEnabled on Linux hard-codes "chrome-"
-# into the shortcut name but our shortcut starts with "brave-".
+# into the shortcut name but our shortcut starts with "crux-".
 -All/ShortcutSubManagerExecuteTest.*
 -ApplyManifestMigrationCommandTest.*
 -RunOnOsLoginSubManagerExecuteTest.*
@@ -20,14 +20,14 @@
 -InstallAppLocallyCommandTest.BasicBehavior
 -WebAppPolicyForceUnregistrationTest.*
 
-# These fail because Brave intentionally sets kColorOmniboxIconBackground to
-# transparent (brave_color_mixer.cc), while upstream expects the chip background
+# These fail because Crux intentionally sets kColorOmniboxIconBackground to
+# transparent (crux_color_mixer.cc), while upstream expects the chip background
 # to equal kColorToolbar and be readable against it
 -NativeChromeColorMixerLinuxChipTest.DarkToolbarDarkModeReadable
 -NativeChromeColorMixerLinuxChipTest.LightToolbarLightModeReadable
 
-# These expect `chrome-` launcher and icon names, but Brave's executable name
-# gives `brave-` ones.
+# These expect `chrome-` launcher and icon names, but Crux's executable name
+# gives `crux-` ones.
 -All/WebAppShortcutLinuxSnapTest.CreateUpdateAndDeleteShortcuts/*
 -All/WebAppShortcutLinuxTest.*
 

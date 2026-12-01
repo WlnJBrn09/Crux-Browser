@@ -1,7 +1,7 @@
 include_rules = [
   "!content/public",
   "+components/component_updater",
-  "+brave/components/history_embeddings/core/history_embeddings_features.h",
+  "+crux/components/history_embeddings/core/history_embeddings_features.h",
   "+components/keyed_service/core",
   "+components/prefs",
   "+components/update_client",

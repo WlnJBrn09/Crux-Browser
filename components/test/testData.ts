@@ -4,7 +4,7 @@
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
 // Initial state
-import { defaultState as adblockData } from '../../components/brave_adblock_ui/storage'
+import { defaultState as adblockData } from '../../components/crux_adblock_ui/storage'
 
 export class ChromeEvent {
   listeners: Array<() => void>
@@ -165,7 +165,7 @@ export const getMockChrome = () => {
 export const getMockLoadTimeData = () => {
   return {
     getString(key) {
-      if (key === 'braveWalletLedgerBridgeUrl') {
+      if (key === 'cruxWalletLedgerBridgeUrl') {
         return 'chrome-untrusted://ledger-bridge'
       }
       return key

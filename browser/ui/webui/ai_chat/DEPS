@@ -1,4 +1,4 @@
 include_rules = [
-  "+brave/components/ai_chat/resources",
-  "+brave/components/screenshot/core/browser",
+  "+crux/components/ai_chat/resources",
+  "+crux/components/screenshot/core/browser",
 ]

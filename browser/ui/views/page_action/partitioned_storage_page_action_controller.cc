@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/views/page_action/partitioned_storage_page_action_controller.h"
+#include "crux/browser/ui/views/page_action/partitioned_storage_page_action_controller.h"
 
 #include <memory>
 #include <optional>
@@ -13,14 +13,14 @@
 #include "base/check_deref.h"
 #include "base/functional/bind.h"
 #include "base/strings/utf_string_conversions.h"
-#include "brave/browser/containers/containers_service_factory.h"
-#include "brave/browser/ui/containers/container_model.h"
-#include "brave/browser/ui/containers/containers_icon_generator.h"
-#include "brave/browser/ui/containers/containers_menu_model.h"
-#include "brave/browser/ui/tabs/containers_tab_menu_model_delegate.h"
-#include "brave/components/containers/content/browser/storage_partition_utils.h"
-#include "brave/components/containers/core/browser/containers_service.h"
-#include "brave/components/containers/core/common/features.h"
+#include "crux/browser/containers/containers_service_factory.h"
+#include "crux/browser/ui/containers/container_model.h"
+#include "crux/browser/ui/containers/containers_icon_generator.h"
+#include "crux/browser/ui/containers/containers_menu_model.h"
+#include "crux/browser/ui/tabs/containers_tab_menu_model_delegate.h"
+#include "crux/components/containers/content/browser/storage_partition_utils.h"
+#include "crux/components/containers/core/browser/containers_service.h"
+#include "crux/components/containers/core/common/features.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/actions/chrome_action_id.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
@@ -156,7 +156,7 @@ void PartitionedStoragePageActionController::ExecuteAction(
   }
 
   containers_menu_delegate_ =
-      std::make_unique<brave::ContainersTabMenuModelDelegate>(
+      std::make_unique<crux::ContainersTabMenuModelDelegate>(
           bwi, std::vector<tabs::TabHandle>{tab_->GetHandle()});
   containers_menu_model_ = std::make_unique<containers::ContainersMenuModel>(
       *containers_menu_delegate_, *service);

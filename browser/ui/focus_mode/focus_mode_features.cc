@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/focus_mode/focus_mode_features.h"
+#include "crux/browser/ui/focus_mode/focus_mode_features.h"
 
 #include <array>
 
@@ -21,11 +21,11 @@ constexpr auto kFocusModeUrlDisplayOptions =
 
 }  // namespace
 
-BASE_FEATURE(kBraveFocusMode, base::FEATURE_ENABLED_BY_DEFAULT);
+BASE_FEATURE(kCruxFocusMode, base::FEATURE_ENABLED_BY_DEFAULT);
 
 BASE_FEATURE_ENUM_PARAM(FocusModeUrlDisplay,
                         kFocusModeUrlDisplay,
-                        &kBraveFocusMode,
+                        &kCruxFocusMode,
                         FocusModeUrlDisplay::kMiniToolbar,
                         kFocusModeUrlDisplayOptions);
 

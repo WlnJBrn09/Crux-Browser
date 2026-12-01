@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_DIALOG_FOOTNOTE_UTILS_H_
-#define BRAVE_BROWSER_UI_VIEWS_DIALOG_FOOTNOTE_UTILS_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_DIALOG_FOOTNOTE_UTILS_H_
+#define CRUX_BROWSER_UI_VIEWS_DIALOG_FOOTNOTE_UTILS_H_
 
 #include <memory>
 #include <string>
@@ -27,4 +27,4 @@ std::unique_ptr<StyledLabel> CreateStyledLabelForDialogFootnote(
 
 }  // namespace views
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_DIALOG_FOOTNOTE_UTILS_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_DIALOG_FOOTNOTE_UTILS_H_

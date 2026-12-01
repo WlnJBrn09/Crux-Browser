@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/importer/importer_uma.cc b/chrome/browser/importer/importer_uma.cc
-index d50675a79eb60f86b0278934884add02407a725a..61a0397c8ac0fc72d5b3c74a7b187d14b9f0becf 100644
+index d50675a79eb60f86b0278934884add02407a725a..7ff95193d2410d5991f6d5b90268e226abc8f771 100644
 --- a/chrome/browser/importer/importer_uma.cc
 +++ b/chrome/browser/importer/importer_uma.cc
 @@ -37,6 +37,14 @@ void LogImporterUseToMetrics(const std::string& metric_postfix,
@@ -12,7 +12,7 @@ index d50675a79eb60f86b0278934884add02407a725a..61a0397c8ac0fc72d5b3c74a7b187d14
 +    case user_data_importer::TYPE_OPERA:
 +    case user_data_importer::TYPE_YANDEX:
 +    case user_data_importer::TYPE_WHALE:
-+    case user_data_importer::TYPE_BRAVE:
++    case user_data_importer::TYPE_CRUX:
 +      break;
      case user_data_importer::TYPE_UNKNOWN:
        metrics_type = IMPORTER_METRICS_UNKNOWN;

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/tabs/tree_tab_view_utils.h"
+#include "crux/browser/ui/views/tabs/tree_tab_view_utils.h"
 
 #include <algorithm>
 #include <functional>
@@ -13,10 +13,10 @@
 #include "base/functional/bind.h"
 #include "base/location.h"
 #include "base/task/single_thread_task_runner.h"
-#include "brave/browser/ui/tabs/brave_tab_strip_model.h"
-#include "brave/components/tabs/public/tree_tab_node.h"
-#include "brave/components/tabs/public/tree_tab_node_tab_collection.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/ui/tabs/crux_tab_strip_model.h"
+#include "crux/components/tabs/public/tree_tab_node.h"
+#include "crux/components/tabs/public/tree_tab_node_tab_collection.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/layout_constants.h"
 #include "chrome/browser/ui/views/tabs/common/split_tab_view.h"
@@ -34,7 +34,7 @@ namespace tree_tab_view_utils {
 
 namespace {
 
-// Same as the indentation of Brave's own vertical tab strip.
+// Same as the indentation of Crux's own vertical tab strip.
 constexpr int kOffsetPerLevel = 20;
 
 void AppendUnwrappedChildren(
@@ -118,15 +118,15 @@ const tabs::TreeTabNode* GetTreeTabNodeForTab(const tabs::TabInterface* tab) {
   return tab ? GetTreeTabNode(tabs::ConstChildPtr(tab)) : nullptr;
 }
 
-BraveTabStripModel* GetBraveTabStripModel(tabs::TabInterface* tab) {
+CruxTabStripModel* GetCruxTabStripModel(tabs::TabInterface* tab) {
   if (!tab) {
     return nullptr;
   }
 
   BrowserWindowInterface* browser =
       tab ? tab->GetBrowserWindowInterface() : nullptr;
-  // Tree tab nodes only exist with BraveTabStripModel.
-  return browser ? static_cast<BraveTabStripModel*>(browser->GetTabStripModel())
+  // Tree tab nodes only exist with CruxTabStripModel.
+  return browser ? static_cast<CruxTabStripModel*>(browser->GetTabStripModel())
                  : nullptr;
 }
 
@@ -189,7 +189,7 @@ std::u16string GetTreeTabToggleButtonLabel(const tabs::TabInterface* tab) {
 
 void ToggleTreeTabNodeCollapsed(tabs::TabInterface* tab) {
   const tabs::TreeTabNode* node = GetTreeTabNodeForTab(tab);
-  BraveTabStripModel* model = GetBraveTabStripModel(tab);
+  CruxTabStripModel* model = GetCruxTabStripModel(tab);
   if (!node || !model) {
     return;
   }
@@ -204,7 +204,7 @@ void ExpandCollapsedTreeTabAncestors(tabs::TabInterface* tab) {
   // |tab| could be in a split or a group wrapped by a tree tab node.
   tabs::TreeTabNodeTabCollection* tree_node_collection =
       tabs::TreeTabNodeTabCollection::GetNearestTreeTabNodeCollection(tab);
-  BraveTabStripModel* model = GetBraveTabStripModel(tab);
+  CruxTabStripModel* model = GetCruxTabStripModel(tab);
   if (!tree_node_collection || !model) {
     return;
   }

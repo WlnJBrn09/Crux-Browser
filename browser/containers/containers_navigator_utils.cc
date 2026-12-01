@@ -3,17 +3,17 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/containers/containers_navigator_utils.h"
+#include "crux/browser/containers/containers_navigator_utils.h"
 
 #include <optional>
 
-#include "brave/browser/containers/container_specifier_utils.h"
-#include "brave/browser/containers/containers_service_factory.h"
-#include "brave/components/containers/content/browser/storage_partition_utils.h"
-#include "brave/components/containers/core/browser/container_specifier.h"
-#include "brave/components/containers/core/browser/containers_service.h"
-#include "brave/components/containers/core/common/features.h"
-#include "brave/components/containers/core/mojom/containers.mojom.h"
+#include "crux/browser/containers/container_specifier_utils.h"
+#include "crux/browser/containers/containers_service_factory.h"
+#include "crux/components/containers/content/browser/storage_partition_utils.h"
+#include "crux/components/containers/core/browser/container_specifier.h"
+#include "crux/components/containers/core/browser/containers_service.h"
+#include "crux/components/containers/core/common/features.h"
+#include "crux/components/containers/core/mojom/containers.mojom.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_tabstrip.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"

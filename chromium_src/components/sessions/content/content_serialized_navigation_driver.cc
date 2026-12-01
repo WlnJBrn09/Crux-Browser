@@ -7,14 +7,14 @@
 
 #include <string>
 
-#include "brave/components/containers/buildflags/buildflags.h"
+#include "crux/components/containers/buildflags/buildflags.h"
 #include "components/sessions/core/serialized_navigation_entry.h"
 #include "content/public/common/url_constants.h"
 #include "url/gurl.h"
 
 #if BUILDFLAG(ENABLE_CONTAINERS)
-#include "brave/components/containers/content/browser/session_utils.h"
-#include "brave/components/containers/core/common/features.h"
+#include "crux/components/containers/content/browser/session_utils.h"
+#include "crux/components/containers/core/common/features.h"
 #endif  // BUILDFLAG(ENABLE_CONTAINERS)
 
 #define GetSanitizedPageStateForPickle \
@@ -66,9 +66,9 @@ void ContentSerializedNavigationDriver::Sanitize(
     SerializedNavigationEntry* navigation) const {
   Sanitize_ChromiumImpl(navigation);
 
-  // Restore previous saved urls with brave:// scheme as chrome://
+  // Restore previous saved urls with crux:// scheme as chrome://
   const auto& virtual_url = navigation->virtual_url();
-  if (virtual_url.SchemeIs(content::kBraveUIScheme)) {
+  if (virtual_url.SchemeIs(content::kCruxUIScheme)) {
     GURL::Replacements replacements;
     replacements.SetSchemeStr(content::kChromeUIScheme);
     navigation->set_virtual_url(virtual_url.ReplaceComponents(replacements));

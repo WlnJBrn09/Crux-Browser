@@ -3,8 +3,8 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Run `include-what-you-use` across the Brave paths enabled in
-`brave/build/include_what_you_use_paths.cfg`.
+"""Run `include-what-you-use` across the Crux paths enabled in
+`crux/build/include_what_you_use_paths.cfg`.
 
 What this script does:
 
@@ -12,7 +12,7 @@ What this script does:
      the helpers behind Chromium's `tools/clang/scripts/generate_compdb.py`
      (`tools/clang/pylib/clang/compile_db.py`).  Building must already be
      done in that directory.
-  2. Reads `brave/build/include_what_you_use_paths.cfg` and filters the
+  2. Reads `crux/build/include_what_you_use_paths.cfg` and filters the
      compile DB down to entries whose source files fall under enabled paths.
   3. Writes the filtered DB to `<out>/iwyu_compile_commands.json` and invokes
      `iwyu_tool.py` against it with `IWYU_BINARY` pointed at the IWYU binary
@@ -20,9 +20,9 @@ What this script does:
 
 Prerequisites:
 
-  * `brave/tools/cr/iwyu/build_iwyu.py` has been run, producing the IWYU
+  * `crux/tools/cr/iwyu/build_iwyu.py` has been run, producing the IWYU
     binary at `<src>/out/iwyu/tools/clang/third_party/llvm/build/bin/`.
-  * The Brave build directory passed via `--out` has been built (so that
+  * The Crux build directory passed via `--out` has been built (so that
     `build.ninja` and any generated headers exist).
 """
 
@@ -71,9 +71,9 @@ IWYU_TOOL: Path = _IWYU_OUT_DIR / 'iwyu' / 'iwyu_tool.py'
 # place.  Lives alongside iwyu_tool.py in the same IWYU clone.
 FIX_INCLUDES: Path = _IWYU_OUT_DIR / 'iwyu' / 'fix_includes.py'
 
-# Brave-managed path filter file.  See module docstring.
+# Crux-managed path filter file.  See module docstring.
 PATHS_FILE: Path = (
-    repository.brave.root / 'build' / 'include_what_you_use_paths.cfg'
+    repository.crux.root / 'build' / 'include_what_you_use_paths.cfg'
 )
 
 # IWYU mapping file: remaps libc++ private detail headers (e.g.
@@ -82,10 +82,10 @@ PATHS_FILE: Path = (
 # is independent of each compile DB entry's cwd. A comment-stripped copy
 # is written under `--out` at run time and fed to iwyu_tool (see main).
 MAPPINGS_FILE: Path = (
-    repository.brave.root / 'build' / 'include_what_you_use_mappings.json5'
+    repository.crux.root / 'build' / 'include_what_you_use_mappings.json5'
 )
 
-# Headers we never want to see in Brave's source after IWYU.
+# Headers we never want to see in Crux's source after IWYU.
 BLACKHOLE_INCLUDES: frozenset[str] = frozenset(
     [
         '<new>',
@@ -104,7 +104,7 @@ def parse_paths_file(path: Path) -> list[tuple[str, str]]:
     Each non-blank, non-comment line is either `+<path>/` (enable) or
     `-<path>/` (disable).  Trailing `#` comments are stripped.  Paths are
     normalised to end with `/` so prefix matching is unambiguous (e.g.
-    `brave/browser/` does not match `brave/browser_other/foo.cc`).
+    `crux/browser/` does not match `crux/browser_other/foo.cc`).
     """
     rules: list[tuple[str, str]] = []
     text = path.read_bytes().decode('utf-8')
@@ -150,18 +150,18 @@ def blackhole_unwanted_includes() -> None:
 
     Runs after `pnpm run format` to clean up includes IWYU/fix_includes
     re-added that we never want.  Files to scan are taken from
-    `git diff --name-only` against brave-core's HEAD, so only the files
+    `git diff --name-only` against crux-core's HEAD, so only the files
     the pipeline actually touched get rewritten.
 
     Lines containing `IWYU pragma:` are preserved verbatim so callers can
     defend a specific include with `// IWYU pragma: keep`.
     """
     diff = terminal.run_git(
-        '-C', str(repository.brave.root), 'diff', '--name-only'
+        '-C', str(repository.crux.root), 'diff', '--name-only'
     )
     files = diff.splitlines() if diff else []
     for rel in files:
-        target = repository.brave.root / rel
+        target = repository.crux.root / rel
         if not target.is_file():
             continue
         text = target.read_bytes().decode('utf-8')
@@ -183,13 +183,13 @@ def blackhole_unwanted_includes() -> None:
 
 def main():
     parser = argparse.ArgumentParser(
-        description='Run IWYU on enabled Brave paths against an existing '
-        'Brave build directory.'
+        description='Run IWYU on enabled Crux paths against an existing '
+        'Crux build directory.'
     )
     parser.add_argument(
         '--out',
         required=True,
-        help='Brave build directory, relative to Chromium\'s src/ '
+        help='Crux build directory, relative to Chromium\'s src/ '
         '(e.g. `out/Component`).',
     )
     parser.add_argument(
@@ -206,17 +206,17 @@ def main():
     if not IWYU_BINARY.exists():
         raise RuntimeError(
             f'IWYU binary not found at {IWYU_BINARY}. '
-            f'Run brave/tools/cr/iwyu/build_iwyu.py first.'
+            f'Run crux/tools/cr/iwyu/build_iwyu.py first.'
         )
     if not IWYU_TOOL.exists():
         raise RuntimeError(
             f'iwyu_tool.py not found at {IWYU_TOOL}. '
-            f'Run brave/tools/cr/iwyu/build_iwyu.py first.'
+            f'Run crux/tools/cr/iwyu/build_iwyu.py first.'
         )
     if not FIX_INCLUDES.exists():
         raise RuntimeError(
             f'fix_includes.py not found at {FIX_INCLUDES}. '
-            f'Run brave/tools/cr/iwyu/build_iwyu.py first.'
+            f'Run crux/tools/cr/iwyu/build_iwyu.py first.'
         )
     if not MAPPINGS_FILE.exists():
         raise RuntimeError(f'IWYU mapping file not found at {MAPPINGS_FILE}.')
@@ -313,7 +313,7 @@ def main():
     #
     # The filenames in the report are relative to each compile DB entry's
     # `directory` field, which for a Chromium-style build is the build dir
-    # (e.g. `../../brave/common/importer/foo.cc` rooted at `out/<config>`).
+    # (e.g. `../../crux/common/importer/foo.cc` rooted at `out/<config>`).
     # Run fix_includes.py with cwd=<build dir> so those paths resolve.
     logging.info('Applying suggestions via fix_includes.py')
     # FIX_INCLUDES is cwd-relative (via repository.chromium.root); absolutise

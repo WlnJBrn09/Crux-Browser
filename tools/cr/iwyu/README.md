@@ -1,13 +1,13 @@
-# Brave IWYU tooling
+# Crux IWYU tooling
 
 Two scripts that drive [include-what-you-use](https://include-what-you-use.org/)
-over Brave sources:
+over Crux sources:
 
 - `build_iwyu.py` — builds the IWYU binary against Chromium's pinned Clang.
-- `run_iwyu.py` — runs IWYU against an existing Brave build dir and applies the
+- `run_iwyu.py` — runs IWYU against an existing Crux build dir and applies the
   suggested include fixes in place.
 
-IWYU is **not** part of the normal Brave build; run these scripts on demand.
+IWYU is **not** part of the normal Crux build; run these scripts on demand.
 
 ## One-time setup: build IWYU
 
@@ -27,7 +27,7 @@ Re-run after Chromium's Clang pin moves, or bump `IWYU_REVISION` in
 
 ## Enable the paths you want IWYU to scan
 
-Edit `brave/build/include_what_you_use_paths.cfg`. Each non-comment line is:
+Edit `crux/build/include_what_you_use_paths.cfg`. Each non-comment line is:
 
 ```
 +path/to/enable
@@ -38,13 +38,13 @@ Paths are relative to `src/`. Longest-matching prefix wins, so you can enable a
 directory and carve exceptions out of it:
 
 ```
-+brave/components/brave_ads/browser
--brave/components/brave_ads/browser/third_party
++crux/components/crux_ads/browser
+-crux/components/crux_ads/browser/third_party
 ```
 
 ## Run IWYU
 
-IWYU needs an existing Brave build in some `out/<config>` to pick up its compile
+IWYU needs an existing Crux build in some `out/<config>` to pick up its compile
 flags and generated headers, **and** several GN args have to be flipped —
 without them IWYU crashes during analysis:
 
@@ -52,7 +52,7 @@ without them IWYU crashes during analysis:
 pnpm run build Static \
   --target_os=android \
   --ignore_compile_failure \
-  --target=brave:all \
+  --target=crux:all \
   --gn=clang_use_chrome_plugins:false \
   --gn=force_enable_raw_ptr_exclusion:true \
   --gn=enable_precompiled_headers:false \
@@ -80,10 +80,10 @@ This:
 1. Generates a compile database from `out/<config>` and filters it to sources
    enabled by `include_what_you_use_paths.cfg`.
 2. Runs `iwyu_tool.py` with our libc++ mapping file
-   (`brave/build/include_what_you_use_mappings.json5`).
+   (`crux/build/include_what_you_use_mappings.json5`).
 3. Applies suggestions in place via `fix_includes.py`.
 4. Strips blackholed includes (e.g. `<new>`) from modified files.
-5. Runs `pnpm run format` so the resulting diff matches Brave's style.
+5. Runs `pnpm run format` so the resulting diff matches Crux's style.
 
 Artifacts written next to the build:
 

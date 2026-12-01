@@ -7,7 +7,7 @@
 
 namespace permissions {
 
-bool PermissionsClient::BraveCanBypassEmbeddingOriginCheck(
+bool PermissionsClient::CruxCanBypassEmbeddingOriginCheck(
     ContentSettingsType type,
     const GURL& requesting_origin,
     const GURL& embedding_origin) {

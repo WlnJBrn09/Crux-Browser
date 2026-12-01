@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/speedreader/speedreader_metrics.h"
+#include "crux/components/speedreader/speedreader_metrics.h"
 
 #include "base/metrics/histogram_macros.h"
-#include "brave/components/p3a_utils/bucket.h"
-#include "brave/components/speedreader/speedreader_pref_names.h"
+#include "crux/components/p3a_utils/bucket.h"
+#include "crux/components/speedreader/speedreader_pref_names.h"
 #include "components/content_settings/core/browser/host_content_settings_map.h"
 #include "components/content_settings/core/common/content_settings_types.h"
 #include "components/prefs/pref_registry_simple.h"
@@ -62,7 +62,7 @@ void SpeedreaderMetrics::UpdateEnabledSitesMetric(
     value = EnabledSitesMetricValue::kAll;
   } else if (host_content_settings_map_) {
     auto settings = host_content_settings_map_->GetSettingsForOneType(
-        ContentSettingsType::BRAVE_SPEEDREADER);
+        ContentSettingsType::CRUX_SPEEDREADER);
     size_t enabled_sites_count =
         std::ranges::count_if(settings, [](const auto& setting) {
           return setting.GetContentSetting() == CONTENT_SETTING_ALLOW;

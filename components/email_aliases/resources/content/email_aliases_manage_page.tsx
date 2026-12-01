@@ -14,8 +14,8 @@ import {
   AliasesUpdate,
   EmailAliasesMetricsRemote,
   EmailAliasesServiceInterface,
-} from 'gen/brave/components/email_aliases/email_aliases.mojom-webui.js'
-import { useBraveAccountState, isAccountLoggedIn } from './use_email_aliases'
+} from 'gen/crux/components/email_aliases/email_aliases.mojom-webui.js'
+import { useCruxAccountState, isAccountLoggedIn } from './use_email_aliases'
 
 const PageCol = styled(Col)`
   font: ${font.default.regular};
@@ -28,8 +28,8 @@ const PageCol = styled(Col)`
   }
 `
 
-const BraveAccountSignIn = () => {
-  return React.createElement('brave-account-compact-row')
+const CruxAccountSignIn = () => {
+  return React.createElement('crux-account-compact-row')
 }
 
 export const SignInPage = ({
@@ -37,7 +37,7 @@ export const SignInPage = ({
 }: {
   onLoggedInChange?: (loggedIn: boolean) => void
 } = {}) => {
-  const accountState = useBraveAccountState()
+  const accountState = useCruxAccountState()
   const loggedIn = isAccountLoggedIn(accountState)
 
   React.useEffect(() => {
@@ -47,7 +47,7 @@ export const SignInPage = ({
   return (
     <PageCol>
       <Introduction />
-      <BraveAccountSignIn />
+      <CruxAccountSignIn />
     </PageCol>
   )
 }

@@ -3,7 +3,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-import("//brave/components/playlist/core/common/buildflags/buildflags.gni")
+import("//crux/components/playlist/core/common/buildflags/buildflags.gni")
 import("//build/config/features.gni")
 
 assert(enable_playlist)
@@ -27,9 +27,9 @@ source_set("browser_tests") {
     ]
 
     deps += [
-      "//brave/app:command_ids",
-      "//brave/browser/ui",
-      "//brave/browser/ui/sidebar",
+      "//crux/app:command_ids",
+      "//crux/browser/ui",
+      "//crux/browser/ui/sidebar",
       "//chrome/browser/ui:browser_tabstrip",
       "//chrome/browser/ui/actions",
       "//chrome/browser/ui/views/frame:browser_view_header",
@@ -40,9 +40,9 @@ source_set("browser_tests") {
 
   deps += [
     "//base",
-    "//brave/browser/playlist",
-    "//brave/components/playlist/content/browser",
-    "//brave/components/playlist/core/common",
+    "//crux/browser/playlist",
+    "//crux/components/playlist/content/browser",
+    "//crux/components/playlist/core/common",
     "//chrome/app:command_ids",
     "//chrome/browser",
     "//chrome/browser/profiles:profile",
@@ -66,7 +66,7 @@ source_set("browser_tests") {
   }
 
   if (toolkit_views) {
-    deps += [ "//brave/browser/ui/views/location_bar" ]
+    deps += [ "//crux/browser/ui/views/location_bar" ]
   }
 }
 
@@ -88,10 +88,10 @@ source_set("unit_tests") {
 
   deps = [
     "//base",
-    "//brave/browser/playlist",
-    "//brave/browser/playlist:impl",
-    "//brave/components/playlist/content/browser",
-    "//brave/components/playlist/core/common",
+    "//crux/browser/playlist",
+    "//crux/browser/playlist:impl",
+    "//crux/components/playlist/content/browser",
+    "//crux/components/playlist/core/common",
     "//chrome/browser/prefs",
     "//chrome/test:test_support",
     "//chrome/test/base:testing_browser_process",

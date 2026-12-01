@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/profiles/profile_impl.cc b/chrome/browser/profiles/profile_impl.cc
-index 5683a13745480d73b1e58fed084d69bc0f285de1..540d121b0a1bce60c210fc0b9fb49cb611d96615 100644
+index 5683a13745480d73b1e58fed084d69bc0f285de1..a8e2e4f4d7d5ca496689b2a9f97d1ab9b5b6eae5 100644
 --- a/chrome/browser/profiles/profile_impl.cc
 +++ b/chrome/browser/profiles/profile_impl.cc
 @@ -621,6 +621,7 @@ void ProfileImpl::TakePrefsFromStartupData() {
        CreateExtensionPrefStore(this, /*incognito_pref_store=*/false));
  
    ProfileKeyStartupAccessor::GetInstance()->Reset();
-+  BRAVE_PROFILE_IMPL_TAKE_PREFS_FROM_STARTUP_DATA
++  CRUX_PROFILE_IMPL_TAKE_PREFS_FROM_STARTUP_DATA
  }
  #endif
  

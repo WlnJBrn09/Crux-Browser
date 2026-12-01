@@ -7,7 +7,7 @@
 
 #include <third_party/blink/renderer/core/dom/events/event_listener_map.cc>
 
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 #include "third_party/blink/renderer/core/probe/core_probes.h"
 
 namespace blink {
@@ -35,4 +35,4 @@ bool EventListenerMap::AddListenerToVector(
 }
 
 }  // namespace blink
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)

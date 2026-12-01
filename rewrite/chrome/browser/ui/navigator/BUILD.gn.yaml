@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |-
-      Add //brave/components/containers/buildflags to public_deps of the
+      Add //crux/components/containers/buildflags to public_deps of the
       navigator target.
 
       The chromium_src overrides of browser_navigator_params.h and
@@ -13,4 +13,4 @@ substitutions:
     insert_into_list:
       target: navigator
       list_name: public_deps
-      values: //brave/components/containers/buildflags
+      values: //crux/components/containers/buildflags

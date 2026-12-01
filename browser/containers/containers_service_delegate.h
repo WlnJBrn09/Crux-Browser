@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_CONTAINERS_CONTAINERS_SERVICE_DELEGATE_H_
-#define BRAVE_BROWSER_CONTAINERS_CONTAINERS_SERVICE_DELEGATE_H_
+#ifndef CRUX_BROWSER_CONTAINERS_CONTAINERS_SERVICE_DELEGATE_H_
+#define CRUX_BROWSER_CONTAINERS_CONTAINERS_SERVICE_DELEGATE_H_
 
 #include <memory>
 #include <string>
@@ -14,7 +14,7 @@
 #include "base/memory/raw_ptr.h"
 #include "base/memory/weak_ptr.h"
 #include "base/scoped_observation.h"
-#include "brave/components/containers/core/browser/containers_service.h"
+#include "crux/components/containers/core/browser/containers_service.h"
 #include "chrome/common/buildflags.h"
 #include "components/sessions/core/tab_restore_service_observer.h"
 
@@ -121,4 +121,4 @@ class ContainersServiceDelegate
   base::WeakPtrFactory<ContainersServiceDelegate> weak_factory_{this};
 };
 
-#endif  // BRAVE_BROWSER_CONTAINERS_CONTAINERS_SERVICE_DELEGATE_H_
+#endif  // CRUX_BROWSER_CONTAINERS_CONTAINERS_SERVICE_DELEGATE_H_

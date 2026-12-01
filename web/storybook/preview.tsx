@@ -8,11 +8,11 @@ import * as React from 'react'
 import { withKnobs, boolean } from '@storybook/addon-knobs'
 import { setIconBasePath } from '@brave/nala/react/icon'
 import { getString } from './locale'
-import ThemeProvider from '$web-common/BraveCoreThemeProvider'
+import ThemeProvider from '$web-common/CruxCoreThemeProvider'
 import StyledComponentsProvider from '$web-common/StyledComponentsProvider'
 
 // Nala design tokens (the `--leo-*` custom properties). In the browser these
-// come from `chrome://resources/brave/css/nala.css`, which Storybook can't
+// come from `chrome://resources/crux/css/nala.css`, which Storybook can't
 // load, so pull in the static token stylesheet globally here. It defines both
 // the light and dark values, keyed off `prefers-color-scheme`.
 import '@brave/nala/tokens/css/variables.css'

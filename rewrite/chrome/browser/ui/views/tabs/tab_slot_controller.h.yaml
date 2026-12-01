@@ -5,11 +5,11 @@
 
 substitutions:
   - description: |
-      Add Brave's pure virtual methods to TabSlotController.
+      Add Crux's pure virtual methods to TabSlotController.
 
       The types they use are declared in the chromium_src override of
       tab_slot_controller.h, which is included before this header. Their
-      implementations live in BraveTabStrip and the TabStrip overrides.
+      implementations live in CruxTabStrip and the TabStrip overrides.
     add_to_public:
       class_name: TabSlotController
       code: |
@@ -54,5 +54,5 @@ substitutions:
             const tree_tab::TreeTabNodeId& id) const = 0;
 
         // Horizontal tab minimum width mode and horizontal scroll state.
-        virtual brave_tabs::TabMinWidthMode GetTabMinWidthMode() const = 0;
+        virtual crux_tabs::TabMinWidthMode GetTabMinWidthMode() const = 0;
         virtual bool IsHorizontalScrollingEnabled() const = 0;

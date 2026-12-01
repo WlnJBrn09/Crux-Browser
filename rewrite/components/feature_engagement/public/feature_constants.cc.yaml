@@ -4,7 +4,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 # These IPH features are only declared upstream on Win/Apple/Linux (and a few
-# other platforms Brave never builds for, e.g. ChromeOS/Fuchsia), so patching
+# other platforms Crux never builds for, e.g. ChromeOS/Fuchsia), so patching
 # their BASE_FEATURE call directly inherits that same guard without needing to
 # repeat it here.
 
@@ -17,7 +17,7 @@ substitutions:
   - description: |-
       Ship kIPHBookmarkBarSimplifiedFeature disabled.
 
-      Brave ships the NTP bookmark bar simplification without its upstream
+      Crux ships the NTP bookmark bar simplification without its upstream
       onboarding IPH.
     set_feature_flag_default_state:
       feature_name: kIPHBookmarkBarSimplifiedFeature

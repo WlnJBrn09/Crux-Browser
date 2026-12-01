@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_P3A_P3A_SERVICE_H_
-#define BRAVE_COMPONENTS_P3A_P3A_SERVICE_H_
+#ifndef CRUX_COMPONENTS_P3A_P3A_SERVICE_H_
+#define CRUX_COMPONENTS_P3A_P3A_SERVICE_H_
 
 #include <memory>
 #include <optional>
@@ -20,16 +20,16 @@
 #include "base/metrics/histogram_base.h"
 #include "base/metrics/statistics_recorder.h"
 #include "base/scoped_observation.h"
-#include "brave/components/p3a/message_manager.h"
-#include "brave/components/p3a/metric_log_type.h"
-#include "brave/components/p3a/p3a_config.h"
-#include "brave/components/p3a/remote_config_manager.h"
-#include "brave/components/p3a_utils/event_relay.h"
+#include "crux/components/p3a/message_manager.h"
+#include "crux/components/p3a/metric_log_type.h"
+#include "crux/components/p3a/p3a_config.h"
+#include "crux/components/p3a/remote_config_manager.h"
+#include "crux/components/p3a_utils/event_relay.h"
 #include "build/build_config.h"
 #include "components/prefs/pref_change_registrar.h"
 
 #if !BUILDFLAG(IS_IOS)
-#include "brave/components/misc_metrics/default_browser_monitor.h"
+#include "crux/components/misc_metrics/default_browser_monitor.h"
 #endif  // !BUILDFLAG(IS_IOS)
 
 class PrefRegistrySimple;
@@ -47,7 +47,7 @@ namespace p3a {
 
 struct P3AConfig;
 
-// Core class for Brave Privacy-Preserving Product Analytics machinery.
+// Core class for Crux Privacy-Preserving Product Analytics machinery.
 // Works on UI thread. Refcounted to receive histogram updating callbacks
 // on any thread. This class manages registration of dynamic metrics,
 // and histogram listeners. Metric value updates are propagated to the
@@ -75,7 +75,7 @@ class P3AService : public base::RefCountedThreadSafe<P3AService>,
   // updates. Can't call it in constructor because of refcounted peculiarities.
   void InitCallbacks();
 
-  // Should be called in UI thread by BraveBrowserProcess to remove
+  // Should be called in UI thread by CruxBrowserProcess to remove
   // all observers from the PrefChangeRegistrar.
   void StartTeardown();
 
@@ -211,4 +211,4 @@ class P3AService : public base::RefCountedThreadSafe<P3AService>,
 
 }  // namespace p3a
 
-#endif  // BRAVE_COMPONENTS_P3A_P3A_SERVICE_H_
+#endif  // CRUX_COMPONENTS_P3A_P3A_SERVICE_H_

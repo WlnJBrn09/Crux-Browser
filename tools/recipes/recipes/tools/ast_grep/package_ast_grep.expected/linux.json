@@ -283,9 +283,9 @@
       "--branch",
       "master",
       "git@github.com:brave/brave-core.git",
-      "[WORKSPACE]/b/src/brave"
+      "[WORKSPACE]/b/src/crux"
     ],
-    "name": "clone brave-core (shallow, sparse)"
+    "name": "clone crux-core (shallow, sparse)"
   },
   {
     "cmd": [
@@ -293,7 +293,7 @@
       "sparse-checkout",
       "list"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
+    "cwd": "[WORKSPACE]/b/src/crux",
     "name": "sparse-checkout list"
   },
   {
@@ -304,13 +304,13 @@
       "third_party/ast-grep",
       "tools/cr"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
+    "cwd": "[WORKSPACE]/b/src/crux",
     "name": "sparse-checkout add"
   },
   {
     "cmd": [
       "[WORKSPACE]/b/src/third_party/depot_tools/vpython3",
-      "[WORKSPACE]/b/src/brave/third_party/ast-grep/package_ast_grep.py",
+      "[WORKSPACE]/b/src/crux/third_party/ast-grep/package_ast_grep.py",
       "--clean",
       "--out-dir",
       "[WORKSPACE]/out",

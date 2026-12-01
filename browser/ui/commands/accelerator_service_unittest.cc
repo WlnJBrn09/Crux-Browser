@@ -3,28 +3,28 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/commands/accelerator_service.h"
+#include "crux/browser/ui/commands/accelerator_service.h"
 
 #include <utility>
 
 #include "base/test/scoped_feature_list.h"
-#include "brave/app/brave_command_ids.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/brave_news/common/buildflags/buildflags.h"
-#include "brave/components/brave_rewards/core/buildflags/buildflags.h"
-#include "brave/components/brave_talk/buildflags/buildflags.h"
-#include "brave/components/brave_vpn/common/buildflags/buildflags.h"
-#include "brave/components/brave_vpn/common/pref_names.h"
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
-#include "brave/components/brave_wayback_machine/buildflags/buildflags.h"
-#include "brave/components/commands/common/accelerator_parsing.h"
-#include "brave/components/commands/common/features.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/playlist/core/common/buildflags/buildflags.h"
-#include "brave/components/speedreader/common/buildflags/buildflags.h"
-#include "brave/components/tor/buildflags/buildflags.h"
-#include "brave/components/tor/pref_names.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/crux_news/common/buildflags/buildflags.h"
+#include "crux/components/crux_rewards/core/buildflags/buildflags.h"
+#include "crux/components/crux_talk/buildflags/buildflags.h"
+#include "crux/components/crux_vpn/common/buildflags/buildflags.h"
+#include "crux/components/crux_vpn/common/pref_names.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
+#include "crux/components/crux_wayback_machine/buildflags/buildflags.h"
+#include "crux/components/commands/common/accelerator_parsing.h"
+#include "crux/components/commands/common/features.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/playlist/core/common/buildflags/buildflags.h"
+#include "crux/components/speedreader/common/buildflags/buildflags.h"
+#include "crux/components/tor/buildflags/buildflags.h"
+#include "crux/components/tor/pref_names.h"
 #include "build/build_config.h"
 #include "chrome/app/chrome_command_ids.h"
 #include "chrome/browser/browser_process.h"
@@ -36,31 +36,31 @@
 #include "testing/gtest/include/gtest/gtest.h"
 
 #if BUILDFLAG(ENABLE_SPEEDREADER)
-#include "brave/components/speedreader/speedreader_pref_names.h"
+#include "crux/components/speedreader/speedreader_pref_names.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_WAYBACK_MACHINE)
-#include "brave/components/brave_wayback_machine/pref_names.h"
+#if BUILDFLAG(ENABLE_CRUX_WAYBACK_MACHINE)
+#include "crux/components/crux_wayback_machine/pref_names.h"
 #endif
 
 #if BUILDFLAG(ENABLE_PLAYLIST)
-#include "brave/components/playlist/core/common/pref_names.h"
+#include "crux/components/playlist/core/common/pref_names.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-#include "brave/components/brave_wallet/browser/pref_names.h"
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+#include "crux/components/crux_wallet/browser/pref_names.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-#include "brave/components/brave_talk/pref_names.h"
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+#include "crux/components/crux_talk/pref_names.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-#include "brave/components/brave_news/common/pref_names.h"
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+#include "crux/components/crux_news/common/pref_names.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_REWARDS)
-#include "brave/components/brave_rewards/core/pref_names.h"
+#if BUILDFLAG(ENABLE_CRUX_REWARDS)
+#include "crux/components/crux_rewards/core/pref_names.h"
 #endif
 
 namespace commands {
@@ -79,7 +79,7 @@ DefaultAccelerators MakeDefaults(
 class AcceleratorServiceUnitTest : public testing::Test {
  public:
   AcceleratorServiceUnitTest() {
-    features_.InitAndEnableFeature(commands::features::kBraveCommands);
+    features_.InitAndEnableFeature(commands::features::kCruxCommands);
   }
 
   ~AcceleratorServiceUnitTest() override = default;
@@ -487,44 +487,44 @@ TEST_F(AcceleratorServiceUnitTest, AcceleratorsForCommandAccessors) {
 TEST_F(AcceleratorServiceUnitTest, PolicyFiltering) {
   commands::AcceleratorService service(profile().GetPrefs(), MakeDefaults());
 
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-  // Test Brave News
-  EXPECT_FALSE(service.IsCommandDisabledByPolicy(IDC_CONFIGURE_BRAVE_NEWS));
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+  // Test Crux News
+  EXPECT_FALSE(service.IsCommandDisabledByPolicy(IDC_CONFIGURE_CRUX_NEWS));
   profile().GetPrefs()->SetBoolean(
-      brave_news::prefs::kBraveNewsDisabledByPolicy, true);
-  EXPECT_TRUE(service.IsCommandDisabledByPolicy(IDC_CONFIGURE_BRAVE_NEWS));
+      crux_news::prefs::kCruxNewsDisabledByPolicy, true);
+  EXPECT_TRUE(service.IsCommandDisabledByPolicy(IDC_CONFIGURE_CRUX_NEWS));
   profile().GetPrefs()->SetBoolean(
-      brave_news::prefs::kBraveNewsDisabledByPolicy, false);
-  EXPECT_FALSE(service.IsCommandDisabledByPolicy(IDC_CONFIGURE_BRAVE_NEWS));
-#endif  // BUILDFLAG(ENABLE_BRAVE_NEWS)
+      crux_news::prefs::kCruxNewsDisabledByPolicy, false);
+  EXPECT_FALSE(service.IsCommandDisabledByPolicy(IDC_CONFIGURE_CRUX_NEWS));
+#endif  // BUILDFLAG(ENABLE_CRUX_NEWS)
 
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-  // Test Brave Talk
-  EXPECT_FALSE(service.IsCommandDisabledByPolicy(IDC_SHOW_BRAVE_TALK));
-  profile().GetPrefs()->SetBoolean(brave_talk::prefs::kDisabledByPolicy, true);
-  EXPECT_TRUE(service.IsCommandDisabledByPolicy(IDC_SHOW_BRAVE_TALK));
-  profile().GetPrefs()->SetBoolean(brave_talk::prefs::kDisabledByPolicy, false);
-  EXPECT_FALSE(service.IsCommandDisabledByPolicy(IDC_SHOW_BRAVE_TALK));
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+  // Test Crux Talk
+  EXPECT_FALSE(service.IsCommandDisabledByPolicy(IDC_SHOW_CRUX_TALK));
+  profile().GetPrefs()->SetBoolean(crux_talk::prefs::kDisabledByPolicy, true);
+  EXPECT_TRUE(service.IsCommandDisabledByPolicy(IDC_SHOW_CRUX_TALK));
+  profile().GetPrefs()->SetBoolean(crux_talk::prefs::kDisabledByPolicy, false);
+  EXPECT_FALSE(service.IsCommandDisabledByPolicy(IDC_SHOW_CRUX_TALK));
 #endif
 
-  // Test Brave VPN (multiple commands)
-  const std::vector<int> vpn_commands = {IDC_SHOW_BRAVE_VPN_PANEL,
-                                         IDC_TOGGLE_BRAVE_VPN_TOOLBAR_BUTTON,
-                                         IDC_TOGGLE_BRAVE_VPN_TRAY_ICON,
-                                         IDC_SEND_BRAVE_VPN_FEEDBACK,
-                                         IDC_ABOUT_BRAVE_VPN,
-                                         IDC_MANAGE_BRAVE_VPN_PLAN,
-                                         IDC_TOGGLE_BRAVE_VPN};
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
+  // Test Crux VPN (multiple commands)
+  const std::vector<int> vpn_commands = {IDC_SHOW_CRUX_VPN_PANEL,
+                                         IDC_TOGGLE_CRUX_VPN_TOOLBAR_BUTTON,
+                                         IDC_TOGGLE_CRUX_VPN_TRAY_ICON,
+                                         IDC_SEND_CRUX_VPN_FEEDBACK,
+                                         IDC_ABOUT_CRUX_VPN,
+                                         IDC_MANAGE_CRUX_VPN_PLAN,
+                                         IDC_TOGGLE_CRUX_VPN};
+#if BUILDFLAG(ENABLE_CRUX_VPN)
   for (int command : vpn_commands) {
     EXPECT_FALSE(service.IsCommandDisabledByPolicy(command));
   }
-  profile().GetPrefs()->SetBoolean(brave_vpn::prefs::kManagedBraveVPNDisabled,
+  profile().GetPrefs()->SetBoolean(crux_vpn::prefs::kManagedCruxVPNDisabled,
                                    true);
   for (int command : vpn_commands) {
     EXPECT_TRUE(service.IsCommandDisabledByPolicy(command));
   }
-  profile().GetPrefs()->SetBoolean(brave_vpn::prefs::kManagedBraveVPNDisabled,
+  profile().GetPrefs()->SetBoolean(crux_vpn::prefs::kManagedCruxVPNDisabled,
                                    false);
 #else
   // VPN not compiled in, should always return true (disabled)
@@ -533,35 +533,35 @@ TEST_F(AcceleratorServiceUnitTest, PolicyFiltering) {
   }
 #endif
 
-  // Test Brave Wallet (multiple commands)
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-  const std::vector<int> wallet_commands = {IDC_SHOW_BRAVE_WALLET,
-                                            IDC_SHOW_BRAVE_WALLET_PANEL,
-                                            IDC_CLOSE_BRAVE_WALLET_PANEL};
+  // Test Crux Wallet (multiple commands)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+  const std::vector<int> wallet_commands = {IDC_SHOW_CRUX_WALLET,
+                                            IDC_SHOW_CRUX_WALLET_PANEL,
+                                            IDC_CLOSE_CRUX_WALLET_PANEL};
   for (int command : wallet_commands) {
     EXPECT_FALSE(service.IsCommandDisabledByPolicy(command));
   }
-  profile().GetPrefs()->SetBoolean(brave_wallet::kBraveWalletDisabledByPolicy,
+  profile().GetPrefs()->SetBoolean(crux_wallet::kCruxWalletDisabledByPolicy,
                                    true);
   for (int command : wallet_commands) {
     EXPECT_TRUE(service.IsCommandDisabledByPolicy(command));
   }
-  profile().GetPrefs()->SetBoolean(brave_wallet::kBraveWalletDisabledByPolicy,
+  profile().GetPrefs()->SetBoolean(crux_wallet::kCruxWalletDisabledByPolicy,
                                    false);
 #endif
 
-  // Test Brave Rewards
-#if BUILDFLAG(ENABLE_BRAVE_REWARDS)
-  EXPECT_FALSE(service.IsCommandDisabledByPolicy(IDC_SHOW_BRAVE_REWARDS));
-  profile().GetPrefs()->SetBoolean(brave_rewards::prefs::kDisabledByPolicy,
+  // Test Crux Rewards
+#if BUILDFLAG(ENABLE_CRUX_REWARDS)
+  EXPECT_FALSE(service.IsCommandDisabledByPolicy(IDC_SHOW_CRUX_REWARDS));
+  profile().GetPrefs()->SetBoolean(crux_rewards::prefs::kDisabledByPolicy,
                                    true);
-  EXPECT_TRUE(service.IsCommandDisabledByPolicy(IDC_SHOW_BRAVE_REWARDS));
-  profile().GetPrefs()->SetBoolean(brave_rewards::prefs::kDisabledByPolicy,
+  EXPECT_TRUE(service.IsCommandDisabledByPolicy(IDC_SHOW_CRUX_REWARDS));
+  profile().GetPrefs()->SetBoolean(crux_rewards::prefs::kDisabledByPolicy,
                                    false);
-  EXPECT_FALSE(service.IsCommandDisabledByPolicy(IDC_SHOW_BRAVE_REWARDS));
+  EXPECT_FALSE(service.IsCommandDisabledByPolicy(IDC_SHOW_CRUX_REWARDS));
 #else
   // Rewards not compiled in, should always return true (disabled)
-  EXPECT_TRUE(service.IsCommandDisabledByPolicy(IDC_SHOW_BRAVE_REWARDS));
+  EXPECT_TRUE(service.IsCommandDisabledByPolicy(IDC_SHOW_CRUX_REWARDS));
 #endif
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
@@ -593,14 +593,14 @@ TEST_F(AcceleratorServiceUnitTest, PolicyFiltering) {
   EXPECT_FALSE(service.IsCommandDisabledByPolicy(IDC_SPEEDREADER_ICON_ONCLICK));
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_WAYBACK_MACHINE)
+#if BUILDFLAG(ENABLE_CRUX_WAYBACK_MACHINE)
   // Test Wayback Machine
   EXPECT_FALSE(
       service.IsCommandDisabledByPolicy(IDC_SHOW_WAYBACK_MACHINE_BUBBLE));
-  profile().GetPrefs()->SetBoolean(kBraveWaybackMachineEnabled, false);
+  profile().GetPrefs()->SetBoolean(kCruxWaybackMachineEnabled, false);
   EXPECT_TRUE(
       service.IsCommandDisabledByPolicy(IDC_SHOW_WAYBACK_MACHINE_BUBBLE));
-  profile().GetPrefs()->SetBoolean(kBraveWaybackMachineEnabled, true);
+  profile().GetPrefs()->SetBoolean(kCruxWaybackMachineEnabled, true);
   EXPECT_FALSE(
       service.IsCommandDisabledByPolicy(IDC_SHOW_WAYBACK_MACHINE_BUBBLE));
 #endif
@@ -624,27 +624,27 @@ TEST_F(AcceleratorServiceUnitTest, PolicyFiltering) {
       testing::Each(testing::Not(testing::Truly(is_disabled_by_policy))));
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-  // Test Brave News configure command (gated on the disabled-by-policy pref).
-  EXPECT_FALSE(service.IsCommandDisabledByPolicy(IDC_CONFIGURE_BRAVE_NEWS));
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+  // Test Crux News configure command (gated on the disabled-by-policy pref).
+  EXPECT_FALSE(service.IsCommandDisabledByPolicy(IDC_CONFIGURE_CRUX_NEWS));
   profile().GetPrefs()->SetBoolean(
-      brave_news::prefs::kBraveNewsDisabledByPolicy, true);
-  EXPECT_TRUE(service.IsCommandDisabledByPolicy(IDC_CONFIGURE_BRAVE_NEWS));
+      crux_news::prefs::kCruxNewsDisabledByPolicy, true);
+  EXPECT_TRUE(service.IsCommandDisabledByPolicy(IDC_CONFIGURE_CRUX_NEWS));
   profile().GetPrefs()->SetBoolean(
-      brave_news::prefs::kBraveNewsDisabledByPolicy, false);
+      crux_news::prefs::kCruxNewsDisabledByPolicy, false);
 
-  // The Brave News side panel command is only available once the user has
-  // opted into Brave News.
+  // The Crux News side panel command is only available once the user has
+  // opted into Crux News.
   EXPECT_TRUE(
-      service.IsCommandDisabledByPolicy(IDC_TOGGLE_BRAVE_NEWS_SIDE_PANEL));
-  profile().GetPrefs()->SetBoolean(brave_news::prefs::kNewTabPageShowToday,
+      service.IsCommandDisabledByPolicy(IDC_TOGGLE_CRUX_NEWS_SIDE_PANEL));
+  profile().GetPrefs()->SetBoolean(crux_news::prefs::kNewTabPageShowToday,
                                    true);
-  profile().GetPrefs()->SetBoolean(brave_news::prefs::kBraveNewsOptedIn, true);
+  profile().GetPrefs()->SetBoolean(crux_news::prefs::kCruxNewsOptedIn, true);
   EXPECT_FALSE(
-      service.IsCommandDisabledByPolicy(IDC_TOGGLE_BRAVE_NEWS_SIDE_PANEL));
-  profile().GetPrefs()->SetBoolean(brave_news::prefs::kBraveNewsOptedIn, false);
+      service.IsCommandDisabledByPolicy(IDC_TOGGLE_CRUX_NEWS_SIDE_PANEL));
+  profile().GetPrefs()->SetBoolean(crux_news::prefs::kCruxNewsOptedIn, false);
   EXPECT_TRUE(
-      service.IsCommandDisabledByPolicy(IDC_TOGGLE_BRAVE_NEWS_SIDE_PANEL));
+      service.IsCommandDisabledByPolicy(IDC_TOGGLE_CRUX_NEWS_SIDE_PANEL));
 #endif
 
   // Bookmarks and reading list side panels are always available.
@@ -660,11 +660,11 @@ TEST_F(AcceleratorServiceUnitTest, PolicyFiltering) {
   // Test FilterCommandsByPolicy
   commands::AcceleratorPrefManager::Accelerators test_accelerators = {
       {IDC_NEW_TAB, {commands::FromCodesString("Control+KeyT")}},
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-      {IDC_CONFIGURE_BRAVE_NEWS, {commands::FromCodesString("Control+KeyN")}},
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+      {IDC_CONFIGURE_CRUX_NEWS, {commands::FromCodesString("Control+KeyN")}},
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-      {IDC_SHOW_BRAVE_WALLET, {commands::FromCodesString("Control+KeyW")}},
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+      {IDC_SHOW_CRUX_WALLET, {commands::FromCodesString("Control+KeyW")}},
 #endif
 #if BUILDFLAG(ENABLE_AI_CHAT)
       {IDC_TOGGLE_AI_CHAT, {commands::FromCodesString("Control+KeyC")}},
@@ -672,12 +672,12 @@ TEST_F(AcceleratorServiceUnitTest, PolicyFiltering) {
   };
 
   // Disable some features and test filtering
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
   profile().GetPrefs()->SetBoolean(
-      brave_news::prefs::kBraveNewsDisabledByPolicy, true);
+      crux_news::prefs::kCruxNewsDisabledByPolicy, true);
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-  profile().GetPrefs()->SetBoolean(brave_wallet::kBraveWalletDisabledByPolicy,
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+  profile().GetPrefs()->SetBoolean(crux_wallet::kCruxWalletDisabledByPolicy,
                                    true);
 #endif
 #if BUILDFLAG(ENABLE_AI_CHAT)
@@ -694,23 +694,23 @@ TEST_F(AcceleratorServiceUnitTest, PolicyFiltering) {
   EXPECT_EQ(1u, filtered.size());
 #endif
   EXPECT_TRUE(filtered.contains(IDC_NEW_TAB));
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-  EXPECT_FALSE(filtered.contains(IDC_CONFIGURE_BRAVE_NEWS));
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+  EXPECT_FALSE(filtered.contains(IDC_CONFIGURE_CRUX_NEWS));
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-  EXPECT_FALSE(filtered.contains(IDC_SHOW_BRAVE_WALLET));
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+  EXPECT_FALSE(filtered.contains(IDC_SHOW_CRUX_WALLET));
 #endif
 #if BUILDFLAG(ENABLE_AI_CHAT)
   EXPECT_FALSE(filtered.contains(IDC_TOGGLE_AI_CHAT));
 #endif
 
   // Re-enable commands and test again
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
   profile().GetPrefs()->SetBoolean(
-      brave_news::prefs::kBraveNewsDisabledByPolicy, false);
+      crux_news::prefs::kCruxNewsDisabledByPolicy, false);
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-  profile().GetPrefs()->SetBoolean(brave_wallet::kBraveWalletDisabledByPolicy,
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+  profile().GetPrefs()->SetBoolean(crux_wallet::kCruxWalletDisabledByPolicy,
                                    false);
 #endif
 #if BUILDFLAG(ENABLE_AI_CHAT)
@@ -720,10 +720,10 @@ TEST_F(AcceleratorServiceUnitTest, PolicyFiltering) {
   filtered = service.FilterCommandsByPolicy(test_accelerators);
   // All commands should be present now
   constexpr size_t kExpectedSize = 1  // IDC_NEW_TAB
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
                                    + 1
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
                                    + 1
 #endif
 #if BUILDFLAG(ENABLE_AI_CHAT)
@@ -732,11 +732,11 @@ TEST_F(AcceleratorServiceUnitTest, PolicyFiltering) {
       ;
   EXPECT_EQ(kExpectedSize, filtered.size());
   EXPECT_TRUE(filtered.contains(IDC_NEW_TAB));
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-  EXPECT_TRUE(filtered.contains(IDC_CONFIGURE_BRAVE_NEWS));
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+  EXPECT_TRUE(filtered.contains(IDC_CONFIGURE_CRUX_NEWS));
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-  EXPECT_TRUE(filtered.contains(IDC_SHOW_BRAVE_WALLET));
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+  EXPECT_TRUE(filtered.contains(IDC_SHOW_CRUX_WALLET));
 #endif
 #if BUILDFLAG(ENABLE_AI_CHAT)
   EXPECT_TRUE(filtered.contains(IDC_TOGGLE_AI_CHAT));
@@ -746,7 +746,7 @@ TEST_F(AcceleratorServiceUnitTest, PolicyFiltering) {
 class AcceleratorServiceUnitTestWithLocalState : public testing::Test {
  public:
   AcceleratorServiceUnitTestWithLocalState() {
-    features_.InitAndEnableFeature(commands::features::kBraveCommands);
+    features_.InitAndEnableFeature(commands::features::kCruxCommands);
   }
 
   ~AcceleratorServiceUnitTestWithLocalState() override = default;

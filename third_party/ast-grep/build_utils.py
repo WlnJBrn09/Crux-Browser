@@ -15,9 +15,9 @@ import subprocess
 import sys
 from pathlib import Path
 
-BRAVE_ROOT: Path = Path(__file__).resolve().parents[2]
-CHROMIUM_ROOT: Path = BRAVE_ROOT.parent
-THIRD_PARTY: Path = BRAVE_ROOT / 'third_party'
+CRUX_ROOT: Path = Path(__file__).resolve().parents[2]
+CHROMIUM_ROOT: Path = CRUX_ROOT.parent
+THIRD_PARTY: Path = CRUX_ROOT / 'third_party'
 
 
 def platform_dir() -> str:

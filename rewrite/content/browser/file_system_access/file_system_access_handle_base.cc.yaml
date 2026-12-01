@@ -8,7 +8,7 @@ substitutions:
       Restrict DoMove to the sandboxed (OPFS) file system.
 
       Restores the effect of the removed kFileSystemAccessMoveLocalFiles flag:
-      Brave still disallows move() for local, non-sandboxed files.
+      Crux still disallows move() for local, non-sandboxed files.
     preempt_function_impl:
       function_name: FileSystemAccessHandleBase::DoMove
       code: |-
@@ -22,7 +22,7 @@ substitutions:
       Restrict DoRename to the sandboxed (OPFS) file system.
 
       Restores the effect of the removed kFileSystemAccessMoveLocalFiles flag:
-      Brave still disallows rename() for local, non-sandboxed files.
+      Crux still disallows rename() for local, non-sandboxed files.
     preempt_function_impl:
       function_name: FileSystemAccessHandleBase::DoRename
       code: |-

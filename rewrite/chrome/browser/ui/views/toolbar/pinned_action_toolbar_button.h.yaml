@@ -7,10 +7,10 @@ blank_metadata_header_macros: true
 
 substitutions:
   - description: |-
-      Declare Brave's `ShouldShowMenu()` override.
+      Declare Crux's `ShouldShowMenu()` override.
 
       Pinned container buttons show no context menu: only the downloads button
-      is pinned, and Brave has no toolbar customization UI for it yet.
+      is pinned, and Crux has no toolbar customization UI for it yet.
     add_to_public:
       class_name: PinnedActionToolbarButton
       code: 'bool ShouldShowMenu() override;'

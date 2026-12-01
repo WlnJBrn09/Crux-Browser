@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/cosmetic_filters/cosmetic_filters_tab_helper.h"
+#include "crux/browser/cosmetic_filters/cosmetic_filters_tab_helper.h"
 
 #include <string_view>
 #include <utility>
@@ -11,9 +11,9 @@
 #include "base/check.h"
 #include "base/strings/string_util.h"
 #include "base/strings/utf_string_conversions.h"
-#include "brave/browser/brave_browser_process.h"
-#include "brave/components/brave_shields/core/browser/ad_block_service.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/crux_browser_process.h"
+#include "crux/components/crux_shields/core/browser/ad_block_service.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "content/public/browser/browser_context.h"
 #include "content/public/browser/web_contents.h"
 #include "third_party/blink/public/common/associated_interfaces/associated_interface_provider.h"
@@ -21,10 +21,10 @@
 
 #if !BUILDFLAG(IS_ANDROID)
 #include "base/feature_list.h"
-#include "brave/browser/brave_shields/brave_shields_tab_helper.h"
-#include "brave/browser/ui/brave_pages.h"
-#include "brave/browser/ui/browser_commands.h"
-#include "brave/components/brave_shields/core/common/features.h"
+#include "crux/browser/crux_shields/crux_shields_tab_helper.h"
+#include "crux/browser/ui/crux_pages.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/components/crux_shields/core/common/features.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"  // nogncheck
 #include "chrome/browser/ui/color/chrome_color_id.h"
@@ -32,7 +32,7 @@
 #include "components/tabs/public/tab_interface.h"
 #include "ui/color/color_provider.h"
 #else
-#include "brave/browser/android/cosmetic_filters/cosmetic_filters_utils.h"
+#include "crux/browser/android/cosmetic_filters/cosmetic_filters_utils.h"
 #include "chrome/browser/flags/android/chrome_session_state.h"
 #endif  // !BUILDFLAG(IS_ANDROID)
 
@@ -90,7 +90,7 @@ void CosmeticFiltersTabHelper::AddSiteCosmeticFilter(
   const auto& sender_rfh = receivers_.CurrentTargetFrame();
   if (IsValidFilterText(filter)) {
     const auto host = sender_rfh.GetLastCommittedOrigin().host();
-    g_brave_browser_process->ad_block_service()->AddUserCosmeticFilter(
+    g_crux_browser_process->ad_block_service()->AddUserCosmeticFilter(
         host + "##" + filter);
   }
 }
@@ -106,7 +106,7 @@ void CosmeticFiltersTabHelper::ManageCustomFilters() {
   if (!browser_window_interface) {
     return;
   }
-  brave::ShowBraveAdblock(browser_window_interface);
+  crux::ShowCruxAdblock(browser_window_interface);
 #else   // !BUILDFLAG(IS_ANDROID)
   ShowCustomFilterSettings();
 #endif  // !BUILDFLAG(IS_ANDROID)
@@ -132,17 +132,17 @@ void CosmeticFiltersTabHelper::GetElementPickerLocalizedTexts(
     GetElementPickerLocalizedTextsCallback callback) {
   auto localization_data = mojom::ElementPickerLocalization::New(
       base::UTF16ToUTF8(l10n_util::GetStringUTF16(
-          IDS_BRAVE_ELEMENT_PICKER_CREATE_BTN_ENABLED_LABEL)),
+          IDS_CRUX_ELEMENT_PICKER_CREATE_BTN_ENABLED_LABEL)),
       base::UTF16ToUTF8(l10n_util::GetStringUTF16(
-          IDS_BRAVE_ELEMENT_PICKER_CREATE_BTN_DISABLED_LABEL)),
+          IDS_CRUX_ELEMENT_PICKER_CREATE_BTN_DISABLED_LABEL)),
       base::UTF16ToUTF8(
-          l10n_util::GetStringUTF16(IDS_BRAVE_ELEMENT_PICKER_MANAGE_BTN_LABEL)),
+          l10n_util::GetStringUTF16(IDS_CRUX_ELEMENT_PICKER_MANAGE_BTN_LABEL)),
       base::UTF16ToUTF8(l10n_util::GetStringUTF16(
-          IDS_BRAVE_ELEMENT_PICKER_SHOW_RULES_BTN_LABEL)),
+          IDS_CRUX_ELEMENT_PICKER_SHOW_RULES_BTN_LABEL)),
       base::UTF16ToUTF8(l10n_util::GetStringUTF16(
-          IDS_BRAVE_ELEMENT_PICKER_HIDE_RULES_BTN_LABEL)),
+          IDS_CRUX_ELEMENT_PICKER_HIDE_RULES_BTN_LABEL)),
       base::UTF16ToUTF8(
-          l10n_util::GetStringUTF16(IDS_BRAVE_ELEMENT_PICKER_QUIT_BTN_LABEL)));
+          l10n_util::GetStringUTF16(IDS_CRUX_ELEMENT_PICKER_QUIT_BTN_LABEL)));
   std::move(callback).Run(std::move(localization_data));
 }
 
@@ -157,7 +157,7 @@ WEB_CONTENTS_USER_DATA_KEY_IMPL(CosmeticFiltersTabHelper);
 }  // namespace cosmetic_filters
 
 #if !BUILDFLAG(IS_ANDROID)
-namespace brave {
+namespace crux {
 
 void LaunchContentPicker(BrowserWindowInterface* browser) {
   if (!browser) {
@@ -165,7 +165,7 @@ void LaunchContentPicker(BrowserWindowInterface* browser) {
   }
 
   if (!base::FeatureList::IsEnabled(
-          brave_shields::features::kBraveShieldsElementPicker)) {
+          crux_shields::features::kCruxShieldsElementPicker)) {
     return;
   }
 
@@ -180,10 +180,10 @@ void LaunchContentPicker(BrowserWindowInterface* browser) {
   }
 
   // Element blocking requires Shields (and ad blocking) to be enabled.
-  auto* shields = brave_shields::BraveShieldsTabHelper::From(
+  auto* shields = crux_shields::CruxShieldsTabHelper::From(
       tabs::TabInterface::MaybeGetFromContents(contents));
-  if (!shields || !shields->IsBraveShieldsEnabled() ||
-      shields->GetAdBlockMode() == brave_shields::mojom::AdBlockMode::ALLOW) {
+  if (!shields || !shields->IsCruxShieldsEnabled() ||
+      shields->GetAdBlockMode() == crux_shields::mojom::AdBlockMode::ALLOW) {
     return;
   }
 
@@ -196,5 +196,5 @@ void LaunchContentPicker(BrowserWindowInterface* browser) {
   cosmetic_filters::CosmeticFiltersTabHelper::LaunchContentPicker(contents);
 }
 
-}  // namespace brave
+}  // namespace crux
 #endif  // !BUILDFLAG(IS_ANDROID)

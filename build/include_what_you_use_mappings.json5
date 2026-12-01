@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-// IWYU mapping file consumed by brave/tools/cr/iwyu/run_iwyu.py.
+// IWYU mapping file consumed by crux/tools/cr/iwyu/run_iwyu.py.
 //
 // Chromium ships libc++, whose standard headers (`<algorithm>`, `<atomic>`,
 // ...) are split into many private detail headers under
@@ -26,7 +26,7 @@
 // enumerated per-header.
 //
 // IMPORTANT: the `@` regex matches the include string *including* its
-// delimiters.  Brave's compile commands produce both angle-bracket
+// delimiters.  Crux's compile commands produce both angle-bracket
 // (`<__algorithm/...>`) and quoted (`"__algorithm/..."`) forms depending
 // on platform / build config, so every rule has both variants.
 //
@@ -294,7 +294,7 @@
     'include': [
       '"ethash/hash_types.h"',
       'private',
-      '"brave/third_party/ethash/src/include/ethash/hash_types.h"',
+      '"crux/third_party/ethash/src/include/ethash/hash_types.h"',
       'public',
     ],
   },

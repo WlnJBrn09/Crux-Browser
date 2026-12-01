@@ -3,9 +3,9 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-// This list is used to ensure that Brave's default state for a feature is
+// This list is used to ensure that Crux's default state for a feature is
 // treated as an override, so that the custom logic in Chromium is active when
-// Brave's default state differs from Chromium's default state. A plain default
+// Crux's default state differs from Chromium's default state. A plain default
 // state switch is not sufficient for this purpose, because the default state is
 // not considered an override.
 X("AIDecisionModelAPI")

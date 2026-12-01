@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_MISC_METRICS_VERTICAL_TAB_METRICS_H_
-#define BRAVE_BROWSER_MISC_METRICS_VERTICAL_TAB_METRICS_H_
+#ifndef CRUX_BROWSER_MISC_METRICS_VERTICAL_TAB_METRICS_H_
+#define CRUX_BROWSER_MISC_METRICS_VERTICAL_TAB_METRICS_H_
 
 #include <memory>
 
 #include "base/containers/flat_map.h"
 #include "base/memory/raw_ptr.h"
 #include "base/scoped_observation.h"
-#include "brave/components/time_period_storage/weekly_storage.h"
+#include "crux/components/time_period_storage/weekly_storage.h"
 #include "chrome/browser/ui/browser_window/public/browser_collection_observer.h"
 #include "chrome/browser/ui/tabs/tab_strip_model_observer.h"
 #include "components/prefs/pref_change_registrar.h"
@@ -26,11 +26,11 @@ class TabStripModel;
 namespace misc_metrics {
 
 inline constexpr char kVerticalOpenTabsHistogramName[] =
-    "Brave.VerticalTabs.OpenTabs";
+    "Crux.VerticalTabs.OpenTabs";
 inline constexpr char kVerticalGroupTabsHistogramName[] =
-    "Brave.VerticalTabs.GroupTabs";
+    "Crux.VerticalTabs.GroupTabs";
 inline constexpr char kVerticalPinnedTabsHistogramName[] =
-    "Brave.VerticalTabs.PinnedTabs";
+    "Crux.VerticalTabs.PinnedTabs";
 
 enum class TabCountType {
   kOpen,
@@ -96,4 +96,4 @@ class VerticalTabMetrics : public BrowserCollectionObserver {
 
 }  // namespace misc_metrics
 
-#endif  // BRAVE_BROWSER_MISC_METRICS_VERTICAL_TAB_METRICS_H_
+#endif  // CRUX_BROWSER_MISC_METRICS_VERTICAL_TAB_METRICS_H_

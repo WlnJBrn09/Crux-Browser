@@ -5,11 +5,11 @@
 
 substitutions:
   - description: |
-      Report the channel name in official Brave builds
+      Report the channel name in official Crux builds
 
       Chrome only reports a channel name (beta, dev, ...) for official Google
-      Chrome builds. Brave is never GOOGLE_CHROME_BRANDING, so this is always
-      an empty-string branch unless we use OFFICIAL_BUILD instead, so Brave's
+      Chrome builds. Crux is never GOOGLE_CHROME_BRANDING, so this is always
+      an empty-string branch unless we use OFFICIAL_BUILD instead, so Crux's
       official builds report their channel the same way.
     regex:
       re_pattern: 'BUILDFLAG\(GOOGLE_CHROME_BRANDING\)'

@@ -20,7 +20,7 @@ import {
   EmailAliasesServiceObserverReceiver,
   EmailAliasesPromoHandlerInterface,
   EmailAliasesPromoHandler,
-} from 'gen/brave/components/email_aliases/email_aliases.mojom-webui.js'
+} from 'gen/crux/components/email_aliases/email_aliases.mojom-webui.js'
 import Col from './content/styles/Col'
 import Row from './content/styles/Row'
 import NytIcon from './content/assets/nyt-logo.svg'
@@ -369,7 +369,7 @@ const mount = () => {
     const observerReceiver = new EmailAliasesServiceObserverReceiver(observer)
     return () => observerReceiver.$.close()
   }
-  setIconBasePath('//resources/brave-icons')
+  setIconBasePath('//resources/crux-icons')
   createRoot(rootElement).render(
     <StyleSheetManager>
       <EmailAliasesPromoConnected

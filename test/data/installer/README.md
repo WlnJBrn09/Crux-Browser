@@ -4,7 +4,7 @@
 
 A compressed archive holding a differential update patch instead of chrome.7z,
 as consumed by `SetupUnpackArchiveDeltaTest` in
-`brave/chromium_src/chrome/installer/setup/unpack_archive_unittest.cc`.
+`crux/chromium_src/chrome/installer/setup/unpack_archive_unittest.cc`.
 
 To regenerate:
 

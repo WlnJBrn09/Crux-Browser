@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/password_manager/core/browser/import/csv_safari_password_sequence.h"
+#include "crux/components/password_manager/core/browser/import/csv_safari_password_sequence.h"
 
 #include <optional>
 #include <set>
@@ -18,7 +18,7 @@
 #include "base/not_fatal_until.h"
 #include "base/strings/string_util.h"
 #include "base/types/expected.h"
-#include "brave/components/password_manager/core/browser/import/csv_safari_password.h"
+#include "crux/components/password_manager/core/browser/import/csv_safari_password.h"
 #include "components/password_manager/core/browser/import/csv_field_parser.h"
 
 namespace password_manager {

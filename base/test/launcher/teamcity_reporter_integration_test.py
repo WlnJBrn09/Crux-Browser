@@ -3,9 +3,9 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Integration test for Brave Teamcity test launcher reporter output.
+"""Integration test for Crux Teamcity test launcher reporter output.
 
-Runs brave_unit_tests with disabled integration gtests and verifies ##teamcity
+Runs crux_unit_tests with disabled integration gtests and verifies ##teamcity
 service message output. Intended to run from the build output directory, e.g.:
 
   cd out/Default
@@ -35,7 +35,7 @@ class TeamcityReporterIntegrationTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
-        cls.test_binary = os.path.join(os.getcwd(), 'brave_unit_tests')
+        cls.test_binary = os.path.join(os.getcwd(), 'crux_unit_tests')
         if sys.platform == 'win32':
             cls.test_binary += '.exe'
 
@@ -45,7 +45,7 @@ class TeamcityReporterIntegrationTest(unittest.TestCase):
         args = self.base_test_args
 
         expected_lines = [
-            "##teamcity[testSuiteStarted name='brave_unit_tests']",
+            "##teamcity[testSuiteStarted name='crux_unit_tests']",
             "##teamcity[testRetrySupport enabled='true']",
             "##teamcity[testStarted name='DISABLED_TeamcityReporterIntegrationTest.Success'",
             "##teamcity[testFinished name='DISABLED_TeamcityReporterIntegrationTest.Success'",
@@ -66,7 +66,7 @@ class TeamcityReporterIntegrationTest(unittest.TestCase):
             "##teamcity[testFinished name='DISABLED_TeamcityReporterIntegrationTest.CheckFailure'",
             "##teamcity[testStarted name='DISABLED_TeamcityReporterIntegrationTest.Skipped'",
             "##teamcity[testFinished name='DISABLED_TeamcityReporterIntegrationTest.Skipped'",
-            "##teamcity[testSuiteFinished name='brave_unit_tests']",
+            "##teamcity[testSuiteFinished name='crux_unit_tests']",
         ]
 
         self._assert_teamcity_reporter_output(args, expected_lines)
@@ -77,7 +77,7 @@ class TeamcityReporterIntegrationTest(unittest.TestCase):
         ]
 
         expected_lines = [
-            "##teamcity[testSuiteStarted name='brave_unit_tests']",
+            "##teamcity[testSuiteStarted name='crux_unit_tests']",
             "##teamcity[testRetrySupport enabled='true']",
             "##teamcity[testStarted name='DISABLED_TeamcityReporterIntegrationTest.Success'",
             "##teamcity[testFinished name='DISABLED_TeamcityReporterIntegrationTest.Success'",
@@ -98,7 +98,7 @@ class TeamcityReporterIntegrationTest(unittest.TestCase):
             "##teamcity[testFinished name='DISABLED_TeamcityReporterIntegrationTest.CheckFailure'",
             "##teamcity[testStarted name='DISABLED_TeamcityReporterIntegrationTest.Skipped'",
             "##teamcity[testFinished name='DISABLED_TeamcityReporterIntegrationTest.Skipped'",
-            "##teamcity[testSuiteFinished name='brave_unit_tests']",
+            "##teamcity[testSuiteFinished name='crux_unit_tests']",
         ]
 
         self._assert_teamcity_reporter_output(args, expected_lines)

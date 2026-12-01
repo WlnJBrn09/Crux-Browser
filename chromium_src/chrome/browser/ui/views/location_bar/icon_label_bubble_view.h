@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_VIEWS_LOCATION_BAR_ICON_LABEL_BUBBLE_VIEW_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_VIEWS_LOCATION_BAR_ICON_LABEL_BUBBLE_VIEW_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_VIEWS_LOCATION_BAR_ICON_LABEL_BUBBLE_VIEW_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_VIEWS_LOCATION_BAR_ICON_LABEL_BUBBLE_VIEW_H_
 
-class BraveLocationBarView;
+class CruxLocationBarView;
 
-// Making this class friend of `BraveLocationBarView`, so `GetMinimumSize` can
+// Making this class friend of `CruxLocationBarView`, so `GetMinimumSize` can
 // be called for its icons, as this function is now overridden in
 // `IconLabelBubbleView` and made protected.
 #define UpdateLabelColors            \
   UpdateLabelColors_Unused();        \
-  friend class BraveLocationBarView; \
+  friend class CruxLocationBarView; \
   void UpdateLabelColors
 
 // Add a method to always show the label
@@ -30,4 +30,4 @@ class BraveLocationBarView;
 #undef ShouldShowLabel
 #undef UpdateLabelColors
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_VIEWS_LOCATION_BAR_ICON_LABEL_BUBBLE_VIEW_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_VIEWS_LOCATION_BAR_ICON_LABEL_BUBBLE_VIEW_H_

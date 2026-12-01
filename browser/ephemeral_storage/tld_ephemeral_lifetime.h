@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_EPHEMERAL_STORAGE_TLD_EPHEMERAL_LIFETIME_H_
-#define BRAVE_BROWSER_EPHEMERAL_STORAGE_TLD_EPHEMERAL_LIFETIME_H_
+#ifndef CRUX_BROWSER_EPHEMERAL_STORAGE_TLD_EPHEMERAL_LIFETIME_H_
+#define CRUX_BROWSER_EPHEMERAL_STORAGE_TLD_EPHEMERAL_LIFETIME_H_
 
 #include <string>
 
@@ -13,7 +13,7 @@
 #include "base/memory/ref_counted.h"
 #include "base/memory/scoped_refptr.h"
 #include "base/memory/weak_ptr.h"
-#include "brave/components/ephemeral_storage/ephemeral_storage_service.h"
+#include "crux/components/ephemeral_storage/ephemeral_storage_service.h"
 #include "content/public/browser/storage_partition_config.h"
 #include "third_party/abseil-cpp/absl/container/flat_hash_map.h"
 
@@ -76,4 +76,4 @@ class TLDEphemeralLifetime : public base::RefCounted<TLDEphemeralLifetime> {
 
 }  // namespace ephemeral_storage
 
-#endif  // BRAVE_BROWSER_EPHEMERAL_STORAGE_TLD_EPHEMERAL_LIFETIME_H_
+#endif  // CRUX_BROWSER_EPHEMERAL_STORAGE_TLD_EPHEMERAL_LIFETIME_H_

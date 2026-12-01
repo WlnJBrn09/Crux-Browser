@@ -3,22 +3,22 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/brave_talk/buildflags/buildflags.gni")
-import("//brave/components/web_discovery/buildflags/buildflags.gni")
+import("//crux/components/crux_talk/buildflags/buildflags.gni")
+import("//crux/components/web_discovery/buildflags/buildflags.gni")
 
-brave_extensions_api_uncompiled_sources = []
-brave_extensions_api_root_namespace = "extensions::api::%(namespace)s"
-brave_extensions_api_schema_include_rules =
-    "//brave/common/extensions/api:extensions::api::%(namespace)s"
+crux_extensions_api_uncompiled_sources = []
+crux_extensions_api_root_namespace = "extensions::api::%(namespace)s"
+crux_extensions_api_schema_include_rules =
+    "//crux/common/extensions/api:extensions::api::%(namespace)s"
 
-schema_sources_ = [ "brave_theme.json" ]
+schema_sources_ = [ "crux_theme.json" ]
 
 if (enable_web_discovery) {
   schema_sources_ += [ "web_discovery.json" ]
 }
 
-if (enable_brave_talk) {
-  schema_sources_ += [ "brave_talk.json" ]
+if (enable_crux_talk) {
+  schema_sources_ += [ "crux_talk.json" ]
 }
 
-brave_extensions_api_schema_sources = get_path_info(schema_sources_, "abspath")
+crux_extensions_api_schema_sources = get_path_info(schema_sources_, "abspath")

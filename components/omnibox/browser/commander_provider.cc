@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/omnibox/browser/commander_provider.h"
+#include "crux/components/omnibox/browser/commander_provider.h"
 
 #include "base/check.h"
 #include "base/memory/scoped_refptr.h"
-#include "brave/components/commander/browser/commander_frontend_delegate.h"
-#include "brave/components/commander/common/constants.h"
-#include "brave/components/commander/common/features.h"
-#include "brave/components/omnibox/browser/brave_omnibox_prefs.h"
-#include "brave/components/omnibox/browser/commander_action.h"
+#include "crux/components/commander/browser/commander_frontend_delegate.h"
+#include "crux/components/commander/common/constants.h"
+#include "crux/components/commander/common/features.h"
+#include "crux/components/omnibox/browser/crux_omnibox_prefs.h"
+#include "crux/components/omnibox/browser/commander_action.h"
 #include "components/omnibox/browser/autocomplete_match.h"
 #include "components/omnibox/browser/autocomplete_match_type.h"
 #include "components/omnibox/browser/autocomplete_provider_client.h"
@@ -22,7 +22,7 @@
 namespace commander {
 CommanderProvider::CommanderProvider(AutocompleteProviderClient* client,
                                      AutocompleteProviderListener* listener)
-    : AutocompleteProvider(AutocompleteProvider::Type::kBraveCommander),
+    : AutocompleteProvider(AutocompleteProvider::Type::kCruxCommander),
       client_(client) {
   if (listener) {
     AddListener(listener);
@@ -73,7 +73,7 @@ void CommanderProvider::OnCommanderUpdated() {
   if (!has_prefix &&
       (!client_->GetPrefs()->GetBoolean(
            omnibox::kCommanderSuggestionsEnabled) ||
-       !base::FeatureList::IsEnabled(features::kBraveCommandsInOmnibox))) {
+       !base::FeatureList::IsEnabled(features::kCruxCommandsInOmnibox))) {
     return;
   }
 

@@ -4,12 +4,12 @@ rubric: defaults
 severity: regression
 ---
 
-**Rule.** Brave's Blink runtime feature pins name features that exist, keep them
+**Rule.** Crux's Blink runtime feature pins name features that exist, keep them
 off, and go through the json5 plaster where they can.
 
 **Why.** Blink runtime features don't show up in a `BASE_FEATURE` diff. A json5
 pin (`set_blink_runtime_enabled_feature_state`) marks its entry
-`brave_base_feature_overridden`, so the build checks it: it needs an `X()` in
+`crux_base_feature_overridden`, so the build checks it: it needs an `X()` in
 `base/compile_overridden_features.inc`, and its `RUNTIME_FLAG` in
 `runtime_enabled_features_unittest.cc` stops building when upstream removes the
 flag. An `EnableFeatureFromString` name is silently ignored when upstream
@@ -32,5 +32,5 @@ dead.
   exposed on desktop.
 - M159, 8135.0: `FledgeMultiBid`, removed by
   [2ae93f9b43b9](https://chromium.googlesource.com/chromium/src/+/2ae93f9b43b9bb8d54e382a9257ef950feaa308c),
-  stayed in `brave_content_renderer_client.cc` after its json5 pins were
+  stayed in `crux_content_renderer_client.cc` after its json5 pins were
   dropped.

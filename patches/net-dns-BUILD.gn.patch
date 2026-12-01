@@ -1,12 +1,12 @@
 diff --git a/net/dns/BUILD.gn b/net/dns/BUILD.gn
-index 5f416202e142225d8a4361ac47cb2288ee4c537f..6711bd99a2c345bec72f4dd4dd26779329a7abb3 100644
+index 5f416202e142225d8a4361ac47cb2288ee4c537f..c3ffd2c59836028d2949a55d08f842944621b10d 100644
 --- a/net/dns/BUILD.gn
 +++ b/net/dns/BUILD.gn
 @@ -124,6 +124,7 @@ source_set("dns") {
      "test_dns_config_service.cc",
      "test_dns_config_service.h",
    ]
-+  sources += brave_net_dns_sources
++  sources += crux_net_dns_sources
  
    if (is_win) {
      sources += [
@@ -14,7 +14,7 @@ index 5f416202e142225d8a4361ac47cb2288ee4c537f..6711bd99a2c345bec72f4dd4dd267793
    }
  
    deps = [ "//net:net_deps" ]
-+  deps += brave_net_dns_deps
++  deps += crux_net_dns_deps
  
    public_deps = [
      ":dns_client",
@@ -22,7 +22,7 @@ index 5f416202e142225d8a4361ac47cb2288ee4c537f..6711bd99a2c345bec72f4dd4dd267793
      "stale_host_resolver_unittest.cc",
      "system_dns_config_change_notifier_unittest.cc",
    ]
-+  sources += brave_net_dns_unit_test_sources
++  sources += crux_net_dns_unit_test_sources
  
    if (is_win) {
      sources += [ "dns_config_service_win_unittest.cc" ]
@@ -30,7 +30,7 @@ index 5f416202e142225d8a4361ac47cb2288ee4c537f..6711bd99a2c345bec72f4dd4dd267793
      "//testing/gtest",
      "//third_party/fuzztest",
    ]
-+  deps += brave_net_dns_deps
++  deps += crux_net_dns_deps
  
    # TODO(crbug.com/40031409): Fix code that adds exit-time destructors and
    # enable the diagnostic by removing this line.

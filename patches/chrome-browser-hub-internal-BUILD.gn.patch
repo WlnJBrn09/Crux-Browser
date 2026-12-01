@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/hub/internal/BUILD.gn b/chrome/browser/hub/internal/BUILD.gn
-index 931fd0b3ac3f764900cdc581010a385582f44b53..f90697f65a9502cd6b815eb95586a7d35f452c72 100644
+index 931fd0b3ac3f764900cdc581010a385582f44b53..a09c1c8348c4c1900062ad8e6f81b4b3b0930a77 100644
 --- a/chrome/browser/hub/internal/BUILD.gn
 +++ b/chrome/browser/hub/internal/BUILD.gn
 @@ -74,6 +74,7 @@ android_library("java") {
      "android/java/src/org/chromium/chrome/browser/hub/swipe/HubPaneSwipeCoordinator.java",
      "android/java/src/org/chromium/chrome/browser/hub/swipe/HubPaneSwipeGestureHandler.java",
    ]
-+  sources += brave_browser_hub_internal_java_sources
++  sources += crux_browser_hub_internal_java_sources
    deps = [
      ":java_resources",
      "//base:base_java",
@@ -14,7 +14,7 @@ index 931fd0b3ac3f764900cdc581010a385582f44b53..f90697f65a9502cd6b815eb95586a7d3
      "//ui/edge_to_edge:java",
      "//url:url_java",
    ]
-+  deps += brave_browser_hub_internal_java_deps
++  deps += crux_browser_hub_internal_java_deps
  }
  
  android_resources("java_resources") {

@@ -8,7 +8,7 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#include "brave/components/history_embeddings/core/sql_database.h"
+#include "crux/components/history_embeddings/core/sql_database.h"
 
 #include <algorithm>
 
@@ -19,9 +19,9 @@
 #include "base/metrics/histogram_functions.h"
 #include "base/sequence_checker.h"
 #include "base/strings/string_util.h"
-#include "brave/components/history_embeddings/core/history_embeddings_features.h"
-#include "brave/components/history_embeddings/core/passages_util.h"
-#include "brave/components/history_embeddings/proto/history_embeddings.pb.h"
+#include "crux/components/history_embeddings/core/history_embeddings_features.h"
+#include "crux/components/history_embeddings/core/passages_util.h"
+#include "crux/components/history_embeddings/proto/history_embeddings.pb.h"
 #include "components/history/core/browser/history_backend.h"
 #include "components/os_crypt/async/common/encryptor.h"
 #include "sql/init_status.h"

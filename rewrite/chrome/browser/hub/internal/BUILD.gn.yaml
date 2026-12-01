@@ -4,14 +4,14 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave hub java sources.
+  - description: Add the Crux hub java sources.
     add_literal_to_list:
       target: java
       list_name: sources
-      literal: brave_browser_hub_internal_java_sources
+      literal: crux_browser_hub_internal_java_sources
 
-  - description: Add the Brave hub java deps.
+  - description: Add the Crux hub java deps.
     add_literal_to_list:
       target: java
       list_name: deps
-      literal: brave_browser_hub_internal_java_deps
+      literal: crux_browser_hub_internal_java_deps

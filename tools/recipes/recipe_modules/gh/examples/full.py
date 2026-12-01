@@ -13,7 +13,7 @@ from recipe_api import RecipeScriptApi
 from recipe_modules import gh, step
 from recipe_test_api import RecipeTestApi
 
-_REPO = 'brave/test'
+_REPO = 'crux/test'
 
 
 @dataclass
@@ -56,10 +56,10 @@ def GenTests(api: TEST_DEPS):
     yield api.test(
         'basic',
         api.step_data(
-            'list labels (brave/test)', api.gh.labels('bot/type/asan')
+            'list labels (crux/test)', api.gh.labels('bot/type/asan')
         ),
         api.step_data(
-            'list bot/type/asan issues (brave/test)',
+            'list bot/type/asan issues (crux/test)',
             api.gh.issues(
                 api.gh.issue(
                     7,
@@ -72,14 +72,14 @@ def GenTests(api: TEST_DEPS):
         ),
         api.post_process(
             post_process.StepCommandContains,
-            'list bot/type/asan issues (brave/test)',
+            'list bot/type/asan issues (crux/test)',
             [
                 'gh',
                 'api',
                 '--paginate',
                 '--jq',
                 '.[]',
-                'repos/brave/test/issues?state=all&labels=bot%2Ftype%2Fasan'
+                'repos/crux/test/issues?state=all&labels=bot%2Ftype%2Fasan'
                 '&per_page=100',
             ],
         ),
@@ -89,12 +89,12 @@ def GenTests(api: TEST_DEPS):
             ['echo', 'closed', 'completed', 'bot/type/asan'],
         ),
         api.post_process(post_process.DoesNotRun, 'found #8'),
-        api.post_process(post_process.MustRun, 'reopen issue #7 (brave/test)'),
+        api.post_process(post_process.MustRun, 'reopen issue #7 (crux/test)'),
         api.post_process(
-            post_process.MustRun, 'create label ci-concern (brave/test)'
+            post_process.MustRun, 'create label ci-concern (crux/test)'
         ),
         api.post_process(
-            post_process.DoesNotRun, 'create label bot/type/asan (brave/test)'
+            post_process.DoesNotRun, 'create label bot/type/asan (crux/test)'
         ),
         api.post_process(
             post_process.StepCommandContains,
@@ -106,14 +106,14 @@ def GenTests(api: TEST_DEPS):
     yield api.test(
         'open issue',
         api.step_data(
-            'list bot/type/asan issues (brave/test)',
+            'list bot/type/asan issues (crux/test)',
             api.gh.issues(api.gh.issue(3)),
         ),
         api.post_process(
-            post_process.DoesNotRun, 'reopen issue #3 (brave/test)'
+            post_process.DoesNotRun, 'reopen issue #3 (crux/test)'
         ),
         api.post_process(
-            post_process.MustRun, 'comment on issue #3 (brave/test)'
+            post_process.MustRun, 'comment on issue #3 (crux/test)'
         ),
         api.post_process(post_process.DropExpectation),
     )

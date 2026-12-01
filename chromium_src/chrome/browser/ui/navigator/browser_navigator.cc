@@ -5,8 +5,8 @@
 
 #include <string_view>
 
-#include "brave/browser/ui/brave_ui_features.h"
-#include "brave/components/containers/buildflags/buildflags.h"
+#include "crux/browser/ui/crux_ui_features.h"
+#include "crux/components/containers/buildflags/buildflags.h"
 #include "chrome/browser/tab_contents/tab_util.h"
 #include "chrome/browser/ui/navigator/browser_navigator_params.h"
 #include "content/public/common/url_constants.h"
@@ -14,7 +14,7 @@
 
 #if BUILDFLAG(ENABLE_CONTAINERS)
 namespace containers {
-// Implemented in brave/browser/containers/containers_navigator_utils.cc.
+// Implemented in crux/browser/containers/containers_navigator_utils.cc.
 std::optional<content::StoragePartitionConfig>
 GetStoragePartitionConfigToInherit(const NavigateParams& params);
 }  // namespace containers
@@ -22,8 +22,8 @@ GetStoragePartitionConfigToInherit(const NavigateParams& params);
 
 namespace {
 
-void UpdateBraveScheme(NavigateParams* params) {
-  if (params->url.SchemeIs(content::kBraveUIScheme)) {
+void UpdateCruxScheme(NavigateParams* params) {
+  if (params->url.SchemeIs(content::kCruxUIScheme)) {
     GURL::Replacements replacements;
     replacements.SetSchemeStr(content::kChromeUIScheme);
     params->url = params->url.ReplaceComponents(replacements);
@@ -38,7 +38,7 @@ void MaybeOverridePopupDisposition(NavigateParams* params) {
 }
 
 void UpdateParams(NavigateParams* params) {
-  UpdateBraveScheme(params);
+  UpdateCruxScheme(params);
   MaybeOverridePopupDisposition(params);
 }
 

@@ -5,10 +5,10 @@
 
 substitutions:
   - description: |-
-      Handle Brave's extra ImporterType enum values in the UMA switch.
+      Handle Crux's extra ImporterType enum values in the UMA switch.
 
-      Brave adds several importer types (Chrome, Edge Chromium, Vivaldi, Opera,
-      Yandex, Whale, Brave). Add explicit no-op cases at the top of the
+      Crux adds several importer types (Chrome, Edge Chromium, Vivaldi, Opera,
+      Yandex, Whale, Crux). Add explicit no-op cases at the top of the
       LogImporterUseToMetrics switch so it stays exhaustive without a default,
       matching Chromium's UNKNOWN bucketing for types it doesn't track.
     regex:
@@ -21,5 +21,5 @@ substitutions:
             case user_data_importer::TYPE_OPERA:
             case user_data_importer::TYPE_YANDEX:
             case user_data_importer::TYPE_WHALE:
-            case user_data_importer::TYPE_BRAVE:
+            case user_data_importer::TYPE_CRUX:
               break;

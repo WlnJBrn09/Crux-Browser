@@ -6,9 +6,9 @@
 #include "build/build_config.h"  // For OS_LINUX
 
 #if BUILDFLAG(IS_LINUX)
-#include "brave/browser/ui/views/brave_views_delegate_linux.h"
+#include "crux/browser/ui/views/crux_views_delegate_linux.h"
 #undef ChromeViewsDelegate
-#define ChromeViewsDelegate BraveViewsDelegateLinux
+#define ChromeViewsDelegate CruxViewsDelegateLinux
 #endif  // BUILDFLAG(IS_LINUX)
 
 #include <chrome/browser/ui/views/chrome_browser_main_extra_parts_views.cc>

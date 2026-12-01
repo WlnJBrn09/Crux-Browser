@@ -7,14 +7,14 @@
 
 namespace gcm {
 
-BraveGCMDriverDesktop::~BraveGCMDriverDesktop() = default;
+CruxGCMDriverDesktop::~CruxGCMDriverDesktop() = default;
 
-void BraveGCMDriverDesktop::SetEnabled(bool enabled) {
+void CruxGCMDriverDesktop::SetEnabled(bool enabled) {
   enabled_ = enabled;
   initialized_ = true;
 }
 
-GCMClient::Result BraveGCMDriverDesktop::EnsureStarted(
+GCMClient::Result CruxGCMDriverDesktop::EnsureStarted(
     GCMClient::StartMode start_mode) {
   if (!initialized_ || !enabled_) {
     return GCMClient::GCM_DISABLED;

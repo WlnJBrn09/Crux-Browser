@@ -11,14 +11,14 @@
 namespace security_interstitials {
 
 namespace {
-constexpr char kBraveLearnMoreLink[] =
+constexpr char kCruxLearnMoreLink[] =
     "https://support.brave.app/hc/en-us/articles/15513090104717";
 }  // namespace
 
 }  // namespace security_interstitials
 
 #define OpenUrlInNewForegroundTab(...) \
-  OpenUrlInNewForegroundTab(GURL(kBraveLearnMoreLink))
+  OpenUrlInNewForegroundTab(GURL(kCruxLearnMoreLink))
 
 #include <components/security_interstitials/content/https_only_mode_blocking_page.cc>
 

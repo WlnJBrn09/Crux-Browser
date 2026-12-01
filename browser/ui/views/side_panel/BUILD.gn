@@ -9,9 +9,9 @@ assert(toolkit_views)
 
 source_set("side_panel") {
   sources = [
-    "brave_side_panel_header.cc",
-    "brave_side_panel_header.h",
-    "brave_side_panel_header_controller.h",
+    "crux_side_panel_header.cc",
+    "crux_side_panel_header.h",
+    "crux_side_panel_header_controller.h",
     "side_panel_utils.h",
   ]
 
@@ -29,17 +29,17 @@ source_set("side_panel") {
 
 source_set("side_panel_impl") {
   sources = [
-    "brave_side_panel_header_controller.cc",
+    "crux_side_panel_header_controller.cc",
     "side_panel_utils.cc",
   ]
 
   deps = [
     ":side_panel",
     "//base",
-    "//brave/app:brave_generated_resources_grit_grit",
-    "//brave/browser/ui:ui_features",
-    "//brave/browser/ui/views:layout_provider",
-    "//brave/components/vector_icons",
+    "//crux/app:crux_generated_resources_grit_grit",
+    "//crux/browser/ui:ui_features",
+    "//crux/browser/ui/views:layout_provider",
+    "//crux/components/vector_icons",
     "//chrome/app:generated_resources",
     "//chrome/browser/profiles:profile",
     "//chrome/browser/ui:singleton_tabs",
@@ -59,7 +59,7 @@ source_set("unit_tests") {
   testonly = true
 
   sources = [
-    "brave_side_panel_header_controller_unittest.cc",
+    "crux_side_panel_header_controller_unittest.cc",
     "side_panel_entry_unittest.cc",
     "side_panel_utils_unittest.cc",
   ]
@@ -68,7 +68,7 @@ source_set("unit_tests") {
     ":side_panel",
     ":side_panel_impl",
     "//base/test:test_support",
-    "//brave/browser/ui/views:layout_provider",
+    "//crux/browser/ui/views:layout_provider",
     "//chrome/browser/profiles:profile",
     "//chrome/browser/ui/browser_window/test:test_support",
     "//chrome/browser/ui/side_panel",

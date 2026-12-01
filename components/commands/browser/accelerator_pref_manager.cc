@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/commands/browser/accelerator_pref_manager.h"
+#include "crux/components/commands/browser/accelerator_pref_manager.h"
 
 #include <string>
 
@@ -13,7 +13,7 @@
 #include "base/logging.h"
 #include "base/strings/string_number_conversions.h"
 #include "base/values.h"
-#include "brave/components/commands/common/accelerator_parsing.h"
+#include "crux/components/commands/common/accelerator_parsing.h"
 #include "components/prefs/pref_service.h"
 #include "components/prefs/scoped_user_pref_update.h"
 #include "ui/base/accelerators/accelerator.h"
@@ -24,8 +24,8 @@ namespace {
 // A dictionary of command_id: [ "shortcut" ]
 // for example:
 // { 1: [ "Control+KeyC", "Control+KeySpace" ] }
-constexpr char kAcceleratorsPrefs[] = "brave.accelerators";
-constexpr char kDefaultAcceleratorsPrefs[] = "brave.default_accelerators";
+constexpr char kAcceleratorsPrefs[] = "crux.accelerators";
+constexpr char kDefaultAcceleratorsPrefs[] = "crux.default_accelerators";
 
 AcceleratorPrefManager::Accelerators GetAcceleratorsFromPref(
     const std::string& pref,

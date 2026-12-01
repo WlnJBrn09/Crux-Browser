@@ -14,7 +14,7 @@ const conversation: ConversationDataJson = {
           '$bigint': '13422038530401525',
         },
       },
-      'fromBraveSearchSERP': false,
+      'fromCruxSearchSERP': false,
       'actionType': 5,
       'characterType': 0,
       'text':
@@ -32,7 +32,7 @@ const conversation: ConversationDataJson = {
         },
         {
           'toolUseEvent': {
-            'toolName': 'brave_web_search',
+            'toolName': 'crux_web_search',
             'id': 'tooluse_hIGgH0XcqLfvyJYjrLL4gZ',
             'argumentsJson':
               '{"query": ["What is the average mortgage interest rate in the US today 2026"], "country": "US", "language": "en"}',
@@ -181,7 +181,7 @@ const conversation: ConversationDataJson = {
           '$bigint': '13422038531930343',
         },
       },
-      'fromBraveSearchSERP': false,
+      'fromCruxSearchSERP': false,
       'actionType': 1,
       'characterType': 1,
       'text':
@@ -203,7 +203,7 @@ const conversation: ConversationDataJson = {
           '$bigint': '13422038544416645',
         },
       },
-      'fromBraveSearchSERP': false,
+      'fromCruxSearchSERP': false,
       'actionType': 1,
       'characterType': 1,
       'text':
@@ -218,7 +218,7 @@ const conversation: ConversationDataJson = {
         },
       },
       'uploadedFiles': [],
-      'fromBraveSearchSERP': false,
+      'fromCruxSearchSERP': false,
       'actionType': 5,
       'characterType': 0,
       'text':
@@ -230,7 +230,7 @@ const conversation: ConversationDataJson = {
       'events': [
         {
           'toolUseEvent': {
-            'toolName': 'brave_web_search',
+            'toolName': 'crux_web_search',
             'id': 'tooluse_Zjmvd2CgnN2zAkXRjvo8Q2',
             'argumentsJson':
               '{"country": "GB", "language": "en", "query": ["What is the average mortgage interest rate in the UK today 2026","Current GBP USD exchange rate"]}',
@@ -245,7 +245,7 @@ const conversation: ConversationDataJson = {
                       },
                       'faviconUrl': {
                         'url':
-                          'chrome-untrusted://resources/brave-icons/globe.svg',
+                          'chrome-untrusted://resources/crux-icons/globe.svg',
                       },
                       'pageContent':
                         "Here is some Currency Conversion data in JSON format:\n Conversion Query: {'from_currency': {'full_name': 'British Pound Sterling', 'code': 'GBP', 'decimals': 2}, 'to_currency': {'full_name': 'United States Dollar', 'code': 'USD', 'decimals': 2}, 'amount': 1.0}\n Conversion Result: {'rate': 1.357575, 'timestamp': 0}\n Currency Data Timeseries: {'time_range': '1m', 'ts_exchange_rate': [['2026-03-31', 1.32432], ['2026-04-01', 1.330221], ['2026-04-02', 1.323075], ['2026-04-03', 1.3202], ['2026-04-04', 1.32205], ['2026-04-05', 1.318731], ['2026-04-06', 1.323364], ['2026-04-07', 1.339809], ['2026-04-08', 1.339307], ['2026-04-09', 1.342958], ['2026-04-10', 1.3455], ['2026-04-11', 1.3455], ['2026-04-12', 1.339163], ['2026-04-13', 1.351561], ['2026-04-14', 1.357488], ['2026-04-15', 1.357266], ['2026-04-16', 1.352567], ['2026-04-17', 1.3524], ['2026-04-18', 1.3524], ['2026-04-19', 1.348345], ['2026-04-20', 1.353153], ['2026-04-21', 1.350895], ['2026-04-22', 1.349974], ['2026-04-23', 1.34652], ['2026-04-24', 1.35328], ['2026-04-25', 1.34955], ['2026-04-26', 1.351455], ['2026-04-27', 1.353638], ['2026-04-28', 1.35242], ['2026-04-29', 1.34882], ['2026-04-30', 1.357575]]}",
@@ -365,7 +365,7 @@ const conversation: ConversationDataJson = {
                   'url': 'https://fixer.io/',
                 },
                 'faviconUrl': {
-                  'url': 'chrome-untrusted://resources/brave-icons/globe.svg',
+                  'url': 'chrome-untrusted://resources/crux-icons/globe.svg',
                 },
                 'pageContent':
                   "Here is some Currency Conversion data in JSON format:\n Conversion Query: {'from_currency': {'full_name': 'British Pound Sterling', 'code': 'GBP', 'decimals': 2}, 'to_currency': {'full_name': 'United States Dollar', 'code': 'USD', 'decimals': 2}, 'amount': 1.0}\n Conversion Result: {'rate': 1.357575, 'timestamp': 0}\n Currency Data Timeseries: {'time_range': '1m', 'ts_exchange_rate': [['2026-03-31', 1.32432], ['2026-04-01', 1.330221], ['2026-04-02', 1.323075], ['2026-04-03', 1.3202], ['2026-04-04', 1.32205], ['2026-04-05', 1.318731], ['2026-04-06', 1.323364], ['2026-04-07', 1.339809], ['2026-04-08', 1.339307], ['2026-04-09', 1.342958], ['2026-04-10', 1.3455], ['2026-04-11', 1.3455], ['2026-04-12', 1.339163], ['2026-04-13', 1.351561], ['2026-04-14', 1.357488], ['2026-04-15', 1.357266], ['2026-04-16', 1.352567], ['2026-04-17', 1.3524], ['2026-04-18', 1.3524], ['2026-04-19', 1.348345], ['2026-04-20', 1.353153], ['2026-04-21', 1.350895], ['2026-04-22', 1.349974], ['2026-04-23', 1.34652], ['2026-04-24', 1.35328], ['2026-04-25', 1.34955], ['2026-04-26', 1.351455], ['2026-04-27', 1.353638], ['2026-04-28', 1.35242], ['2026-04-29', 1.34882], ['2026-04-30', 1.357575]]}",
@@ -468,7 +468,7 @@ const conversation: ConversationDataJson = {
           '$bigint': '13422039396038248',
         },
       },
-      'fromBraveSearchSERP': false,
+      'fromCruxSearchSERP': false,
       'actionType': 1,
       'characterType': 1,
       'text': '',

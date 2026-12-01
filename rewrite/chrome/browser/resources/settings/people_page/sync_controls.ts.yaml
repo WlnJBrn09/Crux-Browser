@@ -5,20 +5,20 @@
 
 substitutions:
   - description: |-
-      Notify sync of the page visit from Brave's sync setup route.
+      Notify sync of the page visit from Crux's sync setup route.
 
-      Brave hosts these controls under BRAVE_SYNC_SETUP, not SYNC_ADVANCED.
+      Crux hosts these controls under CRUX_SYNC_SETUP, not SYNC_ADVANCED.
     regex:
       re_pattern:
         '(override connectedCallback\(\) \{.*?currentRoute ===
         routes\.)SYNC_ADVANCED'
       re_flags: [DOTALL]
-      replace: '\1BRAVE_SYNC_SETUP'
+      replace: '\1CRUX_SYNC_SETUP'
 
   - description: |-
       Let toggles follow "Sync everything" when there is no sync status.
 
-      Brave's sync page doesn't hand these controls a sync status, so the
+      Crux's sync page doesn't hand these controls a sync status, so the
       upstream logic would leave every toggle disabled.
     regex:
       re_pattern: '(protected disableTypeCheckBox_\(.*?\{\n)'
@@ -63,8 +63,8 @@ substitutions:
       re_pattern: '(\n)( *)(override connectedCallback\(\) \{)'
       replace: |-
         \1\2protected accessor isAiChatSyncEnabled_: boolean =
-        \2    loadTimeData.valueExists('isBraveSyncAIChatEnabled') &&
-        \2    loadTimeData.getBoolean('isBraveSyncAIChatEnabled');
+        \2    loadTimeData.valueExists('isCruxSyncAIChatEnabled') &&
+        \2    loadTimeData.getBoolean('isCruxSyncAIChatEnabled');
         \2protected accessor aiChatCheckboxLabel_: string =
         \2    this.isAiChatSyncEnabled_ ?
         \2    loadTimeData.getString('aiChatCheckboxLabel') :

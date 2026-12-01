@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_REQUEST_OTR_COMMON_FEATURES_H_
-#define BRAVE_COMPONENTS_REQUEST_OTR_COMMON_FEATURES_H_
+#ifndef CRUX_COMPONENTS_REQUEST_OTR_COMMON_FEATURES_H_
+#define CRUX_COMPONENTS_REQUEST_OTR_COMMON_FEATURES_H_
 
 #include "base/feature_list.h"
 
 namespace request_otr {
 namespace features {
 
-BASE_DECLARE_FEATURE(kBraveRequestOTRTab);
+BASE_DECLARE_FEATURE(kCruxRequestOTRTab);
 
 }  // namespace features
 }  // namespace request_otr
 
-#endif  // BRAVE_COMPONENTS_REQUEST_OTR_COMMON_FEATURES_H_
+#endif  // CRUX_COMPONENTS_REQUEST_OTR_COMMON_FEATURES_H_

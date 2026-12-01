@@ -3,7 +3,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/email_aliases/buildflags/buildflags.gni")
+import("//crux/components/email_aliases/buildflags/buildflags.gni")
 
 assert(enable_email_aliases)
 
@@ -17,20 +17,20 @@ source_set("email_aliases") {
 
   deps = [
     "//base",
-    "//brave/browser/brave_account",
-    "//brave/browser/email_aliases",
-    "//brave/browser/resources/settings:resources",
-    "//brave/browser/resources/settings:resources_grit",
-    "//brave/browser/ui/brave_account",
-    "//brave/components/brave_account",
-    "//brave/components/brave_account/mojom",
-    "//brave/components/brave_account/resources",
-    "//brave/components/constants",
-    "//brave/components/email_aliases:features",
-    "//brave/components/email_aliases:mojom",
-    "//brave/components/email_aliases:service",
-    "//brave/components/resources:static_resources_grit",
-    "//brave/components/resources:strings_grit",
+    "//crux/browser/crux_account",
+    "//crux/browser/email_aliases",
+    "//crux/browser/resources/settings:resources",
+    "//crux/browser/resources/settings:resources_grit",
+    "//crux/browser/ui/crux_account",
+    "//crux/components/crux_account",
+    "//crux/components/crux_account/mojom",
+    "//crux/components/crux_account/resources",
+    "//crux/components/constants",
+    "//crux/components/email_aliases:features",
+    "//crux/components/email_aliases:mojom",
+    "//crux/components/email_aliases:service",
+    "//crux/components/resources:static_resources_grit",
+    "//crux/components/resources:strings_grit",
     "//chrome/browser/profiles:profile",
     "//chrome/browser/ui/webui",
     "//ui/webui",

@@ -15,13 +15,13 @@ substitutions:
       code: |-
         bool should_always_hide_close_button_ = false;
         bool can_close_tab_via_middle_button_click_ = true;
-        brave_tabs::TabMinWidthMode tab_min_width_mode_{};
+        crux_tabs::TabMinWidthMode tab_min_width_mode_{};
         bool horizontal_scrolling_enabled_ = false;
 
   - description: |-
       Add setters for the state above, and override the queries they control.
 
-      Covers the TabSlotController queries Brave added: close button,
+      Covers the TabSlotController queries Crux added: close button,
       vertical tabs, tab accent, middle-click-close, tree tabs, and tab
       min-width mode.
     add_to_public:
@@ -53,11 +53,11 @@ substitutions:
         bool IsInCollapsedTreeTabNode(
             const tree_tab::TreeTabNodeId& id) const override;
 
-        void set_tab_min_width_mode(brave_tabs::TabMinWidthMode mode) {
+        void set_tab_min_width_mode(crux_tabs::TabMinWidthMode mode) {
           tab_min_width_mode_ = mode;
         }
         void set_horizontal_scrolling_enabled(bool enabled) {
           horizontal_scrolling_enabled_ = enabled;
         }
-        brave_tabs::TabMinWidthMode GetTabMinWidthMode() const override;
+        crux_tabs::TabMinWidthMode GetTabMinWidthMode() const override;
         bool IsHorizontalScrollingEnabled() const override;

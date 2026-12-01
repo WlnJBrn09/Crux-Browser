@@ -3,7 +3,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/tor/buildflags/buildflags.gni")
+import("//crux/components/tor/buildflags/buildflags.gni")
 
 source_set("browser_tests") {
   testonly = true
@@ -14,7 +14,7 @@ source_set("browser_tests") {
 
   deps = [
     "//base",
-    "//brave/components/tor/buildflags",
+    "//crux/components/tor/buildflags",
     "//chrome/browser/profiles:profile",
     "//chrome/browser/ui/browser_window",
     "//chrome/browser/ui/tabs:tab_strip",
@@ -27,8 +27,8 @@ source_set("browser_tests") {
 
   if (enable_tor) {
     deps += [
-      "//brave/browser/tor",
-      "//brave/components/tor",
+      "//crux/browser/tor",
+      "//crux/components/tor",
     ]
   }
 }

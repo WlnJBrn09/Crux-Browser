@@ -8,10 +8,10 @@ substitutions:
       Add AUTOPLAY handling to the fallback `switch (permission.type)`
       in `PageInfoViewFactory::GetPermissionIcon`.
 
-      Brave introduces its own `AUTOPLAY` content setting and renders it
+      Crux introduces its own `AUTOPLAY` content setting and renders it
       with `kAutoplayStatusIcon`. The icon symbol is brought into scope
       by the chromium_src shadow file's
-      `brave/components/vector_icons/vector_icons.h` include — keeping
+      `crux/components/vector_icons/vector_icons.h` include — keeping
       this plaster to the in-function insertion that cannot be expressed
       at file scope.
 

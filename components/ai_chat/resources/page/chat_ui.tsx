@@ -36,7 +36,7 @@ import { useIOSOneTapFix } from '../common/useIOSOneTapFix'
 
 // Perform any setup specific to this platform
 
-setIconBasePath('chrome://resources/brave-icons')
+setIconBasePath('chrome://resources/crux-icons')
 
 // Create global mojo connections
 const aiChat = bindWebUiServices()

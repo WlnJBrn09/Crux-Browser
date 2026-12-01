@@ -1,0 +1,27 @@
+/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this file,
+ * You can obtain one at https://mozilla.org/MPL/2.0/. */
+
+#ifndef CRUX_COMPONENTS_CRUX_ADS_CORE_INTERNAL_SERVING_ELIGIBLE_ADS_EXCLUSION_RULES_DISLIKE_EXCLUSION_RULE_H_
+#define CRUX_COMPONENTS_CRUX_ADS_CORE_INTERNAL_SERVING_ELIGIBLE_ADS_EXCLUSION_RULES_DISLIKE_EXCLUSION_RULE_H_
+
+#include <string>
+
+#include "crux/components/crux_ads/core/internal/serving/eligible_ads/exclusion_rules/exclusion_rule_interface.h"
+
+namespace crux_ads {
+
+struct CreativeAdInfo;
+
+class DislikeExclusionRule final
+    : public ExclusionRuleInterface<CreativeAdInfo> {
+ public:
+  // ExclusionRuleInterface:
+  std::string GetCacheKey(const CreativeAdInfo& creative_ad) const override;
+  bool ShouldInclude(const CreativeAdInfo& creative_ad) const override;
+};
+
+}  // namespace crux_ads
+
+#endif  // CRUX_COMPONENTS_CRUX_ADS_CORE_INTERNAL_SERVING_ELIGIBLE_ADS_EXCLUSION_RULES_DISLIKE_EXCLUSION_RULE_H_

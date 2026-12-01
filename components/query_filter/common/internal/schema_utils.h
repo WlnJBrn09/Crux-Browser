@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_QUERY_FILTER_COMMON_INTERNAL_SCHEMA_UTILS_H_
-#define BRAVE_COMPONENTS_QUERY_FILTER_COMMON_INTERNAL_SCHEMA_UTILS_H_
+#ifndef CRUX_COMPONENTS_QUERY_FILTER_COMMON_INTERNAL_SCHEMA_UTILS_H_
+#define CRUX_COMPONENTS_QUERY_FILTER_COMMON_INTERNAL_SCHEMA_UTILS_H_
 
 #include <string>
 #include <string_view>
 
 #include "base/containers/flat_set.h"
 #include "base/containers/span.h"
-#include "brave/components/query_filter/common/schema.h"
+#include "crux/components/query_filter/common/schema.h"
 
 namespace query_filter {
 // Given a set of filter |rules| and a URL |spec|, returns the union of all
@@ -28,4 +28,4 @@ base::flat_set<std::string> GetBlocklistedParamsForSpec(
     std::string_view spec);
 }  // namespace query_filter
 
-#endif  // BRAVE_COMPONENTS_QUERY_FILTER_COMMON_INTERNAL_SCHEMA_UTILS_H_
+#endif  // CRUX_COMPONENTS_QUERY_FILTER_COMMON_INTERNAL_SCHEMA_UTILS_H_

@@ -13,13 +13,13 @@ allowed-tools:
 # Fix Best Practices Docs
 
 Audit all best practices documentation files for issues and fix them. This skill
-must be run from the `brave-core` directory.
+must be run from the `crux-core` directory.
 
 ---
 
 ## Step 1: Paths
 
-This skill runs from the brave-core (`src/brave`) directory. Best practices docs
+This skill runs from the crux-core (`src/crux`) directory. Best practices docs
 are at `./docs/best-practices/` and the index is at `./docs/best_practices.md`.
 
 Set `DOCS_DIR="./docs/best-practices"`.
@@ -50,10 +50,10 @@ the full rule or remove it entirely.
 
 ---
 
-## Step 4: Check for Stale Brave File References
+## Step 4: Check for Stale Crux File References
 
-Extract all `brave/...` file paths from code examples and verify they exist in
-`src/brave/`. For each missing file:
+Extract all `crux/...` file paths from code examples and verify they exist in
+`src/crux/`. For each missing file:
 
 1. Search for the renamed/moved file using `find` or `Glob`
 2. Update the reference to the correct current path
@@ -61,8 +61,8 @@ Extract all `brave/...` file paths from code examples and verify they exist in
    example to use a file that does exist
 
 Skip paths that are obviously placeholder/illustrative (e.g.,
-`brave/components/my_feature/my_header.h`,
-`brave/chromium_src/path/to/override.h`).
+`crux/components/my_feature/my_header.h`,
+`crux/chromium_src/path/to/override.h`).
 
 ---
 
@@ -87,10 +87,10 @@ symbols in code examples. Verify they still exist in the Chromium source
 
 ---
 
-## Step 7: Check for Stale Brave Symbols
+## Step 7: Check for Stale Crux Symbols
 
-Look for references to specific Brave class names, method names, and other
-symbols in code examples. Verify they still exist in `src/brave/`. Update any
+Look for references to specific Crux class names, method names, and other
+symbols in code examples. Verify they still exist in `src/crux/`. Update any
 that were renamed or removed.
 
 ---

@@ -7,7 +7,7 @@
 
 #include <vector>
 
-#include "brave/components/vector_icons/vector_icons.h"
+#include "crux/components/vector_icons/vector_icons.h"
 #include "chrome/browser/download/download_commands.h"
 #include "chrome/grit/generated_resources.h"
 #include "ui/base/l10n/l10n_util.h"
@@ -16,7 +16,7 @@ namespace {
 
 // Appends a "Delete local file" quick action to `actions`. Invoked from
 // QuickActionsForDownload via a plaster substitution, since DELETE_LOCAL_FILE
-// is a Brave-only extension of DownloadCommands::Command and is shown only
+// is a Crux-only extension of DownloadCommands::Command and is shown only
 // alongside the upstream OPEN_WHEN_COMPLETE quick action.
 void AddDeleteLocalFileQuickAction(
     std::vector<DownloadBubbleQuickAction>& actions) {

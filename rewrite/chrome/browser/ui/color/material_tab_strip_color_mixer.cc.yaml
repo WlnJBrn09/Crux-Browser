@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Never add upstream's Material tab strip colors.
 
-      Brave has not used upstream's Material tab strip colors since the
+      Crux has not used upstream's Material tab strip colors since the
       Chromium 127 tabstrip style fix, so AddMaterialTabStripColorMixer()
       must stay a no-op.
     preempt_function_impl:

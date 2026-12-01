@@ -7,11 +7,11 @@
 #include "base/files/file_path.h"
 #include "base/functional/bind.h"
 #include "base/path_service.h"
-#include "brave/browser/brave_browser_process.h"
-#include "brave/components/constants/brave_paths.h"
-#include "brave/components/ntp_background_images/browser/ntp_background_images_service.h"
-#include "brave/components/ntp_background_images/browser/ntp_background_images_service_waiter.h"
-#include "brave/components/ntp_background_images/browser/switches.h"
+#include "crux/browser/crux_browser_process.h"
+#include "crux/components/constants/crux_paths.h"
+#include "crux/components/ntp_background_images/browser/ntp_background_images_service.h"
+#include "crux/components/ntp_background_images/browser/ntp_background_images_service_waiter.h"
+#include "crux/components/ntp_background_images/browser/switches.h"
 #include "chrome/test/base/chrome_test_utils.h"
 #include "chrome/test/base/platform_browser_test.h"
 #include "chrome/test/base/ui_test_utils.h"
@@ -35,7 +35,7 @@ class NTPDynamicNewTabTakeoverBrowserTest : public PlatformBrowserTest {
     PlatformBrowserTest::SetUpOnMainThread();
 
     const base::FilePath test_data_file_path =
-        base::PathService::CheckedGet(brave::DIR_TEST_DATA);
+        base::PathService::CheckedGet(crux::DIR_TEST_DATA);
 
     const base::FilePath component_file_path =
         test_data_file_path.AppendASCII("components")
@@ -46,7 +46,7 @@ class NTPDynamicNewTabTakeoverBrowserTest : public PlatformBrowserTest {
         switches::kOverrideSponsoredImagesComponentPath, component_file_path);
 
     NTPBackgroundImagesService* const ntp_background_images_service =
-        g_brave_browser_process->ntp_background_images_service();
+        g_crux_browser_process->ntp_background_images_service();
     ASSERT_TRUE(ntp_background_images_service);
 
     NTPBackgroundImagesServiceWaiter waiter(*ntp_background_images_service);

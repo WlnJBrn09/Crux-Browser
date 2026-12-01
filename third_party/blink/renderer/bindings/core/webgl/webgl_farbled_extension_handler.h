@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_THIRD_PARTY_BLINK_RENDERER_BINDINGS_CORE_WEBGL_WEBGL_FARBLED_EXTENSION_HANDLER_H_
-#define BRAVE_THIRD_PARTY_BLINK_RENDERER_BINDINGS_CORE_WEBGL_WEBGL_FARBLED_EXTENSION_HANDLER_H_
+#ifndef CRUX_THIRD_PARTY_BLINK_RENDERER_BINDINGS_CORE_WEBGL_WEBGL_FARBLED_EXTENSION_HANDLER_H_
+#define CRUX_THIRD_PARTY_BLINK_RENDERER_BINDINGS_CORE_WEBGL_WEBGL_FARBLED_EXTENSION_HANDLER_H_
 
 #include <base/containers/span.h>
 
@@ -28,11 +28,11 @@ struct WebGLFakeExtension {
 
 // Handler for returning information around the available webgl extensions.
 // This handler automatically takes into consideration any farbling when the
-// brave shields are up.
+// crux shields are up.
 class CORE_EXPORT WebGLFarbledExtensionHandler {
  public:
   // Returns a handler with default fingerprinting protections.
-  // |seed| is derived from the current brave::FarblingToken for the session.
+  // |seed| is derived from the current crux::FarblingToken for the session.
   static std::unique_ptr<WebGLFarbledExtensionHandler> CreateHandler(
       const uint64_t seed);
 
@@ -56,4 +56,4 @@ CORE_EXPORT base::span<const WebGLFakeExtension>
 GetFakeSupportedExtensionsForTesting();
 }  // namespace blink
 
-#endif  // BRAVE_THIRD_PARTY_BLINK_RENDERER_BINDINGS_CORE_WEBGL_WEBGL_FARBLED_EXTENSION_HANDLER_H_
+#endif  // CRUX_THIRD_PARTY_BLINK_RENDERER_BINDINGS_CORE_WEBGL_WEBGL_FARBLED_EXTENSION_HANDLER_H_

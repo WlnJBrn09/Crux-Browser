@@ -12,7 +12,7 @@ namespace update_client {
 
 class RequestSenderTest;
 
-TEST_P(RequestSenderTest, UsesBraveCUPKey) {
+TEST_P(RequestSenderTest, UsesCruxCUPKey) {
   EXPECT_TRUE(post_interceptor_->ExpectRequest(
       std::make_unique<PartialMatch>("test"),
       GetTestFilePath("updatecheck_reply_1.json")));
@@ -39,8 +39,8 @@ TEST_P(RequestSenderTest, UsesBraveCUPKey) {
 
 // This is our replacement for the disabled upstream `CupKeySelection` test. No
 // matter what key upstream's `kPqcCupSigning` flag would have selected,
-// `RequestSender` always signs with Brave's own key.
-TEST_P(RequestSenderTest, BraveKeyIgnoresPqcCupSigningFlag) {
+// `RequestSender` always signs with Crux's own key.
+TEST_P(RequestSenderTest, CruxKeyIgnoresPqcCupSigningFlag) {
   EXPECT_TRUE(post_interceptor_->ExpectRequest(
       std::make_unique<PartialMatch>("test"),
       GetTestFilePath("updatecheck_reply_1.json")));

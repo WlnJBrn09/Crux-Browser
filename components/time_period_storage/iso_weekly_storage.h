@@ -3,10 +3,10 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_TIME_PERIOD_STORAGE_ISO_WEEKLY_STORAGE_H_
-#define BRAVE_COMPONENTS_TIME_PERIOD_STORAGE_ISO_WEEKLY_STORAGE_H_
+#ifndef CRUX_COMPONENTS_TIME_PERIOD_STORAGE_ISO_WEEKLY_STORAGE_H_
+#define CRUX_COMPONENTS_TIME_PERIOD_STORAGE_ISO_WEEKLY_STORAGE_H_
 
-#include "brave/components/time_period_storage/time_period_storage.h"
+#include "crux/components/time_period_storage/time_period_storage.h"
 
 class PrefService;
 
@@ -24,4 +24,4 @@ class ISOWeeklyStorage : public TimePeriodStorage {
   base::Time GetLastMondayTime(int week_offset) const;
 };
 
-#endif  // BRAVE_COMPONENTS_TIME_PERIOD_STORAGE_ISO_WEEKLY_STORAGE_H_
+#endif  // CRUX_COMPONENTS_TIME_PERIOD_STORAGE_ISO_WEEKLY_STORAGE_H_

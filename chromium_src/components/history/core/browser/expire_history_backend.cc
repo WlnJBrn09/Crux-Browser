@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#define BRAVE_EXPIRE_HISTORY_BACKEND_START_EXPIRING_OLD_STUFF \
+#define CRUX_EXPIRE_HISTORY_BACKEND_START_EXPIRING_OLD_STUFF \
   work_queue_ = {};                                           \
   weak_factory_.InvalidateWeakPtrs();                         \
   if (expiration_threshold_.is_max()) {                       \
@@ -39,4 +39,4 @@ void ExpireHistoryBackend::UpdateExpirationThreshold(
 
 }  // namespace history
 
-#undef BRAVE_EXPIRE_HISTORY_BACKEND_START_EXPIRING_OLD_STUFF
+#undef CRUX_EXPIRE_HISTORY_BACKEND_START_EXPIRING_OLD_STUFF

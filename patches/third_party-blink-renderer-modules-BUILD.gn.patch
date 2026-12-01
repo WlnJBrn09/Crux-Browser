@@ -1,12 +1,12 @@
 diff --git a/third_party/blink/renderer/modules/BUILD.gn b/third_party/blink/renderer/modules/BUILD.gn
-index e671a88d34fa02e8033e118b12f38d0e48d03ff5..11191140866d58b8e8da74b096089034ecd4d57e 100644
+index e671a88d34fa02e8033e118b12f38d0e48d03ff5..73fe81fda633e3b53ac82bf34be57d68cdbb8a81 100644
 --- a/third_party/blink/renderer/modules/BUILD.gn
 +++ b/third_party/blink/renderer/modules/BUILD.gn
 @@ -21,6 +21,7 @@ if (is_ios) {
  }
  
  visibility = [ "//third_party/blink/renderer/*" ]
-+visibility += brave_blink_renderer_modules_visibility
++visibility += crux_blink_renderer_modules_visibility
  
  config("modules_implementation") {
    defines = [ "BLINK_MODULES_IMPLEMENTATION=1" ]
@@ -14,7 +14,7 @@ index e671a88d34fa02e8033e118b12f38d0e48d03ff5..11191140866d58b8e8da74b096089034
      "//third_party/blink/renderer/modules/worklet",
      "//third_party/blink/renderer/modules/xr",
    ]
-+  sub_modules += brave_blink_sub_modules
++  sub_modules += crux_blink_sub_modules
  
    # This uses target_os rather than current_os (which is what is_android is set
    # from) for the case of generating the v8 context snapshot for android. When

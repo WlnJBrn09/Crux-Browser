@@ -5,7 +5,7 @@
 
 module printing.mojom;
 
-[BraveExtend]
+[CruxExtend]
 interface PrintRenderFrame {
   [EnableIf=enable_print_preview]
   SetIsPrintPreviewExtraction(bool value);

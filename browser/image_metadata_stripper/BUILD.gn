@@ -11,16 +11,16 @@ source_set("image_metadata_stripper") {
 
   public_deps = [
     "//base",
-    "//brave/components/image_metadata_stripper",
+    "//crux/components/image_metadata_stripper",
     "//chrome/browser/ui/tabs:tabs_public",
     "//ui/base/unowned_user_data",
   ]
 
   deps = [
-    "//brave/browser:browser_process",
-    "//brave/browser/misc_metrics",
-    "//brave/components/image_metadata_stripper/common",
-    "//brave/components/misc_metrics",
+    "//crux/browser:browser_process",
+    "//crux/browser/misc_metrics",
+    "//crux/components/image_metadata_stripper/common",
+    "//crux/components/misc_metrics",
     "//chrome/common:constants",
     "//components/tabs:public",
   ]
@@ -35,7 +35,7 @@ source_set("unit_tests") {
     ":image_metadata_stripper",
     "//base",
     "//base/test:test_support",
-    "//brave/components/image_metadata_stripper/common",
+    "//crux/components/image_metadata_stripper/common",
     "//chrome/common:constants",
     "//components/tabs:impl",
     "//components/tabs:test_support",
@@ -45,5 +45,5 @@ source_set("unit_tests") {
     "//testing/gtest",
   ]
 
-  data = [ "//brave/test/data/image_metadata_stripper/" ]
+  data = [ "//crux/test/data/image_metadata_stripper/" ]
 }

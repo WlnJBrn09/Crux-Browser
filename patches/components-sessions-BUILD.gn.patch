@@ -1,12 +1,12 @@
 diff --git a/components/sessions/BUILD.gn b/components/sessions/BUILD.gn
-index 3279c5c3beaf0937a03c412da5e43af9595edac0..f16f298e8356f981cb02157f77b964b89d7b7e76 100644
+index 3279c5c3beaf0937a03c412da5e43af9595edac0..c4dd98f895b24b7a03bb945db7c215e805a05c23 100644
 --- a/components/sessions/BUILD.gn
 +++ b/components/sessions/BUILD.gn
 @@ -2,6 +2,7 @@
  # Use of this source code is governed by a BSD-style license that can be
  # found in the LICENSE file.
  
-+import("//brave/components/sessions/sources.gni")
++import("//crux/components/sessions/sources.gni")
  import("//build/config/apple/mobile_config.gni")
  import("//build/config/features.gni")
  
@@ -14,7 +14,7 @@ index 3279c5c3beaf0937a03c412da5e43af9595edac0..f16f298e8356f981cb02157f77b964b8
        "//ui/base",
        "//url",
      ]
-+    deps += brave_components_sessions_deps
++    deps += crux_components_sessions_deps
    }
  } else {
    source_set("sessions") {
@@ -22,7 +22,7 @@ index 3279c5c3beaf0937a03c412da5e43af9595edac0..f16f298e8356f981cb02157f77b964b8
      "//components/os_crypt/common",
      "//skia",
    ]
-+  public_deps += brave_components_sessions_shared_public_deps
++  public_deps += crux_components_sessions_shared_public_deps
  
    deps = [
      "//base",

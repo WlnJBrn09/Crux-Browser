@@ -1,0 +1,42 @@
+# Copyright (c) 2025 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+source_set("crux_account") {
+  if (!is_android) {
+    sources = [
+      "crux_account_ui_desktop.cc",
+      "crux_account_ui_desktop.h",
+    ]
+  } else {
+    sources = [
+      "crux_account_ui_android.cc",
+      "crux_account_ui_android.h",
+    ]
+  }
+
+  deps = [
+    "//base",
+    "//crux/browser/crux_account",
+    "//crux/components/crux_account",
+    "//crux/components/crux_account:features",
+    "//crux/components/crux_account/mojom",
+    "//crux/components/constants",
+    "//chrome/browser/profiles",
+    "//content/public/browser",
+    "//content/public/common",
+    "//mojo/public/cpp/bindings",
+    "//ui/webui",
+  ]
+
+  if (!is_android) {
+    deps += [
+      "//chrome/browser/ui/webui",
+      "//ui/web_dialogs",
+    ]
+  } else {
+    # Only the Android WebUI serves the rows, so only it can open the dialog.
+    deps += [ "//crux/browser/ui/crux_account" ]
+  }
+}

@@ -19,11 +19,11 @@ substitutions:
         BUILDFLAG(IS_DESKTOP_ANDROID)\n\3#endif\n'
       re_flags: [DOTALL]
   - description: |
-      Register Brave's own component extension resources.
+      Register Crux's own component extension resources.
     after_function_impl:
       function_name: ChromeComponentExtensionResourceManager::Data::Data
       code: |-
         #if BUILDFLAG(ENABLE_EXTENSIONS)
-        AddComponentResourceEntries(kBraveExtension);
-        AddComponentResourceEntries(kBraveExtensionGenerated);
+        AddComponentResourceEntries(kCruxExtension);
+        AddComponentResourceEntries(kCruxExtensionGenerated);
         #endif

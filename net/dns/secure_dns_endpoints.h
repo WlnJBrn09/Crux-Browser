@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_NET_DNS_SECURE_DNS_ENDPOINTS_H_
-#define BRAVE_NET_DNS_SECURE_DNS_ENDPOINTS_H_
+#ifndef CRUX_NET_DNS_SECURE_DNS_ENDPOINTS_H_
+#define CRUX_NET_DNS_SECURE_DNS_ENDPOINTS_H_
 
 namespace net {
 
@@ -17,4 +17,4 @@ enum class DohFallbackEndpointType {
 
 }  // namespace net
 
-#endif  // BRAVE_NET_DNS_SECURE_DNS_ENDPOINTS_H_
+#endif  // CRUX_NET_DNS_SECURE_DNS_ENDPOINTS_H_

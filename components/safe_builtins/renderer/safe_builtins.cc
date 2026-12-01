@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/safe_builtins/renderer/safe_builtins.h"
+#include "crux/components/safe_builtins/renderer/safe_builtins.h"
 
 #include <cstddef>
 #include <string>
@@ -22,11 +22,11 @@
 #include "v8/include/v8-primitive.h"
 #include "v8/include/v8-script.h"
 
-namespace brave {
+namespace crux {
 
 namespace {
 
-constexpr char kClassName[] = "brave::SafeBuiltins";
+constexpr char kClassName[] = "crux::SafeBuiltins";
 
 // see //extensions/renderer/safe_builtins.cc for the JS-side algorithm this
 // mirrors. |Apply| and |Save| are passed in as ordinary function arguments and
@@ -269,4 +269,4 @@ v8::Local<v8::Object> SafeBuiltins::GetFunctionOverride() const {
 v8::Local<v8::Object> SafeBuiltins::GetArray() const {
   return Load("Array", context_);
 }
-}  //  namespace brave
+}  //  namespace crux

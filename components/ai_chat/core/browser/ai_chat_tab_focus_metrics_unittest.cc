@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/ai_chat_tab_focus_metrics.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_tab_focus_metrics.h"
 
 #include <memory>
 
 #include "base/test/metrics/histogram_tester.h"
 #include "base/test/task_environment.h"
 #include "base/time/time.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
 #include "components/prefs/testing_pref_service.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
@@ -27,7 +27,7 @@ class AIChatTabFocusMetricsUnitTest : public testing::Test,
     profile_prefs_.registry()->RegisterTimePref(prefs::kLastAcceptedDisclaimer,
                                                 {});
     profile_prefs_.registry()->RegisterBooleanPref(
-        prefs::kBraveAIChatTabOrganizationEnabled, false);
+        prefs::kCruxAIChatTabOrganizationEnabled, false);
     CreateMetrics();
   }
 
@@ -121,7 +121,7 @@ TEST_F(AIChatTabFocusMetricsUnitTest, EnabledMetric) {
   histogram_tester_.ExpectUniqueSample(kTabFocusEnabledHistogramName, 0, 1);
 
   // Test enabled free state
-  profile_prefs_.SetBoolean(prefs::kBraveAIChatTabOrganizationEnabled, true);
+  profile_prefs_.SetBoolean(prefs::kCruxAIChatTabOrganizationEnabled, true);
   is_premium_ = false;
   histogram_tester_.ExpectBucketCount(kTabFocusEnabledHistogramName, 1, 1);
 

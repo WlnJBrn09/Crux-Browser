@@ -1,6 +1,6 @@
 # Web UI Frontend
 
-For most brave-specific WebUI, a different stack to Chromium is used for the
+For most crux-specific WebUI, a different stack to Chromium is used for the
 frontend.
 
 - TypeScript/React components often in `components/*/resources/` or

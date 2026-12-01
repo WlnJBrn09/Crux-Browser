@@ -3,20 +3,20 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/omnibox/browser/promotion_provider.h"
+#include "crux/components/omnibox/browser/promotion_provider.h"
 
 #include "base/strings/utf_string_conversions.h"
-#include "brave/components/brave_search_conversion/types.h"
-#include "brave/components/brave_search_conversion/utils.h"
-#include "brave/components/omnibox/browser/promotion_utils.h"
+#include "crux/components/crux_search_conversion/types.h"
+#include "crux/components/crux_search_conversion/utils.h"
+#include "crux/components/omnibox/browser/promotion_utils.h"
 #include "components/omnibox/browser/autocomplete_input.h"
 #include "components/omnibox/browser/autocomplete_match.h"
 #include "components/omnibox/browser/autocomplete_provider_client.h"
 #include "url/gurl.h"
 
-using brave_search_conversion::ConversionType;
-using brave_search_conversion::GetConversionType;
-using brave_search_conversion::GetPromoURL;
+using crux_search_conversion::ConversionType;
+using crux_search_conversion::GetConversionType;
+using crux_search_conversion::GetPromoURL;
 
 PromotionProvider::PromotionProvider(AutocompleteProviderClient* client)
     : AutocompleteProvider(AutocompleteProvider::Type::kSearch),
@@ -36,12 +36,12 @@ void PromotionProvider::Start(const AutocompleteInput& input,
   }
 
   // Add match for search conversion promotion.
-  AddMatchForBraveSearchPromotion(input.text());
+  AddMatchForCruxSearchPromotion(input.text());
 }
 
-void PromotionProvider::AddMatchForBraveSearchPromotion(
+void PromotionProvider::AddMatchForCruxSearchPromotion(
     const std::u16string& input) {
-  // Check brave search promotion is needed.
+  // Check crux search promotion is needed.
   auto type = GetConversionType(prefs_, template_url_service_);
   if (type == ConversionType::kNone)
     return;

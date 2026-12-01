@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/speedreader/speedreader_metrics.h"
+#include "crux/components/speedreader/speedreader_metrics.h"
 
 #include <memory>
 
@@ -77,7 +77,7 @@ TEST_F(SpeedreaderMetricsTest, EnabledSitesMetric) {
       ContentSettingsPattern::FromString("*://example.com/*");
   host_content_settings_map_->SetContentSettingCustomScope(
       pattern, ContentSettingsPattern::Wildcard(),
-      ContentSettingsType::BRAVE_SPEEDREADER, CONTENT_SETTING_ALLOW);
+      ContentSettingsType::CRUX_SPEEDREADER, CONTENT_SETTING_ALLOW);
 
   metrics_->UpdateEnabledSitesMetric(false);
   histogram_tester_.ExpectBucketCount(kSpeedreaderEnabledSitesHistogramName, 1,
@@ -86,7 +86,7 @@ TEST_F(SpeedreaderMetricsTest, EnabledSitesMetric) {
   pattern = ContentSettingsPattern::FromString("*://brave.com/*");
   host_content_settings_map_->SetContentSettingCustomScope(
       pattern, ContentSettingsPattern::Wildcard(),
-      ContentSettingsType::BRAVE_SPEEDREADER, CONTENT_SETTING_ALLOW);
+      ContentSettingsType::CRUX_SPEEDREADER, CONTENT_SETTING_ALLOW);
 
   metrics_->UpdateEnabledSitesMetric(false);
   histogram_tester_.ExpectBucketCount(kSpeedreaderEnabledSitesHistogramName, 2,

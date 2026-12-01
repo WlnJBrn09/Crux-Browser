@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/remote_models_fetcher.h"
+#include "crux/components/ai_chat/core/browser/remote_models_fetcher.h"
 
 #include <utility>
 
@@ -11,9 +11,9 @@
 #include "base/location.h"
 #include "base/task/sequenced_task_runner.h"
 #include "base/time/time.h"
-#include "brave/components/ai_chat/core/browser/remote_models_serialization.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/api_request_helper/api_request_helper.h"
+#include "crux/components/ai_chat/core/browser/remote_models_serialization.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/api_request_helper/api_request_helper.h"
 #include "net/traffic_annotation/network_traffic_annotation.h"
 #include "services/network/public/cpp/shared_url_loader_factory.h"
 
@@ -40,7 +40,7 @@ constexpr net::NetworkTrafficAnnotationTag kTrafficAnnotation =
           "The Accept-Language header is included automatically by the "
           "network stack, indicating the user's preferred languages. This "
           "can serve as a fingerprinting signal."
-        destination: BRAVE_OWNED_SERVICE
+        destination: CRUX_OWNED_SERVICE
         internal {
           contacts {
             email: "support@brave.com"

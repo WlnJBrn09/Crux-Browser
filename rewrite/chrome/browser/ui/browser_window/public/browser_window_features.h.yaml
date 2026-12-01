@@ -7,16 +7,16 @@ blank_macros_for_ast_parsing: true
 
 substitutions:
   - description: |-
-      Let BraveBrowserWindowFeatures use GetUserDataFactory().
+      Let CruxBrowserWindowFeatures use GetUserDataFactory().
 
-      Brave's window features are created through the same factory as the
+      Crux's window features are created through the same factory as the
       Chromium ones, so tests can override them.
     add_friend:
       class_name: BrowserWindowFeatures
-      friend_type: class BraveBrowserWindowFeatures
+      friend_type: class CruxBrowserWindowFeatures
 
   - description: |-
-      Own the controllers Brave needs before the other window features.
+      Own the controllers Crux needs before the other window features.
 
       On macOS the immersive mode controller is created during Init(), and
       choosing which kind depends on whether vertical tabs are in use, so the
@@ -25,8 +25,8 @@ substitutions:
     add_to_protected:
       class_name: BrowserWindowFeatures
       code: |-
-        std::unique_ptr<FocusModeController> brave_focus_mode_controller_;
-        std::unique_ptr<VerticalTabController> brave_vertical_tab_controller_;
+        std::unique_ptr<FocusModeController> crux_focus_mode_controller_;
+        std::unique_ptr<VerticalTabController> crux_vertical_tab_controller_;
 
   - description: |-
       Forward declare the types the substitutions above use

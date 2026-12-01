@@ -3,8 +3,8 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/ai_chat/core/common/buildflags/buildflags.gni")
-import("//brave/components/text_recognition/common/buildflags/buildflags.gni")
+import("//crux/components/ai_chat/core/common/buildflags/buildflags.gni")
+import("//crux/components/text_recognition/common/buildflags/buildflags.gni")
 import("//build/config/features.gni")
 import("//tools/json_schema_compiler/json_schema_api.gni")
 
@@ -130,25 +130,25 @@ static_library("browser") {
   ]
 
   deps = [
-    ":generated_brave_search_responses",
-    "//brave/brave_domains",
-    "//brave/components/ai_chat/core/common",
-    "//brave/components/ai_chat/core/common/buildflags",
-    "//brave/components/ai_chat/core/common/mojom",
-    "//brave/components/ai_chat/core/proto",
-    "//brave/components/api_request_helper",
-    "//brave/components/brave_service_keys",
-    "//brave/components/brave_stats/browser",
-    "//brave/components/constants",
-    "//brave/components/l10n/common",
-    "//brave/components/p3a_utils",
-    "//brave/components/resources:static_resources_grit",
-    "//brave/components/resources:strings_grit",
-    "//brave/components/sidebar/common",
-    "//brave/components/skus/common:mojom",
-    "//brave/components/text_recognition/common/buildflags",
-    "//brave/components/time_period_storage",
-    "//brave/net/base:utils",
+    ":generated_crux_search_responses",
+    "//crux/crux_domains",
+    "//crux/components/ai_chat/core/common",
+    "//crux/components/ai_chat/core/common/buildflags",
+    "//crux/components/ai_chat/core/common/mojom",
+    "//crux/components/ai_chat/core/proto",
+    "//crux/components/api_request_helper",
+    "//crux/components/crux_service_keys",
+    "//crux/components/crux_stats/browser",
+    "//crux/components/constants",
+    "//crux/components/l10n/common",
+    "//crux/components/p3a_utils",
+    "//crux/components/resources:static_resources_grit",
+    "//crux/components/resources:strings_grit",
+    "//crux/components/sidebar/common",
+    "//crux/components/skus/common:mojom",
+    "//crux/components/text_recognition/common/buildflags",
+    "//crux/components/time_period_storage",
+    "//crux/net/base:utils",
     "//components/bookmarks/browser",
     "//components/history/core/browser",
     "//components/keyed_service/core",
@@ -174,7 +174,7 @@ static_library("browser") {
   ]
 
   if (enable_text_recognition) {
-    deps += [ "//brave/components/text_recognition/browser" ]
+    deps += [ "//crux/components/text_recognition/browser" ]
   }
 }
 
@@ -222,25 +222,25 @@ source_set("unit_tests") {
     "utils_unittest.cc",
   ]
 
-  data = [ "//brave/components/test/data/ai_chat" ]
+  data = [ "//crux/components/test/data/ai_chat" ]
 
   deps = [
     ":test_support",
     "//base/test:test_support",
-    "//brave/components/ai_chat/core/browser",
-    "//brave/components/ai_chat/core/common",
-    "//brave/components/ai_chat/core/common:test_support",
-    "//brave/components/ai_chat/core/common/mojom",
-    "//brave/components/ai_chat/core/proto",
-    "//brave/components/api_request_helper",
-    "//brave/components/api_request_helper:test_support",
-    "//brave/components/constants",
-    "//brave/components/l10n/common:test_support",
-    "//brave/components/resources:strings_grit",
-    "//brave/components/sidebar/common",
-    "//brave/components/skus/browser",
-    "//brave/components/skus/common",
-    "//brave/components/skus/common:mojom",
+    "//crux/components/ai_chat/core/browser",
+    "//crux/components/ai_chat/core/common",
+    "//crux/components/ai_chat/core/common:test_support",
+    "//crux/components/ai_chat/core/common/mojom",
+    "//crux/components/ai_chat/core/proto",
+    "//crux/components/api_request_helper",
+    "//crux/components/api_request_helper:test_support",
+    "//crux/components/constants",
+    "//crux/components/l10n/common:test_support",
+    "//crux/components/resources:strings_grit",
+    "//crux/components/sidebar/common",
+    "//crux/components/skus/browser",
+    "//crux/components/skus/common",
+    "//crux/components/skus/common:mojom",
     "//components/bookmarks/browser",
     "//components/bookmarks/browser:test_support",
     "//components/bookmarks/test",
@@ -300,10 +300,10 @@ source_set("test_support") {
   ]
 
   deps = [
-    "//brave/components/ai_chat/core/browser",
-    "//brave/components/ai_chat/core/common",
-    "//brave/components/ai_chat/core/common:test_support",
-    "//brave/components/ai_chat/core/common/mojom",
+    "//crux/components/ai_chat/core/browser",
+    "//crux/components/ai_chat/core/common",
+    "//crux/components/ai_chat/core/common:test_support",
+    "//crux/components/ai_chat/core/common/mojom",
     "//services/network/public/cpp",
     "//testing/gmock",
     "//testing/gtest",
@@ -311,8 +311,8 @@ source_set("test_support") {
   ]
 }
 
-generated_types("generated_brave_search_responses") {
-  sources = [ "brave_search_responses.idl" ]
+generated_types("generated_crux_search_responses") {
+  sources = [ "crux_search_responses.idl" ]
   deps = [ "//base" ]
   root_namespace = "ai_chat::%(namespace)s"
   visibility = [ ":browser" ]

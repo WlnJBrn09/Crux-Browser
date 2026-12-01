@@ -6,9 +6,9 @@
 [
   {
     "namespace": "webDiscovery",
-    "description": "Includes Web Discovery functions for the Brave extension",
+    "description": "Includes Web Discovery functions for the Crux extension",
     "compiler_options": {
-      "implemented_in": "brave/browser/extensions/api/web_discovery_api.h"
+      "implemented_in": "crux/browser/extensions/api/web_discovery_api.h"
     },
     "functions": [
       {

@@ -5,14 +5,14 @@
 
 substitutions:
   - description: |
-      Use Brave's main page view in ExtensionsMenuDelegateDesktop::OpenMainPage().
+      Use Crux's main page view in ExtensionsMenuDelegateDesktop::OpenMainPage().
 
-      Brave subclasses ExtensionsMenuMainPageView to restyle the menu; swap the
-      concrete type created for the main page. The Brave header is supplied by
+      Crux subclasses ExtensionsMenuMainPageView to restyle the menu; swap the
+      concrete type created for the main page. The Crux header is supplied by
       the chromium_src override.
     regex:
       re_pattern:
         'auto main_page =\s*std::make_unique<ExtensionsMenuMainPageView>'
       replace: |-
         auto main_page =
-              std::make_unique<BraveExtensionsMenuMainPageView>
+              std::make_unique<CruxExtensionsMenuMainPageView>

@@ -1,4 +1,4 @@
 include_rules = [
-  "+brave/components/infobars/core",
-  "+brave/components/sync/service/brave_sync_service_impl.h",
+  "+crux/components/infobars/core",
+  "+crux/components/sync/service/crux_sync_service_impl.h",
 ]

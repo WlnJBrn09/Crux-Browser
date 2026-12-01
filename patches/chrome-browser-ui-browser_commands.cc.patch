@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/browser_commands.cc b/chrome/browser/ui/browser_commands.cc
-index 99a8ccd83b4f7da993daafa2d8776d6dc91e122a..acb65265c72411785b692785811c0b4e9e792904 100644
+index 99a8ccd83b4f7da993daafa2d8776d6dc91e122a..17b67c004fc0c1eb9762c5074ded5c9c97b26555 100644
 --- a/chrome/browser/ui/browser_commands.cc
 +++ b/chrome/browser/ui/browser_commands.cc
 @@ -407,7 +407,7 @@ content::WebContents* DuplicateTabAt(BrowserWindowInterface* browser,
@@ -7,7 +7,7 @@ index 99a8ccd83b4f7da993daafa2d8776d6dc91e122a..acb65265c72411785b692785811c0b4e
                      (pinned ? AddTabTypes::ADD_PINNED : 0);
      const auto old_group = tab_strip_model->GetTabGroupForTab(index);
 -    tab_strip_model->InsertWebContentsAt(dst_index, std::move(contents_dupe),
-+    BraveInsertDuplicatedTab(tab_strip_model, index, dst_index, std::move(contents_dupe),
++    CruxInsertDuplicatedTab(tab_strip_model, index, dst_index, std::move(contents_dupe),
                                           add_types, old_group);
    } else {
      CreateAndShowNewWindowWithContents(std::move(contents_dupe), browser);
@@ -30,7 +30,7 @@ index 99a8ccd83b4f7da993daafa2d8776d6dc91e122a..acb65265c72411785b692785811c0b4e
        active_tab && tab_strip_model->selection_model().size() >
                          (active_tab->IsSplit() ? 2 : 1);
 +  if (multiple_ui_tabs_selected &&
-+      static_cast<BraveTabStripModel*>(tab_strip_model)
++      static_cast<CruxTabStripModel*>(tab_strip_model)
 +          ->IsOnlyActiveTabAndTreeDescendantsSelected()) {
 +    multiple_ui_tabs_selected = false;
 +  }
@@ -41,7 +41,7 @@ index 99a8ccd83b4f7da993daafa2d8776d6dc91e122a..acb65265c72411785b692785811c0b4e
  
  void ReloadBypassingCache(BrowserWindowInterface* browser,
                            ui::mojom::WindowOpenDisposition disposition) {
-+  if (BraveMaybeHandleReloadBypassingCache(browser)) return;
++  if (CruxMaybeHandleReloadBypassingCache(browser)) return;
    base::RecordAction(UserMetricsAction("ReloadBypassingCache"));
    ReloadInternal(browser, disposition, true);
  }
@@ -51,7 +51,7 @@ index 99a8ccd83b4f7da993daafa2d8776d6dc91e122a..acb65265c72411785b692785811c0b4e
  
 -  if (only_active_split_tab_selected) {
 +  if (only_active_split_tab_selected ||
-+      static_cast<BraveTabStripModel*>(browser->GetTabStripModel())
++      static_cast<CruxTabStripModel*>(browser->GetTabStripModel())
 +          ->IsOnlyActiveTabAndTreeDescendantsSelected()) {
      RecordTabCloseCount(1);
      active_tab->GetContents()->Close();
@@ -72,7 +72,7 @@ index 99a8ccd83b4f7da993daafa2d8776d6dc91e122a..acb65265c72411785b692785811c0b4e
 +          ? GURL(chrome::kChromeUINewTabURL)
            : chrome::ChromeUINewTabURLAsGURL();
 +  #if BUILDFLAG(ENABLE_CONTAINERS)
-+  if (!brave::MaybeAddTabAtInheritingActiveContainer(
++  if (!crux::MaybeAddTabAtInheritingActiveContainer(
 +      browser, new_tab_url, active_index + 1, true,
 +      tab_strip_model->GetTabGroupForTab(active_index),
 +      tab_strip_model->IsTabPinned(active_index)))

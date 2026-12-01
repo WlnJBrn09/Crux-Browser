@@ -4,8 +4,8 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 """Upload the `cr<N>` branch autolift ran on to Gerrit, as a relation chain.
 
-Runs after `cr/autolift` and then `gerrit/mirror_brave_core`, in the workspace
-the lift ran in, on its brave-core checkout, which is on `cr<N>`. Brockit finds
+Runs after `cr/autolift` and then `gerrit/mirror_crux_core`, in the workspace
+the lift ran in, on its crux-core checkout, which is on `cr<N>`. Brockit finds
 where the branch's own commits start, and `gerrit_upload.py` pushes GitHub's
 `cr<N>` to `refs/for/master` with topic `cr<N>`, and abandons the topic's CLs
 whose commits left the branch.
@@ -19,13 +19,13 @@ import re
 from google.protobuf import json_format
 import post_process
 from PB.recipe_engine import result as result_pb
-from PB.recipes.brave.cr.autolift import Outcome, ReviewCommit
-from PB.recipes.brave.cr.autolift_gerrit_upload import InputProperties, Review
-from PB.recipes.brave.cr.commit import Commit
+from PB.recipes.crux.cr.autolift import Outcome, ReviewCommit
+from PB.recipes.crux.cr.autolift_gerrit_upload import InputProperties, Review
+from PB.recipes.crux.cr.commit import Commit
 from recipe_api import RecipeScriptApi
 from recipe_modules import (
-    brave_core_checkout,
-    brave_gerrit,
+    crux_core_checkout,
+    crux_gerrit,
     chromium_checkout,
     depot_tools,
     git,
@@ -44,8 +44,8 @@ _SUMMARY_BYTES = 3800
 
 @dataclass
 class DEPS(RecipeScriptApi):
-    brave_core_checkout: brave_core_checkout.API
-    brave_gerrit: brave_gerrit.API
+    crux_core_checkout: crux_core_checkout.API
+    crux_gerrit: crux_gerrit.API
     depot_tools: depot_tools.API
     git: git.API
     json: json.API
@@ -87,7 +87,7 @@ def _summary(review: Review) -> str:
 def RunSteps(
     api: DEPS, properties: InputProperties
 ) -> result_pb.RawResult | None:
-    with api.brave_core_checkout.brave_core_layout():
+    with api.crux_core_checkout.crux_core_layout():
         branch = api.git(
             'rev-parse',
             '--abbrev-ref',
@@ -124,7 +124,7 @@ def RunSteps(
             api.depot_tools.vpython3(),
             api.resource('gerrit_upload.py'),
             '--url',
-            api.brave_gerrit.ssh_url(properties.gerrit_user),
+            api.crux_gerrit.ssh_url(properties.gerrit_user),
             '--branch',
             branch,
             '--start',
@@ -168,7 +168,7 @@ def RunSteps(
 
 @dataclass
 class TEST_DEPS(RecipeTestApi):
-    brave_core_checkout: brave_core_checkout.TEST_API
+    crux_core_checkout: crux_core_checkout.TEST_API
     chromium_checkout: chromium_checkout.TEST_API
     json: json.TEST_API
     raw_io: raw_io.TEST_API
@@ -181,7 +181,7 @@ def GenTests(api: TEST_DEPS):
         return (
             api.properties(gerrit_user='autolift-bot')
             # The workspace the lift ran in.
-            + api.brave_core_checkout.with_git_cache()
+            + api.crux_core_checkout.with_git_cache()
             + api.chromium_checkout.existing_checkout()
             + api.step_data(
                 'find branch', stdout=api.raw_io.output_text(f'{branch}\n')
@@ -200,7 +200,7 @@ def GenTests(api: TEST_DEPS):
             [
                 '--url',
                 'ssh://autolift-bot@gerrit-ssh.brave.com:29418/'
-                'brave-browser/brave-core',
+                'crux-browser/crux-core',
                 '--branch',
                 'cr160',
                 '--start',

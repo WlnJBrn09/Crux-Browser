@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ntp_background_images/browser/ntp_background_images_source.h"
+#include "crux/components/ntp_background_images/browser/ntp_background_images_source.h"
 
 #include <memory>
 #include <string>
 
 #include "base/test/task_environment.h"
-#include "brave/components/ntp_background_images/browser/ntp_background_images_service.h"
+#include "crux/components/ntp_background_images/browser/ntp_background_images_service.h"
 #include "components/prefs/testing_pref_service.h"
 #include "testing/gmock/include/gmock/gmock.h"
 #include "testing/gtest/include/gtest/gtest.h"
@@ -41,14 +41,14 @@ class NTPBackgroundImagesSourceTest : public testing::Test {
 
 TEST_F(NTPBackgroundImagesSourceTest, BackgroundImagesFormatTest) {
   EXPECT_EQ("image/jpeg", background_images_source_->GetMimeType(
-                              GURL("brave://test/wallpaper-0.jpg")));
+                              GURL("crux://test/wallpaper-0.jpg")));
   EXPECT_EQ("image/webp", background_images_source_->GetMimeType(
-                              GURL("brave://test/wallpaper-0.webp")));
+                              GURL("crux://test/wallpaper-0.webp")));
   EXPECT_EQ("image/png", background_images_source_->GetMimeType(
-                             GURL("brave://test/wallpaper-0.png")));
+                             GURL("crux://test/wallpaper-0.png")));
   EXPECT_EQ("image/avif", background_images_source_->GetMimeType(
-                              GURL("brave://test/wallpaper-0.avif")));
-  EXPECT_THAT(background_images_source_->GetMimeType(GURL("brave://test/")),
+                              GURL("crux://test/wallpaper-0.avif")));
+  EXPECT_THAT(background_images_source_->GetMimeType(GURL("crux://test/")),
               ::testing::IsEmpty());
 }
 
@@ -59,32 +59,32 @@ TEST_F(NTPBackgroundImagesSourceTest, BackgroundImagesTest) {
         "images": [
           {
             "name": "background-1.jpg",
-            "source": "brave-bg-1.webp",
-            "author": "Brave software",
+            "source": "crux-bg-1.webp",
+            "author": "Crux software",
             "link": "https://www.brave.com/",
             "originalUrl": "Contributor sent the hi-res version",
             "license": "used with permission"
           },
           {
             "name": "background-2.jpg",
-            "source": "brave-bg-2.webp",
-            "author": "Brave software",
+            "source": "crux-bg-2.webp",
+            "author": "Crux software",
             "link": "https://www.brave.com/",
             "originalUrl": "Contributor sent the hi-res version",
             "license": "used with permission"
           },
           {
             "name": "background-3.jpg",
-            "source": "brave-bg-3.webp",
-            "author": "Brave software",
+            "source": "crux-bg-3.webp",
+            "author": "Crux software",
             "link": "https://www.brave.com/",
             "originalUrl": "Contributor sent the hi-res version",
             "license": "used with permission"
           },
           {
             "name": "background-4.jpg",
-            "source": "brave-bg-4.webp",
-            "author": "Brave software",
+            "source": "crux-bg-4.webp",
+            "author": "Crux software",
             "link": "https://www.brave.com/",
             "originalUrl": "Contributor sent the hi-res version",
             "license": "used with permission"
@@ -94,13 +94,13 @@ TEST_F(NTPBackgroundImagesSourceTest, BackgroundImagesTest) {
   background_images_service_->OnGetComponentJsonData(test_json_string);
   EXPECT_TRUE(background_images_source_->AllowCaching());
   EXPECT_EQ(0, background_images_source_->GetWallpaperIndexFromPath(
-                   "brave-bg-1.webp"));
+                   "crux-bg-1.webp"));
   EXPECT_EQ(1, background_images_source_->GetWallpaperIndexFromPath(
-                   "brave-bg-2.webp"));
+                   "crux-bg-2.webp"));
   EXPECT_EQ(2, background_images_source_->GetWallpaperIndexFromPath(
-                   "brave-bg-3.webp"));
+                   "crux-bg-3.webp"));
   EXPECT_EQ(3, background_images_source_->GetWallpaperIndexFromPath(
-                   "brave-bg-4.webp"));
+                   "crux-bg-4.webp"));
   EXPECT_EQ(-1, background_images_source_->GetWallpaperIndexFromPath(
                     "wallpaper-3.jpg"));
 }

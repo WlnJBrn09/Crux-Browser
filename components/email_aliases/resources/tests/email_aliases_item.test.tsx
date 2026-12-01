@@ -6,7 +6,7 @@
 import * as React from 'react'
 import { render, screen, fireEvent } from '@testing-library/react'
 import { AliasItem } from '../content/email_aliases_item'
-import { Alias } from 'gen/brave/components/email_aliases/email_aliases.mojom-webui.js'
+import { Alias } from 'gen/crux/components/email_aliases/email_aliases.mojom-webui.js'
 
 // Mock the callback functions
 const mockOnEdit = jest.fn()
@@ -21,7 +21,7 @@ Object.assign(navigator, {
 
 describe('AliasItem', () => {
   const mockAlias: Alias = {
-    email: 'test1@brave.com',
+    email: 'test1@example.com',
     note: 'Test Alias 1',
     domains: ['brave.com'],
   }
@@ -40,7 +40,7 @@ describe('AliasItem', () => {
     )
 
     // Check if alias information is displayed correctly
-    expect(screen.getByText(/test1@brave\.com/)).toBeInTheDocument()
+    expect(screen.getByText(/test1@example\.com/)).toBeInTheDocument()
     expect(screen.getByText(/Test Alias 1/)).toBeInTheDocument()
   })
 
@@ -59,7 +59,7 @@ describe('AliasItem', () => {
 
     // Check if clipboard API was called
     expect(navigator.clipboard.writeText).toHaveBeenCalledWith(
-      'test1@brave.com',
+      'test1@example.com',
     )
   })
 
@@ -73,12 +73,12 @@ describe('AliasItem', () => {
     )
 
     // Click the alias label
-    const aliasLabel = screen.getByText(/test1@brave\.com/)
+    const aliasLabel = screen.getByText(/test1@example\.com/)
     fireEvent.click(aliasLabel)
 
     // Check if clipboard API was called
     expect(navigator.clipboard.writeText).toHaveBeenCalledWith(
-      'test1@brave.com',
+      'test1@example.com',
     )
   })
 

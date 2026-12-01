@@ -28,7 +28,7 @@ const mockConversations: Mojom.Conversation[] = [
   },
   {
     uuid: 'uuid-2',
-    title: 'Brave browser features',
+    title: 'Crux browser features',
     updatedTime: { internalValue: BigInt(0) },
     hasContent: true,
     modelKey: undefined,
@@ -168,7 +168,7 @@ describe('ConversationsList', () => {
 
       await waitFor(() => {
         expect(screen.getByText('How to use TypeScript')).toBeInTheDocument()
-        expect(screen.getByText('Brave browser features')).toBeInTheDocument()
+        expect(screen.getByText('Crux browser features')).toBeInTheDocument()
         expect(screen.getByText('React performance tips')).toBeInTheDocument()
       })
     })
@@ -273,13 +273,13 @@ describe('ConversationsList', () => {
       act(() => {
         leoInput.dispatchEvent(
           Object.assign(new Event('input', { bubbles: true }), {
-            value: 'brave',
+            value: 'crux',
           }),
         )
       })
 
       await waitFor(() => {
-        expect(screen.getByText('Brave browser features')).toBeInTheDocument()
+        expect(screen.getByText('Crux browser features')).toBeInTheDocument()
         expect(
           screen.queryByText('How to use TypeScript'),
         ).not.toBeInTheDocument()
@@ -320,7 +320,7 @@ describe('ConversationsList', () => {
       await waitFor(() => {
         expect(screen.getByText('How to use TypeScript')).toBeInTheDocument()
         expect(
-          screen.queryByText('Brave browser features'),
+          screen.queryByText('Crux browser features'),
         ).not.toBeInTheDocument()
       })
     })
@@ -349,7 +349,7 @@ describe('ConversationsList', () => {
       act(() => {
         leoInput.dispatchEvent(
           Object.assign(new Event('input', { bubbles: true }), {
-            value: 'brave',
+            value: 'crux',
           }),
         )
       })
@@ -368,7 +368,7 @@ describe('ConversationsList', () => {
 
       await waitFor(() => {
         expect(screen.getByText('How to use TypeScript')).toBeInTheDocument()
-        expect(screen.getByText('Brave browser features')).toBeInTheDocument()
+        expect(screen.getByText('Crux browser features')).toBeInTheDocument()
         expect(screen.getByText('React performance tips')).toBeInTheDocument()
       })
     })

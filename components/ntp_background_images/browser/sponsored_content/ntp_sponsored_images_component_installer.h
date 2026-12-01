@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SPONSORED_CONTENT_NTP_SPONSORED_IMAGES_COMPONENT_INSTALLER_H_
-#define BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SPONSORED_CONTENT_NTP_SPONSORED_IMAGES_COMPONENT_INSTALLER_H_
+#ifndef CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SPONSORED_CONTENT_NTP_SPONSORED_IMAGES_COMPONENT_INSTALLER_H_
+#define CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SPONSORED_CONTENT_NTP_SPONSORED_IMAGES_COMPONENT_INSTALLER_H_
 
 #include <array>
 #include <cstdint>
@@ -12,7 +12,7 @@
 #include <vector>
 
 #include "base/containers/span.h"
-#include "brave/components/ntp_background_images/browser/component_ready_callback.h"
+#include "crux/components/ntp_background_images/browser/component_ready_callback.h"
 #include "components/component_updater/component_installer.h"
 #include "crypto/hash.h"
 
@@ -57,7 +57,7 @@ class NTPSponsoredImagesComponentInstallerPolicy
   void GetHash(std::vector<uint8_t>* hash) const override;
   std::string GetName() const override;
   update_client::InstallerAttributes GetInstallerAttributes() const override;
-  bool IsBraveComponent() const override;
+  bool IsCruxComponent() const override;
 
  private:
   const std::string component_name_;
@@ -73,4 +73,4 @@ void RegisterNTPSponsoredImagesComponent(
 
 }  // namespace ntp_background_images
 
-#endif  // BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SPONSORED_CONTENT_NTP_SPONSORED_IMAGES_COMPONENT_INSTALLER_H_
+#endif  // CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SPONSORED_CONTENT_NTP_SPONSORED_IMAGES_COMPONENT_INSTALLER_H_

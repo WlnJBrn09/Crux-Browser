@@ -5,9 +5,9 @@
 
 #include "chrome/browser/ui/webui/side_panel/reading_list/reading_list_ui.h"
 
-#include "brave/browser/ui/webui/side_panel/reading_list/brave_reading_list_page_handler.h"
+#include "crux/browser/ui/webui/side_panel/reading_list/crux_reading_list_page_handler.h"
 
-#define ReadingListPageHandler BraveReadingListPageHandler
+#define ReadingListPageHandler CruxReadingListPageHandler
 
 #include <chrome/browser/ui/webui/side_panel/reading_list/reading_list_ui.cc>
 

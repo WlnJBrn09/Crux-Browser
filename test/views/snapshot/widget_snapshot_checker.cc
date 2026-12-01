@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/test/views/snapshot/widget_snapshot_checker.h"
+#include "crux/test/views/snapshot/widget_snapshot_checker.h"
 
 #include <string>
 #include <string_view>
@@ -13,7 +13,7 @@
 #include "base/strings/string_number_conversions.h"
 #include "base/strings/string_util.h"
 #include "base/threading/thread_restrictions.h"
-#include "brave/components/constants/brave_paths.h"
+#include "crux/components/constants/crux_paths.h"
 #include "build/build_config.h"
 #include "cc/test/pixel_comparator.h"
 #include "cc/test/pixel_test_utils.h"
@@ -93,7 +93,7 @@ bool CompareSnaphot(const SkBitmap& png_bitmap, base::FilePath snapshot_path) {
 base::FilePath GetTestDataDir() {
   base::ScopedAllowBlockingForTesting allow_block;
   base::FilePath test_data_dir;
-  base::PathService::Get(brave::DIR_TEST_DATA, &test_data_dir);
+  base::PathService::Get(crux::DIR_TEST_DATA, &test_data_dir);
   return test_data_dir;
 }
 

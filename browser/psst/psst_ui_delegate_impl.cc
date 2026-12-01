@@ -3,11 +3,11 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/psst/psst_ui_delegate_impl.h"
+#include "crux/browser/psst/psst_ui_delegate_impl.h"
 
 #include "base/functional/bind.h"
 #include "base/functional/callback_helpers.h"
-#include "brave/components/psst/core/common/psst_metadata_schema.h"
+#include "crux/components/psst/core/common/psst_metadata_schema.h"
 
 namespace {
 

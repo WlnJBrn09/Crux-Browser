@@ -1,0 +1,252 @@
+<style include="cr-shared-style settings-shared">
+  .container {
+    width: 100%;
+    padding: 16px 0;
+  }
+
+  .input-container {
+    margin-bottom: var(--leo-spacing-2xl);
+  }
+
+  .custom-label {
+    font: var(--leo-font-small-semibold);
+    color: var(--leo-color-text-primary);
+    margin-bottom: var(--leo-spacing-s);
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+  }
+
+  .label-text {
+    display: flex;
+    gap: var(--leo-spacing-s);
+    align-items: center;
+  }
+
+  .required {
+    color: var(--leo-color-systemfeedback-error-text);
+    font: var(--leo-font-small-regular);
+  }
+
+  .helper-text {
+    color: var(--leo-color-text-secondary);
+    font: var(--leo-font-small-regular);
+    margin-top: var(--leo-spacing-s);
+  }
+
+  .inline-note {
+    color: var(--leo-color-text-tertiary);
+    font: var(--leo-font-small-regular);
+    margin-top: var(--leo-spacing-s);
+  }
+
+  .toggle-row {
+    display: flex;
+    align-items: center;
+    gap: var(--leo-spacing-xl);
+  }
+
+  .toggle-row .toggle-content {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .toggle-row .toggle-title {
+    color: var(--leo-color-text-primary);
+    font: var(--leo-font-default-regular);
+  }
+
+  .toggle-row .helper-text {
+    margin-top: 0;
+  }
+
+  .actions-container leo-button:first-of-type {
+    margin-right: 5px;
+  }
+
+  .unsafe-endpoint-label {
+    display: flex;
+    justify-content: center;
+    margin-top: var(--leo-spacing-s);
+  }
+</style>
+
+<!-- warning message against potentially unsafe endpoints -->
+<template is="dom-if" if="[[shouldShowUnsafeEndpointModal]]">
+  <cr-dialog show-close-button show-on-attach>
+    <div slot="title">
+      <span class="dialog-title">
+        $i18n{cruxLeoAssistantEndpointValidAsPrivateIp_Title}
+      </span>
+    </div>
+    <div slot="body">
+      <p>$i18n{cruxLeoAssistantEndpointValidAsPrivateIp_Body}</p>
+      <p>$i18n{cruxLeoAssistantEndpointValidAsPrivateIp_Instructions}</p>
+    </div>
+  </cr-dialog>
+</template>
+
+<div class="settings-box">
+  <div class="container">
+    <div class="input-container">
+      <div class="custom-label">
+        <div class="label-text">
+          <span>$i18n{cruxLeoAssistantInputModelLabel}</span>
+          <span class="required">$i18n{cruxLeoAssistantRequiredLabel}</span>
+        </div>
+      </div>
+      <leo-input
+        required
+        auto-validate
+        type="text"
+        value="[[label]]"
+        on-change="onModelLabelChange_"
+      ></leo-input>
+      <div class="helper-text">
+        $i18n{cruxLeoAssistantInputModelLabelTooltipInfo}
+      </div>
+    </div>
+    <div class="input-container">
+      <div class="custom-label">
+        <div class="label-text">
+          <span>$i18n{cruxLeoAssistantInputModelRequestName}</span>
+          <span class="required">$i18n{cruxLeoAssistantRequiredLabel}</span>
+        </div>
+      </div>
+      <leo-input
+        required
+        auto-validate
+        type="text"
+        value="[[modelRequestName]]"
+        on-change="onModelRequestNameChange_"
+      ></leo-input>
+      <div class="helper-text">
+        $i18n{cruxLeoAssistantInputModelRequestNameTooltipInfo}
+      </div>
+    </div>
+    <div class="input-container">
+      <div class="custom-label">
+        <div class="label-text">
+          <span>$i18n{cruxLeoAssistantInputModelServerEndpoint}</span>
+          <span class="required">$i18n{cruxLeoAssistantRequiredLabel}</span>
+        </div>
+      </div>
+      <leo-input
+        id="endpointInput"
+        required
+        type="url"
+        value="[[endpointUrl]]"
+        on-change="onModelServerEndpointChange_"
+        show-errors="[[isUrlInvalid]]"
+      >
+        <div slot="errors">[[invalidUrlErrorMessage]]</div>
+      </leo-input>
+      <div class="helper-text">
+        $i18n{cruxLeoAssistantInputModelServerEndpointTooltipInfo}
+        $i18n{cruxLeoAssistantProxyNote}
+      </div>
+      <template is="dom-if" if="[[shouldShowUnsafeEndpointLabel]]">
+        <div class="unsafe-endpoint-label">
+          <leo-label mode="loud" color="red">
+            <leo-icon name="lock-open" slot="icon-before"></leo-icon>
+            $i18n{cruxLeoAssistantEndpointPotentiallyUnsafeError}
+          </leo-label>
+        </div>
+      </template>
+    </div>
+
+    <div class="input-container">
+      <div class="custom-label">
+        <span>$i18n{cruxLeoAssistantInputContextSizeLabel}</span>
+      </div>
+      <leo-input
+        auto-validate
+        type="number"
+        value="[[contextSize]]"
+        placeholder="$i18n{cruxLeoAssistantInputDefaultContextSize}"
+        on-change="onContextSizeChange_"
+      ></leo-input>
+      <div class="helper-text">
+        $i18n{cruxLeoAssistantInputContextSizeTooltipInfo}
+      </div>
+    </div>
+    <div class="input-container">
+      <div class="custom-label">
+        <span>$i18n{cruxLeoAssistantInputModelApiKey}</span>
+      </div>
+      <leo-input
+        auto-validate
+        type="text"
+        value="[[apiKey]]"
+        on-change="onModelApiKeyChange_"
+      >
+      </leo-input>
+      <div class="helper-text">
+        $i18n{cruxLeoAssistantInputModelApiKeyTooltipInfo}
+      </div>
+    </div>
+
+    <div class="input-container toggle-row">
+      <div class="toggle-content">
+        <div class="toggle-title">
+          $i18n{cruxLeoAssistantInputModelVisionSupport}
+        </div>
+        <div class="helper-text">
+          $i18n{cruxLeoAssistantInputModelVisionSupportTooltipInfo}
+        </div>
+      </div>
+      <leo-toggle
+          checked="{{hasVisionSupport}}"
+          on-change="onVisionSupportChanged_">
+      </leo-toggle>
+    </div>
+    <div class="input-container toggle-row">
+      <div class="toggle-content">
+        <div class="toggle-title">
+          $i18n{cruxLeoAssistantInputModelToolSupport}
+        </div>
+        <div class="helper-text">
+          $i18n{cruxLeoAssistantInputModelToolSupportTooltipInfo}
+        </div>
+      </div>
+      <leo-toggle
+          checked="{{supportsTools}}"
+          on-change="onSupportsToolsChanged_">
+      </leo-toggle>
+    </div>
+
+    <div class="input-container">
+      <div class="custom-label">
+        <span>$i18n{cruxLeoAssistantModelSystemPromptTitle}</span>
+      </div>
+      <leo-textarea
+        value="[[modelSystemPrompt]]"
+        rows="4"
+        placeholder="$i18n{cruxLeoAssistantModelSystemPromptPlaceholder}"
+        on-change="onModelSystemPromptChange_"
+        on-input="constructTokenEstimateString_"
+      ></leo-textarea>
+      <div class="helper-text">
+        $i18n{cruxLeoAssistantModelSystemPromptDesc}
+      </div>
+      <div class="inline-note">
+        [[promptTokensEstimateString]]
+      </div>
+    </div>
+
+    <div class="actions-container">
+      <leo-button
+        isDisabled$="[[!saveEnabled_(label, modelRequestName, endpointUrl, isUrlInvalid)]]"
+        on-click="handleClick_"
+      >
+        [[buttonLabel_]]
+      </leo-button>
+      <leo-button
+        kind="plain-faint"
+        on-click="handleCloseClick_"
+      >
+        $i18n{cancel}
+      </leo-button>
+    </div>
+  </div>
+</div>

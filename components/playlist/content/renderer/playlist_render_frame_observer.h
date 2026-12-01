@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_PLAYLIST_CONTENT_RENDERER_PLAYLIST_RENDER_FRAME_OBSERVER_H_
-#define BRAVE_COMPONENTS_PLAYLIST_CONTENT_RENDERER_PLAYLIST_RENDER_FRAME_OBSERVER_H_
+#ifndef CRUX_COMPONENTS_PLAYLIST_CONTENT_RENDERER_PLAYLIST_RENDER_FRAME_OBSERVER_H_
+#define CRUX_COMPONENTS_PLAYLIST_CONTENT_RENDERER_PLAYLIST_RENDER_FRAME_OBSERVER_H_
 
 #include <optional>
 #include <string>
@@ -13,8 +13,8 @@
 #include "base/functional/callback_forward.h"
 #include "base/memory/weak_ptr.h"
 #include "base/values.h"
-#include "brave/components/playlist/core/common/buildflags/buildflags.h"
-#include "brave/components/playlist/core/common/mojom/playlist.mojom.h"
+#include "crux/components/playlist/core/common/buildflags/buildflags.h"
+#include "crux/components/playlist/core/common/mojom/playlist.mojom.h"
 #include "content/public/renderer/render_frame_observer.h"
 #include "content/public/renderer/render_frame_observer_tracker.h"
 #include "mojo/public/cpp/bindings/associated_receiver.h"
@@ -37,7 +37,7 @@ namespace playlist {
 // MediaSource API suppressor (injected at document start), too.
 // Currently, Android injects into main (see
 // https://github.com/brave/brave-browser/issues/36443), whereas desktop into
-// `isolated_world_id_` (`ISOLATED_WORLD_ID_BRAVE_INTERNAL`).
+// `isolated_world_id_` (`ISOLATED_WORLD_ID_CRUX_INTERNAL`).
 class PlaylistRenderFrameObserver final
     : public content::RenderFrameObserver,
       public content::RenderFrameObserverTracker<PlaylistRenderFrameObserver>,
@@ -94,4 +94,4 @@ class PlaylistRenderFrameObserver final
 
 }  // namespace playlist
 
-#endif  // BRAVE_COMPONENTS_PLAYLIST_CONTENT_RENDERER_PLAYLIST_RENDER_FRAME_OBSERVER_H_
+#endif  // CRUX_COMPONENTS_PLAYLIST_CONTENT_RENDERER_PLAYLIST_RENDER_FRAME_OBSERVER_H_

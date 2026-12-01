@@ -8,7 +8,7 @@ import { mangle } from 'lit_mangler';
 mangle((element) => {
   const toggleRow = element.querySelector('app-management-toggle-row')
   if (!toggleRow) {
-    throw new Error('[Brave App Settings] Could not find app-management-toggle-row. Maybe upstream has changed to a radio button?')
+    throw new Error('[Crux App Settings] Could not find app-management-toggle-row. Maybe upstream has changed to a radio button?')
   }
   toggleRow.outerHTML = `<div ?hidden=\${this.app.hideWindowMode}>
     <div class="permission-section-header">

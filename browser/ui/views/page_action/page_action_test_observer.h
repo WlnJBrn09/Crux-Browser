@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_PAGE_ACTION_PAGE_ACTION_TEST_OBSERVER_H_
-#define BRAVE_BROWSER_UI_VIEWS_PAGE_ACTION_PAGE_ACTION_TEST_OBSERVER_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_PAGE_ACTION_PAGE_ACTION_TEST_OBSERVER_H_
+#define CRUX_BROWSER_UI_VIEWS_PAGE_ACTION_PAGE_ACTION_TEST_OBSERVER_H_
 
 #include <string>
 
@@ -39,4 +39,4 @@ class PageActionTestObserver : public PageActionModelObserver {
 
 }  // namespace page_actions
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_PAGE_ACTION_PAGE_ACTION_TEST_OBSERVER_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_PAGE_ACTION_PAGE_ACTION_TEST_OBSERVER_H_

@@ -6,19 +6,19 @@
 
 from lib.config import targets
 
-targets.tests.gtest_test(name='brave_browser_tests')
-targets.tests.gtest_test(name='brave_components_unittests')
-targets.tests.gtest_test(name='brave_installer_unittests')
-targets.tests.gtest_test(name='brave_interactive_ui_tests')
+targets.tests.gtest_test(name='crux_browser_tests')
+targets.tests.gtest_test(name='crux_components_unittests')
+targets.tests.gtest_test(name='crux_installer_unittests')
+targets.tests.gtest_test(name='crux_interactive_ui_tests')
 targets.tests.gtest_test(
-    name='brave_network_audit_tests',
+    name='crux_network_audit_tests',
     args=[
         '--ui-test-action-timeout=320000',
         '--test-launcher-timeout=2200000',
     ],
 )
-targets.tests.gtest_test(name='brave_unit_tests')
-targets.tests.gtest_test(name='brave_updater_unittests')
+targets.tests.gtest_test(name='crux_unit_tests')
+targets.tests.gtest_test(name='crux_updater_unittests')
 
 targets.tests.gtest_test(name='base_unittests')
 targets.tests.gtest_test(name='browser_tests')

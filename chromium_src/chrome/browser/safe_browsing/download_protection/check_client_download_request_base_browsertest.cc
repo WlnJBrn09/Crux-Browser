@@ -4,7 +4,7 @@
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
 #include "base/path_service.h"
-#include "brave/components/constants/brave_paths.h"
+#include "crux/components/constants/crux_paths.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/common/pref_names.h"
@@ -25,10 +25,10 @@
 #include "net/test/embedded_test_server/default_handlers.h"
 #include "net/test/embedded_test_server/http_request.h"
 
-class BraveCheckClientDownloadRequestBaseBrowserTest
+class CruxCheckClientDownloadRequestBaseBrowserTest
     : public InProcessBrowserTest {
  public:
-  BraveCheckClientDownloadRequestBaseBrowserTest()
+  CruxCheckClientDownloadRequestBaseBrowserTest()
       : https_server_(net::EmbeddedTestServer::TYPE_HTTPS) {}
 
   void SetUpOnMainThread() override {
@@ -39,7 +39,7 @@ class BraveCheckClientDownloadRequestBaseBrowserTest
     browser()->GetProfile()->GetPrefs()->SetBoolean(prefs::kPromptForDownload,
                                                     false);
 
-    base::PathService::Get(brave::DIR_TEST_DATA, &test_data_dir_);
+    base::PathService::Get(crux::DIR_TEST_DATA, &test_data_dir_);
     https_server_.ServeFilesFromDirectory(test_data_dir_);
     https_server_.AddDefaultHandlers(GetChromeTestDataDir());
     safe_browsing::WebUIContentInfoSingleton::GetInstance()
@@ -66,7 +66,7 @@ class BraveCheckClientDownloadRequestBaseBrowserTest
   net::test_server::EmbeddedTestServer https_server_;
 };
 
-IN_PROC_BROWSER_TEST_F(BraveCheckClientDownloadRequestBaseBrowserTest,
+IN_PROC_BROWSER_TEST_F(CruxCheckClientDownloadRequestBaseBrowserTest,
                        FilterRequest) {
   ui_test_utils::DownloadURL(browser(), download_url());
 

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/p3a/p3a_core_metrics.h"
+#include "crux/browser/p3a/p3a_core_metrics.h"
 
 #include <utility>
 
@@ -15,11 +15,11 @@
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/pref_service.h"
 
-namespace brave {
+namespace crux {
 
 namespace {
 
-BraveWindowTracker* g_brave_windows_tracker_instance = nullptr;
+CruxWindowTracker* g_crux_windows_tracker_instance = nullptr;
 
 constexpr char kLastTimeIncognitoUsed[] =
     "core_p3a_metrics.incognito_used_timestamp";
@@ -52,7 +52,7 @@ const char* GetPrefNameForProfile(Profile* profile) {
 
 }  // namespace
 
-BraveWindowTracker::BraveWindowTracker(PrefService* local_state)
+CruxWindowTracker::CruxWindowTracker(PrefService* local_state)
     : local_state_(local_state) {
   if (!local_state) {
     // Can happen in tests.
@@ -61,33 +61,33 @@ BraveWindowTracker::BraveWindowTracker(PrefService* local_state)
   browser_collection_observation_.Observe(
       GlobalBrowserCollection::GetInstance());
   timer_.Start(FROM_HERE, base::Minutes(kWindowUsageP3AIntervalMinutes),
-               base::BindRepeating(&BraveWindowTracker::UpdateP3AValues,
+               base::BindRepeating(&CruxWindowTracker::UpdateP3AValues,
                                    base::Unretained(this)));
   UpdateP3AValues();
 }
 
-BraveWindowTracker::~BraveWindowTracker() = default;
+CruxWindowTracker::~CruxWindowTracker() = default;
 
-void BraveWindowTracker::CreateInstance(PrefService* local_state) {
-  g_brave_windows_tracker_instance = new BraveWindowTracker(local_state);
+void CruxWindowTracker::CreateInstance(PrefService* local_state) {
+  g_crux_windows_tracker_instance = new CruxWindowTracker(local_state);
 }
 
-bool BraveWindowTracker::HasInstance() {
-  return g_brave_windows_tracker_instance != nullptr;
+bool CruxWindowTracker::HasInstance() {
+  return g_crux_windows_tracker_instance != nullptr;
 }
 
-void BraveWindowTracker::ClearInstance() {
-  CHECK(g_brave_windows_tracker_instance);
-  delete g_brave_windows_tracker_instance;
-  g_brave_windows_tracker_instance = nullptr;
+void CruxWindowTracker::ClearInstance() {
+  CHECK(g_crux_windows_tracker_instance);
+  delete g_crux_windows_tracker_instance;
+  g_crux_windows_tracker_instance = nullptr;
 }
 
-void BraveWindowTracker::RegisterPrefs(PrefRegistrySimple* registry) {
+void CruxWindowTracker::RegisterPrefs(PrefRegistrySimple* registry) {
   registry->RegisterTimePref(kLastTimeIncognitoUsed, {});
   registry->RegisterBooleanPref(kTorUsed, false);
 }
 
-void BraveWindowTracker::OnBrowserCreated(BrowserWindowInterface* browser) {
+void CruxWindowTracker::OnBrowserCreated(BrowserWindowInterface* browser) {
   if (browser->GetProfile()->IsTor()) {
     local_state_->SetBoolean(kTorUsed, true);
     return;
@@ -98,14 +98,14 @@ void BraveWindowTracker::OnBrowserCreated(BrowserWindowInterface* browser) {
   }
 }
 
-void BraveWindowTracker::OnBrowserActivated(BrowserWindowInterface* browser) {
+void CruxWindowTracker::OnBrowserActivated(BrowserWindowInterface* browser) {
   const char* pref = GetPrefNameForProfile(browser->GetProfile());
   if (pref) {
     local_state_->SetTime(pref, base::Time::Now());
   }
 }
 
-void BraveWindowTracker::UpdateP3AValues() const {
+void CruxWindowTracker::UpdateP3AValues() const {
   // Deal with the incognito window.
   WindowUsageStats bucket;
   const base::Time time = local_state_->GetTime(kLastTimeIncognitoUsed);
@@ -122,13 +122,13 @@ void BraveWindowTracker::UpdateP3AValues() const {
     bucket = WindowUsageStats::kEverUsed;
   }
 
-  UMA_HISTOGRAM_ENUMERATION("Brave.Core.LastTimeIncognitoUsed", bucket,
+  UMA_HISTOGRAM_ENUMERATION("Crux.Core.LastTimeIncognitoUsed", bucket,
                             WindowUsageStats::kSize);
 
   // Record if the TOR window was ever used.
   // 0 -> Yes; 1 -> No.
   const int tor_used = !local_state_->GetBoolean(kTorUsed);
-  UMA_HISTOGRAM_EXACT_LINEAR("Brave.Core.TorEverUsed", tor_used, 1);
+  UMA_HISTOGRAM_EXACT_LINEAR("Crux.Core.TorEverUsed", tor_used, 1);
 }
 
-}  // namespace brave
+}  // namespace crux

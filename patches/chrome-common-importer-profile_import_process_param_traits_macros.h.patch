@@ -1,5 +1,5 @@
 diff --git a/chrome/common/importer/profile_import_process_param_traits_macros.h b/chrome/common/importer/profile_import_process_param_traits_macros.h
-index b19a5aa8cee272d0c37e227e163f2481ac33b5f6..0421e05bede9aced32803b10fca27edc23fc73a3 100644
+index b19a5aa8cee272d0c37e227e163f2481ac33b5f6..2e272f41b65f49d9c50b0b26b12d0e8ff05dfb92 100644
 --- a/chrome/common/importer/profile_import_process_param_traits_macros.h
 +++ b/chrome/common/importer/profile_import_process_param_traits_macros.h
 @@ -13,6 +13,7 @@
@@ -15,12 +15,12 @@ index b19a5aa8cee272d0c37e227e163f2481ac33b5f6..0421e05bede9aced32803b10fca27edc
  IPC_ENUM_TRAITS_MIN_MAX_VALUE(user_data_importer::ImporterType,
                                user_data_importer::TYPE_UNKNOWN,
 -                              user_data_importer::TYPE_EDGE)
-+                              user_data_importer::TYPE_BRAVE)
++                              user_data_importer::TYPE_CRUX)
  #else
  IPC_ENUM_TRAITS_MIN_MAX_VALUE(user_data_importer::ImporterType,
                                user_data_importer::TYPE_UNKNOWN,
 -                              user_data_importer::TYPE_BOOKMARKS_FILE)
-+                              user_data_importer::TYPE_BRAVE)
++                              user_data_importer::TYPE_CRUX)
  #endif
  
  IPC_ENUM_TRAITS_MIN_MAX_VALUE(user_data_importer::ImportItem,

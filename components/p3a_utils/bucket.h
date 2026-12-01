@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_P3A_UTILS_BUCKET_H_
-#define BRAVE_COMPONENTS_P3A_UTILS_BUCKET_H_
+#ifndef CRUX_COMPONENTS_P3A_UTILS_BUCKET_H_
+#define CRUX_COMPONENTS_P3A_UTILS_BUCKET_H_
 
 #include <algorithm>
 
@@ -46,4 +46,4 @@ void RecordPercentageHistogram(const char* histogram_name,
 
 }  // namespace p3a_utils
 
-#endif  // BRAVE_COMPONENTS_P3A_UTILS_BUCKET_H_
+#endif  // CRUX_COMPONENTS_P3A_UTILS_BUCKET_H_

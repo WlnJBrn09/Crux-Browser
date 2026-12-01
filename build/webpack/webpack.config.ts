@@ -20,7 +20,7 @@ import {
   fileLoaderRule,
   onnxRuntimeWorkerJsRule,
   onnxRuntimeWasmRule,
-  braveUiFullySpecifiedRule,
+  cruxUiFullySpecifiedRule,
   htmlAssetRule,
 } from './rules.ts'
 import type { TranspileWebUiCliOptions } from './transpile-web-ui-command.ts'
@@ -33,7 +33,7 @@ export function createWebpackConfig(
   const rootGenDir = path.resolve(options.root_gen_dir)
   const pathMap = generatePathMap(rootGenDir)
   const buildFlags = JSON.parse(
-    fs.readFileSync(path.join(rootGenDir, 'brave/build_flags.json'), 'utf8'),
+    fs.readFileSync(path.join(rootGenDir, 'crux/build_flags.json'), 'utf8'),
   )
   const tsConfigPath = path.join(rootGenDir, 'tsconfig-webpack.json')
 
@@ -43,7 +43,7 @@ export function createWebpackConfig(
     const entryInputItemParts = entryInputItem.split('=', 2)
     if (entryInputItemParts.length !== 2) {
       throw new Error(
-        'Brave Webpack config could not parse entry options param item: '
+        'Crux Webpack config could not parse entry options param item: '
           + entryInputItem,
       )
     }
@@ -119,9 +119,9 @@ export function createWebpackConfig(
     options.output_module && !options.no_externals
       ? {
           // React and ReactDOM ship in a single bundle (see
-          // brave/ui/webui/resources/react/initialize_bundle.ts).
-          'react': ['module //resources/brave/react.bundle.js', 'React'],
-          'react-dom': ['module //resources/brave/react.bundle.js', 'ReactDOM'],
+          // crux/ui/webui/resources/react/initialize_bundle.ts).
+          'react': ['module //resources/crux/react.bundle.js', 'React'],
+          'react-dom': ['module //resources/crux/react.bundle.js', 'ReactDOM'],
         }
       : {}
 
@@ -165,7 +165,7 @@ export function createWebpackConfig(
           include: /web-discovery-project/,
           type: 'javascript/auto',
         },
-        braveUiFullySpecifiedRule,
+        cruxUiFullySpecifiedRule,
         htmlAssetRule,
       ],
     },

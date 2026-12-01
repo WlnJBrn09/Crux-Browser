@@ -3,25 +3,25 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_COMPONENT_UPDATER_COMPONENT_UPDATER_SERVICE_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_COMPONENT_UPDATER_COMPONENT_UPDATER_SERVICE_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_COMPONENT_UPDATER_COMPONENT_UPDATER_SERVICE_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_COMPONENT_UPDATER_COMPONENT_UPDATER_SERVICE_H_
 
 namespace chrome {
 namespace android {
-class BraveComponentUpdaterAndroid;
+class CruxComponentUpdaterAndroid;
 }
 }  // namespace chrome
 
-namespace brave_component_updater {
-class BraveOnDemandUpdater;
+namespace crux_component_updater {
+class CruxOnDemandUpdater;
 }
 
-#define BRAVE_COMPONENT_UPDATER_SERVICE_H_ \
-  friend class ::chrome::android::BraveComponentUpdaterAndroid;
+#define CRUX_COMPONENT_UPDATER_SERVICE_H_ \
+  friend class ::chrome::android::CruxComponentUpdaterAndroid;
 
-#define BRAVE_COMPONENT_UPDATER_SERVICE_H_ON_DEMAND_UPDATER               \
+#define CRUX_COMPONENT_UPDATER_SERVICE_H_ON_DEMAND_UPDATER               \
  private:                                                                 \
-  friend class brave_component_updater::BraveOnDemandUpdater;             \
+  friend class crux_component_updater::CruxOnDemandUpdater;             \
                                                                           \
   virtual void EnsureInstalled(const std::string& id, Callback callback); \
   virtual void OnDemandUpdate(const std::vector<std::string>& ids,        \
@@ -31,7 +31,7 @@ class BraveOnDemandUpdater;
 
 #include <components/component_updater/component_updater_service.h>  // IWYU pragma: export
 
-#undef BRAVE_COMPONENT_UPDATER_SERVICE_H_ON_DEMAND_UPDATER
-#undef BRAVE_COMPONENT_UPDATER_SERVICE_H_
+#undef CRUX_COMPONENT_UPDATER_SERVICE_H_ON_DEMAND_UPDATER
+#undef CRUX_COMPONENT_UPDATER_SERVICE_H_
 
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_COMPONENT_UPDATER_COMPONENT_UPDATER_SERVICE_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_COMPONENT_UPDATER_COMPONENT_UPDATER_SERVICE_H_

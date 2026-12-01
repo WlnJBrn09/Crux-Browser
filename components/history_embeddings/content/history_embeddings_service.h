@@ -8,8 +8,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef BRAVE_COMPONENTS_HISTORY_EMBEDDINGS_CONTENT_HISTORY_EMBEDDINGS_SERVICE_H_
-#define BRAVE_COMPONENTS_HISTORY_EMBEDDINGS_CONTENT_HISTORY_EMBEDDINGS_SERVICE_H_
+#ifndef CRUX_COMPONENTS_HISTORY_EMBEDDINGS_CONTENT_HISTORY_EMBEDDINGS_SERVICE_H_
+#define CRUX_COMPONENTS_HISTORY_EMBEDDINGS_CONTENT_HISTORY_EMBEDDINGS_SERVICE_H_
 
 #include <atomic>
 #include <optional>
@@ -27,9 +27,9 @@
 #include "base/threading/sequence_bound.h"
 #include "base/time/time.h"
 #include "base/timer/elapsed_timer.h"
-#include "brave/components/history_embeddings/core/history_embeddings_search.h"
-#include "brave/components/history_embeddings/core/sql_database.h"
-#include "brave/components/history_embeddings/core/vector_database.h"
+#include "crux/components/history_embeddings/core/history_embeddings_search.h"
+#include "crux/components/history_embeddings/core/sql_database.h"
+#include "crux/components/history_embeddings/core/vector_database.h"
 #include "components/history/core/browser/history_service.h"
 #include "components/history/core/browser/history_service_observer.h"
 #include "components/history/core/browser/history_types.h"
@@ -308,4 +308,4 @@ class HistoryEmbeddingsService
 
 }  // namespace history_embeddings
 
-#endif  // BRAVE_COMPONENTS_HISTORY_EMBEDDINGS_CONTENT_HISTORY_EMBEDDINGS_SERVICE_H_
+#endif  // CRUX_COMPONENTS_HISTORY_EMBEDDINGS_CONTENT_HISTORY_EMBEDDINGS_SERVICE_H_

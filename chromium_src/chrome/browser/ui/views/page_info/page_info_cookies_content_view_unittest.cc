@@ -5,10 +5,10 @@
 
 #include <chrome/browser/ui/views/page_info/page_info_cookies_content_view_unittest.cc>
 
-using PageInfoCookiesContentViewBaseTestClassBraveOverrides =
+using PageInfoCookiesContentViewBaseTestClassCruxOverrides =
     PageInfoCookiesContentViewBaseTestClass;
 
-TEST_F(PageInfoCookiesContentViewBaseTestClassBraveOverrides,
+TEST_F(PageInfoCookiesContentViewBaseTestClassCruxOverrides,
        ThirdPartyCoookiesInfoIsHidden) {
   PageInfoCookiesContentView::CookiesInfo cookie_info =
       DefaultCookieInfoForTests();
@@ -18,7 +18,7 @@ TEST_F(PageInfoCookiesContentViewBaseTestClassBraveOverrides,
   EXPECT_FALSE(third_party_cookies_description_wrapper()->GetVisible());
 }
 
-TEST_F(PageInfoCookiesContentViewBaseTestClassBraveOverrides,
+TEST_F(PageInfoCookiesContentViewBaseTestClassCruxOverrides,
        ThirdPartyCoookiesInfoIsHiddenWhenAllowed) {
   PageInfoCookiesContentView::CookiesInfo cookie_info =
       DefaultCookieInfoForTests();

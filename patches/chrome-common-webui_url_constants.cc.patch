@@ -1,5 +1,5 @@
 diff --git a/chrome/common/webui_url_constants.cc b/chrome/common/webui_url_constants.cc
-index 9a196abd0adea59380ea0ef52146a146410fc829..f58a90ab47471807b76b3e119baf581bf89c3f86 100644
+index 9a196abd0adea59380ea0ef52146a146410fc829..cfe70b1cd32f3035553cb15806802375ff8679c6 100644
 --- a/chrome/common/webui_url_constants.cc
 +++ b/chrome/common/webui_url_constants.cc
 @@ -252,6 +252,18 @@ base::span<const base::cstring_view> ChromeURLHosts() {
@@ -11,7 +11,7 @@ index 9a196abd0adea59380ea0ef52146a146410fc829..f58a90ab47471807b76b3e119baf581b
 +      kRewardsPageHost,
 +      kRewardsInternalsHost,
 +      kWelcomeHost,
-+#if BUILDFLAG(ENABLE_BRAVE_WALLET)
++#if BUILDFLAG(ENABLE_CRUX_WALLET)
 +      kWalletPageHost,
 +#endif
 +      kTorInternalsHost,

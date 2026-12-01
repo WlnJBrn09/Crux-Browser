@@ -37,4 +37,4 @@ substitutions:
       `HostResolverManager::ResolveLocally()` and `StartBootstrapFollowup()`.
     add_include:
       header:
-        - brave/net/dns/onion_hostname_resolution.h
+        - crux/net/dns/onion_hostname_resolution.h

@@ -3,14 +3,14 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/psst/core/browser/psst_reporter_service.h"
+#include "crux/components/psst/core/browser/psst_reporter_service.h"
 
 #include <utility>
 
 #include "base/task/sequenced_task_runner.h"
 #include "base/values.h"
-#include "brave/components/psst/core/browser/psst_report_uploader.h"
-#include "brave/components/version_info/version_info.h"
+#include "crux/components/psst/core/browser/psst_report_uploader.h"
+#include "crux/components/version_info/version_info.h"
 
 namespace psst {
 
@@ -42,8 +42,8 @@ void PsstReporterService::SubmitPsstErrorsReport(
     return;
   }
 
-  auto brave_version =
-      version_info::GetBraveVersionWithoutChromiumMajorVersion();
+  auto crux_version =
+      version_info::GetCruxVersionWithoutChromiumMajorVersion();
 
   std::optional<std::string> channel = channel_name_callback_.Run();
 
@@ -65,7 +65,7 @@ void PsstReporterService::SubmitPsstErrorsReport(
   }
 
   report_uploader_->Upload(std::move(psst_component_version), script_version,
-                           brave_version, std::move(channel),
+                           crux_version, std::move(channel),
                            std::move(failed_tasks), std::move(callback));
 }
 

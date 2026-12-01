@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/cosmetic_filters/browser/cosmetic_filters_resources.h"
+#include "crux/components/cosmetic_filters/browser/cosmetic_filters_resources.h"
 
 #include <algorithm>
 #include <optional>
@@ -14,9 +14,9 @@
 #include "base/json/string_escape.h"
 #include "base/strings/string_util.h"
 #include "base/values.h"
-#include "brave/components/brave_shields/core/browser/ad_block_engine_wrapper.h"
-#include "brave/components/brave_shields/core/common/brave_shield_constants.h"
-#include "brave/components/brave_shields/core/common/features.h"
+#include "crux/components/crux_shields/core/browser/ad_block_engine_wrapper.h"
+#include "crux/components/crux_shields/core/common/crux_shield_constants.h"
+#include "crux/components/crux_shields/core/common/features.h"
 #include "components/content_settings/core/browser/host_content_settings_map.h"
 
 namespace {
@@ -42,7 +42,7 @@ constexpr char kProceduralActionsScript[] =
 namespace cosmetic_filters {
 
 CosmeticFiltersResources::CosmeticFiltersResources(
-    brave_shields::AdBlockEngineWrapper* engine_wrapper)
+    crux_shields::AdBlockEngineWrapper* engine_wrapper)
     : engine_wrapper_(engine_wrapper) {}
 
 CosmeticFiltersResources::~CosmeticFiltersResources() = default;
@@ -95,11 +95,11 @@ void CosmeticFiltersResources::UrlCosmeticResources(
       engine_wrapper_->UrlCosmeticResources(url, aggressive_blocking);
 
   const auto* procedural_actions_list =
-      resources.FindList(brave_shields::kCosmeticResourcesProceduralActions);
+      resources.FindList(crux_shields::kCosmeticResourcesProceduralActions);
   if (procedural_actions_list && !procedural_actions_list->empty()) {
     const char* procedural_filtering_feature_enabled =
         base::FeatureList::IsEnabled(
-            brave_shields::features::kBraveAdblockProceduralFiltering)
+            crux_shields::features::kCruxAdblockProceduralFiltering)
             ? "true"
             : "false";
 

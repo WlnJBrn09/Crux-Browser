@@ -30,19 +30,19 @@ import shutil
 import subprocess
 import sys
 
-# A brave checkout's path relative to the workspace root.
-_SRC_BRAVE = Path('src') / 'brave'
+# A crux checkout's path relative to the workspace root.
+_SRC_CRUX = Path('src') / 'crux'
 
-# The path for `launcher.py` relative to brave root.
+# The path for `launcher.py` relative to crux root.
 _CHECKOUT_SENTINEL = Path('tools') / 'cr' / 'bootstrap' / 'launcher.py'
 
 # An env used to store the checkout path, inherited by child processes, so a
 # nested launcher call does not have to redo the resolution again.
-_CHECKOUT_ENV_VAR = 'BRAVE_LAUNCHER_CHECKOUT_DIR'
+_CHECKOUT_ENV_VAR = 'CRUX_LAUNCHER_CHECKOUT_DIR'
 
 
 def _is_checkout(path: Path) -> bool:
-    """Whether `path` is a `src/brave` checkout (carries our sentinel)."""
+    """Whether `path` is a `src/crux` checkout (carries our sentinel)."""
     return (path / _CHECKOUT_SENTINEL).is_file()
 
 
@@ -68,49 +68,49 @@ class Shim:
 # the names of the shims. Platform-specific suffixes are used for shims that
 # have different paths in different platforms.
 SHIM_TARGETS: dict[str, Shim] = {
-    'brockit': Shim('src/brave/tools/cr/brockit.py', 'vpython'),
-    'plaster': Shim('src/brave/tools/cr/plaster.py', 'vpython'),
-    'git-cr': Shim('src/brave/tools/cr/alias/cmd.py', 'vpython'),
+    'brockit': Shim('src/crux/tools/cr/brockit.py', 'vpython'),
+    'plaster': Shim('src/crux/tools/cr/plaster.py', 'vpython'),
+    'git-cr': Shim('src/crux/tools/cr/alias/cmd.py', 'vpython'),
     'node-linux': Shim(
-        'src/brave/third_party/node/node-linux-x64/bin/node',
-        self_update_extra_dep_entry='src/brave/third_party/node/node-linux-x64',
+        'src/crux/third_party/node/node-linux-x64/bin/node',
+        self_update_extra_dep_entry='src/crux/third_party/node/node-linux-x64',
     ),
     'node-mac': Shim(
-        'src/brave/third_party/node/node-mac-x64/bin/node',
-        self_update_extra_dep_entry='src/brave/third_party/node/node-mac-x64',
+        'src/crux/third_party/node/node-mac-x64/bin/node',
+        self_update_extra_dep_entry='src/crux/third_party/node/node-mac-x64',
     ),
     'node-mac_arm64': Shim(
-        'src/brave/third_party/node/node-mac-arm64/bin/node',
-        self_update_extra_dep_entry='src/brave/third_party/node/node-mac-arm64',
+        'src/crux/third_party/node/node-mac-arm64/bin/node',
+        self_update_extra_dep_entry='src/crux/third_party/node/node-mac-arm64',
     ),
     'node-win': Shim(
-        'src/brave/third_party/node/node-win-x64/node.exe',
-        self_update_extra_dep_entry='src/brave/third_party/node/node-win-x64',
+        'src/crux/third_party/node/node-win-x64/node.exe',
+        self_update_extra_dep_entry='src/crux/third_party/node/node-win-x64',
     ),
     'npm-linux': Shim(
-        'src/brave/third_party/node/node-linux-x64/lib/node_modules/npm/bin/npm-cli.js',
+        'src/crux/third_party/node/node-linux-x64/lib/node_modules/npm/bin/npm-cli.js',
         'node',
-        self_update_extra_dep_entry='src/brave/third_party/node/node-linux-x64',
+        self_update_extra_dep_entry='src/crux/third_party/node/node-linux-x64',
     ),
     'npm-mac': Shim(
-        'src/brave/third_party/node/node-mac-x64/lib/node_modules/npm/bin/npm-cli.js',
+        'src/crux/third_party/node/node-mac-x64/lib/node_modules/npm/bin/npm-cli.js',
         'node',
-        self_update_extra_dep_entry='src/brave/third_party/node/node-mac-x64',
+        self_update_extra_dep_entry='src/crux/third_party/node/node-mac-x64',
     ),
     'npm-mac_arm64': Shim(
-        'src/brave/third_party/node/node-mac-arm64/lib/node_modules/npm/bin/npm-cli.js',
+        'src/crux/third_party/node/node-mac-arm64/lib/node_modules/npm/bin/npm-cli.js',
         'node',
-        self_update_extra_dep_entry='src/brave/third_party/node/node-mac-arm64',
+        self_update_extra_dep_entry='src/crux/third_party/node/node-mac-arm64',
     ),
     'npm-win': Shim(
-        'src/brave/third_party/node/node-win-x64/node_modules/npm/bin/npm-cli.js',
+        'src/crux/third_party/node/node-win-x64/node_modules/npm/bin/npm-cli.js',
         'node',
-        self_update_extra_dep_entry='src/brave/third_party/node/node-win-x64',
+        self_update_extra_dep_entry='src/crux/third_party/node/node-win-x64',
     ),
     'pnpm': Shim(
-        'src/brave/third_party/node/node_modules/pnpm/bin/pnpm.mjs',
+        'src/crux/third_party/node/node_modules/pnpm/bin/pnpm.mjs',
         'node',
-        self_update_extra_dep_entry='src/brave/third_party/node/node_modules',
+        self_update_extra_dep_entry='src/crux/third_party/node/node_modules',
     ),
 }
 
@@ -118,7 +118,7 @@ SHIM_TARGETS: dict[str, Shim] = {
 def _resolve_checkout() -> Path | None:
     """The checkout governing this invocation.
 
-    Returns the checkout path for Brave, if one can be found, or if one has been
+    Returns the checkout path for Crux, if one can be found, or if one has been
     found before by a parent invocation of this launcher. Otherwise, returns
     None.
     """
@@ -130,7 +130,7 @@ def _resolve_checkout() -> Path | None:
 
     start = Path.cwd().resolve()
     for directory in (start, *start.parents):
-        checkout = directory / _SRC_BRAVE
+        checkout = directory / _SRC_CRUX
         if _is_checkout(checkout):
             return checkout
     return None
@@ -208,7 +208,7 @@ class SelfUpdater:
     them as needed.
     """
 
-    # The `brave-core` checkout governing the current directory.
+    # The `crux-core` checkout governing the current directory.
     checkout: Path
 
     # The single-object `EXTRA_DEPS` key this updater checks and deploys.
@@ -220,7 +220,7 @@ class SelfUpdater:
 
         A cheap sidecar check. Returns False when the entry is up-to-date, when
         the `extra_deps` module is missing, as that indicates we have an old
-        checkout of brave as a target.
+        checkout of crux as a target.
         """
         module = self._load_extra_deps()
         if module is None:
@@ -261,7 +261,7 @@ class SelfUpdater:
         if not module_path.is_file():
             return None
         spec = importlib.util.spec_from_file_location(
-            'brave_extra_deps', module_path
+            'crux_extra_deps', module_path
         )
         if spec is None or spec.loader is None:
             return None
@@ -330,7 +330,7 @@ def build_parser() -> argparse.ArgumentParser:
     """
     parser = argparse.ArgumentParser(
         prog='launcher.py',
-        description='Run a brave tool shim against the checkout in the cwd.',
+        description='Run a crux tool shim against the checkout in the cwd.',
         epilog='Arguments after TOOL are forwarded to it verbatim.',
         allow_abbrev=False,
     )
@@ -369,7 +369,7 @@ def main() -> int:
 
     if invocation is not None:
         env = os.environ.copy()
-        # Setting `BRAVE_LAUNCHER_CHECKOUT_DIR` so nested invocations resolve
+        # Setting `CRUX_LAUNCHER_CHECKOUT_DIR` so nested invocations resolve
         # with the same checkout dir.
         if checkout is not None and not env.get(_CHECKOUT_ENV_VAR):
             env[_CHECKOUT_ENV_VAR] = str(checkout)
@@ -387,8 +387,8 @@ def main() -> int:
         return 1
     if checkout is None:
         sys.stderr.write(
-            f'{tool}: must be run inside a brave checkout '
-            f'(no src/brave found for the current directory).\n'
+            f'{tool}: must be run inside a crux checkout '
+            f'(no src/crux found for the current directory).\n'
         )
     else:
         sys.stderr.write(

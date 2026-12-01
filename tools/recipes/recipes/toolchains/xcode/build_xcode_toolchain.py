@@ -17,12 +17,12 @@ from __future__ import annotations
 from dataclasses import dataclass
 
 import post_process
-from PB.recipes.brave.toolchains.xcode.build_xcode_toolchain import (
+from PB.recipes.crux.toolchains.xcode.build_xcode_toolchain import (
     InputProperties,
 )
 from recipe_api import RecipeScriptApi
 from recipe_modules import (
-    brave_core_checkout,
+    crux_core_checkout,
     depot_tools,
     git,
     path,
@@ -34,7 +34,7 @@ from recipe_test_api import RecipeTestApi
 
 @dataclass
 class DEPS(RecipeScriptApi):
-    brave_core_checkout: brave_core_checkout.API
+    crux_core_checkout: crux_core_checkout.API
     depot_tools: depot_tools.API
     git: git.API
     path: path.API
@@ -43,7 +43,7 @@ class DEPS(RecipeScriptApi):
 
 @dataclass
 class TEST_DEPS(RecipeTestApi):
-    brave_core_checkout: brave_core_checkout.TEST_API
+    crux_core_checkout: crux_core_checkout.TEST_API
     platform: platform.TEST_API
 
 
@@ -54,7 +54,7 @@ def RunSteps(api: DEPS, properties: InputProperties) -> None:
     # The script takes the bare tag; anything but a tag ref fails the run.
     chromium_tag = api.git.parse_ref(properties.chromium_ref).tag
 
-    brave_core_root = api.brave_core_checkout.deploy('tools/cr')
+    crux_core_root = api.crux_core_checkout.deploy('tools/cr')
 
     vpython3 = api.depot_tools.vpython3()
     # `--clear` wipes any prior output so every run starts from a clean out
@@ -62,7 +62,7 @@ def RunSteps(api: DEPS, properties: InputProperties) -> None:
     # bucket.
     cmd = [
         vpython3,
-        brave_core_root / 'tools/cr/toolchains/build_xcode_toolchain.py',
+        crux_core_root / 'tools/cr/toolchains/build_xcode_toolchain.py',
         '--out-dir',
         api.path.out,
         '--chromium-tag',
@@ -75,12 +75,12 @@ def RunSteps(api: DEPS, properties: InputProperties) -> None:
 
 def GenTests(api: TEST_DEPS):
     # Happy path: deploy the build scripts on a mac host, then build.
-    # `deployed` seeds brave_core_checkout's post-checkout path check.
+    # `deployed` seeds crux_core_checkout's post-checkout path check.
     yield api.test(
         'mac',
         api.platform.name('mac'),
-        api.brave_core_checkout.with_git_cache(),
-        api.brave_core_checkout.deployed('tools/cr'),
+        api.crux_core_checkout.with_git_cache(),
+        api.crux_core_checkout.deployed('tools/cr'),
         api.properties(chromium_ref='refs/tags/150.0.7841.1'),
         api.post_process(post_process.MustRun, 'build xcode toolchain'),
         api.post_process(

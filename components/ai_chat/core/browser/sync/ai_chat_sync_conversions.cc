@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/sync/ai_chat_sync_conversions.h"
+#include "crux/components/ai_chat/core/browser/sync/ai_chat_sync_conversions.h"
 
 #include <algorithm>
 #include <array>
@@ -27,10 +27,10 @@
 #include "base/strings/string_view_util.h"
 #include "base/system/sys_info.h"
 #include "base/time/time.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom-shared.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/sync/protocol/ai_chat_specifics.pb.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom-shared.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/sync/protocol/ai_chat_specifics.pb.h"
 #include "components/sync/protocol/entity_data.h"
 #include "components/sync/protocol/entity_specifics.pb.h"
 #include "mojo/public/cpp/bindings/enum_utils.h"
@@ -282,7 +282,7 @@ void WriteEvent(const mojom::ConversationEntryEvent& event,
 
 void WriteEntryFields(const mojom::ConversationTurn& entry,
                       sync_pb::AIChatConversationSpecifics::Entry* proto) {
-  // Not synced: from_brave_search_SERP is runtime-only (not persisted to the
+  // Not synced: from_crux_search_SERP is runtime-only (not persisted to the
   // local store). edits are not written here; EntryToSpecifics collapses them
   // into the latest revision before calling this.
   if (entry.uuid) {

@@ -1,12 +1,12 @@
 diff --git a/components/webapps/browser/BUILD.gn b/components/webapps/browser/BUILD.gn
-index c7bb7e4c4857d0434afc36a3b0e57a9b6ac86965..49a9ebbd2ecf531c857b9ab002d888f39f01452e 100644
+index c7bb7e4c4857d0434afc36a3b0e57a9b6ac86965..dfd9c6a7c69b540eabecc40e867b0ba1147b90ff 100644
 --- a/components/webapps/browser/BUILD.gn
 +++ b/components/webapps/browser/BUILD.gn
 @@ -2,6 +2,7 @@
  # Use of this source code is governed by a BSD-style license that can be
  # found in the LICENSE file.
  
-+import("//brave/components/webapps/browser/sources.gni")
++import("//crux/components/webapps/browser/sources.gni")
  import("//build/config/features.gni")
  
  assert(use_blink)
@@ -14,7 +14,7 @@ index c7bb7e4c4857d0434afc36a3b0e57a9b6ac86965..49a9ebbd2ecf531c857b9ab002d888f3
      "//third_party/blink/public/mojom:mojom_platform_headers",
      "//url",
    ]
-+  deps += brave_components_webapps_browser_deps
++  deps += crux_components_webapps_browser_deps
  
    public_deps = [
      ":constants",

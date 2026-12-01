@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |-
-      Add Brave-specific commands to DownloadCommands::Command.
+      Add Crux-specific commands to DownloadCommands::Command.
 
       REMOVE_FROM_LIST removes the item from the list without deleting the file
       (download shelf view). DELETE_LOCAL_FILE deletes the file from disk and
@@ -13,7 +13,7 @@ substitutions:
       copies the download link to the clipboard (DownloadUIContextMenuView).
 
       The new entries are placed before kMaxValue, which is re-pointed to the
-      last of them, so that kMaxValue covers all of Brave's commands.
+      last of them, so that kMaxValue covers all of Crux's commands.
     add_enum_entries:
       enum_name: Command
       max_value: kMaxValue

@@ -5,7 +5,7 @@
 
 import { mangle } from 'lit_mangler'
 
-// Brave Sync doesn't support payments, so drop its toggle and add one for AI
+// Crux Sync doesn't support payments, so drop its toggle and add one for AI
 // Chat. isAiChatSyncEnabled_ and aiChatCheckboxLabel_ come from
 // rewrite/.../sync_controls.ts.yaml.
 mangle((root) => {

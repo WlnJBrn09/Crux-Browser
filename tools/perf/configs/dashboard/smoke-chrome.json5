@@ -11,7 +11,7 @@
   ],
   'benchmarks': [
     {
-      'name': 'loading.desktop.brave.startup',
+      'name': 'loading.desktop.crux.startup',
       'pageset-repeat': 1,
       'stories': ['example.com_cold', 'wikipedia.com_cold', 'IGN_warm'],
     },
@@ -22,7 +22,7 @@
         'load:site:example:2023',
         'load:site:twitter:2023',
         'load:site:imdb:2024',
-        'load:ntp:brave_news:2024',
+        'load:ntp:crux_news:2024',
       ],
     },
     {
@@ -32,7 +32,7 @@
         'load:site:example:2023',
         'load:site:twitter:2023',
         'load:site:imdb:2024',
-        'load:ntp:brave_news:2024',
+        'load:ntp:crux_news:2024',
         'multitab_load:site:example.com:2024',
       ],
     },

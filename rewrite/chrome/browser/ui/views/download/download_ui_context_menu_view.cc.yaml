@@ -8,7 +8,7 @@ substitutions:
       Disable the histogramming call.
 
       The original code calls base::UmaHistogramEnumeration to record download
-      command executions. Brave-specific commands (COPY_DOWNLOAD_LINK) are not
+      command executions. Crux-specific commands (COPY_DOWNLOAD_LINK) are not
       defined in upstream's histogram enum, so recording them would be invalid.
       This substitution compiles the call out with `#if 0` to bypass recording
       for commands that may be outside the expected range. A `/* */` comment

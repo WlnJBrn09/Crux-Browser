@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/webui/brave_web_ui_controller_factory.h"
+#include "crux/browser/ui/webui/crux_web_ui_controller_factory.h"
 
 // Needed since we define CHROME_BROWSER_WEB_APPLICATIONS_WEB_APP_PROVIDER_H_
 // below
@@ -14,11 +14,11 @@
 // CHROMIUM_SRC_NOLINT
 #define CHROME_BROWSER_WEB_APPLICATIONS_WEB_APP_PROVIDER_H_
 
-#define BRAVE_CHROME_WEBUI_CONTROLLER_FACTORY \
-  return BraveWebUIControllerFactory::GetInstance();
+#define CRUX_CHROME_WEBUI_CONTROLLER_FACTORY \
+  return CruxWebUIControllerFactory::GetInstance();
 
 #include <chrome/browser/ui/webui/chrome_web_ui_controller_factory.cc>
 
-#undef BRAVE_CHROME_WEBUI_CONTROLLER_FACTORY
+#undef CRUX_CHROME_WEBUI_CONTROLLER_FACTORY
 #undef CHROME_BROWSER_WEB_APPLICATIONS_WEB_APP_PROVIDER_H_
 #undef CHROME_BROWSER_WEB_APPLICATIONS_SYSTEM_WEB_APPS_SYSTEM_WEB_APP_MANAGER_H_

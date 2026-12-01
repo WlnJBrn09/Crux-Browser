@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/containers/buildflags/buildflags.h"
+#include "crux/components/containers/buildflags/buildflags.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_tabstrip.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
@@ -16,19 +16,19 @@
 #include "url/gurl.h"
 
 #if BUILDFLAG(ENABLE_CONTAINERS)
-#include "brave/browser/containers/container_specifier_utils.h"
+#include "crux/browser/containers/container_specifier_utils.h"
 #endif  // BUILDFLAG(ENABLE_CONTAINERS)
 
 // Returns true if the ephemeral storage for |url|'s domain is scheduled for
 // cleanup, in which case the tab should not be restored.
 // Implemented in
 // browser/ephemeral_storage/ephemeral_storage_session_restore_helpers.cc so
-// that the upstream sessions target does not depend on Brave ephemeral storage.
-bool BraveIsScheduledForCleanup(const GURL& url, Profile* profile);
+// that the upstream sessions target does not depend on Crux ephemeral storage.
+bool CruxIsScheduledForCleanup(const GURL& url, Profile* profile);
 
 namespace {
 
-void BraveNavigateStartupTab(const StartupTab& tab,
+void CruxNavigateStartupTab(const StartupTab& tab,
                              BrowserWindowInterface* browser,
                              NavigateParams& params) {
 #if BUILDFLAG(ENABLE_CONTAINERS)

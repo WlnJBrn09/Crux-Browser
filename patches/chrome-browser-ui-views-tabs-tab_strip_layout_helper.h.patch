@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/tabs/tab_strip_layout_helper.h b/chrome/browser/ui/views/tabs/tab_strip_layout_helper.h
-index 00515dfa66b5efc6a796b533f3394657d4d63820..034ffb3fcd52ddca45c35a60a0d119976b7f128e 100644
+index 00515dfa66b5efc6a796b533f3394657d4d63820..d98eafd83e1648372ddf0cc8f038cbf8c66d9092 100644
 --- a/chrome/browser/ui/views/tabs/tab_strip_layout_helper.h
 +++ b/chrome/browser/ui/views/tabs/tab_strip_layout_helper.h
 @@ -103,7 +103,25 @@ class TabStripLayoutHelper {
@@ -13,7 +13,7 @@ index 00515dfa66b5efc6a796b533f3394657d4d63820..034ffb3fcd52ddca45c35a60a0d11997
 +  std::map<tab_groups::TabGroupId, gfx::Rect>& group_header_ideal_bounds() {
 +    return group_header_ideal_bounds_;
 +  }
-+  BraveTabStrip* GetBraveTabStrip();
++  CruxTabStrip* GetCruxTabStrip();
 +
 + protected:
 +  void FillGroupInfo(std::vector<TabWidthConstraints>& tab_widths);
@@ -24,7 +24,7 @@ index 00515dfa66b5efc6a796b533f3394657d4d63820..034ffb3fcd52ddca45c35a60a0d11997
 +  raw_ptr<TabStrip> tab_strip_ = nullptr;
 +
   private:
-+  friend class BraveTabContainer;
++  friend class CruxTabContainer;
    struct TabSlot;
  
    // Calculates the bounds each tab should occupy, subject to the provided

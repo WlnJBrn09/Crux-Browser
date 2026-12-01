@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_ENDPOINT_CLIENT_REQUEST_OPTIONS_H_
-#define BRAVE_COMPONENTS_ENDPOINT_CLIENT_REQUEST_OPTIONS_H_
+#ifndef CRUX_COMPONENTS_ENDPOINT_CLIENT_REQUEST_OPTIONS_H_
+#define CRUX_COMPONENTS_ENDPOINT_CLIENT_REQUEST_OPTIONS_H_
 
 #include <cstddef>
 #include <optional>
 
 #include "base/time/time.h"
-#include "brave/components/endpoint_client/retry_options.h"
-#include "brave/components/endpoint_client/url_replacements.h"
+#include "crux/components/endpoint_client/retry_options.h"
+#include "crux/components/endpoint_client/url_replacements.h"
 #include "net/traffic_annotation/network_traffic_annotation.h"
 #include "services/network/public/cpp/simple_url_loader.h"
 #include "services/network/public/mojom/fetch_api.mojom.h"
@@ -31,4 +31,4 @@ struct RequestOptions {
 
 }  // namespace endpoint_client::internal
 
-#endif  // BRAVE_COMPONENTS_ENDPOINT_CLIENT_REQUEST_OPTIONS_H_
+#endif  // CRUX_COMPONENTS_ENDPOINT_CLIENT_REQUEST_OPTIONS_H_

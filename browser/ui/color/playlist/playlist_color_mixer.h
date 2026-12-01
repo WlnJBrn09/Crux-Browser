@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_COLOR_PLAYLIST_PLAYLIST_COLOR_MIXER_H_
-#define BRAVE_BROWSER_UI_COLOR_PLAYLIST_PLAYLIST_COLOR_MIXER_H_
+#ifndef CRUX_BROWSER_UI_COLOR_PLAYLIST_PLAYLIST_COLOR_MIXER_H_
+#define CRUX_BROWSER_UI_COLOR_PLAYLIST_PLAYLIST_COLOR_MIXER_H_
 
 #include "ui/color/color_provider_key.h"
 
@@ -19,4 +19,4 @@ void AddThemeColorMixer(ui::ColorProvider* provider,
 
 }  // namespace playlist
 
-#endif  // BRAVE_BROWSER_UI_COLOR_PLAYLIST_PLAYLIST_COLOR_MIXER_H_
+#endif  // CRUX_BROWSER_UI_COLOR_PLAYLIST_PLAYLIST_COLOR_MIXER_H_

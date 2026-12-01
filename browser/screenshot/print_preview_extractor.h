@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_SCREENSHOT_PRINT_PREVIEW_EXTRACTOR_H_
-#define BRAVE_BROWSER_SCREENSHOT_PRINT_PREVIEW_EXTRACTOR_H_
+#ifndef CRUX_BROWSER_SCREENSHOT_PRINT_PREVIEW_EXTRACTOR_H_
+#define CRUX_BROWSER_SCREENSHOT_PRINT_PREVIEW_EXTRACTOR_H_
 
 #include <cstdint>
 #include <memory>
@@ -66,4 +66,4 @@ class PrintPreviewExtractor {
 
 }  // namespace screenshot
 
-#endif  // BRAVE_BROWSER_SCREENSHOT_PRINT_PREVIEW_EXTRACTOR_H_
+#endif  // CRUX_BROWSER_SCREENSHOT_PRINT_PREVIEW_EXTRACTOR_H_

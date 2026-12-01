@@ -49,16 +49,16 @@ sys.path.insert(
 )
 import schema  # pylint: disable=wrong-import-position,import-error
 
-# The path to the directory containing plaster files in brave-core.
-PLASTER_FILES_PATH = repository.brave.root / 'rewrite'
+# The path to the directory containing plaster files in crux-core.
+PLASTER_FILES_PATH = repository.crux.root / 'rewrite'
 
-# The path to the directory where patch files are stored in brave-core.
-PATCHES_PATH = repository.brave.root / 'patches'
+# The path to the directory where patch files are stored in crux-core.
+PATCHES_PATH = repository.crux.root / 'patches'
 
 # The plaster file extension.
 PLASTER_EXTENSION = '.yaml'
 
-# The file listing every repository brave-core patches.
+# The file listing every repository crux-core patches.
 REPOSITORIES_FILE = PATCHES_PATH / '.repositories.cfg'
 
 # A particular gitattributes file that is used to ensure we get deterministic
@@ -106,7 +106,7 @@ class RepositoriesFileError(PlasterError):
 
 
 class Repositories:
-    """The repositories brave-core patches, from `patches/.repositories.cfg`."""
+    """The repositories crux-core patches, from `patches/.repositories.cfg`."""
 
     # The gn source-root prefix every entry carries, `//` being chromium's
     # `src/`, exactly as a gn label spells it.
@@ -286,7 +286,7 @@ class PlasterTarget:
     @property
     def source_path(self) -> Path:
         """The source as a path from cwd, for reading it off disk."""
-        return Path(self.repository.from_brave(self.source))
+        return Path(self.repository.from_crux(self.source))
 
     @staticmethod
     def resolve(plaster_file: Path) -> PlasterTarget:
@@ -330,7 +330,7 @@ class PlasterTarget:
 def plaster_for_patch(patch_path: PurePath) -> Path | None:
     """The plaster file that would generate `patch_path`, or None.
 
-    `patch_path` is brave-relative, i.e. `patches/[<repository>/]<name>.patch`.
+    `patch_path` is crux-relative, i.e. `patches/[<repository>/]<name>.patch`.
     The result is the path a plaster file for it would occupy, which is not
     necessarily a file that exists.
 
@@ -360,7 +360,7 @@ class PathChecksumPair:
     provides a way to track changes in the file content.
     """
 
-    # The file path relative to the brave-core root.
+    # The file path relative to the crux-core root.
     path: Path
 
     # Cached checksum of the file content. It will be set to None if the file
@@ -566,7 +566,7 @@ class PatchinfoBuilder:
     this may change in the future.
     """
 
-    # Path to the plaster file, relative to the brave-core root.
+    # Path to the plaster file, relative to the crux-core root.
     plaster_file: Path
 
     # Contents of the plaster file as a string (read during initialization).
@@ -609,8 +609,8 @@ class PatchinfoBuilder:
         self.patchinfo = PathChecksumPair(self.target.patchinfo)
 
         # This is set relative, so it gets validated to be under the
-        # brave-core root.
-        self.plaster_file = self.plaster_file.relative_to(repository.brave.root)
+        # crux-core root.
+        self.plaster_file = self.plaster_file.relative_to(repository.crux.root)
 
     def save_source_if_changed(
         self, content: str, dry_run: bool = False
@@ -1534,25 +1534,25 @@ class CxxAddFriendRewriter(_AstGrepRewriter):
         Fields:
 
         - `class_name` — the class to befriend from.
-        - `friend_type` — the friend's declaration body, e.g. `class BraveFoo`
-          becomes `friend class BraveFoo;`. May be a single string, or a list
+        - `friend_type` — the friend's declaration body, e.g. `class CruxFoo`
+          becomes `friend class CruxFoo;`. May be a single string, or a list
           of them.
 
         Example:
 
         ```yaml
         substitutions:
-          - description: Let the Brave subclass reach private members.
+          - description: Let the Crux subclass reach private members.
             add_friend:
               class_name: MultiContentsView
-              friend_type: class BraveMultiContentsView
+              friend_type: class CruxMultiContentsView
 
-          - description: Friend the Brave worker and its test.
+          - description: Friend the Crux worker and its test.
             add_friend:
               class_name: DataTypeWorker
               friend_type:
-                - class BraveDataTypeWorker
-                - class BraveDataTypeWorkerTest
+                - class CruxDataTypeWorker
+                - class CruxDataTypeWorkerTest
         ```
     """
 
@@ -1657,7 +1657,7 @@ class CxxDropFinalRewriter(_AstGrepRewriter):
 
         ```yaml
         substitutions:
-          - description: Drop `final` so Brave can subclass.
+          - description: Drop `final` so Crux can subclass.
             drop_final:
               class_name: DraggingTabsSession
         ```
@@ -1703,7 +1703,7 @@ class CxxPreemptFunctionImplRewriter(_AstGrepRewriter):
 
         ```yaml
         substitutions:
-          - description: Skip autocomplete when Brave has it disabled.
+          - description: Skip autocomplete when Crux has it disabled.
             preempt_function_impl:
               function_name: OmniboxController::StartAutocomplete
               return_if: '!IsAutocompleteEnabled(client_->GetPrefs())'
@@ -1714,11 +1714,11 @@ class CxxPreemptFunctionImplRewriter(_AstGrepRewriter):
               return_if: 'true'
               return_value: 'false'
 
-          - description: Pin Brave-managed actions before the upstream body.
+          - description: Pin Crux-managed actions before the upstream body.
             preempt_function_impl:
               function_name: CustomizeToolbarHandler::PinAction
               code: |-
-                if (PinBraveAction(action_id, prefs(), pin)) {
+                if (PinCruxAction(action_id, prefs(), pin)) {
                   return;
                 }
         ```
@@ -1735,7 +1735,7 @@ class CxxPreemptFunctionImplRewriter(_AstGrepRewriter):
 
         ```cpp
         void CustomizeToolbarHandler::PinAction(int action_id, bool pin) {
-          if (PinBraveAction(action_id, prefs(), pin)) {
+          if (PinCruxAction(action_id, prefs(), pin)) {
             return;
           }
           // ... upstream body ...
@@ -1910,14 +1910,14 @@ class CxxAfterFunctionImplRewriter(_AstGrepRewriter):
             after_function_impl:
               function_name: DownloadDisplayController::OnButtonPressed
               code: |-
-                RecordBraveDownloadInteraction();
+                RecordCruxDownloadInteraction();
 
-          - description: Let Brave adjust the computed value before returning.
+          - description: Let Crux adjust the computed value before returning.
             after_function_impl:
               function_name: OmniboxController::ComputeScore
               result_var: score
               code: |-
-                return ComputeScore_BraveImpl(score);
+                return ComputeScore_CruxImpl(score);
         ```
 
         The second entry turns this upstream definition:
@@ -1935,7 +1935,7 @@ class CxxAfterFunctionImplRewriter(_AstGrepRewriter):
           int score = [&]() -> int {
           // ... upstream body with its own returns ...
           }();
-          return ComputeScore_BraveImpl(score);
+          return ComputeScore_CruxImpl(score);
         }
         ```
     """
@@ -2064,7 +2064,7 @@ class CxxRenameClassRewriter(_AstGrepRewriter):
 
         ```yaml
         substitutions:
-          - description: Rename so the Brave subclass can reuse the name.
+          - description: Rename so the Crux subclass can reuse the name.
             rename_class:
               class_name: TestLauncher
               rename: TestLauncher_ChromiumImpl
@@ -2097,7 +2097,7 @@ class CxxAddToProtectedRewriter(_AstGrepRewriter):
 
         ```yaml
         substitutions:
-          - description: Add a protected hook for the Brave subclass to override.
+          - description: Add a protected hook for the Crux subclass to override.
             add_to_protected:
               class_name: TestLauncher_ChromiumImpl
               code: 'virtual const TestResult& OnTestResult(const TestResult& result) = 0;'
@@ -2230,7 +2230,7 @@ class CxxAddToPublicRewriter(_AstGrepRewriter):
 
         ```yaml
         substitutions:
-          - description: Expose a Brave hook on the public interface.
+          - description: Expose a Crux hook on the public interface.
             add_to_public:
               class_name: TestLauncher_ChromiumImpl
               code: 'virtual const TestResult& OnTestResult(const TestResult& result);'
@@ -2363,7 +2363,7 @@ class CxxAddEnumEntriesRewriter(_AstGrepRewriter):
         - `enum_name` — the enum to extend (can be `enum` or `enum class`).
         - `entries` — the entry to add, or a list of them, in the order they
           should appear. Each is an entry name, optionally with an `= value` of
-          its own (`kBraveMaxValue = kBraveCardano`).
+          its own (`kCruxMaxValue = kCruxCardano`).
         - `max_value` — optional: the name of the entry that must stay last.
           Omit it for an enum that ends in an ordinary entry.
 
@@ -2375,7 +2375,7 @@ class CxxAddEnumEntriesRewriter(_AstGrepRewriter):
 
         ```yaml
         substitutions:
-          - description: Add the Brave properties, keeping kMaxValue last.
+          - description: Add the Crux properties, keeping kMaxValue last.
             add_enum_entries:
               enum_name: Property
               max_value: kMaxValue
@@ -2720,10 +2720,10 @@ class CxxAddIncludeRewriter(_AstGrepRewriter):
 
         ```yaml
         substitutions:
-          - description: Make the Brave browser process available.
+          - description: Make the Crux browser process available.
             add_include:
               header:
-                - brave/browser/brave_browser_process.h
+                - crux/browser/crux_browser_process.h
                 - <vector>
         ```
 
@@ -2733,7 +2733,7 @@ class CxxAddIncludeRewriter(_AstGrepRewriter):
         +#include <vector>
         +
          #include "base/memory/ptr_util.h"
-        +#include "brave/browser/brave_browser_process.h"
+        +#include "crux/browser/crux_browser_process.h"
          #include "chrome/browser/browser_process.h"
         ```
     """
@@ -2992,20 +2992,20 @@ class CxxAddAfterIncludesRewriter(_AstGrepRewriter):
 
         ```yaml
         substitutions:
-          - description: Forward declare the Brave delegate.
+          - description: Forward declare the Crux delegate.
             add_after_includes:
               code: |-
-                namespace brave {
-                class BraveTabStripModelDelegate;
-                }  // namespace brave
+                namespace crux {
+                class CruxTabStripModelDelegate;
+                }  // namespace crux
         ```
 
         ```diff
          #include "ui/base/models/list_selection_model.h"
 
-        +namespace brave {
-        +class BraveTabStripModelDelegate;
-        +}  // namespace brave
+        +namespace crux {
+        +class CruxTabStripModelDelegate;
+        +}  // namespace crux
         +
          class Profile;
         ```
@@ -3102,11 +3102,11 @@ class JsSetBlinkRuntimeEnabledFeatureStateRewriter(_AstGrepRewriter):
     HELP: Final = r"""
         Sets `base_feature_status` on a `runtime_enabled_features.json5`
         feature entry, overriding it, and marks the entry
-        `brave_base_feature_overridden`. The mark makes Blink generate its
+        `crux_base_feature_overridden`. The mark makes Blink generate its
         `base::Feature` with `BASE_OVERRIDDEN_FEATURE`, so that the state is
         also copied into the runtime flag, which `status` would otherwise
         decide. The feature must be listed in
-        `brave/base/compile_overridden_features.inc`.
+        `crux/base/compile_overridden_features.inc`.
 
         Fields:
 
@@ -3126,7 +3126,7 @@ class JsSetBlinkRuntimeEnabledFeatureStateRewriter(_AstGrepRewriter):
         ```diff
          {
            name: "MyFeature",
-        +  brave_base_feature_overridden: true,
+        +  crux_base_feature_overridden: true,
         +  base_feature_status: "disabled",
            status: "stable",
          },
@@ -3225,25 +3225,25 @@ class GnAddLiteralToListRewriter(_AstGrepRewriter):
 
         ```yaml
         substitutions:
-          - description: Depend on the Brave omnibox additions.
+          - description: Depend on the Crux omnibox additions.
             add_literal_to_list:
               target: browser
               list_name: deps
-              literal: brave_omnibox_deps
-              import: //brave/components/omnibox/browser/buildflags.gni
+              literal: crux_omnibox_deps
+              import: //crux/components/omnibox/browser/buildflags.gni
         ```
 
         ```diff
          # found in the LICENSE file.
 
-        +import("//brave/components/omnibox/browser/buildflags.gni")
+        +import("//crux/components/omnibox/browser/buildflags.gni")
          import("//build/config/features.gni")
 
          source_set("browser") {
            deps = [
              "//build:branding_buildflags",
            ]
-        +  deps += brave_omnibox_deps
+        +  deps += crux_omnibox_deps
         ```
     """
 
@@ -3869,18 +3869,18 @@ class GnAddLiteralToVariableRewriter(_GnVariableRewriter):
 
         ```yaml
         substitutions:
-          - description: Add the Brave sync protocol sources.
+          - description: Add the Crux sync protocol sources.
             add_literal_to_variable:
               variable: sync_protocol_sources
-              literal: brave_sync_protocol_sources
-              import: //brave/components/sync/protocol/protocol_sources.gni
+              literal: crux_sync_protocol_sources
+              import: //crux/components/sync/protocol/protocol_sources.gni
         ```
 
         ```diff
          sync_protocol_sources = [
            "wifi_configuration_specifics.proto",
          ]
-        +sync_protocol_sources += brave_sync_protocol_sources
+        +sync_protocol_sources += crux_sync_protocol_sources
         ```
     """
 
@@ -3934,18 +3934,18 @@ class GnSubtractLiteralFromVariableRewriter(_GnVariableRewriter):
 
         ```yaml
         substitutions:
-          - description: Drop the locales Brave does not ship.
+          - description: Drop the locales Crux does not ship.
             subtract_literal_from_variable:
               variable: extended_locales
-              literal: brave_extended_locales_exclusions
-              import: //brave/build/config/locales.gni
+              literal: crux_extended_locales_exclusions
+              import: //crux/build/config/locales.gni
         ```
 
         ```diff
          extended_locales = [
            "zu",
          ]
-        +extended_locales -= brave_extended_locales_exclusions
+        +extended_locales -= crux_extended_locales_exclusions
         ```
     """
 
@@ -3995,19 +3995,19 @@ class GnAppendToTargetRewriter(_AstGrepRewriter):
 
         ```yaml
         substitutions:
-          - description: Add the Brave color mixers.
+          - description: Add the Crux color mixers.
             append_to_target:
               target: color
               code: |-
-                sources += brave_color_sources
-                deps += brave_color_deps
+                sources += crux_color_sources
+                deps += crux_color_deps
         ```
 
         ```diff
          component("color") {
            sources = [ "color_mixers.cc" ]
-        +  sources += brave_color_sources
-        +  deps += brave_color_deps
+        +  sources += crux_color_sources
+        +  deps += crux_color_deps
          }
         ```
     """
@@ -4147,21 +4147,21 @@ class GnAddImportRewriter(_AstGrepRewriter):
         Fields:
 
         - `import` — the path to import, e.g.
-          `//brave/build/config/brave_build.gni`.
+          `//crux/build/config/crux_build.gni`.
 
         Example:
 
         ```yaml
         substitutions:
-          - description: Make Brave's build config available to Chromium.
+          - description: Make Crux's build config available to Chromium.
             add_import:
-              import: //brave/build/config/brave_build.gni
+              import: //crux/build/config/crux_build.gni
         ```
 
         ```diff
          # found in the LICENSE file.
 
-        +import("//brave/build/config/brave_build.gni")
+        +import("//crux/build/config/crux_build.gni")
          import("//build/config/chrome_build.gni")
         ```
     """
@@ -4250,21 +4250,21 @@ class TsAddImportRewriter(_AstGrepRewriter):
 
         ```yaml
         substitutions:
-          - description: Load Brave's Polymer overrides first.
+          - description: Load Crux's Polymer overrides first.
             add_import:
-              entry: import 'chrome://resources/brave/polymer_overriding.js';
+              entry: import 'chrome://resources/crux/polymer_overriding.js';
 
-          - description: Load Brave's modules.
+          - description: Load Crux's modules.
             add_import:
               entry:
-                - import './brave_routes.js'
-                - import './brave_settings.js'
+                - import './crux_routes.js'
+                - import './crux_settings.js'
         ```
 
         ```diff
           // found in the LICENSE file.
 
-         +import 'chrome://resources/brave/polymer_overriding.js';
+         +import 'chrome://resources/crux/polymer_overriding.js';
           import './settings_ui/settings_ui.js';
         ```
     """
@@ -4359,7 +4359,7 @@ class TsDropCustomElementRegistrationRewriter(_AstGrepRewriter):
     # Authored in Markdown; `Help` renders it with rich.
     HELP: Final = r"""
         Removes the `customElements.define(...)` call registering `class_name`,
-        so a Brave subclass in `chromium_src/` can register the tag instead.
+        so a Crux subclass in `chromium_src/` can register the tag instead.
 
         Fields:
 
@@ -4370,7 +4370,7 @@ class TsDropCustomElementRegistrationRewriter(_AstGrepRewriter):
         ```yaml
         substitutions:
           - description: >-
-              Free `settings-search-page` so the Brave subclass can claim it.
+              Free `settings-search-page` so the Crux subclass can claim it.
             drop_custom_element_registration:
               class_name: SettingsSearchPageElement
         ```
@@ -4501,7 +4501,7 @@ class PlasterFile:
     This class is used to apply plaster files to sources in other repositories.
     """
 
-    # The path to the plaster file. This path is relative to the brave-core
+    # The path to the plaster file. This path is relative to the crux-core
     # root.
     path: Path
 
@@ -5217,7 +5217,7 @@ def _ast_grep_platform_dir() -> str:
     return 'linux'
 
 
-# Path to the ast-grep binary provisioned under brave/third_party/ast-grep.
+# Path to the ast-grep binary provisioned under crux/third_party/ast-grep.
 _AST_GREP_EXE = '.exe' if sys.platform == 'win32' else ''
 _AST_GREP_PLATFORM_DIR = (
     Path(__file__).resolve().parents[2]
@@ -5973,7 +5973,7 @@ GN_BIN = 'gn'
 
 # The path `gn` is run at, to make sure the depot_tools shim resolves to the
 # correct `gn`.
-_BRAVE_CORE_DIR = Path(__file__).resolve().parents[2]
+_CRUX_CORE_DIR = Path(__file__).resolve().parents[2]
 
 
 class GnEditError(PlasterError):
@@ -6078,7 +6078,7 @@ class GnEditSandbox:
         try:
             terminal.run(
                 [GN_BIN, 'edit', command, pattern, f'--root={root}'],
-                cwd=_BRAVE_CORE_DIR,
+                cwd=_CRUX_CORE_DIR,
             )
         except subprocess.CalledProcessError as e:
             # gn reports the problem on stdout rather than stderr.
@@ -6366,7 +6366,7 @@ def get_plaster_files(filepaths: list[str] | None = None) -> list[PlasterFile]:
     # a change to it puts every plaster file in question rather than any
     # particular one.
     repositories_path = REPOSITORIES_FILE.relative_to(
-        repository.brave.root
+        repository.crux.root
     ).as_posix()
 
     expected_plaster_files = set()
@@ -6411,7 +6411,7 @@ def get_plaster_files(filepaths: list[str] | None = None) -> list[PlasterFile]:
 
 
 def apply(args):
-    """Applies plaster files to brave.
+    """Applies plaster files to crux.
 
     This function default mode, meaning no arguments were provided when calling
     `plaster apply` will cause a `needs_apply` check to be used before applying
@@ -6735,7 +6735,7 @@ def main():
 
     # Add the 'apply' subparser
     apply_parser = add_command(
-        'apply', 'Apply all plaster files to the sources in brave-core.'
+        'apply', 'Apply all plaster files to the sources in crux-core.'
     )
     apply_parser.add_argument(
         '--all',

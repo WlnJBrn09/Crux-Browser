@@ -9,7 +9,7 @@ substitutions:
       class_name: BookmarkBarView
       method_name: UpdateOtherAndManagedButtonsVisibility
 
-  - description: 'Friend BraveBookmarkBarView'
+  - description: 'Friend CruxBookmarkBarView'
     add_friend:
       class_name: BookmarkBarView
-      friend_type: class BraveBookmarkBarView
+      friend_type: class CruxBookmarkBarView

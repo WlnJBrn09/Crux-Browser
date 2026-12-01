@@ -218,7 +218,7 @@ function PlaylistHeader ({ playlistId }: { playlistId: string }) {
   const contextualMenuItems = []
   if (playlist?.items.length) {
     contextualMenuItems.push({
-      name: getLocalizedString('bravePlaylistContextMenuEdit'),
+      name: getLocalizedString('cruxPlaylistContextMenuEdit'),
       iconName: 'list-bullet-default',
       onClick: () =>
         getPlaylistActions().setPlaylistEditMode(PlaylistEditMode.BULK_EDIT)
@@ -234,7 +234,7 @@ function PlaylistHeader ({ playlistId }: { playlistId: string }) {
     if (uncachedItems.length) {
       contextualMenuItems.push({
         name: getLocalizedString(
-          'bravePlaylistContextMenuKeepForOfflinePlaying'
+          'cruxPlaylistContextMenuKeepForOfflinePlaying'
         ),
         iconName: 'cloud-download',
         onClick: () => {
@@ -251,7 +251,7 @@ function PlaylistHeader ({ playlistId }: { playlistId: string }) {
     if (playedItems.length) {
       contextualMenuItems.push({
         name: getLocalizedString(
-          'bravePlaylistContextMenuRemovePlayedContents'
+          'cruxPlaylistContextMenuRemovePlayedContents'
         ),
         iconName: 'list-checks',
         onClick: () => {
@@ -266,14 +266,14 @@ function PlaylistHeader ({ playlistId }: { playlistId: string }) {
   const isDefaultPlaylist = playlist?.id === 'default'
   if (contextualMenuItems && !isDefaultPlaylist) {
     contextualMenuItems.unshift({
-      name: getLocalizedString('bravePlaylistContextMenuRenamePlaylist'),
+      name: getLocalizedString('cruxPlaylistContextMenuRenamePlaylist'),
       iconName: 'edit-box',
       onClick: () => {
         getPlaylistActions().setPlaylistEditMode(PlaylistEditMode.RENAME)
       }
     })
     contextualMenuItems.push({
-      name: getLocalizedString('bravePlaylistContextMenuDeletePlaylist'),
+      name: getLocalizedString('cruxPlaylistContextMenuDeletePlaylist'),
       iconName: 'trash',
       onClick: () => {
         getPlaylistAPI().showRemovePlaylistUI(playlistId)
@@ -350,7 +350,7 @@ function NewPlaylistButton () {
       size='small'
       kind='plain'
       fab
-      title={getLocalizedString('bravePlaylistTooltipCreatePlaylistFolder')}
+      title={getLocalizedString('cruxPlaylistTooltipCreatePlaylistFolder')}
       onClick={() => {
         getPlaylistAPI().showCreatePlaylistUI()
       }}
@@ -369,7 +369,7 @@ function SettingButton () {
       size='small'
       kind='plain'
       fab
-      title={getLocalizedString('bravePlaylistTooltipOpenPlaylistSettings')}
+      title={getLocalizedString('cruxPlaylistTooltipOpenPlaylistSettings')}
       onClick={() => getPlaylistAPI().openSettingsPage()}
     >
       <ColoredIcon
@@ -386,7 +386,7 @@ function CloseButton () {
       size='small'
       kind='plain'
       fab
-      title={getLocalizedString('bravePlaylistTooltipClosePanel')}
+      title={getLocalizedString('cruxPlaylistTooltipClosePanel')}
       onClick={() => getPlaylistAPI().closePanel()}
     >
       <ColoredIcon

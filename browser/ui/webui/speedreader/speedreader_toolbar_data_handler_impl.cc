@@ -3,19 +3,19 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/webui/speedreader/speedreader_toolbar_data_handler_impl.h"
+#include "crux/browser/ui/webui/speedreader/speedreader_toolbar_data_handler_impl.h"
 
 #include <memory>
 #include <utility>
 
 #include "base/check.h"
-#include "brave/browser/brave_browser_features.h"
-#include "brave/browser/speedreader/speedreader_service_factory.h"
-#include "brave/browser/ui/color/brave_color_id.h"
-#include "brave/browser/ui/speedreader/speedreader_tab_helper.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/speedreader/tts_player.h"
+#include "crux/browser/crux_browser_features.h"
+#include "crux/browser/speedreader/speedreader_service_factory.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/browser/ui/speedreader/speedreader_tab_helper.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/speedreader/tts_player.h"
 #include "build/build_config.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/themes/theme_service_factory.h"
@@ -28,7 +28,7 @@
 #include "ui/color/color_provider.h"
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
-#include "brave/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
 #endif  // BUILDFLAG(ENABLE_AI_CHAT)
 
 namespace {
@@ -350,7 +350,7 @@ void SpeedreaderToolbarDataHandlerImpl::UpdateToolbarTheme() {
   colors->foreground =
       color_provider->GetColor(kColorSpeedreaderToolbarForeground);
   colors->border = color_provider->GetColor(kColorToolbarContentAreaSeparator);
-  if (BraveBrowserView::ShouldUseBraveWebViewRoundedCornersForContents(
+  if (CruxBrowserView::ShouldUseCruxWebViewRoundedCornersForContents(
           browser_)) {
     // The border is rendered in HTML. Hide the border by giving it the same
     // color as the background. When this feature flag is removed, consider

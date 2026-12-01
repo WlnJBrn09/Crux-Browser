@@ -3,17 +3,17 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_AI_CHAT_BROWSER_TOOL_PROVIDER_H_
-#define BRAVE_BROWSER_AI_CHAT_BROWSER_TOOL_PROVIDER_H_
+#ifndef CRUX_BROWSER_AI_CHAT_BROWSER_TOOL_PROVIDER_H_
+#define CRUX_BROWSER_AI_CHAT_BROWSER_TOOL_PROVIDER_H_
 
 #include <memory>
 #include <vector>
 
 #include "base/memory/weak_ptr.h"
-#include "brave/components/ai_chat/core/browser/tools/tool.h"
-#include "brave/components/ai_chat/core/browser/tools/tool_provider.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/local_ai/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/browser/tools/tool.h"
+#include "crux/components/ai_chat/core/browser/tools/tool_provider.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/local_ai/buildflags/buildflags.h"
 
 class Profile;
 
@@ -68,4 +68,4 @@ class BrowserToolProvider : public ToolProvider {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_BROWSER_AI_CHAT_BROWSER_TOOL_PROVIDER_H_
+#endif  // CRUX_BROWSER_AI_CHAT_BROWSER_TOOL_PROVIDER_H_

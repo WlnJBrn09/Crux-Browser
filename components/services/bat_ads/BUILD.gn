@@ -3,14 +3,14 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/brave_ads/buildflags/buildflags.gni")
+import("//crux/components/crux_ads/buildflags/buildflags.gni")
 
-assert(enable_brave_ads)
+assert(enable_crux_ads)
 
 static_library("lib") {
   visibility = [
-    "//brave/browser/brave_ads/services",
-    "//brave/test:*",
+    "//crux/browser/crux_ads/services",
+    "//crux/test:*",
     "//chrome/utility:*",
   ]
 
@@ -29,11 +29,11 @@ static_library("lib") {
 
   public_deps = [
     "public/interfaces",
-    "//brave/components/brave_ads/core/mojom",
+    "//crux/components/crux_ads/core/mojom",
   ]
 
   deps = [
-    "//brave/components/brave_ads/core",
+    "//crux/components/crux_ads/core",
     "//mojo/public/cpp/bindings",
     "//mojo/public/cpp/system",
     "//net",

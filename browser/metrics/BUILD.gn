@@ -3,13 +3,13 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-import("//brave/build/config.gni")
+import("//crux/build/config.gni")
 import("//testing/test.gni")
 
 source_set("metrics") {
   sources = [
-    "brave_metrics_service_accessor.cc",
-    "brave_metrics_service_accessor.h",
+    "crux_metrics_service_accessor.cc",
+    "crux_metrics_service_accessor.h",
     "metrics_reporting_util.cc",
     "metrics_reporting_util.h",
   ]
@@ -18,9 +18,9 @@ source_set("metrics") {
 
   deps = [
     "//base",
-    "//brave/browser/metrics/buildflags",
-    "//brave/components/brave_origin/buildflags",
-    "//brave/components/constants",
+    "//crux/browser/metrics/buildflags",
+    "//crux/components/crux_origin/buildflags",
+    "//crux/components/constants",
     "//chrome/browser:browser_process",
     "//chrome/browser/metrics",
     "//chrome/common:channel_info",
@@ -47,7 +47,7 @@ source_set("browser_tests") {
   ]
 }
 
-source_set("brave_metrics_unit_tests") {
+source_set("crux_metrics_unit_tests") {
   testonly = true
 
   sources = [
@@ -57,8 +57,8 @@ source_set("brave_metrics_unit_tests") {
   deps = [
     ":metrics",
     "//base/test:test_support",
-    "//brave/browser",
-    "//brave/browser/metrics/buildflags",
+    "//crux/browser",
+    "//crux/browser/metrics/buildflags",
     "//chrome/browser",
     "//chrome/test:test_support",
     "//chrome/test/base:testing_browser_process",
@@ -67,10 +67,10 @@ source_set("brave_metrics_unit_tests") {
 
   if (is_linux) {
     sources += [ "metrics_reporting_util_unittest_linux.cc" ]
-    configs += [ "//brave/build/linux:linux_channel_names" ]
+    configs += [ "//crux/build/linux:linux_channel_names" ]
 
     deps += [
-      "//brave/components/brave_origin/buildflags",
+      "//crux/components/crux_origin/buildflags",
       "//chrome/common:channel_info",
       "//components/version_info:channel",
     ]

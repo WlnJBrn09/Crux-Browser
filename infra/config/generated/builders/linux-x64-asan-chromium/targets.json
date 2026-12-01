@@ -1,6 +1,6 @@
 {
   "compile": [
-    "brave",
+    "crux",
     "base_unittests",
     "net_unittests",
     "services_unittests",

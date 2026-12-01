@@ -9,15 +9,15 @@
 
 #include "base/check.h"
 #include "base/feature_list.h"
-#include "brave/browser/ui/tabs/shared_pinned_tab_service.h"
-#include "brave/browser/ui/tabs/shared_pinned_tab_service_factory.h"
-#include "brave/components/constants/webui_url_constants.h"
+#include "crux/browser/ui/tabs/shared_pinned_tab_service.h"
+#include "crux/browser/ui/tabs/shared_pinned_tab_service_factory.h"
+#include "crux/components/constants/webui_url_constants.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/color/chrome_color_id.h"
 #include "chrome/browser/ui/tabs/features.h"
 #include "chrome/common/webui_url_constants.h"
-#include "components/grit/brave_components_scaled_resources.h"
+#include "components/grit/crux_components_scaled_resources.h"
 #include "content/public/browser/navigation_controller.h"
 #include "content/public/browser/navigation_entry.h"
 #include "extensions/buildflags/buildflags.h"
@@ -58,7 +58,7 @@ ui::ImageModel GetThemedNTPFavicon(content::WebContents* contents) {
 // Returns stored TabData if |tab| is a shared pinned dummy, nullopt otherwise.
 std::optional<tabs::TabData> MaybeGetSharedPinnedTabData(
     tabs::TabInterface* tab) {
-  if (!base::FeatureList::IsEnabled(tabs::kBraveSharedPinnedTabs)) {
+  if (!base::FeatureList::IsEnabled(tabs::kCruxSharedPinnedTabs)) {
     return std::nullopt;
   }
   // Note that in unit tests, bwi may be null.
@@ -86,10 +86,10 @@ std::optional<tabs::TabData> MaybeGetSharedPinnedTabData(
   return std::nullopt;
 }
 
-// Overrides favicon theming for Brave WebUIs and surfaces unloaded-tab status.
+// Overrides favicon theming for Crux WebUIs and surfaces unloaded-tab status.
 // Returning value so thate it can be moved from outer function, instead of
 // copying.
-tabs::TabData MaybeApplyBraveTabDataOverrides(tabs::TabInterface* tab,
+tabs::TabData MaybeApplyCruxTabDataOverrides(tabs::TabInterface* tab,
                                               tabs::TabData data) {
   auto* const bwi = tab->GetBrowserWindowInterface();
   content::WebContents* const contents = tab->GetContents();

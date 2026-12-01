@@ -5,16 +5,16 @@
 
 substitutions:
   - description: |-
-      Implement Brave's GetBraveShieldsSettings() in the test delegate.
+      Implement Crux's GetCruxShieldsSettings() in the test delegate.
 
-      Brave adds it to ContentSettingsManagerImpl::Delegate as a pure virtual,
+      Crux adds it to ContentSettingsManagerImpl::Delegate as a pure virtual,
       so the delegate couldn't be instantiated without it.
     add_to_public:
       class_name: NoCookieSettingsDelegate
       code: |-
-        void GetBraveShieldsSettings(
+        void GetCruxShieldsSettings(
             const content::GlobalRenderFrameHostToken& frame_token,
-            mojom::ContentSettingsManager::GetBraveShieldsSettingsCallback
+            mojom::ContentSettingsManager::GetCruxShieldsSettingsCallback
                 callback) override {
-          std::move(callback).Run(brave_shields::mojom::ShieldsSettings::New());
+          std::move(callback).Run(crux_shields::mojom::ShieldsSettings::New());
         }

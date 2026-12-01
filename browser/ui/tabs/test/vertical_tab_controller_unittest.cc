@@ -3,14 +3,14 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/tabs/public/vertical_tab_controller.h"
+#include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
 
 #include <memory>
 
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/ui/focus_mode/focus_mode_controller.h"
-#include "brave/browser/ui/focus_mode/focus_mode_prefs.h"
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
+#include "crux/browser/ui/focus_mode/focus_mode_controller.h"
+#include "crux/browser/ui/focus_mode/focus_mode_prefs.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/tabs/features.h"
 #include "chrome/browser/ui/tabs/tab_strip_prefs.h"
@@ -23,7 +23,7 @@ class VerticalTabControllerUnitTest : public testing::Test {
  public:
   void SetUp() override {
     tabs::RegisterProfilePrefs(pref_service_.registry());
-    brave_tabs::RegisterBraveProfilePrefs(pref_service_.registry());
+    crux_tabs::RegisterCruxProfilePrefs(pref_service_.registry());
     focus_mode::RegisterProfilePrefs(pref_service_.registry());
   }
 
@@ -41,52 +41,52 @@ class VerticalTabControllerUnitTest : public testing::Test {
   ui::UnownedUserDataHost user_data_host_;
 };
 
-TEST_F(VerticalTabControllerUnitTest, SupportsBraveVerticalTabsNormalWindow) {
+TEST_F(VerticalTabControllerUnitTest, SupportsCruxVerticalTabsNormalWindow) {
   auto controller = MakeController(BrowserWindowInterface::TYPE_NORMAL);
-  EXPECT_TRUE(controller->SupportsBraveVerticalTabs());
+  EXPECT_TRUE(controller->SupportsCruxVerticalTabs());
 }
 
-TEST_F(VerticalTabControllerUnitTest, SupportsBraveVerticalTabsPopupWindow) {
+TEST_F(VerticalTabControllerUnitTest, SupportsCruxVerticalTabsPopupWindow) {
   auto controller = MakeController(BrowserWindowInterface::TYPE_POPUP);
-  EXPECT_FALSE(controller->SupportsBraveVerticalTabs());
+  EXPECT_FALSE(controller->SupportsCruxVerticalTabs());
 }
 
-TEST_F(VerticalTabControllerUnitTest, ShouldShowBraveVerticalTabsDefaultOff) {
+TEST_F(VerticalTabControllerUnitTest, ShouldShowCruxVerticalTabsDefaultOff) {
   auto controller = MakeController();
-  EXPECT_FALSE(controller->ShouldShowBraveVerticalTabs());
+  EXPECT_FALSE(controller->ShouldShowCruxVerticalTabs());
 }
 
-TEST_F(VerticalTabControllerUnitTest, ShouldShowBraveVerticalTabsWhenEnabled) {
-  pref_service_.SetBoolean(brave_tabs::kVerticalTabsEnabled, true);
+TEST_F(VerticalTabControllerUnitTest, ShouldShowCruxVerticalTabsWhenEnabled) {
+  pref_service_.SetBoolean(crux_tabs::kVerticalTabsEnabled, true);
   auto controller = MakeController();
-  EXPECT_TRUE(controller->ShouldShowBraveVerticalTabs());
+  EXPECT_TRUE(controller->ShouldShowCruxVerticalTabs());
 }
 
 TEST_F(VerticalTabControllerUnitTest,
-       ShouldShowBraveVerticalTabsFalseForPopupEvenIfPrefEnabled) {
-  pref_service_.SetBoolean(brave_tabs::kVerticalTabsEnabled, true);
+       ShouldShowCruxVerticalTabsFalseForPopupEvenIfPrefEnabled) {
+  pref_service_.SetBoolean(crux_tabs::kVerticalTabsEnabled, true);
   auto controller = MakeController(BrowserWindowInterface::TYPE_POPUP);
-  EXPECT_FALSE(controller->ShouldShowBraveVerticalTabs());
+  EXPECT_FALSE(controller->ShouldShowCruxVerticalTabs());
 }
 
 TEST_F(VerticalTabControllerUnitTest, ShouldShowWindowTitleWhenEnabled) {
-  pref_service_.SetBoolean(brave_tabs::kVerticalTabsEnabled, true);
-  pref_service_.SetBoolean(brave_tabs::kVerticalTabsShowTitleOnWindow, true);
+  pref_service_.SetBoolean(crux_tabs::kVerticalTabsEnabled, true);
+  pref_service_.SetBoolean(crux_tabs::kVerticalTabsShowTitleOnWindow, true);
   auto controller = MakeController();
   EXPECT_TRUE(controller->ShouldShowWindowTitleForVerticalTabs());
 }
 
 TEST_F(VerticalTabControllerUnitTest,
        ShouldShowWindowTitleFalseWhenVerticalTabsDisabled) {
-  pref_service_.SetBoolean(brave_tabs::kVerticalTabsEnabled, false);
-  pref_service_.SetBoolean(brave_tabs::kVerticalTabsShowTitleOnWindow, true);
+  pref_service_.SetBoolean(crux_tabs::kVerticalTabsEnabled, false);
+  pref_service_.SetBoolean(crux_tabs::kVerticalTabsShowTitleOnWindow, true);
   auto controller = MakeController();
   EXPECT_FALSE(controller->ShouldShowWindowTitleForVerticalTabs());
 }
 
 TEST_F(VerticalTabControllerUnitTest, ShouldShowWindowTitleFalseInFocusMode) {
-  pref_service_.SetBoolean(brave_tabs::kVerticalTabsEnabled, true);
-  pref_service_.SetBoolean(brave_tabs::kVerticalTabsShowTitleOnWindow, true);
+  pref_service_.SetBoolean(crux_tabs::kVerticalTabsEnabled, true);
+  pref_service_.SetBoolean(crux_tabs::kVerticalTabsShowTitleOnWindow, true);
 
   FocusModeController focus_mode_controller(user_data_host_, pref_service_);
   auto controller = MakeController(BrowserWindowInterface::TYPE_NORMAL,
@@ -101,7 +101,7 @@ TEST_F(VerticalTabControllerUnitTest, ShouldShowWindowTitleFalseInFocusMode) {
 }
 
 TEST_F(VerticalTabControllerUnitTest, IsFloatingVerticalTabsEnabledDefault) {
-  pref_service_.SetBoolean(brave_tabs::kVerticalTabsEnabled, true);
+  pref_service_.SetBoolean(crux_tabs::kVerticalTabsEnabled, true);
   // kVerticalTabsFloatingEnabled defaults to true
   auto controller = MakeController();
   EXPECT_TRUE(controller->IsFloatingVerticalTabsEnabled());
@@ -115,7 +115,7 @@ TEST_F(VerticalTabControllerUnitTest,
 
 TEST_F(VerticalTabControllerUnitTest,
        ShouldShowVerticalTabToggleButtonDefault) {
-  pref_service_.SetBoolean(brave_tabs::kVerticalTabsEnabled, true);
+  pref_service_.SetBoolean(crux_tabs::kVerticalTabsEnabled, true);
   // kVerticalTabsShowToggleButton defaults to true
   auto controller = MakeController();
   EXPECT_TRUE(controller->ShouldShowVerticalTabToggleButton());
@@ -129,9 +129,9 @@ TEST_F(VerticalTabControllerUnitTest,
 
 TEST_F(VerticalTabControllerUnitTest,
        IsFloatingVerticalTabsEnabledWhenToggleButtonHidden) {
-  pref_service_.SetBoolean(brave_tabs::kVerticalTabsEnabled, true);
-  pref_service_.SetBoolean(brave_tabs::kVerticalTabsFloatingEnabled, false);
-  pref_service_.SetBoolean(brave_tabs::kVerticalTabsShowToggleButton, false);
+  pref_service_.SetBoolean(crux_tabs::kVerticalTabsEnabled, true);
+  pref_service_.SetBoolean(crux_tabs::kVerticalTabsFloatingEnabled, false);
+  pref_service_.SetBoolean(crux_tabs::kVerticalTabsShowToggleButton, false);
   auto controller = MakeController();
   EXPECT_FALSE(controller->ShouldShowVerticalTabToggleButton());
   // Floating mode is forced on when there is no toggle button to expand
@@ -145,7 +145,7 @@ TEST_F(VerticalTabControllerUnitTest, IsVerticalTabOnRightDefault) {
 }
 
 TEST_F(VerticalTabControllerUnitTest, IsVerticalTabOnRightWhenSet) {
-  pref_service_.SetBoolean(brave_tabs::kVerticalTabsOnRight, true);
+  pref_service_.SetBoolean(crux_tabs::kVerticalTabsOnRight, true);
   auto controller = MakeController();
   EXPECT_TRUE(controller->IsVerticalTabOnRight());
 }

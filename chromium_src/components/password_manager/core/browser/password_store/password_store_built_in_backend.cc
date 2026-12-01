@@ -12,7 +12,7 @@
 // `kNeedsSettingsConfirmation` and `kUnrecoverableError` from
 // `syncer::SyncService::UserActionableError` on Android. Upstream Android
 // uses the GMS-backed password manager and doesn't compile this file.
-// Brave-Android sets `use_login_database_as_backend = true` and does compile
+// Crux-Android sets `use_login_database_as_backend = true` and does compile
 // it. Here we move these values back for Android to avoid build errors.
 #define kNeedsUPMBackendUpgrade                            \
   kNeedsSettingsConfirmation = 7, kUnrecoverableError = 8, \
@@ -44,7 +44,7 @@
 // #include
 // "components/password_manager/core/browser/features/password_features.h"
 // #endif  // !BUILDFLAG(IS_ANDROID)
-// Brave set `args.use_login_database_as_backend = true` to use Chromium's
+// Crux set `args.use_login_database_as_backend = true` to use Chromium's
 // password manager
 //
 // Related Chromium change:

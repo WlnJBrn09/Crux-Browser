@@ -5,13 +5,13 @@
 
 syntax = "proto3";
 
-package recipes.brave.cr.autolift;
+package recipes.crux.cr.autolift;
 
-import "recipes/brave/cr/commit.proto";
+import "recipes/crux/cr/commit.proto";
 
 message InputProperties {
   // The milestone of the `cr<N>` branch to lift; the latest `cr<N>` branch on
-  // brave-core when unset.
+  // crux-core when unset.
   int32 milestone = 1;
 
   // Carries on with a run that stopped before finishing, in the checkout,
@@ -23,7 +23,7 @@ message InputProperties {
   // `chromium_version`, of each of the channel bump's pull requests.
   bool autofix = 3;
 
-  // A Chromium tag (e.g. `157.0.8103.38`) to bump Brave's release channels
+  // A Chromium tag (e.g. `157.0.8103.38`) to bump Crux's release channels
   // on its milestone M<N> to: a `cr<N>.x` (off master) or
   // `cr<N>.x-on-<channel>` branch and pull request for each. The tooling comes
   // from `cr<milestone>` (the latest when unset), without syncing it with the
@@ -35,7 +35,7 @@ message InputProperties {
 message ReviewCommit {
   // The branch it was pushed to, e.g. `cr159` or `cr157.x-on-1.100.x`.
   string branch = 1;
-  recipes.brave.cr.commit.Commit commit = 2;
+  recipes.crux.cr.commit.Commit commit = 2;
   // The commit on GitHub.
   string url = 3;
 }

@@ -15,10 +15,10 @@ via `./<filename>-chromium.<ext>` if you need to reexport something from it.
 replacing it.
 
 Similarly to C++ `chromium_src` overrides should be as minimal as possible to
-provide the hooks Brave needs. When you need to do something more substantial
+provide the hooks Crux needs. When you need to do something more substantial
 you should [add a new target](#adding-new-files) and make most of your changes
 there. This makes code easier to follow, and means you don't have to jump back
-and forward between `chromium_src` and `brave` files. As a bonus, it means you
+and forward between `chromium_src` and `crux` files. As a bonus, it means you
 won't need `chromium_src` approvals most of the time!
 
 ### Example Typescript
@@ -30,7 +30,7 @@ import { frob as frobChromium } from './file-chromium.js'
 // export everything from upstream
 export * from './file-chromium.js'
 
-// in Brave, all frobs are twice as good.
+// in Crux, all frobs are twice as good.
 export function frob() {
   return frobChromium() * 2
 }
@@ -69,11 +69,11 @@ import { FancyElement } from './fancy-chromium.js'
 
 declare module './fancy-chromium.js' {
   interface FancyElement {
-    isBraveAndFancy: () => boolean
+    isCruxAndFancy: () => boolean
   }
 }
 
-FancyElement.prototype.isBraveAndFancy = () => true
+FancyElement.prototype.isCruxAndFancy = () => true
 
 export * from './fancy-chromium.js'
 ```
@@ -95,7 +95,7 @@ declare module './fancy-chromium.js' {
   // Note: This one is still `FancyElement` to get declaration merging to work.
   // This is required so that the `getHtml` function gets the correct `this` type.
   interface FancyElement {
-    isBraveAndFancy: boolean
+    isCruxAndFancy: boolean
   }
 }
 
@@ -105,14 +105,14 @@ class FancyElement extends FancyElementChromium {
     return {
       ...super.properties,
       // Make sure we mark the property as reactive
-      isBraveAndFancy: { type: Boolean },
+      isCruxAndFancy: { type: Boolean },
     }
   }
 
   // Note: Even though the accessor isn't overriding something from
   // upstream we need to mark it as overriding because in our
   // declaration merge we've said that this property exists there.
-  override accessor isBraveAndFancy: boolean = true
+  override accessor isCruxAndFancy: boolean = true
 }
 
 export { FancyElement }
@@ -158,7 +158,7 @@ import mangle from 'lit-mangler'
 
 mangle(
   (element) => {
-    element.textContent = element.textContent.replaceAll('Chrome', 'Brave')
+    element.textContent = element.textContent.replaceAll('Chrome', 'Crux')
   },
   (literal) => literal.text.includes("id='thing-i-want-to-edit'"),
 )
@@ -184,7 +184,7 @@ html`<div class="container">
 
 // in our mangler:
 // We'll make the following changes with a Lit Mangler:
-// 1. Add a `.brave` class to the `.container` element
+// 1. Add a `.crux` class to the `.container` element
 // 2. Add an `id` attribute to the `li` elements
 // 3. Wrap the child text in a span
 
@@ -258,18 +258,18 @@ override still applies. If it does, then it is safe to update the snapshot.
 
 Polymer templates are just HTML Template elements, so you can easily modify them
 with a `chromium_src` override (for the JS file) or more easily via the
-`polymer_overriding` utils in `//brave/ui/webui/resources/polymer_overriding.ts`
+`polymer_overriding` utils in `//crux/ui/webui/resources/polymer_overriding.ts`
 
 ## Adding New Files
 
 Often, you won't only be changing upstream elements but will also need to add
 new elements to the page to get things looking right.
 
-In this scenario, its best to add a new build target to Brave and patch it into
+In this scenario, its best to add a new build target to Crux and patch it into
 the upstream build for that WebUI.
 
-See `//brave/browser/resources/settings/BUILD.gn` and
-`//brave/browser/resources/settings/settings.gni` for how to get this setup.
+See `//crux/browser/resources/settings/BUILD.gn` and
+`//crux/browser/resources/settings/settings.gni` for how to get this setup.
 
 ## Strings
 

@@ -16,13 +16,13 @@ In `my_strings.grdp`
 ```
 
 You can add the strings in your webUI via the generated bindings file. For
-`brave_components_strings` this is
-`components/grit/brave_components_webui_strings.h`
+`crux_components_strings` this is
+`components/grit/crux_components_webui_strings.h`
 
 In `my_ui.cc`
 
 ```diff
-+ #include "components/grit/brave_components_webui_strings.h"
++ #include "components/grit/crux_components_webui_strings.h"
 
 MyUi::MyUi(WebUI* ui) {
   content::WebUIDataSource* source = ...;
@@ -34,7 +34,7 @@ MyUi::MyUi(WebUI* ui) {
 In `my_component.tsx`
 
 ```diff
-+ import { MyUiStrings } from 'gen/components/grit/brave_components_webui_strings'
++ import { MyUiStrings } from 'gen/components/grit/crux_components_webui_strings'
 
 export default function Component() {
   return <div>
@@ -54,7 +54,7 @@ type" design. This only needs to be done once per WebUI.
    ```ts
    import '$web-common/strings'
 
-   import { MyUiStrings } from 'gen/components/grit/brave_components_webui_strings'
+   import { MyUiStrings } from 'gen/components/grit/crux_components_webui_strings'
 
    declare global {
      interface Strings {
@@ -91,7 +91,7 @@ https://github.com/brave/brave-core/pull/29505
 
 This system should work for upstream UIs too - unfortunately getting it working
 is slightly hacky - you need to add the generated strings file (i.e.
-`gen/component/grit/brave_components_webui_strings.ts`) to the list of mojo
+`gen/component/grit/crux_components_webui_strings.ts`) to the list of mojo
 files, as that's the only mechanism upstream provides for including generated
 files in its webui build process.
 

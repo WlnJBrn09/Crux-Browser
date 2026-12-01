@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/bookmarks/bookmark_context_menu.h b/chrome/browser/ui/views/bookmarks/bookmark_context_menu.h
-index 9eccce7d56080d7b59116482e850e906cfd9d44e..fb650b2bd36dc304ec0371ea10746cb14f54de63 100644
+index 9eccce7d56080d7b59116482e850e906cfd9d44e..f4641bafdc771a1a778efdd02ad0f49d0648c97a 100644
 --- a/chrome/browser/ui/views/bookmarks/bookmark_context_menu.h
 +++ b/chrome/browser/ui/views/bookmarks/bookmark_context_menu.h
 @@ -92,7 +92,7 @@ class BookmarkContextMenu : public BookmarkContextMenuControllerDelegate,
@@ -7,7 +7,7 @@ index 9eccce7d56080d7b59116482e850e906cfd9d44e..fb650b2bd36dc304ec0371ea10746cb1
  
   private:
 -  std::unique_ptr<BookmarkContextMenuController> controller_;
-+  std::unique_ptr<BraveBookmarkContextMenuController> controller_;
++  std::unique_ptr<CruxBookmarkContextMenuController> controller_;
  
    // The parent of dialog boxes opened from the context menu. Uses a WeakPtr
    // because on macOS immersive fullscreen, the parent widget may be an

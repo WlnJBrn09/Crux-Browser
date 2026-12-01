@@ -5,14 +5,14 @@
 
 #include "chrome/browser/speech/on_device_speech_recognition_util.h"
 
-#include "brave/components/local_ai/buildflags/buildflags.h"
+#include "crux/components/local_ai/buildflags/buildflags.h"
 
 namespace speech {
 
 #if BUILDFLAG(ENABLE_LOCAL_AI)
 // Forward declared to avoid adding a compile-time dependency.
-// Implementation is provided by //brave/browser/speech:chromium_impl.
-media::mojom::AvailabilityStatus GetBraveOnDeviceSpeechAvailability(
+// Implementation is provided by //crux/browser/speech:chromium_impl.
+media::mojom::AvailabilityStatus GetCruxOnDeviceSpeechAvailability(
     content::BrowserContext* context,
     std::string_view language,
     media::mojom::SpeechRecognitionQuality quality);
@@ -20,17 +20,17 @@ media::mojom::AvailabilityStatus GetBraveOnDeviceSpeechAvailability(
 
 namespace {
 
-// Brave's answer to `GetOnDeviceSpeechRecognitionAvailabilityStatus`. It
+// Crux's answer to `GetOnDeviceSpeechRecognitionAvailabilityStatus`. It
 // answers every quality on every build, because upstream's answer consults SODA
-// and the optimization guide and would report a model Brave cannot deliver as
+// and the optimization guide and would report a model Crux cannot deliver as
 // downloadable.
 media::mojom::AvailabilityStatus
-GetBraveOnDeviceSpeechRecognitionAvailabilityStatus(
+GetCruxOnDeviceSpeechRecognitionAvailabilityStatus(
     content::BrowserContext* context,
     std::string_view language,
     media::mojom::SpeechRecognitionQuality quality) {
 #if BUILDFLAG(ENABLE_LOCAL_AI)
-  return GetBraveOnDeviceSpeechAvailability(context, language, quality);
+  return GetCruxOnDeviceSpeechAvailability(context, language, quality);
 #else
   return media::mojom::AvailabilityStatus::kUnavailable;
 #endif

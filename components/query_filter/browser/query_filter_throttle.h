@@ -3,16 +3,16 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_QUERY_FILTER_BROWSER_QUERY_FILTER_THROTTLE_H_
-#define BRAVE_COMPONENTS_QUERY_FILTER_BROWSER_QUERY_FILTER_THROTTLE_H_
+#ifndef CRUX_COMPONENTS_QUERY_FILTER_BROWSER_QUERY_FILTER_THROTTLE_H_
+#define CRUX_COMPONENTS_QUERY_FILTER_BROWSER_QUERY_FILTER_THROTTLE_H_
 
 #include <memory>
 
 #include "third_party/blink/public/common/loader/url_loader_throttle.h"
 
-namespace brave_shields {
-class BraveShieldsSettingsService;
-}  // namespace brave_shields
+namespace crux_shields {
+class CruxShieldsSettingsService;
+}  // namespace crux_shields
 
 namespace query_filter {
 
@@ -33,7 +33,7 @@ class QueryFilterThrottle : public blink::URLLoaderThrottle {
   // Throttles are created per request, so the settings at request start apply
   // for the lifetime of the request.
   static std::unique_ptr<blink::URLLoaderThrottle> MaybeCreateThrottle(
-      brave_shields::BraveShieldsSettingsService* shields_settings_service,
+      crux_shields::CruxShieldsSettingsService* shields_settings_service,
       const network::ResourceRequest& request);
 
   // blink::URLLoaderThrottle:
@@ -51,4 +51,4 @@ class QueryFilterThrottle : public blink::URLLoaderThrottle {
 
 }  // namespace query_filter
 
-#endif  // BRAVE_COMPONENTS_QUERY_FILTER_BROWSER_QUERY_FILTER_THROTTLE_H_
+#endif  // CRUX_COMPONENTS_QUERY_FILTER_BROWSER_QUERY_FILTER_THROTTLE_H_

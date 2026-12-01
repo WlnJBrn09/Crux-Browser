@@ -40,7 +40,7 @@ _NODE_DIR = Path(__file__).resolve().parent
 
 # `EXTRA_DEPS` keys its entries by checkout-relative install path, so every
 # entry packaged here hangs off this prefix (e.g. `<prefix>/node-linux-x64`).
-EXTRA_DEPS_PREFIX = 'src/brave/third_party/node'
+EXTRA_DEPS_PREFIX = 'src/crux/third_party/node'
 
 
 def print_setdep_command(revisions: list[str]) -> None:
@@ -51,7 +51,7 @@ def print_setdep_command(revisions: list[str]) -> None:
             *(f'  -r {revision}' for revision in revisions),
         ]
     )
-    print(f'\nRepin EXTRA_DEPS with (from src/brave):\n\n{command}')
+    print(f'\nRepin EXTRA_DEPS with (from src/crux):\n\n{command}')
 
 
 def package(
@@ -116,7 +116,7 @@ def main() -> int:
     uploader = None
     if args.upload:
         logging.basicConfig(level=logging.INFO, format='%(message)s')
-        uploader = S3Uploader(bucket='brave-build-deps-public')
+        uploader = S3Uploader(bucket='crux-build-deps-public')
 
     # Sorted so the `-r` arguments come out in a stable order run to run
     # (`PLATFORMS` is a frozenset).

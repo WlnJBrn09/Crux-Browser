@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/web_mcp/core/browser/web_mcp_component_installer.h"
+#include "crux/components/web_mcp/core/browser/web_mcp_component_installer.h"
 
 #include <memory>
 #include <string>
 #include <vector>
 
 #include "base/functional/bind.h"
-#include "brave/components/brave_component_updater/browser/brave_on_demand_updater.h"
-#include "brave/components/web_mcp/core/browser/web_mcp_rule_registry.h"
+#include "crux/components/crux_component_updater/browser/crux_on_demand_updater.h"
+#include "crux/components/web_mcp/core/browser/web_mcp_rule_registry.h"
 #include "components/component_updater/component_installer.h"
 #include "components/component_updater/component_updater_service.h"
 #include "components/crx_file/id_util.h"
@@ -55,7 +55,7 @@ class WebMcpComponentInstallerPolicy
   void GetHash(std::vector<uint8_t>* hash) const override;
   std::string GetName() const override;
   update_client::InstallerAttributes GetInstallerAttributes() const override;
-  bool IsBraveComponent() const override;
+  bool IsCruxComponent() const override;
 };
 
 WebMcpComponentInstallerPolicy::WebMcpComponentInstallerPolicy() = default;
@@ -109,7 +109,7 @@ WebMcpComponentInstallerPolicy::GetInstallerAttributes() const {
   return update_client::InstallerAttributes();
 }
 
-bool WebMcpComponentInstallerPolicy::IsBraveComponent() const {
+bool WebMcpComponentInstallerPolicy::IsCruxComponent() const {
   return true;
 }
 
@@ -125,7 +125,7 @@ void RegisterWebMcpComponent(component_updater::ComponentUpdateService* cus) {
   installer->Register(
       // After Register, ensure the component is installed.
       cus, base::BindOnce([]() {
-        brave_component_updater::BraveOnDemandUpdater::GetInstance()
+        crux_component_updater::CruxOnDemandUpdater::GetInstance()
             ->EnsureInstalled(crx_file::id_util::GenerateIdFromHash(
                 kWebMcpComponentPublicKeySHA256));
       }));

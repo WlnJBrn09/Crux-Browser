@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Disable the upstream `TabStyleViews::Create` factory.
 
-      It must return `BraveVerticalTabStyle`, which inherits from
+      It must return `CruxVerticalTabStyle`, which inherits from
       `HorizontalTabStyleViews`.
     regex:
       re_pattern: '(// static\n[^\n]*\bTabStyleViews::Create\(.*?\{.*?\n\})'

@@ -1,7 +1,7 @@
 ---
 name: plaster-from-patch
 description:
-  "Create a Plaster (`rewrite/*.yaml`) config for an existing Brave-core
+  "Create a Plaster (`rewrite/*.yaml`) config for an existing Crux-core
   Chromium `.patch`, authoring an intent-conveying regex match per the Plaster
   Dos and Don'ts, then verifying it by running `plaster.py apply` and diffing
   the regenerated patch against the original. Does not modify sources or create
@@ -19,7 +19,7 @@ allowed-tools:
 # Plaster From Patch
 
 Create a 🩹 Plaster config for a patch the user has already written. The user
-made a normal Brave-core change the usual way — edited an upstream source under
+made a normal Crux-core change the usual way — edited an upstream source under
 `src/`, then ran `pnpm run update_patches` to generate
 `patches/<dashed-path>.patch` — and now wants the equivalent
 `rewrite/<path>.yaml` so the change is expressed as a robust regex substitution
@@ -78,7 +78,7 @@ Key facts that drive the match:
 
 ## Step 1 — Resolve the input and read the change
 
-This skill runs from `src/brave`. Confirm with `git rev-parse --show-toplevel`.
+This skill runs from `src/crux`. Confirm with `git rev-parse --show-toplevel`.
 This step only reads — it changes nothing.
 
 Resolve the argument into one or more `(source_path, patch_path)` pairs:
@@ -131,7 +131,7 @@ an accidental match elsewhere.
 
 **`pattern` vs `re_pattern`.** Use `pattern` (a literal string, auto-escaped)
 for simple global **symbol** replacement (`kOldConst` → `kNewConst`,
-`ChromiumMethod` → `BraveMethod`). Use `re_pattern` the moment you need context,
+`ChromiumMethod` → `CruxMethod`). Use `re_pattern` the moment you need context,
 capture groups, or whitespace flexibility.
 
 Mind the subtlety: `pattern` is a **literal substring** match, so
@@ -154,14 +154,14 @@ commas. If the enum value is serialized/persisted, key positions are not free �
 handle case by case.
 
 ```yaml
-- description: 'Append Brave entries before kMaxValue'
+- description: 'Append Crux entries before kMaxValue'
   re_pattern: '(enum class RequestType \{.+?,)(\s+)kMaxValue = \w+'
   re_flags: [DOTALL]
   replace: |-
     \1
-      kBraveOne,
-      kBraveTwo,
-      kMaxValue = kBraveTwo
+      kCruxOne,
+      kCruxTwo,
+      kMaxValue = kCruxTwo
 ```
 
 **Switch statements.** Match the **function**, then the **switch block**, to
@@ -186,10 +186,10 @@ after instantiation** (they get passed onward, so extend before any use). One
 substitution per array — don't bundle. Scope the match to the specific target.
 
 ```yaml
-- description: 'Append Brave sources to component("foo")'
+- description: 'Append Crux sources to component("foo")'
   re_pattern: '(component\("foo"\).*?sources\s*=\s*\[.*?\])'
   re_flags: [DOTALL]
-  replace: '\1\n  sources += brave_foo_sources'
+  replace: '\1\n  sources += crux_foo_sources'
 ```
 
 **`count`.** Defaults to `1` and shouldn't be spelled out. Intentional breakage

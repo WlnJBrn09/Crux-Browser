@@ -5,12 +5,12 @@
 
 #include "chrome/browser/ui/browser_tabrestore.h"
 
-#include "brave/browser/ui/tabs/tree_tab_session_manager.h"
-#include "brave/components/containers/buildflags/buildflags.h"
+#include "crux/browser/ui/tabs/tree_tab_session_manager.h"
+#include "crux/components/containers/buildflags/buildflags.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 
 #if BUILDFLAG(ENABLE_CONTAINERS)
-#include "brave/components/containers/content/browser/tab_restore_utils.h"
+#include "crux/components/containers/content/browser/tab_restore_utils.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/tab_contents/tab_util.h"
 #include "chrome/browser/ui/webui/chrome_web_ui_controller_factory.h"

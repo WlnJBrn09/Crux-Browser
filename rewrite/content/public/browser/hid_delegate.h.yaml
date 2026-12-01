@@ -11,7 +11,7 @@ substitutions:
   - description: |
       Declare `HidDelegate::AllowRequestDeviceWithoutTransientActivation()`.
 
-      Brave lets the wallet's ledger subframe call `requestDevice()` without
+      Crux lets the wallet's ledger subframe call `requestDevice()` without
       transient user activation, so `HidService::RequestDevice()` needs a way to
       ask the embedder whether the activation requirement applies.
     add_to_public:

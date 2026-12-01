@@ -42,16 +42,16 @@ void ParseAuthInfoAndHostname(std::string_view* hostname,
 
 }  // namespace
 
-#define BRAVE_PROXY_SERVER_FROM_SCHEME_HOST_AND_PORT_EXTRACT_AUTH_INFO \
+#define CRUX_PROXY_SERVER_FROM_SCHEME_HOST_AND_PORT_EXTRACT_AUTH_INFO \
   std::string_view username, password;                                 \
   ParseAuthInfoAndHostname(&host, &username, &password);
 
-#define BRAVE_PROXY_SERVER_FROM_SCHEME_HOST_AND_PORT_RETURN_HOST_PORT_PAIR     \
+#define CRUX_PROXY_SERVER_FROM_SCHEME_HOST_AND_PORT_RETURN_HOST_PORT_PAIR     \
   return ProxyServer(                                                          \
       scheme, HostPortPair(username, password, unbracketed_host, fixed_port)); \
   if (false)
 
 #include <net/base/proxy_server.cc>
 
-#undef BRAVE_PROXY_SERVER_FROM_SCHEME_HOST_AND_PORT_RETURN_HOST_PORT_PAIR
-#undef BRAVE_PROXY_SERVER_FROM_SCHEME_HOST_AND_PORT_EXTRACT_AUTH_INFO
+#undef CRUX_PROXY_SERVER_FROM_SCHEME_HOST_AND_PORT_RETURN_HOST_PORT_PAIR
+#undef CRUX_PROXY_SERVER_FROM_SCHEME_HOST_AND_PORT_EXTRACT_AUTH_INFO

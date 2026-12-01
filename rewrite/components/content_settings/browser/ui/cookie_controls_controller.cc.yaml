@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Force the cookie controls icon to stay hidden.
 
-      Brave blocks third-party cookies via Shields, so the upstream cookie
+      Crux blocks third-party cookies via Shields, so the upstream cookie
       controls page action is redundant. GetCookieControlsIconState is the
       single place that computes the icon's visibility, reached from both
       Update() and UpdateCookieControlsIcon(), so overriding it here covers

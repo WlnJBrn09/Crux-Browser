@@ -7,7 +7,7 @@ is once a month.
 ## Important details
 
 - The profiles are stored as zip archives on the cloud storage.
-- `brave-core` stores only sha1 hashes of these profiles.
+- `crux-core` stores only sha1 hashes of these profiles.
 - Profiles have versions. After updating, the old browser versions continue to
   use the old profiles (using git history to rewind the time). This ensures
   build reproducibility.
@@ -16,7 +16,7 @@ is once a month.
 
 - To generate an updated profile, launch the job with `EXTRA_ARGS` =
   `--mode update-profile --upload-branch <branch>`.
-- Chromium and Brave use different profiles, so two builds for each platforms
+- Chromium and Crux use different profiles, so two builds for each platforms
   `win`/`mac-arm64`/`android` should be launched. For details, check the
   configurations in `configs/ci/`.
 - For CI URLS check [README.md](./README.md)
@@ -32,7 +32,7 @@ is once a month.
 
 ### Preconditions
 
-- Checkout `brave`, run `npm run sync`
+- Checkout `crux`, run `npm run sync`
 - Obtain write access to the cloud storage (ask @devops-team).
 - Remove old downloaded profiles: `rm -rf ./profiles/*.zip`
 
@@ -41,8 +41,8 @@ is once a month.
 - Download `artifacts.zip` (the URL in the Console Output) from all the builds
   and extract them.
 - Each unpacked artifact contains a zip archive with the updated profile (e.g.
-  `brave-typical-win.zip`) and `.size` file (e.g.
-  `brave-typical-win.zip.sizes`). Copy these files to `./profiles/`.
+  `crux-typical-win.zip`) and `.size` file (e.g.
+  `crux-typical-win.zip.sizes`). Copy these files to `./profiles/`.
 - Upload the new archives to the cloud storage: see [README.md](./README.md)
 
 ### Step 2: Commit changes and make a PR
@@ -50,7 +50,7 @@ is once a month.
 - The `./profiles/*.sha1` should be updated during the upload. Stage and commit
   changes in `.sha1` and `.size` files.
 - DO NOT commit zip files.
-- Make a PR to to `brave-core`.
+- Make a PR to to `crux-core`.
 
 ## Testing before merge
 

@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Ship kPredictionModelComponentDelivery disabled.
 
-      Brave stubs out PredictionManager, and component delivery is a second
+      Crux stubs out PredictionManager, and component delivery is a second
       path to the same Google-served on-device models.
     set_feature_flag_default_state:
       feature_name: kPredictionModelComponentDelivery
@@ -16,7 +16,7 @@ substitutions:
   - description: |-
       Never offer a prediction model for component delivery.
 
-      Brave never downloads Google's on-device prediction models, whether or
+      Crux never downloads Google's on-device prediction models, whether or
       not kPredictionModelComponentDelivery is on.
     preempt_function_impl:
       function_name: GetPredictionModelComponentConfig

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/common/importer/chrome_importer_utils.h"
+#include "crux/common/importer/chrome_importer_utils.h"
 
 #include "base/base_paths.h"
 #include "base/files/file_path.h"
@@ -119,12 +119,12 @@ base::FilePath GetWhaleUserDataFolder() {
   return result;
 }
 
-base::FilePath GetBraveUserDataFolder() {
+base::FilePath GetCruxUserDataFolder() {
   base::FilePath result = base::PathService::CheckedGet(base::DIR_HOME);
 
   result = result.Append(".config");
-  result = result.Append("BraveSoftware");
-  result = result.Append("Brave-Browser");
+  result = result.Append("CruxSoftware");
+  result = result.Append("Crux-Browser");
 
   return result;
 }

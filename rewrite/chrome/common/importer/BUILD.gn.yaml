@@ -4,9 +4,9 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the deps the Brave importer additions need.
+  - description: Add the deps the Crux importer additions need.
     add_literal_to_list:
       target: importer
       list_name: deps
-      literal: brave_common_importer_deps
-      import: //brave/common/importer/sources.gni
+      literal: crux_common_importer_deps
+      import: //crux/common/importer/sources.gni

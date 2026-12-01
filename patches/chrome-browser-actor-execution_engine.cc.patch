@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/actor/execution_engine.cc b/chrome/browser/actor/execution_engine.cc
-index f7fa4265d3b879c305a5adb49bb00e4eec5cea3d..38dcb298b7a98b6cbde58da8bf67aa3d346a85e3 100644
+index f7fa4265d3b879c305a5adb49bb00e4eec5cea3d..a948dc261871170b1ae34009c3747c3e732089fc 100644
 --- a/chrome/browser/actor/execution_engine.cc
 +++ b/chrome/browser/actor/execution_engine.cc
 @@ -1574,6 +1574,14 @@ void ExecutionEngine::SafetyChecksForNextAction() {
    content::RenderFrameHost* main_frame = web_contents.GetPrimaryMainFrame();
    const GURL url = GetEffectiveUrlForGating(
        main_frame->GetLastCommittedURL(), main_frame->GetLastCommittedOrigin());
-+  BRAVE_MAY_ACT_ON_URL_INTERNAL(
++  CRUX_MAY_ACT_ON_URL_INTERNAL(
 +      base::BindOnce([](MayActOnUrlBlockReason block_reason) {
 +        return BlockReasonToResultCode(block_reason,
 +                                       /*for_navigation=*/false);
@@ -21,7 +21,7 @@ index f7fa4265d3b879c305a5adb49bb00e4eec5cea3d..38dcb298b7a98b6cbde58da8bf67aa3d
  void ExecutionEngine::IsAcceptableNavigationDestination(
      const GURL& url,
      DecisionCallbackWithReason callback) {
-+  BRAVE_MAY_ACT_ON_URL_INTERNAL(std::move(callback))
++  CRUX_MAY_ACT_ON_URL_INTERNAL(std::move(callback))
    GetOriginGatingChecker().ComputeGatingDecision(
        std::make_unique<OriginGatingDecisionContext>(),
        GateableEvent(origin_gating::NavigationRequestEvent{.source = GURL(),

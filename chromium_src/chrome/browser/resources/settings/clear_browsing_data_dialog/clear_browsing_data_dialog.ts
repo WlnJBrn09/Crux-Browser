@@ -5,8 +5,8 @@
 
 import 'chrome://resources/cr_elements/cr_tabs/cr_tabs.js'
 
-import { injectStyle } from '//resources/brave/lit_overriding.js'
-// renderBraveTabs_() below renders the template, see its comment.
+import { injectStyle } from '//resources/crux/lit_overriding.js'
+// renderCruxTabs_() below renders the template, see its comment.
 // eslint-disable-next-line @webui-eslint/lit-element-structure
 import { css, html } from '//resources/lit/v3_0/lit.rollup.js'
 import type {
@@ -22,19 +22,19 @@ import {
   // </if>
 } from './clear_browsing_data_dialog-chromium.js'
 
-// Registers <settings-brave-clear-browsing-data-on-exit-page>, which the
+// Registers <settings-crux-clear-browsing-data-on-exit-page>, which the
 // lit_mangler override for this element's template adds as its second tab.
-import '../brave_clear_browsing_data_dialog/brave_clear_browsing_data_on_exit_page.js'
+import '../crux_clear_browsing_data_dialog/crux_clear_browsing_data_on_exit_page.js'
 
 import type {
-  SettingsBraveClearBrowsingDataOnExitPageElement
-} from '../brave_clear_browsing_data_dialog/brave_clear_browsing_data_on_exit_page.js'
+  SettingsCruxClearBrowsingDataOnExitPageElement
+} from '../crux_clear_browsing_data_dialog/crux_clear_browsing_data_on_exit_page.js'
 import type {
-  BraveClearBrowsingDataDialogBrowserProxy
-} from '../brave_clear_browsing_data_dialog/brave_clear_browsing_data_dialog_proxy.js'
+  CruxClearBrowsingDataDialogBrowserProxy
+} from '../crux_clear_browsing_data_dialog/crux_clear_browsing_data_dialog_proxy.js'
 import {
-  BraveClearBrowsingDataDialogBrowserProxyImpl
-} from '../brave_clear_browsing_data_dialog/brave_clear_browsing_data_dialog_proxy.js'
+  CruxClearBrowsingDataDialogBrowserProxyImpl
+} from '../crux_clear_browsing_data_dialog/crux_clear_browsing_data_dialog_proxy.js'
 import { loadTimeData } from '../i18n_setup.js'
 
 // <if expr="enable_ai_chat">
@@ -44,7 +44,7 @@ import type {
 } from './clear_browsing_data_dialog-chromium.js'
 // </if>
 
-// Declaration-merge the Brave-only members onto the upstream class type. The
+// Declaration-merge the Crux-only members onto the upstream class type. The
 // lit_mangler-injected template needs them (it is typed with
 // `this: SettingsClearBrowsingDataDialogElement` via the upstream
 // clear_browsing_data_dialog.html.ts import), and declaring them here rather
@@ -56,20 +56,20 @@ import type {
 // return type that is narrower than the one declared here breaks it.
 declare module './clear_browsing_data_dialog-chromium.js' {
   interface SettingsClearBrowsingDataDialogElement {
-    braveBrowserProxy_: BraveClearBrowsingDataDialogBrowserProxy
-    isClearingBraveAdsData_: boolean
+    cruxBrowserProxy_: CruxClearBrowsingDataDialogBrowserProxy
+    isClearingCruxAdsData_: boolean
     tabNames_: string[]
     selectedTabIndex_: number
-    braveRewardsEnabled_: boolean
+    cruxRewardsEnabled_: boolean
     onExitSettingsModified_: boolean
-    showBraveDataOptions_: boolean
-    renderBraveTabs_(): TemplateResult
+    showCruxDataOptions_: boolean
+    renderCruxTabs_(): TemplateResult
     isDeleteNowTabSelected_(): boolean
     isOnExitTabSelected_(): boolean
     onSelectedTabChanged_(e: CustomEvent<{ value: number }>): void
     onClearDataOnExitPageChange_(e: Event): void
     onSaveOnExitSettingsClick_(): void
-    onClearBraveAdsDataClick_(e: Event): Promise<void>
+    onClearCruxAdsDataClick_(e: Event): Promise<void>
   }
 }
 
@@ -79,7 +79,7 @@ declare module './clear_browsing_data_dialog-chromium.js' {
 // offered at all when Leo, or its history, is unavailable. Returns |options|
 // itself when there is nothing to change, so Lit sees no property change.
 function withLeoAssistantOption(options: BrowsingDataTypeOption[]) {
-  const prefKey = getDataTypePrefName(BrowsingDataType.BRAVE_AI_CHAT)
+  const prefKey = getDataTypePrefName(BrowsingDataType.CRUX_AI_CHAT)
 
   for (const [index, option] of options.entries()) {
     if (option.prefKey !== prefKey) {
@@ -121,11 +121,11 @@ class SettingsClearBrowsingDataDialogElement extends
     return {
       ...super.properties,
       selectedTabIndex_: { type: Number },
-      braveRewardsEnabled_: { type: Boolean },
+      cruxRewardsEnabled_: { type: Boolean },
       onExitSettingsModified_: { type: Boolean },
       // Never changes, but the template reads it, and every property a
       // template reads has to be declared.
-      showBraveDataOptions_: { type: Boolean },
+      showCruxDataOptions_: { type: Boolean },
     }
   }
 
@@ -134,22 +134,22 @@ class SettingsClearBrowsingDataDialogElement extends
     loadTimeData.getString('onExitPageTitle'),
   ]
   override accessor selectedTabIndex_: number = TAB_INDEX_DELETE_NOW
-  override accessor braveRewardsEnabled_: boolean = false
+  override accessor cruxRewardsEnabled_: boolean = false
   override accessor onExitSettingsModified_: boolean = false
 
-  // Brave Origin builds ship without ads and rewards, so neither of the rows
-  // in #braveDataOptions has anything to point at there.
-  override accessor showBraveDataOptions_: boolean =
-  // <if expr="enable_brave_ads or enable_brave_rewards">
+  // Crux Origin builds ship without ads and rewards, so neither of the rows
+  // in #cruxDataOptions has anything to point at there.
+  override accessor showCruxDataOptions_: boolean =
+  // <if expr="enable_crux_ads or enable_crux_rewards">
       true
   // </if>
-  // <if expr="not (enable_brave_ads or enable_brave_rewards)">
+  // <if expr="not (enable_crux_ads or enable_crux_rewards)">
       false
   // </if>
 
-  override braveBrowserProxy_: BraveClearBrowsingDataDialogBrowserProxy =
-      BraveClearBrowsingDataDialogBrowserProxyImpl.getInstance()
-  override isClearingBraveAdsData_: boolean = false
+  override cruxBrowserProxy_: CruxClearBrowsingDataDialogBrowserProxy =
+      CruxClearBrowsingDataDialogBrowserProxyImpl.getInstance()
+  override isClearingCruxAdsData_: boolean = false
 
   constructor() {
     super()
@@ -172,7 +172,7 @@ class SettingsClearBrowsingDataDialogElement extends
   override willUpdate(changedProperties: PropertyValues<this>) {
     super.willUpdate(changedProperties)
 
-    // Brave shows every data type up front, so fold upstream's collapsed
+    // Crux shows every data type up front, so fold upstream's collapsed
     // "more" options back into the expanded list. Emptying the more list also
     // keeps upstream's #showMoreButton hidden, and leaves updateCounterText_()
     // looking every counter up in the expanded list.
@@ -194,11 +194,11 @@ class SettingsClearBrowsingDataDialogElement extends
     super.firstUpdated(changedProperties)
 
     this.addWebUiListener(
-        'brave-rewards-enabled-changed', (enabled: boolean) => {
-          this.braveRewardsEnabled_ = enabled
+        'crux-rewards-enabled-changed', (enabled: boolean) => {
+          this.cruxRewardsEnabled_ = enabled
         })
-    this.braveBrowserProxy_.getBraveRewardsEnabled().then((enabled) => {
-      this.braveRewardsEnabled_ = enabled
+    this.cruxBrowserProxy_.getCruxRewardsEnabled().then((enabled) => {
+      this.cruxRewardsEnabled_ = enabled
     })
   }
 
@@ -206,7 +206,7 @@ class SettingsClearBrowsingDataDialogElement extends
   // attribute names it hasn't already seen in the file being mangled, which
   // would leave cr-tabs without its names. Rendering the element from here
   // keeps the casing (and the type check) intact.
-  override renderBraveTabs_(): TemplateResult {
+  override renderCruxTabs_(): TemplateResult {
     return html`
       <cr-tabs id="tabs" .tabNames="${this.tabNames_}"
           .selected="${this.selectedTabIndex_}"
@@ -228,13 +228,13 @@ class SettingsClearBrowsingDataDialogElement extends
 
   override onClearDataOnExitPageChange_(e: Event) {
     this.onExitSettingsModified_ =
-        (e.target as SettingsBraveClearBrowsingDataOnExitPageElement).isModified_
+        (e.target as SettingsCruxClearBrowsingDataOnExitPageElement).isModified_
   }
 
   override onSaveOnExitSettingsClick_() {
     const onExitPage =
         this.shadowRoot.querySelector<
-            SettingsBraveClearBrowsingDataOnExitPageElement>('#onExitTab')!
+            SettingsCruxClearBrowsingDataOnExitPageElement>('#onExitTab')!
     const prefService = PrefService.getInstance()
     for (const change of onExitPage.getChangedSettings()) {
       prefService.setPrefValue(change.key, change.value)
@@ -242,24 +242,24 @@ class SettingsClearBrowsingDataDialogElement extends
     this.$.deleteBrowsingDataDialog.close()
   }
 
-  override async onClearBraveAdsDataClick_(e: Event): Promise<void> {
-    // #clearBraveAdsData is an <a> for its link styling only; clearing happens
+  override async onClearCruxAdsDataClick_(e: Event): Promise<void> {
+    // #clearCruxAdsData is an <a> for its link styling only; clearing happens
     // here rather than by navigating.
     e.preventDefault()
 
-    if (this.isClearingBraveAdsData_) {
+    if (this.isClearingCruxAdsData_) {
       return
     }
-    this.isClearingBraveAdsData_ = true
+    this.isClearingCruxAdsData_ = true
 
-    const success = await this.braveBrowserProxy_.clearBraveAdsData()
+    const success = await this.cruxBrowserProxy_.clearCruxAdsData()
 
-    this.isClearingBraveAdsData_ = false
+    this.isClearingCruxAdsData_ = false
 
     this.fire('browsing-data-deleted', {
       deletionConfirmationText: loadTimeData.getString(
-          success ? 'clearBraveAdsDataToastLabel'
-                  : 'clearBraveAdsDataErrorToastLabel'),
+          success ? 'clearCruxAdsDataToastLabel'
+                  : 'clearCruxAdsDataErrorToastLabel'),
     })
 
     if (this.$.deleteBrowsingDataDialog.open) {
@@ -336,7 +336,7 @@ injectStyle(SettingsClearBrowsingDataDialogElement, css`
     padding: 0 var(--leo-spacing-2xl) var(--leo-spacing-xl) !important;
   }
 
-  #deleteBrowsingDataDialog [slot=body]:not(#braveDataOptions) {
+  #deleteBrowsingDataDialog [slot=body]:not(#cruxDataOptions) {
     /* !important needed to override slotted content padding from Chromium */
     padding: 0 var(--leo-spacing-2xl) !important;
   }
@@ -345,8 +345,8 @@ injectStyle(SettingsClearBrowsingDataDialogElement, css`
     padding-inline: var(--leo-spacing-2xl);
   }
 
-  #clearBraveAdsData,
-  #resetBraveRewardsData {
+  #clearCruxAdsData,
+  #resetCruxRewardsData {
     display: flex;
     padding: var(--leo-spacing-m);
     align-items: center;
@@ -355,8 +355,8 @@ injectStyle(SettingsClearBrowsingDataDialogElement, css`
     text-decoration: none;
   }
 
-  #clearBraveAdsDataLabel,
-  #resetBraveRewardsDataLabel {
+  #clearCruxAdsDataLabel,
+  #resetCruxRewardsDataLabel {
     font: var(--leo-font-default-regular);
     color: var(--leo-color-text-primary);
     padding: 0 var(--leo-spacing-m);
@@ -364,15 +364,15 @@ injectStyle(SettingsClearBrowsingDataDialogElement, css`
     flex: 1;
   }
 
-  #clearBraveAdsData leo-icon,
-  #resetBraveRewardsData leo-icon {
+  #clearCruxAdsData leo-icon,
+  #resetCruxRewardsData leo-icon {
     --leo-icon-size: 20px;
     --leo-icon-color: var(--leo-color-icon-default);
   }
 
   /* Higher specificity needed to override the [slot=body] padding rule
      above. */
-  #deleteBrowsingDataDialog #braveDataOptions {
+  #deleteBrowsingDataDialog #cruxDataOptions {
     display: flex;
     margin-top: var(--leo-spacing-xl);
     margin-inline: var(--leo-spacing-2xl);
@@ -390,7 +390,7 @@ injectStyle(SettingsClearBrowsingDataDialogElement, css`
 export { SettingsClearBrowsingDataDialogElement }
 export * from './clear_browsing_data_dialog-chromium.js'
 
-// Register the Brave subclass instead of the upstream class. The matching
+// Register the Crux subclass instead of the upstream class. The matching
 // `customElements.define` in upstream clear_browsing_data_dialog.ts is patched
 // out.
 customElements.define(

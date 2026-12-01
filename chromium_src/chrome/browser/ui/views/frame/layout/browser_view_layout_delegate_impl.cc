@@ -5,10 +5,10 @@
 
 #include "chrome/browser/ui/views/frame/layout/browser_view_layout_delegate_impl.h"
 
-#include "brave/browser/ui/tabs/public/vertical_tab_controller.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
-#include "brave/browser/ui/views/frame/brave_contents_view_util.h"
-#include "brave/browser/ui/views/tabs/vertical_tab_utils.h"
+#include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/browser/ui/views/frame/crux_contents_view_util.h"
+#include "crux/browser/ui/views/tabs/vertical_tab_utils.h"
 #include "build/build_config.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
@@ -54,7 +54,7 @@ bool ShouldWaitForFrameToPlaceBrowserView(
 bool BrowserViewLayoutDelegateImpl::ShouldShowVerticalTabs() const {
   return browser_view().browser() &&
          VerticalTabController::From(browser_view().browser())
-             ->ShouldShowBraveVerticalTabs();
+             ->ShouldShowCruxVerticalTabs();
 }
 
 bool BrowserViewLayoutDelegateImpl::ShouldShowWindowTitleForVerticalTabs()
@@ -71,15 +71,15 @@ bool BrowserViewLayoutDelegateImpl::IsVerticalTabOnRight() const {
 }
 
 bool BrowserViewLayoutDelegateImpl::
-    ShouldUseBraveWebViewRoundedCornersForContents() const {
+    ShouldUseCruxWebViewRoundedCornersForContents() const {
   return browser_view().browser() &&
-         BraveBrowserView::ShouldUseBraveWebViewRoundedCornersForContents(
+         CruxBrowserView::ShouldUseCruxWebViewRoundedCornersForContents(
              browser_view().browser());
 }
 
 int BrowserViewLayoutDelegateImpl::GetRoundedCornersWebViewMargin() const {
   return browser_view().browser()
-             ? BraveContentsViewUtil::GetRoundedCornersWebViewMargin(
+             ? CruxContentsViewUtil::GetRoundedCornersWebViewMargin(
                    browser_view().browser())
              : 0;
 }
@@ -141,35 +141,35 @@ bool BrowserViewLayoutDelegateImpl::IsFullscreen() const {
 }
 
 bool BrowserViewLayoutDelegateImpl::IsWebPanelVisible() const {
-  auto* brave_browser_view = BraveBrowserView::From(&browser_view());
-  return brave_browser_view && brave_browser_view->IsWebPanelVisible();
+  auto* crux_browser_view = CruxBrowserView::From(&browser_view());
+  return crux_browser_view && crux_browser_view->IsWebPanelVisible();
 }
 
 bool BrowserViewLayoutDelegateImpl::IsWebPanelOnLeft() const {
-  auto* brave_browser_view = BraveBrowserView::From(&browser_view());
-  return brave_browser_view && brave_browser_view->IsWebPanelOnLeft();
+  auto* crux_browser_view = CruxBrowserView::From(&browser_view());
+  return crux_browser_view && crux_browser_view->IsWebPanelOnLeft();
 }
 
 bool BrowserViewLayoutDelegateImpl::IsSidebarControlVisible() const {
-  auto* brave_browser_view = BraveBrowserView::From(&browser_view());
-  return brave_browser_view && brave_browser_view->IsSidebarVisible();
+  auto* crux_browser_view = CruxBrowserView::From(&browser_view());
+  return crux_browser_view && crux_browser_view->IsSidebarVisible();
 }
 
 bool BrowserViewLayoutDelegateImpl::IsSidePanelVisible() const {
-  auto* brave_browser_view = BraveBrowserView::From(&browser_view());
-  return brave_browser_view && brave_browser_view->IsSidePanelVisible();
+  auto* crux_browser_view = CruxBrowserView::From(&browser_view());
+  return crux_browser_view && crux_browser_view->IsSidePanelVisible();
 }
 
 bool BrowserViewLayoutDelegateImpl::IsSidebarOnLeft() const {
-  auto* brave_browser_view = BraveBrowserView::From(&browser_view());
-  return brave_browser_view && brave_browser_view->IsSidebarOnLeft();
+  auto* crux_browser_view = CruxBrowserView::From(&browser_view());
+  return crux_browser_view && crux_browser_view->IsSidebarOnLeft();
 }
 
 void BrowserViewLayoutDelegateImpl::UpdateContentsCornerRadii(
     const gfx::RoundedCornersF& corner_radii,
     const gfx::RoundedCornersF& web_panel_corner_radii) {
-  if (auto* brave_browser_view = BraveBrowserView::From(&browser_view())) {
-    brave_browser_view->UpdateContentsCornerRadii(corner_radii,
+  if (auto* crux_browser_view = CruxBrowserView::From(&browser_view())) {
+    crux_browser_view->UpdateContentsCornerRadii(corner_radii,
                                                   web_panel_corner_radii);
   }
 }

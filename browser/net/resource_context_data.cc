@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/net/resource_context_data.h"
+#include "crux/browser/net/resource_context_data.h"
 
 #include <memory>
 #include <optional>
@@ -12,10 +12,10 @@
 
 #include "base/check.h"
 #include "base/memory/scoped_refptr.h"
-#include "brave/browser/net/brave_proxying_url_loader_factory.h"
-#include "brave/browser/net/brave_proxying_web_socket.h"
-#include "brave/browser/net/brave_request_handler.h"
-#include "brave/browser/net/brave_request_handler_impl.h"
+#include "crux/browser/net/crux_proxying_url_loader_factory.h"
+#include "crux/browser/net/crux_proxying_web_socket.h"
+#include "crux/browser/net/crux_request_handler.h"
+#include "crux/browser/net/crux_request_handler_impl.h"
 #include "content/public/browser/browser_context.h"
 #include "net/cookies/site_for_cookies.h"
 
@@ -36,7 +36,7 @@ ResourceContextData<T>::~ResourceContextData() = default;
 
 // static
 template <template <typename> class T>
-BraveProxyingURLLoaderFactory<T>* ResourceContextData<T>::StartProxying(
+CruxProxyingURLLoaderFactory<T>* ResourceContextData<T>::StartProxying(
     content::BrowserContext* browser_context,
     content::GlobalRenderFrameHostToken render_frame_token,
     network::URLLoaderFactoryBuilder& factory_builder,
@@ -56,10 +56,10 @@ BraveProxyingURLLoaderFactory<T>* ResourceContextData<T>::StartProxying(
   }
 
   if (!self->request_handler_) {
-    self->request_handler_ = std::make_unique<BraveRequestHandlerImpl<T>>();
+    self->request_handler_ = std::make_unique<CruxRequestHandlerImpl<T>>();
   }
 
-  auto proxy = std::make_unique<BraveProxyingURLLoaderFactory<T>>(
+  auto proxy = std::make_unique<CruxProxyingURLLoaderFactory<T>>(
       *self->request_handler_, browser_context, render_frame_token,
       factory_builder, url_loader_factory_type, request_initiator,
       isolation_info, navigation_id, self->request_id_generator_,
@@ -74,7 +74,7 @@ BraveProxyingURLLoaderFactory<T>* ResourceContextData<T>::StartProxying(
 
 // static
 template <template <typename> class T>
-BraveProxyingWebSocket<T>* ResourceContextData<T>::CreateProxyingWebSocket(
+CruxProxyingWebSocket<T>* ResourceContextData<T>::CreateProxyingWebSocket(
     content::ContentBrowserClient::WebSocketFactory factory,
     const GURL& url,
     const net::SiteForCookies& site_for_cookies,
@@ -93,7 +93,7 @@ BraveProxyingWebSocket<T>* ResourceContextData<T>::CreateProxyingWebSocket(
   }
 
   if (!self->request_handler_) {
-    self->request_handler_ = std::make_unique<BraveRequestHandlerImpl<T>>();
+    self->request_handler_ = std::make_unique<CruxRequestHandlerImpl<T>>();
   }
 
   network::ResourceRequest request;
@@ -106,7 +106,7 @@ BraveProxyingWebSocket<T>* ResourceContextData<T>::CreateProxyingWebSocket(
   }
   request.request_initiator = origin;
 
-  auto proxy = std::make_unique<BraveProxyingWebSocket<T>>(
+  auto proxy = std::make_unique<CruxProxyingWebSocket<T>>(
       std::move(factory), request, render_frame_token, browser_context,
       self->request_id_generator_, *self->request_handler_,
       base::BindOnce(&ResourceContextData::RemoveProxyWebSocket,
@@ -119,7 +119,7 @@ BraveProxyingWebSocket<T>* ResourceContextData<T>::CreateProxyingWebSocket(
 
 template <template <typename> class T>
 void ResourceContextData<T>::RemoveProxy(
-    BraveProxyingURLLoaderFactory<T>* proxy) {
+    CruxProxyingURLLoaderFactory<T>* proxy) {
   auto it = proxies_.find(proxy);
   DCHECK(it != proxies_.end());
   proxies_.erase(it);
@@ -127,7 +127,7 @@ void ResourceContextData<T>::RemoveProxy(
 
 template <template <typename> class T>
 void ResourceContextData<T>::RemoveProxyWebSocket(
-    BraveProxyingWebSocket<T>* proxy) {
+    CruxProxyingWebSocket<T>* proxy) {
   auto it = websocket_proxies_.find(proxy);
   DCHECK(it != websocket_proxies_.end());
   websocket_proxies_.erase(it);

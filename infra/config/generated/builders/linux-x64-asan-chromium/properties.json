@@ -1,8 +1,8 @@
 {
-  "$brave_siso": {
+  "$crux_siso": {
     "remote_jobs": 1440
   },
-  "$brave_tests_builder_config": {
+  "$crux_tests_builder_config": {
     "builder_config": {
       "builder_db": {
         "entries": [
@@ -11,7 +11,7 @@
               "builder": "linux-x64-asan-chromium"
             },
             "builder_spec": {
-              "builder_group": "brave.sanitisers",
+              "builder_group": "crux.sanitisers",
               "chromium_config": {
                 "build_config": "Release",
                 "host_platform": "linux",
@@ -36,6 +36,6 @@
       ]
     }
   },
-  "builder_group": "brave.sanitisers",
-  "recipe": "brave_builder"
+  "builder_group": "crux.sanitisers",
+  "recipe": "crux_builder"
 }

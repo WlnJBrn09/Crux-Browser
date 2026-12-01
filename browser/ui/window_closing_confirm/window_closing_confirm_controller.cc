@@ -3,14 +3,14 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/window_closing_confirm/window_closing_confirm_controller.h"
+#include "crux/browser/ui/window_closing_confirm/window_closing_confirm_controller.h"
 
 #include "base/check.h"
 #include "base/check_is_test.h"
 #include "base/functional/bind.h"
 #include "base/types/to_address.h"
-#include "brave/browser/ui/window_closing_confirm/window_closing_confirm_dialog_view.h"
-#include "brave/components/constants/pref_names.h"
+#include "crux/browser/ui/window_closing_confirm/window_closing_confirm_dialog_view.h"
+#include "crux/components/constants/pref_names.h"
 #include "chrome/browser/lifetime/browser_close_manager.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_commands.h"

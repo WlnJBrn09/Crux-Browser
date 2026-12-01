@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ntp_background_images/browser/ntp_background_images_service.h"
+#include "crux/components/ntp_background_images/browser/ntp_background_images_service.h"
 
 #include <algorithm>
 #include <array>
@@ -23,16 +23,16 @@
 #include "base/path_service.h"
 #include "base/strings/string_util.h"
 #include "base/values.h"
-#include "brave/components/ntp_background_images/browser/features.h"
-#include "brave/components/ntp_background_images/browser/ntp_background_images_component_installer.h"
-#include "brave/components/ntp_background_images/browser/ntp_background_images_data.h"
-#include "brave/components/ntp_background_images/browser/ntp_background_images_update_util.h"
-#include "brave/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/ntp_sponsored_content_data.h"
-#include "brave/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/static/sponsored_images_component_data.h"
-#include "brave/components/ntp_background_images/browser/sponsored_content/ntp_sponsored_images_component_installer.h"
-#include "brave/components/ntp_background_images/browser/sponsored_content/site/ntp_sponsored_sites_data.h"
-#include "brave/components/ntp_background_images/browser/switches.h"
-#include "brave/components/ntp_background_images/browser/url_constants.h"
+#include "crux/components/ntp_background_images/browser/features.h"
+#include "crux/components/ntp_background_images/browser/ntp_background_images_component_installer.h"
+#include "crux/components/ntp_background_images/browser/ntp_background_images_data.h"
+#include "crux/components/ntp_background_images/browser/ntp_background_images_update_util.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/ntp_sponsored_content_data.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/static/sponsored_images_component_data.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/ntp_sponsored_images_component_installer.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/site/ntp_sponsored_sites_data.h"
+#include "crux/components/ntp_background_images/browser/switches.h"
+#include "crux/components/ntp_background_images/browser/url_constants.h"
 #include "components/component_updater/component_updater_service.h"
 #include "components/crx_file/id_util.h"
 #include "components/prefs/pref_registry_simple.h"
@@ -55,13 +55,13 @@ constexpr char kNTPSponsoredManifestFile[] = "campaigns.json";
 constexpr char kNTPSponsoredSitesManifestFile[] = "tiles.json";
 
 constexpr char kNewTabPageCachedSuperReferralComponentInfo[] =
-    "brave.new_tab_page.cached_super_referral_component_info";
+    "crux.new_tab_page.cached_super_referral_component_info";
 constexpr char kNewTabPageCachedSuperReferralComponentData[] =
-    "brave.new_tab_page.cached_super_referral_component_data";
+    "crux.new_tab_page.cached_super_referral_component_data";
 constexpr char kNewTabPageGetInitialSuperReferralComponentInProgress[] =
-    "brave.new_tab_page.get_initial_sr_component_in_progress";
+    "crux.new_tab_page.get_initial_sr_component_in_progress";
 constexpr char kNewTabPageCachedSuperReferralCode[] =
-    "brave.new_tab_page.cached_referral_code";
+    "crux.new_tab_page.cached_referral_code";
 
 // If registered component is for sponsored content, it has
 // `kNTPSponsoredManifestFile` in |installed_dir|.

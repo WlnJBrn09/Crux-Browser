@@ -9,7 +9,7 @@ substitutions:
       class_name: ComponentLoader
       method_name: AddDefaultComponentExtensions
 
-  - description: 'Friend BraveComponentLoader'
+  - description: 'Friend CruxComponentLoader'
     add_friend:
       class_name: ComponentLoader
-      friend_type: class BraveComponentLoader
+      friend_type: class CruxComponentLoader

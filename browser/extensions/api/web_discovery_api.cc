@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/extensions/api/web_discovery_api.h"
+#include "crux/browser/extensions/api/web_discovery_api.h"
 
 #include <utility>
 
-#include "brave/browser/brave_search/backup_results_service_factory.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/web_discovery/buildflags/buildflags.h"
+#include "crux/browser/crux_search/backup_results_service_factory.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/web_discovery/buildflags/buildflags.h"
 #include "components/prefs/pref_service.h"
 #include "components/user_prefs/user_prefs.h"
 #include "content/public/browser/browser_context.h"
@@ -17,7 +17,7 @@
 
 #if BUILDFLAG(ENABLE_WEB_DISCOVERY_NATIVE)
 #include "base/feature_list.h"
-#include "brave/components/web_discovery/common/features.h"
+#include "crux/components/web_discovery/common/features.h"
 #endif
 
 namespace extensions::api {
@@ -42,7 +42,7 @@ WebDiscoveryRetrieveBackupResultsFunction::Run() {
   const auto* url_str = args().front().GetIfString();
   EXTENSION_FUNCTION_VALIDATE(url_str);
   auto* service =
-      brave_search::BackupResultsServiceFactory::GetForBrowserContext(
+      crux_search::BackupResultsServiceFactory::GetForBrowserContext(
           browser_context());
   if (!service) {
     return RespondNow(Error("failed to get BackupResultsService"));
@@ -56,7 +56,7 @@ WebDiscoveryRetrieveBackupResultsFunction::Run() {
 }
 
 void WebDiscoveryRetrieveBackupResultsFunction::HandleBackupResults(
-    std::optional<brave_search::BackupResultsService::BackupResults> results) {
+    std::optional<crux_search::BackupResultsService::BackupResults> results) {
   if (!results) {
     Respond(Error("failed to retrieve backup results"));
     return;
@@ -77,7 +77,7 @@ WebDiscoveryIsWebDiscoveryExtensionEnabledFunction::Run() {
   bool native_enabled = false;
 #if BUILDFLAG(ENABLE_WEB_DISCOVERY_NATIVE)
   native_enabled = base::FeatureList::IsEnabled(
-      web_discovery::features::kBraveWebDiscoveryNative);
+      web_discovery::features::kCruxWebDiscoveryNative);
 #endif
 
   auto* user_prefs = user_prefs::UserPrefs::Get(browser_context());

@@ -81,7 +81,7 @@
 <translation id="1142713751288681188">Paberi tüüp</translation>
 <translation id="1142965388643537393">Reisiteave</translation>
 <translation id="1143142264369994168">Sertifikaadi allkirjastaja</translation>
-<translation id="1149617035358809955">kinnitage oma isik, et Brave saaks teie makseteabe sisestada</translation>
+<translation id="1149617035358809955">kinnitage oma isik, et Crux saaks teie makseteabe sisestada</translation>
 <translation id="1150979032973867961">Server ei suutnud tõestada, et see on domeen <ph name="DOMAIN"/>, arvuti operatsioonisüsteem ei usalda selle turvasertifikaati. Selle põhjuseks võib olla vale seadistus või ründaja, kes on sekkunud teie ühendusse.</translation>
 <translation id="1151858212483238980">Saate Google Walletisse salvestatud kaartide teabe automaatselt täita.</translation>
 <translation id="1151972924205500581">Parool on nõutav</translation>
@@ -259,7 +259,7 @@ Vastasel korral blokeeritakse see teie privaatsusseadetes. See võimaldab teie k
 <translation id="1422930527989633628">Saab küsida luba läheduses asuvate Bluetooth-seadmete tuvastamiseks</translation>
 <translation id="142559998533702194">Üleslaadimine ebaõnnestus</translation>
 <translation id="1426410128494586442">Jah</translation>
-<translation id="1899961398372446111">Brave’i brauser proovib kuvada delikaatset teavet.</translation>
+<translation id="1899961398372446111">Crux’i brauser proovib kuvada delikaatset teavet.</translation>
 <translation id="1428146450423315676">Virnastaja 7</translation>
 <translation id="142858679511221695">Pilves olev kasutaja</translation>
 <translation id="1429080515485835353">Isekleepuv kile</translation>
@@ -367,7 +367,7 @@ Vastasel korral blokeeritakse see teie privaatsusseadetes. See võimaldab teie k
 <translation id="1611854593425834707">Sule ülekandmise seadmete loend</translation>
 <translation id="1615178538289490617">Juurdepääsu tühistamine: <ph name="PORT_NAME"/></translation>
 <translation id="1615402009686901181">Administraatori eeskirjad keelavad ekraanikuva jäädvustamise, kui konfidentsiaalne sisu on nähtaval</translation>
-<translation id="5716510827141729993">Küsige teavet selle lehe kohta Brave'i otsingult</translation>
+<translation id="3898332460588192060">Küsige teavet selle lehe kohta Crux'i otsingult</translation>
 <translation id="1619007254056372606">Seadmes olevate saidiandmete haldamine</translation>
 <translation id="1619648179761984213"><ph name="USER_DISPLAY_NAME"/> eemaldas vahelehe</translation>
 <translation id="1620510694547887537">Kaamera</translation>
@@ -483,7 +483,7 @@ Vastasel korral blokeeritakse see teie privaatsusseadetes. See võimaldab teie k
 <translation id="180757923930449935">(64-bit emulated)</translation>
 <translation id="180991881384371158">CVC asub kaardi tagaküljel. See on allkirjaväljast paremal ülal asuv kolmekohaline kood.</translation>
 <translation id="1810391395243432441">Kaitske paroole oma ekraanilukuga</translation>
-<translation id="7568195494933907255">Kui teie kaart on salvestatud, saate kiiremini maksta. Kaardi andmed salvestatakse teie seadmes Brave'i.</translation>
+<translation id="7568195494933907255">Kui teie kaart on salvestatud, saate kiiremini maksta. Kaardi andmed salvestatakse teie seadmes Crux'i.</translation>
 <translation id="1812527064848182527">horisontaalpaigutus</translation>
 <translation id="18139523105317219">EDI-osapoole nimi</translation>
 <translation id="1816436748874040213">Saab küsida luba jagatud vahelehtede kerimiseks ja suumimiseks</translation>
@@ -576,7 +576,7 @@ Vastasel korral blokeeritakse see teie privaatsusseadetes. See võimaldab teie k
 <translation id="1978555033938440688">Püsivara versioon</translation>
 <translation id="1979156660928743046">Meediateave</translation>
 <translation id="1980625250417123895">Tee minuga ajurünnakut</translation>
-<translation id="8152900367508796729">Teie otsingud, parimad vasted ja nende lehe sisu saadetakse Brave‘ile. Ülevaatajad ei kasuta neid andmeid AI täiustamiseks. Teie organisatsioon saab neid seadeid igal ajal muuta.</translation>
+<translation id="8152900367508796729">Teie otsingud, parimad vasted ja nende lehe sisu saadetakse Crux‘ile. Ülevaatajad ei kasuta neid andmeid AI täiustamiseks. Teie organisatsioon saab neid seadeid igal ajal muuta.</translation>
 <translation id="1988881251331415125">Kui õigekirjavigu pole, <ph name="BEGIN_LINK"/>käitage ühenduvuse diagnostika<ph name="END_LINK"/>.</translation>
 <translation id="1991370806334788445">Proovige kolmanda osapoole küpsisefailid lubada. See vähendab sirvimiskaitset, kuid saidi funktsiooni töötavad suurema tõenäosusega ootuspäraselt.</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -903,7 +903,7 @@ Vastasel korral blokeeritakse see teie privaatsusseadetes. See võimaldab teie k
 <translation id="251033673027346551">Külastage Google Walletit, et hallata <ph name="BEGIN_LINK"/>andmeid ja privaatsuseelistusi<ph name="END_LINK"/>.</translation>
 <translation id="2512101340618156538">Pole lubatud (vaikeseade)</translation>
 <translation id="4242019586733557890">Crux'i vaikebrauseriks määramise nupp. Vajutage sisestusklahvi, et määrata Crux iOS-i seadetes süsteemi vaikebrauseriks</translation>
-<translation id="4720335700993112610">Teie Brave'i kontol võib aadressil <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> olla muus vormis sirvimisajalugu, nt automaatse sirvimise külastused teie <ph name="BEGIN_LINK_GAA"/>Gemini rakenduste tegevuses<ph name="END_LINK_GAA"/>.</translation>
+<translation id="4720335700993112610">Teie Crux'i kontol võib aadressil <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> olla muus vormis sirvimisajalugu, nt automaatse sirvimise külastused teie <ph name="BEGIN_LINK_GAA"/>Gemini rakenduste tegevuses<ph name="END_LINK_GAA"/>.</translation>
 <translation id="2515629240566999685">Kontrollige oma piirkonna signaali</translation>
 <translation id="2518584823165598232">See kaart ei ole saadaval. Võtke ühendust oma kaardi väljaandjaga.</translation>
 <translation id="2521385132275182522">Kirjaklamber paremal all</translation>
@@ -971,7 +971,7 @@ Vastasel korral blokeeritakse see teie privaatsusseadetes. See võimaldab teie k
 <translation id="2625385379895617796">Teie kell on ees</translation>
 <translation id="262745152991669301">Saab küsida luba USB-seadmetega ühenduse loomiseks</translation>
 <translation id="2627847595568876492">PDF-ist teksti ekstraktimine…</translation>
-<translation id="6484547507342500969">See server ei suutnud tõestada, et tegemist on domeeniga <ph name="DOMAIN"/>, kuna kasutab turbesertifikaati, mida Brave või teie süsteemi veebiliikluse krüpteerimise seadistus ei usalda. Põhjuseks võib olla vale seadistus või teie ühendusele juurdepääsu saanud ründaja.</translation>
+<translation id="6484547507342500969">See server ei suutnud tõestada, et tegemist on domeeniga <ph name="DOMAIN"/>, kuna kasutab turbesertifikaati, mida Crux või teie süsteemi veebiliikluse krüpteerimise seadistus ei usalda. Põhjuseks võib olla vale seadistus või teie ühendusele juurdepääsu saanud ründaja.</translation>
 <translation id="2628224721443278970">Logi sisse Microsoft OneDrive'i</translation>
 <translation id="2631059741268498165">Teie administraator leidis selle seadme ja seade oli keelatud. See lubati uuesti ja on kasutamiseks valmis.</translation>
 <translation id="2634124572758952069">Hosti <ph name="HOST_NAME"/> serveri IP-aadressi ei leitud.</translation>
@@ -1177,7 +1177,7 @@ Vastasel korral blokeeritakse see teie privaatsusseadetes. See võimaldab teie k
 <translation id="3030331669969285614">Need märgistused hoiavad ära või ennistavad probleeme põhjustava muudatuse ja on saadaval vaid piiratud aja.</translation>
 <translation id="1164711204843767765">Teie kodune aadress aitab teil Crux'i teenustes asju ajada, näiteks saada Crux Mapsis asjakohasemaid otsingutulemusi ja juhiseid. Saate oma aadressi muuta või kustutada <ph name="BEGIN_LINK"/>oma Crux'i kontol <ph name="ACCOUNT"/><ph name="END_LINK"/>.</translation>
 <translation id="3033777742142108756">Liikumis- ja valgusandurid on praegu lubatud</translation>
-<translation id="853276203654056047">Crux'i otsing Crux'is</translation>
+<translation id="232214647395863915">Crux'i otsing Crux'is</translation>
 <translation id="3034526003882782781">Kerimine ja suumimine on lubatud</translation>
 <translation id="3037177537145227281">Jälgite hinda</translation>
 <translation id="3037605927509011580">Ups, ebaõnn!</translation>
@@ -1429,7 +1429,7 @@ Hiljem maksmise valikute peitmiseks avage <ph name="BEGIN_LINK"/>makseseaded<ph 
 <translation id="3461824795358126837">Esiletõstja</translation>
 <translation id="3462200631372590220">Peida täpsemad üksikasjad</translation>
 <translation id="4022994569606205921"><ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, vajutage Crux'ilt selle lehe kohta küsimiseks sisestusklahvi</translation>
-<translation id="3465972433695735758">Sellele PDF-ile ei saa juurde pääseda. Tekst ekstraktitud, toimib Brave'i AI platvormil</translation>
+<translation id="3465972433695735758">Sellele PDF-ile ei saa juurde pääseda. Tekst ekstraktitud, toimib Crux'i AI platvormil</translation>
 <translation id="3468054117417088249"><ph name="TAB_SWITCH_SUFFIX"/>, praegu avatud, vajutage avatud vahelehe aktiveerimiseks tabeldusklahvi ja seejärel sisestusklahvi</translation>
 <translation id="3472469028191701821">Avaneb uuel vahelehel</translation>
 <translation id="1580571216315407285">Nupp Crux'is fontide kohandamine, aktiveerige nupp Crux'is fondi suuruste ja kirjatüüpide kohandamiseks</translation>
@@ -1599,7 +1599,7 @@ Hiljem maksmise valikute peitmiseks avage <ph name="BEGIN_LINK"/>makseseaded<ph 
 <translation id="3519972404343956940">Crux'i brauser ei nõua enam paroolide automaatseks täitmiseks teie sõrmejälge</translation>
 <translation id="3729811201279509483">Vahelehtede käsitsi lisamine</translation>
 <translation id="3732370487905329239">Hinnanguline kohaletoimetamise kuupäev</translation>
-<translation id="8656776619448807468">Brave’i brauser proovib rakenduses <ph name="APP_NAME"/> sisestada teie delikaatset teavet.</translation>
+<translation id="8656776619448807468">Crux’i brauser proovib rakenduses <ph name="APP_NAME"/> sisestada teie delikaatset teavet.</translation>
 <translation id="3738166223076830879">Teie brauserit haldab teie administraator.</translation>
 <translation id="3739842843727261045">Meeldivaks märkimine saadab tagasisidet, et need tulemused meeldivad teile</translation>
 <translation id="3740447166056383374">Enne kopeerimist on ülevaatus nõutav</translation>
@@ -1785,7 +1785,7 @@ Hiljem maksmise valikute peitmiseks avage <ph name="BEGIN_LINK"/>makseseaded<ph 
 <translation id="4059523390906550209">Vaadake lisateavet delikaatsete isikuandmete kaitse kohta</translation>
 <translation id="4060883793524802469">Eemalda tabelitest</translation>
 <translation id="4061573458783426621">Skannimist ei saa OneDrive'i salvestada</translation>
-<translation id="7022955130848497285">Brave soovib enne seadete muutmist teie isiku kinnitada.</translation>
+<translation id="7022955130848497285">Crux soovib enne seadete muutmist teie isiku kinnitada.</translation>
 <translation id="4067774859633143413">Vajutage Täisekraanilt väljumiseks ja allalaaditud faili(de) nägemiseks pikalt klahvi |<ph name="ACCELERATOR"/>|</translation>
 <translation id="4067947977115446013">Sobiva aadressi lisamine</translation>
 <translation id="4072486802667267160">Teie tellimuse töötlemisel ilmnes viga. Proovige uuesti.</translation>
@@ -2057,7 +2057,7 @@ Hiljem maksmise valikute peitmiseks avage <ph name="BEGIN_LINK"/>makseseaded<ph 
 <translation id="4506599922270137252">Võtke ühendust süsteemiadministraatoriga</translation>
 <translation id="4506763601327080673">Koosta liigenduse mustand</translation>
 <translation id="450710068430902550">Administraatoriga jagamine</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, vajutage selle lehe tõlkimiseks rakendusega Brave'i tõlge tabulaatorit ja siis sisestusklahvi</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, vajutage selle lehe tõlkimiseks rakendusega Crux'i tõlge tabulaatorit ja siis sisestusklahvi</translation>
 <translation id="4510703642214459906">Toimumiskoht</translation>
 <translation id="8858345265077415689">Kaardid ja aadressid pärinevad Crux'ist ning teie Crux'i kontolt (<ph name="ACCOUNT_EMAIL"/>). Neid saate hallata menüüs <ph name="BEGIN_LINK"/>Seaded<ph name="END_LINK"/>.</translation>
 <translation id="451601984112574365">Roheline 3</translation>
@@ -2271,7 +2271,7 @@ Hiljem maksmise valikute peitmiseks avage <ph name="BEGIN_LINK"/>makseseaded<ph 
 <translation id="4881808915112408168">24 × 31,5 tolli</translation>
 <translation id="4882314601499260499">Kasutajareegleid pole rakendatud. Kasutajareeglite lisamiseks peab teie organisatsioon <ph name="LINK_BEGIN"/>teie domeeni kinnitama<ph name="LINK_END"/>.</translation>
 <translation id="4885256590493466218">Makske kassas kaardiga <ph name="CARD_DETAIL"/></translation>
-<translation id="4300808005160908299">Brave’i brauser soovib enne seadete muutmist teie isiku kinnitada.</translation>
+<translation id="4300808005160908299">Crux’i brauser soovib enne seadete muutmist teie isiku kinnitada.</translation>
 <translation id="4887406273302438710">Kaitske paroole funktsiooniga Windows Hello</translation>
 <translation id="4887435305021446590">Ava Gmail</translation>
 <translation id="4887785555357166111">Salvesta videokaader</translation>
@@ -2340,7 +2340,7 @@ Hiljem maksmise valikute peitmiseks avage <ph name="BEGIN_LINK"/>makseseaded<ph 
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>, saidiotsingu ja oma vaikeotsingumootori haldamiseks vajutage tabulaatorit ning seejärel sisestusklahvi.</translation>
 <translation id="4996709766489151157">Täideti kontaktteave</translation>
 <translation id="4998950033665438990">Ühepoolne</translation>
-<translation id="2033688757301422080">Brave'i otsingu AI-režiim</translation>
+<translation id="2438159095029543373">Crux'i otsingu AI-režiim</translation>
 <translation id="5001338033791319371">Täisekraanilt väljumiseks ja allalaaditud failide kuvamiseks lohistage ülaosast alla ja puudutage nuppu Tagasi</translation>
 <translation id="5001526427543320409">Kolmanda osapoole küpsisefailid</translation>
 <translation id="5007344584818503324">Jagatud vahelehegruppide tegevus</translation>
@@ -2401,7 +2401,7 @@ Hiljem maksmise valikute peitmiseks avage <ph name="BEGIN_LINK"/>makseseaded<ph 
 <translation id="5089810972385038852">Osariik/Maakond</translation>
 <translation id="5093232627742069661">Z-kujuliselt volditud</translation>
 <translation id="5093417502834168387">Kas sisselogimisega on probleeme? Proovige mõnda muud võimalust</translation>
-<translation id="4906192414477726331">Server ei suutnud tõestada, et see on domeen <ph name="DOMAIN"/>, Brave ei usalda selle turvasertifikaati. Selle põhjuseks võib olla vale seadistus või ründaja, kes on sekkunud teie ühendusse.</translation>
+<translation id="4906192414477726331">Server ei suutnud tõestada, et see on domeen <ph name="DOMAIN"/>, Crux ei usalda selle turvasertifikaati. Selle põhjuseks võib olla vale seadistus või ründaja, kes on sekkunud teie ühendusse.</translation>
 <translation id="5096066272198024688">Teie teabe salvestamine…</translation>
 <translation id="5097099694988056070">Seadme statistika, näiteks protsessori/muutmälu kasutus</translation>
 <translation id="5097468150760963273">27 × 39 tolli</translation>
@@ -2419,7 +2419,7 @@ Hiljem maksmise valikute peitmiseks avage <ph name="BEGIN_LINK"/>makseseaded<ph 
 <translation id="5115232566827194440">Piirangutega hallatud külastajaseansi alistamine</translation>
 <translation id="5115563688576182185">(64-bitine)</translation>
 <translation id="5116015291385561204">Delikaatse teabe automaatselt täitmiseks isiku kinnitamine</translation>
-<translation id="2995025030822668865">Brave'i otsing külgpaneelil</translation>
+<translation id="6694370391229642074">Crux'i otsing külgpaneelil</translation>
 <translation id="5122786942953798871">Ümbrik (puuvill)</translation>
 <translation id="5123063207673082822">Nädalavahetus</translation>
 <translation id="5124797626438336458">Järelmaksu veakuva on avatud poolel kõrgusel.</translation>
@@ -2719,7 +2719,7 @@ Hiljem maksmise valikute peitmiseks avage <ph name="BEGIN_LINK"/>makseseaded<ph 
 <translation id="5610142619324316209">Kontrollige ühendust</translation>
 <translation id="5610807607761827392">Kaarte ja aadresse saate hallata menüüs <ph name="BEGIN_LINK"/>Seaded<ph name="END_LINK"/>.</translation>
 <translation id="5611398002774823980">Salvesta kontole</translation>
-<translation id="2012723355262040739">Tõlkige see leht rakendusega Brave'i tõlge</translation>
+<translation id="970639264920395051">Tõlkige see leht rakendusega Crux'i tõlge</translation>
 <translation id="5612720917913232150"><ph name="URL"/> soovib kasutada teie arvuti asukohta</translation>
 <translation id="5613117810542399920">Märkuste lisamine tehti uuesti</translation>
 <translation id="5613958591683399697">Küsige teenuselt <ph name="ENGINE_NAME"/></translation>
@@ -2877,7 +2877,7 @@ Hiljem maksmise valikute peitmiseks avage <ph name="BEGIN_LINK"/>makseseaded<ph 
 <translation id="6041757544816602030">Selleks et saaksite kasutada oma muudest seadmetest pärit ajalugu, kinnitage oma isik ning sünkroonige ajalugu ja vahelehed. Sünkroonimise saate seadetes igal ajal lõpetada. Crux võib Otsingut ja muid teenuseid teie ajaloo alusel isikupärastada.</translation>
 <translation id="5895138241574237353">Taaskäivitamine</translation>
 <translation id="5895187275912066135">Väljastamiskuupäev</translation>
-<translation id="3476147989326158506">Brave proovib kuvada delikaatset teavet.</translation>
+<translation id="3476147989326158506">Crux proovib kuvada delikaatset teavet.</translation>
 <translation id="5898767305816764989">Nupp Meeldib; vajutage sisestusklahvi, et esitada tagasiside, mille kohaselt <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/> meeldib teile</translation>
 <translation id="5901630391730855834">Kollane</translation>
 <translation id="5902204772823742902">Juhiloa turvaliselt Google Walletisse lisamine</translation>
@@ -3013,8 +3013,8 @@ Hiljem maksmise valikute peitmiseks avage <ph name="BEGIN_LINK"/>makseseaded<ph 
 <translation id="6107864469867367783"><ph name="USER_DISPLAY_NAME"/> muutis grupi nime</translation>
 <translation id="6107924765192360631">Lihtsalt alustage mõne sõna või esmase mustandiga, et saada kirjutamissoovitusi.</translation>
 <translation id="6108580855199168381">Serdi üksikasjad</translation>
-<translation id="5539282829066374332">Teie otsingumootor Braveis</translation>
-<translation id="1715537866439612181">Teie otsingud, parimad vasted ja nende lehe sisu saadetakse Brave'ile ning selle funktsiooni täiustamiseks võivad ülevaatajad neid näha.</translation>
+<translation id="5539282829066374332">Teie otsingumootor Cruxis</translation>
+<translation id="1715537866439612181">Teie otsingud, parimad vasted ja nende lehe sisu saadetakse Crux'ile ning selle funktsiooni täiustamiseks võivad ülevaatajad neid näha.</translation>
 <translation id="6111759749003439722">Saab küsida juurdepääsu selle seadme teistele rakendustele ja teenustele.</translation>
 <translation id="6116338172782435947">näha lõikelauale kopeeritud teksti ja kujutisi</translation>
 <translation id="2868380139519744269">Konto andmete haldamise nupp, aktiveerige see, et hallata, millist Crux’i teavet oma Crux’i kontole salvestate</translation>
@@ -3050,7 +3050,7 @@ Hiljem maksmise valikute peitmiseks avage <ph name="BEGIN_LINK"/>makseseaded<ph 
 <translation id="6165508094623778733">Lisateave</translation>
 <translation id="6167577165590485365">Viimane toomiskatse:</translation>
 <translation id="6171968084616623939">„<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>“ ei ole kehtiv väärtus.</translation>
-<translation id="1057223975912338979">Brave üritab teie isikut kinnitada, et teie makseteave sisestada.</translation>
+<translation id="1057223975912338979">Crux üritab teie isikut kinnitada, et teie makseteave sisestada.</translation>
 <translation id="6175423614837252320">Foto salvestati Google Drive’i</translation>
 <translation id="6176387967264100435">See hind on kõrge</translation>
 <translation id="6177128806592000436">Teie ühendus selle saidiga pole turvaline</translation>
@@ -3074,7 +3074,7 @@ Hiljem maksmise valikute peitmiseks avage <ph name="BEGIN_LINK"/>makseseaded<ph 
 <translation id="5409983246084597965">Kas eemaldada Cruxist aadress?</translation>
 <translation id="622039917539443112">Paralleelselt volditud</translation>
 <translation id="6221286101741304627">Vajutage täisekraanilt väljumiseks klahvi |<ph name="ACCELERATOR"/>|</translation>
-<translation id="5286511760116495417">Kas soovite selle kaardi salvestada oma Brave'i kontole?</translation>
+<translation id="5286511760116495417">Kas soovite selle kaardi salvestada oma Crux'i kontole?</translation>
 <translation id="6222527803348563979">Kirjapaber</translation>
 <translation id="62231116988543150">Saab installida veebirakendusi</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Crux'i seadetes oma juurdepääsetavuse tööriistade isikupärastamiseks vajutage tabulaatorit ja seejärel sisestusklahvi</translation>
@@ -3287,7 +3287,7 @@ Hiljem maksmise valikute peitmiseks avage <ph name="BEGIN_LINK"/>makseseaded<ph 
 <translation id="4826217201892043009">Nupp Makseviiside haldamine, aktiveerige nupp, et hallata Crux'i seadetes oma makseid ja krediitkaardi teavet</translation>
 <translation id="6569060085658103619">Vaatate laienduse lehte</translation>
 <translation id="6573200754375280815">Kaks auku paremal</translation>
-<translation id="2679746641101586196">Brave proovib rakenduses <ph name="APP_NAME"/> sisestada teie delikaatset teavet.</translation>
+<translation id="2679746641101586196">Crux proovib rakenduses <ph name="APP_NAME"/> sisestada teie delikaatset teavet.</translation>
 <translation id="6578434528542148658">Sobimatu laienduse ID.</translation>
 <translation id="6048680885549064377">Saidil, mida proovisite külastada, võivad ründajad installida kahjuliku tarkvara, mis varastab või kustutab näiteks teie paroolid, fotod, sõnumid või krediitkaardinumbrid. Crux soovitab tungivalt turvalisse keskkonda naasta. <ph name="BEGIN_LEARN_MORE_LINK"/>Lisateave selle hoiatuse kohta<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="6583309742916093092">Salvestatud Google Walletisse</translation>
@@ -3337,7 +3337,7 @@ Hiljem maksmise valikute peitmiseks avage <ph name="BEGIN_LINK"/>makseseaded<ph 
 <translation id="6670729408462528018">Galerii</translation>
 <translation id="6675846980676550611">AR ei ole lubatud</translation>
 <translation id="6677738644213083042">Lülitage sellele vahelehele</translation>
-<translation id="7691784300114873847">Brave'i brauser proovib täita teie parooli rakenduses <ph name="APP_NAME"/>.</translation>
+<translation id="7691784300114873847">Crux'i brauser proovib täita teie parooli rakenduses <ph name="APP_NAME"/>.</translation>
 <translation id="668132230070712111">Video salvestati Google Drive’i</translation>
 <translation id="6681790815630918386">CVC on salvestatud</translation>
 <translation id="6687230248707087982">Ümbrik (tavaline)</translation>
@@ -3406,7 +3406,7 @@ Hiljem maksmise valikute peitmiseks avage <ph name="BEGIN_LINK"/>makseseaded<ph 
 <translation id="6792631792628412749">Pääsuvõti • <ph name="PROVIDER_NAME"/></translation>
 <translation id="6793213097893210590">Papp</translation>
 <translation id="679355240208270552">Seda eiratakse, kuna vaikeotsing ei ole reegliga lubatud.</translation>
-<translation id="6794951432696553238">Kinnitage oma kaardid kiiremini, kasutades edaspidi funktsiooni Brave Hello</translation>
+<translation id="6794951432696553238">Kinnitage oma kaardid kiiremini, kasutades edaspidi funktsiooni Crux Hello</translation>
 <translation id="6798066466127540426">Loend ei sisalda kehtivat otsingupakkujat.</translation>
 <translation id="6798460514924505775">Ümbrik Chou 3</translation>
 <translation id="6799145206637008376">Selle virtuaalkaardi CVC täitmine</translation>
@@ -3864,7 +3864,7 @@ Lisateave:
 <translation id="7561202748196702434">isoleeritud režiimis sirvimine</translation>
 <translation id="7561784249784255101">DVD</translation>
 <translation id="7567204685887185387">Server ei suutnud tõestada, et see on domeen <ph name="DOMAIN"/>, selle turvasertifikaat võib olla väljastatud pettuse teel. Selle põhjuseks võib olla vale seadistus või ründaja, kes on sekkunud teie ühendusse.</translation>
-<translation id="8661288256654172117">Brave üritab rakenduses <ph name="APP_NAME"/> teie parooli sisestada.</translation>
+<translation id="8661288256654172117">Crux üritab rakenduses <ph name="APP_NAME"/> teie parooli sisestada.</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{Ühtegi}=1{1 vaheleht selles seadmes}other{# vahelehte selles seadmes}}</translation>
 <translation id="7569983096843329377">Must</translation>
 <translation id="7570524564113479209">ID-kaardi värskendamine Google Walletis</translation>
@@ -3880,7 +3880,7 @@ Lisateave:
 <translation id="7584287158780898016">Hinnajälgimise märguannete lubamine</translation>
 <translation id="7586676035079382730">Märguanded ei ole lubatud</translation>
 <translation id="7588707273764747927">Siirdamine</translation>
-<translation id="8492508688553753267">Teie Brave'i kontol võib olla teie <ph name="BEGIN_LINK_GAA"/>Gemini rakenduste tegevus<ph name="END_LINK_GAA"/></translation>
+<translation id="8492508688553753267">Teie Crux'i kontol võib olla teie <ph name="BEGIN_LINK_GAA"/>Gemini rakenduste tegevus<ph name="END_LINK_GAA"/></translation>
 <translation id="7591288787774558753">Kas jagada konfidentsiaalset sisu?</translation>
 <translation id="7591636454931265313"><ph name="EMBEDDED_URL"/> soovib ülataseme URL-il <ph name="TOP_LEVEL_URL"/> kasutada küpsisefaile ja saidi andmeid</translation>
 <translation id="7592362899630581445">Serveri sertifikaat rikub nime piiranguid.</translation>
@@ -4170,7 +4170,7 @@ Lisateave:
 <translation id="880462013002041973">Kiirelt uue Crux'i arvutustabeli loomine</translation>
 <translation id="8075898834294118863">Saidi seadete haldamine</translation>
 <translation id="8076492880354921740">Vahelehed</translation>
-<translation id="546884209099464360">Teie Brave'i kontol võib aadressil <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> olla muus vormis sirvimisajalugu, nt teie <ph name="BEGIN_LINK_GAA"/>Gemini rakenduste tegevus<ph name="END_LINK_GAA"/></translation>
+<translation id="546884209099464360">Teie Crux'i kontol võib aadressil <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> olla muus vormis sirvimisajalugu, nt teie <ph name="BEGIN_LINK_GAA"/>Gemini rakenduste tegevus<ph name="END_LINK_GAA"/></translation>
 <translation id="8077465698530018904">Eemalda valitud piirkond</translation>
 <translation id="8077669823243888800">Ümbrik Hiina nr 8</translation>
 <translation id="8078006011486731853">{0,plural, =1{Kas laadida üles konfidentsiaalne fail?}other{Kas laadida üles konfidentsiaalsed failid?}}</translation>
@@ -4239,7 +4239,7 @@ Lisateave:
 <translation id="8199437620497683918">Optiline andmekandja (läikega)</translation>
 <translation id="8202097416529803614">Tellimuse kokkuvõte</translation>
 <translation id="8202370299023114387">Konflikt</translation>
-<translation id="912225951896594871">Brave'i otsingu paneel</translation>
+<translation id="5927072140642075206">Crux'i otsingu paneel</translation>
 <translation id="8208363704094329105">300 × 400 mm</translation>
 <translation id="8208629719488976364">Sisu teie prinditavatel lehtedel ja printeri teave saadetakse analüüsiks Google Cloudile või kolmandatele osapooltele. Näiteks võidakse seda skannida tundlike andmete tuvastamiseks ja talletada teie ettevõtte eeskirjade alusel ja need võivad olla teie administraatorile nähtavad.</translation>
 <translation id="8210490490377416373">Valige reegli nimi</translation>
@@ -4349,7 +4349,7 @@ Lisateave:
 <translation id="8371841335382565017">Kuva ülekandmiseks seadmete loend</translation>
 <translation id="8371889962595521444">Kohandatud juursertifikaadid</translation>
 <translation id="8374636051559112948">Varieerub</translation>
-<translation id="2790916299775928255">Brave’i otsingu külgpaneel</translation>
+<translation id="3330264575743871593">Crux’i otsingu külgpaneel</translation>
 <translation id="8377507422902936905">Tellimused</translation>
 <translation id="837840316697671463">Kui te ei leia oma seadmest faili, otsige seda kohast <ph name="CLOUD_PROVIDER"/>.</translation>
 <translation id="8378714024927312812">Haldab teie organisatsioon</translation>
@@ -4398,7 +4398,7 @@ Lisateave:
 <translation id="8449155699563577224">17 × 24 tolli</translation>
 <translation id="8449836157089738489">Ava kõik uues vahelehegrupis</translation>
 <translation id="8451518040456311377">Isikut tõendavate dokumentide salvestamine ja nende teabe sisestamine</translation>
-<translation id="1785963607001474601">Teie administraator saab teha teie profiilil ja brauseris distantsilt muudatusi, analüüsida aruandluse kaudu brauseri teavet ning teha muid vajalikke ülesandeid. Selle seadme tegevusi võidakse hallata ka väljaspool Brave'i.  <ph name="BEGIN_LINK"/>Lisateave<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">Teie administraator saab teha teie profiilil ja brauseris distantsilt muudatusi, analüüsida aruandluse kaudu brauseri teavet ning teha muid vajalikke ülesandeid. Selle seadme tegevusi võidakse hallata ka väljaspool Crux'i.  <ph name="BEGIN_LINK"/>Lisateave<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">Alumine leht on suletud.</translation>
 <translation id="8456775115498700722">Saate nüüd kasutada oma <ph name="CARD_ISSUER_NAME"/> kaartide puhul automaattäidet, kuna teie <ph name="CARD_ISSUER_NAME"/> konto on Google Payga lingitud.</translation>
 <translation id="8457125768502047971">Määramata</translation>
@@ -4566,7 +4566,7 @@ Lisateave:
 <translation id="8776789089819232268">Kõik teie tellimused</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">Kui esitate täiustatud automaattäite taotluse, jagatakse teie kasutusandmeid, taotlusi ja lehe üksikasju Crux'iga, et täiustada automaattäite kasutuskogemust</translation>
-<translation id="514805123051954646">Nupp Tõlgi leht, aktiveerige nupp, et tõlkida see leht teenusega Brave'i tõlge</translation>
+<translation id="7291863172924635051">Nupp Tõlgi leht, aktiveerige nupp, et tõlkida see leht teenusega Crux'i tõlge</translation>
 <translation id="8790007591277257123">&amp;Kustuta uuesti</translation>
 <translation id="8790668801880409584">Reisiteabe salvestamine ja sisestamine.</translation>
 <translation id="8792272652220298572">Plast (läikega)</translation>
@@ -4730,7 +4730,7 @@ Lisateave:
 <translation id="9073799351042754113">Lülitasite turvahoiatused selle saidi puhul välja.</translation>
 <translation id="907426083053157749">Tootja <ph name="MANUFACTURER"/> telefon</translation>
 <translation id="9075717835386447447">Roosakasbeež 1</translation>
-<translation id="8582968438435503394">Soovituste pakkumiseks ja selle funktsiooni täiustamiseks jagatakse lehe URL-i ja sisu Brave'iga. Saate igal ajal meelt muuta ja lisateavet vaadata: <ph name="LEARN_MORE"/>.</translation>
+<translation id="8582968438435503394">Soovituste pakkumiseks ja selle funktsiooni täiustamiseks jagatakse lehe URL-i ja sisu Crux'iga. Saate igal ajal meelt muuta ja lisateavet vaadata: <ph name="LEARN_MORE"/>.</translation>
 <translation id="9078964945751709336">Vaja on rohkem teavet</translation>
 <translation id="9080712759204168376">Tellimuse kokkuvõte</translation>
 <translation id="908365381820697818">Nüüd saate leida ja täita teavet Gmailist ja mujalt</translation>
@@ -4790,11 +4790,11 @@ Lisateave:
 <translation id="9173995187295789444">Bluetoothi seadmete otsimine …</translation>
 <translation id="917450738466192189">Serveri sertifikaat on kehtetu.</translation>
 <translation id="9174917557437862841">Vahelehe vahetamise nupp, vajutage selle vahelehe aktiveerimiseks sisestusklahvi</translation>
-<translation id="9177283544810807743">Sellele PDF-ile ei saa juurde pääseda. Teksti ekstraktimine, toimib Brave'i AI platvormil.</translation>
+<translation id="9177283544810807743">Sellele PDF-ile ei saa juurde pääseda. Teksti ekstraktimine, toimib Crux'i AI platvormil.</translation>
 <translation id="3098241273721250508">Hallake oma maksete ja krediitkaardi teavet Crux'i seadetes</translation>
 <translation id="9179766227052716237">Teie organisatsioon ütleb: „<ph name="CUSTOM_MESSAGE"/>”</translation>
 <translation id="9179907736442194268">Saadetakse meiliteavitus, kui hind mõnel saidil langeb</translation>
-<translation id="9183302530794969518">Brave'i dokumendid</translation>
+<translation id="9183302530794969518">Crux'i dokumendid</translation>
 <translation id="9183425211371246419">Host <ph name="HOST_NAME"/> kasutab toetamata protokolli.</translation>
 <translation id="918454845714257218">Kontrollige <ph name="SIDE_OF_CARD"/> olevat koodi ja proovige uuesti</translation>
 <translation id="6899018320627979903">Nupp Määra Crux vaikebrauseriks, aktiveerige nupp, et määrata Crux süsteemi vaikebrauseriks</translation>
@@ -4842,7 +4842,7 @@ Lisateave:
 <translation id="824628489823658384">Pääsuvõti • Crux'i paroolihaldur</translation>
 <translation id="952165179818196872">Lisage <ph name="PROVIDER"/>, et maksta ilma rakendust vahetamata.</translation>
 <translation id="955429569736351433">VR on lubatud</translation>
-<translation id="5304496750543377984">Saate sellest reeglist loobuda <ph name="BEGIN_LINK"/>Brave'i sünkroonimisseadetes<ph name="END_LINK"/>.</translation>
+<translation id="6704202444804262781">Saate sellest reeglist loobuda <ph name="BEGIN_LINK"/>Crux'i sünkroonimisseadetes<ph name="END_LINK"/>.</translation>
 <translation id="95721182352849470">Kollane 2</translation>
 <translation id="958952958906914932">Rohkem vahelehti teistest seadmetest</translation>
 <translation id="961372935451193190">Vahelehed ja failid</translation>

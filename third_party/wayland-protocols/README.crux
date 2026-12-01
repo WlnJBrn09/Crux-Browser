@@ -1,0 +1,4 @@
+Name: wlr-protocols (virtual pointer)
+URL: https://gitlab.freedesktop.org/wlroots/wlr-protocols
+License: MIT (see copyright block in the XML)
+Files: wlr-virtual-pointer-unstable-v1.xml (interface version 2), unmodified.

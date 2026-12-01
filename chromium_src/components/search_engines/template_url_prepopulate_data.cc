@@ -7,7 +7,7 @@
 
 #include <vector>
 
-#include "brave/components/search_engines/brave_prepopulated_engines.h"
+#include "crux/components/search_engines/crux_prepopulated_engines.h"
 #include "components/search_engines/search_engines_pref_names.h"
 
 #define GetDataVersion GetDataVersion_ChromiumImpl
@@ -21,7 +21,7 @@
 namespace TemplateURLPrepopulateData {
 
 // Redefines function with the same name in Chromium. We need to account for
-// the version of Brave engines as well: kCurrentDataVersion is defined in
+// the version of Crux engines as well: kCurrentDataVersion is defined in
 // prepopulated_engines.json and is bumped every time the json file is
 // modified. Since we add our own engines we need to keep track of our
 // version as well and combine it with Chromium's version.
@@ -32,13 +32,13 @@ int GetDataVersion(PrefService* prefs) {
   if (prefs && prefs->HasPrefPath(prefs::kSearchProviderOverridesVersion)) {
     return data_version;
   }
-  return (data_version + kBraveCurrentDataVersion);
+  return (data_version + kCruxCurrentDataVersion);
 }
 
 // Chromium picks Google (if on the list, otherwise the first prepopulated on
-// the list). We should return the default engine by country, or Brave.
+// the list). We should return the default engine by country, or Crux.
 std::unique_ptr<TemplateURLData> GetPrepopulatedFallbackSearch(
-    BravePrepopulatedEngineID default_engine_id,
+    CruxPrepopulatedEngineID default_engine_id,
     PrefService& prefs,
     const std::vector<raw_ptr<const PrepopulatedEngine>>&
         regional_prepopulated_engines) {
@@ -48,19 +48,19 @@ std::unique_ptr<TemplateURLData> GetPrepopulatedFallbackSearch(
     return nullptr;
   }
 
-  std::unique_ptr<TemplateURLData> brave_engine;
+  std::unique_ptr<TemplateURLData> crux_engine;
   for (auto& engine : prepopulated_engines) {
     if (engine->prepopulate_id == static_cast<int>(default_engine_id)) {
       return std::move(engine);
     } else if (engine->prepopulate_id ==
-               TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE) {
-      brave_engine = std::move(engine);
+               TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX) {
+      crux_engine = std::move(engine);
     }
   }
 
-  // Default engine wasn't found, then return Brave, if found.
-  if (brave_engine) {
-    return brave_engine;
+  // Default engine wasn't found, then return Crux, if found.
+  if (crux_engine) {
+    return crux_engine;
   }
 
   // If all else fails, return the first engine on the list.

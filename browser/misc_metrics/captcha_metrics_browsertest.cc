@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/misc_metrics/captcha_metrics.h"
+#include "crux/browser/misc_metrics/captcha_metrics.h"
 
 #include <memory>
 #include <optional>
@@ -16,10 +16,10 @@
 #include "base/test/scoped_feature_list.h"
 #include "base/time/time.h"
 #include "base/values.h"
-#include "brave/browser/brave_browser_process.h"
-#include "brave/browser/misc_metrics/process_misc_metrics.h"
-#include "brave/components/misc_metrics/features.h"
-#include "brave/components/misc_metrics/pref_names.h"
+#include "crux/browser/crux_browser_process.h"
+#include "crux/browser/misc_metrics/process_misc_metrics.h"
+#include "crux/components/misc_metrics/features.h"
+#include "crux/components/misc_metrics/pref_names.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/page_load_metrics/page_load_metrics_initialize.h"
 #include "chrome/browser/profiles/profile.h"
@@ -163,7 +163,7 @@ class CaptchaMetricsBrowserTest : public CaptchaMetricsBrowserTestBase {
   void SetUpOnMainThread() override {
     CaptchaMetricsBrowserTestBase::SetUpOnMainThread();
     ASSERT_TRUE(
-        g_brave_browser_process->process_misc_metrics()->captcha_metrics());
+        g_crux_browser_process->process_misc_metrics()->captcha_metrics());
   }
 
   // P3A emits on a 24h wall-clock timer. Backdate the last-report pref so
@@ -171,7 +171,7 @@ class CaptchaMetricsBrowserTest : public CaptchaMetricsBrowserTestBase {
   void ReportPendingCounts() {
     g_browser_process->local_state()->SetTime(
         kMiscMetricsCaptchaLastRecordTime, base::Time::Now() - base::Days(1));
-    g_brave_browser_process->process_misc_metrics()
+    g_crux_browser_process->process_misc_metrics()
         ->captcha_metrics()
         ->MaybeReport();
   }
@@ -218,7 +218,7 @@ class CaptchaMetricsDisabledBrowserTest : public CaptchaMetricsBrowserTestBase {
 IN_PROC_BROWSER_TEST_F(CaptchaMetricsDisabledBrowserTest,
                        DoesNotCreateMetricsWhenDisabled) {
   EXPECT_FALSE(
-      g_brave_browser_process->process_misc_metrics()->captcha_metrics());
+      g_crux_browser_process->process_misc_metrics()->captcha_metrics());
 
   NavigateAndWaitForLoad(GoogleCaptchaUrl());
 

@@ -19,7 +19,7 @@ from components import cloud_storage
 
 from components.common_options import CommonOptions
 
-# Brave and Chromium update related-hosts.
+# Crux and Chromium update related-hosts.
 # Normally we don't need this in any WPR.
 _UPDATE_HOSTS = [
   'brave-core-ext.s3.brave.com',
@@ -134,7 +134,7 @@ def record_wpr(config: perf_config.PerfConfig, options: CommonOptions) -> bool:
   if len(config.runners) != 2:
     logging.warn(
       'Normally you need specify two runners to record wpr: '
-      + 'for Brave and Chromium'
+      + 'for Crux and Chromium'
     )
   options.do_report = False
   runable_configurations = perf_test_runner.PrepareBinariesAndDirectories(

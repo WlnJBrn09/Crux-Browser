@@ -7,7 +7,7 @@
 
 namespace infobars {
 
-void InfoBar::BraveSetTargetHeight(int height) {
+void InfoBar::CruxSetTargetHeight(int height) {
   target_height_ = height;
   height_ = animation_.CurrentValueBetween(0, target_height_);
 }

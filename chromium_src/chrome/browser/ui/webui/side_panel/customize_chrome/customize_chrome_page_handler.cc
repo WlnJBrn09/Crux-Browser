@@ -8,7 +8,7 @@
 #include "chrome/browser/ui/webui/side_panel/customize_chrome/customize_chrome_ui.h"
 
 #if defined(TOOLKIT_VIEWS)
-#include "brave/browser/ui/darker_theme/pref_names.h"
+#include "crux/browser/ui/darker_theme/pref_names.h"
 #endif  // defined(TOOLKIT_VIEWS)
 
 #define CustomizeChromePageHandler CustomizeChromePageHandler_Chromium
@@ -33,7 +33,7 @@ CustomizeChromePageHandler::CustomizeChromePageHandler(
                                           open_url_callback) {
 #if defined(TOOLKIT_VIEWS)
   pref_change_registrar_.Add(
-      darker_theme::prefs::kBraveDarkerMode,
+      darker_theme::prefs::kCruxDarkerMode,
       base::BindRepeating(
           &CustomizeChromePageHandler::NotifyUseDarkerThemeChanged,
           base::Unretained(this)));
@@ -54,7 +54,7 @@ void CustomizeChromePageHandler::GetUseDarkerTheme(
     GetUseDarkerThemeCallback callback) {
 #if defined(TOOLKIT_VIEWS)
   const bool use_darker_theme =
-      profile_->GetPrefs()->GetBoolean(darker_theme::prefs::kBraveDarkerMode);
+      profile_->GetPrefs()->GetBoolean(darker_theme::prefs::kCruxDarkerMode);
   std::move(callback).Run(use_darker_theme);
 #else
   std::move(callback).Run(false);
@@ -63,7 +63,7 @@ void CustomizeChromePageHandler::GetUseDarkerTheme(
 
 void CustomizeChromePageHandler::SetUseDarkerTheme(bool use_darker_theme) {
 #if defined(TOOLKIT_VIEWS)
-  profile_->GetPrefs()->SetBoolean(darker_theme::prefs::kBraveDarkerMode,
+  profile_->GetPrefs()->SetBoolean(darker_theme::prefs::kCruxDarkerMode,
                                    use_darker_theme);
 #endif  // defined(TOOLKIT_VIEWS)
 }
@@ -71,7 +71,7 @@ void CustomizeChromePageHandler::SetUseDarkerTheme(bool use_darker_theme) {
 #if defined(TOOLKIT_VIEWS)
 void CustomizeChromePageHandler::NotifyUseDarkerThemeChanged() {
   const bool use_darker_theme =
-      profile_->GetPrefs()->GetBoolean(darker_theme::prefs::kBraveDarkerMode);
+      profile_->GetPrefs()->GetBoolean(darker_theme::prefs::kCruxDarkerMode);
   page_->OnUseDarkerThemeChanged(use_darker_theme);
 }
 #endif  // defined(TOOLKIT_VIEWS)

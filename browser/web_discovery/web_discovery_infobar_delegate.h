@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_WEB_DISCOVERY_WEB_DISCOVERY_INFOBAR_DELEGATE_H_
-#define BRAVE_BROWSER_WEB_DISCOVERY_WEB_DISCOVERY_INFOBAR_DELEGATE_H_
+#ifndef CRUX_BROWSER_WEB_DISCOVERY_WEB_DISCOVERY_INFOBAR_DELEGATE_H_
+#define CRUX_BROWSER_WEB_DISCOVERY_WEB_DISCOVERY_INFOBAR_DELEGATE_H_
 
 #include "components/infobars/core/infobar_delegate.h"
 
@@ -30,4 +30,4 @@ class WebDiscoveryInfoBarDelegate : public infobars::InfoBarDelegate {
   raw_ptr<PrefService> prefs_ = nullptr;
 };
 
-#endif  // BRAVE_BROWSER_WEB_DISCOVERY_WEB_DISCOVERY_INFOBAR_DELEGATE_H_
+#endif  // CRUX_BROWSER_WEB_DISCOVERY_WEB_DISCOVERY_INFOBAR_DELEGATE_H_

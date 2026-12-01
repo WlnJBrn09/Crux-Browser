@@ -233,7 +233,7 @@ class Sweep:
         command = command.format(old=self._dump.old, new=self._dump.new)
         result = subprocess.run(
             shlex.split(command),
-            cwd=repository.brave.root,
+            cwd=repository.crux.root,
             capture_output=True,
             text=True,
             check=False,

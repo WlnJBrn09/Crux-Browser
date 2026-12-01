@@ -45,7 +45,7 @@ export function updateToolUseEventInHistory(
 type UIHandlerActions = Pick<
   Mojom.UntrustedUIHandlerInterface,
   | 'openSearchURL'
-  | 'openLearnMoreAboutBraveSearchWithLeo'
+  | 'openLearnMoreAboutCruxSearchWithLeo'
   | 'addTabToThumbnailTracker'
   | 'removeTabFromThumbnailTracker'
   | 'hasMemory'

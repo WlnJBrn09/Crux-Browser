@@ -3,94 +3,94 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/brave_ads/buildflags/buildflags.gni")
-import("//brave/components/brave_wallet/common/buildflags/buildflags.gni")
-import("//brave/components/tor/buildflags/buildflags.gni")
+import("//crux/components/crux_ads/buildflags/buildflags.gni")
+import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
+import("//crux/components/tor/buildflags/buildflags.gni")
 import("//build/config/features.gni")
 import("//extensions/buildflags/buildflags.gni")
 
-brave_browser_net_sources = [
-  "//brave/browser/net/brave_ad_block_csp_network_delegate_helper.cc",
-  "//brave/browser/net/brave_ad_block_csp_network_delegate_helper.h",
-  "//brave/browser/net/brave_ad_block_tp_network_delegate_helper.cc",
-  "//brave/browser/net/brave_ad_block_tp_network_delegate_helper.h",
-  "//brave/browser/net/brave_block_safebrowsing_urls.cc",
-  "//brave/browser/net/brave_block_safebrowsing_urls.h",
-  "//brave/browser/net/brave_common_static_redirect_network_delegate_helper.cc",
-  "//brave/browser/net/brave_common_static_redirect_network_delegate_helper.h",
-  "//brave/browser/net/brave_proxying_url_loader_factory.cc",
-  "//brave/browser/net/brave_proxying_url_loader_factory.h",
-  "//brave/browser/net/brave_proxying_web_socket.cc",
-  "//brave/browser/net/brave_proxying_web_socket.h",
-  "//brave/browser/net/brave_reduce_language_network_delegate_helper.cc",
-  "//brave/browser/net/brave_reduce_language_network_delegate_helper.h",
-  "//brave/browser/net/brave_request_handler.h",
-  "//brave/browser/net/brave_request_handler_impl.cc",
-  "//brave/browser/net/brave_request_handler_impl.h",
-  "//brave/browser/net/brave_service_key_network_delegate_helper.cc",
-  "//brave/browser/net/brave_service_key_network_delegate_helper.h",
-  "//brave/browser/net/brave_site_hacks_network_delegate_helper.cc",
-  "//brave/browser/net/brave_site_hacks_network_delegate_helper.h",
-  "//brave/browser/net/brave_speech_to_text_network_delegate_helper.cc",
-  "//brave/browser/net/brave_speech_to_text_network_delegate_helper.h",
-  "//brave/browser/net/brave_static_redirect_network_delegate_helper.cc",
-  "//brave/browser/net/brave_static_redirect_network_delegate_helper.h",
-  "//brave/browser/net/brave_stp_util.cc",
-  "//brave/browser/net/brave_stp_util.h",
-  "//brave/browser/net/brave_system_request_handler.cc",
-  "//brave/browser/net/brave_system_request_handler.h",
-  "//brave/browser/net/brave_user_agent_network_delegate_helper.cc",
-  "//brave/browser/net/brave_user_agent_network_delegate_helper.h",
-  "//brave/browser/net/global_privacy_control_network_delegate_helper.cc",
-  "//brave/browser/net/global_privacy_control_network_delegate_helper.h",
-  "//brave/browser/net/resource_context_data.cc",
-  "//brave/browser/net/resource_context_data.h",
-  "//brave/browser/net/url_context.cc",
-  "//brave/browser/net/url_context.h",
+crux_browser_net_sources = [
+  "//crux/browser/net/crux_ad_block_csp_network_delegate_helper.cc",
+  "//crux/browser/net/crux_ad_block_csp_network_delegate_helper.h",
+  "//crux/browser/net/crux_ad_block_tp_network_delegate_helper.cc",
+  "//crux/browser/net/crux_ad_block_tp_network_delegate_helper.h",
+  "//crux/browser/net/crux_block_safebrowsing_urls.cc",
+  "//crux/browser/net/crux_block_safebrowsing_urls.h",
+  "//crux/browser/net/crux_common_static_redirect_network_delegate_helper.cc",
+  "//crux/browser/net/crux_common_static_redirect_network_delegate_helper.h",
+  "//crux/browser/net/crux_proxying_url_loader_factory.cc",
+  "//crux/browser/net/crux_proxying_url_loader_factory.h",
+  "//crux/browser/net/crux_proxying_web_socket.cc",
+  "//crux/browser/net/crux_proxying_web_socket.h",
+  "//crux/browser/net/crux_reduce_language_network_delegate_helper.cc",
+  "//crux/browser/net/crux_reduce_language_network_delegate_helper.h",
+  "//crux/browser/net/crux_request_handler.h",
+  "//crux/browser/net/crux_request_handler_impl.cc",
+  "//crux/browser/net/crux_request_handler_impl.h",
+  "//crux/browser/net/crux_service_key_network_delegate_helper.cc",
+  "//crux/browser/net/crux_service_key_network_delegate_helper.h",
+  "//crux/browser/net/crux_site_hacks_network_delegate_helper.cc",
+  "//crux/browser/net/crux_site_hacks_network_delegate_helper.h",
+  "//crux/browser/net/crux_speech_to_text_network_delegate_helper.cc",
+  "//crux/browser/net/crux_speech_to_text_network_delegate_helper.h",
+  "//crux/browser/net/crux_static_redirect_network_delegate_helper.cc",
+  "//crux/browser/net/crux_static_redirect_network_delegate_helper.h",
+  "//crux/browser/net/crux_stp_util.cc",
+  "//crux/browser/net/crux_stp_util.h",
+  "//crux/browser/net/crux_system_request_handler.cc",
+  "//crux/browser/net/crux_system_request_handler.h",
+  "//crux/browser/net/crux_user_agent_network_delegate_helper.cc",
+  "//crux/browser/net/crux_user_agent_network_delegate_helper.h",
+  "//crux/browser/net/global_privacy_control_network_delegate_helper.cc",
+  "//crux/browser/net/global_privacy_control_network_delegate_helper.h",
+  "//crux/browser/net/resource_context_data.cc",
+  "//crux/browser/net/resource_context_data.h",
+  "//crux/browser/net/url_context.cc",
+  "//crux/browser/net/url_context.h",
 ]
 
-if (enable_brave_wallet) {
-  brave_browser_net_sources += [
-    "//brave/browser/net/decentralized_dns_network_delegate_helper.cc",
-    "//brave/browser/net/decentralized_dns_network_delegate_helper.h",
+if (enable_crux_wallet) {
+  crux_browser_net_sources += [
+    "//crux/browser/net/decentralized_dns_network_delegate_helper.cc",
+    "//crux/browser/net/decentralized_dns_network_delegate_helper.h",
   ]
 }
 
 if (enable_tor) {
-  brave_browser_net_sources += [
-    "//brave/browser/net/onion_origin_header_client.cc",
-    "//brave/browser/net/onion_origin_header_client.h",
+  crux_browser_net_sources += [
+    "//crux/browser/net/onion_origin_header_client.cc",
+    "//crux/browser/net/onion_origin_header_client.h",
   ]
 }
 
-brave_browser_net_deps = [
+crux_browser_net_deps = [
   "//base",
-  "//brave/app:brave_generated_resources_grit",
-  "//brave/brave_domains:urls",
-  "//brave/browser:browser_process",
-  "//brave/browser/profiles:util",
-  "//brave/common",
-  "//brave/components/brave_ads/buildflags",
-  "//brave/components/brave_component_updater/browser",
-  "//brave/components/brave_referrals/browser",
-  "//brave/components/brave_rewards/core",
-  "//brave/components/brave_rewards/core/buildflags",
-  "//brave/components/brave_search/common",
-  "//brave/components/brave_search/common/buildflags",
-  "//brave/components/brave_service_keys",
-  "//brave/components/brave_shields/content/browser",
-  "//brave/components/brave_shields/core/browser",
-  "//brave/components/brave_shields/core/common",
-  "//brave/components/brave_wallet/common/buildflags",
-  "//brave/components/constants",
-  "//brave/components/constants:brave_service_key_helper",
-  "//brave/components/geolocation",
-  "//brave/components/query_filter/browser",
-  "//brave/components/safebrowsing",
-  "//brave/components/speech_to_text",
-  "//brave/components/speech_to_text:buildflags",
-  "//brave/components/static_redirect_helper",
-  "//brave/components/update_client:buildflags",
+  "//crux/app:crux_generated_resources_grit",
+  "//crux/crux_domains:urls",
+  "//crux/browser:browser_process",
+  "//crux/browser/profiles:util",
+  "//crux/common",
+  "//crux/components/crux_ads/buildflags",
+  "//crux/components/crux_component_updater/browser",
+  "//crux/components/crux_referrals/browser",
+  "//crux/components/crux_rewards/core",
+  "//crux/components/crux_rewards/core/buildflags",
+  "//crux/components/crux_search/common",
+  "//crux/components/crux_search/common/buildflags",
+  "//crux/components/crux_service_keys",
+  "//crux/components/crux_shields/content/browser",
+  "//crux/components/crux_shields/core/browser",
+  "//crux/components/crux_shields/core/common",
+  "//crux/components/crux_wallet/common/buildflags",
+  "//crux/components/constants",
+  "//crux/components/constants:crux_service_key_helper",
+  "//crux/components/geolocation",
+  "//crux/components/query_filter/browser",
+  "//crux/components/safebrowsing",
+  "//crux/components/speech_to_text",
+  "//crux/components/speech_to_text:buildflags",
+  "//crux/components/static_redirect_helper",
+  "//crux/components/update_client:buildflags",
   "//chrome/browser:browser_process",
   "//chrome/browser/net",
   "//chrome/browser/profiles",
@@ -113,24 +113,24 @@ brave_browser_net_deps = [
   "//url",
 ]
 
-if (enable_brave_wallet) {
-  brave_browser_net_deps += [
-    "//brave/browser/brave_wallet",
-    "//brave/components/brave_wallet/browser",
-    "//brave/components/brave_wallet/common",
-    "//brave/components/brave_wallet/common:mojom",
-    "//brave/components/decentralized_dns/content",
-    "//brave/components/decentralized_dns/core",
+if (enable_crux_wallet) {
+  crux_browser_net_deps += [
+    "//crux/browser/crux_wallet",
+    "//crux/components/crux_wallet/browser",
+    "//crux/components/crux_wallet/common",
+    "//crux/components/crux_wallet/common:mojom",
+    "//crux/components/decentralized_dns/content",
+    "//crux/components/decentralized_dns/core",
   ]
 }
 
 if (enable_extensions) {
-  brave_browser_net_deps += [ "//extensions/common:common_constants" ]
+  crux_browser_net_deps += [ "//extensions/common:common_constants" ]
 }
 
-if (enable_brave_ads) {
-  brave_browser_net_sources += [
-    "//brave/browser/net/search_ads_header_network_delegate_helper.cc",
-    "//brave/browser/net/search_ads_header_network_delegate_helper.h",
+if (enable_crux_ads) {
+  crux_browser_net_sources += [
+    "//crux/browser/net/search_ads_header_network_delegate_helper.cc",
+    "//crux/browser/net/search_ads_header_network_delegate_helper.h",
   ]
 }

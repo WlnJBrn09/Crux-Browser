@@ -12,8 +12,8 @@ source_set("browser_test") {
   sources = [ "whats_new_browsertest.cc" ]
 
   deps = [
-    "//brave/browser/ui",
-    "//brave/components/l10n/common:test_support",
+    "//crux/browser/ui",
+    "//crux/components/l10n/common:test_support",
     "//chrome/browser",
     "//chrome/browser:browser_process",
     "//chrome/browser/profiles:profile",
@@ -29,8 +29,8 @@ source_set("unit_test") {
 
   deps = [
     "//base",
-    "//brave/browser/ui",
-    "//brave/components/l10n/common:test_support",
+    "//crux/browser/ui",
+    "//crux/components/l10n/common:test_support",
     "//chrome/browser",
     "//chrome/test:test_support",
     "//chrome/test/base:testing_browser_process",

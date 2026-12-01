@@ -26,7 +26,7 @@ void SimulatePollFailedNigoryNotReady(DataTypeSet requested_types,
 
 }  // namespace
 
-TEST_F(SyncSchedulerImplTest, BraveNoBackoffOnNigoriError) {
+TEST_F(SyncSchedulerImplTest, CruxNoBackoffOnNigoriError) {
   scheduler()->OnReceivedPollIntervalUpdate(base::Milliseconds(10));
   UseMockDelayProvider();  // Will cause test failure if backoff is initiated.
   EXPECT_CALL(*delay(), GetDelay).WillRepeatedly(Return(base::Milliseconds(0)));

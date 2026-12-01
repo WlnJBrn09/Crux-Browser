@@ -9,12 +9,12 @@
 
 namespace content {
 
-void ServiceWorkerContentSettingsProxyImpl::GetBraveShieldsSettings(
-    GetBraveShieldsSettingsCallback callback) {
+void ServiceWorkerContentSettingsProxyImpl::GetCruxShieldsSettings(
+    GetCruxShieldsSettingsCallback callback) {
   DCHECK_CURRENTLY_ON(BrowserThread::UI);
   // May be shutting down.
   if (!context_wrapper_->browser_context()) {
-    std::move(callback).Run(brave_shields::mojom::ShieldsSettings::New());
+    std::move(callback).Run(crux_shields::mojom::ShieldsSettings::New());
     return;
   }
   // Shields should also work in opaque origins.
@@ -25,7 +25,7 @@ void ServiceWorkerContentSettingsProxyImpl::GetBraveShieldsSettings(
     storage_partition_config = &storage_partition->GetConfig();
   }
   std::move(callback).Run(
-      GetContentClient()->browser()->WorkerGetBraveShieldSettings(
+      GetContentClient()->browser()->WorkerGetCruxShieldSettings(
           url, context_wrapper_->browser_context(), storage_partition_config));
 }
 

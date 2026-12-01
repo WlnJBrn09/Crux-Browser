@@ -1,0 +1,107 @@
+# Copyright (c) 2019 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/crux_ads/buildflags/buildflags.gni")
+import("//build/config/ui.gni")
+
+source_set("crux_search") {
+  sources = [
+    "backup_results_navigation_throttle.cc",
+    "backup_results_navigation_throttle.h",
+    "backup_results_service_factory.cc",
+    "backup_results_service_factory.h",
+    "backup_results_service_impl.cc",
+    "backup_results_service_impl.h",
+    "backup_results_view_manager.cc",
+    "backup_results_view_manager.h",
+  ]
+
+  deps = [
+    "//crux/browser/crux_shields",
+    "//crux/components/crux_search/browser",
+    "//crux/components/crux_search/common",
+    "//crux/components/crux_shields/core/browser",
+    "//chrome/browser:browser_process",
+    "//chrome/browser/content_extraction",
+    "//chrome/browser/content_settings",
+    "//chrome/browser/content_settings:content_settings_factory",
+    "//chrome/browser/profiles",
+    "//components/content_settings/browser",
+    "//components/keyed_service/core",
+    "//components/language/core/browser",
+    "//components/prefs",
+    "//content/public/browser",
+    "//services/network/public/cpp",
+    "//ui/compositor",
+    "//ui/gfx/geometry",
+  ]
+
+  if (is_android) {
+    deps += [
+      "//crux/android/java/org/chromium/chrome/browser/crux_search:jni_headers",
+      "//ui/android",
+    ]
+  } else if (is_mac) {
+    sources += [
+      "backup_results_window_mac.h",
+      "backup_results_window_mac.mm",
+    ]
+
+    deps += [ "//ui/gfx" ]
+
+    frameworks = [ "AppKit.framework" ]
+  } else if (use_aura) {
+    deps += [
+      "//ui/aura",
+      "//ui/base",
+    ]
+  }
+}
+
+source_set("unit_tests") {
+  testonly = true
+
+  sources = [ "backup_results_service_factory_unittest.cc" ]
+
+  deps = [
+    ":crux_search",
+    "//base",
+    "//crux/components/crux_search/browser",
+    "//chrome/test:test_support",
+    "//chrome/test/base:testing_browser_process",
+    "//content/test:test_support",
+    "//testing/gtest",
+  ]
+}
+
+if (!is_android) {
+  source_set("browser_tests") {
+    testonly = true
+
+    sources = [
+      "backup_results_service_browsertest.cc",
+      "crux_search_browsertest.cc",
+    ]
+
+    deps = [
+      ":crux_search",
+      "//base/test:test_support",
+      "//crux/components/crux_ads/buildflags",
+      "//crux/components/crux_rewards/core",
+      "//crux/components/crux_search/browser",
+      "//crux/components/crux_search/common",
+      "//chrome/browser/profiles:profile",
+      "//chrome/browser/search_engines",
+      "//chrome/test:test_support",
+      "//chrome/test:test_support_ui",
+      "//components/search_engines",
+      "//content/test:test_support",
+      "//net:test_support",
+      "//ui/gfx/geometry",
+    ]
+
+    defines = [ "HAS_OUT_OF_PROC_TEST_RUNNER" ]
+  }
+}

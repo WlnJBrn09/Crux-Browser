@@ -4,9 +4,9 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave blink public common deps.
+  - description: Add the Crux blink public common deps.
     add_literal_to_list:
       target: headers
       list_name: deps
-      literal: brave_blink_public_common_deps
-      import: //brave/third_party/blink/public/common/sources.gni
+      literal: crux_blink_public_common_deps
+      import: //crux/third_party/blink/public/common/sources.gni

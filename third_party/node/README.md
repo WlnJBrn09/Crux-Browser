@@ -1,13 +1,13 @@
 # third_party/node
 
-This directory provisions two separate things Brave's build depends on:
+This directory provisions two separate things Crux's build depends on:
 
 1. **The Node.js runtime** — the `node` binary (and `npm`) used to run the
    browser's build tooling.
 2. **npm-delivered build tools** — pinned CLI tools (currently `pnpm`) installed
    from npm into `node_modules/`.
 
-Both are downloaded from upstream, repackaged into tarballs, uploaded to Brave's
+Both are downloaded from upstream, repackaged into tarballs, uploaded to Crux's
 build-deps bucket, and pulled into each checkout during `gclient sync`. The
 tracked files here are the scripts and manifests that produce and pin those
 tarballs; the downloaded trees and generated tarballs are git-ignored (see the

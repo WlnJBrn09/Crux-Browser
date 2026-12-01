@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/skus/browser/skus_utils.h"
+#include "crux/components/skus/browser/skus_utils.h"
 
 #include <utility>
 
 #include "base/check.h"
 #include "base/notimplemented.h"
 #include "base/notreached.h"
-#include "brave/components/skus/browser/pref_names.h"
+#include "crux/components/skus/browser/pref_names.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/pref_service.h"
 #include "net/base/registry_controlled_domains/registry_controlled_domain.h"

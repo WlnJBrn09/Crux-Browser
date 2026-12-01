@@ -8,7 +8,7 @@ import fs from 'fs-extra'
 import os from 'node:os'
 import calculateFileChecksum from './calculateFileChecksum.js'
 
-const dirPrefixTmp = 'brave-browser-test-calculate-file-checksum-'
+const dirPrefixTmp = 'crux-browser-test-calculate-file-checksum-'
 const testFile1Name = 'file1'
 const testFile1InitialContent = 'this is a test'
 const encoding = 'utf8'

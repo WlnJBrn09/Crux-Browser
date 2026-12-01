@@ -4,9 +4,9 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave network service deps.
+  - description: Add the Crux network service deps.
     add_literal_to_list:
       target: network_service
       list_name: deps
-      literal: brave_services_network_deps
-      import: //brave/services/network/sources.gni
+      literal: crux_services_network_deps
+      import: //crux/services/network/sources.gni

@@ -17,7 +17,7 @@ substitutions:
       re_flags: [DOTALL]
       replace: |-
         \1
-        #if BUILDFLAG(ENABLE_BRAVE_TREE_TABS)
+        #if BUILDFLAG(ENABLE_CRUX_TREE_TABS)
               case TabCollection::Type::TREE_NODE:
                 break;
-        #endif  // BUILDFLAG(ENABLE_BRAVE_TREE_TABS)
+        #endif  // BUILDFLAG(ENABLE_CRUX_TREE_TABS)

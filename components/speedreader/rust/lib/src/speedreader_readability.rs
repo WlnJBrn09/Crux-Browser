@@ -12,7 +12,7 @@ use url::Url;
 use super::speedreader::*;
 
 chromium::import! {
-    "//brave/components/speedreader/rust/lib/src/readability:lib" as readability;
+    "//crux/components/speedreader/rust/lib/src/readability:lib" as readability;
 }
 
 use readability::{extractor, statistics};

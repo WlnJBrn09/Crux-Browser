@@ -5,6 +5,6 @@
 
 substitutions:
   - description: |
-      Load Brave's config, which registers the Brave sections this page shows.
+      Load Crux's config, which registers the Crux sections this page shows.
     add_import:
       entry: import '../br/config.js'

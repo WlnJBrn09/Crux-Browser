@@ -3,31 +3,31 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_SYNC_SERVICE_SYNC_SERVICE_IMPL_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_SYNC_SERVICE_SYNC_SERVICE_IMPL_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_SYNC_SERVICE_SYNC_SERVICE_IMPL_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_SYNC_SERVICE_SYNC_SERVICE_IMPL_H_
 
 #include "base/gtest_prod_util.h"
 #include "components/signin/public/identity_manager/identity_manager.h"
 #include "components/sync/engine/sync_engine_host.h"
 #include "components/sync/service/sync_service.h"
 
-#define BRAVE_SYNC_SERVICE_IMPL_H_                                             \
+#define CRUX_SYNC_SERVICE_IMPL_H_                                             \
  private:                                                                      \
-  friend class BraveSyncServiceImpl;                                           \
-  friend class BraveSyncServiceImplTest;                                       \
-  FRIEND_TEST_ALL_PREFIXES(BraveSyncServiceImplTest, OnSelfDeviceInfoDeleted); \
-  FRIEND_TEST_ALL_PREFIXES(BraveSyncServiceImplTest,                           \
+  friend class CruxSyncServiceImpl;                                           \
+  friend class CruxSyncServiceImplTest;                                       \
+  FRIEND_TEST_ALL_PREFIXES(CruxSyncServiceImplTest, OnSelfDeviceInfoDeleted); \
+  FRIEND_TEST_ALL_PREFIXES(CruxSyncServiceImplTest,                           \
                            PermanentlyDeleteAccount);                          \
-  FRIEND_TEST_ALL_PREFIXES(BraveSyncServiceImplTest,                           \
+  FRIEND_TEST_ALL_PREFIXES(CruxSyncServiceImplTest,                           \
                            OnAccountDeleted_FailureAndRetry);                  \
-  FRIEND_TEST_ALL_PREFIXES(BraveSyncServiceImplTest, JoinDeletedChain);        \
-  FRIEND_TEST_ALL_PREFIXES(BraveSyncServiceImplTest,                           \
+  FRIEND_TEST_ALL_PREFIXES(CruxSyncServiceImplTest, JoinDeletedChain);        \
+  FRIEND_TEST_ALL_PREFIXES(CruxSyncServiceImplTest,                           \
                            ForcedSetDecryptionPassphrase);                     \
   FRIEND_TEST_ALL_PREFIXES(                                                    \
-      BraveSyncServiceImplTest,                                                \
+      CruxSyncServiceImplTest,                                                \
       StopAndClearWithNotSignedInDoNotWipePrefsWhenIsInitializing);            \
   FRIEND_TEST_ALL_PREFIXES(                                                    \
-      BraveSyncServiceImplTest,                                                \
+      CruxSyncServiceImplTest,                                                \
       StopAndClearWithoutNotSignedInDoesWipePrefsWhenIsInitializing);
 
 #define GetUserActionableError(...)                       \
@@ -52,6 +52,6 @@
 #undef Initialize
 #undef StopAndClear
 
-#undef BRAVE_SYNC_SERVICE_IMPL_H_
+#undef CRUX_SYNC_SERVICE_IMPL_H_
 
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_SYNC_SERVICE_SYNC_SERVICE_IMPL_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_SYNC_SERVICE_SYNC_SERVICE_IMPL_H_

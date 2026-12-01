@@ -5,25 +5,25 @@
 
 substitutions:
   - description: |
-      Skip the startup check when Brave auto-update is disabled.
+      Skip the startup check when Crux auto-update is disabled.
 
       Fold the feature check into the first if's condition inside Start(),
       rather than hoisting it to the top of the function: `alive_ = true`
       (and the DCHECKs above it) must still run even when the feature is
-      disabled, per BraveExtensionAutoUpdateDisabledNextCheck in
+      disabled, per CruxExtensionAutoUpdateDisabledNextCheck in
       extension_updater_unittest.cc.
     regex:
       re_pattern: '(ExtensionUpdater::Start\(\) \{.*?if \()([^)]*)(\))'
       re_flags: [DOTALL]
       replace: |-
         \1\2 && base::FeatureList::IsEnabled(
-                extensions::features::kBraveAutoUpdateExtensions)\3
+                extensions::features::kCruxAutoUpdateExtensions)\3
 
   - description: |
-      Skip individual scheduled update checks when Brave auto-update is
+      Skip individual scheduled update checks when Crux auto-update is
       disabled.
     preempt_function_impl:
       function_name: ExtensionUpdater::NextCheck
       return_if: |-
         !base::FeatureList::IsEnabled(
-            extensions::features::kBraveAutoUpdateExtensions)
+            extensions::features::kCruxAutoUpdateExtensions)

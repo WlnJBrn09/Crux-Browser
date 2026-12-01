@@ -5,9 +5,9 @@
 
 substitutions:
   - description: |-
-      Register Brave's notification handlers.
+      Register Crux's notification handlers.
 
-      Brave Ads and Brave Wallet show notifications of their own types, which
+      Crux Ads and Crux Wallet show notifications of their own types, which
       need handlers alongside upstream's for every profile.
     regex:
       re_pattern:
@@ -16,4 +16,4 @@ substitutions:
       re_flags: [DOTALL]
       replace: |-
         \1
-            AddBraveNotificationHandlers(*this, *profile_);
+            AddCruxNotificationHandlers(*this, *profile_);

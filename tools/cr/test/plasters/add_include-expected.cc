@@ -7,7 +7,7 @@
 #include <memory>
 #include <vector>
 
-#include "brave/browser/autocomplete/brave_autocomplete_scheme_classifier.h"
+#include "crux/browser/autocomplete/crux_autocomplete_scheme_classifier.h"
 #include "chrome/browser/autocomplete/chrome_autocomplete_provider_client.h"
 #include "chrome/browser/autocomplete/chrome_autocomplete_scheme_classifier.h"
 #include "chrome/browser/profiles/profile.h"

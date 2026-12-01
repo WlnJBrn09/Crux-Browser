@@ -14,14 +14,14 @@
 #include "base/strings/string_number_conversions.h"
 #include "base/test/run_until.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
-#include "brave/browser/ui/tabs/brave_tab_strip_model.h"
-#include "brave/browser/ui/tabs/public/switches.h"
-#include "brave/browser/ui/tabs/tree_tab_model.h"
-#include "brave/browser/ui/views/tabs/tree_tab_view_utils.h"
-#include "brave/components/tabs/public/tree_tab_node.h"
-#include "brave/components/tabs/public/tree_tab_node_tab_collection.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/browser/ui/tabs/crux_tab_strip_model.h"
+#include "crux/browser/ui/tabs/public/switches.h"
+#include "crux/browser/ui/tabs/tree_tab_model.h"
+#include "crux/browser/ui/views/tabs/tree_tab_view_utils.h"
+#include "crux/components/tabs/public/tree_tab_node.h"
+#include "crux/components/tabs/public/tree_tab_node_tab_collection.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/tabs/features.h"
@@ -81,8 +81,8 @@ class UpstreamTreeTabsBrowserTest : public InProcessBrowserTest {
     ASSERT_TRUE(model().tree_model());
   }
 
-  BraveTabStripModel& model() {
-    return *static_cast<BraveTabStripModel*>(browser()->tab_strip_model());
+  CruxTabStripModel& model() {
+    return *static_cast<CruxTabStripModel*>(browser()->tab_strip_model());
   }
 
   BrowserView* browser_view() {
@@ -99,7 +99,7 @@ class UpstreamTreeTabsBrowserTest : public InProcessBrowserTest {
 
   void SetTreeTabsEnabled(bool enabled) {
     browser()->GetProfile()->GetPrefs()->SetBoolean(
-        brave_tabs::kTreeTabsEnabled, enabled);
+        crux_tabs::kTreeTabsEnabled, enabled);
   }
 
   // Adds a tab opened from the active tab, i.e. a child of the active tab.
@@ -239,7 +239,7 @@ class UpstreamTreeTabsBrowserTest : public InProcessBrowserTest {
   }
 
  private:
-  base::test::ScopedFeatureList feature_list_{tabs::kBraveTreeTab};
+  base::test::ScopedFeatureList feature_list_{tabs::kCruxTreeTab};
   gfx::AnimationTestApi::RenderModeResetter disable_animation_ =
       gfx::AnimationTestApi::SetRichAnimationRenderMode(
           gfx::Animation::RichAnimationRenderMode::FORCE_DISABLED);
@@ -247,10 +247,10 @@ class UpstreamTreeTabsBrowserTest : public InProcessBrowserTest {
 
 IN_PROC_BROWSER_TEST_F(UpstreamTreeTabsBrowserTest,
                        TreeIsBuiltWithUpstreamVerticalTabs) {
-  // Brave's own vertical tabs are off. Upstream's vertical tabs alone should
+  // Crux's own vertical tabs are off. Upstream's vertical tabs alone should
   // build the tree.
   EXPECT_FALSE(browser()->GetProfile()->GetPrefs()->GetBoolean(
-      brave_tabs::kVerticalTabsEnabled));
+      crux_tabs::kVerticalTabsEnabled));
   EXPECT_TRUE(model().tree_model());
 
   browser()->GetProfile()->GetPrefs()->SetBoolean(prefs::kVerticalTabsEnabled,
@@ -260,12 +260,12 @@ IN_PROC_BROWSER_TEST_F(UpstreamTreeTabsBrowserTest,
                                                   true);
   EXPECT_TRUE(model().tree_model());
 
-  // Toggling Brave's vertical tabs pref while upstream's is on keeps the tree.
+  // Toggling Crux's vertical tabs pref while upstream's is on keeps the tree.
   browser()->GetProfile()->GetPrefs()->SetBoolean(
-      brave_tabs::kVerticalTabsEnabled, true);
+      crux_tabs::kVerticalTabsEnabled, true);
   EXPECT_TRUE(model().tree_model());
   browser()->GetProfile()->GetPrefs()->SetBoolean(
-      brave_tabs::kVerticalTabsEnabled, false);
+      crux_tabs::kVerticalTabsEnabled, false);
   EXPECT_TRUE(model().tree_model());
 }
 

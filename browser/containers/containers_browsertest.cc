@@ -16,23 +16,23 @@
 #include "base/test/run_until.h"
 #include "base/test/test_future.h"
 #include "base/threading/thread_restrictions.h"
-#include "brave/browser/browsing_data/brave_clear_browsing_data.h"
-#include "brave/browser/containers/containers_service_factory.h"
-#include "brave/browser/containers/used_container_storage_partitions.h"
-#include "brave/browser/ui/browser_commands.h"
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
-#include "brave/browser/ui/views/tabs/brave_new_tab_button.h"
-#include "brave/browser/ui/views/tabs/brave_tab.h"
-#include "brave/components/containers/content/browser/storage_partition_utils.h"
-#include "brave/components/containers/core/browser/container_specifier.h"
-#include "brave/components/containers/core/browser/containers_service.h"
-#include "brave/components/containers/core/browser/containers_test_utils.h"
-#include "brave/components/containers/core/browser/prefs.h"
-#include "brave/components/containers/core/browser/temporary_container.h"
-#include "brave/components/containers/core/common/features.h"
-#include "brave/components/containers/core/common/switches.h"
-#include "brave/components/containers/core/mojom/containers.mojom.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/browsing_data/crux_clear_browsing_data.h"
+#include "crux/browser/containers/containers_service_factory.h"
+#include "crux/browser/containers/used_container_storage_partitions.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/browser/ui/views/tabs/crux_new_tab_button.h"
+#include "crux/browser/ui/views/tabs/crux_tab.h"
+#include "crux/components/containers/content/browser/storage_partition_utils.h"
+#include "crux/components/containers/core/browser/container_specifier.h"
+#include "crux/components/containers/core/browser/containers_service.h"
+#include "crux/components/containers/core/browser/containers_test_utils.h"
+#include "crux/components/containers/core/browser/prefs.h"
+#include "crux/components/containers/core/browser/temporary_container.h"
+#include "crux/components/containers/core/common/features.h"
+#include "crux/components/containers/core/common/switches.h"
+#include "crux/components/containers/core/mojom/containers.mojom.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/browser/browsing_data/chrome_browsing_data_remover_constants.h"
 #include "chrome/browser/prefs/session_startup_pref.h"
 #include "chrome/browser/profiles/profile.h"
@@ -193,7 +193,7 @@ class ContainersBrowserTest : public InProcessBrowserTest {
 
     // Register a request handler for serving test HTML content
     https_server_.AddDefaultHandlers(
-        base::FilePath(FILE_PATH_LITERAL("brave/test/data")));
+        base::FilePath(FILE_PATH_LITERAL("crux/test/data")));
 
     EXPECT_TRUE(https_server_.Start());
   }
@@ -370,14 +370,14 @@ class ContainersBrowserTest : public InProcessBrowserTest {
     return ContainersServiceFactory::GetForProfile(browser()->GetProfile());
   }
 
-  void SetBraveNewTabButtonSkipContainersContextMenuRunForTesting(
-      BraveNewTabButton* new_tab_button,
+  void SetCruxNewTabButtonSkipContainersContextMenuRunForTesting(
+      CruxNewTabButton* new_tab_button,
       bool skip) {
     new_tab_button->skip_containers_context_menu_runner_for_testing_ = true;
   }
 
-  bool BraveNewTabButtonHasPreparedContainersContextMenu(
-      BraveNewTabButton* new_tab_button) {
+  bool CruxNewTabButtonHasPreparedContainersContextMenu(
+      CruxNewTabButton* new_tab_button) {
     return new_tab_button->containers_context_menu_runner_ &&
            new_tab_button->containers_menu_model_;
   }
@@ -1041,7 +1041,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest, OpenUrlInContainer) {
   container->icon = containers::mojom::Icon::kWork;
   container->background_color = SK_ColorBLUE;
 
-  brave::OpenUrlInContainer(browser(), url, container);
+  crux::OpenUrlInContainer(browser(), url, container);
 
   // Verify a new tab was created
   EXPECT_EQ(2, browser()->tab_strip_model()->count());
@@ -1140,7 +1140,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
 
 IN_PROC_BROWSER_TEST_F(ContainersBrowserTest, TabTooltipShowsContainerName) {
   browser()->GetProfile()->GetPrefs()->SetInteger(
-      brave_tabs::kTabHoverMode, brave_tabs::TabHoverMode::TOOLTIP);
+      crux_tabs::kTabHoverMode, crux_tabs::TabHoverMode::TOOLTIP);
 
   const GURL url("https://a.test/simple.html");
 
@@ -1156,7 +1156,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest, TabTooltipShowsContainerName) {
   synced.push_back(container->Clone());
   SetContainersToPrefs(synced, *browser()->GetProfile()->GetPrefs());
 
-  brave::OpenUrlInContainer(browser(), url, container);
+  crux::OpenUrlInContainer(browser(), url, container);
   content::WebContents* web_contents =
       browser()->tab_strip_model()->GetActiveWebContents();
   ASSERT_TRUE(web_contents);
@@ -1166,12 +1166,12 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest, TabTooltipShowsContainerName) {
       static_cast<BrowserView*>(BrowserWindow::FromBrowser(browser()));
   TabStrip* tab_strip = browser_view->horizontal_tab_strip_for_testing();
   ASSERT_TRUE(tab_strip);
-  auto* brave_tab = views::AsViewClass<BraveTab>(
+  auto* crux_tab = views::AsViewClass<CruxTab>(
       tab_strip->tab_at(browser()->tab_strip_model()->active_index()));
-  ASSERT_TRUE(brave_tab);
+  ASSERT_TRUE(crux_tab);
 
   const std::u16string tooltip =
-      brave_tab->GetRenderedTooltipText(gfx::Point());
+      crux_tab->GetRenderedTooltipText(gfx::Point());
   EXPECT_NE(std::u16string::npos, tooltip.find(u"Tooltip Container"))
       << tooltip;
 }
@@ -1179,7 +1179,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest, TabTooltipShowsContainerName) {
 IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
                        TabTooltipDoesNotShowContainerNameOutsideContainer) {
   browser()->GetProfile()->GetPrefs()->SetInteger(
-      brave_tabs::kTabHoverMode, brave_tabs::TabHoverMode::TOOLTIP);
+      crux_tabs::kTabHoverMode, crux_tabs::TabHoverMode::TOOLTIP);
 
   const GURL url("https://a.test/simple.html");
   ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), url));
@@ -1188,12 +1188,12 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
       static_cast<BrowserView*>(BrowserWindow::FromBrowser(browser()));
   TabStrip* tab_strip = browser_view->horizontal_tab_strip_for_testing();
   ASSERT_TRUE(tab_strip);
-  auto* brave_tab = views::AsViewClass<BraveTab>(
+  auto* crux_tab = views::AsViewClass<CruxTab>(
       tab_strip->tab_at(browser()->tab_strip_model()->active_index()));
-  ASSERT_TRUE(brave_tab);
+  ASSERT_TRUE(crux_tab);
 
   const std::u16string tooltip =
-      brave_tab->GetRenderedTooltipText(gfx::Point());
+      crux_tab->GetRenderedTooltipText(gfx::Point());
   EXPECT_EQ(
       std::u16string::npos,
       tooltip.find(l10n_util::GetStringUTF16(IDS_TOOLTIP_TAB_IN_CONTAINER)));
@@ -1202,7 +1202,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
 IN_PROC_BROWSER_TEST_F(ContainersBrowserTest, HoverCardShowsContainerName) {
   ::test::TabHoverCardTestUtil tab_hover_card_test_util;  // Disables animation.
   browser()->GetProfile()->GetPrefs()->SetInteger(
-      brave_tabs::kTabHoverMode, brave_tabs::TabHoverMode::CARD);
+      crux_tabs::kTabHoverMode, crux_tabs::TabHoverMode::CARD);
 
   const GURL url("https://a.test/simple.html");
 
@@ -1218,7 +1218,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest, HoverCardShowsContainerName) {
   synced.push_back(container->Clone());
   SetContainersToPrefs(synced, *browser()->GetProfile()->GetPrefs());
 
-  brave::OpenUrlInContainer(browser(), url, container);
+  crux::OpenUrlInContainer(browser(), url, container);
   content::WebContents* web_contents =
       browser()->tab_strip_model()->GetActiveWebContents();
   ASSERT_TRUE(web_contents);
@@ -1241,7 +1241,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
                        HoverCardDoesNotShowContainerNameOutsideContainer) {
   ::test::TabHoverCardTestUtil tab_hover_card_test_util;  // Disables animation.
   browser()->GetProfile()->GetPrefs()->SetInteger(
-      brave_tabs::kTabHoverMode, brave_tabs::TabHoverMode::CARD);
+      crux_tabs::kTabHoverMode, crux_tabs::TabHoverMode::CARD);
 
   const GURL url("https://a.test/simple.html");
   ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), url));
@@ -1263,7 +1263,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
   const auto before_containers =
       GetLocallyUsedContainersFromPrefs(*browser()->GetProfile()->GetPrefs());
 
-  brave::CreateTemporaryContainerAndOpenUrl(browser(), url);
+  crux::CreateTemporaryContainerAndOpenUrl(browser(), url);
 
   EXPECT_EQ(2, browser()->tab_strip_model()->count());
   EXPECT_EQ(1, browser()->tab_strip_model()->active_index());
@@ -1338,7 +1338,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest, OpenTabUrlsInContainer) {
   container->icon = containers::mojom::Icon::kPersonal;
   container->background_color = SK_ColorRED;
 
-  brave::OpenTabUrlsInContainer(browser(), {tab_handle}, container);
+  crux::OpenTabUrlsInContainer(browser(), {tab_handle}, container);
 
   // Verify a new tab was created
   EXPECT_EQ(2, browser()->tab_strip_model()->count());
@@ -1438,7 +1438,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
   synced.push_back(container_unused.Clone());
   SetContainersToPrefs(synced, *browser()->GetProfile()->GetPrefs());
 
-  brave::OpenUrlInContainer(browser(), url, container_a);
+  crux::OpenUrlInContainer(browser(), url, container_a);
   EXPECT_EQ(2, browser()->tab_strip_model()->count());
 
   content::WebContents* web_contents_a =
@@ -1453,7 +1453,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
                               SetLocalStorageJS("test_key", "value_a")));
 
   // Open URL in second container
-  brave::OpenUrlInContainer(browser(), url, container_b);
+  crux::OpenUrlInContainer(browser(), url, container_b);
   EXPECT_EQ(3, browser()->tab_strip_model()->count());
 
   content::WebContents* web_contents_b =
@@ -1518,7 +1518,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
   container->icon = containers::mojom::Icon::kSocial;
   container->background_color = SK_ColorYELLOW;
 
-  brave::OpenUrlInContainer(browser(), url, container);
+  crux::OpenUrlInContainer(browser(), url, container);
   EXPECT_EQ(2, browser()->tab_strip_model()->count());
 
   content::WebContents* web_contents_1 =
@@ -1533,7 +1533,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
                               SetLocalStorageJS("shared_key", "shared_value")));
 
   // Open the same URL in the same container again
-  brave::OpenUrlInContainer(browser(), url, container);
+  crux::OpenUrlInContainer(browser(), url, container);
   EXPECT_EQ(3, browser()->tab_strip_model()->count());
 
   content::WebContents* web_contents_2 =
@@ -1586,7 +1586,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest, ShouldShowTabAccent) {
   container->icon = containers::mojom::Icon::kSocial;
   container->background_color = SK_ColorYELLOW;
 
-  brave::OpenUrlInContainer(browser(), url, container);
+  crux::OpenUrlInContainer(browser(), url, container);
   EXPECT_EQ(2, tab_strip_model->count());
 
   content::WebContents* contents_in_container =
@@ -1595,7 +1595,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest, ShouldShowTabAccent) {
   EXPECT_TRUE(content::WaitForLoadStop(contents_in_container));
 
   // The tab should show accent background
-  auto* tab_in_container = static_cast<BraveTab*>(
+  auto* tab_in_container = static_cast<CruxTab*>(
       tab_strip->tab_at(tab_strip_model->active_index()));
   EXPECT_TRUE(tab_strip->ShouldPaintTabAccent(tab_in_container));
 
@@ -1629,7 +1629,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest, SmallAccentIconViewVisibility) {
   container->icon = containers::mojom::Icon::kSocial;
   container->background_color = SK_ColorYELLOW;
 
-  brave::OpenUrlInContainer(browser(), url, container);
+  crux::OpenUrlInContainer(browser(), url, container);
   EXPECT_EQ(2, tab_strip_model->count());
 
   content::WebContents* contents_in_container =
@@ -1637,7 +1637,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest, SmallAccentIconViewVisibility) {
   ASSERT_TRUE(contents_in_container);
   EXPECT_TRUE(content::WaitForLoadStop(contents_in_container));
 
-  auto* tab_in_container = static_cast<BraveTab*>(
+  auto* tab_in_container = static_cast<CruxTab*>(
       tab_strip->tab_at(tab_strip_model->active_index()));
   ASSERT_TRUE(tab_strip->ShouldPaintTabAccent(tab_in_container));
 
@@ -1683,7 +1683,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
   container->icon = containers::mojom::Icon::kSocial;
   container->background_color = SK_ColorYELLOW;
 
-  brave::OpenUrlInContainer(browser(), url, container);
+  crux::OpenUrlInContainer(browser(), url, container);
   EXPECT_EQ(2, tab_strip_model->count());
 
   content::WebContents* contents_in_container =
@@ -1691,7 +1691,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
   ASSERT_TRUE(contents_in_container);
   EXPECT_TRUE(content::WaitForLoadStop(contents_in_container));
 
-  auto* tab_in_container = views::AsViewClass<BraveTab>(
+  auto* tab_in_container = views::AsViewClass<CruxTab>(
       tab_strip->tab_at(tab_strip_model->active_index()));
   ASSERT_TRUE(tab_strip->ShouldPaintTabAccent(tab_in_container));
 
@@ -1740,10 +1740,10 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
   container->name = "Accent Scroll Test Container";
   container->icon = containers::mojom::Icon::kSocial;
   container->background_color = SK_ColorYELLOW;
-  brave::OpenUrlInContainer(browser(), url, container);
+  crux::OpenUrlInContainer(browser(), url, container);
   EXPECT_EQ(2, tab_strip_model->count());
 
-  auto* tab_in_container = views::AsViewClass<BraveTab>(
+  auto* tab_in_container = views::AsViewClass<CruxTab>(
       tab_strip->tab_at(tab_strip_model->active_index()));
   ASSERT_TRUE(tab_strip->ShouldPaintTabAccent(tab_in_container));
   content::WebContents* contents_in_container =
@@ -1759,7 +1759,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
   // When the tab strip is scrollable, the small accent icon view should not
   // have a layer.
   browser()->GetProfile()->GetPrefs()->SetBoolean(
-      brave_tabs::kScrollableHorizontalTabStrip, true);
+      crux_tabs::kScrollableHorizontalTabStrip, true);
   views::test::RunScheduledLayout(tab_strip);
   EXPECT_FALSE(small_accent_view->layer());
 }
@@ -1850,7 +1850,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
   container->icon = containers::mojom::Icon::kSocial;
   container->background_color = SK_ColorYELLOW;
 
-  brave::OpenUrlInContainer(browser(), url, container);
+  crux::OpenUrlInContainer(browser(), url, container);
   EXPECT_EQ(2, tab_strip_model->count());
   EXPECT_TRUE(content::WaitForLoadStop(tab_strip_model->GetWebContentsAt(1)));
 
@@ -1893,7 +1893,7 @@ IN_PROC_BROWSER_TEST_F(
   container->icon = containers::mojom::Icon::kSocial;
   container->background_color = SK_ColorYELLOW;
 
-  brave::OpenUrlInContainer(browser(), url, container);
+  crux::OpenUrlInContainer(browser(), url, container);
   ASSERT_TRUE(content::WaitForLoadStop(
       browser()->tab_strip_model()->GetActiveWebContents()));
   RunScheduledLayouts();
@@ -2368,7 +2368,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
   synced.push_back(container.Clone());
   SetContainersToPrefs(synced, *browser()->GetProfile()->GetPrefs());
 
-  brave::OpenUrlInContainer(browser(), url, container);
+  crux::OpenUrlInContainer(browser(), url, container);
   content::WebContents* container_tab =
       browser()->tab_strip_model()->GetActiveWebContents();
   ASSERT_TRUE(container_tab);
@@ -2414,7 +2414,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
   // The storage directory should be empty because the container was deleted.
   EXPECT_TRUE(IsContainersStorageDirectoryEmpty());
 
-  brave::OpenUrlInContainer(browser(), url, container);
+  crux::OpenUrlInContainer(browser(), url, container);
   content::WebContents* reopened_tab =
       browser()->tab_strip_model()->GetActiveWebContents();
   ASSERT_TRUE(reopened_tab);
@@ -2645,7 +2645,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
 
   // ClearOnExit() blocks shutdown until its removal tasks are done, so nothing
   // may be left in the remover's queue once it returns.
-  content::BraveClearBrowsingData::ClearOnExit();
+  content::CruxClearBrowsingData::ClearOnExit();
   EXPECT_EQ(0u, browser()
                     ->GetProfile()
                     ->GetBrowsingDataRemover()
@@ -2690,7 +2690,7 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
 }
 
 IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
-                       BraveNewTabButtonShowContextMenuForContainers) {
+                       CruxNewTabButtonShowContextMenuForContainers) {
   std::vector<mojom::ContainerPtr> synced;
   synced.push_back(mojom::Container::New(kTestContainerId, "Test",
                                          mojom::Icon::kWork, SK_ColorRED));
@@ -2703,16 +2703,16 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
       views::AsViewClass<HorizontalTabStripRegionView>(
           browser_view->tab_strip_view());
   ASSERT_TRUE(horizontal_tab_strip_region);
-  auto* new_tab = views::AsViewClass<BraveNewTabButton>(
+  auto* new_tab = views::AsViewClass<CruxNewTabButton>(
       horizontal_tab_strip_region->new_tab_button());
   ASSERT_TRUE(new_tab);
 
   // MenuRunner::RunMenuAt blocks until the menu closes; skip it for the test
   // and only assert that the containers menu path built model and runner.
-  SetBraveNewTabButtonSkipContainersContextMenuRunForTesting(new_tab, true);
+  SetCruxNewTabButtonSkipContainersContextMenuRunForTesting(new_tab, true);
   new_tab->ShowContextMenuForViewImpl(new_tab, gfx::Point(0, 0),
                                       ui::mojom::MenuSourceType::kMouse);
-  EXPECT_TRUE(BraveNewTabButtonHasPreparedContainersContextMenu(new_tab));
+  EXPECT_TRUE(CruxNewTabButtonHasPreparedContainersContextMenu(new_tab));
 
   // Repeating the same test in order to make it sure that there is no dangling
   // reference problems
@@ -2792,10 +2792,10 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest, ZoomSharedAcrossContainers) {
       content::HostZoomMap::GetZoomLevel(container_b), kZoomLevel));
 }
 
-class BraveNewTabButtonContainersFeatureDisabledBrowserTest
+class CruxNewTabButtonContainersFeatureDisabledBrowserTest
     : public ContainersBrowserTest {
  public:
-  BraveNewTabButtonContainersFeatureDisabledBrowserTest() {
+  CruxNewTabButtonContainersFeatureDisabledBrowserTest() {
     feature_list_override_.InitAndDisableFeature(features::kContainers);
   }
 
@@ -2804,8 +2804,8 @@ class BraveNewTabButtonContainersFeatureDisabledBrowserTest
 };
 
 IN_PROC_BROWSER_TEST_F(
-    BraveNewTabButtonContainersFeatureDisabledBrowserTest,
-    BraveNewTabButtonShowContextMenuFallsBackWhenContainersDisabled) {
+    CruxNewTabButtonContainersFeatureDisabledBrowserTest,
+    CruxNewTabButtonShowContextMenuFallsBackWhenContainersDisabled) {
   BrowserView* const browser_view =
       BrowserView::GetBrowserViewForBrowser(browser());
   ASSERT_TRUE(browser_view);
@@ -2813,15 +2813,15 @@ IN_PROC_BROWSER_TEST_F(
       views::AsViewClass<HorizontalTabStripRegionView>(
           browser_view->tab_strip_view());
   ASSERT_TRUE(horizontal_tab_strip_region);
-  auto* new_tab = views::AsViewClass<BraveNewTabButton>(
+  auto* new_tab = views::AsViewClass<CruxNewTabButton>(
       horizontal_tab_strip_region->new_tab_button());
   ASSERT_TRUE(new_tab);
 
   // MenuRunner::RunMenuAt blocks until the menu closes; skip it for the test
-  SetBraveNewTabButtonSkipContainersContextMenuRunForTesting(new_tab, true);
+  SetCruxNewTabButtonSkipContainersContextMenuRunForTesting(new_tab, true);
   new_tab->ShowContextMenuForViewImpl(new_tab, gfx::Point(0, 0),
                                       ui::mojom::MenuSourceType::kMouse);
-  EXPECT_FALSE(BraveNewTabButtonHasPreparedContainersContextMenu(new_tab));
+  EXPECT_FALSE(CruxNewTabButtonHasPreparedContainersContextMenu(new_tab));
 }
 
 // Pinned tabs are restored from prefs on startup. Session restore must stay off
@@ -3411,10 +3411,10 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
       views::AsViewClass<HorizontalTabStripRegionView>(
           browser_view->tab_strip_view());
   ASSERT_TRUE(horizontal_tab_strip_region);
-  auto* new_tab = views::AsViewClass<BraveNewTabButton>(
+  auto* new_tab = views::AsViewClass<CruxNewTabButton>(
       horizontal_tab_strip_region->new_tab_button());
   ASSERT_TRUE(new_tab);
-  SetBraveNewTabButtonSkipContainersContextMenuRunForTesting(new_tab, true);
+  SetCruxNewTabButtonSkipContainersContextMenuRunForTesting(new_tab, true);
 
   const ui::MouseEvent click(ui::EventType::kMousePressed, gfx::PointF(),
                              gfx::PointF(), ui::EventTimeForNow(),
@@ -3425,14 +3425,14 @@ IN_PROC_BROWSER_TEST_F(ContainersBrowserTest,
   const int tab_count = browser()->tab_strip_model()->count();
   views::test::ButtonTestApi(new_tab).NotifyClick(click);
   EXPECT_EQ(tab_count + 1, browser()->tab_strip_model()->count());
-  EXPECT_FALSE(BraveNewTabButtonHasPreparedContainersContextMenu(new_tab));
+  EXPECT_FALSE(CruxNewTabButtonHasPreparedContainersContextMenu(new_tab));
 
   // With "ask every time" a click prepares the container menu instead.
   SetNewTabTargetToPrefs(mojom::NewTabTarget::NewAskEachTime(true),
                          *browser()->GetProfile()->GetPrefs());
   views::test::ButtonTestApi(new_tab).NotifyClick(click);
   EXPECT_EQ(tab_count + 1, browser()->tab_strip_model()->count());
-  EXPECT_TRUE(BraveNewTabButtonHasPreparedContainersContextMenu(new_tab));
+  EXPECT_TRUE(CruxNewTabButtonHasPreparedContainersContextMenu(new_tab));
 
   // The keyboard shortcut is unaffected: a plain tab, no container.
   content::WebContents& shortcut_tab =

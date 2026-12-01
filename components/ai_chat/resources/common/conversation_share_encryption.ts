@@ -86,7 +86,7 @@ export interface EncryptedShare {
 
 /**
  * Compresses and encrypts `plaintext` with a freshly generated AES-GCM key so
- * it can be shared via the Brave sharing server without the server being able
+ * it can be shared via the Crux sharing server without the server being able
  * to read it. The returned ciphertext is uploaded to the server; the key is
  * only ever placed in the URL fragment. See the `decryptShare` viewer routine
  * for the inverse operation this must remain compatible with.

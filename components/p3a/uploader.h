@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_P3A_UPLOADER_H_
-#define BRAVE_COMPONENTS_P3A_UPLOADER_H_
+#ifndef CRUX_COMPONENTS_P3A_UPLOADER_H_
+#define CRUX_COMPONENTS_P3A_UPLOADER_H_
 
 #include <memory>
 #include <string>
@@ -12,7 +12,7 @@
 #include "base/containers/flat_map.h"
 #include "base/functional/callback.h"
 #include "base/memory/raw_ptr.h"
-#include "brave/components/p3a/metric_log_type.h"
+#include "crux/components/p3a/metric_log_type.h"
 
 namespace network {
 class SharedURLLoaderFactory;
@@ -30,7 +30,7 @@ inline constexpr char kP3ACreativeUploadType[] = "p3a_creative";
 
 struct P3AConfig;
 
-// Handles uploading of JSON and Constellation metrics to Brave servers.
+// Handles uploading of JSON and Constellation metrics to Crux servers.
 // The endpoint used may differ depending on whether the measurement
 // is P3A, NTP-SI P3A as well as whether it is in JSON or Constellation
 // format.
@@ -71,4 +71,4 @@ class Uploader {
 
 }  // namespace p3a
 
-#endif  // BRAVE_COMPONENTS_P3A_UPLOADER_H_
+#endif  // CRUX_COMPONENTS_P3A_UPLOADER_H_

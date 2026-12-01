@@ -3,19 +3,19 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/views/page_action/wayback_machine_page_action_controller.h"
+#include "crux/browser/ui/views/page_action/wayback_machine_page_action_controller.h"
 
 #include <memory>
 #include <utility>
 
 #include "base/feature_list.h"
 #include "base/functional/bind.h"
-#include "brave/browser/ui/color/brave_color_id.h"
-#include "brave/browser/ui/views/page_action/wayback_machine_bubble_view.h"
-#include "brave/components/brave_wayback_machine/brave_wayback_machine_tab_helper.h"
-#include "brave/components/brave_wayback_machine/brave_wayback_machine_utils.h"
-#include "brave/components/brave_wayback_machine/features.h"
-#include "brave/components/vector_icons/vector_icons.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/browser/ui/views/page_action/wayback_machine_bubble_view.h"
+#include "crux/components/crux_wayback_machine/crux_wayback_machine_tab_helper.h"
+#include "crux/components/crux_wayback_machine/crux_wayback_machine_utils.h"
+#include "crux/components/crux_wayback_machine/features.h"
+#include "crux/components/vector_icons/vector_icons.h"
 #include "chrome/browser/ui/actions/chrome_action_id.h"
 #include "chrome/browser/ui/browser_actions.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
@@ -157,7 +157,7 @@ void WaybackMachinePageActionController::ShowBubble(actions::ActionItem* item,
     return;
   }
 
-  auto* tab_helper = BraveWaybackMachineTabHelper::From(&tab_.get());
+  auto* tab_helper = CruxWaybackMachineTabHelper::From(&tab_.get());
   if (!tab_helper) {
     return;
   }
@@ -185,7 +185,7 @@ void WaybackMachinePageActionController::ShowBubble(actions::ActionItem* item,
 
 void WaybackMachinePageActionController::MaybeAutoShowBubble() {
   if (!base::FeatureList::IsEnabled(
-          brave_wayback_machine::features::kWaybackMachineAutoShowBubble)) {
+          crux_wayback_machine::features::kWaybackMachineAutoShowBubble)) {
     return;
   }
   if (!tab_->IsActivated()) {
@@ -219,7 +219,7 @@ void WaybackMachinePageActionController::AttachToTabHelper(
   if (!contents) {
     return;
   }
-  auto* tab_helper = BraveWaybackMachineTabHelper::From(&tab_.get());
+  auto* tab_helper = CruxWaybackMachineTabHelper::From(&tab_.get());
   if (!tab_helper) {
     return;
   }
@@ -242,7 +242,7 @@ void WaybackMachinePageActionController::UpdatePageAction(
     return;
   }
 
-  auto* tab_helper = BraveWaybackMachineTabHelper::From(&tab_.get());
+  auto* tab_helper = CruxWaybackMachineTabHelper::From(&tab_.get());
   if (!tab_helper) {
     page_action_controller_->Hide(kActionShowWaybackMachine);
     return;

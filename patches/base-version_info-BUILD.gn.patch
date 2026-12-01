@@ -1,20 +1,19 @@
 diff --git a/base/version_info/BUILD.gn b/base/version_info/BUILD.gn
-index 96937eddc05602917e3e9988959f1feee46b831c..a7dec39ba5343189ea44888a8a2b5c00ebcfa2d0 100644
+index 96937eddc05602917e3e9988959f1feee46b831c..ae61f94492db90f67176d186a7a4570361801d13 100644
 --- a/base/version_info/BUILD.gn
 +++ b/base/version_info/BUILD.gn
-@@ -15,6 +15,7 @@ static_library("version_info") {
- 
+@@ -16,12 +16,14 @@ static_library("version_info") {
    deps = [
      "//base:sanitizer_buildflags",
-+    "//brave/components/version_info",
      "//build:branding_buildflags",
++    "//crux/components/version_info",
    ]
  
-@@ -22,6 +23,7 @@ static_library("version_info") {
+   public_deps = [
      ":generate_version_info",
      "//base",
    ]
-+  configs += [ "//brave/build:version" ]
++  configs += [ "//crux/build:version" ]
  }
  
  static_library("version_string") {

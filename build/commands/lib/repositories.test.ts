@@ -18,14 +18,14 @@ import {
 jest.mock('./config.ts', () => ({
   __esModule: true,
   default: {
-    braveCoreDir: path.join('/workspace', 'src', 'brave'),
+    cruxCoreDir: path.join('/workspace', 'src', 'crux'),
     srcDir: path.join('/workspace', 'src'),
   },
 }))
 
 const filePath = 'patches/.repositories.cfg'
 
-// A list shaped like brave-core's own, for the resolution tests.
+// A list shaped like crux-core's own, for the resolution tests.
 const repositories = (...relativePaths: string[]): PatchedRepository[] =>
   relativePaths.map((relativePath) => ({
     label: `//${relativePath}`,
@@ -117,12 +117,12 @@ describe('parsePatchedRepositories', () => {
     ).toThrow(`${filePath}:3:`)
   })
 
-  it('accepts brave-core’s own repositories file', () => {
+  it('accepts crux-core’s own repositories file', () => {
     // The real file has to parse, or neither this tool nor plaster can run.
     const realPath = path.join(
       rootDir,
       'src',
-      'brave',
+      'crux',
       'patches',
       '.repositories.cfg',
     )
@@ -153,13 +153,13 @@ describe('getPatchedRepositories', () => {
       {
         label: '//',
         path: path.join('/workspace', 'src'),
-        patchDir: path.join('/workspace', 'src', 'brave', 'patches'),
+        patchDir: path.join('/workspace', 'src', 'crux', 'patches'),
         isChromium: true,
       },
       {
         label: '//v8',
         path: path.join('/workspace', 'src', 'v8'),
-        patchDir: path.join('/workspace', 'src', 'brave', 'patches', 'v8'),
+        patchDir: path.join('/workspace', 'src', 'crux', 'patches', 'v8'),
         isChromium: false,
       },
       {
@@ -174,7 +174,7 @@ describe('getPatchedRepositories', () => {
         patchDir: path.join(
           '/workspace',
           'src',
-          'brave',
+          'crux',
           'patches',
           'third_party',
           'devtools-frontend',
@@ -187,7 +187,7 @@ describe('getPatchedRepositories', () => {
 
   it('reads the file next to the patches it describes', () => {
     expect(getRepositoriesFilePath()).toBe(
-      path.join('/workspace', 'src', 'brave', 'patches', '.repositories.cfg'),
+      path.join('/workspace', 'src', 'crux', 'patches', '.repositories.cfg'),
     )
   })
 })

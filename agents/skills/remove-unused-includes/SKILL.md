@@ -1,7 +1,7 @@
 ---
 name: remove-unused-includes
 description:
-  'Find and safely remove unused #includes from Brave .cc files with
+  'Find and safely remove unused #includes from Crux .cc files with
   clang-include-cleaner, keeping includes needed on other platforms and
   verifying the result with a build. Triggers on: remove unused includes, clean
   up includes, include-cleaner.'
@@ -12,7 +12,7 @@ argument-hint: '[folder ...]'
 
 Ported from Chromium's `//agents/skills/remove-unused-includes`. The upstream
 script analyses and compiles one file at a time, which does not scale to the
-Brave tree, and it trusts clang-include-cleaner more than is safe for Brave.
+Crux tree, and it trusts clang-include-cleaner more than is safe for Crux.
 `remove_unused_includes.py` in this directory runs the same tool in resumable
 stages:
 
@@ -41,9 +41,9 @@ stages:
 
 ## Steps
 
-The script lives at `agents/skills/remove-unused-includes/` under `src/brave`.
-Run it from `src/brave`. All state (database, plan, logs, backups) lives in
-`--work-dir`, which defaults to `$TMPDIR/brave_remove_unused_includes`. Use a
+The script lives at `agents/skills/remove-unused-includes/` under `src/crux`.
+Run it from `src/crux`. All state (database, plan, logs, backups) lives in
+`--work-dir`, which defaults to `$TMPDIR/crux_remove_unused_includes`. Use a
 fresh work directory for each run.
 
 ### 1. Analyse
@@ -56,7 +56,7 @@ python3 agents/skills/remove-unused-includes/remove_unused_includes.py analyze \
 
 `--branch` limits the analysis to files changed since the merge-base with
 `--base` (default `origin/master`), including uncommitted changes. Without
-`--folder`, the whole Brave tree is analysed. That takes roughly 15 minutes for
+`--folder`, the whole Crux tree is analysed. That takes roughly 15 minutes for
 about 4000 files on a large machine. The first run generates the compilation
 database from `out/<config>`. Pass `--regenerate-compdb` if the build directory
 has changed since then. Files that were already analysed are cached, so an
@@ -81,7 +81,7 @@ python3 agents/skills/remove-unused-includes/remove_unused_includes.py verify \
   --build-arg=--gn=<arg>:<value> ...
 ```
 
-This runs `pnpm run build <config> --ignore_compile_failure --target=brave:all`
+This runs `pnpm run build <config> --ignore_compile_failure --target=crux:all`
 until the build is clean. Pass the same `--gn` flags the build directory was
 generated with, or the build regenerates it with different arguments. Logs are
 saved as `build<N>.log` in the work directory. If a failure is outside the

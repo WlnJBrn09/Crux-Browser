@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_NET_RESOURCE_CONTEXT_DATA_H_
-#define BRAVE_BROWSER_NET_RESOURCE_CONTEXT_DATA_H_
+#ifndef CRUX_BROWSER_NET_RESOURCE_CONTEXT_DATA_H_
+#define CRUX_BROWSER_NET_RESOURCE_CONTEXT_DATA_H_
 
 #include <cstdint>
 #include <memory>
@@ -26,11 +26,11 @@
 #include "url/origin.h"
 
 template <template <typename> class T>
-class BraveProxyingURLLoaderFactory;
+class CruxProxyingURLLoaderFactory;
 template <template <typename> class T>
-class BraveProxyingWebSocket;
+class CruxProxyingWebSocket;
 template <template <typename> class T>
-class BraveRequestHandler;
+class CruxRequestHandler;
 
 namespace content {
 class BrowserContext;
@@ -67,7 +67,7 @@ class ResourceContextData : public base::SupportsUserData::Data {
   ResourceContextData& operator=(const ResourceContextData&) = delete;
   ~ResourceContextData() override;
 
-  static BraveProxyingURLLoaderFactory<T>* StartProxying(
+  static CruxProxyingURLLoaderFactory<T>* StartProxying(
       content::BrowserContext* browser_context,
       content::GlobalRenderFrameHostToken render_frame_token,
       network::URLLoaderFactoryBuilder& factory_builder,
@@ -78,7 +78,7 @@ class ResourceContextData : public base::SupportsUserData::Data {
       std::optional<int64_t> navigation_id,
       scoped_refptr<base::SequencedTaskRunner> navigation_response_task_runner);
 
-  static BraveProxyingWebSocket<T>* CreateProxyingWebSocket(
+  static CruxProxyingWebSocket<T>* CreateProxyingWebSocket(
       content::ContentBrowserClient::WebSocketFactory factory,
       const GURL& url,
       const net::SiteForCookies& site_for_cookies,
@@ -87,24 +87,24 @@ class ResourceContextData : public base::SupportsUserData::Data {
       content::GlobalRenderFrameHostToken render_frame_token,
       const url::Origin& origin);
 
-  void RemoveProxy(BraveProxyingURLLoaderFactory<T>* proxy);
-  void RemoveProxyWebSocket(BraveProxyingWebSocket<T>* proxy);
+  void RemoveProxy(CruxProxyingURLLoaderFactory<T>* proxy);
+  void RemoveProxyWebSocket(CruxProxyingWebSocket<T>* proxy);
 
  private:
   ResourceContextData();
 
-  std::unique_ptr<BraveRequestHandler<T>> request_handler_;
+  std::unique_ptr<CruxRequestHandler<T>> request_handler_;
   scoped_refptr<RequestIDGenerator> request_id_generator_;
 
-  std::set<std::unique_ptr<BraveProxyingURLLoaderFactory<T>>,
+  std::set<std::unique_ptr<CruxProxyingURLLoaderFactory<T>>,
            base::UniquePtrComparator>
       proxies_;
 
-  std::set<std::unique_ptr<BraveProxyingWebSocket<T>>,
+  std::set<std::unique_ptr<CruxProxyingWebSocket<T>>,
            base::UniquePtrComparator>
       websocket_proxies_;
 
   base::WeakPtrFactory<ResourceContextData> weak_factory_;
 };
 
-#endif  // BRAVE_BROWSER_NET_RESOURCE_CONTEXT_DATA_H_
+#endif  // CRUX_BROWSER_NET_RESOURCE_CONTEXT_DATA_H_

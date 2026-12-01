@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_CONTAINERS_CORE_BROWSER_CONTAINERS_TEST_UTILS_H_
-#define BRAVE_COMPONENTS_CONTAINERS_CORE_BROWSER_CONTAINERS_TEST_UTILS_H_
+#ifndef CRUX_COMPONENTS_CONTAINERS_CORE_BROWSER_CONTAINERS_TEST_UTILS_H_
+#define CRUX_COMPONENTS_CONTAINERS_CORE_BROWSER_CONTAINERS_TEST_UTILS_H_
 
 #include <string>
 #include <utility>
@@ -13,8 +13,8 @@
 #include "base/check.h"
 #include "base/containers/flat_map.h"
 #include "base/containers/flat_set.h"
-#include "brave/components/containers/core/browser/containers_service.h"
-#include "brave/components/containers/core/mojom/containers.mojom.h"
+#include "crux/components/containers/core/browser/containers_service.h"
+#include "crux/components/containers/core/mojom/containers.mojom.h"
 #include "testing/gmock/include/gmock/gmock.h"
 #include "third_party/skia/include/core/SkColor.h"
 
@@ -95,4 +95,4 @@ void SetContainersEnabled(bool enabled, PrefService* prefs);
 
 }  // namespace containers
 
-#endif  // BRAVE_COMPONENTS_CONTAINERS_CORE_BROWSER_CONTAINERS_TEST_UTILS_H_
+#endif  // CRUX_COMPONENTS_CONTAINERS_CORE_BROWSER_CONTAINERS_TEST_UTILS_H_

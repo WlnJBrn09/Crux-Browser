@@ -19,7 +19,7 @@
 
 namespace content {
 
-class BraveNavigationEntryTest : public testing::Test {
+class CruxNavigationEntryTest : public testing::Test {
  private:
   BrowserTaskEnvironment task_environment_;
   TestBrowserContext browser_context_;
@@ -34,31 +34,31 @@ class BraveNavigationEntryTest : public testing::Test {
   }
 };
 
-TEST_F(BraveNavigationEntryTest,
-       GetTitleForDisplayConvertsChromeSchemeToBrave) {
+TEST_F(CruxNavigationEntryTest,
+       GetTitleForDisplayConvertsChromeSchemeToCrux) {
   auto entry = CreateEntry(GURL("chrome://settings"));
-  EXPECT_EQ(u"brave://settings", entry->GetTitleForDisplay());
+  EXPECT_EQ(u"crux://settings", entry->GetTitleForDisplay());
 
   entry = CreateEntry(GURL("chrome://history"));
-  EXPECT_EQ(u"brave://history", entry->GetTitleForDisplay());
+  EXPECT_EQ(u"crux://history", entry->GetTitleForDisplay());
 
   entry = CreateEntry(GURL("chrome://flags"));
-  EXPECT_EQ(u"brave://flags", entry->GetTitleForDisplay());
+  EXPECT_EQ(u"crux://flags", entry->GetTitleForDisplay());
 }
 
-TEST_F(BraveNavigationEntryTest, GetTitleForDisplayPreservesExplicitTitle) {
+TEST_F(CruxNavigationEntryTest, GetTitleForDisplayPreservesExplicitTitle) {
   auto entry = CreateEntry(GURL("chrome://settings"));
   entry->SetTitle(u"Settings");
   EXPECT_EQ(u"Settings", entry->GetTitleForDisplay());
 }
 
-TEST_F(BraveNavigationEntryTest,
+TEST_F(CruxNavigationEntryTest,
        GetTitleForDisplayDoesNotAffectNonChromeScheme) {
   auto entry = CreateEntry(GURL("https://example.com"));
   EXPECT_EQ(u"example.com", entry->GetTitleForDisplay());
 
-  entry = CreateEntry(GURL("brave://settings"));
-  EXPECT_EQ(u"brave://settings", entry->GetTitleForDisplay());
+  entry = CreateEntry(GURL("crux://settings"));
+  EXPECT_EQ(u"crux://settings", entry->GetTitleForDisplay());
 
   entry = CreateEntry(GURL("http://chrome.com"));
   EXPECT_EQ(u"chrome.com", entry->GetTitleForDisplay());

@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/ui/startup/startup_browser_creator_impl.cc b/chrome/browser/ui/startup/startup_browser_creator_impl.cc
-index 76fae29e58107f66ffc0539387735647c212f336..a7ed73d292e589bc90a2519ae12cfaa40869c400 100644
+index 76fae29e58107f66ffc0539387735647c212f336..deea736f49e249f91c9f8b6a03d3aca450373b3a 100644
 --- a/chrome/browser/ui/startup/startup_browser_creator_impl.cc
 +++ b/chrome/browser/ui/startup/startup_browser_creator_impl.cc
 @@ -374,6 +374,9 @@ BrowserWindowInterface* StartupBrowserCreatorImpl::OpenTabsInBrowser(
    custom_handlers::ProtocolHandlerRegistry* registry =
        ProtocolHandlerRegistryFactory::GetForBrowserContext(profile_);
    for (auto& tab : tabs) {
-+    if (BraveIsScheduledForCleanup(tab.url, profile_)) {
++    if (CruxIsScheduledForCleanup(tab.url, profile_)) {
 +      continue;
 +    }
      // We skip URLs that we'd have to launch an external protocol handler for.
@@ -17,7 +17,7 @@ index 76fae29e58107f66ffc0539387735647c212f336..a7ed73d292e589bc90a2519ae12cfaa4
        params.tabstrip_add_types = ADD_NONE;
        first_tab = false;
 -      Navigate(&params);
-+      BraveNavigateStartupTab(tab, browser, params);
++      CruxNavigateStartupTab(tab, browser, params);
        continue;
      }
  
@@ -26,7 +26,7 @@ index 76fae29e58107f66ffc0539387735647c212f336..a7ed73d292e589bc90a2519ae12cfaa4
  #endif  // BUILDFLAG(ENABLE_RLZ)
  
 -    Navigate(&params);
-+    BraveNavigateStartupTab(tab, browser, params);
++    CruxNavigateStartupTab(tab, browser, params);
      first_tab = false;
    }
    if (!browser->GetTabStripModel()->GetActiveWebContents() &&

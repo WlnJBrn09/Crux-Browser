@@ -5,7 +5,7 @@
 
 import os
 
-import brave_chromium_utils
+import crux_chromium_utils
 import chromium_presubmit_overrides
 
 PRESUBMIT_VERSION = '2.0.0'
@@ -98,7 +98,7 @@ def CheckOverriddenSourceIncludeOriginalHeaderOnlyViaQuotes(
 
 def CheckOverrides(input_api, output_api):
     items = []
-    with brave_chromium_utils.sys_path('//brave/tools/chromium_src'):
+    with crux_chromium_utils.sys_path('//crux/tools/chromium_src'):
         import check_chromium_src
 
     # None will make filter pick Chromium's DEFAULT_FILES_TO_CHECK.

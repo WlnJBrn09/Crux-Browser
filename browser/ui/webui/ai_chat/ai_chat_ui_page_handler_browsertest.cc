@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/webui/ai_chat/ai_chat_ui_page_handler.h"
+#include "crux/browser/ui/webui/ai_chat/ai_chat_ui_page_handler.h"
 
 #include "base/check.h"
 #include "base/files/file_util.h"
@@ -16,15 +16,15 @@
 #include "base/test/scoped_run_loop_timeout.h"
 #include "base/test/test_future.h"
 #include "base/threading/thread_restrictions.h"
-#include "brave/browser/ai_chat/ai_chat_service_factory.h"
-#include "brave/browser/ai_chat/tab_tracker_service_factory.h"
-#include "brave/browser/ui/webui/ai_chat/ai_chat_ui.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_service.h"
-#include "brave/components/ai_chat/core/browser/conversation_handler.h"
-#include "brave/components/ai_chat/core/browser/tab_tracker_service.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/tab_tracker.mojom.h"
-#include "brave/components/constants/brave_paths.h"
+#include "crux/browser/ai_chat/ai_chat_service_factory.h"
+#include "crux/browser/ai_chat/tab_tracker_service_factory.h"
+#include "crux/browser/ui/webui/ai_chat/ai_chat_ui.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_service.h"
+#include "crux/components/ai_chat/core/browser/conversation_handler.h"
+#include "crux/components/ai_chat/core/browser/tab_tracker_service.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/tab_tracker.mojom.h"
+#include "crux/components/constants/crux_paths.h"
 #include "build/build_config.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/test/base/chrome_test_utils.h"
@@ -35,7 +35,7 @@
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
 #include "chrome/test/base/ui_test_utils.h"
 #endif
-#include "brave/components/ai_chat/content/browser/ai_chat_tab_helper.h"
+#include "crux/components/ai_chat/content/browser/ai_chat_tab_helper.h"
 #include "components/tabs/public/tab_interface.h"
 #include "content/public/browser/navigation_controller.h"
 #include "content/public/browser/web_contents.h"
@@ -80,7 +80,7 @@ class AIChatUIPageHandlerBrowserTest : public PlatformBrowserTest,
     tracker->AddObserver(std::move(pending_remote));
 
     https_server_.ServeFilesFromDirectory(
-        base::PathService::CheckedGet(brave::DIR_TEST_DATA));
+        base::PathService::CheckedGet(crux::DIR_TEST_DATA));
 
     mock_cert_verifier_.mock_cert_verifier()->set_default_result(net::OK);
     host_resolver()->AddRule("*", "127.0.0.1");
@@ -157,7 +157,7 @@ class AIChatUIPageHandlerBrowserTest : public PlatformBrowserTest,
 
   std::pair<base::FilePath, std::vector<uint8_t>> ReadTestPdf() {
     base::FilePath pdf_path =
-        base::PathService::CheckedGet(brave::DIR_TEST_DATA)
+        base::PathService::CheckedGet(crux::DIR_TEST_DATA)
             .AppendASCII("leo")
             .AppendASCII("dummy.pdf");
     std::optional<std::vector<uint8_t>> pdf_bytes;
@@ -290,7 +290,7 @@ IN_PROC_BROWSER_TEST_F(AIChatUIPageHandlerBrowserTest, ProcessTextFile) {
   std::vector<uint8_t> txt_bytes;
   {
     base::ScopedAllowBlockingForTesting allow_blocking;
-    txt_path = base::PathService::CheckedGet(brave::DIR_TEST_DATA)
+    txt_path = base::PathService::CheckedGet(crux::DIR_TEST_DATA)
                    .AppendASCII("leo")
                    .AppendASCII("dummy.txt");
     auto bytes = base::ReadFileToBytes(txt_path);
@@ -320,7 +320,7 @@ IN_PROC_BROWSER_TEST_F(AIChatUIPageHandlerBrowserTest, ProcessHtmlFile) {
   std::vector<uint8_t> html_bytes;
   {
     base::ScopedAllowBlockingForTesting allow_blocking;
-    html_path = base::PathService::CheckedGet(brave::DIR_TEST_DATA)
+    html_path = base::PathService::CheckedGet(crux::DIR_TEST_DATA)
                     .AppendASCII("leo")
                     .AppendASCII("dummy.html");
     auto bytes = base::ReadFileToBytes(html_path);
@@ -428,7 +428,7 @@ class AIChatGlobalSidePanelPageHandlerBrowserTest
   void SetUpOnMainThread() override {
     InProcessBrowserTest::SetUpOnMainThread();
     https_server_.ServeFilesFromDirectory(
-        base::PathService::CheckedGet(brave::DIR_TEST_DATA));
+        base::PathService::CheckedGet(crux::DIR_TEST_DATA));
     mock_cert_verifier_.mock_cert_verifier()->set_default_result(net::OK);
     host_resolver()->AddRule("*", "127.0.0.1");
     ASSERT_TRUE(https_server_.Start());

@@ -19,7 +19,7 @@ std::unique_ptr<TabStyleViews> TabStyleViews::Create(
   // Our vertical tabs are preferred when selecting, but the fallback to the
   // upstream vertical tab style is left in place too.
   if (views::AsViewClass<Tab>(delegate->GetView())) {
-    return CreateBraveVerticalTabStyle(std::move(delegate));
+    return CreateCruxVerticalTabStyle(std::move(delegate));
   }
   if (orientation == TabStripOrientation::kVertical) {
     return std::make_unique<VerticalTabStyleViews>(std::move(delegate));

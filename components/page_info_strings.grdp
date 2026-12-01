@@ -981,7 +981,7 @@
   <message name="IDS_PAGE_INFO_COOKIE_SYNC_DESCRIPTION" desc="The disclaimer about cookies for this site being synced across ChromeOS devices.">
     Cookies for this site are synced across your ChromeOS devices. To manage what you sync, go to <ph name="SYNC_SETTINGS">$1<ex>Sync settings</ex></ph>.
   </message>
-  <message name="IDS_PAGE_INFO_SYNC_SETTINGS_LINK" desc="The text of the link to Brave Sync settings.">
+  <message name="IDS_PAGE_INFO_SYNC_SETTINGS_LINK" desc="The text of the link to Crux Sync settings.">
     Sync settings
   </message>
 

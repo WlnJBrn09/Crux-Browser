@@ -188,17 +188,17 @@ class LiteralCollectorTest(unittest.TestCase):
             'package org.chromium.chrome.browser.tabmodel;\n'
             'import org.chromium.chrome.browser.tab.Tab;\n'
             'import org.chromium.chrome.browser.tabmodel.TabModelImpl;\n'
-            'class BraveFoo {\n'
+            'class CruxFoo {\n'
             '  void f() {\n'
-            '    BraveReflectionUtil.invokeMethod(\n'
+            '    CruxReflectionUtil.invokeMethod(\n'
             '        TabModelImpl.class, this, "shouldGroup",\n'
             '        Tab.class, tab, int.class, 1);\n'
-            '    // BraveReflectionUtil.getField(Foo.class, "mGone", this);\n'
-            '    BraveReflectionUtil.getField(Local.class, "mField", this);\n'
+            '    // CruxReflectionUtil.getField(Foo.class, "mGone", this);\n'
+            '    CruxReflectionUtil.getField(Local.class, "mField", this);\n'
             '  }\n'
             '}\n'
         )
-        literals = self.collector._reflections(Path('BraveFoo.java'), text)
+        literals = self.collector._reflections(Path('CruxFoo.java'), text)
         self.assertEqual(
             literals,
             [
@@ -206,7 +206,7 @@ class LiteralCollectorTest(unittest.TestCase):
                     'reflection',
                     'method',
                     'org.chromium.chrome.browser.tabmodel.TabModelImpl',
-                    'BraveFoo.java:6',
+                    'CruxFoo.java:6',
                     'shouldGroup',
                     ('Tab', 'int'),
                 ),
@@ -214,7 +214,7 @@ class LiteralCollectorTest(unittest.TestCase):
                     'reflection',
                     'field',
                     'org.chromium.chrome.browser.tabmodel.Local',
-                    'BraveFoo.java:10',
+                    'CruxFoo.java:10',
                     'mField',
                 ),
             ],
@@ -226,9 +226,9 @@ class LiteralCollectorTest(unittest.TestCase):
             '  void test() {\n'
             '    Assert.assertTrue(methodExists("a/b/Foo", "go",\n'
             '        MethodModifier.STATIC, void.class, Tab.class,\n'
-            '        BraveFoo.getHiddenClass()));\n'
+            '        CruxFoo.getHiddenClass()));\n'
             '    Assert.assertFalse(fieldExists("a/b/Foo$Inner", "mGone"));\n'
-            '    Assert.assertTrue(constructorsMatch("a/Up", "a/BraveUp",\n'
+            '    Assert.assertTrue(constructorsMatch("a/Up", "a/CruxUp",\n'
             '        Context.class));\n'
             '  }\n'
             '  private boolean methodExists(String className) {}\n'
@@ -241,13 +241,13 @@ class LiteralCollectorTest(unittest.TestCase):
                 ('method', 'a.b.Foo', 'go', ('Tab', '?')),
                 ('field', 'a.b.Foo$Inner', 'mGone', ()),
                 ('constructor', 'a.Up', '', ('Context',)),
-                ('constructor', 'a.BraveUp', '', ('Context',)),
+                ('constructor', 'a.CruxUp', '', ('Context',)),
             ],
         )
         self.assertTrue(literals[0].static)
         self.assertEqual(literals[0].returns, 'void')
         self.assertTrue(literals[1].deleted_by_bytecode)
-        self.assertTrue(literals[3].brave)
+        self.assertTrue(literals[3].crux)
 
 
 class ResultTest(unittest.TestCase):

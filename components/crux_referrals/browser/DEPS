@@ -1,0 +1,18 @@
+include_rules = [
+  "+crux/components/constants",
+  "+crux/components/version_info",
+  "+components/prefs",
+  "+content/public/browser",
+  "+content/public/common",
+  "+content/public/test",
+  "+ios/web/public/test",
+  "+ios/web/public/thread",
+  "+services/network/public",
+  "+services/network/test",
+]
+
+specific_include_rules = {
+  "crux_referrals_service\\.cc": [
+    "+crux/vendor/crux_base/random.h",
+  ]
+}

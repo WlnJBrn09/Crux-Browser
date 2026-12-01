@@ -187,7 +187,7 @@ Periksa sandi Anda kapan saja di <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translat
 <translation id="1128591060186966949">Edit mesin telusur</translation>
 <translation id="1129348283834595293">Cyberpunk</translation>
 <translation id="1129420403709586868">Lihat foto dan media ponsel</translation>
-<translation id="3124093716955985063">Tanya Brave Info Tentang Gambar Ini</translation>
+<translation id="3124093716955985063">Tanya Crux Info Tentang Gambar Ini</translation>
 <translation id="1129850422003387628">Kelola aplikasi</translation>
 <translation id="1130116586186908674">Buat tampilan terpisah</translation>
 <translation id="1130589222747246278"><ph name="WINDOW_TITLE"/> - Bagian dari grup <ph name="GROUP_NAME"/></translation>
@@ -225,7 +225,7 @@ Periksa sandi Anda kapan saja di <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translat
 <translation id="2677077244135067027">Program Perlindungan Lanjutan Crux</translation>
 <translation id="1153802775114315167">Mulai menggunakan ekstensi</translation>
 <translation id="1155816283571436363">Menghubungkan ke ponsel Anda</translation>
-<translation id="3265387852639842086">Tutup panel samping Brave Penelusuran</translation>
+<translation id="3265387852639842086">Tutup panel samping Crux Penelusuran</translation>
 <translation id="1158080958325422608">Jadikan Huruf Besar</translation>
 <translation id="1313576820583665285">Gemini di Crux</translation>
 <translation id="1159879754517035595">Kelola setelan ekstensi</translation>
@@ -243,7 +243,7 @@ Periksa sandi Anda kapan saja di <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translat
 <translation id="1167008614036441342">Kartu dihapus karena Anda tidak menggunakannya baru-baru ini</translation>
 <translation id="1168020859489941584">Dibuka dalam waktu <ph name="TIME_REMAINING"/>...</translation>
 <translation id="1168704243733734901">Tema AI terbaru <ph name="INDEX"/> dari <ph name="SUBJECT"/>, dalam gaya <ph name="STYLE"/>, dengan mood <ph name="MOOD"/>.</translation>
-<translation id="3650394793235683541">Tanya Brave tentang halaman sebelumnya</translation>
+<translation id="3650394793235683541">Tanya Crux tentang halaman sebelumnya</translation>
 <translation id="116896278675803795">Ubah bahasa secara otomatis agar cocok dengan konten yang dipilih</translation>
 <translation id="1169496364218149825">{NUM_SITES,plural, =1{Peninjauan selesai untuk 1 situs}other{Peninjauan selesai untuk {NUM_SITES} situs}}</translation>
 <translation id="1171515578268894665"><ph name="ORIGIN"/> ingin terhubung ke perangkat HID</translation>
@@ -252,7 +252,7 @@ Periksa sandi Anda kapan saja di <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translat
 <translation id="1173332155861271669">Detail penyedia Passpoint</translation>
 <translation id="1173894706177603556">Ganti nama</translation>
 <translation id="1174073918202301297">Pintasan ditambahkan</translation>
-<translation id="4720923867206970346">Koneksi Anda selalu aman kecuali jika Brave menyatakan sebaliknya</translation>
+<translation id="4720923867206970346">Koneksi Anda selalu aman kecuali jika Crux menyatakan sebaliknya</translation>
 <translation id="5406524350816866271">Buka Crux</translation>
 <translation id="1175131936083782305">Administrator Anda telah menonaktifkan fitur ini.</translation>
 <translation id="1175277108283187866">Kunjungi situs atau mulai penelusuran di kolom URL</translation>
@@ -264,7 +264,7 @@ Periksa sandi Anda kapan saja di <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translat
 <translation id="1177548198167638471">Jangan Tanya Lagi</translation>
 <translation id="1177863135347784049">Sesuaikan</translation>
 <translation id="1178093605842850860">Diizinkan membaca &amp; mengubah situs ini</translation>
-<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Tab dibagikan untuk menghasilkan jawaban yang lebih relevan.<ph name="END_BOLD"/> Brave menggunakan konten dan URL tab yang terbuka saat Anda memulai percakapan baru. Anda dapat mengubah setelan ini kapan saja.</translation>
+<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Tab dibagikan untuk menghasilkan jawaban yang lebih relevan.<ph name="END_BOLD"/> Crux menggunakan konten dan URL tab yang terbuka saat Anda memulai percakapan baru. Anda dapat mengubah setelan ini kapan saja.</translation>
 <translation id="1178581264944972037">Jeda</translation>
 <translation id="117916940443676133">Kunci keamanan Anda tidak dilindungi PIN. Untuk mengelola data login, buat PIN terlebih dahulu.</translation>
 <translation id="1179400851034021914">IBAN tidak valid</translation>
@@ -381,8 +381,8 @@ Periksa sandi Anda kapan saja di <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translat
 <translation id="1264781984427545059">{NUM_SITES,plural, =1{Menemukan 1 situs dengan banyak notifikasi}other{Menemukan {NUM_SITES} situs dengan banyak notifikasi}}</translation>
 <translation id="1264956950255940376">Menyipitkan mata kiri</translation>
 <translation id="1265094893042958831">Membuat saran untuk halaman ini…</translation>
-<translation id="1220306721041152328">Aplikasi dan setelan Anda akan disinkronkan di semua perangkat ChromeOS Flex tempat Anda login dengan Akun Brave Anda. Untuk opsi sinkronisasi browser, buka <ph name="LINK_BEGIN"/>setelan Brave<ph name="LINK_END"/>.</translation>
-<translation id="1267081565119405990">Setelah mengambil screenshot atau menelusuri layar, tampilkan tindakan lainnya seperti menambahkan ke Kalender, membuat Dokumen Brave, dan lainnya.</translation>
+<translation id="1220306721041152328">Aplikasi dan setelan Anda akan disinkronkan di semua perangkat ChromeOS Flex tempat Anda login dengan Akun Crux Anda. Untuk opsi sinkronisasi browser, buka <ph name="LINK_BEGIN"/>setelan Crux<ph name="LINK_END"/>.</translation>
+<translation id="1267081565119405990">Setelah mengambil screenshot atau menelusuri layar, tampilkan tindakan lainnya seperti menambahkan ke Kalender, membuat Dokumen Crux, dan lainnya.</translation>
 <translation id="126710816202626562">Bahasa terjemahan:</translation>
 <translation id="1267649802567297774">Gambar <ph name="SUBJECT"/> yang dihasilkan <ph name="INDEX"/>, dalam gaya <ph name="STYLE"/>, dengan mood <ph name="MOOD"/>.</translation>
 <translation id="126768002343224824">16x</translation>
@@ -507,7 +507,7 @@ Periksa sandi Anda kapan saja di <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translat
 <translation id="1378613616312864539"><ph name="NAME"/> mengontrol setelan ini</translation>
 <translation id="1378715594598306389">Lihat tab lainnya</translation>
 <translation id="1380028686461971526">Otomatis hubungkan ke jaringan</translation>
-<translation id="3390076845266164299">Ucapan dalam bahasa <ph name="LANGUAGE"/> akan dikirim ke Brave untuk diproses</translation>
+<translation id="3390076845266164299">Ucapan dalam bahasa <ph name="LANGUAGE"/> akan dikirim ke Crux untuk diproses</translation>
 <translation id="138181280295369883">Login untuk mendapatkan info tersimpan dan lainnya di semua perangkat Anda</translation>
 <translation id="1382174183118245544">Nomor Kartu Kredit</translation>
 <translation id="1383065744946263511">Sematkan ke Toolbar</translation>
@@ -515,7 +515,7 @@ Periksa sandi Anda kapan saja di <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translat
 <translation id="1383597849754832576">Tidak dapat mendownload file ucapan. Coba lagi nanti.</translation>
 <translation id="1383861834909034572">Dibuka setelah selesai</translation>
 <translation id="1383876407941801731">Telusuri</translation>
-<translation id="6782559435608225642">Tawarkan Brave Terjemahan untuk situs dalam bahasa lain</translation>
+<translation id="8524475968826094866">Tawarkan Crux Terjemahan untuk situs dalam bahasa lain</translation>
 <translation id="1384959399684842514">Download dijeda</translation>
 <translation id="1386966479075994683">Luaskan Tab</translation>
 <translation id="1388253969141979417">Diizinkan menggunakan mikrofon Anda</translation>
@@ -677,7 +677,7 @@ Periksa sandi Anda kapan saja di <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translat
 <translation id="151501797353681931">Diimpor Dari Safari</translation>
 <translation id="2105853210427947841">Untuk melakukan transmisidengan kode, aktifkan setelan sinkronisasi browser Crux</translation>
 <translation id="1521442365706402292">Kelola sertifikat</translation>
-<translation id="1521655867290435174">Brave Spreadsheet</translation>
+<translation id="1521655867290435174">Crux Spreadsheet</translation>
 <translation id="1521933835545997395">Terhubung ke ponsel Android</translation>
 <translation id="1523279371236772909">Dilihat dalam sebulan terakhir</translation>
 <translation id="1523978563989812243">Mesin text-to-speech</translation>
@@ -698,7 +698,7 @@ Periksa sandi Anda kapan saja di <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translat
 <translation id="1535753739390684432">Dengarkan teks tertentu dibacakan secara lisan. Pilih ikon Klik untuk Diucapkan di bagian bawah layar terlebih dulu, lalu tandai teks.</translation>
 <translation id="1536754031901697553">Memutuskan sambungan...</translation>
 <translation id="1536883206862903762">Tindakan ini akan menonaktifkan ekstensi dan mereset setelan Anda ke setelan default yang aman. Tab, file, dan cookie akan disimpan. <ph name="LINK_BEGIN"/>Pelajari lebih lanjut<ph name="LINK_END"/></translation>
-<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Tab dibagikan untuk menghasilkan jawaban yang lebih relevan.<ph name="END_BOLD_1"/> Brave menggunakan konten dan URL tab yang terbuka saat Anda memulai percakapan baru. Anda dapat mengubah setelan ini kapan saja. <ph name="BEGIN_BOLD_2"/>Privasi dan keamanan data organisasi Anda tetap terjaga.<ph name="END_BOLD_2"/> Data Anda tidak akan digunakan untuk meningkatkan kualitas model AI generatif.</translation>
+<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Tab dibagikan untuk menghasilkan jawaban yang lebih relevan.<ph name="END_BOLD_1"/> Crux menggunakan konten dan URL tab yang terbuka saat Anda memulai percakapan baru. Anda dapat mengubah setelan ini kapan saja. <ph name="BEGIN_BOLD_2"/>Privasi dan keamanan data organisasi Anda tetap terjaga.<ph name="END_BOLD_2"/> Data Anda tidak akan digunakan untuk meningkatkan kualitas model AI generatif.</translation>
 <translation id="1537254971476575106">Kaca pembesar layar penuh</translation>
 <translation id="1538808328818992871">Minimal <ph name="MIN_LENGTH"/> karakter</translation>
 <translation id="1539248305642687917">Jangan izinkan situs mengganti input keyboard Anda</translation>
@@ -867,7 +867,7 @@ Periksa sandi Anda kapan saja di <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translat
 <translation id="165448107578581061">Gemini sedang mengerjakan tugas Anda...</translation>
 <translation id="1654580009054503925">Tidak diizinkan menampilkan permintaan</translation>
 <translation id="1656528038316521561">Opasitas latar belakang</translation>
-<translation id="4711067597921221305">Bantu menjadikan <ph name="PRODUCT_NAME"/> lebih baik dengan mengirim statistik penggunaan dan laporan kerusakan secara otomatis ke Brave</translation>
+<translation id="4711067597921221305">Bantu menjadikan <ph name="PRODUCT_NAME"/> lebih baik dengan mengirim statistik penggunaan dan laporan kerusakan secara otomatis ke Crux</translation>
 <translation id="1657937299377480641">Agar dapat login lagi untuk mengakses materi pendidikan, minta izin kepada orang tuamu</translation>
 <translation id="1658424621194652532">Halaman ini mengakses mikrofon anda.</translation>
 <translation id="1660405268563702784">Update tersedia untuk <ph name="APP_NAME"/></translation>
@@ -1002,7 +1002,7 @@ Periksa sandi Anda kapan saja di <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translat
 <translation id="1763808908432309942">Membuka di tab baru</translation>
 <translation id="1764226536771329714">beta</translation>
 <translation id="1766575458646819543">Layar penuh ditutup</translation>
-<translation id="2780099046045177382">Simpan sandi dengan aman di Akun Brave Anda, dan Anda tidak perlu lagi mengetikkannya</translation>
+<translation id="2780099046045177382">Simpan sandi dengan aman di Akun Crux Anda, dan Anda tidak perlu lagi mengetikkannya</translation>
 <translation id="1767043563165955993">Gunakan dengan aplikasi Android</translation>
 <translation id="1767508543310534319">Gema tanda baca</translation>
 <translation id="1768212860412467516">Kirim masukan untuk <ph name="EXPERIMENT_NAME"/>.</translation>
@@ -1174,7 +1174,7 @@ Periksa sandi Anda kapan saja di <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translat
 <translation id="1892341345406963517">Halo <ph name="PARENT_NAME"/></translation>
 <translation id="1892453608039100484">1. Klik <ph name="BUTTON_LABEL"/> di bawah Klik <ph name="BUTTON_2"/> di setelan Windows Anda</translation>
 <translation id="1895658205118569222">Mati</translation>
-<translation id="1896353439080510710">Percakapan ditinjau dan digunakan untuk meningkatkan kualitas AI Brave. Gemini adalah AI dan dapat melakukan kesalahan. Anda dapat <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>mengelola aktivitas<ph name="END_LINK_MANAGE_ACTIVITY"/>, termasuk info tentang lokasi. <ph name="BEGIN_LINK_LEARN_MORE"/>Pelajari lebih lanjut pilihan Anda<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="1896353439080510710">Percakapan ditinjau dan digunakan untuk meningkatkan kualitas AI Crux. Gemini adalah AI dan dapat melakukan kesalahan. Anda dapat <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>mengelola aktivitas<ph name="END_LINK_MANAGE_ACTIVITY"/>, termasuk info tentang lokasi. <ph name="BEGIN_LINK_LEARN_MORE"/>Pelajari lebih lanjut pilihan Anda<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="1897120393475391208">Gunakan sandi kuat</translation>
 <translation id="1897860317037652061">Pemindaian gagal</translation>
 <translation id="1898804291554630487">Tanyakan info tentang halaman ini</translation>
@@ -1209,13 +1209,13 @@ Periksa sandi Anda kapan saja di <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translat
 <translation id="1920390473494685033">Kontak</translation>
 <translation id="8182029613243635477">Anda memiliki keamanan terkuat Crux terhadap situs, download, dan ekstensi berbahaya</translation>
 <translation id="1921584744613111023"><ph name="DPI"/> dpi</translation>
-<translation id="1921600948984918136">"<ph name="NAME"/>" hanya disimpan ke perangkat ini. Untuk menggunakannya di perangkat lain, simpan ekstensi di Akun Brave Anda.</translation>
+<translation id="1921600948984918136">"<ph name="NAME"/>" hanya disimpan ke perangkat ini. Untuk menggunakannya di perangkat lain, simpan ekstensi di Akun Crux Anda.</translation>
 <translation id="8432749153694319948">Situs Crux seperti Gmail, Drive, dan YouTube menggunakan bahasa Akun Crux Anda kecuali jika Anda telah mengubah bahasa produk satu per satu</translation>
 <translation id="1923539912171292317">Klik otomatis</translation>
 <translation id="192494336144674234">Buka dengan</translation>
 <translation id="1925017091976104802">Tekan <ph name="MODIFIER_KEY_DESCRIPTION"/> untuk menempelkan</translation>
 <translation id="1925021887439448749">Masukkan alamat web khusus</translation>
-<translation id="8049922435917813862">Aplikasi Brave versi lama tidak dapat dibuka di perangkat Windows setelah Desember 2022. Anda dapat memeriksa apakah versi baru telah tersedia.</translation>
+<translation id="8049922435917813862">Aplikasi Crux versi lama tidak dapat dibuka di perangkat Windows setelah Desember 2022. Anda dapat memeriksa apakah versi baru telah tersedia.</translation>
 <translation id="1925907592956229423">Tidak berhasil?</translation>
 <translation id="1926339101652878330">Setelan ini dikontrol oleh kebijakan perusahaan. Hubungi administrator Anda untuk informasi selengkapnya.</translation>
 <translation id="1926887872692564784">Kursor</translation>
@@ -1264,7 +1264,7 @@ Periksa sandi Anda kapan saja di <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translat
 <translation id="1956167375087861299">Tidak diizinkan menggunakan ID untuk memutar konten yang dilindungi</translation>
 <translation id="1956390763342388273">Tindakan ini akan mengupload semua file dari "<ph name="FOLDER_PATH"/>". Hanya lakukan ini jika Anda memercayai situs.</translation>
 <translation id="1956890443345590119">{NUM_EXTENSIONS,plural, =1{1 ekstensi ditinjau}other{{NUM_EXTENSIONS} ekstensi ditinjau}}</translation>
-<translation id="2359369082067086431">Tanya Brave tentang tab sebelumnya</translation>
+<translation id="2359369082067086431">Tanya Crux tentang tab sebelumnya</translation>
 <translation id="1959421829481337178">Masukkan kode aktivasi yang diberikan oleh operator Anda.</translation>
 <translation id="1960211333621141174">Tebing</translation>
 <translation id="1962356719152496092">Sesuaikan pintasan keyboard di sini</translation>
@@ -1358,7 +1358,7 @@ Periksa sandi Anda kapan saja di <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translat
 <translation id="2031487800375552010">Keahlian memungkinkan Anda menggunakan kembali perintah dengan mudah untuk tugas berulang</translation>
 <translation id="2031914984822377766">Tambahkan <ph name="LINK_BEGIN"/>bahasa situs<ph name="LINK_END"/> pilihan Anda. Bahasa di bagian teratas daftar akan digunakan untuk terjemahan.</translation>
 <translation id="2034346955588403444">Tambahkan jaringan Wi-Fi lainnya</translation>
-<translation id="2037445849770872822">Pengawasan disiapkan untuk Akun Brave ini. Untuk menyiapkan kontrol orang tua lain, pilih Lanjutkan.
+<translation id="2037445849770872822">Pengawasan disiapkan untuk Akun Crux ini. Untuk menyiapkan kontrol orang tua lain, pilih Lanjutkan.
 
 Atau, logout sekarang dan semua perubahan akun akan muncul di perangkat ini.
 
@@ -1478,7 +1478,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="2139919072249842737">Tombol Siapkan</translation>
 <translation id="2140788884185208305">Kesehatan Baterai</translation>
 <translation id="2142328300403846845">Buka Tautan sebagai</translation>
-<translation id="7156117418108654782">Aktifkan <ph name="LINK1_BEGIN"/>Sinkronisasi Crux<ph name="LINK1_END"/> untuk melihat tab Crux terbaru. <ph name="LINK2_BEGIN"/>Pelajari Lebih Lanjut<ph name="LINK2_END"/></translation>
+<translation id="9115204715486011718">Aktifkan <ph name="LINK1_BEGIN"/>Sinkronisasi Crux<ph name="LINK1_END"/> untuk melihat tab Crux terbaru. <ph name="LINK2_BEGIN"/>Pelajari Lebih Lanjut<ph name="LINK2_END"/></translation>
 <translation id="2142826581348795579">Grup tab yang tidak difokuskan</translation>
 <translation id="2143089736086572103">Dapat dilihat oleh beberapa kontak</translation>
 <translation id="2143765403545170146">Selalu Tampilkan Bilah Alat di Layar Penuh</translation>
@@ -1770,7 +1770,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="2359345697448000899">Kelola ekstensi Anda dengan mengklik Ekstensi pada menu Alat.</translation>
 <translation id="2359808026110333948">Lanjutkan</translation>
 <translation id="2360047907847684514">Tingkatkan browser Anda dengan ekstensi dan tema</translation>
-<translation id="5184079355364489096">Untuk mendapatkan ringkasan halaman, penelusuran terkait, dan info bermanfaat lainnya tentang halaman ini, pilih tombol panel samping Brave Penelusuran di toolbar</translation>
+<translation id="5184079355364489096">Untuk mendapatkan ringkasan halaman, penelusuran terkait, dan info bermanfaat lainnya tentang halaman ini, pilih tombol panel samping Crux Penelusuran di toolbar</translation>
 <translation id="236117173274098341">Optimalkan</translation>
 <translation id="2361340419970998028">Mengirim masukan ...</translation>
 <translation id="236141728043665931">Selalu blokir akses mikrofon</translation>
@@ -1888,7 +1888,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="2457246892030921239"><ph name="APP_NAME"/> ingin menyalin file dari <ph name="VOLUME_NAME"/>.</translation>
 <translation id="2457842160081795172">Saat ini berada di saluran <ph name="CHANNEL_NAME"/></translation>
 <translation id="2458379781610688953">Perbarui akun, <ph name="EMAIL"/></translation>
-<translation id="5926798067502023280">Tab dibagikan untuk menghasilkan jawaban yang lebih relevan. Brave menggunakan konten dan URL tab yang terbuka saat Anda memulai percakapan baru. Anda dapat mengubah setelan ini kapan saja. Privasi dan keamanan data organisasi Anda tetap terjaga. Data Anda tidak akan digunakan untuk meningkatkan kualitas model AI generatif.</translation>
+<translation id="5926798067502023280">Tab dibagikan untuk menghasilkan jawaban yang lebih relevan. Crux menggunakan konten dan URL tab yang terbuka saat Anda memulai percakapan baru. Anda dapat mengubah setelan ini kapan saja. Privasi dan keamanan data organisasi Anda tetap terjaga. Data Anda tidak akan digunakan untuk meningkatkan kualitas model AI generatif.</translation>
 <translation id="2459703812219683497">Kode aktivasi terdeteksi</translation>
 <translation id="2459706890611560967">Lanjutkan transmisi tab ke <ph name="DEVICE_NAME"/></translation>
 <translation id="245979889539926662">Bagikan screenshot</translation>
@@ -2194,7 +2194,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="2682498795777673382">Pembaruan dari orang tua</translation>
 <translation id="2683638487103917598">Folder diurutkan</translation>
 <translation id="2685193395980129388">Diizinkan – <ph name="PERMISSION_DETAILS"/></translation>
-<translation id="4772325112693163883">Anda tidak perlu mengingat sandi ini. Sandi akan disimpan ke Pengelola Sandi Brave untuk <ph name="ACCOUNT"/>.</translation>
+<translation id="4772325112693163883">Anda tidak perlu mengingat sandi ini. Sandi akan disimpan ke Pengelola Sandi Crux untuk <ph name="ACCOUNT"/>.</translation>
 <translation id="2690024944919328218">Tampilkan opsi bahasa</translation>
 <translation id="2691385045260836588">Model</translation>
 <translation id="2692503699962701720">Ubah tinggi nada saat elemen ucapan mengetik dan memformat teks</translation>
@@ -2347,7 +2347,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="2789486458103222910">Oke</translation>
 <translation id="2790112944253231361">Mengubah tab ini</translation>
 <translation id="2791529110887957050">Hapus Linux</translation>
-<translation id="3807389006914195744">Aktifkan Sinkronisasi Crux untuk melihat tab Crux terbaru di ponsel Anda</translation>
+<translation id="6247637977456292120">Aktifkan Sinkronisasi Crux untuk melihat tab Crux terbaru di ponsel Anda</translation>
 <translation id="2792697226874849938">Gambar batasan</translation>
 <translation id="2794522004398861033">Hubungkan ke Wi-Fi atau Ethernet untuk menyiapkan eSIM</translation>
 <translation id="2794977172822818797">Tambahkan situs saat ini</translation>
@@ -2380,7 +2380,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="2811205483104563968">Akun</translation>
 <translation id="2813094189969465044">Kontrol orang tua</translation>
 <translation id="2814489978934728345">Berhenti membuka halaman ini</translation>
-<translation id="2576226373705473566">Untuk menyimpan sandi ke Akun Brave Anda, aktifkan sinkronisasi.</translation>
+<translation id="2576226373705473566">Untuk menyimpan sandi ke Akun Crux Anda, aktifkan sinkronisasi.</translation>
 <translation id="281678554528702272">Catatan: Setelan akses situs ini dapat diganti oleh kebijakan perusahaan atau API yang canggih.</translation>
 <translation id="2817435998497102771">Setel wallpaper &amp; gaya Anda</translation>
 <translation id="2817861546829549432">Mengaktifkan "Jangan Lacak" berarti sebuah permintaan akan disertakan dengan traffic penjelajahan Anda. Pengaruh apa pun tergantung pada apakah situs web menanggapi permintaan atau tidak, dan cara permintaan diinterpretasikan. Misalnya, beberapa situs web mungkin menanggapi permintaan ini dengan menayangkan iklan kepada Anda yang bukan berdasarkan situs web yang telah Anda kunjungi. Banyak situs web akan tetap mengumpulkan dan menggunakan data penjelajahan Anda - misalnya untuk meningkatkan keamanan, menyediakan konten, layanan, iklan, dan saran di situs web mereka, serta untuk membuat statistik pelaporan.</translation>
@@ -2458,7 +2458,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="2873956234023215251">Tidak dapat menginstal aplikasi. Terjadi error.</translation>
 <translation id="2874939134665556319">Lagu sebelumnya</translation>
 <translation id="8838970305210595370">(Halaman kesalahan Crux)</translation>
-<translation id="2876369937070532032">Mengirimkan URL beberapa halaman yang Anda kunjungi ke Brave, jika keamanan Anda berisiko</translation>
+<translation id="2876369937070532032">Mengirimkan URL beberapa halaman yang Anda kunjungi ke Crux, jika keamanan Anda berisiko</translation>
 <translation id="2876484123356705658">Pilih rentang waktu</translation>
 <translation id="2876556152483133018">Penelusuran situs</translation>
 <translation id="2877467134191447552">Anda dapat menambahkan akun tambahan untuk mengakses situs dan aplikasi.</translation>
@@ -2484,7 +2484,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="2894757982205307093">Tab baru di grup</translation>
 <translation id="289695669188700754">ID Kunci: <ph name="KEY_ID"/></translation>
 <translation id="2897878306272793870">Anda yakin ingin membuka <ph name="TAB_COUNT"/> tab?</translation>
-<translation id="2900247416110050639">Brave Dokumen, Spreadsheet, dan Slide mengharuskan file disimpan di Google Drive. File lokal akan dipindahkan dan file dari lokasi lain akan disalin. File Anda dapat ditemukan di folder Google Drive di aplikasi File.</translation>
+<translation id="2900247416110050639">Crux Dokumen, Spreadsheet, dan Slide mengharuskan file disimpan di Google Drive. File lokal akan dipindahkan dan file dari lokasi lain akan disalin. File Anda dapat ditemukan di folder Google Drive di aplikasi File.</translation>
 <translation id="290105521672621980">File menggunakan fitur yang tidak didukung</translation>
 <translation id="2901348420151309559">Aplikasi dan foto terbaru</translation>
 <translation id="2901431118738474110">Kunci sandi ini tidak berfungsi lagi. Kunci sandi ini telah dihapus dari <ph name="RPID"/> dan akan segera dihapus dari sini. &lt;a href='https://support.google.com/chrome/?p=passkeys'&gt;Tentang kunci sandi&lt;/a&gt;</translation>
@@ -2547,7 +2547,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="2946119680249604491">Tambahkan koneksi</translation>
 <translation id="2946190589196900944">Batas layar</translation>
 <translation id="2946640296642327832">Aktifkan Bluetooth</translation>
-<translation id="1130593361639324030">Untuk berbagi atau bergabung ke grup tab, Anda harus dapat login ke Brave</translation>
+<translation id="1130593361639324030">Untuk berbagi atau bergabung ke grup tab, Anda harus dapat login ke Crux</translation>
 <translation id="2947605845283690091">Penjelajahan web seharusnya cepat. Sempatkan untuk <ph name="BEGIN_LINK"/>memeriksa ekstensi Anda<ph name="END_LINK"/> sekarang.</translation>
 <translation id="2948287943780377675">{FILE_COUNT,plural, =1{Lepaskan file di sini}other{Lepaskan file di sini}}</translation>
 <translation id="2948300991547862301">Buka <ph name="PAGE_TITLE"/></translation>
@@ -2589,7 +2589,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="2979893796619951531">Kecualikan situs</translation>
 <translation id="2981113813906970160">Tampilkan kursor mouse besar</translation>
 <translation id="2981728693230031897">Ringkas halaman ini dengan Gemini</translation>
-<translation id="2796865350547626179">Tanya Mode AI di Brave Penelusuran</translation>
+<translation id="3534754793500896704">Tanya Mode AI di Crux Penelusuran</translation>
 <translation id="2983373101216420412">Tingkat daya baterai casing <ph name="PERCENTAGE"/>%.</translation>
 <translation id="2983818520079887040">Setelan...</translation>
 <translation id="2984727013951557074">File sedang disinkronkan ke Drive.</translation>
@@ -2680,7 +2680,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="3032204772252313646">Teks otomatis</translation>
 <translation id="3032272345862007156">Tema AI terbaru <ph name="INDEX"/></translation>
 <translation id="3033167916029856961">Mode Jangan Ganggu diaktifkan</translation>
-<translation id="2503604114553969437">Brave Penelusuran di Brave</translation>
+<translation id="2503604114553969437">Crux Penelusuran di Crux</translation>
 <translation id="3036546437875325427">Aktifkan Flash</translation>
 <translation id="3036602651971781493">Situs mungkin menggunakan layanan perlindungan konten untuk memutar konten yang dilindungi hak cipta atau mengenali browser yang Anda gunakan</translation>
 <translation id="3036907164806060573">Mimpi</translation>
@@ -2715,7 +2715,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="3060694926634506594">Keahlian</translation>
 <translation id="3060952009917586498">Ubah bahasa perangkat. Bahasa saat ini adalah <ph name="LANGUAGE"/>.</translation>
 <translation id="3060987956645097882">Kami tidak dapat membuat koneksi dengan ponsel Anda. Pastikan ponsel berada di dekat Anda, tidak terkunci, serta Bluetooth dan Wi-Fi aktif.</translation>
-<translation id="501178722143848696">Teks akan dikirim ke Brave untuk diproses.</translation>
+<translation id="501178722143848696">Teks akan dikirim ke Crux untuk diproses.</translation>
 <translation id="306166624240243643">Tinjau pembaruan nama dan URL</translation>
 <translation id="3062037978804523418"><ph name="TASK_TITLE"/>: Jika Anda tidak segera merespons, Gemini akan berhenti mengerjakan tugas ini untuk menghemat baterai</translation>
 <translation id="3062655045399308513">Hapus Data Penjelajahan...</translation>
@@ -2754,7 +2754,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="3094080575472025333">Blokir aplikasi</translation>
 <translation id="3094521107841754472">Harga telah berubah dari <ph name="PREVIOUS_PRICE"/> menjadi <ph name="CURRENT_PRICE"/>.</translation>
 <translation id="3095871294753148861">Bookmark, sandi, dan data penjelajahan lainnya disinkronkan dengan akun utama.</translation>
-<translation id="5953727807257924988">Aplikasi dan setelan Anda akan disinkronkan di semua perangkat ChromeOS Flex tempat Anda login dengan Akun Brave Anda. Untuk mengelola data browser yang disimpan di Akun Brave Anda, buka <ph name="LINK_BEGIN"/>setelan Brave<ph name="LINK_END"/>.</translation>
+<translation id="5953727807257924988">Aplikasi dan setelan Anda akan disinkronkan di semua perangkat ChromeOS Flex tempat Anda login dengan Akun Crux Anda. Untuk mengelola data browser yang disimpan di Akun Crux Anda, buka <ph name="LINK_BEGIN"/>setelan Crux<ph name="LINK_END"/>.</translation>
 <translation id="3099754485438181407">Coba gaya baru di setelan. Anda dapat beralih kembali ke tampilan klasik kapan saja.</translation>
 <translation id="3101126716313987672">Cahaya redup</translation>
 <translation id="3101709781009526431">Tanggal dan waktu</translation>
@@ -2844,14 +2844,14 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="3165390001037658081">Beberapa operator mungkin memblokir fitur ini.</translation>
 <translation id="316542773973815724">Navigasi</translation>
 <translation id="3165734944977250074">File tidak dapat dipindahkan karena sudah tidak ada</translation>
-<translation id="7022835003517353063">Gunakan Brave Penelusuran langsung dari kolom URL browser Anda dan saat Anda membuka tab baru.</translation>
+<translation id="2348849367147649268">Gunakan Crux Penelusuran langsung dari kolom URL browser Anda dan saat Anda membuka tab baru.</translation>
 <translation id="3166443275568926403">Performa dan Status Baterai</translation>
 <translation id="3167446923957429259">Gerakkan bibir Anda ke kiri</translation>
 <translation id="3167562202484086668">Hapus semua data <ph name="BRAND"/></translation>
 <translation id="3175067642577044620">Isi</translation>
 <translation id="3175862692832442091">Hutan</translation>
 <translation id="3176347586396987181">Gunakan “z” untuk menekan lama tombol mouse</translation>
-<translation id="2317361289446458781">Gunakan Brave Penelusuran di Edge</translation>
+<translation id="5574719510353856321">Gunakan Crux Penelusuran di Edge</translation>
 <translation id="3177338796769255211">Login untuk mendapatkan bookmark dan lainnya di semua perangkat Anda</translation>
 <translation id="3177430966804511955">Kelola aplikasi web terisolasi (beta)</translation>
 <translation id="31774765611822736">Tab baru di sisi kiri</translation>
@@ -2971,7 +2971,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="3261798996834477302">Bunyikan Situs Bawah</translation>
 <translation id="3261832505033014216">Kunci sandi untuk <ph name="USER_EMAIL"/></translation>
 <translation id="3262261769033093854">Jangan izinkan situs merekam dan menggunakan input mouse Anda</translation>
-<translation id="2255934964289231599">Karena akun ini dikelola oleh <ph name="DOMAIN"/>, Anda tidak akan logout dari Akun Brave Anda. Bookmark, histori, sandi, dan setelan lainnya tidak akan disinkronkan lagi. Namun, data yang disinkronkan sebelumnya akan tetap disimpan di Akun Brave Anda dan dapat dikelola di <ph name="BEGIN_LINK"/>Brave Dasbor<ph name="END_LINK"/>.</translation>
+<translation id="2255934964289231599">Karena akun ini dikelola oleh <ph name="DOMAIN"/>, Anda tidak akan logout dari Akun Crux Anda. Bookmark, histori, sandi, dan setelan lainnya tidak akan disinkronkan lagi. Namun, data yang disinkronkan sebelumnya akan tetap disimpan di Akun Crux Anda dan dapat dikelola di <ph name="BEGIN_LINK"/>Crux Dasbor<ph name="END_LINK"/>.</translation>
 <translation id="3262986719682892278">Terlalu besar</translation>
 <translation id="3264544094376351444">Font Sans-serif</translation>
 <translation id="3264582393905923483">Konteks</translation>
@@ -3081,7 +3081,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="3348973040180736882">Mendekompresi</translation>
 <translation id="3349933790966648062">Jejak Memori</translation>
 <translation id="3351472127384196879">Tambahkan atau temukan tombol di pen</translation>
-<translation id="2198340416484774609">Aplikasi Brave versi lama tidak dapat dibuka di perangkat Mac setelah Desember 2022. Anda dapat memeriksa apakah versi baru telah tersedia.</translation>
+<translation id="2198340416484774609">Aplikasi Crux versi lama tidak dapat dibuka di perangkat Mac setelah Desember 2022. Anda dapat memeriksa apakah versi baru telah tersedia.</translation>
 <translation id="3354972872297836698">Tidak dapat menyambungkan ke perangkat <ph name="DEVICE_NAME"/>; pilih perangkat untuk mencoba lagi</translation>
 <translation id="335581015389089642">Ucapan</translation>
 <translation id="3355936511340229503">Kesalahan sambungan</translation>
@@ -3184,7 +3184,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="3431715928297727378"><ph name="WINDOW_TITLE"/> - <ph name="MEMORY_VALUE"/> dikosongkan</translation>
 <translation id="3432762828853624962">Pekerja Bersama</translation>
 <translation id="3433507769937235446">Kunci saat pergi</translation>
-<translation id="3044702330949941099">Pengelola Sandi Brave memerlukan lebih banyak akses</translation>
+<translation id="3044702330949941099">Pengelola Sandi Crux memerlukan lebih banyak akses</translation>
 <translation id="3434107140712555581"><ph name="BATTERY_PERCENTAGE"/>%</translation>
 <translation id="3434475275396485144">Setelan ini dikelola oleh administrator ponsel Anda</translation>
 <translation id="3434512374684753970">Audio &amp; Video</translation>
@@ -3491,7 +3491,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="3652181838577940678">Temukan tombol di pen Anda</translation>
 <translation id="3653160965917900914">Berbagi file dalam jaringan</translation>
 <translation id="3653227677390502622">Responsif</translation>
-<translation id="3653887973853407813">Kamu tidak bisa menggunakan ekstensi ini. Orang tua atau wali telah menonaktifkan “Izin untuk situs, aplikasi, dan ekstensi” untuk Brave.</translation>
+<translation id="3653887973853407813">Kamu tidak bisa menggunakan ekstensi ini. Orang tua atau wali telah menonaktifkan “Izin untuk situs, aplikasi, dan ekstensi” untuk Crux.</translation>
 <translation id="3653999333232393305">Terus izinkan <ph name="HOST"/> mengakses mikrofon Anda</translation>
 <translation id="3654045516529121250">Baca setelan aksesibilitas Anda</translation>
 <translation id="3654682977761834281">Data dari situs tersemat</translation>
@@ -3605,7 +3605,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="3727473233247516571">Subframe yang Disimpan di Back/Forward Cache: <ph name="BACK_FORWARD_CACHE_PAGE_URL"/></translation>
 <translation id="3727558469988088200">Dapatkan Kunci Sandi</translation>
 <translation id="3727843212509629024">PIN salah. Coba lagi</translation>
-<translation id="8077319455765501118">Untuk menggunakan Pengelola Sandi Brave dengan Rantai Kunci macOS, luncurkan kembali Brave dan izinkan akses Rantai Kunci. Tab Anda akan dibuka lagi setelah peluncuran kembali.</translation>
+<translation id="8077319455765501118">Untuk menggunakan Pengelola Sandi Crux dengan Rantai Kunci macOS, luncurkan kembali Crux dan izinkan akses Rantai Kunci. Tab Anda akan dibuka lagi setelah peluncuran kembali.</translation>
 <translation id="3728188878314831180">Menerima notifikasi yang diterima ponsel Anda</translation>
 <translation id="3728572446941976198">Konten Anda tidak akan digunakan oleh petugas peninjau untuk meningkatkan kualitas AI. Organisasi Anda mungkin mengubah setelan ini kapan saja</translation>
 <translation id="3728681439294129328">Konfigurasikan alamat jaringan</translation>
@@ -3764,7 +3764,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="3825635794653163640">Tampilkan titik di ikon aplikasi untuk notifikasi aplikasi</translation>
 <translation id="3826071569074535339">Diizinkan menggunakan sensor gerakan</translation>
 <translation id="3826086052025847742">Log ChromeOS Flex</translation>
-<translation id="3826440694796503677">Administrator Anda telah menonaktifkan penambahan lebih banyak Akun Brave</translation>
+<translation id="3826440694796503677">Administrator Anda telah menonaktifkan penambahan lebih banyak Akun Crux</translation>
 <translation id="3827548509471720579">Kecerahan tampilan</translation>
 <translation id="3827774300009121996">Layar &amp;Penuh</translation>
 <translation id="3828029223314399057">Cari bookmark</translation>
@@ -3838,11 +3838,11 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="3877209288227498506">Pilih untuk menampilkan penggunaan memori dan gambar di pratinjau kartu informasi tab</translation>
 <translation id="3879748587602334249">Pengelola download</translation>
 <translation id="3880513902716032002">Beberapa halaman yang Anda buka akan dipramuat</translation>
-<translation id="6655425225434903659">Telusuri Halaman Ini dengan Brave</translation>
+<translation id="6655425225434903659">Telusuri Halaman Ini dengan Crux</translation>
 <translation id="3884152383786131369">Konten web yang tersedia dalam beberapa bahasa akan menggunakan bahasa pertama yang didukung dari daftar ini. Preferensi ini akan disinkronkan dengan setelan browser Anda. <ph name="BEGIN_LINK_LEARN_MORE"/>Pelajari lebih lanjut<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="3885112598747515383">Update dikelola oleh administrator Anda</translation>
 <translation id="3888501106166145415">Jaringan Wi-Fi terkait</translation>
-<translation id="3518294595762833244">Aktifkan Sinkronisasi Brave untuk menggunakan Wi-Fi Sync</translation>
+<translation id="9187973175391273789">Aktifkan Sinkronisasi Crux untuk menggunakan Wi-Fi Sync</translation>
 <translation id="389313931326656921">Tetapkan tombol akses untuk “Berikutnya”</translation>
 <translation id="3893268973182382220">Tidak dapat memuat panel ini sekarang</translation>
 <translation id="3893536212201235195">Baca dan ubah setelan aksesibilitas Anda</translation>
@@ -3877,7 +3877,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="3917644013202553949">Penyimpanan tidak cukup untuk menyinkronkan file Anda. Coba kosongkan ruang penyimpanan.</translation>
 <translation id="3919145445993746351">Untuk dapat mengakses ekstensi Anda di semua komputer, aktifkan sinkronisasi</translation>
 <translation id="3919229493046408863">Nonaktifkan notifikasi saat perangkat berada di sekitar</translation>
-<translation id="3937043680469836680">Aplikasi Brave versi lama tidak dapat dibuka di perangkat Mac setelah Desember 2022. Hubungi administrator untuk mengupdate ke versi baru atau hapus aplikasi ini.</translation>
+<translation id="3937043680469836680">Aplikasi Crux versi lama tidak dapat dibuka di perangkat Mac setelah Desember 2022. Hubungi administrator untuk mengupdate ke versi baru atau hapus aplikasi ini.</translation>
 <translation id="3919376399641777316">Menggunakan penyimpanan Google Drive</translation>
 <translation id="3919798653937160644">Halaman yang Anda lihat di jendela ini tidak akan muncul di histori browser dan tidak akan meninggalkan jejak lain, seperti cookie, di komputer setelah Anda menutup semua jendela Tamu yang terbuka. Namun, file apa pun yang Anda download akan tersimpan.</translation>
 <translation id="3920909973552939961">Tidak diizinkan menginstal pengelola pembayaran</translation>
@@ -4050,7 +4050,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="4048295959689903187">Pilih Output Audio</translation>
 <translation id="4048384495227695211">Tampilkan <ph name="FILE_NAME"/> dalam Folder</translation>
 <translation id="404894744863342743">Setelah selesai menggunakan file yang didownload, hapus agar orang lain yang menggunakan perangkat ini tidak dapat melihat sandi Anda.</translation>
-<translation id="6514195189436761077">{COUNT,plural, =1{# kontak tidak tersedia. Untuk menggunakan fitur Berbagi Langsung dengan kontak tersebut, tambahkan alamat email yang terkait dengan Akun Brave mereka ke kontak Anda.}other{# kontak tidak tersedia. Untuk menggunakan fitur Berbagi Langsung dengan kontak tersebut, tambahkan alamat email yang terkait dengan Akun Brave mereka ke kontak Anda.}}</translation>
+<translation id="6514195189436761077">{COUNT,plural, =1{# kontak tidak tersedia. Untuk menggunakan fitur Berbagi Langsung dengan kontak tersebut, tambahkan alamat email yang terkait dengan Akun Crux mereka ke kontak Anda.}other{# kontak tidak tersedia. Untuk menggunakan fitur Berbagi Langsung dengan kontak tersebut, tambahkan alamat email yang terkait dengan Akun Crux mereka ke kontak Anda.}}</translation>
 <translation id="4050225813016893843">Metode autentikasi</translation>
 <translation id="4050379682069019014">"<ph name="MAIN_GESTURE"/>" mungkin tumpang tindih dengan "<ph name="CONFLICTING_GESTURE"/>". Jika memungkinkan, coba pilih gestur yang berbeda.</translation>
 <translation id="4050534976465737778">Pastikan kedua perangkat tidak terkunci, berdekatan, serta mengaktifkan Bluetooth. Jika Anda berbagi dengan Chromebook yang tidak ada dalam kontak Anda, pastikan Chromebook sudah mengaktifkan visibilitas Berbagi Langsung (buka area status, lalu aktifkan visibilitas Berbagi Langsung). <ph name="LINK_BEGIN"/>Pelajari lebih lanjut<ph name="LINK_END"/></translation>
@@ -4107,7 +4107,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="4095507791297118304">Layar utama</translation>
 <translation id="4096421352214844684">Menghubungkan ke hotspot ponsel Anda secara otomatis.</translation>
 <translation id="4096797685681362305">Dilihat dalam seminggu terakhir</translation>
-<translation id="4888839742663123585">Telusuri Brave</translation>
+<translation id="4888839742663123585">Telusuri Crux</translation>
 <translation id="4098667039111970300">Alat stilus di toolbar</translation>
 <translation id="4100020874626534113">Izinkan penetapan diakritik yang fleksibel. Misalnya, Anda dapat mengetik “anhs” atau “asnh” untuk mendapatkan “ánh”.</translation>
 <translation id="4100733287846229632">Ruang perangkat hampir habis</translation>
@@ -4348,7 +4348,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="429344752071832554">Jangan Fokuskan Grup</translation>
 <translation id="4294392694389031609"><ph name="FILE_NAME"/> dihapus dari histori download, tetapi masih ada di perangkat Anda</translation>
 <translation id="429530814437327574">Tampilkan bertumpuk</translation>
-<translation id="4295979599050707005">Harap login lagi untuk mengonfirmasi bahwa akun <ph name="USER_EMAIL"/> dapat digunakan dengan situs, aplikasi, dan ekstensi di Brave serta Google Play. Anda juga dapat menghapus akun ini. <ph name="LINK_BEGIN"/>Pelajari lebih lanjut<ph name="LINK_END"/></translation>
+<translation id="4295979599050707005">Harap login lagi untuk mengonfirmasi bahwa akun <ph name="USER_EMAIL"/> dapat digunakan dengan situs, aplikasi, dan ekstensi di Crux serta Google Play. Anda juga dapat menghapus akun ini. <ph name="LINK_BEGIN"/>Pelajari lebih lanjut<ph name="LINK_END"/></translation>
 <translation id="4296632172536745000">Sandi awal Anda untuk situs ini ditemukan dalam pelanggaran data publik. Pada <ph name="DATE"/>, Anda meminta <ph name="BRAND"/> untuk otomatis mengubah sandi Anda.</translation>
 <translation id="4297219207642690536">Mulai ulang dan reset</translation>
 <translation id="4297813521149011456">Rotasi layar</translation>
@@ -4433,7 +4433,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="4363262124589131906">File baru di Drive Saya akan berhenti disinkronkan secara otomatis ke Chromebook ini</translation>
 <translation id="4364129298304269786">Situs mungkin menggunakan layanan perlindungan konten untuk memutar konten yang dilindungi hak cipta</translation>
 <translation id="4364327530094270451">Melon</translation>
-<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 item hanya disimpan ke perangkat ini. Untuk menggunakannya di perangkat lain, simpan sandi di Akun Brave Anda.}other{{ITEM_COUNT} item hanya disimpan ke perangkat ini. Untuk menggunakannya di perangkat lain, simpan sandi di Akun Brave Anda.}}</translation>
+<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 item hanya disimpan ke perangkat ini. Untuk menggunakannya di perangkat lain, simpan sandi di Akun Crux Anda.}other{{ITEM_COUNT} item hanya disimpan ke perangkat ini. Untuk menggunakannya di perangkat lain, simpan sandi di Akun Crux Anda.}}</translation>
 <translation id="4364567974334641491"><ph name="APP_NAME"/> membagikan jendela.</translation>
 <translation id="4364830672918311045">Tampilkan notifikasi</translation>
 <translation id="4367971618859387374">Nama tampilan</translation>
@@ -4453,7 +4453,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="4378363201814870400">Kelola info isi otomatis Anda untuk penjelajahan yang lebih cepat—info seperti sandi, metode pembayaran, alamat, dan kartu tanda pengenal</translation>
 <translation id="4378551569595875038">Menghubungkan...</translation>
 <translation id="4378589147979399051">Mengontrol kursor mouse dengan keyboard utama</translation>
-<translation id="30088850081141729">Tanya Brave Tentang “<ph name="SEARCH_TERMS"/>”</translation>
+<translation id="30088850081141729">Tanya Crux Tentang “<ph name="SEARCH_TERMS"/>”</translation>
 <translation id="4379097572583973456">Situs juga dapat menyematkan konten dari situs lain, misalnya gambar, iklan, dan teks. Situs lain tersebut juga dapat menyimpan data.</translation>
 <translation id="4379281552162875326">Uninstal "<ph name="APP_NAME"/>"?</translation>
 <translation id="4379623957571212011">Pilih gambar untuk langsung menerapkan tema</translation>
@@ -4513,7 +4513,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="44137799675104237">Dengarkan teks dengan suara alami</translation>
 <translation id="4414051792721275732">Saat Anda melakukan gestur untuk mengklik, kecepatan mouse akan berkurang guna memberikan kontrol yang lebih baik. Lakukan lagi gestur tersebut untuk menyelesaikan klik.</translation>
 <translation id="441418754432585599"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="KEY"/></translation>
-<translation id="5749788945734786627">Kelola Akun Brave Anda</translation>
+<translation id="5749788945734786627">Kelola Akun Crux Anda</translation>
 <translation id="4415815425191869676">Selalu aktifkan situs ini</translation>
 <translation id="4416582610654027550">Ketik URL yang valid</translation>
 <translation id="4417555042033340400">{NUM_TABS,plural, =1{Jeda Tab Ini}other{Jeda Tab Ini}}</translation>
@@ -4663,7 +4663,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="4553526521109675518">Anda perlu memulai ulang Chromebook untuk mengubah bahasa perangkat. <ph name="BEGIN_LINK_LEARN_MORE"/>Pelajari lebih lanjut<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="4553807334824079753">Versi baru aplikasi ini diperlukan</translation>
 <translation id="4555769855065597957">Bayangan</translation>
-<translation id="4808253054156608144">Untuk menyimpan sandi ke Akun Brave Anda, login dan aktifkan sinkronisasi.</translation>
+<translation id="4808253054156608144">Untuk menyimpan sandi ke Akun Crux Anda, login dan aktifkan sinkronisasi.</translation>
 <translation id="4556072422434361369"><ph name="SENDER_NAME"/> telah berbagi sandi dengan Anda untuk <ph name="WEBSITE_NAME"/>. Anda dapat menggunakan sandi di formulir login.</translation>
 <translation id="4558542033859106586">Membuka di <ph name="TARGET_APP"/></translation>
 <translation id="4558946868955275132">Hanya aplikasi yang mendukung pilihan bahasa yang ditampilkan di sini</translation>
@@ -4715,7 +4715,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="4589197033939192905"><ph name="PASSWORD_DOMAIN"/> dan <ph name="DOMAIN"/> tampaknya berkaitan. Pastikan Anda memercayai <ph name="DOMAIN"/> sebelum menggunakan sandi Anda.</translation>
 <translation id="4589713469967853491">Log berhasil ditulis ke direktori Download.</translation>
 <translation id="459204634473266369">Tidak ada perangkat yang disimpan ke <ph name="PRIMARY_EMAIL"/></translation>
-<translation id="1653778465074725875">Tanya Brave info tentang gambar ini</translation>
+<translation id="1653778465074725875">Tanya Crux info tentang gambar ini</translation>
 <translation id="4592891116925567110">Aplikasi menggambar dengan stilus</translation>
 <translation id="4593021220803146968">&amp;Buka <ph name="URL"/></translation>
 <translation id="4593962599442730215">Ubah preferensi Anda</translation>
@@ -4737,7 +4737,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="4608500690299898628">&amp;Temukan...</translation>
 <translation id="4609164937357979319">Pemilihan akun</translation>
 <translation id="4610022258080608778">Edit pintasan pilihan</translation>
-<translation id="5734301252738777383">Telusuri halaman ini dengan Brave</translation>
+<translation id="5734301252738777383">Telusuri halaman ini dengan Crux</translation>
 <translation id="4610493438923139095">Tidak tepercaya</translation>
 <translation id="4610637590575890427">Apakah maksud Anda ingin mengunjungi <ph name="SITE"/>?</translation>
 <translation id="4611619000650855880">Jika tombol kiri mouse dipilih, gunakan “/” untuk mengklik dua kali</translation>
@@ -4752,7 +4752,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="4619910360235236556">&amp;Cetak Pilihan Teks...</translation>
 <translation id="4620757807254334872">mouse</translation>
 <translation id="4620809267248568679">Setelan ini diberlakukan oleh ekstensi.</translation>
-<translation id="6043913159431614914">Anda dapat menelusuri halaman ini dengan Brave untuk mendapatkan info bermanfaat tambahan</translation>
+<translation id="6043913159431614914">Anda dapat menelusuri halaman ini dengan Crux untuk mendapatkan info bermanfaat tambahan</translation>
 <translation id="4622051949285931942">Nonaktifkan update otomatis?</translation>
 <translation id="4623167406982293031">Verifikasi akun</translation>
 <translation id="4623894491222334521">Dokumen identitas</translation>
@@ -4823,7 +4823,7 @@ Anda dapat mengelola setelan akun ini dengan menginstal aplikasi Family Link di 
 <translation id="4676595058027112862">Phone Hub, Pelajari Lebih Lanjut</translation>
 <translation id="4676616966096505747">Beberapa data belum disimpan di akun Anda</translation>
 <translation id="4677772697204437347">Memori GPU</translation>
-<translation id="467809019005607715">Brave Slide</translation>
+<translation id="467809019005607715">Crux Slide</translation>
 <translation id="4678848110205818817">Kartu Kredit/Debit</translation>
 <translation id="4679018849559620189">Tindakan ini membantu Anda mengakses kunci sandi tersimpan Anda di perangkat mana pun</translation>
 <translation id="467907880657121641">iPhone</translation>
@@ -5016,7 +5016,7 @@ Gunakan Ctrl + Alt + Kurangi kecerahan untuk memperkecil.</translation>
 <translation id="4823484602432206655">Membaca dan mengubah setelan perangkat dan pengguna</translation>
 <translation id="4824037980212326045">Pencadangan dan pemulihan Linux</translation>
 <translation id="4824263260587281352">Ubah kombinasi tombol <ph name="KEY_COMBINATION"/></translation>
-<translation id="8721059978774585764">Akun Brave: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
+<translation id="8721059978774585764">Akun Crux: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
 <translation id="4824958205181053313">Batalkan sinkronisasi?</translation>
 <translation id="5987361654425302510">Pelajari lebih lanjut Crux Root Store di tab baru.</translation>
 <translation id="4825532258163983651">Tidak dapat menghapus kunci sandi</translation>
@@ -5025,7 +5025,7 @@ Gunakan Ctrl + Alt + Kurangi kecerahan untuk memperkecil.</translation>
       Chrome Root Program, dan akan terus ditinjau secara berkelanjutan.</translation>
 <translation id="4827283332383516812">Hapus kartu</translation>
 <translation id="4827675678516992122">Tidak dapat terhubung</translation>
-<translation id="4536267179863600153">Fitur periksa ejaan lanjutan di browser Brave (teks dikirimkan ke Brave untuk mendapatkan saran ejaan)</translation>
+<translation id="4536267179863600153">Fitur periksa ejaan lanjutan di browser Crux (teks dikirimkan ke Crux untuk mendapatkan saran ejaan)</translation>
 <translation id="4827904420700932487">Buat Kode QR untuk Gambar ini</translation>
 <translation id="4827970183019354123">Pemeriksa URL</translation>
 <translation id="4828567746430452681">"<ph name="EXTENSION_NAME"/>" tidak lagi didukung</translation>
@@ -5036,7 +5036,7 @@ Gunakan Ctrl + Alt + Kurangi kecerahan untuk memperkecil.</translation>
 <translation id="4835598628985424375">Mengerutkan bibir</translation>
 <translation id="4835677468087803981">Sembunyikan PIN</translation>
 <translation id="4836504898754963407">Mengelola sidik jari</translation>
-<translation id="7528143959514158804">Ubah kembali ke Brave Penelusuran?</translation>
+<translation id="5874707827918919153">Ubah kembali ke Crux Penelusuran?</translation>
 <translation id="4838170306476614339">Lihat foto, media, dan notifikasi ponsel</translation>
 <translation id="4838327282952368871">Seperti mimpi</translation>
 <translation id="4838836835474292213">Akses baca papan klip diizinkan</translation>
@@ -5072,7 +5072,7 @@ Gunakan Ctrl + Alt + Kurangi kecerahan untuk memperkecil.</translation>
 <translation id="4854603338816296098">Alamat dihapus</translation>
 <translation id="485480310608090163">Setelan dan izin lainnya</translation>
 <translation id="4857304314344645169">Lihat penjelasan langkah demi langkah tentang soal apa pun</translation>
-<translation id="1913048435257025864">Tanya Brave tentang halaman sebelumnya: <ph name="PAGE_TITLE"/></translation>
+<translation id="1913048435257025864">Tanya Crux tentang halaman sebelumnya: <ph name="PAGE_TITLE"/></translation>
 <translation id="485806788160414322">Putar atau jeda media</translation>
 <translation id="4858913220355269194">Ronaldo</translation>
 <translation id="4860012864737017059">Tab terbaru</translation>
@@ -5244,7 +5244,7 @@ Gunakan Ctrl + Alt + Kurangi kecerahan untuk memperkecil.</translation>
 <translation id="4980805016576257426">Ekstensi ini berisi software perusak.</translation>
 <translation id="1155815349907965796">Sandi Anda tidak dibagikan. Periksa koneksi internet dan pastikan Anda login ke Crux. Lalu, coba lagi.</translation>
 <translation id="498624032394115435">Siapa saja yang memiliki link ini dapat mengedit semua tab.</translation>
-<translation id="6814280300414171363">Anda dapat memilih jenis data yang akan disinkronkan di setelan kapan saja. Brave dapat mempersonalisasi Penelusuran dan layanan lainnya berdasarkan histori Anda.</translation>
+<translation id="6814280300414171363">Anda dapat memilih jenis data yang akan disinkronkan di setelan kapan saja. Crux dapat mempersonalisasi Penelusuran dan layanan lainnya berdasarkan histori Anda.</translation>
 <translation id="4986728572522335985">Tindakan ini akan menghapus semua data di kunci keamanan, termasuk PIN-nya</translation>
 <translation id="4988526792673242964">Halaman</translation>
 <translation id="4989479404508898003">Anda dapat menelusuri histori penjelajahan berdasarkan konten halaman umum, bukan hanya judul halaman dan URL, serta melihat hasil yang lebih baik</translation>
@@ -5263,7 +5263,7 @@ Gunakan Ctrl + Alt + Kurangi kecerahan untuk memperkecil.</translation>
 <translation id="4997086284911172121">Tidak ada koneksi internet.</translation>
 <translation id="4998430619171209993">Aktif</translation>
 <translation id="4999804342505941663">Aktifkan Jangan Ganggu</translation>
-<translation id="2033688757301422080">Mode AI Brave Penelusuran</translation>
+<translation id="2033688757301422080">Mode AI Crux Penelusuran</translation>
 <translation id="5001526427543320409">Cookie pihak ketiga</translation>
 <translation id="5003070249435823986">Gunakan gestur untuk masuk ke mode scroll, lalu gerakkan kepala Anda ke arah yang Anda inginkan untuk men-scroll. Gunakan gestur lagi untuk keluar dari mode scroll.</translation>
 <translation id="5003993274120026347">Kalimat berikutnya</translation>
@@ -5294,7 +5294,7 @@ Gunakan Ctrl + Alt + Kurangi kecerahan untuk memperkecil.</translation>
 <translation id="5022206631034207923">Layar kunci, kontrol</translation>
 <translation id="5024511550058813796">Histori Anda akan tersedia di semua perangkat yang disinkronkan, sehingga Anda dapat melanjutkan kegiatan Anda</translation>
 <translation id="5024992827689317672">Data dihapus</translation>
-<translation id="5026492829171796515">Login untuk menambahkan Akun Brave</translation>
+<translation id="5026492829171796515">Login untuk menambahkan Akun Crux</translation>
 <translation id="5026806129670917316">Aktifkan Wi-Fi</translation>
 <translation id="5026874946691314267">Jangan tampilkan pemberitahuan ini lagi</translation>
 <translation id="5027550639139316293">Sertifikat Email</translation>
@@ -5302,7 +5302,7 @@ Gunakan Ctrl + Alt + Kurangi kecerahan untuk memperkecil.</translation>
 <translation id="5031769842769721381">{SELECTED_ITEMS,plural, =0{Alamat}=1{Alamat ({SELECTED_ITEMS})}other{Alamat ({SELECTED_ITEMS})}}</translation>
 <translation id="5032430150487044192">Tidak dapat membuat Kode QR</translation>
 <translation id="5033137252639132982">Tidak diizinkan menggunakan sensor gerakan</translation>
-<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> dapat menggunakan Pengelola Sandi Brave untuk membantu Anda login. <ph name="BEGIN_LINK"/>Pelajari cara <ph name="ACTOR_NAME"/> menangani data Anda<ph name="END_LINK"/></translation>
+<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> dapat menggunakan Pengelola Sandi Crux untuk membantu Anda login. <ph name="BEGIN_LINK"/>Pelajari cara <ph name="ACTOR_NAME"/> menangani data Anda<ph name="END_LINK"/></translation>
 <translation id="5035846135112863536">Pilih "Detail selengkapnya" di bawah untuk mendapatkan informasi selengkapnya dari <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/>.</translation>
 <translation id="5037676449506322593">Pilih Semua</translation>
 <translation id="5038621320029329200">Sertifikat Tepercaya</translation>
@@ -5417,7 +5417,7 @@ Gunakan Ctrl + Alt + Kurangi kecerahan untuk memperkecil.</translation>
 <translation id="5119173345047096771">Mozilla Firefox</translation>
 <translation id="5120886753782992638">Klik di sini untuk mengunjungi <ph name="APPROVED_URL"/></translation>
 <translation id="5121130586824819730">Hard disk Anda sudah penuh. Simpan ke lokasi lain atau kosongkan lebih banyak ruang pada hard disk.</translation>
-<translation id="2995025030822668865">Brave Penelusuran di panel samping</translation>
+<translation id="2995025030822668865">Crux Penelusuran di panel samping</translation>
 <translation id="5123433949759960244">Bola basket</translation>
 <translation id="5125714798187802869">Aktifkan</translation>
 <translation id="5125751979347152379">URL tidak valid.</translation>
@@ -5432,11 +5432,11 @@ Gunakan Ctrl + Alt + Kurangi kecerahan untuk memperkecil.</translation>
 <translation id="5130080518784460891">Eten</translation>
 <translation id="5130675701626084557">Profil tidak dapat didownload. Coba lagi nanti atau hubungi operator untuk mendapatkan bantuan.</translation>
 <translation id="5131591206283983824">Ketuk untuk menarik touchpad</translation>
-<translation id="112893101983775894">Konten Google Drive Anda hanya diakses untuk menyediakan fitur penelusuran file ini. Konten tersebut tidak digunakan untuk meningkatkan kualitas Brave Penelusuran. Brave tidak akan mengakses konten Google Drive Anda kecuali jika Anda secara eksplisit mengupload file.</translation>
+<translation id="112893101983775894">Konten Google Drive Anda hanya diakses untuk menyediakan fitur penelusuran file ini. Konten tersebut tidak digunakan untuk meningkatkan kualitas Crux Penelusuran. Crux tidak akan mengakses konten Google Drive Anda kecuali jika Anda secara eksplisit mengupload file.</translation>
 <translation id="5133035646508467110">Jika Anda berbagi perangkat ini dengan orang lain, Anda dapat menggunakan sidik jari untuk memverifikasi diri Anda setiap kali Anda menggunakan sandi tersimpan</translation>
 <translation id="5135533361271311778">Tidak dapat membuat item bookmark.</translation>
 <translation id="513555878193063507">Tambahkan APN baru</translation>
-<translation id="3013375958255760305">Telusuri gambar ini dengan Brave</translation>
+<translation id="3013375958255760305">Telusuri gambar ini dengan Crux</translation>
 <translation id="5136343472380336530">Pastikan kedua perangkat tidak terkunci, berdekatan, serta mengaktifkan Bluetooth. <ph name="LINK_BEGIN"/>Pelajari lebih lanjut<ph name="LINK_END"/></translation>
 <translation id="5136529877787728692">F7</translation>
 <translation id="5138227688689900538">Tampilkan lebih sedikit</translation>
@@ -5651,7 +5651,7 @@ Gunakan Ctrl + Alt + Kurangi kecerahan untuk memperkecil.</translation>
 <translation id="5298315677001348398">Ingin melanjutkan dan mengizinkan software ini melakukan perubahan pada perangkat Anda?</translation>
 <translation id="5299109548848736476">Jangan Lacak</translation>
 <translation id="5299558715747014286">Melihat dan mengelola grup tab Anda</translation>
-<translation id="5300667117276823109">Percakapan Anda dengan Gemini serta <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>data Brave Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> tidak akan ditinjau atau digunakan untuk meningkatkan kualitas model AI generatif. Gemini adalah AI dan dapat membuat kesalahan.</translation>
+<translation id="5300667117276823109">Percakapan Anda dengan Gemini serta <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>data Crux Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> tidak akan ditinjau atau digunakan untuk meningkatkan kualitas model AI generatif. Gemini adalah AI dan dapat membuat kesalahan.</translation>
 <translation id="5301398529256275325">Coba ajukan permintaan seperti “ringkas halaman ini” atau pertanyaan Anda sendiri.</translation>
 <translation id="5301954838959518834">Oke, mengerti</translation>
 <translation id="5302032366299160685">Tunggu file terbuka sebelum mencoba lagi</translation>
@@ -5909,7 +5909,7 @@ Anda dapat menetapkan beberapa tombol akses untuk tindakan ini.</translation>
 <translation id="5501809658163361512">{COUNT,plural, =1{Gagal menerima <ph name="ATTACHMENTS"/> dari <ph name="DEVICE_NAME"/>}other{Gagal menerima <ph name="ATTACHMENTS"/> dari <ph name="DEVICE_NAME"/>}}</translation>
 <translation id="5501979953419946416">Tulis sesuatu yang baru</translation>
 <translation id="5502500733115278303">Diimpor dari Firefox</translation>
-<translation id="8276179085852351028">Telusuri Gambar Ini dengan Brave</translation>
+<translation id="8276179085852351028">Telusuri Gambar Ini dengan Crux</translation>
 <translation id="5503910407200952415">{NUM_PROFILES,plural, =1{&amp;Tutup profil ini}other{&amp;Tutup profil ini (# windows)}}</translation>
 <translation id="5503982651688210506">Terus izinkan <ph name="HOST"/> untuk menggunakan dan menggerakkan kamera, serta menggunakan mikrofon Anda</translation>
 <translation id="5505307013568720083">Kehabisan tinta</translation>
@@ -6083,7 +6083,7 @@ Anda dapat menetapkan beberapa tombol akses untuk tindakan ini.</translation>
 <translation id="5645369002069651355">Memverifikasi email</translation>
 <translation id="5646376287012673985">Lokasi</translation>
 <translation id="5646558797914161501">Pengusaha</translation>
-<translation id="3783963471691739258">Telusuri “<ph name="SEARCH_TERMS"/>” di Brave</translation>
+<translation id="3783963471691739258">Telusuri “<ph name="SEARCH_TERMS"/>” di Crux</translation>
 <translation id="5647989922796038257">Bagikan juga semua output audio</translation>
 <translation id="5648021990716966815">Colokan mikrofon</translation>
 <translation id="5648166631817621825">7 hari terakhir</translation>
@@ -6093,7 +6093,7 @@ Anda dapat menetapkan beberapa tombol akses untuk tindakan ini.</translation>
 <translation id="565461030474814383">Simpan di Akun?</translation>
 <translation id="5654751240928365405">Ekstensi ini dinonaktifkan karena tidak lagi didukung</translation>
 <translation id="5655823808357523308">Sesuaikan tampilan warna di layar Anda</translation>
-<translation id="4196805003686694274">Kirim Masukan ke Brave</translation>
+<translation id="4196805003686694274">Kirim Masukan ke Crux</translation>
 <translation id="5656944594833183876">Dapatkan bantuan untuk tugas Anda</translation>
 <translation id="5659593005791499971">Email</translation>
 <translation id="5663459693447872156">Alihkan ke lebar paruh secara otomatis</translation>
@@ -6162,7 +6162,7 @@ Anda dapat menetapkan beberapa tombol akses untuk tindakan ini.</translation>
 <translation id="5724723163580775373">Fokus besar</translation>
 <translation id="5725112283692663422">Kirim masukan untuk Buat tema dengan AI</translation>
 <translation id="5727728807527375859">Ekstensi, aplikasi, dan tema dapat membahayakan komputer. Yakin ingin lanjut?</translation>
-<translation id="5538728979139612034">Tab dibagikan untuk menghasilkan jawaban yang lebih relevan. Brave menggunakan konten dan URL tab yang terbuka saat Anda memulai percakapan baru. Anda dapat mengubah setelan ini kapan saja.</translation>
+<translation id="5538728979139612034">Tab dibagikan untuk menghasilkan jawaban yang lebih relevan. Crux menggunakan konten dan URL tab yang terbuka saat Anda memulai percakapan baru. Anda dapat mengubah setelan ini kapan saja.</translation>
 <translation id="2107224060567800228">Layanan Crux tertaut</translation>
 <translation id="5729712731028706266">&amp;Lihat</translation>
 <translation id="5731247495086897348">Tem&amp;pel dan Buka</translation>
@@ -6198,7 +6198,7 @@ Anda dapat menetapkan beberapa tombol akses untuk tindakan ini.</translation>
 <translation id="5758631781033351321">Daftar bacaan Anda akan ditampilkan di sini</translation>
 <translation id="5759397201362801675">Pilih mood</translation>
 <translation id="5759728514498647443">Dokumen yang Anda kirim untuk dicetak melalui <ph name="APP_NAME"/> dapat dibaca oleh <ph name="APP_NAME"/>.</translation>
-<translation id="479627652412010603">Hapus juga data penjelajahan (<ph name="URL"/>) yang mungkin akan membuat Anda logout dari Brave.com. <ph name="LEARN_MORE"/></translation>
+<translation id="1078284875970359597">Hapus juga data penjelajahan (<ph name="URL"/>) yang mungkin akan membuat Anda logout dari Crux.com. <ph name="LEARN_MORE"/></translation>
 <translation id="576283132499202180">Agar tetap aman saat online dengan pilihan orang tuamu, login ke profilmu sendiri sebagai <ph name="USER_EMAIL"/></translation>
 <translation id="5763175484528521679">Error Update</translation>
 <translation id="5763751966069581670">Tidak ada perangkat USB yang ditemukan</translation>
@@ -6218,7 +6218,7 @@ Anda dapat menetapkan beberapa tombol akses untuk tindakan ini.</translation>
 <translation id="5776450228446082914">Daftar situs yang dapat dibuka di browser mana pun.</translation>
 <translation id="5776571780337000608">Anda dapat membuka dan mengedit file yang didukung dengan aplikasi ini dari file browser Anda atau aplikasi lainnya. Untuk mengontrol file mana yang akan dibuka dengan aplikasi ini secara default, <ph name="BEGIN_LINK"/>pelajari cara menyetel aplikasi default di perangkat Anda<ph name="END_LINK"/>.</translation>
 <translation id="4846204067081059585">Buka Crux</translation>
-<translation id="5778491106820461378">Dari <ph name="LINK_BEGIN"/>Setelan<ph name="LINK_END"/>, Anda dapat mengelola Akun Brave yang digunakan untuk login. Izin yang Anda berikan ke situs dan aplikasi dapat berlaku untuk semua akun. Jika tidak ingin situs atau aplikasi mengakses info akun, Anda dapat login ke <ph name="DEVICE_TYPE"/> sebagai tamu.</translation>
+<translation id="5778491106820461378">Dari <ph name="LINK_BEGIN"/>Setelan<ph name="LINK_END"/>, Anda dapat mengelola Akun Crux yang digunakan untuk login. Izin yang Anda berikan ke situs dan aplikasi dapat berlaku untuk semua akun. Jika tidak ingin situs atau aplikasi mengakses info akun, Anda dapat login ke <ph name="DEVICE_TYPE"/> sebagai tamu.</translation>
 <translation id="5780011244986845107">Folder yang Anda pilih berisi file sensitif. Yakin ingin memberi "<ph name="APP_NAME"/>" akses baca permanen ke folder ini?</translation>
 <translation id="5780973441651030252">Prioritas proses</translation>
 <translation id="5781120434102258025">Pindahkan data akun sekolah ke akun pribadi Anda</translation>
@@ -6395,7 +6395,7 @@ Anda dapat menetapkan beberapa tombol akses untuk tindakan ini.</translation>
 <translation id="5906974869830879618">Harap masukkan pin</translation>
 <translation id="5908474332780919512">Mulai Aplikasi Saat Login</translation>
 <translation id="5910363049092958439">Sim&amp;pan Gambar Sebagai...</translation>
-<translation id="2862917592194634846">Brave Terjemahan</translation>
+<translation id="3401744624913381325">Crux Terjemahan</translation>
 <translation id="5911497236110691522">Untuk beralih ke metode input berikutnya, tekan <ph name="KEY_CODES"/></translation>
 <translation id="5911545422157959623">Bookmark tidak tersedia dalam mode tamu</translation>
 <translation id="5914016309240354769">Alam</translation>
@@ -6433,7 +6433,7 @@ Anda dapat menetapkan beberapa tombol akses untuk tindakan ini.</translation>
 <translation id="594048410531370124">Kunci tombol akses tidak dikenali. Tekan sembarang kunci untuk <ph name="RESPONSE"/>.</translation>
 <translation id="5940614040566393493">Dapatkan saran</translation>
 <translation id="5941711191222866238">Perkecil</translation>
-<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 sandi hanya disimpan ke perangkat ini. Untuk menggunakannya di perangkat lain, simpan sandi di Akun Brave Anda.}other{{PASSWORD_COUNT} sandi hanya disimpan ke perangkat ini. Untuk menggunakannya di perangkat lain, simpan sandi di Akun Brave Anda.}}</translation>
+<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 sandi hanya disimpan ke perangkat ini. Untuk menggunakannya di perangkat lain, simpan sandi di Akun Crux Anda.}other{{PASSWORD_COUNT} sandi hanya disimpan ke perangkat ini. Untuk menggunakannya di perangkat lain, simpan sandi di Akun Crux Anda.}}</translation>
 <translation id="594221546068848596">Telusuri halaman dengan <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
 <translation id="5942779427914696408">Visibilitas perangkat</translation>
 <translation id="5943127421590245687">Verifikasi Anda berhasil. Untuk membuka kunci dan memulihkan data lokal, masukkan sandi <ph name="DEVICE_TYPE"/> lama.</translation>
@@ -6504,7 +6504,7 @@ Anda dapat menetapkan beberapa tombol akses untuk tindakan ini.</translation>
 <translation id="5987624353990540124">{COUNT,plural, =1{Jendela Terisolasi Anda tidak akan dibuka setelah browser diluncurkan kembali}other{{COUNT} jendela Terisolasi Anda tidak akan dibuka lagi setelah browser diluncurkan kembali}}</translation>
 <translation id="598810097218913399">Hapus penetapan</translation>
 <translation id="5988563937187882754">Melirik ke kanan</translation>
-<translation id="1269111638239876694">Saat Anda menjelajahi situs, konten halamannya dienkripsi dan disimpan ke perangkat Anda. Hal ini mungkin memengaruhi performa Brave</translation>
+<translation id="1269111638239876694">Saat Anda menjelajahi situs, konten halamannya dienkripsi dan disimpan ke perangkat Anda. Hal ini mungkin memengaruhi performa Crux</translation>
 <translation id="5990266201903445068">Khusus Wi-Fi</translation>
 <translation id="5990386583461751448">Diterjemahkan</translation>
 <translation id="5991039386730545918">Tema warna halaman yang Anda pilih hanya digunakan saat kontras tinggi sistem aktif</translation>
@@ -6529,7 +6529,7 @@ Anda dapat menetapkan beberapa tombol akses untuk tindakan ini.</translation>
 <translation id="6007053304250788613">Hanya satu layar yang dapat dikecualikan dalam mode cermin</translation>
 <translation id="6007240208646052708">Penelusuran suara dalam bahasa Anda tidak tersedia.</translation>
 <translation id="6007858579659393165">Tab memiliki tampilan transparan baru</translation>
-<translation id="2626511583221319874">Saat diaktifkan, Brave Terjemahan akan menawarkan untuk menerjemahkan situs ke bahasa pilihan Anda. Fitur ini juga dapat menerjemahkan situs secara otomatis.</translation>
+<translation id="228427071357084599">Saat diaktifkan, Crux Terjemahan akan menawarkan untuk menerjemahkan situs ke bahasa pilihan Anda. Fitur ini juga dapat menerjemahkan situs secara otomatis.</translation>
 <translation id="6011193465932186973">Sidik jari</translation>
 <translation id="6011308810877101166">Tingkatkan saran penelusuran</translation>
 <translation id="6011908034087870826">Mengirim link ke <ph name="DEVICE_NAME"/></translation>
@@ -6571,7 +6571,7 @@ Anda dapat menetapkan beberapa tombol akses untuk tindakan ini.</translation>
 <translation id="6052488962264772833">Ketik kode akses untuk memulai transmisi</translation>
 <translation id="6052557981901634648">Buat rencana</translation>
 <translation id="6052976518993719690">Otoritas Sertifikasi SSL</translation>
-<translation id="5270972322901415631">Telusur&amp;i Halaman Ini dengan Brave...</translation>
+<translation id="5270972322901415631">Telusur&amp;i Halaman Ini dengan Crux...</translation>
 <translation id="6054284857788651331">Grup Tab yang Baru Saja Ditutup</translation>
 <translation id="6054819000749443354">Buka Setelan Sistem</translation>
 <translation id="6054961935262556546">Ubah visibilitas</translation>
@@ -6649,7 +6649,7 @@ Anda dapat menetapkan beberapa tombol akses untuk tindakan ini.</translation>
 <translation id="6110794992500777605">Pintasan dan situs saya</translation>
 <translation id="611080676871930948">Kirim masukan tentang mode baca</translation>
 <translation id="6111718295497931251">Hapus akses Google Drive</translation>
-<translation id="934027498329250030">Tanya Brave tentang “<ph name="SEARCH_TERMS"/>”</translation>
+<translation id="934027498329250030">Tanya Crux tentang “<ph name="SEARCH_TERMS"/>”</translation>
 <translation id="6112727384379533756">Tambahkan tiket</translation>
 <translation id="7676995779436500297">Setel mesin telusur default untuk browser Crux dan Peluncur <ph name="DEVICE_TYPE"/></translation>
 <translation id="6113832060210023016">peluncur + klik</translation>
@@ -6817,7 +6817,7 @@ Anda dapat menetapkan beberapa tombol akses untuk tindakan ini.</translation>
 <translation id="6239558157302047471">Muat ulang &amp;frame</translation>
 <translation id="6240637845286751292">Diizinkan. Aktifkan <ph name="LINK_BEGIN"/>akses lokasi sistem<ph name="LINK_END"/>.</translation>
 <translation id="6240821072888636753">Selalu tanya</translation>
-<translation id="4174528239215311406">Untuk menggunakan Pengelola Sandi Brave dengan sistem operasi Anda, luncurkan kembali Brave dan izinkan akses ke pengelola sandi komputer. Tab Anda akan dibuka lagi setelah peluncuran kembali.</translation>
+<translation id="4174528239215311406">Untuk menggunakan Pengelola Sandi Crux dengan sistem operasi Anda, luncurkan kembali Crux dan izinkan akses ke pengelola sandi komputer. Tab Anda akan dibuka lagi setelah peluncuran kembali.</translation>
 <translation id="6241530762627360640">Mengakses informasi tentang perangkat Bluetooth yang disandingkan dengan sistem Anda dan menemukan perangkat Bluetooth di sekitarnya.</translation>
 <translation id="6241844896329831164">Tidak perlu akses</translation>
 <translation id="6242589501614145408">Reset kunci keamanan Anda</translation>
@@ -6826,7 +6826,7 @@ Anda dapat menetapkan beberapa tombol akses untuk tindakan ini.</translation>
 <translation id="6243774244933267674">Server tidak tersedia</translation>
 <translation id="6244245036423700521">Impor File ONC</translation>
 <translation id="6244558433635108262">{COUNT,plural, =1{Jendela Terisolasi Anda tidak akan dibuka lagi.}other{# jendela Terisolasi Anda tidak akan dibuka lagi.}}</translation>
-<translation id="5455369595872837596">Anda dapat mengaksesnya di Pengelola Sandi Brave.</translation>
+<translation id="5455369595872837596">Anda dapat mengaksesnya di Pengelola Sandi Crux.</translation>
 <translation id="2608597470221789302">Pengelola Sandi Crux</translation>
 <translation id="6247620186971210352">Aplikasi tidak ditemukan</translation>
 <translation id="6247708409970142803"><ph name="PERCENTAGE"/>%</translation>
@@ -6853,7 +6853,7 @@ Anda dapat menetapkan beberapa tombol akses untuk tindakan ini.</translation>
 <translation id="6264485186158353794">Kembali agar aman</translation>
 <translation id="6264636978858465832">Pengelola Sandi memerlukan lebih banyak akses</translation>
 <translation id="626495329434552273">Diizinkan mengganti input keyboard Anda</translation>
-<translation id="4597203564165191879">Saat Anda login, Anda dapat menggunakan bookmark, ekstensi, dan info lainnya yang disimpan di Akun Brave Anda di semua perangkat Anda</translation>
+<translation id="4597203564165191879">Saat Anda login, Anda dapat menggunakan bookmark, ekstensi, dan info lainnya yang disimpan di Akun Crux Anda di semua perangkat Anda</translation>
 <translation id="6265159465845424232">Tanyakan sebelum menyalin atau memindahkan file Microsoft ke Microsoft OneDrive</translation>
 <translation id="6265687851677020761">Hapus port</translation>
 <translation id="6266532094411434237">Menghubungkan ke <ph name="DEVICE"/></translation>
@@ -6986,7 +6986,7 @@ Anda dapat menetapkan beberapa tombol akses untuk tindakan ini.</translation>
 <translation id="6372413553057593904">Tab tidak aktif di "<ph name="WINDOW_TITLE"/>"</translation>
 <translation id="6374077068638737855">Iceweasel</translation>
 <translation id="6374469231428023295">Coba Lagi</translation>
-<translation id="3816315808514424202">Aplikasi Brave versi lama tidak dapat dibuka di perangkat Linux setelah Desember 2022. Hubungi administrator untuk mengupdate ke versi baru atau hapus aplikasi ini.</translation>
+<translation id="3816315808514424202">Aplikasi Crux versi lama tidak dapat dibuka di perangkat Linux setelah Desember 2022. Hubungi administrator untuk mengupdate ke versi baru atau hapus aplikasi ini.</translation>
 <translation id="6377268785556383139">1 hasil untuk '<ph name="SEARCH_TEXT"/>'</translation>
 <translation id="6378392501584240055">Buka di jaringan Wi-Fi</translation>
 <translation id="6379228010899751161">Verifikasi diri Anda untuk memastikan Anda selalu dapat menggunakan sandi di akun Anda, <ph name="ACCOUNT_EMAIL"/></translation>
@@ -7030,7 +7030,7 @@ Anda dapat menetapkan beberapa tombol akses untuk tindakan ini.</translation>
 <translation id="6410257289063177456">File Gambar</translation>
 <translation id="6410328738210026208">Ganti saluran dan Powerwash</translation>
 <translation id="6410390304316730527">Safe Browsing akan melindungi Anda dari penyerang yang dapat mengelabui Anda agar melakukan sesuatu yang berbahaya, misalnya menginstal software berbahaya atau mengungkap informasi pribadi seperti sandi, nomor telepon, atau kartu kredit. Jika dinonaktifkan, harap berhati-hati saat mengakses situs tidak dikenal atau tidak tepercaya.</translation>
-<translation id="6953547846348320454">Saat Anda login, Anda dapat menggunakan tema, setelan, dan info lainnya yang disimpan di Akun Brave Anda di semua perangkat Anda</translation>
+<translation id="6953547846348320454">Saat Anda login, Anda dapat menggunakan tema, setelan, dan info lainnya yang disimpan di Akun Crux Anda di semua perangkat Anda</translation>
 <translation id="6411135999030237579">Tekan lama untuk otomatis mengulangi penekanan tombol</translation>
 <translation id="6415757856498750027">Ketik "w" untuk mendapatkan "ư"</translation>
 <translation id="6415900369006735853">Terhubung ke internet melalui ponsel Anda</translation>
@@ -7150,7 +7150,7 @@ Anda dapat menetapkan beberapa tombol akses untuk tindakan ini.</translation>
 <translation id="6508261954199872201">Aplikasi: <ph name="APP_NAME"/></translation>
 <translation id="6511827214781912955">Sebaiknya hapus <ph name="FILENAME"/>, agar orang lain yang menggunakan perangkat ini tidak dapat melihat sandi Anda</translation>
 <translation id="6512759338201777379">Gambar <ph name="SUBJECT"/> yang dihasilkan <ph name="INDEX"/>, dengan mood <ph name="MOOD"/>.</translation>
-<translation id="6513247462497316522">Brave akan menggunakan data seluler jika Anda tidak terhubung ke jaringan lain.</translation>
+<translation id="6513247462497316522">Crux akan menggunakan data seluler jika Anda tidak terhubung ke jaringan lain.</translation>
 <translation id="6514010653036109809">Perangkat yang tersedia:</translation>
 <translation id="6516990372629061585">Lihat sertifikat yang diimpor dari Linux</translation>
 <translation id="6517382055541687102">Perangkat yang dipilih diubah menjadi <ph name="DEVICE_NAME"/></translation>
@@ -7178,7 +7178,7 @@ Anda dapat menetapkan beberapa tombol akses untuk tindakan ini.</translation>
 <translation id="6532101170117367231">Simpan ke Google Drive</translation>
 <translation id="6532106788206463496">Simpan perubahan</translation>
 <translation id="6532663472409656417">Terdaftar sebagai Perusahaan</translation>
-<translation id="2326703104633309781">Gunakan Brave Terjemahan</translation>
+<translation id="8098455589568010142">Gunakan Crux Terjemahan</translation>
 <translation id="65334502113648172">Tekan tombol panah untuk menciutkan atau meluaskan area layar. Untuk memindahkan area layar, tekan shift dan +, lalu gunakan tombol panah.</translation>
 <translation id="6534018044332449019">Tidak ada aplikasi yang diinstal.</translation>
 <translation id="6535331821390304775">Selalu izinkan <ph name="ORIGIN"/> untuk membuka link jenis ini di aplikasi terkait</translation>
@@ -7197,7 +7197,7 @@ Anda dapat menetapkan beberapa tombol akses untuk tindakan ini.</translation>
 <translation id="6547354035488017500">Kosongkan ruang penyimpanan minimal 512 MB atau perangkat tidak akan merespons. Untuk mengosongkan ruang penyimpanan, hapus file dari penyimpanan perangkat.</translation>
 <translation id="6548240707386871455">Pintasan isi otomatis yang ditingkatkan</translation>
 <translation id="654871471440386944">Aktifkan penjelajahan dengan keyboard?</translation>
-<translation id="2892841437207418944">Buka panel samping Brave Penelusuran</translation>
+<translation id="2892841437207418944">Buka panel samping Crux Penelusuran</translation>
 <translation id="6549038875972762904">Ulangi penyiapan</translation>
 <translation id="6550675742724504774">Opsi</translation>
 <translation id="6550790536557204077"><ph name="BEGIN_LINK"/>Profil Anda dikelola<ph name="END_LINK"/> oleh <ph name="MANAGER"/></translation>
@@ -7295,7 +7295,7 @@ Anda memiliki # sandi lainnya yang telah dibobol. Pengelola Sandi Crux merekomen
 <translation id="6613267708691765962">Memindai malware...</translation>
 <translation id="6614219106064338118">Mulai percakapan</translation>
 <translation id="6615455863669487791">Tunjukkan</translation>
-<translation id="5146630705831894319">Tawarkan Brave Terjemahan untuk situs dan PDF dalam bahasa lain</translation>
+<translation id="3900309297645615926">Tawarkan Crux Terjemahan untuk situs dan PDF dalam bahasa lain</translation>
 <translation id="6618013221808317456">Jangan izinkan situs menggunakan pengoptimalan JavaScript</translation>
 <translation id="6618154741503063152">Tidak dapat mengupload. Lampiran tidak diizinkan.</translation>
 <translation id="6619058681307408113">Daemon Printer Baris (LPD)</translation>
@@ -7389,7 +7389,7 @@ Anda memiliki # sandi lainnya yang telah dibobol. Pengelola Sandi Crux merekomen
 <translation id="6686665106869989887">Tab dipindah ke kanan</translation>
 <translation id="6686676261102452995">Anda buka hari ini</translation>
 <translation id="6686817083349815241">Simpan sandi Anda</translation>
-<translation id="8244419959467378067">Ubah PIN Pengelola Sandi Brave</translation>
+<translation id="8244419959467378067">Ubah PIN Pengelola Sandi Crux</translation>
 <translation id="6687079240787935001">Sembunyikan <ph name="MODULE_TITLE"/></translation>
 <translation id="6689092196793298127">Penyelenggara</translation>
 <translation id="6689948774466767379">Tombol Mouse</translation>
@@ -7415,7 +7415,7 @@ Anda memiliki # sandi lainnya yang telah dibobol. Pengelola Sandi Crux merekomen
 <translation id="6707389671160270963">Sertifikat Klien SSL</translation>
 <translation id="6707671917294473995">Situs tidak diizinkan menggunakan kamera Anda</translation>
 <translation id="6709002550153567782">{NUM_PAGES,plural, =0{<ph name="PAGE_TITLE"/>}=1{<ph name="PAGE_TITLE"/> dan 1 Tab Lainnya}other{<ph name="PAGE_TITLE"/> dan # Tab Lainnya}}</translation>
-<translation id="8994139474789535427">Setelan layanan Brave</translation>
+<translation id="8994139474789535427">Setelan layanan Crux</translation>
 <translation id="6710213216561001401">Sebelumnya</translation>
 <translation id="6710394144992407503">Periksa kesalahan ejaan saat mengetik teks di halaman web</translation>
 <translation id="6711236403841768371">Sebelum <ph name="END_DATE"/></translation>
@@ -7502,7 +7502,7 @@ Anda memiliki # sandi lainnya yang telah dibobol. Pengelola Sandi Crux merekomen
 <translation id="6777817260680419853">Pengalihan diblokir</translation>
 <translation id="6777845730143344223">Pelajari langganan Passpoint lebih lanjut</translation>
 <translation id="6779092717724412415">Untuk membuat sorotan seperti ini, pilih teks mana pun lalu klik kanan.</translation>
-<translation id="4302311572898487420">Pengelola Sandi Brave memerlukan akses ke Rantai Kunci macOS</translation>
+<translation id="4302311572898487420">Pengelola Sandi Crux memerlukan akses ke Rantai Kunci macOS</translation>
 <translation id="677965093459947883">Sangat kecil</translation>
 <translation id="6781005693196527806">&amp;Kelola mesin telusur ...</translation>
 <translation id="6781284683813954823">Link Doodle</translation>
@@ -7579,7 +7579,7 @@ Anda memiliki # sandi lainnya yang telah dibobol. Pengelola Sandi Crux merekomen
 <translation id="6825184156888454064">Urutkan menurut nama</translation>
 <translation id="6827121912381363404">Izinkan semua ekstensi membaca dan mengubah <ph name="PERMITTED_SITE"/></translation>
 <translation id="1553548525520681305">Aplikasi dan setelan Anda akan disinkronkan di semua perangkat ChromeOS tempat Anda login dengan Akun Crux Anda. Untuk opsi sinkronisasi browser, buka <ph name="LINK_BEGIN"/>setelan Crux<ph name="LINK_END"/>.</translation>
-<translation id="8295391943105726234">Aplikasi Brave versi lama tidak dapat dibuka di perangkat Windows setelah Desember 2022. Hubungi administrator untuk mengupdate ke versi baru atau hapus aplikasi ini.</translation>
+<translation id="8295391943105726234">Aplikasi Crux versi lama tidak dapat dibuka di perangkat Windows setelah Desember 2022. Hubungi administrator untuk mengupdate ke versi baru atau hapus aplikasi ini.</translation>
 <translation id="6828182567531805778">Masukkan frasa sandi Anda untuk menyinkronkan data</translation>
 <translation id="6828860976882136098">Gagal menyiapkan pembaruan otomatis bagi semua pengguna (terjadi kesalahan saat mengeksekusi preflight: <ph name="ERROR_NUMBER"/>)</translation>
 <translation id="3612701497488177767">Anda melihat kalender untuk memudahkan Anda membuka acara berikutnya di Crux Kalender.
@@ -7651,7 +7651,7 @@ Anda memiliki # sandi lainnya yang telah dibobol. Pengelola Sandi Crux merekomen
 <translation id="6871644448911473373">Penanggap OCSP: <ph name="LOCATION"/></translation>
 <translation id="6871860225073478239">Bahasa...</translation>
 <translation id="6873156759937047811">PIN:</translation>
-<translation id="5189979109199910058">Saat diaktifkan, Brave Terjemahan akan menawarkan untuk menerjemahkan situs dan PDF ke dalam bahasa pilihan Anda. Fitur ini juga dapat menerjemahkan situs secara otomatis.</translation>
+<translation id="1461267037776518038">Saat diaktifkan, Crux Terjemahan akan menawarkan untuk menerjemahkan situs dan PDF ke dalam bahasa pilihan Anda. Fitur ini juga dapat menerjemahkan situs secara otomatis.</translation>
 <translation id="6873571253135628430">Ubah izin situs</translation>
 <translation id="6874986444867497677">Penginstalan tidak dapat diselesaikan. Coba lagi atau tutup jendela ini.</translation>
 <translation id="6876155724392614295">Sepeda</translation>
@@ -7684,7 +7684,7 @@ Anda memiliki # sandi lainnya yang telah dibobol. Pengelola Sandi Crux merekomen
 <translation id="6900654715912436255">Yakin ingin menghapus mesin telusur ini?</translation>
 <translation id="6900883974539674431">Buat grup tab yang otomatis disimpan dan diperbarui di semua perangkat Anda</translation>
 <translation id="6901024547292737736"><ph name="ACTUAL_CHAR_COUNT"/>/<ph name="MAX_CHAR_COUNT"/></translation>
-<translation id="726370530125960771">Saat Anda menelusuri histori penjelajahan, penelusuran histori Anda, konten halaman yang paling cocok, dan output model yang dihasilkan akan dikirim ke Brave</translation>
+<translation id="726370530125960771">Saat Anda menelusuri histori penjelajahan, penelusuran histori Anda, konten halaman yang paling cocok, dan output model yang dihasilkan akan dikirim ke Crux</translation>
 <translation id="6902066522699286937">Suara untuk dipratinjau</translation>
 <translation id="6902336033320348843">Bagian tidak didukung: <ph name="ERROR_LINE"/></translation>
 <translation id="7118551257572502094">Data Anda akan disinkronkan di semua browser Crux tempat Anda mengaktifkan sinkronisasi untuk akun ini. Untuk opsi sinkronisasi ChromeOS, buka <ph name="LINK_BEGIN"/>setelan ChromeOS<ph name="LINK_END"/>.</translation>
@@ -7753,7 +7753,7 @@ Anda memiliki # sandi lainnya yang telah dibobol. Pengelola Sandi Crux merekomen
 <translation id="695817292005698051">Batas deteksi gestur</translation>
 <translation id="6959882218873172284">Permintaan POST</translation>
 <translation id="6960133692707095572">Buka tanpa tiket</translation>
-<translation id="8979541182892637256">Tidak dapat mendownload file ucapan bahasa <ph name="LANGUAGE"/>. Download akan dicoba nanti. Ucapan akan dikirim ke Brave untuk diproses hingga download selesai.</translation>
+<translation id="8979541182892637256">Tidak dapat mendownload file ucapan bahasa <ph name="LANGUAGE"/>. Download akan dicoba nanti. Ucapan akan dikirim ke Crux untuk diproses hingga download selesai.</translation>
 <translation id="6961327401577924850">Situs biasanya mencari perangkat Bluetooth untuk fitur seperti penyiapan atau sinkronisasi beacon hemat energi, pelacak kesehatan atau kebugaran, atau bohlam lampu smart</translation>
 <translation id="6963772203726867701">Tidak terdeteksi</translation>
 <translation id="6963872466817251924">Penanda kursor teks</translation>
@@ -7857,7 +7857,7 @@ Anda memiliki # sandi lainnya yang telah dibobol. Pengelola Sandi Crux merekomen
 <translation id="7030304022046916278">Mengirimkan URL ke Safe Browsing untuk memeriksanya</translation>
 <translation id="7030695672997239647">Klik kanan tab dan pilih "Tambahkan Tab ke Grup", lalu pilih "Grup Baru"</translation>
 <translation id="7031608529463141342"><ph name="WINDOW_TITLE"/> - Port serial terhubung</translation>
-<translation id="7014059615108255384">Akun Brave: <ph name="USER_EMAIL"/></translation>
+<translation id="7014059615108255384">Akun Crux: <ph name="USER_EMAIL"/></translation>
 <translation id="7033616203784997570">Input maksimal 62 karakter</translation>
 <translation id="7033731598469029604">Penjelajahan Otomatis</translation>
 <translation id="70356134210715500">Dapatkan kunci sandi Anda</translation>
@@ -7867,7 +7867,7 @@ Anda memiliki # sandi lainnya yang telah dibobol. Pengelola Sandi Crux merekomen
 <translation id="7037509989619051237">Teks untuk dipratinjau</translation>
 <translation id="7037633074390821254">Batasan DNS atau CIDR</translation>
 <translation id="7038632520572155338">Tombol akses</translation>
-<translation id="7038710352229712897">Tambahkan Akun Brave lain untuk <ph name="USER_NAME"/></translation>
+<translation id="7038710352229712897">Tambahkan Akun Crux lain untuk <ph name="USER_NAME"/></translation>
 <translation id="7039326228527141150">Akses perangkat USB dari <ph name="VENDOR_NAME"/></translation>
 <translation id="7039697949826432881">Tidak dapat mengupload. File melebihi ukuran maksimum yang didukung sebesar <ph name="MAX_FILE_SIZE"/> MB.</translation>
 <translation id="7039912931802252762">Microsoft Smart Card Logon</translation>
@@ -7921,7 +7921,7 @@ Anda memiliki # sandi lainnya yang telah dibobol. Pengelola Sandi Crux merekomen
 <translation id="5104901478213157523">Tanya Crux info tentang halaman ini: <ph name="PAGE_TITLE"/></translation>
 <translation id="708550780726587276">(tidak dikonfigurasi)</translation>
 <translation id="7086377898680121060">Naikkan kecerahan</translation>
-<translation id="7086672505018440886">Sertakan file log Brave di arsip.</translation>
+<translation id="7086672505018440886">Sertakan file log Crux di arsip.</translation>
 <translation id="7088434364990739311">Pengecekan pembaruan gagal dilakukan (kode kesalahan <ph name="ERROR"/>).</translation>
 <translation id="7088960765736518739">Tombol Akses</translation>
 <translation id="7089253021944603172">Tab Aktif Lagi</translation>
@@ -8322,7 +8322,7 @@ Anda memiliki # sandi lainnya yang telah dibobol. Pengelola Sandi Crux merekomen
 <translation id="7395774987022469191">Seluruh layar</translation>
 <translation id="7396017167185131589">Folder bersama akan muncul di sini</translation>
 <translation id="7396845648024431313"><ph name="APP_NAME"/> akan diluncurkan pada permulaan sistem dan tetap berjalan di latar meskipun Anda telah menutup semua jendela <ph name="PRODUCT_NAME"/>.</translation>
-<translation id="7398815534290329738">Percakapan ditinjau dan digunakan untuk meningkatkan kualitas AI Brave. Gemini adalah AI dan dapat melakukan kesalahan. Beberapa konten mungkin tidak sesuai untuk sebagian orang. Anda dapat <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>mengelola aktivitas<ph name="END_LINK_MANAGE_ACTIVITY"/>, termasuk info tentang lokasi. <ph name="BEGIN_LINK_LEARN_MORE"/>Pelajari lebih lanjut pilihan Anda<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="7398815534290329738">Percakapan ditinjau dan digunakan untuk meningkatkan kualitas AI Crux. Gemini adalah AI dan dapat melakukan kesalahan. Beberapa konten mungkin tidak sesuai untuk sebagian orang. Anda dapat <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>mengelola aktivitas<ph name="END_LINK_MANAGE_ACTIVITY"/>, termasuk info tentang lokasi. <ph name="BEGIN_LINK_LEARN_MORE"/>Pelajari lebih lanjut pilihan Anda<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="7399045143794278225">Sesuaikan sinkronisasi</translation>
 <translation id="7399616692258236448">Permintaan lokasi otomatis diblokir untuk semua situs kecuali situs yang Anda izinkan</translation>
 <translation id="7399802613464275309">Pemeriksaan Keamanan</translation>
@@ -8391,12 +8391,12 @@ Anda memiliki # sandi lainnya yang telah dibobol. Pengelola Sandi Crux merekomen
 <translation id="7434969625063495310">Tidak dapat menambahkan server cetak. Harap periksa konfigurasi server dan coba lagi.</translation>
 <translation id="7435500219604275502">Terapkan update</translation>
 <translation id="7439519621174723623">Tambahkan nama perangkat untuk melanjutkan</translation>
-<translation id="7404610376221341525">Brave Penelusuran</translation>
+<translation id="2774602160722289395">Crux Penelusuran</translation>
 <translation id="7441736921018636843">Untuk mengubah setelan ini, <ph name="BEGIN_LINK"/>reset sinkronisasi<ph name="END_LINK"/> untuk menghapus frasa sandi sinkronisasi</translation>
 <translation id="7441830548568730290">Pengguna lain</translation>
 <translation id="744341768939279100">Buat profil baru</translation>
 <translation id="744366959743242014">Sedang memuat data, proses ini memerlukan waktu beberapa detik.</translation>
-<translation id="6470635120107893736">Akses sandi kapan pun Anda login ke Akun Brave Anda</translation>
+<translation id="6470635120107893736">Akses sandi kapan pun Anda login ke Akun Crux Anda</translation>
 <translation id="7444176988908839653">{COUNT,plural, =0{Cookie akan diblokir lagi hari ini}=1{Cookie akan diblokir lagi besok}other{# hari sebelum cookie diblokir lagi}}</translation>
 <translation id="7448430327655618736">Otomatis menginstal aplikasi</translation>
 <translation id="7448664748118305024">Hapus data yang telah disimpan oleh situs ke perangkat saat Anda menutup semua jendela</translation>
@@ -8543,7 +8543,7 @@ Anda memiliki # sandi lainnya yang telah dibobol. Pengelola Sandi Crux merekomen
 <translation id="7563576896417108627">Sesuaikan dan kontrol <ph name="APP_NAME"/>. Update tersedia.</translation>
 <translation id="756445078718366910">Buka Jendela Browser</translation>
 <translation id="7564847347806291057">Akhiri proses</translation>
-<translation id="756503097602602175">Dari <ph name="LINK_BEGIN"/>Setelan<ph name="LINK_END"/>, Anda dapat mengelola Akun Brave yang digunakan untuk login. Izin yang Anda berikan ke situs dan aplikasi dapat berlaku untuk semua akun. Jika tidak ingin situs atau aplikasi mengakses info akun, Anda dapat login ke <ph name="DEVICE_TYPE"/> sebagai tamu atau menjelajahi web di <ph name="LINK_2_BEGIN"/>jendela Samaran<ph name="LINK_2_END"/>.</translation>
+<translation id="756503097602602175">Dari <ph name="LINK_BEGIN"/>Setelan<ph name="LINK_END"/>, Anda dapat mengelola Akun Crux yang digunakan untuk login. Izin yang Anda berikan ke situs dan aplikasi dapat berlaku untuk semua akun. Jika tidak ingin situs atau aplikasi mengakses info akun, Anda dapat login ke <ph name="DEVICE_TYPE"/> sebagai tamu atau menjelajahi web di <ph name="LINK_2_BEGIN"/>jendela Samaran<ph name="LINK_2_END"/>.</translation>
 <translation id="7566723889363720618">F12</translation>
 <translation id="7566969018588966785">Buat kombinasi tombol</translation>
 <translation id="7567100268516475532">Pindahkan Tab ke Tampilan Terpisah</translation>
@@ -8600,7 +8600,7 @@ Anda memiliki # sandi lainnya yang telah dibobol. Pengelola Sandi Crux merekomen
 <translation id="7612497353238585898">Situs aktif</translation>
 <translation id="7612655942094160088">Fitur telepon yang terhubung aktif.</translation>
 <translation id="7612989789287281429">Memproses login Anda…</translation>
-<translation id="4524799076012309153">Instal ekstensi Brave Penelusuran untuk Microsoft Edge</translation>
+<translation id="3918784458766456893">Instal ekstensi Crux Penelusuran untuk Microsoft Edge</translation>
 <translation id="7615365294369022248">Terjadi error saat menambahkan akun</translation>
 <translation id="7616964248951412133">Situs menggunakan fitur ini untuk merekam dan menggunakan input mouse, seperti untuk game atau aplikasi desktop jarak jauh</translation>
 <translation id="7617263010641145920">Aktifkan Play Store</translation>
@@ -8785,7 +8785,7 @@ Informasi ini dapat mencakup informasi tentang software yang diinstal, file, bro
 Tekan tombol akses atau tombol keyboard yang telah ditetapkan untuk menghapus penetapan.</translation>
 <translation id="7745554356330788383">Muat ulang halaman ini untuk menerapkan setelan yang diperbarui untuk "<ph name="EXTENSION_NAME"/>" di situs ini</translation>
 <translation id="7745677556280361868">Hapus jaringan ini di halaman langganan Passpoint?</translation>
-<translation id="240347841419137708">Untuk mendukung fitur seperti deteksi scam, Brave dapat menggunakan model AI yang berjalan langsung di perangkat Anda. Jika model AI ini nonaktif, fitur tersebut mungkin tidak berfungsi. <ph name="BEGIN_LINK"/>Pelajari lebih lanjut AI di perangkat<ph name="END_LINK"/></translation>
+<translation id="240347841419137708">Untuk mendukung fitur seperti deteksi scam, Crux dapat menggunakan model AI yang berjalan langsung di perangkat Anda. Jika model AI ini nonaktif, fitur tersebut mungkin tidak berfungsi. <ph name="BEGIN_LINK"/>Pelajari lebih lanjut AI di perangkat<ph name="END_LINK"/></translation>
 <translation id="7750228210027921155">Picture-in-picture</translation>
 <translation id="7751260505918304024">Tampilkan semua</translation>
 <translation id="7752832973194460442">Info Aplikasi Android</translation>
@@ -8833,7 +8833,7 @@ Tekan tombol akses atau tombol keyboard yang telah ditetapkan untuk menghapus pe
 <translation id="7777624210360383048">Pintasan <ph name="SHORTCUT"/> untuk <ph name="EXTENSION_NAME"/></translation>
 <translation id="777852709704682967">&amp;Buka Pengelola Bookmark</translation>
 <translation id="7779840061887151693">layar</translation>
-<translation id="7780716468751073938">Percakapan Anda dengan Gemini serta <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>data Brave Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> tidak akan ditinjau atau digunakan untuk meningkatkan kualitas model AI generatif. Gemini adalah AI dan dapat membuat kesalahan. Beberapa konten mungkin tidak sesuai untuk sebagian orang.</translation>
+<translation id="7780716468751073938">Percakapan Anda dengan Gemini serta <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>data Crux Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> tidak akan ditinjau atau digunakan untuk meningkatkan kualitas model AI generatif. Gemini adalah AI dan dapat membuat kesalahan. Beberapa konten mungkin tidak sesuai untuk sebagian orang.</translation>
 <translation id="7780992949171378848">Kirim permintaan tidak bersedia ke situs terkait penggunaan data Anda</translation>
 <translation id="7133029962458727180">Tidak ada lagi saran dari Crux</translation>
 <translation id="7782717250816686129">Simpan data persisten di layar login dan masukkan kredensial ke sesi.</translation>
@@ -9324,7 +9324,7 @@ Simpan file kunci Anda di tempat yang aman. Anda akan membutuhkannya untuk membu
 <translation id="814870937590541483">Tindakan lainnya untuk File Google Drive</translation>
 <translation id="8148760431881541277">Batasi login</translation>
 <translation id="8149596686567059924">Paket pembaruan tidak dapat diekstrak.</translation>
-<translation id="932155016683443951">Untuk menggunakan sandi tersimpan Anda di ponsel, download Brave untuk iOS dan login ke Akun Brave Anda.</translation>
+<translation id="932155016683443951">Untuk menggunakan sandi tersimpan Anda di ponsel, download Crux untuk iOS dan login ke Akun Crux Anda.</translation>
 <translation id="8150396590017071059">Ubah PIN Pengelola Sandi</translation>
 <translation id="8151057139207656239">Detail build disalin</translation>
 <translation id="815114315010033526">Gunakan kode QR saja</translation>
@@ -9381,7 +9381,7 @@ Simpan file kunci Anda di tempat yang aman. Anda akan membutuhkannya untuk membu
 <translation id="8199300056570174101">Properti Perangkat dan Jaringan (Layanan)</translation>
 <translation id="8200772114523450471">Lanjutkan</translation>
 <translation id="8202827109322349110">Buka di editor dasar</translation>
-<translation id="912225951896594871">Panel Brave Penelusuran</translation>
+<translation id="912225951896594871">Panel Crux Penelusuran</translation>
 <translation id="8203152941016626022">Nama perangkat Berbagi Langsung</translation>
 <translation id="8203732864715032075">Mengirim notifikasi dan secara default mengingat komputer ini untuk Message. <ph name="LINK_BEGIN"/>Pelajari lebih lanjut<ph name="LINK_END"/></translation>
 <translation id="8203795194971602413">Klik kanan</translation>
@@ -9617,7 +9617,7 @@ Simpan file kunci Anda di tempat yang aman. Anda akan membutuhkannya untuk membu
 <translation id="8376451933628734023">Uninstal aplikasi web ini jika mencoba mengelabui Anda agar berpikir bahwa ini adalah aplikasi yang berbeda.</translation>
 <translation id="8376532149031784008">Memuat ulang <ph name="DOMAIN"/>...</translation>
 <translation id="8376610503048439696">Ekstensi yang diinstal oleh administrator masih dapat membaca dan mengubah situs ini</translation>
-<translation id="2790916299775928255">Panel samping Brave Penelusuran</translation>
+<translation id="2790916299775928255">Panel samping Crux Penelusuran</translation>
 <translation id="837790003026572432">Mentransmisikan audio tab tidak didukung di perangkat ini</translation>
 <translation id="8378714024927312812">Dikelola oleh organisasi</translation>
 <translation id="8379988659465232385">Nama wajib diisi</translation>
@@ -9656,7 +9656,7 @@ Simpan file kunci Anda di tempat yang aman. Anda akan membutuhkannya untuk membu
 <translation id="8410133743809404768">Anda dapat menelusuri di kolom URL menggunakan "@histori", juga dari halaman Histori</translation>
 <translation id="8411043186249152291">layar penuh</translation>
 <translation id="8412136526970428322">Mengizinkan <ph name="PERMISSION"/> dan <ph name="COUNT"/> lainnya</translation>
-<translation id="4079543638040839237"><ph name="BEGIN_LINK1"/>Persyaratan Brave<ph name="END_LINK1"/> dan <ph name="BEGIN_LINK2"/>Pemberitahuan Privasi Aplikasi Gemini<ph name="END_LINK2"/> berlaku.</translation>
+<translation id="4079543638040839237"><ph name="BEGIN_LINK1"/>Persyaratan Crux<ph name="END_LINK1"/> dan <ph name="BEGIN_LINK2"/>Pemberitahuan Privasi Aplikasi Gemini<ph name="END_LINK2"/> berlaku.</translation>
 <translation id="3557744942374560988">Melindungi dari situs, download, dan ekstensi yang diketahui berbahaya. Saat Anda membuka situs, Crux mengirimkan bagian URL yang disamarkan ke Crux melalui server privasi yang menyembunyikan alamat IP Anda. Jika situs melakukan hal yang mencurigakan, URL lengkap dan bit konten halaman juga akan dikirim.</translation>
 <translation id="8414396119627470038">Login ke <ph name="SITE_ETLD_PLUS_ONE"/> dengan <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/></translation>
 <translation id="8415120635186642416">Riset apa saja</translation>
@@ -9914,7 +9914,7 @@ Simpan file kunci Anda di tempat yang aman. Anda akan membutuhkannya untuk membu
 <translation id="8619803522055190423">Drop shadow</translation>
 <translation id="8620206585293032550">Tampilan tab tidak aktif</translation>
 <translation id="8621979332865976405">Bagikan seluruh layar Anda</translation>
-<translation id="6089523089512126744">Mode AI Brave Penelusuran dan aplikasi terhubung</translation>
+<translation id="6565234141488818996">Mode AI Crux Penelusuran dan aplikasi terhubung</translation>
 <translation id="8624944202475729958"><ph name="PROFILE_NAME"/>: <ph name="ERROR_DESCRIPTION"/></translation>
 <translation id="8625124982056504555">Membaca nomor seri perangkat dan komponen ChromeOS</translation>
 <translation id="862542460444371744">&amp;Ekstensi</translation>
@@ -9929,7 +9929,7 @@ Simpan file kunci Anda di tempat yang aman. Anda akan membutuhkannya untuk membu
 <translation id="8631032106121706562">Puspa</translation>
 <translation id="8632104508818855045">Anda Sebelumnya Memilih Untuk Tidak Mengizinkan Ekstensi Di <ph name="ORIGIN"/></translation>
 <translation id="8633025649649592204">Aktivitas terbaru</translation>
-<translation id="423702950449472136">Aplikasi Brave versi lama tidak dapat dibuka di perangkat Linux setelah Desember 2022. Anda dapat memeriksa apakah versi baru telah tersedia.</translation>
+<translation id="423702950449472136">Aplikasi Crux versi lama tidak dapat dibuka di perangkat Linux setelah Desember 2022. Anda dapat memeriksa apakah versi baru telah tersedia.</translation>
 <translation id="8634348081024879304">Anda tidak akan dapat menggunakan kartu virtual dengan Google Pay lagi. <ph name="BEGIN_LINK"/>Pelajari kartu virtual<ph name="END_LINK"/></translation>
 <translation id="8634703204743010992">Keyboard Virtual ChromeOS</translation>
 <translation id="8635399646025169806">Simpan grup tab?</translation>
@@ -9944,7 +9944,7 @@ Simpan file kunci Anda di tempat yang aman. Anda akan membutuhkannya untuk membu
 <translation id="8642577642520207435">Izin kamera <ph name="APP_NAME"/></translation>
 <translation id="8642900771896232685">2 detik</translation>
 <translation id="8642947597466641025">Perbesar Teks</translation>
-<translation id="6529597483902964581"><ph name="FILE_NAME"/> mungkin berbahaya. Kirim file ke Perlindungan Lanjutan Brave untuk dipindai?</translation>
+<translation id="6529597483902964581"><ph name="FILE_NAME"/> mungkin berbahaya. Kirim file ke Perlindungan Lanjutan Crux untuk dipindai?</translation>
 <translation id="864423554496711319">Perangkat yang disimpan ke akun Anda</translation>
 <translation id="8644655801811752511">Tidak dapat menyetel ulang kunci keamanan. Coba reset kunci setelah memasukkannya.</translation>
 <translation id="8645354835496065562">Terus izinkan akses sensor</translation>
@@ -9975,7 +9975,7 @@ Simpan file kunci Anda di tempat yang aman. Anda akan membutuhkannya untuk membu
 <translation id="8662671328352114214">Bergabung dengan jaringan <ph name="TYPE"/></translation>
 <translation id="8662795692588422978">Pengguna</translation>
 <translation id="8662911384982557515">Ubah halaman beranda Anda menjadi: <ph name="HOME_PAGE"/></translation>
-<translation id="8662978096466608964">Brave tidak dapat menyetel wallpaper.</translation>
+<translation id="8662978096466608964">Crux tidak dapat menyetel wallpaper.</translation>
 <translation id="8663099077749055505">Selalu blokir download otomatis beberapa file di <ph name="HOST"/></translation>
 <translation id="8664389313780386848">&amp;Lihat sumber halaman</translation>
 <translation id="8665110742939124773">Anda memasukkan kode akses yang salah. Coba lagi.</translation>
@@ -10003,7 +10003,7 @@ Simpan file kunci Anda di tempat yang aman. Anda akan membutuhkannya untuk membu
 <translation id="8678538439778360739">Data dienkripsi dengan frasa sandi sinkronisasi Anda pada <ph name="TIME"/>. Data ini tidak mencakup metode pembayaran dan alamat dari Google Pay.</translation>
 <translation id="8678933587484842200">Bagaimana Anda ingin meluncurkan aplikasi ini?</translation>
 <translation id="8679054765393461130">Daftar render pilihan jaringan akan memicu Wi-Fi untuk sering memindai; hal ini mungkin memengaruhi performa jaringan Wi-Fi.</translation>
-<translation id="4251909665067750757">Login untuk mendapatkan bookmark, histori, sandi, dan setelan lain di semua perangkat. Anda juga akan otomatis masuk ke layanan Brave.</translation>
+<translation id="4251909665067750757">Login untuk mendapatkan bookmark, histori, sandi, dan setelan lain di semua perangkat. Anda juga akan otomatis masuk ke layanan Crux.</translation>
 <translation id="8681886425883659911">Iklan diblokir di situs yang dikenal menampilkan iklan yang mengganggu atau menyesatkan</translation>
 <translation id="8682730193597992579"><ph name="PRINTER_NAME"/> terhubung dan siap digunakan</translation>
 <translation id="8683720831806477407">Cakupan Updater</translation>
@@ -10266,7 +10266,7 @@ Informasi ini dapat mencakup informasi tentang software yang diinstal, file, bro
 <translation id="8877448029301136595">[direktori induk]</translation>
 <translation id="8879284080359814990">Tampilkan &amp;Sebagai Tab</translation>
 <translation id="8879921471468674457">Ingat info login</translation>
-<translation id="1470846537074844955">Telusur&amp;i halaman ini dengan Brave...</translation>
+<translation id="1470846537074844955">Telusur&amp;i halaman ini dengan Crux...</translation>
 <translation id="8880054210564666174">Tidak dapat mendownload daftar kontak. Periksa koneksi jaringan Anda, atau <ph name="LINK_BEGIN"/>coba lagi<ph name="LINK_END"/>.</translation>
 <translation id="8881020143150461183">Coba lagi. Untuk dukungan teknis, hubungi <ph name="CARRIER_NAME"/>.</translation>
 <translation id="8881641623099832249">Akun ini tidak dapat menggunakan Gemini</translation>
@@ -10369,7 +10369,7 @@ Informasi ini dapat mencakup informasi tentang software yang diinstal, file, bro
 <translation id="8963117664422609631">Buka setelan situs</translation>
 <translation id="8964927371396953727">Verifikasi diri Anda untuk menggunakan dan menyimpan sandi di akun Anda, <ph name="ACCOUNT_EMAIL"/></translation>
 <translation id="8965037249707889821">Masukkan sandi lama</translation>
-<translation id="3683930175091707015">Mengembangkan ekstensi? Dapatkan informasi terbaru tentang apa saja <ph name="BEGIN_LINK"/>Yang Baru<ph name="END_LINK"/> dengan dokumentasi developer Ekstensi Brave.</translation>
+<translation id="3683930175091707015">Mengembangkan ekstensi? Dapatkan informasi terbaru tentang apa saja <ph name="BEGIN_LINK"/>Yang Baru<ph name="END_LINK"/> dengan dokumentasi developer Ekstensi Crux.</translation>
 <translation id="8967427617812342790">Tambahkan ke daftar bacaan</translation>
 <translation id="8968527460726243404">Penulis Gambar Sistem ChromeOS</translation>
 <translation id="8968766641738584599">Simpan kartu</translation>
@@ -10492,7 +10492,7 @@ Informasi ini dapat mencakup informasi tentang software yang diinstal, file, bro
 <translation id="9042827002460091668">Periksa koneksi internet Anda, lalu coba lagi</translation>
 <translation id="9042893549633094279">Privasi dan keamanan</translation>
 <translation id="9043264199499366189">Berlangganan peristiwa sistem ChromeOS Flex</translation>
-<translation id="41663655423711542">Hubungi Dukungan Disabilitas Brave</translation>
+<translation id="41663655423711542">Hubungi Dukungan Disabilitas Crux</translation>
 <translation id="9044646465488564462">Gagal menyambung ke jaringan: <ph name="DETAILS"/></translation>
 <translation id="9045160989383249058">Daftar bacaan Anda telah dipindahkan ke panel samping yang baru. Coba di sini.</translation>
 <translation id="9048745018038487540">Pilih semua font</translation>
@@ -10626,7 +10626,7 @@ Informasi ini dapat mencakup informasi tentang software yang diinstal, file, bro
 <translation id="9148058034647219655">Keluar</translation>
 <translation id="9148126808321036104">Login sekali lagi</translation>
 <translation id="9148963623915467028">Situs ini dapat mengakses lokasi Anda</translation>
-<translation id="8612843065211540810">Tanya Brave Info Tentang Halaman Ini</translation>
+<translation id="8612843065211540810">Tanya Crux Info Tentang Halaman Ini</translation>
 <translation id="9149866541089851383">Edit...</translation>
 <translation id="9150045010208374699">Menggunakan kamera Anda</translation>
 <translation id="9150079578948279438">Profil tidak dapat dihapus. Coba lagi atau hubungi operator Anda untuk meminta dukungan teknis.</translation>
@@ -10645,7 +10645,7 @@ Informasi ini dapat mencakup informasi tentang software yang diinstal, file, bro
     <ph name="BEGIN_LIST"/>
       <ph name="LIST_ITEM"/>Periksa kabel jaringan, modem, dan router
       <ph name="LIST_ITEM"/>Hubungkan ulang ke Wi-Fi
-      <ph name="LIST_ITEM"/>Jalankan Diagnosis Konektivitas Brave
+      <ph name="LIST_ITEM"/>Jalankan Diagnosis Konektivitas Crux
     <ph name="END_LIST"/></translation>
 <translation id="9161172953291434881">Apakah Anda memercayai situs ini untuk menggunakan data Anda?</translation>
 <translation id="9165856803582999927">Pindai kode QR ini dengan kamera di perangkat tempat Anda ingin membuat dan menyimpan kunci sandi untuk <ph name="APP_NAME"/></translation>
@@ -10671,13 +10671,13 @@ Informasi ini dapat mencakup informasi tentang software yang diinstal, file, bro
 <translation id="9179524979050048593">Nama pengguna layar login</translation>
 <translation id="9180380851667544951">Situs dapat membagikan layar Anda</translation>
 <translation id="9180847522826713506">Untuk melihat sandi atau menambahkan catatan tentang sandi, klik ikon kunci</translation>
-<translation id="9183302530794969518">Brave Dokumen</translation>
+<translation id="9183302530794969518">Crux Dokumen</translation>
 <translation id="918352324374649435">{COUNT,plural, =1{Aplikasi}other{# aplikasi}}</translation>
 <translation id="9185698642371842814">Tanya dalam Mode AI</translation>
 <translation id="9186743636216815027">{NUM_APPS,plural,offset:2 =1{Administrator Anda dapat merekam layar Anda dengan <ph name="APP0_NAME"/>. Anda tidak akan diberi tahu saat perekaman dimulai.}=2{Administrator Anda dapat merekam layar Anda dengan <ph name="APP0_NAME"/> dan <ph name="APP1_NAME"/>. Anda tidak akan diberi tahu saat perekaman dimulai.}=3{Administrator Anda dapat merekam layar Anda dengan <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/>, dan 1 aplikasi lainnya. Anda tidak akan diberi tahu saat perekaman dimulai.}other{Administrator Anda dapat merekam layar Anda dengan <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/>, dan # aplikasi lainnya. Anda tidak akan diberi tahu saat perekaman dimulai.}}</translation>
 <translation id="9187967020623675250">Kunci tidak cocok. Tekan sembarang kunci untuk <ph name="RESPONSE"/>.</translation>
 <translation id="9192019773545828776">Dengarkan respons lisan agar Anda dapat menggunakan perangkat tanpa melihat layar. Masukan braille tersedia dengan perangkat terhubung. Gunakan Ctrl + Alt + Z untuk mengaktifkan dan menonaktifkan ChromeVox. Gunakan Penelusuran + Panah kiri atau Panah kanan untuk menavigasi. Gunakan Penelusuran + Spasi untuk memilih (mengaktifkan).</translation>
-<translation id="6436745840109002184">Jika organisasi membatasi penyimpanan ke Akun Brave, Anda tidak dapat berbagi atau bergabung ke grup tab</translation>
+<translation id="6436745840109002184">Jika organisasi membatasi penyimpanan ke Akun Crux, Anda tidak dapat berbagi atau bergabung ke grup tab</translation>
 <translation id="9197456336762295195">Pindai kode QR ini dengan kamera di perangkat yang menyimpan kunci sandi google.com Anda</translation>
 <translation id="919840898042157087">Gerakan statis</translation>
 <translation id="9199503643457729322">Klik untuk keluar dari Panduan Privasi.</translation>
@@ -10757,9 +10757,9 @@ Informasi ini dapat mencakup informasi tentang software yang diinstal, file, bro
 <translation id="961856697154696964">Hapus data penjelajahan</translation>
 <translation id="962802172452141067">Cabang folder bookmark</translation>
 <translation id="963000966785016697">Telusuri gambar dengan <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
-<translation id="964286338916298286">Administrator IT telah menonaktifkan Brave Goodies untuk perangkat Anda.</translation>
+<translation id="964286338916298286">Administrator IT telah menonaktifkan Crux Goodies untuk perangkat Anda.</translation>
 <translation id="964790508619473209">Pengaturan layar</translation>
-<translation id="1959581454088301212">Tanya Brave tentang tab sebelumnya: <ph name="TAB_TITLE"/></translation>
+<translation id="1959581454088301212">Tanya Crux tentang tab sebelumnya: <ph name="TAB_TITLE"/></translation>
 <translation id="2319987523713598165">Laporkan masalah terkait Crux Cast</translation>
 <translation id="966588271015727539">Pilih penampil braille bluetooth</translation>
 <translation id="96756691973639907">Tindakan lainnya untuk <ph name="MODULE_NAME"/></translation>
@@ -10803,7 +10803,7 @@ Informasi ini dapat mencakup informasi tentang software yang diinstal, file, bro
 <translation id="995755448277384931">Tambahkan IBAN</translation>
 <translation id="996250603853062861">Membuat koneksi aman...</translation>
 <translation id="997143476478634194">Situs akan otomatis mengikuti setelan ini saat Anda membukanya. Situs biasanya mengirim notifikasi untuk memberi tahu Anda tentang berita terbaru atau pesan chat.</translation>
-<translation id="3285581355655524751">Aktifkan <ph name="LINK1_BEGIN"/>Sinkronisasi Brave<ph name="LINK1_END"/> untuk menggunakan Wi-Fi Sync. <ph name="LINK2_BEGIN"/>Pelajari lebih lanjut<ph name="LINK2_END"/></translation>
+<translation id="6403455764917686926">Aktifkan <ph name="LINK1_BEGIN"/>Sinkronisasi Crux<ph name="LINK1_END"/> untuk menggunakan Wi-Fi Sync. <ph name="LINK2_BEGIN"/>Pelajari lebih lanjut<ph name="LINK2_END"/></translation>
 <translation id="998347228911661591">Sinkronkan grup tab Anda</translation>
 <translation id="998747458861718449">I&amp;nspeksi</translation>
 <translation id="998852291477823323">Tindakan tidak diizinkan oleh kebijakan yang dikonfigurasi.</translation>

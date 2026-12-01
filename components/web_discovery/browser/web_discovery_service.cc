@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/web_discovery/browser/web_discovery_service.h"
+#include "crux/components/web_discovery/browser/web_discovery_service.h"
 
 #include <utility>
 
 #include "base/check.h"
 #include "base/functional/bind.h"
 #include "base/logging.h"
-#include "brave/components/web_discovery/browser/content_scraper.h"
-#include "brave/components/web_discovery/browser/payload_generator.h"
-#include "brave/components/web_discovery/browser/privacy_guard.h"
-#include "brave/components/web_discovery/browser/server_config_loader.h"
+#include "crux/components/web_discovery/browser/content_scraper.h"
+#include "crux/components/web_discovery/browser/payload_generator.h"
+#include "crux/components/web_discovery/browser/privacy_guard.h"
+#include "crux/components/web_discovery/browser/server_config_loader.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/pref_service.h"
 #include "components/prefs/scoped_user_pref_update.h"
@@ -32,7 +32,7 @@ WebDiscoveryService::WebDiscoveryService(
     PrefService* profile_prefs,
     base::FilePath user_data_dir,
     scoped_refptr<network::SharedURLLoaderFactory> shared_url_loader_factory,
-    brave_search::BackupResultsService* backup_results_service)
+    crux_search::BackupResultsService* backup_results_service)
     : local_state_(local_state),
       profile_prefs_(profile_prefs),
       user_data_dir_(user_data_dir),

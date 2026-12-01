@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_P3A_NITRO_UTILS_ATTESTATION_H_
-#define BRAVE_COMPONENTS_P3A_NITRO_UTILS_ATTESTATION_H_
+#ifndef CRUX_COMPONENTS_P3A_NITRO_UTILS_ATTESTATION_H_
+#define CRUX_COMPONENTS_P3A_NITRO_UTILS_ATTESTATION_H_
 
 #include <vector>
 
@@ -44,4 +44,4 @@ bool VerifyUserDataKeyForTesting(
 
 }  // namespace nitro_utils
 
-#endif  // BRAVE_COMPONENTS_P3A_NITRO_UTILS_ATTESTATION_H_
+#endif  // CRUX_COMPONENTS_P3A_NITRO_UTILS_ATTESTATION_H_

@@ -5,7 +5,7 @@
 
 module side_panel.mojom;
 
-[BraveExtend]
+[CruxExtend]
 interface CustomizeChromePageHandler {
   // Closes the customize chrome side pane
   ClosePanel();
@@ -17,7 +17,7 @@ interface CustomizeChromePageHandler {
   SetUseDarkerTheme(bool use_darker_theme);
 };
 
-[BraveExtend]
+[CruxExtend]
 interface CustomizeChromePage {
   // Sets the darker theme usage state in the page. This will be called when
   // the user preference for the darker theme is changed.

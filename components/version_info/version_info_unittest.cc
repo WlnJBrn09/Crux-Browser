@@ -5,7 +5,7 @@
 
 #include <string>
 
-#include "brave/components/version_info/version_info.h"
+#include "crux/components/version_info/version_info.h"
 #include "chrome/common/chrome_constants.h"
 #include "components/version_info/version_info.h"
 #include "testing/gtest/include/gtest/gtest.h"
@@ -14,19 +14,19 @@ using version_info::Channel;
 using version_info::GetChannelString;
 
 // We use |nightly| instead of |canary|.
-TEST(BraveVersionInfoTest, ChannelStringTest) {
+TEST(CruxVersionInfoTest, ChannelStringTest) {
   EXPECT_EQ("stable", GetChannelString(Channel::STABLE));
   EXPECT_EQ("beta", GetChannelString(Channel::BETA));
   EXPECT_EQ("dev", GetChannelString(Channel::DEV));
   EXPECT_EQ("nightly", GetChannelString(Channel::CANARY));
 }
 
-TEST(BraveVersionInfoTest, VersionInfoTest) {
+TEST(CruxVersionInfoTest, VersionInfoTest) {
   // version_info::GetVersionNumber() and
-  // version_info::GetBraveChromiumVersionNumber() should give different string.
-  // Ex, 113.1.52.74(brave version) vs. 113.0.5672.53(chromium version).
+  // version_info::GetCruxChromiumVersionNumber() should give different string.
+  // Ex, 113.1.52.74(crux version) vs. 113.0.5672.53(chromium version).
   EXPECT_NE(version_info::GetVersionNumber(),
-            version_info::GetBraveChromiumVersionNumber());
+            version_info::GetCruxChromiumVersionNumber());
 
   EXPECT_EQ(std::string(chrome::kChromeVersion),
             version_info::GetVersionNumber());

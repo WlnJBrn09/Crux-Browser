@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/p3a/constellation_helper.h"
+#include "crux/components/p3a/constellation_helper.h"
 
 #include <memory>
 #include <utility>
@@ -17,14 +17,14 @@
 #include "base/test/bind.h"
 #include "base/test/run_until.h"
 #include "base/time/time.h"
-#include "brave/components/brave_stats/browser/brave_stats_updater_util.h"
-#include "brave/components/p3a/metric_config.h"
-#include "brave/components/p3a/metric_log_type.h"
-#include "brave/components/p3a/p3a_config.h"
-#include "brave/components/p3a/p3a_message.h"
-#include "brave/components/p3a/pref_names.h"
-#include "brave/components/p3a/star_randomness_test_util.h"
-#include "brave/components/p3a/uploader.h"
+#include "crux/components/crux_stats/browser/crux_stats_updater_util.h"
+#include "crux/components/p3a/metric_config.h"
+#include "crux/components/p3a/metric_log_type.h"
+#include "crux/components/p3a/p3a_config.h"
+#include "crux/components/p3a/p3a_message.h"
+#include "crux/components/p3a/pref_names.h"
+#include "crux/components/p3a/star_randomness_test_util.h"
+#include "crux/components/p3a/uploader.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/scoped_user_pref_update.h"
 #include "components/prefs/testing_pref_service.h"
@@ -36,7 +36,7 @@
 #include "third_party/abseil-cpp/absl/strings/str_format.h"
 
 #if !BUILDFLAG(IS_IOS)
-#include "brave/components/brave_referrals/common/pref_names.h"
+#include "crux/components/crux_referrals/common/pref_names.h"
 #endif  // !BUILDFLAG(IS_IOS)
 
 namespace p3a {
@@ -49,10 +49,10 @@ constexpr uint8_t kTestExpressEpoch = 7;
 constexpr char kTestSlowNextEpochTime[] = "2086-06-22T18:00:00Z";
 constexpr char kTestTypicalNextEpochTime[] = "2086-06-24T18:00:00Z";
 constexpr char kTestExpressNextEpochTime[] = "2086-07-01T18:00:00Z";
-constexpr char kTestHistogramName[] = "Brave.Test.Histogram";
+constexpr char kTestHistogramName[] = "Crux.Test.Histogram";
 constexpr char kTestActivationHistogramName[] =
-    "Brave.Test.ActivationHistogram";
-constexpr char kTestNebulaHistogramName[] = "Brave.Core.WeeklyUsage.Nebula";
+    "Crux.Test.ActivationHistogram";
+constexpr char kTestNebulaHistogramName[] = "Crux.Core.WeeklyUsage.Nebula";
 constexpr char kTestHost[] = "https://localhost:8443";
 
 std::string FormatUTCDateFromTime(const base::Time& time) {
@@ -461,7 +461,7 @@ TEST_F(P3AConstellationHelperTest, ActivationDateAttributes) {
 
   // Test case 2: Recent activation date (within threshold)
   base::Time activation_time = base::Time::Now() - base::Days(1);
-  base::Time activation_week = brave_stats::GetLastMondayTime(activation_time);
+  base::Time activation_week = crux_stats::GetLastMondayTime(activation_time);
 
   {
     ScopedDictPrefUpdate update(&local_state_, p3a::kActivationDatesDictPref);
@@ -479,7 +479,7 @@ TEST_F(P3AConstellationHelperTest, ActivationDateAttributes) {
   EXPECT_EQ(layers[3], "dtoa|" + FormatUTCDateFromTime(activation_time));
 
   activation_time = activation_time - base::Days(14);
-  activation_week = brave_stats::GetLastMondayTime(activation_time);
+  activation_week = crux_stats::GetLastMondayTime(activation_time);
   {
     ScopedDictPrefUpdate update(&local_state_, p3a::kActivationDatesDictPref);
     update->Set(kTestActivationHistogramName,

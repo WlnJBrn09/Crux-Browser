@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |
-      Handle Brave's kToggleLinkState command in the metrics suffix switch.
+      Handle Crux's kToggleLinkState command in the metrics suffix switch.
     regex:
       re_pattern: '(GetMetricsSuffixForCommand\(.+?switch \(command_id\) \{\n)'
       re_flags: [DOTALL]
@@ -13,7 +13,7 @@ substitutions:
         \1    case SplitTabMenuModel::CommandId::kToggleLinkState:
               return "ToggleLinkState";
   - description: |
-      Handle Brave's kToggleLinkState command in the execute switch.
+      Handle Crux's kToggleLinkState command in the execute switch.
     regex:
       re_pattern: '(ExecuteCommand\(.+?switch \(split_command_id\) \{\n)'
       re_flags: [DOTALL]

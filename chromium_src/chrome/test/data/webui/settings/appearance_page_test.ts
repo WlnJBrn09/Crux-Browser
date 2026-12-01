@@ -11,31 +11,31 @@ import {PrefService} from 'chrome://settings/settings.js'
 import {assertFalse, assertTrue} from 'chrome://webui-test/chai_assert.js'
 import {eventToPromise, microtasksFinished} from 'chrome://webui-test/test_util.js'
 
-// Brave removes upstream's Ctrl+Tab MRU toggle with a lit_mangler, since its own
+// Crux removes upstream's Ctrl+Tab MRU toggle with a lit_mangler, since its own
 // Content-page toggle drives the same browser.ctrl_tab_mru pref. Check the
 // result, as the override applies silently if upstream moves the row.
-suite('BraveAppearancePage', () => {
+suite('CruxAppearancePage', () => {
   test('upstream ctrl+tab MRU toggle is removed', async () => {
     const page = document.createElement('settings-appearance-page')
     document.body.appendChild(page)
     await microtasksFinished()
 
-    // Brave's own section, so an unrendered page can't pass the check below.
+    // Crux's own section, so an unrendered page can't pass the check below.
     assertTrue(
-      !!page.shadowRoot.querySelector('settings-brave-appearance-toolbar'))
+      !!page.shadowRoot.querySelector('settings-crux-appearance-toolbar'))
     assertFalse(!!page.shadowRoot.querySelector('#ctrlTabMru'))
   })
 })
 
 // On macOS the tab strip can't be switched while the window is fullscreen, so
 // the "Use vertical tabs" toggle asks the browser to switch once fullscreen is
-// exited. BraveAppearanceTabsFullscreenWebUITest enters fullscreen before this
+// exited. CruxAppearanceTabsFullscreenWebUITest enters fullscreen before this
 // suite runs and checks the toast and the switch afterwards.
-suite('BraveAppearanceTabsFullscreen', () => {
+suite('CruxAppearanceTabsFullscreen', () => {
   test('vertical tabs toggle defers the switch', async () => {
     await PrefService.getInstance().whenInitialized()
     document.body.replaceChildren()
-    const tabs = document.createElement('settings-brave-appearance-tabs')
+    const tabs = document.createElement('settings-crux-appearance-tabs')
     document.body.appendChild(tabs)
     // Resolves after the page's own request, so the page also knows that the
     // tab strip can't be switched now.

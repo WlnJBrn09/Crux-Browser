@@ -31,7 +31,7 @@ agentic_review {{
     path_expression_exclusion: ".*Test\\.java"
     diff_patterns: "^-.*\\bfoo\\("
     diff_patterns: "^-package\\s"
-    brave_mentions: "(\\w+)\\s*\\("
+    crux_mentions: "(\\w+)\\s*\\("
     rules: "{_RULES}/a.md"
     rules: "{_RULES}/b.md"
   }}
@@ -45,7 +45,7 @@ agentic_review {{
   }}
   capability_groups {{
     path_expression: "ios/.*"
-    overridden_by_brave: true
+    overridden_by_crux: true
     rules: "{_RULES}/a.md"
   }}
   capability_groups {{
@@ -56,8 +56,8 @@ agentic_review {{
 
 
 @dataclass(frozen=True)
-class FakeBrave:
-    """A `BraveTree` with the words and overridden files a test gives it."""
+class FakeCrux:
+    """A `CruxTree` with the words and overridden files a test gives it."""
 
     words: set[str] = field(default_factory=set)
     overridden: set[str] = field(default_factory=set)
@@ -209,7 +209,7 @@ class RulesTest(unittest.TestCase):
 
     def test_feature_flips_list_country_restricted_flips(self):
         self.enterContext(
-            mock.patch.object(knowledge_base, 'brave_tree', FakeBrave)
+            mock.patch.object(knowledge_base, 'crux_tree', FakeCrux)
         )
         base = knowledge_base.KnowledgeBase(sweep.RULES_DIR / 'defaults')
         change = Change.parse(
@@ -227,7 +227,7 @@ class RulesTest(unittest.TestCase):
 
     def test_warning_opt_outs_list_removed_flags_and_configs(self):
         self.enterContext(
-            mock.patch.object(knowledge_base, 'brave_tree', FakeBrave)
+            mock.patch.object(knowledge_base, 'crux_tree', FakeCrux)
         )
         base = knowledge_base.KnowledgeBase(sweep.RULES_DIR / 'enforcement')
         rule = 'tools/cr/codehealth/rules/enforcement/warning-opt-outs.md'
@@ -272,11 +272,11 @@ class SweepTest(unittest.TestCase):
         self.dump = SimpleNamespace(
             old='o', new='n', out=self.out, commits=lambda: iter(commits)
         )
-        brave = FakeBrave({'foo'}, {'ios/o.mm'})
+        crux = FakeCrux({'foo'}, {'ios/o.mm'})
         for target, attribute, value in (
             (sweep, 'RULES_DIR', self.rules.parent),
-            (knowledge_base, 'brave_tree', lambda: brave),
-            (sweep.repository, 'brave', SimpleNamespace(root=None)),
+            (knowledge_base, 'crux_tree', lambda: crux),
+            (sweep.repository, 'crux', SimpleNamespace(root=None)),
         ):
             stack.enter_context(mock.patch.object(target, attribute, value))
         knowledge_base._RULE_CACHE.clear()

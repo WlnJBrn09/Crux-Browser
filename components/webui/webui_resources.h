@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_WEBUI_WEBUI_RESOURCES_H_
-#define BRAVE_COMPONENTS_WEBUI_WEBUI_RESOURCES_H_
+#ifndef CRUX_COMPONENTS_WEBUI_WEBUI_RESOURCES_H_
+#define CRUX_COMPONENTS_WEBUI_WEBUI_RESOURCES_H_
 
 #include <string_view>
 
@@ -17,7 +17,7 @@ struct ResourcePath;
 
 }  // namespace webui
 
-namespace brave {
+namespace crux {
 
 base::span<const webui::ResourcePath> GetWebUIResources(
     std::string_view webui_name);
@@ -25,6 +25,6 @@ base::span<const webui::ResourcePath> GetWebUIResources(
 base::span<const webui::LocalizedString> GetWebUILocalizedStrings(
     std::string_view webui_name);
 
-}  // namespace brave
+}  // namespace crux
 
-#endif  // BRAVE_COMPONENTS_WEBUI_WEBUI_RESOURCES_H_
+#endif  // CRUX_COMPONENTS_WEBUI_WEBUI_RESOURCES_H_

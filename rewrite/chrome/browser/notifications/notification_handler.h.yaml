@@ -5,14 +5,14 @@
 
 substitutions:
   - description: |-
-      Add notification handler types for Brave Ads and Brave Wallet.
+      Add notification handler types for Crux Ads and Crux Wallet.
 
-      These are registered with NotificationDisplayServiceImpl so Brave's own
+      These are registered with NotificationDisplayServiceImpl so Crux's own
       notifications can be dispatched to their own handlers, the same way
       upstream types are.
     add_enum_entries:
       enum_name: Type
       max_value: MAX
       entries:
-        - BRAVE_ADS
-        - BRAVE_WALLET
+        - CRUX_ADS
+        - CRUX_WALLET

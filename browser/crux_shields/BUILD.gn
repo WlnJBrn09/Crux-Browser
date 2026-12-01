@@ -1,0 +1,155 @@
+# Copyright (c) 2025 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/containers/buildflags/buildflags.gni")
+import("//testing/test.gni")
+
+source_set("crux_shields") {
+  sources = [
+    "ad_block_pref_service_factory.h",
+    "ad_block_subscription_download_manager_getter.h",
+    "crux_shields_settings_service_factory.h",
+    "crux_shields_tab_helper.h",
+    "crux_shields_web_contents_observer.h",
+    "filter_list_service_factory.h",
+  ]
+
+  public_deps = [
+    "//base",
+    "//crux/components/crux_shields/content/browser",
+    "//crux/components/crux_shields/core/browser",
+    "//crux/components/crux_shields/core/common:mojom",
+    "//chrome/browser/profiles:profile",
+    "//chrome/browser/ui/tabs:tabs_public",
+    "//components/content_settings/core/browser",
+    "//components/content_settings/core/common",
+    "//components/favicon/core",
+    "//components/keyed_service/content",
+    "//components/keyed_service/core",
+    "//components/prefs",
+    "//content/public/browser",
+    "//mojo/public/cpp/bindings",
+    "//ui/base/unowned_user_data",
+    "//url",
+  ]
+}
+
+source_set("crux_shields_impl") {
+  sources = [
+    "ad_block_pref_service_factory.cc",
+    "ad_block_subscription_download_manager_getter.cc",
+    "crux_shields_settings_service_factory.cc",
+    "crux_shields_tab_helper.cc",
+    "crux_shields_web_contents_observer.cc",
+    "filter_list_service_factory.cc",
+  ]
+
+  public_deps = [ ":crux_shields" ]
+
+  deps = [
+    "//base:i18n",
+    "//crux/browser:browser_process",
+    "//crux/components/crux_perf_predictor/browser",
+    "//crux/components/crux_shields/core/browser",
+    "//crux/components/crux_shields/core/common",
+    "//crux/components/crux_user_agent/browser",
+    "//crux/components/constants",
+    "//crux/components/ephemeral_storage",
+    "//chrome/browser:browser_process",
+    "//chrome/browser/content_settings:content_settings_factory",
+    "//chrome/browser/download",
+    "//chrome/browser/net",
+    "//chrome/browser/policy",
+    "//chrome/browser/profiles",
+    "//chrome/common:mojo_bindings",
+    "//components/content_settings/core/browser:cookie_settings",
+    "//components/favicon/content",
+    "//components/prefs",
+    "//components/proxy_config",
+    "//components/tabs:public",
+    "//components/user_prefs",
+    "//extensions/buildflags",
+    "//net",
+    "//net:net_features",
+  ]
+
+  deps += [ "//crux/components/containers/buildflags" ]
+
+  if (enable_containers) {
+    deps += [
+      "//crux/components/containers/content/browser",
+      "//crux/components/containers/core/common",
+    ]
+  }
+
+  if (is_android) {
+    sources += [
+      "android/crux_first_party_storage_cleaner_utils.cc",
+      "android/filter_list_service_factory_android.cc",
+      "crux_shields_web_contents_observer_android.cc",
+    ]
+
+    deps += [
+      "//crux/browser/android:android_browser_process",
+      "//crux/browser/crux_shields/android:jni_headers",
+      "//crux/browser/ephemeral_storage",
+      "//crux/build/android:jni_headers",
+      "//chrome/browser/android:tabs_public",
+    ]
+  }
+}
+
+source_set("test_support") {
+  testonly = true
+
+  sources = [
+    "ad_block_browser_test_helper.cc",
+    "ad_block_browser_test_helper.h",
+  ]
+
+  deps = [
+    "//base",
+    "//base/test:test_support",
+    "//crux/browser:browser_process",
+    "//crux/components/crux_shields/content/browser",
+    "//crux/components/crux_shields/core/browser",
+    "//components/keyed_service/content",
+    "//content/public/browser",
+  ]
+
+  public_deps = [ "//crux/components/crux_shields/core/test:test_support" ]
+}
+
+source_set("unit_tests") {
+  testonly = true
+
+  sources = []
+
+  deps = [
+    ":crux_shields_impl",
+    "//crux/components/crux_shields/content/browser",
+    "//crux/components/crux_shields/core/browser",
+    "//crux/components/crux_shields/core/common",
+    "//chrome/test:test_support",
+    "//testing/gtest",
+  ]
+
+  if (!is_android) {
+    sources += [
+      "crux_shields_tab_helper_unittest.cc",
+      "crux_shields_util_profiles_unittest.cc",
+    ]
+
+    deps += [
+      "//chrome/browser",
+      "//chrome/browser/content_settings:content_settings_factory",
+      "//chrome/test/base:chrome_render_view_host_test_harness",
+      "//chrome/test/base:testing_browser_process",
+      "//components/favicon/content",
+      "//components/favicon/core/test:test_support",
+      "//components/tabs:test_support",
+    ]
+  }
+}

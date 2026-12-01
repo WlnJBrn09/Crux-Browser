@@ -8,9 +8,9 @@
 #include "base/memory/raw_ptr.h"
 #include "base/strings/string_util.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/brave_content_browser_client.h"
-#include "brave/components/skus/browser/pref_names.h"
-#include "brave/components/skus/common/features.h"
+#include "crux/browser/crux_content_browser_client.h"
+#include "crux/components/skus/browser/pref_names.h"
+#include "crux/components/skus/common/features.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/test/base/chrome_test_utils.h"
 #include "chrome/test/base/platform_browser_test.h"
@@ -26,7 +26,7 @@ namespace {
 
 constexpr char kScriptTemplate[] = R"((async () => {
       try {
-          await window.chrome.braveSkus.fetch_order_credentials("$1");
+          await window.chrome.cruxSkus.fetch_order_credentials("$1");
           document.title = 'success';
       } catch (error) {
           document.title = error;
@@ -174,7 +174,7 @@ class SkusAPIBrowserTest : public PlatformBrowserTest {
   net::EmbeddedTestServer https_server_{net::EmbeddedTestServer::TYPE_HTTPS};
 
  private:
-  BraveContentBrowserClient client_;
+  CruxContentBrowserClient client_;
   content::ContentMockCertVerifier mock_cert_verifier_;
   base::test::ScopedFeatureList scoped_feature_list_{
       skus::features::kSkusFeature};

@@ -9,7 +9,7 @@ substitutions:
   - description: |
       Declare WebLocalFrame::SetOriginForClearWindowNameCheck
 
-      Brave adds this pure virtual to seed the origin used by the
+      Crux adds this pure virtual to seed the origin used by the
       clear-window-name check.
     add_to_public:
       class_name: WebLocalFrame

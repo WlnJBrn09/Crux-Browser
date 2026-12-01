@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Override SetBoundsForButton in BrowserFrameViewLayoutLinux
 
-      Brave syncs the caption button bounds with the toolbar when vertical tabs
+      Crux syncs the caption button bounds with the toolbar when vertical tabs
       are shown.
     add_to_public:
       class_name: BrowserFrameViewLayoutLinux

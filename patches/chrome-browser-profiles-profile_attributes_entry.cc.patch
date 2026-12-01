@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/profiles/profile_attributes_entry.cc b/chrome/browser/profiles/profile_attributes_entry.cc
-index 687bbe669bbc66aca723366f6e1a64a66dab9051..f48cfbaee175911f77d56357fc683ae239f7fa66 100644
+index 687bbe669bbc66aca723366f6e1a64a66dab9051..f8dbe1d7a2e6b74c51828860944fd32428a9c840 100644
 --- a/chrome/browser/profiles/profile_attributes_entry.cc
 +++ b/chrome/browser/profiles/profile_attributes_entry.cc
 @@ -1071,6 +1071,7 @@ bool ProfileAttributesEntry::ClearValue(const char* key) {
  
  // This method should be periodically pruned of year+ old migrations.
  void ProfileAttributesEntry::MigrateObsoleteProfileAttributes() {
-+  BRAVE_PROFILE_ATTRIBUTES_ENTRY_MIGRATE_OBSOLETE_PROFILE_ATTRIBUTES
++  CRUX_PROFILE_ATTRIBUTES_ENTRY_MIGRATE_OBSOLETE_PROFILE_ATTRIBUTES
    // Added 3/2023.
    ClearValue(kAccountCategories);
    // Added 2/2026.

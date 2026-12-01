@@ -187,7 +187,7 @@
 <translation id="1128591060186966949">সার্চ ইঞ্জিন সম্পাদনা করুন</translation>
 <translation id="1129348283834595293">সাইবারপাঙ্ক</translation>
 <translation id="1129420403709586868">আপনার ফোনের ফটো ও মিডিয়া দেখুন</translation>
-<translation id="3124093716955985063">এই ছবি সম্পর্কে Brave-কে জিজ্ঞাসা করুন</translation>
+<translation id="3124093716955985063">এই ছবি সম্পর্কে Crux-কে জিজ্ঞাসা করুন</translation>
 <translation id="1129850422003387628">অ্যাপ ম্যানেজ করুন</translation>
 <translation id="1130116586186908674">স্প্লিট ভিউ তৈরি করুন</translation>
 <translation id="1130589222747246278"><ph name="WINDOW_TITLE"/> - <ph name="GROUP_NAME"/> গ্রুপের অংশ</translation>
@@ -225,7 +225,7 @@
 <translation id="2677077244135067027">Crux উন্নত সুরক্ষা প্রোগ্রাম</translation>
 <translation id="1153802775114315167">এক্সটেনশন ব্যবহার করা শুরু করুন</translation>
 <translation id="1155816283571436363">আপনার ফোনের সাথে কানেক্ট করা হচ্ছে</translation>
-<translation id="3265387852639842086">Brave Search সাইড প্যানেল বন্ধ করুন</translation>
+<translation id="3265387852639842086">Crux Search সাইড প্যানেল বন্ধ করুন</translation>
 <translation id="1158080958325422608">বড় হাতের অক্ষরে লিখুন</translation>
 <translation id="1313576820583665285">Crux-এ Gemini</translation>
 <translation id="1159879754517035595">এক্সটেনশন সেটিংস ম্যানেজ করুন</translation>
@@ -243,7 +243,7 @@
 <translation id="1167008614036441342">কার্ড সরানো হয়েছে কারণ আপনি এটি সম্প্রতি ব্যবহার করেননি</translation>
 <translation id="1168020859489941584"><ph name="TIME_REMAINING"/>-এর মধ্যে খুলছে...</translation>
 <translation id="1168704243733734901"><ph name="MOOD"/> মুড সহ <ph name="STYLE"/> স্টাইল, <ph name="SUBJECT"/>-এর <ph name="INDEX"/>টি সাম্প্রতিক AI থিম।</translation>
-<translation id="3650394793235683541">আগের পৃষ্ঠা সম্পর্কে Brave-কে জিজ্ঞাসা করুন</translation>
+<translation id="3650394793235683541">আগের পৃষ্ঠা সম্পর্কে Crux-কে জিজ্ঞাসা করুন</translation>
 <translation id="116896278675803795">বেছে নেওয়া কন্টেন্টের সাথে মেলানোর জন্য ভাষা অটোমেটিক পরিবর্তন করুন</translation>
 <translation id="1169496364218149825">{NUM_SITES,plural, =1{১টি সাইটের পর্যালোচনা সম্পূর্ণ হয়েছে}one{{NUM_SITES}টি সাইটের পর্যালোচনা সম্পূর্ণ হয়েছে}other{{NUM_SITES}টি সাইটের পর্যালোচনা সম্পূর্ণ হয়েছে}}</translation>
 <translation id="1171515578268894665"><ph name="ORIGIN"/> একটি HID ডিভাইসের সাথে কানেক্ট করতে চায়</translation>
@@ -252,7 +252,7 @@
 <translation id="1173332155861271669">পাসপয়েন্ট পরিষেবা প্রদানকারীর বিবরণ</translation>
 <translation id="1173894706177603556">পুনঃনামকরণ</translation>
 <translation id="1174073918202301297">শর্টকাট যোগ করা হয়েছে</translation>
-<translation id="4720923867206970346">Brave থেকে কোনও সতর্কতা না পাওয়া পর্যন্ত আপনার সংযোগটি সুরক্ষিত</translation>
+<translation id="4720923867206970346">Crux থেকে কোনও সতর্কতা না পাওয়া পর্যন্ত আপনার সংযোগটি সুরক্ষিত</translation>
 <translation id="5406524350816866271">Crux এ যান</translation>
 <translation id="1175131936083782305">আপনার অ্যাডমিনিস্ট্রেটর এই ফিচারটি বন্ধ করে দিয়েছেন।</translation>
 <translation id="1175277108283187866">কোনও সাইট দেখুন ও অ্যাড্রেস বারে সার্চ করা শুরু করুন</translation>
@@ -264,7 +264,7 @@
 <translation id="1177548198167638471">এই প্রশ্ন আর দেখতে চাই না</translation>
 <translation id="1177863135347784049">কাস্টম</translation>
 <translation id="1178093605842850860">এই সাইট পড়ার ও পরিবর্তন করার অনুমতি দেওয়া হয়েছে</translation>
-<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>আরও প্রাসঙ্গিক উত্তরের জন্য ট্যাব শেয়ার করা হয়েছে।<ph name="END_BOLD"/> আপনি নতুন চ্যাট শুরু করলে Brave আপনার খোলা ট্যাবের কন্টেন্ট ও URL ব্যবহার করে। আপনি যেকোনও সময় এই সেটিং বন্ধ করে দিতে পারবেন।</translation>
+<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>আরও প্রাসঙ্গিক উত্তরের জন্য ট্যাব শেয়ার করা হয়েছে।<ph name="END_BOLD"/> আপনি নতুন চ্যাট শুরু করলে Crux আপনার খোলা ট্যাবের কন্টেন্ট ও URL ব্যবহার করে। আপনি যেকোনও সময় এই সেটিং বন্ধ করে দিতে পারবেন।</translation>
 <translation id="1178581264944972037">বিরতি</translation>
 <translation id="117916940443676133">আপনার নিরাপত্তা কী কোনও পিন দ্বারা সুরক্ষিত নেই। সাইন-ইন ডেটা ম্যানেজ করতে, প্রথমে পিন তৈরি করুন।</translation>
 <translation id="1179400851034021914">ভুল IBAN</translation>
@@ -381,7 +381,7 @@
 <translation id="1264781984427545059">{NUM_SITES,plural, =1{অনেক বেশি বিজ্ঞপ্তি সহ ১টি সাইট পাওয়া গেছে}one{অনেক বেশি বিজ্ঞপ্তি সহ {NUM_SITES}টি সাইট পাওয়া গেছে}other{অনেক বেশি বিজ্ঞপ্তি সহ {NUM_SITES}টি সাইট পাওয়া গেছে}}</translation>
 <translation id="1264956950255940376">বাঁদিকের চোখ একটু বন্ধ করুন</translation>
 <translation id="1265094893042958831">এই পৃষ্ঠার জন্য সাজেশন জেনারেট করা হচ্ছে…</translation>
-<translation id="1220306721041152328">আপনার Brave অ্যাকাউন্ট দিয়ে সাইন-ইন করা সব ChromeOS Flex ডিভাইসে আপনার অ্যাপ এবং সেটিংস সিঙ্ক হয়ে যাবে। ব্রাউজারে উপলভ্য সিঙ্ক করার বিকল্পের জন্য, <ph name="LINK_BEGIN"/>Brave সেটিংসে যান<ph name="LINK_END"/>।</translation>
+<translation id="1220306721041152328">আপনার Crux অ্যাকাউন্ট দিয়ে সাইন-ইন করা সব ChromeOS Flex ডিভাইসে আপনার অ্যাপ এবং সেটিংস সিঙ্ক হয়ে যাবে। ব্রাউজারে উপলভ্য সিঙ্ক করার বিকল্পের জন্য, <ph name="LINK_BEGIN"/>Crux সেটিংসে যান<ph name="LINK_END"/>।</translation>
 <translation id="1267081565119405990">স্ক্রিনশট নেওয়ার অথবা আপনার স্ক্রিন সার্চ করার পরে আরও অ্যাকশন দেখায়, যেমন Calendar-এ যোগ করা, Google Docs তৈরি করা ও আরও অনেক কিছু।</translation>
 <translation id="126710816202626562">অনুবাদের ভাষা:</translation>
 <translation id="1267649802567297774"><ph name="MOOD"/> মুড সহ <ph name="STYLE"/> স্টাইলে <ph name="SUBJECT"/>-এর <ph name="INDEX"/>টি জেনারেট করা ছবি।</translation>
@@ -404,7 +404,7 @@
 <translation id="1282689009629709205">স্কিল গ্যালারি</translation>
 <translation id="1284277788676816155">ডেটা সেভ করার অনুমতি দেবেন না</translation>
 <translation id="1285320974508926690">কখনই এই সাইটটিকে অনুবাদ করবেন না</translation>
-<translation id="1285484354230578868">আপনার Brave ড্রাইভ অ্যাকাউন্টে ডেটা সেভ করুন</translation>
+<translation id="1285484354230578868">আপনার Crux ড্রাইভ অ্যাকাউন্টে ডেটা সেভ করুন</translation>
 <translation id="1285625592773741684">বর্তমান ডেটা ব্যবহারের সেটিং অনুযায়ী, ফাইল ট্রান্সফার করার সময় মোবাইল ডেটাও ব্যবহার করা হতে পারে</translation>
 <translation id="1285815028662278915">আপনার মোবাইল ডেটাতে হটস্পট কাজ নাও করতে পারে। <ph name="BEGIN_LINK_LEARN_MORE"/>আরও জানুন<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="1286901453440314450">অবিশ্বস্ত সার্টিফিকেট</translation>
@@ -507,7 +507,7 @@
 <translation id="1378613616312864539"><ph name="NAME"/> এই সেটিংটি নিয়ন্ত্রণ করছে</translation>
 <translation id="1378715594598306389">আরও ট্যাব দেখুন</translation>
 <translation id="1380028686461971526">নেটওয়ার্কে অটোমেটিক কানেক্ট করুন</translation>
-<translation id="3390076845266164299"><ph name="LANGUAGE"/> স্পিচ প্রসেস করার জন্য Brave-এ পাঠানো হয়</translation>
+<translation id="3390076845266164299"><ph name="LANGUAGE"/> স্পিচ প্রসেস করার জন্য Crux-এ পাঠানো হয়</translation>
 <translation id="138181280295369883">আপনার সব ডিভাইসে সেভ করা তথ্য ও আরও অনেক কিছু পেতে সাইন-ইন করুন</translation>
 <translation id="1382174183118245544">ক্রেডিট কার্ড নম্বর</translation>
 <translation id="1383065744946263511">টুলবারে পিন করুন</translation>
@@ -515,7 +515,7 @@
 <translation id="1383597849754832576">স্পিচ ফাইল ডাউনলোড করা যাবে না। পরে আবার চেষ্টা করুন।</translation>
 <translation id="1383861834909034572">সম্পন্ন হলে খোলে</translation>
 <translation id="1383876407941801731">খুঁজুন</translation>
-<translation id="6782559435608225642">অন্য ভাষার ওয়েবসাইটের জন্য Brave Translate-এর সুবিধা প্রদান করুন</translation>
+<translation id="8524475968826094866">অন্য ভাষার ওয়েবসাইটের জন্য Crux Translate-এর সুবিধা প্রদান করুন</translation>
 <translation id="1384959399684842514">ডাউনলোড পজ করা আছে</translation>
 <translation id="1386966479075994683">ট্যাব বড় করুন</translation>
 <translation id="1388253969141979417">মাইক্রোফোন ব্যবহার করার অনুমতি দেওয়া হয়েছে</translation>
@@ -677,7 +677,7 @@
 <translation id="151501797353681931">Safari থেকে আমদানি করা</translation>
 <translation id="2105853210427947841">কোডের সাহায্যে কাস্ট করতে, Crux ব্রাউজারের 'সিঙ্ক' সেটিংস চালু করুন</translation>
 <translation id="1521442365706402292">শংসাপত্রগুলি পরিচালনা করুন</translation>
-<translation id="1521655867290435174">Brave Sheets</translation>
+<translation id="1521655867290435174">Crux Sheets</translation>
 <translation id="1521933835545997395">Android ফোনে কানেক্ট করা আছে</translation>
 <translation id="1523279371236772909">গত মাসে দেখা হয়েছে</translation>
 <translation id="1523978563989812243">টেক্সট-টু-স্পিচ ইঞ্জিন</translation>
@@ -698,7 +698,7 @@
 <translation id="1535753739390684432">নির্দিষ্ট কিছু টেক্সট জোরে শুনুন। প্রথমে, স্ক্রিনের নিচে থাকা 'বাছুন ও শুনুন' আইকন বেছে নিন, তারপরে টেক্সট হাইলাইট করুন।</translation>
 <translation id="1536754031901697553">ডিসকানেক্ট করা হচ্ছে...</translation>
 <translation id="1536883206862903762">এর ফলে এক্সটেনশন বন্ধ করা হবে এবং আপনার ডিভাইসের সেটিংসকে সুরক্ষিত ডিফল্ট সেটিংসে রিসেট করা হবে। এই সময় ট্যাব, ফাইল এবং কুকি সেভ করা হবে। <ph name="LINK_BEGIN"/>আরও জানুন<ph name="LINK_END"/></translation>
-<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>আরও প্রাসঙ্গিক উত্তরের জন্য ট্যাব শেয়ার করা হয়েছে।<ph name="END_BOLD_1"/> আপনি নতুন চ্যাট শুরু করলে Brave আপনার খোলা ট্যাবের কন্টেন্ট ও URL ব্যবহার করে। আপনি যেকোনও সময় এই সেটিং বন্ধ করে দিতে পারবেন। <ph name="BEGIN_BOLD_2"/>আপনার সংস্থার ডেটা ব্যক্তিগত ও সুরক্ষিত থাকে।<ph name="END_BOLD_2"/> জেনারেটিভ AI মডেল উন্নত করতে, এটি ব্যবহার করা হবে না।</translation>
+<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>আরও প্রাসঙ্গিক উত্তরের জন্য ট্যাব শেয়ার করা হয়েছে।<ph name="END_BOLD_1"/> আপনি নতুন চ্যাট শুরু করলে Crux আপনার খোলা ট্যাবের কন্টেন্ট ও URL ব্যবহার করে। আপনি যেকোনও সময় এই সেটিং বন্ধ করে দিতে পারবেন। <ph name="BEGIN_BOLD_2"/>আপনার সংস্থার ডেটা ব্যক্তিগত ও সুরক্ষিত থাকে।<ph name="END_BOLD_2"/> জেনারেটিভ AI মডেল উন্নত করতে, এটি ব্যবহার করা হবে না।</translation>
 <translation id="1537254971476575106">ফুলস্ক্রিন ম্যাগনিফায়ার</translation>
 <translation id="1538808328818992871">ন্যূনতম <ph name="MIN_LENGTH"/>টি অক্ষর থাকতে হবে</translation>
 <translation id="1539248305642687917">আপনার কীবোর্ডের ইনপুট ওভাররাইড করার জন্য সাইটকে অনুমতি দেবেন না</translation>
@@ -867,7 +867,7 @@
 <translation id="165448107578581061">Gemini আপনার টাস্কে কাজ করছে...</translation>
 <translation id="1654580009054503925">অনুরোধ দেখানোর অনুমতি নেই</translation>
 <translation id="1656528038316521561">ব্যাকগ্রাউন্ডের অস্বচ্ছতা</translation>
-<translation id="4711067597921221305">Brave-এ ব্যবহারের পরিসংখ্যান এবং ক্র্যাশ রিপোর্ট অটোমেটিক পাঠিয়ে <ph name="PRODUCT_NAME"/>কে আরও ভালো করে তুলতে সাহায্য করুন</translation>
+<translation id="4711067597921221305">Crux-এ ব্যবহারের পরিসংখ্যান এবং ক্র্যাশ রিপোর্ট অটোমেটিক পাঠিয়ে <ph name="PRODUCT_NAME"/>কে আরও ভালো করে তুলতে সাহায্য করুন</translation>
 <translation id="1657937299377480641">শিক্ষাগত রিসোর্স অ্যাক্সেস করার জন্য আবার সাইন-ইন করতে, অভিভাবকের কাছ থেকে অনুমতি চান</translation>
 <translation id="1658424621194652532">এই পৃষ্ঠাটি আপনার মাইক্রোফোন অ্যাক্সেস করছে৷</translation>
 <translation id="1660405268563702784"><ph name="APP_NAME"/>-এর জন্য আপডেট উপলভ্য আছে</translation>
@@ -1002,7 +1002,7 @@
 <translation id="1763808908432309942">একটি নতুন ট্যাবে খোলে</translation>
 <translation id="1764226536771329714">বিটা</translation>
 <translation id="1766575458646819543">ফুল-স্ক্রিন থেকে বেরিয়ে আসা হয়েছে</translation>
-<translation id="2780099046045177382">পাসওয়ার্ডগুলি Brave অ্যাকাউন্টে নিরাপদে সেভ করুন এবং আপনাকে এগুলি আর কখনও টাইপ করতে হবে না</translation>
+<translation id="2780099046045177382">পাসওয়ার্ডগুলি Crux অ্যাকাউন্টে নিরাপদে সেভ করুন এবং আপনাকে এগুলি আর কখনও টাইপ করতে হবে না</translation>
 <translation id="1767043563165955993">Android অ্যাপের সাথে ব্যবহার করুন</translation>
 <translation id="1767508543310534319">যতিচিহ্ন ইকো</translation>
 <translation id="1768212860412467516"><ph name="EXPERIMENT_NAME"/>-এর জন্য মতামত জানান।</translation>
@@ -1175,7 +1175,7 @@
 <translation id="1892453608039100484">১. নিচে <ph name="BUTTON_LABEL"/> বোতামে ক্লিক করুন
 ২. আপনার Windows সেটিংসে <ph name="BUTTON_2"/> বোতামে ক্লিক করুন</translation>
 <translation id="1895658205118569222">বন্ধ করুন</translation>
-<translation id="1896353439080510710">Brave AI উন্নত করতে চ্যাট পর্যালোচনা ও ব্যবহার করা হয়। Gemini হল AI এবং এটি ভুল করতে পারে। আপনি <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>নিজের অ্যাক্টিভিটি ম্যানেজ<ph name="END_LINK_MANAGE_ACTIVITY"/> করতে পারবেন, এর মধ্যে আপনার লোকেশনের তথ্যও রয়েছে। <ph name="BEGIN_LINK_LEARN_MORE"/>আপনার পছন্দ সম্পর্কে আরও জানুন<ph name="END_LINK_LEARN_MORE"/>।</translation>
+<translation id="1896353439080510710">Crux AI উন্নত করতে চ্যাট পর্যালোচনা ও ব্যবহার করা হয়। Gemini হল AI এবং এটি ভুল করতে পারে। আপনি <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>নিজের অ্যাক্টিভিটি ম্যানেজ<ph name="END_LINK_MANAGE_ACTIVITY"/> করতে পারবেন, এর মধ্যে আপনার লোকেশনের তথ্যও রয়েছে। <ph name="BEGIN_LINK_LEARN_MORE"/>আপনার পছন্দ সম্পর্কে আরও জানুন<ph name="END_LINK_LEARN_MORE"/>।</translation>
 <translation id="1897120393475391208">শক্তিশালী পাসওয়ার্ড ব্যবহার করুন</translation>
 <translation id="1897860317037652061">স্ক্যান করা যায়নি</translation>
 <translation id="1898804291554630487">এই পৃষ্ঠা সম্পর্কে জিজ্ঞেস করুন</translation>
@@ -1210,13 +1210,13 @@
 <translation id="1920390473494685033">পরিচিতি</translation>
 <translation id="8182029613243635477">ঝুঁকিপূর্ণ ওয়েবসাইট, ডাউনলোড এবং এক্সটেনশনের জন্য আপনার কাছে Crux-এর সবচেয়ে শক্তিশালী নিরাপত্তা আছে</translation>
 <translation id="1921584744613111023"><ph name="DPI"/> dpi</translation>
-<translation id="1921600948984918136">"<ph name="NAME"/>" শুধুমাত্র এই ডিভাইসে সেভ করা হয়েছে। এটি অন্য ডিভাইসে ব্যবহার করার জন্য আপনার Brave অ্যাকাউন্টে সেভ করুন।</translation>
+<translation id="1921600948984918136">"<ph name="NAME"/>" শুধুমাত্র এই ডিভাইসে সেভ করা হয়েছে। এটি অন্য ডিভাইসে ব্যবহার করার জন্য আপনার Crux অ্যাকাউন্টে সেভ করুন।</translation>
 <translation id="8432749153694319948">আপনি আলাদা আলাদা প্রোডাক্টের ভাষা পরিবর্তন না করা পর্যন্ত Gmail, Drive এবং YouTube-এর মতো Crux সাইট আপনার Crux অ্যাকাউন্টের ভাষা ব্যবহার করে</translation>
 <translation id="1923539912171292317">স্বয়ংক্রিয় ক্লিকগুলি</translation>
 <translation id="192494336144674234">এটা দিয়ে খুলুন</translation>
 <translation id="1925017091976104802">পেস্ট করতে <ph name="MODIFIER_KEY_DESCRIPTION"/> প্রেস করুন</translation>
 <translation id="1925021887439448749">কাস্টম ওয়েব ঠিকানা লিখুন</translation>
-<translation id="8049922435917813862">ডিসেম্বর ২০২২-এর পরে, Windows ডিভাইসে Brave অ্যাপের পুরনো ভার্সন আর খুলবে না। নতুন ভার্সন উপলভ্য আছে কিনা তা আপনি চেক করতে পারবেন।</translation>
+<translation id="8049922435917813862">ডিসেম্বর ২০২২-এর পরে, Windows ডিভাইসে Crux অ্যাপের পুরনো ভার্সন আর খুলবে না। নতুন ভার্সন উপলভ্য আছে কিনা তা আপনি চেক করতে পারবেন।</translation>
 <translation id="1925907592956229423">কাজ করেনি?</translation>
 <translation id="1926339101652878330">এই বিকল্পগুলি এন্টারপ্রাইজ নীতি দ্বারা পরিচালিত হয়৷ আরও তথ্যের জন্য দয়া করে আপনার প্রশাসকের সাথে যোগাযোগ করুন৷</translation>
 <translation id="1926887872692564784">কার্সর</translation>
@@ -1265,7 +1265,7 @@
 <translation id="1956167375087861299">সুরক্ষিত কন্টেন্ট চালানোর জন্য শনাক্তকারী ব্যবহারের অনুমতি দেওয়া হয়নি</translation>
 <translation id="1956390763342388273">এটি ''<ph name="FOLDER_PATH"/>'' থেকে সমস্ত ফাইল আপলোড করবে। আপনি এই সাইটটি বিশ্বাস করে থাকলে তবেই এটি করুন।</translation>
 <translation id="1956890443345590119">{NUM_EXTENSIONS,plural, =1{১টি এক্সটেনশন পর্যালোচনা করা হয়েছে}one{{NUM_EXTENSIONS}টি এক্সটেনশন পর্যালোচনা করা হয়েছে}other{{NUM_EXTENSIONS}টি এক্সটেনশন পর্যালোচনা করা হয়েছে}}</translation>
-<translation id="2359369082067086431">আগের ট্যাব সম্পর্কে Brave-কে জিজ্ঞাসা করুন</translation>
+<translation id="2359369082067086431">আগের ট্যাব সম্পর্কে Crux-কে জিজ্ঞাসা করুন</translation>
 <translation id="1959421829481337178">আপনার পরিষেবা প্রদানকারীর দেওয়া অ্যাক্টিভেশন কোড লিখুন।</translation>
 <translation id="1960211333621141174">ক্লিফ</translation>
 <translation id="1962356719152496092">কীবোর্ড শর্টকাট এখানে কাস্টমাইজ করুন</translation>
@@ -1359,7 +1359,7 @@
 <translation id="2031487800375552010">পুনরাবৃত্তিমূলক টাস্কের জন্য, স্কিল আপনাকে সহজেই আবার প্রম্পট ব্যবহার করার অনুমতি দেয়</translation>
 <translation id="2031914984822377766"><ph name="LINK_BEGIN"/>ওয়েবসাইটে আপনার পছন্দের ভাষা<ph name="LINK_END"/> যোগ করুন। তালিকার উপরে থাকা ভাষাটি অনুবাদের জন্য ব্যবহার করা হবে।</translation>
 <translation id="2034346955588403444">অন্য ওয়াই ফাই নেটওয়ার্ক যোগ করুন</translation>
-<translation id="2037445849770872822">এই Brave অ্যাকাউন্টের জন্য তত্ত্বাবধান সেট-আপ করা আছে। আরও অভিভাবকীয় নিয়ন্ত্রণ সেট-আপ করতে, 'চালিয়ে যান' বিকল্পটি বেছে নিন।
+<translation id="2037445849770872822">এই Crux অ্যাকাউন্টের জন্য তত্ত্বাবধান সেট-আপ করা আছে। আরও অভিভাবকীয় নিয়ন্ত্রণ সেট-আপ করতে, 'চালিয়ে যান' বিকল্পটি বেছে নিন।
 
 অন্যথা, এখনই ডিভাইস থেকে সাইন-আউট করে আবার সাইন-ইন করুন, এটি করলে এই অ্যাকাউন্টে করা পরিবর্তনগুলি ডিভাইসে দেখতে পাবেন।
 
@@ -1479,7 +1479,7 @@
 <translation id="2139919072249842737">সেট-আপ করার বোতাম</translation>
 <translation id="2140788884185208305">ব্যাটারির স্বাস্থ্য</translation>
 <translation id="2142328300403846845">এ হিসেবে লিঙ্ক খুলুন</translation>
-<translation id="7156117418108654782">সাম্প্রতিক Crux ট্যাব দেখার জন্য, <ph name="LINK1_BEGIN"/>Crux সিঙ্ক<ph name="LINK1_END"/> চালু করুন। <ph name="LINK2_BEGIN"/>আরও জানুন<ph name="LINK2_END"/></translation>
+<translation id="9115204715486011718">সাম্প্রতিক Crux ট্যাব দেখার জন্য, <ph name="LINK1_BEGIN"/>Crux সিঙ্ক<ph name="LINK1_END"/> চালু করুন। <ph name="LINK2_BEGIN"/>আরও জানুন<ph name="LINK2_END"/></translation>
 <translation id="2142826581348795579">ফোকাস না করা ট্যাব গ্রুপ</translation>
 <translation id="2143089736086572103">কিছু পরিচিতি দেখতে পাবেন</translation>
 <translation id="2143765403545170146">ফুল-স্ক্রিনে টুলবার দেখানোর অনুমতি দিন</translation>
@@ -1771,7 +1771,7 @@
 <translation id="2359345697448000899">টুল মেনুতে এক্সটেনশনে ক্লিক করে আপনার এক্সটেনশনগুলি পরিচালনা করুন৷</translation>
 <translation id="2359808026110333948">চালিয়ে যান</translation>
 <translation id="2360047907847684514">এক্সটেনশন এবং থিমের মাধ্যমে আপনার ব্রাউজারকে সুপারচার্জ করুন</translation>
-<translation id="5184079355364489096">পৃষ্ঠার সারাংশ, সংশ্লিষ্ট সার্চ ও এই পৃষ্ঠা সম্পর্কে অন্যান্য প্রয়োজনীয় তথ্য পেতে টুলবারে Brave Search-এর সাইড প্যানেল বোতাম বেছে নিন</translation>
+<translation id="5184079355364489096">পৃষ্ঠার সারাংশ, সংশ্লিষ্ট সার্চ ও এই পৃষ্ঠা সম্পর্কে অন্যান্য প্রয়োজনীয় তথ্য পেতে টুলবারে Crux Search-এর সাইড প্যানেল বোতাম বেছে নিন</translation>
 <translation id="236117173274098341">Optimize</translation>
 <translation id="2361340419970998028">মতামত পাঠানো হচ্ছে…</translation>
 <translation id="236141728043665931">মাইক্রোফোনের অ্যাক্সেস সর্বদা অবরুদ্ধ রাখুন</translation>
@@ -1889,7 +1889,7 @@
 <translation id="2457246892030921239"><ph name="APP_NAME"/> <ph name="VOLUME_NAME"/> থেকে ফাইলগুলি কপি করতে চায়৷</translation>
 <translation id="2457842160081795172">বর্তমানে <ph name="CHANNEL_NAME"/> চ্যানেলে</translation>
 <translation id="2458379781610688953">অ্যাকাউন্ট আপডেট করুন, <ph name="EMAIL"/></translation>
-<translation id="5926798067502023280">আরও প্রাসঙ্গিক উত্তরের জন্য ট্যাব শেয়ার করা হয়েছে। আপনি নতুন চ্যাট শুরু করলে Brave আপনার খোলা ট্যাবের কন্টেন্ট ও URL ব্যবহার করে। আপনি যেকোনও সময় এই সেটিং বন্ধ করে দিতে পারবেন। আপনার সংস্থার ডেটা ব্যক্তিগত ও সুরক্ষিত থাকে। জেনারেটিভ AI মডেল উন্নত করতে, এটি ব্যবহার করা হবে না।</translation>
+<translation id="5926798067502023280">আরও প্রাসঙ্গিক উত্তরের জন্য ট্যাব শেয়ার করা হয়েছে। আপনি নতুন চ্যাট শুরু করলে Crux আপনার খোলা ট্যাবের কন্টেন্ট ও URL ব্যবহার করে। আপনি যেকোনও সময় এই সেটিং বন্ধ করে দিতে পারবেন। আপনার সংস্থার ডেটা ব্যক্তিগত ও সুরক্ষিত থাকে। জেনারেটিভ AI মডেল উন্নত করতে, এটি ব্যবহার করা হবে না।</translation>
 <translation id="2459703812219683497">অ্যাক্টিভেশন কোড শনাক্ত করা হয়েছে</translation>
 <translation id="2459706890611560967"><ph name="DEVICE_NAME"/>-এ ট্যাব কাস্ট করা আবার চালু করুন</translation>
 <translation id="245979889539926662">স্ক্রিনশট শেয়ার করুন</translation>
@@ -2195,7 +2195,7 @@
 <translation id="2682498795777673382">তোমার অভিভাবকের থেকে আপডেট</translation>
 <translation id="2683638487103917598">ফোল্ডার সাজানো হয়েছে</translation>
 <translation id="2685193395980129388">অনুমতি দেওয়া হয়েছে – <ph name="PERMISSION_DETAILS"/></translation>
-<translation id="4772325112693163883">আপনার এই পাসওয়ার্ড মনে রাখার প্রয়োজন নেই। <ph name="ACCOUNT"/>-এর জন্য Brave Password Manager-এ এটি সেভ করা হবে।</translation>
+<translation id="4772325112693163883">আপনার এই পাসওয়ার্ড মনে রাখার প্রয়োজন নেই। <ph name="ACCOUNT"/>-এর জন্য Crux Password Manager-এ এটি সেভ করা হবে।</translation>
 <translation id="2690024944919328218">ভাষা বিকল্পগুলি দেখান</translation>
 <translation id="2691385045260836588">মডেল</translation>
 <translation id="2692503699962701720">আপনার কথোপকথন টাইপ এবং ফর্ম্যাট করা টেক্সটের সময় স্বরের নিক্ষেপ পরিবর্তন করুন</translation>
@@ -2348,7 +2348,7 @@
 <translation id="2789486458103222910">ঠিক আছে</translation>
 <translation id="2790112944253231361">এই ট্যাব পরিবর্তন করা হয়েছে</translation>
 <translation id="2791529110887957050">Linux মুছুন</translation>
-<translation id="3807389006914195744">আপনার ফোনে সাম্প্রতিক Crux ট্যাব দেখতে, 'Crux সিঙ্ক' বিকল্প চালু করুন</translation>
+<translation id="6247637977456292120">আপনার ফোনে সাম্প্রতিক Crux ট্যাব দেখতে, 'Crux সিঙ্ক' বিকল্প চালু করুন</translation>
 <translation id="2792697226874849938">বিধিনিষেধ সংক্রান্ত ছবি</translation>
 <translation id="2794522004398861033">eSIM সেট আপ করতে ওয়াই-ফাই বা ইথারনেটে কানেক্ট করুন</translation>
 <translation id="2794977172822818797">বর্তমান সাইট যোগ করুন</translation>
@@ -2381,7 +2381,7 @@
 <translation id="2811205483104563968">অ্যাকাউন্ট</translation>
 <translation id="2813094189969465044">অভিভাবকীয় নিয়ন্ত্রণ</translation>
 <translation id="2814489978934728345">এই পৃষ্ঠা লোড করা বন্ধ করুন</translation>
-<translation id="2576226373705473566">আপনার Brave অ্যাকাউন্টে পাসওয়ার্ড সেভ করতে, সিঙ্ক চালু করুন।</translation>
+<translation id="2576226373705473566">আপনার Crux অ্যাকাউন্টে পাসওয়ার্ড সেভ করতে, সিঙ্ক চালু করুন।</translation>
 <translation id="281678554528702272">মনে রাখবেন: এন্টারপ্রাইজ নীতি বা শক্তিশালী API-এর মাধ্যমে এইসব সাইট অ্যাক্সেস সেটিংস ওভাররাইড করা হতে পারে।</translation>
 <translation id="2817435998497102771">'ওয়ালপেপার ও স্টাইল' ফিচার সেট করুন</translation>
 <translation id="2817861546829549432">''ট্র্যাক করবেন না'' সক্ষম করার অর্থ হল আপনার ব্রাউজিং ট্র্যাফিকের সাথে একটি অনুরোধ অন্তর্ভুক্ত হবে৷ অনুরোধটিতে কোনো ওয়েবসাইট প্রতিক্রিয়া করে কি না, এবং অনুরোধটিকে কীভাবে ব্যাখ্যা করা হয় যেকোনো প্রভাব তার উপর নির্ভর করে৷ উদাহরণস্বরূপ, কিছু ওয়েবসাইট আপনার দেখা অন্য ওয়েবসাইট ভিত্তিক নয় এমন বিজ্ঞাপন দেখিয়ে এই অনুরোধে প্রতিক্রিয়া জানাতে পারে৷ অনেক ওয়েবসাইট এখনও আপনার ব্রাউজিং ডেটা সংগ্রহ এবং ব্যবহার করে - উদাহরণস্বরূপ আপনার নিরাপত্তা বাড়াতে, সামগ্রী, পরিষেবা, বিজ্ঞাপন এবং তাদের ওয়েবসাইতগুলিতে প্রস্তাবনা প্রদান করতে, এবং প্রতিবেদন পরিসংখ্যান তৈরি করতে৷</translation>
@@ -2459,7 +2459,7 @@
 <translation id="2873956234023215251">অ্যাপ ইনস্টল করা যায়নি। কোনও সমস্যা হয়েছে।</translation>
 <translation id="2874939134665556319">পূর্ববর্তী ট্র্যাক</translation>
 <translation id="8838970305210595370">(Crux এর ত্রুটি পৃষ্ঠাগুলি)</translation>
-<translation id="2876369937070532032">নিরাপত্তা সংক্রান্ত কোনও ঝুঁকি থাকলে, আপনার দেখা কিছু পৃষ্ঠার ইউআরএল Brave-কে পাঠায়</translation>
+<translation id="2876369937070532032">নিরাপত্তা সংক্রান্ত কোনও ঝুঁকি থাকলে, আপনার দেখা কিছু পৃষ্ঠার ইউআরএল Crux-কে পাঠায়</translation>
 <translation id="2876484123356705658">সময়সীমা বেছে নিন</translation>
 <translation id="2876556152483133018">সাইট সার্চ</translation>
 <translation id="2877467134191447552">ওয়েবসাইট এবং অ্যাপ অ্যাক্সেস করার জন্য আপনি অতিরিক্ত অ্যাকাউন্ট যোগ করতে পারবেন।</translation>
@@ -2485,7 +2485,7 @@
 <translation id="2894757982205307093">গ্রুপে নতুন ট্যাব যোগ করুন</translation>
 <translation id="289695669188700754">কী ID: <ph name="KEY_ID"/></translation>
 <translation id="2897878306272793870">আপনি কি <ph name="TAB_COUNT"/>টি ট্যাব খোলার ব্যাপারে নিশ্চিত?</translation>
-<translation id="2900247416110050639">Google Docs, Sheets, ও Slides-এর জন্য ফাইল Google Drive-এ সেভ করতে হবে। স্থানীয় ফাইল সরানো এবং অন্য লোকেশনের ফাইল কপি করা হবে। আপনার ফাইল Files অ্যাপের মধ্যে Brave ড্রাইভ ফোল্ডারে খুঁজে পাওয়া যেতে পারে।</translation>
+<translation id="2900247416110050639">Google Docs, Sheets, ও Slides-এর জন্য ফাইল Google Drive-এ সেভ করতে হবে। স্থানীয় ফাইল সরানো এবং অন্য লোকেশনের ফাইল কপি করা হবে। আপনার ফাইল Files অ্যাপের মধ্যে Crux ড্রাইভ ফোল্ডারে খুঁজে পাওয়া যেতে পারে।</translation>
 <translation id="290105521672621980">ফাইলের বৈশিষ্ট্যগুলি অসমর্থিত</translation>
 <translation id="2901348420151309559">সাম্প্রতিক ফটো ও অ্যাপ</translation>
 <translation id="2901431118738474110">এই পাসকী আর কাজ করে না। এটি <ph name="RPID"/> থেকে মুছে দেওয়া হয়েছে এবং শীঘ্রই এটি এখান থেকেও মুছে দেওয়া হবে। &lt;a href='https://support.google.com/chrome/?p=passkeys'&gt;পাসকী সম্পর্কে&lt;/a&gt;</translation>
@@ -2548,7 +2548,7 @@
 <translation id="2946119680249604491">সংযোগ জুড়ুন</translation>
 <translation id="2946190589196900944">ডিসপ্লের সীমানা</translation>
 <translation id="2946640296642327832">ব্লুটুথ সক্ষম করুন</translation>
-<translation id="1130593361639324030">ট্যাব গ্রুপ শেয়ার করতে বা তাতে যোগ দিতে হলে, আপনাকে Brave-এ সাইন-ইন করতে হবে</translation>
+<translation id="1130593361639324030">ট্যাব গ্রুপ শেয়ার করতে বা তাতে যোগ দিতে হলে, আপনাকে Crux-এ সাইন-ইন করতে হবে</translation>
 <translation id="2947605845283690091">ওয়েব ব্রাউজিং খুবই দ্রুত হতে হবে। একটু সময় নিয়ে এখনই <ph name="BEGIN_LINK"/>আপনার এক্সটেনশন চেক করুন<ph name="END_LINK"/>।</translation>
 <translation id="2948287943780377675">{FILE_COUNT,plural, =1{এখানে ফাইল টেনে নিয়ে আসুন}one{এখানে ফাইল টেনে নিয়ে আসুন}other{এখানে ফাইলগুলি টেনে নিয়ে আসুন}}</translation>
 <translation id="2948300991547862301"><ph name="PAGE_TITLE"/> এ যান</translation>
@@ -2590,7 +2590,7 @@
 <translation id="2979893796619951531">সাইট বাদ দিন</translation>
 <translation id="2981113813906970160">বড় মাউস কার্সার দেখান</translation>
 <translation id="2981728693230031897">Gemini-র সাহায্যে এই পৃষ্ঠার সারসংক্ষেপ তৈরি করুন</translation>
-<translation id="2796865350547626179">Brave Search-এ AI মোডকে জিজ্ঞাসা করুন</translation>
+<translation id="3534754793500896704">Crux Search-এ AI মোডকে জিজ্ঞাসা করুন</translation>
 <translation id="2983373101216420412">কেসের ব্যাটারি লেভেল <ph name="PERCENTAGE"/>%।</translation>
 <translation id="2983818520079887040">সেটিংস...</translation>
 <translation id="2984727013951557074">ফাইল এখনও Drive-এ সিঙ্ক করা হচ্ছে।</translation>
@@ -2681,7 +2681,7 @@
 <translation id="3032204772252313646">অটোমেটিক ক্যাপশন</translation>
 <translation id="3032272345862007156">সাম্প্রতিক AI থিম <ph name="INDEX"/></translation>
 <translation id="3033167916029856961">'বিরক্ত করবে না মোড' চালু করা হয়েছে</translation>
-<translation id="2503604114553969437">Brave-এ Brave Search</translation>
+<translation id="2503604114553969437">Crux-এ Crux Search</translation>
 <translation id="3036546437875325427">Flash সক্ষম করুন</translation>
 <translation id="3036602651971781493">কপিরাইট দ্বারা সুরক্ষিত কন্টেন্ট চালাতে সাইট কন্টেন্ট সুরক্ষা পরিষেবা ব্যবহার করতে পারে অথবা আপনি কোন ব্রাউজার ব্যবহার করছেন তা চেক করতে পারে</translation>
 <translation id="3036907164806060573">স্বপ্ন</translation>
@@ -2716,7 +2716,7 @@
 <translation id="3060694926634506594">স্কিল</translation>
 <translation id="3060952009917586498">ডিভাইসের ভাষা পরিবর্তন করুন। এখন <ph name="LANGUAGE"/> ভাষায় ডিভাইসটি ব্যবহার করছেন।</translation>
 <translation id="3060987956645097882">আমরা আপনার ফোনে সাথে কানেক্ট করতে পারছি না। আপনার ফোন কাছাকাছি, আনলক অবস্থায় রয়েছে কিনা এবং তাতে ব্লুটুথ আর ওয়াই-ফাই চালু আছে কিনা দেখে নিন।</translation>
-<translation id="501178722143848696">প্রসেস করার জন্য টেক্সটি Brave-এ পাঠানো হবে।</translation>
+<translation id="501178722143848696">প্রসেস করার জন্য টেক্সটি Crux-এ পাঠানো হবে।</translation>
 <translation id="306166624240243643">নাম এবং URL আপডেট পর্যালোচনা করুন</translation>
 <translation id="3062037978804523418"><ph name="TASK_TITLE"/>: আপনি শীঘ্র উত্তর না দিলে, ব্যাটারি সাশ্রয় করতে Gemini এই টাস্কে কাজ করা বন্ধ করে দেবে</translation>
 <translation id="3062655045399308513">ব্রাউজ করা ডেটা মুছে দিন...</translation>
@@ -2755,7 +2755,7 @@
 <translation id="3094080575472025333">ব্লক করা অ্যাপ</translation>
 <translation id="3094521107841754472">দাম <ph name="PREVIOUS_PRICE"/> থেকে <ph name="CURRENT_PRICE"/>-এ পরিবর্তন করা হয়েছে।</translation>
 <translation id="3095871294753148861">বুকমার্ক, পাসওয়ার্ড, এবং ব্রাউজারের অন্যান্য ডেটা প্রাথমিক অ্যাকাউন্টের সাথে সিঙ্ক করা আছে।</translation>
-<translation id="5953727807257924988">আপনার Brave অ্যাকাউন্ট দিয়ে সাইন-ইন করা সব ChromeOS Flex ডিভাইসে আপনার অ্যাপ এবং সেটিংস সিঙ্ক হয়ে যাবে। আপনার Brave অ্যাকাউন্টে কোন ব্রাউজার ডেটা সেভ করা হবে তা ম্যানেজ করতে, <ph name="LINK_BEGIN"/>Brave সেটিংস<ph name="LINK_END"/> বিকল্পে যান।</translation>
+<translation id="5953727807257924988">আপনার Crux অ্যাকাউন্ট দিয়ে সাইন-ইন করা সব ChromeOS Flex ডিভাইসে আপনার অ্যাপ এবং সেটিংস সিঙ্ক হয়ে যাবে। আপনার Crux অ্যাকাউন্টে কোন ব্রাউজার ডেটা সেভ করা হবে তা ম্যানেজ করতে, <ph name="LINK_BEGIN"/>Crux সেটিংস<ph name="LINK_END"/> বিকল্পে যান।</translation>
 <translation id="3099754485438181407">সেটিংসে নতুন স্টাইল ব্যবহার করে দেখুন। আপনি যেকোনও সময় ক্লাসিক লুকে ফিরে যেতে পারবেন।</translation>
 <translation id="3101126716313987672">কম আলো</translation>
 <translation id="3101709781009526431">তারিখ এবং সময়</translation>
@@ -2845,14 +2845,14 @@
 <translation id="3165390001037658081">কিছু পরিষেবা প্রদানকারী এই বৈশিষ্ট্যকে অবরুদ্ধ করতে পারে।</translation>
 <translation id="316542773973815724">নেভিগেশন</translation>
 <translation id="3165734944977250074">ফাইলটি সরানো যাচ্ছে না কারণ এর আর অস্তিত্ব নেই</translation>
-<translation id="7022835003517353063">আপনার ব্রাউজারের অ্যাড্রেস বার থেকে এবং নতুন ট্যাব খোলার সময় Brave Search ব্যবহার করুন।</translation>
+<translation id="2348849367147649268">আপনার ব্রাউজারের অ্যাড্রেস বার থেকে এবং নতুন ট্যাব খোলার সময় Crux Search ব্যবহার করুন।</translation>
 <translation id="3166443275568926403">পারফর্ম্যান্স ও ব্যাটারির অবস্থা</translation>
 <translation id="3167446923957429259">আপনার মুখ বাঁদিকে সরান</translation>
 <translation id="3167562202484086668">সব <ph name="BRAND"/> ডেটা মুছে দিন</translation>
 <translation id="3175067642577044620">মূল অংশ</translation>
 <translation id="3175862692832442091">ফরেস্ট</translation>
 <translation id="3176347586396987181">মাউসের কোনও বোতাম প্রেস করে ধরে রাখতে “z” ব্যবহার করুন</translation>
-<translation id="2317361289446458781">Edge-এ Brave Search ব্যবহার করুন</translation>
+<translation id="5574719510353856321">Edge-এ Crux Search ব্যবহার করুন</translation>
 <translation id="3177338796769255211">আপনার সব ডিভাইসে বুকমার্ক ও আরও অনেক কিছু পেতে সাইন-ইন করুন</translation>
 <translation id="3177430966804511955">আইসোলেটেড ওয়েব অ্যাপ (বিটা) ম্যানেজ করুন</translation>
 <translation id="31774765611822736">বাঁদিকে নতুন ট্যাব</translation>
@@ -2972,7 +2972,7 @@
 <translation id="3261798996834477302">নিচের সাইট আনমিউট করুন</translation>
 <translation id="3261832505033014216"><ph name="USER_EMAIL"/> আইডির জন্য 'পাসকী'</translation>
 <translation id="3262261769033093854">সাইটকে মাউস ইনপুট ক্যাপচার করে ব্যবহার করার অনুমতি দেবেন না</translation>
-<translation id="2255934964289231599">যেহেতু <ph name="DOMAIN"/> আপনার এই অ্যাকাউন্ট ম্যানেজ করে তাই আপনার Brave অ্যাকাউন্ট থেকে আপনি সাইন-আউট হবেন না। আপনার বুকমার্ক, ইতিহাস, পাসওয়ার্ড এবং অন্যান্য সেটিংস আর সিঙ্ক করা হবে না। যাইহোক, আপনার আগে থেকে সিঙ্ক করা ডেটা Brave অ্যাকাউন্টে স্টোর করা থাকবে এবং <ph name="BEGIN_LINK"/>Brave ড্যাশবোর্ড<ph name="END_LINK"/> থেকে ম্যানেজ করা যাবে।</translation>
+<translation id="2255934964289231599">যেহেতু <ph name="DOMAIN"/> আপনার এই অ্যাকাউন্ট ম্যানেজ করে তাই আপনার Crux অ্যাকাউন্ট থেকে আপনি সাইন-আউট হবেন না। আপনার বুকমার্ক, ইতিহাস, পাসওয়ার্ড এবং অন্যান্য সেটিংস আর সিঙ্ক করা হবে না। যাইহোক, আপনার আগে থেকে সিঙ্ক করা ডেটা Crux অ্যাকাউন্টে স্টোর করা থাকবে এবং <ph name="BEGIN_LINK"/>Crux ড্যাশবোর্ড<ph name="END_LINK"/> থেকে ম্যানেজ করা যাবে।</translation>
 <translation id="3262986719682892278">খুব বড়</translation>
 <translation id="3264544094376351444">Sans-Serif হরফ</translation>
 <translation id="3264582393905923483">প্রসঙ্গ</translation>
@@ -3082,7 +3082,7 @@
 <translation id="3348973040180736882">ডিকম্প্রেস করা হচ্ছে</translation>
 <translation id="3349933790966648062">মেমরি ফুটপ্রিন্ট</translation>
 <translation id="3351472127384196879">আপনার পেনে বোতাম যোগ করুন অথবা জায়গা পরিবর্তন করুন</translation>
-<translation id="2198340416484774609">ডিসেম্বর ২০২২-এর পরে, Mac ডিভাইসে Brave অ্যাপের পুরনো ভার্সন আর খুলবে না। নতুন ভার্সন উপলভ্য আছে কিনা তা আপনি চেক করতে পারবেন।</translation>
+<translation id="2198340416484774609">ডিসেম্বর ২০২২-এর পরে, Mac ডিভাইসে Crux অ্যাপের পুরনো ভার্সন আর খুলবে না। নতুন ভার্সন উপলভ্য আছে কিনা তা আপনি চেক করতে পারবেন।</translation>
 <translation id="3354972872297836698"><ph name="DEVICE_NAME"/> ডিভাইসের সাথে পেয়ার করা যায়নি; আবার চেষ্টা করতে ডিভাইস বেছে নিন</translation>
 <translation id="335581015389089642">স্পিচ</translation>
 <translation id="3355936511340229503">সংযোগ ত্রুটি</translation>
@@ -3185,7 +3185,7 @@
 <translation id="3431715928297727378"><ph name="WINDOW_TITLE"/> - <ph name="MEMORY_VALUE"/> খালি করা হয়েছে</translation>
 <translation id="3432762828853624962">শেয়ার্ড ওয়ার্কার</translation>
 <translation id="3433507769937235446">স্ক্রিন বন্ধ করার সময় লক করা</translation>
-<translation id="3044702330949941099">Brave Password Manager-এর আরও বেশি অ্যাক্সেস প্রয়োজন</translation>
+<translation id="3044702330949941099">Crux Password Manager-এর আরও বেশি অ্যাক্সেস প্রয়োজন</translation>
 <translation id="3434107140712555581"><ph name="BATTERY_PERCENTAGE"/>%</translation>
 <translation id="3434475275396485144">আপনার ফোনের অ্যাডমিনিস্ট্রেটর এই সেটিং ম্যানেজ করেন</translation>
 <translation id="3434512374684753970">অডিও ও ভিডিও</translation>
@@ -3492,7 +3492,7 @@
 <translation id="3652181838577940678">আপনার পেনে থাকা বোতামে ক্লিক করুন</translation>
 <translation id="3653160965917900914">নেটওয়ার্ক ফাইল শেয়ার</translation>
 <translation id="3653227677390502622">রেসপন্সিভ</translation>
-<translation id="3653887973853407813">আপনি এই এক্সটেনশন ব্যবহার করতে পারবেন না। Brave-এর ক্ষেত্রে, আপনার পিতা-মাতা বা অভিভাবক "সাইট, অ্যাপ, এক্সটেনশনের অনুমতি" বন্ধ করে দিয়েছেন।</translation>
+<translation id="3653887973853407813">আপনি এই এক্সটেনশন ব্যবহার করতে পারবেন না। Crux-এর ক্ষেত্রে, আপনার পিতা-মাতা বা অভিভাবক "সাইট, অ্যাপ, এক্সটেনশনের অনুমতি" বন্ধ করে দিয়েছেন।</translation>
 <translation id="3653999333232393305"><ph name="HOST"/> কে আপনার মাইক্রোফোন অ্যাক্সেস করার মঞ্জুরি অবিরত রাখুন</translation>
 <translation id="3654045516529121250">আপনার ব্যবহারযোগ্যতার সেটিংস পড়ুন</translation>
 <translation id="3654682977761834281">এম্বেড করা সাইট থেকে ডেটা</translation>
@@ -3606,7 +3606,7 @@
 <translation id="3727473233247516571">ব্যাক-ফরোয়ার্ড ক্যাশেতে স্টোর করা সাবফ্রেম: <ph name="BACK_FORWARD_CACHE_PAGE_URL"/></translation>
 <translation id="3727558469988088200">পাসকী পান</translation>
 <translation id="3727843212509629024">ভুল পিন দিয়েছেন। আবার চেষ্টা করুন</translation>
-<translation id="8077319455765501118">MacOS Keychain-এর মাধ্যমে Password Manager ব্যবহার করতে, Brave আবার লঞ্চ করুন ও Keychain অ্যাক্সেস করার অনুমতি দিন। আবার চালু করার পরে আপনার ট্যাব আবার খোলা হবে।</translation>
+<translation id="8077319455765501118">MacOS Keychain-এর মাধ্যমে Password Manager ব্যবহার করতে, Crux আবার লঞ্চ করুন ও Keychain অ্যাক্সেস করার অনুমতি দিন। আবার চালু করার পরে আপনার ট্যাব আবার খোলা হবে।</translation>
 <translation id="3728188878314831180">আপনার ফোনের মিরর বিজ্ঞপ্তি</translation>
 <translation id="3728572446941976198">AI আরও উন্নত করার জন্য হিউম্যান রিভিউয়ার আপনার কন্টেন্ট ব্যবহার করবেন না। আপনার সংস্থা এইসব সেটিংস যেকোনও সময় পরিবর্তন করতে পারে</translation>
 <translation id="3728681439294129328">নেটওয়ার্ক অ্যাড্রেস কনফিগার করুন</translation>
@@ -3726,7 +3726,7 @@
 <translation id="380329542618494757">নাম</translation>
 <translation id="3803345858388753269">ভিডিও কোয়ালিটি</translation>
 <translation id="3803367742635802571">যেমনভাবে ডিজাইন করা হয়েছে আপনার ভিজিট করা সাইট তেমনভাবে কাজ করা বন্ধ করতে পারে</translation>
-<translation id="380408572480438692">কার্য-সম্পাদনা ডেটার সংগ্রহ চালু করলে দিনে দিনে এটি Brave কে তার সিস্টেম উন্নত করতে সাহায্য করবে৷ আপনি যতক্ষণ না কোনও প্রতিবার্তা রিপোর্ট (Alt-Shift-I) এবং কার্য-সম্পাদনার ডেটা অন্তর্ভুক্ত করবেন ততক্ষণ কোনও ডেটা পাঠানো হয় না৷ সংগ্রহ বন্ধ করতে আপনি যেকোনও সময়ে এই স্ক্রিনে ফিরে আসতে পারেন৷</translation>
+<translation id="380408572480438692">কার্য-সম্পাদনা ডেটার সংগ্রহ চালু করলে দিনে দিনে এটি Crux কে তার সিস্টেম উন্নত করতে সাহায্য করবে৷ আপনি যতক্ষণ না কোনও প্রতিবার্তা রিপোর্ট (Alt-Shift-I) এবং কার্য-সম্পাদনার ডেটা অন্তর্ভুক্ত করবেন ততক্ষণ কোনও ডেটা পাঠানো হয় না৷ সংগ্রহ বন্ধ করতে আপনি যেকোনও সময়ে এই স্ক্রিনে ফিরে আসতে পারেন৷</translation>
 <translation id="3805079316250491151">বোতামের নতুন নাম</translation>
 <translation id="3807249107536149332"><ph name="EXTENSION_NAME"/> (extension ID "<ph name="EXTENSION_ID"/>") is not allowed on a login screen.</translation>
 <translation id="3807747707162121253">&amp;বাতিল</translation>
@@ -3765,7 +3765,7 @@
 <translation id="3825635794653163640">অ্যাপ সংক্রান্ত সতর্কতার জন্য অ্যাপ আইকনে ডট দেখান</translation>
 <translation id="3826071569074535339">মোশন সেন্সর ব্যবহার করার অনুমতি দেওয়া হয়েছে</translation>
 <translation id="3826086052025847742">ChromeOS Flex লগ</translation>
-<translation id="3826440694796503677">আপনার অ্যাডমিনিস্ট্রেটর আরও Brave অ্যাকাউন্ট যোগ করার বিকল্প বন্ধ করে দিয়েছে</translation>
+<translation id="3826440694796503677">আপনার অ্যাডমিনিস্ট্রেটর আরও Crux অ্যাকাউন্ট যোগ করার বিকল্প বন্ধ করে দিয়েছে</translation>
 <translation id="3827548509471720579">ডিসপ্লের উজ্জ্বলতা</translation>
 <translation id="3827774300009121996">&amp;পূর্ণ স্ক্রীণ</translation>
 <translation id="3828029223314399057">বুকমার্কগুলি খুঁজুন</translation>
@@ -3839,11 +3839,11 @@
 <translation id="3877209288227498506">ট্যাবের উপরে কার্সার নিয়ে গিয়ে প্রিভিউ দেখা যায় এমন কার্ডের মেমরির ব্যবহার এবং ছবি দেখানোর বিকল্প বেছে নিন</translation>
 <translation id="3879748587602334249">ডাউনলোড ম্যানেজার</translation>
 <translation id="3880513902716032002">আপনি যেসব পৃষ্ঠা দেখেন তার মধ্যে কিছু প্রিলোড করা আছে</translation>
-<translation id="6655425225434903659">Brave-এর মাধ্যমে এই পৃষ্ঠা সার্চ করুন</translation>
+<translation id="6655425225434903659">Crux-এর মাধ্যমে এই পৃষ্ঠা সার্চ করুন</translation>
 <translation id="3884152383786131369">যেসকল ওয়েব কন্টেন্ট একাধিক ভাষায় উপলভ্য সেগুলি এই তালিকা থেকে উপযুক্ত প্রথম ভাষাটি ব্যবহার করবে। আপনার ব্রাউজার সেটিংসের সাথে এই পছন্দ সিঙ্ক করা আছে। <ph name="BEGIN_LINK_LEARN_MORE"/>আরও জানুন<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="3885112598747515383">আপনার অ্যাডমিনিস্ট্রেটর আপডেটগুলি ম্যানেজ করে।</translation>
 <translation id="3888501106166145415">সংশ্লিষ্ট ওয়াই-ফাই নেটওয়ার্ক</translation>
-<translation id="3518294595762833244">ওয়াই-ফাই সিঙ্ক ব্যবহার করতে Brave সিঙ্ক চালু করুন</translation>
+<translation id="9187973175391273789">ওয়াই-ফাই সিঙ্ক ব্যবহার করতে Crux সিঙ্ক চালু করুন</translation>
 <translation id="389313931326656921">“পরবর্তী” বিকল্পের জন্য সুইচ অ্যাসাইন করুন</translation>
 <translation id="3893268973182382220">এই মুহূর্তে প্যানেলটি লোড করা যাচ্ছে না</translation>
 <translation id="3893536212201235195">আপনার অ্যাক্সেসিবিলিটি সেটিংস পড়ুন ও পরিবর্তন করুন</translation>
@@ -3878,7 +3878,7 @@
 <translation id="3917644013202553949">আপনার ফাইল সিঙ্ক করার জন্য পর্যাপ্ত স্টোরেজ নেই। জায়গা খালি করে দেখুন।</translation>
 <translation id="3919145445993746351">আপনার সব কম্পিউটারে এক্সটেনশন পেতে, সিঙ্ক চালু করুন</translation>
 <translation id="3919229493046408863">আশেপাশে ডিভাইস থাকলে বিজ্ঞপ্তি বন্ধ করুন</translation>
-<translation id="3937043680469836680">ডিসেম্বর ২০২২-এর পরে, Mac ডিভাইসে Brave অ্যাপের পুরনো ভার্সন আর খুলবে না। নতুন ভার্সনে আপডেট করার জন্য আপনার অ্যাডমিনিস্ট্রেটরের সাথে যোগাযোগ করুন বা এই অ্যাপটি সরিয়ে দিন।</translation>
+<translation id="3937043680469836680">ডিসেম্বর ২০২২-এর পরে, Mac ডিভাইসে Crux অ্যাপের পুরনো ভার্সন আর খুলবে না। নতুন ভার্সনে আপডেট করার জন্য আপনার অ্যাডমিনিস্ট্রেটরের সাথে যোগাযোগ করুন বা এই অ্যাপটি সরিয়ে দিন।</translation>
 <translation id="3919376399641777316">Google Drive স্টোরেজ ব্যবহার করে</translation>
 <translation id="3919798653937160644">এই উইন্ডোতে আপনি যে পৃষ্ঠাগুলি দেখেন তা ব্রাউজার ইতিহাসে দেখা যাবে না এবং আপনি সব খোলা গেস্ট উইন্ডো বন্ধ করে দেওয়ার পরে এগুলি কম্পিউটারে কুকির মতো অন্যান্য ট্রেস রেখে যাবে না। তবে, আপনার ডাউনলোড করা যেকোনও ফাইল সেভ করা হবে।</translation>
 <translation id="3920909973552939961">পেমেন্ট হ্যান্ডলার ইনস্টল করার অনুমতি দেওয়া হয়নি</translation>
@@ -4050,7 +4050,7 @@
 <translation id="4048295959689903187">অডিও আউটপুট বেছে নিন</translation>
 <translation id="4048384495227695211">ফোল্ডারে <ph name="FILE_NAME"/> দেখান</translation>
 <translation id="404894744863342743">আপনি ডাউনলোড করা ফাইলটি ব্যবহার করার পরে, এটি মুছুন যাতে অন্য যারা এই ডিভাইসটি ব্যবহার করে তারা আপনার পাসওয়ার্ড দেখতে না পারে।</translation>
-<translation id="6514195189436761077">{COUNT,plural, =1{#টি পরিচিতি উপলভ্য নেই। তার সাথে 'নিয়ারবাই শেয়ার' ফিচার ব্যবহার করতে, তার Brave অ্যাকাউন্টের সাথে যুক্ত ইমেল আইডি আপনার পরিচিতিতে যোগ করুন।}one{#টি পরিচিতি উপলভ্য নেই। তাদের সাথে 'নিয়ারবাই শেয়ার' ফিচার ব্যবহার করতে, তাদের Brave অ্যাকাউন্টের সাথে যুক্ত ইমেল আইডিগুলি আপনার পরিচিতিতে যোগ করুন।}other{#টি পরিচিতি উপলভ্য নেই। তাদের সাথে 'নিয়ারবাই শেয়ার' ফিচার ব্যবহার করতে, তাদের Brave অ্যাকাউন্টের সাথে যুক্ত ইমেল আইডিগুলি আপনার পরিচিতিতে যোগ করুন।}}</translation>
+<translation id="6514195189436761077">{COUNT,plural, =1{#টি পরিচিতি উপলভ্য নেই। তার সাথে 'নিয়ারবাই শেয়ার' ফিচার ব্যবহার করতে, তার Crux অ্যাকাউন্টের সাথে যুক্ত ইমেল আইডি আপনার পরিচিতিতে যোগ করুন।}one{#টি পরিচিতি উপলভ্য নেই। তাদের সাথে 'নিয়ারবাই শেয়ার' ফিচার ব্যবহার করতে, তাদের Crux অ্যাকাউন্টের সাথে যুক্ত ইমেল আইডিগুলি আপনার পরিচিতিতে যোগ করুন।}other{#টি পরিচিতি উপলভ্য নেই। তাদের সাথে 'নিয়ারবাই শেয়ার' ফিচার ব্যবহার করতে, তাদের Crux অ্যাকাউন্টের সাথে যুক্ত ইমেল আইডিগুলি আপনার পরিচিতিতে যোগ করুন।}}</translation>
 <translation id="4050225813016893843">যাচাইকরণের পদ্ধতি</translation>
 <translation id="4050379682069019014">"<ph name="MAIN_GESTURE"/>", "<ph name="CONFLICTING_GESTURE"/>"-এর সাথে ওভারল্যাপ হতে পারে। সম্ভব হলে, আলাদা জেসচার বেছে নেওয়ার চেষ্টা করুন।</translation>
 <translation id="4050534976465737778">এটি নিশ্চিত করুন যেন উভয় ডিভাইস আনলক থাকে ও পরস্পরের কাছাকাছি থাকে এবং তার সাথে যেন ব্লুটুথও চালু করা থাকে। যদি আপনি এমন কোনও Chromebook-এর সাথে ফাইল শেয়ার করেন যেটি আপনার পরিচিতিতে নেই, তাহলে এটি নিশ্চিত করে নিন ডিভাইসে নিয়ারবাই শেয়ার ফিচার যেন চালু করা থাকে ('স্ট্যাটাস এরিয়া' বিকল্প খুলুন, তারপরে 'নিয়ারবাই শেয়ার' ফিচার চালু করুন)। <ph name="LINK_BEGIN"/>আরও জানুন<ph name="LINK_END"/></translation>
@@ -4107,7 +4107,7 @@
 <translation id="4095507791297118304">প্রাথমিক প্রদর্শন</translation>
 <translation id="4096421352214844684">আপনার ফোনের হটস্পটে অটোমেটিক কানেক্ট করুন।</translation>
 <translation id="4096797685681362305">গত সপ্তাহে দেখা হয়েছে</translation>
-<translation id="4888839742663123585">Brave-এ সার্চ করুন</translation>
+<translation id="4888839742663123585">Crux-এ সার্চ করুন</translation>
 <translation id="4098667039111970300">টুলবারে স্টাইলাস টুল</translation>
 <translation id="4100020874626534113">ফ্লেক্সিবল ডায়াক্রিটিক অ্যাসাইনমেন্টের অনুমতি দিন। যেমন, আপনি “ánh” পেতে “anhs” বা “asnh” টাইপ করতে পারবেন।</translation>
 <translation id="4100733287846229632">ডিভাইসের স্থান আশংকাজনকভাবে কম</translation>
@@ -4349,7 +4349,7 @@
 <translation id="429344752071832554">গ্রুপ আনফোকাস করুন</translation>
 <translation id="4294392694389031609">ডাউনলোড ইতিহাস থেকে <ph name="FILE_NAME"/> মুছে ফেলা হয়েছে, তবে এটি এখনও আপনার ডিভাইসে রয়েছে</translation>
 <translation id="429530814437327574">স্ট্যাক করা অবস্থায় দেখুন</translation>
-<translation id="4295979599050707005">Brave ও Google Play-তে ওয়েবসাইট, অ্যাপ ও এক্সটেনশনকে আপনার <ph name="USER_EMAIL"/> অ্যাকাউন্ট ব্যবহার করার অনুমতি দিতে আবার সাইন-ইন করুন। আপনি এই অ্যাকাউন্ট সরিয়েও দিতে পারেন। <ph name="LINK_BEGIN"/>আরও জানুন<ph name="LINK_END"/></translation>
+<translation id="4295979599050707005">Crux ও Google Play-তে ওয়েবসাইট, অ্যাপ ও এক্সটেনশনকে আপনার <ph name="USER_EMAIL"/> অ্যাকাউন্ট ব্যবহার করার অনুমতি দিতে আবার সাইন-ইন করুন। আপনি এই অ্যাকাউন্ট সরিয়েও দিতে পারেন। <ph name="LINK_BEGIN"/>আরও জানুন<ph name="LINK_END"/></translation>
 <translation id="4296632172536745000">এই সাইটের জন্য আপনার আসল পাসওয়ার্ডটি সর্বজনীনভাবে ডেটার নিরাপত্তা লঙ্ঘনের সময় দেখা গেছে। <ph name="DATE"/>-এ আপনি <ph name="BRAND"/>-কে আপনার হয়ে অটোমেটিক পাসওয়ার্ড পরিবর্তন করে দিতে বলেছিলেন।</translation>
 <translation id="4297219207642690536">রিস্টার্ট করুন এবং রিসেট করুন</translation>
 <translation id="4297813521149011456">সেটিংস বিভিন্ন কোণে ঘুরিয়ে দেখানোর বিকল্প</translation>
@@ -4434,7 +4434,7 @@
 <translation id="4363262124589131906">এই Chromebook-এ 'আমার ড্রাইভ'-এর নতুন ফাইল সিঙ্ক করার প্রসেস অটোমেটিক বন্ধ করে দেবে</translation>
 <translation id="4364129298304269786">কপিরাইট দ্বারা সুরক্ষিত কন্টেন্ট চালাতে, সাইট কন্টেন্ট সুরক্ষা পরিষেবা ব্যবহার করতে পারে</translation>
 <translation id="4364327530094270451">ফুটি</translation>
-<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{শুধু ১টি আইটেম এই ডিভাইসে সেভ করা হয়েছে। অন্যান্য ডিভাইসে ব্যবহার করতে, আপনার Brave অ্যাকাউন্টে সেটিকে সেভ করুন।}one{শুধু {ITEM_COUNT}টি আইটেম এই ডিভাইসে সেভ করা হয়েছে। অন্যান্য ডিভাইসে ব্যবহার করতে, আপনার Brave অ্যাকাউন্টে সেগুলিকে সেভ করুন।}other{শুধু {ITEM_COUNT}টি আইটেম এই ডিভাইসে সেভ করা হয়েছে। অন্যান্য ডিভাইসে ব্যবহার করতে, আপনার Brave অ্যাকাউন্টে সেগুলিকে সেভ করুন।}}</translation>
+<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{শুধু ১টি আইটেম এই ডিভাইসে সেভ করা হয়েছে। অন্যান্য ডিভাইসে ব্যবহার করতে, আপনার Crux অ্যাকাউন্টে সেটিকে সেভ করুন।}one{শুধু {ITEM_COUNT}টি আইটেম এই ডিভাইসে সেভ করা হয়েছে। অন্যান্য ডিভাইসে ব্যবহার করতে, আপনার Crux অ্যাকাউন্টে সেগুলিকে সেভ করুন।}other{শুধু {ITEM_COUNT}টি আইটেম এই ডিভাইসে সেভ করা হয়েছে। অন্যান্য ডিভাইসে ব্যবহার করতে, আপনার Crux অ্যাকাউন্টে সেগুলিকে সেভ করুন।}}</translation>
 <translation id="4364567974334641491"><ph name="APP_NAME"/> একটি উইন্ডো শেয়ার করছে।</translation>
 <translation id="4364830672918311045">বিজ্ঞপ্তিগুলি প্রদর্শন করুন</translation>
 <translation id="4367971618859387374">যে নাম দেখানো হবে</translation>
@@ -4454,7 +4454,7 @@
 <translation id="4378363201814870400">আরও দ্রুত ব্রাউজ করার জন্য আপনার অটোফিল তথ্য ম্যানেজ করুন — পাসওয়ার্ড, পেমেন্ট পদ্ধতি, ঠিকানা ও আইডি কার্ডের মতো তথ্য</translation>
 <translation id="4378551569595875038">সংযুক্ত হচ্ছে...</translation>
 <translation id="4378589147979399051">আপনার প্রাইমারি কীবোর্ডের সাহায্যে মাউসের কার্সর নিয়ন্ত্রণ করুন</translation>
-<translation id="30088850081141729">“<ph name="SEARCH_TERMS"/>” সম্পর্কে Brave-কে জিজ্ঞাসা করুন</translation>
+<translation id="30088850081141729">“<ph name="SEARCH_TERMS"/>” সম্পর্কে Crux-কে জিজ্ঞাসা করুন</translation>
 <translation id="4379097572583973456">কোনও সাইট অন্যান্য সাইট থেকে কন্টেন্ট এম্বেড করতে পারে, যেমন ছবি, বিজ্ঞাপন ও টেক্সট। এছাড়াও এইসব অন্যান্য সাইট ডেটা সেভ করতে পারে।</translation>
 <translation id="4379281552162875326">"<ph name="APP_NAME"/>" আনইনস্টল করতে চান?</translation>
 <translation id="4379623957571212011">ঝটপট থিম প্রয়োগ করার জন্য ছবি বেছে নিন</translation>
@@ -4514,7 +4514,7 @@
 <translation id="44137799675104237">ন্যাচারাল ভয়েসের মাধ্যমে টেক্সট শুনুন</translation>
 <translation id="4414051792721275732">ক্লিক করার জন্য কোনও জেসচার ব্যবহার করলে, মাউসের স্পিড কম হয়ে যাবে এবং আপনি আরও নিয়ন্ত্রণ পাবেন। ক্লিক করার জন্য জেসচার আবার ব্যবহার করুন।</translation>
 <translation id="441418754432585599"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="KEY"/></translation>
-<translation id="5749788945734786627">আপনার Brave অ্যাকাউন্ট ম্যানেজ করুন</translation>
+<translation id="5749788945734786627">আপনার Crux অ্যাকাউন্ট ম্যানেজ করুন</translation>
 <translation id="4415815425191869676">সবসময় এই সাইটটি অ্যাক্টিভ রাখুন</translation>
 <translation id="4416582610654027550">একটি সঠিক URL লিখুন</translation>
 <translation id="4417555042033340400">{NUM_TABS,plural, =1{এই ট্যাপ পজ করুন}one{এই ট্যাপ পজ করুন}other{এই ট্যাবগুলি পজ করুন}}</translation>
@@ -4664,7 +4664,7 @@
 <translation id="4553526521109675518">ডিভাইসের ভাষা পরিবর্তন করতে, আপনাকে Chromebook রিস্টার্ট করতে হবে। <ph name="BEGIN_LINK_LEARN_MORE"/>আরও জানুন<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="4553807334824079753">এই অ্যাপের নতুন ভার্সন উপলভ্য</translation>
 <translation id="4555769855065597957">ছায়া</translation>
-<translation id="4808253054156608144">আপনার Brave অ্যাকাউন্টে পাসওয়ার্ড সেভ করতে, সাইন-ইন করে সিঙ্ক চালু করুন।</translation>
+<translation id="4808253054156608144">আপনার Crux অ্যাকাউন্টে পাসওয়ার্ড সেভ করতে, সাইন-ইন করে সিঙ্ক চালু করুন।</translation>
 <translation id="4556072422434361369"><ph name="WEBSITE_NAME"/>-এর জন্য <ph name="SENDER_NAME"/> পাসওয়ার্ড শেয়ার করেছেন। সাইন-ইন ফর্মে আপনি এটি ব্যবহার করতে পারবেন।</translation>
 <translation id="4558542033859106586"><ph name="TARGET_APP"/>-এর মধ্যে খুলছে</translation>
 <translation id="4558946868955275132">শুধুমাত্র সেইসব অ্যাপ দেখানো হয়েছে, যার মধ্যে ভাষা বেছে নেওয়ার সুবিধা কাজ করে</translation>
@@ -4716,7 +4716,7 @@
 <translation id="4589197033939192905"><ph name="PASSWORD_DOMAIN"/> ও <ph name="DOMAIN"/> একই বলে মনে হচ্ছে। আপনার পাসওয়ার্ড ব্যবহার করার আগে নিশ্চিত করুন যে আপনি <ph name="DOMAIN"/>-কে বিশ্বাস করেন।</translation>
 <translation id="4589713469967853491">ডাউনলোড ডিরেক্টরিতে লগ সেভ করা হয়েছে।</translation>
 <translation id="459204634473266369"><ph name="PRIMARY_EMAIL"/>-এ কোনও ডিভাইস সেভ করা নেই</translation>
-<translation id="1653778465074725875">Brave-কে এই ছবির ব্যাপারে জিজ্ঞাসা করুন</translation>
+<translation id="1653778465074725875">Crux-কে এই ছবির ব্যাপারে জিজ্ঞাসা করুন</translation>
 <translation id="4592891116925567110">স্টাইলাস ব্যবহার করে আঁকার অ্যাপ</translation>
 <translation id="4593021220803146968">&amp;এখানে যান <ph name="URL"/></translation>
 <translation id="4593962599442730215">আপনার পছন্দ পরিবর্তন করুন</translation>
@@ -4738,7 +4738,7 @@
 <translation id="4608500690299898628">&amp;সন্ধান করুন...</translation>
 <translation id="4609164937357979319">অ্যাকাউন্ট বেছে নেওয়া</translation>
 <translation id="4610022258080608778">সিলেক্ট করার শর্টকাট এডিট করুন</translation>
-<translation id="5734301252738777383">Brave-এর মাধ্যমে এই পৃষ্ঠা সার্চ করুন</translation>
+<translation id="5734301252738777383">Crux-এর মাধ্যমে এই পৃষ্ঠা সার্চ করুন</translation>
 <translation id="4610493438923139095">অবিশ্বস্ত</translation>
 <translation id="4610637590575890427">আপনি <ph name="SITE"/>-এ যাওয়ার কথা বলছেন কি?</translation>
 <translation id="4611619000650855880">মাউসের বাঁদিকের বোতামটি বেছে নেওয়া হলে, ডবল ক্লিক করতে “/” ব্যবহার করুন</translation>
@@ -4753,7 +4753,7 @@
 <translation id="4619910360235236556">&amp;বেছে নেওয়া টেক্সট প্রিন্ট করুন...</translation>
 <translation id="4620757807254334872">মাউস</translation>
 <translation id="4620809267248568679">একটি এক্সটেনশনের মাধ্যমে এই সেটিং প্রয়োগ করা হয়৷</translation>
-<translation id="6043913159431614914">উপযোগী অতিরিক্ত তথ্য পেতে Brave-এর মাধ্যমে এই পৃষ্ঠা সার্চ করতে পারবেন</translation>
+<translation id="6043913159431614914">উপযোগী অতিরিক্ত তথ্য পেতে Crux-এর মাধ্যমে এই পৃষ্ঠা সার্চ করতে পারবেন</translation>
 <translation id="4622051949285931942">অটোমেটিক আপডেট বন্ধ করবেন?</translation>
 <translation id="4623167406982293031">অ্যাকাউন্ট যাচাই করুন</translation>
 <translation id="4623894491222334521">পরিচয়পত্র সংক্রান্ত ডকুমেন্ট</translation>
@@ -4824,7 +4824,7 @@
 <translation id="4676595058027112862">ফোন হাব, আরও জানুন</translation>
 <translation id="4676616966096505747">কিছু ডেটা আপনার অ্যাকাউন্টে এখনও সেভ করা হয়নি</translation>
 <translation id="4677772697204437347">GPU মেমোরি</translation>
-<translation id="467809019005607715">Brave Slides</translation>
+<translation id="467809019005607715">Crux Slides</translation>
 <translation id="4678848110205818817">ক্রেডিট/ডেবিট কার্ড</translation>
 <translation id="4679018849559620189">এটি আপনার সেভ করা পাসকী যেকোনও ডিভাইসে অ্যাক্সেস করার অনুমতি দেয়</translation>
 <translation id="467907880657121641">iPhone</translation>
@@ -5017,7 +5017,7 @@
 <translation id="4823484602432206655">ব্যবহারকারী এবং ডিভাইস সেটিংস পড়ুন ও পরিবর্তন করুন</translation>
 <translation id="4824037980212326045">Linux-এর ব্যাক-আপ এবং রিস্টোর করা</translation>
 <translation id="4824263260587281352">'কী'-এর কম্বিনেশন পরিবর্তন করুন <ph name="KEY_COMBINATION"/></translation>
-<translation id="8721059978774585764">Brave অ্যাকাউন্ট: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
+<translation id="8721059978774585764">Crux অ্যাকাউন্ট: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
 <translation id="4824958205181053313">সিঙ্ক বাতিল করতে চান?</translation>
 <translation id="5987361654425302510">নতুন ট্যাবে Crux Root Store সম্পর্কে আরও জানুন।</translation>
 <translation id="4825532258163983651">'পাসকী' মুছে ফেলা যাচ্ছে না</translation>
@@ -5026,7 +5026,7 @@
       যা Crux রুট প্রোগ্রাম দ্বারা বিশ্বস্ত ও বারে বারে ক্রমাগত পর্যালোচনা করা হয়।</translation>
 <translation id="4827283332383516812">কার্ড মুছে দিন</translation>
 <translation id="4827675678516992122">কানেক্ট করা যায়নি</translation>
-<translation id="4536267179863600153">Brave ব্রাউজারে বানান পরীক্ষা করার উন্নত সুবিধা (বানান সংক্রান্ত সাজেশনের জন্য Brave-এর কাছে টেক্সট পাঠানো হয়েছে)</translation>
+<translation id="4536267179863600153">Crux ব্রাউজারে বানান পরীক্ষা করার উন্নত সুবিধা (বানান সংক্রান্ত সাজেশনের জন্য Crux-এর কাছে টেক্সট পাঠানো হয়েছে)</translation>
 <translation id="4827904420700932487">এই ছবির QR কোড তৈরি করুন</translation>
 <translation id="4827970183019354123">URL পরীক্ষক</translation>
 <translation id="4828567746430452681">"<ph name="EXTENSION_NAME"/>" আর কাজ করবে না</translation>
@@ -5037,7 +5037,7 @@
 <translation id="4835598628985424375">ঠোঁট একটির সাথে অপরটি যোগ করে ভিতরের দিকে টানুন</translation>
 <translation id="4835677468087803981">পিন লুকান</translation>
 <translation id="4836504898754963407">ফিঙ্গারপ্রিন্ট ম্যানেজ করুন</translation>
-<translation id="7528143959514158804">আবার পরিবর্তন করে Brave Search-এ ফিরে আসতে চান?</translation>
+<translation id="5874707827918919153">আবার পরিবর্তন করে Crux Search-এ ফিরে আসতে চান?</translation>
 <translation id="4838170306476614339">আপনার ফোনের ফটো, মিডিয়া ও বিজ্ঞপ্তি দেখুন</translation>
 <translation id="4838327282952368871">স্বপ্নালু</translation>
 <translation id="4838836835474292213">ক্লিপবোর্ড পড়ার অ্যাক্সেস দেওয়া হয়েছে</translation>
@@ -5073,7 +5073,7 @@
 <translation id="4854603338816296098">ঠিকানা সরিয়ে দেওয়া হয়েছে</translation>
 <translation id="485480310608090163">আরও সেটিংস এবং অনুমতি</translation>
 <translation id="4857304314344645169">কোনও সমস্যা সম্পর্কে ধাপে ধাপে করা ব্যাখ্যা দেখুন</translation>
-<translation id="1913048435257025864">আগের পৃষ্ঠা সম্পর্কে Brave-কে জিজ্ঞাসা করুন: <ph name="PAGE_TITLE"/></translation>
+<translation id="1913048435257025864">আগের পৃষ্ঠা সম্পর্কে Crux-কে জিজ্ঞাসা করুন: <ph name="PAGE_TITLE"/></translation>
 <translation id="485806788160414322">মিডিয়া চালান অথবা পজ করুন</translation>
 <translation id="4858913220355269194">ফ্রিটজ</translation>
 <translation id="4860012864737017059">সাম্প্রতিক ট্যাব</translation>
@@ -5245,7 +5245,7 @@
 <translation id="4980805016576257426">এই এক্সটেনশনটিতে ম্যালওয়্যার আছে।</translation>
 <translation id="1155815349907965796">আপনার পাসওয়ার্ড শেয়ার করা হয়নি। আপনার ইন্টারনেট কানেকশন ঠিক আছে কিনা দেখে নিয়ে নিশ্চিত করুন যে আপনি Crux-এ সাইন-ইন করেছেন। তারপর, আবার চেষ্টা করুন।</translation>
 <translation id="498624032394115435">এই লিঙ্ক আছে এমন যেকোনও ব্যক্তি সব ট্যাব এডিট করতে পারবেন।</translation>
-<translation id="6814280300414171363">সেটিংসে কী সিঙ্ক করা হবে তা আপনি সবসময় বেছে নিতে পারেন। আপনার ইতিহাসের উপরে ভিত্তি করে, সার্চ ও অন্যান্য পরিষেবা পছন্দমতো করে তুলতে Brave এই ডেটা ব্যবহার করতে পারে।</translation>
+<translation id="6814280300414171363">সেটিংসে কী সিঙ্ক করা হবে তা আপনি সবসময় বেছে নিতে পারেন। আপনার ইতিহাসের উপরে ভিত্তি করে, সার্চ ও অন্যান্য পরিষেবা পছন্দমতো করে তুলতে Crux এই ডেটা ব্যবহার করতে পারে।</translation>
 <translation id="4986728572522335985">এটি পিন সহ নিরাপত্তা কীয়ে সেভ করা সব ডেটা মুছে দেবে</translation>
 <translation id="4988526792673242964">পৃষ্ঠাসমূহ</translation>
 <translation id="4989479404508898003">শুধু পৃষ্ঠার শীর্ষক ও URL নয়, আপনি পৃষ্ঠার সাধারণ কন্টেন্টের উপর নির্ভর করেও ব্রাউজিং ইতিহাসে সার্চ করতে পারেন এবং আরও উন্নত ফলাফল দেখতে পেতে পারেন</translation>
@@ -5264,7 +5264,7 @@
 <translation id="4997086284911172121">কোনও ইন্টারনেট সংযোগ নেই।</translation>
 <translation id="4998430619171209993">চালু করা আছে</translation>
 <translation id="4999804342505941663">'বিরক্ত করবে না' মোড চালু করুন</translation>
-<translation id="2033688757301422080">Brave Search AI মোড</translation>
+<translation id="2033688757301422080">Crux Search AI মোড</translation>
 <translation id="5001526427543320409">থার্ড-পার্টি কুকি</translation>
 <translation id="5003070249435823986">জেসচার ব্যবহার করে স্ক্রল মোডে ঢুকুন, তারপর যেদিকে স্ক্রল করতে চান সেই দিকে আপনার মাথা সরান। স্ক্রল মোড থেকে বেরিয়ে আসতে আবার জেসচার ব্যবহার করুন।</translation>
 <translation id="5003993274120026347">পরের বাক্য</translation>
@@ -5295,7 +5295,7 @@
 <translation id="5022206631034207923">লক স্ক্রিন, কন্ট্রোল</translation>
 <translation id="5024511550058813796">আপনার সিঙ্ক করা সব ডিভাইসে ইতিহাস সেভ হবে, যাতে আপনার আগের করা কাজ চালিয়ে যেতে পারেন</translation>
 <translation id="5024992827689317672">ডেটা মোছা হয়েছে</translation>
-<translation id="5026492829171796515">Brave অ্যাকাউন্ট যোগ করতে সাইন-ইন করুন</translation>
+<translation id="5026492829171796515">Crux অ্যাকাউন্ট যোগ করতে সাইন-ইন করুন</translation>
 <translation id="5026806129670917316">ওয়াই-ফাই চালু করুন</translation>
 <translation id="5026874946691314267">এটিকে আবার দেখাবেন না</translation>
 <translation id="5027550639139316293">ইমেল সার্টিফিকেট</translation>
@@ -5303,7 +5303,7 @@
 <translation id="5031769842769721381">{SELECTED_ITEMS,plural, =0{ঠিকানা}=1{ঠিকানা ({SELECTED_ITEMS}টি)}one{ঠিকানা ({SELECTED_ITEMS}টি)}other{ঠিকানা ({SELECTED_ITEMS}টি)}}</translation>
 <translation id="5032430150487044192">QR কোড তৈরি করা যায়নি</translation>
 <translation id="5033137252639132982">মোশন সেন্সর ব্যবহার করার অনুমতি দেওয়া হয়নি</translation>
-<translation id="4823808348311910890"><ph name="ACTOR_NAME"/>, আপনার হয়ে সাইন-ইন করার জন্য Brave Password Manager ব্যবহার করতে পারবে। <ph name="BEGIN_LINK"/><ph name="ACTOR_NAME"/> কীভাবে আপনার ডেটা ম্যানেজ করে তা জানুন<ph name="END_LINK"/></translation>
+<translation id="4823808348311910890"><ph name="ACTOR_NAME"/>, আপনার হয়ে সাইন-ইন করার জন্য Crux Password Manager ব্যবহার করতে পারবে। <ph name="BEGIN_LINK"/><ph name="ACTOR_NAME"/> কীভাবে আপনার ডেটা ম্যানেজ করে তা জানুন<ph name="END_LINK"/></translation>
 <translation id="5035846135112863536"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/> থেকে আরও তথ্য পেতে নিচে "আরও বিবরণ" বিকল্প বেছে নিন।</translation>
 <translation id="5037676449506322593">সকল বেছে নিন</translation>
 <translation id="5038621320029329200">বিশ্বস্ত সার্টিফিকেট</translation>
@@ -5418,7 +5418,7 @@
 <translation id="5119173345047096771">Mozilla Firefox</translation>
 <translation id="5120886753782992638"><ph name="APPROVED_URL"/>-এ ভিজিট করতে এখানে ক্লিক করুন</translation>
 <translation id="5121130586824819730">আপনার হার্ড ডিস্ক পূর্ণ৷ দয়া করে অন্য কোনো স্থানে সেভ করুন অথবা হার্ড ডিস্কে আরও জায়গা তৈরী করুন৷</translation>
-<translation id="2995025030822668865">সাইড প্যানেলে থাকা Brave Search</translation>
+<translation id="2995025030822668865">সাইড প্যানেলে থাকা Crux Search</translation>
 <translation id="5123433949759960244">বাস্কেটবল</translation>
 <translation id="5125714798187802869">চালু করুন</translation>
 <translation id="5125751979347152379">ভুল ইউআরএল৷</translation>
@@ -5433,11 +5433,11 @@
 <translation id="5130080518784460891">ইটেন</translation>
 <translation id="5130675701626084557">প্রোফাইল ডাউনলোড করা যায়নি। আবার চেষ্টা করুন অথবা সহায়তার জন্য পরিষেবা প্রদানকারীর সাথে যোগাযোগ করুন।</translation>
 <translation id="5131591206283983824">টাচপ্যাডে ট্যাপ করে টেনে আনা</translation>
-<translation id="112893101983775894">এই ফাইলে সার্চ করার ফিচার দেওয়ার জন্যই শুধু আপনার Google Drive কন্টেন্ট অ্যাক্সেস করা হয়। এটি Brave Search উন্নত করার জন্য ব্যবহার করা হয় না। আপনি কোনও ফাইল নির্দিষ্টভাবে আপলোড না করলে, Brave আপনার Google Drive-এর কন্টেন্ট অ্যাক্সেস করবে না।</translation>
+<translation id="112893101983775894">এই ফাইলে সার্চ করার ফিচার দেওয়ার জন্যই শুধু আপনার Google Drive কন্টেন্ট অ্যাক্সেস করা হয়। এটি Crux Search উন্নত করার জন্য ব্যবহার করা হয় না। আপনি কোনও ফাইল নির্দিষ্টভাবে আপলোড না করলে, Crux আপনার Google Drive-এর কন্টেন্ট অ্যাক্সেস করবে না।</translation>
 <translation id="5133035646508467110">আপনি অন্যদের সাথে এই ডিভাইস শেয়ার করলে, যখনই সেভ করা পাসওয়ার্ড ব্যবহার করেন তখন নিজের পরিচয় যাচাই করার জন্য ফিঙ্গারপ্রিন্ট ব্যবহার করতে পারেন</translation>
 <translation id="5135533361271311778">বুকমার্ক আইটেম তৈরী করা যায়নি৷</translation>
 <translation id="513555878193063507">নতুন APN যোগ করুন</translation>
-<translation id="3013375958255760305">Brave-এর মাধ্যমে এই ছবিটি সার্চ করুন</translation>
+<translation id="3013375958255760305">Crux-এর মাধ্যমে এই ছবিটি সার্চ করুন</translation>
 <translation id="5136343472380336530">এটি নিশ্চিত করুন যেন উভয় ডিভাইস আনলক থাকে ও পরস্পরের কাছাকাছি থাকে, তার সাথে যেন ব্লুটুথও চালু করা থাকে। <ph name="LINK_BEGIN"/>আরও জানুন<ph name="LINK_END"/></translation>
 <translation id="5136529877787728692">F7</translation>
 <translation id="5138227688689900538">কম দেখুন</translation>
@@ -5652,7 +5652,7 @@
 <translation id="5298315677001348398">আপনি কি চালিয়ে যেতে এবং এই সফ্টওয়্যারটিকে আপনার ডিভাইসে পরিবর্তন করার অনুমতি দিতে চান?</translation>
 <translation id="5299109548848736476">ট্র্যাক করবেন না</translation>
 <translation id="5299558715747014286">আপনার ট্যাব গ্রুপ দেখুন ও ম্যানেজ করুন</translation>
-<translation id="5300667117276823109">Gemini-র সাথে আপনার কথোপকথন বা আপনার <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Brave Workspace ডেটা<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> পর্যালোচনা করা অথবা জেনারেটিভ AI মডেল উন্নত করতে তা ব্যবহার করা হবে না। Gemini হল AI এবং এটি ভুল করতে পারে।</translation>
+<translation id="5300667117276823109">Gemini-র সাথে আপনার কথোপকথন বা আপনার <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Crux Workspace ডেটা<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> পর্যালোচনা করা অথবা জেনারেটিভ AI মডেল উন্নত করতে তা ব্যবহার করা হবে না। Gemini হল AI এবং এটি ভুল করতে পারে।</translation>
 <translation id="5301398529256275325">“এই পৃষ্ঠার সারসংক্ষেপ করো” প্রম্পটের মতো কথা বা নিজের প্রশ্ন বলে দেখুন।</translation>
 <translation id="5301954838959518834">ঠিক আছে, বুঝেছি</translation>
 <translation id="5302032366299160685">আবার চেষ্টা করার আগে ফাইল খোলার জন্য অপেক্ষা করুন</translation>
@@ -5910,7 +5910,7 @@
 <translation id="5501809658163361512">{COUNT,plural, =1{<ph name="DEVICE_NAME"/> থেকে <ph name="ATTACHMENTS"/> পাওয়া যায়নি}one{<ph name="DEVICE_NAME"/> থেকে <ph name="ATTACHMENTS"/> পাওয়া যায়নি}other{<ph name="DEVICE_NAME"/> থেকে <ph name="ATTACHMENTS"/> পাওয়া যায়নি}}</translation>
 <translation id="5501979953419946416">নতুন কিছু লিখুন</translation>
 <translation id="5502500733115278303">Firefox থেকে আমদানি করা</translation>
-<translation id="8276179085852351028">Brave-এর মাধ্যমে এই ছবিটি সার্চ করুন</translation>
+<translation id="8276179085852351028">Crux-এর মাধ্যমে এই ছবিটি সার্চ করুন</translation>
 <translation id="5503910407200952415">{NUM_PROFILES,plural, =1{&amp;এই প্রোফাইল বন্ধ করুন}one{&amp;এই প্রোফাইল বন্ধ করুন (#টি উইন্ডো)}other{&amp;এই প্রোফাইল বন্ধ করুন (#টি উইন্ডো)}}</translation>
 <translation id="5503982651688210506">আপনার ক্যামেরা ব্যবহার করতে এবং সরাতে ও আপনার মাইক্রোফোন ব্যবহার করতে <ph name="HOST"/>-কে অনুমতি দেওয়ার বিষয়টি চালিয়ে যান</translation>
 <translation id="5505307013568720083">কালি ফুরিয়ে গেছে</translation>
@@ -6085,7 +6085,7 @@
 <translation id="5645369002069651355">ইমেল যাচাই করা হচ্ছে</translation>
 <translation id="5646376287012673985">লোকেশন</translation>
 <translation id="5646558797914161501">ব্যবসায়ী</translation>
-<translation id="3783963471691739258">“<ph name="SEARCH_TERMS"/>”-এর জন্য Brave-এ সার্চ করুন</translation>
+<translation id="3783963471691739258">“<ph name="SEARCH_TERMS"/>”-এর জন্য Crux-এ সার্চ করুন</translation>
 <translation id="5647989922796038257">এছাড়াও সব অডিও আউটপুট শেয়ার করুন</translation>
 <translation id="5648021990716966815">মাইক জ্যাক</translation>
 <translation id="5648166631817621825">গত ৭ দিন</translation>
@@ -6095,7 +6095,7 @@
 <translation id="565461030474814383">অ্যাকাউন্টে সেভ করবেন?</translation>
 <translation id="5654751240928365405">এই এক্সটেনশন বন্ধ করা হয়েছে কারণ এটি আর ব্যবহার করা যাবে না</translation>
 <translation id="5655823808357523308">আপনার স্ক্রিনে কালার কীভাবে দেখা যাবে তা অ্যাডজাস্ট করুন</translation>
-<translation id="4196805003686694274">Brave-এ মতামত জানান</translation>
+<translation id="4196805003686694274">Crux-এ মতামত জানান</translation>
 <translation id="5656944594833183876">আপনার টাস্কের ব্যাপারে সাহায্য পান</translation>
 <translation id="5659593005791499971">ইমেল আইডি</translation>
 <translation id="5663459693447872156">স্বয়ংক্রিয়ভাবে অর্ধপ্রস্থে স্যুইচ করুন</translation>
@@ -6164,7 +6164,7 @@
 <translation id="5724723163580775373">বড় ফোকাস</translation>
 <translation id="5725112283692663422">'AI-এর মাধ্যমে থিম তৈরি করুন' ফিচার সম্পর্কে মতামত পাঠান</translation>
 <translation id="5727728807527375859">এক্সটেনশন, apps, এবং থিমগুলি আপনার কম্পিউটারের ক্ষতি করতে পারে৷ আপনি কি চালিয়ে যাওয়ার বিষয়ে নিশ্চিত?</translation>
-<translation id="5538728979139612034">আরও প্রাসঙ্গিক উত্তরের জন্য ট্যাব শেয়ার করা হয়েছে। আপনি নতুন চ্যাট শুরু করলে Brave আপনার খোলা ট্যাবের কন্টেন্ট ও URL ব্যবহার করে। আপনি যেকোনও সময় এই সেটিং বন্ধ করে দিতে পারবেন।</translation>
+<translation id="5538728979139612034">আরও প্রাসঙ্গিক উত্তরের জন্য ট্যাব শেয়ার করা হয়েছে। আপনি নতুন চ্যাট শুরু করলে Crux আপনার খোলা ট্যাবের কন্টেন্ট ও URL ব্যবহার করে। আপনি যেকোনও সময় এই সেটিং বন্ধ করে দিতে পারবেন।</translation>
 <translation id="2107224060567800228">লিঙ্ক করা Crux পরিষেবা</translation>
 <translation id="5729712731028706266">&amp;দেখুন</translation>
 <translation id="5731247495086897348">আ&amp;টকান এবং যান</translation>
@@ -6200,7 +6200,7 @@
 <translation id="5758631781033351321">আপনি নিজের পড়ার তালিকা এখানে খুঁজে পাবেন</translation>
 <translation id="5759397201362801675">মুড বেছে নিন</translation>
 <translation id="5759728514498647443"><ph name="APP_NAME"/>-এর মাধ্যমে প্রিন্ট করার জন্য আপনার পাঠানো দস্তাবেজগুলি <ph name="APP_NAME"/>-এর মাধ্যমে পড়া যাবে৷</translation>
-<translation id="479627652412010603">এছাড়াও ব্রাউজিং ডেটা (<ph name="URL"/>) মুছে দিলে আপনি হয়ত Brave.com থেকে সাইন-আউট হয়ে যাবেন। <ph name="LEARN_MORE"/></translation>
+<translation id="1078284875970359597">এছাড়াও ব্রাউজিং ডেটা (<ph name="URL"/>) মুছে দিলে আপনি হয়ত Crux.com থেকে সাইন-আউট হয়ে যাবেন। <ph name="LEARN_MORE"/></translation>
 <translation id="576283132499202180">তোমার অভিভাবকের পছন্দ মেনে অনলাইনে আরও নিরাপদ থাকতে, <ph name="USER_EMAIL"/> হিসেবে তোমার প্রোফাইলে সাইন-ইন করো</translation>
 <translation id="5763175484528521679">আপডেট সংক্রান্ত সমস্যা</translation>
 <translation id="5763751966069581670">কোনও USB ডিভাইস খুঁজে পাওয়া যায়নি</translation>
@@ -6220,7 +6220,7 @@
 <translation id="5776450228446082914">যেকোনও ব্রাউজারে খুলতে পারে এমন ওয়েবসাইটগুলির তালিকা।</translation>
 <translation id="5776571780337000608">ফাইল ব্রাউজার বা অন্য কোনও অ্যাপ থেকে এই অ্যাপে কাজ করে এমন ফাইল খুলতে ও এডিট করতে পারবেন। ডিফল্ট হিসেবে কোন কোন ফাইল এই অ্যাপে খোলে তা নিয়ন্ত্রণ করতে, <ph name="BEGIN_LINK"/>আপনার ডিভাইসে কীভাবে ডিফল্ট হিসেবে অ্যাপ সেট করবেন তা জানুন<ph name="END_LINK"/>।</translation>
 <translation id="4846204067081059585">Crux খুলুন</translation>
-<translation id="5778491106820461378"><ph name="LINK_BEGIN"/>সেটিংস<ph name="LINK_END"/> থেকে আপনি সাইন-ইন করা Brave অ্যাকাউন্ট ম্যানেজ করতে পারবেন। বিভিন্ন ওয়েবসাইট এবং অ্যাপে আপনি যেসব অনুমতি দিয়েছেন সেগুলি সবকটি অ্যাকাউন্টে প্রয়োগ করা হতে পারে। আপনি বিভিন্ন সাইট বা অ্যাপকে আপনার অ্যাকাউন্ট সম্পর্কিত তথ্য যদি অ্যাক্সেস করতে দিতে না চান, তাহলে আপনি <ph name="DEVICE_TYPE"/>-এ গেস্ট হিসেবে সাইন-ইন করতে পারেন।</translation>
+<translation id="5778491106820461378"><ph name="LINK_BEGIN"/>সেটিংস<ph name="LINK_END"/> থেকে আপনি সাইন-ইন করা Crux অ্যাকাউন্ট ম্যানেজ করতে পারবেন। বিভিন্ন ওয়েবসাইট এবং অ্যাপে আপনি যেসব অনুমতি দিয়েছেন সেগুলি সবকটি অ্যাকাউন্টে প্রয়োগ করা হতে পারে। আপনি বিভিন্ন সাইট বা অ্যাপকে আপনার অ্যাকাউন্ট সম্পর্কিত তথ্য যদি অ্যাক্সেস করতে দিতে না চান, তাহলে আপনি <ph name="DEVICE_TYPE"/>-এ গেস্ট হিসেবে সাইন-ইন করতে পারেন।</translation>
 <translation id="5780011244986845107">আপনি যে ফোল্ডার বেছে নিয়েছেন সেটিতে সংবেদনশীল ফাইল আছে। আপনি কি "<ph name="APP_NAME"/>"-কে স্থায়ীভাবে পড়ার অ্যাক্সেস দেওয়ার ব্যাপারে নিশ্চিত?</translation>
 <translation id="5780973441651030252">প্রক্রিয়ার অগ্রাধিকার</translation>
 <translation id="5781120434102258025">আপনার স্কুল অ্যাকাউন্ট ডেটা ব্যক্তিগত অ্যাকাউন্টে সরান</translation>
@@ -6397,7 +6397,7 @@
 <translation id="5906974869830879618">পিন নম্বর লিখুন</translation>
 <translation id="5908474332780919512">সাইন-ইন করলেই অ্যাপ চালু হয়ে যাবে</translation>
 <translation id="5910363049092958439">এই ভাবে ছবি সেভ করুন...</translation>
-<translation id="2862917592194634846">Brave Translate</translation>
+<translation id="3401744624913381325">Crux Translate</translation>
 <translation id="5911497236110691522">পরের ইনপুট পদ্ধতিতে পরিবর্তন করতে, <ph name="KEY_CODES"/>প্রেস করুন</translation>
 <translation id="5911545422157959623">অতিথি মোডে বুকমার্ক উপলভ্য নয়</translation>
 <translation id="5914016309240354769">নেচার</translation>
@@ -6435,7 +6435,7 @@
 <translation id="594048410531370124">শনাক্ত করা যায়নি এমন কী। <ph name="RESPONSE"/>-এর জন্য যেকোনও কী প্রেস করুন।</translation>
 <translation id="5940614040566393493">পরামর্শ পান</translation>
 <translation id="5941711191222866238">ছোট করুন</translation>
-<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{শুধু ১টি পাসওয়ার্ড এই ডিভাইসে সেভ করা হয়েছে। অন্যান্য ডিভাইসে ব্যবহার করতে, আপনার Brave অ্যাকাউন্টে সেটিকে সেভ করুন।}one{শুধু {PASSWORD_COUNT}টি পাসওয়ার্ড এই ডিভাইসে সেভ করা হয়েছে। অন্যান্য ডিভাইসে ব্যবহার করতে, আপনার Brave অ্যাকাউন্টে সেগুলিকে সেভ করুন।}other{শুধু {PASSWORD_COUNT}টি পাসওয়ার্ড এই ডিভাইসে সেভ করা হয়েছে। অন্যান্য ডিভাইসে ব্যবহার করতে, আপনার Brave অ্যাকাউন্টে সেগুলিকে সেভ করুন।}}</translation>
+<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{শুধু ১টি পাসওয়ার্ড এই ডিভাইসে সেভ করা হয়েছে। অন্যান্য ডিভাইসে ব্যবহার করতে, আপনার Crux অ্যাকাউন্টে সেটিকে সেভ করুন।}one{শুধু {PASSWORD_COUNT}টি পাসওয়ার্ড এই ডিভাইসে সেভ করা হয়েছে। অন্যান্য ডিভাইসে ব্যবহার করতে, আপনার Crux অ্যাকাউন্টে সেগুলিকে সেভ করুন।}other{শুধু {PASSWORD_COUNT}টি পাসওয়ার্ড এই ডিভাইসে সেভ করা হয়েছে। অন্যান্য ডিভাইসে ব্যবহার করতে, আপনার Crux অ্যাকাউন্টে সেগুলিকে সেভ করুন।}}</translation>
 <translation id="594221546068848596"><ph name="VISUAL_SEARCH_PROVIDER"/> ব্যবহার করে পৃষ্ঠা সার্চ করুন</translation>
 <translation id="5942779427914696408">ডিভাইসের দৃশ্যমানতা</translation>
 <translation id="5943127421590245687">আপনার যাচাইকরণ সম্পূর্ণ হয়েছে। আপনার স্থানীয় ডেটা আনলক করে ফিরিয়ে আনতে, আপনার পুরনো <ph name="DEVICE_TYPE"/> পাসওয়ার্ড লিখুন।</translation>
@@ -6506,7 +6506,7 @@
 <translation id="5987624353990540124">{COUNT,plural, =1{আপনি আবার চালু করলে আপনার আইসোলেটেড উইন্ডো আবার খুলবে না}one{আপনি আবার চালু করলে আপনার {COUNT}টি আইসোলেটেড উইন্ডো আবার খুলবে না}other{আপনি আবার চালু করলে আপনার {COUNT}টি আইসোলেটেড উইন্ডো আবার খুলবে না}}</translation>
 <translation id="598810097218913399">অ্যাকশনের জন্য অ্যাসাইন করা সুইচ সরিয়ে দিন</translation>
 <translation id="5988563937187882754">ডানদিকে তাকান</translation>
-<translation id="1269111638239876694">সাইট ব্রাউজ করার সময় সেটির পৃষ্ঠার কন্টেন্ট এনক্রিপ্ট করে আপনার ডিভাইসে সেভ করা হয়। এটি Brave-এর পারফর্ম্যান্সের উপর প্রভাব ফেলতে পারে</translation>
+<translation id="1269111638239876694">সাইট ব্রাউজ করার সময় সেটির পৃষ্ঠার কন্টেন্ট এনক্রিপ্ট করে আপনার ডিভাইসে সেভ করা হয়। এটি Crux-এর পারফর্ম্যান্সের উপর প্রভাব ফেলতে পারে</translation>
 <translation id="5990266201903445068">শুধুমাত্র ওয়াই-ফাই ব্যবহার করা হবে</translation>
 <translation id="5990386583461751448">অনূদিত</translation>
 <translation id="5991039386730545918">আপনার পৃষ্ঠার নির্বাচিত রঙের থিম শুধু তখনই ব্যবহৃত হবে যখন সিস্টেমের হাই কনট্রাস্ট মোড চালু থাকবে</translation>
@@ -6531,7 +6531,7 @@
 <translation id="6007053304250788613">মিরর মোড থেকে মাত্র একটি ডিসপ্লেকেই বাদ দেওয়া যায়</translation>
 <translation id="6007240208646052708">আপনার ভাষায় ভয়েস সার্চ করা যাবে না।</translation>
 <translation id="6007858579659393165">ট্যাবে এখন একটি নতুন ট্রান্সপারেন্ট লুক যোগ করা হয়েছে।</translation>
-<translation id="2626511583221319874">চালু করা থাকলে, Brave Translate আপনার পছন্দের ভাষায় সাইট অনুবাদ করার সুবিধা প্রদান করবে। এছাড়াও, অটোমেটিক এটি সাইট অনুবাদ করতে পারে।</translation>
+<translation id="228427071357084599">চালু করা থাকলে, Crux Translate আপনার পছন্দের ভাষায় সাইট অনুবাদ করার সুবিধা প্রদান করবে। এছাড়াও, অটোমেটিক এটি সাইট অনুবাদ করতে পারে।</translation>
 <translation id="6011193465932186973">আঙ্গুলের ছাপ</translation>
 <translation id="6011308810877101166">সার্চ সাজেশন উন্নত করুন</translation>
 <translation id="6011908034087870826"><ph name="DEVICE_NAME"/>-এ লিঙ্ক পাঠানো হচ্ছে</translation>
@@ -6573,7 +6573,7 @@
 <translation id="6052488962264772833">কাস্টিং শুরু করার জন্য অ্যাক্সেস কোড টাইপ করুন</translation>
 <translation id="6052557981901634648">প্ল্যান তৈরি করুন</translation>
 <translation id="6052976518993719690">SSL শংসাপত্র কর্তৃপক্ষ</translation>
-<translation id="5270972322901415631">এই পৃষ্ঠা Brave ব্যবহার করে সার্চ করুন...</translation>
+<translation id="5270972322901415631">এই পৃষ্ঠা Crux ব্যবহার করে সার্চ করুন...</translation>
 <translation id="6054284857788651331">সম্প্রতি বন্ধ হওয়া ট্যাব গ্রুপ</translation>
 <translation id="6054819000749443354">সিস্টেম সেটিংস খুলুন</translation>
 <translation id="6054961935262556546">দৃশ্যমানতা পরিবর্তন করুন</translation>
@@ -6651,7 +6651,7 @@
 <translation id="6110794992500777605">আমার শর্টকাট ও সাইট</translation>
 <translation id="611080676871930948">রিডিং মোড সম্পর্কে মতামত পাঠান</translation>
 <translation id="6111718295497931251">Google Drive-এর অ্যাক্সেস সরিয়ে দিন</translation>
-<translation id="934027498329250030">“<ph name="SEARCH_TERMS"/>” সম্পর্কে Brave-কে জিজ্ঞাসা করুন</translation>
+<translation id="934027498329250030">“<ph name="SEARCH_TERMS"/>” সম্পর্কে Crux-কে জিজ্ঞাসা করুন</translation>
 <translation id="6112727384379533756">একটি টিকিট যোগ করুন</translation>
 <translation id="7676995779436500297">Crux ব্রাউজার এবং <ph name="DEVICE_TYPE"/> লঞ্চারের জন্য আপনার ডিফল্ট সার্চ ইঞ্জিন সেট করুন</translation>
 <translation id="6113832060210023016">launcher + click</translation>
@@ -6819,7 +6819,7 @@
 <translation id="6239558157302047471">রিলোড এবং ফ্রেম</translation>
 <translation id="6240637845286751292">ব্যবহারের অনুমতি দেওয়া হয়েছে। <ph name="LINK_BEGIN"/>সিস্টেম লোকেশনের অ্যাক্সেস<ph name="LINK_END"/> চালু করুন।</translation>
 <translation id="6240821072888636753">প্রত্যেকবার জিজ্ঞাসা করো</translation>
-<translation id="4174528239215311406">আপনার অপারেটিং সিস্টেমের সাথে Brave Password Manager ব্যবহার করতে, Brave আবার চালু করুন এবং নিজের কম্পিউটারের Password Manager অ্যাক্সেস করার অনুমতি দিন। আবার চালু করার পরে আপনার ট্যাব আবার খোলা হবে।</translation>
+<translation id="4174528239215311406">আপনার অপারেটিং সিস্টেমের সাথে Crux Password Manager ব্যবহার করতে, Crux আবার চালু করুন এবং নিজের কম্পিউটারের Password Manager অ্যাক্সেস করার অনুমতি দিন। আবার চালু করার পরে আপনার ট্যাব আবার খোলা হবে।</translation>
 <translation id="6241530762627360640">আপনার সিস্টেমের সঙ্গে যুক্ত করা ব্লুটুথ ডিভাইসগুলির সম্পর্কে তথ্য অ্যাক্সেস করুন এবং কাছাকাছি  ব্লুটুথ ডিভাইসগুলি খুঁজুন।</translation>
 <translation id="6241844896329831164">কোনও অ্যাক্সেসের প্রয়োজন নেই</translation>
 <translation id="6242589501614145408">আপনার নিরাপত্তা কী ডিভাইস রিসেট করুন</translation>
@@ -6828,7 +6828,7 @@
 <translation id="6243774244933267674">সার্ভার অনুপলব্ধ</translation>
 <translation id="6244245036423700521">ONC ফাইল ইমপোর্ট করুন</translation>
 <translation id="6244558433635108262">{COUNT,plural, =1{আপনার আইসোলেটেড উইন্ডো আবার খুলবে না।}one{আপনার #টি আইসোলেটেড উইন্ডো আবার খুলবে না।}other{আপনার #টি আইসোলেটেড উইন্ডো আবার খুলবে না।}}</translation>
-<translation id="5455369595872837596">আপনি এটি Brave Password Manager-এ অ্যাক্সেস করতে পারবেন।</translation>
+<translation id="5455369595872837596">আপনি এটি Crux Password Manager-এ অ্যাক্সেস করতে পারবেন।</translation>
 <translation id="2608597470221789302">Crux পাসওয়ার্ড ম্যানেজার</translation>
 <translation id="6247620186971210352">কোনও অ্যাপ পাওয়া যায়নি</translation>
 <translation id="6247708409970142803"><ph name="PERCENTAGE"/>%</translation>
@@ -6855,7 +6855,7 @@
 <translation id="6264485186158353794">সুরক্ষাতে ফিরুন</translation>
 <translation id="6264636978858465832">Password Manager-এর আরও বেশি অ্যাক্সেস প্রয়োজন</translation>
 <translation id="626495329434552273">আপনার কীবোর্ডের ইনপুট ওভাররাইড করার জন্য অনুমতি দেওয়া হয়েছে</translation>
-<translation id="4597203564165191879">আপনি সাইন-ইন করে থাকলে, আপনার সবকটি ডিভাইসে, Brave অ্যাকাউন্টে সেভ থাকা বুকমার্ক, এক্সটেনশন এবং আরও অনেক কিছু ব্যবহার করতে পারবেন</translation>
+<translation id="4597203564165191879">আপনি সাইন-ইন করে থাকলে, আপনার সবকটি ডিভাইসে, Crux অ্যাকাউন্টে সেভ থাকা বুকমার্ক, এক্সটেনশন এবং আরও অনেক কিছু ব্যবহার করতে পারবেন</translation>
 <translation id="6265159465845424232">Microsoft OneDrive-এ Microsoft-এর ফাইল কপি করা বা সরানোর আগে জিজ্ঞেস করুন</translation>
 <translation id="6265687851677020761">পোর্ট সরান</translation>
 <translation id="6266532094411434237"><ph name="DEVICE"/>-এর সাথে কানেক্ট করা হচ্ছে</translation>
@@ -6988,7 +6988,7 @@
 <translation id="6372413553057593904">"<ph name="WINDOW_TITLE"/>"-এ ইনঅ্যাক্টিভ ট্যাব</translation>
 <translation id="6374077068638737855">Iceweasel</translation>
 <translation id="6374469231428023295">আবার চেষ্টা করুন</translation>
-<translation id="3816315808514424202">ডিসেম্বর ২০২২-এর পরে, Linux ডিভাইসে Brave অ্যাপের পুরনো ভার্সন আর খুলবে না। নতুন ভার্সনে আপডেট করার জন্য আপনার অ্যাডমিনিস্ট্রেটরের সাথে যোগাযোগ করুন বা এই অ্যাপটি সরিয়ে দিন।</translation>
+<translation id="3816315808514424202">ডিসেম্বর ২০২২-এর পরে, Linux ডিভাইসে Crux অ্যাপের পুরনো ভার্সন আর খুলবে না। নতুন ভার্সনে আপডেট করার জন্য আপনার অ্যাডমিনিস্ট্রেটরের সাথে যোগাযোগ করুন বা এই অ্যাপটি সরিয়ে দিন।</translation>
 <translation id="6377268785556383139">'<ph name="SEARCH_TEXT"/>'-এর জন্য ১টি ফলাফল</translation>
 <translation id="6378392501584240055">Wi-Fi নেটওয়ার্কের তালিকা খুলুন</translation>
 <translation id="6379228010899751161">আপনার অ্যাকাউন্ট, <ph name="ACCOUNT_EMAIL"/>-এ আপনার পাসওয়ার্ড যেকোনও সময় যাতে ব্যবহার করতে পারেন তা নিশ্চিত করতে আপনার পরিচয় যাচাই করুন</translation>
@@ -7032,7 +7032,7 @@
 <translation id="6410257289063177456">ছবি ফাইল</translation>
 <translation id="6410328738210026208">চ্যানেল পরিবর্তন  করুন এবং পাওয়ারওয়াশ করুন</translation>
 <translation id="6410390304316730527">আক্রমণকারীরা হয়ত ক্ষতিকারক সফ্টওয়্যার ইনস্টল করা অথবা পাসওয়ার্ড, ফোন নম্বর বা ক্রেডিট কার্ডের মতো ব্যক্তিগত তথ্য প্রকাশ করার জন্য কৌশলে প্রতারণা করতে পারে। তার হাত থেকে Safe Browsing আপনাকে সুরক্ষিত রাখে। এটি বন্ধ করে রাখলে, অজানা বা পরিচিত নয় এমন সাইট ব্রাউজ করার সময়ে সতর্ক থাকুন।</translation>
-<translation id="6953547846348320454">সাইন-ইন করে থাকলে, আপনার সব ডিভাইসের Brave অ্যাকাউন্টে সেভ থাকা থিম, সেটিংস এবং আরও অনেক কিছু ব্যবহার করতে পারবেন</translation>
+<translation id="6953547846348320454">সাইন-ইন করে থাকলে, আপনার সব ডিভাইসের Crux অ্যাকাউন্টে সেভ থাকা থিম, সেটিংস এবং আরও অনেক কিছু ব্যবহার করতে পারবেন</translation>
 <translation id="6411135999030237579">'কী' অটোমেটিক রিপিট করতে প্রেস করে ধরে রাখুন</translation>
 <translation id="6415757856498750027">"ư" পেতে "w" টাইপ করুন</translation>
 <translation id="6415900369006735853">আপনার ফোনের মাধ্যমে ইন্টারনেটে কানেক্ট করুন</translation>
@@ -7117,7 +7117,7 @@
 <translation id="4548334382185569991">Crux Calendar-এ আরও দেখুন</translation>
 <translation id="6474401088838630457">Gemini-কে এই বিষয়ে আরও জিজ্ঞাসা করুন</translation>
 <translation id="6474498546677193336">ফোল্ডারটির শেয়ারিং বন্ধ করা যাচ্ছে না, কারণ এখন একটি অ্যাপ্লিকেশন এটিকে ব্যবহার করছে। পরবর্তী সময়ে Linux-কে যখন বন্ধ করা হবে, তখনই ফোল্ডারটির শেয়ারিং বন্ধ করা যাবে।</translation>
-<translation id="6474884162850599008">Brave ড্রাইভ অ্যাকাউন্ট ডিসকানেক্ট করুন</translation>
+<translation id="6474884162850599008">Crux ড্রাইভ অ্যাকাউন্ট ডিসকানেক্ট করুন</translation>
 <translation id="6476482583633999078">স্পিচ স্পিড</translation>
 <translation id="6476671549211161535">সেই বোতাম প্রেস করুন যা আপনার <ph name="DEVICE_NAME"/> ডিভাইসে বাঁদিক বা ডানদিকের মাউসের বোতাম নয়।</translation>
 <translation id="6477822444490674459">ফোনের অফিস প্রোফাইলে বিজ্ঞপ্তি সিঙ্ক করা যাবে না। <ph name="LINK_BEGIN"/>আরও জানুন<ph name="LINK_END"/></translation>
@@ -7152,7 +7152,7 @@
 <translation id="6508261954199872201">App: <ph name="APP_NAME"/></translation>
 <translation id="6511827214781912955"><ph name="FILENAME"/> মুছে ফেলার বিষয়টি বিবেচনা করুন, যাতে এই ডিভাইসটি ব্যবহার করে অন্যরা আপনার পাসওয়ার্ড দেখতে না পারে</translation>
 <translation id="6512759338201777379"><ph name="MOOD"/> মুড সহ <ph name="SUBJECT"/>-এর <ph name="INDEX"/>টি জেনারেট করা ছবি।</translation>
-<translation id="6513247462497316522">যদি আপনি অন্য নেটওয়ার্কের সাথে সংযুক্ত না থাকেন তাহলে Brave মোবাইল ডেটা ব্যবহার করবে৷</translation>
+<translation id="6513247462497316522">যদি আপনি অন্য নেটওয়ার্কের সাথে সংযুক্ত না থাকেন তাহলে Crux মোবাইল ডেটা ব্যবহার করবে৷</translation>
 <translation id="6514010653036109809">উপলব্ধ ডিভাইস:</translation>
 <translation id="6516990372629061585">Linux থেকে ইমপোর্ট করা সার্টিফিকেট দেখুন</translation>
 <translation id="6517382055541687102">বেছে নেওয়া ডিভাইস <ph name="DEVICE_NAME"/>-এ পরিবর্তন করা হয়েছে</translation>
@@ -7177,10 +7177,10 @@
 <translation id="6530030995840538405"><ph name="SUBJECT"/>-এর <ph name="INDEX"/>টি জেনারেট করা ছবি</translation>
 <translation id="6530186581263215931">আপনার অ্যাডমিনিস্ট্রেটর এই সেটিংস প্রয়োগ করেন</translation>
 <translation id="6530267432324197764"><ph name="MANAGER"/>-এর মাধ্যমে প্রোফাইল ম্যানেজ করা হয়</translation>
-<translation id="6532101170117367231">Brave ড্রাইভে সেভ করুন</translation>
+<translation id="6532101170117367231">Crux ড্রাইভে সেভ করুন</translation>
 <translation id="6532106788206463496">পরিবর্তন সেভ করুন</translation>
 <translation id="6532663472409656417">এন্টারপ্রাইজ এনরোল করা হয়েছে</translation>
-<translation id="2326703104633309781">Brave Translate ব্যবহার করুন</translation>
+<translation id="8098455589568010142">Crux Translate ব্যবহার করুন</translation>
 <translation id="65334502113648172">ডিসপ্লে এরিয়া সংকুচিত অথবা বড় করতে 'তীরচিহ্ন' কী প্রেস করুন। আশেপাশের ডিসপ্লে এরিয়া সরাতে, 'shift' ও '+' কী, তারপর 'তীরচিহ্ন' কী প্রেস করুন।</translation>
 <translation id="6534018044332449019">কোনও অ্যাপ্লিকেশন ইনস্টল করা নেই।</translation>
 <translation id="6535331821390304775">এই ধরনের লিঙ্ককে এর সাথে যুক্ত অ্যাপে <ph name="ORIGIN"/>-কে সবসময় খোলার অনুমতি দিন</translation>
@@ -7199,7 +7199,7 @@
 <translation id="6547354035488017500">কমপক্ষে ৫১২ MB জায়গা ফাঁকা করুন, নাহলে আপনার ডিভাইস সাড়া দেবে না। জায়গা খালি করার জন্য, ডিভাইসের স্টোরেজ থেকে ফাইল মুছুন।</translation>
 <translation id="6548240707386871455">উন্নত অটোফিল শর্টকাট</translation>
 <translation id="654871471440386944">ক্যারেট ব্রাউজিং চালু করতে চান?</translation>
-<translation id="2892841437207418944">Brave Search সাইড প্যানেল খুলুন</translation>
+<translation id="2892841437207418944">Crux Search সাইড প্যানেল খুলুন</translation>
 <translation id="6549038875972762904">আবার সেটআপ করুন</translation>
 <translation id="6550675742724504774">বিকল্পসমূহ</translation>
 <translation id="6550790536557204077"><ph name="MANAGER"/> আপনার <ph name="BEGIN_LINK"/>প্রোফাইল ম্যানেজ করে<ph name="END_LINK"/></translation>
@@ -7299,7 +7299,7 @@
 <translation id="6613267708691765962">ম্যালওয়্যারের জন্য স্ক্যান করা হচ্ছে...</translation>
 <translation id="6614219106064338118">চ্যাট শুরু করুন</translation>
 <translation id="6615455863669487791">আমাকে দেখান</translation>
-<translation id="5146630705831894319">অন্যান্য ভাষার ওয়েবসাইট ও PDF-এর জন্য Brave Translate অফার করুন</translation>
+<translation id="3900309297645615926">অন্যান্য ভাষার ওয়েবসাইট ও PDF-এর জন্য Crux Translate অফার করুন</translation>
 <translation id="6618013221808317456">সাইটকে জাভাস্ক্রিপ্ট অপ্টিমাইজেশন ব্যবহার করার অনুমতি দেবেন না</translation>
 <translation id="6618154741503063152">আপলোড করা যাবে না। অ্যাটাচমেন্টের অনুমতি নেই।</translation>
 <translation id="6619058681307408113">লাইন প্রিন্টার ডেমন (LPD)</translation>
@@ -7393,7 +7393,7 @@
 <translation id="6686665106869989887">ট্যাব ডানদিকে সরে গেছে</translation>
 <translation id="6686676261102452995">আপনি আজ খুলেছেন</translation>
 <translation id="6686817083349815241">আপনার পাসওয়ার্ড সেভ করুন</translation>
-<translation id="8244419959467378067">Brave Password Manager পিন পরিবর্তন করুন</translation>
+<translation id="8244419959467378067">Crux Password Manager পিন পরিবর্তন করুন</translation>
 <translation id="6687079240787935001"><ph name="MODULE_TITLE"/> লুকান</translation>
 <translation id="6689092196793298127">অর্গানাইজার</translation>
 <translation id="6689948774466767379">মাউস কী</translation>
@@ -7419,7 +7419,7 @@
 <translation id="6707389671160270963">SSL ক্লায়েন্ট সার্টিফিকেট</translation>
 <translation id="6707671917294473995">ওয়েবসাইটকে আপনার ক্যামেরা ব্যবহার করার অনুমতি দেওয়া হয়নি</translation>
 <translation id="6709002550153567782">{NUM_PAGES,plural, =0{<ph name="PAGE_TITLE"/>}=1{<ph name="PAGE_TITLE"/> এবং অন্য ১টি ট্যাব}one{<ph name="PAGE_TITLE"/> এবং অন্য #টি ট্যাব}other{<ph name="PAGE_TITLE"/> এবং অন্য #টি ট্যাব}}</translation>
-<translation id="8994139474789535427">Brave পরিষেবা সংক্রান্ত সেটিংস</translation>
+<translation id="8994139474789535427">Crux পরিষেবা সংক্রান্ত সেটিংস</translation>
 <translation id="6710213216561001401">আগের</translation>
 <translation id="6710394144992407503">ওয়েব পৃষ্ঠাতে টেক্সট টাইপ করার সময় বানান সংক্রান্ত সমস্যা চেক করুন</translation>
 <translation id="6711236403841768371"><ph name="END_DATE"/>-এর আগে</translation>
@@ -7506,7 +7506,7 @@
 <translation id="6777817260680419853">রিডাইরেক্ট ব্লক করা হয়েছে</translation>
 <translation id="6777845730143344223">পাসপয়েন্ট সাবস্ক্রিপশন সম্পর্কে আরও জানুন</translation>
 <translation id="6779092717724412415">এইরকম একটি হাইলাইট তৈরি করতে, যেকোনও টেক্সট বেছে নিন এবং ডানদিকের বোতামে ক্লিক করুন।</translation>
-<translation id="4302311572898487420">Brave Password Manager-এর MacOS Keychain-এর অ্যাক্সেস প্রয়োজন</translation>
+<translation id="4302311572898487420">Crux Password Manager-এর MacOS Keychain-এর অ্যাক্সেস প্রয়োজন</translation>
 <translation id="677965093459947883">অতি ক্ষুদ্র</translation>
 <translation id="6781005693196527806">সার্চ ইঞ্জিন &amp;ম্যানেজ করুন...</translation>
 <translation id="6781284683813954823">ডুডল লিঙ্ক</translation>
@@ -7583,7 +7583,7 @@
 <translation id="6825184156888454064">নাম অনুসারে সাজান</translation>
 <translation id="6827121912381363404">সব এক্সটেনশনকে <ph name="PERMITTED_SITE"/> পড়ার বা তাতে পরিবর্তন করার অনুমতি দিন</translation>
 <translation id="1553548525520681305">আপনার Crux অ্যাকাউন্ট দিয়ে সাইন-ইন করা সব ChromeOS ডিভাইসে আপনার অ্যাপ এবং সেটিংস সিঙ্ক হয়ে যাবে। ব্রাউজারে উপলভ্য সিঙ্ক করার বিকল্পের জন্য, <ph name="LINK_BEGIN"/>Crux সেটিংসে যান<ph name="LINK_END"/>।</translation>
-<translation id="8295391943105726234">ডিসেম্বর ২০২২-এর পরে, Windows ডিভাইসে Brave অ্যাপের পুরনো ভার্সন আর খুলবে না। নতুন ভার্সনে আপডেট করার জন্য আপনার অ্যাডমিনিস্ট্রেটরের সাথে যোগাযোগ করুন বা এই অ্যাপটি সরিয়ে দিন।</translation>
+<translation id="8295391943105726234">ডিসেম্বর ২০২২-এর পরে, Windows ডিভাইসে Crux অ্যাপের পুরনো ভার্সন আর খুলবে না। নতুন ভার্সনে আপডেট করার জন্য আপনার অ্যাডমিনিস্ট্রেটরের সাথে যোগাযোগ করুন বা এই অ্যাপটি সরিয়ে দিন।</translation>
 <translation id="6828182567531805778">আপনার ডেটা সিঙ্ক করতে পাসফ্রেজ লিখুন</translation>
 <translation id="6828860976882136098">সকল ব্যবহারকারীর জন্য স্বয়ংক্রিয় আপডেট সেট-আপ করতে ব্যর্থ হয়েছে (ফ্লাইটপূর্ব সম্পাদন ত্রুটি: <ph name="ERROR_NUMBER"/>)</translation>
 <translation id="3612701497488177767">আপনি নিজের ক্যালেন্ডার দেখছেন যাতে সহজেই নেভিগেট করে Crux Calendar-এ পরবর্তী ইভেন্টে যেতে পারেন।
@@ -7655,7 +7655,7 @@
 <translation id="6871644448911473373">OCSP প্রতিক্রিয়াকারী: <ph name="LOCATION"/> </translation>
 <translation id="6871860225073478239">ভাষা...</translation>
 <translation id="6873156759937047811">পিন:</translation>
-<translation id="5189979109199910058">এটি চালু করা থাকলে, Brave Translate আপনার পছন্দের ভাষায় সাইট ও PDF অনুবাদ করার সুবিধা অফার করবে। এছাড়াও, এটি অটোমেটিকভাবে সাইট অনুবাদ করতে পারবে।</translation>
+<translation id="1461267037776518038">এটি চালু করা থাকলে, Crux Translate আপনার পছন্দের ভাষায় সাইট ও PDF অনুবাদ করার সুবিধা অফার করবে। এছাড়াও, এটি অটোমেটিকভাবে সাইট অনুবাদ করতে পারবে।</translation>
 <translation id="6873571253135628430">সাইট সংক্রান্ত অনুমতি পরিবর্তন করুন</translation>
 <translation id="6874986444867497677">ইনস্টলেশন করা যায়নি। আবার চেষ্টা করুন অথবা এই উইন্ডো বন্ধ করুন।</translation>
 <translation id="6876155724392614295">সাইকেল</translation>
@@ -7688,7 +7688,7 @@
 <translation id="6900654715912436255">আপনি কি সত্যিই এই সার্চ ইঞ্জিন মুছে ফেলতে চান?</translation>
 <translation id="6900883974539674431">আপনার সবকটি ডিভাইস জুড়ে অটোমেটিক সেভ ও আপডেট হবে এমন ট্যাব গ্রুপ তৈরি করুন</translation>
 <translation id="6901024547292737736"><ph name="ACTUAL_CHAR_COUNT"/>/<ph name="MAX_CHAR_COUNT"/></translation>
-<translation id="726370530125960771">আপনি ব্রাউজিং ইতিহাস সার্চ করলে আপনার সার্চ কোয়েরি, মিলে যাওয়া সেরা ফলাফলের পৃষ্ঠার কন্টেন্ট এবং তৈরি হওয়া মডেল আউটপুট Brave-এ পাঠানো হয়</translation>
+<translation id="726370530125960771">আপনি ব্রাউজিং ইতিহাস সার্চ করলে আপনার সার্চ কোয়েরি, মিলে যাওয়া সেরা ফলাফলের পৃষ্ঠার কন্টেন্ট এবং তৈরি হওয়া মডেল আউটপুট Crux-এ পাঠানো হয়</translation>
 <translation id="6902066522699286937">প্রিভিউ করার জন্য ভয়েস</translation>
 <translation id="6902336033320348843">এই বিভাগ কাজ করে না: <ph name="ERROR_LINE"/></translation>
 <translation id="7118551257572502094">আপনার ডেটা সমস্ত Crux ব্রাউজার জুড়ে সিঙ্ক করা হবে যেখানে আপনি এই অ্যাকাউন্টের জন্য সিঙ্ক চালু করেছেন। ChromeOS-এ সিঙ্ক বিকল্পের জন্য, <ph name="LINK_BEGIN"/>ChromeOS সেটিংসে<ph name="LINK_END"/> যান।</translation>
@@ -7757,7 +7757,7 @@
 <translation id="695817292005698051">জেসচার শনাক্তকরণের থ্রেশহোল্ড</translation>
 <translation id="6959882218873172284">পোস্ট রিকোয়েস্ট</translation>
 <translation id="6960133692707095572">টিকিট ছাড়া দেখুন</translation>
-<translation id="8979541182892637256"><ph name="LANGUAGE"/> স্পিচ ফাইল ডাউনলোড করা যায়নি। পরে ডাউনলোড করার চেষ্টা করা হবে। ডাউনলোড সম্পূর্ণ না হওয়া পর্যন্ত স্পিচ Brave-কে পাঠানো হয়।</translation>
+<translation id="8979541182892637256"><ph name="LANGUAGE"/> স্পিচ ফাইল ডাউনলোড করা যায়নি। পরে ডাউনলোড করার চেষ্টা করা হবে। ডাউনলোড সম্পূর্ণ না হওয়া পর্যন্ত স্পিচ Crux-কে পাঠানো হয়।</translation>
 <translation id="6961327401577924850">সাইট সাধারণত লো-এনার্জি বিকন, স্বাস্থ্য বা ফিটনেস ট্র্যাকার অথবা স্মার্ট আলোর বাল্বের মতো ফিচার সেট-আপ অথবা সিঙ্ক করতে ব্লুটুথ ডিভাইস খোঁজে</translation>
 <translation id="6963772203726867701">শনাক্ত করা যায়নি</translation>
 <translation id="6963872466817251924">টেক্সট কার্সর হাইলাইটার</translation>
@@ -7861,7 +7861,7 @@
 <translation id="7030304022046916278">URL চেক করতে Safe Browsing-এ পাঠায়</translation>
 <translation id="7030695672997239647">ট্যাবের উপর ডানদিকের মাউস বোতামে ক্লিক করে "গ্রুপে ট্যাব যোগ করুন" বিকল্প বেছে নিন এবং তারপরে "নতুন গ্রুপ" বাছুন</translation>
 <translation id="7031608529463141342"><ph name="WINDOW_TITLE"/> - সিরিয়াল পোর্ট কানেক্ট করা হয়েছে</translation>
-<translation id="7014059615108255384">Brave অ্যাকাউন্ট: <ph name="USER_EMAIL"/></translation>
+<translation id="7014059615108255384">Crux অ্যাকাউন্ট: <ph name="USER_EMAIL"/></translation>
 <translation id="7033616203784997570">৬২টির বেশি অক্ষর লেখা যাবে না</translation>
 <translation id="7033731598469029604">অটো ব্রাউজ</translation>
 <translation id="70356134210715500">আপনার পাসকী পান</translation>
@@ -7871,7 +7871,7 @@
 <translation id="7037509989619051237">প্রিভিউ করার টেক্সট</translation>
 <translation id="7037633074390821254">DNS অথবা CIDR সংক্রান্ত সমস্যা</translation>
 <translation id="7038632520572155338">সুইচ অ্যাক্সেস</translation>
-<translation id="7038710352229712897"><ph name="USER_NAME"/>-এর জন্য অন্য একটি Brave অ্যাকাউন্ট যোগ করুন</translation>
+<translation id="7038710352229712897"><ph name="USER_NAME"/>-এর জন্য অন্য একটি Crux অ্যাকাউন্ট যোগ করুন</translation>
 <translation id="7039326228527141150">USB ডিভাইসগুলি <ph name="VENDOR_NAME"/> থেকে অ্যাক্সেস করুন</translation>
 <translation id="7039697949826432881">আপলোড করা যাচ্ছে না। সর্বাধিক <ph name="MAX_FILE_SIZE"/> এমবির ফাইল কাজ করবে, এটি তার থেকে বড়।</translation>
 <translation id="7039912931802252762">Microsoft Smart Card Logon</translation>
@@ -7925,7 +7925,7 @@
 <translation id="5104901478213157523">এই পৃষ্ঠা সম্পর্কে Crux-কে জিজ্ঞাসা করুন: <ph name="PAGE_TITLE"/></translation>
 <translation id="708550780726587276">(কনফিগার করা হয়নি)</translation>
 <translation id="7086377898680121060">উজ্জ্বলতা বাড়ান</translation>
-<translation id="7086672505018440886">আর্কাইভে Brave লগ ফাইল অন্তর্ভুক্ত করুন।</translation>
+<translation id="7086672505018440886">আর্কাইভে Crux লগ ফাইল অন্তর্ভুক্ত করুন।</translation>
 <translation id="7088434364990739311">আপডেট চেক শুরু করা যায়নি (এরর কোড <ph name="ERROR"/>)৷</translation>
 <translation id="7088960765736518739">সুইচ অ্যাক্সেস</translation>
 <translation id="7089253021944603172">আবার ট্যাব অ্যাক্টিভ করে</translation>
@@ -8326,7 +8326,7 @@
 <translation id="7395774987022469191">সম্পূর্ণ স্ক্রিন</translation>
 <translation id="7396017167185131589">শেয়ার করা ফোল্ডারগুলি এখানে দেখা যাবে</translation>
 <translation id="7396845648024431313">সিস্টেমের প্রারম্ভে <ph name="APP_NAME"/> শুরু হবে এবং এমনকি আপনি অন্য সব <ph name="PRODUCT_NAME"/> উইন্ডো বন্ধ করার পরেও ব্যাকগ্রাউন্ডে চলতে থাকবে৷</translation>
-<translation id="7398815534290329738">Brave AI উন্নত করতে চ্যাট পর্যালোচনা ও ব্যবহার করা হয়। Gemini হল AI এবং এটি ভুল করতে পারে। কিছু কন্টেন্ট সকলের জন্য উপযুক্ত নাও হতে পারে। আপনি <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>নিজের অ্যাক্টিভিটি ম্যানেজ<ph name="END_LINK_MANAGE_ACTIVITY"/> করতে পারবেন, এর মধ্যে আপনার লোকেশনের তথ্যও রয়েছে। <ph name="BEGIN_LINK_LEARN_MORE"/>আপনার পছন্দ সম্পর্কে আরও জানুন<ph name="END_LINK_LEARN_MORE"/>।</translation>
+<translation id="7398815534290329738">Crux AI উন্নত করতে চ্যাট পর্যালোচনা ও ব্যবহার করা হয়। Gemini হল AI এবং এটি ভুল করতে পারে। কিছু কন্টেন্ট সকলের জন্য উপযুক্ত নাও হতে পারে। আপনি <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>নিজের অ্যাক্টিভিটি ম্যানেজ<ph name="END_LINK_MANAGE_ACTIVITY"/> করতে পারবেন, এর মধ্যে আপনার লোকেশনের তথ্যও রয়েছে। <ph name="BEGIN_LINK_LEARN_MORE"/>আপনার পছন্দ সম্পর্কে আরও জানুন<ph name="END_LINK_LEARN_MORE"/>।</translation>
 <translation id="7399045143794278225">সিঙ্ক করার বিকল্প কাস্টমাইজ করুন</translation>
 <translation id="7399616692258236448">শুধুমাত্র আপনি অনুমতি দেওয়া সাইট ছাড়া সব সাইটের জন্য লোকেশনের অনুরোধ অটোমেটিক ব্লক করা হয়</translation>
 <translation id="7399802613464275309">নিরাপত্তা পরীক্ষা</translation>
@@ -8396,12 +8396,12 @@
 <translation id="7434969625063495310">প্রিন্ট সার্ভারটি যোগ করা যায়নি। সার্ভার কনফিগারেশন চেক করে আবার চেষ্টা করুন।</translation>
 <translation id="7435500219604275502">আপডেট প্রয়োগ করুন</translation>
 <translation id="7439519621174723623">চালিয়ে যেতে ডিভাইসের নাম যোগ করুন</translation>
-<translation id="7404610376221341525">Brave Search</translation>
+<translation id="2774602160722289395">Crux Search</translation>
 <translation id="7441736921018636843">এই সেটিংটি পরিবর্তন করতে, আপনার সিঙ্ক পাসফ্রেজটি সরানোর জন্য <ph name="BEGIN_LINK"/>সিঙ্ক রিসেট করুন<ph name="END_LINK"/></translation>
 <translation id="7441830548568730290">অন্যান্য ব্যবহারকারী</translation>
 <translation id="744341768939279100">একটি নতুন প্রোফাইল তৈরি করুন</translation>
 <translation id="744366959743242014">ডেটা লোড হচ্ছে, এতে এক মিনিট বা তার কাছাকাছি সময় লাগতে পারে।</translation>
-<translation id="6470635120107893736">Brave অ্যাকাউন্টে যেকোনও সময়ে সাইন-ইন করে আপনার পাসওয়ার্ড অ্যাক্সেস করুন</translation>
+<translation id="6470635120107893736">Crux অ্যাকাউন্টে যেকোনও সময়ে সাইন-ইন করে আপনার পাসওয়ার্ড অ্যাক্সেস করুন</translation>
 <translation id="7444176988908839653">{COUNT,plural, =0{আজ আবার কুকি ব্লক করা হবে}=1{আগামীকাল আবার কুকি ব্লক করা হবে}one{# দিন পরে আবার কুকি ব্লক করা হবে}other{# দিন পরে আবার কুকি ব্লক করা হবে}}</translation>
 <translation id="7448430327655618736">অ্যাপ অটোমেটিক ইনস্টল করে</translation>
 <translation id="7448664748118305024">আপনি যখন সমস্ত উইন্ডো বন্ধ করেন তখন আপনার ডিভাইসে সেভ করা ডেটা সাইটগুলি মুছুন</translation>
@@ -8548,7 +8548,7 @@
 <translation id="7563576896417108627"><ph name="APP_NAME"/> কাস্টমাইজ এবং নিয়ন্ত্রণ করুন। আপডেট উপলভ্য আছে।</translation>
 <translation id="756445078718366910">ব্রাউজার উইন্ডো খুলুন</translation>
 <translation id="7564847347806291057">সমাপ্তি প্রক্রিয়া</translation>
-<translation id="756503097602602175"><ph name="LINK_BEGIN"/>সেটিংস<ph name="LINK_END"/> থেকে আপনি সাইন-ইন করা Brave অ্যাকাউন্ট ম্যানেজ করতে পারবেন। বিভিন্ন ওয়েবসাইট এবং অ্যাপে আপনি যেসব অনুমতি দিয়েছেন সেগুলি সবকটি অ্যাকাউন্টে প্রয়োগ করা হতে পারে। আপনি বিভিন্ন সাইট বা অ্যাপকে অ্যাকাউন্টের তথ্যে অ্যাক্সেস দিতে না চাইলে, <ph name="DEVICE_TYPE"/>-এ গেস্ট হিসেবে সাইন-ইন করতে পারেন অথবা <ph name="LINK_2_BEGIN"/>ছদ্মবেশী উইন্ডো<ph name="LINK_2_END"/>তে ওয়েব ব্রাউজ করতে পারেন।</translation>
+<translation id="756503097602602175"><ph name="LINK_BEGIN"/>সেটিংস<ph name="LINK_END"/> থেকে আপনি সাইন-ইন করা Crux অ্যাকাউন্ট ম্যানেজ করতে পারবেন। বিভিন্ন ওয়েবসাইট এবং অ্যাপে আপনি যেসব অনুমতি দিয়েছেন সেগুলি সবকটি অ্যাকাউন্টে প্রয়োগ করা হতে পারে। আপনি বিভিন্ন সাইট বা অ্যাপকে অ্যাকাউন্টের তথ্যে অ্যাক্সেস দিতে না চাইলে, <ph name="DEVICE_TYPE"/>-এ গেস্ট হিসেবে সাইন-ইন করতে পারেন অথবা <ph name="LINK_2_BEGIN"/>ছদ্মবেশী উইন্ডো<ph name="LINK_2_END"/>তে ওয়েব ব্রাউজ করতে পারেন।</translation>
 <translation id="7566723889363720618">F12</translation>
 <translation id="7566969018588966785">কী কম্বিনেশন তৈরি করুন</translation>
 <translation id="7567100268516475532">স্প্লিট ভিউতে ট্যাব সরান</translation>
@@ -8605,7 +8605,7 @@
 <translation id="7612497353238585898">সাইট চালু আছে</translation>
 <translation id="7612655942094160088">কানেক্টেড ফোন ফিচার চালু করার বোতাম।</translation>
 <translation id="7612989789287281429">আপনাকে সাইন-ইন করানো হচ্ছে…</translation>
-<translation id="4524799076012309153">Microsoft Edge এক্সটেনশনের জন্য Brave Search ইনস্টল করুন</translation>
+<translation id="3918784458766456893">Microsoft Edge এক্সটেনশনের জন্য Crux Search ইনস্টল করুন</translation>
 <translation id="7615365294369022248">অ্যাকাউন্ট যোগ করার সময় কোনও সমস্যা হয়েছে</translation>
 <translation id="7616964248951412133">আপনার মাউস ইনপুট ক্যাপচার করে ব্যবহার করার জন্য সাইট এই ফিচারের সাহায্য নেয়, যেমন গেম বা রিমোট ডেস্কটপ অ্যাপের জন্য</translation>
 <translation id="7617263010641145920">Play Store অ্যাপ চালু করুন</translation>
@@ -8790,7 +8790,7 @@
 অ্যাসাইনমেন্ট সরাতে একটি অ্যাসাইন করা সুইচ বা 'কী' প্রেস করুন।</translation>
 <translation id="7745554356330788383">এই সাইটে "<ph name="EXTENSION_NAME"/>"-এর জন্য আপনার আপডেট করা সেটিংস প্রয়োগ করতে এই পৃষ্ঠাটি রিলোড করুন</translation>
 <translation id="7745677556280361868">পাসপয়েন্ট সাবস্ক্রিপশন পৃষ্ঠাতে এই নেটওয়ার্ক সরাবেন?</translation>
-<translation id="240347841419137708">স্ক্যাম শনাক্তকরণের মতো ফিচারগুলি আরও উন্নত করতে, Brave আপনার ডিভাইসে সরাসরি রান করে এমন AI মডেল ব্যবহার করতে পারে। এটি বন্ধ করা থাকলে, এইসব ফিচার কাজ নাও করতে পারে। <ph name="BEGIN_LINK"/>অন-ডিভাইস AI সম্পর্কে আরও জানুন<ph name="END_LINK"/></translation>
+<translation id="240347841419137708">স্ক্যাম শনাক্তকরণের মতো ফিচারগুলি আরও উন্নত করতে, Crux আপনার ডিভাইসে সরাসরি রান করে এমন AI মডেল ব্যবহার করতে পারে। এটি বন্ধ করা থাকলে, এইসব ফিচার কাজ নাও করতে পারে। <ph name="BEGIN_LINK"/>অন-ডিভাইস AI সম্পর্কে আরও জানুন<ph name="END_LINK"/></translation>
 <translation id="7750228210027921155">ছবির-মধ্যে-ছবি</translation>
 <translation id="7751260505918304024">সকল দেখান</translation>
 <translation id="7752832973194460442">Android অ্যাপের তথ্য</translation>
@@ -8838,7 +8838,7 @@
 <translation id="7777624210360383048"><ph name="EXTENSION_NAME"/>-এর জন্য শর্টকাট <ph name="SHORTCUT"/></translation>
 <translation id="777852709704682967">&amp;বুকমার্ক পরিচালক খুলুন</translation>
 <translation id="7779840061887151693">ডিসপ্লে</translation>
-<translation id="7780716468751073938">Gemini-র সাথে আপনার কথোপকথন বা আপনার <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Brave Workspace ডেটা<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> পর্যালোচনা করা অথবা জেনারেটিভ AI মডেল উন্নত করতে তা ব্যবহার করা হবে না। Gemini হল AI এবং এটি ভুল করতে পারে। কিছু কন্টেন্ট সকলের জন্য উপযুক্ত নাও হতে পারে।</translation>
+<translation id="7780716468751073938">Gemini-র সাথে আপনার কথোপকথন বা আপনার <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Crux Workspace ডেটা<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> পর্যালোচনা করা অথবা জেনারেটিভ AI মডেল উন্নত করতে তা ব্যবহার করা হবে না। Gemini হল AI এবং এটি ভুল করতে পারে। কিছু কন্টেন্ট সকলের জন্য উপযুক্ত নাও হতে পারে।</translation>
 <translation id="7780992949171378848">আপনার ডেটা ব্যবহার সম্পর্কে সাইটগুলিতে অপ্ট-আউট করার অনুরোধ পাঠান</translation>
 <translation id="7133029962458727180">Crux থেকে আর কোনো পরামর্শ নেই</translation>
 <translation id="7782717250816686129">লগ-ইন স্ক্রিনে বারবার ব্যবহার করা ডেটা স্টোর করুন এবং সেশনে ক্রেডেনশিয়াল যোগ করুন।</translation>
@@ -9329,7 +9329,7 @@
 <translation id="814870937590541483">Google Drive-এ থাকা ফাইলের জন্য আরও অ্যাকশন</translation>
 <translation id="8148760431881541277">সাইন-ইন করা সীমিত করুন</translation>
 <translation id="8149596686567059924">আপডেট প্যাকেজ আনপ্যাক করা যায়নি।</translation>
-<translation id="932155016683443951">আপনার ফোনে সেভ করা পাসওয়ার্ড ব্যবহার করতে, iOS-এর জন্য Brave ডাউনলোড করুন এবং আপনার Brave অ্যাকাউন্টে সাইন-ইন করুন।</translation>
+<translation id="932155016683443951">আপনার ফোনে সেভ করা পাসওয়ার্ড ব্যবহার করতে, iOS-এর জন্য Crux ডাউনলোড করুন এবং আপনার Crux অ্যাকাউন্টে সাইন-ইন করুন।</translation>
 <translation id="8150396590017071059">Password Manager-এর পিন পরিবর্তন করুন</translation>
 <translation id="8151057139207656239">বিল্ডের বিবরণ কপি করা হয়েছে</translation>
 <translation id="815114315010033526">এর পরিবর্তে QR কোড ব্যবহার করুন</translation>
@@ -9386,7 +9386,7 @@
 <translation id="8199300056570174101">নেটওয়ার্ক (পরিষেবা) এবং ডিভাইসের বৈশিষ্ট্য</translation>
 <translation id="8200772114523450471">আবার চালু করা</translation>
 <translation id="8202827109322349110">প্রাথমিক এডিটরে খুলুন</translation>
-<translation id="912225951896594871">Brave Search প্যানেল</translation>
+<translation id="912225951896594871">Crux Search প্যানেল</translation>
 <translation id="8203152941016626022">যে ডিভাইসে 'নিয়ারবাই শেয়ার' ব্যবহার করা হচ্ছে, তার নাম</translation>
 <translation id="8203732864715032075">আপনাকে বিজ্ঞপ্তি পাঠায় এবং মেসেজের জন্য এই কম্পিউটারকে ডিফল্ট হিসেবে মনে রাখে। <ph name="LINK_BEGIN"/>আরও জানুন<ph name="LINK_END"/></translation>
 <translation id="8203795194971602413">ডানদিকের বোতামে ক্লিক করুন</translation>
@@ -9622,7 +9622,7 @@
 <translation id="8376451933628734023">যদি এই ওয়েব অ্যাপ কৌশলে নিজেকে অন্য অ্যাপ হিসেবে দেখিয়ে আপনাকে প্রতারিত করে, তাহলে এটি আনইনস্টল করুন।</translation>
 <translation id="8376532149031784008">আবার লোড করা হচ্ছে <ph name="DOMAIN"/>...</translation>
 <translation id="8376610503048439696">আপনার অ্যাডমিনিস্ট্রেটরের ইনস্টল করা এক্সটেনশন এখনও সাইটের কন্টেন্ট দেখতে এবং পরিবর্তন করতে পারবে</translation>
-<translation id="2790916299775928255">Brave Search সাইড প্যানেল</translation>
+<translation id="2790916299775928255">Crux Search সাইড প্যানেল</translation>
 <translation id="837790003026572432">এই ডিভাইসে ট্যাব থেকে অডিও কাস্ট করার সুবিধা কাজ করে না</translation>
 <translation id="8378714024927312812">আপনার প্রতিষ্ঠানের দ্বারা ম্যানেজ করা</translation>
 <translation id="8379988659465232385">নাম অবশ্যই লিখতে হবে</translation>
@@ -9661,7 +9661,7 @@
 <translation id="8410133743809404768">আপনি অ্যাড্রেস বারে "@history" লিখে এবং ইতিহাস পৃষ্ঠা থেকেও সার্চ করতে পারবেন</translation>
 <translation id="8411043186249152291">ফুল-স্ক্রিন</translation>
 <translation id="8412136526970428322"><ph name="PERMISSION"/> এবং আরও <ph name="COUNT"/>টি অনুমতি দেওয়া হয়েছে</translation>
-<translation id="4079543638040839237"><ph name="BEGIN_LINK1"/>Brave-এর শর্তাবলী<ph name="END_LINK1"/> এবং <ph name="BEGIN_LINK2"/>Gemini অ্যাপ গোপনীয়তা বিজ্ঞপ্তি<ph name="END_LINK2"/> প্রযোজ্য।</translation>
+<translation id="4079543638040839237"><ph name="BEGIN_LINK1"/>Crux-এর শর্তাবলী<ph name="END_LINK1"/> এবং <ph name="BEGIN_LINK2"/>Gemini অ্যাপ গোপনীয়তা বিজ্ঞপ্তি<ph name="END_LINK2"/> প্রযোজ্য।</translation>
 <translation id="3557744942374560988">এই মোড বিপজ্জনক হতে পারে এমন সাইট, ডাউনলোড ও এক্সটেনশন থেকে সুরক্ষিত রাখে। আপনি কোনও সাইট দেখলে, Crux সেই সাইটের URL-এর অস্পষ্ট অংশ গোপনীয়তা সার্ভারের মাধ্যমে Crux-এ পাঠায়। এই সার্ভার আপনার IP অ্যাড্রেস লুকিয়ে রাখে। সাইটে সন্দেহজনক কিছু পাওয়া গেলে, সম্পূর্ণ URL ও পৃষ্ঠার কন্টেন্টের কিছু অংশও পাঠানো হয়।</translation>
 <translation id="8414396119627470038"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/>-এর মাধ্যমে <ph name="SITE_ETLD_PLUS_ONE"/>-এ সাইন-ইন করুন</translation>
 <translation id="8415120635186642416">যেকোনও কিছু রিসার্চ করুন</translation>
@@ -9919,7 +9919,7 @@
 <translation id="8619803522055190423">ড্রপ শ্যাডো</translation>
 <translation id="8620206585293032550">বন্ধ ট্যাব দেখা যাবে</translation>
 <translation id="8621979332865976405">আপনার পুরো স্ক্রিন শেয়ার করুন</translation>
-<translation id="6089523089512126744">Brave Search AI মোড ও কানেক্ট করা অ্যাপ</translation>
+<translation id="6565234141488818996">Crux Search AI মোড ও কানেক্ট করা অ্যাপ</translation>
 <translation id="8624944202475729958"><ph name="PROFILE_NAME"/>: <ph name="ERROR_DESCRIPTION"/></translation>
 <translation id="8625124982056504555">ChromeOS ডিভাইস ও কম্পোনেন্ট সিরিয়াল নম্বর পড়ুন</translation>
 <translation id="862542460444371744">&amp;এক্সটেনশনস</translation>
@@ -9934,7 +9934,7 @@
 <translation id="8631032106121706562">পাপড়ি</translation>
 <translation id="8632104508818855045"><ph name="ORIGIN"/>-এ সমস্ত এক্সটেনশনে অনুমতি না দেওয়ার বিষয়টি আপনি আগে বেছে নিয়েছেন</translation>
 <translation id="8633025649649592204">সাম্প্রতিক অ্যাক্টিভিটি</translation>
-<translation id="423702950449472136">ডিসেম্বর ২০২২-এর পরে, Linux ডিভাইসে Brave অ্যাপের পুরনো ভার্সন আর খুলবে না। নতুন ভার্সন উপলভ্য আছে কিনা তা আপনি চেক করতে পারবেন।</translation>
+<translation id="423702950449472136">ডিসেম্বর ২০২২-এর পরে, Linux ডিভাইসে Crux অ্যাপের পুরনো ভার্সন আর খুলবে না। নতুন ভার্সন উপলভ্য আছে কিনা তা আপনি চেক করতে পারবেন।</translation>
 <translation id="8634348081024879304">Google Pay অ্যাপে আপনার ভার্চুয়াল কার্ড আর ব্যবহার করতে পারবেন না। <ph name="BEGIN_LINK"/>ভার্চুয়াল কার্ডের বিষয়ে জানুন<ph name="END_LINK"/></translation>
 <translation id="8634703204743010992">ChromeOS ভার্চুয়াল কীবোর্ড</translation>
 <translation id="8635399646025169806">ট্যাব গ্রুপ রেখে দেবেন?</translation>
@@ -9949,7 +9949,7 @@
 <translation id="8642577642520207435"><ph name="APP_NAME"/> অ্যাপের ক্যামেরা অ্যাক্সেস করার অনুমতি</translation>
 <translation id="8642900771896232685">২ সেকেন্ড</translation>
 <translation id="8642947597466641025">পাঠ্যকে আরও বড় করুন</translation>
-<translation id="6529597483902964581"><ph name="FILE_NAME"/> বিপজ্জনক হতে পারে। স্ক্যান করার জন্য Brave-এর উন্নত সুরক্ষা প্রোগ্রামে পাঠাবেন?</translation>
+<translation id="6529597483902964581"><ph name="FILE_NAME"/> বিপজ্জনক হতে পারে। স্ক্যান করার জন্য Crux-এর উন্নত সুরক্ষা প্রোগ্রামে পাঠাবেন?</translation>
 <translation id="864423554496711319">আপনার অ্যাকাউন্টে ডিভাইসের তথ্য সেভ করা হয়েছে</translation>
 <translation id="8644655801811752511">এই নিরাপত্তা কী রিসেট করা যাবে না। কী লেখার পরেই সেটি রিসেট করার চেষ্টা করুন।</translation>
 <translation id="8645354835496065562">সেন্সর অ্যাক্সেস করার অনুমতি চালু রাখুন</translation>
@@ -9980,7 +9980,7 @@
 <translation id="8662671328352114214"><ph name="TYPE"/> নেটওয়ার্কে সংযুক্ত হন</translation>
 <translation id="8662795692588422978">লোকজন</translation>
 <translation id="8662911384982557515">আপনার হোম পৃষ্ঠাকে এতে পরিবর্তিত করুন: <ph name="HOME_PAGE"/></translation>
-<translation id="8662978096466608964">Brave ওয়ালপেপার সেট করতে পারে না৷</translation>
+<translation id="8662978096466608964">Crux ওয়ালপেপার সেট করতে পারে না৷</translation>
 <translation id="8663099077749055505"><ph name="HOST"/>-এ সবসময় একাধিক অটোমেটিক ডাউনলোড ব্লক করুন</translation>
 <translation id="8664389313780386848">পৃষ্ঠা উৎস &amp;দেখুন</translation>
 <translation id="8665110742939124773">আপনি একটি ভুল অ্যাক্সেস কোড লিখেছেন। আবার চেষ্টা করুন।</translation>
@@ -10008,7 +10008,7 @@
 <translation id="8678538439778360739">আপনার সিঙ্ক পাসফ্রেজ দিয়ে <ph name="TIME"/>-এ ডেটা এনক্রিপ্ট করা হয়েছে। এর মধ্যে Google Pay-এর পেমেন্ট পদ্ধতি ও ঠিকানা অন্তর্ভুক্ত থাকে না।</translation>
 <translation id="8678933587484842200">আপনি কীভাবে এই অ্যাপটি চালু করতে চান?</translation>
 <translation id="8679054765393461130">ঘন ঘন স্ক্যান করার জন্য রেন্ডার নেটওয়ার্ক সিলেক্ট সংক্রান্ত তালিকা ওয়াই ফাই ট্রিগার করবে, এর ফলে আপনার ওয়াই ফাই নেটওয়ার্ক পারফর্ম্যান্সের উপর প্রভাব পড়তে পারে।</translation>
-<translation id="4251909665067750757">আপনার সব ডিভাইসে আপনার বুকমার্ক, ইতিহাস এবং অন্যান্য সেটিংস পেতে সাইন-ইন করুন। এছাড়াও আপনি অটোমেটিক আপনার Brave পরিষেবায় সাইন-ইন করবেন।</translation>
+<translation id="4251909665067750757">আপনার সব ডিভাইসে আপনার বুকমার্ক, ইতিহাস এবং অন্যান্য সেটিংস পেতে সাইন-ইন করুন। এছাড়াও আপনি অটোমেটিক আপনার Crux পরিষেবায় সাইন-ইন করবেন।</translation>
 <translation id="8681886425883659911">কিন্তু ব্যাঘাতকারী অথবা বিভ্রান্তিকর বিজ্ঞাপন দেখায় এমন সাইটে বিজ্ঞাপন ব্লক আছে</translation>
 <translation id="8682730193597992579"><ph name="PRINTER_NAME"/> কানেক্ট করা হয়েছে এবং এখন সেটি ব্যবহার করা যাবে</translation>
 <translation id="8683720831806477407">আপডেটার স্কোপ</translation>
@@ -10271,7 +10271,7 @@
 <translation id="8877448029301136595">[parent directory]</translation>
 <translation id="8879284080359814990">ট্যাব রূপে &amp;দেখান</translation>
 <translation id="8879921471468674457">সাইন-ইন সংক্রান্ত তথ্য মনে রাখুন</translation>
-<translation id="1470846537074844955">Brave ব্যবহার করে এই পৃষ্ঠা সার্চ করুন...</translation>
+<translation id="1470846537074844955">Crux ব্যবহার করে এই পৃষ্ঠা সার্চ করুন...</translation>
 <translation id="8880054210564666174">পরিচিতি তালিকা ডাউনলোড করা যাচ্ছে না। আপনার নেটওয়ার্ক কানেকশন চেক করুন বা <ph name="LINK_BEGIN"/>আবার চেষ্টা করুন<ph name="LINK_END"/>।</translation>
 <translation id="8881020143150461183">আবার চেষ্টা করুন। প্রযুক্তিগত সহায়তা পেতে <ph name="CARRIER_NAME"/>-এর সাথে যোগাযোগ করুন।</translation>
 <translation id="8881641623099832249">এই অ্যাকাউন্টে Gemini ব্যবহার করার সুবিধা নেই</translation>
@@ -10374,7 +10374,7 @@
 <translation id="8963117664422609631">সাইট সেটিংসে যান</translation>
 <translation id="8964927371396953727">আপনার অ্যাকাউন্ট, <ph name="ACCOUNT_EMAIL"/>-এ পাসওয়ার্ড ব্যবহার ও সেভ করতে আপনার পরিচয় যাচাই করুন</translation>
 <translation id="8965037249707889821">পুরানো পাসওয়ার্ড লিখুন</translation>
-<translation id="3683930175091707015">এক্সটেনশন ডেভেলপ করবেন? Brave এক্সটেনশন ডেভেলপার ডকুমেন্টেশনের মাধ্যমে <ph name="BEGIN_LINK"/>নতুন কী আছে<ph name="END_LINK"/> সেই সম্পর্কে আপ-টু-ডেট থাকুন।</translation>
+<translation id="3683930175091707015">এক্সটেনশন ডেভেলপ করবেন? Crux এক্সটেনশন ডেভেলপার ডকুমেন্টেশনের মাধ্যমে <ph name="BEGIN_LINK"/>নতুন কী আছে<ph name="END_LINK"/> সেই সম্পর্কে আপ-টু-ডেট থাকুন।</translation>
 <translation id="8967427617812342790">পড়ার তালিকায় যোগ করুন</translation>
 <translation id="8968527460726243404">ChromeOS সিস্টেম ছবি রচয়িতা</translation>
 <translation id="8968766641738584599">কার্ড সেভ করুন</translation>
@@ -10497,7 +10497,7 @@
 <translation id="9042827002460091668">ইন্টারনেট কানেকশন ঠিক আছে কিনা দেখে নিয়ে আবার চেষ্টা করুন</translation>
 <translation id="9042893549633094279">গোপনীয়তা এবং নিরাপত্তা</translation>
 <translation id="9043264199499366189">ChromeOS Flex সিস্টেম ইভেন্টে সাবস্ক্রাইব করুন</translation>
-<translation id="41663655423711542">Brave ডিজেবিলিটি সাপোর্ট টিমের সাথে যোগাযোগ করুন</translation>
+<translation id="41663655423711542">Crux ডিজেবিলিটি সাপোর্ট টিমের সাথে যোগাযোগ করুন</translation>
 <translation id="9044646465488564462">নেটওয়ার্কের সাথে সংযোগ করতে ব্যর্থ: <ph name="DETAILS"/></translation>
 <translation id="9045160989383249058">আপনার পড়ার তালিকা নতুন সাইড প্যানেলে আছে। এটি এখানে দেখুন।</translation>
 <translation id="9048745018038487540">সব ফন্ট বেছে নিন</translation>
@@ -10631,7 +10631,7 @@
 <translation id="9148058034647219655">প্রস্থান করুন</translation>
 <translation id="9148126808321036104">আবার সাইন-ইন করুন</translation>
 <translation id="9148963623915467028">এই সাইট আপনার লোকেশন অ্যাক্সেস করতে পারে।</translation>
-<translation id="8612843065211540810">এই পৃষ্ঠা সম্পর্কে Brave-কে জিজ্ঞাসা করুন</translation>
+<translation id="8612843065211540810">এই পৃষ্ঠা সম্পর্কে Crux-কে জিজ্ঞাসা করুন</translation>
 <translation id="9149866541089851383">সম্পাদনা...</translation>
 <translation id="9150045010208374699">আপনার ক্যামেরা ব্যবহার করুন</translation>
 <translation id="9150079578948279438">প্রোফাইল সরানো যায়নি। আবার চেষ্টা করুন বা প্রযুক্তিগত সহায়তার জন্য আপনার পরিষেবা প্রদানকারীর সাথে যোগাযোগ করুন।</translation>
@@ -10650,7 +10650,7 @@
     <ph name="BEGIN_LIST"/>
       <ph name="LIST_ITEM"/>নেটওয়ার্ক কেবল, মোডেম, এবং রাউটার পরীক্ষা করুন
       <ph name="LIST_ITEM"/>ওয়াই-ফাইয়ে আবার কানেক্ট করুন
-      <ph name="LIST_ITEM"/>Brave কানেক্টিভিটি ডায়াগনস্টিক চালান
+      <ph name="LIST_ITEM"/>Crux কানেক্টিভিটি ডায়াগনস্টিক চালান
     <ph name="END_LIST"/></translation>
 <translation id="9161172953291434881">আপনি কি নিজের ডেটার জন্য এই সাইটকে বিশ্বাস করেন?</translation>
 <translation id="9165856803582999927">যে ডিভাইসে <ph name="APP_NAME"/>-এর জন্য আপনার পাসকী তৈরি ও সেভ করতে চান, তার ক্যামেরা ব্যবহার করে এই QR কোড স্ক্যান করুন</translation>
@@ -10682,7 +10682,7 @@
 <translation id="9186743636216815027">{NUM_APPS,plural,offset:2 =1{আপনার অ্যাডমিনিস্ট্রেটর <ph name="APP0_NAME"/> অ্যাপের সাহায্যে স্ক্রিন রেকর্ড করতে পারবে। রেকর্ডিং চালু হলে আপনাকে জানানো হবে না।}=2{আপনার অ্যাডমিনিস্ট্রেটর <ph name="APP0_NAME"/> ও <ph name="APP1_NAME"/> অ্যাপের সাহায্যে স্ক্রিন রেকর্ড করতে পারবে। রেকর্ডিং চালু হলে আপনাকে জানানো হবে না।}=3{আপনার অ্যাডমিনিস্ট্রেটর <ph name="APP0_NAME"/> ও <ph name="APP1_NAME"/> এবং অন্য ১টি অ্যাপের সাহায্যে স্ক্রিন রেকর্ড করতে পারবে। রেকর্ডিং শুরু হলে আপনাকে বিজ্ঞপ্তি পাঠানো হবে না।}one{আপনার অ্যাডমিনিস্ট্রেটর <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> এবং অন্য #টি অ্যাপের সাহায্যে স্ক্রিন রেকর্ড করতে পারবে। রেকর্ডিং চালু হলে আপনাকে জানানো হবে না।}other{আপনার অ্যাডমিনিস্ট্রেটর <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> এবং অন্য #টি অ্যাপের সাহায্যে স্ক্রিন রেকর্ড করতে পারবে। রেকর্ডিং চালু হলে আপনাকে জানানো হবে না।}}</translation>
 <translation id="9187967020623675250">'কী' মিলছে না। <ph name="RESPONSE"/>-এর জন্য যেকোনও 'কী' প্রেস করুন।</translation>
 <translation id="9192019773545828776">পড়ে শোনানোর সুবিধা পান যাতে স্ক্রিনের দিকে না তাকিয়েই ডিভাইস ব্যবহার করতে পারেন। কানেক্ট করা ডিভাইসের সাথে ব্রেইল ফিডব্যাকের সুবিধা উপলভ্য। 'Ctrl + Alt + Z' কী ব্যবহার করে ChromeVox চালু বা বন্ধ করুন। নেভিগেট করতে 'Search + বামদিকের তীরচিহ্ন বা ডানদিকের তীরচিহ্ন' কী ব্যবহার করুন। বেছে নিতে 'Search + Space' কী ব্যবহার করুন (চালু করুন)।</translation>
-<translation id="6436745840109002184">আপনার সংস্থা আপনাকে Brave অ্যাকাউন্টে সেভ করতে না দিলে, আপনি ট্যাব গ্রুপে শেয়ার করতে বা যোগ দিতে পারবেন না</translation>
+<translation id="6436745840109002184">আপনার সংস্থা আপনাকে Crux অ্যাকাউন্টে সেভ করতে না দিলে, আপনি ট্যাব গ্রুপে শেয়ার করতে বা যোগ দিতে পারবেন না</translation>
 <translation id="9197456336762295195">যে ডিভাইসে google.com-এর জন্য আপনার পাসকী আছে, তার ক্যামেরা ব্যবহার করে এই QR কোড স্ক্যান করুন</translation>
 <translation id="919840898042157087">স্ট্যাটিক মুভমেন্ট</translation>
 <translation id="9199503643457729322">গোপনীয়তা সংক্রান্ত গাইড থেকে দূরে নেভিগেট করতে ক্লিক করুন।</translation>
@@ -10762,9 +10762,9 @@
 <translation id="961856697154696964">ব্রাউজ করা ডেটা মুছে দিন</translation>
 <translation id="962802172452141067">বুকমার্ক ফোল্ডার ট্রি</translation>
 <translation id="963000966785016697"><ph name="VISUAL_SEARCH_PROVIDER"/>-এর সাহায্যে ছবি সার্চ করুন</translation>
-<translation id="964286338916298286">আপনার আইটি অ্যাডমিনিস্ট্রেটর আপনার ডিভাইসের জন্য Brave গুডিজগুলিকে বন্ধ করেছেন৷</translation>
+<translation id="964286338916298286">আপনার আইটি অ্যাডমিনিস্ট্রেটর আপনার ডিভাইসের জন্য Crux গুডিজগুলিকে বন্ধ করেছেন৷</translation>
 <translation id="964790508619473209">স্ক্রিন সাজানো</translation>
-<translation id="1959581454088301212">আগের ট্যাব সম্পর্কে Brave-কে জিজ্ঞাসা করুন: <ph name="TAB_TITLE"/></translation>
+<translation id="1959581454088301212">আগের ট্যাব সম্পর্কে Crux-কে জিজ্ঞাসা করুন: <ph name="TAB_TITLE"/></translation>
 <translation id="2319987523713598165">Crux Cast ব্যবহার করে সমস্যার বিষয়ে অভিযোগ জানান</translation>
 <translation id="966588271015727539">ব্লুটুথ ব্রেইল ডিসপ্লে বেছে নিন</translation>
 <translation id="96756691973639907"><ph name="MODULE_NAME"/>-এর জন্য আরও অ্যাকশন</translation>
@@ -10808,7 +10808,7 @@
 <translation id="995755448277384931">IBAN যোগ করুন</translation>
 <translation id="996250603853062861">নিরাপদ সংযোগ স্থাপন করা হচ্ছে...</translation>
 <translation id="997143476478634194">আপনি কোনও সাইট খুললে সেটি অটোমেটিক এই সেটিং মেনে কাজ করবে। ব্রেকিং নিউজ বা চ্যাট মেসেজ সম্পর্কে আপনাকে জানাতে সাইট সাধারণত বিজ্ঞপ্তি পাঠিয়ে থাকে।</translation>
-<translation id="3285581355655524751">ওয়াই-ফাই সিঙ্ক ব্যবহার করতে <ph name="LINK1_BEGIN"/>Brave সিঙ্ক<ph name="LINK1_END"/> চালু করুন। <ph name="LINK2_BEGIN"/>আরও জানুন<ph name="LINK2_END"/></translation>
+<translation id="6403455764917686926">ওয়াই-ফাই সিঙ্ক ব্যবহার করতে <ph name="LINK1_BEGIN"/>Crux সিঙ্ক<ph name="LINK1_END"/> চালু করুন। <ph name="LINK2_BEGIN"/>আরও জানুন<ph name="LINK2_END"/></translation>
 <translation id="998347228911661591">আপনার ট্যাব গ্রুপ সিঙ্ক করুন</translation>
 <translation id="998747458861718449">স&amp;তর্কভাবে পরীক্ষা করুন</translation>
 <translation id="998852291477823323">কনফিগার করা নীতি অনুযায়ী অ্যাকশনটি করার অনুমতি দেওয়া হয়নি।</translation>

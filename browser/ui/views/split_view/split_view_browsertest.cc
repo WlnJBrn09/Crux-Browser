@@ -10,16 +10,16 @@
 #include "base/strings/strcat.h"
 #include "base/strings/string_util.h"
 #include "base/test/run_until.h"
-#include "brave/browser/ui/bookmark/bookmark_helper.h"
-#include "brave/browser/ui/browser_commands.h"
-#include "brave/browser/ui/split_view/split_view_features.h"
-#include "brave/browser/ui/views/brave_layout_provider.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
-#include "brave/browser/ui/views/frame/split_view/brave_contents_container_outline.h"
-#include "brave/browser/ui/views/frame/split_view/brave_contents_container_view.h"
-#include "brave/browser/ui/views/frame/split_view/brave_multi_contents_view.h"
-#include "brave/browser/ui/views/frame/split_view/brave_multi_contents_view_mini_toolbar.h"
-#include "brave/common/pref_names.h"
+#include "crux/browser/ui/bookmark/bookmark_helper.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/browser/ui/split_view/split_view_features.h"
+#include "crux/browser/ui/views/crux_layout_provider.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/browser/ui/views/frame/split_view/crux_contents_container_outline.h"
+#include "crux/browser/ui/views/frame/split_view/crux_contents_container_view.h"
+#include "crux/browser/ui/views/frame/split_view/crux_multi_contents_view.h"
+#include "crux/browser/ui/views/frame/split_view/crux_multi_contents_view_mini_toolbar.h"
+#include "crux/common/pref_names.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/search/search.h"
 #include "chrome/browser/ui/browser_commands.h"
@@ -46,7 +46,7 @@
 #include "chrome/test/base/ui_test_utils.h"
 #include "components/bookmarks/common/bookmark_bar_visibility_state.h"
 #include "components/bookmarks/common/bookmark_pref_names.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/infobars/content/content_infobar_manager.h"
 #include "components/javascript_dialogs/tab_modal_dialog_manager.h"
 #include "components/permissions/permission_request_manager.h"
@@ -239,33 +239,33 @@ class SplitViewBrowserTest : public InProcessBrowserTest {
         ->horizontal_tab_strip_for_testing();
   }
 
-  BraveBrowserView* brave_browser_view() const {
-    return BraveBrowserView::From(
+  CruxBrowserView* crux_browser_view() const {
+    return CruxBrowserView::From(
         BrowserView::GetBrowserViewForBrowser(browser()));
   }
 
   views::View* split_view_separator() const {
-    return brave_multi_contents_view()->resize_area_for_testing();
+    return crux_multi_contents_view()->resize_area_for_testing();
   }
 
-  BraveMultiContentsView* brave_multi_contents_view() const {
-    return static_cast<BraveMultiContentsView*>(
-        brave_browser_view()->multi_contents_view());
+  CruxMultiContentsView* crux_multi_contents_view() const {
+    return static_cast<CruxMultiContentsView*>(
+        crux_browser_view()->multi_contents_view());
   }
 
-  BraveMultiContentsViewMiniToolbar* active_mini_toolbar() const {
+  CruxMultiContentsViewMiniToolbar* active_mini_toolbar() const {
     auto* contents_container_view =
-        brave_multi_contents_view()->GetActiveContentsContainerView();
-    return BraveMultiContentsViewMiniToolbar::From(
+        crux_multi_contents_view()->GetActiveContentsContainerView();
+    return CruxMultiContentsViewMiniToolbar::From(
         contents_container_view->mini_toolbar());
   }
 
   BrowserFrameView* browser_non_client_frame_view() {
-    return brave_browser_view()->browser_widget()->GetFrameView();
+    return crux_browser_view()->browser_widget()->GetFrameView();
   }
 
   void ToggleVerticalTabStrip() {
-    brave::ToggleVerticalTabStrip(browser());
+    crux::ToggleVerticalTabStrip(browser());
     browser_non_client_frame_view()->DeprecatedLayoutImmediately();
   }
 
@@ -343,10 +343,10 @@ class SplitViewBrowserTest : public InProcessBrowserTest {
   base::test::ScopedFeatureList scoped_features_;
 };
 
-IN_PROC_BROWSER_TEST_F(SplitViewBrowserTest, BraveMultiContentsViewTest) {
+IN_PROC_BROWSER_TEST_F(SplitViewBrowserTest, CruxMultiContentsViewTest) {
   EXPECT_FALSE(split_view_separator()->GetVisible());
 
-  auto* browser_view = brave_browser_view();
+  auto* browser_view = crux_browser_view();
 
   // Remove all infobars to test top container separator visibility.
   // Infobar visibility affects that separator visibility.
@@ -377,26 +377,26 @@ IN_PROC_BROWSER_TEST_F(SplitViewBrowserTest, BraveMultiContentsViewTest) {
             split_view_separator()->GetPreferredSize().width());
 
   // Check corner radius.
-  auto* multi_contents_view = brave_multi_contents_view();
+  auto* multi_contents_view = crux_multi_contents_view();
   ASSERT_TRUE(multi_contents_view);
   auto* start_contents_container_view =
-      static_cast<BraveContentsContainerView*>(
+      static_cast<CruxContentsContainerView*>(
           multi_contents_view->contents_container_views_for_testing()[0]);
-  auto* end_contents_container_view = static_cast<BraveContentsContainerView*>(
+  auto* end_contents_container_view = static_cast<CruxContentsContainerView*>(
       multi_contents_view->contents_container_views_for_testing()[1]);
   ASSERT_TRUE(start_contents_container_view);
   ASSERT_TRUE(end_contents_container_view);
 
   // The capture border has to keep the highest z-order, which
-  // ContentsContainerView::GetChildrenInZOrder() only DCHECKs. Brave inserts
+  // ContentsContainerView::GetChildrenInZOrder() only DCHECKs. Crux inserts
   // the reader mode toolbar ahead of it, so assert the invariant here too.
   EXPECT_EQ(start_contents_container_view->children().back(),
             start_contents_container_view->capture_contents_border_view());
   EXPECT_EQ(end_contents_container_view->children().back(),
             end_contents_container_view->capture_contents_border_view());
 
-  // Brave zeroes kSplitViewContentInset via chromium_src so that
-  // MultiContentsView doesn't add insets — padding is handled by Brave's
+  // Crux zeroes kSplitViewContentInset via chromium_src so that
+  // MultiContentsView doesn't add insets — padding is handled by Crux's
   // rounded corners feature instead. Content panes must fill the full height.
   EXPECT_EQ(0, MultiContentsView::kSplitViewContentInset);
   EXPECT_EQ(multi_contents_view->height(),
@@ -415,12 +415,12 @@ IN_PROC_BROWSER_TEST_F(SplitViewBrowserTest, BraveMultiContentsViewTest) {
   FullscreenController* fullscreen_controller =
       ExclusiveAccessManager::From(browser())->fullscreen_controller();
   fullscreen_controller->set_is_tab_fullscreen_for_testing(true);
-  brave_browser_view()->InvalidateLayout();
+  crux_browser_view()->InvalidateLayout();
   RunScheduledLayouts();
   EXPECT_EQ(gfx::RoundedCornersF(),
             start_contents_web_view->layer()->rounded_corner_radii());
   fullscreen_controller->set_is_tab_fullscreen_for_testing(false);
-  brave_browser_view()->InvalidateLayout();
+  crux_browser_view()->InvalidateLayout();
   RunScheduledLayouts();
 
   // Otherwise each pane is rounded, and the corners meeting the split divider
@@ -439,9 +439,9 @@ IN_PROC_BROWSER_TEST_F(SplitViewBrowserTest, BraveMultiContentsViewTest) {
   EXPECT_EQ(adjacent_edge_radius, end_radii.lower_left());
 
   // Check borders. The new split tab is the active one.
-  using OutlineStyle = BraveContentsContainerOutline::Style;
-  auto outline_style = [](BraveContentsContainerView* container) {
-    return views::AsViewClass<BraveContentsContainerOutline>(
+  using OutlineStyle = CruxContentsContainerOutline::Style;
+  auto outline_style = [](CruxContentsContainerView* container) {
+    return views::AsViewClass<CruxContentsContainerOutline>(
                container->contents_outline_view())
         ->style_for_testing();
   };
@@ -452,13 +452,13 @@ IN_PROC_BROWSER_TEST_F(SplitViewBrowserTest, BraveMultiContentsViewTest) {
 
   // Both panes reserve the same inset although the inactive one strokes
   // thinner, so that activating a pane doesn't shift its contents.
-  EXPECT_EQ(gfx::Insets(BraveContentsContainerOutline::kSplitBorderThickness),
+  EXPECT_EQ(gfx::Insets(CruxContentsContainerOutline::kSplitBorderThickness),
             start_contents_container_view->GetBorder()->GetInsets());
-  EXPECT_EQ(gfx::Insets(BraveContentsContainerOutline::kSplitBorderThickness),
+  EXPECT_EQ(gfx::Insets(CruxContentsContainerOutline::kSplitBorderThickness),
             end_contents_container_view->GetBorder()->GetInsets());
-  EXPECT_LT(BraveContentsContainerOutline::GetStrokeThickness(
+  EXPECT_LT(CruxContentsContainerOutline::GetStrokeThickness(
                 OutlineStyle::kSplitInactive),
-            BraveContentsContainerOutline::GetBorderThickness(
+            CruxContentsContainerOutline::GetBorderThickness(
                 OutlineStyle::kSplitInactive));
 
   // The outline clips the mini toolbar to the ring it strokes, so that no
@@ -498,7 +498,7 @@ IN_PROC_BROWSER_TEST_F(SplitViewBrowserTest, BraveMultiContentsViewTest) {
 }
 
 // The resize area's preferred size is recomputed by upstream on every layout
-// change, so check that the divider keeps Brave's thickness across a
+// change, so check that the divider keeps Crux's thickness across a
 // side-by-side -> stacked -> side-by-side round trip.
 IN_PROC_BROWSER_TEST_F(SplitViewBrowserTest, ResizeAreaSizeAfterLayoutChange) {
   NewSplitTab();
@@ -543,16 +543,16 @@ IN_PROC_BROWSER_TEST_F(SplitViewBrowserTest, SelectTabTest) {
 
   // Chromium's mini toolbar should be visible.
   EXPECT_TRUE(
-      brave_multi_contents_view()->mini_toolbar_for_testing(0)->GetVisible());
+      crux_multi_contents_view()->mini_toolbar_for_testing(0)->GetVisible());
   EXPECT_TRUE(
-      brave_multi_contents_view()->mini_toolbar_for_testing(1)->GetVisible());
+      crux_multi_contents_view()->mini_toolbar_for_testing(1)->GetVisible());
 
-  // Load settings page on inactive split tab and check url displays brave
-  // scheme (chrome:// replaced with brave://).
+  // Load settings page on inactive split tab and check url displays crux
+  // scheme (chrome:// replaced with crux://).
   ASSERT_TRUE(
       content::NavigateToURL(browser()->tab_strip_model()->GetWebContentsAt(2),
                              GURL("chrome://settings")));
-  EXPECT_EQ(u"brave://settings", brave_multi_contents_view()
+  EXPECT_EQ(u"crux://settings", crux_multi_contents_view()
                                      ->mini_toolbar_for_testing(0)
                                      ->domain_label_for_testing()
                                      ->GetText());
@@ -615,7 +615,7 @@ IN_PROC_BROWSER_TEST_F(SplitViewBrowserTest, MiniToolbarAlwaysShowDomainTest) {
 }
 
 IN_PROC_BROWSER_TEST_F(SplitViewBrowserTest, MiniToolbarStyleTest) {
-  using ToolbarStyle = BraveMultiContentsViewMiniToolbar::Style;
+  using ToolbarStyle = CruxMultiContentsViewMiniToolbar::Style;
 
   NewSplitTab();
 
@@ -650,11 +650,11 @@ class SplitViewWithRoundedCornersTest : public SplitViewBrowserTest {
 
 IN_PROC_BROWSER_TEST_F(SplitViewWithRoundedCornersTest, ContentsOutlineTest) {
   // The active (non-split) pane draws a subtle 1px outline border via
-  // BraveContentsContainerView::UpdateBorderAndOverlay(). When split view is
+  // CruxContentsContainerView::UpdateBorderAndOverlay(). When split view is
   // active, the pane instead draws a thicker, colored active/inactive split
   // border, so checking the insets distinguishes the two.
   auto has_contents_outline = [](BrowserView* browser_view) {
-    auto* pane = BraveContentsContainerView::From(
+    auto* pane = CruxContentsContainerView::From(
         browser_view->GetActiveContentsContainerView());
     return pane->GetInsets() ==
            gfx::Insets(kRoundedCornersContentsOutlineThickness);
@@ -663,7 +663,7 @@ IN_PROC_BROWSER_TEST_F(SplitViewWithRoundedCornersTest, ContentsOutlineTest) {
   // The insets only report what a style reserves, so also check whether the
   // outline view is actually drawn.
   auto outline_drawn = [](BrowserView* browser_view) {
-    return BraveContentsContainerView::From(
+    return CruxContentsContainerView::From(
                browser_view->GetActiveContentsContainerView())
         ->contents_outline_view()
         ->GetVisible();
@@ -671,8 +671,8 @@ IN_PROC_BROWSER_TEST_F(SplitViewWithRoundedCornersTest, ContentsOutlineTest) {
 
   // Outline if split tab is not active.
   RunScheduledLayouts();
-  EXPECT_TRUE(has_contents_outline(brave_browser_view()));
-  EXPECT_TRUE(outline_drawn(brave_browser_view()));
+  EXPECT_TRUE(has_contents_outline(crux_browser_view()));
+  EXPECT_TRUE(outline_drawn(crux_browser_view()));
 
   chrome::NewSplitTab(browser(), split_tabs::SplitTabLayout::kSideBySide,
                       split_tabs::SplitTabCreatedSource::kToolbarButton);
@@ -681,14 +681,14 @@ IN_PROC_BROWSER_TEST_F(SplitViewWithRoundedCornersTest, ContentsOutlineTest) {
 
   // Split border instead of the subtle outline if split tab is active.
   EXPECT_TRUE(IsActiveTabSplit(tab_strip_model));
-  EXPECT_FALSE(has_contents_outline(brave_browser_view()));
-  EXPECT_TRUE(outline_drawn(brave_browser_view()));
+  EXPECT_FALSE(has_contents_outline(crux_browser_view()));
+  EXPECT_TRUE(outline_drawn(crux_browser_view()));
 
   // Outline if split tab is not active.
   chrome::AddTabAt(browser(), GURL(), -1, /*foreground*/ true);
   EXPECT_FALSE(IsActiveTabSplit(tab_strip_model));
-  EXPECT_TRUE(has_contents_outline(brave_browser_view()));
-  EXPECT_TRUE(outline_drawn(brave_browser_view()));
+  EXPECT_TRUE(has_contents_outline(crux_browser_view()));
+  EXPECT_TRUE(outline_drawn(crux_browser_view()));
 
   // Turn off the rounded corners.
   browser()->GetProfile()->GetPrefs()->SetBoolean(kWebViewRoundedCorners,
@@ -696,33 +696,33 @@ IN_PROC_BROWSER_TEST_F(SplitViewWithRoundedCornersTest, ContentsOutlineTest) {
 
   // Outline should be gone.
   RunScheduledLayouts();
-  EXPECT_FALSE(has_contents_outline(brave_browser_view()));
-  EXPECT_FALSE(outline_drawn(brave_browser_view()));
+  EXPECT_FALSE(has_contents_outline(crux_browser_view()));
+  EXPECT_FALSE(outline_drawn(crux_browser_view()));
 
   // Split view turns the rounded corners back on regardless of the pref, so
   // the split border is unaffected.
   browser()->tab_strip_model()->ActivateTabAt(0);
   EXPECT_TRUE(IsActiveTabSplit(tab_strip_model));
-  EXPECT_FALSE(has_contents_outline(brave_browser_view()));
-  EXPECT_TRUE(outline_drawn(brave_browser_view()));
+  EXPECT_FALSE(has_contents_outline(crux_browser_view()));
+  EXPECT_TRUE(outline_drawn(crux_browser_view()));
 
   // Turn on the rounded corners.
   browser()->GetProfile()->GetPrefs()->SetBoolean(kWebViewRoundedCorners, true);
 
   // Still don't have outline as split view is active.
-  EXPECT_FALSE(has_contents_outline(brave_browser_view()));
+  EXPECT_FALSE(has_contents_outline(crux_browser_view()));
 
   // Have outline when split view is not active.
   browser()->tab_strip_model()->ActivateTabAt(2);
   EXPECT_FALSE(IsActiveTabSplit(tab_strip_model));
-  EXPECT_TRUE(has_contents_outline(brave_browser_view()));
+  EXPECT_TRUE(has_contents_outline(crux_browser_view()));
 }
 
 // Test multi contents view's rounded corners with fullscreen state w/o split
 // view.
 IN_PROC_BROWSER_TEST_F(SplitViewWithRoundedCornersTest,
                        TabFullscreenStateTest) {
-  auto* contents_view = brave_browser_view()->GetContentsView();
+  auto* contents_view = crux_browser_view()->GetContentsView();
 
   // Check it has rounded corners.
   RunScheduledLayouts();
@@ -735,14 +735,14 @@ IN_PROC_BROWSER_TEST_F(SplitViewWithRoundedCornersTest,
 
   // Check rounded corners are cleared in tab fullscreen.
   fullscreen_controller->set_is_tab_fullscreen_for_testing(true);
-  brave_browser_view()->InvalidateLayout();
+  crux_browser_view()->InvalidateLayout();
   RunScheduledLayouts();
   EXPECT_EQ(contents_view->layer()->rounded_corner_radii(),
             gfx::RoundedCornersF());
 
   // Check it has rounded corners again.
   fullscreen_controller->set_is_tab_fullscreen_for_testing(false);
-  brave_browser_view()->InvalidateLayout();
+  crux_browser_view()->InvalidateLayout();
   RunScheduledLayouts();
   EXPECT_EQ(contents_view->layer()->rounded_corner_radii(), border_radius);
 }
@@ -781,7 +781,7 @@ IN_PROC_BROWSER_TEST_F(SplitViewWithRoundedCornersTest,
 }
 
 IN_PROC_BROWSER_TEST_F(SplitViewBrowserTest, SplitTabInsetsTest) {
-  brave::ToggleVerticalTabStrip(browser());
+  crux::ToggleVerticalTabStrip(browser());
 
   auto* tab_strip_model = browser()->tab_strip_model();
   tab_strip_model->SetTabPinned(0, true);
@@ -844,7 +844,7 @@ IN_PROC_BROWSER_TEST_F(SplitViewBrowserTest, SplitTabInsetsTest) {
   EXPECT_TRUE(IsSplitTabAt(4));
 
   // vertical tab off.
-  brave::ToggleVerticalTabStrip(browser());
+  crux::ToggleVerticalTabStrip(browser());
 
   chrome::AddTabAt(browser(), GURL(), -1, /*foreground*/ true);
   EXPECT_EQ(5, tab_strip()->GetActiveIndex());
@@ -869,7 +869,7 @@ IN_PROC_BROWSER_TEST_F(SplitViewBrowserTest, SplitViewWithPinnedTabTest) {
   NewSplitTab();
   EXPECT_EQ(2, tab_strip_model->active_index());
 
-  brave::ToggleVerticalTabStrip(browser());
+  crux::ToggleVerticalTabStrip(browser());
   chrome::AddTabAt(browser(), GURL(), -1, /*foreground*/ true);
   EXPECT_EQ(3, tab_strip_model->active_index());
   NewSplitTab();

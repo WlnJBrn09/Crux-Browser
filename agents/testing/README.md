@@ -1,6 +1,6 @@
 # Skill-eval harness
 
-A Brave port of chromium's `//agents/testing/` promptfoo harness, retargeted at
+A Crux port of chromium's `//agents/testing/` promptfoo harness, retargeted at
 **Claude Code** (our skills use Claude Code-only frontmatter and are not
 runnable under gemini-cli). It's a characterization/regression suite for skills:
 a fixed fixture + fixed task → an expected _structural_ outcome, so weakening a
@@ -32,7 +32,7 @@ agents/
 
 ## Running
 
-From the repo root (`src/brave`):
+From the repo root (`src/crux`):
 
 ```bash
 # Run every discovered eval

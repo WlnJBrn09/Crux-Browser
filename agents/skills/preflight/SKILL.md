@@ -12,8 +12,8 @@ Execute each step sequentially and stop immediately if any step fails.
 
 ## Arguments
 
-- **`all`** — Run all test suites (brave_browser_tests, brave_unit_tests,
-  brave_component_unittests) without filters, instead of only running tests
+- **`all`** — Run all test suites (crux_browser_tests, crux_unit_tests,
+  crux_component_unittests) without filters, instead of only running tests
   affected by the change. Usage: `/preflight all`
 
 ## Current State
@@ -66,9 +66,9 @@ README.md or confirm with the user which build arguments or technique to use.
 
 **If the `all` argument was provided:** Run all test suites without filters:
 
-- `pnpm run test brave_browser_tests`
-- `pnpm run test brave_unit_tests`
-- `pnpm run test brave_component_unittests`
+- `pnpm run test crux_browser_tests`
+- `pnpm run test crux_unit_tests`
+- `pnpm run test crux_component_unittests`
 - `pnpm run test-unit`
 
 **Otherwise (default):** Determine which test suites are affected by the changes
@@ -79,9 +79,9 @@ identify the corresponding test suites and relevant test filters.
 
 where test suite is any of:
 
-- brave_components_unittests (C++ unit tests in brave/components)
-- brave_unit_tests (C++ unit tests anywhere else in brave/)
-- brave_browser_tests
+- crux_components_unittests (C++ unit tests in crux/components)
+- crux_unit_tests (C++ unit tests anywhere else in crux/)
+- crux_browser_tests
 - chromium_unit_tests (Chromium C++ unit tests in src/)
 - browser_tests (Chromium browser tests in src/)
 

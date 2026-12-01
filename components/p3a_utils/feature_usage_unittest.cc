@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
 
-#include "brave/components/p3a_utils/feature_usage.h"
+#include "crux/components/p3a_utils/feature_usage.h"
 
 #include "base/test/metrics/histogram_tester.h"
 #include "components/prefs/testing_pref_service.h"
@@ -11,17 +11,17 @@
 
 namespace p3a_utils {
 
-constexpr char kFirstUsagePrefName[] = "brave.feature_usage.first_use";
-constexpr char kLastUsagePrefName[] = "brave.feature_usage.last_use";
-constexpr char kUsedSecondDayPrefName[] = "brave.feature_usage.used_second_day";
-constexpr char kDaysInMonthPrefName[] = "brave.feature_usage.days_in_month";
-constexpr char kDaysInWeekPrefName[] = "brave.feature_usage.days_in_week";
+constexpr char kFirstUsagePrefName[] = "crux.feature_usage.first_use";
+constexpr char kLastUsagePrefName[] = "crux.feature_usage.last_use";
+constexpr char kUsedSecondDayPrefName[] = "crux.feature_usage.used_second_day";
+constexpr char kDaysInMonthPrefName[] = "crux.feature_usage.days_in_month";
+constexpr char kDaysInWeekPrefName[] = "crux.feature_usage.days_in_week";
 
 constexpr char kNewUserReturningHistogramName[] =
-    "Brave.Feature.NewUserReturning";
-constexpr char kDaysInMonthHistogramName[] = "Brave.Feature.DaysInMonth";
-constexpr char kDaysInWeekHistogramName[] = "Brave.Feature.DaysInWeek";
-constexpr char kLastUsageTimeHistogramName[] = "Brave.Feature.LastUsageTime";
+    "Crux.Feature.NewUserReturning";
+constexpr char kDaysInMonthHistogramName[] = "Crux.Feature.DaysInMonth";
+constexpr char kDaysInWeekHistogramName[] = "Crux.Feature.DaysInWeek";
+constexpr char kLastUsageTimeHistogramName[] = "Crux.Feature.LastUsageTime";
 
 class FeatureUsageTest : public testing::Test {
  public:

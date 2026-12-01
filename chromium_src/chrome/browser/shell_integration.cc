@@ -22,22 +22,22 @@
 #if !BUILDFLAG(IS_WIN)
 namespace shell_integration {
 std::u16string GetAppShortcutsSubdirName() {
-  int id = IDS_APP_SHORTCUTS_SUBDIR_NAME_BRAVE_STABLE;
+  int id = IDS_APP_SHORTCUTS_SUBDIR_NAME_CRUX_STABLE;
   switch (chrome::GetChannel()) {
     case version_info::Channel::STABLE:
-      id = IDS_APP_SHORTCUTS_SUBDIR_NAME_BRAVE_STABLE;
+      id = IDS_APP_SHORTCUTS_SUBDIR_NAME_CRUX_STABLE;
       break;
     case version_info::Channel::BETA:
-      id = IDS_APP_SHORTCUTS_SUBDIR_NAME_BRAVE_BETA;
+      id = IDS_APP_SHORTCUTS_SUBDIR_NAME_CRUX_BETA;
       break;
     case version_info::Channel::DEV:
-      id = IDS_APP_SHORTCUTS_SUBDIR_NAME_BRAVE_DEV;
+      id = IDS_APP_SHORTCUTS_SUBDIR_NAME_CRUX_DEV;
       break;
     case version_info::Channel::CANARY:
-      id = IDS_APP_SHORTCUTS_SUBDIR_NAME_BRAVE_NIGHTLY;
+      id = IDS_APP_SHORTCUTS_SUBDIR_NAME_CRUX_NIGHTLY;
       break;
     case version_info::Channel::UNKNOWN:
-      id = IDS_APP_SHORTCUTS_SUBDIR_NAME_BRAVE_DEVELOPMENT;
+      id = IDS_APP_SHORTCUTS_SUBDIR_NAME_CRUX_DEVELOPMENT;
       break;
     default:
       NOTREACHED() << "All possible channels are handled above.";

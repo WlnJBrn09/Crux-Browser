@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/web_discovery/browser/server_config_loader.h"
+#include "crux/components/web_discovery/browser/server_config_loader.h"
 
 #include <memory>
 
@@ -12,9 +12,9 @@
 #include "base/files/scoped_temp_dir.h"
 #include "base/path_service.h"
 #include "base/test/task_environment.h"
-#include "brave/components/constants/brave_paths.h"
-#include "brave/components/web_discovery/browser/util.h"
-#include "brave/components/web_discovery/browser/web_discovery_service.h"
+#include "crux/components/constants/crux_paths.h"
+#include "crux/components/web_discovery/browser/util.h"
+#include "crux/components/web_discovery/browser/web_discovery_service.h"
 #include "components/prefs/testing_pref_service.h"
 #include "services/network/public/cpp/weak_wrapper_shared_url_loader_factory.h"
 #include "services/network/test/test_url_loader_factory.h"
@@ -38,7 +38,7 @@ class WebDiscoveryServerConfigLoaderTest : public testing::Test {
     ASSERT_TRUE(install_dir_.CreateUniqueTempDir());
 
     base::FilePath data_path =
-        base::PathService::CheckedGet(brave::DIR_TEST_DATA)
+        base::PathService::CheckedGet(crux::DIR_TEST_DATA)
             .AppendASCII("web_discovery");
     ASSERT_TRUE(base::ReadFileToString(data_path.AppendASCII("hpn-config.json"),
                                        &hpn_config_contents_));

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/ntp_sponsored_content_data.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/ntp_sponsored_content_data.h"
 
 #include "base/check.h"
 #include "base/containers/fixed_flat_map.h"
@@ -16,15 +16,15 @@
 #include "base/strings/string_util.h"
 #include "base/types/optional_util.h"
 #include "base/uuid.h"
-#include "brave/components/brave_ads/buildflags/buildflags.h"
-#include "brave/components/constants/webui_url_constants.h"
-#include "brave/components/ntp_background_images/browser/url_constants.h"
+#include "crux/components/crux_ads/buildflags/buildflags.h"
+#include "crux/components/constants/webui_url_constants.h"
+#include "crux/components/ntp_background_images/browser/url_constants.h"
 #include "content/public/common/url_constants.h"
 #include "third_party/abseil-cpp/absl/strings/str_format.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
-#include "brave/components/brave_ads/core/public/common/url/url_util.h"
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+#if BUILDFLAG(ENABLE_CRUX_ADS)
+#include "crux/components/crux_ads/core/public/common/url/url_util.h"
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
 
 namespace ntp_background_images {
 
@@ -83,28 +83,28 @@ std::optional<std::string> ToString(WallpaperType wallpaper_type) {
 
 constexpr auto kStringToCampaignTypeMap =
     base::MakeFixedFlatMap<std::string_view,
-                           brave_ads::mojom::NewTabPageAdCampaignType>(
-        {{"free", brave_ads::mojom::NewTabPageAdCampaignType::kFree},
-         {"paid", brave_ads::mojom::NewTabPageAdCampaignType::kPaid},
-         {"barter", brave_ads::mojom::NewTabPageAdCampaignType::kBarter},
-         {"make_good", brave_ads::mojom::NewTabPageAdCampaignType::kMakeGood},
-         {"house", brave_ads::mojom::NewTabPageAdCampaignType::kHouse},
-         {"cause", brave_ads::mojom::NewTabPageAdCampaignType::kCause},
-         {"fixed", brave_ads::mojom::NewTabPageAdCampaignType::kFixed},
-         {"trial", brave_ads::mojom::NewTabPageAdCampaignType::kTrial},
+                           crux_ads::mojom::NewTabPageAdCampaignType>(
+        {{"free", crux_ads::mojom::NewTabPageAdCampaignType::kFree},
+         {"paid", crux_ads::mojom::NewTabPageAdCampaignType::kPaid},
+         {"barter", crux_ads::mojom::NewTabPageAdCampaignType::kBarter},
+         {"make_good", crux_ads::mojom::NewTabPageAdCampaignType::kMakeGood},
+         {"house", crux_ads::mojom::NewTabPageAdCampaignType::kHouse},
+         {"cause", crux_ads::mojom::NewTabPageAdCampaignType::kCause},
+         {"fixed", crux_ads::mojom::NewTabPageAdCampaignType::kFixed},
+         {"trial", crux_ads::mojom::NewTabPageAdCampaignType::kTrial},
          {"preemptive",
-          brave_ads::mojom::NewTabPageAdCampaignType::kPreemptive},
-         {"affiliate", brave_ads::mojom::NewTabPageAdCampaignType::kAffiliate},
-         {"survey", brave_ads::mojom::NewTabPageAdCampaignType::kSurvey},
-         {"product", brave_ads::mojom::NewTabPageAdCampaignType::kProduct}});
+          crux_ads::mojom::NewTabPageAdCampaignType::kPreemptive},
+         {"affiliate", crux_ads::mojom::NewTabPageAdCampaignType::kAffiliate},
+         {"survey", crux_ads::mojom::NewTabPageAdCampaignType::kSurvey},
+         {"product", crux_ads::mojom::NewTabPageAdCampaignType::kProduct}});
 
-brave_ads::mojom::NewTabPageAdCampaignType ParseCampaignType(
+crux_ads::mojom::NewTabPageAdCampaignType ParseCampaignType(
     const std::string& campaign_type) {
   // Campaigns predating this field, or carrying a type this browser version
   // does not yet recognize, are treated as paid.
   return base::OptionalFromPtr(
              base::FindOrNull(kStringToCampaignTypeMap, campaign_type))
-      .value_or(brave_ads::mojom::NewTabPageAdCampaignType::kPaid);
+      .value_or(crux_ads::mojom::NewTabPageAdCampaignType::kPaid);
 }
 
 std::optional<Campaign> MaybeParseCampaign(
@@ -126,19 +126,19 @@ std::optional<Campaign> MaybeParseCampaign(
   }
   campaign.id = *campaign_id;
 
-  campaign.type = brave_ads::mojom::NewTabPageAdCampaignType::kPaid;
+  campaign.type = crux_ads::mojom::NewTabPageAdCampaignType::kPaid;
   if (const std::string* const campaign_type =
           dict.FindString(kCampaignTypeKey)) {
     campaign.type = ParseCampaignType(*campaign_type);
   }
 
-  brave_ads::mojom::NewTabPageAdMetricType metric_type =
-      brave_ads::mojom::NewTabPageAdMetricType::kConfirmation;
+  crux_ads::mojom::NewTabPageAdMetricType metric_type =
+      crux_ads::mojom::NewTabPageAdMetricType::kConfirmation;
   if (const std::string* const metrics = dict.FindString(kCampaignMetricsKey)) {
     if (*metrics == "disabled") {
-      metric_type = brave_ads::mojom::NewTabPageAdMetricType::kDisabled;
+      metric_type = crux_ads::mojom::NewTabPageAdMetricType::kDisabled;
     } else if (*metrics == "confirmation") {
-      metric_type = brave_ads::mojom::NewTabPageAdMetricType::kConfirmation;
+      metric_type = crux_ads::mojom::NewTabPageAdMetricType::kConfirmation;
     }
   }
 
@@ -209,12 +209,12 @@ std::optional<Campaign> MaybeParseCampaign(
         continue;
       }
       creative.logo.destination_url = *target_url;
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
-      if (!brave_ads::ShouldSupportUrl(GURL(creative.logo.destination_url))) {
+#if BUILDFLAG(ENABLE_CRUX_ADS)
+      if (!crux_ads::ShouldSupportUrl(GURL(creative.logo.destination_url))) {
         // Target URL is not supported.
         continue;
       }
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
 
       // Wallpaper.
       const base::DictValue* const wallpaper_dict =
@@ -633,7 +633,7 @@ std::optional<base::DictValue> NTPSponsoredContentData::MaybeGetBackgroundAt(
 }
 
 std::optional<base::DictValue> NTPSponsoredContentData::MaybeGetBackground(
-    const brave_ads::mojom::NewTabPageAdInfo& ad) {
+    const crux_ads::mojom::NewTabPageAdInfo& ad) {
   // Find campaign
   size_t campaign_index = 0;
   for (; campaign_index != campaigns.size(); ++campaign_index) {

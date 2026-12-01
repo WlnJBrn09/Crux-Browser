@@ -8,7 +8,7 @@ from __future__ import annotations
 
 from typing import TYPE_CHECKING
 
-from PB.recipe_modules.brave.hello.properties import InputProperties
+from PB.recipe_modules.crux.hello.properties import InputProperties
 from recipe_api import RecipeApi
 
 if TYPE_CHECKING:

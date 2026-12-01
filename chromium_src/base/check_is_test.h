@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_BASE_CHECK_IS_TEST_H_
-#define BRAVE_CHROMIUM_SRC_BASE_CHECK_IS_TEST_H_
+#ifndef CRUX_CHROMIUM_SRC_BASE_CHECK_IS_TEST_H_
+#define CRUX_CHROMIUM_SRC_BASE_CHECK_IS_TEST_H_
 
 #include <base/check_is_test.h>  // IWYU pragma: export
 
@@ -16,16 +16,16 @@ class PublicKeyWrapper;
 
 namespace base {
 
-enum class TestVendor { kNone, kChromium, kBrave };
+enum class TestVendor { kNone, kChromium, kCrux };
 
 // Returns currently running test vendor. Private interface to allow-list usage.
 class BASE_EXPORT CurrentTestVendor {
  private:
-  FRIEND_TEST_ALL_PREFIXES(CurrentTestVendorTest, IsBrave);
+  FRIEND_TEST_ALL_PREFIXES(CurrentTestVendorTest, IsCrux);
   friend variations::PublicKeyWrapper;
   static TestVendor Get();
 };
 
 }  // namespace base
 
-#endif  // BRAVE_CHROMIUM_SRC_BASE_CHECK_IS_TEST_H_
+#endif  // CRUX_CHROMIUM_SRC_BASE_CHECK_IS_TEST_H_

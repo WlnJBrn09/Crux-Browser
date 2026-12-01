@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/history_embeddings/open_tab_search.h"
+#include "crux/browser/history_embeddings/open_tab_search.h"
 
 #include <cstdint>
 #include <memory>
@@ -17,8 +17,8 @@
 #include "base/task/cancelable_task_tracker.h"
 #include "base/test/test_future.h"
 #include "base/time/time.h"
-#include "brave/components/constants/brave_paths.h"
-#include "brave/components/history_embeddings/test/fake_history_embeddings_search.h"
+#include "crux/components/constants/crux_paths.h"
+#include "crux/components/history_embeddings/test/fake_history_embeddings_search.h"
 #include "chrome/browser/history/history_service_factory.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
@@ -50,7 +50,7 @@ class OpenTabSearchBrowserTest : public InProcessBrowserTest {
   void SetUpOnMainThread() override {
     InProcessBrowserTest::SetUpOnMainThread();
     base::FilePath test_data_dir =
-        base::PathService::CheckedGet(brave::DIR_TEST_DATA);
+        base::PathService::CheckedGet(crux::DIR_TEST_DATA);
     mock_cert_verifier_.mock_cert_verifier()->set_default_result(net::OK);
     https_server_.ServeFilesFromDirectory(test_data_dir);
     host_resolver()->AddRule("*", "127.0.0.1");

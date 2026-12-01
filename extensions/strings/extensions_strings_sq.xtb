@@ -37,7 +37,7 @@
 <translation id="2327492829706409234">Aktivizo aplikacionin</translation>
 <translation id="2350172092385603347">U përdor lokalizimi, por gjuha default_locale nuk ishte e specifikuar në manifest.</translation>
 <translation id="2576842806987913196">Ekziston një skedar CRX me këtë emër.</translation>
-<translation id="8808478386290700967">Dyqani i uebit i Brave</translation>
+<translation id="8808478386290700967">Dyqani i uebit i Crux</translation>
 <translation id="2678063897982469759">Aktivizoje përsëri</translation>
 <translation id="2743583586211388067">Qasja në këtë shtesë është bllokuar sipas politikës së rrezikut të shtesave të organizatës sate.</translation>
 <translation id="2766161002040448006">Pyet një prind</translation>
@@ -75,7 +75,7 @@
 <translation id="471800408830181311">Dështoi të nxjerrë çelësin privat.</translation>
 <translation id="4697713332140986770">Nuk mundi të instalonte paketën sepse një vegël pësoi ndërprerje aksidentale. Provo rifillimin e Crux dhe provo sërish.</translation>
 <translation id="4988792151665380515">Eksportimi i çelësit publik dështoi.</translation>
-<translation id="501057610015570208">Aplikacioni me atributin e manifestimit "kiosk_only" duhet të instalohet në modalitetin "kioskë" të Brave OS Flex</translation>
+<translation id="501057610015570208">Aplikacioni me atributin e manifestimit "kiosk_only" duhet të instalohet në modalitetin "kioskë" të Crux OS Flex</translation>
 <translation id="5026754133087629784">Pamja e uebit: <ph name="WEBVIEW_TAG_NAME"/></translation>
 <translation id="5027562294707732951">Shto një shtesë</translation>
 <translation id="5039804452771397117">Lejo</translation>

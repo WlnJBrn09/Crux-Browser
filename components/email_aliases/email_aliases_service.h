@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_EMAIL_ALIASES_EMAIL_ALIASES_SERVICE_H_
-#define BRAVE_COMPONENTS_EMAIL_ALIASES_EMAIL_ALIASES_SERVICE_H_
+#ifndef CRUX_COMPONENTS_EMAIL_ALIASES_EMAIL_ALIASES_SERVICE_H_
+#define CRUX_COMPONENTS_EMAIL_ALIASES_EMAIL_ALIASES_SERVICE_H_
 
 #include <optional>
 #include <string>
@@ -12,11 +12,11 @@
 
 #include "base/functional/callback.h"
 #include "base/memory/weak_ptr.h"
-#include "brave/components/brave_account/mojom/brave_account.mojom.h"
-#include "brave/components/email_aliases/email_aliases.mojom.h"
-#include "brave/components/email_aliases/email_aliases_auth.h"
-#include "brave/components/email_aliases/email_aliases_endpoints.h"
-#include "brave/components/email_aliases/email_aliases_metrics.h"
+#include "crux/components/crux_account/mojom/crux_account.mojom.h"
+#include "crux/components/email_aliases/email_aliases.mojom.h"
+#include "crux/components/email_aliases/email_aliases_auth.h"
+#include "crux/components/email_aliases/email_aliases_endpoints.h"
+#include "crux/components/email_aliases/email_aliases_metrics.h"
 #include "components/keyed_service/core/keyed_service.h"
 #include "mojo/public/cpp/bindings/pending_receiver.h"
 #include "mojo/public/cpp/bindings/pending_remote.h"
@@ -35,7 +35,7 @@ namespace email_aliases {
 // The EmailAliasesService is responsible for managing the email aliases for a
 // user. It is used to request authentication, generate aliases, update aliases,
 // and delete aliases. Sign-in state is observed via
-// brave_account::mojom::Authentication. The service is
+// crux_account::mojom::Authentication. The service is
 // designed to be used in a multi-profile
 // environment, where each profile has its own EmailAliasesService instance.
 //
@@ -44,8 +44,8 @@ class EmailAliasesService : public KeyedService,
                             public mojom::EmailAliasesService {
  public:
   EmailAliasesService(
-      mojo::PendingRemote<brave_account::mojom::Authentication>
-          brave_account_auth,
+      mojo::PendingRemote<crux_account::mojom::Authentication>
+          crux_account_auth,
       scoped_refptr<network::SharedURLLoaderFactory> url_loader_factory,
       PrefService& pref_service);
   ~EmailAliasesService() override;
@@ -97,8 +97,8 @@ class EmailAliasesService : public KeyedService,
 
  private:
   using TokenResult =
-      base::expected<brave_account::mojom::GetServiceTokenResultPtr,
-                     brave_account::mojom::GetServiceTokenErrorPtr>;
+      base::expected<crux_account::mojom::GetServiceTokenResultPtr,
+                     crux_account::mojom::GetServiceTokenErrorPtr>;
 
   std::string GetAuthEmail() const;
 
@@ -139,7 +139,7 @@ class EmailAliasesService : public KeyedService,
 
   std::optional<EmailAliasesAuth> auth_;
 
-  // URL loader factory used to issue network requests to Brave Accounts.
+  // URL loader factory used to issue network requests to Crux Accounts.
   const scoped_refptr<network::SharedURLLoaderFactory> url_loader_factory_;
 
   const raw_ref<PrefService> pref_service_;
@@ -152,4 +152,4 @@ class EmailAliasesService : public KeyedService,
 
 }  // namespace email_aliases
 
-#endif  // BRAVE_COMPONENTS_EMAIL_ALIASES_EMAIL_ALIASES_SERVICE_H_
+#endif  // CRUX_COMPONENTS_EMAIL_ALIASES_EMAIL_ALIASES_SERVICE_H_

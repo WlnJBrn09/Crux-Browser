@@ -1,13 +1,13 @@
 {
   'configurations': [
     {
-      'browser-type': 'brave',
-      'profile': 'brave-typical-mac',
+      'browser-type': 'crux',
+      'profile': 'crux-typical-mac',
       'extra-browser-args': [
         '--disable-backgrounding-occluded-windows',
 
         // Temporary disabled because of https://github.com/brave/brave-browser/issues/48710
-        '--disable-features=BraveCommands',
+        '--disable-features=CruxCommands',
       ],
       'field-trials': 'no-trials',
       'save-artifacts': true,

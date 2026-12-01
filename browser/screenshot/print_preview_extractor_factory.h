@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_SCREENSHOT_PRINT_PREVIEW_EXTRACTOR_FACTORY_H_
-#define BRAVE_BROWSER_SCREENSHOT_PRINT_PREVIEW_EXTRACTOR_FACTORY_H_
+#ifndef CRUX_BROWSER_SCREENSHOT_PRINT_PREVIEW_EXTRACTOR_FACTORY_H_
+#define CRUX_BROWSER_SCREENSHOT_PRINT_PREVIEW_EXTRACTOR_FACTORY_H_
 
 #include <memory>
 
 #include "base/containers/flat_map.h"
 #include "base/functional/callback_forward.h"
 #include "base/unguessable_token.h"
-#include "brave/browser/screenshot/print_preview_extractor.h"
+#include "crux/browser/screenshot/print_preview_extractor.h"
 #include "printing/buildflags/buildflags.h"
 
 static_assert(BUILDFLAG(ENABLE_PRINT_PREVIEW));
@@ -28,4 +28,4 @@ std::unique_ptr<PrintPreviewExtractor> CreatePrintPreviewExtractor(
 
 }  // namespace screenshot
 
-#endif  // BRAVE_BROWSER_SCREENSHOT_PRINT_PREVIEW_EXTRACTOR_FACTORY_H_
+#endif  // CRUX_BROWSER_SCREENSHOT_PRINT_PREVIEW_EXTRACTOR_FACTORY_H_

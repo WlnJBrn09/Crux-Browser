@@ -4,9 +4,9 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the deps the Brave HID additions need.
+  - description: Add the deps the Crux HID additions need.
     add_literal_to_list:
       target: hid
       list_name: deps
-      literal: brave_browser_ui_hid_deps
-      import: //brave/browser/ui/hid/sources.gni
+      literal: crux_browser_ui_hid_deps
+      import: //crux/browser/ui/hid/sources.gni

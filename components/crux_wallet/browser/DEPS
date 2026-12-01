@@ -1,0 +1,37 @@
+include_rules = [
+  "+crux/components/constants",
+  "+crux/components/version_info",
+  "+crux/net/base",
+  "+components/cbor",
+  "+components/component_updater",
+  "+components/content_settings",
+  "+components/country_codes",
+  "+components/grit/crux_components_strings.h",
+  "+components/keyed_service",
+  "+components/permissions",
+  "+components/pref_registry",
+  "+components/prefs",
+  "+components/regional_capabilities",
+  "+components/sync_preferences/testing_pref_service_syncable.h",
+  "+components/update_client",
+  "+components/value_store",
+  "+crypto",
+  "+services/network/public/cpp",
+  "+services/network/public/mojom",
+  "+services/network/test",
+  "+third_party/blink/public/common",
+  "+third_party/boringssl",
+  "+third_party/re2",
+  "+tools/json_schema_compiler",
+  "+ui/base",
+]
+
+specific_include_rules = {
+  "bip39\\.cc": [
+    "+crux/third_party/bip39wally-core-native/include",
+  ],
+  "scrypt_utils\\.cc": [
+    "+crux/vendor/bat-native-tweetnacl/tweetnacl.h",
+  ],
+}
+

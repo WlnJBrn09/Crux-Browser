@@ -11,7 +11,7 @@ substitutions:
   - description: |
       Override `WebContents::GetShouldDoLearningForTesting()`.
 
-      Brave's `ShouldDoLearning()` also depends on the Windows Recall state,
+      Crux's `ShouldDoLearning()` also depends on the Windows Recall state,
       which tests need to read back without relying on `ShouldDoLearning()`
       itself, since Windows Recall support is what's under test.
     add_to_public:

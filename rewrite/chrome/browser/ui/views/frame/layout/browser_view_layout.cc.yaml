@@ -5,10 +5,10 @@
 
 substitutions:
   - description: |-
-      Replace BrowserViewTabbedLayoutImpl with BraveBrowserViewTabbedLayoutImpl 
+      Replace BrowserViewTabbedLayoutImpl with CruxBrowserViewTabbedLayoutImpl 
 
-      This will create BraveBrowserViewTabbedLayoutImpl in case of TYPE_NORMAL
+      This will create CruxBrowserViewTabbedLayoutImpl in case of TYPE_NORMAL
       browser.
     rename_class:
       class_name: BrowserViewTabbedLayoutImpl
-      rename: BraveBrowserViewTabbedLayoutImpl
+      rename: CruxBrowserViewTabbedLayoutImpl

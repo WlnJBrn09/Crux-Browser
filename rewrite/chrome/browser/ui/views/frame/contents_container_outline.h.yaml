@@ -5,21 +5,21 @@
 
 substitutions:
   - description: |-
-      Friend BraveContentsContainerOutline
+      Friend CruxContentsContainerOutline
 
-      Our subclass overrides OnPaint() to stroke Brave's own outline styles,
+      Our subclass overrides OnPaint() to stroke Crux's own outline styles,
       and needs the observed mini toolbar to decide whether the path detours
       around it.
     add_friend:
       class_name: ContentsContainerOutline
-      friend_type: class BraveContentsContainerOutline
+      friend_type: class CruxContentsContainerOutline
 
   - description: |-
       Let our subclass set the mini toolbar's clip path.
 
       Upstream computes the clip's notch from the toolbar's own rect while
       OnPaint() computes the stroke's notch from the outline's bounds. The two
-      curves only coincide for upstream's thickness, so with Brave's thicknesses
+      curves only coincide for upstream's thickness, so with Crux's thicknesses
       the toolbar's rounded corners poke outside the stroke and the web contents
       show through the sliver. Our override derives both from one path.
     make_virtual:

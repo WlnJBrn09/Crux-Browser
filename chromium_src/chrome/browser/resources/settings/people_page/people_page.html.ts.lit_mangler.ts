@@ -7,7 +7,7 @@ import { mangle } from 'lit_mangler'
 
 // Our getStarted page embeds this element as a flat list of rows, not as
 // its own section, and doesn't support Google sign-in/sync, so the
-// "You and Brave" section title and the sync/Google-services rows don't
+// "You and Crux" section title and the sync/Google-services rows don't
 // belong there.
 mangle((root) => {
   const section = root.querySelector('settings-section')
@@ -35,7 +35,7 @@ mangle((root) => {
   googleServices.remove()
 
   // Replace settings-section with its children, so it doesn't render its own
-  // "You and Brave" section title inside the getStarted page.
+  // "You and Crux" section title inside the getStarted page.
   section.replaceWith(...Array.from(section.childNodes))
 })
 

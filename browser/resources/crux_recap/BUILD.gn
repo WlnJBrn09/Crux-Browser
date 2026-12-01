@@ -1,0 +1,65 @@
+# Copyright (c) 2026 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/common/typescript.gni")
+import("//crux/resources/crux_grit.gni")
+import("//tools/grit/repack.gni")
+import("//ui/webui/resources/tools/generate_grd.gni")
+
+assert(!is_android)
+
+resource_name = "crux_recap"
+
+transpile_web_ui("js_resources") {
+  entry_points = [ [
+        "crux_recap",
+        rebase_path("crux_recap.tsx"),
+      ] ]
+
+  imports_from = [ "//crux/browser/resources/crux_recap/" ]
+
+  resource_name = resource_name
+
+  deps = [ "//crux/components/resources:strings" ]
+}
+
+pack_web_resources("pack_js_resources") {
+  resource_name = resource_name
+  output_dir = target_gen_dir
+  deps = [ ":js_resources" ]
+}
+
+static_grd_path = "$target_gen_dir/${resource_name}_static_resources.grd"
+
+generate_grd("static_resources_grd") {
+  grd_prefix = resource_name + "_static"
+  out_grd = static_grd_path
+  input_files = [ "crux_recap.html" ]
+  input_files_base_dir = rebase_path(".", "//")
+}
+
+crux_grit("pack_static_resources") {
+  source = static_grd_path
+  outputs = [
+    "grit/${resource_name}_static_resources.h",
+    "grit/${resource_name}_static_resources_map.cc",
+    "grit/${resource_name}_static_resources_map.h",
+    "${resource_name}_static_resources.pak",
+  ]
+
+  deps = [ ":static_resources_grd" ]
+}
+
+repack("crux_recap") {
+  sources = [
+    "$target_gen_dir/${resource_name}_generated.pak",
+    "$target_gen_dir/${resource_name}_static_resources.pak",
+  ]
+  output = "$root_gen_dir/crux/browser/resources/crux_recap/${resource_name}_all.pak"
+  deps = [
+    ":pack_js_resources",
+    ":pack_static_resources",
+  ]
+}

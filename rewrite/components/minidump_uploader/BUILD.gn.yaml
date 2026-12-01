@@ -4,16 +4,16 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave minidump uploader java sources.
+  - description: Add the Crux minidump uploader java sources.
     add_literal_to_list:
       target: minidump_uploader_java
       list_name: sources
-      literal: brave_components_minidump_uploader_util_java_sources
-      import: //brave/components/minidump_uploader/sources.gni
+      literal: crux_components_minidump_uploader_util_java_sources
+      import: //crux/components/minidump_uploader/sources.gni
 
-  - description: Add the Brave minidump uploader java deps.
+  - description: Add the Crux minidump uploader java deps.
     add_literal_to_list:
       target: minidump_uploader_java
       list_name: deps
-      literal: brave_components_minidump_uploader_util_java_deps
-      import: //brave/components/minidump_uploader/sources.gni
+      literal: crux_components_minidump_uploader_util_java_deps
+      import: //crux/components/minidump_uploader/sources.gni

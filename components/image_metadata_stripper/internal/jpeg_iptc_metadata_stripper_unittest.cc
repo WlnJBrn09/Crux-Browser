@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/image_metadata_stripper/internal/jpeg_iptc_metadata_stripper.h"
+#include "crux/components/image_metadata_stripper/internal/jpeg_iptc_metadata_stripper.h"
 
 #include <cstdint>
 #include <optional>
@@ -168,11 +168,11 @@ class JpegIptcMetadataStripperTest : public testing::Test {
                                 std::end(kJpegWithFbmd));
   }
 
-  // brave_components_unittests does not register brave::DIR_TEST_DATA (that
+  // crux_components_unittests does not register crux::DIR_TEST_DATA (that
   // comes from chrome's path provider), so resolve via the src root.
   static base::FilePath GetTestDataDir() {
     return base::PathService::CheckedGet(base::DIR_SRC_TEST_DATA_ROOT)
-        .AppendASCII("brave/test/data/image_metadata_stripper");
+        .AppendASCII("crux/test/data/image_metadata_stripper");
   }
 };
 

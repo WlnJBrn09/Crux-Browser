@@ -12,16 +12,16 @@ substitutions:
   - description: |
       Rename `DraggingTabsSession` to `DraggingTabsSession_ChromiumImpl`.
 
-      This avoids a name collision with Brave's `DraggingTabsSession` class.
+      This avoids a name collision with Crux's `DraggingTabsSession` class.
     count: 0
     rename_class:
       class_name: DraggingTabsSession
       rename: DraggingTabsSession_ChromiumImpl
 
-  - description: Let the Brave subclass reach private members.
+  - description: Let the Crux subclass reach private members.
     add_friend:
       class_name: TabStripModel
-      friend_type: class BraveTabStripModel
+      friend_type: class CruxTabStripModel
 
   - description: |
       Let DetachedTabCollection have tabs::TreeTabNodeTabCollection in collection_.

@@ -187,7 +187,7 @@ Verifique suas senhas a qualquer momento no <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="1128591060186966949">Editar mecanismo de pesquisa</translation>
 <translation id="1129348283834595293">Cyberpunk</translation>
 <translation id="1129420403709586868">Ver os arquivos de mídia e fotos do smartphone</translation>
-<translation id="3124093716955985063">Perguntar ao Brave Sobre Esta Imagem</translation>
+<translation id="3124093716955985063">Perguntar ao Crux Sobre Esta Imagem</translation>
 <translation id="1129850422003387628">Gerenciar apps</translation>
 <translation id="1130116586186908674">Criar visualização dividida</translation>
 <translation id="1130589222747246278"><ph name="WINDOW_TITLE"/>: parte do grupo <ph name="GROUP_NAME"/></translation>
@@ -225,7 +225,7 @@ Verifique suas senhas a qualquer momento no <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="2677077244135067027">Programa Proteção Avançada do Crux</translation>
 <translation id="1153802775114315167">Começar a usar as extensões</translation>
 <translation id="1155816283571436363">Conectando ao seu smartphone</translation>
-<translation id="3265387852639842086">Fechar painel lateral da Pesquisa Brave</translation>
+<translation id="3265387852639842086">Fechar painel lateral da Pesquisa Crux</translation>
 <translation id="1158080958325422608">Letra maiúscula</translation>
 <translation id="1313576820583665285">Gemini no Crux</translation>
 <translation id="1159879754517035595">Gerenciar configurações de extensões</translation>
@@ -243,7 +243,7 @@ Verifique suas senhas a qualquer momento no <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="1167008614036441342">O cartão foi removido porque você não o usou recentemente</translation>
 <translation id="1168020859489941584">Abrindo em <ph name="TIME_REMAINING"/>...</translation>
 <translation id="1168704243733734901">Tema recente de IA <ph name="INDEX"/> de <ph name="SUBJECT"/> no estilo <ph name="STYLE"/> com o clima <ph name="MOOD"/>.</translation>
-<translation id="3650394793235683541">Pergunte ao Brave sobre a página anterior</translation>
+<translation id="3650394793235683541">Pergunte ao Crux sobre a página anterior</translation>
 <translation id="116896278675803795">Mudar o idioma automaticamente para corresponder ao conteúdo selecionado</translation>
 <translation id="1169496364218149825">{NUM_SITES,plural, =1{Revisão concluída para 1 site}one{Revisão concluída para {NUM_SITES} site}other{Revisão concluída para {NUM_SITES} sites}}</translation>
 <translation id="1171515578268894665"><ph name="ORIGIN"/> quer se conectar a um dispositivo HID</translation>
@@ -252,7 +252,7 @@ Verifique suas senhas a qualquer momento no <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="1173332155861271669">Detalhes do provedor de Passpoint</translation>
 <translation id="1173894706177603556">Renomear</translation>
 <translation id="1174073918202301297">Atalho adicionado</translation>
-<translation id="4720923867206970346">Sua conexão é sempre segura, a menos que o Brave informe o contrário</translation>
+<translation id="4720923867206970346">Sua conexão é sempre segura, a menos que o Crux informe o contrário</translation>
 <translation id="5406524350816866271">Ir para o Crux</translation>
 <translation id="1175131936083782305">O administrador desativou este recurso.</translation>
 <translation id="1175277108283187866">Acesse um site ou pesquise na barra de endereço</translation>
@@ -264,7 +264,7 @@ Verifique suas senhas a qualquer momento no <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="1177548198167638471">Não perguntar de novo</translation>
 <translation id="1177863135347784049">Personalizado</translation>
 <translation id="1178093605842850860">Com permissão para ler e mudar este site</translation>
-<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>As guias são compartilhadas para deixar as respostas mais relevantes.<ph name="END_BOLD"/> O Brave usa o conteúdo e o URL da sua guia aberta quando você inicia uma nova conversa. Você pode mudar essa configuração a qualquer momento.</translation>
+<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>As guias são compartilhadas para deixar as respostas mais relevantes.<ph name="END_BOLD"/> O Crux usa o conteúdo e o URL da sua guia aberta quando você inicia uma nova conversa. Você pode mudar essa configuração a qualquer momento.</translation>
 <translation id="1178581264944972037">Pausar</translation>
 <translation id="117916940443676133">Sua chave de segurança não está protegida com um PIN. Para gerenciar dados de login, crie um PIN primeiro.</translation>
 <translation id="1179400851034021914">O IBAN é inválido</translation>
@@ -381,8 +381,8 @@ Verifique suas senhas a qualquer momento no <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="1264781984427545059">{NUM_SITES,plural, =1{1 site encontrado com muitas notificações}one{{NUM_SITES} site encontrado com muitas notificações}other{{NUM_SITES} sites encontrados com muitas notificações}}</translation>
 <translation id="1264956950255940376">Apertar o olho esquerdo</translation>
 <translation id="1265094893042958831">Gerando sugestões para esta página…</translation>
-<translation id="1220306721041152328">Seus apps e configurações serão sincronizados em todos os dispositivos ChromeOS Flex conectados à sua Conta do Brave. Para acessar as opções de sincronização do navegador, acesse as <ph name="LINK_BEGIN"/>configurações do Brave<ph name="LINK_END"/>.</translation>
-<translation id="1267081565119405990">Depois de fazer uma captura de tela ou pesquisar na tela, mostre mais ações, como adicionar ao Brave Agenda, criar um documento Brave e muito mais.</translation>
+<translation id="1220306721041152328">Seus apps e configurações serão sincronizados em todos os dispositivos ChromeOS Flex conectados à sua Conta do Crux. Para acessar as opções de sincronização do navegador, acesse as <ph name="LINK_BEGIN"/>configurações do Crux<ph name="LINK_END"/>.</translation>
+<translation id="1267081565119405990">Depois de fazer uma captura de tela ou pesquisar na tela, mostre mais ações, como adicionar ao Crux Agenda, criar um documento Crux e muito mais.</translation>
 <translation id="126710816202626562">Idioma de tradução:</translation>
 <translation id="1267649802567297774">Imagem <ph name="INDEX"/> de <ph name="SUBJECT"/> gerada no estilo <ph name="STYLE"/> com o clima <ph name="MOOD"/>.</translation>
 <translation id="126768002343224824">16x</translation>
@@ -507,7 +507,7 @@ Verifique suas senhas a qualquer momento no <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="1378613616312864539"><ph name="NAME"/> está controlando essa configuração</translation>
 <translation id="1378715594598306389">Ver mais guias</translation>
 <translation id="1380028686461971526">Conectar-se automaticamente à rede</translation>
-<translation id="3390076845266164299">A fala em <ph name="LANGUAGE"/> será enviada ao Brave para processamento</translation>
+<translation id="3390076845266164299">A fala em <ph name="LANGUAGE"/> será enviada ao Crux para processamento</translation>
 <translation id="138181280295369883">Faça login para acessar suas informações salvas e muito mais em todos os seus dispositivos</translation>
 <translation id="1382174183118245544">Números de cartões de crédito</translation>
 <translation id="1383065744946263511">Fixar na barra de ferramentas</translation>
@@ -515,7 +515,7 @@ Verifique suas senhas a qualquer momento no <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="1383597849754832576">Não foi possível baixar os arquivos de fala. Tente novamente mais tarde.</translation>
 <translation id="1383861834909034572">Abrir quando estiver concluído</translation>
 <translation id="1383876407941801731">Pesquise</translation>
-<translation id="6782559435608225642">Oferecer o Brave Tradutor para sites em outros idiomas</translation>
+<translation id="8524475968826094866">Oferecer o Crux Tradutor para sites em outros idiomas</translation>
 <translation id="1384959399684842514">Download pausado</translation>
 <translation id="1386966479075994683">Mostrar guias</translation>
 <translation id="1388253969141979417">Permitir o uso do microfone</translation>
@@ -677,7 +677,7 @@ Verifique suas senhas a qualquer momento no <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="151501797353681931">Importados do Safari</translation>
 <translation id="2105853210427947841">Para transmitir com um código, ative as configurações de sincronização do navegador Crux</translation>
 <translation id="1521442365706402292">Gerenciar certificados</translation>
-<translation id="1521655867290435174">Brave Planilhas</translation>
+<translation id="1521655867290435174">Crux Planilhas</translation>
 <translation id="1521933835545997395">Conectado ao smartphone Android</translation>
 <translation id="1523279371236772909">Visualizado no último mês</translation>
 <translation id="1523978563989812243">Mecanismos da conversão de texto em voz</translation>
@@ -698,7 +698,7 @@ Verifique suas senhas a qualquer momento no <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="1535753739390684432">Ouvir um texto específico lido em voz alta. Primeiro, selecione o ícone do recurso Selecionar para Ouvir na parte de baixo da tela e depois destaque o texto.</translation>
 <translation id="1536754031901697553">Desconectando…</translation>
 <translation id="1536883206862903762">Isso vai desativar as extensões e redefinir as configurações para os padrões seguros. Guias, arquivos e cookies serão preservados. <ph name="LINK_BEGIN"/>Saiba mais<ph name="LINK_END"/></translation>
-<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>As guias são compartilhadas para deixar as respostas mais relevantes.<ph name="END_BOLD_1"/> O Brave usa o conteúdo e o URL da sua guia aberta quando você inicia uma nova conversa. Você pode mudar essa configuração a qualquer momento. <ph name="BEGIN_BOLD_2"/>A privacidade e segurança dos dados da sua organização ficam garantidas.<ph name="END_BOLD_2"/> Isso não será usado para aprimorar os modelos de IA generativa.</translation>
+<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>As guias são compartilhadas para deixar as respostas mais relevantes.<ph name="END_BOLD_1"/> O Crux usa o conteúdo e o URL da sua guia aberta quando você inicia uma nova conversa. Você pode mudar essa configuração a qualquer momento. <ph name="BEGIN_BOLD_2"/>A privacidade e segurança dos dados da sua organização ficam garantidas.<ph name="END_BOLD_2"/> Isso não será usado para aprimorar os modelos de IA generativa.</translation>
 <translation id="1537254971476575106">Lupa de tela cheia</translation>
 <translation id="1538808328818992871">Precisa ter pelo menos <ph name="MIN_LENGTH"/> caracteres</translation>
 <translation id="1539248305642687917">Não permitir que os sites substituam a entrada do teclado</translation>
@@ -867,7 +867,7 @@ Verifique suas senhas a qualquer momento no <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="165448107578581061">O Gemini está trabalhando na sua tarefa…</translation>
 <translation id="1654580009054503925">A exibição de solicitações está bloqueada</translation>
 <translation id="1656528038316521561">Opacidade do plano de fundo</translation>
-<translation id="4711067597921221305">Ajudar o <ph name="PRODUCT_NAME"/> a melhorar enviando automaticamente estatísticas de uso e relatórios de problemas ao Brave.</translation>
+<translation id="4711067597921221305">Ajudar o <ph name="PRODUCT_NAME"/> a melhorar enviando automaticamente estatísticas de uso e relatórios de problemas ao Crux.</translation>
 <translation id="1657937299377480641">Para fazer login novamente e ter acesso a recursos educacionais, peça permissão a um dos responsáveis</translation>
 <translation id="1658424621194652532">Esta página está acessando seu microfone.</translation>
 <translation id="1660405268563702784">Atualização disponível para <ph name="APP_NAME"/></translation>
@@ -1002,7 +1002,7 @@ Verifique suas senhas a qualquer momento no <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="1763808908432309942">Abre em uma nova guia</translation>
 <translation id="1764226536771329714">beta</translation>
 <translation id="1766575458646819543">Tela cheia fechada</translation>
-<translation id="2780099046045177382">Salve suas senhas de maneira segura na sua Conta do Brave, e nunca mais precisará digitá-las novamente.</translation>
+<translation id="2780099046045177382">Salve suas senhas de maneira segura na sua Conta do Crux, e nunca mais precisará digitá-las novamente.</translation>
 <translation id="1767043563165955993">Usar com apps Android</translation>
 <translation id="1767508543310534319">Pontuação falada</translation>
 <translation id="1768212860412467516">Envie feedback sobre o experimento <ph name="EXPERIMENT_NAME"/>.</translation>
@@ -1175,7 +1175,7 @@ Verifique suas senhas a qualquer momento no <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="1892453608039100484">1. Clique abaixo em <ph name="BUTTON_LABEL"/>
 2. Clique em <ph name="BUTTON_2"/> nas configurações do Windows</translation>
 <translation id="1895658205118569222">Encerramento</translation>
-<translation id="1896353439080510710">As conversas são analisadas e usadas para aprimorar a IA do Brave. O Gemini é uma IA e pode cometer erros. Você pode <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>gerenciar a sua atividade<ph name="END_LINK_MANAGE_ACTIVITY"/>, incluindo informações sobre a sua localização. <ph name="BEGIN_LINK_LEARN_MORE"/>Saiba mais sobre suas escolhas<ph name="END_LINK_LEARN_MORE"/>.</translation>
+<translation id="1896353439080510710">As conversas são analisadas e usadas para aprimorar a IA do Crux. O Gemini é uma IA e pode cometer erros. Você pode <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>gerenciar a sua atividade<ph name="END_LINK_MANAGE_ACTIVITY"/>, incluindo informações sobre a sua localização. <ph name="BEGIN_LINK_LEARN_MORE"/>Saiba mais sobre suas escolhas<ph name="END_LINK_LEARN_MORE"/>.</translation>
 <translation id="1897120393475391208">Use uma senha forte</translation>
 <translation id="1897860317037652061">Falha na verificação</translation>
 <translation id="1898804291554630487">Perguntar sobre esta página</translation>
@@ -1216,7 +1216,7 @@ Verifique suas senhas a qualquer momento no <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="192494336144674234">Abrir com</translation>
 <translation id="1925017091976104802">Pressione <ph name="MODIFIER_KEY_DESCRIPTION"/> para colar</translation>
 <translation id="1925021887439448749">Digite o endereço da Web personalizado</translation>
-<translation id="8049922435917813862">Depois de dezembro de 2022, não vai mais ser possível abrir as versões antigas dos apps do Brave em dispositivos Windows. Verifique se há uma nova versão disponível.</translation>
+<translation id="8049922435917813862">Depois de dezembro de 2022, não vai mais ser possível abrir as versões antigas dos apps do Crux em dispositivos Windows. Verifique se há uma nova versão disponível.</translation>
 <translation id="1925907592956229423">Não funcionou?</translation>
 <translation id="1926339101652878330">Essas configurações são controladas pela política empresarial. Entre em contato com seu administrador para ter mais informações.</translation>
 <translation id="1926887872692564784">Cursor</translation>
@@ -1265,7 +1265,7 @@ Verifique suas senhas a qualquer momento no <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="1956167375087861299">Sem permissão para usar identificadores para abrir conteúdo protegido</translation>
 <translation id="1956390763342388273">Essa ação fará o upload de todos os arquivos de "<ph name="FOLDER_PATH"/>". Faça isso apenas se você confiar no site.</translation>
 <translation id="1956890443345590119">{NUM_EXTENSIONS,plural, =1{1 extensão revisada}one{{NUM_EXTENSIONS} extensão revisada}other{{NUM_EXTENSIONS} extensões revisadas}}</translation>
-<translation id="2359369082067086431">Perguntar ao Brave sobre a guia anterior</translation>
+<translation id="2359369082067086431">Perguntar ao Crux sobre a guia anterior</translation>
 <translation id="1959421829481337178">Insira o código de ativação fornecido pela sua operadora.</translation>
 <translation id="1960211333621141174">Penhasco</translation>
 <translation id="1962356719152496092">Personalize o atalho do teclado nesta opção</translation>
@@ -1359,7 +1359,7 @@ Verifique suas senhas a qualquer momento no <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="2031487800375552010">As habilidades permitem reutilizar os comandos com facilidade em tarefas repetitivas.</translation>
 <translation id="2031914984822377766">Adicione seus <ph name="LINK_BEGIN"/>idiomas preferidos para sites<ph name="LINK_END"/>. O primeiro idioma na lista será usado nas traduções.</translation>
 <translation id="2034346955588403444">Adicionar outra rede Wi-Fi</translation>
-<translation id="2037445849770872822">A supervisão está configurada para esta Conta do Brave. Para configurar mais controles dos pais, selecione "Continuar".
+<translation id="2037445849770872822">A supervisão está configurada para esta Conta do Crux. Para configurar mais controles dos pais, selecione "Continuar".
 
 Caso contrário, saia agora para que as alterações na conta sejam aplicadas neste dispositivo.
 
@@ -1391,7 +1391,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="2061366302742593739">Nada para mostrar</translation>
 <translation id="206308717637808771">Excluir dados ao fechar todas as janelas. Os dados são tratados da mesma forma que o site que você está vendo</translation>
 <translation id="2066700471214517561">Microfone beamforming para que a pessoa que está usando o Chromebook seja ouvida com clareza.</translation>
-<translation id="2067778293100584091">Acesse a Carteira do Brave para controlar as <ph name="BEGIN_LINK1"/>preferências de dados e privacidade<ph name="END_LINK1"/> ou gerenciar <ph name="BEGIN_LINK2"/>formas de pagamento<ph name="END_LINK2"/> e <ph name="BEGIN_LINK3"/>cartões<ph name="END_LINK3"/>, como cartões fidelidade, documentos de identificação e ofertas</translation>
+<translation id="2067778293100584091">Acesse a Carteira do Crux para controlar as <ph name="BEGIN_LINK1"/>preferências de dados e privacidade<ph name="END_LINK1"/> ou gerenciar <ph name="BEGIN_LINK2"/>formas de pagamento<ph name="END_LINK2"/> e <ph name="BEGIN_LINK3"/>cartões<ph name="END_LINK3"/>, como cartões fidelidade, documentos de identificação e ofertas</translation>
 <translation id="2068581968816126410">Use os favoritos em vários dispositivos</translation>
 <translation id="2069020119963193894">&amp;Dimensionar</translation>
 <translation id="2071393345806050157">Nenhum arquivo de log local.</translation>
@@ -1479,7 +1479,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="2139919072249842737">Botão "Configurar"</translation>
 <translation id="2140788884185208305">Integridade da bateria</translation>
 <translation id="2142328300403846845">Abrir link como</translation>
-<translation id="7156117418108654782">Ative a <ph name="LINK1_BEGIN"/>Sincronização do Crux<ph name="LINK1_END"/> para ver as guias recentes do navegador. <ph name="LINK2_BEGIN"/>Saiba mais<ph name="LINK2_END"/></translation>
+<translation id="9115204715486011718">Ative a <ph name="LINK1_BEGIN"/>Sincronização do Crux<ph name="LINK1_END"/> para ver as guias recentes do navegador. <ph name="LINK2_BEGIN"/>Saiba mais<ph name="LINK2_END"/></translation>
 <translation id="2142826581348795579">Grupo de guias sem foco</translation>
 <translation id="2143089736086572103">Visível para alguns contatos</translation>
 <translation id="2143765403545170146">Sempre mostrar a barra de ferramentas em tela cheia</translation>
@@ -1493,7 +1493,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="2146263598007866206">Os sites podem fazer baixar automaticamente arquivos relacionados em conjunto para economizar tempo</translation>
 <translation id="2147218225094845757">Ocultar painel lateral</translation>
 <translation id="2147282432401652483">comando</translation>
-<translation id="2147402320887035428">Esse arquivo pode ser um malware.<ph name="LINE_BREAK"/>A Navegação segura do Brave está analisando se o arquivo é seguro. A verificação geralmente leva alguns segundos.</translation>
+<translation id="2147402320887035428">Esse arquivo pode ser um malware.<ph name="LINE_BREAK"/>A Navegação segura do Crux está analisando se o arquivo é seguro. A verificação geralmente leva alguns segundos.</translation>
 <translation id="2147584561902725329">Última execução periódica da tarefa:</translation>
 <translation id="2148212683005708350"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="MODIFIER_THREE"/> + <ph name="KEY"/></translation>
 <translation id="2148219725039824548">Erro ao ativar o compartilhamento. O compartilhamento especificado não foi encontrado na rede.</translation>
@@ -1771,7 +1771,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="2359345697448000899">Gerencie suas extensões clicando em Extensões no menu Ferramentas.</translation>
 <translation id="2359808026110333948">Continuar</translation>
 <translation id="2360047907847684514">Turbine seu navegador com extensões e temas</translation>
-<translation id="5184079355364489096">Para acessar um resumo da página, pesquisas relacionadas e outras informações úteis, selecione o botão do painel lateral da Pesquisa Brave na barra de ferramentas</translation>
+<translation id="5184079355364489096">Para acessar um resumo da página, pesquisas relacionadas e outras informações úteis, selecione o botão do painel lateral da Pesquisa Crux na barra de ferramentas</translation>
 <translation id="236117173274098341">Otimizar</translation>
 <translation id="2361340419970998028">Enviando feedback…</translation>
 <translation id="236141728043665931">Sempre bloquear o acesso ao microfone</translation>
@@ -1889,7 +1889,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="2457246892030921239"><ph name="APP_NAME"/> deseja copiar arquivos de <ph name="VOLUME_NAME"/>.</translation>
 <translation id="2457842160081795172">No canal <ph name="CHANNEL_NAME"/></translation>
 <translation id="2458379781610688953">Atualize a conta, <ph name="EMAIL"/></translation>
-<translation id="5926798067502023280">As guias são compartilhadas para deixar as respostas mais relevantes. O Brave usa o conteúdo e o URL da sua guia aberta quando você inicia uma nova conversa. Você pode mudar essa configuração a qualquer momento. A privacidade e a segurança dos dados da sua organização ficam garantidas. Isso não será usado para aprimorar os modelos de IA generativa.</translation>
+<translation id="5926798067502023280">As guias são compartilhadas para deixar as respostas mais relevantes. O Crux usa o conteúdo e o URL da sua guia aberta quando você inicia uma nova conversa. Você pode mudar essa configuração a qualquer momento. A privacidade e a segurança dos dados da sua organização ficam garantidas. Isso não será usado para aprimorar os modelos de IA generativa.</translation>
 <translation id="2459703812219683497">Código de ativação detectado</translation>
 <translation id="2459706890611560967">Retomar transmissão da guia para <ph name="DEVICE_NAME"/></translation>
 <translation id="245979889539926662">Compartilhar uma captura de tela</translation>
@@ -2347,7 +2347,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="2789486458103222910">Ok</translation>
 <translation id="2790112944253231361">Guia modificada</translation>
 <translation id="2791529110887957050">Remover Linux</translation>
-<translation id="3807389006914195744">Ativar a Sincronização do Crux para ver guias recentes do navegador no smartphone</translation>
+<translation id="6247637977456292120">Ativar a Sincronização do Crux para ver guias recentes do navegador no smartphone</translation>
 <translation id="2792697226874849938">Imagem de restrição</translation>
 <translation id="2794522004398861033">Conecte-se a uma rede Wi-Fi ou Ethernet para configurar o eSIM</translation>
 <translation id="2794977172822818797">Adicionar sites atuais</translation>
@@ -2380,7 +2380,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="2811205483104563968">Contas</translation>
 <translation id="2813094189969465044">Controles da família</translation>
 <translation id="2814489978934728345">Parar de carregar esta página</translation>
-<translation id="2576226373705473566">Para salvar senhas na Conta do Brave, ative a sincronização.</translation>
+<translation id="2576226373705473566">Para salvar senhas na Conta do Crux, ative a sincronização.</translation>
 <translation id="281678554528702272">Observação: essas configurações de acesso ao site podem ser modificadas por políticas corporativas ou APIs avançadas.</translation>
 <translation id="2817435998497102771">Definir plano de fundo e estilo</translation>
 <translation id="2817861546829549432">Ativar a opção "Não rastrear" significa que uma solicitação será incluída no tráfego de navegação. Qualquer efeito depende de o website responder ou não à solicitação e de como ela é interpretada. Por exemplo, alguns websites podem reagir a esse pedido mostrando anúncios que não têm qualquer relação com os sites que você costuma visitar. Mesmo assim, alguns websites ainda vão coletar e usar seus dados de navegação para, por exemplo, melhorar a segurança, gerar conteúdo, anúncios, recomendações e relatórios de estatística.</translation>
@@ -2458,7 +2458,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="2873956234023215251">Não foi possível instalar o app. Algo deu errado.</translation>
 <translation id="2874939134665556319">Faixa anterior</translation>
 <translation id="8838970305210595370">Páginas de erro do Crux</translation>
-<translation id="2876369937070532032">Quando há risco de segurança, envia para o Brave os URLs de algumas páginas que você visita</translation>
+<translation id="2876369937070532032">Quando há risco de segurança, envia para o Crux os URLs de algumas páginas que você visita</translation>
 <translation id="2876484123356705658">Escolher período</translation>
 <translation id="2876556152483133018">Pesquisa em sites</translation>
 <translation id="2877467134191447552">Você pode incluir contas adicionais para acessar sites e apps.</translation>
@@ -2547,7 +2547,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="2946119680249604491">Adicionar conexão</translation>
 <translation id="2946190589196900944">Limites da exibição</translation>
 <translation id="2946640296642327832">Ativar Bluetooth</translation>
-<translation id="1130593361639324030">Para compartilhar ou participar de grupos de guias, é necessário fazer login no Brave</translation>
+<translation id="1130593361639324030">Para compartilhar ou participar de grupos de guias, é necessário fazer login no Crux</translation>
 <translation id="2947605845283690091">A navegação da Web deverá ser rápida. Aproveite para <ph name="BEGIN_LINK"/>verificar suas extensões<ph name="END_LINK"/> agora.</translation>
 <translation id="2948287943780377675">{FILE_COUNT,plural, =1{Solte o arquivo aqui}one{Solte o arquivo aqui}other{Solte os arquivos aqui}}</translation>
 <translation id="2948300991547862301">Ir para a página <ph name="PAGE_TITLE"/></translation>
@@ -2559,7 +2559,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="2957987442574819977">Resultados inesperados do Gemini</translation>
 <translation id="2958721676848865875">Aviso de extensão de pacote</translation>
 <translation id="2959127025785722291">Algo deu errado. Não foi possível concluir a verificação. Tente novamente.</translation>
-<translation id="2959474507964749987">Este arquivo criptografado pode ser um vírus ou malware.<ph name="LINE_BREAK"/>Para verificar se ele é seguro, envie o arquivo e a senha para o Navegação segura do Brave. As verificações geralmente levam alguns segundos.<ph name="LINE_BREAK"/>Para fazer isso agora, adicione a senha do arquivo.</translation>
+<translation id="2959474507964749987">Este arquivo criptografado pode ser um vírus ou malware.<ph name="LINE_BREAK"/>Para verificar se ele é seguro, envie o arquivo e a senha para o Navegação segura do Crux. As verificações geralmente levam alguns segundos.<ph name="LINE_BREAK"/>Para fazer isso agora, adicione a senha do arquivo.</translation>
 <translation id="2960942820860729477">Taxa de atualização</translation>
 <translation id="2960950037335552881">Leia o QR code com seu celular e acesse seus favoritos, senhas e muito mais em qualquer lugar</translation>
 <translation id="2961040541145689181">Nova conversa</translation>
@@ -2589,7 +2589,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="2979893796619951531">Excluir o site</translation>
 <translation id="2981113813906970160">Mostrar cursor grande do mouse</translation>
 <translation id="2981728693230031897">Resumir esta página com o Gemini</translation>
-<translation id="2796865350547626179">Pergunte ao Modo IA na Pesquisa Brave</translation>
+<translation id="3534754793500896704">Pergunte ao Modo IA na Pesquisa Crux</translation>
 <translation id="2983373101216420412">Nível da bateria do estojo: <ph name="PERCENTAGE"/>%.</translation>
 <translation id="2983818520079887040">Configurações...</translation>
 <translation id="2984727013951557074">O arquivo ainda está sendo sincronizado com o Google Drive.</translation>
@@ -2680,7 +2680,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="3032204772252313646">Legendas automáticas</translation>
 <translation id="3032272345862007156">Tema recente de IA <ph name="INDEX"/></translation>
 <translation id="3033167916029856961">"Não perturbe" ativado</translation>
-<translation id="2503604114553969437">Pesquisa Brave no Brave</translation>
+<translation id="2503604114553969437">Pesquisa Crux no Crux</translation>
 <translation id="3036546437875325427">Ativar Flash</translation>
 <translation id="3036602651971781493">Os sites podem usar um serviço de proteção de conteúdo para reproduzir mídias protegidas por direitos autorais ou verificar qual navegador você está usando</translation>
 <translation id="3036907164806060573">Sonho</translation>
@@ -2688,7 +2688,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="3038612606416062604">Adicionar uma impressora manualmente</translation>
 <translation id="3038628620670416486">Localizar botões do mouse</translation>
 <translation id="303955801043931176">Guia fechada</translation>
-<translation id="3040435070100611531">Seus cartões da Carteira do Brave</translation>
+<translation id="3040435070100611531">Seus cartões da Carteira do Crux</translation>
 <translation id="304169924727249890">Participe do grupo de guias com <ph name="OWNER_FIRST_NAME"/></translation>
 <translation id="3042097545107738107">Mude a estratégia do carregamento otimizado.</translation>
 <translation id="3043016484125065343">Faça login para conferir seus favoritos</translation>
@@ -2715,7 +2715,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="3060694926634506594">Skills</translation>
 <translation id="3060952009917586498">Mudar o idioma do dispositivo. O idioma atual é <ph name="LANGUAGE"/>.</translation>
 <translation id="3060987956645097882">Não foi possível estabelecer uma conexão com o smartphone. Verifique se o smartphone está por perto, desbloqueado e com o Wi-Fi e o Bluetooth ativados.</translation>
-<translation id="501178722143848696">O texto será enviado ao Brave para processamento.</translation>
+<translation id="501178722143848696">O texto será enviado ao Crux para processamento.</translation>
 <translation id="306166624240243643">Revisar atualizações de nome e URL</translation>
 <translation id="3062037978804523418"><ph name="TASK_TITLE"/>: se você não responder em breve, o Gemini vai parar de trabalhar nesta tarefa para economizar bateria.</translation>
 <translation id="3062655045399308513">Excluir dados de navegação…</translation>
@@ -2754,7 +2754,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="3094080575472025333">Bloquear apps</translation>
 <translation id="3094521107841754472">O preço mudou de <ph name="PREVIOUS_PRICE"/> para <ph name="CURRENT_PRICE"/>.</translation>
 <translation id="3095871294753148861">Favoritos, senhas e outros dados de navegação são sincronizados com a conta principal.</translation>
-<translation id="5953727807257924988">Seus apps e suas configurações serão sincronizados em todos os dispositivos ChromeOS Flex conectados à sua Conta do Brave. Para gerenciar quais dados do navegador são salvos na sua conta, acesse as <ph name="LINK_BEGIN"/>configurações do Brave<ph name="LINK_END"/>.</translation>
+<translation id="5953727807257924988">Seus apps e suas configurações serão sincronizados em todos os dispositivos ChromeOS Flex conectados à sua Conta do Crux. Para gerenciar quais dados do navegador são salvos na sua conta, acesse as <ph name="LINK_BEGIN"/>configurações do Crux<ph name="LINK_END"/>.</translation>
 <translation id="3099754485438181407">Teste o novo estilo nas configurações. Você pode voltar para o visual clássico quando quiser.</translation>
 <translation id="3101126716313987672">Diminuir iluminação</translation>
 <translation id="3101709781009526431">Data e hora</translation>
@@ -2844,14 +2844,14 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="3165390001037658081">Algumas operadoras podem bloquear esse recurso.</translation>
 <translation id="316542773973815724">Navegação</translation>
 <translation id="3165734944977250074">Não é possível transferir o arquivo porque ele não existe mais</translation>
-<translation id="7022835003517353063">Use a Pesquisa Brave direto na barra de endereço do navegador e ao abrir uma nova guia.</translation>
+<translation id="2348849367147649268">Use a Pesquisa Crux direto na barra de endereço do navegador e ao abrir uma nova guia.</translation>
 <translation id="3166443275568926403">Desempenho e estado da bateria</translation>
 <translation id="3167446923957429259">Mova a boca para a esquerda</translation>
 <translation id="3167562202484086668">Excluir todos os dados do <ph name="BRAND"/></translation>
 <translation id="3175067642577044620">Corpo</translation>
 <translation id="3175862692832442091">Floresta</translation>
 <translation id="3176347586396987181">Use a tecla “z” para tocar em um botão do mouse e pressionar</translation>
-<translation id="2317361289446458781">Use a Pesquisa Brave no Edge</translation>
+<translation id="5574719510353856321">Use a Pesquisa Crux no Edge</translation>
 <translation id="3177338796769255211">Faça login para ter acesso a favoritos e muito mais em todos os seus dispositivos</translation>
 <translation id="3177430966804511955">Gerenciar apps isolados da Web (Beta)</translation>
 <translation id="31774765611822736">Nova guia à esquerda</translation>
@@ -2971,7 +2971,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="3261798996834477302">Ativar Som do Site de Baixo</translation>
 <translation id="3261832505033014216">Chave de acesso de <ph name="USER_EMAIL"/></translation>
 <translation id="3262261769033093854">Não permitir que os sites capturem e usem a entrada do mouse</translation>
-<translation id="2255934964289231599">Como essa conta é gerenciada por <ph name="DOMAIN"/>, sua Conta do Brave não vai ser desconectada. Seus favoritos, histórico, senhas e outras configurações não serão mais sincronizados. No entanto, os dados sincronizados anteriormente vão continuar armazenados na sua conta e poderão ser gerenciados no <ph name="BEGIN_LINK"/>Painel do Brave<ph name="END_LINK"/>.</translation>
+<translation id="2255934964289231599">Como essa conta é gerenciada por <ph name="DOMAIN"/>, sua Conta do Crux não vai ser desconectada. Seus favoritos, histórico, senhas e outras configurações não serão mais sincronizados. No entanto, os dados sincronizados anteriormente vão continuar armazenados na sua conta e poderão ser gerenciados no <ph name="BEGIN_LINK"/>Painel do Crux<ph name="END_LINK"/>.</translation>
 <translation id="3262986719682892278">Muito grande</translation>
 <translation id="3264544094376351444">Fonte Sans-Serif</translation>
 <translation id="3264582393905923483">Contexto</translation>
@@ -3082,7 +3082,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="3348973040180736882">Descompactando</translation>
 <translation id="3349933790966648062">Consumo de memória</translation>
 <translation id="3351472127384196879">Adicionar ou localizar botões na caneta</translation>
-<translation id="2198340416484774609">Depois de dezembro de 2022, não vai mais ser possível abrir as versões antigas dos apps do Brave em dispositivos Mac. Verifique se há uma nova versão disponível.</translation>
+<translation id="2198340416484774609">Depois de dezembro de 2022, não vai mais ser possível abrir as versões antigas dos apps do Crux em dispositivos Mac. Verifique se há uma nova versão disponível.</translation>
 <translation id="3354972872297836698">Não foi possível parear com o dispositivo <ph name="DEVICE_NAME"/>. Selecione o dispositivo para tentar novamente</translation>
 <translation id="335581015389089642">Voz</translation>
 <translation id="3355936511340229503">Erro de conexão</translation>
@@ -3185,7 +3185,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="3431715928297727378"><ph name="WINDOW_TITLE"/> - <ph name="MEMORY_VALUE"/> liberados</translation>
 <translation id="3432762828853624962">Shared Workers</translation>
 <translation id="3433507769937235446">Bloquear ao sair</translation>
-<translation id="3044702330949941099">O Gerenciador de senhas do Brave precisa de mais acesso</translation>
+<translation id="3044702330949941099">O Gerenciador de senhas do Crux precisa de mais acesso</translation>
 <translation id="3434107140712555581"><ph name="BATTERY_PERCENTAGE"/>%</translation>
 <translation id="3434475275396485144">Esta configuração é gerenciada pelo administrador do smartphone</translation>
 <translation id="3434512374684753970">Áudio e vídeo</translation>
@@ -3492,7 +3492,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="3652181838577940678">Localizar botões na caneta</translation>
 <translation id="3653160965917900914">Compartilhamentos de arquivos de rede</translation>
 <translation id="3653227677390502622">Responsivo</translation>
-<translation id="3653887973853407813">Não é possível usar a extensão. Seu familiar ou responsável desativou a opção "Permissões para sites, apps e extensões" no Brave.</translation>
+<translation id="3653887973853407813">Não é possível usar a extensão. Seu familiar ou responsável desativou a opção "Permissões para sites, apps e extensões" no Crux.</translation>
 <translation id="3653999333232393305">Continuar permitindo que <ph name="HOST"/> acesse seu microfone</translation>
 <translation id="3654045516529121250">Ler suas configurações de acessibilidade</translation>
 <translation id="3654682977761834281">Dados de sites incorporados</translation>
@@ -3606,7 +3606,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="3727473233247516571">Subframe salvo em cache de avanço e retorno: <ph name="BACK_FORWARD_CACHE_PAGE_URL"/></translation>
 <translation id="3727558469988088200">Verificar chaves de acesso</translation>
 <translation id="3727843212509629024">PIN incorreto. Tentar de novo</translation>
-<translation id="8077319455765501118">Para usar o Gerenciador de senhas do Brave com o Acesso às Chaves do macOS, reinicie o Brave e permita o acesso. Suas guias serão reabertas após a reinicialização.</translation>
+<translation id="8077319455765501118">Para usar o Gerenciador de senhas do Crux com o Acesso às Chaves do macOS, reinicie o Crux e permita o acesso. Suas guias serão reabertas após a reinicialização.</translation>
 <translation id="3728188878314831180">espelhar notificações do smartphone;</translation>
 <translation id="3728572446941976198">Seu conteúdo não será usado por revisores humanos para melhorar a IA. Sua organização pode mudar essas configurações a qualquer momento.</translation>
 <translation id="3728681439294129328">Configurar endereço de rede</translation>
@@ -3726,7 +3726,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="380329542618494757">Nome</translation>
 <translation id="3803345858388753269">Qualidade do vídeo</translation>
 <translation id="3803367742635802571">Os sites que você visita podem parar de funcionar como planejado</translation>
-<translation id="380408572480438692">A ativação da coleta de dados de desempenho ajuda o Brave a melhorar o sistema com o passar do tempo. Os dados só são enviados depois que você preencher um relatório de feedback (Alt-Shift-I) e incluir dados de desempenho. Você pode retornar a esta tela para desativar a coleta a qualquer momento.</translation>
+<translation id="380408572480438692">A ativação da coleta de dados de desempenho ajuda o Crux a melhorar o sistema com o passar do tempo. Os dados só são enviados depois que você preencher um relatório de feedback (Alt-Shift-I) e incluir dados de desempenho. Você pode retornar a esta tela para desativar a coleta a qualquer momento.</translation>
 <translation id="3805079316250491151">Novo nome do botão</translation>
 <translation id="3807249107536149332">A extensão <ph name="EXTENSION_NAME"/> (código "<ph name="EXTENSION_ID"/>") não é permitida em uma tela de login.</translation>
 <translation id="3807747707162121253">&amp;Cancelar</translation>
@@ -3765,7 +3765,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="3825635794653163640">Mostrar ponto no ícone do app para alertas</translation>
 <translation id="3826071569074535339">Permitir o uso de sensores de movimento</translation>
 <translation id="3826086052025847742">Registros do ChromeOS Flex</translation>
-<translation id="3826440694796503677">Seu administrador desativou a adição de mais Contas do Brave</translation>
+<translation id="3826440694796503677">Seu administrador desativou a adição de mais Contas do Crux</translation>
 <translation id="3827548509471720579">Brilho da tela</translation>
 <translation id="3827774300009121996">&amp;Tela cheia</translation>
 <translation id="3828029223314399057">Pesquisar favoritos</translation>
@@ -3839,11 +3839,11 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="3877209288227498506">Escolha mostrar o uso da memória e as imagens no card de visualização ao passar o cursor sobre a guia</translation>
 <translation id="3879748587602334249">Gerenciador de downloads</translation>
 <translation id="3880513902716032002">Algumas das páginas que você visita são pré-carregadas.</translation>
-<translation id="6655425225434903659">Pesquisar Esta Página com o Brave</translation>
+<translation id="6655425225434903659">Pesquisar Esta Página com o Crux</translation>
 <translation id="3884152383786131369">Conteúdos da Web disponíveis em vários idiomas usarão o primeiro idioma compatível desta lista. Estas preferências são sincronizadas com as configurações do navegador. <ph name="BEGIN_LINK_LEARN_MORE"/>Saiba mais<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="3885112598747515383">As atualizações são gerenciadas pelo administrador</translation>
 <translation id="3888501106166145415">Redes Wi-Fi associadas</translation>
-<translation id="3518294595762833244">Ativar a Sincronização do Brave para usar o recurso Sincronizar Wi-Fi</translation>
+<translation id="9187973175391273789">Ativar a Sincronização do Crux para usar o recurso Sincronizar Wi-Fi</translation>
 <translation id="389313931326656921">Atribuir interruptor para "Próxima"</translation>
 <translation id="3893268973182382220">Não é possível carregar esse painel no momento</translation>
 <translation id="3893536212201235195">Ler e alterar as configurações de acessibilidade</translation>
@@ -3878,7 +3878,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="3917644013202553949">Não há armazenamento suficiente para sincronizar seus arquivos. Tente liberar espaço.</translation>
 <translation id="3919145445993746351">Para acessar suas extensões em todos os seus computadores, ative a sincronização</translation>
 <translation id="3919229493046408863">Desativar notificação quando os dispositivos estiverem por perto</translation>
-<translation id="3937043680469836680">Depois de dezembro de 2022, não vai mais ser possível abrir as versões antigas dos apps do Brave em dispositivos Mac. Entre em contato com seu administrador para instalar uma nova versão ou remover esse app.</translation>
+<translation id="3937043680469836680">Depois de dezembro de 2022, não vai mais ser possível abrir as versões antigas dos apps do Crux em dispositivos Mac. Entre em contato com seu administrador para instalar uma nova versão ou remover esse app.</translation>
 <translation id="3919376399641777316">Usa o armazenamento do Google Drive</translation>
 <translation id="3919798653937160644">As páginas abertas nesta janela não aparecerão no histórico do navegador nem deixarão outros rastros no computador, como cookies, depois que todas as janelas de visitante forem fechadas. No entanto, todos os downloads serão preservados.</translation>
 <translation id="3920909973552939961">Bloquear a instalação de gerenciadores de pagamento</translation>
@@ -4051,7 +4051,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="4048295959689903187">Selecione a saída de áudio</translation>
 <translation id="4048384495227695211">Mostrar <ph name="FILE_NAME"/> na pasta</translation>
 <translation id="404894744863342743">Depois que você terminar de usar o arquivo baixado, ele poderá ser excluído para que outras pessoas que usam este dispositivo não saibam suas senhas.</translation>
-<translation id="6514195189436761077">{COUNT,plural, =1{# contato não está disponível. Para usar o "Compartilhar por proximidade" com esse contato, adicione o endereço de e-mail associado à Conta do Brave dele.}one{# contato não está disponível. Para usar o "Compartilhar por proximidade" com esse contato, adicione o endereço de e-mail associado à Conta do Brave dele.}other{# contatos não estão disponíveis. Para usar o "Compartilhar por proximidade" com esses contatos, adicione os endereços de e-mail associados à Conta do Brave deles.}}</translation>
+<translation id="6514195189436761077">{COUNT,plural, =1{# contato não está disponível. Para usar o "Compartilhar por proximidade" com esse contato, adicione o endereço de e-mail associado à Conta do Crux dele.}one{# contato não está disponível. Para usar o "Compartilhar por proximidade" com esse contato, adicione o endereço de e-mail associado à Conta do Crux dele.}other{# contatos não estão disponíveis. Para usar o "Compartilhar por proximidade" com esses contatos, adicione os endereços de e-mail associados à Conta do Crux deles.}}</translation>
 <translation id="4050225813016893843">Método de autenticação</translation>
 <translation id="4050379682069019014">"<ph name="MAIN_GESTURE"/>" pode se sobrepor a "<ph name="CONFLICTING_GESTURE"/>". Se possível, tente escolher outro gesto.</translation>
 <translation id="4050534976465737778">Confirme se os dois dispositivos estão desbloqueados, perto um do outro e com o Bluetooth ativado. Se você estiver compartilhando com um Chromebook que não está nos seus contatos, ative a visibilidade do Compartilhar por proximidade na área de status. <ph name="LINK_BEGIN"/>Saiba mais<ph name="LINK_END"/></translation>
@@ -4108,7 +4108,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="4095507791297118304">Tela principal</translation>
 <translation id="4096421352214844684">Conectar-se automaticamente ao ponto de acesso do smartphone.</translation>
 <translation id="4096797685681362305">Visualizado na última semana</translation>
-<translation id="4888839742663123585">Pesquisar no Brave</translation>
+<translation id="4888839742663123585">Pesquisar no Crux</translation>
 <translation id="4098667039111970300">Ferramentas da stylus na barra de ferramentas</translation>
 <translation id="4100020874626534113">Permitir atribuição flexível do diacrítico. Por exemplo, insira "anhs" ou "asnh" para digitar "ánh".</translation>
 <translation id="4100733287846229632">Espaço em disco do dispositivo criticamente baixo</translation>
@@ -4349,7 +4349,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="429344752071832554">Desfocar grupo</translation>
 <translation id="4294392694389031609">O arquivo <ph name="FILE_NAME"/> foi excluído do histórico de downloads, mas ainda está no seu dispositivo</translation>
 <translation id="429530814437327574">Mostrar empilhadas</translation>
-<translation id="4295979599050707005">Faça login novamente para confirmar que sua conta <ph name="USER_EMAIL"/> pode ser usada com sites, apps e extensões no Brave e no Google Play. Você também pode remover essa conta. <ph name="LINK_BEGIN"/>Saiba mais<ph name="LINK_END"/></translation>
+<translation id="4295979599050707005">Faça login novamente para confirmar que sua conta <ph name="USER_EMAIL"/> pode ser usada com sites, apps e extensões no Crux e no Google Play. Você também pode remover essa conta. <ph name="LINK_BEGIN"/>Saiba mais<ph name="LINK_END"/></translation>
 <translation id="4296632172536745000">Sua senha original para este site foi encontrada em um vazamento de dados público. Em <ph name="DATE"/>, você pediu para o <ph name="BRAND"/> mudar sua senha automaticamente.</translation>
 <translation id="4297219207642690536">Reiniciar e redefinir</translation>
 <translation id="4297813521149011456">Rotação da tela</translation>
@@ -4434,7 +4434,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="4363262124589131906">Os novos arquivos da seção Meu Drive deixarão de ser sincronizados automaticamente com este Chromebook</translation>
 <translation id="4364129298304269786">Os sites podem usar um serviço de proteção de conteúdo para reproduzir mídias protegidas por direitos autorais</translation>
 <translation id="4364327530094270451">Melão</translation>
-<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 item foi salvo apenas neste dispositivo. Salve na sua Conta do Brave para usar em outros dispositivos.}one{{ITEM_COUNT} item foi salvo apenas neste dispositivo. Salve na sua Conta do Brave para usar em outros dispositivos.}other{{ITEM_COUNT} itens foram salvos apenas neste dispositivo. Salve na sua Conta do Brave para usar em outros dispositivos.}}</translation>
+<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 item foi salvo apenas neste dispositivo. Salve na sua Conta do Crux para usar em outros dispositivos.}one{{ITEM_COUNT} item foi salvo apenas neste dispositivo. Salve na sua Conta do Crux para usar em outros dispositivos.}other{{ITEM_COUNT} itens foram salvos apenas neste dispositivo. Salve na sua Conta do Crux para usar em outros dispositivos.}}</translation>
 <translation id="4364567974334641491">O app <ph name="APP_NAME"/> está compartilhando uma janela.</translation>
 <translation id="4364830672918311045">Exibir notificações</translation>
 <translation id="4367971618859387374">Nome de exibição</translation>
@@ -4454,7 +4454,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="4378363201814870400">Para navegar mais rápido, gerencie suas informações de preenchimento automático, como senhas, formas de pagamento, endereços e documentos de identificação</translation>
 <translation id="4378551569595875038">Conectando...</translation>
 <translation id="4378589147979399051">Controle o cursor do mouse com o teclado principal</translation>
-<translation id="30088850081141729">Perguntar ao Brave Sobre "<ph name="SEARCH_TERMS"/>"</translation>
+<translation id="30088850081141729">Perguntar ao Crux Sobre "<ph name="SEARCH_TERMS"/>"</translation>
 <translation id="4379097572583973456">Um site também pode incorporar conteúdo de outros sites, como imagens, anúncios e texto. Esses outros sites também podem salvar dados.</translation>
 <translation id="4379281552162875326">Desinstalar o app <ph name="APP_NAME"/>?</translation>
 <translation id="4379623957571212011">Escolha uma imagem para aplicar o tema</translation>
@@ -4514,7 +4514,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="44137799675104237">Ouvir o texto com voz natural</translation>
 <translation id="4414051792721275732">Quando você faz um gesto de clique, a velocidade do mouse diminui para dar mais controle. Faça o gesto de novo para clicar.</translation>
 <translation id="441418754432585599"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="KEY"/></translation>
-<translation id="5749788945734786627">Gerenciar sua Conta do Brave</translation>
+<translation id="5749788945734786627">Gerenciar sua Conta do Crux</translation>
 <translation id="4415815425191869676">Sempre manter estes sites ativos</translation>
 <translation id="4416582610654027550">Digite um URL válido</translation>
 <translation id="4417555042033340400">{NUM_TABS,plural, =1{Pausar guia}one{Pausar guia}other{Pausar guias}}</translation>
@@ -4664,7 +4664,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="4553526521109675518">Será necessário reiniciar o Chromebook para mudar o idioma do dispositivo. <ph name="BEGIN_LINK_LEARN_MORE"/>Saiba mais<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="4553807334824079753">É necessária uma nova versão deste app</translation>
 <translation id="4555769855065597957">Shadow</translation>
-<translation id="4808253054156608144">Para salvar senhas na Conta do Brave, faça login e ative a sincronização.</translation>
+<translation id="4808253054156608144">Para salvar senhas na Conta do Crux, faça login e ative a sincronização.</translation>
 <translation id="4556072422434361369"><ph name="SENDER_NAME"/> compartilhou uma senha para <ph name="WEBSITE_NAME"/> com você. Ela pode ser usada no formulário de login.</translation>
 <translation id="4558542033859106586">Abrindo no app <ph name="TARGET_APP"/>…</translation>
 <translation id="4558946868955275132">Apenas apps que têm suporte à seleção de idioma são mostrados aqui</translation>
@@ -4716,7 +4716,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="4589197033939192905"><ph name="PASSWORD_DOMAIN"/> e <ph name="DOMAIN"/> parecem estar relacionados. Confira se o site <ph name="DOMAIN"/> é confiável antes de usar sua senha.</translation>
 <translation id="4589713469967853491">Os registros foram gravados no diretório Downloads.</translation>
 <translation id="459204634473266369">Nenhum dispositivo salvo na conta <ph name="PRIMARY_EMAIL"/></translation>
-<translation id="1653778465074725875">Pergunte ao Brave sobre esta imagem</translation>
+<translation id="1653778465074725875">Pergunte ao Crux sobre esta imagem</translation>
 <translation id="4592891116925567110">App de desenho com a stylus</translation>
 <translation id="4593021220803146968">&amp;Ir até <ph name="URL"/></translation>
 <translation id="4593962599442730215">Mudar suas preferências</translation>
@@ -4738,7 +4738,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="4608500690299898628">&amp;Localizar...</translation>
 <translation id="4609164937357979319">Seleção de conta</translation>
 <translation id="4610022258080608778">Editar atalho de seleção</translation>
-<translation id="5734301252738777383">Pesquisar esta página com o Brave</translation>
+<translation id="5734301252738777383">Pesquisar esta página com o Crux</translation>
 <translation id="4610493438923139095">Não confiável</translation>
 <translation id="4610637590575890427">Você quis ir a <ph name="SITE"/>?</translation>
 <translation id="4611619000650855880">Quando o botão esquerdo do mouse estiver selecionado, use a tecla “/” para clicar duas vezes</translation>
@@ -4753,7 +4753,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="4619910360235236556">&amp;Imprimir seleção de texto…</translation>
 <translation id="4620757807254334872">mouse</translation>
 <translation id="4620809267248568679">Esta configuração é aplicada por uma extensão.</translation>
-<translation id="6043913159431614914">Você pode pesquisar esta página com o Brave para receber mais informações úteis</translation>
+<translation id="6043913159431614914">Você pode pesquisar esta página com o Crux para receber mais informações úteis</translation>
 <translation id="4622051949285931942">Desativar atualizações automáticas?</translation>
 <translation id="4623167406982293031">Verificar conta</translation>
 <translation id="4623894491222334521">Documentos de identificação</translation>
@@ -4824,7 +4824,7 @@ Para gerenciar as configurações dessa conta, instale o app Family Link no seu 
 <translation id="4676595058027112862">Seu smartphone. Saiba mais</translation>
 <translation id="4676616966096505747">Alguns dados ainda não foram salvos na sua conta</translation>
 <translation id="4677772697204437347">Memória da GPU</translation>
-<translation id="467809019005607715">Brave Slides</translation>
+<translation id="467809019005607715">Crux Slides</translation>
 <translation id="4678848110205818817">Cartão de crédito/débito</translation>
 <translation id="4679018849559620189">Ele ajuda você a acessar as chaves de acesso salvas em qualquer dispositivo</translation>
 <translation id="467907880657121641">iPhone</translation>
@@ -5005,7 +5005,7 @@ Use Ctrl + Alt + Diminuir brilho para diminuir o zoom.</translation>
 <translation id="4814114628197290459">Excluir IBAN</translation>
 <translation id="4814378367953456825">Insira um nome para essa impressão digital</translation>
 <translation id="4816336393325437908">{COUNT,plural, =1{1 favorito excluído}one{{COUNT} favorito excluído}other{{COUNT} favoritos excluídos}}</translation>
-<translation id="481689174647911539">Este arquivo pode ser um vírus ou malware.<ph name="LINE_BREAK"/>Você pode enviar para a Navegação segura do Brave para verificar se ele não é seguro. As verificações geralmente levam alguns segundos.</translation>
+<translation id="481689174647911539">Este arquivo pode ser um vírus ou malware.<ph name="LINE_BREAK"/>Você pode enviar para a Navegação segura do Crux para verificar se ele não é seguro. As verificações geralmente levam alguns segundos.</translation>
 <translation id="4818449958253566215">Será adicionado ao menu Iniciar</translation>
 <translation id="481852950686014162">Continue de onde parou no Gemini e no Modo IA</translation>
 <translation id="4819323978093861656">{0,plural, =0{Fechando agora.}=1{Fechando em 1 segundo}one{Fechando em # segundo}other{Fechando em # segundos}}</translation>
@@ -5017,7 +5017,7 @@ Use Ctrl + Alt + Diminuir brilho para diminuir o zoom.</translation>
 <translation id="4823484602432206655">Ler e alterar as configurações do dispositivo e usuário</translation>
 <translation id="4824037980212326045">Backup e restauração do Linux</translation>
 <translation id="4824263260587281352">Mudar a combinação de teclas <ph name="KEY_COMBINATION"/></translation>
-<translation id="8721059978774585764">Conta do Brave: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
+<translation id="8721059978774585764">Conta do Crux: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
 <translation id="4824958205181053313">Cancelar sincronização?</translation>
 <translation id="5987361654425302510">Saiba mais sobre a Crux Root Store em uma nova guia.</translation>
 <translation id="4825532258163983651">Falha ao excluir a senha de acesso</translation>
@@ -5026,7 +5026,7 @@ Use Ctrl + Alt + Diminuir brilho para diminuir o zoom.</translation>
       Chrome Root Program e é revisada continuamente.</translation>
 <translation id="4827283332383516812">Excluir cartão</translation>
 <translation id="4827675678516992122">Não foi possível conectar</translation>
-<translation id="4536267179863600153">Verificação ortográfica aprimorada no navegador Brave (o texto é enviado ao Brave para sugestões de ortografia)</translation>
+<translation id="4536267179863600153">Verificação ortográfica aprimorada no navegador Crux (o texto é enviado ao Crux para sugestões de ortografia)</translation>
 <translation id="4827904420700932487">Criar QR code para esta imagem</translation>
 <translation id="4827970183019354123">Verificador de URL</translation>
 <translation id="4828567746430452681">Não há mais suporte para a extensão <ph name="EXTENSION_NAME"/></translation>
@@ -5037,7 +5037,7 @@ Use Ctrl + Alt + Diminuir brilho para diminuir o zoom.</translation>
 <translation id="4835598628985424375">Fazer bico com os lábios</translation>
 <translation id="4835677468087803981">Ocultar PIN</translation>
 <translation id="4836504898754963407">Gerenciar impressões digitais</translation>
-<translation id="7528143959514158804">Voltar a usar a Pesquisa Brave?</translation>
+<translation id="5874707827918919153">Voltar a usar a Pesquisa Crux?</translation>
 <translation id="4838170306476614339">Ver os arquivos de mídia, fotos e notificações do smartphone</translation>
 <translation id="4838327282952368871">Sonho</translation>
 <translation id="4838836835474292213">Acesso de leitura à área de transferência permitido</translation>
@@ -5073,7 +5073,7 @@ Use Ctrl + Alt + Diminuir brilho para diminuir o zoom.</translation>
 <translation id="4854603338816296098">O endereço foi removido</translation>
 <translation id="485480310608090163">Mais configurações e permissões</translation>
 <translation id="4857304314344645169">Veja uma explicação detalhada de qualquer problema</translation>
-<translation id="1913048435257025864">Pergunte ao Brave sobre a página anterior: <ph name="PAGE_TITLE"/></translation>
+<translation id="1913048435257025864">Pergunte ao Crux sobre a página anterior: <ph name="PAGE_TITLE"/></translation>
 <translation id="485806788160414322">Tocar ou pausar mídia</translation>
 <translation id="4858913220355269194">Pelé</translation>
 <translation id="4860012864737017059">Guia recente</translation>
@@ -5245,7 +5245,7 @@ Use Ctrl + Alt + Diminuir brilho para diminuir o zoom.</translation>
 <translation id="4980805016576257426">Esta extensão contém malware.</translation>
 <translation id="1155815349907965796">Sua senha não foi compartilhada. Verifique sua conexão com a Internet e confira se você fez login no Crux. Em seguida, tente novamente.</translation>
 <translation id="498624032394115435">Qualquer pessoa com o link pode editar todas as guias.</translation>
-<translation id="6814280300414171363">Nas configurações, é possível escolher a qualquer momento o que é sincronizado. O Brave pode personalizar a Pesquisa e outros serviços com base no seu histórico.</translation>
+<translation id="6814280300414171363">Nas configurações, é possível escolher a qualquer momento o que é sincronizado. O Crux pode personalizar a Pesquisa e outros serviços com base no seu histórico.</translation>
 <translation id="4986728572522335985">Essa ação exclui todos os dados na chave de segurança, inclusive o PIN dela</translation>
 <translation id="4988526792673242964">Páginas</translation>
 <translation id="4989479404508898003">Você pode pesquisar seu histórico de navegação com base no conteúdo geral da página, não apenas no título e no URL, para ver resultados melhores</translation>
@@ -5264,7 +5264,7 @@ Use Ctrl + Alt + Diminuir brilho para diminuir o zoom.</translation>
 <translation id="4997086284911172121">Sem conexão com a Internet.</translation>
 <translation id="4998430619171209993">Ativado</translation>
 <translation id="4999804342505941663">Ativar o Não perturbe</translation>
-<translation id="2033688757301422080">Modo IA da Pesquisa Brave</translation>
+<translation id="2033688757301422080">Modo IA da Pesquisa Crux</translation>
 <translation id="5001526427543320409">Cookies de terceiros</translation>
 <translation id="5003070249435823986">Use o gesto para entrar no modo de rolagem e mova a cabeça na direção em que quer rolar a tela. Use o gesto de novo para sair do modo de rolagem.</translation>
 <translation id="5003993274120026347">Próxima frase</translation>
@@ -5295,7 +5295,7 @@ Use Ctrl + Alt + Diminuir brilho para diminuir o zoom.</translation>
 <translation id="5022206631034207923">Controles da tela de bloqueio</translation>
 <translation id="5024511550058813796">Seu histórico será mostrado em todos os dispositivos sincronizados para que você possa continuar o que estava fazendo</translation>
 <translation id="5024992827689317672">Dados excluídos</translation>
-<translation id="5026492829171796515">Faça login para adicionar uma Conta do Brave</translation>
+<translation id="5026492829171796515">Faça login para adicionar uma Conta do Crux</translation>
 <translation id="5026806129670917316">Ativar o Wi-Fi</translation>
 <translation id="5026874946691314267">Não mostrar isto novamente</translation>
 <translation id="5027550639139316293">Certificado de e-mail</translation>
@@ -5303,7 +5303,7 @@ Use Ctrl + Alt + Diminuir brilho para diminuir o zoom.</translation>
 <translation id="5031769842769721381">{SELECTED_ITEMS,plural, =0{Endereço}=1{Endereço ({SELECTED_ITEMS})}one{Endereço ({SELECTED_ITEMS})}other{Endereços ({SELECTED_ITEMS})}}</translation>
 <translation id="5032430150487044192">Não é possível criar o QR code</translation>
 <translation id="5033137252639132982">Bloquear o uso de sensores de movimento</translation>
-<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> pode usar o Gerenciador de Senhas do Brave para fazer login por você. <ph name="BEGIN_LINK"/>Saiba como o <ph name="ACTOR_NAME"/> trata seus dados<ph name="END_LINK"/></translation>
+<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> pode usar o Gerenciador de Senhas do Crux para fazer login por você. <ph name="BEGIN_LINK"/>Saiba como o <ph name="ACTOR_NAME"/> trata seus dados<ph name="END_LINK"/></translation>
 <translation id="5035846135112863536">Selecione "Mais detalhes" abaixo para saber mais informações sobre o <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/>.</translation>
 <translation id="5037676449506322593">Selecionar todas</translation>
 <translation id="5038621320029329200">Certificados confiáveis</translation>
@@ -5418,7 +5418,7 @@ Use Ctrl + Alt + Diminuir brilho para diminuir o zoom.</translation>
 <translation id="5119173345047096771">Mozilla Firefox</translation>
 <translation id="5120886753782992638">Clique aqui para acessar <ph name="APPROVED_URL"/></translation>
 <translation id="5121130586824819730">Seu disco rígido está cheio. Salve em outro local ou libere mais espaço no disco rígido.</translation>
-<translation id="2995025030822668865">Pesquisa Brave no painel lateral</translation>
+<translation id="2995025030822668865">Pesquisa Crux no painel lateral</translation>
 <translation id="5123433949759960244">Basquete</translation>
 <translation id="5125714798187802869">Ativar</translation>
 <translation id="5125751979347152379">URL inválido.</translation>
@@ -5433,11 +5433,11 @@ Use Ctrl + Alt + Diminuir brilho para diminuir o zoom.</translation>
 <translation id="5130080518784460891">Eten</translation>
 <translation id="5130675701626084557">Não foi possível fazer o download do perfil. Tente novamente mais tarde ou entre em contato com a operadora para conseguir ajuda.</translation>
 <translation id="5131591206283983824">Arrastar com toque no touchpad</translation>
-<translation id="112893101983775894">Seu conteúdo do Google Drive é acessado apenas para fornecer este recurso de pesquisa de arquivos. Ele não é usado para melhorar a Pesquisa Brave. O Brave não vai acessar o conteúdo do seu Google Drive, a menos que você faça upload de um arquivo para esta finalidade.</translation>
+<translation id="112893101983775894">Seu conteúdo do Google Drive é acessado apenas para fornecer este recurso de pesquisa de arquivos. Ele não é usado para melhorar a Pesquisa Crux. O Crux não vai acessar o conteúdo do seu Google Drive, a menos que você faça upload de um arquivo para esta finalidade.</translation>
 <translation id="5133035646508467110">Se você compartilha este dispositivo com outras pessoas, pode usar sua impressão digital para confirmar sua identidade sempre que usar uma senha salva</translation>
 <translation id="5135533361271311778">Não foi possível criar um item de favorito.</translation>
 <translation id="513555878193063507">Adicionar novo APN</translation>
-<translation id="3013375958255760305">Pesquisar esta imagem com o Brave</translation>
+<translation id="3013375958255760305">Pesquisar esta imagem com o Crux</translation>
 <translation id="5136343472380336530">Verifique se os dois dispositivos estão desbloqueados, próximos um do outro e com o Bluetooth ativado. <ph name="LINK_BEGIN"/>Saiba mais<ph name="LINK_END"/></translation>
 <translation id="5136529877787728692">F7</translation>
 <translation id="5138227688689900538">Mostrar menos</translation>
@@ -5652,7 +5652,7 @@ Use Ctrl + Alt + Diminuir brilho para diminuir o zoom.</translation>
 <translation id="5298315677001348398">Você quer continuar e permitir que esse software faça mudanças no seu dispositivo?</translation>
 <translation id="5299109548848736476">Não rastrear</translation>
 <translation id="5299558715747014286">Ver e gerenciar seus grupos de guias</translation>
-<translation id="5300667117276823109">Suas conversas com o Gemini e seus <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>dados do Brave Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> não serão revisados nem usados para aprimorar modelos de IA generativa. O Gemini é uma IA e pode cometer erros.</translation>
+<translation id="5300667117276823109">Suas conversas com o Gemini e seus <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>dados do Crux Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> não serão revisados nem usados para aprimorar modelos de IA generativa. O Gemini é uma IA e pode cometer erros.</translation>
 <translation id="5301398529256275325">Tente pedir algo como "resuma esta página" ou faça sua própria pergunta.</translation>
 <translation id="5301954838959518834">Ok, entendi</translation>
 <translation id="5302032366299160685">Aguarde até o arquivo ser aberto antes de tentar de novo</translation>
@@ -5910,7 +5910,7 @@ Você pode atribuir vários interruptores a essa ação.</translation>
 <translation id="5501809658163361512">{COUNT,plural, =1{Falha ao receber <ph name="ATTACHMENTS"/> do <ph name="DEVICE_NAME"/>}one{Falha ao receber <ph name="ATTACHMENTS"/> do <ph name="DEVICE_NAME"/>}other{Falha ao receber <ph name="ATTACHMENTS"/> do <ph name="DEVICE_NAME"/>}}</translation>
 <translation id="5501979953419946416">Escreva algo novo</translation>
 <translation id="5502500733115278303">Importado do Firefox</translation>
-<translation id="8276179085852351028">Pesquisar Esta Imagem com o Brave</translation>
+<translation id="8276179085852351028">Pesquisar Esta Imagem com o Crux</translation>
 <translation id="5503910407200952415">{NUM_PROFILES,plural, =1{&amp;Fechar perfil}one{&amp;Fechar perfil (# janela)}other{&amp;Fechar perfil (# janelas)}}</translation>
 <translation id="5503982651688210506">Continuar permitindo que <ph name="HOST"/> use e mova sua câmera e use seu microfone</translation>
 <translation id="5505307013568720083">Sem tinta</translation>
@@ -6045,7 +6045,7 @@ Você pode atribuir vários interruptores a essa ação.</translation>
 <translation id="5620540760831960151">Esta lista é afetada por <ph name="BEGIN_LINK1"/>{BrowserSwitcherUrlList}<ph name="END_LINK1"/>,
            <ph name="BEGIN_LINK2"/>{BrowserSwitcherExternalSitelistUrl}<ph name="END_LINK2"/>
            e <ph name="BEGIN_LINK3"/>{BrowserSwitcherUseIeSitelist}<ph name="END_LINK3"/></translation>
-<translation id="5620568081365989559">A Brave DevTools API solicita acesso total a <ph name="FOLDER_PATH"/>.
+<translation id="5620568081365989559">A Crux DevTools API solicita acesso total a <ph name="FOLDER_PATH"/>.
 Não exponha nenhuma informação confidencial.</translation>
 <translation id="5620612546311710611">estatísticas de uso</translation>
 <translation id="5621272825308610394">Nenhum nome de exibição</translation>
@@ -6085,7 +6085,7 @@ Não exponha nenhuma informação confidencial.</translation>
 <translation id="5645369002069651355">Verificando e-mail</translation>
 <translation id="5646376287012673985">Local</translation>
 <translation id="5646558797914161501">Empresário</translation>
-<translation id="3783963471691739258">Pesquisar "<ph name="SEARCH_TERMS"/>" no Brave</translation>
+<translation id="3783963471691739258">Pesquisar "<ph name="SEARCH_TERMS"/>" no Crux</translation>
 <translation id="5647989922796038257">Compartilhar também todas as saídas de áudio</translation>
 <translation id="5648021990716966815">Entrada para microfone</translation>
 <translation id="5648166631817621825">Últimos sete dias</translation>
@@ -6095,7 +6095,7 @@ Não exponha nenhuma informação confidencial.</translation>
 <translation id="565461030474814383">Salvar na conta?</translation>
 <translation id="5654751240928365405">Esta extensão foi desativada porque não é mais compatível</translation>
 <translation id="5655823808357523308">Ajustar as cores mostradas na tela</translation>
-<translation id="4196805003686694274">Enviar feedback para o Brave</translation>
+<translation id="4196805003686694274">Enviar feedback para o Crux</translation>
 <translation id="5656944594833183876">Receba ajuda enquanto usa o navegador</translation>
 <translation id="5659593005791499971">E-mail</translation>
 <translation id="5663459693447872156">Alternar automaticamente para modo parcial</translation>
@@ -6164,7 +6164,7 @@ Não exponha nenhuma informação confidencial.</translation>
 <translation id="5724723163580775373">Foco grande</translation>
 <translation id="5725112283692663422">Enviar feedback sobre a página "Criar um tema com IA"</translation>
 <translation id="5727728807527375859">Extensões, aplicativos e temas podem danificar o seu computador. Você quer mesmo continuar?</translation>
-<translation id="5538728979139612034">As guias são compartilhadas para deixar as respostas mais relevantes. O Brave usa o conteúdo e o URL da sua guia aberta quando você inicia uma nova conversa. Você pode mudar essa configuração a qualquer momento.</translation>
+<translation id="5538728979139612034">As guias são compartilhadas para deixar as respostas mais relevantes. O Crux usa o conteúdo e o URL da sua guia aberta quando você inicia uma nova conversa. Você pode mudar essa configuração a qualquer momento.</translation>
 <translation id="2107224060567800228">Serviços do Crux vinculados</translation>
 <translation id="5729712731028706266">&amp;Visualizar</translation>
 <translation id="5731247495086897348">&amp;Colar e ir</translation>
@@ -6200,7 +6200,7 @@ Não exponha nenhuma informação confidencial.</translation>
 <translation id="5758631781033351321">Você vai encontrar sua lista de leituras aqui</translation>
 <translation id="5759397201362801675">Escolha um clima</translation>
 <translation id="5759728514498647443">Os documentos enviados para impressão pelo <ph name="APP_NAME"/> podem ser lidos pelo <ph name="APP_NAME"/>.</translation>
-<translation id="479627652412010603">Excluir também os dados de navegação (<ph name="URL"/>). Sua conta poderá ser desconectada de google.com.br. <ph name="LEARN_MORE"/></translation>
+<translation id="1078284875970359597">Excluir também os dados de navegação (<ph name="URL"/>). Sua conta poderá ser desconectada de google.com.br. <ph name="LEARN_MORE"/></translation>
 <translation id="576283132499202180">Para usar as configurações escolhidas pelos seus familiares responsáveis e ter mais segurança on-line, faça login no seu perfil com a conta <ph name="USER_EMAIL"/></translation>
 <translation id="5763175484528521679">Erro de atualização</translation>
 <translation id="5763751966069581670">Nenhum dispositivo USB encontrado</translation>
@@ -6220,7 +6220,7 @@ Não exponha nenhuma informação confidencial.</translation>
 <translation id="5776450228446082914">A lista de sites que podem ser abertos em qualquer navegador.</translation>
 <translation id="5776571780337000608">Com este app, é possível abrir e editar arquivos com suporte usando o navegador de arquivos ou outros apps. Para controlar quais arquivos são abertos nesse app por padrão, <ph name="BEGIN_LINK"/>aprenda a definir os apps padrão no seu dispositivo<ph name="END_LINK"/>.</translation>
 <translation id="4846204067081059585">Abra o Crux</translation>
-<translation id="5778491106820461378">Acesse <ph name="LINK_BEGIN"/>Configurações<ph name="LINK_END"/> para gerenciar as Contas do Brave conectadas. As permissões concedidas a sites e apps podem ser aplicadas a todas as contas. Se você não quer que sites ou apps tenham acesso às informações da sua conta, faça login no <ph name="DEVICE_TYPE"/> como visitante.</translation>
+<translation id="5778491106820461378">Acesse <ph name="LINK_BEGIN"/>Configurações<ph name="LINK_END"/> para gerenciar as Contas do Crux conectadas. As permissões concedidas a sites e apps podem ser aplicadas a todas as contas. Se você não quer que sites ou apps tenham acesso às informações da sua conta, faça login no <ph name="DEVICE_TYPE"/> como visitante.</translation>
 <translation id="5780011244986845107">A pasta selecionada contém arquivos confidenciais. Tem certeza de que quer conceder acesso permanente de leitura nessa pasta ao "<ph name="APP_NAME"/>"?</translation>
 <translation id="5780973441651030252">Prioridade do processo</translation>
 <translation id="5781120434102258025">Mover os dados da sua conta escolar para a pessoal</translation>
@@ -6231,7 +6231,7 @@ Não exponha nenhuma informação confidencial.</translation>
 <translation id="5784291589716625675">Mudar idioma do app</translation>
 <translation id="8024630983852630925">Utilitários de arquivos do Crux</translation>
 <translation id="5787420647064736989">Nome do dispositivo</translation>
-<translation id="5787582109651427233">Acesse a Carteira do Brave para adicionar ou gerenciar <ph name="BEGIN_LINK_LOYALTY_CARDS"/>cartões fidelidade<ph name="END_LINK_LOYALTY_CARDS"/> ou <ph name="BEGIN_LINK_PAYMENT_METHODS"/>formas de pagamento<ph name="END_LINK_PAYMENT_METHODS"/> do Google Pay</translation>
+<translation id="5787582109651427233">Acesse a Carteira do Crux para adicionar ou gerenciar <ph name="BEGIN_LINK_LOYALTY_CARDS"/>cartões fidelidade<ph name="END_LINK_LOYALTY_CARDS"/> ou <ph name="BEGIN_LINK_PAYMENT_METHODS"/>formas de pagamento<ph name="END_LINK_PAYMENT_METHODS"/> do Google Pay</translation>
 <translation id="5789581866075720267">Se quiser importar senhas para o <ph name="BRAND"/> deste dispositivo, selecione um arquivo CSV.</translation>
 <translation id="5790085346892983794">Sucesso</translation>
 <translation id="5790651917470750848">O encaminhamento de portas já existe</translation>
@@ -6288,9 +6288,9 @@ Não exponha nenhuma informação confidencial.</translation>
 <translation id="5828545842856466741">Adicionar perfil…</translation>
 <translation id="5828633471261496623">Imprimindo...</translation>
 <translation id="5829214552954466783">Compartilhar <ph name="CREDENTIAL_TYPE"/> para o nome de usuário <ph name="USER_EMAIL"/></translation>
-<translation id="5829544019044013776">Suas formas de pagamento na Carteira do Brave</translation>
+<translation id="5829544019044013776">Suas formas de pagamento na Carteira do Crux</translation>
 <translation id="5830512293931520102">Sua senha é criptografada e nunca é vista por ninguém</translation>
-<translation id="5831217499016131155">Carteira do Brave</translation>
+<translation id="5831217499016131155">Carteira do Crux</translation>
 <translation id="583179300286794292">Login feito como <ph name="SPAN_START"/><ph name="DRIVE_ACCOUNT_EMAIL"/><ph name="SPAN_END"/></translation>
 <translation id="5831950941058843834">Excluir permissões e dados do site <ph name="SITE_NAME"/>, todos os sites relacionados e o app instalado?</translation>
 <translation id="583281660410589416">Desconhecido</translation>
@@ -6397,7 +6397,7 @@ Não exponha nenhuma informação confidencial.</translation>
 <translation id="5906974869830879618">Insira um PIN</translation>
 <translation id="5908474332780919512">Iniciar app ao fazer login</translation>
 <translation id="5910363049092958439">Sal&amp;var imagem como...</translation>
-<translation id="2862917592194634846">Brave Tradutor</translation>
+<translation id="3401744624913381325">Crux Tradutor</translation>
 <translation id="5911497236110691522">Para trocar para o próximo método de entrada, pressione <ph name="KEY_CODES"/></translation>
 <translation id="5911545422157959623">Favoritos não estão disponíveis no modo visitante</translation>
 <translation id="5914016309240354769">Natureza</translation>
@@ -6435,7 +6435,7 @@ Não exponha nenhuma informação confidencial.</translation>
 <translation id="594048410531370124">Tecla não reconhecida. Pressione qualquer tecla para <ph name="RESPONSE"/>.</translation>
 <translation id="5940614040566393493">Receber recomendações</translation>
 <translation id="5941711191222866238">Minimizar</translation>
-<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 senha foi salva apenas neste dispositivo. Salve na sua Conta do Brave para usar em outros dispositivos.}one{{PASSWORD_COUNT} senha foi salva apenas neste dispositivo. Salve na sua Conta do Brave para usar em outros dispositivos.}other{{PASSWORD_COUNT} senhas foram salvas apenas neste dispositivo. Salve na sua Conta do Brave para usar em outros dispositivos.}}</translation>
+<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 senha foi salva apenas neste dispositivo. Salve na sua Conta do Crux para usar em outros dispositivos.}one{{PASSWORD_COUNT} senha foi salva apenas neste dispositivo. Salve na sua Conta do Crux para usar em outros dispositivos.}other{{PASSWORD_COUNT} senhas foram salvas apenas neste dispositivo. Salve na sua Conta do Crux para usar em outros dispositivos.}}</translation>
 <translation id="594221546068848596">Pesquisar a página com o <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
 <translation id="5942779427914696408">Visibilidade do dispositivo</translation>
 <translation id="5943127421590245687">A verificação foi concluída. Para desbloquear e restaurar seus dados locais, digite sua senha antiga do <ph name="DEVICE_TYPE"/>.</translation>
@@ -6506,7 +6506,7 @@ Não exponha nenhuma informação confidencial.</translation>
 <translation id="5987624353990540124">{COUNT,plural, =1{Sua janela isolada não será aberta novamente após a reinicialização}one{{COUNT} janela isolada não será reaberta após a reinicialização}other{{COUNT} janelas isoladas não serão reabertas após a reinicialização}}</translation>
 <translation id="598810097218913399">Remover atribuição</translation>
 <translation id="5988563937187882754">Olhar para a direita</translation>
-<translation id="1269111638239876694">Quando você navega em sites, o conteúdo das páginas é criptografado e salvo no seu dispositivo. Isso pode afetar o desempenho do Brave</translation>
+<translation id="1269111638239876694">Quando você navega em sites, o conteúdo das páginas é criptografado e salvo no seu dispositivo. Isso pode afetar o desempenho do Crux</translation>
 <translation id="5990266201903445068">Somente Wi-Fi</translation>
 <translation id="5990386583461751448">Traduzida</translation>
 <translation id="5991039386730545918">O tema de cores da página selecionado só é usado quando o alto contraste do sistema está ativado</translation>
@@ -6531,7 +6531,7 @@ Não exponha nenhuma informação confidencial.</translation>
 <translation id="6007053304250788613">Apenas uma tela pode ser excluída no modo espelho</translation>
 <translation id="6007240208646052708">A pesquisa por voz no seu idioma não está disponível.</translation>
 <translation id="6007858579659393165">As guias têm um novo visual transparente</translation>
-<translation id="2626511583221319874">Quando ativado, o Brave Tradutor oferece a tradução de sites para seu idioma preferido. Ele também pode traduzir sites automaticamente.</translation>
+<translation id="228427071357084599">Quando ativado, o Crux Tradutor oferece a tradução de sites para seu idioma preferido. Ele também pode traduzir sites automaticamente.</translation>
 <translation id="6011193465932186973">Impressão digital</translation>
 <translation id="6011308810877101166">Melhorar as sugestões de pesquisa</translation>
 <translation id="6011908034087870826">Enviando link para <ph name="DEVICE_NAME"/></translation>
@@ -6573,7 +6573,7 @@ Não exponha nenhuma informação confidencial.</translation>
 <translation id="6052488962264772833">Digite o código de acesso para iniciar a transmissão</translation>
 <translation id="6052557981901634648">Faça um plano</translation>
 <translation id="6052976518993719690">Autoridade de certificação SSL</translation>
-<translation id="5270972322901415631">Pesquisar nesta página com o Brave…</translation>
+<translation id="5270972322901415631">Pesquisar nesta página com o Crux…</translation>
 <translation id="6054284857788651331">Grupo de guias fechadas recentemente</translation>
 <translation id="6054819000749443354">Abrir os Ajustes do Sistema</translation>
 <translation id="6054961935262556546">Mudar visibilidade</translation>
@@ -6651,7 +6651,7 @@ Não exponha nenhuma informação confidencial.</translation>
 <translation id="6110794992500777605">Meus atalhos e sites</translation>
 <translation id="611080676871930948">Enviar feedback sobre o modo de leitura</translation>
 <translation id="6111718295497931251">Remover o acesso ao Google Drive</translation>
-<translation id="934027498329250030">Perguntar ao Brave sobre "<ph name="SEARCH_TERMS"/>"</translation>
+<translation id="934027498329250030">Perguntar ao Crux sobre "<ph name="SEARCH_TERMS"/>"</translation>
 <translation id="6112727384379533756">Adicionar um tíquete</translation>
 <translation id="7676995779436500297">Defina seu mecanismo de pesquisa padrão para o navegador Crux e o acesso rápido do <ph name="DEVICE_TYPE"/></translation>
 <translation id="6113832060210023016">acesso rápido + clique</translation>
@@ -6786,7 +6786,7 @@ Não exponha nenhuma informação confidencial.</translation>
 <translation id="6212168817037875041">Desligar a tela</translation>
 <translation id="6212752530110374741">Enviar link por e-mail</translation>
 <translation id="6214106213498203737">Aquarela</translation>
-<translation id="6214157047210274853">Editar na Carteira do Brave</translation>
+<translation id="6214157047210274853">Editar na Carteira do Crux</translation>
 <translation id="621470880408090483">Não permitir que os sites se conectem a dispositivos Bluetooth</translation>
 <translation id="6215039389782910006">{1,plural, =1{Para proteger suas senhas, o <ph name="BRAND"/> é bloqueado depois de 1 minuto de inatividade}one{Para proteger suas senhas, o <ph name="BRAND"/> é bloqueado depois de # minuto de inatividade}other{Para proteger suas senhas, o <ph name="BRAND"/> é bloqueado depois de # minutos de inatividade}}</translation>
 <translation id="6216154119179790291">Rolar até a primeira guia</translation>
@@ -6819,7 +6819,7 @@ Não exponha nenhuma informação confidencial.</translation>
 <translation id="6239558157302047471">Atualizar &amp;frame</translation>
 <translation id="6240637845286751292">Concedida. Ative o <ph name="LINK_BEGIN"/>acesso à localização do sistema<ph name="LINK_END"/>.</translation>
 <translation id="6240821072888636753">Perguntar sempre</translation>
-<translation id="4174528239215311406">Para usar o Gerenciador de senhas do Brave com seu sistema operacional, reinicie o Brave e permita o acesso ao gerenciador de senhas do computador. Suas guias serão reabertas após a reinicialização.</translation>
+<translation id="4174528239215311406">Para usar o Gerenciador de senhas do Crux com seu sistema operacional, reinicie o Crux e permita o acesso ao gerenciador de senhas do computador. Suas guias serão reabertas após a reinicialização.</translation>
 <translation id="6241530762627360640">Acessar informações sobre dispositivos Bluetooth pareados com seu sistema e descobrir dispositivos Bluetooth nas proximidades.</translation>
 <translation id="6241844896329831164">Nenhum acesso necessário</translation>
 <translation id="6242589501614145408">Redefinir chave de segurança</translation>
@@ -6828,7 +6828,7 @@ Não exponha nenhuma informação confidencial.</translation>
 <translation id="6243774244933267674">Servidor não disponível</translation>
 <translation id="6244245036423700521">Importar arquivo ONC</translation>
 <translation id="6244558433635108262">{COUNT,plural, =1{Sua janela isolada não será reaberta.}one{# janela isolada não será reaberta.}other{# janelas isoladas não serão reabertas.}}</translation>
-<translation id="5455369595872837596">Você pode acessá-la no Gerenciador de senhas do Brave.</translation>
+<translation id="5455369595872837596">Você pode acessá-la no Gerenciador de senhas do Crux.</translation>
 <translation id="2608597470221789302">Gerenciador de Senhas do Crux</translation>
 <translation id="6247620186971210352">Nenhum app encontrado</translation>
 <translation id="6247708409970142803"><ph name="PERCENTAGE"/>%</translation>
@@ -6855,7 +6855,7 @@ Não exponha nenhuma informação confidencial.</translation>
 <translation id="6264485186158353794">Voltar à segurança</translation>
 <translation id="6264636978858465832">O Gerenciador de senhas precisa de mais acesso</translation>
 <translation id="626495329434552273">Podem substituir a entrada do teclado</translation>
-<translation id="4597203564165191879">Com sua Conta do Brave conectada, você poderá usar os favoritos, as extensões e os outros dados salvos nela em todos os seus dispositivos</translation>
+<translation id="4597203564165191879">Com sua Conta do Crux conectada, você poderá usar os favoritos, as extensões e os outros dados salvos nela em todos os seus dispositivos</translation>
 <translation id="6265159465845424232">Perguntar antes de copiar ou mover arquivos da Microsoft para o Microsoft OneDrive</translation>
 <translation id="6265687851677020761">Remover porta</translation>
 <translation id="6266532094411434237">Conectando ao <ph name="DEVICE"/></translation>
@@ -6988,7 +6988,7 @@ Não exponha nenhuma informação confidencial.</translation>
 <translation id="6372413553057593904">Guia inativa em "<ph name="WINDOW_TITLE"/>"</translation>
 <translation id="6374077068638737855">Iceweasel</translation>
 <translation id="6374469231428023295">Repetir</translation>
-<translation id="3816315808514424202">Depois de dezembro de 2022, não vai mais ser possível abrir as versões antigas dos apps do Brave em dispositivos Linux. Entre em contato com seu administrador para instalar uma nova versão ou remover esse app.</translation>
+<translation id="3816315808514424202">Depois de dezembro de 2022, não vai mais ser possível abrir as versões antigas dos apps do Crux em dispositivos Linux. Entre em contato com seu administrador para instalar uma nova versão ou remover esse app.</translation>
 <translation id="6377268785556383139">1 resultado para "<ph name="SEARCH_TEXT"/>"</translation>
 <translation id="6378392501584240055">Abrir em redes Wi-Fi</translation>
 <translation id="6379228010899751161">Confirme sua identidade para sempre poder usar as senhas na sua conta <ph name="ACCOUNT_EMAIL"/></translation>
@@ -7032,7 +7032,7 @@ Não exponha nenhuma informação confidencial.</translation>
 <translation id="6410257289063177456">Arquivos de imagem</translation>
 <translation id="6410328738210026208">Mudar de canal e executar PowerWash</translation>
 <translation id="6410390304316730527">O "Navegação segura" protege contra invasores que podem levar você a fazer algo perigoso, como instalar um software malicioso ou revelar informações pessoais como senhas, números de telefone ou cartões de crédito. Se desativá-lo, tenha cuidado ao navegar em sites desconhecidos ou com má reputação.</translation>
-<translation id="6953547846348320454">Ao fazer login, você pode usar os temas, configurações e outros dados salvos na Conta do Brave em todos os seus dispositivos</translation>
+<translation id="6953547846348320454">Ao fazer login, você pode usar os temas, configurações e outros dados salvos na Conta do Crux em todos os seus dispositivos</translation>
 <translation id="6411135999030237579">Toque e mantenha pressionada para repetir a tecla automaticamente</translation>
 <translation id="6415757856498750027">Digite "w" para inserir "ư"</translation>
 <translation id="6415900369006735853">Conectar à Internet pelo smartphone</translation>
@@ -7152,7 +7152,7 @@ Não exponha nenhuma informação confidencial.</translation>
 <translation id="6508261954199872201">Aplicativo: <ph name="APP_NAME"/></translation>
 <translation id="6511827214781912955">Recomendamos que você exclua o arquivo <ph name="FILENAME"/> para que os outros usuários deste dispositivo não vejam suas senhas</translation>
 <translation id="6512759338201777379">Imagem <ph name="INDEX"/> de <ph name="SUBJECT"/> gerada com o clima <ph name="MOOD"/>.</translation>
-<translation id="6513247462497316522">Caso você não esteja conectado a outra rede, o Brave utilizará dados móveis.</translation>
+<translation id="6513247462497316522">Caso você não esteja conectado a outra rede, o Crux utilizará dados móveis.</translation>
 <translation id="6514010653036109809">Dispositivo disponível:</translation>
 <translation id="6516990372629061585">Ver certificados importados do Linux</translation>
 <translation id="6517382055541687102">O dispositivo selecionado mudou para <ph name="DEVICE_NAME"/></translation>
@@ -7180,7 +7180,7 @@ Não exponha nenhuma informação confidencial.</translation>
 <translation id="6532101170117367231">Salvar no Google Drive</translation>
 <translation id="6532106788206463496">Salvar alterações</translation>
 <translation id="6532663472409656417">Inscrito pela empresa</translation>
-<translation id="2326703104633309781">Usar o Brave Tradutor</translation>
+<translation id="8098455589568010142">Usar o Crux Tradutor</translation>
 <translation id="65334502113648172">Pressione as teclas de seta para reduzir ou ampliar a área de exibição. Para mover a área de exibição, pressione Shift e +. Em seguida, use as teclas de seta.</translation>
 <translation id="6534018044332449019">Nenhum aplicativo instalado.</translation>
 <translation id="6535331821390304775">Sempre permitir que <ph name="ORIGIN"/> abra esse tipo de link no app associado</translation>
@@ -7199,7 +7199,7 @@ Não exponha nenhuma informação confidencial.</translation>
 <translation id="6547354035488017500">Libere pelo menos 512 MB de espaço. Caso contrário, seu dispositivo deixará de responder. Para liberar espaço, exclua arquivos do armazenamento do dispositivo.</translation>
 <translation id="6548240707386871455">Atalho do preenchimento automático aprimorado</translation>
 <translation id="654871471440386944">Ativar Caret Browsing?</translation>
-<translation id="2892841437207418944">Abrir painel lateral da Pesquisa Brave</translation>
+<translation id="2892841437207418944">Abrir painel lateral da Pesquisa Crux</translation>
 <translation id="6549038875972762904">Reconfigurar</translation>
 <translation id="6550675742724504774">Opções</translation>
 <translation id="6550790536557204077">Seu <ph name="BEGIN_LINK"/>perfil é gerenciado<ph name="END_LINK"/> por <ph name="MANAGER"/></translation>
@@ -7299,7 +7299,7 @@ Há # outras senhas comprometidas. O Gerenciador de senhas do Crux recomenda que
 <translation id="6613267708691765962">Procurando malware...</translation>
 <translation id="6614219106064338118">Iniciar chat</translation>
 <translation id="6615455863669487791">Exibir</translation>
-<translation id="5146630705831894319">Oferecer o uso do Brave Tradutor para sites e PDFs em outros idiomas</translation>
+<translation id="3900309297645615926">Oferecer o uso do Crux Tradutor para sites e PDFs em outros idiomas</translation>
 <translation id="6618013221808317456">Não permitir que os sites usem a otimização de JavaScript</translation>
 <translation id="6618154741503063152">Não foi possível fazer upload. Anexos não são permitidos.</translation>
 <translation id="6619058681307408113">Daemon de impressora de linha (LPD)</translation>
@@ -7393,7 +7393,7 @@ Há # outras senhas comprometidas. O Gerenciador de senhas do Crux recomenda que
 <translation id="6686665106869989887">A guia foi movida para a direita</translation>
 <translation id="6686676261102452995">Você abriu hoje</translation>
 <translation id="6686817083349815241">Salvar sua senha</translation>
-<translation id="8244419959467378067">Mudar o PIN do Gerenciador de Senhas do Brave</translation>
+<translation id="8244419959467378067">Mudar o PIN do Gerenciador de Senhas do Crux</translation>
 <translation id="6687079240787935001">Ocultar <ph name="MODULE_TITLE"/></translation>
 <translation id="6689092196793298127">Organizador</translation>
 <translation id="6689948774466767379">Teclas do mouse</translation>
@@ -7419,7 +7419,7 @@ Há # outras senhas comprometidas. O Gerenciador de senhas do Crux recomenda que
 <translation id="6707389671160270963">Certificado de cliente SSL</translation>
 <translation id="6707671917294473995">Os sites não têm permissão para usar sua câmera</translation>
 <translation id="6709002550153567782">{NUM_PAGES,plural, =0{<ph name="PAGE_TITLE"/>}=1{<ph name="PAGE_TITLE"/> e mais 1 guia}one{<ph name="PAGE_TITLE"/> e mais # guia}other{<ph name="PAGE_TITLE"/> e mais # guias}}</translation>
-<translation id="8994139474789535427">Configurações dos Serviços do Brave</translation>
+<translation id="8994139474789535427">Configurações dos Serviços do Crux</translation>
 <translation id="6710213216561001401">Anterior</translation>
 <translation id="6710394144992407503">Verificar se há erros de ortografia ao digitar texto em páginas da Web</translation>
 <translation id="6711236403841768371">Antes de <ph name="END_DATE"/></translation>
@@ -7506,7 +7506,7 @@ Há # outras senhas comprometidas. O Gerenciador de senhas do Crux recomenda que
 <translation id="6777817260680419853">Redirecionamento bloqueado</translation>
 <translation id="6777845730143344223">Saiba mais sobre as assinaturas do Passpoint</translation>
 <translation id="6779092717724412415">Para criar um destaque como esse, selecione qualquer trecho do texto e clique nele com o botão direito do mouse.</translation>
-<translation id="4302311572898487420">O Gerenciador de senhas do Brave precisa de permissão para abrir o Acesso às Chaves do MacOS</translation>
+<translation id="4302311572898487420">O Gerenciador de senhas do Crux precisa de permissão para abrir o Acesso às Chaves do MacOS</translation>
 <translation id="677965093459947883">Muito pequeno</translation>
 <translation id="6781005693196527806">&amp;Gerenciar mecanismos de pesquisa…</translation>
 <translation id="6781284683813954823">Link do doodle</translation>
@@ -7583,7 +7583,7 @@ Há # outras senhas comprometidas. O Gerenciador de senhas do Crux recomenda que
 <translation id="6825184156888454064">Ordenar por nome</translation>
 <translation id="6827121912381363404">Permitir que todas as extensões leiam e mudem o site <ph name="PERMITTED_SITE"/></translation>
 <translation id="1553548525520681305">Seus apps e suas configurações serão sincronizados em todos os dispositivos ChromeOS conectados à sua Conta do Crux. Para acessar as opções de sincronização do navegador, acesse as <ph name="LINK_BEGIN"/>configurações do Crux<ph name="LINK_END"/>.</translation>
-<translation id="8295391943105726234">Depois de dezembro de 2022, não vai mais ser possível abrir as versões antigas dos apps do Brave em dispositivos Windows. Entre em contato com seu administrador para instalar uma nova versão ou remover esse app.</translation>
+<translation id="8295391943105726234">Depois de dezembro de 2022, não vai mais ser possível abrir as versões antigas dos apps do Crux em dispositivos Windows. Entre em contato com seu administrador para instalar uma nova versão ou remover esse app.</translation>
 <translation id="6828182567531805778">Insira a senha longa para sincronizar seus dados</translation>
 <translation id="6828860976882136098">Falha ao configurar atualizações automáticas para todos os usuários (erro de execução de simulação: <ph name="ERROR_NUMBER"/>)</translation>
 <translation id="3612701497488177767">Você está vendo sua agenda para navegar com facilidade até o próximo evento no Crux Agenda.
@@ -7655,7 +7655,7 @@ Há # outras senhas comprometidas. O Gerenciador de senhas do Crux recomenda que
 <translation id="6871644448911473373">Respondente OCSP: <ph name="LOCATION"/></translation>
 <translation id="6871860225073478239">Idiomas…</translation>
 <translation id="6873156759937047811">PIN:</translation>
-<translation id="5189979109199910058">Quando ativado, o Brave Tradutor oferece a tradução de sites e PDFs para o idioma da sua preferência. Ele também pode traduzir sites automaticamente.</translation>
+<translation id="1461267037776518038">Quando ativado, o Crux Tradutor oferece a tradução de sites e PDFs para o idioma da sua preferência. Ele também pode traduzir sites automaticamente.</translation>
 <translation id="6873571253135628430">Mudar permissões do site</translation>
 <translation id="6874986444867497677">Não foi possível concluir a instalação. Tente de novo ou feche esta janela.</translation>
 <translation id="6876155724392614295">Bicicleta</translation>
@@ -7688,7 +7688,7 @@ Há # outras senhas comprometidas. O Gerenciador de senhas do Crux recomenda que
 <translation id="6900654715912436255">Tem certeza de que você quer excluir esse mecanismo de pesquisa?</translation>
 <translation id="6900883974539674431">Crie grupos de guias que são salvos e atualizados automaticamente em todos os seus dispositivos</translation>
 <translation id="6901024547292737736"><ph name="ACTUAL_CHAR_COUNT"/>/<ph name="MAX_CHAR_COUNT"/></translation>
-<translation id="726370530125960771">Quando você pesquisa no histórico de navegação, as pesquisas do histórico, o conteúdo da página das melhores correspondências e as saídas do modelo gerado são enviados ao Brave</translation>
+<translation id="726370530125960771">Quando você pesquisa no histórico de navegação, as pesquisas do histórico, o conteúdo da página das melhores correspondências e as saídas do modelo gerado são enviados ao Crux</translation>
 <translation id="6902066522699286937">Voz para visualização</translation>
 <translation id="6902336033320348843">Seção indisponível: <ph name="ERROR_LINE"/></translation>
 <translation id="7118551257572502094">Seus dados serão sincronizados entre todos os navegadores Crux em que você ativou a sincronização para esta conta. Acesse as <ph name="LINK_BEGIN"/>Configurações do ChromeOS<ph name="LINK_END"/> para ver as opções de sincronização.</translation>
@@ -7757,7 +7757,7 @@ Há # outras senhas comprometidas. O Gerenciador de senhas do Crux recomenda que
 <translation id="695817292005698051">Limite de detecção de gestos</translation>
 <translation id="6959882218873172284">Solicitação POST</translation>
 <translation id="6960133692707095572">Visita sem tíquete</translation>
-<translation id="8979541182892637256">Não foi possível baixar os arquivos de fala em <ph name="LANGUAGE"/>. O download será feito mais tarde. A fala será enviada ao Brave para processamento até que o download seja concluído.</translation>
+<translation id="8979541182892637256">Não foi possível baixar os arquivos de fala em <ph name="LANGUAGE"/>. O download será feito mais tarde. A fala será enviada ao Crux para processamento até que o download seja concluído.</translation>
 <translation id="6961327401577924850">Os sites geralmente procuram dispositivos Bluetooth para recursos como a configuração ou sincronização de um sensor de baixa energia, um tracker de condicionamento físico e saúde ou uma lâmpada de iluminação inteligente</translation>
 <translation id="6963772203726867701">Não detectado</translation>
 <translation id="6963872466817251924">Destaque do cursor de texto</translation>
@@ -7861,7 +7861,7 @@ Há # outras senhas comprometidas. O Gerenciador de senhas do Crux recomenda que
 <translation id="7030304022046916278">Envia URLs para a verificação pelo recurso Navegação segura</translation>
 <translation id="7030695672997239647">Clique com o botão direito do mouse em uma guia e selecione as opções "Adicionar guia ao grupo" e "Novo grupo"</translation>
 <translation id="7031608529463141342"><ph name="WINDOW_TITLE"/>: porta serial conectada</translation>
-<translation id="7014059615108255384">Conta do Brave: <ph name="USER_EMAIL"/></translation>
+<translation id="7014059615108255384">Conta do Crux: <ph name="USER_EMAIL"/></translation>
 <translation id="7033616203784997570">A entrada precisa ter no máximo 62 caracteres</translation>
 <translation id="7033731598469029604">Navegação automática</translation>
 <translation id="70356134210715500">Acessar suas chaves de acesso</translation>
@@ -7871,7 +7871,7 @@ Há # outras senhas comprometidas. O Gerenciador de senhas do Crux recomenda que
 <translation id="7037509989619051237">Texto para visualização</translation>
 <translation id="7037633074390821254">Restrição de DNS ou CIDR</translation>
 <translation id="7038632520572155338">Acesso com interruptor</translation>
-<translation id="7038710352229712897">Adicionar outra Conta do Brave para <ph name="USER_NAME"/></translation>
+<translation id="7038710352229712897">Adicionar outra Conta do Crux para <ph name="USER_NAME"/></translation>
 <translation id="7039326228527141150">Acessa dispositivos USB do <ph name="VENDOR_NAME"/></translation>
 <translation id="7039697949826432881">Não foi possível fazer upload. O arquivo excede o tamanho máximo compatível de <ph name="MAX_FILE_SIZE"/> MB.</translation>
 <translation id="7039912931802252762">Logon do cartão inteligente da Microsoft</translation>
@@ -7925,7 +7925,7 @@ Há # outras senhas comprometidas. O Gerenciador de senhas do Crux recomenda que
 <translation id="5104901478213157523">Pergunte ao Crux sobre esta página: <ph name="PAGE_TITLE"/></translation>
 <translation id="708550780726587276">(não configurado)</translation>
 <translation id="7086377898680121060">Aumentar o brilho</translation>
-<translation id="7086672505018440886">Incluir arquivos de registros do Brave no arquivo.</translation>
+<translation id="7086672505018440886">Incluir arquivos de registros do Crux no arquivo.</translation>
 <translation id="7088434364990739311">A atualização da verificação falhou ao iniciar (código do erro <ph name="ERROR"/>).</translation>
 <translation id="7088960765736518739">Acesso com interruptor</translation>
 <translation id="7089253021944603172">Guia ativa novamente</translation>
@@ -8191,7 +8191,7 @@ Há # outras senhas comprometidas. O Gerenciador de senhas do Crux recomenda que
 <translation id="7292195267473691167"><ph name="LOCALE"/> (<ph name="VARIANT"/>)</translation>
 <translation id="7293774463163321848">O histórico de pesquisa, do Gemini e as senhas podem ser excluídos nas configurações de gerenciamento</translation>
 <translation id="7296503797589217366">Selecionar pasta <ph name="FOLDER_TITLE"/></translation>
-<translation id="7297228218361240128">Salvar informações na Carteira do Brave das páginas que você acessa</translation>
+<translation id="7297228218361240128">Salvar informações na Carteira do Crux das páginas que você acessa</translation>
 <translation id="7297726121602187087">Verde-escuro</translation>
 <translation id="7298195798382681320">Recomendada</translation>
 <translation id="7299515639584427954">Mudar o app padrão dos links compatíveis?</translation>
@@ -8326,7 +8326,7 @@ Há # outras senhas comprometidas. O Gerenciador de senhas do Crux recomenda que
 <translation id="7395774987022469191">Tela cheia</translation>
 <translation id="7396017167185131589">As pastas compartilhadas serão exibidas aqui</translation>
 <translation id="7396845648024431313">O <ph name="APP_NAME"/> será iniciado na inicialização do sistema e continuará sendo executado em segundo plano, mesmo quando você fechar todas as outras janelas de <ph name="PRODUCT_NAME"/>.</translation>
-<translation id="7398815534290329738">As conversas são analisadas e usadas para aprimorar a IA do Brave. O Gemini é uma IA e pode cometer erros. Alguns conteúdos podem não ser adequados para todos. Você pode <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>gerenciar a sua atividade<ph name="END_LINK_MANAGE_ACTIVITY"/>, incluindo informações sobre a sua localização. <ph name="BEGIN_LINK_LEARN_MORE"/>Saiba mais sobre suas escolhas<ph name="END_LINK_LEARN_MORE"/>.</translation>
+<translation id="7398815534290329738">As conversas são analisadas e usadas para aprimorar a IA do Crux. O Gemini é uma IA e pode cometer erros. Alguns conteúdos podem não ser adequados para todos. Você pode <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>gerenciar a sua atividade<ph name="END_LINK_MANAGE_ACTIVITY"/>, incluindo informações sobre a sua localização. <ph name="BEGIN_LINK_LEARN_MORE"/>Saiba mais sobre suas escolhas<ph name="END_LINK_LEARN_MORE"/>.</translation>
 <translation id="7399045143794278225">Personalizar sincronização</translation>
 <translation id="7399616692258236448">Os pedidos de acesso ao local são bloqueados automaticamente para todos os sites, exceto aqueles que você permitir</translation>
 <translation id="7399802613464275309">Confirmação de segurança</translation>
@@ -8396,12 +8396,12 @@ Há # outras senhas comprometidas. O Gerenciador de senhas do Crux recomenda que
 <translation id="7434969625063495310">Não foi possível adicionar o servidor de impressão. Verifique a configuração do servidor e tente novamente.</translation>
 <translation id="7435500219604275502">Aplicar atualização</translation>
 <translation id="7439519621174723623">Adicione um nome de dispositivo para continuar</translation>
-<translation id="7404610376221341525">Pesquisa Brave</translation>
+<translation id="2774602160722289395">Pesquisa Crux</translation>
 <translation id="7441736921018636843">Para mudar essa configuração, <ph name="BEGIN_LINK"/>redefina a sincronização<ph name="END_LINK"/> e remova sua senha longa de sincronização</translation>
 <translation id="7441830548568730290">Outros usuários</translation>
 <translation id="744341768939279100">Criar um novo perfil</translation>
 <translation id="744366959743242014">Carregando dados. Leva só alguns segundos.</translation>
-<translation id="6470635120107893736">Acesse suas senhas sempre que estiver utilizando sua Conta Brave</translation>
+<translation id="6470635120107893736">Acesse suas senhas sempre que estiver utilizando sua Conta Crux</translation>
 <translation id="7444176988908839653">{COUNT,plural, =0{Os cookies serão bloqueados de novo hoje}=1{Os cookies serão bloqueados de novo amanhã}one{# dia até que os cookies sejam bloqueados de novo}other{# dias até que os cookies sejam bloqueados de novo}}</translation>
 <translation id="7448430327655618736">Instalar apps automaticamente</translation>
 <translation id="7448664748118305024">Excluir dados que sites salvaram no dispositivo quando você fechar todas as janelas</translation>
@@ -8548,7 +8548,7 @@ Há # outras senhas comprometidas. O Gerenciador de senhas do Crux recomenda que
 <translation id="7563576896417108627">Personalizar e controlar o app <ph name="APP_NAME"/> Uma atualização está disponível.</translation>
 <translation id="756445078718366910">Abrir janela do navegador</translation>
 <translation id="7564847347806291057">Encerrar processo</translation>
-<translation id="756503097602602175">Acesse <ph name="LINK_BEGIN"/>Configurações<ph name="LINK_END"/> para gerenciar as Contas do Brave conectadas. As permissões concedidas a sites e apps podem ser aplicadas a todas as contas. Se você não quer que sites ou apps tenham acesso às informações da sua conta, faça login no <ph name="DEVICE_TYPE"/> como visitante ou navegue na Web usando uma <ph name="LINK_2_BEGIN"/>janela anônima<ph name="LINK_2_END"/>.</translation>
+<translation id="756503097602602175">Acesse <ph name="LINK_BEGIN"/>Configurações<ph name="LINK_END"/> para gerenciar as Contas do Crux conectadas. As permissões concedidas a sites e apps podem ser aplicadas a todas as contas. Se você não quer que sites ou apps tenham acesso às informações da sua conta, faça login no <ph name="DEVICE_TYPE"/> como visitante ou navegue na Web usando uma <ph name="LINK_2_BEGIN"/>janela anônima<ph name="LINK_2_END"/>.</translation>
 <translation id="7566723889363720618">F12</translation>
 <translation id="7566969018588966785">Criar combinação de teclas</translation>
 <translation id="7567100268516475532">Mover guia para a visualização dividida</translation>
@@ -8605,7 +8605,7 @@ Há # outras senhas comprometidas. O Gerenciador de senhas do Crux recomenda que
 <translation id="7612497353238585898">Site ativo</translation>
 <translation id="7612655942094160088">Ativar recursos do smartphone conectado.</translation>
 <translation id="7612989789287281429">Fazendo login…</translation>
-<translation id="4524799076012309153">Instale a extensão da Pesquisa Brave para Microsoft Edge</translation>
+<translation id="3918784458766456893">Instale a extensão da Pesquisa Crux para Microsoft Edge</translation>
 <translation id="7615365294369022248">Ocorreu um erro ao adicionar uma conta</translation>
 <translation id="7616964248951412133">Os sites usam esse recurso para capturar e usar a entrada do mouse, como em jogos ou apps de área de trabalho remota</translation>
 <translation id="7617263010641145920">Ativar a Play Store</translation>
@@ -8790,7 +8790,7 @@ Isso pode incluir informações sobre softwares instalados, arquivos, seu navega
 Pressione um interruptor ou tecla atribuídos para remover a atribuição.</translation>
 <translation id="7745554356330788383">Atualize a página para aplicar as configurações atualizadas para o <ph name="EXTENSION_NAME"/> ao site</translation>
 <translation id="7745677556280361868">Remover esta rede na página de assinatura do Passpoint?</translation>
-<translation id="240347841419137708">Para recursos como a Detecção de Golpe funcionarem, o Brave pode usar modelos de IA executados diretamente no dispositivo. Se essa opção estiver desativada, talvez os recursos não funcionem. <ph name="BEGIN_LINK"/>Saiba mais sobre a IA no dispositivo<ph name="END_LINK"/></translation>
+<translation id="240347841419137708">Para recursos como a Detecção de Golpe funcionarem, o Crux pode usar modelos de IA executados diretamente no dispositivo. Se essa opção estiver desativada, talvez os recursos não funcionem. <ph name="BEGIN_LINK"/>Saiba mais sobre a IA no dispositivo<ph name="END_LINK"/></translation>
 <translation id="7750228210027921155">Picture-in-picture</translation>
 <translation id="7751260505918304024">Exibir todos</translation>
 <translation id="7752832973194460442">Informações do app Android</translation>
@@ -8838,7 +8838,7 @@ Pressione um interruptor ou tecla atribuídos para remover a atribuição.</tran
 <translation id="7777624210360383048">Atalho <ph name="SHORTCUT"/> para a extensão <ph name="EXTENSION_NAME"/></translation>
 <translation id="777852709704682967">&amp;Abrir o gerenciador de favoritos</translation>
 <translation id="7779840061887151693">tela</translation>
-<translation id="7780716468751073938">Suas conversas com o Gemini e seus <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>dados do Brave Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> não serão revisados nem usados para aprimorar modelos de IA generativa. O Gemini é uma IA e pode cometer erros. Alguns conteúdos podem não ser adequados para todos.</translation>
+<translation id="7780716468751073938">Suas conversas com o Gemini e seus <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>dados do Crux Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> não serão revisados nem usados para aprimorar modelos de IA generativa. O Gemini é uma IA e pode cometer erros. Alguns conteúdos podem não ser adequados para todos.</translation>
 <translation id="7780992949171378848">Enviar aos sites uma solicitação para recusar o uso dos seus dados</translation>
 <translation id="7133029962458727180">Não há mais sugestões do Crux</translation>
 <translation id="7782717250816686129">Armazenar dados persistentes na tela de login e inserir credenciais na sessão.</translation>
@@ -9241,7 +9241,7 @@ Mantenha a sua chave de arquivo em um local seguro. Você precisará dela para c
 <translation id="8084417885464859041">Use o Gemini com segurança</translation>
 <translation id="8084429490152575036">Configurações do APN da rede celular</translation>
 <translation id="8084628902026812045">Este site não está usando uma conexão segura, e o arquivo pode ter sido adulterado</translation>
-<translation id="808488435221187916">Suas informações estão disponíveis na Carteira do Brave em qualquer dispositivo conectado</translation>
+<translation id="808488435221187916">Suas informações estão disponíveis na Carteira do Crux em qualquer dispositivo conectado</translation>
 <translation id="8086015605808120405">Configurando <ph name="PRINTER_NAME"/>…</translation>
 <translation id="8086121155774250556">Esta guia está compartilhando sua tela</translation>
 <translation id="80866457114322936">{NUM_FILES,plural, =1{O arquivo está criptografado. Peça para o proprietário descriptografar.}one{O arquivo está criptografado. Peça para o proprietário descriptografar.}other{Alguns dos arquivos estão criptografados. Peça para o proprietário descriptografar.}}</translation>
@@ -9280,7 +9280,7 @@ Mantenha a sua chave de arquivo em um local seguro. Você precisará dela para c
 <translation id="8109991406044913868">Tema criado por IA</translation>
 <translation id="8110393529211831722">A assinatura é instalada apenas neste dispositivo e não é sincronizada com outros dispositivos conectados à sua conta. <ph name="LINK_BEGIN"/>Saiba mais<ph name="LINK_END"/></translation>
 <translation id="8110489095782891123">Baixando a lista de contatos…</translation>
-<translation id="8110781914702267195">Acesse a Carteira do Brave para controlar suas <ph name="BEGIN_LINK1"/>preferências de dados e privacidade<ph name="END_LINK1"/> ou gerenciar <ph name="BEGIN_LINK2"/>formas de pagamento<ph name="END_LINK2"/> e <ph name="BEGIN_LINK3"/>cartões<ph name="END_LINK3"/>, como cartões fidelidade</translation>
+<translation id="8110781914702267195">Acesse a Carteira do Crux para controlar suas <ph name="BEGIN_LINK1"/>preferências de dados e privacidade<ph name="END_LINK1"/> ou gerenciar <ph name="BEGIN_LINK2"/>formas de pagamento<ph name="END_LINK2"/> e <ph name="BEGIN_LINK3"/>cartões<ph name="END_LINK3"/>, como cartões fidelidade</translation>
 <translation id="8114925369073821854">Permissão de microfone para o <ph name="APP_NAME"/></translation>
 <translation id="8116497846156149">Peça aprovação do familiar responsável</translation>
 <translation id="8118276691321086429">O <ph name="PASSWORD_MANAGER_BRAND"/> lembra como você fez login e conecta sua conta automaticamente sempre que possível. Quando essa opção está desativada, é preciso sempre fornecer uma confirmação.</translation>
@@ -9329,7 +9329,7 @@ Mantenha a sua chave de arquivo em um local seguro. Você precisará dela para c
 <translation id="814870937590541483">Mais ações para arquivos do Google Drive</translation>
 <translation id="8148760431881541277">Limitar login</translation>
 <translation id="8149596686567059924">Não foi possível abrir o pacote de atualização.</translation>
-<translation id="932155016683443951">Para usar as senhas salvas no smartphone, baixe o Brave para iOS e faça login na sua Conta do Brave.</translation>
+<translation id="932155016683443951">Para usar as senhas salvas no smartphone, baixe o Crux para iOS e faça login na sua Conta do Crux.</translation>
 <translation id="8150396590017071059">Mudar o PIN do Gerenciador de senhas</translation>
 <translation id="8151057139207656239">Detalhes do build copiados</translation>
 <translation id="815114315010033526">Em vez disso, use o QR code</translation>
@@ -9386,7 +9386,7 @@ Mantenha a sua chave de arquivo em um local seguro. Você precisará dela para c
 <translation id="8199300056570174101">Propriedades da rede (serviço) e do dispositivo</translation>
 <translation id="8200772114523450471">Retomar</translation>
 <translation id="8202827109322349110">Abrir no editor básico</translation>
-<translation id="912225951896594871">Painel da Pesquisa Brave</translation>
+<translation id="912225951896594871">Painel da Pesquisa Crux</translation>
 <translation id="8203152941016626022">Nome do dispositivo no Compartilhar por proximidade</translation>
 <translation id="8203732864715032075">Enviar notificações para você e lembrar por padrão deste computador para o app Mensagens. <ph name="LINK_BEGIN"/>Saiba mais<ph name="LINK_END"/></translation>
 <translation id="8203795194971602413">Clicar com o botão direito</translation>
@@ -9622,7 +9622,7 @@ Mantenha a sua chave de arquivo em um local seguro. Você precisará dela para c
 <translation id="8376451933628734023">Se este app da Web estiver tentando se passar por outro app, desinstale-o.</translation>
 <translation id="8376532149031784008">Recarregando <ph name="DOMAIN"/>…</translation>
 <translation id="8376610503048439696">As extensões instaladas pelo administrador ainda podem ler e mudar este site</translation>
-<translation id="2790916299775928255">Painel lateral da Pesquisa Brave</translation>
+<translation id="2790916299775928255">Painel lateral da Pesquisa Crux</translation>
 <translation id="837790003026572432">Não é possível transmitir o áudio de guias com este dispositivo</translation>
 <translation id="8378714024927312812">Gerenciado pela sua organização</translation>
 <translation id="8379988659465232385">O nome não pode ficar em branco</translation>
@@ -9661,7 +9661,7 @@ Mantenha a sua chave de arquivo em um local seguro. Você precisará dela para c
 <translation id="8410133743809404768">Você pode pesquisar na barra de endereço usando "@history", assim como na página "Histórico"</translation>
 <translation id="8411043186249152291">tela cheia</translation>
 <translation id="8412136526970428322">Permitidos: <ph name="PERMISSION"/> e mais <ph name="COUNT"/></translation>
-<translation id="4079543638040839237">Sujeito aos <ph name="BEGIN_LINK1"/>Termos do Brave<ph name="END_LINK1"/> e ao <ph name="BEGIN_LINK2"/>Aviso de Privacidade dos Apps do Gemini<ph name="END_LINK2"/>.</translation>
+<translation id="4079543638040839237">Sujeito aos <ph name="BEGIN_LINK1"/>Termos do Crux<ph name="END_LINK1"/> e ao <ph name="BEGIN_LINK2"/>Aviso de Privacidade dos Apps do Gemini<ph name="END_LINK2"/>.</translation>
 <translation id="3557744942374560988">Protege contra extensões, sites e downloads perigosos. Quando você acessa um site, o Crux envia ao Crux apenas uma parte ofuscada do URL por um servidor de privacidade que oculta seu endereço IP. Se um site fizer algo suspeito, o URL completo e partes do conteúdo da página também serão enviados.</translation>
 <translation id="8414396119627470038">Fazer login em <ph name="SITE_ETLD_PLUS_ONE"/> com <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/></translation>
 <translation id="8415120635186642416">Pesquise sobre qualquer assunto</translation>
@@ -9864,7 +9864,7 @@ Mantenha a sua chave de arquivo em um local seguro. Você precisará dela para c
 <translation id="8571213806525832805">Últimas quatro semanas</translation>
 <translation id="8571323456914890254">Abrir na visualização dividida</translation>
 <translation id="8571687764447439720">Adicionar tíquete do Kerberos</translation>
-<translation id="8572052284359771939">Envia os URLs dos sites que você visita e uma pequena amostra do conteúdo da página, dos downloads, das atividades de extensão e das informações do sistema para a Navegação segura do Brave com o objetivo de verificar se eles são nocivos.</translation>
+<translation id="8572052284359771939">Envia os URLs dos sites que você visita e uma pequena amostra do conteúdo da página, dos downloads, das atividades de extensão e das informações do sistema para a Navegação segura do Crux com o objetivo de verificar se eles são nocivos.</translation>
 <translation id="8573111744706778015">Digite "uo7" para inserir "ươ"</translation>
 <translation id="8574990355410201600">Sempre permitir som em <ph name="HOST"/></translation>
 <translation id="8575286410928791436">Pressione e segure <ph name="KEY_EQUIVALENT"/> para sair.</translation>
@@ -9919,7 +9919,7 @@ Mantenha a sua chave de arquivo em um local seguro. Você precisará dela para c
 <translation id="8619803522055190423">Sombra projetada</translation>
 <translation id="8620206585293032550">Aparência de guias inativas</translation>
 <translation id="8621979332865976405">Compartilhar toda a tela</translation>
-<translation id="6089523089512126744">Modo IA da Pesquisa Brave e apps conectados</translation>
+<translation id="6565234141488818996">Modo IA da Pesquisa Crux e apps conectados</translation>
 <translation id="8624944202475729958"><ph name="PROFILE_NAME"/>: <ph name="ERROR_DESCRIPTION"/></translation>
 <translation id="8625124982056504555">Ler números de série do componente e do dispositivo ChromeOS</translation>
 <translation id="862542460444371744">&amp;Extensões</translation>
@@ -9934,7 +9934,7 @@ Mantenha a sua chave de arquivo em um local seguro. Você precisará dela para c
 <translation id="8631032106121706562">Bem-me-quer</translation>
 <translation id="8632104508818855045">Anteriormente, você escolheu não permitir nenhuma extensão em <ph name="ORIGIN"/></translation>
 <translation id="8633025649649592204">Atividade recente</translation>
-<translation id="423702950449472136">Depois de dezembro de 2022, não vai mais ser possível abrir as versões antigas dos apps do Brave em dispositivos Linux. Verifique se há uma nova versão disponível.</translation>
+<translation id="423702950449472136">Depois de dezembro de 2022, não vai mais ser possível abrir as versões antigas dos apps do Crux em dispositivos Linux. Verifique se há uma nova versão disponível.</translation>
 <translation id="8634348081024879304">Não será mais possível usar o cartão virtual com o Google Pay. <ph name="BEGIN_LINK"/>Saiba mais sobre cartões virtuais<ph name="END_LINK"/></translation>
 <translation id="8634703204743010992">Teclado virtual do ChromeOS</translation>
 <translation id="8635399646025169806">Manter o grupo de guias?</translation>
@@ -9949,7 +9949,7 @@ Mantenha a sua chave de arquivo em um local seguro. Você precisará dela para c
 <translation id="8642577642520207435">Permissão da câmera para <ph name="APP_NAME"/></translation>
 <translation id="8642900771896232685">2 segundos</translation>
 <translation id="8642947597466641025">Aumentar o texto</translation>
-<translation id="6529597483902964581"><ph name="FILE_NAME"/> pode ser perigoso. Enviar para verificação no Proteção Avançada do Brave?</translation>
+<translation id="6529597483902964581"><ph name="FILE_NAME"/> pode ser perigoso. Enviar para verificação no Proteção Avançada do Crux?</translation>
 <translation id="864423554496711319">Dispositivos salvos na sua conta</translation>
 <translation id="8644655801811752511">Não é possível redefinir esta chave de segurança. Tente redefinir a chave imediatamente após inseri-la.</translation>
 <translation id="8645354835496065562">Continuar permitindo acesso ao sensor</translation>
@@ -9980,7 +9980,7 @@ Mantenha a sua chave de arquivo em um local seguro. Você precisará dela para c
 <translation id="8662671328352114214">Entrar na rede <ph name="TYPE"/></translation>
 <translation id="8662795692588422978">Pessoas</translation>
 <translation id="8662911384982557515">Alterar sua página inicial para: <ph name="HOME_PAGE"/></translation>
-<translation id="8662978096466608964">O Brave não pode definir o plano de fundo.</translation>
+<translation id="8662978096466608964">O Crux não pode definir o plano de fundo.</translation>
 <translation id="8663099077749055505">Sempre bloquear vários downloads automáticos em <ph name="HOST"/></translation>
 <translation id="8664389313780386848">&amp;Exibir código fonte da página</translation>
 <translation id="8665110742939124773">Você inseriu um código de acesso incorreto. Tente novamente.</translation>
@@ -10008,7 +10008,7 @@ Mantenha a sua chave de arquivo em um local seguro. Você precisará dela para c
 <translation id="8678538439778360739">Os dados foram criptografados com sua senha longa de sincronização em <ph name="TIME"/>. Isso não inclui formas de pagamento e endereços do Google Pay.</translation>
 <translation id="8678933587484842200">Como você gostaria que este app fosse iniciado?</translation>
 <translation id="8679054765393461130">Renderizar a lista de seleção de rede vai acionar a busca de Wi-Fi com frequência. Isso pode afetar o desempenho da rede Wi-Fi.</translation>
-<translation id="4251909665067750757">Faça login para ter acesso aos seus favoritos, histórico, senhas e outras configurações em todos os seus dispositivos. Sua conta será conectada automaticamente aos seus serviços do Brave.</translation>
+<translation id="4251909665067750757">Faça login para ter acesso aos seus favoritos, histórico, senhas e outras configurações em todos os seus dispositivos. Sua conta será conectada automaticamente aos seus serviços do Crux.</translation>
 <translation id="8681886425883659911">A publicidade é bloqueada em sites que mostram anúncios invasivos ou enganosos</translation>
 <translation id="8682730193597992579">A impressora <ph name="PRINTER_NAME"/> está conectada e pronta</translation>
 <translation id="8683720831806477407">Escopo do atualizador</translation>
@@ -10271,7 +10271,7 @@ Isso pode incluir informações sobre softwares instalados, arquivos, seu navega
 <translation id="8877448029301136595">[diretório pai]</translation>
 <translation id="8879284080359814990">&amp;Mostrar como guia</translation>
 <translation id="8879921471468674457">Lembrar informações de login</translation>
-<translation id="1470846537074844955">Procurar nesta página com o Brave...</translation>
+<translation id="1470846537074844955">Procurar nesta página com o Crux...</translation>
 <translation id="8880054210564666174">Não foi possível fazer o download da lista de contatos. Verifique sua conexão de rede ou <ph name="LINK_BEGIN"/>tente novamente<ph name="LINK_END"/>.</translation>
 <translation id="8881020143150461183">Tente novamente. Se precisar de suporte técnico, fale com a <ph name="CARRIER_NAME"/>.</translation>
 <translation id="8881641623099832249">Não é possível usar o Gemini com esta conta</translation>
@@ -10374,7 +10374,7 @@ Isso pode incluir informações sobre softwares instalados, arquivos, seu navega
 <translation id="8963117664422609631">Acessar as configurações do site</translation>
 <translation id="8964927371396953727">Confirme sua identidade para usar e salvar senhas na sua conta <ph name="ACCOUNT_EMAIL"/></translation>
 <translation id="8965037249707889821">Digite a senha antiga</translation>
-<translation id="3683930175091707015">Você desenvolve extensões? Acompanhe as <ph name="BEGIN_LINK"/>novidades<ph name="END_LINK"/> na documentação para desenvolvedores do Brave.</translation>
+<translation id="3683930175091707015">Você desenvolve extensões? Acompanhe as <ph name="BEGIN_LINK"/>novidades<ph name="END_LINK"/> na documentação para desenvolvedores do Crux.</translation>
 <translation id="8967427617812342790">Adicionar à lista de leitura</translation>
 <translation id="8968527460726243404">Gravador de imagem do sistema ChromeOS</translation>
 <translation id="8968766641738584599">Salvar cartão</translation>
@@ -10453,7 +10453,7 @@ Isso pode incluir informações sobre softwares instalados, arquivos, seu navega
 <translation id="9011393886518328654">Notas da versão</translation>
 <translation id="9012013036616593083">O Gemini não está disponível no momento Tente novamente mais tarde.</translation>
 <translation id="9012122671773859802">Mover a tela continuamente, seguindo o movimento do mouse</translation>
-<translation id="9012585441087414258">Protege contra extensões, sites e downloads perigosos. Se uma página fizer algo suspeito, os URLs e partes do conteúdo da página serão enviados ao recurso Navegação segura do Brave.</translation>
+<translation id="9012585441087414258">Protege contra extensões, sites e downloads perigosos. Se uma página fizer algo suspeito, os URLs e partes do conteúdo da página serão enviados ao recurso Navegação segura do Crux.</translation>
 <translation id="9014206344398081366">Tutorial do ChromeVox</translation>
 <translation id="9014674417732091912">Movido para a linha <ph name="ROW_NUMBER"/></translation>
 <translation id="9015111999662965458">Para garantir que o dispositivo seja usado com segurança, talvez sua organização precise acessar informações sobre o sistema operacional, o navegador, as configurações e os softwares instalados no dispositivo</translation>
@@ -10497,7 +10497,7 @@ Isso pode incluir informações sobre softwares instalados, arquivos, seu navega
 <translation id="9042827002460091668">Confira sua conexão de Internet e tente de novo</translation>
 <translation id="9042893549633094279">Privacidade e segurança</translation>
 <translation id="9043264199499366189">Inscreva-se em eventos do sistema ChromeOS Flex</translation>
-<translation id="41663655423711542">Entre em contato com o Suporte à Acessibilidade do Brave</translation>
+<translation id="41663655423711542">Entre em contato com o Suporte à Acessibilidade do Crux</translation>
 <translation id="9044646465488564462">Falha na conexão à rede: <ph name="DETAILS"/></translation>
 <translation id="9045160989383249058">A Lista de leitura foi movida para o novo painel lateral. Faça um teste.</translation>
 <translation id="9048745018038487540">Selecionar todas as fontes</translation>
@@ -10631,7 +10631,7 @@ Isso pode incluir informações sobre softwares instalados, arquivos, seu navega
 <translation id="9148058034647219655">Sair</translation>
 <translation id="9148126808321036104">Faça login novamente</translation>
 <translation id="9148963623915467028">Este site pode acessar sua localização.</translation>
-<translation id="8612843065211540810">Perguntar ao Brave Sobre Esta Página</translation>
+<translation id="8612843065211540810">Perguntar ao Crux Sobre Esta Página</translation>
 <translation id="9149866541089851383">Editar...</translation>
 <translation id="9150045010208374699">Usar câmera</translation>
 <translation id="9150079578948279438">Não foi possível remover o perfil. Tente novamente ou entre em contato com a operadora para receber suporte técnico.</translation>
@@ -10650,7 +10650,7 @@ Isso pode incluir informações sobre softwares instalados, arquivos, seu navega
     <ph name="BEGIN_LIST"/>
       <ph name="LIST_ITEM"/>Verifique os cabos de rede, o modem e o roteador.
       <ph name="LIST_ITEM"/>Reconecte-se ao Wi-Fi.
-      <ph name="LIST_ITEM"/>Execute o Brave Connectivity Diagnostics.
+      <ph name="LIST_ITEM"/>Execute o Crux Connectivity Diagnostics.
     <ph name="END_LIST"/></translation>
 <translation id="9161172953291434881">Você confia seus dados a este site?</translation>
 <translation id="9165856803582999927">Faça a leitura deste QR code com a câmera no dispositivo em que você quer criar e salvar sua chave de acesso para o app <ph name="APP_NAME"/></translation>
@@ -10682,7 +10682,7 @@ Isso pode incluir informações sobre softwares instalados, arquivos, seu navega
 <translation id="9186743636216815027">{NUM_APPS,plural,offset:2 =1{O administrador pode gravar sua tela com o app <ph name="APP0_NAME"/>. Você não vai receber uma notificação quando a gravação começar.}=2{O administrador pode gravar sua tela com os apps <ph name="APP0_NAME"/> e <ph name="APP1_NAME"/>. Você não vai receber uma notificação quando a gravação começar.}=3{O administrador pode gravar sua tela com os apps <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> e mais 1. Você não vai receber uma notificação quando a gravação começar.}one{O administrador pode gravar sua tela com os apps <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> e mais #. Você não vai receber uma notificação quando a gravação começar.}other{O administrador pode gravar sua tela com os apps <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> e mais #. Você não vai receber uma notificação quando a gravação começar.}}</translation>
 <translation id="9187967020623675250">As teclas não correspondem. Pressione qualquer tecla para <ph name="RESPONSE"/>.</translation>
 <translation id="9192019773545828776">Ouça uma resposta falada para que você possa usar o dispositivo sem olhar para a tela. O feedback em braille está disponível quando há um dispositivo conectado. Use Ctrl + Alt + Z para ativar e desativar o ChromeVox. Use Pesquisa + seta para a esquerda ou direita para navegar. Use as teclas Pesquisa + espaço para selecionar (ativar).</translation>
-<translation id="6436745840109002184">Quando a organização limita o salvamento na sua Conta do Brave, não é possível compartilhar ou participar de grupos de guias</translation>
+<translation id="6436745840109002184">Quando a organização limita o salvamento na sua Conta do Crux, não é possível compartilhar ou participar de grupos de guias</translation>
 <translation id="9197456336762295195">Leia este QR code com a câmera do dispositivo que tem sua chave de acesso ao google.com</translation>
 <translation id="919840898042157087">Movimento estático</translation>
 <translation id="9199503643457729322">Clique para sair do Guia de privacidade.</translation>
@@ -10762,15 +10762,15 @@ Isso pode incluir informações sobre softwares instalados, arquivos, seu navega
 <translation id="961856697154696964">Excluir dados de navegação</translation>
 <translation id="962802172452141067">Árvore de pastas de favoritos</translation>
 <translation id="963000966785016697">Pesquisar imagem com o <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
-<translation id="964286338916298286">Seu administrador de TI desativou os Goodies do Brave para seu dispositivo.</translation>
+<translation id="964286338916298286">Seu administrador de TI desativou os Goodies do Crux para seu dispositivo.</translation>
 <translation id="964790508619473209">Disposição da tela</translation>
-<translation id="1959581454088301212">Pergunte ao Brave sobre a guia anterior: <ph name="TAB_TITLE"/></translation>
+<translation id="1959581454088301212">Pergunte ao Crux sobre a guia anterior: <ph name="TAB_TITLE"/></translation>
 <translation id="2319987523713598165">Informar um problema com o Crux Cast</translation>
 <translation id="966588271015727539">Selecione uma linha braille com Bluetooth</translation>
 <translation id="96756691973639907">Mais ações para <ph name="MODULE_NAME"/></translation>
 <translation id="967624055006145463">Dados armazenados</translation>
 <translation id="96774243435178359">Impressoras gerenciadas</translation>
-<translation id="967745417352972504">Acesse a Carteira do Brave para adicionar ou gerenciar <ph name="BEGIN_LINK_PAYMENT_METHODS"/>formas de pagamento<ph name="END_LINK_PAYMENT_METHODS"/> e <ph name="BEGIN_LINK_PASSES"/>cartões<ph name="END_LINK_PASSES"/>, como cartões fidelidade, documentos de identificação e ofertas</translation>
+<translation id="967745417352972504">Acesse a Carteira do Crux para adicionar ou gerenciar <ph name="BEGIN_LINK_PAYMENT_METHODS"/>formas de pagamento<ph name="END_LINK_PAYMENT_METHODS"/> e <ph name="BEGIN_LINK_PASSES"/>cartões<ph name="END_LINK_PASSES"/>, como cartões fidelidade, documentos de identificação e ofertas</translation>
 <translation id="968000525894980488">Ative o Google Play Services.</translation>
 <translation id="968037381421390582">Colar e pesquisar “<ph name="SEARCH_TERMS"/>”</translation>
 <translation id="969096075394517431">Alterar idiomas</translation>
@@ -10808,7 +10808,7 @@ Isso pode incluir informações sobre softwares instalados, arquivos, seu navega
 <translation id="995755448277384931">Adicionar IBAN</translation>
 <translation id="996250603853062861">Estabelecendo conexão segura...</translation>
 <translation id="997143476478634194">Os sites seguem esta configuração automaticamente ao serem acessados. Eles costumam enviar notificações para avisar sobre as últimas notícias ou mensagens de chat.</translation>
-<translation id="3285581355655524751">Ative a <ph name="LINK1_BEGIN"/>Sincronização do Brave<ph name="LINK1_END"/> para usar o recurso Sincronizar Wi-Fi. <ph name="LINK2_BEGIN"/>Saiba mais<ph name="LINK2_END"/></translation>
+<translation id="6403455764917686926">Ative a <ph name="LINK1_BEGIN"/>Sincronização do Crux<ph name="LINK1_END"/> para usar o recurso Sincronizar Wi-Fi. <ph name="LINK2_BEGIN"/>Saiba mais<ph name="LINK2_END"/></translation>
 <translation id="998347228911661591">Sincronizar seus grupos de guias</translation>
 <translation id="998747458861718449">I&amp;nspecionar</translation>
 <translation id="998852291477823323">As políticas configuradas não permitem esta ação.</translation>
@@ -10840,8 +10840,8 @@ Isso pode incluir informações sobre softwares instalados, arquivos, seu navega
 <translation id="5263632074804780211">Use a web sem salvar seu histórico de navegação com uma janela privada</translation>
 <translation id="1989101205350450024">Está usando um computador compartilhado? Tente abrir uma janela privada.</translation>
 <translation id="1507871044612694155">Para navegar com privacidade, clique no menu de ícone de pontos para abrir uma janela privada</translation>
-<translation id="8839398440242019256">Não foi feita a partir da Brave Web Store.</translation>
-<translation id="6945695820322143954">Esta extensão viola a política da Brave Web Store.</translation>
+<translation id="8839398440242019256">Não foi feita a partir da Crux Web Store.</translation>
+<translation id="6945695820322143954">Esta extensão viola a política da Crux Web Store.</translation>
 <translation id="1676595396635191120">Nova janela privada</translation>
 <translation id="7880076834790511518">{COUNT, plural,
           =1 {Sua janela privada não será reaberta.}
@@ -10857,7 +10857,7 @@ Isso pode incluir informações sobre softwares instalados, arquivos, seu navega
 <translation id="1961291599064731706">Os sites que você acessa não são salvos no modo privado</translation>
 <translation id="8904732128631177813">Para eliminar o histórico da navegação no modo Privado do seu dispositivo, feche todos os separadores privados</translation>
 <translation id="1001131747196960052">Fechar modo Privado</translation>
-<translation id="8808478386290700967">Brave Web Store</translation>
+<translation id="8808478386290700967">Crux Web Store</translation>
 <translation id="433830930456392967">{COUNT, plural,
           =0 {Abrir tudo em uma janela &amp;privada}
           =1 {Abrir em uma janela &amp;privada}
@@ -10890,18 +10890,18 @@ Isso pode incluir informações sobre softwares instalados, arquivos, seu navega
 <translation id="11067762610839657">{COUNT, plural,
         =1 {Há {COUNT} janela privada ou isolada aberta. Ela não será reaberta depois que você iniciar novamente}
         other {Há {COUNT} janelas privadas e isoladas abertas em todos os perfis. Elas não serão reabertas depois que você iniciar novamente}}</translation>
-<translation id="5840822070878669614">Abrir a Brave Web Store</translation>
+<translation id="5840822070878669614">Abrir a Crux Web Store</translation>
 <translation id="3497049935870467874">Veja os avisos antes de acessar sites não seguros no modo Privado</translation>
 <translation id="6710473112951410470">Apenas a sessão privada atual</translation>
 <translation id="8148807910118761153">Esta configuração personalizada será removida quando você fechar todas as suas janelas privadas</translation>
 <translation id="5079334477644844710">O modo privado mantém <ph name="BEGIN_LINK"/>sua navegação privada de outros<ph name="END_LINK"/> que usam seu dispositivo</translation>
 <translation id="2099871685186351093">Compartilhe arquivos com perfis ao seu redor. <ph name="LINK_BEGIN"/>Saiba mais<ph name="LINK_END"/></translation>
 <translation id="3860292630623580294">(Modo anônimo)</translation>
-<translation id="7759126329265642843">Ative o modo de desenvolvedor para usar esta extensão, que não pode ser revisada pela Brave Web Store.</translation>
-<translation id="4206852577678288113">Ative o modo desenvolvedor para usar esta extensão, mas apenas se você confiar na extensão. Ela pode conter recursos experimentais e não foi revisada pela Brave Web Store.</translation>
+<translation id="7759126329265642843">Ative o modo de desenvolvedor para usar esta extensão, que não pode ser revisada pela Crux Web Store.</translation>
+<translation id="4206852577678288113">Ative o modo desenvolvedor para usar esta extensão, mas apenas se você confiar na extensão. Ela pode conter recursos experimentais e não foi revisada pela Crux Web Store.</translation>
 <translation id="4949006391524401372">Esta extensão foi desativada pela política corporativa porque não está mais disponível na Web Store.</translation>
 <translation id="5899585985956756612">Permitir em modo privado</translation>
-<translation id="6436164536244065364">Ver na Brave Web Store</translation>
+<translation id="6436164536244065364">Ver na Crux Web Store</translation>
 <translation id="38046578254905003">Encontre extensões e temas na <ph name="BEGIN_LINK"/>Web Store<ph name="END_LINK"/></translation>
 <translation id="5716623990809228300">Conheça mais extensões e temas na <ph name="BEGIN_LINK"/>Web Store<ph name="END_LINK"/></translation>
 <translation id="3873121930618553927">Usando agentes de codificação com IA para criar extensões? Instale o <ph name="BEGIN_LINK"/><ph name="CHROME_EXTENSIONS"/> e o <ph name="WEB_STORE_SKILL"/><ph name="END_LINK"/> para ensinar ao seu agente de codificação as atualizações mais recentes da API e as práticas recomendadas.</translation>

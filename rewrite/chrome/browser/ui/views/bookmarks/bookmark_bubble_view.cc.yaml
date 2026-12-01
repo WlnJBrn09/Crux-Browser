@@ -7,7 +7,7 @@ substitutions:
   - description: |
       Point the bookmark bubble's arrow to the top-left.
 
-      Brave's star action lives on the left of the location bar, so the bubble
+      Crux's star action lives on the left of the location bar, so the bubble
       must anchor from there instead of upstream's top-right default.
     regex:
       re_pattern: '(bookmark_bubble_ = bubble.get\(\);\n)'

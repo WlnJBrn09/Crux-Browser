@@ -5,16 +5,16 @@
 
 substitutions:
   - description: |-
-      Use Brave's "Import from Edge" string instead of Chromium's.
+      Use Crux's "Import from Edge" string instead of Chromium's.
     regex:
       pattern: 'IDS_IMPORT_FROM_EDGE'
-      replace: 'IDS_BRAVE_IMPORT_FROM_EDGE'
+      replace: 'IDS_CRUX_IMPORT_FROM_EDGE'
 
   - description: |-
       Detect Chromium-family browser profiles alongside the platform browsers.
 
-      Brave defines DetectChromeProfiles() (in the chromium_src override) to
-      surface Chrome/Edge/Vivaldi/Opera/Yandex/Whale/Brave profiles. Append it
+      Crux defines DetectChromeProfiles() (in the chromium_src override) to
+      surface Chrome/Edge/Vivaldi/Opera/Yandex/Whale/Crux profiles. Append it
       as the last call of each branch of the default-browser if/else blocks in
       DetectSourceProfilesWorker (the Windows and macOS arms), so those
       profiles are offered right after the platform's native browsers.

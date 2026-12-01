@@ -7,7 +7,7 @@
 #include "base/strings/pattern.h"
 #include "base/strings/strcat.h"
 #include "base/test/test_future.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_utils.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_utils.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
 #include "chrome/common/chrome_paths.h"
@@ -203,7 +203,7 @@ class HSTSPartitioningEnabledBrowserTest
  public:
   HSTSPartitioningEnabledBrowserTest() {
     scoped_feature_list_.InitAndEnableFeature(
-        net::features::kBravePartitionHSTS);
+        net::features::kCruxPartitionHSTS);
   }
 
  private:
@@ -532,10 +532,10 @@ class HSTSSameDomainPartitionUsesOldFormatBrowserTest
   HSTSSameDomainPartitionUsesOldFormatBrowserTest() {
     if (IsPreTest()) {
       scoped_feature_list_.InitAndDisableFeature(
-          net::features::kBravePartitionHSTS);
+          net::features::kCruxPartitionHSTS);
     } else {
       scoped_feature_list_.InitAndEnableFeature(
-          net::features::kBravePartitionHSTS);
+          net::features::kCruxPartitionHSTS);
     }
   }
 
@@ -608,7 +608,7 @@ class HSTSPartitioningDisabledBrowserTest
  public:
   HSTSPartitioningDisabledBrowserTest() {
     scoped_feature_list_.InitAndDisableFeature(
-        net::features::kBravePartitionHSTS);
+        net::features::kCruxPartitionHSTS);
   }
 
  private:

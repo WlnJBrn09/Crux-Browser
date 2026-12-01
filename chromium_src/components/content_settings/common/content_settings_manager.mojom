@@ -5,12 +5,12 @@
 
 module content_settings.mojom;
 
-import "brave/components/brave_shields/core/common/shields_settings.mojom";
+import "crux/components/crux_shields/core/common/shields_settings.mojom";
 import "services/network/public/mojom/site_for_cookies.mojom";
 import "url/mojom/origin.mojom";
 import "third_party/blink/public/mojom/tokens/tokens.mojom";
 
-[BraveExtend]
+[CruxExtend]
 interface ContentSettingsManager {
   [Sync]
   AllowEphemeralStorageAccess(
@@ -25,6 +25,6 @@ interface ContentSettingsManager {
   // Chromium issue needs to be investigated), so this is added to ensure that
   // shields settings are always available.
   [Sync]
-  GetBraveShieldsSettings(
-      blink.mojom.LocalFrameToken frame_token) => (brave_shields.mojom.ShieldsSettings shields_settings);
+  GetCruxShieldsSettings(
+      blink.mojom.LocalFrameToken frame_token) => (crux_shields.mojom.ShieldsSettings shields_settings);
 };

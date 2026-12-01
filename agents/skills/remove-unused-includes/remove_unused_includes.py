@@ -3,17 +3,17 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Removes unused #includes from Brave sources with clang-include-cleaner.
+"""Removes unused #includes from Crux sources with clang-include-cleaner.
 
 Runs in stages, all state kept in --work-dir so each stage can be resumed:
 
-  analyze  Generates a Brave-only compilation database, runs
+  analyze  Generates a Crux-only compilation database, runs
            clang-include-cleaner on every eligible .cc file (or .h file, with
            --headers) in parallel and writes plan.json. Removals that may be
            needed by code inactive in this build configuration (e.g.
            `#if BUILDFLAG(IS_WIN)` blocks) are kept.
   fixup    Headers only, before apply: adds the headers about to be removed
-           to the Brave files that include an edited header and use them, so
+           to the Crux files that include an edited header and use them, so
            they no longer rely on the transitive include.
   apply    Deletes the planned includes, backing up every edited file.
   verify   Builds with `pnpm run build --ignore_compile_failure`, puts back
@@ -24,7 +24,7 @@ Runs in stages, all state kept in --work-dir so each stage can be resumed:
   report   Summarises plan.json.
 
 Usage:
-    remove_unused_includes.py analyze [--folder brave/components/foo]
+    remove_unused_includes.py analyze [--folder crux/components/foo]
     remove_unused_includes.py apply
     remove_unused_includes.py verify [--build-arg=--gn=foo:true ...]
 
@@ -48,7 +48,7 @@ import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-# .../src/brave/agents/skills/remove-unused-includes/<this> -> parents[4]
+# .../src/crux/agents/skills/remove-unused-includes/<this> -> parents[4]
 SRC_ROOT = Path(__file__).resolve().parents[4]
 EXE = '.exe' if sys.platform == 'win32' else ''
 CLEANER = (
@@ -165,11 +165,11 @@ def generate_compdb(ws):
         check=True,
     )
     # clang-include-cleaner parses the whole database on every run, so keep
-    # only Brave's entries to make each invocation fast.
+    # only Crux's entries to make each invocation fast.
     entries = [
         e
         for e in json.loads(full.read_text())
-        if rel(os.path.join(e['directory'], e['file'])).startswith('brave/')
+        if rel(os.path.join(e['directory'], e['file'])).startswith('crux/')
     ]
     (ws.db_dir / 'compile_commands.json').write_text(json.dumps(entries))
     full.unlink()
@@ -181,22 +181,22 @@ def excluded(path):
 
 def changed_files(base):
     """src-relative files changed since the merge-base with |base|."""
-    brave = SRC_ROOT / 'brave'
+    crux = SRC_ROOT / 'crux'
     merge_base = subprocess.run(
         ['git', 'merge-base', 'HEAD', base],
-        cwd=brave,
+        cwd=crux,
         capture_output=True,
         text=True,
         check=True,
     ).stdout.strip()
     names = subprocess.run(
         ['git', 'diff', '--name-only', '--diff-filter=AMR', merge_base],
-        cwd=brave,
+        cwd=crux,
         capture_output=True,
         text=True,
         check=True,
     ).stdout.split()
-    return {f'brave/{n}' for n in names}
+    return {f'crux/{n}' for n in names}
 
 
 def eligible_files(ws, folders, headers, only=None):
@@ -232,7 +232,7 @@ def donor(ws, header):
     while directory:
         if sources := ws.sources_by_dir.get(directory):
             return sources[0]
-        # Headers inside a Rust crate belong to the crate, not to Brave.
+        # Headers inside a Rust crate belong to the crate, not to Crux.
         if (SRC_ROOT / directory / 'Cargo.toml').exists():
             return None
         directory = posixpath.dirname(directory)
@@ -566,7 +566,7 @@ def cmd_fixup(ws, args):
     deps = load_header_deps(ws, headers)
     ws.deps_path.write_text(json.dumps(deps, indent=1, sort_keys=True))
 
-    # Includers: compiled Brave sources from the deps log, plus Brave headers
+    # Includers: compiled Crux sources from the deps log, plus Crux headers
     # that include an edited header directly.
     obj_to_src = {e['output']: p for p, es in ws.db.items() for e in es}
     needs = collections.defaultdict(list)
@@ -574,7 +574,7 @@ def cmd_fixup(ws, args):
         for obj in objs:
             if (src := obj_to_src.get(obj)) and src != header:
                 needs[src] += headers[header]
-    for root, dirs, names in os.walk(SRC_ROOT / 'brave'):
+    for root, dirs, names in os.walk(SRC_ROOT / 'crux'):
         dirs[:] = [d for d in dirs if d not in EXCLUDED_DIRS]
         for name in names:
             if not name.endswith('.h'):
@@ -732,7 +732,7 @@ def run_build(ws, args, round_number):
     with log.open('w') as f:
         rc = subprocess.run(
             cmd,
-            cwd=SRC_ROOT / 'brave',
+            cwd=SRC_ROOT / 'crux',
             stdout=f,
             stderr=subprocess.STDOUT,
             check=False,
@@ -903,20 +903,20 @@ def main():
     parser.add_argument(
         '--work-dir',
         default=os.path.join(
-            tempfile.gettempdir(), 'brave_remove_unused_includes'
+            tempfile.gettempdir(), 'crux_remove_unused_includes'
         ),
         help='Where the database, plan, logs and backups are kept.',
     )
     parser.add_argument(
         '--folder',
         action='append',
-        help='Folder to analyse, repeatable (default: the whole brave tree).',
+        help='Folder to analyse, repeatable (default: the whole crux tree).',
     )
     parser.add_argument(
         '--jobs', type=int, default=max(1, min(56, (os.cpu_count() or 2) // 2))
     )
     parser.add_argument('--regenerate-compdb', action='store_true')
-    parser.add_argument('--target', default='brave:all')
+    parser.add_argument('--target', default='crux:all')
     parser.add_argument(
         '--build-arg',
         action='append',
@@ -926,7 +926,7 @@ def main():
     )
     parser.add_argument('--max-rounds', type=int, default=10)
     args = parser.parse_args()
-    args.folder = args.folder or [str(SRC_ROOT / 'brave')]
+    args.folder = args.folder or [str(SRC_ROOT / 'crux')]
 
     ws = Workspace(args)
     ws.work.mkdir(parents=True, exist_ok=True)

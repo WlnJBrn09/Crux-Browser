@@ -5,7 +5,7 @@
 
 #include "components/translate/core/browser/translate_ui_delegate.h"
 
-#include "brave/components/translate/core/common/brave_translate_features.h"
+#include "crux/components/translate/core/common/crux_translate_features.h"
 
 #define TranslateUIDelegate TranslateUIDelegate_ChromiumImpl
 #include <components/translate/core/browser/translate_ui_delegate.cc>
@@ -14,7 +14,7 @@
 namespace translate {
 
 bool TranslateUIDelegate::ShouldShowAlwaysTranslateShortcut() const {
-  if (!IsBraveAutoTranslateEnabled())
+  if (!IsCruxAutoTranslateEnabled())
     return false;
 
   return TranslateUIDelegate_ChromiumImpl::ShouldShowAlwaysTranslateShortcut();
@@ -22,7 +22,7 @@ bool TranslateUIDelegate::ShouldShowAlwaysTranslateShortcut() const {
 
 #if BUILDFLAG(IS_ANDROID) || BUILDFLAG(IS_IOS)
 bool TranslateUIDelegate::ShouldAutoAlwaysTranslate() {
-  if (!IsBraveAutoTranslateEnabled())
+  if (!IsCruxAutoTranslateEnabled())
     return false;
 
   return TranslateUIDelegate_ChromiumImpl::ShouldAutoAlwaysTranslate();

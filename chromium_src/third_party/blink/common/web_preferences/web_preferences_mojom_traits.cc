@@ -26,6 +26,10 @@ bool StructTraits<blink::mojom::WebPreferencesDataView,
   out->page_in_reader_mode = data.page_in_reader_mode();
   out->is_tor_window = data.is_tor_window();
   out->global_privacy_control_enabled = data.global_privacy_control_enabled();
+  out->crux_arrow_scroll_acceleration_enabled =
+      data.crux_arrow_scroll_acceleration_enabled();
+  out->crux_arrow_scroll_base_speed = data.crux_arrow_scroll_base_speed();
+  out->crux_arrow_scroll_max_speed = data.crux_arrow_scroll_max_speed();
   return true;
 }
 

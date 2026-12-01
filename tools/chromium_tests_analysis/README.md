@@ -1,13 +1,13 @@
 # Chromium tests analysis
 
 This directory contains scripts for querying Chromium's LUCI Analysis service
-about upstream tests that Brave runs on CI:
+about upstream tests that Crux runs on CI:
 
 - `is_upstream_flake.py` asks whether a test is a confirmed flake per variant,
   on the branch the Chromium checkout is at (see
   [Confirmed flakes](#confirmed-flakes)).
 - `update-upstream-flake-filters.py` regenerates the filter files in
-  `test/filters/generated/` that exclude flaky upstream tests from Brave's test
+  `test/filters/generated/` that exclude flaky upstream tests from Crux's test
   runs.
 - `luci_analysis.py` is the LUCI Analysis API client used by both scripts.
 

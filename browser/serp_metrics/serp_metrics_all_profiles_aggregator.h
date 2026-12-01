@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_SERP_METRICS_SERP_METRICS_ALL_PROFILES_AGGREGATOR_H_
-#define BRAVE_BROWSER_SERP_METRICS_SERP_METRICS_ALL_PROFILES_AGGREGATOR_H_
+#ifndef CRUX_BROWSER_SERP_METRICS_SERP_METRICS_ALL_PROFILES_AGGREGATOR_H_
+#define CRUX_BROWSER_SERP_METRICS_SERP_METRICS_ALL_PROFILES_AGGREGATOR_H_
 
 #include <cstddef>
 #include <memory>
@@ -12,7 +12,7 @@
 #include <vector>
 
 #include "base/time/time.h"
-#include "brave/components/serp_metrics/serp_metric_type.h"
+#include "crux/components/serp_metrics/serp_metric_type.h"
 
 class PrefService;
 class ProfileAttributesStorage;
@@ -50,4 +50,4 @@ class SerpMetricsAllProfilesAggregator {
 
 }  // namespace serp_metrics
 
-#endif  // BRAVE_BROWSER_SERP_METRICS_SERP_METRICS_ALL_PROFILES_AGGREGATOR_H_
+#endif  // CRUX_BROWSER_SERP_METRICS_SERP_METRICS_ALL_PROFILES_AGGREGATOR_H_

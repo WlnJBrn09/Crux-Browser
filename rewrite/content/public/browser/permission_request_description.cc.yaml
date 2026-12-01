@@ -4,13 +4,13 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: "Copy Brave's `requesting_origin` in the copy constructor."
+  - description: "Copy Crux's `requesting_origin` in the copy constructor."
     regex:
       re_pattern: '(\n  user_gesture = other\.user_gesture;\n)'
       replace: |
         \1  requesting_origin = other.requesting_origin;
 
-  - description: "Compare Brave's `requesting_origin` in `operator==`."
+  - description: "Compare Crux's `requesting_origin` in `operator==`."
     regex:
       re_pattern: '(return user_gesture == other\.user_gesture &&)'
       replace: |-

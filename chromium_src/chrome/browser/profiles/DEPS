@@ -1,8 +1,8 @@
 include_rules = [
-  "+brave/components/ai_chat/core/common",
-  "+brave/components/ai_chat/core/common/buildflags",
-  "+brave/components/sync/service",
-  "+brave/components/constants",
-  "+brave/components/tor",
-  "+brave/components/constants",
+  "+crux/components/ai_chat/core/common",
+  "+crux/components/ai_chat/core/common/buildflags",
+  "+crux/components/sync/service",
+  "+crux/components/constants",
+  "+crux/components/tor",
+  "+crux/components/constants",
 ]

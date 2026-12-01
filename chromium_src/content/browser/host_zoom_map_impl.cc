@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#define BRAVE_HOST_ZOOM_MAP_GET_FOR_STORAGE_PARTITION                      \
+#define CRUX_HOST_ZOOM_MAP_GET_FOR_STORAGE_PARTITION                      \
   if (GetContentClient()                                                   \
           ->browser()                                                      \
           ->ShouldUseDefaultHostZoomMapForStoragePartition(                \
@@ -15,4 +15,4 @@
 
 #include <content/browser/host_zoom_map_impl.cc>
 
-#undef BRAVE_HOST_ZOOM_MAP_GET_FOR_STORAGE_PARTITION
+#undef CRUX_HOST_ZOOM_MAP_GET_FOR_STORAGE_PARTITION

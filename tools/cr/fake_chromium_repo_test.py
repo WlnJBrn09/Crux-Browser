@@ -143,13 +143,13 @@ class FakeChromiumRepoTest(unittest.TestCase):
         )
         self.assertIn(file_path, staged_files)
 
-    def test_update_brave_version(self):
-        """Tests the update_brave_version method of FakeChromiumRepo."""
+    def test_update_crux_version(self):
+        """Tests the update_crux_version method of FakeChromiumRepo."""
         new_version = '1.2.3.4'
-        commit_hash = self.repo.update_brave_version(new_version)
+        commit_hash = self.repo.update_crux_version(new_version)
 
         # Verify the package.json file exists
-        package_json_path = self.repo.brave / 'package.json'
+        package_json_path = self.repo.crux / 'package.json'
         self.assertTrue(package_json_path.exists())
 
         # Verify the version in package.json is updated
@@ -161,7 +161,7 @@ class FakeChromiumRepoTest(unittest.TestCase):
 
         # Verify the commit exists in the repository
         short_hash = commit_hash[:7]
-        log = self.repo._run_git_command(['log', '--oneline'], self.repo.brave)
+        log = self.repo._run_git_command(['log', '--oneline'], self.repo.crux)
         self.assertIn(
             f'Update from Chromium N/A to Chromium {new_version}', log
         )
@@ -192,7 +192,7 @@ class FakeChromiumRepoTest(unittest.TestCase):
         # Run update_patches on a clean tree (no patches should be produced)
         self.repo.run_update_patches()
         self.assertFalse(
-            any(self.repo.brave_patches.iterdir()),
+            any(self.repo.crux_patches.iterdir()),
             'No patches should be produced for a clean tree.',
         )
 
@@ -211,7 +211,7 @@ class FakeChromiumRepoTest(unittest.TestCase):
         # Check that the patchfile for test_repo is created
         patch_file_name_repo = f'{file_path_repo.replace("/", "-")}.patch'
         patch_file_path_repo = (
-            self.repo.brave_patches / repo_path / patch_file_name_repo
+            self.repo.crux_patches / repo_path / patch_file_name_repo
         )
         self.assertTrue(patch_file_path_repo.exists())
 
@@ -220,7 +220,7 @@ class FakeChromiumRepoTest(unittest.TestCase):
             f'{file_path_chromium.replace("/", "-")}.patch'
         )
         patch_file_path_chromium = (
-            self.repo.brave_patches / patch_file_name_chromium
+            self.repo.crux_patches / patch_file_name_chromium
         )
         self.assertTrue(patch_file_path_chromium.exists())
 
@@ -414,7 +414,7 @@ class FakeChromiumRepoTest(unittest.TestCase):
         self.repo._run_git_command(['checkout', '.'], self.repo.chromium)
 
         # Corrupt the patch file for a.txt
-        patch_file_a = self.repo.brave_patches / 'a.txt.patch'
+        patch_file_a = self.repo.crux_patches / 'a.txt.patch'
         patch_file_a.write_text('corrupted patch content')
 
         # Run apply_patches to apply the patches
@@ -502,11 +502,11 @@ class FakeChromiumRepoLiftEmulationTest(unittest.TestCase):
         )
         self.repo.commit('Add a source', self.repo.chromium)
         self.repo.add_tag('134.0.7035.0')
-        self.repo.update_brave_version('134.0.7035.0')
+        self.repo.update_crux_version('134.0.7035.0')
 
-    def test_chromium_repos_excludes_brave_and_the_remote(self):
+    def test_chromium_repos_excludes_crux_and_the_remote(self):
         self.repo.add_dep('v8')
-        self.repo.create_brave_remote()
+        self.repo.create_crux_remote()
 
         self.assertEqual(
             self.repo.chromium_repos,
@@ -534,20 +534,20 @@ class FakeChromiumRepoLiftEmulationTest(unittest.TestCase):
 
         self.assertEqual(
             self.repo._run_git_command(
-                ['status', '--porcelain'], self.repo.brave
+                ['status', '--porcelain'], self.repo.crux
             ),
             '',
         )
         self.assertIn(
             'patched',
             self.repo._run_git_command(
-                ['show', f'HEAD:{self.PATCH}'], self.repo.brave
+                ['show', f'HEAD:{self.PATCH}'], self.repo.crux
             ),
         )
 
     def test_commit_patches_with_nothing_to_commit_keeps_head(self):
         head = self.repo._run_git_command(
-            ['rev-parse', 'HEAD'], self.repo.brave
+            ['rev-parse', 'HEAD'], self.repo.crux
         )
 
         self.assertEqual(self.repo.commit_patches('Nothing here'), head)
@@ -564,7 +564,7 @@ class FakeChromiumRepoLiftEmulationTest(unittest.TestCase):
         )
         self.repo.run_update_patches()
 
-        self.assertFalse((self.repo.brave / self.PATCH).exists())
+        self.assertFalse((self.repo.crux / self.PATCH).exists())
 
     def test_update_patches_ignores_added_and_deleted_files(self):
         """Only modified files get patches, as in the real command."""
@@ -575,7 +575,7 @@ class FakeChromiumRepoLiftEmulationTest(unittest.TestCase):
 
         self.repo.run_update_patches()
 
-        self.assertEqual(list(self.repo.brave_patches.glob('*.patch')), [])
+        self.assertEqual(list(self.repo.crux_patches.glob('*.patch')), [])
 
     def test_sync_chromium_resets_and_checks_the_tag_out(self):
         self.repo.write_file(
@@ -583,7 +583,7 @@ class FakeChromiumRepoLiftEmulationTest(unittest.TestCase):
         )
         self.repo.commit_patches('Add patches')
         self.repo.add_tag('135.0.7037.1')
-        self.repo.update_brave_version('135.0.7037.1')
+        self.repo.update_crux_version('135.0.7037.1')
 
         self.repo.sync_chromium()
 
@@ -615,24 +615,24 @@ class FakeChromiumRepoLiftEmulationTest(unittest.TestCase):
 
     def test_chromium_rebase_l10n_stamps_the_tracked_files(self):
         self.repo.write_and_stage_file(
-            'app/strings.grd', '<grd/>\n', self.repo.brave
+            'app/strings.grd', '<grd/>\n', self.repo.crux
         )
-        self.repo.commit('Add strings', self.repo.brave)
+        self.repo.commit('Add strings', self.repo.crux)
 
         self.assertEqual(
             self.repo.run_chromium_rebase_l10n(), ['app/strings.grd']
         )
 
         self.assertEqual(
-            (self.repo.brave / 'app/strings.grd').read_text(),
+            (self.repo.crux / 'app/strings.grd').read_text(),
             L10N_VERSION_STAMP.format(version='134.0.7035.0') + '\n<grd/>\n',
         )
 
     def test_chromium_rebase_l10n_restamps_rather_than_piling_up(self):
         self.repo.write_and_stage_file(
-            'app/strings.grd', '<grd/>\n', self.repo.brave
+            'app/strings.grd', '<grd/>\n', self.repo.crux
         )
-        self.repo.commit('Add strings', self.repo.brave)
+        self.repo.commit('Add strings', self.repo.crux)
         self.repo.run_chromium_rebase_l10n()
         self.repo.add_tag('135.0.7037.1')
         self.repo.sync_chromium('135.0.7037.1')
@@ -640,22 +640,22 @@ class FakeChromiumRepoLiftEmulationTest(unittest.TestCase):
         self.repo.run_chromium_rebase_l10n()
 
         self.assertEqual(
-            (self.repo.brave / 'app/strings.grd').read_text(),
+            (self.repo.crux / 'app/strings.grd').read_text(),
             L10N_VERSION_STAMP.format(version='135.0.7037.1') + '\n<grd/>\n',
         )
 
     def test_gnrt_gen_stamps_the_build_files(self):
         build_gn = 'third_party/rust/crate/BUILD.gn'
         self.repo.write_and_stage_file(
-            build_gn, '# generated\n', self.repo.brave
+            build_gn, '# generated\n', self.repo.crux
         )
-        self.repo.commit('Add gnrt output', self.repo.brave)
+        self.repo.commit('Add gnrt output', self.repo.crux)
 
         self.assertEqual(self.repo.run_gnrt('vendor'), [])
         self.assertEqual(self.repo.run_gnrt('gen'), [build_gn])
 
         self.assertEqual(
-            (self.repo.brave / build_gn).read_text(),
+            (self.repo.crux / build_gn).read_text(),
             GNRT_VERSION_STAMP.format(version='134.0.7035.0')
             + '\n# generated\n',
         )

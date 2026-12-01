@@ -16,29 +16,29 @@
 #include "base/test/run_until.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/test/test_future.h"
-#include "brave/browser/brave_browser_features.h"
-#include "brave/browser/ui/browser_commands.h"
-#include "brave/browser/ui/focus_mode/focus_mode_controller.h"
-#include "brave/browser/ui/focus_mode/focus_mode_features.h"
-#include "brave/browser/ui/tabs/brave_tab_menu_model.h"
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
-#include "brave/browser/ui/tabs/public/switches.h"
-#include "brave/browser/ui/tabs/public/vertical_tab_controller.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
-#include "brave/browser/ui/views/frame/brave_contents_view_util.h"
-#include "brave/browser/ui/views/frame/layout/brave_browser_view_tabbed_layout_impl.h"
-#include "brave/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_container_view.h"
-#include "brave/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_region_view.h"
-#include "brave/browser/ui/views/sidebar/sidebar_container_view.h"
-#include "brave/browser/ui/views/tabs/brave_browser_tab_strip_controller.h"
-#include "brave/browser/ui/views/tabs/brave_new_tab_button.h"
-#include "brave/browser/ui/views/tabs/brave_tab_container.h"
-#include "brave/browser/ui/views/tabs/brave_tab_strip.h"
-#include "brave/browser/ui/views/tabs/brave_tab_strip_layout_helper.h"
-#include "brave/browser/ui/views/toolbar/brave_toolbar_view.h"
-#include "brave/common/pref_names.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/sidebar/browser/sidebar_service.h"
+#include "crux/browser/crux_browser_features.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/browser/ui/focus_mode/focus_mode_controller.h"
+#include "crux/browser/ui/focus_mode/focus_mode_features.h"
+#include "crux/browser/ui/tabs/crux_tab_menu_model.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/browser/ui/tabs/public/switches.h"
+#include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/browser/ui/views/frame/crux_contents_view_util.h"
+#include "crux/browser/ui/views/frame/layout/crux_browser_view_tabbed_layout_impl.h"
+#include "crux/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_container_view.h"
+#include "crux/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_region_view.h"
+#include "crux/browser/ui/views/sidebar/sidebar_container_view.h"
+#include "crux/browser/ui/views/tabs/crux_browser_tab_strip_controller.h"
+#include "crux/browser/ui/views/tabs/crux_new_tab_button.h"
+#include "crux/browser/ui/views/tabs/crux_tab_container.h"
+#include "crux/browser/ui/views/tabs/crux_tab_strip.h"
+#include "crux/browser/ui/views/tabs/crux_tab_strip_layout_helper.h"
+#include "crux/browser/ui/views/toolbar/crux_toolbar_view.h"
+#include "crux/common/pref_names.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/sidebar/browser/sidebar_service.h"
 #include "build/build_config.h"
 #include "cc/paint/display_item_list.h"
 #include "chrome/browser/profiles/profile.h"
@@ -113,23 +113,23 @@
 #include "ui/platform_window/common/platform_window_defaults.h"
 #endif
 
-// Defined in //brave/browser/ui/views/tabs/vertical_tab_utils.cc.
-bool BraveIsInVerticalTabHotCorner(const gfx::PointF& point_in_screen,
+// Defined in //crux/browser/ui/views/tabs/vertical_tab_utils.cc.
+bool CruxIsInVerticalTabHotCorner(const gfx::PointF& point_in_screen,
                                    BrowserView* browser_view,
                                    bool is_on_right);
 
 class VerticalTabStripBrowserTest : public InProcessBrowserTest {
  public:
   VerticalTabStripBrowserTest() {
-    feature_list_.InitAndEnableFeature(features::kBraveRoundedCornersByDefault);
+    feature_list_.InitAndEnableFeature(features::kCruxRoundedCornersByDefault);
   }
   ~VerticalTabStripBrowserTest() override = default;
 
-  const BraveBrowserView* browser_view() const {
-    return BraveBrowserView::GetBrowserViewForBrowser(browser());
+  const CruxBrowserView* browser_view() const {
+    return CruxBrowserView::GetBrowserViewForBrowser(browser());
   }
-  BraveBrowserView* browser_view() {
-    return BraveBrowserView::GetBrowserViewForBrowser(browser());
+  CruxBrowserView* browser_view() {
+    return CruxBrowserView::GetBrowserViewForBrowser(browser());
   }
   BrowserFrameView* browser_non_client_frame_view() {
     return browser_view()->browser_widget()->GetFrameView();
@@ -139,7 +139,7 @@ class VerticalTabStripBrowserTest : public InProcessBrowserTest {
   }
 
   void ToggleVerticalTabStrip() {
-    brave::ToggleVerticalTabStrip(browser());
+    crux::ToggleVerticalTabStrip(browser());
     browser_non_client_frame_view()->DeprecatedLayoutImmediately();
   }
 
@@ -250,21 +250,21 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, ToggleVerticalTabStrip) {
   // Pre-conditions
   // The default orientation is horizontal.
   ASSERT_FALSE(
-      VerticalTabController::From(browser())->ShouldShowBraveVerticalTabs());
+      VerticalTabController::From(browser())->ShouldShowCruxVerticalTabs());
   ASSERT_EQ(browser_view()->GetWidget(),
             browser_view()->horizontal_tab_strip_for_testing()->GetWidget());
 
   // Show vertical tab strip. This will move tabstrip to its own widget.
   ToggleVerticalTabStrip();
   EXPECT_TRUE(
-      VerticalTabController::From(browser())->ShouldShowBraveVerticalTabs());
+      VerticalTabController::From(browser())->ShouldShowCruxVerticalTabs());
   EXPECT_EQ(browser_view()->GetWidget(),
             browser_view()->horizontal_tab_strip_for_testing()->GetWidget());
 
   // Hide vertical tab strip and restore to the horizontal tabstrip.
   ToggleVerticalTabStrip();
   EXPECT_FALSE(
-      VerticalTabController::From(browser())->ShouldShowBraveVerticalTabs());
+      VerticalTabController::From(browser())->ShouldShowCruxVerticalTabs());
   EXPECT_EQ(browser_view()->GetWidget(),
             browser_view()->horizontal_tab_strip_for_testing()->GetWidget());
 }
@@ -288,7 +288,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
 
   // Horizontal mode (vertical tab off).
   ASSERT_FALSE(
-      VerticalTabController::From(browser())->ShouldShowBraveVerticalTabs());
+      VerticalTabController::From(browser())->ShouldShowCruxVerticalTabs());
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
   InvalidateAndRunLayoutForVerticalTabStrip();
   assert_tab_insets();
@@ -296,7 +296,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   // Vertical mode (vertical tab on).
   ToggleVerticalTabStrip();
   ASSERT_TRUE(
-      VerticalTabController::From(browser())->ShouldShowBraveVerticalTabs());
+      VerticalTabController::From(browser())->ShouldShowCruxVerticalTabs());
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
   InvalidateAndRunLayoutForVerticalTabStrip();
   assert_tab_insets();
@@ -329,7 +329,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, WindowTitle) {
 #endif
 
   ASSERT_TRUE(
-      VerticalTabController::From(browser())->ShouldShowBraveVerticalTabs());
+      VerticalTabController::From(browser())->ShouldShowCruxVerticalTabs());
   ASSERT_EQ(kWindowTitleVisibleByDefault,
             VerticalTabController::From(browser())
                 ->ShouldShowWindowTitleForVerticalTabs());
@@ -339,7 +339,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, WindowTitle) {
 
   auto check_if_window_title_gets_visible = [&]() {
     // Show window title bar
-    brave::ToggleWindowTitleVisibilityForVerticalTabs(browser());
+    crux::ToggleWindowTitleVisibilityForVerticalTabs(browser());
     browser_non_client_frame_view()->DeprecatedLayoutImmediately();
     EXPECT_TRUE(VerticalTabController::From(browser())
                     ->ShouldShowWindowTitleForVerticalTabs());
@@ -354,7 +354,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, WindowTitle) {
   }
 
   // Hide window title bar
-  brave::ToggleWindowTitleVisibilityForVerticalTabs(browser());
+  crux::ToggleWindowTitleVisibilityForVerticalTabs(browser());
   browser_non_client_frame_view()->DeprecatedLayoutImmediately();
   EXPECT_FALSE(VerticalTabController::From(browser())
                    ->ShouldShowWindowTitleForVerticalTabs());
@@ -416,7 +416,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, VisualState) {
   ToggleVerticalTabStrip();
 
   // Pre-condition: Floating mode is enabled by default.
-  using State = BraveVerticalTabStripRegionView::State;
+  using State = CruxVerticalTabStripRegionView::State;
   ASSERT_TRUE(
       VerticalTabController::From(browser())->IsFloatingVerticalTabsEnabled());
   auto* container_view = browser_view()->vertical_tab_strip_container_view();
@@ -429,16 +429,16 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, VisualState) {
   // The strip needs no border inset unless floating (covered by
   // VerticalTabStripInteractiveUITest), because its tabs' own padding spaces
   // them from the contents. See
-  // BraveVerticalTabStripRegionView::UpdateBorder().
+  // CruxVerticalTabStripRegionView::UpdateBorder().
   const int inset_for_expanded_collapsed = 0;
   EXPECT_EQ(inset_for_expanded_collapsed, region_view->GetInsets().width());
 
   // Try Expanding / collapsing
   auto* prefs = browser()->GetProfile()->GetOriginalProfile()->GetPrefs();
-  prefs->SetBoolean(brave_tabs::kVerticalTabsCollapsed, true);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsCollapsed, true);
   EXPECT_EQ(State::kCollapsed, region_view->state());
   EXPECT_EQ(inset_for_expanded_collapsed, region_view->GetInsets().width());
-  prefs->SetBoolean(brave_tabs::kVerticalTabsCollapsed, false);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsCollapsed, false);
   EXPECT_EQ(State::kExpanded, region_view->state());
   EXPECT_EQ(inset_for_expanded_collapsed, region_view->GetInsets().width());
 }
@@ -454,23 +454,23 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   ASSERT_TRUE(region_view);
 
   // Vertical tabs default to expanded. Explicitly turn off floating mode.
-  prefs->SetBoolean(brave_tabs::kVerticalTabsFloatingEnabled, false);
-  ASSERT_EQ(BraveVerticalTabStripRegionView::State::kExpanded,
+  prefs->SetBoolean(crux_tabs::kVerticalTabsFloatingEnabled, false);
+  ASSERT_EQ(CruxVerticalTabStripRegionView::State::kExpanded,
             region_view->state());
 
   // Hiding the toggle button should force the tab strip to collapse, since
   // there is no other way to expand/collapse it, and should force floating
   // mode on regardless of kVerticalTabsFloatingEnabled.
-  prefs->SetBoolean(brave_tabs::kVerticalTabsShowToggleButton, false);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsShowToggleButton, false);
   // A hovered cursor may float the strip, so only check it isn't expanded.
-  EXPECT_NE(BraveVerticalTabStripRegionView::State::kExpanded,
+  EXPECT_NE(CruxVerticalTabStripRegionView::State::kExpanded,
             region_view->state());
-  EXPECT_TRUE(prefs->GetBoolean(brave_tabs::kVerticalTabsCollapsed));
+  EXPECT_TRUE(prefs->GetBoolean(crux_tabs::kVerticalTabsCollapsed));
   EXPECT_TRUE(
       VerticalTabController::From(browser())->IsFloatingVerticalTabsEnabled());
 
   // Re-showing the toggle button should restore normal floating behavior.
-  prefs->SetBoolean(brave_tabs::kVerticalTabsShowToggleButton, true);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsShowToggleButton, true);
   EXPECT_FALSE(
       VerticalTabController::From(browser())->IsFloatingVerticalTabsEnabled());
 }
@@ -487,7 +487,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, LayoutSanity) {
 
   auto* region_view = container_view->vertical_tab_strip_region_view();
   ASSERT_TRUE(region_view);
-  ASSERT_EQ(BraveVerticalTabStripRegionView::State::kExpanded,
+  ASSERT_EQ(CruxVerticalTabStripRegionView::State::kExpanded,
             region_view->state());
 
   auto* model = browser()->tab_strip_model();
@@ -524,7 +524,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
 
   auto* region_view = container_view->vertical_tab_strip_region_view();
   ASSERT_TRUE(region_view);
-  ASSERT_EQ(BraveVerticalTabStripRegionView::State::kExpanded,
+  ASSERT_EQ(CruxVerticalTabStripRegionView::State::kExpanded,
             region_view->state());
 
   auto* model = browser()->tab_strip_model();
@@ -540,13 +540,13 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
   InvalidateAndRunLayoutForVerticalTabStrip();
 
-  auto* brave_tab_container = views::AsViewClass<BraveTabContainer>(
-      views::AsViewClass<BraveTabStrip>(
+  auto* crux_tab_container = views::AsViewClass<CruxTabContainer>(
+      views::AsViewClass<CruxTabStrip>(
           browser_view()->horizontal_tab_strip_for_testing())
           ->GetTabContainerForTesting());
-  ASSERT_FALSE(brave_tab_container->GetTabAtModelIndex(1)->data().pinned);
-  EXPECT_EQ(brave_tab_container->GetPinnedTabsAreaBottom(),
-            brave_tab_container->GetIdealBounds(1).y() -
+  ASSERT_FALSE(crux_tab_container->GetTabAtModelIndex(1)->data().pinned);
+  EXPECT_EQ(crux_tab_container->GetPinnedTabsAreaBottom(),
+            crux_tab_container->GetIdealBounds(1).y() -
                 /*spacing before the first unpinned tab*/
                 tabs::kMarginForVerticalTabContainers)
       << "The firs unpinned tabs y should be aligned to the pinned tab + "
@@ -557,19 +557,19 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   EXPECT_EQ(contents_view_height, region_view->original_region_view_->height());
 
   // Check first unpinned tab's position in floating mode.
-  region_view->SetState(BraveVerticalTabStripRegionView::State::kFloating);
+  region_view->SetState(CruxVerticalTabStripRegionView::State::kFloating);
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
   InvalidateAndRunLayoutForVerticalTabStrip();
 
   EXPECT_EQ(contents_view_height, region_view->original_region_view_->height());
-  region_view->SetState(BraveVerticalTabStripRegionView::State::kExpanded);
+  region_view->SetState(CruxVerticalTabStripRegionView::State::kExpanded);
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
   InvalidateAndRunLayoutForVerticalTabStrip();
 
   // Check if separator is laid out correctly
-  EXPECT_TRUE(brave_tab_container->separator_->GetVisible());
-  EXPECT_EQ(brave_tab_container->separator_->bounds().y(),
-            brave_tab_container->GetPinnedTabsAreaBottom() -
+  EXPECT_TRUE(crux_tab_container->separator_->GetVisible());
+  EXPECT_EQ(crux_tab_container->separator_->bounds().y(),
+            crux_tab_container->GetPinnedTabsAreaBottom() -
                 tabs::kPinnedUnpinnedSeparatorHeight);
 
   AppendTab(browser());  // Add second unpinned tab
@@ -586,17 +586,17 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
 IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, LockLayoutCoalescesLayout) {
   ToggleVerticalTabStrip();
 
-  auto* brave_tab_container = views::AsViewClass<BraveTabContainer>(
-      views::AsViewClass<BraveTabStrip>(
+  auto* crux_tab_container = views::AsViewClass<CruxTabContainer>(
+      views::AsViewClass<CruxTabStrip>(
           browser_view()->horizontal_tab_strip_for_testing())
           ->GetTabContainerForTesting());
-  ASSERT_TRUE(brave_tab_container);
+  ASSERT_TRUE(crux_tab_container);
 
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
   InvalidateAndRunLayoutForVerticalTabStrip();
 
   // Freeze layout the way AddTabs() does during session restore.
-  base::OnceClosure unlock = brave_tab_container->LockLayout();
+  base::OnceClosure unlock = crux_tab_container->LockLayout();
 
   AppendTab(browser());
   AppendTab(browser());
@@ -604,9 +604,9 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, LockLayoutCoalescesLayout) {
 
   // While locked, inserts must not run any layout: the new tabs' ideal
   // bounds stay unset and the preferred size is collapsed.
-  EXPECT_TRUE(brave_tab_container->CalculatePreferredSize({}).IsEmpty());
-  EXPECT_TRUE(brave_tab_container->GetIdealBounds(1).IsEmpty());
-  EXPECT_TRUE(brave_tab_container->GetIdealBounds(2).IsEmpty());
+  EXPECT_TRUE(crux_tab_container->CalculatePreferredSize({}).IsEmpty());
+  EXPECT_TRUE(crux_tab_container->GetIdealBounds(1).IsEmpty());
+  EXPECT_TRUE(crux_tab_container->GetIdealBounds(2).IsEmpty());
 
   // Running the unlock closure lays out the whole batch in a single pass.
   std::move(unlock).Run();
@@ -615,25 +615,25 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, LockLayoutCoalescesLayout) {
 
   ASSERT_EQ(3, browser()->tab_strip_model()->count());
   for (int i = 0; i < 3; ++i) {
-    EXPECT_FALSE(brave_tab_container->GetIdealBounds(i).IsEmpty());
+    EXPECT_FALSE(crux_tab_container->GetIdealBounds(i).IsEmpty());
   }
-  EXPECT_LT(brave_tab_container->GetIdealBounds(0).y(),
-            brave_tab_container->GetIdealBounds(1).y());
-  EXPECT_LT(brave_tab_container->GetIdealBounds(1).y(),
-            brave_tab_container->GetIdealBounds(2).y());
+  EXPECT_LT(crux_tab_container->GetIdealBounds(0).y(),
+            crux_tab_container->GetIdealBounds(1).y());
+  EXPECT_LT(crux_tab_container->GetIdealBounds(1).y(),
+            crux_tab_container->GetIdealBounds(2).y());
 }
 
 IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
                        LockLayoutClosureOutlivesTabContainer) {
   ToggleVerticalTabStrip();
 
-  auto* brave_tab_container = views::AsViewClass<BraveTabContainer>(
-      views::AsViewClass<BraveTabStrip>(
+  auto* crux_tab_container = views::AsViewClass<CruxTabContainer>(
+      views::AsViewClass<CruxTabStrip>(
           browser_view()->horizontal_tab_strip_for_testing())
           ->GetTabContainerForTesting());
-  ASSERT_TRUE(brave_tab_container);
+  ASSERT_TRUE(crux_tab_container);
 
-  base::OnceClosure unlock = brave_tab_container->LockLayout();
+  base::OnceClosure unlock = crux_tab_container->LockLayout();
   CloseBrowserSynchronously(browser());
 
   // The unlock closure is bound to a weak pointer, so running it after the
@@ -646,62 +646,62 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, ScrollBarMode) {
   ToggleVerticalTabStrip();
 
   auto* prefs = browser()->GetProfile()->GetPrefs();
-  auto* pref = prefs->FindPreference(brave_tabs::kVerticalTabsShowScrollbar);
+  auto* pref = prefs->FindPreference(crux_tabs::kVerticalTabsShowScrollbar);
 
   // Check if the default value is false
   EXPECT_TRUE(pref && pref->IsDefaultValue());
-  EXPECT_FALSE(prefs->GetBoolean(brave_tabs::kVerticalTabsShowScrollbar));
+  EXPECT_FALSE(prefs->GetBoolean(crux_tabs::kVerticalTabsShowScrollbar));
 
-  auto* brave_tab_container = views::AsViewClass<BraveTabContainer>(
-      views::AsViewClass<BraveTabStrip>(
+  auto* crux_tab_container = views::AsViewClass<CruxTabContainer>(
+      views::AsViewClass<CruxTabStrip>(
           browser_view()->horizontal_tab_strip_for_testing())
           ->GetTabContainerForTesting());
 
-  EXPECT_TRUE(brave_tab_container);
+  EXPECT_TRUE(crux_tab_container);
   EXPECT_EQ(views::ScrollView::ScrollBarMode::kHiddenButEnabled,
-            brave_tab_container->GetScrollBarMode());
+            crux_tab_container->GetScrollBarMode());
 
   // Turn on the prefs and checks if scrollbar becomes visible
-  prefs->SetBoolean(brave_tabs::kVerticalTabsShowScrollbar, true);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsShowScrollbar, true);
   EXPECT_EQ(views::ScrollView::ScrollBarMode::kEnabled,
-            brave_tab_container->GetScrollBarMode());
+            crux_tab_container->GetScrollBarMode());
 
   // Turning off and on vertical tabs and see if the visibility persists.
   ToggleVerticalTabStrip();
   ToggleVerticalTabStrip();
   EXPECT_EQ(views::ScrollView::ScrollBarMode::kEnabled,
-            brave_tab_container->GetScrollBarMode());
+            crux_tab_container->GetScrollBarMode());
 
   // Checks if scrollbar is hidden when the pref is turned off.
-  prefs->SetBoolean(brave_tabs::kVerticalTabsShowScrollbar, false);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsShowScrollbar, false);
   EXPECT_EQ(views::ScrollView::ScrollBarMode::kHiddenButEnabled,
-            brave_tab_container->GetScrollBarMode());
+            crux_tab_container->GetScrollBarMode());
 }
 
 IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
                        ScrollBarDisabledWhenHorizontal) {
   // Pre-condition: horizontal tab strip
   ASSERT_FALSE(
-      VerticalTabController::From(browser())->ShouldShowBraveVerticalTabs());
+      VerticalTabController::From(browser())->ShouldShowCruxVerticalTabs());
 
-  auto* brave_tab_container = views::AsViewClass<BraveTabContainer>(
-      views::AsViewClass<BraveTabStrip>(
+  auto* crux_tab_container = views::AsViewClass<CruxTabContainer>(
+      views::AsViewClass<CruxTabStrip>(
           browser_view()->horizontal_tab_strip_for_testing())
           ->GetTabContainerForTesting());
 
-  EXPECT_TRUE(brave_tab_container);
+  EXPECT_TRUE(crux_tab_container);
   // Scrollbar should be disabled when not in vertical tab mode
   EXPECT_EQ(views::ScrollView::ScrollBarMode::kDisabled,
-            brave_tab_container->GetScrollBarMode());
-  EXPECT_FALSE(brave_tab_container->scroll_bar_->GetVisible());
+            crux_tab_container->GetScrollBarMode());
+  EXPECT_FALSE(crux_tab_container->scroll_bar_->GetVisible());
 
   // Even if the pref is enabled, scrollbar should be disabled in horizontal
   // mode
   auto* prefs = browser()->GetProfile()->GetPrefs();
-  prefs->SetBoolean(brave_tabs::kVerticalTabsShowScrollbar, true);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsShowScrollbar, true);
   EXPECT_EQ(views::ScrollView::ScrollBarMode::kDisabled,
-            brave_tab_container->GetScrollBarMode());
-  EXPECT_FALSE(brave_tab_container->scroll_bar_->GetVisible());
+            crux_tab_container->GetScrollBarMode());
+  EXPECT_FALSE(crux_tab_container->scroll_bar_->GetVisible());
 }
 
 IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
@@ -709,19 +709,19 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   ToggleVerticalTabStrip();
 
   auto* prefs = browser()->GetProfile()->GetPrefs();
-  prefs->SetBoolean(brave_tabs::kVerticalTabsShowScrollbar, true);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsShowScrollbar, true);
 
-  auto* brave_tab_container = views::AsViewClass<BraveTabContainer>(
-      views::AsViewClass<BraveTabStrip>(
+  auto* crux_tab_container = views::AsViewClass<CruxTabContainer>(
+      views::AsViewClass<CruxTabStrip>(
           browser_view()->horizontal_tab_strip_for_testing())
           ->GetTabContainerForTesting());
 
-  EXPECT_TRUE(brave_tab_container);
+  EXPECT_TRUE(crux_tab_container);
   EXPECT_EQ(views::ScrollView::ScrollBarMode::kEnabled,
-            brave_tab_container->GetScrollBarMode());
+            crux_tab_container->GetScrollBarMode());
   // Scrollbar should be invisible as max scroll offset is 0
-  EXPECT_EQ(0, brave_tab_container->GetMaxScrollOffset());
-  EXPECT_FALSE(brave_tab_container->scroll_bar_->GetVisible());
+  EXPECT_EQ(0, crux_tab_container->GetMaxScrollOffset());
+  EXPECT_FALSE(crux_tab_container->scroll_bar_->GetVisible());
 
   // Add many tabs to trigger scrollbar visibility
   // The scrollbar should be visible when content height exceeds viewport
@@ -730,14 +730,14 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   }
 
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
-  EXPECT_GT(brave_tab_container->GetMaxScrollOffset(), 0);
+  EXPECT_GT(crux_tab_container->GetMaxScrollOffset(), 0);
 
   // After adding many tabs, scrollbar mode should still be enabled
   EXPECT_EQ(views::ScrollView::ScrollBarMode::kEnabled,
-            brave_tab_container->GetScrollBarMode());
+            crux_tab_container->GetScrollBarMode());
 
   // And scrollbar should be visible as max scroll offset is greater than 0
-  EXPECT_TRUE(brave_tab_container->scroll_bar_->GetVisible());
+  EXPECT_TRUE(crux_tab_container->scroll_bar_->GetVisible());
 }
 
 // Due to flakiness, this test is disabled
@@ -746,14 +746,14 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   ToggleVerticalTabStrip();
 
   auto* prefs = browser()->GetProfile()->GetPrefs();
-  prefs->SetBoolean(brave_tabs::kVerticalTabsShowScrollbar, true);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsShowScrollbar, true);
 
-  auto* brave_tab_container = views::AsViewClass<BraveTabContainer>(
-      views::AsViewClass<BraveTabStrip>(
+  auto* crux_tab_container = views::AsViewClass<CruxTabContainer>(
+      views::AsViewClass<CruxTabStrip>(
           browser_view()->horizontal_tab_strip_for_testing())
           ->GetTabContainerForTesting());
 
-  EXPECT_TRUE(brave_tab_container);
+  EXPECT_TRUE(crux_tab_container);
 
   // Add many tabs to make scrollbar visible
   for (int i = 0; i < 30; i++) {
@@ -761,9 +761,9 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   }
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
 
-  ASSERT_TRUE(brave_tab_container->scroll_bar_->GetVisible());
+  ASSERT_TRUE(crux_tab_container->scroll_bar_->GetVisible());
 
-  views::ScrollBar* scroll_bar = brave_tab_container->scroll_bar_.get();
+  views::ScrollBar* scroll_bar = crux_tab_container->scroll_bar_.get();
   EXPECT_TRUE(scroll_bar);
   EXPECT_TRUE(scroll_bar->GetVisible());
 
@@ -773,7 +773,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   EXPECT_EQ(initial_bounds.y(),
             0);  // Should start from top when no pinned tabs
   int initial_pinned_area_bottom =
-      brave_tab_container->GetPinnedTabsAreaBottom();
+      crux_tab_container->GetPinnedTabsAreaBottom();
   EXPECT_EQ(initial_pinned_area_bottom, 0);
 
   auto* model = browser()->tab_strip_model();
@@ -786,7 +786,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   // Get pinned area bottom after pinning
   // Note: GetPinnedTabsAreaBottom() uses GetIdealBounds() which may not be
   // updated immediately, so we check the actual scrollbar bounds instead
-  int pinned_area_bottom = brave_tab_container->GetPinnedTabsAreaBottom();
+  int pinned_area_bottom = crux_tab_container->GetPinnedTabsAreaBottom();
   ASSERT_GE(pinned_area_bottom, 0);
 
   // At least verify that scrollbar bounds changed
@@ -797,22 +797,22 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   EXPECT_EQ(bounds_after_pinning.y(), pinned_area_bottom);
   // Height should be container height minus pinned area bottom
   EXPECT_EQ(bounds_after_pinning.height(),
-            brave_tab_container->height() - pinned_area_bottom);
+            crux_tab_container->height() - pinned_area_bottom);
 
   // Pin more tabs and verify bounds continue to update
-  while (brave_tab_container->GetPinnedTabsAreaBottom() <= pinned_area_bottom) {
+  while (crux_tab_container->GetPinnedTabsAreaBottom() <= pinned_area_bottom) {
     model->SetTabPinned(model->IndexOfFirstNonPinnedTab(), true);
     browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
     InvalidateAndRunLayoutForVerticalTabStrip();
   }
-  pinned_area_bottom = brave_tab_container->GetPinnedTabsAreaBottom();
+  pinned_area_bottom = crux_tab_container->GetPinnedTabsAreaBottom();
 
   // After pinning multiple tabs, scrollbar should be positioned below pinned
   // area
   gfx::Rect bounds_after_pinning_multiple = scroll_bar->bounds();
   EXPECT_EQ(bounds_after_pinning_multiple.y(), pinned_area_bottom);
   EXPECT_EQ(bounds_after_pinning_multiple.height(),
-            brave_tab_container->height() - pinned_area_bottom);
+            crux_tab_container->height() - pinned_area_bottom);
 
   // Unpin all tabs and verify bounds return to initial state
   while (model->IndexOfFirstNonPinnedTab() != 0) {
@@ -820,13 +820,13 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   }
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
   InvalidateAndRunLayoutForVerticalTabStrip();
-  pinned_area_bottom = brave_tab_container->GetPinnedTabsAreaBottom();
+  pinned_area_bottom = crux_tab_container->GetPinnedTabsAreaBottom();
   ASSERT_EQ(pinned_area_bottom, 0);
 
   // After unpinning, scrollbar should return to top when no pinned tabs
   gfx::Rect bounds_after_unpinning = scroll_bar->bounds();
   EXPECT_EQ(bounds_after_unpinning.y(), 0);
-  EXPECT_EQ(bounds_after_unpinning.height(), brave_tab_container->height());
+  EXPECT_EQ(bounds_after_unpinning.height(), crux_tab_container->height());
 }
 
 // Due to flakiness, this test is disabled
@@ -835,14 +835,14 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   ToggleVerticalTabStrip();
 
   auto* prefs = browser()->GetProfile()->GetPrefs();
-  prefs->SetBoolean(brave_tabs::kVerticalTabsShowScrollbar, true);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsShowScrollbar, true);
 
-  auto* brave_tab_container = views::AsViewClass<BraveTabContainer>(
-      views::AsViewClass<BraveTabStrip>(
+  auto* crux_tab_container = views::AsViewClass<CruxTabContainer>(
+      views::AsViewClass<CruxTabStrip>(
           browser_view()->horizontal_tab_strip_for_testing())
           ->GetTabContainerForTesting());
 
-  EXPECT_TRUE(brave_tab_container);
+  EXPECT_TRUE(crux_tab_container);
 
   // Add many tabs to make scrollbar visible and enable scrolling
   for (int i = 0; i < 30; i++) {
@@ -850,7 +850,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   }
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
   InvalidateAndRunLayoutForVerticalTabStrip();
-  views::ScrollBar* scroll_bar = brave_tab_container->scroll_bar_.get();
+  views::ScrollBar* scroll_bar = crux_tab_container->scroll_bar_.get();
   ASSERT_TRUE(scroll_bar->GetVisible());
   const int track_bounds_y = scroll_bar->GetTrackBounds().y();
 
@@ -862,37 +862,37 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   EXPECT_GT(scroll_bar->GetMaxPosition(), 0);
 
   // ## Scroll to middle
-  int middle_offset = brave_tab_container->GetMaxScrollOffset() / 2;
+  int middle_offset = crux_tab_container->GetMaxScrollOffset() / 2;
   ASSERT_GT(middle_offset, 0);
 
-  brave_tab_container->SetScrollOffset(middle_offset);
+  crux_tab_container->SetScrollOffset(middle_offset);
   ASSERT_EQ(scroll_bar->GetTrackBounds().y(), track_bounds_y)
       << "Track bounds y should not changed";
 
   // Verify scroll offset was set correctly
-  ASSERT_EQ(brave_tab_container->scroll_offset_, middle_offset);
+  ASSERT_EQ(crux_tab_container->scroll_offset_, middle_offset);
 
   int position_at_middle = scroll_bar->GetPosition();
   EXPECT_GT(position_at_middle, 0) << scroll_bar->GetTrackBounds().y();
   EXPECT_LT(position_at_middle, scroll_bar->GetMaxPosition());
 
   // ## Scroll to maximum
-  brave_tab_container->SetScrollOffset(
-      brave_tab_container->GetMaxScrollOffset());
+  crux_tab_container->SetScrollOffset(
+      crux_tab_container->GetMaxScrollOffset());
   ASSERT_EQ(scroll_bar->GetTrackBounds().y(), track_bounds_y)
       << "Track bounds y should not changed";
 
   // Verify scroll offset was set correctly
-  ASSERT_EQ(brave_tab_container->scroll_offset_,
-            brave_tab_container->GetMaxScrollOffset());
+  ASSERT_EQ(crux_tab_container->scroll_offset_,
+            crux_tab_container->GetMaxScrollOffset());
   EXPECT_GT(scroll_bar->GetPosition(), position_at_middle);
 
   // ## Scroll back to top
-  brave_tab_container->SetScrollOffset(0);
+  crux_tab_container->SetScrollOffset(0);
   ASSERT_EQ(scroll_bar->GetTrackBounds().y(), track_bounds_y)
       << "Track bounds y should not changed";
   // Verify scroll offset was reset
-  ASSERT_EQ(brave_tab_container->scroll_offset_, 0);
+  ASSERT_EQ(crux_tab_container->scroll_offset_, 0);
   EXPECT_EQ(scroll_bar->GetPosition(), 0);
 
   // Verify min position remains 0
@@ -909,20 +909,20 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, RichAnimationIsDisabled) {
 
   ToggleVerticalTabStrip();
 
-  auto* brave_tab_container = views::AsViewClass<BraveTabContainer>(
-      views::AsViewClass<BraveTabStrip>(
+  auto* crux_tab_container = views::AsViewClass<CruxTabContainer>(
+      views::AsViewClass<CruxTabStrip>(
           browser_view()->horizontal_tab_strip_for_testing())
           ->GetTabContainerForTesting());
 
-  EXPECT_TRUE(brave_tab_container);
+  EXPECT_TRUE(crux_tab_container);
 
   // Add many tabs to make scrollbar visible and enable scrolling
   for (int i = 0; i < 30; i++) {
     AppendTab(browser());
   }
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
-  brave_tab_container->SetScrollOffset(
-      brave_tab_container->GetMaxScrollOffset());
+  crux_tab_container->SetScrollOffset(
+      crux_tab_container->GetMaxScrollOffset());
   InvalidateAndRunLayoutForVerticalTabStrip();
 
   // When closing the last tab from the scrollable vertical tab strip,
@@ -944,7 +944,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   // Navigate to a real URL so the first tab is restorable (about:blank tabs
   // are not saved by TabRestoreService).
   ASSERT_TRUE(
-      ui_test_utils::NavigateToURL(browser(), GURL("brave://version/")));
+      ui_test_utils::NavigateToURL(browser(), GURL("crux://version/")));
 
   // Create 3 tabs total.
   AppendTab(browser());
@@ -997,33 +997,33 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
 }
 
 IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
-                       BraveTabContainerSeparator) {
-  auto* brave_tab_container = views::AsViewClass<BraveTabContainer>(
-      views::AsViewClass<BraveTabStrip>(
+                       CruxTabContainerSeparator) {
+  auto* crux_tab_container = views::AsViewClass<CruxTabContainer>(
+      views::AsViewClass<CruxTabStrip>(
           browser_view()->horizontal_tab_strip_for_testing())
           ->GetTabContainerForTesting());
-  EXPECT_FALSE(brave_tab_container->separator_->GetVisible());
+  EXPECT_FALSE(crux_tab_container->separator_->GetVisible());
 
   auto* model = browser()->tab_strip_model();
   model->SetTabPinned(0, true);
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
-  EXPECT_FALSE(brave_tab_container->separator_->GetVisible());
+  EXPECT_FALSE(crux_tab_container->separator_->GetVisible());
 
   AppendTab(browser());
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
-  EXPECT_FALSE(brave_tab_container->separator_->GetVisible());
+  EXPECT_FALSE(crux_tab_container->separator_->GetVisible());
 
   ToggleVerticalTabStrip();
-  EXPECT_TRUE(brave_tab_container->separator_->GetVisible());
+  EXPECT_TRUE(crux_tab_container->separator_->GetVisible());
 
   auto* tab_strip = browser_view()->horizontal_tab_strip_for_testing();
   EXPECT_EQ(
       tab_strip->tab_at(0)->bounds().bottom() + tabs::kVerticalTabsSpacing,
-      brave_tab_container->separator_->bounds().y());
+      crux_tab_container->separator_->bounds().y());
 
   model->SetTabPinned(0, false);
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
-  EXPECT_FALSE(brave_tab_container->separator_->GetVisible());
+  EXPECT_FALSE(crux_tab_container->separator_->GetVisible());
 
   // Add enough pinned tabs to move separator bounds by creating unpinned tab
   // and pinning it. Check separator bounds is updated properly after pinning
@@ -1036,7 +1036,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
                       ->bounds()
                       .bottom() +
                   tabs::kVerticalTabsSpacing,
-              brave_tab_container->separator_->bounds().y());
+              crux_tab_container->separator_->bounds().y());
   }
 
   // Check separator bounds by unpinning all tabs.
@@ -1047,12 +1047,12 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
 
     const int first_unpinned_tab_index = model->IndexOfFirstNonPinnedTab();
     if (first_unpinned_tab_index == 0) {
-      EXPECT_FALSE(brave_tab_container->separator_->GetVisible());
+      EXPECT_FALSE(crux_tab_container->separator_->GetVisible());
     } else {
       EXPECT_EQ(
           tab_strip->tab_at(first_unpinned_tab_index - 1)->bounds().bottom() +
               tabs::kVerticalTabsSpacing,
-          brave_tab_container->separator_->bounds().y());
+          crux_tab_container->separator_->bounds().y());
     }
   }
 }
@@ -1061,25 +1061,25 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, ExpandedState) {
   // Given that kVerticalTabsExpandedStatePerWindow is false,
   auto* prefs = browser()->GetProfile()->GetPrefs();
   ASSERT_FALSE(
-      prefs->GetBoolean(brave_tabs::kVerticalTabsExpandedStatePerWindow));
+      prefs->GetBoolean(crux_tabs::kVerticalTabsExpandedStatePerWindow));
 
   // When clicking the toggle button,
-  using State = BraveVerticalTabStripRegionView::State;
+  using State = CruxVerticalTabStripRegionView::State;
   auto* region_view_1 = browser_view()
                             ->vertical_tab_strip_container_view_
                             ->vertical_tab_strip_region_view();
   ASSERT_TRUE(region_view_1);
   ASSERT_EQ(State::kExpanded, region_view_1->state());
 
-  static_cast<BraveToolbarView*>(browser_view()->toolbar())
+  static_cast<CruxToolbarView*>(browser_view()->toolbar())
       ->vertical_tab_toggle_button()
       ->button_controller()
       ->NotifyClick();
   EXPECT_EQ(State::kCollapsed, region_view_1->state());
-  EXPECT_TRUE(prefs->GetBoolean(brave_tabs::kVerticalTabsCollapsed));
+  EXPECT_TRUE(prefs->GetBoolean(crux_tabs::kVerticalTabsCollapsed));
 
   // it affects all browsers.
-  auto* region_view_2 = BraveBrowserView::GetBrowserViewForBrowser(
+  auto* region_view_2 = CruxBrowserView::GetBrowserViewForBrowser(
                             CreateBrowserWindow(BrowserWindowCreateParams(
                                 browser()->GetProfile(), true)))
                             ->vertical_tab_strip_container_view_
@@ -1087,17 +1087,17 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, ExpandedState) {
   EXPECT_EQ(State::kCollapsed, region_view_2->state());
 
   // Given that kVerticalTabsExpandedStatePerWindow is true,
-  prefs->SetBoolean(brave_tabs::kVerticalTabsExpandedStatePerWindow, true);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsExpandedStatePerWindow, true);
 
   // When clicking the toggle button,
-  static_cast<BraveToolbarView*>(browser_view()->toolbar())
+  static_cast<CruxToolbarView*>(browser_view()->toolbar())
       ->vertical_tab_toggle_button()
       ->button_controller()
       ->NotifyClick();
 
   // it affects only the browser
   EXPECT_EQ(State::kExpanded, region_view_1->state());
-  EXPECT_FALSE(prefs->GetBoolean(brave_tabs::kVerticalTabsCollapsed));
+  EXPECT_FALSE(prefs->GetBoolean(crux_tabs::kVerticalTabsCollapsed));
   EXPECT_EQ(State::kCollapsed, region_view_2->state());
 
   // Check expanded state is toggled via command.
@@ -1108,8 +1108,8 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, ExpandedState) {
   EXPECT_EQ(State::kCollapsed, region_view_1->state());
 
   // And new browser should follow the preference.
-  prefs->SetBoolean(brave_tabs::kVerticalTabsCollapsed, true);
-  auto* region_view_3 = BraveBrowserView::GetBrowserViewForBrowser(
+  prefs->SetBoolean(crux_tabs::kVerticalTabsCollapsed, true);
+  auto* region_view_3 = CruxBrowserView::GetBrowserViewForBrowser(
                             CreateBrowserWindow(BrowserWindowCreateParams(
                                 browser()->GetProfile(), true)))
                             ->vertical_tab_strip_container_view_
@@ -1121,10 +1121,10 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, ExpandedWidth) {
   // Given that kVerticalTabsExpandedStatePerWindow is false,
   auto* prefs = browser()->GetProfile()->GetPrefs();
   ASSERT_FALSE(
-      prefs->GetBoolean(brave_tabs::kVerticalTabsExpandedStatePerWindow));
+      prefs->GetBoolean(crux_tabs::kVerticalTabsExpandedStatePerWindow));
 
   // When setting the expanded width,
-  using State = BraveVerticalTabStripRegionView::State;
+  using State = CruxVerticalTabStripRegionView::State;
   auto* region_view_1 = browser_view()
                             ->vertical_tab_strip_container_view_
                             ->vertical_tab_strip_region_view();
@@ -1133,10 +1133,10 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, ExpandedWidth) {
 
   region_view_1->SetExpandedWidth(100);
   EXPECT_EQ(100, region_view_1->expanded_width_);
-  EXPECT_EQ(100, prefs->GetValue(brave_tabs::kVerticalTabsExpandedWidth));
+  EXPECT_EQ(100, prefs->GetValue(crux_tabs::kVerticalTabsExpandedWidth));
 
   // it affects all browsers.
-  auto* region_view_2 = BraveBrowserView::GetBrowserViewForBrowser(
+  auto* region_view_2 = CruxBrowserView::GetBrowserViewForBrowser(
                             CreateBrowserWindow(BrowserWindowCreateParams(
                                 browser()->GetProfile(), true)))
                             ->vertical_tab_strip_container_view_
@@ -1144,19 +1144,19 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, ExpandedWidth) {
   EXPECT_EQ(100, region_view_2->expanded_width_);
 
   // Given that kVerticalTabsExpandedStatePerWindow is true,
-  prefs->SetBoolean(brave_tabs::kVerticalTabsExpandedStatePerWindow, true);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsExpandedStatePerWindow, true);
 
   // When clicking the toggle button,
   region_view_1->SetExpandedWidth(200);
 
   // it affects only the browser
   EXPECT_EQ(200, region_view_1->expanded_width_);
-  EXPECT_EQ(200, prefs->GetValue(brave_tabs::kVerticalTabsExpandedWidth));
+  EXPECT_EQ(200, prefs->GetValue(crux_tabs::kVerticalTabsExpandedWidth));
   EXPECT_EQ(100, region_view_2->expanded_width_);
 
   // And new browser should follow the preference.
-  prefs->SetBoolean(brave_tabs::kVerticalTabsCollapsed, true);
-  auto* region_view_3 = BraveBrowserView::GetBrowserViewForBrowser(
+  prefs->SetBoolean(crux_tabs::kVerticalTabsCollapsed, true);
+  auto* region_view_3 = CruxBrowserView::GetBrowserViewForBrowser(
                             CreateBrowserWindow(BrowserWindowCreateParams(
                                 browser()->GetProfile(), true)))
                             ->vertical_tab_strip_container_view_
@@ -1177,7 +1177,7 @@ class VerticalTabStripStringBrowserTest : public VerticalTabStripBrowserTest {
 
   std::unique_ptr<TabContextMenuController> CreateMenuControllerAt(
       int tab_index) {
-    auto* controller = static_cast<BraveBrowserTabStripController*>(
+    auto* controller = static_cast<CruxBrowserTabStripController*>(
         BrowserView::GetBrowserViewForBrowser(browser())
             ->horizontal_tab_strip_for_testing()
             ->controller());
@@ -1192,7 +1192,7 @@ class VerticalTabStripStringBrowserTest : public VerticalTabStripBrowserTest {
   ui::SimpleMenuModel* CreateMenuModelAt(
       TabContextMenuController* context_menu_controller,
       int tab_index) {
-    auto model = std::make_unique<BraveTabMenuModel>(
+    auto model = std::make_unique<CruxTabMenuModel>(
         context_menu_controller, TabMenuModelDelegate::From(browser()),
         browser()->tab_strip_model(), tab_index);
 
@@ -1236,7 +1236,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripStringBrowserTest, ContextMenuString) {
   {
     // Check if there's no "Right" or "Left" in context menu labels when it's
     // vertical tab strip. When this fails, we should revisit
-    // BraveTabMenuModel::GetLabelAt().
+    // CruxTabMenuModel::GetLabelAt().
     EXPECT_TRUE(std::ranges::none_of(get_all_labels(), [](const auto& label) {
 #if BUILDFLAG(IS_MAC)
       return label.contains(u"Right") || label.contains(u"Left");
@@ -1375,7 +1375,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripDragAndDropBrowserTest,
 
   auto* region_view = container_view->vertical_tab_strip_region_view();
   ASSERT_TRUE(region_view);
-  ASSERT_EQ(BraveVerticalTabStripRegionView::State::kExpanded,
+  ASSERT_EQ(CruxVerticalTabStripRegionView::State::kExpanded,
             region_view->state());
 
   // Drag and drop a tab to reorder it -----------------------------------------
@@ -1578,17 +1578,17 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
                        TabsBelowViewportAreHidden) {
   ToggleVerticalTabStrip();
 
-  auto* brave_tab_container = views::AsViewClass<BraveTabContainer>(
-      views::AsViewClass<BraveTabStrip>(
+  auto* crux_tab_container = views::AsViewClass<CruxTabContainer>(
+      views::AsViewClass<CruxTabStrip>(
           browser_view()->horizontal_tab_strip_for_testing())
           ->GetTabContainerForTesting());
-  ASSERT_TRUE(brave_tab_container);
+  ASSERT_TRUE(crux_tab_container);
 
   auto* model = browser()->tab_strip_model();
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
 
   // Add tabs until the strip overflows the viewport by a few tab heights.
-  while (brave_tab_container->GetMaxScrollOffsetForTesting() <
+  while (crux_tab_container->GetMaxScrollOffsetForTesting() <
          3 * tabs::kVerticalTabHeight) {
     AppendTab(browser());
     browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
@@ -1597,20 +1597,20 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
 
   // Scroll to the top: the first tab is in the viewport, the last tab is
   // below it and must be hidden.
-  brave_tab_container->SetScrollOffsetForTesting(0);
+  crux_tab_container->SetScrollOffsetForTesting(0);
   InvalidateAndRunLayoutForVerticalTabStrip();
   EXPECT_TRUE(GetTabAt(browser(), 0)->GetVisible());
   EXPECT_FALSE(GetTabAt(browser(), model->count() - 1)->GetVisible());
 
   // Scroll to the bottom: visibility flips.
-  brave_tab_container->SetScrollOffsetForTesting(
-      brave_tab_container->GetMaxScrollOffsetForTesting());
+  crux_tab_container->SetScrollOffsetForTesting(
+      crux_tab_container->GetMaxScrollOffsetForTesting());
   InvalidateAndRunLayoutForVerticalTabStrip();
   EXPECT_FALSE(GetTabAt(browser(), 0)->GetVisible());
   EXPECT_TRUE(GetTabAt(browser(), model->count() - 1)->GetVisible());
 }
 
-// BraveTabContainer::PaintChildren() paints slot views from the z-order cache
+// CruxTabContainer::PaintChildren() paints slot views from the z-order cache
 // owned by TabContainer. The cache must be refreshed by the paint when it
 // is dirty, so an activation change has to be reflected in the paint order of
 // the very next paint: the active tab is painted last, on top of the others.
@@ -1618,11 +1618,11 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
                        PaintOrderFollowsActiveTab) {
   ToggleVerticalTabStrip();
 
-  auto* brave_tab_container = views::AsViewClass<BraveTabContainer>(
-      views::AsViewClass<BraveTabStrip>(
+  auto* crux_tab_container = views::AsViewClass<CruxTabContainer>(
+      views::AsViewClass<CruxTabStrip>(
           browser_view()->horizontal_tab_strip_for_testing())
           ->GetTabContainerForTesting());
-  ASSERT_TRUE(brave_tab_container);
+  ASSERT_TRUE(crux_tab_container);
 
   auto* tab_strip = browser_view()->horizontal_tab_strip_for_testing();
   auto* model = browser()->tab_strip_model();
@@ -1633,25 +1633,25 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   ASSERT_EQ(3, model->count());
 
   // Paints the container into a throwaway display list. This goes through
-  // BraveTabContainer::PaintChildren() without waiting for a compositor frame.
+  // CruxTabContainer::PaintChildren() without waiting for a compositor frame.
   // The empty invalidation rect makes View::Paint() paint every view
   // unconditionally and skips its paint-root consistency DCHECKs, which would
   // fire because the container is not the root of this paint walk.
   auto paint = [&]() {
     auto list = base::MakeRefCounted<cc::DisplayItemList>();
-    brave_tab_container->Paint(views::PaintInfo::CreateRootPaintInfo(
+    crux_tab_container->Paint(views::PaintInfo::CreateRootPaintInfo(
         ui::PaintContext(list.get(), 1.f, gfx::Rect(), false),
-        brave_tab_container->size()));
+        crux_tab_container->size()));
   };
   auto topmost = [&]() -> views::View* {
-    const auto& cache = brave_tab_container->GetZOrderCacheForTesting();
+    const auto& cache = crux_tab_container->GetZOrderCacheForTesting();
     return cache.empty() ? nullptr : cache.back().view();
   };
 
   model->ActivateTabAt(0);
   tab_strip->StopAnimating();
   paint();
-  EXPECT_EQ(3u, brave_tab_container->GetZOrderCacheForTesting().size());
+  EXPECT_EQ(3u, crux_tab_container->GetZOrderCacheForTesting().size());
   EXPECT_EQ(static_cast<views::View*>(GetTabAt(browser(), 0)), topmost());
 
   // Activating another tab marks the cache dirty. The next paint must rebuild
@@ -1662,7 +1662,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   EXPECT_EQ(static_cast<views::View*>(GetTabAt(browser(), 2)), topmost());
 }
 
-// A scroll of a settled strip takes a fast path (BraveTabContainer::
+// A scroll of a settled strip takes a fast path (CruxTabContainer::
 // ScrollByDelta) that shifts the existing ideal bounds instead of running the
 // full layout. Its result must be indistinguishable from a full layout at the
 // same offset: bounds, visibility and clip paths of every slot view.
@@ -1670,11 +1670,11 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
                        ScrollFastPathMatchesFullLayout) {
   ToggleVerticalTabStrip();
 
-  auto* brave_tab_container = views::AsViewClass<BraveTabContainer>(
-      views::AsViewClass<BraveTabStrip>(
+  auto* crux_tab_container = views::AsViewClass<CruxTabContainer>(
+      views::AsViewClass<CruxTabStrip>(
           browser_view()->horizontal_tab_strip_for_testing())
           ->GetTabContainerForTesting());
-  ASSERT_TRUE(brave_tab_container);
+  ASSERT_TRUE(crux_tab_container);
 
   auto* tab_strip = browser_view()->horizontal_tab_strip_for_testing();
   auto* model = browser()->tab_strip_model();
@@ -1691,7 +1691,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   // position, and a group adds header views that scroll along with the tabs.
   model->SetTabPinned(0, true);
   tab_strip->StopAnimating();
-  while (brave_tab_container->GetMaxScrollOffsetForTesting() <
+  while (crux_tab_container->GetMaxScrollOffsetForTesting() <
          4 * tabs::kVerticalTabHeight) {
     AppendTab(browser());
     tab_strip->StopAnimating();
@@ -1721,27 +1721,27 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   };
 
   // Settle the strip so that the first scroll below takes the fast path.
-  brave_tab_container->CompleteAnimationAndLayout();
+  crux_tab_container->CompleteAnimationAndLayout();
 
-  const int max_offset = brave_tab_container->GetMaxScrollOffsetForTesting();
+  const int max_offset = crux_tab_container->GetMaxScrollOffsetForTesting();
   ASSERT_GT(max_offset, 0);
   for (int offset : {max_offset / 2, max_offset, 0}) {
     SCOPED_TRACE(testing::Message() << "offset " << offset);
 
     // Preconditions of ScrollByDelta(): without them the scroll would fall
     // back to the full layout and this test would compare it with itself.
-    ASSERT_TRUE(brave_tab_container->last_layout_size_ ==
-                brave_tab_container->size());
-    ASSERT_FALSE(brave_tab_container->IsAnimating());
+    ASSERT_TRUE(crux_tab_container->last_layout_size_ ==
+                crux_tab_container->size());
+    ASSERT_FALSE(crux_tab_container->IsAnimating());
 
-    brave_tab_container->SetScrollOffsetForTesting(offset);
+    crux_tab_container->SetScrollOffsetForTesting(offset);
     const std::vector<SlotState> fast = capture();
 
     // Run the full layout at the same offset, which is exactly what
     // SetScrollOffset() did before the fast path existed, and compare.
-    brave_tab_container->InvalidateIdealBounds();
-    brave_tab_container->CompleteAnimationAndLayout();
-    ASSERT_EQ(offset, brave_tab_container->GetScrollOffsetForTesting());
+    crux_tab_container->InvalidateIdealBounds();
+    crux_tab_container->CompleteAnimationAndLayout();
+    ASSERT_EQ(offset, crux_tab_container->GetScrollOffsetForTesting());
     const std::vector<SlotState> full = capture();
 
     ASSERT_EQ(fast.size(), full.size());
@@ -1757,22 +1757,22 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
 IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, ScrollOffset) {
   ToggleVerticalTabStrip();
 
-  auto* brave_tab_container = views::AsViewClass<BraveTabContainer>(
-      views::AsViewClass<BraveTabStrip>(
+  auto* crux_tab_container = views::AsViewClass<CruxTabContainer>(
+      views::AsViewClass<CruxTabStrip>(
           browser_view()->horizontal_tab_strip_for_testing())
           ->GetTabContainerForTesting());
-  ASSERT_TRUE(brave_tab_container);
+  ASSERT_TRUE(crux_tab_container);
 
   auto* model = browser()->tab_strip_model();
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
 
   // Pre-condition: With only one tab, max scroll offset should be 0
   ASSERT_EQ(1, model->count());
-  EXPECT_EQ(0, brave_tab_container->GetMaxScrollOffset());
+  EXPECT_EQ(0, crux_tab_container->GetMaxScrollOffset());
 
   // Adding tabs until they hit the height of the tab strip. When they exceed
   // the height, max scroll offset should be greater than 0.
-  while (brave_tab_container->GetMaxScrollOffset() <= 0) {
+  while (crux_tab_container->GetMaxScrollOffset() <= 0) {
     AppendTab(browser());
     browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
   }
@@ -1788,32 +1788,32 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, ScrollOffset) {
   };
 
   auto available_height = [&]() {
-    return brave_tab_container->height() -
-           brave_tab_container->GetPinnedTabsAreaBottom();
+    return crux_tab_container->height() -
+           crux_tab_container->GetPinnedTabsAreaBottom();
   };
   EXPECT_EQ(unpinned_tabs_total_height(model->count()) - available_height(),
-            brave_tab_container->GetMaxScrollOffset());
+            crux_tab_container->GetMaxScrollOffset());
 
   // When adding foreground tabs, the current scroll offset should be updated
   // so that the new active tab is visible.
-  EXPECT_EQ(brave_tab_container->scroll_offset_,
-            brave_tab_container->GetMaxScrollOffset());
+  EXPECT_EQ(crux_tab_container->scroll_offset_,
+            crux_tab_container->GetMaxScrollOffset());
 
   // ## Pinning a tab test -----------------------------------------------------
   // Add a few more tabs for further testing
-  while (brave_tab_container->GetMaxScrollOffset() <
+  while (crux_tab_container->GetMaxScrollOffset() <
          5 * tabs::kVerticalTabHeight) {
     AppendTab(browser());
     browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
     InvalidateAndRunLayoutForVerticalTabStrip();
   }
   // Make sure that the container has a reasonable height.
-  ASSERT_GT(brave_tab_container->height(), 40);
+  ASSERT_GT(crux_tab_container->height(), 40);
 
   // When pin a tab from the last, pinned tabs area should be updated.
   const int max_scroll_offset_before_pinning =
-      brave_tab_container->GetMaxScrollOffset();
-  int scroll_offset_before_pinning = brave_tab_container->scroll_offset_;
+      crux_tab_container->GetMaxScrollOffset();
+  int scroll_offset_before_pinning = crux_tab_container->scroll_offset_;
   ASSERT_EQ(max_scroll_offset_before_pinning, scroll_offset_before_pinning)
       << "As we added active tabs at the end, the scroll offset should be "
          "equal to the max scroll offset";
@@ -1821,7 +1821,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, ScrollOffset) {
   model->SetTabPinned(model->count() - 1, true);
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
   ASSERT_EQ(1, model->IndexOfFirstNonPinnedTab());
-  EXPECT_EQ(brave_tab_container->GetPinnedTabsAreaBottom(),
+  EXPECT_EQ(crux_tab_container->GetPinnedTabsAreaBottom(),
             tabs::kVerticalTabHeight +
                 2 * tabs::kMarginForVerticalTabContainers +
                 tabs::kPinnedUnpinnedSeparatorHeight);
@@ -1829,38 +1829,38 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, ScrollOffset) {
   // Also max scroll offset should be updated.
   EXPECT_EQ(max_scroll_offset_before_pinning - tabs::kVerticalTabHeight -
                 tabs::kVerticalTabsSpacing +
-                brave_tab_container->GetPinnedTabsAreaBottom(),
-            brave_tab_container->GetMaxScrollOffset());
+                crux_tab_container->GetPinnedTabsAreaBottom(),
+            crux_tab_container->GetMaxScrollOffset());
   EXPECT_EQ(unpinned_tabs_total_height(model->count() -
                                        model->IndexOfFirstNonPinnedTab()) -
                 available_height(),
-            brave_tab_container->GetMaxScrollOffset());
+            crux_tab_container->GetMaxScrollOffset());
 
   // Pin the last tab again, so that the max scroll offset could be smaller
-  scroll_offset_before_pinning = brave_tab_container->scroll_offset_;
+  scroll_offset_before_pinning = crux_tab_container->scroll_offset_;
   model->SetTabPinned(model->count() - 1, true);
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
 
   // Then, current scroll offset should be clamped to the max scroll offset.
-  EXPECT_GT(scroll_offset_before_pinning, brave_tab_container->scroll_offset_);
-  EXPECT_EQ(brave_tab_container->scroll_offset_,
-            brave_tab_container->GetMaxScrollOffset());
+  EXPECT_GT(scroll_offset_before_pinning, crux_tab_container->scroll_offset_);
+  EXPECT_EQ(crux_tab_container->scroll_offset_,
+            crux_tab_container->GetMaxScrollOffset());
 
   // ## Unpin the tab
   model->SetTabPinned(0, false);
   model->SetTabPinned(0, false);
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
-  ASSERT_EQ(0, brave_tab_container->GetPinnedTabsAreaBottom());
+  ASSERT_EQ(0, crux_tab_container->GetPinnedTabsAreaBottom());
 
   // Max scroll offset should be restored after unpinning
   EXPECT_EQ(max_scroll_offset_before_pinning,
-            brave_tab_container->GetMaxScrollOffset());
+            crux_tab_container->GetMaxScrollOffset());
   EXPECT_EQ(unpinned_tabs_total_height(model->count()) - available_height(),
-            brave_tab_container->GetMaxScrollOffset());
+            crux_tab_container->GetMaxScrollOffset());
 
   // ## Removing a tab
   // Scroll offset should be updated
-  int scroll_offset_before_removing = brave_tab_container->scroll_offset_;
+  int scroll_offset_before_removing = crux_tab_container->scroll_offset_;
   model->SelectLastTab();
   model->CloseWebContentsAt(0, TabCloseTypes::CLOSE_USER_GESTURE);
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
@@ -1869,11 +1869,11 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, ScrollOffset) {
 
   // Max scroll offset should be updated
   EXPECT_EQ(unpinned_tabs_total_height(model->count()) - available_height(),
-            brave_tab_container->GetMaxScrollOffset());
+            crux_tab_container->GetMaxScrollOffset());
   // also the current scroll offset should be clamped to the max scroll offset.
-  EXPECT_GT(scroll_offset_before_removing, brave_tab_container->scroll_offset_);
-  EXPECT_EQ(brave_tab_container->scroll_offset_,
-            brave_tab_container->GetMaxScrollOffset());
+  EXPECT_GT(scroll_offset_before_removing, crux_tab_container->scroll_offset_);
+  EXPECT_EQ(crux_tab_container->scroll_offset_,
+            crux_tab_container->GetMaxScrollOffset());
 }
 
 IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
@@ -1881,14 +1881,14 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   // https://github.com/brave/brave-browser/issues/52270
   ToggleVerticalTabStrip();
 
-  auto* brave_tab_container = views::AsViewClass<BraveTabContainer>(
-      views::AsViewClass<BraveTabStrip>(
+  auto* crux_tab_container = views::AsViewClass<CruxTabContainer>(
+      views::AsViewClass<CruxTabStrip>(
           browser_view()->horizontal_tab_strip_for_testing())
           ->GetTabContainerForTesting());
-  ASSERT_TRUE(brave_tab_container);
+  ASSERT_TRUE(crux_tab_container);
 
   // Add tabs until the tab strip overflows enough to scroll by a few tabs.
-  while (brave_tab_container->GetMaxScrollOffsetForTesting() <
+  while (crux_tab_container->GetMaxScrollOffsetForTesting() <
          2 * tabs::kVerticalTabHeight) {
     AppendTab(browser());
     browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
@@ -1897,36 +1897,36 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
 
   // Scroll to the middle of the tab strip.
   const int scroll_offset =
-      brave_tab_container->GetMaxScrollOffsetForTesting() / 2;
+      crux_tab_container->GetMaxScrollOffsetForTesting() / 2;
   ASSERT_GT(scroll_offset, 0);
-  brave_tab_container->SetScrollOffsetForTesting(scroll_offset);
-  ASSERT_EQ(scroll_offset, brave_tab_container->GetScrollOffsetForTesting());
+  crux_tab_container->SetScrollOffsetForTesting(scroll_offset);
+  ASSERT_EQ(scroll_offset, crux_tab_container->GetScrollOffsetForTesting());
 
   // Collapsing the tab strip shouldn't reset the scroll offset. Note that
   // collapsing only changes the tab strip width, so the max scroll offset
   // stays the same and no clamping should happen.
   auto* prefs = browser()->GetProfile()->GetPrefs();
-  prefs->SetBoolean(brave_tabs::kVerticalTabsCollapsed, true);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsCollapsed, true);
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
   InvalidateAndRunLayoutForVerticalTabStrip();
-  EXPECT_EQ(scroll_offset, brave_tab_container->GetScrollOffsetForTesting());
+  EXPECT_EQ(scroll_offset, crux_tab_container->GetScrollOffsetForTesting());
 
   // Expanding the tab strip shouldn't reset the scroll offset either.
-  prefs->SetBoolean(brave_tabs::kVerticalTabsCollapsed, false);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsCollapsed, false);
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
   InvalidateAndRunLayoutForVerticalTabStrip();
-  EXPECT_EQ(scroll_offset, brave_tab_container->GetScrollOffsetForTesting());
+  EXPECT_EQ(scroll_offset, crux_tab_container->GetScrollOffsetForTesting());
 }
 
 IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, ClipPathOnScrollOffset) {
   // https://github.com/brave/brave-browser/issues/51734
   ToggleVerticalTabStrip();
 
-  auto* brave_tab_container = views::AsViewClass<BraveTabContainer>(
-      views::AsViewClass<BraveTabStrip>(
+  auto* crux_tab_container = views::AsViewClass<CruxTabContainer>(
+      views::AsViewClass<CruxTabStrip>(
           browser_view()->horizontal_tab_strip_for_testing())
           ->GetTabContainerForTesting());
-  ASSERT_TRUE(brave_tab_container);
+  ASSERT_TRUE(crux_tab_container);
 
   auto* model = browser()->tab_strip_model();
   model->SetTabPinned(0, true);
@@ -1934,31 +1934,31 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, ClipPathOnScrollOffset) {
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
 
   // Add enough tabs to make the tab strip scrollable
-  while (brave_tab_container->GetMaxScrollOffset() <=
+  while (crux_tab_container->GetMaxScrollOffset() <=
          5 * tabs::kVerticalTabHeight) {
     AppendTab(browser());
     browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
 
     InvalidateAndRunLayoutForVerticalTabStrip();
   }
-  const int container_height = brave_tab_container->height();
+  const int container_height = crux_tab_container->height();
   ASSERT_GT(container_height, 40);
 
   const int pinned_tabs_area_bottom =
-      brave_tab_container->GetPinnedTabsAreaBottom();
+      crux_tab_container->GetPinnedTabsAreaBottom();
 
   ASSERT_GT(pinned_tabs_area_bottom, 0);
-  ASSERT_NE(brave_tab_container->scroll_offset_, 0);
+  ASSERT_NE(crux_tab_container->scroll_offset_, 0);
 
   // Set scroll offset to 0 (top)
-  brave_tab_container->SetScrollOffset(0);
+  crux_tab_container->SetScrollOffset(0);
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
 
   // Verify that UpdateClipPathForSlotViews() was called by checking clip paths
   // All unpinned tabs should have clip path set when pinned tabs exist
   // The clip path should match the visible area bounds
   gfx::Rect expected_clip_bounds_in_container(
-      0, pinned_tabs_area_bottom, brave_tab_container->width(),
+      0, pinned_tabs_area_bottom, crux_tab_container->width(),
       container_height - pinned_tabs_area_bottom);
 
   for (int i = 0; i < model->count(); ++i) {
@@ -1983,7 +1983,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, ClipPathOnScrollOffset) {
 
     // Convert expected clip bounds from container to tab coordinate system
     gfx::Rect expected_clip_bounds_in_tab = views::View::ConvertRectToTarget(
-        brave_tab_container, tab, expected_clip_bounds_in_container);
+        crux_tab_container, tab, expected_clip_bounds_in_container);
 
     // The clip path bounds should match the expected bounds
     EXPECT_EQ(clip_bounds_in_tab, expected_clip_bounds_in_tab)
@@ -1991,8 +1991,8 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, ClipPathOnScrollOffset) {
   }
 
   // Set scroll offset to maximum (bottom)
-  const int max_offset = brave_tab_container->GetMaxScrollOffset();
-  brave_tab_container->SetScrollOffset(max_offset);
+  const int max_offset = crux_tab_container->GetMaxScrollOffset();
+  crux_tab_container->SetScrollOffset(max_offset);
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
 
   // Verify clip paths are updated after scrolling to bottom
@@ -2017,7 +2017,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, ClipPathOnScrollOffset) {
 
     // Convert expected clip bounds from container to tab coordinate system
     gfx::Rect expected_clip_bounds_in_tab = views::View::ConvertRectToTarget(
-        brave_tab_container, tab, expected_clip_bounds_in_container);
+        crux_tab_container, tab, expected_clip_bounds_in_container);
 
     // The clip path bounds should match the expected bounds
     EXPECT_EQ(clip_bounds_in_tab, expected_clip_bounds_in_tab)
@@ -2030,11 +2030,11 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   // Test GetMaxScrollOffset with tab groups
   ToggleVerticalTabStrip();
 
-  auto* brave_tab_container = views::AsViewClass<BraveTabContainer>(
-      views::AsViewClass<BraveTabStrip>(
+  auto* crux_tab_container = views::AsViewClass<CruxTabContainer>(
+      views::AsViewClass<CruxTabStrip>(
           browser_view()->horizontal_tab_strip_for_testing())
           ->GetTabContainerForTesting());
-  ASSERT_TRUE(brave_tab_container);
+  ASSERT_TRUE(crux_tab_container);
 
   // Deflake the test by setting TabGroupSyncService initialized.
   tab_groups::TabGroupSyncService* service =
@@ -2046,7 +2046,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
 
   // Create enough tabs to make the tab strip scrollable
-  while (brave_tab_container->GetMaxScrollOffset() <=
+  while (crux_tab_container->GetMaxScrollOffset() <=
          5 * tabs::kVerticalTabHeight) {
     AppendTab(browser());
     browser_view()->horizontal_tab_strip_for_testing()->StopAnimating();
@@ -2054,13 +2054,13 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
     InvalidateAndRunLayoutForVerticalTabStrip();
   }
 
-  int last_max_scroll_offset = brave_tab_container->GetMaxScrollOffset();
+  int last_max_scroll_offset = crux_tab_container->GetMaxScrollOffset();
   tab_groups::TabGroupId group1 =
       AddTabToNewGroup(browser(), model->count() - 1);
-  EXPECT_GT(brave_tab_container->GetMaxScrollOffset(), last_max_scroll_offset)
+  EXPECT_GT(crux_tab_container->GetMaxScrollOffset(), last_max_scroll_offset)
       << "When adding a tab to a group, max scroll offset should increase, as "
          "group header should be visible";
-  last_max_scroll_offset = brave_tab_container->GetMaxScrollOffset();
+  last_max_scroll_offset = crux_tab_container->GetMaxScrollOffset();
 
   // Collapse the group
   browser_view()
@@ -2072,7 +2072,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
                   ->controller()
                   ->IsGroupCollapsed(group1));
 
-  EXPECT_EQ(brave_tab_container->GetMaxScrollOffset(),
+  EXPECT_EQ(crux_tab_container->GetMaxScrollOffset(),
             last_max_scroll_offset - tabs::kVerticalTabHeight -
                 tabs::kVerticalTabsSpacing)
       << "When collapsing a group, max scroll offset should decrease, by the "
@@ -2081,7 +2081,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
   // Even though all tabs in the group are invisible, the group should be
   // considered as the last visible slot view.
   // https://github.com/brave/brave-browser/issues/51635#issuecomment-3702630411
-  EXPECT_EQ(brave_tab_container->FindVisibleUnpinnedSlotViews()
+  EXPECT_EQ(crux_tab_container->FindVisibleUnpinnedSlotViews()
                 .second->GetTabSlotViewType(),
             TabSlotView::ViewType::kTabGroupHeader);
 }
@@ -2109,14 +2109,14 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest,
     /* Manipulate size and state */                                          \
     auto* prefs = browser()->GetProfile()->GetOriginalProfile()->GetPrefs(); \
     browser_view()->Maximize();                                              \
-    prefs->SetBoolean(brave_tabs::kVerticalTabsCollapsed, true);             \
-    prefs->SetBoolean(brave_tabs::kVerticalTabsCollapsed, false);            \
-    prefs->SetBoolean(brave_tabs::kVerticalTabsCollapsed, true);             \
+    prefs->SetBoolean(crux_tabs::kVerticalTabsCollapsed, true);             \
+    prefs->SetBoolean(crux_tabs::kVerticalTabsCollapsed, false);            \
+    prefs->SetBoolean(crux_tabs::kVerticalTabsCollapsed, true);             \
                                                                              \
     browser_view()->Restore();                                               \
-    prefs->SetBoolean(brave_tabs::kVerticalTabsCollapsed, true);             \
-    prefs->SetBoolean(brave_tabs::kVerticalTabsCollapsed, false);            \
-    prefs->SetBoolean(brave_tabs::kVerticalTabsCollapsed, true);             \
+    prefs->SetBoolean(crux_tabs::kVerticalTabsCollapsed, true);             \
+    prefs->SetBoolean(crux_tabs::kVerticalTabsCollapsed, false);            \
+    prefs->SetBoolean(crux_tabs::kVerticalTabsCollapsed, true);             \
                                                                              \
     /* Get back to horizontal tab strip - there shouldn't be crash */        \
     ToggleVerticalTabStrip();                                                \
@@ -2150,14 +2150,14 @@ class VerticalTabStripSwitchTest : public VerticalTabStripBrowserTest {
 
 IN_PROC_BROWSER_TEST_F(VerticalTabStripSwitchTest, DisableSwitch) {
   EXPECT_FALSE(
-      VerticalTabController::From(browser())->SupportsBraveVerticalTabs());
+      VerticalTabController::From(browser())->SupportsCruxVerticalTabs());
 
   EXPECT_FALSE(
-      VerticalTabController::From(browser())->ShouldShowBraveVerticalTabs());
+      VerticalTabController::From(browser())->ShouldShowCruxVerticalTabs());
   // Even when we toggle on the tab strip, this state should persist.
   ToggleVerticalTabStrip();
   EXPECT_FALSE(
-      VerticalTabController::From(browser())->ShouldShowBraveVerticalTabs());
+      VerticalTabController::From(browser())->ShouldShowCruxVerticalTabs());
 }
 
 class VerticalTabStripMigrationSwitchTest : public VerticalTabStripBrowserTest {
@@ -2178,20 +2178,20 @@ class VerticalTabStripMigrationSwitchTest : public VerticalTabStripBrowserTest {
 // dev/QA switch (see docs/chrome/browser/ui/tabs/vertical_tab_migration.md
 // §8): verifies startup doesn't crash when the switch forces
 // prefs::kVerticalTabsEnabled on before the browser window is created, and
-// that Brave's vertical tabs correctly yield to upstream as a result.
+// that Crux's vertical tabs correctly yield to upstream as a result.
 IN_PROC_BROWSER_TEST_F(VerticalTabStripMigrationSwitchTest,
                        ForceUpstreamNoCrashOnStartup) {
   ASSERT_TRUE(browser());
   EXPECT_TRUE(browser()->GetProfile()->GetPrefs()->GetBoolean(
       prefs::kVerticalTabsEnabled));
   EXPECT_FALSE(
-      VerticalTabController::From(browser())->SupportsBraveVerticalTabs());
+      VerticalTabController::From(browser())->SupportsCruxVerticalTabs());
 }
 
 class VerticalTabStripScrollBarFlagTest : public VerticalTabStripBrowserTest {
  public:
   VerticalTabStripScrollBarFlagTest()
-      : feature_list_(tabs::kBraveVerticalTabScrollBar) {}
+      : feature_list_(tabs::kCruxVerticalTabScrollBar) {}
 
   ~VerticalTabStripScrollBarFlagTest() override = default;
 
@@ -2201,24 +2201,24 @@ class VerticalTabStripScrollBarFlagTest : public VerticalTabStripBrowserTest {
 
 IN_PROC_BROWSER_TEST_F(VerticalTabStripScrollBarFlagTest, MigrationTest) {
   auto* prefs = browser()->GetProfile()->GetPrefs();
-  auto* pref = prefs->FindPreference(brave_tabs::kVerticalTabsShowScrollbar);
+  auto* pref = prefs->FindPreference(crux_tabs::kVerticalTabsShowScrollbar);
   ASSERT_TRUE(pref);
 
   // Check if pref is set to true when user turned on the feature flag.
   EXPECT_FALSE(pref->IsDefaultValue());
-  EXPECT_TRUE(prefs->GetBoolean(brave_tabs::kVerticalTabsShowScrollbar));
+  EXPECT_TRUE(prefs->GetBoolean(crux_tabs::kVerticalTabsShowScrollbar));
 }
 
 class VerticalTabStripHideCompletelyTest : public VerticalTabStripBrowserTest {
  public:
   VerticalTabStripHideCompletelyTest()
-      : feature_list_(tabs::kBraveVerticalTabHideCompletely) {}
+      : feature_list_(tabs::kCruxVerticalTabHideCompletely) {}
 
   ~VerticalTabStripHideCompletelyTest() override = default;
 
   void SetHideCompletelyWhenCollapsed(bool hide) {
     browser()->GetProfile()->GetPrefs()->SetBoolean(
-        brave_tabs::kVerticalTabsHideCompletelyWhenCollapsed, hide);
+        crux_tabs::kVerticalTabsHideCompletelyWhenCollapsed, hide);
   }
 
   void SetUpOnMainThread() override {
@@ -2249,7 +2249,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripHideCompletelyTest, GetMinimumWidth) {
   ASSERT_TRUE(region_view);
 
   region_view->ToggleState();
-  ASSERT_EQ(BraveVerticalTabStripRegionView::State::kCollapsed,
+  ASSERT_EQ(CruxVerticalTabStripRegionView::State::kCollapsed,
             region_view->state());
 
   // The minimum width of the region view should be 0px as it's hidden
@@ -2259,7 +2259,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripHideCompletelyTest, GetMinimumWidth) {
   // When the preference is disabled, the minimum width should be back to
   // 41px(w/o rounded corners) or 40px(with rounded corners) -- the separator
   // thickness is only reserved when the separator is drawn. See
-  // BraveVerticalTabStripRegionView::UpdateBorder().
+  // CruxVerticalTabStripRegionView::UpdateBorder().
   SetHideCompletelyWhenCollapsed(false);
 
   // As rounded corners is on by default minimum size is 40px.
@@ -2271,7 +2271,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripHideCompletelyTest, GetMinimumWidth) {
   EXPECT_EQ(41, region_view->GetMinimumSize().width());
 
   region_view->ToggleState();
-  ASSERT_EQ(BraveVerticalTabStripRegionView::State::kExpanded,
+  ASSERT_EQ(CruxVerticalTabStripRegionView::State::kExpanded,
             region_view->state());
 
   // When expanded, minimum size should not be affected when the hide
@@ -2296,14 +2296,14 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripHideCompletelyTest, ShouldBeInvisible) {
   ASSERT_TRUE(region_view);
 
   region_view->ToggleState();
-  ASSERT_EQ(BraveVerticalTabStripRegionView::State::kCollapsed,
+  ASSERT_EQ(CruxVerticalTabStripRegionView::State::kCollapsed,
             region_view->state());
 
   // When collapsed, it should be invisible.
   EXPECT_FALSE(region_view->GetVisible());
 
   const bool rounded_corners =
-      BraveBrowserView::ShouldUseBraveWebViewRoundedCornersForContents(
+      CruxBrowserView::ShouldUseCruxWebViewRoundedCornersForContents(
           browser());
   // Check contents container doesn't have insets for frame border.
   ASSERT_TRUE(base::test::RunUntil([&]() {
@@ -2312,7 +2312,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripHideCompletelyTest, ShouldBeInvisible) {
   }));
 
   region_view->ToggleState();
-  ASSERT_EQ(BraveVerticalTabStripRegionView::State::kExpanded,
+  ASSERT_EQ(CruxVerticalTabStripRegionView::State::kExpanded,
             region_view->state());
 
   // When expanded, it should get visible again.
@@ -2320,7 +2320,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripHideCompletelyTest, ShouldBeInvisible) {
 
   // When we turn off the preference, it should be visible even when collapsed.
   region_view->ToggleState();
-  ASSERT_EQ(BraveVerticalTabStripRegionView::State::kCollapsed,
+  ASSERT_EQ(CruxVerticalTabStripRegionView::State::kCollapsed,
             region_view->state());
   ASSERT_FALSE(region_view->GetVisible());
   SetHideCompletelyWhenCollapsed(false);
@@ -2344,7 +2344,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripHideCompletelyTest,
   // Collapse the region view so it's hidden completely.
   SetHideCompletelyWhenCollapsed(true);
   region_view->ToggleState();
-  EXPECT_EQ(BraveVerticalTabStripRegionView::State::kCollapsed,
+  EXPECT_EQ(CruxVerticalTabStripRegionView::State::kCollapsed,
             region_view->state());
   EXPECT_FALSE(region_view->GetVisible());
   EXPECT_FALSE(region_view->GetVisible());
@@ -2368,12 +2368,12 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripHideCompletelyTest,
 
   // Completely hide again to test mouse position outside hot corner area.
   region_view->ToggleState();
-  EXPECT_EQ(BraveVerticalTabStripRegionView::State::kExpanded,
+  EXPECT_EQ(CruxVerticalTabStripRegionView::State::kExpanded,
             region_view->state());
   EXPECT_TRUE(region_view->GetVisible());
 
   region_view->ToggleState();
-  EXPECT_EQ(BraveVerticalTabStripRegionView::State::kCollapsed,
+  EXPECT_EQ(CruxVerticalTabStripRegionView::State::kCollapsed,
             region_view->state());
   EXPECT_FALSE(region_view->GetVisible());
 
@@ -2394,7 +2394,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripHideCompletelyTest,
 IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, VerticalTabLayoutInRTL) {
   ToggleVerticalTabStrip();
   ASSERT_TRUE(
-      VerticalTabController::From(browser())->ShouldShowBraveVerticalTabs());
+      VerticalTabController::From(browser())->ShouldShowCruxVerticalTabs());
 
   // Disable rounded corners as vertical tab is 1px-off when it's on right-side.
   // This could make this test flaky.
@@ -2436,7 +2436,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripBrowserTest, VerticalTabLayoutInRTL) {
   EXPECT_LE(vertical_tab_bounds.right(), contents_bounds_in_screen.x());
 
   // --- Tab strip on right (kVerticalTabsOnRight = true) ---
-  prefs->SetBoolean(brave_tabs::kVerticalTabsOnRight, true);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsOnRight, true);
   ASSERT_TRUE(VerticalTabController::From(browser())->IsVerticalTabOnRight());
 
   // Put sidebar on left to make vertical alone on right-side.
@@ -2482,7 +2482,7 @@ class UpstreamVerticalTabsTest : public InProcessBrowserTest {
 
   void SetHideCompletelyWhenCollapsed(bool hide) {
     browser()->GetProfile()->GetPrefs()->SetBoolean(
-        brave_tabs::kVerticalTabsHideCompletelyWhenCollapsed, hide);
+        crux_tabs::kVerticalTabsHideCompletelyWhenCollapsed, hide);
   }
 
   void RequestCollapseAndLayout(bool collapse) {
@@ -2497,7 +2497,7 @@ class UpstreamVerticalTabsTest : public InProcessBrowserTest {
 
 // Regression test: When Chromium's upstream vertical tabs are active,
 // TabStrip::Initialize() is never called so tab_container_ remains null.
-// BraveTabStrip::UpdateOrientation() was crashing by accessing the null
+// CruxTabStrip::UpdateOrientation() was crashing by accessing the null
 // tab_container_ via SetAvailableWidthCallback() during startup.
 IN_PROC_BROWSER_TEST_F(UpstreamVerticalTabsTest, NoCrashOnStartup) {
   // Simulate the user choosing "Side" in Tab strip position settings,
@@ -2574,19 +2574,19 @@ class UpstreamVerticalTabsPositionTest : public UpstreamVerticalTabsTest {
     state_controller()->RequestCollapse(false);
   }
 
-  BraveBrowserView* brave_browser_view() {
-    return BraveBrowserView::GetBrowserViewForBrowser(browser());
+  CruxBrowserView* crux_browser_view() {
+    return CruxBrowserView::GetBrowserViewForBrowser(browser());
   }
 
   void SetOnRight(bool on_right) {
     browser()->GetProfile()->GetPrefs()->SetBoolean(
-        brave_tabs::kVerticalTabsOnRight, on_right);
+        crux_tabs::kVerticalTabsOnRight, on_right);
     LayoutNow();
   }
 
   void LayoutNow() {
-    views::test::RunScheduledLayout(brave_browser_view());
-    brave_browser_view()->DeprecatedLayoutImmediately();
+    views::test::RunScheduledLayout(crux_browser_view());
+    crux_browser_view()->DeprecatedLayoutImmediately();
   }
 
   void ExpectFloatingCornersAreOnTrailingSide(
@@ -2594,7 +2594,7 @@ class UpstreamVerticalTabsPositionTest : public UpstreamVerticalTabsTest {
       base::Location location = base::Location::Current()) {
     SCOPED_TRACE(location.ToString());
     int count = 0;
-    for (views::View* child : brave_browser_view()->children()) {
+    for (views::View* child : crux_browser_view()->children()) {
       auto* corner = views::AsViewClass<CustomFloatingCorner>(child);
       if (!corner) {
         continue;
@@ -2619,11 +2619,11 @@ IN_PROC_BROWSER_TEST_F(UpstreamVerticalTabsPositionTest, PositionFollowsPref) {
 
   SetOnRight(true);
   EXPECT_FALSE(region->IsVerticalTabStripLeading());
-  EXPECT_EQ(brave_browser_view()->width(), region->bounds().right());
+  EXPECT_EQ(crux_browser_view()->width(), region->bounds().right());
   EXPECT_GT(region->width(), 0);
 
   // Contents must sit beside the strip, not under it.
-  auto* contents = brave_browser_view()->contents_container();
+  auto* contents = crux_browser_view()->contents_container();
   EXPECT_LE(contents->bounds().right(), region->bounds().x());
   ExpectFloatingCornersAreOnTrailingSide(/*trailing=*/true);
 
@@ -2654,7 +2654,7 @@ IN_PROC_BROWSER_TEST_F(UpstreamVerticalTabsPositionTest,
   LayoutNow();
   // The strip grows over the toolbar without moving its trailing edge.
   ASSERT_LT(region->bounds().x(), collapsed_x);
-  ASSERT_EQ(brave_browser_view()->width(), region->bounds().right());
+  ASSERT_EQ(crux_browser_view()->width(), region->bounds().right());
 
   views::View* collapse_button = region->GetTopContainer()->GetCollapseButton();
   ASSERT_TRUE(collapse_button);
@@ -2662,7 +2662,7 @@ IN_PROC_BROWSER_TEST_F(UpstreamVerticalTabsPositionTest,
 
   gfx::Point point = collapse_button->GetLocalBounds().CenterPoint();
   views::View::ConvertPointToWidget(collapse_button, &point);
-  auto* frame_view = brave_browser_view()->browser_widget()->GetFrameView();
+  auto* frame_view = crux_browser_view()->browser_widget()->GetFrameView();
   EXPECT_NE(HTCAPTION, frame_view->NonClientHitTest(point));
 }
 
@@ -2684,10 +2684,10 @@ IN_PROC_BROWSER_TEST_F(UpstreamVerticalTabsPositionTest,
 // is drawn over it.
 IN_PROC_BROWSER_TEST_F(UpstreamVerticalTabsPositionTest,
                        SidebarIsBelowVerticalTabStripInZOrder) {
-  auto* sidebar = brave_browser_view()->sidebar_container_view();
+  auto* sidebar = crux_browser_view()->sidebar_container_view();
   ASSERT_TRUE(sidebar);
-  auto sidebar_index = brave_browser_view()->GetIndexOf(sidebar);
-  auto region_index = brave_browser_view()->GetIndexOf(region_view());
+  auto sidebar_index = crux_browser_view()->GetIndexOf(sidebar);
+  auto region_index = crux_browser_view()->GetIndexOf(region_view());
   ASSERT_TRUE(sidebar_index);
   ASSERT_TRUE(region_index);
   EXPECT_LT(*sidebar_index, *region_index);
@@ -2697,7 +2697,7 @@ IN_PROC_BROWSER_TEST_F(UpstreamVerticalTabsPositionTest,
 // next to the strip rather than overlapping it.
 IN_PROC_BROWSER_TEST_F(UpstreamVerticalTabsPositionTest,
                        SidebarNextToVerticalTabStripOnSameSide) {
-  auto* sidebar = brave_browser_view()->sidebar_container_view();
+  auto* sidebar = crux_browser_view()->sidebar_container_view();
   ASSERT_TRUE(sidebar);
   sidebar->SetSidebarShowOption(
       sidebar::SidebarService::ShowSidebarOption::kShowAlways);
@@ -2717,13 +2717,13 @@ IN_PROC_BROWSER_TEST_F(UpstreamVerticalTabsPositionTest,
 }
 
 // The upstream strip's reserved width is the region view's preferred width
-// when every guard passes, and 0 once Brave's own vertical tabs take over.
+// when every guard passes, and 0 once Crux's own vertical tabs take over.
 IN_PROC_BROWSER_TEST_F(UpstreamVerticalTabsPositionTest,
                        UpstreamVerticalTabStripWidth) {
   auto* region = region_view();
   ASSERT_TRUE(region);
-  auto* layout = static_cast<BraveBrowserViewTabbedLayoutImpl*>(
-      brave_browser_view()->GetBrowserViewLayoutForTesting());
+  auto* layout = static_cast<CruxBrowserViewTabbedLayoutImpl*>(
+      crux_browser_view()->GetBrowserViewLayoutForTesting());
 
   EXPECT_GT(region->GetPreferredSize().width(), 0);
   EXPECT_EQ(region->GetPreferredSize().width(),
@@ -2735,31 +2735,31 @@ IN_PROC_BROWSER_TEST_F(UpstreamVerticalTabsPositionTest,
 }
 
 IN_PROC_BROWSER_TEST_F(UpstreamVerticalTabsPositionTest, HotCornerSide) {
-  auto* view = brave_browser_view();
+  auto* view = crux_browser_view();
   const gfx::Rect bounds = view->GetBoundingBoxInScreenForMouseOverHandling();
   const gfx::PointF left_point(bounds.x() + 2, bounds.y() + 10);
   const gfx::PointF right_point(bounds.right() - 2, bounds.y() + 10);
   const gfx::PointF middle_point(bounds.CenterPoint());
 
-  EXPECT_TRUE(BraveIsInVerticalTabHotCorner(left_point, view, false));
-  EXPECT_FALSE(BraveIsInVerticalTabHotCorner(right_point, view, false));
-  EXPECT_FALSE(BraveIsInVerticalTabHotCorner(middle_point, view, false));
+  EXPECT_TRUE(CruxIsInVerticalTabHotCorner(left_point, view, false));
+  EXPECT_FALSE(CruxIsInVerticalTabHotCorner(right_point, view, false));
+  EXPECT_FALSE(CruxIsInVerticalTabHotCorner(middle_point, view, false));
 
-  EXPECT_FALSE(BraveIsInVerticalTabHotCorner(left_point, view, true));
-  EXPECT_TRUE(BraveIsInVerticalTabHotCorner(right_point, view, true));
-  EXPECT_FALSE(BraveIsInVerticalTabHotCorner(middle_point, view, true));
+  EXPECT_FALSE(CruxIsInVerticalTabHotCorner(left_point, view, true));
+  EXPECT_TRUE(CruxIsInVerticalTabHotCorner(right_point, view, true));
+  EXPECT_FALSE(CruxIsInVerticalTabHotCorner(middle_point, view, true));
 }
 
 class VerticalTabStripFocusModeTest : public VerticalTabStripBrowserTest {
  public:
-  VerticalTabStripFocusModeTest() : feature_list_(features::kBraveFocusMode) {}
+  VerticalTabStripFocusModeTest() : feature_list_(features::kCruxFocusMode) {}
   ~VerticalTabStripFocusModeTest() override = default;
 
   FocusModeController* focus_mode_controller() {
     return FocusModeController::From(browser());
   }
 
-  BraveVerticalTabStripRegionView* GetRegionView() {
+  CruxVerticalTabStripRegionView* GetRegionView() {
     return browser_view()
         ->vertical_tab_strip_container_view()
         ->vertical_tab_strip_region_view();
@@ -2767,7 +2767,7 @@ class VerticalTabStripFocusModeTest : public VerticalTabStripBrowserTest {
 
   void SetCollapsedPref(bool collapsed) {
     browser()->GetProfile()->GetOriginalProfile()->GetPrefs()->SetBoolean(
-        brave_tabs::kVerticalTabsCollapsed, collapsed);
+        crux_tabs::kVerticalTabsCollapsed, collapsed);
   }
 
  private:
@@ -2779,7 +2779,7 @@ class VerticalTabStripFocusModeTest : public VerticalTabStripBrowserTest {
 IN_PROC_BROWSER_TEST_F(VerticalTabStripFocusModeTest,
                        EntersFloatingAndRestoresExpandedState) {
   ToggleVerticalTabStrip();
-  using State = BraveVerticalTabStripRegionView::State;
+  using State = CruxVerticalTabStripRegionView::State;
 
   ASSERT_TRUE(focus_mode_controller());
   auto* region_view = GetRegionView();
@@ -2812,7 +2812,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripFocusModeTest,
 // was collapsed before Focus Mode is restored to collapsed, not expanded.
 IN_PROC_BROWSER_TEST_F(VerticalTabStripFocusModeTest, RestoresCollapsedState) {
   ToggleVerticalTabStrip();
-  using State = BraveVerticalTabStripRegionView::State;
+  using State = CruxVerticalTabStripRegionView::State;
 
   auto* region_view = GetRegionView();
   ASSERT_TRUE(region_view);

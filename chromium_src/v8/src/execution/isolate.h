@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_V8_SRC_EXECUTION_ISOLATE_H_
-#define BRAVE_CHROMIUM_SRC_V8_SRC_EXECUTION_ISOLATE_H_
+#ifndef CRUX_CHROMIUM_SRC_V8_SRC_EXECUTION_ISOLATE_H_
+#define CRUX_CHROMIUM_SRC_V8_SRC_EXECUTION_ISOLATE_H_
 
 #include "v8/include/v8-isolate.h"
 
-#include "brave/v8/include/v8-isolate-page-graph-utils.h"
+#include "crux/v8/include/v8-isolate-page-graph-utils.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 
 #define api_interrupts_queue_                                                \
   api_interrupts_queue_;                                                     \
@@ -29,12 +29,12 @@
  private:                                                                    \
   v8::page_graph::PageGraphDelegate* page_graph_delegate_ = nullptr
 
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 
 #include <v8/src/execution/isolate.h>  // IWYU pragma: export
 
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 #undef api_interrupts_queue_
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 
-#endif  // BRAVE_CHROMIUM_SRC_V8_SRC_EXECUTION_ISOLATE_H_
+#endif  // CRUX_CHROMIUM_SRC_V8_SRC_EXECUTION_ISOLATE_H_

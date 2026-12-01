@@ -21,7 +21,7 @@ use log::debug;
 use tracing_log::LogTracer;
 
 chromium::import! {
-    pub "//brave/components/skus/browser/rs/lib:rust_lib" as skus;
+    pub "//crux/components/skus/browser/rs/lib:rust_lib" as skus;
 }
 
 use crate::httpclient::{HttpRoundtripContext, WakeupContext};
@@ -219,13 +219,13 @@ mod ffi {
 
     #[namespace = "skus::mojom"]
     extern "C++" {
-        include!("brave/components/skus/common/skus_sdk.mojom-shared.h");
+        include!("crux/components/skus/common/skus_sdk.mojom-shared.h");
 
         type SkusResultCode;
     }
 
     unsafe extern "C++" {
-        include!("brave/components/skus/browser/rs/cxx/src/shim.h");
+        include!("crux/components/skus/browser/rs/cxx/src/shim.h");
 
         type SkusContext;
         type SkusUrlLoader;

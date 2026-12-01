@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_EMAIL_ALIASES_EMAIL_ALIASES_SERVICE_FACTORY_H_
-#define BRAVE_BROWSER_EMAIL_ALIASES_EMAIL_ALIASES_SERVICE_FACTORY_H_
+#ifndef CRUX_BROWSER_EMAIL_ALIASES_EMAIL_ALIASES_SERVICE_FACTORY_H_
+#define CRUX_BROWSER_EMAIL_ALIASES_EMAIL_ALIASES_SERVICE_FACTORY_H_
 
 #include <memory>
 
-#include "brave/components/email_aliases/email_aliases.mojom.h"
+#include "crux/components/email_aliases/email_aliases.mojom.h"
 #include "chrome/browser/profiles/profile_keyed_service_factory.h"
 #include "mojo/public/cpp/bindings/pending_receiver.h"
 
@@ -43,4 +43,4 @@ class EmailAliasesServiceFactory : public ProfileKeyedServiceFactory {
 
 }  // namespace email_aliases
 
-#endif  // BRAVE_BROWSER_EMAIL_ALIASES_EMAIL_ALIASES_SERVICE_FACTORY_H_
+#endif  // CRUX_BROWSER_EMAIL_ALIASES_EMAIL_ALIASES_SERVICE_FACTORY_H_

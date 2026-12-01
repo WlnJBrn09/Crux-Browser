@@ -5,8 +5,8 @@
 
 #include "third_party/blink/renderer/modules/keyboard/navigator_keyboard.h"
 
-#include "brave/third_party/blink/renderer/brave_farbling_constants.h"
-#include "brave/third_party/blink/renderer/core/farbling/brave_session_cache.h"
+#include "crux/third_party/blink/renderer/crux_farbling_constants.h"
+#include "crux/third_party/blink/renderer/core/farbling/crux_session_cache.h"
 #include "third_party/blink/public/platform/web_content_settings_client.h"
 
 #define keyboard keyboard_ChromiumImpl
@@ -18,9 +18,9 @@ namespace blink {
 // static
 Keyboard* NavigatorKeyboard::keyboard(Navigator& navigator) {
   if (ExecutionContext* context = navigator.GetExecutionContext()) {
-    if (brave::GetBraveFarblingLevelFor(
-            context, ContentSettingsType::BRAVE_WEBCOMPAT_KEYBOARD,
-            BraveFarblingLevel::OFF) != BraveFarblingLevel::OFF) {
+    if (crux::GetCruxFarblingLevelFor(
+            context, ContentSettingsType::CRUX_WEBCOMPAT_KEYBOARD,
+            CruxFarblingLevel::OFF) != CruxFarblingLevel::OFF) {
       return nullptr;
     }
   }

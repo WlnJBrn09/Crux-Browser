@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/webcompat_reporter/browser/webcompat_report_uploader.h"
+#include "crux/components/webcompat_reporter/browser/webcompat_report_uploader.h"
 
 #include <memory>
 #include <optional>
@@ -14,7 +14,7 @@
 #include "base/test/task_environment.h"
 #include "base/test/values_test_util.h"
 #include "base/values.h"
-#include "brave/components/brave_stats/browser/brave_stats_updater_util.h"
+#include "crux/components/crux_stats/browser/crux_stats_updater_util.h"
 #include "services/network/public/cpp/resource_request.h"
 #include "services/network/public/cpp/weak_wrapper_shared_url_loader_factory.h"
 #include "services/network/test/test_url_loader_factory.h"
@@ -66,7 +66,7 @@ class WebcompatReportUploaderUnitTest : public testing::Test {
 TEST_F(WebcompatReportUploaderUnitTest, GenerateReport) {
   auto report_empty = webcompat_reporter::mojom::ReportInfo::New();
   EXPECT_EQ(TestReportGeneration(std::move(report_empty)),
-            base::DictValue().Set("api_key", brave_stats::GetAPIKey()));
+            base::DictValue().Set("api_key", crux_stats::GetAPIKey()));
 
   std::vector<webcompat_reporter::mojom::ComponentInfoPtr> components;
   components.push_back(
@@ -98,9 +98,9 @@ TEST_F(WebcompatReportUploaderUnitTest, GenerateReport) {
           .Set("adBlockLists", *report_copy->ad_block_list_names)
           .Set("adBlockSetting", *report_copy->ad_block_setting)
           .Set("additionalDetails", *report_copy->details)
-          .Set("api_key", brave_stats::GetAPIKey())
+          .Set("api_key", crux_stats::GetAPIKey())
           .Set("block_scripts", *report_copy->block_scripts == "true")
-          .Set("braveVPNEnabled", report_copy->brave_vpn_connected.has_value())
+          .Set("cruxVPNEnabled", report_copy->crux_vpn_connected.has_value())
           .Set("category", *report_copy->category)
           .Set("channel", *report_copy->channel)
           .Set("contactInfo", *report_copy->contact)
@@ -116,7 +116,7 @@ TEST_F(WebcompatReportUploaderUnitTest, GenerateReport) {
           .Set("adblockOnlyModeEnabled",
                report_copy->adblock_only_mode_enabled.has_value())
           .Set("url", GURL(report_copy->report_url.value()).spec())
-          .Set("version", *report_copy->brave_version)
+          .Set("version", *report_copy->crux_version)
           .Set("webcompatReportErrors", std::move(errors_list)));
 }
 

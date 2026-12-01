@@ -4,7 +4,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Compile everything with the Brave compiler config.
+  - description: Compile everything with the Crux compiler config.
     add_literal_to_variable:
       variable: default_compiler_configs
-      literal: '[ "//brave/build:compiler" ]'
+      literal: '[ "//crux/build:compiler" ]'

@@ -22,10 +22,10 @@ const genPath = process.env.ROOT_GEN_DIR as string
 
 if (!fs.existsSync(genPath)) {
   throw new Error(
-    "Failed to find build output 'gen' folder! Have you run a brave-core build yet with the specified (or default) configuration?",
+    "Failed to find build output 'gen' folder! Have you run a crux-core build yet with the specified (or default) configuration?",
   )
 }
-console.log(`Using brave-core generated dependency path of '${genPath}'`)
+console.log(`Using crux-core generated dependency path of '${genPath}'`)
 
 // Override the path map we use in the browser with some additional mock
 // directories, so that we can replace things in Storybook.
@@ -33,7 +33,7 @@ const pathMap = generatePathMapWithWebMocks(genPath)
 pathMap['$storybook'] = path.resolve(__dirname, '../../web/storybook')
 
 const buildFlags = JSON.parse(
-  fs.readFileSync(path.join(genPath, 'brave/build_flags.json'), 'utf8'),
+  fs.readFileSync(path.join(genPath, 'crux/build_flags.json'), 'utf8'),
 )
 buildFlags.is_storybook = true
 
@@ -105,7 +105,7 @@ export default async ({
 
   config.plugins!.push(
     provideNodeGlobals,
-    useMockedModules(['bridge', 'brave_rewards_api_proxy']),
+    useMockedModules(['bridge', 'crux_rewards_api_proxy']),
     ...chromePrefixReplacers(pathMap),
   )
 

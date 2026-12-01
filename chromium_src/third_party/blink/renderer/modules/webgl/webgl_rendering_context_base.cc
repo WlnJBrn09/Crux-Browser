@@ -7,8 +7,8 @@
 
 #include <optional>
 
-#include "brave/third_party/blink/renderer/bindings/core/webgl/webgl_farbled_extension_handler.h"
-#include "brave/third_party/blink/renderer/core/farbling/brave_session_cache.h"
+#include "crux/third_party/blink/renderer/bindings/core/webgl/webgl_farbled_extension_handler.h"
+#include "crux/third_party/blink/renderer/core/farbling/crux_session_cache.h"
 #include "third_party/blink/public/common/features.h"
 #include "third_party/blink/renderer/bindings/modules/v8/webgl_any.h"
 #include "third_party/blink/renderer/core/dom/document.h"
@@ -33,10 +33,10 @@ bool IsStrictFingerprintingEnabledForHost(
   if (!host) {
     return false;
   }
-  return brave::IsStrictFingerprintingEnabled(
+  return crux::IsStrictFingerprintingEnabled(
       host->GetTopExecutionContext(),
-      is_webgl2 ? ContentSettingsType::BRAVE_WEBCOMPAT_WEBGL2
-                : ContentSettingsType::BRAVE_WEBCOMPAT_WEBGL);
+      is_webgl2 ? ContentSettingsType::CRUX_WEBCOMPAT_WEBGL2
+                : ContentSettingsType::CRUX_WEBCOMPAT_WEBGL);
 }
 
 blink::ScriptValue GetWebGLDebugInfoValue(
@@ -45,27 +45,27 @@ blink::ScriptValue GetWebGLDebugInfoValue(
     const WebGLDebugRendererInfoType type,
     const blink::String original_string_value,
     bool is_webgl2) {
-  auto level = brave::GetBraveFarblingLevelFor(
+  auto level = crux::GetCruxFarblingLevelFor(
       host->GetTopExecutionContext(),
-      is_webgl2 ? ContentSettingsType::BRAVE_WEBCOMPAT_WEBGL2
-                : ContentSettingsType::BRAVE_WEBCOMPAT_WEBGL,
-      BraveFarblingLevel::OFF);
+      is_webgl2 ? ContentSettingsType::CRUX_WEBCOMPAT_WEBGL2
+                : ContentSettingsType::CRUX_WEBCOMPAT_WEBGL,
+      CruxFarblingLevel::OFF);
   blink::ScriptValue original_script_value =
       blink::WebGLAny(script_state, original_string_value);
 
   switch (level) {
-    case BraveFarblingLevel::OFF:
+    case CruxFarblingLevel::OFF:
       return original_script_value;
-    case BraveFarblingLevel::BALANCED:
+    case CruxFarblingLevel::BALANCED:
       return base::FeatureList::IsEnabled(
                  blink::features::kWebGLBalancedFingerprintingProtection)
-                 ? blink::WebGLAny(script_state, blink::String("Brave"))
+                 ? blink::WebGLAny(script_state, blink::String("Crux"))
                  : original_script_value;
-    case BraveFarblingLevel::MAXIMUM:
+    case CruxFarblingLevel::MAXIMUM:
       return blink::WebGLAny(
           script_state,
           blink::String(
-              brave::BraveSessionCache::From(*(host->GetTopExecutionContext()))
+              crux::CruxSessionCache::From(*(host->GetTopExecutionContext()))
                   .GenerateRandomString(
                       type == WebGLDebugRendererInfoType::VENDOR
                           ? kUnmaskedVendorWebGL
@@ -78,48 +78,48 @@ blink::ScriptValue GetWebGLDebugInfoValue(
 
 }  // namespace
 
-#define BRAVE_WEBGL_RENDERING_CONTEXT_BASE_RETURN               \
+#define CRUX_WEBGL_RENDERING_CONTEXT_BASE_RETURN               \
   if (IsStrictFingerprintingEnabledForHost(Host(), IsWebGL2())) \
     return;
 
-#define BRAVE_WEBGL_RENDERING_CONTEXT_BASE_NULLPTR              \
+#define CRUX_WEBGL_RENDERING_CONTEXT_BASE_NULLPTR              \
   if (IsStrictFingerprintingEnabledForHost(Host(), IsWebGL2())) \
     return nullptr;
 
-#define BRAVE_WEBGL_RENDERING_CONTEXT_BASE_NULLOPT              \
+#define CRUX_WEBGL_RENDERING_CONTEXT_BASE_NULLOPT              \
   if (IsStrictFingerprintingEnabledForHost(Host(), IsWebGL2())) \
     return std::nullopt;
 
-#define BRAVE_WEBGL_RENDERING_CONTEXT_BASE_ZERO                 \
+#define CRUX_WEBGL_RENDERING_CONTEXT_BASE_ZERO                 \
   if (IsStrictFingerprintingEnabledForHost(Host(), IsWebGL2())) \
     return 0;
 
-#define BRAVE_WEBGL_RENDERING_CONTEXT_BASE_MINUS_ONE            \
+#define CRUX_WEBGL_RENDERING_CONTEXT_BASE_MINUS_ONE            \
   if (IsStrictFingerprintingEnabledForHost(Host(), IsWebGL2())) \
     return -1;
 
-#define BRAVE_WEBGL_RENDERING_CONTEXT_BASE_SCRIPT_VALUE         \
+#define CRUX_WEBGL_RENDERING_CONTEXT_BASE_SCRIPT_VALUE         \
   if (IsStrictFingerprintingEnabledForHost(Host(), IsWebGL2())) \
     return ScriptValue::CreateNull(v8::Isolate::GetCurrent());
 
-#define BRAVE_WEBGL_RENDERING_CONTEXT_BASE_STRING               \
+#define CRUX_WEBGL_RENDERING_CONTEXT_BASE_STRING               \
   if (IsStrictFingerprintingEnabledForHost(Host(), IsWebGL2())) \
     return String();
 
-#define BRAVE_WEBGL_RENDERING_CONTEXT_BASE_GETSHADERINFOLOG       \
+#define CRUX_WEBGL_RENDERING_CONTEXT_BASE_GETSHADERINFOLOG       \
   if (IsStrictFingerprintingEnabledForHost(Host(), IsWebGL2())) { \
     range[0] = 0;                                                 \
     range[1] = 0;                                                 \
     precision = 0;                                                \
   }
 
-#define BRAVE_WEBGL_GET_PARAMETER_UNMASKED_RENDERER                 \
+#define CRUX_WEBGL_GET_PARAMETER_UNMASKED_RENDERER                 \
   if (ExtensionEnabled(kWebGLDebugRendererInfoName))                \
     return GetWebGLDebugInfoValue(                                  \
         script_state, Host(), WebGLDebugRendererInfoType::RENDERER, \
         String(ContextGL()->GetString(GL_RENDERER)), IsWebGL2());
 
-#define BRAVE_WEBGL_GET_PARAMETER_UNMASKED_VENDOR                 \
+#define CRUX_WEBGL_GET_PARAMETER_UNMASKED_VENDOR                 \
   if (ExtensionEnabled(kWebGLDebugRendererInfoName))              \
     return GetWebGLDebugInfoValue(                                \
         script_state, Host(), WebGLDebugRendererInfoType::VENDOR, \
@@ -141,7 +141,7 @@ WebGLFarbledExtensionHandler* CreateOrGetFarblingExtensionHandler(
     ExecutionContext* context,
     bool is_webgl2) {
   // Check if we have a valid handler for the current context.
-  auto& cache = brave::BraveSessionCache::From(*context);
+  auto& cache = crux::CruxSessionCache::From(*context);
   WebGLFarbledExtensionHandler* handler =
       cache.get_webgl_farbled_extension_handler(is_webgl2);
 
@@ -166,15 +166,15 @@ WebGLRenderingContextBase::getSupportedExtensions() {
   }
 
   const auto level =
-      Host() ? brave::GetBraveFarblingLevelFor(
+      Host() ? crux::GetCruxFarblingLevelFor(
                    Host()->GetTopExecutionContext(),
-                   IsWebGL2() ? ContentSettingsType::BRAVE_WEBCOMPAT_WEBGL2
-                              : ContentSettingsType::BRAVE_WEBCOMPAT_WEBGL,
-                   BraveFarblingLevel::OFF)
-             : BraveFarblingLevel::OFF;
+                   IsWebGL2() ? ContentSettingsType::CRUX_WEBCOMPAT_WEBGL2
+                              : ContentSettingsType::CRUX_WEBCOMPAT_WEBGL,
+                   CruxFarblingLevel::OFF)
+             : CruxFarblingLevel::OFF;
 
   // Balanced case + feature flag: Farble the extension set.
-  if (level == BraveFarblingLevel::BALANCED &&
+  if (level == CruxFarblingLevel::BALANCED &&
       base::FeatureList::IsEnabled(
           features::kWebGLBalancedFingerprintingProtection)) {
     WebGLFarbledExtensionHandler* handler = CreateOrGetFarblingExtensionHandler(
@@ -185,7 +185,7 @@ WebGLRenderingContextBase::getSupportedExtensions() {
 
   // TODO(https://github.com/brave/brave-browser/issues/57897): Remove this once
   // the strict fingerprinting mode is removed.
-  if (level == BraveFarblingLevel::MAXIMUM) {
+  if (level == CruxFarblingLevel::MAXIMUM) {
     Vector<String> fake_extensions;
     fake_extensions.push_back(WebGLDebugRendererInfo::ExtensionName());
     return fake_extensions;
@@ -202,23 +202,23 @@ WebGLRenderingContextBase::getSupportedExtensions() {
 ScriptObject WebGLRenderingContextBase::getExtension(ScriptState* script_state,
                                                      const String& name) {
   const auto level =
-      Host() ? brave::GetBraveFarblingLevelFor(
+      Host() ? crux::GetCruxFarblingLevelFor(
                    Host()->GetTopExecutionContext(),
-                   IsWebGL2() ? ContentSettingsType::BRAVE_WEBCOMPAT_WEBGL2
-                              : ContentSettingsType::BRAVE_WEBCOMPAT_WEBGL,
-                   BraveFarblingLevel::OFF)
-             : BraveFarblingLevel::OFF;
+                   IsWebGL2() ? ContentSettingsType::CRUX_WEBCOMPAT_WEBGL2
+                              : ContentSettingsType::CRUX_WEBCOMPAT_WEBGL,
+                   CruxFarblingLevel::OFF)
+             : CruxFarblingLevel::OFF;
 
   // TODO(https://github.com/brave/brave-browser/issues/57897): Remove this once
   // the strict fingerprinting mode is removed.
-  if (level == BraveFarblingLevel::MAXIMUM) {
+  if (level == CruxFarblingLevel::MAXIMUM) {
     return (name != WebGLDebugRendererInfo::ExtensionName())
                ? ScriptObject::CreateNull(v8::Isolate::GetCurrent())
                : getExtension_ChromiumImpl(script_state, name);
   }
 
   // Special case if the |name| was farbled.
-  if (level == BraveFarblingLevel::BALANCED &&
+  if (level == CruxFarblingLevel::BALANCED &&
       base::FeatureList::IsEnabled(
           features::kWebGLBalancedFingerprintingProtection)) {
     WebGLFarbledExtensionHandler* handler = CreateOrGetFarblingExtensionHandler(
@@ -250,13 +250,13 @@ ScriptObject WebGLRenderingContextBase::getExtension(ScriptState* script_state,
 
 }  // namespace blink
 
-#undef BRAVE_WEBGL_GET_PARAMETER_UNMASKED_VENDOR
-#undef BRAVE_WEBGL_GET_PARAMETER_UNMASKED_RENDERER
-#undef BRAVE_WEBGL_RENDERING_CONTEXT_BASE_GETSHADERINFOLOG
-#undef BRAVE_WEBGL_RENDERING_CONTEXT_BASE_STRING
-#undef BRAVE_WEBGL_RENDERING_CONTEXT_BASE_SCRIPT_VALUE
-#undef BRAVE_WEBGL_RENDERING_CONTEXT_BASE_MINUS_ONE
-#undef BRAVE_WEBGL_RENDERING_CONTEXT_BASE_ZERO
-#undef BRAVE_WEBGL_RENDERING_CONTEXT_BASE_NULLOPT
-#undef BRAVE_WEBGL_RENDERING_CONTEXT_BASE_NULLPTR
-#undef BRAVE_WEBGL_RENDERING_CONTEXT_BASE_RETURN
+#undef CRUX_WEBGL_GET_PARAMETER_UNMASKED_VENDOR
+#undef CRUX_WEBGL_GET_PARAMETER_UNMASKED_RENDERER
+#undef CRUX_WEBGL_RENDERING_CONTEXT_BASE_GETSHADERINFOLOG
+#undef CRUX_WEBGL_RENDERING_CONTEXT_BASE_STRING
+#undef CRUX_WEBGL_RENDERING_CONTEXT_BASE_SCRIPT_VALUE
+#undef CRUX_WEBGL_RENDERING_CONTEXT_BASE_MINUS_ONE
+#undef CRUX_WEBGL_RENDERING_CONTEXT_BASE_ZERO
+#undef CRUX_WEBGL_RENDERING_CONTEXT_BASE_NULLOPT
+#undef CRUX_WEBGL_RENDERING_CONTEXT_BASE_NULLPTR
+#undef CRUX_WEBGL_RENDERING_CONTEXT_BASE_RETURN

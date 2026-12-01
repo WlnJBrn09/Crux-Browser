@@ -12,7 +12,7 @@ namespace {
 
 constexpr char kLogStorageDisabledMsg[] = "WebRtc text log storage is disabled";
 
-// Brave drops the logs it is handed, so it is also responsible for disposing
+// Crux drops the logs it is handed, so it is also responsible for disposing
 // of the RTP dump files that come with them. Must be called on the background
 // sequence.
 void DeleteRtpDumps(const WebRtcLogPaths& paths) {

@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_NET_SOCKET_SOCKS5_CLIENT_SOCKET_H_
-#define BRAVE_CHROMIUM_SRC_NET_SOCKET_SOCKS5_CLIENT_SOCKET_H_
+#ifndef CRUX_CHROMIUM_SRC_NET_SOCKET_SOCKS5_CLIENT_SOCKET_H_
+#define CRUX_CHROMIUM_SRC_NET_SOCKET_SOCKS5_CLIENT_SOCKET_H_
 
 #include <net/socket/socks5_client_socket.h>  // IWYU pragma: export
 
@@ -51,4 +51,4 @@ class NET_EXPORT_PRIVATE SOCKS5ClientSocketAuth : public SOCKS5ClientSocket {
 
 }  // namespace net
 
-#endif  // BRAVE_CHROMIUM_SRC_NET_SOCKET_SOCKS5_CLIENT_SOCKET_H_
+#endif  // CRUX_CHROMIUM_SRC_NET_SOCKET_SOCKS5_CLIENT_SOCKET_H_

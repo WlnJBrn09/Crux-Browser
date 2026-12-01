@@ -12,10 +12,10 @@
 
 namespace glic {
 
-class BraveGlicEnablingTest : public testing::Test {
+class CruxGlicEnablingTest : public testing::Test {
  public:
   void SetUp() override {
-    // Everything upstream requires for Glic is in place, so only Brave's
+    // Everything upstream requires for Glic is in place, so only Crux's
     // override can turn it off.
     feature_list_.InitWithFeatures({features::kGlic},
                                    {features::kGlicLocaleFiltering});
@@ -30,11 +30,11 @@ class BraveGlicEnablingTest : public testing::Test {
   base::test::ScopedFeatureList feature_list_;
 };
 
-TEST_F(BraveGlicEnablingTest, GlobalCriteriaAreNeverMet) {
+TEST_F(CruxGlicEnablingTest, GlobalCriteriaAreNeverMet) {
   EXPECT_FALSE(GlicGlobalEnabling().IsEnabledByGlobalCriteria());
 }
 
-TEST_F(BraveGlicEnablingTest, GlobalCriteriaAreNeverMetWhenBypassed) {
+TEST_F(CruxGlicEnablingTest, GlobalCriteriaAreNeverMetWhenBypassed) {
   GlicEnabling::ScopedBypassEnablementChecksForTesting bypass;
   EXPECT_FALSE(GlicGlobalEnabling().IsEnabledByGlobalCriteria());
 }

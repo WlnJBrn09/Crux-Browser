@@ -7,11 +7,11 @@
 
 namespace content {
 
-void SharedWorkerContentSettingsProxyImpl::GetBraveShieldsSettings(
-    GetBraveShieldsSettingsCallback callback) {
+void SharedWorkerContentSettingsProxyImpl::GetCruxShieldsSettings(
+    GetCruxShieldsSettingsCallback callback) {
   // Shields should also work in opaque origins.
   const GURL url = origin_.GetTupleOrPrecursorTupleIfOpaque().GetURL();
-  owner_->GetBraveShieldsSettings(url, std::move(callback));
+  owner_->GetCruxShieldsSettings(url, std::move(callback));
 }
 
 }  // namespace content

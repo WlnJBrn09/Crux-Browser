@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_COMMON_CONTENT_SETTINGS_UMA_CONSTANTS_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_COMMON_CONTENT_SETTINGS_UMA_CONSTANTS_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_COMMON_CONTENT_SETTINGS_UMA_CONSTANTS_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_COMMON_CONTENT_SETTINGS_UMA_CONSTANTS_H_
 
 #include "components/content_settings/core/common/content_settings_types.h"
 
@@ -15,22 +15,22 @@ namespace content_settings {
 // when new content settings types are added upstream.
 //
 // Do not change the value arbitrarily. This is used to validate we have a gap
-// between Chromium's and Brave's histograms. This value must be less than 1000
+// between Chromium's and Crux's histograms. This value must be less than 1000
 // as upstream performs a sanity check that the total number of buckets isn't
 // unreasonably large.
-inline constexpr int kBraveHistogramValuesStart = 900;
+inline constexpr int kCruxHistogramValuesStart = 900;
 
-inline constexpr int GetBraveHistogramValue(int incr) {
-  return kBraveHistogramValuesStart + incr;
+inline constexpr int GetCruxHistogramValue(int incr) {
+  return kCruxHistogramValuesStart + incr;
 }
 
 static_assert(static_cast<int>(ContentSettingsType::kMaxValue) <
-                  kBraveHistogramValuesStart,
+                  kCruxHistogramValuesStart,
               "There must a gap between the histograms used by Chromium, and "
-              "the ones used by Brave.");
+              "the ones used by Crux.");
 
 }  // namespace content_settings
 
 #include <components/content_settings/core/common/content_settings_uma_constants.h>  // IWYU pragma: export
 
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_COMMON_CONTENT_SETTINGS_UMA_CONSTANTS_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_COMMON_CONTENT_SETTINGS_UMA_CONSTANTS_H_

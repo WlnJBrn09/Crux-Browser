@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Keep the window's UnownedUserDataHost.
 
-      Brave's window feature checks look up the window's VerticalTabController
+      Crux's window feature checks look up the window's VerticalTabController
       through this host when they run.
     add_to_protected:
       class_name: WindowFeatureController

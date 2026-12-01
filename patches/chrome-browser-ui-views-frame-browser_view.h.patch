@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/frame/browser_view.h b/chrome/browser/ui/views/frame/browser_view.h
-index 39f1b1c4311eabf5253579509d7f6810a2c0e652..37bf4bba9a3194cf020b8f603138180c42426b21 100644
+index 39f1b1c4311eabf5253579509d7f6810a2c0e652..b24cdbf55fc808c96ab985c4ef0cfcf94a864653 100644
 --- a/chrome/browser/ui/views/frame/browser_view.h
 +++ b/chrome/browser/ui/views/frame/browser_view.h
 @@ -204,7 +204,7 @@ class BrowserView : public BrowserWindow,
@@ -51,7 +51,7 @@ index 39f1b1c4311eabf5253579509d7f6810a2c0e652..37bf4bba9a3194cf020b8f603138180c
    void DeleteBrowserWindow() final;
  
   private:
-+  friend class BraveBrowserView;
++  friend class CruxBrowserView;
    // Do not friend BrowserViewLayout. Use the BrowserViewLayoutDelegate
    // interface to keep these two classes decoupled and testable.
    friend class BrowserViewLayoutDelegateImpl;

@@ -13,20 +13,20 @@ cargo_crate("lib") {
   epoch = "1"
   crate_type = "rlib"
   crate_root =
-      "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/lib.rs"
+      "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/lib.rs"
   sources = [
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/builders.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/bytes.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/error.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/find_byte.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/lib.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/pattern.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regex/bytes.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regex/mod.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regex/string.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regexset/bytes.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regexset/mod.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regexset/string.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/builders.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/bytes.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/error.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/find_byte.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/lib.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/pattern.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regex/bytes.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regex/mod.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regex/string.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regexset/bytes.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regexset/mod.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regexset/string.rs",
   ]
   inputs = []
 
@@ -42,10 +42,10 @@ cargo_crate("lib") {
   allow_unsafe = true
 
   deps = [
-    "//brave/third_party/rust/aho_corasick/v1:lib",
-    "//brave/third_party/rust/memchr/v2:lib",
-    "//brave/third_party/rust/regex_automata/v0_4:lib",
-    "//brave/third_party/rust/regex_syntax/v0_8:lib",
+    "//crux/third_party/rust/aho_corasick/v1:lib",
+    "//crux/third_party/rust/memchr/v2:lib",
+    "//crux/third_party/rust/regex_automata/v0_4:lib",
+    "//crux/third_party/rust/regex_syntax/v0_8:lib",
   ]
   features = [
     "default",
@@ -105,20 +105,20 @@ cargo_crate("buildrs_support") {
   epoch = "1"
   crate_type = "rlib"
   crate_root =
-      "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/lib.rs"
+      "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/lib.rs"
   sources = [
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/builders.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/bytes.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/error.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/find_byte.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/lib.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/pattern.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regex/bytes.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regex/mod.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regex/string.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regexset/bytes.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regexset/mod.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regexset/string.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/builders.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/bytes.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/error.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/find_byte.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/lib.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/pattern.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regex/bytes.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regex/mod.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regex/string.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regexset/bytes.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regexset/mod.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/regex-v1/src/regexset/string.rs",
   ]
   inputs = []
 
@@ -134,10 +134,10 @@ cargo_crate("buildrs_support") {
   allow_unsafe = true
 
   deps = [
-    "//brave/third_party/rust/aho_corasick/v1:lib",
-    "//brave/third_party/rust/memchr/v2:lib",
-    "//brave/third_party/rust/regex_automata/v0_4:lib",
-    "//brave/third_party/rust/regex_syntax/v0_8:lib",
+    "//crux/third_party/rust/aho_corasick/v1:lib",
+    "//crux/third_party/rust/memchr/v2:lib",
+    "//crux/third_party/rust/regex_automata/v0_4:lib",
+    "//crux/third_party/rust/regex_syntax/v0_8:lib",
   ]
   rustenv = []
   rustflags = []

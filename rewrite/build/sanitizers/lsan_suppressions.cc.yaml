@@ -5,15 +5,15 @@
 
 substitutions:
   - description: |-
-      Add Brave's LeakSanitizer suppressions to the default ones.
+      Add Crux's LeakSanitizer suppressions to the default ones.
 
       `kLSanDefaultSuppressions` is compiled into every LeakSanitizer build,
-      so Brave's suppressions apply however a test binary is run, without a
+      so Crux's suppressions apply however a test binary is run, without a
       suppressions file in `LSAN_OPTIONS`.
     add_before_line:
       line: '// PLEASE READ ABOVE BEFORE ADDING NEW SUPPRESSIONS.'
       code: |2
-            // ================ Brave ================
+            // ================ Crux ================
 
             // https://github.com/brave/brave-browser/issues/52522
             "leak:update_client::UpdateEngine\n"

@@ -5,13 +5,13 @@
 
 substitutions:
   - description: |-
-      updater_tests does not build under Brave branding because the test MSI
+      updater_tests does not build under Crux branding because the test MSI
       installers it needs are missing. This substitution fixes the problem by
-      taking them from brave/test/data/updater instead.
+      taking them from crux/test/data/updater instead.
     regex:
       re_pattern:
         'checked_in_msi = "//chrome/updater/test/data/"
         \+\s+updater_company_short_name \+ "MSI/" \+ relative_path'
       replace: |-
         checked_in_msi =
-                "//brave/test/data/updater/BraveSoftwareMSI/" + relative_path
+                "//crux/test/data/updater/CruxSoftwareMSI/" + relative_path

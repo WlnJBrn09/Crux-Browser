@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_SIDE_PANEL_AI_CHAT_AI_CHAT_FULL_PAGE_LINK_OBSERVER_H_
-#define BRAVE_BROWSER_UI_SIDE_PANEL_AI_CHAT_AI_CHAT_FULL_PAGE_LINK_OBSERVER_H_
+#ifndef CRUX_BROWSER_UI_SIDE_PANEL_AI_CHAT_AI_CHAT_FULL_PAGE_LINK_OBSERVER_H_
+#define CRUX_BROWSER_UI_SIDE_PANEL_AI_CHAT_AI_CHAT_FULL_PAGE_LINK_OBSERVER_H_
 
 #include "base/memory/weak_ptr.h"
 #include "content/public/browser/web_contents_observer.h"
@@ -61,4 +61,4 @@ class AIChatFullPageLinkObserver : public content::WebContentsObserver {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_BROWSER_UI_SIDE_PANEL_AI_CHAT_AI_CHAT_FULL_PAGE_LINK_OBSERVER_H_
+#endif  // CRUX_BROWSER_UI_SIDE_PANEL_AI_CHAT_AI_CHAT_FULL_PAGE_LINK_OBSERVER_H_

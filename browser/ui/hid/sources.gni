@@ -3,11 +3,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/brave_wallet/common/buildflags/buildflags.gni")
+import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
 
-brave_browser_ui_hid_deps =
-    [ "//brave/components/brave_wallet/common/buildflags" ]
-if (enable_brave_wallet) {
-  brave_browser_ui_hid_deps +=
-      [ "//brave/components/brave_wallet/browser:utils" ]
+crux_browser_ui_hid_deps =
+    [ "//crux/components/crux_wallet/common/buildflags" ]
+if (enable_crux_wallet) {
+  crux_browser_ui_hid_deps +=
+      [ "//crux/components/crux_wallet/browser:utils" ]
 }

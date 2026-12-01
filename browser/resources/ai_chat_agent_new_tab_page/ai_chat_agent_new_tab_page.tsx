@@ -10,7 +10,7 @@ import { setIconBasePath } from '@brave/nala/react/icon'
 import { App } from './components/app'
 import './strings'
 
-setIconBasePath('//resources/brave-icons')
+setIconBasePath('//resources/crux-icons')
 
 createRoot(document.getElementById('root')!).render(
   <StyledComponentsProvider>

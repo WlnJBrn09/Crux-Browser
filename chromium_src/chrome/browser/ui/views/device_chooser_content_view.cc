@@ -5,9 +5,9 @@
 
 #include "chrome/browser/ui/views/device_chooser_content_view.h"
 
-#include "brave/browser/ui/views/dialog_footnote_utils.h"
-#include "brave/components/constants/url_constants.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/ui/views/dialog_footnote_utils.h"
+#include "crux/components/constants/url_constants.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "components/strings/grit/components_strings.h"
 #include "ui/base/l10n/l10n_util.h"
 

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/ai_chat_metrics.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_metrics.h"
 
 #include <stddef.h>
 
@@ -17,8 +17,8 @@
 #include "base/test/scoped_feature_list.h"
 #include "base/test/task_environment.h"
 #include "base/time/time.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/sidebar/common/features.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/sidebar/common/features.h"
 #include "components/prefs/testing_pref_service.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
@@ -38,11 +38,11 @@ class AIChatMetricsUnitTest : public testing::Test {
     auto* registry = local_state_.registry();
     AIChatMetrics::RegisterPrefs(registry);
     profile_prefs_.registry()->RegisterBooleanPref(
-        prefs::kBraveAIChatTabOrganizationEnabled, false);
+        prefs::kCruxAIChatTabOrganizationEnabled, false);
     profile_prefs_.registry()->RegisterTimePref(prefs::kLastAcceptedDisclaimer,
                                                 base::Time::Now());
     profile_prefs_.registry()->RegisterDictionaryPref(
-        prefs::kBraveAIChatSkills);
+        prefs::kCruxAIChatSkills);
     task_environment_.FastForwardBy(base::Days(30));
     ai_chat_metrics_ =
         std::make_unique<AIChatMetrics>(&local_state_, &profile_prefs_);
@@ -97,7 +97,7 @@ class AIChatMetricsUnitTest : public testing::Test {
     turn->action_type = mojom::ActionType::UNSPECIFIED;
     turn->text = turn_text;
     turn->created_time = base::Time::Now();
-    turn->from_brave_search_SERP = false;
+    turn->from_crux_search_SERP = false;
 
     auto conversation = mojom::Conversation::New();
     conversation->uuid = uuid;
@@ -418,12 +418,12 @@ TEST_F(AIChatMetricsUnitTest, MostUsedEntryPoint) {
       static_cast<int>(EntryPoint::kToolbarButton), 1);
 
   for (size_t i = 0; i < 4; i++) {
-    ai_chat_metrics_->HandleOpenViaEntryPoint(EntryPoint::kBraveSearch);
+    ai_chat_metrics_->HandleOpenViaEntryPoint(EntryPoint::kCruxSearch);
   }
 
   histogram_tester_.ExpectBucketCount(
       kMostUsedEntryPointHistogramName,
-      static_cast<int>(EntryPoint::kBraveSearch), 1);
+      static_cast<int>(EntryPoint::kCruxSearch), 1);
 
   for (size_t i = 0; i < 5; i++) {
     ai_chat_metrics_->OnSendingPromptWithNTP();

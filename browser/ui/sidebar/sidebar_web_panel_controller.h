@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_SIDEBAR_SIDEBAR_WEB_PANEL_CONTROLLER_H_
-#define BRAVE_BROWSER_UI_SIDEBAR_SIDEBAR_WEB_PANEL_CONTROLLER_H_
+#ifndef CRUX_BROWSER_UI_SIDEBAR_SIDEBAR_WEB_PANEL_CONTROLLER_H_
+#define CRUX_BROWSER_UI_SIDEBAR_SIDEBAR_WEB_PANEL_CONTROLLER_H_
 
 #include "base/functional/callback.h"
 #include "base/memory/raw_ref.h"
 #include "base/memory/weak_ptr.h"
-#include "brave/components/sidebar/browser/sidebar_item.h"
+#include "crux/components/sidebar/browser/sidebar_item.h"
 #include "chrome/browser/ui/tabs/tab_strip_model_observer.h"
 
 class BrowserView;
-class BraveMultiContentsView;
+class CruxMultiContentsView;
 
 namespace content {
 class WebContents;
@@ -63,8 +63,8 @@ class SidebarWebPanelController : public TabStripModelObserver {
  private:
   enum class State { kClosed, kOpen, kClosing };
 
-  BraveMultiContentsView* GetMultiContentsView();
-  const BraveMultiContentsView* GetMultiContentsView() const;
+  CruxMultiContentsView* GetMultiContentsView();
+  const CruxMultiContentsView* GetMultiContentsView() const;
 
   void OpenWebPanel(const SidebarItem& item, bool animate);
 
@@ -90,4 +90,4 @@ class SidebarWebPanelController : public TabStripModelObserver {
 
 }  // namespace sidebar
 
-#endif  // BRAVE_BROWSER_UI_SIDEBAR_SIDEBAR_WEB_PANEL_CONTROLLER_H_
+#endif  // CRUX_BROWSER_UI_SIDEBAR_SIDEBAR_WEB_PANEL_CONTROLLER_H_

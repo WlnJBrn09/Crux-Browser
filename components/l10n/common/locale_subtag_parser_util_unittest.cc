@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/l10n/common/locale_subtag_parser_util.h"
+#include "crux/components/l10n/common/locale_subtag_parser_util.h"
 
-#include "brave/components/l10n/common/locale_subtag_info.h"
+#include "crux/components/l10n/common/locale_subtag_info.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
-// npm run test -- brave_unit_tests --filter=LocaleParserUtilTest*
+// npm run test -- crux_unit_tests --filter=LocaleParserUtilTest*
 
-namespace brave_l10n {
+namespace crux_l10n {
 
 TEST(LocaleParserUtilTest, Empty) {
   const LocaleSubtagInfo expected_locale_subtag;
@@ -106,4 +106,4 @@ TEST(LocaleParserUtilTest, Normalize) {
             ParseLocaleSubtags("LANGUAGE-sCRIPT-country.UTF-8@variant"));
 }
 
-}  // namespace brave_l10n
+}  // namespace crux_l10n

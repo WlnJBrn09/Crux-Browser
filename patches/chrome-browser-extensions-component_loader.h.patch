@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/extensions/component_loader.h b/chrome/browser/extensions/component_loader.h
-index 448883bbdbaa48248bd40bcb1c0e677dc02b2415..ea9a002097dff0e19b5f72c7d78ea7488e96ecaa 100644
+index 448883bbdbaa48248bd40bcb1c0e677dc02b2415..929ec07feda19a709495091918c314dc284343a7 100644
 --- a/chrome/browser/extensions/component_loader.h
 +++ b/chrome/browser/extensions/component_loader.h
 @@ -120,7 +120,7 @@ class ComponentLoader : public KeyedService {
@@ -15,7 +15,7 @@ index 448883bbdbaa48248bd40bcb1c0e677dc02b2415..ea9a002097dff0e19b5f72c7d78ea748
    void set_profile_for_testing(Profile* profile) { profile_ = profile; }
  
   private:
-+  friend class BraveComponentLoader;
++  friend class CruxComponentLoader;
    friend class ComponentLoaderFactory;
    friend class TtsApiTest;
    friend class ComponentLoaderTest;

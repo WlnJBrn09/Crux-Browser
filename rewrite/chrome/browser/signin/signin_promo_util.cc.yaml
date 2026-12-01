@@ -21,7 +21,7 @@ substitutions:
   - description: |-
       Never show avatar button or profile menu promos.
 
-      Brave doesn't offer browser sign-in to Google, so the sign-in, history
+      Crux doesn't offer browser sign-in to Google, so the sign-in, history
       sync and batch upload promos must never be computed.
     preempt_function_impl:
       function_name: ComputeProfileMenuAvatarButtonPromoInfo

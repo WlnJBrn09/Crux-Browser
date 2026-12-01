@@ -3,20 +3,20 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/brave_browser_features.h"
+#include "crux/browser/crux_browser_features.h"
 
 // Prompting the user for download location shouldn't be a factor in determining
 // the download's danger level.
-#define BRAVE_DOWNLOAD_TARGET_DETERMINER_GET_DANGER_LEVEL \
+#define CRUX_DOWNLOAD_TARGET_DETERMINER_GET_DANGER_LEVEL \
   true) {}                                                \
   if (
 
-#define BRAVE_DOWNLOAD_TARGET_DETERMINER_GET_DANGER_LEVEL2 \
+#define CRUX_DOWNLOAD_TARGET_DETERMINER_GET_DANGER_LEVEL2 \
   if (base::FeatureList::IsEnabled(                        \
-          features::kBraveOverrideDownloadDangerLevel)) {  \
+          features::kCruxOverrideDownloadDangerLevel)) {  \
     return DownloadFileType::NOT_DANGEROUS;                \
   }
 
 #include <chrome/browser/download/download_target_determiner.cc>
-#undef BRAVE_DOWNLOAD_TARGET_DETERMINER_GET_DANGER_LEVEL
-#undef BRAVE_DOWNLOAD_TARGET_DETERMINER_GET_DANGER_LEVEL2
+#undef CRUX_DOWNLOAD_TARGET_DETERMINER_GET_DANGER_LEVEL
+#undef CRUX_DOWNLOAD_TARGET_DETERMINER_GET_DANGER_LEVEL2

@@ -1,0 +1,46 @@
+# Copyright (c) 2023 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/crux_rewards/core/buildflags/buildflags.gni")
+import("//crux/components/common/typescript.gni")
+import("//crux/resources/crux_grit.gni")
+import("//tools/grit/repack.gni")
+
+assert(enable_crux_rewards)
+
+pack_web_resources("internals_generated_resources") {
+  resource_name = "rewards_internals"
+  output_dir = "$root_gen_dir/crux/components/crux_rewards/resources"
+
+  # need webpack and GRD generation first
+  deps = [ "rewards_internals" ]
+}
+
+crux_grit("static_resources") {
+  source = "crux_rewards_static_resources.grd"
+
+  outputs = [
+    "grit/crux_rewards_resources.h",
+    "crux_rewards_static.pak",
+  ]
+}
+
+repack("resources") {
+  public_deps = [
+    ":internals_generated_resources",
+    ":static_resources",
+    "creator_detection:creator_detection_generated",
+    "rewards_page:rewards_page_generated",
+  ]
+
+  sources = [
+    "$root_gen_dir/crux/components/crux_rewards/resources/crux_rewards_static.pak",
+    "$root_gen_dir/crux/components/crux_rewards/resources/creator_detection_generated.pak",
+    "$root_gen_dir/crux/components/crux_rewards/resources/rewards_internals_generated.pak",
+    "$root_gen_dir/crux/components/crux_rewards/resources/rewards_page_generated.pak",
+  ]
+
+  output = "$root_gen_dir/crux/components/crux_rewards/resources/crux_rewards_resources.pak"
+}

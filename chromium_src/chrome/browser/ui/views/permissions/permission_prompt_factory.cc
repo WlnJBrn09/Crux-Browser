@@ -4,12 +4,12 @@
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
 #include "base/logging.h"
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
 #include "chrome/browser/ui/permission_bubble/permission_prompt.h"
 #include "components/permissions/request_type.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-#include "brave/browser/ui/views/permission_bubble/brave_wallet_permission_prompt_impl.h"
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+#include "crux/browser/ui/views/permission_bubble/crux_wallet_permission_prompt_impl.h"
 #include "chrome/browser/ui/browser_window/public/global_browser_collection.h"
 #endif
 
@@ -20,15 +20,15 @@
 std::unique_ptr<permissions::PermissionPrompt> CreatePermissionPrompt(
     content::WebContents* web_contents,
     permissions::PermissionPrompt::Delegate* delegate) {
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
   if (delegate->Requests()[0]->request_type() ==
-          permissions::RequestType::kBraveEthereum ||
+          permissions::RequestType::kCruxEthereum ||
       delegate->Requests()[0]->request_type() ==
-          permissions::RequestType::kBraveSolana ||
+          permissions::RequestType::kCruxSolana ||
       delegate->Requests()[0]->request_type() ==
-          permissions::RequestType::kBraveCardano ||
+          permissions::RequestType::kCruxCardano ||
       delegate->Requests()[0]->request_type() ==
-          permissions::RequestType::kBravePolkadot) {
+          permissions::RequestType::kCruxPolkadot) {
     if (!GlobalBrowserCollection::GetInstance()->FindBrowserWithTab(
             web_contents)) {
       DLOG(WARNING)
@@ -36,7 +36,7 @@ std::unique_ptr<permissions::PermissionPrompt> CreatePermissionPrompt(
              "not attached to any Browser window.";
       return nullptr;
     }
-    return std::make_unique<BraveWalletPermissionPromptImpl>(web_contents,
+    return std::make_unique<CruxWalletPermissionPromptImpl>(web_contents,
                                                              *delegate);
   }
 #endif

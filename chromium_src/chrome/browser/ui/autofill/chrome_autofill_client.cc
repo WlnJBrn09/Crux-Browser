@@ -9,8 +9,8 @@
 
 #include "base/check_is_test.h"
 #include "base/memory/ptr_util.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/email_aliases/buildflags/buildflags.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/email_aliases/buildflags/buildflags.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/autofill/autofill_suggestion_controller_utils.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
@@ -19,17 +19,17 @@
 #include "components/autofill/core/browser/form_import/form_data_importer.h"
 #include "components/autofill/core/browser/foundations/browser_autofill_manager.h"
 #include "components/autofill/core/browser/webdata/autocomplete/autocomplete_entry.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/optimization_guide/content/browser/page_content_proto_provider.h"
 #include "components/strike_database/strike_database.h"
 #include "mojo/public/cpp/bindings/associated_receiver.h"
 #include "ui/base/l10n/l10n_util.h"
 
 #if BUILDFLAG(ENABLE_EMAIL_ALIASES) && !BUILDFLAG(IS_ANDROID)
-#include "brave/browser/email_aliases/email_aliases_service_factory.h"
-#include "brave/browser/ui/email_aliases/email_aliases_controller.h"
-#include "brave/components/email_aliases/email_aliases_service.h"
-#include "brave/components/email_aliases/pref_names.h"
+#include "crux/browser/email_aliases/email_aliases_service_factory.h"
+#include "crux/browser/ui/email_aliases/email_aliases_controller.h"
+#include "crux/components/email_aliases/email_aliases_service.h"
+#include "crux/components/email_aliases/pref_names.h"
 #endif
 
 namespace autofill {
@@ -68,14 +68,14 @@ email_aliases::EmailAliasesController* GetEmailAliasesControllerFromWebContents(
 
 }  // namespace
 
-class BraveChromeAutofillClient : public ChromeAutofillClient {
+class CruxChromeAutofillClient : public ChromeAutofillClient {
  public:
   using ChromeAutofillClient::ChromeAutofillClient;
 
   static std::unique_ptr<ChromeAutofillClient> CreateForTesting(  // IN-TEST
       content::WebContents* contents) {
     CHECK_IS_TEST();
-    return base::WrapUnique(new BraveChromeAutofillClient(contents));
+    return base::WrapUnique(new CruxChromeAutofillClient(contents));
   }
 
   AutofillOptimizationGuideDecider* GetAutofillOptimizationGuideDecider()
@@ -88,7 +88,7 @@ class BraveChromeAutofillClient : public ChromeAutofillClient {
     if (!IsPrivateProfile(web_contents())) {
       return enabled;
     }
-    enabled = enabled && GetPrefs()->GetBoolean(kBraveAutofillPrivateWindows);
+    enabled = enabled && GetPrefs()->GetBoolean(kCruxAutofillPrivateWindows);
     return enabled;
   }
 
@@ -101,11 +101,11 @@ class BraveChromeAutofillClient : public ChromeAutofillClient {
             profile_metrics::BrowserProfileType::kOtherOffTheRecordProfile) {
       return enabled;
     }
-    enabled = enabled && GetPrefs()->GetBoolean(kBraveAutofillPrivateWindows);
+    enabled = enabled && GetPrefs()->GetBoolean(kCruxAutofillPrivateWindows);
     return enabled;
   }
 
-  void BraveAddSuggestions(
+  void CruxAddSuggestions(
       const PasswordFormClassification& form_classification,
       const FormFieldData& field,
       std::vector<Suggestion>& chrome_suggestions) override {
@@ -114,7 +114,7 @@ class BraveChromeAutofillClient : public ChromeAutofillClient {
 #endif
   }
 
-  bool BraveHandleSuggestion(const Suggestion& suggestion,
+  bool CruxHandleSuggestion(const Suggestion& suggestion,
                              const autofill::FieldGlobalId& field) override {
 #if BUILDFLAG(ENABLE_EMAIL_ALIASES) && !BUILDFLAG(IS_ANDROID)
     if (HandleEmailAliasSuggestsion(suggestion, field)) {
@@ -158,7 +158,7 @@ class BraveChromeAutofillClient : public ChromeAutofillClient {
       entry.labels.push_back({autofill::Suggestion::Text(
           base::UTF8ToUTF16(alias->note.value_or(std::string{})))});
       entry.payload = AutocompleteEntry{};
-      entry.brave_email_alias_suggestion = true;
+      entry.crux_email_alias_suggestion = true;
       your_email_aliases.children.push_back(std::move(entry));
     }
 
@@ -199,7 +199,7 @@ class BraveChromeAutofillClient : public ChromeAutofillClient {
             l10n_util::GetStringUTF16(IDS_IDC_NEW_EMAIL_ALIAS));
         new_email_alias.labels.push_back({autofill::Suggestion::Text(
             l10n_util::GetStringUTF16(IDS_IDC_NEW_EMAIL_ALIAS_DESC))});
-        new_email_alias.brave_new_email_alias_suggestion = true;
+        new_email_alias.crux_new_email_alias_suggestion = true;
 
         size_t insert_index = chrome_suggestions.size();
         for (size_t i = 0; i < chrome_suggestions.size(); ++i) {
@@ -220,7 +220,7 @@ class BraveChromeAutofillClient : public ChromeAutofillClient {
 
   bool HandleEmailAliasSuggestsion(const Suggestion& suggestion,
                                    const autofill::FieldGlobalId& field) {
-    if (!suggestion.brave_new_email_alias_suggestion) {
+    if (!suggestion.crux_new_email_alias_suggestion) {
       return false;
     }
     email_aliases::EmailAliasesController* email_aliases =
@@ -240,10 +240,10 @@ class BraveChromeAutofillClient : public ChromeAutofillClient {
 };
 
 std::unique_ptr<ChromeAutofillClient>
-CreateBraveChromeAutofillClientForTesting(  // IN-TEST
+CreateCruxChromeAutofillClientForTesting(  // IN-TEST
     content::WebContents* contents) {
   CHECK_IS_TEST();
-  return BraveChromeAutofillClient::CreateForTesting(contents);  // IN-TEST
+  return CruxChromeAutofillClient::CreateForTesting(contents);  // IN-TEST
 }
 
 }  // namespace autofill

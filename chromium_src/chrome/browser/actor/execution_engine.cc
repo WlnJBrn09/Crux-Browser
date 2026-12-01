@@ -22,10 +22,10 @@ bool IsChromeWebStoreURL(const GURL& url) {
 
 }  // namespace
 
-// Add Brave-specific restrictions before delegating to the origin gating
+// Add Crux-specific restrictions before delegating to the origin gating
 // checker. Applied at both the page-action (`SafetyChecksForNextAction`) and
 // navigation (`IsAcceptableNavigationDestination`) entry points for `url`.
-#define BRAVE_MAY_ACT_ON_URL_INTERNAL(callback)                               \
+#define CRUX_MAY_ACT_ON_URL_INTERNAL(callback)                               \
   if (IsChromeWebStoreURL(url)) {                                             \
     journal_->Log(                                                            \
         url, task_->id(), "OriginGatingDecision",                             \
@@ -38,4 +38,4 @@ bool IsChromeWebStoreURL(const GURL& url) {
   }
 
 #include <chrome/browser/actor/execution_engine.cc>
-#undef BRAVE_MAY_ACT_ON_URL_INTERNAL
+#undef CRUX_MAY_ACT_ON_URL_INTERNAL

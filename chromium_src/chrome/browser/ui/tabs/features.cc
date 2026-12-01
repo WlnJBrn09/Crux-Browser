@@ -7,33 +7,33 @@
 
 #include "base/command_line.h"
 #include "base/feature_list.h"
-#include "brave/browser/ui/tabs/public/switches.h"
+#include "crux/browser/ui/tabs/public/switches.h"
 
 #include <chrome/browser/ui/tabs/features.cc>
 
 namespace tabs {
 
 #if BUILDFLAG(IS_LINUX)
-BASE_FEATURE(kBraveChangeActiveTabOnScrollEvent,
+BASE_FEATURE(kCruxChangeActiveTabOnScrollEvent,
              base::FEATURE_ENABLED_BY_DEFAULT);
 #endif  // BUILDFLAG(IS_LINUX)
 
-BASE_FEATURE(kBraveSharedPinnedTabs, base::FEATURE_DISABLED_BY_DEFAULT);
+BASE_FEATURE(kCruxSharedPinnedTabs, base::FEATURE_DISABLED_BY_DEFAULT);
 
-BASE_FEATURE(kBraveHorizontalTabsUpdate, base::FEATURE_ENABLED_BY_DEFAULT);
+BASE_FEATURE(kCruxHorizontalTabsUpdate, base::FEATURE_ENABLED_BY_DEFAULT);
 
-BASE_FEATURE(kBraveVerticalTabScrollBar, base::FEATURE_DISABLED_BY_DEFAULT);
+BASE_FEATURE(kCruxVerticalTabScrollBar, base::FEATURE_DISABLED_BY_DEFAULT);
 
-BASE_FEATURE(kBraveVerticalTabHideCompletely, base::FEATURE_ENABLED_BY_DEFAULT);
+BASE_FEATURE(kCruxVerticalTabHideCompletely, base::FEATURE_ENABLED_BY_DEFAULT);
 
-BASE_FEATURE(kBraveTreeTab, base::FEATURE_ENABLED_BY_DEFAULT);
+BASE_FEATURE(kCruxTreeTab, base::FEATURE_ENABLED_BY_DEFAULT);
 
-BASE_FEATURE(kBraveScrollableTabStrip, base::FEATURE_ENABLED_BY_DEFAULT);
+BASE_FEATURE(kCruxScrollableTabStrip, base::FEATURE_ENABLED_BY_DEFAULT);
 
-BASE_FEATURE(kBraveBringAllTabsToThisWindow, base::FEATURE_ENABLED_BY_DEFAULT);
+BASE_FEATURE(kCruxBringAllTabsToThisWindow, base::FEATURE_ENABLED_BY_DEFAULT);
 
 bool HorizontalTabsUpdateEnabled() {
-  return base::FeatureList::IsEnabled(kBraveHorizontalTabsUpdate);
+  return base::FeatureList::IsEnabled(kCruxHorizontalTabsUpdate);
 }
 
 bool IsUpstreamVerticalTabsForceEnabled() {

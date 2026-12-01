@@ -46,10 +46,10 @@ const INITIAL_PREFS: chrome.settingsPrivate.PrefObject[] = [
   },
 ]
 
-// Brave puts the tab discard exception list, which upstream moved to a page we
+// Crux puts the tab discard exception list, which upstream moved to a page we
 // don't show, back at the top of the memory page. A lit_mangler inserts it and
 // an override registers it, so check both, since they apply silently.
-suite('BraveMemoryPage', () => {
+suite('CruxMemoryPage', () => {
   let memoryPage: SettingsMemoryPageElement
 
   setup(async () => {

@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |
-      Add Brave-specific ContextMenuCommand entries, keeping CommandLast as max.
+      Add Crux-specific ContextMenuCommand entries, keeping CommandLast as max.
 
       CommandRestoreTab - Restores a recently closed tab from history
       CommandBookmarkAllTabs - Bookmarks all tabs in the current window

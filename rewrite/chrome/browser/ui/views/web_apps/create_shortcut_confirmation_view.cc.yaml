@@ -8,7 +8,7 @@ substitutions:
       Comment out the CHECK guarding kDesktopPWAsTabStripSettings's compiled
       default.
 
-      Brave ships this feature enabled by default (see
+      Crux ships this feature enabled by default (see
       chrome/common/chrome_features.cc), unlike upstream, so the assertion
       that its compiled default stays disabled no longer holds. Kept as a
       comment, rather than removed, so the guard stays visible.

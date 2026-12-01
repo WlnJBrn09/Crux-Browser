@@ -81,7 +81,7 @@
 <translation id="1142713751288681188">Loại giấy</translation>
 <translation id="1142965388643537393">Thông tin du lịch</translation>
 <translation id="1143142264369994168">Người ký Chứng chỉ</translation>
-<translation id="1149617035358809955">xác minh danh tính của bạn để Brave có thể giúp bạn điền thông tin thanh toán</translation>
+<translation id="1149617035358809955">xác minh danh tính của bạn để Crux có thể giúp bạn điền thông tin thanh toán</translation>
 <translation id="1150979032973867961">Máy chủ này không chứng minh được rằng đó là <ph name="DOMAIN"/>; chứng chỉ bảo mật của máy chủ này không được hệ điều hành máy tính của bạn tin cậy. Điều này có thể do định cấu hình sai hoặc có kẻ tấn công chặn kết nối của bạn.</translation>
 <translation id="1151858212483238980">Bạn có thể tự động điền bằng những thẻ đã lưu trong Google Wallet</translation>
 <translation id="1151972924205500581">Cần có mật khẩu</translation>
@@ -259,7 +259,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="1422930527989633628">Trang web có thể yêu cầu khám phá các thiết bị Bluetooth ở gần</translation>
 <translation id="142559998533702194">Không tải lên được</translation>
 <translation id="1426410128494586442">Có</translation>
-<translation id="1899961398372446111">Trình duyệt Brave đang cố gắng hiển thị thông tin nhạy cảm</translation>
+<translation id="1899961398372446111">Trình duyệt Crux đang cố gắng hiển thị thông tin nhạy cảm</translation>
 <translation id="1428146450423315676">Khay xếp chồng 7</translation>
 <translation id="142858679511221695">Người dùng Google Cloud</translation>
 <translation id="1429080515485835353">Phim có keo dính sẵn</translation>
@@ -367,7 +367,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="1611854593425834707">Đóng danh sách thiết bị để truyền</translation>
 <translation id="1615178538289490617">Thu hồi quyền truy cập <ph name="PORT_NAME"/></translation>
 <translation id="1615402009686901181">Theo chính sách của quản trị viên, tính năng chụp ảnh màn hình bị tắt khi có nội dung bí mật</translation>
-<translation id="5716510827141729993">Hỏi Brave Tìm kiếm về trang này</translation>
+<translation id="3898332460588192060">Hỏi Crux Tìm kiếm về trang này</translation>
 <translation id="1619007254056372606">Quản lý dữ liệu trang web trên thiết bị</translation>
 <translation id="1619648179761984213"><ph name="USER_DISPLAY_NAME"/> đã xoá một thẻ</translation>
 <translation id="1620510694547887537">Camera</translation>
@@ -483,7 +483,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="180757923930449935">(64-bit emulated)</translation>
 <translation id="180991881384371158">CVC của bạn nằm ở mặt sau của thẻ. Đó là 3 chữ số cuối cùng ở góc trên cùng bên phải của ô chữ ký.</translation>
 <translation id="1810391395243432441">Bảo vệ mật khẩu bằng phương thức khoá màn hình</translation>
-<translation id="7568195494933907255">Thanh toán nhanh hơn khi bạn lưu thẻ. Chi tiết thẻ được lưu vào Brave trên thiết bị của bạn.</translation>
+<translation id="7568195494933907255">Thanh toán nhanh hơn khi bạn lưu thẻ. Chi tiết thẻ được lưu vào Crux trên thiết bị của bạn.</translation>
 <translation id="1812527064848182527">ngang</translation>
 <translation id="18139523105317219">Tên của Bên EDI</translation>
 <translation id="1816436748874040213">Có thể yêu cầu cuộn và thu phóng các thẻ được chia sẻ</translation>
@@ -576,7 +576,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="1978555033938440688">Phiên bản chương trình cơ sở</translation>
 <translation id="1979156660928743046">Thông tin về nội dung nghe nhìn</translation>
 <translation id="1980625250417123895">Cùng tôi lên ý tưởng</translation>
-<translation id="8152900367508796729">Nội dung bạn tìm, kết quả phù hợp nhất và nội dung trang sẽ được gửi cho Brave. Nhân viên đánh giá sẽ không sử dụng nội dung này để cải thiện AI. Tổ chức của bạn có thể thay đổi các chế độ cài đặt này bất cứ lúc nào.</translation>
+<translation id="8152900367508796729">Nội dung bạn tìm, kết quả phù hợp nhất và nội dung trang sẽ được gửi cho Crux. Nhân viên đánh giá sẽ không sử dụng nội dung này để cải thiện AI. Tổ chức của bạn có thể thay đổi các chế độ cài đặt này bất cứ lúc nào.</translation>
 <translation id="1988881251331415125">Nếu đúng chính tả, hãy <ph name="BEGIN_LINK"/>thử chạy Chẩn đoán kết nối<ph name="END_LINK"/>.</translation>
 <translation id="1991370806334788445">Hãy thử cho phép cookie của bên thứ ba. Điều này làm giảm khả năng bảo vệ khi duyệt web nhưng sẽ giúp các tính năng của trang web hoạt động đúng như mong đợi.</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -903,7 +903,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="251033673027346551">Hãy truy cập vào Google Wallet để quản lý <ph name="BEGIN_LINK"/>các lựa chọn ưu tiên về dữ liệu và quyền riêng tư<ph name="END_LINK"/>.</translation>
 <translation id="2512101340618156538">Không được phép (mặc định)</translation>
 <translation id="4242019586733557890">Đặt Crux làm nút trình duyệt mặc định, nhấn Enter để đặt Crux làm trình duyệt mặc định của hệ thống trong phần cài đặt iOS</translation>
-<translation id="4720335700993112610">Tài khoản Brave của bạn có thể có các dạng nhật ký duyệt web khác tại <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, chẳng hạn như lượt truy cập tự động duyệt web trong phần <ph name="BEGIN_LINK_GAA"/>Hoạt động trên Các ứng dụng Gemini<ph name="END_LINK_GAA"/></translation>
+<translation id="4720335700993112610">Tài khoản Crux của bạn có thể có các dạng nhật ký duyệt web khác tại <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, chẳng hạn như lượt truy cập tự động duyệt web trong phần <ph name="BEGIN_LINK_GAA"/>Hoạt động trên Các ứng dụng Gemini<ph name="END_LINK_GAA"/></translation>
 <translation id="2515629240566999685">Kiểm tra tín hiệu trong khu vực của bạn</translation>
 <translation id="2518584823165598232">Thẻ này không dùng được. Vui lòng liên hệ với nhà cung cấp thẻ của bạn.</translation>
 <translation id="2521385132275182522">Dập ghim dưới cùng bên phải</translation>
@@ -971,7 +971,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="2625385379895617796">Đồng hồ của bạn chạy nhanh</translation>
 <translation id="262745152991669301">Trang web có thể yêu cầu kết nối với thiết bị USB</translation>
 <translation id="2627847595568876492">Đang trích xuất văn bản từ tệp PDF...</translation>
-<translation id="6484547507342500969">Máy chủ này không chứng minh được rằng đó là <ph name="DOMAIN"/> vì máy chủ này đang sử dụng một chứng chỉ bảo mật mà Brave hoặc cấu hình hệ thống của bạn không tin cậy để mã hoá lưu lượng truy cập web. Nguyên nhân có thể là do định cấu hình sai hoặc có kẻ tấn công chặn kết nối của bạn.</translation>
+<translation id="6484547507342500969">Máy chủ này không chứng minh được rằng đó là <ph name="DOMAIN"/> vì máy chủ này đang sử dụng một chứng chỉ bảo mật mà Crux hoặc cấu hình hệ thống của bạn không tin cậy để mã hoá lưu lượng truy cập web. Nguyên nhân có thể là do định cấu hình sai hoặc có kẻ tấn công chặn kết nối của bạn.</translation>
 <translation id="2628224721443278970">Đăng nhập vào Microsoft OneDrive</translation>
 <translation id="2631059741268498165">Quản trị viên của bạn đã tìm thấy thiết bị này khi thiết bị đang tắt. Thiết bị đã được bật lại và sẵn sàng cho bạn dùng.</translation>
 <translation id="2634124572758952069">Không thể tìm thấy địa chỉ IP của máy chủ <ph name="HOST_NAME"/>.</translation>
@@ -1177,7 +1177,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="3030331669969285614">Những cờ này ngăn chặn hoặc đảo ngược một thay đổi có thể gây lỗi và sẽ chỉ dùng được trong thời gian có hạn.</translation>
 <translation id="1164711204843767765">Địa chỉ nhà riêng có thể giúp bạn hoàn thành công việc trên các dịch vụ của Crux, như đường đi trên Crux Maps và kết quả phù hợp hơn trên Tìm kiếm. Bạn có thể chỉnh sửa hoặc xoá địa chỉ <ph name="BEGIN_LINK"/>trong Tài khoản Crux <ph name="ACCOUNT"/><ph name="END_LINK"/>.</translation>
 <translation id="3033777742142108756">Đã cho phép sử dụng cảm biến chuyển động và cảm biến ánh sáng vào lần này</translation>
-<translation id="853276203654056047">Crux Tìm kiếm trong Crux</translation>
+<translation id="232214647395863915">Crux Tìm kiếm trong Crux</translation>
 <translation id="3034526003882782781">Cho phép cuộn và thu phóng</translation>
 <translation id="3037177537145227281">Đang theo dõi giá</translation>
 <translation id="3037605927509011580">Ôi, hỏng! </translation>
@@ -1429,7 +1429,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="3461824795358126837">Bút đánh dấu</translation>
 <translation id="3462200631372590220">Ẩn chi tiết</translation>
 <translation id="4022994569606205921"><ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, hãy nhấn phím Enter để hỏi Crux về trang này</translation>
-<translation id="3465972433695735758">Không thể truy cập tệp PDF này. Đã trích xuất văn bản, được hỗ trợ bởi AI của Brave</translation>
+<translation id="3465972433695735758">Không thể truy cập tệp PDF này. Đã trích xuất văn bản, được hỗ trợ bởi AI của Crux</translation>
 <translation id="3468054117417088249"><ph name="TAB_SWITCH_SUFFIX"/> hiện đang mở, nhấn phím Tab rồi nhấn phím Enter để chuyển sang thẻ đang mở</translation>
 <translation id="3472469028191701821">Mở trong thẻ mới</translation>
 <translation id="1580571216315407285">Nút Tuỳ chỉnh phông chữ trong Crux, hãy nhấn nút này để tuỳ chỉnh cỡ chữ và kiểu chữ trong Crux</translation>
@@ -1509,7 +1509,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="3586931643579894722">Ẩn chi tiết</translation>
 <translation id="3587725436724465984">Tổ chức của bạn đã xác định <ph name="BEGIN_BOLD"/><ph name="DOMAIN"/><ph name="END_BOLD"/> là trang web có thể vi phạm chính sách. <ph name="BEGIN_LEARN_MORE_LINK"/>Tìm hiểu thêm về cảnh báo này<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="3587738293690942763">Ở giữa</translation>
-<translation id="3589519427766620380">Hỏi Brave Ống kính về trang này</translation>
+<translation id="3589519427766620380">Hỏi Crux Ống kính về trang này</translation>
 <translation id="3596918995172292499">Tỉnh/bang cấp biển số xe</translation>
 <translation id="3600246354004376029"><ph name="TITLE"/>, <ph name="DOMAIN"/>, <ph name="TIME"/></translation>
 <translation id="4749638379274050980">Nút Quản lý chế độ cài đặt quyền riêng tư của Crux, hãy nhấn nút này để vào phần cài đặt quyền riêng tư của Tài khoản Crux</translation>
@@ -1599,7 +1599,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="3519972404343956940">Trình duyệt Crux sẽ không còn yêu cầu vân tay của bạn để tự động điền mật khẩu nữa</translation>
 <translation id="3729811201279509483">Thêm thẻ theo cách thủ công</translation>
 <translation id="3732370487905329239">Ngày giao hàng ước tính</translation>
-<translation id="8656776619448807468">Trình duyệt Brave đang cố gắng điền thông tin nhạy cảm của bạn vào <ph name="APP_NAME"/>.</translation>
+<translation id="8656776619448807468">Trình duyệt Crux đang cố gắng điền thông tin nhạy cảm của bạn vào <ph name="APP_NAME"/>.</translation>
 <translation id="3738166223076830879">Trình duyệt này do quản trị viên của bạn quản lý.</translation>
 <translation id="3739842843727261045">Nút Thích gửi phản hồi cho biết bạn thích các kết quả này</translation>
 <translation id="3740447166056383374">Bạn cần xem xét trước khi sao chép</translation>
@@ -1785,7 +1785,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="4059523390906550209">Tìm hiểu thêm về biện pháp bảo vệ Dữ liệu nhạy cảm</translation>
 <translation id="4060883793524802469">Xoá khỏi bảng</translation>
 <translation id="4061573458783426621">Không thể lưu bản quét vào OneDrive</translation>
-<translation id="7022955130848497285">Brave muốn xác minh danh tính của bạn trước khi bạn thay đổi chế độ cài đặt</translation>
+<translation id="7022955130848497285">Crux muốn xác minh danh tính của bạn trước khi bạn thay đổi chế độ cài đặt</translation>
 <translation id="4067774859633143413">Để thoát khỏi chế độ toàn màn hình và xem tệp đã tải xuống, hãy nhấn và giữ |<ph name="ACCELERATOR"/>|</translation>
 <translation id="4067947977115446013">Thêm địa chỉ hợp lệ</translation>
 <translation id="4072486802667267160">Đã xảy ra lỗi khi xử lý đơn đặt hàng của bạn. Vui lòng thử lại.</translation>
@@ -2057,7 +2057,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="4506599922270137252">Liên hệ với quản trị viên hệ thống</translation>
 <translation id="4506763601327080673">Lập dàn ý</translation>
 <translation id="450710068430902550">Chia sẻ với quản trị viên</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, nhấn phím Tab rồi nhấn Enter để dịch trang này bằng Brave Dịch</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, nhấn phím Tab rồi nhấn Enter để dịch trang này bằng Crux Dịch</translation>
 <translation id="4510703642214459906">Địa điểm</translation>
 <translation id="8858345265077415689">Thẻ và địa chỉ từ Crux và Tài khoản Crux của bạn (<ph name="ACCOUNT_EMAIL"/>). Bạn có thể quản lý thẻ và địa chỉ trong <ph name="BEGIN_LINK"/>Cài đặt<ph name="END_LINK"/>.</translation>
 <translation id="451601984112574365">Xanh lục 3</translation>
@@ -2271,7 +2271,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="4881808915112408168">24 x 31,5 inch</translation>
 <translation id="4882314601499260499">Không có chính sách người dùng nào được áp dụng. Để thêm chính sách người dùng, tổ chức của bạn phải <ph name="LINK_BEGIN"/>xác minh miền<ph name="LINK_END"/>.</translation>
 <translation id="4885256590493466218">Thanh toán bằng <ph name="CARD_DETAIL"/> khi thanh toán</translation>
-<translation id="4300808005160908299">Trình duyệt Brave muốn xác minh danh tính của bạn trước khi bạn thay đổi chế độ cài đặt</translation>
+<translation id="4300808005160908299">Trình duyệt Crux muốn xác minh danh tính của bạn trước khi bạn thay đổi chế độ cài đặt</translation>
 <translation id="4887406273302438710">Bảo vệ mật khẩu bằng Windows Hello</translation>
 <translation id="4887435305021446590">Mở Gmail</translation>
 <translation id="4887785555357166111">Lưu khung video</translation>
@@ -2340,7 +2340,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Nhấn phím Tab rồi nhấn phím Enter để quản lý công cụ tìm kiếm trang web và công cụ tìm kiếm mặc định của bạn</translation>
 <translation id="4996709766489151157">Đã điền thông tin liên hệ</translation>
 <translation id="4998950033665438990">Một mặt</translation>
-<translation id="2033688757301422080">Chế độ AI của Brave Tìm kiếm</translation>
+<translation id="2438159095029543373">Chế độ AI của Crux Tìm kiếm</translation>
 <translation id="5001338033791319371">Để thoát khỏi chế độ toàn màn hình và xem tệp đã tải xuống, hãy kéo từ trên xuống rồi nhấn vào nút quay lại</translation>
 <translation id="5001526427543320409">Cookie của bên thứ ba</translation>
 <translation id="5007344584818503324">Hoạt động trong nhóm thẻ được chia sẻ</translation>
@@ -2401,7 +2401,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="5089810972385038852">Tỉnh/Bang</translation>
 <translation id="5093232627742069661">Gấp kiểu chữ Z</translation>
 <translation id="5093417502834168387">Bạn gặp sự cố khi đăng nhập? Thử cách khác</translation>
-<translation id="4906192414477726331">Máy chủ này không chứng minh được rằng đó là <ph name="DOMAIN"/>; chứng chỉ bảo mật của máy chủ này không được Brave tin cậy. Điều này có thể do định cấu hình sai hoặc có kẻ tấn công chặn kết nối của bạn.</translation>
+<translation id="4906192414477726331">Máy chủ này không chứng minh được rằng đó là <ph name="DOMAIN"/>; chứng chỉ bảo mật của máy chủ này không được Crux tin cậy. Điều này có thể do định cấu hình sai hoặc có kẻ tấn công chặn kết nối của bạn.</translation>
 <translation id="5096066272198024688">Đang lưu thông tin của bạn...</translation>
 <translation id="5097099694988056070">Số liệu thống kê về thiết bị, chẳng hạn như mức sử dụng CPU/RAM</translation>
 <translation id="5097468150760963273">27 x 39 inch</translation>
@@ -2419,7 +2419,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="5115232566827194440">Ghi đè phiên khách được quản lý và bị hạn chế</translation>
 <translation id="5115563688576182185">(64 bit)</translation>
 <translation id="5116015291385561204">Xác minh danh tính của bạn để tự động điền thông tin nhạy cảm</translation>
-<translation id="2995025030822668865">Brave Tìm kiếm trong bảng điều khiển bên</translation>
+<translation id="6694370391229642074">Crux Tìm kiếm trong bảng điều khiển bên</translation>
 <translation id="5122786942953798871">Phong bì (Cotton)</translation>
 <translation id="5123063207673082822">Cuối tuần</translation>
 <translation id="5124797626438336458">Màn hình báo lỗi khi Mua trước trả sau đã mở trên một nửa màn hình.</translation>
@@ -2719,7 +2719,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="5610142619324316209">Kiểm tra kết nối</translation>
 <translation id="5610807607761827392">Bạn có thể quản lý thẻ và địa chỉ trong <ph name="BEGIN_LINK"/>Cài đặt<ph name="END_LINK"/>.</translation>
 <translation id="5611398002774823980">Lưu vào tài khoản</translation>
-<translation id="2012723355262040739">Dịch trang này bằng Brave Dịch</translation>
+<translation id="970639264920395051">Dịch trang này bằng Crux Dịch</translation>
 <translation id="5612720917913232150"><ph name="URL"/> muốn sử dụng thông tin vị trí máy tính của bạn</translation>
 <translation id="5613117810542399920">Đã tạo lại chú thích</translation>
 <translation id="5613958591683399697">Hỏi <ph name="ENGINE_NAME"/></translation>
@@ -2775,7 +2775,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="5715150588940290235">Xoá mã bảo mật đã lưu?</translation>
 <translation id="5715918316982363436"><ph name="TAB_COUNT"/> từ <ph name="WINDOW_COUNT"/> trên thiết bị này</translation>
 <translation id="5716325061445053985">Nhấn để mở thẻ trên điện thoại của bạn</translation>
-<translation id="5717281954932320486">Brave sẽ tự động điền chi tiết thẻ khi bạn thanh toán trực tuyến. Chi tiết thẻ được lưu an toàn trong Google Wallet.</translation>
+<translation id="5717281954932320486">Crux sẽ tự động điền chi tiết thẻ khi bạn thanh toán trực tuyến. Chi tiết thẻ được lưu an toàn trong Google Wallet.</translation>
 <translation id="5718326209176373202">Thêm chú thích văn bản</translation>
 <translation id="5718601519531438273">Bao gồm thông tin như hộ chiếu và giấy phép lái xe</translation>
 <translation id="5720705177508910913">Người dùng hiện tại</translation>
@@ -2877,7 +2877,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="6041757544816602030">Để truy cập vào nhật ký của bạn trên những thiết bị khác, hãy xác minh danh tính của bạn cũng như đồng bộ hoá thẻ và nhật ký. Bạn có thể dừng đồng bộ hoá bất cứ lúc nào trong phần cài đặt. Crux có thể cá nhân hoá dịch vụ Tìm kiếm và các dịch vụ khác dựa trên nhật ký của bạn.</translation>
 <translation id="5895138241574237353">Khởi động lại</translation>
 <translation id="5895187275912066135">Cấp vào</translation>
-<translation id="3476147989326158506">Brave đang cố gắng hiển thị thông tin nhạy cảm</translation>
+<translation id="3476147989326158506">Crux đang cố gắng hiển thị thông tin nhạy cảm</translation>
 <translation id="5898767305816764989">Nút Thích, nhấn phím Enter để gửi phản hồi cho biết bạn thích, <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/></translation>
 <translation id="5901630391730855834">Vàng</translation>
 <translation id="5902204772823742902">Thêm giấy phép lái xe một cách an toàn vào Google Wallet</translation>
@@ -3013,8 +3013,8 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="6107864469867367783"><ph name="USER_DISPLAY_NAME"/> đã thay đổi tên nhóm</translation>
 <translation id="6107924765192360631">Bạn chỉ cần nhập vài từ hoặc bản nháp đầu tiên là sẽ được gợi ý cách viết.</translation>
 <translation id="6108580855199168381">Chi tiết về chứng chỉ</translation>
-<translation id="5539282829066374332">Công cụ tìm kiếm của bạn trong Brave</translation>
-<translation id="1715537866439612181">Nội dung bạn tìm, kết quả phù hợp nhất và nội dung trang sẽ được gửi đến Brave và có thể được nhân viên đánh giá cho mục đích cải thiện tính năng này.</translation>
+<translation id="5539282829066374332">Công cụ tìm kiếm của bạn trong Crux</translation>
+<translation id="1715537866439612181">Nội dung bạn tìm, kết quả phù hợp nhất và nội dung trang sẽ được gửi đến Crux và có thể được nhân viên đánh giá cho mục đích cải thiện tính năng này.</translation>
 <translation id="6111759749003439722">Có thể yêu cầu quyền truy cập vào các ứng dụng và dịch vụ khác trên thiết bị này</translation>
 <translation id="6116338172782435947">Xem văn bản và hình ảnh đã sao chép sang bảng nhớ tạm</translation>
 <translation id="2868380139519744269">Nút Quản lý dữ liệu trong tài khoản của bạn, hãy nhấn nút này để quản lý thông tin Crux mà bạn lưu trong Tài khoản Crux</translation>
@@ -3050,7 +3050,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="6165508094623778733">Tìm hiểu thêm</translation>
 <translation id="6167577165590485365">Lần tìm nạp mới nhất:</translation>
 <translation id="6171968084616623939">"<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>" không phải là giá trị hợp lệ.</translation>
-<translation id="1057223975912338979">Brave đang cố gắng xác minh danh tính của bạn để có thể điền thông tin thanh toán cho bạn.</translation>
+<translation id="1057223975912338979">Crux đang cố gắng xác minh danh tính của bạn để có thể điền thông tin thanh toán cho bạn.</translation>
 <translation id="6175423614837252320">Đã lưu ảnh vào Google Drive</translation>
 <translation id="6176387967264100435">Đây là mức giá cao</translation>
 <translation id="6177128806592000436">Kết nối của bạn tới trang web này không an toàn</translation>
@@ -3074,7 +3074,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="5409983246084597965">Bạn muốn xóa địa chỉ khỏi Crux?</translation>
 <translation id="622039917539443112">Gấp kiểu song song</translation>
 <translation id="6221286101741304627">Để thoát khỏi chế độ toàn màn hình, hãy nhấn |<ph name="ACCELERATOR"/>|</translation>
-<translation id="5286511760116495417">Bạn có muốn lưu thông tin thẻ này vào Tài khoản Brave không?</translation>
+<translation id="5286511760116495417">Bạn có muốn lưu thông tin thẻ này vào Tài khoản Crux không?</translation>
 <translation id="6222527803348563979">Văn phòng phẩm</translation>
 <translation id="62231116988543150">Có thể cài đặt ứng dụng web</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Nhấn phím Tab rồi nhấn phím Enter để cá nhân hoá các công cụ hỗ trợ tiếp cận của bạn trong phần Cài đặt của Crux</translation>
@@ -3287,7 +3287,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="4826217201892043009">Nút Quản lý phương thức thanh toán, hãy nhấn nút này để quản lý thông tin thanh toán và thẻ tín dụng của bạn trong phần cài đặt của Crux</translation>
 <translation id="6569060085658103619">Bạn đang xem trang tiện ích</translation>
 <translation id="6573200754375280815">Đục 2 lỗ bên phải</translation>
-<translation id="2679746641101586196">Brave đang cố gắng điền thông tin nhạy cảm của bạn vào <ph name="APP_NAME"/>.</translation>
+<translation id="2679746641101586196">Crux đang cố gắng điền thông tin nhạy cảm của bạn vào <ph name="APP_NAME"/>.</translation>
 <translation id="6578434528542148658">Mã tiện ích không hợp lệ.</translation>
 <translation id="6048680885549064377">Những kẻ tấn công trên trang web bạn đã cố truy cập có thể cài đặt phần mềm độc hại để đánh cắp hoặc xoá các thông tin như mật khẩu, ảnh, tin nhắn hoặc số thẻ tín dụng của bạn. Bạn nên quay lại trang an toàn. <ph name="BEGIN_LEARN_MORE_LINK"/>Tìm hiểu thêm về cảnh báo này<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="6583309742916093092">Được lưu trữ trong Google Wallet</translation>
@@ -3337,7 +3337,7 @@ Nếu bạn từ chối, chế độ cài đặt quyền riêng tư của bạn 
 <translation id="6670729408462528018">Thư viện</translation>
 <translation id="6675846980676550611">Cho phép sử dụng thực tế tăng cường</translation>
 <translation id="6677738644213083042">Chuyển sang thẻ này</translation>
-<translation id="7691784300114873847">Trình duyệt Brave đang cố gắng điền mật khẩu của bạn vào <ph name="APP_NAME"/>.</translation>
+<translation id="7691784300114873847">Trình duyệt Crux đang cố gắng điền mật khẩu của bạn vào <ph name="APP_NAME"/>.</translation>
 <translation id="668132230070712111">Đã lưu video vào Google Drive</translation>
 <translation id="6681790815630918386">Đã lưu CVC</translation>
 <translation id="6687230248707087982">Phong bì (Thường)</translation>
@@ -3864,7 +3864,7 @@ Thông tin chi tiết bổ sung:
 <translation id="7561202748196702434">duyệt web ở Chế độ tách biệt</translation>
 <translation id="7561784249784255101">Đĩa đa năng kỹ thuật số</translation>
 <translation id="7567204685887185387">Máy chủ này không chứng minh được rằng đó là <ph name="DOMAIN"/>; chứng chỉ bảo mật của máy chủ này có thể đã bị gian lận khi phát hành. Điều này có thể do định cấu hình sai hoặc có kẻ tấn công chặn kết nối của bạn.</translation>
-<translation id="8661288256654172117">Brave đang cố gắng điền mật khẩu của bạn vào <ph name="APP_NAME"/>.</translation>
+<translation id="8661288256654172117">Crux đang cố gắng điền mật khẩu của bạn vào <ph name="APP_NAME"/>.</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{Không có}=1{1 thẻ trên thiết bị này}other{# thẻ trên thiết bị này}}</translation>
 <translation id="7569983096843329377">Đen</translation>
 <translation id="7570524564113479209">Cập nhật thông tin thẻ căn cước trong Google Wallet</translation>
@@ -3880,7 +3880,7 @@ Thông tin chi tiết bổ sung:
 <translation id="7584287158780898016">Bật thông báo theo dõi giá</translation>
 <translation id="7586676035079382730">Không cho phép thông báo</translation>
 <translation id="7588707273764747927">Giấy in chuyển nhiệt</translation>
-<translation id="8492508688553753267">Tài khoản Brave của bạn có thể có <ph name="BEGIN_LINK_GAA"/>Hoạt động trên Các ứng dụng Gemini<ph name="END_LINK_GAA"/></translation>
+<translation id="8492508688553753267">Tài khoản Crux của bạn có thể có <ph name="BEGIN_LINK_GAA"/>Hoạt động trên Các ứng dụng Gemini<ph name="END_LINK_GAA"/></translation>
 <translation id="7591288787774558753">Chia sẻ nội dung bảo mật?</translation>
 <translation id="7591636454931265313"><ph name="EMBEDDED_URL"/> muốn sử dụng cookie và dữ liệu trang web trên <ph name="TOP_LEVEL_URL"/></translation>
 <translation id="7592362899630581445">Chứng chỉ của máy chủ vi phạm hạn chế tên.</translation>
@@ -4170,7 +4170,7 @@ Thông tin chi tiết bổ sung:
 <translation id="880462013002041973">Tạo nhanh một trang tính mới trên Crux Trang tính</translation>
 <translation id="8075898834294118863">Quản lý chế độ cài đặt trang web</translation>
 <translation id="8076492880354921740">Thẻ</translation>
-<translation id="546884209099464360">Tài khoản Brave của bạn có thể có các dạng nhật ký duyệt web khác tại <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, chẳng hạn như <ph name="BEGIN_LINK_GAA"/>Hoạt động trên Các ứng dụng Gemini<ph name="END_LINK_GAA"/></translation>
+<translation id="546884209099464360">Tài khoản Crux của bạn có thể có các dạng nhật ký duyệt web khác tại <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, chẳng hạn như <ph name="BEGIN_LINK_GAA"/>Hoạt động trên Các ứng dụng Gemini<ph name="END_LINK_GAA"/></translation>
 <translation id="8077465698530018904">Xoá vùng đã chọn</translation>
 <translation id="8077669823243888800">Phong bì kiểu Trung số 8</translation>
 <translation id="8078006011486731853">{0,plural, =1{Tải tệp bảo mật lên?}other{Tải các tệp bảo mật lên?}}</translation>
@@ -4239,7 +4239,7 @@ Thông tin chi tiết bổ sung:
 <translation id="8199437620497683918">Đĩa quang (Bóng)</translation>
 <translation id="8202097416529803614">Tóm tắt đơn đặt hàng</translation>
 <translation id="8202370299023114387">Xung đột</translation>
-<translation id="912225951896594871">Bảng điều khiển Brave Tìm kiếm</translation>
+<translation id="5927072140642075206">Bảng điều khiển Crux Tìm kiếm</translation>
 <translation id="8208363704094329105">300 x 400 mm</translation>
 <translation id="8208629719488976364">Nội dung của các trang bạn in và thông tin về máy in của bạn được gửi đến Google Cloud hoặc các bên thứ ba để phân tích. Ví dụ: nội dung đó có thể được quét để tìm dữ liệu nhạy cảm và có thể được lưu trữ dựa trên chính sách của công ty. Quản trị viên cũng có thể thấy nội dung này.</translation>
 <translation id="8210490490377416373">Chọn tên chính sách</translation>
@@ -4349,7 +4349,7 @@ Thông tin chi tiết bổ sung:
 <translation id="8371841335382565017">Hiện danh sách thiết bị để truyền</translation>
 <translation id="8371889962595521444">Chứng chỉ gốc tùy chỉnh</translation>
 <translation id="8374636051559112948">Khác nhau</translation>
-<translation id="2790916299775928255">Bảng điều khiển bên của Brave Tìm kiếm</translation>
+<translation id="3330264575743871593">Bảng điều khiển bên của Crux Tìm kiếm</translation>
 <translation id="8377507422902936905">Đơn đặt hàng</translation>
 <translation id="837840316697671463">Nếu bạn không thấy tệp trên thiết bị, hãy tìm tệp đó trên <ph name="CLOUD_PROVIDER"/>.</translation>
 <translation id="8378714024927312812">Do tổ chức của bạn quản lý</translation>
@@ -4398,7 +4398,7 @@ Thông tin chi tiết bổ sung:
 <translation id="8449155699563577224">17 x 24 inch</translation>
 <translation id="8449836157089738489">Mở tất cả trong nhóm thẻ mới</translation>
 <translation id="8451518040456311377">Lưu và điền giấy tờ tuỳ thân</translation>
-<translation id="1785963607001474601">Quản trị viên có thể thay đổi hồ sơ và trình duyệt của bạn từ xa, phân tích thông tin về trình duyệt thông qua báo cáo và thực hiện những nhiệm vụ cần thiết khác. Hoạt động trên thiết bị này cũng có thể được quản lý bên ngoài Brave.  <ph name="BEGIN_LINK"/>Tìm hiểu thêm<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">Quản trị viên có thể thay đổi hồ sơ và trình duyệt của bạn từ xa, phân tích thông tin về trình duyệt thông qua báo cáo và thực hiện những nhiệm vụ cần thiết khác. Hoạt động trên thiết bị này cũng có thể được quản lý bên ngoài Crux.  <ph name="BEGIN_LINK"/>Tìm hiểu thêm<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">Bảng dưới cùng đã đóng.</translation>
 <translation id="8456775115498700722">Giờ đây, bạn có thể tự động điền thẻ <ph name="CARD_ISSUER_NAME"/> vì tài khoản <ph name="CARD_ISSUER_NAME"/> của bạn liên kết với Google Pay.</translation>
 <translation id="8457125768502047971">Vô thời hạn</translation>
@@ -4567,7 +4567,7 @@ Thông tin chi tiết bổ sung:
 <translation id="8776789089819232268">Tất cả đơn đặt hàng của bạn</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">Khi bạn gửi yêu cầu sử dụng tính năng tự động điền nâng cao, dữ liệu sử dụng, yêu cầu và chi tiết trang sẽ được chia sẻ với Crux để cải thiện trải nghiệm tự động điền</translation>
-<translation id="514805123051954646">Nút Dịch trang, hãy nhấn nút này để dịch trang này bằng Brave Dịch</translation>
+<translation id="7291863172924635051">Nút Dịch trang, hãy nhấn nút này để dịch trang này bằng Crux Dịch</translation>
 <translation id="8790007591277257123">&amp;Làm lại xóa</translation>
 <translation id="8790668801880409584">Lưu và điền thông tin đi lại</translation>
 <translation id="8792272652220298572">Nhựa (Bóng)</translation>
@@ -4731,7 +4731,7 @@ Thông tin chi tiết bổ sung:
 <translation id="9073799351042754113">Bạn đã chọn tắt cảnh báo bảo mật đối với trang web này.</translation>
 <translation id="907426083053157749">Điện thoại <ph name="MANUFACTURER"/></translation>
 <translation id="9075717835386447447">Nâu vàng 1</translation>
-<translation id="8582968438435503394">Để tính năng này có thể đưa ra đề xuất và ngày càng cải thiện, URL và nội dung của trang sẽ được chia sẻ với Brave. Bạn có thể đổi ý bất cứ lúc nào và <ph name="LEARN_MORE"/>.</translation>
+<translation id="8582968438435503394">Để tính năng này có thể đưa ra đề xuất và ngày càng cải thiện, URL và nội dung của trang sẽ được chia sẻ với Crux. Bạn có thể đổi ý bất cứ lúc nào và <ph name="LEARN_MORE"/>.</translation>
 <translation id="9078964945751709336">Yêu cầu thêm thông tin</translation>
 <translation id="9080712759204168376">Tóm tắt đơn hàng</translation>
 <translation id="908365381820697818">Giờ đây, bạn có thể tìm và điền thông tin từ Gmail và nhiều nguồn khác</translation>
@@ -4791,11 +4791,11 @@ Thông tin chi tiết bổ sung:
 <translation id="9173995187295789444">Đang quét tìm thiết bị Bluetooth...</translation>
 <translation id="917450738466192189">Chứng chỉ của máy chủ không hợp lệ.</translation>
 <translation id="9174917557437862841">Nút chuyển đổi thẻ, nhấn phím Enter để chuyển sang thẻ này</translation>
-<translation id="9177283544810807743">Không thể truy cập tệp PDF này. Đang trích xuất văn bản, được hỗ trợ bởi AI của Brave</translation>
+<translation id="9177283544810807743">Không thể truy cập tệp PDF này. Đang trích xuất văn bản, được hỗ trợ bởi AI của Crux</translation>
 <translation id="3098241273721250508">Quản lý thông tin thanh toán và thẻ tín dụng của bạn trong phần cài đặt của Crux</translation>
 <translation id="9179766227052716237">Tổ chức của bạn cho biết: "<ph name="CUSTOM_MESSAGE"/>"</translation>
 <translation id="9179907736442194268">Nhận email thông báo nếu có chương trình giảm giá trên một trang web bất kỳ</translation>
-<translation id="9183302530794969518">Brave Tài liệu</translation>
+<translation id="9183302530794969518">Crux Tài liệu</translation>
 <translation id="9183425211371246419"><ph name="HOST_NAME"/> sử dụng giao thức không được hỗ trợ.</translation>
 <translation id="918454845714257218">Hãy kiểm tra mã trên <ph name="SIDE_OF_CARD"/> rồi thử lại</translation>
 <translation id="6899018320627979903">Nút Đặt Crux làm trình duyệt mặc định, hãy nhấn nút này để đặt Crux làm trình duyệt mặc định của hệ thống</translation>
@@ -4843,7 +4843,7 @@ Thông tin chi tiết bổ sung:
 <translation id="824628489823658384">Khoá truy cập • Trình quản lý mật khẩu của Crux</translation>
 <translation id="952165179818196872">Thêm <ph name="PROVIDER"/> để thanh toán mà không cần chuyển đổi ứng dụng</translation>
 <translation id="955429569736351433">Cho phép sử dụng thực tế ảo</translation>
-<translation id="5304496750543377984">Bạn có thể chọn không áp dụng chính sách này trong phần <ph name="BEGIN_LINK"/>cài đặt tính năng Đồng bộ hoá Brave<ph name="END_LINK"/>.</translation>
+<translation id="6704202444804262781">Bạn có thể chọn không áp dụng chính sách này trong phần <ph name="BEGIN_LINK"/>cài đặt tính năng Đồng bộ hoá Crux<ph name="END_LINK"/>.</translation>
 <translation id="95721182352849470">Vàng 2</translation>
 <translation id="958952958906914932">Xem thêm thẻ trên các thiết bị khác</translation>
 <translation id="961372935451193190">Thẻ và tệp</translation>

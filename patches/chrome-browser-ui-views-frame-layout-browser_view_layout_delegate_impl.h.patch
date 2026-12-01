@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/frame/layout/browser_view_layout_delegate_impl.h b/chrome/browser/ui/views/frame/layout/browser_view_layout_delegate_impl.h
-index 801ef978b2a2372b351d86c642618b14fe12423e..9113b337bf8b76ed14e79a1f906727ba7a7c7662 100644
+index 801ef978b2a2372b351d86c642618b14fe12423e..62170a6227eaa6d4bf7b158927ebc1626bfaffed 100644
 --- a/chrome/browser/ui/views/frame/layout/browser_view_layout_delegate_impl.h
 +++ b/chrome/browser/ui/views/frame/layout/browser_view_layout_delegate_impl.h
 @@ -55,6 +55,25 @@ class BrowserViewLayoutDelegateImpl : public BrowserViewLayoutDelegate {
@@ -9,7 +9,7 @@ index 801ef978b2a2372b351d86c642618b14fe12423e..9113b337bf8b76ed14e79a1f906727ba
 +  bool ShouldShowVerticalTabs() const override;
 +  bool ShouldShowWindowTitleForVerticalTabs() const override;
 +  bool IsVerticalTabOnRight() const override;
-+  bool ShouldUseBraveWebViewRoundedCornersForContents() const override;
++  bool ShouldUseCruxWebViewRoundedCornersForContents() const override;
 +  int GetRoundedCornersWebViewMargin() const override;
 +  bool IsBookmarkBarOnByPref() const override;
 +  bool IsContentTypeSidePanelVisible() const override;

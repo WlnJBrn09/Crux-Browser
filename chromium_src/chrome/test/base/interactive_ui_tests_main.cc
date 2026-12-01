@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/test/base/brave_test_launcher_delegate.h"
+#include "crux/test/base/crux_test_launcher_delegate.h"
 
-// Apply Brave-specific behavior change in the test launcher delegate.
+// Apply Crux-specific behavior change in the test launcher delegate.
 // * Suppress first run dialog (Mac/Linux).
 // * Suppress browser window closing dialog.
-#define ChromeTestLauncherDelegate BraveTestLauncherDelegate
+#define ChromeTestLauncherDelegate CruxTestLauncherDelegate
 
 #include <chrome/test/base/interactive_ui_tests_main.cc>
 

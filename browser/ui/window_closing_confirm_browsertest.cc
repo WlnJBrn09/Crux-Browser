@@ -8,10 +8,10 @@
 #include "base/functional/bind.h"
 #include "base/functional/callback_helpers.h"
 #include "base/run_loop.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
-#include "brave/browser/ui/window_closing_confirm/window_closing_confirm_controller.h"
-#include "brave/browser/ui/window_closing_confirm/window_closing_confirm_dialog_view.h"
-#include "brave/components/constants/pref_names.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/browser/ui/window_closing_confirm/window_closing_confirm_controller.h"
+#include "crux/browser/ui/window_closing_confirm/window_closing_confirm_dialog_view.h"
+#include "crux/components/constants/pref_names.h"
 #include "chrome/browser/download/download_manager_utils.h"
 #include "chrome/browser/download/download_prefs.h"
 #include "chrome/browser/lifetime/application_lifetime_desktop.h"
@@ -177,7 +177,7 @@ class WindowClosingConfirmBrowserTest : public InProcessBrowserTest,
   }
 
   void SetDownloadConfirmReturn(bool allow) {
-    BraveBrowserView::SetDownloadConfirmReturnForTesting(allow);
+    CruxBrowserView::SetDownloadConfirmReturnForTesting(allow);
   }
 
   content::TestDownloadResponseHandler test_response_handler_;

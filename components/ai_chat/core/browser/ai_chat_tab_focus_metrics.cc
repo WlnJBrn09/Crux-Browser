@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/ai_chat_tab_focus_metrics.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_tab_focus_metrics.h"
 
 #include "base/metrics/histogram_macros.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/p3a_utils/bucket.h"
-#include "brave/components/p3a_utils/feature_usage.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/p3a_utils/bucket.h"
+#include "crux/components/p3a_utils/feature_usage.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/pref_service.h"
 
@@ -41,7 +41,7 @@ AIChatTabFocusMetrics::AIChatTabFocusMetrics(PrefService* local_state,
       session_count_storage_(local_state, prefs::kTabFocusP3ASessionCount) {
   pref_change_registrar_.Init(profile_prefs);
   pref_change_registrar_.Add(
-      prefs::kBraveAIChatTabOrganizationEnabled,
+      prefs::kCruxAIChatTabOrganizationEnabled,
       base::BindRepeating(&AIChatTabFocusMetrics::RecordEnabled,
                           base::Unretained(this)));
   pref_change_registrar_.Add(
@@ -75,7 +75,7 @@ void AIChatTabFocusMetrics::RecordEnabled() {
     return;
   }
   auto status = EnabledStatus::kDisabled;
-  if (profile_prefs_->GetBoolean(prefs::kBraveAIChatTabOrganizationEnabled)) {
+  if (profile_prefs_->GetBoolean(prefs::kCruxAIChatTabOrganizationEnabled)) {
     status = delegate_->IsPremium() ? EnabledStatus::kEnabledPremium
                                     : EnabledStatus::kEnabledFree;
   }

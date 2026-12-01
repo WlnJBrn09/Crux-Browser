@@ -5,10 +5,10 @@
 
 substitutions:
   - description: |
-      Import loadTimeData for Brave's history embeddings card.
+      Import loadTimeData for Crux's history embeddings card.
 
       The app.html.ts.lit_mangler.ts insertion reads
-      enableBraveHistoryEmbeddings to decide whether to render it.
+      enableCruxHistoryEmbeddings to decide whether to render it.
     add_import:
       entry:
         import {loadTimeData} from 'chrome://resources/js/load_time_data.js';

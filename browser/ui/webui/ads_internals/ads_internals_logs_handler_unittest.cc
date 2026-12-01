@@ -3,22 +3,22 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/webui/ads_internals/ads_internals_logs_handler.h"
+#include "crux/browser/ui/webui/ads_internals/ads_internals_logs_handler.h"
 
 #include "base/test/bind.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/test/task_environment.h"
 #include "base/test/test_future.h"
-#include "brave/components/brave_ads/browser/test/fake_rewards_service.h"
-#include "brave/components/brave_rewards/core/features.h"
-#include "brave/components/services/bat_ads/public/interfaces/bat_ads.mojom.h"
+#include "crux/components/crux_ads/browser/test/fake_rewards_service.h"
+#include "crux/components/crux_rewards/core/features.h"
+#include "crux/components/services/bat_ads/public/interfaces/bat_ads.mojom.h"
 #include "components/prefs/testing_pref_service.h"
 #include "components/webui/flags/pref_service_flags_storage.h"
 #include "mojo/public/cpp/bindings/remote.h"
 #include "testing/gmock/include/gmock/gmock.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
-// pnpm test brave_unit_tests --filter=BraveAdsInternalsLogsHandlerTest*
+// pnpm test crux_unit_tests --filter=CruxAdsInternalsLogsHandlerTest*
 
 namespace {
 
@@ -26,12 +26,12 @@ namespace {
 // full log".
 constexpr int kFullLogNumLines = -1;
 
-class BraveAdsInternalsLogsHandlerTest : public testing::Test {
+class CruxAdsInternalsLogsHandlerTest : public testing::Test {
  protected:
   base::test::TaskEnvironment task_environment_;
 };
 
-TEST_F(BraveAdsInternalsLogsHandlerTest,
+TEST_F(CruxAdsInternalsLogsHandlerTest,
        GetLogWithNullRewardsServiceReturnsEmptyLog) {
   // Arrange
   AdsInternalsLogsHandler handler(/*rewards_service=*/nullptr,
@@ -53,7 +53,7 @@ TEST_F(BraveAdsInternalsLogsHandlerTest,
   EXPECT_EQ("", test_future.Get());
 }
 
-TEST_F(BraveAdsInternalsLogsHandlerTest,
+TEST_F(CruxAdsInternalsLogsHandlerTest,
        ClearLogWithNullRewardsServiceRunsCallbackWithFalse) {
   // Arrange
   AdsInternalsLogsHandler handler(/*rewards_service=*/nullptr,
@@ -71,10 +71,10 @@ TEST_F(BraveAdsInternalsLogsHandlerTest,
   EXPECT_FALSE(test_future.Get());
 }
 
-TEST_F(BraveAdsInternalsLogsHandlerTest,
+TEST_F(CruxAdsInternalsLogsHandlerTest,
        GetLogDelegatesCallbackToRewardsService) {
   // Arrange
-  brave_ads::test::FakeRewardsService rewards_service;
+  crux_ads::test::FakeRewardsService rewards_service;
   AdsInternalsLogsHandler handler(&rewards_service, /*local_state=*/nullptr);
 
   mojo::Remote<bat_ads::mojom::AdsInternalsLogs> remote;
@@ -93,10 +93,10 @@ TEST_F(BraveAdsInternalsLogsHandlerTest,
   EXPECT_EQ("fake diagnostic log", test_future.Get());
 }
 
-TEST_F(BraveAdsInternalsLogsHandlerTest,
+TEST_F(CruxAdsInternalsLogsHandlerTest,
        ClearLogDelegatesCallbackToRewardsService) {
   // Arrange
-  brave_ads::test::FakeRewardsService rewards_service;
+  crux_ads::test::FakeRewardsService rewards_service;
   AdsInternalsLogsHandler handler(&rewards_service, /*local_state=*/nullptr);
 
   mojo::Remote<bat_ads::mojom::AdsInternalsLogs> remote;
@@ -111,10 +111,10 @@ TEST_F(BraveAdsInternalsLogsHandlerTest,
   EXPECT_TRUE(test_future.Get());
 }
 
-TEST_F(BraveAdsInternalsLogsHandlerTest,
+TEST_F(CruxAdsInternalsLogsHandlerTest,
        GetLogWithNullNumLinesRequestsFullLogFromRewardsService) {
   // Arrange
-  brave_ads::test::FakeRewardsService rewards_service;
+  crux_ads::test::FakeRewardsService rewards_service;
   AdsInternalsLogsHandler handler(&rewards_service, /*local_state=*/nullptr);
 
   mojo::Remote<bat_ads::mojom::AdsInternalsLogs> remote;
@@ -135,12 +135,12 @@ TEST_F(BraveAdsInternalsLogsHandlerTest,
               testing::Optional(kFullLogNumLines));
 }
 
-TEST_F(BraveAdsInternalsLogsHandlerTest,
+TEST_F(CruxAdsInternalsLogsHandlerTest,
        ToggleVerboseLoggingAndRestartWithFeatureDisabledEnablesFlag) {
   // Arrange
   base::test::ScopedFeatureList scoped_feature_list;
   scoped_feature_list.InitAndDisableFeature(
-      brave_rewards::features::kVerboseLoggingFeature);
+      crux_rewards::features::kVerboseLoggingFeature);
 
   TestingPrefServiceSimple local_state;
   flags_ui::PrefServiceFlagsStorage::RegisterPrefs(local_state.registry());
@@ -161,15 +161,15 @@ TEST_F(BraveAdsInternalsLogsHandlerTest,
   EXPECT_TRUE(test_future.Wait());
   flags_ui::PrefServiceFlagsStorage flags_storage(&local_state);
   EXPECT_THAT(flags_storage.GetFlags(),
-              testing::Contains("brave-rewards-verbose-logging@1"));
+              testing::Contains("crux-rewards-verbose-logging@1"));
 }
 
-TEST_F(BraveAdsInternalsLogsHandlerTest,
+TEST_F(CruxAdsInternalsLogsHandlerTest,
        ToggleVerboseLoggingAndRestartWithFeatureEnabledDisablesFlag) {
   // Arrange
   base::test::ScopedFeatureList scoped_feature_list;
   scoped_feature_list.InitAndEnableFeature(
-      brave_rewards::features::kVerboseLoggingFeature);
+      crux_rewards::features::kVerboseLoggingFeature);
 
   TestingPrefServiceSimple local_state;
   flags_ui::PrefServiceFlagsStorage::RegisterPrefs(local_state.registry());

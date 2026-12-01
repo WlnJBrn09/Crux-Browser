@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_WEBUI_NEW_TAB_PAGE_TOP_SITES_MESSAGE_HANDLER_H_
-#define BRAVE_BROWSER_UI_WEBUI_NEW_TAB_PAGE_TOP_SITES_MESSAGE_HANDLER_H_
+#ifndef CRUX_BROWSER_UI_WEBUI_NEW_TAB_PAGE_TOP_SITES_MESSAGE_HANDLER_H_
+#define CRUX_BROWSER_UI_WEBUI_NEW_TAB_PAGE_TOP_SITES_MESSAGE_HANDLER_H_
 
 #include <map>
 #include <memory>
@@ -70,4 +70,4 @@ class TopSitesMessageHandler : public content::WebUIMessageHandler,
   GURL last_blocklisted_;
 };
 
-#endif  // BRAVE_BROWSER_UI_WEBUI_NEW_TAB_PAGE_TOP_SITES_MESSAGE_HANDLER_H_
+#endif  // CRUX_BROWSER_UI_WEBUI_NEW_TAB_PAGE_TOP_SITES_MESSAGE_HANDLER_H_

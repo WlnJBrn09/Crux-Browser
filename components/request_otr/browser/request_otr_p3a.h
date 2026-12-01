@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_REQUEST_OTR_BROWSER_REQUEST_OTR_P3A_H_
-#define BRAVE_COMPONENTS_REQUEST_OTR_BROWSER_REQUEST_OTR_P3A_H_
+#ifndef CRUX_COMPONENTS_REQUEST_OTR_BROWSER_REQUEST_OTR_P3A_H_
+#define CRUX_COMPONENTS_REQUEST_OTR_BROWSER_REQUEST_OTR_P3A_H_
 
 #include "base/time/time.h"
 
@@ -15,11 +15,11 @@ namespace request_otr {
 namespace p3a {
 
 inline constexpr char kSessionCountHistogramName[] =
-    "Brave.RequestOTR.SessionCount";
+    "Crux.RequestOTR.SessionCount";
 inline constexpr char kInterstitialDurationHistogramName[] =
-    "Brave.RequestOTR.InterstitialDuration";
+    "Crux.RequestOTR.InterstitialDuration";
 inline constexpr char kInterstitialShownHistogramName[] =
-    "Brave.RequestOTR.InterstitialShown";
+    "Crux.RequestOTR.InterstitialShown";
 
 void RegisterProfilePrefs(PrefRegistrySimple* registry);
 
@@ -33,4 +33,4 @@ void UpdateMetrics(PrefService* prefs);
 }  // namespace p3a
 }  // namespace request_otr
 
-#endif  // BRAVE_COMPONENTS_REQUEST_OTR_BROWSER_REQUEST_OTR_P3A_H_
+#endif  // CRUX_COMPONENTS_REQUEST_OTR_BROWSER_REQUEST_OTR_P3A_H_

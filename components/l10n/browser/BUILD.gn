@@ -4,9 +4,9 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 static_library("browser") {
-  # Brave l10n components are deprecated. Use Chromium's functionality
+  # Crux l10n components are deprecated. Use Chromium's functionality
   # unless no equivalent is available.
-  visibility = [ "//brave/components/l10n/common" ]
+  visibility = [ "//crux/components/l10n/common" ]
 
   sources = [ "default_locale_util.h" ]
 

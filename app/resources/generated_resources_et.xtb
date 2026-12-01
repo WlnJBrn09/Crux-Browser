@@ -187,7 +187,7 @@ Paroole saate alati kontrollida menüüs <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1128591060186966949">Otsingumootori muutmine</translation>
 <translation id="1129348283834595293">Küberpunk</translation>
 <translation id="1129420403709586868">Teie telefoni fotode ja meedia vaatamine</translation>
-<translation id="3124093716955985063">Küsige Brave'ilt selle pildi kohta</translation>
+<translation id="3124093716955985063">Küsige Crux'ilt selle pildi kohta</translation>
 <translation id="1129850422003387628">Rakenduste haldamine</translation>
 <translation id="1130116586186908674">Loo poolitatud vaade</translation>
 <translation id="1130589222747246278"><ph name="WINDOW_TITLE"/> – osa grupist <ph name="GROUP_NAME"/></translation>
@@ -225,7 +225,7 @@ Paroole saate alati kontrollida menüüs <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="2677077244135067027">Crux'i täiustatud kaitse programm</translation>
 <translation id="1153802775114315167">Alustage laiendustega</translation>
 <translation id="1155816283571436363">Telefoniga ühenduse loomine</translation>
-<translation id="3265387852639842086">Brave'i otsingu külgpaneeli sulgemine</translation>
+<translation id="3265387852639842086">Crux'i otsingu külgpaneeli sulgemine</translation>
 <translation id="1158080958325422608">Muuda suurtäheliseks</translation>
 <translation id="1313576820583665285">Gemini Crux'is</translation>
 <translation id="1159879754517035595">Laienduse seadete haldamine</translation>
@@ -243,7 +243,7 @@ Paroole saate alati kontrollida menüüs <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1167008614036441342">Kaart eemaldati, kuna te pole seda hiljuti kasutanud.</translation>
 <translation id="1168020859489941584">Avamine asukohas <ph name="TIME_REMAINING"/>...</translation>
 <translation id="1168704243733734901">Hiljutine AI loodud teema <ph name="INDEX"/> otsingu <ph name="SUBJECT"/> kohta; stiil: <ph name="STYLE"/>; meeleolu: <ph name="MOOD"/>.</translation>
-<translation id="3650394793235683541">Küsige Brave'ilt eelmise lehe kohta</translation>
+<translation id="3650394793235683541">Küsige Crux'ilt eelmise lehe kohta</translation>
 <translation id="116896278675803795">Keele automaatselt muutmine, et see ühtiks valitud sisuga</translation>
 <translation id="1169496364218149825">{NUM_SITES,plural, =1{Ühe saidi load vaadati üle}other{{NUM_SITES} saidi load vaadati üle}}</translation>
 <translation id="1171515578268894665"><ph name="ORIGIN"/> soovib HID-seadmega ühenduse luua</translation>
@@ -252,7 +252,7 @@ Paroole saate alati kontrollida menüüs <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1173332155861271669">Passpointi teenusepakkuja üksikasjad</translation>
 <translation id="1173894706177603556">Muuda nime</translation>
 <translation id="1174073918202301297">Otsetee on lisatud</translation>
-<translation id="4720923867206970346">Teie ühendus on alati turvaline, kui Brave teisiti ei teavita</translation>
+<translation id="4720923867206970346">Teie ühendus on alati turvaline, kui Crux teisiti ei teavita</translation>
 <translation id="5406524350816866271">Ava Crux</translation>
 <translation id="1175131936083782305">Teie administraator on selle funktsiooni keelanud.</translation>
 <translation id="1175277108283187866">Külastage saiti või alustage aadressiribal otsingut</translation>
@@ -264,7 +264,7 @@ Paroole saate alati kontrollida menüüs <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1177548198167638471">Ära enam küsi</translation>
 <translation id="1177863135347784049">Kohandatud</translation>
 <translation id="1178093605842850860">Seda saiti on lubatud lugeda ja muuta</translation>
-<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Asjakohasemate vastuste andmiseks jagatakse vahelehti.<ph name="END_BOLD"/> Brave kasutab uue vestluse alustamisel teie avatud vahelehe sisu ja URL-i. Seda seadet saab igal ajal muuta.</translation>
+<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Asjakohasemate vastuste andmiseks jagatakse vahelehti.<ph name="END_BOLD"/> Crux kasutab uue vestluse alustamisel teie avatud vahelehe sisu ja URL-i. Seda seadet saab igal ajal muuta.</translation>
 <translation id="1178581264944972037">Peata</translation>
 <translation id="117916940443676133">Teie turvavõti pole PIN-koodiga kaitstud. Sisselogimisandmete haldamiseks looge esmalt PIN-kood.</translation>
 <translation id="1179400851034021914">IBAN on kehtetu</translation>
@@ -381,8 +381,8 @@ Paroole saate alati kontrollida menüüs <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1264781984427545059">{NUM_SITES,plural, =1{Leiti 1 sait, kus on palju märguandeid}other{Leiti {NUM_SITES} saiti, kus on palju märguandeid}}</translation>
 <translation id="1264956950255940376">Vasaku silma kissitamine</translation>
 <translation id="1265094893042958831">Selle lehe jaoks soovituste genereerimine…</translation>
-<translation id="1220306721041152328">Teie rakendused ja seaded sünkroonitakse kõigis Chrome OS Flexi seadmetes, kuhu olete oma Brave'i kontoga sisse logitud. Brauseri sünkroonimisvalikute nägemiseks avage <ph name="LINK_BEGIN"/>Brave'i seaded<ph name="LINK_END"/>.</translation>
-<translation id="1267081565119405990">Pärast ekraanipildi jäädvustamist või ekraanilt otsimist kuvatakse lisatoimingud, nagu kalendrisse lisamine, Brave’i dokumentide loomine jne.</translation>
+<translation id="1220306721041152328">Teie rakendused ja seaded sünkroonitakse kõigis Chrome OS Flexi seadmetes, kuhu olete oma Crux'i kontoga sisse logitud. Brauseri sünkroonimisvalikute nägemiseks avage <ph name="LINK_BEGIN"/>Crux'i seaded<ph name="LINK_END"/>.</translation>
+<translation id="1267081565119405990">Pärast ekraanipildi jäädvustamist või ekraanilt otsimist kuvatakse lisatoimingud, nagu kalendrisse lisamine, Crux’i dokumentide loomine jne.</translation>
 <translation id="126710816202626562">Tõlkimiskeel:</translation>
 <translation id="1267649802567297774">Genereeritud pilt <ph name="INDEX"/> otsingu <ph name="SUBJECT"/> kohta; stiil: <ph name="STYLE"/>; meeleolu: <ph name="MOOD"/>.</translation>
 <translation id="126768002343224824">16-kordne</translation>
@@ -507,7 +507,7 @@ Paroole saate alati kontrollida menüüs <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1378613616312864539">Üksus <ph name="NAME"/> juhib seda seadet</translation>
 <translation id="1378715594598306389">Vaadake rohkem vahelehti.</translation>
 <translation id="1380028686461971526">Võrguta automaatselt ühendamine</translation>
-<translation id="3390076845266164299"><ph name="LANGUAGE"/> keeles olev kõne saadetakse töötlemiseks Brave'ile</translation>
+<translation id="3390076845266164299"><ph name="LANGUAGE"/> keeles olev kõne saadetakse töötlemiseks Crux'ile</translation>
 <translation id="138181280295369883">Logige sisse, et saada kõigis oma seadmetes juurdepääs oma salvestatud teabele ja muule sisule</translation>
 <translation id="1382174183118245544">Krediitkaardinumbrid</translation>
 <translation id="1383065744946263511">Tööriistaribale kinnitamine</translation>
@@ -515,7 +515,7 @@ Paroole saate alati kontrollida menüüs <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1383597849754832576">Kõnefaile ei saa alla laadida. Proovige hiljem uuesti.</translation>
 <translation id="1383861834909034572">Avaneb pärast lõpetamist</translation>
 <translation id="1383876407941801731">Otsi</translation>
-<translation id="6782559435608225642">Paku Brave'i tõlget muudes keeltes olevate veebisaitide puhul</translation>
+<translation id="8524475968826094866">Paku Crux'i tõlget muudes keeltes olevate veebisaitide puhul</translation>
 <translation id="1384959399684842514">Allalaadimine peatatud</translation>
 <translation id="1386966479075994683">Vahelehtede laiendamine</translation>
 <translation id="1388253969141979417">Lubatud kasutada teie mikrofoni</translation>
@@ -613,7 +613,7 @@ Paroole saate alati kontrollida menüüs <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1465176863081977902">K&amp;opeeri heli aadress</translation>
 <translation id="146522654774760805">Paroolid ja automaattäide</translation>
 <translation id="1465827627707997754">Pitsalõik</translation>
-<translation id="1467005863208369884">Seda faili ei saa kontrollida, sest Brave’i ohutu sirvimine on välja lülitatud</translation>
+<translation id="1467005863208369884">Seda faili ei saa kontrollida, sest Crux’i ohutu sirvimine on välja lülitatud</translation>
 <translation id="1467432559032391204">Vasakule</translation>
 <translation id="1468571364034902819">Seda profiili ei saa kasutada</translation>
 <translation id="1469702495092129863">Kontrollige oma mikrofoni</translation>
@@ -677,7 +677,7 @@ Paroole saate alati kontrollida menüüs <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="151501797353681931">Imporditud Safarist</translation>
 <translation id="2105853210427947841">Ülekandmiseks koodi abil lülitage sisse Crux'i brauseri sünkroonimisseaded</translation>
 <translation id="1521442365706402292">Sertifikaatide haldamine</translation>
-<translation id="1521655867290435174">Brave'i arvutustabelid</translation>
+<translation id="1521655867290435174">Crux'i arvutustabelid</translation>
 <translation id="1521933835545997395">Ühendatud Android-telefoniga</translation>
 <translation id="1523279371236772909">Vaadati sel kuul</translation>
 <translation id="1523978563989812243">Kõnesünteesi mootorid</translation>
@@ -698,7 +698,7 @@ Paroole saate alati kontrollida menüüs <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1535753739390684432">Konkreetne tekst loetakse ette. Kõigepealt valige ekraani allosas funktsiooni Vali ja kuula ikoon ning seejärel tõstke tekst esile.</translation>
 <translation id="1536754031901697553">Ühenduse katkestamine …</translation>
 <translation id="1536883206862903762">See keelab laiendused ja lähtestab seaded ohututele vaikeväärtustele. Vahelehed, failid ja küpsised säilitatakse. <ph name="LINK_BEGIN"/>Lisateave<ph name="LINK_END"/></translation>
-<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Asjakohasemate vastuste andmiseks jagatakse vahelehti.<ph name="END_BOLD_1"/> Brave kasutab uue vestluse alustamisel teie avatud vahelehe sisu ja URL-i. Seda seadet saab igal ajal muuta. <ph name="BEGIN_BOLD_2"/>Teie organisatsiooni andmed on privaatsed ja kaitstud.<ph name="END_BOLD_2"/> Neid ei kasutata generatiivse AI mudelite täiustamiseks.</translation>
+<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Asjakohasemate vastuste andmiseks jagatakse vahelehti.<ph name="END_BOLD_1"/> Crux kasutab uue vestluse alustamisel teie avatud vahelehe sisu ja URL-i. Seda seadet saab igal ajal muuta. <ph name="BEGIN_BOLD_2"/>Teie organisatsiooni andmed on privaatsed ja kaitstud.<ph name="END_BOLD_2"/> Neid ei kasutata generatiivse AI mudelite täiustamiseks.</translation>
 <translation id="1537254971476575106">Täisekraani luup</translation>
 <translation id="1538808328818992871">Peab sisaldama vähemalt <ph name="MIN_LENGTH"/> tähemärki.</translation>
 <translation id="1539248305642687917">Ära luba saitidel klaviatuurisisendit alistada</translation>
@@ -843,7 +843,7 @@ Paroole saate alati kontrollida menüüs <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1634946671922651819">{MULTI_GROUP_TAB_COUNT,plural, =0{Kas eemaldada vaheleht ja kustutada grupp?}=1{Kas eemaldada vaheleht ja kustutada grupp?}other{Kas eemaldada vahelehed ja kustutada grupid?}}</translation>
 <translation id="1637765355341780467">Teie profiili avamisel läks midagi valesti. Mõned funktsioonid ei pruugi olla saadaval.</translation>
 <translation id="1639239467298939599">Laadimine</translation>
-<translation id="1641113438599504367">Brave'i ohutu sirvimine</translation>
+<translation id="1641113438599504367">Crux'i ohutu sirvimine</translation>
 <translation id="1641496881756082050">Rohkem toiminguid: <ph name="NETWORK_NAME"/></translation>
 <translation id="1641884605525735390">{NUM_PASSWORDS,plural, =1{Veel 1 parooli ei imporditud, kuna see on valesti vormindatud}other{Veel {NUM_PASSWORDS} parooli ei imporditud, kuna need on valesti vormindatud}}</translation>
 <translation id="1642299742557467312">See fail võib teie seadet kahjustada</translation>
@@ -867,7 +867,7 @@ Paroole saate alati kontrollida menüüs <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="165448107578581061">Gemini töötab teie ülesande kallal…</translation>
 <translation id="1654580009054503925">Pole lubatud taotlusi kuvada</translation>
 <translation id="1656528038316521561">Tausta läbipaistvus</translation>
-<translation id="4711067597921221305">Aidake muuta rakendus <ph name="PRODUCT_NAME"/> paremaks, saates Brave'ile automaatselt kasutusstatistikat ja veaaruandeid</translation>
+<translation id="4711067597921221305">Aidake muuta rakendus <ph name="PRODUCT_NAME"/> paremaks, saates Crux'ile automaatselt kasutusstatistikat ja veaaruandeid</translation>
 <translation id="1657937299377480641">Selleks et õppematerjalidele juurdepääsemiseks uuesti sisse logida, palu vanemalt luba</translation>
 <translation id="1658424621194652532">See leht pääseb teie mikrofoni juurde.</translation>
 <translation id="1660405268563702784">Rakenduse <ph name="APP_NAME"/> jaoks on saadaval värskendus</translation>
@@ -994,7 +994,7 @@ Paroole saate alati kontrollida menüüs <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1763808908432309942">Avaneb uuel vahekaardil</translation>
 <translation id="1764226536771329714">beeta</translation>
 <translation id="1766575458646819543">Väljuti täisekraanirežiimist</translation>
-<translation id="2780099046045177382">Salvestage paroolid turvaliselt oma Brave'i kontole ja te ei pea neid enam kunagi sisestama</translation>
+<translation id="2780099046045177382">Salvestage paroolid turvaliselt oma Crux'i kontole ja te ei pea neid enam kunagi sisestama</translation>
 <translation id="1767043563165955993">Kasuta Androidi rakendustega</translation>
 <translation id="1767508543310534319">Kirjavahemärkide kordamine</translation>
 <translation id="1768212860412467516">Katse <ph name="EXPERIMENT_NAME"/> kohta tagasiside saatmine.</translation>
@@ -1166,7 +1166,7 @@ Paroole saate alati kontrollida menüüs <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1892453608039100484">1. Klõpsake alloleval nupul <ph name="BUTTON_LABEL"/>
 2. Klõpsake Windowsi seadetes nupul <ph name="BUTTON_2"/></translation>
 <translation id="1895658205118569222">Sulgemine</translation>
-<translation id="1896353439080510710">Vestlused vaadatakse üle ja neid kasutatakse Brave’i AI täiustamiseks. Gemini on tehisintellekt ja võib teha vigu. Saate <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>hallata oma tegevusi<ph name="END_LINK_MANAGE_ACTIVITY"/>, sh teavet oma asukoha kohta. <ph name="BEGIN_LINK_LEARN_MORE"/>Lisateave valikute kohta<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="1896353439080510710">Vestlused vaadatakse üle ja neid kasutatakse Crux’i AI täiustamiseks. Gemini on tehisintellekt ja võib teha vigu. Saate <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>hallata oma tegevusi<ph name="END_LINK_MANAGE_ACTIVITY"/>, sh teavet oma asukoha kohta. <ph name="BEGIN_LINK_LEARN_MORE"/>Lisateave valikute kohta<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="1897120393475391208">Kasutage tugevat parooli</translation>
 <translation id="1897860317037652061">Skannimine nurjus</translation>
 <translation id="1898804291554630487">Esitage selle lehe kohta küsimus</translation>
@@ -1207,7 +1207,7 @@ Paroole saate alati kontrollida menüüs <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="192494336144674234">Ava rakendusega</translation>
 <translation id="1925017091976104802">Vajutage kleepimiseks klahvi <ph name="MODIFIER_KEY_DESCRIPTION"/></translation>
 <translation id="1925021887439448749">Sisestage kohandatud veebiaadress</translation>
-<translation id="8049922435917813862">Brave'i rakenduste vanad versioonid ei avane Windowsi seadmetes enam pärast 2022. aasta detsembrit. Võite kontrollida, kas saadaval on uus versioon.</translation>
+<translation id="8049922435917813862">Crux'i rakenduste vanad versioonid ei avane Windowsi seadmetes enam pärast 2022. aasta detsembrit. Võite kontrollida, kas saadaval on uus versioon.</translation>
 <translation id="1925907592956229423">Kas see ei töötanud?</translation>
 <translation id="1926339101652878330">Neid seadeid juhitakse ettevõtte reegliga. Lisateabe saamiseks võtke ühendust oma administraatoriga.</translation>
 <translation id="1926887872692564784">Kursor</translation>
@@ -1256,7 +1256,7 @@ Paroole saate alati kontrollida menüüs <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1956167375087861299">Ei ole lubatud identifikaatorite alusel kaitstud sisu esitada</translation>
 <translation id="1956390763342388273">See laadib üles kõik failid kaustast „<ph name="FOLDER_PATH"/>”. Tehke seda ainult juhul, kui saiti usaldate.</translation>
 <translation id="1956890443345590119">{NUM_EXTENSIONS,plural, =1{1 laiendus vaadati üle}other{{NUM_EXTENSIONS} laiendust vaadati üle}}</translation>
-<translation id="2359369082067086431">Küsige Brave'ilt eelmise vahelehe kohta</translation>
+<translation id="2359369082067086431">Küsige Crux'ilt eelmise vahelehe kohta</translation>
 <translation id="1959421829481337178">Sisestage oma operaatorilt saadud aktiveerimiskood.</translation>
 <translation id="1960211333621141174">Kalju</translation>
 <translation id="1962356719152496092">Kohandage klaviatuuri otseteed siin</translation>
@@ -1350,7 +1350,7 @@ Paroole saate alati kontrollida menüüs <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="2031487800375552010">Oskused võimaldavad päringuid korduvate ülesannete jaoks hõlpsasti taaskasutada.</translation>
 <translation id="2031914984822377766">Lisage oma eelistatud <ph name="LINK_BEGIN"/>veebisaidikeeled<ph name="LINK_END"/>. Loendi kõige esimest keelt kasutatakse tõlgete jaoks.</translation>
 <translation id="2034346955588403444">Muu WiFi-võrgu lisamine</translation>
-<translation id="2037445849770872822">Selle Brave'i konto jaoks on seadistatud järelevalve. Kui soovite veel vanemliku järelevalve funktsioone seadistada, valige käsk Jätka.
+<translation id="2037445849770872822">Selle Crux'i konto jaoks on seadistatud järelevalve. Kui soovite veel vanemliku järelevalve funktsioone seadistada, valige käsk Jätka.
 
 Muul juhul logige nüüd välja, et selle konto muudatused kajastuksid ka selles seadmes.
 
@@ -1470,7 +1470,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="2139919072249842737">Seadistusnupp</translation>
 <translation id="2140788884185208305">Aku seisukord</translation>
 <translation id="2142328300403846845">Ava link kasutajana</translation>
-<translation id="7156117418108654782">Hiljutiste Crux'i vahelehtede vaatamiseks lülitage sisse <ph name="LINK1_BEGIN"/>Crux'i sünkroonimine<ph name="LINK1_END"/>. <ph name="LINK2_BEGIN"/>Lisateave<ph name="LINK2_END"/></translation>
+<translation id="9115204715486011718">Hiljutiste Crux'i vahelehtede vaatamiseks lülitage sisse <ph name="LINK1_BEGIN"/>Crux'i sünkroonimine<ph name="LINK1_END"/>. <ph name="LINK2_BEGIN"/>Lisateave<ph name="LINK2_END"/></translation>
 <translation id="2142826581348795579">Valimata vahelehegrupp</translation>
 <translation id="2143089736086572103">Nähtav mõnele kontaktile</translation>
 <translation id="2143765403545170146">Kuva täisekraanil alati tööriistariba</translation>
@@ -1484,7 +1484,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="2146263598007866206">Saidid võivad seotud faile koos automaatselt alla laadida, et teie aega säästa</translation>
 <translation id="2147218225094845757">Peida külgpaneel</translation>
 <translation id="2147282432401652483">command</translation>
-<translation id="2147402320887035428">See fail võib olla pahavara.<ph name="LINE_BREAK"/>GBrave'i ohutu sirvimine kontrollib, kas see fail on ebaturvaline – skannimiseks kulub tavaliselt mõni sekund.</translation>
+<translation id="2147402320887035428">See fail võib olla pahavara.<ph name="LINE_BREAK"/>GCrux'i ohutu sirvimine kontrollib, kas see fail on ebaturvaline – skannimiseks kulub tavaliselt mõni sekund.</translation>
 <translation id="2147584561902725329">Viimane perioodilise ülesande käitamine:</translation>
 <translation id="2148212683005708350"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="MODIFIER_THREE"/> + <ph name="KEY"/></translation>
 <translation id="2148219725039824548">Viga jagatava üksuse ühendamisel. Jagatavat üksust võrgust ei leitud.</translation>
@@ -1762,7 +1762,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="2359345697448000899">Laienduste haldamiseks klõpsake menüüs Tööriistad valikul Laiendused.</translation>
 <translation id="2359808026110333948">Jätka</translation>
 <translation id="2360047907847684514">Võimendage oma brauserit laienduste ja teemadega</translation>
-<translation id="5184079355364489096">Lehe kokkuvõtte, seotud otsingute ja muu kasuliku teabe saamiseks selle lehe kohta valige tööriistaribal Brave'i otsingu külgpaneeli nupp</translation>
+<translation id="5184079355364489096">Lehe kokkuvõtte, seotud otsingute ja muu kasuliku teabe saamiseks selle lehe kohta valige tööriistaribal Crux'i otsingu külgpaneeli nupp</translation>
 <translation id="236117173274098341">Optimeeri</translation>
 <translation id="2361340419970998028">Tagasiside saatmine …</translation>
 <translation id="236141728043665931">Blokeeri alati juurdepääs mikrofonile</translation>
@@ -1880,7 +1880,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="2457246892030921239"><ph name="APP_NAME"/> soovib kopeerida faile seadmest <ph name="VOLUME_NAME"/>.</translation>
 <translation id="2457842160081795172">Praegu kanalil <ph name="CHANNEL_NAME"/>.</translation>
 <translation id="2458379781610688953">Konto <ph name="EMAIL"/> värskendamine</translation>
-<translation id="5926798067502023280">Asjakohasemate vastuste andmiseks jagatakse vahelehti. Brave kasutab uue vestluse alustamisel teie avatud vahelehe sisu ja URL-i. Seda seadet saab igal ajal muuta. Teie organisatsiooni andmed on privaatsed ja kaitstud. Neid ei kasutata generatiivse AI mudelite täiustamiseks.</translation>
+<translation id="5926798067502023280">Asjakohasemate vastuste andmiseks jagatakse vahelehti. Crux kasutab uue vestluse alustamisel teie avatud vahelehe sisu ja URL-i. Seda seadet saab igal ajal muuta. Teie organisatsiooni andmed on privaatsed ja kaitstud. Neid ei kasutata generatiivse AI mudelite täiustamiseks.</translation>
 <translation id="2459703812219683497">Tuvastati aktiveerimiskood</translation>
 <translation id="2459706890611560967">Jätka selle vahelehe ülekandmist seadmesse <ph name="DEVICE_NAME"/></translation>
 <translation id="245979889539926662">Ekraanipildi jagamine</translation>
@@ -2186,7 +2186,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="2682498795777673382">Värskendus sinu vanemalt</translation>
 <translation id="2683638487103917598">Kaust on sorditud</translation>
 <translation id="2685193395980129388">Lubatud – <ph name="PERMISSION_DETAILS"/></translation>
-<translation id="4772325112693163883">Te ei pea seda parooli meelde jätma. See salvestatakse konto <ph name="ACCOUNT"/> Brave'i paroolihaldurisse.</translation>
+<translation id="4772325112693163883">Te ei pea seda parooli meelde jätma. See salvestatakse konto <ph name="ACCOUNT"/> Crux'i paroolihaldurisse.</translation>
 <translation id="2690024944919328218">Kuva keelevalikud</translation>
 <translation id="2691385045260836588">Mudel</translation>
 <translation id="2692503699962701720">Muuda elemenditüüpide ja vormindatud teksti ettelugemisel helikõrgust</translation>
@@ -2339,7 +2339,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="2789486458103222910">Selge</translation>
 <translation id="2790112944253231361">Muutis seda vahelehte</translation>
 <translation id="2791529110887957050">Linuxi eemaldamine</translation>
-<translation id="3807389006914195744">Lülitage sisse Crux'i sünkroonimine, et vaadata oma telefoni hiljutisi Crux'i vahelehti</translation>
+<translation id="6247637977456292120">Lülitage sisse Crux'i sünkroonimine, et vaadata oma telefoni hiljutisi Crux'i vahelehti</translation>
 <translation id="2792697226874849938">Piirangu pilt</translation>
 <translation id="2794522004398861033">eSIM-i seadistamiseks looge ühendus WiFi-võrgu või Ethernetiga</translation>
 <translation id="2794977172822818797">Praeguste saitide lisamine</translation>
@@ -2372,7 +2372,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="2811205483104563968">Kontod</translation>
 <translation id="2813094189969465044">Vanemlik järelevalve</translation>
 <translation id="2814489978934728345">Peata selle lehekülje laadimine</translation>
-<translation id="2576226373705473566">Paroolide salvestamiseks oma Brave'i kontole lülitage sisse sünkroonimine.</translation>
+<translation id="2576226373705473566">Paroolide salvestamiseks oma Crux'i kontole lülitage sisse sünkroonimine.</translation>
 <translation id="281678554528702272">Märkus. Ettevõtte eeskirjad või võimsad API-d võivad need saidile juurdepääsemise seaded alistada.</translation>
 <translation id="2817435998497102771">Taustapildi ja stiili seadistamine</translation>
 <translation id="2817861546829549432">Kui lubate funktsiooni „Ära jälgi”, kaasatakse see taotlus teie sirvimisliiklusesse. Mõju sõltub sellest, kas veebisait taotlusele reageerib ja kuidas seda tõlgendab. Näiteks võivad mõned veebisaidid reageerida nii, et kuvavad teile reklaame, mis ei põhine teistel veebisaitidel, mida külastasite. Paljud veebisaidid koguvad ja kasutavad endiselt teie sirvimisandmeid – näiteks turvalisuse parandamiseks –, et oma veebisaitidel pakkuda sisu, teenuseid, reklaame ja soovitusi ning luua aruandlusstatistikat.</translation>
@@ -2450,7 +2450,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="2873956234023215251">Rakendust ei saa installida. Midagi läks valesti.</translation>
 <translation id="2874939134665556319">Eelmine lugu</translation>
 <translation id="8838970305210595370">(Crux'i vealehed)</translation>
-<translation id="2876369937070532032">Saadab mõnede teie külastatud lehtede URL-id Brave'ile, kui teie turvalisus ohtu satub</translation>
+<translation id="2876369937070532032">Saadab mõnede teie külastatud lehtede URL-id Crux'ile, kui teie turvalisus ohtu satub</translation>
 <translation id="2876484123356705658">Valige ajavahemik</translation>
 <translation id="2876556152483133018">Saidiotsing</translation>
 <translation id="2877467134191447552">Veebisaitidele ja rakendustele juurdepääsemiseks võite lisada täiendavaid kontosid.</translation>
@@ -2476,7 +2476,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="2894757982205307093">Uus vaheleht grupis</translation>
 <translation id="289695669188700754">Võtme ID: <ph name="KEY_ID"/></translation>
 <translation id="2897878306272793870">Kas te soovite kindlasti avada <ph name="TAB_COUNT"/> vahekaarti?</translation>
-<translation id="2900247416110050639">Teenuste Brave'i dokumendid, arvutustabelid ja esitlused puhul on vaja failid Google Drive'i salvestada. Kohalikud failid teisaldatakse ja muudes asukohtades olevad failid kopeeritakse. Oma failid leiate rakenduses Failid Google Drive'i kaustast.</translation>
+<translation id="2900247416110050639">Teenuste Crux'i dokumendid, arvutustabelid ja esitlused puhul on vaja failid Google Drive'i salvestada. Kohalikud failid teisaldatakse ja muudes asukohtades olevad failid kopeeritakse. Oma failid leiate rakenduses Failid Google Drive'i kaustast.</translation>
 <translation id="290105521672621980">Fail kasutab toetamata funktsioone</translation>
 <translation id="2901348420151309559">Hiljutised fotod ja rakendused</translation>
 <translation id="2901431118738474110">See pääsuvõti ei toimi enam. See on veebisaidilt <ph name="RPID"/> kustutatud ja kustutatakse varsti ka siit. &lt;a href='https://support.google.com/chrome/?p=passkeys'&gt;Teave pääsuvõtmete kohta&lt;/a&gt;</translation>
@@ -2539,7 +2539,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="2946119680249604491">Lisa ühendus</translation>
 <translation id="2946190589196900944">Piiride kuvamine</translation>
 <translation id="2946640296642327832">Luba Bluetooth</translation>
-<translation id="1130593361639324030">Vahelehegruppide jagamiseks või nendega liitumiseks peab teil olema võimalik Brave'i sisse logida</translation>
+<translation id="1130593361639324030">Vahelehegruppide jagamiseks või nendega liitumiseks peab teil olema võimalik Crux'i sisse logida</translation>
 <translation id="2947605845283690091">Veebi peaks saama sirvida kiiresti. Leidke hetk ja <ph name="BEGIN_LINK"/>vaadake oma laiendused kohe üle<ph name="END_LINK"/>.</translation>
 <translation id="2948287943780377675">{FILE_COUNT,plural, =1{Lohistage fail siia}other{Lohistage failid siia}}</translation>
 <translation id="2948300991547862301">Avage <ph name="PAGE_TITLE"/></translation>
@@ -2551,7 +2551,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="2957987442574819977">Ootamatud tulemused Geminilt</translation>
 <translation id="2958721676848865875">Laienduse ettevalmistamise hoiatus</translation>
 <translation id="2959127025785722291">Midagi läks valesti. Skannimist ei saanud lõpule viia. Proovige uuesti.</translation>
-<translation id="2959474507964749987">See krüpteeritud fail võib olla viirus või pahavara.<ph name="LINE_BREAK"/>Ebaturvalisuse kontrollimiseks saate faili ja parooli Brave'i ohutule sirvimisele saata. Tavaliselt võtab kontrollimine paar sekundit.<ph name="LINE_BREAK"/>Kontrollimiseks lisage faili parool.</translation>
+<translation id="2959474507964749987">See krüpteeritud fail võib olla viirus või pahavara.<ph name="LINE_BREAK"/>Ebaturvalisuse kontrollimiseks saate faili ja parooli Crux'i ohutule sirvimisele saata. Tavaliselt võtab kontrollimine paar sekundit.<ph name="LINE_BREAK"/>Kontrollimiseks lisage faili parool.</translation>
 <translation id="2960942820860729477">Värskendussagedus</translation>
 <translation id="2960950037335552881">Skannige see oma telefoniga, et pääseksite liikvel olles juurde oma järjehoidjatele, paroolidele ja muule.</translation>
 <translation id="2961040541145689181">Uus vestlus</translation>
@@ -2581,7 +2581,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="2979893796619951531">Välista sait</translation>
 <translation id="2981113813906970160">Kuva suur hiirekursor</translation>
 <translation id="2981728693230031897">Tee sellest lehest Gemini abil kokkuvõte</translation>
-<translation id="2796865350547626179">Küsi Brave'i otsingu AI-režiimis</translation>
+<translation id="3534754793500896704">Küsi Crux'i otsingu AI-režiimis</translation>
 <translation id="2983373101216420412">Ümbrise akutase <ph name="PERCENTAGE"/>%.</translation>
 <translation id="2983818520079887040">Seaded...</translation>
 <translation id="2984727013951557074">Faili sünkroonitakse Drive'iga.</translation>
@@ -2672,7 +2672,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="3032204772252313646">Automaatsed subtiitrid</translation>
 <translation id="3032272345862007156">Hiljutine AI loodud teema <ph name="INDEX"/></translation>
 <translation id="3033167916029856961">Funktsioon Mitte segada on lubatud</translation>
-<translation id="2503604114553969437">Brave'i otsing Brave'is</translation>
+<translation id="2503604114553969437">Crux'i otsing Crux'is</translation>
 <translation id="3036546437875325427">Luba Flash</translation>
 <translation id="3036602651971781493">Saidid võivad kasutada sisukaitseteenust, et esitada autoriõigustega kaitstud sisu või kontrollida, millist brauserit te kasutate</translation>
 <translation id="3036907164806060573">Unenägu</translation>
@@ -2707,7 +2707,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="3060694926634506594">Oskused</translation>
 <translation id="3060952009917586498">Seadme keele muutmine. Praegune keel on <ph name="LANGUAGE"/>.</translation>
 <translation id="3060987956645097882">Meil ei õnnestunud teie telefoniga ühendust luua. Veenduge, et teie telefon oleks läheduses, avatud ning Bluetooth ja WiFi oleksid sisse lülitatud.</translation>
-<translation id="501178722143848696">Tekst saadetakse töötlemiseks Brave'ile.</translation>
+<translation id="501178722143848696">Tekst saadetakse töötlemiseks Crux'ile.</translation>
 <translation id="306166624240243643">Nime ja URL-i värskenduste ülevaatamine</translation>
 <translation id="3062037978804523418"><ph name="TASK_TITLE"/>: kui te ei vasta peagi, peatab Gemini aku säästmiseks selle ülesande täitmise.</translation>
 <translation id="3062655045399308513">Sirvimisandmete kustutamine …</translation>
@@ -2746,7 +2746,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="3094080575472025333">Rakenduste blokeerimine</translation>
 <translation id="3094521107841754472">Eelmine hind oli <ph name="PREVIOUS_PRICE"/>, uus hind on <ph name="CURRENT_PRICE"/>.</translation>
 <translation id="3095871294753148861">Järjehoidjad, paroolid ja muud brauseri andmed sünkroonitakse teie peamise kontoga.</translation>
-<translation id="5953727807257924988">Teie rakendused ja seaded sünkroonitakse kõigis ChromeOS Flexi seadmetes, kuhu olete oma Brave'i kontoga sisse logitud. Selleks et hallata, milliseid brauseriandmeid teie Brave'i kontole salvestatakse, avage <ph name="LINK_BEGIN"/>Brave'i seaded<ph name="LINK_END"/>.</translation>
+<translation id="5953727807257924988">Teie rakendused ja seaded sünkroonitakse kõigis ChromeOS Flexi seadmetes, kuhu olete oma Crux'i kontoga sisse logitud. Selleks et hallata, milliseid brauseriandmeid teie Crux'i kontole salvestatakse, avage <ph name="LINK_BEGIN"/>Crux'i seaded<ph name="LINK_END"/>.</translation>
 <translation id="3099754485438181407">Proovige seadetes uut stiili. Saate alati klassikalisele ilmele tagasi lülituda.</translation>
 <translation id="3101126716313987672">Hämar valgus</translation>
 <translation id="3101709781009526431">Kuupäev ja kellaaeg</translation>
@@ -2836,14 +2836,14 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="3165390001037658081">Mõned operaatorid võivad selle funktsooni blokeerida.</translation>
 <translation id="316542773973815724">Navigeerimine</translation>
 <translation id="3165734944977250074">Seda faili ei saa teisaldada, sest seda pole enam olemas</translation>
-<translation id="7022835003517353063">Kasutage Brave'i otsingut otse oma brauseri aadressiribalt ja uue vahelehe avamisel.</translation>
+<translation id="2348849367147649268">Kasutage Crux'i otsingut otse oma brauseri aadressiribalt ja uue vahelehe avamisel.</translation>
 <translation id="3166443275568926403">Toimivus ja aku olek</translation>
 <translation id="3167446923957429259">Liigutage suud vasakule</translation>
 <translation id="3167562202484086668">Kustuta kõik teenuse <ph name="BRAND"/> andmed</translation>
 <translation id="3175067642577044620">Sisu</translation>
 <translation id="3175862692832442091">Mets</translation>
 <translation id="3176347586396987181">Kasutage hiirenupu pikalt vajutamiseks klahvi „z“</translation>
-<translation id="2317361289446458781">Brave'i otsingu toomine Edge'i</translation>
+<translation id="5574719510353856321">Crux'i otsingu toomine Edge'i</translation>
 <translation id="3177338796769255211">Logige sisse, et saada kõigis oma seadmetes juurdepääs oma järjehoidjatele ja muule</translation>
 <translation id="3177430966804511955">Isoleeritud veebirakenduste haldamine (beeta)</translation>
 <translation id="31774765611822736">Uus vaheleht vasakul</translation>
@@ -2963,7 +2963,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="3261798996834477302">Tühista alumise saidi vaigistus</translation>
 <translation id="3261832505033014216">Kasutajanime <ph name="USER_EMAIL"/> pääsuvõti</translation>
 <translation id="3262261769033093854">Ära luba saitidel hiiresisendit jäädvustada ega kasutada</translation>
-<translation id="2255934964289231599">Kuna seda kontot haldab domeen <ph name="DOMAIN"/>, ei logita teid Brave'i kontolt välja. Teie järjehoidjaid, ajalugu, paroole ega muid seadeid ei sünkroonita enam. Sellegipoolest jäävad teie varem sünkroonitud andmed teie Brave'i kontole alles ja saate neid hallata <ph name="BEGIN_LINK"/>Brave Dashboardi kaudu<ph name="END_LINK"/>.</translation>
+<translation id="2255934964289231599">Kuna seda kontot haldab domeen <ph name="DOMAIN"/>, ei logita teid Crux'i kontolt välja. Teie järjehoidjaid, ajalugu, paroole ega muid seadeid ei sünkroonita enam. Sellegipoolest jäävad teie varem sünkroonitud andmed teie Crux'i kontole alles ja saate neid hallata <ph name="BEGIN_LINK"/>Crux Dashboardi kaudu<ph name="END_LINK"/>.</translation>
 <translation id="3262986719682892278">Liiga suur</translation>
 <translation id="3264544094376351444">Seriifideta font</translation>
 <translation id="3264582393905923483">Kontekst</translation>
@@ -3036,7 +3036,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="3317678681329786349">Kaamera ja mikrofon on blokeeritud</translation>
 <translation id="3319863571062685443">Teie aadress on salvestatud</translation>
 <translation id="3320271870899888245">OneDrive'iga ei saa ühendust luua. Proovige uuesti.</translation>
-<translation id="3320630259304269485">Brave'i ohutu sirvimine (kaitse ohtlike saitide eest) ja muud turvaseaded</translation>
+<translation id="3320630259304269485">Crux'i ohutu sirvimine (kaitse ohtlike saitide eest) ja muud turvaseaded</translation>
 <translation id="3320957378743864387">Kirjutusabi pakkumine pole lubatud</translation>
 <translation id="3321460131042519426">Luba sõna murdmine</translation>
 <translation id="3321494112580110651">Kas te ei näe oma printerit?</translation>
@@ -3073,7 +3073,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="3348973040180736882">Lahtipakkimine</translation>
 <translation id="3349933790966648062">Mälu jalajälg</translation>
 <translation id="3351472127384196879">Pliiatsi nuppude lisamine või nende asukoha leidmine</translation>
-<translation id="2198340416484774609">Brave'i rakenduste vanad versioonid ei avane Maci seadmetes enam pärast 2022. aasta detsembrit. Võite kontrollida, kas saadaval on uus versioon.</translation>
+<translation id="2198340416484774609">Crux'i rakenduste vanad versioonid ei avane Maci seadmetes enam pärast 2022. aasta detsembrit. Võite kontrollida, kas saadaval on uus versioon.</translation>
 <translation id="3354972872297836698">Ei saanud seadmega <ph name="DEVICE_NAME"/> siduda; valige seade, et uuesti proovida</translation>
 <translation id="335581015389089642">Kõne</translation>
 <translation id="3355936511340229503">Ühenduse viga</translation>
@@ -3176,7 +3176,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="3431715928297727378"><ph name="WINDOW_TITLE"/> – vabastati <ph name="MEMORY_VALUE"/></translation>
 <translation id="3432762828853624962">Shared Workers</translation>
 <translation id="3433507769937235446">Lukusta lahkumisel</translation>
-<translation id="3044702330949941099">Brave'i paroolihaldur vajab laialdasemat juurdepääsu</translation>
+<translation id="3044702330949941099">Crux'i paroolihaldur vajab laialdasemat juurdepääsu</translation>
 <translation id="3434107140712555581"><ph name="BATTERY_PERCENTAGE"/>%</translation>
 <translation id="3434475275396485144">Seda seadet haldab teie telefoni administraator</translation>
 <translation id="3434512374684753970">Heli ja video</translation>
@@ -3483,7 +3483,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="3652181838577940678">Leidke oma pliiatsi nupud</translation>
 <translation id="3653160965917900914">Failide võrguhoidlad</translation>
 <translation id="3653227677390502622">Tundlik</translation>
-<translation id="3653887973853407813">Seda laiendust ei saa kasutada. Vanem või eestkostja on Brave'is saitide, rakenduste ja laienduste load välja lülitanud.</translation>
+<translation id="3653887973853407813">Seda laiendust ei saa kasutada. Vanem või eestkostja on Crux'is saitide, rakenduste ja laienduste load välja lülitanud.</translation>
 <translation id="3653999333232393305">Luba saidil <ph name="HOST"/> ka edaspidi mikrofoni juurde pääseda</translation>
 <translation id="3654045516529121250">Juurdepääsetavuse seadete lugemine</translation>
 <translation id="3654682977761834281">Andmed manustatud saitidelt</translation>
@@ -3597,7 +3597,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="3727473233247516571">Vahemälu tagasi-edasiliikumiseks alamraamis: <ph name="BACK_FORWARD_CACHE_PAGE_URL"/></translation>
 <translation id="3727558469988088200">Hangi pääsuvõtmed</translation>
 <translation id="3727843212509629024">Vale PIN-kood. Proovige uuesti</translation>
-<translation id="8077319455765501118">Brave'i paroolihalduri kasutamiseks koos macOS Keychainiga taaskäivitage Brave ja lubage Keychainile juurdepääs. Teie vahelehed avanevad pärast taaskäivitamist uuesti.</translation>
+<translation id="8077319455765501118">Crux'i paroolihalduri kasutamiseks koos macOS Keychainiga taaskäivitage Crux ja lubage Keychainile juurdepääs. Teie vahelehed avanevad pärast taaskäivitamist uuesti.</translation>
 <translation id="3728188878314831180">Peegeldage märguandeid oma telefonist</translation>
 <translation id="3728572446941976198">Ülevaatajad ei kasuta AI täiustamiseks teie sisu. Teie organisatsioon saab neid seadeid igal ajal muuta</translation>
 <translation id="3728681439294129328">Võrguaadressi seadistamine</translation>
@@ -3717,7 +3717,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="380329542618494757">Nimi</translation>
 <translation id="3803345858388753269">Videokvaliteet</translation>
 <translation id="3803367742635802571">Külastatavad saidid võivad lõpetada ootuspäraselt toimimise</translation>
-<translation id="380408572480438692">Kui lubate toimivusandmete kogumise, siis aitab see Brave'il aja jooksul süsteemi täiustada. Andmed saadetakse alles siis, kui saadate tagasiside aruande (Alt-tõstuklahv-I) ja lisate toimivusandmed. Võite igal ajal naasta sellele kuvale ja keelata andmete kogumise.</translation>
+<translation id="380408572480438692">Kui lubate toimivusandmete kogumise, siis aitab see Crux'il aja jooksul süsteemi täiustada. Andmed saadetakse alles siis, kui saadate tagasiside aruande (Alt-tõstuklahv-I) ja lisate toimivusandmed. Võite igal ajal naasta sellele kuvale ja keelata andmete kogumise.</translation>
 <translation id="3805079316250491151">Nupu uus nimi</translation>
 <translation id="3807249107536149332">Laiendus <ph name="EXTENSION_NAME"/> (laienduse ID „<ph name="EXTENSION_ID"/>”) pole sisselogimisekraanil lubatud.</translation>
 <translation id="3807747707162121253">&amp;Loobu</translation>
@@ -3756,7 +3756,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="3825635794653163640">Kuva rakenduse teatiste puhul rakenduse ikoonil punkt</translation>
 <translation id="3826071569074535339">Lubatud kasutada liikumisandureid</translation>
 <translation id="3826086052025847742">ChromeOS Flexi logid</translation>
-<translation id="3826440694796503677">Teie administraator keelas Brave'i kontode lisamise</translation>
+<translation id="3826440694796503677">Teie administraator keelas Crux'i kontode lisamise</translation>
 <translation id="3827548509471720579">Ekraani eredus</translation>
 <translation id="3827774300009121996">&amp;Täisekraan</translation>
 <translation id="3828029223314399057">Otsi jäjehoidjaid</translation>
@@ -3830,11 +3830,11 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="3877209288227498506">Valige, kas vahelehel hõljutamise eelvaatekaardil mälukasutus ja pildid kuvada</translation>
 <translation id="3879748587602334249">Allalaadimishaldur</translation>
 <translation id="3880513902716032002">Mõned teie külastatavad lehed on eellaaditud</translation>
-<translation id="6655425225434903659">Otsige sellelt lehelt Brave'iga</translation>
+<translation id="6655425225434903659">Otsige sellelt lehelt Crux'iga</translation>
 <translation id="3884152383786131369">Mitmes keeles saadaval olev veebisisu esitatakse loendi esimeses toetatud keeles. Need eelistused sünkroonitakse teie brauseri seadetega. <ph name="BEGIN_LINK_LEARN_MORE"/>Lisateave<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="3885112598747515383">Värskendusi haldab teie administraator</translation>
 <translation id="3888501106166145415">Seotud WiFi-võrgud</translation>
-<translation id="3518294595762833244">WiFi sünkroonimise kasutamiseks lülitage sisse Brave'i sünkroonimine</translation>
+<translation id="9187973175391273789">WiFi sünkroonimise kasutamiseks lülitage sisse Crux'i sünkroonimine</translation>
 <translation id="389313931326656921">Lüliti määramine toimingule „Järgmine“</translation>
 <translation id="3893268973182382220">Seda paneeli ei saa praegu laadida</translation>
 <translation id="3893536212201235195">Juurdepääsetavuse seadete lugemine ja muutmine</translation>
@@ -3869,7 +3869,7 @@ Selle konto seadete haldamiseks installige oma seadmesse Family Link.  Saatsime 
 <translation id="3917644013202553949">Failide sünkroonimiseks pole piisavalt salvestusruumi. Proovige ruumi vabastada.</translation>
 <translation id="3919145445993746351">Oma laienduste nägemiseks kõigis arvutites lülitage sisse sünkroonimine</translation>
 <translation id="3919229493046408863">Lülita märguanne välja, kui seadmed on läheduses</translation>
-<translation id="3937043680469836680">Brave'i rakenduste vanad versioonid ei avane Maci seadmetes enam pärast 2022. aasta detsembrit. Uuele versioonile värskendamiseks võtke ühendust administraatoriga või eemaldage see rakendus.</translation>
+<translation id="3937043680469836680">Crux'i rakenduste vanad versioonid ei avane Maci seadmetes enam pärast 2022. aasta detsembrit. Uuele versioonile värskendamiseks võtke ühendust administraatoriga või eemaldage see rakendus.</translation>
 <translation id="3919376399641777316">Kasutab Google Drive'i salvestusruumi</translation>
 <translation id="3919798653937160644">Lehti, mida vaatate selles aknas, ei lisata teie brauseri ajalukku ja pärast kõikide avatud külalisrežiimi akende sulgemist ei jää neist arvutisse ka muid jälgi (nt küpsisefaile). Kõik allalaaditud failid siiski säilitatakse.</translation>
 <translation id="3920909973552939961">Pole lubatud maksetöötlejaid installida</translation>
@@ -4042,7 +4042,7 @@ kasutades juhtpaneeli funktsiooni <ph name="CONTROL_PANEL_APPLET_NAME"/>.
 <translation id="4048295959689903187">Valige heliväljund</translation>
 <translation id="4048384495227695211">Kuva <ph name="FILE_NAME"/> kaustas</translation>
 <translation id="404894744863342743">Kui olete allalaaditud faili kasutamise lõpetanud, kustutage see, et teised seda seadet kasutavad isikud ei näeks teie paroole.</translation>
-<translation id="6514195189436761077">{COUNT,plural, =1{# kontakt pole saadaval. Funktsiooni Läheduses jagamine kasutamiseks koos temaga lisage tema Brave'i kontoga seotud e-posti aadress oma kontaktide hulka.}other{# kontakti pole saadaval. Funktsiooni Läheduses jagamine kasutamiseks koos nendega lisage nende Brave'i kontodega seotud e-posti aadressid oma kontaktide hulka.}}</translation>
+<translation id="6514195189436761077">{COUNT,plural, =1{# kontakt pole saadaval. Funktsiooni Läheduses jagamine kasutamiseks koos temaga lisage tema Crux'i kontoga seotud e-posti aadress oma kontaktide hulka.}other{# kontakti pole saadaval. Funktsiooni Läheduses jagamine kasutamiseks koos nendega lisage nende Crux'i kontodega seotud e-posti aadressid oma kontaktide hulka.}}</translation>
 <translation id="4050225813016893843">Autentimismeetod</translation>
 <translation id="4050379682069019014">Liigutus „<ph name="MAIN_GESTURE"/>“ võib kattuda liigutusega „<ph name="CONFLICTING_GESTURE"/>“. Võimaluse korral valige mõni teine liigutus.</translation>
 <translation id="4050534976465737778">Veenduge, et mõlemad seadmed oleksid avatud, lähestikku ja Bluetooth oleks sisse lülitatud. Kui jagate Chromebookiga, mis pole teie kontaktide hulgas, veenduge, et nähtavus läheduses oleks sisse lülitatud (avage olekuala ja lülitage valik „Nähtavus läheduses” sisse). <ph name="LINK_BEGIN"/>Lisateave<ph name="LINK_END"/></translation>
@@ -4099,7 +4099,7 @@ kasutades juhtpaneeli funktsiooni <ph name="CONTROL_PANEL_APPLET_NAME"/>.
 <translation id="4095507791297118304">Peamine ekraan</translation>
 <translation id="4096421352214844684">Looge oma telefoni kuumkohaga automaatselt ühendus.</translation>
 <translation id="4096797685681362305">Vaadati sel nädalal</translation>
-<translation id="4888839742663123585">Otsige Brave'ist</translation>
+<translation id="4888839742663123585">Otsige Crux'ist</translation>
 <translation id="4098667039111970300">Elektronpliiatsi tööriistad tööriistaribal</translation>
 <translation id="4100020874626534113">Luba paindlik diakriitiline ülesanne. Võite näiteks kirjutada „anhs“ või „asnh“, et saada „ánh“.</translation>
 <translation id="4100733287846229632">Seadmes on kriitiliselt vähe kettaruumi</translation>
@@ -4340,7 +4340,7 @@ kasutades juhtpaneeli funktsiooni <ph name="CONTROL_PANEL_APPLET_NAME"/>.
 <translation id="429344752071832554">Grupilt eemaldamine fookusest</translation>
 <translation id="4294392694389031609">Fail <ph name="FILE_NAME"/> on allalaadimiste ajaloost kustutatud, kuid see on endiselt teie seadmes</translation>
 <translation id="429530814437327574">Kuva virnastatuna</translation>
-<translation id="4295979599050707005">Logige uuesti sisse, kinnitamaks, et teie kontot <ph name="USER_EMAIL"/> võib kasutada veebisaitide, rakenduste ja laiendustega Brave’is ning Google Plays. Võite selle konto ka eemaldada. <ph name="LINK_BEGIN"/>Lisateave<ph name="LINK_END"/></translation>
+<translation id="4295979599050707005">Logige uuesti sisse, kinnitamaks, et teie kontot <ph name="USER_EMAIL"/> võib kasutada veebisaitide, rakenduste ja laiendustega Crux’is ning Google Plays. Võite selle konto ka eemaldada. <ph name="LINK_BEGIN"/>Lisateave<ph name="LINK_END"/></translation>
 <translation id="4296632172536745000">Teie selle saidi algne parool leiti avalikust andmetega seotud rikkumisest. Kuupäeval <ph name="DATE"/> palusite teenusel <ph name="BRAND"/> teie parooli automaatselt muuta.</translation>
 <translation id="4297219207642690536">Taaskäivita ja lähtesta</translation>
 <translation id="4297813521149011456">Ekraanikuva pööramine</translation>
@@ -4389,7 +4389,7 @@ kasutades juhtpaneeli funktsiooni <ph name="CONTROL_PANEL_APPLET_NAME"/>.
 <translation id="4330963457501417204">Ahendatud vahelehtede laiendamine hõljutades</translation>
 <translation id="4332976768901252016">Vanemliku järelevalve seadistamine</translation>
 <translation id="4334768748331667190">Te ei näe enam moodulit <ph name="MODULE_NAME"/></translation>
-<translation id="4335835283689002019">Brave'i ohutu sirvimine on väljas</translation>
+<translation id="4335835283689002019">Crux'i ohutu sirvimine on väljas</translation>
 <translation id="515911088148922609">Peate sisse logima, enne kui Crux saab selle toimingu lõpule viia.</translation>
 <translation id="433776600277609450">Lisa filter</translation>
 <translation id="4338363401382232853">Jagatud ekraani aknasoovitus</translation>
@@ -4425,7 +4425,7 @@ kasutades juhtpaneeli funktsiooni <ph name="CONTROL_PANEL_APPLET_NAME"/>.
 <translation id="4363262124589131906">Jaotises Minu ketas olevate uute failide sünkroonimine selle Chromebookiga peatatakse automaatselt</translation>
 <translation id="4364129298304269786">Saidid võivad kasutada autoriõigustega kaitstud sisu esitamiseks sisukaitseteenust.</translation>
 <translation id="4364327530094270451">Melon</translation>
-<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 üksus on salvestatud ainult sellesse seadmesse. Selle kasutamiseks muudes seadmetes salvestage see oma Brave’i kontole.}other{{ITEM_COUNT} üksust on salvestatud ainult sellesse seadmesse. Nende kasutamiseks muudes seadmetes salvestage need oma Brave'i kontole.}}</translation>
+<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 üksus on salvestatud ainult sellesse seadmesse. Selle kasutamiseks muudes seadmetes salvestage see oma Crux’i kontole.}other{{ITEM_COUNT} üksust on salvestatud ainult sellesse seadmesse. Nende kasutamiseks muudes seadmetes salvestage need oma Crux'i kontole.}}</translation>
 <translation id="4364567974334641491"><ph name="APP_NAME"/> jagab akent.</translation>
 <translation id="4364830672918311045">Kuva märguanded</translation>
 <translation id="4367971618859387374">Kuvatav nimi</translation>
@@ -4445,7 +4445,7 @@ kasutades juhtpaneeli funktsiooni <ph name="CONTROL_PANEL_APPLET_NAME"/>.
 <translation id="4378363201814870400">Sellise teabe nagu paroolide, makseviiside, aadresside ja ID-kaartide kiiremaks sirvimiseks hallake automaattäidet.</translation>
 <translation id="4378551569595875038">Ühendamine ...</translation>
 <translation id="4378589147979399051">Hiirekursori juhtimine esmase klaviatuuri abil</translation>
-<translation id="30088850081141729">Küsige Brave'ilt teksti „<ph name="SEARCH_TERMS"/>“ kohta</translation>
+<translation id="30088850081141729">Küsige Crux'ilt teksti „<ph name="SEARCH_TERMS"/>“ kohta</translation>
 <translation id="4379097572583973456">Sait saab manustada ka sisu muudelt saitidelt (nt pilte, reklaame ja teksti). Need muud saidid saavad ka andmeid salvestada.</translation>
 <translation id="4379281552162875326">Kas desinstallida „<ph name="APP_NAME"/>”?</translation>
 <translation id="4379623957571212011">Teema kiireks rakendamiseks valige pilt</translation>
@@ -4505,7 +4505,7 @@ kasutades juhtpaneeli funktsiooni <ph name="CONTROL_PANEL_APPLET_NAME"/>.
 <translation id="44137799675104237">Loomuliku häälega loetud teksti kuulamine</translation>
 <translation id="4414051792721275732">Kui teete klõpsamiseks žesti, väheneb hiire kiirus, et tagada parem kontroll. Klõpsamise lõpuleviimiseks tehke žest uuesti.</translation>
 <translation id="441418754432585599"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="KEY"/></translation>
-<translation id="5749788945734786627">Brave'i konto haldamine</translation>
+<translation id="5749788945734786627">Crux'i konto haldamine</translation>
 <translation id="4415815425191869676">Järgmised saidid hoitakse alati aktiivsena</translation>
 <translation id="4416582610654027550">Sisestage kehtiv URL</translation>
 <translation id="4417555042033340400">{NUM_TABS,plural, =1{Peata see vaheleht}other{Peata need vahelehed}}</translation>
@@ -4655,7 +4655,7 @@ kasutades juhtpaneeli funktsiooni <ph name="CONTROL_PANEL_APPLET_NAME"/>.
 <translation id="4553526521109675518">Seadme keele muutmiseks peate oma Chromebooki taaskäivitama. <ph name="BEGIN_LINK_LEARN_MORE"/>Lisateave<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="4553807334824079753">Selle rakenduse uus versioon on nõutav</translation>
 <translation id="4555769855065597957">Vari</translation>
-<translation id="4808253054156608144">Paroolide salvestamiseks oma Brave'i kontole logige sisse ja lülitage sünkroonimine sisse.</translation>
+<translation id="4808253054156608144">Paroolide salvestamiseks oma Crux'i kontole logige sisse ja lülitage sünkroonimine sisse.</translation>
 <translation id="4556072422434361369"><ph name="SENDER_NAME"/> jagas teiega veebisaidi <ph name="WEBSITE_NAME"/> parooli. Võite seda sisselogimisvormil kasutada.</translation>
 <translation id="4558542033859106586">Avamine rakenduses <ph name="TARGET_APP"/></translation>
 <translation id="4558946868955275132">Siin on kuvatud ainult rakendused, mis toetavad keele valimist</translation>
@@ -4707,7 +4707,7 @@ kasutades juhtpaneeli funktsiooni <ph name="CONTROL_PANEL_APPLET_NAME"/>.
 <translation id="4589197033939192905"><ph name="PASSWORD_DOMAIN"/> ja <ph name="DOMAIN"/> tunduvad olema seotud. Enne oma parooli kasutamist veenduge, et usaldaksite saiti <ph name="DOMAIN"/>.</translation>
 <translation id="4589713469967853491">Logide kirjutamine kataloogi Allalaadimised õnnestus.</translation>
 <translation id="459204634473266369">Ühtegi seadet pole kontole <ph name="PRIMARY_EMAIL"/> salvestatud</translation>
-<translation id="1653778465074725875">Küsige Brave'ilt selle pildi kohta</translation>
+<translation id="1653778465074725875">Küsige Crux'ilt selle pildi kohta</translation>
 <translation id="4592891116925567110">Elektronpliiatsiga joonistamise rakendus</translation>
 <translation id="4593021220803146968">&amp;Mine asukohta <ph name="URL"/></translation>
 <translation id="4593962599442730215">Muutke oma eelistusi</translation>
@@ -4729,7 +4729,7 @@ kasutades juhtpaneeli funktsiooni <ph name="CONTROL_PANEL_APPLET_NAME"/>.
 <translation id="4608500690299898628">&amp;Otsi...</translation>
 <translation id="4609164937357979319">Kontode valik</translation>
 <translation id="4610022258080608778">Valiku otsetee muutmine</translation>
-<translation id="5734301252738777383">Otsige sellelt lehelt Brave'iga</translation>
+<translation id="5734301252738777383">Otsige sellelt lehelt Crux'iga</translation>
 <translation id="4610493438923139095">Ebausaldusväärne</translation>
 <translation id="4610637590575890427">Kas soovisite minna aadressile <ph name="SITE"/>?</translation>
 <translation id="4611619000650855880">Kui valitud on vasak hiirenupp, kasutage topeltklikkimiseks klahvi „/“</translation>
@@ -4744,7 +4744,7 @@ kasutades juhtpaneeli funktsiooni <ph name="CONTROL_PANEL_APPLET_NAME"/>.
 <translation id="4619910360235236556">&amp;Prindi valitud tekst…</translation>
 <translation id="4620757807254334872">hiir</translation>
 <translation id="4620809267248568679">Selle seade jõustas laiendus.</translation>
-<translation id="6043913159431614914">Täiendava kasuliku teabe saamiseks võite sellelt lehelt Brave'i abiga otsida</translation>
+<translation id="6043913159431614914">Täiendava kasuliku teabe saamiseks võite sellelt lehelt Crux'i abiga otsida</translation>
 <translation id="4622051949285931942">Kas lülitada automaatsed värskendused välja?</translation>
 <translation id="4623167406982293031">Kinnitage konto</translation>
 <translation id="4623894491222334521">Isikut tõendavad dokumendid</translation>
@@ -4815,7 +4815,7 @@ kasutades juhtpaneeli funktsiooni <ph name="CONTROL_PANEL_APPLET_NAME"/>.
 <translation id="4676595058027112862">Phone Hub, lisateave</translation>
 <translation id="4676616966096505747">Osa andmetest pole veel teie kontole salvestatud</translation>
 <translation id="4677772697204437347">GPU-mälu</translation>
-<translation id="467809019005607715">Brave Slides</translation>
+<translation id="467809019005607715">Crux Slides</translation>
 <translation id="4678848110205818817">Krediit-/deebetkaart</translation>
 <translation id="4679018849559620189">Selle abil pääsete juurde oma salvestatud pääsuvõtmetele igas seadmes</translation>
 <translation id="467907880657121641">iPhone</translation>
@@ -4983,7 +4983,7 @@ Väljasuumimiseks kasutage klahvikombinatsiooni Ctrl + Alt + Ereduse vähendamin
 <translation id="4804827417948292437">Avokaado</translation>
 <translation id="4806071198808203109">Salvesta video&amp;kaader kui …</translation>
 <translation id="4807098396393229769">Kaardil olev nimi</translation>
-<translation id="4807122856660838973">Brave’i ohutu sirvimise sisselülitamine</translation>
+<translation id="4807122856660838973">Crux’i ohutu sirvimise sisselülitamine</translation>
 <translation id="4807514039636325497">DBusi üksikasjad</translation>
 <translation id="4808525520374557629">Saate märguandeid, mis sisaldavad soovitusi tuvastatud jõudlusprobleemide parandamiseks. <ph name="BEGIN_LINK"/>Lisateave jõudlusprobleemide märguannete kohta<ph name="END_LINK"/></translation>
 <translation id="4808667324955055115">Hüpikaknad on blokeeritud</translation>
@@ -4996,7 +4996,7 @@ Väljasuumimiseks kasutage klahvikombinatsiooni Ctrl + Alt + Ereduse vähendamin
 <translation id="4814114628197290459">IBAN-i kustutamine</translation>
 <translation id="4814378367953456825">Sisestage sellele sõrmejäljele nimi</translation>
 <translation id="4816336393325437908">{COUNT,plural, =1{1 järjehoidja kustutati}other{{COUNT} järjehoidjat kustutati}}</translation>
-<translation id="481689174647911539">See fail võib olla viirus või pahavara.<ph name="LINE_BREAK"/>Võite selle saata teenusele Brave'i ohutu sirvimine, et kontrollida, kas see on ohtlik. Tavaliselt võtab kontrollimine paar sekundit.</translation>
+<translation id="481689174647911539">See fail võib olla viirus või pahavara.<ph name="LINE_BREAK"/>Võite selle saata teenusele Crux'i ohutu sirvimine, et kontrollida, kas see on ohtlik. Tavaliselt võtab kontrollimine paar sekundit.</translation>
 <translation id="4818449958253566215">Lisatakse menüüsse Start</translation>
 <translation id="481852950686014162">Jätkake Gemini ja AI-režiimi kasutamist sealt, kus pooleli jäite</translation>
 <translation id="4819323978093861656">{0,plural, =0{Suletakse kohe.}=1{Suletakse 1 sekundi pärast}other{Suletakse # sekundi pärast}}</translation>
@@ -5008,7 +5008,7 @@ Väljasuumimiseks kasutage klahvikombinatsiooni Ctrl + Alt + Ereduse vähendamin
 <translation id="4823484602432206655">Loe ja muuda kasutaja ja seadme seadeid</translation>
 <translation id="4824037980212326045">Linuxi varundamine ja taastamine</translation>
 <translation id="4824263260587281352">Muuda klahvikombinatsiooni <ph name="KEY_COMBINATION"/></translation>
-<translation id="8721059978774585764">Brave'i konto: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
+<translation id="8721059978774585764">Crux'i konto: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
 <translation id="4824958205181053313">Kas tühistada sünkroonimine?</translation>
 <translation id="5987361654425302510">Lisateavet Crux Root Store'i kohta leiate uuelt vahelehelt.</translation>
 <translation id="4825532258163983651">Pääsuvõtit ei õnnestu kustutada</translation>
@@ -5017,7 +5017,7 @@ Väljasuumimiseks kasutage klahvikombinatsiooni Ctrl + Alt + Ereduse vähendamin
       Chrome Root Programi poolt usaldusväärsete sertifitseerimisasutuste sertifikaate ja seda vaadatakse pidevalt üle.</translation>
 <translation id="4827283332383516812">Kaardi kustutamine</translation>
 <translation id="4827675678516992122">Ühendamine ebaõnnestus</translation>
-<translation id="4536267179863600153">Täiustatud õigekirjakontroll Brave'i brauseris (tekst saadetakse õigekirjasoovituste saamiseks Brave'ile)</translation>
+<translation id="4536267179863600153">Täiustatud õigekirjakontroll Crux'i brauseris (tekst saadetakse õigekirjasoovituste saamiseks Crux'ile)</translation>
 <translation id="4827904420700932487">Loo selle pildi jaoks QR-kood</translation>
 <translation id="4827970183019354123">URL-i kontroll</translation>
 <translation id="4828567746430452681">Laiendust „<ph name="EXTENSION_NAME"/>” enam ei toetata.</translation>
@@ -5028,7 +5028,7 @@ Väljasuumimiseks kasutage klahvikombinatsiooni Ctrl + Alt + Ereduse vähendamin
 <translation id="4835598628985424375">Huulte kortsutamine neid kokku surudes</translation>
 <translation id="4835677468087803981">Peida PIN-kood</translation>
 <translation id="4836504898754963407">Sõrmejälgede haldamine</translation>
-<translation id="7528143959514158804">Kas muuta tagasi Brave'i otsingule?</translation>
+<translation id="5874707827918919153">Kas muuta tagasi Crux'i otsingule?</translation>
 <translation id="4838170306476614339">Teie telefoni fotode, meedia ja märguannete vaatamine</translation>
 <translation id="4838327282952368871">Unistav</translation>
 <translation id="4838836835474292213">Lubati juurdepääs lõikelaua lugemiseks</translation>
@@ -5064,7 +5064,7 @@ Väljasuumimiseks kasutage klahvikombinatsiooni Ctrl + Alt + Ereduse vähendamin
 <translation id="4854603338816296098">Aadress eemaldati</translation>
 <translation id="485480310608090163">Rohkem seadeid ja lube</translation>
 <translation id="4857304314344645169">Vaadake mis tahes probleemi üksikasjalikku selgitust</translation>
-<translation id="1913048435257025864">Küsige Brave'ilt eelmise lehe kohta: <ph name="PAGE_TITLE"/></translation>
+<translation id="1913048435257025864">Küsige Crux'ilt eelmise lehe kohta: <ph name="PAGE_TITLE"/></translation>
 <translation id="485806788160414322">Esita või peata meediasisu</translation>
 <translation id="4858913220355269194">Fritz</translation>
 <translation id="4860012864737017059">Hiljutine vaheleht</translation>
@@ -5236,7 +5236,7 @@ Väljasuumimiseks kasutage klahvikombinatsiooni Ctrl + Alt + Ereduse vähendamin
 <translation id="4980805016576257426">Laiendus sisaldab pahavara.</translation>
 <translation id="1155815349907965796">Teie parooli ei jagatud. Kontrollige internetiühendust ja veenduge, et oleksite Crux'i sisse logitud. Seejärel proovige uuesti.</translation>
 <translation id="498624032394115435">Igaüks, kellel on link, saab muuta kõiki vahelehti.</translation>
-<translation id="6814280300414171363">Jaotises Seaded saate igal ajal valida, mida sünkroonida. Brave võib Otsingut ja muid teenuseid teie ajaloo alusel isikupärastada.</translation>
+<translation id="6814280300414171363">Jaotises Seaded saate igal ajal valida, mida sünkroonida. Crux võib Otsingut ja muid teenuseid teie ajaloo alusel isikupärastada.</translation>
 <translation id="4986728572522335985">See kustutab kõik turvavõtmel olevad andmed, sh selle PIN-koodi</translation>
 <translation id="4988526792673242964">Leheküljed</translation>
 <translation id="4989479404508898003">Saate oma sirvimisajaloost otsida ka lehe üldise sisu, mitte ainult lehe pealkirja ja URL-i alusel, ning näha täiustatud tulemusi</translation>
@@ -5255,7 +5255,7 @@ Väljasuumimiseks kasutage klahvikombinatsiooni Ctrl + Alt + Ereduse vähendamin
 <translation id="4997086284911172121">Interneti-ühendus puudub.</translation>
 <translation id="4998430619171209993">Sees</translation>
 <translation id="4999804342505941663">Lülita režiim Mitte segada sisse</translation>
-<translation id="2033688757301422080">Brave'i otsingu AI-režiim</translation>
+<translation id="2033688757301422080">Crux'i otsingu AI-režiim</translation>
 <translation id="5001526427543320409">Kolmanda osapoole küpsisefailid</translation>
 <translation id="5003070249435823986">Kasutage liigutust, et aktiveerida kerimisrežiim, seejärel liigutage oma pead suunas, kuhu soovite kerida. Kerimisrežiimist väljumiseks kasutage liigutust uuesti.</translation>
 <translation id="5003993274120026347">Järgmine lause</translation>
@@ -5286,7 +5286,7 @@ Väljasuumimiseks kasutage klahvikombinatsiooni Ctrl + Alt + Ereduse vähendamin
 <translation id="5022206631034207923">Lukustuskuva, juhtelemendid</translation>
 <translation id="5024511550058813796">Teie ajalugu on saadaval kõigis sünkroonitud seadmetes, et saaksite pooleli jäänud toiminguid jätkata</translation>
 <translation id="5024992827689317672">Andmed kustutati</translation>
-<translation id="5026492829171796515">Brave'i konto lisamiseks logige sisse</translation>
+<translation id="5026492829171796515">Crux'i konto lisamiseks logige sisse</translation>
 <translation id="5026806129670917316">WiFi sisselülitamine</translation>
 <translation id="5026874946691314267">Ära näita seda uuesti</translation>
 <translation id="5027550639139316293">Meili sertifikaat</translation>
@@ -5294,7 +5294,7 @@ Väljasuumimiseks kasutage klahvikombinatsiooni Ctrl + Alt + Ereduse vähendamin
 <translation id="5031769842769721381">{SELECTED_ITEMS,plural, =0{Aadressid}=1{Address ({SELECTED_ITEMS})}other{Addressid ({SELECTED_ITEMS})}}</translation>
 <translation id="5032430150487044192">QR-koodi ei saa luua</translation>
 <translation id="5033137252639132982">Pole luba kasutada liikumisandureid</translation>
-<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> saab teie eest sisselogimiseks kasutada Brave'i paroolihaldurit. <ph name="BEGIN_LINK"/>Vaadake, kuidas <ph name="ACTOR_NAME"/> teie andmeid töötleb<ph name="END_LINK"/></translation>
+<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> saab teie eest sisselogimiseks kasutada Crux'i paroolihaldurit. <ph name="BEGIN_LINK"/>Vaadake, kuidas <ph name="ACTOR_NAME"/> teie andmeid töötleb<ph name="END_LINK"/></translation>
 <translation id="5035846135112863536">Valige allpool „Rohkem üksikasju”, et saada rohkem teavet teenuselt <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/>.</translation>
 <translation id="5037676449506322593">Vali kõik</translation>
 <translation id="5038621320029329200">Usaldusväärsed sertifikaadid</translation>
@@ -5409,7 +5409,7 @@ Väljasuumimiseks kasutage klahvikombinatsiooni Ctrl + Alt + Ereduse vähendamin
 <translation id="5119173345047096771">Mozilla Firefox</translation>
 <translation id="5120886753782992638">Klõpsake siin, et külastada saiti <ph name="APPROVED_URL"/></translation>
 <translation id="5121130586824819730">Teie kõvaketas on täis. Salvestage muusse asukohta või vabastage kõvakettaruumi.</translation>
-<translation id="2995025030822668865">Brave'i otsing külgpaneelil</translation>
+<translation id="2995025030822668865">Crux'i otsing külgpaneelil</translation>
 <translation id="5123433949759960244">Korvpall</translation>
 <translation id="5125714798187802869">Aktiveeri</translation>
 <translation id="5125751979347152379">Vale URL.</translation>
@@ -5424,11 +5424,11 @@ Väljasuumimiseks kasutage klahvikombinatsiooni Ctrl + Alt + Ereduse vähendamin
 <translation id="5130080518784460891">Eten</translation>
 <translation id="5130675701626084557">Profiili ei õnnestunud alla laadida. Proovige hiljem uuesti või võtke abi saamiseks ühendust operaatoriga.</translation>
 <translation id="5131591206283983824">Puuteplaadil puudutusega lohistamine</translation>
-<translation id="112893101983775894">Teie Google Drive'i sisule pääsetakse juurde ainult selle failiotsingu funktsiooni pakkumiseks. Seda ei kasutata Brave'i otsingu täiustamiseks. Brave pääseb teie Google Drive'i sisule juurde vaid juhul, kui te faili ise üles laadite.</translation>
+<translation id="112893101983775894">Teie Google Drive'i sisule pääsetakse juurde ainult selle failiotsingu funktsiooni pakkumiseks. Seda ei kasutata Crux'i otsingu täiustamiseks. Crux pääseb teie Google Drive'i sisule juurde vaid juhul, kui te faili ise üles laadite.</translation>
 <translation id="5133035646508467110">Kui jagate seda seadet teistega, saate kasutada sõrmejälge, et salvestatud parooli kasutades oma isik kinnitada</translation>
 <translation id="5135533361271311778">Järjehoidja üksust ei õnnestunud luua.</translation>
 <translation id="513555878193063507">Lisage uus APN</translation>
-<translation id="3013375958255760305">Otsige seda pilti Brave'iga</translation>
+<translation id="3013375958255760305">Otsige seda pilti Crux'iga</translation>
 <translation id="5136343472380336530">Veenduge, et mõlemad seadmed oleksid avatud, lähestikku ja Bluetooth oleks sisse lülitatud. <ph name="LINK_BEGIN"/>Lisateave<ph name="LINK_END"/></translation>
 <translation id="5136529877787728692">F7</translation>
 <translation id="5138227688689900538">Kuva vähem</translation>
@@ -5595,7 +5595,7 @@ Väljasuumimiseks kasutage klahvikombinatsiooni Ctrl + Alt + Ereduse vähendamin
 <translation id="5266117308710480775">Vaadake kõiki oma vahelehti</translation>
 <translation id="526622169288322445">Rohkem toiminguid: <ph name="ADDRESS_SUMMARY"/></translation>
 <translation id="1873171082560963081">Oskuste kasutamiseks logige Crux'i sisse Crux'i kontoga, millel on Gemini Crux'is lubatud.</translation>
-<translation id="5267572070504076962">Ohtlike saitide eest kaitsmiseks lülitage Brave'i ohutu sirvimine sisse</translation>
+<translation id="5267572070504076962">Ohtlike saitide eest kaitsmiseks lülitage Crux'i ohutu sirvimine sisse</translation>
 <translation id="5269659747698455324">Hangi pääsuvõtmed</translation>
 <translation id="5269977353971873915">Printimine nurjus</translation>
 <translation id="5271124474068841290">Teie praegust vahelehte jagatakse Geminiga, isegi kui vahelehte vahetate. Teie andmeid ei kasutata generatiivse AI mudelite täiustamiseks.</translation>
@@ -5643,7 +5643,7 @@ Väljasuumimiseks kasutage klahvikombinatsiooni Ctrl + Alt + Ereduse vähendamin
 <translation id="5298315677001348398">Kas soovite jätkata ja lubada sellel tarkvaral teha teie seadmes muudatusi?</translation>
 <translation id="5299109548848736476">Ära jälgi</translation>
 <translation id="5299558715747014286">Teie vahelehegruppide vaatamine ja haldamine</translation>
-<translation id="5300667117276823109">Teie Gemini vestlusi ega <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Brave Workspace’i andmeid<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> ei vaadata üle ega kasutata generatiivse AI mudelite täiustamiseks. Gemini on tehisintellekt ja võib teha vigu.</translation>
+<translation id="5300667117276823109">Teie Gemini vestlusi ega <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Crux Workspace’i andmeid<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> ei vaadata üle ega kasutata generatiivse AI mudelite täiustamiseks. Gemini on tehisintellekt ja võib teha vigu.</translation>
 <translation id="5301398529256275325">Proovige paluda selliseid asju nagu „Loo sellest lehest kokkuvõte“ või esitage oma küsimusi.</translation>
 <translation id="5301954838959518834">Selge, sain aru</translation>
 <translation id="5302032366299160685">Enne uuesti proovimist oodake, et faili avamine lõpetataks</translation>
@@ -5901,7 +5901,7 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="5501809658163361512">{COUNT,plural, =1{Andmeid (<ph name="ATTACHMENTS"/>) ei saanud seadmest <ph name="DEVICE_NAME"/> vastu võtta}other{Andmeid (<ph name="ATTACHMENTS"/>) ei saanud seadmest <ph name="DEVICE_NAME"/> vastu võtta}}</translation>
 <translation id="5501979953419946416">Kirjuta midagi uut</translation>
 <translation id="5502500733115278303">Imporditud Firefoxist</translation>
-<translation id="8276179085852351028">Otsige seda pilti Brave'iga</translation>
+<translation id="8276179085852351028">Otsige seda pilti Crux'iga</translation>
 <translation id="5503910407200952415">{NUM_PROFILES,plural, =1{&amp;Sule see profiil}other{&amp;Sule see profiil (# akent)}}</translation>
 <translation id="5503982651688210506">Luba hostil <ph name="HOST"/> ka edaspidi minu kaamerat kasutada ja liigutada ning mikrofoni kasutada</translation>
 <translation id="5505307013568720083">Tint on otsas</translation>
@@ -5955,7 +5955,7 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="5554489410841842733">See ikoon on nähtav, kui laiendit saab vaadataval lehel kasutada.</translation>
 <translation id="5554720593229208774">Saatke meil sertifitseerimisorganile</translation>
 <translation id="5555363196923735206">Kaamera vahetamine</translation>
-<translation id="5555525474779371165">Valige oma Brave'i ohutu sirvimise kaitse</translation>
+<translation id="5555525474779371165">Valige oma Crux'i ohutu sirvimise kaitse</translation>
 <translation id="5555639311269196631">Lülita kuumkoht välja</translation>
 <translation id="5555760010546505198">Värvide ümberpööramise, värvide korrigeerimise, luubi ja ekraanikuva seaded</translation>
 <translation id="5556191579768914260">Kuva viga</translation>
@@ -6075,7 +6075,7 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="5645369002069651355">E-posti aadressi kinnitamine</translation>
 <translation id="5646376287012673985">Asukoht</translation>
 <translation id="5646558797914161501">Ärimees</translation>
-<translation id="3783963471691739258">Otsige Brave'ist päringut „<ph name="SEARCH_TERMS"/>”</translation>
+<translation id="3783963471691739258">Otsige Crux'ist päringut „<ph name="SEARCH_TERMS"/>”</translation>
 <translation id="5647989922796038257">Jaga ka kõiki heliväljundeid</translation>
 <translation id="5648021990716966815">Mikrofoni pistikupesa</translation>
 <translation id="5648166631817621825">Viimased seitse päeva</translation>
@@ -6085,7 +6085,7 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="565461030474814383">Kas salvestada kontole?</translation>
 <translation id="5654751240928365405">See laiendus lülitati välja, kuna seda ei toetata enam</translation>
 <translation id="5655823808357523308">Kohandage ekraanil värvide kuvamist</translation>
-<translation id="4196805003686694274">Brave’ile tagasiside saatmine</translation>
+<translation id="4196805003686694274">Crux’ile tagasiside saatmine</translation>
 <translation id="5656944594833183876">Ülesannetega abi hankimine</translation>
 <translation id="5659593005791499971">E-post</translation>
 <translation id="5663459693447872156">Lülitu automaatselt poolele laiusele</translation>
@@ -6154,7 +6154,7 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="5724723163580775373">Suur fookus</translation>
 <translation id="5725112283692663422">Saatke tagasisidet teema loomise kohta AI-ga</translation>
 <translation id="5727728807527375859">Laiendid, rakendused ja teemad võivad teie arvutit kahjustada. Kas soovite kindlasti jätkata?</translation>
-<translation id="5538728979139612034">Asjakohasemate vastuste andmiseks jagatakse vahelehti. Brave kasutab uue vestluse alustamisel teie avatud vahelehe sisu ja URL-i. Seda seadet saab igal ajal muuta.</translation>
+<translation id="5538728979139612034">Asjakohasemate vastuste andmiseks jagatakse vahelehti. Crux kasutab uue vestluse alustamisel teie avatud vahelehe sisu ja URL-i. Seda seadet saab igal ajal muuta.</translation>
 <translation id="2107224060567800228">Lingitud Crux’i teenused</translation>
 <translation id="5729712731028706266">&amp;Kuva</translation>
 <translation id="5731247495086897348">Kl&amp;eebi ja mine</translation>
@@ -6190,7 +6190,7 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="5758631781033351321">Oma lugemisloendi leiate siit</translation>
 <translation id="5759397201362801675">Valige meeleolu</translation>
 <translation id="5759728514498647443">Rakenduse <ph name="APP_NAME"/> kaudu printimiseks saadetud dokumente saab lugeda rakenduse <ph name="APP_NAME"/> järgi.</translation>
-<translation id="479627652412010603">Kustutage ka sirvimisandmed (<ph name="URL"/>). See võib teid saidilt Brave.com välja logida. <ph name="LEARN_MORE"/></translation>
+<translation id="1078284875970359597">Kustutage ka sirvimisandmed (<ph name="URL"/>). See võib teid saidilt Crux.com välja logida. <ph name="LEARN_MORE"/></translation>
 <translation id="576283132499202180">Et kaitsta ennast veebis paremini vanema valikute abil, logi oma profiilile sisse kasutajana <ph name="USER_EMAIL"/></translation>
 <translation id="5763175484528521679">Viga värskendamisel</translation>
 <translation id="5763751966069581670">USB-seadmeid ei leitud</translation>
@@ -6210,7 +6210,7 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="5776450228446082914">Loend veebisaitidest, mida võib kummaski brauseris avada.</translation>
 <translation id="5776571780337000608">Võite toetatud faile avada ja redigeerida selle rakendusega oma failibrauseri või muude rakenduste kaudu. Selle haldamiseks, millised failid vaikimisi selles rakenduses avatakse, <ph name="BEGIN_LINK"/>vaadake, kuidas oma seadmes vaikerakendusi seadistada<ph name="END_LINK"/>.</translation>
 <translation id="4846204067081059585">Ava Crux</translation>
-<translation id="5778491106820461378">Saate sisselogitud Brave'i kontosid hallata jaotises <ph name="LINK_BEGIN"/>Seaded<ph name="LINK_END"/>. Veebisaitidele ja rakendustele antud load võivad kehtida kõigi kontode puhul. Kui te ei soovi, et saidid või rakendused teie konto teabele juurde pääseksid, saate seadmesse <ph name="DEVICE_TYPE"/> sisse logida külalisena.</translation>
+<translation id="5778491106820461378">Saate sisselogitud Crux'i kontosid hallata jaotises <ph name="LINK_BEGIN"/>Seaded<ph name="LINK_END"/>. Veebisaitidele ja rakendustele antud load võivad kehtida kõigi kontode puhul. Kui te ei soovi, et saidid või rakendused teie konto teabele juurde pääseksid, saate seadmesse <ph name="DEVICE_TYPE"/> sisse logida külalisena.</translation>
 <translation id="5780011244986845107">Teie valitud kaust sisaldab tundlikke faile. Kas soovite kindlasti anda rakendusele „<ph name="APP_NAME"/>” püsiva juurdepääsu selle kausta lugemiseks?</translation>
 <translation id="5780973441651030252">Protsessi prioriteet</translation>
 <translation id="5781120434102258025">Saate kanda oma koolikonto andmed üle oma isiklikule kontole</translation>
@@ -6387,7 +6387,7 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="5906974869830879618">Sisestage PIN-kood</translation>
 <translation id="5908474332780919512">Käivita rakendus sisselogimisel</translation>
 <translation id="5910363049092958439">Sal&amp;vesta pilt nimega...</translation>
-<translation id="2862917592194634846">Brave'i tõlge</translation>
+<translation id="3401744624913381325">Crux'i tõlge</translation>
 <translation id="5911497236110691522">Järgmisele sisestusmeetodile liikumiseks vajutage klahvikombinatsiooni <ph name="KEY_CODES"/></translation>
 <translation id="5911545422157959623">Järjehoidjad ei ole külalisrežiimis saadaval</translation>
 <translation id="5914016309240354769">Loodus</translation>
@@ -6402,7 +6402,7 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="59174027418879706">Lubatud</translation>
 <translation id="5919486630433391408">Administraator on püsivaravärskendused keelanud.</translation>
 <translation id="5920543303088087579">Administraator on selle võrguga ühenduse loomise keelanud</translation>
-<translation id="5922493635960054020">Blokeerib varem külastamata saitidel juurdepääsu JavaScripti optimeerijale. Nõutav on Brave'i ohutu sirvimine.</translation>
+<translation id="5922493635960054020">Blokeerib varem külastamata saitidel juurdepääsu JavaScripti optimeerijale. Nõutav on Crux'i ohutu sirvimine.</translation>
 <translation id="6471353945169361413">Klõpsake valikul „Crux'i kohandamine“</translation>
 <translation id="5924047253200400718">Hankige abi<ph name="SCANNING_STATUS"/></translation>
 <translation id="5924438086390153180">Küsi enne Microsofti failide kopeerimist või teisaldamist Google Drive'i</translation>
@@ -6425,7 +6425,7 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="594048410531370124">Tundmatu klahv. Vajutage ükskõik millist klahvi, et <ph name="RESPONSE"/>.</translation>
 <translation id="5940614040566393493">Küsige nõu</translation>
 <translation id="5941711191222866238">Minimeeri</translation>
-<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 parool on salvestatud ainult sellesse seadmesse. Selle kasutamiseks muudes seadmetes salvestage see oma Brave’i kontole.}other{{PASSWORD_COUNT} parooli on salvestatud ainult sellesse seadmesse. Nende kasutamiseks muudes seadmetes salvestage need oma Brave'i kontole.}}</translation>
+<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 parool on salvestatud ainult sellesse seadmesse. Selle kasutamiseks muudes seadmetes salvestage see oma Crux’i kontole.}other{{PASSWORD_COUNT} parooli on salvestatud ainult sellesse seadmesse. Nende kasutamiseks muudes seadmetes salvestage need oma Crux'i kontole.}}</translation>
 <translation id="594221546068848596">Otsige lehelt rakendusega <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
 <translation id="5942779427914696408">Seadme nähtavus</translation>
 <translation id="5943127421590245687">Kinnitamine õnnestus. Kohalike andmete avamiseks ja taastamiseks sisestage oma seadme (<ph name="DEVICE_TYPE"/>) vana parool.</translation>
@@ -6496,7 +6496,7 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="5987624353990540124">{COUNT,plural, =1{Teie isoleeritud akent ei avata pärast uuesti käivitamist.}other{Teie {COUNT} isoleeritud akent ei avata pärast uuesti käivitamist.}}</translation>
 <translation id="598810097218913399">Tühista määrang</translation>
 <translation id="5988563937187882754">Paremale vaatamine</translation>
-<translation id="1269111638239876694">Saitide sirvimisel krüpteeritakse nende lehtede sisu ja salvestatakse teie seadmesse. See võib mõjutada Brave'i toimivust</translation>
+<translation id="1269111638239876694">Saitide sirvimisel krüpteeritakse nende lehtede sisu ja salvestatakse teie seadmesse. See võib mõjutada Crux'i toimivust</translation>
 <translation id="5990266201903445068">Ainult WiFi</translation>
 <translation id="5990386583461751448">Tõlgitud</translation>
 <translation id="5991039386730545918">Teie valitud lehe värviteemat kasutatakse ainult siis, kui süsteemi suur kontrastsus on sisse lülitatud.</translation>
@@ -6521,7 +6521,7 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="6007053304250788613">Peegelrežiimist saab välistada ainult ühe ekraani</translation>
 <translation id="6007240208646052708">Häälotsing pole teie keeles saadaval.</translation>
 <translation id="6007858579659393165">Vahelehtedel on uus läbipaistev ilme</translation>
-<translation id="2626511583221319874">Kui see on sisse lülitatud, pakub Brave'i tõlge saitide tõlkimist teie eelistatud keelde. See saab saite ka automaatselt tõlkida.</translation>
+<translation id="228427071357084599">Kui see on sisse lülitatud, pakub Crux'i tõlge saitide tõlkimist teie eelistatud keelde. See saab saite ka automaatselt tõlkida.</translation>
 <translation id="6011193465932186973">Sõrmejälg</translation>
 <translation id="6011308810877101166">Otsingusoovituste täiustamine</translation>
 <translation id="6011908034087870826">Link saadetakse seadmesse <ph name="DEVICE_NAME"/></translation>
@@ -6563,7 +6563,7 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="6052488962264772833">Ülekandmise alustamiseks sisestage pääsukood</translation>
 <translation id="6052557981901634648">Koosta plaan</translation>
 <translation id="6052976518993719690">SSL-i sertimiskeskus</translation>
-<translation id="5270972322901415631">Otsi sellelt lehelt Brave'iga …</translation>
+<translation id="5270972322901415631">Otsi sellelt lehelt Crux'iga …</translation>
 <translation id="6054284857788651331">Hiljuti suletud vahelehtede grupp</translation>
 <translation id="6054819000749443354">Avage System Settings</translation>
 <translation id="6054961935262556546">Muuda nähtavust</translation>
@@ -6641,7 +6641,7 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="6110794992500777605">Minu otseteed ja saidid</translation>
 <translation id="611080676871930948">Saatke tagasisidet lugemisrežiimi kohta</translation>
 <translation id="6111718295497931251">Google Drive’ile juurdepääsu eemaldamine</translation>
-<translation id="934027498329250030">Küsige Brave'ilt teksti „<ph name="SEARCH_TERMS"/>” kohta</translation>
+<translation id="934027498329250030">Küsige Crux'ilt teksti „<ph name="SEARCH_TERMS"/>” kohta</translation>
 <translation id="6112727384379533756">Lisa pilet</translation>
 <translation id="7676995779436500297">Määrake Crux’i brauseri ja seadme <ph name="DEVICE_TYPE"/> rakenduse Käivitaja jaoks vaikeotsingumootor</translation>
 <translation id="6113832060210023016">käivitaja + klõpsamine</translation>
@@ -6652,7 +6652,7 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="6122095009389448667">Blokeeri jätkuvalt selle saidi jaoks lõikelaua nägemine</translation>
 <translation id="6122513630797178831">Salvesta CVC</translation>
 <translation id="6122600716821516697">Kas jagada selle seadmega?</translation>
-<translation id="6122831415929794347">Kas lülitada Brave'i ohutu sirvimine välja?</translation>
+<translation id="6122831415929794347">Kas lülitada Crux'i ohutu sirvimine välja?</translation>
 <translation id="6124650939968185064">Sellest laiendusest sõltuvad järgmised laiendused:</translation>
 <translation id="6124698108608891449">See sait vajab rohkem lube.</translation>
 <translation id="6125202119952209826">Liituge vahelehegrupiga, kus on <ph name="OWNER_FIRST_NAME"/></translation>
@@ -6809,7 +6809,7 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="6239558157302047471">Laadi &amp;raam uuesti</translation>
 <translation id="6240637845286751292">Lubatud. Lülitage sisse <ph name="LINK_BEGIN"/>süsteemi juurdepääs asukohale<ph name="LINK_END"/>.</translation>
 <translation id="6240821072888636753">Küsi iga kord</translation>
-<translation id="4174528239215311406">Brave'i paroolihalduri kasutamiseks oma operatsioonisüsteemiga käivitage Brave uuesti ja lubage juurdepääs oma arvuti paroolihaldurile. Pärast uuesti käivitamist avanevad teie vahelehed taas.</translation>
+<translation id="4174528239215311406">Crux'i paroolihalduri kasutamiseks oma operatsioonisüsteemiga käivitage Crux uuesti ja lubage juurdepääs oma arvuti paroolihaldurile. Pärast uuesti käivitamist avanevad teie vahelehed taas.</translation>
 <translation id="6241530762627360640">Juurdepääs teie süsteemiga seotud Bluetoothi seadmete teabele ja läheduses olevate Bluetoothi seadmete tuvastamine.</translation>
 <translation id="6241844896329831164">Juurdepääsu pole vaja</translation>
 <translation id="6242589501614145408">Turvavõtme lähtestamine</translation>
@@ -6818,7 +6818,7 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="6243774244933267674">Server ei ole saadaval</translation>
 <translation id="6244245036423700521">Impordi ONC-fail</translation>
 <translation id="6244558433635108262">{COUNT,plural, =1{Teie isoleeritud akent ei avata uuesti.}other{Teie # isoleeritud akent ei avata uuesti.}}</translation>
-<translation id="5455369595872837596">Pääsete sellele juurde Brave'i paroolihalduris.</translation>
+<translation id="5455369595872837596">Pääsete sellele juurde Crux'i paroolihalduris.</translation>
 <translation id="2608597470221789302">Crux'i paroolihaldur</translation>
 <translation id="6247620186971210352">Ühtegi rakendust ei leitud</translation>
 <translation id="6247708409970142803"><ph name="PERCENTAGE"/>%</translation>
@@ -6845,7 +6845,7 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="6264485186158353794">Tagasi turvalisusse</translation>
 <translation id="6264636978858465832">Paroolihaldur vajab laialdasemat juurdepääsu</translation>
 <translation id="626495329434552273">Klaviatuurisisendi alistamine on lubatud</translation>
-<translation id="4597203564165191879">Kui olete sisse logitud, saate kasutada oma Brave'i kontole salvestatud järjehoidjaid, laiendusi ja muid üksusi kõikides oma seadmetes.</translation>
+<translation id="4597203564165191879">Kui olete sisse logitud, saate kasutada oma Crux'i kontole salvestatud järjehoidjaid, laiendusi ja muid üksusi kõikides oma seadmetes.</translation>
 <translation id="6265159465845424232">Küsi enne Microsofti failide kopeerimist või teisaldamist Microsoft OneDrive'i</translation>
 <translation id="6265687851677020761">Eemalda port</translation>
 <translation id="6266532094411434237">Ühendamine seadmega <ph name="DEVICE"/></translation>
@@ -6978,7 +6978,7 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="6372413553057593904">Inaktiivne vaheleht aknas „<ph name="WINDOW_TITLE"/>“</translation>
 <translation id="6374077068638737855">Iceweasel</translation>
 <translation id="6374469231428023295">Proovi uuesti</translation>
-<translation id="3816315808514424202">Brave'i rakenduste vanad versioonid ei avane Linuxi seadmetes enam pärast 2022. aasta detsembrit. Uuele versioonile värskendamiseks võtke ühendust administraatoriga või eemaldage see rakendus.</translation>
+<translation id="3816315808514424202">Crux'i rakenduste vanad versioonid ei avane Linuxi seadmetes enam pärast 2022. aasta detsembrit. Uuele versioonile värskendamiseks võtke ühendust administraatoriga või eemaldage see rakendus.</translation>
 <translation id="6377268785556383139">1 tulemus otsingule „<ph name="SEARCH_TEXT"/>”</translation>
 <translation id="6378392501584240055">Ava WiFi-võrkude loend</translation>
 <translation id="6379228010899751161">Kinnitage oma isik, et oma kontol <ph name="ACCOUNT_EMAIL"/> olevaid paroole kasutada</translation>
@@ -7021,8 +7021,8 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="640980925764810750"><ph name="MENU_ITEM"/>…</translation>
 <translation id="6410257289063177456">Pildifailid</translation>
 <translation id="6410328738210026208">Muuda kanalit ja aktiveeri Powerwash</translation>
-<translation id="6410390304316730527">Brave'i ohutu sirvimine kaitseb teid ründajate eest, kes võivad teid meelitada ohtlikele tegevustele, nagu pahatahtliku tarkvara installimine või isiklike andmete (nt paroolid, telefoninumbrid või krediitkaarditeave) avaldamine. Kui lülitate selle välja, olge võõraste või halva mainega saitide külastamisel ettevaatlik.</translation>
-<translation id="6953547846348320454">Kui olete sisse logitud, saate kasutada oma Brave’i kontole salvestatud teemasid, seadeid ja muid üksusi kõikides oma seadmetes.</translation>
+<translation id="6410390304316730527">Crux'i ohutu sirvimine kaitseb teid ründajate eest, kes võivad teid meelitada ohtlikele tegevustele, nagu pahatahtliku tarkvara installimine või isiklike andmete (nt paroolid, telefoninumbrid või krediitkaarditeave) avaldamine. Kui lülitate selle välja, olge võõraste või halva mainega saitide külastamisel ettevaatlik.</translation>
+<translation id="6953547846348320454">Kui olete sisse logitud, saate kasutada oma Crux’i kontole salvestatud teemasid, seadeid ja muid üksusi kõikides oma seadmetes.</translation>
 <translation id="6411135999030237579">Klahvi automaatselt kordamiseks pikalt vajutamine</translation>
 <translation id="6415757856498750027">Tähemärgi „w“ tippimisel sisestatakse tähemärk „ư“</translation>
 <translation id="6415900369006735853">Looge Interneti-ühendus telefoni kaudu</translation>
@@ -7142,7 +7142,7 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="6508261954199872201">Rakendus: <ph name="APP_NAME"/></translation>
 <translation id="6511827214781912955">Kaaluge faili <ph name="FILENAME"/> kustutamist, et teised, kes seda seadet kasutavad, ei näeks teie paroole</translation>
 <translation id="6512759338201777379">Genereeritud pilt <ph name="INDEX"/> otsingu <ph name="SUBJECT"/> kohta; meeleolu <ph name="MOOD"/>.</translation>
-<translation id="6513247462497316522">Brave kasutab mobiilset andmesidet, kui te ei ole teise võrku ühendatud.</translation>
+<translation id="6513247462497316522">Crux kasutab mobiilset andmesidet, kui te ei ole teise võrku ühendatud.</translation>
 <translation id="6514010653036109809">Saadaolev seade:</translation>
 <translation id="6516990372629061585">Linuxist imporditud sertifikaatide vaatamine</translation>
 <translation id="6517382055541687102">Valitud seadmeks määrati <ph name="DEVICE_NAME"/></translation>
@@ -7170,7 +7170,7 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="6532101170117367231">Salvesta rakendusse Google Drive</translation>
 <translation id="6532106788206463496">Salvesta muudatused</translation>
 <translation id="6532663472409656417">Ettevõttes registreeritud</translation>
-<translation id="2326703104633309781">Kasuta Brave'i tõlget</translation>
+<translation id="8098455589568010142">Kasuta Crux'i tõlget</translation>
 <translation id="65334502113648172">Kuvatava ala kahandamiseks või suurendamiseks vajutage nooleklahve. Kuvatava ala teisaldamiseks vajutage klahvikombinatsiooni tõstuklahv ja +, seejärel kasutage nooleklahve.</translation>
 <translation id="6534018044332449019">Ühtegi rakendust pole installitud.</translation>
 <translation id="6535331821390304775">Luba teenusel <ph name="ORIGIN"/> seda tüüpi linke alati avada seotud rakenduses</translation>
@@ -7189,7 +7189,7 @@ Saate sellele toimingule määrata mitu lülitit.</translation>
 <translation id="6547354035488017500">Vabastage vähemalt 512 MB kettaruumi, muidu seade ei reageeri. Kettaruumi vabastamiseks kustutage seadme salvestusruumist faile.</translation>
 <translation id="6548240707386871455">Täiustatud automaattäite otsetee</translation>
 <translation id="654871471440386944">Kas soovite sisestusmärgiga sirvimise sisse lülitada?</translation>
-<translation id="2892841437207418944">Brave'i otsingu külgpaneeli avamine</translation>
+<translation id="2892841437207418944">Crux'i otsingu külgpaneeli avamine</translation>
 <translation id="6549038875972762904">Seadista uuesti</translation>
 <translation id="6550675742724504774">Valikud</translation>
 <translation id="6550790536557204077">Teie <ph name="BEGIN_LINK"/>profiili haldab<ph name="END_LINK"/> <ph name="MANAGER"/></translation>
@@ -7287,7 +7287,7 @@ Teil on veel # ohustatud parooli. Crux'i paroolihaldur soovitab kohe neid parool
 <translation id="6613267708691765962">Pahavara otsimine …</translation>
 <translation id="6614219106064338118">Alustage vestlust</translation>
 <translation id="6615455863669487791">Kuva mulle</translation>
-<translation id="5146630705831894319">Paku Brave'i tõlget muudes keeltes olevate veebisaitide ja PDF-ide puhul</translation>
+<translation id="3900309297645615926">Paku Crux'i tõlget muudes keeltes olevate veebisaitide ja PDF-ide puhul</translation>
 <translation id="6618013221808317456">Ära luba saitidel JavaScripti optimeerimist kasutada</translation>
 <translation id="6618154741503063152">Seda faili ei saa üles laadida. Manused pole lubatud.</translation>
 <translation id="6619058681307408113">Reaprinteriprotokoll (LPD)</translation>
@@ -7381,7 +7381,7 @@ Teil on veel # ohustatud parooli. Crux'i paroolihaldur soovitab kohe neid parool
 <translation id="6686665106869989887">Vaheleht teisaldati paremale</translation>
 <translation id="6686676261102452995">Avasite täna</translation>
 <translation id="6686817083349815241">Parooli salvestamine</translation>
-<translation id="8244419959467378067">Brave'i paroolihalduri PIN-koodi muutmine</translation>
+<translation id="8244419959467378067">Crux'i paroolihalduri PIN-koodi muutmine</translation>
 <translation id="6687079240787935001">Peida <ph name="MODULE_TITLE"/></translation>
 <translation id="6689092196793298127">Korraldaja</translation>
 <translation id="6689948774466767379">Hiireklahvid</translation>
@@ -7407,7 +7407,7 @@ Teil on veel # ohustatud parooli. Crux'i paroolihaldur soovitab kohe neid parool
 <translation id="6707389671160270963">SSL-kliendi sertifikaat</translation>
 <translation id="6707671917294473995">Veebisaitidel pole lubatud teie kaamerat kasutada</translation>
 <translation id="6709002550153567782">{NUM_PAGES,plural, =0{<ph name="PAGE_TITLE"/>}=1{<ph name="PAGE_TITLE"/> ja veel 1 vaheleht}other{<ph name="PAGE_TITLE"/> ja veel # vahelehte}}</translation>
-<translation id="8994139474789535427">Brave'i teenuste seaded</translation>
+<translation id="8994139474789535427">Crux'i teenuste seaded</translation>
 <translation id="6710213216561001401">Eelmine</translation>
 <translation id="6710394144992407503">Kontrolli veebilehtedele teksti sisestamisel õigekirjavigu</translation>
 <translation id="6711236403841768371">Enne kuupäeva <ph name="END_DATE"/></translation>
@@ -7494,7 +7494,7 @@ Teil on veel # ohustatud parooli. Crux'i paroolihaldur soovitab kohe neid parool
 <translation id="6777817260680419853">Ümbersuunamine blokeeriti</translation>
 <translation id="6777845730143344223">Lisateave Passpointi tellimuste kohta</translation>
 <translation id="6779092717724412415">Sellega sarnase esiletõstu loomiseks valige mis tahes tekst ja tehke paremklikk.</translation>
-<translation id="4302311572898487420">Brave'i paroolihaldur vajab juurdepääsu MacOS Keychainile</translation>
+<translation id="4302311572898487420">Crux'i paroolihaldur vajab juurdepääsu MacOS Keychainile</translation>
 <translation id="677965093459947883">Väga väike</translation>
 <translation id="6781005693196527806">&amp;Otsingumootorite haldamine …</translation>
 <translation id="6781284683813954823">Doodle'i vigurlogo link</translation>
@@ -7571,7 +7571,7 @@ Teil on veel # ohustatud parooli. Crux'i paroolihaldur soovitab kohe neid parool
 <translation id="6825184156888454064">Nime alusel sortimine</translation>
 <translation id="6827121912381363404">Luba kõikidel laiendustel saiti <ph name="PERMITTED_SITE"/> lugeda ja muuta</translation>
 <translation id="1553548525520681305">Teie rakendused ja seaded sünkroonitakse kõigis Chrome OS-i seadmetes, kuhu olete oma Crux'i kontoga sisse logitud. Brauseri sünkroonimisvalikute nägemiseks avage <ph name="LINK_BEGIN"/>Crux'i seaded<ph name="LINK_END"/>.</translation>
-<translation id="8295391943105726234">Brave'i rakenduste vanad versioonid ei avane Windowsi seadmetes enam pärast 2022. aasta detsembrit. Uuele versioonile värskendamiseks võtke ühendust administraatoriga või eemaldage see rakendus.</translation>
+<translation id="8295391943105726234">Crux'i rakenduste vanad versioonid ei avane Windowsi seadmetes enam pärast 2022. aasta detsembrit. Uuele versioonile värskendamiseks võtke ühendust administraatoriga või eemaldage see rakendus.</translation>
 <translation id="6828182567531805778">Andmete sünkroonimiseks sisestage parool</translation>
 <translation id="6828860976882136098">Automaatvärskenduste seadistamine kõikidele kasutajatele ebaõnnestus (esituseelne käivitamisviga: <ph name="ERROR_NUMBER"/>)</translation>
 <translation id="3612701497488177767">Näete oma kalendrit, et saaksite Crux'i kalendris hõlpsalt oma järgmise sündmuse juurde liikuda.
@@ -7643,7 +7643,7 @@ Teil on veel # ohustatud parooli. Crux'i paroolihaldur soovitab kohe neid parool
 <translation id="6871644448911473373">OCSP vastaja: <ph name="LOCATION"/></translation>
 <translation id="6871860225073478239">Keeled …</translation>
 <translation id="6873156759937047811">PIN-kood:</translation>
-<translation id="5189979109199910058">Kui see on sisse lülitatud, pakub Brave'i tõlge saitide ja PDF-ide tõlkimist teie eelistatud keelde. See saab saite ka automaatselt tõlkida.</translation>
+<translation id="1461267037776518038">Kui see on sisse lülitatud, pakub Crux'i tõlge saitide ja PDF-ide tõlkimist teie eelistatud keelde. See saab saite ka automaatselt tõlkida.</translation>
 <translation id="6873571253135628430">Saidi lubade muutmine</translation>
 <translation id="6874986444867497677">Installimist ei saanud lõpule viia. Proovige uuesti või sulgege see aken.</translation>
 <translation id="6876155724392614295">Jalgratas</translation>
@@ -7676,7 +7676,7 @@ Teil on veel # ohustatud parooli. Crux'i paroolihaldur soovitab kohe neid parool
 <translation id="6900654715912436255">Kas soovite selle otsingumootori kindlasti kustutada?</translation>
 <translation id="6900883974539674431">Looge vahelehegruppe, mida salvestatakse ja värskendatakse teie kõigis seadmetes automaatselt</translation>
 <translation id="6901024547292737736"><ph name="ACTUAL_CHAR_COUNT"/>/<ph name="MAX_CHAR_COUNT"/></translation>
-<translation id="726370530125960771">Sirvimisajalugu otsides saadetakse teie ajaloo-otsingud, parimate vastete lehesisu ja genereeritud mudeliväljundid Brave'ile</translation>
+<translation id="726370530125960771">Sirvimisajalugu otsides saadetakse teie ajaloo-otsingud, parimate vastete lehesisu ja genereeritud mudeliväljundid Crux'ile</translation>
 <translation id="6902066522699286937">Eelvaate hääl</translation>
 <translation id="6902336033320348843">Jaotist ei toetata: <ph name="ERROR_LINE"/></translation>
 <translation id="7118551257572502094">Teie andmed sünkroonitakse kõigis Crux'i brauserites, kus olete sünkroonimise selle konto jaoks sisse lülitanud. Chrome OS-i sünkroonimisvalikute nägemiseks avage <ph name="LINK_BEGIN"/>Chrome OS-i seaded<ph name="LINK_END"/>.</translation>
@@ -7745,7 +7745,7 @@ Teil on veel # ohustatud parooli. Crux'i paroolihaldur soovitab kohe neid parool
 <translation id="695817292005698051">Liigutuse tuvastamise lävi</translation>
 <translation id="6959882218873172284">POST-päring</translation>
 <translation id="6960133692707095572">Külasta ilma piletita</translation>
-<translation id="8979541182892637256">Kõnefaile <ph name="LANGUAGE"/> keeles ei õnnestunud alla laadida. Hiljem üritatakse uuesti alla laadida. Kõne saadetakse Brave'ile töötlemiseks, kui allalaadimine on lõpetatud.</translation>
+<translation id="8979541182892637256">Kõnefaile <ph name="LANGUAGE"/> keeles ei õnnestunud alla laadida. Hiljem üritatakse uuesti alla laadida. Kõne saadetakse Crux'ile töötlemiseks, kui allalaadimine on lõpetatud.</translation>
 <translation id="6961327401577924850">Saidid otsivad Bluetooth-seadmeid tavaliselt teatud funktsioonide jaoks, nagu väikese energiakuluga majaka, tervise- või treeningurakenduse või nutivalgusti pirni seadistamine või sünkroonimine</translation>
 <translation id="6963772203726867701">Pole tuvastatud</translation>
 <translation id="6963872466817251924">Tekstikursori esiletõstmine</translation>
@@ -7846,10 +7846,10 @@ Teil on veel # ohustatud parooli. Crux'i paroolihaldur soovitab kohe neid parool
 <translation id="7025575154794296384">Hoiatused</translation>
 <translation id="7027432471322992835">Puuteplaadi keelamine</translation>
 <translation id="7029809446516969842">Paroolid</translation>
-<translation id="7030304022046916278">Saadab URL-id kontrollimiseks teenusele Brave'i ohutu sirvimine.</translation>
+<translation id="7030304022046916278">Saadab URL-id kontrollimiseks teenusele Crux'i ohutu sirvimine.</translation>
 <translation id="7030695672997239647">Paremklõpsake vahelehel ja tehke valik „Lisa vaheleht gruppi“, seejärel valige „Uus grupp“</translation>
 <translation id="7031608529463141342"><ph name="WINDOW_TITLE"/> – jadapordiga ühendatud</translation>
-<translation id="7014059615108255384">Brave’i konto: <ph name="USER_EMAIL"/></translation>
+<translation id="7014059615108255384">Crux’i konto: <ph name="USER_EMAIL"/></translation>
 <translation id="7033616203784997570">Sisestus tohib olla kuni 62 tähemärki</translation>
 <translation id="7033731598469029604">Automaatne sirvimine</translation>
 <translation id="70356134210715500">Hankige oma pääsuvõtmed</translation>
@@ -7859,7 +7859,7 @@ Teil on veel # ohustatud parooli. Crux'i paroolihaldur soovitab kohe neid parool
 <translation id="7037509989619051237">Kõnesünteesi eelvaade</translation>
 <translation id="7037633074390821254">DNS-i või CIDR-i piirang</translation>
 <translation id="7038632520572155338">Lülitiga juurdepääs</translation>
-<translation id="7038710352229712897">Lisage kasutaja <ph name="USER_NAME"/> jaoks teine Brave'i konto</translation>
+<translation id="7038710352229712897">Lisage kasutaja <ph name="USER_NAME"/> jaoks teine Crux'i konto</translation>
 <translation id="7039326228527141150">Juurdepääs müüja <ph name="VENDOR_NAME"/> USB-seadmetele</translation>
 <translation id="7039697949826432881">Seda faili ei saa üles laadida. Fail ületab maksimaalset toetatud suurust (<ph name="MAX_FILE_SIZE"/> MB).</translation>
 <translation id="7039912931802252762">Microsofti kiipkaardi sisselogimine</translation>
@@ -7913,7 +7913,7 @@ Teil on veel # ohustatud parooli. Crux'i paroolihaldur soovitab kohe neid parool
 <translation id="5104901478213157523">Küsige Crux'ilt selle lehe kohta: <ph name="PAGE_TITLE"/></translation>
 <translation id="708550780726587276">(ei ole seadistatud)</translation>
 <translation id="7086377898680121060">Suurendab heledust</translation>
-<translation id="7086672505018440886">Kaasake sellesse arhiivi Brave'i logifailid.</translation>
+<translation id="7086672505018440886">Kaasake sellesse arhiivi Crux'i logifailid.</translation>
 <translation id="7088434364990739311">Värskenduste otsimist ei õnnestunud käivitada (veakood <ph name="ERROR"/>).</translation>
 <translation id="7088960765736518739">Lülitiga juurdepääs</translation>
 <translation id="7089253021944603172">Vaheleht on jälle aktiivne</translation>
@@ -7933,7 +7933,7 @@ Teil on veel # ohustatud parooli. Crux'i paroolihaldur soovitab kohe neid parool
 <translation id="7099739618316136113">{COUNT,plural, =0{Teil pole ohustatud paroole}=1{{COUNT} ohustatud parool}other{{COUNT} ohustatud parooli}}</translation>
 <translation id="4622495992809245386">Crux blokeeris äsja ohtliku faili allalaadimise. Tagage täiustatud kaitse abil veelgi suurem turvalisus.</translation>
 <translation id="710047887584828070">Selle vahelehe sisu jagatakse</translation>
-<translation id="710224247908684995">Laiendus lülitas Brave'i ohutu sirvimise välja</translation>
+<translation id="710224247908684995">Laiendus lülitas Crux'i ohutu sirvimise välja</translation>
 <translation id="7102832101143475489">Taotlus aegus</translation>
 <translation id="7103944802169726298">Arvuti ja ülekandeseade on samas WiFi-võrgus</translation>
 <translation id="6332286707297073993"><ph name="PROFILE_NAME"/>. Crux'i liikmesus</translation>
@@ -8314,7 +8314,7 @@ Teil on veel # ohustatud parooli. Crux'i paroolihaldur soovitab kohe neid parool
 <translation id="7395774987022469191">Kogu ekraan</translation>
 <translation id="7396017167185131589">Jagatud kaustad kuvatakse siin</translation>
 <translation id="7396845648024431313"><ph name="APP_NAME"/> käivitub süsteemi käivitamisel ja jätkab tööd taustal ka siis, kui sulgete kõik muud rakenduse <ph name="PRODUCT_NAME"/> aknad.</translation>
-<translation id="7398815534290329738">Vestlused vaadatakse üle ja neid kasutatakse Brave’i AI täiustamiseks. Gemini on tehisintellekt ja võib teha vigu. Osa sisust ei pruugi kõigile sobida. Saate <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>hallata oma tegevusi<ph name="END_LINK_MANAGE_ACTIVITY"/>, sh teavet oma asukoha kohta. <ph name="BEGIN_LINK_LEARN_MORE"/>Lisateave valikute kohta<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="7398815534290329738">Vestlused vaadatakse üle ja neid kasutatakse Crux’i AI täiustamiseks. Gemini on tehisintellekt ja võib teha vigu. Osa sisust ei pruugi kõigile sobida. Saate <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>hallata oma tegevusi<ph name="END_LINK_MANAGE_ACTIVITY"/>, sh teavet oma asukoha kohta. <ph name="BEGIN_LINK_LEARN_MORE"/>Lisateave valikute kohta<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="7399045143794278225">Kohanda sünkroonimist</translation>
 <translation id="7399616692258236448">Asukohapäringud blokeeritakse automaatselt kõigi saitide, välja arvatud lubatud saitide puhul</translation>
 <translation id="7399802613464275309">Ohutuskontroll</translation>
@@ -8384,12 +8384,12 @@ Teil on veel # ohustatud parooli. Crux'i paroolihaldur soovitab kohe neid parool
 <translation id="7434969625063495310">Prindiserverit ei õnnestunud lisada. Kontrollige serveri seadistust ja proovige uuesti.</translation>
 <translation id="7435500219604275502">Rakenda värskendus</translation>
 <translation id="7439519621174723623">Jätkamiseks lisage seadme nimi</translation>
-<translation id="7404610376221341525">Brave’i otsing</translation>
+<translation id="2774602160722289395">Crux’i otsing</translation>
 <translation id="7441736921018636843">Seade muutmiseks <ph name="BEGIN_LINK"/>lähtestage sünkroonimine<ph name="END_LINK"/>, et sünkroonimisparool eemaldada</translation>
 <translation id="7441830548568730290">Teised kasutajad</translation>
 <translation id="744341768939279100">Loo uus profiil</translation>
 <translation id="744366959743242014">Andmeid laaditakse. See võib võtta mõne sekundi.</translation>
-<translation id="6470635120107893736">Pääsete oma paroolidele juurde alati, kui olete oma Brave'i kontole sisse logitud</translation>
+<translation id="6470635120107893736">Pääsete oma paroolidele juurde alati, kui olete oma Crux'i kontole sisse logitud</translation>
 <translation id="7444176988908839653">{COUNT,plural, =0{Küpsisefailid blokeeritakse täna uuesti}=1{Küpsisefailid blokeeritakse homme uuesti}other{# päeva, kuni küpsisefailid uuesti blokeeritakse}}</translation>
 <translation id="7448430327655618736">Rakenduste automaatne installimine</translation>
 <translation id="7448664748118305024">Andmed, mille saidid on teie seadmesse salvestanud, kustutatakse pärast kõigi akende sulgemist</translation>
@@ -8536,7 +8536,7 @@ Teil on veel # ohustatud parooli. Crux'i paroolihaldur soovitab kohe neid parool
 <translation id="7563576896417108627">Rakenduse <ph name="APP_NAME"/> kohandamine ja juhtimine. Saadaval on värskendus.</translation>
 <translation id="756445078718366910">Ava brauseri aken</translation>
 <translation id="7564847347806291057">Lõpeta toiming</translation>
-<translation id="756503097602602175">Saate sisselogitud Brave'i kontosid hallata jaotises <ph name="LINK_BEGIN"/>Seaded<ph name="LINK_END"/>. Veebisaitidele ja rakendustele antud load võivad kehtida kõigi kontode puhul. Kui te ei soovi, et saidid või rakendused teie konto teabele juurde pääseksid, saate seadmesse <ph name="DEVICE_TYPE"/> sisse logida külalisena või sirvida veebi <ph name="LINK_2_BEGIN"/>inkognito aknas<ph name="LINK_2_END"/>.</translation>
+<translation id="756503097602602175">Saate sisselogitud Crux'i kontosid hallata jaotises <ph name="LINK_BEGIN"/>Seaded<ph name="LINK_END"/>. Veebisaitidele ja rakendustele antud load võivad kehtida kõigi kontode puhul. Kui te ei soovi, et saidid või rakendused teie konto teabele juurde pääseksid, saate seadmesse <ph name="DEVICE_TYPE"/> sisse logida külalisena või sirvida veebi <ph name="LINK_2_BEGIN"/>inkognito aknas<ph name="LINK_2_END"/>.</translation>
 <translation id="7566723889363720618">F12</translation>
 <translation id="7566969018588966785">Klahvikombinatsiooni loomine</translation>
 <translation id="7567100268516475532">Vahelehe teisaldamine poolitatud vaatesse</translation>
@@ -8593,7 +8593,7 @@ Teil on veel # ohustatud parooli. Crux'i paroolihaldur soovitab kohe neid parool
 <translation id="7612497353238585898">Aktiivne sait</translation>
 <translation id="7612655942094160088">Ühendatud telefoni funktsioonide lubamine.</translation>
 <translation id="7612989789287281429">Sisselogimine …</translation>
-<translation id="4524799076012309153">Microsoft Edge'i laienduse Brave'i otsing installimine</translation>
+<translation id="3918784458766456893">Microsoft Edge'i laienduse Crux'i otsing installimine</translation>
 <translation id="7615365294369022248">Konto lisamisel ilmnes viga</translation>
 <translation id="7616964248951412133">Saidid kasutavad seda funktsiooni teie hiire sisendi jäädvustamiseks ja kasutamiseks, näiteks mängude või Remote Desktopi rakenduste jaoks</translation>
 <translation id="7617263010641145920">Play poe sisselülitamine</translation>
@@ -8778,7 +8778,7 @@ See võib hõlmata teavet installitud tarkvara, failide, teie brauseri, seadme o
 Määrangu eemaldamiseks vajutage määratud lülitit või klahvi.</translation>
 <translation id="7745554356330788383">Laadige see leht uuesti, et rakendada sellel saidil laienduse „<ph name="EXTENSION_NAME"/>” värskendatud seaded</translation>
 <translation id="7745677556280361868">Kas soovite selle võrgu Passpointi tellimuse lehelt eemaldada?</translation>
-<translation id="240347841419137708">Pettuste tuvastamise ja muude funktsioonide toetamiseks võib Brave kasutada AI-mudeleid, mis töötavad otse teie seadmes. Kui see on välja lülitatud, ei pruugi need funktsioonid töötada. <ph name="BEGIN_LINK"/>Lugege lisaks seadmes oleva AI kohta.<ph name="END_LINK"/></translation>
+<translation id="240347841419137708">Pettuste tuvastamise ja muude funktsioonide toetamiseks võib Crux kasutada AI-mudeleid, mis töötavad otse teie seadmes. Kui see on välja lülitatud, ei pruugi need funktsioonid töötada. <ph name="BEGIN_LINK"/>Lugege lisaks seadmes oleva AI kohta.<ph name="END_LINK"/></translation>
 <translation id="7750228210027921155">Pilt pildis</translation>
 <translation id="7751260505918304024">Kuva kõik</translation>
 <translation id="7752832973194460442">Androidi rakenduse teave</translation>
@@ -8826,7 +8826,7 @@ Määrangu eemaldamiseks vajutage määratud lülitit või klahvi.</translation>
 <translation id="7777624210360383048">Laienduse <ph name="EXTENSION_NAME"/> otsetee <ph name="SHORTCUT"/></translation>
 <translation id="777852709704682967">&amp;Ava järjehoidjate haldur</translation>
 <translation id="7779840061887151693">ekraan</translation>
-<translation id="7780716468751073938">Teie Gemini vestlusi ega <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Brave Workspace’i andmeid<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> ei vaadata üle ega kasutata generatiivse AI mudelite täiustamiseks. Gemini on tehisintellekt ja võib teha vigu. Osa sisust ei pruugi kõigile sobida.</translation>
+<translation id="7780716468751073938">Teie Gemini vestlusi ega <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Crux Workspace’i andmeid<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> ei vaadata üle ega kasutata generatiivse AI mudelite täiustamiseks. Gemini on tehisintellekt ja võib teha vigu. Osa sisust ei pruugi kõigile sobida.</translation>
 <translation id="7780992949171378848">Saitidele loobumistaotluse saatmine seoses teie andmete kasutamisega</translation>
 <translation id="7133029962458727180">Crux'ilt ei ole rohkem soovitusi</translation>
 <translation id="7782717250816686129">Salvestage püsivad andmed sisselogimiskuvale ja sisestage seansis mandaat.</translation>
@@ -8875,7 +8875,7 @@ Määrangu eemaldamiseks vajutage määratud lülitit või klahvi.</translation>
 <translation id="7820400255539998692">Kustutage fail nimega <ph name="FILENAME"/>, et teised, kes seda seadet kasutavad, ei näeks teie paroole</translation>
 <translation id="7820561748632634942">Kas määrata täiendavad lülitid?</translation>
 <translation id="782057141565633384">K&amp;opeeri video aadress</translation>
-<translation id="7824665136384946951">Teie organisatsioon lülitas Brave'i ohutu sirvimise välja</translation>
+<translation id="7824665136384946951">Teie organisatsioon lülitas Crux'i ohutu sirvimise välja</translation>
 <translation id="7825289983414309119">Mägi</translation>
 <translation id="782590969421016895">Kasuta praegusi lehti</translation>
 <translation id="7825973332242257878">Vahelehegrupid</translation>
@@ -9317,7 +9317,7 @@ Hoidke oma võtmefail kindlas kohas. Teil läheb seda oma laiendi uute versiooni
 <translation id="814870937590541483">Rohkem toiminguid Google Drive'i failide jaoks</translation>
 <translation id="8148760431881541277">Sisselogimise piiramine</translation>
 <translation id="8149596686567059924">Värskenduspaketti ei saanud lahti pakkida.</translation>
-<translation id="932155016683443951">Salvestatud paroolide kasutamiseks oma telefonis laadige alla Brave iOS-ile ja logige sisse oma Brave’i kontole.</translation>
+<translation id="932155016683443951">Salvestatud paroolide kasutamiseks oma telefonis laadige alla Crux iOS-ile ja logige sisse oma Crux’i kontole.</translation>
 <translation id="8150396590017071059">Paroolihalduri PIN-koodi muutmine</translation>
 <translation id="8151057139207656239">Kopeeritud järgu üksikasjad</translation>
 <translation id="815114315010033526">Kasuta selle asemel QR-koodi</translation>
@@ -9374,7 +9374,7 @@ Hoidke oma võtmefail kindlas kohas. Teil läheb seda oma laiendi uute versiooni
 <translation id="8199300056570174101">Võrk (teenus) ja seadme atribuudid</translation>
 <translation id="8200772114523450471">Taasta</translation>
 <translation id="8202827109322349110">Ava lihtsas redaktoris</translation>
-<translation id="912225951896594871">Brave'i otsingu paneel</translation>
+<translation id="912225951896594871">Crux'i otsingu paneel</translation>
 <translation id="8203152941016626022">Läheduses jagamine – seadme nimi</translation>
 <translation id="8203732864715032075">See arvuti jäetakse rakenduse Messages jaoks meelde ning teile saadetakse sõnumite kohta märguandeid. <ph name="LINK_BEGIN"/>Lisateave<ph name="LINK_END"/></translation>
 <translation id="8203795194971602413">Paremklikk</translation>
@@ -9610,7 +9610,7 @@ Hoidke oma võtmefail kindlas kohas. Teil läheb seda oma laiendi uute versiooni
 <translation id="8376451933628734023">Kui see veebirakendus üritab jätta muljet, et tegemist on teise rakendusega, desinstallige see.</translation>
 <translation id="8376532149031784008">Domeeni <ph name="DOMAIN"/> uuesti laadimine …</translation>
 <translation id="8376610503048439696">Teie administraatori installitud laiendused pääsevad endiselt sellele saidile juurde ja saavad seda muuta.</translation>
-<translation id="2790916299775928255">Brave’i otsingu külgpaneel</translation>
+<translation id="2790916299775928255">Crux’i otsingu külgpaneel</translation>
 <translation id="837790003026572432">Vahelehe heli ülekandmist ei toetata selles seadmes</translation>
 <translation id="8378714024927312812">Haldab teie organisatsioon</translation>
 <translation id="8379988659465232385">Nime väli ei tohi olla tühi</translation>
@@ -9649,7 +9649,7 @@ Hoidke oma võtmefail kindlas kohas. Teil läheb seda oma laiendi uute versiooni
 <translation id="8410133743809404768">Saate otsida aadressiribalt, kasutades otseteed @ajalugu, ja samuti lehelt Ajalugu</translation>
 <translation id="8411043186249152291">täisekraan</translation>
 <translation id="8412136526970428322">Lubatud on <ph name="PERMISSION"/> ja veel <ph name="COUNT"/></translation>
-<translation id="4079543638040839237">Kehtivad <ph name="BEGIN_LINK1"/>Brave’i tingimused<ph name="END_LINK1"/> ja <ph name="BEGIN_LINK2"/>Gemini rakenduste privaatsusteatis<ph name="END_LINK2"/>.</translation>
+<translation id="4079543638040839237">Kehtivad <ph name="BEGIN_LINK1"/>Crux’i tingimused<ph name="END_LINK1"/> ja <ph name="BEGIN_LINK2"/>Gemini rakenduste privaatsusteatis<ph name="END_LINK2"/>.</translation>
 <translation id="3557744942374560988">Kaitseb teadaolevalt ohtlike veebisaitide, allalaadimiste ja laienduste vastu. Kui külastate saiti, saadab Crux privaatsusserveri kaudu Crux'ile URL-i hägustatud osa, mis peidab teie IP-aadressi. Kui sait teeb midagi kahtlast, saadetakse nii täielikud URL-id kui ka osa lehe sisust.</translation>
 <translation id="8414396119627470038">Logige saidile <ph name="SITE_ETLD_PLUS_ONE"/> sisse teenusega <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/></translation>
 <translation id="8415120635186642416">Otsige midagi</translation>
@@ -9802,7 +9802,7 @@ Hoidke oma võtmefail kindlas kohas. Teil läheb seda oma laiendi uute versiooni
 <translation id="8528479410903501741">IBAN-i salvestamine</translation>
 <translation id="8531701051932785007">Täiustatud ohutu sirvimine on välja lülitatud</translation>
 <translation id="8533411848724153701">Gemini</translation>
-<translation id="8533670235862049797">Brave'i ohutu sirvimine on sees</translation>
+<translation id="8533670235862049797">Crux'i ohutu sirvimine on sees</translation>
 <translation id="853377257670044988">{GROUP_COUNT,plural, =1{Vahelehed jäävad selles seadmes avatuks, aga grupp kustutatakse kõikidest seadmetest, mis on kontole <ph name="EMAIL"/> sisse logitud}other{Vahelehed jäävad selles seadmes avatuks, aga grupid kustutatakse kõikidest seadmetest, mis on kontole <ph name="EMAIL"/> sisse logitud}}</translation>
 <translation id="8535005006684281994">Netscape'i sertifikaadi uuendus-URL</translation>
 <translation id="8536956381488731905">Heli klahvivajutusel</translation>
@@ -9852,7 +9852,7 @@ Hoidke oma võtmefail kindlas kohas. Teil läheb seda oma laiendi uute versiooni
 <translation id="8571213806525832805">Viimased 4 nädalat</translation>
 <translation id="8571323456914890254">Ava poolitatud vaates</translation>
 <translation id="8571687764447439720">Kerberose pileti lisamine</translation>
-<translation id="8572052284359771939">Saadab teie külastatavad saitide URL-id ning lehesisu, allalaadimiste, laienduste tegevuse ja süsteemiteabe väikeseid näidiseid Brave'i ohutu sirvimise teenusele, et kontrollida, kas need on ohutud.</translation>
+<translation id="8572052284359771939">Saadab teie külastatavad saitide URL-id ning lehesisu, allalaadimiste, laienduste tegevuse ja süsteemiteabe väikeseid näidiseid Crux'i ohutu sirvimise teenusele, et kontrollida, kas need on ohutud.</translation>
 <translation id="8573111744706778015">Tähemärkide „uo7“ tippimisel sisestatakse tähemärgid „ươ“</translation>
 <translation id="8574990355410201600">Luba saidil <ph name="HOST"/> alati heli</translation>
 <translation id="8575286410928791436">Sulgemiseks hoidke all klahve <ph name="KEY_EQUIVALENT"/></translation>
@@ -9907,7 +9907,7 @@ Hoidke oma võtmefail kindlas kohas. Teil läheb seda oma laiendi uute versiooni
 <translation id="8619803522055190423">Langev vari</translation>
 <translation id="8620206585293032550">Inaktiivsete vahelehtede välimus</translation>
 <translation id="8621979332865976405">Terve ekraanikuva jagamine</translation>
-<translation id="6089523089512126744">Brave'i otsingu AI-režiim ja ühendatud rakendused</translation>
+<translation id="6565234141488818996">Crux'i otsingu AI-režiim ja ühendatud rakendused</translation>
 <translation id="8624944202475729958"><ph name="PROFILE_NAME"/>: <ph name="ERROR_DESCRIPTION"/></translation>
 <translation id="8625124982056504555">ChromeOS-i seadme ja komponentide seerianumbrite lugemine</translation>
 <translation id="862542460444371744">&amp;Laiendused</translation>
@@ -9922,7 +9922,7 @@ Hoidke oma võtmefail kindlas kohas. Teil läheb seda oma laiendi uute versiooni
 <translation id="8631032106121706562">Kroonlehed</translation>
 <translation id="8632104508818855045">Valisite varem kõikide laienduste keelamise lehel <ph name="ORIGIN"/></translation>
 <translation id="8633025649649592204">Hiljutised toimingud</translation>
-<translation id="423702950449472136">Brave'i rakenduste vanad versioonid ei avane Linuxi seadmetes enam pärast 2022. aasta detsembrit. Võite kontrollida, kas saadaval on uus versioon.</translation>
+<translation id="423702950449472136">Crux'i rakenduste vanad versioonid ei avane Linuxi seadmetes enam pärast 2022. aasta detsembrit. Võite kontrollida, kas saadaval on uus versioon.</translation>
 <translation id="8634348081024879304">Te ei saa enam Google Payga virtuaalkaarti kasutada. <ph name="BEGIN_LINK"/>Lisateave virtuaalkaartide kohta<ph name="END_LINK"/></translation>
 <translation id="8634703204743010992">ChromeOS-i virtuaalne klaviatuur</translation>
 <translation id="8635399646025169806">Kas säilitada vahelehegrupid?</translation>
@@ -9937,7 +9937,7 @@ Hoidke oma võtmefail kindlas kohas. Teil läheb seda oma laiendi uute versiooni
 <translation id="8642577642520207435">Rakenduse <ph name="APP_NAME"/> kaameraluba</translation>
 <translation id="8642900771896232685">2 sekundit</translation>
 <translation id="8642947597466641025">Saate teksti suurendada</translation>
-<translation id="6529597483902964581"><ph name="FILE_NAME"/> võib olla ohtlik. Kas saata skannimiseks Brave'i täiustatud kaitse programmile?</translation>
+<translation id="6529597483902964581"><ph name="FILE_NAME"/> võib olla ohtlik. Kas saata skannimiseks Crux'i täiustatud kaitse programmile?</translation>
 <translation id="864423554496711319">Teie kontole salvestatud seadmed</translation>
 <translation id="8644655801811752511">Seda turvavõtit ei saa lähtestada. Proovige võti lähtestada kohe pärast sisestamist.</translation>
 <translation id="8645354835496065562">Luba ka edaspidi juurdepääs anduritele</translation>
@@ -9968,7 +9968,7 @@ Hoidke oma võtmefail kindlas kohas. Teil läheb seda oma laiendi uute versiooni
 <translation id="8662671328352114214"><ph name="TYPE"/>-võrguga liitumine</translation>
 <translation id="8662795692588422978">Inimesed</translation>
 <translation id="8662911384982557515">Määrake avaleheks <ph name="HOME_PAGE"/></translation>
-<translation id="8662978096466608964">Brave ei saa taustapilti määrata.</translation>
+<translation id="8662978096466608964">Crux ei saa taustapilti määrata.</translation>
 <translation id="8663099077749055505">Blokeeri alati mitu automaatset allalaadimist hosti <ph name="HOST"/> korral</translation>
 <translation id="8664389313780386848">Vaata lehekülje lähtekoodi</translation>
 <translation id="8665110742939124773">Sisestasite vale pääsukoodi. Proovige uuesti.</translation>
@@ -9996,7 +9996,7 @@ Hoidke oma võtmefail kindlas kohas. Teil läheb seda oma laiendi uute versiooni
 <translation id="8678538439778360739">Andmed on kuupäeval <ph name="TIME"/> krüpteeritud teie sünkroonimisparooliga. See ei hõlma Google Pay makseviise ega aadresse.</translation>
 <translation id="8678933587484842200">Kuidas soovite selle rakenduse käivitada?</translation>
 <translation id="8679054765393461130">Renderdusvõrgu valikuloend käivitab WiFi sagedase skannimise; see võib mõjutada teie WiFi-võrgu toimivust.</translation>
-<translation id="4251909665067750757">Logige sisse, et teie järjehoidjad, ajalugu, paroolid ja muud seaded oleksid kõikides seadmetes saadaval. Teid logitakse ka automaatselt sisse Brave'i teenustesse.</translation>
+<translation id="4251909665067750757">Logige sisse, et teie järjehoidjad, ajalugu, paroolid ja muud seaded oleksid kõikides seadmetes saadaval. Teid logitakse ka automaatselt sisse Crux'i teenustesse.</translation>
 <translation id="8681886425883659911">Reklaamid on blokeeritud saitidel, mis teadaolevalt kuvavad sekkuvaid või eksitavaid reklaame</translation>
 <translation id="8682730193597992579"><ph name="PRINTER_NAME"/> on juba ühendatud</translation>
 <translation id="8683720831806477407">Värskendaja ulatus</translation>
@@ -10259,7 +10259,7 @@ See võib hõlmata teavet installitud tarkvara, failide, teie brauseri, seadme o
 <translation id="8877448029301136595">[emakataloog]</translation>
 <translation id="8879284080359814990">&amp;Kuva vahelehena</translation>
 <translation id="8879921471468674457">Jäta sisselogimisandmed meelde</translation>
-<translation id="1470846537074844955">Sellelt lehelt otsimine Brave'iga …</translation>
+<translation id="1470846537074844955">Sellelt lehelt otsimine Crux'iga …</translation>
 <translation id="8880054210564666174">Kontaktide loendit ei õnnestu alla laadida. Kontrollige võrguühendust ja <ph name="LINK_BEGIN"/>proovige uuesti<ph name="LINK_END"/>.</translation>
 <translation id="8881020143150461183">Proovige uuesti. Tehnilise toe saamiseks võtke ühendust operaatoriga <ph name="CARRIER_NAME"/>.</translation>
 <translation id="8881641623099832249">See konto ei saa Geminit kasutada</translation>
@@ -10362,7 +10362,7 @@ See võib hõlmata teavet installitud tarkvara, failide, teie brauseri, seadme o
 <translation id="8963117664422609631">Saidi seadete avamine</translation>
 <translation id="8964927371396953727">Kinnitage oma isik, et oma kontol <ph name="ACCOUNT_EMAIL"/> paroole kasutada ja salvestada</translation>
 <translation id="8965037249707889821">Sisestage vana parool</translation>
-<translation id="3683930175091707015">Kas arendate laiendusi? Sellega, <ph name="BEGIN_LINK"/>mis on uut<ph name="END_LINK"/>, aitab kursis püsida Brave'i laienduste arendajate dokumentatsioon.</translation>
+<translation id="3683930175091707015">Kas arendate laiendusi? Sellega, <ph name="BEGIN_LINK"/>mis on uut<ph name="END_LINK"/>, aitab kursis püsida Crux'i laienduste arendajate dokumentatsioon.</translation>
 <translation id="8967427617812342790">Lisa lugemisloendisse</translation>
 <translation id="8968527460726243404">ChromeOS-i süsteemi pildikirjutaja</translation>
 <translation id="8968766641738584599">Salvesta kaart</translation>
@@ -10441,7 +10441,7 @@ See võib hõlmata teavet installitud tarkvara, failide, teie brauseri, seadme o
 <translation id="9011393886518328654">Väljalaskemärkmed</translation>
 <translation id="9012013036616593083">Gemini ei ole praegu saadaval. Proovige hiljem uuesti.</translation>
 <translation id="9012122671773859802">Liiguta ekraanikuva pidevalt hiirekursori liikumise järgi</translation>
-<translation id="9012585441087414258">Kaitseb teadaolevalt ohtlike veebisaitide, allalaadimiste ja laienduste vastu. Kui leht teeb midagi kahtlast, saadetakse URL-id ja lehe sisu osad teenusele Brave'i ohutu sirvimine.</translation>
+<translation id="9012585441087414258">Kaitseb teadaolevalt ohtlike veebisaitide, allalaadimiste ja laienduste vastu. Kui leht teeb midagi kahtlast, saadetakse URL-id ja lehe sisu osad teenusele Crux'i ohutu sirvimine.</translation>
 <translation id="9014206344398081366">ChromeVoxi õpetused</translation>
 <translation id="9014674417732091912">Teisaldatud reale <ph name="ROW_NUMBER"/></translation>
 <translation id="9015111999662965458">Seadme ohutu kasutamise tagamiseks võib teie organisatsioonil olla vaja näha teavet seadme operatsioonisüsteemi, brauseri, seadete ning seadmesse installitud tarkvara kohta.</translation>
@@ -10485,7 +10485,7 @@ See võib hõlmata teavet installitud tarkvara, failide, teie brauseri, seadme o
 <translation id="9042827002460091668">Kontrollige internetiühendust ja proovige uuesti</translation>
 <translation id="9042893549633094279">Privaatsus ja turvalisus</translation>
 <translation id="9043264199499366189">Tellige ChromeOS Flexi süsteemisündmused</translation>
-<translation id="41663655423711542">Võtke ühendust Brave’i puuetega inimeste tugitiimiga</translation>
+<translation id="41663655423711542">Võtke ühendust Crux’i puuetega inimeste tugitiimiga</translation>
 <translation id="9044646465488564462">Võrguga ühenduse loomine ebaõnnestus: <ph name="DETAILS"/></translation>
 <translation id="9045160989383249058">Lugemisloend teisaldati külgpaneelile. Proovige seda siin.</translation>
 <translation id="9048745018038487540">Vali kõik fondid</translation>
@@ -10571,7 +10571,7 @@ See võib hõlmata teavet installitud tarkvara, failide, teie brauseri, seadme o
 <translation id="9110739391922513676">Failide avamiseks seadistage Microsoft 365</translation>
 <translation id="9111102763498581341">Ava lukk</translation>
 <translation id="9111330022786356709">Hiirenuppude lisamine või nende asukoha leidmine</translation>
-<translation id="9111519254489533373">Brave'i ohutu sirvimise seadete avamine</translation>
+<translation id="9111519254489533373">Crux'i ohutu sirvimise seadete avamine</translation>
 <translation id="9111668656364922873">Tere tulemast teie uuele profiilile!</translation>
 <translation id="9112517757103905964">Teie organisatsioon soovitab selle faili kustutada, sest see sisaldab tundlikku sisu</translation>
 <translation id="9112748030372401671">Taustapildi muutmine</translation>
@@ -10619,7 +10619,7 @@ See võib hõlmata teavet installitud tarkvara, failide, teie brauseri, seadme o
 <translation id="9148058034647219655">Välju</translation>
 <translation id="9148126808321036104">Logige uuesti sisse</translation>
 <translation id="9148963623915467028">Sellel saidil on juurdepääs teie asukohale.</translation>
-<translation id="8612843065211540810">Küsige Brave'ilt selle lehe kohta</translation>
+<translation id="8612843065211540810">Küsige Crux'ilt selle lehe kohta</translation>
 <translation id="9149866541089851383">Muuda...</translation>
 <translation id="9150045010208374699">Kaamera kasutamine</translation>
 <translation id="9150079578948279438">Profiili ei saanud eemaldada. Proovige uuesti või võtke tehnilise toe saamiseks ühendust operaatoriga.</translation>
@@ -10638,7 +10638,7 @@ See võib hõlmata teavet installitud tarkvara, failide, teie brauseri, seadme o
     <ph name="BEGIN_LIST"/>
       <ph name="LIST_ITEM"/>Kontrollige võrgukaableid, modemit ja ruuterit
       <ph name="LIST_ITEM"/>Looge uuesti ühendus WiFi-ga
-      <ph name="LIST_ITEM"/>Käitage Brave'i ühenduvuse diagnostika
+      <ph name="LIST_ITEM"/>Käitage Crux'i ühenduvuse diagnostika
     <ph name="END_LIST"/></translation>
 <translation id="9161172953291434881">Kas usaldate sellele saidile oma andmeid?</translation>
 <translation id="9165856803582999927">Skannige see QR-kood selle seadme kaameraga, milles soovite rakenduse <ph name="APP_NAME"/> jaoks pääsukoodi luua ja salvestada</translation>
@@ -10664,13 +10664,13 @@ See võib hõlmata teavet installitud tarkvara, failide, teie brauseri, seadme o
 <translation id="9179524979050048593">Kasutajanimi sisselogimiskuval</translation>
 <translation id="9180380851667544951">Sait saab jagada teie ekraanikuva</translation>
 <translation id="9180847522826713506">Oma parooli vaatamiseks või selle kohta märkme lisamiseks klõpsake võtmeikoonil</translation>
-<translation id="9183302530794969518">Brave'i dokumendid</translation>
+<translation id="9183302530794969518">Crux'i dokumendid</translation>
 <translation id="918352324374649435">{COUNT,plural, =1{Rakendus}other{# rakendust}}</translation>
 <translation id="9185698642371842814">Küsige AI-režiimis</translation>
 <translation id="9186743636216815027">{NUM_APPS,plural,offset:2 =1{Teie administraator saab rakenduse <ph name="APP0_NAME"/> abil jäädvustada teie ekraani. Teid ei teavitata, kui salvestamine algab.}=2{Teie administraator saab rakenduste <ph name="APP0_NAME"/> ja <ph name="APP1_NAME"/> abil jäädvustada teie ekraani. Teid ei teavitata, kui salvestamine algab.}=3{Teie administraator saab rakenduste <ph name="APP0_NAME"/> ja <ph name="APP1_NAME"/> ning veel 1 rakenduse abil salvestada teie ekraani. Teid ei teavitata, kui salvestamine algab.}other{Teie administraator saab rakenduste <ph name="APP0_NAME"/> ja <ph name="APP1_NAME"/> ning veel # rakenduse abil salvestada teie ekraani. Teid ei teavitata, kui salvestamine algab.}}</translation>
 <translation id="9187967020623675250">Klahvid ei ühti. Vajutage mis tahes klahvi, et <ph name="RESPONSE"/>.</translation>
 <translation id="9192019773545828776">Esitatakse suulist tagasisidet, et saaksite seadet kasutada ilma ekraanikuva vaatamata. Braille'i teel tagasiside on saadaval ühendatud seadme puhul. ChromeVoxi sisse- ja väljalülitamiseks vajutage klahvikombinatsiooni Ctrl + Alt + Z. Navigeerimiseks kasutage klahvikombinatsiooni Otsing + vasaknool või paremnool. Valimiseks (aktiveerimiseks) kasutage klahvikombinatsiooni Otsing + tühik.</translation>
-<translation id="6436745840109002184">Kui teie organisatsiooni piirab Brave'i kontole salvestamist, ei saa te vahelehegruppe jagada ega nendega liituda</translation>
+<translation id="6436745840109002184">Kui teie organisatsiooni piirab Crux'i kontole salvestamist, ei saa te vahelehegruppe jagada ega nendega liituda</translation>
 <translation id="9197456336762295195">Skannige see QR-kood selle seadme kaameraga, milles on teie google.com-i pääsuvõti</translation>
 <translation id="919840898042157087">Staatiline liikumine</translation>
 <translation id="9199503643457729322">Klõpsake privaatsusjuhendist väljumiseks.</translation>
@@ -10750,9 +10750,9 @@ See võib hõlmata teavet installitud tarkvara, failide, teie brauseri, seadme o
 <translation id="961856697154696964">Sirvimisandmete kustutamine</translation>
 <translation id="962802172452141067">Järjehoidjate kausta puu</translation>
 <translation id="963000966785016697">Otsi pilti teenusega <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
-<translation id="964286338916298286">IT-administraator on keelanud teie seadmes Brave'i lisad.</translation>
+<translation id="964286338916298286">IT-administraator on keelanud teie seadmes Crux'i lisad.</translation>
 <translation id="964790508619473209">Ekraani paigutus</translation>
-<translation id="1959581454088301212">Küsige Brave'ilt eelmise vahelehe kohta: <ph name="TAB_TITLE"/></translation>
+<translation id="1959581454088301212">Küsige Crux'ilt eelmise vahelehe kohta: <ph name="TAB_TITLE"/></translation>
 <translation id="2319987523713598165">Crux Casti probleemist teavitamine</translation>
 <translation id="966588271015727539">Valige Bluetoothiga Braille' ekraan</translation>
 <translation id="96756691973639907">Rohkem toiminguid: <ph name="MODULE_NAME"/></translation>
@@ -10796,7 +10796,7 @@ See võib hõlmata teavet installitud tarkvara, failide, teie brauseri, seadme o
 <translation id="995755448277384931">IBAN-i lisamine</translation>
 <translation id="996250603853062861">Turvalise ühenduse loomine...</translation>
 <translation id="997143476478634194">Saidid järgivad automaatselt seda seadet, kui neid külastate. Saidid saadavad tavaliselt märguandeid, et teavitada teid olulistest uudistest või vestlussõnumitest.</translation>
-<translation id="3285581355655524751">WiFi sünkroonimise kasutamiseks lülitage sisse <ph name="LINK1_BEGIN"/>Brave'i sünkroonimine<ph name="LINK1_END"/>. <ph name="LINK2_BEGIN"/>Lisateave<ph name="LINK2_END"/></translation>
+<translation id="6403455764917686926">WiFi sünkroonimise kasutamiseks lülitage sisse <ph name="LINK1_BEGIN"/>Crux'i sünkroonimine<ph name="LINK1_END"/>. <ph name="LINK2_BEGIN"/>Lisateave<ph name="LINK2_END"/></translation>
 <translation id="998347228911661591">Sünkroonige oma vahelehegrupid</translation>
 <translation id="998747458861718449">I&amp;nspekteeri</translation>
 <translation id="998852291477823323">Seadistatud eeskirjad ei lubanud toimingut.</translation>

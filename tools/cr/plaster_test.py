@@ -22,7 +22,7 @@ import plaster
 import repository
 import terminal
 
-from test.fake_chromium_repo import BRAVE_ROOT_FROM_FILE, FakeChromiumRepo
+from test.fake_chromium_repo import CRUX_ROOT_FROM_FILE, FakeChromiumRepo
 
 
 def _forget_loaded_repositories(test: unittest.TestCase) -> None:
@@ -71,7 +71,7 @@ class PlasterTest(unittest.TestCase):
                     repo_path=self.fake_chromium_src.chromium,
                 )
 
-                # Copy the .yaml file to the fake Brave rewrite path.
+                # Copy the .yaml file to the fake Crux rewrite path.
                 rewrite_path = plaster.PLASTER_FILES_PATH / yaml_file.name
                 rewrite_path.parent.mkdir(parents=True, exist_ok=True)
                 rewrite_path.write_text(yaml_file.read_text())
@@ -149,7 +149,7 @@ class PlasterTest(unittest.TestCase):
                 ).read_bytes()
             ).hexdigest(),
         )
-        # PatchinfoBuilder normalizes plaster path to be relative to brave root.
+        # PatchinfoBuilder normalizes plaster path to be relative to crux root.
         self.assertEqual(
             patchinfo_from_disk['plaster']['path'], str(patchinfo.plaster_file)
         )
@@ -408,8 +408,8 @@ class PlasterTest(unittest.TestCase):
             'substitutions:\n'
             '  - description: Duplicate pattern key\n'
             "    pattern: 'Chromium'\n"
-            "    pattern: 'Brave'\n"
-            "    replace: 'Brave'\n"
+            "    pattern: 'Crux'\n"
+            "    replace: 'Crux'\n"
         )
 
         plaster_file = plaster.PlasterFile(plaster_path)
@@ -443,7 +443,7 @@ class PlasterTest(unittest.TestCase):
             'substitutions:\n'
             '  - description: Typo in key name\n'
             "    pattern: 'Chromium'\n"
-            "    replacement: 'Brave'\n"
+            "    replacement: 'Crux'\n"
         )
 
         plaster_file = plaster.PlasterFile(plaster_path)
@@ -455,7 +455,7 @@ class PlasterTest(unittest.TestCase):
 
     def test_check_success_multiple_up_to_date(self):
         """Test plaster check succeeds for 3 up-to-date plaster files."""
-        # Create 3 source files in chromium and matching .yaml in brave/rewrite
+        # Create 3 source files in chromium and matching .yaml in crux/rewrite
         files = [
             ('chrome/common/extensions/api/test_file1.idl', 'foo1', 'bar1'),
             ('chrome/common/extensions/api/test_file2.idl', 'foo2', 'bar2'),
@@ -499,7 +499,7 @@ class PlasterTest(unittest.TestCase):
 
     def test_check_fails_when_yaml_changed(self):
         """Test plaster check fails when there's a mismatch."""
-        # Create 3 source files in chromium and matching .yaml in brave/rewrite
+        # Create 3 source files in chromium and matching .yaml in crux/rewrite
         files = [
             ('chrome/common/extensions/api/test_file1.idl', 'foo1', 'bar1'),
             ('chrome/common/extensions/api/test_file2.idl', 'foo2', 'bar2'),
@@ -579,7 +579,7 @@ class PlasterTest(unittest.TestCase):
             - description: Test multiple flags in array work
               regex:
                 re_pattern: 'chromium'
-                replace: 'Brave'
+                replace: 'Crux'
                 re_flags: ['IGNORECASE', 'MULTILINE']
         ''')
 
@@ -590,7 +590,7 @@ class PlasterTest(unittest.TestCase):
         result = (
             self.fake_chromium_src.chromium / test_file_chromium
         ).read_text()
-        self.assertEqual(result, 'Content with Brave word.')
+        self.assertEqual(result, 'Content with Crux word.')
 
     def test_regex_flags_invalid_cases_fail(self):
         """Test that invalid regex flags (nonexistent, lowercase, etc.) raise
@@ -629,7 +629,7 @@ class PlasterTest(unittest.TestCase):
                     - description: Test invalid flag rejection
                       regex:
                         re_pattern: 'Chromium'
-                        replace: 'Brave'
+                        replace: 'Crux'
                         re_flags: ['{invalid_flag}']
                 ''')
 
@@ -668,7 +668,7 @@ class PlasterTest(unittest.TestCase):
             - description: Test empty flags list
               regex:
                 re_pattern: 'chromium'
-                replace: 'Brave'
+                replace: 'Crux'
                 re_flags: []
         ''')
 
@@ -679,7 +679,7 @@ class PlasterTest(unittest.TestCase):
         result = (
             self.fake_chromium_src.chromium / test_file_chromium
         ).read_text()
-        self.assertEqual(result, 'Content with CHROMIUM and Brave words.')
+        self.assertEqual(result, 'Content with CHROMIUM and Crux words.')
 
     def test_invalid_regex_fails(self):
         """Test that invalid regex patterns raise PlasterApplyError."""
@@ -718,7 +718,7 @@ class PlasterTest(unittest.TestCase):
                     - description: Test invalid regex rejection
                       regex:
                         re_pattern: '{invalid_pattern}'
-                        replace: 'Brave'
+                        replace: 'Crux'
                 ''')
 
                 plaster_file = plaster.PlasterFile(plaster_path)
@@ -817,7 +817,7 @@ class PlasterTest(unittest.TestCase):
             - description: Replace exact pattern
               regex:
                 pattern: 'Chromium++'
-                replace: 'Brave++'
+                replace: 'Crux++'
         ''')
 
         # Apply the plaster file
@@ -829,7 +829,7 @@ class PlasterTest(unittest.TestCase):
             self.fake_chromium_src.chromium / test_file_chromium
         ).read_text()
         self.assertEqual(
-            result, 'Initial content with Chromium and Brave++ text.'
+            result, 'Initial content with Chromium and Crux++ text.'
         )
 
     def test_re_pattern_regex_match_works(self):
@@ -856,7 +856,7 @@ class PlasterTest(unittest.TestCase):
             - description: Replace regex pattern
               regex:
                 re_pattern: 'Chromium\\w+'
-                replace: 'Brave'
+                replace: 'Crux'
               count: 2
         ''')
 
@@ -868,7 +868,7 @@ class PlasterTest(unittest.TestCase):
         result = (
             self.fake_chromium_src.chromium / test_file_chromium
         ).read_text()
-        self.assertEqual(result, 'Initial content with Brave and Brave text.')
+        self.assertEqual(result, 'Initial content with Crux and Crux text.')
 
     def test_pattern_vs_re_pattern_behavior_difference(self):
         """
@@ -966,7 +966,7 @@ class PlasterTest(unittest.TestCase):
             - description: Test count mismatch
               regex:
                 re_pattern: 'Chromium'
-                replace: 'Brave'
+                replace: 'Crux'
               count: 2
         ''')
 
@@ -1004,7 +1004,7 @@ class PlasterTest(unittest.TestCase):
             - description: Test default count with 1 match
               regex:
                 re_pattern: 'Chromium'
-                replace: 'Brave'
+                replace: 'Crux'
         ''')
 
         # Should succeed because there's exactly 1 match (matches default)
@@ -1014,7 +1014,7 @@ class PlasterTest(unittest.TestCase):
         result_correct = (
             self.fake_chromium_src.chromium / test_file_correct
         ).read_text()
-        self.assertEqual(result_correct, 'Content with single Brave word.')
+        self.assertEqual(result_correct, 'Content with single Crux word.')
 
         # Test case 2: Incorrect - 2 matches (should fail)
         test_file_incorrect = Path(
@@ -1040,7 +1040,7 @@ class PlasterTest(unittest.TestCase):
             - description: Test default count with 2 matches
               regex:
                 re_pattern: 'Chromium'
-                replace: 'Brave'
+                replace: 'Crux'
         ''')
 
         # Should fail because there are 2 matches but default expects 1
@@ -1084,7 +1084,7 @@ class PlasterTest(unittest.TestCase):
             - description: Test count 0 replaces all
               regex:
                 re_pattern: 'Chromium'
-                replace: 'Brave'
+                replace: 'Crux'
               count: 0
         ''')
 
@@ -1097,7 +1097,7 @@ class PlasterTest(unittest.TestCase):
             self.fake_chromium_src.chromium / test_file_chromium
         ).read_text()
         self.assertEqual(
-            result, 'Brave content with Brave and more Brave text.'
+            result, 'Crux content with Crux and more Crux text.'
         )
 
     def test_count_zero_no_match_fails(self):
@@ -1173,7 +1173,7 @@ class PlasterTest(unittest.TestCase):
             - description: Replace single Chromium
               regex:
                 re_pattern: 'Chromium'
-                replace: 'Brave'
+                replace: 'Crux'
               count: 1
             - description: Replace all browsers
               regex:
@@ -1193,7 +1193,7 @@ class PlasterTest(unittest.TestCase):
         ).read_text()
         self.assertEqual(
             result,
-            'Brave application and Firefox application and Safari application.',
+            'Crux application and Firefox application and Safari application.',
         )
 
     def _setup_applied_plaster(
@@ -1210,10 +1210,10 @@ class PlasterTest(unittest.TestCase):
         plaster_path.parent.mkdir(parents=True, exist_ok=True)
         plaster_path.write_text('''
           substitutions:
-            - description: Replace Chromium with Brave
+            - description: Replace Chromium with Crux
               regex:
                 re_pattern: 'Chromium'
-                replace: 'Brave'
+                replace: 'Crux'
         ''')
         plaster_file = plaster.PlasterFile(plaster_path)
         plaster_file.apply()
@@ -1237,7 +1237,7 @@ class PlasterTest(unittest.TestCase):
         )
         source_path = self.fake_chromium_src.chromium / test_file
         later = source_path.stat().st_mtime + 10
-        source_path.write_text('Tampered Brave content.')
+        source_path.write_text('Tampered Crux content.')
         os.utime(source_path, (later, later))
         self.assertTrue(plaster_file.needs_apply())
 
@@ -1254,7 +1254,7 @@ class PlasterTest(unittest.TestCase):
           substitutions:
             - description: A different rule
               regex:
-                re_pattern: 'Brave'
+                re_pattern: 'Crux'
                 replace: 'Lion'
         ''')
         os.utime(plaster_file.path, (later, later))
@@ -1542,9 +1542,9 @@ class RewriterFormsTest(unittest.TestCase):
             '  - description: explicit regex op\n'
             '    regex:\n'
             "      re_pattern: 'Chromium'\n"
-            "      replace: 'Brave'\n",
+            "      replace: 'Crux'\n",
         )
-        self.assertEqual(result, 'A Brave thing.')
+        self.assertEqual(result, 'A Crux thing.')
 
     def test_regex_op_honours_flags(self):
         result = self._apply(
@@ -1567,7 +1567,7 @@ class RewriterFormsTest(unittest.TestCase):
             'substitutions:\n'
             '  - description: legacy bare regex\n'
             "    re_pattern: 'Chromium'\n"
-            "    replace: 'Brave'\n",
+            "    replace: 'Crux'\n",
             'Unrecognised substitution key',
         )
 
@@ -1855,15 +1855,15 @@ class RewriterFormsTest(unittest.TestCase):
             'friend.h',
             'class C {\n public:\n  void Foo();\n private:\n  int x_;\n};\n',
             'substitutions:\n'
-            '  - description: friend the Brave subclass\n'
+            '  - description: friend the Crux subclass\n'
             '    add_friend:\n'
             '      class_name: C\n'
-            '      friend_type: class BraveC\n',
+            '      friend_type: class CruxC\n',
         )
         self.assertEqual(
             result,
             'class C {\n public:\n  void Foo();\n'
-            ' private:\n  friend class BraveC;\n  int x_;\n};\n',
+            ' private:\n  friend class CruxC;\n  int x_;\n};\n',
         )
 
     def test_add_friend_inserts_into_first_private_section_only(self):
@@ -1875,15 +1875,15 @@ class RewriterFormsTest(unittest.TestCase):
             ' private:\n  int x_;\n'
             ' private:\n  int y_;\n};\n',
             'substitutions:\n'
-            '  - description: friend the Brave subclass\n'
+            '  - description: friend the Crux subclass\n'
             '    add_friend:\n'
             '      class_name: C\n'
-            '      friend_type: class BraveC\n',
+            '      friend_type: class CruxC\n',
         )
         self.assertEqual(
             result,
             'class C {\n public:\n  void Foo();\n'
-            ' private:\n  friend class BraveC;\n  int x_;\n'
+            ' private:\n  friend class CruxC;\n  int x_;\n'
             ' private:\n  int y_;\n};\n',
         )
 
@@ -1896,17 +1896,17 @@ class RewriterFormsTest(unittest.TestCase):
             ' private:\n  int x_;\n'
             ' private:\n  int y_;\n};\n',
             'substitutions:\n'
-            '  - description: friend the Brave subclass and its test\n'
+            '  - description: friend the Crux subclass and its test\n'
             '    add_friend:\n'
             '      class_name: C\n'
             '      friend_type:\n'
-            '        - class BraveC\n'
-            '        - class BraveCTest\n',
+            '        - class CruxC\n'
+            '        - class CruxCTest\n',
         )
         self.assertEqual(
             result,
             'class C {\n public:\n  void Foo();\n'
-            ' private:\n  friend class BraveC;\n  friend class BraveCTest;\n'
+            ' private:\n  friend class CruxC;\n  friend class CruxCTest;\n'
             '  int x_;\n private:\n  int y_;\n};\n',
         )
 
@@ -1919,14 +1919,14 @@ class RewriterFormsTest(unittest.TestCase):
             'class Foo {\n private:\n  int x_;\n'
             '  class Bar {\n   private:\n    int y_;\n  };\n};\n',
             'substitutions:\n'
-            '  - description: friend the Brave subclass of the outer class\n'
+            '  - description: friend the Crux subclass of the outer class\n'
             '    add_friend:\n'
             '      class_name: Foo\n'
-            '      friend_type: class BraveFoo\n',
+            '      friend_type: class CruxFoo\n',
         )
         self.assertEqual(
             result,
-            'class Foo {\n private:\n  friend class BraveFoo;\n'
+            'class Foo {\n private:\n  friend class CruxFoo;\n'
             '  int x_;\n'
             '  class Bar {\n   private:\n    int y_;\n  };\n};\n',
         )
@@ -1941,16 +1941,16 @@ class RewriterFormsTest(unittest.TestCase):
             '  class Bar {\n   private:\n    int y_;\n  };\n'
             ' private:\n  int x_;\n};\n',
             'substitutions:\n'
-            '  - description: friend the Brave subclass of the outer class\n'
+            '  - description: friend the Crux subclass of the outer class\n'
             '    add_friend:\n'
             '      class_name: Foo\n'
-            '      friend_type: class BraveFoo\n',
+            '      friend_type: class CruxFoo\n',
         )
         self.assertEqual(
             result,
             'class Foo {\n public:\n'
             '  class Bar {\n   private:\n    int y_;\n  };\n'
-            ' private:\n  friend class BraveFoo;\n  int x_;\n};\n',
+            ' private:\n  friend class CruxFoo;\n  int x_;\n};\n',
         )
 
     def test_add_friend_bare_name_does_not_match_out_of_line_nested_class(self):
@@ -1973,10 +1973,10 @@ class RewriterFormsTest(unittest.TestCase):
                 '  int x_;\n'
                 '};\n',
                 'substitutions:\n'
-                '  - description: friend the Brave subclass\n'
+                '  - description: friend the Crux subclass\n'
                 '    add_friend:\n'
                 '      class_name: Inner\n'
-                '      friend_type: class BraveInner\n',
+                '      friend_type: class CruxInner\n',
             )
         self.assertIn(
             'Unexpected number of matches (0 vs 1)', str(ctx.exception)
@@ -2001,10 +2001,10 @@ class RewriterFormsTest(unittest.TestCase):
             '  int x_;\n'
             '};\n',
             'substitutions:\n'
-            '  - description: friend the Brave subclass of the nested class\n'
+            '  - description: friend the Crux subclass of the nested class\n'
             '    add_friend:\n'
             '      class_name: Outer::Inner\n'
-            '      friend_type: class BraveInner\n',
+            '      friend_type: class CruxInner\n',
         )
         self.assertEqual(
             result,
@@ -2018,7 +2018,7 @@ class RewriterFormsTest(unittest.TestCase):
             '  void Foo();\n'
             '\n'
             ' private:\n'
-            '  friend class BraveInner;\n'
+            '  friend class CruxInner;\n'
             '  int x_;\n'
             '};\n',
         )
@@ -2043,13 +2043,13 @@ class RewriterFormsTest(unittest.TestCase):
             '  - description: friend the top-level class only\n'
             '    add_friend:\n'
             '      class_name: Inner\n'
-            '      friend_type: class BraveInner\n',
+            '      friend_type: class CruxInner\n',
         )
         self.assertEqual(
             result,
             'class Inner {\n'
             ' private:\n'
-            '  friend class BraveInner;\n'
+            '  friend class CruxInner;\n'
             '  int unrelated_;\n'
             '};\n'
             '\n'
@@ -2068,7 +2068,7 @@ class RewriterFormsTest(unittest.TestCase):
                 '  - description: no private section to insert into\n'
                 '    add_friend:\n'
                 '      class_name: C\n'
-                '      friend_type: class BraveC\n',
+                '      friend_type: class CruxC\n',
             )
 
     def test_add_friend_unknown_arg_rejected(self):
@@ -2077,7 +2077,7 @@ class RewriterFormsTest(unittest.TestCase):
             '  - description: typo arg\n'
             '    add_friend:\n'
             '      class_name: C\n'
-            '      freind: class BraveC\n',
+            '      freind: class CruxC\n',
             'Unrecognised add_friend arg',
         )
 
@@ -2090,17 +2090,17 @@ class RewriterFormsTest(unittest.TestCase):
             'friends.h',
             'class C {\n public:\n  void Foo();\n private:\n  int x_;\n};\n',
             'substitutions:\n'
-            '  - description: friend the Brave subclass and its test\n'
+            '  - description: friend the Crux subclass and its test\n'
             '    add_friend:\n'
             '      class_name: C\n'
             '      friend_type:\n'
-            '        - class BraveC\n'
-            '        - class BraveCTest\n',
+            '        - class CruxC\n'
+            '        - class CruxCTest\n',
         )
         self.assertEqual(
             result,
             'class C {\n public:\n  void Foo();\n'
-            ' private:\n  friend class BraveC;\n  friend class BraveCTest;\n'
+            ' private:\n  friend class CruxC;\n  friend class CruxCTest;\n'
             '  int x_;\n};\n',
         )
 
@@ -2116,8 +2116,8 @@ class RewriterFormsTest(unittest.TestCase):
                 '    add_friend:\n'
                 '      class_name: C\n'
                 '      friend_type:\n'
-                '        - class BraveC\n'
-                '        - class BraveCTest\n',
+                '        - class CruxC\n'
+                '        - class CruxCTest\n',
             )
 
     def test_add_friend_friend_type_must_be_string_or_list(self):
@@ -2145,7 +2145,7 @@ class RewriterFormsTest(unittest.TestCase):
             'substitutions:\n'
             '  - description: missing class\n'
             '    add_friend:\n'
-            '      friend_type: class BraveC\n',
+            '      friend_type: class CruxC\n',
             'add_friend requires arg',
         )
 
@@ -2156,7 +2156,7 @@ class RewriterFormsTest(unittest.TestCase):
             'final.h',
             'class C final : public Base {\n};\n',
             'substitutions:\n'
-            '  - description: drop final so Brave can subclass\n'
+            '  - description: drop final so Crux can subclass\n'
             '    drop_final:\n'
             '      class_name: C\n',
         )
@@ -2188,7 +2188,7 @@ class RewriterFormsTest(unittest.TestCase):
             'guard.cc',
             'void C::Foo() {\n  Upstream();\n}\n',
             'substitutions:\n'
-            '  - description: skip upstream when Brave has it disabled\n'
+            '  - description: skip upstream when Crux has it disabled\n'
             '    preempt_function_impl:\n'
             '      function_name: C::Foo\n'
             "      return_if: '!Enabled()'\n",
@@ -2234,7 +2234,7 @@ class RewriterFormsTest(unittest.TestCase):
             '      function_name: CreateHorizontalTabStripRegionView\n'
             '      code: |-\n'
             '        if (!Enabled()) {\n'
-            '          return std::make_unique<Brave>(browser_view);\n'
+            '          return std::make_unique<Crux>(browser_view);\n'
             '        }\n',
         )
         self.assertEqual(
@@ -2242,7 +2242,7 @@ class RewriterFormsTest(unittest.TestCase):
             source.replace(
                 '{\n  return std::make_unique<Old>',
                 '{\n  if (!Enabled()) {\n'
-                '    return std::make_unique<Brave>(browser_view);\n  }\n'
+                '    return std::make_unique<Crux>(browser_view);\n  }\n'
                 '  return std::make_unique<Old>',
             ),
         )
@@ -2303,7 +2303,7 @@ class RewriterFormsTest(unittest.TestCase):
             'guard_value.cc',
             'bool C::IsVisible() {\n  return real_;\n}\n',
             'substitutions:\n'
-            '  - description: force the answer for Brave\n'
+            '  - description: force the answer for Crux\n'
             '    preempt_function_impl:\n'
             '      function_name: C::IsVisible\n'
             "      return_if: 'true'\n"
@@ -2322,17 +2322,17 @@ class RewriterFormsTest(unittest.TestCase):
             'code.cc',
             'void C::Pin(int id) {\n  Upstream();\n}\n',
             'substitutions:\n'
-            '  - description: pin Brave actions before the upstream body\n'
+            '  - description: pin Crux actions before the upstream body\n'
             '    preempt_function_impl:\n'
             '      function_name: C::Pin\n'
             '      code: |-\n'
-            '        if (PinBraveAction(id)) {\n'
+            '        if (PinCruxAction(id)) {\n'
             '          return;\n'
             '        }\n',
         )
         self.assertEqual(
             result,
-            'void C::Pin(int id) {\n  if (PinBraveAction(id)) {\n'
+            'void C::Pin(int id) {\n  if (PinCruxAction(id)) {\n'
             '    return;\n  }\n  Upstream();\n}\n',
         )
 
@@ -2388,14 +2388,14 @@ class RewriterFormsTest(unittest.TestCase):
             'ctor.cc',
             'C::C() : x_(1) {\n  Init();\n}\n',
             'substitutions:\n'
-            '  - description: skip upstream init when Brave owns it\n'
+            '  - description: skip upstream init when Crux owns it\n'
             '    preempt_function_impl:\n'
             '      function_name: C::C\n'
-            "      return_if: 'BraveOwnsInit()'\n",
+            "      return_if: 'CruxOwnsInit()'\n",
         )
         self.assertEqual(
             result,
-            'C::C() : x_(1) {\n  if (BraveOwnsInit()) return;\n  Init();\n}\n',
+            'C::C() : x_(1) {\n  if (CruxOwnsInit()) return;\n  Init();\n}\n',
         )
 
     def test_preempt_function_impl_targets_named_function_only(self):
@@ -3291,7 +3291,7 @@ class RewriterFormsTest(unittest.TestCase):
             '    kMaxValue = kOverrideBackgroundColor,\n'
             '  };\n};\n',
             'substitutions:\n'
-            '  - description: add the Brave properties\n'
+            '  - description: add the Crux properties\n'
             '    add_enum_entries:\n'
             '      enum_name: Property\n'
             '      max_value: kMaxValue\n'
@@ -3346,9 +3346,9 @@ class RewriterFormsTest(unittest.TestCase):
         )
 
     def test_add_enum_entries_accepts_entries_carrying_values(self):
-        # components/permissions/request_type.h: the Brave entries include
+        # components/permissions/request_type.h: the Crux entries include
         # aliases of their own. The max value is re-pointed at the last entry
-        # added -- kBraveMaxValue, which its alias makes equal to kBraveCardano.
+        # added -- kCruxMaxValue, which its alias makes equal to kCruxCardano.
         result = self._apply(
             'enum_request_type.h',
             'enum class RequestType {\n'
@@ -3357,15 +3357,15 @@ class RewriterFormsTest(unittest.TestCase):
             '  kMaxValue = kWindowManagement,\n'
             '};\n',
             'substitutions:\n'
-            '  - description: append the Brave request types\n'
+            '  - description: append the Crux request types\n'
             '    add_enum_entries:\n'
             '      enum_name: RequestType\n'
             '      max_value: kMaxValue\n'
             '      entries:\n'
             '        - kWidevine\n'
-            '        - kBraveCardano\n'
-            '        - kBraveMinValue = kWidevine\n'
-            '        - kBraveMaxValue = kBraveCardano\n',
+            '        - kCruxCardano\n'
+            '        - kCruxMinValue = kWidevine\n'
+            '        - kCruxMaxValue = kCruxCardano\n',
         )
         self.assertEqual(
             result,
@@ -3373,10 +3373,10 @@ class RewriterFormsTest(unittest.TestCase):
             '  kStorageAccess,\n'
             '  kWindowManagement,\n'
             '  kWidevine,\n'
-            '  kBraveCardano,\n'
-            '  kBraveMinValue = kWidevine,\n'
-            '  kBraveMaxValue = kBraveCardano,\n'
-            '  kMaxValue = kBraveMaxValue,\n'
+            '  kCruxCardano,\n'
+            '  kCruxMinValue = kWidevine,\n'
+            '  kCruxMaxValue = kCruxCardano,\n'
+            '  kMaxValue = kCruxMaxValue,\n'
             '};\n',
         )
 
@@ -3472,20 +3472,20 @@ class RewriterFormsTest(unittest.TestCase):
             '  // NOTE(crbug.com/481255908): Remove the placeholder filter.\n'
             '};\n',
             'substitutions:\n'
-            '  - description: add the Brave origins\n'
+            '  - description: add the Crux origins\n'
             '    add_enum_entries:\n'
             '      enum_name: OriginFilter\n'
             '      entries:\n'
-            '        - kBraveSearch\n'
-            '        - kBraveTalk\n',
+            '        - kCruxSearch\n'
+            '        - kCruxTalk\n',
         )
         self.assertEqual(
             result,
             'enum class OriginFilter {\n'
             '  kPublic = 0,\n'
             '  kValidTestOriginForTesting,\n'
-            '  kBraveSearch,\n'
-            '  kBraveTalk,\n'
+            '  kCruxSearch,\n'
+            '  kCruxTalk,\n'
             '  // NOTE(crbug.com/481255908): Remove the placeholder filter.\n'
             '};\n',
         )
@@ -3674,16 +3674,16 @@ class RewriterFormsTest(unittest.TestCase):
             'append.cc',
             'void C::Foo() {\n  Upstream();\n}\n',
             'substitutions:\n'
-            '  - description: always run Brave code after the body\n'
+            '  - description: always run Crux code after the body\n'
             '    after_function_impl:\n'
             '      function_name: C::Foo\n'
             '      code: |-\n'
-            '        RecordBraveMetric();\n',
+            '        RecordCruxMetric();\n',
         )
         self.assertEqual(
             result,
             'void C::Foo() {\n  [&]() -> void {\n  Upstream();\n  }();\n'
-            '  RecordBraveMetric();\n}\n',
+            '  RecordCruxMetric();\n}\n',
         )
 
     def test_after_function_impl_captures_result(self):
@@ -3693,17 +3693,17 @@ class RewriterFormsTest(unittest.TestCase):
             'append_result.cc',
             'int C::Compute() {\n  return real_;\n}\n',
             'substitutions:\n'
-            '  - description: adjust the computed value for Brave\n'
+            '  - description: adjust the computed value for Crux\n'
             '    after_function_impl:\n'
             '      function_name: C::Compute\n'
             '      result_var: score\n'
             '      code: |-\n'
-            '        return BraveAdjust(score);\n',
+            '        return CruxAdjust(score);\n',
         )
         self.assertEqual(
             result,
             'int C::Compute() {\n  int score = [&]() -> int {\n'
-            '  return real_;\n  }();\n  return BraveAdjust(score);\n}\n',
+            '  return real_;\n  }();\n  return CruxAdjust(score);\n}\n',
         )
 
     def test_after_function_impl_reference_return_type(self):
@@ -3716,19 +3716,19 @@ class RewriterFormsTest(unittest.TestCase):
             'append_ref.cc',
             'const std::vector<int>& C::Items() const {\n  return items_;\n}\n',
             'substitutions:\n'
-            '  - description: let Brave filter the returned items\n'
+            '  - description: let Crux filter the returned items\n'
             '    after_function_impl:\n'
             '      function_name: C::Items\n'
             '      result_var: items\n'
             '      code: |-\n'
-            '        return BraveFilter(items);\n',
+            '        return CruxFilter(items);\n',
         )
         self.assertEqual(
             result,
             'const std::vector<int>& C::Items() const {\n'
             '  const std::vector<int>& items = [&]()'
             ' -> const std::vector<int>& {\n'
-            '  return items_;\n  }();\n  return BraveFilter(items);\n}\n',
+            '  return items_;\n  }();\n  return CruxFilter(items);\n}\n',
         )
 
     def test_after_function_impl_pointer_return_type(self):
@@ -3737,19 +3737,19 @@ class RewriterFormsTest(unittest.TestCase):
             'append_ptr.cc',
             'Widget* C::GetWidget() {\n  return w_;\n}\n',
             'substitutions:\n'
-            '  - description: fall back to the Brave widget\n'
+            '  - description: fall back to the Crux widget\n'
             '    after_function_impl:\n'
             '      function_name: C::GetWidget\n'
             '      result_var: widget\n'
             '      code: |-\n'
-            '        return widget ? widget : BraveWidget();\n',
+            '        return widget ? widget : CruxWidget();\n',
         )
         self.assertEqual(
             result,
             'Widget* C::GetWidget() {\n'
             '  Widget* widget = [&]() -> Widget* {\n'
             '  return w_;\n  }();\n'
-            '  return widget ? widget : BraveWidget();\n}\n',
+            '  return widget ? widget : CruxWidget();\n}\n',
         )
 
     def test_after_function_impl_trailing_return_type(self):
@@ -3759,18 +3759,18 @@ class RewriterFormsTest(unittest.TestCase):
             'append_trailing.cc',
             'auto C::Name() -> const char* {\n  return name_;\n}\n',
             'substitutions:\n'
-            '  - description: let Brave rename\n'
+            '  - description: let Crux rename\n'
             '    after_function_impl:\n'
             '      function_name: C::Name\n'
             '      result_var: name\n'
             '      code: |-\n'
-            '        return BraveName(name);\n',
+            '        return CruxName(name);\n',
         )
         self.assertEqual(
             result,
             'auto C::Name() -> const char* {\n'
             '  const char* name = [&]() -> const char* {\n'
-            '  return name_;\n  }();\n  return BraveName(name);\n}\n',
+            '  return name_;\n  }();\n  return CruxName(name);\n}\n',
         )
 
     def test_after_function_impl_multiline_signature_return_type(self):
@@ -3781,19 +3781,19 @@ class RewriterFormsTest(unittest.TestCase):
             'const std::map<int, std::string>&\nC::Map() const {\n'
             '  return m_;\n}\n',
             'substitutions:\n'
-            '  - description: let Brave extend the map\n'
+            '  - description: let Crux extend the map\n'
             '    after_function_impl:\n'
             '      function_name: C::Map\n'
             '      result_var: m\n'
             '      code: |-\n'
-            '        return BraveMap(m);\n',
+            '        return CruxMap(m);\n',
         )
         self.assertEqual(
             result,
             'const std::map<int, std::string>&\nC::Map() const {\n'
             '  const std::map<int, std::string>& m = [&]()'
             ' -> const std::map<int, std::string>& {\n'
-            '  return m_;\n  }();\n  return BraveMap(m);\n}\n',
+            '  return m_;\n  }();\n  return CruxMap(m);\n}\n',
         )
 
     def test_after_function_impl_constructor(self):
@@ -3803,16 +3803,16 @@ class RewriterFormsTest(unittest.TestCase):
             'append_ctor.cc',
             'C::C() : x_(1) {\n  Init();\n}\n',
             'substitutions:\n'
-            '  - description: run Brave setup after the upstream body\n'
+            '  - description: run Crux setup after the upstream body\n'
             '    after_function_impl:\n'
             '      function_name: C::C\n'
             '      code: |-\n'
-            '        BraveInit();\n',
+            '        CruxInit();\n',
         )
         self.assertEqual(
             result,
             'C::C() : x_(1) {\n  [&]() -> void {\n  Init();\n  }();\n'
-            '  BraveInit();\n}\n',
+            '  CruxInit();\n}\n',
         )
 
     def test_after_function_impl_lambda_return_type_overrides_capture(self):
@@ -3825,13 +3825,13 @@ class RewriterFormsTest(unittest.TestCase):
             'std::unique_ptr<Base> Build() {\n'
             '  return std::make_unique<Derived>();\n}\n',
             'substitutions:\n'
-            '  - description: initialise the Brave bits on the built object\n'
+            '  - description: initialise the Crux bits on the built object\n'
             '    after_function_impl:\n'
             '      function_name: Build\n'
             '      result_var: built\n'
             '      lambda_return_type: std::unique_ptr<Derived>\n'
             '      code: |-\n'
-            '        built->InitBrave();\n'
+            '        built->InitCrux();\n'
             '        return built;\n',
         )
         self.assertEqual(
@@ -3840,7 +3840,7 @@ class RewriterFormsTest(unittest.TestCase):
             '  std::unique_ptr<Derived> built = [&]()'
             ' -> std::unique_ptr<Derived> {\n'
             '  return std::make_unique<Derived>();\n  }();\n'
-            '  built->InitBrave();\n  return built;\n}\n',
+            '  built->InitCrux();\n  return built;\n}\n',
         )
 
     def test_after_function_impl_lambda_return_type_without_result_var(self):
@@ -3854,13 +3854,13 @@ class RewriterFormsTest(unittest.TestCase):
             '      function_name: C::Get\n'
             '      lambda_return_type: const Derived&\n'
             '      code: |-\n'
-            '        BraveNote();\n',
+            '        CruxNote();\n',
         )
         self.assertEqual(
             result,
             'const Base& C::Get() const {\n'
             '  [&]() -> const Derived& {\n  return derived_;\n  }();\n'
-            '  BraveNote();\n}\n',
+            '  CruxNote();\n}\n',
         )
 
     def test_after_function_impl_empty_lambda_return_type_rejected(self):
@@ -3872,7 +3872,7 @@ class RewriterFormsTest(unittest.TestCase):
             '      function_name: C::Compute\n'
             "      lambda_return_type: ''\n"
             '      code: |-\n'
-            '        Brave();\n',
+            '        Crux();\n',
             'after_function_impl `lambda_return_type` must be a non-empty '
             'string',
         )
@@ -3896,13 +3896,13 @@ class RewriterFormsTest(unittest.TestCase):
             '    after_function_impl:\n'
             '      function_name: C::Foo\n'
             '      code: |-\n'
-            '        BraveCleanup();\n',
+            '        CruxCleanup();\n',
         )
         self.assertEqual(
             result,
             'void C::Foo() {\n  [&]() -> void {\n'
             '  if (!ready_) {\n    return;\n  }\n  Work();\n  }();\n'
-            '  BraveCleanup();\n}\n',
+            '  CruxCleanup();\n}\n',
         )
 
     def test_after_function_impl_free_function(self):
@@ -4125,12 +4125,12 @@ class RewriterFormsTest(unittest.TestCase):
             '  - description: friend an exported class\n'
             '    add_friend:\n'
             '      class_name: C\n'
-            '      friend_type: class BraveC\n',
+            '      friend_type: class CruxC\n',
         )
         self.assertEqual(
             result,
             'class COMPONENT_EXPORT(FOO) C {\n'
-            ' private:\n  friend class BraveC;\n  int x_;\n};\n',
+            ' private:\n  friend class CruxC;\n  int x_;\n};\n',
         )
 
     # -- classes with base-list preprocessor conditionals -----------------
@@ -4178,12 +4178,12 @@ class RewriterFormsTest(unittest.TestCase):
             '  - description: friend despite the aura base\n'
             '    add_friend:\n'
             '      class_name: C\n'
-            '      friend_type: class BraveC\n',
+            '      friend_type: class CruxC\n',
         )
         self.assertEqual(
             result,
             self._AURA_CLASS.replace(
-                ' private:\n', ' private:\n  friend class BraveC;\n'
+                ' private:\n', ' private:\n  friend class CruxC;\n'
             ),
         )
 
@@ -4234,15 +4234,15 @@ class RewriterFormsTest(unittest.TestCase):
             self._METADATA_CLASS,
             'blank_metadata_header_macros: true\n'
             'substitutions:\n'
-            '  - description: friend the Brave subclass past BEGIN_METADATA\n'
+            '  - description: friend the Crux subclass past BEGIN_METADATA\n'
             '    add_friend:\n'
             '      class_name: Outer::Inner\n'
-            '      friend_type: class BraveInner\n',
+            '      friend_type: class CruxInner\n',
         )
         self.assertEqual(
             result,
             self._METADATA_CLASS.replace(
-                ' private:\n', ' private:\n  friend class BraveInner;\n'
+                ' private:\n', ' private:\n  friend class CruxInner;\n'
             ),
         )
 
@@ -4300,7 +4300,7 @@ class RewriterFormsTest(unittest.TestCase):
                 '  - description: no flag, so BEGIN_METADATA breaks parsing\n'
                 '    add_friend:\n'
                 '      class_name: Outer::Inner\n'
-                '      friend_type: class BraveInner\n',
+                '      friend_type: class CruxInner\n',
             )
 
     def test_metadata_header_flag_must_be_boolean(self):
@@ -4334,9 +4334,9 @@ class RewriterFormsTest(unittest.TestCase):
             '  - description: flag on a C++ source\n'
             '    regex:\n'
             "      re_pattern: 'Chromium'\n"
-            "      replace: 'Brave'\n",
+            "      replace: 'Crux'\n",
         )
-        self.assertEqual(result, 'A Brave thing.\n')
+        self.assertEqual(result, 'A Crux thing.\n')
 
     def test_metadata_header_flag_independent_of_other_blank_flags(self):
         # Enabling the other two blanking passes must not also enable this
@@ -4351,7 +4351,7 @@ class RewriterFormsTest(unittest.TestCase):
                 '  - description: wrong flags for this construct\n'
                 '    add_friend:\n'
                 '      class_name: Outer::Inner\n'
-                '      friend_type: class BraveInner\n',
+                '      friend_type: class CruxInner\n',
             )
 
     # -- functions with a macro-adjacent string literal -------------------
@@ -4516,9 +4516,9 @@ class RewriterFormsTest(unittest.TestCase):
             '  - description: flag on a C++ source\n'
             '    regex:\n'
             "      re_pattern: 'Chromium'\n"
-            "      replace: 'Brave'\n",
+            "      replace: 'Crux'\n",
         )
-        self.assertEqual(result, 'A Brave thing.\n')
+        self.assertEqual(result, 'A Crux thing.\n')
 
     # -- `blank_string_adjacent_macros_for_ast_parsing` (separate flag) ----
     #
@@ -4683,9 +4683,9 @@ class RewriterFormsTest(unittest.TestCase):
             '  - description: regex on a non-C++ source\n'
             '    regex:\n'
             "      re_pattern: 'Chromium'\n"
-            "      replace: 'Brave'\n",
+            "      replace: 'Crux'\n",
         )
-        self.assertEqual(result, 'A Brave thing.\n')
+        self.assertEqual(result, 'A Crux thing.\n')
 
     # -- js.set_blink_runtime_enabled_feature_state op (real ast-grep) ------
     #
@@ -4712,7 +4712,7 @@ class RewriterFormsTest(unittest.TestCase):
             '[\n'
             '  {\n'
             '    name: "MyFeature",\n'
-            '    brave_base_feature_overridden: true,\n'
+            '    crux_base_feature_overridden: true,\n'
             '    base_feature_status: "disabled",\n'
             '    status: "stable",\n'
             '  },\n'
@@ -4742,7 +4742,7 @@ class RewriterFormsTest(unittest.TestCase):
             '  {\n'
             '    name: "MyFeature",\n'
             '    origin_trial_feature_name: "MyFeature",\n'
-            '    brave_base_feature_overridden: true,\n'
+            '    crux_base_feature_overridden: true,\n'
             '    base_feature_status: "disabled",\n'
             '    copied_from_base_feature_if: "overridden",\n'
             '  },\n'
@@ -4767,7 +4767,7 @@ class RewriterFormsTest(unittest.TestCase):
         )
         self.assertIn(
             '    name: "MyFeature",\n'
-            '    brave_base_feature_overridden: true,\n'
+            '    crux_base_feature_overridden: true,\n'
             '    base_feature_status: "disabled",\n',
             result,
         )
@@ -4793,7 +4793,7 @@ class RewriterFormsTest(unittest.TestCase):
             '[\n'
             '  {\n'
             '    name: "MyFeature",\n'
-            '    brave_base_feature_overridden: true,\n'
+            '    crux_base_feature_overridden: true,\n'
             '    base_feature_status: "disabled",\n'
             '    origin_trial_feature_name: "MyFeature",\n'
             '  },\n'
@@ -4826,7 +4826,7 @@ class RewriterFormsTest(unittest.TestCase):
             '  },\n'
             '  {\n'
             '    name: "MyFeature",\n'
-            '    brave_base_feature_overridden: true,\n'
+            '    crux_base_feature_overridden: true,\n'
             '    base_feature_status: "disabled",\n'
             '    status: "stable",\n'
             '  },\n'
@@ -4845,7 +4845,7 @@ class RewriterFormsTest(unittest.TestCase):
             'runtime_enabled_features.json5', once, self._FEATURE_YAML
         )
         self.assertEqual(once, twice)
-        self.assertEqual(twice.count('brave_base_feature_overridden'), 1)
+        self.assertEqual(twice.count('crux_base_feature_overridden'), 1)
 
     def test_blink_runtime_enabled_feature_state_keeps_a_trailing_comment(
         self,
@@ -4863,7 +4863,7 @@ class RewriterFormsTest(unittest.TestCase):
             self._FEATURE_YAML,
         )
         self.assertIn(
-            '    brave_base_feature_overridden: true,\n'
+            '    crux_base_feature_overridden: true,\n'
             '    base_feature_status: "disabled",  // Kill switch.\n',
             result,
         )
@@ -4904,16 +4904,16 @@ class RewriterFormsTest(unittest.TestCase):
             'append.gn',
             'source_set("browser") {\n  deps = [\n    "//base",\n  ]\n}\n',
             'substitutions:\n'
-            '  - description: append the brave deps\n'
+            '  - description: append the crux deps\n'
             '    add_literal_to_list:\n'
             '      target: browser\n'
             '      list_name: deps\n'
-            '      literal: brave_extra_deps\n',
+            '      literal: crux_extra_deps\n',
         )
         self.assertEqual(
             result,
             'source_set("browser") {\n  deps = [\n    "//base",\n'
-            '  ]\n  deps += brave_extra_deps\n}\n',
+            '  ]\n  deps += crux_extra_deps\n}\n',
         )
 
     def test_add_literal_to_list_appends_after_an_augmented_assignment(self):
@@ -4927,12 +4927,12 @@ class RewriterFormsTest(unittest.TestCase):
             '    add_literal_to_list:\n'
             '      target: b\n'
             '      list_name: deps\n'
-            '      literal: brave_extra_deps\n',
+            '      literal: crux_extra_deps\n',
         )
         self.assertEqual(
             result,
             'source_set("b") {\n  deps += [ "//x" ]\n'
-            '  deps += brave_extra_deps\n}\n',
+            '  deps += crux_extra_deps\n}\n',
         )
 
     def test_add_literal_to_list_appends_once_for_several_assignments(self):
@@ -4949,12 +4949,12 @@ class RewriterFormsTest(unittest.TestCase):
             '    add_literal_to_list:\n'
             '      target: b\n'
             '      list_name: deps\n'
-            '      literal: brave_extra_deps\n',
+            '      literal: crux_extra_deps\n',
         )
         self.assertEqual(
             result,
             'source_set("b") {\n  deps = [ "//x" ]\n'
-            '  deps += brave_extra_deps\n  sources = [ "a.cc" ]\n'
+            '  deps += crux_extra_deps\n  sources = [ "a.cc" ]\n'
             '  deps += [ "//y" ]\n}\n',
         )
 
@@ -4969,12 +4969,12 @@ class RewriterFormsTest(unittest.TestCase):
             '    add_literal_to_list:\n'
             '      target: browser\n'
             '      list_name: deps\n'
-            '      literal: brave_extra_deps\n',
+            '      literal: crux_extra_deps\n',
         )
         self.assertEqual(
             result,
             'source_set("browser") {\n'
-            '  deps = brave_extra_deps\n  sources = [ "a.cc" ]\n}\n',
+            '  deps = crux_extra_deps\n  sources = [ "a.cc" ]\n}\n',
         )
 
     def test_add_literal_to_list_scoped_to_named_target(self):
@@ -4989,13 +4989,13 @@ class RewriterFormsTest(unittest.TestCase):
             '    add_literal_to_list:\n'
             '      target: b\n'
             '      list_name: deps\n'
-            '      literal: brave_b_deps\n',
+            '      literal: crux_b_deps\n',
         )
         self.assertEqual(
             result,
             'source_set("a") {\n  deps = [ "//x" ]\n}\n\n'
             'source_set("b") {\n  deps = [ "//y" ]\n'
-            '  deps += brave_b_deps\n}\n',
+            '  deps += crux_b_deps\n}\n',
         )
 
     # The copyright header a real build file opens with, which an added
@@ -5013,8 +5013,8 @@ class RewriterFormsTest(unittest.TestCase):
         '    add_literal_to_list:\n'
         '      target: browser\n'
         '      list_name: deps\n'
-        '      literal: brave_extra_deps\n'
-        '      import: //brave/extra.gni\n'
+        '      literal: crux_extra_deps\n'
+        '      import: //crux/extra.gni\n'
     )
 
     def test_add_literal_to_list_adds_import_below_the_copyright(self):
@@ -5029,9 +5029,9 @@ class RewriterFormsTest(unittest.TestCase):
         )
         self.assertEqual(
             result,
-            self._GN_HEADER + 'import("//brave/extra.gni")\n\n'
+            self._GN_HEADER + 'import("//crux/extra.gni")\n\n'
             'source_set("browser") {\n  deps = [ "//base" ]\n'
-            '  deps += brave_extra_deps\n}\n',
+            '  deps += crux_extra_deps\n}\n',
         )
 
     def test_add_literal_to_list_import_joins_existing_import_block(self):
@@ -5045,25 +5045,25 @@ class RewriterFormsTest(unittest.TestCase):
         )
         self.assertEqual(
             result,
-            self._GN_HEADER + 'import("//brave/extra.gni")\n'
+            self._GN_HEADER + 'import("//crux/extra.gni")\n'
             'import("//build/config/features.gni")\n\n'
             'source_set("browser") {\n  deps = [ "//base" ]\n'
-            '  deps += brave_extra_deps\n}\n',
+            '  deps += crux_extra_deps\n}\n',
         )
 
     def test_add_literal_to_list_skips_import_already_present(self):
         # The exact import line is already there, so it is not duplicated.
         result = self._apply(
             'import_dedup.gn',
-            self._GN_HEADER + 'import("//brave/extra.gni")\n'
+            self._GN_HEADER + 'import("//crux/extra.gni")\n'
             '\nsource_set("browser") {\n  deps = [ "//base" ]\n}\n',
             self._IMPORT_YAML,
         )
         self.assertEqual(
             result,
-            self._GN_HEADER + 'import("//brave/extra.gni")\n\n'
+            self._GN_HEADER + 'import("//crux/extra.gni")\n\n'
             'source_set("browser") {\n  deps = [ "//base" ]\n'
-            '  deps += brave_extra_deps\n}\n',
+            '  deps += crux_extra_deps\n}\n',
         )
 
     def test_add_literal_to_list_nested_assignment_needs_a_condition(self):
@@ -5081,7 +5081,7 @@ class RewriterFormsTest(unittest.TestCase):
                 '    add_literal_to_list:\n'
                 '      target: browser\n'
                 '      list_name: deps\n'
-                '      literal: brave_extra_deps\n',
+                '      literal: crux_extra_deps\n',
             )
         message = str(ctx.exception)
         self.assertIn("assigned only inside a conditional", message)
@@ -5100,14 +5100,14 @@ class RewriterFormsTest(unittest.TestCase):
             '    add_literal_to_list:\n'
             '      target: unit_tests\n'
             '      list_name: deps\n'
-            '      literal: brave_extra_deps\n'
+            '      literal: crux_extra_deps\n'
             '      conditional: is_android\n',
         )
         self.assertEqual(
             result,
             'source_set("unit_tests") {\n  deps = [ "//base" ]\n'
             '  if (is_android) {\n    deps += [ "//tabs" ]\n'
-            '    deps += brave_extra_deps\n  }\n}\n',
+            '    deps += crux_extra_deps\n  }\n}\n',
         )
 
     def test_add_literal_to_list_condition_appends_last_in_the_conditional(
@@ -5124,13 +5124,13 @@ class RewriterFormsTest(unittest.TestCase):
             '    add_literal_to_list:\n'
             '      target: b\n'
             '      list_name: deps\n'
-            '      literal: brave_extra_deps\n'
+            '      literal: crux_extra_deps\n'
             '      conditional: is_win\n',
         )
         self.assertEqual(
             result,
             'source_set("b") {\n  deps = []\n  if (is_win) {\n'
-            '    deps = [ "//win" ]\n    deps += brave_extra_deps\n  }\n}\n',
+            '    deps = [ "//win" ]\n    deps += crux_extra_deps\n  }\n}\n',
         )
 
     def test_add_literal_to_list_condition_adds_the_conditional(self):
@@ -5144,13 +5144,13 @@ class RewriterFormsTest(unittest.TestCase):
             '    add_literal_to_list:\n'
             '      target: b\n'
             '      list_name: deps\n'
-            '      literal: brave_extra_deps\n'
+            '      literal: crux_extra_deps\n'
             "      conditional: '!is_android'\n",
         )
         self.assertEqual(
             result,
             'source_set("b") {\n  deps = [ "//base" ]\n'
-            '  if (!is_android) {\n    deps += brave_extra_deps\n  }\n}\n',
+            '  if (!is_android) {\n    deps += crux_extra_deps\n  }\n}\n',
         )
 
     def test_add_literal_to_list_condition_matches_operators(self):
@@ -5166,14 +5166,14 @@ class RewriterFormsTest(unittest.TestCase):
             '    add_literal_to_list:\n'
             '      target: b\n'
             '      list_name: deps\n'
-            '      literal: brave_extra_deps\n'
+            '      literal: crux_extra_deps\n'
             "      conditional: 'is_win && !is_official_build'\n",
         )
         self.assertEqual(
             result,
             'source_set("b") {\n'
             '  if (is_win && !is_official_build) {\n    deps += [ "//w" ]\n'
-            '    deps += brave_extra_deps\n  }\n}\n',
+            '    deps += crux_extra_deps\n  }\n}\n',
         )
 
     def test_add_literal_to_list_condition_skips_the_else_branch(self):
@@ -5189,13 +5189,13 @@ class RewriterFormsTest(unittest.TestCase):
             '    add_literal_to_list:\n'
             '      target: b\n'
             '      list_name: deps\n'
-            '      literal: brave_extra_deps\n'
+            '      literal: crux_extra_deps\n'
             '      conditional: is_android\n',
         )
         self.assertEqual(
             result,
             'source_set("b") {\n  if (is_android) {\n'
-            '    deps += [ "//a" ]\n    deps += brave_extra_deps\n'
+            '    deps += [ "//a" ]\n    deps += crux_extra_deps\n'
             '  } else {\n    deps += [ "//d" ]\n  }\n}\n',
         )
 
@@ -5211,7 +5211,7 @@ class RewriterFormsTest(unittest.TestCase):
                 '    add_literal_to_list:\n'
                 '      target: b\n'
                 '      list_name: deps\n'
-                '      literal: brave_extra_deps\n'
+                '      literal: crux_extra_deps\n'
                 '      conditional: is_android\n',
             )
         self.assertIn(
@@ -5225,7 +5225,7 @@ class RewriterFormsTest(unittest.TestCase):
             '    add_literal_to_list:\n'
             '      target: browser\n'
             '      list_name: deps\n'
-            '      literal: brave_extra_deps\n'
+            '      literal: crux_extra_deps\n'
             "      conditional: ''\n",
             'add_literal_to_list `conditional` must be a non-empty string',
             name='validation.gn',
@@ -5240,18 +5240,18 @@ class RewriterFormsTest(unittest.TestCase):
             'static_library("version_info") {\n'
             '  deps = [\n    "//base",\n  ]\n}\n',
             'substitutions:\n'
-            '  - description: add the brave version config\n'
+            '  - description: add the crux version config\n'
             '    add_literal_to_list:\n'
             '      target: version_info\n'
             '      list_name: configs\n'
-            '      literal: \'[ "//brave/build:version" ]\'\n'
+            '      literal: \'[ "//crux/build:version" ]\'\n'
             '      assume_defined: true\n',
         )
         self.assertEqual(
             result,
             'static_library("version_info") {\n'
             '  deps = [\n    "//base",\n  ]\n'
-            '  configs += [ "//brave/build:version" ]\n}\n',
+            '  configs += [ "//crux/build:version" ]\n}\n',
         )
 
     def test_add_literal_to_list_assume_defined_after_a_conditional(self):
@@ -5263,11 +5263,11 @@ class RewriterFormsTest(unittest.TestCase):
             '  if (is_win) {\n    sources += [ "w.cc" ]\n'
             '  } else if (is_posix) {\n    sources += [ "p.cc" ]\n  }\n}\n',
             'substitutions:\n'
-            '  - description: add the brave channel info\n'
+            '  - description: add the crux channel info\n'
             '    add_literal_to_list:\n'
             '      target: channel_info\n'
             '      list_name: public_deps\n'
-            '      literal: \'[ "//brave/common:channel_info" ]\'\n'
+            '      literal: \'[ "//crux/common:channel_info" ]\'\n'
             '      assume_defined: true\n',
         )
         self.assertEqual(
@@ -5275,7 +5275,7 @@ class RewriterFormsTest(unittest.TestCase):
             'source_set("channel_info") {\n'
             '  if (is_win) {\n    sources += [ "w.cc" ]\n'
             '  } else if (is_posix) {\n    sources += [ "p.cc" ]\n  }\n'
-            '  public_deps += [ "//brave/common:channel_info" ]\n}\n',
+            '  public_deps += [ "//crux/common:channel_info" ]\n}\n',
         )
 
     def test_add_literal_to_list_assume_defined_ignores_the_assignment(self):
@@ -5290,13 +5290,13 @@ class RewriterFormsTest(unittest.TestCase):
             '    add_literal_to_list:\n'
             '      target: b\n'
             '      list_name: deps\n'
-            '      literal: brave_extra_deps\n'
+            '      literal: crux_extra_deps\n'
             '      assume_defined: true\n',
         )
         self.assertEqual(
             result,
             'source_set("b") {\n  deps = [ "//base" ]\n'
-            '  sources = [ "a.cc" ]\n  deps += brave_extra_deps\n}\n',
+            '  sources = [ "a.cc" ]\n  deps += crux_extra_deps\n}\n',
         )
 
     def test_add_literal_to_list_assume_defined_must_be_a_boolean(self):
@@ -5306,7 +5306,7 @@ class RewriterFormsTest(unittest.TestCase):
             '    add_literal_to_list:\n'
             '      target: browser\n'
             '      list_name: configs\n'
-            '      literal: brave_configs\n'
+            '      literal: crux_configs\n'
             "      assume_defined: 'yes'\n",
             'add_literal_to_list `assume_defined` must be a boolean',
             name='validation.gn',
@@ -5328,7 +5328,7 @@ class RewriterFormsTest(unittest.TestCase):
                 '    add_literal_to_list:\n'
                 '      target: browser\n'
                 '      list_name: deps\n'
-                '      literal: brave_extra_deps\n',
+                '      literal: crux_extra_deps\n',
             )
         self.assertIn('found 2 declarations of target', str(ctx.exception))
 
@@ -5343,7 +5343,7 @@ class RewriterFormsTest(unittest.TestCase):
                 '    add_literal_to_list:\n'
                 '      target: missing\n'
                 '      list_name: deps\n'
-                '      literal: brave_extra_deps\n',
+                '      literal: crux_extra_deps\n',
             )
 
     def test_add_literal_to_list_unknown_arg_rejected(self):
@@ -5353,7 +5353,7 @@ class RewriterFormsTest(unittest.TestCase):
             '    add_literal_to_list:\n'
             '      target: browser\n'
             '      list_name: deps\n'
-            '      litreal: brave_extra_deps\n',
+            '      litreal: crux_extra_deps\n',
             'Unrecognised add_literal_to_list arg',
             name='validation.gn',
         )
@@ -5376,8 +5376,8 @@ class RewriterFormsTest(unittest.TestCase):
             '    add_literal_to_list:\n'
             '      target: browser\n'
             '      list_name: deps\n'
-            '      literal: brave_extra_deps\n'
-            '      import: [//brave/extra.gni]\n',
+            '      literal: crux_extra_deps\n'
+            '      import: [//crux/extra.gni]\n',
             'add_literal_to_list `import` must be a non-empty string',
             name='validation.gn',
         )
@@ -5391,7 +5391,7 @@ class RewriterFormsTest(unittest.TestCase):
             '    add_literal_to_list:\n'
             '      target: browser\n'
             '      list_name: deps\n'
-            '      literal: brave_extra_deps\n'
+            '      literal: crux_extra_deps\n'
             "      import: ''\n",
             'add_literal_to_list `import` must be a non-empty string',
             name='validation.gn',
@@ -5407,7 +5407,7 @@ class RewriterFormsTest(unittest.TestCase):
             '    add_literal_to_list:\n'
             '      target: browser\n'
             '      list_name: deps\n'
-            '      literal: brave_extra_deps\n',
+            '      literal: crux_extra_deps\n',
             'does not accept a count other than 1',
             name='validation.gn',
         )
@@ -5420,16 +5420,16 @@ class RewriterFormsTest(unittest.TestCase):
             'sync_protocol_sources = [\n'
             '  "wifi_configuration_specifics.proto",\n]\n',
             'substitutions:\n'
-            '  - description: add the brave sync sources\n'
+            '  - description: add the crux sync sources\n'
             '    add_literal_to_variable:\n'
             '      variable: sync_protocol_sources\n'
-            '      literal: brave_sync_protocol_sources\n',
+            '      literal: crux_sync_protocol_sources\n',
         )
         self.assertEqual(
             result,
             'sync_protocol_sources = [\n'
             '  "wifi_configuration_specifics.proto",\n]\n'
-            'sync_protocol_sources += brave_sync_protocol_sources\n',
+            'sync_protocol_sources += crux_sync_protocol_sources\n',
         )
 
     def test_add_literal_to_variable_adds_the_import(self):
@@ -5440,13 +5440,13 @@ class RewriterFormsTest(unittest.TestCase):
             '  - description: widen the visibility\n'
             '    add_literal_to_variable:\n'
             '      variable: visibility\n'
-            '      literal: brave_visibility\n'
-            '      import: //brave/visibility.gni\n',
+            '      literal: crux_visibility\n'
+            '      import: //crux/visibility.gni\n',
         )
         self.assertEqual(
             result,
-            self._GN_HEADER + 'import("//brave/visibility.gni")\n\n'
-            'visibility = [ "//a:*" ]\nvisibility += brave_visibility\n',
+            self._GN_HEADER + 'import("//crux/visibility.gni")\n\n'
+            'visibility = [ "//a:*" ]\nvisibility += crux_visibility\n',
         )
 
     def test_add_literal_to_variable_ignores_a_target_scoped_name(self):
@@ -5460,7 +5460,7 @@ class RewriterFormsTest(unittest.TestCase):
                 '  - description: not a file-scope variable\n'
                 '    add_literal_to_variable:\n'
                 '      variable: visibility\n'
-                '      literal: brave_visibility\n',
+                '      literal: crux_visibility\n',
             )
         self.assertIn('found no file-scope assignment', str(ctx.exception))
 
@@ -5477,7 +5477,7 @@ class RewriterFormsTest(unittest.TestCase):
                 '  - description: no assignment in this file\n'
                 '    add_literal_to_variable:\n'
                 '      variable: chrome_java_sources\n'
-                '      literal: brave_java_sources\n',
+                '      literal: crux_java_sources\n',
             )
         self.assertIn('found no file-scope assignment', str(ctx.exception))
 
@@ -5491,17 +5491,17 @@ class RewriterFormsTest(unittest.TestCase):
             '# Only used for testing.\nif (enable_offline_pages_harness) {\n'
             '  chrome_java_sources += [ "B.java" ]\n}\n',
             'substitutions:\n'
-            '  - description: add the brave java sources\n'
+            '  - description: add the crux java sources\n'
             '    add_literal_to_variable:\n'
             '      variable: chrome_java_sources\n'
-            '      literal: brave_java_sources\n'
+            '      literal: crux_java_sources\n'
             '      assume_defined: true\n',
         )
         self.assertEqual(
             result,
             'import("//build/config/android/config.gni")\n'
             'import("//chrome/android/chrome_java_sources.gni")\n'
-            'chrome_java_sources += brave_java_sources\n\n'
+            'chrome_java_sources += crux_java_sources\n\n'
             '# Only used for testing.\nif (enable_offline_pages_harness) {\n'
             '  chrome_java_sources += [ "B.java" ]\n}\n',
         )
@@ -5519,7 +5519,7 @@ class RewriterFormsTest(unittest.TestCase):
                 '  - description: no assignment and no flag\n'
                 '    add_literal_to_variable:\n'
                 '      variable: chrome_java_sources\n'
-                '      literal: brave_java_sources\n',
+                '      literal: crux_java_sources\n',
             )
         self.assertIn('needs `assume_defined: true`', str(ctx.exception))
 
@@ -5532,7 +5532,7 @@ class RewriterFormsTest(unittest.TestCase):
                 '  - description: flagged but nothing to anchor on\n'
                 '    add_literal_to_variable:\n'
                 '      variable: chrome_java_sources\n'
-                '      literal: brave_java_sources\n'
+                '      literal: crux_java_sources\n'
                 '      assume_defined: true\n',
             )
         self.assertIn('found no `import()` to append after', str(ctx.exception))
@@ -5543,7 +5543,7 @@ class RewriterFormsTest(unittest.TestCase):
             '  - description: flag as a string\n'
             '    add_literal_to_variable:\n'
             '      variable: chrome_java_sources\n'
-            '      literal: brave_java_sources\n'
+            '      literal: crux_java_sources\n'
             "      assume_defined: 'yes'\n",
             'add_literal_to_variable `assume_defined` must be a boolean',
             name='validation.gni',
@@ -5557,7 +5557,7 @@ class RewriterFormsTest(unittest.TestCase):
             '  - description: flag on the wrong rewriter\n'
             '    subtract_literal_from_variable:\n'
             '      variable: chrome_java_sources\n'
-            '      literal: brave_excluded_java_sources\n'
+            '      literal: crux_excluded_java_sources\n'
             '      assume_defined: true\n',
             "Unrecognised subtract_literal_from_variable arg(s): "
             "'assume_defined'",
@@ -5569,15 +5569,15 @@ class RewriterFormsTest(unittest.TestCase):
             'var_sub.gni',
             'extended_locales = [\n  "zu",\n]\n',
             'substitutions:\n'
-            '  - description: drop the locales brave does not ship\n'
+            '  - description: drop the locales crux does not ship\n'
             '    subtract_literal_from_variable:\n'
             '      variable: extended_locales\n'
-            '      literal: brave_extended_locales_exclusions\n',
+            '      literal: crux_extended_locales_exclusions\n',
         )
         self.assertEqual(
             result,
             'extended_locales = [\n  "zu",\n]\n'
-            'extended_locales -= brave_extended_locales_exclusions\n',
+            'extended_locales -= crux_extended_locales_exclusions\n',
         )
 
     def test_subtract_literal_from_variable_later_addition_fails(self):
@@ -5593,7 +5593,7 @@ class RewriterFormsTest(unittest.TestCase):
                 '  - description: subtract with a later addition\n'
                 '    subtract_literal_from_variable:\n'
                 '      variable: chrome_java_sources\n'
-                '      literal: brave_excluded_java_sources\n',
+                '      literal: crux_excluded_java_sources\n',
             )
         self.assertIn('modified again below its assignment', str(ctx.exception))
 
@@ -5608,12 +5608,12 @@ class RewriterFormsTest(unittest.TestCase):
             '  - description: subtract despite the similarly named variable\n'
             '    subtract_literal_from_variable:\n'
             '      variable: chrome_java_sources\n'
-            '      literal: brave_excluded_java_sources\n',
+            '      literal: crux_excluded_java_sources\n',
         )
         self.assertEqual(
             result,
             'chrome_java_sources = [\n  "A.java",\n]\n'
-            'chrome_java_sources -= brave_excluded_java_sources\n'
+            'chrome_java_sources -= crux_excluded_java_sources\n'
             'chrome_java_sources_extra += [ "X.java" ]\n',
         )
 
@@ -5624,7 +5624,7 @@ class RewriterFormsTest(unittest.TestCase):
             '    count: 2\n'
             '    add_literal_to_variable:\n'
             '      variable: visibility\n'
-            '      literal: brave_visibility\n',
+            '      literal: crux_visibility\n',
             'does not accept a count other than 1',
             name='validation.gni',
         )
@@ -5648,7 +5648,7 @@ class RewriterFormsTest(unittest.TestCase):
             '    add_literal_to_variable:\n'
             '      target: browser\n'
             '      variable: visibility\n'
-            '      literal: brave_visibility\n',
+            '      literal: crux_visibility\n',
             "Unrecognised add_literal_to_variable arg(s): 'target'",
             name='validation.gni',
         )
@@ -5666,13 +5666,13 @@ class RewriterFormsTest(unittest.TestCase):
             '    add_literal_to_list:\n'
             '      target: default_extensions\n'
             '      list_name: sources\n'
-            '      literal: brave_sources\n'
+            '      literal: crux_sources\n'
             '      type: copy\n',
         )
         self.assertEqual(
             result,
             'if (is_win) {\n  copy("default_extensions") {\n'
-            '    sources = [ "w" ]\n    sources += brave_sources\n  }\n'
+            '    sources = [ "w" ]\n    sources += crux_sources\n  }\n'
             '} else {\n  group("default_extensions") {\n  }\n}\n',
         )
 
@@ -5686,11 +5686,11 @@ class RewriterFormsTest(unittest.TestCase):
             '  repack_locales(target_name) {\n'
             '    source_patterns = [ "a" ]\n  }\n}\n',
             'substitutions:\n'
-            '  - description: add the brave locale source patterns\n'
+            '  - description: add the crux locale source patterns\n'
             '    add_literal_to_list:\n'
             '      target: target_name\n'
             '      list_name: source_patterns\n'
-            '      literal: brave_locale_source_patterns\n'
+            '      literal: crux_locale_source_patterns\n'
             '      type: repack_locales\n',
         )
         self.assertEqual(
@@ -5698,7 +5698,7 @@ class RewriterFormsTest(unittest.TestCase):
             'template("chrome_repack_locales") {\n'
             '  repack_locales(target_name) {\n'
             '    source_patterns = [ "a" ]\n'
-            '    source_patterns += brave_locale_source_patterns\n  }\n}\n',
+            '    source_patterns += crux_locale_source_patterns\n  }\n}\n',
         )
 
     def test_add_literal_to_list_type_that_does_not_declare_it_fails(self):
@@ -5711,7 +5711,7 @@ class RewriterFormsTest(unittest.TestCase):
                 '    add_literal_to_list:\n'
                 '      target: browser\n'
                 '      list_name: deps\n'
-                '      literal: brave_deps\n'
+                '      literal: crux_deps\n'
                 '      type: action\n',
             )
         self.assertIn('found no body for target', str(ctx.exception))
@@ -5739,7 +5739,7 @@ class RewriterFormsTest(unittest.TestCase):
             '      type: action\n'
             '      template: generate\n'
             '      list_name: deps\n'
-            '      literal: brave_deps\n',
+            '      literal: crux_deps\n',
         )
         self.assertEqual(
             result,
@@ -5747,7 +5747,7 @@ class RewriterFormsTest(unittest.TestCase):
             '  action(target_name) {\n    deps = []\n  }\n}\n\n'
             'template("generate") {\n  if (is_win) {\n'
             '    action(target_name) {\n      deps = []\n'
-            '      deps += brave_deps\n    }\n  }\n}\n',
+            '      deps += crux_deps\n    }\n  }\n}\n',
         )
 
     def test_add_literal_to_list_two_templates_need_template(self):
@@ -5763,7 +5763,7 @@ class RewriterFormsTest(unittest.TestCase):
                 '      target: target_name\n'
                 '      type: action\n'
                 '      list_name: deps\n'
-                '      literal: brave_deps\n',
+                '      literal: crux_deps\n',
             )
         message = str(ctx.exception)
         self.assertIn('found 2 declarations of target', message)
@@ -5781,7 +5781,7 @@ class RewriterFormsTest(unittest.TestCase):
                 '      target: b\n'
                 '      template: generate\n'
                 '      list_name: deps\n'
-                '      literal: brave_deps\n',
+                '      literal: crux_deps\n',
             )
         self.assertIn('found no body for target', str(ctx.exception))
 
@@ -5792,7 +5792,7 @@ class RewriterFormsTest(unittest.TestCase):
             '    add_literal_to_list:\n'
             '      target: target_name\n'
             '      list_name: deps\n'
-            '      literal: brave_deps\n'
+            '      literal: crux_deps\n'
             "      template: ''\n",
             'add_literal_to_list `template` must be a non-empty string',
             name='validation.gni',
@@ -5811,7 +5811,7 @@ class RewriterFormsTest(unittest.TestCase):
                 '    add_literal_to_list:\n'
                 '      target: b\n'
                 '      list_name: sources\n'
-                '      literal: brave_sources\n',
+                '      literal: crux_sources\n',
             )
         self.assertIn('`type:`', str(ctx.exception))
 
@@ -5822,7 +5822,7 @@ class RewriterFormsTest(unittest.TestCase):
             '    add_literal_to_list:\n'
             '      target: browser\n'
             '      list_name: deps\n'
-            '      literal: brave_deps\n'
+            '      literal: crux_deps\n'
             "      type: ''\n",
             'add_literal_to_list `type` must be a non-empty string',
             name='validation.gn',
@@ -5835,18 +5835,18 @@ class RewriterFormsTest(unittest.TestCase):
             'append_target.gn',
             'component("color") {\n  sources = [ "m.cc" ]\n}\n',
             'substitutions:\n'
-            '  - description: add the brave color mixers\n'
+            '  - description: add the crux color mixers\n'
             '    append_to_target:\n'
             '      target: color\n'
             '      code: |-\n'
-            '        sources += brave_color_sources\n'
-            '        deps += brave_color_deps\n',
+            '        sources += crux_color_sources\n'
+            '        deps += crux_color_deps\n',
         )
         self.assertEqual(
             result,
             'component("color") {\n  sources = [ "m.cc" ]\n'
-            '  sources += brave_color_sources\n'
-            '  deps += brave_color_deps\n}\n',
+            '  sources += crux_color_sources\n'
+            '  deps += crux_color_deps\n}\n',
         )
 
     def test_append_to_target_appends_after_a_conditional(self):
@@ -5860,12 +5860,12 @@ class RewriterFormsTest(unittest.TestCase):
             '  - description: append past the conditional\n'
             '    append_to_target:\n'
             '      target: b\n'
-            '      code: deps += brave_deps\n',
+            '      code: deps += crux_deps\n',
         )
         self.assertEqual(
             result,
             'source_set("b") {\n  if (is_win) {\n'
-            '    sources += [ "w.cc" ]\n  }\n  deps += brave_deps\n}\n',
+            '    sources += [ "w.cc" ]\n  }\n  deps += crux_deps\n}\n',
         )
 
     def test_append_to_target_indents_to_a_nested_target(self):
@@ -5880,14 +5880,14 @@ class RewriterFormsTest(unittest.TestCase):
             '    append_to_target:\n'
             '      target: b\n'
             '      code: |-\n'
-            '        deps += brave_deps\n'
-            '        configs += brave_configs\n',
+            '        deps += crux_deps\n'
+            '        configs += crux_configs\n',
         )
         self.assertEqual(
             result,
             'if (is_android) {\n  source_set("b") {\n'
-            '    sources = [ "a.cc" ]\n    deps += brave_deps\n'
-            '    configs += brave_configs\n  }\n}\n',
+            '    sources = [ "a.cc" ]\n    deps += crux_deps\n'
+            '    configs += crux_configs\n  }\n}\n',
         )
 
     def test_append_to_target_keeps_a_block_in_the_code(self):
@@ -5902,13 +5902,13 @@ class RewriterFormsTest(unittest.TestCase):
             '      target: b\n'
             '      code: |-\n'
             '        if (is_win) {\n'
-            '          deps += brave_win_deps\n'
+            '          deps += crux_win_deps\n'
             '        }\n',
         )
         self.assertEqual(
             result,
             'source_set("b") {\n  sources = [ "a.cc" ]\n'
-            '  if (is_win) {\n    deps += brave_win_deps\n  }\n}\n',
+            '  if (is_win) {\n    deps += crux_win_deps\n  }\n}\n',
         )
 
     def test_append_to_target_rejects_an_import_field(self):
@@ -5919,8 +5919,8 @@ class RewriterFormsTest(unittest.TestCase):
             '  - description: import is not a field here\n'
             '    append_to_target:\n'
             '      target: utility\n'
-            '      code: sources += brave_utility_sources\n'
-            '      import: //brave/utility/sources.gni\n',
+            '      code: sources += crux_utility_sources\n'
+            '      import: //crux/utility/sources.gni\n',
             "Unrecognised append_to_target arg(s): 'import'",
             name='validation.gn',
         )
@@ -5933,19 +5933,19 @@ class RewriterFormsTest(unittest.TestCase):
             self._GN_HEADER
             + 'source_set("utility") {\n  sources = [ "u.cc" ]\n}\n',
             'substitutions:\n'
-            '  - description: import the brave utility sources\n'
+            '  - description: import the crux utility sources\n'
             '    add_import:\n'
-            '      import: //brave/utility/sources.gni\n'
+            '      import: //crux/utility/sources.gni\n'
             '  - description: append them to the target\n'
             '    append_to_target:\n'
             '      target: utility\n'
-            '      code: sources += brave_utility_sources\n',
+            '      code: sources += crux_utility_sources\n',
         )
         self.assertEqual(
             result,
-            self._GN_HEADER + 'import("//brave/utility/sources.gni")\n\n'
+            self._GN_HEADER + 'import("//crux/utility/sources.gni")\n\n'
             'source_set("utility") {\n  sources = [ "u.cc" ]\n'
-            '  sources += brave_utility_sources\n}\n',
+            '  sources += crux_utility_sources\n}\n',
         )
 
     def test_append_to_target_template_picks_a_template_apart(self):
@@ -5958,13 +5958,13 @@ class RewriterFormsTest(unittest.TestCase):
             '      target: target_name\n'
             '      type: action\n'
             '      template: collect\n'
-            '      code: deps += brave_deps\n',
+            '      code: deps += crux_deps\n',
         )
         self.assertEqual(
             result,
             'template("collect") {\n'
             '  action(target_name) {\n    deps = []\n'
-            '    deps += brave_deps\n  }\n}\n\n'
+            '    deps += crux_deps\n  }\n}\n\n'
             'template("generate") {\n  if (is_win) {\n'
             '    action(target_name) {\n      deps = []\n    }\n'
             '  }\n}\n',
@@ -5981,12 +5981,12 @@ class RewriterFormsTest(unittest.TestCase):
             '    append_to_target:\n'
             '      target: b\n'
             '      type: copy\n'
-            '      code: sources += brave_sources\n',
+            '      code: sources += crux_sources\n',
         )
         self.assertEqual(
             result,
             'if (is_win) {\n  copy("b") {\n    sources = [ "w" ]\n'
-            '    sources += brave_sources\n  }\n} else {\n'
+            '    sources += crux_sources\n  }\n} else {\n'
             '  group("b") {\n  }\n}\n',
         )
 
@@ -5999,7 +5999,7 @@ class RewriterFormsTest(unittest.TestCase):
                 '  - description: no such target\n'
                 '    append_to_target:\n'
                 '      target: b\n'
-                '      code: deps += brave_deps\n',
+                '      code: deps += crux_deps\n',
             )
         self.assertIn("found no body for target 'b'", str(ctx.exception))
 
@@ -6014,7 +6014,7 @@ class RewriterFormsTest(unittest.TestCase):
                 '  - description: ambiguous target\n'
                 '    append_to_target:\n'
                 '      target: b\n'
-                '      code: deps += brave_deps\n',
+                '      code: deps += crux_deps\n',
             )
         self.assertIn('found 2 declarations of target', str(ctx.exception))
 
@@ -6035,7 +6035,7 @@ class RewriterFormsTest(unittest.TestCase):
             '    count: 2\n'
             '    append_to_target:\n'
             '      target: b\n'
-            '      code: deps += brave_deps\n',
+            '      code: deps += crux_deps\n',
             'does not accept a count other than 1',
             name='validation.gn',
         )
@@ -6048,13 +6048,13 @@ class RewriterFormsTest(unittest.TestCase):
             self._GN_HEADER
             + 'import("//build/config/chrome_build.gni")\n\nfoo = 1\n',
             'substitutions:\n'
-            "  - description: make Brave's build config available\n"
+            "  - description: make Crux's build config available\n"
             '    add_import:\n'
-            '      import: //brave/build/config/brave_build.gni\n',
+            '      import: //crux/build/config/crux_build.gni\n',
         )
         self.assertEqual(
             result,
-            self._GN_HEADER + 'import("//brave/build/config/brave_build.gni")\n'
+            self._GN_HEADER + 'import("//crux/build/config/crux_build.gni")\n'
             'import("//build/config/chrome_build.gni")\n\nfoo = 1\n',
         )
 
@@ -6064,11 +6064,11 @@ class RewriterFormsTest(unittest.TestCase):
         with self.assertRaises(plaster.PlasterApplyError) as ctx:
             self._apply(
                 'import_twice.gni',
-                'import("//brave/build/config/brave_build.gni")\n\nfoo = 1\n',
+                'import("//crux/build/config/crux_build.gni")\n\nfoo = 1\n',
                 'substitutions:\n'
                 '  - description: already imported\n'
                 '    add_import:\n'
-                '      import: //brave/build/config/brave_build.gni\n',
+                '      import: //crux/build/config/crux_build.gni\n',
             )
         self.assertIn('already imported', str(ctx.exception))
 
@@ -6077,7 +6077,7 @@ class RewriterFormsTest(unittest.TestCase):
             'substitutions:\n'
             '  - description: typo arg\n'
             '    add_import:\n'
-            '      path: //brave/build/config/brave_build.gni\n',
+            '      path: //crux/build/config/crux_build.gni\n',
             "Unrecognised add_import arg(s): 'path'",
             name='validation.gni',
         )
@@ -6088,7 +6088,7 @@ class RewriterFormsTest(unittest.TestCase):
             '  - description: bogus count\n'
             '    count: 0\n'
             '    add_import:\n'
-            '      import: //brave/build/config/brave_build.gni\n',
+            '      import: //crux/build/config/crux_build.gni\n',
             'does not accept a count other than 1',
             name='validation.gni',
         )
@@ -6107,7 +6107,7 @@ class RewriterFormsTest(unittest.TestCase):
             'set_attr.gn',
             self._RUST_TARGET,
             'substitutions:\n'
-            '  - description: let brave depend on the crate\n'
+            '  - description: let crux depend on the crate\n'
             '    set_attribute:\n'
             '      target: lib\n'
             '      attribute: allow_unsafe\n'
@@ -6208,9 +6208,9 @@ class RewriterFormsTest(unittest.TestCase):
 
     _TS_IMPORT_YAML = (
         'substitutions:\n'
-        '  - description: load Brave overrides first\n'
+        '  - description: load Crux overrides first\n'
         '    add_import:\n'
-        "      entry: import 'chrome://resources/brave/"
+        "      entry: import 'chrome://resources/crux/"
         "polymer_overriding.js';\n"
     )
 
@@ -6226,7 +6226,7 @@ class RewriterFormsTest(unittest.TestCase):
         self.assertEqual(
             result,
             self._TS_HEADER
-            + "import 'chrome://resources/brave/polymer_overriding.js';\n"
+            + "import 'chrome://resources/crux/polymer_overriding.js';\n"
             "import './settings_ui/settings_ui.js';\n\nexport const x = 1\n",
         )
 
@@ -6242,7 +6242,7 @@ class RewriterFormsTest(unittest.TestCase):
         self.assertEqual(
             result,
             self._TS_HEADER
-            + "import 'chrome://resources/brave/polymer_overriding.js';\n"
+            + "import 'chrome://resources/crux/polymer_overriding.js';\n"
             "export {loadTimeData} from "
             "'chrome://resources/js/load_time_data.js';\n",
         )
@@ -6258,7 +6258,7 @@ class RewriterFormsTest(unittest.TestCase):
         self.assertEqual(
             result,
             self._TS_HEADER
-            + "import 'chrome://resources/brave/polymer_overriding.js';\n\n"
+            + "import 'chrome://resources/crux/polymer_overriding.js';\n\n"
             'const x = 1\n',
         )
 
@@ -6268,7 +6268,7 @@ class RewriterFormsTest(unittest.TestCase):
         with self.assertRaises(plaster.PlasterApplyError) as ctx:
             self._apply(
                 'imported.ts',
-                "import 'chrome://resources/brave/polymer_overriding.js';\n",
+                "import 'chrome://resources/crux/polymer_overriding.js';\n",
                 self._TS_IMPORT_YAML,
             )
         self.assertIn('already imported', str(ctx.exception))
@@ -6310,7 +6310,7 @@ class RewriterFormsTest(unittest.TestCase):
             'multi_import.ts',
             self._TS_HEADER + "import './existing.js';\n\nexport const x = 1\n",
             'substitutions:\n'
-            '  - description: load Brave modules\n'
+            '  - description: load Crux modules\n'
             '    add_import:\n'
             '      entry:\n'
             "        - import './br/first.js';\n"
@@ -6331,7 +6331,7 @@ class RewriterFormsTest(unittest.TestCase):
                 'one_dup.ts',
                 self._TS_HEADER + "import './br/first.js';\n",
                 'substitutions:\n'
-                '  - description: load Brave modules\n'
+                '  - description: load Crux modules\n'
                 '    add_import:\n'
                 '      entry:\n'
                 "        - import './br/first.js';\n"
@@ -6367,7 +6367,7 @@ class RewriterFormsTest(unittest.TestCase):
 
     _REGISTRATION_YAML = (
         'substitutions:\n'
-        '  - description: Free the tag for the Brave subclass.\n'
+        '  - description: Free the tag for the Crux subclass.\n'
         '    drop_custom_element_registration:\n'
         '      class_name: FooElement\n'
     )
@@ -6660,11 +6660,11 @@ class CxxAddIncludeTest(unittest.TestCase):
 
     def test_user_header_sorts_into_the_user_group(self):
         self.assertEqual(
-            self._add_include(self._SOURCE, '"brave/browser/brave_tabs.h"'),
+            self._add_include(self._SOURCE, '"crux/browser/crux_tabs.h"'),
             self._SOURCE.replace(
                 '#include "base/check.h"\n',
                 '#include "base/check.h"\n'
-                '#include "brave/browser/brave_tabs.h"\n',
+                '#include "crux/browser/crux_tabs.h"\n',
             ),
         )
 
@@ -6756,10 +6756,10 @@ class CxxAddIncludeTest(unittest.TestCase):
             namespace foo {
             """)
         self.assertEqual(
-            self._add_include(source, '"brave/browser/foo.h"'),
+            self._add_include(source, '"crux/browser/foo.h"'),
             source.replace(
                 '#include <vector>\n',
-                '#include <vector>\n\n#include "brave/browser/foo.h"\n',
+                '#include <vector>\n\n#include "crux/browser/foo.h"\n',
             ),
         )
 
@@ -6837,11 +6837,11 @@ class CxxAddIncludeTest(unittest.TestCase):
     def test_header_include_sorts_into_its_group(self):
         self.assertEqual(
             self._add_include(
-                self._HEADER, '"brave/browser/ui/brave_window.h"'
+                self._HEADER, '"crux/browser/ui/crux_window.h"'
             ),
             self._HEADER.replace(
                 '#include "build/build_config.h"\n',
-                '#include "brave/browser/ui/brave_window.h"\n'
+                '#include "crux/browser/ui/crux_window.h"\n'
                 '#include "build/build_config.h"\n',
             ),
         )
@@ -7100,10 +7100,10 @@ class CxxAddIncludeTest(unittest.TestCase):
             #include "base/check.h"
             """)
         self.assertEqual(
-            self._add_include(source, '"brave/foo.h"'),
+            self._add_include(source, '"crux/foo.h"'),
             source.replace(
                 '#include "content/public/browser/a.h"\n',
-                '#include "brave/foo.h"\n'
+                '#include "crux/foo.h"\n'
                 '#include "content/public/browser/a.h"\n',
             ),
         )
@@ -7116,10 +7116,10 @@ class CxxAddIncludeTest(unittest.TestCase):
             #include "chrome/browser/ui/views/foo_view.h"  // nogncheck
             """)
         self.assertEqual(
-            self._add_include(source, '"brave/foo.h"'),
+            self._add_include(source, '"crux/foo.h"'),
             source.replace(
                 '#include "chrome/browser/ui/views/foo_view.h"',
-                '#include "brave/foo.h"\n'
+                '#include "crux/foo.h"\n'
                 '#include "chrome/browser/ui/views/foo_view.h"',
             ),
         )
@@ -7127,7 +7127,7 @@ class CxxAddIncludeTest(unittest.TestCase):
     def test_several_headers_are_each_sorted(self):
         self.assertEqual(
             self._add_include(
-                self._SOURCE, '"brave/browser/b.h"', '<vector>', '"brave/a.h"'
+                self._SOURCE, '"crux/browser/b.h"', '<vector>', '"crux/a.h"'
             ),
             self._SOURCE.replace(
                 '#include <utility>\n',
@@ -7135,8 +7135,8 @@ class CxxAddIncludeTest(unittest.TestCase):
             ).replace(
                 '#include "base/check.h"\n',
                 '#include "base/check.h"\n'
-                '#include "brave/a.h"\n'
-                '#include "brave/browser/b.h"\n',
+                '#include "crux/a.h"\n'
+                '#include "crux/browser/b.h"\n',
             ),
         )
 
@@ -7155,10 +7155,10 @@ class CxxAddIncludeTest(unittest.TestCase):
             #include "content/public/browser/foo.h"
             """)
         self.assertEqual(
-            self._add_include(source, '"brave/foo.h"'),
+            self._add_include(source, '"crux/foo.h"'),
             source.replace(
                 '#include "base/check.h"\n',
-                '#include "base/check.h"\n#include "brave/foo.h"\n',
+                '#include "base/check.h"\n#include "crux/foo.h"\n',
             ),
         )
 
@@ -7182,10 +7182,10 @@ class CxxAddIncludeTest(unittest.TestCase):
             ),
         )
         self.assertEqual(
-            self._add_include(source, '"brave/foo.h"'),
+            self._add_include(source, '"crux/foo.h"'),
             source.replace(
                 '#include "base/check.h"\n',
-                '#include "base/check.h"\n#include "brave/foo.h"\n',
+                '#include "base/check.h"\n#include "crux/foo.h"\n',
             ),
         )
 
@@ -7249,10 +7249,10 @@ class CxxAddIncludeTest(unittest.TestCase):
             ),
         )
         self.assertEqual(
-            self._add_include(source, '"brave/foo.h"'),
+            self._add_include(source, '"crux/foo.h"'),
             source.replace(
                 '#import "chrome/browser/ui/cocoa/foo.h"\n',
-                '#include "brave/foo.h"\n'
+                '#include "crux/foo.h"\n'
                 '#import "chrome/browser/ui/cocoa/foo.h"\n',
             ),
         )
@@ -7301,10 +7301,10 @@ class CxxAddIncludeTest(unittest.TestCase):
             END_METADATA
             """)
         self.assertEqual(
-            self._add_include(source, '"brave/foo.h"'),
+            self._add_include(source, '"crux/foo.h"'),
             source.replace(
                 '#include "ui/base/metadata/metadata_impl_macros.h"\n',
-                '#include "brave/foo.h"\n'
+                '#include "crux/foo.h"\n'
                 '#include "ui/base/metadata/metadata_impl_macros.h"\n',
             ),
         )
@@ -7334,10 +7334,10 @@ class CxxAddIncludeTest(unittest.TestCase):
             #include "ui/views/view.h"
             """)
         self.assertEqual(
-            self._add_include(source, '"brave/foo.h"'),
+            self._add_include(source, '"crux/foo.h"'),
             source.replace(
                 '#include "base/check.h"\n',
-                '#include "base/check.h"\n#include "brave/foo.h"\n',
+                '#include "base/check.h"\n#include "crux/foo.h"\n',
             ),
         )
 
@@ -7410,14 +7410,14 @@ class CxxAddIncludeTest(unittest.TestCase):
 
     def test_one_header_of_a_list_already_included_fails(self):
         rewriter = plaster.CxxAddIncludeRewriter(
-            headers=['"brave/foo.h"', '"base/check.h"']
+            headers=['"crux/foo.h"', '"base/check.h"']
         )
         result, errors = rewriter.apply(
             self._SOURCE, count=1, description='test'
         )
         self.assertEqual(len(errors), 1)
         self.assertIn('"base/check.h" already included', errors[0])
-        self.assertIn('#include "brave/foo.h"\n', result)
+        self.assertIn('#include "crux/foo.h"\n', result)
 
     def test_source_opening_with_code_fails(self):
         errors = self._errors('namespace foo {}\n', '"base/check.h"')
@@ -7500,22 +7500,22 @@ class CxxAddIncludeTest(unittest.TestCase):
     def test_yaml_dispatches_to_the_rewriter(self):
         spec = plaster.Substitution.from_yaml(
             'substitutions:\n'
-            '  - description: include Brave\n'
+            '  - description: include Crux\n'
             '    add_include:\n'
             '      header:\n'
-            '        - "brave/foo.h"\n'
+            '        - "crux/foo.h"\n'
             '        - <vector>\n',
             namespace='cxx',
         )
         rewriter = spec.substitutions[0].rewriter
         self.assertIsInstance(rewriter, plaster.CxxAddIncludeRewriter)
-        self.assertEqual(rewriter._headers, ['"brave/foo.h"', '<vector>'])
+        self.assertEqual(rewriter._headers, ['"crux/foo.h"', '<vector>'])
 
 
 class CxxAddAfterIncludesTest(unittest.TestCase):
     """`add_after_includes` inserting code ahead of a source's declarations."""
 
-    _CODE = 'namespace brave {\nclass BraveFoo;\n}  // namespace brave'
+    _CODE = 'namespace crux {\nclass CruxFoo;\n}  // namespace crux'
 
     def _add(self, source: str, code: str = _CODE) -> str:
         rewriter = plaster.CxxAddAfterIncludesRewriter(code=code)
@@ -7793,7 +7793,7 @@ class CxxAddAfterIncludesTest(unittest.TestCase):
 
             namespace foo {
             """)
-        code = '#define BRAVE_FOO(x) \\\n  x'
+        code = '#define CRUX_FOO(x) \\\n  x'
         self.assertEqual(
             self._add(source, code),
             source.replace(
@@ -8391,14 +8391,14 @@ class AstGrepCompositionTest(unittest.TestCase):
 
     def test_add_friend_single_expands_to_one_operation(self):
         rewriter = plaster.CxxAddFriendRewriter.parse(
-            {'class_name': 'C', 'friend_type': 'class BraveC'}, description='d'
+            {'class_name': 'C', 'friend_type': 'class CruxC'}, description='d'
         )
         self.assertEqual(
             rewriter.operations(1),
             [
                 plaster.Operation(
                     'cxx.add_friend',
-                    {'class_name': 'C', 'friend_type': 'class BraveC'},
+                    {'class_name': 'C', 'friend_type': 'class CruxC'},
                 )
             ],
         )
@@ -8409,7 +8409,7 @@ class AstGrepCompositionTest(unittest.TestCase):
         rewriter = plaster.CxxAddFriendRewriter.parse(
             {
                 'class_name': 'C',
-                'friend_type': ['class BraveC', 'class BraveCTest'],
+                'friend_type': ['class CruxC', 'class CruxCTest'],
             },
             description='d',
         )
@@ -8418,11 +8418,11 @@ class AstGrepCompositionTest(unittest.TestCase):
             [
                 plaster.Operation(
                     'cxx.add_friend',
-                    {'class_name': 'C', 'friend_type': 'class BraveCTest'},
+                    {'class_name': 'C', 'friend_type': 'class CruxCTest'},
                 ),
                 plaster.Operation(
                     'cxx.add_friend',
-                    {'class_name': 'C', 'friend_type': 'class BraveC'},
+                    {'class_name': 'C', 'friend_type': 'class CruxC'},
                 ),
             ],
         )
@@ -9738,7 +9738,7 @@ class AstRewriterTest(unittest.TestCase):
         count = rewriter.run(
             plaster.Operation(
                 'cxx.add_friend',
-                {'class_name': 'C', 'friend_type': 'class BraveC'},
+                {'class_name': 'C', 'friend_type': 'class CruxC'},
             )
         )
         self.assertEqual(count, 1)
@@ -9746,7 +9746,7 @@ class AstRewriterTest(unittest.TestCase):
         self.assertEqual(
             rewriter.content,
             'class C {\n public:\n  void Foo();\n'
-            ' private:\n  friend class BraveC;\n  int x_;\n};\n',
+            ' private:\n  friend class CruxC;\n  int x_;\n};\n',
         )
 
     def test_add_friend_no_private_section(self):
@@ -9755,7 +9755,7 @@ class AstRewriterTest(unittest.TestCase):
             rewriter.run(
                 plaster.Operation(
                     'cxx.add_friend',
-                    {'class_name': 'C', 'friend_type': 'class BraveC'},
+                    {'class_name': 'C', 'friend_type': 'class CruxC'},
                 )
             ),
             0,
@@ -11347,7 +11347,7 @@ class OverrideFeatureDefaultStateTest(unittest.TestCase):
     # to `BASE_OVERRIDDEN_FEATURE`: `count` answers "is this override in
     # force", not "did the text change shape", so the substitution can never
     # silently stop applying just because upstream's own default has
-    # converged on the value Brave wants.
+    # converged on the value Crux wants.
 
     def test_still_matches_when_two_argument_form_already_has_the_value(self):
         source = 'BASE_FEATURE(kFoo, base::FEATURE_DISABLED_BY_DEFAULT);'
@@ -11603,7 +11603,7 @@ class AllInsertionMacrosTest(unittest.TestCase):
             '# found in the LICENSE file.\n'
             '\n'
             'import("//base/allocator/allocator.gni")\n',
-            code='import("//brave/browser/sources.gni")',
+            code='import("//crux/browser/sources.gni")',
         )
         self.assertEqual(matches, 1)
         self.assertEqual(
@@ -11611,7 +11611,7 @@ class AllInsertionMacrosTest(unittest.TestCase):
             '# Copyright 2014 The Chromium Authors\n'
             '# found in the LICENSE file.\n'
             '\n'
-            'import("//brave/browser/sources.gni")\n'
+            'import("//crux/browser/sources.gni")\n'
             '\n'
             'import("//base/allocator/allocator.gni")\n',
         )
@@ -11623,7 +11623,7 @@ class AllInsertionMacrosTest(unittest.TestCase):
             '// found in the LICENSE file.\n'
             '\n'
             '#include "a.h"\n',
-            code='#include "brave/b.h"',
+            code='#include "crux/b.h"',
         )
         self.assertEqual(matches, 1)
         self.assertEqual(
@@ -11631,7 +11631,7 @@ class AllInsertionMacrosTest(unittest.TestCase):
             '// Copyright 2016 The Chromium Authors\n'
             '// found in the LICENSE file.\n'
             '\n'
-            '#include "brave/b.h"\n'
+            '#include "crux/b.h"\n'
             '\n'
             '#include "a.h"\n',
         )
@@ -11640,13 +11640,13 @@ class AllInsertionMacrosTest(unittest.TestCase):
         matches, content = self._run(
             'all.add_after_copyright_notice',
             '#!/usr/bin/env python3\n#\n# Copyright 2013\n\nimport os\n',
-            code='import brave',
+            code='import crux',
         )
         self.assertEqual(matches, 1)
         self.assertEqual(
             content,
             '#!/usr/bin/env python3\n#\n# Copyright 2013\n\n'
-            'import brave\n\nimport os\n',
+            'import crux\n\nimport os\n',
         )
 
     def test_add_after_copyright_notice_spans_a_block_comment(self):
@@ -11804,7 +11804,7 @@ class GnEditQuotingTest(unittest.TestCase):
     def test_an_ordinary_label_is_left_alone(self):
         # The overwhelmingly common case: quoting it would only add noise to
         # the command plaster builds.
-        for value in ('//brave/foo', '//brave/foo:bar', 'a/b/c.cc', ':dep'):
+        for value in ('//crux/foo', '//crux/foo:bar', 'a/b/c.cc', ':dep'):
             self.assertEqual(plaster._quote_for_gn_command(value), value)
 
     def test_a_value_with_a_space_is_quoted(self):
@@ -11870,9 +11870,9 @@ class GnEditSandboxTest(unittest.TestCase):
         )
         with plaster.GnEditSandbox(noted) as sandbox:
             outcome = sandbox.run(
-                command='add deps //brave/x', pattern='//:foo'
+                command='add deps //crux/x', pattern='//:foo'
             )
-        self.assertIn('//brave/x', outcome.contents)
+        self.assertIn('//crux/x', outcome.contents)
 
     def test_the_root_is_laid_out_for_gn(self):
         with plaster.GnEditSandbox(self._TARGET) as sandbox:
@@ -11922,10 +11922,10 @@ class GnEditSandboxTest(unittest.TestCase):
     def test_an_edit_reports_the_new_contents_and_that_it_changed(self):
         with plaster.GnEditSandbox(self._TARGET) as sandbox:
             outcome = sandbox.run(
-                command='add deps //brave/a', pattern='//:foo'
+                command='add deps //crux/a', pattern='//:foo'
             )
         self.assertTrue(outcome.changed)
-        self.assertIn('"//brave/a"', outcome.contents)
+        self.assertIn('"//crux/a"', outcome.contents)
 
     def test_a_redundant_edit_reports_no_change(self):
         # gn edits are idempotent, which is what makes "unchanged" a usable
@@ -11938,20 +11938,20 @@ class GnEditSandboxTest(unittest.TestCase):
     def test_an_unmatched_pattern_raises(self):
         with plaster.GnEditSandbox(self._TARGET) as sandbox:
             with self.assertRaises(plaster.GnEditError) as cm:
-                sandbox.run(command='add deps //brave/a', pattern='//:nope')
+                sandbox.run(command='add deps //crux/a', pattern='//:nope')
         self.assertIn('Target(s) not found', str(cm.exception))
 
     def test_a_command_gn_rejects_raises(self):
         with plaster.GnEditSandbox(self._TARGET) as sandbox:
             with self.assertRaises(plaster.GnEditError) as cm:
-                sandbox.run(command='bogus deps //brave/a', pattern='//:foo')
+                sandbox.run(command='bogus deps //crux/a', pattern='//:foo')
         self.assertIn('Unknown edit command', str(cm.exception))
 
     def test_a_missing_binary_is_reported_as_a_gn_edit_error(self):
         with mock.patch.object(plaster, 'GN_BIN', '/nonexistent/gn') as _:
             with plaster.GnEditSandbox(self._TARGET) as sandbox:
                 with self.assertRaises(plaster.GnEditError) as cm:
-                    sandbox.run(command='add deps //brave/a', pattern='//:foo')
+                    sandbox.run(command='add deps //crux/a', pattern='//:foo')
         self.assertIn('gn binary is missing', str(cm.exception))
 
     def test_gni_contents_are_editable_under_the_build_file_name(self):
@@ -11962,10 +11962,10 @@ class GnEditSandboxTest(unittest.TestCase):
         )
         with plaster.GnEditSandbox(gni) as sandbox:
             outcome = sandbox.run(
-                command='add deps //brave/a', pattern='//:inner'
+                command='add deps //crux/a', pattern='//:inner'
             )
         self.assertTrue(outcome.changed)
-        self.assertIn('"//brave/a"', outcome.contents)
+        self.assertIn('"//crux/a"', outcome.contents)
 
 
 class GnEditEngineTest(unittest.TestCase):
@@ -12006,11 +12006,11 @@ class GnEditEngineTest(unittest.TestCase):
             self._OP_ID,
             {
                 'target': 'foo',
-                'values': '//brave/a',
+                'values': '//crux/a',
             },
         )
         self.assertTrue(outcome.changed)
-        self.assertIn('"//brave/a"', engine.content)
+        self.assertIn('"//crux/a"', engine.content)
 
     def test_content_accumulates_across_runs(self):
         # A composed rewriter may emit several operations, each building on
@@ -12028,7 +12028,7 @@ class GnEditEngineTest(unittest.TestCase):
             {
                 'target': 'foo',
                 'attribute': 'deps',
-                'values': '//brave/a',
+                'values': '//crux/a',
             },
         )
         engine.run(
@@ -12039,7 +12039,7 @@ class GnEditEngineTest(unittest.TestCase):
                 'values': 'x.cc',
             },
         )
-        self.assertIn('"//brave/a"', engine.content)
+        self.assertIn('"//crux/a"', engine.content)
         self.assertIn('"x.cc"', engine.content)
 
     def test_content_is_unchanged_after_a_redundant_run(self):
@@ -12370,13 +12370,13 @@ class GnEditRewriterTest(unittest.TestCase):
 
     def test_apply_adds_the_values(self):
         rewriter = self._parse(
-            {'target': 'foo', 'list_name': 'deps', 'values': ['//brave/a']}
+            {'target': 'foo', 'list_name': 'deps', 'values': ['//crux/a']}
         )
         result, errors = rewriter.apply(
             'source_set("foo") {\n  deps = []\n}\n', count=1, description='d'
         )
         self.assertEqual(errors, [])
-        self.assertIn('"//brave/a"', result)
+        self.assertIn('"//crux/a"', result)
 
     def test_apply_reports_an_edit_that_changed_nothing(self):
         rewriter = self._parse(
@@ -12394,7 +12394,7 @@ class GnEditRewriterTest(unittest.TestCase):
         # reported like any other substitution failure rather than aborting
         # the run with a traceback.
         rewriter = self._parse(
-            {'target': 'nope', 'list_name': 'deps', 'values': '//brave/a'}
+            {'target': 'nope', 'list_name': 'deps', 'values': '//crux/a'}
         )
         source = 'source_set("foo") {\n}\n'
         result, errors = rewriter.apply(source, count=1, description='d')
@@ -12418,7 +12418,7 @@ class GnEditRewriterTest(unittest.TestCase):
                 {
                     'target': 'foo',
                     'list_name': 'deps',
-                    'values': ['//brave/a', '//brave/b'],
+                    'values': ['//crux/a', '//crux/b'],
                 }
             ).apply(
                 'source_set("foo") {\n  deps = []\n}\n',
@@ -12426,7 +12426,7 @@ class GnEditRewriterTest(unittest.TestCase):
                 description='d',
             )
         self.assertEqual(len(calls), 1)
-        self.assertIn('add deps //brave/a //brave/b', calls[0])
+        self.assertIn('add deps //crux/a //crux/b', calls[0])
 
     def test_apply_quotes_a_value_needing_it(self):
         calls = []
@@ -12481,11 +12481,11 @@ class GnEditRewriterTest(unittest.TestCase):
             '}\n'
         )
         for attribute, value in (
-            ('configs', '//brave/common:constants_configs'),
-            ('deps', '//brave/a'),
-            ('public_deps', '//brave/b'),
-            ('sources', 'brave.cc'),
-            ('visibility', '//brave/content/*'),
+            ('configs', '//crux/common:constants_configs'),
+            ('deps', '//crux/a'),
+            ('public_deps', '//crux/b'),
+            ('sources', 'crux.cc'),
+            ('visibility', '//crux/content/*'),
         ):
             with self.subTest(attribute):
                 result, errors = self._parse(
@@ -12516,7 +12516,7 @@ class GnEditRewriterTest(unittest.TestCase):
             {
                 'target': 'foo',
                 'list_name': 'visibility',
-                'values': '//brave/content/*',
+                'values': '//crux/content/*',
             }
         ).apply(
             'source_set("foo") {\n  sources = [ "a.cc" ]\n}\n',
@@ -12524,7 +12524,7 @@ class GnEditRewriterTest(unittest.TestCase):
             description='d',
         )
         self.assertEqual(errors, [])
-        self.assertIn('visibility = [ "//brave/content/*" ]', result)
+        self.assertIn('visibility = [ "//crux/content/*" ]', result)
 
 
 class GnEditDispatchTest(unittest.TestCase):
@@ -12567,13 +12567,13 @@ class GnEditDispatchTest(unittest.TestCase):
             'BUILD.gn',
             self._SOURCE,
             'substitutions:\n'
-            '  - description: Depend on the Brave omnibox additions.\n'
+            '  - description: Depend on the Crux omnibox additions.\n'
             '    insert_into_list:\n'
             '      target: browser\n'
             '      list_name: deps\n'
             '      values:\n'
-            '        - //brave/components/omnibox/browser\n'
-            '        - //brave/components/omnibox/common\n',
+            '        - //crux/components/omnibox/browser\n'
+            '        - //crux/components/omnibox/common\n',
         )
         self.assertEqual(
             result,
@@ -12581,8 +12581,8 @@ class GnEditDispatchTest(unittest.TestCase):
             '  sources = [ "browser.cc" ]\n'
             '  deps = [\n'
             '    "//base",\n'
-            '    "//brave/components/omnibox/browser",\n'
-            '    "//brave/components/omnibox/common",\n'
+            '    "//crux/components/omnibox/browser",\n'
+            '    "//crux/components/omnibox/common",\n'
             '  ]\n'
             '}\n',
         )
@@ -12592,45 +12592,45 @@ class GnEditDispatchTest(unittest.TestCase):
             'BUILD.gn',
             self._SOURCE,
             'substitutions:\n'
-            '  - description: Build the Brave sources.\n'
+            '  - description: Build the Crux sources.\n'
             '    insert_into_list:\n'
             '      target: browser\n'
             '      list_name: sources\n'
-            '      values: //brave/components/omnibox/browser/extra.cc\n',
+            '      values: //crux/components/omnibox/browser/extra.cc\n',
         )
-        self.assertIn('"//brave/components/omnibox/browser/extra.cc"', result)
+        self.assertIn('"//crux/components/omnibox/browser/extra.cc"', result)
 
     def test_several_substitutions_accumulate(self):
         result = self._apply(
             'BUILD.gn',
             self._SOURCE,
             'substitutions:\n'
-            '  - description: Add the Brave deps.\n'
+            '  - description: Add the Crux deps.\n'
             '    insert_into_list:\n'
             '      target: browser\n'
             '      list_name: deps\n'
-            '      values: //brave/components/omnibox/browser\n'
-            '  - description: Add the Brave sources.\n'
+            '      values: //crux/components/omnibox/browser\n'
+            '  - description: Add the Crux sources.\n'
             '    insert_into_list:\n'
             '      target: browser\n'
             '      list_name: sources\n'
-            '      values: //brave/x.cc\n',
+            '      values: //crux/x.cc\n',
         )
-        self.assertIn('"//brave/components/omnibox/browser"', result)
-        self.assertIn('"//brave/x.cc"', result)
+        self.assertIn('"//crux/components/omnibox/browser"', result)
+        self.assertIn('"//crux/x.cc"', result)
 
     def test_applies_to_a_gni_target(self):
         result = self._apply(
             'sources.gni',
             'template("t") {\n  source_set("inner") {\n    deps = []\n  }\n}\n',
             'substitutions:\n'
-            '  - description: Depend on the Brave additions.\n'
+            '  - description: Depend on the Crux additions.\n'
             '    insert_into_list:\n'
             '      target: inner\n'
             '      list_name: deps\n'
-            '      values: //brave/a\n',
+            '      values: //crux/a\n',
         )
-        self.assertIn('"//brave/a"', result)
+        self.assertIn('"//crux/a"', result)
 
     def test_only_the_named_target_is_edited(self):
         result = self._apply(
@@ -12647,12 +12647,12 @@ class GnEditDispatchTest(unittest.TestCase):
             '    insert_into_list:\n'
             '      target: a\n'
             '      list_name: deps\n'
-            '      values: //brave/a\n',
+            '      values: //crux/a\n',
         )
         self.assertEqual(
             result,
             'source_set("a") {\n'
-            '  deps = [ "//brave/a" ]\n'
+            '  deps = [ "//crux/a" ]\n'
             '}\n'
             '\n'
             'source_set("b") {\n'
@@ -12678,11 +12678,11 @@ class GnEditDispatchTest(unittest.TestCase):
             'BUILD.gn',
             source,
             'substitutions:\n'
-            '  - description: Add a Brave dep.\n'
+            '  - description: Add a Crux dep.\n'
             '    insert_into_list:\n'
             '      target: browser\n'
             '      list_name: deps\n'
-            '      values: //brave/a\n',
+            '      values: //crux/a\n',
         )
         self.assertEqual(
             result,
@@ -12691,7 +12691,7 @@ class GnEditDispatchTest(unittest.TestCase):
             '  # An inner comment.\n'
             '  deps = [\n'
             '    "//base",\n'
-            '    "//brave/a",\n'
+            '    "//crux/a",\n'
             '  ]\n'
             '\n'
             '  if (is_android) {\n'
@@ -12724,7 +12724,7 @@ class GnEditDispatchTest(unittest.TestCase):
                 '    insert_into_list:\n'
                 '      target: nope\n'
                 '      list_name: deps\n'
-                '      values: //brave/a\n',
+                '      values: //crux/a\n',
             )
         self.assertIn('Target(s) not found', str(cm.exception))
 
@@ -12739,7 +12739,7 @@ class GnEditDispatchTest(unittest.TestCase):
                 '    insert_into_list:\n'
                 '      target: browser\n'
                 '      list_name: deps\n'
-                '      values: //brave/a\n',
+                '      values: //crux/a\n',
             )
         self.assertIn('does not accept a count other than 1', str(cm.exception))
 
@@ -12750,11 +12750,11 @@ class GnEditDispatchTest(unittest.TestCase):
                 self._SOURCE,
                 'blank_macros_for_ast_parsing: true\n'
                 'substitutions:\n'
-                '  - description: Add a Brave dep.\n'
+                '  - description: Add a Crux dep.\n'
                 '    insert_into_list:\n'
                 '      target: browser\n'
                 '      list_name: deps\n'
-                '      values: //brave/a\n',
+                '      values: //crux/a\n',
             )
         self.assertIn('only supported for C++ sources', str(cm.exception))
 
@@ -12768,7 +12768,7 @@ class GnEditDispatchTest(unittest.TestCase):
                 '    insert_into_list:\n'
                 '      target: browser\n'
                 '      list_name: deps\n'
-                '      values: //brave/a\n',
+                '      values: //crux/a\n',
             )
         self.assertIn('not available for this source', str(cm.exception))
 
@@ -12791,19 +12791,19 @@ class GnEditDispatchTest(unittest.TestCase):
             'BUILD.gn',
             self._SOURCE,
             'substitutions:\n'
-            '  - description: Add a Brave dep.\n'
+            '  - description: Add a Crux dep.\n'
             '    insert_into_list:\n'
             '      target: browser\n'
             '      list_name: deps\n'
-            '      values: //brave/a\n',
+            '      values: //crux/a\n',
         )
         patch = (
-            self.fake_chromium_src.brave_patches
+            self.fake_chromium_src.crux_patches
             / 'components-omnibox-browser-BUILD.gn.patch'
         )
         self.assertTrue(patch.exists())
         contents = patch.read_text()
-        self.assertIn('+    "//brave/a",', contents)
+        self.assertIn('+    "//crux/a",', contents)
 
 
 class GnBinaryPathTest(unittest.TestCase):
@@ -12884,7 +12884,7 @@ class RepositoriesTest(unittest.TestCase):
         ]
 
     def test_the_fixture_lists_chromium_only(self):
-        """The fake repo mirrors a brave-core patching `src` alone."""
+        """The fake repo mirrors a crux-core patching `src` alone."""
         self.assertEqual(
             list(plaster.Repositories.load()), [repository.chromium]
         )
@@ -12939,7 +12939,7 @@ class RepositoriesTest(unittest.TestCase):
         self.assertFalse(entry.is_chromium)
         self.assertEqual(entry.relative_to_chromium, Path('v8'))
         self.assertEqual(
-            entry.from_brave().resolve(), self.fake_chromium_src.chromium / 'v8'
+            entry.from_crux().resolve(), self.fake_chromium_src.chromium / 'v8'
         )
 
     def test_find_returns_none_for_an_unlisted_path(self):
@@ -13034,12 +13034,12 @@ class RepositoriesTest(unittest.TestCase):
         self.assertIn('Failed to read', str(context.exception))
 
     def test_the_real_file_lists_chromium_and_parses(self):
-        """brave-core's own repositories file is valid and names `src`.
+        """crux-core's own repositories file is valid and names `src`.
 
-        Read through `BRAVE_ROOT_FROM_FILE` rather than `repository.brave`,
+        Read through `CRUX_ROOT_FROM_FILE` rather than `repository.crux`,
         which the fixture has pointed at the fake repo by this point.
         """
-        real = BRAVE_ROOT_FROM_FILE / 'patches' / '.repositories.cfg'
+        real = CRUX_ROOT_FROM_FILE / 'patches' / '.repositories.cfg'
         entries = list(plaster.Repositories(real.read_bytes()))
         self.assertIn(repository.chromium, entries)
         # `src` is the fallback, so it has to sort last.
@@ -13126,7 +13126,7 @@ class PlasterTargetTest(unittest.TestCase):
         """A path that is not under `rewrite/` cannot name a source."""
         with self.assertRaises(plaster.PlasterError) as context:
             plaster.PlasterTarget.resolve(
-                repository.brave.root / 'patches' / 'foo.yaml'
+                repository.crux.root / 'patches' / 'foo.yaml'
             )
         self.assertIn('is not under', str(context.exception))
 
@@ -13203,24 +13203,24 @@ class SubrepositoryPlasterTest(unittest.TestCase):
         self.plaster_path.parent.mkdir(parents=True, exist_ok=True)
         self.plaster_path.write_text('''
           substitutions:
-            - description: Replace Chromium with Brave
+            - description: Replace Chromium with Crux
               regex:
                 re_pattern: 'Chromium'
-                replace: 'Brave'
+                replace: 'Crux'
         ''')
 
     def test_apply_patches_the_source_in_the_subrepository(self):
         """The source is rewritten in the repository that holds it."""
         plaster.PlasterFile(self.plaster_path).apply()
         self.assertEqual(
-            (self.v8 / self.SOURCE).read_text(), 'Compiled by Brave.\n'
+            (self.v8 / self.SOURCE).read_text(), 'Compiled by Crux.\n'
         )
 
     def test_apply_writes_the_patch_under_the_repository_directory(self):
         """The patch lands where `apply_patches` looks for it."""
         plaster.PlasterFile(self.plaster_path).apply()
         patch = (
-            self.fake_chromium_src.brave_patches
+            self.fake_chromium_src.crux_patches
             / 'v8'
             / 'src-codegen-compiler.cc.patch'
         )
@@ -13234,7 +13234,7 @@ class SubrepositoryPlasterTest(unittest.TestCase):
         it."""
         plaster.PlasterFile(self.plaster_path).apply()
         patchinfo_path = (
-            self.fake_chromium_src.brave_patches
+            self.fake_chromium_src.crux_patches
             / 'v8'
             / 'src-codegen-compiler.cc.patchinfo'
         )
@@ -13271,7 +13271,7 @@ class SubrepositoryPlasterTest(unittest.TestCase):
         plaster_file = plaster.PlasterFile(self.plaster_path)
         plaster_file.apply()
         patch = (
-            self.fake_chromium_src.brave_patches
+            self.fake_chromium_src.crux_patches
             / 'v8'
             / 'src-codegen-compiler.cc.patch'
         )

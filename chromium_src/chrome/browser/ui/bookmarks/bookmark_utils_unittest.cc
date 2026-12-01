@@ -10,22 +10,22 @@
 
 namespace chrome {
 
-TEST(BraveBookmarkUtilsTest, ChromeUISchemeIsDisplayedAsBrave) {
-  EXPECT_EQ(u"brave://settings",
+TEST(CruxBookmarkUtilsTest, ChromeUISchemeIsDisplayedAsCrux) {
+  EXPECT_EQ(u"crux://settings",
             FormatBookmarkURLForDisplay(GURL("chrome://settings/")));
 
   // Only the scheme changes; path and query are preserved.
-  EXPECT_EQ(u"brave://settings/clearBrowserData?foo=bar",
+  EXPECT_EQ(u"crux://settings/clearBrowserData?foo=bar",
             FormatBookmarkURLForDisplay(
                 GURL("chrome://settings/clearBrowserData?foo=bar")));
 }
 
-TEST(BraveBookmarkUtilsTest, BraveUISchemeIsDisplayedUnchanged) {
-  EXPECT_EQ(u"brave://settings",
-            FormatBookmarkURLForDisplay(GURL("brave://settings/")));
+TEST(CruxBookmarkUtilsTest, CruxUISchemeIsDisplayedUnchanged) {
+  EXPECT_EQ(u"crux://settings",
+            FormatBookmarkURLForDisplay(GURL("crux://settings/")));
 }
 
-TEST(BraveBookmarkUtilsTest, OtherSchemesAreNotRebranded) {
+TEST(CruxBookmarkUtilsTest, OtherSchemesAreNotRebranded) {
   EXPECT_EQ(u"https://example.com",
             FormatBookmarkURLForDisplay(GURL("https://example.com/")));
 

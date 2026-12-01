@@ -3,16 +3,16 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CONTENT_BROWSER_WORKER_HOST_SHARED_WORKER_HOST_H_
-#define BRAVE_CHROMIUM_SRC_CONTENT_BROWSER_WORKER_HOST_SHARED_WORKER_HOST_H_
+#ifndef CRUX_CHROMIUM_SRC_CONTENT_BROWSER_WORKER_HOST_SHARED_WORKER_HOST_H_
+#define CRUX_CHROMIUM_SRC_CONTENT_BROWSER_WORKER_HOST_SHARED_WORKER_HOST_H_
 
-#include "brave/components/brave_shields/core/common/shields_settings.mojom.h"
+#include "crux/components/crux_shields/core/common/shields_settings.mojom.h"
 
 #define CreateNetworkFactoryParamsForSubresources                        \
   UnusedFunction();                                                      \
-  void GetBraveShieldsSettings(                                          \
+  void GetCruxShieldsSettings(                                          \
       const GURL& url,                                                   \
-      base::OnceCallback<void(brave_shields::mojom::ShieldsSettingsPtr)> \
+      base::OnceCallback<void(crux_shields::mojom::ShieldsSettingsPtr)> \
           callback);                                                     \
   network::mojom::URLLoaderFactoryParamsPtr                              \
       CreateNetworkFactoryParamsForSubresources
@@ -21,4 +21,4 @@
 
 #undef CreateNetworkFactoryParamsForSubresources
 
-#endif  // BRAVE_CHROMIUM_SRC_CONTENT_BROWSER_WORKER_HOST_SHARED_WORKER_HOST_H_
+#endif  // CRUX_CHROMIUM_SRC_CONTENT_BROWSER_WORKER_HOST_SHARED_WORKER_HOST_H_

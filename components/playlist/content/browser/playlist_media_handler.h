@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_MEDIA_HANDLER_H_
-#define BRAVE_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_MEDIA_HANDLER_H_
+#ifndef CRUX_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_MEDIA_HANDLER_H_
+#define CRUX_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_MEDIA_HANDLER_H_
 
 #include <variant>
 #include <vector>
 
 #include "base/functional/callback_forward.h"
 #include "base/values.h"
-#include "brave/components/playlist/core/common/mojom/playlist.mojom.h"
+#include "crux/components/playlist/core/common/mojom/playlist.mojom.h"
 #include "content/public/browser/render_frame_host_receiver_set.h"
 #include "content/public/browser/web_contents_user_data.h"
 #include "mojo/public/cpp/bindings/pending_associated_receiver.h"
@@ -30,7 +30,7 @@ namespace playlist {
 // of which reside in renderer processes (in `PlaylistRenderFrameObserver`s)
 // that host the sending remote `RenderFrame`s of the `WebContents` that was
 // passed to the constructor. `mojom::PlaylistMediaResponder` is exposed to
-// `RenderFrame`s in `BraveContentBrowserClient`'s
+// `RenderFrame`s in `CruxContentBrowserClient`'s
 // `RegisterAssociatedInterfaceBindersForRenderFrameHost()`.
 // Depending on the callback you pass to
 // `PlaylistMediaHandler::CreateForWebContents()`,
@@ -77,4 +77,4 @@ class PlaylistMediaHandler final
 
 }  // namespace playlist
 
-#endif  // BRAVE_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_MEDIA_HANDLER_H_
+#endif  // CRUX_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_MEDIA_HANDLER_H_

@@ -1,9 +1,9 @@
 diff --git a/tools/grit/grit/gather/policy_json.py b/tools/grit/grit/gather/policy_json.py
-index fab392b2ce37e0c3c2d36fb1f5e6a006bc0215f8..ede69467a81b593c023822db582bbfe9d7558ef4 100644
+index fab392b2ce37e0c3c2d36fb1f5e6a006bc0215f8..49de056a9775d197fbbed3110957e69e825e2640 100644
 --- a/tools/grit/grit/gather/policy_json.py
 +++ b/tools/grit/grit/gather/policy_json.py
 @@ -401,3 +401,4 @@ def ValidateForPresubmit(data, is_policy=True):
    else:
      policy_json.data = {'messages': data}
      policy_json._AddMessages()
-+from brave_chromium_utils import inline_chromium_src_override; inline_chromium_src_override(globals(), locals())
++from crux_chromium_utils import inline_chromium_src_override; inline_chromium_src_override(globals(), locals())

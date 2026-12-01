@@ -6,7 +6,7 @@
 import { mangle } from 'lit_mangler'
 
 mangle((root) => {
-  // Brave disables email verification, which would leave the card with only
+  // Crux disables email verification, which would leave the card with only
   // its heading. Hidden rather than removed, since the element's `$` declares
   // #emailSharedMenu.
   const emailVerificationCard = root

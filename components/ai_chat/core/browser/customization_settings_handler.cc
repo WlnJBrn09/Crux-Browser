@@ -3,17 +3,17 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/customization_settings_handler.h"
+#include "crux/components/ai_chat/core/browser/customization_settings_handler.h"
 
 #include <string>
 #include <utility>
 
 #include "base/check.h"
 #include "base/functional/bind.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/customization_settings.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/ai_chat/core/common/prefs.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/customization_settings.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/common/prefs.h"
 #include "mojo/public/cpp/bindings/remote.h"
 
 namespace ai_chat {
@@ -31,12 +31,12 @@ CustomizationSettingsHandler::CustomizationSettingsHandler(PrefService* prefs)
 
   // Watch for changes to customization and memory preferences
   pref_change_registrar_.Add(
-      prefs::kBraveAIChatUserCustomizations,
+      prefs::kCruxAIChatUserCustomizations,
       base::BindRepeating(
           &CustomizationSettingsHandler::OnCustomizationsChanged,
           base::Unretained(this)));
   pref_change_registrar_.Add(
-      prefs::kBraveAIChatUserMemories,
+      prefs::kCruxAIChatUserMemories,
       base::BindRepeating(&CustomizationSettingsHandler::OnMemoriesChanged,
                           base::Unretained(this)));
 }

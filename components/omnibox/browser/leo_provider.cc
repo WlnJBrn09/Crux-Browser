@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/omnibox/browser/leo_provider.h"
+#include "crux/components/omnibox/browser/leo_provider.h"
 
 #include <utility>
 
 #include "base/check.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/omnibox/browser/leo_action.h"
-#include "components/grit/brave_components_strings.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/omnibox/browser/leo_action.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/omnibox/browser/autocomplete_input.h"
 #include "components/omnibox/browser/autocomplete_match.h"
 #include "components/omnibox/browser/autocomplete_provider_client.h"
@@ -21,7 +21,7 @@
 
 namespace {
 
-constexpr char kIsMatchFromLeoProviderKey[] = "match-from-brave-leo-provider";
+constexpr char kIsMatchFromLeoProviderKey[] = "match-from-crux-leo-provider";
 
 bool IsInputSearchType(const AutocompleteInput& input) {
   switch (input.type()) {
@@ -47,7 +47,7 @@ bool LeoProvider::IsMatchFromLeoProvider(const AutocompleteMatch& match) {
 }
 
 LeoProvider::LeoProvider(AutocompleteProviderClient* client)
-    : AutocompleteProvider(Type::kBraveLeo), client_(client) {
+    : AutocompleteProvider(Type::kCruxLeo), client_(client) {
   CHECK(base::FeatureList::IsEnabled(ai_chat::features::kAIChat));
   CHECK(client_);
 }

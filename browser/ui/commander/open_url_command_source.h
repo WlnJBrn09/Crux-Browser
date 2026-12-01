@@ -8,13 +8,13 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef BRAVE_BROWSER_UI_COMMANDER_OPEN_URL_COMMAND_SOURCE_H_
-#define BRAVE_BROWSER_UI_COMMANDER_OPEN_URL_COMMAND_SOURCE_H_
+#ifndef CRUX_BROWSER_UI_COMMANDER_OPEN_URL_COMMAND_SOURCE_H_
+#define CRUX_BROWSER_UI_COMMANDER_OPEN_URL_COMMAND_SOURCE_H_
 
 #include <utility>
 #include <vector>
 
-#include "brave/browser/ui/commander/command_source.h"
+#include "crux/browser/ui/commander/command_source.h"
 #include "url/gurl.h"
 
 namespace commander {
@@ -40,4 +40,4 @@ class OpenURLCommandSource : public CommandSource {
 
 }  // namespace commander
 
-#endif  // BRAVE_BROWSER_UI_COMMANDER_OPEN_URL_COMMAND_SOURCE_H_
+#endif  // CRUX_BROWSER_UI_COMMANDER_OPEN_URL_COMMAND_SOURCE_H_

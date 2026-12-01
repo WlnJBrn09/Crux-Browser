@@ -7,7 +7,7 @@
 
 #define AddDataPackFromPath(...)                                    \
   AddDataPackFromPath(                                              \
-      pak_path.AppendASCII("brave_components_tests_resources.pak"), \
+      pak_path.AppendASCII("crux_components_tests_resources.pak"), \
       ui::kScaleFactorNone);                                        \
   ui::ResourceBundle::GetSharedInstance().AddDataPackFromPath(__VA_ARGS__)
 

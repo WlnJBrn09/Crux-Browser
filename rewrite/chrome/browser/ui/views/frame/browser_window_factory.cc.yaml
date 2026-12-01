@@ -5,20 +5,20 @@
 
 substitutions:
   - description: |-
-      Create BraveBrowserView in CreateBrowserWindow
+      Create CruxBrowserView in CreateBrowserWindow
 
-      The Brave headers are included by the chromium_src shadow of this file.
+      The Crux headers are included by the chromium_src shadow of this file.
       Renaming every token also changes the `BrowserView* view` declaration and
       the BrowserView::GetBrowserViewForBrowser static call, matching what the
       former #define did; both resolve through the subclass.
     rename_class:
       class_name: BrowserView
-      rename: BraveBrowserView
+      rename: CruxBrowserView
 
   - description: |-
-      Create BraveBrowserWidget in CreateBrowserWindow
+      Create CruxBrowserWidget in CreateBrowserWindow
 
-      Use Brave's BrowserWidget subclass for the browser window.
+      Use Crux's BrowserWidget subclass for the browser window.
     rename_class:
       class_name: BrowserWidget
-      rename: BraveBrowserWidget
+      rename: CruxBrowserWidget

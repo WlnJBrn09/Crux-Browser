@@ -10,7 +10,7 @@
 
 namespace {
 
-constexpr char kBraveBrandNameForCHUA[] = "Brave";
+constexpr char kCruxBrandNameForCHUA[] = "Crux";
 
 }  // namespace
 
@@ -26,15 +26,15 @@ std::string BuildModelInfo() {
 // name, but on MacOS we use different names for different channels (adding Beta
 // or Nightly, for example). In the UA client hint, though, we want a consistent
 // name regardless of the channel, so we just hard-code it. Note, that we use
-// IDS_PRODUCT_NAME from app/chromium_strings.grd (brave_strings.grd) in
-// constructing the UA in brave/browser/brave_content_browser_client.cc, but we
+// IDS_PRODUCT_NAME from app/chromium_strings.grd (crux_strings.grd) in
+// constructing the UA in crux/browser/crux_content_browser_client.cc, but we
 // can't use it here in the //components.
-#define BRAVE_GET_USER_AGENT_BRAND_LIST brand = kBraveBrandNameForCHUA;
+#define CRUX_GET_USER_AGENT_BRAND_LIST brand = kCruxBrandNameForCHUA;
 
-#define BRAVE_BRAND_VERSION_OVERRIDE_FOR_FULL_BRAND_VERSION_TYPE \
+#define CRUX_BRAND_VERSION_OVERRIDE_FOR_FULL_BRAND_VERSION_TYPE \
   base::StrCat({major_version, ".0.0.0"})
 
-#define BRAVE_GET_ANDROID_OS_INFO \
+#define CRUX_GET_ANDROID_OS_INFO \
   include_android_model = IncludeAndroidModel::Exclude;
 
 // In the translation unit `BuildModelInfo` occurrences are translated to
@@ -45,8 +45,8 @@ std::string BuildModelInfo() {
 #define BuildModelInfo BuildModelInfo_ChromiumImpl
 
 #include <components/embedder_support/user_agent_utils.cc>
-#undef BRAVE_BRAND_VERSION_OVERRIDE_FOR_FULL_BRAND_VERSION_TYPE
-#undef BRAVE_GET_USER_AGENT_BRAND_LIST
+#undef CRUX_BRAND_VERSION_OVERRIDE_FOR_FULL_BRAND_VERSION_TYPE
+#undef CRUX_GET_USER_AGENT_BRAND_LIST
 #undef BuildModelInfo
-#undef BRAVE_GET_ANDROID_OS_INFO
+#undef CRUX_GET_ANDROID_OS_INFO
 #undef HardwareModelName

@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/misc_metrics/vertical_tab_metrics.h"
+#include "crux/browser/misc_metrics/vertical_tab_metrics.h"
 
 #include <utility>
 
 #include "base/check.h"
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
-#include "brave/components/misc_metrics/pref_names.h"
-#include "brave/components/p3a_utils/bucket.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/components/misc_metrics/pref_names.h"
+#include "crux/components/p3a_utils/bucket.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/browser_window/public/global_browser_collection.h"
@@ -74,7 +74,7 @@ VerticalTabBrowserMetrics::VerticalTabBrowserMetrics(
   }
   pref_change_registrar_.Init(profile_prefs);
   pref_change_registrar_.Add(
-      brave_tabs::kVerticalTabsEnabled,
+      crux_tabs::kVerticalTabsEnabled,
       base::BindRepeating(&VerticalTabBrowserMetrics::UpdateEnabledStatus,
                           base::Unretained(this)));
   UpdateEnabledStatus();
@@ -111,7 +111,7 @@ size_t VerticalTabBrowserMetrics::GetTabCount(TabCountType count_type) const {
 
 void VerticalTabBrowserMetrics::UpdateEnabledStatus() {
   vertical_tabs_enabled_ =
-      profile_prefs_->GetBoolean(brave_tabs::kVerticalTabsEnabled);
+      profile_prefs_->GetBoolean(crux_tabs::kVerticalTabsEnabled);
 }
 
 VerticalTabMetrics::VerticalTabMetrics(PrefService* local_state) {

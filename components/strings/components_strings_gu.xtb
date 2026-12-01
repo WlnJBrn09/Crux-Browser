@@ -259,7 +259,7 @@
 <translation id="1422930527989633628">નજીકના બ્લૂટૂથ ડિવાઇસને શોધવાનું પૂછી શકે છે</translation>
 <translation id="142559998533702194">અપલોડ અસફળ રહ્યું</translation>
 <translation id="1426410128494586442">હા</translation>
-<translation id="1899961398372446111">Brave બ્રાઉઝર સંવેદનશીલ માહિતી બતાવવાનો પ્રયાસ કરી રહ્યું છે</translation>
+<translation id="1899961398372446111">Crux બ્રાઉઝર સંવેદનશીલ માહિતી બતાવવાનો પ્રયાસ કરી રહ્યું છે</translation>
 <translation id="1428146450423315676">સ્ટૅકર 7</translation>
 <translation id="142858679511221695">ક્લાઉડ વપરાશકર્તા</translation>
 <translation id="1429080515485835353">સેલ્ફ-એડહેસિવ ફિલ્મ</translation>
@@ -367,7 +367,7 @@
 <translation id="1611854593425834707">કાસ્ટ કરવા માટેની ડિવાઇસની સૂચિ બંધ કરો</translation>
 <translation id="1615178538289490617"><ph name="PORT_NAME"/> માટેનો ઍક્સેસ રદ કરો</translation>
 <translation id="1615402009686901181">ગોપનીય કન્ટેન્ટ દેખાય ત્યારે વ્યવસ્થાપક પૉલિસીને કારણે સ્ક્રીન કૅપ્ચરની સુવિધા બંધ કરવામાં આવે છે</translation>
-<translation id="5716510827141729993">આ પેજ વિશે Brave Searchને પૂછો</translation>
+<translation id="3898332460588192060">આ પેજ વિશે Crux Searchને પૂછો</translation>
 <translation id="1619007254056372606">ડિવાઇસ પર સાઇટનો ડેટા મેનેજ કરો</translation>
 <translation id="1619648179761984213"><ph name="USER_DISPLAY_NAME"/>એ કોઈ ટૅબ કાઢી નાખ્યું</translation>
 <translation id="1620510694547887537">કૅમેરા</translation>
@@ -483,7 +483,7 @@
 <translation id="180757923930449935">(64-બિટ એમ્યુલેટેડ)</translation>
 <translation id="180991881384371158">તમારો CVC તમારા કાર્ડની પાછળના ભાગ પર હોય છે. તે તમારા હસ્તાક્ષર બૉક્સની ઉપર જમણી બાજુએ 3 અંકનો કોડ છે.</translation>
 <translation id="1810391395243432441">તમારા સ્ક્રીન લૉક વડે પાસવર્ડને સુરક્ષિત કરો</translation>
-<translation id="7568195494933907255">તમારું કાર્ડ સાચવેલું હોય ત્યારે વધુ ઝડપથી ચુકવણી કરો. કાર્ડની વિગતો તમારા ડિવાઇસ પર Braveમાં સાચવવામાં આવે છે.</translation>
+<translation id="7568195494933907255">તમારું કાર્ડ સાચવેલું હોય ત્યારે વધુ ઝડપથી ચુકવણી કરો. કાર્ડની વિગતો તમારા ડિવાઇસ પર Cruxમાં સાચવવામાં આવે છે.</translation>
 <translation id="1812527064848182527">લૅન્ડસ્કેપ</translation>
 <translation id="18139523105317219">EDI પાર્ટી નામ</translation>
 <translation id="1816436748874040213">શેર કરેલા ટૅબને સ્ક્રોલ અને નાનું-મોટું કરવા માટે કહી શકાય છે</translation>
@@ -576,7 +576,7 @@
 <translation id="1978555033938440688">ફર્મવેયર વર્ઝન</translation>
 <translation id="1979156660928743046">મીડિયા સંબંધી માહિતી</translation>
 <translation id="1980625250417123895">મારી સાથે વિચારવિનિમય કરો</translation>
-<translation id="8152900367508796729">તમારી શોધો, શ્રેષ્ઠ મેળ ખાતા પરિણામો અને તેના પેજ કન્ટેન્ટ Braveને મોકલવામાં આવે છે. તેનો ઉપયોગ માનવ રિવ્યૂઅર દ્વારા AIને બહેતર બનાવવા માટે કરવામાં આવશે નહીં. તમારી સંસ્થા કોઈપણ સમયે આ સેટિંગ બદલી શકે છે.</translation>
+<translation id="8152900367508796729">તમારી શોધો, શ્રેષ્ઠ મેળ ખાતા પરિણામો અને તેના પેજ કન્ટેન્ટ Cruxને મોકલવામાં આવે છે. તેનો ઉપયોગ માનવ રિવ્યૂઅર દ્વારા AIને બહેતર બનાવવા માટે કરવામાં આવશે નહીં. તમારી સંસ્થા કોઈપણ સમયે આ સેટિંગ બદલી શકે છે.</translation>
 <translation id="1988881251331415125">જો જોડણી સાચી હોય, તો <ph name="BEGIN_LINK"/>કનેક્ટિવિટી નિદાન ચલાવવાનો પ્રયાસ કરી જુઓ<ph name="END_LINK"/>.</translation>
 <translation id="1991370806334788445">ત્રીજા પક્ષની કુકીને મંજૂરી આપવાનો પ્રયાસ કરવાનો અર્થ છે કે બ્રાઉઝ કરતી વખતે ઓછું સંરક્ષણ પણ સાઇટની સુવિધાઓની અપેક્ષા મુજબ કાર્ય કરવાની સંભાવના વધુ હોય છે.</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -903,7 +903,7 @@
 <translation id="251033673027346551"><ph name="BEGIN_LINK"/>ડેટા અને પ્રાઇવસી સંબંધિત પસંદગીઓ<ph name="END_LINK"/> મેનેજ કરવા માટે Google Walletની મુલાકાત લો.</translation>
 <translation id="2512101340618156538">કોઈ મંજૂરી નથી (ડિફૉલ્ટ)</translation>
 <translation id="4242019586733557890">'Cruxને ડિફૉલ્ટ બ્રાઉઝર તરીકે સેટ કરો' બટન, iOS સેટિંગમાં Cruxને સિસ્ટમના ડિફૉલ્ટ બ્રાઉઝર તરીકે સેટ કરવા માટે Enter કી દબાવો</translation>
-<translation id="4720335700993112610">તમારા Brave એકાઉન્ટમાં <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> પર બ્રાઉઝિંગ ઇતિહાસના અન્ય સ્વરૂપો હોઈ શકે છે, જેમ કે તમારી <ph name="BEGIN_LINK_GAA"/>Gemini ઍપ ઍક્ટિવિટી<ph name="END_LINK_GAA"/>માં ઑટો બ્રાઉઝની મુલાકાતો</translation>
+<translation id="4720335700993112610">તમારા Crux એકાઉન્ટમાં <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> પર બ્રાઉઝિંગ ઇતિહાસના અન્ય સ્વરૂપો હોઈ શકે છે, જેમ કે તમારી <ph name="BEGIN_LINK_GAA"/>Gemini ઍપ ઍક્ટિવિટી<ph name="END_LINK_GAA"/>માં ઑટો બ્રાઉઝની મુલાકાતો</translation>
 <translation id="2515629240566999685">તમારા વિસ્તારમાં સિગ્નલ તપાસીને</translation>
 <translation id="2518584823165598232">આ કાર્ડ ઉપલબ્ધ નથી. કૃપા કરીને તમારા કાર્ડના પ્રદાતાનો સંપર્ક કરો.</translation>
 <translation id="2521385132275182522">નીચે જમણી બાજુએ સ્ટેપલ લાગાવો</translation>
@@ -971,7 +971,7 @@
 <translation id="2625385379895617796">તમારી ઘડિયાળ આગળ છે</translation>
 <translation id="262745152991669301">USB ડિવાઇસ સાથે કનેક્ટ કરવાનું પૂછી શકે છે</translation>
 <translation id="2627847595568876492">PDFમાંથી ટેક્સ્ટ એક્સટ્રેક્ટ કરી રહ્યાં છીએ...</translation>
-<translation id="6484547507342500969">આ સર્વર સાબિત કરી શક્યું નથી કે તે <ph name="DOMAIN"/> છે કારણ કે તે એવા સુરક્ષા સર્ટિફિકેટનો ઉપયોગ કરી રહ્યું છે જેનો Brave અથવા વેબ ટ્રાફિક એન્ક્રિપ્શન માટેની તમારી સિસ્ટમની ગોઠવણી દ્વારા વિશ્વાસ કરવામાં આવતો નથી. આવું કદાચ કોઈ ખોટી ગોઠવણી અથવા કોઈ અટૅક કરનારાએ તમારા કનેક્શનમાં અવરોધ ઊભો કર્યો હોવાને કારણે થયું હોઈ શકે છે.</translation>
+<translation id="6484547507342500969">આ સર્વર સાબિત કરી શક્યું નથી કે તે <ph name="DOMAIN"/> છે કારણ કે તે એવા સુરક્ષા સર્ટિફિકેટનો ઉપયોગ કરી રહ્યું છે જેનો Crux અથવા વેબ ટ્રાફિક એન્ક્રિપ્શન માટેની તમારી સિસ્ટમની ગોઠવણી દ્વારા વિશ્વાસ કરવામાં આવતો નથી. આવું કદાચ કોઈ ખોટી ગોઠવણી અથવા કોઈ અટૅક કરનારાએ તમારા કનેક્શનમાં અવરોધ ઊભો કર્યો હોવાને કારણે થયું હોઈ શકે છે.</translation>
 <translation id="2628224721443278970">Microsoft OneDriveમાં સાઇન ઇન કરો</translation>
 <translation id="2631059741268498165">જ્યારે આ ડિવાઇસ બંધ હતું, ત્યારે તમારા ઍડમિનિસ્ટ્રેટરને તે મળ્યું હતું. તે ફરીથી ચાલુ કરવામાં આવ્યું છે અને ઉપયોગ માટે તૈયાર છે.</translation>
 <translation id="2634124572758952069"><ph name="HOST_NAME"/>નું સર્વર IP ઍડ્રેસ ન મળ્યું.</translation>
@@ -1177,7 +1177,7 @@
 <translation id="3030331669969285614">આ ફ્લૅગ, નિષ્ફળ કરનાર ફેરફારને રોકે અથવા પાછો ફેરવે છે અને તે મર્યાદિત સમય માટે જ ઉપલબ્ધ રહેશે.</translation>
 <translation id="1164711204843767765">તમારી ઘરનું સરનામું તમને Cruxની સેવાઓ પર કાર્યો કરવામાં મદદ કરી શકે છે, જેમ કે વધુ સુસંગત શોધ પરિણામો અને Crux Mapsમાં દિશાનિર્દેશો. તમે <ph name="BEGIN_LINK"/>તમારા Crux એકાઉન્ટ <ph name="ACCOUNT"/>માં<ph name="END_LINK"/> તમારા સરનામામાં ફેરફાર કરી શકો છો કે તેને ડિલીટ કરી શકો છો.</translation>
 <translation id="3033777742142108756">હાલ પૂરતું મોશન અને લાઇટ સેન્સરને મંજૂરી આપવામાં આવી છે</translation>
-<translation id="853276203654056047">Cruxમાં Brave Search</translation>
+<translation id="232214647395863915">Cruxમાં Crux Search</translation>
 <translation id="3034526003882782781">સ્ક્રોલ અને નાનું-મોટું કરવાની મંજૂરી છે</translation>
 <translation id="3037177537145227281">કિંમત ટ્રૅક કરી રહ્યાં છીએ</translation>
 <translation id="3037605927509011580">અરર કંઇક ભુલ થઇ!</translation>
@@ -1429,7 +1429,7 @@
 <translation id="3461824795358126837">હાઇલાઇટર</translation>
 <translation id="3462200631372590220">વિગતવાર છુપાવો</translation>
 <translation id="4022994569606205921"><ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, આ પેજ વિશે Cruxને પૂછવા માટે Enter કી દબાવો</translation>
-<translation id="3465972433695735758">આ PDF ઍક્સેસિબલ નથી. એક્સટ્રેક્ટ કરેલી ટેક્સ્ટ, Brave AI દ્વારા સંચાલિત છે</translation>
+<translation id="3465972433695735758">આ PDF ઍક્સેસિબલ નથી. એક્સટ્રેક્ટ કરેલી ટેક્સ્ટ, Crux AI દ્વારા સંચાલિત છે</translation>
 <translation id="3468054117417088249"><ph name="TAB_SWITCH_SUFFIX"/>, હાલમાં ખુલ્લું છે, ખુલ્લા ટૅબ પર સ્વિચ કરવા માટે ટૅબ પછી Enter દબાવો</translation>
 <translation id="3472469028191701821">નવા ટૅબમાં ખૂલે છે</translation>
 <translation id="1580571216315407285">'Cruxમાં ફૉન્ટ કસ્ટમાઇઝ કરો' બટન, Cruxમાં ફૉન્ટના કદ અને ટાઇપફેસ કસ્ટમાઇઝ કરવા માટે સક્રિય કરો</translation>
@@ -1599,7 +1599,7 @@
 <translation id="3519972404343956940">પાસવર્ડ ઑટોમૅટિક રીતે ભરવા માટે Crux બ્રાઉઝરને હવેથી તમારી ફિંગરપ્રિન્ટની જરૂર નથી</translation>
 <translation id="3729811201279509483">મેન્યુઅલી ટૅબ ઉમેરો</translation>
 <translation id="3732370487905329239">ડિલિવરીની અંદાજિત તારીખ</translation>
-<translation id="8656776619448807468">Brave બ્રાઉઝર <ph name="APP_NAME"/> પર તમારી સંવેદનશીલ માહિતી ભરવાનો પ્રયાસ કરી રહ્યું છે.</translation>
+<translation id="8656776619448807468">Crux બ્રાઉઝર <ph name="APP_NAME"/> પર તમારી સંવેદનશીલ માહિતી ભરવાનો પ્રયાસ કરી રહ્યું છે.</translation>
 <translation id="3738166223076830879">તમારા વ્યવસ્થાપક દ્વારા તમારું બ્રાઉઝર મેનેજ કરવામાં આવે છે.</translation>
 <translation id="3739842843727261045">થમ્બ્સ અપ, આ પરિણામો તમને પસંદ આવ્યા એવો પ્રતિસાદ સબમિટ કરે છે</translation>
 <translation id="3740447166056383374">કૉપિ કરતા પહેલાં રિવ્યૂ કરવો આવશ્યક છે</translation>
@@ -1785,7 +1785,7 @@
 <translation id="4059523390906550209">સંવેદનશીલ ડેટા સંરક્ષણ વિશે વધુ જાણો</translation>
 <translation id="4060883793524802469">ટેબલમાંથી કાઢી નાખો</translation>
 <translation id="4061573458783426621">OneDrive પર સ્કૅન સાચવી શકાતું નથી</translation>
-<translation id="7022955130848497285">તમે સેટિંગ બદલો તે પહેલાં Brave ચકાસણી કરવા માગે છે કે આ તમે જ છો</translation>
+<translation id="7022955130848497285">તમે સેટિંગ બદલો તે પહેલાં Crux ચકાસણી કરવા માગે છે કે આ તમે જ છો</translation>
 <translation id="4067774859633143413">પૂર્ણ સ્ક્રીનમાંથી બહાર નીકળવા અને ડાઉનલોડ જોવા માટે, |<ph name="ACCELERATOR"/>| દબાવી રાખો</translation>
 <translation id="4067947977115446013">માન્ય સરનામું ઉમેરો</translation>
 <translation id="4072486802667267160">તમારા ઑર્ડરની પ્રક્રિયા કરતી વખતે એક ભૂલ આવી હતી. કૃપા કરીને ફરીથી પ્રયાસ કરો.</translation>
@@ -2057,7 +2057,7 @@
 <translation id="4506599922270137252">સિસ્ટમ વ્યવસ્થાપકનો સંપર્ક કરીને</translation>
 <translation id="4506763601327080673">આઉટલાઇન ડ્રાફ્ટ કરો</translation>
 <translation id="450710068430902550">વ્યવસ્થાપક સાથે શેર કરવું</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Brave Translate વડે આ પેજનો અનુવાદ કરવા માટે Tab પછી Enter દબાવો</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Crux Translate વડે આ પેજનો અનુવાદ કરવા માટે Tab પછી Enter દબાવો</translation>
 <translation id="4510703642214459906">સ્થળ</translation>
 <translation id="8858345265077415689">કાર્ડ અને સરનામા Crux અને Crux એકાઉન્ટ (<ph name="ACCOUNT_EMAIL"/>)માંથી છે. તમે તેને <ph name="BEGIN_LINK"/>સેટિંગ<ph name="END_LINK"/>માં જઈને મેનેજ કરી શકો છો.</translation>
 <translation id="451601984112574365">લીલો 3</translation>
@@ -2271,7 +2271,7 @@
 <translation id="4881808915112408168">24 x 31.5 ઇંચ</translation>
 <translation id="4882314601499260499">કોઈ વપરાશકર્તા પૉલિસી લાગુ કરવામાં આવી નથી. વપરાશકર્તા પૉલિસીઓ ઉમેરવા માટે, તમારી સંસ્થાએ <ph name="LINK_BEGIN"/>તમારું ડોમેન ચકાસવું<ph name="LINK_END"/> જરૂરી છે.</translation>
 <translation id="4885256590493466218">ચેકઆઉટ કરતી વખતે <ph name="CARD_DETAIL"/> વડે ચુકવણી કરો</translation>
-<translation id="4300808005160908299">તમે સેટિંગ બદલો તે પહેલાં Brave બ્રાઉઝર ચકાસણી કરવા માગે છે કે આ તમે જ છો</translation>
+<translation id="4300808005160908299">તમે સેટિંગ બદલો તે પહેલાં Crux બ્રાઉઝર ચકાસણી કરવા માગે છે કે આ તમે જ છો</translation>
 <translation id="4887406273302438710">Windows Hello વડે પાસવર્ડની સુરક્ષા કરો</translation>
 <translation id="4887435305021446590">Gmail ખોલો</translation>
 <translation id="4887785555357166111">વીડિયો ફ્રેમ સાચવો</translation>
@@ -2340,7 +2340,7 @@
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>, સાઇટ શોધ અને તમારું ડિફૉલ્ટ શોધ એન્જિન મેનેજ કરવા માટે, પહેલાં Tab અને પછી Enter કી દબાવો</translation>
 <translation id="4996709766489151157">સંપર્ક માહિતી ભરી</translation>
 <translation id="4998950033665438990">સિંગલ ફેસ</translation>
-<translation id="2033688757301422080">Brave Search AI મોડ</translation>
+<translation id="2438159095029543373">Crux Search AI મોડ</translation>
 <translation id="5001338033791319371">પૂર્ણ સ્ક્રીન મોડમાંથી બહાર નીકળીને ડાઉનલોડ જોવા માટે, સૌથી ઉપરથી ખેંચો અને પાછળ જવા માટેનું બટન ટચ કરો</translation>
 <translation id="5001526427543320409">ત્રીજા પક્ષની કુકી</translation>
 <translation id="5007344584818503324">શેર કરેલા ટૅબના ગ્રૂપની ઍક્ટિવિટી</translation>
@@ -2401,7 +2401,7 @@
 <translation id="5089810972385038852">રાજ્ય</translation>
 <translation id="5093232627742069661">Z-ફોલ્ડ</translation>
 <translation id="5093417502834168387">સાઇન ઇન કરવામાં સમસ્યા આવી? બીજી રીત અજમાવી જુઓ</translation>
-<translation id="4906192414477726331">આ સર્વર સાબિત કરી શક્યું નથી કે તે <ph name="DOMAIN"/> છે; તેનું સુરક્ષા પ્રમાણપત્ર Brave દ્વારા વિશ્વસનીય નથી. આ કોઈ ખોટી ગોઠવણીને કારણે થયું હશે અથવા કોઈ હુમલાખોર તમારા કનેક્શનને અટકાવી રહ્યો છે.</translation>
+<translation id="4906192414477726331">આ સર્વર સાબિત કરી શક્યું નથી કે તે <ph name="DOMAIN"/> છે; તેનું સુરક્ષા પ્રમાણપત્ર Crux દ્વારા વિશ્વસનીય નથી. આ કોઈ ખોટી ગોઠવણીને કારણે થયું હશે અથવા કોઈ હુમલાખોર તમારા કનેક્શનને અટકાવી રહ્યો છે.</translation>
 <translation id="5096066272198024688">તમારી માહિતી સાચવી રહ્યાં છીએ...</translation>
 <translation id="5097099694988056070">CPU/RAM વપરાશ જેવા ડિવાઇસ આંકડા</translation>
 <translation id="5097468150760963273">27 x 39 ઇંચ</translation>
@@ -2419,7 +2419,7 @@
 <translation id="5115232566827194440">પ્રતિબંધિત 'મેનેજ કરેલા અતિથિ સત્ર' માટે ઓવરરાઇડ</translation>
 <translation id="5115563688576182185">(64-બિટ)</translation>
 <translation id="5116015291385561204">સંવેદનશીલ માહિતી ઑટોમૅટિક રીતે ભરવા માટે, આ તમે જ છો તેની ચકાસણી કરો</translation>
-<translation id="2995025030822668865">બાજુની પૅનલમાં Brave Search</translation>
+<translation id="6694370391229642074">બાજુની પૅનલમાં Crux Search</translation>
 <translation id="5122786942953798871">એન્વલપ (કૉટન)</translation>
 <translation id="5123063207673082822">વીકએન્ડ</translation>
 <translation id="5124797626438336458">'હમણાં ખરીદો, પછીથી ચુકવો' ભૂલ બતાવતી સ્ક્રીન અડધી ઊંચાઈએ ખુલી છે.</translation>
@@ -2719,7 +2719,7 @@
 <translation id="5610142619324316209">કનેક્શન તપાસીને</translation>
 <translation id="5610807607761827392">તમે <ph name="BEGIN_LINK"/>સેટિંગ<ph name="END_LINK"/>માં કાર્ડ અને સરનામાં મેનેજ કરી શકો છો.</translation>
 <translation id="5611398002774823980">એકાઉન્ટમાં સાચવો</translation>
-<translation id="2012723355262040739">Brave Translate વડે આ પેજનો અનુવાદ કરો</translation>
+<translation id="970639264920395051">Crux Translate વડે આ પેજનો અનુવાદ કરો</translation>
 <translation id="5612720917913232150"><ph name="URL"/> તમારા કમ્પ્યુટરનાં સ્થાનનો ઉપયોગ કરવા માગે છે</translation>
 <translation id="5613117810542399920">ટીકાટિપ્પણી ફરી કરી</translation>
 <translation id="5613958591683399697"><ph name="ENGINE_NAME"/>ને પૂછો</translation>
@@ -2877,7 +2877,7 @@
 <translation id="6041757544816602030">તમારા અન્ય ડિવાઇસમાંનો ઇતિહાસ મેળવવા માટે, આ તમે જ છો તેની ચકાસણી કરો તથા તમારો ઇતિહાસ અને ટૅબ સિંક કરો. તમે કોઈપણ સમયે સેટિંગમાં જઈને સિંક કરવાનું બંધ કરી શકો છો. Crux તમારા ઇતિહાસના આધારે Search અને અન્ય સેવાઓને મનગમતી બનાવી શકે છે.</translation>
 <translation id="5895138241574237353">પુનઃપ્રારંભ કરો</translation>
 <translation id="5895187275912066135">ના રોજ રજૂ કરાયું</translation>
-<translation id="3476147989326158506">Brave સંવેદનશીલ માહિતી બતાવવાનો પ્રયાસ કરી રહ્યું છે</translation>
+<translation id="3476147989326158506">Crux સંવેદનશીલ માહિતી બતાવવાનો પ્રયાસ કરી રહ્યું છે</translation>
 <translation id="5898767305816764989">થમ્બ્સ અપ બટન, તમને ગમે છે તેવો પ્રતિસાદ સબમિટ કરવા માટે Enter કી દબાવો, <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/></translation>
 <translation id="5901630391730855834">પીળો</translation>
 <translation id="5902204772823742902">Google Walletમાં ડ્રાઇવિંગ લાઇસન્સની માહિતી સુરક્ષિત રીતે ઉમેરો</translation>
@@ -3013,8 +3013,8 @@
 <translation id="6107864469867367783"><ph name="USER_DISPLAY_NAME"/>એ ગ્રૂપના નામમાં ફેરફાર કર્યો</translation>
 <translation id="6107924765192360631">લેખનના સૂચનો મેળવવા માટે ફક્ત થોડા શબ્દો અથવા પ્રથમ ડ્રાફ્ટથી શરૂ કરો.</translation>
 <translation id="6108580855199168381">સર્ટિફિકેટની વિગતો</translation>
-<translation id="5539282829066374332">Braveમાં તમારું શોધ એન્જિન</translation>
-<translation id="1715537866439612181">તમારી શોધો, શ્રેષ્ઠ મેળ ખાતા પરિણામો અને તેના પેજ કન્ટેન્ટ Braveને મોકલવામાં આવે છે તેમજ માનવ રિવ્યૂઅર દ્વારા જોવામાં આવે એમ બની શકે છે, જેથી આ સુવિધાને બહેતર બનાવી શકાય.</translation>
+<translation id="5539282829066374332">Cruxમાં તમારું શોધ એન્જિન</translation>
+<translation id="1715537866439612181">તમારી શોધો, શ્રેષ્ઠ મેળ ખાતા પરિણામો અને તેના પેજ કન્ટેન્ટ Cruxને મોકલવામાં આવે છે તેમજ માનવ રિવ્યૂઅર દ્વારા જોવામાં આવે એમ બની શકે છે, જેથી આ સુવિધાને બહેતર બનાવી શકાય.</translation>
 <translation id="6111759749003439722">આ ડિવાઇસ પરની અન્ય ઍપ અને સેવાઓ ઍક્સેસ કરવાનું પૂછી શકે છે</translation>
 <translation id="6116338172782435947">ક્લિપબોર્ડ પર કૉપિ કરેલી ટેક્સ્ટ અને છબીઓને જુઓ</translation>
 <translation id="2868380139519744269">તમારા Crux એકાઉન્ટમાં તમે Cruxની કઈ માહિતી સાચવો છો તે મેનેજ કરવા માટે, 'તમારા એકાઉન્ટમાં ડેટા મેનેજ કરો' બટન સક્રિય કરો</translation>
@@ -3050,7 +3050,7 @@
 <translation id="6165508094623778733">વધુ જાણો</translation>
 <translation id="6167577165590485365">છેલ્લે પ્રાપ્ત કરવા માટે થયેલા પ્રયાસનો સમય:</translation>
 <translation id="6171968084616623939">"<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>" એ માન્ય મૂલ્ય નથી.</translation>
-<translation id="1057223975912338979">આ તમે જ છો તેની ચકાસણી કરવાનો પ્રયાસ Brave કરી રહ્યું છે, જેથી તે ચુકવણી માટેની તમારી માહિતી ભરી શકે.</translation>
+<translation id="1057223975912338979">આ તમે જ છો તેની ચકાસણી કરવાનો પ્રયાસ Crux કરી રહ્યું છે, જેથી તે ચુકવણી માટેની તમારી માહિતી ભરી શકે.</translation>
 <translation id="6175423614837252320">ફોટો Google Driveમાં સાચવવામાં આવ્યો</translation>
 <translation id="6176387967264100435">આ કિંમત વધુ છે</translation>
 <translation id="6177128806592000436">આ સાઇટ પરનું તમારું કનેક્શન સુરક્ષિત નથી</translation>
@@ -3074,7 +3074,7 @@
 <translation id="5409983246084597965">Crux માંથી સરનામું દૂર કરીએ?</translation>
 <translation id="622039917539443112">સમાંતર ફોલ્ડ</translation>
 <translation id="6221286101741304627">પૂર્ણ સ્ક્રીનમાંથી બહાર નીકળવા માટે, |<ph name="ACCELERATOR"/>| દબાવો</translation>
-<translation id="5286511760116495417">શું તમે આ કાર્ડને તમારા Brave એકાઉન્ટમાં સાચવવા માગો છો?</translation>
+<translation id="5286511760116495417">શું તમે આ કાર્ડને તમારા Crux એકાઉન્ટમાં સાચવવા માગો છો?</translation>
 <translation id="6222527803348563979">સ્ટેશનરી</translation>
 <translation id="62231116988543150">વેબ ઍપ ઇન્સ્ટૉલ કરી શકશો</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Crux સેટિંગમાં તમારા ઍક્સેસિબિલિટી ટૂલને મનગમતા બનાવવા માટે, પહેલાં Tab અને પછી Enter કી દબાવો</translation>
@@ -3265,7 +3265,7 @@
 <translation id="9367290439578262">'ઍક્સેસિબિલિટી સેટિંગ મેનેજ કરો' બટન, Crux સેટિંગમાં તમારા ઍક્સેસિબિલિટી ટૂલ મનગમતા બનાવવા માટે સક્રિય કરો</translation>
 <translation id="6529173248185917884">સાતમો રોલ</translation>
 <translation id="6529602333819889595">&amp;ફરી કરો ડિલીટ કરો</translation>
-<translation id="6532101170117367231">Brave ડ્રાઇવ પર સાચવો</translation>
+<translation id="6532101170117367231">Crux ડ્રાઇવ પર સાચવો</translation>
 <translation id="6535903140035956341">કૅમેરાની ફાઇલો અને ડાઉનલોડ</translation>
 <translation id="6536221421038631327">તમારા <ph name="DEVICE_TYPE"/>માંથી કોઈ Passpoint સબ્સ્ક્રિપ્શન કાઢી નાખવાથી, સંકળાયેલા નેટવર્કની માહિતી પણ નીકળી જશે. તમારા સબ્સ્ક્રિપ્શન પ્લાનમાં ફેરફારો કરવા માટે, "<ph name="FRIENDLY_NAME"/>"નો સંપર્ક કરો. <ph name="LEARN_MORE"/></translation>
 <translation id="6539092367496845964">કંઈક ખોટું થયું હતું. થોડીવાર પછી ફરી પ્રયાસ કરો.</translation>
@@ -3287,7 +3287,7 @@
 <translation id="4826217201892043009">'ચુકવણી પદ્ધતિઓ મેનેજ કરો' બટન, Crux સેટિંગમાં તમારી ચુકવણીઓ અને ક્રેડિટ કાર્ડની માહિતી મેનેજ કરવા માટે સક્રિય કરો</translation>
 <translation id="6569060085658103619">તમે એક્સ્ટેન્શન પેજ જોઈ રહ્યાં છો</translation>
 <translation id="6573200754375280815">જમણી બાજુએ બે કાણાં પાડો</translation>
-<translation id="2679746641101586196">Brave <ph name="APP_NAME"/> પર તમારી સંવેદનશીલ માહિતી ભરવાનો પ્રયાસ કરી રહ્યું છે.</translation>
+<translation id="2679746641101586196">Crux <ph name="APP_NAME"/> પર તમારી સંવેદનશીલ માહિતી ભરવાનો પ્રયાસ કરી રહ્યું છે.</translation>
 <translation id="6578434528542148658">અમાન્ય એક્સ્ટેન્શન ID.</translation>
 <translation id="6048680885549064377">તમે જેની મુલાકાત લેવાનો પ્રયાસ કર્યો હતો તે સાઇટ પરના અટૅક કરનારા લોકો હાનિકારક સૉફ્ટવેર ઇન્સ્ટૉલ કરી શકે છે જે તમારા પાસવર્ડ, ફોટા, મેસેજ કે ક્રેડિટ કાર્ડ નંબર જેવી બાબતો ચોરી કે ડિલીટ કરી શકે છે. Crux દ્વારા સલામતી પર પાછા ફરવાનો સુઝાવ ભારપૂર્વક આપવામાં આવે છે. <ph name="BEGIN_LEARN_MORE_LINK"/>આ ચેતવણી વિશે વધુ જાણો<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="6583309742916093092">Google Walletમાં સ્ટોર કર્યા છે</translation>
@@ -3337,7 +3337,7 @@
 <translation id="6670729408462528018">Gallery</translation>
 <translation id="6675846980676550611">ARને મંજૂરી નથી</translation>
 <translation id="6677738644213083042">આ ટૅબ પર સ્વિચ કરો</translation>
-<translation id="7691784300114873847">Brave બ્રાઉઝર <ph name="APP_NAME"/> પર તમારો પાસવર્ડ ભરવાનો પ્રયાસ કરી રહ્યું છે.</translation>
+<translation id="7691784300114873847">Crux બ્રાઉઝર <ph name="APP_NAME"/> પર તમારો પાસવર્ડ ભરવાનો પ્રયાસ કરી રહ્યું છે.</translation>
 <translation id="668132230070712111">વીડિયો Google Driveમાં સાચવવામાં આવ્યો</translation>
 <translation id="6681790815630918386">CVC | કાર્ડ ચકાસણી કોડ (CVC) સાચવ્યો</translation>
 <translation id="6687230248707087982">એન્વેલોપ (સાદુ)</translation>
@@ -3864,7 +3864,7 @@
 <translation id="7561202748196702434">આઇસોલેટેડ મોડમાં બ્રાઉઝ કરી રહ્યાં છો</translation>
 <translation id="7561784249784255101">ડિજિટલ વર્સેટાઇલ ડિસ્ક</translation>
 <translation id="7567204685887185387">આ સર્વર સાબિત કરી શક્યું નથી કે તે <ph name="DOMAIN"/> છે; તેનું સુરક્ષા પ્રમાણપત્ર કપટપૂર્વક રજૂ કરવામાં આવેલ હોઈ શકે છે. આ કોઈ ખોટી ગોઠવણીને કારણે થયું હશે અથવા કોઈ હુમલાખોર તમારા કનેક્શનને અટકાવી રહ્યો છે.</translation>
-<translation id="8661288256654172117">Brave <ph name="APP_NAME"/> પર તમારો પાસવર્ડ ભરવાનો પ્રયાસ કરી રહ્યું છે.</translation>
+<translation id="8661288256654172117">Crux <ph name="APP_NAME"/> પર તમારો પાસવર્ડ ભરવાનો પ્રયાસ કરી રહ્યું છે.</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{એકપણ નહીં}=1{આ ડિવાઇસ પર 1 ટૅબ}one{આ ડિવાઇસ પર # ટૅબ}other{આ ડિવાઇસ પર # ટૅબ}}</translation>
 <translation id="7569983096843329377">શ્યામ</translation>
 <translation id="7570524564113479209">Google Walletમાં ID કાર્ડની માહિતી અપડેટ કરો</translation>
@@ -3880,7 +3880,7 @@
 <translation id="7584287158780898016">કિંમત ટ્રૅક કરવા સંબંધિત અલર્ટ ચાલુ કરો</translation>
 <translation id="7586676035079382730">નોટિફિકેશનની મંજૂરી નથી</translation>
 <translation id="7588707273764747927">ટ્રાન્સફર કરો</translation>
-<translation id="8492508688553753267">તમારા Brave એકાઉન્ટમાં તમારી <ph name="BEGIN_LINK_GAA"/>Gemini ઍપ ઍક્ટિવિટી<ph name="END_LINK_GAA"/>નો ડેટા હોઈ શકે છે</translation>
+<translation id="8492508688553753267">તમારા Crux એકાઉન્ટમાં તમારી <ph name="BEGIN_LINK_GAA"/>Gemini ઍપ ઍક્ટિવિટી<ph name="END_LINK_GAA"/>નો ડેટા હોઈ શકે છે</translation>
 <translation id="7591288787774558753">શું ગોપનીય કન્ટેન્ટ શેર કરીએ?</translation>
 <translation id="7591636454931265313"><ph name="EMBEDDED_URL"/> <ph name="TOP_LEVEL_URL"/> પર કુકી અને સાઇટ ડેટાનો ઉપયોગ કરવા માગે છે</translation>
 <translation id="7592362899630581445">સર્વરનું પ્રમાણપત્ર, નામ નિગ્રહોનું ઉલ્લંઘન કરે છે.</translation>
@@ -4170,7 +4170,7 @@
 <translation id="880462013002041973">Crux Sheetમાં ઝડપથી નવી શીટ બનાવો</translation>
 <translation id="8075898834294118863">સાઇટ સેટિંગ મેનેજ કરો</translation>
 <translation id="8076492880354921740">ટૅબ્સ</translation>
-<translation id="546884209099464360">તમારા Brave એકાઉન્ટમાં <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> પર બ્રાઉઝિંગ ઇતિહાસના અન્ય સ્વરૂપો હોઈ શકે છે, જેમ કે તમારી <ph name="BEGIN_LINK_GAA"/>Gemini ઍપ ઍક્ટિવિટી<ph name="END_LINK_GAA"/></translation>
+<translation id="546884209099464360">તમારા Crux એકાઉન્ટમાં <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> પર બ્રાઉઝિંગ ઇતિહાસના અન્ય સ્વરૂપો હોઈ શકે છે, જેમ કે તમારી <ph name="BEGIN_LINK_GAA"/>Gemini ઍપ ઍક્ટિવિટી<ph name="END_LINK_GAA"/></translation>
 <translation id="8077465698530018904">પસંદ કરેલો પ્રદેશ કાઢી નાખો</translation>
 <translation id="8077669823243888800">એન્વલપ ચાઇનીઝ #8</translation>
 <translation id="8078006011486731853">{0,plural, =1{શું ગોપનીય ફાઇલ અપલોડ કરીએ?}one{શું ગોપનીય ફાઇલ અપલોડ કરીએ?}other{શું ગોપનીય ફાઇલો અપલોડ કરીએ?}}</translation>
@@ -4239,7 +4239,7 @@
 <translation id="8199437620497683918">ઓપ્ટિકલ ડિસ્ક (ગ્લોસી)</translation>
 <translation id="8202097416529803614">ઓર્ડરનો સારાંશ</translation>
 <translation id="8202370299023114387">વિરોધ</translation>
-<translation id="912225951896594871">Brave Search પૅનલ</translation>
+<translation id="5927072140642075206">Crux Search પૅનલ</translation>
 <translation id="8208363704094329105">300 x 400 મિમી</translation>
 <translation id="8208629719488976364">તમે જે પેજ પ્રિન્ટ કરો છો તેનું કન્ટેન્ટ અને તમારા પ્રિન્ટર વિશેની માહિતી વિશ્લેષણ માટે Google Cloud અથવા ત્રીજા પક્ષોને મોકલવામાં આવે છે. ઉદાહરણ તરીકે, તેમને કદાચ સંવેદનશીલ વ્યક્તિગત ડેટા માટે સ્કૅન કરવામાં આવી શકે છે અને કંપનીની પૉલિસીઓના આધારે સ્ટોર કરવામાં આવી શકે છે તથા તમારા ઍડમિનિસ્ટ્રેટર તેને જોઈ શકે છે.</translation>
 <translation id="8210490490377416373">પૉલિસીનું નામ પસંદ કરો</translation>
@@ -4349,7 +4349,7 @@
 <translation id="8371841335382565017">કાસ્ટ કરવા માટે, ડિવાઇસની સૂચિ બતાવો</translation>
 <translation id="8371889962595521444">કસ્ટમ રૂટ પ્રમાણપત્રો</translation>
 <translation id="8374636051559112948">બદલાતી રહે છે</translation>
-<translation id="2790916299775928255">Brave Searchની બાજુની પૅનલ</translation>
+<translation id="3330264575743871593">Crux Searchની બાજુની પૅનલ</translation>
 <translation id="8377507422902936905">ઑર્ડર</translation>
 <translation id="837840316697671463">જો તમે તમારા ડિવાઇસ પર કોઈ ફાઇલ શોધી શકતા ન હો, તો તેને <ph name="CLOUD_PROVIDER"/> પર શોધો.</translation>
 <translation id="8378714024927312812">તમારી સંસ્થા દ્વારા મેનેજ કરેલ</translation>
@@ -4398,7 +4398,7 @@
 <translation id="8449155699563577224">17 x 24 ઇંચ</translation>
 <translation id="8449836157089738489">બધા નવી ટૅબના ગ્રૂપમાં ખોલો</translation>
 <translation id="8451518040456311377">ઓળખના દસ્તાવેજો સાચવો અને ભરો</translation>
-<translation id="1785963607001474601">તમારા ઍડમિનિસ્ટ્રેટર તમારી પ્રોફાઇલ અને બ્રાઉઝરમાં રિમોટલી ફેરફાર કરી શકે, રિપોર્ટિંગ મારફતે બ્રાઉઝર વિશેની માહિતીનું વિશ્લેષણ કરી શકે અને અન્ય જરૂરી કાર્યો કરી શકે. આ ડિવાઇસ પરની ઍક્ટિવિટી Braveની બહારથી પણ મેનેજ કરી શકાય છે.  <ph name="BEGIN_LINK"/>વધુ જાણો<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">તમારા ઍડમિનિસ્ટ્રેટર તમારી પ્રોફાઇલ અને બ્રાઉઝરમાં રિમોટલી ફેરફાર કરી શકે, રિપોર્ટિંગ મારફતે બ્રાઉઝર વિશેની માહિતીનું વિશ્લેષણ કરી શકે અને અન્ય જરૂરી કાર્યો કરી શકે. આ ડિવાઇસ પરની ઍક્ટિવિટી Cruxની બહારથી પણ મેનેજ કરી શકાય છે.  <ph name="BEGIN_LINK"/>વધુ જાણો<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">બોટમ શીટ બંધ છે.</translation>
 <translation id="8456775115498700722">તમે હવે તમારા <ph name="CARD_ISSUER_NAME"/> કાર્ડને ઑટોમૅટિક રીતે ભરવાની સુવિધાનો ઉપયોગ કરીને ભરી શકો છો કારણ કે તમારું <ph name="CARD_ISSUER_NAME"/> એકાઉન્ટ Google Pay સાથે લિંક થયેલું છે.</translation>
 <translation id="8457125768502047971">અનિશ્ચિત</translation>
@@ -4566,7 +4566,7 @@
 <translation id="8776789089819232268">તમારા બધા ઑર્ડર</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">જ્યારે તમે ઑટોમૅટિક રીતે ભરવાની બહેતર સુવિધા માટે વિનંતી કરો, ત્યારે ઑટોમૅટિક રીતે ભરવાની સુવિધાનો અનુભવ બહેતર બનાવવા માટે તમારા વપરાશનો ડેટા, વિનંતીઓ અને પેજની વિગતો Crux સાથે શેર કરવામાં આવે છે</translation>
-<translation id="514805123051954646">'પેજનો અનુવાદ કરો' બટન, Brave Translate વડે આ પેજનો અનુવાદ કરવા માટે સક્રિય કરો</translation>
+<translation id="7291863172924635051">'પેજનો અનુવાદ કરો' બટન, Crux Translate વડે આ પેજનો અનુવાદ કરવા માટે સક્રિય કરો</translation>
 <translation id="8790007591277257123">&amp;ફરી ડિલીટ કરો</translation>
 <translation id="8790668801880409584">મુસાફરીની માહિતી સાચવો અને ભરો</translation>
 <translation id="8792272652220298572">પ્લાસ્ટિક (ગ્લોસી)</translation>
@@ -4730,7 +4730,7 @@
 <translation id="9073799351042754113">તમે આ સાઇટ માટે સુરક્ષા અંગેની ચેતવણીઓ બંધ કરવાનું પસંદ કર્યું છે.</translation>
 <translation id="907426083053157749"><ph name="MANUFACTURER"/> ફોન</translation>
 <translation id="9075717835386447447">ટૅન 1</translation>
-<translation id="8582968438435503394">સૂચનો ઑફર કરવા અને આ સુવિધાને બહેતર બનાવવા માટે પેજનું URL તથા કન્ટેન્ટ, Brave સાથે શેર કરવામાં આવે છે. કોઈપણ સમયે તમારો વિચાર બદલો અને <ph name="LEARN_MORE"/>.</translation>
+<translation id="8582968438435503394">સૂચનો ઑફર કરવા અને આ સુવિધાને બહેતર બનાવવા માટે પેજનું URL તથા કન્ટેન્ટ, Crux સાથે શેર કરવામાં આવે છે. કોઈપણ સમયે તમારો વિચાર બદલો અને <ph name="LEARN_MORE"/>.</translation>
 <translation id="9078964945751709336">વધુ માહિતી આવશ્યક</translation>
 <translation id="9080712759204168376">ઑર્ડરનો સારાંશ</translation>
 <translation id="908365381820697818">હવે તમે Gmail અને વધુમાંથી માહિતી શોધી અને ભરી શકો છો</translation>
@@ -4790,7 +4790,7 @@
 <translation id="9173995187295789444">બ્લૂટૂથ ડિવાઇસ માટે સ્કૅન કરી રહ્યા છીએ...</translation>
 <translation id="917450738466192189">સર્વરનું પ્રમાણપત્ર અમાન્ય છે.</translation>
 <translation id="9174917557437862841">ટૅબ, સ્વિચ બટન, આ ટૅબ પર સ્વિચ કરવા માટે Enter દબાવો</translation>
-<translation id="9177283544810807743">આ PDF ઍક્સેસિબલ નથી. ટેક્સ્ટ એક્સટ્રેક્ટ કરી રહ્યાં છે, જે Brave AI દ્વારા સંચાલિત છે</translation>
+<translation id="9177283544810807743">આ PDF ઍક્સેસિબલ નથી. ટેક્સ્ટ એક્સટ્રેક્ટ કરી રહ્યાં છે, જે Crux AI દ્વારા સંચાલિત છે</translation>
 <translation id="3098241273721250508">Crux સેટિંગમાં તમારી ચુકવણીઓ અને ક્રેડિટ કાર્ડની માહિતી મેનેજ કરો</translation>
 <translation id="9179766227052716237">તમારી સંસ્થા કહે છે: "<ph name="CUSTOM_MESSAGE"/>"</translation>
 <translation id="9179907736442194268">જો કોઈપણ સાઇટ પર કિંમતમાં ઘટાડો થાય, તો ઇમેઇલ દ્વારા અલર્ટ મેળવો</translation>
@@ -4842,7 +4842,7 @@
 <translation id="824628489823658384">પાસકી • Crux Password Manager</translation>
 <translation id="952165179818196872">ઍપ સ્વિચ કર્યા વિના ચુકવણી કરવા માટે <ph name="PROVIDER"/> ઉમેરો</translation>
 <translation id="955429569736351433">VRને મંજૂરી આપવામાં આવી</translation>
-<translation id="5304496750543377984">તમે <ph name="BEGIN_LINK"/>Brave સિંકના સેટિંગ<ph name="END_LINK"/>માં જઈને આ પૉલિસીને નાપસંદ કરી શકો છો.</translation>
+<translation id="6704202444804262781">તમે <ph name="BEGIN_LINK"/>Crux સિંકના સેટિંગ<ph name="END_LINK"/>માં જઈને આ પૉલિસીને નાપસંદ કરી શકો છો.</translation>
 <translation id="95721182352849470">પીળો 2</translation>
 <translation id="958952958906914932">અન્ય ડિવાઇસમાંથી વધુ ટૅબ</translation>
 <translation id="961372935451193190">ટૅબ અને ફાઇલો</translation>

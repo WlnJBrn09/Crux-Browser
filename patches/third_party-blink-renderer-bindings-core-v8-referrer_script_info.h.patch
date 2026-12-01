@@ -1,5 +1,5 @@
 diff --git a/third_party/blink/renderer/bindings/core/v8/referrer_script_info.h b/third_party/blink/renderer/bindings/core/v8/referrer_script_info.h
-index 0119624a028bec3e53e4e402938a98fe6def1483..6c4bac81ffeeeb1f7876451974d97fc48790172c 100644
+index 0119624a028bec3e53e4e402938a98fe6def1483..95f1388345e99c582f75c4bd2cc10723c68bb6f1 100644
 --- a/third_party/blink/renderer/bindings/core/v8/referrer_script_info.h
 +++ b/third_party/blink/renderer/bindings/core/v8/referrer_script_info.h
 @@ -39,7 +39,7 @@ class CORE_EXPORT ReferrerScriptInfo {
@@ -7,7 +7,7 @@ index 0119624a028bec3e53e4e402938a98fe6def1483..6c4bac81ffeeeb1f7876451974d97fc4
                             options.Nonce(),
                             options.ParserState(),
 -                           options.GetReferrerPolicy()) {}
-+                           options.GetReferrerPolicy()) { BRAVE_REFERRER_SCRIPT_INFO_CONSTRUCTOR }
++                           options.GetReferrerPolicy()) { CRUX_REFERRER_SCRIPT_INFO_CONSTRUCTOR }
  
    static ReferrerScriptInfo FromV8HostDefinedOptions(
        v8::Local<v8::Context>,

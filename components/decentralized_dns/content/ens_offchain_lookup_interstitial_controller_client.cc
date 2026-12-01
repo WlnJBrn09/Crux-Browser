@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/decentralized_dns/content/ens_offchain_lookup_interstitial_controller_client.h"
+#include "crux/components/decentralized_dns/content/ens_offchain_lookup_interstitial_controller_client.h"
 
 #include "base/check.h"
-#include "brave/components/decentralized_dns/core/constants.h"
-#include "brave/components/decentralized_dns/core/utils.h"
+#include "crux/components/decentralized_dns/core/constants.h"
+#include "crux/components/decentralized_dns/core/utils.h"
 #include "components/prefs/pref_service.h"
 #include "components/security_interstitials/content/settings_page_helper.h"
 #include "components/security_interstitials/core/metrics_helper.h"

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/webcompat/content/browser/webcompat_exceptions_service.h"
+#include "crux/components/webcompat/content/browser/webcompat_exceptions_service.h"
 
 #include <string>
 #include <utility>
@@ -15,8 +15,8 @@
 #include "base/json/json_reader.h"
 #include "base/logging.h"
 #include "base/task/thread_pool.h"
-#include "brave/components/brave_component_updater/browser/dat_file_util.h"
-#include "brave/components/brave_component_updater/browser/local_data_files_observer.h"
+#include "crux/components/crux_component_updater/browser/dat_file_util.h"
+#include "crux/components/crux_component_updater/browser/local_data_files_observer.h"
 #include "components/content_settings/core/common/content_settings.h"
 
 #define WEBCOMPAT_EXCEPTIONS_JSON_FILE "webcompat-exceptions.json"
@@ -24,8 +24,8 @@
 
 namespace webcompat {
 
-using brave_component_updater::LocalDataFilesObserver;
-using brave_component_updater::LocalDataFilesService;
+using crux_component_updater::LocalDataFilesObserver;
+using crux_component_updater::LocalDataFilesService;
 using content_settings::RuleMetaData;
 using content_settings::mojom::ContentSettingsType;
 
@@ -41,26 +41,26 @@ constexpr std::vector<ContentSettingsPattern> kEmptyPatternVector;
 
 constexpr auto kWebcompatNamesToType =
     base::MakeFixedFlatMap<std::string_view, ContentSettingsType>({
-        {"all-fingerprinting", BRAVE_FINGERPRINTING_V2},
-        {"audio", BRAVE_WEBCOMPAT_AUDIO},
-        {"canvas", BRAVE_WEBCOMPAT_CANVAS},
-        {"device-memory", BRAVE_WEBCOMPAT_DEVICE_MEMORY},
-        {"eventsource-pool", BRAVE_WEBCOMPAT_EVENT_SOURCE_POOL},
-        {"font", BRAVE_WEBCOMPAT_FONT},
-        {"hardware-concurrency", BRAVE_WEBCOMPAT_HARDWARE_CONCURRENCY},
-        {"keyboard", BRAVE_WEBCOMPAT_KEYBOARD},
-        {"language", BRAVE_WEBCOMPAT_LANGUAGE},
-        {"media-devices", BRAVE_WEBCOMPAT_MEDIA_DEVICES},
-        {"plugins", BRAVE_WEBCOMPAT_PLUGINS},
-        {"referrer", BRAVE_REFERRERS},
-        {"screen", BRAVE_WEBCOMPAT_SCREEN},
-        {"speech-synthesis", BRAVE_WEBCOMPAT_SPEECH_SYNTHESIS},
-        {"usb-device-serial-number", BRAVE_WEBCOMPAT_USB_DEVICE_SERIAL_NUMBER},
-        {"user-agent", BRAVE_WEBCOMPAT_USER_AGENT},
-        {"webgl", BRAVE_WEBCOMPAT_WEBGL},
-        {"webgl2", BRAVE_WEBCOMPAT_WEBGL2},
-        {"webgpu", BRAVE_WEBCOMPAT_WEBGPU},
-        {"websockets-pool", BRAVE_WEBCOMPAT_WEB_SOCKETS_POOL},
+        {"all-fingerprinting", CRUX_FINGERPRINTING_V2},
+        {"audio", CRUX_WEBCOMPAT_AUDIO},
+        {"canvas", CRUX_WEBCOMPAT_CANVAS},
+        {"device-memory", CRUX_WEBCOMPAT_DEVICE_MEMORY},
+        {"eventsource-pool", CRUX_WEBCOMPAT_EVENT_SOURCE_POOL},
+        {"font", CRUX_WEBCOMPAT_FONT},
+        {"hardware-concurrency", CRUX_WEBCOMPAT_HARDWARE_CONCURRENCY},
+        {"keyboard", CRUX_WEBCOMPAT_KEYBOARD},
+        {"language", CRUX_WEBCOMPAT_LANGUAGE},
+        {"media-devices", CRUX_WEBCOMPAT_MEDIA_DEVICES},
+        {"plugins", CRUX_WEBCOMPAT_PLUGINS},
+        {"referrer", CRUX_REFERRERS},
+        {"screen", CRUX_WEBCOMPAT_SCREEN},
+        {"speech-synthesis", CRUX_WEBCOMPAT_SPEECH_SYNTHESIS},
+        {"usb-device-serial-number", CRUX_WEBCOMPAT_USB_DEVICE_SERIAL_NUMBER},
+        {"user-agent", CRUX_WEBCOMPAT_USER_AGENT},
+        {"webgl", CRUX_WEBCOMPAT_WEBGL},
+        {"webgl2", CRUX_WEBCOMPAT_WEBGL2},
+        {"webgpu", CRUX_WEBCOMPAT_WEBGPU},
+        {"websockets-pool", CRUX_WEBCOMPAT_WEB_SOCKETS_POOL},
     });
 
 WebcompatExceptionsService* singleton = nullptr;
@@ -147,7 +147,7 @@ PatternsByWebcompatTypeMap ReadAndParseJsonRules(
     const base::FilePath& txt_file_path) {
   PatternsByWebcompatTypeMap patterns_by_webcompat_type;
   const auto raw_contents =
-      brave_component_updater::GetDATFileAsString(txt_file_path);
+      crux_component_updater::GetDATFileAsString(txt_file_path);
   ParseJsonRules(raw_contents, patterns_by_webcompat_type);
   return patterns_by_webcompat_type;
 }

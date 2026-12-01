@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/playlist/content/browser/playlist_thumbnail_downloader.h"
+#include "crux/components/playlist/content/browser/playlist_thumbnail_downloader.h"
 
 #include <utility>
 
@@ -26,7 +26,7 @@ net::NetworkTrafficAnnotationTag GetNetworkTrafficAnnotationTagForURLLoad() {
   return net::DefineNetworkTrafficAnnotation("playlist_thumbnail_downloader",
                                              R"(
       semantics {
-        sender: "Brave playlist thumbnail downloader"
+        sender: "Crux playlist thumbnail downloader"
         description:
           "Fetching thumbnail image for newly created playlist item"
         trigger:

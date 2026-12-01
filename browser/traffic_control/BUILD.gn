@@ -3,7 +3,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/traffic_control/buildflags/buildflags.gni")
+import("//crux/components/traffic_control/buildflags/buildflags.gni")
 
 assert(enable_traffic_control)
 
@@ -21,13 +21,13 @@ source_set("traffic_control") {
 
   deps = [
     "//base",
-    "//brave/browser/containers",
-    "//brave/components/containers/content/browser",
-    "//brave/components/containers/core/browser",
-    "//brave/components/containers/core/mojom",
-    "//brave/components/traffic_control/core/browser",
-    "//brave/components/traffic_control/core/common",
-    "//brave/components/traffic_control/core/mojom",
+    "//crux/browser/containers",
+    "//crux/components/containers/content/browser",
+    "//crux/components/containers/core/browser",
+    "//crux/components/containers/core/mojom",
+    "//crux/components/traffic_control/core/browser",
+    "//crux/components/traffic_control/core/common",
+    "//crux/components/traffic_control/core/mojom",
     "//chrome/browser/profiles:profile",
     "//chrome/browser/search",
     "//chrome/browser/ui/browser_window",
@@ -50,15 +50,15 @@ source_set("browser_tests") {
 
   deps = [
     ":traffic_control",
-    "//brave/browser/containers",
-    "//brave/components/containers/content/browser",
-    "//brave/components/containers/core/browser",
-    "//brave/components/containers/core/browser:test_support",
-    "//brave/components/containers/core/common:features",
-    "//brave/components/containers/core/mojom",
-    "//brave/components/traffic_control/core/browser",
-    "//brave/components/traffic_control/core/common",
-    "//brave/components/traffic_control/core/mojom",
+    "//crux/browser/containers",
+    "//crux/components/containers/content/browser",
+    "//crux/components/containers/core/browser",
+    "//crux/components/containers/core/browser:test_support",
+    "//crux/components/containers/core/common:features",
+    "//crux/components/containers/core/mojom",
+    "//crux/components/traffic_control/core/browser",
+    "//crux/components/traffic_control/core/common",
+    "//crux/components/traffic_control/core/mojom",
     "//chrome/browser",
     "//chrome/common",
     "//chrome/test:test_support",

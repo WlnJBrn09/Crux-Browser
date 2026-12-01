@@ -2,7 +2,7 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Rebase and lift a `cr<N>` branch, or bump Brave's release channels to a
+"""Rebase and lift a `cr<N>` branch, or bump Crux's release channels to a
 Chromium tag, with Claude Code, following `tools/cr/autolift/SKILL.md`."""
 
 from __future__ import annotations
@@ -13,10 +13,10 @@ import re
 from google.protobuf import json_format
 import post_process
 from PB.recipe_engine import result as result_pb
-from PB.recipes.brave.cr.autolift import InputProperties, Outcome
+from PB.recipes.crux.cr.autolift import InputProperties, Outcome
 from recipe_api import RecipeScriptApi
 from recipe_modules import (
-    brave_core_checkout,
+    crux_core_checkout,
     chromium_checkout,
     claude_cli,
     depot_tools,
@@ -29,7 +29,7 @@ from recipe_modules import (
 )
 from recipe_test_api import RecipeTestApi
 
-BRAVE_CORE_URL = 'https://github.com/brave/brave-core.git'
+CRUX_CORE_URL = 'https://github.com/brave/brave-core.git'
 
 AUTOLIFT = 'tools/cr/autolift/autolift.py'
 # Where a channel bump's `prepare` and `autofix` copy the tooling, which the
@@ -58,7 +58,7 @@ _COMPLETE = {'complete': True, 'summary': 'Lifted.', 'review': []}
 
 @dataclass
 class DEPS(RecipeScriptApi):
-    brave_core_checkout: brave_core_checkout.API
+    crux_core_checkout: crux_core_checkout.API
     claude_cli: claude_cli.API
     depot_tools: depot_tools.API
     file: file.API
@@ -71,7 +71,7 @@ class DEPS(RecipeScriptApi):
 
 @dataclass
 class TEST_DEPS(RecipeTestApi):
-    brave_core_checkout: brave_core_checkout.TEST_API
+    crux_core_checkout: crux_core_checkout.TEST_API
     chromium_checkout: chromium_checkout.TEST_API
     claude_cli: claude_cli.TEST_API
     json: json.TEST_API
@@ -83,11 +83,11 @@ PROPERTIES = InputProperties
 
 
 def _branch_milestones(api: DEPS) -> set[int]:
-    """The milestones of the `cr<N>` branches on brave-core."""
+    """The milestones of the `cr<N>` branches on crux-core."""
     result = api.git(
         'ls-remote',
         '--heads',
-        BRAVE_CORE_URL,
+        CRUX_CORE_URL,
         'refs/heads/cr*',
         name='find latest cr branch',
         stdout=api.raw_io.output_text(),
@@ -98,7 +98,7 @@ def _branch_milestones(api: DEPS) -> set[int]:
         if match := _CR_BRANCH_RE.fullmatch(ref):
             milestones.add(int(match[1]))
     if not milestones:
-        raise RuntimeError(f'no cr<N> branch on {BRAVE_CORE_URL}')
+        raise RuntimeError(f'no cr<N> branch on {CRUX_CORE_URL}')
     return milestones
 
 
@@ -141,7 +141,7 @@ def _sync_tooling(
 ) -> None:
     """Cherry-picks the newer cr branches' tooling onto cr<milestone>, with an
     agent reconciling what the script leaves for judgement, before the lift
-    reads its skill. Runs in the checkout, from the brave-core layout."""
+    reads its skill. Runs in the checkout, from the crux-core layout."""
     cmd = [
         api.depot_tools.vpython3(),
         api.resource('sync_tooling.py'),
@@ -214,21 +214,21 @@ def RunSteps(
     if properties.resume:
         # As the stopped run left it: a checkout would reset the branch, and
         # clearing would lose the run's report and build.
-        root = api.path.abs(api.path.brave_core)
+        root = api.path.abs(api.path.crux_core)
     else:
-        api.brave_core_checkout.set_brave_core_ref(
+        api.crux_core_checkout.set_crux_core_ref(
             _checkout_ref(milestone, branches)
         )
         # Deprecated: the `.env` for the builds, with RBE when the module's
         # `use_remoteexec` property asks for it.
-        api.brave_core_checkout.set_config('deprecated_brave')
+        api.crux_core_checkout.set_config('deprecated_crux')
         # A lift builds Android too: every sync checks its deps out.
-        api.brave_core_checkout.apply_config('deprecated_linux')
-        api.brave_core_checkout.apply_config('deprecated_android')
-        root = api.brave_core_checkout.ensure_checkout()
+        api.crux_core_checkout.apply_config('deprecated_linux')
+        api.crux_core_checkout.apply_config('deprecated_android')
+        root = api.crux_core_checkout.ensure_checkout()
         # The agent commits with `git cr commit`. A resumed run keeps the
         # checkout, hook included.
-        api.brave_core_checkout.install_commit_hook()
+        api.crux_core_checkout.install_commit_hook()
     run_dir = root / '.autolift' / run_name
     # `b/`, which holds the whole checkout, upstream included.
     checkout = root.parent.parent
@@ -248,7 +248,7 @@ def RunSteps(
         f'Bash(vpython3 {STAGED_AUTOLIFT} publish *)',
         f'Bash(vpython3 {CI_CLI} rerun --wipe-workspace *)',
     ]
-    with api.brave_core_checkout.brave_core_layout():
+    with api.crux_core_checkout.crux_core_layout():
         advice = _advise(api, script, tag or str(milestone), properties)
         # The advice step says why there is nothing to do; an earlier run's
         # report and build are left as they are.
@@ -326,8 +326,8 @@ def GenTests(api: TEST_DEPS):
         unless the properties say otherwise."""
         return sum(
             data,
-            api.brave_core_checkout.with_git_cache()
-            + api.brave_core_checkout.git_cache_populated()
+            api.crux_core_checkout.with_git_cache()
+            + api.crux_core_checkout.git_cache_populated()
             + api.chromium_checkout.existing_checkout()
             + api.step_data(
                 'find latest cr branch',
@@ -420,7 +420,7 @@ def GenTests(api: TEST_DEPS):
             api.properties(milestone=158),
             api.post_process(
                 post_process.StepCommandContains,
-                'brave-core checkout branch',
+                'crux-core checkout branch',
                 ['checkout', '--force', '-B', 'cr158'],
             ),
             advised('advise', '158'),
@@ -437,7 +437,7 @@ def GenTests(api: TEST_DEPS):
             api.properties(milestone=160),
             api.post_process(
                 post_process.StepCommandContains,
-                'brave-core checkout branch',
+                'crux-core checkout branch',
                 ['checkout', '--force', '-B', 'cr159'],
             ),
             advised('advise', '160'),
@@ -455,7 +455,7 @@ def GenTests(api: TEST_DEPS):
             api.properties(milestone=161),
             api.post_process(
                 post_process.StepCommandContains,
-                'brave-core checkout branch',
+                'crux-core checkout branch',
                 ['checkout', '--force', '-B', 'master'],
             ),
             advised('advise', '161'),
@@ -535,11 +535,11 @@ def GenTests(api: TEST_DEPS):
         status='EXCEPTION',
     )
 
-    # Builds use RBE through the module's properties, as on brave_builder.
+    # Builds use RBE through the module's properties, as on crux_builder.
     yield api.test(
         'rbe',
         new_run(
-            api.brave_core_checkout.rbe(siso_cache_dir='/b/siso'),
+            api.crux_core_checkout.rbe(siso_cache_dir='/b/siso'),
             api.properties(milestone=159),
             api.post_process(post_process.MustRun, 'write .env'),
             api.post_process(post_process.MustRun, 'autolift'),
@@ -551,11 +551,11 @@ def GenTests(api: TEST_DEPS):
     # synced or cleared.
     yield api.test(
         'resume',
-        api.brave_core_checkout.with_git_cache(),
+        api.crux_core_checkout.with_git_cache(),
         api.properties(milestone=159, resume=True),
         advice('resume', 'Resume cr159.'),
         api.post_process(post_process.DoesNotRun, 'find latest cr branch'),
-        api.post_process(post_process.DoesNotRunRE, r'brave-core .*'),
+        api.post_process(post_process.DoesNotRunRE, r'crux-core .*'),
         api.post_process(post_process.DoesNotRunRE, r'git cache .*'),
         api.post_process(post_process.DoesNotRun, 'write .env'),
         api.post_process(post_process.DoesNotRun, 'pnpm run sync'),
@@ -583,7 +583,7 @@ def GenTests(api: TEST_DEPS):
     # A stopped autofix run is resumed as an autofix run.
     yield api.test(
         'resume autofix',
-        api.brave_core_checkout.with_git_cache(),
+        api.crux_core_checkout.with_git_cache(),
         api.properties(milestone=159, resume=True, autofix=True),
         advised('advise', '159', '--autofix', '--resume'),
         api.post_process(post_process.DoesNotRun, 'clear earlier run'),
@@ -600,7 +600,7 @@ def GenTests(api: TEST_DEPS):
             api.properties(chromium_version='157.0.8103.38'),
             api.post_process(
                 post_process.StepCommandContains,
-                'brave-core checkout branch',
+                'crux-core checkout branch',
                 ['checkout', '--force', '-B', 'cr159'],
             ),
             advised(AUTOLIFT, 'advise', '157.0.8103.38'),
@@ -608,7 +608,7 @@ def GenTests(api: TEST_DEPS):
             api.post_process(
                 post_process.StepCommandRE,
                 'report',
-                ['cat', r'.*/b/src/brave/\.autolift/cr157\.x/report\.md'],
+                ['cat', r'.*/b/src/crux/\.autolift/cr157\.x/report\.md'],
             ),
             api.post_process(post_process.StatusSuccess),
         ),
@@ -633,14 +633,14 @@ def GenTests(api: TEST_DEPS):
             api.properties(milestone=160, chromium_version='157.0.8103.60'),
             api.post_process(
                 post_process.StepCommandContains,
-                'brave-core checkout branch',
+                'crux-core checkout branch',
                 ['checkout', '--force', '-B', 'cr159'],
             ),
             advised(AUTOLIFT, 'advise', '157.0.8103.60'),
             api.post_process(
                 post_process.StepCommandRE,
                 'report',
-                ['cat', r'.*/b/src/brave/\.autolift/cr157\.x/report\.md'],
+                ['cat', r'.*/b/src/crux/\.autolift/cr157\.x/report\.md'],
             ),
             api.post_process(post_process.StatusSuccess),
             api.post_process(post_process.DropExpectation),
@@ -662,7 +662,7 @@ def GenTests(api: TEST_DEPS):
     # tooling: it runs the copy the run made.
     yield api.test(
         'resume channel bump',
-        api.brave_core_checkout.with_git_cache(),
+        api.crux_core_checkout.with_git_cache(),
         api.properties(chromium_version='157.0.8103.38', resume=True),
         api.post_process(post_process.DoesNotRun, 'find latest cr branch'),
         api.post_process(post_process.DoesNotRun, 'clear earlier run'),
@@ -670,7 +670,7 @@ def GenTests(api: TEST_DEPS):
         api.post_process(
             post_process.StepCommandRE,
             'report',
-            ['cat', r'.*/b/src/brave/\.autolift/cr157\.x/report\.md'],
+            ['cat', r'.*/b/src/crux/\.autolift/cr157\.x/report\.md'],
         ),
         api.post_process(post_process.StatusSuccess),
         api.post_process(post_process.DropExpectation),
@@ -680,7 +680,7 @@ def GenTests(api: TEST_DEPS):
     # fails the build.
     yield api.test(
         'unfinished run fails',
-        api.brave_core_checkout.with_git_cache(),
+        api.crux_core_checkout.with_git_cache(),
         api.properties(milestone=159, resume=True),
         api.claude_cli.failed('autolift'),
         api.post_process(post_process.StepFailure, 'autolift'),
@@ -688,7 +688,7 @@ def GenTests(api: TEST_DEPS):
         api.post_process(
             post_process.StepCommandRE,
             'report',
-            ['cat', r'.*/b/src/brave/\.autolift/cr159/report\.md'],
+            ['cat', r'.*/b/src/crux/\.autolift/cr159/report\.md'],
         ),
         api.post_process(post_process.StatusFailure),
         api.post_process(post_process.DropExpectation),
@@ -792,7 +792,7 @@ def GenTests(api: TEST_DEPS):
         'channel bump outcome',
         new_run(
             api.properties(chromium_version='157.0.8103.38'),
-            api.path.files(f'b/src/brave/{STAGED_AUTOLIFT}'),
+            api.path.files(f'b/src/crux/{STAGED_AUTOLIFT}'),
             api.post_process(
                 post_process.StepCommandContains,
                 'outcome',
@@ -806,7 +806,7 @@ def GenTests(api: TEST_DEPS):
     # No cr<N> branch to lift.
     yield api.test(
         'no cr branch',
-        api.brave_core_checkout.with_git_cache(),
+        api.crux_core_checkout.with_git_cache(),
         api.step_data(
             'find latest cr branch',
             stdout=api.raw_io.output_text('eeee\trefs/heads/master'),

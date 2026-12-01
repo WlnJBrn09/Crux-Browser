@@ -20,7 +20,7 @@ mangleAll(
 
 mangle((root) => {
   // #captions opens the system captions dialog (Mac/Win) or routes to the
-  // Captions subpage (Linux); present on every desktop platform Brave ships.
+  // Captions subpage (Linux); present on every desktop platform Crux ships.
   const captions = root.getElementById('captions')
   if (!captions) {
     throw new Error(`[Settings] Accessibility page: couldn't find #captions`)

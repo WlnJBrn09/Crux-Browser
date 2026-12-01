@@ -7,7 +7,7 @@ source_set("unit_tests") {
   testonly = true
   sources = [
     "//net/base/proxy_string_util_unittest.cc",
-    "brave_proxy_string_util_unittest.cc",
+    "crux_proxy_string_util_unittest.cc",
   ]
 
   deps = [

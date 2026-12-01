@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/speedreader/speedreader_tab_helper.h"
+#include "crux/browser/ui/speedreader/speedreader_tab_helper.h"
 
 #include <initializer_list>
 #include <string>
@@ -21,20 +21,20 @@
 #include "base/strings/string_number_conversions.h"
 #include "base/strings/string_util.h"
 #include "base/strings/utf_string_conversions.h"
-#include "brave/browser/brave_browser_process.h"
-#include "brave/browser/speedreader/page_distiller.h"
-#include "brave/browser/speedreader/speedreader_service_factory.h"
-#include "brave/browser/ui/speedreader/reader_mode_toolbars.h"
-#include "brave/browser/ui/speedreader/speedreader_bubble_view.h"
-#include "brave/components/speedreader/common/features.h"
-#include "brave/components/speedreader/speedreader_extended_info_handler.h"
-#include "brave/components/speedreader/speedreader_rewriter_service.h"
-#include "brave/components/speedreader/speedreader_service.h"
-#include "brave/components/speedreader/speedreader_util.h"
-#include "brave/components/speedreader/tts_player.h"
+#include "crux/browser/crux_browser_process.h"
+#include "crux/browser/speedreader/page_distiller.h"
+#include "crux/browser/speedreader/speedreader_service_factory.h"
+#include "crux/browser/ui/speedreader/reader_mode_toolbars.h"
+#include "crux/browser/ui/speedreader/speedreader_bubble_view.h"
+#include "crux/components/speedreader/common/features.h"
+#include "crux/components/speedreader/speedreader_extended_info_handler.h"
+#include "crux/components/speedreader/speedreader_rewriter_service.h"
+#include "crux/components/speedreader/speedreader_service.h"
+#include "crux/components/speedreader/speedreader_util.h"
+#include "crux/components/speedreader/tts_player.h"
 #include "chrome/common/chrome_isolated_world_ids.h"
-#include "components/grit/brave_components_resources.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_resources.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/tabs/public/tab_interface.h"
 #include "components/web_distiller/content/browser/distillable_page_utils.h"
 #include "content/public/browser/browser_context.h"
@@ -112,7 +112,7 @@ std::unique_ptr<SpeedreaderTabHelper> SpeedreaderTabHelper::MaybeCreate(
   }
 
   auto* rewriter_service =
-      g_brave_browser_process->speedreader_rewriter_service();
+      g_crux_browser_process->speedreader_rewriter_service();
   if (!rewriter_service) {
     CHECK_IS_TEST();
     return nullptr;
@@ -438,7 +438,7 @@ void SpeedreaderTabHelper::DOMContentLoaded(
                                                         *kJsScript);
 
   render_frame_host->ExecuteJavaScriptInIsolatedWorld(
-      *kLoadScript, base::DoNothing(), ISOLATED_WORLD_ID_BRAVE_INTERNAL);
+      *kLoadScript, base::DoNothing(), ISOLATED_WORLD_ID_CRUX_INTERNAL);
 
   observers_.Notify(&Observer::OnContentsReady);
 }
@@ -527,7 +527,7 @@ void SpeedreaderTabHelper::OnReadingStart(content::WebContents* web_contents) {
       nullptr);
 
   this->web_contents()->GetPrimaryMainFrame()->ExecuteJavaScriptInIsolatedWorld(
-      script, base::DoNothing(), ISOLATED_WORLD_ID_BRAVE_INTERNAL);
+      script, base::DoNothing(), ISOLATED_WORLD_ID_CRUX_INTERNAL);
 }
 
 void SpeedreaderTabHelper::OnReadingStop(content::WebContents* web_contents) {
@@ -552,7 +552,7 @@ void SpeedreaderTabHelper::OnReadingProgress(content::WebContents* web_contents,
       nullptr);
 
   this->web_contents()->GetPrimaryMainFrame()->ExecuteJavaScriptInIsolatedWorld(
-      script, base::DoNothing(), ISOLATED_WORLD_ID_BRAVE_INTERNAL);
+      script, base::DoNothing(), ISOLATED_WORLD_ID_CRUX_INTERNAL);
 }
 
 void SpeedreaderTabHelper::OnSiteEnableSettingChanged(
@@ -622,7 +622,7 @@ void SpeedreaderTabHelper::SetDocumentAttribute(const std::string& attribute,
       nullptr);
 
   web_contents()->GetPrimaryMainFrame()->ExecuteJavaScriptInIsolatedWorld(
-      script, base::DoNothing(), ISOLATED_WORLD_ID_BRAVE_INTERNAL);
+      script, base::DoNothing(), ISOLATED_WORLD_ID_CRUX_INTERNAL);
 }
 
 void SpeedreaderTabHelper::OnGetDocumentSource(bool success, std::string html) {

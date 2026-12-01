@@ -118,7 +118,7 @@ class PrChecksTest(unittest.TestCase):
 
 
 class HasPullRequestTest(unittest.TestCase):
-    def test_asks_brave_core_for_the_branch_s_open_pull_requests(self):
+    def test_asks_crux_core_for_the_branch_s_open_pull_requests(self):
         with mock.patch.object(
             github.GhCli, 'list_prs', side_effect=[[{'number': 1}], []]
         ) as list_prs:

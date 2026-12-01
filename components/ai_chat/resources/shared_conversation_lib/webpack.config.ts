@@ -66,7 +66,7 @@ export default async function (
   const genPath = await resolveGenPath(env)
   if (!fs.existsSync(genPath)) {
     throw new Error(
-      "Failed to find build output 'gen' folder! Have you run a brave-core build yet with the specified (or default) configuration?",
+      "Failed to find build output 'gen' folder! Have you run a crux-core build yet with the specified (or default) configuration?",
     )
   }
 
@@ -109,7 +109,7 @@ export default async function (
 
   const copyPluginPatterns: CopyPlugin.Pattern[] = [
     {
-      from: path.join(genPath, 'brave/ui/webui/resources/icons'),
+      from: path.join(genPath, 'crux/ui/webui/resources/icons'),
       to: 'nala-icons',
     },
     {

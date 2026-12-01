@@ -139,7 +139,7 @@ def _git_fetch_lock():
     return repo_lock(TARGET_REPO_PATH)
 
 
-# A brave-core checkout is 63k files and five run at once; this guards against
+# A crux-core checkout is 63k files and five run at once; this guards against
 # a wedged git, it is not a time budget.
 WORKTREE_ADD_TIMEOUT_S = 900
 
@@ -279,12 +279,12 @@ def discard_partial_worktree(worktree_path):
 # ---------------------------------------------------------------------------
 def load_org_members():
     org_members_path = os.environ.get(
-        "BRAVE_ORG_MEMBERS_PATH",
+        "CRUX_ORG_MEMBERS_PATH",
         os.path.join(_REPO_DIR, ".ignore", "org-members.txt"),
     )
     if not os.path.isfile(org_members_path):
         log(f"ERROR: org members file not found at {org_members_path}")
-        log("Set BRAVE_ORG_MEMBERS_PATH to the correct location.")
+        log("Set CRUX_ORG_MEMBERS_PATH to the correct location.")
         sys.exit(1)
     with open(org_members_path, encoding='utf-8') as f:
         members = set(line.strip() for line in f if line.strip())
@@ -766,7 +766,7 @@ def fetch_prior_comments(pr_number, org_members, include_author=None):
     lines = []
     lines.append(f"# PR #{pr_number}: {pr_title}")
     lines.append("")
-    author_status = "(Brave org member)" if _is_org(pr_author) else "(EXTERNAL)"
+    author_status = "(Crux org member)" if _is_org(pr_author) else "(EXTERNAL)"
     lines.append(f"**Author:** @{pr_author} {author_status}")
     lines.append(f"**State:** {pr_state}")
     lines.append(f"**Merged:** {pr_merged}")
@@ -807,7 +807,7 @@ def fetch_prior_comments(pr_number, org_members, include_author=None):
             body = review.get("body") or ""
             if _is_org(user):
                 lines.append(
-                    f"### @{user} (Brave org member) - {state} - {submitted}"
+                    f"### @{user} (Crux org member) - {state} - {submitted}"
                 )
                 lines.append("")
                 if body:
@@ -832,7 +832,7 @@ def fetch_prior_comments(pr_number, org_members, include_author=None):
             created = comment.get("created_at", "")
             body = comment.get("body") or ""
             if _is_org(user):
-                lines.append(f"### @{user} (Brave org member) - {created}")
+                lines.append(f"### @{user} (Crux org member) - {created}")
                 lines.append(f"**File:** {path}")
                 lines.append("")
                 lines.append(body)
@@ -856,7 +856,7 @@ def fetch_prior_comments(pr_number, org_members, include_author=None):
             created = comment.get("created_at", "")
             body = comment.get("body") or ""
             if _is_org(user):
-                lines.append(f"### @{user} (Brave org member) - {created}")
+                lines.append(f"### @{user} (Crux org member) - {created}")
                 lines.append("")
                 lines.append(body)
                 lines.append("")

@@ -20,22 +20,22 @@
 #include "base/test/test_future.h"
 #include "base/time/time.h"
 #include "base/types/expected.h"
-#include "brave/browser/ai_chat/ai_chat_agent_profile_helper.h"
-#include "brave/browser/ai_chat/ai_chat_conversation_ui_browsertest_base.h"
-#include "brave/browser/ai_chat/ai_chat_service_factory.h"
-#include "brave/browser/ui/side_panel/ai_chat/ai_chat_side_panel_utils.h"
-#include "brave/browser/ui/views/side_panel/ai_chat/ai_chat_movable_side_panel_web_view.h"
-#include "brave/browser/ui/views/side_panel/ai_chat/ai_chat_side_panel_web_view.h"
-#include "brave/browser/ui/webui/ai_chat/ai_chat_ui.h"
-#include "brave/browser/ui/webui/ai_chat/ai_chat_untrusted_conversation_ui.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_service.h"
-#include "brave/components/ai_chat/core/browser/conversation_handler.h"
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/ai_chat_urls.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/constants/webui_url_constants.h"
+#include "crux/browser/ai_chat/ai_chat_agent_profile_helper.h"
+#include "crux/browser/ai_chat/ai_chat_conversation_ui_browsertest_base.h"
+#include "crux/browser/ai_chat/ai_chat_service_factory.h"
+#include "crux/browser/ui/side_panel/ai_chat/ai_chat_side_panel_utils.h"
+#include "crux/browser/ui/views/side_panel/ai_chat/ai_chat_movable_side_panel_web_view.h"
+#include "crux/browser/ui/views/side_panel/ai_chat/ai_chat_side_panel_web_view.h"
+#include "crux/browser/ui/webui/ai_chat/ai_chat_ui.h"
+#include "crux/browser/ui/webui/ai_chat/ai_chat_untrusted_conversation_ui.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_service.h"
+#include "crux/components/ai_chat/core/browser/conversation_handler.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/ai_chat_urls.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/constants/webui_url_constants.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/animation/browser_animation_controller.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_features.h"
@@ -1042,7 +1042,7 @@ class AIChatSidePanelLinkBrowserTest : public AIChatGlobalSidePanelBrowserTest {
     const std::string body =
         content::EvalJs(contents, "document.body.innerText",
                         content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                        ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                        ISOLATED_WORLD_ID_CRUX_INTERNAL)
             .ExtractString();
     const std::vector<std::string> lines = base::SplitString(
         body, "\n", base::TRIM_WHITESPACE, base::SPLIT_WANT_ALL);
@@ -1176,7 +1176,7 @@ class AIChatSidePanelLinkBrowserTest : public AIChatGlobalSidePanelBrowserTest {
     const content::EvalJsResult result = content::EvalJs(
         frame, content::JsReplace(kWaitForLinkScript, url, text),
         content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-        ISOLATED_WORLD_ID_BRAVE_INTERNAL);
+        ISOLATED_WORLD_ID_CRUX_INTERNAL);
     EXPECT_EQ(true, result);
     return result == true;
   }
@@ -1202,7 +1202,7 @@ class AIChatSidePanelLinkBrowserTest : public AIChatGlobalSidePanelBrowserTest {
     EXPECT_TRUE(content::ExecJs(frame,
                                 content::JsReplace(kClickLinkScript, url, text),
                                 content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                                ISOLATED_WORLD_ID_BRAVE_INTERNAL));
+                                ISOLATED_WORLD_ID_CRUX_INTERNAL));
     observer.Wait();
     content::WebContents* active =
         browser()->tab_strip_model()->GetActiveWebContents();

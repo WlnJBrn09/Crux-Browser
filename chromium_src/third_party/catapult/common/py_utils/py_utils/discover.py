@@ -3,7 +3,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # you can obtain one at http://mozilla.org/MPL/2.0/.
 
-# A override file to add brave perf directories to src/tools/perf/
+# A override file to add crux perf directories to src/tools/perf/
 
 import os
 
@@ -23,19 +23,19 @@ def _GetSrcDir():
     )
 
 
-def _GetBravePerfDir(*dirs):
-    return os.path.join('brave', 'tools', 'perf', *dirs)
+def _GetCruxPerfDir(*dirs):
+    return os.path.join('crux', 'tools', 'perf', *dirs)
 
 
 def _GetDiscoverClassesExtras(rel_start_dir, rel_top_level):
     if rel_top_level == os.path.join('tools', 'perf', 'page_sets'):
         if rel_start_dir == 'system_health':
-            return 'brave_system_health', _GetBravePerfDir('brave_page_sets')
+            return 'crux_system_health', _GetCruxPerfDir('crux_page_sets')
     if rel_top_level == os.path.join('tools', 'perf'):
         if rel_start_dir == 'benchmarks':
-            return 'brave_benchmarks', _GetBravePerfDir()
+            return 'crux_benchmarks', _GetCruxPerfDir()
         if rel_start_dir == 'page_sets':
-            return 'brave_page_sets', _GetBravePerfDir()
+            return 'crux_page_sets', _GetCruxPerfDir()
 
     return None
 
@@ -48,16 +48,16 @@ def DiscoverClasses(
     rel_top_level_dir = os.path.relpath(top_level_dir, _GetSrcDir())
     rel_start_dir = os.path.relpath(start_dir, top_level_dir)
 
-    brave_extras = _GetDiscoverClassesExtras(rel_start_dir, rel_top_level_dir)
-    if brave_extras is None:
+    crux_extras = _GetDiscoverClassesExtras(rel_start_dir, rel_top_level_dir)
+    if crux_extras is None:
         return original
-    brave_rel_start, brave_rel_top_level = brave_extras
+    crux_rel_start, crux_rel_top_level = crux_extras
 
-    top_level_dir = os.path.join(_GetSrcDir(), brave_rel_top_level)
-    rel_start_dir = os.path.join(top_level_dir, brave_rel_start)
-    brave_classes = original_function(
+    top_level_dir = os.path.join(_GetSrcDir(), crux_rel_top_level)
+    rel_start_dir = os.path.join(top_level_dir, crux_rel_start)
+    crux_classes = original_function(
         rel_start_dir, top_level_dir, *args, **kwargs
     )
 
-    brave_classes.update(original)
-    return brave_classes
+    crux_classes.update(original)
+    return crux_classes

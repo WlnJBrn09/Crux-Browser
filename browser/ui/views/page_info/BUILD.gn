@@ -9,24 +9,24 @@ assert(!is_android)
 
 source_set("page_info") {
   sources = [
-    "brave_page_info_bubble_view.cc",
-    "brave_page_info_bubble_view.h",
-    "brave_page_info_tab_switcher.cc",
-    "brave_page_info_tab_switcher.h",
-    "brave_page_info_view_ids.h",
-    "brave_shields_page_info_view.cc",
-    "brave_shields_page_info_view.h",
-    "brave_shields_ui_contents_cache.cc",
-    "brave_shields_ui_contents_cache.h",
+    "crux_page_info_bubble_view.cc",
+    "crux_page_info_bubble_view.h",
+    "crux_page_info_tab_switcher.cc",
+    "crux_page_info_tab_switcher.h",
+    "crux_page_info_view_ids.h",
+    "crux_shields_page_info_view.cc",
+    "crux_shields_page_info_view.h",
+    "crux_shields_ui_contents_cache.cc",
+    "crux_shields_ui_contents_cache.h",
   ]
 
   deps = [
-    "//brave/browser/brave_shields",
-    "//brave/browser/ui/page_info",
-    "//brave/browser/ui/webui/brave_shields",
-    "//brave/components/constants",
-    "//brave/components/resources:strings",
-    "//brave/components/vector_icons",
+    "//crux/browser/crux_shields",
+    "//crux/browser/ui/page_info",
+    "//crux/browser/ui/webui/crux_shields",
+    "//crux/components/constants",
+    "//crux/components/resources:strings",
+    "//crux/components/vector_icons",
     "//chrome/browser/profiles",
     "//chrome/browser/ui/browser_window",
     "//chrome/browser/ui/views/page_info",
@@ -45,7 +45,7 @@ source_set("page_info") {
 source_set("unit_tests") {
   testonly = true
 
-  sources = [ "brave_shields_ui_contents_cache_unittest.cc" ]
+  sources = [ "crux_shields_ui_contents_cache_unittest.cc" ]
 
   deps = [
     ":page_info",
@@ -58,12 +58,12 @@ source_set("browser_tests") {
   testonly = true
   defines = [ "HAS_OUT_OF_PROC_TEST_RUNNER" ]
 
-  sources = [ "brave_page_info_bubble_view_browsertest.cc" ]
+  sources = [ "crux_page_info_bubble_view_browsertest.cc" ]
 
   deps = [
     ":page_info",
-    "//brave/browser/ui/page_info",
-    "//brave/components/brave_shields/core/common",
+    "//crux/browser/ui/page_info",
+    "//crux/components/crux_shields/core/common",
     "//chrome/browser/ui/views/frame",
     "//chrome/browser/ui/views/frame:browser_view_header",
     "//chrome/browser/ui/views/location_bar",

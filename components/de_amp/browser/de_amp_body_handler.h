@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_DE_AMP_BROWSER_DE_AMP_BODY_HANDLER_H_
-#define BRAVE_COMPONENTS_DE_AMP_BROWSER_DE_AMP_BODY_HANDLER_H_
+#ifndef CRUX_COMPONENTS_DE_AMP_BROWSER_DE_AMP_BODY_HANDLER_H_
+#define CRUX_COMPONENTS_DE_AMP_BROWSER_DE_AMP_BODY_HANDLER_H_
 
 #include <memory>
 #include <string>
 
 #include "base/values.h"
-#include "brave/components/body_sniffer/body_sniffer_url_loader.h"
+#include "crux/components/body_sniffer/body_sniffer_url_loader.h"
 #include "content/public/browser/web_contents.h"
 #include "services/network/public/cpp/resource_request.h"
 #include "url/gurl.h"
@@ -62,4 +62,4 @@ class DeAmpBodyHandler : public body_sniffer::BodyHandler {
 
 }  // namespace de_amp
 
-#endif  // BRAVE_COMPONENTS_DE_AMP_BROWSER_DE_AMP_BODY_HANDLER_H_
+#endif  // CRUX_COMPONENTS_DE_AMP_BROWSER_DE_AMP_BODY_HANDLER_H_

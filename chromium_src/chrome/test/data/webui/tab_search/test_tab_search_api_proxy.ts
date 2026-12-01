@@ -8,8 +8,8 @@ import type { PageHandlerInterface } from 'chrome://tab-search.top-chrome/tab_se
 import { TestTabSearchApiProxy } from './test_tab_search_api_proxy-chromium.js'
 
 // The proxy implements the generated `PageHandlerInterface`, which includes
-// the methods Brave adds to the `PageHandler` mojom.
-type BravePageHandlerMethods = Pick<
+// the methods Crux adds to the `PageHandler` mojom.
+type CruxPageHandlerMethods = Pick<
   PageHandlerInterface,
   | 'getSuggestedTopics'
   | 'getFocusTabs'
@@ -22,7 +22,7 @@ type BravePageHandlerMethods = Pick<
 >
 
 declare module './test_tab_search_api_proxy-chromium.js' {
-  interface TestTabSearchApiProxy extends BravePageHandlerMethods {}
+  interface TestTabSearchApiProxy extends CruxPageHandlerMethods {}
 }
 
 Object.assign(TestTabSearchApiProxy.prototype, {
@@ -34,6 +34,6 @@ Object.assign(TestTabSearchApiProxy.prototype, {
   setTabFocusEnabled: () => {},
   getTabFocusShowFRE: () => Promise.resolve({ showFRE: false }),
   searchTabsByContent: () => Promise.resolve({ tabIds: [] }),
-} satisfies BravePageHandlerMethods)
+} satisfies CruxPageHandlerMethods)
 
 export * from './test_tab_search_api_proxy-chromium.js'

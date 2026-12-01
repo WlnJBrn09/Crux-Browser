@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_SERVICE_OBSERVER_H_
-#define BRAVE_COMPONENTS_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_SERVICE_OBSERVER_H_
+#ifndef CRUX_COMPONENTS_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_SERVICE_OBSERVER_H_
+#define CRUX_COMPONENTS_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_SERVICE_OBSERVER_H_
 
 #include "base/observer_list_types.h"
-#include "brave/components/ephemeral_storage/ephemeral_storage_types.h"
+#include "crux/components/ephemeral_storage/ephemeral_storage_types.h"
 
 namespace ephemeral_storage {
 
@@ -19,4 +19,4 @@ class EphemeralStorageServiceObserver : public base::CheckedObserver {
 
 }  // namespace ephemeral_storage
 
-#endif  // BRAVE_COMPONENTS_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_SERVICE_OBSERVER_H_
+#endif  // CRUX_COMPONENTS_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_SERVICE_OBSERVER_H_

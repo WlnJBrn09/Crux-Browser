@@ -61,14 +61,14 @@ substitutions:
       These macro guards disable Chromium's block which detects whether the
       local device record should be re-uploaded to server. We disable it
       because it breaks the ability to remove other device in sync chain for
-      Brave
+      Crux
     regex:
       re_pattern:
         '(    // Reupload local device if it was deleted from the
         server\.\n.+?has_tombstone_for_local_device = true;.+?\})'
       re_flags: [DOTALL]
       replace: |-
-        #if 0  // Brave: re-upload defeats removing other devices in the sync chain
+        #if 0  // Crux: re-upload defeats removing other devices in the sync chain
         \1
         #endif
 
@@ -76,7 +76,7 @@ substitutions:
       Allow `ACTION_DELETE` changes for recent local cache guids.
 
       Upstream unconditionally skips remote changes whose guid is or was the
-      local device. Brave needs the `ACTION_DELETE` path to still run on those
+      local device. Crux needs the `ACTION_DELETE` path to still run on those
       guids so that leaving the sync chain can complete.
     regex:
       re_pattern:
@@ -104,7 +104,7 @@ substitutions:
   - description: |
       Stop expiring old device-info entries.
 
-      Brave keeps stale device records around so the sync-chain UI can list
+      Crux keeps stale device records around so the sync-chain UI can list
       them and let the user remove them manually. Early-returning on the
       first line of `ExpireOldEntries` is the simplest way to disable
       upstream's time-based expiry without restructuring the function.

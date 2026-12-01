@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_SYNC_BASE_SYNC_UTIL_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_SYNC_BASE_SYNC_UTIL_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_SYNC_BASE_SYNC_UTIL_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_SYNC_BASE_SYNC_UTIL_H_
 
-#include "brave/components/brave_sync/buildflags.h"
+#include "crux/components/crux_sync/buildflags.h"
 
 namespace syncer::internal {
-inline constexpr char kSyncServerUrl[] = BUILDFLAG(BRAVE_SYNC_ENDPOINT);
-inline constexpr char kSyncDevServerUrl[] = BUILDFLAG(BRAVE_SYNC_ENDPOINT);
+inline constexpr char kSyncServerUrl[] = BUILDFLAG(CRUX_SYNC_ENDPOINT);
+inline constexpr char kSyncDevServerUrl[] = BUILDFLAG(CRUX_SYNC_ENDPOINT);
 }  // namespace syncer::internal
 
 #define kSyncServerUrl kSyncServerUrl_ChromiumImpl
@@ -21,4 +21,4 @@ inline constexpr char kSyncDevServerUrl[] = BUILDFLAG(BRAVE_SYNC_ENDPOINT);
 #undef kSyncDevServerUrl
 #undef kSyncServerUrl
 
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_SYNC_BASE_SYNC_UTIL_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_SYNC_BASE_SYNC_UTIL_H_

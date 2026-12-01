@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/url_sanitizer/core/browser/url_sanitizer_service.h"
+#include "crux/components/url_sanitizer/core/browser/url_sanitizer_service.h"
 
 #include <optional>
 #include <vector>
@@ -18,7 +18,7 @@
 #include "extensions/common/url_pattern.h"
 #include "url/gurl.h"
 
-namespace brave {
+namespace crux {
 
 namespace {
 std::optional<extensions::URLPatternSet> CreateURLPatternSetFromList(
@@ -198,7 +198,7 @@ void URLSanitizerService::OnConfigReady(
 }
 
 // FIXME: merge with
-// browser/net/brave_site_hacks_network_delegate_helper.cc::StripQueryParameter()
+// browser/net/crux_site_hacks_network_delegate_helper.cc::StripQueryParameter()
 // Remove tracking query parameters from a GURL, leaving all
 // other parts untouched.
 std::string URLSanitizerService::StripQueryParameter(
@@ -231,4 +231,4 @@ std::string URLSanitizerService::StripQueryParameter(
   return std::string(query);
 }
 
-}  // namespace brave
+}  // namespace crux

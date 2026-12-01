@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Serve no colors.css for the system profile.
 
-      Unlike Chromium, Brave also loads the ThemeSource in the system profile,
+      Unlike Chromium, Crux also loads the ThemeSource in the system profile,
       where the ThemeService is null.
     regex:
       pattern: 'is_grayscale = theme_service->GetIsGrayscale();'

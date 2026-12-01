@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/sidebar/sidebar_utils.h"
+#include "crux/browser/ui/sidebar/sidebar_utils.h"
 
 #include <optional>
 
@@ -12,21 +12,21 @@
 #include "base/command_line.h"
 #include "base/feature_list.h"
 #include "base/notreached.h"
-#include "brave/browser/ui/sidebar/sidebar_controller.h"
-#include "brave/browser/ui/sidebar/sidebar_model.h"
-#include "brave/browser/ui/sidebar/sidebar_service_factory.h"
-#include "brave/browser/ui/sidebar/sidebar_web_panel_controller.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/brave_news/common/buildflags/buildflags.h"
-#include "brave/components/brave_origin/buildflags/buildflags.h"
-#include "brave/components/brave_talk/buildflags/buildflags.h"
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
-#include "brave/components/constants/brave_switches.h"
-#include "brave/components/constants/webui_url_constants.h"
-#include "brave/components/playlist/core/common/buildflags/buildflags.h"
-#include "brave/components/sidebar/browser/constants.h"
-#include "brave/components/sidebar/browser/pref_names.h"
-#include "brave/components/sidebar/common/features.h"
+#include "crux/browser/ui/sidebar/sidebar_controller.h"
+#include "crux/browser/ui/sidebar/sidebar_model.h"
+#include "crux/browser/ui/sidebar/sidebar_service_factory.h"
+#include "crux/browser/ui/sidebar/sidebar_web_panel_controller.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/crux_news/common/buildflags/buildflags.h"
+#include "crux/components/crux_origin/buildflags/buildflags.h"
+#include "crux/components/crux_talk/buildflags/buildflags.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
+#include "crux/components/constants/crux_switches.h"
+#include "crux/components/constants/webui_url_constants.h"
+#include "crux/components/playlist/core/common/buildflags/buildflags.h"
+#include "crux/components/sidebar/browser/constants.h"
+#include "crux/components/sidebar/browser/pref_names.h"
+#include "crux/components/sidebar/common/features.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/search/search.h"
@@ -44,9 +44,9 @@
 #include "content/public/browser/web_contents.h"
 #include "content/public/common/url_constants.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-#include "brave/components/brave_wallet/common/features.h"
-#include "brave/components/brave_wallet/common/web_ui_constants.h"
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+#include "crux/components/crux_wallet/common/features.h"
+#include "crux/components/crux_wallet/common/web_ui_constants.h"
 #endif
 
 namespace sidebar {
@@ -115,15 +115,15 @@ GURL ConvertURLToBuiltInItemURL(const GURL& url) {
     return GURL(chrome::kChromeUIBookmarksSidePanelURL);
   }
 
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-  if (url.host() == kBraveTalkHost) {
-    return GURL(kBraveTalkURL);
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+  if (url.host() == kCruxTalkHost) {
+    return GURL(kCruxTalkURL);
   }
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
   if (url.SchemeIs(content::kChromeUIScheme) && url.host() == kWalletPageHost) {
-    return GURL(kBraveUIWalletPageURL);
+    return GURL(kCruxUIWalletPageURL);
   }
 #endif
   return url;
@@ -193,16 +193,16 @@ SidePanelEntryId SidePanelIdFromSideBarItemType(BuiltInItemType type) {
     case BuiltInItemType::kChatUI:
       return SidePanelEntryId::kChatUI;
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-    case BuiltInItemType::kBraveNews:
-      return SidePanelEntryId::kBraveNews;
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+    case BuiltInItemType::kCruxNews:
+      return SidePanelEntryId::kCruxNews;
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
     case BuiltInItemType::kWallet:
       return SidePanelEntryId::kWallet;
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-    case BuiltInItemType::kBraveTalk:
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+    case BuiltInItemType::kCruxTalk:
       break;
 #endif
     case BuiltInItemType::kHistory:
@@ -226,7 +226,7 @@ std::optional<BuiltInItemType> BuiltInItemTypeFromSidePanelId(
     case SidePanelEntryId::kPlaylist:
       return BuiltInItemType::kPlaylist;
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
     case SidePanelEntryId::kWallet:
       return BuiltInItemType::kWallet;
 #endif
@@ -234,9 +234,9 @@ std::optional<BuiltInItemType> BuiltInItemTypeFromSidePanelId(
     case SidePanelEntryId::kChatUI:
       return BuiltInItemType::kChatUI;
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-    case SidePanelEntryId::kBraveNews:
-      return BuiltInItemType::kBraveNews;
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+    case SidePanelEntryId::kCruxNews:
+      return BuiltInItemType::kCruxNews;
 #endif
     default:
       break;
@@ -286,7 +286,7 @@ void SetLastUsedSidePanel(PrefService* prefs,
         type = BuiltInItemType::kPlaylist;
         break;
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
       case SidePanelEntryId::kWallet:
         type = BuiltInItemType::kWallet;
         break;
@@ -296,9 +296,9 @@ void SetLastUsedSidePanel(PrefService* prefs,
         type = BuiltInItemType::kChatUI;
         break;
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-      case SidePanelEntryId::kBraveNews:
-        type = BuiltInItemType::kBraveNews;
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+      case SidePanelEntryId::kCruxNews:
+        type = BuiltInItemType::kCruxNews;
         break;
 #endif
       default:
@@ -314,12 +314,12 @@ std::optional<SidePanelEntryId> GetLastUsedSidePanel(
   PrefService* prefs = browser->GetProfile()->GetPrefs();
   BuiltInItemType type =
       static_cast<BuiltInItemType>(prefs->GetInteger(kLastUsedBuiltInItemType));
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-  // Wallet may be the last-used panel while kBraveWalletSidePanel is off after
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+  // Wallet may be the last-used panel while kCruxWalletSidePanel is off after
   // relaunch, but the entry is not registered in that state.
   if (type == BuiltInItemType::kWallet &&
       !base::FeatureList::IsEnabled(
-          brave_wallet::features::kBraveWalletSidePanel)) {
+          crux_wallet::features::kCruxWalletSidePanel)) {
     return std::nullopt;
   }
 #endif
@@ -340,8 +340,8 @@ bool IsDisabledItemForPrivate(SidebarItem::BuiltInItemType type) {
     case SidebarItem::BuiltInItemType::kPlaylist:
       return true;
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-    case SidebarItem::BuiltInItemType::kBraveNews:
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+    case SidebarItem::BuiltInItemType::kCruxNews:
       return true;
 #endif
     default:
@@ -363,8 +363,8 @@ bool IsDisabledItemForGuest(SidebarItem::BuiltInItemType type) {
     case SidebarItem::BuiltInItemType::kPlaylist:
       return true;
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-    case SidebarItem::BuiltInItemType::kBraveNews:
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+    case SidebarItem::BuiltInItemType::kCruxNews:
       return true;
 #endif
     default:

@@ -9,7 +9,7 @@
 #include "components/search_engines/template_url_service.h"
 
 namespace search {
-bool BraveEnableOnHeadDeviceForAnyProvider(
+bool CruxEnableOnHeadDeviceForAnyProvider(
     const TemplateURLService* template_url_service) {
   return true;
 }
@@ -18,7 +18,7 @@ bool BraveEnableOnHeadDeviceForAnyProvider(
 #define SearchSuggestEnabled(...) SearchSuggestEnabled() && false
 
 #define DefaultSearchProviderIsGoogle(...) \
-  BraveEnableOnHeadDeviceForAnyProvider(__VA_ARGS__)
+  CruxEnableOnHeadDeviceForAnyProvider(__VA_ARGS__)
 
 #include <components/omnibox/browser/on_device_head_provider.cc>
 

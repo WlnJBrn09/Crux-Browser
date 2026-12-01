@@ -5,7 +5,7 @@
 
 substitutions:
   - description:
-      'Construct BraveGCMDriverDesktop instead of the upstream driver.'
+      'Construct CruxGCMDriverDesktop instead of the upstream driver.'
     regex:
       pattern: 'new GCMDriverDesktop'
-      replace: 'new BraveGCMDriverDesktop'
+      replace: 'new CruxGCMDriverDesktop'

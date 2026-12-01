@@ -101,7 +101,7 @@ inconsistency across themes and platforms.
 **In WebUI React code, use Leo components from `@brave/nala/react/*` instead of
 native HTML elements or custom re-implementations.** Leo components are
 design-system-approved, theme-aware, and accessible. Using raw HTML or
-hand-rolling equivalents produces visual inconsistency, bypasses Brave's design
+hand-rolling equivalents produces visual inconsistency, bypasses Crux's design
 tokens, and requires manual accessibility work.
 
 > **Reviewer note:** Tag `@brave/nala-token-reviewers` when flagging this
@@ -277,10 +277,10 @@ and adds maintenance burden when the design system changes.
 
 ```cpp
 // ❌ WRONG - unnecessary intermediate token
-// In brave_color_id.h:
-BRAVE_COLOR_ID(kColorSidebarPanelBackground)
+// In crux_color_id.h:
+CRUX_COLOR_ID(kColorSidebarPanelBackground)
 
-// In brave_color_mixer.cc:
+// In crux_color_mixer.cc:
 mixer[kColorSidebarPanelBackground] = {nala::kColorContainerBackground};
 
 // In side_panel_view.cc:

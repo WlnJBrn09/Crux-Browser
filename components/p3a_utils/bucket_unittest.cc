@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/p3a_utils/bucket.h"
+#include "crux/components/p3a_utils/bucket.h"
 
 #include "base/test/metrics/histogram_tester.h"
 #include "testing/gtest/include/gtest/gtest.h"
@@ -11,7 +11,7 @@
 namespace p3a_utils {
 
 TEST(P3AUtilsBucketTest, RecordPercentageHistogram) {
-  constexpr char kHistogramName[] = "Brave.P3AUtils.Percentage";
+  constexpr char kHistogramName[] = "Crux.P3AUtils.Percentage";
   constexpr int kBuckets[] = {0, 1, 20, 80, 100};
   base::HistogramTester histogram_tester;
 

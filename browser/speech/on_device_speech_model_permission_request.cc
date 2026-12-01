@@ -3,16 +3,16 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/speech/on_device_speech_model_permission_request.h"
+#include "crux/browser/speech/on_device_speech_model_permission_request.h"
 
 #include <memory>
 #include <utility>
 
 #include "base/check.h"
 #include "base/functional/bind.h"
-#include "brave/components/local_ai/core/on_device_speech_models_state.h"
-#include "brave/components/local_ai/core/pref_names.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/components/local_ai/core/on_device_speech_models_state.h"
+#include "crux/components/local_ai/core/pref_names.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "components/permissions/permission_decision.h"
 #include "components/permissions/permission_prompt_decision.h"
 #include "components/permissions/permission_request_data.h"
@@ -30,7 +30,7 @@ OnDeviceSpeechModelPermissionRequest::OnDeviceSpeechModelPermissionRequest(
     ConsentCallback callback)
     : PermissionRequest(
           std::make_unique<permissions::PermissionRequestData>(
-              permissions::RequestType::kBraveOnDeviceSpeechModel,
+              permissions::RequestType::kCruxOnDeviceSpeechModel,
               /*user_gesture=*/true,
               requesting_origin),
           base::BindRepeating(

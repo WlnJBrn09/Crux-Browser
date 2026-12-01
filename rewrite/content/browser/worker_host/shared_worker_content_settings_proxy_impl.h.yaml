@@ -9,5 +9,5 @@ substitutions:
     add_to_public:
       class_name: SharedWorkerContentSettingsProxyImpl
       code: |-
-        void GetBraveShieldsSettings(
-            GetBraveShieldsSettingsCallback callback) override;
+        void GetCruxShieldsSettings(
+            GetCruxShieldsSettingsCallback callback) override;

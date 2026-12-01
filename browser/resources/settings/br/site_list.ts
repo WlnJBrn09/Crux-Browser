@@ -9,7 +9,7 @@ import { ContentSettingsTypes } from '../site_settings/constants.js'
 import {
   RegisterPolymerComponentReplacement,
   RegisterPolymerTemplateModifications,
-} from 'chrome://resources/brave/polymer_overriding.js'
+} from 'chrome://resources/crux/polymer_overriding.js'
 
 RegisterPolymerTemplateModifications({
   'site-list': (templateContent) => {
@@ -31,9 +31,9 @@ RegisterPolymerTemplateModifications({
 
 RegisterPolymerComponentReplacement(
   'site-list',
-  class BraveSiteListElement extends SiteListElement {
+  class CruxSiteListElement extends SiteListElement {
     private getAllowButtonLabel_() {
-      if (this.category === ContentSettingsTypes.BRAVE_SHIELDS) {
+      if (this.category === ContentSettingsTypes.CRUX_SHIELDS) {
         return this.i18n('siteSettingsShieldsUp')
       }
       // Default
@@ -41,7 +41,7 @@ RegisterPolymerComponentReplacement(
     }
 
     private getBlockButtonLabel_() {
-      if (this.category === ContentSettingsTypes.BRAVE_SHIELDS) {
+      if (this.category === ContentSettingsTypes.CRUX_SHIELDS) {
         return this.i18n('siteSettingsShieldsDown')
       }
       // Default

@@ -144,7 +144,7 @@ class SummarizeBuildTest(unittest.TestCase):
 
 
 _SETUP = [
-    '$ node ./build/commands/scripts/build.ts Static --target=brave:all',
+    '$ node ./build/commands/scripts/build.ts Static --target=crux:all',
     'update branding...',
     'generate ninja files...',
 ]
@@ -256,14 +256,14 @@ class ParseCulpritHashesTest(unittest.TestCase):
 class FixedInSubjectsTest(unittest.TestCase):
     def test_reads_plain_and_backticked_subjects(self):
         text = (
-            '- [x] A (fixed in `[cr159] Restore Brave\'s version name`)\n'
+            '- [x] A (fixed in `[cr159] Restore Crux\'s version name`)\n'
             '- [x] B (fixed in\n'
             '      `` [cr159][cr] Format only the files `follow-renames` and\n'
             '      `mv` change ``)\n'
         )
         self.assertEqual(
             (
-                "[cr159] Restore Brave's version name",
+                "[cr159] Restore Crux's version name",
                 '[cr159][cr] Format only the files `follow-renames` and '
                 '`mv` change',
             ),
@@ -273,10 +273,10 @@ class FixedInSubjectsTest(unittest.TestCase):
 
 class ChromiumPathspecTest(unittest.TestCase):
     _SRC = Path('/checkout/src')
-    _BRAVE = _SRC / 'brave'
+    _CRUX = _SRC / 'crux'
 
     def _pathspec(self, path: str) -> str:
-        return autolift.chromium_pathspec(path, self._BRAVE, self._SRC)
+        return autolift.chromium_pathspec(path, self._CRUX, self._SRC)
 
     def test_keeps_src_relative_paths(self):
         self.assertEqual(
@@ -288,7 +288,7 @@ class ChromiumPathspecTest(unittest.TestCase):
             self._pathspec('../chrome/browser/foo.cc'), 'chrome/browser/foo.cc'
         )
         self.assertEqual(
-            self._pathspec('./browser/foo.cc'), 'brave/browser/foo.cc'
+            self._pathspec('./browser/foo.cc'), 'crux/browser/foo.cc'
         )
 
     def test_resolves_absolute_paths(self):
@@ -355,11 +355,11 @@ class PrepareUnpushedTest(unittest.TestCase):
                 return '35'
             return ''
 
-        brave = mock.MagicMock()
-        brave.is_rebase_in_progress.return_value = False
-        brave.run_git.side_effect = run_git
+        crux = mock.MagicMock()
+        crux.is_rebase_in_progress.return_value = False
+        crux.run_git.side_effect = run_git
         args = mock.Mock(target=158, no_rebase=True, force=False, dry_run=False)
-        with mock.patch.object(autolift.repository, 'brave', brave):
+        with mock.patch.object(autolift.repository, 'crux', crux):
             self.assertEqual(autolift._cmd_prepare(args), 1)
         self.assertIn(('rev-list', '--count', 'origin/cr158..cr158'), calls)
         self.assertFalse(any(c[0] == 'checkout' for c in calls))
@@ -380,25 +380,25 @@ class MovesToMasterTest(unittest.TestCase):
 
 
 class PrepareTest(unittest.TestCase):
-    def _prepare(self, brave: mock.MagicMock, **kwargs) -> int:
+    def _prepare(self, crux: mock.MagicMock, **kwargs) -> int:
         args = mock.Mock(target=158, no_rebase=True, force=False, dry_run=False)
         for key, value in kwargs.items():
             setattr(args, key, value)
-        with mock.patch.object(autolift.repository, 'brave', brave):
+        with mock.patch.object(autolift.repository, 'crux', crux):
             return autolift._cmd_prepare(args)
 
     def test_refuses_during_rebase(self):
-        brave = mock.MagicMock()
-        brave.is_rebase_in_progress.return_value = True
-        self.assertEqual(self._prepare(brave), 1)
-        brave.run_git.assert_not_called()
+        crux = mock.MagicMock()
+        crux.is_rebase_in_progress.return_value = True
+        self.assertEqual(self._prepare(crux), 1)
+        crux.run_git.assert_not_called()
 
     def test_refuses_to_discard_tracked_changes(self):
-        brave = mock.MagicMock()
-        brave.is_rebase_in_progress.return_value = False
-        brave.run_git.return_value = ' M DEPS'
-        self.assertEqual(self._prepare(brave), 1)
-        brave.run_git.assert_called_once_with(
+        crux = mock.MagicMock()
+        crux.is_rebase_in_progress.return_value = False
+        crux.run_git.return_value = ' M DEPS'
+        self.assertEqual(self._prepare(crux), 1)
+        crux.run_git.assert_called_once_with(
             'status', '--porcelain', '--untracked-files=no'
         )
 
@@ -491,7 +491,7 @@ class ChangeIdTest(unittest.TestCase):
             autolift.Commit.change_ids_in(_CHERRY_PICK_MESSAGE), (_CHANGE_ID,)
         )
 
-    def test_the_change_ids_a_brave_commit_quotes_for_its_culprits(self):
+    def test_the_change_ids_a_crux_commit_quotes_for_its_culprits(self):
         quoted = '\n'.join(
             f'    {line}' if line else ''
             for line in _CHERRY_PICK_MESSAGE.splitlines()
@@ -529,7 +529,7 @@ class TrackerMatchTest(unittest.TestCase):
         '### Picked change\n\n'
         f'[{_MAIN[:12]}]'
         f'(https://chromium.googlesource.com/chromium/src/+/{_MAIN})'
-        ' breaks Brave.\n\n- [ ] Fix it\n\n'
+        ' breaks Crux.\n\n- [ ] Fix it\n\n'
         '### Startup deletes a database\n\n'
         'Upstream now calls it from '
         '`chrome/browser/chrome_browser_main.cc:812`.\n\n'
@@ -621,32 +621,32 @@ class TrackerMatchTest(unittest.TestCase):
 
     def test_fixes_are_found_by_subject(self):
         match = self._find_one(self._FAVICON_PICK)
-        brave = mock.MagicMock()
-        brave.run_git.return_value = (
+        crux = mock.MagicMock()
+        crux.run_git.return_value = (
             'abc1234 [cr159] Follow the favicon callback change\n'
             'def5678 [cr159] Follow the favicon callback change (again)'
         )
-        with mock.patch.object(autolift.repository, 'brave', brave):
+        with mock.patch.object(autolift.repository, 'crux', crux):
             fixes = match.fixes('origin/cr158', 'origin/cr159')
         self.assertEqual(
             fixes, ['abc1234 [cr159] Follow the favicon callback change']
         )
         self.assertIn(
             '--grep=[cr159] Follow the favicon callback change',
-            brave.run_git.call_args.args,
+            crux.run_git.call_args.args,
         )
 
     def test_fixes_without_a_subject_are_found_by_file(self):
         match = autolift.TrackerMatch(
             'Favicons', [], [], ('favicon_loader_impl.mm',), ticked=1
         )
-        brave = mock.MagicMock()
-        brave.run_git.return_value = 'abc1234 [cr159] Fix favicons'
-        with mock.patch.object(autolift.repository, 'brave', brave):
+        crux = mock.MagicMock()
+        crux.run_git.return_value = 'abc1234 [cr159] Fix favicons'
+        with mock.patch.object(autolift.repository, 'crux', crux):
             fixes = match.fixes('origin/cr158', 'origin/cr159')
         self.assertEqual(fixes, ['abc1234 [cr159] Fix favicons'])
         self.assertIn(
-            ':(glob)**/favicon_loader_impl.mm*', brave.run_git.call_args.args
+            ':(glob)**/favicon_loader_impl.mm*', crux.run_git.call_args.args
         )
 
     def test_nothing_picked(self):
@@ -663,12 +663,12 @@ class PickFixTest(unittest.TestCase):
         culprit: str | None = _M158_PICK[:10],
         culprit_message: str = f'Fix\n\n(cherry picked from commit {_MAIN})\n',
     ):
-        brave = mock.MagicMock()
-        brave.current_branch.return_value = 'cr158'
-        brave_calls = []
+        crux = mock.MagicMock()
+        crux.current_branch.return_value = 'cr158'
+        crux_calls = []
 
-        def brave_git(*cmd, **_):
-            brave_calls.append(cmd)
+        def crux_git(*cmd, **_):
+            crux_calls.append(cmd)
             if cmd[0] == 'log':
                 return f'{"d" * 40}\x00subject\x00{fix_message}\x01'
             return ''
@@ -680,17 +680,17 @@ class PickFixTest(unittest.TestCase):
                 return culprit_message
             return 'Fix\n'
 
-        brave.run_git.side_effect = brave_git
+        crux.run_git.side_effect = crux_git
         chromium = mock.MagicMock()
         chromium.run_git.side_effect = chromium_git
         with (
-            mock.patch.object(autolift.repository, 'brave', brave),
+            mock.patch.object(autolift.repository, 'crux', crux),
             mock.patch.object(autolift.repository, 'chromium', chromium),
         ):
             result = autolift._cmd_pick_fix(
                 mock.Mock(commit='d' * 40, culprit=culprit)
             )
-        return result, brave_calls
+        return result, crux_calls
 
     def _fix_message(self, culprit: str) -> str:
         return (
@@ -864,9 +864,9 @@ class PrepareFlowTest(unittest.TestCase):
                 )
             return ''
 
-        brave = mock.MagicMock()
-        brave.is_rebase_in_progress.return_value = False
-        brave.run_git.side_effect = run_git
+        crux = mock.MagicMock()
+        crux.is_rebase_in_progress.return_value = False
+        crux.run_git.side_effect = run_git
         versions = {
             'origin/master': autolift.Version('156.0.8078.74'),
             'origin/cr157': autolift.Version('157.0.8103.15'),
@@ -880,7 +880,7 @@ class PrepareFlowTest(unittest.TestCase):
             dry_run=False,
         )
         run_root = self.run_root
-        brave.root = run_root
+        crux.root = run_root
         (run_root / f'cr{milestone}').mkdir(parents=True, exist_ok=True)
         (run_root / f'cr{milestone}' / 'lift-stopped').touch()
         if synced_head is not None:
@@ -889,7 +889,7 @@ class PrepareFlowTest(unittest.TestCase):
                 f'{synced_head}\n', encoding='utf-8'
             )
         with (
-            mock.patch.object(autolift.repository, 'brave', brave),
+            mock.patch.object(autolift.repository, 'crux', crux),
             mock.patch.object(
                 autolift.Version, 'from_git', side_effect=versions.get
             ),
@@ -1366,9 +1366,9 @@ class PrepareFlowTest(unittest.TestCase):
         self.assertIsNone(advice['prompt'])
 
     def test_advise_a_resumed_lift_without_looking(self):
-        with mock.patch.object(autolift.repository, 'brave') as brave:
+        with mock.patch.object(autolift.repository, 'crux') as crux:
             advice = autolift.Advice.of(158, autofix=False, resume=True)
-        brave.run_git.assert_not_called()
+        crux.run_git.assert_not_called()
         self.assertEqual(advice.action, 'resume')
         self.assertTrue(
             advice.prompt.startswith(
@@ -1521,8 +1521,8 @@ class ReviewListTest(unittest.TestCase):
         return self._git('rev-parse', 'HEAD')
 
     def _review(self, pushed_over: str) -> list[str]:
-        brave = mock.MagicMock(root=self.dir)
-        brave.run_git.side_effect = lambda *args, no_trim=False: (
+        crux = mock.MagicMock(root=self.dir)
+        crux.run_git.side_effect = lambda *args, no_trim=False: (
             subprocess.run(
                 ['git', '-C', str(self.dir), *args],
                 check=True,
@@ -1533,7 +1533,7 @@ class ReviewListTest(unittest.TestCase):
             if no_trim
             else self._git(*args)
         )
-        with mock.patch.object(autolift.repository, 'brave', brave):
+        with mock.patch.object(autolift.repository, 'crux', crux):
             publish = autolift.Publish(autolift.Run.cr(158))
             publish._note_for_review(pushed_over)
         return publish._notes
@@ -1651,7 +1651,7 @@ class ReviewListTest(unittest.TestCase):
 
 
 def _patch_diff(*lines: str, header: str = '@@ -1,8 +1,9 @@') -> str:
-    """A `-U0` diff of a Brave `.patch` file, changing `lines` of it."""
+    """A `-U0` diff of a Crux `.patch` file, changing `lines` of it."""
     return '\n'.join(
         [
             'diff --git a/patches/foo.cc.patch b/patches/foo.cc.patch',
@@ -1750,7 +1750,7 @@ class OutcomeTest(unittest.TestCase):
         root = Path(stack.enter_context(tempfile.TemporaryDirectory()))
         self.run_root = root / 'runs'
         self.run_root.mkdir()
-        self.dir = root / 'brave'
+        self.dir = root / 'crux'
         remote = root / 'remote.git'
         subprocess.run(
             ['git', 'init', '-q', '--bare', str(remote)],
@@ -1764,12 +1764,12 @@ class OutcomeTest(unittest.TestCase):
         self._git('remote', 'add', 'origin', str(remote))
         self._commit('base', '[cr158] Base')
         self._git('push', '-q', 'origin', 'cr158')
-        brave = mock.MagicMock(root=self.dir)
-        brave.current_branch.return_value = 'cr158'
-        brave.is_rebase_in_progress.return_value = False
-        brave.run_git.side_effect = lambda *args, **_: self._git(*args)
+        crux = mock.MagicMock(root=self.dir)
+        crux.current_branch.return_value = 'cr158'
+        crux.is_rebase_in_progress.return_value = False
+        crux.run_git.side_effect = lambda *args, **_: self._git(*args)
         stack.enter_context(
-            mock.patch.object(autolift.repository, 'brave', brave)
+            mock.patch.object(autolift.repository, 'crux', crux)
         )
         stack.enter_context(
             mock.patch.object(autolift, '_RUN_ROOT', self.run_root)
@@ -1898,7 +1898,7 @@ class PublishWithoutRebaseTest(unittest.TestCase):
         root = Path(stack.enter_context(tempfile.TemporaryDirectory()))
         self.run_root = root / 'runs'
         self.remote = root / 'remote.git'
-        self.dir = root / 'brave'
+        self.dir = root / 'crux'
         subprocess.run(
             ['git', 'init', '-q', '--bare', str(self.remote)],
             check=True,
@@ -1965,10 +1965,10 @@ class PublishWithoutRebaseTest(unittest.TestCase):
         built: bool = False,
         squash_needed: bool | None = False,
     ) -> int:
-        brave = mock.MagicMock(root=self.dir)
-        brave.current_branch.return_value = 'cr158'
-        brave.is_rebase_in_progress.return_value = False
-        brave.run_git.side_effect = lambda *args, no_trim=False: (
+        crux = mock.MagicMock(root=self.dir)
+        crux.current_branch.return_value = 'cr158'
+        crux.is_rebase_in_progress.return_value = False
+        crux.run_git.side_effect = lambda *args, no_trim=False: (
             subprocess.run(
                 ['git', '-C', str(self.dir), *args],
                 check=True,
@@ -1980,7 +1980,7 @@ class PublishWithoutRebaseTest(unittest.TestCase):
             else self._git(*args)
         )
         with (
-            mock.patch.object(autolift.repository, 'brave', brave),
+            mock.patch.object(autolift.repository, 'crux', crux),
             # `PublishTest` covers it.
             mock.patch.object(
                 autolift.Publish, '_presubmit', return_value=True
@@ -2148,15 +2148,15 @@ class AutofixTest(unittest.TestCase):
                 return 'a' * 40
             return ''
 
-        brave = mock.MagicMock()
-        brave.is_rebase_in_progress.return_value = False
-        brave.run_git.side_effect = run_git
+        crux = mock.MagicMock()
+        crux.is_rebase_in_progress.return_value = False
+        crux.run_git.side_effect = run_git
         versions = {
             'origin/master': autolift.Version('157.0.8103.30'),
             'HEAD': autolift.Version('159.0.8138.1'),
         }
         with (
-            mock.patch.object(autolift.repository, 'brave', brave),
+            mock.patch.object(autolift.repository, 'crux', crux),
             mock.patch.object(
                 autolift.Version, 'from_git', side_effect=versions.get
             ),
@@ -2278,7 +2278,7 @@ class TestLeadsTest(unittest.TestCase):
         self.assertEqual(lead.tracker, ())
 
     def test_unnamed_test_has_no_leads(self):
-        lead = self._lead('brave_unit_tests: NothingHere.Test')
+        lead = self._lead('crux_unit_tests: NothingHere.Test')
         self.assertFalse(lead.any)
 
     def test_repeats_and_unparsable_names_are_dropped(self):
@@ -2536,11 +2536,11 @@ class CiFailuresTest(unittest.TestCase):
                 for i, state in enumerate(states)
             ),
         )
-        brave = mock.MagicMock(root=self.run_root)
-        brave.run_git.return_value = head
+        crux = mock.MagicMock(root=self.run_root)
+        crux.run_git.return_value = head
         stdout = io.StringIO()
         with (
-            mock.patch.object(autolift.repository, 'brave', brave),
+            mock.patch.object(autolift.repository, 'crux', crux),
             mock.patch.object(
                 autolift.ci_github, 'has_pull_request', return_value=True
             ),
@@ -2560,7 +2560,7 @@ class CiFailuresTest(unittest.TestCase):
         with (
             mock.patch.object(
                 autolift.repository,
-                'brave',
+                'crux',
                 mock.MagicMock(root=self.run_root),
             ),
             mock.patch.object(
@@ -2752,15 +2752,15 @@ class PublishTest(unittest.TestCase):
                 '157.0.8103.40' if lifted else '157.0.8103.30'
             )
 
-        brave = mock.MagicMock()
-        brave.current_branch.return_value = 'cr158'
-        brave.is_rebase_in_progress.return_value = False
-        brave.run_git.side_effect = run_git
+        crux = mock.MagicMock()
+        crux.current_branch.return_value = 'cr158'
+        crux.is_rebase_in_progress.return_value = False
+        crux.run_git.side_effect = run_git
         if start:
             (self.run_root / 'cr158').mkdir(exist_ok=True)
             (self.run_root / 'cr158' / 'start').write_text(f'{start}\n')
         with (
-            mock.patch.object(autolift.repository, 'brave', brave),
+            mock.patch.object(autolift.repository, 'crux', crux),
             mock.patch.object(autolift, '_RUN_ROOT', self.run_root),
             mock.patch.object(
                 autolift.subprocess, 'run', side_effect=run
@@ -3311,18 +3311,18 @@ class NotWorthARunTest(unittest.TestCase):
         )
 
     def test_merge_conflicts(self):
-        brave = mock.MagicMock()
-        with mock.patch.object(autolift.repository, 'brave', brave):
-            brave.run_git.return_value = 'tree'
+        crux = mock.MagicMock()
+        with mock.patch.object(autolift.repository, 'crux', crux):
+            crux.run_git.return_value = 'tree'
             self.assertEqual(autolift.merge_conflicts('origin/cr157'), [])
-            brave.run_git.side_effect = subprocess.CalledProcessError(
+            crux.run_git.side_effect = subprocess.CalledProcessError(
                 1, 'git', output='tree\nDEPS\npatches/a.patch\n'
             )
             self.assertEqual(
                 autolift.merge_conflicts('origin/cr157'),
                 ['DEPS', 'patches/a.patch'],
             )
-            brave.run_git.side_effect = subprocess.CalledProcessError(
+            crux.run_git.side_effect = subprocess.CalledProcessError(
                 128, 'git', output=''
             )
             with self.assertRaises(subprocess.CalledProcessError):
@@ -3353,9 +3353,9 @@ class NotWorthARunTest(unittest.TestCase):
             git('checkout', '-q', 'master')
             git('mv', test.name, 'ai_chat_browsertest.cc')
             git('commit', '-q', '-m', 'rename')
-            brave = mock.MagicMock()
-            brave.run_git.side_effect = git
-            with mock.patch.object(autolift.repository, 'brave', brave):
+            crux = mock.MagicMock()
+            crux.run_git.side_effect = git
+            with mock.patch.object(autolift.repository, 'crux', crux):
                 self.assertEqual(
                     autolift.merge_conflicts('master', 'cr159'),
                     ['ai_chat_browsertests.cc'],
@@ -3421,10 +3421,10 @@ class FormatStatusTest(unittest.TestCase):
 class StepCommandTest(unittest.TestCase):
     def test_records_the_step_heading(self):
         with tempfile.TemporaryDirectory() as tmp:
-            brave = mock.MagicMock()
-            brave.current_branch.return_value = 'cr159'
+            crux = mock.MagicMock()
+            crux.current_branch.return_value = 'cr159'
             with (
-                mock.patch.object(autolift.repository, 'brave', brave),
+                mock.patch.object(autolift.repository, 'crux', crux),
                 mock.patch.object(autolift, '_RUN_ROOT', Path(tmp)),
                 contextlib.redirect_stdout(io.StringIO()),
             ):
@@ -3493,10 +3493,10 @@ class LiftCommandTest(unittest.TestCase):
             self.listed.append(revision_range)
             return _LISTING
 
-        brave = mock.MagicMock()
-        brave.current_branch.return_value = 'cr158'
+        crux = mock.MagicMock()
+        crux.current_branch.return_value = 'cr158'
         with (
-            mock.patch.object(autolift.repository, 'brave', brave),
+            mock.patch.object(autolift.repository, 'crux', crux),
             mock.patch.object(autolift, '_RUN_ROOT', directory),
             mock.patch.object(
                 autolift.subprocess, 'run', side_effect=run
@@ -3670,12 +3670,12 @@ class LiftCommandTest(unittest.TestCase):
         run_mock.assert_not_called()
 
     def _in_progress(self, directory: Path) -> list[str]:
-        brave = mock.MagicMock()
-        brave.is_rebase_in_progress.return_value = False
-        brave.run_git.return_value = str(directory)
-        brave.root = directory
+        crux = mock.MagicMock()
+        crux.is_rebase_in_progress.return_value = False
+        crux.run_git.return_value = str(directory)
+        crux.root = directory
         with (
-            mock.patch.object(autolift.repository, 'brave', brave),
+            mock.patch.object(autolift.repository, 'crux', crux),
             mock.patch.object(autolift, '_RUN_ROOT', directory),
         ):
             return autolift._in_progress(autolift.Run.cr(158))
@@ -3752,7 +3752,7 @@ class RunTest(unittest.TestCase):
 
 class FixListingTest(unittest.TestCase):
     """`FixSources.listing`, on real repositories: a Chromium release branch
-    with a cherry-pick, and brave-core with a newer `cr158` that fixed it.
+    with a cherry-pick, and crux-core with a newer `cr158` that fixed it.
 
     The fix cites the change's main-branch commit, which the Chromium checkout
     doesn't have, so only the Change-Id its message quotes ties the two.
@@ -3766,7 +3766,7 @@ class FixListingTest(unittest.TestCase):
         root = Path(stack.enter_context(tempfile.TemporaryDirectory()))
         self.chromium = root / 'src'
         self.remote = root / 'remote.git'
-        self.dir = root / 'brave'
+        self.dir = root / 'crux'
         for repo in (self.chromium, self.dir):
             repo.mkdir()
             self._git(repo, 'init', '-q', '-b', 'main')
@@ -3843,7 +3843,7 @@ class FixListingTest(unittest.TestCase):
             return fake
 
         stack.enter_context(
-            mock.patch.object(autolift.repository, 'brave', repo(self.dir))
+            mock.patch.object(autolift.repository, 'crux', repo(self.dir))
         )
         stack.enter_context(
             mock.patch.object(
@@ -3952,7 +3952,7 @@ class SkillFilesTest(unittest.TestCase):
     _MAX_BYTES = 95_000
 
     def test_every_file_a_run_reads_fits_one_read(self):
-        brave = Path(autolift.__file__).resolve().parents[3]
+        crux = Path(autolift.__file__).resolve().parents[3]
         reads = {
             path
             for target in (158, autolift.Version('157.0.8103.38'))
@@ -3967,7 +3967,7 @@ class SkillFilesTest(unittest.TestCase):
         )
         for path in reads:
             with self.subTest(path=path):
-                size = (brave / path).stat().st_size
+                size = (crux / path).stat().st_size
                 self.assertLessEqual(size, self._MAX_BYTES)
 
 
@@ -4041,7 +4041,7 @@ class ChannelStepsTest(unittest.TestCase):
 class ChannelBumpTest(unittest.TestCase):
     """A channel bump, on a real repository with a bare one as `origin`."""
 
-    # (channel, Brave version, Chromium tag)
+    # (channel, Crux version, Chromium tag)
     _CHANNELS = (
         ('master', '1.101.21', '157.0.8103.30'),
         ('1.100.x', '1.100.47', '157.0.8103.30'),
@@ -4056,7 +4056,7 @@ class ChannelBumpTest(unittest.TestCase):
         root = Path(stack.enter_context(tempfile.TemporaryDirectory()))
         self.run_root = root / 'runs'
         self.remote = root / 'remote.git'
-        self.dir = root / 'brave'
+        self.dir = root / 'crux'
         subprocess.run(
             ['git', 'init', '-q', '--bare', str(self.remote)],
             check=True,
@@ -4085,12 +4085,12 @@ class ChannelBumpTest(unittest.TestCase):
                 return_value=Path('.autolift/tooling/cr'),
             )
         )
-        brave = mock.MagicMock(root=self.dir)
-        brave.is_rebase_in_progress.return_value = False
-        brave.current_branch.side_effect = lambda: self._git(
+        crux = mock.MagicMock(root=self.dir)
+        crux.is_rebase_in_progress.return_value = False
+        crux.current_branch.side_effect = lambda: self._git(
             'branch', '--show-current'
         )
-        brave.run_git.side_effect = lambda *args, no_trim=False: (
+        crux.run_git.side_effect = lambda *args, no_trim=False: (
             subprocess.run(
                 ['git', '-C', str(self.dir), *args],
                 check=True,
@@ -4101,11 +4101,11 @@ class ChannelBumpTest(unittest.TestCase):
             if no_trim
             else self._git(*args)
         )
-        brave.read_file.side_effect = lambda path, commit: self._git(
+        crux.read_file.side_effect = lambda path, commit: self._git(
             'show', f'{commit}:{path}'
         )
         stack.enter_context(
-            mock.patch.object(autolift.repository, 'brave', brave)
+            mock.patch.object(autolift.repository, 'crux', crux)
         )
         stack.enter_context(contextlib.redirect_stdout(io.StringIO()))
         # `PublishWithoutRebaseTest` covers it, with a stand-in Brockit.
@@ -4153,7 +4153,7 @@ class ChannelBumpTest(unittest.TestCase):
             autolift.json.dumps(package), encoding='utf-8'
         )
         self._git('add', 'package.json')
-        self._git('commit', '-q', '-m', f'Brave {version} on {tag}')
+        self._git('commit', '-q', '-m', f'Crux {version} on {tag}')
 
     def _prepare(self, dry_run: bool = False, force: bool = False) -> int:
         return autolift._cmd_prepare(
@@ -4248,7 +4248,7 @@ class ChannelBumpTest(unittest.TestCase):
         self.assertEqual(advice.action, 'lift')
         self.assertTrue(
             advice.prompt.startswith(
-                f"Bump Brave's release channels to Chromium {_TAG} "
+                f"Bump Crux's release channels to Chromium {_TAG} "
             )
         )
         self.assertEqual(

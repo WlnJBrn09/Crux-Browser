@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SPONSORED_CONTENT_NEW_TAB_TAKEOVER_NTP_SPONSORED_CONTENT_DATA_H_
-#define BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SPONSORED_CONTENT_NEW_TAB_TAKEOVER_NTP_SPONSORED_CONTENT_DATA_H_
+#ifndef CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SPONSORED_CONTENT_NEW_TAB_TAKEOVER_NTP_SPONSORED_CONTENT_DATA_H_
+#define CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SPONSORED_CONTENT_NEW_TAB_TAKEOVER_NTP_SPONSORED_CONTENT_DATA_H_
 
 #include <optional>
 #include <string>
@@ -12,13 +12,13 @@
 
 #include "base/files/file_path.h"
 #include "base/values.h"
-#include "brave/components/brave_ads/core/mojom/brave_ads.mojom.h"
+#include "crux/components/crux_ads/core/mojom/crux_ads.mojom.h"
 #include "ui/gfx/geometry/point.h"
 #include "url/gurl.h"
 
-namespace brave_ads {
+namespace crux_ads {
 struct NewTabPageAdInfo;
-}  // namespace brave_ads
+}  // namespace crux_ads
 
 namespace ntp_background_images {
 
@@ -69,8 +69,8 @@ struct Creative {
   gfx::Point focal_point;
 
   std::string creative_instance_id;
-  brave_ads::mojom::NewTabPageAdMetricType metric_type =
-      brave_ads::mojom::NewTabPageAdMetricType::kConfirmation;
+  crux_ads::mojom::NewTabPageAdMetricType metric_type =
+      crux_ads::mojom::NewTabPageAdMetricType::kConfirmation;
 
   Logo logo;
 };
@@ -89,8 +89,8 @@ struct Campaign {
   [[nodiscard]] bool IsValid() const;
 
   std::string id;
-  brave_ads::mojom::NewTabPageAdCampaignType type =
-      brave_ads::mojom::NewTabPageAdCampaignType::kUndefined;
+  crux_ads::mojom::NewTabPageAdCampaignType type =
+      crux_ads::mojom::NewTabPageAdCampaignType::kUndefined;
   std::vector<Creative> creatives;
 };
 
@@ -116,7 +116,7 @@ struct NTPSponsoredContentData {
       size_t campaign_index,
       size_t creative_index) const;
   std::optional<base::DictValue> MaybeGetBackground(
-      const brave_ads::mojom::NewTabPageAdInfo& ad);
+      const crux_ads::mojom::NewTabPageAdInfo& ad);
 
   const Creative* GetCreativeByInstanceId(
       const std::string& creative_instance_id) const;
@@ -133,4 +133,4 @@ void FilterCampaigns(base::DictValue& dict,
 
 }  // namespace ntp_background_images
 
-#endif  // BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SPONSORED_CONTENT_NEW_TAB_TAKEOVER_NTP_SPONSORED_CONTENT_DATA_H_
+#endif  // CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SPONSORED_CONTENT_NEW_TAB_TAKEOVER_NTP_SPONSORED_CONTENT_DATA_H_

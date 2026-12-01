@@ -5,12 +5,12 @@
 
 #include "third_party/blink/renderer/bindings/core/v8/js_event_handler_for_content_attribute.h"
 
-#include "brave/components/brave_page_graph/common/buildflags.h"
+#include "crux/components/crux_page_graph/common/buildflags.h"
 #include "third_party/blink/renderer/core/probe/core_probes.h"
 
 #define SetCompiledHandler(SCRIPT_STATE, FUNCTION)                       \
   SetCompiledHandler(SCRIPT_STATE, FUNCTION);                            \
-  IF_BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH, {                                \
+  IF_BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH, {                                \
     probe::RegisterPageGraphScriptCompilationFromAttr(                   \
         &event_target, function_name_, script_body_, compiled_function); \
   });

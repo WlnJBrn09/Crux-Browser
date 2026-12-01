@@ -3,13 +3,13 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_TRAFFIC_CONTROL_CORE_BROWSER_PREFS_H_
-#define BRAVE_COMPONENTS_TRAFFIC_CONTROL_CORE_BROWSER_PREFS_H_
+#ifndef CRUX_COMPONENTS_TRAFFIC_CONTROL_CORE_BROWSER_PREFS_H_
+#define CRUX_COMPONENTS_TRAFFIC_CONTROL_CORE_BROWSER_PREFS_H_
 
 #include <vector>
 
 #include "base/values.h"
-#include "brave/components/traffic_control/core/mojom/traffic_control.mojom-forward.h"
+#include "crux/components/traffic_control/core/mojom/traffic_control.mojom-forward.h"
 
 class PrefService;
 
@@ -28,4 +28,4 @@ base::ListValue ConvertRulesToListValue(
 
 }  // namespace traffic_control
 
-#endif  // BRAVE_COMPONENTS_TRAFFIC_CONTROL_CORE_BROWSER_PREFS_H_
+#endif  // CRUX_COMPONENTS_TRAFFIC_CONTROL_CORE_BROWSER_PREFS_H_

@@ -9,7 +9,7 @@ substitutions:
 
       Its "learn more" link points to Chrome's Google support page
       (support.google.com/chrome), and its text describes saving across
-      signed-in devices, which doesn't match Brave Sync.
+      signed-in devices, which doesn't match Crux Sync.
 
       A limit of 0 makes `ShouldShowSavedFooter()` always false.
     regex:

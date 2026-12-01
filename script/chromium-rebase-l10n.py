@@ -17,8 +17,8 @@ import sys
 import glob
 import copy
 from lib.l10n.grd_utils import (
-    braveify_grd_in_place,
-    braveify_grd_tree,
+    cruxify_grd_in_place,
+    cruxify_grd_tree,
     get_fingerprint_for_xtb,
     get_xtb_files,
     INSTALLER_STRINGS,
@@ -29,8 +29,8 @@ from lib.l10n.grd_utils import (
 )
 from lxml import etree  # pylint: disable=import-error
 
-BRAVE_SOURCE_ROOT = os.path.abspath(os.path.dirname(os.path.dirname(__file__)))
-SRC_SOURCE_ROOT = os.path.abspath(os.path.dirname(BRAVE_SOURCE_ROOT))
+CRUX_SOURCE_ROOT = os.path.abspath(os.path.dirname(os.path.dirname(__file__)))
+SRC_SOURCE_ROOT = os.path.abspath(os.path.dirname(CRUX_SOURCE_ROOT))
 
 sys.path.insert(1, os.path.join(SRC_SOURCE_ROOT, 'tools/grit'))
 
@@ -55,10 +55,10 @@ def write_xtb_content(xtb_tree, source_string_path):
 
 def write_new_translations_to_xtb(xtb_path, messages):
     parser = etree.XMLParser(remove_blank_text=True, resolve_entities=False)
-    brave_xtb_xml_tree = etree.parse(xtb_path, parser)
-    bundle_element = brave_xtb_xml_tree.xpath('//translationbundle')[0]
+    crux_xtb_xml_tree = etree.parse(xtb_path, parser)
+    bundle_element = crux_xtb_xml_tree.xpath('//translationbundle')[0]
     for message in messages:
-        google_elem = brave_xtb_xml_tree.xpath(
+        google_elem = crux_xtb_xml_tree.xpath(
             '//translation[@id="{}"]'.format(message[0])
         )
         element = (
@@ -68,7 +68,7 @@ def write_new_translations_to_xtb(xtb_path, messages):
         )
         element.set('id', message[0])
         element.text = message[1]
-    write_xtb_content(brave_xtb_xml_tree, xtb_path)
+    write_xtb_content(crux_xtb_xml_tree, xtb_path)
 
 
 def migrate_google_chrome_xtb_translations_for_messages(message_ids):
@@ -92,13 +92,13 @@ def migrate_google_chrome_xtb_translations_for_messages(message_ids):
                 )
             )
             continue
-        brave_xtb_path = os.path.join(
-            BRAVE_SOURCE_ROOT, 'app/resources/brave_strings_{}.xtb'.format(lang)
+        crux_xtb_path = os.path.join(
+            CRUX_SOURCE_ROOT, 'app/resources/crux_strings_{}.xtb'.format(lang)
         )
-        if not os.path.exists(brave_xtb_path):
+        if not os.path.exists(crux_xtb_path):
             print(
-                'Unable to find brave translation file {}'.format(
-                    brave_xtb_path
+                'Unable to find crux translation file {}'.format(
+                    crux_xtb_path
                 )
             )
             return False
@@ -112,13 +112,13 @@ def migrate_google_chrome_xtb_translations_for_messages(message_ids):
             for message_id in message_ids
         ]
 
-        write_new_translations_to_xtb(brave_xtb_path, messages)
+        write_new_translations_to_xtb(crux_xtb_path, messages)
 
     return True
 
 
 def migrate_google_chrome_strings(
-    brave_strings_xml_tree, google_chrome_strings_map
+    crux_strings_xml_tree, google_chrome_strings_map
 ):
     print('Migrating Chrome strings...')
     google_chrome_string_path = os.path.join(
@@ -133,7 +133,7 @@ def migrate_google_chrome_strings(
         )[0]
         message_text = google_message_elem.text.lstrip().rstrip()
         message_ids.append(tclib.GenerateMessageId(message_text))
-        messages_element = brave_strings_xml_tree.xpath('//messages')[0]
+        messages_element = crux_strings_xml_tree.xpath('//messages')[0]
         new_element = etree.SubElement(messages_element, 'message')
         new_element.set('name', google_chrome_strings_map[item])
         new_element.text = google_message_elem.text
@@ -144,7 +144,7 @@ def migrate_google_chrome_strings(
 def add_installer_strings_xtb_translations_for_messages(message_ids):
     installer_xtb_files = glob.glob(
         os.path.join(
-            BRAVE_SOURCE_ROOT,
+            CRUX_SOURCE_ROOT,
             'chromium_src/chrome/installer/setup/resources/'
             'setup_resources_*.xtb',
         )
@@ -163,13 +163,13 @@ def add_installer_strings_xtb_translations_for_messages(message_ids):
                 )
             )
             continue
-        brave_xtb_path = os.path.join(
-            BRAVE_SOURCE_ROOT, 'app/resources/brave_strings_{}.xtb'.format(lang)
+        crux_xtb_path = os.path.join(
+            CRUX_SOURCE_ROOT, 'app/resources/crux_strings_{}.xtb'.format(lang)
         )
-        if not os.path.exists(brave_xtb_path):
+        if not os.path.exists(crux_xtb_path):
             print(
-                'Unable to find brave translation file {}'.format(
-                    brave_xtb_path
+                'Unable to find crux translation file {}'.format(
+                    crux_xtb_path
                 )
             )
             return False
@@ -183,20 +183,20 @@ def add_installer_strings_xtb_translations_for_messages(message_ids):
             for message_id in message_ids
         ]
 
-        write_new_translations_to_xtb(brave_xtb_path, messages)
+        write_new_translations_to_xtb(crux_xtb_path, messages)
 
     return True
 
 
-def add_installer_strings(brave_strings_xml_tree, installer_strings):
+def add_installer_strings(crux_strings_xml_tree, installer_strings):
     print('Adding installer strings...')
     installer_strings_grd_path = os.path.join(
-        BRAVE_SOURCE_ROOT,
+        CRUX_SOURCE_ROOT,
         'chromium_src/chrome/installer/setup/resources/setup_resources.grd',
     )
     installer_strings_xml_tree = etree.parse(installer_strings_grd_path)
     message_ids = []
-    messages_element = brave_strings_xml_tree.xpath('//messages')[0]
+    messages_element = crux_strings_xml_tree.xpath('//messages')[0]
     if_element = etree.SubElement(messages_element, 'if')
     if_element.set('expr', 'is_win')
     for item in installer_strings:
@@ -223,7 +223,7 @@ def _replace_text_in_element(elem, old, new):
         _replace_text_in_element(child, old, new)
 
 
-# Messages where "Brave" should become "Brave Origin" for Origin builds.
+# Messages where "Crux" should become "Crux Origin" for Origin builds.
 ORIGIN_BRANDED_MESSAGES = [
     'IDS_PRODUCT_NAME',
     'IDS_SHORT_PRODUCT_NAME',
@@ -258,7 +258,7 @@ ORIGIN_BRANDED_MESSAGES = [
 
 
 def apply_origin_branding(source_string_path, xml_tree):
-    """Apply 'Brave Origin' branding to origin-specific strings and
+    """Apply 'Crux Origin' branding to origin-specific strings and
     update XTB fingerprints to match."""
     # Build a map of old fingerprint -> new fingerprint before modifying.
     fp_map = {}
@@ -266,7 +266,7 @@ def apply_origin_branding(source_string_path, xml_tree):
         for elem in xml_tree.xpath(f'//message[@name="{msg_name}"]'):
             old_fp = get_fingerprint_for_xtb(elem)
             new_elem = copy.deepcopy(elem)
-            _replace_text_in_element(new_elem, 'Brave', 'Brave Origin')
+            _replace_text_in_element(new_elem, 'Crux', 'Crux Origin')
             new_fp = get_fingerprint_for_xtb(new_elem)
             if old_fp != new_fp:
                 fp_map[old_fp] = new_fp
@@ -274,10 +274,10 @@ def apply_origin_branding(source_string_path, xml_tree):
     # Apply branding to GRD messages.
     for msg_name in ORIGIN_BRANDED_MESSAGES:
         for elem in xml_tree.xpath(f'//message[@name="{msg_name}"]'):
-            _replace_text_in_element(elem, 'Brave', 'Brave Origin')
+            _replace_text_in_element(elem, 'Crux', 'Crux Origin')
 
-    # Update XTB files: remap fingerprints and replace "Brave" with
-    # "Brave Origin" in matching translations.
+    # Update XTB files: remap fingerprints and replace "Crux" with
+    # "Crux Origin" in matching translations.
     grd_base_path = os.path.dirname(source_string_path)
     xtb_files = get_xtb_files(source_string_path)
     for _lang, xtb_path in xtb_files:
@@ -290,7 +290,7 @@ def apply_origin_branding(source_string_path, xml_tree):
             old_fp = translation.attrib.get('id')
             if old_fp in fp_map:
                 translation.attrib['id'] = fp_map[old_fp]
-                _replace_text_in_element(translation, 'Brave', 'Brave Origin')
+                _replace_text_in_element(translation, 'Crux', 'Crux Origin')
                 modified = True
         if modified:
             content = (
@@ -317,11 +317,11 @@ def parse_args():
 def generate_overrides_and_replace_strings(source_string_path):
     # pylint: disable=too-many-locals
     # Read the clean GRD and apply only branding replacements (e.g. Chrome ->
-    # Brave).
+    # Crux).
     original_xml_tree_with_branding_fixes = etree.parse(source_string_path)
-    braveify_grd_tree(original_xml_tree_with_branding_fixes, True)
+    cruxify_grd_tree(original_xml_tree_with_branding_fixes, True)
     # Apply all replacements the the clean GRD.
-    braveify_grd_in_place(source_string_path)
+    cruxify_grd_in_place(source_string_path)
     # This tree has all replacements whereas the
     # original_xml_tree_with_branding_fixes only has branding replacements. We
     # don't need to write branding-only replacements to the _override file
@@ -350,12 +350,12 @@ def generate_overrides_and_replace_strings(source_string_path):
     parts = modified_xml_tree.xpath('//part')
     for part in parts:
         override_file = get_override_file_path(part.attrib['file'])
-        # Check for the special case of brave_stings.grd:
+        # Check for the special case of crux_stings.grd:
         if (
-            os.path.basename(source_string_path) == 'brave_strings.grd'
+            os.path.basename(source_string_path) == 'crux_strings.grd'
             and override_file == 'settings_chromium_strings_override.grdp'
         ):
-            override_file = 'settings_brave_strings_override.grdp'
+            override_file = 'settings_crux_strings_override.grdp'
 
         if os.path.exists(
             os.path.join(os.path.dirname(source_string_path), override_file)
@@ -374,15 +374,15 @@ def generate_overrides_and_replace_strings(source_string_path):
     modified_messages = modified_xml_tree.xpath('//message')
     modified_parts = modified_xml_tree.xpath('//part')
     if len(modified_messages) > 0 or len(modified_parts) > 0:
-        # Fix output filenames to generate "brave" files instead of "chromium".
-        if os.path.basename(source_string_path) == 'brave_strings.grd':
+        # Fix output filenames to generate "crux" files instead of "chromium".
+        if os.path.basename(source_string_path) == 'crux_strings.grd':
             for xtb_filename in modified_xml_tree.xpath(
                 "//file[re:test(@path, '.*\\.xtb')]",
                 namespaces={"re": "http://exslt.org/regular-expressions"},
             ):
                 xtb_filename.attrib['path'] = xtb_filename.attrib[
                     'path'
-                ].replace('chromium_strings', 'brave_strings')
+                ].replace('chromium_strings', 'crux_strings')
         print(f'Writing override {override_string_path}')
         write_xml_file_from_tree(override_string_path, modified_xml_tree)
 
@@ -424,10 +424,10 @@ def update_locale_settings_grd(xml_tree):
 def main():
     # pylint: disable=too-many-statements
     args = parse_args()
-    # This file path is a string path inside brave/ but just recently copied
+    # This file path is a string path inside crux/ but just recently copied
     # in from chromium files which need replacements.
     source_string_path = os.path.join(
-        BRAVE_SOURCE_ROOT, args.source_string_path[0]
+        CRUX_SOURCE_ROOT, args.source_string_path[0]
     )
     filename = os.path.basename(source_string_path)
     extension = os.path.splitext(source_string_path)[1]
@@ -440,15 +440,15 @@ def main():
 
     (basename, _) = filename.split('.')
 
-    # brave_origin_strings is already braveified from the copy of
-    # brave_strings.grd, so skip the Chromium-based processing.
-    if basename != 'brave_origin_strings':
+    # crux_origin_strings is already cruxified from the copy of
+    # crux_strings.grd, so skip the Chromium-based processing.
+    if basename != 'crux_origin_strings':
         generate_overrides_and_replace_strings(source_string_path)
 
     # If you modify the translateable attribute then also update
-    # is_translateable_string function in brave/script/lib/l10n/grd_utils.py.
+    # is_translateable_string function in crux/script/lib/l10n/grd_utils.py.
     xml_tree = etree.parse(source_string_path)
-    if basename == 'brave_strings':
+    if basename == 'crux_strings':
         if not migrate_google_chrome_strings(
             xml_tree, GOOGLE_CHROME_STRINGS_MIGRATION_MAP
         ):
@@ -456,15 +456,15 @@ def main():
         if not add_installer_strings(xml_tree, INSTALLER_STRINGS):
             return 1
         elem1 = xml_tree.xpath('//message[@name="IDS_SXS_SHORTCUT_NAME"]')[0]
-        elem1.text = 'Brave Nightly'
+        elem1.text = 'Crux Nightly'
         elem1.attrib.pop('desc')
         elem1.attrib.pop('translateable')
         elem1 = xml_tree.xpath('//message[@name="IDS_SHORTCUT_NAME_BETA"]')[0]
-        elem1.text = 'Brave Beta'
+        elem1.text = 'Crux Beta'
         elem1.attrib.pop('desc')
         elem1.attrib.pop('translateable')
         elem1 = xml_tree.xpath('//message[@name="IDS_SHORTCUT_NAME_DEV"]')[0]
-        elem1.text = 'Brave Dev'
+        elem1.text = 'Crux Dev'
         elem1.attrib.pop('desc')
         elem1.attrib.pop('translateable')
         for cr_channel, br_channel in (
@@ -475,7 +475,7 @@ def main():
             elem1 = xml_tree.xpath(
                 f'//message[@name="IDS_APP_SHORTCUTS_SUBDIR_NAME_{cr_channel}"]'
             )[0]
-            elem1.text = f'Brave {br_channel} Apps'
+            elem1.text = f'Crux {br_channel} Apps'
             elem1.attrib.pop('desc')
             try:
                 elem1.attrib.pop('translateable')
@@ -485,19 +485,19 @@ def main():
         elem1 = xml_tree.xpath(
             '//message[@name="IDS_INBOUND_MDNS_RULE_NAME_BETA"]'
         )[0]
-        elem1.text = 'Brave Beta (mDNS-In)'
+        elem1.text = 'Crux Beta (mDNS-In)'
         elem1.attrib.pop('desc')
         elem1.attrib.pop('translateable')
         elem1 = xml_tree.xpath(
             '//message[@name="IDS_INBOUND_MDNS_RULE_NAME_CANARY"]'
         )[0]
-        elem1.text = 'Brave Nightly (mDNS-In)'
+        elem1.text = 'Crux Nightly (mDNS-In)'
         elem1.attrib.pop('desc')
         elem1.attrib.pop('translateable')
         elem1 = xml_tree.xpath(
             '//message[@name="IDS_INBOUND_MDNS_RULE_NAME_DEV"]'
         )[0]
-        elem1.text = 'Brave Dev (mDNS-In)'
+        elem1.text = 'Crux Dev (mDNS-In)'
         elem1.attrib.pop('desc')
         elem1.attrib.pop('translateable')
         elem1 = xml_tree.xpath(
@@ -507,30 +507,30 @@ def main():
         elem1 = xml_tree.xpath(
             '//message[@name="IDS_INBOUND_MDNS_RULE_DESCRIPTION_BETA"]'
         )[0]
-        elem1.text = 'Inbound rule for Brave Beta to allow mDNS traffic.'
+        elem1.text = 'Inbound rule for Crux Beta to allow mDNS traffic.'
         elem1.attrib.pop('desc')
         elem1.attrib.pop('translateable')
         elem1 = xml_tree.xpath(
             '//message[@name="IDS_INBOUND_MDNS_RULE_DESCRIPTION_CANARY"]'
         )[0]
-        elem1.text = 'Inbound rule for Brave Nightly to allow mDNS traffic.'
+        elem1.text = 'Inbound rule for Crux Nightly to allow mDNS traffic.'
         elem1.attrib.pop('desc')
         elem1.attrib.pop('translateable')
         elem1 = xml_tree.xpath(
             '//message[@name="IDS_INBOUND_MDNS_RULE_DESCRIPTION_DEV"]'
         )[0]
-        elem1.text = 'Inbound rule for Brave Dev to allow mDNS traffic.'
+        elem1.text = 'Inbound rule for Crux Dev to allow mDNS traffic.'
         elem1.attrib.pop('desc')
         elem1.attrib.pop('translateable')
         elem1 = xml_tree.xpath(
             '//part[@file="settings_chromium_strings.grdp"]'
         )[0]
-        elem1.set('file', 'settings_brave_strings.grdp')
+        elem1.set('file', 'settings_crux_strings.grdp')
         elem1 = xml_tree.xpath(
             '//message[@name="IDS_INSTALL_OS_NOT_SUPPORTED"]'
         )[0]
         elem1.text = elem1.text.replace('Windows 7', 'Windows 10')
-    elif basename == 'brave_origin_strings':
+    elif basename == 'crux_origin_strings':
         apply_origin_branding(source_string_path, xml_tree)
 
     grit_root = xml_tree.xpath(
@@ -544,22 +544,22 @@ def main():
         comment = etree.Comment(comment_text)
         grit_root.addprevious(comment)
 
-    # Fix output filenames to generate "brave" files instead of "chromium".
-    if basename in ('brave_strings', 'components_brave_strings'):
+    # Fix output filenames to generate "crux" files instead of "chromium".
+    if basename in ('crux_strings', 'components_crux_strings'):
         for pak_filename in xml_tree.xpath(
             "//output[re:test(@filename, '.*\\.(pak|xml)')]",
             namespaces={"re": "http://exslt.org/regular-expressions"},
         ):
             pak_filename.attrib['filename'] = pak_filename.attrib[
                 'filename'
-            ].replace('chromium_strings', 'brave_strings')
-    if basename in ('brave_strings'):
+            ].replace('chromium_strings', 'crux_strings')
+    if basename in ('crux_strings'):
         for xtb_filename in xml_tree.xpath(
             "//file[re:test(@path, '.*\\.xtb')]",
             namespaces={"re": "http://exslt.org/regular-expressions"},
         ):
             xtb_filename.attrib['path'] = xtb_filename.attrib['path'].replace(
-                'chromium_strings', 'brave_strings'
+                'chromium_strings', 'crux_strings'
             )
 
     # Insert additional languages we support into locale_settings_*.grd files.

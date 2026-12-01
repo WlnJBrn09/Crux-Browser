@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_SIDEBAR_BROWSER_SIDEBAR_P3A_H_
-#define BRAVE_COMPONENTS_SIDEBAR_BROWSER_SIDEBAR_P3A_H_
+#ifndef CRUX_COMPONENTS_SIDEBAR_BROWSER_SIDEBAR_P3A_H_
+#define CRUX_COMPONENTS_SIDEBAR_BROWSER_SIDEBAR_P3A_H_
 
 #include "components/prefs/pref_change_registrar.h"
 
@@ -13,9 +13,9 @@ class PrefService;
 namespace sidebar {
 namespace p3a {
 
-inline constexpr char kSidebarEnabledHistogramName[] = "Brave.Sidebar.Enabled";
-inline constexpr char kSettingChangeSidebarEnabledAHistogramName[] = "Brave.Sidebar.SettingChange.SidebarEnabledA";
-inline constexpr char kSettingChangeSidebarEnabledBHistogramName[] = "Brave.Sidebar.SettingChange.SidebarEnabledB";
+inline constexpr char kSidebarEnabledHistogramName[] = "Crux.Sidebar.Enabled";
+inline constexpr char kSettingChangeSidebarEnabledAHistogramName[] = "Crux.Sidebar.SettingChange.SidebarEnabledA";
+inline constexpr char kSettingChangeSidebarEnabledBHistogramName[] = "Crux.Sidebar.SettingChange.SidebarEnabledB";
 
 class SidebarP3A {
  public:
@@ -35,4 +35,4 @@ class SidebarP3A {
 }  // namespace p3a
 }  // namespace sidebar
 
-#endif  // BRAVE_COMPONENTS_SIDEBAR_BROWSER_SIDEBAR_P3A_H_
+#endif  // CRUX_COMPONENTS_SIDEBAR_BROWSER_SIDEBAR_P3A_H_

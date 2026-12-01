@@ -4,11 +4,11 @@
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
 // This file changes function signatures that used to be upstream and had to be
-// restored in Brave to support delta updates on Windows until we are on Omaha
+// restored in Crux to support delta updates on Windows until we are on Omaha
 // 4. See github.com/brave/brave-core/pull/31937.
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_INSTALLER_UTIL_GOOGLE_UPDATE_SETTINGS_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_INSTALLER_UTIL_GOOGLE_UPDATE_SETTINGS_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_INSTALLER_UTIL_GOOGLE_UPDATE_SETTINGS_H_
+#define CRUX_CHROMIUM_SRC_CHROME_INSTALLER_UTIL_GOOGLE_UPDATE_SETTINGS_H_
 
 // This method changes the Google Update "ap" value to move the installation
 // on to or off of one of the recovery channels.
@@ -50,4 +50,4 @@
 #undef UpdateGoogleUpdateApKey
 #undef UpdateInstallStatus
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_INSTALLER_UTIL_GOOGLE_UPDATE_SETTINGS_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_INSTALLER_UTIL_GOOGLE_UPDATE_SETTINGS_H_

@@ -16,8 +16,8 @@ static_library("p3a") {
     "constellation_log_store.h",
     "features.cc",
     "features.h",
-    "histograms_braveizer.cc",
-    "histograms_braveizer.h",
+    "histograms_cruxizer.cc",
+    "histograms_cruxizer.h",
     "message_manager.cc",
     "message_manager.h",
     "metric_config.cc",
@@ -60,18 +60,18 @@ static_library("p3a") {
     "utils.h",
   ]
 
-  public_deps = [ "//brave/components/p3a_utils" ]
+  public_deps = [ "//crux/components/p3a_utils" ]
 
   deps = [
     "constellation/rs/cxx:rust_lib",
     "//base",
-    "//brave/brave_domains",
-    "//brave/components/brave_component_updater/browser:public",
-    "//brave/components/brave_origin/buildflags",
-    "//brave/components/brave_referrals/common",
-    "//brave/components/brave_stats/browser",
-    "//brave/components/version_info",
-    "//brave/vendor/brave_base",
+    "//crux/crux_domains",
+    "//crux/components/crux_component_updater/browser:public",
+    "//crux/components/crux_origin/buildflags",
+    "//crux/components/crux_referrals/common",
+    "//crux/components/crux_stats/browser",
+    "//crux/components/version_info",
+    "//crux/vendor/crux_base",
     "//components/cbor",
     "//components/component_updater",
     "//components/country_codes",
@@ -87,7 +87,7 @@ static_library("p3a") {
     deps += [ "//ios/web/public/thread" ]
   } else {
     deps += [
-      "//brave/components/misc_metrics:default_browser_monitor",
+      "//crux/components/misc_metrics:default_browser_monitor",
       "//content/public/browser",
       "//content/public/common",
     ]
@@ -117,11 +117,11 @@ source_set("unit_tests") {
   deps = [
     "constellation/rs/cxx:rust_lib",
     "//base/test:test_support",
-    "//brave/components/brave_referrals/common",
-    "//brave/components/brave_stats/browser",
-    "//brave/components/constants",
-    "//brave/components/p3a",
-    "//brave/components/p3a_utils",
+    "//crux/components/crux_referrals/common",
+    "//crux/components/crux_stats/browser",
+    "//crux/components/constants",
+    "//crux/components/p3a",
+    "//crux/components/p3a_utils",
     "//components/cbor",
     "//components/component_updater:test_support",
     "//components/prefs:test_support",

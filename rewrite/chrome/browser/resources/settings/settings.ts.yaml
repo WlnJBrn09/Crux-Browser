@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |
-      Import Brave's settings entry point, which adds the Brave sections to
+      Import Crux's settings entry point, which adds the Crux sections to
       the page.
     add_import:
       entry: import './br/index.js';

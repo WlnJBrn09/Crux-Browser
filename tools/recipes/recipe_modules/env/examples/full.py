@@ -32,9 +32,9 @@ def RunSteps(api: DEPS):
     gclient = api.env.which('gclient')
     if gclient:
         api.step('resolved gclient', ['echo', gclient])
-    api.env.set('BRAVE_FLAG', 'on')
-    if 'BRAVE_FLAG' in api.env:
-        api.step('flag set', ['echo', api.env.get('BRAVE_FLAG')])
+    api.env.set('CRUX_FLAG', 'on')
+    if 'CRUX_FLAG' in api.env:
+        api.step('flag set', ['echo', api.env.get('CRUX_FLAG')])
     api.env.prepend_path('/opt/tools')
 
 

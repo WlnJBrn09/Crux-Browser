@@ -56,9 +56,9 @@ class ChainProblemsTest(unittest.TestCase):
 class GerritTest(unittest.TestCase):
     def test_ssh_command_quotes_its_arguments(self):
         gerrit = gerrit_upload.Gerrit(
-            'ssh://bot@gerrit.example.com:29418/brave-browser/brave-core.git'
+            'ssh://bot@gerrit.example.com:29418/crux-browser/crux-core.git'
         )
-        self.assertEqual(gerrit.project, 'brave-browser/brave-core')
+        self.assertEqual(gerrit.project, 'crux-browser/crux-core')
         self.assertEqual(
             gerrit.ssh_argv('review', '--message', "It's gone", '12,3'),
             [
@@ -272,7 +272,7 @@ class UploadTest(unittest.TestCase):
                 },
             )
         )
-        self.dir = self.root / 'brave'
+        self.dir = self.root / 'crux'
         self.origin = self.root / 'origin.git'
         self.gerrit_dir = self.root / 'gerrit.git'
         for bare in (self.origin, self.gerrit_dir):
@@ -308,7 +308,7 @@ class UploadTest(unittest.TestCase):
         return self._git(self.dir, 'rev-parse', 'HEAD')
 
     def _mirror_master(self, sha: str) -> None:
-        """What `gerrit/mirror_brave_core` does before the upload."""
+        """What `gerrit/mirror_crux_core` does before the upload."""
         self._git(
             self.dir,
             'push',

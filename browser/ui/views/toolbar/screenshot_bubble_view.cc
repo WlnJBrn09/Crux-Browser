@@ -3,16 +3,16 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/views/toolbar/screenshot_bubble_view.h"
+#include "crux/browser/ui/views/toolbar/screenshot_bubble_view.h"
 
 #include <memory>
 #include <utility>
 
 #include "base/functional/bind.h"
 #include "base/functional/callback_helpers.h"
-#include "brave/browser/ui/screenshot/screenshot_controller.h"
-#include "brave/components/vector_icons/vector_icons.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/ui/screenshot/screenshot_controller.h"
+#include "crux/components/vector_icons/vector_icons.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "content/public/browser/web_contents.h"
 #include "ui/base/l10n/l10n_util.h"
 #include "ui/base/models/dialog_model.h"
@@ -49,7 +49,7 @@ std::unique_ptr<views::BubbleDialogModelHost> ShowScreenshotBubble(
   auto* selected_btn =
       container->AddChildView(std::make_unique<views::MdTextButton>(
           views::Button::PressedCallback(),
-          l10n_util::GetStringUTF16(IDS_BRAVE_SCREENSHOT_SELECTED_AREA)));
+          l10n_util::GetStringUTF16(IDS_CRUX_SCREENSHOT_SELECTED_AREA)));
   selected_btn->SetImageModel(
       views::Button::ButtonState::STATE_NORMAL,
       ui::ImageModel::FromVectorIcon(kLeoScreenshotIcon,
@@ -73,7 +73,7 @@ std::unique_ptr<views::BubbleDialogModelHost> ShowScreenshotBubble(
   auto* visible_btn =
       container->AddChildView(std::make_unique<views::MdTextButton>(
           views::Button::PressedCallback(),
-          l10n_util::GetStringUTF16(IDS_BRAVE_SCREENSHOT_VISIBLE_AREA)));
+          l10n_util::GetStringUTF16(IDS_CRUX_SCREENSHOT_VISIBLE_AREA)));
   visible_btn->SetImageModel(
       views::Button::ButtonState::STATE_NORMAL,
       ui::ImageModel::FromVectorIcon(kLeoScreenshotViewportIcon,
@@ -93,7 +93,7 @@ std::unique_ptr<views::BubbleDialogModelHost> ShowScreenshotBubble(
   auto* full_btn =
       container->AddChildView(std::make_unique<views::MdTextButton>(
           views::Button::PressedCallback(),
-          l10n_util::GetStringUTF16(IDS_BRAVE_SCREENSHOT_FULL_PAGE)));
+          l10n_util::GetStringUTF16(IDS_CRUX_SCREENSHOT_FULL_PAGE)));
   full_btn->SetImageModel(
       views::Button::ButtonState::STATE_NORMAL,
       ui::ImageModel::FromVectorIcon(kLeoWindowFocusIcon,
@@ -114,7 +114,7 @@ std::unique_ptr<views::BubbleDialogModelHost> ShowScreenshotBubble(
   auto model =
       ui::DialogModel::Builder()
           .SetTitle(
-              l10n_util::GetStringUTF16(IDS_BRAVE_SCREENSHOT_BUBBLE_TITLE))
+              l10n_util::GetStringUTF16(IDS_CRUX_SCREENSHOT_BUBBLE_TITLE))
           .OverrideShowCloseButton(true)
           .AddCustomField(
               std::make_unique<views::BubbleDialogModelHost::CustomView>(

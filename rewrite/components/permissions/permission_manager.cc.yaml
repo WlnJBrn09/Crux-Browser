@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Request for the description's `requesting_origin`, when it names one.
 
-      Brave Wallet requests account permissions for a per-account origin
+      Crux Wallet requests account permissions for a per-account origin
       derived from the requesting frame's, so the prompt and the stored grant
       are keyed on that origin rather than the frame's.
     regex:

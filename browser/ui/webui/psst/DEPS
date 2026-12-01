@@ -1,4 +1,4 @@
 include_rules = [
-  "+brave/components/psst",
-  "+brave/components/psst/resources/grit"
+  "+crux/components/psst",
+  "+crux/components/psst/resources/grit"
 ]

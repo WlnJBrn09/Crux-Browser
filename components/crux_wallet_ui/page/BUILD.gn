@@ -1,0 +1,46 @@
+# Copyright (c) 2021 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# you can obtain one at http://mozilla.org/MPL/2.0/.
+
+import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
+
+assert(enable_crux_wallet)
+import("//crux/components/common/typescript.gni")
+import("//mojo/public/tools/bindings/mojom.gni")
+import("//tools/grit/preprocess_if_expr.gni")
+
+transpile_web_ui("crux_wallet_page_ui") {
+  output_module = false
+  entry_points = [ [
+        "crux_wallet_page",
+        rebase_path("wallet_page.tsx"),
+      ] ]
+  resource_name = "crux_wallet_page"
+  imports_from = [
+    "//crux/components/crux_rewards/resources/",
+    "//crux/components/crux_wallet_ui/",
+  ]
+  deps = [
+    "//crux/components/crux_rewards/core/mojom:webui_js",
+    "//crux/components/crux_wallet/common:mojom_js",
+    "//crux/components/crux_wallet/common:preprocess_mojo",
+    "//crux/components/resources:strings",
+  ]
+}
+
+preprocess_if_expr("preprocess_html") {
+  visibility = [ ":crux_wallet_page_generated_grit" ]
+  in_folder = "."
+  in_files = [ "wallet_page.html" ]
+  out_folder = "$target_gen_dir/preprocessed"
+}
+
+pack_web_resources("crux_wallet_page_generated") {
+  resource_name = "crux_wallet_page"
+  output_dir = "$root_gen_dir/crux/components/crux_wallet_page/resources"
+  deps = [
+    ":crux_wallet_page_ui",
+    ":preprocess_html",
+  ]
+}

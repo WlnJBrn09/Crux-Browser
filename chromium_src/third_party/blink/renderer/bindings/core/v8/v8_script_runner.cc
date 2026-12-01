@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/brave_page_graph/common/buildflags.h"
+#include "crux/components/crux_page_graph/common/buildflags.h"
 
 #include <third_party/blink/renderer/bindings/core/v8/v8_script_runner.cc>
 
@@ -20,7 +20,7 @@ v8::MaybeLocal<v8::Script> V8ScriptRunner::CompileScript(
   v8::MaybeLocal<v8::Script> result = CompileScript_ChromiumImpl(
       script_state, classic_script, origin, compile_options, no_cache_reason,
       can_use_crowdsourced_compile_hints);
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
   if (CoreProbeSink::HasAgentsGlobal(CoreProbeSink::kPageGraph)) {
     v8::Local<v8::Script> script;
     if (result.ToLocal(&script)) {
@@ -32,7 +32,7 @@ v8::MaybeLocal<v8::Script> V8ScriptRunner::CompileScript(
           script);
     }
   }
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
   return result;
 }
 
@@ -47,7 +47,7 @@ v8::MaybeLocal<v8::Module> V8ScriptRunner::CompileModule(
   v8::MaybeLocal<v8::Module> result = CompileModule_ChromiumImpl(
       isolate, params, start_position, compile_options, no_cache_reason,
       referrer_info);
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
   if (CoreProbeSink::HasAgentsGlobal(CoreProbeSink::kPageGraph)) {
     v8::Local<v8::Module> module;
     if (result.ToLocal(&module)) {
@@ -56,7 +56,7 @@ v8::MaybeLocal<v8::Module> V8ScriptRunner::CompileModule(
           params, module);
     }
   }
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
   return result;
 }
 

@@ -9,7 +9,7 @@ substitutions:
       class_name: TabGroupHighlight
       method_name: GetPath
 
-  - description: 'Friend BraveTabGroupHighlight'
+  - description: 'Friend CruxTabGroupHighlight'
     add_friend:
       class_name: TabGroupHighlight
-      friend_type: class BraveTabGroupHighlight
+      friend_type: class CruxTabGroupHighlight

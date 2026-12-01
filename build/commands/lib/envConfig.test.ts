@@ -618,7 +618,7 @@ describe('EnvConfig', () => {
       mockFiles[envPath] = [
         'ENV_RELATIVE_PATH=relative/path.txt',
         'ENV_ABSOLUTE_PATH=/home/user/project',
-        'ENV_WINDOWS_PATH=D:/projects/brave',
+        'ENV_WINDOWS_PATH=D:/projects/crux',
         'ENV_EMPTY_PATH=',
       ]
 
@@ -660,7 +660,7 @@ describe('EnvConfig', () => {
           'C:\\Program Files\\Tool\\tool.exe',
         )
         expect(envConfig.getPath(['ENV', 'WINDOWS', 'PATH'])).toBe(
-          'D:\\projects\\brave',
+          'D:\\projects\\crux',
         )
       })
     } else {
@@ -702,11 +702,11 @@ describe('EnvConfig', () => {
     })
 
     it('should expand ~ from .env to home directory', () => {
-      mockFiles[envPath] = 'HOME_PATH=~/projects/brave'
+      mockFiles[envPath] = 'HOME_PATH=~/projects/crux'
       envConfig = new EnvConfig(configDir)
 
       const result = envConfig.getPath(['HOME', 'PATH'])
-      const expected = path.join(os.homedir(), 'projects/brave')
+      const expected = path.join(os.homedir(), 'projects/crux')
       expect(result).toBe(expected)
       assert(typeof result === 'string')
       expect(path.isAbsolute(result)).toBe(true)

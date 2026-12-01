@@ -4,12 +4,12 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 import unittest
-import brave_chromium_utils
+import crux_chromium_utils
 
 # pylint: disable=import-error,no-member
 import PRESUBMIT
 
-with brave_chromium_utils.sys_path("//"):
+with crux_chromium_utils.sys_path("//"):
     from PRESUBMIT_test_mocks import MockAffectedFile
     from PRESUBMIT_test_mocks import MockInputApi, MockOutputApi
 
@@ -96,7 +96,7 @@ class PatchFileIndexHeaderTest(unittest.TestCase):
                 '--- a/foo/bar.cc',
                 '+++ b/foo/bar.cc',
                 '@@ -1 +1 @@',
-                '+// brave',
+                '+// crux',
             ]
         )
         self.assertEqual(0, len(results))
@@ -180,7 +180,7 @@ class PatchFileSingleSourceTest(unittest.TestCase):
                 '--- a/foo/bar.cc',
                 '+++ b/foo/bar.cc',
                 '@@ -1 +1 @@',
-                '+// brave',
+                '+// crux',
             ]
         )
         self.assertEqual(0, len(results))
@@ -193,13 +193,13 @@ class PatchFileSingleSourceTest(unittest.TestCase):
                 '--- a/foo/bar.cc',
                 '+++ b/foo/bar.cc',
                 '@@ -1 +1 @@',
-                '+// brave',
+                '+// crux',
                 'diff --git a/foo/baz.cc b/foo/baz.cc',
                 f'index {_FULL_SHA}..{_FULL_SHA2} 100644',
                 '--- a/foo/baz.cc',
                 '+++ b/foo/baz.cc',
                 '@@ -1 +1 @@',
-                '+// also brave',
+                '+// also crux',
             ]
         )
         self.assertEqual(1, len(results))
@@ -210,7 +210,7 @@ class PatchFileSingleSourceTest(unittest.TestCase):
                 '--- a/foo/bar.cc',
                 '+++ b/foo/bar.cc',
                 '@@ -1 +1 @@',
-                '+// brave',
+                '+// crux',
             ]
         )
         self.assertEqual(1, len(results))

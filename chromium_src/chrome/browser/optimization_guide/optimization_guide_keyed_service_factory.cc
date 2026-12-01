@@ -7,19 +7,19 @@
 // kHistoryEmbeddings is enabled, so GetForProfile returns a non-null
 // service. This allows PageContentAnnotationsService to construct,
 // enabling the upstream page content extraction pipeline. The service
-// itself is safe to use because Brave blocks remote fetching via
+// itself is safe to use because Crux blocks remote fetching via
 // IsUserPermittedToFetchFromRemoteOptimizationGuide returning false.
 
-#include "brave/components/local_ai/buildflags/buildflags.h"
+#include "crux/components/local_ai/buildflags/buildflags.h"
 #include "components/optimization_guide/core/optimization_guide_features.h"
 
 #if BUILDFLAG(ENABLE_LOCAL_AI)
-#include "brave/components/history_embeddings/core/history_embeddings_features.h"
+#include "crux/components/history_embeddings/core/history_embeddings_features.h"
 #endif
 
 namespace optimization_guide::features {
 
-bool IsOptimizationHintsEnabled_Brave() {
+bool IsOptimizationHintsEnabled_Crux() {
 #if BUILDFLAG(ENABLE_LOCAL_AI)
   if (base::FeatureList::IsEnabled(history_embeddings::kHistoryEmbeddings)) {
     return true;
@@ -30,7 +30,7 @@ bool IsOptimizationHintsEnabled_Brave() {
 
 }  // namespace optimization_guide::features
 
-#define IsOptimizationHintsEnabled IsOptimizationHintsEnabled_Brave
+#define IsOptimizationHintsEnabled IsOptimizationHintsEnabled_Crux
 
 #include <chrome/browser/optimization_guide/optimization_guide_keyed_service_factory.cc>
 

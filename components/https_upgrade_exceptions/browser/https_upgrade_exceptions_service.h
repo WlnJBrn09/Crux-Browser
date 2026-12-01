@@ -3,27 +3,27 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_HTTPS_UPGRADE_EXCEPTIONS_BROWSER_HTTPS_UPGRADE_EXCEPTIONS_SERVICE_H_
-#define BRAVE_COMPONENTS_HTTPS_UPGRADE_EXCEPTIONS_BROWSER_HTTPS_UPGRADE_EXCEPTIONS_SERVICE_H_
+#ifndef CRUX_COMPONENTS_HTTPS_UPGRADE_EXCEPTIONS_BROWSER_HTTPS_UPGRADE_EXCEPTIONS_SERVICE_H_
+#define CRUX_COMPONENTS_HTTPS_UPGRADE_EXCEPTIONS_BROWSER_HTTPS_UPGRADE_EXCEPTIONS_SERVICE_H_
 
 #include <memory>
 #include <set>
 #include <string>
 
 #include "base/files/file_path.h"
-#include "brave/components/brave_component_updater/browser/local_data_files_observer.h"
-#include "brave/components/brave_component_updater/browser/local_data_files_service.h"
+#include "crux/components/crux_component_updater/browser/local_data_files_observer.h"
+#include "crux/components/crux_component_updater/browser/local_data_files_service.h"
 #include "url/gurl.h"
 
 namespace https_upgrade_exceptions {
 
 class HttpsUpgradeExceptionsService
-    : public brave_component_updater::LocalDataFilesObserver {
+    : public crux_component_updater::LocalDataFilesObserver {
  public:
   explicit HttpsUpgradeExceptionsService(
-      brave_component_updater::LocalDataFilesService* local_data_files_service);
+      crux_component_updater::LocalDataFilesService* local_data_files_service);
 
-  // implementation of brave_component_updater::LocalDataFilesObserver
+  // implementation of crux_component_updater::LocalDataFilesObserver
   void OnComponentReady(const std::string& component_id,
                         const base::FilePath& install_dir,
                         const std::string& manifest) override;
@@ -43,8 +43,8 @@ class HttpsUpgradeExceptionsService
 // Creates the HttpsUpgradeExceptionsService
 std::unique_ptr<HttpsUpgradeExceptionsService>
 HttpsUpgradeExceptionsServiceFactory(
-    brave_component_updater::LocalDataFilesService* local_data_files_service);
+    crux_component_updater::LocalDataFilesService* local_data_files_service);
 
 }  // namespace https_upgrade_exceptions
 
-#endif  // BRAVE_COMPONENTS_HTTPS_UPGRADE_EXCEPTIONS_BROWSER_HTTPS_UPGRADE_EXCEPTIONS_SERVICE_H_
+#endif  // CRUX_COMPONENTS_HTTPS_UPGRADE_EXCEPTIONS_BROWSER_HTTPS_UPGRADE_EXCEPTIONS_SERVICE_H_

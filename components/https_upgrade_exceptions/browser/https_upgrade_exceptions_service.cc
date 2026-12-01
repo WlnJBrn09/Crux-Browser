@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/https_upgrade_exceptions/browser/https_upgrade_exceptions_service.h"
+#include "crux/components/https_upgrade_exceptions/browser/https_upgrade_exceptions_service.h"
 
 #include <memory>
 #include <set>
@@ -15,8 +15,8 @@
 #include "base/files/file_path.h"
 #include "base/strings/string_split.h"
 #include "base/task/thread_pool.h"
-#include "brave/components/brave_component_updater/browser/dat_file_util.h"
-#include "brave/components/brave_component_updater/browser/local_data_files_observer.h"
+#include "crux/components/crux_component_updater/browser/dat_file_util.h"
+#include "crux/components/crux_component_updater/browser/local_data_files_observer.h"
 #include "net/base/features.h"
 #include "url/gurl.h"
 
@@ -25,8 +25,8 @@
 
 namespace https_upgrade_exceptions {
 
-using brave_component_updater::LocalDataFilesObserver;
-using brave_component_updater::LocalDataFilesService;
+using crux_component_updater::LocalDataFilesObserver;
+using crux_component_updater::LocalDataFilesService;
 
 HttpsUpgradeExceptionsService::HttpsUpgradeExceptionsService(
     LocalDataFilesService* local_data_files_service)
@@ -39,7 +39,7 @@ void HttpsUpgradeExceptionsService::LoadHTTPSUpgradeExceptions(
           .AppendASCII(HTTPS_UPGRADE_EXCEPTIONS_TXT_FILE);
   base::ThreadPool::PostTaskAndReplyWithResult(
       FROM_HERE, {base::MayBlock()},
-      base::BindOnce(&brave_component_updater::GetDATFileAsString,
+      base::BindOnce(&crux_component_updater::GetDATFileAsString,
                      txt_file_path),
       base::BindOnce(&HttpsUpgradeExceptionsService::OnDATFileDataReady,
                      weak_factory_.GetWeakPtr()));
@@ -61,7 +61,7 @@ void HttpsUpgradeExceptionsService::OnDATFileDataReady(
 }
 
 bool HttpsUpgradeExceptionsService::CanUpgradeToHTTPS(const GURL& url) {
-  if (!base::FeatureList::IsEnabled(net::features::kBraveHttpsByDefault)) {
+  if (!base::FeatureList::IsEnabled(net::features::kCruxHttpsByDefault)) {
     return false;
   }
 
@@ -75,7 +75,7 @@ bool HttpsUpgradeExceptionsService::CanUpgradeToHTTPS(const GURL& url) {
     return false;
   }
 
-  // The exceptions list is provided by the "Brave Local Data Files Updater"
+  // The exceptions list is provided by the "Crux Local Data Files Updater"
   // CRX. It contains a list of hosts that should be excluded from HTTPS
   // upgrades. The matching logic checks only the host name, as a result, if a
   // subdomain is not explicitly listed, it will still be upgraded to HTTPS.

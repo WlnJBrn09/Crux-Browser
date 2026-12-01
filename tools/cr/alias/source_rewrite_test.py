@@ -153,13 +153,13 @@ class UpdateReferencesFilterTest(unittest.TestCase):
         self.addCleanup(self._repo.cleanup)
 
     def _write(self, rel: str, content: str) -> Path:
-        path = self._repo.brave / rel
+        path = self._repo.crux / rel
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding='utf-8')
         return path
 
     def _read(self, rel: str) -> str:
-        return (self._repo.brave / rel).read_text(encoding='utf-8')
+        return (self._repo.crux / rel).read_text(encoding='utf-8')
 
     def test_normal_file_updated(self):
         """A file outside excluded dirs has its #include updated."""
@@ -209,72 +209,72 @@ class UpdateGnReferencesTest(unittest.TestCase):
         self.addCleanup(self._repo.cleanup)
 
     def _write(self, rel: str, content: str) -> Path:
-        path = self._repo.brave / rel
+        path = self._repo.crux / rel
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding='utf-8')
         return path
 
     def _read(self, rel: str) -> str:
-        return (self._repo.brave / rel).read_text(encoding='utf-8')
+        return (self._repo.crux / rel).read_text(encoding='utf-8')
 
     # ----- BUILD.gn move: directory rename, root references -----
 
     def test_build_gn_root_reference_rewritten(self):
-        """`"//brave/foo"` → `"//brave/bar"` when foo's BUILD.gn moves."""
+        """`"//crux/foo"` → `"//crux/bar"` when foo's BUILD.gn moves."""
         self._write(
             'consumer/BUILD.gn',
-            'deps = [ "//brave/components/api_request_helper" ]\n',
+            'deps = [ "//crux/components/api_request_helper" ]\n',
         )
         update_references(
-            Path('brave/components/api_request_helper/BUILD.gn'),
-            Path('brave/components/api_test/BUILD.gn'),
+            Path('crux/components/api_request_helper/BUILD.gn'),
+            Path('crux/components/api_test/BUILD.gn'),
         )
         self.assertIn(
-            '"//brave/components/api_test"', self._read('consumer/BUILD.gn')
+            '"//crux/components/api_test"', self._read('consumer/BUILD.gn')
         )
 
     def test_build_gn_root_reference_with_target_rewritten(self):
-        """`"//brave/foo:target"` is rewritten and target preserved."""
+        """`"//crux/foo:target"` is rewritten and target preserved."""
         self._write(
             'consumer/BUILD.gn',
-            'deps = [ "//brave/components/api_request_helper:test_support" ]\n',
+            'deps = [ "//crux/components/api_request_helper:test_support" ]\n',
         )
         update_references(
-            Path('brave/components/api_request_helper/BUILD.gn'),
-            Path('brave/components/api_test/BUILD.gn'),
+            Path('crux/components/api_request_helper/BUILD.gn'),
+            Path('crux/components/api_test/BUILD.gn'),
         )
         self.assertIn(
-            '"//brave/components/api_test:test_support"',
+            '"//crux/components/api_test:test_support"',
             self._read('consumer/BUILD.gn'),
         )
 
     def test_build_gn_root_reference_with_subpath_rewritten(self):
-        """`"//brave/foo/sub"` is rewritten and subpath preserved."""
+        """`"//crux/foo/sub"` is rewritten and subpath preserved."""
         self._write(
             'consumer/BUILD.gn',
-            'sources = [ "//brave/components/api_request_helper/foo.h" ]\n',
+            'sources = [ "//crux/components/api_request_helper/foo.h" ]\n',
         )
         update_references(
-            Path('brave/components/api_request_helper/BUILD.gn'),
-            Path('brave/components/api_test/BUILD.gn'),
+            Path('crux/components/api_request_helper/BUILD.gn'),
+            Path('crux/components/api_test/BUILD.gn'),
         )
         self.assertIn(
-            '"//brave/components/api_test/foo.h"',
+            '"//crux/components/api_test/foo.h"',
             self._read('consumer/BUILD.gn'),
         )
 
     def test_build_gn_similar_prefix_not_rewritten(self):
-        """`"//brave/foo_v2"` is NOT touched when only `foo` moved."""
+        """`"//crux/foo_v2"` is NOT touched when only `foo` moved."""
         self._write(
             'consumer/BUILD.gn',
-            'deps = [ "//brave/components/api_request_helper_v2" ]\n',
+            'deps = [ "//crux/components/api_request_helper_v2" ]\n',
         )
         update_references(
-            Path('brave/components/api_request_helper/BUILD.gn'),
-            Path('brave/components/api_test/BUILD.gn'),
+            Path('crux/components/api_request_helper/BUILD.gn'),
+            Path('crux/components/api_test/BUILD.gn'),
         )
         self.assertIn(
-            '"//brave/components/api_request_helper_v2"',
+            '"//crux/components/api_request_helper_v2"',
             self._read('consumer/BUILD.gn'),
         )
 
@@ -282,14 +282,14 @@ class UpdateGnReferencesTest(unittest.TestCase):
         """The walk applies to .gni files too, not just BUILD.gn."""
         self._write(
             'config/sources.gni',
-            'shared_deps = [ "//brave/components/api_request_helper" ]\n',
+            'shared_deps = [ "//crux/components/api_request_helper" ]\n',
         )
         update_references(
-            Path('brave/components/api_request_helper/BUILD.gn'),
-            Path('brave/components/api_test/BUILD.gn'),
+            Path('crux/components/api_request_helper/BUILD.gn'),
+            Path('crux/components/api_test/BUILD.gn'),
         )
         self.assertIn(
-            '"//brave/components/api_test"', self._read('config/sources.gni')
+            '"//crux/components/api_test"', self._read('config/sources.gni')
         )
 
     # ----- BUILD.gn move: relative references -----
@@ -301,22 +301,22 @@ class UpdateGnReferencesTest(unittest.TestCase):
             'deps = [ "../api_request_helper" ]\n',
         )
         update_references(
-            Path('brave/components/api_request_helper/BUILD.gn'),
-            Path('brave/components/api_test/BUILD.gn'),
+            Path('crux/components/api_request_helper/BUILD.gn'),
+            Path('crux/components/api_test/BUILD.gn'),
         )
         self.assertIn(
             '"../api_test"', self._read('components/ai_chat/BUILD.gn')
         )
 
     def test_build_gn_relative_from_parent_rewritten(self):
-        """`"components/api_request_helper:foo"` from brave/BUILD.gn."""
+        """`"components/api_request_helper:foo"` from crux/BUILD.gn."""
         self._write(
             'BUILD.gn',
             'deps = [ "components/api_request_helper:test_support" ]\n',
         )
         update_references(
-            Path('brave/components/api_request_helper/BUILD.gn'),
-            Path('brave/components/api_test/BUILD.gn'),
+            Path('crux/components/api_request_helper/BUILD.gn'),
+            Path('crux/components/api_test/BUILD.gn'),
         )
         self.assertIn(
             '"components/api_test:test_support"', self._read('BUILD.gn')
@@ -336,8 +336,8 @@ class UpdateGnReferencesTest(unittest.TestCase):
             '}\n',
         )
         update_references(
-            Path('brave/components/api_request_helper/BUILD.gn'),
-            Path('brave/components/api_foo/BUILD.gn'),
+            Path('crux/components/api_request_helper/BUILD.gn'),
+            Path('crux/components/api_foo/BUILD.gn'),
         )
         content = self._read('components/api_foo/BUILD.gn')
         self.assertIn('static_library("api_foo")', content)
@@ -357,8 +357,8 @@ class UpdateGnReferencesTest(unittest.TestCase):
             '}\n',
         )
         update_references(
-            Path('brave/components/api_request_helper/BUILD.gn'),
-            Path('brave/components/api_foo/BUILD.gn'),
+            Path('crux/components/api_request_helper/BUILD.gn'),
+            Path('crux/components/api_foo/BUILD.gn'),
         )
         content = self._read('components/api_foo/BUILD.gn')
         self.assertIn('static_library("api_foo")', content)
@@ -384,8 +384,8 @@ class UpdateGnReferencesTest(unittest.TestCase):
             '}\n',
         )
         update_references(
-            Path('brave/components/api_request_helper/BUILD.gn'),
-            Path('brave/components/api_foo/BUILD.gn'),
+            Path('crux/components/api_request_helper/BUILD.gn'),
+            Path('crux/components/api_foo/BUILD.gn'),
         )
         # Moved BUILD.gn renamed.
         self.assertIn(
@@ -404,8 +404,8 @@ class UpdateGnReferencesTest(unittest.TestCase):
             'static_library("api_request_helper") {\n}\n',
         )
         update_references(
-            Path('brave/components/api_request_helper/BUILD.gn'),
-            Path('brave/apps/api_request_helper/BUILD.gn'),
+            Path('crux/components/api_request_helper/BUILD.gn'),
+            Path('crux/apps/api_request_helper/BUILD.gn'),
         )
         self.assertIn(
             'static_library("api_request_helper")',
@@ -422,8 +422,8 @@ class UpdateGnReferencesTest(unittest.TestCase):
         # for the test would be more realistic, but token boundary on the
         # leading `"` is what we want to verify).
         update_references(
-            Path('brave/components/api_request_helper/BUILD.gn'),
-            Path('brave/components/api_test/BUILD.gn'),
+            Path('crux/components/api_request_helper/BUILD.gn'),
+            Path('crux/components/api_test/BUILD.gn'),
         )
         self.assertIn(
             '":api_request_helper"',
@@ -455,19 +455,19 @@ class UpdateGnReferencesTest(unittest.TestCase):
     # ----- C++ file move: root reference in .gn/.gni only -----
 
     def test_cpp_root_reference_in_build_gn_rewritten(self):
-        """`"//brave/foo/bar.h"` in BUILD.gn is rewritten when bar.h moves."""
+        """`"//crux/foo/bar.h"` in BUILD.gn is rewritten when bar.h moves."""
         self._write(
             'consumer/BUILD.gn',
             'sources = [\n'
-            '  "//brave/components/api_request_helper/api_request_helper.h"\n'
+            '  "//crux/components/api_request_helper/api_request_helper.h"\n'
             ']\n',
         )
         update_references(
-            Path('brave/components/api_request_helper/api_request_helper.h'),
-            Path('brave/components/api_test/api_test.h'),
+            Path('crux/components/api_request_helper/api_request_helper.h'),
+            Path('crux/components/api_test/api_test.h'),
         )
         self.assertIn(
-            '"//brave/components/api_test/api_test.h"',
+            '"//crux/components/api_test/api_test.h"',
             self._read('consumer/BUILD.gn'),
         )
 
@@ -485,8 +485,8 @@ class UpdateGnReferencesTest(unittest.TestCase):
             'sources = [ "../api_request_helper/api_request_helper.h" ]\n',
         )
         update_references(
-            Path('brave/components/api_request_helper/api_request_helper.h'),
-            Path('brave/components/api_test/api_test.h'),
+            Path('crux/components/api_request_helper/api_request_helper.h'),
+            Path('crux/components/api_test/api_test.h'),
         )
         self.assertIn(
             '"../api_request_helper/api_request_helper.h"',
@@ -499,14 +499,14 @@ class UpdateGnReferencesTest(unittest.TestCase):
         """A BUILD.gn under out/ is not rewritten."""
         self._write(
             'out/Default/gen/BUILD.gn',
-            'deps = [ "//brave/components/api_request_helper" ]\n',
+            'deps = [ "//crux/components/api_request_helper" ]\n',
         )
         update_references(
-            Path('brave/components/api_request_helper/BUILD.gn'),
-            Path('brave/components/api_test/BUILD.gn'),
+            Path('crux/components/api_request_helper/BUILD.gn'),
+            Path('crux/components/api_test/BUILD.gn'),
         )
         self.assertIn(
-            '"//brave/components/api_request_helper"',
+            '"//crux/components/api_request_helper"',
             self._read('out/Default/gen/BUILD.gn'),
         )
 
@@ -525,19 +525,19 @@ class UpdateShadowIncludeTest(unittest.TestCase):
         self.addCleanup(self._repo.cleanup)
 
     def _write(self, rel: str, content: str) -> Path:
-        path = self._repo.brave / rel
+        path = self._repo.crux / rel
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding='utf-8')
         return path
 
     def _read(self, rel: str) -> str:
-        return (self._repo.brave / rel).read_text(encoding='utf-8')
+        return (self._repo.crux / rel).read_text(encoding='utf-8')
 
     def test_shadow_include_cc_file_no_pragma(self):
         """Replacing shadow include in .cc file adds no pragma."""
         self._write('chromium_src/crypto/aead.cc', '#include <crypto/aead.h>\n')
         update_shadow_include(
-            self._repo.brave / 'chromium_src/crypto/aead.cc',
+            self._repo.crux / 'chromium_src/crypto/aead.cc',
             Path('crypto/aead.h'),
             Path('crypto/new_aead.h'),
         )
@@ -549,7 +549,7 @@ class UpdateShadowIncludeTest(unittest.TestCase):
         """Replacing shadow include in .h file adds IWYU pragma."""
         self._write('chromium_src/crypto/aead.h', '#include <crypto/aead.h>\n')
         update_shadow_include(
-            self._repo.brave / 'chromium_src/crypto/aead.h',
+            self._repo.crux / 'chromium_src/crypto/aead.h',
             Path('crypto/aead.h'),
             Path('crypto/new_aead.h'),
         )
@@ -565,7 +565,7 @@ class UpdateShadowIncludeTest(unittest.TestCase):
             '#include <crypto/aead.h>  // IWYU pragma: export\n',
         )
         update_shadow_include(
-            self._repo.brave / 'chromium_src/crypto/aead.h',
+            self._repo.crux / 'chromium_src/crypto/aead.h',
             Path('crypto/aead.h'),
             Path('crypto/new_aead.h'),
         )
@@ -582,7 +582,7 @@ class UpdateShadowIncludeTest(unittest.TestCase):
             'chromium_src/crypto/aead.hh', '#include <crypto/aead.hh>\n'
         )
         update_shadow_include(
-            self._repo.brave / 'chromium_src/crypto/aead.hh',
+            self._repo.crux / 'chromium_src/crypto/aead.hh',
             Path('crypto/aead.hh'),
             Path('crypto/new_aead.hh'),
         )
@@ -594,7 +594,7 @@ class UpdateShadowIncludeTest(unittest.TestCase):
         """Replacing shadow include in .mm file adds no pragma."""
         self._write('chromium_src/crypto/aead.mm', '#include <crypto/aead.h>\n')
         update_shadow_include(
-            self._repo.brave / 'chromium_src/crypto/aead.mm',
+            self._repo.crux / 'chromium_src/crypto/aead.mm',
             Path('crypto/aead.h'),
             Path('crypto/new_aead.h'),
         )
@@ -606,7 +606,7 @@ class UpdateShadowIncludeTest(unittest.TestCase):
         """If the include line is not found, file is not modified."""
         self._write('chromium_src/crypto/aead.h', '#include <other/path.h>\n')
         update_shadow_include(
-            self._repo.brave / 'chromium_src/crypto/aead.h',
+            self._repo.crux / 'chromium_src/crypto/aead.h',
             Path('crypto/aead.h'),
             Path('crypto/new_aead.h'),
         )
@@ -629,7 +629,7 @@ class UpdateShadowIncludeTest(unittest.TestCase):
             '#endif\n',
         )
         update_shadow_include(
-            self._repo.brave / 'chromium_src/crypto/aead.h',
+            self._repo.crux / 'chromium_src/crypto/aead.h',
             Path('crypto/aead.h'),
             Path('crypto/new_aead.h'),
         )

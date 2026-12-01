@@ -12,9 +12,9 @@ describe('getModelIcon', () => {
     const emptyModel = { key: '' } as Mojom.Model
     const invalidModel = { key: 'chat-invalid' } as Mojom.Model
 
-    expect(getModelIcon(unknownModel)).toBe('product-brave-leo')
-    expect(getModelIcon(emptyModel)).toBe('product-brave-leo')
-    expect(getModelIcon(invalidModel)).toBe('product-brave-leo')
+    expect(getModelIcon(unknownModel)).toBe('leo-chat')
+    expect(getModelIcon(emptyModel)).toBe('leo-chat')
+    expect(getModelIcon(invalidModel)).toBe('leo-chat')
   })
 
   it('Should return ollama icon for Ollama models', () => {

@@ -21,12 +21,12 @@ TEST(DataTypeTest, EncryptableUserTypes) {
   EXPECT_TRUE(EncryptableUserTypes().Has(HISTORY));
   EXPECT_TRUE(EncryptableUserTypes().Has(PRIORITY_PREFERENCES));
   // Carries tab urls and titles. Upstream keeps it plain so that collaborators
-  // and the server can read it, which Brave has no infrastructure for, so it
+  // and the server can read it, which Crux has no infrastructure for, so it
   // fails closed here instead.
   EXPECT_TRUE(EncryptableUserTypes().Has(SHARED_TAB_GROUP_DATA));
 }
 
-TEST(DataTypeTest, BraveUnencryptableUserTypes) {
+TEST(DataTypeTest, CruxUnencryptableUserTypes) {
   EXPECT_FALSE(EncryptableUserTypes().Has(HISTORY_DELETE_DIRECTIVES));
   EXPECT_FALSE(EncryptableUserTypes().Has(NIGORI));
 }
@@ -37,14 +37,14 @@ TEST(DataTypeTest, LowPriorityUserTypes) {
   EXPECT_TRUE(LowPriorityUserTypes().Has(USER_EVENTS));
 }
 
-// This test is used by Brave's Chromium rebasing team. It's meant to fail when
+// This test is used by Crux's Chromium rebasing team. It's meant to fail when
 // sync types are added or removed so that the team can investigate how to
 // properly support the upstream change.
 TEST(DataTypeTest, DataTypeCounts) {
   EXPECT_EQ(static_cast<int>(DataTypeForHistograms::kMaxValue), 86);
 }
 
-// Brave's sync chain is always in encrypt-everything mode, so every user type
+// Crux's sync chain is always in encrypt-everything mode, so every user type
 // outside EncryptableUserTypes() reaches the server as plain text. The override
 // subtracts, so this list has to be spelled out rather than derived from the
 // same sets: that way a Chromium bump adding a commit-only type still fails
@@ -80,7 +80,7 @@ TEST(DataTypeTest, ApprovedPlainTextUserTypes) {
 // a bump that flips a type's policy changes nothing in EncryptableUserTypes()
 // and would pass ApprovedPlainTextUserTypes unnoticed. Pin upstream's own view
 // of it here, so the flip surfaces as a failure and the team can judge whether
-// the new rationale holds for Brave's server. Expect this to fail alongside
+// the new rationale holds for Crux's server. Expect this to fail alongside
 // DataTypeCounts on every type addition.
 TEST(DataTypeTest, ChromiumPlainTextUserTypes) {
   constexpr DataTypeSet kChromiumPlainTextUserTypes = {
@@ -118,7 +118,7 @@ TEST(DataTypeTest, ChromiumPlainTextUserTypes) {
       kChromiumPlainTextUserTypes, chromium_plain_text_user_types);
   EXPECT_TRUE(newly_plain_text.empty())
       << DataTypeSetToDebugString(newly_plain_text)
-      << " is now kNeverEncrypted upstream. Brave encrypts it regardless; "
+      << " is now kNeverEncrypted upstream. Crux encrypts it regardless; "
          "check the new rationale and record it here.";
   EXPECT_TRUE(newly_encryptable.empty())
       << DataTypeSetToDebugString(newly_encryptable)

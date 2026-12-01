@@ -5,26 +5,26 @@
 
 substitutions:
   - description: |-
-      Instantiate BraveExternalProcessImporterClient.
+      Instantiate CruxExternalProcessImporterClient.
 
-      Route the import through Brave's client subclass, which adds credit-card
-      import and the Brave importer mojo pipeline.
+      Route the import through Crux's client subclass, which adds credit-card
+      import and the Crux importer mojo pipeline.
     rename_class:
       class_name: ExternalProcessImporterClient
-      rename: BraveExternalProcessImporterClient
+      rename: CruxExternalProcessImporterClient
 
   - description: |-
-      Instantiate BraveInProcessImporterBridge.
+      Instantiate CruxInProcessImporterBridge.
 
-      Pair the host with Brave's bridge subclass so the extra data types Brave
+      Pair the host with Crux's bridge subclass so the extra data types Crux
       imports are forwarded to the profile writer.
     rename_class:
       class_name: InProcessImporterBridge
-      rename: BraveInProcessImporterBridge
+      rename: CruxInProcessImporterBridge
 
   - description: |-
       Include what the substitutions above use
     add_include:
       header:
-        - brave/browser/importer/brave_external_process_importer_client.h
-        - brave/browser/importer/brave_in_process_importer_bridge.h
+        - crux/browser/importer/crux_external_process_importer_client.h
+        - crux/browser/importer/crux_in_process_importer_bridge.h

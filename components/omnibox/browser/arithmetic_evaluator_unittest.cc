@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/omnibox/browser/arithmetic_evaluator.h"
+#include "crux/components/omnibox/browser/arithmetic_evaluator.h"
 
 #include "base/i18n/number_formatting.h"
 #include "testing/gtest/include/gtest/gtest.h"

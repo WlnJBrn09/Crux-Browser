@@ -16,7 +16,7 @@ import subprocess
 import sys
 import toml
 
-import brave_chromium_utils
+import crux_chromium_utils
 
 PRESERVE_PATTERNS = [
     'vendor/.clang-format',
@@ -66,7 +66,7 @@ def make_config_toml(member):
     }
 
 
-with brave_chromium_utils.sys_path('//tools/rust'):
+with crux_chromium_utils.sys_path('//tools/rust'):
     import update_rust
 
     CARGO = os.path.join(

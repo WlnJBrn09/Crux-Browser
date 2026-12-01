@@ -378,12 +378,12 @@ class PythonReach:
         self._old, self._new = old, new
 
     def inlined(self) -> dict[str, tuple[str, str]]:
-        """The upstream files Brave inlines an override into, by their path
+        """The upstream files Crux inlines an override into, by their path
         under `src`: the sub-repository holding each (`''` for Chromium's
         own) and its path there."""
-        brave = repository.brave.root
+        crux = repository.crux.root
         inlined = {}
-        patches = brave / 'patches'
+        patches = crux / 'patches'
         for patch in sorted(patches.rglob('*.patch')):
             text = patch.read_bytes().decode('utf-8', 'replace')
             if self._INLINE not in text:
@@ -393,7 +393,7 @@ class PythonReach:
             for path in self._DIFF_PATH.findall(text):
                 full = f'{repo}/{path}' if repo else path
                 inlined[full] = (repo, path)
-        rewrite = brave / 'rewrite'
+        rewrite = crux / 'rewrite'
         for spec in sorted(rewrite.rglob('*.yaml')):
             if self._INLINE in spec.read_bytes().decode('utf-8', 'replace'):
                 path = spec.relative_to(rewrite).as_posix()[: -len('.yaml')]
@@ -402,7 +402,7 @@ class PythonReach:
 
     def run(self) -> list[Anchor]:
         """Everything the range drops that an override needs."""
-        chromium_src = repository.brave.root / 'chromium_src'
+        chromium_src = repository.crux.root / 'chromium_src'
         by_repo = defaultdict(dict)
         for full, (repo, path) in self.inlined().items():
             override = chromium_src / full

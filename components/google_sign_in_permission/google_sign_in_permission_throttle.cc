@@ -3,13 +3,13 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/google_sign_in_permission/google_sign_in_permission_throttle.h"
+#include "crux/components/google_sign_in_permission/google_sign_in_permission_throttle.h"
 
 #include <vector>
 
 #include "base/check_op.h"
 #include "base/functional/bind.h"
-#include "brave/components/google_sign_in_permission/google_sign_in_permission_util.h"
+#include "crux/components/google_sign_in_permission/google_sign_in_permission_util.h"
 #include "content/public/browser/navigation_controller.h"
 #include "content/public/browser/navigation_entry.h"
 #include "content/public/browser/permission_controller_delegate.h"

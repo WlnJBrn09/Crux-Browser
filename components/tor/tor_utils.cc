@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/tor/tor_utils.h"
+#include "crux/components/tor/tor_utils.h"
 
 #include <algorithm>
 #include <optional>
@@ -18,7 +18,7 @@
 #include "base/strings/string_split.h"
 #include "base/strings/string_util.h"
 #include "base/values.h"
-#include "brave/components/tor/tor_constants.h"
+#include "crux/components/tor/tor_constants.h"
 #include "chrome/common/chrome_constants.h"
 #include "chrome/common/pref_names.h"
 #include "components/prefs/pref_service.h"
@@ -120,7 +120,7 @@ const std::vector<std::string>& GetBuiltinBridges(
 // That check is applied where a bad line can still be acted on, which is never
 // here:
 //
-//   - BraveTorHandler::SetBridgesConfig() rejects a submission containing one,
+//   - CruxTorHandler::SetBridgesConfig() rejects a submission containing one,
 //     so the person who typed it is told rather than having it discarded. It is
 //     the only place `provided_bridges` and `requested_bridges` are given new
 //     values.

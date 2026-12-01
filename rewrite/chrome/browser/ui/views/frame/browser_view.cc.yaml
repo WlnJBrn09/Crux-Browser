@@ -24,7 +24,7 @@ substitutions:
             const bool web_panel_active =
                 sidebar::IsWebPanelTab(browser_, new_contents);
             change_tab_contents &= !web_panel_active;
-            BraveMultiContentsView::From(multi_contents_view_)
+            CruxMultiContentsView::From(multi_contents_view_)
                 ->set_web_panel_active(web_panel_active);
             if (sidebar::IsWebPanelTab(browser_, old_contents)) {
               active_contents_view = GetActiveContentsWebView();
@@ -33,7 +33,7 @@ substitutions:
           // Update various elements that are interested in knowing the current
 
   - description: |-
-      Hide the fullscreen exit reminder when Brave's setting turns it off.
+      Hide the fullscreen exit reminder when Crux's setting turns it off.
     preempt_function_impl:
       function_name: UpdateExclusiveAccessBubble
       code: |-
@@ -42,37 +42,37 @@ substitutions:
         }
 
   - description:
-      'Create BraveToolbarView wherever BrowserView creates a ToolbarView.'
-    count: 0 # Every creation of it in this file wants Brave's subclass.
+      'Create CruxToolbarView wherever BrowserView creates a ToolbarView.'
+    count: 0 # Every creation of it in this file wants Crux's subclass.
     regex:
       pattern: 'make_unique<ToolbarView>'
-      replace: 'make_unique<BraveToolbarView>'
+      replace: 'make_unique<CruxToolbarView>'
 
   - description:
-      'Create BraveMultiContentsView wherever BrowserView creates a
+      'Create CruxMultiContentsView wherever BrowserView creates a
       MultiContentsView.'
-    count: 0 # Every creation of it in this file wants Brave's subclass.
+    count: 0 # Every creation of it in this file wants Crux's subclass.
     regex:
       pattern: 'make_unique<MultiContentsView>'
-      replace: 'make_unique<BraveMultiContentsView>'
+      replace: 'make_unique<CruxMultiContentsView>'
 
   - description:
-      'Create BraveMultiContentsViewDelegateImpl wherever BrowserView creates a
+      'Create CruxMultiContentsViewDelegateImpl wherever BrowserView creates a
       MultiContentsViewDelegateImpl.'
-    count: 0 # Every creation of it in this file wants Brave's subclass.
+    count: 0 # Every creation of it in this file wants Crux's subclass.
     regex:
       pattern: 'make_unique<MultiContentsViewDelegateImpl>'
-      replace: 'make_unique<BraveMultiContentsViewDelegateImpl>'
+      replace: 'make_unique<CruxMultiContentsViewDelegateImpl>'
 
   - description:
-      'Create BraveInfoBarContainerView wherever BrowserView creates a
+      'Create CruxInfoBarContainerView wherever BrowserView creates a
       InfoBarContainerView.'
-    count: 0 # Every creation of it in this file wants Brave's subclass.
+    count: 0 # Every creation of it in this file wants Crux's subclass.
     regex:
       pattern: 'make_unique<InfoBarContainerView>'
-      replace: 'make_unique<BraveInfoBarContainerView>'
+      replace: 'make_unique<CruxInfoBarContainerView>'
 
-  - description: 'Create a BraveBookmarkBarView for the bookmark bar.'
+  - description: 'Create a CruxBookmarkBarView for the bookmark bar.'
     regex:
       pattern: 'std::make_unique<BookmarkBarView>('
-      replace: 'std::make_unique<BraveBookmarkBarView>('
+      replace: 'std::make_unique<CruxBookmarkBarView>('

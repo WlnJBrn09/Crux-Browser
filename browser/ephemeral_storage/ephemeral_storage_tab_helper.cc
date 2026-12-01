@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ephemeral_storage/ephemeral_storage_tab_helper.h"
+#include "crux/browser/ephemeral_storage/ephemeral_storage_tab_helper.h"
 
 #include "base/feature_list.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_utils.h"
-#include "brave/components/ephemeral_storage/ephemeral_storage_service.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_utils.h"
+#include "crux/components/ephemeral_storage/ephemeral_storage_service.h"
 #include "chrome/browser/content_settings/cookie_settings_factory.h"
 #include "chrome/browser/content_settings/host_content_settings_map_factory.h"
 #include "chrome/browser/profiles/profile.h"
@@ -205,7 +205,7 @@ void EphemeralStorageTabHelper::CreateEphemeralStorageAreasForDomainAndURL(
 void EphemeralStorageTabHelper::CreateProvisionalTLDEphemeralLifetime(
     NavigationHandle* navigation_handle) {
   if (!base::FeatureList::IsEnabled(
-          net::features::kBraveProvisionalTLDEphemeralLifetime)) {
+          net::features::kCruxProvisionalTLDEphemeralLifetime)) {
     return;
   }
 
@@ -235,11 +235,11 @@ void EphemeralStorageTabHelper::UpdateShieldsState(const GURL& url) {
     return;
   }
   const bool shields_enabled =
-      brave_shields::IsBraveShieldsEnabled(host_content_settings_map_, url);
+      crux_shields::IsCruxShieldsEnabled(host_content_settings_map_, url);
   const bool cookies_restricted =
-      brave_shields::GetCookieControlType(host_content_settings_map_,
+      crux_shields::GetCookieControlType(host_content_settings_map_,
                                           cookie_settings_.get(), url) !=
-      brave_shields::ControlType::ALLOW;
+      crux_shields::ControlType::ALLOW;
   tld_ephemeral_lifetime_->SetShieldsStateOnHost(
       url.host(), shields_enabled && cookies_restricted);
 }

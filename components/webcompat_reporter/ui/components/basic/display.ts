@@ -5,9 +5,9 @@
 
 import styled from 'styled-components'
 import { TextSection } from './structure'
-import { CheckCircleIcon, CloseStrokeIcon } from 'brave-ui/components/icons'
-import { Card } from 'brave-ui/components'
-import { CardProps } from 'brave-ui/components/layout/card'
+import { CheckCircleIcon, CloseStrokeIcon } from 'crux-ui/components/icons'
+import { Card } from 'crux-ui/components'
+import { CardProps } from 'crux-ui/components/layout/card'
 
 export const ModalTitle = styled(TextSection)`
   box-sizing: border-box;

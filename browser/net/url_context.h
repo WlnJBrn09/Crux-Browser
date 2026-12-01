@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_NET_URL_CONTEXT_H_
-#define BRAVE_BROWSER_NET_URL_CONTEXT_H_
+#ifndef CRUX_BROWSER_NET_URL_CONTEXT_H_
+#define CRUX_BROWSER_NET_URL_CONTEXT_H_
 
 #include <memory>
 #include <optional>
@@ -28,7 +28,7 @@
 #include "url/origin.h"
 
 template <template <typename> class T>
-class BraveRequestHandlerImpl;
+class CruxRequestHandlerImpl;
 
 namespace content {
 class BrowserContext;
@@ -38,20 +38,20 @@ namespace network {
 struct ResourceRequest;
 }
 
-namespace brave {
-class BraveRequestInfo;
+namespace crux {
+class CruxRequestInfo;
 using ResponseCallback = base::RepeatingCallback<void()>;
-}  // namespace brave
+}  // namespace crux
 
-namespace brave_rewards {
+namespace crux_rewards {
 template <template <typename> class T>
-int OnBeforeURLRequest(const brave::ResponseCallback& next_callback,
-                       T<brave::BraveRequestInfo> ctx);
-}  // namespace brave_rewards
+int OnBeforeURLRequest(const crux::ResponseCallback& next_callback,
+                       T<crux::CruxRequestInfo> ctx);
+}  // namespace crux_rewards
 
-namespace brave {
+namespace crux {
 
-enum BraveNetworkDelegateEventType {
+enum CruxNetworkDelegateEventType {
   kOnBeforeRequest,
   kOnBeforeStartTransaction,
   kOnHeadersReceived,
@@ -62,16 +62,16 @@ enum BraveNetworkDelegateEventType {
 
 enum BlockedBy { kNotBlocked, kAdBlocked, kOtherBlocked };
 
-class BraveRequestInfo {
+class CruxRequestInfo {
  public:
-  BraveRequestInfo();
-  BraveRequestInfo(const BraveRequestInfo&) = delete;
-  BraveRequestInfo& operator=(const BraveRequestInfo&) = delete;
+  CruxRequestInfo();
+  CruxRequestInfo(const CruxRequestInfo&) = delete;
+  CruxRequestInfo& operator=(const CruxRequestInfo&) = delete;
 
   // For tests, should not be used directly.
-  explicit BraveRequestInfo(const GURL& url);
+  explicit CruxRequestInfo(const GURL& url);
 
-  ~BraveRequestInfo();
+  ~CruxRequestInfo();
 
   // Accessors
   const std::string& method() const;
@@ -110,8 +110,8 @@ class BraveRequestInfo {
   const std::string& new_url_spec() const;
   void set_new_url_spec(const std::string& value);
 
-  bool allow_brave_shields() const;
-  void set_allow_brave_shields(bool value);
+  bool allow_crux_shields() const;
+  void set_allow_crux_shields(bool value);
 
   bool allow_ads() const;
   void set_allow_ads(bool value);
@@ -156,8 +156,8 @@ class BraveRequestInfo {
   GURL* allowed_unsafe_redirect_url() const;
   void set_allowed_unsafe_redirect_url(GURL* value);
 
-  BraveNetworkDelegateEventType event_type() const;
-  void set_event_type(BraveNetworkDelegateEventType value);
+  CruxNetworkDelegateEventType event_type() const;
+  void set_event_type(CruxNetworkDelegateEventType value);
 
   BlockedBy blocked_by() const;
   void set_blocked_by(BlockedBy value);
@@ -190,12 +190,12 @@ class BraveRequestInfo {
   // otherwise uses |request.request_initiator|, with
   // |factory_request_initiator| as a worker-factory fallback when neither is
   // available.
-  static std::unique_ptr<brave::BraveRequestInfo> MakeCTX(
+  static std::unique_ptr<crux::CruxRequestInfo> MakeCTX(
       const network::ResourceRequest& request,
       content::GlobalRenderFrameHostToken render_frame_token,
       uint64_t request_identifier,
       content::BrowserContext* browser_context,
-      brave::BraveRequestInfo* old_ctx,
+      crux::CruxRequestInfo* old_ctx,
       base::optional_ref<const url::Origin> original_request_initiator =
           std::nullopt,
       std::optional<content::ContentBrowserClient::URLLoaderFactoryType>
@@ -205,7 +205,7 @@ class BraveRequestInfo {
       base::optional_ref<const net::IsolationInfo> factory_isolation_info =
           std::nullopt);
 
-  base::WeakPtr<BraveRequestInfo> AsWeakPtr() {
+  base::WeakPtr<CruxRequestInfo> AsWeakPtr() {
     return weak_factory_.GetWeakPtr();
   }
 
@@ -213,7 +213,7 @@ class BraveRequestInfo {
   // Please don't add any more friends here if it can be avoided.
   // We should also remove the one below.
   template <template <typename> class T>
-  friend class ::BraveRequestHandlerImpl;
+  friend class ::CruxRequestHandlerImpl;
 
   GURL* new_url() const;
   void set_new_url(GURL* value);
@@ -235,7 +235,7 @@ class BraveRequestInfo {
   std::optional<int> pending_error_;
   std::string new_url_spec_;
   // TODO(iefremov): rename to shields_up.
-  bool allow_brave_shields_ = true;
+  bool allow_crux_shields_ = true;
   bool allow_ads_ = false;
   // Whether or not Shields "aggressive" mode was enabled where the request was
   // initiated.
@@ -263,7 +263,7 @@ class BraveRequestInfo {
       override_response_headers_ = nullptr;
 
   raw_ptr<GURL, DanglingUntriaged> allowed_unsafe_redirect_url_ = nullptr;
-  BraveNetworkDelegateEventType event_type_ = kUnknownEventType;
+  CruxNetworkDelegateEventType event_type_ = kUnknownEventType;
   BlockedBy blocked_by_ = kNotBlocked;
   std::string mock_data_url_;
 
@@ -279,20 +279,20 @@ class BraveRequestInfo {
   raw_ptr<GURL, DanglingUntriaged> new_url_ = nullptr;
 
   SEQUENCE_CHECKER(sequence_checker_);
-  base::WeakPtrFactory<BraveRequestInfo> weak_factory_{this};
+  base::WeakPtrFactory<CruxRequestInfo> weak_factory_{this};
 };
 
 // ResponseListener
 template <template <typename> class T>
 using OnBeforeURLRequestCallback =
     base::RepeatingCallback<int(const ResponseCallback& next_callback,
-                                T<BraveRequestInfo> ctx)>;
+                                T<CruxRequestInfo> ctx)>;
 
 template <template <typename> class T>
 using OnBeforeStartTransactionCallback =
     base::RepeatingCallback<int(net::HttpRequestHeaders* headers,
                                 const ResponseCallback& next_callback,
-                                T<BraveRequestInfo> ctx)>;
+                                T<CruxRequestInfo> ctx)>;
 
 template <template <typename> class T>
 using OnHeadersReceivedCallback = base::RepeatingCallback<int(
@@ -300,8 +300,8 @@ using OnHeadersReceivedCallback = base::RepeatingCallback<int(
     scoped_refptr<net::HttpResponseHeaders>* override_response_headers,
     GURL* allowed_unsafe_redirect_url,
     const ResponseCallback& next_callback,
-    T<BraveRequestInfo> ctx)>;
+    T<CruxRequestInfo> ctx)>;
 
-}  // namespace brave
+}  // namespace crux
 
-#endif  // BRAVE_BROWSER_NET_URL_CONTEXT_H_
+#endif  // CRUX_BROWSER_NET_URL_CONTEXT_H_

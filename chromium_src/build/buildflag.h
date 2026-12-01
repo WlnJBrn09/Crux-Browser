@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_BUILD_BUILDFLAG_H_
-#define BRAVE_CHROMIUM_SRC_BUILD_BUILDFLAG_H_
+#ifndef CRUX_CHROMIUM_SRC_BUILD_BUILDFLAG_H_
+#define CRUX_CHROMIUM_SRC_BUILD_BUILDFLAG_H_
 
 // This file is used in rc.exe which doesn't receive low priority additional
 // global include to support #include <...>.
@@ -19,13 +19,13 @@
 //
 // Before:
 // #if BUILDFLAG(FLAG_NAME)
-// #define BRAVE_FLAG_NAME_ADDITION some_code_here();
+// #define CRUX_FLAG_NAME_ADDITION some_code_here();
 // #else  // BUILDFLAG(FLAG_NAME)
-// #define BRAVE_FLAG_NAME_ADDITION
+// #define CRUX_FLAG_NAME_ADDITION
 // #endif // BUILDFLAG(FLAG_NAME)
 //
 // After:
-// #define BRAVE_FLAG_NAME_ADDITION \
+// #define CRUX_FLAG_NAME_ADDITION \
 //   IF_BUILDFLAG(FLAG_NAME, { some_code_here(); })
 //
 // CHROMIUM_SRC_NOLINT
@@ -42,4 +42,4 @@
 #define IF_BUILDFLAG(flag, ...) \
   IF_BUILDFLAG_IMPL(BUILDFLAG_CAT(BUILDFLAG_INTERNAL_, flag)(), __VA_ARGS__)
 
-#endif  // BRAVE_CHROMIUM_SRC_BUILD_BUILDFLAG_H_
+#endif  // CRUX_CHROMIUM_SRC_BUILD_BUILDFLAG_H_

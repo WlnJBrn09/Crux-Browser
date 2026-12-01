@@ -30,7 +30,7 @@ the metadata file. Upstream's fields:
     rules                      the rules the group applies
     review_capability_skills   SKILL.md files a reviewer loads with them
 
-A group with no file field applies to every change. Brave adds:
+A group with no file field applies to every change. Crux adds:
 
     diff_patterns              like `content_patterns`, but searched in the
                                file's changed lines with their diff marker:
@@ -46,11 +46,11 @@ A group with no file field applies to every change. Brave adds:
                                the `context` and `selector` a C++ call needs
                                to parse as one
     ast_language               the patterns' language, when not the file's
-    overridden_by_brave        only upstream files Brave overrides
-    bytecode_adapted           only Java files whose class Brave's bytecode
+    overridden_by_crux        only upstream files Crux overrides
+    bytecode_adapted           only Java files whose class Crux's bytecode
                                adapters name
-    brave_mentions             a regex whose first group, found in a matched
-                               line or the path, must be a word Brave's
+    crux_mentions             a regex whose first group, found in a matched
+                               line or the path, must be a word Crux's
                                sources spell
     subject_patterns,          the change's subject, or a line of its body,
     body_patterns              must match one of these
@@ -65,10 +65,10 @@ regexes, compatible with the RE2 syntax upstream writes: write flags scoped,
 
 A repository's DIR_METADATA files scope `agentic_review` to their directory,
 inheriting from their ancestors, importing `mixins` and dropping
-`exclude_rules`, as `dirmd` computes them. Brave reviews its changes with two
+`exclude_rules`, as `dirmd` computes them. Crux reviews its changes with two
 knowledge bases: its own, `docs/knowledge_base/rules`, which applies to every
-Brave file, and Chromium's, `agents/knowledge_base/rules`, which applies to
-each Brave file as `brave/<path>`, and to the upstream file it overrides
+Crux file, and Chromium's, `agents/knowledge_base/rules`, which applies to
+each Crux file as `crux/<path>`, and to the upstream file it overrides
 (`chromium_src`, `rewrite/` plasters and `patches/`, through the lines the
 patch adds) under the upstream file's path and DIR_METADATA.
 
@@ -95,11 +95,11 @@ import repository
 import yaml
 
 # Each repository's own knowledge base, which applies to all of its files.
-_BRAVE_RULES = 'docs/knowledge_base/rules'
+_CRUX_RULES = 'docs/knowledge_base/rules'
 _CHROMIUM_RULES = 'agents/knowledge_base/rules'
 
 # Where a rule is read online, by the repository holding it.
-_BRAVE_URL = 'https://github.com/brave/brave-core/blob/master/'
+_CRUX_URL = 'https://github.com/brave/brave-core/blob/master/'
 _CHROMIUM_URL = 'https://chromium.googlesource.com/chromium/src/+/main/'
 
 # The severities rules use, most severe first, and the rubrics.
@@ -341,8 +341,8 @@ class Rule:
     def url(self) -> str:
         """Where the rule is read online, to cite it in a review."""
         root = self.repository.resolve()
-        if root == Path(repository.brave.root).resolve():
-            return _BRAVE_URL + self.path
+        if root == Path(repository.crux.root).resolve():
+            return _CRUX_URL + self.path
         if root == Path(repository.chromium.root).resolve():
             return _CHROMIUM_URL + self.path
         return self.path
@@ -440,11 +440,11 @@ class Change:
         return self.source.read(path) if self.source else None
 
 
-class BraveTree:
-    """What a capability group can ask about Brave's own sources, and how a
-    Brave file corresponds to the upstream file it overrides."""
+class CruxTree:
+    """What a capability group can ask about Crux's own sources, and how a
+    Crux file corresponds to the upstream file it overrides."""
 
-    # The sources whose words count as Brave mentioning an upstream name.
+    # The sources whose words count as Crux mentioning an upstream name.
     _MENTION_SUFFIXES = (
         '.java',
         '.kt',
@@ -468,9 +468,9 @@ class BraveTree:
 
     @functools.cached_property
     def overridden(self) -> dict[str, set[str]]:
-        """`upstream path -> kinds` of the upstream files Brave overrides,
+        """`upstream path -> kinds` of the upstream files Crux overrides,
         kinds being `chromium_src`, `lit_mangler`, `patch` and `plaster`."""
-        root = Path(repository.brave.root)
+        root = Path(repository.crux.root)
         kinds: dict[str, set[str]] = {}
         for top in ('chromium_src', 'patches', 'rewrite'):
             for path in (root / top).rglob('*'):
@@ -483,12 +483,12 @@ class BraveTree:
     def override(
         self, path: str, lines: Iterable[str] = ()
     ) -> tuple[str, str] | None:
-        """`(upstream path, kind)` for a Brave file that overrides one, read
+        """`(upstream path, kind)` for a Crux file that overrides one, read
         from `lines` (a patch's added lines) or from the tree."""
         top, _, rest = path.partition('/')
         name = PurePosixPath(path).name
         if top == 'chromium_src':
-            # Brave's own presubmits, which override nothing upstream.
+            # Crux's own presubmits, which override nothing upstream.
             if name.startswith('PRESUBMIT'):
                 return None
             if rest.endswith('.lit_mangler.ts'):
@@ -513,7 +513,7 @@ class BraveTree:
         for line in lines:
             if match := self._PATCH_HEADER.match(line):
                 return match.group(1)
-        patch = Path(repository.brave.root) / path
+        patch = Path(repository.crux.root) / path
         try:
             with patch.open(encoding='utf-8', errors='replace') as file:
                 if match := self._PATCH_HEADER.match(file.readline()):
@@ -539,9 +539,9 @@ class BraveTree:
 
     @functools.cached_property
     def adapted(self) -> set[str]:
-        """The upstream Java classes Brave's bytecode adapters name, as
+        """The upstream Java classes Crux's bytecode adapters name, as
         `org/chromium/.../Class`: an inner class counts as its file's."""
-        adapters = Path(repository.brave.root) / 'build/android/bytecode'
+        adapters = Path(repository.crux.root) / 'build/android/bytecode'
         return {
             name.split('$', 1)[0]
             for path in adapters.rglob('*.java')
@@ -552,10 +552,10 @@ class BraveTree:
 
     @functools.cached_property
     def words(self) -> set[str]:
-        """Every identifier Brave's tracked sources spell."""
-        root = Path(repository.brave.root)
+        """Every identifier Crux's tracked sources spell."""
+        root = Path(repository.crux.root)
         words: set[str] = set()
-        for path in repository.brave.run_git('ls-files', '-z').split('\0'):
+        for path in repository.crux.run_git('ls-files', '-z').split('\0'):
             if path.startswith(('third_party/', 'vendor/')):
                 continue
             if not path.endswith(self._MENTION_SUFFIXES):
@@ -580,10 +580,10 @@ def _merge(merged: dict[str, list[str]], name: str, lines: list[str]) -> None:
 
 
 @functools.cache
-def brave_tree() -> BraveTree:
-    """The one `BraveTree` a run needs: Brave's sources don't change under
+def crux_tree() -> CruxTree:
+    """The one `CruxTree` a run needs: Crux's sources don't change under
     it."""
-    return BraveTree()
+    return CruxTree()
 
 
 @dataclass(frozen=True)
@@ -616,9 +616,9 @@ class CapabilityGroup:
     required_diff_patterns: tuple[str, ...] = ()
     ast_patterns: tuple[str, ...] = ()
     ast_language: str = ''
-    overridden_by_brave: bool = False
+    overridden_by_crux: bool = False
     bytecode_adapted: bool = False
-    brave_mentions: str = ''
+    crux_mentions: str = ''
     subject_patterns: tuple[str, ...] = ()
     body_patterns: tuple[str, ...] = ()
     subject_pattern_exclusion: tuple[str, ...] = ()
@@ -643,9 +643,9 @@ class CapabilityGroup:
         'body_patterns',
         'subject_pattern_exclusion',
     )
-    _FLAGS = ('overridden_by_brave', 'bytecode_adapted')
-    _SINGULAR = ('ast_language', 'brave_mentions', 'tool')
-    # Known, and read by no Brave tool: subagent manifests are Google's.
+    _FLAGS = ('overridden_by_crux', 'bytecode_adapted')
+    _SINGULAR = ('ast_language', 'crux_mentions', 'tool')
+    # Known, and read by no Crux tool: subagent manifests are Google's.
     _IGNORED = ('review_capability_subagents',)
     _FILE_FIELDS = (
         'path_expression',
@@ -654,15 +654,15 @@ class CapabilityGroup:
         'diff_patterns',
         'required_diff_patterns',
         'ast_patterns',
-        'overridden_by_brave',
+        'overridden_by_crux',
         'bytecode_adapted',
-        'brave_mentions',
+        'crux_mentions',
     )
     # A Java source's class, as bytecode names it.
     _JAVA_CLASS = re.compile(r'(?:^|/)(org/chromium/[\w/]+)\.java$')
 
     def __post_init__(self) -> None:
-        for name in (*self._PATTERNS, 'brave_mentions'):
+        for name in (*self._PATTERNS, 'crux_mentions'):
             values = getattr(self, name)
             compiled = []
             for pattern in (values,) if isinstance(values, str) else values:
@@ -717,7 +717,7 @@ class CapabilityGroup:
         )
 
     def apply(
-        self, change: Change, files: Iterable[_File], brave: BraveTree
+        self, change: Change, files: Iterable[_File], crux: CruxTree
     ) -> tuple[dict[str, list[str]], list[str]] | None:
         """`(files, body lines)` that matched, or None when the group doesn't
         apply. `files` is empty for a group that asks nothing of them."""
@@ -730,7 +730,7 @@ class CapabilityGroup:
             return {}, message
         matched: dict[str, list[str]] = {}
         for file in files:
-            lines = self._lines(file, brave)
+            lines = self._lines(file, crux)
             if lines is not None:
                 _merge(matched, file.shown, lines)
         return (matched, message) if matched else None
@@ -756,14 +756,14 @@ class CapabilityGroup:
             return hits
         return None
 
-    def _lines(self, file: _File, brave: BraveTree) -> list[str] | None:
+    def _lines(self, file: _File, crux: CruxTree) -> list[str] | None:
         """The lines of `file` the group selects, or None if it doesn't
         apply to the file. Every changed line when it selects none."""
         change = file.change
-        # A renamed file also counts by its old path, which is the one Brave
+        # A renamed file also counts by its old path, which is the one Crux
         # overrode before the rebase moved the override along.
         names = [file.path] + ([change.old_path] if change.old_path else [])
-        if not any(self._names(name, brave) for name in names):
+        if not any(self._names(name, crux) for name in names):
             return None
         if not all(
             any(p.search(line) for line in change.lines)
@@ -794,14 +794,14 @@ class CapabilityGroup:
                 ]
             if not lines:
                 return None
-        mentions = self._compiled['brave_mentions']
-        if mentions and not self._mentioned(file.path, brave):
-            lines = [line for line in lines if self._mentioned(line, brave)]
+        mentions = self._compiled['crux_mentions']
+        if mentions and not self._mentioned(file.path, crux):
+            lines = [line for line in lines if self._mentioned(line, crux)]
             if not lines:
                 return None
         return lines
 
-    def _names(self, path: str, brave: BraveTree) -> bool:
+    def _names(self, path: str, crux: CruxTree) -> bool:
         include = self._compiled['path_expression']
         if include and not any(p.fullmatch(path) for p in include):
             return False
@@ -812,14 +812,14 @@ class CapabilityGroup:
             return False
         if self.bytecode_adapted:
             java_class = self._JAVA_CLASS.search(path)
-            if not java_class or java_class.group(1) not in brave.adapted:
+            if not java_class or java_class.group(1) not in crux.adapted:
                 return False
-        return not self.overridden_by_brave or path in brave.overridden
+        return not self.overridden_by_crux or path in crux.overridden
 
-    def _mentioned(self, text: str, brave: BraveTree) -> bool:
+    def _mentioned(self, text: str, crux: CruxTree) -> bool:
         return any(
-            m.group(1) in brave.words
-            for p in self._compiled['brave_mentions']
+            m.group(1) in crux.words
+            for p in self._compiled['crux_mentions']
             for m in p.finditer(text)
         )
 
@@ -1016,7 +1016,7 @@ class KnowledgeBase:
         return _apply(
             change,
             [(_Scoped(g, self._repository), files) for g in self._groups],
-            brave_tree(),
+            crux_tree(),
         )
 
 
@@ -1054,13 +1054,13 @@ _Scope = tuple[_Scoped, list[tuple[_File, frozenset[tuple[Path, str]]]]]
 
 
 def _apply(
-    change: Change, scopes: list[_Scope], brave: BraveTree
+    change: Change, scopes: list[_Scope], crux: CruxTree
 ) -> list[Match]:
     """The rules the groups give, each matched against the files in its
     scope, merged by rule."""
     matches: dict[tuple[Path, str], Match] = {}
     for scoped, scope in scopes:
-        result = scoped.group.apply(change, (f for f, _ in scope), brave)
+        result = scoped.group.apply(change, (f for f, _ in scope), crux)
         if result is None:
             continue
         matched, message = result
@@ -1090,7 +1090,7 @@ class _Tree:
 
     def __init__(self) -> None:
         self._src = Path(repository.chromium.root)
-        self._brave = Path(repository.brave.root)
+        self._crux = Path(repository.crux.root)
         self._metadata: dict[Path, _Metadata] = {}
         self._imported: dict[Path, list[CapabilityGroup]] = {}
 
@@ -1124,8 +1124,8 @@ class _Tree:
         """A repository's own knowledge base, which all its files import."""
         if root not in self._imported:
             rules = None
-            if root.resolve() == self._brave.resolve():
-                rules = _BRAVE_RULES
+            if root.resolve() == self._crux.resolve():
+                rules = _CRUX_RULES
             elif root.resolve() == self._src.resolve():
                 rules = _CHROMIUM_RULES
             groups: list[CapabilityGroup] = []
@@ -1159,20 +1159,20 @@ def _unique(groups: list[_Scoped]) -> list[_Scoped]:
 
 
 def review(change: Change) -> list[Match]:
-    """The Brave and upstream rules a change to brave-core needs, most
+    """The Crux and upstream rules a change to crux-core needs, most
     severe first.
 
-    Each file is matched as Brave's tree sees it, and as `brave/<path>` in
+    Each file is matched as Crux's tree sees it, and as `crux/<path>` in
     Chromium's; a file overriding an upstream one also as that file, under
     its DIR_METADATA, with the lines a patch adds to it. Matches name the
-    Brave file."""
+    Crux file."""
     tree = _Tree()
-    brave = brave_tree()
+    crux = crux_tree()
     scopes: dict[tuple[int, Path], _Scope] = {}
     for path, fc in change.files.items():
         read = functools.partial(change.read, path)
-        views = [(f'{repository.BRAVE_DIR_NAME}/{path}', fc, read)]
-        override = brave.override(path, fc.lines)
+        views = [(f'{repository.CRUX_DIR_NAME}/{path}', fc, read)]
+        override = crux.override(path, fc.lines)
         if override:
             upstream, kind = override
             if kind == 'patch':
@@ -1188,14 +1188,14 @@ def review(change: Change) -> list[Match]:
                 file = _File(names[scoped.root], path, view_change, view_read)
                 key = (id(scoped.group), scoped.root)
                 scopes.setdefault(key, (scoped, []))[1].append((file, excluded))
-    matches = _apply(change, list(scopes.values()), brave)
+    matches = _apply(change, list(scopes.values()), crux)
     order = {s: i for i, s in enumerate(SEVERITIES)}
-    brave_root = Path(repository.brave.root).resolve()
+    crux_root = Path(repository.crux.root).resolve()
     return sorted(
         matches,
         key=lambda m: (
             order.get(m.rule.severity, len(order)),
-            m.rule.repository.resolve() != brave_root,
+            m.rule.repository.resolve() != crux_root,
             m.rule.name,
         ),
     )
@@ -1216,18 +1216,18 @@ def _patched(patch: FileChange) -> FileChange:
 
 
 class _Lint:
-    """The problems of Brave's knowledge bases, and of the upstream metadata
-    Brave's reviews load."""
+    """The problems of Crux's knowledge bases, and of the upstream metadata
+    Crux's reviews load."""
 
     def __init__(self) -> None:
-        self._brave = Path(repository.brave.root)
+        self._crux = Path(repository.crux.root)
         self._src = Path(repository.chromium.root)
         self.problems: list[str] = []
 
     def run(self) -> list[str]:
         # Untracked files too, so that a new rule is linted before it's added.
         files = set(
-            repository.brave.run_git(
+            repository.crux.run_git(
                 'ls-files', '-z', '--cached', '--others', '--exclude-standard'
             ).split('\0')
         )
@@ -1241,7 +1241,7 @@ class _Lint:
         # with its COMMON_METADATA.
         roots: set[PurePosixPath] = set()
         for path in metadata:
-            named |= self._metadata(self._brave, path)
+            named |= self._metadata(self._crux, path)
             if PurePosixPath(path).name == 'COMMON_METADATA':
                 roots.add(PurePosixPath(path).parent.parent)
         for path in sorted(
@@ -1317,7 +1317,7 @@ class _Lint:
 
     def _rule(self, path: str, named: set[str], names: dict[str, str]) -> None:
         try:
-            rule = Rule.read(self._brave, path)
+            rule = Rule.read(self._crux, path)
         except (OSError, ValueError) as e:
             self._problem(path, str(e))
             return
@@ -1339,8 +1339,8 @@ class _Lint:
 
 
 def lint() -> list[str]:
-    """The problems of every knowledge base in brave-core, and of the upstream
-    metadata Brave's reviews load: unparseable files, unknown fields, patterns
+    """The problems of every knowledge base in crux-core, and of the upstream
+    metadata Crux's reviews load: unparseable files, unknown fields, patterns
     that don't compile, groups naming missing files, rules no group names,
     duplicate rule names, and rules missing `name`, `rubric`, `severity` or
     their **Rule.** and **Why.** paragraphs."""
@@ -1355,10 +1355,10 @@ def _main_match(args: argparse.Namespace) -> int:
             else Path(args.diff).read_bytes().decode('utf-8', 'replace')
         )
     else:
-        base = repository.brave.run_git('merge-base', 'origin/master', 'HEAD')
-        text = repository.brave.run_git('diff', base, no_trim=True)
+        base = repository.crux.run_git('merge-base', 'origin/master', 'HEAD')
+        text = repository.crux.run_git('diff', base, no_trim=True)
     change = Change.parse(
-        text, source=Source(Path(repository.brave.root), args.head)
+        text, source=Source(Path(repository.crux.root), args.head)
     )
     matches = review(change)
     json.dump(
@@ -1396,7 +1396,7 @@ def main() -> int:
     commands = parser.add_subparsers(dest='command', required=True)
     match = commands.add_parser(
         'match',
-        help='Print, as JSON, the rules a brave-core change needs.',
+        help='Print, as JSON, the rules a crux-core change needs.',
     )
     match.add_argument(
         'diff',

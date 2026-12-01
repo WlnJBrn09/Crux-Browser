@@ -10,13 +10,13 @@ import type { Config } from './config.ts'
 import { getApplicableFilters } from './testUtils.ts'
 
 let srcDir: string
-let braveFilterDir: string
+let cruxFilterDir: string
 let upstreamFilterDir: string
 
 function makeConfig(overrides: { targetOS?: string; is_asan?: boolean } = {}) {
   const config = {
     srcDir,
-    braveCoreDir: path.join(srcDir, 'brave'),
+    cruxCoreDir: path.join(srcDir, 'crux'),
     targetOS: 'linux',
     targetArch: 'x64',
     is_asan: undefined,
@@ -34,7 +34,7 @@ function writeFilter(dir: string, fileName: string) {
 
 beforeEach(() => {
   srcDir = fs.mkdtempSync(path.join(os.tmpdir(), 'test-utils-'))
-  braveFilterDir = path.join(srcDir, 'brave', 'test', 'filters')
+  cruxFilterDir = path.join(srcDir, 'crux', 'test', 'filters')
   upstreamFilterDir = path.join(srcDir, 'testing', 'buildbot', 'filters')
 })
 
@@ -49,13 +49,13 @@ describe('getApplicableFilters', () => {
     { targetOS: 'win', fileName: 'browser_tests-win.filter' },
     { targetOS: 'android', fileName: 'browser_tests-android.filter' },
   ])(
-    'names the brave filter after the target os, $targetOS',
+    'names the crux filter after the target os, $targetOS',
     ({ targetOS, fileName }) => {
       expect(
         getApplicableFilters(makeConfig({ targetOS }), 'browser_tests', {
           includeMissing: true,
         }),
-      ).toContain(path.join(braveFilterDir, fileName))
+      ).toContain(path.join(cruxFilterDir, fileName))
     },
   )
 
@@ -104,11 +104,11 @@ describe('getApplicableFilters', () => {
 
   it('adds the updater_tests filters to updater_tests_system', () => {
     const sharedFilterPath = writeFilter(
-      braveFilterDir,
+      cruxFilterDir,
       'updater_tests-win.filter',
     )
     const systemFilterPath = writeFilter(
-      braveFilterDir,
+      cruxFilterDir,
       'updater_tests_system-win.filter',
     )
 
@@ -120,9 +120,9 @@ describe('getApplicableFilters', () => {
     ).toEqual([sharedFilterPath, systemFilterPath])
   })
 
-  it('appends the upstream filter to the brave ones', () => {
-    const braveFilterPath = writeFilter(
-      braveFilterDir,
+  it('appends the upstream filter to the crux ones', () => {
+    const cruxFilterPath = writeFilter(
+      cruxFilterDir,
       'browser_tests-linux.filter',
     )
     const upstreamFilterPath = writeFilter(
@@ -132,6 +132,6 @@ describe('getApplicableFilters', () => {
 
     expect(
       getApplicableFilters(makeConfig({ is_asan: true }), 'browser_tests'),
-    ).toEqual([braveFilterPath, upstreamFilterPath])
+    ).toEqual([cruxFilterPath, upstreamFilterPath])
   })
 })

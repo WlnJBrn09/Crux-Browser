@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<grit-part>
+  <include name="IDR_CRUX_ACCOUNT_IMAGES_FULL_CRUX_BRAND_SVG" file="../crux_account/resources/images/full_crux_brand.svg" type="BINDATA" />
+  <include name="IDR_CRUX_ACCOUNT_IMAGES_FULL_CRUX_BRAND_DARK_SVG" file="../crux_account/resources/images/full_crux_brand_dark.svg" type="BINDATA" />
+</grit-part>

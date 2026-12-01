@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/infobars/psst_infobar.h"
+#include "crux/browser/ui/views/infobars/psst_infobar.h"
 
 #include <algorithm>
 #include <utility>
 
 #include "base/functional/bind.h"
-#include "brave/browser/psst/psst_infobar_delegate.h"
-#include "brave/grit/brave_generated_resources.h"
-#include "brave/ui/color/nala/nala_color_id.h"
+#include "crux/browser/psst/psst_infobar_delegate.h"
+#include "crux/grit/crux_generated_resources.h"
+#include "crux/ui/color/nala/nala_color_id.h"
 #include "chrome/browser/ui/color/chrome_color_id.h"
 #include "ui/base/l10n/l10n_util.h"
 #include "ui/base/metadata/metadata_impl_macros.h"
@@ -44,7 +44,7 @@ std::unique_ptr<infobars::InfoBar> CreatePsstInfoBar(
 }
 
 PsstInfoBar::PsstInfoBar(std::unique_ptr<psst::PsstInfoBarDelegate> delegate)
-    : BraveConfirmInfoBar(std::move(delegate)) {
+    : CruxConfirmInfoBar(std::move(delegate)) {
   // Grow the icon into a branded rounded-square badge; the (already
   // smaller, white) icon image stays centered within it.
   if (icon_) {
@@ -63,9 +63,9 @@ PsstInfoBar::PsstInfoBar(std::unique_ptr<psst::PsstInfoBarDelegate> delegate)
   link_->SetVisible(false);
 
   const std::u16string learn_more_text =
-      l10n_util::GetStringUTF16(IDS_BRAVE_PSST_INFOBAR_LEARN_MORE);
+      l10n_util::GetStringUTF16(IDS_CRUX_PSST_INFOBAR_LEARN_MORE);
   const std::u16string subtitle_text =
-      l10n_util::GetStringUTF16(IDS_BRAVE_PSST_INFOBAR_SUBTITLE);
+      l10n_util::GetStringUTF16(IDS_CRUX_PSST_INFOBAR_SUBTITLE);
   const std::u16string full_text = subtitle_text + u" " + learn_more_text;
 
   auto subtitle = std::make_unique<views::StyledLabel>();
@@ -87,7 +87,7 @@ PsstInfoBar::PsstInfoBar(std::unique_ptr<psst::PsstInfoBarDelegate> delegate)
 PsstInfoBar::~PsstInfoBar() = default;
 
 void PsstInfoBar::Layout(PassKey) {
-  LayoutSuperclass<BraveConfirmInfoBar>(this);
+  LayoutSuperclass<CruxConfirmInfoBar>(this);
 
   subtitle_->SizeToFit(label_->width());
 

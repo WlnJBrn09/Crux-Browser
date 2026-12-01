@@ -4,7 +4,7 @@ rubric: enforcement
 severity: deprecation
 ---
 
-**Rule.** Brave doesn't call upstream APIs that the range marks as deprecated in
+**Rule.** Crux doesn't call upstream APIs that the range marks as deprecated in
 their headers, or that new header guidance tells callers to avoid.
 
 **Why.** Deprecations announce the next lift's build breaks. Comment-only
@@ -20,7 +20,7 @@ or `TODO\([^)]*\): [Mm]igrate (callers|users)`, plus a second pass with
 `ui/views/`, `net/` and `mojo/public/`. By hand:
 `git log -p -E -G'<pattern>' $A..$B -- '*.h'`, keeping only added lines (git's
 ERE has no `(?i)`). For each, read the declaration the comment belongs to
-(`git show <hash> -- <header>`), and grep Brave for its callers.
+(`git show <hash> -- <header>`), and grep Crux for its callers.
 
 ## Examples
 

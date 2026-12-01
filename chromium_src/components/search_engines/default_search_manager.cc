@@ -53,11 +53,11 @@ bool IsDefaultSearchProviderByExtension(PrefService* pref_service) {
 // extension controlled prefs.
 
 // clang-format off
-#define LOADDEFAULTSEARCHENGINEFROMPREFS_BRAVE                      \
+#define LOADDEFAULTSEARCHENGINEFROMPREFS_CRUX                      \
   } else if (IsDefaultSearchProviderByExtension(pref_service_))  {  \
     extension_default_search_ = std::move(turl_data);
 // clang-format on
 
 #include <components/search_engines/default_search_manager.cc>
 
-#undef LOADDEFAULTSEARCHENGINEFROMPREFS_BRAVE
+#undef LOADDEFAULTSEARCHENGINEFROMPREFS_CRUX

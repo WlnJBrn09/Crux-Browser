@@ -6,7 +6,7 @@
 #include <string_view>
 
 #include "base/logging.h"
-#include "brave/components/sync/service/brave_sync_service_impl.h"
+#include "crux/components/sync/service/crux_sync_service_impl.h"
 #include "chrome/browser/signin/identity_manager_factory.h"
 #include "chrome/browser/sync/sync_service_factory.h"
 #include "components/signin/public/identity_manager/identity_manager.h"
@@ -26,8 +26,8 @@ bool StopSyncIfActive(Profile* profile, const char* func_name) {
   }
 
   if (SyncServiceFactory::HasSyncService(profile)) {
-    syncer::BraveSyncServiceImpl* sync_service =
-        static_cast<syncer::BraveSyncServiceImpl*>(
+    syncer::CruxSyncServiceImpl* sync_service =
+        static_cast<syncer::CruxSyncServiceImpl*>(
             SyncServiceFactory::GetForProfile(profile));
     sync_service->StopAndClearWithShutdownReason();
   }

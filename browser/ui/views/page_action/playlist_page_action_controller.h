@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_PAGE_ACTION_PLAYLIST_PAGE_ACTION_CONTROLLER_H_
-#define BRAVE_BROWSER_UI_VIEWS_PAGE_ACTION_PLAYLIST_PAGE_ACTION_CONTROLLER_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_PAGE_ACTION_PLAYLIST_PAGE_ACTION_CONTROLLER_H_
+#define CRUX_BROWSER_UI_VIEWS_PAGE_ACTION_PLAYLIST_PAGE_ACTION_CONTROLLER_H_
 
 #include "base/callback_list.h"
 #include "base/memory/raw_ref.h"
 #include "base/scoped_observation.h"
-#include "brave/browser/ui/views/playlist/playlist_bubbles_controller.h"
-#include "brave/components/playlist/content/browser/playlist_tab_helper.h"
-#include "brave/components/playlist/content/browser/playlist_tab_helper_observer.h"
+#include "crux/browser/ui/views/playlist/playlist_bubbles_controller.h"
+#include "crux/components/playlist/content/browser/playlist_tab_helper.h"
+#include "crux/components/playlist/content/browser/playlist_tab_helper_observer.h"
 #include "chrome/browser/ui/page_action/page_action_controller.h"
 #include "components/prefs/pref_member.h"
 #include "components/tabs/public/tab_interface.h"
@@ -41,9 +41,9 @@ class PlaylistPageActionController
   void ExecuteAction();
 
   // Shows the Playlist bubble with an explicit bubble type. Used by
-  // ExecuteAction() (kInfer), by brave::ShowPlaylistBubble()
+  // ExecuteAction() (kInfer), by crux::ShowPlaylistBubble()
   // (IDC_SHOW_PLAYLIST_BUBBLE, e.g. a keyboard shortcut) and by
-  // BraveLocationBarView::ShowPlaylistBubble().
+  // CruxLocationBarView::ShowPlaylistBubble().
   void ShowBubble(playlist::PlaylistBubblesController::BubbleType type);
 
  private:
@@ -81,4 +81,4 @@ class PlaylistPageActionController
 
 }  // namespace page_actions
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_PAGE_ACTION_PLAYLIST_PAGE_ACTION_CONTROLLER_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_PAGE_ACTION_PLAYLIST_PAGE_ACTION_CONTROLLER_H_

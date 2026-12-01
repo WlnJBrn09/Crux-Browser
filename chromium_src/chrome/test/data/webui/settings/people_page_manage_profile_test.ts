@@ -16,7 +16,7 @@ import './people_page_manage_profile_test-chromium.js'
 
 import {webUIListenerCallback} from 'chrome://resources/js/cr.js'
 import {PromiseResolver} from 'chrome://resources/js/promise_resolver.js'
-import type {BrCustomProfileImageRowElement} from 'chrome://resources/brave/custom_profile_image_row.js'
+import type {BrCustomProfileImageRowElement} from 'chrome://resources/crux/custom_profile_image_row.js'
 import type {
   ManageProfileBrowserProxy,
   SettingsManageProfileElement,
@@ -33,7 +33,7 @@ import {
 import {microtasksFinished} from 'chrome://webui-test/test_util.js'
 import {TestBrowserProxy} from 'chrome://webui-test/test_browser_proxy.js'
 
-class BraveTestManageProfileBrowserProxy extends TestBrowserProxy implements
+class CruxTestManageProfileBrowserProxy extends TestBrowserProxy implements
     ManageProfileBrowserProxy {
   constructor() {
     super([
@@ -164,14 +164,14 @@ function selectFile(
   input.dispatchEvent(new Event('change'))
 }
 
-function braveManageProfileFeatureDisabledTests() {
+function cruxManageProfileFeatureDisabledTests() {
   let manageProfile: SettingsManageProfileElement
 
   setup(function() {
     document.body.replaceChildren()
     loadTimeData.overrideValues({profileShortcutsEnabled: false})
     ManageProfileBrowserProxyImpl.setInstance(
-      new BraveTestManageProfileBrowserProxy(),
+      new CruxTestManageProfileBrowserProxy(),
     )
     manageProfile = createManageProfileElement()
   })
@@ -186,8 +186,8 @@ function braveManageProfileFeatureDisabledTests() {
   })
 }
 
-function braveManageProfileFeatureEnabledTests() {
-  let browserProxy: BraveTestManageProfileBrowserProxy
+function cruxManageProfileFeatureEnabledTests() {
+  let browserProxy: CruxTestManageProfileBrowserProxy
   let createdUrls: string[]
   let manageProfile: SettingsManageProfileElement
   let originalCreateObjectUrl: typeof URL.createObjectURL
@@ -197,7 +197,7 @@ function braveManageProfileFeatureEnabledTests() {
     document.body.replaceChildren()
     loadTimeData.overrideValues({profileShortcutsEnabled: false})
 
-    browserProxy = new BraveTestManageProfileBrowserProxy()
+    browserProxy = new CruxTestManageProfileBrowserProxy()
     ManageProfileBrowserProxyImpl.setInstance(browserProxy)
 
     createdUrls = []
@@ -414,13 +414,13 @@ function braveManageProfileFeatureEnabledTests() {
 
 if (loadTimeData.getBoolean('customProfileImageEnabled')) {
   suite(
-    'BraveManageProfileFeatureEnabledTests',
-    braveManageProfileFeatureEnabledTests,
+    'CruxManageProfileFeatureEnabledTests',
+    cruxManageProfileFeatureEnabledTests,
   )
 } else {
   suite(
-    'BraveManageProfileFeatureDisabledTests',
-    braveManageProfileFeatureDisabledTests,
+    'CruxManageProfileFeatureDisabledTests',
+    cruxManageProfileFeatureDisabledTests,
   )
 }
 

@@ -27,7 +27,7 @@ enum PsstLogSource {
   kScript = 1,
 };
 
-// A PSST diagnostics timeline entry, shown on the brave://psst-internals.
+// A PSST diagnostics timeline entry, shown on the crux://psst-internals.
 // Entries live only in memory and are never persisted.
 struct PsstLogEntry {
   // Entry generation timestamp.
@@ -56,7 +56,7 @@ interface PsstLogSink {
       mojo_base.mojom.DictionaryValue? data);
 };
 
-// WebUI -> browser interface for brave://psst-internals.
+// WebUI -> browser interface for crux://psst-internals.
 interface PsstInternalsHandler {
   // Returns the entries currently buffered and subscribes `page` to later
   // additions.
@@ -67,7 +67,7 @@ interface PsstInternalsHandler {
   Clear();
 };
 
-// Browser -> WebUI interface for brave://psst-internals.
+// Browser -> WebUI interface for crux://psst-internals.
 interface PsstInternalsPage {
   OnEntriesAdded(array<PsstLogEntry> entries);
   OnCleared();

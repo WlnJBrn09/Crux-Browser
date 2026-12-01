@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/speedreader/reader_mode_toolbars.h"
+#include "crux/browser/ui/speedreader/reader_mode_toolbars.h"
 
 #include "base/check_deref.h"
-#include "brave/browser/ui/speedreader/speedreader_tab_helper.h"
-#include "brave/browser/ui/views/frame/split_view/brave_contents_container_view.h"
-#include "brave/browser/ui/views/speedreader/reader_mode_toolbar_view.h"
+#include "crux/browser/ui/speedreader/speedreader_tab_helper.h"
+#include "crux/browser/ui/views/frame/split_view/crux_contents_container_view.h"
+#include "crux/browser/ui/views/speedreader/reader_mode_toolbar_view.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
 #include "chrome/browser/ui/views/frame/browser_view.h"
@@ -41,14 +41,14 @@ void UpdateReaderModeToolbars(BrowserWindowInterface& browser) {
 
   MultiContentsView& multi_contents_view =
       CHECK_DEREF(browser_view->multi_contents_view());
-  BraveContentsContainerView::From(
+  CruxContentsContainerView::From(
       multi_contents_view.GetActiveContentsContainerView())
       ->reader_mode_toolbar()
       ->SetVisible(
           IsTabDistilled(browser.GetTabStripModel()->GetActiveWebContents()));
 
   // The inactive pane of a split view shows its toolbar too.
-  auto* inactive_container = BraveContentsContainerView::From(
+  auto* inactive_container = CruxContentsContainerView::From(
       multi_contents_view.GetInactiveContentsContainerView());
   inactive_container->reader_mode_toolbar()->SetVisible(
       IsTabDistilled(inactive_container->contents_view()->web_contents()));

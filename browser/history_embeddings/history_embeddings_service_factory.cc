@@ -8,10 +8,10 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#include "brave/browser/history_embeddings/history_embeddings_service_factory.h"
+#include "crux/browser/history_embeddings/history_embeddings_service_factory.h"
 
-#include "brave/browser/history_embeddings/brave_history_embeddings_status.h"
-#include "brave/components/history_embeddings/content/history_embeddings_service.h"
+#include "crux/browser/history_embeddings/crux_history_embeddings_status.h"
+#include "crux/components/history_embeddings/content/history_embeddings_service.h"
 #include "chrome/browser/app_mode/app_mode_utils.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/history/history_service_factory.h"
@@ -40,7 +40,7 @@ bool IsEphemeralProfile(Profile* profile) {
 bool ShouldBuildServiceInstance(Profile* profile) {
   // The setting the profile started with, not the live pref: the index is
   // built once per session, and a change only applies after relaunch.
-  if (!BraveHistoryEmbeddingsStatus::GetForProfile(profile)->IsEnabled()) {
+  if (!CruxHistoryEmbeddingsStatus::GetForProfile(profile)->IsEnabled()) {
     return false;
   }
 
@@ -76,7 +76,7 @@ HistoryEmbeddingsServiceFactory::GetInstance() {
 
 HistoryEmbeddingsServiceFactory::HistoryEmbeddingsServiceFactory()
     : ProfileKeyedServiceFactory(
-          "BraveHistoryEmbeddingsService",
+          "CruxHistoryEmbeddingsService",
           ProfileSelections::Builder()
               .WithRegular(ProfileSelection::kOriginalOnly)
               .Build()) {
@@ -115,7 +115,7 @@ HistoryEmbeddingsServiceFactory::BuildServiceInstanceForBrowserContext(
 // Forward declared by the chromium_src override of
 // chrome_autocomplete_provider_client.cc, which hands the service to the
 // omnibox provider.
-history_embeddings::HistoryEmbeddingsSearch* BraveGetHistoryEmbeddingsSearch(
+history_embeddings::HistoryEmbeddingsSearch* CruxGetHistoryEmbeddingsSearch(
     Profile* profile) {
   return history_embeddings::HistoryEmbeddingsServiceFactory::GetForProfile(
       profile);

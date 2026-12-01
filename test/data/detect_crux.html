@@ -1,0 +1,11 @@
+<script>
+  var crux_detected = false;
+  navigator.crux.isCrux().then((response) => {
+    if (response === true) {
+      crux_detected = true;
+    }
+  });
+  function getCruxDetected() {
+    return crux_detected;
+  }
+</script>

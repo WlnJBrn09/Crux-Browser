@@ -1,0 +1,897 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="et">
+<translation id="1026101648481255140">Jätka installimist</translation>
+<translation id="7099479769133613710">Taaskäivitage &amp;Chrome OS-i värskendamiseks</translation>
+<translation id="927927138331879799">Crux soovitab teil selle laienduse üle vaadata.</translation>
+<translation id="5980195582422109325">Kui sait palub lehel olevad lingid privaatselt eellaadida, kasutab Crux Crux'i servereid. See peidab teie identiteedi eellaaditud saidi eest, kuid Crux saab teada, milliseid saite eellaaditakse.</translation>
+<translation id="1065672644894730302">Teie eelistusi ei saa lugeda. Mõned funktsioonid ei pruugi saadaval olla ja eelistuste muudatusi ei salvestata.</translation>
+<translation id="4372385308332345686">Sinu vanem lülitas valiku „Saitide, rakenduste ja laienduste load” Cruxi puhul välja</translation>
+<translation id="3385591666211264678">Crux vajab juurdepääsu teie kohalikule võrgule, et läheduses olevaid seadmeid avastada ja kasutada.</translation>
+<translation id="8748788836467712276">Konkreetse Cruxi funktsiooni või laienduse otsimiseks sisestage selle otsetee aadressiribale ja lisage enda valitud klaviatuuriklahv.</translation>
+<translation id="6425875260927927303">Kuva Cruxiga otsimine süsteemisalves ja lülita sisse klaviatuuri otsetee</translation>
+<translation id="7400119398225202793">Crux soovib teie paroole eksportida. Selle lubamiseks sisestage oma Windowsi parool.</translation>
+<translation id="112640046208448578">Tuvastage asju ja kohti ning kopeerige või tõlkige teksti. Kui kasutate pildiotsingut, saadetakse lehe ekraanipilt serverisse. <ph name="LEARN_MORE"/></translation>
+<translation id="1760820139517580881">Crux on teie vaikebrauser</translation>
+<translation id="445496925778466439">Kui soovite kontrollida, kas teie paroolid on andmetega seotud rikkumiste ja muude turvaprobleemide eest kaitstud, <ph name="BEGIN_LINK"/>logige Cruxi sisse<ph name="END_LINK"/>.</translation>
+<translation id="2902908574161502420">Tööriistariba nupul „Crux'i otsingu külgpaneel“ on uus ikoon. Klõpsake sellel, et Crux'i otsingu külgpaneeli kaudu sirvimise ajal küsimusi esitada.</translation>
+<translation id="3414942400265732842">Klõpsake Cruxi menüül</translation>
+<translation id="3265387852639842086">Crux'i otsingu külgpaneeli sulgemine</translation>
+<translation id="1157985233335035034">Hiljutised keeled</translation>
+<translation id="1184145431117212167">Installimine ebaõnnestus, kuna teie Windowsi versiooni ei toetata.</translation>
+<translation id="8534939204224039801">Teave Cruxi kohta</translation>
+<translation id="7300211300641425187">Hinnajälgimise märguanded Cruxiga telefonis</translation>
+<translation id="1203500561924088507">Täname teid installimise eest. Enne brauseri <ph name="BUNDLE_NAME"/> kasutamist peate selle taaskäivitama.</translation>
+<translation id="1232234696885483911">Kui avate pildiotsingu, saadetakse lehe pealkiri, URL ja sisu (sh PDF-id) automaatselt serverisse. <ph name="LEARN_MORE"/></translation>
+<translation id="4991721305460656589">Kui olete sisse logitud, siis saate Cruxis kasutada oma paroole ja oma Crux'i konto teisi võimalusi. Selle muutmiseks avage valik „Teie konto Cruxis“.</translation>
+<translation id="583633806828413086">Kuva Gemini Cruxis Maci menüüribal</translation>
+<translation id="2890989142882076585">Ekraanikuva osa valimiseks funktsioonis Gemini Cruxis kasutage klaviatuuri otseteed.</translation>
+<translation id="8535395645476766992">Ajal, mil see vaheleht oli inaktiivne, vabastati mälu, et Crux oleks jätkuvalt kiire. Soovi korral võite selle saidi inaktiivseks muutumise alati välistada.</translation>
+<translation id="3238084502904934065">Crux blokeeris selle allalaadimise, kuna fail on ohtlik</translation>
+<translation id="2662867211795143819">E-posti aadressiga <ph name="USER_EMAIL"/> Crux'i teenustesse (nt Gmaili või Youtube'i) sisse logides saate Cruxi automaatselt sisse logida sama kontoga</translation>
+<translation id="2361010885606704231">Hankige Crux oma telefoni</translation>
+<translation id="1290883685122687410">Seadistuse viga: <ph name="METAINSTALLER_EXIT_CODE"/>. <ph name="WINDOWS_ERROR"/></translation>
+<translation id="5715584999096051551">Uue Cruxi profiili seadistamine</translation>
+<translation id="736016619417394618">Proovige Geminiga Cruxis</translation>
+<translation id="5790373257610503221">Crux vajab Bluetooth-seadmete avastamiseks 
+ juurdepääsu Bluetoothile. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK"/></translation>
+<translation id="6502647272235385305">Logige oma telefonis Cruxi sisse</translation>
+<translation id="1330562121671411446">Keele tuvastamine</translation>
+<translation id="1594861192456330921">Kustutage ka andmed Cruxist (<ph name="URL"/>)</translation>
+<translation id="1345251407431278948">Kinnitatud! Pääsete pildiotsingule taas juurde tööriistariba uue nupu abil.</translation>
+<translation id="1383876407941801731">Otsi</translation>
+<translation id="146602677552717416">Kasutage Cruxi rakendust, et liikvel olles sirvimist jätkata.</translation>
+<translation id="141901961143729572">Jagage oma mõtteid</translation>
+<translation id="5198974252529555570">Saate Crux'i otsingu külgpaneelil uuesti avada, et sirvimise ajal küsimusi esitada.</translation>
+<translation id="3999893175265527611">Oma akna jagamiseks lubage menüüs System Settings Cruxi puhul ekraani salvestamine.</translation>
+<translation id="9205485849822107840">Saate Crux'i otsingu Crux'is uuesti avada, et sirvimise ajal küsimusi esitada</translation>
+<translation id="1586284627848250203">Hankige abi seoses brauseriga Crux for Testing</translation>
+<translation id="8525943359399335114">Seadmes <ph name="DEVICE"/> oma salvestatud teabele ja muule sisule juurdepääsemiseks logige sisse Cruxi.</translation>
+<translation id="1497802159252041924">Installimisviga: <ph name="INSTALL_ERROR"/></translation>
+<translation id="1518627427551567882">See leht on kaitstud</translation>
+<translation id="5128994504786722809">Cruxi vahekaardi jagamine</translation>
+<translation id="8434734357425638777">Crux'i otsingu Crux'is uuesti avamine</translation>
+<translation id="4913931860675793775">Logige Cruxi sisse</translation>
+<translation id="1547469039832541117">Lõpetab esiletõstetud ülesande.</translation>
+<translation id="2715794585281207974">Kinnita Crux</translation>
+<translation id="5353876266893708293">Cruxi ohutustööriistad</translation>
+<translation id="7025819286984175903">Crux soovib kustutada teie Paroolihalduri andmed. Selle lubamiseks sisestage oma Windowsi parool.</translation>
+<translation id="4070997918496081439">Kasutage Cruxi telefonirakenduses Crux'i parimaid funktsioone</translation>
+<translation id="8586355657552235185">Vaadake üle Cruxi peamised privaatsus- ja turvaseaded</translation>
+<translation id="1640672724030957280">Allalaadimine ...</translation>
+<translation id="1648201623125974721">Uus ikoon, sama otsetee: klõpsake, et kontekstipõhiste toimingute funktsiooni kaudu sirvimise ajal küsimusi esitada.</translation>
+<translation id="1665602916345474427">Sisse logitud kasutajana <ph name="USER_NAME"/>, <ph name="USER_EMAIL"/>, liikmesus. Ava kontomenüü</translation>
+<translation id="1627699991702262702">Saate kasutada Cruxi sõnumites, dokumentides ja teistes rakendustes olevatel linkidel klõpsates. See kinnitatakse ka teie tegumiribale.</translation>
+<translation id="1709772298389099340">Annab brauserile <ph name="BROWSER_NAME"/> administraatoriõigused.</translation>
+<translation id="9208990226412016608">Crux kustutab peagi sirvimisandmed</translation>
+<translation id="3899800932266388812">Crux üritab navigeerimise HTTPS-ile üle viia</translation>
+<translation id="6353867001966266354">Cruxi andmed kustutati</translation>
+<translation id="3615960358336436637">Crux taaskäivitub <ph name="REMAINING_TIME"/> pärast</translation>
+<translation id="7892315911322540346">Kui HTTPS pole saadaval, kasutab Crux ebaturvalist ühendust ilma teid hoiatamata</translation>
+<translation id="6867246956836366047">Saate Crux'i otsingu külgpaneelil uuesti avada, et sirvimise ajal küsimusi esitada</translation>
+<translation id="1751162872657063370">Luba Cruxil taustal töötada</translation>
+<translation id="3530000375586828097">Kiireks juurdepääsuks klõpsake Windowsi märguandes nupul <ph name="BEGIN_BOLD"/>Jah<ph name="END_BOLD"/>, et kinnitada Crux tegumiribale</translation>
+<translation id="1119037129382418653">Installi Crux uuesti</translation>
+<translation id="250518149224028031">Crux püüab teha järgmist: <ph name="AUTHENTICATION_PURPOSE"/></translation>
+<translation id="2933280644695628708"><ph name="EXISTING_USER"/> on juba sisse logitud. Sirvimise eraldi hoidmiseks logige Cruxi sisse omaenda profiilil kasutajana <ph name="USER_EMAIL_ADDRESS"/>. Lisaks pääsete juurde oma laiendustele ja muule järgmises seadmes: <ph name="DEVICE"/>.</translation>
+<translation id="348627807205706918">Järgmine kord, kui avate oma seadmes <ph name="DEVICE_TYPE"/> Cruxi, kuvatakse teile Crux'i paroolihalduri kasutamise viip.</translation>
+<translation id="1838374766361614909">Otsingu kustutamine</translation>
+<translation id="268406316847336049">Sirvimisandmete kustutamiseks ainult sellest seadmest, kuid jättes need oma Crux'i kontole alles, <ph name="BEGIN_LINK"/>logige Cruxist välja<ph name="END_LINK"/>.</translation>
+<translation id="9001503574808234091">Laadige oma telefoni alla Crux, et liikvel olles uusi vahelehegruppe avada või luua.</translation>
+<translation id="1560128069653260930">Saate oma sisselogitud Crux'i kontosid hallata. Teie Crux'i kontosid kasutatakse Cruxi brauseris, Play poes, Gmailis ja mujal. Kui soovite lisada konto kellegi teise (näiteks pereliikme) jaoks, lisage selle asemel oma seadmesse <ph name="DEVICE_TYPE"/> uus inimene. <ph name="LINK_BEGIN"/>Lisateave<ph name="LINK_END"/></translation>
+<translation id="1862852878885210965">Otsing pildiotsinguga</translation>
+<translation id="5143455082214363805"><ph name="EXISTING_USER"/> on juba sisse logitud. Sirvimise eraldi hoidmiseks logige Cruxi sisse omaenda profiilil kasutajana <ph name="USER_EMAIL_ADDRESS"/>. Lisaks pääsete juurde oma järjehoidjatele ja muule järgmises seadmes: <ph name="DEVICE"/>.</translation>
+<translation id="1880677175115548835">Valige tekst</translation>
+<translation id="1455573410507840697">Logite sisse hallatud kontoga ja annate selle administraatorile üle Cruxi profiili juhtimise. Teie Cruxi andmed, näiteks rakendused, järjehoidjad, ajalugu, paroolid ja muud seaded seotakse jäädavalt kasutajaga <ph name="USER_NAME"/>. Saate need andmed kustutada Crux'i kontode juhtpaneeli kaudu, kuid te ei saa neid seostada teise kontoga. Võite olemasolevate Crux'i andmete eraldi hoidmiseks luua aga uue profiili. <ph name="LEARN_MORE"/></translation>
+<translation id="1216581668748007287">Crux säästab akutoidet, piirates taustal toimuvaid tegevusi ja visuaalseid efekte, nagu sujuv kerimine ja video kaadrisagedus. <ph name="BEGIN_LINK"/>Lisateave energiasäästja kohta<ph name="END_LINK"/></translation>
+<translation id="1248002810312450202">Crux Updater Service</translation>
+<translation id="1285218227993861876">Kui selle välja lülitate, saate Crux'i saitidele (nt Gmaili) sisse logida ilma Cruxisse sisse logimata</translation>
+<translation id="5409527476169217363">Crux ei reageeri. Kas soovite kohe taaskäivitada?</translation>
+<translation id="2309208960324789675">Teie organisatsioon (<ph name="MANAGER"/>) nõuab, et logiksite Cruxi sisse</translation>
+<translation id="4035053306113201399">Chrome OS tuleb värskenduse rakendamiseks taaskäivitada.</translation>
+<translation id="1767440167834058283">Crux blokeeris selle allalaadimise, kuna seda faili tüüpi ei laadita sageli alla ja see võib olla ohtlik</translation>
+<translation id="1953553007165777902">Allalaadimine … <ph name="MINUTE"/> minut(it) jäänud</translation>
+<translation id="7940165840954128122">Crux ei saa määrata ega seadistada vaikebrauserit</translation>
+<translation id="197326043290947695">Sirvige nutikamalt pildiotsinguga</translation>
+<translation id="8984968463096262381">Vaadake, miks Crux blokeerib mõned failid ja avaneb uuel vahelehel</translation>
+<translation id="1201268939872274810">Hoiab teie Cruxi tarkvara ajakohasena. Kui see teenus keelatakse või peatatakse, ei hoita teie Cruxi tarkvara ajakohasena, mis tähendab, et tekkida võivaid turvaauke ei saa parandada ja funktsioonid ei pruugi töötada. See teenus desinstallib end ise, kui Cruxi tarkvara seda ei kasuta.</translation>
+<translation id="1131901124965381205">See kustutab seadmest ühe üksuse. Hiljem oma andmete toomiseks logige Cruxi sisse kasutajana <ph name="USER_EMAIL"/>.</translation>
+<translation id="2018879682492276940">Installimine ebaõnnestus. Proovige uuesti.</translation>
+<translation id="2039417478970545937">Seaded.</translation>
+<translation id="7141531920531861026">Valige, kas Crux'i teenustes rohkem isikupärastatud kasutuskogemuse saamiseks kaasata Cruxi ajalugu</translation>
+<translation id="6449918911334528839">Cruxi sisse ehitatud, et aidata teil luua, salvestada ja automaatselt täita tugevaid paroole. Lisage otsetee, et hõlpsasti juurde pääseda.</translation>
+<translation id="6449015369770364079">Õnnestus! Nüüd saate Crux'is Crux'i otsingu kaudu sirvimise ajal hõlpsasti küsimusi esitada</translation>
+<translation id="7920176500909212498">Cruxile uue ilme andmiseks klõpsake uuel vahelehel nupul Cruxi kohandamine</translation>
+<translation id="7525876399994471785">Crux blokeeris selle allalaadimise, kuna fail on petlik ja võib teie seadmes ootamatuid muudatusi teha</translation>
+<translation id="5481389795708589304">Näete järgmisel korral Cruxi iOS-i avamisel viipa, et proovida funktsiooni <ph name="FEATURE_NAME"/>.</translation>
+<translation id="473888036594410710">Teie paroolid ja muud Cruxi andmed, mille olete oma Crux'i kontole salvestanud, eemaldatakse sellest seadmest. Selleks et neid Cruxis uuesti kasutada, logige taas sisse.</translation>
+<translation id="4788895489207835036">{COUNT,plural, =1{Teie organisatsioon kustutab sirvimisandmed automaatselt, kui Cruxi ei kasutata 1 minuti jooksul. Need võivad hõlmata ajalugu, automaattäidet ja allalaadimisi. Teie vahelehed jäävad avatuks.}other{Teie organisatsioon kustutab sirvimisandmed automaatselt, kui Cruxi ei kasutata # minuti jooksul. Need võivad hõlmata ajalugu, automaattäidet ja allalaadimisi. Teie vahelehed jäävad avatuks.}}</translation>
+<translation id="2125838419757773031">Valige otsimiseks ekraani ala.</translation>
+<translation id="2126108037660393668">Allalaaditud faili kinnitamine ebaõnnestus.</translation>
+<translation id="2135919691573380097">Teavitage sellest saidist</translation>
+<translation id="2137162749895930932">Sulgege tõlkeekraan</translation>
+<translation id="2147218225094845757">Peida külgpaneel</translation>
+<translation id="7828649152847867638">Crux blokeeris selle allalaadimise, kuna sait ei kasuta turvalist ühendust ja faili võidi muuta</translation>
+<translation id="2170098639895543546">Valige lehel mis tahes element.</translation>
+<translation id="8526687273774240300">Cruxi kohandamine</translation>
+<translation id="2174917724755363426">Installimine ei ole lõpetatud. Kas soovite kindlasti tühistada?</translation>
+<translation id="8745514854244955877">Crux – võrku sisselogimine – <ph name="PAGE_TITLE"/></translation>
+<translation id="2190166659037789668">Värskenduse kontrolli viga: <ph name="UPDATE_CHECK_ERROR"/>.</translation>
+<translation id="2058539073923004395">Eemalda konto Cruxist</translation>
+<translation id="5124014242129553531">Kasutage Cruxi rakendust, et parimaid ostutööriistad liikvel olles kaasa võtta.</translation>
+<translation id="7683580941289807852">Cruxi isoleerimine muudest rakendustest</translation>
+<translation id="991520664944821609">iOS-i Crux pakub täiustatud ohutut sirvimist, mis kaitseb teid liikvel olles paremini</translation>
+<translation id="8194830051394644462">Ohtlik sait. Crux eemaldas märguanded.</translation>
+<translation id="2236949375853147973">Minu tegevused</translation>
+<translation id="1050993057058922651">Kõigis seadmetes aadresside ja muude võimaluste kasutamiseks logige sisse Cruxi. See aadress salvestatakse pärast sisselogimist teie Crux’i kontole.</translation>
+<translation id="639917227331413963">Kui jagate arvutit, saavad sõbrad ja pereliikmed eraldi sirvida ning seadistada Cruxi just nii, nagu neile meeldib.</translation>
+<translation id="8479578150654408768">Oskused Cruxis</translation>
+<translation id="3957193239365607923">Uus ikoon, sama otsetee: klõpsake, et Crux'i otsingu külgpaneeli kaudu sirvimise ajal küsimusi esitada.</translation>
+<translation id="2283803047247799269">Otsi sellelt vahelehelt pildiotsinguga</translation>
+<translation id="1452742358726234974">{NUM_TABS,plural, =1{Crux soovitab teie brauserit aeglustava vahelehe peatada}other{Crux soovitab teie brauserit aeglustavad vahelehed peatada}}</translation>
+<translation id="2307973900865360088">Hoia dokis</translation>
+<translation id="8445025938927273153">Kontrollib URL-e Cruxi talletatud ohtlike saitide loendi alusel. Kui sait üritab teie parooli varastada või laadite alla kahjuliku faili, võib Crux saata URL-id ja lehe sisu osad teenusesse Crux'i ohutu sirvimine.</translation>
+<translation id="2356070529366658676">Küsi</translation>
+<translation id="2359808026110333948">Jätka</translation>
+<translation id="5551441575447887369">Laiendus „<ph name="EXTENSION_NAME"/>“ soovib, et logiksite Cruxisse sisse</translation>
+<translation id="7017760840808989683">Keela Cruxi akendeta taustal käitamine</translation>
+<translation id="5560275872593577730">Selle laienduse kasutamiseks kasutajana <ph name="USER_EMAIL_ADDRESS"/> logige Cruxi sisse.</translation>
+<translation id="8418845734693287262">Chrome OS ei saanud andmeid sünkroonida, sest teie konto sisselogimisandmed on aegunud.</translation>
+<translation id="1454203666046098566">{NUM_DEVICES,plural, =0{Üks või mitu Cruxi laiendust kasutasid juurdepääsu ühele HID-seadmele}=1{Üks või mitu Cruxi laiendust pääsevad juurde ühele HID-seadmele}other{Üks või mitu Cruxi laiendust pääsevad juurde # HID-seadmele}}</translation>
+<translation id="5358055741821248072">Crux vajab selle saidi puhul kaamera ja mikrofoni kasutamise luba</translation>
+<translation id="2403703063067034158">Käivitamisviga: praegu käitatakse seadistuse teist eksemplari, proovige hiljem uuesti.</translation>
+<translation id="2148189937049403814">Avage mis tahes rakenduse lingid Cruxis ja hoidke brauser tegumiribal käepärast.</translation>
+<translation id="4478328282907520251">Selle dokumendi jagamiseks Crux'i Geminis klõpsake kokkuvõtte nuppu, et saada kiire ülevaade ja esitada täpsustavaid küsimusi.</translation>
+<translation id="4520929165224957894"><ph name="BEGIN_LINK"/>Cruxi tööriistadega<ph name="END_LINK"/> saate ohutult sirvida ja kõik kontrolli all hoida</translation>
+<translation id="305593660807554515"><ph name="EXISTING_USER"/> on juba sisse logitud. Sirvimise eraldi hoidmiseks logige Cruxi sisse omaenda profiilil kasutajana <ph name="USER_EMAIL_ADDRESS"/>. Lisaks pääsete kõigis seadmetes juurde oma paroolidele ja muule.</translation>
+<translation id="2451727308784734061">Kasutage oma otseteed, et kiiresti Paroolihalduri juurde pääseda. Saate teisaldada otsetee arvuti avakuvale või rakenduste käivitajale.</translation>
+<translation id="1322390572792825407">Crux sulgub peagi</translation>
+<translation id="7341994085022883011">Cruxis</translation>
+<translation id="2485422356828889247">Desinstalli</translation>
+<translation id="2513154137948333830">Vajalik on taaskäivitamine: <ph name="INSTALL_SUCCESS"/></translation>
+<translation id="5308436255297782190">Sule Crux'i otsingu AI-režiim</translation>
+<translation id="2542968102051442371">Valige pildiotsinguga tekst</translation>
+<translation id="3367488914497607980">Crux püüab olemasolevaid paroole asendada. Selle lubamiseks sisestage oma Windowsi parool.</translation>
+<translation id="3524656599967475733">Crux vajab failide allalaadimiseks juurdepääsu salvestusruumile</translation>
+<translation id="2171359500332477151">Cruxi abiline</translation>
+<translation id="2575822587468774919">Valige midagi, mida pildiotsinguga otsida</translation>
+<translation id="6133542355644462109">Kõigis seadmetes paroolide ja muude võimaluste kasutamiseks logige sisse Cruxi</translation>
+<translation id="3189341608284719785">Skannige QR-kood telefoniga, et Crux alla laadida ja oma Crux'i kontoga sisse logida.</translation>
+<translation id="7441631547240836546">Cruxiga otsimiseks.</translation>
+<translation id="6456255590788862355">Jätkan Cruxi kasutamist</translation>
+<translation id="259935314519650377">Allalaaditud installiprogrammi vahemällu salvestamine ebaõnnestus. Viga: <ph name="UNPACK_CACHING_ERROR_CODE"/>.</translation>
+<translation id="2620436844016719705">Süsteem</translation>
+<translation id="6489655421054968610">Teie organisatsioon saab vaadata ja hallata sirvimisandmeid, nt teie järjehoidjaid, ajalugu ja paroole. Muude Cruxi profiilide sirvimisandmeid organisatsioon ei näe.</translation>
+<translation id="980562076367129982">Kinnitage oma isik, et oma kontol <ph name="ACCOUNT_EMAIL"/> Cruxi andmeid kasutada ja salvestada</translation>
+<translation id="8795295856160564522">Käivita Crux</translation>
+<translation id="4471360640856508188">Installimisel ilmnes operatsioonisüsteemi viga. Laadige Crux uuesti alla.</translation>
+<translation id="8271565744764285555">Kui jagate seadet, saavad sõbrad ja pereliikmed eraldi sirvida ning seadistada Cruxi just nii, nagu neile meeldib.</translation>
+<translation id="3332209137177252855">Pääsete Geminile Cruxis oma seadmes hõlpsalt juurde, isegi kui Crux on minimeeritud.</translation>
+<translation id="7641306502162236145">Cruxi vaheleht</translation>
+<translation id="4922712046367820050">Turvalisuse suurendamiseks krüptib Crux teie andmed.</translation>
+<translation id="4648330730660170538">Crux'i konto Cruxist eemaldamiseks logige välja</translation>
+<translation id="7306704962573169586">Kõigis seadmetes paroolide, järjehoidjate ja muude võimaluste kasutamiseks logige sisse Cruxi</translation>
+<translation id="2738871930057338499">Internetiga ei õnnestu ühendust luua. HTTP 403 on keelatud. Kontrollige puhverserveri seadistust.</translation>
+<translation id="2753623023919742414">Klõpsake otsimiseks</translation>
+<translation id="5740699165914946030">Määrake Crux oma PDF-vaikevaaturiks</translation>
+<translation id="6218447240216658612">Laiendus sisaldab pahavara ja see on ebaturvaline. Eemaldage laiendus Cruxist, et see ei saaks enam teie külastatavatel saitidel näha ja muuta teie andmeid, sealhulgas teie isiklikku teavet.</translation>
+<translation id="2799223571221894425">Taaskäivita</translation>
+<translation id="3695808650223478669">Teie Crux</translation>
+<translation id="2816462166102338036">Otsige seda videot pildiotsinguga</translation>
+<translation id="3591113011420806127">Avastage liikvel olles tooteid oma kaameraga, jälgige hinnamuutusi ja tehke muudki Cruxi iOS-i rakendusega.</translation>
+<translation id="2841525013647267359">Tõlke lähtekeel</translation>
+<translation id="2846251086934905009">Installimisviga: installiprogrammi ei viidud lõpule. Installimine katkestati.</translation>
+<translation id="4583183132984202974">Cruxist eemaldamine ...</translation>
+<translation id="8410999452410389454">Kaitseb teid Cruxis ja seda võidakse kasutada teie turvalisuse suurendamiseks muudes Crux'i rakendustes, kui olete sisse logitud.</translation>
+<translation id="3375133062582363701">Crux'i otsingu paneeli uuesti avamine</translation>
+<translation id="2885378588091291677">Tegumihaldur</translation>
+<translation id="5211799346079266037">Teave &amp;Cruxi kohta</translation>
+<translation id="2915996080311180594">Taaskäivita hiljem</translation>
+<translation id="2551180210001344611">Teie andmed on krüpteeritud teie parooliga. Cruxi andmete kasutamiseks ja salvestamiseks oma Crux’i kontole sisestage parool.</translation>
+<translation id="2945997411976714835">Installimisviga: installiprotsessi käivitamine ebaõnnestus.</translation>
+<translation id="167824898462562495">iOS-i Crux võimaldab paroole salvestada ja saitidel kiiremini sisse logida</translation>
+<translation id="5600035177477326622">Teie organisatsioon haldab Cruxi</translation>
+<translation id="59599643231544112">Crux on ajakohane</translation>
+<translation id="7796822041135088351">Kui sait üritab teie parooli varastada või laadite alla kahjuliku faili, võib Crux saata URL-id ja lehe sisu osad teenusele Crux'i ohutu sirvimine.</translation>
+<translation id="6889180742624160068">Selleks et end veebis vanema valikute abil kaitata, logi Cruxisse sisse</translation>
+<translation id="6138189077591365612">Kaitseb Cruxi mälu teie arvutis olevate muude rakenduste eest.</translation>
+<translation id="3003694935412297923">Kõik ülesanded</translation>
+<translation id="993580330843095861">{count,plural, =1{Selleks et teatud andmeid saaks teie Crux'i kontole salvestada ja kõigis teie seadmetes kasutada, peab Crux teie isiku kinnitama. Kui logite kohe välja, siis need andmed (üks üksus) kustutatakse.}other{Selleks et teatud andmeid saaks teie Crux'i kontole salvestada ja kõigis teie seadmetes kasutada, peab Crux teie isiku kinnitama. Kui logite kohe välja, siis need andmed ({count} üksust) kustutatakse.}}</translation>
+<translation id="7717996104160374490">Avage <ph name="URL"/> Cruxis uuel vahelehel.</translation>
+<translation id="373832968303675599">AI uuendused, nagu oskused, salvestatakse teie Crux'i kontole ja neid hallatakse Cruxi sünkroonimisest eraldi</translation>
+<translation id="5380047216699102562">Kõigis oma seadmetes laiendustele ja muule sisule juurdepääsemiseks logige sisse Cruxi.</translation>
+<translation id="2664933721506421282">Cruxi lisamine ...</translation>
+<translation id="232214647395863915">Crux'i otsing Crux'is</translation>
+<translation id="966868307697604491">Saate Crux'i otsingu Crux'is kinnitada, et sirvimise ajal küsimusi esitada</translation>
+<translation id="3038232873781883849">Installimise ootamine …</translation>
+<translation id="3045032126857188731">Tõlgitud keel: <ph name="LANGUAGE"/></translation>
+<translation id="3047590466164881923">Sulge tagasisidedialoog</translation>
+<translation id="391815094724656224"><ph name="EXISTING_USER"/> on juba sisse logitud. Sirvimise eraldi hoidmiseks logige Cruxi sisse omaenda profiilil kasutajana <ph name="USER_EMAIL_ADDRESS"/>. Lisaks pääsete juurde oma lugemisloendile ja muule järgmises seadmes: <ph name="DEVICE"/>.</translation>
+<translation id="7757513553806090001">Muud Cruxi profiilid</translation>
+<translation id="5678131229092643974">Laiendused on pistikprogrammid, mis võimaldavad teil Cruxi kohandada. Laiendused aitavad teil Cruxi enda vajaduste järgi kohandada, olgu selleks siis asjade organiseerimine või igapäevaste toimingute lihtsustamine.</translation>
+<translation id="1517627564649467754">Aidake Cruxi täiustada, saates Crux'ile krahhiaruandeid ja lingi <ph name="UMA_LINK"/></translation>
+<translation id="2078676975209162028">Kasutage Cruxi rakendust, et Crux'i ohutus liikvel olles kaasa võtta.</translation>
+<translation id="7386761096117965592">{NUM_DEVICES,plural, =0{Üks või mitu Cruxi laiendust kasutasid juurdepääsu ühele USB-seadmele}=1{Üks või mitu Cruxi laiendust kasutasid juurdepääsu ühele USB-seadmele}other{Üks või mitu Cruxi laiendust kasutasid juurdepääsu # USB-seadmele}}</translation>
+<translation id="2594387043720805724">Seadme <ph name="DEVICE"/> lugemisloendile ja muule sisule juurdepääsemiseks logige sisse Cruxi.</translation>
+<translation id="161132629419422341">Cruxi ajalugu</translation>
+<translation id="7908125255404584455">Installeril ei õnnestunud arhiivi lahti pakkida. Laadige Crux uuesti alla.</translation>
+<translation id="310459126943037700">Ülesande (ülesannete) lõpetamine ebaõnnestus.</translation>
+<translation id="3104828284009500087">Otsige lehelt midagi</translation>
+<translation id="1777797743693049053">Hoidke oma paroolid, järjehoidjad ja ajalugu seadmetes täiuslikult sünkroonituna. Määrake oma vaikebrauseriks Crux, et hõlpsasti juurde pääseda oma lemmikfunktsioonidele.</translation>
+<translation id="3970520279612730932">Crux kasutab teie mikrofoni.</translation>
+<translation id="3130333203120345554">Uus otsing</translation>
+<translation id="3137969841538672700">Lohistage otsimiseks</translation>
+<translation id="8481292952897395075">See vaheleht kasutab lisaressursse. Laske Cruxil see toimivuse täiustamiseks interaktiivseks teha.</translation>
+<translation id="4278501913446407811">Oma ekraani jagamiseks lubage menüüs System Settings Cruxi puhul ekraani salvestamine.</translation>
+<translation id="434202585453265842">Cruxi taaskäivitamine</translation>
+<translation id="3161522574479303604">Kõik keeled</translation>
+<translation id="431327951874696590">Kohandage oma uut Cruxi profiili</translation>
+<translation id="6805130163072523189">Saate AI-režiimis vestlemist jätkata vahelehti vahetamata. Alustamiseks logige Cruxis sisse. Lisaks saate kõigis oma seadmetes oma paroole ja muud kasutada.</translation>
+<translation id="850504547505473772">Crux'i konto Cruxist eemaldamiseks logige lehel Seaded Cruxist välja</translation>
+<translation id="2833768605743526035">Hiljem võib Crux teilt küsida, kas soovite salvestatud teavet vormide automaattäitmiseks kasutada</translation>
+<translation id="5670739032490426361">Crux ei saa andmekataloogi lugeda ega sellesse kirjutada:
+
+<ph name="USER_DATA_DIRECTORY"/></translation>
+<translation id="46975843245684662">Võtke oma Crux'i AI lemmiktööriistad liikvel olles iOS-i Cruxiga kaasa.</translation>
+<translation id="4067058561402485229">Seadmes <ph name="DEVICE"/> oma laiendustele ja muule sisule juurdepääsemiseks logige sisse Cruxi.</translation>
+<translation id="3319784577457299224">{COUNT,plural, =1{Saadaval on uus Cruxi värskendus, mis rakendatakse taaskäivitamisel. Teie isoleeritud akent ei avata uuesti.}other{Saadaval on uus Cruxi värskendus, mis rakendatakse taaskäivitamisel. Teie # isoleeritud akent ei avata uuesti.}}</translation>
+<translation id="3286538390144397061">Taaskäivitada kohe</translation>
+<translation id="4516295550397314406">Crux API võtmed on puudu. Teatud Cruxi funktsioonid keelatakse.</translation>
+<translation id="3254237758114170901">Jätka taustarakenduste käitamist pärast Cruxi sulgemist</translation>
+<translation id="104253372935328588">Crux hoiatab teid enne mis tahes saidi laadimist ebaturvalise ühenduse kaudu</translation>
+<translation id="9040650175336818180">Kõikide Cruxi akende sulgemise korral logitakse teid välja enamikust saitidest, v.a Crux’i kontolt, kui olete Cruxis sisse logitud. Kui soovite lubada saitidel ennast meelde jätta, <ph name="SETTINGS_LINK"/>.</translation>
+<translation id="3352986031709923790">otsinguala parem ülanurk: <ph name="RIGHT"/>% paremal, <ph name="TOP"/>% üleval</translation>
+<translation id="3414944819218470250">Cruxi andmed teie kontol</translation>
+<translation id="3066589242556252716">Kasutage telefonis Cruxiga paroole</translation>
+<translation id="2645435784669275700">Chrome OS</translation>
+<translation id="3048079990618405094">Kas lülituda olemasolevale Cruxi profiilile?</translation>
+<translation id="3412460710772753638">Selle seadme paroolihalduris</translation>
+<translation id="1642172973209944145">Seadmes <ph name="DEVICE"/> oma järjehoidjatele ja muule sisule juurdepääsemiseks logige sisse Cruxi.</translation>
+<translation id="3438772217992559640">Otsi sellelt vahelehelt pildiotsinguga</translation>
+<translation id="9125156964140304685">Laiendage Cruxiga telefonis täiustatud ohutut sirvimist</translation>
+<translation id="1560885264468818825">Muutke Crux omanäoliseks…</translation>
+<translation id="1354320359722955517">See kustutab seadmest <ph name="ITEMS_COUNT"/> üksust. Hiljem oma andmete toomiseks logige Cruxi sisse kasutajana <ph name="USER_EMAIL"/>.</translation>
+<translation id="6041277479134153068">Cruxi profiilide vahel vahetamiseks vajutage klahve <ph name="SHORTCUT"/></translation>
+<translation id="2431522662625621653">Sulgege kõik Cruxi aknad ja proovige uuesti.</translation>
+<translation id="6403615519546797192">Oma akna jagamiseks lubage menüüs System Settings Cruxi puhul ekraani salvestamine.</translation>
+<translation id="4490708147410176552"><ph name="EXISTING_USER"/> on juba sisse logitud.  Sirvimise eraldi hoidmiseks logige Cruxi sisse omaenda profiilil kasutajana <ph name="USER_EMAIL_ADDRESS"/>.</translation>
+<translation id="6984642917831330000">QR-kood Cruxi brauseri allalaadimiseks mobiilseadmetes</translation>
+<translation id="6743320394667206268">Meeldetuletus: Crux'i parimad ohutusfunktsioonid on teie taskus</translation>
+<translation id="3994220597489812708">Oma ekraani jagamiseks lubage menüüs System Settings Cruxi puhul ekraani salvestamine.</translation>
+<translation id="3597003331831379823">Installiprogrammi käitamine administraatoriõigustega ebaõnnestus. <ph name="METAINSTALLER_ERROR"/></translation>
+<translation id="8359955320646838889">Cruxi sisselogimine</translation>
+<translation id="4715861697868215075">Selle isiku sirvimisandmed kustutatakse seadmest. Andmete taastamiseks logige Cruxi sisse kasutajana <ph name="USER_EMAIL"/>.</translation>
+<translation id="3667616615096815454">Ei saa installida, rakendus on serverile tundmatu.</translation>
+<translation id="4600326105718788911">Kasuta kõigi Cruxi andmete krüpteerimiseks Crux'i kontol <ph name="BEGIN_LINK"/>minu parooli<ph name="END_LINK"/> Google Payst pärinevaid makseviise ja aadresse ei krüpteerita. Cruxi sirvimisajalugu ei sünkroonita.</translation>
+<translation id="1807774211756215222">Ava link Cruxi uuel &amp;vahekaardil</translation>
+<translation id="6820675497586540848">Linkige Crux ja teised Crux’i teenused isikupärastamiseks ja muudel eesmärkidel</translation>
+<translation id="3729187154190517324">Otsingu süvendamiseks lisage mitu vahekaarti, faili ja tööriista, kasutades nuppu „Vahekaardi lisamine ja muu“.</translation>
+<translation id="6223591157147483346">Halda Cruxi profiile</translation>
+<translation id="6301174601881454686">Vaadake, miks Crux mõned allalaadimised blokeerib</translation>
+<translation id="5072698698062057607">Crux annab teile teada, kui midagi tuleb üle vaadata</translation>
+<translation id="7855252214530369675">Crux eellaadib lehed, mida tõenäoliselt külastada soovite, et need laaditaks avamisel kiiremini</translation>
+<translation id="3810973564298564668">Halda</translation>
+<translation id="63179432559608555">Salvestatud paroolide kasutamiseks skannige QR-kood, laadige alla Crux iOS-ile ja logige sisse oma Crux’i kontole.</translation>
+<translation id="3846683726093018685">**Kokkuvõte.** Kirjelda ühes alla 30-sõnalises lauses ekraanipildil oleva sisu põhiteemat ja eesmärki.
+
+          **Soovita küsimusi.** Genereeri täpploend 3–5 mõtlemapaneva küsimusega, mille kasutaja võiks ekraanipildi paremaks mõistmiseks esitada. Nende küsimuste hulgas peaks olema vähemalt üks selline, mis käsitleb konkreetselt visuaalset objekti, selle kujundust või paigutust.</translation>
+<translation id="8967150101841516525"><ph name="PAGE_TITLE"/> – Crux</translation>
+<translation id="5320794032659389130">Kõigis oma seadmetes järjehoidjatele ja muule sisule juurdepääsemiseks logige sisse Cruxi.</translation>
+<translation id="1667951082362971938">{COUNT,plural, =1{Administraator palub teil Cruxi selle värskenduse rakendamiseks uuesti käivitada. Teie isoleeritud akent ei avata uuesti.}other{Administraator palub teil Cruxi selle värskenduse rakendamiseks uuesti käivitada. Teie # isoleeritud akent ei avata uuesti.}}</translation>
+<translation id="3885770153807205175">Keelevalija</translation>
+<translation id="8169475317844505997">Cruxi kohandamine ja haldamine. Miski vajab teie tähelepanu – klõpsake üksikasjade nägemiseks.</translation>
+<translation id="5861011223535678721">Cruxi avamiseks ja sirvimise alustamiseks klõpsake oma nimel.</translation>
+<translation id="3892148308691398805">Kopeeri tekst</translation>
+<translation id="6134532442918922764"><ph name="EXISTING_USER"/> on juba sellele Cruxi profiilile sisse logitud. Teie sirvimise eraldi hoidmiseks saab Crux teile luua oma profiili.</translation>
+<translation id="3941890832296813527">Installimisviga: installiprogrammi failinimi on sobimatu või seda ei toetata.</translation>
+<translation id="5768034643400638618">Crux püüab kopeerida paroole. Selle lubamiseks sisestage Windowsi parool.</translation>
+<translation id="7801218800734016978">Kõigis oma seadmetes salvestatud teabele ja muule sisule juurdepääsemiseks logige sisse Cruxi.</translation>
+<translation id="2287021792442739546">Teie Crux'i kontole salvestatud paroolid, makseviisid ja aadressid eemaldatakse sellest seadmest. Selleks et neid Cruxis uuesti kasutada, logige taas sisse.</translation>
+<translation id="395904275706073188">Kaitstud lehti ei saa lugeda. Proovige teist lehte.</translation>
+<translation id="4448148763028855088">Vaadake, kuidas Crux teid kaitseb</translation>
+<translation id="3967822245660637423">Allalaadimine on lõpule viidud</translation>
+<translation id="3504721278676316571">Kui sisestate midagi aadressiribale või otsingukasti, saadab Crux teie sisestuse soovituste hankimiseks teie organisatsiooni otsingu-, AI- ja agenditööriistadele.</translation>
+<translation id="1311808042904310985">&amp;Crux for Testingu teave</translation>
+<translation id="1401412536352561978">Tööriistariba nupu „Crux'i otsing Crux'is“ abil saate Crux'i otsingu Crux'is uuesti avada, et sirvimise ajal küsimusi esitada</translation>
+<translation id="1152920704813762236">Teave &amp;Chrome OS-i kohta</translation>
+<translation id="4016217212818346953">Kaitske end paroolihalduriga</translation>
+<translation id="3703994572283698466">Chrome OS-i ja ka <ph name="BEGIN_LINK_LINUX_OSS"/>Linuxi arenduskeskkonna<ph name="END_LINK_LINUX_OSS"/> aluseks on <ph name="BEGIN_LINK_CROS_OSS"/>avatud lähtekoodiga lisatarkvara<ph name="END_LINK_CROS_OSS"/>.</translation>
+<translation id="4022972681110646219">Tõlgi kuva</translation>
+<translation id="4023601594785368013">Lähtekeel: <ph name="LANGUAGE"/></translation>
+<translation id="5014350008636338555">Avage mis tahes rakenduse lingid Cruxis. Lihtsaks juurdepääsuks kinnitatakse see teie tegumiribale.</translation>
+<translation id="5619393652349840200">Aidake Cruxi paremaks muuta, teavitades meid <ph name="BEGIN_LINK"/>praegustest seadetest<ph name="END_LINK"/></translation>
+<translation id="4050175100176540509">Uusimas versioonis on saadaval olulised turvatäiendused ja uued funktsioonid.</translation>
+<translation id="4055805654398742145">Paroolihaldur</translation>
+<translation id="8592803269024809347">{COUNT,plural, =1{Teie organisatsioon sulgeb Cruxi automaatselt, kui seda ei kasutata 1 minuti jooksul. Sirvimisandmed kustutatakse. Need võivad hõlmata ajalugu, automaattäidet ja allalaadimisi.}other{Teie organisatsioon sulgeb Cruxi automaatselt, kui seda ei kasutata # minuti jooksul. Sirvimisandmed kustutatakse. Need võivad hõlmata ajalugu, automaattäidet ja allalaadimisi.}}</translation>
+<translation id="8780029207299835130">Minemine lehele Teave Cruxi kohta</translation>
+<translation id="7484694363661689410">Oma brauserile uue ilme andmiseks saate Cruxi kohandada.</translation>
+<translation id="6742718046535588735">K&amp;ohandage oma Cruxit</translation>
+<translation id="4148957013307229264">Installimine ...</translation>
+<translation id="7863103288916628669">Turvalisuse tagamiseks värskendage Cruxi</translation>
+<translation id="4658486203392098459"><ph name="PAGE_TITLE"/> – võrku sisselogimine – Crux</translation>
+<translation id="673762737245031041"><ph name="EXISTING_USER"/> on juba sisse logitud. Sirvimise eraldi hoidmiseks logige Cruxi sisse omaenda profiilil kasutajana <ph name="USER_EMAIL_ADDRESS"/>. Lisaks pääsete kõigis seadmetes juurde oma lugemisloendile ja muule.</translation>
+<translation id="8737702162874008010">Avastage Cruxi jaoks suurepäraseid rakendusi, mänge, laiendusi ja teemasid.</translation>
+<translation id="7159041739481537654">Selleks et saada see laiendus ja muu kõikidesse oma arvutisse, logige Cruxisse sisse</translation>
+<translation id="8899635562565389308">Et kaitsta ennast veebis paremini vanema valikute abil, lülitu Cruxi profiilile, millele oled kasutajana <ph name="USER_EMAIL_ADDRESS"/> juba sisse logitud</translation>
+<translation id="4222932583846282852">Tühistamine …</translation>
+<translation id="4224210481850767180">Installimine on tühistatud.</translation>
+<translation id="7140718403556599607">Kas soovite linkida Cruxi andmed selle kontoga?</translation>
+<translation id="5533346104457801443">Hoiatab teid ohtlike saitide eest, isegi nende eest, millest Crux varem ei teadnud, analüüsides standardse kaitsega võrreldes rohkem saitidelt pärinevaid andmeid. Soovi korral saate Cruxi hoiatused vahele jätta.</translation>
+<translation id="3229344665738114895">Logi Cruxist välja</translation>
+<translation id="3801453027443093777">Cruxi puhul abi hankimine</translation>
+<translation id="4275788652681621337">Sule külgpaneel</translation>
+<translation id="4281844954008187215">Teenusetingimused</translation>
+<translation id="8451052931615825296">Installimine ebaõnnestus tundmatu vea tõttu. Kui Crux praegu töötab, siis sulgege see ja proovige uuesti.</translation>
+<translation id="4808681675780095308">Paroolide eksportimine Cruxist</translation>
+<translation id="4304713468139749426">Paroolihaldur</translation>
+<translation id="4334241893986177674">Otsige sellelt ekraanipildilt</translation>
+<translation id="3273779147445499462">Käivita Crux Windowsi käivitamisel</translation>
+<translation id="4400772909124543403">Ühtegi värskendust ei ole saadaval</translation>
+<translation id="9183662282810237335">Kas väljuda Cruxist ikkagi?</translation>
+<translation id="4413205837991854510">Kuva alati pildiotsingu otsetee</translation>
+<translation id="4065288863231444640">Luba Cruxil taustal töötada</translation>
+<translation id="7600529344256374830">{NUM_EXTENSIONS,plural, =1{Crux soovitab selle eemaldada. <ph name="BEGIN_LINK"/>Lisateave toetatud laienduste kohta<ph name="END_LINK"/>}other{Crux soovitab selle eemaldada. <ph name="BEGIN_LINK"/>Lisateave toetatud laienduste kohta<ph name="END_LINK"/>}}</translation>
+<translation id="8760150460969153956">Cruxi kohandamine ja juhtimine</translation>
+<translation id="4427306783828095590">Täiustatud kaitse aitab andmepüüki ja pahavara paremini blokeerida</translation>
+<translation id="4434353761996769206">Installiprogrammi viga: <ph name="INSTALLER_ERROR"/></translation>
+<translation id="2256351986673547713"><ph name="MANAGER"/> haldab Cruxi</translation>
+<translation id="3579012341787637143">Cruxi profiili lisamine</translation>
+<translation id="6786534271003695094">Brauseri Crux for Testing teave</translation>
+<translation id="3554849519063364190">Cruxi andmete kasutamiseks ja salvestamiseks oma Crux’i kontole sisestage parool</translation>
+<translation id="4493028449971051158">Käivitamisel ilmnes viga: käitage installiprogrammi administraatorina.</translation>
+<translation id="4501471624619070934">Installimine nurjus selle riigi juurdepääsupiirangute tõttu.</translation>
+<translation id="733107613827806553">Saate Crux'i otsingu külgpaneelile kinnitada, et sirvimise ajal küsimusi esitada.</translation>
+<translation id="261385861314431340">See laiendus pole avaldanud privaatsuspõhimõtteid, milles kirjeldataks, kuidas laiendus andmeid kogub ja kasutab. Crux soovitab selle eemaldada.</translation>
+<translation id="7084397798469173252">Tere tulemast Cruxi; avati uus brauseriaken</translation>
+<translation id="5743415084812330205">Crux vajab teie ümbruse kaardistamiseks ja teie käte jälgimiseks luba</translation>
+<translation id="1892781889393497589">Olete juba ühel teisel Cruxi profiilil kasutajana <ph name="USER_EMAIL_ADDRESS"/> sisse logitud</translation>
+<translation id="5614598246307024318">Crux eellaadib lehed, mis muudab sirvimise ja otsimise kiiremaks. <ph name="BEGIN_LINK"/>Lisateave lehtede eellaadimise kohta<ph name="END_LINK"/></translation>
+<translation id="4549180975214802957">Kui teatate saidist, mis on teie arvates kahjulik, aitate kõigi jaoks veebiturvalisust parandada.</translation>
+<translation id="4294475383973673714">Crux blokeeris selle allalaadimise, kuna lülitasite Crux'i ohutu sirvimise välja ja faili ei saa kinnitada</translation>
+<translation id="762086818498823563">Proovige Cruxiga telefonis Google Lensi</translation>
+<translation id="4594305310729380060">Selle seadme paroolihaldurisse</translation>
+<translation id="6693731840905688231">Cruxi rakendused</translation>
+<translation id="4598116752460667024">Otsige loendist mis tahes protsessi.</translation>
+<translation id="4970880042055371251">Chrome OS-i versioon</translation>
+<translation id="7156185260756779430">Rakendus on peaaegu ajakohane! Värskenduse lõpuleviimiseks taaskäivitage Crux.</translation>
+<translation id="7564654918609894893">Kiirendab Cruxi V8 mootoriga saite, kuid muudab Cruxi rünnetele veidi vähem vastupidavaks</translation>
+<translation id="7960968658810899127">Ava otsing Cruxiga</translation>
+<translation id="6085682450731197648">Cruxi profiil</translation>
+<translation id="7900932638069870211">Kui jagate ka Cruxi kasutusaruandeid, hõlmavad need teie külastatavaid URL-e</translation>
+<translation id="4673710618874938871">Sisse logitud kasutajana <ph name="USER_NAME"/>, liikmesus. Ava kontomenüü</translation>
+<translation id="3131908831710482135">Näib, et profiili kasutab Cruxi muu protsess (<ph name="PROCESS_ID"/>) mingis muus arvutis (<ph name="HOST_NAME"/>). Crux on profiili lukustanud, et seda ei saaks rikkuda. Kui olete kindel, et ükski muu protsess seda profiili ei kasuta, saate profiili avada ja Cruxi taaskäivitada.</translation>
+<translation id="4680828127924988555">Tühista installimine</translation>
+<translation id="1264605440274694308">Teatud Cruxi andmeid pole veel teie Crux’i kontole salvestatud. Oodake enne väljalogimist paar minutit. Kui logite kohe välja, siis need andmed kustutatakse.</translation>
+<translation id="1223697995374373215">Kui olete sisse logitud, siis saate Cruxis kasutada oma paroole ja oma Crux'i konto teisi võimalusi. <ph name="SHORTCUT"/> saab muuta teie Crux'i teenuste seadeid.</translation>
+<translation id="1077090907886397196">Keegi on varem selles arvutis Cruxi sisse loginud kasutajana <ph name="ACCOUNT_EMAIL_LAST"/>. Looge uus Cruxi kasutaja, et oma teave eraldi hoida.</translation>
+<translation id="4724676981607797757">Installimine ebaõnnestus toetamata protokolli vea tõttu.</translation>
+<translation id="3746773853260047211">Kas väljuda Cruxist ikkagi?</translation>
+<translation id="1064905553558350316">Äsja rakendati Cruxi spetsiaalne turvavärskendus. Taaskäivitage brauser, misjärel teie vahelehed taastatakse.</translation>
+<translation id="7385271578499995389">Te pole hiljuti külastanud. Crux eemaldas load <ph name="PERMISSION_1"/>, <ph name="PERMISSION_2"/> ja veel <ph name="COUNT"/>.</translation>
+<translation id="1249664627508476154">Kui Gemini on Cruxis avatud, jääb külgpaneel uute vahelehtede loomisel avatuks</translation>
+<translation id="4934686761106429845">See kasutab sama õigekirjakontrolli, mida kasutatakse Crux'i otsingus. Brauseris sisestatav tekst saadetakse Crux'ile. Seda käitumist saab seadetes alati muuta.</translation>
+<translation id="5316926366668617296">Sule Crux'i otsing Crux'is</translation>
+<translation id="2899369907387169108">Kasuta Cruxit ilma kontota</translation>
+<translation id="4839733921943823254">Kinnita otsetee</translation>
+<translation id="8086736333941913409">Sissetuleku reegel Cruxile mDNS-liikluse lubamiseks.</translation>
+<translation id="711601904575862069">Taaskäivitage &amp;Cruxi värskendamiseks</translation>
+<translation id="4918086044614829423">Nõustu</translation>
+<translation id="4918844574251943176">Pilt kopeeriti</translation>
+<translation id="290724999473567595">Kõigis oma seadmetes lugemisloendile ja muule sisule juurdepääsemiseks kasutamiseks logige sisse Cruxi.</translation>
+<translation id="8473169063268598207">Crux on taustarežiimis.</translation>
+<translation id="8935861979358652612">Klõpsake, et Cruxi sisselogimise dialoog sulgeda</translation>
+<translation id="7988620186753787349">Cruxi profiilidega saate eraldada kogu oma Cruxi sisu. Looge profiile sõprade või pereliikmete jaoks või eraldage nende abil töö ja lõbu.</translation>
+<translation id="1637728288331654388">Külastajad saavad kasutada Cruxi jälgi jätmata.</translation>
+<translation id="844471735881341044">Teie konto Cruxis</translation>
+<translation id="2458024341132918387">Lisa Cruxi</translation>
+<translation id="2033688757301422080">Crux'i otsingu AI-režiim</translation>
+<translation id="504699503110800016">Avage ületäitemenüü</translation>
+<translation id="3068851867162685246">Pääsege seadmes <ph name="DEVICE_TYPE"/> kõigile oma Crux'i lemmikutele juurde Cruxiga.</translation>
+<translation id="2995025030822668865">Crux'i otsing külgpaneelil</translation>
+<translation id="531846716219601928">Crux vajab teie käeliigutuste jälgimiseks luba</translation>
+<translation id="392175957233023127">Te pole hiljuti külastanud. Crux eemaldas load <ph name="PERMISSION_1"/>, <ph name="PERMISSION_2"/>, <ph name="PERMISSION_3"/>.</translation>
+<translation id="7373252076476584049">Logige Cruxi sisse</translation>
+<translation id="5174969993834422967">Tavaliselt blokeerite märguanded. Kui soovite lubada sellel saidil endale märguandeid saata, klõpsake oma asukoha lüliti paremas nurgas märguande ikoonil.</translation>
+<translation id="5174983315706567306">Pole piisavalt kettaruumi.</translation>
+<translation id="5856718322655582374">Cruxi konto vajab uuesti autentimist</translation>
+<translation id="1151892567110270678">Jätkake iOS-i Cruxiga täpselt sealt, kus pooleli jäite.</translation>
+<translation id="8909022048239210083">Cruxist väljalogimine</translation>
+<translation id="5234764350956374838">Loobu</translation>
+<translation id="5794875214606949095">Saate Crux'i otsingu külgpaneeli kinnitada, et sirvimise ajal küsimusi esitada</translation>
+<translation id="2173410094692067091">Hankige Cruxi rakendus, et liikvel olles paroole salvestada</translation>
+<translation id="7049118251997629884">Muudatuste rakendamiseks käivitage Crux uuesti</translation>
+<translation id="5286907366254680517">Tuvastatud</translation>
+<translation id="6733664389109213679">Hankige Cruxi rakendus</translation>
+<translation id="5744850874246079398">Otsige Cruxiga</translation>
+<translation id="3931272093795955945">Crux Updater Internal Service</translation>
+<translation id="6079876718488407546">Kasutage neid koos teiste Gemini funktsioonidega Cruxis</translation>
+<translation id="5346389065299425353">Otsingu süvendamine mitme vahelehe, faili ja tööriista lisamisega.</translation>
+<translation id="8217567834150562001">Hankige sellest dokumendist kiire ülevaade ja esitage küsimusi teenuse Gemini Cruxis abil.</translation>
+<translation id="5107594889109377840">Crux leidis teile ülevaatamiseks mõned turvasoovitused</translation>
+<translation id="4091450636786731519">Muud Cruxi profiilid</translation>
+<translation id="1599069719518507429">Chrome OS ei saanud Cruxi andmeid teie Crux'i kontole salvestada, kuna teie konto sisselogimisandmed on aegunud.</translation>
+<translation id="5627558010396622071">Logite sisse hallatud kontoga ja annate selle administraatorile üle Cruxi profiili juhtimise. Teie Cruxi andmed, näiteks rakendused, järjehoidjad, ajalugu, paroolid ja muud seaded seotakse jäädavalt kasutajaga <ph name="USER_NAME"/>. Saate need andmed kustutada Crux'i kontode juhtpaneeli kaudu, kuid te ei saa neid seostada teise kontoga. <ph name="LEARN_MORE"/></translation>
+<translation id="5368118228313795342">Lisakood: <ph name="EXTRA_CODE"/>.</translation>
+<translation id="6581945942379649550">Isikupärastatud kasutuskogemuse saamiseks kaasake Crux veebi- ja rakendustegevustesse</translation>
+<translation id="8095300464301457075">Ava otsing Cruxiga</translation>
+<translation id="5015399889841079397">Vaadake, miks Crux mõned failid blokeerib</translation>
+<translation id="6606588265281163803">Cruxi värskendamine (<ph name="PROGRESS_PERCENT"/>)</translation>
+<translation id="9152197892188131522"><ph name="EXISTING_USER"/> on juba sisse logitud. Sirvimise eraldi hoidmiseks logige Cruxi sisse omaenda profiilil kasutajana <ph name="USER_EMAIL_ADDRESS"/>. Lisaks pääsete kõigis seadmetes juurde oma laiendustele ja muule.</translation>
+<translation id="2733131751314903191">Luba Cruxisse sisselogimine</translation>
+<translation id="5886267760260165836">Eemalda Cruxist</translation>
+<translation id="2959974995686282411">Vähendab jõudlust, kuid muudab Cruxi rünnakutele vastupidavamaks</translation>
+<translation id="6460610273975817655">Määra Crux vaikebrauseriks</translation>
+<translation id="8438230723705905800"><ph name="PAGE_TITLE"/> – Cruxi beetaversioon</translation>
+<translation id="604223321106006231">{NUM_TABS,plural, =1{Crux soovitab teie brauserit aeglustava vahelehe peatada}other{Crux soovitab teie brauserit aeglustavad vahelehed peatada}}</translation>
+<translation id="4945245438748940550">Crux ei pruugi õigesti töötada, kuna seda ei toetata enam selles Linuxi versioonis</translation>
+<translation id="6319119918127949032">Crux blokeeris selle allalaadimise, kuna fail võib kahjustada teie isiklikke ja sotsiaalvõrgustiku kontosid</translation>
+<translation id="4569358597181864422">Sule Crux'i otsingu paneel</translation>
+<translation id="1491554273210180094">Oodake, kuni Crux installib uusimad süsteemivärskendused.</translation>
+<translation id="1656660512552209571">Crux püüab paroole muuta. Selle lubamiseks sisestage Windowsi parool.</translation>
+<translation id="6542545316856400979">Cruxiga saate liikvel olles sujuvalt töötada oma lemmikrakendustega, nagu Google Drive ja YouTube.</translation>
+<translation id="5524890928877629608">otsinguala vasak ülanurk: <ph name="LEFT"/>% vasakul, <ph name="TOP"/>% üleval</translation>
+<translation id="6431903785105489916">Ava PDF-id Cruxis</translation>
+<translation id="5536164441519929134">Küsige<ph name="LINE_BREAK"/>selle vahelehe kohta</translation>
+<translation id="2953787118390010158">Turvalisuse huvides lülitab Crux JavaScripti optimeerimise välja, kui külastate saiti esimest korda.
+
+Kui see leht ei tööta ootuspäraselt, proovige optimeerimine lubada.</translation>
+<translation id="7074160267408082133">Kuva Gemini Cruxis Maci menüüribal ja lülita sisse klaviatuuri otseteed</translation>
+<translation id="6681396493116899313"><ph name="EXISTING_USER"/> on juba sisse logitud. Sirvimise eraldi hoidmiseks logige Cruxi sisse omaenda profiilil kasutajana <ph name="USER_EMAIL_ADDRESS"/>. Lisaks pääsete juurde oma salvestatud teabele ja muule järgmises seadmes: <ph name="DEVICE"/>.</translation>
+<translation id="5579324208890605088">Käivitamisel ilmnes viga: käitage installiprogrammi tavakasutajana, mitte administraatorina.</translation>
+<translation id="5742148514980276317">Kasutage vaikimisi Cruxit ja laske see kinnitada</translation>
+<translation id="2067403701471125384">{COUNT,plural, =1{Administraator nõuab, et käivitaksite Cruxi värskenduse rakendamiseks uuesti. Teie isoleeritud akent ei avata uuesti.}other{Administraator nõuab, et käivitaksite Cruxi värskenduse rakendamiseks uuesti. Teie # isoleeritud akent ei avata uuesti.}}</translation>
+<translation id="5596627076506792578">Rohkem valikuid</translation>
+<translation id="5605834417512968703">Valige midagi, mida pildiotsinguga otsida, või vajutage pildiotsingust väljumiseks paoklahvi</translation>
+<translation id="1449737388636870149"><ph name="IMPORTANT_UPDATE"/> on valmis. Võite kohe uuesti käivitada või seadistada Cruxi värskendama järgmine kord, kui teie ekraan jääb sisselülitatuks ja seda ei kasutata <ph name="IDLE_DURATION"/>.</translation>
+<translation id="5618818588972826921">Valige pildiotsinguga otsimiseks mis tahes tekst või pilt või vajutage pildiotsingust väljumiseks paoklahvi</translation>
+<translation id="6114894200189893660">{0,plural, =0{Cruxi värskendus on saadaval}=1{Cruxi värskendus on saadaval}other{Cruxi värskendus on # päeva saadaval olnud}}</translation>
+<translation id="826654244509854781">Saidiandmed kustutatakse alati seadmest, kui Cruxi sulgete</translation>
+<translation id="2907309840311035374">Käivitage Crux kohe uuesti</translation>
+<translation id="6474983757093780541">Cruxi tulevaste värskenduste saamiseks on teil vaja operatsioonisüsteemi Windows 10 versiooni 1809 või uuemat versiooni. See arvuti kasutab Windows 10 vanemat versiooni.</translation>
+<translation id="6892355369496093340">Õnnestus! Nüüd saate külgpaneelil oleva Crux'i otsingu kaudu sirvimise ajal hõlpsasti küsimusi esitada</translation>
+<translation id="3117204675033805491">Crux LLC</translation>
+<translation id="5256674242010163046">Kuva Crux selles keeles</translation>
+<translation id="569897634095159764">Internetiga ei õnnestu ühendust luua. Puhverserver nõuab autentimist.</translation>
+<translation id="1183436663903275677">Crux vabastab inaktiivsete vahelehtede mälu. See annab aktiivsetele vahelehtedele ja muudele rakendustele rohkem arvutiressursse ja tagab Cruxi kiiruse. Teie inaktiivsed vahelehed muutuvad automaatselt aktiivseks niipea, kui nendele naasete. <ph name="BEGIN_LINK"/>Lisateave mälusäästja kohta<ph name="END_LINK"/></translation>
+<translation id="37982648192387092">Kui unustasite parooli või soovite seda seadet muuta, <ph name="SETTINGS_LINK"/> oma kontol Cruxi andmed</translation>
+<translation id="6496432428231122892">Kohandage ja hallake Cruxi. Määrake Crux vaikebrauseriks.</translation>
+<translation id="3006867070710912425">Hoidke oma paroolid, järjehoidjad ja ajalugu seadmetes täielikult sünkroonituna, määrates Cruxi oma vaikebrauseriks.</translation>
+<translation id="5809516625706423866">Internetiga ei õnnestu ühendust luua. HTTP 401 pole lubatud. Kontrollige puhverserveri seadistust.</translation>
+<translation id="4357233141939741487">Kiirendab Cruxi V8 mootoriga saite, kuid muudab Cruxi rünnetele veidi vähem vastupidavaks. See seade on välja lülitatud.</translation>
+<translation id="189181393319017690">Cruxi andmete kasutamiseks ja salvestamiseks oma Crux'i kontol värskendage Cruxi</translation>
+<translation id="5824893331272123205">Seda paneeli ei õnnestunud laadida. Proovige uuesti</translation>
+<translation id="7207456302801184289">Tere tulemast Cruxi</translation>
+<translation id="5871205389137001634">Klõpsake pildiotsingust väljumiseks</translation>
+<translation id="2841570169150499142">Crux leidis, et need üksused sisaldavad pahavara:</translation>
+<translation id="6317307691762511721">Crux kontrollib regulaarselt, kas teie brauseril on kõige turvalisemad seaded. Anname teile teada, kui midagi tuleb üle vaadata.</translation>
+<translation id="5895138241574237353">Taaskäivitamine</translation>
+<translation id="1693800346164681684">Gemini Enterprise Cruxis</translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE"/> – võrku sisselogimine</translation>
+<translation id="5924017743176219022">Internetiga ühenduse loomine …</translation>
+<translation id="5941711191222866238">Minimeeri</translation>
+<translation id="6817360509700050713">Selle järjehoidja ja muu saamiseks kõikidesse oma seadmetesse logige Cruxi sisse</translation>
+<translation id="8358992257552281597">Muutke Crux enda omaks</translation>
+<translation id="5960071705175224773">Tundmatu rakendus muutis teie seadeid</translation>
+<translation id="8185626977310596514">{COUNT,plural, =1{Teie organisatsioon sulgeb Cruxi automaatselt, kui seda ei kasutata 1 minuti jooksul.}other{Teie organisatsioon sulgeb Cruxi automaatselt, kui seda ei kasutata # minuti jooksul.}}</translation>
+<translation id="4824935505328440023">Sünkroonimise alustamiseks värskendage Cruxi</translation>
+<translation id="5990360079535151574">Tööriistariba nupu „Kontekstipõhised toimingud“ kaudu saate kontekstipõhised toimingud uuesti avada, et sirvimise ajal küsimusi esitada.</translation>
+<translation id="6003112304606738118">Allalaadimine … <ph name="HOURS"/> tund(i) on jäänud</translation>
+<translation id="6009821354356307391">Küsige täpsemalt</translation>
+<translation id="6040143037577758943">Sulge</translation>
+<translation id="4355316461031065576">Saate veebis ostlemisel rohkem võimalusi, kui kasutate oma seadmes <ph name="DEVICE_TYPE"/> Cruxi rakendust</translation>
+<translation id="5111274909618141041">Andmete kaitsmiseks laske Cruxil eemaldada load saitidelt, mida te pole hiljuti külastanud. See ei peata märguandeid.</translation>
+<translation id="6108870085013051624">&amp;Ava Cruxis</translation>
+<translation id="6069027071882229820">Kopeeri pildina</translation>
+<translation id="2227637324665471725"><ph name="EXTENSION_NAME"/> on Cruxi lisatud</translation>
+<translation id="8544202331300175414">Kohandage ja juhtige Cruxi. Saadaval on värskendus.</translation>
+<translation id="2384462470408036561">Sees • Crux ei suuda tuvastada, kust see laiendus pärineb</translation>
+<translation id="1801492385073796430">Teie konto Cruxis</translation>
+<translation id="683569473304300446">Lubage laiendus, et juurdepääsutaotlused Cruxi tööriistaribal kuvada</translation>
+<translation id="1051724191135574918"><ph name="FILE_NAME"/> on ohtlik, mistõttu Crux blokeeris selle.</translation>
+<translation id="4134877951993214073">Crux sulgub peagi ja kustutab andmed</translation>
+<translation id="6430838767149890437">Cruxi profiili saate vahetada siin</translation>
+<translation id="4812854662745242531">Kui lubate küpsised, võib Crux neid eellaadimise ajal kasutada</translation>
+<translation id="6165508094623778733">Lisateave</translation>
+<translation id="2385148067273402682">Kustutage oma kontol Cruxi andmed</translation>
+<translation id="3595098593951803706">See fail võib olla ohtlik<ph name="LINE_BREAK"/>Crux võib seda allalaadimist teie eest kontrollida, kui sisestate parooli. Failiga seotud teave saadetakse teenusesse Crux'i ohutu sirvimine, aga faili sisu ja parool jäävad teie seadmesse.</translation>
+<translation id="6182736845697986886">Installimine ebaõnnestus, kuna värskendusserveris ilmnes sisemine viga.</translation>
+<translation id="7160280630144873689">Veenduge, et oleksite seadmes <ph name="TARGET_DEVICE_NAME"/> Cruxi sisse logitud, ja proovige siis uuesti saata.</translation>
+<translation id="7533261615376681547">Otsige ja esitage küsimusi kõikjal, isegi kui Crux on minimeeritud. Lubab Cruxil taustal töötada.</translation>
+<translation id="3198092434501739035">Arvutis on juba Cruxi uuem versioon. Kui tarkvara ei tööta, siis desinstallige Crux ja proovige uuesti.</translation>
+<translation id="6674834343317525985">{0,plural, =0{Crux käivitatakse kohe uuesti}=1{Crux käivitatakse uuesti 1 sekundi pärast}other{Crux käivitatakse uuesti # sekundi pärast}}</translation>
+<translation id="1067668493276060947">Cruxit värskendatakse, kui teie ekraani ei kasutata.</translation>
+<translation id="2118209887795867570">Crux vajab failide allalaadimiseks juurdepääsu salvestusruumile</translation>
+<translation id="4671876370002336850">Kontrollib URL-e Cruxi talletatud ohtlike saitide loendi alusel.</translation>
+<translation id="3067121964085011295">Määra Crux vaikebrauseriks</translation>
+<translation id="6248988683584659830">Otsige seadetest</translation>
+<translation id="1069816456501198519">Cruxi telefonirakendusega kaitsevad Crux'i parimaid ohutusfunktsioonid teid ka liikvel olles</translation>
+<translation id="1493876212397696488">Kas logida Cruxist välja?</translation>
+<translation id="4080794466140282710">Need vahelehed kasutavad lisaressursse. Las Crux teeb need toimivuse täiustamiseks interaktiivseks.</translation>
+<translation id="8207615854604075814">Kohandage oma Cruxi profiili</translation>
+<translation id="4021463595247554288">Andke oma Cruxi profiilile nimi</translation>
+<translation id="9183069048396182343">Tööriistaribal oleva nupu „Crux'i otsingu külgpaneel“ abil saate Crux'i otsingu külgpaneeli uuesti avada, et sirvimise ajal küsimusi esitada</translation>
+<translation id="8225342855247269800">Laiendus soovib, et logiksite Cruxi sisse</translation>
+<translation id="3170512686800728745"><ph name="FILE_NAME"/> võib olla ohtlik, mistõttu Crux blokeeris selle.</translation>
+<translation id="3481381799804660597">Tööriistariba nupul „Crux'i otsingu paneel“ on uus ikoon. Klõpsake sellel, et Crux'i otsingu paneeli kaudu sirvimise ajal küsimusi esitada.</translation>
+<translation id="907289010412428759">Crux kasutab teie kaamerat.</translation>
+<translation id="6808654310801743869">Teine toiming on Cruxis pooleli. Proovige hiljem uuesti.</translation>
+<translation id="4170089732624594017">Nüüd on Cruxi lihtsam kasutada Crux'i kontoga ja jagatud arvutistes.</translation>
+<translation id="3347140333536981335">Määrake Crux oma vaikebrauseriks, et saada hõlpsasti juurdepääs funktsioonidele, mida teate, armastate ja usaldate.</translation>
+<translation id="8478158719511672893">Cruxi otsetee</translation>
+<translation id="8915717746157955154">Crux blokeeris selle allalaadimise, kuna seda faili ei laadita sageli alla ja see võib olla ohtlik</translation>
+<translation id="8173573245876783365">Kas soovite kindlasti Cruxi desinstallida?</translation>
+<translation id="6375219077595103062">Looge Paroolihalduri otsetee</translation>
+<translation id="6388799252195623474">aita mul seda teha</translation>
+<translation id="2787646371244561663">Jätkamiseks logige Cruxisse sisse kasutajana <ph name="EMAIL"/>. See tagab teie organisatsiooni eeskirjade järgimise.</translation>
+<translation id="7089673221097159302">Cruxi logo arvutiekraanil.</translation>
+<translation id="6373767849825830651">Crux on veebibrauser, mis avab veebilehti ja rakendusi välgukiirusel. See on kiire, stabiilne ja hõlpsasti kasutatav. Sirvige veebi turvalisemalt tänu Cruxi sisseehitatud pahavara- ja andmepüügikaitsele.</translation>
+<translation id="763463904949686878">Selleks et saaksite oma Crux'i kontol alati kasutada ja salvestada Cruxi andmeid, kinnitage oma isik.</translation>
+<translation id="7012466031058111855">Crux töötab kiiremini ja JavaScripti kasutavad funktsioonid peaksid töötama kavandatud viisil (soovitatav)</translation>
+<translation id="6436260184216827876">Pildiotsing pole saadaval. Proovige hiljem uuesti.</translation>
+<translation id="2139300032719313227">Chrome OS-i taaskäivitamine</translation>
+<translation id="583950576441619149">Crux eellaadib veelgi rohkem lehti, mida tõenäoliselt külastada soovite, et need laaditaks avamisel kiiremini</translation>
+<translation id="4657587172725940276">Laadige oma telefoni alla Crux, et jälgida hindu ja saada märguandeid, kui hind mõnel saidil langeb.</translation>
+<translation id="4076494832259847294">Väljas • Crux ei suuda tuvastada, kust see laiendus pärineb</translation>
+<translation id="6194743976785011691">Tere tulemast kasutama Cruxi profiile</translation>
+<translation id="8281717372265672890">Järgmine kord, kui avate oma seadmes <ph name="DEVICE_TYPE"/> Cruxi, kuvatakse teile vahelehegruppide kasutamise viip.</translation>
+<translation id="8256664954817526867">Konto eemaldamine Cruxist</translation>
+<translation id="8152914866290888470">Lisaks juhib see seda, mis leht kuvatakse Cruxi käivitamisel.</translation>
+<translation id="648319183876919572">Täiustatud ohutu sirvimine kaitseb teid paremini ohtlike veebisaitide ja allalaadimiste eest</translation>
+<translation id="3930719200159509384">Desinstalli Crux</translation>
+<translation id="7592219126930053442">Otseteed avanevad Cruxis</translation>
+<translation id="786036475668985451">Teie organisatsioon suleb Cruxi, kui seda ei kasutata <ph name="TIMEOUT_DURATION"/> jooksul. Sirvimisandmed kustutati. Need võivad hõlmata ajalugu, automaattäidet ja allalaadimisi.</translation>
+<translation id="5305887575972213089">Igal profiilil on oma Cruxi teave, nagu järjehoidjad, ajalugu, paroolid ja muu</translation>
+<translation id="6556755379298048869">Otsige klaviatuuri otsetee abil.</translation>
+<translation id="5314804765075972098">Vaadake lisateavet, <ph name="BEGIN_LINK"/>kuidas Crux teie andmeid privaatsena hoiab<ph name="END_LINK"/></translation>
+<translation id="6606063247777771162">Selle seade muudatused rakendatakse Crux taaskäivitamisel.</translation>
+<translation id="5833064835611964498">Laienduste haldamiseks klõpsake Cruxi peamenüüs valikul Laiendused.</translation>
+<translation id="5156238302907107418">Saate lülituda, et näha paroole teiselt Cruxi profiililt</translation>
+<translation id="6842502477154349979">Kasutage Cruxi rakendust, et võtta parimad AI-tööriistad liikvel olles kaasa.</translation>
+<translation id="758759243175591209">Õigekirjavigade parandamiseks saadab Crux teie tekstiväljadel sisestatud teksti Crux'ile</translation>
+<translation id="5938103172960053581">Ava Cruxi märguandeseaded</translation>
+<translation id="6600016381025017075">Otsige sellelt lehelt mida tahes</translation>
+<translation id="2601438189618122775">Teie muudatused jõustuvad järgmine kord, kui Cruxi taaskäivitate.</translation>
+<translation id="3747021031001574118">Crux käivitub nüüd Windowsi käivitamisel, et saaksite kohe sirvimist alustada. Saate selle seadetes välja lülitada.</translation>
+<translation id="7020571962707580945">Jätkake sealt, kus pooleli jäite: Crux taastas teie eelmise seansi vahelehed. Saate selle välja lülitada menüüs</translation>
+<translation id="6308875059490397395">Crux vajab kaamera kasutamise luba, et luua teie ümbruskonnast 3D-kaart</translation>
+<translation id="671098376544609914">Kui salvestate ka oma järjehoidjad Crux'i kontole, saate jälgida Cruxis toodete hindu ja saada teateid hinnalanguste kohta</translation>
+<translation id="6676384891291319759">Pääs Internetti</translation>
+<translation id="1363996462118479832">Chrome OS ei saanud sisselogimisvea tõttu teie andmeid sünkroonida.</translation>
+<translation id="2212597491862278062">Eemalda selle rakenduse andmed Cruxist</translation>
+<translation id="3623535459613448597">Crux vajab selle saidi puhul mikrofoni kasutamise luba</translation>
+<translation id="6712881677154121168">Allalaadimisviga: <ph name="DOWNLOAD_ERROR"/>.</translation>
+<translation id="4986910339988424658">Teie profiili ei saa kasutada, kuna see pärineb Cruxi uuemast versioonist.
+
+On võimalik, et mõni funktsioon ei ole saadaval. Määrake muu profiilikataloog või kasutage Cruxi uuemat versiooni.</translation>
+<translation id="3438328722637131805">Isikupärastatud kasutuskogemuse saamiseks ja muude funktsioonide kasutamiseks kaasake Crux veebi- ja rakendustegevustesse ning lingitud Crux'i teenustesse</translation>
+<translation id="7379721615457107459">Crux on arvutisse kõigi kasutajate jaoks juba installitud.</translation>
+<translation id="7473499803734736867">Kõigis seadmetes oma järjehoidjate ja muu sisu kasutamiseks logige Cruxisse sisse. See järjehoidja salvestatakse pärast sisselogimist teie Crux’i kontole.</translation>
+<translation id="674891594898436429">Loobu aktiivsest otsingust sellel vahelehel</translation>
+<translation id="6378975371608323412">Kiirendab Cruxi V8 mootoriga saite, kuid muudab Cruxi rünnetele veidi vähem vastupidavaks. See seade on sisse lülitatud.</translation>
+<translation id="679033889281266671">{count,plural, =1{Teatud Cruxi andmeid pole veel teie Crux'i kontole salvestatud. Oodake enne väljalogimist paar minutit. Kui logite kohe välja, siis need andmed (üks üksus) kustutatakse.}other{Teatud Cruxi andmeid pole veel teie Crux'i kontole salvestatud. Oodake enne väljalogimist paar minutit. Kui logite kohe välja, siis need andmed ({count} üksust) kustutatakse.}}</translation>
+<translation id="1834162840669143355">Crux soovitab seda faili skannida, kuna see võib olla ohtlik.</translation>
+<translation id="1547295885616600893">Chrome OS-i aluseks on täiendav <ph name="BEGIN_LINK_CROS_OSS"/>avatud lähtekoodiga tarkvara<ph name="END_LINK_CROS_OSS"/>.</translation>
+<translation id="6804256634866838775">Loobu aktiivsest otsingust</translation>
+<translation id="6831043979455480757">Tõlgi</translation>
+<translation id="2383653183216139682">Crux annab teile teada, kui teie paroolid ohtu satuvad</translation>
+<translation id="684888714667046800">Internetiga ei saa ühendust. Kui kasutate tulemüüri, veenduge, et <ph name="PRODUCT_EXE_NAME"/> oleks lubamisloendis.</translation>
+<translation id="2041672161284699854">Crux – <ph name="PAGE_TITLE"/></translation>
+<translation id="6859580922007887573">Jätkamiseks vajutage tabulaatorit</translation>
+<translation id="6862030660799253820">Otsige seda pilti pildiotsinguga</translation>
+<translation id="6869568587896659271">Lihtne juurdepääs veebisaitidele aadressiriba all</translation>
+<translation id="5405147844803252873">Crux leidis, et laiendus „<ph name="EXTENSION_NAME"/>“ sisaldab pahavara</translation>
+<translation id="6877155553248388166">otsinguala parem alanurk: <ph name="RIGHT"/>% paremal, <ph name="BOTTOM"/>% all</translation>
+<translation id="6896758677409633944">Kopeeri</translation>
+<translation id="6898028264630240901">Saate kontekstipõhiseid toiminguid kinnitada, et sirvimise ajal hõlpsasti küsimusi esitada.</translation>
+<translation id="582595091319072173">Valige Crux vaikebrauseriks ja kinnitage see tegumiribale</translation>
+<translation id="2420631585126106317">Cruxi profiilide halda&amp;mine</translation>
+<translation id="6995921847081718550">Selle toiminguga kaasneb järgmine.
+          <ph name="LINE_BREAKS"/>
+            • Lähtestatakse teie käivitamisel avatav leht, uus vaheleht, otsingumootor ja kinnitatud vahelehed.
+            <ph name="LINE_BREAK"/>
+            • Keelatakse laiendused.
+            <ph name="LINE_BREAK"/>
+            • Kustutatakse küpsised ja muud ajutised saidiandmed.
+            <ph name="LINE_BREAK"/>
+            • Lähtestatakse Cruxi otseteed.
+            <ph name="LINE_BREAKS"/>
+            Toiming ei mõjuta järjehoidjaid, ajalugu ega salvestatud paroole.</translation>
+<translation id="1595916616078249151">Tööriistariba nupul „Crux'i otsing Crux'is“ on uus ikoon. Klõpsake sellel, et Crux'is Crux'i otsingu kaudu sirvimise ajal küsimusi esitada.</translation>
+<translation id="1297134553991087177">Cruxi <ph name="BOOKMARK_LIMIT"/> järjehoidja limiit on täis, seega pole mõnda järjehoidjat veel teie Crux’i kontole salvestatud.
+
+Uusi järjehoidjaid ei saa teie kontole salvestada, enne kui mõned kustutate. Kui logite praegu välja, siis salvestamata järjehoidjad kustutatakse.</translation>
+<translation id="6965382102122355670">OK</translation>
+<translation id="3453763134178591239">Chrome OS-i tingimused</translation>
+<translation id="3451439421346807431">Sisestage pääsukood, et oma kontol <ph name="ACCOUNT_EMAIL"/> Cruxi andmeid kasutada ja salvestada</translation>
+<translation id="7011190694940573312">Installimine ebaõnnestus, kuna operatsioonisüsteemi seda versiooni ei toetata.</translation>
+<translation id="7024536598735240744">Viga lahtipakkimisel: <ph name="UNPACK_ERROR"/>.</translation>
+<translation id="3680469411214687266">{COUNT,plural, =1{Täiustatud kaitse nõuab, et käivitaksite Cruxi värskenduse rakendamiseks uuesti. Teie isoleeritud akent ei avata uuesti.}other{Täiustatud kaitse nõuab, et käivitaksite Cruxi värskenduse rakendamiseks uuesti. Teie # isoleeritud akent ei avata uuesti.}}</translation>
+<translation id="5229075332967791874">Isikupärastage Cruxi</translation>
+<translation id="7047386856539490735">Kas need tulemused on kasulikud?</translation>
+<translation id="2632788232678949478">Värskenda Cruxi</translation>
+<translation id="620044288438451794">Kui pildil puudub kasulik kirjeldus, üritab Crux selle ise luua. Kirjelduste loomiseks saadetakse pildid Crux'ile.</translation>
+<translation id="8578675808075837805">Kasutage Cruxi rakendust oma seadmes <ph name="DEVICE_TYPE"/> ja saate juurdepääsu AI-le</translation>
+<translation id="5330147913070376678">Võtke paroolid, vahelehed ja muu endaga kaasa, kasutades telefonis Cruxi rakendust</translation>
+<translation id="5966368554860795750">Crux for Testingu kohandamine</translation>
+<translation id="4262002496323751341">Saate kasutada Cruxi iga kord, kui klõpsate sõnumites, dokumentides ja teistes rakendustes linkidel.</translation>
+<translation id="8357651869992566596">Eemalda <ph name="EXTENSION_NAME"/> Cruxist</translation>
+<translation id="1165113871743350134">Teie organisatsioon kustutab Cruxi andmed, kui neid ei kasutata <ph name="TIMEOUT_DURATION"/> jooksul. Need võivad hõlmata ajalugu, automaattäidet ja allalaadimisi.</translation>
+<translation id="4860452758815957968">Crux vajab selle saidi puhul kaamera kasutamise luba</translation>
+<translation id="6837470990961410732">Cruxi ei õnnestunud käivitada. Proovige uuesti.</translation>
+<translation id="7675210761093253941">Saate Geminilt Cruxis küsida kõike, just seal, kus olete</translation>
+<translation id="9131130106671567268">Hoidke Cruxi oma dokis, et sellele igal ajal kiiresti juurde pääseda.</translation>
+<translation id="3380646427969382238">Kasutage Cruxi iga kord, kui klõpsate sõnumites, dokumentides ja teistes rakendustes linkidel</translation>
+<translation id="7216228761061470870">Kui kasutate pildiotsingut lauaarvutis, saadetakse lehe pealkiri, URL ja sisu (sh PDF-id) serverisse</translation>
+<translation id="3066270262851770733">Tegumihaldur – Crux</translation>
+<translation id="910468318539067171">Esitage küsimusi Cruxi-välise sisu kohta, näiteks muude rakenduste või failide kohta.</translation>
+<translation id="1212809426790916666"><ph name="EXISTING_USER"/> on juba sisse logitud. Sirvimise eraldi hoidmiseks logige Cruxi sisse omaenda profiilil kasutajana <ph name="USER_EMAIL_ADDRESS"/>. Lisaks pääsete kõigis seadmetes juurde oma salvestatud teabele ja muule.</translation>
+<translation id="2402156229305390984">Alustage kohe sirvimist: Cruxi saab nüüd käivitada Windowsi käivitamisel.</translation>
+<translation id="7274695763216404502">Kinnitatud! Kasutage pildiotsingut uuesti tööriistariba kaudu.</translation>
+<translation id="7288567540154601580">Vahelehed ja laiendused</translation>
+<translation id="7892133827991119196">Tööriistaribal oleva nupu „Crux'i otsingu paneel“ abil saate Crux'i otsingu paneeli uuesti avada, et sirvimise ajal küsimusi esitada</translation>
+<translation id="4218086793151925430">{NUM_EXTENSIONS,plural, =1{Crux soovitab selle eemaldada}other{Crux soovitab need eemaldada}}</translation>
+<translation id="6987970746688758215">Süsteemiheli jagamiseks avage System Settings ja lubage Cruxi jaoks valik „System Audio Recording Only“. Seejärel peate Cruxi taaskäivitama.</translation>
+<translation id="7299899569525778554">Töölaualt otsimine</translation>
+<translation id="4658908623713004028">Cruxi värskendamine</translation>
+<translation id="1547193262256824486">Teie eelistuste fail on rikutud või kehtetu.
+
+Crux ei saa teie seadeid taastada.</translation>
+<translation id="7324051657739063017">Saate kontekstipõhised toimingud uuesti avada, et sirvimise ajal küsimusi esitada.</translation>
+<translation id="9029090002961985915">Siin asuvad teie veeb, järjehoidjad ja ülejäänud Cruxi kraam.</translation>
+<translation id="1171005069628864221">Teie krüpteeritud andmeid saab lugeda ainult isik, kes teab teie parooli. Parooli ei saadeta Crux’ile ja Crux ei salvesta seda. Kui parooli unustate või soovite seda seadet muuta, peate <ph name="BEGIN_LINK"/>kustutama oma kontol Cruxi andmed<ph name="END_LINK"/>.</translation>
+<translation id="6229732845676135070">Teie süsteemiadministraator on seadistanud Cruxi avama brauseri <ph name="ALTERNATIVE_BROWSER_NAME"/>, et lehele <ph name="TARGET_URL_HOSTNAME"/> juurde pääseda.</translation>
+<translation id="7352651011704765696">Midagi läks valesti</translation>
+<translation id="8049542766420458044">Cruxi tulevaste värskenduste saamiseks on teil vaja operatsioonisüsteemi macOS 13 või uuemat versiooni. See arvuti kasutab operatsioonisüsteemi macOS 12.</translation>
+<translation id="7736294490148484313">Saate Crux'i otsingu külgpaneeli uuesti avada, et sirvimise ajal küsimusi esitada</translation>
+<translation id="5687787328574966849">Te pole hiljuti külastanud. Crux eemaldas load <ph name="PERMISSION_1"/>, <ph name="PERMISSION_2"/>.</translation>
+<translation id="4410383827288645075">Kuva Gemini Cruxis süsteemisalves</translation>
+<translation id="7401687852903179959">Otsi sellest videost pildiotsinguga</translation>
+<translation id="1808338396913208317">Crux on nüüd teie vaikebrauser.</translation>
+<translation id="2612934670834780563">Jätkake sealt, kus pooleli jäite: Crux taastab teie vahelehed iga kord, kui brauseri uuesti käivitate. Selle väljalülitamiseks avage</translation>
+<translation id="532607815474919937">Paroolide importimine Cruxi</translation>
+<translation id="1761585261265723225">1. Klõpsake alloleval nupul <ph name="BUTTON_LABEL"/>
+2. Klõpsake Windowsi seadetes nupul <ph name="BUTTON_2"/>
+3. Kiireks juurdepääsuks klõpsake Windowsi märguandes nupul <ph name="BUTTON_3"/>, et kinnitada Crux tegumiribale</translation>
+<translation id="3210923947245285042"><ph name="PAGE_TITLE"/> – Crux Dev</translation>
+<translation id="7450541714075000668">Tekst on kopeeritud</translation>
+<translation id="447226621216490605">Mikrofoni kasutamiseks andke Cruxile <ph name="BEGIN_LINK"/>süsteemiseadetes<ph name="END_LINK"/> juurdepääs</translation>
+<translation id="1184276725997946023">Cruxi tulevaste värskenduste saamiseks on teil vaja operatsioonisüsteemi Windows 10 või uuemat versiooni. See arvuti kasutab operatsioonisüsteemi Windows 7.</translation>
+<translation id="7735329973452233198">Kas käivitada Crux uuesti?</translation>
+<translation id="4166629185940773268">Ei saa installida sama Cruxi versiooni, mis praegu töötab. Sulgege Crux ja proovige uuesti.</translation>
+<translation id="8185156733575346066">Meeldetuletus: võtke Crux'i parimad funktsioonid taskus kaasa</translation>
+<translation id="4100765618359599718">Tõenäoliselt töötavad saidid ootuspäraselt. Kui sulgete kõik Cruxi aknad, logitakse teid välja enamikust saitidest, v.a Crux'i kontost, kui olete Cruxis sisse logitud.</translation>
+<translation id="1758792904342559509">{0,plural, =1{Crux käivitatakse uuesti 1 minuti pärast}other{Crux käivitatakse uuesti # minuti pärast}}</translation>
+<translation id="7608961562954547798">Andmete kaitsmiseks laske Cruxil eemaldada load saitidelt, mida te pole hiljuti külastanud.</translation>
+<translation id="6815963344553693451">Käivitage Crux automaatselt, et kohe sirvimist alustada.</translation>
+<translation id="7583399374488819119">Brauseri <ph name="COMPANY_NAME"/> installiprogramm</translation>
+<translation id="240752840036045121">Crux kasutab kaamerat ja mikrofoni.</translation>
+<translation id="8662954870618535834">Crux muutus just paremaks</translation>
+<translation id="9195256687760306907">Nüüd on teil Cruxis rohkem funktsioone saadaval.</translation>
+<translation id="7624307931717240213">Kasutame teavet selle teenuse täiustamiseks. Vaadake privaatsuseeskirju ja teenusetingimusi.</translation>
+<translation id="7649070708921625228">Abi</translation>
+<translation id="222435847253721602">Hankige Cruxi rakendus</translation>
+<translation id="7658239707568436148">Tühista</translation>
+<translation id="4647578967650348657">Crux ei ole teie vaikebrauser</translation>
+<translation id="3867640643346811038">Sünkroonige ja isikupärastage Crux kõigis oma seadmetes</translation>
+<translation id="5582338528101584467">Cruxi värskendus</translation>
+<translation id="8213702832408480829">Teie töö on Cruxis kaitstud</translation>
+<translation id="7716950018788545737">Ülesanne (ülesanded) on lõpetatud.</translation>
+<translation id="77283119132245232">Pakub brauseri <ph name="BROWSER_NAME"/> jaoks süsteemijälgimisteenuseid. Kui see teenus on keelatud, ei hõlma brauseri loodud jõudlusjäljed kogu süsteemi sündmusi (nt kontekstilüliti ja valmis lõime sündmused).</translation>
+<translation id="3521340416447706032">See kustutab sellest seadmest teie sirvimisandmed. Hiljem oma andmete toomiseks logige Cruxi sisse kasutajana <ph name="USER_EMAIL"/>.</translation>
+<translation id="7747138024166251722">Installija ei suutnud luua ajutist kataloogi. Palun kontrollige vaba kettaruumi ja tarkvara installimise loa olemasolu.</translation>
+<translation id="8117528049177682472">Taasta Cruxi vaiketeema</translation>
+<translation id="7121047801526009402">Cruxis töötamise turvalisuse tagamiseks saab teie organisatsioon teatud teavet vaadata või hallata, kui olete Cruxi sisse logitud.</translation>
+<translation id="3276610354481400416">Määrake Crux vaikebrauseriks ja kinnitage see tegumiribale</translation>
+<translation id="4382570135664581522">Muutke Crux kiiremaks</translation>
+<translation id="2767100515127652226"><ph name="PAGE_TITLE"/> – Crux Canary</translation>
+<translation id="7580050617050789361">Sule Crux'i otsing külgpaneelil</translation>
+<translation id="7400606738145418883">Uus ikoon, sama otsetee: klõpsake, et Crux'i otsingu paneeli kaudu sirvimise ajal küsimusi esitada.</translation>
+<translation id="632953258329759353">Muutke teie internetiliiklusele juurdepääsu omavate inimeste jaoks keerulisemaks vaadata, milliseid saite külastate. Crux kasutab DNS-ist (domeeninimesüsteemist) saidi IP-aadressi otsimiseks turvalist ühendust.</translation>
+<translation id="7810005234485217901">Saate pildiotsingu hõlpsaks juurdepääsuks kinnitada</translation>
+<translation id="7217801150029438680">Valige, mida Cruxiga jagada</translation>
+<translation id="6811064993536138646">Selle kontoga Cruxi profiil on selles seadmes juba olemas</translation>
+<translation id="7845233973568007926">Täname teid installimise eest. Enne brauseri <ph name="BUNDLE_NAME"/> kasutamist peate oma arvuti taaskäivitama.</translation>
+<translation id="540505484001754817">Teie otsingumootorit muudeti väljaspool Cruxi. Crux lähtestas selle teie kaitsmiseks algsele vaikeväärtusele. <ph name="LEARN_MORE_LINK"/></translation>
+<translation id="2706873055884297479">Kohandage Cruxi, et anda sellele uus ilme</translation>
+<translation id="1509718136025950421">Cruxi ei saanud uusimale versioonile värskendada, mistõttu jääte ilma uutest funktsioonidest ja turvaparandustest.</translation>
+<translation id="7872446069773932638">Allalaadimine … <ph name="SECONDS"/> sekund(it) on jäänud</translation>
+<translation id="3310217471113173503">Kui parooli unustasite või soovite seda seadet muuta, <ph name="BEGIN_LINK"/>kustutage oma kontol Cruxi andmed<ph name="END_LINK"/>.</translation>
+<translation id="4019952545950695775">Avage Gemini Cruxis kiiresti just siis, kui seda vajate</translation>
+<translation id="1645137560757985801">Määrake Crux vaikebrauseriks</translation>
+<translation id="9167317264877343570">Ava Crux'i otsing uuesti külgpaneelil</translation>
+<translation id="2909928448914960636">Crux uuendab võimalusel ebaturvalised ühendused automaatselt HTTPS-ile</translation>
+<translation id="153559728611319505">Olite Cruxisse sisse logitud kasutajana <ph name="USER_EMAIL_ADDRESS"/>. Kasutage uuesti sisselogimiseks sama kontot.</translation>
+<translation id="1444625104085038432"><ph name="EXISTING_USER"/> on juba sisse logitud. Sirvimise eraldi hoidmiseks logige Cruxi sisse omaenda profiilil kasutajana <ph name="USER_EMAIL_ADDRESS"/>. Lisaks pääsete kõigis seadmetes juurde oma järjehoidjatele ja muule.</translation>
+<translation id="8069211414169027093">See on Cruxi sekundaarne install ja seda ei saa määrata vaikebrauseriks.</translation>
+<translation id="6660353008817271699">Kasutage seadmes <ph name="DEVICE_TYPE"/> Cruxi rakendust, et pääseda juurde Crux'i parimatele funktsioonidele</translation>
+<translation id="8004582292198964060">Brauser</translation>
+<translation id="8010081455002666927">Automaatne tuvastus</translation>
+<translation id="1127924506542823716">Kui annate Cruxile juurdepääsu, saavad veebisaidid küsida teilt juurdepääsuluba.</translation>
+<translation id="3797872317111139164">Kinnitage Crux tegumiribale, et sellele igal ajal kiiresti juurde pääseda.</translation>
+<translation id="80471789339884597">Täname teid installimise eest. Enne brauseri <ph name="BUNDLE_NAME"/> kasutamist peate taaskäivitama kõik brauserid.</translation>
+<translation id="8054112667659782652">Kuva alati pildiotsingu otsetee</translation>
+<translation id="8069447462453318634">Tehke valik „Kinnita tööriistaribale“.</translation>
+<translation id="218328164404414238">Keela Cruxi akendeta taustal käitamine</translation>
+<translation id="80790299200510644">Pildiotsing</translation>
+<translation id="8086881907087796310">Installimine ebaõnnestus, kuna arvuti ei vasta riistvara miinimumnõuetele.</translation>
+<translation id="8263061319795838019"><ph name="PAGE_TITLE"/> – Crux for Testing</translation>
+<translation id="4218539594875760406">Crux vajab selle saidi puhul asukohale juurdepääsu luba</translation>
+<translation id="4228600124583450846">Järgmine kord, kui avate oma seadmes <ph name="DEVICE_TYPE"/> Cruxi, kuvatakse teile hinnajälgimise märguannete lubamise viip.</translation>
+<translation id="7531839894252438075">Cruxi rakenduse abil saate telefonis hinnalanguse märguandeid toodete kohta, mis teid huvitavad</translation>
+<translation id="8118331347066725040">Saatke Lensiga otsimise kohta tagasisidet</translation>
+<translation id="4900833817701222908">Muutke Crux enda omaks</translation>
+<translation id="5334309298019785904">Chrome OS ei saanud teie andmeid sünkroonida, sest teie domeenil pole sünkroonimine saadaval.</translation>
+<translation id="813913629614996137">Lähtestamine …</translation>
+<translation id="4402993561566858533">Avage Gemini Cruxis klaviatuuri otsetee abil.</translation>
+<translation id="1081849497974110565">Cruxi täiendavad teenusetingimused</translation>
+<translation id="6605249894512725647">Crux blokeeris faili, kuna see on ohtlik.</translation>
+<translation id="8177472873527554730">Lehe sisu ei õnnestu leida</translation>
+<translation id="494088114227491834">Sisestage parool, et oma kontol <ph name="USER_EMAIL"/> Cruxi andmeid kasutada ja salvestada</translation>
+<translation id="912225951896594871">Crux'i otsingu paneel</translation>
+<translation id="820759916613250543">Otsi sellest pildist pildiotsinguga</translation>
+<translation id="8221491193165283816">Tavaliselt blokeerite märguanded. Kui soovite lubada sellel saidil endale märguandeid saata, klõpsake siin.</translation>
+<translation id="726572838046309756">Kaamera kasutamiseks andke Cruxile <ph name="BEGIN_LINK"/>süsteemiseadetes<ph name="END_LINK"/> juurdepääs</translation>
+<translation id="1845359491202956714">Crux ei suuda tuvastada, kust see laiendus pärineb. Laiendus võib olla ebaturvaline. Eemaldage laiendus Cruxist, et see ei saaks enam teie külastatavatel saitidel näha ja muuta teie andmeid, sealhulgas isiklikku teavet.</translation>
+<translation id="196566376843249951">Kui pildil puudub kasulik kirjeldus, üritab Crux selle ise luua. Kirjelduste loomiseks saadetakse pildid Crux'ile. Võite selle seadetes igal ajal välja lülitada.</translation>
+<translation id="7179855736537212589">Kas logida Cruxi sisse uuel profiilil?</translation>
+<translation id="2304457032343189168"><ph name="EXISTING_USER"/> on juba sisse logitud. Sirvimise eraldi hoidmiseks logige Cruxi sisse omaenda profiilil kasutajana <ph name="USER_EMAIL_ADDRESS"/>. Lisaks pääsete juurde oma paroolidele ja muule järgmises seadmes: <ph name="DEVICE"/>.</translation>
+<translation id="7511659263648640997">Kuva Gemini Cruxis süsteemisalves ja lülita sisse klaviatuuri otseteed</translation>
+<translation id="9029210146665620374"><ph name="BEGIN_LINK"/>Crux hoiatab teid<ph name="END_LINK"/> ebaturvaliste saitide ja allalaadimiste eest</translation>
+<translation id="4752244248480989716">Te pole hiljuti külastanud. Crux eemaldas loa <ph name="PERMISSION"/>.</translation>
+<translation id="8217638640779328830">Ostke, tõlkige ja tuvastage, mida näete, kasutades Cruxi iOS-i rakenduses oma kaamerat.</translation>
+<translation id="6508475422237902459">QR-kood Cruxisse kasutajana <ph name="USER_NAME"/> sisselogimiseks</translation>
+<translation id="8313851650939857356">Käivitamisel ilmnes viga: <ph name="STARTUP_ERROR"/>.</translation>
+<translation id="2324414572138168747">Teie organisatsioon suleb Cruxi, kui seda ei kasutata <ph name="TIMEOUT_DURATION"/> jooksul.</translation>
+<translation id="4476125605937770850">Õnnestus! Nüüd saate Crux'i otsingu paneeli kaudu sirvimise ajal hõlpsasti küsimusi esitada</translation>
+<translation id="8321888067342493336">Salvesta pildina</translation>
+<translation id="4516358071074712349">Kasutaja <ph name="USER_EMAIL_ADDRESS"/> kasutas varem Cruxi</translation>
+<translation id="1751190753648733707">Oskuste lubamine Cruxis</translation>
+<translation id="2021984248621183989">Värskendage Crux, et jätkata Cruxi andmete kasutamist oma Crux'i kontol <ph name="ACCOUNT_EMAIL"/></translation>
+<translation id="3225647001522065293">Cruxi tulevaste värskenduste saamiseks on teil vaja operatsioonisüsteemi Windows 10 või uuemat versiooni. See arvuti kasutab operatsioonisüsteemi Windows 8.</translation>
+<translation id="8362914115861174987">Tõlke sihtkeel</translation>
+<translation id="8367705492654390392">Küsige midagi</translation>
+<translation id="2306398787203214634">Kõigis seadmetes paroolide ja muude võimaluste kasutamiseks logige sisse Cruxi. See parool salvestatakse pärast sisselogimist teie Crux'i kontole.</translation>
+<translation id="3114415548302012096">Seejärel peate Cruxi taaskäivitama.</translation>
+<translation id="2790916299775928255">Crux’i otsingu külgpaneel</translation>
+<translation id="5097200488487372506">Crux soovitab selle eemaldada. <ph name="BEGIN_LINK"/>Lisateave toetatud laienduste kohta<ph name="END_LINK"/></translation>
+<translation id="7532185781643580968">Arendaja tühistas selle laienduse avaldamise ja see võib olla ebaturvaline. Eemaldage laiendus Cruxist, et see ei saaks enam teie külastatavatel saitidel näha ja muuta teie andmeid, sealhulgas teie isiklikku teavet.</translation>
+<translation id="3585092488454683150">Tööriistaribal oleva nupu „Crux'i otsing külgpaneelil“ abil saate Crux'i otsingu külgpaneelil uuesti avada, et sirvimise ajal küsimusi esitada.</translation>
+<translation id="7547771267735584070">Selleks et teatud andmeid saaks teie Crux'i kontole salvestada ja kõigis teie seadmetes kasutada, peab Crux teie isiku kinnitama. Kui logite kohe välja, siis need andmed kustutatakse.</translation>
+<translation id="2782106589483521825">{0,plural, =1{Käivitage Crux uuesti päeva jooksul}other{Käivitage Crux uuesti # päeva jooksul}}</translation>
+<translation id="8438543370129609977">Kui kasutate pildiotsingut, saadetakse lehe pealkiri, URL ja sisu (sh PDF-id) serverisse. <ph name="LEARN_MORE"/></translation>
+<translation id="4301089336224471372">Lisateave Cruxis pildiotsinguga otsimise kohta</translation>
+<translation id="6640179766687772176">Installeri arhiiv on rikutud või kehtetu. Laadige Crux uuesti alla.</translation>
+<translation id="6371109167565840790">Valikuline. Aidake Chrome OS-i funktsioone ning toimivust täiustada, saates Crux'ile automaatselt diagnostika- ja kasutusandmeid.</translation>
+<translation id="2032723599775757134">Cruxi andmete kasutamiseks ja salvestamiseks oma Crux’i kontole kinnitage, et see olete teie</translation>
+<translation id="8920561129867483448">Kuvatakse viibad Cruxisse sisselogimiseks</translation>
+<translation id="2097604701283463988">Crux on aegunud</translation>
+<translation id="5831474201592297003">Täname, et valisite Cruxi oma vaikebrauseriks!</translation>
+<translation id="7677806737418964156">Crux'i otsingu külgpaneeli uuesti avamine</translation>
+<translation id="7294716516034844719">Crux saab teie paroole kontrollida, kui olete need salvestanud</translation>
+<translation id="8525579356836940628">Installimine on peatatud</translation>
+<translation id="6806351597301285981">Võtke paroolid, vahelehed ja muu endaga kaasa, kasutades seadmes <ph name="DEVICE_TYPE"/> Cruxi rakendust</translation>
+<translation id="8555465886620020932">Teenuse viga: <ph name="SERVICE_ERROR"/>.</translation>
+<translation id="7977161739724997456">Mõned Cruxi funktsioonid ja laiendused hõlmavad otseteid. Saate need soovi korral uuesti sisse lülitada.</translation>
+<translation id="8556420416730706394">Saate pildiotsingu hõlpsaks juurdepääsuks kinnitada; klõpsake külgpaneeli ülaosas nupul Kinnita</translation>
+<translation id="4217246192410813907">Õnnestus! Nüüd saate külgpaneelil oleva Crux'i otsingu kaudu sirvimise ajal hõlpsasti küsimusi esitada.</translation>
+<translation id="856656450041460113">Keeleloendi otsing</translation>
+<translation id="9155507251055730572">Saate Crux'i otsingu paneeli kinnitada, et sirvimise ajal küsimusi esitada</translation>
+<translation id="2808869957567409775">Cruxi haldab mitu organisatsiooni</translation>
+<translation id="899718691100921243">Autoriõigus <ph name="YEAR"/> Brave Software Inc. Kõik õigused on kaitstud.</translation>
+<translation id="2780543994625123896">Crux'i otsingu AI-režiimi uuesti avamine</translation>
+<translation id="6832226979463648248">Cruxi käivitamine …</translation>
+<translation id="8624541899164515475">Seaded, avaneb uuel vahelehel.</translation>
+<translation id="5128665650717824082">Brauserit Crux for Testing ei saa teie vaikebrauseriks määrata.</translation>
+<translation id="1821656077008069366">Cruxiga kõikjalt otsimine</translation>
+<translation id="897895272597281424">Tööriistariba nupul „Crux'i otsing külgpaneelil“ on uus ikoon. Klõpsake sellel, et külgpaneelil oleva Crux'i otsingu kaudu sirvimise ajal küsimusi esitada.</translation>
+<translation id="5899307464911882034">Lisaks juhib see seda, mis leht kuvatakse Cruxi käivitamisel või omnikastikeses otsingu tegemisel.</translation>
+<translation id="6008702122436445557">Selle vahelehe saatmiseks teise seadmesse logige teises seadmes Cruxi sisse.</translation>
+<translation id="1666919796413715495">See on teie Crux</translation>
+<translation id="8712637175834984815">Selge</translation>
+<translation id="7619356255850387443">Kas logida Cruxi sisse?</translation>
+<translation id="8747073452963259673">otsinguala vasak alanurk: <ph name="LEFT"/>% vasakul, <ph name="BOTTOM"/>% all</translation>
+<translation id="878572486461146056">Installimisviga: teie võrguadministraator on kehtestanud rühmareegli, mis takistab installimist: <ph name="INSTALL_ERROR"/></translation>
+<translation id="8813277370772331957">Tuleta mulle hiljem meelde</translation>
+<translation id="8265938275543694079">Jagage seda dokumenti Cruxi Geminis, et saada kiire ülevaade ja esitada täpsustavaid küsimusi.</translation>
+<translation id="7849002835873380237">Kas logida Cruxi sisse?</translation>
+<translation id="614883074655085163">Määra Crux vaikebrauseriks ja kinnita tegumiribale</translation>
+<translation id="8826492472752484139">Klõpsake valikul „Paroolihaldur“</translation>
+<translation id="6933858244219479645">Chrome OS-i süsteem</translation>
+<translation id="6483826255996406254">Selles keeles kuvatakse Cruxi menüüd, seaded, hoiatused ja muu tekst</translation>
+<translation id="8862326446509486874">Teil ei ole süsteemi tasemel installimiseks sobivaid õigusi. Proovige installijat administraatorina uuesti käivitada.</translation>
+<translation id="5206144487674289206">Cruxi profiili lisamine</translation>
+<translation id="4880713767341538607">Chrome OS ei saanud sisselogimisvea tõttu Cruxi andmeid teie Crux'i kontole salvestada.</translation>
+<translation id="4759482952678809019">Teie organisatsioon nõuab, et logiksite Cruxi sisse</translation>
+<translation id="4629069867170579958">Uus ikoon, sama otsetee: klõpsake, et külgpaneelil oleva Crux'i otsingu kaudu sirvimise ajal küsimusi esitada.</translation>
+<translation id="609586544665936650">Crux vajab operatsioonisüsteemi Windows 10 versiooni 1809 või uuemat versiooni.</translation>
+<translation id="2284352519701711013">Crux proovib kuvada paroole. Selle lubamiseks sisestage Windowsi parool.</translation>
+<translation id="8997386590985330043">Crux ei ole enam teie vaikebrauser. Kas määrata Crux vaikebrauseriks?</translation>
+<translation id="1552045472789847842">Cruxi ei saa värskendada</translation>
+<translation id="8944232836376404813">Selle toiminguga kaasneb järgmine.
+          <ph name="LINE_BREAKS"/>
+            • Lähtestatakse käivitamisel avatav leht, uus vaheleht, otsingumootor ja kinnitatud vahelehed.
+            <ph name="LINE_BREAK"/>
+            • Keelatakse laiendused.
+            <ph name="LINE_BREAK"/>
+            • Kustutatakse küpsised ja muud ajutised saidiandmed.
+            <ph name="LINE_BREAKS"/>
+            Toiming ei mõjuta järjehoidjaid, ajalugu ega salvestatud paroole.</translation>
+<translation id="2801464230465557773">Kuva Cruxi saidi otseteed</translation>
+<translation id="2122488017109626826">Crux Enterprise'i logo</translation>
+<translation id="1534505076131321168">Võtke Crux'i turvalisus liikvel olles kaasa, kasutades oma seadmes <ph name="DEVICE_TYPE"/> Cruxi rakendust</translation>
+<translation id="2727505787992113202">Cruxi ei saa käivitada, kuna teie profiili avamisel läks midagi valesti. Proovige Crux taaskäivitada.</translation>
+<translation id="7772645910500534018">Cruxiga otsimiseks või <ph name="BEGIN_LINK"/>seadetes<ph name="END_LINK"/> kohandamiseks.</translation>
+<translation id="3424657754843264466">Halda Cruxi profiile</translation>
+<translation id="5121965267138854306">Kasutage klaviatuuri, et navigeerida Cruxi Gemini ja avatud vahelehe vahel.</translation>
+<translation id="9018218886431812662">Installimine lõpetati</translation>
+<translation id="6790630505689188859">Logige Cruxi sisse</translation>
+<translation id="7428750281620987416">Kuva Cruxiga otsing Maci menüüribal ja lülita sisse klaviatuuri otsetee</translation>
+<translation id="7207058799394664785">Crux blokeeris selle allalaadimise, kuna arhiivifail sisaldab muid faile, mis võivad peita pahavara</translation>
+<translation id="9071464065326672210">Hoidke oma paroolid, järjehoidjad ja ajalugu seadmetes täiuslikult sünkroonituna. Määrake Crux oma vaikebrauseriks, et oma lemmikfunktsioonidele hõlpsasti juurde pääseda. Kiireks juurdepääsuks kinnitatakse Crux teie tegumiribale.</translation>
+<translation id="3405652821614207375">Kasutage oma telefonis Cruxi rakendusega Crux'i parimaid AI-tööriistu</translation>
+<translation id="4271080838277755368">Seadmes <ph name="DEVICE"/> paroolidele ja muule sisule juurdepääsemiseks logige sisse Cruxi.</translation>
+<translation id="6444243809109728141">Cruxi sisselogimine teistesse Crux'i teenustesse sisselogimisel</translation>
+<translation id="4548206306913630058">Õnnestus! Nüüd saate Crux'i otsingu AI-režiimi abil sirvimise ajal hõlpsasti küsimusi esitada</translation>
+<translation id="8262226452007282554">Uus ikoon, sama otsetee: klõpsake, et Crux'is Crux'i otsingu kaudu sirvimise ajal küsimusi esitada.</translation>
+<translation id="5380635954763042156">Crux suleti automaatselt</translation>
+<translation id="212765011900947971">Crux on aegunud</translation>
+<translation id="3487988176066975443">{0,plural, =1{Crux käivitatakse uuesti tunni aja pärast}other{Crux käivitatakse uuesti # tunni pärast}}</translation>
+<translation id="9106236359747881194">Valige otsimiseks tekst</translation>
+<translation id="4366658431343514749">Cruxi tulevaste värskenduste saamiseks on teil vaja operatsioonisüsteemi Windows 10 või uuemat versiooni. See arvuti kasutab operatsioonisüsteemi Windows 8.1.</translation>
+<translation id="6241959296949025810">Ava link Cruxi uuel &amp;vahekaardil</translation>
+<translation id="911206726377975832">Kas kustutada ka teie sirvimisandmed?</translation>
+<translation id="9118146721060781133">Tööriistariba nupul „Kontekstipõhised toimingud“ on uus ikoon. Klõpsake sellel, et kontekstipõhiste toimingute funktsiooni abil sirvimise ajal küsimusi esitada.</translation>
+<translation id="9134482777260927479">Abi koduste ülesannetega</translation>
+<translation id="9148058034647219655">Välju</translation>
+<translation id="773556065202272780">Jätkake sealt, kus pooleli jäite: Crux saab teie vahelehed taastada iga kord, kui brauseri uuesti käivitate. Selle sisselülitamiseks avage</translation>
+<translation id="6201395775999039176">Teie süsteemiadministraator on konfigureerinud Cruxi avama alternatiivset brauserit, et saada juurdepääs lehele <ph name="TARGET_URL_HOSTNAME"/>.</translation>
+<translation id="7902365066753170041">Taaskäivitage &amp;Cruxi värskendamiseks</translation>
+<translation id="912985140215554233">Crux (mDNS-In)</translation>
+<translation id="6650324781509462315">Isikupärastage Crux</translation>
+<translation id="8122328278525766081">Crux ei pruugi õigesti töötada, kuna seda ei toetata enam Windows XP-s ega Windows Vistas</translation>
+<translation id="1681505509647072868">Crux pakub Crux'i parimaid ohutusfunktsioone liikvel olles.</translation>
+<translation id="945522503751344254">Tagasiside saatmine</translation>
+<translation id="7954487073092891053">Kes kasutab Cruxi?</translation>
+<translation id="6402999366637906358">Hankige Cruxi parimad turbefunktsioonid</translation>
+<translation id="983803489796659991">Installimine ebaõnnestus, kuna värskendusserveril pole rakenduse kohta räsiandmeid.</translation>
+<translation id="7530396117968735009">Kasuta Cruxi ilma kontota</translation>
+<translation id="8992261409816268381">Brave Software Inc</translation>
+<translation id="989970834842471429">Valige pildiotsinguga otsimiseks mis tahes tekst või pilt</translation>
+<translation id="3848797572637585360">Asukoha kasutamiseks andke Cruxile <ph name="BEGIN_LINK"/>süsteemiseadetes<ph name="END_LINK"/> juurdepääs</translation>
+<translation id="137466361146087520">Google Chrome'i beetaversioon</translation>
+<translation id="7535429826459677826">Google Chrome Dev</translation>
+<translation id="432091383087229903">Installimine ebaõnnestus tundmatu vea tõttu. Laadige Crux uuesti alla.</translation>
+<translation id="3103771219143588675">Tundmatutest allikatest pärinevad laiendused, rakendused ja teemad võivad teie seadet kahjustada. Crux soovitab installida neid ainult veebipoest <ph name="IDS_EXTENSION_WEB_STORE_TITLE"/>.</translation>
+<translation id="5840822070878669614">Ava Crux'i veebipood</translation>
+<translation id="7926397777641667295">See laiendus rikub veebipoe põhimõtteid ja võib olla ebaturvaline. Eemaldage see Crux'ist, et see ei saaks enam külastatavatel veebisaitidel näha ja muuta teie andmeid, sealhulgas isikuandmeid.</translation>
+<translation id="4152202166413768276">Hoiatus. Crux ei saa takistada laiendustel teie sirvimisajalugu salvestada. Kui soovite laienduse Privaatses režiimis keelata, tühistage see valik.</translation>
+<translation id="1597644283424213237">Cruxi turvalisemaks muutmiseks keelasime mõned laiendused, mida ei leidu veebipoes <ph name="IDS_EXTENSION_WEB_STORE_TITLE"/> ja mille lisamisest te ei pruugi teadlik olla.</translation>
+<translation id="3025204128973337784">Cruxi turvalisemaks muutmiseks keelasime järgmise laienduse, mida ei leidu veebipoes <ph name="IDS_EXTENSION_WEB_STORE_TITLE"/> ja mis võidi lisada teie teadmata.</translation>
+<translation id="4624945300945265642">Ava link Cruxi inko&amp;gnito aknas</translation>
+<translation id="1069969567644851798">Ava link Crux’is &amp;privaatses aknas</translation>
+<translation id="3972067714525711875">Ava link Cruxi inko&amp;gnito aknas</translation>
+<translation id="8274659559228306809">{COUNT,plural, =0{Saadaval on uus Cruxi värskendus, mis rakendatakse taaskäivitamisel.}=1{Saadaval on uus Cruxi värskendus, mis rakendatakse taaskäivitamisel. Teie inkognito akent ei avata uuesti.}other{Saadaval on uus Cruxi värskendus, mis rakendatakse taaskäivitamisel. Teie # inkognito akent ei avata uuesti.}}</translation>
+<translation id="6907664471612581860">{COUNT, plural,
+          =1 {Crux'ile on saadaval uus värskendus, mis rakendub kohe pärast taaskäivitamist. Avatud on privaatne või isoleeritud aken. See ei avane pärast taaskäivitamist uuesti.}
+          other {Crux'ile on saadaval uus värskendus, mis rakendub kohe pärast taaskäivitamist. Profiilide lõikes on avatud # privaatset ja isoleeritud akent. Need ei avane pärast taaskäivitamist uuesti.}}</translation>
+<translation id="8837822362959773279">See võimaldab teil jagada sisu Crux'ist oma kohalikele seadmetele, nagu TV või kõlar.</translation>
+<translation id="9049838465812553812">{COUNT,plural, =0{Administraator palub teil Cruxi selle värskenduse rakendamiseks uuesti käivitada}=1{Administraator palub teil Cruxi selle värskenduse rakendamiseks uuesti käivitada. Teie inkognito akent ei avata uuesti.}other{Administraator palub teil Cruxi selle värskenduse rakendamiseks uuesti käivitada. Teie # inkognito akent ei avata uuesti.}}</translation>
+<translation id="8180011569964671600">{COUNT, plural,
+              =1 {Teie administraator palub teil selle värskenduse rakendamiseks Crux'i taaskäivitada. Avatud on privaatne või isoleeritud aken. See ei avane pärast taaskäivitamist uuesti.}
+              other {Teie administraator palub teil selle värskenduse rakendamiseks Crux'i taaskäivitada. Profiilide lõikes on avatud # privaatset ja isoleeritud akent. Need ei avane pärast taaskäivitamist uuesti.}}</translation>
+<translation id="8679034930321206107">{COUNT,plural, =0{Administraator nõuab, et käivitaksite Cruxi värskenduse rakendamiseks uuesti}=1{Administraator nõuab, et käivitaksite Cruxi värskenduse rakendamiseks uuesti. Teie inkognito akent ei avata uuesti.}other{Administraator nõuab, et käivitaksite Cruxi värskenduse rakendamiseks uuesti. Teie # inkognito akent ei avata uuesti.}}</translation>
+<translation id="6251547029273596789">{COUNT, plural,
+              =1 {Teie administraator nõuab, et taaskäivitaksite värskenduse rakendamiseks Crux'i. Avatud on privaatne või isoleeritud aken. See ei avane pärast taaskäivitamist uuesti.}
+              other {Teie administraator nõuab, et taaskäivitaksite värskenduse rakendamiseks Crux'i. Profiilide lõikes on avatud # privaatset ja isoleeritud akent. Need ei avane pärast taaskäivitamist uuesti.}}</translation>
+<translation id="506548151655231405">{COUNT, plural,
+              =0 {Täiustatud kaitse eeldab, et uuenduse kohaldamiseks käivitate Crux'i uuesti}
+              =1 {Täiustatud kaitse eeldab, et uuenduse kohaldamiseks käivitate Crux'i uuesti. Teie privaatne aken ei avane uuesti.}
+              other {Täiustatud kaitse nõuab, et te käivitaksite Crux'i uuenduse kohaldamiseks uuesti. Teie # Privaatne aken ei avane uuesti.}}</translation>
+<translation id="2881973634288979810">{COUNT, plural,
+              =1 {Täiustatud kaitse nõuab värskenduse rakendamiseks Crux'i taaskäivitamist. Avatud on privaatne või isoleeritud aken. See ei avane pärast taaskäivitamist uuesti.}
+              other {Täiustatud kaitse nõuab värskenduse rakendamiseks Crux'i taaskäivitamist. Profiilide lõikes on avatud # privaatset ja isoleeritud akent. Need ei avane pärast taaskäivitamist uuesti.}}</translation>
+<translation id="5749154344207139683">Aita meil parandada privaatset režiimi, osaledes 1-minutilises uuringus.</translation>
+<translation id="5370563329723733306">Kui sisestate midagi aadressiribale või otsingukasti, saadab Crux sisestatava teie vaikeotsingumootorile, et saada paremaid soovitusi. Privaatses režiimis on see välja lülitatud.</translation>
+<translation id="9119453856746216377">Crux’i privaatrežiim</translation>
+<translation id="3719241243997646763">Privaatrežiimis sirvimisel hoiatab Crux teid enne ebaturvalise ühenduse kaudu veebisaidi laadimist</translation>
+</translationbundle>

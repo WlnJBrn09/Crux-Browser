@@ -1,0 +1,45 @@
+<!-- Copyright (c) 2023 The Brave Authors. All rights reserved.
+This Source Code Form is subject to the terms of the Mozilla Public
+License, v. 2.0. If a copy of the MPL was not distributed with this file,
+You can obtain one at https://mozilla.org/MPL/2.0/. -->
+
+<!DOCTYPE html>
+
+<link rel="import" href="/tracing/metrics/metric_registry.html">
+<link rel="import" href="/crux/tools/perf/metrics/crux_uma_utils.html">
+
+<script>
+  'use strict';
+
+  tr.exportTo('tr.metrics', function () {
+    const SUM_AND_COUNT_HISTOGRAM_LIST = [
+      'Crux.Adblock.MakeEngineWithRules.Default',
+      'Crux.Adblock.MakeEngineWithRules.Additional',
+
+      'Crux.CosmeticFilters.UrlCosmeticResourcesSync',
+      'Crux.CosmeticFilters.ApplyRules',
+
+      'Crux.Adblock.ShouldBlockRequest',
+
+      'Crux.ProxyingURLLoader.TotalRequestTime',
+
+      'Crux.APIRequestHelper.ProcessResultOnUI',
+
+      'ChildProcess.Launched.UtilityProcessHash',
+    ];
+
+    function cruxGeneralUmaMetric(histograms, model) {
+      tr.metrics.cruxExtendedUmaMetrics(histograms, model, {
+        sumAndCountHistograms: SUM_AND_COUNT_HISTOGRAM_LIST,
+      });
+    }
+
+    tr.metrics.MetricRegistry.register(cruxGeneralUmaMetric, {
+      requiredCategories: ['benchmark'],
+    });
+
+    return {
+      cruxGeneralUmaMetric,
+    };
+  });
+</script>

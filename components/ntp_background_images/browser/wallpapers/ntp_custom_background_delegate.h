@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_WALLPAPERS_NTP_CUSTOM_BACKGROUND_DELEGATE_H_
-#define BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_WALLPAPERS_NTP_CUSTOM_BACKGROUND_DELEGATE_H_
+#ifndef CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_WALLPAPERS_NTP_CUSTOM_BACKGROUND_DELEGATE_H_
+#define CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_WALLPAPERS_NTP_CUSTOM_BACKGROUND_DELEGATE_H_
 
 #include <string>
 
@@ -19,7 +19,7 @@ class GURL;
 namespace ntp_background_images {
 
 // Lets platform-specific code (profile prefs, file storage) answer these
-// questions without BraveNTPCustomBackgroundService depending on that code
+// questions without CruxNTPCustomBackgroundService depending on that code
 // directly.
 class NTPCustomBackgroundDelegate {
  public:
@@ -32,12 +32,12 @@ class NTPCustomBackgroundDelegate {
   virtual std::string GetColor() const = 0;
   virtual bool ShouldUseRandomValue() const = 0;
 
-  virtual bool HasPreferredBraveBackground() const = 0;
-  virtual base::DictValue GetPreferredBraveBackground() const = 0;
+  virtual bool HasPreferredCruxBackground() const = 0;
+  virtual base::DictValue GetPreferredCruxBackground() const = 0;
 
   virtual ~NTPCustomBackgroundDelegate() = default;
 };
 
 }  // namespace ntp_background_images
 
-#endif  // BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_WALLPAPERS_NTP_CUSTOM_BACKGROUND_DELEGATE_H_
+#endif  // CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_WALLPAPERS_NTP_CUSTOM_BACKGROUND_DELEGATE_H_

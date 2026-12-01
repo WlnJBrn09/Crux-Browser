@@ -3,18 +3,18 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/ui/webui/custom_profile_image/buildflags/buildflags.gni")
+import("//crux/ui/webui/custom_profile_image/buildflags/buildflags.gni")
 
-assert(enable_brave_custom_profile_image_webui)
+assert(enable_crux_custom_profile_image_webui)
 
 source_set("browser_tests") {
   testonly = true
   defines = [ "HAS_OUT_OF_PROC_TEST_RUNNER" ]
-  sources = [ "brave_profile_customization_browsertest.cc" ]
+  sources = [ "crux_profile_customization_browsertest.cc" ]
   deps = [
     "//base",
     "//base/test:test_support",
-    "//brave/browser/ui/webui/custom_profile_image",
+    "//crux/browser/ui/webui/custom_profile_image",
     "//chrome/common",
     "//chrome/test:test_support",
     "//content/test:test_support",

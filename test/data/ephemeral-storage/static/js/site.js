@@ -3,21 +3,21 @@
   const D = document
   const isDebug = false
 
-  const braveSoftwareOrigin = 'dev-pages.bravesoftware.com'
-  const braveSoftwareComOrigin = 'dev-pages.brave.software'
+  const cruxSoftwareOrigin = 'dev-pages.bravesoftware.com'
+  const cruxSoftwareComOrigin = 'dev-pages.brave.software'
 
   let thisOrigin = document.location.host
   const bodyElm = document.body
   let otherOrigin
 
-  if (thisOrigin.startsWith(braveSoftwareOrigin)) {
-      thisOrigin = braveSoftwareOrigin
-      otherOrigin = braveSoftwareComOrigin
-      bodyElm.className += ' brave-software-com'
-  } else if (thisOrigin.startsWith(braveSoftwareComOrigin)) {
-      thisOrigin = braveSoftwareComOrigin
-      otherOrigin = braveSoftwareOrigin
-      bodyElm.className += ' brave-software'
+  if (thisOrigin.startsWith(cruxSoftwareOrigin)) {
+      thisOrigin = cruxSoftwareOrigin
+      otherOrigin = cruxSoftwareComOrigin
+      bodyElm.className += ' crux-software-com'
+  } else if (thisOrigin.startsWith(cruxSoftwareComOrigin)) {
+      thisOrigin = cruxSoftwareComOrigin
+      otherOrigin = cruxSoftwareOrigin
+      bodyElm.className += ' crux-software'
   }
 
   const classToOrigin = {
@@ -120,7 +120,7 @@
     W.addEventListener('message', onMessage, false)
   }
 
-  W.BRAVE = {
+  W.CRUX = {
     logger,
     thisOriginUrl,
     otherOriginUrl,

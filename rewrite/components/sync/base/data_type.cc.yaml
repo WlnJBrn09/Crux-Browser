@@ -29,7 +29,7 @@ substitutions:
                 },\2
 
   - description: |-
-      Account for Brave's extra data type in the GetNumDataTypes static_assert.
+      Account for Crux's extra data type in the GetNumDataTypes static_assert.
       Add one to the upstream count rather than matching its value, so the
       assert is undisturbed when upstream adds or removes data types.
     regex:

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/tabs/shared_pinned_tab_service.h"
+#include "crux/browser/ui/tabs/shared_pinned_tab_service.h"
 
 #include <algorithm>
 #include <memory>
@@ -13,9 +13,9 @@
 #include "base/test/bind.h"
 #include "base/test/run_until.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/ui/browser_commands.h"
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
-#include "brave/browser/ui/tabs/test/shared_pinned_tab_service_browsertest.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/browser/ui/tabs/test/shared_pinned_tab_service_browsertest.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_commands.h"
 #include "chrome/browser/ui/browser_tabstrip.h"
@@ -37,7 +37,7 @@
 #include "net/dns/mock_host_resolver.h"
 
 SharedPinnedTabServiceBrowserTest::SharedPinnedTabServiceBrowserTest()
-    : feature_list_(tabs::kBraveSharedPinnedTabs) {}
+    : feature_list_(tabs::kCruxSharedPinnedTabs) {}
 
 SharedPinnedTabServiceBrowserTest::~SharedPinnedTabServiceBrowserTest() =
     default;
@@ -116,7 +116,7 @@ void SharedPinnedTabServiceBrowserTest::SetUpOnMainThread() {
       }));
   ASSERT_TRUE(https_server_->Start());
 
-  browser()->GetProfile()->GetPrefs()->SetBoolean(brave_tabs::kSharedPinnedTab,
+  browser()->GetProfile()->GetPrefs()->SetBoolean(crux_tabs::kSharedPinnedTab,
                                                   true);
 }
 
@@ -191,7 +191,7 @@ class SharedPinnedTreeTabServiceBrowserTest
     : public SharedPinnedTabServiceBrowserTest {
  public:
   SharedPinnedTreeTabServiceBrowserTest() {
-    tree_feature_list_.InitAndEnableFeature(tabs::kBraveTreeTab);
+    tree_feature_list_.InitAndEnableFeature(tabs::kCruxTreeTab);
   }
 
  private:
@@ -201,8 +201,8 @@ class SharedPinnedTreeTabServiceBrowserTest
 IN_PROC_BROWSER_TEST_F(SharedPinnedTreeTabServiceBrowserTest,
                        UnpinSharedTabViaContextMenu_KeepsTabAndRemovesDummy) {
   auto* prefs = browser()->GetProfile()->GetPrefs();
-  prefs->SetBoolean(brave_tabs::kVerticalTabsEnabled, true);
-  prefs->SetBoolean(brave_tabs::kTreeTabsEnabled, true);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsEnabled, true);
+  prefs->SetBoolean(crux_tabs::kTreeTabsEnabled, true);
 
   auto* model = browser()->tab_strip_model();
   auto* other_model = CreateNewBrowser()->GetTabStripModel();
@@ -236,8 +236,8 @@ IN_PROC_BROWSER_TEST_F(
     SharedPinnedTreeTabServiceBrowserTest,
     ActivateBrowserBeforeUnpinIsHandled_DoesNotAddStrayDummy) {
   auto* prefs = browser()->GetProfile()->GetPrefs();
-  prefs->SetBoolean(brave_tabs::kVerticalTabsEnabled, true);
-  prefs->SetBoolean(brave_tabs::kTreeTabsEnabled, true);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsEnabled, true);
+  prefs->SetBoolean(crux_tabs::kTreeTabsEnabled, true);
 
   auto* model = browser()->tab_strip_model();
   auto* other_model = CreateNewBrowser()->GetTabStripModel();
@@ -451,7 +451,7 @@ IN_PROC_BROWSER_TEST_F(SharedPinnedTabServiceBrowserTest, PreferenceChanged) {
   ASSERT_TRUE(browser_2->tab_strip_model()->IsTabPinned(1));
 
   // When disabling the shared pinned tab preference
-  browser_1->GetProfile()->GetPrefs()->SetBoolean(brave_tabs::kSharedPinnedTab,
+  browser_1->GetProfile()->GetPrefs()->SetBoolean(crux_tabs::kSharedPinnedTab,
                                                   false);
 
   // Then all dummy contents should be gone.
@@ -464,7 +464,7 @@ IN_PROC_BROWSER_TEST_F(SharedPinnedTabServiceBrowserTest, PreferenceChanged) {
   EXPECT_FALSE(browser_2->tab_strip_model()->IsTabPinned(1));
 
   // When enabling the shared pinned tab preference
-  browser_1->GetProfile()->GetPrefs()->SetBoolean(brave_tabs::kSharedPinnedTab,
+  browser_1->GetProfile()->GetPrefs()->SetBoolean(crux_tabs::kSharedPinnedTab,
                                                   true);
 
   // All pinned tabs should be synchronized
@@ -504,7 +504,7 @@ IN_PROC_BROWSER_TEST_F(SharedPinnedTabServiceBrowserTest, BringAllTabs) {
       tab_strip_model_1->GetWebContentsAt(0)));
 
   // When running "Bring all tabs to this window".
-  brave::BringAllTabs(browser_1);
+  crux::BringAllTabs(browser_1);
 
   // Then only the target browser should be left with shared contents.
   WaitUntil(base::BindLambdaForTesting([&]() {

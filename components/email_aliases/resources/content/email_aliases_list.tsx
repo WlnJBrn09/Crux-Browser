@@ -22,7 +22,7 @@ import {
   Alias,
   EmailAliasesMetricsRemote,
   EmailAliasesServiceInterface,
-} from 'gen/brave/components/email_aliases/email_aliases.mojom-webui.js'
+} from 'gen/crux/components/email_aliases/email_aliases.mojom-webui.js'
 
 const Container = styled.div`
   padding-bottom: ${spacing.s};

@@ -5,22 +5,22 @@
 
 substitutions:
   - description:
-      'Add scoped_feature_list.h for disabling BraveAutoUpdateExtensions.'
+      'Add scoped_feature_list.h for disabling CruxAutoUpdateExtensions.'
     regex:
       pattern: '#include "base/test/run_until.h"'
       replace: |-
         #include "base/test/run_until.h"
         #include "base/test/scoped_feature_list.h"
 
-  - description: 'Add features.h for kBraveAutoUpdateExtensions.'
+  - description: 'Add features.h for kCruxAutoUpdateExtensions.'
     regex:
       pattern: '#include "base/threading/thread_restrictions.h"'
       replace: |-
         #include "base/threading/thread_restrictions.h"
-        #include "brave/browser/extensions/updater/features.h"
+        #include "crux/browser/extensions/updater/features.h"
 
   - description: |-
-      Add a ScopedFeatureList to disable BraveAutoUpdateExtensions.
+      Add a ScopedFeatureList to disable CruxAutoUpdateExtensions.
     add_to_protected:
       class_name: ChromeRuntimeAPIDelegateTest
       code: |-
@@ -30,7 +30,7 @@ substitutions:
 
   - description: |-
       ExtensionUpdater::Start() schedules a background update check when
-      BraveAutoUpdateExtensions is enabled (the default). These tests
+      CruxAutoUpdateExtensions is enabled (the default). These tests
       choreograph their own sequence of update checks via a test-only
       ExtensionDownloaderTestDelegate that fails on any unexpected check, so
       the scheduled check races with it and can flakily fail with
@@ -41,5 +41,5 @@ substitutions:
       pattern: 'ExtensionServiceTestWithInstall::SetUp();'
       replace: |-
         scoped_feature_list_.InitAndDisableFeature(
-                features::kBraveAutoUpdateExtensions);
+                features::kCruxAutoUpdateExtensions);
             ExtensionServiceTestWithInstall::SetUp();

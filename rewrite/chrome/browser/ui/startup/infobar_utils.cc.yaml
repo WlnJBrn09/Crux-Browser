@@ -5,10 +5,10 @@
 
 substitutions:
   - description: |-
-      Show the session crashed bubble through Brave's wrapper.
+      Show the session crashed bubble through Crux's wrapper.
 
       The wrapper asks for crash report permission first when needed, and
       that dialog shows the session crashed bubble once it closes.
     regex:
       pattern: 'ShowSessionCrashedBubbleIfNotOffTheRecordProfile('
-      replace: 'ShowSessionCrashedBubbleIfNotOffTheRecordProfileBrave('
+      replace: 'ShowSessionCrashedBubbleIfNotOffTheRecordProfileCrux('

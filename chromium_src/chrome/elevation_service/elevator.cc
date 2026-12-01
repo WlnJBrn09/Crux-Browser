@@ -12,15 +12,15 @@
 
 #include "base/path_service.h"
 #include "base/win/windows_types.h"
-#include "brave/components/brave_vpn/common/buildflags/buildflags.h"
+#include "crux/components/crux_vpn/common/buildflags/buildflags.h"
 #include "third_party/abseil-cpp/absl/cleanup/cleanup.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_VPN_V1)
-#include "brave/browser/brave_vpn/win/brave_vpn_helper/brave_vpn_helper_utils.h"
+#if BUILDFLAG(ENABLE_CRUX_VPN_V1)
+#include "crux/browser/crux_vpn/win/crux_vpn_helper/crux_vpn_helper_utils.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_VPN_WIREGUARD)
-#include "brave/browser/brave_vpn/win/brave_vpn_wireguard_service/install_utils.h"
-#include "brave/browser/brave_vpn/win/wireguard_utils_win.h"
+#if BUILDFLAG(ENABLE_CRUX_VPN_WIREGUARD)
+#include "crux/browser/crux_vpn/win/crux_vpn_wireguard_service/install_utils.h"
+#include "crux/browser/crux_vpn/win/wireguard_utils_win.h"
 #endif
 #endif
 
@@ -60,18 +60,18 @@ HRESULT Elevator::InstallVPNServices() {
   }
   // End of trusted source check
 
-#if BUILDFLAG(ENABLE_BRAVE_VPN_V1)
-  if (!brave_vpn::IsBraveVPNHelperServiceInstalled()) {
-    auto success = brave_vpn::InstallBraveVPNHelperService(
+#if BUILDFLAG(ENABLE_CRUX_VPN_V1)
+  if (!crux_vpn::IsCruxVPNHelperServiceInstalled()) {
+    auto success = crux_vpn::InstallCruxVPNHelperService(
         base::PathService::CheckedGet(base::DIR_ASSETS));
     if (!success) {
       return E_FAIL;
     }
   }
 
-#if BUILDFLAG(ENABLE_BRAVE_VPN_WIREGUARD)
-  if (!brave_vpn::wireguard::IsWireguardServiceInstalled()) {
-    auto success = brave_vpn::InstallBraveWireguardService(
+#if BUILDFLAG(ENABLE_CRUX_VPN_WIREGUARD)
+  if (!crux_vpn::wireguard::IsWireguardServiceInstalled()) {
+    auto success = crux_vpn::InstallCruxWireguardService(
         base::PathService::CheckedGet(base::DIR_ASSETS));
     if (!success) {
       return E_FAIL;

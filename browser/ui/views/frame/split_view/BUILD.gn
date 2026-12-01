@@ -3,29 +3,29 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-import("//brave/components/speedreader/common/buildflags/buildflags.gni")
+import("//crux/components/speedreader/common/buildflags/buildflags.gni")
 
 source_set("split_view") {
   sources = [
-    "brave_contents_container_outline.cc",
-    "brave_contents_container_outline.h",
-    "brave_contents_container_view.cc",
-    "brave_contents_container_view.h",
-    "brave_multi_contents_view.cc",
-    "brave_multi_contents_view.h",
-    "brave_multi_contents_view_delegate_impl.cc",
-    "brave_multi_contents_view_delegate_impl.h",
-    "brave_multi_contents_view_mini_toolbar.cc",
-    "brave_multi_contents_view_mini_toolbar.h",
+    "crux_contents_container_outline.cc",
+    "crux_contents_container_outline.h",
+    "crux_contents_container_view.cc",
+    "crux_contents_container_view.h",
+    "crux_multi_contents_view.cc",
+    "crux_multi_contents_view.h",
+    "crux_multi_contents_view_delegate_impl.cc",
+    "crux_multi_contents_view_delegate_impl.h",
+    "crux_multi_contents_view_mini_toolbar.cc",
+    "crux_multi_contents_view_mini_toolbar.h",
   ]
 
   deps = [
-    "//brave/browser/ui/sidebar",
-    "//brave/browser/ui/tabs:tab_model",
-    "//brave/browser/ui/views:layout_provider",
-    "//brave/browser/ui/views/animations",
-    "//brave/browser/ui/views/frame",
-    "//brave/components/vector_icons",
+    "//crux/browser/ui/sidebar",
+    "//crux/browser/ui/tabs:tab_model",
+    "//crux/browser/ui/views:layout_provider",
+    "//crux/browser/ui/views/animations",
+    "//crux/browser/ui/views/frame",
+    "//crux/components/vector_icons",
     "//chrome/browser/devtools",
     "//chrome/browser/profiles:profile",
     "//chrome/browser/ui:ui_features",
@@ -49,9 +49,9 @@ source_set("split_view") {
     "//ui/views",
   ]
 
-  public_deps = [ "//brave/components/speedreader/common/buildflags" ]
+  public_deps = [ "//crux/components/speedreader/common/buildflags" ]
 
   if (enable_speedreader) {
-    deps += [ "//brave/browser/ui/views/speedreader" ]
+    deps += [ "//crux/browser/ui/views/speedreader" ]
   }
 }

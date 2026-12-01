@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Add the AI Chat flags to the getSyncAllPrefs() test fixture.
 
-      Brave extends SyncPrefs with AI Chat fields, so this fixture must populate
+      Crux extends SyncPrefs with AI Chat fields, so this fixture must populate
       them to remain a complete SyncPrefs for the settings sync tests.
     regex:
       re_pattern:

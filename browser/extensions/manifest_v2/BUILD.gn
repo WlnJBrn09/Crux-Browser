@@ -9,15 +9,15 @@ assert(enable_extensions_core)
 
 source_set("manifest_v2") {
   sources = [
-    "brave_extensions_manifest_v2_installer.cc",
-    "brave_extensions_manifest_v2_installer.h",
-    "brave_extensions_manifest_v2_migrator.cc",
-    "brave_extensions_manifest_v2_migrator.h",
+    "crux_extensions_manifest_v2_installer.cc",
+    "crux_extensions_manifest_v2_installer.h",
+    "crux_extensions_manifest_v2_migrator.cc",
+    "crux_extensions_manifest_v2_migrator.h",
   ]
 
   deps = [
-    "//brave/components/constants",
-    "//brave/components/constants:brave_service_key_helper",
+    "//crux/components/constants",
+    "//crux/components/constants:crux_service_key_helper",
     "//chrome/browser/extensions",
     "//chrome/browser/profiles",
     "//components/crx_file",
@@ -35,7 +35,7 @@ source_set("manifest_v2") {
 source_set("unit_tests") {
   testonly = true
 
-  sources = [ "brave_extensions_manifest_v2_unittest.cc" ]
+  sources = [ "crux_extensions_manifest_v2_unittest.cc" ]
 
   deps = [
     ":manifest_v2",

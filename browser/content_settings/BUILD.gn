@@ -7,14 +7,14 @@ source_set("unit_tests") {
   testonly = true
 
   sources = [
-    "brave_content_settings_default_provider_unittest.cc",
-    "brave_content_settings_registry_unittest.cc",
+    "crux_content_settings_default_provider_unittest.cc",
+    "crux_content_settings_registry_unittest.cc",
   ]
 
   deps = [
     "//base",
-    "//brave/components/brave_shields/core/common",
-    "//brave/components/brave_wallet/common/buildflags",
+    "//crux/components/crux_shields/core/common",
+    "//crux/components/crux_wallet/common/buildflags",
     "//chrome/test:test_support",
     "//components/content_settings/core/browser",
     "//components/content_settings/core/common",

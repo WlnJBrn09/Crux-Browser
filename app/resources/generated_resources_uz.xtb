@@ -187,7 +187,7 @@ Parollarni istalgan vaqtda <ph name="GOOGLE_PASSWORD_MANAGER"/> orqali tekshiris
 <translation id="1128591060186966949">Qidiruv tizimini o‘zgartirish</translation>
 <translation id="1129348283834595293">Kiberpank</translation>
 <translation id="1129420403709586868">Telefondagi suratlar va media fayllarni ochish</translation>
-<translation id="3124093716955985063">Brave orqali bu rasm haqida savol berish</translation>
+<translation id="3124093716955985063">Crux orqali bu rasm haqida savol berish</translation>
 <translation id="1129850422003387628">Ilovalarni boshqarish</translation>
 <translation id="1130116586186908674">Ajratilgan ekran yaratish</translation>
 <translation id="1130589222747246278"><ph name="WINDOW_TITLE"/> – <ph name="GROUP_NAME"/> guruhi qismi</translation>
@@ -225,7 +225,7 @@ Parollarni istalgan vaqtda <ph name="GOOGLE_PASSWORD_MANAGER"/> orqali tekshiris
 <translation id="2677077244135067027">Crux Kengaytirilgan himoya dasturi</translation>
 <translation id="1153802775114315167">Kengaytmalar bilan ishni boshlash</translation>
 <translation id="1155816283571436363">Telefonga ulanilmoqda</translation>
-<translation id="3265387852639842086">Brave Qidiruv yon panelini yopish</translation>
+<translation id="3265387852639842086">Crux Qidiruv yon panelini yopish</translation>
 <translation id="1158080958325422608">Katta harflarda boʻlsin</translation>
 <translation id="1313576820583665285">Crux ichida Gemini</translation>
 <translation id="1159879754517035595">Kengaytma sozlamalarini boshqarish</translation>
@@ -243,7 +243,7 @@ Parollarni istalgan vaqtda <ph name="GOOGLE_PASSWORD_MANAGER"/> orqali tekshiris
 <translation id="1167008614036441342">Yaqinda ishlatilmaganligi uchun karta olib tashlandi</translation>
 <translation id="1168020859489941584"><ph name="TIME_REMAINING"/> dan so‘ng ochiladi...</translation>
 <translation id="1168704243733734901">Oxirgi AI mavzusi: <ph name="INDEX"/>/<ph name="SUBJECT"/>, uslub: <ph name="STYLE"/>, kayfiyat: <ph name="MOOD"/>.</translation>
-<translation id="3650394793235683541">Avvalgi sahifa haqida Bravega savol bering</translation>
+<translation id="3650394793235683541">Avvalgi sahifa haqida Cruxga savol bering</translation>
 <translation id="116896278675803795">Tanlangan kontentga moslash uchun tilni avtomatik almashtirish</translation>
 <translation id="1169496364218149825">{NUM_SITES,plural, =1{1 ta sayt uchun tekshiruv tugadi}other{{NUM_SITES} ta sayt uchun tekshiruv tugadi}}</translation>
 <translation id="1171515578268894665"><ph name="ORIGIN"/> sayti HID qurilmaga ulanmoqchi</translation>
@@ -252,7 +252,7 @@ Parollarni istalgan vaqtda <ph name="GOOGLE_PASSWORD_MANAGER"/> orqali tekshiris
 <translation id="1173332155861271669">Passpoint provayderi tafsilotlari</translation>
 <translation id="1173894706177603556">Qayta nomlash</translation>
 <translation id="1174073918202301297">Yorliq yaratildi</translation>
-<translation id="4720923867206970346">Agar aloqa xavfsiz boʻlmasa, Brave bu haqida xabar qiladi</translation>
+<translation id="4720923867206970346">Agar aloqa xavfsiz boʻlmasa, Crux bu haqida xabar qiladi</translation>
 <translation id="5406524350816866271">Crux brauzerini ochish</translation>
 <translation id="1175131936083782305">Bu funksiya administrator tomonidan faolsizlantirilgan.</translation>
 <translation id="1175277108283187866">Manzillar qatorida saytni oching yoki qidiruvni boshlang</translation>
@@ -264,7 +264,7 @@ Parollarni istalgan vaqtda <ph name="GOOGLE_PASSWORD_MANAGER"/> orqali tekshiris
 <translation id="1177548198167638471">Boshqa soʻralmasin</translation>
 <translation id="1177863135347784049">Boshqa</translation>
 <translation id="1178093605842850860">Bu saytni oʻqishi va oʻzgartirishi mumkin</translation>
-<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Yanada aloqador javoblar uchun varaqlar ulashiladi.<ph name="END_BOLD"/> Yangi chatni boshlaganingizda Brave ochiq varaq kontenti va URL manzilidan foydalanadi. Bu sozlamani istalgan vaqt oʻzgartirish mumkin.</translation>
+<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Yanada aloqador javoblar uchun varaqlar ulashiladi.<ph name="END_BOLD"/> Yangi chatni boshlaganingizda Crux ochiq varaq kontenti va URL manzilidan foydalanadi. Bu sozlamani istalgan vaqt oʻzgartirish mumkin.</translation>
 <translation id="1178581264944972037">Pauza</translation>
 <translation id="117916940443676133">Elektron kalit PIN kod bilan himoyalanmagan. Kirish maʼlumotlarini boshqarish uchun avval PIN kod yarating.</translation>
 <translation id="1179400851034021914">IBAN raqami yaroqsiz</translation>
@@ -381,7 +381,7 @@ Parollarni istalgan vaqtda <ph name="GOOGLE_PASSWORD_MANAGER"/> orqali tekshiris
 <translation id="1264781984427545059">{NUM_SITES,plural, =1{Koʻp bildirishnomali 1 ta sayt topildi}other{Koʻp bildirishnomali {NUM_SITES} ta sayt topildi}}</translation>
 <translation id="1264956950255940376">Chap koʻzni yuming</translation>
 <translation id="1265094893042958831">Tavsiyalar tuzilmoqda…</translation>
-<translation id="1220306721041152328">Ilova va sozlamalaringiz Brave hisobingiz bilan kirilgan barcha ChromeOS Flex qurilmalaringizda sinxronlanadi. Brauzer sinxronizatsiyasi parametrlarini <ph name="LINK_BEGIN"/>Brave sozlamalari<ph name="LINK_END"/> orqali sozlash mumkin.</translation>
+<translation id="1220306721041152328">Ilova va sozlamalaringiz Crux hisobingiz bilan kirilgan barcha ChromeOS Flex qurilmalaringizda sinxronlanadi. Brauzer sinxronizatsiyasi parametrlarini <ph name="LINK_BEGIN"/>Crux sozlamalari<ph name="LINK_END"/> orqali sozlash mumkin.</translation>
 <translation id="1267081565119405990">Skrinshot olish yoki ekrandan qidiruvdan keyin qoʻshimcha amallarni bajarish mumkin, jumladan, Taqvimga kiritish, Google Docs hujjatini yaratish va hokazo.</translation>
 <translation id="126710816202626562">Qaysi tilgan tarjima qilinsin:</translation>
 <translation id="1267649802567297774">Yaratilgan rasm: <ph name="INDEX"/>/<ph name="SUBJECT"/>, uslub: <ph name="STYLE"/>, kayfiyat: <ph name="MOOD"/>.</translation>
@@ -507,7 +507,7 @@ Parollarni istalgan vaqtda <ph name="GOOGLE_PASSWORD_MANAGER"/> orqali tekshiris
 <translation id="1378613616312864539">Bu parametr <ph name="NAME"/> kengaytmasi tomonidan boshqariladi</translation>
 <translation id="1378715594598306389">Boshqa varaqlar</translation>
 <translation id="1380028686461971526">Tarmoqqa avtomatik ulanish</translation>
-<translation id="3390076845266164299"><ph name="LANGUAGE"/> tilidagi nutq qayta ishlanishi uchun Bravega yuborildi</translation>
+<translation id="3390076845266164299"><ph name="LANGUAGE"/> tilidagi nutq qayta ishlanishi uchun Cruxga yuborildi</translation>
 <translation id="138181280295369883">Saqlangan maʼlumotlar va boshqalarni barcha qurilmalarda olish uchun hisobingizga kiring</translation>
 <translation id="1382174183118245544">Kredit karta raqamlari</translation>
 <translation id="1383065744946263511">Asboblar paneliga mahkamlash</translation>
@@ -515,7 +515,7 @@ Parollarni istalgan vaqtda <ph name="GOOGLE_PASSWORD_MANAGER"/> orqali tekshiris
 <translation id="1383597849754832576">Avtomatik subtitr fayllarni yuklanmadi. Keyinroq urining.</translation>
 <translation id="1383861834909034572">Yuklab olingandan keyin ochish</translation>
 <translation id="1383876407941801731">Qidiruv</translation>
-<translation id="6782559435608225642">Boshqa tillardagi saytlarda Brave Tarjima taklif qilinsin</translation>
+<translation id="8524475968826094866">Boshqa tillardagi saytlarda Crux Tarjima taklif qilinsin</translation>
 <translation id="1384959399684842514">Yuklab olish pauza qilindi.</translation>
 <translation id="1386966479075994683">Varaqlarni yoyish</translation>
 <translation id="1388253969141979417">Mikrofondan foydalanishga ruxsat berilgan</translation>
@@ -677,7 +677,7 @@ Parollarni istalgan vaqtda <ph name="GOOGLE_PASSWORD_MANAGER"/> orqali tekshiris
 <translation id="151501797353681931">Safari brauzeridan import qilinganlar</translation>
 <translation id="2105853210427947841">Kod bilan namoyish qilish uchun Crux brauzeri sinxronizatsiya sozlamalarini yoqing</translation>
 <translation id="1521442365706402292">Sertifikatlarni boshqarish</translation>
-<translation id="1521655867290435174">Brave Sheets</translation>
+<translation id="1521655867290435174">Crux Sheets</translation>
 <translation id="1521933835545997395">Android telefoniga ulandi</translation>
 <translation id="1523279371236772909">Oxirgi oyda koʻrilgan</translation>
 <translation id="1523978563989812243">Matnni nutqqa aylantirish tizimlari</translation>
@@ -698,7 +698,7 @@ Parollarni istalgan vaqtda <ph name="GOOGLE_PASSWORD_MANAGER"/> orqali tekshiris
 <translation id="1535753739390684432">Kerakli matnni oʻqib eshittirish. Avval ekranning quyi qismidagi Teginib tinglash belgisini bosing va keyin matnni belgilang.</translation>
 <translation id="1536754031901697553">Uzilmoqda…</translation>
 <translation id="1536883206862903762">Bunda kengaytmalar faolsizlantiriladi va sozlamalar xavfsiz asliga qaytariladi. Varaqlar, fayllar va cookielar saqlanib qoladi. <ph name="LINK_BEGIN"/>Batafsil<ph name="LINK_END"/></translation>
-<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Yanada aloqador javoblar uchun varaqlar ulashiladi.<ph name="END_BOLD_1"/> Brave yangi chatni boshlaganingizda ochiq varaq kontenti va URL manzilidan foydalanadi. Bu sozlamani istalgan vaqt oʻzgartirish mumkin. <ph name="BEGIN_BOLD_2"/>Tashkilot maʼlumotlari yopiq va xavfsiz saqlanadi.<ph name="END_BOLD_2"/> Bu generativ AI modellarini yaxshilash uchun ishlatilmaydi.</translation>
+<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Yanada aloqador javoblar uchun varaqlar ulashiladi.<ph name="END_BOLD_1"/> Crux yangi chatni boshlaganingizda ochiq varaq kontenti va URL manzilidan foydalanadi. Bu sozlamani istalgan vaqt oʻzgartirish mumkin. <ph name="BEGIN_BOLD_2"/>Tashkilot maʼlumotlari yopiq va xavfsiz saqlanadi.<ph name="END_BOLD_2"/> Bu generativ AI modellarini yaxshilash uchun ishlatilmaydi.</translation>
 <translation id="1537254971476575106">Butun ekran rejimidagi lupa</translation>
 <translation id="1538808328818992871">Kamida <ph name="MIN_LENGTH"/> ta belgi yozilishi kerak</translation>
 <translation id="1539248305642687917">Saytlarga klaviaturadagi tugmalarni almashtirishiga ruxsat berilmasin</translation>
@@ -867,7 +867,7 @@ Parollarni istalgan vaqtda <ph name="GOOGLE_PASSWORD_MANAGER"/> orqali tekshiris
 <translation id="165448107578581061">Gemini vazifangiz ustida ishlamoqda...</translation>
 <translation id="1654580009054503925">Soʻrovlar chiqarishga ruxsat berilmagan</translation>
 <translation id="1656528038316521561">Orqa fon shaffofligi</translation>
-<translation id="4711067597921221305">Brave’ga foydalanish statistikasi va ishdan chiqish hisobotlarini jo‘natish orqali <ph name="PRODUCT_NAME"/>’ni takomillashtirishga yordam bering</translation>
+<translation id="4711067597921221305">Crux’ga foydalanish statistikasi va ishdan chiqish hisobotlarini jo‘natish orqali <ph name="PRODUCT_NAME"/>’ni takomillashtirishga yordam bering</translation>
 <translation id="1657937299377480641">Taʼlim manbalaridan foydalanadigan hisobga qayta kirish uchun ota-onangizdan ruxsat oling</translation>
 <translation id="1658424621194652532">Bu sahifa mikrofoningizga kirmoqda.</translation>
 <translation id="1660405268563702784"><ph name="APP_NAME"/> uchun yangilanish chiqdi</translation>
@@ -994,7 +994,7 @@ Parollarni istalgan vaqtda <ph name="GOOGLE_PASSWORD_MANAGER"/> orqali tekshiris
 <translation id="1763808908432309942">Yangi varaqda ochiladi</translation>
 <translation id="1764226536771329714">beta</translation>
 <translation id="1766575458646819543">Butun ekran rejimidan chiqildi</translation>
-<translation id="2780099046045177382">Parollaringizni Brave hisobingizga saqlasangiz, ularni qayta kiritish kerak boʻlmaydi</translation>
+<translation id="2780099046045177382">Parollaringizni Crux hisobingizga saqlasangiz, ularni qayta kiritish kerak boʻlmaydi</translation>
 <translation id="1767043563165955993">Android ilovalarida foydalaning</translation>
 <translation id="1767508543310534319">Tinish belgilarining oʻqilishi</translation>
 <translation id="1768212860412467516"><ph name="EXPERIMENT_NAME"/> haqida fikr-mulohaza yuboring.</translation>
@@ -1167,7 +1167,7 @@ Parollarni istalgan vaqtda <ph name="GOOGLE_PASSWORD_MANAGER"/> orqali tekshiris
 <translation id="1892453608039100484">1. Quyida <ph name="BUTTON_LABEL"/> tugmasini bosing
 2. Windows sozlamalarida <ph name="BUTTON_2"/> tugmasini bosing</translation>
 <translation id="1895658205118569222">Ishni tamomlash</translation>
-<translation id="1896353439080510710">Chatlar tekshiriladi va Brave AIʼni yaxshilash uchun foydalaniladi. Gemini bu – AI va u xato qilishi mumkin. Joylashuvingiz axborotidan iborat <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>faollikni boshqarishingiz<ph name="END_LINK_MANAGE_ACTIVITY"/> mumkin. <ph name="BEGIN_LINK_LEARN_MORE"/>Tanlovlar haqida batafsil<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="1896353439080510710">Chatlar tekshiriladi va Crux AIʼni yaxshilash uchun foydalaniladi. Gemini bu – AI va u xato qilishi mumkin. Joylashuvingiz axborotidan iborat <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>faollikni boshqarishingiz<ph name="END_LINK_MANAGE_ACTIVITY"/> mumkin. <ph name="BEGIN_LINK_LEARN_MORE"/>Tanlovlar haqida batafsil<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="1897120393475391208">Kuchli parol ishlatish</translation>
 <translation id="1897860317037652061">Tekshirilmadi</translation>
 <translation id="1898804291554630487">Bu sahifa haqida savol bering</translation>
@@ -1208,7 +1208,7 @@ Parollarni istalgan vaqtda <ph name="GOOGLE_PASSWORD_MANAGER"/> orqali tekshiris
 <translation id="192494336144674234">Quyidagi bilan ochish…</translation>
 <translation id="1925017091976104802">Joylash uchun <ph name="MODIFIER_KEY_DESCRIPTION"/> tugmalarini bosing</translation>
 <translation id="1925021887439448749">Boshqa veb-manzilni kiriting</translation>
-<translation id="8049922435917813862">Brave brauzerining eski versiyalari 2022-yil dekabr oyidan Windows qurilmalarida ochilmaydi. Yangilanishlar borligini quyidagicha tekshirish mumkin.</translation>
+<translation id="8049922435917813862">Crux brauzerining eski versiyalari 2022-yil dekabr oyidan Windows qurilmalarida ochilmaydi. Yangilanishlar borligini quyidagicha tekshirish mumkin.</translation>
 <translation id="1925907592956229423">Ishlamadimi?</translation>
 <translation id="1926339101652878330">Bu sozlamalar korporativ tartib-qoidalarga ko‘ra nazorat qilinadi. Qo‘shimcha ma’lumot olish uchun administratorga murojaat qiling.</translation>
 <translation id="1926887872692564784">Kursor</translation>
@@ -1257,7 +1257,7 @@ Parollarni istalgan vaqtda <ph name="GOOGLE_PASSWORD_MANAGER"/> orqali tekshiris
 <translation id="1956167375087861299">Himoyalangan kontentni ijro etish uchun identifikatorlardan foydalanish taqiqlangan saytlar</translation>
 <translation id="1956390763342388273">“<ph name="FOLDER_PATH"/>” jildidagi barcha fayllar yuklanadi. Bu saytga ishonsangiz, davom ettiring.</translation>
 <translation id="1956890443345590119">{NUM_EXTENSIONS,plural, =1{1 ta kengaytma tekshirildi}other{{NUM_EXTENSIONS} ta kengaytma tekshirildi}}</translation>
-<translation id="2359369082067086431">Avvalgi varaq haqida Bravega savol bering</translation>
+<translation id="2359369082067086431">Avvalgi varaq haqida Cruxga savol bering</translation>
 <translation id="1959421829481337178">Aloqa operatori taqdim qilgan aktivatsiya kodini kiriting.</translation>
 <translation id="1960211333621141174">Qoyatosh</translation>
 <translation id="1962356719152496092">Tezkor tugmasini shu yerda sozlang</translation>
@@ -1351,7 +1351,7 @@ Parollarni istalgan vaqtda <ph name="GOOGLE_PASSWORD_MANAGER"/> orqali tekshiris
 <translation id="2031487800375552010">Koʻnikmalar takroriy vazifalar uchun promptlarni oson qayta ishlatish imkonini beradi</translation>
 <translation id="2031914984822377766"><ph name="LINK_BEGIN"/>Vebsayt<ph name="LINK_END"/> uchun afzal tillarni kiriting. Tarjimalarda roʻyxat boshidagi til ishlatiladi.</translation>
 <translation id="2034346955588403444">Boshqa WiFi tarmoq qo‘shish</translation>
-<translation id="2037445849770872822">Bu Brave hisobi uchun nazorat sozlangan. Ota-ona nazoratini chuqurroq sozlash uchun Davom etish tugmasini bosing.
+<translation id="2037445849770872822">Bu Crux hisobi uchun nazorat sozlangan. Ota-ona nazoratini chuqurroq sozlash uchun Davom etish tugmasini bosing.
 
 Aks holda, hoziroq hisobdan chiqing va qurilmadagi sozlamalar oʻzgarmaydi.
 
@@ -1471,7 +1471,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="2139919072249842737">Sozlash tugmasi</translation>
 <translation id="2140788884185208305">Batareya holati</translation>
 <translation id="2142328300403846845">Havolani quyidagicha ochish</translation>
-<translation id="7156117418108654782">Oxirgi Crux varaqlarini ochish uchun <ph name="LINK1_BEGIN"/>Brave Sync<ph name="LINK1_END"/> funksiyasini yoqing. <ph name="LINK2_BEGIN"/>Batafsil<ph name="LINK2_END"/></translation>
+<translation id="9115204715486011718">Oxirgi Crux varaqlarini ochish uchun <ph name="LINK1_BEGIN"/>Crux Sync<ph name="LINK1_END"/> funksiyasini yoqing. <ph name="LINK2_BEGIN"/>Batafsil<ph name="LINK2_END"/></translation>
 <translation id="2142826581348795579">Varaqlar guruhi fokusdan yechildi</translation>
 <translation id="2143089736086572103">Ayrim kontaktlarga koʻrinadi</translation>
 <translation id="2143765403545170146">Asboblar paneli har doim to‘liq ekran rejimida ko‘rsatilsin</translation>
@@ -1485,7 +1485,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="2146263598007866206">Saytlar vaqtingizni tejash maqsadida tegishli fayllarni avtomatik ravishda birga yuklab olishi mumkin</translation>
 <translation id="2147218225094845757">Yon panelni yopish</translation>
 <translation id="2147282432401652483">buyruq</translation>
-<translation id="2147402320887035428">Bu fayl zararli dastur boʻlishi mumkin.<ph name="LINE_BREAK"/>Brave Saytlarni xavfsiz kezish tizimi bu fayl xavfsiz ekanligini tekshirmoqda — tekshiruv odatda bir necha soniya vaqt oladi.</translation>
+<translation id="2147402320887035428">Bu fayl zararli dastur boʻlishi mumkin.<ph name="LINE_BREAK"/>Crux Saytlarni xavfsiz kezish tizimi bu fayl xavfsiz ekanligini tekshirmoqda — tekshiruv odatda bir necha soniya vaqt oladi.</translation>
 <translation id="2147584561902725329">Oxirgi davriy vazifa ishga tushirilgani:</translation>
 <translation id="2148212683005708350"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="MODIFIER_THREE"/> + <ph name="KEY"/></translation>
 <translation id="2148219725039824548">Umumiy ruxsat berishda xatolik yuz berdi. Ko‘rsatilgan qurilma tarmoqda emas.</translation>
@@ -1763,7 +1763,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="2359345697448000899">Kengaytmalarni “Asbob va vositalar” menyusidagi “Kengaytmalar” bo‘limidan boshqarish mumkin.</translation>
 <translation id="2359808026110333948">Davom etish</translation>
 <translation id="2360047907847684514">Brauzerni kengaytma va mavzular bilan boyiting</translation>
-<translation id="5184079355364489096">Sahifa xulosasi, tegishli qidiruvlar va sahifa haqidagi boshqa foydali maʼlumotlarni olish uchun asboblar panelidagi Brave Qidiruv yon paneli tugmasini bosing.</translation>
+<translation id="5184079355364489096">Sahifa xulosasi, tegishli qidiruvlar va sahifa haqidagi boshqa foydali maʼlumotlarni olish uchun asboblar panelidagi Crux Qidiruv yon paneli tugmasini bosing.</translation>
 <translation id="236117173274098341">Takomillashtirish</translation>
 <translation id="2361340419970998028">Fikr-mulohaza yuborilmoqda…</translation>
 <translation id="236141728043665931">Mikrofonga ruxsat har doim taqiqlansin</translation>
@@ -1881,7 +1881,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="2457246892030921239"><ph name="APP_NAME"/> <ph name="VOLUME_NAME"/>dan fayl nusxalamoqchi.</translation>
 <translation id="2457842160081795172">Joriy kanal: <ph name="CHANNEL_NAME"/></translation>
 <translation id="2458379781610688953">Hisobni yangilash, <ph name="EMAIL"/></translation>
-<translation id="5926798067502023280">Yanada aloqador javoblar uchun varaqlar ulashiladi. Brave yangi chatni boshlaganingizda ochiq varaq kontenti va URL manzilidan foydalanadi. Bu sozlamani istalgan vaqt oʻzgartirish mumkin. Tashkilot maʼlumotlari yopiq va xavfsiz saqlanadi. Bu generativ AI modellarini yaxshilash uchun ishlatilmaydi.</translation>
+<translation id="5926798067502023280">Yanada aloqador javoblar uchun varaqlar ulashiladi. Crux yangi chatni boshlaganingizda ochiq varaq kontenti va URL manzilidan foydalanadi. Bu sozlamani istalgan vaqt oʻzgartirish mumkin. Tashkilot maʼlumotlari yopiq va xavfsiz saqlanadi. Bu generativ AI modellarini yaxshilash uchun ishlatilmaydi.</translation>
 <translation id="2459703812219683497">Aktivatsiya kodi aniqlandi</translation>
 <translation id="2459706890611560967">Varaqning <ph name="DEVICE_NAME"/> qurilmasiga translatsiyasini davom ettirish</translation>
 <translation id="245979889539926662">Skrinshot ulashish</translation>
@@ -2187,7 +2187,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="2682498795777673382">Ota-onangiz sozlamalarni yangiladi</translation>
 <translation id="2683638487103917598">Jild tarkibi saralandi</translation>
 <translation id="2685193395980129388">Ruxsat berildi: <ph name="PERMISSION_DETAILS"/></translation>
-<translation id="4772325112693163883">Bu parolni eslab qolishingiz shart emas. U Brave Parollar menejerida <ph name="ACCOUNT"/> hisobiga saqlanadi.</translation>
+<translation id="4772325112693163883">Bu parolni eslab qolishingiz shart emas. U Crux Parollar menejerida <ph name="ACCOUNT"/> hisobiga saqlanadi.</translation>
 <translation id="2690024944919328218">Til sozlamalarini ko‘rsatish</translation>
 <translation id="2691385045260836588">Model</translation>
 <translation id="2692503699962701720">Tahrirlangan matn va elementlar turini aytish vaqtida talaffuz ohangini oʻzgartirish</translation>
@@ -2340,7 +2340,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="2789486458103222910">OK</translation>
 <translation id="2790112944253231361">Bu varaqni oʻzgartirdi</translation>
 <translation id="2791529110887957050">Linux tizimini olib tashlash</translation>
-<translation id="3807389006914195744">Telefoningizdagi oxirgi Crux varaqlarini ochish uchun Brave Sync funksiyasini yoqing</translation>
+<translation id="6247637977456292120">Telefoningizdagi oxirgi Crux varaqlarini ochish uchun Crux Sync funksiyasini yoqing</translation>
 <translation id="2792697226874849938">Taqiqlangan tasvir</translation>
 <translation id="2794522004398861033">eSIM kartani sozlash uchun Wi-Fi yoki Ethernet tarmoqqa ulaning</translation>
 <translation id="2794977172822818797">Joriy saytlarni kiritish</translation>
@@ -2373,7 +2373,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="2811205483104563968">Hisoblar</translation>
 <translation id="2813094189969465044">Ota-ona nazorati</translation>
 <translation id="2814489978934728345">Ushbu sahifa yuklanishini to‘xtatish</translation>
-<translation id="2576226373705473566">Parollar Brave hisobida saqlanishi uchun sinxronizatsiyani yoqing.</translation>
+<translation id="2576226373705473566">Parollar Crux hisobida saqlanishi uchun sinxronizatsiyani yoqing.</translation>
 <translation id="281678554528702272">Eslatma: Saytga kirishning ushbu sozlamalari korporativ siyosatlar yoki maxsus API interfeyslari tomonidan oʻzgartirilishi mumkin.</translation>
 <translation id="2817435998497102771">Fon rasmi va uslubini sozlang</translation>
 <translation id="2817861546829549432">"Kuzatilmasin" yoqilsa, kezish trafigi bilan birga so'rov ham yuboriladi. Buning ta‘siri serverning javobiga va bu javob qanday tushunilishiga bog‘liq. Misol uchun, ayrim veb-saytlar javob sifatida ko‘rsatadigan reklamalar siz tashrif buyurgan veb-saytlarga asoslanmagan bo‘ladi. Ko‘pchilik veb-saytlar shunda ham kezish ma’lumotlarini to‘plab, ulardan foydalanadi - bundan maqsad, masalan, xavfsizlikni takomillashtirish, veb-saytlarida kontent, xizmatlar va reklama ko‘rsatish hamda hisobot uchun statistika yig‘ish bo‘ladi.</translation>
@@ -2451,7 +2451,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="2873956234023215251">Ilova oʻrnatilmadi. Nimadir xato ketdi.</translation>
 <translation id="2874939134665556319">Avvalgi musiqa</translation>
 <translation id="8838970305210595370">(Crux xatolik sahifalari)</translation>
-<translation id="2876369937070532032">Xavfli vaziyatlarda siz tashrif buyurgan ayrim URL manzillarni Brave serverlariga yuboradi</translation>
+<translation id="2876369937070532032">Xavfli vaziyatlarda siz tashrif buyurgan ayrim URL manzillarni Crux serverlariga yuboradi</translation>
 <translation id="2876484123356705658">Vaqt oraligʻini tanlang</translation>
 <translation id="2876556152483133018">Sayt qidiruvi</translation>
 <translation id="2877467134191447552">Saytlar va ilovalarga kirish uchun boshqa hisoblaringizni kiritishingiz mumkin.</translation>
@@ -2540,7 +2540,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="2946119680249604491">Ulanish qo‘shish</translation>
 <translation id="2946190589196900944">Ekran chegaralari</translation>
 <translation id="2946640296642327832">Bluetooth funksiyasini yoqish</translation>
-<translation id="1130593361639324030">Varaqlar guruhini ulashish yoki ularga qoʻshilish uchun Brave hisobiga kiring</translation>
+<translation id="1130593361639324030">Varaqlar guruhini ulashish yoki ularga qoʻshilish uchun Crux hisobiga kiring</translation>
 <translation id="2947605845283690091">Veb-brauzer tez ishlashi kerak. <ph name="BEGIN_LINK"/>Kengaytmalaringizni<ph name="END_LINK"/> hoziroq tekshiring.</translation>
 <translation id="2948287943780377675">{FILE_COUNT,plural, =1{Faylni shu yerga tashlang}other{Fayllarni shu yerga tashlang}}</translation>
 <translation id="2948300991547862301"><ph name="PAGE_TITLE"/> sahifasiga o‘tish</translation>
@@ -2552,7 +2552,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="2957987442574819977">Gemini kutilmagan natija berdi</translation>
 <translation id="2958721676848865875">Kengaytmani arxivlash ogohlantiruvi</translation>
 <translation id="2959127025785722291">Xatolik yuz berdi. Oxirigacha tekshirilmadi. Qaytadan urining.</translation>
-<translation id="2959474507964749987">Bu shifrlangan fayl tarkibida virus yoki zararli dastur boʻlishi mumkin.<ph name="LINE_BREAK"/>Xavfsiz ekanini tekshirish uchun fayl va uning parolini Brave Saytlarni xavfsiz kezish tekshiruviga yuboring. Tekshiruv bir necha soniya vaqt oladi.<ph name="LINE_BREAK"/>Tekshirish uchun fayl parolini kiriting.</translation>
+<translation id="2959474507964749987">Bu shifrlangan fayl tarkibida virus yoki zararli dastur boʻlishi mumkin.<ph name="LINE_BREAK"/>Xavfsiz ekanini tekshirish uchun fayl va uning parolini Crux Saytlarni xavfsiz kezish tekshiruviga yuboring. Tekshiruv bir necha soniya vaqt oladi.<ph name="LINE_BREAK"/>Tekshirish uchun fayl parolini kiriting.</translation>
 <translation id="2960942820860729477">Yangilash chastotasi</translation>
 <translation id="2960950037335552881">Bukmarklar, parollar va boshqalarni yoʻl-yoʻlakay olish uchun buni telefonda skanerlang</translation>
 <translation id="2961040541145689181">Yangi chat</translation>
@@ -2582,7 +2582,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="2979893796619951531">Saytni istisno qilish</translation>
 <translation id="2981113813906970160">Sichqonchaning katta kursorini ko‘rsatish</translation>
 <translation id="2981728693230031897">Bu sahifani Gemini bilan xulosalang</translation>
-<translation id="2796865350547626179">Brave Qidiruv ichida AI rejimida savol berish</translation>
+<translation id="3534754793500896704">Crux Qidiruv ichida AI rejimida savol berish</translation>
 <translation id="2983373101216420412">Quti batareya quvvati: <ph name="PERCENTAGE"/>%.</translation>
 <translation id="2983818520079887040">Sozlamalar...</translation>
 <translation id="2984727013951557074">Bu fayl Drive omboriga sinxronlanmoqda</translation>
@@ -2673,7 +2673,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="3032204772252313646">Avtomatik izohlash</translation>
 <translation id="3032272345862007156">Oxirgi AI mavzusi: <ph name="INDEX"/></translation>
 <translation id="3033167916029856961">Bezovta qilinmasin rejimi yoqildi</translation>
-<translation id="2503604114553969437">Brave ichida Brave Qidiruv</translation>
+<translation id="2503604114553969437">Crux ichida Crux Qidiruv</translation>
 <translation id="3036546437875325427">Flash ta’minotini yoqish</translation>
 <translation id="3036602651971781493">Saytlar mualliflik huquqi bilan himoyalangan kontentni ijro etish yoki siz qaysi brauzerdan foydalanayotganingizni aniqlash uchun kontentni himoya qilish xizmatidan foydalanishi mumkin</translation>
 <translation id="3036907164806060573">Orzu</translation>
@@ -2708,7 +2708,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="3060694926634506594">Malakalar</translation>
 <translation id="3060952009917586498">Qurilmadagi tilni almashtirish. Joriy til: <ph name="LANGUAGE"/>.</translation>
 <translation id="3060987956645097882">Telefon bilan ulanish bajarilmadi. Telefoningiz yoningizda, qulflanmagan va undagi Bluetooth, Wi-Fi yoniqligini tekshiring.</translation>
-<translation id="501178722143848696">Matn qayta ishlanishi uchun Bravega yuboriladi.</translation>
+<translation id="501178722143848696">Matn qayta ishlanishi uchun Cruxga yuboriladi.</translation>
 <translation id="306166624240243643">Yangi nom va URL manzilni tekshiring</translation>
 <translation id="3062037978804523418"><ph name="TASK_TITLE"/>: Tez orada javob bermasangiz, Gemini batareyani tejash uchun bu vazifani bajarishni toʻxtatadi</translation>
 <translation id="3062655045399308513">Brauzer maʼlumotlarini oʻchirish...</translation>
@@ -2747,7 +2747,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="3094080575472025333">Ilovalarni bloklash</translation>
 <translation id="3094521107841754472">Narx oʻzgardi: <ph name="PREVIOUS_PRICE"/> – <ph name="CURRENT_PRICE"/>.</translation>
 <translation id="3095871294753148861">Bukmarklar, parollar va boshqa brauzer maʼlumotlari asosiy hisobga sinxronlanadi.</translation>
-<translation id="5953727807257924988">Ilova va sozlamalaringiz Brave hisobingiz bilan kirilgan barcha ChromeOS Flex qurilmalaringizda sinxronlanadi. Brauzer maʼlumotlari Brave hisobingizda saqlanishini boshqarish uchun <ph name="LINK_BEGIN"/>Brave sozlamalarini<ph name="LINK_END"/> oching.</translation>
+<translation id="5953727807257924988">Ilova va sozlamalaringiz Crux hisobingiz bilan kirilgan barcha ChromeOS Flex qurilmalaringizda sinxronlanadi. Brauzer maʼlumotlari Crux hisobingizda saqlanishini boshqarish uchun <ph name="LINK_BEGIN"/>Crux sozlamalarini<ph name="LINK_END"/> oching.</translation>
 <translation id="3099754485438181407">Sozlamalarda yangi uslubni sinang. Istalgan vaqtda klassik qiyofaga qaytishingiz mumkin.</translation>
 <translation id="3101126716313987672">Xira yoritish</translation>
 <translation id="3101709781009526431">Sana va vaqt</translation>
@@ -2837,14 +2837,14 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="3165390001037658081">Ba’zi aloqa kompaniyalari bu xususiyatni bloklagan bo‘lishi mumkin.</translation>
 <translation id="316542773973815724">Navigatsiya</translation>
 <translation id="3165734944977250074">Bu fayl yoʻq boʻlgani uchun uni koʻchirish imkonsiz</translation>
-<translation id="7022835003517353063">Brave Qidiruvdan bevosita brauzerning manzillar qatoridan va yangi varaq ochilganda foydalaning.</translation>
+<translation id="2348849367147649268">Crux Qidiruvdan bevosita brauzerning manzillar qatoridan va yangi varaq ochilganda foydalaning.</translation>
 <translation id="3166443275568926403">Unumdorlik va batareya holati</translation>
 <translation id="3167446923957429259">Chapga jilmaying</translation>
 <translation id="3167562202484086668">Barcha <ph name="BRAND"/> maʼlumotlarini oʻchirish</translation>
 <translation id="3175067642577044620">Matni</translation>
 <translation id="3175862692832442091">Oʻrmon</translation>
 <translation id="3176347586396987181">Sichqoncha tugmasini biroz bosib turishda “z” ishlating</translation>
-<translation id="2317361289446458781">Brave Qidiruvni Edge brauzeriga qoʻshing</translation>
+<translation id="5574719510353856321">Crux Qidiruvni Edge brauzeriga qoʻshing</translation>
 <translation id="3177338796769255211">Barcha qurilmalaringizda bukmarklar va boshqalarni uchun hisobingizga kiring.</translation>
 <translation id="3177430966804511955">Izolyatsiyalangan veb-ilovalarni boshqarish (beta)</translation>
 <translation id="31774765611822736">Chapga yangi varaq ochish</translation>
@@ -2962,7 +2962,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="3261798996834477302">Pastdagi sayt ovozini yoqish</translation>
 <translation id="3261832505033014216"><ph name="USER_EMAIL"/> uchun kalit</translation>
 <translation id="3262261769033093854">Saytlarga sichqoncha orqali kiritilgan maʼlumotlarni yozib olish va undan foydalanish mumkin emas</translation>
-<translation id="2255934964289231599">Bu hisob <ph name="DOMAIN"/> boshqaruvidaligi uchun Brave hisobingizdan chiqmaysiz. Bukmarklar, tarix, parollar va boshqa sozlamalar endi sinxronlanmaydi. Lekin, avval sinxronlangan maʼlumotlar Brave hisobida saqlanib qoladi va ularni <ph name="BEGIN_LINK"/>Brave shaxsiy kabineti<ph name="END_LINK"/> orqali boshqarish mumkin.</translation>
+<translation id="2255934964289231599">Bu hisob <ph name="DOMAIN"/> boshqaruvidaligi uchun Crux hisobingizdan chiqmaysiz. Bukmarklar, tarix, parollar va boshqa sozlamalar endi sinxronlanmaydi. Lekin, avval sinxronlangan maʼlumotlar Crux hisobida saqlanib qoladi va ularni <ph name="BEGIN_LINK"/>Crux shaxsiy kabineti<ph name="END_LINK"/> orqali boshqarish mumkin.</translation>
 <translation id="3262986719682892278">Juda katta</translation>
 <translation id="3264544094376351444">Sans-serif shrift</translation>
 <translation id="3264582393905923483">Kontekst</translation>
@@ -3072,7 +3072,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="3348973040180736882">Arxivdan chiqarilmqoda</translation>
 <translation id="3349933790966648062">Xotira sarfi</translation>
 <translation id="3351472127384196879">Pero tugmalarini kiritish yoki belgilash</translation>
-<translation id="2198340416484774609">Brave brauzerining eski versiyalari 2022-yil dekabr oyidan Mac qurilmalarida ochilmaydi. Yangilanishlar borligini quyidagicha tekshirish mumkin.</translation>
+<translation id="2198340416484774609">Crux brauzerining eski versiyalari 2022-yil dekabr oyidan Mac qurilmalarida ochilmaydi. Yangilanishlar borligini quyidagicha tekshirish mumkin.</translation>
 <translation id="3354972872297836698"><ph name="DEVICE_NAME"/> qurilmasiga ulanmadi; qayta urinish uchun qurilmani tanlang</translation>
 <translation id="335581015389089642">Ovoz berish</translation>
 <translation id="3355936511340229503">Ulanish xatoligi</translation>
@@ -3175,7 +3175,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="3431715928297727378"><ph name="WINDOW_TITLE"/> - <ph name="MEMORY_VALUE"/> ochildi</translation>
 <translation id="3432762828853624962">Worker’ning ajratiladigan obyektlari</translation>
 <translation id="3433507769937235446">Ishlatilmayotganida qulflash</translation>
-<translation id="3044702330949941099">Brave Parollar menejeriga qoʻshimcha ruxsat kerak</translation>
+<translation id="3044702330949941099">Crux Parollar menejeriga qoʻshimcha ruxsat kerak</translation>
 <translation id="3434107140712555581"><ph name="BATTERY_PERCENTAGE"/>%</translation>
 <translation id="3434475275396485144">Bu sozlama telefoningiz administratori tomonidan boshqariladi</translation>
 <translation id="3434512374684753970">Audio va video</translation>
@@ -3482,7 +3482,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="3652181838577940678">Stilus tugmalarini tayinlash</translation>
 <translation id="3653160965917900914">Fayllarni tarmoqda ulashish</translation>
 <translation id="3653227677390502622">Moslashuvchan</translation>
-<translation id="3653887973853407813">Bu kengaytmani ishlata olmaysiz. Ota-ona yoki vasiy Brave uchun “Saytlar, ilovalar va kengaytmalar uchun ruxsatlar” funksiyasini faolsizlantirgan.</translation>
+<translation id="3653887973853407813">Bu kengaytmani ishlata olmaysiz. Ota-ona yoki vasiy Crux uchun “Saytlar, ilovalar va kengaytmalar uchun ruxsatlar” funksiyasini faolsizlantirgan.</translation>
 <translation id="3653999333232393305"><ph name="HOST"/> saytiga mikrofondan foydalanishiga ruxsat berilaversin</translation>
 <translation id="3654045516529121250">Qulayliklar sozlamalarini o‘qish</translation>
 <translation id="3654682977761834281">Saytlardan joylangan maʼlumotlar</translation>
@@ -3596,7 +3596,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="3727473233247516571">Orqaga qaytarilgan kesh subfreymi: <ph name="BACK_FORWARD_CACHE_PAGE_URL"/></translation>
 <translation id="3727558469988088200">Kirish kalitlari olish</translation>
 <translation id="3727843212509629024">PIN kod xato. Qayta urinish</translation>
-<translation id="8077319455765501118">MacOS Keychain bilan Brave Parol menejeridan foydalanish uchun Brave brauzerini qayta ishga tushiring va Keychainʼdan foydalanish ruxsatini bering. Qayta ishga tushirilgandan keyin varaqlar qayta ochiladi.</translation>
+<translation id="8077319455765501118">MacOS Keychain bilan Crux Parol menejeridan foydalanish uchun Crux brauzerini qayta ishga tushiring va Keychainʼdan foydalanish ruxsatini bering. Qayta ishga tushirilgandan keyin varaqlar qayta ochiladi.</translation>
 <translation id="3728188878314831180">Telefondagi bildirishnomalarni nusxalash</translation>
 <translation id="3728572446941976198">AI funksiyalarini yaxshilashda xodimlar kontentingizdan foydalanmaydi. Tashkilotingiz bu sozlamalarni istalgan vaqt oʻzgartirishi mumkin.</translation>
 <translation id="3728681439294129328">Tarmoq manzilini sozlash</translation>
@@ -3716,7 +3716,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="380329542618494757">Ism</translation>
 <translation id="3803345858388753269">Video sifati</translation>
 <translation id="3803367742635802571">Siz tashrif buyurgan saytlar toʻgʻri ishlamay qolishi mumkin</translation>
-<translation id="380408572480438692">Unumdorlik ma’lumotlarini yig‘ish yordamida Brave tizim faoliyatiga yaxshilanishlar kiritadi. Ma’lumotlar faqatgina foydalanuvchi fikr-mulohaza jo‘natish (Alt-Shift-I) vaqtida unumdorlik ma’lumotlarini biriktirsa jo‘natiladi. Xohlagan vaqtda bu sahifaga qaytib ma’lumotlarni yig‘ish funksiyasini o‘chirib qo‘yish mumkin.</translation>
+<translation id="380408572480438692">Unumdorlik ma’lumotlarini yig‘ish yordamida Crux tizim faoliyatiga yaxshilanishlar kiritadi. Ma’lumotlar faqatgina foydalanuvchi fikr-mulohaza jo‘natish (Alt-Shift-I) vaqtida unumdorlik ma’lumotlarini biriktirsa jo‘natiladi. Xohlagan vaqtda bu sahifaga qaytib ma’lumotlarni yig‘ish funksiyasini o‘chirib qo‘yish mumkin.</translation>
 <translation id="3805079316250491151">Yangi tugma nomi</translation>
 <translation id="3807249107536149332">Kirish ekranida “<ph name="EXTENSION_NAME"/>” kengaytmasidan (identifikatori: <ph name="EXTENSION_ID"/>) foydalanish taqiqlanadi.</translation>
 <translation id="3807747707162121253">&amp;Bekor qilish</translation>
@@ -3755,7 +3755,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="3825635794653163640">Bildiruv kelganda ilova belgisida nuqta chiqsin</translation>
 <translation id="3826071569074535339">Harakat sensorlaridan foydalanishga ruxsat berilgan</translation>
 <translation id="3826086052025847742">ChromeOS Flex jurnallari</translation>
-<translation id="3826440694796503677">Boshqa Brave hisoblarini qoʻshish administrator tomonidan oʻchirib qoʻyilgan</translation>
+<translation id="3826440694796503677">Boshqa Crux hisoblarini qoʻshish administrator tomonidan oʻchirib qoʻyilgan</translation>
 <translation id="3827548509471720579">Ekran yorqinligi</translation>
 <translation id="3827774300009121996">&amp;To‘liq ekran rejimi</translation>
 <translation id="3828029223314399057">Xatcho‘plardan qidirish</translation>
@@ -3829,11 +3829,11 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="3877209288227498506">Varaq ustidagi bildirgida xotira sarfi va rasmlar chiqishini tanlang</translation>
 <translation id="3879748587602334249">Yuklanmalar menejeri</translation>
 <translation id="3880513902716032002">Siz kiradigan ayrim sahifalar oldindan yuklanadi</translation>
-<translation id="6655425225434903659">Bu sahifadan Brave orqali qidirish</translation>
+<translation id="6655425225434903659">Bu sahifadan Crux orqali qidirish</translation>
 <translation id="3884152383786131369">Bir nechta tilda chiqadigan veb kontent shu roʻyxatdagi birinchi mos tilni ishlatadi. Bu parametrlar brauzeringiz sozlamalari bilan sinxronlanadi. <ph name="BEGIN_LINK_LEARN_MORE"/>Batafsil<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="3885112598747515383">Yangilanishlar administrator tomonidan boshqariladi</translation>
 <translation id="3888501106166145415">Aloqador Wi-Fi tarmoqlari</translation>
-<translation id="3518294595762833244">Wi-Fi Sync ishlatish uchun Brave Sync funksiyasini yoqing</translation>
+<translation id="9187973175391273789">Wi-Fi Sync ishlatish uchun Crux Sync funksiyasini yoqing</translation>
 <translation id="389313931326656921">“Keyingi” uchun kalitni tayinlash</translation>
 <translation id="3893268973182382220">Bu panel yuklanmadi</translation>
 <translation id="3893536212201235195">Qulayliklar sozlamarini o‘qish va o‘zgartirish</translation>
@@ -3868,7 +3868,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="3917644013202553949">Fayllarni sinxronlash uchun joy yetarli emas. Biroz joy oching.</translation>
 <translation id="3919145445993746351">Kengaytmalardan barcha qurilmalaringizda foydalanish uchun sinxronizatsiyani yoqing</translation>
 <translation id="3919229493046408863">Qurilmalar yaqinligida bildirishnoma kelmasin</translation>
-<translation id="3937043680469836680">Brave brauzerining eski versiyalari 2022-yil dekabr oyidan Mac qurilmalarida ochilmaydi. Yangi versiyaga yangilash yoki ushbu ilovani olib tashlash uchun administratoringizga murojaat qiling.</translation>
+<translation id="3937043680469836680">Crux brauzerining eski versiyalari 2022-yil dekabr oyidan Mac qurilmalarida ochilmaydi. Yangi versiyaga yangilash yoki ushbu ilovani olib tashlash uchun administratoringizga murojaat qiling.</translation>
 <translation id="3919376399641777316">Google Drive xotirasidan foydalanadi</translation>
 <translation id="3919798653937160644">Bu oynada ochiladigan sahifalar brauzer tarixida qolmaydi, barcha ochiq turgan Mehmon oynalarini yopganingizdan keyin ular kompyuterda cookie fayli singari iz ham qoldirmaydi. Ammo, yuklab olingan fayllar saqlanib qoladi.</translation>
 <translation id="3920909973552939961">Toʻlov vositalarini oʻrnatish taqiqlangan</translation>
@@ -4041,7 +4041,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="4048295959689903187">Audio chiqishini tanlang</translation>
 <translation id="4048384495227695211"><ph name="FILE_NAME"/>: jildda chiqarish</translation>
 <translation id="404894744863342743">Bu qurilma foydalanuvchilari parollaringizni koʻrmasligi uchun fayl yuklab olinganidan keyin uni oʻchirib tashlang.</translation>
-<translation id="6514195189436761077">{COUNT,plural, =1{# ta kontakt aloqada emas. Ular bilan Nearby Share ishlatish uchun kontaktlaringizga ularning Brave hisobidagi email manzilini kiriting.}other{# ta kontant aloqada emas. Ular bilan Nearby Share ishlatish uchun kontaktlaringizga ularning Brave hisoblaridagi email manzillarini kiriting.}}</translation>
+<translation id="6514195189436761077">{COUNT,plural, =1{# ta kontakt aloqada emas. Ular bilan Nearby Share ishlatish uchun kontaktlaringizga ularning Crux hisobidagi email manzilini kiriting.}other{# ta kontant aloqada emas. Ular bilan Nearby Share ishlatish uchun kontaktlaringizga ularning Crux hisoblaridagi email manzillarini kiriting.}}</translation>
 <translation id="4050225813016893843">Autentifikatsiya usuli</translation>
 <translation id="4050379682069019014">“<ph name="MAIN_GESTURE"/>” va “<ph name="CONFLICTING_GESTURE"/>” ishoralari zid boʻlishi mumkin. Boshqa ishorani tanlash tavsiya etiladi.</translation>
 <translation id="4050534976465737778">Ikkala qurilma ham ochiq, orasidagi masofa yaqin va Bluetooth yoniq ekanini tekshiring. Agar kontaktlardan tashqari Chromebook qurilmasiga fayl yuborsangiz, unda Yaqin-atrofga yuborish (holat qatorida Yaqin-atrofga yuborishni tanlang) funksiyasi yoniqligini tekshiring. <ph name="LINK_BEGIN"/>Batafsil<ph name="LINK_END"/></translation>
@@ -4098,7 +4098,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="4095507791297118304">Asosiy ekran</translation>
 <translation id="4096421352214844684">Telefoningiz hotspotiga avtomatik ulanish.</translation>
 <translation id="4096797685681362305">Avvalgi hafta koʻrilgan</translation>
-<translation id="4888839742663123585">Brave orqali qidirish</translation>
+<translation id="4888839742663123585">Crux orqali qidirish</translation>
 <translation id="4098667039111970300">Asboblar panelida stilus vositalari</translation>
 <translation id="4100020874626534113">Moslashuvchan diakritik tayinlovga ruxsat bering. Masalan, “ánh” natijasini olish uchun “anhs” yoki “asnh” yozing</translation>
 <translation id="4100733287846229632">Qurilmada bo‘sh joy deyarli qolmadi</translation>
@@ -4339,7 +4339,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="429344752071832554">Guruhni fokusdan yechish</translation>
 <translation id="4294392694389031609"><ph name="FILE_NAME"/> yuklanmalar tarixidan oʻchirildi, lekin fayl qurilmangizda saqlangan</translation>
 <translation id="429530814437327574">Ustma-ust chiqarish</translation>
-<translation id="4295979599050707005"><ph name="USER_EMAIL"/> hisobingizga qaytadan kirib, Brave va Google Play hisobingizni saytlar, ilova va kengaytmalarga kirishda ishlatishiga ruxsat berishingizni tasdiqlang. Bu hisobni olib tashlashingiz ham mumkin. <ph name="LINK_BEGIN"/>Batafsil<ph name="LINK_END"/></translation>
+<translation id="4295979599050707005"><ph name="USER_EMAIL"/> hisobingizga qaytadan kirib, Crux va Google Play hisobingizni saytlar, ilova va kengaytmalarga kirishda ishlatishiga ruxsat berishingizni tasdiqlang. Bu hisobni olib tashlashingiz ham mumkin. <ph name="LINK_BEGIN"/>Batafsil<ph name="LINK_END"/></translation>
 <translation id="4296632172536745000">Bu saytdagi asl parolingizning ommaviy oshkor qilingani aniqlandi. <ph name="DATE"/> sanasida <ph name="BRAND"/> orqali parolingizni avtomatik almashtirishni soʻragansiz.</translation>
 <translation id="4297219207642690536">Qayta ishga tushirish va asliga qaytarish</translation>
 <translation id="4297813521149011456">Ekran holati</translation>
@@ -4424,7 +4424,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="4363262124589131906">Mening diskim jildidagi yangi fayllar bu Chromebookka avtomatik sinxronlanmay qoladi</translation>
 <translation id="4364129298304269786">Saytlar mualliflik huquqi bilan himoyalangan kontentni ijro etish uchun kontentni himoya qilish xizmatidan foydalanishi mumkin</translation>
 <translation id="4364327530094270451">Qovun</translation>
-<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 ta obyekt faqat shu qurilmaga saqlangan. Boshqa qurilmalarda foydalanish uchun uni Brave hisobingizda saqlang.}other{{ITEM_COUNT} ta element faqat bu qurilmaga saqlanadi. Boshqa qurilmalarda foydalanish uchun ularni Brave hisobingizda saqlang.}}</translation>
+<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 ta obyekt faqat shu qurilmaga saqlangan. Boshqa qurilmalarda foydalanish uchun uni Crux hisobingizda saqlang.}other{{ITEM_COUNT} ta element faqat bu qurilmaga saqlanadi. Boshqa qurilmalarda foydalanish uchun ularni Crux hisobingizda saqlang.}}</translation>
 <translation id="4364567974334641491">“<ph name="APP_NAME"/>” ilovasi oynaga kirish uchun ruxsat berdi.</translation>
 <translation id="4364830672918311045">Bildirishnomalarni ko‘rsatish</translation>
 <translation id="4367971618859387374">Chiqadigan ism</translation>
@@ -4444,7 +4444,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="4378363201814870400">Tezroq kezish uchun parollar, toʻlov usullari, manzillar va ID kartalar kabi avtomatik kiritish maʼlumotlarini boshqaring</translation>
 <translation id="4378551569595875038">Ulanmoqda...</translation>
 <translation id="4378589147979399051">Sichqoncha kursorini asosiy klaviatura orqali boshqaring</translation>
-<translation id="30088850081141729">“<ph name="SEARCH_TERMS"/>” haqida Bravega savol berish</translation>
+<translation id="30088850081141729">“<ph name="SEARCH_TERMS"/>” haqida Cruxga savol berish</translation>
 <translation id="4379097572583973456">Saytga rasm, reklama va matn kabi boshqa saytlar kontenti ham joylanishi mumkin. Bu saytlar ham maʼlumotlarni saqlashi mumkin.</translation>
 <translation id="4379281552162875326">“<ph name="APP_NAME"/>” oʻchirib tashlansinmi?</translation>
 <translation id="4379623957571212011">Mavzuni darhol tatbiq qilish uchun rasm tanlang</translation>
@@ -4504,7 +4504,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="44137799675104237">Matnni tabiiy ovozda tinglash</translation>
 <translation id="4414051792721275732">Bosish imo-ishorasini bajarganingizda, koʻproq nazorat qilish uchun sichqoncha tezligi pasayadi. Bosishni yakunlash uchun imo-ishorani yana bajaring.</translation>
 <translation id="441418754432585599"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="KEY"/></translation>
-<translation id="5749788945734786627">Brave hisobingizni boshqaring</translation>
+<translation id="5749788945734786627">Crux hisobingizni boshqaring</translation>
 <translation id="4415815425191869676">Quyidagi saytlar doim faol qolsin</translation>
 <translation id="4416582610654027550">Yaroqli URL manzil kiriting</translation>
 <translation id="4417555042033340400">{NUM_TABS,plural, =1{Bu varaqni pauza qilish}other{Bu varaqlarni pauza qilish}}</translation>
@@ -4654,7 +4654,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="4553526521109675518">Qurilmadagi tilni almashtirish uchun Chromebookni qayta ishga tushiring. <ph name="BEGIN_LINK_LEARN_MORE"/>Batafsil<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="4553807334824079753">Bu ilovaning yangi versiyasi talab qilinadi</translation>
 <translation id="4555769855065597957">Soya</translation>
-<translation id="4808253054156608144">Parollar Brave hisobida saqlanishi uchun sinxronizatsiyani yoqing.</translation>
+<translation id="4808253054156608144">Parollar Crux hisobida saqlanishi uchun sinxronizatsiyani yoqing.</translation>
 <translation id="4556072422434361369"><ph name="SENDER_NAME"/> <ph name="WEBSITE_NAME"/> uchun parolni ulashdi. Siz undan kirish shaklida foydalanishingiz mumkin.</translation>
 <translation id="4558542033859106586"><ph name="TARGET_APP"/> ilovasida ochish</translation>
 <translation id="4558946868955275132">Faqat til tanlash imkoni bor ilovalar shu yerda chiqadi</translation>
@@ -4706,7 +4706,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="4589197033939192905"><ph name="PASSWORD_DOMAIN"/> va <ph name="DOMAIN"/> resurslari bogʻliq shekilli. Bu paroldan foydalanishdan oldin <ph name="DOMAIN"/> resursi ishonchli ekanini tekshiring.</translation>
 <translation id="4589713469967853491">Jurnallar odatda Yuklanmalar jildiga yoziladi.</translation>
 <translation id="459204634473266369">Hech qanday qurilma <ph name="PRIMARY_EMAIL"/> manziliga saqlanmagan</translation>
-<translation id="1653778465074725875">Brave orqali bu rasm haqida savol berish</translation>
+<translation id="1653778465074725875">Crux orqali bu rasm haqida savol berish</translation>
 <translation id="4592891116925567110">Stilus yordamida chizish ilovasi</translation>
 <translation id="4593021220803146968"><ph name="URL"/> manzilga &amp;o‘tish</translation>
 <translation id="4593962599442730215">Sozlamalarni oʻzgartiring</translation>
@@ -4728,7 +4728,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="4608500690299898628">&amp;Qidirish...</translation>
 <translation id="4609164937357979319">Hisobni tanlash</translation>
 <translation id="4610022258080608778">Tanlov tugmasini tahrirlash</translation>
-<translation id="5734301252738777383">Bu sahifadan Brave orqali qidirish</translation>
+<translation id="5734301252738777383">Bu sahifadan Crux orqali qidirish</translation>
 <translation id="4610493438923139095">Ishonchsiz</translation>
 <translation id="4610637590575890427">Balki <ph name="SITE"/> saytiga o‘tmoqchi bo‘lgandirsiz?</translation>
 <translation id="4611619000650855880">Sichqonchaning chap tugmasi tanlansa, ikki marta bosishda “/” ishlating</translation>
@@ -4743,7 +4743,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="4619910360235236556">Tanlangan matnni chop etish...</translation>
 <translation id="4620757807254334872">sichqoncha</translation>
 <translation id="4620809267248568679">Bu parametr kengaytma tomonidan kuchga kiritilgan.</translation>
-<translation id="6043913159431614914">Qoʻshimcha foydali axborot olish uchun bu sahifani Brave orqali qidiring</translation>
+<translation id="6043913159431614914">Qoʻshimcha foydali axborot olish uchun bu sahifani Crux orqali qidiring</translation>
 <translation id="4622051949285931942">Avtomatik yangilanishlar faolsizlantirilsinmi?</translation>
 <translation id="4623167406982293031">Hisobni tasdiqlang</translation>
 <translation id="4623894491222334521">Shaxsni tasdiqlovchi hujjatlar</translation>
@@ -4814,7 +4814,7 @@ Oʻz qurilmangizda Family Link ilovasini oʻrnatib, bu hisob sozlamalarini boshq
 <translation id="4676595058027112862">Phone Hub, Batafsil</translation>
 <translation id="4676616966096505747">Ayrim maʼlumotlar hisobga hali saqlanmagan</translation>
 <translation id="4677772697204437347">GPU xotirasi</translation>
-<translation id="467809019005607715">Brave Slides</translation>
+<translation id="467809019005607715">Crux Slides</translation>
 <translation id="4678848110205818817">Kredit/debit karta</translation>
 <translation id="4679018849559620189">Uning yordamida istalgan qurilmada saqlangan kalitlarni ochish mumkin</translation>
 <translation id="467907880657121641">iPhone</translation>
@@ -4995,7 +4995,7 @@ Kichiklashtirish uchun Ctrl+Alt+Yorqinlikni pasaytirish tugmalarini bosing.</tra
 <translation id="4814114628197290459">IBAN raqamini oʻchirish</translation>
 <translation id="4814378367953456825">Bu barmoq izini nomlang</translation>
 <translation id="4816336393325437908">{COUNT,plural, =1{1 ta bukmark oʻchirib tashlandi}other{{COUNT} ta bukmark oʻchirib tashlandi}}</translation>
-<translation id="481689174647911539">Bu fayl virus yoki zararli boʻlishi mumkin.<ph name="LINE_BREAK"/>Xavfsiz ekanligini tekshirish uchun uni Brave saytlarni xavfsiz kezish tekshiruviga yuborish mumkin. Tekshiruv uchun odatda bir necha soniya ketadi.</translation>
+<translation id="481689174647911539">Bu fayl virus yoki zararli boʻlishi mumkin.<ph name="LINE_BREAK"/>Xavfsiz ekanligini tekshirish uchun uni Crux saytlarni xavfsiz kezish tekshiruviga yuborish mumkin. Tekshiruv uchun odatda bir necha soniya ketadi.</translation>
 <translation id="4818449958253566215">Start menyusiga qoʻshilmoqda</translation>
 <translation id="481852950686014162">Gemini va AI rejimida qolgan joydan davom ettiring</translation>
 <translation id="4819323978093861656">{0,plural, =0{Yopilmoqda.}=1{1 soniyada yopiladi.}other{# soniyada yopiladi.}}</translation>
@@ -5007,7 +5007,7 @@ Kichiklashtirish uchun Ctrl+Alt+Yorqinlikni pasaytirish tugmalarini bosing.</tra
 <translation id="4823484602432206655">Foydalanuvchilar va qurilmalar sozlamalarini ko‘rish va o‘zgartirish</translation>
 <translation id="4824037980212326045">Linux tizimini zaxiralash va tiklash</translation>
 <translation id="4824263260587281352">“<ph name="KEY_COMBINATION"/>” tugmalar birikmasini oʻzgartirish</translation>
-<translation id="8721059978774585764">Brave hisobi: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
+<translation id="8721059978774585764">Crux hisobi: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
 <translation id="4824958205181053313">Sinxronizatsiya bekor qilinsinmi?</translation>
 <translation id="5987361654425302510">Crux Root Store haqida batafsil (yangi varaqda ochiladi).</translation>
 <translation id="4825532258163983651">Kod oʻchmadi</translation>
@@ -5015,7 +5015,7 @@ Kichiklashtirish uchun Ctrl+Alt+Yorqinlikni pasaytirish tugmalarini bosing.</tra
 <translation id="4669521519473361101">Crux Root Store tarkibida Chrome Root Program doirasida ishonchli hisoblangan sertifikatlar markazi taqdim qilgan sertifikatlar saqlanadi. Sertifkatlar roʻyxati muntazam yangilanadi.</translation>
 <translation id="4827283332383516812">Kartani olib tashlash</translation>
 <translation id="4827675678516992122">Ulanmadi</translation>
-<translation id="4536267179863600153">Brave brauzeridagi kengaytirilgan imlo tekshiruvi (imlo tekshiruvi takliflari chiqishi uchun matnlar Bravega yuboriladi)</translation>
+<translation id="4536267179863600153">Crux brauzeridagi kengaytirilgan imlo tekshiruvi (imlo tekshiruvi takliflari chiqishi uchun matnlar Cruxga yuboriladi)</translation>
 <translation id="4827904420700932487">Bu rasm uchun QR kod yaratish</translation>
 <translation id="4827970183019354123">URL tekshirgich</translation>
 <translation id="4828567746430452681">“<ph name="EXTENSION_NAME"/>” endi ishlamaydi</translation>
@@ -5026,7 +5026,7 @@ Kichiklashtirish uchun Ctrl+Alt+Yorqinlikni pasaytirish tugmalarini bosing.</tra
 <translation id="4835598628985424375">Ogʻizni yumib turing</translation>
 <translation id="4835677468087803981">PIN kodni berkitish</translation>
 <translation id="4836504898754963407">Barmoq izlari</translation>
-<translation id="7528143959514158804">Brave Qidiruviga qaytarilsinmi?</translation>
+<translation id="5874707827918919153">Crux Qidiruviga qaytarilsinmi?</translation>
 <translation id="4838170306476614339">Telefondagi suratlar, media fayllar va bildirishnomalarni ochish</translation>
 <translation id="4838327282952368871">Xayolparast</translation>
 <translation id="4838836835474292213">Klipborddan o‘qishga ruxsat berildi</translation>
@@ -5062,7 +5062,7 @@ Kichiklashtirish uchun Ctrl+Alt+Yorqinlikni pasaytirish tugmalarini bosing.</tra
 <translation id="4854603338816296098">Manzil olib tashlandi</translation>
 <translation id="485480310608090163">Yana sozlamalar va ruxsatlar</translation>
 <translation id="4857304314344645169">Istalgan muammoni bosqichma-bosqich yechish bilan tanishing.</translation>
-<translation id="1913048435257025864">Avvalgi sahifa haqida Bravega savol bering: <ph name="PAGE_TITLE"/></translation>
+<translation id="1913048435257025864">Avvalgi sahifa haqida Cruxga savol bering: <ph name="PAGE_TITLE"/></translation>
 <translation id="485806788160414322">Media ijrosi yoki pauza</translation>
 <translation id="4858913220355269194">Futbol</translation>
 <translation id="4860012864737017059">Oxirgi varaq</translation>
@@ -5234,7 +5234,7 @@ Kichiklashtirish uchun Ctrl+Alt+Yorqinlikni pasaytirish tugmalarini bosing.</tra
 <translation id="4980805016576257426">Bu kengaytma zararli bo‘lishi mumkin.</translation>
 <translation id="1155815349907965796">Parolingiz ulashilmadi. Internet aloqasini tekshiring va Crux tizimiga kiring. Keyin qayta urining.</translation>
 <translation id="498624032394115435">Havolaga ega har kim barcha varaqlarni tahrirlashi mumkin.</translation>
-<translation id="6814280300414171363">Nimani sinxronlashni istalgan vaqtda sozlamalar orqali tanlash mumkin. Brauzer tarixi asosida Brave Qidiruv va boshqa xizmatlarni moslashtirishi mumkin.</translation>
+<translation id="6814280300414171363">Nimani sinxronlashni istalgan vaqtda sozlamalar orqali tanlash mumkin. Brauzer tarixi asosida Crux Qidiruv va boshqa xizmatlarni moslashtirishi mumkin.</translation>
 <translation id="4986728572522335985">Bunda elektron kalitdagi barcha maʼlumotlar, jumladan, PIN kodlar ham tozalab tashlanadi</translation>
 <translation id="4988526792673242964">Sahifalar</translation>
 <translation id="4989479404508898003">Brauzer tarixida nafaqat sarlavha yoki URL manzil, balki sahifa kontenti orqali ham qidirish va yaxshiroq natijalarni olish mumkin.</translation>
@@ -5253,7 +5253,7 @@ Kichiklashtirish uchun Ctrl+Alt+Yorqinlikni pasaytirish tugmalarini bosing.</tra
 <translation id="4997086284911172121">Internet aloqasi yo‘q.</translation>
 <translation id="4998430619171209993">Yoniq</translation>
 <translation id="4999804342505941663">Bezovta qilinmasin rejimini yoqing</translation>
-<translation id="2033688757301422080">AI rejimidagi Brave Qidiruv</translation>
+<translation id="2033688757301422080">AI rejimidagi Crux Qidiruv</translation>
 <translation id="5001526427543320409">Tashqi cookie fayllar</translation>
 <translation id="5003070249435823986">Ishora bilan varaqlash rejimini yoqish. Varaqlash vaqtida yoʻnalish bosh harakati asosida aniqlanadi. Varaqlash rejimini faolsizlantirish uchun ishorani takrorlang.</translation>
 <translation id="5003993274120026347">Keyingi gap</translation>
@@ -5284,7 +5284,7 @@ Kichiklashtirish uchun Ctrl+Alt+Yorqinlikni pasaytirish tugmalarini bosing.</tra
 <translation id="5022206631034207923">Ekran qulfi, sozlamalar</translation>
 <translation id="5024511550058813796">Brauzer tarixingiz barcha qurilmalaringizda sinxronlanadi va ishni qolgan joyingizdan davom ettira olasiz</translation>
 <translation id="5024992827689317672">Axborot oʻchirildi</translation>
-<translation id="5026492829171796515">Brave hisobini kiritish uchun kiring</translation>
+<translation id="5026492829171796515">Crux hisobini kiritish uchun kiring</translation>
 <translation id="5026806129670917316">Wi-Fi aloqasini yoqish</translation>
 <translation id="5026874946691314267">Bu xabar boshqa ko‘rsatilmasin</translation>
 <translation id="5027550639139316293">Email sertifikati</translation>
@@ -5292,7 +5292,7 @@ Kichiklashtirish uchun Ctrl+Alt+Yorqinlikni pasaytirish tugmalarini bosing.</tra
 <translation id="5031769842769721381">{SELECTED_ITEMS,plural, =0{Manzillar}=1{Manzillar ({SELECTED_ITEMS})}other{Manzillar ({SELECTED_ITEMS})}}</translation>
 <translation id="5032430150487044192">QR kod yaratilmadi</translation>
 <translation id="5033137252639132982">Harakat sensorlaridan foydalanish taqiqlangan</translation>
-<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> nomingizdan Brave Parollar menejeridan foydalanishi mumkin. <ph name="BEGIN_LINK"/><ph name="ACTOR_NAME"/> maʼlumotlaringizni qanday qayta ishlashi haqida batafsil<ph name="END_LINK"/></translation>
+<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> nomingizdan Crux Parollar menejeridan foydalanishi mumkin. <ph name="BEGIN_LINK"/><ph name="ACTOR_NAME"/> maʼlumotlaringizni qanday qayta ishlashi haqida batafsil<ph name="END_LINK"/></translation>
 <translation id="5035846135112863536"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/> orqali batafsil axborot olish uchun "Batafsil" bandini tanlang.</translation>
 <translation id="5037676449506322593">Hammasini belgilash</translation>
 <translation id="5038621320029329200">Ishonchli sertifikatlar</translation>
@@ -5407,7 +5407,7 @@ Kichiklashtirish uchun Ctrl+Alt+Yorqinlikni pasaytirish tugmalarini bosing.</tra
 <translation id="5119173345047096771">Mozilla Firefox</translation>
 <translation id="5120886753782992638">Ochish uchun bosing: <ph name="APPROVED_URL"/></translation>
 <translation id="5121130586824819730">Diskda yetarli bo‘sh joy qolmadi. Boshqa jildni tanlang yoki diskda joy bo‘shating.</translation>
-<translation id="2995025030822668865">Brave Qidiruv yon panelda joylashgan</translation>
+<translation id="2995025030822668865">Crux Qidiruv yon panelda joylashgan</translation>
 <translation id="5123433949759960244">Basketbol</translation>
 <translation id="5125714798187802869">Faollashtirish</translation>
 <translation id="5125751979347152379">Yaroqsiz URL manzil.</translation>
@@ -5422,11 +5422,11 @@ Kichiklashtirish uchun Ctrl+Alt+Yorqinlikni pasaytirish tugmalarini bosing.</tra
 <translation id="5130080518784460891">Eten</translation>
 <translation id="5130675701626084557">Profilni yuklab olinmadi. Keyinroq qayta urining yoki yordam olish uchun aloqa operatoriga murojaat qiling.</translation>
 <translation id="5131591206283983824">Sensorli panelga teginib tortish</translation>
-<translation id="112893101983775894">Google Drive xizmatidagi kontentga faqat ushbu fayllarni qidirish funksiyasini taqdim etish uchun ruxsat berilgan Ruxsat Brave Qidiruvni yaxshilash uchun ishlatilmaydi. Faylni ochiq yuklamasangiz, Google Drive kontentingizga kira olmaydi.</translation>
+<translation id="112893101983775894">Google Drive xizmatidagi kontentga faqat ushbu fayllarni qidirish funksiyasini taqdim etish uchun ruxsat berilgan Ruxsat Crux Qidiruvni yaxshilash uchun ishlatilmaydi. Faylni ochiq yuklamasangiz, Google Drive kontentingizga kira olmaydi.</translation>
 <translation id="5133035646508467110">Bu qurilmani boshqalar bilan birga ishlatsangiz, saqlangan parollaringizdan foydalanishda barmoq izidan foydalanishingiz mumkin</translation>
 <translation id="5135533361271311778">Xatcho‘p yaratib bo‘lmadi.</translation>
 <translation id="513555878193063507">Yangi APN kiritish</translation>
-<translation id="3013375958255760305">Bu rasmni Brave orqali qidirish</translation>
+<translation id="3013375958255760305">Bu rasmni Crux orqali qidirish</translation>
 <translation id="5136343472380336530">Ikkala qurilma ham ochiq, orasidagi masofa yaqin va Bluetooth yoniq ekanini tekshiring. <ph name="LINK_BEGIN"/>Batafsil<ph name="LINK_END"/></translation>
 <translation id="5136529877787728692">F7</translation>
 <translation id="5138227688689900538">Kamroq chiqsin</translation>
@@ -5584,7 +5584,7 @@ Kichiklashtirish uchun Ctrl+Alt+Yorqinlikni pasaytirish tugmalarini bosing.</tra
 <translation id="5256861893479663409">Barcha saytlarda</translation>
 <translation id="5258992782919386492">Shu qurilmaga oʻrnatish</translation>
 <translation id="5260334392110301220">Smart iqtiboslar</translation>
-<translation id="5261683757250193089">Brave internet-do‘konida ochish</translation>
+<translation id="5261683757250193089">Crux internet-do‘konida ochish</translation>
 <translation id="4853073455808549600">Bu fayl virus yoki zararli dastur boʻlishi mumkin. Uning xavfsizligini aniqlash uchun Cruxga yuboring.</translation>
 <translation id="5261929928981501666">Varaqlash panellari doim chiqsin</translation>
 <translation id="4845379641768973729">Parollaringizni Crux hisobingizga saqlashda davom eting</translation>
@@ -5641,7 +5641,7 @@ Kichiklashtirish uchun Ctrl+Alt+Yorqinlikni pasaytirish tugmalarini bosing.</tra
 <translation id="5298315677001348398">Bu dastur qurilmangizga oʻzgartirish kiritishiga ruxsat berib, davom ettirasizmi?</translation>
 <translation id="5299109548848736476">Kuzatilmasin</translation>
 <translation id="5299558715747014286">Varaq guruhlarini koʻrish va boshqarish</translation>
-<translation id="5300667117276823109">Gemini bilan suhbatlaringiz va <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Brave Workspace maʼlumotlaringiz<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> tekshirilmaydi va generativ AI modellarini yaxshilashda ishlatilmaydi. Gemini bu – AI va u xato qilishi mumkin.</translation>
+<translation id="5300667117276823109">Gemini bilan suhbatlaringiz va <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Crux Workspace maʼlumotlaringiz<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> tekshirilmaydi va generativ AI modellarini yaxshilashda ishlatilmaydi. Gemini bu – AI va u xato qilishi mumkin.</translation>
 <translation id="5301398529256275325">“Bu sahifani xulosalash” kabi narsalarni soʻrang yoki boshqa savol bering.</translation>
 <translation id="5301954838959518834">OK</translation>
 <translation id="5302032366299160685">Fayl ochilishini kutib, keyin qayta urining</translation>
@@ -5899,7 +5899,7 @@ Bu amal uchun bir nechta kalit tugma belgilash mumkin.</translation>
 <translation id="5501809658163361512">{COUNT,plural, =1{<ph name="DEVICE_NAME"/> qurilmasidan <ph name="ATTACHMENTS"/> qabul qilinmadi}other{<ph name="DEVICE_NAME"/> qurilmasidan <ph name="ATTACHMENTS"/> qabul qilinmadi}}</translation>
 <translation id="5501979953419946416">Yangi narsa yozing</translation>
 <translation id="5502500733115278303">Firefox brauzeridan import qilinganlar</translation>
-<translation id="8276179085852351028">Bu rasmni Brave orqali qidirish</translation>
+<translation id="8276179085852351028">Bu rasmni Crux orqali qidirish</translation>
 <translation id="5503910407200952415">{NUM_PROFILES,plural, =1{Bu profilni yopish}other{Bu profilni yopish (# ta oyna)}}</translation>
 <translation id="5503982651688210506"><ph name="HOST"/> saytiga kameradan foydalanish va siljitish, mikrofondan foydalanish uchun ruxsat berish</translation>
 <translation id="5505307013568720083">Siyoh tugagan</translation>
@@ -6073,7 +6073,7 @@ Bu amal uchun bir nechta kalit tugma belgilash mumkin.</translation>
 <translation id="5645369002069651355">Email tasdiqlanmoqda</translation>
 <translation id="5646376287012673985">Joylashuv</translation>
 <translation id="5646558797914161501">Biznesmen</translation>
-<translation id="3783963471691739258">Bravedan qidirish: “<ph name="SEARCH_TERMS"/>”</translation>
+<translation id="3783963471691739258">Cruxdan qidirish: “<ph name="SEARCH_TERMS"/>”</translation>
 <translation id="5647989922796038257">Barcha audio chiqishlar bilan ulashish</translation>
 <translation id="5648021990716966815">Mikrofon teshigi</translation>
 <translation id="5648166631817621825">Oxirgi 7 kun</translation>
@@ -6083,7 +6083,7 @@ Bu amal uchun bir nechta kalit tugma belgilash mumkin.</translation>
 <translation id="565461030474814383">Hisobda saqlansinmi?</translation>
 <translation id="5654751240928365405">Bu kengaytma endi dastaklanmasligi uchun faolsizlantirildi</translation>
 <translation id="5655823808357523308">Ekranda ranglar qanday chiqishini moslash</translation>
-<translation id="4196805003686694274">Bravega fikr-mulohaza yuborish</translation>
+<translation id="4196805003686694274">Cruxga fikr-mulohaza yuborish</translation>
 <translation id="5656944594833183876">Vazifalarni bajarishda yordam oling</translation>
 <translation id="5659593005791499971">Email</translation>
 <translation id="5663459693447872156">Avtomatik ravishda halfwidth usuliga o'tish</translation>
@@ -6152,7 +6152,7 @@ Bu amal uchun bir nechta kalit tugma belgilash mumkin.</translation>
 <translation id="5724723163580775373">Katta fokus</translation>
 <translation id="5725112283692663422">AI bilan mavzu yaratish yuzasidan fikr-mulohaza yuborish</translation>
 <translation id="5727728807527375859">Kengaytma, ilova va mavzular kompyuterngizga zararli bo‘lishi mumkin. Davom ettirilsinmi?</translation>
-<translation id="5538728979139612034">Yanada aloqador javoblar uchun varaqlar ulashiladi. Yangi chatni boshlaganingizda Brave ochiq varaq kontenti va URL manzilidan foydalanadi. Bu sozlamani istalgan vaqt oʻzgartirish mumkin.</translation>
+<translation id="5538728979139612034">Yanada aloqador javoblar uchun varaqlar ulashiladi. Yangi chatni boshlaganingizda Crux ochiq varaq kontenti va URL manzilidan foydalanadi. Bu sozlamani istalgan vaqt oʻzgartirish mumkin.</translation>
 <translation id="2107224060567800228">Ulangan Crux xizmatlari</translation>
 <translation id="5729712731028706266">&amp;Ko‘rish</translation>
 <translation id="5731247495086897348">&amp;Joylash va o‘tish</translation>
@@ -6188,7 +6188,7 @@ Bu amal uchun bir nechta kalit tugma belgilash mumkin.</translation>
 <translation id="5758631781033351321">Brauzer mutolaa roʻyxati shu yerda chiqadi</translation>
 <translation id="5759397201362801675">Kayfiyat tanlash</translation>
 <translation id="5759728514498647443"><ph name="APP_NAME"/> yordamida chop etishga jo‘natilgan hujjatlarni <ph name="APP_NAME"/> ilovasida o‘qish mumkin.</translation>
-<translation id="479627652412010603">Shuningdek, brauzer maʼlumotlari (<ph name="URL"/>) ham oʻchib ketadi (Brave.com hisobingizdan avtomatik chiqib ketasiz). <ph name="LEARN_MORE"/></translation>
+<translation id="1078284875970359597">Shuningdek, brauzer maʼlumotlari (<ph name="URL"/>) ham oʻchib ketadi (Crux.com hisobingizdan avtomatik chiqib ketasiz). <ph name="LEARN_MORE"/></translation>
 <translation id="576283132499202180">Ota-onangiz belgilagan sozlamalar asosida internetni xavfsiz kezishingiz uchun <ph name="USER_EMAIL"/> nomidan profilingizga kiring</translation>
 <translation id="5763175484528521679">Yangilashda xatolik yuz berdi</translation>
 <translation id="5763751966069581670">Hech qanday USB qurilma topilmadi</translation>
@@ -6208,7 +6208,7 @@ Bu amal uchun bir nechta kalit tugma belgilash mumkin.</translation>
 <translation id="5776450228446082914">Ikkala brauzerda ham ochilishi mumkin boʻlgan saytlar roʻyxati.</translation>
 <translation id="5776571780337000608">Mos keladigan fayllarni bu ilova bilan fayl brauzeri yoki boshqa ilovalar orqali ochishingiz va tahrirlashingiz mumkin. Bu ilova bilan standart holatda qaysi ilovalar ochilishini boshqarish uchun <ph name="BEGIN_LINK"/>qurilmangizda standart ilovalarni sozlash haqida batafsil axborot oling<ph name="END_LINK"/>.</translation>
 <translation id="4846204067081059585">Crux brauzerini ochish</translation>
-<translation id="5778491106820461378">Brave hisoblarini <ph name="LINK_BEGIN"/>Sozlamalar<ph name="LINK_END"/> orqali boshqarishingiz mumkin. Sayt va ilovalarga berilgan ruxsatlar barcha hisoblarga tatbiq etiladi. Sayt va ilovalarni hisob axborotingizga kirishini istamasangiz, <ph name="DEVICE_TYPE"/> qurilmasiga mehmon sifatida kiring.</translation>
+<translation id="5778491106820461378">Crux hisoblarini <ph name="LINK_BEGIN"/>Sozlamalar<ph name="LINK_END"/> orqali boshqarishingiz mumkin. Sayt va ilovalarga berilgan ruxsatlar barcha hisoblarga tatbiq etiladi. Sayt va ilovalarni hisob axborotingizga kirishini istamasangiz, <ph name="DEVICE_TYPE"/> qurilmasiga mehmon sifatida kiring.</translation>
 <translation id="5780011244986845107">Tanlangan jildda maxfiy maʼlumotlar mavjud. “<ph name="APP_NAME"/>” ilovasiga ushbu jildni oʻqish uchun doimiy ruxsat berilsinmi?</translation>
 <translation id="5780973441651030252">Jarayonlarning muhimligi</translation>
 <translation id="5781120434102258025">Maktab hisobingizdagi maʼlumotlarni shaxsiy hisobingizga koʻchiring</translation>
@@ -6385,7 +6385,7 @@ Bu amal uchun bir nechta kalit tugma belgilash mumkin.</translation>
 <translation id="5906974869830879618">PIN kodni kiriting</translation>
 <translation id="5908474332780919512">Ilova tizim bilan birga ishga tushsin</translation>
 <translation id="5910363049092958439">&amp;Rasmni saqlab olish...</translation>
-<translation id="2862917592194634846">Brave Tarjima</translation>
+<translation id="3401744624913381325">Crux Tarjima</translation>
 <translation id="5911497236110691522">Keyingi matn kiritish usuliga almashish uchun <ph name="KEY_CODES"/> tugmasini bosing</translation>
 <translation id="5911545422157959623">Mehmon rejimida bukmarklar mavjud emas</translation>
 <translation id="5914016309240354769">Tabiat</translation>
@@ -6423,7 +6423,7 @@ Ochiq eksponenta (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bit):
 <translation id="594048410531370124">Notanish tugma. <ph name="RESPONSE"/> uchun istalgan tugmani bosing.</translation>
 <translation id="5940614040566393493">Maslahat oling</translation>
 <translation id="5941711191222866238">Yig‘ish</translation>
-<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 ta parol faqat shu qurilmaga saqlangan. Boshqa qurilmalarda foydalanish uchun uni Brave hisobingizda saqlang.}other{{PASSWORD_COUNT} ta parol faqat bu qurilmaga saqlanadi. Boshqa qurilmalarda foydalanish uchun ularni Brave hisobingizda saqlang.}}</translation>
+<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 ta parol faqat shu qurilmaga saqlangan. Boshqa qurilmalarda foydalanish uchun uni Crux hisobingizda saqlang.}other{{PASSWORD_COUNT} ta parol faqat bu qurilmaga saqlanadi. Boshqa qurilmalarda foydalanish uchun ularni Crux hisobingizda saqlang.}}</translation>
 <translation id="594221546068848596">Sahifadan <ph name="VISUAL_SEARCH_PROVIDER"/> orqali qidirish</translation>
 <translation id="5942779427914696408">Qurilmaning ochiqligi</translation>
 <translation id="5943127421590245687">Hisobingiz tasdiqlandi. Qulfdan chiqarish va maʼlumotlarni tiklash uchun <ph name="DEVICE_TYPE"/> qurilmasining eski parolini kiriting.</translation>
@@ -6494,7 +6494,7 @@ Ochiq eksponenta (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bit):
 <translation id="5987624353990540124">{COUNT,plural, =1{Brauzer qayta ishga tushirilganda izolyatsiyalangan oyna qayta ochilmaydi}other{Brauzer qayta ishga tushirilganda {COUNT} ta izolyatsiyalangan oyna qayta ochilmaydi}}</translation>
 <translation id="598810097218913399">Tayinlovni bekor qilish</translation>
 <translation id="5988563937187882754">Oʻngga qarang</translation>
-<translation id="1269111638239876694">Sahifalarni kezish vaqtida, ularning kontenti qurilmangizda shifrlangan shaklda saqlanadi. Bu Brave unumdorligiga taʼsir qilishi mumkin</translation>
+<translation id="1269111638239876694">Sahifalarni kezish vaqtida, ularning kontenti qurilmangizda shifrlangan shaklda saqlanadi. Bu Crux unumdorligiga taʼsir qilishi mumkin</translation>
 <translation id="5990266201903445068">Faqat Wi-Fi</translation>
 <translation id="5990386583461751448">Tarjima qilindi</translation>
 <translation id="5991039386730545918">Tanlangan sahifa rang mavzusi faqat tizimda yuqori kontrast yoniqligida ishlatiladi</translation>
@@ -6519,7 +6519,7 @@ Ochiq eksponenta (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bit):
 <translation id="6007053304250788613">Akslantirish rejimida faqat bitta ekran ishlatilmasligi mumkin</translation>
 <translation id="6007240208646052708">Ovozli qidiruv hozircha sizning tilingizda ishlamaydi.</translation>
 <translation id="6007858579659393165">Varaqlar endi yangicha shaffof qiyofada</translation>
-<translation id="2626511583221319874">Yoqilsa, Brave Tarjima saytlarni istagan tilingizga tarjima qilishni taklif qiladi. Saytlarni avtomatik tarjima qilsa ham boʻladi.</translation>
+<translation id="228427071357084599">Yoqilsa, Crux Tarjima saytlarni istagan tilingizga tarjima qilishni taklif qiladi. Saytlarni avtomatik tarjima qilsa ham boʻladi.</translation>
 <translation id="6011193465932186973">Barmoq izi</translation>
 <translation id="6011308810877101166">Qidiruv takliflarini yaxshilash</translation>
 <translation id="6011908034087870826"><ph name="DEVICE_NAME"/> qurilmasiga havola yuborilmoqda</translation>
@@ -6561,7 +6561,7 @@ Ochiq eksponenta (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bit):
 <translation id="6052488962264772833">Ruxsat kodini kiriting va translatsiyani boshlang</translation>
 <translation id="6052557981901634648">Reja tuzing</translation>
 <translation id="6052976518993719690">SSL sertifikatlash markazi</translation>
-<translation id="5270972322901415631">&amp;Bu sahifada Brave bilan qidirish...</translation>
+<translation id="5270972322901415631">&amp;Bu sahifada Crux bilan qidirish...</translation>
 <translation id="6054284857788651331">Yaqinda yopilgan varaqlar guruhi</translation>
 <translation id="6054819000749443354">Tizim sozlamalarini ochish</translation>
 <translation id="6054961935262556546">Ochiqlikni belgilash</translation>
@@ -6639,7 +6639,7 @@ Ochiq eksponenta (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bit):
 <translation id="6110794992500777605">Yorliqlarim va saytlarim</translation>
 <translation id="611080676871930948">Oʻqish rejimi haqida fikr-mulohaza yuborish</translation>
 <translation id="6111718295497931251">Google Drive ruxsatini olib tashlash</translation>
-<translation id="934027498329250030">“<ph name="SEARCH_TERMS"/>” haqida Bravega savol berish</translation>
+<translation id="934027498329250030">“<ph name="SEARCH_TERMS"/>” haqida Cruxga savol berish</translation>
 <translation id="6112727384379533756">Chipta kiritish</translation>
 <translation id="7676995779436500297">Crux brauzeri va <ph name="DEVICE_TYPE"/> launcherida asosiy qidiruv tizimi sifatida belgilash</translation>
 <translation id="6113832060210023016">launcher + klik</translation>
@@ -6807,7 +6807,7 @@ Ochiq eksponenta (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bit):
 <translation id="6239558157302047471">&amp;Freymni qayta yuklash</translation>
 <translation id="6240637845286751292">Ruxsat berildi: <ph name="LINK_BEGIN"/>Tizim darajasidagi joylashuvga ruxsat<ph name="LINK_END"/> bering.</translation>
 <translation id="6240821072888636753">Har safar soʻralsin</translation>
-<translation id="4174528239215311406">Parollar menejeridan operatsion tizimda foydalanish uchun Braveni qaytadan oching va kompyuterdagi parollar menejeridan foydalanishga ruxsat bering. Qayta ishga tushirilgandan keyin varaqlar qayta ochiladi.</translation>
+<translation id="4174528239215311406">Parollar menejeridan operatsion tizimda foydalanish uchun Cruxni qaytadan oching va kompyuterdagi parollar menejeridan foydalanishga ruxsat bering. Qayta ishga tushirilgandan keyin varaqlar qayta ochiladi.</translation>
 <translation id="6241530762627360640">Tizimingiz bilan bog‘liq va yaqin-atrofdagi Bluetooth qurilmalari ma’lumotlariga ruxsat.</translation>
 <translation id="6241844896329831164">Ruxsat talab qilmaydigan kengaytmalar</translation>
 <translation id="6242589501614145408">Elektron kalitni asliga qaytarish</translation>
@@ -6816,7 +6816,7 @@ Ochiq eksponenta (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bit):
 <translation id="6243774244933267674">Server ish faoliyatida emas</translation>
 <translation id="6244245036423700521">ONC faylni import qilish</translation>
 <translation id="6244558433635108262">{COUNT,plural, =1{Izolyatsiyalangan oyna qayta ochilmaydi.}other{# ta izolyatsiyalangan oyna qayta ochilmaydi.}}</translation>
-<translation id="5455369595872837596">Unga Brave Parollar menejeri orqali kirishingiz mumkin.</translation>
+<translation id="5455369595872837596">Unga Crux Parollar menejeri orqali kirishingiz mumkin.</translation>
 <translation id="2608597470221789302">Crux Parollar menejeri</translation>
 <translation id="6247620186971210352">Hech qanday ilova topilmadi</translation>
 <translation id="6247708409970142803"><ph name="PERCENTAGE"/>%</translation>
@@ -6843,7 +6843,7 @@ Ochiq eksponenta (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bit):
 <translation id="6264485186158353794">Xavfsizlik sahifasiga qaytish</translation>
 <translation id="6264636978858465832">Parollar menejeriga qoʻshimcha ruxsat kerak</translation>
 <translation id="626495329434552273">Klaviaturadagi tugmalarni almashtirish uchun ruxsat berilgan</translation>
-<translation id="4597203564165191879">Hisobga kirilganda Brave hisobida saqlangan bukmarklar, kengaytmalar va boshqalardan barcha qurilmalarda foydalanish mumkin</translation>
+<translation id="4597203564165191879">Hisobga kirilganda Crux hisobida saqlangan bukmarklar, kengaytmalar va boshqalardan barcha qurilmalarda foydalanish mumkin</translation>
 <translation id="6265159465845424232">Microsoft fayllarini OneDrive xizmatiga koʻchirish yoki nusxalashdan oldin soʻralsin</translation>
 <translation id="6265687851677020761">Portni olib tashlash</translation>
 <translation id="6266532094411434237"><ph name="DEVICE"/> qurilmasiga ulanmoqda</translation>
@@ -6976,7 +6976,7 @@ Ochiq eksponenta (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bit):
 <translation id="6372413553057593904">“<ph name="WINDOW_TITLE"/>” oynasidagi nofaol varaq</translation>
 <translation id="6374077068638737855">Iceweasel</translation>
 <translation id="6374469231428023295">Qaytadan</translation>
-<translation id="3816315808514424202">Brave ilovalarining eski versiyalari 2022-yil dekabr oyidan keyin Linux qurilmalarida ochilmaydi. Yangi versiyaga yangilash yoki ushbu ilovani olib tashlash uchun administratoringizga murojaat qiling.</translation>
+<translation id="3816315808514424202">Crux ilovalarining eski versiyalari 2022-yil dekabr oyidan keyin Linux qurilmalarida ochilmaydi. Yangi versiyaga yangilash yoki ushbu ilovani olib tashlash uchun administratoringizga murojaat qiling.</translation>
 <translation id="6377268785556383139">“<ph name="SEARCH_TEXT"/>” uchun bitta natija</translation>
 <translation id="6378392501584240055">Wi-Fi tarmoqlar roʻyxatini ochish</translation>
 <translation id="6379228010899751161"><ph name="ACCOUNT_EMAIL"/> hisobingizdagi parollardan har doim foydalana olishingiz uchun shaxsingizni tasdiqlang</translation>
@@ -6987,7 +6987,7 @@ Ochiq eksponenta (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bit):
 <translation id="6384275966486438344"><ph name="SEARCH_HOST"/> qidiruv tizimidan foydalanish</translation>
 <translation id="6384512202164833048">{NUM_GROUPS,plural, =1{Keyinroq varaqlar kiritish uchun ushbu guruhni saqlab qoling yoki kerak boʻlmasa, uni oʻchirib tashlang}other{Keyinroq varaqlar kiritish uchun bu guruhlarni saqlab qoling yoki kerak boʻlmasa, ularni oʻchirib tashlang}}</translation>
 <translation id="6385382178401976503">Bank kartasi: <ph name="CARD"/></translation>
-<translation id="6385994920693662133">Diqqat! Batafsil maʼlumotlarni qayd qilish funksiyasi yoqilgan. Ular quyida keltirilgan (jumladan, URL manzillari va boshqa maxfiy maʼlumotlar). Ularni Bravega yuborishga tayyormisiz?</translation>
+<translation id="6385994920693662133">Diqqat! Batafsil maʼlumotlarni qayd qilish funksiyasi yoqilgan. Ular quyida keltirilgan (jumladan, URL manzillari va boshqa maxfiy maʼlumotlar). Ularni Cruxga yuborishga tayyormisiz?</translation>
 <translation id="6387674443318562538">Vertikal ajratish</translation>
 <translation id="6388152137132427505">Diqqat bilan ulashing. Havolalar muddati: 48 soat.</translation>
 <translation id="6388429472088318283">Tillarni qidirish</translation>
@@ -7020,7 +7020,7 @@ Ochiq eksponenta (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bit):
 <translation id="6410257289063177456">Tasvir fayllar</translation>
 <translation id="6410328738210026208">Boshqa kanal tanlash va Powerwash amalini ishga tushirish</translation>
 <translation id="6410390304316730527">Saytlarni xavfsiz kezish parollar, telefon raqamlari yoki kredit kartalari kabi shaxsiy maʼlumotlaringizni oʻgʻirlash yoki zararli dasturlarni oʻrnatish orqali xavfli ishlarni amalga oshirishga undovchi shubhali kimsalardan himoyalaydi. Agar bu funksiyani faolsizlantirsangiz, notanish va shubhali saytlarga kirishda ehtiyot boʻling.</translation>
-<translation id="6953547846348320454">Hisobga kirilganda Brave hisobida saqlangan mavzular, sozlamalar va boshqalardan barcha qurilmalarda foydalanish mumkin</translation>
+<translation id="6953547846348320454">Hisobga kirilganda Crux hisobida saqlangan mavzular, sozlamalar va boshqalardan barcha qurilmalarda foydalanish mumkin</translation>
 <translation id="6411135999030237579">Avtomatik qaytarishni yoqish uchun tugmani bosib turing</translation>
 <translation id="6415757856498750027">“w” yordamida “ư” yozing</translation>
 <translation id="6415900369006735853">Internetga telefon orqali ulaning</translation>
@@ -7140,7 +7140,7 @@ Ochiq eksponenta (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bit):
 <translation id="6508261954199872201">Ilova: <ph name="APP_NAME"/></translation>
 <translation id="6511827214781912955">Bu qurilmaning boshqa foydalanuvchilari parollaringizni koʻrmasligi uchun <ph name="FILENAME"/> faylini oʻchirib tashlang</translation>
 <translation id="6512759338201777379">Yaratilgan rasm: <ph name="INDEX"/>/<ph name="SUBJECT"/>, kayfiyat: <ph name="MOOD"/>.</translation>
-<translation id="6513247462497316522">Boshqa tarmoqqa ulanish yo‘qligida, Brave mobil internet tarmog‘idan foydalanadi.</translation>
+<translation id="6513247462497316522">Boshqa tarmoqqa ulanish yo‘qligida, Crux mobil internet tarmog‘idan foydalanadi.</translation>
 <translation id="6514010653036109809">Mavjud qurilma:</translation>
 <translation id="6516990372629061585">Linuxdan import qilingan sertifikatlarni koʻrish</translation>
 <translation id="6517382055541687102">Tanlangan qurilma oʻzgardi: <ph name="DEVICE_NAME"/></translation>
@@ -7168,7 +7168,7 @@ Ochiq eksponenta (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bit):
 <translation id="6532101170117367231">Google Drive omboriga saqlash</translation>
 <translation id="6532106788206463496">Oʻzgarishlarni saqlash</translation>
 <translation id="6532663472409656417">Korporativ domenda qayd qilingan</translation>
-<translation id="2326703104633309781">Brave Tarjima ishlating</translation>
+<translation id="8098455589568010142">Crux Tarjima ishlating</translation>
 <translation id="65334502113648172">Ekran qismini masshtablash uchun strelka tugmalarini bosing. Ekran qismini surish uchun shifr va + tugmalarini, keyin esa strelka tugmalarini bosing.</translation>
 <translation id="6534018044332449019">Hech qanday ilova oʻrnatilmagan.</translation>
 <translation id="6535331821390304775">Bu turdagi havolalar har doim <ph name="ORIGIN"/> ilovasida ochilsin</translation>
@@ -7187,7 +7187,7 @@ Ochiq eksponenta (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bit):
 <translation id="6547354035488017500">Qurilmangiz buzilib qolmasligi uchun xotirasidan kamida 512 MB bo‘shatilishi zarur. Joy ochish uchun qurilma xotirasidan fayllarni o‘chiring.</translation>
 <translation id="6548240707386871455">Yaxshilangan avtomatik kiritish tezkor tugmasi</translation>
 <translation id="654871471440386944">Faol kursor rejimi yoqilsinmi?</translation>
-<translation id="2892841437207418944">Brave Qidiruv yon panelini ochish</translation>
+<translation id="2892841437207418944">Crux Qidiruv yon panelini ochish</translation>
 <translation id="6549038875972762904">Qayta sozlash</translation>
 <translation id="6550675742724504774">Parametrlar</translation>
 <translation id="6550790536557204077">Profilingiz <ph name="MANAGER"/> domenida <ph name="BEGIN_LINK"/>boshqariladi<ph name="END_LINK"/></translation>
@@ -7285,7 +7285,7 @@ Yana # ta oshkor qilingan parollaringiz bor. Crux Parollar menejeri ularni hozir
 <translation id="6613267708691765962">Zararli dasturga tekshirilmoqda...</translation>
 <translation id="6614219106064338118">Chat boshlash</translation>
 <translation id="6615455863669487791">Ko‘rsatish</translation>
-<translation id="5146630705831894319">Boshqa tillardagi saytlar va PDF fayllar uchun Brave Tarjima taklif qilinsin</translation>
+<translation id="3900309297645615926">Boshqa tillardagi saytlar va PDF fayllar uchun Crux Tarjima taklif qilinsin</translation>
 <translation id="6618013221808317456">Saytlarga JavaScript optimallashni taqiqlash</translation>
 <translation id="6618154741503063152">Yuklash imkonsiz. Biriktirmalarga ruxsat berilmagan.</translation>
 <translation id="6619058681307408113">Line Printer Daemon (LPD)</translation>
@@ -7379,7 +7379,7 @@ Yana # ta oshkor qilingan parollaringiz bor. Crux Parollar menejeri ularni hozir
 <translation id="6686665106869989887">Varaq oʻngga olindi</translation>
 <translation id="6686676261102452995">Bugun ochilgan</translation>
 <translation id="6686817083349815241">Parolni saqlash</translation>
-<translation id="8244419959467378067">Brave Parollar menejeri PIN kodini oʻzgartirish</translation>
+<translation id="8244419959467378067">Crux Parollar menejeri PIN kodini oʻzgartirish</translation>
 <translation id="6687079240787935001">Berkitish: <ph name="MODULE_TITLE"/></translation>
 <translation id="6689092196793298127">Tashkilotchi</translation>
 <translation id="6689948774466767379">Sichqoncha tugmalari</translation>
@@ -7405,7 +7405,7 @@ Yana # ta oshkor qilingan parollaringiz bor. Crux Parollar menejeri ularni hozir
 <translation id="6707389671160270963">SSL mijoz sertifikati</translation>
 <translation id="6707671917294473995">Saytlarga kameradan foydalanish taqiqlangan</translation>
 <translation id="6709002550153567782">{NUM_PAGES,plural, =0{<ph name="PAGE_TITLE"/>}=1{<ph name="PAGE_TITLE"/> va yana 1 ta varaq}other{<ph name="PAGE_TITLE"/> va yana # ta varaq}}</translation>
-<translation id="8994139474789535427">Brave xizmatlari sozlamalari</translation>
+<translation id="8994139474789535427">Crux xizmatlari sozlamalari</translation>
 <translation id="6710213216561001401">Avvalgi</translation>
 <translation id="6710394144992407503">Veb-sahifalarda matn kiritayotganda imloviy xatolar tekshirilsin</translation>
 <translation id="6711236403841768371"><ph name="END_DATE"/> sanasidan oldin</translation>
@@ -7492,7 +7492,7 @@ Yana # ta oshkor qilingan parollaringiz bor. Crux Parollar menejeri ularni hozir
 <translation id="6777817260680419853">Yo‘naltirish bloklandi</translation>
 <translation id="6777845730143344223">Passpoint obunalari haqida batafsil</translation>
 <translation id="6779092717724412415">Bu kabi ajratib koʻrsatish uchun istalgan matnni tanlang va sichqonchaning oʻng tugmasini bosing.</translation>
-<translation id="4302311572898487420">Brave Parollar menejeriga MacOS Keychain ishlatishi uchun ruxsat berish kerak</translation>
+<translation id="4302311572898487420">Crux Parollar menejeriga MacOS Keychain ishlatishi uchun ruxsat berish kerak</translation>
 <translation id="677965093459947883">Juda kichik</translation>
 <translation id="6781005693196527806">Qidiruv tizimlarini &amp;boshqarish...</translation>
 <translation id="6781284683813954823">Doodle havolasi</translation>
@@ -7569,7 +7569,7 @@ Yana # ta oshkor qilingan parollaringiz bor. Crux Parollar menejeri ularni hozir
 <translation id="6825184156888454064">Nomi bo‘yicha saralash</translation>
 <translation id="6827121912381363404">Barcha kengaytmalarga <ph name="PERMITTED_SITE"/> saytini oʻqish va oʻzgartirish huquqi berilsin</translation>
 <translation id="1553548525520681305">Ilova va sozlamalaringiz Crux hisobingiz bilan kirilgan barcha ChromeOS qurilmalaringizda sinxronlanadi. Brauzer sinxronizatsiyasi parametrlarini <ph name="LINK_BEGIN"/>Crux sozlamalari<ph name="LINK_END"/> orqali sozlash mumkin.</translation>
-<translation id="8295391943105726234">Brave brauzerining eski versiyalari 2022-yil dekabr oyidan Windows qurilmalarida ochilmaydi. Yangi versiyaga yangilash yoki ushbu ilovani olib tashlash uchun administratoringizga murojaat qiling.</translation>
+<translation id="8295391943105726234">Crux brauzerining eski versiyalari 2022-yil dekabr oyidan Windows qurilmalarida ochilmaydi. Yangi versiyaga yangilash yoki ushbu ilovani olib tashlash uchun administratoringizga murojaat qiling.</translation>
 <translation id="6828182567531805778">Sinxronlash uchun kodli iborani kiriting</translation>
 <translation id="6828860976882136098">Barcha foydalanuvchilar uchun avtomatik yangilanishlar sozlanmadi (xato: <ph name="ERROR_NUMBER"/>)</translation>
 <translation id="3612701497488177767">Crux Taqvimdagi keyingi tadbirni oson ochishingiz uchun sizga taqvim moduli chiqarildi.
@@ -7641,7 +7641,7 @@ Yana # ta oshkor qilingan parollaringiz bor. Crux Parollar menejeri ularni hozir
 <translation id="6871644448911473373">OCSP javob beruvchisi: <ph name="LOCATION"/></translation>
 <translation id="6871860225073478239">Tillar...</translation>
 <translation id="6873156759937047811">PIN:</translation>
-<translation id="5189979109199910058">Yoqilsa, Brave Tarjima saytlar va PDF fayllarni istagan tilingizga tarjima qilishni taklif qiladi. Saytlarni avtomatik tarjima qilsa ham boʻladi.</translation>
+<translation id="1461267037776518038">Yoqilsa, Crux Tarjima saytlar va PDF fayllarni istagan tilingizga tarjima qilishni taklif qiladi. Saytlarni avtomatik tarjima qilsa ham boʻladi.</translation>
 <translation id="6873571253135628430">Sayt ruxsatlarini oʻzgartirish</translation>
 <translation id="6874986444867497677">Oʻrnatish yakunlanmadi. Qaytadan urining yoki bu oynani yoping.</translation>
 <translation id="6876155724392614295">Velosiped</translation>
@@ -7674,7 +7674,7 @@ Yana # ta oshkor qilingan parollaringiz bor. Crux Parollar menejeri ularni hozir
 <translation id="6900654715912436255">Bu qidiruv tizimi aniq oʻchirilsinmi?</translation>
 <translation id="6900883974539674431">Barcha qurilmalarda avtomatik saqlanadigan va yangilanadigan varaqlar guruhlarini yarating</translation>
 <translation id="6901024547292737736"><ph name="ACTUAL_CHAR_COUNT"/>/<ph name="MAX_CHAR_COUNT"/></translation>
-<translation id="726370530125960771">Brauzer tarixini qidirganingizda, qidiruvlaringiz tarixi, eng yaxshi mos keladigan sahifa kontenti va yaratilgan model natijalari Bravega yuboriladi</translation>
+<translation id="726370530125960771">Brauzer tarixini qidirganingizda, qidiruvlaringiz tarixi, eng yaxshi mos keladigan sahifa kontenti va yaratilgan model natijalari Cruxga yuboriladi</translation>
 <translation id="6902066522699286937">Ovoz namunasi</translation>
 <translation id="6902336033320348843">Boʻlim ishlamaydi: <ph name="ERROR_LINE"/></translation>
 <translation id="7118551257572502094">Maʼlumotlaringiz bu hisob sinxronizatsiyasi yoqilgan barcha Crux brauzerlarida sinxronlanadi. ChromeOS sinxronizatsiya usullarini <ph name="LINK_BEGIN"/>ChromeOS sozlamalari orqali<ph name="LINK_END"/> sozlash mumkin.</translation>
@@ -7743,7 +7743,7 @@ Yana # ta oshkor qilingan parollaringiz bor. Crux Parollar menejeri ularni hozir
 <translation id="695817292005698051">Ishorani aniqlash chegarasi</translation>
 <translation id="6959882218873172284">POST soʻrov</translation>
 <translation id="6960133692707095572">Chiptasiz ochish</translation>
-<translation id="8979541182892637256"><ph name="LANGUAGE"/> nutq fayllari yuklab olinmadi. Keyinroq yuklab olinadi. Yuklab olinguncha nutq qayta ishlanishi uchun Bravega yuborildi.</translation>
+<translation id="8979541182892637256"><ph name="LANGUAGE"/> nutq fayllari yuklab olinmadi. Keyinroq yuklab olinadi. Yuklab olinguncha nutq qayta ishlanishi uchun Cruxga yuborildi.</translation>
 <translation id="6961327401577924850">Saytlar odatda kam quvvatli mayoqlar, salomatlik yoki fitnes trekerlari, smart chiroq lampalarini sozlash yoki ularni sinxronlash uchun Bluetooth qurilmalarni qidirishi mumkin</translation>
 <translation id="6963772203726867701">Aniqlanmadi</translation>
 <translation id="6963872466817251924">Matn kursorini ajratib belgilash</translation>
@@ -7846,7 +7846,7 @@ Yana # ta oshkor qilingan parollaringiz bor. Crux Parollar menejeri ularni hozir
 <translation id="7030304022046916278">URL manzillarni Saytlarni xavfsiz kezish tizimi tekshiruviga yuboradi</translation>
 <translation id="7030695672997239647">Varaq ustida oʻng klikni bosib, avval “Varaqni guruhga kiritish” bandini, keyin esa “Yangi guruh” bandini tanlang</translation>
 <translation id="7031608529463141342"><ph name="WINDOW_TITLE"/> – Seriyali portga ulangan</translation>
-<translation id="7014059615108255384">Brave hisobi: <ph name="USER_EMAIL"/></translation>
+<translation id="7014059615108255384">Crux hisobi: <ph name="USER_EMAIL"/></translation>
 <translation id="7033616203784997570">Maksimal 62 ta belgi kiritish mumkin</translation>
 <translation id="7033731598469029604">Avtomatik kezish</translation>
 <translation id="70356134210715500">Kirish kalitlarini oling</translation>
@@ -7856,7 +7856,7 @@ Yana # ta oshkor qilingan parollaringiz bor. Crux Parollar menejeri ularni hozir
 <translation id="7037509989619051237">Ovoz namunasi</translation>
 <translation id="7037633074390821254">DNS yoki CIDR cheklangan</translation>
 <translation id="7038632520572155338">Switch Access</translation>
-<translation id="7038710352229712897"><ph name="USER_NAME"/> uchun boshqa Brave hisobini kiritish</translation>
+<translation id="7038710352229712897"><ph name="USER_NAME"/> uchun boshqa Crux hisobini kiritish</translation>
 <translation id="7039326228527141150"><ph name="VENDOR_NAME"/> USB qurilmalariga kirish</translation>
 <translation id="7039697949826432881">Yuklash imkonsiz. Fayl hajmi ruxsat etilgan limitidan (<ph name="MAX_FILE_SIZE"/> MB) katta.</translation>
 <translation id="7039912931802252762">Microsoft smart-kartasi orqali kirish</translation>
@@ -7910,7 +7910,7 @@ Yana # ta oshkor qilingan parollaringiz bor. Crux Parollar menejeri ularni hozir
 <translation id="5104901478213157523">Bu sahifa haqida Cruxga savol bering: <ph name="PAGE_TITLE"/></translation>
 <translation id="708550780726587276">(sozlanmagan)</translation>
 <translation id="7086377898680121060">Yorqinlikni ko‘tarish</translation>
-<translation id="7086672505018440886">Arxivga Brave jurnal fayllari ham kiritilsin.</translation>
+<translation id="7086672505018440886">Arxivga Crux jurnal fayllari ham kiritilsin.</translation>
 <translation id="7088434364990739311">Yangilanish mavjudligini tekshirib bo‘lmadi (xatolik kodi: <ph name="ERROR"/>).</translation>
 <translation id="7088960765736518739">Switch Access</translation>
 <translation id="7089253021944603172">Varaq yana faol</translation>
@@ -8311,7 +8311,7 @@ Yana # ta oshkor qilingan parollaringiz bor. Crux Parollar menejeri ularni hozir
 <translation id="7395774987022469191">Butun ekran</translation>
 <translation id="7396017167185131589">Ulashilgan jildlar shu yerda chiqadi</translation>
 <translation id="7396845648024431313"><ph name="APP_NAME"/> ilovasi tizim yuklanishida ishga tushadi va orqa fonda hatto barcha <ph name="PRODUCT_NAME"/> oynalari yopilganda ham ishlashda davom etadi.</translation>
-<translation id="7398815534290329738">Chatlar tekshiriladi va Brave AIʼni yaxshilash uchun foydalaniladi. Gemini bu – AI va u xato qilishi mumkin. Ayrim kontentlar hamma uchun mos kelmasligi mumkin. Joylashuvingiz axborotidan iborat <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>faollikni boshqarishingiz<ph name="END_LINK_MANAGE_ACTIVITY"/> mumkin. <ph name="BEGIN_LINK_LEARN_MORE"/>Tanlovlar haqida batafsil<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="7398815534290329738">Chatlar tekshiriladi va Crux AIʼni yaxshilash uchun foydalaniladi. Gemini bu – AI va u xato qilishi mumkin. Ayrim kontentlar hamma uchun mos kelmasligi mumkin. Joylashuvingiz axborotidan iborat <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>faollikni boshqarishingiz<ph name="END_LINK_MANAGE_ACTIVITY"/> mumkin. <ph name="BEGIN_LINK_LEARN_MORE"/>Tanlovlar haqida batafsil<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="7399045143794278225">Sinxronizatsiya parametrlari</translation>
 <translation id="7399616692258236448">Joylashuv soʻrovlari siz ruxsat bergan saytlardan tashqari barcha saytlar uchun taqiqlanadi</translation>
 <translation id="7399802613464275309">Xavfsizlik tekshiruvi</translation>
@@ -8381,12 +8381,12 @@ Yana # ta oshkor qilingan parollaringiz bor. Crux Parollar menejeri ularni hozir
 <translation id="7434969625063495310">Bosma server kiritilmadi. Server sozlamalarini tekshiring va qaytadan urining.</translation>
 <translation id="7435500219604275502">Yangilanishni tatbiq qilish</translation>
 <translation id="7439519621174723623">Davom etish uchun qurilma kiriting</translation>
-<translation id="7404610376221341525">Brave Qidiruv</translation>
+<translation id="2774602160722289395">Crux Qidiruv</translation>
 <translation id="7441736921018636843">Bu sozlamani o‘zgartirish uchun, avval, <ph name="BEGIN_LINK"/>sinxronizatsiyani tiklang<ph name="END_LINK"/> va parolini olib tashlang</translation>
 <translation id="7441830548568730290">Boshqa foydalanuvchilar</translation>
 <translation id="744341768939279100">Yangi profil yaratish</translation>
 <translation id="744366959743242014">Maʼlumotlar yuklanmoqda, biroz kuting.</translation>
-<translation id="6470635120107893736">Istalgan qurilmadan Brave hisobingizga kirsangiz, barcha parollaringizni doim ishlata olasiz.</translation>
+<translation id="6470635120107893736">Istalgan qurilmadan Crux hisobingizga kirsangiz, barcha parollaringizni doim ishlata olasiz.</translation>
 <translation id="7444176988908839653">{COUNT,plural, =0{Cookie fayllar bugun yana bloklanadi}=1{Cookie fayllar ertaga yana bloklanadi}other{Cookie fayllar yana bloklanishiga # kun qoldi}}</translation>
 <translation id="7448430327655618736">Ilovalarni avtomatik ravishda oʻrnatish</translation>
 <translation id="7448664748118305024">Barcha oynalar yopilganda qurilmangizda saqlangan sayt maʼlumotlarini oʻchirib tashlang</translation>
@@ -8520,7 +8520,7 @@ Yana # ta oshkor qilingan parollaringiz bor. Crux Parollar menejeri ularni hozir
 <translation id="7550885994112799211">Xotira, quvvat sarfi, til</translation>
 <translation id="7551059576287086432"><ph name="FILE_NAME"/> yuklab olinmadi</translation>
 <translation id="7551643184018910560">Javonga qadab qo‘yish</translation>
-<translation id="7552191410769096467">Varaqlar guruhini ulashish yoki ularga qoʻshilish uchun Brave hisobiga kiring va sinxronlashni yoqing</translation>
+<translation id="7552191410769096467">Varaqlar guruhini ulashish yoki ularga qoʻshilish uchun Crux hisobiga kiring va sinxronlashni yoqing</translation>
 <translation id="7552196109089297786">Microsoft hisobidan chiqish</translation>
 <translation id="7552846755917812628">Quyidagi amallarni bajarib ko‘ring:</translation>
 <translation id="7553242001898162573">Parolni kiriting</translation>
@@ -8533,7 +8533,7 @@ Yana # ta oshkor qilingan parollaringiz bor. Crux Parollar menejeri ularni hozir
 <translation id="7563576896417108627"><ph name="APP_NAME"/> ilovasini sozlang va boshqaring. Yangilanish chiqdi.</translation>
 <translation id="756445078718366910">Brauzer oynasini ochish</translation>
 <translation id="7564847347806291057">Jarayonni yakunlash</translation>
-<translation id="756503097602602175">Brave hisoblarini <ph name="LINK_BEGIN"/>Sozlamalar<ph name="LINK_END"/> orqali boshqarishingiz mumkin. Sayt va ilovalarga berilgan ruxsatlar barcha hisoblarga tatbiq etiladi. Sayt va ilovalarni hisob axborotingizga kirishini istamasangiz, <ph name="DEVICE_TYPE"/> qurilmangizga mehmon sifatida kiring yoki internetda <ph name="LINK_2_BEGIN"/>inkognito oynasida<ph name="LINK_2_END"/> ishlang.</translation>
+<translation id="756503097602602175">Crux hisoblarini <ph name="LINK_BEGIN"/>Sozlamalar<ph name="LINK_END"/> orqali boshqarishingiz mumkin. Sayt va ilovalarga berilgan ruxsatlar barcha hisoblarga tatbiq etiladi. Sayt va ilovalarni hisob axborotingizga kirishini istamasangiz, <ph name="DEVICE_TYPE"/> qurilmangizga mehmon sifatida kiring yoki internetda <ph name="LINK_2_BEGIN"/>inkognito oynasida<ph name="LINK_2_END"/> ishlang.</translation>
 <translation id="7566723889363720618">F12</translation>
 <translation id="7566969018588966785">Tugmalar birikmasini yaratish</translation>
 <translation id="7567100268516475532">Varaqni Ajratilgan rejimga olish</translation>
@@ -8590,7 +8590,7 @@ Yana # ta oshkor qilingan parollaringiz bor. Crux Parollar menejeri ularni hozir
 <translation id="7612497353238585898">Faol sayt</translation>
 <translation id="7612655942094160088">Ulangan telefon funksiyalarini faollashtirish.</translation>
 <translation id="7612989789287281429">Hisobingizga kirmoqdasiz…</translation>
-<translation id="4524799076012309153">Microsoft Edge uchun Brave Qidiruv kengaytmasini oʻrnating</translation>
+<translation id="3918784458766456893">Microsoft Edge uchun Crux Qidiruv kengaytmasini oʻrnating</translation>
 <translation id="7615365294369022248">Hisobni kiritishda xatolik yuz berdi</translation>
 <translation id="7616964248951412133">Saytlar bu funksiya yordamida sichqoncha orqali kiritilgan maʼlumotlarni yozib olishi va undan foydalanishi mumkin, masalan, oʻyinlar yoki masofaviy ish stoli ilovalarida.</translation>
 <translation id="7617263010641145920">Play Marketni yoqish</translation>
@@ -8775,7 +8775,7 @@ Bu axborotga oʻrnatilgan dasturlar, fayllar, brauzer, qurilmadagi operatsion ti
 Tayinlovni bekor qilish uchun belgilangan kalit yoki tugmani bosing.</translation>
 <translation id="7745554356330788383">Bu saytda yangilangan <ph name="EXTENSION_NAME"/> sozlamalarini tatbiq qilish uchun ushbu sahifani qayta yuklang</translation>
 <translation id="7745677556280361868">Bu tarmoq Passpoint obunasi sahifasidan olib tashlansinmi?</translation>
-<translation id="240347841419137708">Firibgarlikni aniqlash kabi funksiyalarni ishga tushirish uchun Brave bevosita qurilmangizda ishga tushadigan AI modellaridan foydalanishi mumkin. Bu sozlama faolsizlantirilsa, bu funksiyalar ishlamasligi mumkin. <ph name="BEGIN_LINK"/>Qurilmadagi AI haqida batafsil<ph name="END_LINK"/></translation>
+<translation id="240347841419137708">Firibgarlikni aniqlash kabi funksiyalarni ishga tushirish uchun Crux bevosita qurilmangizda ishga tushadigan AI modellaridan foydalanishi mumkin. Bu sozlama faolsizlantirilsa, bu funksiyalar ishlamasligi mumkin. <ph name="BEGIN_LINK"/>Qurilmadagi AI haqida batafsil<ph name="END_LINK"/></translation>
 <translation id="7750228210027921155">Tasvir ustida tasvir</translation>
 <translation id="7751260505918304024">Hammasi</translation>
 <translation id="7752832973194460442">Android ilovasi haqida axborot</translation>
@@ -8823,7 +8823,7 @@ Tayinlovni bekor qilish uchun belgilangan kalit yoki tugmani bosing.</translatio
 <translation id="7777624210360383048"><ph name="EXTENSION_NAME"/> uchun <ph name="SHORTCUT"/> tezkor tugmasi</translation>
 <translation id="777852709704682967">Bukmarklar boshqaruvini ochish</translation>
 <translation id="7779840061887151693">displey</translation>
-<translation id="7780716468751073938">Gemini bilan suhbatlaringiz va <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Brave Workspace maʼlumotlaringiz<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> tekshirilmaydi va generativ AI modellarini yaxshilashda ishlatilmaydi. Gemini bu – AI va u xato qilishi mumkin. Ayrim kontentlar hamma uchun mos kelmasligi mumkin.</translation>
+<translation id="7780716468751073938">Gemini bilan suhbatlaringiz va <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Crux Workspace maʼlumotlaringiz<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> tekshirilmaydi va generativ AI modellarini yaxshilashda ishlatilmaydi. Gemini bu – AI va u xato qilishi mumkin. Ayrim kontentlar hamma uchun mos kelmasligi mumkin.</translation>
 <translation id="7780992949171378848">Saytlarga maʼlumotlaringizdan foydalanishni bekor qilish soʻrovini yuboring</translation>
 <translation id="7133029962458727180">Crux‘dan boshqa takliflar yo‘q</translation>
 <translation id="7782717250816686129">Doimiy maʼlumotlarni kirish ekranida saqlash va hisob maʼlumotlarini seansga kiritish.</translation>
@@ -8978,7 +8978,7 @@ Tayinlovni bekor qilish uchun belgilangan kalit yoki tugmani bosing.</translatio
 <translation id="7915457674565721553">Ota-ona nazoratini sozlash uchun internetga ulaning</translation>
 <translation id="7915478442339169507">Saytga ruxsat berish</translation>
 <translation id="7916364730877325865">Tashkilotingiz bu hisob bilan sinxronizatsiyani yoqishni taqiqlagan</translation>
-<translation id="791698251820376781">Tashkilotingiz Brave hisobiga kirishni taqiqlagan</translation>
+<translation id="791698251820376781">Tashkilotingiz Crux hisobiga kirishni taqiqlagan</translation>
 <translation id="7918928051723770926">Vazifa bajarildi</translation>
 <translation id="7919123827536834358">Quyidagi tillar avtomatik tarjima qilinsin</translation>
 <translation id="7919210519031517829"><ph name="DURATION"/> s</translation>
@@ -9314,7 +9314,7 @@ Kalit faylini ishonchli joyda saqlang. U kengaytmaning yangi versiyalarini yarat
 <translation id="814870937590541483">Google Drive fayllari uchun boshqa amallar</translation>
 <translation id="8148760431881541277">Kirishni cheklash</translation>
 <translation id="8149596686567059924">Yangilash paketi ochilmadi.</translation>
-<translation id="932155016683443951">Saqlangan parollaringizdan telefoningizda foydalanish uchun iOS uchun Brave brauzerini yuklab oling va Brave hisobingizga kiring.</translation>
+<translation id="932155016683443951">Saqlangan parollaringizdan telefoningizda foydalanish uchun iOS uchun Crux brauzerini yuklab oling va Crux hisobingizga kiring.</translation>
 <translation id="8150396590017071059">Parollar menejeri PIN kodini oʻzgartirish</translation>
 <translation id="8151057139207656239">tuzilma axboroti nusxalandi</translation>
 <translation id="815114315010033526">Oʻrniga QR koddan foydalaning</translation>
@@ -9371,7 +9371,7 @@ Kalit faylini ishonchli joyda saqlang. U kengaytmaning yangi versiyalarini yarat
 <translation id="8199300056570174101">Tarmoq (xizmat) va qurilma parametrlari</translation>
 <translation id="8200772114523450471">Davom ettirish</translation>
 <translation id="8202827109322349110">Oddiy muharrirda ochish</translation>
-<translation id="912225951896594871">Brave Qidiruv paneli</translation>
+<translation id="912225951896594871">Crux Qidiruv paneli</translation>
 <translation id="8203152941016626022">Nearby Share qurilma nomi</translation>
 <translation id="8203732864715032075">Bu kompyuter xabarlashuv uchun birlamchi bo‘lishi uchun sizga bildirishnoma yuborildi. <ph name="LINK_BEGIN"/>Batafsil axborot<ph name="LINK_END"/></translation>
 <translation id="8203795194971602413">Oʻng klik</translation>
@@ -9607,7 +9607,7 @@ Kalit faylini ishonchli joyda saqlang. U kengaytmaning yangi versiyalarini yarat
 <translation id="8376451933628734023">Agar bu veb ilova shubhali ishlasa, uni oʻchirib tashlang.</translation>
 <translation id="8376532149031784008"><ph name="DOMAIN"/> qayta yuklanmoqda...</translation>
 <translation id="8376610503048439696">Administrator oʻrnatgan kengaytmalar bu saytni oʻqishi va oʻzgartirishi mumkin</translation>
-<translation id="2790916299775928255">Brave qidiruv yon paneli</translation>
+<translation id="2790916299775928255">Crux qidiruv yon paneli</translation>
 <translation id="837790003026572432">Bu qurilma varaq audiosini translatsiya qila olmaydi</translation>
 <translation id="8378714024927312812">Tashkilotingiz tomonidan boshqariladi</translation>
 <translation id="8379988659465232385">Nomini kiritish shart</translation>
@@ -9646,7 +9646,7 @@ Kalit faylini ishonchli joyda saqlang. U kengaytmaning yangi versiyalarini yarat
 <translation id="8410133743809404768">Manzillar qatorida “@history” orqali, shuningdek, Tarix sahifasidan qidirish mumkin</translation>
 <translation id="8411043186249152291">butun ekran</translation>
 <translation id="8412136526970428322">Ruxsat berildi: <ph name="PERMISSION"/> va yana <ph name="COUNT"/> ta</translation>
-<translation id="4079543638040839237"><ph name="BEGIN_LINK1"/>Brave shartlari<ph name="END_LINK1"/> va <ph name="BEGIN_LINK2"/>Gemini ilovalari Maxfiylik eslatmasi<ph name="END_LINK2"/> amal qiladi.</translation>
+<translation id="4079543638040839237"><ph name="BEGIN_LINK1"/>Crux shartlari<ph name="END_LINK1"/> va <ph name="BEGIN_LINK2"/>Gemini ilovalari Maxfiylik eslatmasi<ph name="END_LINK2"/> amal qiladi.</translation>
 <translation id="3557744942374560988">Xavfli ekanligi maʼlum boʻlgan saytlar, yuklanmalar va kengaytmalardan himoya qiladi. Sayt ochilganda Crux himoyalangan URL parchasini IP manzilni yashiruvchi maxfiy server orqali Cruxga yuboradi. Saytda shubhali harakatlar aniqlansa, toʻliq URL manzillar va sahifa kontentidan parcha ham yuboriladi.</translation>
 <translation id="8414396119627470038"><ph name="SITE_ETLD_PLUS_ONE"/> saytiga <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/> hisobi bilan kirish</translation>
 <translation id="8415120635186642416">Istalgan narsani tadqiq qiling</translation>
@@ -9849,7 +9849,7 @@ Kalit faylini ishonchli joyda saqlang. U kengaytmaning yangi versiyalarini yarat
 <translation id="8571213806525832805">Oxirgi 4 hafta</translation>
 <translation id="8571323456914890254">Ajratilgan rejimda ochish</translation>
 <translation id="8571687764447439720">Kerberos chiptasini kiritish</translation>
-<translation id="8572052284359771939">Siz tashrif buyurgan sayt URL manzillari va sahifa kontenti, yuklab olishlar, kengaytmalar faoliyati va tizim maʼlumotlarining kichik namunasini ular zararli yoki zararsizligini tekshirish uchun Brave Saytlarni xavfsiz kezish xizmatiga yuboradi.</translation>
+<translation id="8572052284359771939">Siz tashrif buyurgan sayt URL manzillari va sahifa kontenti, yuklab olishlar, kengaytmalar faoliyati va tizim maʼlumotlarining kichik namunasini ular zararli yoki zararsizligini tekshirish uchun Crux Saytlarni xavfsiz kezish xizmatiga yuboradi.</translation>
 <translation id="8573111744706778015">“uo7” yordamida “ươ” yozing</translation>
 <translation id="8574990355410201600"><ph name="HOST"/> saytida tovushni yoqish</translation>
 <translation id="8575286410928791436">Chiqish uchun <ph name="KEY_EQUIVALENT"/> tugmalarini bosib turing</translation>
@@ -9904,7 +9904,7 @@ Kalit faylini ishonchli joyda saqlang. U kengaytmaning yangi versiyalarini yarat
 <translation id="8619803522055190423">Soyali</translation>
 <translation id="8620206585293032550">Nofaol varaqlar koʻrinishi</translation>
 <translation id="8621979332865976405">Butun ekranni namoyish qilish</translation>
-<translation id="6089523089512126744">Brave Qidiruv AI rejimi va ulanadigan ilovalar</translation>
+<translation id="6565234141488818996">Crux Qidiruv AI rejimi va ulanadigan ilovalar</translation>
 <translation id="8624944202475729958"><ph name="PROFILE_NAME"/>: <ph name="ERROR_DESCRIPTION"/></translation>
 <translation id="8625124982056504555">ChromeOS qurilmasi va komponenti seriya raqamlarini oʻqish</translation>
 <translation id="862542460444371744">&amp;Kengaytmalar</translation>
@@ -9919,7 +9919,7 @@ Kalit faylini ishonchli joyda saqlang. U kengaytmaning yangi versiyalarini yarat
 <translation id="8631032106121706562">Gul</translation>
 <translation id="8632104508818855045">Avvalroq <ph name="ORIGIN"/> saytidagi barcha kengaytmalarga ruxsat bermaslikni tanlagansiz</translation>
 <translation id="8633025649649592204">Oxirgi faollik</translation>
-<translation id="423702950449472136">Brave ilovalarining eski versiyalari 2022-yil dekabr oyidan keyin Linux qurilmalarida ochilmaydi. Yangilanishlar borligini quyidagicha tekshirish mumkin.</translation>
+<translation id="423702950449472136">Crux ilovalarining eski versiyalari 2022-yil dekabr oyidan keyin Linux qurilmalarida ochilmaydi. Yangilanishlar borligini quyidagicha tekshirish mumkin.</translation>
 <translation id="8634348081024879304">Endi virtual kartangizni Google Pay bilan ishlata olmaysiz. <ph name="BEGIN_LINK"/>Virtual kartalar haqida batafsil<ph name="END_LINK"/></translation>
 <translation id="8634703204743010992">ChromeOS virtual klaviaturasi</translation>
 <translation id="8635399646025169806">Varaqlar guruhi qolsinmi?</translation>
@@ -9934,7 +9934,7 @@ Kalit faylini ishonchli joyda saqlang. U kengaytmaning yangi versiyalarini yarat
 <translation id="8642577642520207435"><ph name="APP_NAME"/> kameraga ruxsat</translation>
 <translation id="8642900771896232685">2 soniya</translation>
 <translation id="8642947597466641025">Matnni yiriklashtirish</translation>
-<translation id="6529597483902964581"><ph name="FILE_NAME"/> fayli xavfli boʻlishi mumkin. Tekshirish uchun Brave kengaytirilgan himoya tizimiga yuborilsinmi?</translation>
+<translation id="6529597483902964581"><ph name="FILE_NAME"/> fayli xavfli boʻlishi mumkin. Tekshirish uchun Crux kengaytirilgan himoya tizimiga yuborilsinmi?</translation>
 <translation id="864423554496711319">Qurilmalar hisobingizga saqlandi</translation>
 <translation id="8644655801811752511">Bu elektron kalit sozlamalari qayta tiklanmaydi Elektron kalit ulanishi bilan, uning sozlamalarini qayta tiklash mumkin</translation>
 <translation id="8645354835496065562">Sensordan foydalanishga ruxsat berilsin</translation>
@@ -9965,7 +9965,7 @@ Kalit faylini ishonchli joyda saqlang. U kengaytmaning yangi versiyalarini yarat
 <translation id="8662671328352114214"><ph name="TYPE"/> tarmoqqa ulanish</translation>
 <translation id="8662795692588422978">Foydalanuvchilar</translation>
 <translation id="8662911384982557515">Bosh sahifani quyidagisiga almashtirish: <ph name="HOME_PAGE"/></translation>
-<translation id="8662978096466608964">Brave bu rasmni orqa fonga o‘rnata olmadi.</translation>
+<translation id="8662978096466608964">Crux bu rasmni orqa fonga o‘rnata olmadi.</translation>
 <translation id="8663099077749055505"><ph name="HOST"/> saytida bir nechta fayl avtomatik yuklab olinishi doim taqiqlansin</translation>
 <translation id="8664389313780386848">&amp;Sahifa kodini ko‘rish</translation>
 <translation id="8665110742939124773">Ruxsat kodi xato kiritildi. Qayta urining.</translation>
@@ -9993,7 +9993,7 @@ Kalit faylini ishonchli joyda saqlang. U kengaytmaning yangi versiyalarini yarat
 <translation id="8678538439778360739">Maʼlumotlaringiz <ph name="TIME"/> sanasida kodli ibora bilan shifrlangan. Google Pay manzillari va toʻlov usullari esa shifrlanmagan.</translation>
 <translation id="8678933587484842200">Bu ilova qanday ishga tushirilsin?</translation>
 <translation id="8679054765393461130">Tarmoqni tanlash roʻyxati koʻrsatilsa, Wi-Fi tez-tez skanerlashni boshlaydi. Bu Wi-Fi tarmoqning ishlashiga taʼsir qilishi mumkin.</translation>
-<translation id="4251909665067750757">Xatcho‘plar, tarix va boshqa sozlamalaringizni barcha qurilmalaringizda sinxronlash uchun o‘z hisobingizga kiring. Tizimga kirish birdaniga barcha Brave xizmatlarida amalga oshadi.</translation>
+<translation id="4251909665067750757">Xatcho‘plar, tarix va boshqa sozlamalaringizni barcha qurilmalaringizda sinxronlash uchun o‘z hisobingizga kiring. Tizimga kirish birdaniga barcha Crux xizmatlarida amalga oshadi.</translation>
 <translation id="8681886425883659911">Yoqimsiz yoki befoyda reklamalar chiqadigan saytlarda reklamalar bloklanadi</translation>
 <translation id="8682730193597992579"><ph name="PRINTER_NAME"/> ulandi va xizmatga tayyor</translation>
 <translation id="8683720831806477407">Yangilash doirasi</translation>
@@ -10256,7 +10256,7 @@ Bu axborotga oʻrnatilgan dasturlar, fayllar, brauzer, qurilmadagi operatsion ti
 <translation id="8877448029301136595">[yuqori bosqichdagi katalog]</translation>
 <translation id="8879284080359814990">&amp;Ichki oyna sifatida ko‘rsatish</translation>
 <translation id="8879921471468674457">Kirish maʼlumotlarini eslab qolish</translation>
-<translation id="1470846537074844955">&amp;Bu sahifada Brave bilan qidirish...</translation>
+<translation id="1470846537074844955">&amp;Bu sahifada Crux bilan qidirish...</translation>
 <translation id="8880054210564666174">Kontaktlar roʻyxati yuklab olinmadi. Tarmoq aloqasini tekshiring yoki <ph name="LINK_BEGIN"/>qaytadan urining<ph name="LINK_END"/>.</translation>
 <translation id="8881020143150461183">Qayta urining. Yordam olish uchun <ph name="CARRIER_NAME"/> operatoriga murojaat qiling.</translation>
 <translation id="8881641623099832249">Bu hisobda Gemini ishlatish imkonsiz</translation>
@@ -10359,7 +10359,7 @@ Bu axborotga oʻrnatilgan dasturlar, fayllar, brauzer, qurilmadagi operatsion ti
 <translation id="8963117664422609631">Sayt sozlamalarini ochish</translation>
 <translation id="8964927371396953727"><ph name="ACCOUNT_EMAIL"/> hisobingizda parollardan foydalanish va saqlash uchun shaxsingizni tasdiqlang</translation>
 <translation id="8965037249707889821">Eski parolni kiriting</translation>
-<translation id="3683930175091707015">Kengaytma ishlab chiqasizmi? <ph name="BEGIN_LINK"/>Yangi xususiyatlar<ph name="END_LINK"/> sahifasida Brave kengaytmalarga oid dasturchilar uchun hujjatlar yangilanishlarini tekshirib turing.</translation>
+<translation id="3683930175091707015">Kengaytma ishlab chiqasizmi? <ph name="BEGIN_LINK"/>Yangi xususiyatlar<ph name="END_LINK"/> sahifasida Crux kengaytmalarga oid dasturchilar uchun hujjatlar yangilanishlarini tekshirib turing.</translation>
 <translation id="8967427617812342790">Mutolaa ro‘yxatiga qo‘shish</translation>
 <translation id="8968527460726243404">ChromeOS tizim tasvirini yozish vositasi</translation>
 <translation id="8968766641738584599">Karta eslab qolinsin</translation>
@@ -10438,7 +10438,7 @@ Bu axborotga oʻrnatilgan dasturlar, fayllar, brauzer, qurilmadagi operatsion ti
 <translation id="9011393886518328654">Reliz izohlari</translation>
 <translation id="9012013036616593083">Gemini hozir ishlamayapti. Keyinroq qayta urining.</translation>
 <translation id="9012122671773859802">Ekranni sichqoncha harakatlanganda surish</translation>
-<translation id="9012585441087414258">Xavfli ekanligi maʼlum boʻlgan saytlar, yuklanmalar va kengaytmalardan himoya qiladi. Agar sahifa shubhali biror ish qilsa, URL manzillari va sahifa kontentining bitlari Brave Saytlarni xavfsiz kezish xizmatiga yuboriladi.</translation>
+<translation id="9012585441087414258">Xavfli ekanligi maʼlum boʻlgan saytlar, yuklanmalar va kengaytmalardan himoya qiladi. Agar sahifa shubhali biror ish qilsa, URL manzillari va sahifa kontentining bitlari Crux Saytlarni xavfsiz kezish xizmatiga yuboriladi.</translation>
 <translation id="9014206344398081366">ChromeVox qoʻllanmasi</translation>
 <translation id="9014674417732091912"><ph name="ROW_NUMBER"/>-qatorga olindi</translation>
 <translation id="9015111999662965458">Qurilmadan foydalanish xavfsizligini taʼminlash muhim. Buning uchun tashkilotingiz operatsion tizim, brauzer, sozlamalar va bu qurilmada oʻrnatilgan dasturiy taʼminot haqidagi axborotga kirishni talab qilishi mumkin.</translation>
@@ -10482,7 +10482,7 @@ Bu axborotga oʻrnatilgan dasturlar, fayllar, brauzer, qurilmadagi operatsion ti
 <translation id="9042827002460091668">Internet aloqasini tekshiring va qayta urining</translation>
 <translation id="9042893549633094279">Maxfiylik va xavfsizlik</translation>
 <translation id="9043264199499366189">ChromeOS Flex tizim hodisalariga obuna boʻlish</translation>
-<translation id="41663655423711542">Brave Disability yordam xizmatiga murojaat</translation>
+<translation id="41663655423711542">Crux Disability yordam xizmatiga murojaat</translation>
 <translation id="9044646465488564462">Tarmoqqa ulanmadi: <ph name="DETAILS"/></translation>
 <translation id="9045160989383249058">Mutolaa roʻyxatingiz yangi yon panelga koʻchdi. Bu yerda sinang.</translation>
 <translation id="9048745018038487540">Barcha shriftlarni tanlash</translation>
@@ -10590,7 +10590,7 @@ Bu axborotga oʻrnatilgan dasturlar, fayllar, brauzer, qurilmadagi operatsion ti
 <translation id="9122099953033442610">{MULTI_GROUP_TAB_COUNT,plural, =0{Varaq yopilib, guruh oʻchirilsinmi?}=1{Varaqlar yopilib, guruh oʻchirilsinmi?}other{Varaqlar yopilib, guruhlar oʻchirilsinmi?}}</translation>
 <translation id="9123287046453017203">Qurilmangiz dasturi eskirdi</translation>
 <translation id="9125910124977405374"><ph name="LANGUAGE_NAME"/> tiliga avtomatik tarjima qilinmasin</translation>
-<translation id="9125912770834459638">Tashkilotingiz Brave hisobiga kirishni taqiqlagan</translation>
+<translation id="9125912770834459638">Tashkilotingiz Crux hisobiga kirishni taqiqlagan</translation>
 <translation id="9126149354162942022">Kursor rangi</translation>
 <translation id="9128335130883257666"><ph name="INPUT_METHOD_NAME"/> uchun sahifa sozlamalarini ochish</translation>
 <translation id="9128359984587418908">Ilova, sozlama va Wi-Fi tarmoqlaringizni barcha qurilmalarda olish uchun ChromeOS sozlamalarida sinxronlashni yoqing</translation>
@@ -10616,7 +10616,7 @@ Bu axborotga oʻrnatilgan dasturlar, fayllar, brauzer, qurilmadagi operatsion ti
 <translation id="9148058034647219655">To‘liq ekran rejimidan chiqish</translation>
 <translation id="9148126808321036104">Qaytadan kiring</translation>
 <translation id="9148963623915467028">Bu sayt joylashuvingiz axborotidan foydalanishi mumkin.</translation>
-<translation id="8612843065211540810">Ask Brave orqali bu sahifa haqida savol berish</translation>
+<translation id="8612843065211540810">Ask Crux orqali bu sahifa haqida savol berish</translation>
 <translation id="9149866541089851383">O‘zgartirish...</translation>
 <translation id="9150045010208374699">Kameradan foydalanish</translation>
 <translation id="9150079578948279438">Profil olib tashlanmadi. Qayta urining yoki texnik yordam olish uchun aloqa operatoriga murojaat qiling.</translation>
@@ -10635,7 +10635,7 @@ Bu axborotga oʻrnatilgan dasturlar, fayllar, brauzer, qurilmadagi operatsion ti
     <ph name="BEGIN_LIST"/>
       <ph name="LIST_ITEM"/>Tarmoq kabellari, modem va routerni tekshiring
       <ph name="LIST_ITEM"/>Wi-Fi tarmoqqa qayta ulaning
-      <ph name="LIST_ITEM"/>Brave tarmoqlar diagnostikasini ishga tushiring
+      <ph name="LIST_ITEM"/>Crux tarmoqlar diagnostikasini ishga tushiring
     <ph name="END_LIST"/></translation>
 <translation id="9161172953291434881">Bu saytga ishonasizmi?</translation>
 <translation id="9165856803582999927"><ph name="APP_NAME"/> uchun kirish kaliti yaratilishi va saqlanishi kerak qurilma kamerasida bu QR kodni skanerlang</translation>
@@ -10667,7 +10667,7 @@ Bu axborotga oʻrnatilgan dasturlar, fayllar, brauzer, qurilmadagi operatsion ti
 <translation id="9186743636216815027">{NUM_APPS,plural,offset:2 =1{Administrator <ph name="APP0_NAME"/> orqali ekraningizni yozib olishi mumkin. Yozuv boshlanganda sizga xabar berilmaydi.}=2{Administrator <ph name="APP0_NAME"/> va <ph name="APP1_NAME"/> orqali ekraningizni yozib olishi mumkin. Yozuv boshlanganda sizga xabar berilmaydi.}=3{Administrator <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> va yana 1 ta ilova orqali ekraningizni yozib olishi mumkin. Yozuv boshlanganda sizga xabar berilmaydi.}other{Administrator <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> va yana # ta ilova orqali ekraningizni yozib olishi mumkin Yozuv boshlanganda sizga xabar berilmaydi.}}</translation>
 <translation id="9187967020623675250">Kalitlar mos emas. <ph name="RESPONSE"/> uchun istalgan tugmani bosing.</translation>
 <translation id="9192019773545828776">Oʻqib eshittirish orqali qurilmadan ekranga qaramay foydalanish mumkin. Ulangan qurilmada brayl aloqasi ishlaydi. ChromeVoxni yoqib oʻchirish uchun Ctrl+Alt+Z tugmalarini bosing. Yonga harakatlanish uchun Search+Chap strelka yoki Oʻng strelka tugmalarini bosing. Tanlash uchun Search+Boʻshliq (faollashtirish) tugmalarini bosing.</translation>
-<translation id="6436745840109002184">Tashkilotingiz Brave hisobingizga maʼlumotlarni saqlashni cheklasa, varaqlar guruhini ulashish yoki ularga qoʻshilish imkonsiz boʻladi</translation>
+<translation id="6436745840109002184">Tashkilotingiz Crux hisobingizga maʼlumotlarni saqlashni cheklasa, varaqlar guruhini ulashish yoki ularga qoʻshilish imkonsiz boʻladi</translation>
 <translation id="9197456336762295195">google.com uchun kirish kaliti bor qurilma kamerasida bu QR kodni skanerlang</translation>
 <translation id="919840898042157087">Statik harakat</translation>
 <translation id="9199503643457729322">Maxfiylik qoʻllanmasidan chiqish uchun bosing.</translation>
@@ -10747,9 +10747,9 @@ Bu axborotga oʻrnatilgan dasturlar, fayllar, brauzer, qurilmadagi operatsion ti
 <translation id="961856697154696964">Brauzer maʼlumotlarini oʻchirish</translation>
 <translation id="962802172452141067">Xatcho‘plar javoni</translation>
 <translation id="963000966785016697">Rasmni <ph name="VISUAL_SEARCH_PROVIDER"/> orqali qidirish</translation>
-<translation id="964286338916298286">IT administratoringiz qurilmangiz uchun Brave bonuslarini failsizlantirgan.</translation>
+<translation id="964286338916298286">IT administratoringiz qurilmangiz uchun Crux bonuslarini failsizlantirgan.</translation>
 <translation id="964790508619473209">Ekran joylashuv tartibi</translation>
-<translation id="1959581454088301212">Bravega avvalgi varaq haqida savol bering: <ph name="TAB_TITLE"/></translation>
+<translation id="1959581454088301212">Cruxga avvalgi varaq haqida savol bering: <ph name="TAB_TITLE"/></translation>
 <translation id="2319987523713598165">Crux Cast muammosi haqida xabar berish</translation>
 <translation id="966588271015727539">Bluetooth brayl displeyini tanlang</translation>
 <translation id="96756691973639907"><ph name="MODULE_NAME"/> uchun boshqa amallar</translation>
@@ -10793,7 +10793,7 @@ Bu axborotga oʻrnatilgan dasturlar, fayllar, brauzer, qurilmadagi operatsion ti
 <translation id="995755448277384931">IBAN kiritish</translation>
 <translation id="996250603853062861">Xavfsiz aloqa o‘rnatilmoqda...</translation>
 <translation id="997143476478634194">Saytlarga tashrif vaqtida bu sozlama avtomatik tatbiq qilinadi. Odatda, saytlar muhim yangiliklar yoki chat xabarlari haqida sizga bildirish uchun bildirishnomalar yuboradi.</translation>
-<translation id="3285581355655524751">Wi-Fi Sync ishlatish uchun <ph name="LINK1_BEGIN"/>Brave Sync<ph name="LINK1_END"/> funksiyasini yoqing <ph name="LINK2_BEGIN"/>Batafsil<ph name="LINK2_END"/></translation>
+<translation id="6403455764917686926">Wi-Fi Sync ishlatish uchun <ph name="LINK1_BEGIN"/>Crux Sync<ph name="LINK1_END"/> funksiyasini yoqing <ph name="LINK2_BEGIN"/>Batafsil<ph name="LINK2_END"/></translation>
 <translation id="998347228911661591">Varaqlar guruhini sinxronlang</translation>
 <translation id="998747458861718449">Kodini ko‘rish</translation>
 <translation id="998852291477823323">Amal sozlangan siyosatlar tomonidan taqiqlangan.</translation>

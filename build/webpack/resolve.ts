@@ -7,12 +7,12 @@ import type { ResolveOptions } from 'webpack'
 import { fallback } from './polyfill.ts'
 import type { PathMap } from './path-map.ts'
 
-// Brave's TypeScript Mojo bindings are only generated as `.ts`, and are
+// Crux's TypeScript Mojo bindings are only generated as `.ts`, and are
 // imported with `.js` specifiers.
 export const tsMojoExtensionAlias = { '.js': ['.js', '.ts'] }
 
 /**
- * The module-resolution config shared by every Brave webpack build. Pass the
+ * The module-resolution config shared by every Crux webpack build. Pass the
  * (possibly mock-augmented) path map to use as aliases.
  */
 export const baseResolve = (alias: PathMap): ResolveOptions => ({

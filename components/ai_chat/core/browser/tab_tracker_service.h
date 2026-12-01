@@ -3,12 +3,12 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_TAB_TRACKER_SERVICE_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_TAB_TRACKER_SERVICE_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_TAB_TRACKER_SERVICE_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_TAB_TRACKER_SERVICE_H_
 
 #include <vector>
 
-#include "brave/components/ai_chat/core/common/mojom/tab_tracker.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/tab_tracker.mojom.h"
 #include "components/keyed_service/core/keyed_service.h"
 #include "mojo/public/cpp/bindings/pending_receiver.h"
 #include "mojo/public/cpp/bindings/receiver_set.h"
@@ -47,4 +47,4 @@ class TabTrackerService : public KeyedService, public mojom::TabTrackerService {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_TAB_TRACKER_SERVICE_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_TAB_TRACKER_SERVICE_H_

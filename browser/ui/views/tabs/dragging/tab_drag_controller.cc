@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/tabs/dragging/tab_drag_controller.h"
+#include "crux/browser/ui/views/tabs/dragging/tab_drag_controller.h"
 
 #include <algorithm>
 #include <optional>
@@ -13,12 +13,12 @@
 #include "base/check.h"
 #include "base/check_op.h"
 #include "base/feature_list.h"
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
-#include "brave/browser/ui/tabs/public/vertical_tab_controller.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
-#include "brave/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_container_view.h"
-#include "brave/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_region_view.h"
-#include "brave/browser/ui/views/tabs/brave_tab_strip_layout_helper.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_container_view.h"
+#include "crux/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_region_view.h"
+#include "crux/browser/ui/views/tabs/crux_tab_strip_layout_helper.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_features.h"
 #include "chrome/browser/ui/tabs/features.h"
@@ -29,11 +29,11 @@
 #include "components/tabs/public/tab_group.h"
 #include "ui/views/view_utils.h"
 
-BraveTabDragController::BraveTabDragController() = default;
+CruxTabDragController::CruxTabDragController() = default;
 
-BraveTabDragController::~BraveTabDragController() = default;
+CruxTabDragController::~CruxTabDragController() = default;
 
-BraveTabDragController::Liveness BraveTabDragController::Init(
+CruxTabDragController::Liveness CruxTabDragController::Init(
     TabDragContext* source_context,
     views::View* source_view,
     const std::vector<views::View*>& dragging_views,
@@ -43,8 +43,8 @@ BraveTabDragController::Liveness BraveTabDragController::Init(
   if (TabDragController::Init(source_context, source_view, dragging_views,
                               offset_from_source_view, initial_selection_model,
                               event_source) ==
-      BraveTabDragController::BraveTabDragController::Liveness::kDeleted) {
-    return BraveTabDragController::BraveTabDragController::Liveness::kDeleted;
+      CruxTabDragController::CruxTabDragController::Liveness::kDeleted) {
+    return CruxTabDragController::CruxTabDragController::Liveness::kDeleted;
   }
 
   offset_from_first_dragged_view_ = offset_from_source_view;
@@ -55,9 +55,9 @@ BraveTabDragController::Liveness BraveTabDragController::Init(
       BrowserView::GetBrowserViewForNativeWindow(widget->GetNativeWindow())
           ->browser();
 
-  if (base::FeatureList::IsEnabled(tabs::kBraveSharedPinnedTabs) &&
+  if (base::FeatureList::IsEnabled(tabs::kCruxSharedPinnedTabs) &&
       browser->GetProfile()->GetPrefs()->GetBoolean(
-          brave_tabs::kSharedPinnedTab)) {
+          crux_tabs::kSharedPinnedTab)) {
     if (std::ranges::any_of(dragging_views, [](views::View* view) {
           // We don't allow sharable pinned tabs to be detached.
           const Tab* tab = views::AsViewClass<Tab>(view);
@@ -68,12 +68,12 @@ BraveTabDragController::Liveness BraveTabDragController::Init(
   }
 
   is_showing_vertical_tabs_ =
-      VerticalTabController::From(browser)->ShouldShowBraveVerticalTabs();
+      VerticalTabController::From(browser)->ShouldShowCruxVerticalTabs();
 
-  return BraveTabDragController::BraveTabDragController::Liveness::kAlive;
+  return CruxTabDragController::CruxTabDragController::Liveness::kAlive;
 }
 
-void BraveTabDragController::StartDraggingTabsSession(
+void CruxTabDragController::StartDraggingTabsSession(
     bool initial_move,
     gfx::Point start_point_in_screen) {
   TabDragController::StartDraggingTabsSession(initial_move,
@@ -96,7 +96,7 @@ void BraveTabDragController::StartDraggingTabsSession(
   }
 }
 
-void BraveTabDragController::DetachAndAttachToNewContext(
+void CruxTabDragController::DetachAndAttachToNewContext(
     ReleaseCapture release_capture,
     TabDragContext* target_context) {
   if (!is_showing_vertical_tabs_) {
@@ -107,7 +107,7 @@ void BraveTabDragController::DetachAndAttachToNewContext(
 
   auto get_region_view = [this] {
     auto* browser_view =
-        BraveBrowserView::From(BrowserView::GetBrowserViewForNativeWindow(
+        CruxBrowserView::From(BrowserView::GetBrowserViewForNativeWindow(
             GetAttachedBrowserWidget()->GetNativeWindow()));
     DCHECK(browser_view);
 

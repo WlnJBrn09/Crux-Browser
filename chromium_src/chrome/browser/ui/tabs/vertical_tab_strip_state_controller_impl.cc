@@ -15,17 +15,17 @@ namespace tabs {
 
 bool VerticalTabStripStateControllerImpl::ShouldHideCompletelyWhenCollapsed()
     const {
-  return base::FeatureList::IsEnabled(tabs::kBraveVerticalTabHideCompletely) &&
+  return base::FeatureList::IsEnabled(tabs::kCruxVerticalTabHideCompletely) &&
          pref_service_->FindPreference(
-             brave_tabs::kVerticalTabsHideCompletelyWhenCollapsed) &&
+             crux_tabs::kVerticalTabsHideCompletelyWhenCollapsed) &&
          pref_service_->GetBoolean(
-             brave_tabs::kVerticalTabsHideCompletelyWhenCollapsed);
+             crux_tabs::kVerticalTabsHideCompletelyWhenCollapsed);
   ;
 }
 
 bool VerticalTabStripStateControllerImpl::IsVerticalTabOnRight() const {
-  return pref_service_->FindPreference(brave_tabs::kVerticalTabsOnRight) &&
-         pref_service_->GetBoolean(brave_tabs::kVerticalTabsOnRight);
+  return pref_service_->FindPreference(crux_tabs::kVerticalTabsOnRight) &&
+         pref_service_->GetBoolean(crux_tabs::kVerticalTabsOnRight);
 }
 
 }  // namespace tabs

@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_GIN_CONVERTER_SPECIALIZATIONS_H_
-#define BRAVE_GIN_CONVERTER_SPECIALIZATIONS_H_
+#ifndef CRUX_GIN_CONVERTER_SPECIALIZATIONS_H_
+#define CRUX_GIN_CONVERTER_SPECIALIZATIONS_H_
 
 #include "base/values.h"
 #include "gin/converter.h"
@@ -28,4 +28,4 @@ struct Converter<base::DictValue> {
 
 }  // namespace gin
 
-#endif  // BRAVE_GIN_CONVERTER_SPECIALIZATIONS_H_
+#endif  // CRUX_GIN_CONVERTER_SPECIALIZATIONS_H_

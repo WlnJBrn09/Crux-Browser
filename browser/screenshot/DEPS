@@ -1,6 +1,6 @@
 include_rules = [
-  "+brave/components/screenshot/content",
-  "+brave/components/screenshot/core/browser",
-  "+brave/components/text_recognition/common",
-  "+brave/services/printing/public",
+  "+crux/components/screenshot/content",
+  "+crux/components/screenshot/core/browser",
+  "+crux/components/text_recognition/common",
+  "+crux/services/printing/public",
 ]

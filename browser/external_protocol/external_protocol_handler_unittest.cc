@@ -17,23 +17,23 @@
 #include "url/gurl.h"
 #include "url/origin.h"
 
-// Brave comments out upstream's mailto fast path in GetBlockState(), which
+// Crux comments out upstream's mailto fast path in GetBlockState(), which
 // returned DONT_BLOCK before the policy and per-origin preference checks ran.
-// See brave/rewrite/chrome/browser/external_protocol/
+// See crux/rewrite/chrome/browser/external_protocol/
 // external_protocol_handler.cc.yaml.
-class BraveExternalProtocolHandlerTest : public testing::Test {
+class CruxExternalProtocolHandlerTest : public testing::Test {
  protected:
   content::BrowserTaskEnvironment task_environment_;
   TestingProfile profile_;
 };
 
-TEST_F(BraveExternalProtocolHandlerTest, MailtoIsNotAllowedByDefault) {
+TEST_F(CruxExternalProtocolHandlerTest, MailtoIsNotAllowedByDefault) {
   EXPECT_EQ(
       ExternalProtocolHandler::UNKNOWN,
       ExternalProtocolHandler::GetBlockState("mailto", nullptr, &profile_));
 }
 
-TEST_F(BraveExternalProtocolHandlerTest, MailtoAllowedByEnterprisePolicy) {
+TEST_F(CruxExternalProtocolHandlerTest, MailtoAllowedByEnterprisePolicy) {
   const url::Origin origin = url::Origin::Create(GURL("https://example.test"));
 
   base::ListValue origins;
@@ -51,7 +51,7 @@ TEST_F(BraveExternalProtocolHandlerTest, MailtoAllowedByEnterprisePolicy) {
       ExternalProtocolHandler::GetBlockState("mailto", &origin, &profile_));
 }
 
-TEST_F(BraveExternalProtocolHandlerTest, MailtoAllowedByRememberedPreference) {
+TEST_F(CruxExternalProtocolHandlerTest, MailtoAllowedByRememberedPreference) {
   const url::Origin origin = url::Origin::Create(GURL("https://example.test"));
 
   ExternalProtocolHandler::SetBlockState(

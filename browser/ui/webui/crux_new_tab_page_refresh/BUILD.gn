@@ -1,0 +1,267 @@
+# Copyright (c) 2025 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/ai_chat/core/common/buildflags/buildflags.gni")
+import("//crux/components/crux_ads/buildflags/buildflags.gni")
+import("//crux/components/crux_news/common/buildflags/buildflags.gni")
+import("//crux/components/crux_rewards/core/buildflags/buildflags.gni")
+import("//crux/components/crux_talk/buildflags/buildflags.gni")
+import("//crux/components/crux_vpn/common/buildflags/buildflags.gni")
+import("//crux/components/ntp_background_images/buildflags/buildflags.gni")
+import("//mojo/public/tools/bindings/mojom.gni")
+
+assert(!is_android)
+assert(enable_custom_background)
+
+mojom("mojom") {
+  sources = [ "crux_new_tab_page.mojom" ]
+  deps = [
+    "//crux/components/crux_ads/core/mojom",
+    "//crux/components/crux_vpn/common/mojom",
+  ]
+  enabled_features = []
+  if (enable_crux_talk) {
+    enabled_features += [ "enable_crux_talk" ]
+  }
+}
+
+source_set("crux_new_tab_page_refresh") {
+  sources = [
+    "background_facade.cc",
+    "background_facade.h",
+    "crux_new_tab_page_ui.cc",
+    "crux_new_tab_page_ui.h",
+    "custom_image_chooser.cc",
+    "custom_image_chooser.h",
+    "new_tab_page_handler.cc",
+    "new_tab_page_handler.h",
+    "new_tab_page_initializer.cc",
+    "new_tab_page_initializer.h",
+    "sponsored_sites_facade.cc",
+    "sponsored_sites_facade.h",
+    "top_sites_facade.cc",
+    "top_sites_facade.h",
+    "update_observer.cc",
+    "update_observer.h",
+    "vpn_facade.cc",
+    "vpn_facade.h",
+  ]
+
+  deps = [
+    ":mojom",
+    "//crux/browser:browser_process",
+    "//crux/browser/crux_stats:first_run_util",
+    "//crux/browser/misc_metrics",
+    "//crux/browser/new_tab",
+    "//crux/browser/ntp_background",
+    "//crux/browser/resources/crux_new_tab_page_refresh:generated_resources",
+    "//crux/browser/ui:ui_features",
+    "//crux/browser/ui/webui:crux_sanitized_image_source",
+    "//crux/browser/ui/webui:crux_webui_source",
+    "//crux/components/ai_chat/core/common/buildflags",
+    "//crux/components/crux_ads/buildflags",
+    "//crux/components/crux_rewards/core/buildflags",
+    "//chrome/browser/new_tab_page",
+    "//chrome/browser/ui/webui:plural_string_handler",
+
+    # Unconditional for gn check as the NTP WebUI always needs the mojom
+    # types since typescript cannnot yet conditionally import during typecheck.
+    # TODO(https://github.com/brave/brave-browser/issues/53190): remove when
+    # fixed.
+    "//crux/components/ai_chat/core/common/mojom",
+
+    # Unconditional for gn check since the mojom-forward header is included
+    # in crux_new_tab_page_ui.h (guarded by ENABLE_CRUX_NEWS buildflag).
+    "//crux/components/crux_news/common:mojom",
+    "//crux/components/crux_news/common/buildflags",
+    "//crux/components/crux_perf_predictor/common",
+    "//crux/components/crux_rewards/core",
+    "//crux/components/crux_rewards/core/mojom:webui",
+    "//crux/components/crux_search/common",
+    "//crux/components/crux_search_conversion",
+    "//crux/components/crux_shields/core/common",
+    "//crux/components/crux_talk/buildflags",
+    "//crux/components/crux_vpn/common/buildflags",
+    "//crux/components/constants",
+    "//crux/components/misc_metrics",
+    "//crux/components/ntp_background_images/browser",
+    "//crux/components/ntp_background_images/common",
+    "//crux/components/resources:static_resources",
+    "//crux/components/resources:strings",
+    "//crux/components/search_engines",
+    "//chrome/app:generated_resources",
+    "//chrome/browser:browser_process",
+    "//chrome/browser/autocomplete",
+    "//chrome/browser/bookmarks",
+    "//chrome/browser/contextual_search",
+    "//chrome/browser/history",
+    "//chrome/browser/ntp_tiles",
+    "//chrome/browser/profiles:profile",
+    "//chrome/browser/regional_capabilities",
+    "//chrome/browser/search_engines",
+    "//chrome/browser/themes",
+    "//chrome/browser/ui/browser_window",
+    "//chrome/browser/ui/select_file_policy",
+    "//chrome/browser/ui/webui:favicon_source",
+    "//chrome/browser/ui/webui:theme_source",
+    "//chrome/browser/ui/webui:webui_util",
+    "//chrome/browser/ui/webui/searchbox",
+    "//chrome/common",
+    "//components/contextual_search:public",
+    "//components/favicon_base",
+    "//components/omnibox/browser",
+    "//components/prefs",
+    "//components/regional_capabilities",
+    "//components/strings:components_strings",
+    "//components/tabs:public",
+    "//content/public/browser",
+    "//third_party/metrics_proto",
+    "//ui/base",
+    "//ui/shell_dialogs",
+    "//ui/webui",
+  ]
+
+  if (enable_crux_rewards) {
+    deps += [
+      "//crux/browser/crux_rewards",
+      "//crux/browser/crux_rewards:util",
+      "//crux/browser/ui/webui/crux_rewards:rewards_page_handler",
+    ]
+  }
+
+  if (enable_ai_chat) {
+    deps += [
+      "//crux/browser/ai_chat",
+      "//crux/browser/ui/webui/ai_chat",
+      "//crux/components/ai_chat/core/browser",
+      "//crux/components/ai_chat/core/common",
+    ]
+  }
+
+  if (enable_crux_ads) {
+    deps += [ "//crux/browser/crux_ads" ]
+  }
+
+  if (enable_crux_vpn) {
+    deps += [
+      "//crux/browser/crux_vpn",
+      "//crux/browser/ui/crux_vpn",
+      "//crux/components/crux_vpn/browser",
+      "//crux/components/crux_vpn/common",
+    ]
+  }
+
+  if (enable_crux_talk) {
+    deps += [ "//crux/components/crux_talk" ]
+  }
+
+  if (enable_crux_news) {
+    deps += [
+      "//crux/browser/crux_news",
+      "//crux/components/crux_news/browser",
+    ]
+  }
+}
+
+source_set("browser_tests") {
+  testonly = true
+
+  sources = [
+    "crux_new_tab_page_ui_browsertest.cc",
+    "ntp_feature_disabled_browsertest.cc",
+  ]
+
+  deps = [
+    ":crux_new_tab_page_refresh",
+    "//base",
+    "//crux/browser:crux_browser_features",
+    "//crux/browser:browser_process",
+    "//crux/browser/extensions:test_support",
+    "//crux/components/ai_chat/core/common/buildflags",
+    "//crux/components/crux_ads/buildflags",
+    "//crux/components/crux_news/common/buildflags",
+    "//crux/components/crux_rewards/core/buildflags",
+    "//crux/components/crux_vpn/common/buildflags",
+    "//chrome/browser/profiles:profile",
+    "//chrome/common",
+    "//chrome/test:test_support",
+    "//components/policy/core/browser",
+    "//components/policy/core/common:test_support",
+    "//content/public/browser",
+    "//content/public/common:result_codes",
+    "//content/test:test_support",
+    "//testing/gtest",
+    "//url",
+  ]
+
+  if (enable_ai_chat) {
+    sources += [ "ntp_ai_chat_browsertest.cc" ]
+
+    deps += [
+      "//crux/components/ai_chat/core/common",
+      "//crux/components/crux_search/common",
+      "//crux/components/crux_search_conversion",
+      "//chrome/browser/profiles:profile",
+      "//components/prefs",
+    ]
+  }
+
+  if (enable_crux_ads) {
+    sources += [ "new_tab_takeover_browsertest.cc" ]
+
+    deps += [
+      "//crux/browser/crux_ads",
+      "//crux/components/crux_ads/core",
+      "//crux/components/crux_ads/core/browser/service:test_support",
+      "//crux/components/ntp_background_images/browser",
+      "//crux/components/ntp_background_images/browser:test_support",
+      "//crux/components/ntp_background_images/common",
+      "//chrome/browser",
+      "//chrome/browser/profiles/keep_alive",
+      "//chrome/browser/sessions",
+      "//components/infobars/content",
+      "//components/infobars/core",
+      "//components/keyed_service/content",
+      "//components/keyed_service/core",
+    ]
+  }
+
+  defines = [ "HAS_OUT_OF_PROC_TEST_RUNNER" ]
+}
+
+source_set("unit_tests") {
+  testonly = true
+
+  sources = []
+
+  if (enable_crux_ads) {
+    sources += [ "sponsored_sites_facade_unittest.cc" ]
+  }
+
+  deps = [
+    ":crux_new_tab_page_refresh",
+    ":mojom",
+    "//base",
+    "//base/test:test_support",
+    "//crux/components/crux_ads/buildflags",
+    "//crux/components/crux_rewards/core",
+    "//crux/components/crux_rewards/core/buildflags",
+    "//crux/components/constants",
+    "//crux/components/ntp_background_images/browser",
+    "//crux/components/ntp_background_images/browser:test_support",
+    "//crux/components/ntp_background_images/common",
+    "//components/history/core/browser",
+    "//components/history/core/test",
+    "//components/prefs",
+    "//components/prefs:test_support",
+    "//components/sync_preferences:test_support",
+    "//testing/gtest",
+    "//url",
+  ]
+
+  if (enable_crux_ads) {
+    deps += [ "//crux/components/crux_ads/core" ]
+  }
+}

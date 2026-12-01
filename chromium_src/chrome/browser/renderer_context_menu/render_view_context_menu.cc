@@ -16,29 +16,29 @@
 #include "base/notimplemented.h"
 #include "base/strings/strcat.h"
 #include "base/strings/utf_string_conversions.h"
-#include "brave/browser/autocomplete/brave_autocomplete_scheme_classifier.h"
-#include "brave/browser/brave_shields/brave_shields_tab_helper.h"
-#include "brave/browser/cosmetic_filters/cosmetic_filters_tab_helper.h"
-#include "brave/browser/misc_metrics/process_misc_metrics.h"
-#include "brave/browser/misc_metrics/profile_misc_metrics_service.h"
-#include "brave/browser/misc_metrics/profile_misc_metrics_service_factory.h"
-#include "brave/browser/renderer_context_menu/brave_spelling_options_submenu_observer.h"
-#include "brave/browser/ui/brave_pages.h"
-#include "brave/browser/ui/browser_commands.h"
-#include "brave/browser/ui/browser_dialogs.h"
-#include "brave/browser/ui/sidebar/sidebar_utils.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/brave_shields/core/common/features.h"
-#include "brave/components/email_aliases/buildflags/buildflags.h"
-#include "brave/components/speedreader/common/buildflags/buildflags.h"
-#include "brave/components/tor/buildflags/buildflags.h"
-#include "brave/components/vector_icons/vector_icons.h"
-#include "brave/grit/brave_theme_resources.h"
+#include "crux/browser/autocomplete/crux_autocomplete_scheme_classifier.h"
+#include "crux/browser/crux_shields/crux_shields_tab_helper.h"
+#include "crux/browser/cosmetic_filters/cosmetic_filters_tab_helper.h"
+#include "crux/browser/misc_metrics/process_misc_metrics.h"
+#include "crux/browser/misc_metrics/profile_misc_metrics_service.h"
+#include "crux/browser/misc_metrics/profile_misc_metrics_service_factory.h"
+#include "crux/browser/renderer_context_menu/crux_spelling_options_submenu_observer.h"
+#include "crux/browser/ui/crux_pages.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/browser/ui/browser_dialogs.h"
+#include "crux/browser/ui/sidebar/sidebar_utils.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/crux_shields/core/common/features.h"
+#include "crux/components/email_aliases/buildflags/buildflags.h"
+#include "crux/components/speedreader/common/buildflags/buildflags.h"
+#include "crux/components/tor/buildflags/buildflags.h"
+#include "crux/components/vector_icons/vector_icons.h"
+#include "crux/grit/crux_theme_resources.h"
 #include "chrome/browser/autocomplete/chrome_autocomplete_provider_client.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_window/public/global_browser_collection.h"
 #include "chrome/common/channel_info.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/infobars/content/content_infobar_manager.h"
 #include "components/omnibox/browser/autocomplete_classifier.h"
 #include "components/omnibox/browser/autocomplete_controller.h"
@@ -54,41 +54,41 @@
 #include "url/origin.h"
 
 #if BUILDFLAG(ENABLE_TOR)
-#include "brave/browser/tor/tor_profile_manager.h"
-#include "brave/browser/tor/tor_profile_service_factory.h"
+#include "crux/browser/tor/tor_profile_manager.h"
+#include "crux/browser/tor/tor_profile_service_factory.h"
 #include "chrome/browser/ui/incognito_allowed_url.h"
 #endif
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
-#include "brave/browser/ai_chat/ai_chat_service_factory.h"
-#include "brave/browser/ui/ai_chat/utils.h"
-#include "brave/browser/ui/side_panel/ai_chat/ai_chat_side_panel_utils.h"
-#include "brave/components/ai_chat/content/browser/ai_chat_tab_helper.h"
-#include "brave/components/ai_chat/content/browser/associated_web_contents_content.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_metrics.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_service.h"
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
+#include "crux/browser/ai_chat/ai_chat_service_factory.h"
+#include "crux/browser/ui/ai_chat/utils.h"
+#include "crux/browser/ui/side_panel/ai_chat/ai_chat_side_panel_utils.h"
+#include "crux/components/ai_chat/content/browser/ai_chat_tab_helper.h"
+#include "crux/components/ai_chat/content/browser/associated_web_contents_content.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_metrics.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_service.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
 #endif
 
 #if BUILDFLAG(ENABLE_CONTAINERS)
-#include "brave/browser/containers/containers_service_factory.h"
-#include "brave/components/containers/content/browser/storage_partition_utils.h"
-#include "brave/components/containers/core/browser/containers_service.h"
-#include "brave/components/containers/core/common/features.h"
+#include "crux/browser/containers/containers_service_factory.h"
+#include "crux/components/containers/content/browser/storage_partition_utils.h"
+#include "crux/components/containers/core/browser/containers_service.h"
+#include "crux/components/containers/core/common/features.h"
 #endif  // BUILDFLAG(ENABLE_CONTAINERS)
 
 #if BUILDFLAG(ENABLE_EMAIL_ALIASES)
-#include "brave/browser/ui/email_aliases/email_aliases_controller.h"
-#include "brave/components/email_aliases/features.h"
+#include "crux/browser/ui/email_aliases/email_aliases_controller.h"
+#include "crux/components/email_aliases/features.h"
 #endif
 
 #if BUILDFLAG(ENABLE_SPEEDREADER)
-#include "brave/components/speedreader/common/features.h"
+#include "crux/components/speedreader/common/features.h"
 #endif
 
 namespace {
@@ -102,7 +102,7 @@ AutocompleteMatch GetAutocompleteMatchForText(Profile* profile,
           AutocompleteControllerConfig{
               .provider_types =
                   AutocompleteClassifier::DefaultOmniboxProviders()}),
-      std::make_unique<BraveAutocompleteSchemeClassifier>(profile));
+      std::make_unique<CruxAutocompleteSchemeClassifier>(profile));
   classifier.Classify(text, false, false,
                       metrics::OmniboxEventProto::INVALID_SPEC, &match,
                       nullptr);
@@ -113,7 +113,7 @@ AutocompleteMatch GetAutocompleteMatchForText(Profile* profile,
 // Upstream classifies the selection with AutocompleteClassifierFactory, which
 // has no service for off-the-record profiles, so classify with a temporary
 // classifier for those.
-GURL BraveResolveSelectionNavigationURL(Profile* profile,
+GURL CruxResolveSelectionNavigationURL(Profile* profile,
                                         const std::u16string& text,
                                         const GURL& upstream_url) {
   if (!profile->IsOffTheRecord()) {
@@ -134,7 +134,7 @@ std::optional<GURL> GetSelectedURL(Profile* profile,
   return match.destination_url;
 }
 
-base::OnceCallback<void(RenderViewContextMenu*)>* BraveGetMenuShownCallback() {
+base::OnceCallback<void(RenderViewContextMenu*)>* CruxGetMenuShownCallback() {
   static base::NoDestructor<base::OnceCallback<void(RenderViewContextMenu*)>>
       callback;
   return callback.get();
@@ -153,7 +153,7 @@ void OnGetImageForTextCopy(base::WeakPtr<content::WebContents> web_contents,
     return;
   }
 
-  brave::ShowTextRecognitionDialog(web_contents.get(), image);
+  crux::ShowTextRecognitionDialog(web_contents.get(), image);
 }
 #endif
 
@@ -425,10 +425,10 @@ void RenderViewContextMenu::ExecuteCommand(int id, int event_flags) {
           return;
         }
       }
-      brave::CopyLinkWithStrictCleaning(GetBrowser(), link_url);
+      crux::CopyLinkWithStrictCleaning(GetBrowser(), link_url);
     }; break;
     case IDC_CONTENT_CONTEXT_FORCE_PASTE: {
-      brave::ForcePasteInWebContents(source_web_contents_);
+      crux::ForcePasteInWebContents(source_web_contents_);
     }; break;
 #if BUILDFLAG(ENABLE_TOR)
     case IDC_CONTENT_CONTEXT_OPENLINKTOR:
@@ -495,7 +495,7 @@ bool RenderViewContextMenu::IsAIChatEnabled() const {
          ai_chat::IsAIChatEnabled(GetProfile()->GetPrefs()) &&
          GetProfile()->IsRegularProfile() &&
          GetProfile()->GetPrefs()->GetBoolean(
-             ai_chat::prefs::kBraveAIChatContextMenuEnabled) &&
+             ai_chat::prefs::kCruxAIChatContextMenuEnabled) &&
          !IsInProgressiveWebApp();
 }
 
@@ -710,7 +710,7 @@ float RenderViewContextMenu::GetScaleFactor() {
 void RenderViewContextMenu::AddSpellCheckServiceItem(bool is_checked) {
   // Call our implementation, not the one in the base class.
   // Assumption:
-  // Use of spelling service is disabled in Brave profile preferences.
+  // Use of spelling service is disabled in Crux profile preferences.
   DCHECK(!GetProfile()->GetPrefs()->GetBoolean(
       spellcheck::prefs::kSpellCheckUseSpellingService));
   AddSpellCheckServiceItem(&menu_model_, is_checked);
@@ -719,11 +719,11 @@ void RenderViewContextMenu::AddSpellCheckServiceItem(bool is_checked) {
 // static
 void RenderViewContextMenu::AddSpellCheckServiceItem(ui::SimpleMenuModel* menu,
                                                      bool is_checked) {
-  // Suppress adding "Spellcheck->Ask Brave for suggestions" item.
+  // Suppress adding "Spellcheck->Ask Crux for suggestions" item.
 }
 
 void RenderViewContextMenu::AddAccessibilityLabelsServiceItem(bool is_checked) {
-  // Suppress adding "Get image descriptions from Brave"
+  // Suppress adding "Get image descriptions from Crux"
 }
 
 void RenderViewContextMenu::AppendReadAnythingItem() {
@@ -749,7 +749,7 @@ void RenderViewContextMenu::AppendReadAnythingItem() {
 void RenderViewContextMenu::AppendDeveloperItems() {
   RenderViewContextMenu_Chromium::AppendDeveloperItems();
 
-  auto* shields_tab_helper = brave_shields::BraveShieldsTabHelper::From(
+  auto* shields_tab_helper = crux_shields::CruxShieldsTabHelper::From(
       tabs::TabInterface::MaybeGetFromContents(source_web_contents_));
   // Null for contents outside a tab, e.g. DevTools, extension popups or
   // side panels.
@@ -757,16 +757,16 @@ void RenderViewContextMenu::AppendDeveloperItems() {
     return;
   }
 
-  bool add_block_elements = shields_tab_helper->IsBraveShieldsEnabled() &&
+  bool add_block_elements = shields_tab_helper->IsCruxShieldsEnabled() &&
                             shields_tab_helper->GetAdBlockMode() !=
-                                brave_shields::mojom::AdBlockMode::ALLOW;
+                                crux_shields::mojom::AdBlockMode::ALLOW;
   add_block_elements &=
       params_.selection_text.empty() || !params_.link_url.is_empty();
 
   const auto page_url = source_web_contents_->GetLastCommittedURL();
   add_block_elements &= page_url.SchemeIsHTTPOrHTTPS();
   add_block_elements &= base::FeatureList::IsEnabled(
-      brave_shields::features::kBraveShieldsElementPicker);
+      crux_shields::features::kCruxShieldsElementPicker);
 
   const auto* profile = GetProfile();
   add_block_elements &=
@@ -794,7 +794,7 @@ void RenderViewContextMenu::OnContainerSelected(
     return;
   }
 
-  brave::OpenUrlInContainer(GetBrowser(), params_.link_url, container,
+  crux::OpenUrlInContainer(GetBrowser(), params_.link_url, container,
                             /*is_link=*/true, params_.frame_origin,
                             /*started_from_context_menu=*/true);
 }
@@ -804,7 +804,7 @@ void RenderViewContextMenu::OnNoContainerSelected() {
     return;
   }
 
-  brave::OpenUrlWithoutContainer(GetBrowser(), params_.link_url,
+  crux::OpenUrlWithoutContainer(GetBrowser(), params_.link_url,
                                  /*is_link=*/true, params_.frame_origin,
                                  /*started_from_context_menu=*/true);
 }
@@ -814,7 +814,7 @@ void RenderViewContextMenu::OnNewTemporaryContainerSelected() {
     return;
   }
 
-  brave::CreateTemporaryContainerAndOpenUrl(
+  crux::CreateTemporaryContainerAndOpenUrl(
       GetBrowser(), params_.link_url, /*is_link=*/true, params_.frame_origin,
       /*started_from_context_menu=*/true);
 }
@@ -923,7 +923,7 @@ void RenderViewContextMenu::InitMenu() {
 #endif
   // Only offer "Copy clean link" when cleaning would actually change the link.
   if (!params_.link_url.is_empty() && params_.link_url.SchemeIsHTTPOrHTTPS() &&
-      brave::GetLinkWithStrictCleaning(GetProfile(), params_.link_url) !=
+      crux::GetLinkWithStrictCleaning(GetProfile(), params_.link_url) !=
           params_.link_url) {
     std::optional<size_t> link_index =
         menu_model_.GetIndexOfCommandId(IDC_CONTENT_CONTEXT_COPYLINKLOCATION);
@@ -958,11 +958,11 @@ void RenderViewContextMenu::InitMenu() {
 // static
 void RenderViewContextMenu::RegisterMenuShownCallbackForTesting(
     base::OnceCallback<void(RenderViewContextMenu*)> cb) {
-  *BraveGetMenuShownCallback() = std::move(cb);
+  *CruxGetMenuShownCallback() = std::move(cb);
 }
 
 void RenderViewContextMenu::NotifyMenuShown() {
-  auto* cb = BraveGetMenuShownCallback();
+  auto* cb = CruxGetMenuShownCallback();
   if (!cb->is_null()) {
     std::move(*cb).Run(this);
   }

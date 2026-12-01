@@ -3,39 +3,39 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/brave_origin/buildflags/buildflags.gni")
-import("//brave/components/playlist/core/common/buildflags/buildflags.gni")
-import("//brave/resources/brave_grit.gni")
+import("//crux/components/crux_origin/buildflags/buildflags.gni")
+import("//crux/components/playlist/core/common/buildflags/buildflags.gni")
+import("//crux/resources/crux_grit.gni")
 import("//chrome/common/features.gni")
 
 assert(!is_android)
 
-brave_grit("brave_theme_resources") {
-  source = "brave_theme_resources.grd"
+crux_grit("crux_theme_resources") {
+  source = "crux_theme_resources.grd"
   defines = chrome_grit_defines
   defines += [
     "enable_playlist_webui=$enable_playlist_webui",
-    "is_brave_origin_branded=$is_brave_origin_branded",
+    "is_crux_origin_branded=$is_crux_origin_branded",
   ]
   outputs = [
-    "grit/brave_theme_resources.h",
-    "grit/brave_theme_resources_map.cc",
-    "grit/brave_theme_resources_map.h",
-    "brave_theme_resources_100_percent.pak",
-    "brave_theme_resources_200_percent.pak",
-    "brave_theme_resources_300_percent.pak",
+    "grit/crux_theme_resources.h",
+    "grit/crux_theme_resources_map.cc",
+    "grit/crux_theme_resources_map.h",
+    "crux_theme_resources_100_percent.pak",
+    "crux_theme_resources_200_percent.pak",
+    "crux_theme_resources_300_percent.pak",
   ]
 
-  output_dir = "$root_gen_dir/brave"
+  output_dir = "$root_gen_dir/crux"
 }
 
-brave_grit("brave_unscaled_resources") {
-  source = "brave_unscaled_resources.grd"
+crux_grit("crux_unscaled_resources") {
+  source = "crux_unscaled_resources.grd"
   defines = chrome_grit_defines
   outputs = [
-    "grit/brave_unscaled_resources.h",
-    "brave_unscaled_resources.pak",
+    "grit/crux_unscaled_resources.h",
+    "crux_unscaled_resources.pak",
   ]
 
-  output_dir = "$root_gen_dir/brave"
+  output_dir = "$root_gen_dir/crux"
 }

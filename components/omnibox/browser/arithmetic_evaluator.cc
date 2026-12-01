@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/omnibox/browser/arithmetic_evaluator.h"
+#include "crux/components/omnibox/browser/arithmetic_evaluator.h"
 
 #include <algorithm>
 #include <cstdint>
@@ -17,7 +17,7 @@
 
 namespace omnibox {
 
-BASE_FEATURE(kBraveLocalCalculator, base::FEATURE_ENABLED_BY_DEFAULT);
+BASE_FEATURE(kCruxLocalCalculator, base::FEATURE_ENABLED_BY_DEFAULT);
 
 namespace {
 

@@ -5,16 +5,16 @@
 
 substitutions:
   - description: |
-      Register a BraveExtensionsClient instead of a ChromeExtensionsClient
+      Register a CruxExtensionsClient instead of a ChromeExtensionsClient
 
-      Brave subclasses ChromeExtensionsClient as BraveExtensionsClient, so this
+      Crux subclasses ChromeExtensionsClient as CruxExtensionsClient, so this
       should instantiate and register ours instead of upstream's.
     rename_class:
       class_name: ChromeExtensionsClient
-      rename: BraveExtensionsClient
+      rename: CruxExtensionsClient
 
   - description: |-
       Include what the substitutions above use
     add_include:
       header:
-        - brave/common/extensions/brave_extensions_client.h
+        - crux/common/extensions/crux_extensions_client.h

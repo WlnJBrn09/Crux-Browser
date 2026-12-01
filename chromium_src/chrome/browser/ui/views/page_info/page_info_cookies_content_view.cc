@@ -12,13 +12,13 @@
 // `cookie_info` passed into `SetCookieInfo` since it is const, and it's copy
 // constructor is deleted, and copying the fields manually is prone to bugs when
 // new fields are added.
-#define BRAVE_PAGE_INFO_COOKIES_CONTENT_VIEW_SET_THIRD_PARTY_COOKIES_INFO \
+#define CRUX_PAGE_INFO_COOKIES_CONTENT_VIEW_SET_THIRD_PARTY_COOKIES_INFO \
   controls_state = CookieControlsState::kHidden;
 
 #define SetCookieInfo SetCookieInfo_ChromiumImpl
 #include <chrome/browser/ui/views/page_info/page_info_cookies_content_view.cc>
 #undef SetCookieInfo
-#undef BRAVE_PAGE_INFO_COOKIES_CONTENT_VIEW_SET_THIRD_PARTY_COOKIES_INFO
+#undef CRUX_PAGE_INFO_COOKIES_CONTENT_VIEW_SET_THIRD_PARTY_COOKIES_INFO
 
 void PageInfoCookiesContentView::SetCookieInfo(const CookiesInfo& cookie_info) {
   SetCookieInfo_ChromiumImpl(cookie_info);

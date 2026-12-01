@@ -39,5 +39,5 @@ substitutions:
         \(http_user_agent_settings_\) \{)
       re_flags: [DOTALL]
       replace: |-
-        \1  BraveAcceptLanguageHttpHeaderReposition(request_info_.extra_headers);
+        \1  CruxAcceptLanguageHttpHeaderReposition(request_info_.extra_headers);
         \2

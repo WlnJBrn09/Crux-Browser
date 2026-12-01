@@ -3,19 +3,19 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/request_otr/browser/request_otr_navigation_throttle.h"
+#include "crux/components/request_otr/browser/request_otr_navigation_throttle.h"
 
 #include <memory>
 #include <utility>
 
 #include "base/check.h"
 #include "base/feature_list.h"
-#include "brave/components/request_otr/browser/request_otr_blocking_page.h"
-#include "brave/components/request_otr/browser/request_otr_controller_client.h"
-#include "brave/components/request_otr/browser/request_otr_service.h"
-#include "brave/components/request_otr/browser/request_otr_storage_tab_helper.h"
-#include "brave/components/request_otr/common/features.h"
-#include "brave/components/request_otr/common/pref_names.h"
+#include "crux/components/request_otr/browser/request_otr_blocking_page.h"
+#include "crux/components/request_otr/browser/request_otr_controller_client.h"
+#include "crux/components/request_otr/browser/request_otr_service.h"
+#include "crux/components/request_otr/browser/request_otr_storage_tab_helper.h"
+#include "crux/components/request_otr/common/features.h"
+#include "crux/components/request_otr/common/pref_names.h"
 #include "components/prefs/pref_service.h"
 #include "components/security_interstitials/content/security_interstitial_tab_helper.h"
 #include "components/user_prefs/user_prefs.h"
@@ -42,12 +42,12 @@ void RequestOTRNavigationThrottle::MaybeCreateAndAdd(
   // If 'request off-the-record' feature is disabled or ephemeral storage
   // is disabled, don't bother creating throttle.
   if (!base::FeatureList::IsEnabled(
-          request_otr::features::kBraveRequestOTRTab)) {
+          request_otr::features::kCruxRequestOTRTab)) {
     return;
   }
 
   if (!base::FeatureList::IsEnabled(
-          net::features::kBraveFirstPartyEphemeralStorage)) {
+          net::features::kCruxFirstPartyEphemeralStorage)) {
     return;
   }
 

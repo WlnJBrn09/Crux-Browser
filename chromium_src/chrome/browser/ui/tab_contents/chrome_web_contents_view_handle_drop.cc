@@ -9,19 +9,19 @@ namespace content {
 class WebContents;
 }  // namespace content
 
-namespace brave {
+namespace crux {
 
 // The drop-metadata strip is spliced into HandleOnPerformingDrop by
 // rewrite/chrome/browser/ui/tab_contents/
 // chrome_web_contents_view_handle_drop.cc.yaml.
 // Defined in
-// brave/browser/drag_drop/brave_drag_drop_image_metadata_stripper.cc, and
-// declared here so that chrome/browser does not depend on Brave targets.
+// crux/browser/drag_drop/crux_drag_drop_image_metadata_stripper.cc, and
+// declared here so that chrome/browser does not depend on Crux targets.
 content::WebContentsViewDelegate::DropCompletionCallback
 MaybeStripImageMetadataForDrop(
     content::WebContents* web_contents,
     content::WebContentsViewDelegate::DropCompletionCallback callback);
 
-}  // namespace brave
+}  // namespace crux
 
 #include <chrome/browser/ui/tab_contents/chrome_web_contents_view_handle_drop.cc>

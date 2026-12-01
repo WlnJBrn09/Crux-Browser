@@ -136,10 +136,10 @@ program
     'set user data directory base name to [base_name]',
   )
   .option('--no_sandbox', 'disable the sandbox')
-  .option('--disable_brave_extension', 'disable loading the Brave extension')
+  .option('--disable_crux_extension', 'disable loading the Crux extension')
   .option(
-    '--disable_brave_rewards_extension',
-    'disable loading the Brave Rewards extension',
+    '--disable_crux_rewards_extension',
+    'disable loading the Crux Rewards extension',
   )
   .option('--disable_pdfjs_extension', 'disable loading the PDFJS extension')
   .addOption(
@@ -152,7 +152,7 @@ program
     '--show_component_extensions',
     'show component extensions in chrome://extensions',
   )
-  .option('--enable_brave_update', 'enable brave update')
+  .option('--enable_crux_update', 'enable crux update')
   .addOption(
     new Option('--channel <target_channel>', 'target channel to start').choices(
       ['beta', 'dev', 'nightly', 'release'],
@@ -161,15 +161,15 @@ program
   .option('--official_build <official_build>', 'force official build settings')
   // See https://github.com/brave/brave-browser/wiki/Rewards#flags for more information
   .option('--rewards [options]', 'options for rewards')
-  .option('--brave_ads_testing', 'ads testing')
-  .option('--brave_ads_production', 'ads production')
-  .option('--brave_ads_staging', 'ads staging')
-  .option('--brave_ads_debug', 'ads debug')
+  .option('--crux_ads_testing', 'ads testing')
+  .option('--crux_ads_production', 'ads production')
+  .option('--crux_ads_staging', 'ads staging')
+  .option('--crux_ads_debug', 'ads debug')
   .option('--single_process', 'use a single process')
   .option('--use_real_keychain', "don't add --use-mock-keychain in macOS")
   .option(
     '--output_path [pathname]',
-    'use the Brave binary located at [pathname]',
+    'use the Crux binary located at [pathname]',
   )
   .apply(buildOptions.supportBuildConfigArg)
   .action(start.bind(null, parsedArgs.unknown))
@@ -211,7 +211,7 @@ program
   .command('update_patches')
   .arguments('[filePaths...]')
   .description(
-    'Updates all patches in the brave-core repo. If a filePath is provider, only that specific file will be updated.',
+    'Updates all patches in the crux-core repo. If a filePath is provider, only that specific file will be updated.',
   )
   .option(
     '--no-plaster-check',

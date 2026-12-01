@@ -19,7 +19,7 @@ import gen_paths
 GN_ARGS = {'gn_args': {'target_os': 'linux', 'target_cpu': 'x64'}}
 
 BUILDER_SPEC = {
-    'builder_group': 'brave.test',
+    'builder_group': 'crux.test',
     'chromium_config': {'target_platform': 'linux'},
     'gclient_config': {
         'target_os': [],
@@ -31,11 +31,11 @@ BUILDER_SPEC = {
 
 SYNC = {'target_os': [], 'target_cpu': []}
 
-TARGETS = {'compile': ['brave:all'], 'tests': ['a_test']}
+TARGETS = {'compile': ['crux:all'], 'tests': ['a_test']}
 
 # A builder's entry in its group's targets spec.
 TARGETS_SPEC = {
-    'additional_compile_targets': ['brave:all'],
+    'additional_compile_targets': ['crux:all'],
     'gtest_tests': [{'name': 'a_test', 'test': 'a_test'}],
 }
 
@@ -49,7 +49,7 @@ def properties(
     `builder_ids` unless they are given."""
     builder_id = {'builder': name}
     return {
-        '$brave_tests_builder_config': {
+        '$crux_tests_builder_config': {
             'builder_config': {
                 'builder_db': {
                     'entries': [
@@ -92,7 +92,7 @@ def write_builder(
         ),
         'sync.json': SYNC if sync is None else sync,
         'targets.json': TARGETS if targets is None else targets,
-        'targets/brave.test.json': {
+        'targets/crux.test.json': {
             name: TARGETS_SPEC if targets_spec is None else targets_spec
         },
     }

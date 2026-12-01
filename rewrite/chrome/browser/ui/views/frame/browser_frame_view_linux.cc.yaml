@@ -5,10 +5,10 @@
 
 substitutions:
   - description: |-
-      Replace OpauqeBrowserFrameView with BraveOpaqueBrowserFrameView
+      Replace OpauqeBrowserFrameView with CruxOpaqueBrowserFrameView
 
       This will change the base class of BrowserFrameViewLinux from
-      OpqauqeBrowserFrameView to BraveOpaqueBrowserFrameView.
+      OpqauqeBrowserFrameView to CruxOpaqueBrowserFrameView.
     rename_class:
       class_name: OpaqueBrowserFrameView
-      rename: BraveOpaqueBrowserFrameView
+      rename: CruxOpaqueBrowserFrameView

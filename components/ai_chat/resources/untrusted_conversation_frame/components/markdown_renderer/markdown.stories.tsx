@@ -106,7 +106,7 @@ print(list(fibonacci(10)))
 
 ## Links
 
-Here is a [link to Brave](https://brave.com) and another [link to GitHub](https://github.com).
+Here is a [link to Crux](https://brave.com) and another [link to GitHub](https://github.com).
 
 ---
 

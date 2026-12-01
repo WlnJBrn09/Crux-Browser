@@ -20,10 +20,10 @@
 #include "base/functional/bind.h"
 #include "base/functional/callback.h"
 #include "base/memory/weak_ptr.h"
-#include "brave/browser/speech/on_device_speech_model_permission_request.h"
-#include "brave/components/local_ai/core/on_device_speech_models_state.h"
-#include "brave/components/local_ai/core/pref_names.h"
-#include "brave/components/local_ai/core/utils.h"
+#include "crux/browser/speech/on_device_speech_model_permission_request.h"
+#include "crux/components/local_ai/core/on_device_speech_models_state.h"
+#include "crux/components/local_ai/core/pref_names.h"
+#include "crux/components/local_ai/core/utils.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile.h"
 #include "components/permissions/permission_request_manager.h"
@@ -35,7 +35,7 @@
 namespace speech {
 
 // Implemented in on_device_speech_recognition_util.cc.
-media::mojom::AvailabilityStatus GetBraveOnDeviceSpeechAvailability(
+media::mojom::AvailabilityStatus GetCruxOnDeviceSpeechAvailability(
     content::BrowserContext* context,
     std::string_view language,
     media::mojom::SpeechRecognitionQuality quality);
@@ -45,7 +45,7 @@ namespace {
 // Whether `Install` prompts before it downloads: only when it would start one.
 // Once the model is enabled it does not prompt, which lets `Install` run again
 // after the user allows it.
-bool ShouldPromptForBraveOnDeviceSpeechModel(
+bool ShouldPromptForCruxOnDeviceSpeechModel(
     content::BrowserContext* context,
     base::span<const std::string> languages,
     media::mojom::SpeechRecognitionQuality quality) {
@@ -56,12 +56,12 @@ bool ShouldPromptForBraveOnDeviceSpeechModel(
   }
   return std::ranges::all_of(
       languages, [context, quality](const std::string& language) {
-        return GetBraveOnDeviceSpeechAvailability(context, language, quality) ==
+        return GetCruxOnDeviceSpeechAvailability(context, language, quality) ==
                media::mojom::AvailabilityStatus::kDownloadable;
       });
 }
 
-// Answers the prompt that `PromptForBraveOnDeviceSpeechModel` shows. Runs
+// Answers the prompt that `PromptForCruxOnDeviceSpeechModel` shows. Runs
 // `install` with `callback` when the user allows it, and otherwise answers
 // false.
 void OnPromptAnswered(
@@ -77,7 +77,7 @@ void OnPromptAnswered(
 
 // Runs `install` with `callback` once the user allows it, and otherwise answers
 // false. "Don't ask again" is answered without a prompt.
-void PromptForBraveOnDeviceSpeechModel(
+void PromptForCruxOnDeviceSpeechModel(
     content::RenderFrameHost& rfh,
     base::OnceCallback<void(base::OnceCallback<void(bool)>)> install,
     base::OnceCallback<void(bool)> callback) {
@@ -101,16 +101,16 @@ void PromptForBraveOnDeviceSpeechModel(
 }  // namespace
 
 // Sends `kDictation` down upstream's SODA branch, as `kCommand`, in both
-// `Available` and `Install`. That branch is where `BraveSodaInstaller` installs
-// Brave's model, and both functions must take it, so that `available()` reads
+// `Available` and `Install`. That branch is where `CruxSodaInstaller` installs
+// Crux's model, and both functions must take it, so that `available()` reads
 // the language names that `install()` records for the origin. Otherwise
 // upstream refuses `kDictation` unless `kOnDeviceWebSpeechSmallExpertModel` is
-// enabled, and `install()` asks the optimization guide for a model Brave does
+// enabled, and `install()` asks the optimization guide for a model Crux does
 // not ship.
 //
-// Nothing Brave decides depends on it. Brave's policy answers `kCommand` and
-// `kDictation` alike, and `BraveSodaInstaller` installs one model for both.
-media::mojom::SpeechRecognitionQuality ToBraveOnDeviceSpeechQuality(
+// Nothing Crux decides depends on it. Crux's policy answers `kCommand` and
+// `kDictation` alike, and `CruxSodaInstaller` installs one model for both.
+media::mojom::SpeechRecognitionQuality ToCruxOnDeviceSpeechQuality(
     media::mojom::SpeechRecognitionQuality quality) {
   return quality == media::mojom::SpeechRecognitionQuality::kDictation
              ? media::mojom::SpeechRecognitionQuality::kCommand
@@ -118,17 +118,17 @@ media::mojom::SpeechRecognitionQuality ToBraveOnDeviceSpeechQuality(
 }
 
 // Cancels `Install` in a Private, Tor or Guest profile. Otherwise prompts
-// before `Install` starts a download of Brave's model, and runs `Install` again
+// before `Install` starts a download of Crux's model, and runs `Install` again
 // once the user allows it. Returns true when it cancels or prompts, and only
 // then takes `callback`.
 // `frame_can_use_on_device_speech` is what the private
 // `CanRenderFrameHostUseOnDeviceSpeechRecognition` says, so there is no prompt
 // for a frame that upstream refuses.
 //
-// `quality` comes before `ToBraveOnDeviceSpeechQuality`. That is fine, because
-// this asks Brave's policy, not upstream's branches, and `Install` maps the
+// `quality` comes before `ToCruxOnDeviceSpeechQuality`. That is fine, because
+// this asks Crux's policy, not upstream's branches, and `Install` maps the
 // quality again when it runs again.
-bool MaybePromptOrCancelBraveOnDeviceSpeechInstall(
+bool MaybePromptOrCancelCruxOnDeviceSpeechInstall(
     bool frame_can_use_on_device_speech,
     base::WeakPtr<OnDeviceSpeechRecognitionImpl> impl,
     const std::vector<std::string>& languages,
@@ -142,10 +142,10 @@ bool MaybePromptOrCancelBraveOnDeviceSpeechInstall(
     return true;
   }
   if (!frame_can_use_on_device_speech ||
-      !ShouldPromptForBraveOnDeviceSpeechModel(context, languages, quality)) {
+      !ShouldPromptForCruxOnDeviceSpeechModel(context, languages, quality)) {
     return false;
   }
-  PromptForBraveOnDeviceSpeechModel(
+  PromptForCruxOnDeviceSpeechModel(
       rfh,
       base::BindOnce(&OnDeviceSpeechRecognitionImpl::Install, std::move(impl),
                      languages, quality),

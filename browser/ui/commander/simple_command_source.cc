@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/commander/simple_command_source.h"
+#include "crux/browser/ui/commander/simple_command_source.h"
 
 #include <memory>
 #include <string>
@@ -12,13 +12,13 @@
 
 #include "base/functional/bind.h"
 #include "base/strings/utf_string_conversions.h"
-#include "brave/app/brave_command_ids.h"
-#include "brave/app/command_utils.h"
-#include "brave/browser/misc_metrics/profile_misc_metrics_service.h"
-#include "brave/browser/misc_metrics/profile_misc_metrics_service_factory.h"
-#include "brave/browser/ui/commander/command_source.h"
-#include "brave/browser/ui/commander/fuzzy_finder.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/app/command_utils.h"
+#include "crux/browser/misc_metrics/profile_misc_metrics_service.h"
+#include "crux/browser/misc_metrics/profile_misc_metrics_service_factory.h"
+#include "crux/browser/ui/commander/command_source.h"
+#include "crux/browser/ui/commander/fuzzy_finder.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/accelerator_utils.h"
 #include "chrome/browser/ui/browser_command_controller.h"
@@ -27,7 +27,7 @@
 #include "ui/base/accelerators/accelerator.h"
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
-#include "brave/components/ai_chat/core/browser/ai_chat_metrics.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_metrics.h"
 #endif  // BUILDFLAG(ENABLE_AI_CHAT)
 
 namespace commander {

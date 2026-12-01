@@ -5,12 +5,12 @@
 
 syntax = "proto3";
 
-package recipes.brave.toolchains.rust.package_rust;
+package recipes.crux.toolchains.rust.package_rust;
 
 message InputProperties {
-  // Brave's monotonic sub-revision within a given Chromium ref, used to
+  // Crux's monotonic sub-revision within a given Chromium ref, used to
   // distinguish repackages of the same Chromium tag.
-  int32 brave_subrevision = 1;
+  int32 crux_subrevision = 1;
   // Required. Fully-qualified Chromium ref (e.g. `refs/tags/151.0.7917.1`)
   // whose Rust toolchain is packaged.
   string chromium_ref = 2;

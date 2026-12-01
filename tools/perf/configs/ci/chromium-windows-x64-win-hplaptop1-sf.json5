@@ -10,12 +10,12 @@
   ],
   'benchmarks': [
     {
-      'name': 'loading.desktop.brave',
+      'name': 'loading.desktop.crux',
       'pageset-repeat': 10,
       'stories': ['example.com_cold', 'wikipedia.com_cold', 'IGN_warm'],
     },
     {
-      'name': 'loading.desktop.brave.startup',
+      'name': 'loading.desktop.crux.startup',
       'pageset-repeat': 10,
       'stories': ['example.com_cold', 'load:site:example:2023'],
     },

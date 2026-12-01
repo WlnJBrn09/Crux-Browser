@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_EMAIL_ALIASES_EMAIL_ALIASES_NOTES_H_
-#define BRAVE_COMPONENTS_EMAIL_ALIASES_EMAIL_ALIASES_NOTES_H_
+#ifndef CRUX_COMPONENTS_EMAIL_ALIASES_EMAIL_ALIASES_NOTES_H_
+#define CRUX_COMPONENTS_EMAIL_ALIASES_EMAIL_ALIASES_NOTES_H_
 
 #include <optional>
 #include <string>
 #include <vector>
 
 #include "base/memory/raw_ref.h"
-#include "brave/components/email_aliases/email_aliases_api.h"
+#include "crux/components/email_aliases/email_aliases_api.h"
 
 class PrefRegistrySimple;
 class PrefService;
@@ -40,4 +40,4 @@ class EmailAliasesNotes {
 
 }  // namespace email_aliases
 
-#endif  // BRAVE_COMPONENTS_EMAIL_ALIASES_EMAIL_ALIASES_NOTES_H_
+#endif  // CRUX_COMPONENTS_EMAIL_ALIASES_EMAIL_ALIASES_NOTES_H_

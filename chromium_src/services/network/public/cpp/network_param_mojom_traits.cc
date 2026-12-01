@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#define BRAVE_STRUCT_TRAITS_HOST_PORT_PAIR_READ \
+#define CRUX_STRUCT_TRAITS_HOST_PORT_PAIR_READ \
   std::string username;                         \
   if (!data.ReadUsername(&username)) {          \
     return false;                               \
@@ -18,4 +18,4 @@
 
 #include <services/network/public/cpp/network_param_mojom_traits.cc>
 
-#undef BRAVE_STRUCT_TRAITS_HOST_PORT_PAIR_READ
+#undef CRUX_STRUCT_TRAITS_HOST_PORT_PAIR_READ

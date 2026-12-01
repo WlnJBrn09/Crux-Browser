@@ -10,7 +10,7 @@
 
 namespace gfx {
 
-gfx::Insets BraveAdjustVisualBorderForFont(const gfx::FontList& badge_font,
+gfx::Insets CruxAdjustVisualBorderForFont(const gfx::FontList& badge_font,
                                            const gfx::Insets& desired_insets) {
   return gfx::Insets::VH(3, 8);
 }
@@ -22,7 +22,7 @@ gfx::Insets BraveAdjustVisualBorderForFont(const gfx::FontList& badge_font,
 #define setColor      \
   setAntiAlias(true); \
   flags.setColor
-#define AdjustVisualBorderForFont BraveAdjustVisualBorderForFont
+#define AdjustVisualBorderForFont CruxAdjustVisualBorderForFont
 
 #include <ui/views/badge_painter.cc>
 

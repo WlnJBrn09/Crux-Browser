@@ -4,8 +4,8 @@
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/ui/darker_theme/features.h"
-#include "brave/browser/ui/darker_theme/pref_names.h"
+#include "crux/browser/ui/darker_theme/features.h"
+#include "crux/browser/ui/darker_theme/pref_names.h"
 #include "chrome/browser/themes/theme_service.h"
 #include "chrome/browser/themes/theme_service_factory.h"
 #include "chrome/browser/themes/theme_service_observer.h"
@@ -18,7 +18,7 @@
 class DarkerThemeUnitTest : public testing::Test {
  public:
   DarkerThemeUnitTest()
-      : scoped_feature_list_(darker_theme::features::kBraveDarkerTheme) {}
+      : scoped_feature_list_(darker_theme::features::kCruxDarkerTheme) {}
   ~DarkerThemeUnitTest() override = default;
 
   void SetUp() override {
@@ -48,18 +48,18 @@ class MockThemeServiceObserver : public ThemeServiceObserver {
 };
 
 TEST_F(DarkerThemeUnitTest, DarkerThemePrefChangeTriggersThemeChange) {
-  bool value = pref_service_->GetBoolean(darker_theme::prefs::kBraveDarkerMode);
+  bool value = pref_service_->GetBoolean(darker_theme::prefs::kCruxDarkerMode);
   testing::NiceMock<MockThemeServiceObserver> observer;
   theme_service_->AddObserver(&observer);
 
   // When changing the pref, we should get a theme change notification.
   EXPECT_CALL(observer, OnThemeChanged()).Times(1);
-  pref_service_->SetBoolean(darker_theme::prefs::kBraveDarkerMode, !value);
+  pref_service_->SetBoolean(darker_theme::prefs::kCruxDarkerMode, !value);
   testing::Mock::VerifyAndClearExpectations(&observer);
 
   // When resetting the pref, we should get a theme change notification.
   EXPECT_CALL(observer, OnThemeChanged()).Times(1);
-  pref_service_->SetBoolean(darker_theme::prefs::kBraveDarkerMode, value);
+  pref_service_->SetBoolean(darker_theme::prefs::kCruxDarkerMode, value);
   testing::Mock::VerifyAndClearExpectations(&observer);
 
   theme_service_->RemoveObserver(&observer);

@@ -5,7 +5,7 @@
 
 #include "chrome/browser/profiles/pref_service_builder_utils.h"
 
-#include "brave/components/constants/pref_names.h"
+#include "crux/components/constants/pref_names.h"
 #include "build/build_config.h"
 #include "chrome/common/pref_names.h"
 #include "components/signin/public/base/signin_pref_names.h"
@@ -31,7 +31,7 @@ void RegisterProfilePrefs(bool is_signin_profile,
   registry->SetDefaultPrefValue(prefs::kSigninAllowedOnNextStartup,
                                 base::Value(false));
 #if BUILDFLAG(IS_LINUX)
-  // Use brave theme by default instead of gtk theme.
+  // Use crux theme by default instead of gtk theme.
   registry->SetDefaultPrefValue(
       prefs::kSystemTheme,
       base::Value(static_cast<int>(ui::SystemTheme::kDefault)));

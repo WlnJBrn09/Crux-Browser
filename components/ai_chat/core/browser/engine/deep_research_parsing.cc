@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/engine/deep_research_parsing.h"
+#include "crux/components/ai_chat/core/browser/engine/deep_research_parsing.h"
 
 #include <utility>
 
@@ -55,18 +55,18 @@ constexpr char kStatusCompleted[] = "completed";
 constexpr char kStatusProgress[] = "progress";
 
 // Object type constants for the dispatcher
-constexpr char kTypeQueries[] = "brave-chat.deepResearch.queries";
-constexpr char kTypeAnalyzing[] = "brave-chat.deepResearch.analyzing";
-constexpr char kTypeThinking[] = "brave-chat.deepResearch.thinking";
-constexpr char kTypeProgress[] = "brave-chat.deepResearch.progress";
-constexpr char kTypeBlindspots[] = "brave-chat.deepResearch.blindspots";
-constexpr char kTypeComplete[] = "brave-chat.deepResearch.complete";
-constexpr char kTypeError[] = "brave-chat.deepResearch.error";
-constexpr char kTypeSearchStatus[] = "brave-chat.deepResearch.searchStatus";
-constexpr char kTypeFetchStatus[] = "brave-chat.deepResearch.fetchStatus";
-constexpr char kTypeAnalysisStatus[] = "brave-chat.deepResearch.analysisStatus";
+constexpr char kTypeQueries[] = "crux-chat.deepResearch.queries";
+constexpr char kTypeAnalyzing[] = "crux-chat.deepResearch.analyzing";
+constexpr char kTypeThinking[] = "crux-chat.deepResearch.thinking";
+constexpr char kTypeProgress[] = "crux-chat.deepResearch.progress";
+constexpr char kTypeBlindspots[] = "crux-chat.deepResearch.blindspots";
+constexpr char kTypeComplete[] = "crux-chat.deepResearch.complete";
+constexpr char kTypeError[] = "crux-chat.deepResearch.error";
+constexpr char kTypeSearchStatus[] = "crux-chat.deepResearch.searchStatus";
+constexpr char kTypeFetchStatus[] = "crux-chat.deepResearch.fetchStatus";
+constexpr char kTypeAnalysisStatus[] = "crux-chat.deepResearch.analysisStatus";
 constexpr char kTypeIterationComplete[] =
-    "brave-chat.deepResearch.iterationComplete";
+    "crux-chat.deepResearch.iterationComplete";
 
 mojom::ConversationEntryEventPtr ParseQueriesEvent(
     const base::DictValue& params) {

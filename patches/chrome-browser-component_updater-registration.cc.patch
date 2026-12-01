@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/component_updater/registration.cc b/chrome/browser/component_updater/registration.cc
-index 78a34df1df1f1f0118c55b6601e5fdf8e2a45de6..7379bd7544ac3e3a67b01a03ff672d463bc7a93e 100644
+index 78a34df1df1f1f0118c55b6601e5fdf8e2a45de6..72eee21ee0485a7d3776a8637fd05daa4d40aa87 100644
 --- a/chrome/browser/component_updater/registration.cc
 +++ b/chrome/browser/component_updater/registration.cc
 @@ -143,6 +143,7 @@ void DeleteOldComponents(const base::FilePath& user_data_dir) {
@@ -15,7 +15,7 @@ index 78a34df1df1f1f0118c55b6601e5fdf8e2a45de6..7379bd7544ac3e3a67b01a03ff672d46
          base::BindOnce(&DeleteOldComponents, path));
    }
 +  }();
-+  RegisterBraveComponentsForUpdate();
++  RegisterCruxComponentsForUpdate();
  }
  
  }  // namespace component_updater

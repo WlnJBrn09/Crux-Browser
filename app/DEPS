@@ -1,22 +1,22 @@
-from brave_chromium_utils import inline_file
+from crux_chromium_utils import inline_file
 inline_file('//chrome/app/DEPS', globals(), locals())
 
 include_rules += [
   "+chrome/app",
   "+chrome/common",
-  "+brave/browser",
-  "+brave/common",
-  "+brave/components/brave_component_updater/browser/features.h",
-  "+brave/components/brave_component_updater/browser/switches.h",
-  "+brave/components/brave_sync/buildflags.h",
-  "+brave/components/commands/common/features.h",
-  "+brave/components/constants/brave_switches.h",
-  "+brave/components/variations/buildflags.h",
-  "+brave/components/speedreader/common/buildflags/buildflags.h",
-  "+brave/components/update_client/buildflags.h",
-  "+brave/components/variations/command_line_utils.h",
-  "+brave/renderer/brave_content_renderer_client.h",
-  "+brave/utility/brave_content_utility_client.h",
+  "+crux/browser",
+  "+crux/common",
+  "+crux/components/crux_component_updater/browser/features.h",
+  "+crux/components/crux_component_updater/browser/switches.h",
+  "+crux/components/crux_sync/buildflags.h",
+  "+crux/components/commands/common/features.h",
+  "+crux/components/constants/crux_switches.h",
+  "+crux/components/variations/buildflags.h",
+  "+crux/components/speedreader/common/buildflags/buildflags.h",
+  "+crux/components/update_client/buildflags.h",
+  "+crux/components/variations/command_line_utils.h",
+  "+crux/renderer/crux_content_renderer_client.h",
+  "+crux/utility/crux_content_utility_client.h",
   "+components/attribution_reporting/features.h",
   "+components/autofill/core/common/autofill_debug_features.h",
   "+components/autofill/core/common/autofill_features.h",
@@ -107,6 +107,6 @@ specific_include_rules = {
     "!content/common",
   ],
   "vpn_apps_branding_unittest\\.cc": [
-    "+brave/components/brave_vpn/app/v2/shared/app_utils.h",
+    "+crux/components/crux_vpn/app/v2/shared/app_utils.h",
   ],
 }

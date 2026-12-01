@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_COLOR_COLOR_PALETTE_H_
-#define BRAVE_BROWSER_UI_COLOR_COLOR_PALETTE_H_
+#ifndef CRUX_BROWSER_UI_COLOR_COLOR_PALETTE_H_
+#define CRUX_BROWSER_UI_COLOR_COLOR_PALETTE_H_
 
 #include "third_party/skia/include/core/SkColor.h"
 
-// Although most of colors are only used at brave_color_mixer.cc,
+// Although most of colors are only used at crux_color_mixer.cc,
 // test also needs some colors. So, defined all here.
 inline constexpr SkColor kPrivateColorForTest = SkColorSetRGB(0xFF, 0x00, 0x00);
 inline constexpr SkColor kLightColorForTest = SkColorSetRGB(0xFF, 0xFF, 0xFF);
@@ -19,11 +19,11 @@ inline constexpr SkColor kPrivateFrame = SkColorSetRGB(0x1F, 0x16, 0x29);
 
 inline constexpr SkColor kPrivateTorFrame = SkColorSetRGB(0x22, 0x15, 0x27);
 
-inline constexpr SkColor kBraveNewTabBackgroundDark =
+inline constexpr SkColor kCruxNewTabBackgroundDark =
     SkColorSetRGB(0x0E, 0x0F, 0x11);
-inline constexpr SkColor kBraveNewTabBackgroundLight =
+inline constexpr SkColor kCruxNewTabBackgroundLight =
     SkColorSetRGB(0xF5, 0xF5, 0xF3);
 
-inline constexpr SkAlpha kBraveDisabledControlAlpha = 0x66;  // 40%
+inline constexpr SkAlpha kCruxDisabledControlAlpha = 0x66;  // 40%
 
-#endif  // BRAVE_BROWSER_UI_COLOR_COLOR_PALETTE_H_
+#endif  // CRUX_BROWSER_UI_COLOR_COLOR_PALETTE_H_

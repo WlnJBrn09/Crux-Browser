@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/web_discovery/web_discovery_service_factory.h"
+#include "crux/browser/web_discovery/web_discovery_service_factory.h"
 
 #include "base/path_service.h"
-#include "brave/browser/brave_search/backup_results_service_factory.h"
-#include "brave/components/web_discovery/browser/web_discovery_service.h"
-#include "brave/components/web_discovery/common/features.h"
+#include "crux/browser/crux_search/backup_results_service_factory.h"
+#include "crux/components/web_discovery/browser/web_discovery_service.h"
+#include "crux/components/web_discovery/common/features.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile_selections.h"
 #include "chrome/common/chrome_paths.h"
@@ -32,14 +32,14 @@ WebDiscoveryServiceFactory* WebDiscoveryServiceFactory::GetInstance() {
 WebDiscoveryServiceFactory::WebDiscoveryServiceFactory()
     : ProfileKeyedServiceFactory("WebDiscoveryService",
                                  CreateProfileSelections()) {
-  DependsOn(brave_search::BackupResultsServiceFactory::GetInstance());
+  DependsOn(crux_search::BackupResultsServiceFactory::GetInstance());
 }
 
 WebDiscoveryServiceFactory::~WebDiscoveryServiceFactory() = default;
 
 // static
 ProfileSelections WebDiscoveryServiceFactory::CreateProfileSelections() {
-  if (!base::FeatureList::IsEnabled(features::kBraveWebDiscoveryNative)) {
+  if (!base::FeatureList::IsEnabled(features::kCruxWebDiscoveryNative)) {
     return ProfileSelections::BuildNoProfilesSelected();
   }
   return ProfileSelections::BuildForRegularProfile();
@@ -52,7 +52,7 @@ WebDiscoveryServiceFactory::BuildServiceInstanceForBrowserContext(
   auto shared_url_loader_factory =
       default_storage_partition->GetURLLoaderFactoryForBrowserProcess();
   auto* backup_results_service =
-      brave_search::BackupResultsServiceFactory::GetForBrowserContext(context);
+      crux_search::BackupResultsServiceFactory::GetForBrowserContext(context);
   base::FilePath user_data_dir =
       base::PathService::CheckedGet(chrome::DIR_USER_DATA);
   return std::make_unique<WebDiscoveryService>(

@@ -5,8 +5,8 @@
 
 source_set("privacy_sandbox") {
   sources = [
-    "brave_privacy_sandbox_settings.cc",
-    "brave_privacy_sandbox_settings.h",
+    "crux_privacy_sandbox_settings.cc",
+    "crux_privacy_sandbox_settings.h",
   ]
 
   deps = [

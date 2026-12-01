@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_container_view.h"
+#include "crux/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_container_view.h"
 
 #include <algorithm>
 #include <memory>
@@ -11,26 +11,26 @@
 
 #include "base/check.h"
 #include "base/i18n/rtl.h"
-#include "brave/browser/ui/tabs/public/vertical_tab_controller.h"
-#include "brave/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_region_view.h"
+#include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
+#include "crux/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_region_view.h"
 #include "chrome/browser/ui/views/frame/browser_view.h"
 #include "ui/base/metadata/metadata_impl_macros.h"
 #include "ui/views/layout/fill_layout.h"
 #include "ui/views/view_utils.h"
 
-BraveVerticalTabStripContainerView::~BraveVerticalTabStripContainerView() {
+CruxVerticalTabStripContainerView::~CruxVerticalTabStripContainerView() {
   // Child views will be deleted after this. Marks `region_view_` nullptr
   // so that they dont' access the `region_view_` via this view.
   region_view_ = nullptr;
 }
 
-BraveVerticalTabStripContainerView::BraveVerticalTabStripContainerView(
+CruxVerticalTabStripContainerView::CruxVerticalTabStripContainerView(
     BrowserView* browser_view,
     views::View* host)
     : browser_view_(browser_view),
       host_(host),
       region_view_(
-          AddChildView(std::make_unique<BraveVerticalTabStripRegionView>(
+          AddChildView(std::make_unique<CruxVerticalTabStripRegionView>(
               browser_view_,
               views::AsViewClass<HorizontalTabStripRegionView>(
                   browser_view_->tab_strip_view())))) {
@@ -46,7 +46,7 @@ BraveVerticalTabStripContainerView::BraveVerticalTabStripContainerView(
   ChildPreferredSizeChanged(region_view_);
 }
 
-void BraveVerticalTabStripContainerView::ChildPreferredSizeChanged(
+void CruxVerticalTabStripContainerView::ChildPreferredSizeChanged(
     views::View* child) {
   if (!host_) {
     return;
@@ -64,25 +64,25 @@ void BraveVerticalTabStripContainerView::ChildPreferredSizeChanged(
   UpdateVerticalTabBounds();
 }
 
-void BraveVerticalTabStripContainerView::OnViewVisibilityChanged(
+void CruxVerticalTabStripContainerView::OnViewVisibilityChanged(
     views::View* observed_view,
     views::View* starting_view,
     bool visible) {
   UpdateVerticalTabBounds();
 }
 
-void BraveVerticalTabStripContainerView::OnViewBoundsChanged(
+void CruxVerticalTabStripContainerView::OnViewBoundsChanged(
     views::View* observed_view) {
   UpdateVerticalTabBounds();
 }
 
-void BraveVerticalTabStripContainerView::OnViewIsDeleting(
+void CruxVerticalTabStripContainerView::OnViewIsDeleting(
     views::View* observed_view) {
   host_view_observation_.Reset();
   host_ = nullptr;
 }
 
-void BraveVerticalTabStripContainerView::UpdateVerticalTabBounds() {
+void CruxVerticalTabStripContainerView::UpdateVerticalTabBounds() {
   if (!host_) {
     return;
   }
@@ -117,5 +117,5 @@ void BraveVerticalTabStripContainerView::UpdateVerticalTabBounds() {
   SetBoundsRect(strip_bounds);
 }
 
-BEGIN_METADATA(BraveVerticalTabStripContainerView)
+BEGIN_METADATA(CruxVerticalTabStripContainerView)
 END_METADATA

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/local_ai/core/local_models_updater.h"
+#include "crux/components/local_ai/core/local_models_updater.h"
 
 #include <memory>
 #include <string>
@@ -22,9 +22,9 @@
 #include "base/threading/thread_restrictions.h"
 #include "base/values.h"
 #include "base/version.h"
-#include "brave/components/brave_component_updater/browser/mock_on_demand_updater.h"
-#include "brave/components/history_embeddings/core/history_embeddings_features.h"
-#include "brave/components/local_ai/core/pref_names.h"
+#include "crux/components/crux_component_updater/browser/mock_on_demand_updater.h"
+#include "crux/components/history_embeddings/core/history_embeddings_features.h"
+#include "crux/components/local_ai/core/pref_names.h"
 #include "components/component_updater/component_updater_paths.h"
 #include "components/component_updater/component_updater_service.h"
 #include "components/component_updater/mock_component_updater_service.h"
@@ -37,7 +37,7 @@ namespace local_ai {
 
 namespace {
 constexpr base::FilePath::CharType kComponentInstallDir[] =
-    FILE_PATH_LITERAL("BraveLocalAIModels");
+    FILE_PATH_LITERAL("CruxLocalAIModels");
 constexpr char kComponentId[] = "ejhejjmaoaohpghnblcdcjilndkangfe";
 
 class TestUpdaterStateObserver : public LocalModelsUpdaterState::Observer {
@@ -67,7 +67,7 @@ class LocalModelsUpdaterUnitTest : public testing::Test {
     cus_ = std::make_unique<component_updater::MockComponentUpdateService>();
     local_state_ = std::make_unique<TestingPrefServiceSimple>();
     prefs::RegisterLocalStatePrefs(local_state_->registry());
-    local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, true);
+    local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, true);
     SetHistoryEmbeddingsEnabledForProfile(*local_state_, "Default", true);
     auto component_dir =
         base::PathService::CheckedGet(component_updater::DIR_COMPONENT_USER);
@@ -100,7 +100,7 @@ class LocalModelsUpdaterUnitTest : public testing::Test {
 
  protected:
   base::flat_set<std::string> profile_names_{"Default", "Profile 1"};
-  brave_component_updater::MockOnDemandUpdater on_demand_updater_;
+  crux_component_updater::MockOnDemandUpdater on_demand_updater_;
   std::unique_ptr<component_updater::MockComponentUpdateService> cus_;
   std::unique_ptr<TestingPrefServiceSimple> local_state_;
   base::test::TaskEnvironment task_environment_;
@@ -188,7 +188,7 @@ TEST_F(LocalModelsUpdaterUnitTest, NoRegisterWhenMasterSwitchOff) {
   CreateDirectory(install_dir_);
   EXPECT_TRUE(PathExists(install_dir_));
 
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, false);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, false);
   EXPECT_CALL(*cus_, RegisterComponent(testing::_)).Times(0);
   EXPECT_CALL(*cus_, UnregisterComponent(kComponentId))
       .Times(1)
@@ -203,7 +203,7 @@ TEST_F(LocalModelsUpdaterUnitTest, NoRegisterWhenMasterSwitchOff) {
 // Unregistration is deferred behind an in-flight update, so that update still
 // installs and reports ready after the switch turned off.
 TEST_F(LocalModelsUpdaterUnitTest, ComponentReadyIgnoredWhenMasterSwitchOff) {
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, false);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, false);
 
   LocalModelsComponentInstallerPolicy policy(local_state_.get());
   policy.ComponentReady(base::Version("1.0.0"), install_dir_,
@@ -249,7 +249,7 @@ TEST_F(LocalModelsUpdaterUnitTest, UnregisterWhenMasterSwitchTurnsOff) {
   EXPECT_CALL(*cus_, UnregisterComponent(kComponentId))
       .Times(1)
       .WillOnce(testing::Return(true));
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, false);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, false);
 
   EXPECT_TRUE(LocalModelsUpdaterState::GetInstance()->GetInstallDir().empty());
 }
@@ -269,7 +269,7 @@ TEST_F(LocalModelsUpdaterUnitTest, AbandonedRegistrationCleansUpDirectory) {
   EXPECT_CALL(on_demand_updater_, EnsureInstalled(kComponentId, testing::_))
       .Times(0);
   Manage(cus_.get());
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, false);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, false);
 
   ASSERT_TRUE(
       base::test::RunUntil([&]() { return !PathExists(install_dir_); }));
@@ -288,7 +288,7 @@ TEST_F(LocalModelsUpdaterUnitTest,
   // ComponentInstaller::FinishRegistration() registers before it runs our
   // callback, so this is the moment the switch can turn off unnoticed.
   EXPECT_CALL(*cus_, RegisterComponent(testing::_)).WillOnce([this]() {
-    local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, false);
+    local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, false);
     return true;
   });
   EXPECT_CALL(on_demand_updater_, EnsureInstalled(kComponentId, testing::_))
@@ -316,8 +316,8 @@ TEST_F(LocalModelsUpdaterUnitTest, SwitchTogglesWhileRegistrationPending) {
       .WillOnce([quit = run_loop.QuitClosure()]() { quit.Run(); });
 
   Manage(cus_.get());
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, false);
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, true);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, false);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, true);
   run_loop.Run();
 
   EXPECT_TRUE(PathExists(install_dir_));
@@ -343,8 +343,8 @@ TEST_F(LocalModelsUpdaterUnitTest, ReusesInstallerAcrossReregistration) {
   Manage(cus_.get());
   ASSERT_TRUE(base::test::RunUntil([&]() { return installers.size() == 1u; }));
 
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, false);
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, true);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, false);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, true);
   ASSERT_TRUE(base::test::RunUntil([&]() { return installers.size() == 2u; }));
 
   EXPECT_EQ(installers[0], installers[1]);
@@ -353,7 +353,7 @@ TEST_F(LocalModelsUpdaterUnitTest, ReusesInstallerAcrossReregistration) {
 // Tests that the component is registered when the local AI master switch is
 // turned on after startup.
 TEST_F(LocalModelsUpdaterUnitTest, RegisterWhenMasterSwitchTurnsOn) {
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, false);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, false);
   EXPECT_CALL(*cus_, UnregisterComponent(kComponentId))
       .Times(1)
       .WillOnce(testing::Return(false));
@@ -366,7 +366,7 @@ TEST_F(LocalModelsUpdaterUnitTest, RegisterWhenMasterSwitchTurnsOn) {
   EXPECT_CALL(on_demand_updater_, EnsureInstalled(kComponentId, testing::_))
       .Times(1)
       .WillOnce([quit = run_loop.QuitClosure()]() { quit.Run(); });
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, true);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, true);
   run_loop.Run();
 }
 

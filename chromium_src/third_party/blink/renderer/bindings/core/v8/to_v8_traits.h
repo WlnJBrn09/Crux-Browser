@@ -3,10 +3,10 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_BINDINGS_CORE_V8_TO_V8_TRAITS_H_
-#define BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_BINDINGS_CORE_V8_TO_V8_TRAITS_H_
+#ifndef CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_BINDINGS_CORE_V8_TO_V8_TRAITS_H_
+#define CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_BINDINGS_CORE_V8_TO_V8_TRAITS_H_
 
-#define BRAVE_TO_V8_TRAITS_PAGE_GRAPH_OVERRIDE                                 \
+#define CRUX_TO_V8_TRAITS_PAGE_GRAPH_OVERRIDE                                 \
   template <typename ContainerType>                                            \
   [[nodiscard]] static v8::Local<v8::Value> ToV8(ScriptState* script_state,    \
                                                  const ContainerType* value) { \
@@ -17,6 +17,6 @@
 
 #include <third_party/blink/renderer/bindings/core/v8/to_v8_traits.h>  // IWYU pragma: export
 
-#undef BRAVE_TO_V8_TRAITS_PAGE_GRAPH_OVERRIDE
+#undef CRUX_TO_V8_TRAITS_PAGE_GRAPH_OVERRIDE
 
-#endif  // BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_BINDINGS_CORE_V8_TO_V8_TRAITS_H_
+#endif  // CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_BINDINGS_CORE_V8_TO_V8_TRAITS_H_

@@ -19,13 +19,13 @@ from recipe_test_api import RecipeTestApi, StepTestData, TestData
 
 class SimFSTest(unittest.TestCase):
     def test_file_and_ancestor_semantics(self):
-        fs = simulation.SimFS(files=['/b/s/brave-browser/src/chrome/VERSION'])
-        self.assertTrue(fs.is_file('/b/s/brave-browser/src/chrome/VERSION'))
-        self.assertTrue(fs.exists('/b/s/brave-browser/src/chrome/VERSION'))
+        fs = simulation.SimFS(files=['/b/s/crux-browser/src/chrome/VERSION'])
+        self.assertTrue(fs.is_file('/b/s/crux-browser/src/chrome/VERSION'))
+        self.assertTrue(fs.exists('/b/s/crux-browser/src/chrome/VERSION'))
         # Ancestors of a seeded file are directories that exist.
-        self.assertTrue(fs.is_dir('/b/s/brave-browser/src'))
+        self.assertTrue(fs.is_dir('/b/s/crux-browser/src'))
         # The file itself is not a directory.
-        self.assertFalse(fs.is_dir('/b/s/brave-browser/src/chrome/VERSION'))
+        self.assertFalse(fs.is_dir('/b/s/crux-browser/src/chrome/VERSION'))
         self.assertFalse(fs.exists('/b/s/nope'))
 
     def test_mkdir_mutates(self):
@@ -99,7 +99,7 @@ class TestContextTest(unittest.TestCase):
         td.mod_data = {
             'platform': {'name': 'mac'},
             'env': {'vars': {'K': 'V'}, 'which': {'gclient': '/g'}},
-            'path': {'files': ['brave-browser/src/chrome/VERSION'], 'dirs': []},
+            'path': {'files': ['crux-browser/src/chrome/VERSION'], 'dirs': []},
         }
         ctx = simulation.TestContext.from_test_data(td)
         self.assertEqual(ctx.platform, 'mac')
@@ -107,7 +107,7 @@ class TestContextTest(unittest.TestCase):
         self.assertEqual(ctx.which_map['gclient'], '/g')
         # Relative seed resolves under the simulated workspace token.
         self.assertTrue(
-            ctx.fs.is_file('[WORKSPACE]/brave-browser/src/chrome/VERSION')
+            ctx.fs.is_file('[WORKSPACE]/crux-browser/src/chrome/VERSION')
         )
 
 

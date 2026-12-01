@@ -6,7 +6,7 @@
 #include "components/policy/core/common/policy_types.h"
 
 #define POLICY_SOURCE_MERGED                     \
-  POLICY_SOURCE_BRAVE:                           \
+  POLICY_SOURCE_CRUX:                           \
   return em::Policy_PolicySource_SOURCE_UNKNOWN; \
   case policy::POLICY_SOURCE_MERGED
 

@@ -5,8 +5,8 @@
 
 substitutions:
   - description: |
-      Pull in `brave_or_default_grit`, used below to dispatch the
-      `grit("resources")` call through Brave's grit wrapper.
+      Pull in `crux_or_default_grit`, used below to dispatch the
+      `grit("resources")` call through Crux's grit wrapper.
 
       Anchored on the license header so the insertion does not depend
       on any particular upstream import surviving — only on the BSD
@@ -14,13 +14,13 @@ substitutions:
     regex:
       re_pattern: '(# found in the LICENSE file\.\n\n)'
       replace: |
-        \1import("//brave/resources/brave_grit.gni")
+        \1import("//crux/resources/crux_grit.gni")
 
   - description: |
       Let `build_webui` callers exclude specific TypeScript files from
       preprocessing and inject extra `public_deps` into the preprocess
-      step. Brave uses both hooks to reroute upstream WebUI TS files
-      through Brave overrides and to wire in Brave-only generated
+      step. Crux uses both hooks to reroute upstream WebUI TS files
+      through Crux overrides and to wire in Crux-only generated
       dependencies.
 
       `( *)` captures the indent of the target's opening line and the
@@ -69,7 +69,7 @@ substitutions:
       Default the ESLint `enable_web_component_missing_deps` check to
       `false` for non-Ash WebUIs.
 
-      Brave-side WebUIs depend on Brave-only resources that aren't
+      Crux-side WebUIs depend on Crux-only resources that aren't
       visible to the upstream missing-deps check, so keeping it on by
       default would break the build. Callers can still opt in via
       `invoker.eslint_enable_web_component_missing_deps`.
@@ -78,8 +78,8 @@ substitutions:
       replace: 'enable_web_component_missing_deps = false'
 
   - description: |
-      Append `//brave/ui/webui/resources` to `no_explicit_any_exceptions`
-      so Brave's shared WebUI resources are not subject to the upstream
+      Append `//crux/ui/webui/resources` to `no_explicit_any_exceptions`
+      so Crux's shared WebUI resources are not subject to the upstream
       `noExplicitAny` lint.
 
       Done as a `+=` immediately after the list's declaration, rather
@@ -92,16 +92,16 @@ substitutions:
       re_pattern: '(no_explicit_any_exceptions = \[[^\]]*\])'
       replace: |-
         \1
-              no_explicit_any_exceptions += [ "//brave/ui/webui/resources" ]
+              no_explicit_any_exceptions += [ "//crux/ui/webui/resources" ]
 
   - description: |
-      Route the `grit("resources")` template call through Brave's
-      `brave_or_default_grit` wrapper, so WebUIs that opt in via
-      `use_brave_grit` can substitute Brave-specific grit handling.
-      The `brave_grit.gni` import that defines this wrapper is added
+      Route the `grit("resources")` template call through Crux's
+      `crux_or_default_grit` wrapper, so WebUIs that opt in via
+      `use_crux_grit` can substitute Crux-specific grit handling.
+      The `crux_grit.gni` import that defines this wrapper is added
       to the top of the file by the first substitution in this plaster.
     regex:
       re_pattern: '(    )(grit\("resources"\) \{)'
       replace: |-
-        \1forward_variables_from(invoker, [ "use_brave_grit" ])
-        \1brave_or_default_grit("resources") {
+        \1forward_variables_from(invoker, [ "use_crux_grit" ])
+        \1crux_or_default_grit("resources") {

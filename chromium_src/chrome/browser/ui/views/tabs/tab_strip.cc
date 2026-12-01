@@ -9,13 +9,13 @@
 #include <optional>
 #include <vector>
 
-#include "brave/browser/ui/tabs/public/vertical_tab_controller.h"
-#include "brave/browser/ui/views/tabs/brave_tab.h"
-#include "brave/browser/ui/views/tabs/brave_tab_container.h"
-#include "brave/browser/ui/views/tabs/brave_tab_group_header.h"
-#include "brave/browser/ui/views/tabs/brave_tab_hover_card_controller.h"
-#include "brave/browser/ui/views/tabs/brave_tab_strip_layout_helper.h"
-#include "brave/browser/ui/views/tabs/dragging/tab_drag_controller.h"
+#include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
+#include "crux/browser/ui/views/tabs/crux_tab.h"
+#include "crux/browser/ui/views/tabs/crux_tab_container.h"
+#include "crux/browser/ui/views/tabs/crux_tab_group_header.h"
+#include "crux/browser/ui/views/tabs/crux_tab_hover_card_controller.h"
+#include "crux/browser/ui/views/tabs/crux_tab_strip_layout_helper.h"
+#include "crux/browser/ui/views/tabs/dragging/tab_drag_controller.h"
 #include "chrome/browser/ui/ui_features.h"
 #include "chrome/browser/ui/views/tabs/browser_tab_strip_controller.h"
 #include "chrome/browser/ui/views/tabs/dragging/tab_drag_context.h"
@@ -38,7 +38,7 @@ MaybeCalculateBoundsForVerticalDraggedViews(
   auto* vertical_tab_controller =
       VerticalTabController::From(tab_strip->GetBrowserWindowInterface());
   if (!vertical_tab_controller ||
-      !vertical_tab_controller->ShouldShowBraveVerticalTabs()) {
+      !vertical_tab_controller->ShouldShowCruxVerticalTabs()) {
     return std::nullopt;
   }
   return CalculateBoundsForVerticalDraggedViews(views, tab_strip);
@@ -60,7 +60,7 @@ bool MaybeUpdateInsertionIndexForVerticalTabs(
   auto* vertical_tab_controller =
       VerticalTabController::From(tab_strip->GetBrowserWindowInterface());
   if (!vertical_tab_controller ||
-      !vertical_tab_controller->ShouldShowBraveVerticalTabs()) {
+      !vertical_tab_controller->ShouldShowCruxVerticalTabs()) {
     return false;
   }
 
@@ -123,7 +123,7 @@ bool TabStrip::IsInCollapsedTreeTabNode(
   return false;
 }
 
-brave_tabs::TabMinWidthMode TabStrip::GetTabMinWidthMode() const {
+crux_tabs::TabMinWidthMode TabStrip::GetTabMinWidthMode() const {
   return {};
 }
 

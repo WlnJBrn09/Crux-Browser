@@ -1,0 +1,26 @@
+/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this file,
+ * You can obtain one at https://mozilla.org/MPL/2.0/. */
+
+#include "crux/components/crux_ads/core/internal/user_engagement/conversions/conversions_util_internal.h"
+
+#include "crux/components/crux_ads/core/internal/settings/settings.h"
+#include "crux/components/crux_ads/core/internal/user_engagement/ad_events/ad_event_info.h"
+#include "crux/components/crux_ads/core/mojom/crux_ads.mojom.h"
+
+namespace crux_ads {
+
+bool CanConvertAdEvent(const AdEventInfo& ad_event) {
+  if (UserHasJoinedCruxRewards()) {
+    // For Rewards users, allow both view-through and click-through conversions.
+    return ad_event.confirmation_type ==
+               mojom::ConfirmationType::kViewedImpression ||
+           ad_event.confirmation_type == mojom::ConfirmationType::kClicked;
+  }
+
+  // Otherwise, only allow click-through conversions.
+  return ad_event.confirmation_type == mojom::ConfirmationType::kClicked;
+}
+
+}  // namespace crux_ads

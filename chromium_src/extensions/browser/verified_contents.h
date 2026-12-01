@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_EXTENSIONS_BROWSER_VERIFIED_CONTENTS_H_
-#define BRAVE_CHROMIUM_SRC_EXTENSIONS_BROWSER_VERIFIED_CONTENTS_H_
+#ifndef CRUX_CHROMIUM_SRC_EXTENSIONS_BROWSER_VERIFIED_CONTENTS_H_
+#define CRUX_CHROMIUM_SRC_EXTENSIONS_BROWSER_VERIFIED_CONTENTS_H_
 
 #define Create(...)                                                     \
   Create_ChromiumImpl(VerifiedContents* vc, std::string_view contents); \
@@ -14,4 +14,4 @@
 
 #undef Create
 
-#endif  // BRAVE_CHROMIUM_SRC_EXTENSIONS_BROWSER_VERIFIED_CONTENTS_H_
+#endif  // CRUX_CHROMIUM_SRC_EXTENSIONS_BROWSER_VERIFIED_CONTENTS_H_

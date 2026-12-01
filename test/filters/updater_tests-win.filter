@@ -6,8 +6,8 @@
 ##
 
 # The test hardcodes Chromium's legacy COM GUIDs. Ours come from our Omaha 3
-# fork, see chromium_src/chrome/updater/branding.gni. Brave's equivalent is
-# BraveLegacyCOMClassesTest.CheckLegacyInterfaceIDs in brave_updater_unittests.
+# fork, see chromium_src/chrome/updater/branding.gni. Crux's equivalent is
+# CruxLegacyCOMClassesTest.CheckLegacyInterfaceIDs in crux_updater_unittests.
 -LegacyCOMClassesTest.CheckLegacyInterfaceIDs
 
 # These need previously released updaters, which we don't have yet on Windows.

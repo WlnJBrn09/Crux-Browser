@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_P3A_METRIC_CONFIG_H_
-#define BRAVE_COMPONENTS_P3A_METRIC_CONFIG_H_
+#ifndef CRUX_COMPONENTS_P3A_METRIC_CONFIG_H_
+#define CRUX_COMPONENTS_P3A_METRIC_CONFIG_H_
 
 #include <array>
 #include <optional>
@@ -12,7 +12,7 @@
 #include <string_view>
 
 #include "base/json/json_value_converter.h"
-#include "brave/components/p3a/metric_log_type.h"
+#include "crux/components/p3a/metric_log_type.h"
 
 namespace p3a {
 
@@ -118,4 +118,4 @@ struct RemoteMetricConfig {
 
 }  // namespace p3a
 
-#endif  // BRAVE_COMPONENTS_P3A_METRIC_CONFIG_H_
+#endif  // CRUX_COMPONENTS_P3A_METRIC_CONFIG_H_

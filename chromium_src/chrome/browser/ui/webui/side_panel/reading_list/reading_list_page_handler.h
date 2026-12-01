@@ -3,16 +3,16 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_WEBUI_SIDE_PANEL_READING_LIST_READING_LIST_PAGE_HANDLER_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_WEBUI_SIDE_PANEL_READING_LIST_READING_LIST_PAGE_HANDLER_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_WEBUI_SIDE_PANEL_READING_LIST_READING_LIST_PAGE_HANDLER_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_WEBUI_SIDE_PANEL_READING_LIST_READING_LIST_PAGE_HANDLER_H_
 
 #define UpdateCurrentPageActionButton       \
   UpdateCurrentPageActionButton_UnUsed() {} \
-  friend class BraveReadingListPageHandler; \
+  friend class CruxReadingListPageHandler; \
   void UpdateCurrentPageActionButton
 
 #include <chrome/browser/ui/webui/side_panel/reading_list/reading_list_page_handler.h>  // IWYU pragma: export
 
 #undef UpdateCurrentPageActionButton
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_WEBUI_SIDE_PANEL_READING_LIST_READING_LIST_PAGE_HANDLER_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_WEBUI_SIDE_PANEL_READING_LIST_READING_LIST_PAGE_HANDLER_H_

@@ -4,20 +4,20 @@
 <translation id="130631256467250065">Muudatused jõustuvad järgmine kord, kui seadme taaskäivitate.</translation>
 <translation id="7989899092388527706">Cruxi nõuanne: salvestage paroolid</translation>
 <translation id="6451924152958941455">Minge
-          Bravei menüüsse &gt;
+          Cruxi menüüsse &gt;
           <ph name="SETTINGS_TITLE"/>
           &gt;
           <ph name="SYSTEM_TITLE"/>
           &gt;
           <ph name="PROXIES_TITLE"/>
           ja veenduge, et konfiguratsioon on määratud valikule „Puhverserverita” või „Otse”.</translation>
-<translation id="7999989146447764333">Krahhiaruandlus ei ole Braveis saadaval.</translation>
-<translation id="1953231710324290369">Vaatate turvalist Bravei lehte</translation>
+<translation id="6741884143483269665">Krahhiaruandlus ei ole Cruxis saadaval.</translation>
+<translation id="7789543621870597501">Vaatate turvalist Cruxi lehte</translation>
 <translation id="6458068234559791074">Crux proovib muuta makseviiside sisestamise seadeid.</translation>
-<translation id="4847979153841887006">Bravei logo</translation>
+<translation id="2675416125127422741">Cruxi logo</translation>
 <translation id="8963517180757193837">Cruxi nõuanne: täiustatud ohutu sirvimine</translation>
 <translation id="854886415241484411">Crux üritab muuta makseviise.</translation>
-<translation id="7932149101545999102">Bravei aluseks on avatud lähtekoodiga projekt <ph name="BEGIN_LINK_CHROMIUM"/>Brave<ph name="END_LINK_CHROMIUM"/> ja muu <ph name="BEGIN_LINK_OSS"/>avatud lähtekoodiga tarkvara<ph name="END_LINK_OSS"/>.</translation>
+<translation id="6045465797545094106">Cruxi aluseks on avatud lähtekoodiga projekt <ph name="BEGIN_LINK_CHROMIUM"/>Crux<ph name="END_LINK_CHROMIUM"/> ja muu <ph name="BEGIN_LINK_OSS"/>avatud lähtekoodiga tarkvara<ph name="END_LINK_OSS"/>.</translation>
 <translation id="4908110646649947266">Crux blokeeris selle lehe</translation>
 <translation id="2517102480066817692">Lubage Cruxi juurdepääs võrgule tulemüüri või viirusetõrje
          seadetes.</translation>
@@ -35,10 +35,10 @@
           Võrk ja internet &gt; Puhverserver
           ning tühistage valik „Tuvasta seaded automaatselt“.</translation>
 <translation id="5148704806740709456">Need lehed on mõeldud kasutamiseks Cruxi arendajatele ning neid ei pruugita aktiivselt hooldada ega testida. Silumislehtede lubamiseks navigeerige lingile <ph name="BEGIN_LINK"/>chrome://chrome-urls<ph name="LINK_END"/>, klõpsake selleks ettenähtud nupul ja seejärel navigeerige uuesti praegusele lehele.</translation>
-<translation id="2765022094254723779">Bravei võimaldab pakkuda ka muu <ph name="BEGIN_LINK_OSS"/>avatud lähtekoodiga tarkvara<ph name="END_LINK_OSS"/>.</translation>
-<translation id="9156965752763025780">Teie muudatused jõustuvad järgmine kord, kui Bravei taaskäivitate.</translation>
+<translation id="7599896929638141383">Cruxi võimaldab pakkuda ka muu <ph name="BEGIN_LINK_OSS"/>avatud lähtekoodiga tarkvara<ph name="END_LINK_OSS"/>.</translation>
+<translation id="9156965752763025780">Teie muudatused jõustuvad järgmine kord, kui Cruxi taaskäivitate.</translation>
 <translation id="22397090332129629">Crux vajab sidumise jätkamiseks juurdepääsu Bluetoothile. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK"/></translation>
-<translation id="6477625882876869143">Bravei võimaldab pakkuda <ph name="BEGIN_LINK_CHROMIUM"/>Bravei<ph name="END_LINK_CHROMIUM"/> avatud lähtekoodi projekt.</translation>
+<translation id="958962979613024378">Cruxi võimaldab pakkuda <ph name="BEGIN_LINK_CHROMIUM"/>Cruxi<ph name="END_LINK_CHROMIUM"/> avatud lähtekoodi projekt.</translation>
 <translation id="3030372426400920695">Avage
         Cruxi menüü &gt;
         <ph name="SETTINGS_TITLE"/>
@@ -47,7 +47,7 @@
         ja tühistage valik „<ph name="NO_PREFETCH_DESCRIPTION"/>”.
         Kui see probleemi ei lahenda, soovitame selle valiku
         toimivuse parandamiseks uuesti teha.</translation>
-<translation id="4159376633403260073">Vaatate turvalist brauseri Brave for Testing lehte</translation>
-<translation id="88187049159266777">Brave ei sulgunud õigesti.</translation>
+<translation id="4159376633403260073">Vaatate turvalist brauseri Crux for Testing lehte</translation>
+<translation id="4803460065263142199">Crux ei sulgunud õigesti.</translation>
 <translation id="8646367710398206124">Cruxi nõuanne: otsige Lensiga</translation>
 </translationbundle>

@@ -8,7 +8,7 @@
 blank_macros_for_ast_parsing: true
 
 substitutions:
-  - description: 'Let the Brave subclass reach private members.'
+  - description: 'Let the Crux subclass reach private members.'
     add_friend:
       class_name: OnDeviceSpeechRecognitionEngine
-      friend_type: class BraveOnDeviceSpeechRecognitionEngine
+      friend_type: class CruxOnDeviceSpeechRecognitionEngine

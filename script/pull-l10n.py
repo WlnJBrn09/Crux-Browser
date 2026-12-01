@@ -19,7 +19,7 @@ from lib.l10n.grd_utils import (
 )
 
 
-BRAVE_SOURCE_ROOT = os.path.abspath(os.path.dirname(os.path.dirname(__file__)))
+CRUX_SOURCE_ROOT = os.path.abspath(os.path.dirname(os.path.dirname(__file__)))
 
 
 def parse_args():
@@ -58,7 +58,7 @@ def main():
         print(f'DEBUG: Content dump file = {dump_path}')
 
     source_string_path = os.path.join(
-        BRAVE_SOURCE_ROOT, args.source_string_path[0]
+        CRUX_SOURCE_ROOT, args.source_string_path[0]
     )
     filename = os.path.basename(source_string_path).split('.')[0]
     if filename in (
@@ -96,7 +96,7 @@ def main():
         else:
             print('No Crowdin override.')
 
-        update_xtbs_locally(source_string_path, BRAVE_SOURCE_ROOT, lang)
+        update_xtbs_locally(source_string_path, CRUX_SOURCE_ROOT, lang)
         if override_exists:
             combine_override_xtb_into_original(source_string_path, lang)
 

@@ -45,24 +45,26 @@ mangle((root) => {
          'settings-getting-started-page-index')
     // Origin has no view manager of its own (unlike the other page indexes,
     // which set this class on theirs), so the host has to be centered/capped.
-    + view('origin', 'origin', 'ORIGIN', 'settings-brave-origin-page',
+    + view('origin', 'origin', 'ORIGIN', 'settings-crux-origin-page',
            'cr-centered-card-container')
-    + view('content', 'content', 'BRAVE_CONTENT',
-           'settings-brave-content-page-index')
+    + view('content', 'content', 'CRUX_CONTENT',
+           'settings-crux-content-page-index')
     + view('shields', 'shields', 'SHIELDS', 'settings-shields-page-index')
-    + view('web3', 'braveWallet', 'BRAVE_WEB3', 'settings-wallet-page-index')
-    + view('leoAssistant', 'leoAssistant', 'BRAVE_LEO_ASSISTANT',
-           'settings-brave-leo-assistant-page-index')
-    + view('braveSync', 'braveSync', 'BRAVE_SYNC',
-           'settings-brave-sync-page-index'))
+    + view('cruxMouse', 'cruxMouse', 'CRUX_MOUSE', 'settings-crux-mouse-page',
+           'cr-centered-card-container')
+    + view('web3', 'cruxWallet', 'CRUX_WEB3', 'settings-wallet-page-index')
+    + view('leoAssistant', 'leoAssistant', 'CRUX_LEO_ASSISTANT',
+           'settings-crux-leo-assistant-page-index')
+    + view('cruxSync', 'cruxSync', 'CRUX_SYNC',
+           'settings-crux-sync-page-index'))
 
   // Extensions has no route of its own to wait for, so it always renders.
   switcher.insertAdjacentHTML('beforeend',
     `\${this.showPage_(this.pageVisibility_?.extensions) ? html\`
       <div slot="view" id="extensions">
-        <settings-brave-extensions-page-index
+        <settings-crux-extensions-page-index
             ?in-search-mode="\${this.inSearchMode_}">
-        </settings-brave-extensions-page-index>
+        </settings-crux-extensions-page-index>
       </div>
     \` : ''}`)
 }, (t) => t.text.includes('id="switcher"'))
@@ -74,5 +76,5 @@ mangle((root) => {
     throw new Error(`[Settings] Main: couldn't find settings-system-page`)
   }
   systemPage.replaceWith(
-    root.ownerDocument.createElement('settings-brave-system-page-index'))
+    root.ownerDocument.createElement('settings-crux-system-page-index'))
 }, (t) => t.text.includes('<settings-system-page>'))

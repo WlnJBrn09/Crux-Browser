@@ -4,7 +4,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Friend BraveBrowserFrameViewWin
+  - description: Friend CruxBrowserFrameViewWin
     add_friend:
       class_name: BrowserCaptionButtonContainer
-      friend_type: class BraveBrowserFrameViewWin
+      friend_type: class CruxBrowserFrameViewWin

@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_WEB_MCP_CORE_BROWSER_WEB_MCP_INJECTION_RULE_H_
-#define BRAVE_COMPONENTS_WEB_MCP_CORE_BROWSER_WEB_MCP_INJECTION_RULE_H_
+#ifndef CRUX_COMPONENTS_WEB_MCP_CORE_BROWSER_WEB_MCP_INJECTION_RULE_H_
+#define CRUX_COMPONENTS_WEB_MCP_CORE_BROWSER_WEB_MCP_INJECTION_RULE_H_
 
 #include <optional>
 #include <string>
@@ -15,10 +15,10 @@ class GURL;
 
 namespace web_mcp {
 
-// A single WebMCP tool that Brave injects into pages whose URL matches one of
+// A single WebMCP tool that Crux injects into pages whose URL matches one of
 // `url_patterns`. The injected tool is registered on the page via
 // `document.modelContext.registerTool(...)` and is then discovered by the
-// existing ContentTool pipeline, so Brave's AI Chat can use it like any
+// existing ContentTool pipeline, so Crux's AI Chat can use it like any
 // page-registered tool.
 //
 // Each rule is parsed from one `.js` file shipped in the WebMCP component (see
@@ -78,4 +78,4 @@ struct WebMcpInjectionRule {
 
 }  // namespace web_mcp
 
-#endif  // BRAVE_COMPONENTS_WEB_MCP_CORE_BROWSER_WEB_MCP_INJECTION_RULE_H_
+#endif  // CRUX_COMPONENTS_WEB_MCP_CORE_BROWSER_WEB_MCP_INJECTION_RULE_H_

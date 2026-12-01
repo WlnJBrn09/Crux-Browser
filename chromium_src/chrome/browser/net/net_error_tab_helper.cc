@@ -13,7 +13,7 @@
 #include "url/gurl.h"
 
 // Overrides the upstream class to be a no-op. Upstream sends DNS probes when a
-// page fails with a DNS error, which Brave blocks. It observes nothing and
+// page fails with a DNS error, which Crux blocks. It observes nothing and
 // binds none of its mojo interfaces.
 //
 // The private non-virtual helpers (OnMainFrameDnsError, InitializePref,

@@ -11,9 +11,9 @@ import {
   EmailAliasesServiceInterface,
   EmailAliasesPanelHandlerInterface,
   EmailAliasesServiceObserverInterface,
-} from 'gen/brave/components/email_aliases/email_aliases.mojom-webui.js'
+} from 'gen/crux/components/email_aliases/email_aliases.mojom-webui.js'
 
-const mockAuthEmail = 'test@brave.com'
+const mockAuthEmail = 'test@example.com'
 
 const mockEmailAliasesPanelHandler: EmailAliasesPanelHandlerInterface = {
   onAliasCreated: jest.fn(),
@@ -39,7 +39,7 @@ describe('PanelConnected', () => {
     jest.clearAllMocks()
     mockEmailAliasesService.generateAlias = jest
       .fn()
-      .mockResolvedValue('generated@brave.com')
+      .mockResolvedValue('generated@example.com')
   })
 
   it('manage button', async () => {
@@ -101,7 +101,7 @@ describe('PanelConnected', () => {
       expect(mockEmailAliasesService.generateAlias).toHaveBeenCalled()
       expect(screen.queryByTestId('loading-icon')).not.toBeInTheDocument()
       const generatedEmailContainer = screen.getByTestId('generated-email')
-      expect(generatedEmailContainer).toHaveTextContent('generated@brave.com')
+      expect(generatedEmailContainer).toHaveTextContent('generated@example.com')
     })
 
     const button = screen.getByText(
@@ -112,7 +112,7 @@ describe('PanelConnected', () => {
 
     await waitFor(() => {
       expect(mockEmailAliasesPanelHandler.onAliasCreated).toHaveBeenCalledWith(
-        'generated@brave.com',
+        'generated@example.com',
       )
     })
   })

@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/content/browser/ai_chat_tab_helper.h"
+#include "crux/components/ai_chat/content/browser/ai_chat_tab_helper.h"
 
 #include <memory>
 #include <utility>
 
 #include "base/functional/bind.h"
-#include "brave/components/ai_chat/content/browser/associated_web_contents_content.h"
-#include "brave/components/ai_chat/content/browser/page_content_fetcher.h"
+#include "crux/components/ai_chat/content/browser/associated_web_contents_content.h"
+#include "crux/components/ai_chat/content/browser/page_content_fetcher.h"
 #include "components/tabs/public/tab_interface.h"
 #include "content/public/browser/browser_accessibility_state.h"
 #include "content/public/browser/browser_context.h"

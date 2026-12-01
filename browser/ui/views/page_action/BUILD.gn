@@ -3,13 +3,13 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/brave_news/common/buildflags/buildflags.gni")
-import("//brave/components/brave_wayback_machine/buildflags/buildflags.gni")
-import("//brave/components/containers/buildflags/buildflags.gni")
-import("//brave/components/playlist/core/common/buildflags/buildflags.gni")
-import("//brave/components/psst/buildflags/buildflags.gni")
-import("//brave/components/speedreader/common/buildflags/buildflags.gni")
-import("//brave/components/tor/buildflags/buildflags.gni")
+import("//crux/components/crux_news/common/buildflags/buildflags.gni")
+import("//crux/components/crux_wayback_machine/buildflags/buildflags.gni")
+import("//crux/components/containers/buildflags/buildflags.gni")
+import("//crux/components/playlist/core/common/buildflags/buildflags.gni")
+import("//crux/components/psst/buildflags/buildflags.gni")
+import("//crux/components/speedreader/common/buildflags/buildflags.gni")
+import("//crux/components/tor/buildflags/buildflags.gni")
 import("//build/config/features.gni")
 
 source_set("page_action") {
@@ -25,12 +25,12 @@ source_set("page_action") {
       "partitioned_storage_page_action_controller.h",
     ]
     deps += [
-      "//brave/browser/containers",
-      "//brave/browser/ui/containers",
-      "//brave/browser/ui/tabs:tab_menu",
-      "//brave/components/containers/content/browser",
-      "//brave/components/containers/core/browser",
-      "//brave/components/containers/core/common:features",
+      "//crux/browser/containers",
+      "//crux/browser/ui/containers",
+      "//crux/browser/ui/tabs:tab_menu",
+      "//crux/components/containers/content/browser",
+      "//crux/components/containers/core/browser",
+      "//crux/components/containers/core/common:features",
       "//chrome/browser/profiles",
       "//chrome/browser/ui/actions",
       "//chrome/browser/ui/browser_window",
@@ -49,11 +49,11 @@ source_set("page_action") {
     ]
 
     deps += [
-      "//brave/app:brave_generated_resources_grit_grit",
-      "//brave/app:command_ids",
-      "//brave/app/vector_icons",
-      "//brave/components/psst/core/common",
-      "//brave/components/vector_icons",
+      "//crux/app:crux_generated_resources_grit_grit",
+      "//crux/app:command_ids",
+      "//crux/app/vector_icons",
+      "//crux/components/psst/core/common",
+      "//crux/components/vector_icons",
       "//chrome/browser/ui/color:mixers",
       "//ui/base",
       "//ui/menus",
@@ -67,9 +67,9 @@ source_set("page_action") {
     ]
 
     deps += [
-      "//brave/browser/ui/speedreader",
-      "//brave/components/speedreader/common",
-      "//brave/components/vector_icons",
+      "//crux/browser/ui/speedreader",
+      "//crux/components/speedreader/common",
+      "//crux/components/vector_icons",
       "//chrome/browser/profiles",
       "//chrome/browser/ui/actions",
       "//chrome/browser/ui/color:mixers",
@@ -85,12 +85,12 @@ source_set("page_action") {
     ]
 
     deps += [
-      "//brave/app:brave_generated_resources_grit_grit",
-      "//brave/browser/tor",
-      "//brave/components/tor",
-      "//brave/components/tor:pref_names",
-      "//brave/components/vector_icons",
-      "//brave/ui/color:nala_color_id",
+      "//crux/app:crux_generated_resources_grit_grit",
+      "//crux/browser/tor",
+      "//crux/components/tor",
+      "//crux/components/tor:pref_names",
+      "//crux/components/vector_icons",
+      "//crux/ui/color:nala_color_id",
       "//chrome/browser:browser_process",
       "//chrome/browser/profiles",
       "//chrome/browser/ui/actions",
@@ -104,7 +104,7 @@ source_set("page_action") {
     ]
   }
 
-  if (enable_brave_wayback_machine) {
+  if (enable_crux_wayback_machine) {
     sources += [
       "wayback_machine_bubble_view.cc",
       "wayback_machine_bubble_view.h",
@@ -114,9 +114,9 @@ source_set("page_action") {
     public_deps = [ "//chrome/browser/ui/views/location_bar" ]
 
     deps += [
-      "//brave/app:brave_generated_resources_grit_grit",
-      "//brave/components/brave_wayback_machine",
-      "//brave/components/vector_icons",
+      "//crux/app:crux_generated_resources_grit_grit",
+      "//crux/components/crux_wayback_machine",
+      "//crux/components/vector_icons",
       "//chrome/browser/ui/color:mixers",
       "//chrome/browser/ui/views:layout_provider",
       "//components/tabs:public",
@@ -131,17 +131,17 @@ source_set("page_action") {
 source_set("impl") {
   visibility = [
     ":unit_tests",
-    "//brave/browser:core",
+    "//crux/browser:core",
   ]
 
   sources = []
   deps = [ ":page_action" ]
 
-  if (enable_brave_wayback_machine) {
+  if (enable_crux_wayback_machine) {
     sources += [ "wayback_machine_page_action_controller.cc" ]
     deps += [
-      "//brave/components/brave_wayback_machine",
-      "//brave/components/vector_icons",
+      "//crux/components/crux_wayback_machine",
+      "//crux/components/vector_icons",
       "//chrome/browser/ui:browser_actions",
       "//chrome/browser/ui/actions",
       "//chrome/browser/ui/browser_window",
@@ -189,9 +189,9 @@ source_set("unit_tests") {
     sources += [ "speedreader_page_action_controller_unittest.cc" ]
     deps += [
       ":page_action",
-      "//brave/browser/speedreader",
-      "//brave/browser/ui/speedreader",
-      "//brave/components/speedreader/common",
+      "//crux/browser/speedreader",
+      "//crux/browser/ui/speedreader",
+      "//crux/components/speedreader/common",
       "//chrome/browser/ui/page_action",
       "//chrome/browser/ui/page_action:test_support",
       "//components/prefs",
@@ -207,11 +207,11 @@ source_set("unit_tests") {
     sources += [ "partitioned_storage_page_action_controller_unittest.cc" ]
     deps += [
       ":page_action",
-      "//brave/browser/containers",
-      "//brave/components/containers/content/browser",
-      "//brave/components/containers/core/browser",
-      "//brave/components/containers/core/browser:test_support",
-      "//brave/components/containers/core/common:features",
+      "//crux/browser/containers",
+      "//crux/components/containers/content/browser",
+      "//crux/components/containers/core/browser",
+      "//crux/components/containers/core/browser:test_support",
+      "//crux/components/containers/core/common:features",
       "//chrome/browser/prefs",
       "//chrome/browser/profiles",
       "//chrome/browser/ui/page_action",
@@ -229,9 +229,9 @@ source_set("unit_tests") {
     sources += [ "psst_action_controller_unittest.cc" ]
     deps += [
       ":page_action",
-      "//brave/app:brave_generated_resources_grit_grit",
-      "//brave/app:command_ids",
-      "//brave/components/psst/core/common",
+      "//crux/app:crux_generated_resources_grit_grit",
+      "//crux/app:command_ids",
+      "//crux/components/psst/core/common",
       "//chrome/browser/ui/page_action",
       "//chrome/browser/ui/page_action:test_support",
       "//components/tabs:test_support",
@@ -248,11 +248,11 @@ source_set("unit_tests") {
     }
   }
 
-  if (enable_brave_wayback_machine) {
+  if (enable_crux_wayback_machine) {
     sources += [ "wayback_machine_page_action_controller_unittest.cc" ]
     deps += [
       ":page_action",
-      "//brave/components/brave_wayback_machine",
+      "//crux/components/crux_wayback_machine",
       "//chrome/browser/ui/page_action",
       "//chrome/browser/ui/page_action:test_support",
       "//components/prefs",
@@ -265,12 +265,12 @@ source_set("unit_tests") {
   if (enable_playlist_webui) {
     sources += [ "playlist_page_action_controller_unittest.cc" ]
     deps += [
-      # PlaylistPageActionController itself lives in //brave/browser/ui; see
+      # PlaylistPageActionController itself lives in //crux/browser/ui; see
       # the comment on that dep in browser/ui/tabs/BUILD.gn.
-      "//brave/browser/playlist",
-      "//brave/browser/ui",
-      "//brave/components/playlist/content/browser",
-      "//brave/components/playlist/core/common",
+      "//crux/browser/playlist",
+      "//crux/browser/ui",
+      "//crux/components/playlist/content/browser",
+      "//crux/components/playlist/core/common",
       "//chrome/browser/prefs",
       "//chrome/browser/ui/page_action",
       "//chrome/browser/ui/page_action:test_support",
@@ -287,8 +287,8 @@ source_set("unit_tests") {
     sources += [ "onion_location_page_action_controller_unittest.cc" ]
     deps += [
       ":page_action",
-      "//brave/browser/tor",
-      "//brave/components/tor",
+      "//crux/browser/tor",
+      "//crux/components/tor",
       "//chrome/browser/ui/page_action",
       "//chrome/browser/ui/page_action:test_support",
       "//components/policy/core/common:common_constants",
@@ -301,15 +301,15 @@ source_set("unit_tests") {
     ]
   }
 
-  if (enable_brave_news) {
-    sources += [ "brave_news_page_action_controller_unittest.cc" ]
+  if (enable_crux_news) {
+    sources += [ "crux_news_page_action_controller_unittest.cc" ]
     deps += [
-      "//brave/browser/brave_news",
-      "//brave/browser/brave_news:impl",
-      "//brave/browser/brave_news:tab_helper",
-      "//brave/browser/ui",
-      "//brave/components/brave_news/common",
-      "//brave/components/brave_news/common:mojom",
+      "//crux/browser/crux_news",
+      "//crux/browser/crux_news:impl",
+      "//crux/browser/crux_news:tab_helper",
+      "//crux/browser/ui",
+      "//crux/components/crux_news/common",
+      "//crux/components/crux_news/common:mojom",
       "//chrome/browser/ui:test_support",
       "//chrome/browser/ui/page_action",
       "//chrome/browser/ui/page_action:test_support",

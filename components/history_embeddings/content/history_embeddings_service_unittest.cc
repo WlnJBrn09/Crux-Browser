@@ -8,7 +8,7 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#include "brave/components/history_embeddings/content/history_embeddings_service.h"
+#include "crux/components/history_embeddings/content/history_embeddings_service.h"
 
 #include <memory>
 #include <optional>
@@ -26,8 +26,8 @@
 #include "base/test/test_future.h"
 #include "base/time/time.h"
 #include "base/token.h"
-#include "brave/components/history_embeddings/core/history_embeddings_features.h"
-#include "brave/components/history_embeddings/core/vector_database.h"
+#include "crux/components/history_embeddings/core/history_embeddings_features.h"
+#include "crux/components/history_embeddings/core/vector_database.h"
 #include "components/history/core/browser/history_backend.h"
 #include "components/history/core/browser/history_db_task.h"
 #include "components/history/core/browser/history_service.h"

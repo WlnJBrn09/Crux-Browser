@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_VIEWS_TOOLBAR_SPLIT_TABS_BUTTON_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_VIEWS_TOOLBAR_SPLIT_TABS_BUTTON_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_VIEWS_TOOLBAR_SPLIT_TABS_BUTTON_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_VIEWS_TOOLBAR_SPLIT_TABS_BUTTON_H_
 
 class SplitTabsToolbarButton;
 
-using BraveSplitTabsToolbarButton = SplitTabsToolbarButton;
+using CruxSplitTabsToolbarButton = SplitTabsToolbarButton;
 
 #define GetIconsForTesting(...)       \
   GetIconsForTesting(__VA_ARGS__);    \
-  friend BraveSplitTabsToolbarButton; \
-  FRIEND_TEST_ALL_PREFIXES(BraveToolbarViewTest, SplitTabsToolbarButtonTest)
+  friend CruxSplitTabsToolbarButton; \
+  FRIEND_TEST_ALL_PREFIXES(CruxToolbarViewTest, SplitTabsToolbarButtonTest)
 
 #define SplitTabsToolbarButton SplitTabsToolbarButton_ChromiumImpl
 
@@ -31,4 +31,4 @@ class SplitTabsToolbarButton : public SplitTabsToolbarButton_ChromiumImpl {
   ~SplitTabsToolbarButton() override;
 };
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_VIEWS_TOOLBAR_SPLIT_TABS_BUTTON_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_VIEWS_TOOLBAR_SPLIT_TABS_BUTTON_H_

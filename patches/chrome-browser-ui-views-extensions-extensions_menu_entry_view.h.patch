@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/extensions/extensions_menu_entry_view.h b/chrome/browser/ui/views/extensions/extensions_menu_entry_view.h
-index 062b8a8a4d4532a675c04883067473b4702c5e54..2c5f5b34719cd7c09b1b8216c39cf53d15ee2b66 100644
+index 062b8a8a4d4532a675c04883067473b4702c5e54..79356dd41030b4fee66d63b14c4347e3618ff421 100644
 --- a/chrome/browser/ui/views/extensions/extensions_menu_entry_view.h
 +++ b/chrome/browser/ui/views/extensions/extensions_menu_entry_view.h
 @@ -56,7 +56,7 @@ class ExtensionsMenuEntryView
@@ -15,7 +15,7 @@ index 062b8a8a4d4532a675c04883067473b4702c5e54..2c5f5b34719cd7c09b1b8216c39cf53d
    }
  
   private:
-+  friend class BraveExtensionsMenuEntryView;
++  friend class CruxExtensionsMenuEntryView;
    // Sets ups the context menu button controllers. Must be called by the
    // constructor.
    void SetupContextMenuButton(ToolbarActionViewModel* view_model);

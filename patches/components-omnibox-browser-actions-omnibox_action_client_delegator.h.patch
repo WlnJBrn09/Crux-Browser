@@ -1,19 +1,17 @@
 diff --git a/components/omnibox/browser/actions/omnibox_action_client_delegator.h b/components/omnibox/browser/actions/omnibox_action_client_delegator.h
-index bcbbff3b3e1cfb87c25a0047c196d4784ca9d2ab..8ca68b20140cf451072c7f6d7e251eb5c56c1407 100644
+index bcbbff3b3e1cfb87c25a0047c196d4784ca9d2ab..77917333634cfe5f5644e6241638cbb6269474e2 100644
 --- a/components/omnibox/browser/actions/omnibox_action_client_delegator.h
 +++ b/components/omnibox/browser/actions/omnibox_action_client_delegator.h
-@@ -8,10 +8,16 @@
- #include <string>
- 
+@@ -10,8 +10,14 @@
  #include "base/memory/raw_ptr.h"
-+#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-+#include "brave/components/commander/common/buildflags/buildflags.h"
  #include "components/omnibox/browser/actions/omnibox_action.h"
  #include "components/omnibox/browser/autocomplete_match_type.h"
++#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
++#include "crux/components/commander/common/buildflags/buildflags.h"
  #include "url/gurl.h"
  
 +#if BUILDFLAG(ENABLE_COMMANDER)
-+#include "brave/components/commander/browser/commander_frontend_delegate.h"
++#include "crux/components/commander/browser/commander_frontend_delegate.h"
 +#endif  // BUILDFLAG(ENABLE_COMMANDER)
 +
  // A delegator implementation of `OmniboxAction::Client` that forwards all calls

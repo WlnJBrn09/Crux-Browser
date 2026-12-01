@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_SERP_METRICS_TIME_PERIOD_STORAGE_SERP_METRICS_PREF_TIME_PERIOD_STORE_H_
-#define BRAVE_COMPONENTS_SERP_METRICS_TIME_PERIOD_STORAGE_SERP_METRICS_PREF_TIME_PERIOD_STORE_H_
+#ifndef CRUX_COMPONENTS_SERP_METRICS_TIME_PERIOD_STORAGE_SERP_METRICS_PREF_TIME_PERIOD_STORE_H_
+#define CRUX_COMPONENTS_SERP_METRICS_TIME_PERIOD_STORAGE_SERP_METRICS_PREF_TIME_PERIOD_STORE_H_
 
 #include <string>
 #include <string_view>
 
 #include "base/memory/raw_ptr.h"
-#include "brave/components/serp_metrics/time_period_storage/serp_metrics_time_period_store.h"
+#include "crux/components/serp_metrics/time_period_storage/serp_metrics_time_period_store.h"
 
 class PrefService;
 
@@ -47,4 +47,4 @@ class SerpMetricsPrefTimePeriodStore final : public SerpMetricsTimePeriodStore {
 
 }  // namespace serp_metrics
 
-#endif  // BRAVE_COMPONENTS_SERP_METRICS_TIME_PERIOD_STORAGE_SERP_METRICS_PREF_TIME_PERIOD_STORE_H_
+#endif  // CRUX_COMPONENTS_SERP_METRICS_TIME_PERIOD_STORAGE_SERP_METRICS_PREF_TIME_PERIOD_STORE_H_

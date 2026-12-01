@@ -1,5 +1,5 @@
 include_rules = [
-  "+brave/components/commands/browser",
-  "+brave/components/infobars/core",
-  "+brave/components/sidebar/common",
+  "+crux/components/commands/browser",
+  "+crux/components/infobars/core",
+  "+crux/components/sidebar/common",
 ]

@@ -5,16 +5,16 @@
 
 substitutions:
   - description: |-
-      Wire up Brave's widevine/lifetime/footnote/geolocation extras for the
+      Wire up Crux's widevine/lifetime/footnote/geolocation extras for the
       bubble's buttons.
     after_function_impl:
       function_name: PermissionPromptBubbleBaseView::CreatePermissionButtons
       code: |-
-        BrowserWindowInterface* const brave_browser = GetBrowser();
+        BrowserWindowInterface* const crux_browser = GetBrowser();
         AddAdditionalPermissionViewControlsIfNeeded(this, delegate_->Requests());
         auto* permission_lifetime_view =
             AddPermissionLifetimeComboboxIfNeeded(this, delegate_.get());
-        AddFootnoteViewIfNeeded(this, delegate_->Requests(), brave_browser);
+        AddFootnoteViewIfNeeded(this, delegate_->Requests(), crux_browser);
         if (permission_lifetime_view) {
           set_fixed_width(
               std::max(GetPreferredSize().width(),
@@ -22,7 +22,7 @@ substitutions:
               margins().width());
           set_should_ignore_snapping(true);
         }
-        AddGeolocationDescriptionIfNeeded(this, delegate_.get(), brave_browser);
+        AddGeolocationDescriptionIfNeeded(this, delegate_.get(), crux_browser);
 
   - description: |-
       Elevate the bubble's z-order sublevel once the widget is created.

@@ -37,7 +37,7 @@
 <translation id="2327492829706409234">App aanzetten</translation>
 <translation id="2350172092385603347">Lokalisatie gebruikt, maar er is geen 'default_locale' opgegeven in het manifest.</translation>
 <translation id="2576842806987913196">Er is al een CRX-bestand aanwezig met deze naam.</translation>
-<translation id="8808478386290700967">Brave Web Store</translation>
+<translation id="8808478386290700967">Crux Web Store</translation>
 <translation id="2678063897982469759">Opnieuw aanzetten</translation>
 <translation id="2743583586211388067">De toegang tot deze extensie is geblokkeerd op grond van het risicobeleid voor extensies van je organisatie.</translation>
 <translation id="2766161002040448006">Aan een ouder vragen</translation>
@@ -51,7 +51,7 @@
 <translation id="3144135466825225871">Vervangen van crx-bestand is mislukt. Controleer of het bestand wordt gebruikt.</translation>
 <translation id="3163201441334626963">Onbekend product <ph name="PRODUCT_ID"/> van leverancier <ph name="VENDOR_ID"/></translation>
 <translation id="3174723475300476613">De toegang tot deze extensie is geblokkeerd door je organisatie.</translation>
-<translation id="3242289508736283383">Een app met het manifestkenmerk 'kiosk_only' moet worden geïnstalleerd in de Brave OS-kioskmodus</translation>
+<translation id="3242289508736283383">Een app met het manifestkenmerk 'kiosk_only' moet worden geïnstalleerd in de Crux OS-kioskmodus</translation>
 <translation id="3364986687961713424">Van je beheerder: <ph name="ADMIN_MESSAGE"/></translation>
 <translation id="3393440416772303020"><ph name="PRODUCT_NAME"/> (serienummer <ph name="SERIAL_NUMBER"/>)</translation>
 <translation id="3466070586188012397"><ph name="PRODUCT_NAME"/> van leverancier <ph name="VENDOR_ID"/> (serienummer <ph name="SERIAL_NUMBER"/>)</translation>
@@ -75,7 +75,7 @@
 <translation id="471800408830181311">Uitvoer van persoonlijke sleutel is mislukt.</translation>
 <translation id="4697713332140986770">Kan pakket niet installeren, omdat het proces van een hulpprogramma is gecrasht. Start Crux opnieuw en probeer het nogmaals.</translation>
 <translation id="4988792151665380515">Exporteren van openbare sleutel is mislukt.</translation>
-<translation id="501057610015570208">Een app met het manifestkenmerk 'kiosk_only' moet worden geïnstalleerd in de Brave OS Flex-kioskmodus.</translation>
+<translation id="501057610015570208">Een app met het manifestkenmerk 'kiosk_only' moet worden geïnstalleerd in de Crux OS Flex-kioskmodus.</translation>
 <translation id="5026754133087629784">Webweergave: <ph name="WEBVIEW_TAG_NAME"/></translation>
 <translation id="5027562294707732951">Extensie toevoegen</translation>
 <translation id="5039804452771397117">Toestaan</translation>

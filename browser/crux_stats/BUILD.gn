@@ -1,0 +1,146 @@
+# Copyright (c) 2022 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at http://mozilla.org/MPL/2.0/. */
+
+import("//crux/browser/crux_stats/buildflags.gni")
+import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
+import("//build/buildflag_header.gni")
+
+buildflag_header("buildflags") {
+  header = "buildflags.h"
+  flags = [
+    "CRUX_USAGE_SERVER=\"$crux_stats_updater_url\"",
+    "ENABLE_CRUX_STATS_UPDATER=$enable_crux_stats_updater",
+  ]
+}
+
+source_set("first_run_util") {
+  sources = [
+    "//crux/browser/crux_stats/first_run_util.cc",
+    "//crux/browser/crux_stats/first_run_util.h",
+  ]
+
+  deps = [
+    "//base",
+    "//crux/components/constants",
+    "//chrome/browser/first_run",
+    "//components/prefs",
+  ]
+}
+
+source_set("crux_stats") {
+  sources = [
+    "//crux/browser/crux_stats/crux_stats_updater_params.cc",
+    "//crux/browser/crux_stats/crux_stats_updater_params.h",
+    "//crux/browser/crux_stats/features.cc",
+    "//crux/browser/crux_stats/features.h",
+    "//crux/browser/crux_stats/switches.h",
+  ]
+
+  public_deps = [
+    "//crux/browser/crux_stats:buildflags",
+    "//crux/browser/crux_stats:first_run_util",
+    "//crux/components/crux_stats/browser",
+  ]
+
+  deps = [
+    "//base",
+    "//crux/browser:browser_process",
+    "//crux/browser/misc_metrics",
+    "//crux/browser/serp_metrics",
+    "//crux/common",
+    "//crux/components/crux_origin",
+    "//crux/components/crux_policy:crux_policy_observer",
+    "//crux/components/crux_referrals/common",
+    "//crux/components/crux_wallet/common/buildflags",
+    "//crux/components/constants",
+    "//crux/components/misc_metrics",
+    "//crux/components/serp_metrics",
+    "//crux/components/serp_metrics:features",
+    "//crux/components/serp_metrics:prefs",
+    "//crux/components/version_info",
+    "//chrome/browser:browser_process",
+    "//chrome/browser/first_run",
+    "//chrome/browser/headless",
+    "//chrome/browser/profiles:profile",
+    "//chrome/browser/profiles:profile_manager",
+    "//chrome/browser/profiles:profile_util",
+    "//chrome/common",
+    "//components/prefs",
+    "//net",
+    "//services/network/public/cpp",
+  ]
+
+  if (enable_crux_stats_updater) {
+    sources += [
+      "//crux/browser/crux_stats/crux_stats_updater.cc",
+      "//crux/browser/crux_stats/crux_stats_updater.h",
+    ]
+    deps += [
+      "//crux/browser:crux_browser_features",
+      "//chrome/browser/net",
+    ]
+  }
+
+  if (enable_crux_wallet) {
+    deps += [
+      "//crux/components/crux_wallet/browser",
+      "//crux/components/crux_wallet/browser:pref_names",
+    ]
+  }
+}
+
+source_set("browser_tests") {
+  testonly = true
+
+  sources = []
+
+  if (enable_crux_stats_updater) {
+    sources +=
+        [ "//crux/browser/crux_stats/crux_stats_updater_browsertest.cc" ]
+  }
+
+  deps = [
+    "//crux/browser:browser_process",
+    "//crux/browser/crux_stats",
+    "//crux/components/crux_referrals/browser",
+    "//chrome/browser",
+    "//chrome/test:test_support",
+  ]
+
+  defines = [ "HAS_OUT_OF_PROC_TEST_RUNNER" ]
+}
+
+source_set("unit_tests") {
+  testonly = true
+
+  sources = [ "//crux/browser/crux_stats/first_run_util_unittest.cc" ]
+
+  if (enable_crux_stats_updater) {
+    sources += [ "//crux/browser/crux_stats/crux_stats_updater_unittest.cc" ]
+  }
+
+  deps = [
+    "//crux/browser/crux_stats",
+    "//crux/browser/serp_metrics",
+    "//crux/browser/serp_metrics:test_support",
+    "//crux/components/crux_referrals/browser",
+    "//crux/components/crux_stats/browser",
+    "//crux/components/crux_wallet/common/buildflags",
+    "//crux/components/misc_metrics",
+    "//crux/components/serp_metrics:prefs",
+    "//chrome/browser",
+    "//chrome/browser/prefs",
+    "//chrome/browser/profiles:profile_util",
+    "//chrome/test:test_support",
+    "//components/prefs",
+  ]
+
+  if (enable_crux_wallet) {
+    deps += [
+      "//crux/components/crux_wallet/browser",
+      "//crux/components/crux_wallet/browser:pref_names",
+    ]
+  }
+}

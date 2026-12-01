@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/dynamic/ntp_dynamic_new_tab_takeover_source.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/dynamic/ntp_dynamic_new_tab_takeover_source.h"
 
 #include <utility>
 
@@ -11,10 +11,10 @@
 #include "base/functional/bind.h"
 #include "base/memory/ref_counted_memory.h"
 #include "base/task/thread_pool.h"
-#include "brave/components/constants/webui_url_constants.h"
-#include "brave/components/ntp_background_images/browser/ntp_background_images_service.h"
-#include "brave/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/ntp_sponsored_content_data.h"
-#include "brave/components/ntp_background_images/browser/sponsored_content/ntp_sponsored_content_source_util.h"
+#include "crux/components/constants/webui_url_constants.h"
+#include "crux/components/ntp_background_images/browser/ntp_background_images_service.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/ntp_sponsored_content_data.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/ntp_sponsored_content_source_util.h"
 #include "content/public/browser/browser_thread.h"
 #include "net/base/mime_util.h"
 #include "third_party/abseil-cpp/absl/strings/str_format.h"
@@ -78,8 +78,8 @@ std::string NTPDynamicNewTabTakeoverSource::GetContentSecurityPolicy(
     network::mojom::CSPDirectiveName directive) {
   switch (directive) {
     case network::mojom::CSPDirectiveName::FrameAncestors:
-      return absl::StrFormat("frame-ancestors %s %s;", kBraveUINewTabURL,
-                             kBraveUINewTabTakeoverURL);
+      return absl::StrFormat("frame-ancestors %s %s;", kCruxUINewTabURL,
+                             kCruxUINewTabTakeoverURL);
     case network::mojom::CSPDirectiveName::Sandbox:
       return "sandbox allow-scripts;";
     case network::mojom::CSPDirectiveName::DefaultSrc:

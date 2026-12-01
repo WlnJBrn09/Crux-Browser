@@ -47,7 +47,7 @@ const config: StorybookConfig = {
       to: 'playlist/',
     },
     {
-      from: '../../browser/resources/brave_new_tab_page_refresh/stories/assets',
+      from: '../../browser/resources/crux_new_tab_page_refresh/stories/assets',
       to: 'ntp-assets/',
     },
   ],

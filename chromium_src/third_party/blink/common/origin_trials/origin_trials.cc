@@ -23,7 +23,7 @@ namespace blink::origin_trials {
 namespace {
 
 // When updating also update the array in the overload below.
-constexpr auto kBraveDisabledTrialNames =
+constexpr auto kCruxDisabledTrialNames =
     base::MakeFixedFlatSet<std::string_view>({
         "AISemanticEmbedderAPI",
         "DeviceAttributes",
@@ -37,7 +37,7 @@ constexpr auto kBraveDisabledTrialNames =
         "SubresourceWebBundles",
     });
 
-constexpr auto kBraveDisabledTrialFeatures =
+constexpr auto kCruxDisabledTrialFeatures =
     base::MakeFixedFlatSet<blink::mojom::OriginTrialFeature>({
         blink::mojom::OriginTrialFeature::kDigitalGoods,
         blink::mojom::OriginTrialFeature::kPrerender2CrossOriginIframes,
@@ -45,8 +45,8 @@ constexpr auto kBraveDisabledTrialFeatures =
 
 }  // namespace
 
-bool IsTrialDisabledInBrave(std::string_view trial_name) {
-  if (kBraveDisabledTrialNames.contains(trial_name)) {
+bool IsTrialDisabledInCrux(std::string_view trial_name) {
+  if (kCruxDisabledTrialNames.contains(trial_name)) {
     // Check if this is still a valid trial name in Chromium. If not, it needs
     // to be changed as in Chromium or removed.
     DCHECK(IsTrialValid_ChromiumImpl(trial_name));
@@ -56,13 +56,13 @@ bool IsTrialDisabledInBrave(std::string_view trial_name) {
   return false;
 }
 
-bool IsTrialDisabledInBrave(blink::mojom::OriginTrialFeature feature) {
+bool IsTrialDisabledInCrux(blink::mojom::OriginTrialFeature feature) {
   // When updating also update the array in the overload above.
-  return kBraveDisabledTrialFeatures.contains(feature);
+  return kCruxDisabledTrialFeatures.contains(feature);
 }
 
 bool IsTrialValid(std::string_view trial_name) {
-  if (IsTrialDisabledInBrave(trial_name))
+  if (IsTrialDisabledInCrux(trial_name))
     return false;
 
   return IsTrialValid_ChromiumImpl(trial_name);

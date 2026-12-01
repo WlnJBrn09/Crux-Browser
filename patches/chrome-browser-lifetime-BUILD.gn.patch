@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/lifetime/BUILD.gn b/chrome/browser/lifetime/BUILD.gn
-index 93b4af804a1aee6de04438e3d4c69924d99dcb08..03e2914f5349cecae651f59bf2b48e7bb018b421 100644
+index 93b4af804a1aee6de04438e3d4c69924d99dcb08..27fd5a22534f92cad326c5a4acab3bcbbec31950 100644
 --- a/chrome/browser/lifetime/BUILD.gn
 +++ b/chrome/browser/lifetime/BUILD.gn
 @@ -154,6 +154,7 @@ source_set("impl") {
    }
  
    if (!is_android) {
-+    import("//brave/chromium_src/chrome/browser/lifetime/sources.gni") deps += brave_chrome_browser_lifetime_impl_deps
++    import("//crux/chromium_src/chrome/browser/lifetime/sources.gni") deps += crux_chrome_browser_lifetime_impl_deps
      sources += [
        "application_lifetime_desktop.cc",
        "browser_close_manager.cc",

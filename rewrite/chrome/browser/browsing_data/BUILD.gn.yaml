@@ -9,4 +9,4 @@ substitutions:
       target: constants
       list_name: public_deps
       values:
-        - //brave/components/ai_chat/core/common/buildflags
+        - //crux/components/ai_chat/core/common/buildflags

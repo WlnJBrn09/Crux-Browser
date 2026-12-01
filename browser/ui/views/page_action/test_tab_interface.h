@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_PAGE_ACTION_TEST_TAB_INTERFACE_H_
-#define BRAVE_BROWSER_UI_VIEWS_PAGE_ACTION_TEST_TAB_INTERFACE_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_PAGE_ACTION_TEST_TAB_INTERFACE_H_
+#define CRUX_BROWSER_UI_VIEWS_PAGE_ACTION_TEST_TAB_INTERFACE_H_
 
 #include <memory>
 #include <vector>
@@ -64,4 +64,4 @@ class TestTabInterface : public FakeTabInterface {
 
 }  // namespace page_actions
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_PAGE_ACTION_TEST_TAB_INTERFACE_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_PAGE_ACTION_TEST_TAB_INTERFACE_H_

@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/debounce/core/browser/debounce_rule.h"
+#include "crux/components/debounce/core/browser/debounce_rule.h"
 
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/testing_pref_service.h"
@@ -120,7 +120,7 @@ TEST(DebounceRuleUnitTest, ParamCapturesMoreThanOneString) {
           ],
           "exclude": [],
           "action": "regex-path",
-          "param": "(brave).(com)"
+          "param": "(crux).(com)"
       }]
       )json";
 
@@ -277,7 +277,7 @@ TEST(DebounceRuleUnitTest, IncorrectPrependScheme) {
 
 TEST(DebounceRuleUnitTest, PrefToggle) {
   TestingPrefServiceSimple prefs;
-  prefs.registry()->RegisterBooleanPref("brave.de_amp.enabled", false);
+  prefs.registry()->RegisterBooleanPref("crux.de_amp.enabled", false);
   const std::string contents = R"json(
       [{
           "include": [
@@ -286,7 +286,7 @@ TEST(DebounceRuleUnitTest, PrefToggle) {
           "exclude": [
           ],
           "action": "regex-path",
-          "pref": "brave.de_amp.enabled",
+          "pref": "crux.de_amp.enabled",
           "param": "^/(.*)$"
       }]
       )json";
@@ -296,7 +296,7 @@ TEST(DebounceRuleUnitTest, PrefToggle) {
     CheckApplyResult(rule.get(), GURL("https://test.com/brave.com"), "", &prefs,
                      true);
   }
-  prefs.SetBoolean("brave.de_amp.enabled", true);
+  prefs.SetBoolean("crux.de_amp.enabled", true);
 
   for (const std::unique_ptr<DebounceRule>& rule : rules) {
     CheckApplyResult(rule.get(), GURL("https://test.com/http://brave.com"),
@@ -313,7 +313,7 @@ TEST(DebounceRuleUnitTest, PrefDoesNotExist) {
           "exclude": [
           ],
           "action": "regex-path",
-          "pref": "brave.de_amp.enabled",
+          "pref": "crux.de_amp.enabled",
           "param": "^/(.*)$"
       }]
       )json";
@@ -326,7 +326,7 @@ TEST(DebounceRuleUnitTest, PrefDoesNotExist) {
 
 TEST(DebounceRuleUnitTest, ArbitrarySubdomainInInclude) {
   TestingPrefServiceSimple prefs;
-  prefs.registry()->RegisterBooleanPref("brave.de_amp.enabled", true);
+  prefs.registry()->RegisterBooleanPref("crux.de_amp.enabled", true);
 
   const std::string contents = R"json(
       [{
@@ -337,7 +337,7 @@ TEST(DebounceRuleUnitTest, ArbitrarySubdomainInInclude) {
           ],
           "action": "regex-path",
           "prepend_scheme": "https",
-          "pref": "brave.de_amp.enabled",
+          "pref": "crux.de_amp.enabled",
           "param": "^/c/s/(.*)$"
       }]
       )json";

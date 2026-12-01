@@ -6,7 +6,7 @@
 import * as React from 'react'
 import { render, act, waitFor } from '@testing-library/react'
 import * as Mojom from '../../../common/mojom'
-import { BRAVE_SUMMARY_MODEL_KEY } from '../../../common/constants'
+import { CRUX_SUMMARY_MODEL_KEY } from '../../../common/constants'
 import ContextActionsAssistant from '.'
 import MockContext from '../../mock_untrusted_conversation_context'
 import '@testing-library/jest-dom'
@@ -33,8 +33,8 @@ const mockModels: Mojom.Model[] = [
     },
   },
   {
-    key: BRAVE_SUMMARY_MODEL_KEY,
-    displayName: 'Brave Summary',
+    key: CRUX_SUMMARY_MODEL_KEY,
+    displayName: 'Crux Summary',
     visionSupport: false,
     supportsTools: false,
     supportedCapabilities: [],
@@ -42,8 +42,8 @@ const mockModels: Mojom.Model[] = [
     isNearModel: false,
     options: {
       leoModelOptions: {
-        name: 'brave-summary',
-        displayMaker: 'Brave',
+        name: 'crux-summary',
+        displayMaker: 'Crux',
         category: Mojom.ModelCategory.SUMMARY,
         access: Mojom.ModelAccess.BASIC_AND_PREMIUM,
         maxAssociatedContentLength: 180000,
@@ -91,7 +91,7 @@ const humanSummarizeTurn: Mojom.ConversationTurn = {
   events: [],
   createdTime: { internalValue: BigInt(0) },
   edits: [],
-  fromBraveSearchSERP: false,
+  fromCruxSearchSERP: false,
   uploadedFiles: [],
   uuid: 'human-uuid',
   prompt: undefined,
@@ -108,7 +108,7 @@ const assistantSummaryTurn: Mojom.ConversationTurn = {
   events: [],
   createdTime: { internalValue: BigInt(1) },
   edits: [],
-  fromBraveSearchSERP: false,
+  fromCruxSearchSERP: false,
   uploadedFiles: [],
   uuid: 'turn-uuid',
   prompt: undefined,
@@ -159,7 +159,7 @@ describe('ContextActionsAssistant', () => {
     await clickRegenerateAnchor(anchorButton)
     await getOpenMenu()
 
-    const summaryOption = renderResult.queryByTestId(BRAVE_SUMMARY_MODEL_KEY)
+    const summaryOption = renderResult.queryByTestId(CRUX_SUMMARY_MODEL_KEY)
     expect(summaryOption).toBeNull()
   })
 
@@ -170,6 +170,6 @@ describe('ContextActionsAssistant', () => {
     await clickRegenerateAnchor(anchorButton)
     await getOpenMenu()
 
-    await renderResult.findByTestId(BRAVE_SUMMARY_MODEL_KEY)
+    await renderResult.findByTestId(CRUX_SUMMARY_MODEL_KEY)
   })
 })

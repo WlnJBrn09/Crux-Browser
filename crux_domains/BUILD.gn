@@ -1,0 +1,69 @@
+# Copyright (c) 2023 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//build/buildflag_header.gni")
+import("buildflags.gni")
+
+source_set("crux_domains") {
+  sources = [
+    "service_domains.cc",
+    "service_domains.h",
+  ]
+
+  deps = [
+    ":buildflags",
+    "//base",
+  ]
+
+  if (is_android) {
+    sources += [ "android/crux_domains_utils_android.cc" ]
+    deps += [ "//crux/crux_domains/android:jni_headers" ]
+  }
+}
+
+source_set("urls") {
+  sources = [
+    "urls.cc",
+    "urls.h",
+  ]
+
+  deps = [
+    ":crux_domains",
+    "//base",
+    "//url",
+  ]
+}
+
+buildflag_header("buildflags") {
+  header = "buildflags.h"
+  flags = [
+    "CRUX_SERVICES_PRODUCTION_DOMAIN=\"$crux_services_production_domain\"",
+    "CRUX_SERVICES_STAGING_DOMAIN=\"$crux_services_staging_domain\"",
+    "CRUX_SERVICES_DEV_DOMAIN=\"$crux_services_dev_domain\"",
+  ]
+
+  # Consumers should use the crux_domains helper functions.
+  visibility = [ ":*" ]
+}
+
+source_set("unit_tests") {
+  testonly = true
+
+  sources = [
+    "service_domains_unittest.cc",
+    "urls_unittest.cc",
+  ]
+
+  deps = [
+    ":crux_domains",
+    ":buildflags",
+    ":urls",
+    "//base",
+    "//base/test:test_support",
+    "//testing/gmock",
+    "//testing/gtest",
+    "//url",
+  ]
+}

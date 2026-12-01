@@ -3,8 +3,8 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/ai_chat/core/common/buildflags/buildflags.gni")
-import("//brave/components/local_ai/buildflags/buildflags.gni")
+import("//crux/components/ai_chat/core/common/buildflags/buildflags.gni")
+import("//crux/components/local_ai/buildflags/buildflags.gni")
 
 assert(enable_local_ai)
 
@@ -15,8 +15,8 @@ source_set("utils") {
 
   deps = [
     "//base",
-    "//brave/components/history_embeddings/core",
-    "//brave/components/local_ai/core",
+    "//crux/components/history_embeddings/core",
+    "//crux/components/local_ai/core",
     "//chrome/browser:browser_process",
     "//chrome/browser/profiles:profile",
     "//components/prefs",
@@ -25,13 +25,13 @@ source_set("utils") {
 
 # Holds the setting the embedding services were built with, so the Semantic
 # history search toggle can prompt for a relaunch once it diverges, and owns the
-# BraveHistoryEmbeddingsEnabledAtStartup() hook the chromium_src overrides
+# CruxHistoryEmbeddingsEnabledAtStartup() hook the chromium_src overrides
 # forward declare. Separate from ":history_embeddings" because
 # //chrome/browser/passage_embeddings reads it, and that is what
 # ":history_embeddings" is built on top of.
 source_set("status") {
-  public = [ "brave_history_embeddings_status.h" ]
-  sources = [ "brave_history_embeddings_status.cc" ]
+  public = [ "crux_history_embeddings_status.h" ]
+  sources = [ "crux_history_embeddings_status.cc" ]
 
   public_deps = [
     "//base",
@@ -40,14 +40,14 @@ source_set("status") {
 
   deps = [
     ":utils",
-    "//brave/components/ai_chat/core/common/buildflags",
-    "//brave/components/local_ai/core",
+    "//crux/components/ai_chat/core/common/buildflags",
+    "//crux/components/local_ai/core",
     "//chrome/browser:browser_process",
     "//chrome/browser/profiles:profile",
   ]
 
   if (enable_ai_chat) {
-    deps += [ "//brave/components/ai_chat/core/common" ]
+    deps += [ "//crux/components/ai_chat/core/common" ]
   }
 }
 
@@ -74,7 +74,7 @@ source_set("service") {
 
   deps = [
     ":status",
-    "//brave/components/history_embeddings/content",
+    "//crux/components/history_embeddings/content",
     "//chrome/browser:browser_process",
     "//chrome/browser/app_mode",
     "//chrome/browser/history",
@@ -102,8 +102,8 @@ source_set("open_tab_search") {
   ]
 
   deps = [
-    "//brave/components/history_embeddings/content",
-    "//brave/components/history_embeddings/core",
+    "//crux/components/history_embeddings/content",
+    "//crux/components/history_embeddings/core",
     "//chrome/browser/profiles",
     "//chrome/browser/ui/browser_window",
     "//chrome/browser/ui/tabs:tab_strip",
@@ -117,8 +117,8 @@ source_set("open_tab_search") {
 source_set("unit_tests") {
   testonly = true
   sources = [
-    "brave_history_embeddings_status_unittest.cc",
-    "brave_passage_embeddings_service_controller_unittest.cc",
+    "crux_history_embeddings_status_unittest.cc",
+    "crux_passage_embeddings_service_controller_unittest.cc",
   ]
 
   deps = [
@@ -126,9 +126,9 @@ source_set("unit_tests") {
     ":status",
     "//base",
     "//base/test:test_support",
-    "//brave/components/ai_chat/core/common/buildflags",
-    "//brave/components/history_embeddings/core",
-    "//brave/components/local_ai/core",
+    "//crux/components/ai_chat/core/common/buildflags",
+    "//crux/components/history_embeddings/core",
+    "//crux/components/local_ai/core",
     "//chrome/browser/prefs",
     "//chrome/test:test_support",
     "//chrome/test/base:testing_browser_process",
@@ -142,14 +142,14 @@ source_set("unit_tests") {
   ]
 
   if (enable_ai_chat) {
-    deps += [ "//brave/components/ai_chat/core/common" ]
+    deps += [ "//crux/components/ai_chat/core/common" ]
   }
 }
 
 source_set("browser_tests") {
   testonly = true
   sources = [
-    "brave_history_ui_embeddings_browsertest.cc",
+    "crux_history_ui_embeddings_browsertest.cc",
     "history_embeddings_database_browsertest.cc",
     "history_embeddings_omnibox_browsertest.cc",
     "history_embeddings_service_factory_browsertest.cc",
@@ -163,10 +163,10 @@ source_set("browser_tests") {
     ":service",
     "//base",
     "//base/test:test_support",
-    "//brave/components/constants",
-    "//brave/components/history_embeddings:test_support",
-    "//brave/components/history_embeddings/core",
-    "//brave/components/local_ai/core",
+    "//crux/components/constants",
+    "//crux/components/history_embeddings:test_support",
+    "//crux/components/history_embeddings/core",
+    "//crux/components/local_ai/core",
     "//chrome/browser/autocomplete",
     "//chrome/browser/history",
     "//chrome/browser/profiles",
@@ -192,8 +192,8 @@ source_set("browser_tests") {
 }
 
 source_set("history_embeddings") {
-  public = [ "brave_passage_embeddings_service_controller.h" ]
-  sources = [ "brave_passage_embeddings_service_controller.cc" ]
+  public = [ "crux_passage_embeddings_service_controller.h" ]
+  sources = [ "crux_passage_embeddings_service_controller.cc" ]
 
   public_deps = [
     "//base",
@@ -204,7 +204,7 @@ source_set("history_embeddings") {
   ]
 
   deps = [
-    "//brave/components/local_ai/core",
+    "//crux/components/local_ai/core",
     "//components/optimization_guide/core",
     "//components/optimization_guide/proto:optimization_guide_proto",
     "//content/public/browser",

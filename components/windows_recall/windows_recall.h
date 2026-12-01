@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_WINDOWS_RECALL_WINDOWS_RECALL_H_
-#define BRAVE_COMPONENTS_WINDOWS_RECALL_WINDOWS_RECALL_H_
+#ifndef CRUX_COMPONENTS_WINDOWS_RECALL_WINDOWS_RECALL_H_
+#define CRUX_COMPONENTS_WINDOWS_RECALL_WINDOWS_RECALL_H_
 
 #include "base/memory/raw_ptr.h"
 
@@ -15,7 +15,7 @@ namespace windows_recall {
 
 namespace prefs {
 inline constexpr char kWindowsRecallDisabled[] =
-    "brave.windows_recall_disabled";
+    "crux.windows_recall_disabled";
 }
 
 void RegisterLocalStatePrefs(PrefRegistrySimple* registry);
@@ -46,4 +46,4 @@ class ScopedWindowsRecallDisabledOverride {
 
 }  // namespace windows_recall
 
-#endif  // BRAVE_COMPONENTS_WINDOWS_RECALL_WINDOWS_RECALL_H_
+#endif  // CRUX_COMPONENTS_WINDOWS_RECALL_WINDOWS_RECALL_H_

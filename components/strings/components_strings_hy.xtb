@@ -260,7 +260,7 @@
 <translation id="1422930527989633628">Կարող է հայցել մոտակա Bluetooth սարքերը հայտնաբերելու թույլտվություն</translation>
 <translation id="142559998533702194">Վերբեռնումը չհաջողվեց</translation>
 <translation id="1426410128494586442">Այո</translation>
-<translation id="1899961398372446111">Brave դիտարկիչը փորձում է զգայուն տեղեկություններ ցուցադրել</translation>
+<translation id="1899961398372446111">Crux դիտարկիչը փորձում է զգայուն տեղեկություններ ցուցադրել</translation>
 <translation id="1428146450423315676">Շեղջիչ 7</translation>
 <translation id="142858679511221695">Ամպի օգտատեր</translation>
 <translation id="1429080515485835353">Ինքնակպչուն թաղանթ</translation>
@@ -368,7 +368,7 @@
 <translation id="1611854593425834707">Փակել սարքերի ցանկը</translation>
 <translation id="1615178538289490617">Չեղարկել <ph name="PORT_NAME"/> միացքի հասանելիությունը</translation>
 <translation id="1615402009686901181">Ըստ ադմինիստրատորի սահմանած կանոնի՝ էկրանի տեսագրման հնարավորությունն անջատվում է, երբ գաղտնի բովանդակություն է տեսանելի</translation>
-<translation id="5716510827141729993">Հարցրեք Brave Որոնմանը այս էջի մասին</translation>
+<translation id="3898332460588192060">Հարցրեք Crux Որոնմանը այս էջի մասին</translation>
 <translation id="1619007254056372606">Կառավարել սարքում կայքերի տվյալները</translation>
 <translation id="1619648179761984213"><ph name="USER_DISPLAY_NAME"/> օգտատերը ներդիր է հեռացրել</translation>
 <translation id="1620510694547887537">Տեսախցիկ</translation>
@@ -484,7 +484,7 @@
 <translation id="180757923930449935">(64 բիթանոց էմուլացված տարբերակ)</translation>
 <translation id="180991881384371158">CVC կոդը նշված է քարտի դարձերեսին։ Այն եռանիշ թիվ է և գտնվում է ստորագրության դաշտի վերևի աջ կողմում (վերջին երեք թվանշանները)։</translation>
 <translation id="1810391395243432441">Պաշտպանեք գաղտնաբառերը էկրանի կողպման միջոցով</translation>
-<translation id="7568195494933907255">Պահեք ձեր քարտի տվյալներն ու վճարեք ավելի արագ։ Քարտերի տվյալները պահվում են ձեր սարքի Brave դիտարկիչում։</translation>
+<translation id="7568195494933907255">Պահեք ձեր քարտի տվյալներն ու վճարեք ավելի արագ։ Քարտերի տվյալները պահվում են ձեր սարքի Crux դիտարկիչում։</translation>
 <translation id="1812527064848182527">հորիզոնական</translation>
 <translation id="18139523105317219">EDI կողմի անունը</translation>
 <translation id="1816436748874040213">Կարող է խնդրել ոլորումով փոխել մասշտաբը</translation>
@@ -577,7 +577,7 @@
 <translation id="1978555033938440688">Ներկառուցված ծրագրի տարբերակը</translation>
 <translation id="1979156660928743046">Մուլտիմեդիա տվյալներ</translation>
 <translation id="1980625250417123895">Գեներացրու գաղափարներ</translation>
-<translation id="8152900367508796729">Ձեր որոնումները, լավագույն համընկնումները և դրանց էջերի բովանդակությունը ուղարկված են Brave-ին: Այն չի օգտագործվի մասնագետների կողմից՝ ԱԲ-ն բարելավելու համար: Ձեր կազմակերպությունը ցանկացած ժամանակ կարող է փոխել այս կարգավորումները։</translation>
+<translation id="8152900367508796729">Ձեր որոնումները, լավագույն համընկնումները և դրանց էջերի բովանդակությունը ուղարկված են Crux-ին: Այն չի օգտագործվի մասնագետների կողմից՝ ԱԲ-ն բարելավելու համար: Ձեր կազմակերպությունը ցանկացած ժամանակ կարող է փոխել այս կարգավորումները։</translation>
 <translation id="1988881251331415125">Եթե տառասխալ չկա, <ph name="BEGIN_LINK"/>գործարկեք կապի դիագնոստիկան<ph name="END_LINK"/>։</translation>
 <translation id="1991370806334788445">Փորձեք թույլատրել երրորդ կողմի քուքիները։ Դիտարկման պաշտպանությունը կթուլանա, սակայն կայքի գործառույթները, ամենայն հավանականությամբ, պատշաճ կերպով կաշխատեն։</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -906,7 +906,7 @@
 <translation id="251033673027346551">Այցելեք Google Wallet՝ <ph name="BEGIN_LINK"/>տվյալների և գաղտնիության կարգավորումները<ph name="END_LINK"/> կառավարելու համար։</translation>
 <translation id="2512101340618156538">Արգելված է (կանխադրված)</translation>
 <translation id="4242019586733557890">«Դարձնել Crux-ը կանխադրված դիտարկիչ» կոճակ։ Սեղմեք Enter՝ iOS-ի կարգավորումներում Crux-ը համակարգի կանխադրված դիտարկիչը դարձնելու համար։</translation>
-<translation id="4720335700993112610">Ձեր Brave հաշվում կարող են լինել այցելությունների պատմության այլ ձևեր ևս, օրինակ՝ ավտոմատ դիտարկման այցելությունները <ph name="BEGIN_LINK_GAA"/>Gemini հավելվածների օգտագործման պատմության<ph name="END_LINK_GAA"/> մեջ։ Դրանք կգտնեք <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> էջում։</translation>
+<translation id="4720335700993112610">Ձեր Crux հաշվում կարող են լինել այցելությունների պատմության այլ ձևեր ևս, օրինակ՝ ավտոմատ դիտարկման այցելությունները <ph name="BEGIN_LINK_GAA"/>Gemini հավելվածների օգտագործման պատմության<ph name="END_LINK_GAA"/> մեջ։ Դրանք կգտնեք <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> էջում։</translation>
 <translation id="2515629240566999685">Ստուգել ազդանշանը ձեր տարածքում</translation>
 <translation id="2518584823165598232">Այս քարտն անհասանելի է։ Դիմեք ձեր քարտի մատակարարին։</translation>
 <translation id="2521385132275182522">Ամրակ ներքևի աջ կողմում</translation>
@@ -976,7 +976,7 @@
 <translation id="2625385379895617796">Ձեր ժամացույցը առաջ է ընկել</translation>
 <translation id="262745152991669301">Կարող է հայցել USB սարքերին միանալու թույլտվություն</translation>
 <translation id="2627847595568876492">Տեքստի արտահանում PDF-ից...</translation>
-<translation id="6484547507342500969">Մենք չկարողացանք ստուգել <ph name="DOMAIN"/> սերվերի իսկությունը, քանի որ Brave դիտարկիչը կամ վեբ թրաֆիկի գաղտնագրման համակարգը անվտանգության տրամադրված վկայականն անվստահելի է համարում։ Հնարավոր է՝ սերվերը սխալ է կարգավորված, կամ ինչ-որ մեկը փորձում է հափշտակել ձեր տվյալները։</translation>
+<translation id="6484547507342500969">Մենք չկարողացանք ստուգել <ph name="DOMAIN"/> սերվերի իսկությունը, քանի որ Crux դիտարկիչը կամ վեբ թրաֆիկի գաղտնագրման համակարգը անվտանգության տրամադրված վկայականն անվստահելի է համարում։ Հնարավոր է՝ սերվերը սխալ է կարգավորված, կամ ինչ-որ մեկը փորձում է հափշտակել ձեր տվյալները։</translation>
 <translation id="2628224721443278970">Մուտք գործել Microsoft OneDrive</translation>
 <translation id="2631059741268498165">Ձեր ադմինիստրատորը տեղորոշել է այս սարքը անջատված ժամանակ։ Այն նորից միացված է և պատրաստ է օգտագործման։</translation>
 <translation id="2634124572758952069">Չհաջողվեց գտնել <ph name="HOST_NAME"/> տիրույթի սերվերի IP հասցեն։</translation>
@@ -1186,7 +1186,7 @@
 <translation id="3030331669969285614">Այս դրոշակները կանխում են կամ չեղարկում են վտանգավոր փոփոխությունները և հասանելի կլինեն միայն սահմանափակ ժամանակով։</translation>
 <translation id="1164711204843767765">Երբ ձեր տան հասցեն նշված է, Crux-ի ծառայություններից օգտվելն ավելի հեշտ է․ դուք ստանում եք ավելի ճշգրիտ երթուղիներ Crux Քարտեզներում, որոնման ավելի համապատասխան արդյունքներ և այլն։ Դուք կարող եք փոփոխել կամ ջնջել ձեր հասցեն <ph name="BEGIN_LINK"/><ph name="ACCOUNT"/> Crux հաշվում<ph name="END_LINK"/>։</translation>
 <translation id="3033777742142108756">Շարժման և լուսավորության սենսորները ներկայումս թույլատրված են</translation>
-<translation id="853276203654056047">Crux Որոնումը Crux-ում</translation>
+<translation id="232214647395863915">Crux Որոնումը Crux-ում</translation>
 <translation id="3034526003882782781">Ոլորումով մասշտաբի փոփոխում թույլատրվում է</translation>
 <translation id="3037177537145227281">Դուք հետևում եք այս ապրանքի գնին</translation>
 <translation id="3037605927509011580">Վա՛յ</translation>
@@ -1317,7 +1317,7 @@
 <translation id="323585066388831737">Բաց կարմիր</translation>
 <translation id="3235902901585019063">Տեղական ֆայլերը կջնջվեն հետևյալ ամսաթվին՝ <ph name="DATE_TIME"/>։ Համոզվեք, որ ցանկացած կարևոր բիզնես կամ անձնական տվյալներ պահվում են դրսում։</translation>
 <translation id="3236212803136366317">Քարտի առավելություններ</translation>
-<translation id="3237427677128462778">Չհաջողվեց պահել ուղեքարտը Brave Wallet-ում</translation>
+<translation id="3237427677128462778">Չհաջողվեց պահել ուղեքարտը Crux Wallet-ում</translation>
 <translation id="2977472760057091832">Բացել հղումը ինկոգնիտո պատուհանում</translation>
 <translation id="3240683217920639535"><ph name="MANAGE_CHROME_THEMES_FOCUSED_FRIENDLY_MATCH_TEXT"/>։ Դիտարկիչի տեսքը կարգավորելու համար սեղմեք Tab, ապա՝ Enter։</translation>
 <translation id="3243131902823383230"><ph name="MANUFACTURER"/> նոթբուք</translation>
@@ -1439,7 +1439,7 @@
 <translation id="3461824795358126837">Գունանշիչ</translation>
 <translation id="3462200631372590220">Թաքցնել մանրամասները</translation>
 <translation id="4022994569606205921"><ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, սեղմեք Enter՝ Crux-ին այս էջի մասին հարցնելու համար</translation>
-<translation id="3465972433695735758">Այս PDF ֆայլը հնարավոր չէ բացել։ Տեքստն արտահանվել է Brave AI-ի միջոցով։</translation>
+<translation id="3465972433695735758">Այս PDF ֆայլը հնարավոր չէ բացել։ Տեքստն արտահանվել է Crux AI-ի միջոցով։</translation>
 <translation id="3468054117417088249">Բացված է <ph name="TAB_SWITCH_SUFFIX"/> ներդիրը։ Այս ներդիրին անցնելու համար սեղմեք «Tab», ապա՝ «Enter»։</translation>
 <translation id="710569555563138608"><ph name="CLOSE_INCOGNITO_WINDOWS_FOCUSED_FRIENDLY_MATCH_TEXT"/>։ Ընթացիկ բացված բոլոր ինկոգնիտո պատուհանները փակելու համար սեղմեք Tab, ապա՝ Enter։</translation>
 <translation id="3472469028191701821">Բացվում է նոր ներդիրում</translation>
@@ -1520,7 +1520,7 @@
 <translation id="3586931643579894722">Թաքցնել մանրամասները</translation>
 <translation id="3587725436724465984">Այս կայքը (<ph name="BEGIN_BOLD"/><ph name="DOMAIN"/><ph name="END_BOLD"/>) ձեր կազմակերպության կողմից ճանաչվել է որպես կայք, որը հավանաբար խախտում է կանոնները։ <ph name="BEGIN_LEARN_MORE_LINK"/>Իմանալ ավելին այս նախազգուշացման մասին<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="3587738293690942763">Միջին</translation>
-<translation id="3589519427766620380">Հարցրեք Brave Տեսապակուն այս էջի մասին</translation>
+<translation id="3589519427766620380">Հարցրեք Crux Տեսապակուն այս էջի մասին</translation>
 <translation id="3596918995172292499">Համարանիշի նահանգ</translation>
 <translation id="3600246354004376029"><ph name="TITLE"/>, <ph name="DOMAIN"/>, <ph name="TIME"/></translation>
 <translation id="4749638379274050980">«Կառավարել Crux-ի գաղտնիության կարգավորումները» կոճակ․ ակտիվացրեք՝ ձեր Crux հաշվի գաղտնիության կարգավորումները բացելու համար</translation>
@@ -1611,7 +1611,7 @@
 <translation id="3519972404343956940">Crux դիտարկիչն այլևս չի պահանջի ձեր մատնահետքը գաղտնաբառերի ինքնալրացման համար</translation>
 <translation id="3729811201279509483">Ներդիրների ձեռքով ավելացում</translation>
 <translation id="3732370487905329239">Առաքման մոտավոր ամսաթիվը</translation>
-<translation id="8656776619448807468">Brave դիտարկիչը փորձում է լրացնել ձեր զգայուն տեղեկությունները <ph name="APP_NAME"/> հավելվածում։</translation>
+<translation id="8656776619448807468">Crux դիտարկիչը փորձում է լրացնել ձեր զգայուն տեղեկությունները <ph name="APP_NAME"/> հավելվածում։</translation>
 <translation id="3738166223076830879">Ձեր դիտարկիչը կառավարվում է ադմինիստրատորի կողմից։</translation>
 <translation id="3739842843727261045">«Լավն է» կոճակի սեղմումը դրական կարծիք է ուղարկում այս արդյունքների մասին</translation>
 <translation id="3740447166056383374">Նախքան պատճենելը ստուգեք ֆայլերը</translation>
@@ -1795,7 +1795,7 @@
 <translation id="4059523390906550209">Իմանալ ավելին Զգայուն տվյալների պաշտպանության մասին</translation>
 <translation id="4060883793524802469">Հեռացնել աղյուսակներից</translation>
 <translation id="4061573458783426621">Չհաջողվեց պահել սկանավորված ֆայլը OneDrive-ում</translation>
-<translation id="7022955130848497285">Brave-ն ուզում է համոզվել, որ դուք եք փորձում փոխել կարգավորումները</translation>
+<translation id="7022955130848497285">Crux-ն ուզում է համոզվել, որ դուք եք փորձում փոխել կարգավորումները</translation>
 <translation id="4067774859633143413">Լիաէկրան ռեժիմից դուրս գալու և ներբեռնումը տեսնելու համար սեղմեք և պահեք |<ph name="ACCELERATOR"/>|</translation>
 <translation id="4067947977115446013">Ավելացրեք վավեր հասցե</translation>
 <translation id="4072486802667267160">Վճարումը մշակելու ընթացքում սխալ առաջացավ: Նորից փորձեք:</translation>
@@ -1852,7 +1852,7 @@
 <translation id="4140905530744469899">Պրոֆիլի ID՝</translation>
 <translation id="4142935452406587478">Դարակ 10</translation>
 <translation id="4143568335933115324">Ժամանման օդանավակայանը</translation>
-<translation id="4147897805161313378">Brave Լուսանկարներ</translation>
+<translation id="4147897805161313378">Crux Լուսանկարներ</translation>
 <translation id="4148925816941278100">American Express</translation>
 <translation id="4150099059797363385">Envelope Chinese #4</translation>
 <translation id="4152318981910038897">{COUNT,plural, =1{Էջ 1}one{Էջ {COUNT}}other{Էջ {COUNT}}}</translation>
@@ -2085,7 +2085,7 @@
 <translation id="4506599922270137252">Կապվել համակարգի ադմինիստրատորի հետ</translation>
 <translation id="4506763601327080673">Կազմիր պլան</translation>
 <translation id="450710068430902550">Համօգտագործում ադմինիստրատորի հետ</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>։ Այս էջը Brave Translate-ով թարգմանելու համար սեղմեք Tab, ապա՝ Enter։</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>։ Այս էջը Crux Translate-ով թարգմանելու համար սեղմեք Tab, ապա՝ Enter։</translation>
 <translation id="4510703642214459906">Անցկացման վայրը</translation>
 <translation id="8858345265077415689">Քարտերն ու հասցեները նշված են ձեր Crux հաշվում (<ph name="ACCOUNT_EMAIL"/>) և Crux-ում: Դրանք կարող եք կառավարել <ph name="BEGIN_LINK"/>Կարգավորումներում<ph name="END_LINK"/>:</translation>
 <translation id="451601984112574365">Կանաչ 3</translation>
@@ -2301,7 +2301,7 @@
 <translation id="4881808915112408168">24 x 31,5 դյույմ</translation>
 <translation id="4882314601499260499">Օգտագործման կանոններ կիրառված չեն։ Որպեսզի կարողանաք օգտագործման կանոններ ավելացնել, ձեր կազմակերպությունը պետք է <ph name="LINK_BEGIN"/>հաստատի ձեր տիրույթը<ph name="LINK_END"/>։</translation>
 <translation id="4885256590493466218">Վճարեք <ph name="CARD_DETAIL"/> քարտի միջոցով</translation>
-<translation id="4300808005160908299">Brave դիտարկիչն ուզում է հաստատել ձեր ինքնությունը նախքան կարգավորումները փոխելը</translation>
+<translation id="4300808005160908299">Crux դիտարկիչն ուզում է հաստատել ձեր ինքնությունը նախքան կարգավորումները փոխելը</translation>
 <translation id="4887406273302438710">Պաշտպանեք գաղտնաբառերը Windows Hello-ի միջոցով</translation>
 <translation id="4887435305021446590">Բացել Gmail-ը</translation>
 <translation id="4887785555357166111">Պահել տեսանյութի կադրը</translation>
@@ -2371,7 +2371,7 @@
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>։ Սեղմեք Tab, ապա սեղմեք Enter՝ կայքում որոնումը և կանխադրված որոնողական համակարգը կառավարելու համար</translation>
 <translation id="4996709766489151157">Կոնտակտային տվյալները լրացված են</translation>
 <translation id="4998950033665438990">Միակողմանի</translation>
-<translation id="2033688757301422080">Brave Որոնման ԱԲ ռեժիմ</translation>
+<translation id="2438159095029543373">Crux Որոնման ԱԲ ռեժիմ</translation>
 <translation id="5001338033791319371">Լիաէկրան ռեժիմից դուրս գալու և ներբեռնումը տեսնելու համար քաշեք էկրանի վերևից և հպեք «Հետ» կոճակին</translation>
 <translation id="5001526427543320409">Երրորդ կողմի քուքիներ</translation>
 <translation id="5007344584818503324">Գործողություններ ներդիրների ընդհանուր խմբերում</translation>
@@ -2432,7 +2432,7 @@
 <translation id="5089810972385038852">Նահանգ</translation>
 <translation id="5093232627742069661">Երկծալք զիգզագաձև ծալում</translation>
 <translation id="5093417502834168387">Չի՞ հաջողվում մուտք գործել հաշիվ։ Փորձեք մեկ այլ եղանակ</translation>
-<translation id="4906192414477726331">Այս սերվերը չի կարող ապացուցել, որ <ph name="DOMAIN"/> է: Brave-ը չի վստահում դրա անվտանգության վկայականին: Պատճառը կարող է լինել սխալ կազմաձևումը կամ կապակցման խափանումը հարձակվողի կողմից:</translation>
+<translation id="4906192414477726331">Այս սերվերը չի կարող ապացուցել, որ <ph name="DOMAIN"/> է: Crux-ը չի վստահում դրա անվտանգության վկայականին: Պատճառը կարող է լինել սխալ կազմաձևումը կամ կապակցման խափանումը հարձակվողի կողմից:</translation>
 <translation id="5096066272198024688">Ձեր տեղեկությունները պահվում են…</translation>
 <translation id="5097099694988056070">Սարքի վիճակագրությունը, օրինակ՝ CPU-ի/RAM-ի օգտագործումը</translation>
 <translation id="5097468150760963273">27 x 39 դյույմ</translation>
@@ -2450,7 +2450,7 @@
 <translation id="5115232566827194440">Հյուրի կառավարվող աշխատաշրջան սահմանափակ հասանելիությամբ (փոխարինում)</translation>
 <translation id="5115563688576182185">(64 բիթանոց)</translation>
 <translation id="5116015291385561204">Հաստատեք ձեր ինքնությունը՝ զգայուն տեղեկություններն ավտոմատ լրացնելու համար</translation>
-<translation id="2995025030822668865">Brave Որոնումը կողային վահանակում</translation>
+<translation id="6694370391229642074">Crux Որոնումը կողային վահանակում</translation>
 <translation id="5122786942953798871">Ծրար (բամբակյա)</translation>
 <translation id="5123063207673082822">Հանգստյան օրեր</translation>
 <translation id="5124797626438336458">Ապառիկ գնման սխալի էկրանը բացված է կիսով չափ։</translation>
@@ -2753,7 +2753,7 @@
 <translation id="5610142619324316209">Ստուգել կապակցումը</translation>
 <translation id="5610807607761827392">Քարտերն ու հասցեները կարող եք կառավարել <ph name="BEGIN_LINK"/>Կարգավորումներում<ph name="END_LINK"/>:</translation>
 <translation id="5611398002774823980">Պահել հաշվում</translation>
-<translation id="2012723355262040739">Թարգմանեք այս էջը Brave Translate-ի միջոցով</translation>
+<translation id="970639264920395051">Թարգմանեք այս էջը Crux Translate-ի միջոցով</translation>
 <translation id="5612720917913232150"><ph name="URL"/> կայքն ուզում է օգտագործել ձեր համակարգչի տեղադրությունը</translation>
 <translation id="5613117810542399920">Ծանոթագրության հետ գործողությունը կրկնվեց</translation>
 <translation id="5613958591683399697">Հարցրեք <ph name="ENGINE_NAME"/>-ին</translation>
@@ -2911,7 +2911,7 @@
 <translation id="6041757544816602030">Ձեր մյուս սարքերի պատմությունն օգտագործելու համար հաստատեք ձեր ինքնությունը և համաժամացրեք ձեր պատմությունն ու ներդիրները։ Ցանկացած ժամանակ կարգավորումներում կարող եք կանգնեցնել համաժամացումը։ Crux-ը կարող է ձեր պատմության հիման վրա անհատականացնել Որոնումը և այլ ծառայություններ։</translation>
 <translation id="5895138241574237353">Վերագործարկել</translation>
 <translation id="5895187275912066135">Թողարկված է՝</translation>
-<translation id="3476147989326158506">Brave-ը փորձում է զգայուն տեղեկություններ ցուցադրել</translation>
+<translation id="3476147989326158506">Crux-ը փորձում է զգայուն տեղեկություններ ցուցադրել</translation>
 <translation id="5898767305816764989">«Լավն է» կոճակ․ սեղմեք Enter՝ հայտնելու, որ դուք հավանում եք, <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/></translation>
 <translation id="5901630391730855834">Դեղին</translation>
 <translation id="5902204772823742902">Ապահով կերպով ավելացրեք վարորդական վկայական Google Wallet-ում</translation>
@@ -3047,8 +3047,8 @@
 <translation id="6107864469867367783"><ph name="USER_DISPLAY_NAME"/> օգտատերը փոխել է խմբի անվանումը</translation>
 <translation id="6107924765192360631">Պարզապես գրեք մի քանի բառ կամ ստեղծեք սևագիր, որպեսզի ստանաք գրելու առաջարկներ։</translation>
 <translation id="6108580855199168381">Վկայականի մանրամասները</translation>
-<translation id="5539282829066374332">Ձեր որոնողական համակարգը Brave-ում</translation>
-<translation id="1715537866439612181">Ձեր որոնման հարցումները, լավագույն համընկնումները և գտնված էջերի բովանդակությունը կուղարկվեն Brave-ին և կարող են դիտվել մասնագետների կողմից՝ գործառույթը բարելավելու համար։</translation>
+<translation id="5539282829066374332">Ձեր որոնողական համակարգը Crux-ում</translation>
+<translation id="1715537866439612181">Ձեր որոնման հարցումները, լավագույն համընկնումները և գտնված էջերի բովանդակությունը կուղարկվեն Crux-ին և կարող են դիտվել մասնագետների կողմից՝ գործառույթը բարելավելու համար։</translation>
 <translation id="6111759749003439722">Կարող է այս սարքի մյուս հավելվածների և ծառայությունների հասանելիություն խնդրել</translation>
 <translation id="6116338172782435947">Տեսնել սեղմատախտակին պատճենված տեքստը և պատկերները</translation>
 <translation id="2868380139519744269">«Կառավարել հաշվի տվյալները» կոճակ․ սեղմեք, որպեսզի ընտրեք, թե Crux-ի ինչ տվյալներ պահել ձեր Crux հաշվում</translation>
@@ -3084,7 +3084,7 @@
 <translation id="6165508094623778733">Իմանալ ավելին</translation>
 <translation id="6167577165590485365">Բեռնման վերջին փորձը՝</translation>
 <translation id="6171968084616623939">«<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>» արժեքը վավեր չէ։</translation>
-<translation id="1057223975912338979">Brave-ը փորձում է հաստատել ձեր ինքնությունը, որպեսզի կարողանա լրացնել ձեր վճարային տվյալները։</translation>
+<translation id="1057223975912338979">Crux-ը փորձում է հաստատել ձեր ինքնությունը, որպեսզի կարողանա լրացնել ձեր վճարային տվյալները։</translation>
 <translation id="6175423614837252320">Լուսանկարը պահվեց Google Drive-ում</translation>
 <translation id="6176387967264100435">Սա բարձր գին է</translation>
 <translation id="6177128806592000436">Կայքին կապակցումը պաշտպանված չէ</translation>
@@ -3108,7 +3108,7 @@
 <translation id="5409983246084597965">Հեռացնե՞լ հասցեն Crux-ից:</translation>
 <translation id="622039917539443112">Զուգահեռ ծալում</translation>
 <translation id="6221286101741304627">Լիաէկրան ռեժիմից դուրս գալու համար սեղմեք |<ph name="ACCELERATOR"/>|</translation>
-<translation id="5286511760116495417">Ուզո՞ւմ եք պահել այս քարտը ձեր Brave հաշվում</translation>
+<translation id="5286511760116495417">Ուզո՞ւմ եք պահել այս քարտը ձեր Crux հաշվում</translation>
 <translation id="6222527803348563979">Գրենական պիտույքներ</translation>
 <translation id="62231116988543150">Կարողանալ վեբ հավելվածներ տեղադրել</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>։ Սեղմեք Tab, ապա սեղմեք Enter՝ Crux-ի կարգավորումներում հատուկ գործառույթների գործիքներն անհատականացնելու համար։</translation>
@@ -3322,7 +3322,7 @@
 <translation id="4826217201892043009">«Կառավարել վճարման եղանակները» կոճակ․ ակտիվացրեք ձեր վճարումները և վարկային քարտերի տվյալները Crux-ի կարգավորումներում կառավարելու համար</translation>
 <translation id="6569060085658103619">Դուք դիտում եք ընդլայնման էջը</translation>
 <translation id="6573200754375280815">Երկու անցք աջ կողմում</translation>
-<translation id="2679746641101586196">Brave-ը փորձում է լրացնել ձեր զգայուն տեղեկությունները <ph name="APP_NAME"/> հավելվածում։</translation>
+<translation id="2679746641101586196">Crux-ը փորձում է լրացնել ձեր զգայուն տեղեկությունները <ph name="APP_NAME"/> հավելվածում։</translation>
 <translation id="6578434528542148658">Ընդլայնման ID-ն անվավեր է։</translation>
 <translation id="6048680885549064377">Կայքում, որը փորձում էիք այցելել, հաքերները կարող են տեղադրել վնասաբեր ծրագիր, որը գողանում կամ ջնջում է ձեր տվյալները, օրինակ՝ գաղտնաբառերը, լուսանկարները, հաղորդագրությունները կամ վարկային քարտերի համարները։ Crux-ը խորհուրդ է տալիս վերադառնալ անվտանգ էջ։ <ph name="BEGIN_LEARN_MORE_LINK"/>Իմանալ ավելին այս նախազգուշացման մասին<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="6583309742916093092">Պահված է Google Wallet-ում</translation>
@@ -3372,7 +3372,7 @@
 <translation id="6670729408462528018">Ցուցասրահ</translation>
 <translation id="6675846980676550611">Լրացված իրականության օգտագործման թույլտվությունը մերժվել է</translation>
 <translation id="6677738644213083042">Անցնել այս ներդիրին</translation>
-<translation id="7691784300114873847">Brave դիտարկիչը փորձում է լրացնել ձեր գաղտնաբառը <ph name="APP_NAME"/> հավելվածում։</translation>
+<translation id="7691784300114873847">Crux դիտարկիչը փորձում է լրացնել ձեր գաղտնաբառը <ph name="APP_NAME"/> հավելվածում։</translation>
 <translation id="668132230070712111">Տեսանյութը պահվեց Google Drive-ում</translation>
 <translation id="6681790815630918386">CVC-ն պահվեց</translation>
 <translation id="6687230248707087982">Ծրար (սովորական)</translation>
@@ -3904,7 +3904,7 @@
 <translation id="7561202748196702434">դիտարկումը կատարվում է մեկուսացված ռեժիմում</translation>
 <translation id="7561784249784255101">Ունիվերսալ թվային սկավառակ</translation>
 <translation id="7567204685887185387">Այս սերվերը չի կարող ապացուցել, որ <ph name="DOMAIN"/> է: Դրա անվտանգության վկայականը, հավանաբար, թողարկվել է խարդախաբար: Պատճառը կարող է լինել սխալ կազմաձևումը կամ կապակցման խափանումը հարձակվողի կողմից:</translation>
-<translation id="8661288256654172117">Brave-ը փորձում է լրացնել ձեր գաղտնաբառը <ph name="APP_NAME"/> հավելվածում։</translation>
+<translation id="8661288256654172117">Crux-ը փորձում է լրացնել ձեր գաղտնաբառը <ph name="APP_NAME"/> հավելվածում։</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{Ներդիրներ չկան}=1{1 ներդիր այս սարքում}one{# ներդիր այս սարքում}other{# ներդիր այս սարքում}}</translation>
 <translation id="7569983096843329377">Սև</translation>
 <translation id="7570524564113479209">Թարմացրեք նույնականացման քարտը Google Wallet-ում</translation>
@@ -3920,7 +3920,7 @@
 <translation id="7584287158780898016">Միացրեք գների հետագծման ծանուցումները</translation>
 <translation id="7586676035079382730">Ծանուցումների ուղարկումն արգելված է</translation>
 <translation id="7588707273764747927">Փոխանցում</translation>
-<translation id="8492508688553753267">Ձեր Brave հաշվում կարող է նաև պահվել <ph name="BEGIN_LINK_GAA"/>Gemini հավելվածներում ձեր գործողությունների պատմությունը<ph name="END_LINK_GAA"/></translation>
+<translation id="8492508688553753267">Ձեր Crux հաշվում կարող է նաև պահվել <ph name="BEGIN_LINK_GAA"/>Gemini հավելվածներում ձեր գործողությունների պատմությունը<ph name="END_LINK_GAA"/></translation>
 <translation id="7591288787774558753">Կիսվե՞լ կոնֆիդենցիալ բովանդակությամբ</translation>
 <translation id="7591636454931265313"><ph name="EMBEDDED_URL"/> կայքն ուզում է օգտագործել <ph name="TOP_LEVEL_URL"/> կայքի քուքիներն ու տվյալները</translation>
 <translation id="7592362899630581445">Սերվերի վկայագիրը խախտում է անունների սահմանափակումները:</translation>
@@ -4211,7 +4211,7 @@
 <translation id="880462013002041973">Արագ ստեղծել Crux աղյուսակ</translation>
 <translation id="8075898834294118863">Կառավարել կայքի կարգավորումները</translation>
 <translation id="8076492880354921740">Ներդիրներ</translation>
-<translation id="546884209099464360">Ձեր Brave հաշվում կարող են լինել այցելությունների պատմության այլ ձևեր ևս, օրինակ՝ <ph name="BEGIN_LINK_GAA"/>Gemini հավելվածներում գործողությունների պատմությունը<ph name="END_LINK_GAA"/>։ Դրանք կգտնեք <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> էջում։</translation>
+<translation id="546884209099464360">Ձեր Crux հաշվում կարող են լինել այցելությունների պատմության այլ ձևեր ևս, օրինակ՝ <ph name="BEGIN_LINK_GAA"/>Gemini հավելվածներում գործողությունների պատմությունը<ph name="END_LINK_GAA"/>։ Դրանք կգտնեք <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> էջում։</translation>
 <translation id="8077465698530018904">Հեռացնել ընտրված տարածաշրջանը</translation>
 <translation id="8077669823243888800">Envelope Chinese #8</translation>
 <translation id="8078006011486731853">{0,plural, =1{Վերբեռնե՞լ կոնֆիդենցիալ ֆայլը}one{Վերբեռնե՞լ կոնֆիդենցիալ ֆայլը}other{Վերբեռնե՞լ կոնֆիդենցիալ ֆայլերը}}</translation>
@@ -4280,7 +4280,7 @@
 <translation id="8199437620497683918">Օպտիկական սկավառակ (փայլուն)</translation>
 <translation id="8202097416529803614">Պատվերի ամփոփագիրը</translation>
 <translation id="8202370299023114387">Հակասություն</translation>
-<translation id="912225951896594871">Brave Որոնման վահանակ</translation>
+<translation id="5927072140642075206">Crux Որոնման վահանակ</translation>
 <translation id="8208363704094329105">300 x 400 մմ</translation>
 <translation id="8208629719488976364">Ձեր տպած էջերի բովանդակությունը և ձեր տպիչի մասին տեղեկությունները վերլուծության նպատակով ուղարկվում են Google Cloud կամ երրորդ կողմերի։ Օրինակ՝ դրանցում կարող է ստուգվել զգայուն տվյալների առկայությունը, և դրանք կարող են պահվել կազմակերպության կանոններին համաձայն ու տեսանելի լինել ձեր ադմինիստրատորին։</translation>
 <translation id="8210490490377416373">Ընտրեք կանոնի անվանում</translation>
@@ -4391,7 +4391,7 @@
 <translation id="8371841335382565017">Ցույց տալ հեռարձակման համար սարքերի ցանկը</translation>
 <translation id="8371889962595521444">Հատուկ արմատային հավաստագրեր</translation>
 <translation id="8374636051559112948">Տարբեր</translation>
-<translation id="2790916299775928255">Brave Որոնման կողային վահանակ</translation>
+<translation id="3330264575743871593">Crux Որոնման կողային վահանակ</translation>
 <translation id="8377507422902936905">Պատվերներ</translation>
 <translation id="837840316697671463">Եթե դրանցից որևէ մեկը չեք գտնում, փնտրեք այն <ph name="CLOUD_PROVIDER"/>-ում։</translation>
 <translation id="8378714024927312812">Կառավարվում է ձեր կազմակերպության կողմից</translation>
@@ -4440,7 +4440,7 @@
 <translation id="8449155699563577224">17 x 24 դյույմ</translation>
 <translation id="8449836157089738489">Բացել բոլորը նոր ներդիրների խմբում</translation>
 <translation id="8451518040456311377">Պահել և ինքնալրացնել անձը հաստատող փաստաթղթերը</translation>
-<translation id="1785963607001474601">Ձեր ադմինիստրատորը կարող է հեռակա կարգով փոխել ձեր պրոֆիլի և դիտարկիչի կարգավորումները, վերլուծել դիտարկիչի մասին տեղեկությունները հաշվետվությունների միջոցով և կատարել այլ անհրաժեշտ առաջադրանքներ։ Սարքում արվող գործողությունները նույնպես կարող են կառավարվել Brave-ից դուրս։  <ph name="BEGIN_LINK"/>Իմանալ ավելին<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">Ձեր ադմինիստրատորը կարող է հեռակա կարգով փոխել ձեր պրոֆիլի և դիտարկիչի կարգավորումները, վերլուծել դիտարկիչի մասին տեղեկությունները հաշվետվությունների միջոցով և կատարել այլ անհրաժեշտ առաջադրանքներ։ Սարքում արվող գործողությունները նույնպես կարող են կառավարվել Crux-ից դուրս։  <ph name="BEGIN_LINK"/>Իմանալ ավելին<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">Ներքևի էկրանը փակված է։</translation>
 <translation id="8456775115498700722">Այժմ դուք կարող եք ավտոմատ լրացնել ձեր <ph name="CARD_ISSUER_NAME"/> քարտերը, քանի որ ձեր <ph name="CARD_ISSUER_NAME"/> հաշիվը կապված է Google Pay-ի հետ։</translation>
 <translation id="8457125768502047971">Անորոշ</translation>
@@ -4610,7 +4610,7 @@
 <translation id="8776789089819232268">Ձեր բոլոր պատվերները</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">Երբ դուք բարելավված ինքնալրացման հարցում եք կատարում, ձեր օգտագործման տվյալները, հարցումները և էջի մանրամասները փոխանցվում են Crux-ին՝ ինքնալրացման գործառույթը բարելավելու համար</translation>
-<translation id="514805123051954646">«Թարգմանել էջը» կոճակ․ ակտիվացրեք՝ այս էջը Brave Translate-ով թարգմանելու համար</translation>
+<translation id="7291863172924635051">«Թարգմանել էջը» կոճակ․ ակտիվացրեք՝ այս էջը Crux Translate-ով թարգմանելու համար</translation>
 <translation id="8790007591277257123">&amp;Վերարկել ջնջումը</translation>
 <translation id="8790668801880409584">Պահել և ավտոմատ լրացնել ճամփորդությունների մասին տեղեկությունները</translation>
 <translation id="8792272652220298572">Պլաստիկ (փայլուն)</translation>
@@ -4764,7 +4764,7 @@
 <translation id="9053955920216300738">Որ URL-ներն եք այցելել</translation>
 <translation id="90542379288189611">Փոխադրամիջոցի համարանիշը</translation>
 <translation id="9054288282721240609">Ձեռքերի շարժումների հետագծումը թույլատրված է</translation>
-<translation id="9056953843249698117">Brave Web Store</translation>
+<translation id="9056953843249698117">Crux Web Store</translation>
 <translation id="9062620674789239642">Հնարավոր է, որ այն տեղափոխվել, փոփոխվել կամ ջնջվել է։</translation>
 <translation id="9063398205799684336">Envelope Kaku 2</translation>
 <translation id="9063800855227801443">Հնարավոր չէ տեսագրել գաղտնի բովանդակությունը</translation>
@@ -4776,7 +4776,7 @@
 <translation id="9073799351042754113">Դուք անջատել եք անվտանգության զգուշացումներն այս կայքի համար։</translation>
 <translation id="907426083053157749"><ph name="MANUFACTURER"/> հեռախոս</translation>
 <translation id="9075717835386447447">Դեղնաշագանակագույն 1</translation>
-<translation id="8582968438435503394">Առաջարկներ տրամադրելու և այս գործառույթը բարելավելու նպատակով էջի URL-ն ու բովանդակությունը տրամադրվում են Brave-ին։ Ցանկացած ժամանակ կարգավորումներում կարող եք փոխել սա և <ph name="LEARN_MORE"/>։</translation>
+<translation id="8582968438435503394">Առաջարկներ տրամադրելու և այս գործառույթը բարելավելու նպատակով էջի URL-ն ու բովանդակությունը տրամադրվում են Crux-ին։ Ցանկացած ժամանակ կարգավորումներում կարող եք փոխել սա և <ph name="LEARN_MORE"/>։</translation>
 <translation id="9078964945751709336">Անհրաժեշտ են այլ տեղեկություններ</translation>
 <translation id="9080712759204168376">Պատվերի ամփոփագիրը</translation>
 <translation id="908365381820697818">Այժմ կարող եք գտնել և լրացնել տեղեկություններ Gmail-ից և այլ ծառայություններից</translation>
@@ -4835,11 +4835,11 @@
 <translation id="9173995187295789444">Bluetooth սարքերի որոնում...</translation>
 <translation id="917450738466192189">Սերվերի վկայագիրն անվավեր է:</translation>
 <translation id="9174917557437862841">Ներդիրների միջև անցման կոճակ։ Այս ներդիրին անցնելու համար սեղմեք «Enter»։</translation>
-<translation id="9177283544810807743">Այս PDF ֆայլը հնարավոր չէ բացել։ Տեքստն արտահանվում է Brave AI-ի միջոցով։</translation>
+<translation id="9177283544810807743">Այս PDF ֆայլը հնարավոր չէ բացել։ Տեքստն արտահանվում է Crux AI-ի միջոցով։</translation>
 <translation id="3098241273721250508">Կառավարեք ձեր վճարումները և վարկային քարտերի տվյալները Crux-ի կարգավորումներում</translation>
 <translation id="9179766227052716237">Ձեր կազմակերպությունը հայտնում է․ «<ph name="CUSTOM_MESSAGE"/>»</translation>
 <translation id="9179907736442194268">Դուք էլփոստով ծանուցումներ կստանաք, երբ որևէ կայքում գնիջեցում լինի</translation>
-<translation id="9183302530794969518">Brave Փաստաթղթեր</translation>
+<translation id="9183302530794969518">Crux Փաստաթղթեր</translation>
 <translation id="9183425211371246419"><ph name="HOST_NAME"/>-ն օգտագործում է չաջակցվող հաղորդակարգ:</translation>
 <translation id="918454845714257218">Ստուգեք կոդը <ph name="SIDE_OF_CARD"/> և նորից փորձեք</translation>
 <translation id="6899018320627979903">«Դարձնել Crux-ը կանխադրված դիտարկիչ» կոճակ․ ակտիվացրեք՝ Crux-ը համակարգի կանխադրված դիտարկիչը դարձնելու համար</translation>
@@ -4887,7 +4887,7 @@
 <translation id="824628489823658384">Մուտքի բանալի • Crux գաղտնաբառերի կառավարիչ</translation>
 <translation id="952165179818196872">Ավելացրեք <ph name="PROVIDER"/>՝ առանց այլ հավելված բացելու վճարումներ կատարելու համար</translation>
 <translation id="955429569736351433">Տրամադրվել է VR-ի օգտագործման թույլտվություն</translation>
-<translation id="5304496750543377984">Դուք կարող եք անջատել այս գործառույթը <ph name="BEGIN_LINK"/>Brave Sync-ի կարգավորումներում<ph name="END_LINK"/>։</translation>
+<translation id="6704202444804262781">Դուք կարող եք անջատել այս գործառույթը <ph name="BEGIN_LINK"/>Crux Sync-ի կարգավորումներում<ph name="END_LINK"/>։</translation>
 <translation id="95721182352849470">Դեղին 2</translation>
 <translation id="958952958906914932">Ավելի շատ ներդիրներ այլ սարքերից</translation>
 <translation id="961372935451193190">Ներդիրներ և ֆայլեր</translation>

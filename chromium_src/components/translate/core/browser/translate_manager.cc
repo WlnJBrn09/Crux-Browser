@@ -5,6 +5,6 @@
 
 #include "components/translate/core/browser/translate_manager.h"
 
-#define HasAPIKeyConfigured BraveHasAPIKeyConfigured
+#define HasAPIKeyConfigured CruxHasAPIKeyConfigured
 #include <components/translate/core/browser/translate_manager.cc>
 #undef HasAPIKeyConfigured

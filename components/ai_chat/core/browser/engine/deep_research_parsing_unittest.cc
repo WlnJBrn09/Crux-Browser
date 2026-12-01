@@ -3,12 +3,12 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/engine/deep_research_parsing.h"
+#include "crux/components/ai_chat/core/browser/engine/deep_research_parsing.h"
 
 #include <string>
 
 #include "base/test/values_test_util.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
 #include "testing/gtest/include/gtest/gtest.h"
 #include "url/gurl.h"
 
@@ -20,7 +20,7 @@ TEST(DeepResearchParsingTest, ParseQueriesEvent) {
   })");
 
   auto result =
-      ParseDeepResearchEvent("brave-chat.deepResearch.queries", params);
+      ParseDeepResearchEvent("crux-chat.deepResearch.queries", params);
 
   ASSERT_TRUE(result);
   ASSERT_TRUE(result->is_deep_research_event());
@@ -36,7 +36,7 @@ TEST(DeepResearchParsingTest, ParseQueriesEvent_MissingQueries) {
   auto params = base::test::ParseJsonDict(R"({})");
 
   auto result =
-      ParseDeepResearchEvent("brave-chat.deepResearch.queries", params);
+      ParseDeepResearchEvent("crux-chat.deepResearch.queries", params);
 
   EXPECT_FALSE(result);
 }
@@ -49,7 +49,7 @@ TEST(DeepResearchParsingTest, ParseAnalyzingEvent) {
   })");
 
   auto result =
-      ParseDeepResearchEvent("brave-chat.deepResearch.analyzing", params);
+      ParseDeepResearchEvent("crux-chat.deepResearch.analyzing", params);
 
   ASSERT_TRUE(result);
   ASSERT_TRUE(result->is_deep_research_event());
@@ -74,7 +74,7 @@ TEST(DeepResearchParsingTest, ParseThinkingEvent) {
   })");
 
   auto result =
-      ParseDeepResearchEvent("brave-chat.deepResearch.thinking", params);
+      ParseDeepResearchEvent("crux-chat.deepResearch.thinking", params);
 
   ASSERT_TRUE(result);
   ASSERT_TRUE(result->is_deep_research_event());
@@ -102,7 +102,7 @@ TEST(DeepResearchParsingTest, ParseProgressEvent) {
   })");
 
   auto result =
-      ParseDeepResearchEvent("brave-chat.deepResearch.progress", params);
+      ParseDeepResearchEvent("crux-chat.deepResearch.progress", params);
 
   ASSERT_TRUE(result);
   ASSERT_TRUE(result->is_deep_research_event());
@@ -127,7 +127,7 @@ TEST(DeepResearchParsingTest, ParseSearchStatusEvent_Started) {
   })");
 
   auto result =
-      ParseDeepResearchEvent("brave-chat.deepResearch.searchStatus", params);
+      ParseDeepResearchEvent("crux-chat.deepResearch.searchStatus", params);
 
   ASSERT_TRUE(result);
   ASSERT_TRUE(result->is_deep_research_event());
@@ -152,7 +152,7 @@ TEST(DeepResearchParsingTest, ParseSearchStatusEvent_Completed) {
   })");
 
   auto result =
-      ParseDeepResearchEvent("brave-chat.deepResearch.searchStatus", params);
+      ParseDeepResearchEvent("crux-chat.deepResearch.searchStatus", params);
 
   ASSERT_TRUE(result);
   ASSERT_TRUE(result->is_deep_research_event());
@@ -174,7 +174,7 @@ TEST(DeepResearchParsingTest, ParseSearchStatusEvent_UnknownStatus) {
   })");
 
   auto result =
-      ParseDeepResearchEvent("brave-chat.deepResearch.searchStatus", params);
+      ParseDeepResearchEvent("crux-chat.deepResearch.searchStatus", params);
 
   EXPECT_FALSE(result);
 }
@@ -188,7 +188,7 @@ TEST(DeepResearchParsingTest, ParseAnalysisStatusEvent) {
   })");
 
   auto result =
-      ParseDeepResearchEvent("brave-chat.deepResearch.analysisStatus", params);
+      ParseDeepResearchEvent("crux-chat.deepResearch.analysisStatus", params);
 
   ASSERT_TRUE(result);
   ASSERT_TRUE(result->is_deep_research_event());
@@ -211,7 +211,7 @@ TEST(DeepResearchParsingTest, ParseAnalysisStatusEvent_UnknownStatus) {
   })");
 
   auto result =
-      ParseDeepResearchEvent("brave-chat.deepResearch.analysisStatus", params);
+      ParseDeepResearchEvent("crux-chat.deepResearch.analysisStatus", params);
 
   EXPECT_FALSE(result);
 }
@@ -222,7 +222,7 @@ TEST(DeepResearchParsingTest, ParseCompleteEvent) {
   })");
 
   auto result =
-      ParseDeepResearchEvent("brave-chat.deepResearch.complete", params);
+      ParseDeepResearchEvent("crux-chat.deepResearch.complete", params);
 
   ASSERT_TRUE(result);
   ASSERT_TRUE(result->is_deep_research_event());
@@ -236,7 +236,7 @@ TEST(DeepResearchParsingTest, ParseErrorEvent) {
     "error": "Service timeout"
   })");
 
-  auto result = ParseDeepResearchEvent("brave-chat.deepResearch.error", params);
+  auto result = ParseDeepResearchEvent("crux-chat.deepResearch.error", params);
 
   ASSERT_TRUE(result);
   ASSERT_TRUE(result->is_deep_research_event());
@@ -255,7 +255,7 @@ TEST(DeepResearchParsingTest, ParseIterationCompleteEvent) {
   })");
 
   auto result = ParseDeepResearchEvent(
-      "brave-chat.deepResearch.iterationComplete", params);
+      "crux-chat.deepResearch.iterationComplete", params);
 
   ASSERT_TRUE(result);
   ASSERT_TRUE(result->is_deep_research_event());
@@ -276,7 +276,7 @@ TEST(DeepResearchParsingTest, ParseBlindspotsEvent) {
   })");
 
   auto result =
-      ParseDeepResearchEvent("brave-chat.deepResearch.blindspots", params);
+      ParseDeepResearchEvent("crux-chat.deepResearch.blindspots", params);
 
   ASSERT_TRUE(result);
   ASSERT_TRUE(result->is_deep_research_event());
@@ -297,7 +297,7 @@ TEST(DeepResearchParsingTest, ParseFetchStatusEvent) {
   })");
 
   auto result =
-      ParseDeepResearchEvent("brave-chat.deepResearch.fetchStatus", params);
+      ParseDeepResearchEvent("crux-chat.deepResearch.fetchStatus", params);
 
   ASSERT_TRUE(result);
   ASSERT_TRUE(result->is_deep_research_event());
@@ -314,7 +314,7 @@ TEST(DeepResearchParsingTest, UnknownEventType) {
   auto params = base::test::ParseJsonDict(R"({})");
 
   auto result =
-      ParseDeepResearchEvent("brave-chat.deepResearch.unknown", params);
+      ParseDeepResearchEvent("crux-chat.deepResearch.unknown", params);
 
   EXPECT_FALSE(result);
 }
@@ -324,7 +324,7 @@ TEST(DeepResearchParsingTest, DefaultValues) {
   auto params = base::test::ParseJsonDict(R"({})");
 
   auto result =
-      ParseDeepResearchEvent("brave-chat.deepResearch.analyzing", params);
+      ParseDeepResearchEvent("crux-chat.deepResearch.analyzing", params);
 
   ASSERT_TRUE(result);
   ASSERT_TRUE(result->is_deep_research_event());

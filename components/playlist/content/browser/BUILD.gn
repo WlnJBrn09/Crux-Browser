@@ -3,8 +3,8 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/build/config.gni")
-import("//brave/components/playlist/core/common/buildflags/buildflags.gni")
+import("//crux/build/config.gni")
+import("//crux/components/playlist/core/common/buildflags/buildflags.gni")
 
 assert(enable_playlist)
 
@@ -45,17 +45,17 @@ static_library("browser") {
   ]
 
   public_deps = [
-    "//brave/components/playlist/core/common",
+    "//crux/components/playlist/core/common",
     "//ui/base/unowned_user_data",
   ]
 
   deps = [
     "//base",
-    "//brave/components/api_request_helper",
-    "//brave/components/brave_component_updater/browser:public",
-    "//brave/components/p3a_utils",
-    "//brave/components/resources:static_resources",
-    "//brave/components/resources:strings",
+    "//crux/components/api_request_helper",
+    "//crux/components/crux_component_updater/browser:public",
+    "//crux/components/p3a_utils",
+    "//crux/components/resources:static_resources",
+    "//crux/components/resources:strings",
     "//components/component_updater",
     "//components/crx_file",
     "//components/download/public/common:public",
@@ -89,7 +89,7 @@ source_set("unit_tests") {
     ":browser",
     "//base",
     "//base/test:test_support",
-    "//brave/components/playlist/core/common",
+    "//crux/components/playlist/core/common",
     "//components/download/public/common:public",
     "//components/prefs:test_support",
     "//content/test:test_support",

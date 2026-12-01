@@ -598,7 +598,7 @@ class JenkinsCi:
         self, session: requests.Session, job_url: str, number: int
     ) -> list[tuple[int, str, str]]:
         """The job's runs before run `number`, newest first, as
-        `(number, result, brave-core commit)`."""
+        `(number, result, crux-core commit)`."""
         job = (
             self._get_json(
                 session,
@@ -618,7 +618,7 @@ class JenkinsCi:
                     for action in build.get('actions') or []
                     if (action or {}).get('lastBuiltRevision')
                     and any(
-                        'brave-core' in remote
+                        'crux-core' in remote
                         for remote in action.get('remoteUrls') or []
                     )
                 ),

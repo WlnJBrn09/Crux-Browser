@@ -3,8 +3,8 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/ai_chat/core/common/buildflags/buildflags.gni")
-import("//brave/components/local_ai/buildflags/buildflags.gni")
+import("//crux/components/ai_chat/core/common/buildflags/buildflags.gni")
+import("//crux/components/local_ai/buildflags/buildflags.gni")
 
 assert(enable_ai_chat)
 
@@ -32,28 +32,28 @@ source_set("ai_chat") {
   ]
 
   deps = [
-    "//brave/browser:tab_helpers_header",
-    "//brave/browser/ai_chat",
-    "//brave/browser/ai_chat/ollama",
-    "//brave/browser/misc_metrics",
-    "//brave/browser/ui/side_panel/ai_chat",
-    "//brave/browser/ui/webui:brave_webui_source",
-    "//brave/browser/ui/webui:untrusted_sanitized_image_source",
-    "//brave/common:webui_url_constants",
-    "//brave/components/ai_chat/content/browser",
-    "//brave/components/ai_chat/core/browser",
-    "//brave/components/ai_chat/core/browser/ollama",
-    "//brave/components/ai_chat/core/common",
-    "//brave/components/ai_chat/core/common/buildflags",
-    "//brave/components/ai_chat/core/common/mojom",
-    "//brave/components/ai_chat/resources",
-    "//brave/components/ai_chat/resources/custom_site_distiller_scripts:generated_resources",
-    "//brave/components/constants",
-    "//brave/components/local_ai/buildflags",
-    "//brave/components/resources:static_resources_grit",
-    "//brave/components/resources:strings_grit",
-    "//brave/components/screenshot/core/browser",
-    "//brave/components/version_info",
+    "//crux/browser:tab_helpers_header",
+    "//crux/browser/ai_chat",
+    "//crux/browser/ai_chat/ollama",
+    "//crux/browser/misc_metrics",
+    "//crux/browser/ui/side_panel/ai_chat",
+    "//crux/browser/ui/webui:crux_webui_source",
+    "//crux/browser/ui/webui:untrusted_sanitized_image_source",
+    "//crux/common:webui_url_constants",
+    "//crux/components/ai_chat/content/browser",
+    "//crux/components/ai_chat/core/browser",
+    "//crux/components/ai_chat/core/browser/ollama",
+    "//crux/components/ai_chat/core/common",
+    "//crux/components/ai_chat/core/common/buildflags",
+    "//crux/components/ai_chat/core/common/mojom",
+    "//crux/components/ai_chat/resources",
+    "//crux/components/ai_chat/resources/custom_site_distiller_scripts:generated_resources",
+    "//crux/components/constants",
+    "//crux/components/local_ai/buildflags",
+    "//crux/components/resources:static_resources_grit",
+    "//crux/components/resources:strings_grit",
+    "//crux/components/screenshot/core/browser",
+    "//crux/components/version_info",
     "//chrome/browser/bookmarks",
     "//chrome/browser/favicon",
     "//chrome/browser/history",
@@ -90,7 +90,7 @@ source_set("ai_chat") {
     ]
   } else {
     deps += [
-      "//brave/browser/ui/android/ai_chat",
+      "//crux/browser/ui/android/ai_chat",
       "//chrome/browser/android:tabs_public",
       "//chrome/browser/ui/android/tab_model",
     ]
@@ -100,22 +100,22 @@ source_set("ai_chat") {
     # SearchForTabs ranks the user's open tabs with on-device history
     # embeddings; open_tab_search is desktop only.
     deps += [
-      "//brave/browser/history_embeddings:open_tab_search",
-      "//brave/browser/history_embeddings:service",
-      "//brave/components/history_embeddings/content",
-      "//brave/components/history_embeddings/core",
+      "//crux/browser/history_embeddings:open_tab_search",
+      "//crux/browser/history_embeddings:service",
+      "//crux/components/history_embeddings/content",
+      "//crux/components/history_embeddings/core",
     ]
   }
 
-  if (enable_brave_ai_chat_agent_profile) {
+  if (enable_crux_ai_chat_agent_profile) {
     sources += [
       "ai_chat_agent_new_tab_page_ui.cc",
       "ai_chat_agent_new_tab_page_ui.h",
     ]
-    public_deps += [ "//brave/browser/ai_chat:ai_chat_agent_profile" ]
+    public_deps += [ "//crux/browser/ai_chat:ai_chat_agent_profile" ]
     deps += [
-      "//brave/browser/resources/ai_chat_agent_new_tab_page:pack_js_resources",
-      "//brave/browser/resources/ai_chat_agent_new_tab_page:pack_static_resources",
+      "//crux/browser/resources/ai_chat_agent_new_tab_page:pack_js_resources",
+      "//crux/browser/resources/ai_chat_agent_new_tab_page:pack_static_resources",
     ]
   }
 }
@@ -125,13 +125,13 @@ source_set("unit_tests") {
 
   deps = [
     ":ai_chat",
-    "//brave/browser/ai_chat",
-    "//brave/browser/brave_shields",
-    "//brave/browser/ephemeral_storage",
-    "//brave/components/ai_chat/content/browser",
-    "//brave/components/ai_chat/core/browser",
-    "//brave/components/ai_chat/core/common",
-    "//brave/components/ai_chat/core/common/mojom",
+    "//crux/browser/ai_chat",
+    "//crux/browser/crux_shields",
+    "//crux/browser/ephemeral_storage",
+    "//crux/components/ai_chat/content/browser",
+    "//crux/components/ai_chat/core/browser",
+    "//crux/components/ai_chat/core/common",
+    "//crux/components/ai_chat/core/common/mojom",
     "//chrome/browser/favicon",
     "//chrome/test:test_support",
     "//chrome/test/base:chrome_render_view_host_test_harness",
@@ -155,12 +155,12 @@ source_set("browser_tests") {
 
   deps = [
     ":ai_chat",
-    "//brave/browser/ai_chat",
-    "//brave/components/ai_chat/content/browser",
-    "//brave/components/ai_chat/core/browser",
-    "//brave/components/ai_chat/core/common",
-    "//brave/components/ai_chat/core/common/mojom",
-    "//brave/components/constants",
+    "//crux/browser/ai_chat",
+    "//crux/components/ai_chat/content/browser",
+    "//crux/components/ai_chat/core/browser",
+    "//crux/components/ai_chat/core/common",
+    "//crux/components/ai_chat/core/common/mojom",
+    "//crux/components/constants",
     "//chrome/browser/profiles:profile",
     "//chrome/test",
     "//chrome/test:test_support",

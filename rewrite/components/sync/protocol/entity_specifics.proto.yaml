@@ -4,11 +4,11 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: 'Import the Brave AI Chat specifics proto.'
+  - description: 'Import the Crux AI Chat specifics proto.'
     regex:
       re_pattern: 'import "components/sync/protocol/ai_thread_specifics.proto";'
       replace: |-
-        import "brave/components/sync/protocol/ai_chat_specifics.proto";
+        import "crux/components/sync/protocol/ai_chat_specifics.proto";
         import "components/sync/protocol/ai_thread_specifics.proto";
 
   - description: |-

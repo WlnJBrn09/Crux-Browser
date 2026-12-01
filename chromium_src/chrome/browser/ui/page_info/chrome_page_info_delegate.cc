@@ -5,13 +5,13 @@
 
 #include "chrome/browser/ui/page_info/chrome_page_info_delegate.h"
 
-#include "brave/components/content_settings/core/browser/brave_content_settings_utils.h"
+#include "crux/components/content_settings/core/browser/crux_content_settings_utils.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/common/url_constants.h"
 
 #include <chrome/browser/ui/page_info/chrome_page_info_delegate.cc>
 
-bool ChromePageInfoDelegate::BraveShouldShowPermission(
+bool ChromePageInfoDelegate::CruxShouldShowPermission(
     ContentSettingsType type) {
   if ((content_settings::IsShieldsContentSettingsType(type) ||
        type == ContentSettingsType::GEOLOCATION) &&

@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_SIDEBAR_SIDEBAR_BROWSERTEST_BASE_H_
-#define BRAVE_BROWSER_UI_SIDEBAR_SIDEBAR_BROWSERTEST_BASE_H_
+#ifndef CRUX_BROWSER_UI_SIDEBAR_SIDEBAR_BROWSERTEST_BASE_H_
+#define CRUX_BROWSER_UI_SIDEBAR_SIDEBAR_BROWSERTEST_BASE_H_
 
 #include <cstddef>
 #include <memory>
@@ -12,13 +12,13 @@
 #include "base/functional/callback_forward.h"
 #include "base/memory/raw_ptr.h"
 #include "base/memory/weak_ptr.h"
-#include "brave/browser/ui/sidebar/sidebar_controller.h"
+#include "crux/browser/ui/sidebar/sidebar_controller.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_features.h"
 #include "chrome/test/base/in_process_browser_test.h"
 #include "ui/gfx/animation/animation_test_api.h"
 
-class BraveBrowserView;
-class BraveMultiContentsView;
+class CruxBrowserView;
+class CruxMultiContentsView;
 class SidebarContainerView;
 class SidebarControlView;
 class SidebarItemsContentsView;
@@ -117,9 +117,9 @@ class SidebarBrowserTest : public InProcessBrowserTest {
 
   int GetFirstPanelItemIndex();
   int GetFirstWebItemIndex();
-  BraveMultiContentsView* GetBraveMultiContentsView();
+  CruxMultiContentsView* GetCruxMultiContentsView();
 
-  BraveBrowserView* browser_view();
+  CruxBrowserView* browser_view();
 
  protected:
   static ui::MouseEvent GetDummyEvent();
@@ -132,4 +132,4 @@ class SidebarBrowserTest : public InProcessBrowserTest {
 
 }  // namespace sidebar
 
-#endif  // BRAVE_BROWSER_UI_SIDEBAR_SIDEBAR_BROWSERTEST_BASE_H_
+#endif  // CRUX_BROWSER_UI_SIDEBAR_SIDEBAR_BROWSERTEST_BASE_H_

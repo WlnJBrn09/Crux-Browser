@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_LOCAL_AI_CORE_FEATURES_H_
-#define BRAVE_COMPONENTS_LOCAL_AI_CORE_FEATURES_H_
+#ifndef CRUX_COMPONENTS_LOCAL_AI_CORE_FEATURES_H_
+#define CRUX_COMPONENTS_LOCAL_AI_CORE_FEATURES_H_
 
 #include "base/component_export.h"
 #include "base/feature_list.h"
@@ -12,11 +12,11 @@
 namespace local_ai {
 
 COMPONENT_EXPORT(LOCAL_AI_FEATURES)
-BASE_DECLARE_FEATURE(kBraveOnDeviceSpeechRecognition);
+BASE_DECLARE_FEATURE(kCruxOnDeviceSpeechRecognition);
 
 COMPONENT_EXPORT(LOCAL_AI_FEATURES)
-BASE_DECLARE_FEATURE(kBraveOnDeviceSpeechMultilingual);
+BASE_DECLARE_FEATURE(kCruxOnDeviceSpeechMultilingual);
 
 }  // namespace local_ai
 
-#endif  // BRAVE_COMPONENTS_LOCAL_AI_CORE_FEATURES_H_
+#endif  // CRUX_COMPONENTS_LOCAL_AI_CORE_FEATURES_H_

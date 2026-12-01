@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/brave_component_updater/browser/brave_on_demand_updater.h"
+#include "crux/components/crux_component_updater/browser/crux_on_demand_updater.h"
 #include "chrome/browser/browser_process.h"
 
 #if !BUILDFLAG(IS_ANDROID)
@@ -16,7 +16,7 @@ namespace component_updater {
 void OnCRLSetRegistered() {
 // https://github.com/brave/browser-android-tabs/issues/857
 #if !BUILDFLAG(IS_ANDROID)
-  brave_component_updater::BraveOnDemandUpdater::GetInstance()->EnsureInstalled(
+  crux_component_updater::CruxOnDemandUpdater::GetInstance()->EnsureInstalled(
       crl_set_extension_id);
 #endif
 }

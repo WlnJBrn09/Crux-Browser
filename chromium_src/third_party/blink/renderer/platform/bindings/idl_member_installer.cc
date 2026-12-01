@@ -22,8 +22,8 @@ bool IsConnectionConfig(const IDLMemberInstaller::AttributeConfig& config) {
 
 // static
 template <>
-PLATFORM_EXPORT void IDLMemberInstaller::BraveInstallAttributes<
-    BraveNavigatorAttributeInstallerTrait>(
+PLATFORM_EXPORT void IDLMemberInstaller::CruxInstallAttributes<
+    CruxNavigatorAttributeInstallerTrait>(
     v8::Isolate* isolate,
     const DOMWrapperWorld& world,
     v8::Local<v8::Template> instance_template,
@@ -45,8 +45,8 @@ PLATFORM_EXPORT void IDLMemberInstaller::BraveInstallAttributes<
 
 // static
 template <>
-PLATFORM_EXPORT void IDLMemberInstaller::BraveInstallAttributes<
-    BraveNavigatorAttributeInstallerTrait>(
+PLATFORM_EXPORT void IDLMemberInstaller::CruxInstallAttributes<
+    CruxNavigatorAttributeInstallerTrait>(
     v8::Isolate* isolate,
     const DOMWrapperWorld& world,
     v8::Local<v8::Object> instance_object,

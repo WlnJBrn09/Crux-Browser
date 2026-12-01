@@ -11,7 +11,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from PB.recipe_modules.brave.file.examples.full import Greeting
+from PB.recipe_modules.crux.file.examples.full import Greeting
 
 import post_process
 from recipe_api import RecipeScriptApi

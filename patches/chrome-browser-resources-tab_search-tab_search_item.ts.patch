@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/resources/tab_search/tab_search_item.ts b/chrome/browser/resources/tab_search/tab_search_item.ts
-index e42896207d5ede943896689e887a9bfa256d5620..f3fcf3563457b5415d85fd7d77e3c8ce1cedbbb7 100644
+index e42896207d5ede943896689e887a9bfa256d5620..30e69f0317645fb7c758df4c4d5c8cbf263c7be7 100644
 --- a/chrome/browser/resources/tab_search/tab_search_item.ts
 +++ b/chrome/browser/resources/tab_search/tab_search_item.ts
 @@ -217,7 +217,7 @@ export class TabSearchItemElement extends TabSearchItemBase {
@@ -7,7 +7,7 @@ index e42896207d5ede943896689e887a9bfa256d5620..f3fcf3563457b5415d85fd7d77e3c8ce
      const protocol = new URL(normalizeURL(data.tab.url)).protocol;
      if (protocol === 'chrome:') {
 -      this.$.secondaryTextInner.prepend(document.createTextNode('chrome://'));
-+      this.$.secondaryTextInner.prepend(document.createTextNode('brave://'));
++      this.$.secondaryTextInner.prepend(document.createTextNode('crux://'));
      }
    }
  

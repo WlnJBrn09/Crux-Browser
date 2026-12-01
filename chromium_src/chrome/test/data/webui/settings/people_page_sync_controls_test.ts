@@ -27,10 +27,10 @@ import {isVisible, microtasksFinished} from 'chrome://webui-test/test_util.js'
 import {getSyncAllPrefs} from './sync_test_util.js'
 import {TestSyncBrowserProxy} from './test_sync_browser_proxy.js'
 
-// Brave removes the payments toggle and adds an AI Chat one with a
+// Crux removes the payments toggle and adds an AI Chat one with a
 // lit_mangler. Check the result, since it applies silently if upstream changes
 // the template.
-suite('BraveSyncControls', () => {
+suite('CruxSyncControls', () => {
   // The AI Chat label is only registered in builds with AI Chat.
   const hasAiChat = loadTimeData.valueExists('aiChatCheckboxLabel')
   const aiChatTest = hasAiChat ? test : test.skip
@@ -58,7 +58,7 @@ suite('BraveSyncControls', () => {
     await microtasksFinished()
   }
 
-  // Brave's `cr-toggle` wraps a Nala toggle, which doesn't react to clicks on
+  // Crux's `cr-toggle` wraps a Nala toggle, which doesn't react to clicks on
   // the host. Report a user change the way the Nala toggle does.
   async function flipToggle(toggle: CrToggleElement) {
     await (toggle as unknown as {
@@ -76,7 +76,7 @@ suite('BraveSyncControls', () => {
   setup(async () => {
     // The AI Chat toggle is only rendered when sync of it is enabled.
     if (hasAiChat) {
-      loadTimeData.overrideValues({isBraveSyncAIChatEnabled: true})
+      loadTimeData.overrideValues({isCruxSyncAIChatEnabled: true})
     }
 
     browserProxy = new TestSyncBrowserProxy()

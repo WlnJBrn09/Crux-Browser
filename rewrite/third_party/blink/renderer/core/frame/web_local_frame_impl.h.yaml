@@ -11,7 +11,7 @@ substitutions:
   - description: |
       Declare WebLocalFrameImpl::SetOriginForClearWindowNameCheck
 
-      Overrides the WebLocalFrame method Brave adds; defined in the chromium_src
+      Overrides the WebLocalFrame method Crux adds; defined in the chromium_src
       web_local_frame_impl.cc override.
     regex:
       re_pattern: '(// WebLocalFrame overrides:)'

@@ -3,22 +3,22 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/browser/shell_integrations/buildflags/buildflags.gni")
-import("//brave/components/brave_vpn/common/buildflags/buildflags.gni")
-import("//brave/components/containers/buildflags/buildflags.gni")
-import("//brave/components/playlist/core/common/buildflags/buildflags.gni")
-import("//brave/components/request_otr/common/buildflags/buildflags.gni")
-import("//brave/components/speedreader/common/buildflags/buildflags.gni")
-import("//brave/components/text_recognition/common/buildflags/buildflags.gni")
-import("//brave/components/traffic_control/buildflags/buildflags.gni")
-import("//brave/resources/brave_grit.gni")
+import("//crux/browser/shell_integrations/buildflags/buildflags.gni")
+import("//crux/components/crux_vpn/common/buildflags/buildflags.gni")
+import("//crux/components/containers/buildflags/buildflags.gni")
+import("//crux/components/playlist/core/common/buildflags/buildflags.gni")
+import("//crux/components/request_otr/common/buildflags/buildflags.gni")
+import("//crux/components/speedreader/common/buildflags/buildflags.gni")
+import("//crux/components/text_recognition/common/buildflags/buildflags.gni")
+import("//crux/components/traffic_control/buildflags/buildflags.gni")
+import("//crux/resources/crux_grit.gni")
 import("//build/config/features.gni")
 import("//build/config/locales.gni")
 import("//extensions/buildflags/buildflags.gni")
 import("//pdf/features.gni")
 
 action("generate_command_metadata") {
-  command_files = [ "//brave/app/brave_command_ids.h" ]
+  command_files = [ "//crux/app/crux_command_ids.h" ]
   cc_template = "command_utils.cc.template"
 
   sources = command_files + [ cc_template ]
@@ -37,7 +37,7 @@ action("generate_command_metadata") {
 }
 
 source_set("command_ids") {
-  sources = [ "brave_command_ids.h" ]
+  sources = [ "crux_command_ids.h" ]
 
   if (!is_android) {
     sources +=
@@ -45,7 +45,7 @@ source_set("command_ids") {
     deps = [
       ":generate_command_metadata",
       "//base",
-      "//brave/components/resources:strings",
+      "//crux/components/resources:strings",
       "//chrome/app:branded_strings",
       "//chrome/app:command_ids",
       "//chrome/app:generated_resources",
@@ -57,10 +57,10 @@ source_set("command_ids") {
   }
 }
 
-brave_grit("brave_generated_resources_grit") {
+crux_grit("crux_generated_resources_grit") {
   defines = [
     "enable_ai_chat=$enable_ai_chat",
-    "enable_brave_vpn=$enable_brave_vpn",
+    "enable_crux_vpn=$enable_crux_vpn",
     "enable_containers=$enable_containers",
     "enable_pin_shortcut=$enable_pin_shortcut",
     "enable_playlist_webui=$enable_playlist_webui",
@@ -70,15 +70,15 @@ brave_grit("brave_generated_resources_grit") {
     "enable_traffic_control=$enable_traffic_control",
     "enable_psst=$enable_psst",
   ]
-  source = "brave_generated_resources.grd"
-  output_dir = "$root_gen_dir/brave"
+  source = "crux_generated_resources.grd"
+  output_dir = "$root_gen_dir/crux"
   outputs = [
-    "grit/brave_generated_resources.h",
-    "grit/brave_generated_resources_webui_strings.h",
-    "grit/brave_generated_resources_webui_strings.ts",
+    "grit/crux_generated_resources.h",
+    "grit/crux_generated_resources_webui_strings.h",
+    "grit/crux_generated_resources_webui_strings.ts",
 
     # This is needed for the includes and not the localized messages
-    "brave_generated_resources.pak",
+    "crux_generated_resources.pak",
   ]
 
   if (translate_genders) {
@@ -86,14 +86,14 @@ brave_grit("brave_generated_resources_grit") {
   }
 
   # grit clones every data_package <output> node per gender, including the
-  # lang-less "brave_generated_resources.pak" above.
+  # lang-less "crux_generated_resources.pak" above.
   foreach(gender_suffix, gender_suffixes - [ "" ]) {
-    outputs += [ "brave_generated_resources${gender_suffix}.pak" ]
+    outputs += [ "crux_generated_resources${gender_suffix}.pak" ]
   }
 
   foreach(locale, all_chrome_locales) {
     foreach(gender_suffix, gender_suffixes) {
-      outputs += [ "brave_generated_resources_${locale}${gender_suffix}.pak" ]
+      outputs += [ "crux_generated_resources_${locale}${gender_suffix}.pak" ]
     }
   }
 }
@@ -105,14 +105,14 @@ source_set("browser_tests") {
     defines = [ "HAS_OUT_OF_PROC_TEST_RUNNER" ]
 
     sources = [
-      "brave_main_delegate_browsertest.cc",
+      "crux_main_delegate_browsertest.cc",
       "command_utils_browsertest.cc",
     ]
 
     deps = [
       ":command_ids",
       "//base",
-      "//brave/components/commands/common",
+      "//crux/components/commands/common",
       "//chrome/app:command_ids",
       "//chrome/browser",
       "//chrome/browser/desktop_to_mobile_promos:utils",
@@ -133,19 +133,19 @@ source_set("browser_tests") {
 source_set("unit_tests") {
   testonly = true
   sources = [
-    "brave_main_delegate_unittest.cc",
+    "crux_main_delegate_unittest.cc",
     "feature_defaults_unittest.cc",
   ]
   if (!is_android) {
     sources += [ "command_utils_unittest.cc" ]
   }
-  if (enable_brave_vpn_v2_apps) {
+  if (enable_crux_vpn_v2_apps) {
     sources += [ "vpn_apps_branding_unittest.cc" ]
   }
   deps = [
     "//base",
     "//base/test:test_support",
-    "//brave/components/variations:buildflags",
+    "//crux/components/variations:buildflags",
     "//chrome/browser",
     "//chrome/browser:browser_features",
     "//chrome/browser/devtools",
@@ -226,7 +226,7 @@ source_set("unit_tests") {
   } else {
     deps += [
       ":command_ids",
-      "//brave/components/commands/common",
+      "//crux/components/commands/common",
       "//chrome/app:command_ids",
       "//chrome/browser/child_module",
       "//chrome/browser/default_browser",
@@ -245,8 +245,8 @@ source_set("unit_tests") {
   if (enable_extensions_core) {
     deps += [ "//extensions/common" ]
   }
-  if (enable_brave_vpn_v2_apps) {
-    deps += [ "//brave/components/brave_vpn/app/v2/shared" ]
+  if (enable_crux_vpn_v2_apps) {
+    deps += [ "//crux/components/crux_vpn/app/v2/shared" ]
   }
   if (enable_pdf) {
     deps += [ "//pdf:features" ]

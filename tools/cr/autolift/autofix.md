@@ -57,7 +57,7 @@ with the differences it lists.
      show it passing in most of the branch's runs, which makes it flaky. A new
      failure on one platform that a rerun might pass is flaky: rerun the check
      once, and list the test in the report; don't fix or filter it. Muted
-     TeamCity tests are already left out. A Brave test (in a `brave_*` binary)
+     TeamCity tests are already left out. A Crux test (in a `crux_*` binary)
      is fixed, never filtered to get CI green. A views unit test failing only on
      macOS may depend on hover: views tests there use the native screen, so
      `View::IsMouseHovered()` follows the bot's real cursor (cr160: a tab
@@ -82,17 +82,17 @@ with the differences it lists.
      generated lists' threshold (1% over 30 days) counts as confirmed. One
      confirmed upstream goes in
      `test/filters/generated/<binary>-<platform>.filter`, edited by hand in that
-     file's format, as the lists lag behind. One stable upstream has a Brave
+     file's format, as the lists lag behind. One stable upstream has a Crux
      cause to name in `test/filters/<binary>-<platform>.filter` (cr157:
      `AutofillCounterTest.TimeRanges` hangs as it does on Linux). A Glic test
-     goes in `<binary>.filter`, for every platform: Brave doesn't ship Glic.
+     goes in `<binary>.filter`, for every platform: Crux doesn't ship Glic.
      Glic tests include suites that don't say Glic, which `-*Glic*` misses:
      those under `chrome/browser/glic/`, those needing Glic for the profile
      (Skills), and those on a `GlicTestEnvironment` ("Not creating
      GlicTestEnvironmentService for ineligible profile" in the log).
    - **Upstream tests** (a Chromium binary: `unit_tests`, `browser_tests`,
-     `components_unittests`, ...): either Brave broke what the test checks,
-     which is a fix, or the test checks something Brave changes or disables,
+     `components_unittests`, ...): either Crux broke what the test checks,
+     which is a fix, or the test checks something Crux changes or disables,
      which is an entry in `test/filters/<binary>[-<platform>].filter`. Start
      from the test's entry under "Leads" in `ci-failures.md`: for each failed
      test, `ci-failures` lists the `tools/cr/codehealth/M<N>.md` items and
@@ -100,7 +100,7 @@ with the differences it lists.
      classes, or a fixture the range renamed into it, and the commits that last
      changed those filters. The tracker records the filters that stopped
      matching: upstream renamed the suite or test, turned a `TEST_F` into a
-     `TEST_P`, or added a subclass suite, and the test Brave disabled on purpose
+     `TEST_P`, or added a subclass suite, and the test Crux disabled on purpose
      runs again (cr159: `ProfileReportGeneratorTest.SignedInProfile` became
      `SyncingProfile`). A parameter suffix can be an enum-set bitstring, which
      shrinks when upstream drops an enum value, with no tracker lead
@@ -143,9 +143,9 @@ with the differences it lists.
    log, and listed as unverified.
 5. Verify each fix locally: build the targets it touches and run the tests that
    failed, as in [step 4](SKILL.md#4-linux-tests), and with step 6's build and
-   tests only for an Android failure. On a fresh out dir, build `brave:all`
-   first: a narrow target misses Brave's paks, and browser tests then crash in
-   `brave_component_loader.cc` ("invalid Brave Extension manifest") rather than
+   tests only for an Android failure. On a fresh out dir, build `crux:all`
+   first: a narrow target misses Crux's paks, and browser tests then crash in
+   `crux_component_loader.cc` ("invalid Crux Extension manifest") rather than
    where CI failed. Check filter entries by running the reported tests with step
    4's `runtest.py`, which applies every filter that does on CI, and checking
    that none of them runs: `--gtest_list_tests` ignores the filter file, so

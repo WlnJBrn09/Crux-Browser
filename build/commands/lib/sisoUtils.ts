@@ -39,7 +39,7 @@ export function writeSisoRc() {
 
     // Enable googlechrome config to build most targets with RBE. This is
     // disabled by default in Chromium to make only clang actions be
-    // RBE-buildable, but we can build most targets in Brave RBE infra.
+    // RBE-buildable, but we can build most targets in Crux RBE infra.
     ninjaFlags.push('-config googlechrome')
 
     // Disable remote execution and cache write if rbe_readonly is true.

@@ -83,7 +83,7 @@
 <translation id="1143142264369994168">Sertifika İmza Sahibi</translation>
 <translation id="1149617035358809955">Ödeme bilgilerinizin doldurulması için kimliğinizi doğrulayın</translation>
 <translation id="1150979032973867961">Bu sunucu <ph name="DOMAIN"/> olduğunu kanıtlayamadı. Bilgisayarınızın işletim sistemi, sunucunun güvenlik sertifikasına güvenmiyor. Bu durum, bir yanlış yapılandırmadan veya bağlantıya müdahale eden bir saldırgandan kaynaklanıyor olabilir.</translation>
-<translation id="1151858212483238980">Brave Cüzdan'da kayıtlı kartları otomatik doldurabilirsiniz</translation>
+<translation id="1151858212483238980">Crux Cüzdan'da kayıtlı kartları otomatik doldurabilirsiniz</translation>
 <translation id="1151972924205500581">Şifre gerekiyor</translation>
 <translation id="1156303062776767266">Yerel veya paylaşılan bir dosyayı görüntülüyorsunuz</translation>
 <translation id="1158211211994409885"><ph name="HOST_NAME"/> bağlantıyı beklenmedik şekilde kapattı.</translation>
@@ -120,7 +120,7 @@ Aksi halde bu işlem gizlilik ayarlarınız tarafından engellenecek. Buna izin 
 <translation id="1201402288615127009">İleri</translation>
 <translation id="1201895884277373915">Bu siteden daha çok</translation>
 <translation id="1204184165594298176">{0,plural, =1{Dosyanın kopyalanması engellendi}other{<ph name="FILE_COUNT"/> dosyanın kopyalanması engellendi}}</translation>
-<translation id="1205344127823614428">Brave Cüzdan'da kayıtlı kartları otomatik doldurabilirsiniz.</translation>
+<translation id="1205344127823614428">Crux Cüzdan'da kayıtlı kartları otomatik doldurabilirsiniz.</translation>
 <translation id="1206967143813997005">Başlangıç anahtarlı imza hatalı</translation>
 <translation id="1209206284964581585">Şimdilik gizle</translation>
 <translation id="121201262018556460"><ph name="DOMAIN"/> alanına ulaşmayı denediniz, ancak sunucu zayıf anahtar içeren bir sertifika sundu. Bir saldırgan özel anahtarı ele geçirmiş olabilir ve sunucu beklediğiniz sunucu olmayabilir (bir saldırganla irtibat kuruyor olabilirsiniz).</translation>
@@ -193,7 +193,7 @@ Aksi halde bu işlem gizlilik ayarlarınız tarafından engellenecek. Buna izin 
 <translation id="1323433172918577554">Daha Fazla Göster</translation>
 <translation id="1326962902431997202">Üstü çizili</translation>
 <translation id="1330449323196174374">Sola doğru iki kırımlı katlama</translation>
-<translation id="1330952240988133220">Redress numarasını Brave Cüzdan'a kaydedin</translation>
+<translation id="1330952240988133220">Redress numarasını Crux Cüzdan'a kaydedin</translation>
 <translation id="133173645041092770">Web sitesini kapat</translation>
 <translation id="7490780823719296122">Crux Dinozor Oyununu Oyna</translation>
 <translation id="1333989956347591814">Etkinliğiniz şunlar tarafından <ph name="BEGIN_EMPHASIS"/>yine de görülebilir<ph name="END_EMPHASIS"/>:
@@ -234,7 +234,7 @@ Aksi halde bu işlem gizlilik ayarlarınız tarafından engellenecek. Buna izin 
 <translation id="1392813880755413602">OpenDocument Sunusu</translation>
 <translation id="139305205187523129"><ph name="HOST_NAME"/> hiç veri göndermedi.</translation>
 <translation id="3712921739204033421">Ziyaret etmeye çalıştığınız sitedeki saldırganlar, yazılım yüklemeniz veya şifreleriniz, telefon ya da kredi kartı numaralarınız gibi bilgileri vermeniz için sizi kandırabilir. Crux, güvenli bir alana dönmenizi önemle tavsiye eder. <ph name="BEGIN_LEARN_MORE_LINK"/>Bu uyarı hakkında daha fazla bilgi edinin<ph name="END_LEARN_MORE_LINK"/>.</translation>
-<translation id="1397342126322860141">Kimlik kartını Brave Cüzdan'a güvenli şekilde ekleyin</translation>
+<translation id="1397342126322860141">Kimlik kartını Crux Cüzdan'a güvenli şekilde ekleyin</translation>
 <translation id="1398743098754840707">Buraya eklediğiniz sitelere, sekme açık olsa bile yanıtlar için başvurulmaz. Eklediğiniz bir site şu anda bir sohbet dizisinde kullanılıyorsa sohbet dizisinin bu siteyi referans almayı bırakması 30 dakikayı bulabilir.</translation>
 <translation id="1403359480263156644">Kart sahibinin adı güncellendi</translation>
 <translation id="1405567553485452995">Açık Yeşil</translation>
@@ -248,7 +248,7 @@ Aksi halde bu işlem gizlilik ayarlarınız tarafından engellenecek. Buna izin 
 <translation id="1410306713026702438"><ph name="SUGGESTION_TITLE"/>, <ph name="SUGGESTION_DESCRIPTION"/>. <ph name="SUGGESTION_TYPE"/>. <ph name="GROUP_HEADER"/> grubunda <ph name="NUM_MATCHES_IN_GROUP"/> eşleşmeden <ph name="MATCH_POSITION"/>.</translation>
 <translation id="5565716707643679513">Etkinliğiniz bu cihazı kullanan diğer kullanıcılar tarafından görülmediğinden daha gizli bir şekilde göz atabilirsiniz. Bu durum, Crux da dahil olmak üzere ziyaret ettiğiniz web siteleri ve kullandıkları hizmetler tarafından verilerin toplanma şeklini değiştirmez. Yine de indirdikleriniz, yer işaretleri ve okuma listesi öğeleri kaydedilir.</translation>
 <translation id="1410941016594047814">Zarf Invite</translation>
-<translation id="1413235258620101697">Daha hızlı ödeme için bu kartın CVC'si şifrelenerek Brave Cüzdan'a kaydedilecek</translation>
+<translation id="1413235258620101697">Daha hızlı ödeme için bu kartın CVC'si şifrelenerek Crux Cüzdan'a kaydedilecek</translation>
 <translation id="1413809658975081374">Gizlilik hatası</translation>
 <translation id="6006692928813519684">Crux'da indirilenleri yönet düğmesi, Crux'da indirdiğiniz dosyaları yönetmek için etkinleştirin</translation>
 <translation id="8391202476140680728">Kayıtlı otomatik ödeme yönteminiz bu ödeme için kullanılabilir. Crux'da e-cüzdanı devre dışı bırakmak için <ph name="BEGIN_LINK1"/>ödeme ayarlarınıza<ph name="END_LINK1"/> gidin.</translation>
@@ -259,7 +259,7 @@ Aksi halde bu işlem gizlilik ayarlarınız tarafından engellenecek. Buna izin 
 <translation id="1422930527989633628">Yakındaki Bluetooth cihazları bulmak isteyebilir</translation>
 <translation id="142559998533702194">Yükleme başarısız</translation>
 <translation id="1426410128494586442">Evet</translation>
-<translation id="1899961398372446111">Brave tarayıcı, hassas bilgileri göstermeye çalışıyor</translation>
+<translation id="1899961398372446111">Crux tarayıcı, hassas bilgileri göstermeye çalışıyor</translation>
 <translation id="1428146450423315676">Yığınlayıcı 7</translation>
 <translation id="142858679511221695">Bulut kullanıcısı</translation>
 <translation id="1429080515485835353">Kendinden Yapışkanlı Film</translation>
@@ -275,7 +275,7 @@ Aksi halde bu işlem gizlilik ayarlarınız tarafından engellenecek. Buna izin 
 <translation id="1445896388055045436">Ödeme sırasında kullanılabilen kart avantajlarını ve ödülleri göster. Kart sağlayıcının şartları geçerlidir.</translation>
 <translation id="1447067628680007684">(x86_64)</translation>
 <translation id="1448166547804028941">"<ph name="DATA_CONTROLS_FIRST_KEY_SET"/>" anahtarları, "<ph name="DATA_CONTROLS_SECOND_KEY_SET"/>" anahtarlarıyla aynı sözlükte ayarlanamaz</translation>
-<translation id="1449251255954293933">Redress numarasını Brave Cüzdan'a kaydedin</translation>
+<translation id="1449251255954293933">Redress numarasını Crux Cüzdan'a kaydedin</translation>
 <translation id="1455413310270022028">Silgi</translation>
 <translation id="1456749217800922313">Doğrulama kodu</translation>
 <translation id="1457992721081300557">{NUM_REVIEWS,plural, =0{0 yorumu göster}=1{1 yorumu göster}other{# yorumun tümünü göster}}</translation>
@@ -367,7 +367,7 @@ Aksi halde bu işlem gizlilik ayarlarınız tarafından engellenecek. Buna izin 
 <translation id="1611854593425834707">Yayın için cihaz listesini kapatın</translation>
 <translation id="1615178538289490617"><ph name="PORT_NAME"/> için erişim iznini iptal et</translation>
 <translation id="1615402009686901181">Yönetici politikası ekranda gizli içerik varken ekran görüntüsü almaya izin vermiyor</translation>
-<translation id="5716510827141729993">Brave Arama'ya bu sayfa hakkında soru sorun</translation>
+<translation id="3898332460588192060">Crux Arama'ya bu sayfa hakkında soru sorun</translation>
 <translation id="1619007254056372606">Cihaz üzerindeki site verilerini yönetin</translation>
 <translation id="1619648179761984213"><ph name="USER_DISPLAY_NAME"/> bir sekmeyi kaldırdı</translation>
 <translation id="1620510694547887537">Kamera</translation>
@@ -440,7 +440,7 @@ Aksi halde bu işlem gizlilik ayarlarınız tarafından engellenecek. Buna izin 
 <translation id="173080396488393970">Bu kart türü desteklenmiyor</translation>
 <translation id="1731563515262205847">ML-DSA-65</translation>
 <translation id="1732445923934584865">Bunun yerine yüz yüze sor</translation>
-<translation id="1732796940245838248">Brave Cüzdan'daki redress numarasını güncelleyin</translation>
+<translation id="1732796940245838248">Crux Cüzdan'daki redress numarasını güncelleyin</translation>
 <translation id="1733064249834771892">yazı tipleri</translation>
 <translation id="1733762317901693627">Normalde güvenli olan siteler bile bazen saldırganlar tarafından ele geçirilebilir. <ph name="BEGIN_LINK"/>Güvenli olmayan bu siteyi<ph name="END_LINK"/> yalnızca riskleri anladığınızdan eminseniz ziyaret edin.</translation>
 <translation id="1734864079702812349">Amex</translation>
@@ -483,12 +483,12 @@ Aksi halde bu işlem gizlilik ayarlarınız tarafından engellenecek. Buna izin 
 <translation id="180757923930449935">(64-bit emülasyonlu)</translation>
 <translation id="180991881384371158">CVC'niz, kartınızın arka tarafında yer alır. Bu, imza kutusunun sağ üst tarafında bulunan son 3 hanedir.</translation>
 <translation id="1810391395243432441">Ekran kilidinizle şifreleri koruyun</translation>
-<translation id="7568195494933907255">Kartınızı kaydederek daha hızlı ödeme yapabilirsiniz. Kart ayrıntıları, cihazınızda Brave'a kaydedilir.</translation>
+<translation id="7568195494933907255">Kartınızı kaydederek daha hızlı ödeme yapabilirsiniz. Kart ayrıntıları, cihazınızda Crux'a kaydedilir.</translation>
 <translation id="1812527064848182527">yatay</translation>
 <translation id="18139523105317219">EDI Grup Adı</translation>
 <translation id="1816436748874040213">Paylaşılan sekmeleri kaydırmak ve yakınlaştırmak için izin isteyebilir</translation>
 <translation id="1816707915923025275">Tarama geçmişinizde arama yapmak için @history yazın</translation>
-<translation id="1816771466809215784">Ödeme sırasında otomatik olarak doldurulması için bu kartın sahibinin adını Brave Cüzdan'a kaydedin</translation>
+<translation id="1816771466809215784">Ödeme sırasında otomatik olarak doldurulması için bu kartın sahibinin adını Crux Cüzdan'a kaydedin</translation>
 <translation id="6170014364874548690">Rol: Crux ipucu. Erişilebilirlik etiketi: <ph name="CHROME_TIP"/></translation>
 <translation id="182139138257690338">otomatik indirmeler</translation>
 <translation id="1821930232296380041">Geçersiz istek veya istek parametreleri</translation>
@@ -496,7 +496,7 @@ Aksi halde bu işlem gizlilik ayarlarınız tarafından engellenecek. Buna izin 
 <translation id="1823768272150895732">Yazı tipi</translation>
 <translation id="1824402189105105503">Sekizinci Rulo</translation>
 <translation id="1826516787628120939">Kontrol ediliyor</translation>
-<translation id="1829026591231985685">Ayarlarda Brave Cüzdan'a bilgi kaydetme</translation>
+<translation id="1829026591231985685">Ayarlarda Crux Cüzdan'a bilgi kaydetme</translation>
 <translation id="1832474362231610822">Fotoğraf, OneDrive'a kaydedildi</translation>
 <translation id="1832730227369924598">Masaüstü senkronizasyonu</translation>
 <translation id="1837606605602726453">Yönetici, uzantıya açıkça izin verdiği veya uzantıyı engellendiği için risk puanı ve kategoriler yoksayıldı.</translation>
@@ -534,7 +534,7 @@ Aksi halde bu işlem gizlilik ayarlarınız tarafından engellenecek. Buna izin 
 <translation id="1902576642799138955">Geçerlilik Süresi</translation>
 <translation id="1908217026282415406">Kamera kullanma ve hareket ettirme</translation>
 <translation id="1908690643053136980">Yöneticiniz bu sitede <ph name="PERMISSION"/> erişimine izin vermedi</translation>
-<translation id="1912750443952232242">Kimlik kartını Brave Cüzdan'a kaydedin</translation>
+<translation id="1912750443952232242">Kimlik kartını Crux Cüzdan'a kaydedin</translation>
 <translation id="1913037223029790376">Bu sanal kart için CVC kullanın</translation>
 <translation id="191374271204266022">JSON olarak kopyala</translation>
 <translation id="1914326953223720820">Sıkıştırma Açma Hizmeti</translation>
@@ -576,7 +576,7 @@ Aksi halde bu işlem gizlilik ayarlarınız tarafından engellenecek. Buna izin 
 <translation id="1978555033938440688">Donanım Yazılımı Sürümü</translation>
 <translation id="1979156660928743046">Medya Bilgileri</translation>
 <translation id="1980625250417123895">Benimle beyin fırtınası yap</translation>
-<translation id="8152900367508796729">Aramalarınız, en iyi eşleşmeler ve sayfa içerikleri Brave'a gönderilir. Veriler, yapay zekanın geliştirilmesi için inceleme uzmanları tarafından kullanılmaz. Kuruluşunuz istediği zaman bu ayarları değiştirebilir.</translation>
+<translation id="8152900367508796729">Aramalarınız, en iyi eşleşmeler ve sayfa içerikleri Crux'a gönderilir. Veriler, yapay zekanın geliştirilmesi için inceleme uzmanları tarafından kullanılmaz. Kuruluşunuz istediği zaman bu ayarları değiştirebilir.</translation>
 <translation id="1988881251331415125">Yazım doğruysa <ph name="BEGIN_LINK"/>Bağlantı Teşhisi'ni çalıştırmayı deneyin<ph name="END_LINK"/>.</translation>
 <translation id="1991370806334788445">Üçüncü taraf çerezlerine izin vermeyi deneyin. Bu durumda, internette gezinirken daha az korunursunuz ancak site özelliklerinin beklendiği gibi çalışma olasılığı daha yüksektir.</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -659,7 +659,7 @@ Aksi halde bu işlem gizlilik ayarlarınız tarafından engellenecek. Buna izin 
 <translation id="6784184792058110227">Crux Tarayıcı Bulut Yönetimi devre dışı bırakıldığı için yoksayıldı.</translation>
 <translation id="2122214041802369259">Yüksek Fiyatlı</translation>
 <translation id="2122719317867821810">Bu politika beklendiği gibi çalışıyor, ancak başka bir yerde ayarlanmış çakışan bir değeri geçersiz kılıyor.</translation>
-<translation id="2124081665399116863">Brave Cüzdan'daki aracı güncelleyin</translation>
+<translation id="2124081665399116863">Crux Cüzdan'daki aracı güncelleyin</translation>
 <translation id="2126374524350484896">PDF üreticisi:</translation>
 <translation id="2127090458081644412">Şifre bu cihaza kaydedildi</translation>
 <translation id="2127747486437921899">İtalik</translation>
@@ -761,7 +761,7 @@ Aksi halde bu işlem gizlilik ayarlarınız tarafından engellenecek. Buna izin 
 <translation id="2268044343513325586">Hassaslaştır</translation>
 <translation id="2268966938956566076"><ph name="MINUTES"/> dk. sonra yükle</translation>
 <translation id="2270484714375784793">Telefon numarası</translation>
-<translation id="2274179746480077483">Gmail ve Brave Fotoğraflar gibi uygulamalardaki bilgileri otomatik doldurur. Kişisel Zeka tarafından desteklenir.</translation>
+<translation id="2274179746480077483">Gmail ve Crux Fotoğraflar gibi uygulamalardaki bilgileri otomatik doldurur. Kişisel Zeka tarafından desteklenir.</translation>
 <translation id="2276057643614339130">Yazdırma tabanı</translation>
 <translation id="2277103315734023688">İleri Sar</translation>
 <translation id="2277753418458118549">Bağlantı ayrıntılarını göster</translation>
@@ -794,7 +794,7 @@ Aksi halde bu işlem gizlilik ayarlarınız tarafından engellenecek. Buna izin 
 <translation id="2321291402658100099">Bilgileri yönet</translation>
 <translation id="2322254345061973671">{COUNT,plural, =1{1 pencere}other{# pencere}}</translation>
 <translation id="2325722389016720813">Otomatik tamamlamalar için yukarı veya aşağı ok tuşuna basın. Otomatik tamamlama için yazmaya başlayın.</translation>
-<translation id="2326283484705860548">Artık Brave Cüzdan üzerinden daha fazla bilgiyi otomatik doldurabilirsiniz</translation>
+<translation id="2326283484705860548">Artık Crux Cüzdan üzerinden daha fazla bilgiyi otomatik doldurabilirsiniz</translation>
 <translation id="2326747055382936979">Gelişmiş otomatik doldurmayı yönetme</translation>
 <translation id="2328651992442742497">İzin veriliyor (varsayılan)</translation>
 <translation id="2330137317877982892"><ph name="CREDIT_CARD"/> için kullanım süresi sonu: <ph name="EXPIRATION_DATE_ABBR"/></translation>
@@ -840,7 +840,7 @@ Aksi halde bu işlem gizlilik ayarlarınız tarafından engellenecek. Buna izin 
 <translation id="2396249848217231973">Silmeyi &amp;geri al</translation>
 <translation id="7120899293711323815">Bu IBAN, diğer Crux hizmetlerinde kullanabilmeniz için Crux Hesabınıza kaydedildi.</translation>
 <translation id="2400263725572336749">Pasaport ekleyin</translation>
-<translation id="2400271059665846158">Bağlılık kartlarınızı Brave Cüzdan'da yönetin</translation>
+<translation id="2400271059665846158">Bağlılık kartlarınızı Crux Cüzdan'da yönetin</translation>
 <translation id="2400600116338235695">Seri bağlantı noktalarına bağlanmak isteyebilir</translation>
 <translation id="2403474027143565107">Tam</translation>
 <translation id="240450251994300576">İkincil Başlık Logosu</translation>
@@ -857,7 +857,7 @@ Aksi halde bu işlem gizlilik ayarlarınız tarafından engellenecek. Buna izin 
 <translation id="2438874542388153331">Sağda dörtlü delik</translation>
 <translation id="2442033148418774391">Gizliliği korunan daha akıllı otomatik doldurma bildirimi kapatıldı</translation>
 <translation id="2448295565072560657">Giriş yaptığınızda bu cihaza bağlı çevre birimleri</translation>
-<translation id="2450019289047528273">Brave Cüzdan'daki ödeme yöntemleri ve diğer bilgiler</translation>
+<translation id="2450019289047528273">Crux Cüzdan'daki ödeme yöntemleri ve diğer bilgiler</translation>
 <translation id="2451201933352935301"><ph name="URL"/> tüm ekranlarınızda pencereleri yönetmek istiyor</translation>
 <translation id="2451607499823206582">İzleniyor</translation>
 <translation id="2452837234288608067">Bu konuda yardımcı olamadım. Tekrar deneyin.</translation>
@@ -876,7 +876,7 @@ Aksi halde bu işlem gizlilik ayarlarınız tarafından engellenecek. Buna izin 
 <translation id="2469153820345007638">1'den N'ye sıralı</translation>
 <translation id="24699311393038040">Kağıt (Kaplanmış)</translation>
 <translation id="2471632709106952369">Karşılaştırma tabloları</translation>
-<translation id="2472396075297339227">Known Traveler Number'ı Brave Cüzdan'a kaydedin</translation>
+<translation id="2472396075297339227">Known Traveler Number'ı Crux Cüzdan'a kaydedin</translation>
 <translation id="4571781197780226095">Diğer Crux verileri</translation>
 <translation id="247903268499247848">Hareket ve ışık sensörlerine izin verilmiyor</translation>
 <translation id="2479148705183875116">Ayarlar'a git</translation>
@@ -900,10 +900,10 @@ Aksi halde bu işlem gizlilik ayarlarınız tarafından engellenecek. Buna izin 
 <translation id="2505063700931618106">Kart bilgileri kaydedildi</translation>
 <translation id="2505268675989099013">Hesabı Koru</translation>
 <translation id="2508626115198287271"><ph name="BENEFIT_DESCRIPTION"/> (şartlar geçerlidir)</translation>
-<translation id="251033673027346551"><ph name="BEGIN_LINK"/>Veri ve gizlilik tercihlerini<ph name="END_LINK"/> yönetmek için Brave Cüzdan'ı ziyaret edin.</translation>
+<translation id="251033673027346551"><ph name="BEGIN_LINK"/>Veri ve gizlilik tercihlerini<ph name="END_LINK"/> yönetmek için Crux Cüzdan'ı ziyaret edin.</translation>
 <translation id="2512101340618156538">İzin verilmiyor (varsayılan)</translation>
 <translation id="4242019586733557890">Crux'u varsayılan tarayıcı olarak ayarlama düğmesi, Crux'u iOS ayarlarından sistemin varsayılan tarayıcısı olarak ayarlamak için Enter'a basın</translation>
-<translation id="4720335700993112610"><ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> adresinde Brave Hesabınızın başka biçimlerde tarama geçmişi olabilir. Örneğin, <ph name="BEGIN_LINK_GAA"/>Gemini Uygulamaları Etkinliğinizdeki<ph name="END_LINK_GAA"/> otomatik gezinme ziyaretleri</translation>
+<translation id="4720335700993112610"><ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> adresinde Crux Hesabınızın başka biçimlerde tarama geçmişi olabilir. Örneğin, <ph name="BEGIN_LINK_GAA"/>Gemini Uygulamaları Etkinliğinizdeki<ph name="END_LINK_GAA"/> otomatik gezinme ziyaretleri</translation>
 <translation id="2515629240566999685">Bulunduğunuz bölgedeki sinyali kontrol edin</translation>
 <translation id="2518584823165598232">Bu kart kullanılamıyor. Lütfen kart sağlayıcınızla iletişime geçin.</translation>
 <translation id="2521385132275182522">Sağ altta tel zımba</translation>
@@ -971,7 +971,7 @@ Aksi halde bu işlem gizlilik ayarlarınız tarafından engellenecek. Buna izin 
 <translation id="2625385379895617796">Saatiniz ileri</translation>
 <translation id="262745152991669301">USB cihazlara bağlanmak isteyebilir</translation>
 <translation id="2627847595568876492">PDF'deki metin çıkarılıyor...</translation>
-<translation id="6484547507342500969">Bu sunucu, web trafiği şifreleme için Brave veya sistem yapılandırmanız tarafından güvenilmeyen bir güvenlik sertifikası kullandığından <ph name="DOMAIN"/> olduğunu kanıtlayamadı. Bu durum, yanlış yapılandırmadan veya bağlantınıza müdahale eden bir saldırgandan kaynaklanıyor olabilir.</translation>
+<translation id="6484547507342500969">Bu sunucu, web trafiği şifreleme için Crux veya sistem yapılandırmanız tarafından güvenilmeyen bir güvenlik sertifikası kullandığından <ph name="DOMAIN"/> olduğunu kanıtlayamadı. Bu durum, yanlış yapılandırmadan veya bağlantınıza müdahale eden bir saldırgandan kaynaklanıyor olabilir.</translation>
 <translation id="2628224721443278970">Microsoft OneDrive'da oturum açın</translation>
 <translation id="2631059741268498165">Yöneticiniz bu cihazı devre dışıyken buldu. Cihaz yeniden etkinleştirildi ve şu anda kullanıma hazır.</translation>
 <translation id="2634124572758952069"><ph name="HOST_NAME"/> ana makinesinin sunucu IP adresi bulunamadı.</translation>
@@ -1177,7 +1177,7 @@ Aksi halde bu işlem gizlilik ayarlarınız tarafından engellenecek. Buna izin 
 <translation id="3030331669969285614">Zarar veren bir değişikliği önleyen ya da geri alan bu flag'ler yalnızca sınırlı bir süre boyunca kullanılabilir.</translation>
 <translation id="1164711204843767765">Ev adresiniz, Crux hizmetlerinde işlerinizi halletmenize yardımcı olabilir. Örneğin, daha alakalı Arama sonuçları ve Crux Haritalar'da daha doğru yol tarifleri alabilirsiniz. Adresinizi <ph name="BEGIN_LINK"/>Crux Hesabınızda (<ph name="ACCOUNT"/>)<ph name="END_LINK"/> düzenleyebilir veya silebilirsiniz.</translation>
 <translation id="3033777742142108756">Şu anda hareket ve ışık sensörlerine izin veriliyor</translation>
-<translation id="853276203654056047">Crux'da Crux Arama</translation>
+<translation id="232214647395863915">Crux'da Crux Arama</translation>
 <translation id="3034526003882782781">Kaydırma ve yakınlaştırmaya izin veriliyor</translation>
 <translation id="3037177537145227281">Fiyat takip ediliyor</translation>
 <translation id="3037605927509011580">Hay aksi!</translation>
@@ -1272,7 +1272,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="3190736958609431397">Takibi bırak</translation>
 <translation id="3194737229810486521"><ph name="URL"/>, cihazınıza kalıcı olarak veri depolamak istiyor</translation>
 <translation id="3194765668709099364">Klarna</translation>
-<translation id="3194768112587954116">Sürücü belgesini Brave Cüzdan'a ekleyin</translation>
+<translation id="3194768112587954116">Sürücü belgesini Crux Cüzdan'a ekleyin</translation>
 <translation id="3195213714973468956"><ph name="SERVER_NAME"/> üzerinde <ph name="PRINTER_NAME"/></translation>
 <translation id="3196374699162453920">Rezervasyon kodu</translation>
 <translation id="3196902089458890316">Daha iyi yanıtlar almak için alakalı sekmeler her zaman paylaşılsın mı?</translation>
@@ -1308,7 +1308,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="323585066388831737">Açık Kırmızı</translation>
 <translation id="3235902901585019063">Yerel dosyalar <ph name="DATE_TIME"/> tarihinde silinecek. Kritik iş veya kişisel verilerinizin harici bir depolama alanına kaydedildiğinden emin olun.</translation>
 <translation id="3236212803136366317">Kart avantajları</translation>
-<translation id="3237427677128462778">Brave Cüzdan'a kaydedilemedi</translation>
+<translation id="3237427677128462778">Crux Cüzdan'a kaydedilemedi</translation>
 <translation id="3240683217920639535"><ph name="MANAGE_CHROME_THEMES_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Tarayıcınızın görünümünü özelleştirmek için sekmeye, ardından Enter'a basın</translation>
 <translation id="3243131902823383230"><ph name="MANUFACTURER"/> Dizüstü Bilgisayar</translation>
 <translation id="3243650379537999343">Çiz</translation>
@@ -1332,7 +1332,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="6184039869475626441">Yöneticiniz profilinizde ve tarayıcınızda uzaktan değişiklik yapabilir, raporlama aracılığıyla tarayıcı hakkındaki bilgileri analiz edebilir ve diğer gerekli görevleri yerine getirebilir. Bu cihazdaki etkinlikler Crux dışında da yönetilebilir. <ph name="BEGIN_LINK"/>Daha fazla bilgi<ph name="END_LINK"/></translation>
 <translation id="3273757719652748628">IBAN'ı kaydet alt sayfası tam ekranda açıldı.</translation>
 <translation id="327455571215090823">Gizliliği korunan, daha akıllı otomatik doldurma özelliği</translation>
-<translation id="3280440382387335343">Brave Cüzdan'daki pasaportu güvenli bir şekilde güncelleyin</translation>
+<translation id="3280440382387335343">Crux Cüzdan'daki pasaportu güvenli bir şekilde güncelleyin</translation>
 <translation id="3281350579597955952">{0,plural, =1{Yönetici politikası bu dosyayı <ph name="DESTINATION_NAME"/> hedefinde açmanızı önermiyor}other{Yönetici politikası bu dosyaları <ph name="DESTINATION_NAME"/> hedefinde açmanızı önermiyor}}</translation>
 <translation id="3282085321714087552">Kuruluşunuz (<ph name="ENROLLMENT_DOMAIN"/>), aşağıdaki web sitelerine ayarlar ve politikalar gibi bazı bilgiler gönderdi.</translation>
 <translation id="3286372614333682499">dikey</translation>
@@ -1383,7 +1383,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="3380864720620200369">İstemci Kimliği:</translation>
 <translation id="3383566085871012386">Mevcut öncelik sırası</translation>
 <translation id="3383713837163550889">Yerel dosyalarınız 1 dakika içinde silinecek</translation>
-<translation id="33837817515081754">Brave Cüzdan'a Known Traveler Number ekleyin</translation>
+<translation id="33837817515081754">Crux Cüzdan'a Known Traveler Number ekleyin</translation>
 <translation id="3384522979010096022">Kuruluşunuz bu siteyi görüntülemenize izin vermiyor</translation>
 <translation id="3391030046425686457">Teslimat adresi</translation>
 <translation id="3391482648489541560">dosya düzenleme</translation>
@@ -1406,7 +1406,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="3422472998109090673"><ph name="HOST_NAME"/> ana makinesine şu anda ulaşılamıyor.</translation>
 <translation id="3422794267539320056">Oynamak için dinozora dokunun veya boşluk tuşuna basın</translation>
 <translation id="3423742043356668186">Sistem tarafından belirtilen</translation>
-<translation id="3426672782316020729">Brave Cüzdan'daki pasaportu güncelleyin</translation>
+<translation id="3426672782316020729">Crux Cüzdan'daki pasaportu güncelleyin</translation>
 <translation id="3427342743765426898">&amp;Düzenlemeyi Yeniden Yap</translation>
 <translation id="3428151540071562330">DnsOverHttpsTemplates sunucu şablonu URI'larından biri veya daha fazlası geçersiz olduğundan kullanılmayacak.</translation>
 <translation id="3432601291244612633">Sayfayı kapat</translation>
@@ -1429,7 +1429,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="3461824795358126837">Vurgulayıcı</translation>
 <translation id="3462200631372590220">Gelişmiş bilgileri gizle</translation>
 <translation id="4022994569606205921"><ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Crux'a bu sayfa hakkında soru sormak için Enter tuşuna basın</translation>
-<translation id="3465972433695735758">Bu PDF'ye erişilemiyor. Brave Yapay Zeka desteğiyle metin çıkarıldı</translation>
+<translation id="3465972433695735758">Bu PDF'ye erişilemiyor. Crux Yapay Zeka desteğiyle metin çıkarıldı</translation>
 <translation id="3468054117417088249"><ph name="TAB_SWITCH_SUFFIX"/>, şu anda açık, açık Sekmeye geçmek için Sekmeye ve sonra enter tuşuna basın</translation>
 <translation id="3472469028191701821">Yeni sekmede açılır</translation>
 <translation id="1580571216315407285">Crux'daki yazı tiplerini özelleştirin düğmesi, Crux'daki yazı tipi boyutlarını ve yazı tiplerini özelleştirmek için etkinleştirin</translation>
@@ -1455,7 +1455,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="3517264445792388751">Dosya sistemi, yöneticiniz tarafından devre dışı bırakıldı</translation>
 <translation id="3518941727116570328">Birden çok nesne işleme</translation>
 <translation id="3519670528214225835">Siz sorun, <ph name="KEYWORD_SUFFIX"/> yanıtlasın</translation>
-<translation id="3520762308733579540">Brave Cüzdan'a araç ekleyin</translation>
+<translation id="3520762308733579540">Crux Cüzdan'a araç ekleyin</translation>
 <translation id="3525130752944427905">10 x 14 inç</translation>
 <translation id="3525435918300186947">MIDI cihazları kontrol edilip yeniden programlansın mı?</translation>
 <translation id="3527624163937328588">Eki kaldır</translation>
@@ -1481,7 +1481,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="3549904448933807997">Tarayıcılar ve profillerle ilgili bilgiler (kişisel ve iş profilleri dahil)</translation>
 <translation id="3552155506104542239">Uyarı: Bu politika <ph name="POLICY_NAME"/> ile çakıştığından Android uygulamalarını etkilemeyecektir. Bunun dışında politika beklendiği şekilde çalışmaktadır.</translation>
 <translation id="3552297013052089404">Sans-Serif Yazı Tipi</translation>
-<translation id="3558335486599406178">IBAN, Brave Cüzdan'a kaydedildi</translation>
+<translation id="3558335486599406178">IBAN, Crux Cüzdan'a kaydedildi</translation>
 <translation id="3558573058928565255">Gündüz</translation>
 <translation id="3559897352860026926">Yöneticinizden <ph name="CLOUD_PROVIDER"/> yapılandırma ayarlarını doğrulamasını isteyin.</translation>
 <translation id="3560824484345057728">İlgili siteleri göster</translation>
@@ -1599,7 +1599,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="3519972404343956940">Crux tarayıcının şifreleri otomatik olarak doldurması için artık parmak iziniz gerekmeyecek</translation>
 <translation id="3729811201279509483">Sekmeleri manuel olarak ekleme</translation>
 <translation id="3732370487905329239">Tahmini teslim tarihi</translation>
-<translation id="8656776619448807468">Brave tarayıcı, <ph name="APP_NAME"/> adresinde hassas bilgilerinizi doldurmaya çalışıyor.</translation>
+<translation id="8656776619448807468">Crux tarayıcı, <ph name="APP_NAME"/> adresinde hassas bilgilerinizi doldurmaya çalışıyor.</translation>
 <translation id="3738166223076830879">Tarayıcınız, kuruluşunuz tarafından yönetilmektedir.</translation>
 <translation id="3739842843727261045">Beğenme düğmesini tıkladığınızda bu sonuçların hoşunuza gittiğine dair geri bildirim gönderilir.</translation>
 <translation id="3740447166056383374">Kopyalamadan önce dosyaların incelenmesi gerekir</translation>
@@ -1785,7 +1785,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="4059523390906550209">Hassas verilerin korunması hakkında daha fazla bilgi</translation>
 <translation id="4060883793524802469">Tablolardan kaldır</translation>
 <translation id="4061573458783426621">Tarama, OneDrive'a kaydedilemiyor</translation>
-<translation id="7022955130848497285">Brave, ayarları değiştirmeden önce kimliğinizi doğrulamak istiyor</translation>
+<translation id="7022955130848497285">Crux, ayarları değiştirmeden önce kimliğinizi doğrulamak istiyor</translation>
 <translation id="4067774859633143413">Tam ekrandan çıkıp indirme işlemini görmek için |<ph name="ACCELERATOR"/>| tuşunu basılı tutun</translation>
 <translation id="4067947977115446013">Geçerli Adres Ekleyin</translation>
 <translation id="4072486802667267160">Ödemeniz işlenirken bir hata oluştu. Lütfen tekrar deneyin.</translation>
@@ -1842,7 +1842,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="4140905530744469899">Profil kimliği:</translation>
 <translation id="4142935452406587478">Tepsi 10</translation>
 <translation id="4143568335933115324">Varış havalimanı</translation>
-<translation id="4147897805161313378">Brave Fotoğraflar</translation>
+<translation id="4147897805161313378">Crux Fotoğraflar</translation>
 <translation id="4148925816941278100">American Express</translation>
 <translation id="4150099059797363385">Zarf Chinese #4</translation>
 <translation id="4152318981910038897">{COUNT,plural, =1{1. sayfa}other{{COUNT}. sayfa}}</translation>
@@ -1855,7 +1855,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="4159784952369912983">Mor</translation>
 <translation id="4165422751765527461">Yardım Merkezi makalesini yeni bir sekmede açar</translation>
 <translation id="4165986682804962316">Site ayarları</translation>
-<translation id="4169189393773057143">Brave Cüzdan'da bağlılık kartlarını yönetin veya bu önerileri devre dışı bırakın</translation>
+<translation id="4169189393773057143">Crux Cüzdan'da bağlılık kartlarını yönetin veya bu önerileri devre dışı bırakın</translation>
 <translation id="4169535189173047238">İzin verme</translation>
 <translation id="4170851022123611628">Bağlılık kartları listesi kapatıldı.</translation>
 <translation id="4171400957073367226">Geçersiz doğrulama imzası</translation>
@@ -1872,7 +1872,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="1438573512837613509">Crux ipuçlarını göster düğmesi, Crux özellikleri hakkında bilgi edinmek için etkinleştirin</translation>
 <translation id="4195643157523330669">Yeni sekmede aç</translation>
 <translation id="4196861286325780578">Taşımayı &amp;yeniden yap</translation>
-<translation id="4199131764832701740">Brave Cüzdan'a pasaport ekleyin</translation>
+<translation id="4199131764832701740">Crux Cüzdan'a pasaport ekleyin</translation>
 <translation id="4202554117186904723">Beşinci Rulo</translation>
 <translation id="4203769790323223880">Kameraya izin verilmiyor</translation>
 <translation id="4203896806696719780"><ph name="BEGIN_LINK"/>Güvenlik duvarı ve virüsten korunma yapılandırmalarını kontrol etme<ph name="END_LINK"/></translation>
@@ -1893,7 +1893,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="4231448684371260244">8 x 13 inç</translation>
 <translation id="5557859582797810993">Crux'da uygulama değiştirmeden Pix ile ödeme yapın</translation>
 <translation id="4238607350028440048">İşe alım müdürü gibi sorular sorarak mülakatıma hazırlanmama yardımcı ol</translation>
-<translation id="4239215166147486528">Sürücü belgesini Brave Cüzdan'a güvenli bir şekilde kaydedin</translation>
+<translation id="4239215166147486528">Sürücü belgesini Crux Cüzdan'a güvenli bir şekilde kaydedin</translation>
 <translation id="4239799716689808527">Etiketler</translation>
 <translation id="424063167283213501">Known Traveler Number'ı kaydedin</translation>
 <translation id="4241830393007970744">Ziyaret etmeye çalıştığınız sitedeki saldırganlar, yazılım yüklemeniz veya şifreleriniz, telefon ya da kredi kartı numaralarınız gibi bilgileri vermeniz için sizi kandırabilir.</translation>
@@ -2006,7 +2006,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="5751917656986650259">Kuruluşunuz, güvenliği korumak için Crux'da şifrelerin yeniden kullanılmasına izin vermiyor. Crux'daki şifreler, kullanıcı gizliliğini korumak için şifrelenir.</translation>
 <translation id="4409271659088619928">Arama motorunuz <ph name="DSE"/>. Arama geçmişinizi silmek için arama motorunuzun talimatlarını (varsa) inceleyin.</translation>
 <translation id="4409556632583862731">Yeni ileti dizisi</translation>
-<translation id="4410614037742891410">Brave Cüzdan'da kimlik kartını güvenli bir şekilde güncelleyin</translation>
+<translation id="4410614037742891410">Crux Cüzdan'da kimlik kartını güvenli bir şekilde güncelleyin</translation>
 <translation id="441152911646545600"><ph name="CLOSE_ISOLATED_WINDOWS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, şu anda açık olan tüm yalıtılmış pencereleri kapatmak için Sekme'ye, ardından Enter'a basın</translation>
 <translation id="4412074349188076601">Bu yapılandırma yüklenebilir olarak işaretlenmiş olsa da bu mimariyle ilgili resim sağlanmadığı için yüklenemez.</translation>
 <translation id="4412377069090572315">Kullanıcılar ne diyor?</translation>
@@ -2057,7 +2057,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="4506599922270137252">Sistem yöneticisiyle iletişime geçme</translation>
 <translation id="4506763601327080673">Taslak oluştur</translation>
 <translation id="450710068430902550">Yöneticiyle Paylaşma</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, bu sayfayı Brave Çeviri'yle çevirmek için Sekme'ye, sonra Enter'a basın</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, bu sayfayı Crux Çeviri'yle çevirmek için Sekme'ye, sonra Enter'a basın</translation>
 <translation id="4510703642214459906">Etkinlik Yeri</translation>
 <translation id="8858345265077415689">Kart ve adres bilgileri Crux'dan ve Crux Hesabınızdan (<ph name="ACCOUNT_EMAIL"/>) alınmaktadır. Bunları <ph name="BEGIN_LINK"/>Ayarlar<ph name="END_LINK"/>'dan yönetebilirsiniz.</translation>
 <translation id="451601984112574365">Yeşil 3</translation>
@@ -2084,7 +2084,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="455113658016510503">A9</translation>
 <translation id="4556069465387849460">Şifreleri doldurmak için ekran kilidinizi kullanıyorsunuz</translation>
 <translation id="4558551763791394412">Uzantılarınızı devre dışı bırakmayı deneyin</translation>
-<translation id="4568572491321119037">Brave Cüzdan'daki kimlik kartını güncelleyin</translation>
+<translation id="4568572491321119037">Crux Cüzdan'daki kimlik kartını güncelleyin</translation>
 <translation id="4569155249847375786">Doğrulandı</translation>
 <translation id="4570008401337135432">Metin hizalama</translation>
 <translation id="457875822857220463">Teslimat</translation>
@@ -2096,7 +2096,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="4592951414987517459"><ph name="DOMAIN"/> ile olan bağlantınız modern bir şifre seti kullanılarak şifrelendi.</translation>
 <translation id="4594403342090139922">Silmeyi &amp;Geri Al</translation>
 <translation id="4598556348158889687">Depolama alanı yönetimi</translation>
-<translation id="4599572944836204718">Kartınızı kaydederek Google Pay ile daha hızlı ödeme yapabilirsiniz. Kart bilgileri Brave Cüzdan'da şifrelenir.</translation>
+<translation id="4599572944836204718">Kartınızı kaydederek Google Pay ile daha hızlı ödeme yapabilirsiniz. Kart bilgileri Crux Cüzdan'da şifrelenir.</translation>
 <translation id="4603727370377253901">Uçuş rezervasyonları</translation>
 <translation id="4280725761104081663">Crux ipuçlarını göster</translation>
 <translation id="460848736049414407">Yönetici tarafından engellendi</translation>
@@ -2105,7 +2105,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="4612904677925722054">Bu sitede erişkinlere uygun içerikler bulunabilir. Annenizin/babanızın veya velinizin, bu web sitesini ziyaret etmenizin uygun olduğunu belirtmesi gerekir.</translation>
 <translation id="4613873770449493819">URL, bir <ph name="GEMINI_ENTERPRISE_PRODUCT_NAME"/> alan adına yönlendirmelidir.</translation>
 <translation id="4619564267100705184">Kimliğinizi doğrulayın</translation>
-<translation id="4619669610757527494">Sürücü belgesini Brave Cüzdan'a kaydedin</translation>
+<translation id="4619669610757527494">Sürücü belgesini Crux Cüzdan'a kaydedin</translation>
 <translation id="4622292761762557753">Yine de aktar</translation>
 <translation id="4622647778991854660">Bildirim Merkezi'nden bildirimleri etkinleştirin. <ph name="LINK"/> sayfasını aç</translation>
 <translation id="4623894491222334521">Kimlik belgeleri</translation>
@@ -2201,7 +2201,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="4766713847338118463">Altta ikili tel zımba</translation>
 <translation id="4768816584204270288">Taksitle ödeme yaptığınızda tek seferlik sanal kart numarası doldurulur. Bu satın alma işlemi için kart ayrıntılarını kopyalayıp yapıştırmak üzere tıklayabilirsiniz.</translation>
 <translation id="4768864802656530630">Ayrıntılı sistem günlükleri. <ph name="BEGIN_LINK"/>Daha fazla bilgi<ph name="END_LINK"/></translation>
-<translation id="4770909831299304090">Brave Cüzdan'daki KTN'yi güncelleyin</translation>
+<translation id="4770909831299304090">Crux Cüzdan'daki KTN'yi güncelleyin</translation>
 <translation id="4771973620359291008">Bilinmeyen bir hata oluştu.</translation>
 <translation id="4775456404799771098">Dosyayı kalıcı olarak kaybedeceksiniz</translation>
 <translation id="477945296921629067">{NUM_POPUPS,plural, =1{Pop-up engellendi}other{# pop-up engellendi}}</translation>
@@ -2220,10 +2220,10 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="4803924862070940586"><ph name="FORMATTED_TOTAL_AMOUNT"/> <ph name="CURRENCY_CODE"/></translation>
 <translation id="4805128460707321168">Kimlik kartını güvenli bir şekilde güncelleyin</translation>
 <translation id="4807098396393229769">Kartın üzerindeki ad</translation>
-<translation id="4808598252755230865">Known Traveler Number'ı Brave Cüzdan'a güvenli şekilde ekleyin</translation>
+<translation id="4808598252755230865">Known Traveler Number'ı Crux Cüzdan'a güvenli şekilde ekleyin</translation>
 <translation id="4809079943450490359">Cihaz yöneticinizden talimatlar:</translation>
 <translation id="4811450222531576619">Kaynağı ve konusu hakkında bilgi edinin</translation>
-<translation id="4811696127853690432">Aracı Brave Cüzdan'a güvenli bir şekilde kaydedin</translation>
+<translation id="4811696127853690432">Aracı Crux Cüzdan'a güvenli bir şekilde kaydedin</translation>
 <translation id="4811918461974803225">Google Pay, Affirm logosu</translation>
 <translation id="4813512666221746211">Ağ hatası</translation>
 <translation id="4814114628197290459">IBAN'ı silin</translation>
@@ -2271,7 +2271,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="4881808915112408168">24 x 31,5 inç</translation>
 <translation id="4882314601499260499">Hiçbir kullanıcı politikası uygulanmadı. Kullanıcı politikaları eklemek için kuruluşunuzun <ph name="LINK_BEGIN"/>alanınızı doğrulaması<ph name="LINK_END"/> gerekir.</translation>
 <translation id="4885256590493466218">Ödeme sırasında <ph name="CARD_DETAIL"/> ile ödeyin</translation>
-<translation id="4300808005160908299">Brave tarayıcı, ayarları değiştirmeden önce kimliğinizi doğrulamak istiyor</translation>
+<translation id="4300808005160908299">Crux tarayıcı, ayarları değiştirmeden önce kimliğinizi doğrulamak istiyor</translation>
 <translation id="4887406273302438710">Windows Hello ile şifreleri koruma</translation>
 <translation id="4887435305021446590">Gmail'i aç</translation>
 <translation id="4887785555357166111">Video karesini kaydet</translation>
@@ -2316,7 +2316,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="495170559598752135">İşlemler</translation>
 <translation id="4953689047182316270">Erişilebilirlikle İlgili Etkinliklere Yanıt Verme</translation>
 <translation id="3984353025450778364">Sayfanın URL'si ve içerikleri, size öneri göstermek ve bu özelliği geliştirmek için Crux ile paylaşılır.</translation>
-<translation id="4954891067389874142">Kartınızı kaydederek daha hızlı ödeme yapabilirsiniz. Kart bilgileri Brave Cüzdan'da şifrelenir.</translation>
+<translation id="4954891067389874142">Kartınızı kaydederek daha hızlı ödeme yapabilirsiniz. Kart bilgileri Crux Cüzdan'da şifrelenir.</translation>
 <translation id="8931279326991426574">Crux geçmişinizi görüntüleyin düğmesi, Crux ayarlarında tarama geçmişinizi görüp yönetmek için etkinleştirin</translation>
 <translation id="4957781475307065660">{DOMAIN_COUNT,plural, =1{+ 1 site}other{+ # site}}</translation>
 <translation id="4958444002117714549">Listeyi genişlet</translation>
@@ -2340,7 +2340,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Site aramayı ve varsayılan arama motorunuzu yönetmek için Sekme'ye, ardından Enter'a basın</translation>
 <translation id="4996709766489151157">İletişim bilgileri dolduruldu</translation>
 <translation id="4998950033665438990">Tek Yüz</translation>
-<translation id="2033688757301422080">Brave Arama AI Modu</translation>
+<translation id="2438159095029543373">Crux Arama AI Modu</translation>
 <translation id="5001338033791319371">Tam ekrandan çıkmak ve indirme işlemini görmek için yukarıdan sürükleyip geri düğmesine dokunun</translation>
 <translation id="5001526427543320409">Üçüncü taraf çerezleri</translation>
 <translation id="5007344584818503324">Paylaşılan sekme grupları etkinliği</translation>
@@ -2368,7 +2368,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="5026121202864677765">Başvuru yazımı yaz</translation>
 <translation id="5030338702439866405">Veren:</translation>
 <translation id="503069730517007720">"<ph name="SOFTWARE_NAME"/>" için bir kök sertifika gerekli, ancak yüklenmemiş. BT yöneticiniz bu sorunu çözmek için "<ph name="SOFTWARE_NAME"/>" ile ilgili yapılandırma talimatlarına bakmalıdır. <ph name="FURTHER_EXPLANATION"/></translation>
-<translation id="5034488401832901795">KTN'yi Brave Cüzdan'a güvenli bir şekilde kaydedin</translation>
+<translation id="5034488401832901795">KTN'yi Crux Cüzdan'a güvenli bir şekilde kaydedin</translation>
 <translation id="503498442187459473"><ph name="HOST"/> kameranızı ve mikrofonunuzu kullanmak istiyor</translation>
 <translation id="503574301575803523">SRA3</translation>
 <translation id="5039762155821394373">Yazı Tipi Boyutu</translation>
@@ -2379,7 +2379,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="5045550434625856497">Hatalı parola</translation>
 <translation id="5051254010007014901"><ph name="TOOLBELT_PRECEDING_MATCH_TEXT"/>, bu arama önerisinden sonra kullanılabilen diğer arama kısayolları için sekme tuşuna basın</translation>
 <translation id="5052488928733955073">Bilgileriniz girilemedi. Bağlantınızı kontrol edin.</translation>
-<translation id="5053116470141135293">Bu kartla ödeme yaptığınızda gerçek bilgilerinizin korunması için sanal kart numarası girilir. Brave Cüzdan'da yönetin. <ph name="IDS_AUTOFILL_VIRTUAL_CARD_ENROLLMENT_LEARN_MORE_LINK_LABEL"/></translation>
+<translation id="5053116470141135293">Bu kartla ödeme yaptığınızda gerçek bilgilerinizin korunması için sanal kart numarası girilir. Crux Cüzdan'da yönetin. <ph name="IDS_AUTOFILL_VIRTUAL_CARD_ENROLLMENT_LEARN_MORE_LINK_LABEL"/></translation>
 <translation id="5056425809654826431">{NUM_FILES,plural, =1{Bu dosyayı Yakındakilerle Paylaş özelliğini kullanarak göndermek için cihazınızda yer açın (<ph name="DISK_SPACE_SIZE"/>)}other{Bu dosyaları Yakındakilerle Paylaş özelliğini kullanarak göndermek için cihazınızda yer açın (<ph name="DISK_SPACE_SIZE"/>)}}</translation>
 <translation id="5056587122125565772">Resim oluştur</translation>
 <translation id="505757197798929356">Açma nedenini belirtin (zorunlu)</translation>
@@ -2401,7 +2401,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="5089810972385038852">Eyalet</translation>
 <translation id="5093232627742069661">Z katlama</translation>
 <translation id="5093417502834168387">Oturum açma sorunu mu yaşıyorsunuz? Başka bir yol deneyin</translation>
-<translation id="4906192414477726331">Bu sunucu <ph name="DOMAIN"/> olduğunu kanıtlayamadı; Brave, sunucunun güvenlik sertifikasına güvenmiyor. Bu durum, bir yanlış yapılandırmadan veya bağlantıya müdahale eden bir saldırgandan kaynaklanıyor olabilir.</translation>
+<translation id="4906192414477726331">Bu sunucu <ph name="DOMAIN"/> olduğunu kanıtlayamadı; Crux, sunucunun güvenlik sertifikasına güvenmiyor. Bu durum, bir yanlış yapılandırmadan veya bağlantıya müdahale eden bir saldırgandan kaynaklanıyor olabilir.</translation>
 <translation id="5096066272198024688">Bilgileriniz kaydediliyor...</translation>
 <translation id="5097099694988056070">CPU/RAM kullanımı gibi cihaz istatistikleri</translation>
 <translation id="5097468150760963273">27 x 39 inç</translation>
@@ -2419,7 +2419,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="5115232566827194440">Kısıtlanmış yönetilen misafir oturumunun geçersiz kılınması</translation>
 <translation id="5115563688576182185">(64 bit)</translation>
 <translation id="5116015291385561204">Hassas bilgileri otomatik doldurmak için kimliğimi doğrula</translation>
-<translation id="2995025030822668865">Yan panelde Brave Arama</translation>
+<translation id="6694370391229642074">Yan panelde Crux Arama</translation>
 <translation id="5122786942953798871">Zarf (Pamuk)</translation>
 <translation id="5123063207673082822">Hafta sonu</translation>
 <translation id="5124797626438336458">"Şimdi al sonra öde" hata ekranı ekranın yarısına kadar açıldı.</translation>
@@ -2583,7 +2583,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="5396631636586785122">Sağda kenar dikişi</translation>
 <translation id="5396837962335265787"><ph name="ATTRIBUTE_NAME"/>, (önceki <ph name="OLD_ATTRIBUTE_ATTRIBUTE"/>)</translation>
 <translation id="5397794290049113714">Siz</translation>
-<translation id="5398461103557553443">Bir dahaki sefere bu IBAN'ı otomatik doldurmak için Brave Cüzdan'a kaydedin</translation>
+<translation id="5398461103557553443">Bir dahaki sefere bu IBAN'ı otomatik doldurmak için Crux Cüzdan'a kaydedin</translation>
 <translation id="5398772614898833570">Reklamlar engellendi</translation>
 <translation id="5400836586163650660">Gri</translation>
 <translation id="540949333488055151">Plastik (Renkli)</translation>
@@ -2607,12 +2607,12 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
             <ph name="LIST_ITEM"/>Çerezler ve site verileri
             <ph name="LIST_ITEM"/>Formlara girilen bilgiler
           <ph name="END_LIST"/></translation>
-<translation id="5434803328547504573">Daha hızlı ödeme yapmak için bu CVC'yi Brave Cüzdan'a (<ph name="ACCOUNT_EMAIL"/>) kaydedin</translation>
+<translation id="5434803328547504573">Daha hızlı ödeme yapmak için bu CVC'yi Crux Cüzdan'a (<ph name="ACCOUNT_EMAIL"/>) kaydedin</translation>
 <translation id="5436307623797390637">Cihazdaki uygulamalar</translation>
 <translation id="543656192084990644">Hareket sensörlerine izin verilmiyor</translation>
 <translation id="5441409130426352029"><ph name="ATTRIBUTE_VALUE"/>, (önceki <ph name="PREVIOUS_VALUE"/>)</translation>
 <translation id="5443468954631487277">Ters sırada ön yüz yukarı bakacak şekilde</translation>
-<translation id="5447103258548475868">Pasaportu Brave Cüzdan'a kaydedin</translation>
+<translation id="5447103258548475868">Pasaportu Crux Cüzdan'a kaydedin</translation>
 <translation id="5447235695608032700"><ph name="SITE"/> sitesinin sizinle ilgili kaydettiği bilgileri kullanmasına izin verin</translation>
 <translation id="5447973833955560753">Kurtarma şifresi</translation>
 <translation id="5452270690849572955">Bu <ph name="HOST_NAME"/> sayfası bulunamıyor</translation>
@@ -2689,7 +2689,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="5561747310506483298">Kimlik kartları</translation>
 <translation id="55635442646131152">Dokümanın ana hatları</translation>
 <translation id="7635873558721488123">Konumunuzu kullanması için Crux'a <ph name="LINK"/> üzerinden erişim izni verin.</translation>
-<translation id="5565613377956908865">Kimlik kartını Brave Cüzdan'a ekleyin</translation>
+<translation id="5565613377956908865">Kimlik kartını Crux Cüzdan'a ekleyin</translation>
 <translation id="5565735124758917034">Etkin</translation>
 <translation id="5570825185877910964">Hesabı koru</translation>
 <translation id="5571083550517324815">Bu adresten alım yapılamıyor. Farklı bir adres seçin.</translation>
@@ -2719,7 +2719,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="5610142619324316209">Bağlantınızı kontrol etme</translation>
 <translation id="5610807607761827392">Kartları ve adresleri <ph name="BEGIN_LINK"/>Ayarlar<ph name="END_LINK"/>'da yönetebilirsiniz.</translation>
 <translation id="5611398002774823980">Hesaba kaydet</translation>
-<translation id="2012723355262040739">Bu sayfayı Brave Çeviri'yle çevirin</translation>
+<translation id="970639264920395051">Bu sayfayı Crux Çeviri'yle çevirin</translation>
 <translation id="5612720917913232150"><ph name="URL"/>, bilgisayarınızın konumunu kullanmak istiyor</translation>
 <translation id="5613117810542399920">Not yeniden eklendi</translation>
 <translation id="5613958591683399697">Siz sorun, <ph name="ENGINE_NAME"/> yanıtlasın</translation>
@@ -2746,7 +2746,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="5648166631817621825">Son 7 gün</translation>
 <translation id="5649053991847567735">Otomatik indirmeler</translation>
 <translation id="5651323159439184939">Dişli Besleyici</translation>
-<translation id="5653681867130739344">Brave Cüzdan'daki kimlik kartını güvenli bir şekilde güncelleyin</translation>
+<translation id="5653681867130739344">Crux Cüzdan'daki kimlik kartını güvenli bir şekilde güncelleyin</translation>
 <translation id="5654927323611874862">Yüklenen Kilitlenme Raporu Kimliği:</translation>
 <translation id="5654965123204121933">URL, <ph name="SEARCH_TERMS_REPLACEMENT"/> zorunlu değiştirme dizesini içermiyor: <ph name="SEARCH_URL"/></translation>
 <translation id="5659593005791499971">E-posta</translation>
@@ -2775,7 +2775,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="5715150588940290235">Kayıtlı güvenlik kodları silinsin mi?</translation>
 <translation id="5715918316982363436">Bu cihazda <ph name="WINDOW_COUNT"/> içinde <ph name="TAB_COUNT"/></translation>
 <translation id="5716325061445053985">Sekmeyi telefonunuzda açmak için dokunun</translation>
-<translation id="5717281954932320486">Online ödeme yaparken kart ayrıntılarını otomatik olarak doldurun. Kartlar, Brave Cüzdan'a güvenli bir şekilde kaydedilir.</translation>
+<translation id="5717281954932320486">Online ödeme yaparken kart ayrıntılarını otomatik olarak doldurun. Kartlar, Crux Cüzdan'a güvenli bir şekilde kaydedilir.</translation>
 <translation id="5718326209176373202">Metin notları ekleyin</translation>
 <translation id="5718601519531438273">Pasaport ve sürücü belgesi gibi bilgiler içerir.</translation>
 <translation id="5720705177508910913">Geçerli kullanıcı</translation>
@@ -2841,7 +2841,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="5820751560028604030">Yerel indirme engellendi</translation>
 <translation id="5826507051599432481">Genel Ad (CN)</translation>
 <translation id="5830698870816298009">kamera kullanma ve hareket ettirme</translation>
-<translation id="5831217499016131155">Brave Cüzdan</translation>
+<translation id="5831217499016131155">Crux Cüzdan</translation>
 <translation id="5832976493438355584">Kilitli</translation>
 <translation id="5837220895135257862">Tekrar denemeden önce <ph name="CLOUD_PROVIDER"/> depolama alanında yer açın</translation>
 <translation id="5838278095973806738">Bu sitede hiçbir hassas bilginizi (örneğin şifrelerinizi veya kredi kartı bilgilerinizi) girmemelisiniz. Aksi takdirde bu bilgiler saldırganlar tarafından çalınabilir.</translation>
@@ -2850,7 +2850,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="5841007907672481419"><ph name="TYPE_1"/> sitesinden</translation>
 <translation id="5843987376989109187">Bu dil henüz desteklenmiyor.
     <ph name="BEGIN_LINK"/>Daha fazla bilgi<ph name="END_LINK"/></translation>
-<translation id="5848445080378515710">Siparişinizi inceledikten sonra bir <ph name="BNPL_ISSUER_NAME"/> hesabında oturum açmanız veya hesap oluşturmanız gerekir. Bu hesap, Brave Cüzdan'a otomatik olarak bağlanacaktır.</translation>
+<translation id="5848445080378515710">Siparişinizi inceledikten sonra bir <ph name="BNPL_ISSUER_NAME"/> hesabında oturum açmanız veya hesap oluşturmanız gerekir. Bu hesap, Crux Cüzdan'a otomatik olarak bağlanacaktır.</translation>
 <translation id="4888128565913009936">Pix hesabı <ph name="ACCOUNT_EMAIL"/> hesabına bağlanacak. Pix kodu algılamayı devre dışı bırakmak için <ph name="BEGIN_LINK1"/>Crux Ayarları<ph name="END_LINK1"/>'na gidin.</translation>
 <translation id="5851548754964597211">Sekme listesi</translation>
 <translation id="5851868085455377790">Sertifikayı Veren</translation>
@@ -2865,7 +2865,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="5866898949289125849">Geliştirici araçları sayfasını görüntülüyorsunuz</translation>
 <translation id="5869405914158311789">Bu siteye ulaşılamıyor</translation>
 <translation id="5869522115854928033">Kayıtlı şifreler</translation>
-<translation id="5872115357279348603">Brave Cüzdan'daki KTN'yi güvenli bir şekilde güncelleyin</translation>
+<translation id="5872115357279348603">Crux Cüzdan'daki KTN'yi güvenli bir şekilde güncelleyin</translation>
 <translation id="5872215789867188990">"<ph name="GROUP_TITLE"/>" sekme grubu artık kullanılamıyor</translation>
 <translation id="5872692522325383488">IBAN kaydedildi</translation>
 <translation id="5879989559903563723">Misafir Modu'nda izin verilmez</translation>
@@ -2877,17 +2877,17 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="6041757544816602030">Diğer cihazlarınızdaki geçmişinizi görmek için kimliğinizi doğrulayıp geçmişinizi ve sekmelerinizi senkronize edin. Senkronizasyonu istediğiniz zaman ayarlardan durdurabilirsiniz. Crux, geçmişinize dayalı olarak Arama'yı ve diğer hizmetleri kişiselleştirebilir.</translation>
 <translation id="5895138241574237353">Yeniden başlat</translation>
 <translation id="5895187275912066135">Verildiği Tarih</translation>
-<translation id="3476147989326158506">Brave, hassas bilgileri göstermeye çalışıyor</translation>
+<translation id="3476147989326158506">Crux, hassas bilgileri göstermeye çalışıyor</translation>
 <translation id="5898767305816764989">Beğenme düğmesi, <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/> önerisini beğendiğinize dair geri bildirim göndermek için Enter tuşuna basın</translation>
 <translation id="5901630391730855834">Sarı</translation>
-<translation id="5902204772823742902">Sürücü belgesini Brave Cüzdan'a güvenli şekilde ekleyin</translation>
+<translation id="5902204772823742902">Sürücü belgesini Crux Cüzdan'a güvenli şekilde ekleyin</translation>
 <translation id="5903264686717710770">Başlık:</translation>
 <translation id="3490716697187977931">İş adresiniz, Crux hizmetlerinde işlerinizi halletmenize yardımcı olabilir. Örneğin, daha alakalı Arama sonuçları ve Crux Haritalar'da daha doğru yol tarifleri alabilirsiniz. Adresinizi <ph name="BEGIN_LINK"/>Crux Hesabınızda (<ph name="ACCOUNT"/>)<ph name="END_LINK"/> düzenleyebilir veya silebilirsiniz.</translation>
 <translation id="5908541034548427511"><ph name="TYPE_1"/> (senkronize edildi)</translation>
 <translation id="5910140988253729859">Otomatik doldurmayı geri al</translation>
 <translation id="5911110632211230665">Açma işlemi engellendi</translation>
-<translation id="5912796581727968237">Brave Cüzdan'ı aç</translation>
-<translation id="5914185423510719251">KTN'yi Brave Cüzdan'a kaydedin</translation>
+<translation id="5912796581727968237">Crux Cüzdan'ı aç</translation>
+<translation id="5914185423510719251">KTN'yi Crux Cüzdan'a kaydedin</translation>
 <translation id="5914465277418006379"><ph name="MEMBER_FIRST_NAME"/> bu sekmeyi ekledi</translation>
 <translation id="59174027418879706">Etkin</translation>
 <translation id="5917538780499455803">Kimlik kartını güvenli bir şekilde kaydedin</translation>
@@ -2995,7 +2995,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="6085149458302186532">Etiketler (Renkli)</translation>
 <translation id="6087312102907839798">İlgili aramalar</translation>
 <translation id="7338908465647679530">Crux geçmişinizden sildiğiniz sekmeler karşılaştırma tablolarınızda görünmeye devam eder</translation>
-<translation id="6091115085465716987">Brave Cüzdan logosu</translation>
+<translation id="6091115085465716987">Crux Cüzdan logosu</translation>
 <translation id="6091691259076781835">Daha hızlı ödeme yapmak için bu CVC'yi cihazınıza kaydedin</translation>
 <translation id="6093599771645355227">Sarı 1</translation>
 <translation id="6093795393556121384">Kartınız doğrulandı</translation>
@@ -3013,8 +3013,8 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="6107864469867367783"><ph name="USER_DISPLAY_NAME"/>, grup adını değiştirdi</translation>
 <translation id="6107924765192360631">Yazma önerileri almak için birkaç kelime veya ilk taslağınızı yazmanız yeterlidir.</translation>
 <translation id="6108580855199168381">Sertifika bilgileri</translation>
-<translation id="5539282829066374332">Brave'daki Arama Motorunuz</translation>
-<translation id="1715537866439612181">Aramalarınız, en iyi eşleşmeler ve sayfa içerikleri Brave'a gönderilerek bu özelliğin geliştirilmesi için inceleme uzmanları tarafından görüntülenebilir.</translation>
+<translation id="5539282829066374332">Crux'daki Arama Motorunuz</translation>
+<translation id="1715537866439612181">Aramalarınız, en iyi eşleşmeler ve sayfa içerikleri Crux'a gönderilerek bu özelliğin geliştirilmesi için inceleme uzmanları tarafından görüntülenebilir.</translation>
 <translation id="6111759749003439722">Bu cihazdaki diğer uygulamalara ve hizmetlere erişmek için izin isteyebilir</translation>
 <translation id="6116338172782435947">Panoya kopyalanan metin ve resimleri görme</translation>
 <translation id="2868380139519744269">Hesabınızdaki verileri yönetin düğmesi, Crux Hesabınıza hangi Crux bilgilerini kaydettiğinizi yönetmek için etkinleştirin</translation>
@@ -3050,7 +3050,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="6165508094623778733">Daha fazla bilgi</translation>
 <translation id="6167577165590485365">Son getirme girişimi:</translation>
 <translation id="6171968084616623939">"<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>" geçerli bir değer değil.</translation>
-<translation id="1057223975912338979">Brave ödeme bilgilerinizi girebilmek için kimliğinizi doğrulamaya çalışıyor.</translation>
+<translation id="1057223975912338979">Crux ödeme bilgilerinizi girebilmek için kimliğinizi doğrulamaya çalışıyor.</translation>
 <translation id="6175423614837252320">Fotoğraf, Google Drive'a kaydedildi</translation>
 <translation id="6176387967264100435">Bu fiyat yüksek</translation>
 <translation id="6177128806592000436">Bu siteye bağlantınız güvenli değil</translation>
@@ -3074,7 +3074,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="5409983246084597965">Adres Crux'dan kaldırılsın mı?</translation>
 <translation id="622039917539443112">Paralel katlama</translation>
 <translation id="6221286101741304627">Tam ekrandan çıkmak için |<ph name="ACCELERATOR"/>| tuşuna basın</translation>
-<translation id="5286511760116495417">Bu Kartı Brave Hesabınıza kaydetmek istiyor musunuz?</translation>
+<translation id="5286511760116495417">Bu Kartı Crux Hesabınıza kaydetmek istiyor musunuz?</translation>
 <translation id="6222527803348563979">Galeri</translation>
 <translation id="62231116988543150">Web uygulamalarını yükleyebilir</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Crux ayarlarında erişilebilirlik araçlarınızı kişiselleştirmek için Sekme'ye, ardından Enter'a basın</translation>
@@ -3095,7 +3095,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="6248988683584659830">Ayarlarda arayın</translation>
 <translation id="6251906504834538140">{0,plural, =1{Dosyanın taşınması engellendi}other{<ph name="FILE_COUNT"/> dosyanın taşınması engellendi}}</translation>
 <translation id="1666940053345569128"><ph name="MANAGE_CHROME_DOWNLOADS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Crux'da indirdiğiniz dosyaları yönetmek için Sekme'ye, ardından Enter'a basın</translation>
-<translation id="6253380015872250643">Kartı Brave Cüzdan'a kaydedin</translation>
+<translation id="6253380015872250643">Kartı Crux Cüzdan'a kaydedin</translation>
 <translation id="6254436959401408446">Bu sayfayı açmaya yetecek kadar bellek yok</translation>
 <translation id="625463612687472648">İzin vermeyi durdur</translation>
 <translation id="6259156558325130047">Sıralama Değişikliğini &amp;Yeniden Yap</translation>
@@ -3202,7 +3202,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="6412543105195503444">Ebeveyn onayı iletişim kutusu</translation>
 <translation id="6416877227920300343">EDP</translation>
 <translation id="6418199314628742460">Kritik iş veya kişisel verilerinizin harici olarak depolandığından emin olun.</translation>
-<translation id="6422648598133086441">Brave Cüzdan'daki aracı güvenli bir şekilde güncelleyin</translation>
+<translation id="6422648598133086441">Crux Cüzdan'daki aracı güvenli bir şekilde güncelleyin</translation>
 <translation id="6425092077175753609">Malzeme</translation>
 <translation id="6427730057873428458">İki kırımlı katlama</translation>
 <translation id="6429267199680088961">A4 Tab</translation>
@@ -3287,10 +3287,10 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="4826217201892043009">Ödeme yöntemlerini yönet düğmesi, Crux ayarlarında ödemelerinizi ve kredi kartı bilgilerinizi yönetmek için etkinleştirin</translation>
 <translation id="6569060085658103619">Bir uzantı sayfası görüntülüyorsunuz</translation>
 <translation id="6573200754375280815">Sağda ikili delik</translation>
-<translation id="2679746641101586196">Brave, <ph name="APP_NAME"/> adresinde hassas bilgilerinizi doldurmaya çalışıyor.</translation>
+<translation id="2679746641101586196">Crux, <ph name="APP_NAME"/> adresinde hassas bilgilerinizi doldurmaya çalışıyor.</translation>
 <translation id="6578434528542148658">Geçersiz uzantı kimliği.</translation>
 <translation id="6048680885549064377">Ziyaret etmeye çalıştığınız sitedeki saldırganlar; şifreleriniz, fotoğraflarınız, mesajlarınız veya kredi kartı numaralarınız gibi bilgileri çalan ya da silen zararlı yazılımlar yükleyebilir. Crux, güvenli bir alana dönmenizi önemle tavsiye eder. <ph name="BEGIN_LEARN_MORE_LINK"/>Bu uyarı hakkında daha fazla bilgi edinin<ph name="END_LEARN_MORE_LINK"/>.</translation>
-<translation id="6583309742916093092">Brave Cüzdan'da saklanır</translation>
+<translation id="6583309742916093092">Crux Cüzdan'da saklanır</translation>
 <translation id="695814649143970687">Bu kart, diğer Crux ürünlerinde kullanabilmeniz için Crux Cüzdan'a kaydedildi.</translation>
 <translation id="6587893660316489419">Zarf B5</translation>
 <translation id="6587923378399804057">Kopyalanan bağlantı</translation>
@@ -3304,7 +3304,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="2657580905078731535">Crux'daki arama motorunuz hakkında daha fazla bilgi</translation>
 <translation id="6615297766614333076">Yığınlayıcı 2</translation>
 <translation id="6619496928666593220">IBAN doldurulmamış</translation>
-<translation id="662009501953240458">Aracı Brave Cüzdan'a güvenli şekilde ekleyin</translation>
+<translation id="662009501953240458">Aracı Crux Cüzdan'a güvenli şekilde ekleyin</translation>
 <translation id="6624427990725312378">İletişim Bilgileri</translation>
 <translation id="6625629379283886932">Bana kodlamayı öğret</translation>
 <translation id="6628463337424475685"><ph name="ENGINE"/> Arama</translation>
@@ -3337,7 +3337,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="6670729408462528018">Galeri</translation>
 <translation id="6675846980676550611">Artırılmış gerçekliğe (AR) izin verilmedi</translation>
 <translation id="6677738644213083042">Bu sekmeye geç</translation>
-<translation id="7691784300114873847">Brave tarayıcı, <ph name="APP_NAME"/> adresinde şifrenizi doldurmaya çalışıyor.</translation>
+<translation id="7691784300114873847">Crux tarayıcı, <ph name="APP_NAME"/> adresinde şifrenizi doldurmaya çalışıyor.</translation>
 <translation id="668132230070712111">Video, Google Drive'a kaydedildi</translation>
 <translation id="6681790815630918386">CVC kaydedildi</translation>
 <translation id="6687230248707087982">Zarf (Düz)</translation>
@@ -3486,7 +3486,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="6927878187051807444">kamera dosyaları ve ekran görüntüleri</translation>
 <translation id="8053763150868966043"><ph name="BEGIN_BOLD"/>Varsayılan arama motorunuz web'de arama yapmanızı sağlar, ayrıca adres çubuğundan ve web sayfalarındaki görsellerden arama gibi Crux özelliklerini destekler<ph name="END_BOLD"/>. Arama motorunuzun desteklemediği özellikler kullanılamayabilir.</translation>
 <translation id="682780861464760533">Bu ad Crux Hesabınızdan gelmektedir</translation>
-<translation id="6935077351544118151">Artık Brave Cüzdan'daki bağlılık kartlarını otomatik doldurabilirsiniz</translation>
+<translation id="6935077351544118151">Artık Crux Cüzdan'daki bağlılık kartlarını otomatik doldurabilirsiniz</translation>
 <translation id="6935179587384421592"><ph name="SIZE"/>. Sonraki ziyaretinizde bazı siteler daha yavaş yüklenebilir.</translation>
 <translation id="6936976777388162184">Paket halinde sunulan bu cihaz, Kiosk ve Tabela Güncellemesi'ne kaydedilemez.</translation>
 <translation id="6942444979237658241">Yorumlar - <ph name="GROUP_NAME"/></translation>
@@ -3566,7 +3566,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="7058163556978339998"><ph name="BROWSER"/>, bu web sitesinin sertifikasının <ph name="ISSUER"/> tarafından yayınlandığını doğruladı.</translation>
 <translation id="7058774143982824355">CSV Şifre Ayrıştırma Hizmeti</translation>
 <translation id="7059913660448028407">Şu anda kullanılamaz</translation>
-<translation id="7062344833049251424">Bir dahaki sefere daha hızlı ödeme yapmak için kartınızı ve fatura adresinizi Brave Cüzdan'a kaydedin</translation>
+<translation id="7062344833049251424">Bir dahaki sefere daha hızlı ödeme yapmak için kartınızı ve fatura adresinizi Crux Cüzdan'a kaydedin</translation>
 <translation id="451301936389928787">Crux ayarlarında adres ekleyip yönetin</translation>
 <translation id="7063157783216323487">Yeşil 2</translation>
 <translation id="7064851114919012435">İletişim bilgileri</translation>
@@ -3629,7 +3629,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 <translation id="7162277662076933695">Akıllı kart okuyucu</translation>
 <translation id="7163295244162773898">{0,plural, =1{Gizli dosya kopyalansın mı?}other{Gizli dosyalar kopyalansın mı?}}</translation>
 <translation id="7168625890036931112">"<ph name="DATA_CONTROLS_RESTRICTION"/>", bu platformda desteklenen bir kısıtlama değil</translation>
-<translation id="7170930892977483182">Cihazınızda ve Brave Cüzdan'da kayıtlı tüm güvenlik kodları silinecek</translation>
+<translation id="7170930892977483182">Cihazınızda ve Crux Cüzdan'da kayıtlı tüm güvenlik kodları silinecek</translation>
 <translation id="717330890047184534">Gaia Kimliği:</translation>
 <translation id="7173338713290252554">Web genelindeki fiyat geçmişi</translation>
 <translation id="7174545416324379297">Birleştirildi</translation>
@@ -3673,7 +3673,7 @@ Sonra ödeme seçeneklerini gizlemek için <ph name="BEGIN_LINK"/>ödeme ayarlar
 Ek ayrıntılar:
 <ph name="DEBUG_INFO"/></translation>
 <translation id="7252424535852086046">Bu verileri silmek için kendi yönetim ayarlarına gidin</translation>
-<translation id="7253051586755429279">Brave Cüzdan'daki redress numarasını güvenli bir şekilde güncelleyin</translation>
+<translation id="7253051586755429279">Crux Cüzdan'daki redress numarasını güvenli bir şekilde güncelleyin</translation>
 <translation id="7255540419660272073">Beğenmeme düğmesi, <ph name="THUMBS_DOWN_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/> önerisini neden beğenmediğinize dair ayrıntılı geri bildirim gönderebileceğiniz formu açmak için Enter tuşuna basın</translation>
 <translation id="7256634549594854023">Arka Tepsi</translation>
 <translation id="725866823122871198">Bilgisayarınızın tarih ve saati (<ph name="DATE_AND_TIME"/>) yanlış olduğundan <ph name="BEGIN_BOLD"/><ph name="DOMAIN"/><ph name="END_BOLD"/> alan adına gizli bir bağlantı kurulamıyor.</translation>
@@ -3681,7 +3681,7 @@ Ek ayrıntılar:
 <translation id="7261463765917514051">Otomatik doldurma ile güvenli bir şekilde ödeme yapma</translation>
 <translation id="7265608370113700582">Adres yalnızca bu cihazda kullanılabilir</translation>
 <translation id="7266094331715305887">cihazdaki uygulamalar</translation>
-<translation id="7268742523336093718">Pasaportu Brave Cüzdan'a güvenli şekilde ekleyin</translation>
+<translation id="7268742523336093718">Pasaportu Crux Cüzdan'a güvenli şekilde ekleyin</translation>
 <translation id="7269151392155523061">Kısayol, <ph name="SEARCH_AGGREGATOR_SETTINGS_POLICY"/> tarafından tanımlanan arama toplayıcı anahtar kelimesiyle aynı olamaz: <ph name="SHORTCUT_NAME"/></translation>
 <translation id="7271135282910524932">Kuruluşunuz tarafından ayarlanan korumalar veya politikalarla ilgili bir sorun oluştu. Daha sonra tekrar deneyin veya yöneticinizle iletişime geçin.</translation>
 <translation id="7273111226200291353">İndirdiğiniz dosyalar analiz amacıyla Google Cloud ve üçüncü taraflara gönderilir. Örneğin, hassas veriler veya kötü amaçlı yazılım içerip içermedikleri kontrol edilir ve şirket politikalarına bağlı olarak saklanıp yöneticiniz tarafından görülebilir.</translation>
@@ -3691,11 +3691,11 @@ Ek ayrıntılar:
 <translation id="7286908876112207905">Bu içeriğin bu siteye yapıştırılmasına izin verilmiyor</translation>
 <translation id="7291578327729322058">Sürücü belgesi ekleyin</translation>
 <translation id="7292031607255951991">Alıcı adı</translation>
-<translation id="7297228218361240128">Görüntülediğiniz sayfalardaki bilgileri Brave Cüzdan'a kaydedin</translation>
+<translation id="7297228218361240128">Görüntülediğiniz sayfalardaki bilgileri Crux Cüzdan'a kaydedin</translation>
 <translation id="7298195798382681320">Önerilenler</translation>
 <translation id="7299471494012161875">Bağlı ekran çevre birimleri</translation>
 <translation id="7299721129597238157">Yer işaretini sil</translation>
-<translation id="7299769361777046949">Brave Cüzdan'da bağlılık kartlarını yönetin</translation>
+<translation id="7299769361777046949">Crux Cüzdan'da bağlılık kartlarını yönetin</translation>
 <translation id="7304030187361489308">İnce</translation>
 <translation id="4395924994758366901">Crux Hesabı gizlilik ayarlarını yönet</translation>
 <translation id="7305756307268530424">Daha yavaş başlat</translation>
@@ -3772,7 +3772,7 @@ Ek ayrıntılar:
       &lt;/ol&gt;</translation>
 <translation id="7410852728357935715">Bir cihaza yayınla</translation>
 <translation id="741204030948306876">Evet, istiyorum</translation>
-<translation id="7412081313067625215">Kartınız, gelecekteki satın alma işlemlerinde otomatik doldurma özelliğini kullanabilmeniz için Brave Cüzdan'a kaydedildi</translation>
+<translation id="7412081313067625215">Kartınız, gelecekteki satın alma işlemlerinde otomatik doldurma özelliğini kullanabilmeniz için Crux Cüzdan'a kaydedildi</translation>
 <translation id="7416351320495623771">Şifreleri Yönet…</translation>
 <translation id="741772962178517671">Affirm</translation>
 <translation id="7419106976560586862">Profil Yolu</translation>
@@ -3864,10 +3864,10 @@ Ek ayrıntılar:
 <translation id="7561202748196702434">Yalıtılmış modda gezinme</translation>
 <translation id="7561784249784255101">Dijital Çok Yönlü Disk</translation>
 <translation id="7567204685887185387">Bu sunucu <ph name="DOMAIN"/> olduğunu kanıtlayamadı. Güvenlik sertifikası hileli bir şekilde yayınlanmış olabilir. Bu durum, bir yanlış yapılandırmadan veya bağlantıya müdahale eden bir saldırgandan kaynaklanıyor olabilir.</translation>
-<translation id="8661288256654172117">Brave, <ph name="APP_NAME"/> adresinde şifrenizi doldurmaya çalışıyor.</translation>
+<translation id="8661288256654172117">Crux, <ph name="APP_NAME"/> adresinde şifrenizi doldurmaya çalışıyor.</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{Yok}=1{Bu cihazdaki 1 sekme}other{Bu cihazdaki # sekme}}</translation>
 <translation id="7569983096843329377">Siyah</translation>
-<translation id="7570524564113479209">Brave Cüzdan'daki kimlik kartını güncelleyin</translation>
+<translation id="7570524564113479209">Crux Cüzdan'daki kimlik kartını güncelleyin</translation>
 <translation id="7570862164055912832">Redress numaraları</translation>
 <translation id="2153725407532431107">Crux AI Modu</translation>
 <translation id="7575207903026901870">Öneriyi Kaldır düğmesi, bu öneriyi kaldrımak için Enter tuşuna basın</translation>
@@ -3880,7 +3880,7 @@ Ek ayrıntılar:
 <translation id="7584287158780898016">Fiyat takibi uyarılarını etkinleştirin</translation>
 <translation id="7586676035079382730">Bildirimlere izin verilmiyor</translation>
 <translation id="7588707273764747927">Aktar</translation>
-<translation id="8492508688553753267">Brave Hesabınızda <ph name="BEGIN_LINK_GAA"/>Gemini Uygulamaları Etkinliğiniz<ph name="END_LINK_GAA"/> olabilir</translation>
+<translation id="8492508688553753267">Crux Hesabınızda <ph name="BEGIN_LINK_GAA"/>Gemini Uygulamaları Etkinliğiniz<ph name="END_LINK_GAA"/> olabilir</translation>
 <translation id="7591288787774558753">Gizli içerik paylaşılsın mı?</translation>
 <translation id="7591636454931265313"><ph name="EMBEDDED_URL"/>, <ph name="TOP_LEVEL_URL"/> üzerinde çerezleri ve site verilerini kullanmak istiyor</translation>
 <translation id="7592362899630581445">Sunucunun sertifikası ad sınırlamasını ihlal ediyor.</translation>
@@ -3890,7 +3890,7 @@ Ek ayrıntılar:
 <translation id="7599089013883397081">İndirme zaman aşımına uğradı</translation>
 <translation id="2437899040928812010">Crux'a bu sayfa hakkında soru sorun</translation>
 <translation id="7606123685356405076">Gemini 3 modelleri</translation>
-<translation id="760632772920590778">Aracı Brave Cüzdan'a kaydedin</translation>
+<translation id="760632772920590778">Aracı Crux Cüzdan'a kaydedin</translation>
 <translation id="7610193165460212391">Değer aralık dışında: <ph name="VALUE"/>.</translation>
 <translation id="761261689936461781">Kalın</translation>
 <translation id="7613889955535752492">Son kullanım tarihi: <ph name="EXPIRATION_MONTH"/>/<ph name="EXPIRATION_YEAR"/></translation>
@@ -3912,13 +3912,13 @@ Ek ayrıntılar:
 <translation id="4982082907016489032">Kredi kartı Crux'dan kaldırılsın mı?</translation>
 <translation id="7637586430889951925">{COUNT,plural, =0{Yok}=1{Hesabınızda 1 şifre mevcut (<ph name="DOMAIN_LIST"/> için)}other{Hesabınızda # şifre mevcut (<ph name="DOMAIN_LIST"/> için)}}</translation>
 <translation id="7638605456503525968">Seri bağlantı noktaları</translation>
-<translation id="7644100755247241229">Brave Cüzdan'ı kullanarak arkadaşlarınıza ve işletmelere Pix ile para gönderin</translation>
+<translation id="7644100755247241229">Crux Cüzdan'ı kullanarak arkadaşlarınıza ve işletmelere Pix ile para gönderin</translation>
 <translation id="7040150532019601592">Az önce kullandığınız şifrenin bir veri ihlali sonucunda açığa çıktığı anlaşıldı. Crux Şifre Yöneticisi şifrenizi hemen değiştirmenizi öneriyor.</translation>
 <translation id="7647206758853451655">Yazdırma kalitesi</translation>
 <translation id="7648133459447652947">İmlecinizi göstermek için uygulamalar arasında geçiş yapın, sayfayı yeniden yükleyin veya geri gidin</translation>
 <translation id="764847582138410250">Telefonunuzla oturum açmak için tarayın</translation>
 <translation id="7648527891719919697"><ph name="BEGIN_ANDROID_SETTINGS_LINK"/>Android ayarlarında<ph name="END_ANDROID_SETTINGS_LINK"/> Gelişmiş Koruma etkin olduğu için bu site engellenmeye devam edecek. <ph name="BEGIN_LEARN_MORE_LINK"/>Bu uyarı hakkında daha fazla bilgi edinin<ph name="END_LEARN_MORE_LINK"/>.</translation>
-<translation id="7648900539798595789">Known Traveler Number'ı Brave Cüzdan'a kaydedin</translation>
+<translation id="7648900539798595789">Known Traveler Number'ı Crux Cüzdan'a kaydedin</translation>
 <translation id="7648992873808071793">Dosyaları bu cihazda depolama</translation>
 <translation id="7649070708921625228">Yardım</translation>
 <translation id="7650141368285545431">Başka bir cihazdaki geçiş anahtarını kullan</translation>
@@ -4007,7 +4007,7 @@ Ek ayrıntılar:
 <translation id="7773005668374414287">Aynı sırada ön yüz yukarı bakacak şekilde</translation>
 <translation id="7779418012194492374"><ph name="DEVICE_NAME"/> için erişim iznini iptal et</translation>
 <translation id="7781829728241885113">Dün</translation>
-<translation id="7782228658217918863">Kimlik kartını Brave Cüzdan'a kaydedin</translation>
+<translation id="7782228658217918863">Kimlik kartını Crux Cüzdan'a kaydedin</translation>
 <translation id="7782465647372057580">Hesap bilgileri şifrelenir ve gizli tutulur</translation>
 <translation id="7785471469930192436">Arama geçmişinizi silmek için arama motorunuzun bununla ilgili talimatlarını (varsa) inceleyin</translation>
 <translation id="7785790577395078482">bu tablet</translation>
@@ -4170,7 +4170,7 @@ Ek ayrıntılar:
 <translation id="880462013002041973">Hızlıca yeni bir Crux E-Tablosu oluşturun</translation>
 <translation id="8075898834294118863">Site ayarlarını yönet</translation>
 <translation id="8076492880354921740">Sekmeler</translation>
-<translation id="546884209099464360"><ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> adresinde Brave Hesabınızın başka biçimlerde tarama geçmişi olabilir. Örneğin, <ph name="BEGIN_LINK_GAA"/>Gemini Uygulamaları Etkinliğiniz<ph name="END_LINK_GAA"/></translation>
+<translation id="546884209099464360"><ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> adresinde Crux Hesabınızın başka biçimlerde tarama geçmişi olabilir. Örneğin, <ph name="BEGIN_LINK_GAA"/>Gemini Uygulamaları Etkinliğiniz<ph name="END_LINK_GAA"/></translation>
 <translation id="8077465698530018904">Seçili bölgeyi kaldır</translation>
 <translation id="8077669823243888800">Zarf Chinese #8</translation>
 <translation id="8078006011486731853">{0,plural, =1{Gizli dosya yüklensin mi?}other{Gizli dosyalar yüklensin mi?}}</translation>
@@ -4219,7 +4219,7 @@ Ek ayrıntılar:
 <translation id="8155253549374198915">Son açılan sekmeler</translation>
 <translation id="978770609792736127">Crux, internette gezinirken sizi koruyacak yerleşik güvenlik özelliklerine sahiptir. Örneğin Crux Güvenli Tarama, ziyaret etmeye çalıştığınız sitede <ph name="BEGIN_LINK"/>kısa süre önce kötü amaçlı yazılım tespit etti<ph name="END_LINK"/>.</translation>
 <translation id="8161095570253161196">Göz atmaya devam et</translation>
-<translation id="8163468049564974856">İnternette güvenli bir şekilde ödeme yapmak için otomatik doldurmayı etkinleştirin. Kart bilgileriniz Brave Cüzdan'da şifrelenir.</translation>
+<translation id="8163468049564974856">İnternette güvenli bir şekilde ödeme yapmak için otomatik doldurmayı etkinleştirin. Kart bilgileriniz Crux Cüzdan'da şifrelenir.</translation>
 <translation id="8163866351304776260">Solda dörtlü delik</translation>
 <translation id="8164078261547504572">Fiyatlar düştüğünde e-posta almak ister misiniz?</translation>
 <translation id="8169175551046720804">"<ph name="DATA_CONTROLS_KEYS"/>" anahtarları aynı sözlükte ayarlanamaz</translation>
@@ -4239,7 +4239,7 @@ Ek ayrıntılar:
 <translation id="8199437620497683918">Optik Disk (Parlak)</translation>
 <translation id="8202097416529803614">Sipariş özeti</translation>
 <translation id="8202370299023114387">Çakışma</translation>
-<translation id="912225951896594871">Brave Arama paneli</translation>
+<translation id="5927072140642075206">Crux Arama paneli</translation>
 <translation id="8208363704094329105">300 x 400 mm</translation>
 <translation id="8208629719488976364">Yazdırdığınız sayfaların içeriği ve yazıcınızla ilgili bilgiler analiz edilmek üzere Google Cloud'a veya üçüncü taraflara gönderilir. Örneğin, hassas veriler içerip içermediği kontrol edilir ve şirket politikalarına bağlı olarak saklanıp yöneticiniz tarafından görülebilir.</translation>
 <translation id="8210490490377416373">Politika adı seçin</translation>
@@ -4287,7 +4287,7 @@ Ek ayrıntılar:
 <translation id="8280630997017109758">Tepsi 11</translation>
 <translation id="8281886186245836920">Atla</translation>
 <translation id="8282292167096638950">Sürücü belgesini silin</translation>
-<translation id="828282277746732142">IBAN'ı Brave Cüzdan'a kaydedin</translation>
+<translation id="828282277746732142">IBAN'ı Crux Cüzdan'a kaydedin</translation>
 <translation id="8282947398454257691">Benzersiz cihaz tanımlayıcınızı bilme</translation>
 <translation id="8283946103133796868">Ağırlıklı not ortalamamı hesapla</translation>
 <translation id="8927468025532925340">Crux ayarlarında Güvenli Tarama ve diğer özellikleri yönetin</translation>
@@ -4306,7 +4306,7 @@ Ek ayrıntılar:
 <translation id="8297545700510100061">Çerezler ve diğer site verileri sizi hatırlamak için kullanılır, örneğin oturumunuzu açmak veya reklamları kişiselleştirmek için. Çerezlerin tüm siteler için nasıl yönetileceğini <ph name="SETTINGS"/> sayfasından öğrenebilirsiniz.</translation>
 <translation id="8298115750975731693">Kullandığınız kablosuz bağlantı ağı (<ph name="WIFI_NAME"/>) <ph name="BEGIN_BOLD"/><ph name="LOGIN_URL"/><ph name="END_BOLD"/> adresini ziyaret etmenizi gerektiriyor olabilir.</translation>
 <translation id="8298399736867690281">Kart yalnızca cihaza kaydedildi</translation>
-<translation id="8300302621078931927">Kimlik kartını Brave Cüzdan'a güvenli bir şekilde kaydedin</translation>
+<translation id="8300302621078931927">Kimlik kartını Crux Cüzdan'a güvenli bir şekilde kaydedin</translation>
 <translation id="8301894345671534559">Kodu girin</translation>
 <translation id="830342764194666561">Site ayarları değiştirildi</translation>
 <translation id="830498451218851433">Ortadan katlama</translation>
@@ -4349,7 +4349,7 @@ Ek ayrıntılar:
 <translation id="8371841335382565017">Yayın için cihaz listesini göster</translation>
 <translation id="8371889962595521444">Özel kök sertifikalar</translation>
 <translation id="8374636051559112948">Değişkenlik gösterir</translation>
-<translation id="2790916299775928255">Brave Arama yan paneli</translation>
+<translation id="3330264575743871593">Crux Arama yan paneli</translation>
 <translation id="8377507422902936905">Siparişler</translation>
 <translation id="837840316697671463">Cihazınızda bulamadığınız dosyaları <ph name="CLOUD_PROVIDER"/> sağlayıcısında arayın.</translation>
 <translation id="8378714024927312812">Kuruluşunuz tarafından yönetiliyor</translation>
@@ -4359,7 +4359,7 @@ Ek ayrıntılar:
 <translation id="8389532092404711541">Normal şartlarda <ph name="LOW_PRICE"/></translation>
 <translation id="8390725133630534698"><ph name="ORIGIN_NAME"/> sitesinden <ph name="VM_NAME"/> ile paylaşma işlevi, yönetici politikası tarafından engellendi</translation>
 <translation id="8392783408127179588">Politikalar yeniden yükleniyor</translation>
-<translation id="8393948304336153065">Sürücü belgesini Brave Cüzdan'a kaydedin</translation>
+<translation id="8393948304336153065">Sürücü belgesini Crux Cüzdan'a kaydedin</translation>
 <translation id="8396522675989118466">Bu, <ph name="SIDE_OF_CARD"/> bulunan <ph name="NUMBER_OF_DIGITS"/> basamaklı koddur</translation>
 <translation id="8398335999901363925">Dokunarak doldurulabilen ödeme yöntemleri tam ekranda açıldı.</translation>
 <translation id="8398446215576328011">Geçerli politikaları geri döndür</translation>
@@ -4398,7 +4398,7 @@ Ek ayrıntılar:
 <translation id="8449155699563577224">17 x 24 inç</translation>
 <translation id="8449836157089738489">Tümünü yeni sekme grubunda aç</translation>
 <translation id="8451518040456311377">Kimlik belgelerini kaydedip doldur</translation>
-<translation id="1785963607001474601">Yöneticiniz profilinizde ve tarayıcınızda uzaktan değişiklik yapabilir, raporlama aracılığıyla tarayıcı hakkındaki bilgileri analiz edebilir ve diğer gerekli görevleri yerine getirebilir. Bu cihazdaki etkinlikler Brave dışında da yönetilebilir.  <ph name="BEGIN_LINK"/>Daha fazla bilgi<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">Yöneticiniz profilinizde ve tarayıcınızda uzaktan değişiklik yapabilir, raporlama aracılığıyla tarayıcı hakkındaki bilgileri analiz edebilir ve diğer gerekli görevleri yerine getirebilir. Bu cihazdaki etkinlikler Crux dışında da yönetilebilir.  <ph name="BEGIN_LINK"/>Daha fazla bilgi<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">Alt sayfa kapatıldı.</translation>
 <translation id="8456775115498700722"><ph name="CARD_ISSUER_NAME"/> hesabınız Google Pay'e bağlı olduğu için artık <ph name="CARD_ISSUER_NAME"/> kartlarınızı otomatik olarak doldurabilirsiniz.</translation>
 <translation id="8457125768502047971">Süresiz</translation>
@@ -4526,7 +4526,7 @@ Ek ayrıntılar:
 <translation id="8712637175834984815">Anladım</translation>
 <translation id="6804882040582411624">Crux, ziyaret etmeye çalıştığınız bir web sitesini işaretledi. 1 dakikalık ankete katılarak bu uyarıları iyileştirmemize yardımcı olun.</translation>
 <translation id="8716983145825913456">Aracı güvenli bir şekilde kaydedin</translation>
-<translation id="8717177139469452440">Pasaportu Brave Cüzdan'a güvenli bir şekilde kaydedin</translation>
+<translation id="8717177139469452440">Pasaportu Crux Cüzdan'a güvenli bir şekilde kaydedin</translation>
 <translation id="8718314106902482036">Ödeme işlemi tamamlanmadı</translation>
 <translation id="8719263113926255150"><ph name="ENTITY"/>, <ph name="DESCRIPTION"/>, arama önerisi</translation>
 <translation id="8719528812645237045">Üstte çoklu delik</translation>
@@ -4567,7 +4567,7 @@ Ek ayrıntılar:
 <translation id="8776789089819232268">Tüm siparişleriniz</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">Gelişmiş otomatik doldurma isteğinde bulunduğunuzda otomatik doldurma deneyimini iyileştirmek için kullanım verileriniz, istekleriniz ve sayfa ayrıntılarınız Crux ile paylaşılır</translation>
-<translation id="514805123051954646">Sayfayı çevir düğmesi, bu sayfayı Brave Çeviri'yle çevirmek için etkinleştirin</translation>
+<translation id="7291863172924635051">Sayfayı çevir düğmesi, bu sayfayı Crux Çeviri'yle çevirmek için etkinleştirin</translation>
 <translation id="8790007591277257123">Silmeyi &amp;yeniden yap</translation>
 <translation id="8790668801880409584">Seyahat bilgilerini kaydedip doldur</translation>
 <translation id="8792272652220298572">Plastik (Parlak)</translation>
@@ -4625,7 +4625,7 @@ Ek ayrıntılar:
 <translation id="888169490072887292">Çocuk menüsü sunan, ailelere uygun restoranları bul</translation>
 <translation id="8883863364960302898">Google Drive Klasörü</translation>
 <translation id="8884537526797090108">Gizli içerik kaydedilemez</translation>
-<translation id="8889525327610245418">Sürücü belgesini Brave Cüzdan'da güvenli bir şekilde güncelleyin</translation>
+<translation id="8889525327610245418">Sürücü belgesini Crux Cüzdan'da güvenli bir şekilde güncelleyin</translation>
 <translation id="8890516388109605451">Kaynaklar</translation>
 <translation id="8891031436559779793">Herhangi bir sitede fiyatı düştüğünde bildirim alırsınız.</translation>
 <translation id="8891727572606052622">Geçersiz proxy modu.</translation>
@@ -4731,7 +4731,7 @@ Ek ayrıntılar:
 <translation id="9073799351042754113">Bu site için güvenlik uyarılarını kapatmayı seçtiniz.</translation>
 <translation id="907426083053157749"><ph name="MANUFACTURER"/> Telefon</translation>
 <translation id="9075717835386447447">Ten Rengi 1</translation>
-<translation id="8582968438435503394">Sayfanın URL'si ve içerikleri, size öneri göstermek ve bu özelliği geliştirmek için Brave ile paylaşılır. İstediğiniz zaman fikrinizi değiştirebilirsiniz. <ph name="LEARN_MORE"/>.</translation>
+<translation id="8582968438435503394">Sayfanın URL'si ve içerikleri, size öneri göstermek ve bu özelliği geliştirmek için Crux ile paylaşılır. İstediğiniz zaman fikrinizi değiştirebilirsiniz. <ph name="LEARN_MORE"/>.</translation>
 <translation id="9078964945751709336">Daha fazla bilgi gerekli</translation>
 <translation id="9080712759204168376">Sipariş Özeti</translation>
 <translation id="908365381820697818">Artık Gmail ve diğer uygulamalardaki bilgileri bulup doldurabilirsiniz</translation>
@@ -4790,11 +4790,11 @@ Ek ayrıntılar:
 <translation id="9173995187295789444">Bluetooth cihazları taranıyor...</translation>
 <translation id="917450738466192189">Sunucunun sertifikası geçersiz.</translation>
 <translation id="9174917557437862841">Sekme değiştirme düğmesi, bu sekmeye geçmek için Enter tuşuna basın</translation>
-<translation id="9177283544810807743">Bu PDF'ye erişilemiyor. Brave Yapay Zeka desteğiyle metin çıkarılıyor</translation>
+<translation id="9177283544810807743">Bu PDF'ye erişilemiyor. Crux Yapay Zeka desteğiyle metin çıkarılıyor</translation>
 <translation id="3098241273721250508">Crux ayarlarından ödemelerinizi ve kredi kartı bilgilerini yönetin</translation>
 <translation id="9179766227052716237">Kuruluşunuzun mesajı: "<ph name="CUSTOM_MESSAGE"/>"</translation>
 <translation id="9179907736442194268">Herhangi bir sitede fiyatı düştüğünde uyarı alın</translation>
-<translation id="9183302530794969518">Brave Dokümanlar</translation>
+<translation id="9183302530794969518">Crux Dokümanlar</translation>
 <translation id="9183425211371246419"><ph name="HOST_NAME"/> desteklenmeyen bir protokol kullanıyor.</translation>
 <translation id="918454845714257218">Kodu (<ph name="SIDE_OF_CARD"/> yer alan) kontrol edip tekrar deneyin</translation>
 <translation id="6899018320627979903">Crux'u varsayılan tarayıcı olarak ayarla düğmesi, Crux'u sistemin varsayılan tarayıcısı olarak ayarlamak için etkinleştirin</translation>
@@ -4836,13 +4836,13 @@ Ek ayrıntılar:
 <translation id="859960617734630289"><ph name="CREATE_GOOGLE_SITE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Crux Sites'ta hızlıca yeni bir site oluşturmak için Sekme'ye, ardından Enter'a basın</translation>
 <translation id="949026252328034572"><ph name="MEMBER_COUNT"/> üye "<ph name="GROUP_NAME"/>" sekme grubuna katıldı</translation>
 <translation id="949314938206378263">Bu siteyi ziyaret etme isteğinde bulundunuz. Anne veya babanız bu isteğe Family Link'te yanıt verebilir.</translation>
-<translation id="949484466204182817">Redress no'yu Brave Cüzdan'a ekleyin</translation>
+<translation id="949484466204182817">Redress no'yu Crux Cüzdan'a ekleyin</translation>
 <translation id="950533895669718124">ayarlarda bu özellik hakkında daha fazla bilgi edinebilirsiniz</translation>
 <translation id="950736567201356821">Üstte üçlü delik</translation>
 <translation id="824628489823658384">Geçiş anahtarı • Crux Şifre Yöneticisi</translation>
 <translation id="952165179818196872">Uygulama değiştirmeden ödeme yapmak için <ph name="PROVIDER"/> kartını ekleyin</translation>
 <translation id="955429569736351433">VR'ye izin verildi</translation>
-<translation id="5304496750543377984">Bu politikayı <ph name="BEGIN_LINK"/>Brave Senkronizasyon ayarlarından<ph name="END_LINK"/> devre dışı bırakabilirsiniz.</translation>
+<translation id="6704202444804262781">Bu politikayı <ph name="BEGIN_LINK"/>Crux Senkronizasyon ayarlarından<ph name="END_LINK"/> devre dışı bırakabilirsiniz.</translation>
 <translation id="95721182352849470">Sarı 2</translation>
 <translation id="958952958906914932">Diğer cihazlardaki diğer sekmeler</translation>
 <translation id="961372935451193190">Sekmeler ve dosyalar</translation>
@@ -4851,7 +4851,7 @@ Ek ayrıntılar:
 <translation id="961930410699694996">Şu anda konuma izin veriliyor</translation>
 <translation id="962484866189421427">Bu içerik başka bir şeyi taklit eden aldatıcı uygulamalar yükleyebilir veya sizi izlemek için kullanılabilecek veriler toplayabilir. <ph name="BEGIN_LINK"/>Yine de göster<ph name="END_LINK"/></translation>
 <translation id="3964495712839163339">Crux, bölgenizdeki bir yasa uyarınca varsayılan arama motorunuzu seçmenizi ister. Bölgenizde popüler olan bu arama motorları rastgele sırayla gösterilmiştir.</translation>
-<translation id="963988220224168636">Redress no'yu Brave Cüzdan'a güvenli şekilde ekleyin</translation>
+<translation id="963988220224168636">Redress no'yu Crux Cüzdan'a güvenli şekilde ekleyin</translation>
 <translation id="964050462028070434">Şifreleri ve şifre anahtarlarını yönetin…</translation>
 <translation id="964681140808832181">Evet, iptal etmek istiyorum</translation>
 <translation id="969892804517981540">Resmi Derleme</translation>
@@ -4862,7 +4862,7 @@ Ek ayrıntılar:
 <translation id="6993972153684926394">Bu kart, Crux Cüzdan'a kaydedildiğinde Crux'da yapılan satın alma işlemleri için otomatik doldurulur</translation>
 <translation id="979107176848483472">Tarayıcınız ve profiliniz <ph name="DOMAIN"/> tarafından yönetiliyor</translation>
 <translation id="981121421437150478">Çevrimdışı</translation>
-<translation id="98237783946365638">Kimlik kartını Brave Cüzdan'a güvenli bir şekilde kaydedin</translation>
+<translation id="98237783946365638">Kimlik kartını Crux Cüzdan'a güvenli bir şekilde kaydedin</translation>
 <translation id="983587187183716432"><ph name="AI_ENGINE_NAME"/> düğmesi, <ph name="AI_ENGINE_NAME"/> etkinken soru sormak için Enter tuşuna basın</translation>
 <translation id="984275831282074731">Ödeme yöntemleri</translation>
 <translation id="984950103108016064"><ph name="EMAIL"/> hesabından</translation>

@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Enable static key pins by default.
 
-      Upstream only enables them for Google Chrome branded builds, but Brave
+      Upstream only enables them for Google Chrome branded builds, but Crux
       ships and updates the pins list too.
     regex:
       re_pattern: '(constexpr bool kDefaultEnableStaticPins =).*?#endif'

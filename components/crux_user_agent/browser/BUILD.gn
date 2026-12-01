@@ -1,0 +1,38 @@
+# Copyright (c) 2025 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/build/config.gni")
+
+static_library("browser") {
+  sources = [
+    "crux_user_agent_component_installer.cc",
+    "crux_user_agent_component_installer.h",
+    "crux_user_agent_exceptions.cc",
+    "crux_user_agent_exceptions.h",
+  ]
+
+  deps = [
+    "//base",
+    "//crux/components/crux_component_updater/browser:public",
+    "//crux/components/crux_user_agent/common",
+    "//components/component_updater",
+    "//net",
+    "//url",
+  ]
+}
+
+if (!is_ios) {
+  source_set("unit_tests") {
+    testonly = true
+    sources = [ "crux_user_agent_exceptions_unittest.cc" ]
+
+    deps = [
+      "//crux/components/crux_user_agent/browser",
+      "//crux/components/crux_user_agent/common",
+      "//content/test:test_support",
+      "//testing/gtest",
+    ]
+  }
+}

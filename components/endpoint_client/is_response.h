@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_ENDPOINT_CLIENT_IS_RESPONSE_H_
-#define BRAVE_COMPONENTS_ENDPOINT_CLIENT_IS_RESPONSE_H_
+#ifndef CRUX_COMPONENTS_ENDPOINT_CLIENT_IS_RESPONSE_H_
+#define CRUX_COMPONENTS_ENDPOINT_CLIENT_IS_RESPONSE_H_
 
-#include "brave/components/endpoint_client/is_response_body.h"
-#include "brave/components/endpoint_client/response.h"
+#include "crux/components/endpoint_client/is_response_body.h"
+#include "crux/components/endpoint_client/response.h"
 
 namespace endpoint_client::internal {
 
@@ -40,4 +40,4 @@ concept IsResponse =
 
 }  // namespace endpoint_client::internal
 
-#endif  // BRAVE_COMPONENTS_ENDPOINT_CLIENT_IS_RESPONSE_H_
+#endif  // CRUX_COMPONENTS_ENDPOINT_CLIENT_IS_RESPONSE_H_

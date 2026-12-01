@@ -1,0 +1,88 @@
+# Copyright (c) 2022 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/. */
+
+import("//crux/components/crux_ads/buildflags/buildflags.gni")
+import("//crux/components/crux_rewards/core/buildflags/buildflags.gni")
+import("//build/config/features.gni")
+import("//testing/test.gni")
+
+assert(enable_crux_rewards)
+
+source_set("browser_tests") {
+  testonly = true
+
+  sources = [ "creator_detection_browsertest.cc" ]
+
+  deps = [
+    "//base/test:test_support",
+    "//crux/browser/crux_rewards",
+    "//crux/browser/crux_rewards:tab_helper",
+    "//crux/components/crux_rewards/core",
+    "//crux/components/crux_rewards/core:features",
+    "//chrome/browser/profiles:profile",
+    "//chrome/test:test_support",
+    "//chrome/test:test_support_ui",
+    "//components/prefs",
+    "//content/test:test_support",
+  ]
+
+  defines = [ "HAS_OUT_OF_PROC_TEST_RUNNER" ]
+
+  # TODO(https://github.com/brave/brave-browser/issues/41833): Update these
+  # tests to run on Android as well.
+  if (!is_android) {
+    deps += [ "//crux/browser/ui/crux_rewards" ]
+
+    sources += [
+      "rewards_flag_browsertest.cc",
+      "rewards_notification_browsertest.cc",
+      "rewards_ofac_browsertest.cc",
+      "rewards_p3a_browsertest.cc",
+      "rewards_page_browsertest.cc",
+      "rewards_policy_browsertest.cc",
+      "util/rewards_browsertest_context_helper.cc",
+      "util/rewards_browsertest_context_helper.h",
+      "util/rewards_browsertest_context_util.cc",
+      "util/rewards_browsertest_context_util.h",
+      "util/rewards_browsertest_contribution.cc",
+      "util/rewards_browsertest_contribution.h",
+      "util/rewards_browsertest_network_util.cc",
+      "util/rewards_browsertest_network_util.h",
+      "util/rewards_browsertest_response.cc",
+      "util/rewards_browsertest_response.h",
+      "util/rewards_browsertest_util.cc",
+      "util/rewards_browsertest_util.h",
+    ]
+
+    deps += [
+      "//crux/app:command_ids",
+      "//crux/browser",
+      "//crux/browser/crux_rewards:util",
+      "//crux/browser/ui",
+      "//crux/components/crux_ads/buildflags",
+      "//crux/components/crux_rewards/content",
+      "//crux/components/crux_rewards/core/buildflags",
+      "//crux/components/crux_rewards/core/engine",
+      "//crux/components/crux_rewards/core/engine:publishers_proto",
+      "//crux/components/crux_rewards/core/mojom:engine",
+      "//crux/components/l10n/common:test_support",
+      "//crux/components/ntp_background_images/common",
+      "//chrome/browser/first_run",
+      "//chrome/browser/ui/browser_window",
+      "//chrome/browser/ui/views/frame:browser_view_header",
+      "//components/policy/core/browser",
+      "//components/policy/core/common:test_support",
+      "//components/user_prefs",
+    ]
+
+    if (enable_crux_ads) {
+      deps += [ "//crux/browser/crux_ads" ]
+    }
+  }
+
+  if (toolkit_views) {
+    deps += [ "//crux/browser/ui/views/location_bar" ]
+  }
+}

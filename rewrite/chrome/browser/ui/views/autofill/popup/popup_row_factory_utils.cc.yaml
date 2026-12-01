@@ -14,7 +14,7 @@ substitutions:
         main_filling_product,\s*)kAutofillSuggestionMaxWidth( /
         label_row\.size\(\)\);)'
       replace: |-
-        \1((suggestion.brave_new_email_alias_suggestion || suggestion.brave_email_alias_suggestion)? 512: kAutofillSuggestionMaxWidth)\2
+        \1((suggestion.crux_new_email_alias_suggestion || suggestion.crux_email_alias_suggestion)? 512: kAutofillSuggestionMaxWidth)\2
 
   - description: |-
       Widen the main text width in CreatePopupRowContentView for Email Alias suggestions.
@@ -29,7 +29,7 @@ substitutions:
         suggestion\.main_text,\s*main_filling_product)(\);)'
       re_flags: [DOTALL]
       replace: |-
-        \1, (suggestion.brave_new_email_alias_suggestion || suggestion.brave_email_alias_suggestion)? std::optional<int>(512): std::nullopt\2
+        \1, (suggestion.crux_new_email_alias_suggestion || suggestion.crux_email_alias_suggestion)? std::optional<int>(512): std::nullopt\2
 
   - description: |-
       Replace the view creation for kAutocompleteEntry in the case of email alias suggestions.
@@ -40,4 +40,4 @@ substitutions:
       pattern: |-
         if (type == SuggestionType::kAutocompleteEntry)
       replace: |-
-        if (type == SuggestionType::kAutocompleteEntry && !suggestion.brave_email_alias_suggestion)
+        if (type == SuggestionType::kAutocompleteEntry && !suggestion.crux_email_alias_suggestion)

@@ -5,7 +5,7 @@
 
 module side_panel.customize_chrome.mojom;
 
-[BraveExtend]
+[CruxExtend]
 enum ActionId {
   // Actions in the "Navigation" category.
   kShowAddBookmarkButton,
@@ -18,11 +18,11 @@ enum ActionId {
 
   // Actions in the "Address bar" category.
   kShowReward,
-  kShowBraveNews,
+  kShowCruxNews,
   kShowPwaInstall,
 };
 
-[BraveExtend]
+[CruxExtend]
 enum CategoryId {
   kAddressBar,
 };

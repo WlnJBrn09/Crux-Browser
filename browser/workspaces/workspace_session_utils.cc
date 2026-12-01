@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/workspaces/workspace_session_utils.h"
+#include "crux/browser/workspaces/workspace_session_utils.h"
 
 #include <algorithm>
 #include <memory>
@@ -11,7 +11,7 @@
 #include <utility>
 #include <vector>
 
-#include "brave/browser/workspaces/workspace_metadata.h"
+#include "crux/browser/workspaces/workspace_metadata.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_tabrestore.h"
 #include "chrome/browser/ui/browser_window.h"

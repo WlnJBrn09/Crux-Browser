@@ -186,7 +186,7 @@ class FakeTerminal:
         self, cmd: list[str], **kwargs
     ) -> subprocess.CompletedProcess:
         """Emulates the `pnpm run <name>` build commands over the fake repo."""
-        del kwargs  # The build commands are always run from the brave root.
+        del kwargs  # The build commands are always run from the crux root.
         if cmd[1] != 'run':
             raise AssertionError(f'Unexpected package manager call: {cmd}')
         name = cmd[2]

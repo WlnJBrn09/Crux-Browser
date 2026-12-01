@@ -27,7 +27,7 @@ function createModel(key: string, visionSupport: boolean): Mojom.Model {
       customModelOptions: undefined,
       leoModelOptions: {
         name: key,
-        displayMaker: 'Brave',
+        displayMaker: 'Crux',
         category: Mojom.ModelCategory.CHAT,
         longConversationWarningCharacterLimit: 1,
         maxAssociatedContentLength: 2,

@@ -3,14 +3,14 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/brave_education/buildflags.gni")
+import("//crux/components/crux_education/buildflags.gni")
 
-brave_webui_test_grdp_deps = []
-brave_webui_test_grdp_files = []
+crux_webui_test_grdp_deps = []
+crux_webui_test_grdp_files = []
 
-if (enable_brave_education) {
-  brave_webui_test_grdp_deps +=
-      [ "//brave/test/data/webui/brave_education:build_grdp" ]
-  brave_webui_test_grdp_files +=
-      [ "$root_gen_dir/brave/test/data/webui/brave_education/resources.grdp" ]
+if (enable_crux_education) {
+  crux_webui_test_grdp_deps +=
+      [ "//crux/test/data/webui/crux_education:build_grdp" ]
+  crux_webui_test_grdp_files +=
+      [ "$root_gen_dir/crux/test/data/webui/crux_education/resources.grdp" ]
 }

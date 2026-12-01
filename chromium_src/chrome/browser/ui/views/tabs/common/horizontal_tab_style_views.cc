@@ -9,9 +9,9 @@
 #include "base/dcheck_is_on.h"
 #include "base/logging.h"
 #include "base/memory/raw_ptr.h"
-#include "brave/browser/ui/color/brave_color_id.h"
-#include "brave/browser/ui/tabs/public/vertical_tab_controller.h"
-#include "brave/browser/ui/views/tabs/brave_tab.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
+#include "crux/browser/ui/views/tabs/crux_tab.h"
 #include "chrome/browser/ui/layout_constants.h"
 #include "chrome/browser/ui/tabs/features.h"
 #include "chrome/browser/ui/views/tabs/tab_container.h"
@@ -55,7 +55,7 @@ bool IsBrowserFrameCondensed(const BrowserWindowInterface* browser) {
 }  // namespace
 
 ////////////////////////////////////////////////////////////////////////////////
-// BraveVerticalTabStyle
+// CruxVerticalTabStyle
 //
 // This class deals with tab styling when vertical tab strip feature flag is
 // enabled.
@@ -67,13 +67,13 @@ bool IsBrowserFrameCondensed(const BrowserWindowInterface* browser) {
 // class with external linkage; a same-named class in an anonymous namespace
 // is a distinct type as far as the friendship is concerned, so its access to
 // the base's private members would silently fail to apply.
-class BraveVerticalTabStyle : public HorizontalTabStyleViews {
+class CruxVerticalTabStyle : public HorizontalTabStyleViews {
  public:
-  explicit BraveVerticalTabStyle(
+  explicit CruxVerticalTabStyle(
       std::unique_ptr<TabStyleViewDelegate> delegate);
-  BraveVerticalTabStyle(const BraveVerticalTabStyle&) = delete;
-  BraveVerticalTabStyle& operator=(const BraveVerticalTabStyle&) = delete;
-  ~BraveVerticalTabStyle() override = default;
+  CruxVerticalTabStyle(const CruxVerticalTabStyle&) = delete;
+  CruxVerticalTabStyle& operator=(const CruxVerticalTabStyle&) = delete;
+  ~CruxVerticalTabStyle() override = default;
 
   // A method that returns a path considering |inset_tab_accent_area|.
   // This is used to inset the bounds for Tab Accent icon area.
@@ -99,13 +99,13 @@ class BraveVerticalTabStyle : public HorizontalTabStyleViews {
 
  private:
   // Returns the concrete Tab this style belongs to. HorizontalTabStyleViews
-  // only keeps the abstract TabStyleViewDelegate, so Brave's subclass needs its
+  // only keeps the abstract TabStyleViewDelegate, so Crux's subclass needs its
   // own pointer for the tab-specific state it relies on below.
   const Tab* tab() const { return tab_; }
 
   bool ShouldShowVerticalTabs() const;
 
-  // true when |tab| is shown in the split view(with SideBySide or brave split
+  // true when |tab| is shown in the split view(with SideBySide or crux split
   // view)
   bool IsSplitTab(const Tab* tab) const;
 
@@ -131,24 +131,24 @@ class BraveVerticalTabStyle : public HorizontalTabStyleViews {
   const raw_ptr<const Tab> tab_;
 };
 
-BraveVerticalTabStyle::BraveVerticalTabStyle(
+CruxVerticalTabStyle::CruxVerticalTabStyle(
     std::unique_ptr<TabStyleViewDelegate> delegate)
     : HorizontalTabStyleViews(std::move(delegate)),
       tab_(views::AsViewClass<Tab>(this->delegate()->GetView())) {}
 
-bool BraveVerticalTabStyle::IsHovering() const {
+bool CruxVerticalTabStyle::IsHovering() const {
   // Upstream gives true when the tab is in split tab and another tab is
   // hovered. But, we only want to show hover effect for currently hovered tab.
   return tab()->mouse_hovered();
 }
 
-SkPath BraveVerticalTabStyle::GetPath(TabStyle::PathType path_type,
+SkPath CruxVerticalTabStyle::GetPath(TabStyle::PathType path_type,
                                       float scale,
                                       const TabPathFlags& flags) const {
   return GetPath(path_type, scale, flags, /*inset_tab_accent_area=*/true);
 }
 
-SkPath BraveVerticalTabStyle::GetPath(TabStyle::PathType path_type,
+SkPath CruxVerticalTabStyle::GetPath(TabStyle::PathType path_type,
                                       float scale,
                                       const TabPathFlags& flags,
                                       bool inset_tab_accent_area) const {
@@ -289,7 +289,7 @@ SkPath BraveVerticalTabStyle::GetPath(TabStyle::PathType path_type,
   return builder.detach();
 }
 
-gfx::Insets BraveVerticalTabStyle::GetContentsInsets() const {
+gfx::Insets CruxVerticalTabStyle::GetContentsInsets() const {
   const bool is_pinned = tab()->data().pinned;
   const bool is_vertical_tabs = ShouldShowVerticalTabs();
 
@@ -299,20 +299,20 @@ gfx::Insets BraveVerticalTabStyle::GetContentsInsets() const {
     // Give additional left padding to make both visible with same space
     // from tab border. See
     // https://www.github.com/brave/brave-browser/issues/30469.
-    insets.set_left(insets.left() + BraveTab::kExtraLeftPadding);
+    insets.set_left(insets.left() + CruxTab::kExtraLeftPadding);
   };
 
   auto add_left_padding_for_accent_icon = [&](gfx::Insets& insets) {
-    auto* brave_tab = views::AsViewClass<BraveTab>(tab());
-    if (!brave_tab) {
-      // During startup tab could be in partially constructed state and BraveTab
+    auto* crux_tab = views::AsViewClass<CruxTab>(tab());
+    if (!crux_tab) {
+      // During startup tab could be in partially constructed state and CruxTab
       // could be null during startup.
       return;
     }
 
-    if (brave_tab->ShouldPaintTabAccent() &&
-        brave_tab->ShouldShowLargeAccentIcon()) {
-      insets.set_left(BraveTab::kTabAccentIconAreaWidth + insets.left());
+    if (crux_tab->ShouldPaintTabAccent() &&
+        crux_tab->ShouldShowLargeAccentIcon()) {
+      insets.set_left(CruxTab::kTabAccentIconAreaWidth + insets.left());
     }
   };
 
@@ -337,7 +337,7 @@ gfx::Insets BraveVerticalTabStyle::GetContentsInsets() const {
   return result;
 }
 
-TabStyle::SeparatorBounds BraveVerticalTabStyle::GetSeparatorBounds(
+TabStyle::SeparatorBounds CruxVerticalTabStyle::GetSeparatorBounds(
     float scale) const {
   if (!HorizontalTabsUpdateEnabled()) {
     return HorizontalTabStyleViews::GetSeparatorBounds(scale);
@@ -363,7 +363,7 @@ TabStyle::SeparatorBounds BraveVerticalTabStyle::GetSeparatorBounds(
   return bounds;
 }
 
-float BraveVerticalTabStyle::GetSeparatorOpacity(bool for_layout,
+float CruxVerticalTabStyle::GetSeparatorOpacity(bool for_layout,
                                                  bool leading) const {
   if (ShouldShowVerticalTabs()) {
     return 0;
@@ -421,17 +421,17 @@ float BraveVerticalTabStyle::GetSeparatorOpacity(bool for_layout,
   return visible_opacity;
 }
 
-int BraveVerticalTabStyle::GetStrokeThickness() const {
+int CruxVerticalTabStyle::GetStrokeThickness() const {
   if (!HorizontalTabsUpdateEnabled() && !ShouldShowVerticalTabs()) {
     return HorizontalTabStyleViews::GetStrokeThickness();
   }
   return 0;
 }
 
-void BraveVerticalTabStyle::PaintTab(gfx::Canvas* canvas) const {
-  const auto* brave_tab = views::AsViewClass<BraveTab>(tab());
-  if (!brave_tab) {
-    // During startup tab could be in partially constructed state and BraveTab
+void CruxVerticalTabStyle::PaintTab(gfx::Canvas* canvas) const {
+  const auto* crux_tab = views::AsViewClass<CruxTab>(tab());
+  if (!crux_tab) {
+    // During startup tab could be in partially constructed state and CruxTab
     // could be null during startup.
     return;
   }
@@ -445,7 +445,7 @@ void BraveVerticalTabStyle::PaintTab(gfx::Canvas* canvas) const {
     HorizontalTabStyleViews::PaintTab(canvas);
   }
 
-  const bool should_paint_tab_accent = brave_tab->ShouldPaintTabAccent();
+  const bool should_paint_tab_accent = crux_tab->ShouldPaintTabAccent();
   if (!HorizontalTabsUpdateEnabled() && !ShouldShowVerticalTabs() &&
       !should_paint_tab_accent) {
     // No additional painting is needed.
@@ -461,7 +461,7 @@ void BraveVerticalTabStyle::PaintTab(gfx::Canvas* canvas) const {
                                ? kColorTabStrokeFrameActive
                                : kColorTabStrokeFrameInactive;
     if (ShouldShowVerticalTabs()) {
-      color_id = kColorBraveVerticalTabSeparator;
+      color_id = kColorCruxVerticalTabSeparator;
     }
 
     gfx::ScopedCanvas scoped_canvas(canvas);
@@ -486,16 +486,16 @@ void BraveVerticalTabStyle::PaintTab(gfx::Canvas* canvas) const {
   }
 }
 
-void BraveVerticalTabStyle::PaintTabAccentBackground(
+void CruxVerticalTabStyle::PaintTabAccentBackground(
     gfx::Canvas* canvas) const {
-  const auto* brave_tab = views::AsViewClass<BraveTab>(tab());
-  if (!brave_tab) {
-    // During startup tab could be in partially constructed state and BraveTab
+  const auto* crux_tab = views::AsViewClass<CruxTab>(tab());
+  if (!crux_tab) {
+    // During startup tab could be in partially constructed state and CruxTab
     // could be null during startup.
     return;
   }
 
-  auto accent_colors = brave_tab->GetTabAccentColors();
+  auto accent_colors = crux_tab->GetTabAccentColors();
   if (!accent_colors.has_value()) {
     return;
   }
@@ -521,15 +521,15 @@ void BraveVerticalTabStyle::PaintTabAccentBackground(
   canvas->DrawPath(inverse_path, fill_flags);
 }
 
-void BraveVerticalTabStyle::PaintTabAccentBorder(gfx::Canvas* canvas) const {
-  const auto* brave_tab = views::AsViewClass<BraveTab>(tab());
-  if (!brave_tab) {
-    // During startup tab could be in partially constructed state and BraveTab
+void CruxVerticalTabStyle::PaintTabAccentBorder(gfx::Canvas* canvas) const {
+  const auto* crux_tab = views::AsViewClass<CruxTab>(tab());
+  if (!crux_tab) {
+    // During startup tab could be in partially constructed state and CruxTab
     // could be null during startup.
     return;
   }
 
-  auto accent_colors = brave_tab->GetTabAccentColors();
+  auto accent_colors = crux_tab->GetTabAccentColors();
   if (!accent_colors.has_value()) {
     return;
   }
@@ -548,22 +548,22 @@ void BraveVerticalTabStyle::PaintTabAccentBorder(gfx::Canvas* canvas) const {
   canvas->DrawPath(border_path, border_flags);
 }
 
-void BraveVerticalTabStyle::PaintTabAccentIcon(gfx::Canvas* canvas) const {
-  auto* brave_tab = views::AsViewClass<BraveTab>(tab());
-  if (!brave_tab) {
-    // During startup tab could be in partially constructed state and BraveTab
+void CruxVerticalTabStyle::PaintTabAccentIcon(gfx::Canvas* canvas) const {
+  auto* crux_tab = views::AsViewClass<CruxTab>(tab());
+  if (!crux_tab) {
+    // During startup tab could be in partially constructed state and CruxTab
     // could be null during startup.
     return;
   }
-  auto accent_icon = brave_tab->GetTabAccentIcon();
+  auto accent_icon = crux_tab->GetTabAccentIcon();
 
   // getBounds() call to find the actual border bounds.
   auto bounds = GetPath(TabStyle::PathType::kBorder, 1, /*flags=*/{},
                         /*inset_tab_accent_area=*/false)
                     .getBounds();
 
-  if (!brave_tab->ShouldShowLargeAccentIcon()) {
-    // Small accent icon is painted by BraveTab's SmallAccentIconView child.
+  if (!crux_tab->ShouldShowLargeAccentIcon()) {
+    // Small accent icon is painted by CruxTab's SmallAccentIconView child.
     return;
   }
 
@@ -575,18 +575,18 @@ void BraveVerticalTabStyle::PaintTabAccentIcon(gfx::Canvas* canvas) const {
   gfx::ScopedCanvas scoped_canvas(canvas);
   const auto image_size = accent_icon.Size();
   const int x =
-      bounds.x() + (BraveTab::kTabAccentIconAreaWidth - image_size.width()) / 2;
+      bounds.x() + (CruxTab::kTabAccentIconAreaWidth - image_size.width()) / 2;
   const int y = bounds.y() + (bounds.height() - image_size.height()) / 2;
   canvas->DrawImageInt(accent_icon.Rasterize(tab()->GetColorProvider()), x, y);
 }
 
-bool BraveVerticalTabStyle::ShouldShowVerticalTabs() const {
+bool CruxVerticalTabStyle::ShouldShowVerticalTabs() const {
   auto* vtc = VerticalTabController::From(
       tab()->controller()->GetBrowserWindowInterface());
-  return vtc && vtc->ShouldShowBraveVerticalTabs();
+  return vtc && vtc->ShouldShowCruxVerticalTabs();
 }
 
-bool BraveVerticalTabStyle::IsSplitTab(const Tab* tab) const {
+bool CruxVerticalTabStyle::IsSplitTab(const Tab* tab) const {
   if (!tab) {
     return false;
   }
@@ -594,7 +594,7 @@ bool BraveVerticalTabStyle::IsSplitTab(const Tab* tab) const {
   return tab->split().has_value();
 }
 
-bool BraveVerticalTabStyle::IsStartSplitTab(const Tab* tab) const {
+bool CruxVerticalTabStyle::IsStartSplitTab(const Tab* tab) const {
   if (!tab) {
     return false;
   }
@@ -610,7 +610,7 @@ bool BraveVerticalTabStyle::IsStartSplitTab(const Tab* tab) const {
                               });
 }
 
-TabStyle::TabColors BraveVerticalTabStyle::CalculateTargetColors() const {
+TabStyle::TabColors CruxVerticalTabStyle::CalculateTargetColors() const {
   TabStyle::TabColors colors = HorizontalTabStyleViews::CalculateTargetColors();
   std::optional<SkColor> background_color =
       GetTargetTabBackgroundColor(GetSelectionState(), IsHovering());
@@ -620,7 +620,7 @@ TabStyle::TabColors BraveVerticalTabStyle::CalculateTargetColors() const {
   return colors;
 }
 
-SkColor BraveVerticalTabStyle::GetCurrentTabBackgroundColor(
+SkColor CruxVerticalTabStyle::GetCurrentTabBackgroundColor(
     TabStyle::TabSelectionState selection_state,
     bool hovered) const {
   std::optional<SkColor> color =
@@ -629,30 +629,30 @@ SkColor BraveVerticalTabStyle::GetCurrentTabBackgroundColor(
       selection_state, hovered));
 }
 
-gfx::RectF BraveVerticalTabStyle::InsetAlignedBoundsForTabAccent(
+gfx::RectF CruxVerticalTabStyle::InsetAlignedBoundsForTabAccent(
     const gfx::RectF& bounds,
     float scale) const {
-  const auto* brave_tab = views::AsViewClass<BraveTab>(tab());
-  if (!brave_tab) {
-    // During startup tab could be in partially constructed state and BraveTab
+  const auto* crux_tab = views::AsViewClass<CruxTab>(tab());
+  if (!crux_tab) {
+    // During startup tab could be in partially constructed state and CruxTab
     // could be null during startup.
     return bounds;
   }
 
   auto processed_bounds = bounds;
-  if (brave_tab->ShouldPaintTabAccent() &&
-      brave_tab->ShouldShowLargeAccentIcon()) {
+  if (crux_tab->ShouldPaintTabAccent() &&
+      crux_tab->ShouldShowLargeAccentIcon()) {
     // Add left inset for tab accent icon area if tab should have accent icon.
     // This will result in GetPath() returning a path with a left insetted by
-    // BraveTab::kTabAccentIconAreaWidth * scale.
+    // CruxTab::kTabAccentIconAreaWidth * scale.
     processed_bounds.Inset(
-        gfx::InsetsF().set_left(BraveTab::kTabAccentIconAreaWidth * scale));
+        gfx::InsetsF().set_left(CruxTab::kTabAccentIconAreaWidth * scale));
   }
 
   return processed_bounds;
 }
 
-std::optional<SkColor> BraveVerticalTabStyle::GetTargetTabBackgroundColor(
+std::optional<SkColor> CruxVerticalTabStyle::GetTargetTabBackgroundColor(
     TabStyle::TabSelectionState selection_state,
     bool hovered) const {
   const ui::ColorProvider* cp = tab()->GetColorProvider();
@@ -662,16 +662,16 @@ std::optional<SkColor> BraveVerticalTabStyle::GetTargetTabBackgroundColor(
 
   // We have tab_background_color override for inactive tabs with accent in case
   // it's hovered
-  auto* brave_tab = views::AsViewClass<BraveTab>(tab());
-  if (!brave_tab) {
-    // During startup tab could be in partially constructed state and BraveTab
+  auto* crux_tab = views::AsViewClass<CruxTab>(tab());
+  if (!crux_tab) {
+    // During startup tab could be in partially constructed state and CruxTab
     // could be null during startup.
     return gfx::kPlaceholderColor;
   }
 
   if (selection_state == TabStyle::TabSelectionState::kInactive && hovered &&
-      brave_tab->ShouldPaintTabAccent()) {
-    auto accent_colors = brave_tab->GetTabAccentColors();
+      crux_tab->ShouldPaintTabAccent()) {
+    auto accent_colors = crux_tab->GetTabAccentColors();
     if (accent_colors &&
         accent_colors->override_tab_background_color != SK_ColorTRANSPARENT) {
       return accent_colors->override_tab_background_color;
@@ -697,7 +697,7 @@ std::optional<SkColor> BraveVerticalTabStyle::GetTargetTabBackgroundColor(
   }
 
   if (tab()->IsActive()) {
-    return cp->GetColor(kColorBraveVerticalTabActiveBackground);
+    return cp->GetColor(kColorCruxVerticalTabActiveBackground);
   }
 
   float hover_animation_value = static_cast<float>(GetHoverAnimationValue());
@@ -705,19 +705,19 @@ std::optional<SkColor> BraveVerticalTabStyle::GetTargetTabBackgroundColor(
       selection_state == TabStyle::TabSelectionState::kSelected
           ? HorizontalTabStyleViews::GetCurrentTabBackgroundColor(
                 selection_state, /*hovered=*/false)
-          : cp->GetColor(kColorBraveVerticalTabInactiveBackground);
+          : cp->GetColor(kColorCruxVerticalTabInactiveBackground);
 
   if (hover_animation_value == 0.0f) {
     return unhovered_color;
   }
 
   // Blend between unhovered and hovered colors based on hover animation value.
-  SkColor hovered_color = cp->GetColor(kColorBraveVerticalTabHoveredBackground);
+  SkColor hovered_color = cp->GetColor(kColorCruxVerticalTabHoveredBackground);
   return color_utils::AlphaBlend(hovered_color, unhovered_color,
                                  hover_animation_value);
 }
 
-std::unique_ptr<HorizontalTabStyleViews> CreateBraveVerticalTabStyle(
+std::unique_ptr<HorizontalTabStyleViews> CreateCruxVerticalTabStyle(
     std::unique_ptr<TabStyleViewDelegate> delegate) {
-  return std::make_unique<BraveVerticalTabStyle>(std::move(delegate));
+  return std::make_unique<CruxVerticalTabStyle>(std::move(delegate));
 }

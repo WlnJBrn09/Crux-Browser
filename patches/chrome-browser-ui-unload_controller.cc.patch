@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/unload_controller.cc b/chrome/browser/ui/unload_controller.cc
-index e359e9cc62b7ed934bb44b4c7fe7aeec0b799e12..b76d5c6bf4314bf0ae7150be6a7a8ad6574c34ef 100644
+index e359e9cc62b7ed934bb44b4c7fe7aeec0b799e12..1e49ffa809ad83ce5fdc7bf67ecc7707ed2a15f8 100644
 --- a/chrome/browser/ui/unload_controller.cc
 +++ b/chrome/browser/ui/unload_controller.cc
 @@ -183,6 +183,7 @@ void UnloadController::OnWindowClosing() {
@@ -40,7 +40,7 @@ index e359e9cc62b7ed934bb44b4c7fe7aeec0b799e12..b76d5c6bf4314bf0ae7150be6a7a8ad6
  }
  
  void UnloadController::TabStripEmpty() {
-+  if (!browser_->GetProfile()->GetPrefs()->GetBoolean(brave_tabs::kEnableClosingLastTab)) {
++  if (!browser_->GetProfile()->GetPrefs()->GetBoolean(crux_tabs::kEnableClosingLastTab)) {
 +    return;
 +  }
    // Set state_ here, so that extensions, etc, do not attempt to add tabs to the

@@ -6,8 +6,8 @@
 /**
  * This file manages the following:
  * - Lists of files needed to be translated (Which is all top level GRD and JSON files)
- * - All mappings for auto-generated Brave files from the associated Chromium files.
- * - Top level global string replacements, such as replacing Chromium with Brave
+ * - All mappings for auto-generated Crux files from the associated Chromium files.
+ * - Top level global string replacements, such as replacing Chromium with Crux
  */
 
 import path from 'node:path'
@@ -22,18 +22,18 @@ const srcDir = path.join(rootDir, 'src')
 
 // chromium_strings.grd and any of its parts files that we track localization
 // for in l10n service.
-// These map to brave/app/resources/chromium_strings*.xtb
+// These map to crux/app/resources/chromium_strings*.xtb
 const chromiumStringsPath = path.resolve(
   path.join(srcDir, 'chrome', 'app', 'chromium_strings.grd'),
 )
-const braveStringsPath = path.resolve(
-  path.join(srcDir, 'brave', 'app', 'brave_strings.grd'),
+const cruxStringsPath = path.resolve(
+  path.join(srcDir, 'crux', 'app', 'crux_strings.grd'),
 )
 const chromiumSettingsPartPath = path.resolve(
   path.join(srcDir, 'chrome', 'app', 'settings_chromium_strings.grdp'),
 )
-const braveSettingsPartPath = path.resolve(
-  path.join(srcDir, 'brave', 'app', 'settings_brave_strings.grdp'),
+const cruxSettingsPartPath = path.resolve(
+  path.join(srcDir, 'crux', 'app', 'settings_crux_strings.grdp'),
 )
 
 // Replace android strings.
@@ -45,9 +45,9 @@ const androidUiStringsPath = path.join(
   'strings',
   'android_ui_strings.grd',
 )
-const braveAndroidUiStringsPath = path.join(
+const cruxAndroidUiStringsPath = path.join(
   srcDir,
-  'brave',
+  'crux',
   'ui',
   'android',
   'java',
@@ -65,10 +65,10 @@ const androidChromeStringsPath = path.resolve(
     'android_chrome_strings.grd',
   ),
 )
-const braveAndroidChromeStringsPath = path.resolve(
+const cruxAndroidChromeStringsPath = path.resolve(
   path.join(
     srcDir,
-    'brave',
+    'crux',
     'browser',
     'ui',
     'android',
@@ -88,10 +88,10 @@ const androidTabUiStringsPath = path.resolve(
     'android_chrome_tab_ui_strings.grd',
   ),
 )
-const braveAndroidTabUiStringsPath = path.resolve(
+const cruxAndroidTabUiStringsPath = path.resolve(
   path.join(
     srcDir,
-    'brave',
+    'crux',
     'android',
     'features',
     'tab_ui',
@@ -110,10 +110,10 @@ const androidWebappsStringsPath = path.resolve(
     'android_webapps_strings.grd',
   ),
 )
-const braveAndroidWebappsStringsPath = path.resolve(
+const cruxAndroidWebappsStringsPath = path.resolve(
   path.join(
     srcDir,
-    'brave',
+    'crux',
     'components',
     'webapps',
     'browser',
@@ -131,10 +131,10 @@ const androidBrowserUiStringsPath = path.resolve(
     'browser_ui_strings.grd',
   ),
 )
-const braveAndroidBrowserUiStringsPath = path.resolve(
+const cruxAndroidBrowserUiStringsPath = path.resolve(
   path.join(
     srcDir,
-    'brave',
+    'crux',
     'components',
     'browser_ui',
     'strings',
@@ -145,31 +145,31 @@ const braveAndroidBrowserUiStringsPath = path.resolve(
 
 // component_chromium_strings.grd and any of its parts files that we track
 // localization for in l10n service.
-// These map to brave/app/strings/components_chromium_strings*.xtb
+// These map to crux/app/strings/components_chromium_strings*.xtb
 const chromiumComponentsChromiumStringsPath = path.resolve(
   path.join(srcDir, 'components', 'components_chromium_strings.grd'),
 )
-const braveComponentsBraveStringsPath = path.resolve(
-  path.join(srcDir, 'brave', 'components', 'components_brave_strings.grd'),
+const cruxComponentsCruxStringsPath = path.resolve(
+  path.join(srcDir, 'crux', 'components', 'components_crux_strings.grd'),
 )
 
 // components/component_strings.grd and any of its parts files that we track
 // localization for in l10n service.
-// These map to brave/components/component_strings*.xtb
+// These map to crux/components/component_strings*.xtb
 const chromiumComponentsStringsPath = path.resolve(
   path.join(srcDir, 'components', 'components_strings.grd'),
 )
-const braveComponentsStringsPath = path.resolve(
-  path.join(srcDir, 'brave', 'components', 'components_strings.grd'),
+const cruxComponentsStringsPath = path.resolve(
+  path.join(srcDir, 'crux', 'components', 'components_strings.grd'),
 )
 const chromiumPrivacySandboxStringsPath = path.join(
   srcDir,
   'components',
   'privacy_sandbox_strings.grd',
 )
-const bravePrivacySandboxStringsPath = path.join(
+const cruxPrivacySandboxStringsPath = path.join(
   srcDir,
-  'brave',
+  'crux',
   'components',
   'privacy_sandbox_strings.grd',
 )
@@ -179,9 +179,9 @@ const chromiumExtensionsStringsPath = path.join(
   'strings',
   'extensions_strings.grd',
 )
-const braveExtensionsStringsPath = path.join(
+const cruxExtensionsStringsPath = path.join(
   srcDir,
-  'brave',
+  'crux',
   'extensions',
   'strings',
   'extensions_strings.grd',
@@ -194,9 +194,9 @@ const chromiumPermissionsAndroidStringsPath = path.join(
   'android',
   'permissions_android_strings.grd',
 )
-const bravePermissionsAndroidStringsPath = path.join(
+const cruxPermissionsAndroidStringsPath = path.join(
   srcDir,
-  'brave',
+  'crux',
   'components',
   'permissions',
   'android',
@@ -214,9 +214,9 @@ const chromiumKeyboardAccessoryStringsPath = path.join(
   'strings',
   'android_keyboard_accessory_strings.grd',
 )
-const braveKeyboardAccessoryStringsPath = path.join(
+const cruxKeyboardAccessoryStringsPath = path.join(
   srcDir,
-  'brave',
+  'crux',
   'browser',
   'keyboard_accessory',
   'android',
@@ -230,12 +230,12 @@ const braveKeyboardAccessoryStringsPath = path.join(
 // for in l10n service. There is also chromeos_strings.grdp, but we don't need
 // to track it here because it is explicitly skipped in l10n service python
 // scripts.
-// These map to brave/app/resources/generated_resoruces*.xtb
+// These map to crux/app/resources/generated_resoruces*.xtb
 const chromiumGeneratedResourcesPath = path.resolve(
   path.join(srcDir, 'chrome', 'app', 'generated_resources.grd'),
 )
-const braveGeneratedResourcesPath = path.resolve(
-  path.join(srcDir, 'brave', 'app', 'generated_resources.grd'),
+const cruxGeneratedResourcesPath = path.resolve(
+  path.join(srcDir, 'crux', 'app', 'generated_resources.grd'),
 )
 const chromiumGeneratedResourcesExcludes = new Set(['chromeos_strings.grdp'])
 
@@ -247,69 +247,69 @@ const chromiumGeneratedResourcesExcludes = new Set(['chromeos_strings.grdp'])
 const chromiumLocaleSettingsLinux = path.resolve(
   path.join(srcDir, 'chrome', 'app', 'resources', 'locale_settings_linux.grd'),
 )
-const braveLocaleSettingsLinux = path.resolve(
-  path.join(srcDir, 'brave', 'app', 'resources', 'locale_settings_linux.grd'),
+const cruxLocaleSettingsLinux = path.resolve(
+  path.join(srcDir, 'crux', 'app', 'resources', 'locale_settings_linux.grd'),
 )
 const chromiumLocaleSettingsMac = path.resolve(
   path.join(srcDir, 'chrome', 'app', 'resources', 'locale_settings_mac.grd'),
 )
-const braveLocaleSettingsMac = path.resolve(
-  path.join(srcDir, 'brave', 'app', 'resources', 'locale_settings_mac.grd'),
+const cruxLocaleSettingsMac = path.resolve(
+  path.join(srcDir, 'crux', 'app', 'resources', 'locale_settings_mac.grd'),
 )
 const chromiumLocaleSettingsWin = path.resolve(
   path.join(srcDir, 'chrome', 'app', 'resources', 'locale_settings_win.grd'),
 )
-const braveLocaleSettingsWin = path.resolve(
-  path.join(srcDir, 'brave', 'app', 'resources', 'locale_settings_win.grd'),
+const cruxLocaleSettingsWin = path.resolve(
+  path.join(srcDir, 'crux', 'app', 'resources', 'locale_settings_win.grd'),
 )
 
 // The following are not generated files but still need to be tracked so they
 // get sent to l10n service. These xtb files don't need to be copied anywhere.
-// brave_generated_resources.grd maps to
-//     brave/app/resources/brave_generated_resources*.xtb,
-// brave_components_strings.grd maps to
-//     brave/components/resources/strings/brave_components_resources*.xtb
-// messages.json localization is handled inside of brave extension.
-const braveSpecificGeneratedResourcesPath = path.resolve(
-  path.join(srcDir, 'brave', 'app', 'brave_generated_resources.grd'),
+// crux_generated_resources.grd maps to
+//     crux/app/resources/crux_generated_resources*.xtb,
+// crux_components_strings.grd maps to
+//     crux/components/resources/strings/crux_components_resources*.xtb
+// messages.json localization is handled inside of crux extension.
+const cruxSpecificGeneratedResourcesPath = path.resolve(
+  path.join(srcDir, 'crux', 'app', 'crux_generated_resources.grd'),
 )
-const braveResourcesComponentsStringsPath = path.resolve(
+const cruxResourcesComponentsStringsPath = path.resolve(
   path.join(
     srcDir,
-    'brave',
+    'crux',
     'components',
     'resources',
-    'brave_components_strings.grd',
+    'crux_components_strings.grd',
   ),
 )
-const braveExtensionMessagesPath = path.resolve(
+const cruxExtensionMessagesPath = path.resolve(
   path.join(
     srcDir,
-    'brave',
+    'crux',
     'components',
-    'brave_extension',
+    'crux_extension',
     'extension',
-    'brave_extension',
+    'crux_extension',
     '_locales',
     'en_US',
     'messages.json',
   ),
 )
-const braveAndroidBraveStringsPath = path.resolve(
+const cruxAndroidCruxStringsPath = path.resolve(
   path.join(
     srcDir,
-    'brave',
+    'crux',
     'browser',
     'ui',
     'android',
     'strings',
-    'android_brave_strings.grd',
+    'android_crux_strings.grd',
   ),
 )
-const braveAndroidQuickSearchEnginesStringsPath = path.resolve(
+const cruxAndroidQuickSearchEnginesStringsPath = path.resolve(
   path.join(
     srcDir,
-    'brave',
+    'crux',
     'browser',
     'quick_search_engines',
     'android',
@@ -319,10 +319,10 @@ const braveAndroidQuickSearchEnginesStringsPath = path.resolve(
   ),
 )
 
-// Chromium file path -> the Brave file path it is copied to.
+// Chromium file path -> the Crux file path it is copied to.
 type Mapping = Record<string, string>
 
-// Brave GRD(P) path -> the parts it has that Chromium's no longer has.
+// Crux GRD(P) path -> the parts it has that Chromium's no longer has.
 type RemovedParts = Map<string, Set<string>>
 
 // Cache for pre-computed values.
@@ -353,7 +353,7 @@ function getGrdPartsFromGrd(grdPath: string): string[] {
 // Helper function to create a mapping for grd and all of its grdp parts.
 function addGrd(
   chromiumPath: string,
-  bravePath: string,
+  cruxPath: string,
   exclude: Set<string> = new Set(),
 ): Mapping {
   if (verboseLogFindGrd) {
@@ -372,44 +372,44 @@ function addGrd(
   const grdps = getGrdPartsFromGrd(chromiumPath)
   if (grdps.length) {
     const chromiumDir = path.dirname(chromiumPath)
-    const braveDir = path.dirname(bravePath)
+    const cruxDir = path.dirname(cruxPath)
     for (const grdp of grdps) {
       if (exclude.has(grdp)) {
         continue
       }
       const chromiumGrdpPath = path.resolve(path.join(chromiumDir, grdp))
-      const braveGrdpPath = path.resolve(path.join(braveDir, grdp))
+      const cruxGrdpPath = path.resolve(path.join(cruxDir, grdp))
       // grdp files can have their own grdp parts too
       mapping = {
         ...mapping,
-        ...addGrd(chromiumGrdpPath, braveGrdpPath, exclude),
+        ...addGrd(chromiumGrdpPath, cruxGrdpPath, exclude),
       }
     }
     if (verboseLogFindGrd) {
       console.log('  - Added ' + (Object.keys(mapping).length - 1) + ' GRDP.')
     }
   }
-  mapping[chromiumPath] = bravePath
+  mapping[chromiumPath] = cruxPath
   return mapping
 }
 
-// Helper functions that's, for a given pair of chromium to brave GRD mapping
+// Helper functions that's, for a given pair of chromium to crux GRD mapping
 // from the supplied map, determines which GRDP parts are no longer present in
 // the chromium GRD or GRDP file.
 function getRemovedGRDParts(mapping: Mapping): RemovedParts {
   const removedMap: RemovedParts = new Map()
   for (const [sourcePath, destPath] of Object.entries(mapping)) {
-    // A GRDP new upstream has no Brave copy yet.
+    // A GRDP new upstream has no Crux copy yet.
     if (
       ['.grd', '.grdp'].includes(path.extname(destPath))
       && fs.existsSync(destPath)
     ) {
-      const braveGRDPs = getGrdPartsFromGrd(destPath)
+      const cruxGRDPs = getGrdPartsFromGrd(destPath)
       const chromiumGRDPs = getGrdPartsFromGrd(sourcePath)
       const removed = new Set<string>()
-      for (const braveGRDP of braveGRDPs) {
-        if (!chromiumGRDPs.includes(braveGRDP)) {
-          removed.add(braveGRDP)
+      for (const cruxGRDP of cruxGRDPs) {
+        if (!chromiumGRDPs.includes(cruxGRDP)) {
+          removed.add(cruxGRDP)
         }
       }
       if (removed.size) {
@@ -420,7 +420,7 @@ function getRemovedGRDParts(mapping: Mapping): RemovedParts {
   return removedMap
 }
 
-// Deletes the Brave copies of the GRDP parts in `removedMap`, and of their own
+// Deletes the Crux copies of the GRDP parts in `removedMap`, and of their own
 // parts, except for any that `mapping` still copies to, and returns the paths
 // deleted.
 function deleteRemovedGRDParts(
@@ -451,35 +451,35 @@ function deleteRemovedGRDParts(
 function getAutoGeneratedGrdMappings(): Mapping {
   return memoize(getAutoGeneratedGrdMappings, () => {
     console.log(chalk.italic('Recursing through GRD to find GRDP files...'))
-    // Brave specific only grd and grdp files should NOT be added.
+    // Crux specific only grd and grdp files should NOT be added.
     // Using AddGrd will add GRD and all of its GRDPs.
     const result = {
-      ...addGrd(chromiumComponentsStringsPath, braveComponentsStringsPath),
-      ...addGrd(chromiumExtensionsStringsPath, braveExtensionsStringsPath),
+      ...addGrd(chromiumComponentsStringsPath, cruxComponentsStringsPath),
+      ...addGrd(chromiumExtensionsStringsPath, cruxExtensionsStringsPath),
       ...addGrd(
         chromiumPrivacySandboxStringsPath,
-        bravePrivacySandboxStringsPath,
+        cruxPrivacySandboxStringsPath,
       ),
       ...addGrd(
         chromiumGeneratedResourcesPath,
-        braveGeneratedResourcesPath,
+        cruxGeneratedResourcesPath,
         chromiumGeneratedResourcesExcludes,
       ),
-      ...addGrd(chromiumLocaleSettingsLinux, braveLocaleSettingsLinux),
-      ...addGrd(chromiumLocaleSettingsMac, braveLocaleSettingsMac),
-      ...addGrd(chromiumLocaleSettingsWin, braveLocaleSettingsWin),
-      ...addGrd(androidChromeStringsPath, braveAndroidChromeStringsPath),
-      ...addGrd(androidUiStringsPath, braveAndroidUiStringsPath),
-      ...addGrd(androidTabUiStringsPath, braveAndroidTabUiStringsPath),
-      ...addGrd(androidWebappsStringsPath, braveAndroidWebappsStringsPath),
-      ...addGrd(androidBrowserUiStringsPath, braveAndroidBrowserUiStringsPath),
+      ...addGrd(chromiumLocaleSettingsLinux, cruxLocaleSettingsLinux),
+      ...addGrd(chromiumLocaleSettingsMac, cruxLocaleSettingsMac),
+      ...addGrd(chromiumLocaleSettingsWin, cruxLocaleSettingsWin),
+      ...addGrd(androidChromeStringsPath, cruxAndroidChromeStringsPath),
+      ...addGrd(androidUiStringsPath, cruxAndroidUiStringsPath),
+      ...addGrd(androidTabUiStringsPath, cruxAndroidTabUiStringsPath),
+      ...addGrd(androidWebappsStringsPath, cruxAndroidWebappsStringsPath),
+      ...addGrd(androidBrowserUiStringsPath, cruxAndroidBrowserUiStringsPath),
       ...addGrd(
         chromiumPermissionsAndroidStringsPath,
-        bravePermissionsAndroidStringsPath,
+        cruxPermissionsAndroidStringsPath,
       ),
       ...addGrd(
         chromiumKeyboardAccessoryStringsPath,
-        braveKeyboardAccessoryStringsPath,
+        cruxKeyboardAccessoryStringsPath,
       ),
     }
     console.log(chalk.italic('Done recursing through GRD to find GRDP files.'))
@@ -487,8 +487,8 @@ function getAutoGeneratedGrdMappings(): Mapping {
   })
 }
 
-function getChromiumToAutoGeneratedBraveMapping(): Mapping {
-  return memoize(getChromiumToAutoGeneratedBraveMapping, () => {
+function getChromiumToAutoGeneratedCruxMapping(): Mapping {
+  return memoize(getChromiumToAutoGeneratedCruxMapping, () => {
     // When adding new grd or grdp files, never add a grdp part path without a
     // parent grd path, but add the grd parts to the mapping before the parent
     // grd, becase chromium-rebase-l10n.py expects them to be processed first.
@@ -496,10 +496,10 @@ function getChromiumToAutoGeneratedBraveMapping(): Mapping {
     // organized. The first 3 are added explicitly because we change the file
     // names.
     return {
-      [chromiumSettingsPartPath]: braveSettingsPartPath,
-      [chromiumStringsPath]: braveStringsPath,
+      [chromiumSettingsPartPath]: cruxSettingsPartPath,
+      [chromiumStringsPath]: cruxStringsPath,
 
-      [chromiumComponentsChromiumStringsPath]: braveComponentsBraveStringsPath,
+      [chromiumComponentsChromiumStringsPath]: cruxComponentsCruxStringsPath,
 
       ...getAutoGeneratedGrdMappings(),
     }
@@ -507,50 +507,50 @@ function getChromiumToAutoGeneratedBraveMapping(): Mapping {
 }
 
 const l10nUtil = {
-  // Same as with chromiumToAutoGeneratedBraveMapping but maps in the opposite direction
-  getAutoGeneratedBraveToChromiumMapping: (): Mapping => {
-    return memoize(l10nUtil.getAutoGeneratedBraveToChromiumMapping, () =>
+  // Same as with chromiumToAutoGeneratedCruxMapping but maps in the opposite direction
+  getAutoGeneratedCruxToChromiumMapping: (): Mapping => {
+    return memoize(l10nUtil.getAutoGeneratedCruxToChromiumMapping, () =>
       Object.fromEntries(
-        Object.entries(getChromiumToAutoGeneratedBraveMapping()).map(
-          ([chromiumPath, bravePath]) => [bravePath, chromiumPath],
+        Object.entries(getChromiumToAutoGeneratedCruxMapping()).map(
+          ([chromiumPath, cruxPath]) => [cruxPath, chromiumPath],
         ),
       ),
     )
   },
 
   // All paths which are generated
-  getBraveAutoGeneratedPaths: (): string[] => {
-    return Object.values(getChromiumToAutoGeneratedBraveMapping())
+  getCruxAutoGeneratedPaths: (): string[] => {
+    return Object.values(getChromiumToAutoGeneratedCruxMapping())
   },
 
   // All paths which are not generated
-  getBraveNonGeneratedPaths: (): string[] => {
-    return memoize(l10nUtil.getBraveNonGeneratedPaths, () => {
+  getCruxNonGeneratedPaths: (): string[] => {
+    return memoize(l10nUtil.getCruxNonGeneratedPaths, () => {
       return [
-        braveSpecificGeneratedResourcesPath,
-        braveResourcesComponentsStringsPath,
-        braveExtensionMessagesPath,
-        braveAndroidBraveStringsPath,
-        braveAndroidQuickSearchEnginesStringsPath,
+        cruxSpecificGeneratedResourcesPath,
+        cruxResourcesComponentsStringsPath,
+        cruxExtensionMessagesPath,
+        cruxAndroidCruxStringsPath,
+        cruxAndroidQuickSearchEnginesStringsPath,
       ]
     })
   },
 
-  // Brave specific strings and Chromium mapped Brave strings will be here.
-  // But you only need to add the Brave specific strings manually here.
-  getAllBravePaths: (): string[] => {
+  // Crux specific strings and Chromium mapped Crux strings will be here.
+  // But you only need to add the Crux specific strings manually here.
+  getAllCruxPaths: (): string[] => {
     return l10nUtil
-      .getBraveNonGeneratedPaths()
-      .concat(l10nUtil.getBraveAutoGeneratedPaths())
+      .getCruxNonGeneratedPaths()
+      .concat(l10nUtil.getCruxAutoGeneratedPaths())
   },
 
   // Get all GRD and JSON paths whether they are generated or not
   // Push and pull scripts for l10n use this.
   // Crowdin manages files per grd and not per grd or grdp.
   // This is because only 1 xtb is created per grd per locale even if it has multiple grdp files.
-  getBraveTopLevelPaths: (): string[] => {
+  getCruxTopLevelPaths: (): string[] => {
     return l10nUtil
-      .getAllBravePaths()
+      .getAllCruxPaths()
       .filter((x) => ['grd', 'json'].includes(x.split('.').pop() ?? ''))
   },
 
@@ -564,7 +564,7 @@ const l10nUtil = {
         '\n**************************************************************************',
       )
       console.log(
-        'The following GRDP files are no longer in the corresponding Chromium GRDs, and their Brave copies were deleted:\n',
+        'The following GRDP files are no longer in the corresponding Chromium GRDs, and their Crux copies were deleted:\n',
       )
       for (const [grd, grdps] of mapping.entries()) {
         console.log('  From ' + grd + ':')
@@ -575,18 +575,18 @@ const l10nUtil = {
     }
   },
 
-  // This simply copies the content of Chromium files to their mapped Brave
-  // equivalents. Additionally, it deletes the Brave copies of GRDP files that
+  // This simply copies the content of Chromium files to their mapped Crux
+  // equivalents. Additionally, it deletes the Crux copies of GRDP files that
   // are no longer in the Chromium GRD files, before the copy, so that a part
   // moved to another file the mapping copies to is written again.
-  rebaseBraveStringFilesOnChromiumL10nFiles:
+  rebaseCruxStringFilesOnChromiumL10nFiles:
     async (): Promise<RemovedParts> => {
       const removedMap = getRemovedGRDParts(getAutoGeneratedGrdMappings())
       deleteRemovedGRDParts(
         removedMap,
-        getChromiumToAutoGeneratedBraveMapping(),
+        getChromiumToAutoGeneratedCruxMapping(),
       )
-      const ops = Object.entries(getChromiumToAutoGeneratedBraveMapping()).map(
+      const ops = Object.entries(getChromiumToAutoGeneratedCruxMapping()).map(
         async ([sourcePath, destPath]) => {
           console.log(
             'Resetting '

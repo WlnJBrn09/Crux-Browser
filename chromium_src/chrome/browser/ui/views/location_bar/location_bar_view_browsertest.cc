@@ -132,14 +132,14 @@ INSTANTIATE_TEST_SUITE_P(
         SecurityIndicatorTestParams{false, 0, security_state::NONE, false,
                                     kEmptyString}));
 
-class BraveLocationBarViewColorOverridesTest : public InProcessBrowserTest {
+class CruxLocationBarViewColorOverridesTest : public InProcessBrowserTest {
  public:
-  BraveLocationBarViewColorOverridesTest() = default;
-  BraveLocationBarViewColorOverridesTest(
-      const BraveLocationBarViewColorOverridesTest&) = delete;
-  BraveLocationBarViewColorOverridesTest& operator=(
-      const BraveLocationBarViewColorOverridesTest&) = delete;
-  ~BraveLocationBarViewColorOverridesTest() override = default;
+  CruxLocationBarViewColorOverridesTest() = default;
+  CruxLocationBarViewColorOverridesTest(
+      const CruxLocationBarViewColorOverridesTest&) = delete;
+  CruxLocationBarViewColorOverridesTest& operator=(
+      const CruxLocationBarViewColorOverridesTest&) = delete;
+  ~CruxLocationBarViewColorOverridesTest() override = default;
 
   OmniboxViewViews* GetOmniboxView() {
     return BrowserView::GetBrowserViewForBrowser(browser())
@@ -154,7 +154,7 @@ class BraveLocationBarViewColorOverridesTest : public InProcessBrowserTest {
 
 // We override the behavior of the LocationBar when the user is editing text.
 // This test makes sure the override is being applied.
-IN_PROC_BROWSER_TEST_F(BraveLocationBarViewColorOverridesTest,
+IN_PROC_BROWSER_TEST_F(CruxLocationBarViewColorOverridesTest,
                        UnfocusedEditingColorIsSameAsUnfocused) {
   // NTP is special, so we navigate somewhere else - this also unfocused the
   // LocationBar.

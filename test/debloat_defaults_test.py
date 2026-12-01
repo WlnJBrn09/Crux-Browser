@@ -18,25 +18,25 @@ def _read(rel: str) -> str:
 
 class DebloatDefaultsTest(unittest.TestCase):
     def test_crypto_and_ads_buildflags_disabled_and_asserted(self):
-        rewards = _read("components/brave_rewards/core/buildflags/buildflags.gni")
-        self.assertRegex(rewards, r"enable_brave_rewards\s*=\s*false")
-        self.assertRegex(rewards, r"assert\(!enable_brave_rewards")
+        rewards = _read("components/crux_rewards/core/buildflags/buildflags.gni")
+        self.assertRegex(rewards, r"enable_crux_rewards\s*=\s*false")
+        self.assertRegex(rewards, r"assert\(!enable_crux_rewards")
 
-        ads = _read("components/brave_ads/buildflags/buildflags.gni")
-        self.assertRegex(ads, r"enable_brave_ads\s*=\s*false")
-        self.assertRegex(ads, r"assert\(!enable_brave_ads")
+        ads = _read("components/crux_ads/buildflags/buildflags.gni")
+        self.assertRegex(ads, r"enable_crux_ads\s*=\s*false")
+        self.assertRegex(ads, r"assert\(!enable_crux_ads")
 
-        wallet = _read("components/brave_wallet/common/buildflags/buildflags.gni")
-        self.assertRegex(wallet, r"enable_brave_wallet\s*=\s*false")
-        self.assertRegex(wallet, r"assert\(!enable_brave_wallet")
+        wallet = _read("components/crux_wallet/common/buildflags/buildflags.gni")
+        self.assertRegex(wallet, r"enable_crux_wallet\s*=\s*false")
+        self.assertRegex(wallet, r"assert\(!enable_crux_wallet")
 
     def test_ai_feeds_and_services_buildflags_disabled_and_asserted(self):
         checks = [
             ("components/ai_chat/core/common/buildflags/buildflags.gni", "enable_ai_chat"),
             ("components/local_ai/buildflags/buildflags.gni", "enable_local_ai"),
-            ("components/brave_news/common/buildflags/buildflags.gni", "enable_brave_news"),
-            ("components/brave_talk/buildflags/buildflags.gni", "enable_brave_talk"),
-            ("components/brave_education/buildflags.gni", "enable_brave_education"),
+            ("components/crux_news/common/buildflags/buildflags.gni", "enable_crux_news"),
+            ("components/crux_talk/buildflags/buildflags.gni", "enable_crux_talk"),
+            ("components/crux_education/buildflags.gni", "enable_crux_education"),
             ("components/tor/buildflags/buildflags.gni", "enable_tor"),
         ]
         for rel, flag in checks:
@@ -44,15 +44,15 @@ class DebloatDefaultsTest(unittest.TestCase):
             self.assertRegex(text, rf"{flag}\s*=\s*false")
             self.assertRegex(text, rf"assert\(!{flag}")
 
-        vpn = _read("components/brave_vpn/common/buildflags/buildflags.gni")
-        self.assertRegex(vpn, r"enable_brave_vpn_v1\s*=\s*false")
-        self.assertRegex(vpn, r"enable_brave_vpn_v2\s*=\s*false")
-        self.assertRegex(vpn, r"assert\(!enable_brave_vpn_v1\s*&&\s*!enable_brave_vpn_v2")
+        vpn = _read("components/crux_vpn/common/buildflags/buildflags.gni")
+        self.assertRegex(vpn, r"enable_crux_vpn_v1\s*=\s*false")
+        self.assertRegex(vpn, r"enable_crux_vpn_v2\s*=\s*false")
+        self.assertRegex(vpn, r"assert\(!enable_crux_vpn_v1\s*&&\s*!enable_crux_vpn_v2")
 
     def test_telemetry_and_web3_disabled(self):
-        stats = _read("browser/brave_stats/buildflags.gni")
-        self.assertRegex(stats, r"enable_brave_stats_updater\s*=\s*false")
-        self.assertRegex(stats, r"assert\(!enable_brave_stats_updater")
+        stats = _read("browser/crux_stats/buildflags.gni")
+        self.assertRegex(stats, r"enable_crux_stats_updater\s*=\s*false")
+        self.assertRegex(stats, r"assert\(!enable_crux_stats_updater")
 
         wd = _read("components/web_discovery/buildflags/buildflags.gni")
         self.assertRegex(wd, r"enable_web_discovery_native\s*=\s*false")
@@ -63,19 +63,19 @@ class DebloatDefaultsTest(unittest.TestCase):
         self.assertRegex(ipfs, r"deprecate_ipfs\s*=\s*true")
         self.assertRegex(ipfs, r"assert\(deprecate_ipfs")
 
-        defaults_gni = _read("build/args/brave_defaults.gni")
+        defaults_gni = _read("build/args/crux_defaults.gni")
         for line in (
             "enable_ai_chat = false",
             "enable_local_ai = false",
-            "enable_brave_ads = false",
-            "enable_brave_education = false",
-            "enable_brave_news = false",
-            "enable_brave_rewards = false",
-            "enable_brave_stats_updater = false",
-            "enable_brave_talk = false",
-            "enable_brave_vpn_v1 = false",
-            "enable_brave_vpn_v2 = false",
-            "enable_brave_wallet = false",
+            "enable_crux_ads = false",
+            "enable_crux_education = false",
+            "enable_crux_news = false",
+            "enable_crux_rewards = false",
+            "enable_crux_stats_updater = false",
+            "enable_crux_talk = false",
+            "enable_crux_vpn_v1 = false",
+            "enable_crux_vpn_v2 = false",
+            "enable_crux_wallet = false",
             "enable_tor = false",
             "enable_web_discovery = false",
             "enable_web_discovery_native = false",
@@ -98,8 +98,8 @@ class DebloatDefaultsTest(unittest.TestCase):
         self.assertNotIn("ResolveMethodTypes::ASK", reg_block)
         self.assertNotIn("EnsOffchainResolveMethod::kAsk", reg_block)
 
-        extra_parts = _read("browser/brave_browser_main_extra_parts.cc")
-        self.assertNotIn("brave_referrals_service()", extra_parts)
+        extra_parts = _read("browser/crux_browser_main_extra_parts.cc")
+        self.assertNotIn("crux_referrals_service()", extra_parts)
 
     def test_sponsored_ntp_and_skus_disabled(self):
         ntp_features = _read("components/ntp_background_images/browser/features.cc")
@@ -127,7 +127,7 @@ class DebloatDefaultsTest(unittest.TestCase):
         self.assertNotIn("base::FEATURE_ENABLED_BY_DEFAULT", skus)
 
     def test_clean_ui_defaults(self):
-        profile_prefs = _read("browser/brave_profile_prefs.cc")
+        profile_prefs = _read("browser/crux_profile_prefs.cc")
         self.assertIn(
             "registry->RegisterBooleanPref(kShowSidePanelButton, false);",
             profile_prefs,
@@ -147,7 +147,7 @@ class DebloatDefaultsTest(unittest.TestCase):
         )
 
     def test_keyboard_power_and_zen_chrome_defaults(self):
-        tab_prefs = _read("browser/ui/tabs/brave_tab_prefs.cc")
+        tab_prefs = _read("browser/ui/tabs/crux_tab_prefs.cc")
         self.assertIn("kTabHoverMode, TabHoverMode::TOOLTIP", tab_prefs)
         self.assertIn("kVerticalTabsEnabled, true", tab_prefs)
         self.assertIn("kVerticalTabsCollapsed, true", tab_prefs)
@@ -164,13 +164,13 @@ class DebloatDefaultsTest(unittest.TestCase):
         self.assertIn("kCompactHorizontalTabs, false", tab_prefs)
 
         prefs_util = _read(
-            "browser/extensions/api/settings_private/brave_prefs_util.cc"
+            "browser/extensions/api/settings_private/crux_prefs_util.cc"
         )
-        self.assertIn("brave_tabs::kCruxTabMode", prefs_util)
-        self.assertIn("brave_tabs::kVerticalTabsCollapsed", prefs_util)
-        self.assertIn('"brave.focus_mode.enabled"', prefs_util)
+        self.assertIn("crux_tabs::kCruxTabMode", prefs_util)
+        self.assertIn("crux_tabs::kVerticalTabsCollapsed", prefs_util)
+        self.assertIn('"crux.focus_mode.enabled"', prefs_util)
 
-        toolbar_cc = _read("browser/ui/views/toolbar/brave_toolbar_view.cc")
+        toolbar_cc = _read("browser/ui/views/toolbar/crux_toolbar_view.cc")
         self.assertIn("extensions_container->SetVisible(false)", toolbar_cc)
 
         accel = _read("chromium_src/chrome/browser/ui/accelerator_table.cc")
@@ -179,7 +179,7 @@ class DebloatDefaultsTest(unittest.TestCase):
         self.assertIn("IDC_TOGGLE_VERTICAL_TABS_EXPANDED", accel)
         self.assertNotIn("IDC_NEW_OFFTHERECORD_WINDOW_TOR", accel)
 
-        profile_prefs = _read("browser/brave_profile_prefs.cc")
+        profile_prefs = _read("browser/crux_profile_prefs.cc")
         self.assertIn("kShowBookmarksButton, false", profile_prefs)
         self.assertIn("kLocationBarIsWide, true", profile_prefs)
         self.assertIn("kNewTabPageShowClock, true", profile_prefs)
@@ -191,7 +191,7 @@ class DebloatDefaultsTest(unittest.TestCase):
         self.assertIn("kNewTabPageShowBackgroundImage, false", ntp_prefs)
 
         ntp_app = _read(
-            "browser/resources/brave_new_tab_page_refresh/components/app.tsx"
+            "browser/resources/crux_new_tab_page_refresh/components/app.tsx"
         )
         self.assertIn("zen-canvas", ntp_app)
         self.assertIn("shortcut-bar", ntp_app)
@@ -199,25 +199,25 @@ class DebloatDefaultsTest(unittest.TestCase):
         self.assertNotIn("LazyNewsFeed", ntp_app)
         self.assertNotIn("WidgetStack", ntp_app)
 
-        startup = _read("browser/ui/startup/brave_startup_tab_provider_impl.cc")
+        startup = _read("browser/ui/startup/crux_startup_tab_provider_impl.cc")
         self.assertNotIn("kWelcomeURL", startup)
         welcome_prefs = _read(
-            "browser/ui/webui/brave_welcome_page/brave_welcome_page_prefs.cc"
+            "browser/ui/webui/crux_welcome_page/crux_welcome_page_prefs.cc"
         )
-        self.assertIn("kHasSeenBraveWelcomePage, true", welcome_prefs)
+        self.assertIn("kHasSeenCruxWelcomePage, true", welcome_prefs)
 
-        self.assertIn("kBraveDarkerMode, true", profile_prefs)
+        self.assertIn("kCruxDarkerMode, true", profile_prefs)
         self.assertIn(
             "kAlwaysShowBookmarkBarOnNTP,\n                                false",
             profile_prefs,
         )
         self.assertIn("kPinShareMenuButton, false", profile_prefs)
-        theme_svc = _read("browser/themes/brave_theme_service.cc")
+        theme_svc = _read("browser/themes/crux_theme_service.cc")
         self.assertIn("SetBrowserColorScheme(BrowserColorScheme::kDark)", theme_svc)
         palette = _read("browser/ui/color/color_palette.h")
         self.assertIn("SkColorSetRGB(0x0E, 0x0F, 0x11)", palette)
 
-    def test_bookmark_patch_tracked_in_brave_patches(self):
+    def test_bookmark_patch_tracked_in_crux_patches(self):
         patch_path = ROOT / "patches/components-bookmarks-browser-bookmark_utils.cc.patch"
         self.assertTrue(patch_path.is_file(), f"Missing patch file: {patch_path}")
         patch_text = patch_path.read_text(encoding="utf-8")
@@ -229,7 +229,7 @@ class DebloatDefaultsTest(unittest.TestCase):
         self.assertIn("BookmarkBarVisibilityState::kAlwaysHide", bookmark_utils)
 
     def test_crux_ui_strings_are_localized(self):
-        settings_grdp = _read("app/brave_settings_strings.grdp")
+        settings_grdp = _read("app/crux_settings_strings.grdp")
         for label in (
             "Crux Vertical",
             "Crux Horizontal",
@@ -240,29 +240,29 @@ class DebloatDefaultsTest(unittest.TestCase):
         ):
             self.assertIn(label, settings_grdp)
 
-        tabs_html = _read("browser/resources/settings/brave_appearance_page/tabs.html")
+        tabs_html = _read("browser/resources/settings/crux_appearance_page/tabs.html")
         self.assertIn("$i18n{appearanceSettingsCruxTabMode}", tabs_html)
         self.assertIn("$i18n{appearanceSettingsCruxExtensionsLabel}", tabs_html)
         self.assertNotIn(">Tab mode<", tabs_html)
 
-        tabs_ts = _read("browser/resources/settings/brave_appearance_page/tabs.ts")
+        tabs_ts = _read("browser/resources/settings/crux_appearance_page/tabs.ts")
         self.assertIn("loadTimeData.getString(", tabs_ts)
         self.assertIn("appearanceSettingsCruxTabModeVertical", tabs_ts)
         self.assertNotIn("'Crux Vertical (auto-hide on left)'", tabs_ts)
 
-        ntp_grdp = _read("components/resources/brave_new_tab_page_strings.grdp")
+        ntp_grdp = _read("components/resources/crux_new_tab_page_strings.grdp")
         self.assertIn("IDS_NEW_TAB_CRUX_SEARCH_PLACEHOLDER", ntp_grdp)
         self.assertIn("IDS_NEW_TAB_CRUX_SHORTCUT_COMMANDS", ntp_grdp)
 
         ntp_app = _read(
-            "browser/resources/brave_new_tab_page_refresh/components/app.tsx"
+            "browser/resources/crux_new_tab_page_refresh/components/app.tsx"
         )
         self.assertIn("S.NEW_TAB_CRUX_SETTINGS_ARIA_LABEL", ntp_app)
         self.assertIn("S.NEW_TAB_CRUX_SHORTCUT_COMMANDS", ntp_app)
         self.assertNotIn("aria-label='New Tab Settings'", ntp_app)
 
         search_box = _read(
-            "browser/resources/brave_new_tab_page_refresh/components/search/search_box.tsx"
+            "browser/resources/crux_new_tab_page_refresh/components/search/search_box.tsx"
         )
         self.assertIn("S.NEW_TAB_CRUX_SEARCH_PLACEHOLDER", search_box)
         self.assertNotIn("placeholder='Search or enter URL...'", search_box)
@@ -273,19 +273,19 @@ class DebloatDefaultsTest(unittest.TestCase):
         self.assertIn("test:crux", pkg["scripts"])
 
         for suffix in ("", ".development", ".beta", ".dev", ".nightly"):
-            branding = _read(f"app/theme/brave/BRANDING{suffix}")
+            branding = _read(f"app/theme/crux/BRANDING{suffix}")
             self.assertIn("PRODUCT_FULLNAME=Crux Browser", branding)
             self.assertIn("PRODUCT_SHORTNAME=Crux", branding)
             self.assertIn("MAC_BUNDLE_ID=org.crux.Browser", branding)
 
-        brave_strings = _read("app/brave_strings.grd")
+        crux_strings = _read("app/crux_strings.grd")
         self.assertRegex(
-            brave_strings,
+            crux_strings,
             r'IDS_PRODUCT_NAME"[^>]*>\s*Crux\s*</message>',
         )
         config_gni = _read("build/config.gni")
-        self.assertIn('brave_product_name = "crux"', config_gni)
-        self.assertIn('brave_linux_package_name = "crux-browser"', config_gni)
+        self.assertIn('crux_product_name = "crux"', config_gni)
+        self.assertIn('crux_linux_package_name = "crux-browser"', config_gni)
         self.assertIn('group("crux")', _read("BUILD.gn"))
 
         # Version consistency between package.json, chrome/VERSION, and version.gni
@@ -297,10 +297,10 @@ class DebloatDefaultsTest(unittest.TestCase):
         version_gni_path = ROOT / "build/version.gni"
         if version_gni_path.exists():
             version_gni = version_gni_path.read_text(encoding="utf-8")
-            self.assertIn(f'brave_version = "{pkg["version"]}"', version_gni)
+            self.assertIn(f'crux_version = "{pkg["version"]}"', version_gni)
 
     def test_rebrand_did_not_touch_endpoints_or_licenses(self):
-        # A blind Brave->Crux rename once rewrote service endpoints to a domain
+        # An earlier blind rename once rewrote service endpoints to a domain
         # that does not exist (breaking updates, filter lists, Safe Browsing
         # proxying, search) and stripped MPL copyright notices.
         import subprocess
@@ -319,20 +319,21 @@ class DebloatDefaultsTest(unittest.TestCase):
                                      "--", "*.cc", "*.h")
         self.assertEqual(renamed_copyright, [], "MPL notices must be kept")
 
-        self.assertIn('kBraveProxyPattern[] = "*.brave.com"',
-                      _read("components/constants/brave_services_key_helper.cc"))
-        # Crux keeps its own profile dir so it never shares Brave's profile.
+        self.assertIn('kCruxProxyPattern[] = "*.brave.com"',
+                      _read("components/constants/crux_services_key_helper.cc"))
+        # Crux keeps its own profile dir so it never shares the upstream's.
         self.assertIn('"CruxBrowser/Crux-Browser"',
                       _read("chromium_src/chrome/common/chrome_paths_linux.cc"))
 
-    def test_rebranded_strings_keep_translations(self):
-        # Rebranding English text changes GRIT message ids; the .xtb ids must be
-        # remapped (script/crux_rebrand_strings.py) or locales fall back to
-        # English. Re-running the script must therefore be a no-op.
+    def test_upstream_name_only_names_external_things(self):
+        # Every path, identifier and string inherited from upstream was renamed.
+        # The old name may only remain in licence notices, other parties'
+        # hostnames/URLs/packages, and values their servers expect
+        # (script/crux_rename_upstream.py lists the rules).
         import subprocess
         import sys
         r = subprocess.run(
-            [sys.executable, "script/crux_rebrand_strings.py", "--check"],
+            [sys.executable, "script/crux_rename_upstream.py", "check"],
             cwd=ROOT, capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
 
@@ -350,8 +351,8 @@ class DebloatDefaultsTest(unittest.TestCase):
                         "chromium_src/chrome/updater/", "installer/util/",
                         "updater/", "android/BUILD.gn",
                         "android/android_browser_tests.gni",
-                        "android/brave_java_resources.gni",
-                        "android/brave_java_sources.gni",
+                        "android/crux_java_resources.gni",
+                        "android/crux_java_sources.gni",
                         "browser/widevine/widevine_permission_android_unittest.cc")
         tracked = subprocess.run(["git", "ls-files"], cwd=ROOT, check=True,
                                  capture_output=True, text=True).stdout
@@ -380,19 +381,19 @@ class DebloatDefaultsTest(unittest.TestCase):
             return
 
         gen_checks = {
-            "gen/brave/components/brave_rewards/core/buildflags/buildflags.h": "ENABLE_BRAVE_REWARDS() (0)",
-            "gen/brave/components/brave_ads/buildflags/buildflags.h": "ENABLE_BRAVE_ADS() (0)",
-            "gen/brave/components/brave_wallet/common/buildflags/buildflags.h": "ENABLE_BRAVE_WALLET() (0)",
-            "gen/brave/components/ai_chat/core/common/buildflags/buildflags.h": "ENABLE_AI_CHAT() (0)",
-            "gen/brave/components/local_ai/buildflags/buildflags.h": "ENABLE_LOCAL_AI() (0)",
-            "gen/brave/components/brave_news/common/buildflags/buildflags.h": "ENABLE_BRAVE_NEWS() (0)",
-            "gen/brave/components/brave_talk/buildflags/buildflags.h": "ENABLE_BRAVE_TALK() (0)",
-            "gen/brave/components/brave_vpn/common/buildflags/buildflags.h": "ENABLE_BRAVE_VPN() (0)",
-            "gen/brave/components/brave_education/buildflags.h": "ENABLE_BRAVE_EDUCATION() (0)",
-            "gen/brave/components/tor/buildflags/buildflags.h": "ENABLE_TOR() (0)",
-            "gen/brave/browser/brave_stats/buildflags.h": "ENABLE_BRAVE_STATS_UPDATER() (0)",
-            "gen/brave/components/web_discovery/buildflags/buildflags.h": "ENABLE_WEB_DISCOVERY() (0)",
-            "gen/brave/components/ipfs/buildflags/buildflags.h": "DEPRECATE_IPFS() (1)",
+            "gen/crux/components/crux_rewards/core/buildflags/buildflags.h": "ENABLE_CRUX_REWARDS() (0)",
+            "gen/crux/components/crux_ads/buildflags/buildflags.h": "ENABLE_CRUX_ADS() (0)",
+            "gen/crux/components/crux_wallet/common/buildflags/buildflags.h": "ENABLE_CRUX_WALLET() (0)",
+            "gen/crux/components/ai_chat/core/common/buildflags/buildflags.h": "ENABLE_AI_CHAT() (0)",
+            "gen/crux/components/local_ai/buildflags/buildflags.h": "ENABLE_LOCAL_AI() (0)",
+            "gen/crux/components/crux_news/common/buildflags/buildflags.h": "ENABLE_CRUX_NEWS() (0)",
+            "gen/crux/components/crux_talk/buildflags/buildflags.h": "ENABLE_CRUX_TALK() (0)",
+            "gen/crux/components/crux_vpn/common/buildflags/buildflags.h": "ENABLE_CRUX_VPN() (0)",
+            "gen/crux/components/crux_education/buildflags.h": "ENABLE_CRUX_EDUCATION() (0)",
+            "gen/crux/components/tor/buildflags/buildflags.h": "ENABLE_TOR() (0)",
+            "gen/crux/browser/crux_stats/buildflags.h": "ENABLE_CRUX_STATS_UPDATER() (0)",
+            "gen/crux/components/web_discovery/buildflags/buildflags.h": "ENABLE_WEB_DISCOVERY() (0)",
+            "gen/crux/components/ipfs/buildflags/buildflags.h": "DEPRECATE_IPFS() (1)",
         }
         for rel_header, expected in gen_checks.items():
             header_path = out_dir / rel_header

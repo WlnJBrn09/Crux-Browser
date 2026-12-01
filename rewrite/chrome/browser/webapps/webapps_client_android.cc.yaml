@@ -7,4 +7,4 @@ substitutions:
   - description: 'Open Home screen shortcuts in a standalone webapp.'
     regex:
       pattern: 'ShortcutHelper::AddToLauncherWithSkBitmap('
-      replace: 'BraveAddToLauncherWithSkBitmap('
+      replace: 'CruxAddToLauncherWithSkBitmap('

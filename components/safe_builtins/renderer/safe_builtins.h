@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_SAFE_BUILTINS_RENDERER_SAFE_BUILTINS_H_
-#define BRAVE_COMPONENTS_SAFE_BUILTINS_RENDERER_SAFE_BUILTINS_H_
+#ifndef CRUX_COMPONENTS_SAFE_BUILTINS_RENDERER_SAFE_BUILTINS_H_
+#define CRUX_COMPONENTS_SAFE_BUILTINS_RENDERER_SAFE_BUILTINS_H_
 
 #include "base/memory/stack_allocated.h"
 #include "v8/include/v8-forward.h"
 #include "v8/include/v8-local-handle.h"
 
-namespace brave {
+namespace crux {
 
 // This is originated from extensions::SafeBuiltins
 // see //extensions/renderer/safe_builtins.h for details
@@ -27,7 +27,7 @@ class SafeBuiltins {
   ~SafeBuiltins();
 
   // We only need safe Object for scripts in
-  // //brave/components/brave_wallt/resources for now.
+  // //crux/components/crux_wallt/resources for now.
   // see //extensions/renderer/safe_builtins.h for reason of the naming.
   v8::Local<v8::Object> GetObjekt() const;
   v8::Local<v8::Object> GetFunction() const;
@@ -40,6 +40,6 @@ class SafeBuiltins {
   v8::Local<v8::Context> context_;
 };
 
-}  //  namespace brave
+}  //  namespace crux
 
-#endif  // BRAVE_COMPONENTS_SAFE_BUILTINS_RENDERER_SAFE_BUILTINS_H_
+#endif  // CRUX_COMPONENTS_SAFE_BUILTINS_RENDERER_SAFE_BUILTINS_H_

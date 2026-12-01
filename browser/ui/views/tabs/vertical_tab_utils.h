@@ -3,16 +3,16 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_TABS_VERTICAL_TAB_UTILS_H_
-#define BRAVE_BROWSER_UI_VIEWS_TABS_VERTICAL_TAB_UTILS_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_TABS_VERTICAL_TAB_UTILS_H_
+#define CRUX_BROWSER_UI_VIEWS_TABS_VERTICAL_TAB_UTILS_H_
 
 #include <utility>
 
 class BrowserWidget;
 class BrowserWindowInterface;
 
-// Note that this utils file is directly included by //brave/browser/ui/
-// which allows circular dependency between //brave/browser/ui/ and
+// Note that this utils file is directly included by //crux/browser/ui/
+// which allows circular dependency between //crux/browser/ui/ and
 // //chrome/browser/ui/. So this file should only contain code
 // related to vertical tabs and have no choices of including any header
 // from //chrome/browser/ui/. If it doesn't have any circular dependency to the
@@ -29,4 +29,4 @@ std::pair<int, int> GetLeadingTrailingCaptionButtonWidth(
 
 }  // namespace tabs::utils
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_TABS_VERTICAL_TAB_UTILS_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_TABS_VERTICAL_TAB_UTILS_H_

@@ -12,13 +12,13 @@ cargo_crate("lib") {
   crate_name = "ego_tree"
   epoch = "0.10"
   crate_type = "rlib"
-  crate_root = "//brave/third_party/rust/chromium_crates_io/vendor/ego-tree-v0_10/src/lib.rs"
+  crate_root = "//crux/third_party/rust/chromium_crates_io/vendor/ego-tree-v0_10/src/lib.rs"
   sources = [
-    "//brave/third_party/rust/chromium_crates_io/vendor/ego-tree-v0_10/src/display.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/ego-tree-v0_10/src/iter.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/ego-tree-v0_10/src/lib.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/ego-tree-v0_10/src/serde.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/ego-tree-v0_10/src/sort.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/ego-tree-v0_10/src/display.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/ego-tree-v0_10/src/iter.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/ego-tree-v0_10/src/lib.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/ego-tree-v0_10/src/serde.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/ego-tree-v0_10/src/sort.rs",
   ]
   inputs = []
 

@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |
-      Rename the upstream class so Brave can subclass it as
+      Rename the upstream class so Crux can subclass it as
       AlertIndicatorButton.
     count: 0 # Every use of the class name, including the metadata macros.
     rename_class:

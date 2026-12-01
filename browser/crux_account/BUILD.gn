@@ -1,0 +1,55 @@
+# Copyright (c) 2025 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+static_library("crux_account") {
+  sources = [
+    "crux_account_dialog_mode_holder.cc",
+    "crux_account_dialog_mode_holder.h",
+    "crux_account_navigation_throttle.cc",
+    "crux_account_navigation_throttle.h",
+    "crux_account_service_factory.cc",
+    "crux_account_service_factory.h",
+  ]
+
+  deps = [
+    "//base",
+    "//crux/components/crux_account",
+    "//crux/components/crux_account:features",
+    "//crux/components/crux_account/mojom",
+    "//crux/components/constants",
+    "//chrome/browser:browser_process",
+    "//chrome/browser/profiles:profile",
+    "//content/public/browser",
+    "//content/public/common",
+    "//net",
+    "//ui/base",
+    "//url",
+  ]
+
+  if (is_android) {
+    sources += [ "android/crux_account_dialog_mode_android.cc" ]
+    deps += [ "//crux/browser/crux_account/android:jni_headers" ]
+  }
+}
+
+source_set("unit_tests") {
+  testonly = true
+
+  sources = [ "crux_account_navigation_throttle_unittest.cc" ]
+
+  deps = [
+    "//base",
+    "//base/test:test_support",
+    "//crux/browser/crux_account",
+    "//crux/components/crux_account:features",
+    "//chrome/test:test_support",
+    "//content/public/browser",
+    "//content/test:test_support",
+    "//net",
+    "//testing/gtest",
+    "//ui/base",
+    "//url",
+  ]
+}

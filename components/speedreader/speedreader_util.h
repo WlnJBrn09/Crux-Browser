@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_SPEEDREADER_SPEEDREADER_UTIL_H_
-#define BRAVE_COMPONENTS_SPEEDREADER_SPEEDREADER_UTIL_H_
+#ifndef CRUX_COMPONENTS_SPEEDREADER_SPEEDREADER_UTIL_H_
+#define CRUX_COMPONENTS_SPEEDREADER_SPEEDREADER_UTIL_H_
 
 #include <string>
 #include <variant>
@@ -98,4 +98,4 @@ void DistillPage(const GURL& url,
 
 }  // namespace speedreader
 
-#endif  // BRAVE_COMPONENTS_SPEEDREADER_SPEEDREADER_UTIL_H_
+#endif  // CRUX_COMPONENTS_SPEEDREADER_SPEEDREADER_UTIL_H_

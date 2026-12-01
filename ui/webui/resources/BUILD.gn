@@ -3,10 +3,10 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/brave_vpn/common/buildflags/buildflags.gni")
-import("//brave/components/common/typescript.gni")
-import("//brave/components/speedreader/common/buildflags/buildflags.gni")
-import("//brave/ui/webui/custom_profile_image/buildflags/buildflags.gni")
+import("//crux/components/crux_vpn/common/buildflags/buildflags.gni")
+import("//crux/components/common/typescript.gni")
+import("//crux/components/speedreader/common/buildflags/buildflags.gni")
+import("//crux/ui/webui/custom_profile_image/buildflags/buildflags.gni")
 import("//extensions/buildflags/buildflags.gni")
 import("//tools/grit/preprocess_if_expr.gni")
 import("//tools/polymer/css_to_wrapper.gni")
@@ -17,10 +17,10 @@ import("//ui/webui/webui_features.gni")
 import("./fonts/fonts.gni")
 import("./sources.gni")
 
-# These targets add files to chrome://resources/brave
+# These targets add files to chrome://resources/crux
 # - Use build_cr_componesnrt or other methods to compile resources and generate GRDPs
 # - Use extensible patch to ui/webui/resources/build.gn to get the files in these GRDPs to typescript, grd, and c++ (via the main resources .grd)
-# - Files generates here are path mapped from chrome://resources/brave via:
+# - Files generates here are path mapped from chrome://resources/crux via:
 #    - Typescript compiler in //tools/typescript/ts_library.gni
 #    - Rollup bundler in //chrome/browser/resources/tools/optimize_webui.gni
 
@@ -40,7 +40,7 @@ group("grdp") {
     ":fonts_grdp",
     ":icons_grdp",
     ":static_grdp",
-    "//brave/components/brave_account/resources/opaque_ke",
+    "//crux/components/crux_account/resources/opaque_ke",
   ]
   if (include_lit) {
     public_deps += [ ":build_grdp" ]
@@ -49,9 +49,9 @@ group("grdp") {
 
 if (include_lit) {
   build_webui("build") {
-    grd_prefix = "brave"
+    grd_prefix = "crux"
 
-    # Ensure all the files are relative to this dir (with a brave/ prefix),
+    # Ensure all the files are relative to this dir (with a crux/ prefix),
     # and not //ui/webui/resources which is the default for build_cr_component.
     ts_files = [ "lit_overriding.ts" ]
 
@@ -60,32 +60,32 @@ if (include_lit) {
 
       # The browser_commands mojom and settings-specific css below are for
       # settings, which runs as a WebUI wherever polymer does.
-      mojo_files = [ "$root_gen_dir/brave/ui/webui/resources/js/brave_browser_command/brave_browser_command.mojom-webui.ts" ]
+      mojo_files = [ "$root_gen_dir/crux/ui/webui/resources/js/crux_browser_command/crux_browser_command.mojom-webui.ts" ]
       mojo_files_deps =
-          [ "js/brave_browser_command:mojo_bindings_ts__generator" ]
+          [ "js/crux_browser_command:mojo_bindings_ts__generator" ]
 
       css_files = [
         "page_specific/settings/br_settings_shared.css",
         "page_specific/settings/br_settings_shared_lit.css",
       ]
 
-      if (enable_brave_custom_profile_image_webui) {
+      if (enable_crux_custom_profile_image_webui) {
         ts_files += [
           "custom_profile_image_row.html.ts",
           "custom_profile_image_row.ts",
         ]
         mojo_files += [
-          "$root_gen_dir/brave/grit/brave_generated_resources_webui_strings.ts",
+          "$root_gen_dir/crux/grit/crux_generated_resources_webui_strings.ts",
         ]
-        mojo_files_deps += [ "//brave/app:brave_generated_resources_grit" ]
+        mojo_files_deps += [ "//crux/app:crux_generated_resources_grit" ]
         css_files += [ "custom_profile_image_row.css" ]
       }
     }
 
     ts_composite = true
     generate_grdp = true
-    grd_resource_path_prefix = "brave"
-    ts_out_dir = "$root_gen_dir/brave/ui/webui/resources/tsc"
+    grd_resource_path_prefix = "crux"
+    ts_out_dir = "$root_gen_dir/crux/ui/webui/resources/tsc"
     ts_deps = [ "//third_party/lit/v3_0:build_ts" ]
     if (include_polymer) {
       ts_deps += [
@@ -122,12 +122,12 @@ if (include_polymer) {
 
 transpile_web_ui("external_js_bundles") {
   generate_grdp = true
-  resource_path_prefix = "brave"
+  resource_path_prefix = "crux"
   no_externals = true
 
   imports_from = [
-    "//brave/ui/webui/resources/leo/",
-    "//brave/ui/webui/resources/react/",
+    "//crux/ui/webui/resources/leo/",
+    "//crux/ui/webui/resources/react/",
   ]
 
   entry_points = [
@@ -146,12 +146,12 @@ transpile_web_ui("external_js_bundles") {
 
 # Create a grdp that //ui/webui/resources can include in its main resources GRD
 generate_grd("static_grdp") {
-  grd_prefix = "brave_webui"
-  resource_path_prefix = "brave"
-  out_grd = "$brave_resources_extra_grdps_path/brave_static_resources.grdp"
+  grd_prefix = "crux_webui"
+  resource_path_prefix = "crux"
+  out_grd = "$crux_resources_extra_grdps_path/crux_static_resources.grdp"
   input_files = static_files + rebase_path(leo_static_files, ".", "leo")
   input_files_base_dir =
-      rebase_path("$brave_resources_extra_grdps_path", root_build_dir)
+      rebase_path("$crux_resources_extra_grdps_path", root_build_dir)
   deps = [
     ":leo_static_copy",
     ":static_copy",
@@ -160,12 +160,12 @@ generate_grd("static_grdp") {
 
 # Create a grdp that //ui/webui/resources can include in its main resources GRD
 generate_grd("fonts_grdp") {
-  grd_prefix = "brave_webui"
-  resource_path_prefix = "brave"
-  out_grd = "$brave_resources_extra_grdps_path/brave_fonts_resources.grdp"
-  input_files = brave_font_files
+  grd_prefix = "crux_webui"
+  resource_path_prefix = "crux"
+  out_grd = "$crux_resources_extra_grdps_path/crux_fonts_resources.grdp"
+  input_files = crux_font_files
   input_files_base_dir =
-      rebase_path("$brave_resources_extra_grdps_path", root_build_dir)
+      rebase_path("$crux_resources_extra_grdps_path", root_build_dir)
   deps = [ ":fonts_copy" ]
 }
 
@@ -204,12 +204,6 @@ leo_icons_sources = [
   "biometric-login.svg",
   "bluetooth-off.svg",
   "bluetooth.svg",
-  "brave-icon-monochrome.svg",
-  "brave-icon-only-face.svg",
-  "brave-icon-outline.svg",
-  "brave-icon-release-color.svg",
-  "brave-icon-search.svg",
-  "brave-search-big-color.svg",
   "broom.svg",
   "browser-add.svg",
   "browser-back.svg",
@@ -399,6 +393,7 @@ leo_icons_sources = [
   "more-vertical.svg",
   "motion-sensor-off.svg",
   "motion-sensor.svg",
+  "mouse-two-buttons.svg",
   "naver-color.svg",
   "network-speed-average.svg",
   "network-speed-fast.svg",
@@ -451,10 +446,9 @@ leo_icons_sources = [
   "product-bat-color.svg",
   "product-bat-outline.svg",
   "product-bookmarks.svg",
-  "product-brave-leo.svg",
-  "product-brave-news.svg",
-  "product-brave-talk.svg",
-  "product-brave-wallet.svg",
+  "leo-chat.svg",
+  "rss.svg",
+  "video-camera.svg",
   "product-ipfs-outline.svg",
   "product-origin.svg",
   "product-playlist-add.svg",
@@ -509,7 +503,6 @@ leo_icons_sources = [
   "smartphone-desktop-off.svg",
   "smartphone-desktop.svg",
   "smartphone-hand.svg",
-  "social-brave-release-favicon-fullheight-color.svg",
   "social-github-color.svg",
   "social-leo-favicon-fullheight-color.svg",
   "social-reddit-color.svg",
@@ -555,7 +548,6 @@ leo_icons_sources = [
   "verification-filled-color.svg",
   "verification-filled.svg",
   "video-camera-off.svg",
-  "video-camera.svg",
   "virtual-reality-off.svg",
   "virtual-reality.svg",
   "vivaldi-color.svg",
@@ -589,7 +581,7 @@ leo_icons_sources = [
   "zai-color.svg",
 ]
 
-if (enable_brave_vpn_panel) {
+if (enable_crux_vpn_panel) {
   leo_icons_sources += [
     "country-ae.svg",
     "country-al.svg",
@@ -669,24 +661,45 @@ if (enable_speedreader) {
   ]
 }
 
+# Product logo under the icon names Leo uses for the browser's own logo.
+crux_logo_icons = [
+  "crux-icon-monochrome.svg",
+  "crux-icon-only-face.svg",
+  "crux-icon-outline.svg",
+  "crux-icon-release-color.svg",
+  "crux-icon-search.svg",
+  "crux-search-big-color.svg",
+  "social-crux-release-favicon-fullheight-color.svg",
+]
+
+crux_logo_icon_copies = []
+foreach(icon, crux_logo_icons) {
+  _name = "logo_icon_" + string_replace(icon, ".svg", "")
+  copy(_name) {
+    sources = [ "//crux/app/theme/crux/product_logo.svg" ]
+    outputs = [ "$crux_resources_extra_grdps_path/icons/$icon" ]
+  }
+  crux_logo_icon_copies += [ ":$_name" ]
+}
+
 generate_grd("icons_grdp") {
-  grd_prefix = "brave_icons"
-  resource_path_prefix = "brave-icons"
-  out_grd = "$brave_resources_extra_grdps_path/brave_icons_resources.grdp"
+  grd_prefix = "crux_icons"
+  resource_path_prefix = "crux-icons"
+  out_grd = "$crux_resources_extra_grdps_path/crux_icons_resources.grdp"
 
-  input_files = leo_icons_sources
+  input_files = leo_icons_sources + crux_logo_icons
   input_files_base_dir =
-      rebase_path("$brave_resources_extra_grdps_path/icons/", root_build_dir)
+      rebase_path("$crux_resources_extra_grdps_path/icons/", root_build_dir)
 
-  deps = [ ":icons_copy" ]
+  deps = [ ":icons_copy" ] + crux_logo_icon_copies
 }
 
 if (is_ios) {
   # This target replaces the dynamic nala.css file with the default theme. It's
   # used on iOS since we don't support the ThemeSource there.
   copy("hardcode_nala_theme_variables") {
-    sources = [ "$brave_resources_extra_grdps_path/leo/css/variables.css" ]
-    outputs = [ "$brave_resources_extra_grdps_path/css/nala.css" ]
+    sources = [ "$crux_resources_extra_grdps_path/leo/css/variables.css" ]
+    outputs = [ "$crux_resources_extra_grdps_path/css/nala.css" ]
     deps = [ ":leo_static_copy" ]
   }
 }
@@ -701,23 +714,23 @@ copy("static_copy") {
     sources = static_files
   }
 
-  outputs = [ "$brave_resources_extra_grdps_path/{{source_target_relative}}" ]
+  outputs = [ "$crux_resources_extra_grdps_path/{{source_target_relative}}" ]
 }
 
 copy("leo_static_copy") {
   sources = rebase_path(leo_static_files,
                         ".",
                         "../../../node_modules/@brave/nala/tokens")
-  outputs = [ "$brave_resources_extra_grdps_path/leo/css/{{source_file_part}}" ]
+  outputs = [ "$crux_resources_extra_grdps_path/leo/css/{{source_file_part}}" ]
 }
 
 # Static files should be put relative to //ui/webui/resources main resources GRD
 copy("fonts_copy") {
-  sources = brave_font_files
-  outputs = [ "$brave_resources_extra_grdps_path/{{source_target_relative}}" ]
+  sources = crux_font_files
+  outputs = [ "$crux_resources_extra_grdps_path/{{source_target_relative}}" ]
 }
 
 copy("icons_copy") {
   sources = rebase_path(leo_icons_sources, ".", leo_icons_base_path)
-  outputs = [ "$brave_resources_extra_grdps_path/icons/{{source_file_part}}" ]
+  outputs = [ "$crux_resources_extra_grdps_path/icons/{{source_file_part}}" ]
 }

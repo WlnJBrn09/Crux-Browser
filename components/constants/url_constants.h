@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_CONSTANTS_URL_CONSTANTS_H_
-#define BRAVE_COMPONENTS_CONSTANTS_URL_CONSTANTS_H_
+#ifndef CRUX_COMPONENTS_CONSTANTS_URL_CONSTANTS_H_
+#define CRUX_COMPONENTS_CONSTANTS_URL_CONSTANTS_H_
 
 inline constexpr char kChromeExtensionScheme[] = "chrome-extension";
-inline constexpr char kBraveUIScheme[] = "brave";
+inline constexpr char kCruxUIScheme[] = "crux";
 inline constexpr char kMagnetScheme[] = "magnet";
 inline constexpr char kWidevineTOS[] = "https://policies.google.com/terms";
 inline constexpr char kRewardsUpholdSupport[] =
@@ -26,12 +26,12 @@ inline constexpr char kSpeedreaderLearnMoreUrl[] =
     "360045031392-What-is-SpeedReader";
 inline constexpr char kWebDiscoveryLearnMoreUrl[] =
     "https://brave.com/privacy/browser/#web-discovery-project";
-inline constexpr char kBraveSearchHost[] = "search.brave.com";
+inline constexpr char kCruxSearchHost[] = "search.brave.com";
 inline constexpr char kWidevineLearnMoreUrl[] =
     "https://support.brave.app/hc/en-us/articles/"
     "360023851591-How-do-I-view-DRM-protected-content-";
 
-inline constexpr char kDownloadBraveUrl[] = "https://www.brave.com/download";
+inline constexpr char kDownloadCruxUrl[] = "https://www.brave.com/download";
 inline constexpr char kAIChatAboutUrl[] = "https://brave.com/leo/";
 
-#endif  // BRAVE_COMPONENTS_CONSTANTS_URL_CONSTANTS_H_
+#endif  // CRUX_COMPONENTS_CONSTANTS_URL_CONSTANTS_H_

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/p3a/component_installer.h"
+#include "crux/components/p3a/component_installer.h"
 
 #include <memory>
 #include <string>
@@ -11,9 +11,9 @@
 
 #include "base/files/file_path.h"
 #include "base/files/file_util.h"
-#include "brave/components/brave_component_updater/browser/brave_on_demand_updater.h"
-#include "brave/components/p3a/p3a_service.h"
-#include "brave/components/p3a/remote_config_manager.h"
+#include "crux/components/crux_component_updater/browser/crux_on_demand_updater.h"
+#include "crux/components/p3a/p3a_service.h"
+#include "crux/components/p3a/remote_config_manager.h"
 #include "components/component_updater/component_installer.h"
 #include "components/component_updater/component_updater_service.h"
 
@@ -89,7 +89,7 @@ class P3AComponentInstallerPolicy
     return update_client::InstallerAttributes();
   }
 
-  bool IsBraveComponent() const override { return true; }
+  bool IsCruxComponent() const override { return true; }
 
   base::WeakPtr<RemoteConfigManager> remote_config_manager_;
 };
@@ -99,7 +99,7 @@ class P3AComponentInstallerPolicy
 void MaybeToggleP3AComponent(ComponentUpdateService* cus,
                              P3AService* p3a_service) {
   if (!cus || !p3a_service ||
-      brave_component_updater::BraveOnDemandUpdater::GetInstance()
+      crux_component_updater::CruxOnDemandUpdater::GetInstance()
           ->is_component_update_disabled()) {
     return;
   }
@@ -118,7 +118,7 @@ void MaybeToggleP3AComponent(ComponentUpdateService* cus,
                 remote_config_manager->GetWeakPtr()));
     installer->Register(
         cus, base::BindOnce([]() {
-          brave_component_updater::BraveOnDemandUpdater::GetInstance()
+          crux_component_updater::CruxOnDemandUpdater::GetInstance()
               ->EnsureInstalled(kP3AComponentId);
         }));
   } else {

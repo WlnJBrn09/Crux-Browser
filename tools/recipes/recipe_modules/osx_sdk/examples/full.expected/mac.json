@@ -38,9 +38,9 @@
       "--branch",
       "master",
       "git@github.com:brave/brave-core.git",
-      "[WORKSPACE]/b/src/brave"
+      "[WORKSPACE]/b/src/crux"
     ],
-    "name": "clone brave-core (shallow, sparse)"
+    "name": "clone crux-core (shallow, sparse)"
   },
   {
     "cmd": [
@@ -48,7 +48,7 @@
       "sparse-checkout",
       "list"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
+    "cwd": "[WORKSPACE]/b/src/crux",
     "name": "sparse-checkout list"
   },
   {
@@ -58,13 +58,13 @@
       "add",
       "tools/cr"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
+    "cwd": "[WORKSPACE]/b/src/crux",
     "name": "sparse-checkout add"
   },
   {
     "cmd": [
       "[WORKSPACE]/b/src/third_party/depot_tools/vpython3",
-      "[WORKSPACE]/b/src/brave/tools/cr/toolchains/ephemeral_xcode.py",
+      "[WORKSPACE]/b/src/crux/tools/cr/toolchains/ephemeral_xcode.py",
       "--sdk-version",
       "26.5",
       "--sdk-build",

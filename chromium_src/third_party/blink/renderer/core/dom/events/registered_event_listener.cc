@@ -5,7 +5,7 @@
 
 #include <third_party/blink/renderer/core/dom/events/registered_event_listener.cc>
 
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 #include "base/atomic_sequence_num.h"
 
 namespace blink {
@@ -17,4 +17,4 @@ int RegisteredEventListener::GenerateId() {
 }
 
 }  // namespace blink
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)

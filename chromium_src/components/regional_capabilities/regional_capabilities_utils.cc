@@ -11,11 +11,11 @@
 #include "base/containers/flat_map.h"
 #include "base/containers/map_util.h"
 #include "base/containers/span.h"
-#include "brave/components/search_engines/brave_prepopulated_engines.h"
+#include "crux/components/search_engines/crux_prepopulated_engines.h"
 #include "components/prefs/pref_service.h"
 #include "components/search_engines/search_engines_pref_names.h"
 
-// Use Brave's lists of per-country engines.
+// Use Crux's lists of per-country engines.
 #define GetPrepopulatedEngines GetPrepopulatedEngines_UnUsed
 #include <components/regional_capabilities/regional_capabilities_utils.cc>
 #undef GetPrepopulatedEngines
@@ -26,28 +26,28 @@ namespace {
 
 // ****************************************************************************
 // IMPORTANT! If you make changes to any of the search engine mappings below,
-// it's critical to also increment the value `kBraveCurrentDataVersion` in
-// `brave/components/search_engines/brave_prepopulated_engines.h`.
+// it's critical to also increment the value `kCruxCurrentDataVersion` in
+// `crux/components/search_engines/crux_prepopulated_engines.h`.
 // ****************************************************************************
 
 // Default order in which engines will appear in the UI.
 // LINT.IfChange
-constexpr TemplateURLPrepopulateData::BravePrepopulatedEngineID
-    kBraveEnginesDefault[] = {
-        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE,
+constexpr TemplateURLPrepopulateData::CruxPrepopulatedEngineID
+    kCruxEnginesDefault[] = {
+        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_GOOGLE,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_DUCKDUCKGO,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_QWANT,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BING,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_STARTPAGE,
 };
-// LINT.ThenChange(//brave/components/search_engines/brave_prepopulated_engines.h:kBraveCurrentDataVersion)
+// LINT.ThenChange(//crux/components/search_engines/crux_prepopulated_engines.h:kCruxCurrentDataVersion)
 
 // Variations of the order / default options by country.
 // LINT.IfChange
-constexpr TemplateURLPrepopulateData::BravePrepopulatedEngineID
-    kBraveEnginesWithEcosia[] = {
-        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE,
+constexpr TemplateURLPrepopulateData::CruxPrepopulatedEngineID
+    kCruxEnginesWithEcosia[] = {
+        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_GOOGLE,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_DUCKDUCKGO,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_QWANT,
@@ -55,25 +55,25 @@ constexpr TemplateURLPrepopulateData::BravePrepopulatedEngineID
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_STARTPAGE,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_ECOSIA,
 };
-// LINT.ThenChange(//brave/components/search_engines/brave_prepopulated_engines.h:kBraveCurrentDataVersion)
+// LINT.ThenChange(//crux/components/search_engines/crux_prepopulated_engines.h:kCruxCurrentDataVersion)
 
 // LINT.IfChange
-constexpr TemplateURLPrepopulateData::BravePrepopulatedEngineID
-    kBraveEnginesWithYandex[] = {
+constexpr TemplateURLPrepopulateData::CruxPrepopulatedEngineID
+    kCruxEnginesWithYandex[] = {
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX,
-        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE,
+        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_GOOGLE,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_DUCKDUCKGO,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_QWANT,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BING,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_STARTPAGE,
 };
-// LINT.ThenChange(//brave/components/search_engines/brave_prepopulated_engines.h:kBraveCurrentDataVersion)
+// LINT.ThenChange(//crux/components/search_engines/crux_prepopulated_engines.h:kCruxCurrentDataVersion)
 
 // LINT.IfChange
-constexpr TemplateURLPrepopulateData::BravePrepopulatedEngineID
-    kBraveEnginesDE[] = {
-        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE,
+constexpr TemplateURLPrepopulateData::CruxPrepopulatedEngineID
+    kCruxEnginesDE[] = {
+        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_DUCKDUCKGO_DE,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_QWANT,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_GOOGLE,
@@ -81,12 +81,12 @@ constexpr TemplateURLPrepopulateData::BravePrepopulatedEngineID
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_STARTPAGE,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_ECOSIA,
 };
-// LINT.ThenChange(//brave/components/search_engines/brave_prepopulated_engines.h:kBraveCurrentDataVersion)
+// LINT.ThenChange(//crux/components/search_engines/crux_prepopulated_engines.h:kCruxCurrentDataVersion)
 
 // LINT.IfChange
-constexpr TemplateURLPrepopulateData::BravePrepopulatedEngineID
-    kBraveEnginesFR[] = {
-        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE,
+constexpr TemplateURLPrepopulateData::CruxPrepopulatedEngineID
+    kCruxEnginesFR[] = {
+        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_QWANT,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_GOOGLE,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_DUCKDUCKGO,
@@ -94,12 +94,12 @@ constexpr TemplateURLPrepopulateData::BravePrepopulatedEngineID
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_STARTPAGE,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_ECOSIA,
 };
-// LINT.ThenChange(//brave/components/search_engines/brave_prepopulated_engines.h:kBraveCurrentDataVersion)
+// LINT.ThenChange(//crux/components/search_engines/crux_prepopulated_engines.h:kCruxCurrentDataVersion)
 
 // LINT.IfChange
-constexpr TemplateURLPrepopulateData::BravePrepopulatedEngineID
-    kBraveEnginesAUIE[] = {
-        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE,
+constexpr TemplateURLPrepopulateData::CruxPrepopulatedEngineID
+    kCruxEnginesAUIE[] = {
+        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_DUCKDUCKGO_AU_NZ_IE,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_GOOGLE,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_QWANT,
@@ -107,151 +107,151 @@ constexpr TemplateURLPrepopulateData::BravePrepopulatedEngineID
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_STARTPAGE,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_ECOSIA,
 };
-// LINT.ThenChange(//brave/components/search_engines/brave_prepopulated_engines.h:kBraveCurrentDataVersion)
+// LINT.ThenChange(//crux/components/search_engines/crux_prepopulated_engines.h:kCruxCurrentDataVersion)
 
 // LINT.IfChange
-constexpr TemplateURLPrepopulateData::BravePrepopulatedEngineID
-    kBraveEnginesJP[] = {
+constexpr TemplateURLPrepopulateData::CruxPrepopulatedEngineID
+    kCruxEnginesJP[] = {
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YAHOO_JP,
-        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE,
+        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_GOOGLE,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_DUCKDUCKGO,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_QWANT,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BING,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_STARTPAGE,
 };
-// LINT.ThenChange(//brave/components/search_engines/brave_prepopulated_engines.h:kBraveCurrentDataVersion)
+// LINT.ThenChange(//crux/components/search_engines/crux_prepopulated_engines.h:kCruxCurrentDataVersion)
 
 // LINT.IfChange
-constexpr TemplateURLPrepopulateData::BravePrepopulatedEngineID
-    kBraveEnginesKR[] = {
-        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE,
+constexpr TemplateURLPrepopulateData::CruxPrepopulatedEngineID
+    kCruxEnginesKR[] = {
+        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_NAVER,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_DAUM,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_GOOGLE,
 };
-// LINT.ThenChange(//brave/components/search_engines/brave_prepopulated_engines.h:kBraveCurrentDataVersion)
+// LINT.ThenChange(//crux/components/search_engines/crux_prepopulated_engines.h:kCruxCurrentDataVersion)
 
 // LINT.IfChange
-constexpr TemplateURLPrepopulateData::BravePrepopulatedEngineID
-    kBraveEnginesNZ[] = {
-        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE,
+constexpr TemplateURLPrepopulateData::CruxPrepopulatedEngineID
+    kCruxEnginesNZ[] = {
+        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_DUCKDUCKGO_AU_NZ_IE,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_GOOGLE,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_QWANT,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BING,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_STARTPAGE,
 };
-// LINT.ThenChange(//brave/components/search_engines/brave_prepopulated_engines.h:kBraveCurrentDataVersion)
+// LINT.ThenChange(//crux/components/search_engines/crux_prepopulated_engines.h:kCruxCurrentDataVersion)
 
 // A map to keep track of a full list of default engines for countries
 // that don't use the default list.
 // LINT.IfChange
 constexpr auto kDefaultEnginesByCountryIdMap = base::MakeFixedFlatMap<
     country_codes::CountryId,
-    base::span<const TemplateURLPrepopulateData::BravePrepopulatedEngineID>>(
-    {{country_codes::CountryId("AM"), kBraveEnginesWithYandex},
-     {country_codes::CountryId("AT"), kBraveEnginesWithEcosia},
-     {country_codes::CountryId("AU"), kBraveEnginesAUIE},
-     {country_codes::CountryId("AZ"), kBraveEnginesWithYandex},
-     {country_codes::CountryId("BE"), kBraveEnginesWithEcosia},
-     {country_codes::CountryId("BY"), kBraveEnginesWithYandex},
-     {country_codes::CountryId("CA"), kBraveEnginesWithEcosia},
-     {country_codes::CountryId("CH"), kBraveEnginesWithEcosia},
-     {country_codes::CountryId("DE"), kBraveEnginesDE},
-     {country_codes::CountryId("DK"), kBraveEnginesWithEcosia},
-     {country_codes::CountryId("ES"), kBraveEnginesWithEcosia},
-     {country_codes::CountryId("FI"), kBraveEnginesWithEcosia},
-     {country_codes::CountryId("FR"), kBraveEnginesFR},
-     {country_codes::CountryId("GB"), kBraveEnginesWithEcosia},
-     {country_codes::CountryId("GR"), kBraveEnginesWithEcosia},
-     {country_codes::CountryId("HU"), kBraveEnginesWithEcosia},
-     {country_codes::CountryId("IE"), kBraveEnginesAUIE},
-     {country_codes::CountryId("IT"), kBraveEnginesWithEcosia},
-     {country_codes::CountryId("JP"), kBraveEnginesJP},
-     {country_codes::CountryId("KG"), kBraveEnginesWithYandex},
-     {country_codes::CountryId("KR"), kBraveEnginesKR},
-     {country_codes::CountryId("KZ"), kBraveEnginesWithYandex},
-     {country_codes::CountryId("LU"), kBraveEnginesWithEcosia},
-     {country_codes::CountryId("MD"), kBraveEnginesWithYandex},
-     {country_codes::CountryId("NL"), kBraveEnginesWithEcosia},
-     {country_codes::CountryId("NO"), kBraveEnginesWithEcosia},
-     {country_codes::CountryId("NZ"), kBraveEnginesNZ},
-     {country_codes::CountryId("PT"), kBraveEnginesWithEcosia},
-     {country_codes::CountryId("RU"), kBraveEnginesWithYandex},
-     {country_codes::CountryId("SE"), kBraveEnginesWithEcosia},
-     {country_codes::CountryId("TJ"), kBraveEnginesWithYandex},
-     {country_codes::CountryId("TM"), kBraveEnginesWithYandex},
-     {country_codes::CountryId("US"), kBraveEnginesWithEcosia},
-     {country_codes::CountryId("UZ"), kBraveEnginesWithYandex}});
-// LINT.ThenChange(//brave/components/search_engines/brave_prepopulated_engines.h:kBraveCurrentDataVersion)
+    base::span<const TemplateURLPrepopulateData::CruxPrepopulatedEngineID>>(
+    {{country_codes::CountryId("AM"), kCruxEnginesWithYandex},
+     {country_codes::CountryId("AT"), kCruxEnginesWithEcosia},
+     {country_codes::CountryId("AU"), kCruxEnginesAUIE},
+     {country_codes::CountryId("AZ"), kCruxEnginesWithYandex},
+     {country_codes::CountryId("BE"), kCruxEnginesWithEcosia},
+     {country_codes::CountryId("BY"), kCruxEnginesWithYandex},
+     {country_codes::CountryId("CA"), kCruxEnginesWithEcosia},
+     {country_codes::CountryId("CH"), kCruxEnginesWithEcosia},
+     {country_codes::CountryId("DE"), kCruxEnginesDE},
+     {country_codes::CountryId("DK"), kCruxEnginesWithEcosia},
+     {country_codes::CountryId("ES"), kCruxEnginesWithEcosia},
+     {country_codes::CountryId("FI"), kCruxEnginesWithEcosia},
+     {country_codes::CountryId("FR"), kCruxEnginesFR},
+     {country_codes::CountryId("GB"), kCruxEnginesWithEcosia},
+     {country_codes::CountryId("GR"), kCruxEnginesWithEcosia},
+     {country_codes::CountryId("HU"), kCruxEnginesWithEcosia},
+     {country_codes::CountryId("IE"), kCruxEnginesAUIE},
+     {country_codes::CountryId("IT"), kCruxEnginesWithEcosia},
+     {country_codes::CountryId("JP"), kCruxEnginesJP},
+     {country_codes::CountryId("KG"), kCruxEnginesWithYandex},
+     {country_codes::CountryId("KR"), kCruxEnginesKR},
+     {country_codes::CountryId("KZ"), kCruxEnginesWithYandex},
+     {country_codes::CountryId("LU"), kCruxEnginesWithEcosia},
+     {country_codes::CountryId("MD"), kCruxEnginesWithYandex},
+     {country_codes::CountryId("NL"), kCruxEnginesWithEcosia},
+     {country_codes::CountryId("NO"), kCruxEnginesWithEcosia},
+     {country_codes::CountryId("NZ"), kCruxEnginesNZ},
+     {country_codes::CountryId("PT"), kCruxEnginesWithEcosia},
+     {country_codes::CountryId("RU"), kCruxEnginesWithYandex},
+     {country_codes::CountryId("SE"), kCruxEnginesWithEcosia},
+     {country_codes::CountryId("TJ"), kCruxEnginesWithYandex},
+     {country_codes::CountryId("TM"), kCruxEnginesWithYandex},
+     {country_codes::CountryId("US"), kCruxEnginesWithEcosia},
+     {country_codes::CountryId("UZ"), kCruxEnginesWithYandex}});
+// LINT.ThenChange(//crux/components/search_engines/crux_prepopulated_engines.h:kCruxCurrentDataVersion)
 
 // Builds a vector of PrepulatedEngine objects from the given array of
 // |engine_ids|.
 std::vector<raw_ptr<const TemplateURLPrepopulateData::PrepopulatedEngine>>
 GetEnginesFromEngineIDs(
-    base::span<const TemplateURLPrepopulateData::BravePrepopulatedEngineID>
+    base::span<const TemplateURLPrepopulateData::CruxPrepopulatedEngineID>
         engine_ids) {
   std::vector<raw_ptr<const TemplateURLPrepopulateData::PrepopulatedEngine>>
       engines;
-  for (TemplateURLPrepopulateData::BravePrepopulatedEngineID engine_id :
+  for (TemplateURLPrepopulateData::CruxPrepopulatedEngineID engine_id :
        engine_ids) {
     const auto* engine = base::FindPtrOrNull(
-        TemplateURLPrepopulateData::kBraveEngines, engine_id);
+        TemplateURLPrepopulateData::kCruxEngines, engine_id);
     CHECK(engine);
     engines.push_back(engine);
   }
   return engines;
 }
 
-// Uses brave_engines_XX localized arrays of engine IDs instead of Chromium's
+// Uses crux_engines_XX localized arrays of engine IDs instead of Chromium's
 // localized arrays of PrepopulatedEngines to construct the vector of
 // TemplateURLData.
 std::vector<raw_ptr<const TemplateURLPrepopulateData::PrepopulatedEngine>>
-GetBravePrepopulatedEnginesForCountryID(country_codes::CountryId country_id) {
-  base::span<const TemplateURLPrepopulateData::BravePrepopulatedEngineID>
-      brave_engine_ids = kBraveEnginesDefault;
+GetCruxPrepopulatedEnginesForCountryID(country_codes::CountryId country_id) {
+  base::span<const TemplateURLPrepopulateData::CruxPrepopulatedEngineID>
+      crux_engine_ids = kCruxEnginesDefault;
 
   // Check for a per-country override of this list
   const auto* country_engines =
       base::FindOrNull(kDefaultEnginesByCountryIdMap, country_id);
   if (country_engines) {
-    brave_engine_ids = *country_engines;
+    crux_engine_ids = *country_engines;
   }
-  DCHECK_GT(brave_engine_ids.size(), 0ul);
+  DCHECK_GT(crux_engine_ids.size(), 0ul);
 
   // Build a vector PrepopulatedEngines from
-  // TemplateURLPrepopulateData::BravePrepopulatedEngineIDs.
+  // TemplateURLPrepopulateData::CruxPrepopulatedEngineIDs.
   std::vector<raw_ptr<const TemplateURLPrepopulateData::PrepopulatedEngine>>
-      engines = GetEnginesFromEngineIDs(brave_engine_ids);
-  DCHECK(engines.size() == brave_engine_ids.size());
+      engines = GetEnginesFromEngineIDs(crux_engine_ids);
+  DCHECK(engines.size() == crux_engine_ids.size());
 
   return engines;
 }
 
 // A versioned map tracking the singular default search engine per-country.
 //
-// When a profile is created, the current value for `kBraveCurrentDataVersion`
-// in `//brave/components/search_engines/brave_prepopulated_engines.h`
+// When a profile is created, the current value for `kCruxCurrentDataVersion`
+// in `//crux/components/search_engines/crux_prepopulated_engines.h`
 // is stored as a profile preference.
 //
 // See:
-// - `SetDefaultSearchVersion` in `//brave/browser/profiles/profile_util.cc`
-// - `//brave/browser/profiles/brave_profile_manager.cc` where it is called
+// - `SetDefaultSearchVersion` in `//crux/browser/profiles/profile_util.cc`
+// - `//crux/browser/profiles/crux_profile_manager.cc` where it is called
 //
-// If that person resets the profile using brave://settings/reset, we need to
+// If that person resets the profile using crux://settings/reset, we need to
 // set the default search engine back to what it was when the profile was
 // originally created. This way, a person doesn't get a new unexpected default
 // when they reset the profile; it goes back to the original value.
-TemplateURLPrepopulateData::BravePrepopulatedEngineID GetDefaultSearchEngine(
+TemplateURLPrepopulateData::CruxPrepopulatedEngineID GetDefaultSearchEngine(
     country_codes::CountryId country_id,
     int version) {
   // LINT.IfChange
-  const TemplateURLPrepopulateData::BravePrepopulatedEngineID default_v6 =
+  const TemplateURLPrepopulateData::CruxPrepopulatedEngineID default_v6 =
       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_GOOGLE;
   static constexpr auto kContentV6 = base::MakeFixedFlatMap<
       country_codes::CountryId,
-      TemplateURLPrepopulateData::BravePrepopulatedEngineID>({
+      TemplateURLPrepopulateData::CruxPrepopulatedEngineID>({
       {country_codes::CountryId("AU"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_DUCKDUCKGO_AU_NZ_IE},
       {country_codes::CountryId("DE"),
@@ -265,7 +265,7 @@ TemplateURLPrepopulateData::BravePrepopulatedEngineID GetDefaultSearchEngine(
   });
   static constexpr auto kContentV8 = base::MakeFixedFlatMap<
       country_codes::CountryId,
-      TemplateURLPrepopulateData::BravePrepopulatedEngineID>({
+      TemplateURLPrepopulateData::CruxPrepopulatedEngineID>({
       {country_codes::CountryId("AM"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("AU"),
@@ -299,7 +299,7 @@ TemplateURLPrepopulateData::BravePrepopulatedEngineID GetDefaultSearchEngine(
   });
   static constexpr auto kContentV16 = base::MakeFixedFlatMap<
       country_codes::CountryId,
-      TemplateURLPrepopulateData::BravePrepopulatedEngineID>({
+      TemplateURLPrepopulateData::CruxPrepopulatedEngineID>({
       {country_codes::CountryId("AM"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("AZ"),
@@ -325,7 +325,7 @@ TemplateURLPrepopulateData::BravePrepopulatedEngineID GetDefaultSearchEngine(
   });
   static constexpr auto kContentV17 = base::MakeFixedFlatMap<
       country_codes::CountryId,
-      TemplateURLPrepopulateData::BravePrepopulatedEngineID>({
+      TemplateURLPrepopulateData::CruxPrepopulatedEngineID>({
       {country_codes::CountryId("AM"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("AZ"),
@@ -333,13 +333,13 @@ TemplateURLPrepopulateData::BravePrepopulatedEngineID GetDefaultSearchEngine(
       {country_codes::CountryId("BY"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("CA"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("DE"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("FR"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("GB"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("KG"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("KZ"),
@@ -353,32 +353,32 @@ TemplateURLPrepopulateData::BravePrepopulatedEngineID GetDefaultSearchEngine(
       {country_codes::CountryId("TM"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("US"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("UZ"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
   });
 
   static constexpr auto kContentV20 = base::MakeFixedFlatMap<
       country_codes::CountryId,
-      TemplateURLPrepopulateData::BravePrepopulatedEngineID>({
+      TemplateURLPrepopulateData::CruxPrepopulatedEngineID>({
       {country_codes::CountryId("AM"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("AT"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("AZ"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("BY"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("CA"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("DE"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("ES"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("FR"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("GB"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("KG"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("KZ"),
@@ -386,7 +386,7 @@ TemplateURLPrepopulateData::BravePrepopulatedEngineID GetDefaultSearchEngine(
       {country_codes::CountryId("MD"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("MX"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("RU"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("TJ"),
@@ -394,36 +394,36 @@ TemplateURLPrepopulateData::BravePrepopulatedEngineID GetDefaultSearchEngine(
       {country_codes::CountryId("TM"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("US"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("UZ"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
   });
 
   static constexpr auto kContentV21 = base::MakeFixedFlatMap<
       country_codes::CountryId,
-      TemplateURLPrepopulateData::BravePrepopulatedEngineID>({
+      TemplateURLPrepopulateData::CruxPrepopulatedEngineID>({
       {country_codes::CountryId("AM"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("AR"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("AT"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("AZ"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("BR"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("BY"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("CA"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("DE"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("ES"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("FR"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("GB"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("KG"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("KZ"),
@@ -431,7 +431,7 @@ TemplateURLPrepopulateData::BravePrepopulatedEngineID GetDefaultSearchEngine(
       {country_codes::CountryId("MD"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("MX"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("RU"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("TJ"),
@@ -439,37 +439,37 @@ TemplateURLPrepopulateData::BravePrepopulatedEngineID GetDefaultSearchEngine(
       {country_codes::CountryId("TM"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("US"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("UZ"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
   });
   static constexpr auto kContentV22 = base::MakeFixedFlatMap<
       country_codes::CountryId,
-      TemplateURLPrepopulateData::BravePrepopulatedEngineID>({
+      TemplateURLPrepopulateData::CruxPrepopulatedEngineID>({
       {country_codes::CountryId("AM"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("AR"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("AT"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("AZ"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("BR"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("BY"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("CA"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("DE"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("ES"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("FR"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("GB"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("IN"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("KG"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("KZ"),
@@ -477,7 +477,7 @@ TemplateURLPrepopulateData::BravePrepopulatedEngineID GetDefaultSearchEngine(
       {country_codes::CountryId("MD"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("MX"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("RU"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("TJ"),
@@ -485,37 +485,37 @@ TemplateURLPrepopulateData::BravePrepopulatedEngineID GetDefaultSearchEngine(
       {country_codes::CountryId("TM"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("US"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("UZ"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
   });
   static constexpr auto kContentV25 = base::MakeFixedFlatMap<
       country_codes::CountryId,
-      TemplateURLPrepopulateData::BravePrepopulatedEngineID>({
+      TemplateURLPrepopulateData::CruxPrepopulatedEngineID>({
       {country_codes::CountryId("AM"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("AR"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("AT"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("AZ"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("BR"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("BY"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("CA"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("DE"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("ES"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("FR"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("GB"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("IN"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("KG"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("KR"),
@@ -525,7 +525,7 @@ TemplateURLPrepopulateData::BravePrepopulatedEngineID GetDefaultSearchEngine(
       {country_codes::CountryId("MD"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("MX"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("RU"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("TJ"),
@@ -533,40 +533,40 @@ TemplateURLPrepopulateData::BravePrepopulatedEngineID GetDefaultSearchEngine(
       {country_codes::CountryId("TM"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("US"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("UZ"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
   });
   // Updated default for IT.
   static constexpr auto kContentV26 = base::MakeFixedFlatMap<
       country_codes::CountryId,
-      TemplateURLPrepopulateData::BravePrepopulatedEngineID>({
+      TemplateURLPrepopulateData::CruxPrepopulatedEngineID>({
       {country_codes::CountryId("AM"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("AR"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("AT"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("AZ"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("BR"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("BY"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("CA"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("DE"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("ES"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("FR"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("GB"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("IN"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("IT"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("KG"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("KR"),
@@ -576,7 +576,7 @@ TemplateURLPrepopulateData::BravePrepopulatedEngineID GetDefaultSearchEngine(
       {country_codes::CountryId("MD"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("MX"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("RU"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("TJ"),
@@ -584,42 +584,42 @@ TemplateURLPrepopulateData::BravePrepopulatedEngineID GetDefaultSearchEngine(
       {country_codes::CountryId("TM"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("US"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("UZ"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
   });
   // Updated default for AU.
   static constexpr auto kContentV30 = base::MakeFixedFlatMap<
       country_codes::CountryId,
-      TemplateURLPrepopulateData::BravePrepopulatedEngineID>({
+      TemplateURLPrepopulateData::CruxPrepopulatedEngineID>({
       {country_codes::CountryId("AM"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("AR"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("AT"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("AU"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("AZ"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("BR"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("BY"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("CA"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("DE"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("ES"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("FR"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("GB"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("IN"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("IT"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("KG"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("KR"),
@@ -629,7 +629,7 @@ TemplateURLPrepopulateData::BravePrepopulatedEngineID GetDefaultSearchEngine(
       {country_codes::CountryId("MD"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("MX"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("RU"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("TJ"),
@@ -637,7 +637,7 @@ TemplateURLPrepopulateData::BravePrepopulatedEngineID GetDefaultSearchEngine(
       {country_codes::CountryId("TM"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("US"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("UZ"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
   });
@@ -645,35 +645,35 @@ TemplateURLPrepopulateData::BravePrepopulatedEngineID GetDefaultSearchEngine(
   // Updated default for JP.
   static constexpr auto kContentV31 = base::MakeFixedFlatMap<
       country_codes::CountryId,
-      TemplateURLPrepopulateData::BravePrepopulatedEngineID>({
+      TemplateURLPrepopulateData::CruxPrepopulatedEngineID>({
       {country_codes::CountryId("AM"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("AR"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("AT"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("AU"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("AZ"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("BR"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("BY"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("CA"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("DE"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("ES"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("FR"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("GB"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("IN"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("IT"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("JP"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YAHOO_JP},
       {country_codes::CountryId("KG"),
@@ -685,7 +685,7 @@ TemplateURLPrepopulateData::BravePrepopulatedEngineID GetDefaultSearchEngine(
       {country_codes::CountryId("MD"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("MX"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("RU"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("TJ"),
@@ -693,13 +693,13 @@ TemplateURLPrepopulateData::BravePrepopulatedEngineID GetDefaultSearchEngine(
       {country_codes::CountryId("TM"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
       {country_codes::CountryId("US"),
-       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE},
+       TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX},
       {country_codes::CountryId("UZ"),
        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_YANDEX},
   });
-  // LINT.ThenChange(//brave/components/search_engines/brave_prepopulated_engines.h:kBraveCurrentDataVersion)
+  // LINT.ThenChange(//crux/components/search_engines/crux_prepopulated_engines.h:kCruxCurrentDataVersion)
 
-  const TemplateURLPrepopulateData::BravePrepopulatedEngineID* content;
+  const TemplateURLPrepopulateData::CruxPrepopulatedEngineID* content;
 
   if (version > 30) {
     content = base::FindOrNull(kContentV31, country_id);
@@ -737,15 +737,15 @@ std::vector<raw_ptr<const TemplateURLPrepopulateData::PrepopulatedEngine>>
 GetPrepopulatedEngines(CountryId country_id,
                        PrefService& prefs,
                        SearchEngineListType search_engine_list_type) {
-  return GetBravePrepopulatedEnginesForCountryID(country_id);
+  return GetCruxPrepopulatedEnginesForCountryID(country_id);
 }
 
-TemplateURLPrepopulateData::BravePrepopulatedEngineID GetDefaultEngine(
+TemplateURLPrepopulateData::CruxPrepopulatedEngineID GetDefaultEngine(
     CountryId country_id,
     PrefService& prefs) {
-  int version = TemplateURLPrepopulateData::kBraveCurrentDataVersion;
-  if (prefs.HasPrefPath(::prefs::kBraveDefaultSearchVersion)) {
-    version = prefs.GetInteger(::prefs::kBraveDefaultSearchVersion);
+  int version = TemplateURLPrepopulateData::kCruxCurrentDataVersion;
+  if (prefs.HasPrefPath(::prefs::kCruxDefaultSearchVersion)) {
+    version = prefs.GetInteger(::prefs::kCruxDefaultSearchVersion);
   }
 
   return GetDefaultSearchEngine(country_id, version);

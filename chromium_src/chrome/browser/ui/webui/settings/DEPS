@@ -1,9 +1,9 @@
 include_rules = [
-  "+brave/components/brave_shields/core/common",
-  "+brave/components/brave_vpn/common/buildflags",
-  "+brave/components/brave_vpn/common",
-  "+brave/components/brave_wallet/common/buildflags",
-  "+brave/components/content_settings/core/browser",
-  "+brave/components/sync/service",
-  "+brave/net/dns",
+  "+crux/components/crux_shields/core/common",
+  "+crux/components/crux_vpn/common/buildflags",
+  "+crux/components/crux_vpn/common",
+  "+crux/components/crux_wallet/common/buildflags",
+  "+crux/components/content_settings/core/browser",
+  "+crux/components/sync/service",
+  "+crux/net/dns",
 ]

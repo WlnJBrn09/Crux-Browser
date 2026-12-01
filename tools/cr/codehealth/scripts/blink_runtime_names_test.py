@@ -12,7 +12,7 @@ import subprocess
 import tempfile
 import unittest
 
-from blink_runtime_names import Use, brave_uses, check, json5_names
+from blink_runtime_names import Use, crux_uses, check, json5_names
 
 _JSON5 = """\
 {
@@ -54,7 +54,7 @@ class Json5NamesTest(unittest.TestCase):
         self.assertEqual({'Kept', 'AlsoKept'}, json5_names(_JSON5))
 
 
-class BraveUsesTest(unittest.TestCase):
+class CruxUsesTest(unittest.TestCase):
     """Real ast-grep runs, on a git repository."""
 
     def test_first_arguments_of_the_calls(self) -> None:
@@ -65,7 +65,7 @@ class BraveUsesTest(unittest.TestCase):
             (root / 'other.cc').write_text('int x;\n', encoding='utf-8')
             for args in (['init', '-q'], ['add', '.']):
                 subprocess.run(['git', '-C', tmp, *args], check=True)
-            uses = brave_uses(root)
+            uses = crux_uses(root)
         self.assertEqual(
             [
                 Use('Kept', 'renderer/client.cc:2'),

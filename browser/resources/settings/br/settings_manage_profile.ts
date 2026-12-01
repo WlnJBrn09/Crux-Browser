@@ -3,22 +3,22 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import { injectStyle } from '//resources/brave/lit_overriding.js'
+import { injectStyle } from '//resources/crux/lit_overriding.js'
 import { css } from '//resources/lit/v3_0/lit.rollup.js'
 import type { PropertyValues } from '//resources/lit/v3_0/lit.rollup.js'
 
 import { SettingsManageProfileElement } from '../people_page/manage_profile.js'
 
 // <if expr="enable_custom_profile_image">
-import 'chrome://resources/brave/custom_profile_image_row.js'
+import 'chrome://resources/crux/custom_profile_image_row.js'
 
 import { getTrustedHTML } from 'chrome://resources/js/static_types.js'
 
-import { CustomProfileImageStrings } from '../brave_generated_resources_webui_strings.js'
+import { CustomProfileImageStrings } from '../crux_generated_resources_webui_strings.js'
 import { loadTimeData } from '../i18n_setup.js'
 // </if>
 
-// Brave avatar assets are organized in 7-color groups per style under
+// Crux avatar assets are organized in 7-color groups per style under
 // `app/theme/default_100_percent/common/avatars`. Chromium's default 6-column
 // picker splits each group across multiple rows. Force the use of 7 columns to
 // keep variants visually aligned.

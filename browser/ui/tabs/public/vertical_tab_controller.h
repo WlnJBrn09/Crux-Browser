@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_TABS_PUBLIC_VERTICAL_TAB_CONTROLLER_H_
-#define BRAVE_BROWSER_UI_TABS_PUBLIC_VERTICAL_TAB_CONTROLLER_H_
+#ifndef CRUX_BROWSER_UI_TABS_PUBLIC_VERTICAL_TAB_CONTROLLER_H_
+#define CRUX_BROWSER_UI_TABS_PUBLIC_VERTICAL_TAB_CONTROLLER_H_
 
 #include "base/callback_list.h"
 #include "base/functional/callback_forward.h"
@@ -37,10 +37,10 @@ class VerticalTabController {
   ~VerticalTabController();
 
   // Returns true if the current |browser| might ever support vertical tabs.
-  bool SupportsBraveVerticalTabs() const;
+  bool SupportsCruxVerticalTabs() const;
 
   // Returns true when users chose to use vertical tabs
-  bool ShouldShowBraveVerticalTabs() const;
+  bool ShouldShowCruxVerticalTabs() const;
 
   // Returns true when we should show window title on window frame when vertical
   // tab strip is enabled.
@@ -81,4 +81,4 @@ class VerticalTabController {
   ui::ScopedUnownedUserData<VerticalTabController> scoped_unowned_user_data_;
 };
 
-#endif  // BRAVE_BROWSER_UI_TABS_PUBLIC_VERTICAL_TAB_CONTROLLER_H_
+#endif  // CRUX_BROWSER_UI_TABS_PUBLIC_VERTICAL_TAB_CONTROLLER_H_

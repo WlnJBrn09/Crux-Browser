@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/misc_metrics/extension_metrics.h"
+#include "crux/browser/misc_metrics/extension_metrics.h"
 
 #include "base/check.h"
 #include "base/containers/fixed_flat_set.h"
@@ -34,7 +34,7 @@ constexpr auto kManifestV2ExtensionIDExceptions =
         {
             // PDF Viewer
             "mhjfbmdgcfjbbpaeojofohoefgiehjai",
-            // Brave
+            // Crux
             "mnojpmjdmbbfmejpflffifhffcmidifd",
         });
 constexpr base::TimeDelta kReportDebounceTime = base::Seconds(10);
@@ -78,7 +78,7 @@ void ExtensionMetrics::OnExtensionLoaded(
   }
 
   // Check if this is a pre-configured Manifest V2 extension
-  if (extensions_mv2::IsKnownBraveHostedExtension(extension->id())) {
+  if (extensions_mv2::IsKnownCruxHostedExtension(extension->id())) {
     select_manifest_v2_extensions_loaded_.insert(extension->id());
   }
 
@@ -99,7 +99,7 @@ void ExtensionMetrics::OnExtensionUninstalled(
   }
 
   // Check if this is a pre-configured Manifest V2 extension
-  if (extensions_mv2::IsKnownBraveHostedExtension(extension->id())) {
+  if (extensions_mv2::IsKnownCruxHostedExtension(extension->id())) {
     select_manifest_v2_extensions_loaded_.erase(extension->id());
   }
 

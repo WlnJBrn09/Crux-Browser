@@ -6,12 +6,12 @@
 #include "chrome/browser/ui/views/tabs/tab_strip_layout_helper.h"
 
 #include "base/check.h"
-#include "brave/browser/ui/views/tabs/brave_tab_strip.h"
+#include "crux/browser/ui/views/tabs/crux_tab_strip.h"
 
 #include <chrome/browser/ui/views/tabs/tab_strip_layout_helper.cc>
 
-BraveTabStrip* TabStripLayoutHelper::GetBraveTabStrip() {
-  return static_cast<BraveTabStrip*>(tab_strip_.get());
+CruxTabStrip* TabStripLayoutHelper::GetCruxTabStrip() {
+  return static_cast<CruxTabStrip*>(tab_strip_.get());
 }
 
 // Unfortunately, TabStripLayout::TabSlot is declared and defined in the .cc

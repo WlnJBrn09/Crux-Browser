@@ -8,12 +8,12 @@ module network.mojom;
 import "services/network/public/mojom/site_for_cookies.mojom";
 import "url/mojom/origin.mojom";
 
-[BraveExtend]
+[CruxExtend]
 struct CookieDeletionFilter {
   string? ephemeral_storage_domain;
 };
 
-[BraveExtend]
+[CruxExtend]
 struct CookieOptions {
   SiteForCookies site_for_cookies;
   url.mojom.Origin? top_frame_origin;

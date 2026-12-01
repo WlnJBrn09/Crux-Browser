@@ -12,7 +12,7 @@
 namespace blink {
 
 // Don't add reports. We previously used to disable ReportingObserver in
-// Brave, but for webcompat reasons, we now just no-op it. This makes
+// Crux, but for webcompat reasons, we now just no-op it. This makes
 // takeRecords() always return an empty list.
 void ReportingObserver::QueueReport(Report* report) {}
 

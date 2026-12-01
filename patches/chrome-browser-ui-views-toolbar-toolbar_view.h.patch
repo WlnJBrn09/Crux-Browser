@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/toolbar/toolbar_view.h b/chrome/browser/ui/views/toolbar/toolbar_view.h
-index ac6b8d0867e96893417269ae68d281b80d5caa20..908574c896c432295217e8aa19a3713d845c5166 100644
+index ac6b8d0867e96893417269ae68d281b80d5caa20..8e6f812f3d854110251bc385d4fa2fa55868abb7 100644
 --- a/chrome/browser/ui/views/toolbar/toolbar_view.h
 +++ b/chrome/browser/ui/views/toolbar/toolbar_view.h
 @@ -121,13 +121,13 @@ class ToolbarView : public views::AccessiblePaneView,
@@ -42,9 +42,9 @@ index ac6b8d0867e96893417269ae68d281b80d5caa20..908574c896c432295217e8aa19a3713d
    void SetToolbarVisibility(bool visible);
  
   private:
-+  friend class BraveToolbarView;
-+  FRIEND_TEST_ALL_PREFIXES(BraveToolbarViewTest, SplitTabsToolbarButtonTest);
-+  FRIEND_TEST_ALL_PREFIXES(BraveToolbarViewTest, ToolbarCornerRadiusTest);
++  friend class CruxToolbarView;
++  FRIEND_TEST_ALL_PREFIXES(CruxToolbarViewTest, SplitTabsToolbarButtonTest);
++  FRIEND_TEST_ALL_PREFIXES(CruxToolbarViewTest, ToolbarCornerRadiusTest);
    FRIEND_TEST_ALL_PREFIXES(ToolbarViewCircularContextualTasksBrowserTest,
                             CircularButtonRetainsInteriorMarginsAndPosition);
    FRIEND_TEST_ALL_PREFIXES(ToolbarViewCircularContextualTasksBrowserTest,

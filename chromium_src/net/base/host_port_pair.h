@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_NET_BASE_HOST_PORT_PAIR_H_
-#define BRAVE_CHROMIUM_SRC_NET_BASE_HOST_PORT_PAIR_H_
+#ifndef CRUX_CHROMIUM_SRC_NET_BASE_HOST_PORT_PAIR_H_
+#define CRUX_CHROMIUM_SRC_NET_BASE_HOST_PORT_PAIR_H_
 
 #include <compare>
 #include <string>
@@ -58,4 +58,4 @@ class NET_EXPORT HostPortPair : public HostPortPair_ChromiumImpl {
 
 }  // namespace net
 
-#endif  // BRAVE_CHROMIUM_SRC_NET_BASE_HOST_PORT_PAIR_H_
+#endif  // CRUX_CHROMIUM_SRC_NET_BASE_HOST_PORT_PAIR_H_

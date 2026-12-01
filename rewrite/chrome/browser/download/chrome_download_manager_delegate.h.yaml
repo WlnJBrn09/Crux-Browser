@@ -9,17 +9,17 @@ substitutions:
 
       This is the completion gate used to run post-download work
       (e.g. image metadata stripping) before the file is
-      renamed/quarantined. `BraveDownloadManagerDelegate` overrides it.
+      renamed/quarantined. `CruxDownloadManagerDelegate` overrides it.
     make_virtual:
       class_name: ChromeDownloadManagerDelegate
       method_name: IsDownloadReadyForCompletion
 
   - description: |
-      Friend `BraveDownloadManagerDelegate`.
+      Friend `CruxDownloadManagerDelegate`.
 
-      The Brave subclass overrides the private virtual above and calls
+      The Crux subclass overrides the private virtual above and calls
       the Chromium implementation, and also reads private members such
       as `download_manager_`.
     add_friend:
       class_name: ChromeDownloadManagerDelegate
-      friend_type: class BraveDownloadManagerDelegate
+      friend_type: class CruxDownloadManagerDelegate

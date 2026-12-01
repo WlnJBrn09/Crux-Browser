@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/bookmark/bookmark_helper.h"
+#include "crux/browser/ui/bookmark/bookmark_helper.h"
 
-#include "brave/components/constants/pref_names.h"
+#include "crux/components/constants/pref_names.h"
 #include "components/bookmarks/common/bookmark_bar_visibility_state.h"
 #include "components/bookmarks/common/bookmark_pref_names.h"
 #include "components/prefs/pref_service.h"
 
-namespace brave {
+namespace crux {
 
 namespace {
 
@@ -68,4 +68,4 @@ void MigrateBookmarkState(PrefService* prefs) {
   prefs->ClearPref(bookmarks::prefs::kAlwaysShowBookmarkBarOnNTP);
 }
 
-}  // namespace brave
+}  // namespace crux

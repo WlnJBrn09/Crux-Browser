@@ -6,18 +6,18 @@
 
 from lib.config import targets
 
-# The Linux members of the `brave_all_unit_tests` group in //brave/BUILD.gn.
+# The Linux members of the `crux_all_unit_tests` group in //crux/BUILD.gn.
 targets.bundle(
-    name='brave_all_unit_tests_linux',
+    name='crux_all_unit_tests_linux',
     targets=[
-        'brave_components_unittests',
-        'brave_unit_tests',
-        'brave_installer_unittests',
-        'brave_updater_unittests',
+        'crux_components_unittests',
+        'crux_unit_tests',
+        'crux_installer_unittests',
+        'crux_updater_unittests',
     ],
 )
 
-# The Linux members of the `chromium_unit_tests` group in //brave/BUILD.gn.
+# The Linux members of the `chromium_unit_tests` group in //crux/BUILD.gn.
 targets.bundle(
     name='chromium_unit_tests_linux',
     targets=[

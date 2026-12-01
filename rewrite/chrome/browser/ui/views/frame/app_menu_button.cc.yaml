@@ -5,14 +5,14 @@
 
 substitutions:
   - description: |
-      Construct BraveAppMenu instead of AppMenu.
+      Construct CruxAppMenu instead of AppMenu.
 
       Scoped to this single construction site so that
       AppMenuButton::GetAppMenu() keeps returning AppMenu*, matching its
-      declaration in app_menu_button.h. A blanket AppMenu -> BraveAppMenu
+      declaration in app_menu_button.h. A blanket AppMenu -> CruxAppMenu
       rename (e.g. via a chromium_src #define) would also rewrite that
       return type, breaking the vtable ABI shared with BrowserAppMenuButton
       and WebAppMenuButton.
     regex:
       pattern: 'std::make_unique<AppMenu>'
-      replace: 'std::make_unique<BraveAppMenu>'
+      replace: 'std::make_unique<CruxAppMenu>'

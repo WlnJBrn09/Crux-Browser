@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_SIDEBAR_BROWSER_SIDEBAR_ITEM_H_
-#define BRAVE_COMPONENTS_SIDEBAR_BROWSER_SIDEBAR_ITEM_H_
+#ifndef CRUX_COMPONENTS_SIDEBAR_BROWSER_SIDEBAR_ITEM_H_
+#define CRUX_COMPONENTS_SIDEBAR_BROWSER_SIDEBAR_ITEM_H_
 
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/brave_news/common/buildflags/buildflags.h"
-#include "brave/components/brave_talk/buildflags/buildflags.h"
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
-#include "brave/components/playlist/core/common/buildflags/buildflags.h"
-#include "brave/components/sidebar/common/features.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/crux_news/common/buildflags/buildflags.h"
+#include "crux/components/crux_talk/buildflags/buildflags.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
+#include "crux/components/playlist/core/common/buildflags/buildflags.h"
+#include "crux/components/sidebar/common/features.h"
 #include "url/gurl.h"
 
 namespace sidebar {
@@ -38,10 +38,10 @@ struct SidebarItem {
   // conditionally compiled items don't shift others.
   enum class BuiltInItemType {
     kNone = 0,
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-    kBraveTalk = 1,
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+    kCruxTalk = 1,
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
     kWallet = 2,
 #endif
     kBookmarks = 3,
@@ -53,15 +53,15 @@ struct SidebarItem {
 #if BUILDFLAG(ENABLE_AI_CHAT)
     kChatUI = 7,
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-    kBraveNews = 8,
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+    kCruxNews = 8,
 #endif
   };
 
   // Count of built-in items based on enabled features.
   static constexpr size_t kBuiltInItemsCount =
       3  // kBookmarks, kReadingList, kHistory
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
       + 1  // kWallet
 #endif
 #if BUILDFLAG(ENABLE_PLAYLIST)
@@ -70,11 +70,11 @@ struct SidebarItem {
 #if BUILDFLAG(ENABLE_AI_CHAT)
       + 1  // kChatUI
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-      + 1  // kBraveNews
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+      + 1  // kCruxNews
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-      + 1  // kBraveTalk
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+      + 1  // kCruxTalk
 #endif
       ;
 
@@ -125,4 +125,4 @@ struct SidebarItem {
 
 }  // namespace sidebar
 
-#endif  // BRAVE_COMPONENTS_SIDEBAR_BROWSER_SIDEBAR_ITEM_H_
+#endif  // CRUX_COMPONENTS_SIDEBAR_BROWSER_SIDEBAR_ITEM_H_

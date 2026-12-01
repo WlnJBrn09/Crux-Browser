@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/engine/oai_serialization_utils.h"
+#include "crux/components/ai_chat/core/browser/engine/oai_serialization_utils.h"
 
 #include <string>
 
-#include "brave/components/ai_chat/core/browser/engine/oai_message_utils.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/browser/engine/oai_message_utils.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
 #include "testing/gtest/include/gtest/gtest.h"
 #include "url/gurl.h"
 
@@ -140,7 +140,7 @@ TEST(OAISerializationUtilsTest,
      SerializeToolCallsOnMessageDict_WithToolCallsAndToolCallId) {
   OAIMessage message;
   message.tool_calls.push_back(mojom::ToolUseEvent::New(
-      "brave_web_search", "call_1", R"({"query":"weather"})", std::nullopt,
+      "crux_web_search", "call_1", R"({"query":"weather"})", std::nullopt,
       std::nullopt, nullptr, false));
   message.tool_calls.push_back(
       mojom::ToolUseEvent::New("get_time", "call_2", R"({"tz":"UTC"})",
@@ -163,7 +163,7 @@ TEST(OAISerializationUtilsTest,
   EXPECT_EQ(*tc0->FindString("type"), "function");
   const base::DictValue* fn0 = tc0->FindDict("function");
   ASSERT_TRUE(fn0);
-  EXPECT_EQ(*fn0->FindString("name"), "brave_web_search");
+  EXPECT_EQ(*fn0->FindString("name"), "crux_web_search");
   EXPECT_EQ(*fn0->FindString("arguments"), R"({"query":"weather"})");
 
   // Second tool call

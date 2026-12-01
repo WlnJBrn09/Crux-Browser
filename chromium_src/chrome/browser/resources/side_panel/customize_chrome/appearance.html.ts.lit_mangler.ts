@@ -30,7 +30,7 @@ function hideElementWithId(elementId: string) {
 // Hides preview image.
 hideElementWithId('themeSnapshot')
 
-// Hides the label and button for "Brave is managing your new tab page"
+// Hides the label and button for "Crux is managing your new tab page"
 hideElementWithId('thirdPartyManageLinkButton')
 
 // Moves the edit buttons container to the end of the template.

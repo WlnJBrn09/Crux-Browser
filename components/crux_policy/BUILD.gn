@@ -1,0 +1,71 @@
+# Copyright (c) 2024 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+static_library("crux_policy") {
+  sources = [
+    "crux_browser_policy_provider.cc",
+    "crux_browser_policy_provider.h",
+    "crux_policy_profile_id.cc",
+    "crux_profile_policy_provider.cc",
+    "crux_profile_policy_provider.h",
+  ]
+
+  deps = [
+    ":crux_policy_observer",
+    "//base",
+    "//crux/components/crux_origin",
+    "//crux/components/crux_policy/ad_block_only_mode",
+    "//components/policy/core/browser",
+    "//components/policy/core/common",
+    "//components/prefs",
+  ]
+}
+
+source_set("crux_policy_observer") {
+  sources = [ "crux_policy_observer.h" ]
+
+  public_deps = [ "//base" ]
+}
+
+static_library("policy_initialization_waiter") {
+  sources = [
+    "policy_initialization_waiter.cc",
+    "policy_initialization_waiter.h",
+  ]
+
+  public_deps = [
+    "//base",
+    "//components/policy/core/common",
+  ]
+}
+
+source_set("unit_tests") {
+  testonly = true
+  sources = [
+    "crux_browser_policy_provider_unittest.cc",
+    "crux_policy_conversions_unittest.cc",
+    "crux_policy_source_unittest.cc",
+    "crux_profile_policy_provider_unittest.cc",
+    "policy_initialization_waiter_unittest.cc",
+  ]
+
+  deps = [
+    ":crux_policy",
+    ":policy_initialization_waiter",
+    "//base",
+    "//base/test:test_support",
+    "//crux/components/crux_origin",
+    "//crux/components/resources:strings",
+    "//components/enterprise",
+    "//components/policy/core/browser",
+    "//components/policy/core/common",
+    "//components/policy/core/common:test_support",
+    "//components/policy/proto",
+    "//components/prefs:test_support",
+    "//components/strings:components_strings_grit",
+    "//testing/gmock",
+    "//testing/gtest",
+  ]
+}

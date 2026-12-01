@@ -6,9 +6,9 @@
 // Component updater needs to supply `size` attribute with the `download`
 // operations. Until our go-updater gets that attribute in we can get bypass
 // the upstream check.
-#define BRAVE_MAKE_OPERATIONS                         \
+#define CRUX_MAKE_OPERATIONS                         \
   if (operation.urls.empty() || operation.size < 0 || \
       operation.sha256_out.empty())
 
 #include <components/update_client/pipeline.cc>
-#undef BRAVE_MAKE_OPERATIONS
+#undef CRUX_MAKE_OPERATIONS

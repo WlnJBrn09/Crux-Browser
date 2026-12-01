@@ -9,26 +9,26 @@ blank_macros_for_ast_parsing: true
 
 substitutions:
   - description: |
-      Let Brave's bubble views construct a BddvPassKey.
+      Let Crux's bubble views construct a BddvPassKey.
 
-      These bubble subclasses live in brave/ and need to call the private
+      These bubble subclasses live in crux/ and need to call the private
       CreatePassKey() so they can construct anchored bubbles the same way
       upstream code does.
     add_friend:
       class_name: BubbleDialogDelegateView
       friend_type:
-        - class ::BraveNewsBubbleView
-        - class ::BraveHelpBubbleDelegateView
+        - class ::CruxNewsBubbleView
+        - class ::CruxHelpBubbleDelegateView
         - class ::WaybackMachineBubbleView
         - class ::playlist::PlaylistBubbleView
         - class ::SplitViewMenuBubble
         - class ::SidebarItemAddedFeedbackBubble
         - class ::SidebarEditItemBubbleDelegateView
         - class ::SidebarAddItemBubbleDelegateView
-        - class ::views::BraveBubbleDialogDelegateView
+        - class ::views::CruxBubbleDialogDelegateView
 
   - description: |
-      Rename upstream friend declarations to match Brave's customization
+      Rename upstream friend declarations to match Crux's customization
     rename_class:
       class_name: TabHoverCardBubbleView
       rename: TabHoverCardBubbleView_ChromiumImpl
@@ -37,8 +37,8 @@ substitutions:
       Forward declare the types the substitutions above use
     add_after_includes:
       code: |-
-        class BraveNewsBubbleView;
-        class BraveHelpBubbleDelegateView;
+        class CruxNewsBubbleView;
+        class CruxHelpBubbleDelegateView;
         class SplitViewMenuBubble;
         class WaybackMachineBubbleView;
         class SidebarItemAddedFeedbackBubble;
@@ -48,5 +48,5 @@ substitutions:
         class PlaylistBubbleView;
         }  // namespace playlist
         namespace views {
-        class BraveBubbleDialogDelegateView;
+        class CruxBubbleDialogDelegateView;
         }

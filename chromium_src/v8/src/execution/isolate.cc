@@ -7,7 +7,7 @@
 
 namespace v8::internal {
 
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 namespace {
 
 std::vector<v8::page_graph::ExecutingScript>
@@ -63,6 +63,6 @@ v8::page_graph::ExecutingScript Isolate::GetExecutingScript(
 std::vector<v8::page_graph::ExecutingScript> Isolate::GetAllExecutingScripts() {
   return GetExecutingScriptsImpl(this, true, true);
 }
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 
 }  // namespace v8::internal

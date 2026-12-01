@@ -1,0 +1,40 @@
+# Copyright (c) 2026 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/speedreader/common/buildflags/buildflags.gni")
+import("//build/config/ui.gni")
+import("//extensions/buildflags/buildflags.gni")
+
+assert(enable_extensions && toolkit_views)
+
+source_set("crux_actions") {
+  sources = [
+    "crux_icon_with_badge_image_source.cc",
+    "crux_icon_with_badge_image_source.h",
+    "crux_shields_action_controller.cc",
+    "crux_shields_action_controller.h",
+    "crux_shields_action_view.cc",
+    "crux_shields_action_view.h",
+    "crux_shields_toolbar_button.cc",
+    "crux_shields_toolbar_button.h",
+  ]
+
+  deps = [
+    "//crux/app:crux_generated_resources_grit",
+    "//crux/browser/crux_shields",
+    "//crux/components/crux_origin/buildflags",
+    "//crux/components/resources:strings_grit",
+    "//crux/components/speedreader/common/buildflags",
+    "//crux/components/vector_icons",
+    "//chrome/browser/ui/extensions",
+    "//chrome/browser/ui/tabs:tab_strip",
+    "//chrome/browser/ui/views/bubble",
+    "//chrome/browser/ui/views/toolbar",
+  ]
+
+  if (enable_speedreader) {
+    deps += [ "//crux/browser/ui/speedreader" ]
+  }
+}

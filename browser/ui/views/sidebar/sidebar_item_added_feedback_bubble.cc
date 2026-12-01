@@ -3,16 +3,16 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/sidebar/sidebar_item_added_feedback_bubble.h"
+#include "crux/browser/ui/views/sidebar/sidebar_item_added_feedback_bubble.h"
 
 #include <memory>
 #include <utility>
 
 #include "base/functional/bind.h"
-#include "brave/app/vector_icons/vector_icons.h"
-#include "brave/browser/ui/sidebar/sidebar_utils.h"
-#include "brave/grit/brave_generated_resources.h"
-#include "brave/ui/color/nala/nala_color_id.h"
+#include "crux/app/vector_icons/vector_icons.h"
+#include "crux/browser/ui/sidebar/sidebar_utils.h"
+#include "crux/grit/crux_generated_resources.h"
+#include "crux/ui/color/nala/nala_color_id.h"
 #include "chrome/browser/ui/views/chrome_layout_provider.h"
 #include "components/prefs/pref_service.h"
 #include "ui/base/l10n/l10n_util.h"

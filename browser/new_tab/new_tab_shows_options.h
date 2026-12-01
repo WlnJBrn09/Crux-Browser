@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_NEW_TAB_NEW_TAB_SHOWS_OPTIONS_H_
-#define BRAVE_BROWSER_NEW_TAB_NEW_TAB_SHOWS_OPTIONS_H_
+#ifndef CRUX_BROWSER_NEW_TAB_NEW_TAB_SHOWS_OPTIONS_H_
+#define CRUX_BROWSER_NEW_TAB_NEW_TAB_SHOWS_OPTIONS_H_
 
 #include "base/values.h"
 #include "url/gurl.h"
 
 class Profile;
 
-namespace brave {
+namespace crux {
 
 enum class NewTabPageShowsOptions {
   kDashboard,
@@ -25,6 +25,6 @@ bool ShouldUseNewTabURLForNewTab(Profile* profile);
 bool ShouldNewTabShowDashboard(Profile* profile);
 bool ShouldNewTabShowBlankpage(Profile* profile);
 
-}  // namespace brave
+}  // namespace crux
 
-#endif  // BRAVE_BROWSER_NEW_TAB_NEW_TAB_SHOWS_OPTIONS_H_
+#endif  // CRUX_BROWSER_NEW_TAB_NEW_TAB_SHOWS_OPTIONS_H_

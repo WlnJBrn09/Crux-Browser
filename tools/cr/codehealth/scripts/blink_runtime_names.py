@@ -6,12 +6,12 @@
 """Lists the `EnableFeatureFromString` names a range removed from Blink.
 
 Blink ignores a name it doesn't know, so a runtime feature upstream removes or
-renames leaves Brave's string doing nothing. When the range changes
+renames leaves Crux's string doing nothing. When the range changes
 `runtime_enabled_features.json5`, its `name:`s at both tags, read with
-ast-grep as JavaScript, are checked against the strings Brave's sources pass.
+ast-grep as JavaScript, are checked against the strings Crux's sources pass.
 A name missing at both tags predates the range, and is only counted.
 
-Exits with 1 when the range removed a name Brave passes.
+Exits with 1 when the range removed a name Crux passes.
 
     vpython3 tools/cr/codehealth/scripts/blink_runtime_names.py OLD..NEW
 """
@@ -48,7 +48,7 @@ rule:
 """
 
 # The name each `EnableFeatureFromString` call passes.
-_BRAVE_NAMES = """
+_CRUX_NAMES = """
 id: name
 language: cpp
 rule:
@@ -66,7 +66,7 @@ rule:
 
 @dataclass(frozen=True)
 class Use:
-    """A name Brave passes to `EnableFeatureFromString`, and where."""
+    """A name Crux passes to `EnableFeatureFromString`, and where."""
 
     name: str
     where: str
@@ -98,8 +98,8 @@ def json5_names(text: str) -> set[str]:
     return {m['text'] for m in _scan(_JSON5_NAMES, text=f'({text})')}
 
 
-def brave_uses(root: Path) -> list[Use]:
-    """The names Brave's sources under `root` pass to
+def crux_uses(root: Path) -> list[Use]:
+    """The names Crux's sources under `root` pass to
     `EnableFeatureFromString`."""
     paths = subprocess.run(
         ['git', '-C', str(root), 'grep', '-l', 'EnableFeatureFromString', '--']
@@ -110,7 +110,7 @@ def brave_uses(root: Path) -> list[Use]:
     ).stdout.splitlines()
     if not paths:
         return []
-    matches = _scan(_BRAVE_NAMES, paths=[str(root / p) for p in paths])
+    matches = _scan(_CRUX_NAMES, paths=[str(root / p) for p in paths])
     resolved = root.resolve()
     return sorted(
         (
@@ -169,7 +169,7 @@ def main() -> int:
         print(f'{JSON5} is unchanged in the range.')
         return 0
 
-    uses = brave_uses(Path(repository.brave.root))
+    uses = crux_uses(Path(repository.crux.root))
     old_names = json5_names(
         chromium.run_git('show', f'{old}:{JSON5}', no_trim=True)
     )

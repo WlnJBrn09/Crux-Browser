@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/serp_metrics/serp_classifier.h"
+#include "crux/components/serp_metrics/serp_classifier.h"
 
 #include <optional>
 
-#include "brave/components/search_engines/brave_prepopulated_engines.h"
-#include "brave/components/serp_metrics/serp_classifier_utils.h"
+#include "crux/components/search_engines/crux_prepopulated_engines.h"
+#include "crux/components/serp_metrics/serp_classifier_utils.h"
 #include "components/regional_capabilities/regional_capabilities_utils.h"
 #include "components/search_engines/search_engine_type.h"
 #include "components/search_engines/search_terms_data.h"
@@ -79,7 +79,7 @@ TEST(SerpClassifierTest, OnlyClassifyAllowedSearchEngines) {
   }
 
   for (const auto& [_, prepopulated_engine] :
-       TemplateURLPrepopulateData::kBraveEngines) {
+       TemplateURLPrepopulateData::kCruxEngines) {
     VerifySerpClassifierExpectation(*prepopulated_engine);
   }
 }
@@ -91,7 +91,7 @@ TEST(SerpClassifierTest, ClassifyStartpageSearchEngine) {
       GURL(R"(https://www.startpage.com/sp/search)")));
 }
 
-TEST(SerpClassifierTest, ClassifyAskBraveSearchAsBraveSearch) {
+TEST(SerpClassifierTest, ClassifyAskCruxSearchAsCruxSearch) {
   const std::optional<SearchEngineType> search_engine_type =
       MaybeClassifySearchEngine(
           GURL(R"(https://search.brave.com/ask?q=foobar)"));
@@ -99,22 +99,22 @@ TEST(SerpClassifierTest, ClassifyAskBraveSearchAsBraveSearch) {
   EXPECT_EQ(SEARCH_ENGINE_BRAVE, *search_engine_type);
 }
 
-TEST(SerpClassifierTest, DoNotClassifyAskBraveSearchWithoutSearchTerms) {
+TEST(SerpClassifierTest, DoNotClassifyAskCruxSearchWithoutSearchTerms) {
   EXPECT_FALSE(
       MaybeClassifySearchEngine(GURL(R"(https://search.brave.com/ask)")));
 }
 
-TEST(SerpClassifierTest, DoNotClassifyAskBraveSearchWithWrongHost) {
+TEST(SerpClassifierTest, DoNotClassifyAskCruxSearchWithWrongHost) {
   EXPECT_FALSE(MaybeClassifySearchEngine(GURL(R"(https://foo.com/ask?q=bar)")));
 }
 
-TEST(SerpClassifierTest, IsSameSearchQueryForAskBraveSearch) {
+TEST(SerpClassifierTest, IsSameSearchQueryForAskCruxSearch) {
   EXPECT_TRUE(IsSameSearchQuery(
       GURL(R"(https://search.brave.com/ask?q=foobar)"),
       GURL(R"(https://search.brave.com/ask?q=foobar&t=web)")));
 }
 
-TEST(SerpClassifierTest, IsNotSameSearchQueryForAskBraveSearch) {
+TEST(SerpClassifierTest, IsNotSameSearchQueryForAskCruxSearch) {
   EXPECT_FALSE(
       IsSameSearchQuery(GURL(R"(https://search.brave.com/ask?q=foo)"),
                         GURL(R"(https://search.brave.com/ask?q=bar)")));

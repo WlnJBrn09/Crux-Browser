@@ -9,8 +9,8 @@
 #include "build/build_config.h"
 #include "ui/resources/grit/ui_resources.h"
 
-// Defined in brave/browser/ui/webui/favicon_source.cc.
-bool BraveIsFavicon2AllowedOnOrigin(bool serve_untrusted,
+// Defined in crux/browser/ui/webui/favicon_source.cc.
+bool CruxIsFavicon2AllowedOnOrigin(bool serve_untrusted,
                                     const std::string& origin);
 
 // Only used where favicon_source.cc's own SendDefaultResponse() references
@@ -18,15 +18,15 @@ bool BraveIsFavicon2AllowedOnOrigin(bool serve_untrusted,
 #if !BUILDFLAG(IS_ANDROID) || BUILDFLAG(IS_DESKTOP_ANDROID)
 // ui_resources.grd ships the larger favicons only on some platforms.
 #if !defined(IDR_DEFAULT_FAVICON_32)
-constexpr int BRAVE_IDR_DEFAULT_FAVICON_32 = IDR_DEFAULT_FAVICON;
-constexpr int BRAVE_IDR_DEFAULT_FAVICON_64 = IDR_DEFAULT_FAVICON;
-constexpr int BRAVE_IDR_DEFAULT_FAVICON_DARK_32 = IDR_DEFAULT_FAVICON_DARK;
-constexpr int BRAVE_IDR_DEFAULT_FAVICON_DARK_64 = IDR_DEFAULT_FAVICON_DARK;
+constexpr int CRUX_IDR_DEFAULT_FAVICON_32 = IDR_DEFAULT_FAVICON;
+constexpr int CRUX_IDR_DEFAULT_FAVICON_64 = IDR_DEFAULT_FAVICON;
+constexpr int CRUX_IDR_DEFAULT_FAVICON_DARK_32 = IDR_DEFAULT_FAVICON_DARK;
+constexpr int CRUX_IDR_DEFAULT_FAVICON_DARK_64 = IDR_DEFAULT_FAVICON_DARK;
 #else
-constexpr int BRAVE_IDR_DEFAULT_FAVICON_32 = IDR_DEFAULT_FAVICON_32;
-constexpr int BRAVE_IDR_DEFAULT_FAVICON_64 = IDR_DEFAULT_FAVICON_64;
-constexpr int BRAVE_IDR_DEFAULT_FAVICON_DARK_32 = IDR_DEFAULT_FAVICON_DARK_32;
-constexpr int BRAVE_IDR_DEFAULT_FAVICON_DARK_64 = IDR_DEFAULT_FAVICON_DARK_64;
+constexpr int CRUX_IDR_DEFAULT_FAVICON_32 = IDR_DEFAULT_FAVICON_32;
+constexpr int CRUX_IDR_DEFAULT_FAVICON_64 = IDR_DEFAULT_FAVICON_64;
+constexpr int CRUX_IDR_DEFAULT_FAVICON_DARK_32 = IDR_DEFAULT_FAVICON_DARK_32;
+constexpr int CRUX_IDR_DEFAULT_FAVICON_DARK_64 = IDR_DEFAULT_FAVICON_DARK_64;
 #endif  // !defined(IDR_DEFAULT_FAVICON_32)
 #endif  // !BUILDFLAG(IS_ANDROID) || BUILDFLAG(IS_DESKTOP_ANDROID)
 

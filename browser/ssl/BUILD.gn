@@ -4,10 +4,10 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 source_set("chromium_impl") {
-  visibility = [ "//brave/browser:core" ]
+  visibility = [ "//crux/browser:core" ]
   sources = [ "https_upgrades_interceptor.cc" ]
   deps = [
     "//base",
-    "//brave/browser:browser_process",
+    "//crux/browser:browser_process",
   ]
 }

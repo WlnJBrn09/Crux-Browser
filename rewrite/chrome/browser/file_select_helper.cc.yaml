@@ -13,7 +13,7 @@ substitutions:
     preempt_function_impl:
       function_name: FileSelectHelper::NotifyListenerAndEnd
       code: |-
-        if (brave::MaybeStripImageMetadataForUpload(
+        if (crux::MaybeStripImageMetadataForUpload(
             web_contents_, image_metadata_processed_, list,
             base::BindOnce(&FileSelectHelper::NotifyListenerAndEnd, this))) {
           return;

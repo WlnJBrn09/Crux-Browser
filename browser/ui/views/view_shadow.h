@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_VIEW_SHADOW_H_
-#define BRAVE_BROWSER_UI_VIEWS_VIEW_SHADOW_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_VIEW_SHADOW_H_
+#define CRUX_BROWSER_UI_VIEWS_VIEW_SHADOW_H_
 
 #include "base/memory/raw_ptr.h"
 #include "base/memory/raw_ref.h"
@@ -85,4 +85,4 @@ class ViewShadow : public ui::LayerDelegate, public views::ViewObserver {
   gfx::Insets insets_;
 };
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_VIEW_SHADOW_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_VIEW_SHADOW_H_

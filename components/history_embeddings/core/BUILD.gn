@@ -8,7 +8,7 @@
 # Use of this source code is governed by a BSD-style license that can be
 # found in the LICENSE file.
 
-import("//brave/components/local_ai/buildflags/buildflags.gni")
+import("//crux/components/local_ai/buildflags/buildflags.gni")
 
 assert(enable_local_ai)
 
@@ -30,7 +30,7 @@ static_library("core") {
 
   deps = [
     "//base",
-    "//brave/components/history_embeddings/proto:history_embeddings_proto",
+    "//crux/components/history_embeddings/proto:history_embeddings_proto",
     "//components/history/core/browser",
     "//components/keyed_service/core",
     "//components/os_crypt/browser",
@@ -53,7 +53,7 @@ source_set("unit_tests") {
   deps = [
     ":core",
     "//base/test:test_support",
-    "//brave/components/history_embeddings/proto:history_embeddings_proto",
+    "//crux/components/history_embeddings/proto:history_embeddings_proto",
     "//components/history/core/browser",
     "//components/history/core/test",
     "//components/os_crypt/browser:test_support",
@@ -63,7 +63,7 @@ source_set("unit_tests") {
     "//services/passage_embeddings/public/mojom",
     "//testing/gtest",
   ]
-  data = [ "//brave/components/test/data/history_embeddings/" ]
+  data = [ "//crux/components/test/data/history_embeddings/" ]
 
   # TODO(https://github.com/brave/brave-browser/issues/61789):
   # Fix code that adds exit-time destructors and enable the diagnostic by

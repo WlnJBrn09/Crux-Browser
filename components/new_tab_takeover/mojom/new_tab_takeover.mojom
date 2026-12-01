@@ -7,14 +7,14 @@ module new_tab_takeover.mojom;
 
 import "ui/gfx/geometry/mojom/geometry.mojom";
 import "url/mojom/url.mojom";
-import "brave/components/ntp_background_images/browser/mojom/ntp_background_images.mojom";
-import "brave/components/brave_ads/core/mojom/brave_ads.mojom";
+import "crux/components/ntp_background_images/browser/mojom/ntp_background_images.mojom";
+import "crux/components/crux_ads/core/mojom/crux_ads.mojom";
 
 interface NewTabTakeoverPage {
   SetSafeArea(gfx.mojom.RectF safe_area);
 };
 
-// A Brave Search autocomplete suggestion. Only the fields consumed by the
+// A Crux Search autocomplete suggestion. Only the fields consumed by the
 // New Tab Takeover rich media postMessage protocol are included; this is
 // intentionally not the full upstream searchbox.mojom.AutocompleteMatch,
 // whose remaining fields only have meaning in the context of the omnibox
@@ -38,14 +38,14 @@ interface NewTabTakeover {
 
   GetCurrentWallpaper(string creative_instance_id) =>
       (url.mojom.Url? url,
-       brave_ads.mojom.NewTabPageAdMetricType metric_type,
+       crux_ads.mojom.NewTabPageAdMetricType metric_type,
        url.mojom.Url? target_url);
 
   NavigateToUrl(url.mojom.Url url);
 
   QueryAutocomplete(string input) => (array<AutocompleteMatch> matches);
 
-  // `success` is false if Brave Search is not present in the user's search
+  // `success` is false if Crux Search is not present in the user's search
   // engine choice list for their region.
-  SetDefaultSearchEngineAsBraveSearch() => (bool success);
+  SetDefaultSearchEngineAsCruxSearch() => (bool success);
 };

@@ -379,14 +379,14 @@
     <message name="IDS_SETTINGS_SIDE_PANEL_ALIGNMENT_GLIC" desc="Label for configuring Gemini side panel alignment.">
       Gemini
     </message>
-    <message name="IDS_SETTINGS_SIDE_PANEL_ALIGNMENT_CONTEXTUAL_TASKS_GOOGLE_SEARCH" desc="Label for configuring Brave Search side panel alignment.">
-      Brave Search
+    <message name="IDS_SETTINGS_SIDE_PANEL_ALIGNMENT_CONTEXTUAL_TASKS_GOOGLE_SEARCH" desc="Label for configuring Crux Search side panel alignment.">
+      Crux Search
     </message>
     <message name="IDS_SETTINGS_SIDE_PANEL_ALIGNMENT_CHROME_PANELS" desc="Label for the default Crux Panels alignment setting.">
       Crux Panels
     </message>
     <message name="IDS_SETTINGS_SIDE_PANEL_ALIGNMENT_A11Y_LABEL" is_accessibility_with_no_ui="true" desc="Accessible label for side panel alignment dropdown menus, combining the side panel item name and the side panel position category name for screen readers.">
-      <ph name="ITEM_NAME">$1<ex>Brave Search AI Mode</ex></ph> <ph name="CATEGORY_NAME">$2<ex>Side panel position</ex></ph>
+      <ph name="ITEM_NAME">$1<ex>Crux Search AI Mode</ex></ph> <ph name="CATEGORY_NAME">$2<ex>Side panel position</ex></ph>
     </message>
     <message name="IDS_SETTINGS_TAB_SEARCH_POSITION" desc="Title for the tab search section. Allows the user to toggle which side the side panel is displayed on.">
       Tab search position
@@ -1300,13 +1300,13 @@
         Let websites know the languages you speak. They'll show content in those languages, when possible.
       </message>
       <message name="IDS_SETTINGS_LANGUAGES_OFFER_TO_ENABLE_TRANSLATE" desc="The label of the check-box that enables the prompt to translate a page.">
-        Use Brave Translate
+        Use Crux Translate
       </message>
       <message name="IDS_SETTINGS_LANGUAGES_OFFER_TO_ENABLE_TRANSLATE_SUBLABEL" desc="The sublabel of the check-box that enables the prompt to translate a page.">
-        When on, Brave Translate will offer to translate sites into your preferred language. It can also automatically translate sites.
+        When on, Crux Translate will offer to translate sites into your preferred language. It can also automatically translate sites.
       </message>
       <message name="IDS_SETTINGS_LANGUAGES_OFFER_TO_ENABLE_TRANSLATE_SUBLABEL_WITH_PDF" desc="The sublabel of the check-box that enables the prompt to translate a page or PDF.">
-  When on, Brave Translate will offer to translate sites and PDFs into your preferred language. It can also automatically translate sites.
+  When on, Crux Translate will offer to translate sites and PDFs into your preferred language. It can also automatically translate sites.
 </message>
       <message name="IDS_SETTINGS_LANGUAGES_TRANSLATE_TARGET" desc="The label under a language's name in a list of enabled languages indicating that pages will be translated to this language.">
         This language is used when translating pages
@@ -1327,7 +1327,7 @@
         Remove <ph name="LANGUAGE_NAME">$1<ex>Swahili</ex></ph> from never offer translation languages
       </message>
       <message name="IDS_SETTINGS_TRANSLATE_PAGE_TITLE" desc="Name of the settings page which displays translate preferences.">
-        Brave Translate
+        Crux Translate
       </message>
       <message name="IDS_SETTINGS_TARGET_TRANSLATE_LABEL" desc="Label for the element to select the target language">
         Translate into this language
@@ -1870,7 +1870,7 @@
       Manage HTTPS/SSL certificates and settings
     </message>
 
-    <!-- Brave Root Store -->
+    <!-- Crux Root Store -->
     <message name="IDS_SETTINGS_MANAGE_DEVICE_CERTIFICATES" desc="Text for manage device certificates button in Privacy options">
       Manage device certificates
     </message>
@@ -3743,11 +3743,11 @@
       </message>
     </if>
 
-    <!-- Brave Search AI Mode and connected apps (AIM Workspace) -->
-    <message name="IDS_SETTINGS_GOOGLE_SEARCH_AI_MODE_WORKSPACE_LABEL" desc="Label of the setting row that opens connection settings for Brave Search AI Mode and Workspace connected apps.">
-      Brave Search AI Mode and connected apps
+    <!-- Crux Search AI Mode and connected apps (AIM Workspace) -->
+    <message name="IDS_SETTINGS_GOOGLE_SEARCH_AI_MODE_WORKSPACE_LABEL" desc="Label of the setting row that opens connection settings for Crux Search AI Mode and Workspace connected apps.">
+      Crux Search AI Mode and connected apps
     </message>
-    <message name="IDS_SETTINGS_GOOGLE_SEARCH_AI_MODE_WORKSPACE_SUBLABEL" desc="Sublabel of the setting row that opens connection settings for Brave Search AI Mode and Workspace connected apps. This sublabel explains that the user can manage the connection between search personalization services and their Crux Workspace apps (like Google Drive).">
+    <message name="IDS_SETTINGS_GOOGLE_SEARCH_AI_MODE_WORKSPACE_SUBLABEL" desc="Sublabel of the setting row that opens connection settings for Crux Search AI Mode and Workspace connected apps. This sublabel explains that the user can manage the connection between search personalization services and their Crux Workspace apps (like Google Drive).">
       Manage the connection between Search services and Crux Workspace apps, like Google Drive
     </message>
 

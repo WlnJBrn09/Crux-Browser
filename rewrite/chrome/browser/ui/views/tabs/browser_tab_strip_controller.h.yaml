@@ -5,17 +5,17 @@
 
 substitutions:
   - description: |-
-      Let the BraveBrowserTabStripController and tests reach private members.
+      Let the CruxBrowserTabStripController and tests reach private members.
     add_friend:
       class_name: BrowserTabStripController
       friend_type:
-        - class BraveBrowserTabStripController
-        - class BraveTabMenuBrowserTest
+        - class CruxBrowserTabStripController
+        - class CruxTabMenuBrowserTest
         - class VerticalTabStripStringBrowserTest
 
   - description: |
-      Add a hook so BraveBrowserTabStripController can create BraveTabMenuModel
-      without chrome depending on brave targets. It takes the same parameters
+      Add a hook so CruxBrowserTabStripController can create CruxTabMenuModel
+      without chrome depending on crux targets. It takes the same parameters
       as the TabMenuModel constructor.
     add_to_protected:
       class_name: BrowserTabStripController

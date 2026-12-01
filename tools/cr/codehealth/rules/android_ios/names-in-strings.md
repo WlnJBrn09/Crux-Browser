@@ -4,14 +4,14 @@ rubric: android_ios
 severity: regression
 ---
 
-**Rule.** Every name Brave hardcodes as a string in `BraveReflectionUtil` calls
+**Rule.** Every name Crux hardcodes as a string in `CruxReflectionUtil` calls
 and `BytecodeTest` assertions still names a member upstream declares at the new
 tag, with the same parameter list.
 
 **Why.** No compiler checks these names, and none fails loudly:
-`BraveReflectionUtil` returns null in release builds, and `BytecodeTest` is an
+`CruxReflectionUtil` returns null in release builds, and `BytecodeTest` is an
 on-device test a Linux build never runs. A rename or a new overload silently
-switches the Brave behaviour off.
+switches the Crux behaviour off.
 
 **How to check.** The candidate list is the output of
 `tools/cr/codehealth/scripts/java_names.py` for the range. File an item per
@@ -25,7 +25,7 @@ counted. Bytecode adapter targets aren't covered yet
 ## Examples
 
 - M157, 8093.0: `TabCollectionTabModelImpl.isTabModelRestored()` was renamed,
-  which turned Brave's tab auto-grouping off in release builds.
+  which turned Crux's tab auto-grouping off in release builds.
 - M158: `SingleWebsiteSettings.setupContentSettingsPreference` gained a
   `PermissionSetting`, emptying two per-site rows; the tool reports it as "arity
   differs" at 157.

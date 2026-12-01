@@ -1,21 +1,21 @@
 diff --git a/chrome/app/chrome_main_delegate.h b/chrome/app/chrome_main_delegate.h
-index 5fc1e70bb354e7cdf871c7f32f6fde51c80d57c7..6845431a093a9b9026b9ca89dd1e80770969573e 100644
+index 5fc1e70bb354e7cdf871c7f32f6fde51c80d57c7..adbadcbc32c4ba2815f0fb487e5dc647aabc95d1 100644
 --- a/chrome/app/chrome_main_delegate.h
 +++ b/chrome/app/chrome_main_delegate.h
-@@ -12,6 +12,7 @@
- 
- #include "base/containers/span.h"
- #include "base/time/time.h"
-+#include "brave/common/brave_content_client.h"
- #include "build/build_config.h"
- #include "chrome/app/startup_timestamps.h"
+@@ -17,6 +17,7 @@
  #include "chrome/common/chrome_content_client.h"
+ #include "components/memory_system/memory_system.h"
+ #include "content/public/app/content_main_delegate.h"
++#include "crux/common/crux_content_client.h"
+ 
+ namespace base {
+ class CommandLine;
 @@ -114,7 +115,7 @@ class ChromeMainDelegate : public content::ContentMainDelegate {
  #endif  // !defined(BUILDING_CHROME_RENDERER)
    std::unique_ptr<tracing::TracingSamplerProfiler> tracing_sampler_profiler_;
  
 -  ChromeContentClient chrome_content_client_;
-+  BraveContentClient chrome_content_client_;
++  CruxContentClient chrome_content_client_;
  
    memory_system::MemorySystem memory_system_;
  

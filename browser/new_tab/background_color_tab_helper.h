@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_NEW_TAB_BACKGROUND_COLOR_TAB_HELPER_H_
-#define BRAVE_BROWSER_NEW_TAB_BACKGROUND_COLOR_TAB_HELPER_H_
+#ifndef CRUX_BROWSER_NEW_TAB_BACKGROUND_COLOR_TAB_HELPER_H_
+#define CRUX_BROWSER_NEW_TAB_BACKGROUND_COLOR_TAB_HELPER_H_
 
 #include "chrome/browser/ui/tabs/contents_observing_tab_feature.h"
 
@@ -27,4 +27,4 @@ class BackgroundColorTabHelper : public tabs::ContentsObservingTabFeature {
   void RenderFrameCreated(content::RenderFrameHost* render_frame_host) override;
 };
 
-#endif  // BRAVE_BROWSER_NEW_TAB_BACKGROUND_COLOR_TAB_HELPER_H_
+#endif  // CRUX_BROWSER_NEW_TAB_BACKGROUND_COLOR_TAB_HELPER_H_

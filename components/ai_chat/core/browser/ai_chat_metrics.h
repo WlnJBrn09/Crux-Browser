@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_METRICS_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_METRICS_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_METRICS_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_METRICS_H_
 
 #include <memory>
 #include <optional>
@@ -16,12 +16,12 @@
 #include "base/memory/weak_ptr.h"
 #include "base/timer/timer.h"
 #include "base/timer/wall_clock_timer.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_tab_focus_metrics.h"
-#include "brave/components/ai_chat/core/browser/skills_metrics.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/time_period_storage/time_period_storage.h"
-#include "brave/components/time_period_storage/weekly_storage.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_tab_focus_metrics.h"
+#include "crux/components/ai_chat/core/browser/skills_metrics.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/time_period_storage/time_period_storage.h"
+#include "crux/components/time_period_storage/weekly_storage.h"
 #include "build/build_config.h"
 #include "mojo/public/cpp/bindings/receiver_set.h"
 
@@ -30,66 +30,66 @@ class PrefService;
 
 namespace ai_chat {
 
-inline constexpr char kChatCountHistogramName[] = "Brave.AIChat.ChatCount";
+inline constexpr char kChatCountHistogramName[] = "Crux.AIChat.ChatCount";
 inline constexpr char kAvgPromptCountHistogramName[] =
-    "Brave.AIChat.AvgPromptCount";
-inline constexpr char kEnabledHistogramName[] = "Brave.AIChat.Enabled.2";
-inline constexpr char kUsageDailyHistogramName[] = "Brave.AIChat.UsageDaily.2";
+    "Crux.AIChat.AvgPromptCount";
+inline constexpr char kEnabledHistogramName[] = "Crux.AIChat.Enabled.2";
+inline constexpr char kUsageDailyHistogramName[] = "Crux.AIChat.UsageDaily.2";
 inline constexpr char kUsageMonthlyHistogramName[] =
-    "Brave.AIChat.UsageMonthly";
-inline constexpr char kUsageWeeklyHistogramName[] = "Brave.AIChat.UsageWeekly";
+    "Crux.AIChat.UsageMonthly";
+inline constexpr char kUsageWeeklyHistogramName[] = "Crux.AIChat.UsageWeekly";
 inline constexpr char kOmniboxWeekCompareHistogramName[] =
-    "Brave.AIChat.OmniboxWeekCompare";
+    "Crux.AIChat.OmniboxWeekCompare";
 inline constexpr char kOmniboxOpensHistogramName[] =
-    "Brave.AIChat.OmniboxOpens";
+    "Crux.AIChat.OmniboxOpens";
 inline constexpr char kAcquisitionSourceHistogramName[] =
-    "Brave.AIChat.AcquisitionSource";
+    "Crux.AIChat.AcquisitionSource";
 inline constexpr char kNewUserReturningHistogramName[] =
-    "Brave.AIChat.NewUserReturning";
+    "Crux.AIChat.NewUserReturning";
 inline constexpr char kLastUsageTimeHistogramName[] =
-    "Brave.AIChat.LastUsageTime";
+    "Crux.AIChat.LastUsageTime";
 inline constexpr char kContextMenuLastUsageTimeHistogramName[] =
-    "Brave.AIChat.ContextMenu.LastUsageTime";
+    "Crux.AIChat.ContextMenu.LastUsageTime";
 inline constexpr char kMostUsedContextMenuActionHistogramName[] =
-    "Brave.AIChat.ContextMenu.MostUsedAction";
+    "Crux.AIChat.ContextMenu.MostUsedAction";
 inline constexpr char kContextMenuFreeUsageCountHistogramName[] =
-    "Brave.AIChat.ContextMenu.FreeUsages";
+    "Crux.AIChat.ContextMenu.FreeUsages";
 inline constexpr char kContextMenuPremiumUsageCountHistogramName[] =
-    "Brave.AIChat.ContextMenu.PremiumUsages";
+    "Crux.AIChat.ContextMenu.PremiumUsages";
 inline constexpr char kEnabledSidebarEnabledAHistogramName[] =
-    "Brave.AIChat.Enabled.SidebarEnabledA";
+    "Crux.AIChat.Enabled.SidebarEnabledA";
 inline constexpr char kEnabledSidebarEnabledBHistogramName[] =
-    "Brave.AIChat.Enabled.SidebarEnabledB";
+    "Crux.AIChat.Enabled.SidebarEnabledB";
 inline constexpr char kUsageDailySidebarEnabledAHistogramName[] =
-    "Brave.AIChat.UsageDaily.SidebarEnabledA";
+    "Crux.AIChat.UsageDaily.SidebarEnabledA";
 inline constexpr char kUsageDailySidebarEnabledBHistogramName[] =
-    "Brave.AIChat.UsageDaily.SidebarEnabledB";
+    "Crux.AIChat.UsageDaily.SidebarEnabledB";
 inline constexpr char kUsageWeeklySidebarEnabledAHistogramName[] =
-    "Brave.AIChat.UsageWeekly.SidebarEnabledA";
+    "Crux.AIChat.UsageWeekly.SidebarEnabledA";
 inline constexpr char kUsageWeeklySidebarEnabledBHistogramName[] =
-    "Brave.AIChat.UsageWeekly.SidebarEnabledB";
+    "Crux.AIChat.UsageWeekly.SidebarEnabledB";
 inline constexpr char kChatCountNebulaHistogramName[] =
-    "Brave.AIChat.ChatCount.Nebula";
+    "Crux.AIChat.ChatCount.Nebula";
 inline constexpr char kMostUsedEntryPointHistogramName[] =
-    "Brave.AIChat.MostUsedEntryPoint";
+    "Crux.AIChat.MostUsedEntryPoint";
 inline constexpr char kFirstChatPromptsHistogramName[] =
-    "Brave.AIChat.FirstChatPrompts";
+    "Crux.AIChat.FirstChatPrompts";
 inline constexpr char kChatHistoryUsageHistogramName[] =
-    "Brave.AIChat.ChatHistoryUsage";
+    "Crux.AIChat.ChatHistoryUsage";
 inline constexpr char kMaxChatDurationHistogramName[] =
-    "Brave.AIChat.MaxChatDuration";
+    "Crux.AIChat.MaxChatDuration";
 inline constexpr char kMostUsedContextSourceHistogramName[] =
-    "Brave.AIChat.MostUsedContextSource";
+    "Crux.AIChat.MostUsedContextSource";
 inline constexpr char kUsedConversationStarterHistogramName[] =
-    "Brave.AIChat.UsedConversationStarter";
+    "Crux.AIChat.UsedConversationStarter";
 inline constexpr char kFullPageSwitchesHistogramName[] =
-    "Brave.AIChat.FullPageSwitches";
+    "Crux.AIChat.FullPageSwitches";
 inline constexpr char kRateLimitStopsHistogramName[] =
-    "Brave.AIChat.RateLimitStops";
+    "Crux.AIChat.RateLimitStops";
 inline constexpr char kContextLimitsHistogramName[] =
-    "Brave.AIChat.ContextLimits";
+    "Crux.AIChat.ContextLimits";
 inline constexpr char kConversationCountHistogramName[] =
-    "Brave.AIChat.ConversationCount";
+    "Crux.AIChat.ConversationCount";
 
 enum class EntryPoint {
   kOmniboxItem = 0,
@@ -98,7 +98,7 @@ enum class EntryPoint {
   kToolbarButton = 3,
   kMenuItem = 4,
   kOmniboxCommand = 5,
-  kBraveSearch = 6,
+  kCruxSearch = 6,
   kNTPWidget = 7,
   kMaxValue = kNTPWidget
 };
@@ -267,4 +267,4 @@ class AIChatMetrics : public mojom::Metrics,
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_METRICS_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_METRICS_H_

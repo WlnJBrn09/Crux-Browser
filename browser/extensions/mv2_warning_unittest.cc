@@ -9,7 +9,7 @@
 #include "base/memory/scoped_refptr.h"
 #include "base/path_service.h"
 #include "base/values.h"
-#include "brave/browser/brave_browser_main_extra_parts.h"
+#include "crux/browser/crux_browser_main_extra_parts.h"
 #include "chrome/browser/extensions/extension_service_test_with_install.h"
 #include "extensions/browser/extension_registry.h"
 #include "extensions/common/extension.h"
@@ -23,7 +23,7 @@ class Mv2WarningUnitTest : public testing::Test {
 };
 
 TEST(Mv2WarningTest, ExtensionManifestVersions) {
-  auto main_extra_parts = BraveBrowserMainExtraParts();
+  auto main_extra_parts = CruxBrowserMainExtraParts();
   main_extra_parts.PreProfileInit();
 
   auto get_manifest = [](std::optional<int> manifest_version) {

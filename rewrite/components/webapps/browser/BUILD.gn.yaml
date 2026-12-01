@@ -4,9 +4,9 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave webapps deps.
+  - description: Add the Crux webapps deps.
     add_literal_to_list:
       target: browser
       list_name: deps
-      literal: brave_components_webapps_browser_deps
-      import: //brave/components/webapps/browser/sources.gni
+      literal: crux_components_webapps_browser_deps
+      import: //crux/components/webapps/browser/sources.gni

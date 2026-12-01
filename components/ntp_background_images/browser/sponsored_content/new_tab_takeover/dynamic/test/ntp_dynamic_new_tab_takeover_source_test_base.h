@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SPONSORED_CONTENT_NEW_TAB_TAKEOVER_DYNAMIC_TEST_NTP_DYNAMIC_NEW_TAB_TAKEOVER_SOURCE_TEST_BASE_H_
-#define BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SPONSORED_CONTENT_NEW_TAB_TAKEOVER_DYNAMIC_TEST_NTP_DYNAMIC_NEW_TAB_TAKEOVER_SOURCE_TEST_BASE_H_
+#ifndef CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SPONSORED_CONTENT_NEW_TAB_TAKEOVER_DYNAMIC_TEST_NTP_DYNAMIC_NEW_TAB_TAKEOVER_SOURCE_TEST_BASE_H_
+#define CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SPONSORED_CONTENT_NEW_TAB_TAKEOVER_DYNAMIC_TEST_NTP_DYNAMIC_NEW_TAB_TAKEOVER_SOURCE_TEST_BASE_H_
 
 #include <memory>
 
 #include "base/test/scoped_command_line.h"
-#include "brave/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/dynamic/ntp_dynamic_new_tab_takeover_source.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/dynamic/ntp_dynamic_new_tab_takeover_source.h"
 #include "components/prefs/testing_pref_service.h"
 #include "content/public/test/browser_task_environment.h"
 #include "testing/gtest/include/gtest/gtest.h"
@@ -60,4 +60,4 @@ class NTPDynamicNewTabTakeoverSourceTestBase : public testing::Test {
 
 }  // namespace ntp_background_images
 
-#endif  // BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SPONSORED_CONTENT_NEW_TAB_TAKEOVER_DYNAMIC_TEST_NTP_DYNAMIC_NEW_TAB_TAKEOVER_SOURCE_TEST_BASE_H_
+#endif  // CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_SPONSORED_CONTENT_NEW_TAB_TAKEOVER_DYNAMIC_TEST_NTP_DYNAMIC_NEW_TAB_TAKEOVER_SOURCE_TEST_BASE_H_

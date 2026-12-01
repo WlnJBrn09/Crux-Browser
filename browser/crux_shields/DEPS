@@ -1,0 +1,12 @@
+include_rules = [
+  "+crux/components/crux_shields/core/browser",
+  "+crux/components/ephemeral_storage",
+  "+crux/components/crux_shields/core/test",
+  "+services/network/host_resolver.h",
+]
+
+specific_include_rules = {
+  "crux_timestamp_rounding_browsertest\\.cc": [
+    "!content/public/renderer/render_frame.h",
+  ],
+}

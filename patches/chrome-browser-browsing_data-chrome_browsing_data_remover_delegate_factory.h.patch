@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/browsing_data/chrome_browsing_data_remover_delegate_factory.h b/chrome/browser/browsing_data/chrome_browsing_data_remover_delegate_factory.h
-index 74819905270c55c2e61a034766b86d9b74d44063..62e749cb0c5a40f5accd1fed9dc851f7ad9c0c0f 100644
+index 74819905270c55c2e61a034766b86d9b74d44063..bf2e592fa185f3e88432a13c0720e0ed809d3f6f 100644
 --- a/chrome/browser/browsing_data/chrome_browsing_data_remover_delegate_factory.h
 +++ b/chrome/browser/browsing_data/chrome_browsing_data_remover_delegate_factory.h
 @@ -12,7 +12,7 @@ template <typename T>
@@ -7,7 +7,7 @@ index 74819905270c55c2e61a034766b86d9b74d44063..62e749cb0c5a40f5accd1fed9dc851f7
  }
  
 -class ChromeBrowsingDataRemoverDelegate;
-+class BraveBrowsingDataRemoverDelegate;
++class CruxBrowsingDataRemoverDelegate;
  class Profile;
  
  class ChromeBrowsingDataRemoverDelegateFactory
@@ -16,7 +16,7 @@ index 74819905270c55c2e61a034766b86d9b74d44063..62e749cb0c5a40f5accd1fed9dc851f7
  
    // Returns the ChromeBrowsingDataRemoverDelegate associated with |profile|.
 -  static ChromeBrowsingDataRemoverDelegate* GetForProfile(Profile* profile);
-+  static BraveBrowsingDataRemoverDelegate* GetForProfile(Profile* profile);
++  static CruxBrowsingDataRemoverDelegate* GetForProfile(Profile* profile);
  
    ChromeBrowsingDataRemoverDelegateFactory(
        const ChromeBrowsingDataRemoverDelegateFactory&) = delete;

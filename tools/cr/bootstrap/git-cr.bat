@@ -4,7 +4,7 @@
 :: License, v. 2.0. If a copy of the MPL was not distributed with this file,
 :: You can obtain one at https://mozilla.org/MPL/2.0/.
 ::
-:: Dispatches to tools/cr/alias/cmd.py for the brave-core checkout the current
+:: Dispatches to tools/cr/alias/cmd.py for the crux-core checkout the current
 :: directory is in. See launcher.py for the resolution logic.
 ::
 :: Named `git-cr` so that git resolves `git cr` to this shim via %PATH%, making

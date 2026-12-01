@@ -3,12 +3,12 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/psst/psst_ui_desktop_presenter.h"
+#include "crux/browser/psst/psst_ui_desktop_presenter.h"
 
 #include "base/functional/callback_helpers.h"
-#include "brave/browser/psst/psst_infobar_delegate.h"
-#include "brave/browser/ui/views/page_action/psst_action_controller.h"
-#include "brave/components/psst/core/common/constants.h"
+#include "crux/browser/psst/psst_infobar_delegate.h"
+#include "crux/browser/ui/views/page_action/psst_action_controller.h"
+#include "crux/components/psst/core/common/constants.h"
 #include "chrome/browser/ui/tabs/public/tab_features.h"
 #include "chrome/browser/ui/webui/constrained_web_dialog_ui.h"
 #include "components/infobars/content/content_infobar_manager.h"
@@ -87,7 +87,7 @@ PsstUiDesktopPresenter::PsstUiDesktopDelegate::GetDelegateFromWebContents(
 PsstUiDesktopPresenter::PsstUiDesktopDelegate::PsstUiDesktopDelegate(
     base::WeakPtr<content::WebContents> initiator_web_contents)
     : initiator_web_contents_(std::move(initiator_web_contents)) {
-  set_dialog_content_url(GURL(psst::kBraveUIPsstURL));
+  set_dialog_content_url(GURL(psst::kCruxUIPsstURL));
   set_show_dialog_title(false);
   set_can_close(true);
 }
@@ -190,7 +190,7 @@ void PsstUiDesktopPresenter::HideInfoBar() {
 
   const auto it =
       std::ranges::find(infobar_manager->infobars(),
-                        infobars::InfoBarDelegate::BRAVE_PSST_INFOBAR_DELEGATE,
+                        infobars::InfoBarDelegate::CRUX_PSST_INFOBAR_DELEGATE,
                         &infobars::InfoBar::GetIdentifier);
   if (it == infobar_manager->infobars().cend()) {
     return;

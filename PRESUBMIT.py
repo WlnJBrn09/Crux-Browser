@@ -9,11 +9,11 @@ import os
 import re
 import sys
 
-import brave_chromium_utils
+import crux_chromium_utils
 import chromium_presubmit_overrides
 import override_utils
 
-with brave_chromium_utils.sys_path('//third_party/node'):
+with crux_chromium_utils.sys_path('//third_party/node'):
     import node
 
 PRESUBMIT_VERSION = '2.0.0'
@@ -48,8 +48,8 @@ def CheckLeoVariables(input_api, output_api):
 
     try:
         parts = [
-            brave_chromium_utils.wspath(
-                '//brave/node_modules/@brave/nala/src/scripts/audit-tokens.js'
+            crux_chromium_utils.wspath(
+                '//crux/node_modules/@brave/nala/src/scripts/audit-tokens.js'
             ),
             '--ignore',
             '.storybook-out',
@@ -151,12 +151,12 @@ def CheckTypeScriptSuppressionsHaveReasons(input_api, output_api):
 
 
 # Check and fix formatting issues (supports --fix).
-def CheckPatchFormattedBrave(input_api, output_api):
+def CheckPatchFormattedCrux(input_api, output_api):
     cmd = [
-        brave_chromium_utils.wspath('//brave/build/commands/scripts/format.ts'),
+        crux_chromium_utils.wspath('//crux/build/commands/scripts/format.ts'),
         '--presubmit',
     ]
-    if input_api.PRESUBMIT_ALL_BRAVE:
+    if input_api.PRESUBMIT_ALL_CRUX:
         cmd.append('--all-files')
     if input_api.change.UpstreamBranch():
         cmd.extend(['--base', input_api.change.UpstreamBranch()])
@@ -176,10 +176,10 @@ def CheckPatchFormattedBrave(input_api, output_api):
 
 # Check and fix ESLint issues (supports --fix).
 def CheckESLint(input_api, output_api):
-    if input_api.PRESUBMIT_ALL_BRAVE:
+    if input_api.PRESUBMIT_ALL_CRUX:
         cmd = [
-            brave_chromium_utils.wspath(
-                '//brave/node_modules/eslint/bin/eslint.js'
+            crux_chromium_utils.wspath(
+                '//crux/node_modules/eslint/bin/eslint.js'
             ),
             '--quiet',
             '.',
@@ -215,7 +215,7 @@ def CheckESLint(input_api, output_api):
         file_filter=file_filter, include_deletes=False
     )
 
-    with brave_chromium_utils.sys_path('//tools'):
+    with crux_chromium_utils.sys_path('//tools'):
         from web_dev_style import js_checker
 
         return js_checker.JSChecker(input_api, output_api).RunEsLintChecks(
@@ -224,7 +224,7 @@ def CheckESLint(input_api, output_api):
 
 
 def CheckWebDevStyle(input_api, output_api):
-    with brave_chromium_utils.sys_path('//tools'):
+    with crux_chromium_utils.sys_path('//tools'):
         from web_dev_style import presubmit_support, js_checker
 
         # Disable RunEsLintChecks, it's run separately in CheckESLint.
@@ -275,11 +275,11 @@ def CheckPylint(input_api, output_api):
 
 
 def CheckLicense(input_api, output_api):
-    """Verifies the Brave license header."""
+    """Verifies the Crux license header."""
 
     files_to_check = input_api.DEFAULT_FILES_TO_CHECK + (r'.+\.gni?$',)
     files_to_skip = input_api.DEFAULT_FILES_TO_SKIP + (
-        r"ios/browser/api/brave_rewards/legacy_database/core_data_models/",
+        r"ios/browser/api/crux_rewards/legacy_database/core_data_models/",
         r'win_build_output/',
     )
 
@@ -445,16 +445,16 @@ def CheckNewThemeFilesForUpstreamOverride(input_api, output_api):
     for f in new_sources:
         if is_channelized_path(f, input_api):
             continue  # Skip checking upstream for channelized files
-        # /brave/ and /brave_origin/ directories override /chromium/.
-        # If there's a matching file in the /brave/ directory, it's a known
-        # Brave-specific asset that predates this presubmit check.
-        if '/brave_origin/' in f:
-            brave_file = f.replace('/brave_origin/', '/brave/', 1)
-            if os.path.exists(brave_file):
+        # /crux/ and /crux_origin/ directories override /chromium/.
+        # If there's a matching file in the /crux/ directory, it's a known
+        # Crux-specific asset that predates this presubmit check.
+        if '/crux_origin/' in f:
+            crux_file = f.replace('/crux_origin/', '/crux/', 1)
+            if os.path.exists(crux_file):
                 continue
-            upstream_file = f.replace('/brave_origin/', '/chromium/', 1)
-        elif '/brave/' in f:
-            upstream_file = f.replace('/brave/', '/chromium/', 1)
+            upstream_file = f.replace('/crux_origin/', '/chromium/', 1)
+        elif '/crux/' in f:
+            upstream_file = f.replace('/crux/', '/chromium/', 1)
 
         if 'build/chromium/resources/' in f:
             upstream_file = f.replace('build/chromium/resources/', '//', 1)
@@ -463,7 +463,7 @@ def CheckNewThemeFilesForUpstreamOverride(input_api, output_api):
         else:
             upstream_file = f
 
-        path = brave_chromium_utils.wspath(upstream_file)
+        path = crux_chromium_utils.wspath(upstream_file)
         if not os.path.exists(path):
             problems.append(upstream_file)
 
@@ -492,7 +492,7 @@ def CheckNalaIconOverridesExistUpstream(input_api, output_api):
     patch, so it never conflicts during a roll. This check runs unconditionally
     so such removals surface as a presubmit failure.
     """
-    icons_gni = brave_chromium_utils.wspath('//brave/android/nala/icons.gni')
+    icons_gni = crux_chromium_utils.wspath('//crux/android/nala/icons.gni')
     if not os.path.exists(icons_gni):
         return []
 
@@ -513,7 +513,7 @@ def CheckNalaIconOverridesExistUpstream(input_api, output_api):
     pathspecs = ['*/%s.*' % stem for stem in stems]
     try:
         tracked = input_api.subprocess.check_output(
-            ['git', '-C', brave_chromium_utils.get_src_dir(), 'ls-files', '--']
+            ['git', '-C', crux_chromium_utils.get_src_dir(), 'ls-files', '--']
             + pathspecs,
             encoding='utf-8',
         )
@@ -553,7 +553,7 @@ def CheckNalaRasterOverridesMatchUpstream(input_api, output_api):
 
     nala_icon_raster_overrides in android/nala/icons.gni generate density PNGs
     from a Nala vector to override upstream Chromium icons that ship as
-    density-qualified PNGs (see //brave/build/android/nala_vd_rasterizer). Each
+    density-qualified PNGs (see //crux/build/android/nala_vd_rasterizer). Each
     entry hard-codes that the upstream icon is PNG-only and which density
     buckets it defines. A Chromium roll can silently invalidate either: convert
     the icon to a vector, or add a density bucket the override does not cover
@@ -561,7 +561,7 @@ def CheckNalaRasterOverridesMatchUpstream(input_api, output_api):
     roll because the overlay isn't a patch. This check runs unconditionally so
     such drift fails presubmit instead of shipping a stale or missing icon.
     """
-    icons_gni = brave_chromium_utils.wspath('//brave/android/nala/icons.gni')
+    icons_gni = crux_chromium_utils.wspath('//crux/android/nala/icons.gni')
     if not os.path.exists(icons_gni):
         return []
     with open(icons_gni, encoding='utf-8') as f:
@@ -592,7 +592,7 @@ def CheckNalaRasterOverridesMatchUpstream(input_api, output_api):
     if not overrides:
         return []
 
-    src_dir = brave_chromium_utils.get_src_dir()
+    src_dir = crux_chromium_utils.get_src_dir()
     pathspecs = ['*/%s.*' % o['dest'] for o in overrides]
     try:
         tracked = input_api.subprocess.check_output(
@@ -821,7 +821,7 @@ def CheckNoCommittedSecretsFiles(input_api, output_api):
     ]
 
 
-# DON'T ADD NEW BRAVE CHECKS AFTER THIS LINE.
+# DON'T ADD NEW CRUX CHECKS AFTER THIS LINE.
 #
 # This call inlines Chromium checks into current scope from src/PRESUBMIT.py. We
 # do this to have the right order of checks, so all `--fix`-aware checks are
@@ -834,7 +834,7 @@ chromium_presubmit_overrides.inline_presubmit(
 
 _BANNED_JAVA_FUNCTIONS += (
     BanRule(
-        r'/(BraveLeoPrefUtils|Utils)\.getProfile\(\)',
+        r'/(CruxLeoPrefUtils|Utils)\.getProfile\(\)',
         (
             'Prefer passing in the Profile reference instead of relying on the '
             'static getProfile() call. Only top level entry points '
@@ -848,7 +848,7 @@ _BANNED_JAVA_FUNCTIONS += (
         excluded_paths=(r'.*Test[A-Z]?.*\.java',),
     ),
     BanRule(
-        r'/BraveProfileUtils(\.|::)onRegularProfileAvailable\b',
+        r'/CruxProfileUtils(\.|::)onRegularProfileAvailable\b',
         (
             'This resolves the single regular profile and will break when '
             'Chromium turns on multi-profile for Android '
@@ -861,9 +861,9 @@ _BANNED_JAVA_FUNCTIONS += (
         excluded_paths=(
             r'.*Test[A-Z]?.*\.java',
             r'android/java/org/chromium/chrome/browser/'
-            r'BraveApplicationImplBase\.java',
+            r'CruxApplicationImplBase\.java',
             r'android/java/org/chromium/chrome/browser/referrer/'
-            r'BraveReferrer\.java',
+            r'CruxReferrer\.java',
         ),
     ),
 )
@@ -936,7 +936,7 @@ _BANNED_CPP_FUNCTIONS += (
 )
 
 
-# Extend BanRule exclude lists with Brave-specific paths.
+# Extend BanRule exclude lists with Crux-specific paths.
 def ApplyBanRuleExcludes():
     # Collect all _BANNED_* variables declared in //PRESUBMIT.py.
     ban_rule_lists = [
@@ -1003,16 +1003,16 @@ ValidatePerCheckFilesToSkip()
 
 @chromium_presubmit_overrides.override_check(globals())
 def CheckForIncludeGuards(original_check, input_api, output_api, **kwargs):
-    # Add 'brave/' prefix for header guard checks to properly validate guards.
+    # Add 'crux/' prefix for header guard checks to properly validate guards.
     def AffectedSourceFiles(self, original_method, source_file):
 
-        def PrependBrave(affected_file):
+        def PrependCrux(affected_file):
             affected_file = copy.copy(affected_file)
-            affected_file._path = f'brave/{affected_file._path}'
+            affected_file._path = f'crux/{affected_file._path}'
             return affected_file
 
         return [
-            PrependBrave(f)
+            PrependCrux(f)
             for f in filter(self.FilterSourceFile, original_method(source_file))
         ]
 
@@ -1052,7 +1052,7 @@ def _ChangeHasReviewerFromOwnersFile(*_):
 @chromium_presubmit_overrides.override_check(globals())
 def CheckJavaStyle(_original_check, input_api, output_api):
     """Copy of upstream's CheckJavaStyle. The only difference - it uses
-    brave/tools/android/checkstyle/brave-style-5.0.xml style file where all
+    crux/tools/android/checkstyle/crux-style-5.0.xml style file where all
     errors are replaced with warnings except UnusedImports.
     When all style error will be fixed, this function should be removed and
     the original function from upstream must be used again"""
@@ -1083,7 +1083,7 @@ def CheckJavaStyle(_original_check, input_api, output_api):
     if not os.path.isfile(jdk_java):
         return []
 
-    with brave_chromium_utils.sys_path('//tools/android/checkstyle'):
+    with crux_chromium_utils.sys_path('//tools/android/checkstyle'):
         import checkstyle
 
     files_to_skip = input_api.DEFAULT_FILES_TO_SKIP
@@ -1099,14 +1099,14 @@ def CheckJavaStyle(_original_check, input_api, output_api):
     if not java_files:
         return []
 
-    local_path = os.path.join(input_api.PresubmitLocalPath(), 'brave')
+    local_path = os.path.join(input_api.PresubmitLocalPath(), 'crux')
     style_file = os.path.join(
         input_api.PresubmitLocalPath(),
-        'brave',
+        'crux',
         'tools',
         'android',
         'checkstyle',
-        'brave-style-5.0.xml',
+        'crux-style-5.0.xml',
     )
     violations = checkstyle.run_checkstyle(local_path, style_file, java_files)  # pylint: disable=no-member
     warnings = ['  ' + str(v) for v in violations if v.is_warning()]
@@ -1140,12 +1140,12 @@ def CheckTodoBugReferences(_original_check, input_api, output_api):
         )
 
     # Check for bug link in TODO comments. A valid reference is either a full
-    # brave-browser issue URL or a brave.dev short link (brave.dev/bug/<id> or
+    # crux-browser issue URL or a brave.dev short link (brave.dev/bug/<id> or
     # brave.dev/b/<id>).
     pattern = input_api.re.compile(r'.*\bTODO\((.+)\).*')
     bug_ref_pattern = input_api.re.compile(
         r'(?:https://)?github\.com/brave/brave-browser/issues/'
-        r'|(?:https://)?brave\.dev/(?:bug|b)/\d+'
+        r'|(?:https://)?crux\.dev/(?:bug|b)/\d+'
     )
     problems = []
     for f in input_api.AffectedSourceFiles(_FilterFile):
@@ -1157,7 +1157,7 @@ def CheckTodoBugReferences(_original_check, input_api, output_api):
     if problems:
         return [
             output_api.PresubmitPromptWarning(
-                'TODO comments must be accompanied with a valid brave-browser '
+                'TODO comments must be accompanied with a valid crux-browser '
                 'issue, e.g. https://github.com/brave/brave-browser/issues/123,'
                 ' brave.dev/bug/123 or brave.dev/b/123.',
                 problems,
@@ -1169,7 +1169,7 @@ def CheckTodoBugReferences(_original_check, input_api, output_api):
 @chromium_presubmit_overrides.override_check(globals())
 def CheckRuff(_original_check, input_api, output_api):
     # Upstream skips Chromium directories that run Ruff in their own PRESUBMIT,
-    # which here would skip Brave's chrome/, components/, tools/, etc.
+    # which here would skip Crux's chrome/, components/, tools/, etc.
     return input_api.canned_checks.RunRuff(input_api, output_api)
 
 

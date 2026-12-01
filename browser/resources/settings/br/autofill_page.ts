@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import { injectStyle } from '//resources/brave/lit_overriding.js'
+import { injectStyle } from '//resources/crux/lit_overriding.js'
 import { css } from '//resources/lit/v3_0/lit.rollup.js'
 import { CategoryReferenceCardElement } from '../autofill_page/category_reference_card.js'
 import { SettingsAutofillPageElement } from '../autofill_page/autofill_page.js'

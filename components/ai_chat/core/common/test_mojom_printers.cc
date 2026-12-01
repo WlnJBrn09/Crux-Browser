@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/common/test_mojom_printers.h"
+#include "crux/components/ai_chat/core/common/test_mojom_printers.h"
 
 #include "base/base64.h"
 #include "base/i18n/time_formatting.h"
 #include "base/notreached.h"
 #include "base/strings/string_number_conversions.h"
 #include "base/strings/utf_ostream_operators.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
 
 namespace ai_chat {
 namespace mojom {
@@ -234,7 +234,7 @@ void PrintTo(const ConversationTurn& turn, std::ostream* os) {
   }
   *os << "  created_time: "
       << base::TimeFormatFriendlyDateAndTime(turn.created_time) << "\n";
-  *os << "  from_brave_search_SERP: " << turn.from_brave_search_SERP << "\n";
+  *os << "  from_crux_search_SERP: " << turn.from_crux_search_SERP << "\n";
   if (turn.model_key != std::nullopt) {
     *os << "  model_key: " << *turn.model_key << "\n";
   }

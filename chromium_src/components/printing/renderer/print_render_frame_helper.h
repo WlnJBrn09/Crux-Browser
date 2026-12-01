@@ -3,20 +3,20 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_PRINTING_RENDERER_PRINT_RENDER_FRAME_HELPER_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_PRINTING_RENDERER_PRINT_RENDER_FRAME_HELPER_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_PRINTING_RENDERER_PRINT_RENDER_FRAME_HELPER_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_PRINTING_RENDERER_PRINT_RENDER_FRAME_HELPER_H_
 
 #include "components/printing/common/print.mojom.h"
 
 namespace printing {
 class PrintRenderFrameHelper;
-using PrintRenderFrameHelper_BraveImpl = PrintRenderFrameHelper;
+using PrintRenderFrameHelper_CruxImpl = PrintRenderFrameHelper;
 }  // namespace printing
 
 #define PrintRenderFrameHelper PrintRenderFrameHelper_ChromiumImpl
 #define SetupOnStopLoadingTimeout          \
   SetupOnStopLoadingTimeout_Unused();      \
-  friend PrintRenderFrameHelper_BraveImpl; \
+  friend PrintRenderFrameHelper_CruxImpl; \
   void SetupOnStopLoadingTimeout
 #include <components/printing/renderer/print_render_frame_helper.h>  // IWYU pragma: export
 #undef SetupOnStopLoadingTimeout
@@ -45,4 +45,4 @@ class PrintRenderFrameHelper : public PrintRenderFrameHelper_ChromiumImpl {
 };
 }  // namespace printing
 
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_PRINTING_RENDERER_PRINT_RENDER_FRAME_HELPER_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_PRINTING_RENDERER_PRINT_RENDER_FRAME_HELPER_H_

@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CONTENT_PUBLIC_BROWSER_NAVIGATION_ENTRY_FULLSCREEN_H_
-#define BRAVE_CONTENT_PUBLIC_BROWSER_NAVIGATION_ENTRY_FULLSCREEN_H_
+#ifndef CRUX_CONTENT_PUBLIC_BROWSER_NAVIGATION_ENTRY_FULLSCREEN_H_
+#define CRUX_CONTENT_PUBLIC_BROWSER_NAVIGATION_ENTRY_FULLSCREEN_H_
 
 #include "content/common/content_export.h"
 
@@ -12,10 +12,10 @@ namespace content {
 
 class NavigationEntry;
 
-// Tracks, per NavigationEntry, whether a Brave-managed fullscreen request is in
+// Tracks, per NavigationEntry, whether a Crux-managed fullscreen request is in
 // flight for the page the user acted on. It is set in the browser layer (the
 // YouTube PiP tab helper) and read in the content layer
-// (BraveScreenOrientationDelegateAndroid) to suppress the screen-orientation
+// (CruxScreenOrientationDelegateAndroid) to suppress the screen-orientation
 // lock/unlock that would otherwise flash the phone into landscape while
 // entering or leaving Picture-in-Picture.
 //
@@ -34,4 +34,4 @@ CONTENT_EXPORT bool IsNavigationEntryFullscreenRequested(
 
 }  // namespace content
 
-#endif  // BRAVE_CONTENT_PUBLIC_BROWSER_NAVIGATION_ENTRY_FULLSCREEN_H_
+#endif  // CRUX_CONTENT_PUBLIC_BROWSER_NAVIGATION_ENTRY_FULLSCREEN_H_

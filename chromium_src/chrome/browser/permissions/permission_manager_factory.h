@@ -3,33 +3,33 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_PERMISSIONS_PERMISSION_MANAGER_FACTORY_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_PERMISSIONS_PERMISSION_MANAGER_FACTORY_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_PERMISSIONS_PERMISSION_MANAGER_FACTORY_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_PERMISSIONS_PERMISSION_MANAGER_FACTORY_H_
 
 #include "components/keyed_service/content/browser_context_keyed_service_factory.h"
 
-namespace brave_wallet {
+namespace crux_wallet {
 class EthereumProviderImplUnitTest;
 class SolanaProviderImplUnitTest;
 class CardanoProviderImplUnitTest;
-class BraveWalletServiceUnitTest;
-}  // namespace brave_wallet
+class CruxWalletServiceUnitTest;
+}  // namespace crux_wallet
 
 namespace permissions {
-class BraveWalletPermissionContextUnitTest;
+class CruxWalletPermissionContextUnitTest;
 }
 
 #define BuildServiceInstanceForBrowserContext               \
   BuildServiceInstanceForBrowserContext_ChromiumImpl(       \
       content::BrowserContext* profile) const;              \
-  friend brave_wallet::EthereumProviderImplUnitTest;        \
-  friend brave_wallet::SolanaProviderImplUnitTest;          \
-  friend brave_wallet::CardanoProviderImplUnitTest;         \
-  friend brave_wallet::BraveWalletServiceUnitTest;          \
-  friend permissions::BraveWalletPermissionContextUnitTest; \
+  friend crux_wallet::EthereumProviderImplUnitTest;        \
+  friend crux_wallet::SolanaProviderImplUnitTest;          \
+  friend crux_wallet::CardanoProviderImplUnitTest;         \
+  friend crux_wallet::CruxWalletServiceUnitTest;          \
+  friend permissions::CruxWalletPermissionContextUnitTest; \
   std::unique_ptr<KeyedService> BuildServiceInstanceForBrowserContext
 
 #include <chrome/browser/permissions/permission_manager_factory.h>  // IWYU pragma: export
 #undef BuildServiceInstanceForBrowserContext
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_PERMISSIONS_PERMISSION_MANAGER_FACTORY_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_PERMISSIONS_PERMISSION_MANAGER_FACTORY_H_

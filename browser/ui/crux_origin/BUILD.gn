@@ -1,0 +1,28 @@
+# Copyright (c) 2026 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+source_set("crux_origin") {
+  sources = [ "crux_origin_navigation.cc" ]
+
+  deps = [
+    "//base",
+    "//crux/browser/crux_origin",
+    "//crux/browser/skus",
+    "//chrome/browser/profiles",
+  ]
+
+  if (is_android) {
+    sources += [
+      "android/crux_origin_settings_launcher_helper.cc",
+      "android/crux_origin_settings_launcher_helper.h",
+    ]
+    deps += [
+      "//crux/browser/ui/crux_origin/android:jni_headers",
+      "//components/prefs",
+    ]
+  } else {
+    deps += [ "//chrome/browser/ui:chrome_pages" ]
+  }
+}

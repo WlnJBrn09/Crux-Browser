@@ -68,11 +68,11 @@ declare namespace chrome.settingsPrivate {
   }
 }
 
-declare namespace chrome.braveTalk {
+declare namespace chrome.cruxTalk {
   const isSupported: (callback: (supported: boolean) => void) => {}
 }
 
-declare namespace chrome.braveNews {
+declare namespace chrome.cruxNews {
   const onClearHistory: {
     addListener: (callback: () => any) => void
   }

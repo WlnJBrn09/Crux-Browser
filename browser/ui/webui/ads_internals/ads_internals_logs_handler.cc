@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/webui/ads_internals/ads_internals_logs_handler.h"
+#include "crux/browser/ui/webui/ads_internals/ads_internals_logs_handler.h"
 
 #include <string>
 #include <utility>
 
 #include "base/feature_list.h"
 #include "base/functional/bind.h"
-#include "brave/components/brave_rewards/content/rewards_service.h"
-#include "brave/components/brave_rewards/core/features.h"
+#include "crux/components/crux_rewards/content/rewards_service.h"
+#include "crux/components/crux_rewards/core/features.h"
 #include "chrome/browser/about_flags.h"
 #include "chrome/browser/lifetime/application_lifetime.h"
 #include "components/prefs/pref_service.h"
@@ -26,7 +26,7 @@ constexpr int kFullLogNumLines = -1;
 }  // namespace
 
 AdsInternalsLogsHandler::AdsInternalsLogsHandler(
-    brave_rewards::RewardsService* rewards_service,
+    crux_rewards::RewardsService* rewards_service,
     PrefService* local_state)
     : rewards_service_(rewards_service),
       local_state_(local_state),
@@ -68,9 +68,9 @@ void AdsInternalsLogsHandler::ClearLog(ClearLogCallback callback) {
 }
 
 void AdsInternalsLogsHandler::ToggleVerboseLoggingAndRestart() {
-  std::string internal_name = "brave-rewards-verbose-logging";
+  std::string internal_name = "crux-rewards-verbose-logging";
   if (base::FeatureList::IsEnabled(
-          brave_rewards::features::kVerboseLoggingFeature)) {
+          crux_rewards::features::kVerboseLoggingFeature)) {
     internal_name += "@0";  // The "Default" (disabled) option.
   } else {
     internal_name += "@1";  // The "Enabled" option.

@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/download/download_core_service_impl.cc b/chrome/browser/download/download_core_service_impl.cc
-index a3c565167cd9bd09c0da8bf5fb4e44aaae1b0a7f..729274d916aad8b54b0697cbff1e3f5073805701 100644
+index a3c565167cd9bd09c0da8bf5fb4e44aaae1b0a7f..b2438b0616e9608941f7d16237fa0fb06455a6e6 100644
 --- a/chrome/browser/download/download_core_service_impl.cc
 +++ b/chrome/browser/download/download_core_service_impl.cc
 @@ -59,7 +59,7 @@ DownloadCoreServiceImpl::GetDownloadManagerDelegate() {
@@ -7,7 +7,7 @@ index a3c565167cd9bd09c0da8bf5fb4e44aaae1b0a7f..729274d916aad8b54b0697cbff1e3f50
    if (!manager_delegate_.get())
      manager_delegate_ =
 -        std::make_unique<ChromeDownloadManagerDelegate>(profile_);
-+        CreateBraveDownloadManagerDelegate(profile_);
++        CreateCruxDownloadManagerDelegate(profile_);
  
    manager_delegate_->SetDownloadManager(manager);
  

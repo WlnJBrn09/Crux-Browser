@@ -5,20 +5,20 @@
 
 substitutions:
   - description: |-
-      Let the BraveTabHoverCardController and tests reach private members.
+      Let the CruxTabHoverCardController and tests reach private members.
     add_friend:
       class_name: TabHoverCardController
       friend_type:
-        - class BraveTabHoverCardController
-        - class BraveTabHoverTest
+        - class CruxTabHoverCardController
+        - class CruxTabHoverTest
 
-  - description: Let the Brave subclass override CreateHoverCard.
+  - description: Let the Crux subclass override CreateHoverCard.
     make_virtual:
       class_name: TabHoverCardController
       method_name: CreateHoverCard
 
   - description:
-      Let the Brave subclass override OnHovercardImagesEnabledChanged.
+      Let the Crux subclass override OnHovercardImagesEnabledChanged.
     make_virtual:
       class_name: TabHoverCardController
       method_name: OnHovercardImagesEnabledChanged

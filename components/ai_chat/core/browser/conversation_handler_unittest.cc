@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/conversation_handler.h"
+#include "crux/components/ai_chat/core/browser/conversation_handler.h"
 
 #include <algorithm>
 #include <cstdint>
@@ -34,30 +34,30 @@
 #include "base/test/task_environment.h"
 #include "base/test/test_future.h"
 #include "base/time/time.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_credential_manager.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_service.h"
-#include "brave/components/ai_chat/core/browser/associated_archive_content.h"
-#include "brave/components/ai_chat/core/browser/associated_content_delegate.h"
-#include "brave/components/ai_chat/core/browser/associated_content_manager.h"
-#include "brave/components/ai_chat/core/browser/engine/mock_engine_consumer.h"
-#include "brave/components/ai_chat/core/browser/mock_conversation_handler_observer.h"
-#include "brave/components/ai_chat/core/browser/mock_untrusted_conversation_handler_client.h"
-#include "brave/components/ai_chat/core/browser/test/mock_associated_content.h"
-#include "brave/components/ai_chat/core/browser/test_utils.h"
-#include "brave/components/ai_chat/core/browser/tools/mock_tool.h"
-#include "brave/components/ai_chat/core/browser/tools/tool_utils.h"
-#include "brave/components/ai_chat/core/browser/types.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/constants.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/ai_chat/core/common/prefs.h"
-#include "brave/components/ai_chat/core/common/test_utils.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_credential_manager.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_service.h"
+#include "crux/components/ai_chat/core/browser/associated_archive_content.h"
+#include "crux/components/ai_chat/core/browser/associated_content_delegate.h"
+#include "crux/components/ai_chat/core/browser/associated_content_manager.h"
+#include "crux/components/ai_chat/core/browser/engine/mock_engine_consumer.h"
+#include "crux/components/ai_chat/core/browser/mock_conversation_handler_observer.h"
+#include "crux/components/ai_chat/core/browser/mock_untrusted_conversation_handler_client.h"
+#include "crux/components/ai_chat/core/browser/test/mock_associated_content.h"
+#include "crux/components/ai_chat/core/browser/test_utils.h"
+#include "crux/components/ai_chat/core/browser/tools/mock_tool.h"
+#include "crux/components/ai_chat/core/browser/tools/tool_utils.h"
+#include "crux/components/ai_chat/core/browser/types.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/constants.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/common/prefs.h"
+#include "crux/components/ai_chat/core/common/test_utils.h"
 #include "build/build_config.h"
 #include "build/buildflag.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/os_crypt/async/browser/os_crypt_async.h"
 #include "components/os_crypt/async/browser/test_utils.h"
 #include "components/sync_preferences/testing_pref_service_syncable.h"
@@ -391,7 +391,7 @@ class ConversationHandlerUnitTest : public testing::Test {
         });
   }
 
-  // Pair of text and whether it's from Brave Search SERP
+  // Pair of text and whether it's from Crux Search SERP
   std::vector<mojom::ConversationTurnPtr> SetupHistory(
       std::vector<std::pair<std::string, bool>> entries) {
     std::vector<mojom::ConversationTurnPtr> history;
@@ -415,7 +415,7 @@ class ConversationHandlerUnitTest : public testing::Test {
           std::nullopt /* selected_text */, std::move(events),
           base::Time::Now(), std::nullopt /* edits */,
           std::nullopt /* uploaded_images */, nullptr /* skill */,
-          entries[i].second /* from_brave_search_SERP */,
+          entries[i].second /* from_crux_search_SERP */,
           std::nullopt /* model_key */, nullptr /* near_verification_status */,
           std::vector<std::string>{} /* child_thread_uuids */);
       expected_history.push_back(entry.Clone());
@@ -531,7 +531,7 @@ MATCHER_P(TurnEq, expected_turn, "") {
          arg->events == expected_turn->events &&
          arg->edits == expected_turn->edits &&
          arg->uploaded_files == expected_turn->uploaded_files &&
-         arg->from_brave_search_SERP == expected_turn->from_brave_search_SERP &&
+         arg->from_crux_search_SERP == expected_turn->from_crux_search_SERP &&
          arg->model_key == expected_turn->model_key;
 }
 
@@ -2737,7 +2737,7 @@ TEST_F(
 
   // Fill history with staged and non-staged entries.
   auto expected_history =
-      SetupHistory({{"old query" /* text */, true /*from_brave_search_SERP */},
+      SetupHistory({{"old query" /* text */, true /*from_crux_search_SERP */},
                     {"old summary", "true"},
                     {"normal query", false},
                     {"normal response", false}});
@@ -2764,17 +2764,17 @@ TEST_F(
 
   auto& history = conversation_handler_->GetConversationHistory();
   ASSERT_EQ(history.size(), 6u);
-  EXPECT_FALSE(history[0]->from_brave_search_SERP);
+  EXPECT_FALSE(history[0]->from_crux_search_SERP);
   EXPECT_EQ(history[0]->text, "normal query");
-  EXPECT_FALSE(history[1]->from_brave_search_SERP);
+  EXPECT_FALSE(history[1]->from_crux_search_SERP);
   EXPECT_EQ(history[1]->text, "normal response");
-  EXPECT_TRUE(history[2]->from_brave_search_SERP);
+  EXPECT_TRUE(history[2]->from_crux_search_SERP);
   EXPECT_EQ(history[2]->text, "query");
-  EXPECT_TRUE(history[3]->from_brave_search_SERP);
+  EXPECT_TRUE(history[3]->from_crux_search_SERP);
   EXPECT_EQ(history[3]->text, "summary");
-  EXPECT_TRUE(history[4]->from_brave_search_SERP);
+  EXPECT_TRUE(history[4]->from_crux_search_SERP);
   EXPECT_EQ(history[4]->text, "query2");
-  EXPECT_TRUE(history[5]->from_brave_search_SERP);
+  EXPECT_TRUE(history[5]->from_crux_search_SERP);
   EXPECT_EQ(history[5]->text, "summary2");
 }
 
@@ -2800,7 +2800,7 @@ TEST_F(ConversationHandlerUnitTest, OnGetStagedEntriesFromContent) {
 
   // Fill history with staged and non-staged entries.
   auto expected_history =
-      SetupHistory({{"q1" /* text */, true /*from_brave_search_SERP */},
+      SetupHistory({{"q1" /* text */, true /*from_crux_search_SERP */},
                     {"s1", "true"},
                     {"q2", false},
                     {"r1", false}});
@@ -2822,17 +2822,17 @@ TEST_F(ConversationHandlerUnitTest, OnGetStagedEntriesFromContent) {
 
   auto& history = conversation_handler_->GetConversationHistory();
   ASSERT_EQ(history.size(), 6u);
-  EXPECT_FALSE(history[0]->from_brave_search_SERP);
+  EXPECT_FALSE(history[0]->from_crux_search_SERP);
   EXPECT_EQ(history[0]->text, "q2");
-  EXPECT_FALSE(history[1]->from_brave_search_SERP);
+  EXPECT_FALSE(history[1]->from_crux_search_SERP);
   EXPECT_EQ(history[1]->text, "r1");
-  EXPECT_TRUE(history[2]->from_brave_search_SERP);
+  EXPECT_TRUE(history[2]->from_crux_search_SERP);
   EXPECT_EQ(history[2]->text, "query");
-  EXPECT_TRUE(history[3]->from_brave_search_SERP);
+  EXPECT_TRUE(history[3]->from_crux_search_SERP);
   EXPECT_EQ(history[3]->text, "summary");
-  EXPECT_TRUE(history[4]->from_brave_search_SERP);
+  EXPECT_TRUE(history[4]->from_crux_search_SERP);
   EXPECT_EQ(history[4]->text, "query2");
-  EXPECT_TRUE(history[5]->from_brave_search_SERP);
+  EXPECT_TRUE(history[5]->from_crux_search_SERP);
   EXPECT_EQ(history[5]->text, "summary2");
 }
 
@@ -8261,7 +8261,7 @@ TEST_F(ConversationHandlerUnitTest,
   auto tool1 = std::make_unique<NiceMock<MockTool>>("test_tool", "Test tool");
   ON_CALL(*tool1, GetPermissionChallengeDescription)
       .WillByDefault([](const mojom::ToolUseEvent& tool_use) {
-        return "Brave AI would like to execute **thing** on "
+        return "Crux AI would like to execute **thing** on "
                "**https://example.com**";
       });
 
@@ -8320,7 +8320,7 @@ TEST_F(ConversationHandlerUnitTest,
   // ...and the Tool's description has been added to the same challenge.
   EXPECT_EQ(
       tool_event->permission_challenge->description,
-      "Brave AI would like to execute **thing** on **https://example.com**");
+      "Crux AI would like to execute **thing** on **https://example.com**");
 }
 
 TEST_F(ConversationHandlerUnitTest,
@@ -8815,7 +8815,7 @@ TEST_F(ConversationHandlerUnitTest,
                 callback.Run(EngineConsumer::GenerationResultData(
                     mojom::ConversationEntryEvent::NewToolUseEvent(
                         mojom::ToolUseEvent::New(
-                            "brave_web_search", "tool_id_1",
+                            "crux_web_search", "tool_id_1",
                             "{\"query\":\"weather\"}", std::nullopt,
                             std::nullopt, nullptr, false)),
                     std::nullopt));
@@ -8843,7 +8843,7 @@ TEST_F(ConversationHandlerUnitTest,
 
   auto expected_tool_event =
       mojom::ConversationEntryEvent::NewToolUseEvent(mojom::ToolUseEvent::New(
-          "brave_web_search", "tool_id_1", "{\"query\":\"weather\"}",
+          "crux_web_search", "tool_id_1", "{\"query\":\"weather\"}",
           CreateWebSourcesOutput(1, {"weather"}),
           std::vector<mojom::ToolArtifactPtr>(), nullptr, true));
 
@@ -8889,7 +8889,7 @@ TEST_F(ConversationHandlerUnitTest,
                 callback.Run(EngineConsumer::GenerationResultData(
                     mojom::ConversationEntryEvent::NewToolUseEvent(
                         mojom::ToolUseEvent::New(
-                            "brave_web_search", "tool_id_1",
+                            "crux_web_search", "tool_id_1",
                             "{\"query\":\"test\"}", std::nullopt, std::nullopt,
                             nullptr, false)),
                     std::nullopt));
@@ -9037,7 +9037,7 @@ TEST_F(ConversationHandlerUnitTest,
 
   // Build expected tool use events for verification
   auto expected_server_tool = mojom::ToolUseEvent::New(
-      "brave_web_search", "tool_id_1", "{\"query\":\"NYC\"}",
+      "crux_web_search", "tool_id_1", "{\"query\":\"NYC\"}",
       CreateWebSourcesOutput(1, {"NYC weather"}),
       std::vector<mojom::ToolArtifactPtr>(), nullptr, true);
 
@@ -9070,7 +9070,7 @@ TEST_F(ConversationHandlerUnitTest,
             callback.Run(EngineConsumer::GenerationResultData(
                 mojom::ConversationEntryEvent::NewToolUseEvent(
                     mojom::ToolUseEvent::New(
-                        "brave_web_search", "tool_id_1", "{\"query\":\"NYC\"}",
+                        "crux_web_search", "tool_id_1", "{\"query\":\"NYC\"}",
                         std::nullopt, std::nullopt, nullptr, false)),
                 std::nullopt));
             // Client tool request (both requests in same turn)

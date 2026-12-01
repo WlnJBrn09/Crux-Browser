@@ -14,7 +14,7 @@ mangle((root) => {
   }
   site.setAttribute(
     'placeholder',
-    "${this.category === 'braveShields' ? " +
-      "'$i18n{braveShieldsExampleTemplate}' : " +
+    "${this.category === 'cruxShields' ? " +
+      "'$i18n{cruxShieldsExampleTemplate}' : " +
       "'$i18n{addSiteExceptionPlaceholder}'}")
 })

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/history_embeddings/test/fake_history_embeddings_search.h"
+#include "crux/components/history_embeddings/test/fake_history_embeddings_search.h"
 
 #include <optional>
 #include <utility>
@@ -11,7 +11,7 @@
 #include "base/functional/bind.h"
 #include "base/location.h"
 #include "base/task/sequenced_task_runner.h"
-#include "brave/components/history_embeddings/core/vector_database.h"
+#include "crux/components/history_embeddings/core/vector_database.h"
 #include "url/gurl.h"
 
 namespace ai_chat {

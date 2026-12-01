@@ -105,9 +105,9 @@ export function getToolLabel(toolName: string, toolInput: any) {
       return getLocale(S.CHAT_UI_TOOL_LABEL_USER_CHOICE)
     case Mojom.ASSISTANT_DETAIL_STORAGE_TOOL_NAME:
       return getLocale(S.CHAT_UI_TOOL_LABEL_ASSISTANT_DETAIL_STORAGE)
-    case Mojom.BRAVE_NEWS_SEARCH_TOOL_NAME:
-    case Mojom.BRAVE_WEB_SEARCH_TOOL_NAME:
-    case Mojom.BRAVE_FAQS_SEARCH_TOOL_NAME:
+    case Mojom.CRUX_NEWS_SEARCH_TOOL_NAME:
+    case Mojom.CRUX_WEB_SEARCH_TOOL_NAME:
+    case Mojom.CRUX_FAQS_SEARCH_TOOL_NAME:
       return getSearchToolNameLabel(toolInput)
     case Mojom.WEB_CONTEXT_SEARCH_TOOL_NAME:
       return getLocale(S.CHAT_UI_SEARCH_GENERIC)

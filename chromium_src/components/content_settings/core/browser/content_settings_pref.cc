@@ -6,14 +6,14 @@
 #include "build/build_config.h"
 
 #if !BUILDFLAG(IS_IOS)
-#include "brave/components/content_settings/core/browser/brave_content_settings_utils.h"
+#include "crux/components/content_settings/core/browser/crux_content_settings_utils.h"
 
-#define BRAVE_SET_WEBSITE_SETTING \
+#define CRUX_SET_WEBSITE_SETTING \
   content_settings::IsShieldsContentSettingsType(content_type_) ||
 #else
-#define BRAVE_SET_WEBSITE_SETTING
+#define CRUX_SET_WEBSITE_SETTING
 #endif
 
 #include <components/content_settings/core/browser/content_settings_pref.cc>
 
-#undef BRAVE_SET_WEBSITE_SETTING
+#undef CRUX_SET_WEBSITE_SETTING

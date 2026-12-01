@@ -4,10 +4,10 @@
 {
   'configurations': [
     {
-      'browser-type': 'brave',
-      'label': 'brave',
+      'browser-type': 'crux',
+      'label': 'crux',
       'target': 'v1.71.15',
-      'profile': 'brave-typical-win',
+      'profile': 'crux-typical-win',
       'profile-rebase': 'online',
       'extra-browser-args': [
         // "--disable-http2", // add this to record jetstream2

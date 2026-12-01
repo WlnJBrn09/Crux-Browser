@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/common/importer/chrome_importer_utils.h"
+#include "crux/common/importer/chrome_importer_utils.h"
 
 #include <string>
 
@@ -12,28 +12,28 @@
 #include "base/files/scoped_temp_dir.h"
 #include "base/path_service.h"
 #include "base/test/values_test_util.h"
-#include "brave/common/importer/importer_constants.h"
-#include "brave/components/constants/brave_paths.h"
+#include "crux/common/importer/importer_constants.h"
+#include "crux/components/constants/crux_paths.h"
 #include "build/build_config.h"
 #include "components/user_data_importer/common/importer_data_types.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
-class BraveChromeImporterUtilsTest : public testing::Test {
+class CruxChromeImporterUtilsTest : public testing::Test {
  public:
-  BraveChromeImporterUtilsTest() {}
+  CruxChromeImporterUtilsTest() {}
 
   void SetUp() override {
-    ASSERT_TRUE(brave_profile_dir_.CreateUniqueTempDir());
+    ASSERT_TRUE(crux_profile_dir_.CreateUniqueTempDir());
     base::CreateDirectory(GetTestProfilePath());
   }
   base::FilePath GetTestProfilePath() {
-    return brave_profile_dir_.GetPath().AppendASCII("Chrome").AppendASCII(
+    return crux_profile_dir_.GetPath().AppendASCII("Chrome").AppendASCII(
         "Default");
   }
   void CopyTestFileToProfile(const std::string& source,
                              const std::string& target) {
     base::FilePath test_data_dir;
-    base::PathService::Get(brave::DIR_TEST_DATA, &test_data_dir);
+    base::PathService::Get(crux::DIR_TEST_DATA, &test_data_dir);
     base::CopyFile(test_data_dir.AppendASCII("import")
                        .AppendASCII("chrome")
                        .AppendASCII("default")
@@ -42,10 +42,10 @@ class BraveChromeImporterUtilsTest : public testing::Test {
   }
 
  private:
-  base::ScopedTempDir brave_profile_dir_;
+  base::ScopedTempDir crux_profile_dir_;
 };
 
-TEST_F(BraveChromeImporterUtilsTest, GetChromeExtensionsListPreferences) {
+TEST_F(CruxChromeImporterUtilsTest, GetChromeExtensionsListPreferences) {
   CopyTestFileToProfile(kChromePreferencesFile, kChromePreferencesFile);
   auto extensions_list =
       GetImportableChromeExtensionsList(GetTestProfilePath());
@@ -56,7 +56,7 @@ TEST_F(BraveChromeImporterUtilsTest, GetChromeExtensionsListPreferences) {
                                       "mefhakmgclhhfbdadeojlkbllmecialg"}));
 }
 
-TEST_F(BraveChromeImporterUtilsTest, GetChromeExtensionsListSecurePreferences) {
+TEST_F(CruxChromeImporterUtilsTest, GetChromeExtensionsListSecurePreferences) {
   CopyTestFileToProfile("Secure_Preferences_for_extension_import",
                         kChromeSecurePreferencesFile);
   auto extensions_list =
@@ -67,7 +67,7 @@ TEST_F(BraveChromeImporterUtilsTest, GetChromeExtensionsListSecurePreferences) {
             std::vector<std::string>({"aeblfdkhhhdcdjpifhhbdiojplfjncoa"}));
 }
 
-TEST_F(BraveChromeImporterUtilsTest, ExtensionImportTest) {
+TEST_F(CruxChromeImporterUtilsTest, ExtensionImportTest) {
   CopyTestFileToProfile("Secure_Preferences_for_extension_import",
                         kChromeSecurePreferencesFile);
   CopyTestFileToProfile("Preferences", "Preferences");
@@ -84,7 +84,7 @@ TEST_F(BraveChromeImporterUtilsTest, ExtensionImportTest) {
                                       "mefhakmgclhhfbdadeojlkbllmecialg"}));
 }
 
-TEST_F(BraveChromeImporterUtilsTest, GetChromeUserDataFolder) {
+TEST_F(CruxChromeImporterUtilsTest, GetChromeUserDataFolder) {
   CopyTestFileToProfile("Local State", "Local State");
 
   EXPECT_EQ(GetChromeSourceProfiles(base::FilePath(FILE_PATH_LITERAL("fake"))),
@@ -122,7 +122,7 @@ TEST_F(BraveChromeImporterUtilsTest, GetChromeUserDataFolder) {
       ])"));
 }
 
-TEST_F(BraveChromeImporterUtilsTest, ChromeImporterCanImport) {
+TEST_F(CruxChromeImporterUtilsTest, ChromeImporterCanImport) {
   CopyTestFileToProfile("Secure_Preferences_for_extension_import",
                         kChromeSecurePreferencesFile);
   CopyTestFileToProfile(kChromePreferencesFile, kChromePreferencesFile);
@@ -133,37 +133,37 @@ TEST_F(BraveChromeImporterUtilsTest, ChromeImporterCanImport) {
   EXPECT_EQ(services_supported, user_data_importer::EXTENSIONS);
 }
 
-// Verify that TYPE_BRAVE uses the same import logic as other Chromium-based
+// Verify that TYPE_CRUX uses the same import logic as other Chromium-based
 // browsers and that passwords are importable (unlike TYPE_CHROME which blocks
 // password import due to app-bound encryption).
-TEST_F(BraveChromeImporterUtilsTest, BraveImporterCanImport) {
+TEST_F(CruxChromeImporterUtilsTest, CruxImporterCanImport) {
   CopyTestFileToProfile("Secure_Preferences_for_extension_import",
                         kChromeSecurePreferencesFile);
   CopyTestFileToProfile(kChromePreferencesFile, kChromePreferencesFile);
   uint16_t services_supported = user_data_importer::NONE;
   EXPECT_TRUE(ChromeImporterCanImport(GetTestProfilePath(),
-                                      user_data_importer::TYPE_BRAVE,
+                                      user_data_importer::TYPE_CRUX,
                                       &services_supported));
   EXPECT_EQ(services_supported, user_data_importer::EXTENSIONS);
 }
 
-TEST_F(BraveChromeImporterUtilsTest, BraveImporterCanImportPasswords) {
+TEST_F(CruxChromeImporterUtilsTest, CruxImporterCanImportPasswords) {
   // Create a Login Data file so password import is detected.
   base::WriteFile(GetTestProfilePath().AppendASCII("Login Data"), "dummy");
   uint16_t services_supported = user_data_importer::NONE;
 
-  // TYPE_BRAVE supports password import on macOS and Linux, where both
+  // TYPE_CRUX supports password import on macOS and Linux, where both
   // installations share the same OS keychain entry. On Windows each install
   // has its own key, so password import is not offered and (with only Login
   // Data present) ChromeImporterCanImport returns false.
 #if BUILDFLAG(IS_WIN)
   EXPECT_FALSE(ChromeImporterCanImport(GetTestProfilePath(),
-                                       user_data_importer::TYPE_BRAVE,
+                                       user_data_importer::TYPE_CRUX,
                                        &services_supported));
   EXPECT_FALSE(services_supported & user_data_importer::PASSWORDS);
 #else
   EXPECT_TRUE(ChromeImporterCanImport(GetTestProfilePath(),
-                                      user_data_importer::TYPE_BRAVE,
+                                      user_data_importer::TYPE_CRUX,
                                       &services_supported));
   EXPECT_TRUE(services_supported & user_data_importer::PASSWORDS);
 #endif
@@ -178,7 +178,7 @@ TEST_F(BraveChromeImporterUtilsTest, BraveImporterCanImportPasswords) {
   EXPECT_FALSE(services_supported & user_data_importer::PASSWORDS);
 }
 
-TEST_F(BraveChromeImporterUtilsTest, BraveImporterCanImportAllDataTypes) {
+TEST_F(CruxChromeImporterUtilsTest, CruxImporterCanImportAllDataTypes) {
   CopyTestFileToProfile("Secure_Preferences_for_extension_import",
                         kChromeSecurePreferencesFile);
   CopyTestFileToProfile(kChromePreferencesFile, kChromePreferencesFile);
@@ -188,12 +188,12 @@ TEST_F(BraveChromeImporterUtilsTest, BraveImporterCanImportAllDataTypes) {
 
   uint16_t services_supported = user_data_importer::NONE;
   EXPECT_TRUE(ChromeImporterCanImport(GetTestProfilePath(),
-                                      user_data_importer::TYPE_BRAVE,
+                                      user_data_importer::TYPE_CRUX,
                                       &services_supported));
   EXPECT_TRUE(services_supported & user_data_importer::FAVORITES);
   EXPECT_TRUE(services_supported & user_data_importer::HISTORY);
 #if BUILDFLAG(IS_WIN)
-  // Password import from Brave is not offered on Windows (per-install keys).
+  // Password import from Crux is not offered on Windows (per-install keys).
   EXPECT_FALSE(services_supported & user_data_importer::PASSWORDS);
 #else
   EXPECT_TRUE(services_supported & user_data_importer::PASSWORDS);
@@ -201,16 +201,16 @@ TEST_F(BraveChromeImporterUtilsTest, BraveImporterCanImportAllDataTypes) {
   EXPECT_TRUE(services_supported & user_data_importer::EXTENSIONS);
 }
 
-TEST(BraveImporterUserDataFolderTest, GetBraveUserDataFolderIsNotEmpty) {
-  // GetBraveUserDataFolder() should always return a non-empty path, even if the
+TEST(CruxImporterUserDataFolderTest, GetCruxUserDataFolderIsNotEmpty) {
+  // GetCruxUserDataFolder() should always return a non-empty path, even if the
   // folder doesn't exist on disk yet.
-  base::FilePath brave_path = GetBraveUserDataFolder();
-  EXPECT_FALSE(brave_path.empty());
-  // The path should contain a Brave-specific directory name.
-  EXPECT_NE(brave_path.MaybeAsASCII().find("Brave"), std::string::npos);
+  base::FilePath crux_path = GetCruxUserDataFolder();
+  EXPECT_FALSE(crux_path.empty());
+  // The path should contain a Crux-specific directory name.
+  EXPECT_NE(crux_path.MaybeAsASCII().find("Crux"), std::string::npos);
 }
 
-TEST_F(BraveChromeImporterUtilsTest, BadFiles) {
+TEST_F(CruxChromeImporterUtilsTest, BadFiles) {
   CopyTestFileToProfile("non_json_preferences", kChromeSecurePreferencesFile);
   CopyTestFileToProfile("non_json_preferences", kChromePreferencesFile);
   uint16_t services_supported = user_data_importer::NONE;

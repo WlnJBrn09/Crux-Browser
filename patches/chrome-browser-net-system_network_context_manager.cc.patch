@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/net/system_network_context_manager.cc b/chrome/browser/net/system_network_context_manager.cc
-index d914cb5a9a231d4b4cb2ddd8f4f0e7d9b6ee2c47..472b0933c7f339882350386a7eb2744f45ceb698 100644
+index d914cb5a9a231d4b4cb2ddd8f4f0e7d9b6ee2c47..3df184b7344d7bbb046daf445fb7ecdd0f2439c1 100644
 --- a/chrome/browser/net/system_network_context_manager.cc
 +++ b/chrome/browser/net/system_network_context_manager.cc
 @@ -490,7 +490,7 @@ class SystemNetworkContextManager::URLLoaderFactoryForSystem
@@ -7,7 +7,7 @@ index d914cb5a9a231d4b4cb2ddd8f4f0e7d9b6ee2c47..472b0933c7f339882350386a7eb2744f
      }
      manager_->GetURLLoaderFactory()->CreateLoaderAndStart(
 -        std::move(receiver), request_id, options, url_request,
-+        std::move(receiver), request_id, options, BRAVE_CREATE_LOADER_AND_START,
++        std::move(receiver), request_id, options, CRUX_CREATE_LOADER_AND_START,
          std::move(client), traffic_annotation);
    }
  

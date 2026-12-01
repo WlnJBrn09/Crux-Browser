@@ -5,46 +5,46 @@
 
 substitutions:
   - description: |-
-      Create Brave's early window features first.
+      Create Crux's early window features first.
 
       See the members added in browser_window_features.h for why they have to
       exist before the rest of Init() runs.
     preempt_function_impl:
       function_name: BrowserWindowFeatures::Init
       code: |-
-        brave_focus_mode_controller_ =
-            CreateBraveFocusModeController(GetUserDataFactory(), browser);
-        brave_vertical_tab_controller_ = CreateBraveVerticalTabController(
-            GetUserDataFactory(), browser, brave_focus_mode_controller_.get());
+        crux_focus_mode_controller_ =
+            CreateCruxFocusModeController(GetUserDataFactory(), browser);
+        crux_vertical_tab_controller_ = CreateCruxVerticalTabController(
+            GetUserDataFactory(), browser, crux_focus_mode_controller_.get());
 
-  - description: 'Construct BraveBrowserActions instead of BrowserActions.'
+  - description: 'Construct CruxBrowserActions instead of BrowserActions.'
     rename_class:
       class_name: BrowserActions
-      rename: BraveBrowserActions
+      rename: CruxBrowserActions
 
   - description: |
-      Construct BraveBrowserCommandController instead of
+      Construct CruxBrowserCommandController instead of
       chrome::BrowserCommandController.
     rename_class:
       class_name: BrowserCommandController
-      rename: BraveBrowserCommandController
+      rename: CruxBrowserCommandController
 
   - description: |
-      Construct BraveBrowserWebContentsDelegate instead of
+      Construct CruxBrowserWebContentsDelegate instead of
       BrowserWebContentsDelegate.
     rename_class:
       class_name: BrowserWebContentsDelegate
-      rename: BraveBrowserWebContentsDelegate
+      rename: CruxBrowserWebContentsDelegate
 
   - description: |
-      Construct BraveBrowserContentSettingBubbleModelDelegate instead of
+      Construct CruxBrowserContentSettingBubbleModelDelegate instead of
       BrowserContentSettingBubbleModelDelegate.
     rename_class:
       class_name: BrowserContentSettingBubbleModelDelegate
-      rename: BraveBrowserContentSettingBubbleModelDelegate
+      rename: CruxBrowserContentSettingBubbleModelDelegate
 
   - description:
-      'Construct BraveSidePanelCoordinator instead of SidePanelCoordinator.'
+      'Construct CruxSidePanelCoordinator instead of SidePanelCoordinator.'
     rename_class:
       class_name: SidePanelCoordinator
-      rename: BraveSidePanelCoordinator
+      rename: CruxSidePanelCoordinator

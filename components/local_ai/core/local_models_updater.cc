@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/local_ai/core/local_models_updater.h"
+#include "crux/components/local_ai/core/local_models_updater.h"
 
 #include <array>
 #include <cstdint>
@@ -23,9 +23,9 @@
 #include "base/no_destructor.h"
 #include "base/values.h"
 #include "base/version.h"
-#include "brave/components/brave_component_updater/browser/brave_on_demand_updater.h"
-#include "brave/components/history_embeddings/core/history_embeddings_features.h"
-#include "brave/components/local_ai/core/pref_names.h"
+#include "crux/components/crux_component_updater/browser/crux_on_demand_updater.h"
+#include "crux/components/history_embeddings/core/history_embeddings_features.h"
+#include "crux/components/local_ai/core/pref_names.h"
 #include "components/component_updater/component_installer.h"
 #include "components/component_updater/component_updater_service.h"
 #include "components/prefs/pref_change_registrar.h"
@@ -38,8 +38,8 @@ namespace local_ai {
 
 namespace {
 constexpr base::FilePath::CharType kComponentInstallDir[] =
-    FILE_PATH_LITERAL("BraveLocalAIModels");
-constexpr char kComponentName[] = "Brave Local AI Models Updater";
+    FILE_PATH_LITERAL("CruxLocalAIModels");
+constexpr char kComponentName[] = "Crux Local AI Models Updater";
 constexpr char kComponentId[] = "ejhejjmaoaohpghnblcdcjilndkangfe";
 constexpr uint8_t kPublicKeySHA256[32] = {
     0x49, 0x74, 0x99, 0xc0, 0xe0, 0xe7, 0xf6, 0x7d, 0x1b, 0x23, 0x29,
@@ -52,13 +52,13 @@ static_assert(std::size(kPublicKeySHA256) == crypto::hash::kSha256Size,
 // profile turned Semantic history search on. Without a `local_state` there is
 // no record of any profile opting in, so the model is not installed.
 bool ShouldInstallLocalModels(const PrefService* local_state) {
-  return local_state && local_state->GetBoolean(prefs::kBraveLocalAIEnabled) &&
+  return local_state && local_state->GetBoolean(prefs::kCruxLocalAIEnabled) &&
          !local_state->GetList(prefs::kHistoryEmbeddingsEnabledProfiles)
               .empty();
 }
 
-// Keeps the component registration in sync with the `kBraveLocalAIEnabled`
-// master switch, which Brave Origin can flip long after startup, and with
+// Keeps the component registration in sync with the `kCruxLocalAIEnabled`
+// master switch, which Crux Origin can flip long after startup, and with
 // `kHistoryEmbeddingsEnabledProfiles`, so the model is on disk only while a
 // profile uses it.
 class LocalModelsComponentRegistrar {
@@ -80,7 +80,7 @@ class LocalModelsComponentRegistrar {
     if (local_state) {
       pref_change_registrar_.Init(local_state);
       pref_change_registrar_.Add(
-          prefs::kBraveLocalAIEnabled,
+          prefs::kCruxLocalAIEnabled,
           base::BindRepeating(&LocalModelsComponentRegistrar::Sync,
                               base::Unretained(this)));
       pref_change_registrar_.Add(
@@ -138,7 +138,7 @@ class LocalModelsComponentRegistrar {
       Unregister();
       return;
     }
-    brave_component_updater::BraveOnDemandUpdater::GetInstance()
+    crux_component_updater::CruxOnDemandUpdater::GetInstance()
         ->EnsureInstalled(kComponentId);
   }
 
@@ -240,7 +240,7 @@ LocalModelsComponentInstallerPolicy::GetInstallerAttributes() const {
   return update_client::InstallerAttributes();
 }
 
-bool LocalModelsComponentInstallerPolicy::IsBraveComponent() const {
+bool LocalModelsComponentInstallerPolicy::IsCruxComponent() const {
   return true;
 }
 

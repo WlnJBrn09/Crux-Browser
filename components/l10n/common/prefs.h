@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_L10N_COMMON_PREFS_H_
-#define BRAVE_COMPONENTS_L10N_COMMON_PREFS_H_
+#ifndef CRUX_COMPONENTS_L10N_COMMON_PREFS_H_
+#define CRUX_COMPONENTS_L10N_COMMON_PREFS_H_
 
 class PrefRegistrySimple;
 class PrefService;
 
-namespace brave_l10n {
+namespace crux_l10n {
 
 void RegisterLocalStatePrefsForMigration(PrefRegistrySimple* registry);
 void MigrateObsoleteLocalStatePrefs(PrefService* local_state);
 
-}  // namespace brave_l10n
+}  // namespace crux_l10n
 
-#endif  // BRAVE_COMPONENTS_L10N_COMMON_PREFS_H_
+#endif  // CRUX_COMPONENTS_L10N_COMMON_PREFS_H_

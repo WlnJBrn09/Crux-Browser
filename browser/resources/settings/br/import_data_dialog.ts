@@ -12,12 +12,12 @@ import type { SettingsCheckboxElement } from '../controls/settings_checkbox.js'
 import type { BrowserProfile } from '../people_page/import_data_browser_proxy.js'
 import { SettingsImportDataDialogElement } from '../people_page/import_data_dialog.js'
 
-// Brave imports extensions and payment methods on top of the upstream data
+// Crux imports extensions and payment methods on top of the upstream data
 // types. The matching browser support flags and pref keys come from
 // chromium_src/chrome/browser/ui/webui/settings/import_data_handler.cc.
 // NOTE: when adding a new import type here, also consider adding it to the
 // welcome page import flow.
-const kBraveImportTypes = [
+const kCruxImportTypes = [
   {
     id: 'importDialogExtensions',
     prefKey: 'import_dialog_extensions',
@@ -32,7 +32,7 @@ const kBraveImportTypes = [
   },
 ] as const
 
-// `selected_` is `protected`, and its Brave-only fields are added by
+// `selected_` is `protected`, and its Crux-only fields are added by
 // chromium_src, so give this file its own view of the prototype rather than
 // intersecting with SettingsImportDataDialogElement.
 interface PatchableImportDataDialog {
@@ -46,7 +46,7 @@ const proto = SettingsImportDataDialogElement.prototype as unknown as
   }
 
 function createCheckbox(
-  importType: (typeof kBraveImportTypes)[number],
+  importType: (typeof kCruxImportTypes)[number],
 ): SettingsCheckboxElement {
   const checkbox = document.createElement('settings-checkbox')
   checkbox.id = importType.id
@@ -57,21 +57,21 @@ function createCheckbox(
   return checkbox
 }
 
-function syncBraveImportTypes(dialog: PatchableImportDataDialog) {
+function syncCruxImportTypes(dialog: PatchableImportDataDialog) {
   const root = dialog.shadowRoot
   if (!root) {
     return
   }
 
   // Upstream keeps the checkboxes in a parent of their own, separate from the
-  // browser select, to avoid confusing screen readers. Keep Brave's there too.
+  // browser select, to avoid confusing screen readers. Keep Crux's there too.
   const container = root.getElementById('importDialogHistory')?.parentElement
   if (!container) {
     console.error('[Settings] Missing import data dialog checkbox container')
     return
   }
 
-  for (const importType of kBraveImportTypes) {
+  for (const importType of kCruxImportTypes) {
     let checkbox = root.getElementById(
       importType.id,
     ) as SettingsCheckboxElement | null
@@ -90,6 +90,6 @@ proto.updated = function (
 ) {
   // Sync before the original `updated()`, since that counts the visible
   // checked checkboxes to decide whether importing is possible at all.
-  syncBraveImportTypes(this)
+  syncCruxImportTypes(this)
   originalUpdated.call(this, changedProperties)
 }

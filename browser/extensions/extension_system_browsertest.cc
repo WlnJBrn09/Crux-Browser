@@ -4,7 +4,7 @@
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
 #include "base/path_service.h"
-#include "brave/components/constants/brave_paths.h"
+#include "crux/components/constants/crux_paths.h"
 #include "chrome/browser/extensions/extension_browsertest.h"
 #include "chrome/test/base/ui_test_utils.h"
 #include "content/public/test/browser_test.h"
@@ -27,7 +27,7 @@ class ExtensionSystemBrowserTest : public ExtensionBrowserTest {
 
   void SetUpOnMainThread() override {
     ExtensionBrowserTest::SetUpOnMainThread();
-    dir_test_data_ = base::PathService::CheckedGet(brave::DIR_TEST_DATA);
+    dir_test_data_ = base::PathService::CheckedGet(crux::DIR_TEST_DATA);
     https_server_.ServeFilesFromDirectory(dir_test_data_);
     https_server_.StartAcceptingConnections();
     host_resolver()->AddRule("*", "127.0.0.1");

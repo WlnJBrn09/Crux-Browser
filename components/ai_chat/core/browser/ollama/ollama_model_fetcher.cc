@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/ollama/ollama_model_fetcher.h"
+#include "crux/components/ai_chat/core/browser/ollama/ollama_model_fetcher.h"
 
 #include <set>
 #include <string>
@@ -12,10 +12,10 @@
 #include "base/logging.h"
 #include "base/task/sequenced_task_runner.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/browser/model_service.h"
-#include "brave/components/ai_chat/core/common/constants.h"
-#include "brave/components/ai_chat/core/common/mojom/ollama.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/browser/model_service.h"
+#include "crux/components/ai_chat/core/common/constants.h"
+#include "crux/components/ai_chat/core/common/mojom/ollama.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
 #include "components/prefs/pref_service.h"
 #include "url/gurl.h"
 
@@ -33,12 +33,12 @@ OllamaModelFetcher::OllamaModelFetcher(ModelService& model_service,
     : model_service_(model_service), prefs_(prefs), delegate_(delegate) {
   pref_change_registrar_.Init(prefs_);
   pref_change_registrar_.Add(
-      prefs::kBraveAIChatOllamaFetchEnabled,
+      prefs::kCruxAIChatOllamaFetchEnabled,
       base::BindRepeating(&OllamaModelFetcher::OnOllamaFetchEnabledChanged,
                           weak_ptr_factory_.GetWeakPtr()));
 
   // Trigger initial Ollama fetch if enabled
-  if (prefs_->GetBoolean(prefs::kBraveAIChatOllamaFetchEnabled)) {
+  if (prefs_->GetBoolean(prefs::kCruxAIChatOllamaFetchEnabled)) {
     DVLOG(1) << "Ollama fetch is enabled on startup - triggering initial fetch";
     base::SequencedTaskRunner::GetCurrentDefault()->PostTask(
         FROM_HERE, base::BindOnce(&OllamaModelFetcher::FetchModels,
@@ -54,7 +54,7 @@ void OllamaModelFetcher::SetDelegate(Delegate* delegate) {
 
 void OllamaModelFetcher::OnOllamaFetchEnabledChanged() {
   bool ollama_fetch_enabled =
-      prefs_->GetBoolean(prefs::kBraveAIChatOllamaFetchEnabled);
+      prefs_->GetBoolean(prefs::kCruxAIChatOllamaFetchEnabled);
 
   if (ollama_fetch_enabled) {
     FetchModels();

@@ -3,23 +3,23 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/app/command_utils.h"
+#include "crux/app/command_utils.h"
 
 #include <algorithm>
 
 #include "base/containers/flat_set.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/components/commands/common/features.h"
+#include "crux/components/commands/common/features.h"
 #include "chrome/app/chrome_command_ids.h"
 #include "chrome/browser/ui/accelerator_table.h"
 #include "testing/gmock/include/gmock/gmock.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
 // Note: If this test fails because an accelerated command isn't present just
-// add the missing command to //brave/app/generate_command_metadata.py
+// add the missing command to //crux/app/generate_command_metadata.py
 TEST(CommandUtilsUnitTest, AllAcceleratedCommandsShouldBeAvailable) {
   base::test::ScopedFeatureList features;
-  features.InitAndEnableFeature(commands::features::kBraveCommands);
+  features.InitAndEnableFeature(commands::features::kCruxCommands);
 
   auto accelerators = GetAcceleratorList();
   const auto& commands = commands::GetCommands();
@@ -33,7 +33,7 @@ TEST(CommandUtilsUnitTest, AllAcceleratedCommandsShouldBeAvailable) {
 
 TEST(CommandUtilsUnitTest, NoTranslationsIncludeAmpersand) {
   base::test::ScopedFeatureList features;
-  features.InitAndEnableFeature(commands::features::kBraveCommands);
+  features.InitAndEnableFeature(commands::features::kCruxCommands);
 
   for (const auto& command : commands::GetCommands()) {
     auto translation = commands::GetCommandName(command);
@@ -48,7 +48,7 @@ TEST(CommandUtilsUnitTest, NoTranslationsIncludeAmpersand) {
 
 TEST(CommandUtilsUnitTest, IncludesVerticalTabsToggleCommand) {
   base::test::ScopedFeatureList features;
-  features.InitAndEnableFeature(commands::features::kBraveCommands);
+  features.InitAndEnableFeature(commands::features::kCruxCommands);
 
   EXPECT_TRUE(
       std::ranges::contains(commands::GetCommands(), IDC_TOGGLE_VERTICAL_TABS));

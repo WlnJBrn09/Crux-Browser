@@ -7,13 +7,13 @@ substitutions:
   - description: |-
       Never meet Glic's global criteria.
 
-      Brave doesn't ship Glic. Every Glic entry point, on desktop and Android
+      Crux doesn't ship Glic. Every Glic entry point, on desktop and Android
       alike, and Glic's keyed service, require these criteria, so failing them
       here turns Glic off on every platform, including where field trial
       overrides enable `kGlic`. The actor framework, which AI Chat builds on,
       is gated on `kGlicActor` instead, and is unaffected. Tests that bypass
       the enablement checks see Glic disabled too: they test Glic and the
-      Gemini features built on it, which Brave doesn't ship either.
+      Gemini features built on it, which Crux doesn't ship either.
     preempt_function_impl:
       function_name: GlicGlobalEnabling::IsEnabledByGlobalCriteria
       return_if: '(true)'

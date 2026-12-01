@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ntp_background_images/browser/wallpapers/test/fake_ntp_custom_background_delegate.h"
+#include "crux/components/ntp_background_images/browser/wallpapers/test/fake_ntp_custom_background_delegate.h"
 
 #include <utility>
 
@@ -41,20 +41,20 @@ bool FakeNTPCustomBackgroundDelegate::ShouldUseRandomValue() const {
   return should_use_random_;
 }
 
-bool FakeNTPCustomBackgroundDelegate::HasPreferredBraveBackground() const {
-  return has_preferred_brave_background_;
+bool FakeNTPCustomBackgroundDelegate::HasPreferredCruxBackground() const {
+  return has_preferred_crux_background_;
 }
 
 base::DictValue
-FakeNTPCustomBackgroundDelegate::GetPreferredBraveBackground() const {
-  return preferred_brave_background_.Clone();
+FakeNTPCustomBackgroundDelegate::GetPreferredCruxBackground() const {
+  return preferred_crux_background_.Clone();
 }
 
-void FakeNTPCustomBackgroundDelegate::SetPreferredBraveBackground(
+void FakeNTPCustomBackgroundDelegate::SetPreferredCruxBackground(
     bool has_preferred,
     base::DictValue value) {
-  has_preferred_brave_background_ = has_preferred;
-  preferred_brave_background_ = std::move(value);
+  has_preferred_crux_background_ = has_preferred;
+  preferred_crux_background_ = std::move(value);
 }
 
 }  // namespace ntp_background_images::test

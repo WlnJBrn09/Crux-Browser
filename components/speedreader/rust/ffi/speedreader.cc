@@ -3,9 +3,9 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/speedreader/rust/ffi/speedreader.h"
+#include "crux/components/speedreader/rust/ffi/speedreader.h"
 
-#include "brave/components/speedreader/rust/ffi/speedreader_ffi.h"
+#include "crux/components/speedreader/rust/ffi/speedreader_ffi.h"
 
 namespace speedreader {
 

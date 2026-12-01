@@ -37,7 +37,7 @@
 <translation id="2327492829706409234">Włącz aplikację</translation>
 <translation id="2350172092385603347">Lokalizacja została użyta, ale nie określono języka default_locale w pliku manifestu.</translation>
 <translation id="2576842806987913196">Plik CRX o tej nazwie już istnieje.</translation>
-<translation id="8808478386290700967">Brave Web Store</translation>
+<translation id="8808478386290700967">Crux Web Store</translation>
 <translation id="2678063897982469759">Włącz ponownie</translation>
 <translation id="2743583586211388067">Dostęp do tego rozszerzenia jest zablokowany zgodnie z zasadami Twojej organizacji dotyczącymi ryzyka związanego z rozszerzeniami.</translation>
 <translation id="2766161002040448006">Poproś rodzica</translation>
@@ -51,7 +51,7 @@
 <translation id="3144135466825225871">Nie można zastąpić pliku crx. Sprawdź, czy nie jest on używany.</translation>
 <translation id="3163201441334626963">Nieznany produkt <ph name="PRODUCT_ID"/>, którego producent to <ph name="VENDOR_ID"/></translation>
 <translation id="3174723475300476613">Dostęp do tego rozszerzenia został zablokowany przez Twoją organizację.</translation>
-<translation id="3242289508736283383">Aplikację z atrybutem „kiosk_only” w pliku manifestu należy zainstalować w Brave OS w trybie kiosku</translation>
+<translation id="3242289508736283383">Aplikację z atrybutem „kiosk_only” w pliku manifestu należy zainstalować w Crux OS w trybie kiosku</translation>
 <translation id="3364986687961713424">Od administratora: <ph name="ADMIN_MESSAGE"/></translation>
 <translation id="3393440416772303020"><ph name="PRODUCT_NAME"/> (numer seryjny <ph name="SERIAL_NUMBER"/>)</translation>
 <translation id="3466070586188012397"><ph name="PRODUCT_NAME"/> wyprodukowany przez <ph name="VENDOR_ID"/> (numer seryjny <ph name="SERIAL_NUMBER"/>)</translation>

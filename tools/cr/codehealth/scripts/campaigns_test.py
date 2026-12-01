@@ -59,8 +59,8 @@ diff --git a/ui/a.cc b/ui/a.cc
 '''
 
 
-class FakeBrave:
-    """The `BraveTree` fields `CampaignIndex` reads."""
+class FakeCrux:
+    """The `CruxTree` fields `CampaignIndex` reads."""
 
     overridden = frozenset({'ios/foo_factory.mm', 'ios/bar_factory.mm', 'DEPS'})
 
@@ -80,11 +80,11 @@ class CampaignIndexTest(unittest.TestCase):
         for path, text in files.items():
             (root / path).parent.mkdir(parents=True, exist_ok=True)
             (root / path).write_text(text, encoding='utf-8', newline='')
-        brave = SimpleNamespace(root=root, run_git=lambda *args: 'x.cc\0')
+        crux = SimpleNamespace(root=root, run_git=lambda *args: 'x.cc\0')
         self.enterContext(
-            mock.patch.object(campaigns.repository, 'brave', brave)
+            mock.patch.object(campaigns.repository, 'crux', crux)
         )
-        self.index = CampaignIndex('o', 'n', FakeBrave())
+        self.index = CampaignIndex('o', 'n', FakeCrux())
         self.diffs: dict[str, str] = {}
         self.enterContext(
             mock.patch.object(
@@ -134,7 +134,7 @@ class CampaignIndexTest(unittest.TestCase):
         report = self.index.report(
             self.index.clusters(CampaignIndex.parse(_LOG))
         )
-        self.assertIn('## 0 clusters touching what Brave overrides', report)
+        self.assertIn('## 0 clusters touching what Crux overrides', report)
         self.assertIn(
             'Skipped, only `DCHECK` -> `CHECK(..., NotFatalUntil)`: '
             'crbug.com/1000001 (3)',
@@ -143,7 +143,7 @@ class CampaignIndexTest(unittest.TestCase):
         self.assertIn('## 0 other campaigns', report)
 
     def test_a_webui_override_importing_its_original_is_not_whole(self) -> None:
-        root = campaigns.repository.brave.root
+        root = campaigns.repository.crux.root
         for path, text in {
             'chromium_src/ui/app.ts': "export * from './app-chromium.js'\n",
             'chromium_src/ui/item.html.ts': (
@@ -184,8 +184,8 @@ class CampaignIndexTest(unittest.TestCase):
             self.index.clusters(CampaignIndex.parse(_LOG))
         )
         self.assertIn('crbug.com/1000001: 3 commits', report)
-        self.assertIn('Brave overrides: ios/foo_factory.mm *', report)
-        self.assertIn('by hand, on a header Brave includes: bbb', report)
+        self.assertIn('Crux overrides: ios/foo_factory.mm *', report)
+        self.assertIn('by hand, on a header Crux includes: bbb', report)
         self.assertNotIn('2000001', report)
 
     def test_report_lists_every_whole_file_replacement(self) -> None:
@@ -197,7 +197,7 @@ class CampaignIndexTest(unittest.TestCase):
         )
         report = self.index.report([cluster])
         self.assertIn(
-            'Brave overrides: w0.cc *, w1.cc *, w2.cc *, w3.cc *, w4.cc * '
+            'Crux overrides: w0.cc *, w1.cc *, w2.cc *, w3.cc *, w4.cc * '
             '(+4, none whole-file)',
             report,
         )
@@ -210,7 +210,7 @@ class CampaignIndexTest(unittest.TestCase):
         )
         report = self.index.report([cluster])
         self.assertIn(
-            'Brave overrides: w.cc *, p0.cc, p1.cc (+2, none whole-file)',
+            'Crux overrides: w.cc *, p0.cc, p1.cc (+2, none whole-file)',
             report,
         )
 

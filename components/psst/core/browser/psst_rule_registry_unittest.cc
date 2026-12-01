@@ -16,9 +16,9 @@
 #include "base/test/scoped_feature_list.h"
 #include "base/test/task_environment.h"
 #include "base/test/test_future.h"
-#include "brave/components/psst/core/browser/matched_rule.h"
-#include "brave/components/psst/core/browser/psst_rule_registry_impl.h"
-#include "brave/components/psst/core/common/features.h"
+#include "crux/components/psst/core/browser/matched_rule.h"
+#include "crux/components/psst/core/browser/psst_rule_registry_impl.h"
+#include "crux/components/psst/core/common/features.h"
 #include "testing/gmock/include/gmock/gmock.h"
 #include "testing/gtest/include/gtest/gtest.h"
 #include "url/gurl.h"
@@ -26,7 +26,7 @@
 namespace psst {
 
 namespace {
-// Test PSST rules file: brave/components/test/data/psst/psst.json
+// Test PSST rules file: crux/components/test/data/psst/psst.json
 constexpr size_t kTestPsstRulesCount = 3;
 constexpr char kPsstUserScriptName[] = "user.js";
 constexpr char kPsstPolicyScriptName[] = "policy.js";
@@ -51,7 +51,7 @@ class PsstRuleRegistryUnitTest : public testing::Test {
     base::FilePath test_data_dir =
         base::PathService::CheckedGet(base::DIR_SRC_TEST_DATA_ROOT);
     test_data_dir_base_ =
-        test_data_dir.AppendASCII("brave/components/test/data/psst");
+        test_data_dir.AppendASCII("crux/components/test/data/psst");
     scoped_feature_list_.InitAndEnableFeature(features::kEnablePsst);
   }
 

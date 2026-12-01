@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_TOOLS_MOCK_TOOL_PROVIDER_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_TOOLS_MOCK_TOOL_PROVIDER_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_TOOLS_MOCK_TOOL_PROVIDER_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_TOOLS_MOCK_TOOL_PROVIDER_H_
 
 #include <concepts>
 #include <cstdint>
@@ -13,8 +13,8 @@
 #include <vector>
 
 #include "base/memory/weak_ptr.h"
-#include "brave/components/ai_chat/core/browser/tools/tool.h"
-#include "brave/components/ai_chat/core/browser/tools/tool_provider.h"
+#include "crux/components/ai_chat/core/browser/tools/tool.h"
+#include "crux/components/ai_chat/core/browser/tools/tool_provider.h"
 #include "testing/gmock/include/gmock/gmock.h"
 
 namespace ai_chat {
@@ -57,4 +57,4 @@ class MockToolProvider : public ToolProvider {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_TOOLS_MOCK_TOOL_PROVIDER_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_TOOLS_MOCK_TOOL_PROVIDER_H_

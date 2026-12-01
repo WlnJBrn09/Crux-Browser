@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/engine/oai_parsing.h"
+#include "crux/components/ai_chat/core/browser/engine/oai_parsing.h"
 
 #include <utility>
 
 #include "base/json/json_writer.h"
 #include "base/logging.h"
 #include "base/strings/string_util.h"
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer.h"
-#include "brave/components/ai_chat/core/browser/tools/tool.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer.h"
+#include "crux/components/ai_chat/core/browser/tools/tool.h"
 #include "url/gurl.h"
 #include "url/url_constants.h"
 
@@ -97,7 +97,7 @@ std::optional<mojom::ContentBlockPtr> ParseContentBlockFromDict(
         mojom::TextContentBlock::New(*text));
   }
 
-  if (*type == "brave-chat.webSources") {
+  if (*type == "crux-chat.webSources") {
     std::vector<mojom::WebSourcePtr> sources;
     const base::ListValue* sources_list = dict.FindList("sources");
     if (sources_list) {
@@ -120,7 +120,7 @@ std::optional<mojom::ContentBlockPtr> ParseContentBlockFromDict(
                                ? GURL(*favicon_str)
                                : GURL(
                                      "chrome-untrusted://resources/"
-                                     "brave-icons/globe.svg");
+                                     "crux-icons/globe.svg");
 
         if (!url.is_valid() || !favicon_url.is_valid()) {
           DVLOG(2) << "Invalid URL in webSource";

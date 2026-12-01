@@ -12,4 +12,4 @@ substitutions:
       user to prevent that.
     preempt_function_impl:
       function_name: PlatformAuthNavigationThrottle::MaybeCreateAndAdd
-      return_if: brave::ShouldSkipPlatformAuth(registry)
+      return_if: crux::ShouldSkipPlatformAuth(registry)

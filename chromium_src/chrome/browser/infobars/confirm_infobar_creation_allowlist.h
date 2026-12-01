@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_INFOBARS_CONFIRM_INFOBAR_CREATION_ALLOWLIST_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_INFOBARS_CONFIRM_INFOBAR_CREATION_ALLOWLIST_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_INFOBARS_CONFIRM_INFOBAR_CREATION_ALLOWLIST_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_INFOBARS_CONFIRM_INFOBAR_CREATION_ALLOWLIST_H_
 
-namespace brave_ads {
+namespace crux_ads {
 class CreativeSearchResultAdClickedInfoBarDelegate;
-}  // namespace brave_ads
+}  // namespace crux_ads
 
 namespace ntp_background_images {
 class NewTabTakeoverInfoBarDelegate;
@@ -20,4 +20,4 @@ class PsstInfoBarDelegate;
 
 #include <chrome/browser/infobars/confirm_infobar_creation_allowlist.h>  // IWYU pragma: export
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_INFOBARS_CONFIRM_INFOBAR_CREATION_ALLOWLIST_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_INFOBARS_CONFIRM_INFOBAR_CREATION_ALLOWLIST_H_

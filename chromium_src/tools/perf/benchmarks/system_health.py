@@ -8,23 +8,23 @@ import override_utils
 # pylint: disable=undefined-variable, function-redefined
 
 
-def _add_brave_metrics(options):
-    options.ExtendTimelineBasedMetric(['braveNavigationMetric'])
+def _add_crux_metrics(options):
+    options.ExtendTimelineBasedMetric(['cruxNavigationMetric'])
     tracing_categories = options.config.chrome_trace_config.category_filter
-    tracing_categories.AddIncludedCategory('brave')
-    tracing_categories.AddIncludedCategory('brave.adblock')
-    tracing_categories.AddIncludedCategory('brave.ads')
-    tracing_categories.AddIncludedCategory('brave.news')
+    tracing_categories.AddIncludedCategory('crux')
+    tracing_categories.AddIncludedCategory('crux.adblock')
+    tracing_categories.AddIncludedCategory('crux.ads')
+    tracing_categories.AddIncludedCategory('crux.news')
     return options
 
 
 @override_utils.override_method(MobileCommonSystemHealth)
 def CreateCoreTimelineBasedMeasurementOptions(self, original_method):
-    return _add_brave_metrics(original_method(self))
+    return _add_crux_metrics(original_method(self))
 
 
 @override_utils.override_method(DesktopCommonSystemHealth)
 def CreateCoreTimelineBasedMeasurementOptions(  # noqa: F811
     self, original_method
 ):
-    return _add_brave_metrics(original_method(self))
+    return _add_crux_metrics(original_method(self))

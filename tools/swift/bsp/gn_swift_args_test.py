@@ -104,7 +104,7 @@ def main(argv):
     parser.add_argument(
         '--typecheck-all',
         action='store_true',
-        help='typecheck every target instead of Brave ones only (slow)',
+        help='typecheck every target instead of Crux ones only (slow)',
     )
     args = parser.parse_args(argv)
 
@@ -117,12 +117,12 @@ def main(argv):
         check_arguments_extractable(targets, source_root),
     ]
 
-    # Typechecking is the slow part, so by default only Brave's own targets are
+    # Typechecking is the slow part, so by default only Crux's own targets are
     # checked; upstream ones may not have been built in this output directory.
     to_typecheck = [
         target
         for target in targets
-        if args.typecheck_all or target.label.startswith('//brave')
+        if args.typecheck_all or target.label.startswith('//crux')
     ]
     if not to_typecheck:
         print('warning: no targets to typecheck')

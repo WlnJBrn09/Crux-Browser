@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/bookmarks/bookmark_bar_instructions_view.h"
+#include "crux/browser/ui/views/bookmarks/bookmark_bar_instructions_view.h"
 
 #include <algorithm>
 
-#include "brave/browser/ui/brave_view_ids.h"
-#include "brave/browser/ui/color/brave_color_id.h"
-#include "brave/browser/ui/color/color_palette.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/ui/crux_view_ids.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/browser/ui/color/color_palette.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/browser/defaults.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/themes/theme_properties.h"
@@ -45,7 +45,7 @@ int GetViewPadding() {
 BookmarkBarInstructionsView::BookmarkBarInstructionsView(
     BrowserWindowInterface* browser)
     : browser_(browser) {
-  SetID(BRAVE_VIEW_ID_BOOKMARK_IMPORT_INSTRUCTION_VIEW);
+  SetID(CRUX_VIEW_ID_BOOKMARK_IMPORT_INSTRUCTION_VIEW);
   instructions_ =
       new views::Label(l10n_util::GetStringUTF16(IDS_BOOKMARKS_NO_ITEMS),
                        kBookmarkBarTextContext);

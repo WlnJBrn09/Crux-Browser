@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_SYNC_ENGINE_SYNC_SCHEDULER_IMPL_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_SYNC_ENGINE_SYNC_SCHEDULER_IMPL_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_SYNC_ENGINE_SYNC_SCHEDULER_IMPL_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_SYNC_ENGINE_SYNC_SCHEDULER_IMPL_H_
 
 namespace syncer {
 
@@ -16,7 +16,7 @@ inline constexpr char kNigoriFolderNotReadyError[] =
 #include "components/sync/engine/sync_protocol_error.h"
 
 #define DoPollSyncCycleJob                                                   \
-  HandleBraveConfigurationFailure(                                           \
+  HandleCruxConfigurationFailure(                                           \
       const ModelNeutralState& model_neutral_state);                         \
   void SchedulePermanentlyDeleteAccount(                                     \
       base::OnceCallback<void(const SyncProtocolError&)> callback) override; \
@@ -28,4 +28,4 @@ inline constexpr char kNigoriFolderNotReadyError[] =
 
 #undef DoPollSyncCycleJob
 
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_SYNC_ENGINE_SYNC_SCHEDULER_IMPL_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_SYNC_ENGINE_SYNC_SCHEDULER_IMPL_H_

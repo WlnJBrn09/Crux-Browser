@@ -4,8 +4,8 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-# Script that prepares a Brave-specific version of the `policy_templates.zip`
-# file that folks expect for administering Brave via Windows group policy.
+# Script that prepares a Crux-specific version of the `policy_templates.zip`
+# file that folks expect for administering Crux via Windows group policy.
 #
 # For more info, see:
 # https://support.brave.app/hc/en-us/articles/360039248271-Group-Policy
@@ -70,7 +70,7 @@ def _pack_policy_templates(chrome_policy_zip, dest_zip):
                 for filename in filenames:
                     filepath = join(dirpath, filename)
                     arcname = relpath(filepath, tmp_dir).replace(
-                        'chrome', 'brave'
+                        'chrome', 'crux'
                     )
                     dest_zipfile.write(filepath, arcname=arcname)
 

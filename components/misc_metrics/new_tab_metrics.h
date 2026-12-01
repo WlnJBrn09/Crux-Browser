@@ -3,12 +3,12 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_MISC_METRICS_NEW_TAB_METRICS_H_
-#define BRAVE_COMPONENTS_MISC_METRICS_NEW_TAB_METRICS_H_
+#ifndef CRUX_COMPONENTS_MISC_METRICS_NEW_TAB_METRICS_H_
+#define CRUX_COMPONENTS_MISC_METRICS_NEW_TAB_METRICS_H_
 
 #include "base/timer/wall_clock_timer.h"
-#include "brave/components/brave_new_tab_ui/brave_new_tab_page.mojom.h"
-#include "brave/components/time_period_storage/weekly_storage.h"
+#include "crux/components/crux_new_tab_ui/crux_new_tab_page.mojom.h"
+#include "crux/components/time_period_storage/weekly_storage.h"
 #include "mojo/public/cpp/bindings/receiver_set.h"
 
 class PrefRegistrySimple;
@@ -17,13 +17,13 @@ class PrefService;
 namespace misc_metrics {
 
 inline constexpr char kNTPSearchEngineHistogramName[] =
-    "Brave.Search.WidgetDefault";
+    "Crux.Search.WidgetDefault";
 inline constexpr char kNTPSearchUsageHistogramName[] =
-    "Brave.Search.WidgetUsage";
+    "Crux.Search.WidgetUsage";
 inline constexpr char kNTPGoogleWidgetUsageHistogramName[] =
-    "Brave.Search.GoogleWidgetUsage";
+    "Crux.Search.GoogleWidgetUsage";
 
-class NewTabMetrics : public brave_new_tab_page::mojom::NewTabMetrics {
+class NewTabMetrics : public crux_new_tab_page::mojom::NewTabMetrics {
  public:
   explicit NewTabMetrics(PrefService* local_state);
   ~NewTabMetrics() override;
@@ -34,9 +34,9 @@ class NewTabMetrics : public brave_new_tab_page::mojom::NewTabMetrics {
   static void RegisterPrefs(PrefRegistrySimple* registry);
 
   void Bind(
-      mojo::PendingReceiver<brave_new_tab_page::mojom::NewTabMetrics> receiver);
+      mojo::PendingReceiver<crux_new_tab_page::mojom::NewTabMetrics> receiver);
 
-  // brave_new_tab_page::mojom::NewTabMetrics:
+  // crux_new_tab_page::mojom::NewTabMetrics:
   void ReportNTPSearchDefaultEngine(
       std::optional<int64_t> prepopulate_id) override;
   void ReportNTPSearchUsage(int64_t prepopulate_id) override;
@@ -44,7 +44,7 @@ class NewTabMetrics : public brave_new_tab_page::mojom::NewTabMetrics {
  private:
   void ReportCounts();
 
-  mojo::ReceiverSet<brave_new_tab_page::mojom::NewTabMetrics> receivers_;
+  mojo::ReceiverSet<crux_new_tab_page::mojom::NewTabMetrics> receivers_;
 
   WeeklyStorage usage_storage_;
 
@@ -53,4 +53,4 @@ class NewTabMetrics : public brave_new_tab_page::mojom::NewTabMetrics {
 
 }  // namespace misc_metrics
 
-#endif  // BRAVE_COMPONENTS_MISC_METRICS_NEW_TAB_METRICS_H_
+#endif  // CRUX_COMPONENTS_MISC_METRICS_NEW_TAB_METRICS_H_

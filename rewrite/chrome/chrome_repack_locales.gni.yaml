@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |
-      Add the Brave locale source patterns.
+      Add the Crux locale source patterns.
 
       The template declares its target through `target_name`, so the action
       is named by what declares it rather than by a literal name.
@@ -13,11 +13,11 @@ substitutions:
       target: target_name
       type: repack_locales
       list_name: source_patterns
-      literal: brave_locale_source_patterns
+      literal: crux_locale_source_patterns
 
-  - description: Add the Brave locale deps.
+  - description: Add the Crux locale deps.
     add_literal_to_list:
       target: target_name
       type: repack_locales
       list_name: deps
-      literal: brave_locale_deps
+      literal: crux_locale_deps

@@ -3,16 +3,16 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_PAYLOAD_GENERATOR_H_
-#define BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_PAYLOAD_GENERATOR_H_
+#ifndef CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_PAYLOAD_GENERATOR_H_
+#define CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_PAYLOAD_GENERATOR_H_
 
 #include <memory>
 #include <string>
 #include <vector>
 
 #include "base/values.h"
-#include "brave/components/web_discovery/browser/content_scraper.h"
-#include "brave/components/web_discovery/browser/patterns.h"
+#include "crux/components/web_discovery/browser/content_scraper.h"
+#include "crux/components/web_discovery/browser/patterns.h"
 
 namespace web_discovery {
 
@@ -33,4 +33,4 @@ base::DictValue GenerateAlivePayload(const ServerConfig& server_config,
 
 }  // namespace web_discovery
 
-#endif  // BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_PAYLOAD_GENERATOR_H_
+#endif  // CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_PAYLOAD_GENERATOR_H_

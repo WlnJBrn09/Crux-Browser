@@ -1,12 +1,12 @@
 diff --git a/base/test/BUILD.gn b/base/test/BUILD.gn
-index 3167b4f2dac1458a845a4b4d6d8bbae6d0387bff..d0047ff67b0451c3f4eb327062644e760985ef07 100644
+index 3167b4f2dac1458a845a4b4d6d8bbae6d0387bff..5db6ebb982f2425d2e3cdac732fd46dc624f5d0f 100644
 --- a/base/test/BUILD.gn
 +++ b/base/test/BUILD.gn
 @@ -2,6 +2,7 @@
  # Use of this source code is governed by a BSD-style license that can be
  # found in the LICENSE file.
  
-+import("//brave/base/sources.gni")
++import("//crux/base/sources.gni")
  import("//build/compiled_action.gni")
  import("//build/config/features.gni")
  import("//build/config/ui.gni")
@@ -14,7 +14,7 @@ index 3167b4f2dac1458a845a4b4d6d8bbae6d0387bff..d0047ff67b0451c3f4eb327062644e76
      "with_feature_override.cc",
      "with_feature_override.h",
    ]
-+  sources += brave_base_test_support_sources
++  sources += crux_base_test_support_sources
  
    configs += [ "//build/config:precompiled_headers" ]
  

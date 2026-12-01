@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/frame/horizontal_tab_strip_region_view.h b/chrome/browser/ui/views/frame/horizontal_tab_strip_region_view.h
-index dcb05e7fa4c1a2b3742683508b8ab49353b7aa5f..f61029abbb3c1baa23a4d19320e901dd77f41150 100644
+index dcb05e7fa4c1a2b3742683508b8ab49353b7aa5f..33b20f18228da2b2ffd8073648340d2be03e3f30 100644
 --- a/chrome/browser/ui/views/frame/horizontal_tab_strip_region_view.h
 +++ b/chrome/browser/ui/views/frame/horizontal_tab_strip_region_view.h
 @@ -7,6 +7,7 @@
@@ -18,9 +18,9 @@ index dcb05e7fa4c1a2b3742683508b8ab49353b7aa5f..f61029abbb3c1baa23a4d19320e901dd
 +  TabStripComboButton* GetComboButton() { return combo_button_; }
 +
   private:
-+  friend class BraveVerticalTabStripRegionView;
-+  friend class BraveTabStrip;
-+  friend class BraveHorizontalTabStripRegionView;
++  friend class CruxVerticalTabStripRegionView;
++  friend class CruxTabStrip;
++  friend class CruxHorizontalTabStripRegionView;
 +  FRIEND_TEST_ALL_PREFIXES(VerticalTabStripBrowserTest, MinHeight);
    // Updates the border padding for `new_tab_button_`.  This should be called
    // whenever any input of the computation of the border's sizing changes.

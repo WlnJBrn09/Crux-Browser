@@ -3,28 +3,28 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ai_chat/content_agent_tool_provider.h"
+#include "crux/browser/ai_chat/content_agent_tool_provider.h"
 
 #include <memory>
 #include <vector>
 
 #include "base/containers/fixed_flat_set.h"
-#include "brave/browser/ai_chat/ai_chat_enterprise_policy_checker.h"
-#include "brave/browser/ai_chat/tools/click_tool.h"
-#include "brave/browser/ai_chat/tools/drag_and_release_tool.h"
-#include "brave/browser/ai_chat/tools/history_tool.h"
-#include "brave/browser/ai_chat/tools/move_mouse_tool.h"
-#include "brave/browser/ai_chat/tools/navigation_tool.h"
-#include "brave/browser/ai_chat/tools/scroll_tool.h"
-#include "brave/browser/ai_chat/tools/select_tool.h"
-#include "brave/browser/ai_chat/tools/type_tool.h"
-#include "brave/browser/ai_chat/tools/wait_tool.h"
-#include "brave/components/ai_chat/content/browser/page_content_blocks.h"
-#include "brave/components/ai_chat/core/browser/tools/tool.h"
-#include "brave/components/ai_chat/core/browser/tools/tool_provider.h"
-#include "brave/components/ai_chat/core/browser/tools/tool_utils.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/ai_chat/core/common/features.h"
+#include "crux/browser/ai_chat/ai_chat_enterprise_policy_checker.h"
+#include "crux/browser/ai_chat/tools/click_tool.h"
+#include "crux/browser/ai_chat/tools/drag_and_release_tool.h"
+#include "crux/browser/ai_chat/tools/history_tool.h"
+#include "crux/browser/ai_chat/tools/move_mouse_tool.h"
+#include "crux/browser/ai_chat/tools/navigation_tool.h"
+#include "crux/browser/ai_chat/tools/scroll_tool.h"
+#include "crux/browser/ai_chat/tools/select_tool.h"
+#include "crux/browser/ai_chat/tools/type_tool.h"
+#include "crux/browser/ai_chat/tools/wait_tool.h"
+#include "crux/components/ai_chat/content/browser/page_content_blocks.h"
+#include "crux/components/ai_chat/core/browser/tools/tool.h"
+#include "crux/components/ai_chat/core/browser/tools/tool_provider.h"
+#include "crux/components/ai_chat/core/browser/tools/tool_utils.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/features.h"
 #include "chrome/browser/actor/actor_keyed_service.h"
 #include "chrome/browser/actor/actor_proto_conversion.h"
 #include "chrome/browser/actor/actor_task.h"
@@ -47,16 +47,16 @@
 #include "ui/base/page_transition_types.h"
 
 #if BUILDFLAG(ENABLE_CONTAINERS)
-#include "brave/browser/containers/containers_service_factory.h"
-#include "brave/components/containers/content/browser/storage_partition_utils.h"
-#include "brave/components/containers/core/browser/containers_service.h"
-#include "brave/components/containers/core/mojom/containers.mojom.h"
-#include "components/grit/brave_components_strings.h"
+#include "crux/browser/containers/containers_service_factory.h"
+#include "crux/components/containers/content/browser/storage_partition_utils.h"
+#include "crux/components/containers/core/browser/containers_service.h"
+#include "crux/components/containers/core/mojom/containers.mojom.h"
+#include "components/grit/crux_components_strings.h"
 #include "content/public/browser/storage_partition_config.h"
 #include "ui/base/l10n/l10n_util.h"
 #endif  // BUILDFLAG(ENABLE_CONTAINERS)
 
-static_assert(BUILDFLAG(ENABLE_BRAVE_AI_CHAT_AGENT_PROFILE));
+static_assert(BUILDFLAG(ENABLE_CRUX_AI_CHAT_AGENT_PROFILE));
 
 namespace ai_chat {
 

@@ -10,7 +10,7 @@ type UnionToIntersection<U> =
 declare global {
     // Global interface containing all available strings. This lets WebUIs
     // extend the available strings via
-    // import { MyStrings } from 'gen/components/grit/brave_components_webui_strings'
+    // import { MyStrings } from 'gen/components/grit/crux_components_webui_strings'
     // declare global {
     //   interface Strings {
     //     MyStrings: typeof MyStrings

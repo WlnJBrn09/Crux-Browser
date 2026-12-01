@@ -3,28 +3,28 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/webui/side_panel/customize_chrome/customize_toolbar/list_action_modifiers.h"
+#include "crux/browser/ui/webui/side_panel/customize_chrome/customize_toolbar/list_action_modifiers.h"
 
 #include <utility>
 #include <vector>
 
 #include "base/containers/fixed_flat_set.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/ui/screenshot/features.h"
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/brave_news/common/buildflags/buildflags.h"
-#include "brave/components/brave_rewards/core/buildflags/buildflags.h"
-#include "brave/components/brave_vpn/common/buildflags/buildflags.h"
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
-#include "brave/components/l10n/common/test/scoped_default_locale.h"
-#include "brave/components/speedreader/common/buildflags/buildflags.h"
-#include "brave/components/vector_icons/vector_icons.h"
+#include "crux/browser/ui/screenshot/features.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/crux_news/common/buildflags/buildflags.h"
+#include "crux/components/crux_rewards/core/buildflags/buildflags.h"
+#include "crux/components/crux_vpn/common/buildflags/buildflags.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
+#include "crux/components/l10n/common/test/scoped_default_locale.h"
+#include "crux/components/speedreader/common/buildflags/buildflags.h"
+#include "crux/components/vector_icons/vector_icons.h"
 #include "chrome/browser/sharing_hub/sharing_hub_features.h"
 #include "chrome/browser/ui/webui/util/image_util.h"
 #include "chrome/common/pref_names.h"
 #include "chrome/test/base/testing_profile.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/prefs/pref_service.h"
 #include "components/sync_preferences/testing_pref_service_syncable.h"
 #include "components/user_prefs/user_prefs.h"
@@ -38,35 +38,35 @@
 #include "ui/color/color_provider.h"
 #include "ui/gfx/image/image_skia.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-#include "brave/browser/brave_wallet/brave_wallet_context_utils.h"
-#include "brave/components/brave_wallet/browser/pref_names.h"
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+#include "crux/browser/crux_wallet/crux_wallet_context_utils.h"
+#include "crux/components/crux_wallet/browser/pref_names.h"
 #endif
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
-#include "brave/browser/brave_vpn/vpn_utils.h"
-#include "brave/components/brave_vpn/common/features.h"
-#include "brave/components/brave_vpn/common/pref_names.h"
-#include "brave/components/skus/common/features.h"
-#endif  // BUILDFLAG(ENABLE_BRAVE_VPN)
+#if BUILDFLAG(ENABLE_CRUX_VPN)
+#include "crux/browser/crux_vpn/vpn_utils.h"
+#include "crux/components/crux_vpn/common/features.h"
+#include "crux/components/crux_vpn/common/pref_names.h"
+#include "crux/components/skus/common/features.h"
+#endif  // BUILDFLAG(ENABLE_CRUX_VPN)
 
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-#include "brave/components/brave_news/common/pref_names.h"
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+#include "crux/components/crux_news/common/pref_names.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_REWARDS)
-#include "brave/browser/brave_rewards/rewards_util.h"
-#include "brave/components/brave_rewards/core/pref_names.h"
+#if BUILDFLAG(ENABLE_CRUX_REWARDS)
+#include "crux/browser/crux_rewards/rewards_util.h"
+#include "crux/components/crux_rewards/core/pref_names.h"
 #endif
 
 #if BUILDFLAG(ENABLE_SPEEDREADER)
-#include "brave/components/speedreader/common/features.h"
+#include "crux/components/speedreader/common/features.h"
 #endif
 
 using ActionId = side_panel::customize_chrome::mojom::ActionId;
@@ -85,12 +85,12 @@ class ListActionModifiersUnitTest : public testing::Test {
   ListActionModifiersUnitTest() {
     // Pin features the tests assume are on instead of relying on defaults.
     std::vector<base::test::FeatureRef> enabled{
-        screenshot::features::kBraveScreenshot};
+        screenshot::features::kCruxScreenshot};
 #if BUILDFLAG(ENABLE_AI_CHAT)
     enabled.push_back(ai_chat::features::kAIChat);
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
-    enabled.push_back(brave_vpn::features::kBraveVPN);
+#if BUILDFLAG(ENABLE_CRUX_VPN)
+    enabled.push_back(crux_vpn::features::kCruxVPN);
     enabled.push_back(skus::features::kSkusFeature);
 #endif
     feature_list_.InitWithFeatures(enabled, {});
@@ -105,7 +105,7 @@ class ListActionModifiersUnitTest : public testing::Test {
       });
 
   // Returns a vector of basic actions that are used as anchor points for
-  // modifying other actions. brave specific actions.
+  // modifying other actions. crux specific actions.
   std::vector<side_panel::customize_chrome::mojom::ActionPtr>
   GetBasicActions() {
     std::vector<side_panel::customize_chrome::mojom::ActionPtr> actions;
@@ -155,7 +155,7 @@ class ListActionModifiersUnitTest : public testing::Test {
   void TearDown() override { web_contents_ = nullptr; }
 
   base::test::ScopedFeatureList feature_list_;
-  brave_l10n::test::ScopedDefaultLocale scoped_locale_{"en_US"};
+  crux_l10n::test::ScopedDefaultLocale scoped_locale_{"en_US"};
   content::BrowserTaskEnvironment task_environment_;
   TestingProfile testing_profile_;
   content::TestWebContentsFactory test_web_contents_factory_;
@@ -245,9 +245,9 @@ TEST_F(ListActionModifiersUnitTest,
 #endif  // BUILDFLAG(ENABLE_SPEEDREADER)
 
 TEST_F(ListActionModifiersUnitTest,
-       ApplyBraveSpecificModifications_TabSearchShouldBeInNavigationCategory) {
+       ApplyCruxSpecificModifications_TabSearchShouldBeInNavigationCategory) {
   // Apply modifications
-  auto modified_actions = customize_chrome::ApplyBraveSpecificModifications(
+  auto modified_actions = customize_chrome::ApplyCruxSpecificModifications(
       web_contents_.get(), GetBasicActions());
 
   // Verify Tab Search is now in Navigation category and follows Side panel
@@ -263,9 +263,9 @@ TEST_F(ListActionModifiersUnitTest,
 }
 
 TEST_F(ListActionModifiersUnitTest,
-       ApplyBraveSpecificModifications_NewPrivateWindowShouldHaveCorrectIcon) {
+       ApplyCruxSpecificModifications_NewPrivateWindowShouldHaveCorrectIcon) {
   // Apply modifications
-  auto modified_actions = customize_chrome::ApplyBraveSpecificModifications(
+  auto modified_actions = customize_chrome::ApplyCruxSpecificModifications(
       web_contents_.get(), GetBasicActions());
 
   auto incognito_action_it =
@@ -287,8 +287,8 @@ TEST_F(ListActionModifiersUnitTest,
 
 TEST_F(
     ListActionModifiersUnitTest,
-    ApplyBraveSpecificModifications_ShowBookmarksShouldHaveCorrectDisplayName) {
-  auto modified_actions = customize_chrome::ApplyBraveSpecificModifications(
+    ApplyCruxSpecificModifications_ShowBookmarksShouldHaveCorrectDisplayName) {
+  auto modified_actions = customize_chrome::ApplyCruxSpecificModifications(
       web_contents_.get(), GetBasicActions());
 
   auto show_bookmarks_action_it =
@@ -301,12 +301,12 @@ TEST_F(
       l10n_util::GetStringUTF8(IDS_CUSTOMIZE_TOOLBAR_TOGGLE_BOOKMARKS_PANEL));
 }
 
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
+#if BUILDFLAG(ENABLE_CRUX_VPN)
 TEST_F(ListActionModifiersUnitTest,
-       ApplyBraveSpecificModifications_VPNShouldNotBeAddedWhenDisabled) {
+       ApplyCruxSpecificModifications_VPNShouldNotBeAddedWhenDisabled) {
   // VPN should be added while enabled.
-  ASSERT_TRUE(brave_vpn::IsBraveVPNEnabled(web_contents_->GetBrowserContext()));
-  auto modified_actions = customize_chrome::ApplyBraveSpecificModifications(
+  ASSERT_TRUE(crux_vpn::IsCruxVPNEnabled(web_contents_->GetBrowserContext()));
+  auto modified_actions = customize_chrome::ApplyCruxSpecificModifications(
       web_contents_.get(), GetBasicActions());
   auto vpn_action_it =
       std::ranges::find(modified_actions, ActionId::kShowVPN,
@@ -314,12 +314,12 @@ TEST_F(ListActionModifiersUnitTest,
   ASSERT_NE(vpn_action_it, modified_actions.end());
 
   // Disable VPN in prefs
-  prefs()->SetManagedPref(brave_vpn::prefs::kManagedBraveVPNDisabled,
+  prefs()->SetManagedPref(crux_vpn::prefs::kManagedCruxVPNDisabled,
                           base::Value(true));
   ASSERT_FALSE(
-      brave_vpn::IsBraveVPNEnabled(web_contents_->GetBrowserContext()));
+      crux_vpn::IsCruxVPNEnabled(web_contents_->GetBrowserContext()));
 
-  modified_actions = customize_chrome::ApplyBraveSpecificModifications(
+  modified_actions = customize_chrome::ApplyCruxSpecificModifications(
       web_contents_.get(), GetBasicActions());
   vpn_action_it =
       std::ranges::find(modified_actions, ActionId::kShowVPN,
@@ -327,15 +327,15 @@ TEST_F(ListActionModifiersUnitTest,
   // Show VPN action should not be present
   EXPECT_EQ(vpn_action_it, modified_actions.end());
 }
-#endif  // BUILDFLAG(ENABLE_BRAVE_VPN)
+#endif  // BUILDFLAG(ENABLE_CRUX_VPN)
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
 
 TEST_F(ListActionModifiersUnitTest,
-       ApplyBraveSpecificModifications_AIChatShouldNotBeAddedWhenDisabled) {
+       ApplyCruxSpecificModifications_AIChatShouldNotBeAddedWhenDisabled) {
   // AI Chat should be added while enabled.
   ASSERT_TRUE(ai_chat::IsAIChatEnabled(prefs()));
-  auto modified_actions = customize_chrome::ApplyBraveSpecificModifications(
+  auto modified_actions = customize_chrome::ApplyCruxSpecificModifications(
       web_contents_.get(), GetBasicActions());
 
   auto ai_chat_action_it =
@@ -348,7 +348,7 @@ TEST_F(ListActionModifiersUnitTest,
   ASSERT_FALSE(ai_chat::IsAIChatEnabled(prefs()));
 
   // AI Chat should not be added when disabled
-  modified_actions = customize_chrome::ApplyBraveSpecificModifications(
+  modified_actions = customize_chrome::ApplyCruxSpecificModifications(
       web_contents_.get(), GetBasicActions());
   ai_chat_action_it =
       std::ranges::find(modified_actions, ActionId::kShowAIChat,
@@ -358,13 +358,13 @@ TEST_F(ListActionModifiersUnitTest,
 
 #endif  // BUILDFLAG(ENABLE_AI_CHAT)
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
 TEST_F(ListActionModifiersUnitTest,
-       ApplyBraveSpecificModifications_WalletShouldNotBeAddedWhenDisabled) {
+       ApplyCruxSpecificModifications_WalletShouldNotBeAddedWhenDisabled) {
   // Wallet should be available by default.
   ASSERT_TRUE(
-      brave_wallet::IsAllowedForContext(web_contents_->GetBrowserContext()));
-  auto modified_actions = customize_chrome::ApplyBraveSpecificModifications(
+      crux_wallet::IsAllowedForContext(web_contents_->GetBrowserContext()));
+  auto modified_actions = customize_chrome::ApplyCruxSpecificModifications(
       web_contents_.get(), GetBasicActions());
   auto wallet_action_it =
       std::ranges::find(modified_actions, ActionId::kShowWallet,
@@ -372,12 +372,12 @@ TEST_F(ListActionModifiersUnitTest,
   ASSERT_NE(wallet_action_it, modified_actions.end());
 
   // Disable Wallet in prefs.
-  prefs()->SetManagedPref(brave_wallet::kBraveWalletDisabledByPolicy,
+  prefs()->SetManagedPref(crux_wallet::kCruxWalletDisabledByPolicy,
                           base::Value(true));
   ASSERT_FALSE(
-      brave_wallet::IsAllowedForContext(web_contents_->GetBrowserContext()));
+      crux_wallet::IsAllowedForContext(web_contents_->GetBrowserContext()));
 
-  modified_actions = customize_chrome::ApplyBraveSpecificModifications(
+  modified_actions = customize_chrome::ApplyCruxSpecificModifications(
       web_contents_.get(), GetBasicActions());
   wallet_action_it =
       std::ranges::find(modified_actions, ActionId::kShowWallet,
@@ -387,13 +387,13 @@ TEST_F(ListActionModifiersUnitTest,
 }
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_REWARDS)
+#if BUILDFLAG(ENABLE_CRUX_REWARDS)
 TEST_F(ListActionModifiersUnitTest,
-       ApplyBraveSpecificModifications_RewardsShouldNotBeAddedWhenDisabled) {
+       ApplyCruxSpecificModifications_RewardsShouldNotBeAddedWhenDisabled) {
   // Rewards should be added by default(Rewards enabled by default)
-  ASSERT_TRUE(brave_rewards::IsSupportedForProfile(
+  ASSERT_TRUE(crux_rewards::IsSupportedForProfile(
       Profile::FromBrowserContext(web_contents_->GetBrowserContext())));
-  auto modified_actions = customize_chrome::ApplyBraveSpecificModifications(
+  auto modified_actions = customize_chrome::ApplyCruxSpecificModifications(
       web_contents_.get(), GetBasicActions());
   auto rewards_action_it =
       std::ranges::find(modified_actions, ActionId::kShowReward,
@@ -401,12 +401,12 @@ TEST_F(ListActionModifiersUnitTest,
   ASSERT_NE(rewards_action_it, modified_actions.end());
 
   // Disable Rewards using managed pref
-  prefs()->SetManagedPref(brave_rewards::prefs::kDisabledByPolicy,
+  prefs()->SetManagedPref(crux_rewards::prefs::kDisabledByPolicy,
                           base::Value(true));
   ASSERT_TRUE(
-      prefs()->IsManagedPreference(brave_rewards::prefs::kDisabledByPolicy));
+      prefs()->IsManagedPreference(crux_rewards::prefs::kDisabledByPolicy));
 
-  modified_actions = customize_chrome::ApplyBraveSpecificModifications(
+  modified_actions = customize_chrome::ApplyCruxSpecificModifications(
       web_contents_.get(), GetBasicActions());
   rewards_action_it =
       std::ranges::find(modified_actions, ActionId::kShowReward,
@@ -414,14 +414,14 @@ TEST_F(ListActionModifiersUnitTest,
   // Show Rewards action should not be present
   EXPECT_EQ(rewards_action_it, modified_actions.end());
 }
-#endif  // BUILDFLAG(ENABLE_BRAVE_REWARDS)
+#endif  // BUILDFLAG(ENABLE_CRUX_REWARDS)
 
 TEST_F(ListActionModifiersUnitTest,
-       ApplyBraveSpecificModifications_ScreenshotNotAddedWhenFeatureDisabled) {
+       ApplyCruxSpecificModifications_ScreenshotNotAddedWhenFeatureDisabled) {
   base::test::ScopedFeatureList feature_list;
-  feature_list.InitAndDisableFeature(screenshot::features::kBraveScreenshot);
+  feature_list.InitAndDisableFeature(screenshot::features::kCruxScreenshot);
   ASSERT_FALSE(screenshot::features::IsScreenshotEnabled());
-  auto modified_actions = customize_chrome::ApplyBraveSpecificModifications(
+  auto modified_actions = customize_chrome::ApplyCruxSpecificModifications(
       web_contents_.get(), GetBasicActions());
   auto screenshot_it =
       std::ranges::find(modified_actions, ActionId::kShowScreenshot,
@@ -430,9 +430,9 @@ TEST_F(ListActionModifiersUnitTest,
 }
 
 TEST_F(ListActionModifiersUnitTest,
-       ApplyBraveSpecificModifications_ScreenshotAddedWhenFeatureEnabled) {
+       ApplyCruxSpecificModifications_ScreenshotAddedWhenFeatureEnabled) {
   ASSERT_TRUE(screenshot::features::IsScreenshotEnabled());
-  auto modified_actions = customize_chrome::ApplyBraveSpecificModifications(
+  auto modified_actions = customize_chrome::ApplyCruxSpecificModifications(
       web_contents_.get(), GetBasicActions());
   auto screenshot_it =
       std::ranges::find(modified_actions, ActionId::kShowScreenshot,
@@ -443,9 +443,9 @@ TEST_F(ListActionModifiersUnitTest,
 }
 
 TEST_F(ListActionModifiersUnitTest,
-       ApplyBraveSpecificModifications_VerticalTabToggleNotAddedByDefault) {
-  ASSERT_FALSE(prefs()->GetBoolean(brave_tabs::kVerticalTabsEnabled));
-  auto modified_actions = customize_chrome::ApplyBraveSpecificModifications(
+       ApplyCruxSpecificModifications_VerticalTabToggleNotAddedByDefault) {
+  ASSERT_FALSE(prefs()->GetBoolean(crux_tabs::kVerticalTabsEnabled));
+  auto modified_actions = customize_chrome::ApplyCruxSpecificModifications(
       web_contents_.get(), GetBasicActions());
   auto toggle_it = std::ranges::find(
       modified_actions, ActionId::kShowVerticalTabToggleButton,
@@ -455,9 +455,9 @@ TEST_F(ListActionModifiersUnitTest,
 
 TEST_F(
     ListActionModifiersUnitTest,
-    ApplyBraveSpecificModifications_VerticalTabToggleAddedWhenVerticalTabsEnabled) {
-  prefs()->SetBoolean(brave_tabs::kVerticalTabsEnabled, true);
-  auto modified_actions = customize_chrome::ApplyBraveSpecificModifications(
+    ApplyCruxSpecificModifications_VerticalTabToggleAddedWhenVerticalTabsEnabled) {
+  prefs()->SetBoolean(crux_tabs::kVerticalTabsEnabled, true);
+  auto modified_actions = customize_chrome::ApplyCruxSpecificModifications(
       web_contents_.get(), GetBasicActions());
   auto toggle_it = std::ranges::find(
       modified_actions, ActionId::kShowVerticalTabToggleButton,
@@ -468,27 +468,27 @@ TEST_F(
 }
 
 TEST_F(ListActionModifiersUnitTest,
-       ApplyBraveSpecificModifications_ComprehensiveOrderTest) {
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
-  ASSERT_TRUE(brave_vpn::IsBraveVPNEnabled(web_contents_->GetBrowserContext()));
-#endif  // BUILDFLAG(ENABLE_BRAVE_VPN)
+       ApplyCruxSpecificModifications_ComprehensiveOrderTest) {
+#if BUILDFLAG(ENABLE_CRUX_VPN)
+  ASSERT_TRUE(crux_vpn::IsCruxVPNEnabled(web_contents_->GetBrowserContext()));
+#endif  // BUILDFLAG(ENABLE_CRUX_VPN)
 #if BUILDFLAG(ENABLE_AI_CHAT)
   ASSERT_TRUE(ai_chat::IsAIChatEnabled(prefs()));
 #endif  // BUILDFLAG(ENABLE_AI_CHAT)
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
   ASSERT_TRUE(
-      brave_wallet::IsAllowedForContext(web_contents_->GetBrowserContext()));
+      crux_wallet::IsAllowedForContext(web_contents_->GetBrowserContext()));
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_REWARDS)
-  ASSERT_TRUE(brave_rewards::IsSupportedForProfile(
+#if BUILDFLAG(ENABLE_CRUX_REWARDS)
+  ASSERT_TRUE(crux_rewards::IsSupportedForProfile(
       Profile::FromBrowserContext(web_contents_->GetBrowserContext())));
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
   ASSERT_TRUE(
-      !prefs()->GetBoolean(brave_news::prefs::kBraveNewsDisabledByPolicy));
+      !prefs()->GetBoolean(crux_news::prefs::kCruxNewsDisabledByPolicy));
 #endif
 
-  auto modified_actions = customize_chrome::ApplyBraveSpecificModifications(
+  auto modified_actions = customize_chrome::ApplyCruxSpecificModifications(
       web_contents_.get(), GetBasicActions());
   EXPECT_THAT(
       modified_actions,
@@ -496,22 +496,22 @@ TEST_F(ListActionModifiersUnitTest,
           EqId(ActionId::kForward), EqId(ActionId::kShowAddBookmarkButton),
           EqId(ActionId::kNewIncognitoWindow), EqId(ActionId::kShowSidePanel),
           EqId(ActionId::kTabSearch),
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
           EqId(ActionId::kShowWallet),
 #endif
 #if BUILDFLAG(ENABLE_AI_CHAT)
           EqId(ActionId::kShowAIChat),
 #endif  // BUILDFLAG(ENABLE_AI_CHAT)
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
+#if BUILDFLAG(ENABLE_CRUX_VPN)
           EqId(ActionId::kShowVPN),
-#endif  // BUILDFLAG(ENABLE_BRAVE_VPN)
+#endif  // BUILDFLAG(ENABLE_CRUX_VPN)
           EqId(ActionId::kShowScreenshot), EqId(ActionId::kShowBookmarks),
           EqId(ActionId::kDevTools),
-#if BUILDFLAG(ENABLE_BRAVE_REWARDS)
+#if BUILDFLAG(ENABLE_CRUX_REWARDS)
           EqId(ActionId::kShowReward),
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-          EqId(ActionId::kShowBraveNews),
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+          EqId(ActionId::kShowCruxNews),
 #endif
           EqId(ActionId::kShowPwaInstall)));
 }

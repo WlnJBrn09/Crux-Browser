@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_PSST_CORE_BROWSER_PSST_LOG_SERVICE_H_
-#define BRAVE_COMPONENTS_PSST_CORE_BROWSER_PSST_LOG_SERVICE_H_
+#ifndef CRUX_COMPONENTS_PSST_CORE_BROWSER_PSST_LOG_SERVICE_H_
+#define CRUX_COMPONENTS_PSST_CORE_BROWSER_PSST_LOG_SERVICE_H_
 
 #include <cstddef>
 #include <cstdint>
@@ -17,14 +17,14 @@
 #include "base/observer_list.h"
 #include "base/observer_list_types.h"
 #include "base/values.h"
-#include "brave/components/psst/core/common/psst_ui_common.mojom.h"
+#include "crux/components/psst/core/common/psst_ui_common.mojom.h"
 #include "components/keyed_service/core/keyed_service.h"
 #include "url/gurl.h"
 
 namespace psst {
 
 // Single in-memory timeline of PSST flow diagnostics for one profile, shown on
-// brave://psst-internals. Both the browser-side flow
+// crux://psst-internals. Both the browser-side flow
 // (`PsstTabWebContentsObserver`) and the injected user/policy scripts (via
 // `mojom::PsstLogSink`) write here, so their entries interleave in order.
 //
@@ -87,4 +87,4 @@ class PsstLogService : public KeyedService {
 
 }  // namespace psst
 
-#endif  // BRAVE_COMPONENTS_PSST_CORE_BROWSER_PSST_LOG_SERVICE_H_
+#endif  // CRUX_COMPONENTS_PSST_CORE_BROWSER_PSST_LOG_SERVICE_H_

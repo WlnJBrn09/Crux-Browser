@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/extensions/extensions_menu_item_view.h b/chrome/browser/ui/views/extensions/extensions_menu_item_view.h
-index f6f59e9ee313b01bbb77243647c4697d67748dff..aee9f46a6f4e96cbb362e8351bb4f1bec282459e 100644
+index f6f59e9ee313b01bbb77243647c4697d67748dff..2be6881e462b5ec6c7ab2a68d9935f5bdc8a9cc6 100644
 --- a/chrome/browser/ui/views/extensions/extensions_menu_item_view.h
 +++ b/chrome/browser/ui/views/extensions/extensions_menu_item_view.h
 @@ -38,7 +38,7 @@ class ExtensionMenuItemView : public views::FlexLayoutView,
@@ -15,7 +15,7 @@ index f6f59e9ee313b01bbb77243647c4697d67748dff..aee9f46a6f4e96cbb362e8351bb4f1be
    HoverButton* pin_button_for_testing();
  
   private:
-+  friend class BraveExtensionMenuItemView;
++  friend class CruxExtensionMenuItemView;
    // ExtensionContextMenuController::Observer:
    void OnContextMenuShown() override;
    void OnContextMenuClosed() override;

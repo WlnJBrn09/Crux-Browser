@@ -3,12 +3,12 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-import brave_chromium_utils
+import crux_chromium_utils
 import override_utils
 
 # Get gn arg to enable WebAPI probes.
-_IS_PG_WEBAPI_PROBES_ENABLED = brave_chromium_utils.get_json_value(
-    "gn_args_page_graph.json", "enable_brave_page_graph_webapi_probes"
+_IS_PG_WEBAPI_PROBES_ENABLED = crux_chromium_utils.get_json_value(
+    "gn_args_page_graph.json", "enable_crux_page_graph_webapi_probes"
 )
 
 

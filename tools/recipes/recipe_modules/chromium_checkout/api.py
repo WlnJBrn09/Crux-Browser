@@ -260,7 +260,7 @@ class ChromiumCheckoutApi(RecipeApi):
         self.m.step('gclient sync', sync_cmd, cwd=chromium_src)
 
     def _pin_win_toolchain_hash(self, chromium_src: Path) -> None:
-        """Point `GYP_MSVS_HASH_<hash>` at Brave's republished toolchain.
+        """Point `GYP_MSVS_HASH_<hash>` at Crux's republished toolchain.
 
         `build/vs_toolchain.py` pins a `TOOLCHAIN_HASH`, which the
         `win_toolchain` gclient hook resolves to `<TOOLCHAIN_HASH>.zip` on
@@ -268,7 +268,7 @@ class ChromiumCheckoutApi(RecipeApi):
         `DEPOT_TOOLS_WIN_TOOLCHAIN_BASE_URL` points the hook at our own bucket.
         `GYP_MSVS_HASH_<TOOLCHAIN_HASH>` is the override
         `_GetDesiredVsToolchainHashes` (in `build/vs_toolchain.py`) reads to
-        substitute a different hash, so setting it to the hash Brave actually
+        substitute a different hash, so setting it to the hash Crux actually
         published the archive under.
 
         Nothing is set if an index with cannot be found with a redirect.

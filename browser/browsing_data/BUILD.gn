@@ -3,14 +3,14 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at http://mozilla.org/MPL/2.0/.
 
-import("//brave/components/ai_chat/core/common/buildflags/buildflags.gni")
-import("//brave/components/brave_news/common/buildflags/buildflags.gni")
-import("//brave/components/containers/buildflags/buildflags.gni")
+import("//crux/components/ai_chat/core/common/buildflags/buildflags.gni")
+import("//crux/components/crux_news/common/buildflags/buildflags.gni")
+import("//crux/components/containers/buildflags/buildflags.gni")
 
 source_set("browsing_data") {
   sources = [
-    "brave_browsing_data_remover_delegate.cc",
-    "brave_browsing_data_remover_delegate.h",
+    "crux_browsing_data_remover_delegate.cc",
+    "crux_browsing_data_remover_delegate.h",
   ]
 
   public_deps = [
@@ -20,14 +20,14 @@ source_set("browsing_data") {
 
   deps = [
     ":clear_browsing_data",
-    "//brave/browser/misc_metrics",
-    "//brave/browser/serp_metrics",
-    "//brave/components/ai_chat/core/common/buildflags",
-    "//brave/components/brave_news/common/buildflags",
-    "//brave/components/containers/buildflags",
-    "//brave/components/content_settings/core/common",
-    "//brave/components/misc_metrics",
-    "//brave/components/serp_metrics",
+    "//crux/browser/misc_metrics",
+    "//crux/browser/serp_metrics",
+    "//crux/components/ai_chat/core/common/buildflags",
+    "//crux/components/crux_news/common/buildflags",
+    "//crux/components/containers/buildflags",
+    "//crux/components/content_settings/core/common",
+    "//crux/components/misc_metrics",
+    "//crux/components/serp_metrics",
     "//chrome/browser/browsing_data:constants",
     "//chrome/browser/content_settings:content_settings_factory",
     "//chrome/browser/profiles:profile",
@@ -43,38 +43,38 @@ source_set("browsing_data") {
 
   if (enable_ai_chat) {
     deps += [
-      "//brave/browser/ai_chat",
-      "//brave/components/ai_chat/core/browser",
+      "//crux/browser/ai_chat",
+      "//crux/components/ai_chat/core/browser",
     ]
   }
 
-  if (enable_brave_news) {
+  if (enable_crux_news) {
     deps += [
-      "//brave/browser/brave_news",
-      "//brave/components/brave_news/browser",
+      "//crux/browser/crux_news",
+      "//crux/components/crux_news/browser",
     ]
   }
 
   if (enable_containers) {
     deps += [
-      "//brave/browser/containers",
-      "//brave/components/containers/content/browser",
-      "//brave/components/containers/core/browser",
-      "//brave/components/containers/core/common",
+      "//crux/browser/containers",
+      "//crux/components/containers/content/browser",
+      "//crux/components/containers/core/browser",
+      "//crux/components/containers/core/common",
     ]
   }
 }
 
 source_set("clear_browsing_data") {
   sources = [
-    "brave_clear_browsing_data.cc",
-    "brave_clear_browsing_data.h",
+    "crux_clear_browsing_data.cc",
+    "crux_clear_browsing_data.h",
   ]
 
   deps = [
     "//base",
-    "//brave/components/ai_chat/core/common/buildflags",
-    "//brave/components/containers/buildflags",
+    "//crux/components/ai_chat/core/common/buildflags",
+    "//crux/components/containers/buildflags",
     "//chrome/browser:browser_process",
     "//chrome/browser/browsing_data:constants",
     "//chrome/browser/lifetime",
@@ -88,8 +88,8 @@ source_set("clear_browsing_data") {
 
   if (enable_containers) {
     deps += [
-      "//brave/browser/containers",
-      "//brave/components/containers/core/common",
+      "//crux/browser/containers",
+      "//crux/components/containers/core/common",
     ]
   }
 }
@@ -99,8 +99,8 @@ source_set("browser_tests") {
 
   if (!is_android) {
     sources = [
-      "//brave/browser/browsing_data/brave_browsing_data_remover_browsertest.cc",
-      "//brave/browser/browsing_data/brave_clear_browsing_data_browsertest.cc",
+      "//crux/browser/browsing_data/crux_browsing_data_remover_browsertest.cc",
+      "//crux/browser/browsing_data/crux_clear_browsing_data_browsertest.cc",
     ]
 
     defines = [ "HAS_OUT_OF_PROC_TEST_RUNNER" ]

@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_PROFILES_PROFILE_MANAGER_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_PROFILES_PROFILE_MANAGER_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_PROFILES_PROFILE_MANAGER_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_PROFILES_PROFILE_MANAGER_H_
 
 #define GetLastOpenedProfiles           \
   GetLastOpenedProfiles_ChromiumImpl(); \
@@ -18,7 +18,7 @@
 #define SetProfileAsLastUsed virtual SetProfileAsLastUsed
 #define TestingProfileManager \
   TestingProfileManager;      \
-  friend class BraveProfileManager
+  friend class CruxProfileManager
 
 #include <chrome/browser/profiles/profile_manager.h>  // IWYU pragma: export
 #undef TestingProfileManager
@@ -31,4 +31,4 @@
 #undef GetNumberOfProfiles
 #undef GetLastOpenedProfiles
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_PROFILES_PROFILE_MANAGER_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_PROFILES_PROFILE_MANAGER_H_

@@ -10,12 +10,12 @@ import fs from 'node:fs'
 import path from 'node:path'
 
 const FORWARD_ENV_CONFIG_VARS_TO_GN_ARGS = [
-  'brave_android_developer_options_code',
-  'brave_google_api_key',
-  'brave_safebrowsing_api_key',
-  'brave_services_key',
-  'brave_stats_api_key',
-  'brave_sync_endpoint',
+  'crux_android_developer_options_code',
+  'crux_google_api_key',
+  'crux_safebrowsing_api_key',
+  'crux_services_key',
+  'crux_stats_api_key',
+  'crux_sync_endpoint',
   'concurrent_links',
   'dcheck_always_on',
   'enable_updater',
@@ -32,12 +32,12 @@ const FORWARD_ENV_CONFIG_VARS_TO_GN_ARGS = [
   'webcompat_report_api_endpoint',
   'use_clang_coverage',
   'coverage_instrumentation_input_file',
-  'is_brave_origin_branded',
+  'is_crux_origin_branded',
 ]
 
 export function getBuildArgs(config: Config) {
   let args: Record<string, any> = {
-    'import("//brave/build/args/brave_defaults.gni")': null,
+    'import("//crux/build/args/crux_defaults.gni")': null,
     is_asan: config.isAsan(),
     is_lsan: config.isLsan(),
     enable_full_stack_frames_for_profiling: config.isAsan(),
@@ -51,7 +51,7 @@ export function getBuildArgs(config: Config) {
     target_cpu: config.targetArch,
     is_official_build: config.isOfficialBuild(),
     is_debug: config.isDebug(),
-    brave_channel: config.channel,
+    crux_channel: config.channel,
     enable_hangout_services_extension: config.enable_hangout_services_extension,
     enable_cdm_host_verification: config.enableCDMHostVerification(),
     skip_signing: !config.shouldSign(),
@@ -61,21 +61,21 @@ export function getBuildArgs(config: Config) {
   }
 
   if (config.targetOS !== 'ios') {
-    args['import("//brave/build/args/blink_platform_defaults.gni")'] = null
-    if (config.isBraveOriginBranded) {
-      args['import("//brave/build/args/brave_origin/branding_defaults.gni")'] =
+    args['import("//crux/build/args/blink_platform_defaults.gni")'] = null
+    if (config.isCruxOriginBranded) {
+      args['import("//crux/build/args/crux_origin/branding_defaults.gni")'] =
         null
     } else {
-      args['import("//brave/build/args/branding_defaults.gni")'] = null
+      args['import("//crux/build/args/branding_defaults.gni")'] = null
     }
   } else {
-    args['import("//brave/build/args/ios_defaults.gni")'] = null
+    args['import("//crux/build/args/ios_defaults.gni")'] = null
   }
   if (config.targetOS === 'android') {
-    args['import("//brave/build/args/android_defaults.gni")'] = null
+    args['import("//crux/build/args/android_defaults.gni")'] = null
   }
   if (config.targetOS !== 'ios' && config.targetOS !== 'android') {
-    args['import("//brave/build/args/desktop_defaults.gni")'] = null
+    args['import("//crux/build/args/desktop_defaults.gni")'] = null
   }
 
   config.forwardEnvConfigVarsToObject(FORWARD_ENV_CONFIG_VARS_TO_GN_ARGS, args)
@@ -91,7 +91,7 @@ export function getBuildArgs(config: Config) {
     args.dcheck_always_on = false
   }
 
-  if (!config.isBraveReleaseBuild()) {
+  if (!config.isCruxReleaseBuild()) {
     args.chrome_pgo_phase = 0
 
     // Don't randomize mojom message ids. When randomization is enabled, all
@@ -108,7 +108,7 @@ export function getBuildArgs(config: Config) {
   }
 
   if (config.ignorePatchVersionNumber) {
-    assert(!config.isBraveReleaseBuild())
+    assert(!config.isCruxReleaseBuild())
 
     // Allow dummy LASTCHANGE to be set. When the real LASTCHANGE is used, ~2300
     // targets are rebuilt with each version bump.
@@ -127,13 +127,13 @@ export function getBuildArgs(config: Config) {
         args.notary_password = config.notary_password
       }
     } else if (config.targetOS === 'android') {
-      args.brave_android_keystore_path = config.braveAndroidKeystorePath
-      args.brave_android_keystore_name = config.braveAndroidKeystoreName
-      args.brave_android_keystore_password = config.braveAndroidKeystorePassword
-      args.brave_android_key_password = config.braveAndroidKeyPassword
-      if (config.braveAndroidPkcs11Provider && config.braveAndroidPkcs11Alias) {
-        args.brave_android_pkcs11_provider = config.braveAndroidPkcs11Provider
-        args.brave_android_pkcs11_alias = config.braveAndroidPkcs11Alias
+      args.crux_android_keystore_path = config.cruxAndroidKeystorePath
+      args.crux_android_keystore_name = config.cruxAndroidKeystoreName
+      args.crux_android_keystore_password = config.cruxAndroidKeystorePassword
+      args.crux_android_key_password = config.cruxAndroidKeyPassword
+      if (config.cruxAndroidPkcs11Provider && config.cruxAndroidPkcs11Alias) {
+        args.crux_android_pkcs11_provider = config.cruxAndroidPkcs11Provider
+        args.crux_android_pkcs11_alias = config.cruxAndroidPkcs11Alias
       }
     }
   }
@@ -246,9 +246,9 @@ export function getBuildArgs(config: Config) {
       config.targetAndroidOutputFormat
       || (config.buildConfig === 'Release' ? 'aab' : 'apk')
 
-    args.brave_android_developer_options_code =
-      config.braveAndroidDeveloperOptionsCode
-    args.brave_safebrowsing_api_key = config.braveAndroidSafeBrowsingApiKey
+    args.crux_android_developer_options_code =
+      config.cruxAndroidDeveloperOptionsCode
+    args.crux_safebrowsing_api_key = config.cruxAndroidSafeBrowsingApiKey
 
     args.android_aab_to_apk = config.androidAabToApk
 
@@ -286,15 +286,15 @@ export function getBuildArgs(config: Config) {
     if (config.targetEnvironment) {
       args.target_environment = config.targetEnvironment
     }
-    if (config.braveIOSMarketingPatchVersion) {
-      args.brave_ios_marketing_version_patch =
-        config.braveIOSMarketingPatchVersion
+    if (config.cruxIOSMarketingPatchVersion) {
+      args.crux_ios_marketing_version_patch =
+        config.cruxIOSMarketingPatchVersion
     }
     // Component builds are not supported for iOS:
     // https://chromium.googlesource.com/chromium/src/+/master/docs/component_build.md
     args.is_component_build = false
 
-    if (!config.isBraveReleaseBuild() && config.isDebug()) {
+    if (!config.isCruxReleaseBuild() && config.isDebug()) {
       // When building locally iOS needs dSYMs in order for Xcode to map source
       // files correctly since we are using a framework build, however this step
       // takes a lot of extra time even with incremental builds so only generate
@@ -306,10 +306,10 @@ export function getBuildArgs(config: Config) {
       }
     }
 
-    args.brave_ios_developer_options_code = config.braveIOSDeveloperOptionsCode
+    args.crux_ios_developer_options_code = config.cruxIOSDeveloperOptionsCode
 
     delete args.enable_hangout_services_extension
-    delete args.brave_google_api_key
+    delete args.crux_google_api_key
     delete args.use_blink_v8_binding_new_idl_interface
     delete args.v8_enable_verify_heap
     delete args.service_key_stt

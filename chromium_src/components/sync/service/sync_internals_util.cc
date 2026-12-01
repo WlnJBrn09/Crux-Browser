@@ -6,7 +6,7 @@
 #include "components/sync/service/sync_internals_util.h"
 
 #include "base/check_op.h"
-#include "brave/components/sync/service/brave_sync_service_impl.h"
+#include "crux/components/sync/service/crux_sync_service_impl.h"
 
 #define ConstructAboutInformation ConstructAboutInformation_ChromiumImpl
 #include <components/sync/service/sync_internals_util.cc>
@@ -18,18 +18,18 @@ base::DictValue ConstructAboutInformation(
     IncludeSensitiveData include_sensitive_data,
     SyncService* service,
     const std::string& channel) {
-  using GetSeedStatusEnum = BraveSyncServiceImpl::GetSeedStatusEnum;
+  using GetSeedStatusEnum = CruxSyncServiceImpl::GetSeedStatusEnum;
   auto about_info = ConstructAboutInformation_ChromiumImpl(
       include_sensitive_data, service, channel);
 
-  Section section_brave_sync("Brave Sync", /*is_sensitive=*/false);
+  Section section_crux_sync("Crux Sync", /*is_sensitive=*/false);
 
   base::ListValue* details = about_info.FindList(kDetailsKey);
   DCHECK_NE(details, nullptr);
 
-  BraveSyncServiceImpl* brave_sync_service =
-      static_cast<BraveSyncServiceImpl*>(service);
-  auto seed = brave_sync_service->GetSeed();
+  CruxSyncServiceImpl* crux_sync_service =
+      static_cast<CruxSyncServiceImpl*>(service);
+  auto seed = crux_sync_service->GetSeed();
   // If the passphrase has been set, either we can see it or we failed to
   // decrypt it
   bool is_passphrase_set_val;
@@ -40,26 +40,26 @@ base::DictValue ConstructAboutInformation(
   }
 
   Stat<bool>* is_passphrase_set =
-      section_brave_sync.AddBoolStat("Passphrase is set");
+      section_crux_sync.AddBoolStat("Passphrase is set");
   is_passphrase_set->Set(is_passphrase_set_val);
   // OSCrypt behavior varies depending on OS. It is possible that
   // OSCrypt::IsEncryptionAvailable reports false, but OSCrypt::DecryptString
   // succeeds. So put the additional field with actual decryption result.
   if (!seed.has_value() && seed.error() == GetSeedStatusEnum::kDecryptFailed) {
     Stat<bool>* failed_to_decrypt_passphrase =
-        section_brave_sync.AddBoolStat("Passphrase decryption failed");
+        section_crux_sync.AddBoolStat("Passphrase decryption failed");
     failed_to_decrypt_passphrase->Set(true);
   }
 
   Stat<bool>* is_os_encryption_available =
-      section_brave_sync.AddBoolStat("OS encryption available");
-  is_os_encryption_available->Set(brave_sync_service->IsEncryptionAvailable());
+      section_crux_sync.AddBoolStat("OS encryption available");
+  is_os_encryption_available->Set(crux_sync_service->IsEncryptionAvailable());
 
   Stat<std::string>* leave_chain_details =
-      section_brave_sync.AddStringStat("Leave chain details");
-  leave_chain_details->Set(brave_sync_service->prefs().GetLeaveChainDetails());
+      section_crux_sync.AddStringStat("Leave chain details");
+  leave_chain_details->Set(crux_sync_service->prefs().GetLeaveChainDetails());
 
-  details->Append(section_brave_sync.ToValue());
+  details->Append(section_crux_sync.ToValue());
   return about_info;
 }
 

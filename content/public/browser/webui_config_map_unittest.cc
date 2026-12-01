@@ -67,7 +67,7 @@ std::unique_ptr<TestConfig> MakeSubdomainConfig(
 
 // A config that opts in via ShouldHandleSubdomains() resolves both its exact
 // origin and its subdomains at any depth, while unrelated hosts do not match.
-TEST(BraveWebUIConfigSubdomainTest, OptedInConfigHandlesSubdomains) {
+TEST(CruxWebUIConfigSubdomainTest, OptedInConfigHandlesSubdomains) {
   auto& map = WebUIConfigMap::GetInstance();
   ScopedWebUIConfigRegistration registration(MakeSubdomainConfig("workspaces"));
 
@@ -93,7 +93,7 @@ TEST(BraveWebUIConfigSubdomainTest, OptedInConfigHandlesSubdomains) {
 }
 
 // How a config restricts itself to the subdomain shapes it actually serves.
-TEST(BraveWebUIConfigSubdomainTest, SubdomainRejectedByShouldHandleURL) {
+TEST(CruxWebUIConfigSubdomainTest, SubdomainRejectedByShouldHandleURL) {
   auto& map = WebUIConfigMap::GetInstance();
   auto owned_config = MakeSubdomainConfig("picky");
   owned_config->should_handle_url = false;
@@ -104,7 +104,7 @@ TEST(BraveWebUIConfigSubdomainTest, SubdomainRejectedByShouldHandleURL) {
 }
 
 // Only the top-level domain's config is consulted for subdomain handling.
-TEST(BraveWebUIConfigSubdomainTest, OnlyTopLevelDomainConfigIsConsulted) {
+TEST(CruxWebUIConfigSubdomainTest, OnlyTopLevelDomainConfigIsConsulted) {
   auto& map = WebUIConfigMap::GetInstance();
   ScopedWebUIConfigRegistration outer(MakeSubdomainConfig("outer"));
   ScopedWebUIConfigRegistration inner(
@@ -122,7 +122,7 @@ TEST(BraveWebUIConfigSubdomainTest, OnlyTopLevelDomainConfigIsConsulted) {
 // A config that does not opt in must never be reached via a subdomain, even
 // though its exact origin resolves. This guards against origin spoofing (e.g.
 // chrome-untrusted://evil.settings serving the settings UI).
-TEST(BraveWebUIConfigSubdomainTest, ConfigWithoutOptInRejectsSubdomains) {
+TEST(CruxWebUIConfigSubdomainTest, ConfigWithoutOptInRejectsSubdomains) {
   auto& map = WebUIConfigMap::GetInstance();
   // ShouldHandleSubdomains() is left at its default (false).
   ScopedWebUIConfigRegistration registration(
@@ -135,7 +135,7 @@ TEST(BraveWebUIConfigSubdomainTest, ConfigWithoutOptInRejectsSubdomains) {
 
 // A config must be registered for the parent origin, otherwise the subdomain
 // does not resolve.
-TEST(BraveWebUIConfigSubdomainTest, SubdomainRequiresRegisteredConfig) {
+TEST(CruxWebUIConfigSubdomainTest, SubdomainRequiresRegisteredConfig) {
   auto& map = WebUIConfigMap::GetInstance();
 
   EXPECT_EQ(nullptr, map.GetConfig(nullptr, GURL("chrome-untrusted://orphan")));
@@ -145,7 +145,7 @@ TEST(BraveWebUIConfigSubdomainTest, SubdomainRequiresRegisteredConfig) {
 
 // The full subdomain URL (not the collapsed parent) is passed on to the matched
 // config, so it can distinguish requests per origin.
-TEST(BraveWebUIConfigSubdomainTest, SubdomainPassesFullUrlToMatchedConfig) {
+TEST(CruxWebUIConfigSubdomainTest, SubdomainPassesFullUrlToMatchedConfig) {
   auto& map = WebUIConfigMap::GetInstance();
   auto owned_config = MakeSubdomainConfig("widgets");
   auto* config = owned_config.get();
@@ -158,7 +158,7 @@ TEST(BraveWebUIConfigSubdomainTest, SubdomainPassesFullUrlToMatchedConfig) {
 
 // A disabled config is not reached via a subdomain, just as it is not reached
 // via its exact origin.
-TEST(BraveWebUIConfigSubdomainTest, DisabledConfigRejectsSubdomain) {
+TEST(CruxWebUIConfigSubdomainTest, DisabledConfigRejectsSubdomain) {
   auto& map = WebUIConfigMap::GetInstance();
   auto owned_config = MakeSubdomainConfig("disabled-host");
   owned_config->enabled = false;
@@ -174,7 +174,7 @@ TEST(BraveWebUIConfigSubdomainTest, DisabledConfigRejectsSubdomain) {
 // Subdomain handling is limited to chrome-untrusted://: a chrome:// config
 // opting in does not get its subdomains, as those would be new origins with
 // WebUI bindings.
-TEST(BraveWebUIConfigSubdomainTest, TrustedSchemeIgnoresSubdomainOptIn) {
+TEST(CruxWebUIConfigSubdomainTest, TrustedSchemeIgnoresSubdomainOptIn) {
   auto& map = WebUIConfigMap::GetInstance();
   ScopedWebUIConfigRegistration registration(
       MakeSubdomainConfig("trusted-host", kChromeUIScheme));

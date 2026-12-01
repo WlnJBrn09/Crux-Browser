@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_MISC_METRICS_MISC_ANDROID_METRICS_H_
-#define BRAVE_BROWSER_MISC_METRICS_MISC_ANDROID_METRICS_H_
+#ifndef CRUX_BROWSER_MISC_METRICS_MISC_ANDROID_METRICS_H_
+#define CRUX_BROWSER_MISC_METRICS_MISC_ANDROID_METRICS_H_
 
 #include <memory>
 #include <string>
 
 #include "base/memory/raw_ptr.h"
 #include "base/time/time.h"
-#include "brave/components/misc_metrics/common/misc_metrics.mojom.h"
+#include "crux/components/misc_metrics/common/misc_metrics.mojom.h"
 #include "mojo/public/cpp/bindings/receiver_set.h"
 
 class PrefService;
@@ -68,4 +68,4 @@ class MiscAndroidMetrics : public mojom::MiscAndroidMetrics {
 
 }  // namespace misc_metrics
 
-#endif  // BRAVE_BROWSER_MISC_METRICS_MISC_ANDROID_METRICS_H_
+#endif  // CRUX_BROWSER_MISC_METRICS_MISC_ANDROID_METRICS_H_

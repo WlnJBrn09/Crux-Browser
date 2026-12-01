@@ -19,7 +19,7 @@ substitutions:
       class_name: OmniboxResultView
       method_name: GetIcon
 
-  - description: 'Friend BraveOmniboxResultView'
+  - description: 'Friend CruxOmniboxResultView'
     add_friend:
       class_name: OmniboxResultView
-      friend_type: class BraveOmniboxResultView
+      friend_type: class CruxOmniboxResultView

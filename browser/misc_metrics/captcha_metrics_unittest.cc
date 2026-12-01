@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/misc_metrics/captcha_metrics.h"
+#include "crux/browser/misc_metrics/captcha_metrics.h"
 
 #include <memory>
 #include <optional>
@@ -12,8 +12,8 @@
 #include "base/test/scoped_command_line.h"
 #include "base/time/time.h"
 #include "base/values.h"
-#include "brave/components/misc_metrics/pref_names.h"
-#include "brave/components/p3a_utils/test_event_relay_observer.h"
+#include "crux/components/misc_metrics/pref_names.h"
+#include "crux/components/p3a_utils/test_event_relay_observer.h"
 #include "components/prefs/testing_pref_service.h"
 #include "content/public/common/content_switches.h"
 #include "content/public/test/browser_task_environment.h"

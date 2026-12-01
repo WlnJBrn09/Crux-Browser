@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_COMMANDER_RANKER_H_
-#define BRAVE_BROWSER_UI_COMMANDER_RANKER_H_
+#ifndef CRUX_BROWSER_UI_COMMANDER_RANKER_H_
+#define CRUX_BROWSER_UI_COMMANDER_RANKER_H_
 
 #include <memory>
 #include <string>
@@ -12,7 +12,7 @@
 #include <vector>
 
 #include "base/time/time.h"
-#include "brave/browser/ui/commander/command_source.h"
+#include "crux/browser/ui/commander/command_source.h"
 #include "components/prefs/pref_service.h"
 
 namespace commander {
@@ -39,4 +39,4 @@ class Ranker {
 
 }  // namespace commander
 
-#endif  // BRAVE_BROWSER_UI_COMMANDER_RANKER_H_
+#endif  // CRUX_BROWSER_UI_COMMANDER_RANKER_H_

@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_BOOKMARK_BOOKMARK_HELPER_H_
-#define BRAVE_BROWSER_UI_BOOKMARK_BOOKMARK_HELPER_H_
+#ifndef CRUX_BROWSER_UI_BOOKMARK_BOOKMARK_HELPER_H_
+#define CRUX_BROWSER_UI_BOOKMARK_BOOKMARK_HELPER_H_
 
 class PrefService;
 
-namespace brave {
+namespace crux {
 
 // Deprecated: we're using bookmarks::BookmarkBarVisibilityState
 // instead of ours.
@@ -22,6 +22,6 @@ enum class BookmarkBarState { kAlways, kNever, kNtp };
 void SetBookmarkStateForTesting(BookmarkBarState state, PrefService* prefs);
 void MigrateBookmarkState(PrefService* prefs);
 
-}  // namespace brave
+}  // namespace crux
 
-#endif  // BRAVE_BROWSER_UI_BOOKMARK_BOOKMARK_HELPER_H_
+#endif  // CRUX_BROWSER_UI_BOOKMARK_BOOKMARK_HELPER_H_

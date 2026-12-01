@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/location_bar/location_bar_view.h b/chrome/browser/ui/views/location_bar/location_bar_view.h
-index 93970b803fdf179bd3de0e1f0ed9a6ca357a586d..2c17b82b8a505e14047c5da217c362cbf7438e5d 100644
+index 93970b803fdf179bd3de0e1f0ed9a6ca357a586d..24d342c952e0f53489597921db9931c009544ea3 100644
 --- a/chrome/browser/ui/views/location_bar/location_bar_view.h
 +++ b/chrome/browser/ui/views/location_bar/location_bar_view.h
 @@ -133,11 +133,11 @@ class LocationBarView
@@ -34,7 +34,7 @@ index 93970b803fdf179bd3de0e1f0ed9a6ca357a586d..2c17b82b8a505e14047c5da217c362cb
 +  virtual std::vector<views::View*> GetLeftMostTrailingViews();
 +
   private:
-+  friend class BraveLocationBarView;
++  friend class CruxLocationBarView;
    FRIEND_TEST_ALL_PREFIXES(SecurityIndicatorTest, CheckIndicatorText);
    FRIEND_TEST_ALL_PREFIXES(TouchLocationBarViewBrowserTest,
                             OmniboxViewViewsSize);

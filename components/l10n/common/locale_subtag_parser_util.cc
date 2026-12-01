@@ -3,16 +3,16 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/l10n/common/locale_subtag_parser_util.h"
+#include "crux/components/l10n/common/locale_subtag_parser_util.h"
 
 #include <optional>
 
 #include "base/no_destructor.h"
 #include "base/strings/strcat.h"
 #include "base/strings/string_util.h"
-#include "brave/components/l10n/common/locale_subtag_info.h"
+#include "crux/components/l10n/common/locale_subtag_info.h"
 
-namespace brave_l10n {
+namespace crux_l10n {
 
 namespace {
 
@@ -113,4 +113,4 @@ LocaleSubtagInfo ParseLocaleSubtags(std::string_view locale) {
   return locale_subtag;
 }
 
-}  // namespace brave_l10n
+}  // namespace crux_l10n

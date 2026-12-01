@@ -1,12 +1,12 @@
 diff --git a/ui/color/BUILD.gn b/ui/color/BUILD.gn
-index 4535fc502ddc9b5498d50f710bdc4a09ed1cb199..f0f993572f483096ca17253ead28d5384c766305 100644
+index 4535fc502ddc9b5498d50f710bdc4a09ed1cb199..b82a280748c8868f393bce173766f8599cffc66e 100644
 --- a/ui/color/BUILD.gn
 +++ b/ui/color/BUILD.gn
 @@ -2,6 +2,7 @@
  # Use of this source code is governed by a BSD-style license that can be
  # found in the LICENSE file.
  
-+import("//brave/ui/color/sources.gni")
++import("//crux/ui/color/sources.gni")
  import("//build/buildflag_header.gni")
  import("//mojo/public/tools/bindings/mojom.gni")
  import("//testing/test.gni")
@@ -14,7 +14,7 @@ index 4535fc502ddc9b5498d50f710bdc4a09ed1cb199..f0f993572f483096ca17253ead28d538
      "color_transform.h",
      "color_variant.cc",
    ]
-+  sources += brave_ui_color_sources
++  sources += crux_ui_color_sources
  
    configs += [ "//build/config/compiler:prevent_unsafe_narrowing" ]
  
@@ -22,7 +22,7 @@ index 4535fc502ddc9b5498d50f710bdc4a09ed1cb199..f0f993572f483096ca17253ead28d538
      "//ui/base:features",
      "//ui/gfx:color_utils",
    ]
-+  public_deps += brave_ui_color_public_deps
++  public_deps += crux_ui_color_public_deps
  
    deps = [
      ":color_provider_utils_internal",
@@ -30,7 +30,7 @@ index 4535fc502ddc9b5498d50f710bdc4a09ed1cb199..f0f993572f483096ca17253ead28d538
      "ui_color_mixer.cc",
      "ui_color_mixer.h",
    ]
-+  sources += brave_ui_color_mixer_sources
++  sources += crux_ui_color_mixer_sources
  
    defines = [ "IS_COLOR_IMPL" ]
  
@@ -38,7 +38,7 @@ index 4535fc502ddc9b5498d50f710bdc4a09ed1cb199..f0f993572f483096ca17253ead28d538
    ]
  
    public_deps = [ "//base" ]
-+  public_deps += brave_ui_color_mixer_public_deps
++  public_deps += crux_ui_color_mixer_public_deps
  
    if (is_chromeos) {
      sources += [ "chromeos/native_color_mixers_chromeos.cc" ]

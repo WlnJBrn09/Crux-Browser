@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_FRAME_FOCUS_MODE_TOP_OVERLAY_H_
-#define BRAVE_BROWSER_UI_VIEWS_FRAME_FOCUS_MODE_TOP_OVERLAY_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_FRAME_FOCUS_MODE_TOP_OVERLAY_H_
+#define CRUX_BROWSER_UI_VIEWS_FRAME_FOCUS_MODE_TOP_OVERLAY_H_
 
 #include <memory>
 #include <optional>
@@ -15,15 +15,15 @@
 #include "base/scoped_observation.h"
 #include "base/timer/timer.h"
 #include "base/types/pass_key.h"
-#include "brave/browser/ui/views/frame/edge_reveal/edge_reveal_watcher.h"
-#include "brave/browser/ui/views/view_shadow.h"
+#include "crux/browser/ui/views/frame/edge_reveal/edge_reveal_watcher.h"
+#include "crux/browser/ui/views/view_shadow.h"
 #include "ui/base/metadata/metadata_header_macros.h"
 #include "ui/gfx/animation/animation_delegate.h"
 #include "ui/gfx/animation/slide_animation.h"
 #include "ui/views/view.h"
 #include "ui/views/view_observer.h"
 
-class BraveBrowserView;
+class CruxBrowserView;
 class BrowserView;
 class EdgeHoverDetector;
 
@@ -55,7 +55,7 @@ class FocusModeTopOverlay : public views::View,
 
   // Constructs the overlay. Instances are intended to be created and owned only
   // by a BrowserView instance.
-  FocusModeTopOverlay(base::PassKey<BraveBrowserView>,
+  FocusModeTopOverlay(base::PassKey<CruxBrowserView>,
                       BrowserView* browser_view);
 
   FocusModeTopOverlay(const FocusModeTopOverlay&) = delete;
@@ -126,4 +126,4 @@ class FocusModeTopOverlay : public views::View,
   base::RepeatingCallbackList<void(double)> reveal_fraction_changed_callbacks_;
 };
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_FRAME_FOCUS_MODE_TOP_OVERLAY_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_FRAME_FOCUS_MODE_TOP_OVERLAY_H_

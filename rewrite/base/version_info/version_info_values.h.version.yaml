@@ -8,10 +8,10 @@ substitutions:
       Make PRODUCT_VERSION macro available on Android.
 
       Since revision 7cb5ec9c41e7f upstream takes the version string
-      on Android from manifest. This doesn't work for Brave because
+      on Android from manifest. This doesn't work for Crux because
       the expected value for `version_info::GetVersionNumber` is
       4 segments like `156.1.98.18` with Chromium major code, and
-      we store at the manifest 3 segments Brave version like `1.98.13`.
+      we store at the manifest 3 segments Crux version like `1.98.13`.
       We cannot change the version at the manifest because it is visible
       to users. So this plaster logically reverts the mentioned upstream
       change and makes PRODUCT_VERSION be available at

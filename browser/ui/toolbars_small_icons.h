@@ -3,12 +3,12 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_TOOLBARS_SMALL_ICONS_H_
-#define BRAVE_BROWSER_UI_TOOLBARS_SMALL_ICONS_H_
+#ifndef CRUX_BROWSER_UI_TOOLBARS_SMALL_ICONS_H_
+#define CRUX_BROWSER_UI_TOOLBARS_SMALL_ICONS_H_
 
 #include <optional>
 
-namespace brave {
+namespace crux {
 
 // Icon size used by #toolbars-small-icons.
 inline constexpr int kToolbarsSmallIconSize = 18;
@@ -19,6 +19,6 @@ bool IsToolbarsSmallIconsEnabled();
 // otherwise nullopt so callers can `.value_or()` their own default.
 std::optional<int> GetToolbarsIconSize();
 
-}  // namespace brave
+}  // namespace crux
 
-#endif  // BRAVE_BROWSER_UI_TOOLBARS_SMALL_ICONS_H_
+#endif  // CRUX_BROWSER_UI_TOOLBARS_SMALL_ICONS_H_

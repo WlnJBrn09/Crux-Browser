@@ -9,7 +9,7 @@
 #include <services/network/network_service.cc>
 #undef UpdateKeyPinsList
 
-#include "brave/net/dns/secure_dns_counter.h"
+#include "crux/net/dns/secure_dns_counter.h"
 #include "net/net_buildflags.h"
 #include "services/network/public/mojom/network_service.mojom.h"
 

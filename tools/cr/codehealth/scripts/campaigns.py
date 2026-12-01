@@ -6,9 +6,9 @@
 """Lists the range's migration campaigns: commits clustered by `Bug:` id.
 
 A cluster of three or more commits is listed in full when it touches what
-Brave depends on: a file Brave overrides (whole-file `chromium_src`
+Crux depends on: a file Crux overrides (whole-file `chromium_src`
 replacements marked, since a scripted campaign only fixes upstream's text), or
-a header Brave includes. Clusters whose subjects are mostly campaign verbs
+a header Crux includes. Clusters whose subjects are mostly campaign verbs
 ("Migrate", "Replace", "Convert") but touch neither are listed one per line,
 for the trend count. Platform-only clusters (ash, ChromeOS), rolls, and
 clusters that only turn `DCHECK`s into non-fatal `CHECK`s are skipped.
@@ -27,7 +27,7 @@ from dataclasses import dataclass, field
 
 import _boot  # noqa: F401  -- adds tools/cr to sys.path
 import repository
-from knowledge_base import BraveTree, brave_tree
+from knowledge_base import CruxTree, crux_tree
 
 
 @dataclass
@@ -42,18 +42,18 @@ class Commit:
 
 @dataclass
 class Cluster:
-    """The commits that share the same bugs, and what of Brave's they touch."""
+    """The commits that share the same bugs, and what of Crux's they touch."""
 
     bugs: list[str]
     commits: list[Commit]
-    # Brave-overridden files the cluster touches, `*` marking whole-file
+    # Crux-overridden files the cluster touches, `*` marking whole-file
     # replacements.
     overridden: list[str] = field(default_factory=list)
     included: list[str] = field(default_factory=list)
-    # Hand-written commits that change a header Brave includes: the ones that
-    # drop a parameter Brave's call sites still pass.
+    # Hand-written commits that change a header Crux includes: the ones that
+    # drop a parameter Crux's call sites still pass.
     by_hand: list[Commit] = field(default_factory=list)
-    # Whether all it does to Brave is turn `DCHECK`s into non-fatal `CHECK`s.
+    # Whether all it does to Crux is turn `DCHECK`s into non-fatal `CHECK`s.
     not_fatal_only: bool = False
 
     @property
@@ -61,12 +61,12 @@ class Cluster:
         return ', '.join(f'crbug.com/{b}' for b in self.bugs)
 
     @property
-    def touches_brave(self) -> bool:
+    def touches_crux(self) -> bool:
         return bool(self.overridden or self.included)
 
 
 class CampaignIndex:
-    """Clusters a range's commits by bug, against what Brave depends on."""
+    """Clusters a range's commits by bug, against what Crux depends on."""
 
     MIN_COMMITS = 3
     _SHOWN = 3
@@ -102,10 +102,10 @@ class CampaignIndex:
     _DIFF_FILE = re.compile(r'^diff --git a/(\S+)')
 
     def __init__(
-        self, old: str, new: str, brave: BraveTree | None = None
+        self, old: str, new: str, crux: CruxTree | None = None
     ) -> None:
         self.old, self.new = old, new
-        self._brave = brave or brave_tree()
+        self._crux = crux or crux_tree()
 
     def commits(self) -> list[Commit]:
         """The range's commits, read from `git log`."""
@@ -141,10 +141,10 @@ class CampaignIndex:
 
     @functools.cached_property
     def _included(self) -> set[str]:
-        """Every upstream path Brave's sources include or import."""
-        root = repository.brave.root
+        """Every upstream path Crux's sources include or import."""
+        root = repository.crux.root
         paths = set()
-        for path in repository.brave.run_git('ls-files', '-z').split('\0'):
+        for path in repository.crux.run_git('ls-files', '-z').split('\0'):
             if not path.endswith(self._SOURCE + ('.swift',)):
                 continue
             if path.startswith(('third_party/', 'vendor/')):
@@ -160,9 +160,9 @@ class CampaignIndex:
         return paths
 
     def _whole_file(self, path: str) -> bool:
-        """Whether Brave's `chromium_src` file replaces upstream's outright,
+        """Whether Crux's `chromium_src` file replaces upstream's outright,
         never including the original."""
-        override = repository.brave.root / 'chromium_src' / path
+        override = repository.crux.root / 'chromium_src' / path
         if not override.is_file():
             return False
         text = override.read_bytes().decode('utf-8', 'replace')
@@ -180,12 +180,12 @@ class CampaignIndex:
         )
 
     def _overridden(self, path: str) -> bool:
-        return path in self._brave.overridden and not self._NOISE.match(path)
+        return path in self._crux.overridden and not self._NOISE.match(path)
 
     def _included_header(self, path: str) -> bool:
         return path.endswith('.h') and path in self._included
 
-    def _touches_brave(self, path: str) -> bool:
+    def _touches_crux(self, path: str) -> bool:
         return self._overridden(path) or self._included_header(path)
 
     def _diff(self, sha: str) -> str:
@@ -235,7 +235,7 @@ class CampaignIndex:
         return converted - changed
 
     def clusters(self, commits: list[Commit]) -> list[Cluster]:
-        """The campaign clusters of `commits`, those touching Brave first."""
+        """The campaign clusters of `commits`, those touching Crux first."""
         by_bug: dict[str, list[Commit]] = defaultdict(list)
         for commit in commits:
             for bug in commit.bugs:
@@ -268,12 +268,12 @@ class CampaignIndex:
             if verbs * 2 < len(members):
                 continue
             # A file that a commit only makes `DCHECK`s non-fatal `CHECK`s in
-            # costs Brave no more than a patch conflict, which the lift shows
+            # costs Crux no more than a patch conflict, which the lift shows
             # anyway, so it doesn't count; one with a fatal `CHECK` does.
             exposed: dict[str, list[str]] = {}
             for c in members:
                 files_of = c.files
-                if any(map(self._touches_brave, files_of)):
+                if any(map(self._touches_crux, files_of)):
                     not_fatal = self.not_fatal_files(c)
                     files_of = [f for f in files_of if f not in not_fatal]
                 exposed[c.sha] = files_of
@@ -293,7 +293,7 @@ class CampaignIndex:
                 and headers.intersection(exposed[c.sha])
             ]
             touched = any(
-                map(self._touches_brave, (f for c in members for f in c.files))
+                map(self._touches_crux, (f for c in members for f in c.files))
             )
             not_fatal_only = touched and not overridden and not included
             clusters.append(
@@ -313,9 +313,9 @@ class CampaignIndex:
     def report(self, clusters: list[Cluster]) -> str:
         """The clusters as the candidate list prints them."""
         lines = []
-        listed = [c for c in clusters if c.touches_brave]
+        listed = [c for c in clusters if c.touches_crux]
         lines.append(
-            f'## {len(listed)} clusters touching what Brave overrides (* whole '
+            f'## {len(listed)} clusters touching what Crux overrides (* whole '
             f'file) or includes'
         )
         for cluster in listed:
@@ -327,7 +327,7 @@ class CampaignIndex:
                 lines.append(f'  ... {len(cluster.commits) - self._SHOWN} more')
             if cluster.included:
                 lines.append(
-                    f'  Brave includes {len(cluster.included)} of its headers'
+                    f'  Crux includes {len(cluster.included)} of its headers'
                 )
             paths = cluster.overridden
             if paths:
@@ -341,10 +341,10 @@ class CampaignIndex:
                     if len(paths) > count
                     else ''
                 )
-                lines.append(f'  Brave overrides: {shown}{more}')
+                lines.append(f'  Crux overrides: {shown}{more}')
             for commit in cluster.by_hand[: self._SHOWN]:
                 lines.append(
-                    f'  by hand, on a header Brave includes: '
+                    f'  by hand, on a header Crux includes: '
                     f'{commit.sha[:12]} {commit.subject}'
                 )
             if len(cluster.by_hand) > self._SHOWN:
@@ -352,7 +352,7 @@ class CampaignIndex:
                     f'  ... {len(cluster.by_hand) - self._SHOWN} more by hand'
                 )
         others = [
-            c for c in clusters if not c.touches_brave and not c.not_fatal_only
+            c for c in clusters if not c.touches_crux and not c.not_fatal_only
         ]
         skipped = [c for c in clusters if c.not_fatal_only]
         if skipped:
@@ -363,7 +363,7 @@ class CampaignIndex:
             )
         lines.append('')
         lines.append(
-            f'## {len(others)} other campaigns: grep Brave for their idiom'
+            f'## {len(others)} other campaigns: grep Crux for their idiom'
         )
         for cluster in others:
             lines.append(

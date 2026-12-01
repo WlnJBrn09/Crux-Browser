@@ -3,12 +3,12 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_DOWNLOAD_DOWNLOAD_ITEM_MODEL_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_DOWNLOAD_DOWNLOAD_ITEM_MODEL_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_DOWNLOAD_DOWNLOAD_ITEM_MODEL_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_DOWNLOAD_DOWNLOAD_ITEM_MODEL_H_
 
 #include "chrome/browser/download/download_ui_model.h"
 
-// Replaces DownloadItemModel imeplementation from Upstream with Brave's one.
+// Replaces DownloadItemModel imeplementation from Upstream with Crux's one.
 #define DownloadItemModel DownloadItemModel_Chromium
 
 #include <chrome/browser/download/download_item_model.h>  // IWYU pragma: export
@@ -39,4 +39,4 @@ class DownloadItemModel : public DownloadItemModel_Chromium {
 #endif  // !BUILDFLAG(IS_ANDROID)
 };
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_DOWNLOAD_DOWNLOAD_ITEM_MODEL_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_DOWNLOAD_DOWNLOAD_ITEM_MODEL_H_

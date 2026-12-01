@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_MISC_METRICS_PROFILE_MISC_METRICS_SERVICE_H_
-#define BRAVE_BROWSER_MISC_METRICS_PROFILE_MISC_METRICS_SERVICE_H_
+#ifndef CRUX_BROWSER_MISC_METRICS_PROFILE_MISC_METRICS_SERVICE_H_
+#define CRUX_BROWSER_MISC_METRICS_PROFILE_MISC_METRICS_SERVICE_H_
 
 #include <memory>
 
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
 #include "build/build_config.h"
 #include "components/keyed_service/core/keyed_service.h"
 #include "components/prefs/pref_change_registrar.h"
@@ -40,11 +40,11 @@ class LanguageMetrics;
 class PageMetrics;
 
 inline constexpr char kSearchSuggestEnabledHistogramName[] =
-    "Brave.Search.SearchSuggest";
+    "Crux.Search.SearchSuggest";
 inline constexpr char kShieldsDevModeEnabledHistogramName[] =
-    "Brave.Shields.DevModeEnabled";
+    "Crux.Shields.DevModeEnabled";
 inline constexpr char kSponsoredAdsEnabledHistogramName[] =
-    "Brave.Ads.SponsoredEnabled";
+    "Crux.Ads.SponsoredEnabled";
 
 class ProfileMiscMetricsService : public KeyedService {
  public:
@@ -89,4 +89,4 @@ class ProfileMiscMetricsService : public KeyedService {
 
 }  // namespace misc_metrics
 
-#endif  // BRAVE_BROWSER_MISC_METRICS_PROFILE_MISC_METRICS_SERVICE_H_
+#endif  // CRUX_BROWSER_MISC_METRICS_PROFILE_MISC_METRICS_SERVICE_H_

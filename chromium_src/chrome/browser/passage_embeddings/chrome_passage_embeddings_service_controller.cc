@@ -5,22 +5,22 @@
 
 #include "chrome/browser/passage_embeddings/chrome_passage_embeddings_service_controller.h"
 
-#include "brave/components/local_ai/buildflags/buildflags.h"
+#include "crux/components/local_ai/buildflags/buildflags.h"
 
 #if BUILDFLAG(ENABLE_LOCAL_AI)
 
-#include "brave/browser/history_embeddings/brave_passage_embeddings_service_controller.h"
+#include "crux/browser/history_embeddings/crux_passage_embeddings_service_controller.h"
 #include "components/passage_embeddings/core/passage_embeddings_service_controller.h"
 
 // Replaces upstream's controller, which launches a sandboxed utility process,
-// with Brave's in-process instance. Routing every caller through this one
+// with Crux's in-process instance. Routing every caller through this one
 // function avoids per-factory chromium_src overrides.
 
 namespace passage_embeddings {
 
 PassageEmbeddingsServiceController*
 GetChromePassageEmbeddingsServiceController() {
-  return BravePassageEmbeddingsServiceController::Get();
+  return CruxPassageEmbeddingsServiceController::Get();
 }
 
 }  // namespace passage_embeddings
@@ -28,7 +28,7 @@ GetChromePassageEmbeddingsServiceController() {
 #else  // BUILDFLAG(ENABLE_LOCAL_AI)
 
 // Fall back to upstream's implementation when local AI is compiled out
-// (e.g., Brave Origin builds).
+// (e.g., Crux Origin builds).
 #include <chrome/browser/passage_embeddings/chrome_passage_embeddings_service_controller.cc>
 
 #endif  // BUILDFLAG(ENABLE_LOCAL_AI)

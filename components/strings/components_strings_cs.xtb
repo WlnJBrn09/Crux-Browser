@@ -83,7 +83,7 @@
 <translation id="1143142264369994168">Autor podpisu certifikátu</translation>
 <translation id="1149617035358809955">ověřit vaši totožnost, aby mohl vyplnit vaše platební údaje</translation>
 <translation id="1150979032973867961">Server nedokázal prokázat, že patří doméně <ph name="DOMAIN"/>. Operační systém vašeho počítače nedůvěřuje jeho bezpečnostnímu certifikátu.Může to být způsobeno nesprávnou konfigurací nebo tím, že vaše připojení zachytává útočník.</translation>
-<translation id="1151858212483238980">Můžete automaticky vyplňovat karty uložené v Peněžence Brave</translation>
+<translation id="1151858212483238980">Můžete automaticky vyplňovat karty uložené v Peněžence Crux</translation>
 <translation id="1151972924205500581">Je vyžadováno heslo</translation>
 <translation id="1156303062776767266">Prohlížíte si místní nebo sdílený soubor.</translation>
 <translation id="1158211211994409885">Web <ph name="HOST_NAME"/> neočekávaně ukončil připojení.</translation>
@@ -120,7 +120,7 @@ Jinak to vaše nastavení ochrany soukromí bude blokovat. Povolením umožníte
 <translation id="1201402288615127009">Další</translation>
 <translation id="1201895884277373915">Více z tohoto webu</translation>
 <translation id="1204184165594298176">{0,plural, =1{Kopírování souboru je blokováno}few{Kopírování <ph name="FILE_COUNT"/> souborů je blokováno}many{Kopírování <ph name="FILE_COUNT"/> souboru je blokováno}other{Kopírování <ph name="FILE_COUNT"/> souborů je blokováno}}</translation>
-<translation id="1205344127823614428">Můžete automaticky vyplňovat karty uložené v Peněžence Brave.</translation>
+<translation id="1205344127823614428">Můžete automaticky vyplňovat karty uložené v Peněžence Crux.</translation>
 <translation id="1206967143813997005">Chybný počáteční podpis</translation>
 <translation id="1209206284964581585">Prozatím skrýt</translation>
 <translation id="121201262018556460">Pokusili jste se přejít na web <ph name="DOMAIN"/>, server však předložil certifikát obsahující slabý klíč. Útočník možná prolomil soukromý klíč a může se jednat o jiný server, než předpokládáte (můžete komunikovat s útočníkem).</translation>
@@ -193,7 +193,7 @@ Jinak to vaše nastavení ochrany soukromí bude blokovat. Povolením umožníte
 <translation id="1323433172918577554">Zobrazit více</translation>
 <translation id="1326962902431997202">Přeškrtnuté</translation>
 <translation id="1330449323196174374">Levé otevírací přeložení</translation>
-<translation id="1330952240988133220">Uložte si nápravné číslo bezpečně do Peněženky Brave</translation>
+<translation id="1330952240988133220">Uložte si nápravné číslo bezpečně do Peněženky Crux</translation>
 <translation id="133173645041092770">Zavřít web</translation>
 <translation id="7490780823719296122">Hrát v Chromu dinosauří hru</translation>
 <translation id="1333989956347591814">Vaše aktivita <ph name="BEGIN_EMPHASIS"/>může být nadále viditelná<ph name="END_EMPHASIS"/> pro následující subjekty:
@@ -234,7 +234,7 @@ Jinak to vaše nastavení ochrany soukromí bude blokovat. Povolením umožníte
 <translation id="1392813880755413602">Prezentace ve formátu OpenDocument</translation>
 <translation id="139305205187523129">Web <ph name="HOST_NAME"/> neodeslal žádná data.</translation>
 <translation id="3712921739204033421">Útočníci na webu, který jste se pokusili navštívit, by vás mohli přimět k instalaci softwaru nebo prozrazení věcí, jako jsou vaše hesla, telefon nebo čísla kreditních karet. Crux důrazně doporučuje vrátit se do bezpečí. <ph name="BEGIN_LEARN_MORE_LINK"/>Další informace o tomto upozornění<ph name="END_LEARN_MORE_LINK"/></translation>
-<translation id="1397342126322860141">Bezpečné přidání průkazu totožnosti do Peněženky Brave</translation>
+<translation id="1397342126322860141">Bezpečné přidání průkazu totožnosti do Peněženky Crux</translation>
 <translation id="1398743098754840707">Weby přidané sem se nebudou používat pro referenci při generování odpovědí, ani když budou otevřené na kartách. Pokud se web, který přidáte, právě používá ve vlákně, může trvat až 30 minut, než na něj vlákno přestane odkazovat.</translation>
 <translation id="1403359480263156644">Jméno držitele karty bylo aktualizováno</translation>
 <translation id="1405567553485452995">Světle zelená</translation>
@@ -248,7 +248,7 @@ Jinak to vaše nastavení ochrany soukromí bude blokovat. Povolením umožníte
 <translation id="1410306713026702438"><ph name="SUGGESTION_TITLE"/>, <ph name="SUGGESTION_DESCRIPTION"/>. <ph name="SUGGESTION_TYPE"/>. <ph name="MATCH_POSITION"/> z <ph name="NUM_MATCHES_IN_GROUP"/> ve skupině <ph name="GROUP_HEADER"/>.</translation>
 <translation id="5565716707643679513">Ostatní uživatelé tohoto zařízení neuvidí vaši aktivitu, takže při procházení budete mít větší soukromí. Weby, které navštívíte, a služby, které použijete (včetně Googlu), budou data shromažďovat stále stejně. Stažené soubory, záložky a položky na seznamu četby budou uloženy.</translation>
 <translation id="1410941016594047814">Obálka Invite</translation>
-<translation id="1413235258620101697">Kód CVC téhle karty se zašifruje a uloží do Peněženky Brave pro rychlejší placení</translation>
+<translation id="1413235258620101697">Kód CVC téhle karty se zašifruje a uloží do Peněženky Crux pro rychlejší placení</translation>
 <translation id="1413809658975081374">Chyba ochrany soukromí</translation>
 <translation id="6006692928813519684">Tlačítko správy stažených souborů v Chromu, aktivací můžete spravovat soubory, které jste v Chromu stáhli</translation>
 <translation id="8391202476140680728">Pro tuto platbu lze použít uloženou metodu automatické platby. Pokud chcete elektronické peněženky v Chromu vypnout, přejděte do <ph name="BEGIN_LINK1"/>nastavení plateb<ph name="END_LINK1"/></translation>
@@ -259,7 +259,7 @@ Jinak to vaše nastavení ochrany soukromí bude blokovat. Povolením umožníte
 <translation id="1422930527989633628">Může žádat o objevování zařízení Bluetooth v okolí</translation>
 <translation id="142559998533702194">Nahrání se nezdařilo</translation>
 <translation id="1426410128494586442">Ano</translation>
-<translation id="1899961398372446111">Brave se pokouší zobrazit citlivé údaje</translation>
+<translation id="1899961398372446111">Crux se pokouší zobrazit citlivé údaje</translation>
 <translation id="1428146450423315676">Stohovač 7</translation>
 <translation id="142858679511221695">Uživatel cloudu</translation>
 <translation id="1429080515485835353">Samolepicí fólie</translation>
@@ -275,7 +275,7 @@ Jinak to vaše nastavení ochrany soukromí bude blokovat. Povolením umožníte
 <translation id="1445896388055045436">Při placení zobrazit dostupné výhody a odměny karet. Platí podmínky vydavatele karty.</translation>
 <translation id="1447067628680007684">(x86_64)</translation>
 <translation id="1448166547804028941">Klíče „<ph name="DATA_CONTROLS_FIRST_KEY_SET"/>“ nemohou být nastaveny ve stejném slovníku jako klíče „<ph name="DATA_CONTROLS_SECOND_KEY_SET"/>“.</translation>
-<translation id="1449251255954293933">Uložte si nápravné číslo (redress number) do Peněženky Brave</translation>
+<translation id="1449251255954293933">Uložte si nápravné číslo (redress number) do Peněženky Crux</translation>
 <translation id="1455413310270022028">Guma</translation>
 <translation id="1456749217800922313">Ověřovací kód</translation>
 <translation id="1457992721081300557">{NUM_REVIEWS,plural, =0{Zobrazit 0 recenzí}=1{Zobrazit 1 recenzi}few{Zobrazit všechny # recenze}many{Zobrazit všech # recenze}other{Zobrazit všech # recenzí}}</translation>
@@ -367,7 +367,7 @@ Jinak to vaše nastavení ochrany soukromí bude blokovat. Povolením umožníte
 <translation id="1611854593425834707">Zavřít seznam zařízení pro odesílání</translation>
 <translation id="1615178538289490617">Odebrat přístup k portu <ph name="PORT_NAME"/></translation>
 <translation id="1615402009686901181">Zásady administrátora zakazují záznam obrazovky, když je viditelný důvěrný obsah</translation>
-<translation id="5716510827141729993">Zeptat se Vyhledávání Brave na tuto stránku</translation>
+<translation id="3898332460588192060">Zeptat se Vyhledávání Crux na tuto stránku</translation>
 <translation id="1619007254056372606">Spravovat data webů na zařízení</translation>
 <translation id="1619648179761984213"><ph name="USER_DISPLAY_NAME"/> odstranil(a) kartu</translation>
 <translation id="1620510694547887537">Kamera</translation>
@@ -440,7 +440,7 @@ Jinak to vaše nastavení ochrany soukromí bude blokovat. Povolením umožníte
 <translation id="173080396488393970">Tento typ karty není podporován</translation>
 <translation id="1731563515262205847">ML-DSA-65</translation>
 <translation id="1732445923934584865">Zeptat se osobně</translation>
-<translation id="1732796940245838248">Aktualizace nápravného čísla v Peněžence Brave</translation>
+<translation id="1732796940245838248">Aktualizace nápravného čísla v Peněžence Crux</translation>
 <translation id="1733064249834771892">písma</translation>
 <translation id="1733762317901693627">Někdy mohou útočníci číhat dokonce i na webech, které jsou běžně bezpečné. <ph name="BEGIN_LINK"/>Tento nebezpečný web<ph name="END_LINK"/> navštivte pouze v případě, že si uvědomujete rizika.</translation>
 <translation id="1734864079702812349">Amex</translation>
@@ -467,7 +467,7 @@ Jinak to vaše nastavení ochrany soukromí bude blokovat. Povolením umožníte
 <translation id="1778646502362731194">JIS B0</translation>
 <translation id="1784449499499574899">Zkrať můj e‑mail</translation>
 <translation id="1785118555253503473">Nainstalovat webové aplikace?</translation>
-<translation id="1791044335740781449">Nahrávání souboru na Disk Brave</translation>
+<translation id="1791044335740781449">Nahrávání souboru na Disk Crux</translation>
 <translation id="7671616446794359218"><ph name="MANAGE_GOOGLE_ACCOUNT_FOCUSED_FRIENDLY_MATCH_TEXT"/>, stisknutím klávesy Tab a poté Enter můžete spravovat své údaje, ochranu soukromí a zabezpečení v účtu Crux</translation>
 <translation id="1793631236004319016">Naposledy použito před <ph name="NUM_HOURS_MINUTES_SECONDS"/>.</translation>
 <translation id="1798447301915465742"><ph name="MULTIPLE_ACTIONS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, je k dispozici několik akcí, můžete je procházet stisknutím klávesy Tab</translation>
@@ -488,7 +488,7 @@ Jinak to vaše nastavení ochrany soukromí bude blokovat. Povolením umožníte
 <translation id="18139523105317219">Název strany EDI</translation>
 <translation id="1816436748874040213">Může žádat o posouvání a přibližování sdílených karet</translation>
 <translation id="1816707915923025275">Pokud chcete vyhledávat v historii prohlížení, zadejte @history</translation>
-<translation id="1816771466809215784">Pokud chcete, aby se při placení vyplňovalo automaticky, uložte jméno držitele této karty do Peněženky Brave</translation>
+<translation id="1816771466809215784">Pokud chcete, aby se při placení vyplňovalo automaticky, uložte jméno držitele této karty do Peněženky Crux</translation>
 <translation id="6170014364874548690">Role: Tip pro Crux. Štítek pro usnadnění přístupu: <ph name="CHROME_TIP"/></translation>
 <translation id="182139138257690338">automatické stahování</translation>
 <translation id="1821930232296380041">Neplatný požadavek nebo parametry požadavku</translation>
@@ -496,7 +496,7 @@ Jinak to vaše nastavení ochrany soukromí bude blokovat. Povolením umožníte
 <translation id="1823768272150895732">Písmo</translation>
 <translation id="1824402189105105503">Osmá role</translation>
 <translation id="1826516787628120939">Probíhá kontrola</translation>
-<translation id="1829026591231985685">ukládání informací do Peněženky Brave v nastavení</translation>
+<translation id="1829026591231985685">ukládání informací do Peněženky Crux v nastavení</translation>
 <translation id="1832474362231610822">Fotka se uložila na OneDrive</translation>
 <translation id="1832730227369924598">Synchronizace plochy</translation>
 <translation id="1837606605602726453">Skóre rizika a kategorie se ignorují, protože rozšíření je explicitně povoleno nebo blokováno administrátorem.</translation>
@@ -534,7 +534,7 @@ Jinak to vaše nastavení ochrany soukromí bude blokovat. Povolením umožníte
 <translation id="1902576642799138955">Doba platnosti</translation>
 <translation id="1908217026282415406">Používání a natáčení kamery</translation>
 <translation id="1908690643053136980">Váš administrátor pro tenhle web oprávnění <ph name="PERMISSION"/> nepovoluje</translation>
-<translation id="1912750443952232242">Uložte si průkaz totožnosti do Peněženky Brave</translation>
+<translation id="1912750443952232242">Uložte si průkaz totožnosti do Peněženky Crux</translation>
 <translation id="1913037223029790376">Použít kód CVC této virtuální karty</translation>
 <translation id="191374271204266022">Kopírovat jako JSON</translation>
 <translation id="1914326953223720820">Služba rozbalování souborů ZIP</translation>
@@ -659,7 +659,7 @@ Jinak to vaše nastavení ochrany soukromí bude blokovat. Povolením umožníte
 <translation id="6784184792058110227">Ignorováno, protože je zakázána Cloudová správa prohlížeče Crux.</translation>
 <translation id="2122214041802369259">Cena je vysoká</translation>
 <translation id="2122719317867821810">Zásada funguje podle očekávání, ale jinde je nastavena konfliktní hodnota, kterou tato zásada přepisuje.</translation>
-<translation id="2124081665399116863">Aktualizace vozidla v Peněžence Brave</translation>
+<translation id="2124081665399116863">Aktualizace vozidla v Peněžence Crux</translation>
 <translation id="2126374524350484896">Původ souboru PDF:</translation>
 <translation id="2127090458081644412">Heslo bylo uloženo do tohoto zařízení</translation>
 <translation id="2127747486437921899">Kurzíva</translation>
@@ -794,7 +794,7 @@ Jinak to vaše nastavení ochrany soukromí bude blokovat. Povolením umožníte
 <translation id="2321291402658100099">Spravovat informace</translation>
 <translation id="2322254345061973671">{COUNT,plural, =1{1 okno}few{# okna}many{# okna}other{# oken}}</translation>
 <translation id="2325722389016720813">Stisknutím šipky nahoru nebo dolů lze vybrat návrhy automatického dokončení. Něco zadejte a text se automaticky dokončí.</translation>
-<translation id="2326283484705860548">Teď můžete automaticky vyplňovat více informací z Peněženky Brave</translation>
+<translation id="2326283484705860548">Teď můžete automaticky vyplňovat více informací z Peněženky Crux</translation>
 <translation id="2326747055382936979">Spravovat vylepšené automatické vyplňování</translation>
 <translation id="2328651992442742497">Povoleno (výchozí)</translation>
 <translation id="2330137317877982892"><ph name="CREDIT_CARD"/>, platnost vyprší <ph name="EXPIRATION_DATE_ABBR"/></translation>
@@ -840,7 +840,7 @@ Jinak to vaše nastavení ochrany soukromí bude blokovat. Povolením umožníte
 <translation id="2396249848217231973">&amp;Vrátit smazání zpět</translation>
 <translation id="7120899293711323815">Tento kód IBAN je uložen ve vašem účtu Crux, abyste ho mohli používat v různých službách Crux.</translation>
 <translation id="2400263725572336749">Přidání pasu</translation>
-<translation id="2400271059665846158">Spravovat věrnostní karty v Peněžence Brave</translation>
+<translation id="2400271059665846158">Spravovat věrnostní karty v Peněžence Crux</translation>
 <translation id="2400600116338235695">Může žádat o připojení k sériovým portům</translation>
 <translation id="2403474027143565107">Přesná</translation>
 <translation id="240450251994300576">Sekundární logo pro záhlaví</translation>
@@ -857,7 +857,7 @@ Jinak to vaše nastavení ochrany soukromí bude blokovat. Povolením umožníte
 <translation id="2438874542388153331">Čtyři otvory vpravo</translation>
 <translation id="2442033148418774391">Oznámení o chytřejším automatickém vyplňování se zachováním soukromí bylo zavřeno</translation>
 <translation id="2448295565072560657">Periferní zařízení připojená k tomuto zařízení, když jste přihlášeni</translation>
-<translation id="2450019289047528273">Platební metody a další informace z Peněženky Brave</translation>
+<translation id="2450019289047528273">Platební metody a další informace z Peněženky Crux</translation>
 <translation id="2451201933352935301">Web <ph name="URL"/> chce spravovat okna na všech obrazovkách</translation>
 <translation id="2451607499823206582">Sledování</translation>
 <translation id="2452837234288608067">Pomoc se nepodařila. Zkuste to znovu.</translation>
@@ -876,7 +876,7 @@ Jinak to vaše nastavení ochrany soukromí bude blokovat. Povolením umožníte
 <translation id="2469153820345007638">Pořadí N stránek na list</translation>
 <translation id="24699311393038040">Papír (potahovaný)</translation>
 <translation id="2471632709106952369">Srovnávací tabulky</translation>
-<translation id="2472396075297339227">Uložte si číslo prověřeného cestujícího (Known Traveler Number) bezpečně do Peněženky Brave</translation>
+<translation id="2472396075297339227">Uložte si číslo prověřeného cestujícího (Known Traveler Number) bezpečně do Peněženky Crux</translation>
 <translation id="4571781197780226095">Další data na Googlu</translation>
 <translation id="247903268499247848">Senzory pohybu a světla nejsou povoleny</translation>
 <translation id="2479148705183875116">Přejít do nastavení</translation>
@@ -900,10 +900,10 @@ Jinak to vaše nastavení ochrany soukromí bude blokovat. Povolením umožníte
 <translation id="2505063700931618106">Informace o kartě byly uloženy</translation>
 <translation id="2505268675989099013">Ochránit účet</translation>
 <translation id="2508626115198287271"><ph name="BENEFIT_DESCRIPTION"/> (platí podmínky)</translation>
-<translation id="251033673027346551">Pokud chcete spravovat <ph name="BEGIN_LINK"/>předvolby dat a ochrany soukromí<ph name="END_LINK"/>, přejděte do Peněženky Brave.</translation>
+<translation id="251033673027346551">Pokud chcete spravovat <ph name="BEGIN_LINK"/>předvolby dat a ochrany soukromí<ph name="END_LINK"/>, přejděte do Peněženky Crux.</translation>
 <translation id="2512101340618156538">Nepovoleno (výchozí)</translation>
 <translation id="4242019586733557890">Tlačítko nastavení Chromu jako výchozího prohlížeče: Stisknutím klávesy Enter nastavíte Crux jako výchozí prohlížeč v nastavení iOS</translation>
-<translation id="4720335700993112610">Váš účet Brave může mít na adrese <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> další formy historie prohlížení, například automatické návštěvy v rámci <ph name="BEGIN_LINK_GAA"/>aktivity v aplikacích s Gemini<ph name="END_LINK_GAA"/></translation>
+<translation id="4720335700993112610">Váš účet Crux může mít na adrese <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> další formy historie prohlížení, například automatické návštěvy v rámci <ph name="BEGIN_LINK_GAA"/>aktivity v aplikacích s Gemini<ph name="END_LINK_GAA"/></translation>
 <translation id="2515629240566999685">Zkontrolovat, zda máte dostatečně silný signál</translation>
 <translation id="2518584823165598232">Tato karta není k dispozici. Kontaktujte poskytovatele karty.</translation>
 <translation id="2521385132275182522">Sponka vpravo dole</translation>
@@ -971,7 +971,7 @@ Jinak to vaše nastavení ochrany soukromí bude blokovat. Povolením umožníte
 <translation id="2625385379895617796">Vaše hodiny jdou napřed</translation>
 <translation id="262745152991669301">Může žádat o připojení k zařízením USB</translation>
 <translation id="2627847595568876492">Extrahování textu z PDF…</translation>
-<translation id="6484547507342500969">Tento server nemohl prokázat, že patří do domény <ph name="DOMAIN"/>, protože používá bezpečnostní certifikát, kterému Brave ani konfigurace vašeho systému pro šifrování webového provozu nedůvěřují. Může to být způsobeno nesprávnou konfigurací nebo tím, že vaše připojení zachytává útočník.</translation>
+<translation id="6484547507342500969">Tento server nemohl prokázat, že patří do domény <ph name="DOMAIN"/>, protože používá bezpečnostní certifikát, kterému Crux ani konfigurace vašeho systému pro šifrování webového provozu nedůvěřují. Může to být způsobeno nesprávnou konfigurací nebo tím, že vaše připojení zachytává útočník.</translation>
 <translation id="2628224721443278970">Přihlásit se k Microsoft OneDrive</translation>
 <translation id="2631059741268498165">Váš administrátor toto zařízení lokalizoval, když bylo deaktivované. Bylo znovu aktivováno a je připravené k použití.</translation>
 <translation id="2634124572758952069">IP adresa serveru <ph name="HOST_NAME"/> nebyla nalezena.</translation>
@@ -979,7 +979,7 @@ Jinak to vaše nastavení ochrany soukromí bude blokovat. Povolením umožníte
 <translation id="2638070510549214427">Označit jako bezpečné</translation>
 <translation id="2638567100095052009">Zadáním znaku @ můžete vyhledávat ve vyhledávačích <ph name="FEATURED_SEARCH_LIST"/></translation>
 <translation id="2639739919103226564">Stav:</translation>
-<translation id="2644219706149911059">Nahrávání na Disk Brave…</translation>
+<translation id="2644219706149911059">Nahrávání na Disk Crux…</translation>
 <translation id="2645435784669275700">ChromeOS</translation>
 <translation id="2647086987482648627">Textilie (pololesklá)</translation>
 <translation id="264810637653812429">Nebyla nalezena žádná kompatibilní zařízení.</translation>
@@ -1041,7 +1041,7 @@ Jinak to vaše nastavení ochrany soukromí bude blokovat. Povolením umožníte
 <translation id="2738771556149464852">Nikoli po</translation>
 <translation id="2740531572673183784">OK</translation>
 <translation id="2750602117850059078">{COUNT,plural, =0{Žádné}=1{1 dovednost}few{# dovednosti}many{# dovednosti}other{# dovedností}}</translation>
-<translation id="2757727729385895652">Nahrávání <ph name="COUNT"/> souborů na Disk Brave</translation>
+<translation id="2757727729385895652">Nahrávání <ph name="COUNT"/> souborů na Disk Crux</translation>
 <translation id="2759299890026163685">Než to zkusíte znovu, ujistěte se, že máte stabilní připojení k internetu</translation>
 <translation id="2759825833388495838">vyplnit vašeho heslo v aplikaci <ph name="APP_NAME"/></translation>
 <translation id="2760805590727089264">MM/RR</translation>
@@ -1177,7 +1177,7 @@ Jinak to vaše nastavení ochrany soukromí bude blokovat. Povolením umožníte
 <translation id="3030331669969285614">Tyto příznaky zabraňují změně, která narušuje zpětnou kompatibilitu (nebo takovouto změnu vrací zpět), a budou k dispozici pouze po omezenou dobu.</translation>
 <translation id="1164711204843767765">Adresa domů vám pomůže napříč službami Crux – získáte například relevantnější výsledky ve Vyhledávání a trasy v Mapách Crux. Svou adresu můžete upravit nebo smazat <ph name="BEGIN_LINK"/>ve svém účtu Crux <ph name="ACCOUNT"/><ph name="END_LINK"/>.</translation>
 <translation id="3033777742142108756">Senzory pohybu a světla jsou pro tentokrát povoleny</translation>
-<translation id="853276203654056047">Vyhledávání Crux v Chromu</translation>
+<translation id="232214647395863915">Vyhledávání Crux v Chromu</translation>
 <translation id="3034526003882782781">Posouvání a přibližování povoleno</translation>
 <translation id="3037177537145227281">Cena sledována</translation>
 <translation id="3037605927509011580">Aj, chyba!</translation>
@@ -1269,7 +1269,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="3190736958609431397">Zrušit sledování</translation>
 <translation id="3194737229810486521">Stránka <ph name="URL"/> chce trvale ukládat data v zařízení</translation>
 <translation id="3194765668709099364">Klarna</translation>
-<translation id="3194768112587954116">Přidání řidičského průkazu do Peněženky Brave</translation>
+<translation id="3194768112587954116">Přidání řidičského průkazu do Peněženky Crux</translation>
 <translation id="3195213714973468956"><ph name="PRINTER_NAME"/> na serveru <ph name="SERVER_NAME"/></translation>
 <translation id="3196374699162453920">Kód rezervace</translation>
 <translation id="3196902089458890316">Vždy sdílet relevantní karty pro lepší odpovědi?</translation>
@@ -1305,7 +1305,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="323585066388831737">Světle červená</translation>
 <translation id="3235902901585019063">Místní soubory budou <ph name="DATE_TIME"/> smazány. Ujistěte se, že máte všechna důležitá obchodní nebo osobní data uložená externě.</translation>
 <translation id="3236212803136366317">Výhody karty</translation>
-<translation id="3237427677128462778">Uložení do Peněženky Brave se nezdařilo</translation>
+<translation id="3237427677128462778">Uložení do Peněženky Crux se nezdařilo</translation>
 <translation id="3240683217920639535"><ph name="MANAGE_CHROME_THEMES_FOCUSED_FRIENDLY_MATCH_TEXT"/>, stisknutím tabulátoru a poté klávesy Enter si přizpůsobíte vzhled prohlížeče</translation>
 <translation id="3243131902823383230">Notebook <ph name="MANUFACTURER"/></translation>
 <translation id="3243650379537999343">Kreslit</translation>
@@ -1329,7 +1329,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="6184039869475626441">Administrátor může vzdálené měnit nastavení profilu a prohlížeče, analyzovat informace o prohlížeči prostřednictvím přehledů a provádět další nezbytné úkoly. Aktivita na tomto zařízení může být spravována také mimo Crux. <ph name="BEGIN_LINK"/>Další informace<ph name="END_LINK"/></translation>
 <translation id="3273757719652748628">Uložení čísla IBAN je otevřené na celou výšku.</translation>
 <translation id="327455571215090823">Chytřejší automatické vyplňování se zachováním soukromí</translation>
-<translation id="3280440382387335343">Bezpečně si aktualizujte pas v Peněžence Brave</translation>
+<translation id="3280440382387335343">Bezpečně si aktualizujte pas v Peněžence Crux</translation>
 <translation id="3281350579597955952">{0,plural, =1{Zásady administrátora nedoporučují otevřít tento soubor v cíli <ph name="DESTINATION_NAME"/>}few{Zásady administrátora nedoporučují otevřít tyto soubory v cíli <ph name="DESTINATION_NAME"/>}many{Zásady administrátora nedoporučují otevřít tyto soubory v cíli <ph name="DESTINATION_NAME"/>}other{Zásady administrátora nedoporučují otevřít tyto soubory v cíli <ph name="DESTINATION_NAME"/>}}</translation>
 <translation id="3282085321714087552">Vaše organizace, <ph name="ENROLLMENT_DOMAIN"/>, odeslala určité informace (například nastavení nebo zásady) následujícím webům.</translation>
 <translation id="3286372614333682499">na výšku</translation>
@@ -1380,7 +1380,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="3380864720620200369">Číslo klienta:</translation>
 <translation id="3383566085871012386">Aktuální pořadí precedence</translation>
 <translation id="3383713837163550889">Vaše místní soubory budou za 1 minutu smazány</translation>
-<translation id="33837817515081754">Přidání čísla prověřeného cestujícího do Peněženky Brave</translation>
+<translation id="33837817515081754">Přidání čísla prověřeného cestujícího do Peněženky Crux</translation>
 <translation id="3384522979010096022">Vaše organizace vám zobrazení tohoto webu nepovoluje</translation>
 <translation id="3391030046425686457">Adresa doručení</translation>
 <translation id="3391482648489541560">úprava souborů</translation>
@@ -1403,7 +1403,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="3422472998109090673">Web <ph name="HOST_NAME"/> momentálně není dostupný.</translation>
 <translation id="3422794267539320056">Klepnutím na dinosaura nebo stisknutím mezerníku začnete hrát</translation>
 <translation id="3423742043356668186">Určeno systémem</translation>
-<translation id="3426672782316020729">Aktualizace pasu v Peněžence Brave</translation>
+<translation id="3426672782316020729">Aktualizace pasu v Peněžence Crux</translation>
 <translation id="3427342743765426898">&amp;Opakovat úpravy</translation>
 <translation id="3428151540071562330">Některé identifikátory URI šablon serverů DnsOverHttpsTemplates jsou neplatné a nebudou použity.</translation>
 <translation id="3432601291244612633">Zavřít stránku</translation>
@@ -1426,7 +1426,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="3461824795358126837">Zvýrazňovač</translation>
 <translation id="3462200631372590220">Skrýt rozšířené</translation>
 <translation id="4022994569606205921"><ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, stisknutím klávesy Enter se Googlu zeptáte na tuto stránku</translation>
-<translation id="3465972433695735758">Tento soubor PDF není přístupný. Text byl extrahován pomocí technologie Brave AI</translation>
+<translation id="3465972433695735758">Tento soubor PDF není přístupný. Text byl extrahován pomocí technologie Crux AI</translation>
 <translation id="3468054117417088249"><ph name="TAB_SWITCH_SUFFIX"/>, aktuálně otevřeno, na otevřenou kartu přejdete tak, že stisknete tabulátor a poté Enter</translation>
 <translation id="3472469028191701821">Otevře se na nové kartě</translation>
 <translation id="1580571216315407285">Tlačítko přizpůsobení písem v Chromu, aktivací si můžete přizpůsobit velikosti a typy písem v Chromu</translation>
@@ -1452,7 +1452,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="3517264445792388751">Váš administrátor systém souborů zakázal</translation>
 <translation id="3518941727116570328">Zpracování více objektů</translation>
 <translation id="3519670528214225835">Zeptejte se <ph name="KEYWORD_SUFFIX"/></translation>
-<translation id="3520762308733579540">Přidání vozidla do Peněženky Brave</translation>
+<translation id="3520762308733579540">Přidání vozidla do Peněženky Crux</translation>
 <translation id="3525130752944427905">10 × 14″</translation>
 <translation id="3525435918300186947">Ovládat a přeprogramovat zařízení MIDI?</translation>
 <translation id="3527624163937328588">Odebrat přílohu</translation>
@@ -1478,7 +1478,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="3549904448933807997">Informace o prohlížečích a profilech (včetně osobních a pracovních profilů)</translation>
 <translation id="3552155506104542239">Upozornění: Tato zásada je v rozporu se zásadou <ph name="POLICY_NAME"/> a nebude mít vliv na aplikace pro Android. Jinak tato zásada funguje, jak má.</translation>
 <translation id="3552297013052089404">Bezpatkové písmo</translation>
-<translation id="3558335486599406178">Číslo IBAN bylo uloženo do Peněženky Brave</translation>
+<translation id="3558335486599406178">Číslo IBAN bylo uloženo do Peněženky Crux</translation>
 <translation id="3558573058928565255">Den</translation>
 <translation id="3559897352860026926">Požádejte administrátora, aby ověřil nastavení konfigurace úložiště <ph name="CLOUD_PROVIDER"/>.</translation>
 <translation id="3560824484345057728">Zobrazit související weby</translation>
@@ -1595,7 +1595,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="3519972404343956940">Prohlížeč Crux už nebude k automatickému vyplňování hesel vyžadovat váš otisk prstu</translation>
 <translation id="3729811201279509483">Ruční přidání karet</translation>
 <translation id="3732370487905329239">Odhadované datum doručení</translation>
-<translation id="8656776619448807468">Prohlížeč Brave se pokouší vyplnit vaše citlivé údaje na webu <ph name="APP_NAME"/>.</translation>
+<translation id="8656776619448807468">Prohlížeč Crux se pokouší vyplnit vaše citlivé údaje na webu <ph name="APP_NAME"/>.</translation>
 <translation id="3738166223076830879">Váš prohlížeč spravuje administrátor.</translation>
 <translation id="3739842843727261045">Palec nahoru odešle zpětnou vazbu, že se vám tyto výsledky líbí</translation>
 <translation id="3740447166056383374">Před zkopírováním je vyžadována kontrola</translation>
@@ -1781,7 +1781,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="4059523390906550209">Další informace o ochraně citlivých údajů</translation>
 <translation id="4060883793524802469">Odstranit z tabulek</translation>
 <translation id="4061573458783426621">Sken se na OneDrive nepodařilo uložit</translation>
-<translation id="7022955130848497285">Brave chce před změnou nastavení ověřit, zda akci provádíte vy</translation>
+<translation id="7022955130848497285">Crux chce před změnou nastavení ověřit, zda akci provádíte vy</translation>
 <translation id="4067774859633143413">Pokud chcete ukončit režim celé obrazovky a zobrazit stahování, podržte |<ph name="ACCELERATOR"/>|</translation>
 <translation id="4067947977115446013">Přidejte platnou adresu</translation>
 <translation id="4072486802667267160">Při zpracování objednávky došlo k chybě. Zkuste to prosím znovu.</translation>
@@ -1838,7 +1838,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="4140905530744469899">Číslo profilu:</translation>
 <translation id="4142935452406587478">Přihrádka 10</translation>
 <translation id="4143568335933115324">Cílové letiště</translation>
-<translation id="4147897805161313378">Fotky Brave</translation>
+<translation id="4147897805161313378">Fotky Crux</translation>
 <translation id="4148925816941278100">American Express</translation>
 <translation id="4150099059797363385">Obálka čínská č. 4</translation>
 <translation id="4152318981910038897">{COUNT,plural, =1{Strana 1}few{Strana {COUNT}}many{Strana {COUNT}}other{Strana {COUNT}}}</translation>
@@ -1851,7 +1851,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="4159784952369912983">Nachová</translation>
 <translation id="4165422751765527461">Otevře na nové kartě článek centra nápovědy</translation>
 <translation id="4165986682804962316">Nastavení webu</translation>
-<translation id="4169189393773057143">Věrnostní karty můžete spravovat v Peněžence Brave, kde tyto návrhy můžete také vypnout</translation>
+<translation id="4169189393773057143">Věrnostní karty můžete spravovat v Peněžence Crux, kde tyto návrhy můžete také vypnout</translation>
 <translation id="4169535189173047238">Nepovolovat</translation>
 <translation id="4170851022123611628">Seznam věrnostních karet je zavřený.</translation>
 <translation id="4171400957073367226">Chybný ověřovací podpis</translation>
@@ -1868,11 +1868,11 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="1438573512837613509">Tlačítko Zobrazit tipy k Chromu, aktivací zobrazíte další informace o funkcích Chromu</translation>
 <translation id="4195643157523330669">Otevřít na nové kartě</translation>
 <translation id="4196861286325780578">&amp;Opakovat přesunutí</translation>
-<translation id="4199131764832701740">Přidání pasu do Peněženky Brave</translation>
+<translation id="4199131764832701740">Přidání pasu do Peněženky Crux</translation>
 <translation id="4202554117186904723">Pátá role</translation>
 <translation id="4203769790323223880">Fotoaparát není povolen</translation>
 <translation id="4203896806696719780"><ph name="BEGIN_LINK"/>Zkontrolovat konfiguraci firewallu a antivirového softwaru<ph name="END_LINK"/></translation>
-<translation id="4207195957038009075">Disk Brave</translation>
+<translation id="4207195957038009075">Disk Crux</translation>
 <translation id="4208390505124702064">Hledat na webu <ph name="SITE_NAME"/></translation>
 <translation id="4209092469652827314">Velké</translation>
 <translation id="4210602799576081649">Platnost ověřovacího kódu vypršela, požádejte o nový</translation>
@@ -1889,7 +1889,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="4231448684371260244">8 × 13 palců</translation>
 <translation id="5557859582797810993">Plaťte přes Pix bez přepínání aplikací v Crux</translation>
 <translation id="4238607350028440048">Pomoz mi připravit se na pohovor tím, že mi budeš klást otázky jako personalista</translation>
-<translation id="4239215166147486528">Bezpečně si řidičský průkaz uložte do Peněženky Brave</translation>
+<translation id="4239215166147486528">Bezpečně si řidičský průkaz uložte do Peněženky Crux</translation>
 <translation id="4239799716689808527">Štítky</translation>
 <translation id="424063167283213501">Uložení čísla prověřeného cestujícího</translation>
 <translation id="4241830393007970744">Útočníci na webu, který jste se pokusili navštívit, by vás mohli přimět k instalaci softwaru nebo prozrazení věcí, jako jsou vaše hesla, telefon nebo čísla kreditních karet.</translation>
@@ -2002,7 +2002,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="5751917656986650259">Vaše organizace kvůli zajištění bezpečnosti nepovoluje používat v Chromu hesla opakovaně. Hesla se v prohlížeči Crux kvůli ochraně soukromí uživatelů šifrují.</translation>
 <translation id="4409271659088619928">Váš vyhledávač je <ph name="DSE"/>. Prostudujte si pokyny vyhledávače pro smazání historie vyhledávání (pokud je k dispozici).</translation>
 <translation id="4409556632583862731">Nové vlákno</translation>
-<translation id="4410614037742891410">Bezpečně si aktualizujte průkaz totožnosti v Peněžence Brave</translation>
+<translation id="4410614037742891410">Bezpečně si aktualizujte průkaz totožnosti v Peněžence Crux</translation>
 <translation id="441152911646545600"><ph name="CLOSE_ISOLATED_WINDOWS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, stisknutím tabulátoru a poté klávesy Enter zavřete všechna aktuálně otevřená izolovaná okna</translation>
 <translation id="4412074349188076601">Tato konfigurace je označena jako instalovatelná, ale pro tuto architekturu není k dispozici žádný obraz, takže ji nelze nainstalovat.</translation>
 <translation id="4412377069090572315">Co říkají ostatní</translation>
@@ -2053,7 +2053,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="4506599922270137252">Kontaktovat administrátora systému</translation>
 <translation id="4506763601327080673">Vytvořit koncept osnovy</translation>
 <translation id="450710068430902550">Sdílení s administrátorem</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, stisknutím klávesy Tab a poté Enter přeložíte tuto stránku pomocí Překladače Brave</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, stisknutím klávesy Tab a poté Enter přeložíte tuto stránku pomocí Překladače Crux</translation>
 <translation id="4510703642214459906">Místo</translation>
 <translation id="8858345265077415689">Karty a adresy pocházejí z Chromu a z vašeho účtu Crux (<ph name="ACCOUNT_EMAIL"/>). Můžete je spravovat v <ph name="BEGIN_LINK"/>Nastavení<ph name="END_LINK"/>.</translation>
 <translation id="451601984112574365">Zelená 3</translation>
@@ -2080,7 +2080,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="455113658016510503">A9</translation>
 <translation id="4556069465387849460">K vyplňování hesel používáte zámek obrazovky</translation>
 <translation id="4558551763791394412">Zkuste zakázat rozšíření.</translation>
-<translation id="4568572491321119037">Aktualizace průkazu totožnosti v Peněžence Brave</translation>
+<translation id="4568572491321119037">Aktualizace průkazu totožnosti v Peněžence Crux</translation>
 <translation id="4569155249847375786">Ověřeno</translation>
 <translation id="4570008401337135432">Zarovnání textu</translation>
 <translation id="457875822857220463">Doručení</translation>
@@ -2092,7 +2092,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="4592951414987517459">Vaše připojení k doméně <ph name="DOMAIN"/> je šifrováno za použití moderní šifrovací sady.</translation>
 <translation id="4594403342090139922">&amp;Vrátit smazání zpět</translation>
 <translation id="4598556348158889687">Správa úložiště</translation>
-<translation id="4599572944836204718">Když si kartu uložíte, budete moct platit rychleji pomocí Google Pay. Údaje o kartě jsou v Peněžence Brave zašifrovány.</translation>
+<translation id="4599572944836204718">Když si kartu uložíte, budete moct platit rychleji pomocí Google Pay. Údaje o kartě jsou v Peněžence Crux zašifrovány.</translation>
 <translation id="4603727370377253901">Rezervace letenek</translation>
 <translation id="4280725761104081663">Zobrazit tipy k Chromu</translation>
 <translation id="460848736049414407">Blokováno administrátorem</translation>
@@ -2101,7 +2101,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="4612904677925722054">Na tomhle webu může být obsah nevhodný pro děti. Tvůj rodič nebo zákonný zástupce musí potvrdit, že ho můžeš navštívit.</translation>
 <translation id="4613873770449493819">Adresa URL musí odkazovat na doménu <ph name="GEMINI_ENTERPRISE_PRODUCT_NAME"/>.</translation>
 <translation id="4619564267100705184">Ověřte svoji totožnost</translation>
-<translation id="4619669610757527494">Uložte si řidičský průkaz do Peněženky Brave</translation>
+<translation id="4619669610757527494">Uložte si řidičský průkaz do Peněženky Crux</translation>
 <translation id="4622292761762557753">Přesto přenést</translation>
 <translation id="4622647778991854660">Povolte oznámení v oznamovacím centru. Otevřete <ph name="LINK"/>.</translation>
 <translation id="4623894491222334521">Doklady totožnosti</translation>
@@ -2120,7 +2120,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="4652266463001779298">Není povoleno</translation>
 <translation id="4652440160515225514">Vaše organizace tento web zablokovala, protože porušuje zásady.</translation>
 <translation id="4658638640878098064">Sponka vlevo nahoře</translation>
-<translation id="4658801711339831733">Sken se uložil na Disk Brave</translation>
+<translation id="4658801711339831733">Sken se uložil na Disk Crux</translation>
 <translation id="4660592918803576381">Otevřít na Disku</translation>
 <translation id="4660780573807106293">Může žádat o použití senzorů pohybu a světla</translation>
 <translation id="4661010630350489875">Číslo letu</translation>
@@ -2197,7 +2197,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="4766713847338118463">Dvě sponky dole</translation>
 <translation id="4768816584204270288">Při placení na splátky se vyplní jednorázové číslo virtuální karty. Podrobnosti o kartě pro tento nákup můžete zkopírovat a vložit kliknutím.</translation>
 <translation id="4768864802656530630">Podrobné systémové protokoly. <ph name="BEGIN_LINK"/>Další informace<ph name="END_LINK"/></translation>
-<translation id="4770909831299304090">Aktualizace čísla KTN v Peněžence Brave</translation>
+<translation id="4770909831299304090">Aktualizace čísla KTN v Peněžence Crux</translation>
 <translation id="4771973620359291008">Došlo k neznámé chybě.</translation>
 <translation id="4775456404799771098">O soubor trvale přijdete</translation>
 <translation id="477945296921629067">{NUM_POPUPS,plural, =1{Zablokováno vyskakovací okno}few{Zablokována # vyskakovací okna}many{Zablokováno # vyskakovacího okna}other{Zablokováno # vyskakovacích oken}}</translation>
@@ -2216,10 +2216,10 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="4803924862070940586"><ph name="FORMATTED_TOTAL_AMOUNT"/> <ph name="CURRENCY_CODE"/></translation>
 <translation id="4805128460707321168">Bezpečně si průkaz totožnosti aktualizujte</translation>
 <translation id="4807098396393229769">Jméno na kartě</translation>
-<translation id="4808598252755230865">Bezpečné přidání čísla prověřeného cestujícího do Peněženky Brave</translation>
+<translation id="4808598252755230865">Bezpečné přidání čísla prověřeného cestujícího do Peněženky Crux</translation>
 <translation id="4809079943450490359">Pokyny od správce zařízení:</translation>
 <translation id="4811450222531576619">Informace o zdroji a tématu</translation>
-<translation id="4811696127853690432">Uložte si vozidlo bezpečně do Peněženky Brave</translation>
+<translation id="4811696127853690432">Uložte si vozidlo bezpečně do Peněženky Crux</translation>
 <translation id="4811918461974803225">Google Pay, logo Affirm</translation>
 <translation id="4813512666221746211">Chyba sítě</translation>
 <translation id="4814114628197290459">Smazat IBAN</translation>
@@ -2267,7 +2267,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="4881808915112408168">24 × 31,5″</translation>
 <translation id="4882314601499260499">Nebyly použity žádné zásady pro uživatele. Zásady pro uživatele lze přidat, až když vaše organizace <ph name="LINK_BEGIN"/>ověří vaši doménu<ph name="LINK_END"/>.</translation>
 <translation id="4885256590493466218">U pokladny zaplaťte kartou <ph name="CARD_DETAIL"/></translation>
-<translation id="4300808005160908299">Prohlížeč Brave chce před změnou nastavení ověřit, zda akci provádíte vy</translation>
+<translation id="4300808005160908299">Prohlížeč Crux chce před změnou nastavení ověřit, zda akci provádíte vy</translation>
 <translation id="4887406273302438710">Chraňte hesla pomocí Windows Hello</translation>
 <translation id="4887435305021446590">Otevřít Gmail</translation>
 <translation id="4887785555357166111">Uložit snímek videa</translation>
@@ -2312,7 +2312,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="495170559598752135">Akce</translation>
 <translation id="4953689047182316270">Reagovat na události přístupnosti</translation>
 <translation id="3984353025450778364">Za účelem nabízení návrhů a vylepšování této funkce se adresa URL a obsah stránky sdílí se společností Crux</translation>
-<translation id="4954891067389874142">Když si kartu uložíte, budete moct platit rychleji. Údaje o kartě jsou v Peněžence Brave zašifrovány.</translation>
+<translation id="4954891067389874142">Když si kartu uložíte, budete moct platit rychleji. Údaje o kartě jsou v Peněžence Crux zašifrovány.</translation>
 <translation id="8931279326991426574">Tlačítko zobrazení historie Chromu, aktivací můžete v nastavení Chromu zobrazit a spravovat historii prohlížení</translation>
 <translation id="4957781475307065660">{DOMAIN_COUNT,plural, =1{+ 1 web}few{+ # weby}many{+ # webu}other{+ # webů}}</translation>
 <translation id="4958444002117714549">Rozbalit seznam</translation>
@@ -2336,7 +2336,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>, stisknutím klávesy Enter můžete spravovat vyhledávání na webech a svůj výchozí vyhledávač</translation>
 <translation id="4996709766489151157">Vyplnění kontaktních údajů</translation>
 <translation id="4998950033665438990">Jednostranné</translation>
-<translation id="2033688757301422080">Režim AI ve Vyhledávání Brave</translation>
+<translation id="2438159095029543373">Režim AI ve Vyhledávání Crux</translation>
 <translation id="5001338033791319371">Pokud chcete ukončit režim celé obrazovky a zobrazit stahování, přejeďte shora dolů a klepněte na tlačítko Zpět</translation>
 <translation id="5001526427543320409">Soubory cookie třetích stran</translation>
 <translation id="5007344584818503324">Aktivita sdílených skupin karet</translation>
@@ -2364,7 +2364,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="5026121202864677765">Napiš mi motivační dopis</translation>
 <translation id="5030338702439866405">Vydal:</translation>
 <translation id="503069730517007720">Je vyžadován kořenový certifikát pro software <ph name="SOFTWARE_NAME"/>, ale není nainstalován. Při řešení tohoto problému by si měl administrátor IT prostudovat pokyny ke konfiguraci softwaru <ph name="SOFTWARE_NAME"/>. <ph name="FURTHER_EXPLANATION"/></translation>
-<translation id="5034488401832901795">Uložte si číslo KTN bezpečně do Peněženky Brave</translation>
+<translation id="5034488401832901795">Uložte si číslo KTN bezpečně do Peněženky Crux</translation>
 <translation id="503498442187459473">Web <ph name="HOST"/> chce použít váš mikrofon a kameru</translation>
 <translation id="503574301575803523">SRA3</translation>
 <translation id="5039762155821394373">Velikost písma</translation>
@@ -2375,7 +2375,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="5045550434625856497">Nesprávné heslo</translation>
 <translation id="5051254010007014901"><ph name="TOOLBELT_PRECEDING_MATCH_TEXT"/>, stisknutím tabulátoru zobrazíte další zkratky vyhledávání dostupné po tomto návrhu ve vyhledávání</translation>
 <translation id="5052488928733955073">Při vyplňování údajů došlo k potížím. Zkontrolujte připojení.</translation>
-<translation id="5053116470141135293">Při placení touto kartou se vyplní číslo virtuální karty, aby byly vaše skutečné údaje chráněny. Tuto funkci můžete spravovat v Peněžence Brave. <ph name="IDS_AUTOFILL_VIRTUAL_CARD_ENROLLMENT_LEARN_MORE_LINK_LABEL"/></translation>
+<translation id="5053116470141135293">Při placení touto kartou se vyplní číslo virtuální karty, aby byly vaše skutečné údaje chráněny. Tuto funkci můžete spravovat v Peněžence Crux. <ph name="IDS_AUTOFILL_VIRTUAL_CARD_ENROLLMENT_LEARN_MORE_LINK_LABEL"/></translation>
 <translation id="5056425809654826431">{NUM_FILES,plural, =1{Pokud tento soubor chcete odeslat pomocí funkce Sdílení nablízko, uvolněte v zařízení místo (<ph name="DISK_SPACE_SIZE"/>)}few{Pokud tyto soubory chcete odeslat pomocí funkce Sdílení nablízko, uvolněte v zařízení místo (<ph name="DISK_SPACE_SIZE"/>)}many{Pokud tyto soubory chcete odeslat pomocí funkce Sdílení nablízko, uvolněte v zařízení místo (<ph name="DISK_SPACE_SIZE"/>)}other{Pokud tyto soubory chcete odeslat pomocí funkce Sdílení nablízko, uvolněte v zařízení místo (<ph name="DISK_SPACE_SIZE"/>)}}</translation>
 <translation id="5056587122125565772">Vytvořit obrázek</translation>
 <translation id="505757197798929356">Uveďte důvod otevření (povinné)</translation>
@@ -2397,7 +2397,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="5089810972385038852">Stát/kraj</translation>
 <translation id="5093232627742069661">Přeložení do Z</translation>
 <translation id="5093417502834168387">Máte s přihlášením problémy? Zkuste to jinak</translation>
-<translation id="4906192414477726331">Server nedokázal prokázat, že patří doméně <ph name="DOMAIN"/>. Brave jeho bezpečnostnímu certifikátu nedůvěřuje. Může to být způsobeno nesprávnou konfigurací nebo tím, že vaše připojení zachytává útočník.</translation>
+<translation id="4906192414477726331">Server nedokázal prokázat, že patří doméně <ph name="DOMAIN"/>. Crux jeho bezpečnostnímu certifikátu nedůvěřuje. Může to být způsobeno nesprávnou konfigurací nebo tím, že vaše připojení zachytává útočník.</translation>
 <translation id="5096066272198024688">Ukládání vašich údajů…</translation>
 <translation id="5097099694988056070">Statistiky zařízení, například využití CPU/RAM</translation>
 <translation id="5097468150760963273">27 × 39 palců</translation>
@@ -2415,7 +2415,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="5115232566827194440">Přepsání omezené spravované relace hosta</translation>
 <translation id="5115563688576182185">(64bitový)</translation>
 <translation id="5116015291385561204">Před automatickým vyplněním citlivých údajů požadovat ověření totožnosti</translation>
-<translation id="2995025030822668865">Vyhledávání Brave na bočním panelu</translation>
+<translation id="6694370391229642074">Vyhledávání Crux na bočním panelu</translation>
 <translation id="5122786942953798871">Obálka (bavlněná)</translation>
 <translation id="5123063207673082822">Víkend</translation>
 <translation id="5124797626438336458">Spodní panel chyby procesu „Koupit teď, zaplatit později“ otevřený na polovinu výšky.</translation>
@@ -2579,7 +2579,7 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
 <translation id="5396631636586785122">Sešití na pravém okraji</translation>
 <translation id="5396837962335265787"><ph name="ATTRIBUTE_NAME"/>, původně <ph name="OLD_ATTRIBUTE_ATTRIBUTE"/></translation>
 <translation id="5397794290049113714">Vy</translation>
-<translation id="5398461103557553443">Pokud tenhle kód IBAN chcete příště vyplnit automaticky, uložte si ho do Peněženky Brave</translation>
+<translation id="5398461103557553443">Pokud tenhle kód IBAN chcete příště vyplnit automaticky, uložte si ho do Peněženky Crux</translation>
 <translation id="5398772614898833570">Byly zablokovány reklamy</translation>
 <translation id="5400836586163650660">Šedá</translation>
 <translation id="540949333488055151">Plast (barevný)</translation>
@@ -2603,12 +2603,12 @@ Pokud chcete možnosti uhrazení na splátky skrýt, přejděte na <ph name="BEG
             <ph name="LIST_ITEM"/>soubory cookie a data webů,
             <ph name="LIST_ITEM"/>údaje zadané do formulářů.
           <ph name="END_LIST"/></translation>
-<translation id="5434803328547504573">Pokud chcete platit rychleji, uložte si tento kód CVC do Peněženky Brave (<ph name="ACCOUNT_EMAIL"/>)</translation>
+<translation id="5434803328547504573">Pokud chcete platit rychleji, uložte si tento kód CVC do Peněženky Crux (<ph name="ACCOUNT_EMAIL"/>)</translation>
 <translation id="5436307623797390637">Aplikace v zařízení</translation>
 <translation id="543656192084990644">Senzory pohybu nejsou povoleny</translation>
 <translation id="5441409130426352029"><ph name="ATTRIBUTE_VALUE"/>, původně <ph name="PREVIOUS_VALUE"/></translation>
 <translation id="5443468954631487277">Obrácené pořadí lícem nahoru</translation>
-<translation id="5447103258548475868">Uložte si pas do Peněženky Brave</translation>
+<translation id="5447103258548475868">Uložte si pas do Peněženky Crux</translation>
 <translation id="5447235695608032700">Povolit webu <ph name="SITE"/> používat informace, které si o vás uložil</translation>
 <translation id="5447973833955560753">Heslo pro obnovení</translation>
 <translation id="5452270690849572955">Tuto stránku na webu <ph name="HOST_NAME"/> nelze najít</translation>
@@ -2685,7 +2685,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="5561747310506483298">Průkazy totožnosti</translation>
 <translation id="55635442646131152">Osnova dokumentu</translation>
 <translation id="7635873558721488123">Pokud chcete používat polohu, udělte Chromu přístup v <ph name="LINK"/>.</translation>
-<translation id="5565613377956908865">Přidání průkazu totožnosti do Peněženky Brave</translation>
+<translation id="5565613377956908865">Přidání průkazu totožnosti do Peněženky Crux</translation>
 <translation id="5565735124758917034">Aktivní</translation>
 <translation id="5570825185877910964">Ochránit účet</translation>
 <translation id="5571083550517324815">Vyzvednutí na této adrese není možné. Vyberte jinou adresu.</translation>
@@ -2715,7 +2715,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="5610142619324316209">Zkontrolovat připojení</translation>
 <translation id="5610807607761827392">Karty a adresy můžete spravovat v <ph name="BEGIN_LINK"/>Nastavení<ph name="END_LINK"/>.</translation>
 <translation id="5611398002774823980">Uložit do účtu</translation>
-<translation id="2012723355262040739">Přeložte tuto stránku pomocí Překladače Brave</translation>
+<translation id="970639264920395051">Přeložte tuto stránku pomocí Překladače Crux</translation>
 <translation id="5612720917913232150">Web <ph name="URL"/> chce použít polohu vašeho počítače</translation>
 <translation id="5613117810542399920">Poznámka byla znovu vytvořena</translation>
 <translation id="5613958591683399697">Zeptejte se vyhledávače <ph name="ENGINE_NAME"/></translation>
@@ -2742,7 +2742,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="5648166631817621825">Posledních 7 dní</translation>
 <translation id="5649053991847567735">Automatické stahování</translation>
 <translation id="5651323159439184939">Traktorový papír</translation>
-<translation id="5653681867130739344">Bezpečně si aktualizujte průkaz totožnosti v Peněžence Brave</translation>
+<translation id="5653681867130739344">Bezpečně si aktualizujte průkaz totožnosti v Peněžence Crux</translation>
 <translation id="5654927323611874862">ID nahrané zprávy o selhání:</translation>
 <translation id="5654965123204121933">Adresa URL neobsahuje požadovaný zástupný řetězec <ph name="SEARCH_TERMS_REPLACEMENT"/>: <ph name="SEARCH_URL"/></translation>
 <translation id="5659593005791499971">E-mail</translation>
@@ -2771,7 +2771,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="5715150588940290235">Vymazat uložené bezpečnostní kódy?</translation>
 <translation id="5715918316982363436"><ph name="TAB_COUNT"/> z <ph name="WINDOW_COUNT"/> na tomto zařízení</translation>
 <translation id="5716325061445053985">Klepnutím ji na telefonu otevřete</translation>
-<translation id="5717281954932320486">Při placení online automaticky vyplňte údaje o kartě. Karty jsou v Peněžence Brave uloženy bezpečně.</translation>
+<translation id="5717281954932320486">Při placení online automaticky vyplňte údaje o kartě. Karty jsou v Peněžence Crux uloženy bezpečně.</translation>
 <translation id="5718326209176373202">Přidat textové anotace</translation>
 <translation id="5718601519531438273">Zahrnuje informace, jako jsou pasy a řidičské průkazy</translation>
 <translation id="5720705177508910913">Aktuální uživatel</translation>
@@ -2837,7 +2837,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="5820751560028604030">Místní stahování bylo zablokováno</translation>
 <translation id="5826507051599432481">Běžný název (CN)</translation>
 <translation id="5830698870816298009">používání a natáčení kamery</translation>
-<translation id="5831217499016131155">Peněženka Brave</translation>
+<translation id="5831217499016131155">Peněženka Crux</translation>
 <translation id="5832976493438355584">Uzamčeno</translation>
 <translation id="5837220895135257862">Než to zkusíte znovu, uvolněte místo v úložišti <ph name="CLOUD_PROVIDER"/></translation>
 <translation id="5838278095973806738">Na tento web byste neměli zadávat citlivé údaje (například hesla nebo čísla platebních karet), protože by je mohli odcizit útočníci.</translation>
@@ -2846,7 +2846,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="5841007907672481419">Zdroj: <ph name="TYPE_1"/></translation>
 <translation id="5843987376989109187">Tento jazyk zatím není podporován.
     <ph name="BEGIN_LINK"/>Další informace<ph name="END_LINK"/></translation>
-<translation id="5848445080378515710">Po kontrole objednávky se musíte přihlásit nebo si vytvořit účet <ph name="BNPL_ISSUER_NAME"/>. Tento účet bude automaticky propojen s Peněženkou Brave.</translation>
+<translation id="5848445080378515710">Po kontrole objednávky se musíte přihlásit nebo si vytvořit účet <ph name="BNPL_ISSUER_NAME"/>. Tento účet bude automaticky propojen s Peněženkou Crux.</translation>
 <translation id="4888128565913009936">Účet Pix bude propojen s účtem <ph name="ACCOUNT_EMAIL"/>. Pokud chcete vypnout detekci kódů Pix, přejděte do <ph name="BEGIN_LINK1"/>nastavení Chromu<ph name="END_LINK1"/>.</translation>
 <translation id="5851548754964597211">Seznam karet</translation>
 <translation id="5851868085455377790">Vydavatel</translation>
@@ -2861,7 +2861,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="5866898949289125849">Prohlížíte si stránku nástrojů pro vývojáře</translation>
 <translation id="5869405914158311789">Tento web není dostupný</translation>
 <translation id="5869522115854928033">Uložená hesla</translation>
-<translation id="5872115357279348603">Bezpečně si aktualizujte číslo KTN v Peněžence Brave</translation>
+<translation id="5872115357279348603">Bezpečně si aktualizujte číslo KTN v Peněžence Crux</translation>
 <translation id="5872215789867188990">Skupina karet „<ph name="GROUP_TITLE"/>“ už není dostupná</translation>
 <translation id="5872692522325383488">Číslo IBAN bylo uloženo</translation>
 <translation id="5879989559903563723">V režimu hosta není povoleno</translation>
@@ -2873,17 +2873,17 @@ Kontaktujte administrátora systému.</translation>
 <translation id="6041757544816602030">Pokud chcete mít k dispozici historii ze svých ostatních zařízení, ověřte svou totožnost a synchronizujte historii a karty. Synchronizaci můžete v nastavení kdykoli zastavit. Crux může personalizovat Vyhledávání a další služby na základě vaší historie.</translation>
 <translation id="5895138241574237353">Restartovat</translation>
 <translation id="5895187275912066135">Datum vydání</translation>
-<translation id="3476147989326158506">Brave se pokouší zobrazit citlivé údaje</translation>
+<translation id="3476147989326158506">Crux se pokouší zobrazit citlivé údaje</translation>
 <translation id="5898767305816764989">Tlačítko Palec nahoru, stisknutím klávesy Enter odešlete zpětnou vazbu, že se vám tenhle návrh líbí, <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/></translation>
 <translation id="5901630391730855834">Žlutá</translation>
-<translation id="5902204772823742902">Bezpečné přidání řidičského průkazu do Peněženky Brave</translation>
+<translation id="5902204772823742902">Bezpečné přidání řidičského průkazu do Peněženky Crux</translation>
 <translation id="5903264686717710770">Název:</translation>
 <translation id="3490716697187977931">Adresa do práce vám pomůže napříč službami Crux – získáte například relevantnější výsledky ve Vyhledávání a trasy v Mapách Crux. Svou adresu můžete upravit nebo smazat <ph name="BEGIN_LINK"/>ve svém účtu Crux <ph name="ACCOUNT"/><ph name="END_LINK"/>.</translation>
 <translation id="5908541034548427511"><ph name="TYPE_1"/> (synchronizováno)</translation>
 <translation id="5910140988253729859">Vrátit automatické vyplnění zpět</translation>
 <translation id="5911110632211230665">Otevření je blokováno</translation>
-<translation id="5912796581727968237">Otevřít Peněženku Brave</translation>
-<translation id="5914185423510719251">Uložte si číslo KTN do Peněženky Brave</translation>
+<translation id="5912796581727968237">Otevřít Peněženku Crux</translation>
+<translation id="5914185423510719251">Uložte si číslo KTN do Peněženky Crux</translation>
 <translation id="5914465277418006379"><ph name="MEMBER_FIRST_NAME"/> přidal(a) tuto kartu</translation>
 <translation id="59174027418879706">Povoleno</translation>
 <translation id="5917538780499455803">Bezpečně si průkaz totožnosti uložte</translation>
@@ -2991,7 +2991,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="6085149458302186532">Štítky (barevné)</translation>
 <translation id="6087312102907839798">Související vyhledávání</translation>
 <translation id="7338908465647679530">Karty, které smažete z historie Chromu, se budou i nadále zobrazovat ve vašich srovnávacích tabulkách</translation>
-<translation id="6091115085465716987">Logo Peněženky Brave</translation>
+<translation id="6091115085465716987">Logo Peněženky Crux</translation>
 <translation id="6091691259076781835">Pokud chcete platit rychleji, tento kód CVC si na zařízení uložte</translation>
 <translation id="6093599771645355227">Žlutá 1</translation>
 <translation id="6093795393556121384">Vaše karta je ověřena</translation>
@@ -3009,7 +3009,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="6107864469867367783"><ph name="USER_DISPLAY_NAME"/> změnil(a) název skupiny</translation>
 <translation id="6107924765192360631">Pokud chcete získat návrhy psaní, zadejte několik slov nebo první koncept.</translation>
 <translation id="6108580855199168381">Podrobnosti certifikátu</translation>
-<translation id="5539282829066374332">Váš vyhledávač v prohlížeči Brave</translation>
+<translation id="5539282829066374332">Váš vyhledávač v prohlížeči Crux</translation>
 <translation id="1715537866439612181">Vaše vyhledávání, nejlepší shody a obsah stránek se odesílají do Googlu a mohou je vidět kontroloři, kteří tuto funkci pomáhají vylepšovat.</translation>
 <translation id="6111759749003439722">Může žádat o přístup k dalším aplikacím a službám na tomto zařízení</translation>
 <translation id="6116338172782435947">Přístup k textu a obrázkům zkopírovaným do schránky</translation>
@@ -3045,8 +3045,8 @@ Kontaktujte administrátora systému.</translation>
 <translation id="6165508094623778733">Další informace</translation>
 <translation id="6167577165590485365">Poslední pokus o načtení:</translation>
 <translation id="6171968084616623939">„<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>“ není platná hodnota.</translation>
-<translation id="1057223975912338979">Brave se pokouší ověřit vaši totožnost, aby mohl vyplnit vaše platební údaje.</translation>
-<translation id="6175423614837252320">Fotka se uložila na Disk Brave</translation>
+<translation id="1057223975912338979">Crux se pokouší ověřit vaši totožnost, aby mohl vyplnit vaše platební údaje.</translation>
+<translation id="6175423614837252320">Fotka se uložila na Disk Crux</translation>
 <translation id="6176387967264100435">Tato cena je vysoká</translation>
 <translation id="6177128806592000436">Spojení s tímto webem není bezpečné</translation>
 <translation id="6177531123306197852">Obálka C2</translation>
@@ -3069,7 +3069,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="5409983246084597965">Odstranit adresu z prohlížeče Crux?</translation>
 <translation id="622039917539443112">Paralelní přeložení</translation>
 <translation id="6221286101741304627">Pokud chcete ukončit režim celé obrazovky, stiskněte |<ph name="ACCELERATOR"/>|</translation>
-<translation id="5286511760116495417">Chcete tuto kartu uložit do svého účtu Brave?</translation>
+<translation id="5286511760116495417">Chcete tuto kartu uložit do svého účtu Crux?</translation>
 <translation id="6222527803348563979">Papír</translation>
 <translation id="62231116988543150">Mít možnost instalovat webové aplikace</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>, stisknutím tabulátoru a poté klávesy Enter si v nastavení Chromu můžete přizpůsobit nástroje pro usnadnění přístupu</translation>
@@ -3090,7 +3090,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="6248988683584659830">Nastavení vyhledávání</translation>
 <translation id="6251906504834538140">{0,plural, =1{Přesunutí souboru je blokováno}few{Přesunutí <ph name="FILE_COUNT"/> souborů je blokováno}many{Přesunutí <ph name="FILE_COUNT"/> souboru je blokováno}other{Přesunutí <ph name="FILE_COUNT"/> souborů je blokováno}}</translation>
 <translation id="1666940053345569128"><ph name="MANAGE_CHROME_DOWNLOADS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, stisknutím tabulátoru a poté klávesy Enter můžete spravovat soubory, které jste v Chromu stáhli</translation>
-<translation id="6253380015872250643">Uložte si kartu do Peněženky Brave</translation>
+<translation id="6253380015872250643">Uložte si kartu do Peněženky Crux</translation>
 <translation id="6254436959401408446">K otevření této stránky není k dispozici dostatek paměti</translation>
 <translation id="625463612687472648">Odebrat oprávnění</translation>
 <translation id="6259156558325130047">&amp;Opakovat změnu uspořádání</translation>
@@ -3105,7 +3105,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="6271264012613848937">Web <ph name="URL"/> navštívit nemůžete, protože ho zásady vaší organizace blokují. Pokud je to neočekávané, kontaktujte svého administrátora.</translation>
 <translation id="2875574153935231812">Obnovením cesty zobrazíte příslušnou aktivitu v historii Chromu</translation>
 <translation id="6874869344264227608">Aktualizace Crux</translation>
-<translation id="6278015583149890680">Disk Brave a OneDrive</translation>
+<translation id="6278015583149890680">Disk Crux a OneDrive</translation>
 <translation id="6279228081537458128">Zaplatit později</translation>
 <translation id="6280223929691119688">Doručení na tuto adresu není možné. Vyberte jinou adresu.</translation>
 <translation id="6284292079994426700">26 × 38 palců</translation>
@@ -3197,7 +3197,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="6412543105195503444">Dialogové okno schválení od rodičů</translation>
 <translation id="6416877227920300343">EDP</translation>
 <translation id="6418199314628742460">Ujistěte se, že máte všechna důležitá obchodní nebo osobní data uložená externě.</translation>
-<translation id="6422648598133086441">Bezpečně si aktualizujte vozidlo v Peněžence Brave</translation>
+<translation id="6422648598133086441">Bezpečně si aktualizujte vozidlo v Peněžence Crux</translation>
 <translation id="6425092077175753609">Material</translation>
 <translation id="6427730057873428458">Otevírací přeložení</translation>
 <translation id="6429267199680088961">A4 Tab</translation>
@@ -3260,7 +3260,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="9367290439578262">Tlačítko správy nastavení přístupnosti, aktivací si v nastavení Chromu můžete přizpůsobit nástroje pro usnadnění přístupu</translation>
 <translation id="6529173248185917884">Sedmá role</translation>
 <translation id="6529602333819889595">&amp;Opakovat smazání</translation>
-<translation id="6532101170117367231">Uložit na Disk Brave</translation>
+<translation id="6532101170117367231">Uložit na Disk Crux</translation>
 <translation id="6535903140035956341">soubory z fotoaparátu a stažené soubory</translation>
 <translation id="6536221421038631327">Odebráním předplatného Passpoint ze svého zařízení <ph name="DEVICE_TYPE"/> odstraníte přidružené sítě. Pokud ve svém tarfiu chcete provést změny, kontaktujte operátora <ph name="FRIENDLY_NAME"/>. <ph name="LEARN_MORE"/></translation>
 <translation id="6539092367496845964">Něco se pokazilo. Zkuste to později.</translation>
@@ -3282,10 +3282,10 @@ Kontaktujte administrátora systému.</translation>
 <translation id="4826217201892043009">Tlačítko Spravovat platební metody, aktivací můžete spravovat údaje o platbách a platebních kartách v nastavení Chromu</translation>
 <translation id="6569060085658103619">Prohlížíte si stránku rozšíření</translation>
 <translation id="6573200754375280815">Dvě díry vpravo</translation>
-<translation id="2679746641101586196">Brave se pokouší vyplnit vaše citlivé údaje na webu <ph name="APP_NAME"/>.</translation>
+<translation id="2679746641101586196">Crux se pokouší vyplnit vaše citlivé údaje na webu <ph name="APP_NAME"/>.</translation>
 <translation id="6578434528542148658">Neplatné ID rozšíření.</translation>
 <translation id="6048680885549064377">Útočníci na webu, který jste se pokusili navštívit, by mohli nainstalovat škodlivý software k odcizení nebo vymazání věcí, jako jsou vaše hesla, fotky, zprávy nebo čísla kreditních karet. Crux důrazně doporučuje vrátit se do bezpečí. <ph name="BEGIN_LEARN_MORE_LINK"/>Další informace o tomto upozornění<ph name="END_LEARN_MORE_LINK"/></translation>
-<translation id="6583309742916093092">Uloženo v Peněžence Brave</translation>
+<translation id="6583309742916093092">Uloženo v Peněžence Crux</translation>
 <translation id="695814649143970687">Tato karta je uložená ve vaší Peněžence Crux, aby vám byla k dispozici v různých službách Crux.</translation>
 <translation id="6587893660316489419">Obálka B5</translation>
 <translation id="6587923378399804057">Zkopírovaný odkaz</translation>
@@ -3299,7 +3299,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="2657580905078731535">Další informace o vyhledávači v Chromu</translation>
 <translation id="6615297766614333076">Stohovač 2</translation>
 <translation id="6619496928666593220">Není vyplněno číslo IBAN</translation>
-<translation id="662009501953240458">Bezpečné přidání vozidla do Peněženky Brave</translation>
+<translation id="662009501953240458">Bezpečné přidání vozidla do Peněženky Crux</translation>
 <translation id="6624427990725312378">Kontaktní údaje</translation>
 <translation id="6625629379283886932">Nauč mě programovat</translation>
 <translation id="6628463337424475685">Vyhledávání <ph name="ENGINE"/></translation>
@@ -3332,8 +3332,8 @@ Kontaktujte administrátora systému.</translation>
 <translation id="6670729408462528018">Galerie</translation>
 <translation id="6675846980676550611">AR není povolena</translation>
 <translation id="6677738644213083042">Přepnout na tuto kartu</translation>
-<translation id="7691784300114873847">Prohlížeč Brave se pokouší vyplnit vaše heslo na webu <ph name="APP_NAME"/>.</translation>
-<translation id="668132230070712111">Video se uložilo na Disk Brave</translation>
+<translation id="7691784300114873847">Prohlížeč Crux se pokouší vyplnit vaše heslo na webu <ph name="APP_NAME"/>.</translation>
+<translation id="668132230070712111">Video se uložilo na Disk Crux</translation>
 <translation id="6681790815630918386">Kód CVC byl uložen</translation>
 <translation id="6687230248707087982">Obálka (obyčejná)</translation>
 <translation id="6687335167692595844">Požadována velikost písma</translation>
@@ -3481,7 +3481,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="6927878187051807444">soubory z fotoaparátu a snímky obrazovky</translation>
 <translation id="8053763150868966043"><ph name="BEGIN_BOLD"/>Výchozí vyhledávač umožňuje vyhledávat na webu a používá se pro funkce Chromu<ph name="END_BOLD"/>, jako je vyhledávání z adresního řádku a z obrázků na webových stránkách. Funkce, které vyhledávač nepodporuje, nebudou dostupné.</translation>
 <translation id="682780861464760533">Toto jméno pochází z vašeho účtu Crux</translation>
-<translation id="6935077351544118151">Teď můžete automaticky vyplňovat věrnostní karty z Peněženky Brave</translation>
+<translation id="6935077351544118151">Teď můžete automaticky vyplňovat věrnostní karty z Peněženky Crux</translation>
 <translation id="6935179587384421592"><ph name="SIZE"/>. Je možné, že se některé weby při příští návštěvě budou načítat pomaleji.</translation>
 <translation id="6936976777388162184">Toto zařízení je součástí balíčku a nelze ho zaregistrovat do upgradu Kiosk &amp; Signage.</translation>
 <translation id="6942444979237658241">Komentáře – <ph name="GROUP_NAME"/></translation>
@@ -3517,7 +3517,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="6973988895180423160">3,5 × 5″</translation>
 <translation id="6976229914347655621">Rozšíření vyžadovaná vaší organizací zůstanou zapnutá; další podrobnosti najdete na stránce <ph name="BEGIN_LINK"/>chrome://extensions<ph name="END_LINK"/></translation>
 <translation id="6978236010531171013">Přesto sdílet</translation>
-<translation id="6979158407327259162">Disk Brave</translation>
+<translation id="6979158407327259162">Disk Crux</translation>
 <translation id="6979440798594660689">Ztlumit (výchozí)</translation>
 <translation id="6983783921975806247">Registrovaný OID</translation>
 <translation id="6984095691972094111">Snažím se naučit nový jazyk. Vytvoř kvíz, který mi pomůže procvičit slovní zásobu a gramatiku</translation>
@@ -3561,7 +3561,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="7058163556978339998">Prohlížeč <ph name="BROWSER"/> ověřil, že certifikát tohoto webu byl vydán vydavatelem <ph name="ISSUER"/>.</translation>
 <translation id="7058774143982824355">Služba analýzy hesel CSV</translation>
 <translation id="7059913660448028407">Momentálně není k dispozici</translation>
-<translation id="7062344833049251424">Pokud příště chcete zaplatit rychleji, uložte si kartu a fakturační adresu do Peněženky Brave</translation>
+<translation id="7062344833049251424">Pokud příště chcete zaplatit rychleji, uložte si kartu a fakturační adresu do Peněženky Crux</translation>
 <translation id="451301936389928787">Přidávejte a spravujte adresy v nastavení Chromu</translation>
 <translation id="7063157783216323487">Zelená 2</translation>
 <translation id="7064851114919012435">Kontaktní údaje</translation>
@@ -3624,7 +3624,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="7162277662076933695">Čtečka čipových karet</translation>
 <translation id="7163295244162773898">{0,plural, =1{Zkopírovat důvěrný soubor?}few{Zkopírovat důvěrné soubory?}many{Zkopírovat důvěrné soubory?}other{Zkopírovat důvěrné soubory?}}</translation>
 <translation id="7168625890036931112">„<ph name="DATA_CONTROLS_RESTRICTION"/>“ není omezení podporované na této platformě</translation>
-<translation id="7170930892977483182">Všechny bezpečnostní kódy uložené v zařízení a v Peněžence Brave se vymažou</translation>
+<translation id="7170930892977483182">Všechny bezpečnostní kódy uložené v zařízení a v Peněžence Crux se vymažou</translation>
 <translation id="717330890047184534">ID Gaia:</translation>
 <translation id="7173338713290252554">Historie cen na webu</translation>
 <translation id="7174545416324379297">Sloučeno</translation>
@@ -3667,7 +3667,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="7251437084390964440">Konfigurace sítě neodpovídá standardu ONC. Může se stát, že některé části konfigurace nebudou importovány. Další podrobnosti:
 <ph name="DEBUG_INFO"/></translation>
 <translation id="7252424535852086046">Pokud chcete tato data smazat, přejděte do nastavení jejich správy</translation>
-<translation id="7253051586755429279">Bezpečně si aktualizujte nápravné číslo v Peněžence Brave</translation>
+<translation id="7253051586755429279">Bezpečně si aktualizujte nápravné číslo v Peněžence Crux</translation>
 <translation id="7255540419660272073">Tlačítko Palec dolů, stisknutím klávesy Enter otevřete formulář k odeslání podrobné zpětné vazby, proč se vám tenhle návrh nelíbí, <ph name="THUMBS_DOWN_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/></translation>
 <translation id="7256634549594854023">Zadní zásobník</translation>
 <translation id="725866823122871198">Soukromé připojení k doméně <ph name="BEGIN_BOLD"/><ph name="DOMAIN"/><ph name="END_BOLD"/> nelze navázat, protože máte v počítači nastaveno chybné datum a čas (<ph name="DATE_AND_TIME"/>).</translation>
@@ -3675,7 +3675,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="7261463765917514051">Plaťte bezpečně s automatickým vyplňováním</translation>
 <translation id="7265608370113700582">Adresa je dostupná pouze na tomto zařízení</translation>
 <translation id="7266094331715305887">aplikace v zařízení</translation>
-<translation id="7268742523336093718">Bezpečné přidání pasu do Peněženky Brave</translation>
+<translation id="7268742523336093718">Bezpečné přidání pasu do Peněženky Crux</translation>
 <translation id="7269151392155523061">Zkratka nemůže být stejná jako klíčové slovo agregátoru vyhledávání definované v zásadě <ph name="SEARCH_AGGREGATOR_SETTINGS_POLICY"/>: <ph name="SHORTCUT_NAME"/></translation>
 <translation id="7271135282910524932">U ochran nebo zásad nastavených vaší organizací se něco pokazilo. Zkuste to znovu později nebo kontaktujte administrátora.</translation>
 <translation id="7273111226200291353">Stahované soubory se odesílají k analýze do služby Google Cloud nebo třetím stranám. Může se u nich například kontrolovat přítomnost citlivých údajů nebo malwaru, mohou být uchovávány v souladu se zásadami společnosti a může k nim mít přístup váš administrátor.</translation>
@@ -3685,11 +3685,11 @@ Kontaktujte administrátora systému.</translation>
 <translation id="7286908876112207905">Vložení tohoto obsahu na tento web není povoleno</translation>
 <translation id="7291578327729322058">Přidání řidičského průkazu</translation>
 <translation id="7292031607255951991">Jméno příjemce</translation>
-<translation id="7297228218361240128">Ukládat informace z prohlížených stránek do Peněženky Brave</translation>
+<translation id="7297228218361240128">Ukládat informace z prohlížených stránek do Peněženky Crux</translation>
 <translation id="7298195798382681320">Doporučeno</translation>
 <translation id="7299471494012161875">Připojená zobrazovací periferní zařízení</translation>
 <translation id="7299721129597238157">Smazat záložku</translation>
-<translation id="7299769361777046949">Správa věrnostních karet v Peněžence Brave</translation>
+<translation id="7299769361777046949">Správa věrnostních karet v Peněžence Crux</translation>
 <translation id="7304030187361489308">Vysoký</translation>
 <translation id="4395924994758366901">Spravovat nastavení ochrany soukromí v účtu Crux</translation>
 <translation id="7305756307268530424">Začít pomaleji</translation>
@@ -3766,7 +3766,7 @@ Kontaktujte administrátora systému.</translation>
       &lt;/ol&gt;</translation>
 <translation id="7410852728357935715">Odesílání do zařízení</translation>
 <translation id="741204030948306876">Ano</translation>
-<translation id="7412081313067625215">Kartu teď máte uloženou v Peněžence Brave, aby se mohla při budoucích nákupech vyplnit automaticky</translation>
+<translation id="7412081313067625215">Kartu teď máte uloženou v Peněžence Crux, aby se mohla při budoucích nákupech vyplnit automaticky</translation>
 <translation id="7416351320495623771">Spravovat hesla…</translation>
 <translation id="741772962178517671">Potvrdit</translation>
 <translation id="7419106976560586862">Cesta k profilu</translation>
@@ -3812,7 +3812,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="7485870689360869515">Nebyla nalezena žádná data.</translation>
 <translation id="7486880426035242089">OneDrive</translation>
 <translation id="7489255442002627311"><ph name="BNPL_ISSUER_NAME"/> ověří vaši způsobilost (výsledek neovlivní vaše úvěrové skóre). V případě schválení vám <ph name="BNPL_ISSUER_NAME"/> nabídne různé možnosti platebních tarifů k dokončení nákupu.</translation>
-<translation id="7489919936111034362">Vaše úložiště na Disku Brave je plné</translation>
+<translation id="7489919936111034362">Vaše úložiště na Disku Crux je plné</translation>
 <translation id="7490622939531327327">Chytřejší vyplňování formulářů</translation>
 <translation id="7495528107193238112">Tento obsah je blokován. Požádejte vlastníka webu, aby tento problém vyřešil.</translation>
 <translation id="3175106251313302371">Při nakupování v Chromu zobrazovat jako možnosti elektronickou peněženku a službu Pix</translation>
@@ -3858,10 +3858,10 @@ Kontaktujte administrátora systému.</translation>
 <translation id="7561202748196702434">prohlížení v izolovaném režimu</translation>
 <translation id="7561784249784255101">Disk DVD</translation>
 <translation id="7567204685887185387">Server nedokázal prokázat, že patří doméně <ph name="DOMAIN"/>. Jeho bezpečnostní certifikát byl zřejmě vydán podvodně. Může to být způsobeno nesprávnou konfigurací nebo tím, že vaše připojení zachytává útočník.</translation>
-<translation id="8661288256654172117">Brave se pokouší vyplnit vaše heslo na webu <ph name="APP_NAME"/>.</translation>
+<translation id="8661288256654172117">Crux se pokouší vyplnit vaše heslo na webu <ph name="APP_NAME"/>.</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{Žádné}=1{1 karta na tomto zařízení}few{# karty na tomto zařízení}many{# karty na tomto zařízení}other{# karet na tomto zařízení}}</translation>
 <translation id="7569983096843329377">Černá</translation>
-<translation id="7570524564113479209">Aktualizace průkazu totožnosti v Peněžence Brave</translation>
+<translation id="7570524564113479209">Aktualizace průkazu totožnosti v Peněžence Crux</translation>
 <translation id="7570862164055912832">Nápravná čísla (redress numbers)</translation>
 <translation id="2153725407532431107">Režim Crux AI</translation>
 <translation id="7575207903026901870">Tlačítko Odstranit návrh, stisknutím klávesy Enter tento návrh odstraníte</translation>
@@ -3874,7 +3874,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="7584287158780898016">Zapněte si upozornění na ceny</translation>
 <translation id="7586676035079382730">Oznámení nejsou povolena</translation>
 <translation id="7588707273764747927">Převod</translation>
-<translation id="8492508688553753267">Váš účet Brave může obsahovat vaši <ph name="BEGIN_LINK_GAA"/>aktivitu v aplikacích s Gemini<ph name="END_LINK_GAA"/></translation>
+<translation id="8492508688553753267">Váš účet Crux může obsahovat vaši <ph name="BEGIN_LINK_GAA"/>aktivitu v aplikacích s Gemini<ph name="END_LINK_GAA"/></translation>
 <translation id="7591288787774558753">Sdílet důvěrný obsah?</translation>
 <translation id="7591636454931265313">Web <ph name="EMBEDDED_URL"/> chce používat soubory cookie a data webů v doméně <ph name="TOP_LEVEL_URL"/></translation>
 <translation id="7592362899630581445">Certifikát serveru porušuje omezení názvů domén.</translation>
@@ -3884,7 +3884,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="7599089013883397081">Časový limit stahování vypršel</translation>
 <translation id="2437899040928812010">Zeptat se Googlu na tuto stránku</translation>
 <translation id="7606123685356405076">Modely Gemini 3</translation>
-<translation id="760632772920590778">Uložte si vozidlo do Peněženky Brave</translation>
+<translation id="760632772920590778">Uložte si vozidlo do Peněženky Crux</translation>
 <translation id="7610193165460212391">Hodnota <ph name="VALUE"/> je mimo rozsah.</translation>
 <translation id="761261689936461781">Silný</translation>
 <translation id="7613889955535752492">Vypršení platnosti: <ph name="EXPIRATION_MONTH"/>/<ph name="EXPIRATION_YEAR"/></translation>
@@ -3906,13 +3906,13 @@ Kontaktujte administrátora systému.</translation>
 <translation id="4982082907016489032">Odstranit platební kartu z prohlížeče Crux?</translation>
 <translation id="7637586430889951925">{COUNT,plural, =0{Žádné}=1{V účtu máte 1 heslo (pro domény <ph name="DOMAIN_LIST"/>)}few{V účtu máte # hesla (pro domény <ph name="DOMAIN_LIST"/>)}many{V účtu máte # hesla (pro domény <ph name="DOMAIN_LIST"/>)}other{V účtu máte # hesel (pro domény <ph name="DOMAIN_LIST"/>)}}</translation>
 <translation id="7638605456503525968">Sériové porty</translation>
-<translation id="7644100755247241229">Plaťte přes Pix přátelům a firmám pomocí Peněženky Brave</translation>
+<translation id="7644100755247241229">Plaťte přes Pix přátelům a firmám pomocí Peněženky Crux</translation>
 <translation id="7040150532019601592">Právě použité heslo bylo nalezeno na seznamu hesel uniklých při incidentu porušení zabezpečení údajů. Správce hesel Crux doporučuje ihned toto heslo změnit.</translation>
 <translation id="7647206758853451655">Kvalita tisku</translation>
 <translation id="7648133459447652947">Pokud chcete zobrazit kurzor, přepněte aplikace, načtěte stránku znovu nebo se vraťte zpět</translation>
 <translation id="764847582138410250">Naskenováním se přihlásíte pomocí telefonu</translation>
 <translation id="7648527891719919697">Tento web zůstane zablokován, protože máte v <ph name="BEGIN_ANDROID_SETTINGS_LINK"/>nastavení systému Android <ph name="END_ANDROID_SETTINGS_LINK"/>zapnutou pokročilou ochranu. <ph name="BEGIN_LEARN_MORE_LINK"/>Další informace o tomto upozornění<ph name="END_LEARN_MORE_LINK"/></translation>
-<translation id="7648900539798595789">Uložte si číslo prověřeného cestujícího (Known Traveler Number) do Peněženky Brave</translation>
+<translation id="7648900539798595789">Uložte si číslo prověřeného cestujícího (Known Traveler Number) do Peněženky Crux</translation>
 <translation id="7648992873808071793">Ukládat soubory v tomto zařízení</translation>
 <translation id="7649070708921625228">Nápověda</translation>
 <translation id="7650141368285545431">Použít přístupový klíč z jiného zařízení</translation>
@@ -4001,7 +4001,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="7773005668374414287">Stejné pořadí lícem nahoru</translation>
 <translation id="7779418012194492374">Odebrat přístup k zařízení <ph name="DEVICE_NAME"/></translation>
 <translation id="7781829728241885113">Včera</translation>
-<translation id="7782228658217918863">Uložte si průkaz totožnosti do Peněženky Brave</translation>
+<translation id="7782228658217918863">Uložte si průkaz totožnosti do Peněženky Crux</translation>
 <translation id="7782465647372057580">Informace o účtech se šifrují a uchovávají v soukromí</translation>
 <translation id="7785471469930192436">Prostudujte si pokyny vyhledávače pro smazání historie vyhledávání (pokud je k dispozici).</translation>
 <translation id="7785790577395078482">tento tablet</translation>
@@ -4164,7 +4164,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="880462013002041973">Rychle vytvořit novou Tabulku Crux</translation>
 <translation id="8075898834294118863">Spravovat nastavení webů</translation>
 <translation id="8076492880354921740">Karty</translation>
-<translation id="546884209099464360">Váš účet Brave může mít na adrese <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> další formy historie prohlížení, například vaši <ph name="BEGIN_LINK_GAA"/>Aktivitu v aplikacích s Gemini<ph name="END_LINK_GAA"/></translation>
+<translation id="546884209099464360">Váš účet Crux může mít na adrese <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> další formy historie prohlížení, například vaši <ph name="BEGIN_LINK_GAA"/>Aktivitu v aplikacích s Gemini<ph name="END_LINK_GAA"/></translation>
 <translation id="8077465698530018904">Odstranit vybranou oblast</translation>
 <translation id="8077669823243888800">Obálka čínská č. 8</translation>
 <translation id="8078006011486731853">{0,plural, =1{Nahrát důvěrný soubor?}few{Nahrát důvěrné soubory?}many{Nahrát důvěrné soubory?}other{Nahrát důvěrné soubory?}}</translation>
@@ -4213,7 +4213,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="8155253549374198915">Naposledy otevřené karty</translation>
 <translation id="978770609792736127">V Chromu jsou vestavěné bezpečnostní funkce, které vás při procházení chrání – například Bezpečné prohlížení Crux, které <ph name="BEGIN_LINK"/>nedávno odhalilo malware<ph name="END_LINK"/> na webu, který jste se pokusili navštívit.</translation>
 <translation id="8161095570253161196">Vrátit se k procházení</translation>
-<translation id="8163468049564974856">Zapněte automatické vyplňování a bezpečně plaťte online. Údaje o kartách jsou v Peněžence Brave zašifrovány.</translation>
+<translation id="8163468049564974856">Zapněte automatické vyplňování a bezpečně plaťte online. Údaje o kartách jsou v Peněžence Crux zašifrovány.</translation>
 <translation id="8163866351304776260">Čtyři díry vlevo</translation>
 <translation id="8164078261547504572">Chcete dostat e‑maily, když ceny klesnou?</translation>
 <translation id="8169175551046720804">Klíče „<ph name="DATA_CONTROLS_KEYS"/>“ nemohou být nastaveny ve stejném slovníku</translation>
@@ -4233,7 +4233,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="8199437620497683918">Optický disk (lesklý)</translation>
 <translation id="8202097416529803614">Shrnutí objednávky</translation>
 <translation id="8202370299023114387">Konflikt</translation>
-<translation id="912225951896594871">Panel Vyhledávání Brave</translation>
+<translation id="5927072140642075206">Panel Vyhledávání Crux</translation>
 <translation id="8208363704094329105">300 × 400 mm</translation>
 <translation id="8208629719488976364">Obsah tisknutých stránek a informace o vaší tiskárně se odesílají do služby Google Cloud nebo třetím stranám k analýze. Může se u něj například kontrolovat přítomnost citlivých údajů může být uchováván v souladu se zásadami společnosti a může k němu mít přístup váš administrátor.</translation>
 <translation id="8210490490377416373">Vyberte název zásady</translation>
@@ -4281,7 +4281,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="8280630997017109758">Přihrádka 11</translation>
 <translation id="8281886186245836920">Přeskočit</translation>
 <translation id="8282292167096638950">Smazat řidičský průkaz</translation>
-<translation id="828282277746732142">Uložte si číslo IBAN do Peněženky Brave</translation>
+<translation id="828282277746732142">Uložte si číslo IBAN do Peněženky Crux</translation>
 <translation id="8282947398454257691">Znát jedinečný identifikátor vašeho zařízení</translation>
 <translation id="8283946103133796868">Vypočítej můj vážený průměr známek</translation>
 <translation id="8927468025532925340">Spravujte Bezpečné prohlížení a další funkce v nastavení Chromu</translation>
@@ -4300,7 +4300,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="8297545700510100061">Soubory cookie a další data webů slouží k tomu, aby si vás web zapamatoval, například pro účely přihlášení nebo personalizace reklam. Pokud chcete spravovat soubory cookie pro všechny weby, přejděte do <ph name="SETTINGS"/>.</translation>
 <translation id="8298115750975731693">Síť Wi-Fi, kterou používáte (<ph name="WIFI_NAME"/>), může vyžadovat, abyste navštívili stránku <ph name="BEGIN_BOLD"/><ph name="LOGIN_URL"/><ph name="END_BOLD"/>.</translation>
 <translation id="8298399736867690281">Karta je uložená jen v zařízení</translation>
-<translation id="8300302621078931927">Uložte si průkaz totožnosti bezpečně do Peněženky Brave</translation>
+<translation id="8300302621078931927">Uložte si průkaz totožnosti bezpečně do Peněženky Crux</translation>
 <translation id="8301894345671534559">Zadejte kód</translation>
 <translation id="830342764194666561">Změna nastavení webu</translation>
 <translation id="830498451218851433">Přeložení napůl</translation>
@@ -4343,7 +4343,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="8371841335382565017">Zobrazit seznam zařízení pro odesílání</translation>
 <translation id="8371889962595521444">Vlastní kořenové certifikáty</translation>
 <translation id="8374636051559112948">Různé</translation>
-<translation id="2790916299775928255">Boční panel Vyhledávání Brave</translation>
+<translation id="3330264575743871593">Boční panel Vyhledávání Crux</translation>
 <translation id="8377507422902936905">Objednávky</translation>
 <translation id="837840316697671463">Pokud soubor na svém zařízení nemůžete najít, vyhledejte ho v úložišti <ph name="CLOUD_PROVIDER"/>.</translation>
 <translation id="8378714024927312812">Spravováno vaší organizací</translation>
@@ -4353,7 +4353,7 @@ Kontaktujte administrátora systému.</translation>
 <translation id="8389532092404711541">Obvykle <ph name="LOW_PRICE"/></translation>
 <translation id="8390725133630534698">Sdílení ze zdroje <ph name="ORIGIN_NAME"/> do umístění <ph name="VM_NAME"/> blokuje zásada administrátora</translation>
 <translation id="8392783408127179588">Opětovné načítání zásad</translation>
-<translation id="8393948304336153065">Aktualizace řidičského průkazu v Peněžence Brave</translation>
+<translation id="8393948304336153065">Aktualizace řidičského průkazu v Peněžence Crux</translation>
 <translation id="8396522675989118466">Jedná se o <ph name="NUMBER_OF_DIGITS"/>místný kód na: <ph name="SIDE_OF_CARD"/></translation>
 <translation id="8398335999901363925">Platební metody dostupné k vyplnění dotykem jsou otevřené na celou výšku.</translation>
 <translation id="8398446215576328011">Vrátit použité zásady zpět</translation>
@@ -4392,7 +4392,7 @@ Další podrobnosti:
 <translation id="8449155699563577224">17 × 24″</translation>
 <translation id="8449836157089738489">Otevřít vše v nové skupině karet</translation>
 <translation id="8451518040456311377">Ukládat a vyplňovat doklady totožnosti</translation>
-<translation id="1785963607001474601">Administrátor může vzdálené měnit nastavení profilu a prohlížeče, analyzovat informace o prohlížeči prostřednictvím přehledů a provádět další nezbytné úkoly. Aktivita na tomto zařízení může být spravována také mimo Brave.  <ph name="BEGIN_LINK"/>Další informace<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">Administrátor může vzdálené měnit nastavení profilu a prohlížeče, analyzovat informace o prohlížeči prostřednictvím přehledů a provádět další nezbytné úkoly. Aktivita na tomto zařízení může být spravována také mimo Crux.  <ph name="BEGIN_LINK"/>Další informace<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">Spodní panel je zavřený.</translation>
 <translation id="8456775115498700722">Karty <ph name="CARD_ISSUER_NAME"/> teď můžete vyplňovat automaticky, protože váš účet <ph name="CARD_ISSUER_NAME"/> je propojen s Google Pay.</translation>
 <translation id="8457125768502047971">Bez časového omezení</translation>
@@ -4520,7 +4520,7 @@ Další podrobnosti:
 <translation id="8712637175834984815">Hotovo</translation>
 <translation id="6804882040582411624">Crux právě označil web, který jste se pokoušeli navštívit. Zúčastněte se tohoto jednominutového průzkumu a pomozte nám tak tato varování zlepšit.</translation>
 <translation id="8716983145825913456">Bezpečně si vozidlo uložte</translation>
-<translation id="8717177139469452440">Uložte si pas bezpečně do Peněženky Brave</translation>
+<translation id="8717177139469452440">Uložte si pas bezpečně do Peněženky Crux</translation>
 <translation id="8718314106902482036">Platba nebyla dokončena</translation>
 <translation id="8719263113926255150"><ph name="ENTITY"/>, <ph name="DESCRIPTION"/>, návrh vyhledávacího dotazu</translation>
 <translation id="8719528812645237045">Několik otvorů nahoře</translation>
@@ -4561,7 +4561,7 @@ Další podrobnosti:
 <translation id="8776789089819232268">Všechny vaše objednávky</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">Když požádáte o vylepšené automatické vyplňování, vaše údaje o používání, požadavky a podrobnosti o stránce se sdílejí s Cruxm, aby bylo možné automatické vyplňování vylepšovat</translation>
-<translation id="514805123051954646">Tlačítko Přeložit stránku, aktivací tuto stránku přeložíte pomocí Překladače Brave</translation>
+<translation id="7291863172924635051">Tlačítko Přeložit stránku, aktivací tuto stránku přeložíte pomocí Překladače Crux</translation>
 <translation id="8790007591277257123">&amp;Opakovat smazání</translation>
 <translation id="8790668801880409584">Uložit a vyplnit cestovní informace</translation>
 <translation id="8792272652220298572">Plast (lesklý)</translation>
@@ -4617,9 +4617,9 @@ Další podrobnosti:
 <translation id="8877356245007430672">Vytvoř playlist podle mé nálady</translation>
 <translation id="888117890813270681">„<ph name="DATA_CONTROLS_RESTRICTION"/>“ nelze nastavit na „<ph name="DATA_CONTROLS_LEVEL"/>“</translation>
 <translation id="888169490072887292">Najdi restaurace vhodné pro rodiny s dětmi</translation>
-<translation id="8883863364960302898">Složka Disku Brave</translation>
+<translation id="8883863364960302898">Složka Disku Crux</translation>
 <translation id="8884537526797090108">Důvěrný obsah zaznamenat nelze</translation>
-<translation id="8889525327610245418">Bezpečně si aktualizujte řidičský průkaz v Peněžence Brave</translation>
+<translation id="8889525327610245418">Bezpečně si aktualizujte řidičský průkaz v Peněžence Crux</translation>
 <translation id="8890516388109605451">Zdroje</translation>
 <translation id="8891031436559779793">Pokud cena na některém webu klesne, obdržíte oznámení.</translation>
 <translation id="8891727572606052622">Neplatný režim proxy serveru.</translation>
@@ -4725,7 +4725,7 @@ Další podrobnosti:
 <translation id="9073799351042754113">Rozhodli jste se vypnout bezpečnostní upozornění pro tento web.</translation>
 <translation id="907426083053157749">Telefon <ph name="MANUFACTURER"/></translation>
 <translation id="9075717835386447447">Tělová 1</translation>
-<translation id="8582968438435503394">Za účelem nabízení návrhů a vylepšování této funkce se adresa URL a obsah stránky sdílí se společností Brave. Můžete si to kdykoli rozmyslet a <ph name="LEARN_MORE"/>.</translation>
+<translation id="8582968438435503394">Za účelem nabízení návrhů a vylepšování této funkce se adresa URL a obsah stránky sdílí se společností Crux. Můžete si to kdykoli rozmyslet a <ph name="LEARN_MORE"/>.</translation>
 <translation id="9078964945751709336">Jsou potřeba další informace</translation>
 <translation id="9080712759204168376">Přehled objednávky</translation>
 <translation id="908365381820697818">Teď můžete vyhledávat a vyplňovat informace z Gmailu a dalších služeb</translation>
@@ -4784,11 +4784,11 @@ Další podrobnosti:
 <translation id="9173995187295789444">Vyhledávání zařízení Bluetooth...</translation>
 <translation id="917450738466192189">Certifikát serveru je neplatný.</translation>
 <translation id="9174917557437862841">Tlačítko přepínání karet. Stisknutím klávesy Enter přejdete na tuto kartu</translation>
-<translation id="9177283544810807743">Tento soubor PDF není přístupný. Extrahování textu pomocí technologie Brave AI</translation>
+<translation id="9177283544810807743">Tento soubor PDF není přístupný. Extrahování textu pomocí technologie Crux AI</translation>
 <translation id="3098241273721250508">Spravujte své platební údaje a informace o platebních kartách v nastavení Chromu</translation>
 <translation id="9179766227052716237">Zpráva od vaší organizace: <ph name="CUSTOM_MESSAGE"/></translation>
 <translation id="9179907736442194268">Pokud cena na některém webu klesne, odeslat e-mailové upozornění</translation>
-<translation id="9183302530794969518">Dokumenty Brave</translation>
+<translation id="9183302530794969518">Dokumenty Crux</translation>
 <translation id="9183425211371246419">Web <ph name="HOST_NAME"/> používá nepodporovaný protokol.</translation>
 <translation id="918454845714257218">Zkontrolujte kód (<ph name="SIDE_OF_CARD"/>) a zkuste to znovu</translation>
 <translation id="6899018320627979903">Tlačítko nastavení Chromu jako výchozího prohlížeče, aktivací nastavíte Crux jako výchozí prohlížeč v nastavení systému</translation>
@@ -4830,13 +4830,13 @@ Další podrobnosti:
 <translation id="859960617734630289"><ph name="CREATE_GOOGLE_SITE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, stisknutím klávesy Tab a poté Enter rychle vytvoříte nový web ve Webech Crux</translation>
 <translation id="949026252328034572">Ke skupině karet „<ph name="GROUP_NAME"/>“ se připojil tento počet členů: <ph name="MEMBER_COUNT"/></translation>
 <translation id="949314938206378263">Chceš navštívit web, ale je třeba povolení. Rodič může odpovědět v aplikaci Family Link.</translation>
-<translation id="949484466204182817">Přidání nápravného čísla do Peněženky Brave</translation>
+<translation id="949484466204182817">Přidání nápravného čísla do Peněženky Crux</translation>
 <translation id="950533895669718124">Další informace o této funkci najdete v nastavení</translation>
 <translation id="950736567201356821">Tři díry nahoře</translation>
 <translation id="824628489823658384">Přístupový klíč • Správce hesel Crux</translation>
 <translation id="952165179818196872">Přidejte si službu <ph name="PROVIDER"/> a plaťte bez přepínání aplikací</translation>
 <translation id="955429569736351433">VR povolena</translation>
-<translation id="5304496750543377984">S této zásady se v <ph name="BEGIN_LINK"/>nastavení synchronizace Chromu<ph name="END_LINK"/> můžete odhlásit.</translation>
+<translation id="6704202444804262781">S této zásady se v <ph name="BEGIN_LINK"/>nastavení synchronizace Chromu<ph name="END_LINK"/> můžete odhlásit.</translation>
 <translation id="95721182352849470">Žlutá 2</translation>
 <translation id="958952958906914932">Další karty z ostatních zařízení</translation>
 <translation id="961372935451193190">Karty a soubory</translation>
@@ -4845,7 +4845,7 @@ Další podrobnosti:
 <translation id="961930410699694996">Přístup k poloze byl pro tentokrát povolen</translation>
 <translation id="962484866189421427">Tento obsah by se mohl pokusit instalovat klamavé aplikace, které se vydávají za něco jiného nebo shromažďují data ke sledování vaší aktivity. <ph name="BEGIN_LINK"/>Přesto zobrazit<ph name="END_LINK"/></translation>
 <translation id="3964495712839163339">V souladu s právními předpisy ve vaší oblasti vás Crux žádá, abyste si vybrali výchozí vyhledávač. Tyto vyhledávače jsou ve vašem regionu oblíbené a zobrazují se v náhodném pořadí.</translation>
-<translation id="963988220224168636">Bezpečné přidání nápravného čísla do Peněženky Brave</translation>
+<translation id="963988220224168636">Bezpečné přidání nápravného čísla do Peněženky Crux</translation>
 <translation id="964050462028070434">Spravovat hesla a přístupové klíče…</translation>
 <translation id="964681140808832181">Ano, chci zrušit</translation>
 <translation id="969892804517981540">Oficiální sestavení</translation>
@@ -4856,7 +4856,7 @@ Další podrobnosti:
 <translation id="6993972153684926394">Při nákupech v Chromiu automaticky vyplňovat tuhle kartu, když je uložená v Peněžence Crux</translation>
 <translation id="979107176848483472">Váš prohlížeč a profil spravuje doména <ph name="DOMAIN"/></translation>
 <translation id="981121421437150478">Offline</translation>
-<translation id="98237783946365638">Uložte si průkaz totožnosti bezpečně do Peněženky Brave</translation>
+<translation id="98237783946365638">Uložte si průkaz totožnosti bezpečně do Peněženky Crux</translation>
 <translation id="983587187183716432">Tlačítko nástroje <ph name="AI_ENGINE_NAME"/>, stisknutím klávesy Enter položíte otázku nástroji <ph name="AI_ENGINE_NAME"/></translation>
 <translation id="984275831282074731">Platební metody</translation>
 <translation id="984950103108016064">Od <ph name="EMAIL"/></translation>

@@ -9,7 +9,7 @@ substitutions:
       class_name: SavedTabGroupButton
       method_name: UpdateButtonLayout
 
-  - description: 'Friend BraveSavedTabGroupButton'
+  - description: 'Friend CruxSavedTabGroupButton'
     add_friend:
       class_name: SavedTabGroupButton
-      friend_type: class BraveSavedTabGroupButton
+      friend_type: class CruxSavedTabGroupButton

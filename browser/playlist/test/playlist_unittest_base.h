@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_PLAYLIST_TEST_PLAYLIST_UNITTEST_BASE_H_
-#define BRAVE_BROWSER_PLAYLIST_TEST_PLAYLIST_UNITTEST_BASE_H_
+#ifndef CRUX_BROWSER_PLAYLIST_TEST_PLAYLIST_UNITTEST_BASE_H_
+#define CRUX_BROWSER_PLAYLIST_TEST_PLAYLIST_UNITTEST_BASE_H_
 
 #include <memory>
 
 #include "base/test/scoped_feature_list.h"
-#include "brave/components/playlist/core/common/features.h"
+#include "crux/components/playlist/core/common/features.h"
 #include "components/prefs/testing_pref_service.h"
 #include "content/public/test/test_renderer_host.h"
 
@@ -34,4 +34,4 @@ class PlaylistUnitTestBase : public content::RenderViewHostTestHarness {
 };
 }  // namespace playlist
 
-#endif  // BRAVE_BROWSER_PLAYLIST_TEST_PLAYLIST_UNITTEST_BASE_H_
+#endif  // CRUX_BROWSER_PLAYLIST_TEST_PLAYLIST_UNITTEST_BASE_H_

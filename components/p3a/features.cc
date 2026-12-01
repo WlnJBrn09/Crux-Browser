@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/p3a/features.h"
+#include "crux/components/p3a/features.h"
 
 namespace p3a::features {
 
 // Verify Constellation randomness server secure enclave certificate.
 BASE_FEATURE(kConstellationEnclaveAttestation,
-             "BraveP3AConstellationEnclaveAttestation",
+             "CruxP3AConstellationEnclaveAttestation",
              base::FEATURE_DISABLED_BY_DEFAULT);
 
 bool IsConstellationEnclaveAttestationEnabled() {

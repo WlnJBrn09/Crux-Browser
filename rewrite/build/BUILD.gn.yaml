@@ -4,9 +4,9 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Expose the Brave Origin buildflags with the branding ones.
+  - description: Expose the Crux Origin buildflags with the branding ones.
     insert_into_list:
       target: branding_buildflags
       list_name: public_deps
       values:
-        - //brave/components/brave_origin/buildflags
+        - //crux/components/crux_origin/buildflags

@@ -12,11 +12,11 @@
 #include "base/test/run_until.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/test/test_future.h"
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
-#include "brave/browser/ui/tabs/brave_tab_strip_model.h"
-#include "brave/browser/ui/tabs/tree_tab_model.h"
-#include "brave/components/tabs/public/tree_tab_node_id.h"
-#include "brave/components/tabs/public/tree_tab_node_tab_collection.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/browser/ui/tabs/crux_tab_strip_model.h"
+#include "crux/browser/ui/tabs/tree_tab_model.h"
+#include "crux/components/tabs/public/tree_tab_node_id.h"
+#include "crux/components/tabs/public/tree_tab_node_tab_collection.h"
 #include "chrome/app/chrome_command_ids.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/tab_group_sync/tab_group_sync_service_factory.h"
@@ -131,19 +131,19 @@ void VerifyUnsplit(TabStripModel* model,
 class TreeTabsBrowserTest : public InProcessBrowserTest {
  protected:
   TreeTabsBrowserTest() {
-    feature_list_.InitAndEnableFeature(tabs::kBraveTreeTab);
+    feature_list_.InitAndEnableFeature(tabs::kCruxTreeTab);
   }
   ~TreeTabsBrowserTest() override = default;
 
   Profile* profile() { return browser()->GetProfile(); }
-  BraveTabStripModel& tab_strip_model() {
-    return *static_cast<BraveTabStripModel*>(browser()->tab_strip_model());
+  CruxTabStripModel& tab_strip_model() {
+    return *static_cast<CruxTabStripModel*>(browser()->tab_strip_model());
   }
   tabs::TabStripCollection& tab_strip_collection() {
     return tab_strip_collection_for_model(&tab_strip_model());
   }
   tabs::TabStripCollection& tab_strip_collection_for_model(
-      BraveTabStripModel* model) {
+      CruxTabStripModel* model) {
     return model->GetTabStripCollectionForTesting();
   }
   tabs::UnpinnedTabCollection& unpinned_collection() {
@@ -161,14 +161,14 @@ class TreeTabsBrowserTest : public InProcessBrowserTest {
   }
 
   void SetTreeTabsEnabled(bool enabled) {
-    profile()->GetPrefs()->SetBoolean(brave_tabs::kTreeTabsEnabled, enabled);
+    profile()->GetPrefs()->SetBoolean(crux_tabs::kTreeTabsEnabled, enabled);
   }
 
   // The underlying TabStrip (and its TabStripController) is used regardless
   // of whether the tab strip is currently displayed horizontally or
   // vertically, so this is safe to use even with vertical tabs enabled (see
   // other tests' use of horizontal_tab_strip_for_testing() under
-  // brave/browser/ui/views/frame/vertical_tabs/).
+  // crux/browser/ui/views/frame/vertical_tabs/).
   TabStripController* controller() { return tab_strip()->controller(); }
 
   TabStrip* tab_strip() {
@@ -258,9 +258,9 @@ class TreeTabsBrowserTest : public InProcessBrowserTest {
   // etc.); tree insertion must not assume it belongs to |destination_model|.
   void ExpectAddTabWithCrossStripOpenerSucceeds(
       BrowserWindowInterface* opener_window,
-      BraveTabStripModel& destination_model) {
+      CruxTabStripModel& destination_model) {
     auto* opener_model =
-        static_cast<BraveTabStripModel*>(opener_window->tab_strip_model());
+        static_cast<CruxTabStripModel*>(opener_window->tab_strip_model());
     tabs::TabInterface* const opener_tab = opener_model->GetTabAtIndex(0);
     // None normal window should not have tabs in tree node.
     ASSERT_NE(opener_tab->GetParentCollection()->type(),
@@ -299,7 +299,7 @@ class TreeTabsBrowserTest : public InProcessBrowserTest {
     InProcessBrowserTest::SetUpOnMainThread();
 
     // Prerequisite for enabling tree tabs.
-    profile()->GetPrefs()->SetBoolean(brave_tabs::kVerticalTabsEnabled, true);
+    profile()->GetPrefs()->SetBoolean(crux_tabs::kVerticalTabsEnabled, true);
   }
 
   // Counts DidStartLoading() calls on a WebContents, so tests can tell which
@@ -691,8 +691,8 @@ IN_PROC_BROWSER_TEST_F(TreeTabsBrowserTest,
 
   // Enable both tree tabs and vertical tabs through preference change.
   // Both must be true for OnTreeTabRelatedPrefChanged to call BuildTreeTabs().
-  profile()->GetPrefs()->SetBoolean(brave_tabs::kTreeTabsEnabled, true);
-  profile()->GetPrefs()->SetBoolean(brave_tabs::kVerticalTabsEnabled, true);
+  profile()->GetPrefs()->SetBoolean(crux_tabs::kTreeTabsEnabled, true);
+  profile()->GetPrefs()->SetBoolean(crux_tabs::kVerticalTabsEnabled, true);
 
   // Verify tree structure is created automatically via
   // OnTreeTabRelatedPrefChanged.
@@ -713,8 +713,8 @@ IN_PROC_BROWSER_TEST_F(TreeTabsBrowserTest,
   }
 
   // Enable tree tabs first to create tree structure.
-  profile()->GetPrefs()->SetBoolean(brave_tabs::kTreeTabsEnabled, true);
-  profile()->GetPrefs()->SetBoolean(brave_tabs::kVerticalTabsEnabled, true);
+  profile()->GetPrefs()->SetBoolean(crux_tabs::kTreeTabsEnabled, true);
+  profile()->GetPrefs()->SetBoolean(crux_tabs::kVerticalTabsEnabled, true);
 
   // Verify tree structure is created.
   for (int i = 0; i < tab_strip_model().count(); ++i) {
@@ -730,7 +730,7 @@ IN_PROC_BROWSER_TEST_F(TreeTabsBrowserTest,
 
   // Disable tree tabs through preference change.
   // This should trigger OnTreeTabRelatedPrefChanged to call FlattenTreeTabs().
-  profile()->GetPrefs()->SetBoolean(brave_tabs::kTreeTabsEnabled, false);
+  profile()->GetPrefs()->SetBoolean(crux_tabs::kTreeTabsEnabled, false);
 
   // Verify structure is flattened automatically.
   EXPECT_EQ(4, tab_strip_model().count());
@@ -751,8 +751,8 @@ IN_PROC_BROWSER_TEST_F(
   }
 
   // Enable both preferences to create tree structure.
-  profile()->GetPrefs()->SetBoolean(brave_tabs::kTreeTabsEnabled, true);
-  profile()->GetPrefs()->SetBoolean(brave_tabs::kVerticalTabsEnabled, true);
+  profile()->GetPrefs()->SetBoolean(crux_tabs::kTreeTabsEnabled, true);
+  profile()->GetPrefs()->SetBoolean(crux_tabs::kVerticalTabsEnabled, true);
 
   // Verify tree structure is created.
   for (int i = 0; i < tab_strip_model().count(); ++i) {
@@ -763,7 +763,7 @@ IN_PROC_BROWSER_TEST_F(
   // Disable vertical tabs while keeping tree tabs enabled.
   // This should trigger OnTreeTabRelatedPrefChanged to call FlattenTreeTabs()
   // because both prefs must be true for tree structure.
-  profile()->GetPrefs()->SetBoolean(brave_tabs::kVerticalTabsEnabled, false);
+  profile()->GetPrefs()->SetBoolean(crux_tabs::kVerticalTabsEnabled, false);
 
   // Should flatten because both prefs must be true for tree structure.
   for (int i = 0; i < tab_strip_model().count(); ++i) {
@@ -781,9 +781,9 @@ IN_PROC_BROWSER_TEST_F(TreeTabsBrowserTest,
 
   // Initially tree tabs pref is disabled, but vertical tabs are enabled in the
   // test
-  ASSERT_FALSE(profile()->GetPrefs()->GetBoolean(brave_tabs::kTreeTabsEnabled));
+  ASSERT_FALSE(profile()->GetPrefs()->GetBoolean(crux_tabs::kTreeTabsEnabled));
   ASSERT_TRUE(
-      profile()->GetPrefs()->GetBoolean(brave_tabs::kVerticalTabsEnabled));
+      profile()->GetPrefs()->GetBoolean(crux_tabs::kVerticalTabsEnabled));
 
   // Verify flat structure.
   for (int i = 0; i < tab_strip_model().count(); ++i) {
@@ -800,9 +800,9 @@ IN_PROC_BROWSER_TEST_F(TreeTabsBrowserTest,
   }
 
   // Initially tree tabs are disabled, but vertical tabs are enabled.
-  ASSERT_FALSE(profile()->GetPrefs()->GetBoolean(brave_tabs::kTreeTabsEnabled));
+  ASSERT_FALSE(profile()->GetPrefs()->GetBoolean(crux_tabs::kTreeTabsEnabled));
   ASSERT_TRUE(
-      profile()->GetPrefs()->GetBoolean(brave_tabs::kVerticalTabsEnabled));
+      profile()->GetPrefs()->GetBoolean(crux_tabs::kVerticalTabsEnabled));
 
   // Verify initial flat structure.
   for (int i = 0; i < tab_strip_model().count(); ++i) {
@@ -811,8 +811,8 @@ IN_PROC_BROWSER_TEST_F(TreeTabsBrowserTest,
   }
 
   // Enable only tree tabs (not vertical tabs).
-  profile()->GetPrefs()->SetBoolean(brave_tabs::kVerticalTabsEnabled, false);
-  profile()->GetPrefs()->SetBoolean(brave_tabs::kTreeTabsEnabled, true);
+  profile()->GetPrefs()->SetBoolean(crux_tabs::kVerticalTabsEnabled, false);
+  profile()->GetPrefs()->SetBoolean(crux_tabs::kTreeTabsEnabled, true);
 
   // Should remain flat because both prefs must be true for tree structure.
   for (int i = 0; i < tab_strip_model().count(); ++i) {
@@ -2117,7 +2117,7 @@ IN_PROC_BROWSER_TEST_F(TreeTabsBrowserTest,
       });
 
   // Collapse tab_a.
-  auto* model = static_cast<BraveTabStripModel*>(&tab_strip_model());
+  auto* model = static_cast<CruxTabStripModel*>(&tab_strip_model());
   model->SetTreeTabNodeCollapsed(GetTreeTabNodeIdForTab(tab_a), true);
   testing::Mock::VerifyAndClearExpectations(&mock_observer);
 
@@ -2557,7 +2557,7 @@ IN_PROC_BROWSER_TEST_F(TreeTabsBrowserTest, MoveTab_FromGroupAToGroupB) {
 
 // Regression test: right-clicking a tab that is already in a group and
 // choosing "Add to new group" used to crash with bad_optional_access, because
-// BraveTreeTabStripCollectionDelegate::MoveTabsIntoGroup() forwarded a
+// CruxTreeTabStripCollectionDelegate::MoveTabsIntoGroup() forwarded a
 // destination index computed against the pre-move layout to upstream
 // MoveTabsRecursive(), which could no longer resolve to a valid position once
 // the new group had already been attached and the tabs moved into it.
@@ -3306,7 +3306,7 @@ IN_PROC_BROWSER_TEST_F(TreeTabsBrowserTest,
   ExpectGroupModelTabListCount(group_id, 2u);
 }
 
-// Detach/reinsert a split uses TabStripCollection::InsertTabCollectionAt (Brave
+// Detach/reinsert a split uses TabStripCollection::InsertTabCollectionAt (Crux
 // delegate): unpinned inserts should wrap the split in a tree node.
 IN_PROC_BROWSER_TEST_F(TreeTabsBrowserTest,
                        InsertDetachedSplitTabAt_Unpinned_WrapsSplitInTreeNode) {
@@ -4145,8 +4145,8 @@ IN_PROC_BROWSER_TEST_F(TreeTabsBrowserTest,
   ASSERT_TRUE(tab_strip_model().tree_model()->GetNode(child_node_id));
 
   BrowserWindowInterface* const second_browser = CreateBrowser(profile());
-  BraveTabStripModel& second_model =
-      *static_cast<BraveTabStripModel*>(second_browser->tab_strip_model());
+  CruxTabStripModel& second_model =
+      *static_cast<CruxTabStripModel*>(second_browser->tab_strip_model());
   const int second_browser_initial_count = second_model.count();
 
   auto detached =
@@ -4208,8 +4208,8 @@ IN_PROC_BROWSER_TEST_F(
   tab_strip_model().ActivateTabAt(1);
 
   BrowserWindowInterface* const second_browser = CreateBrowser(profile());
-  BraveTabStripModel& second_model =
-      *static_cast<BraveTabStripModel*>(second_browser->tab_strip_model());
+  CruxTabStripModel& second_model =
+      *static_cast<CruxTabStripModel*>(second_browser->tab_strip_model());
   const int second_browser_initial_count = second_model.count();
 
   auto detached = tab_strip_model().DetachTabsAndCollectionsForInsertion({0});
@@ -4263,8 +4263,8 @@ IN_PROC_BROWSER_TEST_F(TreeTabsBrowserTest,
 
   EXPECT_EQ(1, tab_strip_model().count());
 
-  BraveTabStripModel& new_model =
-      *static_cast<BraveTabStripModel*>(new_browser->tab_strip_model());
+  CruxTabStripModel& new_model =
+      *static_cast<CruxTabStripModel*>(new_browser->tab_strip_model());
   ASSERT_EQ(2, new_model.count());
   ASSERT_NE(new_model.GetIndexOfTab(parent_tab), TabStripModel::kNoTab);
   ASSERT_NE(new_model.GetIndexOfTab(child_tab), TabStripModel::kNoTab);
@@ -4531,7 +4531,7 @@ class RecordingCollectionObserver : public tabs::TabCollectionObserver {
 }  // namespace
 
 // Tests for the notifications to the observers of the root collection while
-// BraveTreeTabStripCollectionDelegate manipulates the tree tab node
+// CruxTreeTabStripCollectionDelegate manipulates the tree tab node
 // collections. Observers should see the hierarchy with tree tab node
 // collections unwrapped, i.e. tree tab node collections are never reported.
 class TreeTabsCollectionNotificationBrowserTest : public TreeTabsBrowserTest {

@@ -4,8 +4,8 @@
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
 #include "base/containers/extend.h"
-#include "brave/app/brave_command_ids.h"
-#include "brave/components/commander/common/buildflags/buildflags.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/components/commander/common/buildflags/buildflags.h"
 #include "build/build_config.h"
 #include "chrome/browser/ui/actions/command_id_to_action_id.h"
 
@@ -13,7 +13,7 @@
 
 namespace {
 
-constexpr AcceleratorMapping kBraveAcceleratorMap[] = {
+constexpr AcceleratorMapping kCruxAcceleratorMap[] = {
     // Ctrl+Shift+S (Cmd+Shift+S on Mac)
     {ui::VKEY_S, ui::EF_PLATFORM_ACCELERATOR | ui::EF_SHIFT_DOWN,
      IDC_SHARING_HUB_SCREENSHOT},
@@ -38,13 +38,13 @@ std::vector<AcceleratorMapping> GetAcceleratorList() {
   std::vector<AcceleratorMapping> accelerator_list(
       GetAcceleratorList_ChromiumImpl());
 
-  size_t brave_entries_start = accelerator_list.size();
-  base::Extend(accelerator_list, base::span(kBraveAcceleratorMap));
+  size_t crux_entries_start = accelerator_list.size();
+  base::Extend(accelerator_list, base::span(kCruxAcceleratorMap));
 
   // GetAcceleratorList_ChromiumImpl() already resolved action_id for its own
-  // entries, but it ran before kBraveAcceleratorMap was appended, so our
+  // entries, but it ran before kCruxAcceleratorMap was appended, so our
   // entries need the same resolution here.
-  for (size_t i = brave_entries_start; i < accelerator_list.size(); ++i) {
+  for (size_t i = crux_entries_start; i < accelerator_list.size(); ++i) {
     AcceleratorMapping& mapping = accelerator_list[i];
     mapping.action_id = chrome::GetActionIdForCommandId(mapping.command_id);
   }

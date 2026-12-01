@@ -5,10 +5,10 @@
 
 substitutions:
   - description: |-
-      Override the updater branding with Brave's
+      Override the updater branding with Crux's
 
       Appended at the end of the file, so it overrides every upstream value.
     add_at_end_of_the_file:
       code: |-
-        import("//brave/chromium_src/chrome/updater/branding.gni")
-        forward_variables_from(brave_updater_branding, "*")
+        import("//crux/chromium_src/chrome/updater/branding.gni")
+        forward_variables_from(crux_updater_branding, "*")

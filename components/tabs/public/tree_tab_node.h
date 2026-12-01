@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_TABS_PUBLIC_TREE_TAB_NODE_H_
-#define BRAVE_COMPONENTS_TABS_PUBLIC_TREE_TAB_NODE_H_
+#ifndef CRUX_COMPONENTS_TABS_PUBLIC_TREE_TAB_NODE_H_
+#define CRUX_COMPONENTS_TABS_PUBLIC_TREE_TAB_NODE_H_
 
 #include <optional>
 #include <vector>
 
 #include "base/memory/raw_ref.h"
 #include "base/types/pass_key.h"
-#include "brave/components/tabs/public/tree_tab_node_id.h"
+#include "crux/components/tabs/public/tree_tab_node_id.h"
 
 namespace tabs {
 
@@ -103,4 +103,4 @@ class TreeTabNode {
 
 }  // namespace tabs
 
-#endif  // BRAVE_COMPONENTS_TABS_PUBLIC_TREE_TAB_NODE_H_
+#endif  // CRUX_COMPONENTS_TABS_PUBLIC_TREE_TAB_NODE_H_

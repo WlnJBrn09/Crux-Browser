@@ -4,12 +4,12 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: 'Extend the persistent prefs allowlist with Brave prefs.'
+  - description: 'Extend the persistent prefs allowlist with Crux prefs.'
     after_function_impl:
       function_name: GetIncognitoPersistentPrefsAllowlist
       result_var: result
       code: |-
-        for (auto pref : brave::GetBravePersistentPrefNames()) {
+        for (auto pref : crux::GetCruxPersistentPrefNames()) {
           result.push_back(pref.data());
         }
         return result;

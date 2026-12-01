@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ntp_background_images/browser/wallpapers/ntp_use_your_own_wallpaper_provider.h"
+#include "crux/components/ntp_background_images/browser/wallpapers/ntp_use_your_own_wallpaper_provider.h"
 
 #include "base/test/test_future.h"
 #include "base/test/values_test_util.h"
-#include "brave/components/ntp_background_images/browser/wallpapers/ntp_wallpaper_provider_constants.h"
-#include "brave/components/ntp_background_images/browser/wallpapers/test/fake_ntp_custom_background_delegate.h"
-#include "brave/components/ntp_background_images/browser/url_constants.h"
+#include "crux/components/ntp_background_images/browser/wallpapers/ntp_wallpaper_provider_constants.h"
+#include "crux/components/ntp_background_images/browser/wallpapers/test/fake_ntp_custom_background_delegate.h"
+#include "crux/components/ntp_background_images/browser/url_constants.h"
 #include "testing/gmock/include/gmock/gmock.h"
 #include "testing/gtest/include/gtest/gtest.h"
 

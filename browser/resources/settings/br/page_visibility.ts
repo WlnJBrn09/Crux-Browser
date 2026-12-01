@@ -15,8 +15,8 @@ import type { PageVisibility } from '../page_visibility.js'
 // Merge our interface additions with upstream's interface
 declare module '../page_visibility.js' {
   export interface PageVisibility {
-    braveSync?: boolean
-    braveWallet?: boolean
+    cruxSync?: boolean
+    cruxWallet?: boolean
     // <if expr="enable_containers">
     containers?: boolean
     // </if>
@@ -24,6 +24,7 @@ declare module '../page_visibility.js' {
     trafficControl?: boolean
     // </if>
     content?: boolean
+    cruxMouse?: boolean
     getStarted?: boolean
     leoAssistant?: boolean
     leoPersonalization?: boolean
@@ -36,7 +37,7 @@ declare module '../page_visibility.js' {
     // <if expr="enable_speedreader">
     speedreader?: boolean
     // </if>
-    braveTor?: boolean,
+    cruxTor?: boolean,
     emailAliases?: boolean
   }
 }
@@ -49,13 +50,13 @@ const alwaysTrueProxy = new Proxy({}, alwaysTrue)
 
 function getPageVisibility () {
   // Use Chromium value defined in page_visibility.ts in guest mode
-  // which hides most sections, and add Brave sections to hide.
+  // which hides most sections, and add Crux sections to hide.
   if (loadTimeData.getBoolean('isGuest')) {
-    // Hide appropriate brave sections as well as chromium ones
+    // Hide appropriate crux sections as well as chromium ones
     return {
       ...chromiumPageVisibility,
-      braveSync: false,
-      braveWallet: false,
+      cruxSync: false,
+      cruxWallet: false,
       // <if expr="enable_containers">
       containers: false,
       // </if>
@@ -63,6 +64,7 @@ function getPageVisibility () {
       trafficControl: false,
       // </if>
       content: false,
+      cruxMouse: false,
       getStarted: false,
       leoAssistant: false,
       leoPersonalization: false,
@@ -75,7 +77,7 @@ function getPageVisibility () {
       // <if expr="enable_speedreader">
       speedreader: false,
       // </if>
-      braveTor: false,
+      cruxTor: false,
       emailAliases: false,
     }
   }
@@ -85,7 +87,7 @@ function getPageVisibility () {
   // notifies after a property is set.
   // Use proxy objects here so we only need to write out the attributes we
   // would like to hide.
-  // See brave/browser/resources/settings/br/basic_page.ts for Brave's list,
+  // See crux/browser/resources/settings/br/basic_page.ts for Crux's list,
   // and chrome/browser/resources/settings/page_visibility.ts for Chromium's list.
   const staticProps = {
     // future-proof chromium actually defining something,
@@ -98,12 +100,12 @@ function getPageVisibility () {
     appearance: alwaysTrueProxy,
     privacy: alwaysTrueProxy,
     // custom properties
-    braveSync: !loadTimeData.getBoolean('isSyncDisabled'),
-    // <if expr="enable_brave_wallet">
-    braveWallet: loadTimeData.getBoolean('isBraveWalletAllowed'),
+    cruxSync: !loadTimeData.getBoolean('isSyncDisabled'),
+    // <if expr="enable_crux_wallet">
+    cruxWallet: loadTimeData.getBoolean('isCruxWalletAllowed'),
     // </if>
-    // <if expr="not enable_brave_wallet">
-    braveWallet: false,
+    // <if expr="not enable_crux_wallet">
+    cruxWallet: false,
     // </if>
     // <if expr="enable_ai_chat">
     leoAssistant: loadTimeData.getBoolean('isLeoAssistantAllowed'),
@@ -126,14 +128,14 @@ function getPageVisibility () {
     speedreader: loadTimeData.getBoolean('isSpeedreaderAllowed'),
     // </if>
     // <if expr="enable_tor">
-    braveTor: !loadTimeData.getBoolean('braveTorDisabledByPolicy') ||
+    cruxTor: !loadTimeData.getBoolean('cruxTorDisabledByPolicy') ||
               loadTimeData.getBoolean('shouldExposeElementsForTesting'),
     // </if>
     // <if expr="enable_email_aliases">
     emailAliases: loadTimeData.getBoolean('isEmailAliasesEnabled'),
     // </if>
-    origin: loadTimeData.getBoolean('isBraveOriginPurchased') &&
-            !loadTimeData.getBoolean('isBraveOriginBrandedBuild'),
+    origin: loadTimeData.getBoolean('isCruxOriginPurchased') &&
+            !loadTimeData.getBoolean('isCruxOriginBrandedBuild'),
   }
   // Proxy so we can respond to any other property
   return new Proxy(staticProps, {

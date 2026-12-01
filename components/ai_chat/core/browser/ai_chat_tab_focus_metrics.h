@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_TAB_FOCUS_METRICS_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_TAB_FOCUS_METRICS_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_TAB_FOCUS_METRICS_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_TAB_FOCUS_METRICS_H_
 
 #include "base/memory/raw_ptr.h"
 #include "base/timer/wall_clock_timer.h"
-#include "brave/components/time_period_storage/weekly_storage.h"
+#include "crux/components/time_period_storage/weekly_storage.h"
 #include "components/prefs/pref_change_registrar.h"
 #include "components/prefs/pref_registry_simple.h"
 
@@ -17,15 +17,15 @@ class PrefService;
 namespace ai_chat {
 
 inline constexpr char kTabFocusAvgTabCountHistogramName[] =
-    "Brave.AIChat.TabFocus.AvgTabCount";
+    "Crux.AIChat.TabFocus.AvgTabCount";
 inline constexpr char kTabFocusMaxTabCountHistogramName[] =
-    "Brave.AIChat.TabFocus.MaxTabCount";
+    "Crux.AIChat.TabFocus.MaxTabCount";
 inline constexpr char kTabFocusEnabledHistogramName[] =
-    "Brave.AIChat.TabFocus.Enabled";
+    "Crux.AIChat.TabFocus.Enabled";
 inline constexpr char kTabFocusSessionCountHistogramName[] =
-    "Brave.AIChat.TabFocus.SessionCount";
+    "Crux.AIChat.TabFocus.SessionCount";
 inline constexpr char kTabFocusLastUsageTimeHistogramName[] =
-    "Brave.AIChat.TabFocus.LastUsageTime";
+    "Crux.AIChat.TabFocus.LastUsageTime";
 
 class AIChatTabFocusMetrics {
  public:
@@ -69,4 +69,4 @@ class AIChatTabFocusMetrics {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_TAB_FOCUS_METRICS_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_TAB_FOCUS_METRICS_H_

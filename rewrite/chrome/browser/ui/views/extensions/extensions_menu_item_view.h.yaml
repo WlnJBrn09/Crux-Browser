@@ -9,7 +9,7 @@ substitutions:
       class_name: ExtensionMenuItemView
       method_name: UpdatePinButton
 
-  - description: 'Friend BraveExtensionMenuItemView'
+  - description: 'Friend CruxExtensionMenuItemView'
     add_friend:
       class_name: ExtensionMenuItemView
-      friend_type: class BraveExtensionMenuItemView
+      friend_type: class CruxExtensionMenuItemView

@@ -39,64 +39,64 @@ substitutions:
             case SiteSettingSource::kNumSources:
 
   - description: |
-      Append Brave entries to kContentSettingsTypeGroupNames
+      Append Crux entries to kContentSettingsTypeGroupNames
 
       The pattern ends `\1` at the last entry's closing `}` and consumes an optional
       trailing comma (without capturing it), so we can always emit our own comma
-      ahead of the Brave entries whether upstream's last entry has a trailing comma or
+      ahead of the Crux entries whether upstream's last entry has a trailing comma or
       not.
     regex:
       re_pattern: '(kContentSettingsTypeGroupNames\s*=.*?\}),?(\n\}\);)'
       re_flags: [DOTALL]
       replace: |-
         \1,
-            {ContentSettingsType::BRAVE_ADS, nullptr},
-            {ContentSettingsType::BRAVE_COSMETIC_FILTERING, nullptr},
-            {ContentSettingsType::BRAVE_TRACKERS, nullptr},
-            {ContentSettingsType::BRAVE_HTTP_UPGRADABLE_RESOURCES, nullptr},
-            {ContentSettingsType::BRAVE_FINGERPRINTING_V2, nullptr},
-            {ContentSettingsType::BRAVE_SHIELDS, brave_shields::kBraveShields},
-            {ContentSettingsType::BRAVE_REFERRERS, nullptr},
-            {ContentSettingsType::BRAVE_COOKIES, nullptr},
-            {ContentSettingsType::BRAVE_SPEEDREADER, nullptr},
-        #if BUILDFLAG(ENABLE_BRAVE_WALLET)
-            {ContentSettingsType::BRAVE_ETHEREUM, "ethereum"},
-            {ContentSettingsType::BRAVE_SOLANA, "solana"},
-            {ContentSettingsType::BRAVE_CARDANO, "cardano"},
-            {ContentSettingsType::BRAVE_POLKADOT, "polkadot"},
+            {ContentSettingsType::CRUX_ADS, nullptr},
+            {ContentSettingsType::CRUX_COSMETIC_FILTERING, nullptr},
+            {ContentSettingsType::CRUX_TRACKERS, nullptr},
+            {ContentSettingsType::CRUX_HTTP_UPGRADABLE_RESOURCES, nullptr},
+            {ContentSettingsType::CRUX_FINGERPRINTING_V2, nullptr},
+            {ContentSettingsType::CRUX_SHIELDS, crux_shields::kCruxShields},
+            {ContentSettingsType::CRUX_REFERRERS, nullptr},
+            {ContentSettingsType::CRUX_COOKIES, nullptr},
+            {ContentSettingsType::CRUX_SPEEDREADER, nullptr},
+        #if BUILDFLAG(ENABLE_CRUX_WALLET)
+            {ContentSettingsType::CRUX_ETHEREUM, "ethereum"},
+            {ContentSettingsType::CRUX_SOLANA, "solana"},
+            {ContentSettingsType::CRUX_CARDANO, "cardano"},
+            {ContentSettingsType::CRUX_POLKADOT, "polkadot"},
         #else
-            {ContentSettingsType::BRAVE_ETHEREUM, nullptr},
-            {ContentSettingsType::BRAVE_SOLANA, nullptr},
-            {ContentSettingsType::BRAVE_CARDANO, nullptr},
-            {ContentSettingsType::BRAVE_POLKADOT, nullptr},
+            {ContentSettingsType::CRUX_ETHEREUM, nullptr},
+            {ContentSettingsType::CRUX_SOLANA, nullptr},
+            {ContentSettingsType::CRUX_CARDANO, nullptr},
+            {ContentSettingsType::CRUX_POLKADOT, nullptr},
         #endif
-            {ContentSettingsType::BRAVE_GOOGLE_SIGN_IN, "googleSignIn"},
-            {ContentSettingsType::BRAVE_HTTPS_UPGRADE, nullptr},
-            {ContentSettingsType::BRAVE_REMEMBER_1P_STORAGE, nullptr},
-            {ContentSettingsType::BRAVE_OPEN_AI_CHAT, "braveOpenAIChat"},
-            {ContentSettingsType::BRAVE_AUTO_SHRED, nullptr},
-            {ContentSettingsType::BRAVE_WEBCOMPAT_NONE, nullptr},
-            {ContentSettingsType::BRAVE_WEBCOMPAT_AUDIO, nullptr},
-            {ContentSettingsType::BRAVE_WEBCOMPAT_CANVAS, nullptr},
-            {ContentSettingsType::BRAVE_WEBCOMPAT_DEVICE_MEMORY, nullptr},
-            {ContentSettingsType::BRAVE_WEBCOMPAT_EVENT_SOURCE_POOL, nullptr},
-            {ContentSettingsType::BRAVE_WEBCOMPAT_FONT, nullptr},
-            {ContentSettingsType::BRAVE_WEBCOMPAT_HARDWARE_CONCURRENCY, nullptr},
-            {ContentSettingsType::BRAVE_WEBCOMPAT_KEYBOARD, nullptr},
-            {ContentSettingsType::BRAVE_WEBCOMPAT_LANGUAGE, nullptr},
-            {ContentSettingsType::BRAVE_WEBCOMPAT_MEDIA_DEVICES, nullptr},
-            {ContentSettingsType::BRAVE_WEBCOMPAT_PLUGINS, nullptr},
-            {ContentSettingsType::BRAVE_WEBCOMPAT_SCREEN, nullptr},
-            {ContentSettingsType::BRAVE_WEBCOMPAT_SPEECH_SYNTHESIS, nullptr},
-            {ContentSettingsType::BRAVE_WEBCOMPAT_USB_DEVICE_SERIAL_NUMBER, nullptr},
-            {ContentSettingsType::BRAVE_WEBCOMPAT_USER_AGENT, nullptr},
-            {ContentSettingsType::BRAVE_WEBCOMPAT_WEBGL, nullptr},
-            {ContentSettingsType::BRAVE_WEBCOMPAT_WEBGL2, nullptr},
-            {ContentSettingsType::BRAVE_WEBCOMPAT_WEBGPU, nullptr},
-            {ContentSettingsType::BRAVE_WEBCOMPAT_WEB_SOCKETS_POOL, nullptr},
-            {ContentSettingsType::BRAVE_WEBCOMPAT_ALL, nullptr},
-            {ContentSettingsType::BRAVE_SHIELDS_METADATA, nullptr},
-            {ContentSettingsType::BRAVE_PSST, nullptr},\2
+            {ContentSettingsType::CRUX_GOOGLE_SIGN_IN, "googleSignIn"},
+            {ContentSettingsType::CRUX_HTTPS_UPGRADE, nullptr},
+            {ContentSettingsType::CRUX_REMEMBER_1P_STORAGE, nullptr},
+            {ContentSettingsType::CRUX_OPEN_AI_CHAT, "cruxOpenAIChat"},
+            {ContentSettingsType::CRUX_AUTO_SHRED, nullptr},
+            {ContentSettingsType::CRUX_WEBCOMPAT_NONE, nullptr},
+            {ContentSettingsType::CRUX_WEBCOMPAT_AUDIO, nullptr},
+            {ContentSettingsType::CRUX_WEBCOMPAT_CANVAS, nullptr},
+            {ContentSettingsType::CRUX_WEBCOMPAT_DEVICE_MEMORY, nullptr},
+            {ContentSettingsType::CRUX_WEBCOMPAT_EVENT_SOURCE_POOL, nullptr},
+            {ContentSettingsType::CRUX_WEBCOMPAT_FONT, nullptr},
+            {ContentSettingsType::CRUX_WEBCOMPAT_HARDWARE_CONCURRENCY, nullptr},
+            {ContentSettingsType::CRUX_WEBCOMPAT_KEYBOARD, nullptr},
+            {ContentSettingsType::CRUX_WEBCOMPAT_LANGUAGE, nullptr},
+            {ContentSettingsType::CRUX_WEBCOMPAT_MEDIA_DEVICES, nullptr},
+            {ContentSettingsType::CRUX_WEBCOMPAT_PLUGINS, nullptr},
+            {ContentSettingsType::CRUX_WEBCOMPAT_SCREEN, nullptr},
+            {ContentSettingsType::CRUX_WEBCOMPAT_SPEECH_SYNTHESIS, nullptr},
+            {ContentSettingsType::CRUX_WEBCOMPAT_USB_DEVICE_SERIAL_NUMBER, nullptr},
+            {ContentSettingsType::CRUX_WEBCOMPAT_USER_AGENT, nullptr},
+            {ContentSettingsType::CRUX_WEBCOMPAT_WEBGL, nullptr},
+            {ContentSettingsType::CRUX_WEBCOMPAT_WEBGL2, nullptr},
+            {ContentSettingsType::CRUX_WEBCOMPAT_WEBGPU, nullptr},
+            {ContentSettingsType::CRUX_WEBCOMPAT_WEB_SOCKETS_POOL, nullptr},
+            {ContentSettingsType::CRUX_WEBCOMPAT_ALL, nullptr},
+            {ContentSettingsType::CRUX_SHIELDS_METADATA, nullptr},
+            {ContentSettingsType::CRUX_PSST, nullptr},\2
 
   - description:
       'Map "autoplay" group name to AUTOPLAY in
@@ -151,7 +151,7 @@ substitutions:
 
       Renaming the upstream function so the chromium_src shadow can provide its own
       `GetExceptionForPage` that wraps it and decorates the returned dict with
-      Brave-specific cookie-type annotations.
+      Crux-specific cookie-type annotations.
     regex:
       re_pattern: 'base::DictValue GetExceptionForPage(\([^)]*\)\s*\{)'
       re_flags: [DOTALL]

@@ -5,28 +5,28 @@
 
 source_set("frame") {
   sources = [
-    "brave_contents_view_util.h",
+    "crux_contents_view_util.h",
     "focus_mode_title_bar_view.h",
     "focus_mode_top_overlay.cc",
     "focus_mode_top_overlay.h",
-    "layout/brave_browser_view_tabbed_layout_impl.cc",
-    "layout/brave_browser_view_tabbed_layout_impl.h",
+    "layout/crux_browser_view_tabbed_layout_impl.cc",
+    "layout/crux_browser_view_tabbed_layout_impl.h",
     "tab_strip_placement_coordinator.h",
   ]
 
   public_deps = [
     "//base",
-    "//brave/browser/ui/views/frame/edge_reveal",
+    "//crux/browser/ui/views/frame/edge_reveal",
     "//chrome/browser/ui/views/frame:browser_view_header",
     "//components/tabs:public",
     "//ui/views",
   ]
 
   deps = [
-    "//brave/browser/ui:brave_tab_prefs",
-    "//brave/browser/ui/tabs:tabs_public",
-    "//brave/browser/ui/views:layout_provider",
-    "//brave/browser/ui/views/sidebar",
+    "//crux/browser/ui:crux_tab_prefs",
+    "//crux/browser/ui/tabs:tabs_public",
+    "//crux/browser/ui/views:layout_provider",
+    "//crux/browser/ui/views/sidebar",
     "//chrome/browser/ui/exclusive_access",
     "//chrome/browser/ui/views/bookmarks",
     "//chrome/browser/ui/views/frame:browser_frame_view",
@@ -44,16 +44,16 @@ source_set("frame") {
 
 source_set("frame_impl") {
   sources = [
-    "brave_contents_view_util.cc",
+    "crux_contents_view_util.cc",
     "focus_mode_title_bar_view.cc",
     "tab_strip_placement_coordinator.cc",
   ]
 
   deps = [
     ":frame",
-    "//brave/browser/ui/focus_mode",
-    "//brave/browser/ui/tabs:tabs_public",
-    "//brave/browser/ui/views/frame/vertical_tabs",
+    "//crux/browser/ui/focus_mode",
+    "//crux/browser/ui/tabs:tabs_public",
+    "//crux/browser/ui/views/frame/vertical_tabs",
     "//chrome/browser/profiles:profile",
     "//chrome/browser/ui:tab_ui_helper",
     "//chrome/browser/ui/browser_window",
@@ -71,8 +71,8 @@ source_set("unit_tests") {
 
   sources = [
     "focus_mode_title_bar_view_unittest.cc",
-    "layout/brave_browser_view_tabbed_layout_impl_unittest.cc",
-    "split_view/brave_multi_contents_view_unittest.cc",
+    "layout/crux_browser_view_tabbed_layout_impl_unittest.cc",
+    "split_view/crux_multi_contents_view_unittest.cc",
   ]
 
   deps = [
@@ -81,8 +81,8 @@ source_set("unit_tests") {
     "//base",
     "//base/i18n:test_support",
     "//base/test:test_support",
-    "//brave/browser/ui/views:layout_provider",
-    "//brave/browser/ui/views/frame/split_view",
+    "//crux/browser/ui/views:layout_provider",
+    "//crux/browser/ui/views/frame/split_view",
     "//chrome/browser/ui:tab_ui_helper",
     "//chrome/browser/ui/views:layout_provider",
     "//chrome/browser/ui/views/frame:browser_view_layout_delegate",
@@ -114,12 +114,12 @@ source_set("browser_tests") {
   defines = [ "HAS_OUT_OF_PROC_TEST_RUNNER" ]
 
   sources = [
-    "//brave/browser/ui/views/frame/brave_browser_view_browsertest.cc",
-    "//brave/browser/ui/views/frame/brave_horizontal_tab_strip_region_view_browsertest.cc",
-    "//brave/browser/ui/views/frame/focus_mode_mini_toolbar_browsertest.cc",
-    "//brave/browser/ui/views/frame/focus_mode_title_bar_view_browsertest.cc",
-    "//brave/browser/ui/views/frame/focus_mode_top_overlay_browsertest.cc",
-    "//brave/browser/ui/views/frame/tab_strip_placement_coordinator_browsertest.cc",
+    "//crux/browser/ui/views/frame/crux_browser_view_browsertest.cc",
+    "//crux/browser/ui/views/frame/crux_horizontal_tab_strip_region_view_browsertest.cc",
+    "//crux/browser/ui/views/frame/focus_mode_mini_toolbar_browsertest.cc",
+    "//crux/browser/ui/views/frame/focus_mode_title_bar_view_browsertest.cc",
+    "//crux/browser/ui/views/frame/focus_mode_top_overlay_browsertest.cc",
+    "//crux/browser/ui/views/frame/tab_strip_placement_coordinator_browsertest.cc",
   ]
 
   deps = [
@@ -127,20 +127,20 @@ source_set("browser_tests") {
     ":frame_impl",
     "//base",
     "//base/test:test_support",
-    "//brave/browser/infobars",
-    "//brave/browser/ui",
-    "//brave/browser/ui:brave_tab_prefs",
-    "//brave/browser/ui/focus_mode",
-    "//brave/browser/ui/sidebar:sidebar_impl",
-    "//brave/browser/ui/tabs:tabs_public",
-    "//brave/browser/ui/views:layout_provider",
-    "//brave/browser/ui/views/frame/split_view",
-    "//brave/browser/ui/views/frame/vertical_tabs",
-    "//brave/browser/ui/views/sidebar",
-    "//brave/browser/ui/views/toolbar:screenshot",
-    "//brave/components/brave_origin/buildflags",
-    "//brave/components/constants",
-    "//brave/components/infobars/core",
+    "//crux/browser/infobars",
+    "//crux/browser/ui",
+    "//crux/browser/ui:crux_tab_prefs",
+    "//crux/browser/ui/focus_mode",
+    "//crux/browser/ui/sidebar:sidebar_impl",
+    "//crux/browser/ui/tabs:tabs_public",
+    "//crux/browser/ui/views:layout_provider",
+    "//crux/browser/ui/views/frame/split_view",
+    "//crux/browser/ui/views/frame/vertical_tabs",
+    "//crux/browser/ui/views/sidebar",
+    "//crux/browser/ui/views/toolbar:screenshot",
+    "//crux/components/crux_origin/buildflags",
+    "//crux/components/constants",
+    "//crux/components/infobars/core",
     "//chrome/browser",
     "//chrome/browser/infobars",
     "//chrome/browser/profiles:profile",
@@ -170,11 +170,11 @@ source_set("browser_tests") {
   ]
 
   if (is_linux) {
-    sources += [ "//brave/browser/ui/views/frame/brave_browser_frame_view_linux_browsertest.cc" ]
+    sources += [ "//crux/browser/ui/views/frame/crux_browser_frame_view_linux_browsertest.cc" ]
 
     deps += [
       "//base/test:test_support",
-      "//brave/browser/ui:brave_tab_prefs",
+      "//crux/browser/ui:crux_tab_prefs",
       "//chrome/browser/themes",
       "//chrome/browser/ui:layout_constants",
       "//chrome/browser/ui/tabs:features",
@@ -188,11 +188,11 @@ source_set("browser_tests") {
   }
 
   if (is_win) {
-    sources += [ "//brave/browser/ui/views/frame/brave_browser_frame_view_win_browsertest.cc" ]
+    sources += [ "//crux/browser/ui/views/frame/crux_browser_frame_view_win_browsertest.cc" ]
 
     deps += [
       "//base/test:test_support",
-      "//brave/browser/ui:brave_tab_prefs",
+      "//crux/browser/ui:crux_tab_prefs",
       "//chrome/browser/ui/tabs:features",
       "//chrome/browser/ui/views/frame",
       "//chrome/browser/ui/views/frame:browser_caption_button_container_win",

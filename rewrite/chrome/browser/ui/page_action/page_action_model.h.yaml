@@ -7,10 +7,10 @@ substitutions:
   - description: |
       Adding interfaces to PageActionModelInterface for PageActionView.
 
-      The brave PageActionModel override (chromium_src/.../page_action_model.h)
+      The crux PageActionModel override (chromium_src/.../page_action_model.h)
       implements these new interfaces and it will be used by
       PartitionedStoragePageActionController via PageActionControllerImpl. As
-      there's also FakePageActionModel, we can't cast to the brave
+      there's also FakePageActionModel, we can't cast to the crux
       PageActionModel in PageActionControllerImpl, so we need a default empty
       implementation here.
     add_to_public:
@@ -39,7 +39,7 @@ substitutions:
       Adding Property types for NotifyChange for the new set methods added.
 
       Keys are appended at the end of the PageActionModel::Property enum, and
-      kMaxValue is re-pointed to the last Brave-added entry so PropertySet's
+      kMaxValue is re-pointed to the last Crux-added entry so PropertySet's
       EnumSet range covers them.
     regex:
       re_pattern: '(enum class Property \{.+?,\n)\s+kMaxValue = \w+,'
@@ -55,16 +55,16 @@ substitutions:
   - description: |
       Rename PageActionModel to PageActionModel_ChromiumImpl.
 
-      This makes the brave `page_actions::PageActionModel` a full shadow: the
+      This makes the crux `page_actions::PageActionModel` a full shadow: the
       renamed upstream class is left abstract (it does not implement the pure
-      virtuals added to PageActionModelInterface above), so only the brave
+      virtuals added to PageActionModelInterface above), so only the crux
       `PageActionModel` can be instantiated by Chromium code.
     rename_class:
       class_name: PageActionModel
       rename: PageActionModel_ChromiumImpl
 
   - description: |
-      Friend the brave PageActionModel so it can call NotifyChange.
+      Friend the crux PageActionModel so it can call NotifyChange.
     add_friend:
       class_name: PageActionModel_ChromiumImpl
       friend_type: class ::page_actions::PageActionModel

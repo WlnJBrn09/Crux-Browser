@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/net/decentralized_dns/constants.h"
+#include "crux/net/decentralized_dns/constants.h"
 
 #include <algorithm>
 
@@ -61,7 +61,7 @@ inline constexpr auto kUnstoppableDomains = base::MakeFixedFlatSet<
      ".anyone",    ".arculus",    ".ask",      ".ath",         ".austin",
      ".bald",      ".basenji",    ".bay",      ".bch",         ".benji",
      ".binanceus", ".bitcoin",    ".bitget",   ".bitscrunch",  ".blockchain",
-     ".boomer",    ".brave",      ".bunni",    ".calicoin",    ".carbon",
+     ".boomer",    ".crux",      ".bunni",    ".calicoin",    ".carbon",
      ".caw",       ".cgai",       ".chip",     ".chomp",       ".clay",
      ".collect",   ".crypto",     ".dao",      ".dejay",       ".depin",
      ".derad",     ".dfz",        ".digibyte", ".doga",        ".donut",

@@ -1,0 +1,233 @@
+# Copyright (c) 2023 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/ai_chat/core/common/buildflags/buildflags.gni")
+import("//crux/components/crux_education/buildflags.gni")
+import("//crux/components/crux_origin/buildflags/buildflags.gni")
+import("//crux/components/crux_rewards/core/buildflags/buildflags.gni")
+import("//crux/components/psst/buildflags/buildflags.gni")
+import("//crux/components/tor/buildflags/buildflags.gni")
+import("//build/config/locales.gni")
+import("//chrome/common/features.gni")
+import("//extensions/buildflags/buildflags.gni")
+import("//tools/grit/repack.gni")
+import("//ui/base/ui_features.gni")
+
+assert(!is_ios)
+
+# Generates a rule to repack a set of resources, substituting a given string
+# in for the percentage (e.g. "100", "200"). It generates the repacked files in
+# the "gen" directory, and then introduces a copy rule to copy it to the root
+# build directory.
+#
+# Argument:
+#   percent [required]
+#      String to substitute for the percentage.
+template("crux_repack_percent") {
+  percent = invoker.percent
+
+  repack(target_name) {
+    forward_variables_from(invoker,
+                           [
+                             "copy_data_to_bundle",
+                             "repack_whitelist",
+                             "visibility",
+                           ])
+
+    # All sources should also have deps for completeness.
+    sources = [
+      "$root_gen_dir/crux/crux_theme_resources_${percent}_percent.pak",
+      "$root_gen_dir/crux/browser/resources/bookmark_icon/bookmark_icon_resources_${percent}_percent.pak",
+      "$root_gen_dir/crux/browser/resources/tab_strip/tab_strip_resources_${percent}_percent.pak",
+      "$root_gen_dir/components/crux_components_resources_${percent}_percent.pak",
+    ]
+
+    deps = [
+      "//crux/app/theme:crux_theme_resources",
+      "//crux/browser/resources/bookmark_icon:bookmark_icon_resources",
+      "//crux/browser/resources/tab_strip:tab_strip_resources",
+      "//crux/components/resources:scaled_resources",
+    ]
+
+    if (defined(invoker.deps)) {
+      deps += invoker.deps
+    }
+
+    output = "${invoker.output_dir}/crux_${percent}_percent.pak"
+  }
+}
+
+template("crux_extra_paks") {
+  repack(target_name) {
+    forward_variables_from(invoker,
+                           [
+                             "copy_data_to_bundle",
+                             "repack_whitelist",
+                             "visibility",
+                           ])
+    output = "${invoker.output_dir}/crux_resources.pak"
+    sources = [ "$root_gen_dir/components/crux_components_resources.pak" ]
+
+    if (!is_android) {
+      sources += [
+        "$root_gen_dir/crux/crux_generated_resources.pak",
+        "$root_gen_dir/crux/crux_unscaled_resources.pak",
+        "$root_gen_dir/crux/browser/resources/crux_new_tab_page_refresh/crux_new_tab_page_refresh_generated.pak",
+        "$root_gen_dir/crux/browser/resources/crux_welcome_page/crux_welcome_page_generated.pak",
+        "$root_gen_dir/crux/browser/resources/settings/crux_settings_resources.pak",
+      ]
+      if (enable_crux_education) {
+        sources += [ "$root_gen_dir/crux/crux_education_resources.pak" ]
+      }
+    }
+
+    deps = [ "//crux/components/resources" ]
+
+    if (!is_android) {
+      deps += [
+        "//crux/app:crux_generated_resources_grit",
+        "//crux/app/theme:crux_unscaled_resources",
+        "//crux/browser/resources/crux_new_tab_page_refresh:generated_resources",
+        "//crux/browser/resources/crux_welcome_page:generated_resources",
+        "//crux/browser/resources/settings:resources",
+        "//crux/components/resources:strings",
+      ]
+      if (enable_crux_education) {
+        deps += [ "//crux/browser/resources/crux_education:resources_grit" ]
+      }
+    }
+
+    if (enable_crux_ai_chat_agent_profile) {
+      sources += [ "$root_gen_dir/crux/browser/resources/ai_chat_agent_new_tab_page/ai_chat_agent_new_tab_page_all.pak" ]
+
+      deps += [ "//crux/browser/resources/ai_chat_agent_new_tab_page" ]
+    }
+
+    if (enable_crux_rewards) {
+      sources += [ "$root_gen_dir/crux/components/crux_rewards/resources/crux_rewards_resources.pak" ]
+
+      deps += [ "//crux/components/crux_rewards/resources" ]
+    }
+
+    if (!is_android) {
+      sources += [
+        "$root_gen_dir/crux/browser/resources/crux_recap/crux_recap_all.pak",
+      ]
+
+      deps += [ "//crux/browser/resources/crux_recap" ]
+    }
+
+    if (is_crux_origin_branded) {
+      sources += [ "$root_gen_dir/crux/browser/resources/crux_origin_startup/crux_origin_startup_all.pak" ]
+
+      deps += [ "//crux/browser/resources/crux_origin_startup" ]
+    }
+
+    if (enable_tor) {
+      sources +=
+          [ "$root_gen_dir/crux/components/tor/resources/tor_resources.pak" ]
+
+      deps += [ "//crux/components/tor/resources" ]
+    }
+
+    if (enable_psst) {
+      sources += [ "$root_gen_dir/crux/components/psst/resources/crux_psst_resources.pak" ]
+      deps += [ "//crux/components/psst/resources" ]
+    }
+
+    if (enable_extensions) {
+      sources += [ "$root_gen_dir/crux/components/crux_extension/crux_extension_resources.pak" ]
+
+      deps += [
+        "//crux/common/extensions/api",
+        "//crux/components/crux_extension:resources",
+      ]
+    }
+
+    if (defined(invoker.deps)) {
+      deps += invoker.deps
+    }
+    if (defined(invoker.additional_paks)) {
+      sources += invoker.additional_paks
+    }
+  }
+}
+
+# Defines repack() targets used by Crux. Specifically:
+# * crux_100_percent.pak
+# * crux_200_percent.pak (optionally)
+# * resources.pak
+#
+# Paramters:
+#   output_dir [required]: Directory to output .pak files.
+#   additional_extra_paks: List of extra .pak sources for resources.pak.
+#   locale_whitelist: if set, override repack_whitelist for locale .pak files.
+#   copy_data_to_bundle:
+#   deps:
+#   output_dir:
+#   public_deps:
+#   repack_whitelist:
+#   visibility:
+#     Normal meanings.
+#
+template("crux_paks") {
+  if (!is_android) {
+    crux_repack_percent("${target_name}_100_percent") {
+      percent = "100"
+      forward_variables_from(invoker,
+                             [
+                               "copy_data_to_bundle",
+                               "deps",
+                               "output_dir",
+                               "repack_whitelist",
+                               "visibility",
+                             ])
+    }
+
+    if (enable_hidpi) {
+      crux_repack_percent("${target_name}_200_percent") {
+        percent = "200"
+        forward_variables_from(invoker,
+                               [
+                                 "copy_data_to_bundle",
+                                 "deps",
+                                 "output_dir",
+                                 "repack_whitelist",
+                                 "visibility",
+                               ])
+      }
+    }
+  }
+
+  crux_extra_paks("${target_name}_extra") {
+    forward_variables_from(invoker,
+                           [
+                             "copy_data_to_bundle",
+                             "deps",
+                             "output_dir",
+                             "repack_whitelist",
+                             "visibility",
+                           ])
+    if (defined(invoker.additional_extra_paks)) {
+      additional_paks = invoker.additional_extra_paks
+    }
+  }
+
+  group(target_name) {
+    forward_variables_from(invoker, [ "deps" ])
+    public_deps = [ ":${target_name}_extra" ]
+
+    if (!is_android) {
+      public_deps += [ ":${target_name}_100_percent" ]
+      if (enable_hidpi) {
+        public_deps += [ ":${target_name}_200_percent" ]
+      }
+    }
+
+    if (defined(invoker.public_deps)) {
+      public_deps += invoker.public_deps
+    }
+  }
+}

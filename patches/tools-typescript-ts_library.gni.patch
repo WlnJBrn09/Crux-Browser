@@ -1,13 +1,13 @@
 diff --git a/tools/typescript/ts_library.gni b/tools/typescript/ts_library.gni
-index 7d175cc6be4c40476081643f182c0cc9b156ba55..88d1ca92f907f10dda33a9ec6d2086706b29ba78 100644
+index 7d175cc6be4c40476081643f182c0cc9b156ba55..45dcb3327fa145eb6c36e4fde72013f2e6a17352 100644
 --- a/tools/typescript/ts_library.gni
 +++ b/tools/typescript/ts_library.gni
 @@ -171,9 +171,20 @@ template("ts_library") {
        ]
      }
  
-+    import("//brave/tools/typescript/sources.gni")
-+    foreach(mapping, brave_path_mappings) {
++    import("//crux/tools/typescript/sources.gni")
++    foreach(mapping, crux_path_mappings) {
 +      path_mappings +=
 +          [ mapping[0] + rebase_path(mapping[1], target_gen_dir) ]
 +    }

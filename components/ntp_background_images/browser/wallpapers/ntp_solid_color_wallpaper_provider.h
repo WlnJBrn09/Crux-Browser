@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_WALLPAPERS_NTP_SOLID_COLOR_WALLPAPER_PROVIDER_H_
-#define BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_WALLPAPERS_NTP_SOLID_COLOR_WALLPAPER_PROVIDER_H_
+#ifndef CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_WALLPAPERS_NTP_SOLID_COLOR_WALLPAPER_PROVIDER_H_
+#define CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_WALLPAPERS_NTP_SOLID_COLOR_WALLPAPER_PROVIDER_H_
 
 #include "base/memory/raw_ref.h"
-#include "brave/components/ntp_background_images/browser/wallpapers/ntp_wallpaper_provider.h"
+#include "crux/components/ntp_background_images/browser/wallpapers/ntp_wallpaper_provider.h"
 
 namespace ntp_background_images {
 
@@ -40,4 +40,4 @@ class NTPSolidColorWallpaperProvider final : public NTPWallpaperProvider {
 
 }  // namespace ntp_background_images
 
-#endif  // BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_WALLPAPERS_NTP_SOLID_COLOR_WALLPAPER_PROVIDER_H_
+#endif  // CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_WALLPAPERS_NTP_SOLID_COLOR_WALLPAPER_PROVIDER_H_

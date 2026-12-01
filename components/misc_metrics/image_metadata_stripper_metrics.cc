@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/misc_metrics/image_metadata_stripper_metrics.h"
+#include "crux/components/misc_metrics/image_metadata_stripper_metrics.h"
 
 #include <array>
 
@@ -11,7 +11,7 @@
 #include "base/location.h"
 #include "base/time/time.h"
 #include "base/values.h"
-#include "brave/components/p3a_utils/bucket.h"
+#include "crux/components/p3a_utils/bucket.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/pref_service.h"
 #include "components/prefs/scoped_user_pref_update.h"

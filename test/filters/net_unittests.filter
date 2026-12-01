@@ -5,7 +5,7 @@
 ## why the filter is required and create an associated tracking issue.
 ##
 
-# These tests fail because Brave's kPartitionConnectionsByNetworkIsolationKey
+# These tests fail because Crux's kPartitionConnectionsByNetworkIsolationKey
 # feature being on by default.
 -WebSocketEndToEndTest.HstsHttpsToWebSocket
 -WebSocketEndToEndTest.HstsWebSocketToHttps
@@ -15,7 +15,7 @@
 -WebSocketMultiNetworkTest.HTTP2TargetNetworkIsCorrectlyPropagated
 
 # These tests fail because we override ParseHstsJson to ignore the caller's
-# data in favour of Brave's. See rewrite/net/tools/
+# data in favour of Crux's. See rewrite/net/tools/
 # transport_security_state_generator/input_file_parsers.cc.yaml
 -InputFileParsersTest.ParseHstsJson
 -InputFileParsersTest.ParsePkpJson
@@ -29,7 +29,7 @@
 -KeyPinningStateChrome.UpdateKeyPinsListTimestamp
 -KeyPinningStateChrome.UpdateKeyPinsListValidPin
 
-# This test fails because of kBravePartitionHSTS: AddHSTS() stores the entry in
+# This test fails because of kCruxPartitionHSTS: AddHSTS() stores the entry in
 # the host's own partition, and the test's request looks it up in its
 # NetworkAnonymizationKey's, so it isn't upgraded.
 -URLRequestHttpJobTest.NonCompliantHosts

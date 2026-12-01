@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
 
-#include "brave/ui/color/nala/nala_color_id.h"
+#include "crux/ui/color/nala/nala_color_id.h"
 
 #define AddUiColorMixer AddUiColorMixer_Chromium
 
@@ -14,7 +14,7 @@
 namespace ui {
 
 // TODO(simonhong): Use nala color if it's available from UI layer.
-void AddBraveUiColorMixer(ColorProvider* provider,
+void AddCruxUiColorMixer(ColorProvider* provider,
                           const ColorProviderKey& key) {
   ColorMixer& mixer = provider->AddMixer();
 
@@ -86,7 +86,7 @@ void AddBraveUiColorMixer(ColorProvider* provider,
 
 void AddUiColorMixer(ColorProvider* provider, const ColorProviderKey& key) {
   AddUiColorMixer_Chromium(provider, key);
-  AddBraveUiColorMixer(provider, key);
+  AddCruxUiColorMixer(provider, key);
 }
 
 }  // namespace ui

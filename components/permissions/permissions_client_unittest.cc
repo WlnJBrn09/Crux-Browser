@@ -5,7 +5,7 @@
 
 #include "components/permissions/permissions_client.h"
 
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
 #include "components/content_settings/core/common/content_settings_types.h"
 #include "testing/gtest/include/gtest/gtest.h"
 #include "url/gurl.h"
@@ -14,8 +14,8 @@ namespace permissions {
 
 using PermissionsClientUnitTest = testing::Test;
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-TEST_F(PermissionsClientUnitTest, BraveCanBypassEmbeddingOriginCheck) {
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+TEST_F(PermissionsClientUnitTest, CruxCanBypassEmbeddingOriginCheck) {
   auto* client = PermissionsClient::Get();
   ASSERT_TRUE(client);
 
@@ -26,11 +26,11 @@ TEST_F(PermissionsClientUnitTest, BraveCanBypassEmbeddingOriginCheck) {
   } cases[] = {
       {GURL("https://test.com0xaf5Ad1E10926C0Ee4af4eDAC61DD60E853753f8A"),
        GURL("https://test.com0xaf5Ad1E10926C0Ee4af4eDAC61DD60E853753f8A:123"),
-       ContentSettingsType::BRAVE_ETHEREUM},
+       ContentSettingsType::CRUX_ETHEREUM},
       {GURL("https://test.com__BrG44HdsEhzapvs8bEqzvkq4egwevS3fRE6ze2ENo6S8"),
        GURL("https://"
             "test.com__BrG44HdsEhzapvs8bEqzvkq4egwevS3fRE6ze2ENo6S8:123"),
-       ContentSettingsType::BRAVE_SOLANA},
+       ContentSettingsType::CRUX_SOLANA},
       {GURL("https://"
             "test.com__"
             "addr1q8gg2r3vf9zggn48g7m8vx62rwf6warcs4k7ej8mdzmqmesj30jz7psduyk6n"
@@ -39,31 +39,31 @@ TEST_F(PermissionsClientUnitTest, BraveCanBypassEmbeddingOriginCheck) {
             "test.com__"
             "addr1q8gg2r3vf9zggn48g7m8vx62rwf6warcs4k7ej8mdzmqmesj30jz7psduyk6n"
             "4n2qrud2xlv9fgj53n6ds3t8cs4fvzs05yzmz:123"),
-       ContentSettingsType::BRAVE_CARDANO},
+       ContentSettingsType::CRUX_CARDANO},
       {GURL("https://test.com__354_14_0_0"),
        GURL("https://test.com__354_14_0_0:123"),
-       ContentSettingsType::BRAVE_POLKADOT}};
+       ContentSettingsType::CRUX_POLKADOT}};
 
   size_t i = 0;
   for (const auto& test_case : cases) {
     GURL embedding_origin("https://test.com");
-    EXPECT_TRUE(client->BraveCanBypassEmbeddingOriginCheck(
+    EXPECT_TRUE(client->CruxCanBypassEmbeddingOriginCheck(
         test_case.type, test_case.requesting_origin, embedding_origin))
         << "case: " << i;
 
     GURL embedding_origin_with_port("https://test.com:123");
-    EXPECT_TRUE(client->BraveCanBypassEmbeddingOriginCheck(
+    EXPECT_TRUE(client->CruxCanBypassEmbeddingOriginCheck(
         test_case.type, test_case.requesting_origin_with_port,
         embedding_origin_with_port))
         << "case: " << i;
 
-    EXPECT_FALSE(client->BraveCanBypassEmbeddingOriginCheck(
+    EXPECT_FALSE(client->CruxCanBypassEmbeddingOriginCheck(
         ContentSettingsType::GEOLOCATION, test_case.requesting_origin,
         embedding_origin))
         << "case: " << i;
     ++i;
   }
 }
-#endif  // BUILDFLAG(ENABLE_BRAVE_WALLET)
+#endif  // BUILDFLAG(ENABLE_CRUX_WALLET)
 
 }  // namespace permissions

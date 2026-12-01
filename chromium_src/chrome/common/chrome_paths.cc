@@ -7,11 +7,11 @@
 #include "base/files/file_path.h"
 #include "base/files/file_util.h"
 #include "base/path_service.h"
-#include "brave/components/constants/brave_paths.h"
+#include "crux/components/constants/crux_paths.h"
 
-namespace brave {
+namespace crux {
 
-bool BravePathProvider(int key, base::FilePath* result) {
+bool CruxPathProvider(int key, base::FilePath* result) {
   base::FilePath cur;
 
   switch (key) {
@@ -19,7 +19,7 @@ bool BravePathProvider(int key, base::FilePath* result) {
       if (!base::PathService::Get(base::DIR_SRC_TEST_DATA_ROOT, &cur)) {
         return false;
       }
-      cur = cur.Append(FILE_PATH_LITERAL("brave"));
+      cur = cur.Append(FILE_PATH_LITERAL("crux"));
       cur = cur.Append(FILE_PATH_LITERAL("test"));
       cur = cur.Append(FILE_PATH_LITERAL("data"));
       if (!base::PathExists(cur)) {  // We don't want to create this.
@@ -35,10 +35,10 @@ bool BravePathProvider(int key, base::FilePath* result) {
   return true;
 }
 
-void RegisterBravePathProvider() {
-  base::PathService::RegisterProvider(BravePathProvider, PATH_START, PATH_END);
+void RegisterCruxPathProvider() {
+  base::PathService::RegisterProvider(CruxPathProvider, PATH_START, PATH_END);
 }
 
-}  // namespace brave
+}  // namespace crux
 
 #include <chrome/common/chrome_paths.cc>

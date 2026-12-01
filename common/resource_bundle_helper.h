@@ -2,15 +2,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMMON_RESOURCE_BUNDLE_HELPER_H_
-#define BRAVE_COMMON_RESOURCE_BUNDLE_HELPER_H_
+#ifndef CRUX_COMMON_RESOURCE_BUNDLE_HELPER_H_
+#define CRUX_COMMON_RESOURCE_BUNDLE_HELPER_H_
 
-namespace brave {
+namespace crux {
 
 void InitializeResourceBundle();
 bool SubprocessNeedsResourceBundle();
 
 }
 
-#endif  // BRAVE_COMMON_RESOURCE_BUNDLE_HELPER_H_
+#endif  // CRUX_COMMON_RESOURCE_BUNDLE_HELPER_H_
 

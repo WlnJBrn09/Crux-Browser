@@ -4,9 +4,9 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Forward declare the Brave delegate.
+  - description: Forward declare the Crux delegate.
     add_after_includes:
       code: |
-        namespace brave {
-        class BraveTabStripModelDelegate;
-        }  // namespace brave
+        namespace crux {
+        class CruxTabStripModelDelegate;
+        }  // namespace crux

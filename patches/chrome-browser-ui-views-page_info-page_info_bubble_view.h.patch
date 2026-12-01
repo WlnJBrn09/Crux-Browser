@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/ui/views/page_info/page_info_bubble_view.h b/chrome/browser/ui/views/page_info/page_info_bubble_view.h
-index fb8378179dd207639aacb361e805a31ea4786d50..193f9ef9e618786815c493d2f6cdbb41d2f694c1 100644
+index fb8378179dd207639aacb361e805a31ea4786d50..a3ea913f319aa39c9f0feb450ab40001b30c8371 100644
 --- a/chrome/browser/ui/views/page_info/page_info_bubble_view.h
 +++ b/chrome/browser/ui/views/page_info/page_info_bubble_view.h
 @@ -54,6 +54,7 @@ class PageInfoBubbleView : public PageInfoBubbleViewBase,
    PageInfo* presenter_for_testing() { return presenter_.get(); }
  
   private:
-+  friend class BravePageInfoBubbleView;
++  friend class CruxPageInfoBubbleView;
    PageInfoBubbleView(
        views::BubbleAnchor anchor,
        const gfx::Rect& anchor_rect,

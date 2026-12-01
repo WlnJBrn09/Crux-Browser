@@ -8,7 +8,7 @@
 
 #include "base/functional/bind.h"
 #include "base/location.h"
-#include "brave/components/tor/buildflags/buildflags.h"
+#include "crux/components/tor/buildflags/buildflags.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
@@ -21,9 +21,9 @@
 #include "net/test/embedded_test_server/http_request.h"
 
 #if BUILDFLAG(ENABLE_TOR)
-#include "brave/browser/tor/tor_profile_manager.h"
-#include "brave/components/tor/tor_navigation_throttle.h"
-#include "brave/net/proxy_resolution/proxy_config_service_tor.h"
+#include "crux/browser/tor/tor_profile_manager.h"
+#include "crux/components/tor/tor_navigation_throttle.h"
+#include "crux/net/proxy_resolution/proxy_config_service_tor.h"
 #endif
 
 namespace {

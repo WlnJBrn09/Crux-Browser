@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_MODULES_CANVAS_CANVAS2D_CANVAS_2D_RECORDER_CONTEXT_H_
-#define BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_MODULES_CANVAS_CANVAS2D_CANVAS_2D_RECORDER_CONTEXT_H_
+#ifndef CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_MODULES_CANVAS_CANVAS2D_CANVAS_2D_RECORDER_CONTEXT_H_
+#define CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_MODULES_CANVAS_CANVAS2D_CANVAS_2D_RECORDER_CONTEXT_H_
 
 #define setGlobalCompositeOperation                                            \
   setGlobalCompositeOperation_unused();                                        \
@@ -21,4 +21,4 @@
 #include <third_party/blink/renderer/modules/canvas/canvas2d/canvas_2d_recorder_context.h>  // IWYU pragma: export
 #undef setGlobalCompositeOperation
 
-#endif  // BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_MODULES_CANVAS_CANVAS2D_CANVAS_2D_RECORDER_CONTEXT_H_
+#endif  // CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_MODULES_CANVAS_CANVAS2D_CANVAS_2D_RECORDER_CONTEXT_H_

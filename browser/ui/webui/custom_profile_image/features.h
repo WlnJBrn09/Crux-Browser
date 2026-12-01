@@ -3,18 +3,18 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_WEBUI_CUSTOM_PROFILE_IMAGE_FEATURES_H_
-#define BRAVE_BROWSER_UI_WEBUI_CUSTOM_PROFILE_IMAGE_FEATURES_H_
+#ifndef CRUX_BROWSER_UI_WEBUI_CUSTOM_PROFILE_IMAGE_FEATURES_H_
+#define CRUX_BROWSER_UI_WEBUI_CUSTOM_PROFILE_IMAGE_FEATURES_H_
 
 #include "base/feature.h"
-#include "brave/ui/webui/custom_profile_image/buildflags/buildflags.h"
+#include "crux/ui/webui/custom_profile_image/buildflags/buildflags.h"
 
 static_assert(BUILDFLAG(ENABLE_CUSTOM_PROFILE_IMAGE));
 
 namespace custom_profile_image::features {
 
-BASE_DECLARE_FEATURE(kBraveCustomProfileImage);
+BASE_DECLARE_FEATURE(kCruxCustomProfileImage);
 
 }  // namespace custom_profile_image::features
 
-#endif  // BRAVE_BROWSER_UI_WEBUI_CUSTOM_PROFILE_IMAGE_FEATURES_H_
+#endif  // CRUX_BROWSER_UI_WEBUI_CUSTOM_PROFILE_IMAGE_FEATURES_H_

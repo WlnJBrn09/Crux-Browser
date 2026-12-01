@@ -3,23 +3,23 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at http://mozilla.org/MPL/2.0/.
 
-brave_browser_themes_sources = []
+crux_browser_themes_sources = []
 
-brave_browser_themes_deps = []
+crux_browser_themes_deps = []
 
 if (!is_android) {
-  brave_browser_themes_sources += [
-    "//brave/browser/themes/brave_private_window_theme_supplier.cc",
-    "//brave/browser/themes/brave_private_window_theme_supplier.h",
+  crux_browser_themes_sources += [
+    "//crux/browser/themes/crux_private_window_theme_supplier.cc",
+    "//crux/browser/themes/crux_private_window_theme_supplier.h",
   ]
 
-  brave_browser_themes_deps += [
+  crux_browser_themes_deps += [
     "//base",
-    "//brave/app:brave_generated_resources_grit",
-    "//brave/browser/themes",
-    "//brave/browser/themes:theme_service",
-    "//brave/components/brave_vpn/common/buildflags",
-    "//brave/components/constants",
+    "//crux/app:crux_generated_resources_grit",
+    "//crux/browser/themes",
+    "//crux/browser/themes:theme_service",
+    "//crux/components/crux_vpn/common/buildflags",
+    "//crux/components/constants",
     "//chrome/browser:browser_process",
     "//chrome/browser/ui/color:color_headers",
     "//chrome/common",

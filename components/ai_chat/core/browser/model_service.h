@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_MODEL_SERVICE_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_MODEL_SERVICE_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_MODEL_SERVICE_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_MODEL_SERVICE_H_
 
 #include <stddef.h>
 
@@ -22,9 +22,9 @@
 #include "base/observer_list.h"
 #include "base/observer_list_types.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_credential_manager.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom-forward.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom-forward.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_credential_manager.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom-forward.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom-forward.h"
 #include "components/keyed_service/core/keyed_service.h"
 #include "components/os_crypt/async/common/encryptor.h"
 #include "components/prefs/pref_registry_simple.h"
@@ -175,4 +175,4 @@ class ModelService : public KeyedService {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_MODEL_SERVICE_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_MODEL_SERVICE_H_

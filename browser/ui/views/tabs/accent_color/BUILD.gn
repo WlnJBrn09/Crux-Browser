@@ -5,13 +5,13 @@
 
 source_set("accent_color") {
   sources = [
-    "brave_tab_accent_color_palette.cc",
-    "brave_tab_accent_color_palette.h",
-    "brave_tab_accent_types.h",
+    "crux_tab_accent_color_palette.cc",
+    "crux_tab_accent_color_palette.h",
+    "crux_tab_accent_types.h",
   ]
   deps = [
     "//base",
-    "//brave/ui/color:nala_color_id",
+    "//crux/ui/color:nala_color_id",
     "//skia",
     "//ui/color:color_headers",
     "//ui/gfx:color_utils",

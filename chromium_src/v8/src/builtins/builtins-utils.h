@@ -3,20 +3,20 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_V8_SRC_BUILTINS_BUILTINS_UTILS_H_
-#define BRAVE_CHROMIUM_SRC_V8_SRC_BUILTINS_BUILTINS_UTILS_H_
+#ifndef CRUX_CHROMIUM_SRC_V8_SRC_BUILTINS_BUILTINS_UTILS_H_
+#define CRUX_CHROMIUM_SRC_V8_SRC_BUILTINS_BUILTINS_UTILS_H_
 
 #include <v8/src/builtins/builtins-utils.h>  // IWYU pragma: export
 
 #ifndef V8_METAGEN_GENERATION_PASS
-#include "brave/components/brave_page_graph/common/buildflags.h"
+#include "crux/components/crux_page_graph/common/buildflags.h"
 #endif  // !V8_METAGEN_GENERATION_PASS
 
 namespace v8 {
 namespace internal {
 
 #ifndef V8_METAGEN_GENERATION_PASS
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH_WEBAPI_PROBES)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH_WEBAPI_PROBES)
 
 consteval bool IsBuiltinTrackedInPageGraph(std::string_view name) {
   constexpr std::string_view kBuiltinsToTrack[] = {
@@ -59,10 +59,10 @@ static_assert(false, "BUILTIN macro is expected to be defined");
   V8_WARN_UNUSED_RESULT static Tagged<Object> Builtin_Impl_##name(         \
       BuiltinArguments args, Isolate* isolate)
 
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH_WEBAPI_PROBES)
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH_WEBAPI_PROBES)
 #endif  // !V8_METAGEN_GENERATION_PASS
 
 }  // namespace internal
 }  // namespace v8
 
-#endif  // BRAVE_CHROMIUM_SRC_V8_SRC_BUILTINS_BUILTINS_UTILS_H_
+#endif  // CRUX_CHROMIUM_SRC_V8_SRC_BUILTINS_BUILTINS_UTILS_H_

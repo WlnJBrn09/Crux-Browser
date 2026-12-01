@@ -4,20 +4,20 @@
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
 import * as React from 'react';
-import * as NTPBackgroundMediaMojom from 'gen/brave/components/ntp_background_images/browser/mojom/ntp_background_images.mojom.m.js'
-import * as NewTabTakeoverMojom from 'gen/brave/components/new_tab_takeover/mojom/new_tab_takeover.mojom.m.js'
-import * as BraveAdsMojom from 'gen/brave/components/brave_ads/core/mojom/brave_ads.mojom.m.js'
+import * as NTPBackgroundMediaMojom from 'gen/crux/components/ntp_background_images/browser/mojom/ntp_background_images.mojom.m.js'
+import * as NewTabTakeoverMojom from 'gen/crux/components/new_tab_takeover/mojom/new_tab_takeover.mojom.m.js'
+import * as CruxAdsMojom from 'gen/crux/components/crux_ads/core/mojom/crux_ads.mojom.m.js'
 import { Url } from 'gen/url/mojom/url.mojom.m.js'
 import type { RectF } from 'gen/ui/webui/resources/tsc/mojo/ui/gfx/geometry/mojom/geometry.mojom-webui'
 
 import {
   DynamicNewTabTakeoverInfo, DynamicNewTabTakeover, DynamicContentSearchMatch
-} from '../brave_new_tab_ui/containers/newTab/dynamic_new_tab_takeover'
+} from '../crux_new_tab_ui/containers/newTab/dynamic_new_tab_takeover'
 
-// Mirrors `kBraveSearchHost` (brave/components/constants/url_constants.h).
+// Mirrors `kCruxSearchHost` (crux/components/constants/url_constants.h).
 // Not imported directly since that constant is only exposed to C++/desktop's
 // separate webpack bundle.
-const braveSearchHost = 'search.brave.com'
+const cruxSearchHost = 'search.brave.com'
 
 function sanitizeId(value: string | null): string | null {
   if (!value || value.length === 0) {
@@ -108,12 +108,12 @@ export default function App(props: React.PropsWithChildren) {
     getCurrentWallpaper()
   }, [getCurrentWallpaper, newTabTakeover])
 
-  const onOpenBraveSearch = React.useCallback((query: string) => {
+  const onOpenCruxSearch = React.useCallback((query: string) => {
     if (!newTabTakeover) {
       return
     }
     const mojomUrl = new Url();
-    mojomUrl.url = `https://${braveSearchHost}/search?q=${encodeURIComponent(query)}`;
+    mojomUrl.url = `https://${cruxSearchHost}/search?q=${encodeURIComponent(query)}`;
     newTabTakeover.navigateToUrl(mojomUrl);
   }, [newTabTakeover])
 
@@ -132,25 +132,25 @@ export default function App(props: React.PropsWithChildren) {
         allowedToBeDefaultMatch: match.allowedToBeDefaultMatch
       })))
     } catch (error) {
-      console.error('Failed to query Brave Search autocomplete:', error);
+      console.error('Failed to query Crux Search autocomplete:', error);
     }
   }, [newTabTakeover])
 
-  const onMakeBraveSearchDefault = React.useCallback(async () => {
+  const onMakeCruxSearchDefault = React.useCallback(async () => {
     if (!newTabTakeover) {
       return
     }
     try {
-      const { success } = await newTabTakeover.setDefaultSearchEngineAsBraveSearch();
+      const { success } = await newTabTakeover.setDefaultSearchEngineAsCruxSearch();
       if (!success) {
-        console.error('Failed to set Brave Search as the default search engine');
+        console.error('Failed to set Crux Search as the default search engine');
       }
     } catch (error) {
-      console.error('Failed to set Brave Search as the default search engine:', error);
+      console.error('Failed to set Crux Search as the default search engine:', error);
     }
   }, [newTabTakeover])
 
-  const reportAdEvent = React.useCallback((adEventType: BraveAdsMojom.NewTabPageAdEventType) => {
+  const reportAdEvent = React.useCallback((adEventType: CruxAdsMojom.NewTabPageAdEventType) => {
     if (!sponsoredContentAdEventHandler || !dynamicNewTabTakeoverInfo) {
       return
     }
@@ -162,10 +162,10 @@ export default function App(props: React.PropsWithChildren) {
     );
   }, [sponsoredContentAdEventHandler, dynamicNewTabTakeoverInfo])
 
-  const onEventReported = React.useCallback((adEventType: BraveAdsMojom.NewTabPageAdEventType) => {
+  const onEventReported = React.useCallback((adEventType: CruxAdsMojom.NewTabPageAdEventType) => {
     reportAdEvent(adEventType)
 
-    if (adEventType === BraveAdsMojom.NewTabPageAdEventType.kClicked && dynamicNewTabTakeoverInfo) {
+    if (adEventType === CruxAdsMojom.NewTabPageAdEventType.kClicked && dynamicNewTabTakeoverInfo) {
       const mojomUrl = new Url();
       mojomUrl.url = dynamicNewTabTakeoverInfo.targetUrl;
       newTabTakeover?.navigateToUrl(mojomUrl);
@@ -183,9 +183,9 @@ export default function App(props: React.PropsWithChildren) {
           onEventReported={onEventReported}
           onAdEventReported={reportAdEvent}
           searchMatches={searchMatches}
-          onOpenBraveSearch={onOpenBraveSearch}
+          onOpenCruxSearch={onOpenCruxSearch}
           onQueryAutocomplete={onQueryAutocomplete}
-          onMakeBraveSearchDefault={onMakeBraveSearchDefault}
+          onMakeCruxSearchDefault={onMakeCruxSearchDefault}
         />
       )}
     </React.Fragment>

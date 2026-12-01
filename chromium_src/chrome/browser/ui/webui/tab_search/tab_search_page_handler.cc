@@ -16,8 +16,8 @@
 #include "base/functional/bind.h"
 #include "base/strings/string_number_conversions.h"
 #include "base/task/sequenced_task_runner.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/local_ai/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/local_ai/buildflags/buildflags.h"
 #include "chrome/browser/history/history_service_factory.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_window.h"
@@ -25,7 +25,7 @@
 #include "chrome/browser/ui/browser_window/public/global_browser_collection.h"
 #include "chrome/browser/ui/navigator/browser_navigator_params.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/history/core/browser/history_service.h"
 #include "components/history/core/browser/history_types.h"
 #include "components/keyed_service/core/service_access_type.h"
@@ -38,24 +38,24 @@
 #include "url/origin.h"
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
-#include "brave/browser/ai_chat/ai_chat_service_factory.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_service.h"
-#include "brave/components/ai_chat/core/browser/constants.h"
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer.h"
-#include "brave/components/ai_chat/core/browser/types.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
+#include "crux/browser/ai_chat/ai_chat_service_factory.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_service.h"
+#include "crux/components/ai_chat/core/browser/constants.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer.h"
+#include "crux/components/ai_chat/core/browser/types.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
 #endif  // BUILDFLAG(ENABLE_AI_CHAT)
 
 #if BUILDFLAG(ENABLE_LOCAL_AI)
-#include "brave/browser/history_embeddings/history_embeddings_service_factory.h"
-#include "brave/browser/history_embeddings/history_embeddings_utils.h"
-#include "brave/browser/history_embeddings/open_tab_search.h"
-#include "brave/components/history_embeddings/content/history_embeddings_service.h"
-#include "brave/components/history_embeddings/content/open_tab_passages.h"
-#include "brave/components/history_embeddings/core/history_embeddings_search.h"
+#include "crux/browser/history_embeddings/history_embeddings_service_factory.h"
+#include "crux/browser/history_embeddings/history_embeddings_utils.h"
+#include "crux/browser/history_embeddings/open_tab_search.h"
+#include "crux/components/history_embeddings/content/history_embeddings_service.h"
+#include "crux/components/history_embeddings/content/open_tab_passages.h"
+#include "crux/components/history_embeddings/core/history_embeddings_search.h"
 #endif  // BUILDFLAG(ENABLE_LOCAL_AI)
 
 #define TabSearchPageHandler TabSearchPageHandler_ChromiumImpl
@@ -77,9 +77,9 @@ TabSearchPageHandler::TabSearchPageHandler(
                                         log_metrics) {
 #if BUILDFLAG(ENABLE_AI_CHAT)
   Profile* profile = Profile::FromWebUI(web_ui_);
-  brave_pref_change_registrar_.Init(profile->GetPrefs());
-  brave_pref_change_registrar_.Add(
-      ai_chat::prefs::kBraveAIChatTabOrganizationEnabled,
+  crux_pref_change_registrar_.Init(profile->GetPrefs());
+  crux_pref_change_registrar_.Add(
+      ai_chat::prefs::kCruxAIChatTabOrganizationEnabled,
       base::BindRepeating(
           &TabSearchPageHandler::OnTabOrganizationFeaturePrefChanged,
           base::Unretained(this), profile));
@@ -95,9 +95,9 @@ void TabSearchPageHandler::OnTabOrganizationFeaturePrefChanged(
       ai_chat::AIChatServiceFactory::GetForBrowserContext(profile) &&
       ai_chat::features::IsTabOrganizationEnabled() &&
       profile->GetPrefs()->GetBoolean(
-          ai_chat::prefs::kBraveAIChatTabOrganizationEnabled));
+          ai_chat::prefs::kCruxAIChatTabOrganizationEnabled));
   page_->TabFocusShowFREChanged(!profile->GetPrefs()->HasPrefPath(
-      ai_chat::prefs::kBraveAIChatTabOrganizationEnabled));
+      ai_chat::prefs::kCruxAIChatTabOrganizationEnabled));
 }
 
 void TabSearchPageHandler::GetTabsForAIEngine(
@@ -168,7 +168,7 @@ bool TabSearchPageHandler::MaySendPageContent(Profile* profile) {
   // conditional on the AI Chat feature being on at runtime.
   return !profile->IsOffTheRecord() && ai_chat::features::IsAIChatEnabled() &&
          profile->GetPrefs()->GetBoolean(
-             ai_chat::prefs::kBraveAIChatTabOrganizationSendPageContent) &&
+             ai_chat::prefs::kCruxAIChatTabOrganizationSendPageContent) &&
          history_embeddings::IsHistoryEmbeddingsEnabledForProfile(profile);
 }
 
@@ -406,13 +406,13 @@ void TabSearchPageHandler::OpenURLInNewTab(const GURL& url) {
 
 void TabSearchPageHandler::SetTabFocusEnabled() {
   Profile::FromWebUI(web_ui_)->GetPrefs()->SetBoolean(
-      ai_chat::prefs::kBraveAIChatTabOrganizationEnabled, true);
+      ai_chat::prefs::kCruxAIChatTabOrganizationEnabled, true);
 }
 
 void TabSearchPageHandler::GetTabFocusShowFRE(
     GetTabFocusShowFRECallback callback) {
   std::move(callback).Run(!Profile::FromWebUI(web_ui_)->GetPrefs()->HasPrefPath(
-      ai_chat::prefs::kBraveAIChatTabOrganizationEnabled));
+      ai_chat::prefs::kCruxAIChatTabOrganizationEnabled));
 }
 #else   // !BUILDFLAG(ENABLE_AI_CHAT)
 // Stub implementations when AI Chat is disabled

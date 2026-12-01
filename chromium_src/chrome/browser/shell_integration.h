@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_SHELL_INTEGRATION_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_SHELL_INTEGRATION_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_SHELL_INTEGRATION_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_SHELL_INTEGRATION_H_
 
-#define BRAVE_DEFAULT_BROWSER_WORKER_H friend class BraveDefaultBrowserWorker;
+#define CRUX_DEFAULT_BROWSER_WORKER_H friend class CruxDefaultBrowserWorker;
 
 #include <chrome/browser/shell_integration.h>  // IWYU pragma: export
 
-#undef BRAVE_DEFAULT_BROWSER_WORKER_H
+#undef CRUX_DEFAULT_BROWSER_WORKER_H
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_SHELL_INTEGRATION_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_SHELL_INTEGRATION_H_

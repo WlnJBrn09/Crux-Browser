@@ -7,12 +7,12 @@
 
 `urllib.request.urlopen` is mocked throughout (no network access); `S3Uploader`
 is mocked in `UploadFilesTest` (its own behavior is covered by `upload_test.py`).
-`brave_core_commit` is the one exception: it is exercised against the real
-brave-core checkout this test runs from, rather than mocking `git`.
+`crux_core_commit` is the one exception: it is exercised against the real
+crux-core checkout this test runs from, rather than mocking `git`.
 
 Coverage:
 
-* `BraveCoreCommitTest` -- resolves to the real `git rev-parse HEAD` of the
+* `CruxCoreCommitTest` -- resolves to the real `git rev-parse HEAD` of the
   checkout this module lives in.
 * `RemoteUrlExistsTest` -- the 403/404-tolerant "already published?" probe.
 * `FetchIndexTest` -- downloading and parsing a published sibling index, and
@@ -55,8 +55,8 @@ class _FakeContextResponse:
         return False
 
 
-class BraveCoreCommitTest(unittest.TestCase):
-    """Tests for `brave_core_commit`."""
+class CruxCoreCommitTest(unittest.TestCase):
+    """Tests for `crux_core_commit`."""
 
     def test_resolves_to_the_real_checkout_head(self):
         expected = subprocess.run(
@@ -66,7 +66,7 @@ class BraveCoreCommitTest(unittest.TestCase):
             capture_output=True,
             text=True,
         ).stdout.strip()
-        self.assertEqual(m.brave_core_commit(), expected)
+        self.assertEqual(m.crux_core_commit(), expected)
 
 
 class RemoteUrlExistsTest(unittest.TestCase):

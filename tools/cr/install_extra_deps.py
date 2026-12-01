@@ -5,7 +5,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 """Download and install bucket-hosted archives declared in `EXTRA_DEPS`.
 
-This is a small, general-purpose installer for archives Brave publishes to its
+This is a small, general-purpose installer for archives Crux publishes to its
 own download bucket, similar to gclient's `gcs` dependency types. This mechanism
 was first written for the Rust/WASM toolchain, and to make the process of having
 it deployed more generic, and reusable for other cases.
@@ -22,7 +22,7 @@ import sys
 import tokenize
 from pathlib import Path
 
-# `src/` directory (this script lives at src/brave/tools/cr/).
+# `src/` directory (this script lives at src/crux/tools/cr/).
 _SRC_DIR = Path(__file__).resolve().parents[3]
 
 # Importing depot_tools explicitly, so we can call this script from the terminal

@@ -1,0 +1,14 @@
+include_rules = [
+  "-crux/components/crux_vpn/browser",
+  "-crux/components/crux_vpn/common",
+  "+crux/components/crux_vpn/browser/v2",
+  "+crux/components/crux_vpn/common/v2",
+  "+crux/components/crux_vpn/browser/crux_vpn_service.h",
+  "+crux/components/crux_vpn/common/crux_vpn_constants.h",
+  "+crux/components/crux_vpn/common/crux_vpn_utils.h",
+  "+crux/components/crux_vpn/common/features.h",
+  "+crux/components/crux_vpn/common/pref_names.h",
+  "+crux/components/crux_vpn/common/buildflags",
+  "+crux/components/crux_vpn/common/mojom",
+  "+components/named_mojo_ipc_server",
+]

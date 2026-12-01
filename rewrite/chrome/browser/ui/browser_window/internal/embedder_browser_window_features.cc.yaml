@@ -4,32 +4,32 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: 'Create BraveBrowserWindowFeatures with the embedder features.'
+  - description: 'Create CruxBrowserWindowFeatures with the embedder features.'
     preempt_function_impl:
       function_name: >-
         EmbedderBrowserWindowFeatures::EmbedderBrowserWindowFeatures
       code: |-
-        brave_browser_window_features_ =
-            std::make_unique<BraveBrowserWindowFeatures>(*browser);
+        crux_browser_window_features_ =
+            std::make_unique<CruxBrowserWindowFeatures>(*browser);
 
-  - description: 'Initialise BraveBrowserWindowFeatures.'
+  - description: 'Initialise CruxBrowserWindowFeatures.'
     preempt_function_impl:
       function_name: EmbedderBrowserWindowFeatures::Init
-      code: 'brave_browser_window_features_->Init();'
+      code: 'crux_browser_window_features_->Init();'
 
   - description: 'Forward InitPostWindowConstruction().'
     preempt_function_impl:
       function_name: EmbedderBrowserWindowFeatures::InitPostWindowConstruction
-      code: 'brave_browser_window_features_->InitPostWindowConstruction();'
+      code: 'crux_browser_window_features_->InitPostWindowConstruction();'
 
   - description: 'Forward TearDownPreBrowserWindowDestruction().'
     preempt_function_impl:
       function_name: >-
         EmbedderBrowserWindowFeatures::TearDownPreBrowserWindowDestruction
-      code: 'brave_browser_window_features_->TearDownPreBrowserWindowDestruction();'
+      code: 'crux_browser_window_features_->TearDownPreBrowserWindowDestruction();'
 
   - description: |-
       Include what the substitutions above use
     add_include:
       header:
-        - brave/browser/ui/browser_window/internal/brave_browser_window_features.h
+        - crux/browser/ui/browser_window/internal/crux_browser_window_features.h

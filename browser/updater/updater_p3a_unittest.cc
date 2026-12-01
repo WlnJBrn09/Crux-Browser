@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/updater/updater_p3a.h"
+#include "crux/browser/updater/updater_p3a.h"
 
 #include <memory>
 
@@ -13,7 +13,7 @@
 #include "components/prefs/testing_pref_service.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
-namespace brave_updater {
+namespace crux_updater {
 
 class UpdaterP3ATest : public ::testing::TestWithParam<bool> {
  public:
@@ -155,4 +155,4 @@ INSTANTIATE_TEST_SUITE_P(
       return info.param ? "Omaha4" : "Legacy";
     });
 
-}  // namespace brave_updater
+}  // namespace crux_updater

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/services/bat_ads/bat_ads_client_notifier_impl.h"
+#include "crux/components/services/bat_ads/bat_ads_client_notifier_impl.h"
 
 #include <utility>
 
@@ -24,14 +24,14 @@ BatAdsClientNotifierImpl::BatAdsClientNotifierImpl(
 BatAdsClientNotifierImpl::~BatAdsClientNotifierImpl() = default;
 
 void BatAdsClientNotifierImpl::AddObserver(
-    brave_ads::AdsClientNotifierObserver* observer) {
+    crux_ads::AdsClientNotifierObserver* observer) {
   CHECK(observer);
 
   ads_client_notifier_.AddObserver(observer);
 }
 
 void BatAdsClientNotifierImpl::RemoveObserver(
-    brave_ads::AdsClientNotifierObserver* observer) {
+    crux_ads::AdsClientNotifierObserver* observer) {
   CHECK(observer);
 
   ads_client_notifier_.RemoveObserver(observer);

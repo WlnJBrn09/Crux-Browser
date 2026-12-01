@@ -21,7 +21,7 @@ What it does in summary:
      to map that SDK build to the exact released Xcode (version, build and
      `.xip` filename) that shipped it.
   2. Deploys that Xcode: reuses one already expanded on the node (keyed by
-     build under `/Applications`), or downloads the `.xip` from Brave's
+     build under `/Applications`), or downloads the `.xip` from Crux's
      internal mirror, verifies it against the SHA-1 xcodereleases.com reports,
      expands it, and selects it with `xcode-select`.
   3. Clones the selected Xcode.app into a staging tree under `--out-dir` using
@@ -49,11 +49,11 @@ identifies the toolchain.
 
 The sibling index shares the archive's name stem (e.g.
 `xcode-hermetic-toolchain-<sdk-version>-<sdk-build>.yaml`). It opens with the
-Brave MPL license notice and records the archive `url`/`sha256sum`, the
+Crux MPL license notice and records the archive `url`/`sha256sum`, the
 `xcode_xip_source_url` (the Apple `.xip` URL from xcodereleases.com the
 toolchain was built from) and its `xcode_xip_sha1sum`, the
 `xcode_version`/`xcode_build`, the `metal_build`, the `chromium_tag`, and the
-`brave_core_commit` this script was run from.
+`crux_core_commit` this script was run from.
 
 The full download URL is logged at the end of a successful run:
 `<PACKAGE_DOWNLOAD_URL_BASE>/<archive-filename>`.
@@ -94,14 +94,14 @@ import gitiles  # pylint: disable=wrong-import-position
 import toolchain_publish  # pylint: disable=wrong-import-position
 from upload import sha256_file  # pylint: disable=wrong-import-position
 
-# The base url used by brave to download the toolchain package. This is used in
+# The base url used by crux to download the toolchain package. This is used in
 # this script only to produce a log line with resulting URL.
 PACKAGE_DOWNLOAD_URL_BASE = (
     'https://vhemnu34de4lf5cj6bx2wwshyy0egdxk.lambda-url.us-west-2.on.aws/'
     'xcode-hermetic-toolchain/'
 )
 
-TOOLCHAIN_BUCKET = 'brave-build-deps-internal'
+TOOLCHAIN_BUCKET = 'crux-build-deps-internal'
 TOOLCHAIN_BUCKET_PREFIX = 'xcode-hermetic-toolchain'
 
 
@@ -281,7 +281,7 @@ class ToolchainBuilder:
         For the moment naming follows the simple convention:
           `xcode-hermetic-toolchain-<sdk-version>-<sdk-build>.tar.gz`
 
-        If something more elaborate is required in the future (e.g. a Brave
+        If something more elaborate is required in the future (e.g. a Crux
         subversion), we can add it here, but for now this is enough to make sure
         we have a unique toolchain name of our own that can be queried from the
         values in `build/config/mac/mac_sdk.gni`.
@@ -510,7 +510,7 @@ class ToolchainBuilder:
           * `metal_build`      — Metal toolchain build, e.g. `17E188` (`null`
                                  if it could not be determined).
           * `chromium_tag`     — `--chromium-tag` the SDK pin was read from.
-          * `brave_core_commit` — brave-core HEAD commit this script ran from.
+          * `crux_core_commit` — crux-core HEAD commit this script ran from.
 
         After writing, the index file is read back and printed in the console.
         """
@@ -529,7 +529,7 @@ class ToolchainBuilder:
             'metal_build': self._metal_build,
             'chromium_tag': self._chromium_tag,
         }
-        index['brave_core_commit'] = toolchain_publish.brave_core_commit()
+        index['crux_core_commit'] = toolchain_publish.crux_core_commit()
 
         toolchain_publish.write_index_file(index_path, index)
 

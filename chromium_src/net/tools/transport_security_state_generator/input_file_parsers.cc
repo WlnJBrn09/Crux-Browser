@@ -11,10 +11,10 @@
 namespace {
 // NOTE: Do not add any host which has TLS terminated by Cloudflare.
 // Hosts backed by Universal SSL do not have stable CAs.
-constexpr std::string_view kBravePinsJson = R"brave_pins_json({
+constexpr std::string_view kCruxPinsJson = R"crux_pins_json({
   "pinsets": [
     {
-      "name": "brave",
+      "name": "crux",
       "static_spki_hashes": [
         "AmazonRootCA1",
         "AmazonRootCA2",
@@ -50,101 +50,101 @@ constexpr std::string_view kBravePinsJson = R"brave_pins_json({
     }
   ],
   "entries": [
-    // Brave
-    { "name": "adblock-data.s3.brave.com", "pins": "brave"},
-    { "name": "ai-chat.bsg.brave.com", "pins": "brave"},
-    { "name": "brave-core-ext.s3.brave.com", "pins": "brave"},
-    { "name": "brave-today-cdn.brave.com", "pins": "brave"},
-    { "name": "clients4.brave.com", "pins": "brave"},
-    { "name": "componentupdater.brave.com", "pins": "brave"},
-    { "name": "crxdownload.brave.com", "pins": "brave"},
-    { "name": "devtools.brave.com", "pins": "brave"},
-    { "name": "dict.brave.com", "pins": "brave"},
-    { "name": "extensionupdater.brave.com", "pins": "brave"},
-    { "name": "feedback.brave.com", "pins": "brave"},
-    { "name": "gaia.brave.com", "pins": "brave"},
-    { "name": "go-updater.brave.com", "pins": "brave"},
-    { "name": "pcdn.brave.com", "pins": "brave"},
-    { "name": "redirector.brave.com", "pins": "brave"},
-    { "name": "safebrowsing.brave.com", "pins": "brave"},
-    { "name": "safebrowsing2.brave.com", "pins": "brave"},
-    { "name": "sb-ssl.brave.com", "pins": "brave"},
-    { "name": "static.brave.com", "pins": "brave"},
-    { "name": "static1.brave.com", "pins": "brave"},
-    { "name": "sync-v2.brave.com", "pins": "brave"},
-    { "name": "sync-v2.brave.software", "pins": "brave"},
-    { "name": "sync-v2.bravesoftware.com", "pins": "brave"},
-    { "name": "tor.bravesoftware.com", "pins": "brave"},
-    { "name": "translate.brave.com", "pins": "brave"},
-    { "name": "translate-static.brave.com", "pins": "brave"},
-    { "name": "variations.brave.com", "pins": "brave"},
+    // Crux
+    { "name": "adblock-data.s3.brave.com", "pins": "crux"},
+    { "name": "ai-chat.bsg.brave.com", "pins": "crux"},
+    { "name": "brave-core-ext.s3.brave.com", "pins": "crux"},
+    { "name": "brave-today-cdn.brave.com", "pins": "crux"},
+    { "name": "clients4.brave.com", "pins": "crux"},
+    { "name": "componentupdater.brave.com", "pins": "crux"},
+    { "name": "crxdownload.brave.com", "pins": "crux"},
+    { "name": "devtools.brave.com", "pins": "crux"},
+    { "name": "dict.brave.com", "pins": "crux"},
+    { "name": "extensionupdater.brave.com", "pins": "crux"},
+    { "name": "feedback.brave.com", "pins": "crux"},
+    { "name": "gaia.brave.com", "pins": "crux"},
+    { "name": "go-updater.brave.com", "pins": "crux"},
+    { "name": "pcdn.brave.com", "pins": "crux"},
+    { "name": "redirector.brave.com", "pins": "crux"},
+    { "name": "safebrowsing.brave.com", "pins": "crux"},
+    { "name": "safebrowsing2.brave.com", "pins": "crux"},
+    { "name": "sb-ssl.brave.com", "pins": "crux"},
+    { "name": "static.brave.com", "pins": "crux"},
+    { "name": "static1.brave.com", "pins": "crux"},
+    { "name": "sync-v2.brave.com", "pins": "crux"},
+    { "name": "sync-v2.brave.software", "pins": "crux"},
+    { "name": "sync-v2.bravesoftware.com", "pins": "crux"},
+    { "name": "tor.bravesoftware.com", "pins": "crux"},
+    { "name": "translate.brave.com", "pins": "crux"},
+    { "name": "translate-static.brave.com", "pins": "crux"},
+    { "name": "variations.brave.com", "pins": "crux"},
 
     // P2A/P3A
-    { "name": "collector.bsg.brave.com", "pins": "brave"},
-    { "name": "star-randsrv.bsg.brave.com", "pins": "brave"},
+    { "name": "collector.bsg.brave.com", "pins": "crux"},
+    { "name": "star-randsrv.bsg.brave.com", "pins": "crux"},
 
     // Creators
-    { "name": "creators.basicattentiontoken.org", "pins": "brave"},
-    { "name": "creators.brave.com", "pins": "brave"},
-    { "name": "publishers.basicattentiontoken.org", "pins": "brave"},
-    { "name": "publishers.brave.com", "pins": "brave"},
+    { "name": "creators.basicattentiontoken.org", "pins": "crux"},
+    { "name": "creators.brave.com", "pins": "crux"},
+    { "name": "publishers.basicattentiontoken.org", "pins": "crux"},
+    { "name": "publishers.brave.com", "pins": "crux"},
 
     // Wallet
-    { "name": "wallet.brave.com", "include_subdomains": true, "pins": "brave"},
-    { "name": "api.gate3.brave.com", "pins": "brave"},
-    { "name": "goerli-infura.brave.com", "pins": "brave"},
-    { "name": "sepolia-infura.brave.com", "pins": "brave"},
-    { "name": "mainnet-infura.brave.com", "pins": "brave"},
-    { "name": "mainnet-beta-solana.brave.com", "pins": "brave"},
-    { "name": "mainnet-polygon.brave.com", "pins": "brave"},
+    { "name": "wallet.brave.com", "include_subdomains": true, "pins": "crux"},
+    { "name": "api.gate3.brave.com", "pins": "crux"},
+    { "name": "goerli-infura.brave.com", "pins": "crux"},
+    { "name": "sepolia-infura.brave.com", "pins": "crux"},
+    { "name": "mainnet-infura.brave.com", "pins": "crux"},
+    { "name": "mainnet-beta-solana.brave.com", "pins": "crux"},
+    { "name": "mainnet-polygon.brave.com", "pins": "crux"},
 
     // Rewards
-    { "name": "api.rewards.brave.com", "pins": "brave"},
-    { "name": "api.rewards.bravesoftware.com", "pins": "brave"},
-    { "name": "api.rewards.brave.software", "pins": "brave"},
-    { "name": "grant.rewards.brave.com", "pins": "brave"},
-    { "name": "grant.rewards.bravesoftware.com", "pins": "brave"},
-    { "name": "grant.rewards.brave.software", "pins": "brave"},
-    { "name": "mywallet.ads.brave.com", "pins": "brave"},
-    { "name": "mywallet.ads.bravesoftware.com", "pins": "brave"},
-    { "name": "payment.rewards.brave.com", "pins": "brave"},
-    { "name": "payment.rewards.bravesoftware.com", "pins": "brave"},
-    { "name": "payment.rewards.brave.software", "pins": "brave"},
-    { "name": "rewards.brave.com", "pins": "brave"},
+    { "name": "api.rewards.brave.com", "pins": "crux"},
+    { "name": "api.rewards.bravesoftware.com", "pins": "crux"},
+    { "name": "api.rewards.brave.software", "pins": "crux"},
+    { "name": "grant.rewards.brave.com", "pins": "crux"},
+    { "name": "grant.rewards.bravesoftware.com", "pins": "crux"},
+    { "name": "grant.rewards.brave.software", "pins": "crux"},
+    { "name": "mywallet.ads.brave.com", "pins": "crux"},
+    { "name": "mywallet.ads.bravesoftware.com", "pins": "crux"},
+    { "name": "payment.rewards.brave.com", "pins": "crux"},
+    { "name": "payment.rewards.bravesoftware.com", "pins": "crux"},
+    { "name": "payment.rewards.brave.software", "pins": "crux"},
+    { "name": "rewards.brave.com", "pins": "crux"},
 
     // Ads
-    { "name": "anonymous.ads.brave.com", "pins": "brave"},
-    { "name": "anonymous.ads.bravesoftware.com", "pins": "brave"},
-    { "name": "geo.ads.brave.com", "pins": "brave"},
-    { "name": "geo.ads.bravesoftware.com", "pins": "brave"},
-    { "name": "ohttp.ads.brave.com", "pins": "brave"},
-    { "name": "ohttp.ads.bravesoftware.com", "pins": "brave"},
-    { "name": "search.anonymous.brave.com", "pins": "brave"},
-    { "name": "search.anonymous.bravesoftware.com", "pins": "brave"},
-    { "name": "static.ads.brave.com", "pins": "brave"},
-    { "name": "static.ads.bravesoftware.com", "pins": "brave"},
+    { "name": "anonymous.ads.brave.com", "pins": "crux"},
+    { "name": "anonymous.ads.bravesoftware.com", "pins": "crux"},
+    { "name": "geo.ads.brave.com", "pins": "crux"},
+    { "name": "geo.ads.bravesoftware.com", "pins": "crux"},
+    { "name": "ohttp.ads.brave.com", "pins": "crux"},
+    { "name": "ohttp.ads.bravesoftware.com", "pins": "crux"},
+    { "name": "search.anonymous.brave.com", "pins": "crux"},
+    { "name": "search.anonymous.bravesoftware.com", "pins": "crux"},
+    { "name": "static.ads.brave.com", "pins": "crux"},
+    { "name": "static.ads.bravesoftware.com", "pins": "crux"},
 
     // Search
-    { "name": "search.brave.com", "pins": "brave"},
-    { "name": "cdn.search.brave.com", "pins": "brave"},
-    { "name": "fg.search.brave.com", "pins": "brave"},
-    { "name": "imgs.search.brave.com", "pins": "brave"},
-    { "name": "tiles.search.brave.com", "pins": "brave"},
-    { "name": "collector.wdp.brave.com", "pins": "brave"},
-    { "name": "patterns.wdp.brave.com", "pins": "brave"},
-    { "name": "quorum.wdp.brave.com", "pins": "brave"},
-    { "name": "star.wdp.brave.com", "pins": "brave"},
+    { "name": "search.brave.com", "pins": "crux"},
+    { "name": "cdn.search.brave.com", "pins": "crux"},
+    { "name": "fg.search.brave.com", "pins": "crux"},
+    { "name": "imgs.search.brave.com", "pins": "crux"},
+    { "name": "tiles.search.brave.com", "pins": "crux"},
+    { "name": "collector.wdp.brave.com", "pins": "crux"},
+    { "name": "patterns.wdp.brave.com", "pins": "crux"},
+    { "name": "quorum.wdp.brave.com", "pins": "crux"},
+    { "name": "star.wdp.brave.com", "pins": "crux"},
 
     // Premium
-    { "name": "account.brave.com", "pins": "brave"},
-    { "name": "account.bravesoftware.com", "pins": "brave"},
-    { "name": "account.brave.software", "pins": "brave"},
+    { "name": "account.brave.com", "pins": "crux"},
+    { "name": "account.bravesoftware.com", "pins": "crux"},
+    { "name": "account.brave.software", "pins": "crux"},
 
     // Test page using a CA outside of the pinset (expected to be blocked)
-    { "name": "ssl-pinning.someblog.org", "pins" : "brave"}
- ]})brave_pins_json";
+    { "name": "ssl-pinning.someblog.org", "pins" : "crux"}
+ ]})crux_pins_json";
 
-constexpr std::string_view kBraveHstsJson = R"brave_hsts_json({
+constexpr std::string_view kCruxHstsJson = R"crux_hsts_json({
   "entries": [
     // Critical endpoints that should remain unpinned so that they
     // always work.
@@ -164,7 +164,7 @@ constexpr std::string_view kBraveHstsJson = R"brave_hsts_json({
       "policy": "custom"
     },
 
-    // Brave
+    // Crux
     {
       "name": "adblock-data.s3.brave.com",
       "mode": "force-https",
@@ -543,14 +543,14 @@ constexpr std::string_view kBraveHstsJson = R"brave_hsts_json({
       "mode": "force-https",
       "policy": "custom"
     }
- ]})brave_hsts_json";
+ ]})crux_hsts_json";
 
-constexpr std::string_view kBraveCerts = R"brave_certs(
+constexpr std::string_view kCruxCerts = R"crux_certs(
 # Last updated: Wed Nov 18 13:07:50 2026
 PinsListTimestamp
 1795007270
 
-# =====BEGIN BRAVE ROOTS ASC=====
+# =====BEGIN CRUX ROOTS ASC=====
 #From https://www.amazontrust.com/repository/
 AmazonRootCA1
 -----BEGIN CERTIFICATE-----
@@ -1254,8 +1254,8 @@ csOPNIXeJm1YsnJyxUGvKRWjOn+vC9k1SXilnnwhcIs9Pp9e5bckYAnB79VJXN/L
 8X8xt/9Qm2xmKKe/xzKA+oRvWKofeFGKU7hcnFbyUwlCu0d+JkgWxQu4x4drcQ==
 -----END CERTIFICATE-----
 
-# =====END BRAVE ROOTS ASC=====
-)brave_certs";
+# =====END CRUX ROOTS ASC=====
+)crux_certs";
 
 // Removing Google pins that ship with Chrome, but keeping the preloaded HSTS
 // entries.

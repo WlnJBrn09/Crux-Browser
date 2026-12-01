@@ -15,7 +15,7 @@ test('WebSourcesEvent shows chrome-untrusted:// favicon URL as-is', () => {
         sources={[
           {
             faviconUrl: {
-              url: 'chrome-untrusted://resources/brave-icons/globe.svg',
+              url: 'chrome-untrusted://resources/crux-icons/globe.svg',
             },
             url: { url: 'https://example.com' },
             title: 'Example Site',
@@ -28,7 +28,7 @@ test('WebSourcesEvent shows chrome-untrusted:// favicon URL as-is', () => {
   const img = screen.getByRole('img')
   expect(img).toHaveAttribute(
     'src',
-    'chrome-untrusted://resources/brave-icons/globe.svg',
+    'chrome-untrusted://resources/crux-icons/globe.svg',
   )
 })
 
@@ -63,7 +63,7 @@ test('WebSourcesEvent links https sources like citations', () => {
         sources={[
           {
             faviconUrl: {
-              url: 'chrome-untrusted://resources/brave-icons/globe.svg',
+              url: 'chrome-untrusted://resources/crux-icons/globe.svg',
             },
             url: { url: 'https://example.com/path?q=1' },
             title: 'Example Site',
@@ -89,14 +89,14 @@ test('WebSourcesEvent does not link non-https sources', () => {
         sources={[
           {
             faviconUrl: {
-              url: 'chrome-untrusted://resources/brave-icons/globe.svg',
+              url: 'chrome-untrusted://resources/crux-icons/globe.svg',
             },
             url: { url: 'http://example.com' },
             title: 'Insecure Site',
           },
           {
             faviconUrl: {
-              url: 'chrome-untrusted://resources/brave-icons/globe.svg',
+              url: 'chrome-untrusted://resources/crux-icons/globe.svg',
             },
             // eslint-disable-next-line no-script-url
             url: { url: 'javascript:alert(1)' },
@@ -119,14 +119,14 @@ test('Unhidden WebSourcesEvent has index citation number', () => {
         sources={[
           {
             faviconUrl: {
-              url: 'chrome-untrusted://resources/brave-icons/globe.svg',
+              url: 'chrome-untrusted://resources/crux-icons/globe.svg',
             },
             url: { url: 'https://example.com' },
             title: 'Example Site',
           },
           {
             faviconUrl: {
-              url: 'chrome-untrusted://resources/brave-icons/globe.svg',
+              url: 'chrome-untrusted://resources/crux-icons/globe.svg',
             },
             url: { url: 'https://example2.com' },
             title: 'Example Site 2',
@@ -145,7 +145,7 @@ test('Hidden WebSourcesEvent citation numbers continue after expand', () => {
       <WebSourcesEvent
         sources={[1, 2, 3, 4, 5, 6].map((source) => ({
           faviconUrl: {
-            url: 'chrome-untrusted://resources/brave-icons/globe.svg',
+            url: 'chrome-untrusted://resources/crux-icons/globe.svg',
           },
           url: { url: `https://example${source}.com` },
           title: `Example Site ${source}`,

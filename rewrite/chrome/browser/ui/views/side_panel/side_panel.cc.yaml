@@ -5,10 +5,10 @@
 
 substitutions:
   - description: |
-      Route ContentParentView::GetRoundedCorners() through Brave's corner helper.
+      Route ContentParentView::GetRoundedCorners() through Crux's corner helper.
 
       Passes the BrowserView; the helper reads the prefs and the side panel's
-      header state from it (and downcasts it to BraveBrowserView) to adjust the
+      header state from it (and downcasts it to CruxBrowserView) to adjust the
       bottom-corner radius based on sidebar visibility and panel alignment. The
       helper reads header_view_ directly (set before AddChildView in
       PopulateSidePanel), avoiding the timing issue where
@@ -18,7 +18,7 @@ substitutions:
       re_pattern: '(  gfx::RoundedCornersF GetRoundedCorners\(\) \{)'
       replace: |-
         \1
-            return brave::GetPanelContentsRoundedCorners(browser_view_);
+            return crux::GetPanelContentsRoundedCorners(browser_view_);
 
   - description: 'Reapply the border after a header view is added.'
     after_function_impl:

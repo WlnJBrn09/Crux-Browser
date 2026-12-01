@@ -4,9 +4,9 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave tracked preferences deps.
+  - description: Add the Crux tracked preferences deps.
     add_literal_to_list:
       target: tracked
       list_name: deps
-      literal: brave_services_preferences_tracked_deps
-      import: //brave/services/preferences/tracked/sources.gni
+      literal: crux_services_preferences_tracked_deps
+      import: //crux/services/preferences/tracked/sources.gni

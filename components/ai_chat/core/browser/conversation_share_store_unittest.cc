@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/conversation_share_store.h"
+#include "crux/components/ai_chat/core/browser/conversation_share_store.h"
 
 #include <memory>
 #include <optional>
@@ -17,10 +17,10 @@
 #include "base/test/task_environment.h"
 #include "base/test/test_future.h"
 #include "base/time/time.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/ai_chat/core/proto/store.pb.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/proto/store.pb.h"
 #include "components/os_crypt/async/browser/os_crypt_async.h"
 #include "components/os_crypt/async/browser/test_utils.h"
 #include "components/os_crypt/async/common/test_encryptor.h"
@@ -96,7 +96,7 @@ class ConversationShareStoreUnitTest : public testing::Test {
     std::optional<std::vector<uint8_t>> ciphertext =
         encryptor.EncryptString(proto.SerializeAsString());
     ASSERT_TRUE(ciphertext);
-    prefs_.SetString(prefs::kBraveAIChatConversationShares,
+    prefs_.SetString(prefs::kCruxAIChatConversationShares,
                      base::Base64Encode(*ciphertext));
   }
 
@@ -106,7 +106,7 @@ class ConversationShareStoreUnitTest : public testing::Test {
       os_crypt_async::Encryptor& encryptor) {
     store::ConversationSharesProto proto;
     std::optional<std::vector<uint8_t>> ciphertext = base::Base64Decode(
-        prefs_.GetString(prefs::kBraveAIChatConversationShares));
+        prefs_.GetString(prefs::kCruxAIChatConversationShares));
     if (!ciphertext) {
       return proto;
     }
@@ -276,7 +276,7 @@ TEST_F(ConversationShareStoreUnitTest, StoredRecordsAreNotReadableAsPlaintext) {
                    "My conversation", GURL(kShareUrl));
 
   const std::string stored =
-      prefs_.GetString(prefs::kBraveAIChatConversationShares);
+      prefs_.GetString(prefs::kCruxAIChatConversationShares);
   ASSERT_FALSE(stored.empty());
   std::optional<std::vector<uint8_t>> decoded = base::Base64Decode(stored);
   ASSERT_TRUE(decoded);
@@ -294,7 +294,7 @@ TEST_F(ConversationShareStoreUnitTest, DropsExpiredRecordsOnLoad) {
   store_->AddShare("share-2", "deletion-2", "conversation-share-2", "New",
                    GURL(kShareUrl));
   const std::string stored_with_both =
-      prefs_.GetString(prefs::kBraveAIChatConversationShares);
+      prefs_.GetString(prefs::kCruxAIChatConversationShares);
 
   // Destroy the store before advancing time: a live one purges on its own
   // timer, which would leave the load path with nothing to drop.
@@ -306,7 +306,7 @@ TEST_F(ConversationShareStoreUnitTest, DropsExpiredRecordsOnLoad) {
 
   // The server deletes shares after the expiry period, so the expired record is
   // dropped from disk on load, not merely filtered out of what is reported.
-  EXPECT_NE(prefs_.GetString(prefs::kBraveAIChatConversationShares),
+  EXPECT_NE(prefs_.GetString(prefs::kCruxAIChatConversationShares),
             stored_with_both);
   std::vector<mojom::ConversationSharePtr> shares = GetShares();
   ASSERT_EQ(shares.size(), 1u);
@@ -323,7 +323,7 @@ TEST_F(ConversationShareStoreUnitTest, DropsExpiredRecordsWhileRunning) {
   task_environment_.FastForwardBy(
       base::Days(features::kAIChatConversationShareExpiryDays.Get()));
   EXPECT_TRUE(GetShares().empty());
-  EXPECT_TRUE(prefs_.GetString(prefs::kBraveAIChatConversationShares).empty());
+  EXPECT_TRUE(prefs_.GetString(prefs::kCruxAIChatConversationShares).empty());
 }
 
 TEST_F(ConversationShareStoreUnitTest, NoPendingWorkWithNothingToExpire) {
@@ -359,13 +359,13 @@ TEST_F(ConversationShareStoreUnitTest, ExpiryPeriodIsConfigurable) {
 }
 
 TEST_F(ConversationShareStoreUnitTest, DiscardsUnreadableStoredData) {
-  prefs_.SetString(prefs::kBraveAIChatConversationShares, "not-valid-base64!");
+  prefs_.SetString(prefs::kCruxAIChatConversationShares, "not-valid-base64!");
 
   CreateStore();
 
   EXPECT_TRUE(GetShares().empty());
   // The unusable value is rewritten rather than left on disk.
-  EXPECT_TRUE(prefs_.GetString(prefs::kBraveAIChatConversationShares).empty());
+  EXPECT_TRUE(prefs_.GetString(prefs::kCruxAIChatConversationShares).empty());
 
   // A value which can never be read back must not stop shares being recorded
   // from now on.
@@ -382,7 +382,7 @@ TEST_F(ConversationShareStoreUnitTest, KeepsStoredDataWhenNoKeyIsAvailable) {
   store_->AddShare("share-1", "deletion-1", "conversation-share-1", "Shared",
                    GURL(kShareUrl));
   const std::string stored =
-      prefs_.GetString(prefs::kBraveAIChatConversationShares);
+      prefs_.GetString(prefs::kCruxAIChatConversationShares);
   ASSERT_FALSE(stored.empty());
 
   // A key can be unavailable for a session, e.g. a locked keyring, which says
@@ -391,12 +391,12 @@ TEST_F(ConversationShareStoreUnitTest, KeepsStoredDataWhenNoKeyIsAvailable) {
   store_ = std::make_unique<ConversationShareStore>(&prefs_, &os_crypt);
 
   EXPECT_TRUE(GetShares().empty());
-  EXPECT_EQ(prefs_.GetString(prefs::kBraveAIChatConversationShares), stored);
+  EXPECT_EQ(prefs_.GetString(prefs::kCruxAIChatConversationShares), stored);
 
   // Nor may a new share write over records which can't be read right now.
   store_->AddShare("share-2", "deletion-2", "conversation-share-2", "Shared",
                    GURL(kShareUrl));
-  EXPECT_EQ(prefs_.GetString(prefs::kBraveAIChatConversationShares), stored);
+  EXPECT_EQ(prefs_.GetString(prefs::kCruxAIChatConversationShares), stored);
 
   // They are readable again once the key is back.
   os_crypt.encryptor().set_decryption_available_for_testing(std::nullopt);

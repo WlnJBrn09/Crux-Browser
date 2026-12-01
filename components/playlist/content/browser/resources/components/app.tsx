@@ -13,8 +13,8 @@ import {
 } from 'components/playlist/content/browser/resources/reducers/states'
 
 // Components for playlist
-import { CloseCircleOIcon } from 'brave-ui/components/icons'
-import Table, { Cell, Row } from 'brave-ui/components/dataTables/table'
+import { CloseCircleOIcon } from 'crux-ui/components/icons'
+import Table, { Cell, Row } from 'crux-ui/components/dataTables/table'
 import PlaylistItem from './playlistItem'
 import PlaylistSelect from './playlistSelect'
 import VideoFrame from './videoFrame'
@@ -23,7 +23,7 @@ import VideoFrame from './videoFrame'
 import * as playlistActions from '../actions/playlist_action_creators'
 import { getPlaylistAPI } from '../api/api'
 
-import * as PlaylistMojo from 'gen/brave/components/playlist/core/common/mojom/playlist.mojom.m.js'
+import * as PlaylistMojo from 'gen/crux/components/playlist/core/common/mojom/playlist.mojom.m.js'
 import { getPlaylistActions } from '../api/getPlaylistActions'
 import postMessageToPlayer from '../api/playerApi'
 import { types } from '../constants/playlist_types'

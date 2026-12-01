@@ -4,16 +4,16 @@
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
 #include "base/compiler_specific.h"
-#include "brave/components/brave_shields/core/common/farbling_prng.h"
-#include "brave/third_party/blink/renderer/core/farbling/brave_session_cache.h"
+#include "crux/components/crux_shields/core/common/farbling_prng.h"
+#include "crux/third_party/blink/renderer/core/farbling/crux_session_cache.h"
 #include "third_party/blink/renderer/modules/mediastream/media_device_info.h"
 
 using blink::ExecutionContext;
 using blink::MediaDeviceInfoVector;
 
-namespace brave {
+namespace crux {
 
-using brave_shields::FarblingPRNG;
+using crux_shields::FarblingPRNG;
 
 void FarbleMediaDevices(ExecutionContext* context,
                         MediaDeviceInfoVector* media_devices) {
@@ -21,26 +21,26 @@ void FarbleMediaDevices(ExecutionContext* context,
   if (media_devices->size() <= 2) {
     return;
   }
-  if (GetBraveFarblingLevelFor(
-          context, ContentSettingsType::BRAVE_WEBCOMPAT_MEDIA_DEVICES,
-          BraveFarblingLevel::OFF) == BraveFarblingLevel::OFF) {
+  if (GetCruxFarblingLevelFor(
+          context, ContentSettingsType::CRUX_WEBCOMPAT_MEDIA_DEVICES,
+          CruxFarblingLevel::OFF) == CruxFarblingLevel::OFF) {
     return;
   }
   // Shuffle the list of devices pseudo-randomly, based on the
   // domain+session key, starting with the second device.
   FarblingPRNG prng =
-      BraveSessionCache::From(*context).MakePseudoRandomGenerator();
+      CruxSessionCache::From(*context).MakePseudoRandomGenerator();
   MediaDeviceInfoVector::iterator it_begin = media_devices->begin();
   UNSAFE_TODO(std::shuffle(++it_begin, media_devices->end(), prng));
 }
 
-}  // namespace brave
+}  // namespace crux
 
-#define BRAVE_MEDIA_DEVICES_DEVICES_ENUMERATED                        \
+#define CRUX_MEDIA_DEVICES_DEVICES_ENUMERATED                        \
   if (ExecutionContext* context =                                     \
           ExecutionContext::From(result_tracker->GetScriptState())) { \
-    brave::FarbleMediaDevices(context, &media_devices);               \
+    crux::FarbleMediaDevices(context, &media_devices);               \
   }
 
 #include <third_party/blink/renderer/modules/mediastream/media_devices.cc>
-#undef BRAVE_MEDIA_DEVICES_DEVICES_ENUMERATED
+#undef CRUX_MEDIA_DEVICES_DEVICES_ENUMERATED

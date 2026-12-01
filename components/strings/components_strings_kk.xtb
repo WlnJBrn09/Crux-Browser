@@ -259,7 +259,7 @@
 <translation id="1422930527989633628">Маңайдағы Bluetooth құрылғыларын анықтауды сұрай алады</translation>
 <translation id="142559998533702194">Жүктеп салынбады</translation>
 <translation id="1426410128494586442">Иә</translation>
-<translation id="1899961398372446111">Brave браузері құпия ақпаратты көрсеткелі жатыр.</translation>
+<translation id="1899961398372446111">Crux браузері құпия ақпаратты көрсеткелі жатыр.</translation>
 <translation id="1428146450423315676">7-жинастырушы</translation>
 <translation id="142858679511221695">Бұлт пайдаланушысы</translation>
 <translation id="1429080515485835353">Өздігінен жабысатын үлдір</translation>
@@ -367,7 +367,7 @@
 <translation id="1611854593425834707">Трансляциялауға арналған құрылғылар тізімін жабу</translation>
 <translation id="1615178538289490617"><ph name="PORT_NAME"/> портына кіру рұқсатын қайтару</translation>
 <translation id="1615402009686901181">Құпия контент көрініп тұрғанда, әкімші саясаты экранды түсіру функциясын өшіреді.</translation>
-<translation id="5716510827141729993">Brave Search-тен осы бет жайында сұрау</translation>
+<translation id="3898332460588192060">Crux Search-тен осы бет жайында сұрау</translation>
 <translation id="1619007254056372606">Құрылғыдағы сайт деректерін реттеу</translation>
 <translation id="1619648179761984213"><ph name="USER_DISPLAY_NAME"/> қойындыны өшірді.</translation>
 <translation id="1620510694547887537">Камера</translation>
@@ -483,7 +483,7 @@
 <translation id="180757923930449935">(64 биттік эмуляция)</translation>
 <translation id="180991881384371158">CVC коды картаңыздың артқы жағында. Бұл – қолтаңба ұясының жоғарғы оң жағындағы соңғы 3 цифр.</translation>
 <translation id="1810391395243432441">Құпия сөздерді экран құлпы арқылы қорғау</translation>
-<translation id="7568195494933907255">Карта сақталса, жылдам төлеуге болады. Карта мәліметтері құрылғыдағы Brave-ға сақталады.</translation>
+<translation id="7568195494933907255">Карта сақталса, жылдам төлеуге болады. Карта мәліметтері құрылғыдағы Crux-ға сақталады.</translation>
 <translation id="1812527064848182527">альбомдық</translation>
 <translation id="18139523105317219">EDI тарабының атауы</translation>
 <translation id="1816436748874040213">Ортақ қойындыларды айналдыру мен масштабтауды сұрай алады</translation>
@@ -576,7 +576,7 @@
 <translation id="1978555033938440688">Микробағдарлама нұсқасы</translation>
 <translation id="1979156660928743046">Meдиа туралы ақпарат</translation>
 <translation id="1980625250417123895">Менімен бірге талқыла</translation>
-<translation id="8152900367508796729">Іздеу сұрауларыңыз, ең қолайлы сәйкестіктер және олардың бет контенттері Brave-ға жіберіледі. Оларды тексерушілер осы функцияны жақсарту үшін пайдаланбайды. Ұйымыңыз бұл параметрлерді кез келген уақытта өзгерте алады.</translation>
+<translation id="8152900367508796729">Іздеу сұрауларыңыз, ең қолайлы сәйкестіктер және олардың бет контенттері Crux-ға жіберіледі. Оларды тексерушілер осы функцияны жақсарту үшін пайдаланбайды. Ұйымыңыз бұл параметрлерді кез келген уақытта өзгерте алады.</translation>
 <translation id="1988881251331415125">Дұрыс жазылған болса, <ph name="BEGIN_LINK"/>Connectivity Diagnostics құралын іске қосып көріңіз<ph name="END_LINK"/>.</translation>
 <translation id="1991370806334788445">Үшінші тарап cookie файлдарына рұқсат беріп көріңіз. Бұл жағдайда қорғаныс дәрежесі төмен болады, бірақ сайт функцияларының ойдағыдай істеу ықтималдығы артады.</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -903,7 +903,7 @@
 <translation id="251033673027346551"><ph name="BEGIN_LINK"/>Деректер мен құпиялық параметрлерін<ph name="END_LINK"/> реттеу үшін Google Wallet-ке кіріңіз.</translation>
 <translation id="2512101340618156538">Рұқсат етілмеген (әдепкі)</translation>
 <translation id="4242019586733557890">Crux-ды әдепкі браузер түймесі етіп орнату: Crux-ды iOS параметрлерінде жүйенің әдепкі браузері етіп орнату үшін Enter пернесін басыңыз.</translation>
-<translation id="4720335700993112610"><ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> мекенжайында Brave аккаунтымен <ph name="BEGIN_LINK_GAA"/>Gemini қолданбаларын пайдалану тарихындағы<ph name="END_LINK_GAA"/> автоматты түрде шолу сияқты браузерді қолдану тарихының басқа да түрлері болуы мүмкін.</translation>
+<translation id="4720335700993112610"><ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> мекенжайында Crux аккаунтымен <ph name="BEGIN_LINK_GAA"/>Gemini қолданбаларын пайдалану тарихындағы<ph name="END_LINK_GAA"/> автоматты түрде шолу сияқты браузерді қолдану тарихының басқа да түрлері болуы мүмкін.</translation>
 <translation id="2515629240566999685">Аймағыңыздағы сигналды тексеру</translation>
 <translation id="2518584823165598232">Бұл карта қолжетімді емес. Карта провайдеріне хабарласыңыз.</translation>
 <translation id="2521385132275182522">Төменгі оң жағын қапсыру</translation>
@@ -971,7 +971,7 @@
 <translation id="2625385379895617796">Сағатыңыз алда</translation>
 <translation id="262745152991669301">USB құрылғыларына қосылуға рұқсат сұрайды</translation>
 <translation id="2627847595568876492">PDF-тен мәтін алынып жатыр...</translation>
-<translation id="6484547507342500969">Бұл сервер өзінің <ph name="DOMAIN"/> екенін дәлелдей алмады, себебі ол интернет трафигін шифрлау үшін Brave сенімді деп санамайтын қауіпсіздік сертификатын немесе жүйе конфигурациясын пайдаланып жатыр. Мұның себебі конфигурацияның қате болуынан не шабуылдаушының қосылымға тосқауыл жасауынан болуы мүмкін.</translation>
+<translation id="6484547507342500969">Бұл сервер өзінің <ph name="DOMAIN"/> екенін дәлелдей алмады, себебі ол интернет трафигін шифрлау үшін Crux сенімді деп санамайтын қауіпсіздік сертификатын немесе жүйе конфигурациясын пайдаланып жатыр. Мұның себебі конфигурацияның қате болуынан не шабуылдаушының қосылымға тосқауыл жасауынан болуы мүмкін.</translation>
 <translation id="2628224721443278970">Microsoft OneDrive аккаунтына кіру</translation>
 <translation id="2631059741268498165">Әкімшіңіз бұл құрылғыны өшірулі күйінде тапты. Ол қайта қосылды және пайдалануға дайын.</translation>
 <translation id="2634124572758952069"><ph name="HOST_NAME"/> серверінің IP мекенжайын табу мүмкін емес.</translation>
@@ -1177,7 +1177,7 @@
 <translation id="3030331669969285614">Бұл жалаушалар негізгі өзгеріске жол бермейді немесе оны қайтарады. Олар тек шектеулі уақыт қолжетімді болады.</translation>
 <translation id="1164711204843767765">Үй мекенжайы сәйкес іздеу нәтижелері және Crux Maps-тегі бағыттар сияқты Crux қызметтерінде көп тапсырма орындауға мүмкіндік береді. Мекенжайды <ph name="BEGIN_LINK"/>Crux аккаунтында (<ph name="ACCOUNT"/>)<ph name="END_LINK"/> өзгертуге немесе жоюға болады.</translation>
 <translation id="3033777742142108756">Қозғалыс және жарық датчиктерін пайдалануға әзірше рұқсат берілген</translation>
-<translation id="853276203654056047">Crux-дағы Brave Search</translation>
+<translation id="232214647395863915">Crux-дағы Crux Search</translation>
 <translation id="3034526003882782781">Айналдыру мен масштабтауға рұқсат берілді</translation>
 <translation id="3037177537145227281">Баға бақылануда</translation>
 <translation id="3037605927509011580">Қап!</translation>
@@ -1307,7 +1307,7 @@
 <translation id="323585066388831737">Ашық қызыл</translation>
 <translation id="3235902901585019063">Жергілікті файлдар мына күні жойылады: <ph name="DATE_TIME"/>. Маңызды жеке немесе жұмыс деректерін басқа жерге сақтап алыңыз.</translation>
 <translation id="3236212803136366317">Карта бонустары</translation>
-<translation id="3237427677128462778">Brave Wallet-ке сақталмады.</translation>
+<translation id="3237427677128462778">Crux Wallet-ке сақталмады.</translation>
 <translation id="3240683217920639535"><ph name="MANAGE_CHROME_THEMES_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Браузер көрінісін реттеу үшін Tab, сосын Enter пернесін басыңыз.</translation>
 <translation id="3243131902823383230"><ph name="MANUFACTURER"/> ноутбугы</translation>
 <translation id="3243650379537999343">Сурет салу</translation>
@@ -1428,7 +1428,7 @@
 <translation id="3461824795358126837">Ерекшелеу құралы</translation>
 <translation id="3462200631372590220">Кеңейтілген мәліметті жасыру</translation>
 <translation id="4022994569606205921"><ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Crux-дан осы бет туралы сұрау үшін Enter пернесін басыңыз</translation>
-<translation id="3465972433695735758">Бұл PDF қолжетімді емес. Brave AI көмегімен мәтін шығарып алынды.</translation>
+<translation id="3465972433695735758">Бұл PDF қолжетімді емес. Crux AI көмегімен мәтін шығарып алынды.</translation>
 <translation id="3468054117417088249"><ph name="TAB_SWITCH_SUFFIX"/> қазір ашық, ашық қойындыға ауысу үшін Tab, одан кейін Enter пернесін басыңыз.</translation>
 <translation id="3472469028191701821">Жаңа қойындыда ашылады.</translation>
 <translation id="1580571216315407285">"Crux-дағы қаріптерді реттеу" түймесі, Crux браузеріндегі қаріп өлшемдері мен түрлерін реттеу үшін белсендіріңіз</translation>
@@ -1598,7 +1598,7 @@
 <translation id="3519972404343956940">Crux браузері құпия сөздерді автоматты түрде толтыру үшін енді саусақ ізін сұрамайды.</translation>
 <translation id="3729811201279509483">Қойындыларды қолмен қосу</translation>
 <translation id="3732370487905329239">Болжалды жеткізу күні</translation>
-<translation id="8656776619448807468">Brave браузері <ph name="APP_NAME"/> сайтында құпия ақпаратыңызды толтырғалы жатыр.</translation>
+<translation id="8656776619448807468">Crux браузері <ph name="APP_NAME"/> сайтында құпия ақпаратыңызды толтырғалы жатыр.</translation>
 <translation id="3738166223076830879">Браузеріңізді әкімші басқарады.</translation>
 <translation id="3739842843727261045">"Ұнайды" белгішесін бассаңыз, бұл нәтижелер сізге ұнағанын білдіресіз</translation>
 <translation id="3740447166056383374">Көшіру алдында қарап шығу қажет</translation>
@@ -1784,7 +1784,7 @@
 <translation id="4059523390906550209">Құпия деректерді қорғау туралы толық ақпарат</translation>
 <translation id="4060883793524802469">Кестелерден өшіру</translation>
 <translation id="4061573458783426621">Сканерленген құжатты OneDrive-қа сақтау мүмкін емес</translation>
-<translation id="7022955130848497285">Параметрлерді өзгертпей тұрып, Brave жеке басыңызды растағысы келеді.</translation>
+<translation id="7022955130848497285">Параметрлерді өзгертпей тұрып, Crux жеке басыңызды растағысы келеді.</translation>
 <translation id="4067774859633143413">Толық экран режимінен шығу және жүктеп салынғандарды көру үшін |<ph name="ACCELERATOR"/>| пернесін басып тұрыңыз</translation>
 <translation id="4067947977115446013">Жарамды мекенжайды енгізу</translation>
 <translation id="4072486802667267160">Төлем жасау кезінде қате кетті. Әрекетті қайталаңыз.</translation>
@@ -2056,7 +2056,7 @@
 <translation id="4506599922270137252">Жүйе әкімшісіне хабарласу</translation>
 <translation id="4506763601327080673">Құрылым нобайын жаса</translation>
 <translation id="450710068430902550">Әкімшімен бөлісу</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Бұл бетті Brave Translate арқылы аудару үшін Tab, одан кейін Enter пернесін басыңыз.</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Бұл бетті Crux Translate арқылы аудару үшін Tab, одан кейін Enter пернесін басыңыз.</translation>
 <translation id="4510703642214459906">Өтетін жері</translation>
 <translation id="8858345265077415689">Crux браузеріндегі және Crux аккаунтындағы (<ph name="ACCOUNT_EMAIL"/>) карталар мен мекенжайлар. Оларды <ph name="BEGIN_LINK"/>Параметрлер<ph name="END_LINK"/> ішінде басқаруыңызға болады.</translation>
 <translation id="451601984112574365">Жасыл 3</translation>
@@ -2270,7 +2270,7 @@
 <translation id="4881808915112408168">24 x 31,5 дюйм</translation>
 <translation id="4882314601499260499">Ешбір пайдаланушы саясаты қолданылмаған. Пайдаланушы саясаттарын қосу үшін ұйымыңыз <ph name="LINK_BEGIN"/>доменіңізді растауы<ph name="LINK_END"/> қажет.</translation>
 <translation id="4885256590493466218">Тапсырысты рәсімдегенде, <ph name="CARD_DETAIL"/> картасымен төлеңіз.</translation>
-<translation id="4300808005160908299">Параметрлерді өзгертпей тұрып, Brave браузері жеке басыңызды растағысы келеді.</translation>
+<translation id="4300808005160908299">Параметрлерді өзгертпей тұрып, Crux браузері жеке басыңызды растағысы келеді.</translation>
 <translation id="4887406273302438710">Windows Hello технологиясымен құпия сөздерді қорғау</translation>
 <translation id="4887435305021446590">Gmail-ді ашу</translation>
 <translation id="4887785555357166111">Бейнекадрды сақтау</translation>
@@ -2339,7 +2339,7 @@
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>, сайтта іздеу және әдепкі іздеу жүйесін басқару үшін Tab, содан кейін Enter пернесін басыңыз.</translation>
 <translation id="4996709766489151157">Байланыс ақпараты толтырылды</translation>
 <translation id="4998950033665438990">Жалғыз бет</translation>
-<translation id="2033688757301422080">Brave Search AI режимі</translation>
+<translation id="2438159095029543373">Crux Search AI режимі</translation>
 <translation id="5001338033791319371">Толық экраннан шығу және жүктеп алынғанды көру үшін жоғарыдан сүйреп, "Артқа" түймесін түртіңіз.</translation>
 <translation id="5001526427543320409">Үшінші тарап cookie файлдары</translation>
 <translation id="5007344584818503324">Ортақ қойындылар топтарындағы әрекет</translation>
@@ -2400,7 +2400,7 @@
 <translation id="5089810972385038852">Штат</translation>
 <translation id="5093232627742069661">Z тәрізді бүктеу</translation>
 <translation id="5093417502834168387">Аккаунтқа кіру кезінде қиындық туындады ма? Басқа жолмен кіріп көріңіз.</translation>
-<translation id="4906192414477726331">Бұл сервер өзінің <ph name="DOMAIN"/> екенін дәлелдей алмады; оның қауіпсіздік сертификатына Brave сенім артпайды. Бұған қате конфигурация немесе қаскүнемнің байланысты тоқтатуы себеп болуы мүмкін.</translation>
+<translation id="4906192414477726331">Бұл сервер өзінің <ph name="DOMAIN"/> екенін дәлелдей алмады; оның қауіпсіздік сертификатына Crux сенім артпайды. Бұған қате конфигурация немесе қаскүнемнің байланысты тоқтатуы себеп болуы мүмкін.</translation>
 <translation id="5096066272198024688">Ақпаратыңыз сақталып жатыр...</translation>
 <translation id="5097099694988056070">CPU/RAM пайдалануы сияқты құрылғы статистикасы</translation>
 <translation id="5097468150760963273">27 x 39 дюйм</translation>
@@ -2418,7 +2418,7 @@
 <translation id="5115232566827194440">Шектелген басқарылатын қонақ сеансын қайта анықтау</translation>
 <translation id="5115563688576182185">(64 биттік)</translation>
 <translation id="5116015291385561204">Құпия ақпаратты автоматты түрде толтыру үшін жеке басыңызды растаңыз</translation>
-<translation id="2995025030822668865">Бүйірлік панельдегі Brave Search</translation>
+<translation id="6694370391229642074">Бүйірлік панельдегі Crux Search</translation>
 <translation id="5122786942953798871">Хатқалта (мақта)</translation>
 <translation id="5123063207673082822">Демалыс күндері</translation>
 <translation id="5124797626438336458">Бөліп төлеу қатесінің экраны жартылай ашылды.</translation>
@@ -2718,7 +2718,7 @@
 <translation id="5610142619324316209">Байланысты тексеру</translation>
 <translation id="5610807607761827392">Карталарды және мекенжайларды <ph name="BEGIN_LINK"/>Параметрлер<ph name="END_LINK"/> бөлімінде реттей аласыз.</translation>
 <translation id="5611398002774823980">Аккаунтта сақтау</translation>
-<translation id="2012723355262040739">Осы бетті Brave Translate арқылы аударыңыз.</translation>
+<translation id="970639264920395051">Осы бетті Crux Translate арқылы аударыңыз.</translation>
 <translation id="5612720917913232150"><ph name="URL"/> компьютеріңіздің орналасқан жер деректерін пайдаланғысы келеді</translation>
 <translation id="5613117810542399920">Аннотация қайта жасалды.</translation>
 <translation id="5613958591683399697"><ph name="ENGINE_NAME"/> жүйесінен сұрау</translation>
@@ -2876,7 +2876,7 @@
 <translation id="6041757544816602030">Басқа құрылғылардағы тарихты алу үшін жеке басыңызды растаңыз және тарих пен қойындыларды синхрондаңыз. Синхрондауды кез келген уақытта параметрлерде тоқтатуға болады. Crux жүйесі Search пен басқа қызметтерді тарихыңызға негіздеп жекелендіре алады.</translation>
 <translation id="5895138241574237353">Қайта іске қосу</translation>
 <translation id="5895187275912066135">Шығарылған күні</translation>
-<translation id="3476147989326158506">Brave құпия ақпаратты көрсеткелі жатыр.</translation>
+<translation id="3476147989326158506">Crux құпия ақпаратты көрсеткелі жатыр.</translation>
 <translation id="5898767305816764989">"Ұнайды" түймесі. Сізге "<ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/>" ұнағаны туралы пікір жіберу үшін Enter пернесін басыңыз.</translation>
 <translation id="5901630391730855834">Сары</translation>
 <translation id="5902204772823742902">Жүргізуші куәлігін Google Wallet-ке қауіпсіз түрде қосу</translation>
@@ -3012,8 +3012,8 @@
 <translation id="6107864469867367783"><ph name="USER_DISPLAY_NAME"/> топ атауын өзгертті.</translation>
 <translation id="6107924765192360631">Жазуға қатысты ұсыныстар алу үшін бірнеше сөзден немесе бірінші нобайдан бастаңыз.</translation>
 <translation id="6108580855199168381">Сертификат мәліметтері</translation>
-<translation id="5539282829066374332">Brave-дегі іздеу жүйеңіз</translation>
-<translation id="1715537866439612181">Іздеу сұрауларыңыз, ең қолайлы сәйкестіктер және олардың бет контенттері Brave-ға жіберіліп, оларды тексерушілер осы функцияны жақсарту үшін көруі мүмкін.</translation>
+<translation id="5539282829066374332">Crux-дегі іздеу жүйеңіз</translation>
+<translation id="1715537866439612181">Іздеу сұрауларыңыз, ең қолайлы сәйкестіктер және олардың бет контенттері Crux-ға жіберіліп, оларды тексерушілер осы функцияны жақсарту үшін көруі мүмкін.</translation>
 <translation id="6111759749003439722">Осы құрылғыдағы басқа қолданбалар мен қызметтерді пайдалануға рұқсат сұрай алады.</translation>
 <translation id="6116338172782435947">Буферге көшірілетін мәтіндер мен кескіндерді көру</translation>
 <translation id="2868380139519744269">Аккаунтыңыздағы деректерді басқару түймесі. Crux аккаунтында сақталатын Crux ақпаратын басқару үшін іске қосыңыз.</translation>
@@ -3049,7 +3049,7 @@
 <translation id="6165508094623778733">Толық ақпарат</translation>
 <translation id="6167577165590485365">Саясатты алуға жасалған соңғы әрекет:</translation>
 <translation id="6171968084616623939">"<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>" жарамды мән емес.</translation>
-<translation id="1057223975912338979">Brave төлем туралы ақпаратыңызды толтыру үшін сіз екеніңізді растағысы келеді.</translation>
+<translation id="1057223975912338979">Crux төлем туралы ақпаратыңызды толтыру үшін сіз екеніңізді растағысы келеді.</translation>
 <translation id="6175423614837252320">Фотосурет Google Drive-қа сақталды</translation>
 <translation id="6176387967264100435">Бұл баға жоғары.</translation>
 <translation id="6177128806592000436">Бұл сайтпен байланысыңыз қауіпсіз емес</translation>
@@ -3073,7 +3073,7 @@
 <translation id="5409983246084597965">Мекенжайды Crux жүйесінен алып тастау керек пе?</translation>
 <translation id="622039917539443112">Параллель бүктеу</translation>
 <translation id="6221286101741304627">Толық экран режимінен шығу үшін |<ph name="ACCELERATOR"/>| пернесін басыңыз</translation>
-<translation id="5286511760116495417">Бұл картаны Brave аккаунтыңызға сақтағыңыз келе ме?</translation>
+<translation id="5286511760116495417">Бұл картаны Crux аккаунтыңызға сақтағыңыз келе ме?</translation>
 <translation id="6222527803348563979">Кеңсе заттары</translation>
 <translation id="62231116988543150">Веб-қолданбаларды орнату мүмкіндігі</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Crux параметрлерінен арнайы мүмкіндіктер құралдарын жекелендіру үшін Tab, сосын Enter пернесін басыңыз.</translation>
@@ -3286,7 +3286,7 @@
 <translation id="4826217201892043009">"Төлеу әдістерін басқару" түймесі, Crux параметрлерінде төлемдеріңіз және несиелік картаңыз туралы ақпаратты басқару үшін белсендіріңіз</translation>
 <translation id="6569060085658103619">Кеңейтім бетін көрудесіз</translation>
 <translation id="6573200754375280815">Оң жағын екі рет тесу</translation>
-<translation id="2679746641101586196">Brave <ph name="APP_NAME"/> сайтында құпия ақпаратыңызды толтырғалы жатыр.</translation>
+<translation id="2679746641101586196">Crux <ph name="APP_NAME"/> сайтында құпия ақпаратыңызды толтырғалы жатыр.</translation>
 <translation id="6578434528542148658">Кеңейтім идентификаторы жарамсыз.</translation>
 <translation id="6048680885549064377">Сіз кіргіңіз келген сайттағы шабуылдаушылар құпия сөздер, фотосуреттер, хабарлар немесе несиелік карта нөмірлері сияқты нәрселерді ұрлайтын не жоятын зиянды бағдарламалық құралды орнатуы мүмкін. Crux міндетті түрде қауіпсіздікке оралуды ұсынады. <ph name="BEGIN_LEARN_MORE_LINK"/>Бұл ескерту туралы толық ақпарат<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="6583309742916093092">Google Wallet-ке сақталған</translation>
@@ -3336,7 +3336,7 @@
 <translation id="6670729408462528018">Галерея</translation>
 <translation id="6675846980676550611">AR-ға рұқсат берілмеген.</translation>
 <translation id="6677738644213083042">Осы қойындыға ауысу</translation>
-<translation id="7691784300114873847">Brave браузері <ph name="APP_NAME"/> қолданбасындағы құпия сөзіңізді толтырғалы жатыр.</translation>
+<translation id="7691784300114873847">Crux браузері <ph name="APP_NAME"/> қолданбасындағы құпия сөзіңізді толтырғалы жатыр.</translation>
 <translation id="668132230070712111">Бейне Google Drive-қа сақталды</translation>
 <translation id="6681790815630918386">CVC сақталды</translation>
 <translation id="6687230248707087982">Хатқалта (қарапайым)</translation>
@@ -3862,7 +3862,7 @@
 <translation id="7561202748196702434">оқшау режимде шолу</translation>
 <translation id="7561784249784255101">Цифрлық әмбебап диск</translation>
 <translation id="7567204685887185387">Бұл сервер өзінің <ph name="DOMAIN"/> екенін дәлелдей алмады; оның қауіпсіздік сертификаты алаяқтық жолмен шығарылған болуы мүмкін. Бұл дұрыс конфигурацияланбағаннан немесе зиянды бағдарламаның байланысқа кедергі келтіргенінен болуы мүмкін.</translation>
-<translation id="8661288256654172117">Brave <ph name="APP_NAME"/> қолданбасында құпия сөзіңізді толтырғысы келеді.</translation>
+<translation id="8661288256654172117">Crux <ph name="APP_NAME"/> қолданбасында құпия сөзіңізді толтырғысы келеді.</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{Жоқ}=1{Бұл құрылғыда 1 қойынды}other{Бұл құрылғыда # қойынды}}</translation>
 <translation id="7569983096843329377">Қара</translation>
 <translation id="7570524564113479209">Жеке куәлікті Google Wallet-те жаңартыңыз</translation>
@@ -3878,7 +3878,7 @@
 <translation id="7584287158780898016">Бағаны бақылау туралы хабарландыруларды қосу</translation>
 <translation id="7586676035079382730">Хабарландыруларға рұқсат берілмеді.</translation>
 <translation id="7588707273764747927">Аудару</translation>
-<translation id="8492508688553753267">Brave аккаунтыңызда <ph name="BEGIN_LINK_GAA"/>Gemini қолданбаларын пайдалану тарихы<ph name="END_LINK_GAA"/> болуы мүмкін</translation>
+<translation id="8492508688553753267">Crux аккаунтыңызда <ph name="BEGIN_LINK_GAA"/>Gemini қолданбаларын пайдалану тарихы<ph name="END_LINK_GAA"/> болуы мүмкін</translation>
 <translation id="7591288787774558753">Құпия контент бөлісілсін бе?</translation>
 <translation id="7591636454931265313"><ph name="EMBEDDED_URL"/> сайты <ph name="TOP_LEVEL_URL"/> сайтында cookie файлдарын және сайт деректерін пайдаланға рұқсат сұрайды.</translation>
 <translation id="7592362899630581445">Сервер сертификаты атау шектеулерін бұзады.</translation>
@@ -4168,7 +4168,7 @@
 <translation id="880462013002041973">Жаңа Crux парағын жылдам жасау</translation>
 <translation id="8075898834294118863">Сайт параметрлерін басқару</translation>
 <translation id="8076492880354921740">Қойындылар</translation>
-<translation id="546884209099464360"><ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> мекенжайында Brave аккаунтымен <ph name="BEGIN_LINK_GAA"/>Gemini қолданбаларын пайдалану тарихы<ph name="END_LINK_GAA"/> сияқты браузерді қолдану тарихының басқа да түрлері болуы мүмкін.</translation>
+<translation id="546884209099464360"><ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> мекенжайында Crux аккаунтымен <ph name="BEGIN_LINK_GAA"/>Gemini қолданбаларын пайдалану тарихы<ph name="END_LINK_GAA"/> сияқты браузерді қолдану тарихының басқа да түрлері болуы мүмкін.</translation>
 <translation id="8077465698530018904">Таңдалған аймақты өшіру</translation>
 <translation id="8077669823243888800">Chinese #8 хатқалтасы</translation>
 <translation id="8078006011486731853">{0,plural, =1{Құпия файлды жүктеп салу керек пе?}other{Құпия файлдарды жүктеп салу керек пе?}}</translation>
@@ -4237,7 +4237,7 @@
 <translation id="8199437620497683918">Оптикалық диск (жылтыр)</translation>
 <translation id="8202097416529803614">Тапсырыстың жиынтық мәліметтері</translation>
 <translation id="8202370299023114387">Қайшылық</translation>
-<translation id="912225951896594871">Brave Search панелі</translation>
+<translation id="5927072140642075206">Crux Search панелі</translation>
 <translation id="8208363704094329105">300 x 400 мм</translation>
 <translation id="8208629719488976364">Сіз басып шығаратын беттердің мазмұны және принтеріңіз туралы ақпарат Google Cloud қызметіне немесе үшінші тараптарға талдау үшін жіберіледі. Мысалы, ол құпия деректерді немесе зиянды бағдарламаны анықтау үшін сканерленуі, компания саясаттарына сәйкес сақталуы және әкімшіге көрінуі мүмкін.</translation>
 <translation id="8210490490377416373">Саясат атын таңдау</translation>
@@ -4347,7 +4347,7 @@
 <translation id="8371841335382565017">Трансляциялауға арналған құрылғылар тізімін көрсету</translation>
 <translation id="8371889962595521444">Арнаулы түбірлік сертификаттар</translation>
 <translation id="8374636051559112948">Әртүрлі</translation>
-<translation id="2790916299775928255">Brave Search бүйірлік панелі</translation>
+<translation id="3330264575743871593">Crux Search бүйірлік панелі</translation>
 <translation id="8377507422902936905">Тапсырыстар</translation>
 <translation id="837840316697671463">Файлды құрылғыдан таба алмасаңыз, оны <ph name="CLOUD_PROVIDER"/> қызметінен іздеңіз.</translation>
 <translation id="8378714024927312812">Ұйым басқарады</translation>
@@ -4396,7 +4396,7 @@
 <translation id="8449155699563577224">17 x 24 дюйм</translation>
 <translation id="8449836157089738489">Барлығын жаңа қойындылар тобында ашу</translation>
 <translation id="8451518040456311377">Жеке куәліктерді сақтау және толтыру</translation>
-<translation id="1785963607001474601">Әкімші профиль мен браузерге қашықтан өзгеріс енгізе алады, есеп беру арқылы браузер туралы ақпаратты талдай алады және басқа қажетті тапсырмаларды орындай алады. Бұл құрылғыдағы әрекеттерді Brave браузерінен тыс та басқаруға болады.  <ph name="BEGIN_LINK"/>Толық ақпарат<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">Әкімші профиль мен браузерге қашықтан өзгеріс енгізе алады, есеп беру арқылы браузер туралы ақпаратты талдай алады және басқа қажетті тапсырмаларды орындай алады. Бұл құрылғыдағы әрекеттерді Crux браузерінен тыс та басқаруға болады.  <ph name="BEGIN_LINK"/>Толық ақпарат<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">Төменгі парақша жабылды.</translation>
 <translation id="8456775115498700722">Енді <ph name="CARD_ISSUER_NAME"/> карталарын автоматты түрде толтыра аласыз, себебі <ph name="CARD_ISSUER_NAME"/> аккаунтыңыз Google Pay-мен байланыстырылған.</translation>
 <translation id="8457125768502047971">Белгісіз</translation>
@@ -4564,7 +4564,7 @@
 <translation id="8776789089819232268">Барлық тапсырысыңыз</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">Дұрысталған автотолтыру функциясына сұрау жіберген кезде, пайдалану туралы дерек, сұраулар және бет мәліметтері автотолтыру функциясын жақсарту үшін Crux-ға жіберіледі.</translation>
-<translation id="514805123051954646">"Бетті аудару" түймесі, осы бетті Brave Translate арқылы аудару үшін белсендіріңіз</translation>
+<translation id="7291863172924635051">"Бетті аудару" түймесі, осы бетті Crux Translate арқылы аудару үшін белсендіріңіз</translation>
 <translation id="8790007591277257123">&amp;Жоюды қайталау</translation>
 <translation id="8790668801880409584">Саяхат туралы ақпаратты сақтау және толтыру</translation>
 <translation id="8792272652220298572">Пластик (жылтыр)</translation>
@@ -4728,7 +4728,7 @@
 <translation id="9073799351042754113">Бұл сайт үшін қауіпсіздік хабарландыруларын өшіріп қойғансыз.</translation>
 <translation id="907426083053157749"><ph name="MANUFACTURER"/> телефоны</translation>
 <translation id="9075717835386447447">Қоңырқай 1</translation>
-<translation id="8582968438435503394">Ұсыныстарды қалыптастыру және бұл функцияны жақсарту үшін беттің URL мекенжайы мен контенті Brave-ға жіберіледі. Шешіміңізді кез келген уақытта өзгерте аласыз. <ph name="LEARN_MORE"/>.</translation>
+<translation id="8582968438435503394">Ұсыныстарды қалыптастыру және бұл функцияны жақсарту үшін беттің URL мекенжайы мен контенті Crux-ға жіберіледі. Шешіміңізді кез келген уақытта өзгерте аласыз. <ph name="LEARN_MORE"/>.</translation>
 <translation id="9078964945751709336">Қосымша ақпарат қажет</translation>
 <translation id="9080712759204168376">Тапсырыстың жиынтық мәліметтері</translation>
 <translation id="908365381820697818">Енді Gmail-дегі және басқа жерлердегі ақпаратты тауып, толтыра аласыз</translation>
@@ -4787,7 +4787,7 @@
 <translation id="9173995187295789444">Bluetooth құрылғыларын іздеуде...</translation>
 <translation id="917450738466192189">Сервер сертификаты жарамсыз.</translation>
 <translation id="9174917557437862841">Қойынды ауыстыру түймесі: осы қойындыға ауысу үшін Enter пернесін басыңыз.</translation>
-<translation id="9177283544810807743">Бұл PDF қолжетімді емес. Brave AI көмегімен мәтін шығарып алынып жатыр.</translation>
+<translation id="9177283544810807743">Бұл PDF қолжетімді емес. Crux AI көмегімен мәтін шығарып алынып жатыр.</translation>
 <translation id="3098241273721250508">Төлемдер мен несиелік карта туралы ақпаратты Crux параметрлерінен басқарыңыз.</translation>
 <translation id="9179766227052716237">Ұйым хабары: "<ph name="CUSTOM_MESSAGE"/>"</translation>
 <translation id="9179907736442194268">Қандай да бір сайтта баға төмендесе, электрондық пошта хабарландыруларын аласыз.</translation>
@@ -4839,7 +4839,7 @@
 <translation id="824628489823658384">Кіру кілті • Crux Password Manager</translation>
 <translation id="952165179818196872">Қолданбаларды ауыстырмай төлеу үшін <ph name="PROVIDER"/> әмиянын қосыңыз</translation>
 <translation id="955429569736351433">VR-ға рұқсат берілген.</translation>
-<translation id="5304496750543377984">Бұл саясаттан бас тарту үшін <ph name="BEGIN_LINK"/>Brave Sync параметрлеріне<ph name="END_LINK"/> өтіңіз.</translation>
+<translation id="6704202444804262781">Бұл саясаттан бас тарту үшін <ph name="BEGIN_LINK"/>Crux Sync параметрлеріне<ph name="END_LINK"/> өтіңіз.</translation>
 <translation id="95721182352849470">Сары 2</translation>
 <translation id="958952958906914932">Басқа құрылғылардағы қосымша қойындылар</translation>
 <translation id="961372935451193190">Қойындылар мен файлдар</translation>

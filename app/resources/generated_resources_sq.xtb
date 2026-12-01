@@ -135,7 +135,7 @@ Kontrolloji fjalëkalimet e tua në çdo kohë te <ph name="GOOGLE_PASSWORD_MANA
 <translation id="1085340215550339505">Për të bërë sugjerime në kohë për ndryshimin e fjalëkalimeve, përmbajtja dhe URL-të e faqeve që viziton mund të përpunohen në një hapësirë private në renë kompjuterike</translation>
 <translation id="1085558727130096638">Bashkohu në grupin e skedave me <ph name="OWNER_FIRST_NAME"/> dhe <ph name="NUM_OTHER_MEMBERS"/> tjetër</translation>
 <translation id="1085618740036066768"><ph name="ITEM"/> nuk është zgjedhur. <ph name="INDEX"/> nga <ph name="COUNT"/>. Shtyp "Kërko" plus "Hapësirë" për ta zgjedhur.</translation>
-<translation id="1086486568852410168">Kërko me "Lenten e Brave"</translation>
+<translation id="1086486568852410168">Kërko me "Lenten e Crux"</translation>
 <translation id="1090126737595388931">Nuk ka aplikacione sfondi në punë</translation>
 <translation id="109038914521989341">Jep një arsye për kopjimin e këtyre të dhënave:</translation>
 <translation id="1090541560108055381">Para çiftimit, sigurohu që ky kod të jetë i njëjtë në të dyja pajisjet</translation>
@@ -161,7 +161,7 @@ Kontrolloji fjalëkalimet e tua në çdo kohë te <ph name="GOOGLE_PASSWORD_MANA
 <translation id="1110155001042129815">Prit</translation>
 <translation id="1110965959145884739">Zgjidh cilët gjuhë të instalohen në këtë pajisje. Skedarët e gjuhës ndahen mes përdoruesve për të kursyer hapësirë disku. <ph name="BEGIN_LINK_LEARN_MORE"/>Mëso më shumë<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="111168944932507021">Fokusohu te grupi i skedave</translation>
-<translation id="1112227834592480032">Zgjidh butonin e "Lentes së Brave" dhe më pas kliko dhe zvarrit mbi një problemë</translation>
+<translation id="1112227834592480032">Zgjidh butonin e "Lentes së Crux" dhe më pas kliko dhe zvarrit mbi një problemë</translation>
 <translation id="1112420131909513020">Skeda në sfond po përdor Bluetooth</translation>
 <translation id="1112998165730922436">Transmetimi është vendosur në pauzë</translation>
 <translation id="1114102982691049955"><ph name="PRINTER_MANUFACTURER"/> <ph name="PRINTER_MODEL"/> (USB)</translation>
@@ -187,7 +187,7 @@ Kontrolloji fjalëkalimet e tua në çdo kohë te <ph name="GOOGLE_PASSWORD_MANA
 <translation id="1128591060186966949">Redakto motorin e kërkimit</translation>
 <translation id="1129348283834595293">Cyberpunk</translation>
 <translation id="1129420403709586868">Shiko fotografitë dhe mediat e telefonit tënd</translation>
-<translation id="3124093716955985063">Pyet Brave rreth këtij imazhi</translation>
+<translation id="3124093716955985063">Pyet Crux rreth këtij imazhi</translation>
 <translation id="1129850422003387628">Menaxho aplikacionet</translation>
 <translation id="1130116586186908674">Krijo pamjen e ndarë</translation>
 <translation id="1130589222747246278"><ph name="WINDOW_TITLE"/> - pjesë e grupit <ph name="GROUP_NAME"/></translation>
@@ -225,7 +225,7 @@ Kontrolloji fjalëkalimet e tua në çdo kohë te <ph name="GOOGLE_PASSWORD_MANA
 <translation id="2677077244135067027">Programi i "Mbrojtjes së përparuar" të Crux</translation>
 <translation id="1153802775114315167">Fillo me shtesat</translation>
 <translation id="1155816283571436363">Po lidhet me telefonin tënd</translation>
-<translation id="3265387852639842086">Mbyll panelin anësor të "Kërko në Brave"</translation>
+<translation id="3265387852639842086">Mbyll panelin anësor të "Kërko në Crux"</translation>
 <translation id="1158080958325422608">Bëj me shkronja të mëdha</translation>
 <translation id="1313576820583665285">Gemini në Crux</translation>
 <translation id="1159879754517035595">Menaxho cilësimet e shtesave</translation>
@@ -243,7 +243,7 @@ Kontrolloji fjalëkalimet e tua në çdo kohë te <ph name="GOOGLE_PASSWORD_MANA
 <translation id="1167008614036441342">Karta u hoq sepse nuk e ke përdorur së fundi</translation>
 <translation id="1168020859489941584">Po hapet në <ph name="TIME_REMAINING"/>...</translation>
 <translation id="1168704243733734901">Tema e fundit me IA <ph name="INDEX"/> nga "<ph name="SUBJECT"/>", në stilin "<ph name="STYLE"/>", me atmosferën "<ph name="MOOD"/>".</translation>
-<translation id="3650394793235683541">Pyet Brave rreth faqes së mëparshme</translation>
+<translation id="3650394793235683541">Pyet Crux rreth faqes së mëparshme</translation>
 <translation id="116896278675803795">Ndrysho automatikisht gjuhën që të përputhet me përmbajtjen e zgjedhur</translation>
 <translation id="1169496364218149825">{NUM_SITES,plural, =1{Rishikimi përfundoi për 1 sajt}other{Rishikimi përfundoi për {NUM_SITES} sajte}}</translation>
 <translation id="1171515578268894665"><ph name="ORIGIN"/> dëshiron të lidhet me një pajisje HID</translation>
@@ -252,7 +252,7 @@ Kontrolloji fjalëkalimet e tua në çdo kohë te <ph name="GOOGLE_PASSWORD_MANA
 <translation id="1173332155861271669">Detajet e ofruesit të Passpoint</translation>
 <translation id="1173894706177603556">Riemërto</translation>
 <translation id="1174073918202301297">Shkurtorja e shtua</translation>
-<translation id="4720923867206970346">Lidhja jote është gjithnjë e sigurt përveç nëse Brave të thotë ndryshe</translation>
+<translation id="4720923867206970346">Lidhja jote është gjithnjë e sigurt përveç nëse Crux të thotë ndryshe</translation>
 <translation id="5406524350816866271">Shko te Crux</translation>
 <translation id="1175131936083782305">Administratori yt e ka çaktivizuar këtë veçori.</translation>
 <translation id="1175277108283187866">Vizito një sajt ose nis një kërkim në shiritin e adresave</translation>
@@ -264,7 +264,7 @@ Kontrolloji fjalëkalimet e tua në çdo kohë te <ph name="GOOGLE_PASSWORD_MANA
 <translation id="1177548198167638471">Mos pyet përsëri</translation>
 <translation id="1177863135347784049">E personalizuar</translation>
 <translation id="1178093605842850860">Lejohet të lexojë dhe të ndryshojë këtë sajt</translation>
-<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Skedat ndahen për përgjigje më të përshtatshme.<ph name="END_BOLD"/> Brave përdor përmbajtjen dhe URL-në e skedës që ke hapur kur ti fillon një bisedë të re. Mund ta ndryshosh këtë cilësim në çdo kohë.</translation>
+<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Skedat ndahen për përgjigje më të përshtatshme.<ph name="END_BOLD"/> Crux përdor përmbajtjen dhe URL-në e skedës që ke hapur kur ti fillon një bisedë të re. Mund ta ndryshosh këtë cilësim në çdo kohë.</translation>
 <translation id="1178581264944972037">Pauzë</translation>
 <translation id="117916940443676133">Çelësi yt i sigurisë nuk është i mbrojtur me një kod PIN. Për të menaxhuar të dhënat e identifikimit, në fillim krijo një kod PIN.</translation>
 <translation id="1179400851034021914">IBAN është i pavlefshëm</translation>
@@ -381,8 +381,8 @@ Kontrolloji fjalëkalimet e tua në çdo kohë te <ph name="GOOGLE_PASSWORD_MANA
 <translation id="1264781984427545059">{NUM_SITES,plural, =1{U gjet 1 sajt me shumë njoftime}other{U gjetën {NUM_SITES} sajte me shumë njoftime}}</translation>
 <translation id="1264956950255940376">Picërro syrin e majtë</translation>
 <translation id="1265094893042958831">Po gjenerohen sugjerime për këtë faqe…</translation>
-<translation id="1220306721041152328">Aplikacionet dhe cilësimet e tua do të sinkronizohen në të gjitha pajisjet Chrome OS Flex ku je i identifikuar me "Llogarinë tënde të Brave". Për opsionet e sinkronizimit të shfletuesit, shko te <ph name="LINK_BEGIN"/>cilësimet e Brave<ph name="LINK_END"/>.</translation>
-<translation id="1267081565119405990">Pas nxjerrjes së një pamjeje ekrani ose kërkimit në ekranin tënd, shfaq më shumë veprime, si p.sh. "shto te 'Kalendari'", "krijo skedarë të 'Dokumenteve të Brave'" etj.</translation>
+<translation id="1220306721041152328">Aplikacionet dhe cilësimet e tua do të sinkronizohen në të gjitha pajisjet Chrome OS Flex ku je i identifikuar me "Llogarinë tënde të Crux". Për opsionet e sinkronizimit të shfletuesit, shko te <ph name="LINK_BEGIN"/>cilësimet e Crux<ph name="LINK_END"/>.</translation>
+<translation id="1267081565119405990">Pas nxjerrjes së një pamjeje ekrani ose kërkimit në ekranin tënd, shfaq më shumë veprime, si p.sh. "shto te 'Kalendari'", "krijo skedarë të 'Dokumenteve të Crux'" etj.</translation>
 <translation id="126710816202626562">Gjuha e përkthimit:</translation>
 <translation id="1267649802567297774">Imazhi i gjeneruar <ph name="INDEX"/> nga "<ph name="SUBJECT"/>", në stilin "<ph name="STYLE"/>", me atmosferë "<ph name="MOOD"/>".</translation>
 <translation id="126768002343224824">16x</translation>
@@ -404,7 +404,7 @@ Kontrolloji fjalëkalimet e tua në çdo kohë te <ph name="GOOGLE_PASSWORD_MANA
 <translation id="1282689009629709205">Galeria e aftësive</translation>
 <translation id="1284277788676816155">Mos lejo ruajtjen e të dhënave</translation>
 <translation id="1285320974508926690">Asnjëherë mos e përkthe këtë sajt</translation>
-<translation id="1285484354230578868">Ruaji të dhënat në llogarinë tënde të "Diskut të Brave"</translation>
+<translation id="1285484354230578868">Ruaji të dhënat në llogarinë tënde të "Diskut të Crux"</translation>
 <translation id="1285625592773741684">Cilësimi aktual i përdorimit të të dhënave është "Të dhënat celulare"</translation>
 <translation id="1285815028662278915">Të dhënat e tua celulare mund të mos e mbështesin zonën e qasjes për internet. <ph name="BEGIN_LINK_LEARN_MORE"/>Mëso më shumë<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="1286901453440314450">Certifikatat që nuk janë të besuara</translation>
@@ -507,7 +507,7 @@ Kontrolloji fjalëkalimet e tua në çdo kohë te <ph name="GOOGLE_PASSWORD_MANA
 <translation id="1378613616312864539"><ph name="NAME"/> po e kontrollon këtë cilësim</translation>
 <translation id="1378715594598306389">Shiko më shumë skeda</translation>
 <translation id="1380028686461971526">Lidhu automatikisht me rrjetin</translation>
-<translation id="3390076845266164299">Ligjërimi në <ph name="LANGUAGE"/> dërgohet te Brave për përpunim</translation>
+<translation id="3390076845266164299">Ligjërimi në <ph name="LANGUAGE"/> dërgohet te Crux për përpunim</translation>
 <translation id="138181280295369883">Identifikohu për të marrë informacionet e tua të ruajtura etj. në të gjitha pajisjet e tua</translation>
 <translation id="1382174183118245544">Numrat e kartave të kreditit</translation>
 <translation id="1383065744946263511">Gozhdo te shiriti i veglave</translation>
@@ -515,7 +515,7 @@ Kontrolloji fjalëkalimet e tua në çdo kohë te <ph name="GOOGLE_PASSWORD_MANA
 <translation id="1383597849754832576">Skedarët e ligjërimit nuk mund të shkarkohen. Provo përsëri më vonë.</translation>
 <translation id="1383861834909034572">Do të hapet kur të përfundojë</translation>
 <translation id="1383876407941801731">Kërko</translation>
-<translation id="6782559435608225642">Ofro "Përkthe me Brave" për faqet e internetit në gjuhë të tjera</translation>
+<translation id="8524475968826094866">Ofro "Përkthe me Crux" për faqet e internetit në gjuhë të tjera</translation>
 <translation id="1384959399684842514">Shkarkimi u ndërpre</translation>
 <translation id="1386966479075994683">Zgjero skedat</translation>
 <translation id="1388253969141979417">Lejohen të përdorin mikrofonin tënd</translation>
@@ -676,7 +676,7 @@ Kontrolloji fjalëkalimet e tua në çdo kohë te <ph name="GOOGLE_PASSWORD_MANA
 <translation id="151501797353681931">Importuar nga Safari</translation>
 <translation id="2105853210427947841">Për të transmetuar me një kod, aktivizo cilësimet e sinkronizimit të shfletuesit Crux</translation>
 <translation id="1521442365706402292">Menaxho certifikatat</translation>
-<translation id="1521655867290435174">Fletët e Brave</translation>
+<translation id="1521655867290435174">Fletët e Crux</translation>
 <translation id="1521933835545997395">Lidhur me telefonin me Android</translation>
 <translation id="1523279371236772909">Shikuar muajin e kaluar</translation>
 <translation id="1523978563989812243">Motorët e "tekstit në ligjërim"</translation>
@@ -697,7 +697,7 @@ Kontrolloji fjalëkalimet e tua në çdo kohë te <ph name="GOOGLE_PASSWORD_MANA
 <translation id="1535753739390684432">Dëgjoje tekstin specifik të lexuar me zë të lartë. Në fillim zgjidh ikonën e veçorisë "Zgjidh që të thuhet" në fund të ekranit dhe më pas thekso tekstin.</translation>
 <translation id="1536754031901697553">Po shkëputet...</translation>
 <translation id="1536883206862903762">Kjo do të çaktivizojë shtesat dhe do t'i rivendosë cilësimet te parazgjedhjet e sigurta. Skedat, skedarët dhe kukit do të ruhen. <ph name="LINK_BEGIN"/>Mëso më shumë<ph name="LINK_END"/></translation>
-<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Skedat ndahen për përgjigje më të përshtatshme.<ph name="END_BOLD_1"/> Brave përdor përmbajtjen dhe URL-në e skedës që ke hapur kur ti fillon një bisedë të re. Mund ta ndryshosh këtë cilësim në çdo kohë. <ph name="BEGIN_BOLD_2"/>Të dhënat e organizatës sate janë private dhe të sigurta.<ph name="END_BOLD_2"/> Ato nuk do të përdoren për të përmirësuar modelet e IA-së gjeneruese.</translation>
+<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Skedat ndahen për përgjigje më të përshtatshme.<ph name="END_BOLD_1"/> Crux përdor përmbajtjen dhe URL-në e skedës që ke hapur kur ti fillon një bisedë të re. Mund ta ndryshosh këtë cilësim në çdo kohë. <ph name="BEGIN_BOLD_2"/>Të dhënat e organizatës sate janë private dhe të sigurta.<ph name="END_BOLD_2"/> Ato nuk do të përdoren për të përmirësuar modelet e IA-së gjeneruese.</translation>
 <translation id="1537254971476575106">Zmadhuesi i ekranit të plotë</translation>
 <translation id="1538808328818992871">Duhet të ketë të paktën <ph name="MIN_LENGTH"/> karaktere</translation>
 <translation id="1539248305642687917">Mos lejo që sajtet të zëvendësojnë hyrjen e tastierës sate</translation>
@@ -866,7 +866,7 @@ Kontrolloji fjalëkalimet e tua në çdo kohë te <ph name="GOOGLE_PASSWORD_MANA
 <translation id="165448107578581061">Gemini po punon për detyrën tënde...</translation>
 <translation id="1654580009054503925">Nuk lejohet të shfaqë kërkesat</translation>
 <translation id="1656528038316521561">Niveli i transparencës së sfondit</translation>
-<translation id="4711067597921221305">Ndihmo në përmirësimin e <ph name="PRODUCT_NAME"/> duke dërguar automatikisht te Brave statistika të përdorimit dhe raporte të ndërprerjeve aksidentale</translation>
+<translation id="4711067597921221305">Ndihmo në përmirësimin e <ph name="PRODUCT_NAME"/> duke dërguar automatikisht te Crux statistika të përdorimit dhe raporte të ndërprerjeve aksidentale</translation>
 <translation id="1657937299377480641">Për t'u identifikuar përsëri për qasje në burimet arsimore, kërkoji një prindi të të japë leje</translation>
 <translation id="1658424621194652532">Kjo faqe po qaset te mikrofoni yt.</translation>
 <translation id="1660405268563702784">Ofrohet përditësim për <ph name="APP_NAME"/></translation>
@@ -955,7 +955,7 @@ Kontrolloji fjalëkalimet e tua në çdo kohë te <ph name="GOOGLE_PASSWORD_MANA
 <translation id="1722460139690167654"><ph name="BEGIN_LINK"/>Pajisja jote <ph name="DEVICE_TYPE"/> menaxhohet<ph name="END_LINK"/> nga <ph name="ENROLLMENT_DOMAIN"/></translation>
 <translation id="1723824996674794290">&amp;Dritare e re</translation>
 <translation id="1724801751621173132">Modaliteti i hyrjes</translation>
-<translation id="1725585416709851618">Provo të aktivizosh "Diskun e Brave" te "Cilësimet" dhe zgjidh "Provo përsëri" ose zgjidh "Hape në modifikuesin bazë" për të përdorur opsionet e kufizuara të shikimit dhe modifikimit.</translation>
+<translation id="1725585416709851618">Provo të aktivizosh "Diskun e Crux" te "Cilësimet" dhe zgjidh "Provo përsëri" ose zgjidh "Hape në modifikuesin bazë" për të përdorur opsionet e kufizuara të shikimit dhe modifikimit.</translation>
 <translation id="1729533290416704613">Gjithashtu kontrollon se cila faqe shfaqet kur kërkon nga Omnibox.</translation>
 <translation id="1730989807608739928">Lëviz drejt skedës së fundit</translation>
 <translation id="1731520826054843792">Shablloni i certifikatës së Microsoft</translation>
@@ -993,7 +993,7 @@ Kontrolloji fjalëkalimet e tua në çdo kohë te <ph name="GOOGLE_PASSWORD_MANA
 <translation id="1763808908432309942">Hapet në një skedë të re</translation>
 <translation id="1764226536771329714">Beta</translation>
 <translation id="1766575458646819543">Dole nga ekrani i plotë</translation>
-<translation id="2780099046045177382">Ruaji fjalëkalimet në mënyrë të sigurt në "Llogarinë tënde të Brave" dhe nuk do të duhet t'i shkruash më përsëri</translation>
+<translation id="2780099046045177382">Ruaji fjalëkalimet në mënyrë të sigurt në "Llogarinë tënde të Crux" dhe nuk do të duhet t'i shkruash më përsëri</translation>
 <translation id="1767043563165955993">Përdore me aplikacione për Android</translation>
 <translation id="1767508543310534319">Jehona e pikësimit</translation>
 <translation id="1768212860412467516">Dërgo komente për <ph name="EXPERIMENT_NAME"/>.</translation>
@@ -1164,7 +1164,7 @@ Kontrolloji fjalëkalimet e tua në çdo kohë te <ph name="GOOGLE_PASSWORD_MANA
 <translation id="1892341345406963517">Përshëndetje <ph name="PARENT_NAME"/></translation>
 <translation id="1892453608039100484">1. Kliko <ph name="BUTTON_LABEL"/> më poshtë Kliko <ph name="BUTTON_2"/> te cilësimet e Windows</translation>
 <translation id="1895658205118569222">Mbyllja</translation>
-<translation id="1896353439080510710">Bisedat shqyrtohen dhe përdoren për të përmirësuar IA-në e Brave. Gemini është IA dhe mund të bëjë gabime. Mund të <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>menaxhosh aktivitetin tënd<ph name="END_LINK_MANAGE_ACTIVITY"/>, duke përfshirë informacionet rreth vendndodhjes sate. <ph name="BEGIN_LINK_LEARN_MORE"/>Mëso më shumë rreth zgjedhjeve të tua<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="1896353439080510710">Bisedat shqyrtohen dhe përdoren për të përmirësuar IA-në e Crux. Gemini është IA dhe mund të bëjë gabime. Mund të <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>menaxhosh aktivitetin tënd<ph name="END_LINK_MANAGE_ACTIVITY"/>, duke përfshirë informacionet rreth vendndodhjes sate. <ph name="BEGIN_LINK_LEARN_MORE"/>Mëso më shumë rreth zgjedhjeve të tua<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="1897120393475391208">Përdor një fjalëkalim i fortë</translation>
 <translation id="1897860317037652061">Skanimi dështoi</translation>
 <translation id="1898804291554630487">Pyet rreth kësaj faqeje</translation>
@@ -1205,7 +1205,7 @@ Kontrolloji fjalëkalimet e tua në çdo kohë te <ph name="GOOGLE_PASSWORD_MANA
 <translation id="192494336144674234">Hape me</translation>
 <translation id="1925017091976104802">Shtyp <ph name="MODIFIER_KEY_DESCRIPTION"/> për ta ngjitur</translation>
 <translation id="1925021887439448749">Fut adresën e personalizuar të uebit</translation>
-<translation id="8049922435917813862">Versionet e vjetra të aplikacioneve të Brave nuk do të hapen në pajisjet me Windows pas dhjetorit 2022. Mund të kontrollosh nëse ofrohet një version i ri.</translation>
+<translation id="8049922435917813862">Versionet e vjetra të aplikacioneve të Crux nuk do të hapen në pajisjet me Windows pas dhjetorit 2022. Mund të kontrollosh nëse ofrohet një version i ri.</translation>
 <translation id="1925907592956229423">Nuk funksionoi?</translation>
 <translation id="1926339101652878330">Këto cilësime kontrollohen nga politika e ndërmarrjes. Kontakto me administratorin për më shumë informacione.</translation>
 <translation id="1926887872692564784">Kursori</translation>
@@ -1254,7 +1254,7 @@ Kontrolloji fjalëkalimet e tua në çdo kohë te <ph name="GOOGLE_PASSWORD_MANA
 <translation id="1956167375087861299">Nuk lejohen të përdorin identifikuesit për të luajtur përmbajtjet e mbrojtura</translation>
 <translation id="1956390763342388273">Kjo do të ngarkojë të gjithë skedarët nga "<ph name="FOLDER_PATH"/>". Bëje këtë vetëm nëse e beson sajtin.</translation>
 <translation id="1956890443345590119">{NUM_EXTENSIONS,plural, =1{U shqyrtua 1 shtesë}other{U shqyrtuan {NUM_EXTENSIONS} shtesa}}</translation>
-<translation id="2359369082067086431">Pyet Brave rreth skedës së mëparshme</translation>
+<translation id="2359369082067086431">Pyet Crux rreth skedës së mëparshme</translation>
 <translation id="1959421829481337178">Fut kodin e aktivizimit që është dhënë nga operatori celular.</translation>
 <translation id="1960211333621141174">Shkëmb</translation>
 <translation id="1962356719152496092">Personalizo shkurtoren e tastierës këtu</translation>
@@ -1348,7 +1348,7 @@ Kontrolloji fjalëkalimet e tua në çdo kohë te <ph name="GOOGLE_PASSWORD_MANA
 <translation id="2031487800375552010">Aftësitë të lejojnë të ripërdorësh me lehtësi kërkesat për detyrat e përsëritura</translation>
 <translation id="2031914984822377766">Shto gjuhët e tua të preferuara për <ph name="LINK_BEGIN"/>uebsajtet<ph name="LINK_END"/>. Gjuha kryesore nga lista do të përdoret për përkthimet.</translation>
 <translation id="2034346955588403444">Shto një rrjet tjetër WiFi</translation>
-<translation id="2037445849770872822">Mbikëqyrja është konfiguruar për këtë "Llogari të Brave". Për të konfiguruar kontrolle të tjera prindërore, zgjidh "Vazhdo".
+<translation id="2037445849770872822">Mbikëqyrja është konfiguruar për këtë "Llogari të Crux". Për të konfiguruar kontrolle të tjera prindërore, zgjidh "Vazhdo".
 
 Në rast të kundërt, dil tani që ndryshimet në këtë llogari të reflektohen në këtë pajisje.
 
@@ -1380,7 +1380,7 @@ Cilësimet e kësaj llogarie mund t'i menaxhosh duke instaluar aplikacionin Fami
 <translation id="2061366302742593739">Nuk ka asgjë për të shfaqur</translation>
 <translation id="206308717637808771">Fshiji të dhënat kur mbyll të gjitha dritaret. Të dhënat trajtohen njëlloj si sajti që po shikon</translation>
 <translation id="2066700471214517561">Mikrofoni me teknikën "Beamforming", në mënyrë që tingujt e personit që po përdor Chromebook të jenë të qartë.</translation>
-<translation id="2067778293100584091">Vizito "Portofolin e Brave" për të kontrolluar <ph name="BEGIN_LINK1"/>preferencat e të dhënave dhe privatësisë<ph name="END_LINK1"/> ose për të menaxhuar <ph name="BEGIN_LINK2"/>mënyrat e pagesës<ph name="END_LINK2"/> dhe <ph name="BEGIN_LINK3"/>dokumentet dixhitale<ph name="END_LINK3"/> si kartat e besnikërisë, dokumentet e identifikimit dhe ofertat</translation>
+<translation id="2067778293100584091">Vizito "Portofolin e Crux" për të kontrolluar <ph name="BEGIN_LINK1"/>preferencat e të dhënave dhe privatësisë<ph name="END_LINK1"/> ose për të menaxhuar <ph name="BEGIN_LINK2"/>mënyrat e pagesës<ph name="END_LINK2"/> dhe <ph name="BEGIN_LINK3"/>dokumentet dixhitale<ph name="END_LINK3"/> si kartat e besnikërisë, dokumentet e identifikimit dhe ofertat</translation>
 <translation id="2068581968816126410">Përdor faqeshënuesit mes pajisjeve të ndryshme</translation>
 <translation id="2069020119963193894">&amp;Madhësia</translation>
 <translation id="2071393345806050157">Nuk ka skedar lokal të regjistrit.</translation>
@@ -1468,7 +1468,7 @@ Cilësimet e kësaj llogarie mund t'i menaxhosh duke instaluar aplikacionin Fami
 <translation id="2139919072249842737">Butoni i konfigurimit</translation>
 <translation id="2140788884185208305">Integriteti i baterisë</translation>
 <translation id="2142328300403846845">Hape lidhjen si</translation>
-<translation id="7156117418108654782">Aktivizo <ph name="LINK1_BEGIN"/>Sinkronizimin e Crux<ph name="LINK1_END"/> për të shikuar skedat e fundit të Crux. <ph name="LINK2_BEGIN"/>Mëso më shumë<ph name="LINK2_END"/></translation>
+<translation id="9115204715486011718">Aktivizo <ph name="LINK1_BEGIN"/>Sinkronizimin e Crux<ph name="LINK1_END"/> për të shikuar skedat e fundit të Crux. <ph name="LINK2_BEGIN"/>Mëso më shumë<ph name="LINK2_END"/></translation>
 <translation id="2142826581348795579">Fokusi te grupi i skedave u anulua</translation>
 <translation id="2143089736086572103">E dukshme për disa kontakte</translation>
 <translation id="2143765403545170146">Gjithmonë shfaqe "Shiritin e veglave" në ekranin e plotë</translation>
@@ -1482,7 +1482,7 @@ Cilësimet e kësaj llogarie mund t'i menaxhosh duke instaluar aplikacionin Fami
 <translation id="2146263598007866206">Sajtet mund të shkarkojnë automatikisht skedarë përkatës së bashku për të të kursyer kohë</translation>
 <translation id="2147218225094845757">Fshihe panelin anësor</translation>
 <translation id="2147282432401652483">command</translation>
-<translation id="2147402320887035428">Ky softuer mund të jetë softuer keqdashës.<ph name="LINE_BREAK"/>"Shfletimi i sigurt i Brave" po kontrollon nëse ky skedar është i pasigurt - një skanim zakonisht zgjat disa sekonda.</translation>
+<translation id="2147402320887035428">Ky softuer mund të jetë softuer keqdashës.<ph name="LINE_BREAK"/>"Shfletimi i sigurt i Crux" po kontrollon nëse ky skedar është i pasigurt - një skanim zakonisht zgjat disa sekonda.</translation>
 <translation id="2147584561902725329">Ekzekutimi i fundit i detyrës periodike:</translation>
 <translation id="2148212683005708350"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="MODIFIER_THREE"/> + <ph name="KEY"/></translation>
 <translation id="2148219725039824548">Gabim gjatë montimit të ndarjes. Ndarja e specifikuar nuk u gjend në rrjet.</translation>
@@ -1532,7 +1532,7 @@ Cilësimet e kësaj llogarie mund t'i menaxhosh duke instaluar aplikacionin Fami
 <translation id="2184272387334793084">Identifikohu për të marrë fjalëkalimet etj. në të gjitha pajisjet e tua</translation>
 <translation id="7766440094882540356">Lejo që Crux të zgjedhë se cilat sajte mund të luajnë tinguj (rekomandohet)</translation>
 <translation id="2184754597051264978">Gemini nuk do të mund të të identifikojë më në <ph name="URL"/></translation>
-<translation id="2186206192313702726">Lentja e Brave</translation>
+<translation id="2186206192313702726">Lentja e Crux</translation>
 <translation id="2186539124645132614">Nis një bisedë të re me Gemini</translation>
 <translation id="2187675480456493911">Sinkronizuar me pajisjet e tjera në llogarinë tënde. Cilësimet e modifikuara nga përdoruesit e tjerë nuk do të sinkronizohen. <ph name="LINK_BEGIN"/>Mëso më shumë<ph name="LINK_END"/></translation>
 <translation id="2187906491731510095">Shtesat u përditësuan</translation>
@@ -1758,7 +1758,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="2359345697448000899">Menaxho shtesat duke klikuar "Shtesat" në menynë e "Veglave".</translation>
 <translation id="2359808026110333948">Vazhdo</translation>
 <translation id="2360047907847684514">Përmirëso shfletuesin tënd me shtesat dhe temat</translation>
-<translation id="5184079355364489096">Për të marrë një përmbledhje të faqes, kërkimet përkatëse dhe informacione të tjera të dobishme, zgjidh butonin e panelit anësor të "Kërko në Brave" në shiritin e veglave</translation>
+<translation id="5184079355364489096">Për të marrë një përmbledhje të faqes, kërkimet përkatëse dhe informacione të tjera të dobishme, zgjidh butonin e panelit anësor të "Kërko në Crux" në shiritin e veglave</translation>
 <translation id="236117173274098341">Optimizo</translation>
 <translation id="2361340419970998028">Komentet po dërgohen...</translation>
 <translation id="236141728043665931">Blloko gjithmonë qasjen te mikrofoni</translation>
@@ -1876,7 +1876,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="2457246892030921239"><ph name="APP_NAME"/> dëshiron të kopjojë skedarë nga <ph name="VOLUME_NAME"/>.</translation>
 <translation id="2457842160081795172">Aktualisht në kanalin <ph name="CHANNEL_NAME"/></translation>
 <translation id="2458379781610688953">Përditëso llogarinë, <ph name="EMAIL"/></translation>
-<translation id="5926798067502023280">Skedat ndahen për përgjigje më të përshtatshme. Brave përdor përmbajtjen dhe URL-në e skedës që ke hapur kur ti fillon një bisedë të re. Mund ta ndryshosh këtë cilësim në çdo kohë. Të dhënat e organizatës sate janë private dhe të sigurta. Ato nuk do të përdoren për të përmirësuar modelet e IA-së gjeneruese.</translation>
+<translation id="5926798067502023280">Skedat ndahen për përgjigje më të përshtatshme. Crux përdor përmbajtjen dhe URL-në e skedës që ke hapur kur ti fillon një bisedë të re. Mund ta ndryshosh këtë cilësim në çdo kohë. Të dhënat e organizatës sate janë private dhe të sigurta. Ato nuk do të përdoren për të përmirësuar modelet e IA-së gjeneruese.</translation>
 <translation id="2459703812219683497">U zbulua kod aktivizimi</translation>
 <translation id="2459706890611560967">Vazhdo transmetimin e skedës te <ph name="DEVICE_NAME"/></translation>
 <translation id="245979889539926662">Ndaj një pamje ekrani</translation>
@@ -1959,7 +1959,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="2507253002925770350">Bileta u hoq</translation>
 <translation id="2507339521369019923">Ruaj te llogaria jote</translation>
 <translation id="2507491234071975894">Altoparlanti</translation>
-<translation id="2508747373511408451">Aplikacioni "<ph name="APPLICATION_NAME"/>" kërkon që "Disku i Brave" të jetë i disponueshëm.</translation>
+<translation id="2508747373511408451">Aplikacioni "<ph name="APPLICATION_NAME"/>" kërkon që "Disku i Crux" të jetë i disponueshëm.</translation>
 <translation id="2509495747794740764">Sasia e shkallëzimit duhet të jetë numër nga 10 në 200.</translation>
 <translation id="2509566264613697683">8x</translation>
 <translation id="2509918030571808322"><ph name="TASK_TITLE"/>: <ph name="STEP_PROGRESS"/></translation>
@@ -1993,7 +1993,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="2530166226437958497">Zgjidhja e problemeve</translation>
 <translation id="2532144599248877204">Zgjat kohëzgjatjen e baterisë duke mbajtur nivelin e baterisë në rreth 80%. Bateria do të karikohet plotësisht përpara se ta shkëpusni si zakonisht nga energjia.</translation>
 <translation id="2532146950330687938">Pajisja po përgatitet...</translation>
-<translation id="2532198298278778531">Menaxho DNS-në e sigurt në cilësimet e Brave OS Flex</translation>
+<translation id="2532198298278778531">Menaxho DNS-në e sigurt në cilësimet e Crux OS Flex</translation>
 <translation id="2532589005999780174">Modaliteti i kontrastit të lartë</translation>
 <translation id="253434972992662860">&amp;Ndërprit</translation>
 <translation id="253498598929009420">Sajti do të mund të shikojë përmbajtjet në ekranin tënd</translation>
@@ -2182,7 +2182,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="2682498795777673382">Përditësim nga prindi</translation>
 <translation id="2683638487103917598">Dosja u sistemua</translation>
 <translation id="2685193395980129388">Lejohet - <ph name="PERMISSION_DETAILS"/></translation>
-<translation id="4772325112693163883">Nuk është nevoja ta kujtosh këtë fjalëkalim. Ai do të ruhet te "Menaxheri i fjalëkalimeve i Brave" për <ph name="ACCOUNT"/>.</translation>
+<translation id="4772325112693163883">Nuk është nevoja ta kujtosh këtë fjalëkalim. Ai do të ruhet te "Menaxheri i fjalëkalimeve i Crux" për <ph name="ACCOUNT"/>.</translation>
 <translation id="2690024944919328218">Shfaq opsionet e gjuhës</translation>
 <translation id="2691385045260836588">Modeli</translation>
 <translation id="2692503699962701720">Ndrysho ritmin kur thua llojet e elementeve dhe tekstin e formatuar</translation>
@@ -2214,7 +2214,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="2713444072780614174">E bardhë</translation>
 <translation id="2713529429175549458">Fjalëkalimi, kodi PIN ose gjurma e gishtit</translation>
 <translation id="2714180132046334502">Sfondi i errët</translation>
-<translation id="2714393097308983682">Dyqani i "Luaj me Brave"</translation>
+<translation id="2714393097308983682">Dyqani i "Luaj me Crux"</translation>
 <translation id="2714617928488200509">Modelet</translation>
 <translation id="2715751256863167692">Ky përmirësim e rivendos pajisjen tënde Chromebook dhe heq të dhënat e përdoruesit aktual.</translation>
 <translation id="2715934493766003251">Hapësira ruajtëse nuk mund të pastrohet ndërkohë që sinkronizimi i skedarëve është aktiv.</translation>
@@ -2335,7 +2335,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="2789486458103222910">Në rregull</translation>
 <translation id="2790112944253231361">Kjo skedë u ndryshua</translation>
 <translation id="2791529110887957050">Hiq Linux</translation>
-<translation id="3807389006914195744">Aktivizo Sinkronizimin e Crux për të shikuar skedat e fundit të Crux nga telefoni yt</translation>
+<translation id="6247637977456292120">Aktivizo Sinkronizimin e Crux për të shikuar skedat e fundit të Crux nga telefoni yt</translation>
 <translation id="2792697226874849938">Imazhi i kufizimit</translation>
 <translation id="2794522004398861033">Lidhu me Wi-Fi ose Ethernet-in për të konfiguruar kartën eSIM</translation>
 <translation id="2794977172822818797">Shto sajtet aktuale</translation>
@@ -2368,7 +2368,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="2811205483104563968">Llogaritë</translation>
 <translation id="2813094189969465044">Kontrollet prindërore</translation>
 <translation id="2814489978934728345">Ndalo ngarkimin e kësaj faqeje</translation>
-<translation id="2576226373705473566">Për të ruajtur fjalëkalimet në "Llogarinë tënde të Brave", aktivizo sinkronizimin.</translation>
+<translation id="2576226373705473566">Për të ruajtur fjalëkalimet në "Llogarinë tënde të Crux", aktivizo sinkronizimin.</translation>
 <translation id="281678554528702272">Shënim. Këto cilësime të qasjes te sajti mund të anulohen nga politikat e ndërmarrjes ose API-të e fuqishme.</translation>
 <translation id="2817435998497102771">Cakto imazhin e sfondit dhe stilin</translation>
 <translation id="2817861546829549432">Aktivizimi i "Mos gjurmo" do të thotë se në trafikun e shfletimit do të përfshihet një kërkesë. Çdo efekt varet nëse një faqe interneti i përgjigjet kërkesës dhe se si interpretohet kërkesa. Për shembull, disa faqe interneti mund t'i përgjigjen kësaj kërkese duke të të treguar reklama që nuk bazohen në faqe të tjera interneti që ke vizituar. Shumë faqe interneti do të mbledhin dhe do të përdorin përsëri të dhënat e tua të shfletimit - për shembull, për të përmirësuar sigurinë, për të ofruar përmbajtje, shërbime, reklama dhe rekomandime në faqet e tyre të internetit, si dhe për të krijuar statistika raportimi.</translation>
@@ -2446,7 +2446,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="2873956234023215251">Aplikacioni nuk mund të instalohet. Ndodhi një gabim.</translation>
 <translation id="2874939134665556319">Kënga e mëparshme</translation>
 <translation id="8838970305210595370">(Faqet e gabimit të Crux)</translation>
-<translation id="2876369937070532032">Dërgon URL-të e disa faqeve që viziton te Brave, kur siguria jote është në rrezik</translation>
+<translation id="2876369937070532032">Dërgon URL-të e disa faqeve që viziton te Crux, kur siguria jote është në rrezik</translation>
 <translation id="2876484123356705658">Zgjidh intervalin kohor</translation>
 <translation id="2876556152483133018">Kërkimi në sajte</translation>
 <translation id="2877467134191447552">Mund t'i shtosh llogaritë e tua shtesë për t'u qasur në uebsajt dhe aplikacione.</translation>
@@ -2472,7 +2472,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="2894757982205307093">Skedë e re në grup</translation>
 <translation id="289695669188700754">ID-ja e çelësit: <ph name="KEY_ID"/></translation>
 <translation id="2897878306272793870">Je i sigurt se dëshiron të hapësh <ph name="TAB_COUNT"/> skeda?</translation>
-<translation id="2900247416110050639">"Dokumentet e Brave", "Fletët" dhe "Diapozitivat" kërkojnë që skedarët të ruhen në "Diskun e Brave". Skedarët lokalë do të zhvendosen dhe skedarët nga vendndodhjet e tjera do të kopjohen. Skedarët e tu mund të gjenden në dosjen e "Diskut të Brave" në aplikacionin "Skedarët".</translation>
+<translation id="2900247416110050639">"Dokumentet e Crux", "Fletët" dhe "Diapozitivat" kërkojnë që skedarët të ruhen në "Diskun e Crux". Skedarët lokalë do të zhvendosen dhe skedarët nga vendndodhjet e tjera do të kopjohen. Skedarët e tu mund të gjenden në dosjen e "Diskut të Crux" në aplikacionin "Skedarët".</translation>
 <translation id="290105521672621980">Skedari përdor funksione që nuk mbështeten</translation>
 <translation id="2901348420151309559">Fotografitë dhe aplikacionet e fundit</translation>
 <translation id="2901431118738474110">Ky çelës kalimi nuk funksionon më. Ai është fshirë nga <ph name="RPID"/> dhe do të fshihet nga këtu së shpejti. &lt;a href='https://support.google.com/chrome/?p=passkeys'&gt;Rreth çelësave të kalimit&lt;/a&gt;</translation>
@@ -2535,7 +2535,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="2946119680249604491">Shto lidhje</translation>
 <translation id="2946190589196900944">Shfaq kufijtë</translation>
 <translation id="2946640296642327832">Aktivizo Bluetooth-in</translation>
-<translation id="1130593361639324030">Për të ndarë ose për t'u bashkuar në grupet e skedave, duhet të jesh në gjendje që të identifikohesh në Brave</translation>
+<translation id="1130593361639324030">Për të ndarë ose për t'u bashkuar në grupet e skedave, duhet të jesh në gjendje që të identifikohesh në Crux</translation>
 <translation id="2947605845283690091">Shfletimi i uebit duhet të jetë i shpejtë. Gjej një moment <ph name="BEGIN_LINK"/>për të kontrolluar shtesat e tua<ph name="END_LINK"/> tani.</translation>
 <translation id="2948287943780377675">{FILE_COUNT,plural, =1{Lëshoje skedarin këtu}other{Lëshoji skedarët këtu}}</translation>
 <translation id="2948300991547862301">Shko te <ph name="PAGE_TITLE"/></translation>
@@ -2547,7 +2547,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="2957987442574819977">Rezultate të papritura nga Gemini</translation>
 <translation id="2958721676848865875">Paralajmërim i paketimit të shtesës</translation>
 <translation id="2959127025785722291">Ndodhi një gabim. Skanimi nuk mund të përfundohej. Provo përsëri.</translation>
-<translation id="2959474507964749987">Kjo skedar i enkriptuar mund të jetë një virus ose softuer keqdashës.<ph name="LINE_BREAK"/>Për ta kontrolluar nëse ai është i pasigurt, mund të dërgosh skedarin dhe fjalëkalimin te "Shfletimi i sigurt i Brave". Skanimet zakonisht zgjasin disa sekonda.<ph name="LINE_BREAK"/>Për ta skanuar, shto fjalëkalimin e skedarit.</translation>
+<translation id="2959474507964749987">Kjo skedar i enkriptuar mund të jetë një virus ose softuer keqdashës.<ph name="LINE_BREAK"/>Për ta kontrolluar nëse ai është i pasigurt, mund të dërgosh skedarin dhe fjalëkalimin te "Shfletimi i sigurt i Crux". Skanimet zakonisht zgjasin disa sekonda.<ph name="LINE_BREAK"/>Për ta skanuar, shto fjalëkalimin e skedarit.</translation>
 <translation id="2960942820860729477">Shpejtësia e rifreskimit</translation>
 <translation id="2960950037335552881">Skanoje këtë me telefonin tënd për të marrë faqeshënuesit, fjalëkalimet etj. kur je në lëvizje</translation>
 <translation id="2961040541145689181">Bisedë e re</translation>
@@ -2577,7 +2577,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="2979893796619951531">Përjashto sajtin</translation>
 <translation id="2981113813906970160">Shfaq kursorin e madh të miut</translation>
 <translation id="2981728693230031897">Përmblidh këtë faqe me Gemini</translation>
-<translation id="2796865350547626179">Pyet "Modalitetin e IA-së" në "Kërko në Brave"</translation>
+<translation id="3534754793500896704">Pyet "Modalitetin e IA-së" në "Kërko në Crux"</translation>
 <translation id="2983373101216420412">Niveli i baterisë i kasës - <ph name="PERCENTAGE"/>%.</translation>
 <translation id="2983818520079887040">Cilësimet...</translation>
 <translation id="2984727013951557074">Skedari po sinkronizohet akoma te "Disku"</translation>
@@ -2668,7 +2668,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="3032204772252313646">Titrat automatikë</translation>
 <translation id="3032272345862007156">Tema e fundit me IA: <ph name="INDEX"/></translation>
 <translation id="3033167916029856961">"Mos shqetëso" është aktivizuar</translation>
-<translation id="2503604114553969437">"Kërko në Brave" në Brave</translation>
+<translation id="2503604114553969437">"Kërko në Crux" në Crux</translation>
 <translation id="3036546437875325427">Aktivizo Flash</translation>
 <translation id="3036602651971781493">Sajtet mund të përdorin një shërbim për mbrojtjen e përmbajtjeve për të luajtur përmbajtje që janë të mbrojtura nga të drejtat e autorit ose për të kontrolluar se cilin shfletues po përdor</translation>
 <translation id="3036907164806060573">Ëndërr</translation>
@@ -2676,7 +2676,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="3038612606416062604">Shtoje një printer manualisht</translation>
 <translation id="3038628620670416486">Lokalizo butonat në miun tënd</translation>
 <translation id="303955801043931176">Skeda u mbyll</translation>
-<translation id="3040435070100611531">Dokumentet dixhitale të "Portofolit të Brave"</translation>
+<translation id="3040435070100611531">Dokumentet dixhitale të "Portofolit të Crux"</translation>
 <translation id="304169924727249890">Bashkohu në grupin e skedave me <ph name="OWNER_FIRST_NAME"/></translation>
 <translation id="3042097545107738107">Ndrysho strategjinë e karikimit të optimizuar.</translation>
 <translation id="3043016484125065343">Identifikohu për të parë faqeshënuesit e tu</translation>
@@ -2703,7 +2703,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="3060694926634506594">Aftësitë</translation>
 <translation id="3060952009917586498">Ndrysho gjuhën e pajisjes. Gjuha aktuale është <ph name="LANGUAGE"/>.</translation>
 <translation id="3060987956645097882">Nuk ishim në gjendje të krijonim një lidhje me telefonin tënd. Sigurohu që telefoni yt të jetë pranë, i shkyçur dhe të ketë të aktivizuar Bluetooth-in dhe Wi-Fi.</translation>
-<translation id="501178722143848696">Teksti do të dërgohet te Brave për përpunim.</translation>
+<translation id="501178722143848696">Teksti do të dërgohet te Crux për përpunim.</translation>
 <translation id="306166624240243643">Rishiko përditësimet e emrit dhe URL-së</translation>
 <translation id="3062037978804523418"><ph name="TASK_TITLE"/>: Nëse nuk përgjigjesh së shpejti, Gemini do të ndalojë së punuari për këtë detyrë për të kursyer baterinë</translation>
 <translation id="3062655045399308513">Fshi të dhënat e shfletimit…</translation>
@@ -2742,7 +2742,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="3094080575472025333">Blloko aplikacionet</translation>
 <translation id="3094521107841754472">Çmimi ka ndryshuar nga <ph name="PREVIOUS_PRICE"/> në <ph name="CURRENT_PRICE"/>.</translation>
 <translation id="3095871294753148861">Faqeshënuesit, fjalëkalimet dhe të dhënat e tjera të shfletuesit sinkronizohen me llogarinë parësore.</translation>
-<translation id="5953727807257924988">Aplikacionet dhe cilësimet e tua do të sinkronizohen në të gjitha pajisjet me ChromeOS Flex ku je identifikuar me "Llogarinë tënde të Brave". Për të menaxhuar se çfarë të dhënash të shfletuesit ruhen në "Llogarinë tënde të Brave", shko te <ph name="LINK_BEGIN"/>cilësimet e Brave<ph name="LINK_END"/>.</translation>
+<translation id="5953727807257924988">Aplikacionet dhe cilësimet e tua do të sinkronizohen në të gjitha pajisjet me ChromeOS Flex ku je identifikuar me "Llogarinë tënde të Crux". Për të menaxhuar se çfarë të dhënash të shfletuesit ruhen në "Llogarinë tënde të Crux", shko te <ph name="LINK_BEGIN"/>cilësimet e Crux<ph name="LINK_END"/>.</translation>
 <translation id="3099754485438181407">Provo stilin e ri te cilësimet. Mund të kthehesh gjithmonë te pamja klasike.</translation>
 <translation id="3101126716313987672">Errëso dritën</translation>
 <translation id="3101709781009526431">Data dhe ora</translation>
@@ -2832,14 +2832,14 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="3165390001037658081">Disa operatorë celularë mund ta bllokojnë këtë funksion.</translation>
 <translation id="316542773973815724">Lundrimi</translation>
 <translation id="3165734944977250074">Skedari nuk mund të zhvendoset sepse nuk ekziston më</translation>
-<translation id="7022835003517353063">Përdor "Kërko në Brave" drejtpërdrejt nga shiriti i adresave i shfletuesit dhe kur hap një skedë të re.</translation>
+<translation id="2348849367147649268">Përdor "Kërko në Crux" drejtpërdrejt nga shiriti i adresave i shfletuesit dhe kur hap një skedë të re.</translation>
 <translation id="3166443275568926403">Performanca dhe gjendja e baterisë</translation>
 <translation id="3167446923957429259">Lëviz gojën majtas</translation>
 <translation id="3167562202484086668">Fshi të gjitha të dhënat e "<ph name="BRAND"/>"</translation>
 <translation id="3175067642577044620">Trupi</translation>
 <translation id="3175862692832442091">Pyll</translation>
 <translation id="3176347586396987181">Përdor “z” për të shtypur një buton të miut dhe mbaje shtypur</translation>
-<translation id="2317361289446458781">Sill "Kërko në Brave" në Edge</translation>
+<translation id="5574719510353856321">Sill "Kërko në Crux" në Edge</translation>
 <translation id="3177338796769255211">Identifikohu për të marrë faqeshënuesit etj. në të gjitha pajisjet e tua</translation>
 <translation id="3177430966804511955">Menaxho aplikacionet e izoluara të uebit (beta)</translation>
 <translation id="31774765611822736">Skedë e re në të majtë</translation>
@@ -2959,7 +2959,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="3261798996834477302">Aktivizo zërin e sajtit në fund</translation>
 <translation id="3261832505033014216">Çelësi i kalimit për <ph name="USER_EMAIL"/></translation>
 <translation id="3262261769033093854">Mos lejo që sajtet të regjistrojnë dhe të përdorin veprimet me miun</translation>
-<translation id="2255934964289231599">Duke qenë se kjo llogari menaxhohet nga <ph name="DOMAIN"/>, nuk do të dalësh nga "Llogaria jote e Brave". Faqeshënuesit, historiku, fjalëkalimet dhe cilësimet e tua të tjera nuk do të sinkronizohen më. Sidoqoftë, të dhënat e tua të sinkronizura më parë do të qëndrojnë të ruajtura në "Llogarinë tënde të Brave" dhe mund të menaxhohen në <ph name="BEGIN_LINK"/>Panelin e Brave<ph name="END_LINK"/>.</translation>
+<translation id="2255934964289231599">Duke qenë se kjo llogari menaxhohet nga <ph name="DOMAIN"/>, nuk do të dalësh nga "Llogaria jote e Crux". Faqeshënuesit, historiku, fjalëkalimet dhe cilësimet e tua të tjera nuk do të sinkronizohen më. Sidoqoftë, të dhënat e tua të sinkronizura më parë do të qëndrojnë të ruajtura në "Llogarinë tënde të Crux" dhe mund të menaxhohen në <ph name="BEGIN_LINK"/>Panelin e Crux<ph name="END_LINK"/>.</translation>
 <translation id="3262986719682892278">Shumë i madh</translation>
 <translation id="3264544094376351444">Shkrimi sans-serif</translation>
 <translation id="3264582393905923483">Konteksti</translation>
@@ -3069,7 +3069,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="3348973040180736882">Po çngjishet</translation>
 <translation id="3349933790966648062">Gjurma e memories</translation>
 <translation id="3351472127384196879">Shto ose lokalizo butonat në stilolapsin tënd</translation>
-<translation id="2198340416484774609">Versionet e vjetra të aplikacioneve të Brave nuk do të hapen në pajisjet Mac pas dhjetorit 2022. Mund të kontrollosh nëse ofrohet një version i ri.</translation>
+<translation id="2198340416484774609">Versionet e vjetra të aplikacioneve të Crux nuk do të hapen në pajisjet Mac pas dhjetorit 2022. Mund të kontrollosh nëse ofrohet një version i ri.</translation>
 <translation id="3354972872297836698">Nuk mund të çiftohej me pajisjen <ph name="DEVICE_NAME"/>; zgjidh pajisjen për të provuar sërish</translation>
 <translation id="335581015389089642">Ligjërimi</translation>
 <translation id="3355936511340229503">Gabim në lidhje</translation>
@@ -3172,7 +3172,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="3431715928297727378"><ph name="WINDOW_TITLE"/> - <ph name="MEMORY_VALUE"/> nemorie e liruar</translation>
 <translation id="3432762828853624962">Punëtorët e përbashkët</translation>
 <translation id="3433507769937235446">Kyç kur largohesh</translation>
-<translation id="3044702330949941099">"Menaxheri i fjalëkalimeve i Brave" ka nevojë për më shumë qasje</translation>
+<translation id="3044702330949941099">"Menaxheri i fjalëkalimeve i Crux" ka nevojë për më shumë qasje</translation>
 <translation id="3434107140712555581"><ph name="BATTERY_PERCENTAGE"/>%</translation>
 <translation id="3434475275396485144">Ky cilësim menaxhohet nga administratori i telefonit</translation>
 <translation id="3434512374684753970">Audio dhe video</translation>
@@ -3479,7 +3479,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="3652181838577940678">Lokalizo butonat në stilolapsin tënd</translation>
 <translation id="3653160965917900914">Ndarjet e skedarëve në rrjet</translation>
 <translation id="3653227677390502622">Reagues</translation>
-<translation id="3653887973853407813">Kjo shtesë nuk mund të përdoret. Prindi ose kujdestari yt ka çaktivizuar "Lejet për sajtet, aplikacionet dhe shtesat" për Brave.</translation>
+<translation id="3653887973853407813">Kjo shtesë nuk mund të përdoret. Prindi ose kujdestari yt ka çaktivizuar "Lejet për sajtet, aplikacionet dhe shtesat" për Crux.</translation>
 <translation id="3653999333232393305">Vazhdo të lejosh që <ph name="HOST"/> të qaset te mikrofoni yt</translation>
 <translation id="3654045516529121250">Lexo cilësimet e qasjes</translation>
 <translation id="3654682977761834281">Të dhënat nga sajtet e integruara</translation>
@@ -3560,7 +3560,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="3708295717182051206">Titrat</translation>
 <translation id="3708684582558000260">Mos lejo që sajtet e mbyllura të përfundojnë dërgimin ose marrjen e të dhënave</translation>
 <translation id="3709244229496787112">Shfletuesi u mbyll përpara përfundimit të shkarkimit.</translation>
-<translation id="3710438437470197252">Shiko më shumë te "Disku i Brave"</translation>
+<translation id="3710438437470197252">Shiko më shumë te "Disku i Crux"</translation>
 <translation id="3710501561113687889">Për të vazhduar, <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/> do të ndajë <ph name="FIELDS_STRING"/> me këtë sajt.</translation>
 <translation id="3711931198657368127">Ngj&amp;it dhe shko te <ph name="URL"/></translation>
 <translation id="3711945201266135623">U gjetën <ph name="NUM_PRINTERS"/> printerë nga serveri i printimit</translation>
@@ -3593,7 +3593,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="3727473233247516571">Nënkorniza e memories specifike të faqes së plotë: <ph name="BACK_FORWARD_CACHE_PAGE_URL"/></translation>
 <translation id="3727558469988088200">Merr çelësat e kalimit</translation>
 <translation id="3727843212509629024">Kodi PIN është i pasaktë. Provo përsëri</translation>
-<translation id="8077319455765501118">Për të përdorur "Menaxherin e fjalëkalimeve të Brave" me macOS Keychain, rihap Brave dhe lejo qasjen për Keychain. Skedat e tua do të hapen përsëri pas rihapjes.</translation>
+<translation id="8077319455765501118">Për të përdorur "Menaxherin e fjalëkalimeve të Crux" me macOS Keychain, rihap Crux dhe lejo qasjen për Keychain. Skedat e tua do të hapen përsëri pas rihapjes.</translation>
 <translation id="3728188878314831180">Pasqyro njoftimet nga telefoni yt</translation>
 <translation id="3728572446941976198">Përmbajtjet e tua nuk do të përdoren nga shqyrtuesit njerëzorë për përmirësimin e IA-së. Organizata jote mund t'i ndryshojë këtë cilësime në çdo kohë</translation>
 <translation id="3728681439294129328">Konfiguro adresën e rrjetit</translation>
@@ -3713,7 +3713,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="380329542618494757">Emri</translation>
 <translation id="3803345858388753269">Cilësia e videos</translation>
 <translation id="3803367742635802571">Sajtet që viziton mund të mos funksionojnë siç pritet</translation>
-<translation id="380408572480438692">Aktivizimi i të dhënave të cilësisë së funksionimit do ta ndihmojë Brave që të përmirësojë sistemin me kalimin e kohës. Nuk dërgohen të dhëna deri sa të paraqesësh një raport me komente (Alt-Shift-I) dhe të përfshish të dhënat e cilësisë së funksionimit. Mund të kthehesh te ky ekran në çdo kohë për ta çaktivizuar mbledhjen.</translation>
+<translation id="380408572480438692">Aktivizimi i të dhënave të cilësisë së funksionimit do ta ndihmojë Crux që të përmirësojë sistemin me kalimin e kohës. Nuk dërgohen të dhëna deri sa të paraqesësh një raport me komente (Alt-Shift-I) dhe të përfshish të dhënat e cilësisë së funksionimit. Mund të kthehesh te ky ekran në çdo kohë për ta çaktivizuar mbledhjen.</translation>
 <translation id="3805079316250491151">Emri i ri i butonit</translation>
 <translation id="3807249107536149332"><ph name="EXTENSION_NAME"/> (ID-ja e shtesës "<ph name="EXTENSION_ID"/>") nuk lejohet në një ekran identifikimi.</translation>
 <translation id="3807747707162121253">&amp;Anulo</translation>
@@ -3752,7 +3752,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="3825635794653163640">Shfaq ikonën e aplikacionit për sinjalizimet e aplikacionit</translation>
 <translation id="3826071569074535339">Lejohen të përdorin sensorët e lëvizjes</translation>
 <translation id="3826086052025847742">Evidencat e ChromeOS Flex</translation>
-<translation id="3826440694796503677">Administratori yt ka çaktivizuar shtimin e "Llogarive të tjera të Brave"</translation>
+<translation id="3826440694796503677">Administratori yt ka çaktivizuar shtimin e "Llogarive të tjera të Crux"</translation>
 <translation id="3827548509471720579">Ndriçimi i ekranit</translation>
 <translation id="3827774300009121996">&amp;Ekran i plotë</translation>
 <translation id="3828029223314399057">Kërko faqeshënuesit</translation>
@@ -3826,11 +3826,11 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="3877209288227498506">Zgjidh që të shfaqësh përdorimin e memories dhe imazhet në kartën e pamjes paraprake pas qëndrimit pezull mbi skedë</translation>
 <translation id="3879748587602334249">Menaxheri i shkarkimeve</translation>
 <translation id="3880513902716032002">Disa nga faqet që ti viziton janë të ngarkuara paraprakisht</translation>
-<translation id="6655425225434903659">Kërko në këtë faqe me Brave</translation>
+<translation id="6655425225434903659">Kërko në këtë faqe me Crux</translation>
 <translation id="3884152383786131369">Përmbajtja e uebit që ofrohet në shumë gjuhë do të përdorë gjuhën e parë të mbështetur nga kjo listë. Këto preferenca sinkronizohen me cilësimet e shfletuesit tënd. <ph name="BEGIN_LINK_LEARN_MORE"/>Mëso më shumë<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="3885112598747515383">Përditësimet menaxhohen nga administratori yt</translation>
 <translation id="3888501106166145415">Rrjetet e lidhura Wi-Fi</translation>
-<translation id="3518294595762833244">Aktivizo "Sinkronizimin e Brave" për të përdorur "Sinkronizimin e Wi-Fi"</translation>
+<translation id="9187973175391273789">Aktivizo "Sinkronizimin e Crux" për të përdorur "Sinkronizimin e Wi-Fi"</translation>
 <translation id="389313931326656921">Cakto çelësin për veprimin “Para”</translation>
 <translation id="3893268973182382220">Ky panel nuk mund të ngarkohet tani</translation>
 <translation id="3893536212201235195">Lexo dhe ndrysho cilësimet e qasjes</translation>
@@ -3865,8 +3865,8 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="3917644013202553949">Nuk ka hapësirë ruajtëse të mjaftueshme për të sinkronizuar skedarët e tu. Provo të lirosh hapësirën.</translation>
 <translation id="3919145445993746351">Për të marrë shtesat e tua në të gjithë kompjuterët e tu, aktivizo sinkronizimin</translation>
 <translation id="3919229493046408863">Çaktivizo njoftimet kur pajisjet janë në afërsi</translation>
-<translation id="3937043680469836680">Versionet e vjetra të aplikacioneve të Brave nuk do të hapen në pajisjet Mac pas dhjetorit 2022. Kontakto me administratorin për ta përditësuar me një version të ri ose hiqe këtë aplikacion.</translation>
-<translation id="3919376399641777316">Përdor hapësirën ruajtëse të "Diskut të Brave"</translation>
+<translation id="3937043680469836680">Versionet e vjetra të aplikacioneve të Crux nuk do të hapen në pajisjet Mac pas dhjetorit 2022. Kontakto me administratorin për ta përditësuar me një version të ri ose hiqe këtë aplikacion.</translation>
+<translation id="3919376399641777316">Përdor hapësirën ruajtëse të "Diskut të Crux"</translation>
 <translation id="3919798653937160644">Faqet që shikon në këtë dritare nuk do të shfaqen në historikun e shfletuesit dhe nuk do të lenë në kompjuter gjurmë të tjera, si kuki, pasi të mbyllësh të gjitha dritaret e hapura të vizitorit. Sidoqoftë, çdo skedar që shkarkon do të ruhet.</translation>
 <translation id="3920909973552939961">Nuk lejohen të instalojnë përpunues të pagesave</translation>
 <translation id="3920938867981797493">Politikat e përditësuesit</translation>
@@ -4038,7 +4038,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="4048295959689903187">Zgjidh daljen e audios</translation>
 <translation id="4048384495227695211">Shfaq <ph name="FILE_NAME"/> në dosje</translation>
 <translation id="404894744863342743">Pasi të mbarosh me përdorimin e skedarit të shkarkuar, fshije atë që të tjerët që e përdorin këtë pajisje të mos arrijnë t'i shikojnë fjalëkalimet e tua.</translation>
-<translation id="6514195189436761077">{COUNT,plural, =1{# kontakt nuk ofrohet. Për të përdorur "Ndarjen në afërsi" me të, shto te kontaktet e tua adresën e email-it të lidhur me "Llogarinë e tij të Brave".}other{# kontakte nuk ofrohen. Për të përdorur "Ndarjen në afërsi" me ta, shto te kontaktet e tua adresën e email-it të lidhur me "Llogaritë e tyre të Brave".}}</translation>
+<translation id="6514195189436761077">{COUNT,plural, =1{# kontakt nuk ofrohet. Për të përdorur "Ndarjen në afërsi" me të, shto te kontaktet e tua adresën e email-it të lidhur me "Llogarinë e tij të Crux".}other{# kontakte nuk ofrohen. Për të përdorur "Ndarjen në afërsi" me ta, shto te kontaktet e tua adresën e email-it të lidhur me "Llogaritë e tyre të Crux".}}</translation>
 <translation id="4050225813016893843">Metoda e vërtetimit</translation>
 <translation id="4050379682069019014">"<ph name="MAIN_GESTURE"/>" mund të ketë mbivendosje me "<ph name="CONFLICTING_GESTURE"/>". Nëse është e mundur, provo të zgjedhësh një gjest tjetër.</translation>
 <translation id="4050534976465737778">Sigurohu që të dyja pajisjet të jenë të shkyçura, pranë njëra-tjetrës, si dhe ta kenë të aktivizuar Bluetooth-in. Nëse po ndan me një Chromebook që nuk është në kontaktet e tua, sigurohu që ta ketë të aktivizuar dukshmërinë e "Ndarjes në afërsi" (hap zonën e statusit, më pas zgjidh dukshmërinë "Në afërsi"). <ph name="LINK_BEGIN"/>Mëso më shumë<ph name="LINK_END"/></translation>
@@ -4095,7 +4095,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="4095507791297118304">Ekrani kryesor</translation>
 <translation id="4096421352214844684">Lidh automatikisht me zonën e qasjes për internet të telefonit tënd.</translation>
 <translation id="4096797685681362305">Shikuar javën e kaluar</translation>
-<translation id="4888839742663123585">Kërko në Brave</translation>
+<translation id="4888839742663123585">Kërko në Crux</translation>
 <translation id="4098667039111970300">Veglat e stilolapsit në shiritin e veglave</translation>
 <translation id="4100020874626534113">Lejo caktimin elastik të shenjës diakritike. Për shembull, mund të shkruash “anhs” ose “asnh” për të marrë “ánh”.</translation>
 <translation id="4100733287846229632">Hapësira në pajisje jashtëzakonisht e ulët</translation>
@@ -4336,7 +4336,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="429344752071832554">Anulo fokusimin e grupit</translation>
 <translation id="4294392694389031609"><ph name="FILE_NAME"/> u fshi nga historiku i shkarkimeve, por është akoma në pajisjen tënde</translation>
 <translation id="429530814437327574">Shfaq në stivë</translation>
-<translation id="4295979599050707005">Identifikohu përsëri për të konfirmuar se llogaria jote <ph name="USER_EMAIL"/> mund të përdoret me uebsajtet, aplikacionet dhe shtesat në Brave dhe në Google Play. Gjithashtu edhe mund ta heqësh këtë llogari. <ph name="LINK_BEGIN"/>Mëso më shumë<ph name="LINK_END"/></translation>
+<translation id="4295979599050707005">Identifikohu përsëri për të konfirmuar se llogaria jote <ph name="USER_EMAIL"/> mund të përdoret me uebsajtet, aplikacionet dhe shtesat në Crux dhe në Google Play. Gjithashtu edhe mund ta heqësh këtë llogari. <ph name="LINK_BEGIN"/>Mëso më shumë<ph name="LINK_END"/></translation>
 <translation id="4296632172536745000">Fjalëkalimi yt origjinal për këtë sajt është gjetur në një nxjerrje publike të paautorizuar të të dhënave. Më <ph name="DATE"/>, ti kërkove që "<ph name="BRAND"/>" ta ndryshojë automatikisht fjalëkalimin tënd për ty.</translation>
 <translation id="4297219207642690536">Rinis dhe rivendos</translation>
 <translation id="4297813521149011456">Rrotullimi i ekranit</translation>
@@ -4421,7 +4421,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="4363262124589131906">Skedarët e rinj te "Disku im" nuk do të sinkronizohen më automatikisht në këtë Chromebook</translation>
 <translation id="4364129298304269786">Sajtet mund të përdorin një shërbim për mbrojtjen e përmbajtjeve për të luajtur përmbajtje që janë të mbrojtura nga të drejtat e autorit</translation>
 <translation id="4364327530094270451">Pjepër</translation>
-<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 artikull është ruajtur vetëm në këtë pajisje. Për ta përdorur atë në pajisje të tjera, ruaje në "Llogarinë tënde të Brave".}other{{ITEM_COUNT} artikuj janë ruajtur vetëm në këtë pajisje. Për t'i përdorur në pajisjet e tua të tjera, ruaji në "Llogarinë tënde të Brave".}}</translation>
+<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 artikull është ruajtur vetëm në këtë pajisje. Për ta përdorur atë në pajisje të tjera, ruaje në "Llogarinë tënde të Crux".}other{{ITEM_COUNT} artikuj janë ruajtur vetëm në këtë pajisje. Për t'i përdorur në pajisjet e tua të tjera, ruaji në "Llogarinë tënde të Crux".}}</translation>
 <translation id="4364567974334641491"><ph name="APP_NAME"/> po ndan një dritare.</translation>
 <translation id="4364830672918311045">Shfaq njoftimet</translation>
 <translation id="4367971618859387374">Emri prezantues</translation>
@@ -4441,7 +4441,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="4378363201814870400">Menaxho informacionet e plotësimit automatik për shfletim më të shpejtë - informacionet si fjalëkalimet, mënyrat e pagesës, adresat dhe kartat e identitetit</translation>
 <translation id="4378551569595875038">Po lidhet...</translation>
 <translation id="4378589147979399051">Kontrollo kursorin e miut me tastierën tënde kryesore</translation>
-<translation id="30088850081141729">Pyet Brave rreth "<ph name="SEARCH_TERMS"/>"</translation>
+<translation id="30088850081141729">Pyet Crux rreth "<ph name="SEARCH_TERMS"/>"</translation>
 <translation id="4379097572583973456">Një sajt gjithashtu mund të integrojë përmbajtje nga sajte të tjera, si p.sh imazhe, reklama dhe tekste. Këto sajte të tjera mund të ruajnë të dhëna po ashtu.</translation>
 <translation id="4379281552162875326">Të çinstalohet "<ph name="APP_NAME"/>"?</translation>
 <translation id="4379623957571212011">Zgjidh një imazh për ta zbatuar në çast temën</translation>
@@ -4501,7 +4501,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="44137799675104237">Dëgjo tekstin me zë natyral</translation>
 <translation id="4414051792721275732">Kur kryen një gjest për të klikuar, shpejtësia e miut do të zvogëlohet për të ofruar më shumë kontroll. Kryeje përsëri gjestin për të përfunduar klikimin.</translation>
 <translation id="441418754432585599"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="KEY"/></translation>
-<translation id="5749788945734786627">Menaxho "Llogarinë tënde të Brave"</translation>
+<translation id="5749788945734786627">Menaxho "Llogarinë tënde të Crux"</translation>
 <translation id="4415815425191869676">Mbaji gjithmonë aktive këto sajte</translation>
 <translation id="4416582610654027550">Shkruaj një URL të vlefshme</translation>
 <translation id="4417555042033340400">{NUM_TABS,plural, =1{Vendos në pauzë këtë skedë}other{Vendos në pauzë këto skeda}}</translation>
@@ -4651,7 +4651,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="4553526521109675518">Duhet të rinisësh pajisjen tënde Chromebook për të ndryshuar gjuhën e pajisjes. <ph name="BEGIN_LINK_LEARN_MORE"/>Mëso më shumë<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="4553807334824079753">Kërkohet një version i ri i këtij aplikacioni</translation>
 <translation id="4555769855065597957">Hije</translation>
-<translation id="4808253054156608144">Për të ruajtur fjalëkalimet në "Llogarinë tënde të Brave", identifikohu dhe aktivizo sinkronizimin.</translation>
+<translation id="4808253054156608144">Për të ruajtur fjalëkalimet në "Llogarinë tënde të Crux", identifikohu dhe aktivizo sinkronizimin.</translation>
 <translation id="4556072422434361369"><ph name="SENDER_NAME"/> ka ndarë një fjalëkalim me ty për <ph name="WEBSITE_NAME"/>. Mund ta përdorësh atë në formularin e identifikimit.</translation>
 <translation id="4558542033859106586">Po hapen në <ph name="TARGET_APP"/></translation>
 <translation id="4558946868955275132">Vetëm aplikacionet që mbështetin zgjedhjen e gjuhës shfaqen këtu</translation>
@@ -4703,7 +4703,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="4589197033939192905">Me sa duket <ph name="PASSWORD_DOMAIN"/> dhe <ph name="DOMAIN"/> janë të lidhura. Sigurohu që i beson <ph name="DOMAIN"/> përpara se të përdorësh fjalëkalimin tënd.</translation>
 <translation id="4589713469967853491">Evidencat janë shkruar me sukses te direktoria "Shkarkimet".</translation>
 <translation id="459204634473266369">Nuk u ruajt asnjë pajisje te <ph name="PRIMARY_EMAIL"/></translation>
-<translation id="1653778465074725875">Pyet Brave për këtë imazh</translation>
+<translation id="1653778465074725875">Pyet Crux për këtë imazh</translation>
 <translation id="4592891116925567110">Aplikacioni për vizatimin me stilolaps</translation>
 <translation id="4593021220803146968">&amp;Shko te <ph name="URL"/></translation>
 <translation id="4593962599442730215">Ndrysho preferencat</translation>
@@ -4725,7 +4725,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="4608500690299898628">&amp;Gjej...</translation>
 <translation id="4609164937357979319">Zgjedhja e llogarisë</translation>
 <translation id="4610022258080608778">Shkurtorja e modifikimit të zgjedhjes</translation>
-<translation id="5734301252738777383">Kërko në këtë faqe me Brave</translation>
+<translation id="5734301252738777383">Kërko në këtë faqe me Crux</translation>
 <translation id="4610493438923139095">Jo e besuar</translation>
 <translation id="4610637590575890427">Mos dëshiron të shkosh te <ph name="SITE"/>?</translation>
 <translation id="4611619000650855880">Kur butoni i majtë i miut është i zgjedhur, përdor “/” për të klikuar dy herë</translation>
@@ -4740,7 +4740,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="4619910360235236556">&amp;Printo zgjedhjen e tekstit...</translation>
 <translation id="4620757807254334872">miu</translation>
 <translation id="4620809267248568679">Ky cilësim është detyruar nga një shtesë.</translation>
-<translation id="6043913159431614914">Mund të kërkosh në këtë faqe me Brave për të marrë informacione të dobishme shtesë</translation>
+<translation id="6043913159431614914">Mund të kërkosh në këtë faqe me Crux për të marrë informacione të dobishme shtesë</translation>
 <translation id="4622051949285931942">Të çaktivizohen përditësimet automatike?</translation>
 <translation id="4623167406982293031">Verifiko llogarinë</translation>
 <translation id="4623894491222334521">Dokumentet e identitetit</translation>
@@ -4811,7 +4811,7 @@ Për ndihmë lidhur me zgjidhjen e problemeve të transmetimit, drejtohu te <ph 
 <translation id="4676595058027112862">Phone Hub. Mëso më shumë</translation>
 <translation id="4676616966096505747">Disa të dhëna nuk janë ruajtur ende në llogarinë tënde</translation>
 <translation id="4677772697204437347">Memoria GPU</translation>
-<translation id="467809019005607715">Diapozitivat e Brave</translation>
+<translation id="467809019005607715">Diapozitivat e Crux</translation>
 <translation id="4678848110205818817">Kartë krediti/debiti</translation>
 <translation id="4679018849559620189">Kjo të ndihmon që të qasesh te çelësat e ruajtur të kalimit në çdo pajisje</translation>
 <translation id="467907880657121641">iPhone</translation>
@@ -4992,7 +4992,7 @@ Përdor Ctrl + Alt + "Ul ndriçimin" për ta zvogëluar.</translation>
 <translation id="4814114628197290459">Fshi numrin IBAN</translation>
 <translation id="4814378367953456825">Fut një emër për këtë gjurmë gishti</translation>
 <translation id="4816336393325437908">{COUNT,plural, =1{U fshi 1 faqëshënues}other{U fshinë {COUNT} faqeshënues}}</translation>
-<translation id="481689174647911539">Ky skedar mund të jetë një virus ose softuer keqdashës.<ph name="LINE_BREAK"/>Mund ta dërgosh atë te "Shfletimi i sigurt i Brave" për të kontrolluar nëse nuk është i sigurt. Skanimet zakonisht zgjasin disa sekonda.</translation>
+<translation id="481689174647911539">Ky skedar mund të jetë një virus ose softuer keqdashës.<ph name="LINE_BREAK"/>Mund ta dërgosh atë te "Shfletimi i sigurt i Crux" për të kontrolluar nëse nuk është i sigurt. Skanimet zakonisht zgjasin disa sekonda.</translation>
 <translation id="4818449958253566215">Po shtohet te menyja Start</translation>
 <translation id="481852950686014162">Vazhdo aty ku e ke lënë në Gemini dhe në "Modalitetin e IA-së"</translation>
 <translation id="4819323978093861656">{0,plural, =0{Po mbyllet tani.}=1{Do të mbyllet pas: 1 sekonde}other{Do të mbyllet pas: # sekondash}}</translation>
@@ -5004,7 +5004,7 @@ Përdor Ctrl + Alt + "Ul ndriçimin" për ta zvogëluar.</translation>
 <translation id="4823484602432206655">Lexo dhe ndrysho cilësimet e përdoruesit dhe të pajisjes</translation>
 <translation id="4824037980212326045">Rezervimi dhe restaurimi i Linux</translation>
 <translation id="4824263260587281352">Ndrysho kombinimin e tastit <ph name="KEY_COMBINATION"/></translation>
-<translation id="8721059978774585764">Llogaria e Brave: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
+<translation id="8721059978774585764">Llogaria e Crux: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
 <translation id="4824958205181053313">Të anulohet sinkronizimi?</translation>
 <translation id="5987361654425302510">Mëso më shumë rreth Crux Root Store në një skedë të re.</translation>
 <translation id="4825532258163983651">Çelësi i kalimit nuk mund të fshihet</translation>
@@ -5012,7 +5012,7 @@ Përdor Ctrl + Alt + "Ul ndriçimin" për ta zvogëluar.</translation>
 <translation id="4669521519473361101">Crux Root Store përmban certifikatat nga autoritetet e certifikatave që janë të besuara nga Chrome Root Program dhe rishikohet në mënyrë të vazhdueshme.</translation>
 <translation id="4827283332383516812">Fshi kartën</translation>
 <translation id="4827675678516992122">Nuk mund të lidhej</translation>
-<translation id="4536267179863600153">Kontrolli drejtshkrimor i përmirësuar në shfletuesin Brave (teksti dërgohet te Brave për sugjerime për drejtshkrimin)</translation>
+<translation id="4536267179863600153">Kontrolli drejtshkrimor i përmirësuar në shfletuesin Crux (teksti dërgohet te Crux për sugjerime për drejtshkrimin)</translation>
 <translation id="4827904420700932487">Krijo kodin QR për këtë imazh</translation>
 <translation id="4827970183019354123">Kontrolluesi i URL-së</translation>
 <translation id="4828567746430452681">"<ph name="EXTENSION_NAME"/>" nuk mbështetet më</translation>
@@ -5023,7 +5023,7 @@ Përdor Ctrl + Alt + "Ul ndriçimin" për ta zvogëluar.</translation>
 <translation id="4835598628985424375">Rrudh buzët me njëra-tjetrën</translation>
 <translation id="4835677468087803981">Fshihe kodin PIN</translation>
 <translation id="4836504898754963407">Menaxho gjurmët e gishtave</translation>
-<translation id="7528143959514158804">Të ndryshohet përsëri në "Kërko në Brave"?</translation>
+<translation id="5874707827918919153">Të ndryshohet përsëri në "Kërko në Crux"?</translation>
 <translation id="4838170306476614339">Shiko fotografitë, mediat dhe njoftimet e telefonit tënd</translation>
 <translation id="4838327282952368871">Si në ëndërr</translation>
 <translation id="4838836835474292213">Qasja për leximin e kujtesës së fragmenteve u lejua</translation>
@@ -5059,7 +5059,7 @@ Përdor Ctrl + Alt + "Ul ndriçimin" për ta zvogëluar.</translation>
 <translation id="4854603338816296098">Adresa u hoq</translation>
 <translation id="485480310608090163">Cilësime dhe leje të tjera</translation>
 <translation id="4857304314344645169">Shiko një shpjegim hap pas hapi të çdo problemi</translation>
-<translation id="1913048435257025864">Pyet Brave rreth faqes së mëparshme: <ph name="PAGE_TITLE"/></translation>
+<translation id="1913048435257025864">Pyet Crux rreth faqes së mëparshme: <ph name="PAGE_TITLE"/></translation>
 <translation id="485806788160414322">Luaj ose vendos në pauzë median</translation>
 <translation id="4858913220355269194">Maradona</translation>
 <translation id="4860012864737017059">Skeda e fundit</translation>
@@ -5124,7 +5124,7 @@ Përdor Ctrl + Alt + "Ul ndriçimin" për ta zvogëluar.</translation>
 <translation id="4895799941222633551">Krijo &amp;shkurtoren...</translation>
 <translation id="4898913189644355814">Një sajt mund të ruajë gjuhën tënde të preferuar ose artikujt që dëshiron të blesh. Këto informacione i ofrohen sajtit dhe nëndomeneve të tij.</translation>
 <translation id="4899052647152077033">Shkëmbe ngjyrat</translation>
-<translation id="4899813415889597597">Nuk mund të lidhej me llogarinë tënde të "Diskut të Brave"</translation>
+<translation id="4899813415889597597">Nuk mund të lidhej me llogarinë tënde të "Diskut të Crux"</translation>
 <translation id="490031510406860025">Nuk lejohet në këtë sajt</translation>
 <translation id="490051679772058907"><ph name="REFRESH_RATE"/> Hz - të gërshetuara</translation>
 <translation id="4900652253009739885">Nuk mund të hiqet çelësi i vetëm i caktuar për veprimin "Zgjidh". Shtyp një tast çfarëdo për veprimin "<ph name="RESPONSE"/>".</translation>
@@ -5231,7 +5231,7 @@ Përdor Ctrl + Alt + "Ul ndriçimin" për ta zvogëluar.</translation>
 <translation id="4980805016576257426">Kjo shtesë përmban një softuer keqdashës.</translation>
 <translation id="1155815349907965796">Fjalëkalimi yt nuk është ndarë. Kontrollo lidhjen e internetit dhe sigurohu që të jesh i identifikuar në Crux. Më pas provo përsëri.</translation>
 <translation id="498624032394115435">Çdo person që ka lidhjen mund të modifikojë të gjitha skedat.</translation>
-<translation id="6814280300414171363">Mund të zgjedhësh gjithmonë se çfarë do të sinkronizosh te cilësimet. Brave mund t'i personalizojë "Kërko" dhe shërbimet e tjera bazuar në historikun tënd.</translation>
+<translation id="6814280300414171363">Mund të zgjedhësh gjithmonë se çfarë do të sinkronizosh te cilësimet. Crux mund t'i personalizojë "Kërko" dhe shërbimet e tjera bazuar në historikun tënd.</translation>
 <translation id="4986728572522335985">Kjo do të fshijë të gjitha të dhënat në çelësin e sigurisë, duke përfshirë kodin e tij PIN</translation>
 <translation id="4988526792673242964">Faqet</translation>
 <translation id="4989479404508898003">Mund të kërkosh te historiku i shfletimit bazuar në përmbajtjen e përgjithshme të faqes, jo vetëm me URL-në dhe titullin e faqes, dhe të shikosh rezultate të përmirësuara</translation>
@@ -5250,7 +5250,7 @@ Përdor Ctrl + Alt + "Ul ndriçimin" për ta zvogëluar.</translation>
 <translation id="4997086284911172121">Nuk ka lidhje me internetin.</translation>
 <translation id="4998430619171209993">Aktiv</translation>
 <translation id="4999804342505941663">Aktivizo "Mos shqetëso"</translation>
-<translation id="2033688757301422080">"Modaliteti i IA-së" i "Kërko në Brave"</translation>
+<translation id="2033688757301422080">"Modaliteti i IA-së" i "Kërko në Crux"</translation>
 <translation id="5001526427543320409">Kukit e palëve të treta</translation>
 <translation id="5003070249435823986">Përdor gjestin për të kaluar në modalitetin e lëvizjes dhe më pas lëviz kokën në drejtimin në të cilin dëshiron të lëvizësh. Përdor përsëri gjestin për të dalë nga modaliteti i lëvizjes.</translation>
 <translation id="5003993274120026347">Fjalia tjetër</translation>
@@ -5281,7 +5281,7 @@ Përdor Ctrl + Alt + "Ul ndriçimin" për ta zvogëluar.</translation>
 <translation id="5022206631034207923">Ekrani i kyçjes, kontrollet</translation>
 <translation id="5024511550058813796">Do të kesh historikun në të gjitha pajisjet e sinkronizuara, në mënyrë që të vazhdosh atë që po bëje</translation>
 <translation id="5024992827689317672">Të dhënat u fshinë</translation>
-<translation id="5026492829171796515">Identifikohu për të shtuar një "Llogari të Brave"</translation>
+<translation id="5026492829171796515">Identifikohu për të shtuar një "Llogari të Crux"</translation>
 <translation id="5026806129670917316">Aktivizo Wi-Fi</translation>
 <translation id="5026874946691314267">Mos e trego më këtë</translation>
 <translation id="5027550639139316293">Dërgo certifikatën me mail</translation>
@@ -5289,7 +5289,7 @@ Përdor Ctrl + Alt + "Ul ndriçimin" për ta zvogëluar.</translation>
 <translation id="5031769842769721381">{SELECTED_ITEMS,plural, =0{Adresat}=1{Adresat ({SELECTED_ITEMS})}other{Adresat ({SELECTED_ITEMS})}}</translation>
 <translation id="5032430150487044192">Kodi QR nuk mund të krijohet</translation>
 <translation id="5033137252639132982">Nuk lejohen të përdorin sensorët e lëvizjes</translation>
-<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> mund të përdorë "Menaxherin e fjalëkalimeve të Brave" për t'u identifikuar për ty. <ph name="BEGIN_LINK"/>Mëso se si i administron <ph name="ACTOR_NAME"/> të dhënat e tua<ph name="END_LINK"/></translation>
+<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> mund të përdorë "Menaxherin e fjalëkalimeve të Crux" për t'u identifikuar për ty. <ph name="BEGIN_LINK"/>Mëso se si i administron <ph name="ACTOR_NAME"/> të dhënat e tua<ph name="END_LINK"/></translation>
 <translation id="5035846135112863536">Zgjidh "Më shumë detaje" më poshtë për të marrë më shumë informacione nga <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/>.</translation>
 <translation id="5037676449506322593">Përzgjidhi të gjitha</translation>
 <translation id="5038621320029329200">Certifikatat e besuara</translation>
@@ -5404,7 +5404,7 @@ Përdor Ctrl + Alt + "Ul ndriçimin" për ta zvogëluar.</translation>
 <translation id="5119173345047096771">Mozilla Firefox</translation>
 <translation id="5120886753782992638">Kliko këtu për të vizituar <ph name="APPROVED_URL"/></translation>
 <translation id="5121130586824819730">Disku është plot. Ruaje në një vend tjetër ose liro pak vend në disk.</translation>
-<translation id="2995025030822668865">"Kërko në Brave" në panelin anësor</translation>
+<translation id="2995025030822668865">"Kërko në Crux" në panelin anësor</translation>
 <translation id="5123433949759960244">Basketboll</translation>
 <translation id="5125714798187802869">Aktivizo</translation>
 <translation id="5125751979347152379">URL e pavlefshme.</translation>
@@ -5419,11 +5419,11 @@ Përdor Ctrl + Alt + "Ul ndriçimin" për ta zvogëluar.</translation>
 <translation id="5130080518784460891">Eten</translation>
 <translation id="5130675701626084557">Profili nuk mund të shkarkohej. Provo përsëri më vonë ose kontakto me operatorin celular për ndihmë.</translation>
 <translation id="5131591206283983824">Zvarritja me trokitje e bllokut me prekje</translation>
-<translation id="112893101983775894">Qasja te përmbajtjet e "Diskut të Brave" kryhet vetëm për të ofruar këtë veçori të kërkimit të skedarëve. Ato nuk përdoren për të përmirësuar "Kërko me Brave". Brave nuk do të qaset te përmbajtjet e tua të "Diskut të Brave", përveçse nëse ngarkon shprehimisht një skedar.</translation>
+<translation id="112893101983775894">Qasja te përmbajtjet e "Diskut të Crux" kryhet vetëm për të ofruar këtë veçori të kërkimit të skedarëve. Ato nuk përdoren për të përmirësuar "Kërko me Crux". Crux nuk do të qaset te përmbajtjet e tua të "Diskut të Crux", përveçse nëse ngarkon shprehimisht një skedar.</translation>
 <translation id="5133035646508467110">Nëse e ndan këtë pajisje me të tjerët, mund të përdorësh gjurmën e gishtit për të verifikuar që je ti sa herë që përdor një fjalëkalim të ruajtur</translation>
 <translation id="5135533361271311778">Artikulli i faqeshënuesve nuk mund të krijohej.</translation>
 <translation id="513555878193063507">Shto një APN të re</translation>
-<translation id="3013375958255760305">Kërko në këtë imazh me Brave</translation>
+<translation id="3013375958255760305">Kërko në këtë imazh me Crux</translation>
 <translation id="5136343472380336530">Sigurohu që të dyja pajisjet të jenë të shkyçura, pranë njëra-tjetrës, si dhe të kenë të aktivizuar Bluetooth-in. <ph name="LINK_BEGIN"/>Mëso më shumë<ph name="LINK_END"/></translation>
 <translation id="5136529877787728692">F7</translation>
 <translation id="5138227688689900538">Shfaq më pak</translation>
@@ -5503,7 +5503,7 @@ Përdor Ctrl + Alt + "Ul ndriçimin" për ta zvogëluar.</translation>
 <translation id="519185197579575131">Përdor QT</translation>
 <translation id="5192062846343383368">Hap aplikacionin Family Link për të shikuar cilësimet e mbikëqyrjes</translation>
 <translation id="5193602404493965468">* Kërkohet "<ph name="FIELD_LIST"/>"</translation>
-<translation id="5193978546360574373">Kjo do të heqë qasjen te "Disku i Brave" në këtë Chromebook, duke përfshirë qasjen te çdo skedar që është bërë i disponueshëm offline</translation>
+<translation id="5193978546360574373">Kjo do të heqë qasjen te "Disku i Crux" në këtë Chromebook, duke përfshirë qasjen te çdo skedar që është bërë i disponueshëm offline</translation>
 <translation id="5195074424945754995">URL-të që përputhen me këto rregulla nuk do të aktivizojnë një çelës shfletuesi dhe mund të hapen në <ph name="BROWSER_NAME"/> ose <ph name="ALTERNATIVE_BROWSER_NAME"/>.</translation>
 <translation id="5196790039230503600">Përdor gjestin dhe më pas lëviz kokën për të treguar se ku dëshiron ta lëshosh artikullin. Përdor përsëri gjestin për ta lëshuar atë.</translation>
 <translation id="5197255632782567636">Interneti</translation>
@@ -5551,7 +5551,7 @@ Përdor Ctrl + Alt + "Ul ndriçimin" për ta zvogëluar.</translation>
 <translation id="5228704301508740018">{GROUP_COUNT,plural, =1{Të anulohet grupimi për grupin e skedave?}other{Të anulohet grupimi për grupet e skedave?}}</translation>
 <translation id="5230190638672215545">Shkruaj "uow" për të marrë "ươ"</translation>
 <translation id="5230516054153933099">Dritare</translation>
-<translation id="5232714764496316200">Merr ndihmë për detyrat e shtëpisë me "Lenten e Brave"</translation>
+<translation id="5232714764496316200">Merr ndihmë për detyrat e shtëpisë me "Lenten e Crux"</translation>
 <translation id="5233231016133573565">ID-ja e procesit</translation>
 <translation id="5233638681132016545">Skedë e re</translation>
 <translation id="5233736638227740678">&amp;Ngjit</translation>
@@ -5594,7 +5594,7 @@ Përdor Ctrl + Alt + "Ul ndriçimin" për ta zvogëluar.</translation>
 <translation id="5269659747698455324">Shkyç çelësat e kalimit</translation>
 <translation id="5269977353971873915">Printimi dështoi</translation>
 <translation id="5271124474068841290">Ndan skedën aktuale me Gemini, edhe ndërsa ti i ndërron skedat. Të dhënat e tua nuk përdoren për të përmirësuar modelet e IA-së gjeneruese.</translation>
-<translation id="5271578170655641944">Të hiqet qasje te "Disku i Brave"?</translation>
+<translation id="5271578170655641944">Të hiqet qasje te "Disku i Crux"?</translation>
 <translation id="527335345740023523">Aktualisht ke <ph name="NUMBERED_ITEM_1"/>, <ph name="NUMBERED_ITEM_2"/>, <ph name="NUMBERED_ITEM_3"/> dhe të tjera. Organizata jote, <ph name="ACCOUNT_MANAGER"/>, do të mund t'i shikojë dhe menaxhojë këto të dhëna.</translation>
 <translation id="5273806377963980154">Modifiko URL-në e sajtit</translation>
 <translation id="5275084684151588738">Fjalorët e përdoruesit</translation>
@@ -5637,7 +5637,7 @@ Përdor Ctrl + Alt + "Ul ndriçimin" për ta zvogëluar.</translation>
 <translation id="5298315677001348398">Dëshiron që të vazhdosh dhe ta lejosh këtë softuer që të bëjë ndryshime në pajisjen tënde?</translation>
 <translation id="5299109548848736476">Mos gjurmo</translation>
 <translation id="5299558715747014286">Shiko dhe menaxho grupet e skedave</translation>
-<translation id="5300667117276823109">As bisedat e tua me Gemini dhe as <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>të dhënat e tua të Brave Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> nuk do të shqyrtohen apo përdoren për të përmirësuar modelet e IA-së gjeneruese. Gemini është IA dhe mund të bëjë gabime.</translation>
+<translation id="5300667117276823109">As bisedat e tua me Gemini dhe as <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>të dhënat e tua të Crux Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> nuk do të shqyrtohen apo përdoren për të përmirësuar modelet e IA-së gjeneruese. Gemini është IA dhe mund të bëjë gabime.</translation>
 <translation id="5301398529256275325">Provo të kërkosh gjëra të tilla si "përmblidh këtë faqe" ose bëj pyetjen tënde.</translation>
 <translation id="5301954838959518834">Në rregull, kuptova.</translation>
 <translation id="5302032366299160685">Prit që skedari të hapet para se të provosh përsëri</translation>
@@ -5873,7 +5873,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="5493792505296048976">ekrani aktiv</translation>
 <translation id="5494016731375030300">Skedat e mbyllura së fundmi</translation>
 <translation id="5494362494988149300">Hape kur të &amp;përfundosh</translation>
-<translation id="5494439739088303974">Përdor "Lenten e Brave" për të pyetur për çdo tekst ose imazh në faqe</translation>
+<translation id="5494439739088303974">Përdor "Lenten e Crux" për të pyetur për çdo tekst ose imazh në faqe</translation>
 <translation id="7770686199113631429">Verifiko që je ti për ta marrë atë në të gjitha pajisjet me "Llogarinë tënde të Crux"</translation>
 <translation id="5494920125229734069">Zgjidh të gjitha</translation>
 <translation id="5495466433285976480">Kjo do të heqë të gjithë përdoruesit lokalë, skedarët, të dhënat dhe cilësimet e tjera pas rinisjes së radhës. Të gjithë përdoruesit do të duhet të identifikohen sërish.</translation>
@@ -5895,7 +5895,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="5501809658163361512">{COUNT,plural, =1{Marrja nga <ph name="DEVICE_NAME"/> dështoi: <ph name="ATTACHMENTS"/>}other{Marrja nga <ph name="DEVICE_NAME"/> dështoi: <ph name="ATTACHMENTS"/>}}</translation>
 <translation id="5501979953419946416">Shkruaj diçka të re</translation>
 <translation id="5502500733115278303">Importuar nga Firefox</translation>
-<translation id="8276179085852351028">Kërko në këtë imazh me Brave</translation>
+<translation id="8276179085852351028">Kërko në këtë imazh me Crux</translation>
 <translation id="5503910407200952415">{NUM_PROFILES,plural, =1{&amp;Mbylle këtë profil}other{&amp;Mbylle këtë profil (# dritare)}}</translation>
 <translation id="5503982651688210506">Vazhdo të lejosh që <ph name="HOST"/> të përdorë dhe të lëvizë kamerën dhe të përdorë mikrofonin</translation>
 <translation id="5505307013568720083">Nuk ka bojë</translation>
@@ -6040,7 +6040,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="5623842676595125836">Ditari</translation>
 <translation id="5624120631404540903">Menaxho fjalëkalimet</translation>
 <translation id="5624959475330585145">Pyet para përdorimit të lidhjeve të pasigurta</translation>
-<translation id="5625225435499354052">Modifiko në Brave Pay</translation>
+<translation id="5625225435499354052">Modifiko në Crux Pay</translation>
 <translation id="5627832140542566187">Orientimi i ekranit</translation>
 <translation id="5628434207686266338">Cakto fjalëkalimin e pajisjes</translation>
 <translation id="562935524653278697">Administratori yt ka çaktivizuar sinkronizimin e faqeshënuesve, historikut, fjalëkalimeve dhe cilësimeve të tua të tjera.</translation>
@@ -6069,7 +6069,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="5645369002069651355">Email-i po verifikohet</translation>
 <translation id="5646376287012673985">Vendndodhja</translation>
 <translation id="5646558797914161501">Biznesmen</translation>
-<translation id="3783963471691739258">Kërko në Brave për "<ph name="SEARCH_TERMS"/>"</translation>
+<translation id="3783963471691739258">Kërko në Crux për "<ph name="SEARCH_TERMS"/>"</translation>
 <translation id="5647989922796038257">Ndaj po ashtu të gjitha daljet e audios</translation>
 <translation id="5648021990716966815">Fisha e mikrofonit</translation>
 <translation id="5648166631817621825">7 ditët e fundit</translation>
@@ -6079,7 +6079,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="565461030474814383">Të ruhet te llogaria?</translation>
 <translation id="5654751240928365405">Kjo shtesë u çaktivizua sepse nuk mbështetet më</translation>
 <translation id="5655823808357523308">Rregullo se si shfaqen ngjyrat në ekranin tënd</translation>
-<translation id="4196805003686694274">Dërgo komentet te Brave</translation>
+<translation id="4196805003686694274">Dërgo komentet te Crux</translation>
 <translation id="5656944594833183876">Merr ndihmë për detyrat e tua</translation>
 <translation id="5659593005791499971">Mail-i</translation>
 <translation id="5663459693447872156">Kalo automatikisht në gjysmë-largësi</translation>
@@ -6148,7 +6148,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="5724723163580775373">Fokus i madh</translation>
 <translation id="5725112283692663422">Dërgo komente për "Krijo temë me IA"</translation>
 <translation id="5727728807527375859">Shtesat, aplikacionet dhe temat mund ta dëmtojnë kompjuterin tënd. Je i sigurt se dëshiron të vazhdosh?</translation>
-<translation id="5538728979139612034">Skedat ndahen për përgjigje më të përshtatshme. Brave përdor përmbajtjen dhe URL-në e skedës që ke hapur kur ti fillon një bisedë të re. Mund ta ndryshosh këtë cilësim në çdo kohë.</translation>
+<translation id="5538728979139612034">Skedat ndahen për përgjigje më të përshtatshme. Crux përdor përmbajtjen dhe URL-në e skedës që ke hapur kur ti fillon një bisedë të re. Mund ta ndryshosh këtë cilësim në çdo kohë.</translation>
 <translation id="2107224060567800228">Shërbimet e lidhura të Crux</translation>
 <translation id="5729712731028706266">&amp;Shiko</translation>
 <translation id="5731247495086897348">Ngj&amp;it dhe vazhdo</translation>
@@ -6184,7 +6184,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="5758631781033351321">Këtu do të gjesh listën tënde të leximit</translation>
 <translation id="5759397201362801675">Zgjidh një gjendje shpirtërore</translation>
 <translation id="5759728514498647443">Dokumentet që dërgon për printim nëpërmjet <ph name="APP_NAME"/> mund të lexohen nga <ph name="APP_NAME"/>.</translation>
-<translation id="479627652412010603">Fshi gjithashtu të dhënat e shfletimit (<ph name="URL"/>), gjë që mund të të bëjë të dalësh nga llogaria në Brave.com. <ph name="LEARN_MORE"/></translation>
+<translation id="1078284875970359597">Fshi gjithashtu të dhënat e shfletimit (<ph name="URL"/>), gjë që mund të të bëjë të dalësh nga llogaria në Crux.com. <ph name="LEARN_MORE"/></translation>
 <translation id="576283132499202180">Për të qëndruar më i sigurt online me zgjedhjet e prindit tënd, identifikohu në profilin tënd si <ph name="USER_EMAIL"/></translation>
 <translation id="5763175484528521679">Gabim në përditësim</translation>
 <translation id="5763751966069581670">Nuk u gjet asnjë pajisje USB</translation>
@@ -6204,7 +6204,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="5776450228446082914">Lista e sajteve që mund të hapen në secilindo shfletues.</translation>
 <translation id="5776571780337000608">Tani mund të hapësh dhe të modifikosh skedarët e mbështetur me këtë aplikacion nga shfletuesi yt i skedarëve ose aplikacione të tjera. Për të kontrolluar se cilët skedarë hapin këtë aplikacion si parazgjedhje, <ph name="BEGIN_LINK"/>mëso se si të caktosh aplikacionet e parazgjedhura në pajisjen tënde<ph name="END_LINK"/>.</translation>
 <translation id="4846204067081059585">Hap Crux</translation>
-<translation id="5778491106820461378">Mund t'i menaxhosh "Llogaritë e Brave" ku je i identifikuar nga <ph name="LINK_BEGIN"/>Cilësimet<ph name="LINK_END"/>. Lejet që u ke dhënë sajteve të uebit dhe aplikacioneve mund të zbatohen për të gjitha llogaritë. Nëse nuk dëshiron që sajtet ose aplikacionet të kenë qasje tek informacionet e llogarisë sate, mund të identifikohesh në <ph name="DEVICE_TYPE"/> si vizitor.</translation>
+<translation id="5778491106820461378">Mund t'i menaxhosh "Llogaritë e Crux" ku je i identifikuar nga <ph name="LINK_BEGIN"/>Cilësimet<ph name="LINK_END"/>. Lejet që u ke dhënë sajteve të uebit dhe aplikacioneve mund të zbatohen për të gjitha llogaritë. Nëse nuk dëshiron që sajtet ose aplikacionet të kenë qasje tek informacionet e llogarisë sate, mund të identifikohesh në <ph name="DEVICE_TYPE"/> si vizitor.</translation>
 <translation id="5780011244986845107">Dosja që zgjodhe përmban skedarë delikatë. Je i sigurt që dëshiron t'i japësh "<ph name="APP_NAME"/>" qasje të përhershme leximi në këtë dosje?</translation>
 <translation id="5780973441651030252">Përparësia e procesit</translation>
 <translation id="5781120434102258025">Zhvendos të dhënat e llogarisë së shkollës te llogaria jote personale</translation>
@@ -6215,7 +6215,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="5784291589716625675">Ndrysho gjuhën e aplikacionit</translation>
 <translation id="8024630983852630925">Programet ndihmëse të skedarëve të Crux</translation>
 <translation id="5787420647064736989">Emri i pajisjes</translation>
-<translation id="5787582109651427233">Vizito "Portofolin e Brave" për të shtuar ose menaxhuar <ph name="BEGIN_LINK_LOYALTY_CARDS"/>kartat e besnikërisë<ph name="END_LINK_LOYALTY_CARDS"/> ose <ph name="BEGIN_LINK_PAYMENT_METHODS"/>mënyrat e pagesës<ph name="END_LINK_PAYMENT_METHODS"/> në Google Pay</translation>
+<translation id="5787582109651427233">Vizito "Portofolin e Crux" për të shtuar ose menaxhuar <ph name="BEGIN_LINK_LOYALTY_CARDS"/>kartat e besnikërisë<ph name="END_LINK_LOYALTY_CARDS"/> ose <ph name="BEGIN_LINK_PAYMENT_METHODS"/>mënyrat e pagesës<ph name="END_LINK_PAYMENT_METHODS"/> në Google Pay</translation>
 <translation id="5789581866075720267">Për t'i importuar fjalëkalimet te "<ph name="BRAND"/>" në këtë pajisje, zgjidh një skedar CSV.</translation>
 <translation id="5790085346892983794">Me sukses</translation>
 <translation id="5790651917470750848">Porta transferuese ekziston tashmë</translation>
@@ -6272,9 +6272,9 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="5828545842856466741">Shto profil...</translation>
 <translation id="5828633471261496623">Po printon...</translation>
 <translation id="5829214552954466783">Ndaj <ph name="CREDENTIAL_TYPE"/> për emrin e përdoruesit: <ph name="USER_EMAIL"/></translation>
-<translation id="5829544019044013776">Mënyrat e tua të pagesës në "Portofolin e Brave"</translation>
+<translation id="5829544019044013776">Mënyrat e tua të pagesës në "Portofolin e Crux"</translation>
 <translation id="5830512293931520102">Fjalëkalimi yt është i enkriptuar dhe nuk është parë asnjëherë nga askush</translation>
-<translation id="5831217499016131155">Portofoli i Brave</translation>
+<translation id="5831217499016131155">Portofoli i Crux</translation>
 <translation id="583179300286794292">I identifikuar si <ph name="SPAN_START"/><ph name="DRIVE_ACCOUNT_EMAIL"/><ph name="SPAN_END"/></translation>
 <translation id="5831950941058843834">Të fshihen të gjitha të dhënat e sajtit dhe lejet për <ph name="SITE_NAME"/>, çdo sajt në të dhe aplikacionin e tij të instaluar?</translation>
 <translation id="583281660410589416">E panjohur</translation>
@@ -6302,7 +6302,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="5849212445710944278">Është shtuar tashmë</translation>
 <translation id="5849288995120328556">Të ndalohet ndarja?</translation>
 <translation id="584945105664698226">Shpejtësia e zërit</translation>
-<translation id="5851461096964823885"><ph name="FILE_NAMES"/> nuk mund të hapet kur "Disku i Brave" nuk është i disponueshëm</translation>
+<translation id="5851461096964823885"><ph name="FILE_NAMES"/> nuk mund të hapet kur "Disku i Crux" nuk është i disponueshëm</translation>
 <translation id="5851868085455377790">Publikuesi</translation>
 <translation id="5853487241227591972">Hapi 4 nga 4: Të dhënat diagnostikuese janë eksportuar</translation>
 <translation id="5853489528507718113">Të zakonshme</translation>
@@ -6381,7 +6381,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="5906974869830879618">Fut një kod PIN</translation>
 <translation id="5908474332780919512">Nis aplikacionin kur identifikohesh</translation>
 <translation id="5910363049092958439">Ru&amp;aje imazhin si...</translation>
-<translation id="2862917592194634846">Përkthe me Brave</translation>
+<translation id="3401744624913381325">Përkthe me Crux</translation>
 <translation id="5911497236110691522">Për të kaluar te metoda tjetër e hyrjes, shtyp <ph name="KEY_CODES"/></translation>
 <translation id="5911545422157959623">Faqeshënuesit nuk ofrohen në modalitetin "vizitor"</translation>
 <translation id="5914016309240354769">Natyrë</translation>
@@ -6399,7 +6399,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="5922493635960054020">Blloko qasjen tek optimizuesi i JavaScript në sajtet e vizituara rishtas. Kërkon "Shfletimin e sigurt"</translation>
 <translation id="6471353945169361413">Kliko te "Personalizo Crux"</translation>
 <translation id="5924047253200400718">Kërko ndihmë<ph name="SCANNING_STATUS"/></translation>
-<translation id="5924438086390153180">Pyet përpara se të kopjosh ose zhvendosësh skedarët e Microsoft te "Disku i Brave"</translation>
+<translation id="5924438086390153180">Pyet përpara se të kopjosh ose zhvendosësh skedarët e Microsoft te "Disku i Crux"</translation>
 <translation id="5925057331573749968">Identifikohu më shpejt me një kod QR</translation>
 <translation id="5926936390113611560">Hap të gjitha profilet</translation>
 <translation id="5718481683272971975">Shkarkoji skedarët PDF në vend që t'i hapësh automatikisht në Crux</translation>
@@ -6419,7 +6419,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="594048410531370124">Tast i panjohur. Shtyp një tast çfarëdo për të <ph name="RESPONSE"/>.</translation>
 <translation id="5940614040566393493">Merr këshilla</translation>
 <translation id="5941711191222866238">Minimizo</translation>
-<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 fjalëkalim është ruajtur vetëm në këtë pajisje. Për ta përdorur atë në pajisje të tjera, ruaje në "Llogarinë tënde të Brave".}other{{PASSWORD_COUNT} fjalëkalime janë ruajtur vetëm në këtë pajisje. Për t'i përdorur në pajisjet e tua të tjera, ruaji në "Llogarinë tënde të Brave".}}</translation>
+<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 fjalëkalim është ruajtur vetëm në këtë pajisje. Për ta përdorur atë në pajisje të tjera, ruaje në "Llogarinë tënde të Crux".}other{{PASSWORD_COUNT} fjalëkalime janë ruajtur vetëm në këtë pajisje. Për t'i përdorur në pajisjet e tua të tjera, ruaji në "Llogarinë tënde të Crux".}}</translation>
 <translation id="594221546068848596">Kërko në faqe me "<ph name="VISUAL_SEARCH_PROVIDER"/>"</translation>
 <translation id="5942779427914696408">Dukshmëria e pajisjes</translation>
 <translation id="5943127421590245687">Verifikimi u krye me sukses. Për të shkyçur dhe rivendosur të dhënat lokale, fut fjalëkalimin e vjetër të <ph name="DEVICE_TYPE"/>.</translation>
@@ -6490,7 +6490,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="5987624353990540124">{COUNT,plural, =1{"Dritarja jote e izoluar" nuk do të hapet pasi ta nisësh sërish}other{{COUNT} "Dritaret e tua të izoluara" nuk do të rihapen pasi ta nisësh sërish}}</translation>
 <translation id="598810097218913399">Hiqe caktimin</translation>
 <translation id="5988563937187882754">Shiko në të djathtë</translation>
-<translation id="1269111638239876694">Kur shfleton sajtet, përmbajtjet e faqeve të tyre enkriptohen dhe ruhen në pajisjen tënde. Kjo mund të ndikojë në performancën e Brave</translation>
+<translation id="1269111638239876694">Kur shfleton sajtet, përmbajtjet e faqeve të tyre enkriptohen dhe ruhen në pajisjen tënde. Kjo mund të ndikojë në performancën e Crux</translation>
 <translation id="5990266201903445068">Vetëm Wi-Fi</translation>
 <translation id="5990386583461751448">Përkthyer</translation>
 <translation id="5991039386730545918">Tema e zgjedhur e ngjyrave të faqeve përdoret vetëm kur kontrasti i lartë i sistemit është aktiv</translation>
@@ -6515,7 +6515,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="6007053304250788613">Vetëm një ekran mund të përjashtohet nga modaliteti i pasqyrës</translation>
 <translation id="6007240208646052708">Kërkimi me zë në gjuhën tënde nuk është i disponueshëm.</translation>
 <translation id="6007858579659393165">Skedat kanë një pamje të re transparente</translation>
-<translation id="2626511583221319874">Kur është i aktivizuar, "Përkthe me Brave" do të ofrojë t'i përkthejë sajtet në gjuhën tënde të preferuar. Ai mund t'i përkthejë sajtet edhe automatikisht.</translation>
+<translation id="228427071357084599">Kur është i aktivizuar, "Përkthe me Crux" do të ofrojë t'i përkthejë sajtet në gjuhën tënde të preferuar. Ai mund t'i përkthejë sajtet edhe automatikisht.</translation>
 <translation id="6011193465932186973">Gjurma e gishtit</translation>
 <translation id="6011308810877101166">Përmirëso sugjerimet për kërkimin</translation>
 <translation id="6011908034087870826">Lidhja po dërgohet te <ph name="DEVICE_NAME"/></translation>
@@ -6557,7 +6557,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="6052488962264772833">Shkruaj kodin e qasjes për të nisur transmetimin</translation>
 <translation id="6052557981901634648">Bëj një plan</translation>
 <translation id="6052976518993719690">Autoriteti i Certifikimit SSL</translation>
-<translation id="5270972322901415631">&amp;Kërko në këtë faqe me Brave...</translation>
+<translation id="5270972322901415631">&amp;Kërko në këtë faqe me Crux...</translation>
 <translation id="6054284857788651331">Grupi i skedave të mbyllura së fundi</translation>
 <translation id="6054819000749443354">Hap "Cilësimet e sistemit"</translation>
 <translation id="6054961935262556546">Ndrysho shikueshmërinë</translation>
@@ -6634,8 +6634,8 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="6108952804512516814">Krijo me IA</translation>
 <translation id="6110794992500777605">Shkurtoret dhe sajtet e mia</translation>
 <translation id="611080676871930948">Dërgo komente për modalitetin e leximit</translation>
-<translation id="6111718295497931251">Hiq qasjen te "Disku i Brave"</translation>
-<translation id="934027498329250030">Pyet Brave rreth "<ph name="SEARCH_TERMS"/>"</translation>
+<translation id="6111718295497931251">Hiq qasjen te "Disku i Crux"</translation>
+<translation id="934027498329250030">Pyet Crux rreth "<ph name="SEARCH_TERMS"/>"</translation>
 <translation id="6112727384379533756">Shto një biletë</translation>
 <translation id="7676995779436500297">Cakto motorin tënd të parazgjedhur të kërkimit për shfletuesin e Crux dhe nisësin e <ph name="DEVICE_TYPE"/></translation>
 <translation id="6113832060210023016">nisësi + kliko</translation>
@@ -6770,7 +6770,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="6212168817037875041">Fik ekranin</translation>
 <translation id="6212752530110374741">Dërgo me email lidhjen</translation>
 <translation id="6214106213498203737">Bojëra uji</translation>
-<translation id="6214157047210274853">Modifiko te "Portofoli i Brave"</translation>
+<translation id="6214157047210274853">Modifiko te "Portofoli i Crux"</translation>
 <translation id="621470880408090483">Mos lejo që sajtet të lidhen me pajisjet me Bluetooth</translation>
 <translation id="6215039389782910006">{1,plural, =1{Për t'i mbajtur fjalëkalimet e tua të sigurta, "<ph name="BRAND"/>" kyçet pas 1 minute pa aktivitet}other{Për t'i mbajtur fjalëkalimet e tua të sigurta, "<ph name="BRAND"/>" kyçet pas # minutash pa aktivitet}}</translation>
 <translation id="6216154119179790291">Lëviz te skeda e parë</translation>
@@ -6803,7 +6803,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="6239558157302047471">Ringarko &amp;kornizën</translation>
 <translation id="6240637845286751292">Lejohet. Aktivizo <ph name="LINK_BEGIN"/>qasjen te vendndodhja e sistemit<ph name="LINK_END"/>.</translation>
 <translation id="6240821072888636753">Pyet çdo herë</translation>
-<translation id="4174528239215311406">Për të përdorur "Menaxherin e fjalëkalimeve të Brave" me sistemin tënd operativ, nis sërish Brave dhe lejo qasje te menaxheri i fjalëkalimeve i kompjuterit tënd. Skedat e tua do të rihapen pasi ta nisësh sërish.</translation>
+<translation id="4174528239215311406">Për të përdorur "Menaxherin e fjalëkalimeve të Crux" me sistemin tënd operativ, nis sërish Crux dhe lejo qasje te menaxheri i fjalëkalimeve i kompjuterit tënd. Skedat e tua do të rihapen pasi ta nisësh sërish.</translation>
 <translation id="6241530762627360640">Qasu tek informacionet për pajisjet me Bluetooth të çiftuara me sistemin tënd dhe zbulo pajisjet me Bluetooth në afërsi.</translation>
 <translation id="6241844896329831164">Nuk ka nevojë për qasje</translation>
 <translation id="6242589501614145408">Rivendos çelësin tënd të sigurisë</translation>
@@ -6812,7 +6812,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="6243774244933267674">Serveri është jashtë shërbimit</translation>
 <translation id="6244245036423700521">Importo skedarin ONC</translation>
 <translation id="6244558433635108262">{COUNT,plural, =1{"Dritarja jote e izoluar" nuk do të rihapet.}other{# "Dritaret e tua të izoluara" nuk do të rihapen.}}</translation>
-<translation id="5455369595872837596">Mund të qasesh në të te "Menaxheri i fjalëkalimeve i Brave".</translation>
+<translation id="5455369595872837596">Mund të qasesh në të te "Menaxheri i fjalëkalimeve i Crux".</translation>
 <translation id="2608597470221789302">Menaxheri i fjalëkalimeve i Crux</translation>
 <translation id="6247620186971210352">Nuk u gjet asnjë aplikacion</translation>
 <translation id="6247708409970142803"><ph name="PERCENTAGE"/>%</translation>
@@ -6839,7 +6839,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="6264485186158353794">Kthehu aty ku je i sigurt</translation>
 <translation id="6264636978858465832">"Menaxheri i fjalëkalimeve" ka nevojë për më shumë qasje</translation>
 <translation id="626495329434552273">Lejohen që të zëvendësojnë hyrjen e tastierës sate</translation>
-<translation id="4597203564165191879">Ndërsa je i identifikuar, mund të përdorësh faqeshënuesit, shtesat dhe më shumë të ruajtura në "Llogarinë tënde të Brave" në të gjitha pajisjet e tua</translation>
+<translation id="4597203564165191879">Ndërsa je i identifikuar, mund të përdorësh faqeshënuesit, shtesat dhe më shumë të ruajtura në "Llogarinë tënde të Crux" në të gjitha pajisjet e tua</translation>
 <translation id="6265159465845424232">Pyet përpara se të kopjosh ose zhvendosësh skedarët e Microsoft te OneDrive</translation>
 <translation id="6265687851677020761">Hiq portën</translation>
 <translation id="6266532094411434237">Po lidhet me <ph name="DEVICE"/></translation>
@@ -6972,7 +6972,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="6372413553057593904">Skedë joaktive në "<ph name="WINDOW_TITLE"/>"</translation>
 <translation id="6374077068638737855">Iceweasel</translation>
 <translation id="6374469231428023295">Provo përsëri</translation>
-<translation id="3816315808514424202">Versionet e vjetra të aplikacioneve të Brave nuk do të hapen në pajisjet me Linux pas dhjetorit 2022. Kontakto me administratorin për ta përditësuar me një version të ri ose hiqe këtë aplikacion.</translation>
+<translation id="3816315808514424202">Versionet e vjetra të aplikacioneve të Crux nuk do të hapen në pajisjet me Linux pas dhjetorit 2022. Kontakto me administratorin për ta përditësuar me një version të ri ose hiqe këtë aplikacion.</translation>
 <translation id="6377268785556383139">1 rezultat për "<ph name="SEARCH_TEXT"/>"</translation>
 <translation id="6378392501584240055">Hape në rrjetet e Wi-Fi</translation>
 <translation id="6379228010899751161">Verifiko që je ti për t'u siguruar që mund të përdorësh gjithmonë fjalëkalimet në llogarinë tënde <ph name="ACCOUNT_EMAIL"/></translation>
@@ -6997,7 +6997,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="6395423953133416962">Dërgo <ph name="BEGIN_LINK1"/>informacionin<ph name="END_LINK1"/> dhe <ph name="BEGIN_LINK2"/>matjet e sistemit<ph name="END_LINK2"/></translation>
 <translation id="6398715114293939307">Hiq "Dyqanin e Google Play"</translation>
 <translation id="6398765197997659313">Dil nga ekrani i plotë</translation>
-<translation id="639880411171387127">Përzgjedhja jote e "Lentes së Brave". Shtyp tastin "Enter" ose "Backspace" për të fshirë përzgjedhjen e "Lentes së Brave"</translation>
+<translation id="639880411171387127">Përzgjedhja jote e "Lentes së Crux". Shtyp tastin "Enter" ose "Backspace" për të fshirë përzgjedhjen e "Lentes së Crux"</translation>
 <translation id="6399675241776343019">Refuzuar</translation>
 <translation id="6399774419735315745">Spiune</translation>
 <translation id="6400360390396538896">Gjithmonë në <ph name="ORIGIN"/></translation>
@@ -7016,7 +7016,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="6410257289063177456">Skedarët e imazheve</translation>
 <translation id="6410328738210026208">Ndërro kanalin dhe zbato Powerwash</translation>
 <translation id="6410390304316730527">"Shfletimi i sigurt" të mbron kundër sulmuesve që mund të të mashtrojnë që të bësh diçka të rrezikshme si instalimi i softuerëve keqdashës ose të zbulosh informacion personal si fjalëkalime, numra telefoni ose karta krediti. Nëse e çaktivizon, ki kujdes kur shfleton sajte të panjohura ose pa reputacion.</translation>
-<translation id="6953547846348320454">Kur je i identifikuar, mund të përdorësh temat, cilësimet etj. të ruajtura në "Llogarinë tënde të Brave" në të gjitha pajisjet e tua</translation>
+<translation id="6953547846348320454">Kur je i identifikuar, mund të përdorësh temat, cilësimet etj. të ruajtura në "Llogarinë tënde të Crux" në të gjitha pajisjet e tua</translation>
 <translation id="6411135999030237579">Shtyp dhe mbaj shtypur për të përsëritur automatikisht tastin</translation>
 <translation id="6415757856498750027">Shkruaj "w" për të marrë "ư"</translation>
 <translation id="6415900369006735853">Lidhu me internetin përmes telefonit</translation>
@@ -7101,7 +7101,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="4548334382185569991">Shiko më shumë në "Kalendarin e Crux"</translation>
 <translation id="6474401088838630457">Pyet Gemini më shumë për këtë</translation>
 <translation id="6474498546677193336">Ndarja nuk mund të anulohej sepse kjo dosje po përdoret nga një aplikacion. Ndarja e dosjes do të anulohet kur Linux të ndalojë punën më pas.</translation>
-<translation id="6474884162850599008">Shkëput llogarinë e "Diskut të Brave"</translation>
+<translation id="6474884162850599008">Shkëput llogarinë e "Diskut të Crux"</translation>
 <translation id="6476482583633999078">Shpejtësia e të folurës</translation>
 <translation id="6476671549211161535">Shtyp një buton që nuk është butoni i majtë ose i djathtë i miut te <ph name="DEVICE_NAME"/>.</translation>
 <translation id="6477822444490674459">Sinkronizimi i njoftimeve nuk mbështetet për telefonat në një profil pune. <ph name="LINK_BEGIN"/>Mëso më shumë<ph name="LINK_END"/></translation>
@@ -7136,7 +7136,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="6508261954199872201">Aplikacioni: <ph name="APP_NAME"/></translation>
 <translation id="6511827214781912955">Ki parasysh që ta fshish <ph name="FILENAME"/>, në mënyrë që të tjerët që e përdorin këtë pajisje të mos arrijnë t'i shikojnë fjalëkalimet e tua</translation>
 <translation id="6512759338201777379">Imazhi i gjeneruar <ph name="INDEX"/> nga "<ph name="SUBJECT"/>", me atmosferë "<ph name="MOOD"/>".</translation>
-<translation id="6513247462497316522">Brave do të përdorë të dhënat celulare nëse nuk je i lidhur me një rrjet tjetër.</translation>
+<translation id="6513247462497316522">Crux do të përdorë të dhënat celulare nëse nuk je i lidhur me një rrjet tjetër.</translation>
 <translation id="6514010653036109809">Pajisja e disponueshme:</translation>
 <translation id="6516990372629061585">Shiko certifikatat e importuara nga Linux</translation>
 <translation id="6517382055541687102">Pajisja e zgjedhur u ndryshua në <ph name="DEVICE_NAME"/></translation>
@@ -7161,10 +7161,10 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="6530030995840538405">Imazhi i gjeneruar <ph name="INDEX"/> nga "<ph name="SUBJECT"/>"</translation>
 <translation id="6530186581263215931">Këto cilësime janë të detyruara nga administratori</translation>
 <translation id="6530267432324197764">Profili menaxhohet nga <ph name="MANAGER"/></translation>
-<translation id="6532101170117367231">Ruaj në "Diskun e Brave"</translation>
+<translation id="6532101170117367231">Ruaj në "Diskun e Crux"</translation>
 <translation id="6532106788206463496">Ruaj ndryshimet</translation>
 <translation id="6532663472409656417">E regjistruar për ndërmarrjen</translation>
-<translation id="2326703104633309781">Përdor "Përkthe me Brave"</translation>
+<translation id="8098455589568010142">Përdor "Përkthe me Crux"</translation>
 <translation id="65334502113648172">Shtyp tastet e shigjetave për të tkurrur ose zgjeruar zonën e pamjes. Për ta zhvendosur përreth zonën e pamjes, shtyp Shift dhe + dhe më pas përdor tastet e shigjetave.</translation>
 <translation id="6534018044332449019">Nuk ka asnjë aplikacion të instaluar.</translation>
 <translation id="6535331821390304775">Lejo gjithmonë që <ph name="ORIGIN"/> të hapë lidhjet e këtij lloji në aplikacionin përkatës</translation>
@@ -7183,7 +7183,7 @@ Mund të caktosh shumë çelësa për këtë veprim.</translation>
 <translation id="6547354035488017500">Liro të paktën 512 MB hapësirë ose pajisja jote nuk do të reagojë më. Për të liruar hapësirën, fshi skedarët nga hapësira ruajtëse e pajisjes.</translation>
 <translation id="6548240707386871455">Shkurtorja e plotësimit automatik të përmirësuar</translation>
 <translation id="654871471440386944">Të aktivizohet shfletimi me kursorin e tekstit?</translation>
-<translation id="2892841437207418944">Hap panelin anësor të "Kërko në Brave"</translation>
+<translation id="2892841437207418944">Hap panelin anësor të "Kërko në Crux"</translation>
 <translation id="6549038875972762904">Ribëj konfigurimin</translation>
 <translation id="6550675742724504774">Opsionet</translation>
 <translation id="6550790536557204077"><ph name="BEGIN_LINK"/>Profili yt menaxhohet<ph name="END_LINK"/> nga <ph name="MANAGER"/></translation>
@@ -7281,7 +7281,7 @@ Ke edhe # fjalëkalime të tjera të komprometuara. "Menaxheri i fjalëkalimeve 
 <translation id="6613267708691765962">Po skanon për softuerë keqdashës...</translation>
 <translation id="6614219106064338118">Fillo një bisedë</translation>
 <translation id="6615455863669487791">Ma trego</translation>
-<translation id="5146630705831894319">Ofro "Përkthe me Brave" për uebsajtet dhe skedarët PDF në gjuhë të tjera</translation>
+<translation id="3900309297645615926">Ofro "Përkthe me Crux" për uebsajtet dhe skedarët PDF në gjuhë të tjera</translation>
 <translation id="6618013221808317456">Mos lejo që sajtet të përdorin optimizimin e JavaScript</translation>
 <translation id="6618154741503063152">Nuk mund të ngarkohet. Bashkëngjitjet nuk lejohen.</translation>
 <translation id="6619058681307408113">Daemon-i i printerit të linjës (LPD)</translation>
@@ -7375,7 +7375,7 @@ Ke edhe # fjalëkalime të tjera të komprometuara. "Menaxheri i fjalëkalimeve 
 <translation id="6686665106869989887">Skeda u zhvendos djathtas</translation>
 <translation id="6686676261102452995">E hape sot</translation>
 <translation id="6686817083349815241">Ruaje fjalëkalimin</translation>
-<translation id="8244419959467378067">Ndrysho kodin PIN të "Menaxherit të fjalëkalimeve të Brave"</translation>
+<translation id="8244419959467378067">Ndrysho kodin PIN të "Menaxherit të fjalëkalimeve të Crux"</translation>
 <translation id="6687079240787935001">Fshih <ph name="MODULE_TITLE"/></translation>
 <translation id="6689092196793298127">Organizuesi</translation>
 <translation id="6689948774466767379">Tastet e miut</translation>
@@ -7401,7 +7401,7 @@ Ke edhe # fjalëkalime të tjera të komprometuara. "Menaxheri i fjalëkalimeve 
 <translation id="6707389671160270963">Certifikata SSL e klientit</translation>
 <translation id="6707671917294473995">Uebsajtet nuk lejohen që të përdorin kamerën tënde</translation>
 <translation id="6709002550153567782">{NUM_PAGES,plural, =0{<ph name="PAGE_TITLE"/>}=1{<ph name="PAGE_TITLE"/> dhe 1 skedë tjetër}other{<ph name="PAGE_TITLE"/> dhe # skeda të tjera}}</translation>
-<translation id="8994139474789535427">Cilësimet e shërbimeve të Brave</translation>
+<translation id="8994139474789535427">Cilësimet e shërbimeve të Crux</translation>
 <translation id="6710213216561001401">Prapa</translation>
 <translation id="6710394144992407503">Kontrollo për gabime drejtshkrimore kur shkruan tekste në faqe uebi</translation>
 <translation id="6711236403841768371">Përpara datës <ph name="END_DATE"/></translation>
@@ -7488,13 +7488,13 @@ Ke edhe # fjalëkalime të tjera të komprometuara. "Menaxheri i fjalëkalimeve 
 <translation id="6777817260680419853">Ridrejtimi u bllokua</translation>
 <translation id="6777845730143344223">Mëso më shumë për abonimet e Passpoint</translation>
 <translation id="6779092717724412415">Për të krijuar një theksim të tillë, zgjidh çdo tekst dhe kliko me të djathtin.</translation>
-<translation id="4302311572898487420">"Menaxheri i fjalëkalimeve i Brave" ka nevojë për qasje te MacOS Keychain</translation>
+<translation id="4302311572898487420">"Menaxheri i fjalëkalimeve i Crux" ka nevojë për qasje te MacOS Keychain</translation>
 <translation id="677965093459947883">Shumë të vogla</translation>
 <translation id="6781005693196527806">&amp;Menaxho motorët e kërkimit...</translation>
 <translation id="6781284683813954823">Lidhja e vizatimit Doodle</translation>
 <translation id="6783036716881942511">Të harrohet kjo pajisje?</translation>
 <translation id="6783667414610055871">Cilësimet e Microsoft OneDrive</translation>
-<translation id="678520006562636090">Provo "Lenten e Brave" në <ph name="DEVICE_TYPE"/></translation>
+<translation id="678520006562636090">Provo "Lenten e Crux" në <ph name="DEVICE_TYPE"/></translation>
 <translation id="6785594991951195537">Përdor <ph name="PASSWORD_DOMAIN"/></translation>
 <translation id="6785739405821760313">Po shikon tavolinat e ruajtura të punës. Shtyp tastin Tab për të naviguar.</translation>
 <translation id="7661453376951951536">Përdor <ph name="FOCUS_TOGGLE_HOTKEY"/> për të hapur Gemini në Crux</translation>
@@ -7535,7 +7535,7 @@ Ke edhe # fjalëkalime të tjera të komprometuara. "Menaxheri i fjalëkalimeve 
 <translation id="6975433458510881163">Vetëm kontaktet e tua me një "Llogari të Crux". <ph name="LINK_BEGIN"/>Shiko kontaktet<ph name="LINK_END"/></translation>
 <translation id="6807225474325352189">Kliko te "Kontrollet e medias"</translation>
 <translation id="6808039367995747522">Për të vazhduar, fut dhe prek çelësin tënd të sigurisë</translation>
-<translation id="6808166974213191158">Shkruesi i imazheve të sistemit të Brave OS Flex</translation>
+<translation id="6808166974213191158">Shkruesi i imazheve të sistemit të Crux OS Flex</translation>
 <translation id="6808193438228982088">Dhelpër</translation>
 <translation id="6808818615395768377">Blloko nëse sajti është i panjohur (parazgjedhja)</translation>
 <translation id="6810613314571580006">Identifikohu automatikisht në uebsajte duke përdorur kredencialet e ruajtura. Kur veçoria është e çaktivizuar, do të të kërkohet gjithmonë konfirmimi përpara se të identifikohesh në një uebsajt.</translation>
@@ -7565,7 +7565,7 @@ Ke edhe # fjalëkalime të tjera të komprometuara. "Menaxheri i fjalëkalimeve 
 <translation id="6825184156888454064">Rendit sipas emrit</translation>
 <translation id="6827121912381363404">Lejo të gjitha shtesat që të lexojnë dhe ndryshojnë <ph name="PERMITTED_SITE"/></translation>
 <translation id="1553548525520681305">Aplikacionet dhe cilësimet e tua do të sinkronizohen në të gjitha pajisjet ChromeOS ku je i identifikuar me llogarinë tënde të Crux. Për opsionet e sinkronizimit të shfletuesit, shko te <ph name="LINK_BEGIN"/>cilësimet e Crux<ph name="LINK_END"/>.</translation>
-<translation id="8295391943105726234">Versionet e vjetra të aplikacioneve të Brave nuk do të hapen në pajisjet me Windows pas dhjetorit 2022. Kontakto me administratorin për ta përditësuar me një version të ri ose hiqe këtë aplikacion.</translation>
+<translation id="8295391943105726234">Versionet e vjetra të aplikacioneve të Crux nuk do të hapen në pajisjet me Windows pas dhjetorit 2022. Kontakto me administratorin për ta përditësuar me një version të ri ose hiqe këtë aplikacion.</translation>
 <translation id="6828182567531805778">Fut frazën e kalimit për të sinkronizuar të dhënat</translation>
 <translation id="6828860976882136098">Dështoi në konfigurimin e përditësimeve automatike për të gjithë përdoruesit (gabimi i ekzekutimit të kontrollit përfundimtar: <ph name="ERROR_NUMBER"/>)</translation>
 <translation id="3612701497488177767">Po shikon kalendarin tënd për të të ndihmuar të navigosh me lehtësi te ngjarja jote e radhës në "Kalendarin e Crux".
@@ -7637,7 +7637,7 @@ Ke edhe # fjalëkalime të tjera të komprometuara. "Menaxheri i fjalëkalimeve 
 <translation id="6871644448911473373">Reaguesi OCSP: <ph name="LOCATION"/></translation>
 <translation id="6871860225073478239">Gjuhët...</translation>
 <translation id="6873156759937047811">Kodi PIN:</translation>
-<translation id="5189979109199910058">Kur është aktiv, "Përkthe me Brave" do të ofrojë t'i përkthejë sajtet dhe skedarët PDF në gjuhën tënde të preferuar. Ai mund t'i përkthejë sajtet edhe automatikisht.</translation>
+<translation id="1461267037776518038">Kur është aktiv, "Përkthe me Crux" do të ofrojë t'i përkthejë sajtet dhe skedarët PDF në gjuhën tënde të preferuar. Ai mund t'i përkthejë sajtet edhe automatikisht.</translation>
 <translation id="6873571253135628430">Ndrysho lejet e sajtit</translation>
 <translation id="6874986444867497677">Instalimi nuk mund të përfundohej. Provo përsëri ose mbylle këtë dritare.</translation>
 <translation id="6876155724392614295">Biçikletë</translation>
@@ -7670,7 +7670,7 @@ Ke edhe # fjalëkalime të tjera të komprometuara. "Menaxheri i fjalëkalimeve 
 <translation id="6900654715912436255">E konfirmon që dëshiron ta fshish këtë motor kërkimi?</translation>
 <translation id="6900883974539674431">Krijo grupe skedash që ruhen dhe përditësohen automatikisht në të gjitha pajisjet e tua</translation>
 <translation id="6901024547292737736"><ph name="ACTUAL_CHAR_COUNT"/>/<ph name="MAX_CHAR_COUNT"/></translation>
-<translation id="726370530125960771">Kur kërkon te historiku i shfletimit, kërkimet te historiku, përmbajtja e faqeve të përputhjeve më të mira dhe daljet e modeleve të gjeneruara dërgohen te Brave</translation>
+<translation id="726370530125960771">Kur kërkon te historiku i shfletimit, kërkimet te historiku, përmbajtja e faqeve të përputhjeve më të mira dhe daljet e modeleve të gjeneruara dërgohen te Crux</translation>
 <translation id="6902066522699286937">Zëri për të shikuar paraprakisht</translation>
 <translation id="6902336033320348843">Seksioni nuk mbështetet: <ph name="ERROR_LINE"/></translation>
 <translation id="7118551257572502094">Të dhënat e tua do të sinkronizohen në të gjithë shfletuesit Crux ku ke aktivizuar sinkronizimin për këtë llogari. Për opsionet e sinkronizimit të ChromeOS, shko te <ph name="LINK_BEGIN"/>cilësimet e ChromeOS<ph name="LINK_END"/>.</translation>
@@ -7739,7 +7739,7 @@ Ke edhe # fjalëkalime të tjera të komprometuara. "Menaxheri i fjalëkalimeve 
 <translation id="695817292005698051">Pragu i zbulimit të gjesteve</translation>
 <translation id="6959882218873172284">Kërkesë POST</translation>
 <translation id="6960133692707095572">Vizito pa biletë</translation>
-<translation id="8979541182892637256">Skedarët ligjërimit në <ph name="LANGUAGE"/> nuk mund të shkarkoheshin. Shkarkimi do të provohet më vonë. Ligjërimi dërgohet te Brave për përpunim derisa shkarkimi të përfundojë.</translation>
+<translation id="8979541182892637256">Skedarët ligjërimit në <ph name="LANGUAGE"/> nuk mund të shkarkoheshin. Shkarkimi do të provohet më vonë. Ligjërimi dërgohet te Crux për përpunim derisa shkarkimi të përfundojë.</translation>
 <translation id="6961327401577924850">Sajtet kërkojnë zakonisht për pajisjet me Bluetooth për veçoritë si p.sh. konfigurimi ose sinkronizimi i një sinjalizuesi me nivel të ulët energjie, një monitoruesi shëndeti ose fitnesi ose një llambe inteligjente</translation>
 <translation id="6963772203726867701">Nuk u zbulua</translation>
 <translation id="6963872466817251924">Theksuesi i kursorit për tekstin</translation>
@@ -7766,7 +7766,7 @@ Ke edhe # fjalëkalime të tjera të komprometuara. "Menaxheri i fjalëkalimeve 
 <translation id="6978121630131642226">Motorët e kërkimit</translation>
 <translation id="6979041727349121225">Kursyesi i energjisë</translation>
 <translation id="6979044105893951891">Hap dhe dil nga sesionet e menaxhuara për vizitorët</translation>
-<translation id="6979158407327259162">Disku i Brave</translation>
+<translation id="6979158407327259162">Disku i Crux</translation>
 <translation id="6979440798594660689">Heshtje (e parazgjedhur)</translation>
 <translation id="6979557074007409812">Po, mbaji të dhënat e mia veçmas nga puna</translation>
 <translation id="6979737339423435258">Gjatë të gjithë kohës</translation>
@@ -7842,7 +7842,7 @@ Ke edhe # fjalëkalime të tjera të komprometuara. "Menaxheri i fjalëkalimeve 
 <translation id="7030304022046916278">I dërgon URL-të te "Shfletimi i sigurt" për t'i kontrolluar</translation>
 <translation id="7030695672997239647">Kliko me butonin djathtas në një skedë, zgjidh "Shto skedën te grupi" dhe më pas zgjidh "Grup i ri"</translation>
 <translation id="7031608529463141342"><ph name="WINDOW_TITLE"/> - Porta seriale e lidhur</translation>
-<translation id="7014059615108255384">Llogaria e Brave: <ph name="USER_EMAIL"/></translation>
+<translation id="7014059615108255384">Llogaria e Crux: <ph name="USER_EMAIL"/></translation>
 <translation id="7033616203784997570">Hyrja duhet të jetë maksimumi 62 karaktere</translation>
 <translation id="7033731598469029604">Shfletimi automatik</translation>
 <translation id="70356134210715500">Merr çelësat e kalimit</translation>
@@ -7852,7 +7852,7 @@ Ke edhe # fjalëkalime të tjera të komprometuara. "Menaxheri i fjalëkalimeve 
 <translation id="7037509989619051237">Teksti për t'u shikuar paraprakisht</translation>
 <translation id="7037633074390821254">Kufizimi i DNS-së ose CIDR-së</translation>
 <translation id="7038632520572155338">Qasja me çelës</translation>
-<translation id="7038710352229712897">Shto një "Llogari tjetër të Brave" për <ph name="USER_NAME"/></translation>
+<translation id="7038710352229712897">Shto një "Llogari tjetër të Crux" për <ph name="USER_NAME"/></translation>
 <translation id="7039326228527141150">Qasu te pajisjet me USB nga <ph name="VENDOR_NAME"/></translation>
 <translation id="7039697949826432881">Nuk mund të ngarkohet. Skedari e tejkalon madhësinë maksimale të mbështetur prej <ph name="MAX_FILE_SIZE"/> MB.</translation>
 <translation id="7039912931802252762">Identifikimi i Microsoft me "Kartën smart"</translation>
@@ -7906,7 +7906,7 @@ Ke edhe # fjalëkalime të tjera të komprometuara. "Menaxheri i fjalëkalimeve 
 <translation id="5104901478213157523">Pyet Crux rreth kësaj faqeje: <ph name="PAGE_TITLE"/></translation>
 <translation id="708550780726587276">(e pakonfiguruar)</translation>
 <translation id="7086377898680121060">Rrit ndriçimin</translation>
-<translation id="7086672505018440886">Përfshi skedarët e evidencave të Brave në arkiv.</translation>
+<translation id="7086672505018440886">Përfshi skedarët e evidencave të Crux në arkiv.</translation>
 <translation id="7088434364990739311">Kontrolli i përditësimit dështoi të niset (kodi i gabimit: <ph name="ERROR"/>).</translation>
 <translation id="7088960765736518739">Qasja me çelës</translation>
 <translation id="7089253021944603172">Skeda është përsëri aktive</translation>
@@ -8172,7 +8172,7 @@ Ke edhe # fjalëkalime të tjera të komprometuara. "Menaxheri i fjalëkalimeve 
 <translation id="7292195267473691167"><ph name="LOCALE"/> (<ph name="VARIANT"/>)</translation>
 <translation id="7293774463163321848">Historiku i kërkimeve, historiku i Gemini dhe fjalëkalimet mund të fshihen te cilësimet e tyre të menaxhimit</translation>
 <translation id="7296503797589217366">Zgjidh dosjen "<ph name="FOLDER_TITLE"/>"</translation>
-<translation id="7297228218361240128">Ruaj informacionet te "Portofoli i Brave" nga faqet që shikon</translation>
+<translation id="7297228218361240128">Ruaj informacionet te "Portofoli i Crux" nga faqet që shikon</translation>
 <translation id="7297726121602187087">E gjelbër e errët</translation>
 <translation id="7298195798382681320">I rekomanduar</translation>
 <translation id="7299515639584427954">Të ndryshohet aplikacioni i parazgjedhur për lidhjet e mbështetura?</translation>
@@ -8307,7 +8307,7 @@ Ke edhe # fjalëkalime të tjera të komprometuara. "Menaxheri i fjalëkalimeve 
 <translation id="7395774987022469191">Ekrani i plotë</translation>
 <translation id="7396017167185131589">Dosjet e ndara do të shfaqen këtu</translation>
 <translation id="7396845648024431313"><ph name="APP_NAME"/> do të nisë pas fillimit të sistemit dhe do të vazhdojë të funksionojë në sfond edhe nëse i mbyll të gjitha dritaret e tjera <ph name="PRODUCT_NAME"/>.</translation>
-<translation id="7398815534290329738">Bisedat shqyrtohen dhe përdoren për të përmirësuar IA-në e Brave. Gemini është IA dhe mund të bëjë gabime. Disa përmbajtje mund të mos jenë të përshtatshme për të gjithë. Mund të <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>menaxhosh aktivitetin tënd<ph name="END_LINK_MANAGE_ACTIVITY"/>, duke përfshirë informacionet rreth vendndodhjes sate. <ph name="BEGIN_LINK_LEARN_MORE"/>Mëso më shumë rreth zgjedhjeve të tua<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="7398815534290329738">Bisedat shqyrtohen dhe përdoren për të përmirësuar IA-në e Crux. Gemini është IA dhe mund të bëjë gabime. Disa përmbajtje mund të mos jenë të përshtatshme për të gjithë. Mund të <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>menaxhosh aktivitetin tënd<ph name="END_LINK_MANAGE_ACTIVITY"/>, duke përfshirë informacionet rreth vendndodhjes sate. <ph name="BEGIN_LINK_LEARN_MORE"/>Mëso më shumë rreth zgjedhjeve të tua<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="7399045143794278225">Personalizo sinkronizimin</translation>
 <translation id="7399616692258236448">Kërkesat për vendndodhjen bllokohen automatikisht për të gjitha sajtet, përveçse për ato që lejon ti</translation>
 <translation id="7399802613464275309">Kontrolli i sigurisë</translation>
@@ -8377,12 +8377,12 @@ Ke edhe # fjalëkalime të tjera të komprometuara. "Menaxheri i fjalëkalimeve 
 <translation id="7434969625063495310">Serveri i printimit nuk mund të shtohej. Kontrollo konfigurimin e serverit dhe provo përsëri.</translation>
 <translation id="7435500219604275502">Zbato përditësimin</translation>
 <translation id="7439519621174723623">Shto një pajisje për të vazhduar</translation>
-<translation id="7404610376221341525">Kërko në Brave</translation>
+<translation id="2774602160722289395">Kërko në Crux</translation>
 <translation id="7441736921018636843">Për të ndryshuar këtë cilësim, <ph name="BEGIN_LINK"/>rivendos sinkronizimin<ph name="END_LINK"/> për të hequr frazën e kalimit për sinkronizimin</translation>
 <translation id="7441830548568730290">Përdoruesit e tjerë</translation>
 <translation id="744341768939279100">Krijo një profil të ri</translation>
 <translation id="744366959743242014">Po ngarkohen të dhënat. Kjo mund të zgjasë disa sekonda.</translation>
-<translation id="6470635120107893736">Merr qasjen te fjalëkalimet e tua kur je i identifikuar në "Llogarinë tënde të Brave"</translation>
+<translation id="6470635120107893736">Merr qasjen te fjalëkalimet e tua kur je i identifikuar në "Llogarinë tënde të Crux"</translation>
 <translation id="7444176988908839653">{COUNT,plural, =0{Kukit do të bllokohen përsëri sot}=1{Kukit do të bllokohen përsëri nesër}other{# ditë derisa kukit të bllokohen përsëri}}</translation>
 <translation id="7448430327655618736">Instalo automatikisht aplikacionet</translation>
 <translation id="7448664748118305024">Fshi të dhënat që sajtet kanë ruajtur në pajisjen tënde kur ti i mbyll të gjitha dritaret</translation>
@@ -8529,7 +8529,7 @@ Ke edhe # fjalëkalime të tjera të komprometuara. "Menaxheri i fjalëkalimeve 
 <translation id="7563576896417108627">Personalizo dhe kontrollo <ph name="APP_NAME"/>. Ofrohet përditësim.</translation>
 <translation id="756445078718366910">Hap dritaren e shfletuesit</translation>
 <translation id="7564847347806291057">Përfundo procesin</translation>
-<translation id="756503097602602175">Mund t'i menaxhosh "Llogaritë e Brave" ku je i identifikuar nga <ph name="LINK_BEGIN"/>Cilësimet<ph name="LINK_END"/>. Lejet që u ke dhënë uebsajteve dhe aplikacioneve mund të zbatohen për të gjitha llogaritë. Nëse nuk dëshiron që sajtet ose aplikacionet të kenë qasje tek informacionet e llogarisë sate, mund të identifikohesh në pajisjen <ph name="DEVICE_TYPE"/> si vizitor ose të shfletosh në ueb në një <ph name="LINK_2_BEGIN"/>dritare të fshehtë<ph name="LINK_2_END"/>.</translation>
+<translation id="756503097602602175">Mund t'i menaxhosh "Llogaritë e Crux" ku je i identifikuar nga <ph name="LINK_BEGIN"/>Cilësimet<ph name="LINK_END"/>. Lejet që u ke dhënë uebsajteve dhe aplikacioneve mund të zbatohen për të gjitha llogaritë. Nëse nuk dëshiron që sajtet ose aplikacionet të kenë qasje tek informacionet e llogarisë sate, mund të identifikohesh në pajisjen <ph name="DEVICE_TYPE"/> si vizitor ose të shfletosh në ueb në një <ph name="LINK_2_BEGIN"/>dritare të fshehtë<ph name="LINK_2_END"/>.</translation>
 <translation id="7566723889363720618">F12</translation>
 <translation id="7566969018588966785">Krijo një kombinim të tasteve</translation>
 <translation id="7567100268516475532">Zhvendos skedën në "Pamjen e ndarë"</translation>
@@ -8563,7 +8563,7 @@ Ke edhe # fjalëkalime të tjera të komprometuara. "Menaxheri i fjalëkalimeve 
 <translation id="7595547011743502844"><ph name="ERROR"/> (kodi i gabimit <ph name="ERROR_CODE"/>).</translation>
 <translation id="7597816893408026784">Hape nga shiriti i menysë i Mac</translation>
 <translation id="7600054753482800821">&amp;Menaxho motorët e kërkimit dhe kërkimin në sajte</translation>
-<translation id="7600218158048761260">"Disku i Brave" është çaktivizuar për këtë lloj llogarie.</translation>
+<translation id="7600218158048761260">"Disku i Crux" është çaktivizuar për këtë lloj llogarie.</translation>
 <translation id="7600965453749440009">Asnjëherë mos përkthe <ph name="LANGUAGE"/></translation>
 <translation id="760197030861754408">Shko te <ph name="LANDING_PAGE"/> për t'u lidhur.</translation>
 <translation id="7602079150116086782">Asnjë skedë nga pajisjet e tjera</translation>
@@ -8586,7 +8586,7 @@ Ke edhe # fjalëkalime të tjera të komprometuara. "Menaxheri i fjalëkalimeve 
 <translation id="7612497353238585898">Sajti aktiv</translation>
 <translation id="7612655942094160088">Aktivizo veçoritë e telefonit të lidhur.</translation>
 <translation id="7612989789287281429">Po identifikohesh…</translation>
-<translation id="4524799076012309153">Instalo shtesën e "Kërko në Brave" për Microsoft Edge</translation>
+<translation id="3918784458766456893">Instalo shtesën e "Kërko në Crux" për Microsoft Edge</translation>
 <translation id="7615365294369022248">Ndodhi një gabim gjatë shtimit të një llogarie</translation>
 <translation id="7616964248951412133">Sajtet e përdorin këtë veçori për të regjistruar dhe për të përdorur veprimet me miun, si p.sh. për lojërat ose për aplikacionet e desktopit në distancë.</translation>
 <translation id="7617263010641145920">Aktivizo "Dyqanin e Play"</translation>
@@ -8771,7 +8771,7 @@ Kjo mund të përfshijë informacione për softuerët e instaluar, skedarët, sh
 Shtyp një çelës ose tast të caktuar për të hequr detyrën.</translation>
 <translation id="7745554356330788383">Ringarko këtë faqe për të zbatuar cilësimet e përditësuara për "<ph name="EXTENSION_NAME"/>" në këtë sajt</translation>
 <translation id="7745677556280361868">Të hiqet ky rrjet në faqen e abonimit të Passpoint?</translation>
-<translation id="240347841419137708">Për të mundësuar veçori si zbulimi i mashtrimeve, Brave mund të përdorë modele të IA-së që ekzekutohen drejtpërdrejt në pajisjen tënde. Kur ky cilësim është joaktiv, këto veçori mund të mos funksionojnë. <ph name="BEGIN_LINK"/>Mëso më shumë rreth IA-së në pajisje<ph name="END_LINK"/></translation>
+<translation id="240347841419137708">Për të mundësuar veçori si zbulimi i mashtrimeve, Crux mund të përdorë modele të IA-së që ekzekutohen drejtpërdrejt në pajisjen tënde. Kur ky cilësim është joaktiv, këto veçori mund të mos funksionojnë. <ph name="BEGIN_LINK"/>Mëso më shumë rreth IA-së në pajisje<ph name="END_LINK"/></translation>
 <translation id="7750228210027921155">Figurë brenda figurës</translation>
 <translation id="7751260505918304024">Shfaq të gjitha</translation>
 <translation id="7752832973194460442">Informacionet e aplikacioneve për Android</translation>
@@ -8819,7 +8819,7 @@ Shtyp një çelës ose tast të caktuar për të hequr detyrën.</translation>
 <translation id="7777624210360383048">Shkurtorja <ph name="SHORTCUT"/> për <ph name="EXTENSION_NAME"/></translation>
 <translation id="777852709704682967">&amp;Hap "Menaxherin e faqeshënuesve"</translation>
 <translation id="7779840061887151693">ekrani</translation>
-<translation id="7780716468751073938">As bisedat e tua me Gemini dhe as <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>të dhënat e tua të Brave Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> nuk do të shqyrtohen apo përdoren për të përmirësuar modelet e IA-së gjeneruese. Gemini është IA dhe mund të bëjë gabime. Disa përmbajtje mund të mos jenë të përshtatshme për të gjithë.</translation>
+<translation id="7780716468751073938">As bisedat e tua me Gemini dhe as <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>të dhënat e tua të Crux Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> nuk do të shqyrtohen apo përdoren për të përmirësuar modelet e IA-së gjeneruese. Gemini është IA dhe mund të bëjë gabime. Disa përmbajtje mund të mos jenë të përshtatshme për të gjithë.</translation>
 <translation id="7780992949171378848">Dërgo një kërkesë për tërheqje te sajtet në lidhje me përdorimin e të dhënave të tua</translation>
 <translation id="7133029962458727180">Nuk ka më sugjerime nga Crux</translation>
 <translation id="7782717250816686129">Ruaj të dhënat e përhershme në ekranin e identifikimit dhe injekto kredencialet në sesion.</translation>
@@ -9131,7 +9131,7 @@ Mbaje skedarin e çelësit tënd në një vend të sigurt. Do të të duhet për
 <translation id="8018313076035239964">Kontrollo se çfarë informacioni mund të përdorin uebsajtet dhe çfarë përmbajtjeje mund të të shfaqin</translation>
 <translation id="801927266093816478">Menaxho se si i përdorin sajtet kukit dhe të dhënat e tua</translation>
 <translation id="802154636333426148">Shkarkimi dështoi</translation>
-<translation id="8023133589013344428">Menaxho gjuhët në cilësimet e Brave OS Flex</translation>
+<translation id="8023133589013344428">Menaxho gjuhët në cilësimet e Crux OS Flex</translation>
 <translation id="8023801379949507775">Përditëso shtesat tani</translation>
 <translation id="8024161440284949905">Vazhdo me këto skeda</translation>
 <translation id="8025151549289123443">Ekrani i kyçjes dhe identifikimi</translation>
@@ -9175,7 +9175,7 @@ Mbaje skedarin e çelësit tënd në një vend të sigurt. Do të të duhet për
 <translation id="8048596485169033655">Po shkarkohen skedarët e shënimeve të nyjës kryesore… <ph name="PERCENT"/>%</translation>
 <translation id="8048728378294435881">Rezervo gjërat e tua dhe përdori në çdo pajisje</translation>
 <translation id="8048977114738515028">Krijo një shkurtore për desktop në pajisjen tënde për t'u qasur direkt në këtë profil</translation>
-<translation id="8049122382261047457">Kërko për çdo imazh me "Lenten e Brave"</translation>
+<translation id="8049122382261047457">Kërko për çdo imazh me "Lenten e Crux"</translation>
 <translation id="8049948037269924837">Lëvizja e kundërt e bllokut të prekjes</translation>
 <translation id="8050038245906040378">Nënshkrimi tregtar i kodit nga Microsoft</translation>
 <translation id="8050191834453426339">Verifiko përsëri</translation>
@@ -9199,7 +9199,7 @@ Mbaje skedarin e çelësit tënd në një vend të sigurt. Do të të duhet për
 <translation id="8061970399284390013">Kontrolli drejtshkrimor dhe gramatikor</translation>
 <translation id="8062844841289846053">{COUNT,plural, =1{1 fletë letre}other{{COUNT} fletë letre}}</translation>
 <translation id="8063235345342641131">Avatari i parazgjedhur i gjelbër</translation>
-<translation id="8064015586118426197">Brave OS Flex</translation>
+<translation id="8064015586118426197">Crux OS Flex</translation>
 <translation id="8066444921260601116">Dialogu i lidhjes</translation>
 <translation id="8068904756674285749">Përdor gjuhën e përditshme për të kërkuar te historiku i shfletimit dhe për të gjetur sajtet që ke vizituar. Gjithashtu mund të bësh pyetje dhe të marrësh përgjigje bazuar në historikun tënd të shfletimit. Cilësimi është joaktiv.</translation>
 <translation id="8070572887926783747">Leja e vendndodhjes: <ph name="APP_NAME"/>‏</translation>
@@ -9222,7 +9222,7 @@ Mbaje skedarin e çelësit tënd në një vend të sigurt. Do të të duhet për
 <translation id="8084417885464859041">Përdor Gemini në mënyrë të sigurt</translation>
 <translation id="8084429490152575036">Cilësimet e APN-së së rrjetit celular</translation>
 <translation id="8084628902026812045">Ky sajt nuk po përdor një lidhje të sigurt dhe mund të ketë pasur ndërhyrje te skedari</translation>
-<translation id="808488435221187916">Informacionet e tua ofrohen te "Portofoli i Brave" në çdo pajisje ku je identifikuar</translation>
+<translation id="808488435221187916">Informacionet e tua ofrohen te "Portofoli i Crux" në çdo pajisje ku je identifikuar</translation>
 <translation id="8086015605808120405">Po konfiguron <ph name="PRINTER_NAME"/> ...</translation>
 <translation id="8086121155774250556">Kjo skedë po ndan ekranin tënd</translation>
 <translation id="80866457114322936">{NUM_FILES,plural, =1{Ky skedar është i enkriptuar. Kërkoji zotëruesit ta deshifrojë.}other{Disa prej këtyre skedarëve janë të enkriptuar. Kërkoji zotëruesit të tyre t'i deshifrojë.}}</translation>
@@ -9249,7 +9249,7 @@ Mbaje skedarin e çelësit tënd në një vend të sigurt. Do të të duhet për
 <translation id="8103484184517840583">Dil nga "Modaliteti i IA-së"</translation>
 <translation id="810362914482827094">Kërko te çelësat e kalimit</translation>
 <translation id="8104088837833760645">Shkarko profilin e kartës eSIM</translation>
-<translation id="8104388155778519213">Ndaj atë që është në ekranin tënd me "Lenten e Brave"</translation>
+<translation id="8104388155778519213">Ndaj atë që është në ekranin tënd me "Lenten e Crux"</translation>
 <translation id="9011544869623934230">Për të marrë historikun nga <ph name="DEVICE"/>, sinkronizo historikun. Mund ta ndalosh sinkronizimin në çdo kohë te cilësimet. Crux mund t'i personalizojë "Kërko" dhe shërbimet e tjera bazuar në historikun tënd.</translation>
 <translation id="8104778744208707085">Ka nevojë për vëmendjen tënde</translation>
 <translation id="8105273883928376822">Identifikohu për të vazhduar.</translation>
@@ -9261,7 +9261,7 @@ Mbaje skedarin e çelësit tënd në një vend të sigurt. Do të të duhet për
 <translation id="8109991406044913868">Tema e krijuar me IA</translation>
 <translation id="8110393529211831722">Abonimi është instaluar vetëm në këtë pajisje dhe nuk është sinkronizuar me pajisje të tjera të lidhura me llogarinë tënde. <ph name="LINK_BEGIN"/>Mëso më shumë<ph name="LINK_END"/></translation>
 <translation id="8110489095782891123">Po shkarkohet lista e kontakteve...</translation>
-<translation id="8110781914702267195">Vizito "Portofolin e Brave" për të kontrolluar <ph name="BEGIN_LINK1"/>preferencat e të dhënave dhe privatësisë<ph name="END_LINK1"/> ose për të menaxhuar <ph name="BEGIN_LINK2"/>mënyrat e pagesës<ph name="END_LINK2"/> dhe <ph name="BEGIN_LINK3"/>dokumentet dixhitale<ph name="END_LINK3"/> si kartat e besnikërisë</translation>
+<translation id="8110781914702267195">Vizito "Portofolin e Crux" për të kontrolluar <ph name="BEGIN_LINK1"/>preferencat e të dhënave dhe privatësisë<ph name="END_LINK1"/> ose për të menaxhuar <ph name="BEGIN_LINK2"/>mënyrat e pagesës<ph name="END_LINK2"/> dhe <ph name="BEGIN_LINK3"/>dokumentet dixhitale<ph name="END_LINK3"/> si kartat e besnikërisë</translation>
 <translation id="8114925369073821854">Leja e mikrofonit: <ph name="APP_NAME"/></translation>
 <translation id="8116497846156149">Kërko miratim nga prindi</translation>
 <translation id="8118276691321086429">"<ph name="PASSWORD_MANAGER_BRAND"/>" mban mend se si je i identifikuar dhe të identifikon automatikisht kur është e mundur. Kur është joaktiv, do të të kërkohet gjithmonë konfirmimi.</translation>
@@ -9307,10 +9307,10 @@ Mbaje skedarin e çelësit tënd në një vend të sigurt. Do të të duhet për
 <translation id="8146287226035613638">Shto dhe rendit gjuhët e tua të preferuara. Faqet e internetit do të shfaqen në gjuhët e tua të preferuara, kur të jetë e mundur. Këto preferenca sinkronizohen me cilësimet e shfletuesit tënd. <ph name="BEGIN_LINK_LEARN_MORE"/>Mëso më shumë<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="4111947778464994812">Ndihmo në përmirësimin e veçorive dhe performancës së Crux dhe ChromeOS duke dërguar automatikisht te Crux raporte të ndërprerjeve aksidentale, si dhe të dhëna përdorimi dhe diagnostikuese.</translation>
 <translation id="8147900440966275470">U gjet <ph name="NUM"/> skedë</translation>
-<translation id="814870937590541483">Veprime të tjera për skedarët e "Diskut të Brave"</translation>
+<translation id="814870937590541483">Veprime të tjera për skedarët e "Diskut të Crux"</translation>
 <translation id="8148760431881541277">Kufizo identifikimin</translation>
 <translation id="8149596686567059924">Paketa e përditësimit nuk mund të shpaketohej.</translation>
-<translation id="932155016683443951">Për të përdorur fjalëkalimet e ruajtura në telefonin tënd, shkarko Brave për iOS dhe identifikohu në "Llogarinë tënde të Brave".</translation>
+<translation id="932155016683443951">Për të përdorur fjalëkalimet e ruajtura në telefonin tënd, shkarko Crux për iOS dhe identifikohu në "Llogarinë tënde të Crux".</translation>
 <translation id="8150396590017071059">Ndrysho kodin PIN të "Menaxherit të fjalëkalimeve"</translation>
 <translation id="8151057139207656239">Detajet e ndërtimit u kopjuan</translation>
 <translation id="815114315010033526">Përdor kodin QR më mirë</translation>
@@ -9367,7 +9367,7 @@ Mbaje skedarin e çelësit tënd në një vend të sigurt. Do të të duhet për
 <translation id="8199300056570174101">Vetitë e rrjetit (shërbimit) dhe pajisjes</translation>
 <translation id="8200772114523450471">Vazhdo</translation>
 <translation id="8202827109322349110">Hape në modifikuesin bazë</translation>
-<translation id="912225951896594871">Paneli i "Kërko në Brave"</translation>
+<translation id="912225951896594871">Paneli i "Kërko në Crux"</translation>
 <translation id="8203152941016626022">Emri i pajisjes së "Ndarjes në afërsi"</translation>
 <translation id="8203732864715032075">Të dërgon njoftime dhe kthen parazgjedhjen për të kujtuar këtë kompjuter për "Mesazhet". <ph name="LINK_BEGIN"/>Mëso më shumë<ph name="LINK_END"/></translation>
 <translation id="8203795194971602413">Klikimi me butonin djathtas</translation>
@@ -9603,7 +9603,7 @@ Mbaje skedarin e çelësit tënd në një vend të sigurt. Do të të duhet për
 <translation id="8376451933628734023">Nëse ky aplikacion uebi po përpiqet të ta hedhë që të mendosh se është aplikacion tjetër, çinstaloje.</translation>
 <translation id="8376532149031784008"><ph name="DOMAIN"/> po ringarkohet...</translation>
 <translation id="8376610503048439696">Shtesat e instaluara nga administratori yt mund ta lexojnë dhe ta ndryshojnë përsëri këtë sajt</translation>
-<translation id="2790916299775928255">Paneli anësor i "Kërko në Brave"</translation>
+<translation id="2790916299775928255">Paneli anësor i "Kërko në Crux"</translation>
 <translation id="837790003026572432">Transmetimi i audios së skedës nuk mbështetet në këtë pajisje</translation>
 <translation id="8378714024927312812">Menaxhohet nga organizata jote</translation>
 <translation id="8379988659465232385">Emri nuk mund të jetë bosh</translation>
@@ -9642,7 +9642,7 @@ Mbaje skedarin e çelësit tënd në një vend të sigurt. Do të të duhet për
 <translation id="8410133743809404768">Mund të kërkosh në shiritin e adresave duke përdorur "@history", si dhe nga faqja e "Historikut"</translation>
 <translation id="8411043186249152291">ekrani i plotë</translation>
 <translation id="8412136526970428322">Të lejuara: <ph name="PERMISSION"/> dhe <ph name="COUNT"/> të tjera</translation>
-<translation id="4079543638040839237">Zbatohen <ph name="BEGIN_LINK1"/>"Kushtet" e Brave<ph name="END_LINK1"/> dhe <ph name="BEGIN_LINK2"/>Njoftimi i privatësisë për aplikacionet Gemini<ph name="END_LINK2"/>.</translation>
+<translation id="4079543638040839237">Zbatohen <ph name="BEGIN_LINK1"/>"Kushtet" e Crux<ph name="END_LINK1"/> dhe <ph name="BEGIN_LINK2"/>Njoftimi i privatësisë për aplikacionet Gemini<ph name="END_LINK2"/>.</translation>
 <translation id="3557744942374560988">Të mbron kundër sajteve, shkarkimeve dhe shtesave që njihen si të rrezikshme. Kur ti viziton një sajt, Crux dërgon një pjesë të pakuptueshme të URL-së te Crux nëpërmjet një serveri të privatësisë që e fsheh adresën tënde IP. Nëse një sajt bën diçka të dyshimtë, dërgohen edhe URL-të e plota dhe pjesët e përmbajtjeve të faqeve.</translation>
 <translation id="8414396119627470038">Identifikohu në <ph name="SITE_ETLD_PLUS_ONE"/> me <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/></translation>
 <translation id="8415120635186642416">Kërko gjithçka</translation>
@@ -9845,7 +9845,7 @@ Mbaje skedarin e çelësit tënd në një vend të sigurt. Do të të duhet për
 <translation id="8571213806525832805">4 javët e fundit</translation>
 <translation id="8571323456914890254">Hape në pamjen e ndarë</translation>
 <translation id="8571687764447439720">Shto biletë Kerberos</translation>
-<translation id="8572052284359771939">Dërgon URL-të e sajteve që viziton ti dhe një kampion të vogël të përmbajtjes së faqes, shkarkimeve, aktivitetit të shtesave dhe informacioneve të sistemit te "Shfletimi i sigurt i Brave" për të kontrolluar nëse janë të dëmshme.</translation>
+<translation id="8572052284359771939">Dërgon URL-të e sajteve që viziton ti dhe një kampion të vogël të përmbajtjes së faqes, shkarkimeve, aktivitetit të shtesave dhe informacioneve të sistemit te "Shfletimi i sigurt i Crux" për të kontrolluar nëse janë të dëmshme.</translation>
 <translation id="8573111744706778015">Shkruaj "uo7" për të marrë "ươ"</translation>
 <translation id="8574990355410201600">Lejo gjithmonë tingullin në <ph name="HOST"/></translation>
 <translation id="8575286410928791436">Mbaj <ph name="KEY_EQUIVALENT"/> për të dalë</translation>
@@ -9900,7 +9900,7 @@ Mbaje skedarin e çelësit tënd në një vend të sigurt. Do të të duhet për
 <translation id="8619803522055190423">Me hijezim</translation>
 <translation id="8620206585293032550">Paraqitja e skedave joaktive</translation>
 <translation id="8621979332865976405">Ndaj të gjithë ekranin tënd</translation>
-<translation id="6089523089512126744">"Modaliteti i IA-së" i "Kërko në Brave" dhe aplikacionet e lidhura</translation>
+<translation id="6565234141488818996">"Modaliteti i IA-së" i "Kërko në Crux" dhe aplikacionet e lidhura</translation>
 <translation id="8624944202475729958"><ph name="PROFILE_NAME"/>: <ph name="ERROR_DESCRIPTION"/></translation>
 <translation id="8625124982056504555">Të lexojë numrat e serisë të pajisjes me ChromeOS dhe të komponentit</translation>
 <translation id="862542460444371744">&amp;Shtesat</translation>
@@ -9915,8 +9915,8 @@ Mbaje skedarin e çelësit tënd në një vend të sigurt. Do të të duhet për
 <translation id="8631032106121706562">Petale</translation>
 <translation id="8632104508818855045">Më herët ti zgjodhe të mos lejoje asnjë shtesë në <ph name="ORIGIN"/></translation>
 <translation id="8633025649649592204">Aktiviteti i fundit</translation>
-<translation id="423702950449472136">Versionet e vjetra të aplikacioneve të Brave nuk do të hapen në pajisjet me Linux pas dhjetorit 2022. Mund të kontrollosh nëse ofrohet një version i ri.</translation>
-<translation id="8634348081024879304">Nuk do të mund ta përdorësh më kartën virtuale me Brave Pay. <ph name="BEGIN_LINK"/>Mëso rreth kartave virtuale<ph name="END_LINK"/></translation>
+<translation id="423702950449472136">Versionet e vjetra të aplikacioneve të Crux nuk do të hapen në pajisjet me Linux pas dhjetorit 2022. Mund të kontrollosh nëse ofrohet një version i ri.</translation>
+<translation id="8634348081024879304">Nuk do të mund ta përdorësh më kartën virtuale me Crux Pay. <ph name="BEGIN_LINK"/>Mëso rreth kartave virtuale<ph name="END_LINK"/></translation>
 <translation id="8634703204743010992">Tastiera virtuale e ChromeOS</translation>
 <translation id="8635399646025169806">Të mbahet grupi i skedave?</translation>
 <translation id="8635628933471165173">Po ringarkohet...</translation>
@@ -9930,7 +9930,7 @@ Mbaje skedarin e çelësit tënd në një vend të sigurt. Do të të duhet për
 <translation id="8642577642520207435">Leja e kamerës: <ph name="APP_NAME"/></translation>
 <translation id="8642900771896232685">2 sekonda</translation>
 <translation id="8642947597466641025">Bëje tekstin më të madh</translation>
-<translation id="6529597483902964581"><ph name="FILE_NAME"/> mund të jetë i rrezikshëm. Të dërgohet te "Mbrojtja e përparuar" e Brave për skanim?</translation>
+<translation id="6529597483902964581"><ph name="FILE_NAME"/> mund të jetë i rrezikshëm. Të dërgohet te "Mbrojtja e përparuar" e Crux për skanim?</translation>
 <translation id="864423554496711319">Pajisjet e ruajtura në llogarinë tënde</translation>
 <translation id="8644655801811752511">Ky çelës sigurie nuk mund të rivendoset. Provo ta rivendosësh çelësin menjëherë pasi ta futësh.</translation>
 <translation id="8645354835496065562">Vazhdo të lejosh qasjen te sensorët</translation>
@@ -9961,7 +9961,7 @@ Mbaje skedarin e çelësit tënd në një vend të sigurt. Do të të duhet për
 <translation id="8662671328352114214">Bashkohu në rrjetin <ph name="TYPE"/></translation>
 <translation id="8662795692588422978">Kontaktet</translation>
 <translation id="8662911384982557515">Ndrysho faqen tënde bazë te: <ph name="HOME_PAGE"/></translation>
-<translation id="8662978096466608964">Brave nuk mund të vendosë imazhin e sfondit.</translation>
+<translation id="8662978096466608964">Crux nuk mund të vendosë imazhin e sfondit.</translation>
 <translation id="8663099077749055505">Blloko gjithmonë shkarkimet e shumta automatike në <ph name="HOST"/></translation>
 <translation id="8664389313780386848">&amp;Shiko burimin e faqes</translation>
 <translation id="8665110742939124773">Ke futur një kod qasjeje të gabuar. Provo përsëri.</translation>
@@ -9989,7 +9989,7 @@ Mbaje skedarin e çelësit tënd në një vend të sigurt. Do të të duhet për
 <translation id="8678538439778360739">Të dhënat janë enkriptuar me frazën tënde të kalimit në datën <ph name="TIME"/>. Kjo nuk përfshin mënyrat e pagesës dhe adresat nga Google Pay.</translation>
 <translation id="8678933587484842200">Si dëshiron që të hapet ky aplikacion?</translation>
 <translation id="8679054765393461130">Lista e paraqitjes së zgjedhjes së rrjetit do të bëjë që të kryhet shpesh skanimi për WiFi; kjo gjë mund të ndikojë në performancën e rrjetit tënd WiFi.</translation>
-<translation id="4251909665067750757">Identifikohu për të marrë faqeshënuesit, historikun dhe cilësime të tjera në të gjitha pajisjet. Do të identifikohesh gjithashtu në shërbimet e tua të Brave.</translation>
+<translation id="4251909665067750757">Identifikohu për të marrë faqeshënuesit, historikun dhe cilësime të tjera në të gjitha pajisjet. Do të identifikohesh gjithashtu në shërbimet e tua të Crux.</translation>
 <translation id="8681886425883659911">Reklama që janë bllokuar në sajte që dihet se shfaqin reklama ndërhyrëse ose mashtruese</translation>
 <translation id="8682730193597992579"><ph name="PRINTER_NAME"/> është lidhur dhe është gati</translation>
 <translation id="8683720831806477407">Objektivi i përditësuesit</translation>
@@ -10252,14 +10252,14 @@ Kjo mund të përfshijë informacione për softuerët e instaluar, skedarët, sh
 <translation id="8877448029301136595">[direktoria prind]</translation>
 <translation id="8879284080359814990">Shfaq si skedë</translation>
 <translation id="8879921471468674457">Kujto informacionet e identifikimit</translation>
-<translation id="1470846537074844955">&amp;Kërko në këtë faqe me Brave...</translation>
+<translation id="1470846537074844955">&amp;Kërko në këtë faqe me Crux...</translation>
 <translation id="8880054210564666174">Lista e kontakteve nuk mund të shkarkohet. Kontrollo lidhjen e rrjetit ose <ph name="LINK_BEGIN"/>provo përsëri<ph name="LINK_END"/>.</translation>
 <translation id="8881020143150461183">Provo sërish. Për mbështetje teknike, kontakto me <ph name="CARRIER_NAME"/>.</translation>
 <translation id="8881641623099832249">Kjo llogari nuk mund të përdorë Gemini</translation>
 <translation id="888256071122006425">Cilësimet e miut dhe të bllokut me prekje</translation>
 <translation id="8884264823507872907">Dëshiron të krijosh një profil të ri për punën?</translation>
 <translation id="8884570509232205463">Pajisja jote tani kyçet në <ph name="UNLOCK_TIME"/>.</translation>
-<translation id="8885449336974696155">Ndihmo në përmirësimin e Brave duke raportuar <ph name="BEGIN_LINK"/>cilësimet aktuale<ph name="END_LINK"/></translation>
+<translation id="8885449336974696155">Ndihmo në përmirësimin e Crux duke raportuar <ph name="BEGIN_LINK"/>cilësimet aktuale<ph name="END_LINK"/></translation>
 <translation id="8888459276890791557">Mund ta gozhdosh këtë panel anësor për qasje me lehtësi</translation>
 <translation id="8888621340860433230">Shfaq opsionet</translation>
 <translation id="4796591558358166101">Ndërkohë që ti vazhdon të shfletosh, sajtet mund të kontrollojnë në Crux dhe të verifikojnë nga një sajt i mëparshëm që ke vizituar që ka gjasa të jesh një person real.</translation>
@@ -10355,7 +10355,7 @@ Kjo mund të përfshijë informacione për softuerët e instaluar, skedarët, sh
 <translation id="8963117664422609631">Shko te cilësimet e faqes</translation>
 <translation id="8964927371396953727">Verifiko që je ti për të përdorur dhe ruajtur fjalëkalimet në llogarinë tënde <ph name="ACCOUNT_EMAIL"/></translation>
 <translation id="8965037249707889821">Fut fjalëkalimin e vjetër</translation>
-<translation id="3683930175091707015">Po zhvillon shtesa? Qëndro i përditësuar te <ph name="BEGIN_LINK"/>Ç'të reja ka<ph name="END_LINK"/> me dokumentacionin e zhvilluesit për shtesat e Brave.</translation>
+<translation id="3683930175091707015">Po zhvillon shtesa? Qëndro i përditësuar te <ph name="BEGIN_LINK"/>Ç'të reja ka<ph name="END_LINK"/> me dokumentacionin e zhvilluesit për shtesat e Crux.</translation>
 <translation id="8967427617812342790">Shto te lista e leximit</translation>
 <translation id="8968527460726243404">Shkruesi i imazheve të sistemit të ChromeOS</translation>
 <translation id="8968766641738584599">Ruaj kartën</translation>
@@ -10434,7 +10434,7 @@ Kjo mund të përfshijë informacione për softuerët e instaluar, skedarët, sh
 <translation id="9011393886518328654">Shënimet e versionit</translation>
 <translation id="9012013036616593083">Gemini nuk ofrohet për momentin. Provo përsëri më vonë.</translation>
 <translation id="9012122671773859802">Lëvize ekranin vazhdimisht ndërsa lëviz miu</translation>
-<translation id="9012585441087414258">Të mbron kundër sajteve, shkarkimeve dhe shtesave që njihen si të rrezikshme. Nëse një faqe bën diçka të dyshimtë, URL-të dhe pjesët e përmbajtjes së faqes dërgohen te "Shfletimi i sigurt i Brave".</translation>
+<translation id="9012585441087414258">Të mbron kundër sajteve, shkarkimeve dhe shtesave që njihen si të rrezikshme. Nëse një faqe bën diçka të dyshimtë, URL-të dhe pjesët e përmbajtjes së faqes dërgohen te "Shfletimi i sigurt i Crux".</translation>
 <translation id="9014206344398081366">Udhëzuesi i ChromeVox</translation>
 <translation id="9014674417732091912">U zhvendos te rreshti <ph name="ROW_NUMBER"/></translation>
 <translation id="9015111999662965458">Për t'u siguruar që kjo pajisje mund të përdoret në mënyrë të sigurt, organizata jote mund të duhet të shikojë informacione në lidhje me sistemin operativ, shfletuesin, cilësimet e saj dhe se çfarë softueri është instaluar në pajisje</translation>
@@ -10478,7 +10478,7 @@ Kjo mund të përfshijë informacione për softuerët e instaluar, skedarët, sh
 <translation id="9042827002460091668">Kontrollo lidhjen e internetit dhe provo përsëri</translation>
 <translation id="9042893549633094279">Privatësia dhe siguria</translation>
 <translation id="9043264199499366189">Abonohu për ngjarjet e sistemit ChromeOS Flex</translation>
-<translation id="41663655423711542">Kontakto me ekipin e mbështetjes të Brave për personat me aftësi të kufizuara</translation>
+<translation id="41663655423711542">Kontakto me ekipin e mbështetjes të Crux për personat me aftësi të kufizuara</translation>
 <translation id="9044646465488564462">Dështoi lidhja me rrjetin: <ph name="DETAILS"/></translation>
 <translation id="9045160989383249058">Lista jote e leximit është zhvendosur në panelin e ri anësor. Provoje këtu.</translation>
 <translation id="9048745018038487540">Zgjidh të gjitha fontet</translation>
@@ -10612,7 +10612,7 @@ Kjo mund të përfshijë informacione për softuerët e instaluar, skedarët, sh
 <translation id="9148058034647219655">Dil</translation>
 <translation id="9148126808321036104">Identifikohu sërish</translation>
 <translation id="9148963623915467028">Ky sajt mund të ketë qasje te vendndodhja jote.</translation>
-<translation id="8612843065211540810">Pyet Brave rreth kësaj faqeje</translation>
+<translation id="8612843065211540810">Pyet Crux rreth kësaj faqeje</translation>
 <translation id="9149866541089851383">Redakto...</translation>
 <translation id="9150045010208374699">Përdor kamerën</translation>
 <translation id="9150079578948279438">Profili nuk mund të hiqej. Provo përsëri ose kontakto me operatorin celular për mbështetje teknike.</translation>
@@ -10631,7 +10631,7 @@ Kjo mund të përfshijë informacione për softuerët e instaluar, skedarët, sh
     <ph name="BEGIN_LIST"/>
       <ph name="LIST_ITEM"/>Të kontrollosh kabllot e rrjetit, modemin dhe router-in
       <ph name="LIST_ITEM"/>Të rilidhesh me Wi-Fi
-      <ph name="LIST_ITEM"/>Të ekzekutosh "Diagnostikimin e lidhjes së Brave"
+      <ph name="LIST_ITEM"/>Të ekzekutosh "Diagnostikimin e lidhjes së Crux"
     <ph name="END_LIST"/></translation>
 <translation id="9161172953291434881">A ke besim te ky sajt me të dhënat e tua?</translation>
 <translation id="9165856803582999927">Skano këtë kod QR me kamerën në pajisjen ku dëshiron të krijosh dhe ruash çelësin e kalimit për <ph name="APP_NAME"/></translation>
@@ -10657,13 +10657,13 @@ Kjo mund të përfshijë informacione për softuerët e instaluar, skedarët, sh
 <translation id="9179524979050048593">Emri i përdoruesit të ekranit të identifikimit</translation>
 <translation id="9180380851667544951">Sajti mund të ndajë ekranin tënd</translation>
 <translation id="9180847522826713506">Për të shikuar fjalëkalimin tënd ose për të shtuar një shënim për të, kliko tek ikona e çelësit</translation>
-<translation id="9183302530794969518">Dokumentet e Brave</translation>
+<translation id="9183302530794969518">Dokumentet e Crux</translation>
 <translation id="918352324374649435">{COUNT,plural, =1{Aplikacion}other{# aplikacione}}</translation>
 <translation id="9185698642371842814">Pyet në "Modalitetin e IA-së"</translation>
 <translation id="9186743636216815027">{NUM_APPS,plural,offset:2 =1{Administratori yt mund të regjistrojë ekranin tënd me <ph name="APP0_NAME"/>. Nuk do të njoftohesh kur të fillojë regjistrimi.}=2{Administratori yt mund të regjistrojë ekranin tënd me <ph name="APP0_NAME"/> dhe <ph name="APP1_NAME"/>. Nuk do të njoftohesh kur të fillojë regjistrimi.}=3{Administratori yt mund të regjistrojë ekranin tënd me <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> dhe 1 aplikacion tjetër. Nuk do të njoftohesh kur të fillojë regjistrimi.}other{Administratori yt mund të regjistrojë ekranin tënd me <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> dhe # aplikacione të tjera. Nuk do të njoftohesh kur të fillojë regjistrimi.}}</translation>
 <translation id="9187967020623675250">Tastet nuk përputhen. Shtyp një tast çfarëdo për veprimin "<ph name="RESPONSE"/>".</translation>
 <translation id="9192019773545828776">Dëgjo komentet me zë që të mund ta përdorësh pajisjen pa shikuar në ekran. Komentet në breil ofrohen me një pajisje të lidhur. Përdor Ctrl + Alt + Z për të aktivizuar dhe çaktivizuar ChromeVox. Përdor "Kërko" + shigjeta majtas ose shigjeta djathtas për të naviguar. Përdor "Kërko" + "Hapësirë" për të zgjedhur (për të aktivizuar).</translation>
-<translation id="6436745840109002184">Kur organizata jote kufizon ruajtjen në "Llogarinë tënde të Brave", nuk mund të ndash apo të bashkohesh në grupet e skedave</translation>
+<translation id="6436745840109002184">Kur organizata jote kufizon ruajtjen në "Llogarinë tënde të Crux", nuk mund të ndash apo të bashkohesh në grupet e skedave</translation>
 <translation id="9197456336762295195">Skano këtë kod QR me kamerën në pajisjen që ka çelësin tënd të kalimit për google.com</translation>
 <translation id="919840898042157087">Lëvizja statike</translation>
 <translation id="9199503643457729322">Kliko për të naviguar larg "Udhëzuesit të privatësisë".</translation>
@@ -10743,15 +10743,15 @@ Kjo mund të përfshijë informacione për softuerët e instaluar, skedarët, sh
 <translation id="961856697154696964">Fshi të dhënat e shfletimit</translation>
 <translation id="962802172452141067">Pema e dosjes së faqeshënuesve</translation>
 <translation id="963000966785016697">Kërko për imazhin me: <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
-<translation id="964286338916298286">Administratori i teknologjisë së informacionit ka çaktivizuar "Brave Goodies" për pajisjen tënde.</translation>
+<translation id="964286338916298286">Administratori i teknologjisë së informacionit ka çaktivizuar "Crux Goodies" për pajisjen tënde.</translation>
 <translation id="964790508619473209">Sistemimi i ekranit</translation>
-<translation id="1959581454088301212">Pyet Brave rreth skedës së mëparshme: <ph name="TAB_TITLE"/></translation>
+<translation id="1959581454088301212">Pyet Crux rreth skedës së mëparshme: <ph name="TAB_TITLE"/></translation>
 <translation id="2319987523713598165">Raporto një problem me Crux Cast</translation>
 <translation id="966588271015727539">Zgjidh një ekran breil me Bluetooth</translation>
 <translation id="96756691973639907">Më shumë veprime për "<ph name="MODULE_NAME"/>"</translation>
 <translation id="967624055006145463">Të dhënat e ruajtura</translation>
 <translation id="96774243435178359">Printerët e menaxhuar</translation>
-<translation id="967745417352972504">Vizito "Portofolin e Brave" për të shtuar ose menaxhuar <ph name="BEGIN_LINK_PAYMENT_METHODS"/>mënyrat e pagesës<ph name="END_LINK_PAYMENT_METHODS"/> dhe <ph name="BEGIN_LINK_PASSES"/>dokumentet dixhitale<ph name="END_LINK_PASSES"/> si kartat e besnikërisë, dokumentet e identifikimit dhe ofertat</translation>
+<translation id="967745417352972504">Vizito "Portofolin e Crux" për të shtuar ose menaxhuar <ph name="BEGIN_LINK_PAYMENT_METHODS"/>mënyrat e pagesës<ph name="END_LINK_PAYMENT_METHODS"/> dhe <ph name="BEGIN_LINK_PASSES"/>dokumentet dixhitale<ph name="END_LINK_PASSES"/> si kartat e besnikërisë, dokumentet e identifikimit dhe ofertat</translation>
 <translation id="968000525894980488">Aktivizo shërbimet e Google Play.</translation>
 <translation id="968037381421390582">Ngj&amp;it dhe kërko për “<ph name="SEARCH_TERMS"/>”</translation>
 <translation id="969096075394517431">Ndrysho gjuhët</translation>
@@ -10789,7 +10789,7 @@ Kjo mund të përfshijë informacione për softuerët e instaluar, skedarët, sh
 <translation id="995755448277384931">Shto numrin IBAN</translation>
 <translation id="996250603853062861">Po vendos një lidhje të sigurt...</translation>
 <translation id="997143476478634194">Sajtet e ndjekin automatikisht këtë cilësim kur i viziton ato. Sajtet zakonisht dërgojnë njoftime për të të njoftuar rreth lajmeve më të fundit ose mesazheve të bisedës.</translation>
-<translation id="3285581355655524751">Aktivizo <ph name="LINK1_BEGIN"/>Sinkronizimin e Brave<ph name="LINK1_END"/> për të përdorur "Sinkronizimin e Wi-Fi". <ph name="LINK2_BEGIN"/>Mëso më shumë<ph name="LINK2_END"/></translation>
+<translation id="6403455764917686926">Aktivizo <ph name="LINK1_BEGIN"/>Sinkronizimin e Crux<ph name="LINK1_END"/> për të përdorur "Sinkronizimin e Wi-Fi". <ph name="LINK2_BEGIN"/>Mëso më shumë<ph name="LINK2_END"/></translation>
 <translation id="998347228911661591">Sinkronizo grupet e skedave</translation>
 <translation id="998747458861718449">I&amp;nspekto</translation>
 <translation id="998852291477823323">Veprimi nuk u lejua nga politikat e konfiguruara.</translation>
@@ -10821,8 +10821,8 @@ Kjo mund të përfshijë informacione për softuerët e instaluar, skedarët, sh
 <translation id="5263632074804780211">Përdor uebin pa ruajtur historikun tënd të shfletimit me një dritare "të fshehtë"</translation>
 <translation id="1989101205350450024">Po përdor një kompjuter të ndarë? Provo të hapësh një dritare "të fshehtë".</translation>
 <translation id="1507871044612694155">Për të shfletuar në mënyrë private, kliko te menyja e ikonës me pika për të hapur një dritare "të fshehtë"</translation>
-<translation id="8839398440242019256">Nuk është nga "Dyqani i uebit i Brave"</translation>
-<translation id="6945695820322143954">Kjo shtesë shkel politikën e Dyqanit të uebit të Brave.</translation>
+<translation id="8839398440242019256">Nuk është nga "Dyqani i uebit i Crux"</translation>
+<translation id="6945695820322143954">Kjo shtesë shkel politikën e Dyqanit të uebit të Crux.</translation>
 <translation id="1676595396635191120">Dritare e re "e fshehtë"</translation>
 <translation id="7880076834790511518">{COUNT, plural, =1 {Dritarja juaj Private nuk do të rihapet.} other {# dritaret tuaja Private nuk do të rihapen.}}</translation>
 <translation id="5121803700116253093">{COUNT, plural,
@@ -10836,7 +10836,7 @@ Kjo mund të përfshijë informacione për softuerët e instaluar, skedarët, sh
 <translation id="1961291599064731706">Sajtet që viziton nuk ruhen në modalitetin "e fshehtë"</translation>
 <translation id="8904732128631177813">Për të fshirë historikun e shfletimit "të fshehtë" nga pajisja jote, mbyll të gjitha skedat "të fshehta"</translation>
 <translation id="1001131747196960052">Mbyll dritaret e fshehta</translation>
-<translation id="8808478386290700967">Dyqani i uebit i Brave</translation>
+<translation id="8808478386290700967">Dyqani i uebit i Crux</translation>
 <translation id="433830930456392967">{COUNT, plural, =0 {Hap të gjitha në dritare &amp;Private} =1 {Hap në dritare &amp;Private} other {Hap të gjitha ({COUNT}) në dritare &amp;Private}}</translation>
 <translation id="5464506165779993685">Hap në dritare &amp;Private</translation>
 <translation id="1448315815373449655">{COUNT, plural, =0 {Hap të gjitha në Dritare &amp;Private} =1 {Hap në Dritare &amp;Private} other {Hap të gjitha ({COUNT}) në Dritare &amp;Private}}</translation>
@@ -10863,7 +10863,7 @@ Kjo mund të përfshijë informacione për softuerët e instaluar, skedarët, sh
 <translation id="11067762610839657">{COUNT, plural,
         =1 {Ka {COUNT} dritare Private ose të Izoluar të hapur. Ajo nuk do të rihapet pasi ta rinisni}
         other {Ka {COUNT} dritare Private dhe të Izoluara të hapura në të gjitha profilet. Ato nuk do të rihapen pasi ta rinisni}}</translation>
-<translation id="5840822070878669614">Hap "Dyqanin e uebit të Brave"</translation>
+<translation id="5840822070878669614">Hap "Dyqanin e uebit të Crux"</translation>
 <translation id="3497049935870467874">Shiko paralajmërimet para se të shkosh në sitet e pasigurta në modalitetin Privat</translation>
 <translation id="6710473112951410470">Vetëm sesioni aktual "i fshehtë"</translation>
 <translation id="8148807910118761153">Ky cilësim i parazgjedhur do të hiqet kur të mbyllësh të gjitha dritaret "e fshehta"</translation>

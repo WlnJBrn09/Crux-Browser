@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_FRAME_EDGE_REVEAL_EDGE_REVEAL_WATCHER_H_
-#define BRAVE_BROWSER_UI_VIEWS_FRAME_EDGE_REVEAL_EDGE_REVEAL_WATCHER_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_FRAME_EDGE_REVEAL_EDGE_REVEAL_WATCHER_H_
+#define CRUX_BROWSER_UI_VIEWS_FRAME_EDGE_REVEAL_EDGE_REVEAL_WATCHER_H_
 
 #include "base/containers/enum_set.h"
 #include "base/functional/callback.h"
@@ -97,4 +97,4 @@ class EdgeRevealWatcher : public views::FocusChangeListener,
       child_widget_observations_{this};
 };
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_FRAME_EDGE_REVEAL_EDGE_REVEAL_WATCHER_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_FRAME_EDGE_REVEAL_EDGE_REVEAL_WATCHER_H_

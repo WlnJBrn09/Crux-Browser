@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
 #include "base/test/scoped_feature_list.h"
-#include "brave/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/features.h"
 #include "components/omnibox/browser/autocomplete_controller.h"
 #include "components/omnibox/browser/autocomplete_match.h"
 #include "components/omnibox/browser/autocomplete_result.h"
@@ -24,7 +24,7 @@ class AutocompleteControllerLeoTest : public testing::Test {
         nullptr, relevance, false,
         omnibox::AutocompleteMatchType::kSearchSuggestEntity);
     match.contents = contents;
-    match.RecordAdditionalInfo("match-from-brave-leo-provider", true);
+    match.RecordAdditionalInfo("match-from-crux-leo-provider", true);
     return match;
   }
 

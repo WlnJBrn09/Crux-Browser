@@ -3,22 +3,22 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_NET_HTTP_TRANSPORT_SECURITY_STATE_H_
-#define BRAVE_CHROMIUM_SRC_NET_HTTP_TRANSPORT_SECURITY_STATE_H_
+#ifndef CRUX_CHROMIUM_SRC_NET_HTTP_TRANSPORT_SECURITY_STATE_H_
+#define CRUX_CHROMIUM_SRC_NET_HTTP_TRANSPORT_SECURITY_STATE_H_
 
-#include "brave/net/http/partitioned_host_state_map.h"
+#include "crux/net/http/partitioned_host_state_map.h"
 #include "net/base/isolation_info.h"
 
 namespace net {
 class TransportSecurityState;
-using TransportSecurityState_BraveImpl = TransportSecurityState;
+using TransportSecurityState_CruxImpl = TransportSecurityState;
 }  // namespace net
 
 #define TransportSecurityState TransportSecurityState_ChromiumImpl
 
 #define enabled_sts_hosts_                 \
   enabled_sts_hosts_unused_;               \
-  friend TransportSecurityState_BraveImpl; \
+  friend TransportSecurityState_CruxImpl; \
   PartitionedHostStateMap<STSStateMap> enabled_sts_hosts_
 
 #include <net/http/transport_security_state.h>  // IWYU pragma: export
@@ -66,4 +66,4 @@ class NET_EXPORT TransportSecurityState
 
 }  // namespace net
 
-#endif  // BRAVE_CHROMIUM_SRC_NET_HTTP_TRANSPORT_SECURITY_STATE_H_
+#endif  // CRUX_CHROMIUM_SRC_NET_HTTP_TRANSPORT_SECURITY_STATE_H_

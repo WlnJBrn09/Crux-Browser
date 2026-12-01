@@ -12,13 +12,13 @@
 #include "base/strings/strcat.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/test/thread_test_helper.h"
-#include "brave/browser/brave_browser_process.h"
-#include "brave/browser/brave_shields/ad_block_browser_test_helper.h"
-#include "brave/components/brave_component_updater/browser/local_data_files_service.h"
-#include "brave/components/brave_shields/core/browser/ad_block_service.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_utils.h"
-#include "brave/components/brave_shields/core/test/test_filters_provider.h"
-#include "brave/components/constants/brave_paths.h"
+#include "crux/browser/crux_browser_process.h"
+#include "crux/browser/crux_shields/ad_block_browser_test_helper.h"
+#include "crux/components/crux_component_updater/browser/local_data_files_service.h"
+#include "crux/components/crux_shields/core/browser/ad_block_service.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_utils.h"
+#include "crux/components/crux_shields/core/test/test_filters_provider.h"
+#include "crux/components/constants/crux_paths.h"
 #include "chrome/browser/content_settings/host_content_settings_map_factory.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/profiles/profile_manager.h"
@@ -86,9 +86,9 @@ class LocalhostAccessBaseFixture : public InProcessBrowserTest {
     current_browser_ = InProcessBrowserTest::browser();
 
     https_server_->ServeFilesFromDirectory(
-        base::PathService::CheckedGet(brave::DIR_TEST_DATA));
+        base::PathService::CheckedGet(crux::DIR_TEST_DATA));
     localhost_server_->ServeFilesFromDirectory(
-        base::PathService::CheckedGet(brave::DIR_TEST_DATA));
+        base::PathService::CheckedGet(crux::DIR_TEST_DATA));
 
     https_server_->StartAcceptingConnections();
     localhost_server_->StartAcceptingConnections();
@@ -124,7 +124,7 @@ class LocalhostAccessBaseFixture : public InProcessBrowserTest {
     mock_cert_verifier_.SetUpInProcessBrowserTestFixture();
     current_browser_ = InProcessBrowserTest::browser();
     ad_block_test_helper_ =
-        std::make_unique<brave_shields::AdBlockBrowserTestHelper>();
+        std::make_unique<crux_shields::AdBlockBrowserTestHelper>();
   }
 
   void TearDownInProcessBrowserTestFixture() override {
@@ -159,12 +159,12 @@ class LocalhostAccessBaseFixture : public InProcessBrowserTest {
 
   void AddAdblockRule(const std::string& rule) {
     source_provider_ =
-        std::make_unique<brave_shields::TestFiltersProvider>(rule);
+        std::make_unique<crux_shields::TestFiltersProvider>(rule);
 
-    brave_shields::AdBlockService* ad_block_service =
-        g_brave_browser_process->ad_block_service();
+    crux_shields::AdBlockService* ad_block_service =
+        g_crux_browser_process->ad_block_service();
     source_provider_->RegisterAsSourceProvider(ad_block_service);
-    ASSERT_TRUE(brave_shields::WaitForAdBlockServiceThreads());
+    ASSERT_TRUE(crux_shields::WaitForAdBlockServiceThreads());
   }
 
   void InsertImage(const std::string& src, const bool expected) {
@@ -317,10 +317,10 @@ class LocalhostAccessBaseFixture : public InProcessBrowserTest {
   std::unique_ptr<net::EmbeddedTestServer> localhost_server_;
   base::test::ScopedFeatureList feature_list_;
   raw_ptr<BrowserWindowInterface, DanglingUntriaged> current_browser_;
-  std::unique_ptr<brave_shields::TestFiltersProvider> source_provider_;
+  std::unique_ptr<crux_shields::TestFiltersProvider> source_provider_;
 
  private:
-  std::unique_ptr<brave_shields::AdBlockBrowserTestHelper>
+  std::unique_ptr<crux_shields::AdBlockBrowserTestHelper>
       ad_block_test_helper_;
   std::unique_ptr<permissions::MockPermissionPromptFactory> prompt_factory_;
 };

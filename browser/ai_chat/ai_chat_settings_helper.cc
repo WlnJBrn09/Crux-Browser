@@ -3,21 +3,21 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ai_chat/ai_chat_settings_helper.h"
+#include "crux/browser/ai_chat/ai_chat_settings_helper.h"
 
 #include <utility>
 #include <vector>
 
 #include "base/check.h"
 #include "base/strings/strcat.h"
-#include "brave/brave_domains/service_domains.h"
-#include "brave/browser/ai_chat/ai_chat_service_factory.h"
-#include "brave/browser/skus/skus_service_factory.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_service.h"
-#include "brave/components/ai_chat/core/browser/constants.h"
-#include "brave/components/ai_chat/core/browser/model_validator.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/net/base/url_util.h"
+#include "crux/crux_domains/service_domains.h"
+#include "crux/browser/ai_chat/ai_chat_service_factory.h"
+#include "crux/browser/skus/skus_service_factory.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_service.h"
+#include "crux/components/ai_chat/core/browser/constants.h"
+#include "crux/components/ai_chat/core/browser/model_validator.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/net/base/url_util.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile.h"
 #include "components/browsing_data/core/browsing_data_utils.h"
@@ -26,7 +26,7 @@
 #include "mojo/public/cpp/bindings/pending_remote.h"
 
 #if BUILDFLAG(IS_ANDROID)
-#include "chrome/android/chrome_jni_headers/BraveLeoMojomHelper_jni.h"
+#include "chrome/android/chrome_jni_headers/CruxLeoMojomHelper_jni.h"
 #include "content/public/browser/android/browser_context_handle.h"
 #endif
 
@@ -105,10 +105,10 @@ void AIChatSettingsHelper::GetModelsWithSubtitles(
 
 void AIChatSettingsHelper::GetManageUrl(GetManageUrlCallback callback) {
 #if defined(OFFICIAL_BUILD)
-  std::string domain = brave_domains::GetServicesDomain(kAccountHostnamePart);
+  std::string domain = crux_domains::GetServicesDomain(kAccountHostnamePart);
 #else
-  std::string domain = brave_domains::GetServicesDomain(kAccountHostnamePart,
-                                                        brave_domains::STAGING);
+  std::string domain = crux_domains::GetServicesDomain(kAccountHostnamePart,
+                                                        crux_domains::STAGING);
 #endif
 
   std::move(callback).Run(
@@ -194,7 +194,7 @@ void AIChatSettingsHelper::BindInterface(
 }
 
 #if BUILDFLAG(IS_ANDROID)
-static jlong JNI_BraveLeoMojomHelper_Init(
+static jlong JNI_CruxLeoMojomHelper_Init(
     JNIEnv* env,
     const base::android::JavaRef<jobject>& jbrowser_context_handle) {
   content::BrowserContext* browser_context =
@@ -218,24 +218,24 @@ jlong AIChatSettingsHelper::GetInterfaceToAndroidHelper(JNIEnv* env) {
 void AIChatSettingsHelper::CreateOrderId(CreateOrderIdCallback callback) {
   std::string purchase_token_string;
   auto* purchase_token =
-      pref_service_->FindPreference(prefs::kBraveChatPurchaseTokenAndroid);
+      pref_service_->FindPreference(prefs::kCruxChatPurchaseTokenAndroid);
   if (purchase_token && !purchase_token->IsDefaultValue()) {
     purchase_token_string =
-        pref_service_->GetString(prefs::kBraveChatPurchaseTokenAndroid);
+        pref_service_->GetString(prefs::kCruxChatPurchaseTokenAndroid);
   }
   std::string package_string;
   auto* package =
-      pref_service_->FindPreference(prefs::kBraveChatPackageNameAndroid);
+      pref_service_->FindPreference(prefs::kCruxChatPackageNameAndroid);
   if (package && !package->IsDefaultValue()) {
     package_string =
-        pref_service_->GetString(prefs::kBraveChatPackageNameAndroid);
+        pref_service_->GetString(prefs::kCruxChatPackageNameAndroid);
   }
   std::string subscription_id_string;
   auto* subscription_id =
-      pref_service_->FindPreference(prefs::kBraveChatProductIdAndroid);
+      pref_service_->FindPreference(prefs::kCruxChatProductIdAndroid);
   if (subscription_id && !subscription_id->IsDefaultValue()) {
     subscription_id_string =
-        pref_service_->GetString(prefs::kBraveChatProductIdAndroid);
+        pref_service_->GetString(prefs::kCruxChatProductIdAndroid);
   }
   if (purchase_token_string.empty() || package_string.empty() ||
       subscription_id_string.empty()) {
@@ -283,7 +283,7 @@ void AIChatSettingsHelper::OnRefreshOrder(RefreshOrderCallback callback,
                                           skus::mojom::SkusResultPtr response) {
   std::move(callback).Run(response->message);
 }
-DEFINE_JNI(BraveLeoMojomHelper)
+DEFINE_JNI(CruxLeoMojomHelper)
 #endif  // BUILDFLAG(IS_ANDROID)
 
 }  // namespace ai_chat

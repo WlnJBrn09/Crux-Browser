@@ -3,9 +3,9 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/build/config.gni")
-import("//brave/build/mac/config.gni")
-import("//brave/updater/config.gni")
+import("//crux/build/config.gni")
+import("//crux/build/mac/config.gni")
+import("//crux/updater/config.gni")
 import("//build/util/branding.gni")
 import("//build/util/process_version.gni")
 import("//chrome/common/features.gni")
@@ -16,7 +16,7 @@ import("//third_party/widevine/cdm/widevine.gni")
 packaging_dir = "$root_out_dir/$chrome_product_full_name Packaging"
 packaging_out_dir = "$root_out_dir/packaged"
 
-unsigned_app_path = "$root_out_dir/$brave_exe"
+unsigned_app_path = "$root_out_dir/$crux_exe"
 
 packaged_basename =
     "$packaging_out_dir/" + string_replace(chrome_product_full_name, " ", "") +
@@ -39,9 +39,9 @@ if (is_universal_binary) {
     other_root_out_dir = "${root_out_dir}_arm64"
   }
 
-  other_arch_app_path = "$root_out_dir/$other_cpu/$brave_exe"
+  other_arch_app_path = "$root_out_dir/$other_cpu/$crux_exe"
   universal_dir = "$root_out_dir/universal"
-  universal_app_path = "$universal_dir/$brave_exe"
+  universal_app_path = "$universal_dir/$crux_exe"
 
   action("universalize") {
     script = "//chrome/installer/mac/universalizer.py"
@@ -68,9 +68,9 @@ if (is_universal_binary) {
 
   # placeholder script to allow manual copying of binary into output dir
   action("copy_other_arch") {
-    script = "//brave/installer/mac/copy_other_arch_binary.py"
+    script = "//crux/installer/mac/copy_other_arch_binary.py"
 
-    other_arch_src_path = "$other_root_out_dir/$brave_exe"
+    other_arch_src_path = "$other_root_out_dir/$crux_exe"
 
     args = [
       rebase_path(other_arch_src_path),
@@ -86,12 +86,12 @@ if (is_universal_binary) {
   }
 }
 
-# //brave depends on this via "build/$target_os:brave".
-group("brave") {
+# //crux depends on this via "build/$target_os:crux".
+group("crux") {
   exe_path = "$unsigned_app_path/Contents/MacOS/$chrome_product_full_name"
 
   # start.js uses this file to know which binary to run.
-  write_file("$root_out_dir/brave_helper",
+  write_file("$root_out_dir/crux_helper",
              [ string_replace(rebase_path(exe_path), " ", "\\ ") ])
 }
 
@@ -103,7 +103,7 @@ action("generate_dsa_sig_for_dmg") {
   } else {
     sign_update_path = "//build/mac_files/sparkle_binaries/sign_update_dsa"
   }
-  output_dmg_dsa_path = "$root_out_dir/$brave_dmg.dsa"
+  output_dmg_dsa_path = "$root_out_dir/$crux_dmg.dsa"
 
   args = [
     "--sign-update",
@@ -128,7 +128,7 @@ action("generate_dsa_sig_for_dmg") {
   deps = [ ":package" ]
 
   if (build_sparkle) {
-    deps += [ "//brave/vendor/sparkle:copy_old_sign_update" ]
+    deps += [ "//crux/vendor/sparkle:copy_old_sign_update" ]
   }
 }
 
@@ -141,7 +141,7 @@ action("generate_eddsa_sig_for_dmg") {
     sign_update_path = "//build/mac_files/sparkle_binaries/sign_update"
   }
 
-  output_dmg_eddsa_path = "$root_out_dir/$brave_dmg.eddsa"
+  output_dmg_eddsa_path = "$root_out_dir/$crux_dmg.eddsa"
 
   args = [
     "--sign-update",
@@ -166,7 +166,7 @@ action("generate_eddsa_sig_for_dmg") {
   deps = [ ":package" ]
 
   if (build_sparkle) {
-    deps += [ "//brave/vendor/sparkle:build_sparkle_framework" ]
+    deps += [ "//crux/vendor/sparkle:build_sparkle_framework" ]
   }
 }
 
@@ -179,7 +179,7 @@ action("build_delta_installer") {
     binary_delta_path = "//build/mac_files/sparkle_binaries/BinaryDelta"
   }
 
-  output_delta_path = "$root_out_dir/$brave_delta"
+  output_delta_path = "$root_out_dir/$crux_delta"
 
   args = [
     "--binary-delta",
@@ -205,7 +205,7 @@ action("build_delta_installer") {
   deps = [ ":package" ]
 
   if (build_sparkle) {
-    deps += [ "//brave/vendor/sparkle:build_sparkle_framework" ]
+    deps += [ "//crux/vendor/sparkle:build_sparkle_framework" ]
   }
 }
 
@@ -213,8 +213,8 @@ action("generate_eddsa_sig_for_delta") {
   script = "generate_sig.py"
 
   sign_update_path = "//build/mac_files/sparkle_binaries/sign_update"
-  target_delta_path = "$root_out_dir/$brave_delta"
-  output_delta_eddsa_path = "$root_out_dir/$brave_delta.eddsa"
+  target_delta_path = "$root_out_dir/$crux_delta"
+  output_delta_eddsa_path = "$root_out_dir/$crux_delta.eddsa"
 
   args = [
     "--sign-update",
@@ -240,9 +240,9 @@ action("generate_eddsa_sig_for_delta") {
 }
 
 # Upstream takes pkg_preinstall.in and pkg_postinstall.in from $packaging_dir.
-# Our Python implementation overrides this to $packaging_dir/brave.
-preinstall_script = "$packaging_dir/brave/pkg_preinstall.in"
-postinstall_script = "$packaging_dir/brave/pkg_postinstall.in"
+# Our Python implementation overrides this to $packaging_dir/crux.
+preinstall_script = "$packaging_dir/crux/pkg_preinstall.in"
+postinstall_script = "$packaging_dir/crux/pkg_postinstall.in"
 
 action("preinstall") {
   script = "create_pkg_install_scripts.py"
@@ -251,7 +251,7 @@ action("preinstall") {
 
   args = [
     rebase_path("//chrome/installer/mac/pkg_preinstall.in", root_build_dir),
-    brave_exe,
+    crux_exe,
     "Contents/Frameworks/$chrome_product_full_name Framework.framework",
     chrome_mac_bundle_id,
     rebase_path(output, root_build_dir),
@@ -273,7 +273,7 @@ if (install_omaha4_with_pkg) {
 
     args = [
       rebase_path("//chrome/installer/mac/pkg_postinstall.in", root_build_dir),
-      brave_exe,
+      crux_exe,
       "Contents/Frameworks/$chrome_product_full_name Framework.framework",
       mac_browser_bundle_identifier,
       rebase_path(output, root_build_dir),
@@ -294,9 +294,9 @@ if (install_omaha4_with_pkg) {
     executable = true
     extra_args = [
       "-e",
-      "APP_BUNDLE=\"$brave_exe\"",
+      "APP_BUNDLE=\"$crux_exe\"",
       "-e",
-      "PRODUCT_DIR_NAME=\"$brave_product_dir_name\"",
+      "PRODUCT_DIR_NAME=\"$crux_product_dir_name\"",
     ]
   }
 }
@@ -305,7 +305,7 @@ if (is_official_build && !skip_signing) {
   if (is_release_channel) {
     provisionprofile_basename = "release"
   } else {
-    provisionprofile_basename = brave_channel
+    provisionprofile_basename = crux_channel
   }
 
   copy("copy_provisionprofile") {
@@ -400,7 +400,7 @@ copy("copy_browser_install_script") {
 
 copy("copy_dmg_background_image") {
   dmg_background_file_name = "dmg-background"
-  if (is_brave_origin_branded) {
+  if (is_crux_origin_branded) {
     dmg_background_file_name += ".origin"
   }
   sources = [ "$dmg_background_file_name.png" ]
@@ -410,9 +410,9 @@ copy("copy_dmg_background_image") {
 copy("copy_dmg_icon") {
   dmg_icon_file_name = "dmg"
   if (!is_release_channel) {
-    dmg_icon_file_name = "dmg-$brave_channel"
+    dmg_icon_file_name = "dmg-$crux_channel"
   }
-  if (is_brave_origin_branded) {
+  if (is_crux_origin_branded) {
     dmg_icon_file_name += ".origin"
   }
   sources = [ "$dmg_icon_file_name.icns" ]
@@ -426,11 +426,11 @@ copy("copy_dmg_preinstall") {
 
 copy("copy_ds_store") {
   ds_store_file_name = "DS_Store"
-  if (is_brave_origin_branded) {
+  if (is_crux_origin_branded) {
     ds_store_file_name += ".origin"
   }
   if (!is_release_channel) {
-    ds_store_file_name += ".$brave_channel"
+    ds_store_file_name += ".$crux_channel"
   }
   sources = [ "ds_store/$ds_store_file_name" ]
   outputs = [ "$packaging_dir/chrome_dmg_dsstore" ]
@@ -438,7 +438,7 @@ copy("copy_ds_store") {
 
 copy("copy_helper_entitlements") {
   visibility = [ ":package" ]
-  sources = [ "//brave/app/helper-entitlements.plist" ]
+  sources = [ "//crux/app/helper-entitlements.plist" ]
   public_deps = [ "//chrome/installer/mac" ]
   outputs = [ "$packaging_dir/{{source_file_part}}" ]
 }

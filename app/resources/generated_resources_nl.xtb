@@ -187,7 +187,7 @@ Je kunt je wachtwoorden altijd checken in <ph name="GOOGLE_PASSWORD_MANAGER"/>.<
 <translation id="1128591060186966949">Zoekmachine bewerken</translation>
 <translation id="1129348283834595293">Cyberpunk</translation>
 <translation id="1129420403709586868">Bekijk foto's en media van je telefoon</translation>
-<translation id="3124093716955985063">Brave vragen over deze afbeelding</translation>
+<translation id="3124093716955985063">Crux vragen over deze afbeelding</translation>
 <translation id="1129850422003387628">Apps beheren</translation>
 <translation id="1130116586186908674">Gesplitste weergave maken</translation>
 <translation id="1130589222747246278"><ph name="WINDOW_TITLE"/> - onderdeel van groep <ph name="GROUP_NAME"/></translation>
@@ -225,7 +225,7 @@ Je kunt je wachtwoorden altijd checken in <ph name="GOOGLE_PASSWORD_MANAGER"/>.<
 <translation id="2677077244135067027">Geavanceerde beveiliging van Crux</translation>
 <translation id="1153802775114315167">Aan de slag met extensies</translation>
 <translation id="1155816283571436363">Verbinding maken met je telefoon</translation>
-<translation id="3265387852639842086">Zijvenster van Brave Zoeken sluiten</translation>
+<translation id="3265387852639842086">Zijvenster van Crux Zoeken sluiten</translation>
 <translation id="1158080958325422608">Hoofdletters van maken</translation>
 <translation id="1313576820583665285">Gemini in Crux</translation>
 <translation id="1159879754517035595">Extensie-instellingen beheren</translation>
@@ -243,7 +243,7 @@ Je kunt je wachtwoorden altijd checken in <ph name="GOOGLE_PASSWORD_MANAGER"/>.<
 <translation id="1167008614036441342">Kaart verwijderd omdat je deze niet recent hebt gebruikt</translation>
 <translation id="1168020859489941584">Openen in <ph name="TIME_REMAINING"/>...</translation>
 <translation id="1168704243733734901">Recent AI-thema <ph name="INDEX"/> van <ph name="SUBJECT"/>, in de stijl <ph name="STYLE"/>, met de stemming <ph name="MOOD"/>.</translation>
-<translation id="3650394793235683541">Brave vragen stellen over vorige pagina</translation>
+<translation id="3650394793235683541">Crux vragen stellen over vorige pagina</translation>
 <translation id="116896278675803795">Taal automatisch wijzigen in overeenkomst met geselecteerde content</translation>
 <translation id="1169496364218149825">{NUM_SITES,plural, =1{Beoordeling afgerond voor 1 site}other{Beoordeling afgerond voor {NUM_SITES} sites}}</translation>
 <translation id="1171515578268894665"><ph name="ORIGIN"/> wil verbinding maken met een HID-apparaat</translation>
@@ -252,7 +252,7 @@ Je kunt je wachtwoorden altijd checken in <ph name="GOOGLE_PASSWORD_MANAGER"/>.<
 <translation id="1173332155861271669">Gegevens van Passpoint-provider</translation>
 <translation id="1173894706177603556">Naam wijzigen</translation>
 <translation id="1174073918202301297">Snelkoppeling toegevoegd</translation>
-<translation id="4720923867206970346">Je verbinding is altijd beveiligd, tenzij Brave iets anders aangeeft</translation>
+<translation id="4720923867206970346">Je verbinding is altijd beveiligd, tenzij Crux iets anders aangeeft</translation>
 <translation id="5406524350816866271">Ga naar Crux</translation>
 <translation id="1175131936083782305">Je beheerder heeft deze functie uitgezet.</translation>
 <translation id="1175277108283187866">Bezoek een site of start een zoekopdracht in de adresbalk</translation>
@@ -264,7 +264,7 @@ Je kunt je wachtwoorden altijd checken in <ph name="GOOGLE_PASSWORD_MANAGER"/>.<
 <translation id="1177548198167638471">Niet meer vragen</translation>
 <translation id="1177863135347784049">Aangepast</translation>
 <translation id="1178093605842850860">Toestemming om deze site te lezen en te wijzigen</translation>
-<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Tabbladen worden gedeeld voor relevantere antwoorden.<ph name="END_BOLD"/> Als je een nieuw gesprek begint, gebruikt Brave de content en URL van je open tabblad. Je kunt deze instelling op elk moment aanpassen.</translation>
+<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Tabbladen worden gedeeld voor relevantere antwoorden.<ph name="END_BOLD"/> Als je een nieuw gesprek begint, gebruikt Crux de content en URL van je open tabblad. Je kunt deze instelling op elk moment aanpassen.</translation>
 <translation id="1178581264944972037">Onderbreken</translation>
 <translation id="117916940443676133">Je beveiligingssleutel is niet beveiligd met een pincode. Maak eerst een pincode als je de inloggegevens wilt beheren.</translation>
 <translation id="1179400851034021914">IBAN is ongeldig</translation>
@@ -381,8 +381,8 @@ Je kunt je wachtwoorden altijd checken in <ph name="GOOGLE_PASSWORD_MANAGER"/>.<
 <translation id="1264781984427545059">{NUM_SITES,plural, =1{1 site met veel meldingen gevonden}other{{NUM_SITES} sites met veel meldingen gevonden}}</translation>
 <translation id="1264956950255940376">Je linkeroog dichtknijpen</translation>
 <translation id="1265094893042958831">Suggesties voor deze pagina genereren…</translation>
-<translation id="1220306721041152328">Je apps en instellingen worden gesynchroniseerd voor alle Brave OS Flex-apparaten waarop je bent ingelogd met je Brave-account. Ga naar de <ph name="LINK_BEGIN"/>Brave-instellingen<ph name="LINK_END"/> voor opties voor browsersynchronisatie.</translation>
-<translation id="1267081565119405990">Toon meer acties, zoals toevoegen aan Agenda en Brave-documenten maken, nadat je een screenshot hebt gemaakt of op je scherm hebt gezocht.</translation>
+<translation id="1220306721041152328">Je apps en instellingen worden gesynchroniseerd voor alle Crux OS Flex-apparaten waarop je bent ingelogd met je Crux-account. Ga naar de <ph name="LINK_BEGIN"/>Crux-instellingen<ph name="LINK_END"/> voor opties voor browsersynchronisatie.</translation>
+<translation id="1267081565119405990">Toon meer acties, zoals toevoegen aan Agenda en Crux-documenten maken, nadat je een screenshot hebt gemaakt of op je scherm hebt gezocht.</translation>
 <translation id="126710816202626562">Doeltaal:</translation>
 <translation id="1267649802567297774">Afbeelding <ph name="INDEX"/> van <ph name="SUBJECT"/> gegenereerd, in de stijl <ph name="STYLE"/>, met de stemming <ph name="MOOD"/>.</translation>
 <translation id="126768002343224824">16x</translation>
@@ -507,7 +507,7 @@ Je kunt je wachtwoorden altijd checken in <ph name="GOOGLE_PASSWORD_MANAGER"/>.<
 <translation id="1378613616312864539"><ph name="NAME"/> beheert deze instelling</translation>
 <translation id="1378715594598306389">Meer tabbladen weergeven</translation>
 <translation id="1380028686461971526">Automatisch verbinding maken met netwerk</translation>
-<translation id="3390076845266164299">Spraak in het <ph name="LANGUAGE"/> wordt voor verwerking naar Brave gestuurd</translation>
+<translation id="3390076845266164299">Spraak in het <ph name="LANGUAGE"/> wordt voor verwerking naar Crux gestuurd</translation>
 <translation id="138181280295369883">Log in om onder andere je opgeslagen informatie op al je apparaten te gebruiken</translation>
 <translation id="1382174183118245544">Creditcardnummers</translation>
 <translation id="1383065744946263511">Vastzetten op werkbalk</translation>
@@ -515,7 +515,7 @@ Je kunt je wachtwoorden altijd checken in <ph name="GOOGLE_PASSWORD_MANAGER"/>.<
 <translation id="1383597849754832576">Kan spraakbestanden niet downloaden. Probeer het later opnieuw.</translation>
 <translation id="1383861834909034572">Openen wanneer voltooid</translation>
 <translation id="1383876407941801731">Zoeken</translation>
-<translation id="6782559435608225642">Brave Translate aanbieden voor websites in andere talen</translation>
+<translation id="8524475968826094866">Crux Translate aanbieden voor websites in andere talen</translation>
 <translation id="1384959399684842514">Download onderbroken</translation>
 <translation id="1386966479075994683">Tabbladen uitvouwen</translation>
 <translation id="1388253969141979417">Toestemming om je microfoon te gebruiken</translation>
@@ -676,7 +676,7 @@ Je kunt je wachtwoorden altijd checken in <ph name="GOOGLE_PASSWORD_MANAGER"/>.<
 <translation id="151501797353681931">Geïmporteerd uit Safari</translation>
 <translation id="2105853210427947841">Als je wilt casten met een code, zet je de synchronisatie-instellingen van de Crux-browser aan</translation>
 <translation id="1521442365706402292">Certificaten beheren</translation>
-<translation id="1521655867290435174">Brave Spreadsheets</translation>
+<translation id="1521655867290435174">Crux Spreadsheets</translation>
 <translation id="1521933835545997395">Verbonden met Android-telefoon</translation>
 <translation id="1523279371236772909">Bekeken in de afgelopen maand</translation>
 <translation id="1523978563989812243">Machines voor tekst-naar-spraak</translation>
@@ -697,7 +697,7 @@ Je kunt je wachtwoorden altijd checken in <ph name="GOOGLE_PASSWORD_MANAGER"/>.<
 <translation id="1535753739390684432">Laat specifieke tekst voorlezen. Selecteer eerst het icoon 'Selecteer om voor te lezen' onderaan het scherm en markeer daarna de tekst.</translation>
 <translation id="1536754031901697553">Verbinding verbreken...</translation>
 <translation id="1536883206862903762">Hiermee zet je extensies uit en zet je de instellingen terug naar veilige standaardwaarden. Tabbladen, bestanden en cookies blijven bewaard. <ph name="LINK_BEGIN"/>Meer informatie<ph name="LINK_END"/></translation>
-<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Tabbladen worden gedeeld voor relevantere antwoorden.<ph name="END_BOLD_1"/> Als je een nieuw gesprek begint, gebruikt Brave de content en URL van je open tabblad. Je kunt deze instelling op elk moment aanpassen. <ph name="BEGIN_BOLD_2"/>De gegevens van je organisatie zijn privé en beschermd.<ph name="END_BOLD_2"/> De gegevens worden niet gebruikt om generatieve AI-modellen te verbeteren.</translation>
+<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Tabbladen worden gedeeld voor relevantere antwoorden.<ph name="END_BOLD_1"/> Als je een nieuw gesprek begint, gebruikt Crux de content en URL van je open tabblad. Je kunt deze instelling op elk moment aanpassen. <ph name="BEGIN_BOLD_2"/>De gegevens van je organisatie zijn privé en beschermd.<ph name="END_BOLD_2"/> De gegevens worden niet gebruikt om generatieve AI-modellen te verbeteren.</translation>
 <translation id="1537254971476575106">Volledig scherm vergroten</translation>
 <translation id="1538808328818992871">Moet minstens <ph name="MIN_LENGTH"/> tekens lang zijn</translation>
 <translation id="1539248305642687917">Niet toestaan dat sites je toetsenbordinvoer overschrijven</translation>
@@ -866,7 +866,7 @@ Je kunt je wachtwoorden altijd checken in <ph name="GOOGLE_PASSWORD_MANAGER"/>.<
 <translation id="165448107578581061">Gemini werkt aan je taak...</translation>
 <translation id="1654580009054503925">Geen toestemming om verzoeken te tonen</translation>
 <translation id="1656528038316521561">Ondoorzichtigheid van achtergrond</translation>
-<translation id="4711067597921221305">Help <ph name="PRODUCT_NAME"/> beter te maken door automatisch gebruiksstatistieken en crashmeldingen naar Brave te verzenden</translation>
+<translation id="4711067597921221305">Help <ph name="PRODUCT_NAME"/> beter te maken door automatisch gebruiksstatistieken en crashmeldingen naar Crux te verzenden</translation>
 <translation id="1657937299377480641">Als je opnieuw wilt inloggen voor toegang tot educatieve bronnen, vraag je een ouder om je toestemming te geven</translation>
 <translation id="1658424621194652532">Deze pagina heeft toegang tot je microfoon.</translation>
 <translation id="1660405268563702784">Update beschikbaar voor <ph name="APP_NAME"/></translation>
@@ -993,7 +993,7 @@ Je kunt je wachtwoorden altijd checken in <ph name="GOOGLE_PASSWORD_MANAGER"/>.<
 <translation id="1763808908432309942">Wordt op een nieuw tabblad geopend</translation>
 <translation id="1764226536771329714">bèta</translation>
 <translation id="1766575458646819543">Volledig scherm verlaten</translation>
-<translation id="2780099046045177382">Sla wachtwoorden veilig op in je Brave-account, zodat je ze nooit meer hoeft in te voeren.</translation>
+<translation id="2780099046045177382">Sla wachtwoorden veilig op in je Crux-account, zodat je ze nooit meer hoeft in te voeren.</translation>
 <translation id="1767043563165955993">Gebruiken met Android-apps</translation>
 <translation id="1767508543310534319">Interpunctie-echo</translation>
 <translation id="1768212860412467516">Stuur feedback voor <ph name="EXPERIMENT_NAME"/>.</translation>
@@ -1165,7 +1165,7 @@ Je kunt je wachtwoorden altijd checken in <ph name="GOOGLE_PASSWORD_MANAGER"/>.<
 <translation id="1892453608039100484">1. Klik hieronder op <ph name="BUTTON_LABEL"/>.
 2. Klik op <ph name="BUTTON_2"/> in je Windows-instellingen.</translation>
 <translation id="1895658205118569222">Uitschakeling</translation>
-<translation id="1896353439080510710">Chats worden beoordeeld en gebruikt om AI van Brave te verbeteren. Gemini is AI en kan fouten maken. Je kunt <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>je activiteit beheren<ph name="END_LINK_MANAGE_ACTIVITY"/>, waaronder informatie over je locatie. <ph name="BEGIN_LINK_LEARN_MORE"/>Meer informatie over je keuzes<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="1896353439080510710">Chats worden beoordeeld en gebruikt om AI van Crux te verbeteren. Gemini is AI en kan fouten maken. Je kunt <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>je activiteit beheren<ph name="END_LINK_MANAGE_ACTIVITY"/>, waaronder informatie over je locatie. <ph name="BEGIN_LINK_LEARN_MORE"/>Meer informatie over je keuzes<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="1897120393475391208">Sterk wachtwoord gebruiken</translation>
 <translation id="1897860317037652061">Scannen mislukt</translation>
 <translation id="1898804291554630487">Vraag stellen over deze pagina</translation>
@@ -1200,13 +1200,13 @@ Je kunt je wachtwoorden altijd checken in <ph name="GOOGLE_PASSWORD_MANAGER"/>.<
 <translation id="1920390473494685033">Contacten</translation>
 <translation id="8182029613243635477">Je hebt de krachtigste beveiliging van Crux tegen gevaarlijke websites, downloads en extensies</translation>
 <translation id="1921584744613111023"><ph name="DPI"/> dpi</translation>
-<translation id="1921600948984918136"><ph name="NAME"/> wordt alleen op dit apparaat opgeslagen. Als je de extensie wilt gebruiken op je andere apparaten, sla je deze op in je Brave-account.</translation>
+<translation id="1921600948984918136"><ph name="NAME"/> wordt alleen op dit apparaat opgeslagen. Als je de extensie wilt gebruiken op je andere apparaten, sla je deze op in je Crux-account.</translation>
 <translation id="8432749153694319948">Crux-sites zoals Gmail, Drive en YouTube gebruiken de taal van je Crux-account, tenzij je de afzonderlijke producttaal hebt aangepast</translation>
 <translation id="1923539912171292317">Automatische klikken</translation>
 <translation id="192494336144674234">Openen met</translation>
 <translation id="1925017091976104802">Druk op <ph name="MODIFIER_KEY_DESCRIPTION"/> om te plakken</translation>
 <translation id="1925021887439448749">Aangepast webadres opgeven</translation>
-<translation id="8049922435917813862">Oude versies van Brave-apps kunnen na december 2022 niet meer worden geopend op Windows-apparaten. Je kunt checken of er een nieuwe versie beschikbaar is.</translation>
+<translation id="8049922435917813862">Oude versies van Crux-apps kunnen na december 2022 niet meer worden geopend op Windows-apparaten. Je kunt checken of er een nieuwe versie beschikbaar is.</translation>
 <translation id="1925907592956229423">Werkt het niet?</translation>
 <translation id="1926339101652878330">Deze instellingen vallen onder een bedrijfsbeleid. Neem contact op met je beheerder voor meer informatie.</translation>
 <translation id="1926887872692564784">Cursor</translation>
@@ -1255,7 +1255,7 @@ Je kunt je wachtwoorden altijd checken in <ph name="GOOGLE_PASSWORD_MANAGER"/>.<
 <translation id="1956167375087861299">Geen toestemming om ID's te gebruiken om beveiligde content af te spelen</translation>
 <translation id="1956390763342388273">Hiermee worden alle bestanden in <ph name="FOLDER_PATH"/> geüpload. Doe dit alleen als je de site vertrouwt.</translation>
 <translation id="1956890443345590119">{NUM_EXTENSIONS,plural, =1{1 extensie beoordeeld}other{{NUM_EXTENSIONS} extensies beoordeeld}}</translation>
-<translation id="2359369082067086431">Brave vragen stellen over vorig tabblad</translation>
+<translation id="2359369082067086431">Crux vragen stellen over vorig tabblad</translation>
 <translation id="1959421829481337178">Voer de activatiecode in die je van je provider hebt gekregen.</translation>
 <translation id="1960211333621141174">Klif</translation>
 <translation id="1962356719152496092">Pas hier de sneltoets aan</translation>
@@ -1349,7 +1349,7 @@ Dit is niet van invloed op apps of content op andere apparaten.</translation>
 <translation id="2031487800375552010">Met vaardigheden kun je prompts makkelijk hergebruiken voor repetitieve taken</translation>
 <translation id="2031914984822377766">Voeg de gewenste <ph name="LINK_BEGIN"/>talen voor websites<ph name="LINK_END"/> toe. De bovenste taal in de lijst wordt gebruikt voor vertalingen.</translation>
 <translation id="2034346955588403444">Ander wifi-netwerk toevoegen</translation>
-<translation id="2037445849770872822">Toezicht is ingesteld voor dit Brave-account. Selecteer Doorgaan om meer opties voor ouderlijk toezicht in te stellen.
+<translation id="2037445849770872822">Toezicht is ingesteld voor dit Crux-account. Selecteer Doorgaan om meer opties voor ouderlijk toezicht in te stellen.
 
 Log anders uit zodat de wijzigingen in dit account kunnen worden doorgevoerd op het apparaat.
 
@@ -1469,7 +1469,7 @@ Je kunt de instellingen van dit account beheren door de Family Link-app op je ap
 <translation id="2139919072249842737">Knop Instellen</translation>
 <translation id="2140788884185208305">Batterijconditie</translation>
 <translation id="2142328300403846845">Link openen als</translation>
-<translation id="7156117418108654782">Zet <ph name="LINK1_BEGIN"/>Crux-synchronisatie<ph name="LINK1_END"/> aan om recente Crux-tabbladen te bekijken. <ph name="LINK2_BEGIN"/>Meer informatie<ph name="LINK2_END"/></translation>
+<translation id="9115204715486011718">Zet <ph name="LINK1_BEGIN"/>Crux-synchronisatie<ph name="LINK1_END"/> aan om recente Crux-tabbladen te bekijken. <ph name="LINK2_BEGIN"/>Meer informatie<ph name="LINK2_END"/></translation>
 <translation id="2142826581348795579">Focus van tabbladgroep verwijderd</translation>
 <translation id="2143089736086572103">Zichtbaar voor sommige contacten</translation>
 <translation id="2143765403545170146">Werkbalk altijd tonen op volledig scherm</translation>
@@ -1533,7 +1533,7 @@ Je kunt de instellingen van dit account beheren door de Family Link-app op je ap
 <translation id="2184272387334793084">Log in om onder andere je wachtwoorden op al je apparaten te gebruiken</translation>
 <translation id="7766440094882540356">Crux laten kiezen wanneer sites geluid mogen afspelen (aanbevolen)</translation>
 <translation id="2184754597051264978">Gemini kan je niet meer inloggen bij <ph name="URL"/></translation>
-<translation id="2186206192313702726">Brave Lens</translation>
+<translation id="2186206192313702726">Crux Lens</translation>
 <translation id="2186539124645132614">Nieuw gesprek met Gemini beginnen</translation>
 <translation id="2187675480456493911">Gesynchroniseerd met andere apparaten in je account. Instellingen die zijn aangepast door andere gebruikers, worden niet gesynchroniseerd. <ph name="LINK_BEGIN"/>Meer informatie<ph name="LINK_END"/></translation>
 <translation id="2187906491731510095">Extensies geüpdatet</translation>
@@ -1758,7 +1758,7 @@ Je kunt de instellingen van dit account beheren door de Family Link-app op je ap
 <translation id="2359345697448000899">Je kunt je extensies beheren door in het gereedschapsmenu te klikken op 'Extensies'.</translation>
 <translation id="2359808026110333948">Doorgaan</translation>
 <translation id="2360047907847684514">Geef je browser een boost met extensies en thema's</translation>
-<translation id="5184079355364489096">Als je een paginaoverzicht, gerelateerde zoekopdrachten en andere nuttige informatie over deze pagina wilt, selecteer je in de werkbalk de knop voor het zijvenster van Brave Zoeken</translation>
+<translation id="5184079355364489096">Als je een paginaoverzicht, gerelateerde zoekopdrachten en andere nuttige informatie over deze pagina wilt, selecteer je in de werkbalk de knop voor het zijvenster van Crux Zoeken</translation>
 <translation id="236117173274098341">Optimaliseren</translation>
 <translation id="2361340419970998028">Feedback sturen...</translation>
 <translation id="236141728043665931">Microfoontoegang altijd blokkeren</translation>
@@ -1876,7 +1876,7 @@ Je kunt de instellingen van dit account beheren door de Family Link-app op je ap
 <translation id="2457246892030921239"><ph name="APP_NAME"/> wil bestanden van <ph name="VOLUME_NAME"/> kopiëren.</translation>
 <translation id="2457842160081795172">Momenteel op het kanaal <ph name="CHANNEL_NAME"/></translation>
 <translation id="2458379781610688953">Account updaten, <ph name="EMAIL"/></translation>
-<translation id="5926798067502023280">Tabbladen worden gedeeld voor relevantere antwoorden. Als je een nieuw gesprek begint, gebruikt Brave de content en URL van je open tabblad. Je kunt deze instelling op elk moment aanpassen. De gegevens van je organisatie zijn privé en beschermd. De gegevens worden niet gebruikt om generatieve AI-modellen te verbeteren.</translation>
+<translation id="5926798067502023280">Tabbladen worden gedeeld voor relevantere antwoorden. Als je een nieuw gesprek begint, gebruikt Crux de content en URL van je open tabblad. Je kunt deze instelling op elk moment aanpassen. De gegevens van je organisatie zijn privé en beschermd. De gegevens worden niet gebruikt om generatieve AI-modellen te verbeteren.</translation>
 <translation id="2459703812219683497">Activeringscode waargenomen</translation>
 <translation id="2459706890611560967">Tabblad casten naar <ph name="DEVICE_NAME"/> hervatten</translation>
 <translation id="245979889539926662">Een screenshot delen</translation>
@@ -1993,7 +1993,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="2530166226437958497">Problemen oplossen</translation>
 <translation id="2532144599248877204">Verlengt de batterijduur door de batterijlading rond 80% te houden. De batterij wordt helemaal opgeladen voordat je gewoonlijk de stekker uit het stopcontact haalt.</translation>
 <translation id="2532146950330687938">Het apparaat voorbereiden...</translation>
-<translation id="2532198298278778531">Beveiligde DNS beheren in de instellingen van Brave OS Flex</translation>
+<translation id="2532198298278778531">Beveiligde DNS beheren in de instellingen van Crux OS Flex</translation>
 <translation id="2532589005999780174">Modus voor hoog contrast</translation>
 <translation id="253434972992662860">&amp;Onderbreken</translation>
 <translation id="253498598929009420">De site kan de content van je scherm bekijken</translation>
@@ -2182,7 +2182,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="2682498795777673382">Update van je ouder</translation>
 <translation id="2683638487103917598">Map gesorteerd</translation>
 <translation id="2685193395980129388">Rechten toegestaan: <ph name="PERMISSION_DETAILS"/></translation>
-<translation id="4772325112693163883">Je hoeft dit wachtwoord niet te onthouden. Het wordt opgeslagen in Brave Wachtwoordmanager voor <ph name="ACCOUNT"/>.</translation>
+<translation id="4772325112693163883">Je hoeft dit wachtwoord niet te onthouden. Het wordt opgeslagen in Crux Wachtwoordmanager voor <ph name="ACCOUNT"/>.</translation>
 <translation id="2690024944919328218">Taalopties bekijken</translation>
 <translation id="2691385045260836588">Model</translation>
 <translation id="2692503699962701720">Toonhoogte wijzigen als elementtypen en opgemaakte tekst worden uitgesproken</translation>
@@ -2335,7 +2335,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="2789486458103222910">OK</translation>
 <translation id="2790112944253231361">heeft dit tabblad gewijzigd</translation>
 <translation id="2791529110887957050">Linux verwijderen</translation>
-<translation id="3807389006914195744">Zet de Crux-synchronisatie aan om recente Crux-tabbladen van je telefoon te bekijken</translation>
+<translation id="6247637977456292120">Zet de Crux-synchronisatie aan om recente Crux-tabbladen van je telefoon te bekijken</translation>
 <translation id="2792697226874849938">Beperkingsafbeelding</translation>
 <translation id="2794522004398861033">Maak verbinding met wifi of Ethernet om de e-simkaart in te stellen</translation>
 <translation id="2794977172822818797">Huidige sites toevoegen</translation>
@@ -2368,7 +2368,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="2811205483104563968">Accounts</translation>
 <translation id="2813094189969465044">Ouderlijk toezicht</translation>
 <translation id="2814489978934728345">Stoppen met het laden van deze pagina</translation>
-<translation id="2576226373705473566">Zet de synchronisatie aan om wachtwoorden op te slaan op je Brave-account.</translation>
+<translation id="2576226373705473566">Zet de synchronisatie aan om wachtwoorden op te slaan op je Crux-account.</translation>
 <translation id="281678554528702272">Opmerking: Deze instellingen voor sitetoegang kunnen worden overschreven door bedrijfsbeleid of krachtige API's.</translation>
 <translation id="2817435998497102771">Je achtergrond en stijl instellen</translation>
 <translation id="2817861546829549432">Als je 'Niet bijhouden' aanzet, wordt hiervoor een verzoek opgenomen in je browseverkeer. Het resultaat daarvan hangt af van of een website reageert op het verzoek en hoe het verzoek wordt geïnterpreteerd. Zo kunnen sommige websites op dit verzoek reageren door advertenties te bekijken die niet zijn gebaseerd op andere websites die je hebt bezocht. Toch blijven veel websites je browsegegevens nog verzamelen en gebruiken, bijvoorbeeld voor het verbeteren van de beveiliging, het leveren van content, services, advertenties en aanbevelingen op hun websites en voor het genereren van rapportagestatistieken.</translation>
@@ -2446,7 +2446,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="2873956234023215251">Kan de app niet installeren. Er is iets misgegaan.</translation>
 <translation id="2874939134665556319">Vorig nummer</translation>
 <translation id="8838970305210595370">(Crux-foutpagina's)</translation>
-<translation id="2876369937070532032">Verzendt URL's van bepaalde pagina's die je bezoekt naar Brave wanneer je beveiliging risico loopt</translation>
+<translation id="2876369937070532032">Verzendt URL's van bepaalde pagina's die je bezoekt naar Crux wanneer je beveiliging risico loopt</translation>
 <translation id="2876484123356705658">Periode kiezen</translation>
 <translation id="2876556152483133018">Site Search</translation>
 <translation id="2877467134191447552">Je kunt extra accounts toevoegen om toegang tot websites en apps te krijgen.</translation>
@@ -2472,7 +2472,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="2894757982205307093">Nieuw tabblad in groep</translation>
 <translation id="289695669188700754">Sleutel-ID: <ph name="KEY_ID"/></translation>
 <translation id="2897878306272793870">Weet je zeker dat je <ph name="TAB_COUNT"/> tabbladen wilt openen?</translation>
-<translation id="2900247416110050639">Je kunt alleen Brave-documenten, -spreadsheets en -presentaties opslaan in Google Drive. Lokale bestanden worden verplaatst en bestanden van andere locaties worden gekopieerd. Je vindt je bestanden in de Google Drive-map in de app Bestanden.</translation>
+<translation id="2900247416110050639">Je kunt alleen Crux-documenten, -spreadsheets en -presentaties opslaan in Google Drive. Lokale bestanden worden verplaatst en bestanden van andere locaties worden gekopieerd. Je vindt je bestanden in de Google Drive-map in de app Bestanden.</translation>
 <translation id="290105521672621980">Bestand maakt gebruik van niet-ondersteunde functies</translation>
 <translation id="2901348420151309559">Recente foto's en apps</translation>
 <translation id="2901431118738474110">Deze toegangssleutel werkt niet meer. De toegangssleutel is verwijderd van <ph name="RPID"/> en wordt binnenkort ook hier verwijderd. &lt;a href='https://support.google.com/chrome/?p=passkeys'&gt;Over toegangssleutels&lt;/a&gt;</translation>
@@ -2535,7 +2535,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="2946119680249604491">Verbinding toevoegen</translation>
 <translation id="2946190589196900944">Weergavegrenzen</translation>
 <translation id="2946640296642327832">Bluetooth aanzetten</translation>
-<translation id="1130593361639324030">Als je tabbladgroepen wilt delen of eraan wilt deelnemen, moet je kunnen inloggen bij Brave</translation>
+<translation id="1130593361639324030">Als je tabbladgroepen wilt delen of eraan wilt deelnemen, moet je kunnen inloggen bij Crux</translation>
 <translation id="2947605845283690091">Browsen op internet zou snel moeten gaan. Neem nu even de tijd om <ph name="BEGIN_LINK"/>je extensies te controleren<ph name="END_LINK"/>.</translation>
 <translation id="2948287943780377675">{FILE_COUNT,plural, =1{Bestand hier neerzetten}other{Bestanden hier neerzetten}}</translation>
 <translation id="2948300991547862301">Ga naar <ph name="PAGE_TITLE"/></translation>
@@ -2577,7 +2577,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="2979893796619951531">Site uitsluiten</translation>
 <translation id="2981113813906970160">Grote cursor bekijken</translation>
 <translation id="2981728693230031897">Deze pagina samenvatten met Gemini</translation>
-<translation id="2796865350547626179">Stel vragen aan de AI-modus in Brave Zoeken</translation>
+<translation id="3534754793500896704">Stel vragen aan de AI-modus in Crux Zoeken</translation>
 <translation id="2983373101216420412">Batterijniveau case: <ph name="PERCENTAGE"/>%.</translation>
 <translation id="2983818520079887040">Instellingen...</translation>
 <translation id="2984727013951557074">Het bestand wordt nog gesynchroniseerd met Drive.</translation>
@@ -2668,7 +2668,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="3032204772252313646">Automatische ondertiteling</translation>
 <translation id="3032272345862007156">Recent AI-thema <ph name="INDEX"/></translation>
 <translation id="3033167916029856961">Niet storen staat aan</translation>
-<translation id="2503604114553969437">Brave Zoeken in Brave</translation>
+<translation id="2503604114553969437">Crux Zoeken in Crux</translation>
 <translation id="3036546437875325427">Flitser aanzetten</translation>
 <translation id="3036602651971781493">Sites kunnen een contentbeveiligingsservice gebruiken om content af te spelen die auteursrechtelijk beschermd is of om te checken welke browser je gebruikt</translation>
 <translation id="3036907164806060573">Droom</translation>
@@ -2703,7 +2703,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="3060694926634506594">Vaardigheden</translation>
 <translation id="3060952009917586498">Wijzig de taal van het apparaat. De huidige taal is <ph name="LANGUAGE"/>.</translation>
 <translation id="3060987956645097882">We kunnen geen verbinding maken met je telefoon. Zorg dat je telefoon in de buurt en ontgrendeld is en dat bluetooth en wifi aanstaan.</translation>
-<translation id="501178722143848696">Tekst wordt voor verwerking naar Brave gestuurd.</translation>
+<translation id="501178722143848696">Tekst wordt voor verwerking naar Crux gestuurd.</translation>
 <translation id="306166624240243643">Updates voor naam en URL controleren</translation>
 <translation id="3062037978804523418"><ph name="TASK_TITLE"/>: als je niet snel reageert, stopt Gemini met deze taak om de batterij te sparen.</translation>
 <translation id="3062655045399308513">Browsegegevens verwijderen…</translation>
@@ -2742,7 +2742,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="3094080575472025333">Apps blokkeren</translation>
 <translation id="3094521107841754472">De prijs is gewijzigd van <ph name="PREVIOUS_PRICE"/> naar <ph name="CURRENT_PRICE"/>.</translation>
 <translation id="3095871294753148861">Bookmarks, wachtwoorden en andere browsegegevens worden gesynchroniseerd met het primaire account.</translation>
-<translation id="5953727807257924988">Je apps en instellingen worden gesynchroniseerd voor alle ChromeOS Flex-apparaten waarop je bent ingelogd met je Brave-account. Als je wilt beheren welke browsergegevens worden opgeslagen in je Brave-account, ga je naar de <ph name="LINK_BEGIN"/>Brave-instellingen<ph name="LINK_END"/>.</translation>
+<translation id="5953727807257924988">Je apps en instellingen worden gesynchroniseerd voor alle ChromeOS Flex-apparaten waarop je bent ingelogd met je Crux-account. Als je wilt beheren welke browsergegevens worden opgeslagen in je Crux-account, ga je naar de <ph name="LINK_BEGIN"/>Crux-instellingen<ph name="LINK_END"/>.</translation>
 <translation id="3099754485438181407">Probeer de nieuwe stijl via de instellingen. Je kunt altijd teruggaan naar de klassieke look.</translation>
 <translation id="3101126716313987672">Licht dimmen</translation>
 <translation id="3101709781009526431">Datum en tijd</translation>
@@ -2832,14 +2832,14 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="3165390001037658081">Sommige providers kunnen deze functie blokkeren.</translation>
 <translation id="316542773973815724">Navigatie</translation>
 <translation id="3165734944977250074">Het bestand kan niet worden verplaatst omdat het niet meer bestaat</translation>
-<translation id="7022835003517353063">Gebruik Brave Zoeken rechtstreeks vanuit de adresbalk van je browser en als je een nieuw tabblad opent.</translation>
+<translation id="2348849367147649268">Gebruik Crux Zoeken rechtstreeks vanuit de adresbalk van je browser en als je een nieuw tabblad opent.</translation>
 <translation id="3166443275568926403">Prestaties en batterijstatus</translation>
 <translation id="3167446923957429259">Beweeg je mond naar links</translation>
 <translation id="3167562202484086668">Alle gegevens uit <ph name="BRAND"/> verwijderen</translation>
 <translation id="3175067642577044620">Body</translation>
 <translation id="3175862692832442091">Bos</translation>
 <translation id="3176347586396987181">Gebruik z om een muisknop ingedrukt te houden</translation>
-<translation id="2317361289446458781">Brave Zoeken naar Edge brengen</translation>
+<translation id="5574719510353856321">Crux Zoeken naar Edge brengen</translation>
 <translation id="3177338796769255211">Log in om onder andere je bookmarks op al je apparaten te gebruiken</translation>
 <translation id="3177430966804511955">Geïsoleerde web-apps beheren (bèta)</translation>
 <translation id="31774765611822736">Nieuw tabblad aan linkerkant</translation>
@@ -2957,7 +2957,7 @@ Je kunt instellingen op deze kaart altijd beheren of meer opties bekijken in het
 <translation id="3261798996834477302">Geluid van site onderaan aanzetten</translation>
 <translation id="3261832505033014216">Toegangssleutel voor <ph name="USER_EMAIL"/></translation>
 <translation id="3262261769033093854">Niet toestaan dat sites je muisinvoer vastleggen en gebruiken</translation>
-<translation id="2255934964289231599">Omdat dit account wordt beheerd door <ph name="DOMAIN"/>, word je niet uitgelogd van je Brave-account. Je bookmarks, geschiedenis, wachtwoorden en andere instellingen worden niet meer gesynchroniseerd. Je eerder gesynchroniseerde gegevens blijven wel opgeslagen in je Brave-account en kunnen worden beheerd via <ph name="BEGIN_LINK"/>Brave Dashboard<ph name="END_LINK"/>.</translation>
+<translation id="2255934964289231599">Omdat dit account wordt beheerd door <ph name="DOMAIN"/>, word je niet uitgelogd van je Crux-account. Je bookmarks, geschiedenis, wachtwoorden en andere instellingen worden niet meer gesynchroniseerd. Je eerder gesynchroniseerde gegevens blijven wel opgeslagen in je Crux-account en kunnen worden beheerd via <ph name="BEGIN_LINK"/>Crux Dashboard<ph name="END_LINK"/>.</translation>
 <translation id="3262986719682892278">Te groot</translation>
 <translation id="3264544094376351444">Sans-Serif-lettertype</translation>
 <translation id="3264582393905923483">Context</translation>
@@ -3067,7 +3067,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="3348973040180736882">Decomprimeren</translation>
 <translation id="3349933790966648062">Geheugenverbruik</translation>
 <translation id="3351472127384196879">Knoppen toevoegen of vinden op je pen</translation>
-<translation id="2198340416484774609">Oude versies van Brave-apps kunnen na december 2022 niet meer worden geopend op Mac-apparaten. Je kunt checken of er een nieuwe versie beschikbaar is.</translation>
+<translation id="2198340416484774609">Oude versies van Crux-apps kunnen na december 2022 niet meer worden geopend op Mac-apparaten. Je kunt checken of er een nieuwe versie beschikbaar is.</translation>
 <translation id="3354972872297836698">Kan niet koppelen met apparaat <ph name="DEVICE_NAME"/>, selecteer het apparaat om het opnieuw te proberen</translation>
 <translation id="335581015389089642">Spraak</translation>
 <translation id="3355936511340229503">Verbindingsfout</translation>
@@ -3170,7 +3170,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="3431715928297727378"><ph name="WINDOW_TITLE"/> - <ph name="MEMORY_VALUE"/> vrijgemaakt</translation>
 <translation id="3432762828853624962">Shared Workers</translation>
 <translation id="3433507769937235446">Vergrendelen als je weggaat</translation>
-<translation id="3044702330949941099">Brave Wachtwoordmanager heeft meer toegang nodig</translation>
+<translation id="3044702330949941099">Crux Wachtwoordmanager heeft meer toegang nodig</translation>
 <translation id="3434107140712555581"><ph name="BATTERY_PERCENTAGE"/>%</translation>
 <translation id="3434475275396485144">Deze instelling wordt beheerd door de beheerder van je telefoon</translation>
 <translation id="3434512374684753970">Audio en video</translation>
@@ -3477,7 +3477,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="3652181838577940678">Knoppen vinden op je pen</translation>
 <translation id="3653160965917900914">Fileshares via netwerk</translation>
 <translation id="3653227677390502622">Responsief</translation>
-<translation id="3653887973853407813">Je kunt deze extensie niet gebruiken. Je ouder of voogd heeft Rechten voor sites, apps en extensies uitgezet voor Brave.</translation>
+<translation id="3653887973853407813">Je kunt deze extensie niet gebruiken. Je ouder of voogd heeft Rechten voor sites, apps en extensies uitgezet voor Crux.</translation>
 <translation id="3653999333232393305"><ph name="HOST"/> toegang tot je microfoon blijven geven</translation>
 <translation id="3654045516529121250">Je toegankelijkheidsinstellingen lezen</translation>
 <translation id="3654682977761834281">Gegevens van ingesloten sites</translation>
@@ -3591,7 +3591,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="3727473233247516571">Subframe in Back-Forward Cache: <ph name="BACK_FORWARD_CACHE_PAGE_URL"/></translation>
 <translation id="3727558469988088200">Toegangssleutels ophalen</translation>
 <translation id="3727843212509629024">Onjuiste pincode. Probeer het opnieuw.</translation>
-<translation id="8077319455765501118">Als je Brave Wachtwoordmanager wilt gebruiken met macOS-sleutelhanger, herstart je Brave en sta je sleutelhangertoegang toe. Je tabbladen worden opnieuw geopend na de herstart.</translation>
+<translation id="8077319455765501118">Als je Crux Wachtwoordmanager wilt gebruiken met macOS-sleutelhanger, herstart je Crux en sta je sleutelhangertoegang toe. Je tabbladen worden opnieuw geopend na de herstart.</translation>
 <translation id="3728188878314831180">Meldingen mirroren vanaf je telefoon</translation>
 <translation id="3728572446941976198">Je content wordt niet gebruikt door menselijke reviewers om AI te verbeteren. Je organisatie kan deze instellingen op elk moment wijzigen.</translation>
 <translation id="3728681439294129328">Netwerkadres configureren</translation>
@@ -3711,7 +3711,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="380329542618494757">Naam</translation>
 <translation id="3803345858388753269">Videokwaliteit</translation>
 <translation id="3803367742635802571">Sites die je bezoekt, werken misschien niet meer zoals bedoeld</translation>
-<translation id="380408572480438692">Als je prestatiegegevens verzamelt, help je Brave het systeem nog beter te maken. Er worden geen gegevens verstuurd totdat je een feedbackrapport (Alt-Shift-I) indient en prestatiegegevens toevoegt. Je kunt op elk moment teruggaan naar dit scherm om de verzameling uit te zetten.</translation>
+<translation id="380408572480438692">Als je prestatiegegevens verzamelt, help je Crux het systeem nog beter te maken. Er worden geen gegevens verstuurd totdat je een feedbackrapport (Alt-Shift-I) indient en prestatiegegevens toevoegt. Je kunt op elk moment teruggaan naar dit scherm om de verzameling uit te zetten.</translation>
 <translation id="3805079316250491151">Nieuwe knopnaam</translation>
 <translation id="3807249107536149332"><ph name="EXTENSION_NAME"/> (extensie-ID <ph name="EXTENSION_ID"/>) is niet toegestaan op een inlogscherm.</translation>
 <translation id="3807747707162121253">A&amp;nnuleren</translation>
@@ -3750,7 +3750,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="3825635794653163640">Stip op app-icoon tonen voor app-meldingen</translation>
 <translation id="3826071569074535339">Toestemming om bewegingssensoren te gebruiken</translation>
 <translation id="3826086052025847742">ChromeOS Flex-logboeken</translation>
-<translation id="3826440694796503677">Je beheerder heeft het toevoegen van meer Brave-accounts uitgezet</translation>
+<translation id="3826440694796503677">Je beheerder heeft het toevoegen van meer Crux-accounts uitgezet</translation>
 <translation id="3827548509471720579">Helderheid van het scherm</translation>
 <translation id="3827774300009121996">&amp;Volledig scherm</translation>
 <translation id="3828029223314399057">Zoeken in bookmarks</translation>
@@ -3824,11 +3824,11 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="3877209288227498506">Kies of je geheugengebruik en afbeeldingen wilt tonen op pop-upkaarten voor tabbladen</translation>
 <translation id="3879748587602334249">Downloadbeheer</translation>
 <translation id="3880513902716032002">Sommige pagina's die je bezoekt, worden vooraf geladen</translation>
-<translation id="6655425225434903659">Deze pagina doorzoeken met Brave</translation>
+<translation id="6655425225434903659">Deze pagina doorzoeken met Crux</translation>
 <translation id="3884152383786131369">Voor webcontent die in meerdere talen beschikbaar is, wordt de eerste ondersteunde taal in deze lijst gebruikt. Deze voorkeuren worden gesynchroniseerd met je browserinstellingen. <ph name="BEGIN_LINK_LEARN_MORE"/>Meer informatie<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="3885112598747515383">Updates worden beheerd door je beheerder</translation>
 <translation id="3888501106166145415">Gekoppelde wifi-netwerken</translation>
-<translation id="3518294595762833244">Brave-synchronisatie aanzetten om wifi-synchronisatie te gebruiken</translation>
+<translation id="9187973175391273789">Crux-synchronisatie aanzetten om wifi-synchronisatie te gebruiken</translation>
 <translation id="389313931326656921">Schakelaar toewijzen voor Volgende</translation>
 <translation id="3893268973182382220">Kan dit deelvenster op dit moment niet laden</translation>
 <translation id="3893536212201235195">Je toegankelijkheidsinstellingen lezen en wijzigen</translation>
@@ -3863,7 +3863,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="3917644013202553949">Er is niet genoeg opslagruimte om je bestanden te synchroniseren. Maak ruimte vrij.</translation>
 <translation id="3919145445993746351">Zet de synchronisatie aan om op al je computers toegang te krijgen tot je extensies</translation>
 <translation id="3919229493046408863">Melding uitzetten als apparaten in de buurt zijn</translation>
-<translation id="3937043680469836680">Oude versies van Brave-apps kunnen na december 2022 niet meer worden geopend op Mac-apparaten. Neem contact op met je beheerder als je wilt updaten naar een nieuwe versie of verwijder deze app.</translation>
+<translation id="3937043680469836680">Oude versies van Crux-apps kunnen na december 2022 niet meer worden geopend op Mac-apparaten. Neem contact op met je beheerder als je wilt updaten naar een nieuwe versie of verwijder deze app.</translation>
 <translation id="3919376399641777316">Gebruikt Google Drive-opslag</translation>
 <translation id="3919798653937160644">De pagina's die je in dit venster bekijkt, zijn niet zichtbaar in de browsergeschiedenis en laten geen sporen (zoals cookies) op de computer achter nadat je alle geopende gastvensters hebt gesloten. Bestanden die je downloadt, blijven wel behouden.</translation>
 <translation id="3920909973552939961">Geen toestemming om betalingshandlers te installeren</translation>
@@ -4036,7 +4036,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="4048295959689903187">Audio-uitvoer selecteren</translation>
 <translation id="4048384495227695211"><ph name="FILE_NAME"/> in map tonen</translation>
 <translation id="404894744863342743">Als je het gedownloade bestand niet meer gebruikt, verwijder je het zodat anderen die dit apparaat gebruiken je wachtwoorden niet kunnen zien.</translation>
-<translation id="6514195189436761077">{COUNT,plural, =1{# contact is niet beschikbaar. Als je Dichtbij delen met deze persoon wilt gebruiken, voeg je het e-mailadres dat bij dit Brave-account hoort aan je contacten toe.}other{# contacten zijn niet beschikbaar Als je Dichtbij delen met ze wilt gebruiken, voeg je de e-mailadressen die bij hun Brave-accounts horen aan je contacten toe.}}</translation>
+<translation id="6514195189436761077">{COUNT,plural, =1{# contact is niet beschikbaar. Als je Dichtbij delen met deze persoon wilt gebruiken, voeg je het e-mailadres dat bij dit Crux-account hoort aan je contacten toe.}other{# contacten zijn niet beschikbaar Als je Dichtbij delen met ze wilt gebruiken, voeg je de e-mailadressen die bij hun Crux-accounts horen aan je contacten toe.}}</translation>
 <translation id="4050225813016893843">Verificatiemethode</translation>
 <translation id="4050379682069019014"><ph name="MAIN_GESTURE"/> kan overlappen met <ph name="CONFLICTING_GESTURE"/>. Kies zo mogelijk een ander gebaar.</translation>
 <translation id="4050534976465737778">Zorg dat beide apparaten zijn ontgrendeld, bij elkaar in de buurt zijn en dat bluetooth aanstaat. Als je content deelt met een Chromebook die niet in je contacten staat, zorg je dat 'Dichtbij aan' aanstaat (open het statusgedeelte en selecteer dan Dichtbij aan). <ph name="LINK_BEGIN"/>Meer informatie<ph name="LINK_END"/></translation>
@@ -4093,7 +4093,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="4095507791297118304">Primair scherm</translation>
 <translation id="4096421352214844684">Automatisch verbinding maken met de hotspot van je telefoon.</translation>
 <translation id="4096797685681362305">Bekeken in de afgelopen week</translation>
-<translation id="4888839742663123585">Zoeken op Brave</translation>
+<translation id="4888839742663123585">Zoeken op Crux</translation>
 <translation id="4098667039111970300">Stylustools in werkbalk</translation>
 <translation id="4100020874626534113">Flexibele diakritische toewijzing toestaan. Je kunt bijvoorbeeld 'anhs' of 'asnh' typen om 'ánh' te krijgen.</translation>
 <translation id="4100733287846229632">Er is zeer weinig ruimte beschikbaar op het apparaat</translation>
@@ -4172,7 +4172,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="4170685671197375581">Snelkoppeling aanzetten</translation>
 <translation id="417112242673828206">{NUM_TABS,plural, =1{Tabblad delen met Gemini}other{# tabbladen delen met Gemini}}</translation>
 <translation id="4172051516777682613">Altijd bekijken</translation>
-<translation id="4172944993779635350">Je wachtwoord voor <ph name="URL"/> wordt alleen op dit apparaat opgeslagen. Als je het wilt gebruiken op je andere apparaten, sla je het op in je Brave-account.</translation>
+<translation id="4172944993779635350">Je wachtwoord voor <ph name="URL"/> wordt alleen op dit apparaat opgeslagen. Als je het wilt gebruiken op je andere apparaten, sla je het op in je Crux-account.</translation>
 <translation id="4173129130568053653">Gemini kan je helpen afspraken te maken, winkelwagens te vullen of andere taken uit te voeren die je het geeft.</translation>
 <translation id="4175137578744761569">Lichtpaars/wit</translation>
 <translation id="4176463684765177261">Uitgezet</translation>
@@ -4333,7 +4333,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="429344752071832554">Focus van groep verwijderen</translation>
 <translation id="4294392694389031609"><ph name="FILE_NAME"/> is verwijderd uit de downloadgeschiedenis, maar staat nog steeds op je apparaat</translation>
 <translation id="429530814437327574">Gestapeld tonen</translation>
-<translation id="4295979599050707005">Log opnieuw in om te bevestigen dat je account <ph name="USER_EMAIL"/> mag worden gebruikt met websites, apps en extensies in Brave en Google Play. Je kunt dit account ook verwijderen. <ph name="LINK_BEGIN"/>Meer informatie<ph name="LINK_END"/></translation>
+<translation id="4295979599050707005">Log opnieuw in om te bevestigen dat je account <ph name="USER_EMAIL"/> mag worden gebruikt met websites, apps en extensies in Crux en Google Play. Je kunt dit account ook verwijderen. <ph name="LINK_BEGIN"/>Meer informatie<ph name="LINK_END"/></translation>
 <translation id="4296632172536745000">Je oorspronkelijke wachtwoord voor deze site is gevonden bij een openbaar gegevenslek. Op <ph name="DATE"/> heb je <ph name="BRAND"/> gevraagd om je wachtwoord automatisch voor je te wijzigen.</translation>
 <translation id="4297219207642690536">Opnieuw opstarten en resetten</translation>
 <translation id="4297813521149011456">Schermrotatie</translation>
@@ -4418,7 +4418,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="4363262124589131906">Nieuwe bestanden in Mijn Drive worden niet meer automatisch gesynchroniseerd met deze Chromebook</translation>
 <translation id="4364129298304269786">Sites kunnen een contentbeveiligingsservice gebruiken om content af te spelen die auteursrechtelijk beschermd is</translation>
 <translation id="4364327530094270451">Meloen</translation>
-<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 item wordt alleen op dit apparaat opgeslagen. Als je het wilt gebruiken op je andere apparaten, sla je het op in je Brave-account.}other{{ITEM_COUNT} items worden alleen op dit apparaat opgeslagen. Als je ze wilt gebruiken op je andere apparaten, sla je ze op in je Brave-account.}}</translation>
+<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 item wordt alleen op dit apparaat opgeslagen. Als je het wilt gebruiken op je andere apparaten, sla je het op in je Crux-account.}other{{ITEM_COUNT} items worden alleen op dit apparaat opgeslagen. Als je ze wilt gebruiken op je andere apparaten, sla je ze op in je Crux-account.}}</translation>
 <translation id="4364567974334641491"><ph name="APP_NAME"/> deelt een venster.</translation>
 <translation id="4364830672918311045">Meldingen weergeven</translation>
 <translation id="4367971618859387374">Weergavenaam</translation>
@@ -4438,7 +4438,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="4378363201814870400">Beheer je gegevens voor automatisch invullen voor sneller browsen, zoals wachtwoorden, betaalmethoden, adressen en ID-kaarten</translation>
 <translation id="4378551569595875038">Verbinden...</translation>
 <translation id="4378589147979399051">Je muiscursor bedienen met je primaire toetsenbord</translation>
-<translation id="30088850081141729">Vraag Brave iets over <ph name="SEARCH_TERMS"/></translation>
+<translation id="30088850081141729">Vraag Crux iets over <ph name="SEARCH_TERMS"/></translation>
 <translation id="4379097572583973456">Een site kan ook content van andere sites insluiten, zoals afbeeldingen, advertenties en tekst. Deze andere sites kunnen ook data besparen.</translation>
 <translation id="4379281552162875326">'<ph name="APP_NAME"/>' verwijderen?</translation>
 <translation id="4379623957571212011">Kies een afbeelding om het thema meteen toe te passen</translation>
@@ -4498,7 +4498,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="44137799675104237">Naar de tekst luisteren met een natuurlijke stem</translation>
 <translation id="4414051792721275732">Als je een gebaar uitvoert om te klikken, wordt de muissnelheid verlaagd om meer controle te bieden. Voer het gebaar nog een keer uit om de klik af te ronden.</translation>
 <translation id="441418754432585599"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="KEY"/></translation>
-<translation id="5749788945734786627">Brave-account beheren</translation>
+<translation id="5749788945734786627">Crux-account beheren</translation>
 <translation id="4415815425191869676">Deze sites altijd actief houden</translation>
 <translation id="4416582610654027550">Voer een geldige URL in</translation>
 <translation id="4417555042033340400">{NUM_TABS,plural, =1{Dit tabblad onderbreken}other{Deze tabbladen onderbreken}}</translation>
@@ -4648,7 +4648,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="4553526521109675518">Je moet je Chromebook opnieuw opstarten om de taal van het apparaat te wijzigen. <ph name="BEGIN_LINK_LEARN_MORE"/>Meer informatie<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="4553807334824079753">Er is een nieuwe versie van deze app vereist</translation>
 <translation id="4555769855065597957">Schaduw</translation>
-<translation id="4808253054156608144">Log in en zet de synchronisatie aan om wachtwoorden op te slaan in je Brave-account.</translation>
+<translation id="4808253054156608144">Log in en zet de synchronisatie aan om wachtwoorden op te slaan in je Crux-account.</translation>
 <translation id="4556072422434361369"><ph name="SENDER_NAME"/> heeft een wachtwoord met je gedeeld voor <ph name="WEBSITE_NAME"/>. Je kunt het gebruiken in het inlogformulier.</translation>
 <translation id="4558542033859106586">Openen in <ph name="TARGET_APP"/></translation>
 <translation id="4558946868955275132">Hier staan alleen apps die taalselectie ondersteunen</translation>
@@ -4700,7 +4700,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="4589197033939192905"><ph name="PASSWORD_DOMAIN"/> en <ph name="DOMAIN"/> lijken gerelateerd. Ga na of je <ph name="DOMAIN"/> vertrouwt voordat je je wachtwoord gebruikt.</translation>
 <translation id="4589713469967853491">Logboeken zijn naar de map Downloads geschreven.</translation>
 <translation id="459204634473266369">Geen apparaten opgeslagen in <ph name="PRIMARY_EMAIL"/></translation>
-<translation id="1653778465074725875">Brave vragen over deze afbeelding</translation>
+<translation id="1653778465074725875">Crux vragen over deze afbeelding</translation>
 <translation id="4592891116925567110">App voor tekenen met stylus</translation>
 <translation id="4593021220803146968">&amp;Ga naar <ph name="URL"/></translation>
 <translation id="4593962599442730215">Je voorkeuren wijzigen</translation>
@@ -4722,7 +4722,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="4608500690299898628">&amp;Zoeken...</translation>
 <translation id="4609164937357979319">Accountselectie</translation>
 <translation id="4610022258080608778">Sneltoets voor selectie bewerken</translation>
-<translation id="5734301252738777383">Deze pagina doorzoeken met Brave</translation>
+<translation id="5734301252738777383">Deze pagina doorzoeken met Crux</translation>
 <translation id="4610493438923139095">Niet vertrouwd</translation>
 <translation id="4610637590575890427">Wilde je naar <ph name="SITE"/> gaan?</translation>
 <translation id="4611619000650855880">Als de linkermuisknop is geselecteerd, gebruik je / om te dubbelklikken</translation>
@@ -4737,7 +4737,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="4619910360235236556">Tekstselectie &amp;afdrukken…</translation>
 <translation id="4620757807254334872">muis</translation>
 <translation id="4620809267248568679">Deze instelling wordt door een extensie afgedwongen.</translation>
-<translation id="6043913159431614914">Je kunt op deze pagina zoeken met Brave om aanvullende nuttige informatie te krijgen</translation>
+<translation id="6043913159431614914">Je kunt op deze pagina zoeken met Crux om aanvullende nuttige informatie te krijgen</translation>
 <translation id="4622051949285931942">Automatische updates uitzetten?</translation>
 <translation id="4623167406982293031">Account verifiëren</translation>
 <translation id="4623894491222334521">Identiteitsdocumenten</translation>
@@ -4808,7 +4808,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="4676595058027112862">Telefoonhub, meer informatie</translation>
 <translation id="4676616966096505747">Sommige gegevens zijn nog niet opgeslagen in je account</translation>
 <translation id="4677772697204437347">GPU-geheugen</translation>
-<translation id="467809019005607715">Brave Presentaties</translation>
+<translation id="467809019005607715">Crux Presentaties</translation>
 <translation id="4678848110205818817">Creditcard/pinpas</translation>
 <translation id="4679018849559620189">Zo kun je op elk apparaat toegang krijgen tot je opgeslagen toegangssleutels</translation>
 <translation id="467907880657121641">iPhone</translation>
@@ -4923,7 +4923,7 @@ Gebruik Ctrl + Alt + Helderheid omlaag om uit te zoomen.</translation>
 <translation id="4762718786438001384">Er is zeer weinig schijfruimte beschikbaar op het apparaat</translation>
 <translation id="4762849514113423887">Onjuist wachtwoord. Probeer het opnieuw.</translation>
 <translation id="4763408175235639573">De volgende cookies zijn opgeslagen toen je deze pagina bekeek</translation>
-<translation id="4765053150631027076">{COUNT,plural, =1{{COUNT} wachtwoord voor <ph name="URL"/> wordt alleen op dit apparaat opgeslagen. Als je het wilt gebruiken op je andere apparaten, sla je het op in je Brave-account.}other{{COUNT} wachtwoorden voor <ph name="URL"/> worden alleen op dit apparaat opgeslagen. Als je ze wilt gebruiken op je andere apparaten, sla je ze op in je Brave-account.}}</translation>
+<translation id="4765053150631027076">{COUNT,plural, =1{{COUNT} wachtwoord voor <ph name="URL"/> wordt alleen op dit apparaat opgeslagen. Als je het wilt gebruiken op je andere apparaten, sla je het op in je Crux-account.}other{{COUNT} wachtwoorden voor <ph name="URL"/> worden alleen op dit apparaat opgeslagen. Als je ze wilt gebruiken op je andere apparaten, sla je ze op in je Crux-account.}}</translation>
 <translation id="4765524037138975789">{MONTHS,plural, =1{Dit apparaat wordt 1 maand bewaard en je kunt de volgende keer verbinding maken zonder een code. Dit wordt ingesteld door je beheerder.}other{Dit apparaat wordt {MONTHS} maanden bewaard en je kunt de volgende keer verbinding maken zonder een code. Dit wordt ingesteld door je beheerder.}}</translation>
 <translation id="476563889641554689">Selecteer een gebied om met Lens te zoeken</translation>
 <translation id="4765852155188807219">{COUNT,plural, =0{Alles openen in &amp;geïsoleerd venster}=1{Openen in &amp;geïsoleerd venster}other{Alles ({COUNT}) openen in &amp;geïsoleerd venster}}</translation>
@@ -5001,7 +5001,7 @@ Gebruik Ctrl + Alt + Helderheid omlaag om uit te zoomen.</translation>
 <translation id="4823484602432206655">Gebruikers- en apparaatinstellingen lezen en wijzigen</translation>
 <translation id="4824037980212326045">Back-up en herstel voor Linux</translation>
 <translation id="4824263260587281352">Toetsencombinatie <ph name="KEY_COMBINATION"/> wijzigen</translation>
-<translation id="8721059978774585764">Brave-account: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
+<translation id="8721059978774585764">Crux-account: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
 <translation id="4824958205181053313">Synchronisatie annuleren?</translation>
 <translation id="5987361654425302510">Krijg meer informatie over de Crux Root Store in een nieuw tabblad.</translation>
 <translation id="4825532258163983651">Kan toegangscode niet verwijderen</translation>
@@ -5009,7 +5009,7 @@ Gebruik Ctrl + Alt + Helderheid omlaag om uit te zoomen.</translation>
 <translation id="4669521519473361101">De Crux Root Store bevat certificaten van certificeringsinstanties die worden vertrouwd door het Crux-rootprogramma. Deze worden voortdurend gecontroleerd.</translation>
 <translation id="4827283332383516812">Kaart verwijderen</translation>
 <translation id="4827675678516992122">Kan geen verbinding maken</translation>
-<translation id="4536267179863600153">Verbeterde spellingcontrole in Brave-browser (tekst wordt naar Brave gestuurd voor suggesties over de spelling)</translation>
+<translation id="4536267179863600153">Verbeterde spellingcontrole in Crux-browser (tekst wordt naar Crux gestuurd voor suggesties over de spelling)</translation>
 <translation id="4827904420700932487">QR-code maken voor deze afbeelding</translation>
 <translation id="4827970183019354123">URL-checker</translation>
 <translation id="4828567746430452681"><ph name="EXTENSION_NAME"/> wordt niet meer ondersteund.</translation>
@@ -5020,7 +5020,7 @@ Gebruik Ctrl + Alt + Helderheid omlaag om uit te zoomen.</translation>
 <translation id="4835598628985424375">Je lippen samendrukken</translation>
 <translation id="4835677468087803981">Pincode verbergen</translation>
 <translation id="4836504898754963407">Vingerafdrukken beheren</translation>
-<translation id="7528143959514158804">Teruggaan naar Brave Zoeken?</translation>
+<translation id="5874707827918919153">Teruggaan naar Crux Zoeken?</translation>
 <translation id="4838170306476614339">Foto's, media en meldingen van je telefoon bekijken</translation>
 <translation id="4838327282952368871">Dromerig</translation>
 <translation id="4838836835474292213">Leestoegang voor klembord toegestaan</translation>
@@ -5056,7 +5056,7 @@ Gebruik Ctrl + Alt + Helderheid omlaag om uit te zoomen.</translation>
 <translation id="4854603338816296098">Adres verwijderd</translation>
 <translation id="485480310608090163">Meer instellingen en rechten</translation>
 <translation id="4857304314344645169">Bekijk een stapsgewijze uitleg van elk probleem</translation>
-<translation id="1913048435257025864">Brave vragen stellen over vorige pagina: <ph name="PAGE_TITLE"/></translation>
+<translation id="1913048435257025864">Crux vragen stellen over vorige pagina: <ph name="PAGE_TITLE"/></translation>
 <translation id="485806788160414322">Media afspelen of pauzeren</translation>
 <translation id="4858913220355269194">Fritz</translation>
 <translation id="4860012864737017059">Tabblad Recent</translation>
@@ -5228,7 +5228,7 @@ Gebruik Ctrl + Alt + Helderheid omlaag om uit te zoomen.</translation>
 <translation id="4980805016576257426">Deze extensie bevat malware.</translation>
 <translation id="1155815349907965796">Je wachtwoord is niet gedeeld. Check je internetverbinding en zorg dat je bent ingelogd bij Crux. Probeer het daarna opnieuw.</translation>
 <translation id="498624032394115435">Iedereen met de link kan alle tabbladen bewerken.</translation>
-<translation id="6814280300414171363">Je kunt altijd in de instellingen bepalen wat je wilt synchroniseren. Brave kan Zoeken en andere services personaliseren op basis van je geschiedenis.</translation>
+<translation id="6814280300414171363">Je kunt altijd in de instellingen bepalen wat je wilt synchroniseren. Crux kan Zoeken en andere services personaliseren op basis van je geschiedenis.</translation>
 <translation id="4986728572522335985">Hierdoor worden alle gegevens op de beveiligingssleutel, waaronder de pincode, verwijderd.</translation>
 <translation id="4988526792673242964">Pagina's</translation>
 <translation id="4989479404508898003">Je kunt in je browsegeschiedenis zoeken op basis van algemene paginacontent, niet alleen op paginatitel en URL, en verbeterde resultaten krijgen</translation>
@@ -5247,7 +5247,7 @@ Gebruik Ctrl + Alt + Helderheid omlaag om uit te zoomen.</translation>
 <translation id="4997086284911172121">Geen internetverbinding.</translation>
 <translation id="4998430619171209993">Aan</translation>
 <translation id="4999804342505941663">Niet storen aanzetten</translation>
-<translation id="2033688757301422080">AI-modus in Brave Zoeken</translation>
+<translation id="2033688757301422080">AI-modus in Crux Zoeken</translation>
 <translation id="5001526427543320409">Cookies van derden</translation>
 <translation id="5003070249435823986">Gebruik het gebaar om de scrollmodus te openen en beweeg dan je hoofd in de richting waarin je wilt scrollen. Gebruik het gebaar opnieuw om de scrollmodus te sluiten.</translation>
 <translation id="5003993274120026347">Volgende zin</translation>
@@ -5278,7 +5278,7 @@ Gebruik Ctrl + Alt + Helderheid omlaag om uit te zoomen.</translation>
 <translation id="5022206631034207923">Vergrendelscherm, bedieningselementen</translation>
 <translation id="5024511550058813796">Je krijgt je geschiedenis op al je gesynchroniseerde apparaten, zodat je kunt doorgaan met waar je mee bezig was</translation>
 <translation id="5024992827689317672">Gegevens verwijderd</translation>
-<translation id="5026492829171796515">Log in om een Brave-account toe te voegen</translation>
+<translation id="5026492829171796515">Log in om een Crux-account toe te voegen</translation>
 <translation id="5026806129670917316">Wifi aanzetten</translation>
 <translation id="5026874946691314267">Dit bericht niet meer bekijken</translation>
 <translation id="5027550639139316293">Certificaat voor e-mail</translation>
@@ -5286,7 +5286,7 @@ Gebruik Ctrl + Alt + Helderheid omlaag om uit te zoomen.</translation>
 <translation id="5031769842769721381">{SELECTED_ITEMS,plural, =0{Adressen}=1{Adressen ({SELECTED_ITEMS})}other{Adressen ({SELECTED_ITEMS})}}</translation>
 <translation id="5032430150487044192">Kan geen QR-code maken</translation>
 <translation id="5033137252639132982">Geen toestemming om bewegingssensoren te gebruiken</translation>
-<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> kan Brave Wachtwoordmanager gebruiken om voor je in te loggen. <ph name="BEGIN_LINK"/>Meer informatie over hoe <ph name="ACTOR_NAME"/> omgaat met je gegevens<ph name="END_LINK"/></translation>
+<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> kan Crux Wachtwoordmanager gebruiken om voor je in te loggen. <ph name="BEGIN_LINK"/>Meer informatie over hoe <ph name="ACTOR_NAME"/> omgaat met je gegevens<ph name="END_LINK"/></translation>
 <translation id="5035846135112863536">Kies hieronder Meer informatie voor meer informatie van <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/>.</translation>
 <translation id="5037676449506322593">Selecteer alles</translation>
 <translation id="5038621320029329200">Vertrouwde certificaten</translation>
@@ -5326,7 +5326,7 @@ Gebruik Ctrl + Alt + Helderheid omlaag om uit te zoomen.</translation>
 <translation id="5063480226653192405">Gebruik</translation>
 <translation id="5064921774605267982">Profiel van <ph name="PROFILE_NAME"/> openen. Dit profiel wordt beheerd door je ouder.</translation>
 <translation id="5065775832226780415">Smart Lock</translation>
-<translation id="5066100345385738837">Beveiligde DNS beheren in de instellingen van Brave OS</translation>
+<translation id="5066100345385738837">Beveiligde DNS beheren in de instellingen van Crux OS</translation>
 <translation id="5066534201484101197">Overscrollen om tussen pagina's te navigeren</translation>
 <translation id="5067867186035333991">Vragen of <ph name="HOST"/> toegang wil tot je microfoon</translation>
 <translation id="5068553687099139861">wachtwoorden tonen</translation>
@@ -5401,7 +5401,7 @@ Gebruik Ctrl + Alt + Helderheid omlaag om uit te zoomen.</translation>
 <translation id="5119173345047096771">Mozilla Firefox</translation>
 <translation id="5120886753782992638">Klik hier om naar <ph name="APPROVED_URL"/> te gaan</translation>
 <translation id="5121130586824819730">Je vaste schijf is vol. Sla op een andere locatie op of maak ruimte vrij op de vaste schijf.</translation>
-<translation id="2995025030822668865">Brave Zoeken in zijvenster</translation>
+<translation id="2995025030822668865">Crux Zoeken in zijvenster</translation>
 <translation id="5123433949759960244">Basketbal</translation>
 <translation id="5125714798187802869">Activeren</translation>
 <translation id="5125751979347152379">Ongeldige URL.</translation>
@@ -5416,11 +5416,11 @@ Gebruik Ctrl + Alt + Helderheid omlaag om uit te zoomen.</translation>
 <translation id="5130080518784460891">Eten</translation>
 <translation id="5130675701626084557">Het profiel kan niet worden gedownload. Probeer het later opnieuw of neem contact op met je provider voor hulp.</translation>
 <translation id="5131591206283983824">Tikken en slepen op touchpad</translation>
-<translation id="112893101983775894">Je Google Drive-content wordt alleen geopend om deze functie voor bestanden zoeken te bieden. De content wordt niet gebruikt om Brave Zoeken te verbeteren. Brave heeft geen toegang tot je Google Drive-content, tenzij je expliciet een bestand uploadt.</translation>
+<translation id="112893101983775894">Je Google Drive-content wordt alleen geopend om deze functie voor bestanden zoeken te bieden. De content wordt niet gebruikt om Crux Zoeken te verbeteren. Crux heeft geen toegang tot je Google Drive-content, tenzij je expliciet een bestand uploadt.</translation>
 <translation id="5133035646508467110">Als je dit apparaat met anderen deelt, kun je je vingerafdruk gebruiken om te bevestigen dat jij het bent als je een opgeslagen wachtwoord gebruikt</translation>
 <translation id="5135533361271311778">Kan bookmarkitem niet maken.</translation>
 <translation id="513555878193063507">Nieuwe APN toevoegen</translation>
-<translation id="3013375958255760305">Deze afbeelding zoeken met Brave</translation>
+<translation id="3013375958255760305">Deze afbeelding zoeken met Crux</translation>
 <translation id="5136343472380336530">Zorg dat beide apparaten zijn ontgrendeld, bij elkaar in de buurt zijn en dat bluetooth aanstaat. <ph name="LINK_BEGIN"/>Meer informatie<ph name="LINK_END"/></translation>
 <translation id="5136529877787728692">F7</translation>
 <translation id="5138227688689900538">Minder bekijken</translation>
@@ -5519,7 +5519,7 @@ Gebruik Ctrl + Alt + Helderheid omlaag om uit te zoomen.</translation>
 <translation id="5206980963892466043">Onze <ph name="BEGIN_LINK_TERMS"/>Servicevoorwaarden<ph name="END_LINK_TERMS"/>, <ph name="BEGIN_LINK_LOCATION_TERMS"/>Servicevoorwaarden voor locatie voor Korea<ph name="END_LINK_LOCATION_TERMS"/> en <ph name="BEGIN_LINK_PRIVACY"/>Privacyverklaring<ph name="END_LINK_PRIVACY"/> zijn van toepassing.</translation>
 <translation id="5207395053540207113">Zoeken toegang geven tot Drive-content?</translation>
 <translation id="5207949376430453814">Tekstcursor markeren</translation>
-<translation id="520840839826327499"><ph name="SERVICE_NAME"/> wil checken of je een geschikt Brave OS-apparaat gebruikt.</translation>
+<translation id="520840839826327499"><ph name="SERVICE_NAME"/> wil checken of je een geschikt Crux OS-apparaat gebruikt.</translation>
 <translation id="5208926629108082192">Informatie over mobiel netwerk van apparaat</translation>
 <translation id="5208988882104884956">Halve breedte</translation>
 <translation id="5209320130288484488">Geen apparaten gevonden</translation>
@@ -5634,7 +5634,7 @@ Gebruik Ctrl + Alt + Helderheid omlaag om uit te zoomen.</translation>
 <translation id="5298315677001348398">Wil je doorgaan en toestaan dat deze software wijzigingen aanbrengt op je apparaat?</translation>
 <translation id="5299109548848736476">Niet bijhouden</translation>
 <translation id="5299558715747014286">Je tabbladgroepen bekijken en beheren</translation>
-<translation id="5300667117276823109">Je gesprekken met Gemini en ook je <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Brave Workspace-gegevens<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> worden niet beoordeeld of gebruikt om generatieve AI-modellen te verbeteren. Gemini is AI en kan fouten maken.</translation>
+<translation id="5300667117276823109">Je gesprekken met Gemini en ook je <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Crux Workspace-gegevens<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> worden niet beoordeeld of gebruikt om generatieve AI-modellen te verbeteren. Gemini is AI en kan fouten maken.</translation>
 <translation id="5301398529256275325">Vraag bijvoorbeeld 'vat deze pagina samen' of stel je eigen vraag.</translation>
 <translation id="5301954838959518834">OK, begrepen</translation>
 <translation id="5302032366299160685">Wacht tot het bestand is geopend voordat je het opnieuw probeert</translation>
@@ -5664,7 +5664,7 @@ Gebruik Ctrl + Alt + Helderheid omlaag om uit te zoomen.</translation>
 <translation id="5327912693242073631">Functies die afhankelijk zijn van meldingen, werken niet</translation>
 <translation id="5328551442597731838">Tabbladen van andere apparaten bekijken</translation>
 <translation id="5329858601952122676">Verwij&amp;deren</translation>
-<translation id="5331568967879689647">Brave OS-systeem-app</translation>
+<translation id="5331568967879689647">Crux OS-systeem-app</translation>
 <translation id="5331975486040154427">USB-C-apparaat (poort links aan de achterkant)</translation>
 <translation id="5334113802138581043">Microfoontoegang</translation>
 <translation id="5334142896108694079">Script in cache</translation>
@@ -5892,7 +5892,7 @@ Je kunt meerdere schakelaars toewijzen aan deze actie.</translation>
 <translation id="5501809658163361512">{COUNT,plural, =1{Kan <ph name="ATTACHMENTS"/> van <ph name="DEVICE_NAME"/> niet ontvangen}other{Kan <ph name="ATTACHMENTS"/> van <ph name="DEVICE_NAME"/> niet ontvangen}}</translation>
 <translation id="5501979953419946416">Schijf iets nieuws</translation>
 <translation id="5502500733115278303">Geïmporteerd uit Firefox</translation>
-<translation id="8276179085852351028">Deze afbeelding zoeken met Brave</translation>
+<translation id="8276179085852351028">Deze afbeelding zoeken met Crux</translation>
 <translation id="5503910407200952415">{NUM_PROFILES,plural, =1{Dit profiel &amp;sluiten}other{Dit profiel &amp;sluiten (# vensters)}}</translation>
 <translation id="5503982651688210506">Blijven toestaan dat <ph name="HOST"/> de camera gebruikt en beweegt en de microfoon gebruikt</translation>
 <translation id="5505307013568720083">Inkt is op</translation>
@@ -6035,7 +6035,7 @@ Je kunt meerdere schakelaars toewijzen aan deze actie.</translation>
 <translation id="5623842676595125836">Logboek</translation>
 <translation id="5624120631404540903">Wachtwoorden beheren</translation>
 <translation id="5624959475330585145">Vragen voordat niet-beveiligde verbindingen worden gebruikt</translation>
-<translation id="5625225435499354052">Bewerken in Brave Pay</translation>
+<translation id="5625225435499354052">Bewerken in Crux Pay</translation>
 <translation id="5627832140542566187">Beeldschermstand</translation>
 <translation id="5628434207686266338">Apparaatwachtwoord instellen</translation>
 <translation id="562935524653278697">Je beheerder heeft de synchronisatie van je bookmarks, geschiedenis, wachtwoorden en andere instellingen uitgezet.</translation>
@@ -6064,7 +6064,7 @@ Je kunt meerdere schakelaars toewijzen aan deze actie.</translation>
 <translation id="5645369002069651355">E-mailadres verifiëren</translation>
 <translation id="5646376287012673985">Locatie</translation>
 <translation id="5646558797914161501">Zakenman</translation>
-<translation id="3783963471691739258">Zoek op Brave naar <ph name="SEARCH_TERMS"/></translation>
+<translation id="3783963471691739258">Zoek op Crux naar <ph name="SEARCH_TERMS"/></translation>
 <translation id="5647989922796038257">Ook alle audio-uitvoer delen</translation>
 <translation id="5648021990716966815">Microfoonaansluiting</translation>
 <translation id="5648166631817621825">Afgelopen 7 dagen</translation>
@@ -6074,7 +6074,7 @@ Je kunt meerdere schakelaars toewijzen aan deze actie.</translation>
 <translation id="565461030474814383">Opslaan in account?</translation>
 <translation id="5654751240928365405">Deze extensie is uitgezet omdat die niet meer wordt ondersteund</translation>
 <translation id="5655823808357523308">Pas aan hoe kleuren worden getoond op je scherm</translation>
-<translation id="4196805003686694274">Feedback sturen naar Brave</translation>
+<translation id="4196805003686694274">Feedback sturen naar Crux</translation>
 <translation id="5656944594833183876">Hulp krijgen bij je taken</translation>
 <translation id="5659593005791499971">E-mail</translation>
 <translation id="5663459693447872156">Automatisch schakelen naar halve breedte</translation>
@@ -6143,7 +6143,7 @@ Je kunt meerdere schakelaars toewijzen aan deze actie.</translation>
 <translation id="5724723163580775373">Grote focus</translation>
 <translation id="5725112283692663422">Stuur feedback voor Thema maken met AI</translation>
 <translation id="5727728807527375859">Extensies, applicaties en thema's kunnen schade toebrengen aan je computer. Weet je zeker dat je wilt doorgaan?</translation>
-<translation id="5538728979139612034">Tabbladen worden gedeeld voor relevantere antwoorden. Als je een nieuw gesprek begint, gebruikt Brave de content en URL van je open tabblad. Je kunt deze instelling op elk moment aanpassen.</translation>
+<translation id="5538728979139612034">Tabbladen worden gedeeld voor relevantere antwoorden. Als je een nieuw gesprek begint, gebruikt Crux de content en URL van je open tabblad. Je kunt deze instelling op elk moment aanpassen.</translation>
 <translation id="2107224060567800228">Gekoppelde Crux-services</translation>
 <translation id="5729712731028706266">&amp;Weergave</translation>
 <translation id="5731247495086897348">Pla&amp;kken en gaan</translation>
@@ -6179,7 +6179,7 @@ Je kunt meerdere schakelaars toewijzen aan deze actie.</translation>
 <translation id="5758631781033351321">Hier vind je je leeslijst</translation>
 <translation id="5759397201362801675">Kies een stemming</translation>
 <translation id="5759728514498647443">Documenten die je via <ph name="APP_NAME"/> verzendt om af te drukken, kunnen door <ph name="APP_NAME"/> worden gelezen.</translation>
-<translation id="479627652412010603">Ook browsegegevens verwijderen (<ph name="URL"/>). Als je dit doet, kun je worden uitgelogd bij Brave.com. <ph name="LEARN_MORE"/></translation>
+<translation id="1078284875970359597">Ook browsegegevens verwijderen (<ph name="URL"/>). Als je dit doet, kun je worden uitgelogd bij Crux.com. <ph name="LEARN_MORE"/></translation>
 <translation id="576283132499202180">Log in op je eigen profiel als <ph name="USER_EMAIL"/> om online veiliger te blijven met de keuzes van je ouder</translation>
 <translation id="5763175484528521679">Updatefout</translation>
 <translation id="5763751966069581670">Geen USB-apparaten gevonden</translation>
@@ -6199,7 +6199,7 @@ Je kunt meerdere schakelaars toewijzen aan deze actie.</translation>
 <translation id="5776450228446082914">De lijst met websites die in beide browsers kunnen worden geopend.</translation>
 <translation id="5776571780337000608">Je kunt ondersteunde bestanden openen en bewerken met deze app vanuit je bestandsbrowser of andere apps. <ph name="BEGIN_LINK"/>Bekijk hoe je standaard-apps instelt op je apparaat<ph name="END_LINK"/> om te bepalen welke bestanden standaard worden geopend in deze app.</translation>
 <translation id="4846204067081059585">Crux openen</translation>
-<translation id="5778491106820461378">Je kunt ingelogde Brave-accounts beheren via <ph name="LINK_BEGIN"/>Instellingen<ph name="LINK_END"/>. Rechten die je hebt gegeven aan websites en apps kunnen van toepassing zijn op alle accounts. Als je niet wilt dat sites of apps toegang tot je accountgegevens hebben, kun je als gast inloggen bij je <ph name="DEVICE_TYPE"/>.</translation>
+<translation id="5778491106820461378">Je kunt ingelogde Crux-accounts beheren via <ph name="LINK_BEGIN"/>Instellingen<ph name="LINK_END"/>. Rechten die je hebt gegeven aan websites en apps kunnen van toepassing zijn op alle accounts. Als je niet wilt dat sites of apps toegang tot je accountgegevens hebben, kun je als gast inloggen bij je <ph name="DEVICE_TYPE"/>.</translation>
 <translation id="5780011244986845107">De map die je hebt geselecteerd, bevat gevoelige bestanden. Weet je zeker dat je '<ph name="APP_NAME"/>' permanente leestoegang wilt geven tot deze map?</translation>
 <translation id="5780973441651030252">Procesprioriteit</translation>
 <translation id="5781120434102258025">De gegevens van je schoolaccount overzetten naar je persoonlijke account</translation>
@@ -6376,7 +6376,7 @@ Je kunt meerdere schakelaars toewijzen aan deze actie.</translation>
 <translation id="5906974869830879618">Geef een pincode op</translation>
 <translation id="5908474332780919512">App starten als je inlogt</translation>
 <translation id="5910363049092958439">Af&amp;beelding opslaan als...</translation>
-<translation id="2862917592194634846">Brave Translate</translation>
+<translation id="3401744624913381325">Crux Translate</translation>
 <translation id="5911497236110691522">Als je wilt overschakelen naar de volgende invoermethode, druk je op <ph name="KEY_CODES"/></translation>
 <translation id="5911545422157959623">Bookmarks zijn niet beschikbaar in de gastmodus</translation>
 <translation id="5914016309240354769">Natuur</translation>
@@ -6414,7 +6414,7 @@ Je kunt meerdere schakelaars toewijzen aan deze actie.</translation>
 <translation id="594048410531370124">Toets niet herkend. Druk op een willekeurige toets om <ph name="RESPONSE"/>.</translation>
 <translation id="5940614040566393493">Krijg advies</translation>
 <translation id="5941711191222866238">Minimaliseren</translation>
-<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 wachtwoord wordt alleen op dit apparaat opgeslagen. Als je het wilt gebruiken op je andere apparaten, sla je het op in je Brave-account.}other{{PASSWORD_COUNT} wachtwoorden worden alleen op dit apparaat opgeslagen. Als je ze wilt gebruiken op je andere apparaten, sla je ze op in je Brave-account.}}</translation>
+<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 wachtwoord wordt alleen op dit apparaat opgeslagen. Als je het wilt gebruiken op je andere apparaten, sla je het op in je Crux-account.}other{{PASSWORD_COUNT} wachtwoorden worden alleen op dit apparaat opgeslagen. Als je ze wilt gebruiken op je andere apparaten, sla je ze op in je Crux-account.}}</translation>
 <translation id="594221546068848596">Pagina zoeken met <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
 <translation id="5942779427914696408">Zichtbaarheid van apparaat</translation>
 <translation id="5943127421590245687">De verificatie is afgerond. Geef het oude wachtwoord van je <ph name="DEVICE_TYPE"/> op om te ontgrendelen en je lokale gegevens te herstellen.</translation>
@@ -6484,7 +6484,7 @@ Je kunt meerdere schakelaars toewijzen aan deze actie.</translation>
 <translation id="5987624353990540124">{COUNT,plural, =1{Je geïsoleerde venster wordt niet opnieuw geopend na de herstart}other{Je {COUNT} geïsoleerde vensters worden niet opnieuw geopend na de herstart}}</translation>
 <translation id="598810097218913399">Toewijzing verwijderen</translation>
 <translation id="5988563937187882754">Naar rechts kijken</translation>
-<translation id="1269111638239876694">Als je op sites browst, wordt de content van de pagina's versleuteld en opgeslagen op je apparaat. Dit kan van invloed zijn op de prestaties van Brave.</translation>
+<translation id="1269111638239876694">Als je op sites browst, wordt de content van de pagina's versleuteld en opgeslagen op je apparaat. Dit kan van invloed zijn op de prestaties van Crux.</translation>
 <translation id="5990266201903445068">Alleen wifi</translation>
 <translation id="5990386583461751448">Vertaald</translation>
 <translation id="5991039386730545918">Het geselecteerde kleurenthema voor de pagina wordt alleen gebruikt als hoog contrast van het systeem aanstaat</translation>
@@ -6509,7 +6509,7 @@ Je kunt meerdere schakelaars toewijzen aan deze actie.</translation>
 <translation id="6007053304250788613">Er kan maar één scherm worden uitgesloten in de spiegelmodus</translation>
 <translation id="6007240208646052708">Gesproken zoekopdracht is niet beschikbaar in jouw taal.</translation>
 <translation id="6007858579659393165">Tabbladen hebben een nieuwe transparante look</translation>
-<translation id="2626511583221319874">Als dit aanstaat, biedt Brave Translate aan om sites te vertalen naar je voorkeurstaal. De functie kan ook automatisch sites vertalen.</translation>
+<translation id="228427071357084599">Als dit aanstaat, biedt Crux Translate aan om sites te vertalen naar je voorkeurstaal. De functie kan ook automatisch sites vertalen.</translation>
 <translation id="6011193465932186973">Vingerafdruk</translation>
 <translation id="6011308810877101166">Zoeksuggesties verbeteren</translation>
 <translation id="6011908034087870826">Er wordt een link gestuurd naar <ph name="DEVICE_NAME"/></translation>
@@ -6551,7 +6551,7 @@ Je kunt meerdere schakelaars toewijzen aan deze actie.</translation>
 <translation id="6052488962264772833">Typ de toegangscode om te beginnen met casten</translation>
 <translation id="6052557981901634648">Maak een plan</translation>
 <translation id="6052976518993719690">SSL-certificeringsinstantie</translation>
-<translation id="5270972322901415631">Zoe&amp;ken op deze pagina met Brave...</translation>
+<translation id="5270972322901415631">Zoe&amp;ken op deze pagina met Crux...</translation>
 <translation id="6054284857788651331">Recent gesloten tabbladgroep</translation>
 <translation id="6054819000749443354">Systeeminstellingen openen</translation>
 <translation id="6054961935262556546">Zichtbaarheid wijzigen</translation>
@@ -6629,7 +6629,7 @@ Je kunt meerdere schakelaars toewijzen aan deze actie.</translation>
 <translation id="6110794992500777605">Mijn snelkoppelingen en sites</translation>
 <translation id="611080676871930948">Feedback over de leesmodus sturen</translation>
 <translation id="6111718295497931251">Toegang tot Google Drive intrekken</translation>
-<translation id="934027498329250030">Vraag Brave iets over <ph name="SEARCH_TERMS"/></translation>
+<translation id="934027498329250030">Vraag Crux iets over <ph name="SEARCH_TERMS"/></translation>
 <translation id="6112727384379533756">Een ticket toevoegen</translation>
 <translation id="7676995779436500297">Stel de standaard zoekmachine in voor de Crux-browser en <ph name="DEVICE_TYPE"/> Launcher</translation>
 <translation id="6113832060210023016">Launcher + klikken</translation>
@@ -6797,7 +6797,7 @@ Je kunt meerdere schakelaars toewijzen aan deze actie.</translation>
 <translation id="6239558157302047471">&amp;Frame opnieuw laden</translation>
 <translation id="6240637845286751292">Toegestaan. Zet <ph name="LINK_BEGIN"/>locatietoegang voor het systeem<ph name="LINK_END"/> aan.</translation>
 <translation id="6240821072888636753">Altijd vragen</translation>
-<translation id="4174528239215311406">Als je Brave Wachtwoordmanager wilt gebruiken met je besturingssysteem, start je Brave opnieuw en geef je toegang tot de wachtwoordmanager van je computer. Je tabbladen worden opnieuw geopend na de herstart.</translation>
+<translation id="4174528239215311406">Als je Crux Wachtwoordmanager wilt gebruiken met je besturingssysteem, start je Crux opnieuw en geef je toegang tot de wachtwoordmanager van je computer. Je tabbladen worden opnieuw geopend na de herstart.</translation>
 <translation id="6241530762627360640">Toegang krijgen tot informatie over Bluetooth-apparaten die zijn gekoppeld met je systeem en Bluetooth-apparaten in de buurt detecteren.</translation>
 <translation id="6241844896329831164">Geen toegang vereist</translation>
 <translation id="6242589501614145408">Je beveiligingssleutel resetten</translation>
@@ -6806,7 +6806,7 @@ Je kunt meerdere schakelaars toewijzen aan deze actie.</translation>
 <translation id="6243774244933267674">Server is niet beschikbaar</translation>
 <translation id="6244245036423700521">ONC-bestand importeren</translation>
 <translation id="6244558433635108262">{COUNT,plural, =1{Je geïsoleerde venster wordt niet opnieuw geopend.}other{Je # geïsoleerde vensters worden niet opnieuw geopend.}}</translation>
-<translation id="5455369595872837596">Je kunt het openen via Brave Wachtwoordmanager.</translation>
+<translation id="5455369595872837596">Je kunt het openen via Crux Wachtwoordmanager.</translation>
 <translation id="2608597470221789302">Crux Wachtwoordmanager</translation>
 <translation id="6247620186971210352">Geen apps gevonden</translation>
 <translation id="6247708409970142803"><ph name="PERCENTAGE"/>%</translation>
@@ -6833,7 +6833,7 @@ Je kunt meerdere schakelaars toewijzen aan deze actie.</translation>
 <translation id="6264485186158353794">Terug naar beveiligde website</translation>
 <translation id="6264636978858465832">Wachtwoordmanager heeft meer toegang nodig</translation>
 <translation id="626495329434552273">Toestemming om je toetsenbordinvoer te overschrijven</translation>
-<translation id="4597203564165191879">Als je bent ingelogd, kun je onder andere de bookmarks en extensies die zijn opgeslagen in je Brave-account gebruiken op al je apparaten</translation>
+<translation id="4597203564165191879">Als je bent ingelogd, kun je onder andere de bookmarks en extensies die zijn opgeslagen in je Crux-account gebruiken op al je apparaten</translation>
 <translation id="6265159465845424232">Vragen voordat Microsoft-bestanden worden gekopieerd of verplaatst naar Microsoft OneDrive</translation>
 <translation id="6265687851677020761">Poort verwijderen</translation>
 <translation id="6266532094411434237">Verbinding maken met <ph name="DEVICE"/></translation>
@@ -6966,7 +6966,7 @@ Je kunt meerdere schakelaars toewijzen aan deze actie.</translation>
 <translation id="6372413553057593904">Inactief tabblad in <ph name="WINDOW_TITLE"/></translation>
 <translation id="6374077068638737855">Iceweasel</translation>
 <translation id="6374469231428023295">Opnieuw proberen</translation>
-<translation id="3816315808514424202">Oude versies van Brave-apps kunnen na december 2022 niet meer worden geopend op Linux-apparaten. Neem contact op met je beheerder als je wilt updaten naar een nieuwe versie of verwijder deze app.</translation>
+<translation id="3816315808514424202">Oude versies van Crux-apps kunnen na december 2022 niet meer worden geopend op Linux-apparaten. Neem contact op met je beheerder als je wilt updaten naar een nieuwe versie of verwijder deze app.</translation>
 <translation id="6377268785556383139">Eén resultaat voor '<ph name="SEARCH_TEXT"/>'</translation>
 <translation id="6378392501584240055">Openen in Wifi-netwerken</translation>
 <translation id="6379228010899751161">Laat verifiëren dat jij het bent om te zorgen dat je de wachtwoorden in je account <ph name="ACCOUNT_EMAIL"/> altijd kunt gebruiken</translation>
@@ -7010,7 +7010,7 @@ Je kunt meerdere schakelaars toewijzen aan deze actie.</translation>
 <translation id="6410257289063177456">Afbeeldingsbestanden</translation>
 <translation id="6410328738210026208">Kanaal wijzigen en Powerwash uitvoeren</translation>
 <translation id="6410390304316730527">Safe Browsing beschermt je tegen aanvallers die je proberen te misleiden zodat je iets gevaarlijks doet, zoals schadelijke software installeren of persoonlijke informatie zoals wachtwoorden, telefoonnummers of creditcards openbaar maken. Als je deze functie uitzet, moet je voorzichtig zijn als je op onbekende of onbetrouwbare sites browst.</translation>
-<translation id="6953547846348320454">Als je bent ingelogd, kun je onder andere de thema's en instellingen die zijn opgeslagen in je Brave-account gebruiken op al je apparaten</translation>
+<translation id="6953547846348320454">Als je bent ingelogd, kun je onder andere de thema's en instellingen die zijn opgeslagen in je Crux-account gebruiken op al je apparaten</translation>
 <translation id="6411135999030237579">Ingedrukt houden om de toets automatisch te herhalen</translation>
 <translation id="6415757856498750027">Typ 'w' om 'ư' te krijgen</translation>
 <translation id="6415900369006735853">Maak verbinding met internet via je telefoon</translation>
@@ -7130,7 +7130,7 @@ Je kunt meerdere schakelaars toewijzen aan deze actie.</translation>
 <translation id="6508261954199872201">Applicatie: <ph name="APP_NAME"/></translation>
 <translation id="6511827214781912955">Overweeg <ph name="FILENAME"/> te verwijderen, zodat anderen die dit apparaat gebruiken je wachtwoorden niet kunnen zien.</translation>
 <translation id="6512759338201777379">Afbeelding <ph name="INDEX"/> van <ph name="SUBJECT"/> gegenereerd, met de stemming <ph name="MOOD"/>.</translation>
-<translation id="6513247462497316522">Brave maakt gebruik van mobiele data als je geen verbinding hebt met een ander netwerk.</translation>
+<translation id="6513247462497316522">Crux maakt gebruik van mobiele data als je geen verbinding hebt met een ander netwerk.</translation>
 <translation id="6514010653036109809">Beschikbaar apparaat:</translation>
 <translation id="6516990372629061585">Geïmporteerde certificaten van Linux bekijken</translation>
 <translation id="6517382055541687102">Het geselecteerde apparaat is gewijzigd in <ph name="DEVICE_NAME"/></translation>
@@ -7158,7 +7158,7 @@ Je kunt meerdere schakelaars toewijzen aan deze actie.</translation>
 <translation id="6532101170117367231">Opslaan in Google Drive</translation>
 <translation id="6532106788206463496">Wijzigingen opslaan</translation>
 <translation id="6532663472409656417">Ingeschreven voor Enterprise</translation>
-<translation id="2326703104633309781">Brave Translate gebruiken</translation>
+<translation id="8098455589568010142">Crux Translate gebruiken</translation>
 <translation id="65334502113648172">Druk op de pijltoetsen om het weergavegebied te verkleinen of te vergroten. Als je het weergavegebied wilt verplaatsen, druk je op Shift en + en gebruik je daarna de pijltoetsen.</translation>
 <translation id="6534018044332449019">Er zijn geen apps geïnstalleerd.</translation>
 <translation id="6535331821390304775">Altijd toestaan dat <ph name="ORIGIN"/> links van dit type opent in de bijbehorende app</translation>
@@ -7177,7 +7177,7 @@ Je kunt meerdere schakelaars toewijzen aan deze actie.</translation>
 <translation id="6547354035488017500">Je moet minimaal 512 MB aan ruimte vrijmaken om ervoor te zorgen dat het apparaat blijft reageren. Verwijder bestanden uit de opslag van het apparaat om ruimte vrij te maken.</translation>
 <translation id="6548240707386871455">Snelkoppeling voor verbeterd automatisch invullen</translation>
 <translation id="654871471440386944">Browsen met navigatietoetsen aanzetten?</translation>
-<translation id="2892841437207418944">Zijvenster van Brave Zoeken openen</translation>
+<translation id="2892841437207418944">Zijvenster van Crux Zoeken openen</translation>
 <translation id="6549038875972762904">Opnieuw instellen</translation>
 <translation id="6550675742724504774">Opties</translation>
 <translation id="6550790536557204077">Je <ph name="BEGIN_LINK"/>profiel wordt beheerd<ph name="END_LINK"/> door <ph name="MANAGER"/></translation>
@@ -7275,7 +7275,7 @@ Je hebt nog # gehackte wachtwoorden. Crux Wachtwoordmanager raadt je aan deze wa
 <translation id="6613267708691765962">Scannen op malware...</translation>
 <translation id="6614219106064338118">Chat starten</translation>
 <translation id="6615455863669487791">Tonen</translation>
-<translation id="5146630705831894319">Brave Translate aanbieden voor websites en pdf's in andere talen</translation>
+<translation id="3900309297645615926">Crux Translate aanbieden voor websites en pdf's in andere talen</translation>
 <translation id="6618013221808317456">Niet toestaan dat sites JavaScript-optimalisatie gebruiken</translation>
 <translation id="6618154741503063152">Kan niet uploaden. Bijlagen zijn niet toegestaan.</translation>
 <translation id="6619058681307408113">Line Printer Daemon (LPD)</translation>
@@ -7369,7 +7369,7 @@ Je hebt nog # gehackte wachtwoorden. Crux Wachtwoordmanager raadt je aan deze wa
 <translation id="6686665106869989887">Tabblad naar rechts verplaatst</translation>
 <translation id="6686676261102452995">Vandaag geopend door jou</translation>
 <translation id="6686817083349815241">Je wachtwoord opslaan</translation>
-<translation id="8244419959467378067">Pincode voor Brave Wachtwoordmanager wijzigen</translation>
+<translation id="8244419959467378067">Pincode voor Crux Wachtwoordmanager wijzigen</translation>
 <translation id="6687079240787935001"><ph name="MODULE_TITLE"/> verbergen</translation>
 <translation id="6689092196793298127">Organisator</translation>
 <translation id="6689948774466767379">Muistoetsen</translation>
@@ -7395,7 +7395,7 @@ Je hebt nog # gehackte wachtwoorden. Crux Wachtwoordmanager raadt je aan deze wa
 <translation id="6707389671160270963">SSL-clientcertificaat</translation>
 <translation id="6707671917294473995">Websites mogen je camera niet gebruiken</translation>
 <translation id="6709002550153567782">{NUM_PAGES,plural, =0{<ph name="PAGE_TITLE"/>}=1{<ph name="PAGE_TITLE"/> en 1 ander tabblad}other{<ph name="PAGE_TITLE"/> en # andere tabbladen}}</translation>
-<translation id="8994139474789535427">Instellingen voor Brave-services</translation>
+<translation id="8994139474789535427">Instellingen voor Crux-services</translation>
 <translation id="6710213216561001401">Vorige</translation>
 <translation id="6710394144992407503">Checken op spelfouten als je tekst op webpagina's typt</translation>
 <translation id="6711236403841768371">Vóór <ph name="END_DATE"/></translation>
@@ -7482,7 +7482,7 @@ Je hebt nog # gehackte wachtwoorden. Crux Wachtwoordmanager raadt je aan deze wa
 <translation id="6777817260680419853">Omleiding geblokkeerd</translation>
 <translation id="6777845730143344223">Meer informatie over Passpoint-abonnementen</translation>
 <translation id="6779092717724412415">Selecteer tekst en klik met de rechtermuisknop om een markering zoals deze te maken.</translation>
-<translation id="4302311572898487420">Brave Wachtwoordmanager heeft toegang tot macOS-sleutelhanger nodig</translation>
+<translation id="4302311572898487420">Crux Wachtwoordmanager heeft toegang tot macOS-sleutelhanger nodig</translation>
 <translation id="677965093459947883">Zeer klein</translation>
 <translation id="6781005693196527806">Zoek&amp;machines beheren…</translation>
 <translation id="6781284683813954823">Link naar doodle</translation>
@@ -7529,7 +7529,7 @@ Je hebt nog # gehackte wachtwoorden. Crux Wachtwoordmanager raadt je aan deze wa
 <translation id="6975433458510881163">Alleen je contacten met een Crux-account. <ph name="LINK_BEGIN"/>Contacten bekijken<ph name="LINK_END"/></translation>
 <translation id="6807225474325352189">Klik op Mediabediening</translation>
 <translation id="6808039367995747522">Plaats je beveiligingssleutel en tik erop om door te gaan</translation>
-<translation id="6808166974213191158">Brave OS Flex System Image Writer</translation>
+<translation id="6808166974213191158">Crux OS Flex System Image Writer</translation>
 <translation id="6808193438228982088">Vos</translation>
 <translation id="6808818615395768377">Blokkeren als de site onbekend is (standaard)</translation>
 <translation id="6810613314571580006">Log automatisch in bij websites met de opgeslagen inloggegevens. Als de functie uitstaat, moet je je identiteit bevestigen voordat je inlogt op een website.</translation>
@@ -7559,7 +7559,7 @@ Je hebt nog # gehackte wachtwoorden. Crux Wachtwoordmanager raadt je aan deze wa
 <translation id="6825184156888454064">Sorteren op naam</translation>
 <translation id="6827121912381363404">Toestaan dat alle extensies <ph name="PERMITTED_SITE"/> lezen en wijzigen</translation>
 <translation id="1553548525520681305">Je apps en instellingen worden gesynchroniseerd voor alle Crux OS-apparaten waarop je bent ingelogd met je Crux-account. Ga naar de <ph name="LINK_BEGIN"/>Crux-instellingen<ph name="LINK_END"/> voor opties voor browsersynchronisatie.</translation>
-<translation id="8295391943105726234">Oude versies van Brave-apps kunnen na december 2022 niet meer worden geopend op Windows-apparaten. Neem contact op met je beheerder als je wilt updaten naar een nieuwe versie of verwijder deze app.</translation>
+<translation id="8295391943105726234">Oude versies van Crux-apps kunnen na december 2022 niet meer worden geopend op Windows-apparaten. Neem contact op met je beheerder als je wilt updaten naar een nieuwe versie of verwijder deze app.</translation>
 <translation id="6828182567531805778">Voer je wachtwoordzin in om je gegevens te synchroniseren</translation>
 <translation id="6828860976882136098">Kan automatische updates niet instellen voor alle gebruikers (uitvoeringsfout bij pre-flight-procedure: <ph name="ERROR_NUMBER"/>)</translation>
 <translation id="3612701497488177767">Je ziet je agenda zodat je makkelijk naar je volgende afspraak in Crux Agenda kunt gaan.
@@ -7631,7 +7631,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="6871644448911473373">OCSP-beantwoorder: <ph name="LOCATION"/></translation>
 <translation id="6871860225073478239">Talen...</translation>
 <translation id="6873156759937047811">Pincode:</translation>
-<translation id="5189979109199910058">Als dit aanstaat, biedt Brave Translate aan om sites en pdf's te vertalen naar je voorkeurstaal. De functie kan ook automatisch sites vertalen.</translation>
+<translation id="1461267037776518038">Als dit aanstaat, biedt Crux Translate aan om sites en pdf's te vertalen naar je voorkeurstaal. De functie kan ook automatisch sites vertalen.</translation>
 <translation id="6873571253135628430">Siterechten wijzigen</translation>
 <translation id="6874986444867497677">De installatie kan niet worden afgerond. Probeer het opnieuw of sluit dit venster.</translation>
 <translation id="6876155724392614295">Fiets</translation>
@@ -7664,7 +7664,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="6900654715912436255">Weet je zeker dat je deze zoekmachine wilt verwijderen?</translation>
 <translation id="6900883974539674431">Maak tabbladgroepen die automatisch worden opgeslagen en geüpdatet op al je apparaten</translation>
 <translation id="6901024547292737736"><ph name="ACTUAL_CHAR_COUNT"/>/<ph name="MAX_CHAR_COUNT"/></translation>
-<translation id="726370530125960771">Als je zoekt in je browsegeschiedenis, worden de zoekopdrachten voor je geschiedenis, de paginacontent van de beste overeenkomsten en de gegenereerde modeluitvoer naar Brave gestuurd.</translation>
+<translation id="726370530125960771">Als je zoekt in je browsegeschiedenis, worden de zoekopdrachten voor je geschiedenis, de paginacontent van de beste overeenkomsten en de gegenereerde modeluitvoer naar Crux gestuurd.</translation>
 <translation id="6902066522699286937">Stem om als voorbeeld te beluisteren</translation>
 <translation id="6902336033320348843">Sectie niet ondersteund: <ph name="ERROR_LINE"/></translation>
 <translation id="7118551257572502094">Je gegevens worden gesynchroniseerd voor alle Crux-browsers waarin je synchronisatie voor dit account hebt aangezet. Ga naar de <ph name="LINK_BEGIN"/>Crux OS-instellingen<ph name="LINK_END"/> voor de synchronisatieopties van Crux OS.</translation>
@@ -7733,7 +7733,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="695817292005698051">Drempelwaarde voor gebaardetectie</translation>
 <translation id="6959882218873172284">POST-verzoek</translation>
 <translation id="6960133692707095572">Bezoeken zonder ticket</translation>
-<translation id="8979541182892637256">Kan spraakbestanden in het <ph name="LANGUAGE"/> niet downloaden. Download wordt later geprobeerd. Spraak wordt naar Brave gestuurd voor verwerking totdat de download klaar is.</translation>
+<translation id="8979541182892637256">Kan spraakbestanden in het <ph name="LANGUAGE"/> niet downloaden. Download wordt later geprobeerd. Spraak wordt naar Crux gestuurd voor verwerking totdat de download klaar is.</translation>
 <translation id="6961327401577924850">Sites zoeken meestal naar bluetooth-apparaten voor functies zoals het instellen of synchroniseren van een Bluetooth Low Energy-beacon, een gezondheids- of fitnesstracker, of een smartlamp</translation>
 <translation id="6963772203726867701">Niet gedetecteerd</translation>
 <translation id="6963872466817251924">Tekstcursor markeren</translation>
@@ -7837,7 +7837,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="7030304022046916278">Stuurt URL's naar Safe Browsing om deze te checken</translation>
 <translation id="7030695672997239647">Klik met de rechtermuisknop op een tabblad, selecteer Tabblad toevoegen aan groep en dan Nieuwe groep</translation>
 <translation id="7031608529463141342"><ph name="WINDOW_TITLE"/>: seriële poort verbonden</translation>
-<translation id="7014059615108255384">Brave-account: <ph name="USER_EMAIL"/></translation>
+<translation id="7014059615108255384">Crux-account: <ph name="USER_EMAIL"/></translation>
 <translation id="7033616203784997570">De invoer mag maximaal 62 tekens zijn</translation>
 <translation id="7033731598469029604">Automatisch browsen</translation>
 <translation id="70356134210715500">Je toegangssleutels ophalen</translation>
@@ -7847,7 +7847,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="7037509989619051237">Tekst voor voorbeeld</translation>
 <translation id="7037633074390821254">DNS- of CIDR-beperking</translation>
 <translation id="7038632520572155338">Toegang via schakelaar</translation>
-<translation id="7038710352229712897">Nog een Brave-account toevoegen voor <ph name="USER_NAME"/></translation>
+<translation id="7038710352229712897">Nog een Crux-account toevoegen voor <ph name="USER_NAME"/></translation>
 <translation id="7039326228527141150">Toegang verkrijgen tot USB-apparaten van <ph name="VENDOR_NAME"/></translation>
 <translation id="7039697949826432881">Kan niet uploaden. Bestand overschrijdt de maximale ondersteunde grootte van <ph name="MAX_FILE_SIZE"/> MB.</translation>
 <translation id="7039912931802252762">Microsoft-smartcardaanmelding</translation>
@@ -7901,7 +7901,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="5104901478213157523">Vraag Crux iets over deze pagina: <ph name="PAGE_TITLE"/></translation>
 <translation id="708550780726587276">(niet ingesteld)</translation>
 <translation id="7086377898680121060">helderheid omhoog</translation>
-<translation id="7086672505018440886">Brave-logbestanden opnemen in het archief.</translation>
+<translation id="7086672505018440886">Crux-logbestanden opnemen in het archief.</translation>
 <translation id="7088434364990739311">Het starten van de updatecontrole is mislukt (foutcode <ph name="ERROR"/>).</translation>
 <translation id="7088960765736518739">Toegang via schakelaar</translation>
 <translation id="7089253021944603172">Tabblad weer actief</translation>
@@ -8302,7 +8302,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="7395774987022469191">Volledig scherm</translation>
 <translation id="7396017167185131589">Gedeelde mappen zie je hier</translation>
 <translation id="7396845648024431313"><ph name="APP_NAME"/> wordt gestart zodra je het systeem opstart en blijft zelfs op de achtergrond actief als je alle andere vensters van <ph name="PRODUCT_NAME"/> sluit.</translation>
-<translation id="7398815534290329738">Chats worden beoordeeld en gebruikt om AI van Brave te verbeteren. Gemini is AI en kan fouten maken. Bepaalde content is misschien niet geschikt voor iedereen. Je kunt <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>je activiteit beheren<ph name="END_LINK_MANAGE_ACTIVITY"/>, waaronder informatie over je locatie. <ph name="BEGIN_LINK_LEARN_MORE"/>Meer informatie over je keuzes<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="7398815534290329738">Chats worden beoordeeld en gebruikt om AI van Crux te verbeteren. Gemini is AI en kan fouten maken. Bepaalde content is misschien niet geschikt voor iedereen. Je kunt <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>je activiteit beheren<ph name="END_LINK_MANAGE_ACTIVITY"/>, waaronder informatie over je locatie. <ph name="BEGIN_LINK_LEARN_MORE"/>Meer informatie over je keuzes<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="7399045143794278225">Synchronisatie aanpassen</translation>
 <translation id="7399616692258236448">Locatieverzoeken worden automatisch geblokkeerd voor alle sites, behalve de sites die je toestaat</translation>
 <translation id="7399802613464275309">Veiligheidscheck</translation>
@@ -8359,7 +8359,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="7429415133937917139">Simuleert de uitvoer van een vernieuwbare brailleleesregel in het ChromeVox-venster bovenaan het scherm</translation>
 <translation id="8426733991937444276"><ph name="FILENAME"/> is misschien gevaarlijk. Voeg een wachtwoord toe als je wilt dat Crux het verifieert. Je kunt het bestand ook rechtstreeks downloaden.</translation>
 <translation id="7431719494109538750">Geen HID-apparaten gevonden</translation>
-<translation id="7431991332293347422">Beheren hoe je browsegeschiedenis wordt gebruikt om Brave Zoeken en meer te personaliseren</translation>
+<translation id="7431991332293347422">Beheren hoe je browsegeschiedenis wordt gebruikt om Crux Zoeken en meer te personaliseren</translation>
 <translation id="7432200167665670017">Je beheerder heeft <ph name="EXTENSION_NAME"/> geblokkeerd (app-ID <ph name="EXTENSION_ID"/>)</translation>
 <translation id="7433103263856598557">Archiveren</translation>
 <translation id="7433333862363162673">Sneltoets voor selectie wissen</translation>
@@ -8371,12 +8371,12 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="7434969625063495310">Kan de printerserver niet toevoegen. Controleer de configuratie van de server en probeer het opnieuw.</translation>
 <translation id="7435500219604275502">Update toepassen</translation>
 <translation id="7439519621174723623">Voeg een apparaatnaam toe om door te gaan</translation>
-<translation id="7404610376221341525">Brave Zoeken</translation>
+<translation id="2774602160722289395">Crux Zoeken</translation>
 <translation id="7441736921018636843">Als je deze instelling wilt wijzigen, moet je de <ph name="BEGIN_LINK"/>synchronisatie resetten<ph name="END_LINK"/> om de wachtwoordzin voor synchronisatie te verwijderen</translation>
 <translation id="7441830548568730290">Andere gebruikers.</translation>
 <translation id="744341768939279100">Een nieuw profiel maken</translation>
 <translation id="744366959743242014">Gegevens worden geladen. Dit kan een paar seconden duren.</translation>
-<translation id="6470635120107893736">Toegang tot je wachtwoorden telkens wanneer je bent ingelogd op je Brave-account</translation>
+<translation id="6470635120107893736">Toegang tot je wachtwoorden telkens wanneer je bent ingelogd op je Crux-account</translation>
 <translation id="7444176988908839653">{COUNT,plural, =0{Cookies worden vandaag weer geblokkeerd}=1{Cookies worden morgen weer geblokkeerd}other{# dagen tot cookies weer worden geblokkeerd}}</translation>
 <translation id="7448430327655618736">apps automatisch te installeren</translation>
 <translation id="7448664748118305024">Gegevens die sites op je apparaat hebben opgeslagen verwijderen als je alle vensters sluit</translation>
@@ -8523,7 +8523,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="7563576896417108627"><ph name="APP_NAME"/> aanpassen en beheren. Update is beschikbaar.</translation>
 <translation id="756445078718366910">Browservenster openen</translation>
 <translation id="7564847347806291057">Proces beëindigen</translation>
-<translation id="756503097602602175">Je kunt ingelogde Brave-accounts beheren via <ph name="LINK_BEGIN"/>Instellingen<ph name="LINK_END"/>. Rechten die je hebt gegeven aan websites en apps kunnen van toepassing zijn op alle accounts. Als je niet wilt dat sites of apps toegang tot je accountgegevens hebben, kun je als gast inloggen op je <ph name="DEVICE_TYPE"/> of in een <ph name="LINK_2_BEGIN"/>incognitovenster<ph name="LINK_2_END"/> op internet browsen.</translation>
+<translation id="756503097602602175">Je kunt ingelogde Crux-accounts beheren via <ph name="LINK_BEGIN"/>Instellingen<ph name="LINK_END"/>. Rechten die je hebt gegeven aan websites en apps kunnen van toepassing zijn op alle accounts. Als je niet wilt dat sites of apps toegang tot je accountgegevens hebben, kun je als gast inloggen op je <ph name="DEVICE_TYPE"/> of in een <ph name="LINK_2_BEGIN"/>incognitovenster<ph name="LINK_2_END"/> op internet browsen.</translation>
 <translation id="7566723889363720618">F12</translation>
 <translation id="7566969018588966785">Toetsencombinatie maken</translation>
 <translation id="7567100268516475532">Tabblad verplaatsen naar gesplitste weergave</translation>
@@ -8580,7 +8580,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="7612497353238585898">Actieve site</translation>
 <translation id="7612655942094160088">Zet functies van verbonden telefoon aan.</translation>
 <translation id="7612989789287281429">Inloggen…</translation>
-<translation id="4524799076012309153">De Brave Zoeken-extensie voor Microsoft Edge installeren</translation>
+<translation id="3918784458766456893">De Crux Zoeken-extensie voor Microsoft Edge installeren</translation>
 <translation id="7615365294369022248">Er is een fout opgetreden bij het toevoegen van een account</translation>
 <translation id="7616964248951412133">Sites gebruiken deze functie om de invoer van je muis vast te leggen en te gebruiken, zoals voor games of Remote Desktop-apps</translation>
 <translation id="7617263010641145920">Play Store aanzetten</translation>
@@ -8765,7 +8765,7 @@ Dit kan informatie zijn over de geïnstalleerde software, bestanden, je browser,
 Druk op een toegewezen schakelaar of toets om de toewijzing te verwijderen.</translation>
 <translation id="7745554356330788383">Laad deze pagina opnieuw om je geüpdatete instellingen voor <ph name="EXTENSION_NAME"/> toe te passen op deze site</translation>
 <translation id="7745677556280361868">Dit netwerk verwijderen op de abonnementspagina van Passpoint?</translation>
-<translation id="240347841419137708">Voor functies zoals scamdetectie kan Brave AI-modellen gebruiken die rechtstreeks op je apparaat worden uitgevoerd. Als dit uitstaat, werken deze functies misschien niet. <ph name="BEGIN_LINK"/>Meer informatie over AI op het apparaat<ph name="END_LINK"/></translation>
+<translation id="240347841419137708">Voor functies zoals scamdetectie kan Crux AI-modellen gebruiken die rechtstreeks op je apparaat worden uitgevoerd. Als dit uitstaat, werken deze functies misschien niet. <ph name="BEGIN_LINK"/>Meer informatie over AI op het apparaat<ph name="END_LINK"/></translation>
 <translation id="7750228210027921155">Scherm-in-scherm</translation>
 <translation id="7751260505918304024">Alles bekijken</translation>
 <translation id="7752832973194460442">Informatie over Android-app</translation>
@@ -8813,7 +8813,7 @@ Druk op een toegewezen schakelaar of toets om de toewijzing te verwijderen.</tra
 <translation id="7777624210360383048">Sneltoets <ph name="SHORTCUT"/> voor <ph name="EXTENSION_NAME"/></translation>
 <translation id="777852709704682967">Bookmarkmanager &amp;openen</translation>
 <translation id="7779840061887151693">scherm</translation>
-<translation id="7780716468751073938">Je gesprekken met Gemini en ook je <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Brave Workspace-gegevens<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> worden niet beoordeeld of gebruikt om generatieve AI-modellen te verbeteren. Gemini is AI en kan fouten maken. Bepaalde content is misschien niet geschikt voor iedereen.</translation>
+<translation id="7780716468751073938">Je gesprekken met Gemini en ook je <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Crux Workspace-gegevens<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> worden niet beoordeeld of gebruikt om generatieve AI-modellen te verbeteren. Gemini is AI en kan fouten maken. Bepaalde content is misschien niet geschikt voor iedereen.</translation>
 <translation id="7780992949171378848">Een afmeldingsverzoek naar sites sturen over het gebruik van je gegevens</translation>
 <translation id="7133029962458727180">Geen verdere suggesties van Crux</translation>
 <translation id="7782717250816686129">Sla persistente gegevens op het inlogscherm op en voeg inloggegevens aan de sessie toe.</translation>
@@ -9125,7 +9125,7 @@ Bewaar je sleutelbestand op een veilige plaats. Je hebt het bestand nodig om nie
 <translation id="8018313076035239964">Bepaal welke informatie websites kunnen gebruiken en welke content ze aan je kunnen laten zien</translation>
 <translation id="801927266093816478">Beheer hoe sites cookies en je gegevens gebruiken</translation>
 <translation id="802154636333426148">Downloaden mislukt</translation>
-<translation id="8023133589013344428">Talen beheren in de instellingen van Brave OS Flex</translation>
+<translation id="8023133589013344428">Talen beheren in de instellingen van Crux OS Flex</translation>
 <translation id="8023801379949507775">Extensies nu updaten</translation>
 <translation id="8024161440284949905">Doorgaan met deze tabbladen</translation>
 <translation id="8025151549289123443">Vergrendelscherm en inloggen</translation>
@@ -9169,7 +9169,7 @@ Bewaar je sleutelbestand op een veilige plaats. Je hebt het bestand nodig om nie
 <translation id="8048596485169033655">Annotatiebestanden voor hoofdknooppunt downloaden… <ph name="PERCENT"/>%</translation>
 <translation id="8048728378294435881">Maak back-ups van je gegevens en gebruik ze op elk apparaat</translation>
 <translation id="8048977114738515028">Maak een snelkoppeling op je apparaat voor directe toegang tot dit profiel</translation>
-<translation id="8049122382261047457">Zoek een afbeelding met Brave Lens</translation>
+<translation id="8049122382261047457">Zoek een afbeelding met Crux Lens</translation>
 <translation id="8049948037269924837">Omgekeerd scrollen touchpad</translation>
 <translation id="8050038245906040378">Commerciële handtekening bij programmacode van Microsoft</translation>
 <translation id="8050191834453426339">Opnieuw verifiëren</translation>
@@ -9193,7 +9193,7 @@ Bewaar je sleutelbestand op een veilige plaats. Je hebt het bestand nodig om nie
 <translation id="8061970399284390013">Spelling- en grammaticacontrole</translation>
 <translation id="8062844841289846053">{COUNT,plural, =1{1 vel papier}other{{COUNT} vellen papier}}</translation>
 <translation id="8063235345342641131">Standaard groene avatar</translation>
-<translation id="8064015586118426197">Brave OS Flex</translation>
+<translation id="8064015586118426197">Crux OS Flex</translation>
 <translation id="8066444921260601116">Dialoogvenster Verbinding</translation>
 <translation id="8068904756674285749">Gebruik alledaagse taal om in je browsegeschiedenis te zoeken en sites te vinden die je hebt bezocht. Je kunt ook vragen stellen en antwoorden krijgen op basis van je browsegeschiedenis. De instelling staat uit.</translation>
 <translation id="8070572887926783747">Locatierechten voor <ph name="APP_NAME"/></translation>
@@ -9304,7 +9304,7 @@ Bewaar je sleutelbestand op een veilige plaats. Je hebt het bestand nodig om nie
 <translation id="814870937590541483">Meer acties voor Google Drive-bestanden</translation>
 <translation id="8148760431881541277">Inloggen beperken</translation>
 <translation id="8149596686567059924">Het updatepakket kan niet worden uitgepakt.</translation>
-<translation id="932155016683443951">Als je de opgeslagen wachtwoorden op je telefoon wilt gebruiken, download je Brave voor iOS en log je in op je Brave-account.</translation>
+<translation id="932155016683443951">Als je de opgeslagen wachtwoorden op je telefoon wilt gebruiken, download je Crux voor iOS en log je in op je Crux-account.</translation>
 <translation id="8150396590017071059">Pincode voor Wachtwoordmanager wijzigen</translation>
 <translation id="8151057139207656239">Buildgegevens gekopieerd</translation>
 <translation id="815114315010033526">In plaats daarvan QR-code gebruiken</translation>
@@ -9361,7 +9361,7 @@ Bewaar je sleutelbestand op een veilige plaats. Je hebt het bestand nodig om nie
 <translation id="8199300056570174101">Eigenschappen van netwerk (service) en apparaat</translation>
 <translation id="8200772114523450471">Doorgaan</translation>
 <translation id="8202827109322349110">Openen in basiseditor</translation>
-<translation id="912225951896594871">Brave Zoeken-venster</translation>
+<translation id="912225951896594871">Crux Zoeken-venster</translation>
 <translation id="8203152941016626022">Apparaatnaam voor Dichtbij delen</translation>
 <translation id="8203732864715032075">je meldingen te sturen en deze computer standaard te gebruiken voor Berichten. <ph name="LINK_BEGIN"/>Meer informatie<ph name="LINK_END"/></translation>
 <translation id="8203795194971602413">Klik met rechtermuisknop</translation>
@@ -9597,7 +9597,7 @@ Bewaar je sleutelbestand op een veilige plaats. Je hebt het bestand nodig om nie
 <translation id="8376451933628734023">Als deze web-app zich voordoet als een andere app, verwijder je deze.</translation>
 <translation id="8376532149031784008"><ph name="DOMAIN"/> opnieuw laden...</translation>
 <translation id="8376610503048439696">Extensies die door je beheerder zijn geïnstalleerd, kunnen deze site nog steeds lezen en wijzigen</translation>
-<translation id="2790916299775928255">Zijvenster van Brave Zoeken</translation>
+<translation id="2790916299775928255">Zijvenster van Crux Zoeken</translation>
 <translation id="837790003026572432">Tabbladgeluid casten wordt niet ondersteund op dit apparaat</translation>
 <translation id="8378714024927312812">Beheerd door je organisatie</translation>
 <translation id="8379988659465232385">De naam mag niet leeg zijn</translation>
@@ -9636,7 +9636,7 @@ Bewaar je sleutelbestand op een veilige plaats. Je hebt het bestand nodig om nie
 <translation id="8410133743809404768">Je kunt zoeken in de adresbalk met @geschiedenis. Je kunt ook naar de pagina Geschiedenis gaan.</translation>
 <translation id="8411043186249152291">volledig scherm</translation>
 <translation id="8412136526970428322">Recht voor <ph name="PERMISSION"/> en <ph name="COUNT"/> andere toegestaan</translation>
-<translation id="4079543638040839237">De <ph name="BEGIN_LINK1"/>Servicevoorwaarden van Brave<ph name="END_LINK1"/> en de <ph name="BEGIN_LINK2"/>Privacyverklaring van Gemini Apps<ph name="END_LINK2"/> zijn van toepassing.</translation>
+<translation id="4079543638040839237">De <ph name="BEGIN_LINK1"/>Servicevoorwaarden van Crux<ph name="END_LINK1"/> en de <ph name="BEGIN_LINK2"/>Privacyverklaring van Gemini Apps<ph name="END_LINK2"/> zijn van toepassing.</translation>
 <translation id="3557744942374560988">Beschermt tegen sites, downloads en extensies die als gevaarlijk zijn bestempeld. Als je een site bezoekt, stuurt Crux een geobfusceerd gedeelte van de URL naar Crux via een privacyserver die je IP-adres verbergt. Doet een site iets verdachts, dan worden ook volledige URL's en delen van de paginacontent verstuurd.</translation>
 <translation id="8414396119627470038">Log in bij <ph name="SITE_ETLD_PLUS_ONE"/> met <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/></translation>
 <translation id="8415120635186642416">Alles opzoeken</translation>
@@ -9894,7 +9894,7 @@ Bewaar je sleutelbestand op een veilige plaats. Je hebt het bestand nodig om nie
 <translation id="8619803522055190423">Slagschaduw</translation>
 <translation id="8620206585293032550">Uiterlijk van inactieve tabbladen</translation>
 <translation id="8621979332865976405">Je volledige scherm delen</translation>
-<translation id="6089523089512126744">AI-modus van Brave Zoeken en gekoppelde apps</translation>
+<translation id="6565234141488818996">AI-modus van Crux Zoeken en gekoppelde apps</translation>
 <translation id="8624944202475729958"><ph name="PROFILE_NAME"/>: <ph name="ERROR_DESCRIPTION"/></translation>
 <translation id="8625124982056504555">Serienummers van ChromeOS-apparaat en component lezen</translation>
 <translation id="862542460444371744">&amp;Extensies</translation>
@@ -9909,8 +9909,8 @@ Bewaar je sleutelbestand op een veilige plaats. Je hebt het bestand nodig om nie
 <translation id="8631032106121706562">Madeliefje</translation>
 <translation id="8632104508818855045">Je hebt er eerder voor gekozen om geen extensies op <ph name="ORIGIN"/> toe te staan</translation>
 <translation id="8633025649649592204">Recente activiteit</translation>
-<translation id="423702950449472136">Oude versies van Brave-apps kunnen na december 2022 niet meer worden geopend op Linux-apparaten. Je kunt checken of er een nieuwe versie beschikbaar is.</translation>
-<translation id="8634348081024879304">Je kunt je virtuele kaart niet meer gebruiken met Brave Pay. <ph name="BEGIN_LINK"/>Meer informatie over virtuele kaarten<ph name="END_LINK"/></translation>
+<translation id="423702950449472136">Oude versies van Crux-apps kunnen na december 2022 niet meer worden geopend op Linux-apparaten. Je kunt checken of er een nieuwe versie beschikbaar is.</translation>
+<translation id="8634348081024879304">Je kunt je virtuele kaart niet meer gebruiken met Crux Pay. <ph name="BEGIN_LINK"/>Meer informatie over virtuele kaarten<ph name="END_LINK"/></translation>
 <translation id="8634703204743010992">Virtueel toetsenbord voor ChromeOS</translation>
 <translation id="8635399646025169806">Tabbladgroep behouden?</translation>
 <translation id="8635628933471165173">Opnieuw laden...</translation>
@@ -9924,7 +9924,7 @@ Bewaar je sleutelbestand op een veilige plaats. Je hebt het bestand nodig om nie
 <translation id="8642577642520207435">Camerarecht voor <ph name="APP_NAME"/></translation>
 <translation id="8642900771896232685">2 seconden</translation>
 <translation id="8642947597466641025">De tekst groter maken</translation>
-<translation id="6529597483902964581"><ph name="FILE_NAME"/> is misschien gevaarlijk. Wil je het bestand naar 'Geavanceerde beveiliging' van Brave sturen zodat het kan worden gescand?</translation>
+<translation id="6529597483902964581"><ph name="FILE_NAME"/> is misschien gevaarlijk. Wil je het bestand naar 'Geavanceerde beveiliging' van Crux sturen zodat het kan worden gescand?</translation>
 <translation id="864423554496711319">Apparaten opgeslagen in je account</translation>
 <translation id="8644655801811752511">Kan deze beveiligingssleutel niet resetten. Probeer de sleutel onmiddellijk te resetten nadat je deze hebt geplaatst.</translation>
 <translation id="8645354835496065562">Toegang tot sensoren blijven toestaan</translation>
@@ -9955,7 +9955,7 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="8662671328352114214">Deelnemen aan <ph name="TYPE"/>-netwerk</translation>
 <translation id="8662795692588422978">Personen</translation>
 <translation id="8662911384982557515">Je homepage wijzigen in: <ph name="HOME_PAGE"/></translation>
-<translation id="8662978096466608964">Brave kan de achtergrond niet instellen.</translation>
+<translation id="8662978096466608964">Crux kan de achtergrond niet instellen.</translation>
 <translation id="8663099077749055505">Meerdere automatische downloads altijd blokkeren op <ph name="HOST"/></translation>
 <translation id="8664389313780386848">Paginabron &amp;weergeven</translation>
 <translation id="8665110742939124773">Je hebt een onjuiste toegangscode opgegeven. Probeer het opnieuw.</translation>
@@ -9980,10 +9980,10 @@ Je kunt instellingen beheren via het kaartmenu of meer opties bekijken in het ge
 <translation id="8677212948402625567">Alles samenvouwen...</translation>
 <translation id="3393718537962347606">Biedt de krachtigste accountbeveiliging van Crux voor mensen die risico lopen op gerichte aanvallen</translation>
 <translation id="8678378565142776698">Opnieuw opstarten en automatische updates ontvangen</translation>
-<translation id="8678538439778360739">De gegevens zijn op <ph name="TIME"/> versleuteld met je wachtwoordzin voor synchronisatie. Hieronder vallen geen betaalmethoden en adressen van Brave Pay.</translation>
+<translation id="8678538439778360739">De gegevens zijn op <ph name="TIME"/> versleuteld met je wachtwoordzin voor synchronisatie. Hieronder vallen geen betaalmethoden en adressen van Crux Pay.</translation>
 <translation id="8678933587484842200">Hoe moet deze app worden gestart?</translation>
 <translation id="8679054765393461130">De lijst met netwerkselectie zorgt ervoor dat wifi regelmatig wordt gescand. Dit kan gevolgen hebben voor de prestaties van je wifi-netwerk.</translation>
-<translation id="4251909665067750757">Log in om je bookmarks, geschiedenis, wachtwoorden en andere instellingen op te halen op al je apparaten. Je wordt ook automatisch ingelogd bij je Brave-services.</translation>
+<translation id="4251909665067750757">Log in om je bookmarks, geschiedenis, wachtwoorden en andere instellingen op te halen op al je apparaten. Je wordt ook automatisch ingelogd bij je Crux-services.</translation>
 <translation id="8681886425883659911">Advertenties worden geblokkeerd op sites waarvan bekend is dat ze opdringerige of misleidende advertenties tonen</translation>
 <translation id="8682730193597992579"><ph name="PRINTER_NAME"/> is verbonden en klaar</translation>
 <translation id="8683720831806477407">Bereik van updater</translation>
@@ -10247,7 +10247,7 @@ Dit kan informatie zijn over de geïnstalleerde software, bestanden, je browser,
 <translation id="8877448029301136595">[hoofddirectory]</translation>
 <translation id="8879284080359814990">Tonen al&amp;s tabblad</translation>
 <translation id="8879921471468674457">Inloggegevens onthouden</translation>
-<translation id="1470846537074844955">Zoe&amp;ken op deze pagina met Brave...</translation>
+<translation id="1470846537074844955">Zoe&amp;ken op deze pagina met Crux...</translation>
 <translation id="8880054210564666174">Kan contactenlijst niet downloaden. Check je netwerkverbinding of <ph name="LINK_BEGIN"/>probeer het opnieuw<ph name="LINK_END"/>.</translation>
 <translation id="8881020143150461183">Probeer het opnieuw. Neem contact op met <ph name="CARRIER_NAME"/> voor technische support.</translation>
 <translation id="8881641623099832249">Dit account kan Gemini niet gebruiken</translation>
@@ -10350,7 +10350,7 @@ Dit kan informatie zijn over de geïnstalleerde software, bestanden, je browser,
 <translation id="8963117664422609631">Naar de site-instellingen</translation>
 <translation id="8964927371396953727">Laat verifiëren dat jij het bent om wachtwoorden in je account <ph name="ACCOUNT_EMAIL"/> te gebruiken en op te slaan</translation>
 <translation id="8965037249707889821">Oud wachtwoord opgeven</translation>
-<translation id="3683930175091707015">Ontwikkel je extensies? Blijf op de hoogte van <ph name="BEGIN_LINK"/>wat er nieuw is<ph name="END_LINK"/> met de documentatie voor ontwikkelaars van Brave-extensies.</translation>
+<translation id="3683930175091707015">Ontwikkel je extensies? Blijf op de hoogte van <ph name="BEGIN_LINK"/>wat er nieuw is<ph name="END_LINK"/> met de documentatie voor ontwikkelaars van Crux-extensies.</translation>
 <translation id="8967427617812342790">Toevoegen aan leeslijst</translation>
 <translation id="8968527460726243404">ChromeOS System Image Writer</translation>
 <translation id="8968766641738584599">Pas opslaan</translation>
@@ -10473,7 +10473,7 @@ Dit kan informatie zijn over de geïnstalleerde software, bestanden, je browser,
 <translation id="9042827002460091668">Check de internetverbinding en probeer het opnieuw</translation>
 <translation id="9042893549633094279">Privacy en beveiliging</translation>
 <translation id="9043264199499366189">Abonneren op ChromeOS Flex-systeemgebeurtenissen</translation>
-<translation id="41663655423711542">Contact opnemen met Brave-supportteam voor gebruikers met een beperking</translation>
+<translation id="41663655423711542">Contact opnemen met Crux-supportteam voor gebruikers met een beperking</translation>
 <translation id="9044646465488564462">Kan geen verbinding maken met netwerk: <ph name="DETAILS"/></translation>
 <translation id="9045160989383249058">Je leeslijst is verplaatst naar het nieuwe zijvenster. Probeer het hier.</translation>
 <translation id="9048745018038487540">Alle lettertypen selecteren</translation>
@@ -10607,7 +10607,7 @@ Op <ph name="BEGIN_LINK2"/>policies.google.com<ph name="END_LINK2"/> vind je mee
 <translation id="9148058034647219655">Sluiten</translation>
 <translation id="9148126808321036104">Opnieuw inloggen</translation>
 <translation id="9148963623915467028">Deze site heeft toegang tot je locatie.</translation>
-<translation id="8612843065211540810">Brave vragen over deze pagina</translation>
+<translation id="8612843065211540810">Crux vragen over deze pagina</translation>
 <translation id="9149866541089851383">Bewerken...</translation>
 <translation id="9150045010208374699">Je camera gebruiken</translation>
 <translation id="9150079578948279438">Kan profiel niet verwijderen. Probeer het opnieuw of neem contact op met je provider voor technische support.</translation>
@@ -10626,7 +10626,7 @@ Op <ph name="BEGIN_LINK2"/>policies.google.com<ph name="END_LINK2"/> vind je mee
     <ph name="BEGIN_LIST"/>
       <ph name="LIST_ITEM"/>Check de netwerkkabels, modem en router
       <ph name="LIST_ITEM"/>Maak opnieuw verbinding met wifi
-      <ph name="LIST_ITEM"/>Voer een Brave-verbindingsdiagnose uit
+      <ph name="LIST_ITEM"/>Voer een Crux-verbindingsdiagnose uit
     <ph name="END_LIST"/></translation>
 <translation id="9161172953291434881">Vertrouw je deze site met je gegevens?</translation>
 <translation id="9165856803582999927">Scan deze QR-code met de camera op het apparaat waarop je een toegangssleutel voor <ph name="APP_NAME"/> wilt maken en opslaan</translation>
@@ -10652,13 +10652,13 @@ Op <ph name="BEGIN_LINK2"/>policies.google.com<ph name="END_LINK2"/> vind je mee
 <translation id="9179524979050048593">Gebruikersnaam voor inlogscherm</translation>
 <translation id="9180380851667544951">Site kan je scherm delen</translation>
 <translation id="9180847522826713506">Als je je wachtwoord wilt bekijken of er een notitie aan wilt toevoegen, klik je op het sleutelicoon</translation>
-<translation id="9183302530794969518">Brave Documenten</translation>
+<translation id="9183302530794969518">Crux Documenten</translation>
 <translation id="918352324374649435">{COUNT,plural, =1{App}other{# apps}}</translation>
 <translation id="9185698642371842814">Vragen in AI-modus</translation>
 <translation id="9186743636216815027">{NUM_APPS,plural,offset:2 =1{Je beheerder kan je scherm opnemen met <ph name="APP0_NAME"/>. Je krijgt geen melding als de opname begint.}=2{Je beheerder kan je scherm opnemen met <ph name="APP0_NAME"/> en <ph name="APP1_NAME"/>. Je krijgt geen melding als de opname begint.}=3{Je beheerder kan je scherm opnemen met <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> en 1 andere app. Je krijgt geen melding als de opname begint.}other{Je beheerder kan je scherm opnemen met <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> en # andere apps. Je krijgt geen melding als de opname begint.}}</translation>
 <translation id="9187967020623675250">Toetsen komen niet overeen. Druk op een willekeurige toets om te <ph name="RESPONSE"/>.</translation>
 <translation id="9192019773545828776">Krijg gesproken feedback zodat je je apparaat kunt gebruiken zonder naar het scherm te kijken. Braillefeedback is beschikbaar met een verbonden apparaat. Gebruik Ctrl + Alt + Z om ChromeVox aan en uit te zetten. Gebruik Zoeken + pijl-links of pijl-rechts om te navigeren. Gebruik Zoeken + spatiebalk om te selecteren (activeren).</translation>
-<translation id="6436745840109002184">Als je organisatie opslaan in je Brave-account beperkt, kun je geen tabbladgroepen delen of eraan deelnemen</translation>
+<translation id="6436745840109002184">Als je organisatie opslaan in je Crux-account beperkt, kun je geen tabbladgroepen delen of eraan deelnemen</translation>
 <translation id="9197456336762295195">Scan deze QR-code met de camera op het apparaat waarop je toegangssleutel voor google.com staat</translation>
 <translation id="919840898042157087">Statische beweging</translation>
 <translation id="9199503643457729322">Klik om de Privacygids te verlaten.</translation>
@@ -10693,7 +10693,7 @@ Op <ph name="BEGIN_LINK2"/>policies.google.com<ph name="END_LINK2"/> vind je mee
 <translation id="923306663772315007">Versturen naar je &amp;apparaat</translation>
 <translation id="923467487918828349">Alle bekijken</translation>
 <translation id="923900195646492191">{NUM_EXTENSIONS,plural, =1{Open Extensies om de extensie te beheren}other{Open Extensies om de extensies te beheren}}</translation>
-<translation id="924818813611903184">Talen beheren in de instellingen van Brave OS</translation>
+<translation id="924818813611903184">Talen beheren in de instellingen van Crux OS</translation>
 <translation id="925575170771547168">Hiermee verwijder je <ph name="TOTAL_USAGE"/> aan gegevens die zijn opgeslagen door sites</translation>
 <translation id="927864230077808465">Geïsoleerde web-apps kunnen geen smartcardlezers beheren</translation>
 <translation id="930268624053534560">Gedetailleerde tijdstempels</translation>
@@ -10738,9 +10738,9 @@ Op <ph name="BEGIN_LINK2"/>policies.google.com<ph name="END_LINK2"/> vind je mee
 <translation id="961856697154696964">Browsegegevens verwijderen</translation>
 <translation id="962802172452141067">Mappenstructuur voor bookmarks</translation>
 <translation id="963000966785016697">Afbeelding zoeken met <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
-<translation id="964286338916298286">Je IT-beheerder heeft Brave-extra's uitgezet voor je apparaat.</translation>
+<translation id="964286338916298286">Je IT-beheerder heeft Crux-extra's uitgezet voor je apparaat.</translation>
 <translation id="964790508619473209">Schermindeling</translation>
-<translation id="1959581454088301212">Brave vragen stellen over vorig tabblad: <ph name="TAB_TITLE"/></translation>
+<translation id="1959581454088301212">Crux vragen stellen over vorig tabblad: <ph name="TAB_TITLE"/></translation>
 <translation id="2319987523713598165">Een probleem met Crux Cast melden</translation>
 <translation id="966588271015727539">Een Bluetooth-brailleleesregel selecteren</translation>
 <translation id="96756691973639907">Meer acties voor <ph name="MODULE_NAME"/></translation>
@@ -10784,7 +10784,7 @@ Op <ph name="BEGIN_LINK2"/>policies.google.com<ph name="END_LINK2"/> vind je mee
 <translation id="995755448277384931">IBAN toevoegen</translation>
 <translation id="996250603853062861">Beveiligde verbinding tot stand brengen...</translation>
 <translation id="997143476478634194">Sites volgen deze instelling automatisch als je ze bezoekt. Sites sturen meestal meldingen om je op de hoogte te houden van actueel nieuws of nieuwe chatberichten.</translation>
-<translation id="3285581355655524751">Zet de <ph name="LINK1_BEGIN"/>Brave-synchronisatie<ph name="LINK1_END"/> aan om de wifi-synchronisatie te gebruiken. <ph name="LINK2_BEGIN"/>Meer informatie<ph name="LINK2_END"/></translation>
+<translation id="6403455764917686926">Zet de <ph name="LINK1_BEGIN"/>Crux-synchronisatie<ph name="LINK1_END"/> aan om de wifi-synchronisatie te gebruiken. <ph name="LINK2_BEGIN"/>Meer informatie<ph name="LINK2_END"/></translation>
 <translation id="998347228911661591">Je tabbladgroepen synchroniseren</translation>
 <translation id="998747458861718449">I&amp;nspecteren</translation>
 <translation id="998852291477823323">De actie is niet toegestaan door het ingestelde beleid.</translation>
@@ -10886,8 +10886,8 @@ Op <ph name="BEGIN_LINK2"/>policies.google.com<ph name="END_LINK2"/> vind je mee
 <translation id="3873121930618553927">Gebruik je AI-codeeragents om extensies te bouwen? Installeer de <ph name="BEGIN_LINK"/><ph name="CHROME_EXTENSIONS"/> en <ph name="WEB_STORE_SKILL"/><ph name="END_LINK"/> om je codeeragent de nieuwste API-updates en best practices bij te brengen.</translation>
 <translation id="7301533237762923855">Uit • Deze extensie schendt het beleid van de Web Store.</translation>
 <translation id="9133877508558459162">Aan • Deze extensie schendt het beleid van de Web Store.</translation>
-<translation id="7970407206985139925">{NUM_EXTENSIONS,plural, =1{Verwijder de extensie of vervang deze door een vergelijkbare extensie uit de <ph name="BEGIN_LINK"/>Brave Web Store<ph name="END_LINK"/>.}other{Verwijder de extensies of vervang ze door vergelijkbare extensies uit de <ph name="BEGIN_LINK"/>Brave Web Store<ph name="END_LINK"/>}}</translation>
-<translation id="3760153688434998813">Verwijder de extensie of vervang deze door een vergelijkbare extensie uit de <ph name="BEGIN_LINK"/>Brave Web Store<ph name="END_LINK"/></translation>
+<translation id="7970407206985139925">{NUM_EXTENSIONS,plural, =1{Verwijder de extensie of vervang deze door een vergelijkbare extensie uit de <ph name="BEGIN_LINK"/>Crux Web Store<ph name="END_LINK"/>.}other{Verwijder de extensies of vervang ze door vergelijkbare extensies uit de <ph name="BEGIN_LINK"/>Crux Web Store<ph name="END_LINK"/>}}</translation>
+<translation id="3760153688434998813">Verwijder de extensie of vervang deze door een vergelijkbare extensie uit de <ph name="BEGIN_LINK"/>Crux Web Store<ph name="END_LINK"/></translation>
 <translation id="659039914757960684">Stel delen met mensen in de buurt in om bestanden uit te wisselen met profielen die bij je in de buurt zijn.</translation>
 <translation id="1117409600372678978">Stel <ph name="FEATURE_NAME"/> in om bestanden met profielen van personen in uw omgeving te ontvangen en verzenden</translation>
 <translation id="3080637320062973622">Maak jezelf zichtbaar om bestanden uit te wisselen met profielen in de buurt</translation>

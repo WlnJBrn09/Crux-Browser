@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Add a delete quick action to the download bubble row.
 
-      Brave lets users delete the downloaded file straight from the row, so
+      Crux lets users delete the downloaded file straight from the row, so
       DELETE_LOCAL_FILE is registered as a quick action alongside the upstream
       ones, right after OPEN_WHEN_COMPLETE.
     add_after_line:

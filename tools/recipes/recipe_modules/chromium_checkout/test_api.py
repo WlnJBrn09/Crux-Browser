@@ -66,7 +66,7 @@ class ChromiumCheckoutTestApi(RecipeTestApi):
     def win_toolchain_published(
         self, toolchain_hash: str, published_hash: str
     ) -> TestData:
-        """Simulate Brave having already republished a toolchain for the
+        """Simulate Crux having already republished a toolchain for the
         upstream *toolchain_hash*, resolving to *published_hash*.
         """
         return self.step_data(

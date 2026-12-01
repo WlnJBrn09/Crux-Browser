@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-import { injectStyle } from '//resources/brave/lit_overriding.js'
-import { html } from 'chrome://resources/brave/polymer_overriding.js'
+import { injectStyle } from '//resources/crux/lit_overriding.js'
+import { html } from 'chrome://resources/crux/polymer_overriding.js'
 import { css } from '//resources/lit/v3_0/lit.rollup.js'
 import type { PropertyValues } from '//resources/lit/v3_0/lit.rollup.js'
 
@@ -40,13 +40,13 @@ proto.firstUpdated = function (
   const siteList = this.shadowRoot.getElementById('allow3pcExceptionsList')
   if (!siteList) {
     throw new Error(
-      '[Brave Settings Overrides] Could not find allow3pcExceptionsList'
+      '[Crux Settings Overrides] Could not find allow3pcExceptionsList'
     )
   }
   const listHeader = siteList.shadowRoot!.getElementById('listHeader')
   if (!listHeader) {
     throw new Error(
-      '[Brave Settings Overrides] Could not find listHeader'
+      '[Crux Settings Overrides] Could not find listHeader'
     )
   }
   const wrapper = document.createElement('div')

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/web_discovery/browser/reporter.h"
+#include "crux/components/web_discovery/browser/reporter.h"
 
 #include <algorithm>
 #include <array>
@@ -17,9 +17,9 @@
 #include "base/strings/string_number_conversions.h"
 #include "base/task/thread_pool.h"
 #include "base/threading/thread_restrictions.h"
-#include "brave/components/web_discovery/browser/pref_names.h"
-#include "brave/components/web_discovery/browser/signature_basename.h"
-#include "brave/components/web_discovery/browser/util.h"
+#include "crux/components/web_discovery/browser/pref_names.h"
+#include "crux/components/web_discovery/browser/signature_basename.h"
+#include "crux/components/web_discovery/browser/util.h"
 #include "crypto/hash.h"
 #include "net/http/http_status_code.h"
 #include "services/network/public/cpp/header_util.h"
@@ -36,20 +36,20 @@ namespace {
 constexpr net::NetworkTrafficAnnotationTag kSubmitNetworkTrafficAnnotation =
     net::DefineNetworkTrafficAnnotation("wdp_submit", R"(
     semantics {
-      sender: "Brave Web Discovery Submission"
+      sender: "Crux Web Discovery Submission"
       description:
         "Sends search engine results & page interaction metrics
         that are deemed private by risk assessment heuristics."
       trigger:
         "Requests are automatically sent every minute "
-        "while Brave is running, and as content is collected."
+        "while Crux is running, and as content is collected."
       data: "Search engine results & page interaction metrics"
       destination: WEBSITE
     }
     policy {
       cookies_allowed: NO
       setting:
-        "Users can opt-in or out via brave://settings/search"
+        "Users can opt-in or out via crux://settings/search"
     })");
 
 constexpr base::TimeDelta kRequestMaxAge = base::Hours(36);
@@ -63,13 +63,13 @@ constexpr char kTypeField[] = "type";
 constexpr char kWdpType[] = "wdp";
 constexpr char kChannelField[] = "channel";
 
-constexpr char kBraveChannel[] =
+constexpr char kCruxChannel[] =
 #if BUILDFLAG(IS_ANDROID)
-    "brave-native-android";
+    "crux-native-android";
 #elif BUILDFLAG(IS_IOS)
-    "brave-native-ios";
+    "crux-native-ios";
 #else
-    "brave-native-desktop";
+    "crux-native-desktop";
 #endif
 
 constexpr char kReporterVersionField[] = "ver";
@@ -100,7 +100,7 @@ base::Value GenerateFinalPayload(const base::DictValue& pre_payload) {
   result.Set(kTimestampField, FormatServerDate(base::Time::Now()));
   result.Set(kAntiDuplicatesField,
              base::RandIntInclusive(0, kMaxAntiDuplicatesNonce));
-  result.Set(kChannelField, kBraveChannel);
+  result.Set(kChannelField, kCruxChannel);
 
   return base::Value(std::move(result));
 }

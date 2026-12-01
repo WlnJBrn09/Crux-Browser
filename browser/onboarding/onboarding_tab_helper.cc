@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/onboarding/onboarding_tab_helper.h"
+#include "crux/browser/onboarding/onboarding_tab_helper.h"
 
 #include <memory>
 #include <string>
@@ -15,13 +15,13 @@
 #include "base/no_destructor.h"
 #include "base/strings/string_util.h"
 #include "base/task/thread_pool.h"
-#include "brave/browser/brave_shields/brave_shields_tab_helper.h"
-#include "brave/browser/onboarding/pref_names.h"
-#include "brave/browser/ui/views/brave_help_bubble/shields_help_bubble_controller.h"
+#include "crux/browser/crux_shields/crux_shields_tab_helper.h"
+#include "crux/browser/onboarding/pref_names.h"
+#include "crux/browser/ui/views/crux_help_bubble/shields_help_bubble_controller.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/first_run/first_run.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/permissions/permission_request_manager.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/pref_service.h"
@@ -170,22 +170,22 @@ void OnboardingTabHelper::MaybeHighlightShields() {
     return;
   }
 
-  PerformBraveShieldsChecksAndShowHelpBubble();
+  PerformCruxShieldsChecksAndShowHelpBubble();
 }
 
-void OnboardingTabHelper::PerformBraveShieldsChecksAndShowHelpBubble() {
+void OnboardingTabHelper::PerformCruxShieldsChecksAndShowHelpBubble() {
   auto* shields_data_controller =
-      brave_shields::BraveShieldsTabHelper::From(&tab());
+      crux_shields::CruxShieldsTabHelper::From(&tab());
   CHECK(shields_data_controller);
 
-  if (shields_data_controller->IsBraveShieldsEnabled() &&
+  if (shields_data_controller->IsCruxShieldsEnabled() &&
       shields_data_controller->GetTotalBlockedCount() > 0 &&
-      CanHighlightBraveShields()) {
-    ShowBraveHelpBubbleView();
+      CanHighlightCruxShields()) {
+    ShowCruxHelpBubbleView();
   }
 }
 
-bool OnboardingTabHelper::CanHighlightBraveShields() {
+bool OnboardingTabHelper::CanHighlightCruxShields() {
   base::Time last_shields_icon_highlight_time =
       g_browser_process->local_state()->GetTime(
           onboarding::prefs::kLastShieldsIconHighlightTime);
@@ -206,7 +206,7 @@ bool OnboardingTabHelper::CanHighlightBraveShields() {
   return !IsSevenDaysPassedSinceFirstRun();
 }
 
-void OnboardingTabHelper::ShowBraveHelpBubbleView() {
+void OnboardingTabHelper::ShowCruxHelpBubbleView() {
   BrowserWindowInterface* browser = tab().GetBrowserWindowInterface();
   // WebUI browser windows have no Shields icon to point to.
   auto* controller =
@@ -223,7 +223,7 @@ void OnboardingTabHelper::ShowBraveHelpBubbleView() {
 
 std::string OnboardingTabHelper::GetTextForOnboardingShieldsBubble() {
   auto* shields_data_controller =
-      brave_shields::BraveShieldsTabHelper::From(&tab());
+      crux_shields::CruxShieldsTabHelper::From(&tab());
 
   if (!shields_data_controller) {
     return std::string();
@@ -231,7 +231,7 @@ std::string OnboardingTabHelper::GetTextForOnboardingShieldsBubble() {
 
   std::vector<std::string> replacements;
   std::string label_text = l10n_util::GetPluralStringFUTF8(
-      IDS_BRAVE_SHIELDS_ONBOARDING_LABEL_WITHOUT_COMPANIES,
+      IDS_CRUX_SHIELDS_ONBOARDING_LABEL_WITHOUT_COMPANIES,
       shields_data_controller->GetTotalBlockedCount());
   replacements.push_back(
       std::string(shields_data_controller->GetCurrentSiteURL().host()));

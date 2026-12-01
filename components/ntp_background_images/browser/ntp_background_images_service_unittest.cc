@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ntp_background_images/browser/ntp_background_images_service.h"
+#include "crux/components/ntp_background_images/browser/ntp_background_images_service.h"
 
 #include <memory>
 #include <optional>
@@ -24,13 +24,13 @@
 #include "base/test/task_environment.h"
 #include "base/test/test_future.h"
 #include "base/test/values_test_util.h"
-#include "brave/components/brave_ads/buildflags/buildflags.h"
-#include "brave/components/brave_component_updater/browser/mock_on_demand_updater.h"
-#include "brave/components/ntp_background_images/browser/ntp_background_images_data.h"
-#include "brave/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/ntp_sponsored_content_data.h"
-#include "brave/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/static/sponsored_images_component_data.h"
-#include "brave/components/ntp_background_images/browser/sponsored_content/site/ntp_sponsored_sites_data.h"
-#include "brave/components/ntp_background_images/browser/url_constants.h"
+#include "crux/components/crux_ads/buildflags/buildflags.h"
+#include "crux/components/crux_component_updater/browser/mock_on_demand_updater.h"
+#include "crux/components/ntp_background_images/browser/ntp_background_images_data.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/ntp_sponsored_content_data.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/static/sponsored_images_component_data.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/site/ntp_sponsored_sites_data.h"
+#include "crux/components/ntp_background_images/browser/url_constants.h"
 #include "build/build_config.h"
 #include "components/component_updater/mock_component_updater_service.h"
 #include "components/crx_file/id_util.h"
@@ -209,7 +209,7 @@ constexpr char kTestSponsoredImagesWithMissingImageUrl[] = R"(
       ]
     })";
 
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
+#if BUILDFLAG(ENABLE_CRUX_ADS)
 constexpr char kSponsoredImageContentWithNonHttpsSchemeTargetUrl[] = R"(
     {
       "schemaVersion": 2,
@@ -246,7 +246,7 @@ constexpr char kSponsoredImageContentWithNonHttpsSchemeTargetUrl[] = R"(
         }
       ]
     })";
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
 
 constexpr char
     kSponsoredImageContentWithWallpaperRelativeUrlReferencingParent[] = R"(
@@ -534,7 +534,7 @@ class NTPBackgroundImagesServiceTest : public testing::Test {
     NTPBackgroundImagesService::RegisterLocalStatePrefsForMigration(
         pref_registry);
     install_dir_ = base::PathService::CheckedGet(base::DIR_SRC_TEST_DATA_ROOT)
-                       .AppendASCII("brave")
+                       .AppendASCII("crux")
                        .AppendASCII("test")
                        .AppendASCII("data")
                        .AppendASCII("components")
@@ -611,7 +611,7 @@ class NTPBackgroundImagesServiceTest : public testing::Test {
   std::unique_ptr<NTPBackgroundImagesServiceForTesting> service_;
   ObserverMock observer_;
   base::ScopedTempDir installed_dir_;
-  brave_component_updater::MockOnDemandUpdater on_demand_updater_;
+  crux_component_updater::MockOnDemandUpdater on_demand_updater_;
 };
 
 TEST_F(NTPBackgroundImagesServiceTest, BasicTest) {
@@ -820,7 +820,7 @@ TEST_F(NTPBackgroundImagesServiceTest, MultipleCampaignsTest) {
             campaign_1.creatives[0].file_path.BaseName());
 }
 
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
+#if BUILDFLAG(ENABLE_CRUX_ADS)
 TEST_F(NTPBackgroundImagesServiceTest,
        DoNotGetSponsoredImageContentForNonHttpsSchemeTargetUrl) {
   Init();
@@ -840,7 +840,7 @@ TEST_F(NTPBackgroundImagesServiceTest,
   EXPECT_THAT(service_->sponsored_content_data_->campaigns,
               ::testing::IsEmpty());
 }
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
 
 TEST_F(NTPBackgroundImagesServiceTest,
        DoNotGetSponsoredImageContentIfWallpaperUrlReferencesParent) {

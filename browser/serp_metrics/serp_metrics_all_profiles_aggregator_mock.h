@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_SERP_METRICS_SERP_METRICS_ALL_PROFILES_AGGREGATOR_MOCK_H_
-#define BRAVE_BROWSER_SERP_METRICS_SERP_METRICS_ALL_PROFILES_AGGREGATOR_MOCK_H_
+#ifndef CRUX_BROWSER_SERP_METRICS_SERP_METRICS_ALL_PROFILES_AGGREGATOR_MOCK_H_
+#define CRUX_BROWSER_SERP_METRICS_SERP_METRICS_ALL_PROFILES_AGGREGATOR_MOCK_H_
 
 #include <cstddef>
 #include <optional>
 
 #include "base/time/time.h"
-#include "brave/browser/serp_metrics/serp_metrics_all_profiles_aggregator.h"
-#include "brave/components/serp_metrics/serp_metric_type.h"
+#include "crux/browser/serp_metrics/serp_metrics_all_profiles_aggregator.h"
+#include "crux/components/serp_metrics/serp_metric_type.h"
 #include "testing/gmock/include/gmock/gmock.h"
 
 class PrefService;
@@ -46,4 +46,4 @@ class SerpMetricsAllProfilesAggregatorMock
 
 }  // namespace serp_metrics
 
-#endif  // BRAVE_BROWSER_SERP_METRICS_SERP_METRICS_ALL_PROFILES_AGGREGATOR_MOCK_H_
+#endif  // CRUX_BROWSER_SERP_METRICS_SERP_METRICS_ALL_PROFILES_AGGREGATOR_MOCK_H_

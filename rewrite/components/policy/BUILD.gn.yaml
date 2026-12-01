@@ -4,9 +4,9 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Feed the Brave policy definitions to the policy templates.
+  - description: Feed the Crux policy definitions to the policy templates.
     add_literal_to_list:
       target: generate_policy_templates
       list_name: inputs
-      literal: brave_generate_policy_templates_inputs
-      import: //brave/components/policy/resources/templates/policy_definitions/brave_policies.gni
+      literal: crux_generate_policy_templates_inputs
+      import: //crux/components/policy/resources/templates/policy_definitions/crux_policies.gni

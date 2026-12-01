@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/common/resource_bundle_helper.h"
+#include "crux/common/resource_bundle_helper.h"
 
 #include <string>
 
@@ -40,11 +40,11 @@ namespace {
 #if !BUILDFLAG(IS_ANDROID)
 base::FilePath GetResourcesPakFilePath() {
 #if BUILDFLAG(IS_MAC)
-  return base::apple::PathForFrameworkBundleResource("brave_resources.pak");
+  return base::apple::PathForFrameworkBundleResource("crux_resources.pak");
 #else
   base::FilePath pak_path;
   base::PathService::Get(base::DIR_ASSETS, &pak_path);
-  pak_path = pak_path.AppendASCII("brave_resources.pak");
+  pak_path = pak_path.AppendASCII("crux_resources.pak");
   return pak_path;
 #endif  // OS_MAC
 }
@@ -56,8 +56,8 @@ base::FilePath GetScaledResourcesPakFilePath(
   DCHECK(scale_factor == ui::k100Percent || scale_factor == ui::k200Percent);
 
   const char* pak_file = (scale_factor == ui::k100Percent)
-                             ? "brave_100_percent.pak"
-                             : "brave_200_percent.pak";
+                             ? "crux_100_percent.pak"
+                             : "crux_200_percent.pak";
 #if BUILDFLAG(IS_MAC)
   return base::apple::PathForFrameworkBundleResource(pak_file);
 #else
@@ -71,33 +71,33 @@ base::FilePath GetScaledResourcesPakFilePath(
 
 }  // namespace
 
-namespace brave {
+namespace crux {
 
 void InitializeResourceBundle() {
 #if BUILDFLAG(IS_ANDROID)
   if (base::android::IsJavaAvailable()) {
-    // Browser/zygote process: open brave_resources.pak from the APK via JNI.
+    // Browser/zygote process: open crux_resources.pak from the APK via JNI.
     // The resulting fd/region are cached and shared with child processes (see
-    // BraveContentBrowserClient::GetAdditionalMappedFilesForChildProcess).
-    ui::BraveLoadMainAndroidPackFile("assets/brave_resources.pak",
+    // CruxContentBrowserClient::GetAdditionalMappedFilesForChildProcess).
+    ui::CruxLoadMainAndroidPackFile("assets/crux_resources.pak",
                                      base::FilePath());
   } else {
     // Native-only (javaless) renderers have no JVM and cannot open the APK
-    // asset, so they load brave_resources.pak from the file descriptor passed
+    // asset, so they load crux_resources.pak from the file descriptor passed
     // in by the browser at process creation. Mirrors how Chrome delivers
     // resources.pak to child processes. Native-only renderers became
     // unconditional upstream in
     // https://chromium.googlesource.com/chromium/src/+/56513bb3d2d5f87d08be352b76442d6b424e86e5
     auto* global_descriptors = base::GlobalDescriptors::GetInstance();
-    int pak_fd = global_descriptors->MaybeGet(kBraveResourcesPakDescriptor);
+    int pak_fd = global_descriptors->MaybeGet(kCruxResourcesPakDescriptor);
     if (pak_fd != -1) {
       base::MemoryMappedFile::Region pak_region =
-          global_descriptors->GetRegion(kBraveResourcesPakDescriptor);
+          global_descriptors->GetRegion(kCruxResourcesPakDescriptor);
       ui::ResourceBundle::GetSharedInstance().AddDataPackFromFileRegion(
           base::File(pak_fd), pak_region, ui::kScaleFactorNone);
     }
   }
-  // brave_100_percent.pak is excluded now from the Android build because
+  // crux_100_percent.pak is excluded now from the Android build because
   // its resources are not used
 #else
   auto& rb = ui::ResourceBundle::GetSharedInstance();
@@ -134,4 +134,4 @@ bool SubprocessNeedsResourceBundle() {
 #endif  // BUILDFLAG(IS_IOS)
 }
 
-}  // namespace brave
+}  // namespace crux

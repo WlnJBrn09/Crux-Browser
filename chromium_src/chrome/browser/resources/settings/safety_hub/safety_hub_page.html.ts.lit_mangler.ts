@@ -5,7 +5,7 @@
 
 import { mangle } from 'lit_mangler'
 
-// Use Brave's icon for the "no recommendations" state. Its color is set by
+// Use Crux's icon for the "no recommendations" state. Its color is set by
 // browser/resources/settings/br/safety_hub_page.ts.
 mangle(
   (root) => {

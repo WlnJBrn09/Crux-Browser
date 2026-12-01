@@ -14,7 +14,7 @@ import shutil
 
 # Using absolute path so tests don't try to resolve `vpython3` via a repo CWD
 # resolution.
-_BRAVE_ROOT: Path = Path(__file__).resolve().parents[2]
+_CRUX_ROOT: Path = Path(__file__).resolve().parents[2]
 
 
 def _compute_vpython3_path() -> Path:
@@ -29,12 +29,12 @@ def _compute_vpython3_path() -> Path:
          like `vpython3.bat` via `$PATH`.
       3. Neither — the vendored `vendor/depot_tools/vpython3`
          (`vpython3.bat` on Windows), already absolute since it's derived
-         from `_BRAVE_ROOT`.
+         from `_CRUX_ROOT`.
     """
     found = shutil.which('vpython3')
     if found is None:
         name = 'vpython3.bat' if platform.system() == 'Windows' else 'vpython3'
-        return _BRAVE_ROOT / 'vendor' / 'depot_tools' / name
+        return _CRUX_ROOT / 'vendor' / 'depot_tools' / name
     if platform.system() == 'Windows':
         return Path(found)
     return Path('vpython3')

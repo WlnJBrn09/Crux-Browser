@@ -7,7 +7,7 @@ import 'chrome://resources/cr_elements/cr_icon/cr_icon.js'
 import 'chrome://resources/cr_elements/cr_menu_selector/cr_menu_selector.js'
 import 'chrome://resources/cr_elements/cr_ripple/cr_ripple.js'
 
-import {injectStyle} from '//resources/brave/lit_overriding.js'
+import {injectStyle} from '//resources/crux/lit_overriding.js'
 import {css} from '//resources/lit/v3_0/lit.rollup.js'
 
 import {PasswordManagerSideBarElement} from './side_bar-chromium.js'

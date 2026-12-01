@@ -5,10 +5,10 @@
 
 substitutions:
   - description: |-
-      Add BraveTabStripModelDelegate as a friend
+      Add CruxTabStripModelDelegate as a friend
 
       Needed to access the private browser_ member used by
-      BraveTabStripModelDelegate::CanMoveTabsToWindow.
+      CruxTabStripModelDelegate::CanMoveTabsToWindow.
     add_friend:
       class_name: BrowserTabStripModelDelegate
-      friend_type: class BraveTabStripModelDelegate
+      friend_type: class CruxTabStripModelDelegate

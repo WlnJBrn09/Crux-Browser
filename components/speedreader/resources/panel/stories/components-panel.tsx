@@ -8,7 +8,7 @@ import { withKnobs } from '@storybook/addon-knobs'
 
 import './locale'
 import Toolbar from '../components/toolbar'
-import ThemeProvider from '$web-common/BraveCoreThemeProvider'
+import ThemeProvider from '$web-common/CruxCoreThemeProvider'
 
 export default {
   title: 'Speedreader/Toolbar',

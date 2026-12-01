@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_P3A_CONSTELLATION_HELPER_H_
-#define BRAVE_COMPONENTS_P3A_CONSTELLATION_HELPER_H_
+#ifndef CRUX_COMPONENTS_P3A_CONSTELLATION_HELPER_H_
+#define CRUX_COMPONENTS_P3A_CONSTELLATION_HELPER_H_
 
 #include <memory>
 #include <string>
 
 #include "base/functional/callback.h"
-#include "brave/components/p3a/constellation/rs/cxx/src/lib.rs.h"
-#include "brave/components/p3a/metric_log_type.h"
-#include "brave/components/p3a/star_randomness_meta.h"
-#include "brave/components/p3a/star_randomness_points.h"
+#include "crux/components/p3a/constellation/rs/cxx/src/lib.rs.h"
+#include "crux/components/p3a/metric_log_type.h"
+#include "crux/components/p3a/star_randomness_meta.h"
+#include "crux/components/p3a/star_randomness_points.h"
 
 class PrefService;
 class PrefRegistrySimple;
@@ -105,4 +105,4 @@ class ConstellationHelper {
 
 }  // namespace p3a
 
-#endif  // BRAVE_COMPONENTS_P3A_CONSTELLATION_HELPER_H_
+#endif  // CRUX_COMPONENTS_P3A_CONSTELLATION_HELPER_H_

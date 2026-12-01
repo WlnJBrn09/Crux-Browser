@@ -5,8 +5,8 @@
 
 #include "base/check.h"
 #include "base/check_op.h"
-#include "brave/browser/ui/brave_view_ids.h"
-#include "brave/browser/ui/views/bookmarks/bookmark_bar_instructions_view.h"
+#include "crux/browser/ui/crux_view_ids.h"
+#include "crux/browser/ui/views/bookmarks/bookmark_bar_instructions_view.h"
 #include "components/bookmarks/browser/bookmark_model.h"
 #include "ui/views/controls/highlight_path_generator.h"
 
@@ -16,7 +16,7 @@ constexpr int kBookmarkBarInstructionsPadding = 6;
 BookmarkBarInstructionsView* GetInstructionView(
     views::View* bookmark_bar_view) {
   for (views::View* child : bookmark_bar_view->children()) {
-    if (child->GetID() == BRAVE_VIEW_ID_BOOKMARK_IMPORT_INSTRUCTION_VIEW)
+    if (child->GetID() == CRUX_VIEW_ID_BOOKMARK_IMPORT_INSTRUCTION_VIEW)
       return static_cast<BookmarkBarInstructionsView*>(child);
   }
   return nullptr;

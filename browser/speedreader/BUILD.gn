@@ -3,9 +3,9 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/ai_chat/core/common/buildflags/buildflags.gni")
-import("//brave/components/brave_wallet/common/buildflags/buildflags.gni")
-import("//brave/components/speedreader/common/buildflags/buildflags.gni")
+import("//crux/components/ai_chat/core/common/buildflags/buildflags.gni")
+import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
+import("//crux/components/speedreader/common/buildflags/buildflags.gni")
 import("//build/config/ui.gni")
 
 assert(enable_speedreader)
@@ -20,7 +20,7 @@ source_set("speedreader") {
 
   deps = [
     "//base",
-    "//brave/browser:browser_process",
+    "//crux/browser:browser_process",
     "//chrome/browser:browser_process",
     "//chrome/browser/content_settings:content_settings_factory",
     "//chrome/browser/profiles",
@@ -31,9 +31,9 @@ source_set("speedreader") {
   ]
 
   public_deps = [
-    "//brave/components/speedreader",
-    "//brave/components/speedreader/common",
-    "//brave/components/speedreader/common:mojom",
+    "//crux/components/speedreader",
+    "//crux/components/speedreader/common",
+    "//crux/components/speedreader/common:mojom",
   ]
 }
 
@@ -47,15 +47,15 @@ if (!is_android) {
 
     deps = [
       ":speedreader",
-      "//brave/app:generate_command_metadata",
-      "//brave/browser:brave_browser_features",
-      "//brave/browser/speedreader",
-      "//brave/browser/ui",
-      "//brave/browser/ui/speedreader",
-      "//brave/browser/ui/views/frame/split_view",
-      "//brave/browser/ui/views/speedreader",
-      "//brave/components/ai_chat/core/common/buildflags",
-      "//brave/components/brave_wallet/common/buildflags",
+      "//crux/app:generate_command_metadata",
+      "//crux/browser:crux_browser_features",
+      "//crux/browser/speedreader",
+      "//crux/browser/ui",
+      "//crux/browser/ui/speedreader",
+      "//crux/browser/ui/views/frame/split_view",
+      "//crux/browser/ui/views/speedreader",
+      "//crux/components/ai_chat/core/common/buildflags",
+      "//crux/components/crux_wallet/common/buildflags",
       "//chrome/browser",
       "//chrome/browser/ui:browser_command_controller",
       "//chrome/browser/ui:browser_commands",
@@ -77,11 +77,11 @@ if (!is_android) {
     ]
 
     if (enable_ai_chat) {
-      deps += [ "//brave/components/ai_chat/core/common" ]
+      deps += [ "//crux/components/ai_chat/core/common" ]
     }
 
-    if (enable_brave_wallet) {
-      deps += [ "//brave/components/brave_wallet/browser:utils" ]
+    if (enable_crux_wallet) {
+      deps += [ "//crux/components/crux_wallet/browser:utils" ]
     }
   }
 }

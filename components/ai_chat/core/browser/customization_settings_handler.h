@@ -3,14 +3,14 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_CUSTOMIZATION_SETTINGS_HANDLER_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_CUSTOMIZATION_SETTINGS_HANDLER_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_CUSTOMIZATION_SETTINGS_HANDLER_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_CUSTOMIZATION_SETTINGS_HANDLER_H_
 
 #include <string>
 
 #include "base/memory/raw_ptr.h"
 #include "base/memory/weak_ptr.h"
-#include "brave/components/ai_chat/core/common/mojom/customization_settings.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/customization_settings.mojom.h"
 #include "components/prefs/pref_change_registrar.h"
 #include "mojo/public/cpp/bindings/remote.h"
 
@@ -67,4 +67,4 @@ class CustomizationSettingsHandler
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_CUSTOMIZATION_SETTINGS_HANDLER_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_CUSTOMIZATION_SETTINGS_HANDLER_H_

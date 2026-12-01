@@ -1,5 +1,5 @@
 include_rules = [
-  "+brave/components/oblivious_http",
-  "+brave/net",
+  "+crux/components/oblivious_http",
+  "+crux/net",
   "+components/content_settings/core/common",
 ]

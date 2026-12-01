@@ -5,6 +5,6 @@
 
 #include "third_party/blink/renderer/core/page/chrome_client.h"
 
-#define GetScreenInfos BraveGetScreenInfos
+#define GetScreenInfos CruxGetScreenInfos
 #include <third_party/blink/renderer/core/frame/screen.cc>
 #undef GetScreenInfos

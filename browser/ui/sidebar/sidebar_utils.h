@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_SIDEBAR_SIDEBAR_UTILS_H_
-#define BRAVE_BROWSER_UI_SIDEBAR_SIDEBAR_UTILS_H_
+#ifndef CRUX_BROWSER_UI_SIDEBAR_SIDEBAR_UTILS_H_
+#define CRUX_BROWSER_UI_SIDEBAR_SIDEBAR_UTILS_H_
 
 #include <optional>
 
-#include "brave/components/sidebar/browser/sidebar_item.h"
-#include "brave/components/sidebar/browser/sidebar_service.h"
+#include "crux/components/sidebar/browser/sidebar_item.h"
+#include "crux/components/sidebar/browser/sidebar_service.h"
 #include "components/version_info/channel.h"
 #include "ui/views/bubble/bubble_border.h"
 
@@ -108,4 +108,4 @@ bool IsWebPanelOnlyTab(BrowserWindowInterface* browser);
 
 }  // namespace sidebar
 
-#endif  // BRAVE_BROWSER_UI_SIDEBAR_SIDEBAR_UTILS_H_
+#endif  // CRUX_BROWSER_UI_SIDEBAR_SIDEBAR_UTILS_H_

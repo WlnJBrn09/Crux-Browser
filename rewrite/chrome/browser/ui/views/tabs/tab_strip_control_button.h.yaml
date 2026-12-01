@@ -5,9 +5,9 @@
 
 substitutions:
   - description: |
-      Rename the class so the Brave subclass can reuse the name.
+      Rename the class so the Crux subclass can reuse the name.
 
-      The Brave TabStripControlButton subclass is declared in the chromium_src
+      The Crux TabStripControlButton subclass is declared in the chromium_src
       override of this header.
     rename_class:
       class_name: TabStripControlButton

@@ -4,7 +4,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 # This file contains defaults for gn values in Chromium which are always
-# overridden in Brave builds. This file in particular is only included in
+# overridden in Crux builds. This file in particular is only included in
 # builds for non-mobile builds (mac, linux, win)
 
 safe_browsing_mode = 1

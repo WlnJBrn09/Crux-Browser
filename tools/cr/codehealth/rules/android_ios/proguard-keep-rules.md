@@ -11,7 +11,7 @@ severity: obsolete
 nothing, and R8 doesn't complain.
 
 **How to check.** For each candidate commit that removes or re-signs a member,
-grep Brave's `.flags` files for its class, and resolve the rule's members at the
+grep Crux's `.flags` files for its class, and resolve the rule's members at the
 new tag.
 
 ## Examples

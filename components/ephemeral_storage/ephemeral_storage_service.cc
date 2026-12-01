@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ephemeral_storage/ephemeral_storage_service.h"
+#include "crux/components/ephemeral_storage/ephemeral_storage_service.h"
 
 #include <memory>
 #include <optional>
@@ -17,9 +17,9 @@
 #include "base/task/sequenced_task_runner.h"
 #include "base/time/time.h"
 #include "base/timer/timer.h"
-#include "brave/components/brave_shields/core/common/features.h"
-#include "brave/components/ephemeral_storage/ephemeral_storage_pref_names.h"
-#include "brave/components/ephemeral_storage/url_storage_checker.h"
+#include "crux/components/crux_shields/core/common/features.h"
+#include "crux/components/ephemeral_storage/ephemeral_storage_pref_names.h"
+#include "crux/components/ephemeral_storage/url_storage_checker.h"
 #include "components/content_settings/core/browser/host_content_settings_map.h"
 #include "components/prefs/scoped_user_pref_update.h"
 #include "components/user_prefs/user_prefs.h"
@@ -94,7 +94,7 @@ EphemeralStorageService::EphemeralStorageService(
   DCHECK(prefs_);
 
   tld_ephemeral_area_keep_alive_ = base::Seconds(
-      net::features::kBraveEphemeralStorageKeepAliveTimeInSeconds.Get());
+      net::features::kCruxEphemeralStorageKeepAliveTimeInSeconds.Get());
 
   RegisterFirstWindowOpenedCallback(base::BindOnce(
       &EphemeralStorageService::ScheduleFirstPartyStorageAreasCleanupOnStartup,
@@ -239,7 +239,7 @@ void EphemeralStorageService::TLDEphemeralLifetimeDestroyed(
       (cleanup_mode == StorageCleanupMode::kImmediateShred ||
        (auto_shred_mode.has_value() &&
         auto_shred_mode.value() !=
-            brave_shields::mojom::AutoShredMode::NEVER)) &&
+            crux_shields::mojom::AutoShredMode::NEVER)) &&
       delegate_->IsShredBrowsingHistoryEnabled();
 
   const TLDEphemeralAreaKey key(ephemeral_domain, storage_partition_config);
@@ -255,7 +255,7 @@ void EphemeralStorageService::TLDEphemeralLifetimeDestroyed(
   if (cleanup_mode == StorageCleanupMode::kOnExitShred &&
       cleanup_first_party_storage_area && auto_shred_mode.has_value() &&
       auto_shred_mode.value() ==
-          brave_shields::mojom::AutoShredMode::APP_EXIT) {
+          crux_shields::mojom::AutoShredMode::APP_EXIT) {
     // In case of APP_EXIT mode we need to force commit the prefs right away to
     // make sure that they are saved before application exit.
     prefs_->CommitPendingWrite();
@@ -264,7 +264,7 @@ void EphemeralStorageService::TLDEphemeralLifetimeDestroyed(
 
   if (cleanup_mode != StorageCleanupMode::kDefault ||
       base::FeatureList::IsEnabled(
-          net::features::kBraveEphemeralStorageKeepAlive)) {
+          net::features::kCruxEphemeralStorageKeepAlive)) {
     auto cleanup_timer = std::make_unique<base::OneShotTimer>();
     cleanup_timer->Start(
         FROM_HERE,
@@ -323,7 +323,7 @@ void EphemeralStorageService::CleanupTLDFirstPartyStorage(
   }
 
   if (!base::FeatureList::IsEnabled(
-          brave_shields::features::kBraveShredFeature)) {
+          crux_shields::features::kCruxShredFeature)) {
     return;
   }
 
@@ -372,7 +372,7 @@ void EphemeralStorageService::FirstPartyStorageAreaInUse(
     const std::string& ephemeral_domain,
     const content::StoragePartitionConfig& storage_partition_config) {
   if (!base::FeatureList::IsEnabled(
-          net::features::kBraveForgetFirstPartyStorage) &&
+          net::features::kCruxForgetFirstPartyStorage) &&
       !base::FeatureList::IsEnabled(
           net::features::kThirdPartyStoragePartitioning)) {
     return;
@@ -385,7 +385,7 @@ void EphemeralStorageService::FirstPartyStorageAreaInUse(
     auto auto_shred_mode = delegate_->GetAutoShredMode(url);
     if (auto_shred_mode.has_value() &&
         auto_shred_mode.value() ==
-            brave_shields::mojom::AutoShredMode::APP_EXIT) {
+            crux_shields::mojom::AutoShredMode::APP_EXIT) {
       return;
     }
     ScopedListPrefUpdate pref_update(prefs_,
@@ -402,9 +402,9 @@ bool EphemeralStorageService::FirstPartyStorageAreaNotInUse(
     const std::string& ephemeral_domain,
     const content::StoragePartitionConfig& storage_partition_config,
     bool shields_disabled_on_one_of_hosts,
-    const std::optional<brave_shields::mojom::AutoShredMode>& auto_shred_mode) {
+    const std::optional<crux_shields::mojom::AutoShredMode>& auto_shred_mode) {
   if (!base::FeatureList::IsEnabled(
-          net::features::kBraveForgetFirstPartyStorage) &&
+          net::features::kCruxForgetFirstPartyStorage) &&
       !base::FeatureList::IsEnabled(
           net::features::kThirdPartyStoragePartitioning)) {
     return false;
@@ -426,15 +426,15 @@ bool EphemeralStorageService::FirstPartyStorageAreaNotInUse(
   const auto forgetful_browser_enabled =
       !auto_shred_mode.has_value() &&
       host_content_settings_map_->GetContentSetting(
-          url, url, ContentSettingsType::BRAVE_REMEMBER_1P_STORAGE) ==
+          url, url, ContentSettingsType::CRUX_REMEMBER_1P_STORAGE) ==
           CONTENT_SETTING_BLOCK;
 
   const bool auto_shred_mode_enabled =
       auto_shred_mode.has_value() &&
       (auto_shred_mode.value() ==
-           brave_shields::mojom::AutoShredMode::LAST_TAB_CLOSED ||
+           crux_shields::mojom::AutoShredMode::LAST_TAB_CLOSED ||
        auto_shred_mode.value() ==
-           brave_shields::mojom::AutoShredMode::APP_EXIT);
+           crux_shields::mojom::AutoShredMode::APP_EXIT);
 
   if (!forgetful_browser_enabled && !auto_shred_mode_enabled) {
     return false;
@@ -505,7 +505,7 @@ void EphemeralStorageService::ScheduleFirstPartyStorageAreasCleanupOnStartup() {
       FROM_HERE,
       base::Seconds(
           net::features::
-              kBraveForgetFirstPartyStorageStartupCleanupDelayInSeconds.Get()),
+              kCruxForgetFirstPartyStorageStartupCleanupDelayInSeconds.Get()),
       base::BindOnce(&EphemeralStorageService::CleanupOnStartup,
                      weak_ptr_factory_.GetWeakPtr()));
 }
@@ -535,7 +535,7 @@ void EphemeralStorageService::CleanupOnStartup() {
 
     const auto auto_shred_mode = delegate_->GetAutoShredMode(url);
     if (auto_shred_mode.has_value() &&
-        auto_shred_mode.value() != brave_shields::mojom::AutoShredMode::NEVER &&
+        auto_shred_mode.value() != crux_shields::mojom::AutoShredMode::NEVER &&
         delegate_->IsShredBrowsingHistoryEnabled()) {
       // We should clean up the browsing history if shred for browsing
       // history is enabled
@@ -548,7 +548,7 @@ void EphemeralStorageService::CleanupOnStartup() {
 void EphemeralStorageService::RegisterFirstWindowOpenedCallback(
     base::OnceClosure callback) {
   if (!base::FeatureList::IsEnabled(
-          net::features::kBraveForgetFirstPartyStorage) ||
+          net::features::kCruxForgetFirstPartyStorage) ||
       context_->IsOffTheRecord()) {
     return;
   }

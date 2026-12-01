@@ -8,10 +8,10 @@
 class ChromeDownloadManagerDelegate;
 class Profile;
 
-// Defined in brave/browser/download/brave_download_manager_delegate.cc, and
-// declared here so that chrome/browser/download does not depend on Brave
+// Defined in crux/browser/download/crux_download_manager_delegate.cc, and
+// declared here so that chrome/browser/download does not depend on Crux
 // targets.
 std::unique_ptr<ChromeDownloadManagerDelegate>
-CreateBraveDownloadManagerDelegate(Profile* profile);
+CreateCruxDownloadManagerDelegate(Profile* profile);
 
 #include <chrome/browser/download/download_core_service_impl.cc>

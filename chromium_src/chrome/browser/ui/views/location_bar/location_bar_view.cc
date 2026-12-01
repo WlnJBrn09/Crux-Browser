@@ -5,9 +5,9 @@
 
 #include "chrome/browser/ui/views/location_bar/location_bar_view.h"
 
-#include "brave/browser/ui/omnibox/brave_omnibox_client_impl.h"
-#include "brave/browser/ui/views/omnibox/brave_omnibox_popup_view_views.h"
-#include "brave/browser/ui/views/omnibox/brave_omnibox_view_views.h"
+#include "crux/browser/ui/omnibox/crux_omnibox_client_impl.h"
+#include "crux/browser/ui/views/omnibox/crux_omnibox_popup_view_views.h"
+#include "crux/browser/ui/views/omnibox/crux_omnibox_view_views.h"
 
 #include <chrome/browser/ui/views/location_bar/location_bar_view.cc>
 

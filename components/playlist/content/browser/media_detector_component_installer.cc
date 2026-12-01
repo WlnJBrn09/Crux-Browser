@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/playlist/content/browser/media_detector_component_installer.h"
+#include "crux/components/playlist/content/browser/media_detector_component_installer.h"
 
 #include <cstdint>
 #include <iterator>
@@ -12,13 +12,13 @@
 #include <vector>
 
 #include "base/functional/bind.h"
-#include "brave/components/brave_component_updater/browser/brave_on_demand_updater.h"
+#include "crux/components/crux_component_updater/browser/crux_on_demand_updater.h"
 #include "components/component_updater/component_installer.h"
 #include "components/component_updater/component_updater_service.h"
 #include "components/crx_file/id_util.h"
 #include "crypto/hash.h"
 
-using brave_component_updater::BraveOnDemandUpdater;
+using crux_component_updater::CruxOnDemandUpdater;
 
 namespace playlist {
 
@@ -59,7 +59,7 @@ class MediaDetectorComponentInstallerPolicy
   void GetHash(std::vector<uint8_t>* hash) const override;
   std::string GetName() const override;
   update_client::InstallerAttributes GetInstallerAttributes() const override;
-  bool IsBraveComponent() const override;
+  bool IsCruxComponent() const override;
 
  private:
   OnComponentReadyCallback ready_callback_;
@@ -123,12 +123,12 @@ MediaDetectorComponentInstallerPolicy::GetInstallerAttributes() const {
   return update_client::InstallerAttributes();
 }
 
-bool MediaDetectorComponentInstallerPolicy::IsBraveComponent() const {
+bool MediaDetectorComponentInstallerPolicy::IsCruxComponent() const {
   return true;
 }
 
 void OnRegisteredToComponentUpdateService() {
-  BraveOnDemandUpdater::GetInstance()->EnsureInstalled(
+  CruxOnDemandUpdater::GetInstance()->EnsureInstalled(
       crx_file::id_util::GenerateIdFromHash(kComponentPublicKeySHA256));
 }
 
@@ -139,7 +139,7 @@ void RegisterMediaDetectorComponent(
     OnComponentReadyCallback callback) {
   // In test, |cus| could be nullptr.
   if (!cus ||
-      BraveOnDemandUpdater::GetInstance()->is_component_update_disabled()) {
+      CruxOnDemandUpdater::GetInstance()->is_component_update_disabled()) {
     return;
   }
 

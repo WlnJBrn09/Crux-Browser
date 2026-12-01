@@ -8,7 +8,7 @@ substitutions:
       Guard the upload image-metadata strip so it runs once.
 
       NotifyListenerAndEnd is re-entered with the sanitized list once the async
-      strip completes; this flag lets the Brave interposition take over on the
+      strip completes; this flag lets the Crux interposition take over on the
       first pass and fall through to the upstream notification on the second.
     add_to_protected:
       class_name: FileSelectHelper

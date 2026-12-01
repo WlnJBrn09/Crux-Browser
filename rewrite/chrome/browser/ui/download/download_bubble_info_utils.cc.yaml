@@ -7,7 +7,7 @@ substitutions:
   - description: |
       Add a DELETE_LOCAL_FILE quick action after OPEN_WHEN_COMPLETE.
 
-      DELETE_LOCAL_FILE is a Brave-only extension of DownloadCommands::Command, and
+      DELETE_LOCAL_FILE is a Crux-only extension of DownloadCommands::Command, and
       the matching "Delete" quick action is shown alongside the upstream
       OPEN_WHEN_COMPLETE entry whenever the download can be opened.
     regex:

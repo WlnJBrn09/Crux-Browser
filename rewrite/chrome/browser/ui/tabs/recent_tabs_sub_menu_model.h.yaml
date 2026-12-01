@@ -5,12 +5,12 @@
 
 substitutions:
   - description: |-
-      Let BraveRecentTabsSubMenuModel reach RecentTabsSubMenuModel's private
+      Let CruxRecentTabsSubMenuModel reach RecentTabsSubMenuModel's private
       members.
 
     add_friend:
       class_name: RecentTabsSubMenuModel
-      friend_type: class BraveRecentTabsSubMenuModel
+      friend_type: class CruxRecentTabsSubMenuModel
 
   - description: |-
       Add MaybeAppendOverflowStubTab()  to RecentTabsSubMenuModel as private

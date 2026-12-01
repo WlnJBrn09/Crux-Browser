@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/ui/views/side_panel/BUILD.gn b/chrome/browser/ui/views/side_panel/BUILD.gn
-index e7a6b733cc843bf1b17d76ea55d58c272d269955..bd92075c3d795b0408853cb713710e49d1c96ff2 100644
+index e7a6b733cc843bf1b17d76ea55d58c272d269955..dbebe71a1511f3d4b173680d7debf952eddfe1b8 100644
 --- a/chrome/browser/ui/views/side_panel/BUILD.gn
 +++ b/chrome/browser/ui/views/side_panel/BUILD.gn
 @@ -2,6 +2,8 @@
  # Use of this source code is governed by a BSD - style license that can be
  # found in the LICENSE file.
  
-+import("//brave/browser/ui/views/side_panel/sources.gni")
++import("//crux/browser/ui/views/side_panel/sources.gni")
 +
  assert(is_win || is_mac || is_linux || is_chromeos)
  
@@ -15,7 +15,7 @@ index e7a6b733cc843bf1b17d76ea55d58c272d269955..bd92075c3d795b0408853cb713710e49
      "//ui/webui/resources/cr_components/history:mojo_bindings",
      "//url",
    ]
-+  public_deps += brave_browser_ui_views_side_panel_public_deps
++  public_deps += crux_browser_ui_views_side_panel_public_deps
    deps = [
      "//base:i18n",
      "//chrome/app:generated_resources",
@@ -23,7 +23,7 @@ index e7a6b733cc843bf1b17d76ea55d58c272d269955..bd92075c3d795b0408853cb713710e49
      "//ui/gfx/geometry:geometry_skia",
      "//ui/webui",
    ]
-+  deps += brave_browser_ui_views_side_panel_deps
++  deps += crux_browser_ui_views_side_panel_deps
  
    if (enable_extensions_core) {
      public_deps += [

@@ -3,19 +3,19 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/misc_metrics/page_metrics_tab_helper.h"
+#include "crux/browser/misc_metrics/page_metrics_tab_helper.h"
 
 #include "base/check_is_test.h"
 #include "base/metrics/histogram_macros.h"
 #include "base/strings/string_util.h"
-#include "brave/browser/brave_browser_process.h"
-#include "brave/browser/brave_search/backup_results_service_impl.h"
-#include "brave/browser/misc_metrics/media_session_metrics_impl.h"
-#include "brave/browser/misc_metrics/process_misc_metrics.h"
-#include "brave/browser/misc_metrics/profile_misc_metrics_service.h"
-#include "brave/browser/misc_metrics/profile_misc_metrics_service_factory.h"
-#include "brave/components/misc_metrics/navigation_source_metrics.h"
-#include "brave/components/misc_metrics/page_metrics.h"
+#include "crux/browser/crux_browser_process.h"
+#include "crux/browser/crux_search/backup_results_service_impl.h"
+#include "crux/browser/misc_metrics/media_session_metrics_impl.h"
+#include "crux/browser/misc_metrics/process_misc_metrics.h"
+#include "crux/browser/misc_metrics/profile_misc_metrics_service.h"
+#include "crux/browser/misc_metrics/profile_misc_metrics_service_factory.h"
+#include "crux/components/misc_metrics/navigation_source_metrics.h"
+#include "crux/components/misc_metrics/page_metrics.h"
 #include "build/build_config.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile.h"
@@ -60,7 +60,7 @@ PageMetricsTabHelper::PageMetricsTabHelper(tabs::TabInterface& tab)
     page_metrics_ = profile_misc_metrics_service->GetPageMetrics();
   }
 
-  if (auto* process_metrics = g_brave_browser_process->process_misc_metrics()) {
+  if (auto* process_metrics = g_crux_browser_process->process_misc_metrics()) {
     media_session_metrics_ = process_metrics->media_session_metrics();
   }
 
@@ -94,11 +94,11 @@ void PageMetricsTabHelper::DidFinishNavigation(
   const GURL& current_url = navigation_handle->GetURL();
   const GURL& previous_url =
       navigation_handle->GetPreviousPrimaryMainFrameURL();
-  page_metrics_->brave_search_metrics().MaybeRecordBraveQuery(previous_url,
+  page_metrics_->crux_search_metrics().MaybeRecordCruxQuery(previous_url,
                                                               current_url);
   bool is_otr = IsPrivateWindowEvent();
   if (is_otr) {
-    UMA_HISTOGRAM_BOOLEAN("Brave.Core.PrivateWindowUsed", true);
+    UMA_HISTOGRAM_BOOLEAN("Crux.Core.PrivateWindowUsed", true);
   } else {
     gfx::Rect window_bounds;
     auto* browser_window = tab().GetBrowserWindowInterface();
@@ -108,7 +108,7 @@ void PageMetricsTabHelper::DidFinishNavigation(
       origin.SetToMax(gfx::Point());
       window_bounds.set_origin(origin);
     }
-    brave_search::BackupResultsServiceImpl::RecordLastViewGeometry(
+    crux_search::BackupResultsServiceImpl::RecordLastViewGeometry(
         g_browser_process->local_state(), web_contents()->GetSize(),
         window_bounds);
   }
@@ -204,7 +204,7 @@ bool PageMetricsTabHelper::IsRelevantNavigationEvent(
 
   if (browser_context_ && browser_context_->IsOffTheRecord() &&
       browser_context_->IsTor()) {
-    UMA_HISTOGRAM_BOOLEAN("Brave.Core.TorWindowUsed", true);
+    UMA_HISTOGRAM_BOOLEAN("Crux.Core.TorWindowUsed", true);
     return false;
   }
   return true;

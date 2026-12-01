@@ -4,15 +4,15 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Depend on the Brave resource ID filtering.
+  - description: Depend on the Crux resource ID filtering.
     add_literal_to_list:
       target: default_resource_ids
       list_name: deps
-      literal: brave_tools_gritsettings_deps
-      import: //brave/tools/gritsettings/filter_resource_ids.gni
+      literal: crux_tools_gritsettings_deps
+      import: //crux/tools/gritsettings/filter_resource_ids.gni
 
   - description: |-
-      Generate the resource IDs from the Brave-filtered spec
+      Generate the resource IDs from the Crux-filtered spec
 
       Overridden right after upstream sets it, before `args` reads it.
     add_after_line:

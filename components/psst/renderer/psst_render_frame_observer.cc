@@ -3,9 +3,9 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/psst/renderer/psst_render_frame_observer.h"
+#include "crux/components/psst/renderer/psst_render_frame_observer.h"
 
-#include "brave/components/psst/renderer/psst_js_handler.h"
+#include "crux/components/psst/renderer/psst_js_handler.h"
 #include "content/public/renderer/render_frame.h"
 
 namespace psst {

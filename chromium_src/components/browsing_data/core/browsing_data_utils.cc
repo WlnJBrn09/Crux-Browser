@@ -10,7 +10,7 @@
 
 #include "base/containers/fixed_flat_map.h"
 #include "base/containers/map_util.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
 #include "components/browsing_data/core/pref_names.h"
 
 namespace {
@@ -20,10 +20,10 @@ std::optional<browsing_data::BrowsingDataType>
 GetAIChatDataTypeFromDeletionPreference(const std::string& pref_name) {
   static constexpr auto kPreferenceToDataType =
       base::MakeFixedFlatMap<std::string_view, browsing_data::BrowsingDataType>(
-          {{browsing_data::prefs::kDeleteBraveLeoHistory,
-            browsing_data::BrowsingDataType::BRAVE_AI_CHAT},
-           {browsing_data::prefs::kDeleteBraveLeoHistoryOnExit,
-            browsing_data::BrowsingDataType::BRAVE_AI_CHAT}});
+          {{browsing_data::prefs::kDeleteCruxLeoHistory,
+            browsing_data::BrowsingDataType::CRUX_AI_CHAT},
+           {browsing_data::prefs::kDeleteCruxLeoHistoryOnExit,
+            browsing_data::BrowsingDataType::CRUX_AI_CHAT}});
   if (const auto* data_type =
           base::FindOrNull(kPreferenceToDataType, pref_name)) {
     return *data_type;

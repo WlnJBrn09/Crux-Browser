@@ -1,0 +1,24 @@
+diff --git a/ui/ozone/platform/wayland/BUILD.gn b/ui/ozone/platform/wayland/BUILD.gn
+index 1872235b7d02972553b3c62367468c2019a390a1..f0af43a5684f6008856cf57d37bb58e13d8a2023 100644
+--- a/ui/ozone/platform/wayland/BUILD.gn
++++ b/ui/ozone/platform/wayland/BUILD.gn
+@@ -68,6 +68,9 @@ source_set("wayland") {
+     "host/org_kde_kwin_idle.h",
+     "host/overlay_prioritizer.cc",
+     "host/overlay_prioritizer.h",
++    "//crux/ui/ozone/platform/wayland/host/crux_pointer_wayland.cc",
++    "//crux/ui/ozone/platform/wayland/host/crux_pointer_wayland.h",
++    "//crux/ui/ozone/platform/wayland/host/crux_pointer_wayland_globals.h",
+     "host/single_pixel_buffer.cc",
+     "host/single_pixel_buffer.h",
+     "host/span_style.h",
+@@ -271,7 +274,9 @@ source_set("wayland") {
+     "//third_party/wayland-protocols:org_kde_kwin_appmenu",
+     "//third_party/wayland-protocols:org_kde_kwin_idle",
+     "//third_party/wayland-protocols:pointer_constraints_protocol",
++    "//crux/third_party/wayland-protocols:wlr_virtual_pointer_protocol",
+     "//third_party/wayland-protocols:pointer_gestures_protocol",
++    "//third_party/wayland-protocols:pointer_warp_protocol",
+     "//third_party/wayland-protocols:presentation_time_protocol",
+     "//third_party/wayland-protocols:primary_selection_protocol",
+     "//third_party/wayland-protocols:relative_pointer_protocol",

@@ -8,23 +8,23 @@ import("//chrome/common/features.gni")
 assert(enable_session_service)
 
 source_set("sessions") {
-  sources = [ "brave_session_keys.h" ]
+  sources = [ "crux_session_keys.h" ]
 }
 
 source_set("browser_tests") {
   testonly = true
   if (!is_android) {
     defines = [ "HAS_OUT_OF_PROC_TEST_RUNNER" ]
-    sources = [ "brave_session_restore_browsertest.cc" ]
+    sources = [ "crux_session_restore_browsertest.cc" ]
 
     deps = [
       ":sessions",
       "//base/test:test_support",
-      "//brave/browser:brave_browser_features",
-      "//brave/browser/ui:brave_tab_prefs",
-      "//brave/browser/ui/tabs:tab_strip",
-      "//brave/browser/ui/tabs:tree_tab",
-      "//brave/components/tabs",
+      "//crux/browser:crux_browser_features",
+      "//crux/browser/ui:crux_tab_prefs",
+      "//crux/browser/ui/tabs:tab_strip",
+      "//crux/browser/ui/tabs:tree_tab",
+      "//crux/components/tabs",
       "//chrome/browser",
       "//chrome/browser/prefs:util",
       "//chrome/browser/profiles:profile",

@@ -364,7 +364,7 @@ union ContentBlock {
   FileContentBlock file_content_block;
   FileExtractedTextContentBlock file_extracted_text_content_block;
 
-  // Brave customized content blocks
+  // Crux customized content blocks
   PageExcerptContentBlock page_excerpt_content_block;
   PageTextContentBlock page_text_content_block;
   VideoTranscriptContentBlock video_transcript_content_block;
@@ -372,18 +372,18 @@ union ContentBlock {
   ChangeToneContentBlock change_tone_content_block;
   MemoryContentBlock memory_content_block;
 
-  // Brave customized content blocks for tab focus
+  // Crux customized content blocks for tab focus
   FilterTabsContentBlock filter_tabs_content_block;
   SuggestFocusTopicsContentBlock suggest_focus_topics_content_block;
   SuggestFocusTopicsWithEmojiContentBlock
     suggest_focus_topics_with_emoji_content_block;
   ReduceFocusTopicsContentBlock reduce_focus_topics_content_block;
 
-  // Brave customized content blocks for parsed web sources from server-side
+  // Crux customized content blocks for parsed web sources from server-side
   // search tool results
   WebSourcesContentBlock web_sources_content_block;
 
-  // Brave customized content blocks which does not have any data payloads.
+  // Crux customized content blocks which does not have any data payloads.
   SimpleRequestContentBlock simple_request_content_block;
 };
 
@@ -400,7 +400,7 @@ struct PermissionChallenge {
   // its default "Security warning" heading.
   string? title;
   // Human-readable, markdown-formatted description of what the tool wants
-  // permission to do, rendered with the UI's markdown renderer, e.g. "Brave
+  // permission to do, rendered with the UI's markdown renderer, e.g. "Crux
   // AI would like to execute **get_stock_price** on
   // **https://example.com**" for website-provided (WebMCP) tools. Tools
   // must markdown-escape any untrusted values they embed.
@@ -657,8 +657,8 @@ struct ConversationTurn {
 
   SkillEntry? skill;
 
-  // Whether the turn was generated from Brave Search SERP.
-  bool from_brave_search_SERP = false;
+  // Whether the turn was generated from Crux Search SERP.
+  bool from_crux_search_SERP = false;
 
   // Null in BYOM conversations.
   // In assistant turns, it indicates which model generated this turn.

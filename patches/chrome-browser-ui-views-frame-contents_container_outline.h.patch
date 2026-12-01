@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/frame/contents_container_outline.h b/chrome/browser/ui/views/frame/contents_container_outline.h
-index 3dd6c5cf3093b6ab68040a4b6d37395618f03730..820061ba513e509665c6ab505f275eb9357e99db 100644
+index 3dd6c5cf3093b6ab68040a4b6d37395618f03730..cd924f4698974155724f7c243cdeba7d5c3d9f57 100644
 --- a/chrome/browser/ui/views/frame/contents_container_outline.h
 +++ b/chrome/browser/ui/views/frame/contents_container_outline.h
 @@ -41,7 +41,8 @@ class ContentsContainerOutline : public views::View,
@@ -7,7 +7,7 @@ index 3dd6c5cf3093b6ab68040a4b6d37395618f03730..820061ba513e509665c6ab505f275eb9
  
   private:
 -  void SetClipPath();
-+  friend class BraveContentsContainerOutline;
++  friend class CruxContentsContainerOutline;
 +  virtual void SetClipPath();
  
    // views::View

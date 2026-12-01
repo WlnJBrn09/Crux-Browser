@@ -11,16 +11,16 @@
 #include "base/test/bind.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/test/thread_test_helper.h"
-#include "brave/browser/brave_browser_process.h"
-#include "brave/browser/brave_shields/ad_block_browser_test_helper.h"
-#include "brave/browser/ephemeral_storage/ephemeral_storage_browsertest.h"
-#include "brave/components/brave_component_updater/browser/local_data_files_service.h"
-#include "brave/components/brave_shields/core/browser/ad_block_engine.h"
-#include "brave/components/brave_shields/core/browser/ad_block_service.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_utils.h"
-#include "brave/components/brave_shields/core/common/features.h"
-#include "brave/components/brave_shields/core/test/ad_block_service_test_observer.h"
-#include "brave/components/brave_shields/core/test/test_filters_provider.h"
+#include "crux/browser/crux_browser_process.h"
+#include "crux/browser/crux_shields/ad_block_browser_test_helper.h"
+#include "crux/browser/ephemeral_storage/ephemeral_storage_browsertest.h"
+#include "crux/components/crux_component_updater/browser/local_data_files_service.h"
+#include "crux/components/crux_shields/core/browser/ad_block_engine.h"
+#include "crux/components/crux_shields/core/browser/ad_block_service.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_utils.h"
+#include "crux/components/crux_shields/core/common/features.h"
+#include "crux/components/crux_shields/core/test/ad_block_service_test_observer.h"
+#include "crux/components/crux_shields/core/test/test_filters_provider.h"
 #include "chrome/browser/interstitials/security_interstitial_page_test_utils.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_tabstrip.h"
@@ -39,16 +39,16 @@ class EphemeralStorage1pDomainBlockBrowserTest
  public:
   EphemeralStorage1pDomainBlockBrowserTest() {
     scoped_feature_list_.InitWithFeatures(
-        {brave_shields::features::kBraveDomainBlock,
-         brave_shields::features::kBraveDomainBlock1PES,
-         net::features::kBraveFirstPartyEphemeralStorage},
+        {crux_shields::features::kCruxDomainBlock,
+         crux_shields::features::kCruxDomainBlock1PES,
+         net::features::kCruxFirstPartyEphemeralStorage},
         {});
   }
   ~EphemeralStorage1pDomainBlockBrowserTest() override = default;
 
   void SetUpInProcessBrowserTestFixture() override {
     EphemeralStorageBrowserTest::SetUpInProcessBrowserTestFixture();
-    helper_ = std::make_unique<brave_shields::AdBlockBrowserTestHelper>();
+    helper_ = std::make_unique<crux_shields::AdBlockBrowserTestHelper>();
   }
 
   void TearDownOnMainThread() override {
@@ -65,13 +65,13 @@ class EphemeralStorage1pDomainBlockBrowserTest
   void UpdateAdBlockInstanceWithRules(const std::string& rules) {
     helper_->WaitForAdBlockEngineInitialLoad();
     source_provider_ =
-        std::make_unique<brave_shields::TestFiltersProvider>(rules);
+        std::make_unique<crux_shields::TestFiltersProvider>(rules);
 
-    brave_shields::AdBlockService* ad_block_service =
-        g_brave_browser_process->ad_block_service();
+    crux_shields::AdBlockService* ad_block_service =
+        g_crux_browser_process->ad_block_service();
     source_provider_->RegisterAsSourceProvider(ad_block_service);
 
-    brave_shields::AdBlockServiceTestObserver observer(ad_block_service);
+    crux_shields::AdBlockServiceTestObserver observer(ad_block_service);
     observer.WaitForDefault();
   }
 
@@ -103,8 +103,8 @@ class EphemeralStorage1pDomainBlockBrowserTest
                                                bool set_dont_warn_again) {
     BlockDomainByURL(url);
     if (is_aggressive) {
-      brave_shields::SetCosmeticFilteringControlType(
-          content_settings(), brave_shields::ControlType::BLOCK, url);
+      crux_shields::SetCosmeticFilteringControlType(
+          content_settings(), crux_shields::ControlType::BLOCK, url);
     }
 
     chrome::AddTabAt(browser(), GURL("about:blank"), -1, true);
@@ -186,8 +186,8 @@ class EphemeralStorage1pDomainBlockBrowserTest
 
  protected:
   base::test::ScopedFeatureList scoped_feature_list_;
-  std::unique_ptr<brave_shields::AdBlockBrowserTestHelper> helper_;
-  std::unique_ptr<brave_shields::TestFiltersProvider> source_provider_;
+  std::unique_ptr<crux_shields::AdBlockBrowserTestHelper> helper_;
+  std::unique_ptr<crux_shields::TestFiltersProvider> source_provider_;
   GURL a_site_simple_url_;
   GURL b_site_simple_url_;
 };

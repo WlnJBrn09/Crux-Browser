@@ -259,7 +259,7 @@ Jika tidak, ini akan disekat oleh tetapan privasi anda. Kebenaran ini akan membo
 <translation id="1422930527989633628">Boleh meminta untuk menemukan peranti Bluetooth berdekatan</translation>
 <translation id="142559998533702194">Muat naik tidak berjaya</translation>
 <translation id="1426410128494586442">Ya</translation>
-<translation id="1899961398372446111">Penyemak imbas Brave cuba memaparkan maklumat sensitif</translation>
+<translation id="1899961398372446111">Penyemak imbas Crux cuba memaparkan maklumat sensitif</translation>
 <translation id="1428146450423315676">Petak 7</translation>
 <translation id="142858679511221695">Pengguna awan</translation>
 <translation id="1429080515485835353">Saput Pelekat Sendiri</translation>
@@ -367,7 +367,7 @@ Jika tidak, ini akan disekat oleh tetapan privasi anda. Kebenaran ini akan membo
 <translation id="1611854593425834707">Tutup senarai peranti untuk penghantaran</translation>
 <translation id="1615178538289490617">Batalkan akses untuk <ph name="PORT_NAME"/></translation>
 <translation id="1615402009686901181">Dasar pentadbir melumpuhkan tangkapan skrin apabila kandungan sulit kelihatan</translation>
-<translation id="5716510827141729993">Tanya Brave Search perihal halaman ini</translation>
+<translation id="3898332460588192060">Tanya Crux Search perihal halaman ini</translation>
 <translation id="1619007254056372606">Urus data laman pada peranti</translation>
 <translation id="1619648179761984213"><ph name="USER_DISPLAY_NAME"/> mengalih keluar tab</translation>
 <translation id="1620510694547887537">Kamera</translation>
@@ -483,7 +483,7 @@ Jika tidak, ini akan disekat oleh tetapan privasi anda. Kebenaran ini akan membo
 <translation id="180757923930449935">(64 bit diemulasikan)</translation>
 <translation id="180991881384371158">CVC tertera pada bahagian belakang kad anda. CVC ialah 3 digit terakhir pada bahagian atas sebelah kanan kotak tandatangan.</translation>
 <translation id="1810391395243432441">Lindungi kata laluan dengan kunci skrin anda</translation>
-<translation id="7568195494933907255">Bayar lebih pantas apabila kad anda disimpan. Butiran kad disimpan pada Brave pada peranti anda.</translation>
+<translation id="7568195494933907255">Bayar lebih pantas apabila kad anda disimpan. Butiran kad disimpan pada Crux pada peranti anda.</translation>
 <translation id="1812527064848182527">landskap</translation>
 <translation id="18139523105317219">Nama Pihak EDI</translation>
 <translation id="1816436748874040213">Boleh meminta untuk menatal dan mengezum tab kongsi</translation>
@@ -576,7 +576,7 @@ Jika tidak, ini akan disekat oleh tetapan privasi anda. Kebenaran ini akan membo
 <translation id="1978555033938440688">Versi Perisian Tegar</translation>
 <translation id="1979156660928743046">Maklumat Media</translation>
 <translation id="1980625250417123895">Sumbang saran dengan saya</translation>
-<translation id="8152900367508796729">Carian anda, padanan terbaik dan kandungan halaman tersebut dihantar kepada Brave. Item ini tidak akan digunakan oleh jurusemak untuk meningkatkan AI. Organisasi anda boleh mengubah tetapan ini pada bila-bila masa.</translation>
+<translation id="8152900367508796729">Carian anda, padanan terbaik dan kandungan halaman tersebut dihantar kepada Crux. Item ini tidak akan digunakan oleh jurusemak untuk meningkatkan AI. Organisasi anda boleh mengubah tetapan ini pada bila-bila masa.</translation>
 <translation id="1988881251331415125">Jika ejaan sudah betul, <ph name="BEGIN_LINK"/>cuba jalankan Diagnostik Sambungan<ph name="END_LINK"/>.</translation>
 <translation id="1991370806334788445">Cuba berikan kebenaran untuk kuki pihak ketiga yang boleh mengurangkan perlindungan penyemakan imbas tetapi ciri laman lebih berkemungkinan untuk berfungsi seperti yang dijangka.</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -903,7 +903,7 @@ Jika tidak, ini akan disekat oleh tetapan privasi anda. Kebenaran ini akan membo
 <translation id="251033673027346551">Lawati Google Wallet untuk mengurus <ph name="BEGIN_LINK"/>pilihan data dan privasi<ph name="END_LINK"/>.</translation>
 <translation id="2512101340618156538">Tidak dibenarkan (lalai)</translation>
 <translation id="4242019586733557890">Tetapkan Crux sebagai butang penyemak imbas lalai, tekan Enter untuk menetapkan Crux sebagai penyemak imbas lalai sistem dalam tetapan iOS</translation>
-<translation id="4720335700993112610">Brave sync chain anda mungkin mengandungi bentuk sejarah penyemakan imbas yang lain pada <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, seperti lawatan semak imbas automatik dalam <ph name="BEGIN_LINK_GAA"/>Aktiviti Apl Gemini<ph name="END_LINK_GAA"/> anda</translation>
+<translation id="4720335700993112610">Crux sync chain anda mungkin mengandungi bentuk sejarah penyemakan imbas yang lain pada <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, seperti lawatan semak imbas automatik dalam <ph name="BEGIN_LINK_GAA"/>Aktiviti Apl Gemini<ph name="END_LINK_GAA"/> anda</translation>
 <translation id="2515629240566999685">Semak isyarat di kawasan anda</translation>
 <translation id="2518584823165598232">Kad ini tidak tersedia. Sila hubungi penyedia kad anda.</translation>
 <translation id="2521385132275182522">Kokot bawah sebelah kanan</translation>
@@ -971,7 +971,7 @@ Jika tidak, ini akan disekat oleh tetapan privasi anda. Kebenaran ini akan membo
 <translation id="2625385379895617796">Jam anda lebih awal</translation>
 <translation id="262745152991669301">Boleh meminta untuk menyambung kepada peranti USB</translation>
 <translation id="2627847595568876492">Mengekstrak teks daripada PDF...</translation>
-<translation id="6484547507342500969">Pelayan ini tidak dapat membuktikan bahawa perkara itu ialah <ph name="DOMAIN"/> kerana sijil keselamatan yang digunakan tidak dipercayai oleh Brave atau konfigurasi sistem anda untuk penyulitan trafik web. Hal ini mungkin disebabkan oleh kesilapan konfigurasi atau penyerang memintas sambungan anda.</translation>
+<translation id="6484547507342500969">Pelayan ini tidak dapat membuktikan bahawa perkara itu ialah <ph name="DOMAIN"/> kerana sijil keselamatan yang digunakan tidak dipercayai oleh Crux atau konfigurasi sistem anda untuk penyulitan trafik web. Hal ini mungkin disebabkan oleh kesilapan konfigurasi atau penyerang memintas sambungan anda.</translation>
 <translation id="2628224721443278970">Log masuk ke Microsoft OneDrive</translation>
 <translation id="2631059741268498165">Pentadbir anda telah mengesan peranti ini semasa peranti dilumpuhkan. Kad telah didayakan semula dan sedia untuk digunakan.</translation>
 <translation id="2634124572758952069">Alamat IP pelayan <ph name="HOST_NAME"/> tidak ditemui.</translation>
@@ -1177,7 +1177,7 @@ Jika tidak, ini akan disekat oleh tetapan privasi anda. Kebenaran ini akan membo
 <translation id="3030331669969285614">Bendera ini menghalang atau membalikkan perubahan memutus dan hanya tersedia untuk masa terhad.</translation>
 <translation id="1164711204843767765">Alamat rumah anda boleh membantu anda menyelesaikan tugasan merentas perkhidmatan Crux, seperti hasil carian Search yang lebih berkaitan dan arah dalam Crux Maps. Anda boleh mengedit atau memadamkan alamat anda <ph name="BEGIN_LINK"/>dalam Crux sync chain <ph name="ACCOUNT"/><ph name="END_LINK"/> anda.</translation>
 <translation id="3033777742142108756">Penderia gerakan dan cahaya dibenarkan untuk masa ini</translation>
-<translation id="853276203654056047">Brave Search dalam Crux</translation>
+<translation id="232214647395863915">Crux Search dalam Crux</translation>
 <translation id="3034526003882782781">Tatal &amp; zum dibenarkan</translation>
 <translation id="3037177537145227281">Menjejaki harga</translation>
 <translation id="3037605927509011580">Oh, Tidak!</translation>
@@ -1429,7 +1429,7 @@ Untuk menyembunyikan pilihan bayar kemudian, akses <ph name="BEGIN_LINK"/>tetapa
 <translation id="3461824795358126837">Penyerlah</translation>
 <translation id="3462200631372590220">Menyembunyikan butiran</translation>
 <translation id="4022994569606205921"><ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, tekan Enter untuk bertanya kepada Crux tentang halaman ini</translation>
-<translation id="3465972433695735758">PDF ini tidak boleh diakses. Teks yang diekstrak, dikuasakan oleh Brave AI</translation>
+<translation id="3465972433695735758">PDF ini tidak boleh diakses. Teks yang diekstrak, dikuasakan oleh Crux AI</translation>
 <translation id="3468054117417088249"><ph name="TAB_SWITCH_SUFFIX"/>, dibuka sekarang, tekan Tab, kemudian Enter untuk beralih ke tab yang terbuka</translation>
 <translation id="3472469028191701821">Dibuka dalam tab baharu</translation>
 <translation id="1580571216315407285">Butang sesuaikan fon dalam Crux, aktifkan untuk menyesuaikan saiz fon dan rupa huruf dalam Crux</translation>
@@ -1600,7 +1600,7 @@ Untuk menyembunyikan pilihan bayar kemudian, akses <ph name="BEGIN_LINK"/>tetapa
 <translation id="3519972404343956940">Penyemak Imbas Crux tidak memerlukan cap jari anda untuk membuat autolengkap kata laluan</translation>
 <translation id="3729811201279509483">Tambahkan tab secara manual</translation>
 <translation id="3732370487905329239">Anggaran tarikh penghantaran</translation>
-<translation id="8656776619448807468">Penyemak imbas Brave cuba mengisi maklumat sensitif anda pada <ph name="APP_NAME"/>.</translation>
+<translation id="8656776619448807468">Penyemak imbas Crux cuba mengisi maklumat sensitif anda pada <ph name="APP_NAME"/>.</translation>
 <translation id="3738166223076830879">Penyemak imbas anda diurus oleh pentadbir anda.</translation>
 <translation id="3739842843727261045">Isyarat menyukai menyerahkan maklum balas yang menunjukkan bahawa anda menyukai hasil ini</translation>
 <translation id="3740447166056383374">Semakan diperlukan sebelum menyalin</translation>
@@ -1786,7 +1786,7 @@ Untuk menyembunyikan pilihan bayar kemudian, akses <ph name="BEGIN_LINK"/>tetapa
 <translation id="4059523390906550209">Ketahui lebih lanjut tentang perlindungan Data Sensitif</translation>
 <translation id="4060883793524802469">Alih keluar daripada jadual</translation>
 <translation id="4061573458783426621">Tidak dapat menyimpan imbasan pada OneDrive</translation>
-<translation id="7022955130848497285">Brave mahu mengesahkan identiti anda sebelum anda menukar tetapan</translation>
+<translation id="7022955130848497285">Crux mahu mengesahkan identiti anda sebelum anda menukar tetapan</translation>
 <translation id="4067774859633143413">Untuk keluar daripada skrin penuh dan melihat muat turun, tekan dan tahan |<ph name="ACCELERATOR"/>|</translation>
 <translation id="4067947977115446013">Tambahkan Alamat yang Sah</translation>
 <translation id="4072486802667267160">Ralat berlaku semasa memproses pesanan anda. Sila cuba lagi.</translation>
@@ -2058,7 +2058,7 @@ Untuk menyembunyikan pilihan bayar kemudian, akses <ph name="BEGIN_LINK"/>tetapa
 <translation id="4506599922270137252">Menghubungi pentadbir sistem</translation>
 <translation id="4506763601327080673">Buat draf rangka</translation>
 <translation id="450710068430902550">Berkongsi dengan Pentadbir</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, tekan Tab kemudian Enter untuk menterjemahkan halaman ini dengan Brave Translate</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, tekan Tab kemudian Enter untuk menterjemahkan halaman ini dengan Crux Translate</translation>
 <translation id="4510703642214459906">Tempat</translation>
 <translation id="8858345265077415689">Kad dan alamat adalah daripada Crux dan Crux sync chain anda (<ph name="ACCOUNT_EMAIL"/>). Anda boleh mengurus kad dan alamat ini dalam <ph name="BEGIN_LINK"/>Tetapan<ph name="END_LINK"/>.</translation>
 <translation id="451601984112574365">Hijau 3</translation>
@@ -2272,7 +2272,7 @@ Untuk menyembunyikan pilihan bayar kemudian, akses <ph name="BEGIN_LINK"/>tetapa
 <translation id="4881808915112408168">24 x 31.5 in</translation>
 <translation id="4882314601499260499">Tiada dasar pengguna digunakan. Untuk menambah dasar pengguna, organisasi anda mesti <ph name="LINK_BEGIN"/>mengesahkan domain anda<ph name="LINK_END"/>.</translation>
 <translation id="4885256590493466218">Buat bayaran menggunakan <ph name="CARD_DETAIL"/> semasa daftar keluar</translation>
-<translation id="4300808005160908299">Penyemak imbas Brave mahu mengesahkan identiti anda sebelum anda menukar tetapan</translation>
+<translation id="4300808005160908299">Penyemak imbas Crux mahu mengesahkan identiti anda sebelum anda menukar tetapan</translation>
 <translation id="4887406273302438710">Lindungi kata laluan dengan Windows Hello</translation>
 <translation id="4887435305021446590">Buka Gmail</translation>
 <translation id="4887785555357166111">Simpan bingkai video</translation>
@@ -2341,7 +2341,7 @@ Untuk menyembunyikan pilihan bayar kemudian, akses <ph name="BEGIN_LINK"/>tetapa
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Tekan Tab kemudian Enter untuk mengurus carian laman dan enjin carian lalai anda</translation>
 <translation id="4996709766489151157">Maklumat hubungan diisi</translation>
 <translation id="4998950033665438990">Satu Wajah</translation>
-<translation id="2033688757301422080">AI Mode Brave Search</translation>
+<translation id="2438159095029543373">AI Mode Crux Search</translation>
 <translation id="5001338033791319371">Untuk keluar daripada skrin penuh dan melihat muat turun, seret dari bahagian atas dan sentuh butang kembali</translation>
 <translation id="5001526427543320409">Kuki pihak ketiga</translation>
 <translation id="5007344584818503324">Aktiviti kumpulan tab dikongsi</translation>
@@ -2402,7 +2402,7 @@ Untuk menyembunyikan pilihan bayar kemudian, akses <ph name="BEGIN_LINK"/>tetapa
 <translation id="5089810972385038852">Negeri</translation>
 <translation id="5093232627742069661">Lipatan Z</translation>
 <translation id="5093417502834168387">Menghadapi masalah log masuk? Cuba cara lain</translation>
-<translation id="4906192414477726331">Pelayan ini tidak dapat membuktikan bahawa domainnya ialah <ph name="DOMAIN"/>; sijil keselamatannya tidak dipercayai oleh Brave. Ini mungkin disebabkan oleh kesilapan konfigurasi atau penyerang yang memintasi sambungan anda.</translation>
+<translation id="4906192414477726331">Pelayan ini tidak dapat membuktikan bahawa domainnya ialah <ph name="DOMAIN"/>; sijil keselamatannya tidak dipercayai oleh Crux. Ini mungkin disebabkan oleh kesilapan konfigurasi atau penyerang yang memintasi sambungan anda.</translation>
 <translation id="5096066272198024688">Menyimpan maklumat anda...</translation>
 <translation id="5097099694988056070">Statistik peranti seperti penggunaan CPU/RAM</translation>
 <translation id="5097468150760963273">27 x 39 in</translation>
@@ -2420,7 +2420,7 @@ Untuk menyembunyikan pilihan bayar kemudian, akses <ph name="BEGIN_LINK"/>tetapa
 <translation id="5115232566827194440">Penggantian sesi tetamu terurus terhad</translation>
 <translation id="5115563688576182185">(64-bit)</translation>
 <translation id="5116015291385561204">Sahkan identiti anda untuk membuat autolengkap maklumat sensitif</translation>
-<translation id="2995025030822668865">Brave Search dalam panel sisi</translation>
+<translation id="6694370391229642074">Crux Search dalam panel sisi</translation>
 <translation id="5122786942953798871">Sampul (Kapas)</translation>
 <translation id="5123063207673082822">Hujung minggu</translation>
 <translation id="5124797626438336458">Skrin ralat Beli Sekarang, Bayar Kemudian pada ketinggian separuh.</translation>
@@ -2720,7 +2720,7 @@ Untuk menyembunyikan pilihan bayar kemudian, akses <ph name="BEGIN_LINK"/>tetapa
 <translation id="5610142619324316209">Menyemak sambungan</translation>
 <translation id="5610807607761827392">Anda boleh mengurus kad dan alamat dalam <ph name="BEGIN_LINK"/>Tetapan<ph name="END_LINK"/>.</translation>
 <translation id="5611398002774823980">Simpan dalam akaun</translation>
-<translation id="2012723355262040739">Terjemahkan halaman ini dengan Brave Translate</translation>
+<translation id="970639264920395051">Terjemahkan halaman ini dengan Crux Translate</translation>
 <translation id="5612720917913232150"><ph name="URL"/> mahu menggunakan lokasi komputer anda</translation>
 <translation id="5613117810542399920">Anotasi dibuat semula</translation>
 <translation id="5613958591683399697">Tanya <ph name="ENGINE_NAME"/></translation>
@@ -2878,7 +2878,7 @@ Untuk menyembunyikan pilihan bayar kemudian, akses <ph name="BEGIN_LINK"/>tetapa
 <translation id="6041757544816602030">Untuk mendapatkan sejarah anda daripada peranti anda yang lain, sahkan identiti anda dan segerakkan sejarah serta tab anda. Anda boleh menghentikan penyegerakan pada bila-bila masa dalam tetapan ini. Crux mungkin memeribadikan Search dan perkhidmatan lain berdasarkan sejarah anda.</translation>
 <translation id="5895138241574237353">Mulakan Semula</translation>
 <translation id="5895187275912066135">Dikeluarkan Pada</translation>
-<translation id="3476147989326158506">Brave cuba memaparkan maklumat sensitif</translation>
+<translation id="3476147989326158506">Crux cuba memaparkan maklumat sensitif</translation>
 <translation id="5898767305816764989">Butang menyukai, tekan Enter untuk menyerahkan maklum balas yang menunjukkan bahawa anda menyukai, <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/></translation>
 <translation id="5901630391730855834">Kuning</translation>
 <translation id="5902204772823742902">Tambahkan lesen memandu dengan selamat pada Google Wallet</translation>
@@ -3014,8 +3014,8 @@ Untuk menyembunyikan pilihan bayar kemudian, akses <ph name="BEGIN_LINK"/>tetapa
 <translation id="6107864469867367783"><ph name="USER_DISPLAY_NAME"/> menukar nama kumpulan</translation>
 <translation id="6107924765192360631">Mulakan dengan beberapa perkataan atau draf pertama untuk mendapatkan cadangan penulisan.</translation>
 <translation id="6108580855199168381">Butiran sijil</translation>
-<translation id="5539282829066374332">Enjin Carian anda dalam Brave</translation>
-<translation id="1715537866439612181">Carian anda, padanan terbaik dan kandungan halaman tersebut dihantar kepada Brave dan mungkin akan dilihat oleh jurusemak untuk meningkatkan ciri ini.</translation>
+<translation id="5539282829066374332">Enjin Carian anda dalam Crux</translation>
+<translation id="1715537866439612181">Carian anda, padanan terbaik dan kandungan halaman tersebut dihantar kepada Crux dan mungkin akan dilihat oleh jurusemak untuk meningkatkan ciri ini.</translation>
 <translation id="6111759749003439722">Boleh meminta untuk mengakses apl dan perkhidmatan lain pada peranti ini</translation>
 <translation id="6116338172782435947">Lihat teks dan imej yang disalin ke papan keratan</translation>
 <translation id="2868380139519744269">Butang urus data dalam akaun anda, aktifkan untuk mengurus maklumat Crux yang anda simpan dalam Crux sync chain anda</translation>
@@ -3051,7 +3051,7 @@ Untuk menyembunyikan pilihan bayar kemudian, akses <ph name="BEGIN_LINK"/>tetapa
 <translation id="6165508094623778733">Ketahui lebih lanjut</translation>
 <translation id="6167577165590485365">Percubaan pengambilan terakhir:</translation>
 <translation id="6171968084616623939">"<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>" bukan nilai yang sah.</translation>
-<translation id="1057223975912338979">Brave cuba mengesahkan identiti anda supaya maklumat pembayaran anda boleh diisikan.</translation>
+<translation id="1057223975912338979">Crux cuba mengesahkan identiti anda supaya maklumat pembayaran anda boleh diisikan.</translation>
 <translation id="6175423614837252320">Foto disimpan pada Google Drive</translation>
 <translation id="6176387967264100435">Harga ini ialah harga tinggi</translation>
 <translation id="6177128806592000436">Sambungan anda ke tapak ini tidak selamat</translation>
@@ -3075,7 +3075,7 @@ Untuk menyembunyikan pilihan bayar kemudian, akses <ph name="BEGIN_LINK"/>tetapa
 <translation id="5409983246084597965">Alih keluar alamat daripada Crux?</translation>
 <translation id="622039917539443112">Lipatan selari</translation>
 <translation id="6221286101741304627">Untuk keluar daripada skrin penuh, tekan |<ph name="ACCELERATOR"/>|</translation>
-<translation id="5286511760116495417">Adakah anda mahu menyimpan kad ini dalam Brave sync chain anda?</translation>
+<translation id="5286511760116495417">Adakah anda mahu menyimpan kad ini dalam Crux sync chain anda?</translation>
 <translation id="6222527803348563979">Alat tulis</translation>
 <translation id="62231116988543150">Dapat memasang apl web</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Tekan tab kemudian Enter untuk memeribadikan alat kebolehaksesan anda dalam tetapan Crux.</translation>
@@ -3288,7 +3288,7 @@ Untuk menyembunyikan pilihan bayar kemudian, akses <ph name="BEGIN_LINK"/>tetapa
 <translation id="4826217201892043009">Butang urus kaedah pembayaran, aktifkan untuk mengurus maklumat pembayaran dan kad kredit anda dalam tetapan Crux</translation>
 <translation id="6569060085658103619">Anda sedang melihat halaman sambungan</translation>
 <translation id="6573200754375280815">Dua tebukan kanan</translation>
-<translation id="2679746641101586196">Brave cuba mengisi maklumat sensitif anda pada <ph name="APP_NAME"/>.</translation>
+<translation id="2679746641101586196">Crux cuba mengisi maklumat sensitif anda pada <ph name="APP_NAME"/>.</translation>
 <translation id="6578434528542148658">ID sambungan tidak sah.</translation>
 <translation id="6048680885549064377">Penyerang pada laman yang cuba anda lawati mungkin memasang perisian berbahaya yang mencuri atau memadamkan perkara seperti kata laluan, foto, mesej atau nombor kad kredit anda. Crux amat mengesyorkan untuk kembali ke tempat selamat. <ph name="BEGIN_LEARN_MORE_LINK"/>Ketahui lebih lanjut tentang amaran ini<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="6583309742916093092">Disimpan dalam Google Wallet</translation>
@@ -3338,7 +3338,7 @@ Untuk menyembunyikan pilihan bayar kemudian, akses <ph name="BEGIN_LINK"/>tetapa
 <translation id="6670729408462528018">Galeri</translation>
 <translation id="6675846980676550611">AR tidak dibenarkan</translation>
 <translation id="6677738644213083042">Beralih kepada tab ini</translation>
-<translation id="7691784300114873847">Penyemak imbas Brave cuba mengisikan kata laluan anda pada <ph name="APP_NAME"/>.</translation>
+<translation id="7691784300114873847">Penyemak imbas Crux cuba mengisikan kata laluan anda pada <ph name="APP_NAME"/>.</translation>
 <translation id="668132230070712111">Video disimpan pada Google Drive</translation>
 <translation id="6681790815630918386">CVC disimpan</translation>
 <translation id="6687230248707087982">Sampul (Kosong)</translation>
@@ -3865,7 +3865,7 @@ Butiran tambahan:
 <translation id="7561202748196702434">menyemak imbas dalam mod Terasing</translation>
 <translation id="7561784249784255101">Cakera Serba Boleh Digital</translation>
 <translation id="7567204685887185387">Pelayan ini tidak dapat membuktikan bahawa domainnya ialah <ph name="DOMAIN"/>; sijil keselamatannya mungkin telah dikeluarkan melalui penipuan. Ini mungkin disebabkan oleh kesilapan konfigurasi atau penyerang yang memintasi sambungan anda.</translation>
-<translation id="8661288256654172117">Brave cuba mengisikan kata laluan anda pada <ph name="APP_NAME"/>.</translation>
+<translation id="8661288256654172117">Crux cuba mengisikan kata laluan anda pada <ph name="APP_NAME"/>.</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{Tiada}=1{1 tab pada peranti ini}other{# tab pada peranti ini}}</translation>
 <translation id="7569983096843329377">Hitam</translation>
 <translation id="7570524564113479209">Kemas kinikan kad ID dalam Google Wallet</translation>
@@ -3881,7 +3881,7 @@ Butiran tambahan:
 <translation id="7584287158780898016">Dayakan makluman penjejakan harga</translation>
 <translation id="7586676035079382730">Pemberitahuan tidak dibenarkan</translation>
 <translation id="7588707273764747927">Pindahkan</translation>
-<translation id="8492508688553753267">Brave sync chain anda mungkin mengandungi <ph name="BEGIN_LINK_GAA"/>Aktiviti Apl Gemini<ph name="END_LINK_GAA"/> anda</translation>
+<translation id="8492508688553753267">Crux sync chain anda mungkin mengandungi <ph name="BEGIN_LINK_GAA"/>Aktiviti Apl Gemini<ph name="END_LINK_GAA"/> anda</translation>
 <translation id="7591288787774558753">Kongsi kandungan sulit?</translation>
 <translation id="7591636454931265313"><ph name="EMBEDDED_URL"/> mahu menggunakan kuki dan data tapak pada <ph name="TOP_LEVEL_URL"/></translation>
 <translation id="7592362899630581445">Sijil pelayan melanggar kekangan nama.</translation>
@@ -4171,7 +4171,7 @@ Butiran tambahan:
 <translation id="880462013002041973">Buat Crux Sheets baharu dengan pantas</translation>
 <translation id="8075898834294118863">Urus tetapan laman</translation>
 <translation id="8076492880354921740">Tab</translation>
-<translation id="546884209099464360">Brave sync chain anda mungkin mengandungi bentuk sejarah penyemakan imbas yang lain pada <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, seperti <ph name="BEGIN_LINK_GAA"/>Aktiviti Apl Gemini<ph name="END_LINK_GAA"/></translation>
+<translation id="546884209099464360">Crux sync chain anda mungkin mengandungi bentuk sejarah penyemakan imbas yang lain pada <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, seperti <ph name="BEGIN_LINK_GAA"/>Aktiviti Apl Gemini<ph name="END_LINK_GAA"/></translation>
 <translation id="8077465698530018904">Alih keluar rantau yang dipilih</translation>
 <translation id="8077669823243888800">Sampul Cina #8</translation>
 <translation id="8078006011486731853">{0,plural, =1{Muat naik fail sulit?}other{Muat naik fail sulit?}}</translation>
@@ -4240,7 +4240,7 @@ Butiran tambahan:
 <translation id="8199437620497683918">Cakera Optik (Berkilat)</translation>
 <translation id="8202097416529803614">Ringkasan pesanan</translation>
 <translation id="8202370299023114387">Konflik</translation>
-<translation id="912225951896594871">Panel Brave Search</translation>
+<translation id="5927072140642075206">Panel Crux Search</translation>
 <translation id="8208363704094329105">300 x 400 mm</translation>
 <translation id="8208629719488976364">Kandungan halaman yang anda cetak dan maklumat tentang pencetak anda dihantar kepada Google Cloud atau pihak ketiga untuk dianalisis. Contohnya, kandungan tersebut mungkin diimbas untuk mencari data sensitif dan mungkin disimpan berdasarkan dasar syarikat dan dapat dilihat oleh pentadbir anda.</translation>
 <translation id="8210490490377416373">Pilih nama dasar</translation>
@@ -4350,7 +4350,7 @@ Butiran tambahan:
 <translation id="8371841335382565017">Tunjukkan senarai peranti untuk penghantaran</translation>
 <translation id="8371889962595521444">Sijil akar tersuai</translation>
 <translation id="8374636051559112948">Berbeza-beza</translation>
-<translation id="2790916299775928255">Panel sisi Brave Search</translation>
+<translation id="3330264575743871593">Panel sisi Crux Search</translation>
 <translation id="8377507422902936905">Pesanan</translation>
 <translation id="837840316697671463">Jika anda tidak dapat menemukan fail dalam peranti anda, cari fail tersebut pada <ph name="CLOUD_PROVIDER"/>.</translation>
 <translation id="8378714024927312812">Diurus oleh organisasi anda</translation>
@@ -4399,7 +4399,7 @@ Butiran tambahan:
 <translation id="8449155699563577224">17 x 24 in</translation>
 <translation id="8449836157089738489">Buka semua dalam kumpulan tab baharu</translation>
 <translation id="8451518040456311377">Simpan dan isi dokumen identiti</translation>
-<translation id="1785963607001474601">Pentadbir anda boleh membuat perubahan pada profil dan penyemak imbas anda dari jauh, menganalisis maklumat tentang penyemak imbas melalui pelaporan dan melaksanakan tugas penting yang lain. Aktiviti pada peranti ini mungkin turut diurus di luar Brave.  <ph name="BEGIN_LINK"/>Ketahui lebih lanjut<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">Pentadbir anda boleh membuat perubahan pada profil dan penyemak imbas anda dari jauh, menganalisis maklumat tentang penyemak imbas melalui pelaporan dan melaksanakan tugas penting yang lain. Aktiviti pada peranti ini mungkin turut diurus di luar Crux.  <ph name="BEGIN_LINK"/>Ketahui lebih lanjut<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">Helaian bawah ditutup.</translation>
 <translation id="8456775115498700722">Kini anda boleh membuat autolengkap kad <ph name="CARD_ISSUER_NAME"/> anda kerana akaun <ph name="CARD_ISSUER_NAME"/> anda dipautkan kepada Google Pay.</translation>
 <translation id="8457125768502047971">Tidak tentu</translation>
@@ -4568,7 +4568,7 @@ Butiran tambahan:
 <translation id="8776789089819232268">Semua pesanan anda</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">Apabila anda membuat permintaan untuk autolengkap dipertingkatkan, data penggunaan, permintaan dan butiran halaman anda dikongsi dengan Crux untuk meningkatkan pengalaman autolengkap</translation>
-<translation id="514805123051954646">Butang terjemah halaman, aktifkan untuk menterjemah halaman ini dengan Brave Translate</translation>
+<translation id="7291863172924635051">Butang terjemah halaman, aktifkan untuk menterjemah halaman ini dengan Crux Translate</translation>
 <translation id="8790007591277257123">&amp;Buat semula pemadaman</translation>
 <translation id="8790668801880409584">Simpan dan isi maklumat perjalanan</translation>
 <translation id="8792272652220298572">Plastik (Berkilat)</translation>
@@ -4732,7 +4732,7 @@ Butiran tambahan:
 <translation id="9073799351042754113">Anda telah memilih untuk mematikan amaran keselamatan untuk laman ini.</translation>
 <translation id="907426083053157749">Telefon <ph name="MANUFACTURER"/></translation>
 <translation id="9075717835386447447">Perang 1</translation>
-<translation id="8582968438435503394">Untuk menawarkan cadangan dan meningkatkan ciri ini, URL dan kandungan halaman dikongsi dengan Brave. Ubah fikiran pada bila-bila masa dan <ph name="LEARN_MORE"/>.</translation>
+<translation id="8582968438435503394">Untuk menawarkan cadangan dan meningkatkan ciri ini, URL dan kandungan halaman dikongsi dengan Crux. Ubah fikiran pada bila-bila masa dan <ph name="LEARN_MORE"/>.</translation>
 <translation id="9078964945751709336">Maklumat lanjut diperlukan</translation>
 <translation id="9080712759204168376">Ringkasan Pesanan</translation>
 <translation id="908365381820697818">Kini anda boleh menemukan dan mengisi maklumat daripada Gmail dan pelbagai lagi</translation>
@@ -4792,7 +4792,7 @@ Butiran tambahan:
 <translation id="9173995187295789444">Mengimbas peranti Bluetooth...</translation>
 <translation id="917450738466192189">Sijil pelayan tidak sah.</translation>
 <translation id="9174917557437862841">Butang peralihan tab, tekan Enter untuk beralih ke tab ini</translation>
-<translation id="9177283544810807743">PDF ini tidak boleh diakses. Mengektrak teks, dikuasakan oleh Brave AI</translation>
+<translation id="9177283544810807743">PDF ini tidak boleh diakses. Mengektrak teks, dikuasakan oleh Crux AI</translation>
 <translation id="3098241273721250508">Urus maklumat pembayaran dan kad kredit anda dalam tetapan Crux</translation>
 <translation id="9179766227052716237">Organisasi anda menyatakan: "<ph name="CUSTOM_MESSAGE"/>"</translation>
 <translation id="9179907736442194268">Dapatkan makluman e-mel sekiranya harga turun pada mana-mana laman</translation>
@@ -4844,7 +4844,7 @@ Butiran tambahan:
 <translation id="824628489823658384">Kunci laluan • Crux Password Manager</translation>
 <translation id="952165179818196872">Tambahkan <ph name="PROVIDER"/> untuk membuat pembayaran tanpa menukar apl</translation>
 <translation id="955429569736351433">VR dibenarkan</translation>
-<translation id="5304496750543377984">Anda boleh menarik diri daripada dasar ini dalam <ph name="BEGIN_LINK"/>tetapan Penyegerakan Brave<ph name="END_LINK"/>.</translation>
+<translation id="6704202444804262781">Anda boleh menarik diri daripada dasar ini dalam <ph name="BEGIN_LINK"/>tetapan Penyegerakan Crux<ph name="END_LINK"/>.</translation>
 <translation id="95721182352849470">Kuning 2</translation>
 <translation id="958952958906914932">Lagi tab daripada peranti lain</translation>
 <translation id="961372935451193190">Tab dan fail</translation>

@@ -1,0 +1,491 @@
+/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this file,
+ * You can obtain one at https://mozilla.org/MPL/2.0/. */
+
+#include "crux/components/crux_ads/core/internal/user_engagement/conversions/conversions.h"
+
+#include "base/run_loop.h"
+#include "base/test/scoped_feature_list.h"
+#include "base/test/test_future.h"
+#include "base/time/time.h"
+#include "crux/components/crux_ads/core/internal/ad_units/test/ad_test_constants.h"
+#include "crux/components/crux_ads/core/internal/ad_units/test/ad_test_util.h"
+#include "crux/components/crux_ads/core/internal/common/test/test_base.h"
+#include "crux/components/crux_ads/core/internal/creatives/conversions/test/campaign_conversion_test_util.h"
+#include "crux/components/crux_ads/core/internal/user_engagement/ad_events/ad_event_builder.h"
+#include "crux/components/crux_ads/core/internal/user_engagement/ad_events/ad_events_database_table_test_util.h"
+#include "crux/components/crux_ads/core/internal/user_engagement/ad_events/test/ad_event_test_util.h"
+#include "crux/components/crux_ads/core/internal/user_engagement/conversions/conversions_feature.h"
+#include "crux/components/crux_ads/core/internal/user_engagement/conversions/conversions_test_base.h"
+#include "crux/components/crux_ads/core/internal/user_engagement/conversions/test/conversions_test_constants.h"
+#include "crux/components/crux_ads/core/internal/user_engagement/conversions/test/conversions_test_util.h"
+#include "crux/components/crux_ads/core/mojom/crux_ads.mojom.h"
+#include "crux/components/crux_ads/core/public/ad_units/ad_info.h"
+
+// pnpm test crux_unit_tests --filter=CruxAds*
+
+namespace crux_ads {
+
+class CruxAdsConversionsTest : public test::CruxAdsConversionsTestBase {};
+
+TEST_F(CruxAdsConversionsTest, DoNotCapConversionsWithinDifferentCampaigns) {
+  // Arrange
+  const base::test::ScopedFeatureList scoped_feature_list(kConversionsFeature);
+
+  const AdInfo ad_1 = test::BuildAd(mojom::AdType::kNotificationAd,
+                                    /*use_random_uuids=*/true);
+  test::BuildAndSaveCampaignConversion(ad_1.campaign_id,
+                                       test::kMatchingUrlPattern,
+                                       /*observation_window=*/base::Days(3));
+  test::RecordAdEvents(ad_1, {mojom::ConfirmationType::kServedImpression,
+                              mojom::ConfirmationType::kViewedImpression});
+
+  const AdInfo ad_2 = test::BuildAd(mojom::AdType::kSearchResultAd,
+                                    /*use_random_uuids=*/true);
+  test::BuildAndSaveCampaignConversion(ad_2.campaign_id,
+                                       test::kAnotherMatchingUrlPattern,
+                                       /*observation_window=*/base::Days(3));
+  test::RecordAdEvents(ad_2, {mojom::ConfirmationType::kServedImpression,
+                              mojom::ConfirmationType::kViewedImpression,
+                              mojom::ConfirmationType::kClicked});
+
+  // Act & Assert
+  base::RunLoop view_through_run_loop;
+  VerifyOnDidConvertAdExpectation(ad_1, ConversionActionType::kViewThrough,
+                                  view_through_run_loop.QuitClosure());
+  base::RunLoop click_through_run_loop;
+  VerifyOnDidConvertAdExpectation(ad_2, ConversionActionType::kClickThrough,
+                                  click_through_run_loop.QuitClosure());
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+  view_through_run_loop.Run();
+  click_through_run_loop.Run();
+}
+
+TEST_F(CruxAdsConversionsTest, ConvertAdForMatchingCampaignConversion) {
+  // Arrange
+  const base::test::ScopedFeatureList scoped_feature_list(kConversionsFeature);
+
+  const AdInfo ad = test::BuildAd(mojom::AdType::kNotificationAd,
+                                  /*use_random_uuids=*/false);
+  test::BuildAndSaveCampaignConversion(ad.campaign_id,
+                                       test::kMatchingUrlPattern,
+                                       /*observation_window=*/base::Days(3));
+  test::RecordAdEvents(ad, {mojom::ConfirmationType::kServedImpression,
+                            mojom::ConfirmationType::kViewedImpression});
+
+  // Act & Assert
+  base::RunLoop run_loop;
+  VerifyOnDidConvertAdExpectation(ad, ConversionActionType::kViewThrough,
+                                  run_loop.QuitClosure());
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+  run_loop.Run();
+}
+
+TEST_F(CruxAdsConversionsTest, DoNotCapConversionsWithinTheSameCampaign) {
+  // Arrange
+  base::test::ScopedFeatureList scoped_feature_list;
+  scoped_feature_list.InitAndEnableFeatureWithParameters(
+      kConversionsFeature, {{"campaign_conversion_cap", "0"}});
+
+  const AdInfo ad = test::BuildAd(mojom::AdType::kNotificationAd,
+                                  /*use_random_uuids=*/true);
+  test::BuildAndSaveCampaignConversion(ad.campaign_id,
+                                       test::kMatchingUrlPattern,
+                                       /*observation_window=*/base::Days(3));
+  test::RecordAdEvents(ad, {mojom::ConfirmationType::kServedImpression,
+                            mojom::ConfirmationType::kViewedImpression});
+
+  base::RunLoop view_through_run_loop;
+  VerifyOnDidConvertAdExpectation(ad, ConversionActionType::kViewThrough,
+                                  view_through_run_loop.QuitClosure());
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+  view_through_run_loop.Run();
+
+  // A second, genuinely distinct ad event for the same campaign, e.g. the
+  // user viewed the ad again later, should still be allowed to convert.
+  AdvanceClockBy(base::Milliseconds(1));
+  test::RecordAdEvent(ad, mojom::ConfirmationType::kViewedImpression);
+
+  // Act & Assert
+  base::RunLoop click_through_run_loop;
+  VerifyOnDidConvertAdExpectation(ad, ConversionActionType::kViewThrough,
+                                  click_through_run_loop.QuitClosure());
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+  click_through_run_loop.Run();
+}
+
+TEST_F(CruxAdsConversionsTest, CapConversionsWithinTheSameCampaign) {
+  // Arrange
+  base::test::ScopedFeatureList scoped_feature_list;
+  scoped_feature_list.InitAndEnableFeatureWithParameters(
+      kConversionsFeature, {{"campaign_conversion_cap", "2"}});
+
+  const AdInfo ad = test::BuildAd(mojom::AdType::kNotificationAd,
+                                  /*use_random_uuids=*/true);
+  test::BuildAndSaveCampaignConversion(ad.campaign_id,
+                                       test::kMatchingUrlPattern,
+                                       /*observation_window=*/base::Days(3));
+  test::RecordAdEvents(ad, {mojom::ConfirmationType::kServedImpression,
+                            mojom::ConfirmationType::kViewedImpression});
+
+  base::RunLoop view_through_run_loop;
+  VerifyOnDidConvertAdExpectation(ad, ConversionActionType::kViewThrough,
+                                  view_through_run_loop.QuitClosure());
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+  view_through_run_loop.Run();
+
+  // A second, genuinely distinct ad event for the same campaign should still
+  // convert, as the cap has not yet been reached.
+  AdvanceClockBy(base::Milliseconds(1));
+  test::RecordAdEvent(ad, mojom::ConfirmationType::kViewedImpression);
+
+  base::RunLoop click_through_run_loop;
+  VerifyOnDidConvertAdExpectation(ad, ConversionActionType::kViewThrough,
+                                  click_through_run_loop.QuitClosure());
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+  click_through_run_loop.Run();
+
+  // A third, genuinely distinct ad event for the same campaign must be
+  // blocked, as the cap has now been reached.
+  AdvanceClockBy(base::Milliseconds(1));
+  test::RecordAdEvent(ad, mojom::ConfirmationType::kViewedImpression);
+
+  // Act & Assert
+  VerifyOnDidNotConvertAdExpectation();
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+}
+
+TEST_F(CruxAdsConversionsTest, DoNotConvertTheSameViewedAdEventMoreThanOnce) {
+  // Arrange
+  const base::test::ScopedFeatureList scoped_feature_list(kConversionsFeature);
+
+  const AdInfo ad = test::BuildAd(mojom::AdType::kNotificationAd,
+                                  /*use_random_uuids=*/true);
+  test::BuildAndSaveCampaignConversion(ad.campaign_id,
+                                       test::kMatchingUrlPattern,
+                                       /*observation_window=*/base::Days(3));
+  test::RecordAdEvents(ad, {mojom::ConfirmationType::kServedImpression,
+                            mojom::ConfirmationType::kViewedImpression});
+
+  base::RunLoop run_loop;
+  VerifyOnDidConvertAdExpectation(ad, ConversionActionType::kViewThrough,
+                                  run_loop.QuitClosure());
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+  run_loop.Run();
+
+  // Act & Assert
+  VerifyOnDidNotConvertAdExpectation();
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+
+  base::test::TestFuture<bool, AdEventList> test_future;
+  test::GetAll(test_future.GetCallback<bool, const AdEventList&>());
+  const auto [success, ad_events] = test_future.Take();
+  ASSERT_TRUE(success);
+  EXPECT_THAT(ad_events, ::testing::SizeIs(3));
+}
+
+TEST_F(CruxAdsConversionsTest, DoNotConvertTheSameClickedAdEventMoreThanOnce) {
+  // Arrange
+  const base::test::ScopedFeatureList scoped_feature_list(kConversionsFeature);
+
+  const AdInfo ad = test::BuildAd(mojom::AdType::kNotificationAd,
+                                  /*use_random_uuids=*/true);
+  test::BuildAndSaveCampaignConversion(ad.campaign_id,
+                                       test::kMatchingUrlPattern,
+                                       /*observation_window=*/base::Days(3));
+  test::RecordAdEvents(ad, {mojom::ConfirmationType::kServedImpression,
+                            mojom::ConfirmationType::kClicked});
+
+  base::RunLoop run_loop;
+  VerifyOnDidConvertAdExpectation(ad, ConversionActionType::kClickThrough,
+                                  run_loop.QuitClosure());
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+  run_loop.Run();
+
+  // Act & Assert
+  VerifyOnDidNotConvertAdExpectation();
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+
+  base::test::TestFuture<bool, AdEventList> test_future;
+  test::GetAll(test_future.GetCallback<bool, const AdEventList&>());
+  const auto [success, ad_events] = test_future.Take();
+  ASSERT_TRUE(success);
+  EXPECT_THAT(ad_events, ::testing::SizeIs(3));
+}
+
+TEST_F(CruxAdsConversionsTest,
+       DoNotConvertViewedAdEventAfterClickAlreadyConverted) {
+  // Arrange
+  const base::test::ScopedFeatureList scoped_feature_list(kConversionsFeature);
+
+  const AdInfo ad = test::BuildAd(mojom::AdType::kNotificationAd,
+                                  /*use_random_uuids=*/true);
+  test::BuildAndSaveCampaignConversion(ad.campaign_id,
+                                       test::kMatchingUrlPattern,
+                                       /*observation_window=*/base::Days(3));
+  test::RecordAdEvents(ad, {mojom::ConfirmationType::kServedImpression,
+                            mojom::ConfirmationType::kViewedImpression,
+                            mojom::ConfirmationType::kClicked});
+
+  base::RunLoop run_loop;
+  VerifyOnDidConvertAdExpectation(ad, ConversionActionType::kClickThrough,
+                                  run_loop.QuitClosure());
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+  run_loop.Run();
+
+  // Act & Assert
+
+  // The click already converted, so the preceding viewed ad event must not
+  // be allowed to convert as a view-through on a repeat check.
+  VerifyOnDidNotConvertAdExpectation();
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+}
+
+TEST_F(CruxAdsConversionsTest, ConvertClickAfterViewAlreadyConverted) {
+  // Arrange
+  const base::test::ScopedFeatureList scoped_feature_list(kConversionsFeature);
+
+  const AdInfo ad = test::BuildAd(mojom::AdType::kNotificationAd,
+                                  /*use_random_uuids=*/true);
+  test::BuildAndSaveCampaignConversion(ad.campaign_id,
+                                       test::kMatchingUrlPattern,
+                                       /*observation_window=*/base::Days(3));
+  test::RecordAdEvents(ad, {mojom::ConfirmationType::kServedImpression,
+                            mojom::ConfirmationType::kViewedImpression});
+
+  base::RunLoop view_through_run_loop;
+  VerifyOnDidConvertAdExpectation(ad, ConversionActionType::kViewThrough,
+                                  view_through_run_loop.QuitClosure());
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+  view_through_run_loop.Run();
+
+  // A click recorded without advancing the clock shares the view's exact
+  // `created_at`, so only `confirmation_type` distinguishes its key.
+  test::RecordAdEvent(ad, mojom::ConfirmationType::kClicked);
+
+  // Act & Assert
+  base::RunLoop click_through_run_loop;
+  VerifyOnDidConvertAdExpectation(ad, ConversionActionType::kClickThrough,
+                                  click_through_run_loop.QuitClosure());
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+  click_through_run_loop.Run();
+}
+
+TEST_F(CruxAdsConversionsTest, ConvertViewedAdAfterTheSameAdWasDismissed) {
+  // Arrange
+  const base::test::ScopedFeatureList scoped_feature_list(kConversionsFeature);
+
+  const AdInfo ad = test::BuildAd(mojom::AdType::kNotificationAd,
+                                  /*use_random_uuids=*/false);
+  test::BuildAndSaveCampaignConversion(ad.campaign_id,
+                                       test::kMatchingUrlPattern,
+                                       /*observation_window=*/base::Days(3));
+  test::RecordAdEvents(ad, {mojom::ConfirmationType::kServedImpression,
+                            mojom::ConfirmationType::kViewedImpression,
+                            mojom::ConfirmationType::kDismissed});
+
+  // Act & Assert
+  base::RunLoop run_loop;
+  VerifyOnDidConvertAdExpectation(ad, ConversionActionType::kViewThrough,
+                                  run_loop.QuitClosure());
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+  run_loop.Run();
+}
+
+TEST_F(CruxAdsConversionsTest, DoNotConvertNonViewedOrClickedAds) {
+  // Arrange
+  const base::test::ScopedFeatureList scoped_feature_list(kConversionsFeature);
+
+  const AdInfo ad = test::BuildAd(mojom::AdType::kNotificationAd,
+                                  /*use_random_uuids=*/false);
+  test::BuildAndSaveCampaignConversion(ad.campaign_id,
+                                       test::kMatchingUrlPattern,
+                                       /*observation_window=*/base::Days(3));
+  test::RecordAdEvents(
+      ad, {mojom::ConfirmationType::kDismissed,
+           mojom::ConfirmationType::kServedImpression,
+           mojom::ConfirmationType::kLanded,
+           mojom::ConfirmationType::kMarkAdAsInappropriate,
+           mojom::ConfirmationType::kSavedAd, mojom::ConfirmationType::kLikedAd,
+           mojom::ConfirmationType::kDislikedAd,
+           mojom::ConfirmationType::kConversion});
+
+  // Act & Assert
+  VerifyOnDidNotConvertAdExpectation();
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+}
+
+TEST_F(CruxAdsConversionsTest, DoNotConvertAdIfThereIsNoCampaignConversion) {
+  // Arrange
+  const base::test::ScopedFeatureList scoped_feature_list(kConversionsFeature);
+
+  const AdInfo ad = test::BuildAd(mojom::AdType::kNotificationAd,
+                                  /*use_random_uuids=*/false);
+  test::RecordAdEvents(ad, {mojom::ConfirmationType::kServedImpression,
+                            mojom::ConfirmationType::kViewedImpression,
+                            mojom::ConfirmationType::kClicked});
+
+  // Act & Assert
+  VerifyOnDidNotConvertAdExpectation();
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+}
+
+TEST_F(CruxAdsConversionsTest,
+       DoNotConvertAdIfThereIsNoMatchingCampaignConversion) {
+  // Arrange
+  const base::test::ScopedFeatureList scoped_feature_list(kConversionsFeature);
+
+  const AdInfo ad = test::BuildAd(mojom::AdType::kNotificationAd,
+                                  /*use_random_uuids=*/false);
+  test::BuildAndSaveCampaignConversion(ad.campaign_id,
+                                       test::kMismatchingUrlPattern,
+                                       /*observation_window=*/base::Days(3));
+  test::RecordAdEvents(ad, {mojom::ConfirmationType::kServedImpression,
+                            mojom::ConfirmationType::kViewedImpression,
+                            mojom::ConfirmationType::kClicked});
+
+  // Act & Assert
+  VerifyOnDidNotConvertAdExpectation();
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+}
+
+TEST_F(CruxAdsConversionsTest,
+       DoNotConvertAdIfAnotherAdHasConvertedWithinTheSameCampaign) {
+  // Arrange
+  const base::test::ScopedFeatureList scoped_feature_list(kConversionsFeature);
+
+  const AdInfo ad_1 = test::BuildAd(mojom::AdType::kNotificationAd,
+                                    /*use_random_uuids=*/false);
+  test::BuildAndSaveCampaignConversion(ad_1.campaign_id,
+                                       test::kMatchingUrlPattern,
+                                       /*observation_window=*/base::Days(3));
+  test::RecordAdEvents(ad_1, {mojom::ConfirmationType::kServedImpression,
+                              mojom::ConfirmationType::kViewedImpression,
+                              mojom::ConfirmationType::kDismissed});
+
+  base::RunLoop run_loop;
+  VerifyOnDidConvertAdExpectation(ad_1, ConversionActionType::kViewThrough,
+                                  run_loop.QuitClosure());
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+  run_loop.Run();
+
+  AdInfo ad_2 = ad_1;
+  ad_2.creative_instance_id = test::kAnotherCreativeInstanceId;
+  test::RecordAdEvents(ad_2, {mojom::ConfirmationType::kServedImpression,
+                              mojom::ConfirmationType::kViewedImpression,
+                              mojom::ConfirmationType::kClicked});
+
+  // Act & Assert
+  VerifyOnDidNotConvertAdExpectation();
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+}
+
+TEST_F(CruxAdsConversionsTest, DoNotConvertAdIfUrlPatternDoesNotMatch) {
+  // Arrange
+  const base::test::ScopedFeatureList scoped_feature_list(kConversionsFeature);
+
+  const AdInfo ad = test::BuildAd(mojom::AdType::kNotificationAd,
+                                  /*use_random_uuids=*/false);
+  test::BuildAndSaveCampaignConversion(ad.campaign_id,
+                                       test::kMismatchingUrlPattern,
+                                       /*observation_window=*/base::Days(3));
+  test::RecordAdEvents(ad, {mojom::ConfirmationType::kServedImpression,
+                            mojom::ConfirmationType::kViewedImpression,
+                            mojom::ConfirmationType::kDismissed});
+
+  // Act & Assert
+  VerifyOnDidNotConvertAdExpectation();
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+}
+
+TEST_F(CruxAdsConversionsTest,
+       ConvertAdIfCampaignConversionIsOnTheCuspOfExpiring) {
+  // Arrange
+  const base::test::ScopedFeatureList scoped_feature_list(kConversionsFeature);
+
+  const AdInfo ad = test::BuildAd(mojom::AdType::kNotificationAd,
+                                  /*use_random_uuids=*/false);
+  test::BuildAndSaveCampaignConversion(ad.campaign_id,
+                                       test::kMatchingUrlPattern,
+                                       /*observation_window=*/base::Days(3));
+  test::RecordAdEvent(ad, mojom::ConfirmationType::kViewedImpression);
+
+  AdvanceClockBy(base::Days(3) - base::Milliseconds(1));
+
+  // Act & Assert
+  base::RunLoop run_loop;
+  VerifyOnDidConvertAdExpectation(ad, ConversionActionType::kViewThrough,
+                                  run_loop.QuitClosure());
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+  run_loop.Run();
+}
+
+TEST_F(CruxAdsConversionsTest,
+       DoNotConvertAdIfTheCampaignConversionHasExpired) {
+  // Arrange
+  const base::test::ScopedFeatureList scoped_feature_list(kConversionsFeature);
+
+  const AdInfo ad = test::BuildAd(mojom::AdType::kNotificationAd,
+                                  /*use_random_uuids=*/false);
+  test::BuildAndSaveCampaignConversion(ad.campaign_id,
+                                       test::kMatchingUrlPattern,
+                                       /*observation_window=*/base::Days(3));
+  test::RecordAdEvent(ad, mojom::ConfirmationType::kViewedImpression);
+
+  AdvanceClockBy(base::Days(3));
+
+  // Act & Assert
+  VerifyOnDidNotConvertAdExpectation();
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+}
+
+TEST_F(CruxAdsConversionsTest,
+       ConvertAdIfObservationWindowIsOnTheCuspOfTheAdEventsTimeWindow) {
+  // Arrange
+  base::test::ScopedFeatureList scoped_feature_list;
+  scoped_feature_list.InitAndEnableFeatureWithParameters(
+      kConversionsFeature, {{"ad_events_time_window", "30d"}});
+
+  const AdInfo ad = test::BuildAd(mojom::AdType::kNotificationAd,
+                                  /*use_random_uuids=*/false);
+  test::BuildAndSaveCampaignConversion(ad.campaign_id,
+                                       test::kMatchingUrlPattern,
+                                       /*observation_window=*/base::Days(30));
+  test::RecordAdEvent(ad, mojom::ConfirmationType::kViewedImpression);
+
+  AdvanceClockBy(base::Days(30) - base::Milliseconds(1));
+
+  // Act & Assert
+  base::RunLoop run_loop;
+  VerifyOnDidConvertAdExpectation(ad, ConversionActionType::kViewThrough,
+                                  run_loop.QuitClosure());
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+  run_loop.Run();
+}
+
+TEST_F(CruxAdsConversionsTest,
+       DoNotConvertAdIfTheAdEventsTimeWindowHasBeenExceeded) {
+  // Arrange
+  base::test::ScopedFeatureList scoped_feature_list;
+  scoped_feature_list.InitAndEnableFeatureWithParameters(
+      kConversionsFeature, {{"ad_events_time_window", "1d"}});
+
+  const AdInfo ad = test::BuildAd(mojom::AdType::kNotificationAd,
+                                  /*use_random_uuids=*/false);
+  // The observation window is longer than the ad events time window, so the
+  // ad event should be purged from the ad events fetch before the
+  // observation window is ever checked.
+  test::BuildAndSaveCampaignConversion(ad.campaign_id,
+                                       test::kMatchingUrlPattern,
+                                       /*observation_window=*/base::Days(3));
+  test::RecordAdEvent(ad, mojom::ConfirmationType::kViewedImpression);
+
+  AdvanceClockBy(base::Days(1));
+
+  // Act & Assert
+  VerifyOnDidNotConvertAdExpectation();
+  conversions_->MaybeConvert(test::BuildDefaultConversionRedirectChain());
+}
+
+}  // namespace crux_ads

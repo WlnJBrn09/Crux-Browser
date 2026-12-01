@@ -12,16 +12,16 @@
   <release seq="1">
     <structures fallback_to_low_resolution="true">
       <if expr="is_win">
-        <structure type="chrome_scaled_image" name="IDR_BRAVE_BOOKMARK_FOLDER_CLOSED_DARK" file="brave_bookmark_folder_closed_win_dark.png" />
-        <structure type="chrome_scaled_image" name="IDR_BRAVE_BOOKMARK_FOLDER_CLOSED_LIGHT" file="brave_bookmark_folder_closed_win_light.png" />
+        <structure type="chrome_scaled_image" name="IDR_CRUX_BOOKMARK_FOLDER_CLOSED_DARK" file="crux_bookmark_folder_closed_win_dark.png" />
+        <structure type="chrome_scaled_image" name="IDR_CRUX_BOOKMARK_FOLDER_CLOSED_LIGHT" file="crux_bookmark_folder_closed_win_light.png" />
       </if>
       <if expr="is_linux">
-        <structure type="chrome_scaled_image" name="IDR_BRAVE_BOOKMARK_FOLDER_CLOSED_DARK" file="brave_bookmark_folder_closed_lin_dark.png" />
-        <structure type="chrome_scaled_image" name="IDR_BRAVE_BOOKMARK_FOLDER_CLOSED_LIGHT" file="brave_bookmark_folder_closed_lin_light.png" />
+        <structure type="chrome_scaled_image" name="IDR_CRUX_BOOKMARK_FOLDER_CLOSED_DARK" file="crux_bookmark_folder_closed_lin_dark.png" />
+        <structure type="chrome_scaled_image" name="IDR_CRUX_BOOKMARK_FOLDER_CLOSED_LIGHT" file="crux_bookmark_folder_closed_lin_light.png" />
       </if>
       <if expr="not is_win and not is_linux">
-        <structure type="chrome_scaled_image" name="IDR_BRAVE_BOOKMARK_FOLDER_CLOSED_DARK" file="brave_bookmark_folder_closed_dark.png" />
-        <structure type="chrome_scaled_image" name="IDR_BRAVE_BOOKMARK_FOLDER_CLOSED_LIGHT" file="brave_bookmark_folder_closed_light.png" />
+        <structure type="chrome_scaled_image" name="IDR_CRUX_BOOKMARK_FOLDER_CLOSED_DARK" file="crux_bookmark_folder_closed_dark.png" />
+        <structure type="chrome_scaled_image" name="IDR_CRUX_BOOKMARK_FOLDER_CLOSED_LIGHT" file="crux_bookmark_folder_closed_light.png" />
       </if>
     </structures>
   </release>

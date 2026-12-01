@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_GCM_DRIVER_GCM_DRIVER_DESKTOP_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_GCM_DRIVER_GCM_DRIVER_DESKTOP_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_GCM_DRIVER_GCM_DRIVER_DESKTOP_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_GCM_DRIVER_GCM_DRIVER_DESKTOP_H_
 
 #include <components/gcm_driver/gcm_driver_desktop.h>  // IWYU pragma: export
 
 namespace gcm {
 
-class BraveGCMDriverDesktop : public GCMDriverDesktop {
+class CruxGCMDriverDesktop : public GCMDriverDesktop {
  public:
   using GCMDriverDesktop::GCMDriverDesktop;
-  ~BraveGCMDriverDesktop() override;
+  ~CruxGCMDriverDesktop() override;
 
   void SetEnabled(bool enabled) override;
 
@@ -28,4 +28,4 @@ class BraveGCMDriverDesktop : public GCMDriverDesktop {
 
 }  // namespace gcm
 
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_GCM_DRIVER_GCM_DRIVER_DESKTOP_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_GCM_DRIVER_GCM_DRIVER_DESKTOP_H_

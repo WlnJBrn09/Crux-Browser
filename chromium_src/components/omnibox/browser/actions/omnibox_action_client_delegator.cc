@@ -3,16 +3,16 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/commander/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/commander/common/buildflags/buildflags.h"
 
 #if BUILDFLAG(ENABLE_COMMANDER)
-#include "brave/components/commander/browser/commander_frontend_delegate.h"
+#include "crux/components/commander/browser/commander_frontend_delegate.h"
 #endif  // BUILDFLAG(ENABLE_COMMANDER)
 
 #include <components/omnibox/browser/actions/omnibox_action_client_delegator.cc>
 
-// Brave adds these methods to OmniboxAction::Client; forward them to the
+// Crux adds these methods to OmniboxAction::Client; forward them to the
 // delegate like every other Client method. Declared via the plaster for
 // omnibox_action_client_delegator.h.
 #if BUILDFLAG(ENABLE_COMMANDER)

@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/crash_report_permission_ask_dialog_view.h"
+#include "crux/browser/ui/views/crash_report_permission_ask_dialog_view.h"
 
 #include <memory>
 #include <utility>
 
 #include "base/functional/bind.h"
 #include "base/task/sequenced_task_runner.h"
-#include "brave/app/vector_icons/vector_icons.h"
-#include "brave/browser/ui/color/brave_color_id.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/app/vector_icons/vector_icons.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/metrics/metrics_reporting_state.h"
 #include "chrome/browser/ui/browser_window.h"
@@ -38,13 +38,13 @@
 #include "ui/views/layout/box_layout.h"
 #include "ui/views/layout/fill_layout.h"
 
-namespace brave {
+namespace crux {
 
 void ShowCrashReportPermissionAskDialog(BrowserWindowInterface* browser) {
   CrashReportPermissionAskDialogView::Show(browser);
 }
 
-}  // namespace brave
+}  // namespace crux
 
 namespace {
 
@@ -122,7 +122,7 @@ void CrashReportPermissionAskDialogView::CreateChildViews() {
       header->AddChildView(std::make_unique<views::ImageView>());
   header_image->SetImageSize(gfx::Size(kIconSize, kIconSize));
   header_image->SetImage(
-      ui::ImageModel::FromVectorIcon(kBraveSadIcon, kColorIconBase, kIconSize));
+      ui::ImageModel::FromVectorIcon(kCruxSadIcon, kColorIconBase, kIconSize));
 
   const std::u16string header_browser_name = l10n_util::GetStringUTF16(
       IDS_CRASH_REPORT_PERMISSION_ASK_DIALOG_HEADER_TEXT_BROWSER_NAME_PART);

@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_AI_CHAT_TOOLS_ATTACH_WORKSPACE_TOOL_H_
-#define BRAVE_BROWSER_AI_CHAT_TOOLS_ATTACH_WORKSPACE_TOOL_H_
+#ifndef CRUX_BROWSER_AI_CHAT_TOOLS_ATTACH_WORKSPACE_TOOL_H_
+#define CRUX_BROWSER_AI_CHAT_TOOLS_ATTACH_WORKSPACE_TOOL_H_
 
 #include <cstddef>
 #include <string>
@@ -12,8 +12,8 @@
 
 #include "base/memory/raw_ref.h"
 #include "base/memory/weak_ptr.h"
-#include "brave/components/ai_chat/core/browser/tools/tool.h"
-#include "brave/components/ai_chat/core/browser/types.h"
+#include "crux/components/ai_chat/core/browser/tools/tool.h"
+#include "crux/components/ai_chat/core/browser/types.h"
 
 namespace content {
 class BrowserContext;
@@ -67,4 +67,4 @@ class AttachWorkspaceTool : public Tool {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_BROWSER_AI_CHAT_TOOLS_ATTACH_WORKSPACE_TOOL_H_
+#endif  // CRUX_BROWSER_AI_CHAT_TOOLS_ATTACH_WORKSPACE_TOOL_H_

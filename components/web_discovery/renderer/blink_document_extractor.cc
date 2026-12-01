@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/web_discovery/renderer/blink_document_extractor.h"
+#include "crux/components/web_discovery/renderer/blink_document_extractor.h"
 
 #include <string>
 #include <utility>
@@ -74,7 +74,7 @@ BlinkDocumentExtractor::~BlinkDocumentExtractor() = default;
 void BlinkDocumentExtractor::QueryElementAttributes(
     std::vector<mojom::SelectRequestPtr> requests,
     QueryElementAttributesCallback callback) {
-  SCOPED_UMA_HISTOGRAM_TIMER_MICROS("Brave.WebDiscovery.BlinkDocumentExtract");
+  SCOPED_UMA_HISTOGRAM_TIMER_MICROS("Crux.WebDiscovery.BlinkDocumentExtract");
   blink::WebDocument document = render_frame_->GetWebFrame()->GetDocument();
   std::vector<mojom::AttributeResultPtr> results;
   for (const auto& request : requests) {

@@ -4,10 +4,10 @@ rubric: webui
 severity: regression
 ---
 
-**Rule.** A new `*_lit.ts` copy of a Polymer mixin or file Brave patches carries
-Brave's patch too.
+**Rule.** A new `*_lit.ts` copy of a Polymer mixin or file Crux patches carries
+Crux's patch too.
 
-**Why.** Elements that migrate to the Lit copy lose what Brave's patch added to
+**Why.** Elements that migrate to the Lit copy lose what Crux's patch added to
 the Polymer one, without any error.
 
 **How to check.** Compare the range's new Lit files
@@ -18,6 +18,6 @@ import its `*MixinLit`: check that twin the same way, once per twin.
 
 ## Examples
 
-- `SiteSettingsMixinLit` and `braveCookieType`.
+- `SiteSettingsMixinLit` and `cruxCookieType`.
 - M160, 8168.0: `site-entry` moves onto `SiteSettingsMixinLit`, which still
-  lacks `braveCookieType`.
+  lacks `cruxCookieType`.

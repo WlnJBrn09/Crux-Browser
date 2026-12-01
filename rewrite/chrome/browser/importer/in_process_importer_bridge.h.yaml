@@ -5,10 +5,10 @@
 
 substitutions:
   - description: |-
-      Friend BraveInProcessImporterBridge.
+      Friend CruxInProcessImporterBridge.
 
-      The Brave bridge subclass needs access to the base's private members to
-      forward Brave-specific imported data.
+      The Crux bridge subclass needs access to the base's private members to
+      forward Crux-specific imported data.
     add_friend:
       class_name: InProcessImporterBridge
-      friend_type: class BraveInProcessImporterBridge
+      friend_type: class CruxInProcessImporterBridge

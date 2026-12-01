@@ -1,5 +1,5 @@
 diff --git a/components/download/internal/common/download_item_impl.cc b/components/download/internal/common/download_item_impl.cc
-index 91eb2937f65e11471ddc1bc872f459dec20b2e3a..acb772f441bdb69eb522ff4e0ca850b9a5cd9409 100644
+index 91eb2937f65e11471ddc1bc872f459dec20b2e3a..502c0329cc59300b00399ca360d59837d5f869ae 100644
 --- a/components/download/internal/common/download_item_impl.cc
 +++ b/components/download/internal/common/download_item_impl.cc
 @@ -2058,8 +2058,8 @@ void DownloadItemImpl::OnDownloadCompleting() {
@@ -9,7 +9,7 @@ index 91eb2937f65e11471ddc1bc872f459dec20b2e3a..acb772f441bdb69eb522ff4e0ca850b9
 -          delegate_->IsOffTheRecord() ? GURL() : GetURL(),
 -          delegate_->IsOffTheRecord() ? GURL() : GetReferrerUrl(),
 +          GURL(),  // Never leak download URLs in metadata.
-+          GURL(),  // See brave-browser#2766.
++          GURL(),  // See crux-browser#2766.
            delegate_->IsOffTheRecord() ? std::nullopt : GetRequestInitiator(),
            std::move(quarantine), std::move(rename_callback)));
  }

@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_IMAGE_METADATA_STRIPPER_FILE_UPLOAD_CONTROLLER_H_
-#define BRAVE_BROWSER_IMAGE_METADATA_STRIPPER_FILE_UPLOAD_CONTROLLER_H_
+#ifndef CRUX_BROWSER_IMAGE_METADATA_STRIPPER_FILE_UPLOAD_CONTROLLER_H_
+#define CRUX_BROWSER_IMAGE_METADATA_STRIPPER_FILE_UPLOAD_CONTROLLER_H_
 
 #include <memory>
 #include <optional>
@@ -17,7 +17,7 @@
 #include "base/sequence_checker.h"
 #include "base/task/sequenced_task_runner.h"
 #include "base/threading/sequence_bound.h"
-#include "brave/components/image_metadata_stripper/image_metadata_stripper.h"
+#include "crux/components/image_metadata_stripper/image_metadata_stripper.h"
 #include "chrome/browser/ui/tabs/contents_observing_tab_feature.h"
 #include "ui/base/unowned_user_data/scoped_unowned_user_data.h"
 
@@ -35,14 +35,14 @@ namespace image_metadata_stripper {
 // Name of the directory, directly under the user data directory, that holds
 // the stripped copies of uploaded images. On macOS, for example:
 //
-//   ~/Library/Application Support/BraveSoftware/Brave-Browser/
+//   ~/Library/Application Support/CruxSoftware/Crux-Browser/
 //     ImageMetadataStripperTemp/
-//       brave_image_stripXXXXXX/    <- one per tab
+//       crux_image_stripXXXXXX/    <- one per tab
 //         0/photo.jpg               <- one per stripped image
 //         1/photo.jpg
 //         2/screenshot.jpg
 //         ...
-//       brave_image_stripYYYYYY/
+//       crux_image_stripYYYYYY/
 //         0/image.jpg
 //         ...
 //
@@ -60,7 +60,7 @@ inline constexpr base::FilePath::CharType kStripperRootDirName[] =
 // Prefix of the temporary root a `FileUploadController` creates under
 // `kStripperRootDirName` for the copies it makes.
 inline constexpr base::FilePath::CharType kStripTempDirPrefix[] =
-    FILE_PATH_LITERAL("brave_image_strip");
+    FILE_PATH_LITERAL("crux_image_strip");
 
 // Makes the stripped copies of the images a tab uploads, and deletes them when
 // the primary page changes, the tab closes, or its contents are discarded.
@@ -78,14 +78,14 @@ class FileUploadController : public tabs::ContentsObservingTabFeature {
   FileUploadController(const FileUploadController&) = delete;
   FileUploadController& operator=(const FileUploadController&) = delete;
 
-  // The ownership of this controller is handled by BraveTabFeatures. Clients
+  // The ownership of this controller is handled by CruxTabFeatures. Clients
   // must never assume ownership themselves.
   static FileUploadController* From(tabs::TabInterface* tab);
 
   // This will throw an error if |tab| already has a valid instance of
   // FileUploadController already present. This must never be called by any
   // other client than the owner of the FileUploadController which is
-  // BraveTabFeatures.
+  // CruxTabFeatures.
   static std::unique_ptr<FileUploadController> MaybeCreate(
       tabs::TabInterface& tab);
 
@@ -142,4 +142,4 @@ class FileUploadController : public tabs::ContentsObservingTabFeature {
 };
 }  // namespace image_metadata_stripper
 
-#endif  // BRAVE_BROWSER_IMAGE_METADATA_STRIPPER_FILE_UPLOAD_CONTROLLER_H_
+#endif  // CRUX_BROWSER_IMAGE_METADATA_STRIPPER_FILE_UPLOAD_CONTROLLER_H_

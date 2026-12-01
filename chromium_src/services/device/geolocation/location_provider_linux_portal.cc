@@ -13,7 +13,7 @@
 
 namespace device {
 
-// Brave defaults `kLocationProviderManagerParam` to `kPlatformOnly`, which on
+// Crux defaults `kLocationProviderManagerParam` to `kPlatformOnly`, which on
 // Linux now selects `LocationProviderLinuxPortal`. That provider is driven on
 // the geolocation thread, but issues D-Bus calls on the shared session bus,
 // whose origin thread is the UI thread, so it CHECKs in

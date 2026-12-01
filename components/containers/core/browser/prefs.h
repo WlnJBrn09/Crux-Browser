@@ -3,14 +3,14 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_CONTAINERS_CORE_BROWSER_PREFS_H_
-#define BRAVE_COMPONENTS_CONTAINERS_CORE_BROWSER_PREFS_H_
+#ifndef CRUX_COMPONENTS_CONTAINERS_CORE_BROWSER_PREFS_H_
+#define CRUX_COMPONENTS_CONTAINERS_CORE_BROWSER_PREFS_H_
 
 #include <string_view>
 #include <vector>
 
 #include "base/values.h"
-#include "brave/components/containers/core/mojom/containers.mojom-forward.h"
+#include "crux/components/containers/core/mojom/containers.mojom-forward.h"
 
 class PrefService;
 
@@ -63,4 +63,4 @@ base::ListValue ConvertContainersToListValue(
 
 }  // namespace containers
 
-#endif  // BRAVE_COMPONENTS_CONTAINERS_CORE_BROWSER_PREFS_H_
+#endif  // CRUX_COMPONENTS_CONTAINERS_CORE_BROWSER_PREFS_H_

@@ -4,13 +4,13 @@
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/extensions/updater/features.h"
+#include "crux/browser/extensions/updater/features.h"
 
 #include <chrome/browser/extensions/updater/extension_updater_unittest.cc>
 
-// `kBraveAutoUpdateExtensions` is enabled by default but can be disabled via
-// CLI using --disable-features=BraveAutoUpdateExtensions or by toggling:
-// brave://flags/#brave-user-extension-auto-update
+// `kCruxAutoUpdateExtensions` is enabled by default but can be disabled via
+// CLI using --disable-features=CruxAutoUpdateExtensions or by toggling:
+// crux://flags/#crux-user-extension-auto-update
 //
 // These tests checking the two methods that we patch to allow disabling.
 // Manually initiated updates (ex: CheckNow) are unaffected.
@@ -19,9 +19,9 @@ namespace extensions {
 
 // When the feature is disabled, Start() must not schedule any update checks.
 // Specifically, CheckSoon() must not be called, and no update should start.
-TEST_F(ExtensionUpdaterTest, BraveExtensionAutoUpdateDisabledStart) {
+TEST_F(ExtensionUpdaterTest, CruxExtensionAutoUpdateDisabledStart) {
   base::test::ScopedFeatureList feature_list;
-  feature_list.InitAndDisableFeature(features::kBraveAutoUpdateExtensions);
+  feature_list.InitAndDisableFeature(features::kCruxAutoUpdateExtensions);
 
   ExtensionDownloaderTestHelper helper;
   TestDownloaderFactory factory(helper.url_loader_factory());
@@ -43,9 +43,9 @@ TEST_F(ExtensionUpdaterTest, BraveExtensionAutoUpdateDisabledStart) {
 // When the feature is disabled, NextCheck() must not trigger CheckNow() or
 // reschedule itself. SimulateTimerFired() calls NextCheck() directly, as if
 // the scheduler fired, so Start() need only set alive_ = true.
-TEST_F(ExtensionUpdaterTest, BraveExtensionAutoUpdateDisabledNextCheck) {
+TEST_F(ExtensionUpdaterTest, CruxExtensionAutoUpdateDisabledNextCheck) {
   base::test::ScopedFeatureList feature_list;
-  feature_list.InitAndDisableFeature(features::kBraveAutoUpdateExtensions);
+  feature_list.InitAndDisableFeature(features::kCruxAutoUpdateExtensions);
 
   ExtensionDownloaderTestHelper helper;
   TestDownloaderFactory factory(helper.url_loader_factory());

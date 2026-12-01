@@ -13,24 +13,24 @@
 #include "base/test/test_future.h"
 #include "base/time/time.h"
 #include "base/values.h"
-#include "brave/browser/brave_account/brave_account_service_factory.h"
-#include "brave/browser/email_aliases/email_aliases_service_factory.h"
-#include "brave/browser/ui/email_aliases/email_aliases_controller.h"
-#include "brave/browser/ui/webui/brave_settings_ui.h"
-#include "brave/components/brave_account/brave_account_encryption.h"
-#include "brave/components/brave_account/brave_account_service.h"
-#include "brave/components/brave_account/endpoints/auth_validate.h"
-#include "brave/components/brave_account/endpoints/login_finalize.h"
-#include "brave/components/brave_account/endpoints/login_init.h"
-#include "brave/components/brave_account/endpoints/service_token.h"
-#include "brave/components/brave_account/features.h"
-#include "brave/components/brave_account/mojom/brave_account.mojom.h"
-#include "brave/components/constants/brave_paths.h"
-#include "brave/components/email_aliases/email_aliases_api.h"
-#include "brave/components/email_aliases/email_aliases_service.h"
-#include "brave/components/email_aliases/features.h"
-#include "brave/components/email_aliases/pref_names.h"
-#include "brave/components/endpoint_client/test_support.h"
+#include "crux/browser/crux_account/crux_account_service_factory.h"
+#include "crux/browser/email_aliases/email_aliases_service_factory.h"
+#include "crux/browser/ui/email_aliases/email_aliases_controller.h"
+#include "crux/browser/ui/webui/crux_settings_ui.h"
+#include "crux/components/crux_account/crux_account_encryption.h"
+#include "crux/components/crux_account/crux_account_service.h"
+#include "crux/components/crux_account/endpoints/auth_validate.h"
+#include "crux/components/crux_account/endpoints/login_finalize.h"
+#include "crux/components/crux_account/endpoints/login_init.h"
+#include "crux/components/crux_account/endpoints/service_token.h"
+#include "crux/components/crux_account/features.h"
+#include "crux/components/crux_account/mojom/crux_account.mojom.h"
+#include "crux/components/constants/crux_paths.h"
+#include "crux/components/email_aliases/email_aliases_api.h"
+#include "crux/components/email_aliases/email_aliases_service.h"
+#include "crux/components/email_aliases/features.h"
+#include "crux/components/email_aliases/pref_names.h"
+#include "crux/components/endpoint_client/test_support.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/renderer_context_menu/render_view_context_menu.h"
 #include "chrome/browser/renderer_context_menu/render_view_context_menu_browsertest_util.h"
@@ -39,7 +39,7 @@
 #include "chrome/browser/ui/views/bubble/webui_bubble_manager.h"
 #include "chrome/test/base/in_process_browser_test.h"
 #include "chrome/test/base/ui_test_utils.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/keyed_service/core/keyed_service.h"
 #include "components/os_crypt/async/browser/test_utils.h"
 #include "components/prefs/pref_service.h"
@@ -70,10 +70,10 @@ constexpr char kSuccessEmail[] = "success@domain.com";
 
 void MockLoginResponses(
     network::TestURLLoaderFactory& test_url_loader_factory) {
-  using brave_account::endpoints::AuthValidate;
-  using brave_account::endpoints::LoginFinalize;
-  using brave_account::endpoints::LoginInit;
-  using brave_account::endpoints::ServiceToken;
+  using crux_account::endpoints::AuthValidate;
+  using crux_account::endpoints::LoginFinalize;
+  using crux_account::endpoints::LoginInit;
+  using crux_account::endpoints::ServiceToken;
 
   endpoint_client::MockResponseFor<LoginInit>(
       test_url_loader_factory,
@@ -150,25 +150,25 @@ std::unique_ptr<net::test_server::HttpResponse> ManageHandler(
 class EmailAliasesBrowserTestBase : public InProcessBrowserTest {
  public:
   EmailAliasesBrowserTestBase() {
-    BraveSettingsUI::ShouldExposeElementsForTesting() = true;
+    CruxSettingsUI::ShouldExposeElementsForTesting() = true;
     os_crypt_async_ = os_crypt_async::GetTestOSCryptAsyncForTesting(true);
   }
 
   ~EmailAliasesBrowserTestBase() override {
-    BraveSettingsUI::ShouldExposeElementsForTesting() = false;
+    CruxSettingsUI::ShouldExposeElementsForTesting() = false;
     EmailAliasesController::DisableAutoCloseBubbleForTesting(false);
   }
 
   void SetUpBrowserContextKeyedServices(
       content::BrowserContext* context) override {
     if (base::FeatureList::IsEnabled(
-            brave_account::features::BraveAccountFeatureForTesting())) {
-      brave_account::BraveAccountServiceFactory::GetInstance()
+            crux_account::features::CruxAccountFeatureForTesting())) {
+      crux_account::CruxAccountServiceFactory::GetInstance()
           ->SetTestingFactory(
               context,
               base::BindLambdaForTesting([this](content::BrowserContext* ctx)
                                              -> std::unique_ptr<KeyedService> {
-                return std::make_unique<brave_account::BraveAccountService>(
+                return std::make_unique<crux_account::CruxAccountService>(
                     Profile::FromBrowserContext(ctx)->GetPrefs(),
                     test_url_loader_factory_.GetSafeWeakWrapper(),
                     os_crypt_async_.get());
@@ -179,28 +179,28 @@ class EmailAliasesBrowserTestBase : public InProcessBrowserTest {
   void SetUpOnMainThread() override {
     https_server_.RegisterRequestHandler(base::BindRepeating(&ManageHandler));
     https_server_.ServeFilesFromDirectory(
-        base::PathService::CheckedGet(brave::DIR_TEST_DATA));
+        base::PathService::CheckedGet(crux::DIR_TEST_DATA));
 
     https_server_.StartAcceptingConnections();
     mock_cert_verifier_.mock_cert_verifier()->set_default_result(net::OK);
 
     if (features::IsEmailAliasesEnabled()) {
       // Skip the promo as it is tested in
-      // BraveBrowserCommandControllerWithEmailAliasesTest.
+      // CruxBrowserCommandControllerWithEmailAliasesTest.
       user_prefs::UserPrefs::Get(browser()->GetProfile())
           ->SetBoolean(prefs::kPromoShown, true);
 
-      brave_account::BraveAccountServiceFactory::GetFor(browser()->GetProfile())
+      crux_account::CruxAccountServiceFactory::GetFor(browser()->GetProfile())
           ->BindInterface(authentication_.BindNewPipeAndPassReceiver());
     }
   }
 
-  void SetBraveAccountLoggedIn() {
+  void SetCruxAccountLoggedIn() {
     MockLoginResponses(test_url_loader_factory_);
 
     base::test::TestFuture<
-        base::expected<brave_account::mojom::LoginStep1ResultPtr,
-                       brave_account::mojom::LoginErrorPtr>>
+        base::expected<crux_account::mojom::LoginStep1ResultPtr,
+                       crux_account::mojom::LoginErrorPtr>>
         login_step1_future;
     authentication_->LoginStep1(kSuccessEmail, "serialized_ke1",
                                 login_step1_future.GetCallback());
@@ -208,8 +208,8 @@ class EmailAliasesBrowserTestBase : public InProcessBrowserTest {
     ASSERT_TRUE(login_step1_result.has_value());
 
     base::test::TestFuture<
-        base::expected<brave_account::mojom::LoginStep2ResultPtr,
-                       brave_account::mojom::LoginErrorPtr>>
+        base::expected<crux_account::mojom::LoginStep2ResultPtr,
+                       crux_account::mojom::LoginErrorPtr>>
         login_step2_future;
     authentication_->LoginStep2(login_step1_result.value()->encryptedLoginToken,
                                 "client_mac", login_step2_future.GetCallback());
@@ -219,7 +219,7 @@ class EmailAliasesBrowserTestBase : public InProcessBrowserTest {
         [this]() { return email_aliases_service()->IsAuthenticated(); }));
   }
 
-  void SetBraveAccountLoggedOut() {
+  void SetCruxAccountLoggedOut() {
     authentication_->LogOut();
 
     ASSERT_TRUE(base::test::RunUntil(
@@ -408,7 +408,7 @@ class EmailAliasesBrowserTestBase : public InProcessBrowserTest {
   content::ContentMockCertVerifier mock_cert_verifier_;
   net::EmbeddedTestServer https_server_{net::EmbeddedTestServer::TYPE_HTTPS};
   network::TestURLLoaderFactory test_url_loader_factory_;
-  mojo::Remote<brave_account::mojom::Authentication> authentication_;
+  mojo::Remote<crux_account::mojom::Authentication> authentication_;
   std::unique_ptr<os_crypt_async::OSCryptAsync> os_crypt_async_;
 };
 
@@ -417,7 +417,7 @@ class EmailAliasesBrowserTest : public EmailAliasesBrowserTestBase {
   EmailAliasesBrowserTest() {
     feature_list_.InitWithFeatures(
         {{email_aliases::features::kEmailAliases},
-         brave_account::features::BraveAccountFeatureForTesting()},
+         crux_account::features::CruxAccountFeatureForTesting()},
         {});
   }
 
@@ -475,7 +475,7 @@ IN_PROC_BROWSER_TEST_F(EmailAliasesBrowserTest, ContextMenuNotAuthorized) {
 }
 
 IN_PROC_BROWSER_TEST_F(EmailAliasesBrowserTest, ContextMenuAuthorized) {
-  SetBraveAccountLoggedIn();
+  SetCruxAccountLoggedIn();
   Navigate(GURL("https://a.test/email_aliases/inputs.html"));
   InjectHelpers(ActiveWebContents());
 
@@ -504,7 +504,7 @@ IN_PROC_BROWSER_TEST_F(EmailAliasesBrowserTest, ContextMenuAuthorized) {
 }
 
 IN_PROC_BROWSER_TEST_F(EmailAliasesBrowserTest, ContextMenuAuthorizedManage) {
-  SetBraveAccountLoggedIn();
+  SetCruxAccountLoggedIn();
 
   const GURL settings_page("chrome://settings/email-aliases");
 
@@ -534,7 +534,7 @@ IN_PROC_BROWSER_TEST_F(EmailAliasesBrowserTest, ContextMenuAuthorizedManage) {
 }
 
 IN_PROC_BROWSER_TEST_F(EmailAliasesBrowserTest, ContextMenuAuthorizedCancel) {
-  SetBraveAccountLoggedIn();
+  SetCruxAccountLoggedIn();
 
   Navigate(GURL("https://a.test/email_aliases/inputs.html"));
   InjectHelpers(ActiveWebContents());
@@ -563,7 +563,7 @@ IN_PROC_BROWSER_TEST_F(EmailAliasesBrowserTest, ContextMenuAuthorizedCancel) {
 IN_PROC_BROWSER_TEST_F(EmailAliasesBrowserTest, LogInLogOut) {
   browser()->GetProfile()->GetPrefs()->SetBoolean(prefs::kPromoShown, false);
 
-  SetBraveAccountLoggedIn();
+  SetCruxAccountLoggedIn();
 
   // Login stops promo showing.
   EXPECT_TRUE(
@@ -575,14 +575,14 @@ IN_PROC_BROWSER_TEST_F(EmailAliasesBrowserTest, LogInLogOut) {
   Wait("#create-new-item-button");
   Wait("settings-toggle-button[icon='email-shield']");
 
-  SetBraveAccountLoggedOut();
+  SetCruxAccountLoggedOut();
   WaitDisappear("#create-new-item-button");  // Settings in sing-in state.
   // Still showing the toggle.
   Wait("settings-toggle-button[icon='email-shield']");
   EXPECT_TRUE(
       browser()->GetProfile()->GetPrefs()->GetBoolean(prefs::kPromoShown));
 
-  SetBraveAccountLoggedIn();
+  SetCruxAccountLoggedIn();
   Wait("#create-new-item-button");  // Logged-in state.
 }
 

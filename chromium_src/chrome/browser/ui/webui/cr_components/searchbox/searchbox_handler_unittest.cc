@@ -5,20 +5,20 @@
 
 #include "chrome/browser/ui/webui/cr_components/searchbox/searchbox_handler.h"
 
-#include "brave/components/vector_icons/vector_icons.h"
+#include "crux/components/vector_icons/vector_icons.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
-TEST(BraveSearchboxHandlerTest, LeoIconsMapToBraveResources) {
+TEST(CruxSearchboxHandlerTest, LeoIconsMapToCruxResources) {
   // `OpenHereAction`'s icon.
   EXPECT_EQ(SearchboxHandler::VectorIconToResourceName(kLeoWindowTabNewIcon),
-            "//resources/brave-icons/window-tab-new.svg");
-  // The Ask Brave Search starter pack's icon.
+            "//resources/crux-icons/window-tab-new.svg");
+  // The Ask Crux Search starter pack's icon.
   EXPECT_EQ(
       SearchboxHandler::VectorIconToResourceName(kLeoMessageBubbleAskIcon),
-      "//resources/brave-icons/message-bubble-ask.svg");
+      "//resources/crux-icons/message-bubble-ask.svg");
 }
 
-TEST(BraveSearchboxHandlerTest, IconWithoutResourceFallsBackToDefault) {
+TEST(CruxSearchboxHandlerTest, IconWithoutResourceFallsBackToDefault) {
   // Commander matches use an icon with no resource, which would otherwise hit
   // `DUMP_WILL_BE_NOTREACHED`, fatal outside official builds.
   EXPECT_EQ(SearchboxHandler::VectorIconToResourceName(kLeoCaratRightIcon), "");

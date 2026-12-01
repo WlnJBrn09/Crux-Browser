@@ -3,10 +3,10 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/skus/renderer/skus_render_frame_observer.h"
+#include "crux/components/skus/renderer/skus_render_frame_observer.h"
 
 #include "base/test/scoped_feature_list.h"
-#include "brave/components/skus/common/features.h"
+#include "crux/components/skus/common/features.h"
 #include "content/public/test/render_view_test.h"
 #include "url/gurl.h"
 
@@ -32,9 +32,9 @@ class JsSkusBrowserTest : public content::RenderViewTest {
 TEST_F(JsSkusBrowserTest, AttachSkus) {
   SkusRenderFrameObserver::Create(GetMainRenderFrame());
   std::u16string command =
-      u"Number((window.chrome !== undefined) && (window.chrome.braveSkus !== "
+      u"Number((window.chrome !== undefined) && (window.chrome.cruxSkus !== "
       u"undefined) && "
-      u"(window.chrome.braveSkus.refresh_order !== undefined))";
+      u"(window.chrome.cruxSkus.refresh_order !== undefined))";
   LoadHTMLWithUrlOverride(R"(<html><body> </body></html>)",
                           "https://account.some.other");
   EXPECT_FALSE(ExecuteJavascript(command));
@@ -42,8 +42,8 @@ TEST_F(JsSkusBrowserTest, AttachSkus) {
   LoadHTMLWithUrlOverride(R"(<html><body> </body></html>)", url.spec());
   EXPECT_TRUE(ExecuteJavascript(command));
   std::u16string overwrite =
-      u"Number((window.chrome.braveSkus = ['test']) && "
-      u"(window.chrome.braveSkus[0] === 'test'))";
+      u"Number((window.chrome.cruxSkus = ['test']) && "
+      u"(window.chrome.cruxSkus[0] === 'test'))";
   EXPECT_FALSE(ExecuteJavascript(overwrite));
   EXPECT_TRUE(ExecuteJavascript(command));
 }

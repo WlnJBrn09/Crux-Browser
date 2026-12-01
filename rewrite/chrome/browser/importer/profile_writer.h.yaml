@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Add AddCreditCard to ProfileWriter.
 
-      Brave imports credit cards, which upstream ProfileWriter has no method to
+      Crux imports credit cards, which upstream ProfileWriter has no method to
       persist; this declares the entry point implemented in the chromium_src
       override.
     add_to_public:

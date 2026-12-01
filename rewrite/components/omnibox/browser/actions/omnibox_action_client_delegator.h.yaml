@@ -5,12 +5,12 @@
 
 substitutions:
   - description: |
-      Declare Brave's OmniboxAction::Client additions on the delegator
+      Declare Crux's OmniboxAction::Client additions on the delegator
 
-      The delegator forwards Client to its delegate but omits Brave's injected
+      The delegator forwards Client to its delegate but omits Crux's injected
       methods, leaving subclasses abstract. They are defined in the chromium_src
       .cc override. Plaster is used instead of a #define because the header pulls
-      in the Brave-overridden omnibox_action.h, which undefs the macro names.
+      in the Crux-overridden omnibox_action.h, which undefs the macro names.
     regex:
       re_pattern: '(~OmniboxActionClientDelegator\(\) override;)'
       replace: |-
@@ -29,13 +29,13 @@ substitutions:
       Include what the substitutions above use
     add_include:
       header:
-        - brave/components/ai_chat/core/common/buildflags/buildflags.h
-        - brave/components/commander/common/buildflags/buildflags.h
+        - crux/components/ai_chat/core/common/buildflags/buildflags.h
+        - crux/components/commander/common/buildflags/buildflags.h
 
   - description: |-
       Include what the substitutions above use in `ENABLE_COMMANDER` builds
     add_after_includes:
       code: |-
         #if BUILDFLAG(ENABLE_COMMANDER)
-        #include "brave/components/commander/browser/commander_frontend_delegate.h"
+        #include "crux/components/commander/browser/commander_frontend_delegate.h"
         #endif  // BUILDFLAG(ENABLE_COMMANDER)

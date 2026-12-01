@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/web_discovery/web_discovery_cta_util.h"
+#include "crux/browser/web_discovery/web_discovery_cta_util.h"
 
 #include "base/check.h"
 #include "base/check_is_test.h"
@@ -11,9 +11,9 @@
 #include "base/no_destructor.h"
 #include "base/time/clock.h"
 #include "base/values.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/constants/url_constants.h"
-#include "brave/components/search_engines/brave_prepopulated_engines.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/constants/url_constants.h"
+#include "crux/components/search_engines/crux_prepopulated_engines.h"
 #include "components/prefs/pref_service.h"
 #include "components/prefs/scoped_user_pref_update.h"
 #include "components/search_engines/template_url.h"
@@ -28,14 +28,14 @@ constexpr char kWebDiscoveryCTAStateCountKey[] = "count";
 constexpr char kWebDiscoveryCTAStateDismissedKey[] = "dismissed";
 constexpr char kWebDiscoveryCTAStateLastDisplayedKey[] = "last_displayed";
 
-bool IsBraveSearchDefault(TemplateURLService* template_service) {
+bool IsCruxSearchDefault(TemplateURLService* template_service) {
   DCHECK(template_service);
 
   auto* template_url = template_service->GetDefaultSearchProvider();
   if (!template_url)
     return false;
   return template_url->prepopulate_id() ==
-         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE;
+         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX;
 }
 
 }  // namespace
@@ -91,7 +91,7 @@ bool ShouldShowWebDiscoveryInfoBar(TemplateURLService* service,
     return false;
   }
 
-  if (!service || !IsBraveSearchDefault(service))
+  if (!service || !IsCruxSearchDefault(service))
     return false;
 
   // Show when |state| is newly created one.

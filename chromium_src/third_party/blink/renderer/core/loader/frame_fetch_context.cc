@@ -8,7 +8,7 @@
 #include "third_party/blink/public/platform/web_content_settings_client.h"
 #include "third_party/blink/renderer/core/frame/local_frame.h"
 
-#define BRAVE_FRAME_FETCH_CONTEXT_ADD_CLIENT_HINTS_IF_NECESSARY \
+#define CRUX_FRAME_FETCH_CONTEXT_ADD_CLIENT_HINTS_IF_NECESSARY \
   const KURL url = request.Url();
 
 #define AllowScript() AllowScript(const KURL& url)
@@ -17,7 +17,7 @@
 #include <third_party/blink/renderer/core/loader/frame_fetch_context.cc>
 #undef AllowScript
 #undef ScriptEnabled
-#undef BRAVE_FRAME_FETCH_CONTEXT_ADD_CLIENT_HINTS_IF_NECESSARY
+#undef CRUX_FRAME_FETCH_CONTEXT_ADD_CLIENT_HINTS_IF_NECESSARY
 
 namespace blink {
 

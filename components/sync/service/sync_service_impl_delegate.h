@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_SYNC_SERVICE_SYNC_SERVICE_IMPL_DELEGATE_H_
-#define BRAVE_COMPONENTS_SYNC_SERVICE_SYNC_SERVICE_IMPL_DELEGATE_H_
+#ifndef CRUX_COMPONENTS_SYNC_SERVICE_SYNC_SERVICE_IMPL_DELEGATE_H_
+#define CRUX_COMPONENTS_SYNC_SERVICE_SYNC_SERVICE_IMPL_DELEGATE_H_
 
 #include <utility>
 
@@ -13,7 +13,7 @@
 
 namespace syncer {
 
-class BraveSyncServiceImpl;
+class CruxSyncServiceImpl;
 
 class SyncServiceImplDelegate {
  public:
@@ -27,14 +27,14 @@ class SyncServiceImplDelegate {
   virtual void GetKnownToSyncHistoryCount(
       base::OnceCallback<void(std::pair<bool, int>)> callback) = 0;
 
-  void set_profile_sync_service(BraveSyncServiceImpl* sync_service_impl) {
+  void set_profile_sync_service(CruxSyncServiceImpl* sync_service_impl) {
     sync_service_impl_ = sync_service_impl;
   }
 
  protected:
-  raw_ptr<BraveSyncServiceImpl> sync_service_impl_ = nullptr;
+  raw_ptr<CruxSyncServiceImpl> sync_service_impl_ = nullptr;
 };
 
 }  // namespace syncer
 
-#endif  // BRAVE_COMPONENTS_SYNC_SERVICE_SYNC_SERVICE_IMPL_DELEGATE_H_
+#endif  // CRUX_COMPONENTS_SYNC_SERVICE_SYNC_SERVICE_IMPL_DELEGATE_H_

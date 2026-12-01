@@ -1,0 +1,895 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="hu">
+<translation id="1026101648481255140">Telepítés folytatása</translation>
+<translation id="7099479769133613710">Indítsa újra a ChromeOS frissítéséhez</translation>
+<translation id="927927138331879799">A Crux a bővítmény ellenőrzését javasolja</translation>
+<translation id="5980195582422109325">Ha valamely webhely a linkek privát módon való előtöltését kéri az oldalán, a Crux a Crux szervereit használja. Ez a művelet elrejti az Ön személyazonosságát az előtöltött webhely elől, de a Crux értesül arról, hogy mely webhelyek töltődnek be előre.</translation>
+<translation id="1065672644894730302">A beállításait nem sikerült olvasni. Egyes funkciókat esetleg nem ér el, és a beállításaiban végrehajtott módosításokat nem menti a rendszer.</translation>
+<translation id="4372385308332345686">Szülőd kikapcsolta a Crux „Engedélyek webhelyek, alkalmazások és bővítmények számára” beállítását.</translation>
+<translation id="3385591666211264678">A Cruxnak hozzáférésre van szüksége az Ön helyi hálózatához a közeli eszközök felfedezéséhez és használatához</translation>
+<translation id="8748788836467712276">Ha egy adott Crux-funkcióra vagy -bővítményre szeretne rákeresni, gépelje be a kapcsolódó gyorsparancsot a címsávba, majd nyomja le a kiválasztott billentyűt.</translation>
+<translation id="6425875260927927303">A Keresés a Cruxmal szolgáltatás megjelenítése a tálcán, valamint a billentyűparancs bekapcsolása</translation>
+<translation id="7400119398225202793">A Crux exportálni szeretné a jelszavakat. Ennek engedélyezéséhez írja be Windows-jelszavát.</translation>
+<translation id="112640046208448578">Azonosíthat dolgokat és helyeket, valamint szöveget másolhat vagy fordíthat le. A Képkereső használatakor a rendszer elküldi az oldal képernyőképét a szervernek. <ph name="LEARN_MORE"/></translation>
+<translation id="1760820139517580881">A Crux az alapértelmezett böngésző</translation>
+<translation id="445496925778466439">Ha ellenőrizni szeretné, hogy jelszavai biztonságban vannak-e az adatvédelmi incidensektől és más biztonsági problémáktól, <ph name="BEGIN_LINK"/>jelentkezzen be a Cruxba<ph name="END_LINK"/>.</translation>
+<translation id="2902908574161502420">Az eszköztáron található „A Crux Kereső oldalsó panelje” gomb új ikont kapott. Kattintson rá, ha kérdéseket szeretne feltenni böngészés közben a Crux Kereső oldalsó paneljével.</translation>
+<translation id="3414942400265732842">Kattintson a Crux-menüre</translation>
+<translation id="3265387852639842086">A Crux Kereső oldalsó paneljének bezárása</translation>
+<translation id="1157985233335035034">A legutóbbi nyelvek</translation>
+<translation id="1184145431117212167">A telepítés meghiúsult, mert az Ön által használt Windows-verzió nem támogatott.</translation>
+<translation id="8534939204224039801">A Crux névjegye</translation>
+<translation id="7300211300641425187">Árfigyelési értesítések fogadása a Cruxmal telefonon</translation>
+<translation id="1203500561924088507">Köszönjük, hogy elvégezte a telepítést. A(z) <ph name="BUNDLE_NAME"/> használata előtt újra kell indítania a böngészőt.</translation>
+<translation id="1232234696885483911">A képkereső megnyitásakor a rendszer automatikusan elküldi az oldal címét, URL-jét és tartalmát (beleértve a PDF-eket is) a szervernek. <ph name="LEARN_MORE"/></translation>
+<translation id="4991721305460656589">Amíg be van jelentkezve, használhatja a Crux-fiókjában tárolt jelszavait és egyéb tartalmait a Cruxban. A módosításhoz lépjen „Az Ön fiókja a Cruxban” részhez.</translation>
+<translation id="583633806828413086">A Gemini a Cruxban szolgáltatás megjelenítése a Mac menüsorán</translation>
+<translation id="2890989142882076585">Billentyűparancs használata a képernyő egy részének kiválasztásához a Gemini a Cruxban szolgáltatásban.</translation>
+<translation id="8535395645476766992">Amíg ez a lap inaktív volt, a rendszer memóriát szabadított fel, hogy a Crux gyors maradjon. Dönthet úgy, hogy mindig kizárja ezt a webhelyet az inaktív állapotból.</translation>
+<translation id="3238084502904934065">A Crux letiltotta ezt a letöltést, mert a fájl veszélyes</translation>
+<translation id="2662867211795143819">Amikor <ph name="USER_EMAIL"/> fiókjával bejelentkezik a Crux-szolgáltatásokba (például a Gmailbe vagy a YouTube-ba), ugyanazzal a fiókkal automatikusan bejelentkezhet a Cruxba is.</translation>
+<translation id="2361010885606704231">A Crux letöltése telefonra</translation>
+<translation id="1290883685122687410">Beállítási hiba: <ph name="METAINSTALLER_EXIT_CODE"/>. <ph name="WINDOWS_ERROR"/>.</translation>
+<translation id="5715584999096051551">Új Crux-profil beállítása</translation>
+<translation id="736016619417394618">Kipróbálás a Gemini a Cruxban funkcióval</translation>
+<translation id="5790373257610503221">A Cruxnak Bluetooth-hozzáférésre van szüksége a 
+ Bluetooth-eszközök felfedezéséhez. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK"/></translation>
+<translation id="6502647272235385305">Jelentkezzen be a Cruxba a telefonján</translation>
+<translation id="1330562121671411446">Nyelvfelismerés</translation>
+<translation id="1594861192456330921">Az adatok a Cruxból is legyenek törölve (<ph name="URL"/>)</translation>
+<translation id="1345251407431278948">Sikeres kitűzés. A Képkereső funkcióhoz az eszköztár új gombjával is hozzáférhet</translation>
+<translation id="1383876407941801731">Keresés</translation>
+<translation id="146602677552717416">A Crux app használatával útközben is böngészhet</translation>
+<translation id="141901961143729572">Ossza meg gondolatait</translation>
+<translation id="5198974252529555570">Újra megnyithatja a Crux Keresőt az oldalsó panelen, hogy böngészés közben kérdéseket tehessen fel.</translation>
+<translation id="3999893175265527611">Az ablak megosztásához engedélyezze a Crux számára a képernyőrögzítést a Rendszerbeállításokban.</translation>
+<translation id="9205485849822107840">Újra megnyithatja a Crux Keresőt a Crux-ban, hogy kérdéseket tehessen fel böngészés közben.</translation>
+<translation id="1586284627848250203">Segítség kérése a Crux for Testing verzióval kapcsolatban</translation>
+<translation id="8525943359399335114">Ha hozzá szeretne férni a(z) <ph name="DEVICE"/> eszközön lévő mentett adataihoz és egyebekhez, jelentkezzen be a Cruxba</translation>
+<translation id="1497802159252041924">Telepítési hiba: <ph name="INSTALL_ERROR"/></translation>
+<translation id="1518627427551567882">Ez az oldal védett</translation>
+<translation id="5128994504786722809">Crux-lap megosztása</translation>
+<translation id="8434734357425638777">A Crux Kereső újbóli megnyitása a Crux-ban</translation>
+<translation id="4913931860675793775">Bejelentkezés a Cruxba</translation>
+<translation id="1547469039832541117">Befejezi a kiemelt feladatot.</translation>
+<translation id="2715794585281207974">A Crux kitűzése</translation>
+<translation id="5353876266893708293">A Crux biztonsági eszközei</translation>
+<translation id="7025819286984175903">A Crux törölni szeretné a Jelszókezelőhöz tartozó adatait. Az engedélyezéshez adja meg Windows-jelszavát.</translation>
+<translation id="4070997918496081439">Hozza ki a legtöbbet a Crux-ból a telefonjára telepített Crux alkalmazással</translation>
+<translation id="8586355657552235185">A legfontosabb adatvédelmi és biztonsági beállítások áttekintése a Cruxban</translation>
+<translation id="1640672724030957280">Letöltés...</translation>
+<translation id="1648201623125974721">Új ikon, ugyanaz a gyorsparancs: Kattintson rá, ha kérdéseket szeretne feltenni böngészés közben a Kontextuális feladatok segítségével.</translation>
+<translation id="1665602916345474427">Bejelentkezve mint <ph name="USER_NAME"/>, <ph name="USER_EMAIL"/>, tagság. A fiók menüjének megnyitása</translation>
+<translation id="1627699991702262702">Mostantól bármikor használhatja a Cruxot, amikor üzenetekben, dokumentumokban és más alkalmazásokban található linkekre kattint. A tálcára is ki lesz tűzve.</translation>
+<translation id="1709772298389099340">Magasabb szintű jogosultságokat biztosít a <ph name="BROWSER_NAME"/> számára.</translation>
+<translation id="9208990226412016608">A Crux hamarosan törli a böngészési adatokat</translation>
+<translation id="3899800932266388812">A Crux megpróbálja HTTPS-re frissíteni a navigációt</translation>
+<translation id="6353867001966266354">A Crux adatai törölve</translation>
+<translation id="3615960358336436637">A Crux <ph name="REMAINING_TIME"/> múlva újraindul</translation>
+<translation id="7892315911322540346">Ha a HTTPS nem áll rendelkezésre, a Crux nem biztonságos kapcsolatot fog használni anélkül, hogy figyelmeztetné Önt</translation>
+<translation id="6867246956836366047">Újra megnyithatja a Crux Kereső paneljét, hogy kérdéseket tehessen fel böngészés közben.</translation>
+<translation id="1751162872657063370">A Crux fusson a háttérben</translation>
+<translation id="3530000375586828097">Kattintson a Windows értesítésében található <ph name="BEGIN_BOLD"/>Igen<ph name="END_BOLD"/> gombra, hogy kitűzhesse a Cruxot a tálcára a gyors hozzáférés érdekében.</translation>
+<translation id="1119037129382418653">A Crux újratelepítése</translation>
+<translation id="250518149224028031">A Crux megpróbálja a következőt: <ph name="AUTHENTICATION_PURPOSE"/></translation>
+<translation id="2933280644695628708"><ph name="EXISTING_USER"/> már bejelentkezett. Ha szeretné elkülöníteni böngészési tevékenységeit, jelentkezzen be a Cruxban a saját profiljába a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS"/>. Egyebek mellett a(z) <ph name="DEVICE"/> eszközön lévő bővítményeihez is hozzáférhet.</translation>
+<translation id="348627807205706918">Amikor legközelebb megnyitja a Cruxot <ph name="DEVICE_TYPE"/> eszközén, megjelenik egy üzenet a Crux Jelszókezelő használatával kapcsolatban.</translation>
+<translation id="1838374766361614909">Keresett kifejezés törlése</translation>
+<translation id="268406316847336049">Ha csak erről az eszközről szeretné törölni böngészési adatait, Crux-fiókjából azonban nem, <ph name="BEGIN_LINK"/>jelentkezzen ki a Cruxból<ph name="END_LINK"/>.</translation>
+<translation id="9001503574808234091">Töltse le a Cruxot a telefonjára, hogy útközben is megnyithasson vagy létrehozhasson új lapcsoportokat.</translation>
+<translation id="1560128069653260930">Kezelheti a bejelentkezett Crux-fiókjait. Crux-fiókjait használhatja a Crux böngészőben, a Play Áruházban, a Gmailben és még sok más helyen. Ha más számára szeretne hozzáadni fiókot (például családtagjának), inkább új személyt adjon hozzá <ph name="DEVICE_TYPE"/> eszközéhez. <ph name="LINK_BEGIN"/>További információ<ph name="LINK_END"/></translation>
+<translation id="1862852878885210965">Keresés a Képkeresővel</translation>
+<translation id="5143455082214363805"><ph name="EXISTING_USER"/> már bejelentkezett. Ha szeretné elkülöníteni böngészési tevékenységeit, jelentkezzen be a Cruxban a saját profiljába a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS"/>. Egyebek mellett a(z) <ph name="DEVICE"/> eszközön lévő könyvjelzőihez is hozzáférhet.</translation>
+<translation id="1880677175115548835">Szöveg kijelölése</translation>
+<translation id="1455573410507840697">Kezelt fiókkal jelentkezik be, és annak adminisztrátora számára hozzáférést biztosít Crux-profiljához. Crux-adatait – például alkalmazásait, könyvjelzőit, előzményeit, jelszavait és más beállításait – a rendszer véglegesen társítja a(z) <ph name="USER_NAME"/> fiókhoz. Ezen adatokat a Crux-fiók Irányítópultján törölheti, de más fiókhoz nem társíthatja őket. Létrehozhat egy új profilt is meglévő Crux-adatainak elkülönített tárolásához. <ph name="LEARN_MORE"/></translation>
+<translation id="1216581668748007287">A Crux kíméli az akkumulátort: korlátozza a háttértevékenységeket és a vizuális effekteket, például a finomgörgetést és a videók képkockasebességét. <ph name="BEGIN_LINK"/>További információ az Energiatakarékos módról<ph name="END_LINK"/>.</translation>
+<translation id="1248002810312450202">Crux-frissítési szolgáltatás</translation>
+<translation id="1285218227993861876">A beállítás kikapcsolásával anélkül jelentkezhet be a Crux-webhelyekre (pl. Gmail), hogy a Cruxba is bejelentkezne</translation>
+<translation id="5409527476169217363">A Crux nem válaszol. Újraindítja most?</translation>
+<translation id="2309208960324789675">Szervezete (<ph name="MANAGER"/>) megköveteli a Cruxba történő bejelentkezést</translation>
+<translation id="4035053306113201399">A frissítés alkalmazásához újra kell indítani a Chrome OS-t.</translation>
+<translation id="1767440167834058283">A Crux letiltotta ezt a letöltést, mert ezt a fájltípust nem töltik le gyakran, és veszélyes lehet</translation>
+<translation id="1953553007165777902">Letöltés… <ph name="MINUTE"/> perc van hátra</translation>
+<translation id="7940165840954128122">A Crux problémába ütközött az alapértelmezett böngésző megállapításakor vagy beállításakor</translation>
+<translation id="197326043290947695">Intelligensebb böngészés a Képkeresővel</translation>
+<translation id="8984968463096262381">További információ arról, hogy miért tilt le bizonyos fájlokat a Crux (új lapon nyílik meg)</translation>
+<translation id="1201268939872274810">Naprakészen tartja a Crux szoftvert. Ha ez a szolgáltatás le van tiltva vagy le van állítva, a Crux szoftver nem lesz naprakészen tartva, ami azt jelenti, hogy az esetlegesen felmerülő biztonsági rések nem lesznek kijavítva, és előfordulhat, egyes funkciók nem fognak működni. Ez a szolgáltatás automatikusan eltávolítja magát, ha nincs olyan Crux szoftver, amely használja.</translation>
+<translation id="1131901124965381205">Ezzel egyetlen elemet töröl erről az eszközről. Az adatok későbbi lekéréséhez jelentkezzen be a Cruxba a következő e-mail-címmel: <ph name="USER_EMAIL"/>.</translation>
+<translation id="2018879682492276940">Sikertelen telepítés. Próbálja újra.</translation>
+<translation id="2039417478970545937">Beállítások.</translation>
+<translation id="7141531920531861026">Válassza ki, hogy szeretné-e használni a Crux-előzményeket személyre szabott élmények biztosításához a Crux-szolgáltatásokban.</translation>
+<translation id="6449918911334528839">A Crux beépített funkciója, amely segít erős jelszavak létrehozásában, mentésében és automatikus kitöltésében. Adja hozzá a gyorsparancsot a könnyű hozzáférés érdekében.</translation>
+<translation id="6449015369770364079">Sikerült! Mostantól egyszerűen tehet fel kérdéseket böngészés közben a Crux Keresővel a Crux-ban.</translation>
+<translation id="7920176500909212498">Az Új lap oldalon található A Crux személyre szabása gombra kattintva új megjelenést adhat a Cruxnak</translation>
+<translation id="7525876399994471785">A Crux letiltotta ezt a letöltést, mert a fájl megtévesztő, és váratlan módosításokat végezhet az eszközön</translation>
+<translation id="5481389795708589304">A Crux iOS következő megnyitásakor megjelenik egy üzenet, amely a(z) <ph name="FEATURE_NAME"/> funkció kipróbálását javasolja.</translation>
+<translation id="473888036594410710">A Crux-fiókjába mentett jelszavai és egyéb Crux-adatai el lesznek távolítva erről az eszközről. Ha újra használni szeretné őket a Cruxban, jelentkezzen be újra.</translation>
+<translation id="4788895489207835036">{COUNT,plural, =1{Szervezete automatikusan törli a böngészési adatokat, ha a Crux 1 percig nincs használatban. A böngészési adatok közé tartozhatnak az előzmények, az automatikus kitöltés adatai és a letöltések. A lapok nyitva maradnak.}other{Szervezete automatikusan törli a böngészési adatokat, ha a Crux # percig nincs használatban. A böngészési adatok közé tartozhatnak az előzmények, az automatikus kitöltés adatai és a letöltések. A lapok nyitva maradnak.}}</translation>
+<translation id="2125838419757773031">Válassza ki a képernyő azon területét, amelyen keresni szeretne.</translation>
+<translation id="2126108037660393668">A letöltött fájl az ellenőrzés során hibásnak bizonyult.</translation>
+<translation id="2135919691573380097">Webhely bejelentése</translation>
+<translation id="2137162749895930932">Fordítási képernyő bezárása</translation>
+<translation id="2147218225094845757">Oldalsó panel elrejtése</translation>
+<translation id="7828649152847867638">A Crux letiltotta ezt a letöltést, mert a webhely nem használ biztonságos kapcsolatot, és előfordulhat, hogy a fájlt illetéktelenül módosították</translation>
+<translation id="2170098639895543546">Jelöljön ki bármit az oldalon</translation>
+<translation id="8526687273774240300">A Crux személyre szabása</translation>
+<translation id="2174917724755363426">A telepítés még nem fejeződött be. Biztosan megszakítja a műveletet?</translation>
+<translation id="8745514854244955877">Crux – Hálózati bejelentkezés – <ph name="PAGE_TITLE"/></translation>
+<translation id="2190166659037789668">Frissítés-ellenőrzési hiba: <ph name="UPDATE_CHECK_ERROR"/>.</translation>
+<translation id="2058539073923004395">Fiók eltávolítása a Cruxból</translation>
+<translation id="5124014242129553531">A Crux app használatával útközben is használhatja a legjobb vásárlási eszközöket</translation>
+<translation id="7683580941289807852">A Crux elkülönítése más alkalmazásoktól</translation>
+<translation id="991520664944821609">A Biztonságos Böngészés fokozott védelemmel funkcióval biztonságosabban böngészhet útközben is az iOS rendszeren működő Cruxmal.</translation>
+<translation id="8194830051394644462">Veszélyes webhely. A Crux eltávolította az értesítéseket.</translation>
+<translation id="2236949375853147973">Saját tevékenységek</translation>
+<translation id="1050993057058922651">Ha az összes eszközén szeretne hozzáférni címeihez és egyebekhez, jelentkezzen be a Cruxba. Ezt a címet a rendszer az Ön Crux-fiókjába menti a bejelentkezés után.</translation>
+<translation id="639917227331413963">Ha megoszt egy számítógépet, ismerősei és családtagjai külön fiókokban internetezve a saját kívánságaik szerint állíthatják be a Cruxot.</translation>
+<translation id="8479578150654408768">Készségek a Cruxban</translation>
+<translation id="3957193239365607923">Új ikon, ugyanaz a gyorsparancs: Kattintson, ha kérdéseket szeretne feltenni böngészés közben a Crux Kereső oldalsó paneljével.</translation>
+<translation id="2283803047247799269">Keresés ezen a lapon a képkereső használatával</translation>
+<translation id="1452742358726234974">{NUM_TABS,plural, =1{A Crux a böngészőt lassító lap szüneteltetését javasolja}other{A Crux a böngészőt lassító lapok szüneteltetését javasolja}}</translation>
+<translation id="2307973900865360088">Megtartás a Dockban</translation>
+<translation id="8445025938927273153">Ellenőrzi az URL-eket a Cruxban a nem biztonságos webhelyekről tárolt lista alapján. Ha valamelyik webhely megpróbálja ellopni az Ön jelszavát, illetve ha Ön kártékony fájlt tölt le, akkor a Crux elküldheti az URL-eket is (az oldal tartalmának részeivel együtt) a Biztonságos Böngészésnek.</translation>
+<translation id="2356070529366658676">Kérés</translation>
+<translation id="2359808026110333948">Tovább</translation>
+<translation id="5551441575447887369">A(z) „<ph name="EXTENSION_NAME"/>” bővítmény arra kéri, hogy jelentkezzen be a Cruxba</translation>
+<translation id="7017760840808989683">A Crux háttérben való futtatásának letiltása az alkalmazásoknál</translation>
+<translation id="5560275872593577730">Ha ezt a bővítményt a(z) <ph name="USER_EMAIL_ADDRESS"/> fiókban szeretné használni, jelentkezzen be a Cruxba.</translation>
+<translation id="8418845734693287262">A ChromeOS nem tudta szinkronizálni az adatokat, mert a fiók bejelentkezési adatai elavultak.</translation>
+<translation id="1454203666046098566">{NUM_DEVICES,plural, =0{Valamelyik (akár több is) Crux-bővítmény hozzáfért 1 HID-eszközhöz}=1{Valamelyik (akár több is) Crux-bővítmény éppen hozzáfér 1 HID-eszközhöz}other{Valamelyik (akár több is) Crux-bővítmény éppen hozzáfér # HID-eszközhöz}}</translation>
+<translation id="5358055741821248072">A Cruxnak kamera- és mikrofonhasználati engedélyre van szüksége ehhez a webhelyhez</translation>
+<translation id="2403703063067034158">Indítási hiba: jelenleg a beállítás egy másik példánya fut; próbálkozzon újra később.</translation>
+<translation id="2148189937049403814">Bármelyik alkalmazásból megnyithatja a linkeket a Cruxban, és a böngésző a tálcán is hozzáférhető marad</translation>
+<translation id="4478328282907520251">A Összegzés gombra kattintva megoszthatja ezt a dokumentumot a Geminivel a Cruxban, hogy gyors áttekintést kapjon, és utánkövető kérdéseket tehessen fel</translation>
+<translation id="4520929165224957894">A <ph name="BEGIN_LINK"/>Crux eszközeivel<ph name="END_LINK"/> biztonságosan böngészhet, és kézben tarthatja az irányítást</translation>
+<translation id="305593660807554515"><ph name="EXISTING_USER"/> már bejelentkezett. Ha szeretné elkülöníteni böngészési tevékenységeit, jelentkezzen be a Cruxban a saját profiljába a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS"/>. Egyebek mellett a jelszavaihoz is hozzáférhet bármely eszközén.</translation>
+<translation id="2451727308784734061">Parancsikon segítségével gyorsan megnyithatja a Jelszókezelőt. A parancsikont áthelyezheti a számítógép kezdőképernyőjére vagy az alkalmazásindítóba.</translation>
+<translation id="1322390572792825407">A Crux hamarosan bezáródik</translation>
+<translation id="7341994085022883011">A Cruxban</translation>
+<translation id="2485422356828889247">Eltávolítás</translation>
+<translation id="2513154137948333830">Újraindításra van szükség: <ph name="INSTALL_SUCCESS"/></translation>
+<translation id="5308436255297782190">A Crux Kereső AI-módjának bezárása</translation>
+<translation id="2542968102051442371">Jelölje ki a szöveget a Képkeresővel</translation>
+<translation id="3367488914497607980">A Crux lecserélni próbálja a meglévő jelszavakat. Az engedélyezéshez adja meg Windows-jelszavát.</translation>
+<translation id="3524656599967475733">A Cruxnak tárhelyhozzáférésre van szüksége a fájlok letöltéséhez</translation>
+<translation id="2171359500332477151">Crux Helper</translation>
+<translation id="2575822587468774919">Válasszon ki bármit a Képkeresővel való kereséshez</translation>
+<translation id="6133542355644462109">Ha az összes eszközén szeretne hozzáférni jelszavaihoz és egyebekhez, jelentkezzen be a Cruxba</translation>
+<translation id="3189341608284719785">Olvassa be a QR-kódot telefonjával a Crux letöltéséhez, majd jelentkezzen be Crux-fiókjába.</translation>
+<translation id="7441631547240836546">a Cruxmal való kereséshez.</translation>
+<translation id="6456255590788862355">A Crux használatának folytatása</translation>
+<translation id="259935314519650377">A letöltött telepítő gyorsítótárazása sikertelen. Hiba: <ph name="UNPACK_CACHING_ERROR_CODE"/>.</translation>
+<translation id="2620436844016719705">Rendszer</translation>
+<translation id="6489655421054968610">Szervezete láthatja és kezelheti a böngészési adatokat (például a könyvjelzőket, az előzményeket és a jelszavakat). A többi Crux-profilban lévő böngészési adatot viszont nem láthatja.</translation>
+<translation id="980562076367129982">Igazolja személyazonosságát, ha a Crux-adatokat szeretné használni és tárolni a fiókjában (<ph name="ACCOUNT_EMAIL"/>)</translation>
+<translation id="8795295856160564522">A Crux indítása</translation>
+<translation id="4471360640856508188">Az operációs rendszer hibát jelzett a telepítés során. Kérjük, töltse le újra a Cruxot.</translation>
+<translation id="8271565744764285555">Ha megoszt egy eszközt, ismerősei és családtagjai külön fiókokban internetezve a saját kívánságaik szerint állíthatják be a Cruxot.</translation>
+<translation id="3332209137177252855">Könnyen hozzáférhet a Gemini a Cruxban szolgáltatáshoz az eszközén, még akkor is, ha a Crux kis méretre van állítva.</translation>
+<translation id="7641306502162236145">Crux lap</translation>
+<translation id="4922712046367820050">A nagyobb biztonság érdekében a Crux titkosítja az Ön adatait.</translation>
+<translation id="4648330730660170538">Ha szeretné eltávolítani Crux-fiókját a Cruxból, jelentkezzen ki</translation>
+<translation id="7306704962573169586">Ha az összes eszközén szeretne hozzáférni jelszavaihoz, könyvjelzőihez és egyebekhez, jelentkezzen be a Cruxba</translation>
+<translation id="2738871930057338499">Nem lehet csatlakozni az internethez. HTTP 403 tiltás. Ellenőrizze a proxybeállításokat.</translation>
+<translation id="2753623023919742414">Kattintson a kereséshez</translation>
+<translation id="5740699165914946030">A Crux beállítása alapértelmezett PDF-megtekintőként</translation>
+<translation id="6218447240216658612">Ez a bővítmény rosszindulatú programot tartalmaz, és nem biztonságos. Távolítsa el a Cruxból, így a továbbiakban már nem láthatja és módosíthatja az Ön felkeresett webhelyekkel kapcsolatos adatait, beleértve a személyes adatokat is.</translation>
+<translation id="2799223571221894425">Újraindítás</translation>
+<translation id="3695808650223478669">A Crux</translation>
+<translation id="2816462166102338036">A videó megkeresése a Képkereső használatával</translation>
+<translation id="3591113011420806127">A Crux iOS-alkalmazásával útközben is felfedezhet termékeket a kamerájával, nyomon követheti az árcsökkenéseket, stb.</translation>
+<translation id="2841525013647267359">Fordítás a következő nyelvről:</translation>
+<translation id="2846251086934905009">Telepítési hiba: A telepítő nem fejezte be a folyamatot. A telepítés megszakadt.</translation>
+<translation id="4583183132984202974">Eltávolítás a Cruxból…</translation>
+<translation id="8410999452410389454">Gondoskodik a biztonságáról a Cruxban, és használható a biztonság növelésére más Crux-alkalmazásokban olyankor, amikor Ön be van jelentkezve.</translation>
+<translation id="3375133062582363701">A Crux Kereső panel újbóli megnyitása</translation>
+<translation id="2885378588091291677">Feladatkezelő</translation>
+<translation id="5211799346079266037">A &amp;Crux névjegye</translation>
+<translation id="2915996080311180594">Újraindítás később</translation>
+<translation id="2551180210001344611">Adatai az összetett jelszavával vannak titkosítva. Adja meg, ha Crux-fiókjában Crux-adatokat szeretne használni és menteni.</translation>
+<translation id="2945997411976714835">Telepítési hiba: Nem sikerült elindítani a telepítést.</translation>
+<translation id="167824898462562495">Gyorsabban bejelentkezhet a webhelyekre az iOS rendszeren működő Cruxhoz mentett jelszavak használatával.</translation>
+<translation id="5600035177477326622">Az Ön szervezete kezeli a Cruxot</translation>
+<translation id="59599643231544112">A Crux naprakész</translation>
+<translation id="7796822041135088351">Ha valamelyik webhely megpróbálja ellopni az Ön jelszavát, illetve ha Ön kártékony fájlt tölt le, akkor a Crux elküldheti az URL-eket is (az oldal tartalmának részeivel együtt) a Biztonságos Böngészésnek.</translation>
+<translation id="6889180742624160068">Ha szeretnéd, hogy a szülőd által megadott beállításokkal nagyobb biztonságban lehess az interneten, jelentkezz be a Cruxba.</translation>
+<translation id="6138189077591365612">Megvédi a Crux memóriáját a számítógépen lévő más alkalmazásoktól.</translation>
+<translation id="3003694935412297923">Az összes feladat</translation>
+<translation id="993580330843095861">{count,plural, =1{A Cruxnak ellenőriznie kell az Ön személyazonosságát, mielőtt bizonyos adatokat menthetne az Ön Crux-fiókjába, és minden eszközén használhatná őket. Ha most jelentkezik ki, akkor ezek az adatok (1 elem) törlődnek.}other{A Cruxnak ellenőriznie kell az Ön személyazonosságát, mielőtt bizonyos adatokat menthetne az Ön Crux-fiókjába, és minden eszközén használhatná őket. Ha most jelentkezik ki, akkor ezek az adatok ({count} elem) törlődnek.}}</translation>
+<translation id="7717996104160374490">A(z) <ph name="URL"/> megnyitása új Crux-lapon.</translation>
+<translation id="373832968303675599">Az olyan AI-innovációk, mint a készségek, a Crux-fiókjába kerülnek mentésre, és a Crux-szinkronizálástól elkülönítve kezelhetők</translation>
+<translation id="5380047216699102562">Ha az összes eszközén hozzá szeretne férni a bővítményeihez és egyebekhez, jelentkezzen be a Cruxba</translation>
+<translation id="2664933721506421282">Hozzáadás a Cruxhoz...</translation>
+<translation id="232214647395863915">Crux Kereső a Crux-ban</translation>
+<translation id="966868307697604491">Kitűzheti a Crux Keresőt a Crux-ban, hogy kérdéseket tehessen fel böngészés közben.</translation>
+<translation id="3038232873781883849">Várakozás a telepítésre…</translation>
+<translation id="3045032126857188731">Fordítás nyelve: <ph name="LANGUAGE"/></translation>
+<translation id="3047590466164881923">Visszajelzési párbeszédpanel bezárása</translation>
+<translation id="391815094724656224"><ph name="EXISTING_USER"/> már bejelentkezett. Ha szeretné elkülöníteni böngészési tevékenységeit, jelentkezzen be a Cruxban a saját profiljába a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS"/>. Egyebek mellett a(z) <ph name="DEVICE"/> eszközön lévő olvasólistájához is hozzáférhet.</translation>
+<translation id="7757513553806090001">Egyéb Crux-profilok</translation>
+<translation id="5678131229092643974">A bővítmények olyan kiegészítők, amelyekkel személyre szabhatja a Cruxot. A bővítmények sok mindenben segítenek a rendszerezéstől kezdve a mindennapi feladatok egyszerűsítéséig, így a Cruxot a saját igényeihez igazíthatja.</translation>
+<translation id="1517627564649467754">Segítse a Crux fejlesztését azáltal, hogy elküldi a Crux-nak a következőket: hibajelentések és <ph name="UMA_LINK"/></translation>
+<translation id="2078676975209162028">A Crux app használatával útközben is élvezheti a Crux biztonságát</translation>
+<translation id="7386761096117965592">{NUM_DEVICES,plural, =0{Valamelyik (akár több is) Crux-bővítmény hozzáfért 1 USB-eszközhöz}=1{Valamelyik (akár több is) Crux-bővítmény éppen hozzáfér 1 USB-eszközhöz}other{Valamelyik (akár több is) Crux-bővítmény éppen hozzáfér # USB-eszközhöz}}</translation>
+<translation id="2594387043720805724">Ha hozzá szeretne férni a(z) <ph name="DEVICE"/> eszközön lévő olvasólistájához és egyebekhez, jelentkezzen be a Cruxba</translation>
+<translation id="161132629419422341">Crux-előzmények</translation>
+<translation id="7908125255404584455">Nem sikerült a telepítőnek kibontani a tömörített állományt. Kérjük, töltse le újra a Crux böngészőt.</translation>
+<translation id="310459126943037700">A feladatok befejezése nem sikerült.</translation>
+<translation id="3104828284009500087">Bármire rákereshet az oldalon</translation>
+<translation id="1777797743693049053">Jelszavai, könyvjelzői és előzményei tökéletesen szinkronizálódnak az eszközök között. Ha a Cruxot állítja be alapértelmezett böngészőként, könnyen hozzáférhet a már ismert és szeretett funkciókhoz.</translation>
+<translation id="3970520279612730932">A Crux használja a mikrofont.</translation>
+<translation id="3130333203120345554">Új keresés</translation>
+<translation id="3137969841538672700">Húzza a kereséshez</translation>
+<translation id="8481292952897395075">Ez a lap plusz erőforrásokat használ. A teljesítmény javítása érdekében engedélyezze, hogy a Crux inaktiválhassa.</translation>
+<translation id="4278501913446407811">A képernyő megosztásához engedélyezze a Crux számára a képernyőrögzítést a Rendszerbeállításokban.</translation>
+<translation id="434202585453265842">A Crux újraindítása</translation>
+<translation id="3161522574479303604">Minden nyelv</translation>
+<translation id="431327951874696590">Szabja személyre az új Crux-profilját</translation>
+<translation id="6805130163072523189">Lapváltás nélkül cseveghet az AI-móddal. A kezdéshez jelentkezzen be a Cruxba. Egyebek mellett a jelszavaihoz is hozzáférhet bármely eszközén.</translation>
+<translation id="850504547505473772">Ha el szeretné távolítani Crux-fiókját a Cruxból, jelentkezzen ki a Cruxból a Beállítások oldalon</translation>
+<translation id="2833768605743526035">A Crux később rákérdezhet, hogy szeretné-e a mentett adatokat űrlapok automatikus kitöltéséhez használni</translation>
+<translation id="5670739032490426361">A Crux nem tudja olvasni és írni az adatkönyvtárát:
+
+<ph name="USER_DATA_DIRECTORY"/></translation>
+<translation id="46975843245684662">Kedvenc Crux AI-eszközeit útközben is használhatja a Crux iOS-alkalmazásban.</translation>
+<translation id="4067058561402485229">Ha hozzá szeretne férni a(z) <ph name="DEVICE"/> eszközön lévő bővítményeihez és egyebekhez, jelentkezzen be a Cruxba</translation>
+<translation id="3319784577457299224">{COUNT,plural, =1{Új Crux-frissítés jelent meg, amely az újraindítás után azonnal érvénybe lép. Az izolált ablak nem fog újra megnyílni.}other{Új Crux-frissítés jelent meg, amely az újraindítás után azonnal érvénybe lép. A(z) # izolált ablak nem fog újra megnyílni.}}</translation>
+<translation id="3286538390144397061">Újraindítás most</translation>
+<translation id="4516295550397314406">Hiányoznak Crux API-kulcsok. A Crux egyes funkciói kikapcsolnak.</translation>
+<translation id="3254237758114170901">A háttéralkalmazások továbbfuttatása, ha a Cruxot bezárják</translation>
+<translation id="104253372935328588">A Crux figyelmezteti Önt a nem biztonságos kapcsolatot használó webhelyek betöltése előtt</translation>
+<translation id="9040650175336818180">Az összes Crux-ablak bezárásakor a legtöbb webhelyről kijelentkezteti a rendszer, kivéve a Crux-fiókját, ha bejelentkezett a Cruxba. Ha engedélyezni szeretné, hogy a webhelyek emlékezzenek Önre, <ph name="SETTINGS_LINK"/>.</translation>
+<translation id="3352986031709923790">keresési terület jobb felső sarka: jobb <ph name="RIGHT"/>%, fent <ph name="TOP"/>%</translation>
+<translation id="3414944819218470250">A fiókjában lévő Crux-adatok</translation>
+<translation id="3066589242556252716">Jelszavai használata a Cruxmal a telefonján</translation>
+<translation id="2645435784669275700">ChromeOS</translation>
+<translation id="3048079990618405094">Szeretne a meglévő Crux-profilra váltani?</translation>
+<translation id="3412460710772753638">Az eszközön található Jelszókezelőben</translation>
+<translation id="1642172973209944145">Ha hozzá szeretne férni a(z) <ph name="DEVICE"/> eszközön lévő könyvjelzőihez és egyebekhez, jelentkezzen be a Cruxba</translation>
+<translation id="3438772217992559640">Keresés ezen a lapon a képkereső használatával</translation>
+<translation id="9125156964140304685">A Biztonságos Böngészés fokozott védelemmel funkció használatának kiterjesztésre a telefonra a Cruxmal</translation>
+<translation id="1560885264468818825">A Crux személyre szabása…</translation>
+<translation id="1354320359722955517">Ezzel <ph name="ITEMS_COUNT"/> elemet töröl erről az eszközről. Az adatok későbbi lekéréséhez jelentkezzen be a Cruxba a következő e-mail-címmel: <ph name="USER_EMAIL"/>.</translation>
+<translation id="6041277479134153068">A(z) <ph name="SHORTCUT"/> billentyűkombinációval válthat a Crux-profilok között</translation>
+<translation id="2431522662625621653">Zárjon be minden Crux-ablakot, és próbálkozzon újra.</translation>
+<translation id="6403615519546797192">Az ablak megosztásához engedélyezze a Crux számára a képernyőrögzítést a Rendszerbeállításokban.</translation>
+<translation id="4490708147410176552"><ph name="EXISTING_USER"/> már bejelentkezett.  Ha szeretné elkülöníteni böngészési tevékenységeit, jelentkezzen be a Cruxban a saját profiljába a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS"/>.</translation>
+<translation id="6984642917831330000">QR-kód a Crux böngésző mobileszközökre való letöltéséhez</translation>
+<translation id="6743320394667206268">Emlékeztető: A Crux legjobb biztonsági funkciói a zsebében</translation>
+<translation id="3994220597489812708">A képernyő megosztásához engedélyezze a Crux számára a képernyőrögzítést a Rendszerbeállításokban.</translation>
+<translation id="3597003331831379823">Nem sikerült futtatni a beállítást emelt szintű jogosultságokkal. <ph name="METAINSTALLER_ERROR"/></translation>
+<translation id="8359955320646838889">Bejelentkezés a Cruxba</translation>
+<translation id="4715861697868215075">A személy böngészési adatai törlődnek az eszközről. Az adatok visszaállításához jelentkezzen be a Cruxba a következő felhasználóként: <ph name="USER_EMAIL"/>.</translation>
+<translation id="3667616615096815454">A telepítés sikertelen volt, mert az alkalmazás ismeretlen a szerver számára.</translation>
+<translation id="4600326105718788911"><ph name="BEGIN_LINK"/>Saját összetett jelszó<ph name="END_LINK"/> használata a Crux-fiókjában tárolt Crux-adatok mindegyikének titkosításához. A Google Payből származó fizetési módok és címek nem lesznek titkosítva. A Crux böngészési előzményei nem lesznek szinkronizálva.</translation>
+<translation id="1807774211756215222">Link megnyi&amp;tása új Crux-lapon</translation>
+<translation id="6820675497586540848">A Crux és más Crux-szolgáltatások összekapcsolása személyre szabási és egyéb célokból</translation>
+<translation id="3729187154190517324">A „Lap és egyebek hozzáadása” gombbal több lapot, fájlt és eszközt is hozzáadhat a keresés elmélyítése céljából.</translation>
+<translation id="6223591157147483346">Crux-profilok kezelése</translation>
+<translation id="6301174601881454686">További információ arról, hogy miért tilt le bizonyos letöltéseket a Crux</translation>
+<translation id="5072698698062057607">A Crux értesíti Önt, ha bármit érdemes áttekintenie</translation>
+<translation id="7855252214530369675">A Crux előtölt olyan oldalakat, amelyeket Ön valószínűsíthetően fel fog keresni, így amikor valóban felkeresi őket, gyorsabban töltődnek be</translation>
+<translation id="3810973564298564668">Kezelés</translation>
+<translation id="63179432559608555">Ha szeretné használni a mentett jelszavait, kövesse a QR-kódot, töltse le a Crux iOS-verzióját, és jelentkezzen be Crux-fiókjába</translation>
+<translation id="3846683726093018685">**Összefoglalás:** Egyetlen, 30 szónál rövidebb mondatban írd le a képernyőképen látható tartalom elsődleges tárgyát és célját.
+
+          **Kérdések javaslása:** Generálj egy pontokba szedett listát 3–5 olyan elgondolkodtató kérdéssel, amelyet a felhasználó feltehet a képernyőkép jobb megértése érdekében. E kérdések közül legalább egynek kifejezetten egy vizuális objektumra, illetve annak dizájnjára vagy elhelyezésére kell vonatkoznia.</translation>
+<translation id="8967150101841516525"><ph name="PAGE_TITLE"/> -- Crux</translation>
+<translation id="5320794032659389130">Ha az összes eszközén szeretne hozzáférni könyvjelzőihez és egyebekhez, jelentkezzen be a Cruxba</translation>
+<translation id="1667951082362971938">{COUNT,plural, =1{Rendszergazdája arra kéri, hogy indítsa újra a Cruxot a frissítés alkalmazásához. Az izolált ablak nem fog újra megnyílni.}other{Rendszergazdája arra kéri, hogy indítsa újra a Cruxot a frissítés alkalmazásához. A(z) # izolált ablak nem fog újra megnyílni.}}</translation>
+<translation id="3885770153807205175">Nyelvválasztó</translation>
+<translation id="8169475317844505997">Személyre szabhatja a Crux működését. Figyelmet kell fordítania valamire – a részletekért kattintson.</translation>
+<translation id="5861011223535678721">Kattintson a nevére a Crux megnyitásához és a böngészés megkezdéséhez.</translation>
+<translation id="3892148308691398805">Szöveg másolása</translation>
+<translation id="6134532442918922764"><ph name="EXISTING_USER"/> már be van jelentkezve ebbe a Crux-profilba. Ha szeretné elkülöníteni böngészési tevékenységeit, a Crux saját profilt hozhat létre Önnek.</translation>
+<translation id="3941890832296813527">Telepítési hiba: A telepítő fájlneve érvénytelen vagy nem támogatott.</translation>
+<translation id="5768034643400638618">A Crux megpróbálkozik a jelszavak másolásával. Ennek engedélyezéséhez írja be Windows-jelszavát.</translation>
+<translation id="7801218800734016978">Ha az összes eszközén szeretne hozzáférni mentett adataihoz és egyebekhez, jelentkezzen be a Cruxba</translation>
+<translation id="2287021792442739546">A Crux-fiókjába mentett jelszavai, fizetési módjai és címei el lesznek távolítva erről az eszközről. Ha újra használni szeretné őket a Cruxban, jelentkezzen be újra.</translation>
+<translation id="395904275706073188">A védett oldalakat nem lehet olvasni. Próbálkozzon másik oldallal.</translation>
+<translation id="4448148763028855088">További információ arról, hogy miként gondoskodik a Crux az Ön biztonságáról</translation>
+<translation id="3967822245660637423">A letöltés sikeres</translation>
+<translation id="3504721278676316571">Amikor beír valamit a címsávba vagy a keresőmezőbe, a Crux elküldi a beírt szöveget a szervezet keresési, AI- és ügynökeszközeinek javaslatok biztosítása érdekében.</translation>
+<translation id="1311808042904310985">A Crux for Testing névjegye</translation>
+<translation id="1401412536352561978">Az eszköztáron található „Crux Kereső a Crux-ban” gombbal újra megnyithatja a Crux Keresőt a Crux-ban, hogy kérdéseket tehessen fel böngészés közben.</translation>
+<translation id="1152920704813762236">A ChromeOS névjegye</translation>
+<translation id="4016217212818346953">A Jelszókezelő gondoskodik a biztonságáról</translation>
+<translation id="3703994572283698466">A ChromeOS létrejöttéhez egyéb <ph name="BEGIN_LINK_CROS_OSS"/>nyílt forráskódú szoftverek<ph name="END_LINK_CROS_OSS"/> is hozzájárultak, ahogyan a <ph name="BEGIN_LINK_LINUX_OSS"/>Linux fejlesztői környezet<ph name="END_LINK_LINUX_OSS"/> létrejöttéhez is.</translation>
+<translation id="4022972681110646219">Képernyőtartalom lefordítása</translation>
+<translation id="4023601594785368013">Eredeti nyelv: <ph name="LANGUAGE"/></translation>
+<translation id="5014350008636338555">A Cruxban bármely alkalmazásból megnyithatja a linkeket. A Crux a tálcára is ki lesz tűzve, így könnyen hozzáférhet.</translation>
+<translation id="5619393652349840200">Segítsen a Crux fejlesztésében a <ph name="BEGIN_LINK"/>jelenlegi beállítások<ph name="END_LINK"/> elküldésével</translation>
+<translation id="4050175100176540509">A legújabb verzióban fontos biztonsági fejlesztések és új funkciók érhetők el.</translation>
+<translation id="4055805654398742145">J&amp;elszókezelő</translation>
+<translation id="8592803269024809347">{COUNT,plural, =1{Szervezete automatikusan bezárja a Cruxot, ha 1 percig nincs használatban. A böngészési adatok ekkor törlődnek. A böngészési adatok közé tartozhatnak az előzmények, az automatikus kitöltés adatai és a letöltések.}other{Szervezete automatikusan bezárja a Cruxot, ha # percig nincs használatban. A böngészési adatok ekkor törlődnek. A böngészési adatok közé tartozhatnak az előzmények, az automatikus kitöltés adatai és a letöltések.}}</translation>
+<translation id="8780029207299835130">Ugrás A Crux névjegye oldalra</translation>
+<translation id="7484694363661689410">A Crux személyre szabásával új megjelenést adhat böngészőjének</translation>
+<translation id="6742718046535588735">A Crux s&amp;zemélyre szabása</translation>
+<translation id="4148957013307229264">Telepítés...</translation>
+<translation id="7863103288916628669">A biztonság fenntartása érdekében frissítse a Cruxot</translation>
+<translation id="4658486203392098459"><ph name="PAGE_TITLE"/> – Hálózati bejelentkezés – Crux</translation>
+<translation id="673762737245031041"><ph name="EXISTING_USER"/> már bejelentkezett. Ha szeretné elkülöníteni böngészési tevékenységeit, jelentkezzen be a Cruxban a saját profiljába a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS"/>. Egyebek mellett az olvasólistájához is hozzáférhet bármely eszközén.</translation>
+<translation id="8737702162874008010">Fedezzen fel nagyszerű alkalmazásokat, játékokat, bővítményeket és témákat a Cruxhoz.</translation>
+<translation id="7159041739481537654">Ha az összes számítógépén hozzá szeretne férni ehhez a bővítményhez és egyebekhez, jelentkezzen be a Cruxba</translation>
+<translation id="8899635562565389308">Ha szeretnéd, hogy a szülőd által kiválasztott beállításokkal nagyobb biztonságban legyél az interneten, válts a Crux-profilodra, amelybe már be vagy jelentkezve a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS"/></translation>
+<translation id="4222932583846282852">Visszavonás…</translation>
+<translation id="4224210481850767180">A telepítés meg lett szakítva.</translation>
+<translation id="7140718403556599607">Társítja Crux-adatait ezzel a fiókkal?</translation>
+<translation id="5533346104457801443">Figyelmezteti Önt a veszélyes webhelyekre (még azokra is, amelyekről a Crux korábban nem tudott), azáltal hogy több, webhelyekről származó adatot elemez, mint a normál védelem. Beállíthatja a Crux figyelmeztetéseinek kihagyását.</translation>
+<translation id="3229344665738114895">Kijelentkezés a Cruxból</translation>
+<translation id="3801453027443093777">Segítség a Crux használatával kapcsolatban</translation>
+<translation id="4275788652681621337">Oldalsó panel bezárása</translation>
+<translation id="4281844954008187215">Általános Szerződési Feltételek</translation>
+<translation id="8451052931615825296">A telepítés váratlan hiba miatt nem sikerült. Ha a Crux jelenleg fut, zárja be, majd próbálkozzon újra.</translation>
+<translation id="4808681675780095308">Jelszavak exportálása a Cruxból</translation>
+<translation id="4304713468139749426">Jelszókezelő</translation>
+<translation id="4334241893986177674">Keresés ezen a képernyőképen</translation>
+<translation id="3273779147445499462">A Crux indítása a Windows indulásakor</translation>
+<translation id="4400772909124543403">Nincs rendelkezésre álló frissítés</translation>
+<translation id="9183662282810237335">Biztosan kilép a Cruxból?</translation>
+<translation id="4413205837991854510">A Képkereső parancsikonja mindig jelenjen meg</translation>
+<translation id="4065288863231444640">A Crux futhat a háttérben</translation>
+<translation id="7600529344256374830">{NUM_EXTENSIONS,plural, =1{A Crux az eltávolítását javasolja. <ph name="BEGIN_LINK"/>További információ a támogatott bővítményekről.<ph name="END_LINK"/>}other{A Crux az eltávolításukat javasolja. <ph name="BEGIN_LINK"/>További információ a támogatott bővítményekről.<ph name="END_LINK"/>}}</translation>
+<translation id="8760150460969153956">A Crux személyre szabása és beállításai</translation>
+<translation id="4427306783828095590">A Speciális védelem még többet tesz annak érdekében, hogy letiltsa az adathalászatot és a rosszindulatú programokat</translation>
+<translation id="4434353761996769206">Telepítőhiba: <ph name="INSTALLER_ERROR"/></translation>
+<translation id="2256351986673547713">A(z) <ph name="MANAGER"/> kezeli a Cruxot</translation>
+<translation id="3579012341787637143">Crux-profil hozzáadása</translation>
+<translation id="6786534271003695094">A Crux for Testing névjegye</translation>
+<translation id="3554849519063364190">Ha Crux-adatokat szeretne használni és tárolni Crux-fiókjában, adja meg összetett jelszavát</translation>
+<translation id="4493028449971051158">Indítási hiba: rendszergazdaként futtassa a telepítőt.</translation>
+<translation id="4501471624619070934">A telepítés sikertelen volt, mivel a hozzáférés korlátozott ebben az országban.</translation>
+<translation id="733107613827806553">Kitűzheti a Crux Keresőt az oldalsó panelen, hogy böngészés közben kérdéseket tehessen fel.</translation>
+<translation id="261385861314431340">Ez a bővítmény nem tett közzé adatvédelmi gyakorlatokat például arra vonatkozóan, hogy hogyan gyűjti és használja fel az adatokat. A Crux az eltávolítását javasolja.</translation>
+<translation id="7084397798469173252">Üdvözöljük a Cruxban; új böngészőablak megnyitva</translation>
+<translation id="5743415084812330205">A Cruxnak engedélyre van szüksége ahhoz, hogy feltérképezhesse az Ön környezetét, és nyomon követhesse a kezét</translation>
+<translation id="1892781889393497589">Már be van jelentkezve a(z) <ph name="USER_EMAIL_ADDRESS"/> fiókkal egy másik Crux-profilban.</translation>
+<translation id="5614598246307024318">A Crux előre betölti az oldalakat, ami felgyorsítja a böngészést és a keresést. <ph name="BEGIN_LINK"/>További információ az oldalak előtöltéséről<ph name="END_LINK"/></translation>
+<translation id="4549180975214802957">Ha bejelent egy olyan webhelyet, amelyről úgy gondolja, hogy káros, azzal mindenki számára biztonságosabbá teszi az internetezést.</translation>
+<translation id="4294475383973673714">A Crux letiltotta ezt a letöltést, mert Ön kikapcsolta a Biztonságos Böngészést, és a fájl nem ellenőrizhető</translation>
+<translation id="762086818498823563">A Google Lens kipróbálása a Cruxmal telefonon</translation>
+<translation id="4594305310729380060">Az eszközön található Jelszókezelőbe</translation>
+<translation id="6693731840905688231">Crux-alkalmazások</translation>
+<translation id="4598116752460667024">Keressen rá a listában található bármelyik folyamatra.</translation>
+<translation id="4970880042055371251">A ChromeOS verziója</translation>
+<translation id="7156185260756779430">Már majdnem naprakész! Indítsa újra a Cruxot a frissítés befejezéséhez.</translation>
+<translation id="7564654918609894893">A Crux V8 motorjával felgyorsítja a webhelyeket, de kissé kevésbé ellenállóvá teszi a Cruxot a támadásokkal szemben.</translation>
+<translation id="7960968658810899127">A Keresés a Cruxmal megnyitása</translation>
+<translation id="6085682450731197648">Crux-profil</translation>
+<translation id="7900932638069870211">Ha a Crux használati jelentéseit is megosztja, ezek a jelentések tartalmazzák az Ön által felkeresett URL-eket.</translation>
+<translation id="4673710618874938871">Bejelentkezve mint <ph name="USER_NAME"/>, tagság. A fiók menüjének megnyitása</translation>
+<translation id="3131908831710482135">Úgy tűnik, a profilt egy másik Crux-folyamat (<ph name="PROCESS_ID"/>) használja egy másik számítógépen (<ph name="HOST_NAME"/>). A Crux zárolta a profilt, hogy az ne sérülhessen. Ha biztos benne, hogy nem használja másik folyamat a profilt, feloldhatja azt, és újraindíthatja a Cruxot.</translation>
+<translation id="4680828127924988555">Telepítés megszakítása</translation>
+<translation id="1264605440274694308">Az Ön egyes Crux-adatait még nem mentette a rendszer a Crux-fiókjába. A kijelentkezés előtt várjon néhány percet. Ha most jelentkezik ki, akkor ezek az adatok törlődnek.</translation>
+<translation id="1223697995374373215">Amíg be van jelentkezve, használhatja a Crux-fiókjában tárolt jelszavait és egyéb tartalmait a Cruxban. A(z) <ph name="SHORTCUT"/> billentyűparancs módosíthatja a Crux-szolgáltatásokra vonatkozó beállításait.</translation>
+<translation id="1077090907886397196">Valaki korábban <ph name="ACCOUNT_EMAIL_LAST"/> néven bejelentkezett a Cruxba erről a számítógépről. Az adatai elkülönítéséhez hozzon létre új Crux-felhasználót.</translation>
+<translation id="4724676981607797757">A telepítés nem támogatott protokoll hiba miatt nem sikerült.</translation>
+<translation id="3746773853260047211">Biztosan kilép a Cruxból?</translation>
+<translation id="1064905553558350316">A rendszer egy speciális biztonsági frissítést alkalmazott a Cruxon. Indítsa újra a számítógépet, a lapokat majd mi visszaállítjuk.</translation>
+<translation id="7385271578499995389">Nem látogatta meg mostanában. A Crux eltávolította a következőket: <ph name="PERMISSION_1"/>, <ph name="PERMISSION_2"/> és további <ph name="COUNT"/>.</translation>
+<translation id="1249664627508476154">Ha a Gemini a Cruxban szolgáltatás meg van nyitva, az oldalsó panel megnyitva marad új lapok létrehozásakor</translation>
+<translation id="4934686761106429845">A szolgáltatás ugyanazt a helyesírás-ellenőrzést használja, mint a Crux Kereső. A begépelt szöveget a böngésző elküldi a Crux-nak. A beállítások között ezt bármikor módosíthatja.</translation>
+<translation id="5316926366668617296">A Crux Kereső bezárása a Crux-ban</translation>
+<translation id="2899369907387169108">Crux használata fiók nélkül</translation>
+<translation id="4839733921943823254">Gyorsparancs kitűzése</translation>
+<translation id="8086736333941913409">Bejövő szabály a Cruxhoz az mDNS forgalom engedélyezése céljából.</translation>
+<translation id="711601904575862069">Indítsa újra a Crux frissítéshez</translation>
+<translation id="4918086044614829423">Elfogadás</translation>
+<translation id="4918844574251943176">Kép másolva</translation>
+<translation id="290724999473567595">Ha az összes eszközén szeretne hozzáférni az olvasólistájához és egyebekhez, jelentkezzen be a Cruxba</translation>
+<translation id="8473169063268598207">A Crux háttérmódban van.</translation>
+<translation id="8935861979358652612">Kattintson a Crux bejelentkezési párbeszédpaneljének bezárásához</translation>
+<translation id="7988620186753787349">A Crux-profilokkal különválaszthatja minden Crux-anyagát. Létrehozhat profilokat ismerőseinek és családtagjainak, vagy elkülönítheti egymástól a munkát és a szórakozást.</translation>
+<translation id="1637728288331654388">A vendégek úgy használhatják a Cruxot, hogy nem hagynak hátra semmit.</translation>
+<translation id="844471735881341044">Az Ön fiókja a Cruxban</translation>
+<translation id="2458024341132918387">Adja hozzá magát a Cruxban</translation>
+<translation id="2033688757301422080">A Crux Kereső AI-módja</translation>
+<translation id="504699503110800016">A további elemeket tartalmazó menü megnyitása</translation>
+<translation id="3068851867162685246">A Cruxmal hozzáférhet az összes kedvenc Crux-termékéhez <ph name="DEVICE_TYPE"/> eszközén</translation>
+<translation id="2995025030822668865">Crux Kereső az oldalsó panelen</translation>
+<translation id="531846716219601928">A Cruxnak engedélyre van szüksége ahhoz, hogy követhesse az Ön kézmozgását</translation>
+<translation id="392175957233023127">Nem látogatta meg mostanában. A Crux eltávolította a következőket: <ph name="PERMISSION_1"/>, <ph name="PERMISSION_2"/> és <ph name="PERMISSION_3"/>.</translation>
+<translation id="7373252076476584049">Bejelentkezés a Cruxba</translation>
+<translation id="5174969993834422967">Ön általában letiltja az értesítéseket. Ha azt szeretné, hogy ez a webhely küldjön értesítéseket, kattintson a helysáv jobb sarkában lévő értesítési ikonra.</translation>
+<translation id="5174983315706567306">Nincs elég lemezterület.</translation>
+<translation id="5856718322655582374">A Crux-fiókot újból hitelesíteni kell</translation>
+<translation id="1151892567110270678">Ott folytathatja a Crux használatát iOS rendszeren, ahol abbahagyta.</translation>
+<translation id="8909022048239210083">Kijelentkezés a Cruxból</translation>
+<translation id="5234764350956374838">Elvetés</translation>
+<translation id="5794875214606949095">Kitűzheti a Crux Kereső oldalsó paneljét, hogy kérdéseket tehessen fel böngészés közben.</translation>
+<translation id="2173410094692067091">A Crux app letöltésével útközben is mentheti jelszavait</translation>
+<translation id="7049118251997629884">A módosítások alkalmazásához indítsa újra a Cruxot</translation>
+<translation id="5286907366254680517">Észlelve</translation>
+<translation id="6733664389109213679">A Crux app letöltése</translation>
+<translation id="5744850874246079398">Keresés a Cruxmal</translation>
+<translation id="3931272093795955945">Crux-frissítési belső szolgáltatás</translation>
+<translation id="6079876718488407546">Használhatja őket a Cruxban a Gemini egyéb funkcióival együtt</translation>
+<translation id="5346389065299425353">Több lap, fájl és eszköz hozzáadásával elmélyítheti a keresést</translation>
+<translation id="8217567834150562001">Gyors áttekintést kaphat erről a dokumentumról, és kérdéseket tehet fel a Gemininek a Cruxban</translation>
+<translation id="5107594889109377840">A Crux talált néhány áttekintésre érdemes biztonsági javaslatot</translation>
+<translation id="4091450636786731519">Egyéb Crux-profilok</translation>
+<translation id="1599069719518507429">A Chrome OS nem tudta menteni a Crux-adatokat az Ön Crux-fiókjába, mert a fiók bejelentkezési adatai elavultak.</translation>
+<translation id="5627558010396622071">Kezelt fiókkal jelentkezik be, és annak adminisztrátora számára hozzáférést biztosít Crux-profiljához. Crux-adatait – például alkalmazásait, könyvjelzőit, előzményeit, jelszavait és más beállításait – a rendszer véglegesen társítja a(z) <ph name="USER_NAME"/> fiókhoz. Ezen adatokat a Crux-fiók Irányítópultján törölheti, de más fiókhoz nem társíthatja őket. <ph name="LEARN_MORE"/></translation>
+<translation id="5368118228313795342">Extra kód: <ph name="EXTRA_CODE"/>.</translation>
+<translation id="6581945942379649550">A személyre szabáshoz vegye fel a Cruxot az Internetes és alkalmazástevékenységek közé</translation>
+<translation id="8095300464301457075">A Keresés a Cruxmal megnyitása</translation>
+<translation id="5015399889841079397">További információ arról, hogy miért tilt le bizonyos fájlokat a Crux</translation>
+<translation id="6606588265281163803">A Crux frissítése (<ph name="PROGRESS_PERCENT"/>)</translation>
+<translation id="9152197892188131522"><ph name="EXISTING_USER"/> már bejelentkezett. Ha szeretné elkülöníteni böngészési tevékenységeit, jelentkezzen be a Cruxban a saját profiljába a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS"/>. Egyebek mellett a bővítményeihez is hozzáférhet bármely eszközén.</translation>
+<translation id="2733131751314903191">Crux-bejelentkezés engedélyezése</translation>
+<translation id="5886267760260165836">Eltávolítás a Cruxból</translation>
+<translation id="2959974995686282411">Csökkenti a teljesítményt, de ellenállóbbá teszi a Cruxot a támadásokkal szemben</translation>
+<translation id="6460610273975817655">A Crux beállítása alapértelmezett böngészőként</translation>
+<translation id="8438230723705905800"><ph name="PAGE_TITLE"/> – Crux Béta</translation>
+<translation id="604223321106006231">{NUM_TABS,plural, =1{A Crux a böngészőt lassító lap szüneteltetését javasolja}other{A Crux a böngészőt lassító lapok szüneteltetését javasolja}}</translation>
+<translation id="4945245438748940550">Előfordulhat, hogy a Crux nem fog megfelelően működni, mert a továbbiakban már nem támogatja ezt a Linux-verziót.</translation>
+<translation id="6319119918127949032">A Crux letiltotta ezt a letöltést, mert a fájl károkat okozhat az Ön személyes és közösségi fiókjaiban</translation>
+<translation id="4569358597181864422">A Crux Kereső panel bezárása</translation>
+<translation id="1491554273210180094">Kérjük, várjon, amíg a Crux telepíti a legutóbbi rendszerfrissítéseket.</translation>
+<translation id="1656660512552209571">A Crux szerkeszteni próbálja a jelszavakat. Az engedélyezéshez adja meg Windows-jelszavát.</translation>
+<translation id="6542545316856400979">A Cruxmal útközben is zökkenőmentesen használhatja kedvenc alkalmazásait, például a Google Drive-ot és a YouTube-ot.</translation>
+<translation id="5524890928877629608">keresési terület bal felső sarka: bal <ph name="LEFT"/>%, fent <ph name="TOP"/>%</translation>
+<translation id="6431903785105489916">PDF-fájlok megnyitása a Cruxban</translation>
+<translation id="5536164441519929134">Kérdés<ph name="LINE_BREAK"/>erről a lapról</translation>
+<translation id="2953787118390010158">Biztonsági okokból a Crux kikapcsolja a JavaScript-optimalizálást, amikor Ön első alkalommal keres fel egy webhelyet.
+
+Ha ez az oldal nem a várt módon működik, próbálkozzon az optimalizálás engedélyezésével.</translation>
+<translation id="7074160267408082133">A Gemini a Cruxban szolgáltatás megjelenítése a Mac menüsorán, valamint a billentyűparancs bekapcsolása</translation>
+<translation id="6681396493116899313"><ph name="EXISTING_USER"/> már bejelentkezett. Ha szeretné elkülöníteni böngészési tevékenységeit, jelentkezzen be a Cruxban a saját profiljába a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS"/>. Egyebek mellett a(z) <ph name="DEVICE"/> eszközön lévő mentett adataihoz is hozzáférhet.</translation>
+<translation id="5579324208890605088">Indítási hiba: normál felhasználóként futtassa a telepítőt, ne rendszergazdaként.</translation>
+<translation id="5742148514980276317">Használja a Cruxot alapértelmezett böngészőként, és tűzze ki a tálcára</translation>
+<translation id="2067403701471125384">{COUNT,plural, =1{A rendszergazda előírta, hogy újra kell indítania a Cruxot a frissítés alkalmazásához. Az izolált ablak nem fog újra megnyílni.}other{A rendszergazda előírta, hogy újra kell indítania a Cruxot a frissítés alkalmazásához. A(z) # izolált ablak nem fog újra megnyílni.}}</translation>
+<translation id="5596627076506792578">További lehetőségek</translation>
+<translation id="5605834417512968703">Válasszon ki bármit a Képkeresővel való kereséshez, vagy nyomja meg az Esc billentyűt a Képkeresőből való kilépéshez</translation>
+<translation id="1449737388636870149">Egy <ph name="IMPORTANT_UPDATE"/> készen áll. Most is újraindíthatja a Cruxot, vagy beállíthatja, hogy akkor frissüljön, amikor a képernyő legközelebb bekapcsolva marad, és Ön nem használja <ph name="IDLE_DURATION"/> időtartamon át.</translation>
+<translation id="5618818588972826921">Válasszon ki bármilyen szöveget vagy képet a Képkeresővel való kereséshez, vagy nyomja meg az Esc billentyűt a Képkeresőből való kilépéshez</translation>
+<translation id="6114894200189893660">{0,plural, =0{Rendelkezésre áll egy Crux-frissítés}=1{Rendelkezésre áll egy Crux-frissítés}other{# napja rendelkezésre áll egy Crux-frissítés}}</translation>
+<translation id="826654244509854781">Mindig törölje a webhelyadatokat az eszközről a Crux bezárásakor</translation>
+<translation id="2907309840311035374">Indítsa újra a Cruxot most</translation>
+<translation id="6474983757093780541">Ha a jövőben Crux-frissítéseket szeretne kapni, akkor a Windows 10 1809-es vagy újabb verziójára lesz szüksége. Ezen a számítógépen a Windows 10 régebbi verziója fut.</translation>
+<translation id="6892355369496093340">Sikerült! Mostantól egyszerűen tehet fel kérdéseket böngészés közben az oldalsó panelen lévő Crux Keresővel.</translation>
+<translation id="3117204675033805491">Crux LLC</translation>
+<translation id="5256674242010163046">A Crux megjelenítése ezen a nyelven</translation>
+<translation id="569897634095159764">Nem lehet csatlakozni az internethez. A proxyszerver hitelesítést igényel.</translation>
+<translation id="1183436663903275677">A Crux memóriát szabadít fel az inaktív lapokból. Így az aktív lapok és más alkalmazások több számítógépes erőforrást kapnak, és a Crux gyors marad. Az inaktív lapok automatikusan ismét aktívak lesznek, amikor visszalép rájuk. <ph name="BEGIN_LINK"/>További információ a Memóriatakarékos funkcióról<ph name="END_LINK"/>.</translation>
+<translation id="37982648192387092">Ha elfelejtette az összetett jelszavát, vagy módosítani szeretné ezt a beállítást, <ph name="SETTINGS_LINK"/> törölje a fiókjában lévő Crux-adatokat.</translation>
+<translation id="6496432428231122892">Személyre szabhatja a Crux működését. Beállíthatja a Cruxot alapértelmezettként.</translation>
+<translation id="3006867070710912425">Ha a Cruxot állítja be alapértelmezett böngészőként, jelszavai, könyvjelzői és előzményei tökéletesen szinkronizálódnak az eszközök között.</translation>
+<translation id="5809516625706423866">Nem lehet csatlakozni az internethez. „HTTP 401 Unauthorized” hiba. Ellenőrizze a proxybeállításokat.</translation>
+<translation id="4357233141939741487">A Crux V8 motorjával felgyorsítja a webhelyeket, de kissé kevésbé ellenállóvá teszi a Cruxot a támadásokkal szemben. Ez a beállítás ki van kapcsolva.</translation>
+<translation id="189181393319017690">Ha Crux-adatokat szeretne használni és tárolni Crux-fiókjában, frissítse a Cruxot</translation>
+<translation id="5824893331272123205">Nem sikerült betölteni ezt a panelt. Próbálja újra.</translation>
+<translation id="7207456302801184289">Üdvözli a Crux!</translation>
+<translation id="5871205389137001634">Kattintson a Képkeresőből való kilépéshez</translation>
+<translation id="2841570169150499142">A Crux rosszindulatú programot talált a következő elemekben:</translation>
+<translation id="6317307691762511721">A Crux rendszeresen ellenőrzi, hogy a böngészője a legbiztonságosabb beállításokkal rendelkezik-e. Tudatni fogjuk, ha bármit felül kell vizsgálni.</translation>
+<translation id="5895138241574237353">Újraindítás</translation>
+<translation id="1693800346164681684">Gemini Enterprise a Cruxban</translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE"/> – Hálózati bejelentkezés</translation>
+<translation id="5924017743176219022">Kapcsolódás az internethez…</translation>
+<translation id="5941711191222866238">Kis méret</translation>
+<translation id="6817360509700050713">Ha az összes eszközén szeretne hozzáférni ehhez a könyvjelzőhöz és egyebekhez, jelentkezzen be a Cruxba</translation>
+<translation id="8358992257552281597">Tegye személyessé a Cruxot</translation>
+<translation id="5960071705175224773">A beállításokat egy ismeretlen alkalmazás módosította</translation>
+<translation id="8185626977310596514">{COUNT,plural, =1{Szervezete automatikusan bezárja a Cruxot, ha 1 percig nincs használatban.}other{Szervezete automatikusan bezárja a Cruxot, ha # percig nincs használatban.}}</translation>
+<translation id="4824935505328440023">Frissítse a Cruxot a szinkronizálás megkezdéséhez</translation>
+<translation id="5990360079535151574">Az eszköztár „Kontextuális feladatok” gombjával újra megnyithatja a Kontextuális feladatok panelt, hogy böngészés közben tehessen fel kérdéseket.</translation>
+<translation id="6003112304606738118">Letöltés… <ph name="HOURS"/> óra van hátra</translation>
+<translation id="6009821354356307391">Kiegészítő keresés kérése</translation>
+<translation id="6040143037577758943">Bezárás</translation>
+<translation id="4355316461031065576">A Crux app használatával többet hozhat ki az online vásárlásból <ph name="DEVICE_TYPE"/> eszközén</translation>
+<translation id="5111274909618141041">Adatainak védelme érdekében engedélyezze, hogy a Crux eltávolítsa azoknak a webhelyeknek az engedélyeit, amelyeket Ön nem keresett fel mostanában. Ez nem állítja le az értesítéseket.</translation>
+<translation id="6108870085013051624">Megnyitás Cruxban</translation>
+<translation id="6069027071882229820">Másolás képként</translation>
+<translation id="2227637324665471725">A(z) <ph name="EXTENSION_NAME"/> hozzá lett adva a Cruxhoz</translation>
+<translation id="8544202331300175414">A Crux személyre szabása és vezérlése. Van rendelkezésre álló frissítés.</translation>
+<translation id="2384462470408036561">Be • A Crux nem tudja ellenőrizni a bővítmény forrását</translation>
+<translation id="1801492385073796430">Az Ön fiókja a Cruxban</translation>
+<translation id="683569473304300446">A bővítmény megjeleníthet hozzáférési kérelmeket a Crux eszköztárán</translation>
+<translation id="1051724191135574918">A(z) <ph name="FILE_NAME"/> veszélyes, ezért a Crux letiltotta.</translation>
+<translation id="4134877951993214073">A Crux hamarosan bezáródik, és törli az adatokat</translation>
+<translation id="6430838767149890437">Itt válthat a Crux-profilok között</translation>
+<translation id="4812854662745242531">Ha engedélyezi a cookie-kat, előfordulhat, hogy a Crux előtöltéskor felhasználja őket.</translation>
+<translation id="6165508094623778733">További információ</translation>
+<translation id="2385148067273402682">Törölje a fiókjában lévő Crux-adatokat</translation>
+<translation id="3595098593951803706">Ez a fájl veszélyes lehet<ph name="LINE_BREAK"/>A Crux ellenőrizni tudja ezt a letöltést Ön helyett, ha megadja a jelszót. A rendszer elküldi a fájlról szóló információkat a Crux Biztonságos Böngészésnek, de a fájl tartalma és a jelszó továbbra is az eszközén marad.</translation>
+<translation id="6182736845697986886">A telepítés a frissítési szerver belső hibája miatt nem sikerült.</translation>
+<translation id="7160280630144873689">Ellenőrizze, hogy bejelentkezett-e a Cruxba <ph name="TARGET_DEVICE_NAME"/> eszközén, majd próbálja meg újraküldeni.</translation>
+<translation id="7533261615376681547">Bárhonnan kereshet és kérdezhet, még akkor is, ha a Crux kis méretre van állítva. Lehetővé teszi, hogy a Crux a háttérben fusson.</translation>
+<translation id="3198092434501739035">A számítógépen már megtalálható a Crux újabb verziója. Ha a szoftver nem működik, kérjük, távolítsa el a Cruxot, majd próbálkozzon újra.</translation>
+<translation id="6674834343317525985">{0,plural, =0{A Crux most újraindul}=1{A Crux 1 másodpercen belül újraindul}other{A Crux # másodpercen belül újraindul}}</translation>
+<translation id="1067668493276060947">A Crux akkor frissül, amikor a képernyő nincs használatban</translation>
+<translation id="2118209887795867570">A Cruxnak tárhelyhozzáférési engedélyre van szüksége a fájlok letöltéséhez</translation>
+<translation id="4671876370002336850">Ellenőrzi az URL-eket a Cruxban a nem biztonságos webhelyekről tárolt lista alapján.</translation>
+<translation id="3067121964085011295">Legyen a Crux az alapértelmezett böngészőm</translation>
+<translation id="6248988683584659830">Keresés a beállításokban</translation>
+<translation id="1069816456501198519">A Crux legjobb biztonsági funkciói útközben is rendelkezésre állnak a telefonjára telepített Crux alkalmazással</translation>
+<translation id="1493876212397696488">Kijelentkezik a Cruxból?</translation>
+<translation id="4080794466140282710">Ezek a lapok plusz erőforrásokat használnak. A teljesítmény javítása érdekében engedélyezze, hogy a Crux inaktiválhassaa őket.</translation>
+<translation id="8207615854604075814">A Crux-profil személyre szabása</translation>
+<translation id="4021463595247554288">Nevezze el Crux-profilját</translation>
+<translation id="9183069048396182343">Az eszköztáron található „A Crux Kereső oldalsó panelje” gombbal újra megnyithatja a Crux Kereső oldalsó paneljét, hogy kérdéseket tehessen fel böngészés közben.</translation>
+<translation id="8225342855247269800">Egy bővítmény arra kéri, hogy jelentkezzen be a Cruxba</translation>
+<translation id="3170512686800728745">A(z) <ph name="FILE_NAME"/> veszélyes lehet, ezért a Crux letiltotta.</translation>
+<translation id="3481381799804660597">Az eszköztáron található „Crux Kereső panel” gomb új ikont kapott. Kattintson rá, ha kérdéseket szeretne feltenni böngészés közben a Crux Kereső panelen.</translation>
+<translation id="907289010412428759">A Crux használja a kamerát.</translation>
+<translation id="6808654310801743869">Egy másik Crux-művelet is folyamatban van. Próbálkozzon újra később.</translation>
+<translation id="4170089732624594017">Crux-fiókjával most még egyszerűbben használhatja a Cruxot közösen használt számítógépeken.</translation>
+<translation id="3347140333536981335">A Crux alapértelmezett böngészőként való beállításával könnyen hozzáférhet a már ismert, szeretett és megbízható funkciókhoz.</translation>
+<translation id="8478158719511672893">Crux-parancsikon</translation>
+<translation id="8915717746157955154">A Crux letiltotta ezt a letöltést, mert ezt a fájlt nem töltik le gyakran, és veszélyes lehet</translation>
+<translation id="8173573245876783365">Biztos, hogy el szeretné távolítani a Cruxot?</translation>
+<translation id="6375219077595103062">Parancsikon hozzáadása a Jelszókezelőhöz</translation>
+<translation id="6388799252195623474">ehhez kérek segítséget</translation>
+<translation id="2787646371244561663">A folytatáshoz jelentkezzen be a Cruxba a következő fiókkal: <ph name="EMAIL"/>. Ezzel biztosíthatja, hogy megfeleljen a szervezete házirendjeinek.</translation>
+<translation id="7089673221097159302">A Crux logója egy számítógép képernyőjén.</translation>
+<translation id="6373767849825830651">A Crux olyan böngésző, amely villámgyorsan futtatja a weboldalakat és az alkalmazásokat. Gyors, stabil és könnyen használható. A beépített, adathalászat és kártékony programok elleni védelemmel biztonságosabban böngészhet az interneten.</translation>
+<translation id="763463904949686878">Annak érdekében, hogy mindig használhassa és menthesse a Crux-adatokat a Crux-fiókjában, igazolja személyazonosságát</translation>
+<translation id="7012466031058111855">A Crux gyorsabban fut, a JavaScriptet használó funkcióknak pedig a tervezett módon kell működniük</translation>
+<translation id="6436260184216827876">A Képkereső nem áll rendelkezésre. Próbálja újra később.</translation>
+<translation id="2139300032719313227">A ChromeOS újraindítása</translation>
+<translation id="583950576441619149">A Crux még több olyan oldalt előtölt, amelyeket Ön valószínűsíthetően fel fog keresni, így amikor valóban felkeresi őket, gyorsabban töltődnek be.</translation>
+<translation id="4657587172725940276">Töltse le a Cruxot a telefonjára, hogy nyomon követhesse az árakat, és értesítést kapjon, ha valamelyik webhelyen csökkennek az árak.</translation>
+<translation id="4076494832259847294">Ki • A Crux nem tudja ellenőrizni a bővítmény forrását</translation>
+<translation id="6194743976785011691">Üdvözöljük a Crux-profilokban!</translation>
+<translation id="8281717372265672890">Amikor legközelebb megnyitja a Cruxot <ph name="DEVICE_TYPE"/> eszközén, megjelenik a lapcsoportok használatával kapcsolatos üzenet.</translation>
+<translation id="8256664954817526867">Fiók eltávolítása a Cruxból</translation>
+<translation id="8152914866290888470">Továbbá azt is szabályozza, hogy melyik oldal jelenik meg a Crux indításakor.</translation>
+<translation id="648319183876919572">A Biztonságos Böngészés fokozott védelemmel funkció többet tesz a veszélyes webhelyekkel és letöltésekkel szembeni védekezésért</translation>
+<translation id="3930719200159509384">Crux eltávolítása</translation>
+<translation id="7592219126930053442">A parancsikonok a Cruxban nyílnak meg</translation>
+<translation id="786036475668985451">Szervezete bezárja a Cruxot, ha nem használja a böngészőt ennyi ideig:<ph name="TIMEOUT_DURATION"/>. A böngészési adatok törlődtek. A böngészési adatok közé tartozhatnak az előzmények, az automatikus kitöltés adatai és a letöltött tartalom is.</translation>
+<translation id="5305887575972213089">Minden profil saját Crux-adatokat (például könyvjelzőket, előzményeket, jelszavakat és egyebeket) tárol.</translation>
+<translation id="6556755379298048869">Keresés billentyűparancs használatával.</translation>
+<translation id="5314804765075972098">További információ arról, <ph name="BEGIN_LINK"/>hogyan gondoskodik az Ön adatainak védelméről a Crux<ph name="END_LINK"/>.</translation>
+<translation id="6606063247777771162">A beállítás módosításai a Crux újraindítása után lépnek érvénybe.</translation>
+<translation id="5833064835611964498">Bővítményeit a Crux főmenüjének Bővítmények elemére kattintva kezelheti.</translation>
+<translation id="5156238302907107418">Átválthat másik Crux-profilra, ha meg szeretné nézni annak jelszavait</translation>
+<translation id="6842502477154349979">A Crux app használatával útközben is használhatja a legjobb AI-eszközöket</translation>
+<translation id="758759243175591209">A nyelvtani hibák javítása érdekében a Crux elküldi a szövegmezőkbe gépelt szöveget a Crux-nak</translation>
+<translation id="5938103172960053581">A Crux értesítési beállításainak megnyitása</translation>
+<translation id="6600016381025017075">Bármire rákereshet ezen az oldalon</translation>
+<translation id="2601438189618122775">Módosításai a Crux újraindítása után lépnek érvénybe.</translation>
+<translation id="3747021031001574118">A Crux mostantól elindul a Windows indításakor, így azonnal elkezdheti a böngészést. Ezt a funkciót a beállítások között lehet kikapcsolni.</translation>
+<translation id="7020571962707580945">Ott folytathatja, ahol abbahagyta: a Crux visszaállította a lapokat az előző munkamenetből. Ezt a következő helyen kapcsolhatja ki:</translation>
+<translation id="6308875059490397395">A Cruxnak kamerahasználati engedélyre van szüksége, hogy 3D-s térképet készíthessen az Ön környezetéről</translation>
+<translation id="671098376544609914">Ha Crux-fiókjába is menti könyvjelzőit, a Cruxban nyomon követheti a termékek árait, és értesítést kaphat, amikor az árak csökkennek.</translation>
+<translation id="6676384891291319759">Internetelérés</translation>
+<translation id="1363996462118479832">A ChromeOS egy bejelentkezési hiba miatt nem tudta szinkronizálni az adatokat.</translation>
+<translation id="2212597491862278062">Az alkalmazás adatainak eltávolítása a Cruxból</translation>
+<translation id="3623535459613448597">A Cruxnak mikrofonhasználati engedélyre van szüksége ehhez a webhelyhez</translation>
+<translation id="6712881677154121168">Letöltési hiba: <ph name="DOWNLOAD_ERROR"/>.</translation>
+<translation id="4986910339988424658">A profilja nem használható, mert az a Crux egy újabb verziójából származik. Előfordulhat, hogy egyes funkciók nem érhetők el. Kérjük, adjon meg egy másik profilmappát, vagy használja a Crux újabb verzióját.</translation>
+<translation id="3438328722637131805">A személyre szabás és az egyéb funkciók használatához vegye fel a Cruxot az Internetes és alkalmazástevékenységek közé, valamint az összekapcsolt Crux-szolgáltatásokba</translation>
+<translation id="7379721615457107459">A Crux már telepítve van az összes felhasználó számára a számítógépen.</translation>
+<translation id="7473499803734736867">Ha az összes eszközén szeretne hozzáférni könyvjelzőihez és egyebekhez, jelentkezzen be a Cruxba. Ezt a könyvjelzőt a rendszer az Ön Crux-fiókjába menti a bejelentkezés után.</translation>
+<translation id="674891594898436429">Aktív keresés elvetése ezen a lapon</translation>
+<translation id="6378975371608323412">A Crux V8 motorjával felgyorsítja a webhelyeket, de kissé kevésbé ellenállóvá teszi a Cruxot a támadásokkal szemben. Ez a beállítás be van kapcsolva.</translation>
+<translation id="679033889281266671">{count,plural, =1{A Crux egyes adatait még nem mentette a rendszer a Crux-fiókjába. A kijelentkezés előtt várjon néhány percet. Ha most jelentkezik ki, akkor ezek az adatok (1 elem) törlődnek.}other{A Crux egyes adatait még nem mentette a rendszer a Crux-fiókjába. A kijelentkezés előtt várjon néhány percet. Ha most jelentkezik ki, akkor ezek az adatok ({count} elem) törlődnek.}}</translation>
+<translation id="1834162840669143355">A Crux a fájl ellenőrzését javasolja, mert veszélyes lehet.</translation>
+<translation id="1547295885616600893">A ChromeOS létrejöttéhez további <ph name="BEGIN_LINK_CROS_OSS"/>nyílt forráskódú szoftverek<ph name="END_LINK_CROS_OSS"/> is hozzájárultak.</translation>
+<translation id="6804256634866838775">Aktív keresés elvetése</translation>
+<translation id="6831043979455480757">Fordítás</translation>
+<translation id="2383653183216139682">A Crux tájékoztatja arról, ha jelszavai illetéktelen kezekbe kerülnek</translation>
+<translation id="684888714667046800">Nem lehet kapcsolódni az internethez. Ha tűzfalat használ, győződjön meg arról, hogy a(z) <ph name="PRODUCT_EXE_NAME"/> szerepel az engedélyezőlistán.</translation>
+<translation id="2041672161284699854">Crux – <ph name="PAGE_TITLE"/></translation>
+<translation id="6859580922007887573">Nyomja meg a Tab billentyűt a folytatáshoz</translation>
+<translation id="6862030660799253820">A kép megkeresése a Képkereső használatával</translation>
+<translation id="6869568587896659271">Könnyű hozzáférés a webhelyekhez a címsáv alatt</translation>
+<translation id="5405147844803252873">A Crux kártékony programot talált a következőben: „<ph name="EXTENSION_NAME"/>”</translation>
+<translation id="6877155553248388166">keresési terület jobb alsó sarka: jobb <ph name="RIGHT"/>%, lent <ph name="BOTTOM"/>%</translation>
+<translation id="6896758677409633944">Másolás</translation>
+<translation id="6898028264630240901">Kitűzheti a Kontextuális feladatok panelt, hogy böngészés közben tehessen fel kérdéseket.</translation>
+<translation id="582595091319072173">Állítsa be a Cruxot alapértelmezett böngészőként, és rögzítse a tálcán</translation>
+<translation id="2420631585126106317">&amp;Crux-profilok kezelése</translation>
+<translation id="6995921847081718550">Ez a művelet:
+          <ph name="LINE_BREAKS"/>
+            • visszaállítja a kezdőoldalt, az új lap oldalt, a keresőmotort és a rögzített lapokat;
+            <ph name="LINE_BREAK"/>
+            • letiltja a bővítményeket;
+            <ph name="LINE_BREAK"/>
+            • törli a cookie-kat és az egyéb ideiglenes webhelyadatokat;
+            <ph name="LINE_BREAK"/>
+            • visszaállítja a Crux-billentyűparancsokat.
+            <ph name="LINE_BREAKS"/>
+            Nem lesz hatással a könyvjelzőkre, az előzményekre és a mentett jelszavakra.</translation>
+<translation id="1595916616078249151">A „Crux Kereső a Crux-ban” gomb az eszköztáron új ikont kapott. Kattintson rá, ha kérdéseket szeretne feltenni böngészés közben a Crux Keresővel a Crux-ban.</translation>
+<translation id="1297134553991087177">Elérte a Crux <ph name="BOOKMARK_LIMIT"/> könyvjelzős korlátját, ezért egyes könyvjelzőit még nem mentette a rendszer a Crux-fiókjába.
+
+Új könyvjelzőket nem lehet menteni a fiókjába, amíg nem töröl néhányat. Ha most jelentkezik ki, a nem mentett könyvjelzők törlődnek.</translation>
+<translation id="6965382102122355670">OK</translation>
+<translation id="3453763134178591239">A ChromeOS feltételei</translation>
+<translation id="3451439421346807431">Adja meg összetett jelszavát, ha a Crux-adatokat szeretné használni és tárolni a fiókjában (<ph name="ACCOUNT_EMAIL"/>)</translation>
+<translation id="7011190694940573312">A telepítés sikertelen volt, mert az operációs rendszer aktuális verziója nem támogatott.</translation>
+<translation id="7024536598735240744">Kicsomagolási hiba: <ph name="UNPACK_ERROR"/>.</translation>
+<translation id="3680469411214687266">{COUNT,plural, =1{A Speciális védelemhez újra kell indítania a Cruxot a frissítés alkalmazásához. Az izolált ablak nem fog újra megnyílni.}other{A Speciális védelemhez újra kell indítania a Cruxot a frissítés alkalmazásához. A(z) # izolált ablak nem fog újra megnyílni.}}</translation>
+<translation id="5229075332967791874">Tegye személyessé a Cruxot</translation>
+<translation id="7047386856539490735">Hasznosak ezek a találatok?</translation>
+<translation id="2632788232678949478">A Crux frissítése</translation>
+<translation id="620044288438451794">Ha valamelyik kép nem rendelkezik hasznos leírással, akkor a Crux igyekszik leírást adni róla. A Crux automatikusan megkapja a leírások létrehozásához szükséges képeket.</translation>
+<translation id="8578675808075837805">Használja ki az AI erejét, amikor a Crux appot használja <ph name="DEVICE_TYPE"/> eszközén</translation>
+<translation id="5330147913070376678">A telefonjára telepített Crux alkalmazással útközben is hozzáférhet jelszavaihoz, lapjaihoz és sok minden máshoz</translation>
+<translation id="5966368554860795750">A Crux for Testing személyre szabása</translation>
+<translation id="4262002496323751341">Mostantól bármikor használhatja a Cruxot, amikor üzenetekben, dokumentumokban és más alkalmazásokban található linkekre kattint</translation>
+<translation id="8357651869992566596">A következő eltávolítása a Cruxból: <ph name="EXTENSION_NAME"/></translation>
+<translation id="1165113871743350134">Szervezete törli a Crux-adatokat, ha nem használja a böngészőt ennyi ideig: <ph name="TIMEOUT_DURATION"/>. A böngészési adatok közé tartozhatnak az előzmények, az automatikus kitöltés adatai és a letöltött tartalom is.</translation>
+<translation id="4860452758815957968">A Cruxnak kamerahasználati engedélyre van szüksége ehhez a webhelyhez</translation>
+<translation id="6837470990961410732">Nem sikerült a Crux elindítása. Próbálkozzon újra.</translation>
+<translation id="7675210761093253941">Bármit megkérdezhet, közvetlenül a Gemini a Cruxban segítségével</translation>
+<translation id="9131130106671567268">Tartsa a Cruxot a Dockban, hogy bármikor gyorsan hozzáférhessen</translation>
+<translation id="3380646427969382238">Mostantól bármikor használhatja a Cruxot, amikor üzenetekben, dokumentumokban és más alkalmazásokban található linkekre kattint</translation>
+<translation id="7216228761061470870">Amikor számítógépen használja a Képkeresőt, a rendszer elküldi az oldal címét, URL-jét és tartalmát (beleértve a PDF-eket is) a szervernek.</translation>
+<translation id="3066270262851770733">Feladatkezelő -- Crux</translation>
+<translation id="910468318539067171">Kérdezhet a Cruxon kívüli tartalmakról, például más alkalmazásokról vagy fájlokról</translation>
+<translation id="1212809426790916666"><ph name="EXISTING_USER"/> már bejelentkezett. Ha szeretné elkülöníteni böngészési tevékenységeit, jelentkezzen be a Cruxban a saját profiljába a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS"/>. Egyebek mellett a mentett adataihoz is hozzáférhet bármely eszközén.</translation>
+<translation id="2402156229305390984">Azonnal elkezdheti a böngészést: a Crux mostantól a Windows indításakor is elindulhat.</translation>
+<translation id="7274695763216404502">Sikeres kitűzés. Ha megint használni szeretné a Képkeresőt, megteheti az eszköztárból</translation>
+<translation id="7288567540154601580">Lapok és bővítmények</translation>
+<translation id="7892133827991119196">Az eszköztáron található „Crux Kereső panel” gombbal újra megnyithatja a Crux Kereső panelt, hogy kérdéseket tehessen fel böngészés közben.</translation>
+<translation id="4218086793151925430">{NUM_EXTENSIONS,plural, =1{A Crux az eltávolítását javasolja}other{A Crux az eltávolításukat javasolja}}</translation>
+<translation id="6987970746688758215">A rendszerhang megosztásához nyissa meg a Rendszerbeállításokat, és engedélyezze a „System Audio Recording Only” (Csak a rendszerhang rögzítése) beállítást a Cruxra vonatkozóan. Ezután újra kell indítania a Cruxot.</translation>
+<translation id="7299899569525778554">Keresés az asztalról</translation>
+<translation id="4658908623713004028">A Crux frissítése</translation>
+<translation id="1547193262256824486">A beállításait tartalmazó fájl hibás vagy érvénytelen.
+
+A Crux nem tudja visszaállítani a beállításait.</translation>
+<translation id="7324051657739063017">Újra megnyithatja a Kontextuális feladatok panelt, hogy böngészés közben tehessen fel kérdéseket.</translation>
+<translation id="9029090002961985915">Az Ön könyvjelzői, valamint az internetezéssel és a Cruxmal kapcsolatos egyéb dolgai vannak itt.</translation>
+<translation id="1171005069628864221">Csak az összetett jelszava ismeretében tudja bárki is megtekinteni az Ön titkosított adatait. Az összetett jelszót nem kapja meg, és nem is tárolja a Crux. Ha elfelejti az összetett jelszavát, vagy módosítani szeretné ezt a beállítást, <ph name="BEGIN_LINK"/>törölnie kell a fiókjában lévő Crux-adatokat<ph name="END_LINK"/>.</translation>
+<translation id="6229732845676135070">Rendszergazdája úgy állította be a Cruxot, hogy a(z) <ph name="ALTERNATIVE_BROWSER_NAME"/> böngészőt nyissa meg a(z) <ph name="TARGET_URL_HOSTNAME"/> eléréséhez.</translation>
+<translation id="7352651011704765696">Valami nem működik</translation>
+<translation id="8049542766420458044">Ha a jövőben Crux-frissítéseket szeretne kapni, akkor a macOS 13-as vagy újabb verziójára lesz szüksége. Ezen a számítógépen a macOS 12 fut.</translation>
+<translation id="7736294490148484313">Újra megnyithatja a Crux Kereső oldalsó paneljét, hogy kérdéseket tehessen fel böngészés közben.</translation>
+<translation id="5687787328574966849">Nem látogatta meg mostanában. A Crux eltávolította a következőket: <ph name="PERMISSION_1"/> és <ph name="PERMISSION_2"/>.</translation>
+<translation id="4410383827288645075">A Gemini a Cruxban szolgáltatás megjelenítése a tálcán</translation>
+<translation id="7401687852903179959">A videó megkeresése a Képkereső használatával</translation>
+<translation id="1808338396913208317">Mostantól a Crux az alapértelmezett böngésző</translation>
+<translation id="2612934670834780563">Ott folytathatja, ahol abbahagyta: a Crux minden újraindításkor visszaállítja a lapokat. A kikapcsoláshoz lépjen ide:</translation>
+<translation id="532607815474919937">Jelszavak importálása a Cruxba</translation>
+<translation id="1761585261265723225">1. Kattintson az alábbi <ph name="BUTTON_LABEL"/> gombra.
+2. Kattintson a Windows beállításaiban megtalálható <ph name="BUTTON_2"/> elemre.
+3. Kattintson a Windows értesítésében megtalálható <ph name="BUTTON_3"/> lehetőségre, hogy kitűzhesse a Cruxot a tálcára a gyors hozzáférés érdekében.</translation>
+<translation id="3210923947245285042"><ph name="PAGE_TITLE"/> – Crux Dev</translation>
+<translation id="7450541714075000668">Szöveg vágólapra másolva</translation>
+<translation id="447226621216490605">A mikrofon használatához adjon hozzáférést a Cruxnak a <ph name="BEGIN_LINK"/>rendszerbeállításokban<ph name="END_LINK"/></translation>
+<translation id="1184276725997946023">Ha a jövőben Crux-frissítéseket szeretne kapni, akkor a Windows 10 vagy újabb rendszerre lesz szüksége. Ezen a számítógépen a Windows 7 operációs rendszer fut.</translation>
+<translation id="7735329973452233198">Újraindítja a Cruxot?</translation>
+<translation id="4166629185940773268">Nem lehet ugyanazt a Crux-verziót telepíteni, amely jelenleg is fut. Zárja be a Cruxot, és próbálja újra.</translation>
+<translation id="8185156733575346066">Emlékeztető: A Crux legjava a zsebében</translation>
+<translation id="4100765618359599718">A webhelyek valószínűleg a várt módon fognak működni. Az összes Crux-ablak bezárásakor a legtöbb webhelyről kijelentkezteti a rendszer, kivéve a Crux-fiókját, ha bejelentkezett a Cruxba.</translation>
+<translation id="1758792904342559509">{0,plural, =1{A Crux 1 percen belül újraindul}other{A Crux # percen belül újraindul}}</translation>
+<translation id="7608961562954547798">Adatainak védelme érdekében engedélyezze, hogy a Crux eltávolítsa azoknak a webhelyeknek az engedélyeit, amelyeket Ön nem keresett fel mostanában.</translation>
+<translation id="6815963344553693451">A Crux automatikus elindítása a böngészés azonnali elkezdéséhez.</translation>
+<translation id="7583399374488819119"><ph name="COMPANY_NAME"/>-telepítő</translation>
+<translation id="240752840036045121">A Crux használja a kamerát és a mikrofont.</translation>
+<translation id="8662954870618535834">A Crux még jobb lett</translation>
+<translation id="9195256687760306907">Mostantól több funkció áll rendelkezésre a Cruxban</translation>
+<translation id="7624307931717240213">Ezeket az információkat a szolgáltatás továbbfejlesztésére használjuk fel. Lásd: Adatvédelmi irányelvek és Általános Szerződési Feltételek.</translation>
+<translation id="7649070708921625228">Súgó</translation>
+<translation id="222435847253721602">A Crux app letöltése</translation>
+<translation id="7658239707568436148">Mégse</translation>
+<translation id="4647578967650348657">A Crux nem az alapértelmezett böngésző</translation>
+<translation id="3867640643346811038">Szinkronizálhatja és személyre szabhatja a Cruxot minden eszközén</translation>
+<translation id="5582338528101584467">Crux-frissítés</translation>
+<translation id="8213702832408480829">A munkája biztonságban van a Cruxban</translation>
+<translation id="7716950018788545737">Feladatok befejezve.</translation>
+<translation id="77283119132245232">Rendszerkövetési szolgáltatásokat biztosít a(z) <ph name="BROWSER_NAME"/> böngészőhöz. Ha ez a szolgáltatás le van tiltva, a böngésző által létrehozott teljesítménynyomok nem tartalmazzák a rendszerszintű eseményeket, például a kontextusváltási és a ready thread-eseményeket.</translation>
+<translation id="3521340416447706032">Ezzel az eszközön lévő összes böngészési adat törlődik. Az adatok későbbi lekéréséhez jelentkezzen be a Cruxba a következő e-mail-címmel: <ph name="USER_EMAIL"/>.</translation>
+<translation id="7747138024166251722">A telepítőnek nem sikerült létrehoznia az ideiglenes könyvtárat. Kérjük ellenőrizze, hogy van-e elegendő hely a lemezen, és rendelkezik-e engedéllyel a szoftvertelepítésre.</translation>
+<translation id="8117528049177682472">Visszaállítás az alapértelmezett Cruxra</translation>
+<translation id="7121047801526009402">A Cruxban végzett munka biztonsága érdekében a szervezete képes lehet bizonyos információk megtekintésére vagy kezelésére, amikor Ön be van jelentkezve a Cruxba.</translation>
+<translation id="3276610354481400416">Állítsa be a Cruxot alapértelmezettként, és tűzze ki a tálcára</translation>
+<translation id="4382570135664581522">A Crux felgyorsítása</translation>
+<translation id="2767100515127652226"><ph name="PAGE_TITLE"/> – Crux Canary</translation>
+<translation id="7580050617050789361">A Crux Kereső bezárása az oldalsó panelen</translation>
+<translation id="7400606738145418883">Új ikon, ugyanaz a gyorsparancs: Kattintson rá, ha kérdéseket szeretne feltenni böngészés közben a Crux Kereső panelen.</translation>
+<translation id="632953258329759353">Megnehezítheti az internetes forgalmához hozzáférő személyek számára, hogy lássák, milyen webhelyeket keres fel. A Crux biztonságos kapcsolatot használ a webhelyek IP-címének DNS-ben (domainnévrendszerben) való megkereséséhez.</translation>
+<translation id="7810005234485217901">Az egyszerű hozzáférés érdekében kitűzheti a Képkeresőt</translation>
+<translation id="7217801150029438680">Válassza ki, hogy mit szeretne megosztani a Cruxmal</translation>
+<translation id="6811064993536138646">Már létezik Crux-profil ezzel a fiókkal ezen az eszközön.</translation>
+<translation id="7845233973568007926">Köszönjük, hogy elvégezte a telepítést. A(z) <ph name="BUNDLE_NAME"/> használata előtt újra kell indítania a számítógépet.</translation>
+<translation id="540505484001754817">A keresőmotor a Cruxon kívülről lett módosítva. A Crux visszaállította az eredeti, alapértelmezett motort az Ön biztonsága érdekében. <ph name="LEARN_MORE_LINK"/></translation>
+<translation id="2706873055884297479">Tegye egyedivé a Cruxot: adjon neki új megjelenést</translation>
+<translation id="1509718136025950421">Nem sikerült a Crux frissítése a legújabb verzióra, így Ön lemarad az új funkciókról és biztonsági javításokról.</translation>
+<translation id="7872446069773932638">Letöltés… <ph name="SECONDS"/> másodperc van hátra</translation>
+<translation id="3310217471113173503">Ha elfelejtette az összetett jelszavát, vagy módosítani szeretné ezt a beállítást, <ph name="BEGIN_LINK"/>törölje a fiókjában lévő Crux-adatokat<ph name="END_LINK"/>.</translation>
+<translation id="4019952545950695775">Gyorsan megnyithatja a Gemini a Cruxban szolgáltatást, amikor szüksége van rá</translation>
+<translation id="1645137560757985801">A Crux beállítása alapértelmezettként</translation>
+<translation id="9167317264877343570">A Crux Kereső újbóli megnyitása az oldalsó panelen</translation>
+<translation id="2909928448914960636">A Crux automatikusan frissíti a nem biztonságos kapcsolatokat HTTPS-re, amikor lehetséges.</translation>
+<translation id="153559728611319505"><ph name="USER_EMAIL_ADDRESS"/> néven volt bejelentkezve a Cruxba. Kérjük, ugyanazzal a fiókkal jelentkezzen be újra.</translation>
+<translation id="1444625104085038432"><ph name="EXISTING_USER"/> már bejelentkezett. Ha szeretné elkülöníteni böngészési tevékenységeit, jelentkezzen be a Cruxban a saját profiljába a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS"/>. Egyebek mellett a könyvjelzőihez is hozzáférhet bármely eszközén.</translation>
+<translation id="8069211414169027093">Ez a Crux második telepítése, amelyet nem állíthat be az alapértelmezett böngészővé.</translation>
+<translation id="6660353008817271699">Hozza ki a legtöbbet a Crux-ból a Crux alkalmazással <ph name="DEVICE_TYPE"/> eszközén</translation>
+<translation id="8004582292198964060">Böngésző</translation>
+<translation id="8010081455002666927">Automatikus felismerés</translation>
+<translation id="1127924506542823716">Miután hozzáférést biztosított a Cruxnak, a webhelyek is hozzáférést kérhetnek.</translation>
+<translation id="3797872317111139164">Tűzze ki a Cruxot a tálcára, hogy bármikor gyorsan hozzáférhessen</translation>
+<translation id="80471789339884597">Köszönjük, hogy elvégezte a telepítést. A(z) <ph name="BUNDLE_NAME"/> használata előtt minden böngészőt újra kell indítania.</translation>
+<translation id="8054112667659782652">A Képkereső parancsikonja mindig jelenjen meg</translation>
+<translation id="8069447462453318634">Válassza a „Kitűzés az eszköztárra” lehetőséget.</translation>
+<translation id="218328164404414238">A Crux háttérben való futtatásának letiltása az alkalmazásoknál</translation>
+<translation id="80790299200510644">Képkereső</translation>
+<translation id="8086881907087796310">A telepítés sikertelen volt, mert a számítógép nem felel meg a minimális hardverkövetelményeknek.</translation>
+<translation id="8263061319795838019"><ph name="PAGE_TITLE"/> – Crux for Testing</translation>
+<translation id="4218539594875760406">A Cruxnak helymeghatározási jogosultságra van szüksége ehhez a webhelyhez</translation>
+<translation id="4228600124583450846">Amikor legközelebb megnyitja a Cruxot <ph name="DEVICE_TYPE"/> eszközén, megjelenik az árfigyelési értesítések engedélyezésével kapcsolatos üzenet.</translation>
+<translation id="7531839894252438075">Árcsökkenési értesítéseket kaphat az Önt érdeklő termékekről a telefonjára telepített Crux alkalmazással</translation>
+<translation id="8118331347066725040">Visszajelzés küldése a Lens segítségével való keresésről</translation>
+<translation id="4900833817701222908">Tegye személyessé a Cruxot</translation>
+<translation id="5334309298019785904">A ChromeOS nem tudta szinkronizálni az adatait, mert a szinkronizálás nem áll rendelkezésre az Ön domainjénél.</translation>
+<translation id="813913629614996137">Indítás…</translation>
+<translation id="4402993561566858533">A Gemini a Cruxban szolgáltatás megnyitása billentyűparancs használatával.</translation>
+<translation id="1081849497974110565">A Crux kiegészítő szerződési feltételei</translation>
+<translation id="6605249894512725647">Ez a fájl veszélyes, ezért a Crux letiltotta.</translation>
+<translation id="8177472873527554730">Nem található tartalom az oldalon</translation>
+<translation id="494088114227491834">Adja meg összetett jelszavát, ha a Crux-adatokat szeretné használni és tárolni a fiókjában (<ph name="USER_EMAIL"/>)</translation>
+<translation id="912225951896594871">Crux Kereső panel</translation>
+<translation id="820759916613250543">A kép megkeresése a Képkereső használatával</translation>
+<translation id="8221491193165283816">Ön általában letiltja az értesítéseket. Ha azt szeretné, hogy ez a webhely küldjön értesítéseket, kattintson ide.</translation>
+<translation id="726572838046309756">A kamera használatához adjon hozzáférést a Cruxnak a <ph name="BEGIN_LINK"/>rendszerbeállításokban<ph name="END_LINK"/></translation>
+<translation id="1845359491202956714">A Crux nem tudja ellenőrizni, hogy honnan származik a bővítmény, amely lehet, hogy nem biztonságos. Távolítsa el a Cruxból, hogy a bővítmény a továbbiakban már ne láthassa és módosíthassa az Ön adatait a felkeresett webhelyeken (a személyes adatokat is beleértve).</translation>
+<translation id="196566376843249951">Ha valamelyik kép nem rendelkezik hasznos leírással, akkor a Crux igyekszik leírást adni róla. A Crux automatikusan megkapja a leírások létrehozásához szükséges képeket. A funkciót a beállítások között bármikor kikapcsolhatja.</translation>
+<translation id="7179855736537212589">Új profilban jelentkezik be a Cruxba?</translation>
+<translation id="2304457032343189168"><ph name="EXISTING_USER"/> már bejelentkezett. Ha szeretné elkülöníteni böngészési tevékenységeit, jelentkezzen be a Cruxban a saját profiljába a következő e-mail-címmel: <ph name="USER_EMAIL_ADDRESS"/>. Egyebek mellett a(z) <ph name="DEVICE"/> eszközön lévő jelszavaihoz is hozzáférhet.</translation>
+<translation id="7511659263648640997">A Gemini a Cruxban szolgáltatás megjelenítése a tálcán, valamint a billentyűparancs bekapcsolása</translation>
+<translation id="9029210146665620374"><ph name="BEGIN_LINK"/>A Crux figyelmezteti<ph name="END_LINK"/> a nem biztonságos webhelyekre és letöltésekre</translation>
+<translation id="4752244248480989716">Nem látogatta meg mostanában. A Crux eltávolította a következőt: <ph name="PERMISSION"/>.</translation>
+<translation id="8217638640779328830">Vásárolhat, fordíthat, és azonosíthatja a látott dolgokat a kamera segítségével a Crux iOS-alkalmazásban</translation>
+<translation id="6508475422237902459">QR-kód a Cruxba való bejelentkezéshez a következő fiókkal: <ph name="USER_NAME"/></translation>
+<translation id="8313851650939857356">Indítási hiba: <ph name="STARTUP_ERROR"/>.</translation>
+<translation id="2324414572138168747">Szervezete bezárja a Cruxot, ha nem használja a böngészőt ennyi ideig:<ph name="TIMEOUT_DURATION"/>.</translation>
+<translation id="4476125605937770850">Sikerült! Mostantól egyszerűen tehet fel kérdéseket böngészés közben a Crux Kereső panelen.</translation>
+<translation id="8321888067342493336">Mentés képként</translation>
+<translation id="4516358071074712349"><ph name="USER_EMAIL_ADDRESS"/> előzőleg Cruxot használt</translation>
+<translation id="1751190753648733707">Készségek engedélyezése a Cruxban</translation>
+<translation id="2021984248621183989">Frissítse a Cruxot, hogy továbbra is használhassa a Crux-fiókjában (<ph name="ACCOUNT_EMAIL"/>) lévő Crux-adatokat</translation>
+<translation id="3225647001522065293">Ha a jövőben Crux-frissítéseket szeretne kapni, akkor a Windows 10 vagy újabb rendszerre lesz szüksége. Ezen a számítógépen a Windows 8 operációs rendszer fut.</translation>
+<translation id="8362914115861174987">Fordítás a következő nyelvre:</translation>
+<translation id="8367705492654390392">Kérdezzen bármit</translation>
+<translation id="2306398787203214634">Ha az összes eszközén szeretne hozzáférni jelszavaihoz és egyebekhez, jelentkezzen be a Cruxba. Ezt a jelszót a rendszer az Ön Crux-fiókjába menti a bejelentkezés után.</translation>
+<translation id="3114415548302012096">Ezután újra kell indítania a Cruxot.</translation>
+<translation id="2790916299775928255">A Crux Kereső oldalsó panelje</translation>
+<translation id="5097200488487372506">A Crux az eltávolítását javasolja. <ph name="BEGIN_LINK"/>További információ a támogatott bővítményekről.<ph name="END_LINK"/></translation>
+<translation id="7532185781643580968">A bővítmény közzétételét visszavonta a fejlesztő, és előfordulhat, hogy nem biztonságos. Távolítsa el a Cruxból, így a továbbiakban már nem láthatja és módosíthatja az Ön felkeresett webhelyekkel kapcsolatos adatait, beleértve a személyes adatokat is.</translation>
+<translation id="3585092488454683150">Az eszköztáron található „Crux Kereső az oldalsó panelen” gombbal újra megnyithatja a Crux Keresőt az oldalsó panelen, hogy kérdéseket tehessen fel böngészés közben.</translation>
+<translation id="7547771267735584070">A Cruxnak ellenőriznie kell az Ön személyazonosságát, mielőtt bizonyos adatokat menthetne az Ön Crux-fiókjába, és minden eszközén használhatná őket. Ha most jelentkezik ki, akkor ezek az adatok törlődnek.</translation>
+<translation id="2782106589483521825">{0,plural, =1{A Cruxot 1 napon belül újra kell indítani}other{A Cruxot # napon belül újra kell indítani}}</translation>
+<translation id="8438543370129609977">A Képkereső használatakor a rendszer elküldi az oldal címét, URL-jét és tartalmát (beleértve a PDF-eket is) a szervernek. <ph name="LEARN_MORE"/></translation>
+<translation id="4301089336224471372">További információ a képkeresőről a Cruxban</translation>
+<translation id="6640179766687772176">A telepítő tömörített állománya megsérült vagy érvénytelen. Kérjük, töltse le újra a Crux böngészőt.</translation>
+<translation id="6371109167565840790">Nem kötelező: Hozzájárulhat a ChromeOS funkcióinak és teljesítményének javításához azzal, hogy automatikusan elküldi a diagnosztikai és használati adatokat a Crux-nak.</translation>
+<translation id="2032723599775757134">Ha Crux-adatokat szeretne használni és tárolni Crux-fiókjában, igazolja személyazonosságát.</translation>
+<translation id="8920561129867483448">Értesítéseket jelenít meg a Cruxba való bejelentkezéshez</translation>
+<translation id="2097604701283463988">A Crux elavult</translation>
+<translation id="5831474201592297003">Köszönjük, hogy a Cruxot választotta alapértelmezett böngészőként!</translation>
+<translation id="7677806737418964156">A Crux Kereső oldalsó paneljének újbóli megnyitása</translation>
+<translation id="7294716516034844719">A Crux képes a jelszavak ellenőrzésére, ha Ön menti őket</translation>
+<translation id="8525579356836940628">Telepítés leállítva</translation>
+<translation id="6806351597301285981">A Crux alkalmazással útközben is hozzáférhet jelszavaihoz, lapjaihoz és egyebekhez <ph name="DEVICE_TYPE"/> eszközén</translation>
+<translation id="8555465886620020932">Szolgáltatáshiba: <ph name="SERVICE_ERROR"/>.</translation>
+<translation id="7977161739724997456">Egyes Crux-funkciókhoz és -bővítményekhez gyorsparancsok tartoznak. Újra bekapcsolhatja őket.</translation>
+<translation id="8556420416730706394">Az egyszerű hozzáférés érdekében kitűzheti a Képkereső funkciót. Ehhez kattintson az oldalsó panel tetején található Rögzítés gombra.</translation>
+<translation id="4217246192410813907">Sikerült! Mostantól egyszerűen tehet fel kérdéseket böngészés közben az oldalsó panelen lévő Crux Keresővel.</translation>
+<translation id="856656450041460113">Keresés a nyelvek listájában</translation>
+<translation id="9155507251055730572">Kitűzheti a Crux Kereső paneljét, hogy kérdéseket tehessen fel böngészés közben.</translation>
+<translation id="2808869957567409775">Több szervezet is kezeli a Cruxot</translation>
+<translation id="899718691100921243">Copyright © <ph name="YEAR"/> – A Crux szerzői. Minden jog fenntartva.</translation>
+<translation id="2780543994625123896">A Crux Kereső AI-módjának újbóli megnyitása</translation>
+<translation id="6832226979463648248">Crux indítása…</translation>
+<translation id="8624541899164515475">Beállítások, új lapon nyílik meg.</translation>
+<translation id="5128665650717824082">A Crux for Testing nem alkalmazható alapértelmezett böngészőként.</translation>
+<translation id="1821656077008069366">Keresés a Cruxmal bárhonnan</translation>
+<translation id="897895272597281424">Az eszköztáron található „Crux Kereső az oldalsó panelen” gomb új ikont kapott. Kattintson rá, ha kérdéseket szeretne feltenni böngészés közben az oldalsó panelen lévő Crux Keresővel.</translation>
+<translation id="5899307464911882034">Továbbá azt is szabályozza, hogy melyik oldal jelenik meg a Crux indításakor vagy a cím- és keresősávban indított kereséskor.</translation>
+<translation id="6008702122436445557">Ha szeretné elküldeni ezt a lapot egy másik eszközre, jelentkezzen be a Cruxba az adott eszközön</translation>
+<translation id="1666919796413715495">Ez az Ön Cruxja</translation>
+<translation id="8712637175834984815">Értem</translation>
+<translation id="7619356255850387443">Bejelentkezik a Cruxba?</translation>
+<translation id="8747073452963259673">keresési terület bal alsó sarka: bal <ph name="LEFT"/>%, lent <ph name="BOTTOM"/>%</translation>
+<translation id="878572486461146056">Telepítési hiba: A hálózati rendszergazda olyan csoportházirendet alkalmazott, amely megakadályozza a telepítést: <ph name="INSTALL_ERROR"/>.</translation>
+<translation id="8813277370772331957">Emlékeztessen később</translation>
+<translation id="8265938275543694079">Megoszthatja ezt a dokumentumot a Geminivel a Cruxban, hogy gyors áttekintést kapjon, és utánkövető kérdéseket tehessen fel</translation>
+<translation id="7849002835873380237">Bejelentkezik a Cruxba?</translation>
+<translation id="614883074655085163">A Crux beállítása alapértelmezett böngészőként és rögzítése a tálcán</translation>
+<translation id="8826492472752484139">Kattintson a „Jelszókezelő” elemre</translation>
+<translation id="6933858244219479645">ChromeOS rendszer</translation>
+<translation id="6483826255996406254">A Crux ezt a nyelvet használja a menük, beállítások, figyelmeztetések és egyéb szövegek megjelenítésére</translation>
+<translation id="8862326446509486874">Nincsenek meg a megfelelő jogai a rendszerszintű telepítéshez. Indítsa újra a telepítőt rendszergazdaként.</translation>
+<translation id="5206144487674289206">Crux-profil hozzáadása</translation>
+<translation id="4880713767341538607">A Chrome OS egy bejelentkezési hiba miatt nem tudta menteni a Crux-adatokat az Ön Crux-fiókjába.</translation>
+<translation id="4759482952678809019">Szervezete megköveteli a Cruxba történő bejelentkezést</translation>
+<translation id="4629069867170579958">Új ikon, ugyanaz a gyorsparancs: Kattintson rá, ha kérdéseket szeretne feltenni böngészés közben az oldalsó panelen lévő Crux Keresővel.</translation>
+<translation id="609586544665936650">A Crux futtatásához a Windows 10 1809-es vagy újabb verziója szükséges.</translation>
+<translation id="2284352519701711013">A Crux megkísérli megjeleníteni a jelszavakat. Ennek engedélyezéséhez írja be Windows-jelszavát.</translation>
+<translation id="8997386590985330043">Már nem a Crux az alapértelmezett böngésző. Beállítja a Cruxot alapértelmezett böngészőként?</translation>
+<translation id="1552045472789847842">Nem sikerült a Crux frissítése</translation>
+<translation id="8944232836376404813">Ez a művelet:
+          <ph name="LINE_BREAKS"/>
+            • visszaállítja a kezdőoldalt, az új lap oldalt, a keresőmotort és a rögzített lapokat;
+            <ph name="LINE_BREAK"/>
+            • letiltja a bővítményeket;
+            <ph name="LINE_BREAK"/>
+            • törli a cookie-kat és az egyéb ideiglenes webhelyadatokat.
+            <ph name="LINE_BREAKS"/>
+            Nem lesz hatással a könyvjelzőkre, az előzményekre és a mentett jelszavakra.</translation>
+<translation id="2801464230465557773">A webhelyeken használható Crux-billentyűparancsok megjelenítése</translation>
+<translation id="2122488017109626826">A Crux Enterprise logója</translation>
+<translation id="1534505076131321168">A Crux alkalmazással a Crux által nyújtott biztonságot is magával viheti <ph name="DEVICE_TYPE"/> eszközén</translation>
+<translation id="2727505787992113202">Nem indítható el a Crux, mert hiba történt a profilja megnyitása során. Próbálkozzon a Crux újraindításával.</translation>
+<translation id="7772645910500534018">a Cruxmal való kereséshez, vagy a <ph name="BEGIN_LINK"/>Beállításokban<ph name="END_LINK"/> való személyre szabáshoz</translation>
+<translation id="3424657754843264466">Crux-profilok kezelése</translation>
+<translation id="5121965267138854306">A billentyűzet segítségével válthat a Gemini a Cruxban és a megnyitott lap között.</translation>
+<translation id="9018218886431812662">A telepítés befejeződött</translation>
+<translation id="6790630505689188859">Bejelentkezés a Cruxba</translation>
+<translation id="7428750281620987416">A Keresés a Cruxmal szolgáltatás megjelenítése a Mac menüsorán, valamint a billentyűparancs bekapcsolása</translation>
+<translation id="7207058799394664785">A Crux letiltotta ezt a letöltést, mert az archívumfájl olyan egyéb fájlokat is tartalmaz, amelyek rosszindulatú programokat is rejthetnek</translation>
+<translation id="9071464065326672210">Jelszavai, könyvjelzői és előzményei tökéletesen szinkronizálódnak az eszközök között. Ha a Cruxot állítja be alapértelmezett böngészőként, könnyen hozzáférhet a már ismert és szeretett funkciókhoz. A Crux a gyors hozzáférés érdekében ki lesz tűzve a tálcára.</translation>
+<translation id="3405652821614207375">A Crux legjobb AI-eszközeinek használata a telefonjára telepített Crux alkalmazással</translation>
+<translation id="4271080838277755368">Ha hozzá szeretne férni a(z) <ph name="DEVICE"/> eszközön tárolt jelszavaihoz és egyebekhez, jelentkezzen be a Cruxba</translation>
+<translation id="6444243809109728141">Bejelentkezés a Cruxba, amikor más Crux-szolgáltatásokba is bejelentkezik</translation>
+<translation id="4548206306913630058">Sikerült! Mostantól egyszerűen tehet fel kérdéseket böngészés közben a Crux Kereső AI-módjával.</translation>
+<translation id="8262226452007282554">Új ikon, ugyanaz a gyorsparancs: Kattintson rá, ha kérdéseket szeretne feltenni böngészés közben a Crux Keresővel a Crux-ban.</translation>
+<translation id="5380635954763042156">A Crux automatikusan bezárult</translation>
+<translation id="212765011900947971">A Crux elavult</translation>
+<translation id="3487988176066975443">{0,plural, =1{A Crux 1 órán belül újraindul}other{A Crux # órán belül újraindul}}</translation>
+<translation id="9106236359747881194">Jelöljön ki szöveget a kereséshez</translation>
+<translation id="4366658431343514749">Ha a jövőben Crux-frissítéseket szeretne kapni, akkor a Windows 10 vagy újabb rendszerre lesz szüksége. Ezen a számítógépen a Windows 8.1 operációs rendszer fut.</translation>
+<translation id="6241959296949025810">Link megnyi&amp;tása új Crux-lapon</translation>
+<translation id="911206726377975832">Törli a böngészési adatait is?</translation>
+<translation id="9118146721060781133">Az eszköztár „Kontextuális feladatok” gombja új ikont kapott. Kattintson rá, hogy kérdéseket tehessen fel böngészés közben a Kontextuális feladatok funkcióval.</translation>
+<translation id="9134482777260927479">Segítség a házi feladatban</translation>
+<translation id="9148058034647219655">Kilépés</translation>
+<translation id="773556065202272780">Ott folytathatja, ahol abbahagyta: a Crux minden újraindításkor vissza tudja állítani a lapokat. A bekapcsoláshoz lépjen ide:</translation>
+<translation id="6201395775999039176">Rendszergazdája úgy állította be a Cruxot, hogy másik böngészőt nyisson meg a(z) <ph name="TARGET_URL_HOSTNAME"/> eléréséhez.</translation>
+<translation id="7902365066753170041">Indítsa újra a Crux frissítéshez</translation>
+<translation id="912985140215554233">Crux (mDNS-In)</translation>
+<translation id="6650324781509462315">Tegye sajátjává a Cruxot</translation>
+<translation id="8122328278525766081">Előfordulhat, hogy a Crux nem működik majd megfelelően, mert a továbbiakban már nem támogatja a következő rendszereket: Windows XP és Windows Vista</translation>
+<translation id="1681505509647072868">A Cruxmal útközben is használhatja a Crux legjobb biztonsági funkcióit.</translation>
+<translation id="945522503751344254">Visszajelzés küldése</translation>
+<translation id="7954487073092891053">Ki használja a Cruxot?</translation>
+<translation id="6402999366637906358">Állítsa be a Crux legerősebb védelmét</translation>
+<translation id="983803489796659991">A telepítés nem sikerült, mert a frissítési szerver nem rendelkezik hash-adatokkal az alkalmazáshoz.</translation>
+<translation id="7530396117968735009">Crux használata fiók nélkül</translation>
+<translation id="8992261409816268381">A Crux szerzői</translation>
+<translation id="989970834842471429">Válasszon ki bármilyen szöveget vagy képet a Képkeresővel való kereséshez</translation>
+<translation id="3848797572637585360">A helyadatok használatához adjon hozzáférést a Cruxnak a <ph name="BEGIN_LINK"/>rendszerbeállításokban<ph name="END_LINK"/></translation>
+<translation id="137466361146087520">Google Chrome Béta</translation>
+<translation id="7535429826459677826">Google Chrome Dev</translation>
+<translation id="432091383087229903">A telepítés egy meg nem határozott hiba miatt nem sikerült. Kérjük, töltse le újra a Cruxot.</translation>
+<translation id="3103771219143588675">Az ismeretlen forrásból származó bővítmények, alkalmazások és témák kárt tehetnek eszközében. A Crux azt javasolja, hogy csak innen telepítse őket: <ph name="IDS_EXTENSION_WEB_STORE_TITLE"/></translation>
+<translation id="5840822070878669614">Webáruház megnyitása</translation>
+<translation id="7926397777641667295">A bővítmény sérti a Crux Internetes áruház irányelvét, és lehet, hogy nem biztonságos. Távolítsa el a Crux-ből, hogy ne láthassa vagy módosíthassa adatait (pl. a személyes adatait) a meglátogatott oldalakon.</translation>
+<translation id="4152202166413768276">Figyelmeztetés: a Crux nem tudja megakadályozni, hogy a bővítmények rögzítsék a böngészési előzményeket. A bővítmény privát módban való használatának letiltásához töröld a lehetőség bejelölését.</translation>
+<translation id="1597644283424213237">A Crux biztonságosabbá tétele érdekében kikapcsoltunk néhány bővítményt, amelyek nem a(z) <ph name="IDS_EXTENSION_WEB_STORE_TITLE"/> szolgáltatásból származnak, és előfordulhat, hogy az Ön tudta nélkül lettek telepítve.</translation>
+<translation id="3025204128973337784">A Crux biztonságosabbá tétele érdekében kikapcsoltuk a következő bővítményt, amely nem a(z) <ph name="IDS_EXTENSION_WEB_STORE_TITLE"/> szolgáltatásból származik, és előfordulhat, hogy az Ön tudta nélkül lett telepítve.</translation>
+<translation id="4624945300945265642">Link megnyitása Crux-inko&amp;gnitóablakban</translation>
+<translation id="1069969567644851798">A link megnyitása a Crux &amp;alkalmazásban, zárt ablakban</translation>
+<translation id="3972067714525711875">Link megnyitása Crux-inko&amp;gnitóablakban</translation>
+<translation id="8274659559228306809">{COUNT,plural, =0{Új Crux-frissítés jelent meg, amely az újraindítás után azonnal érvénybe lép.}=1{Új Crux-frissítés jelent meg, amely az újraindítás után azonnal érvénybe lép. Az inkognitóablak nem fog újra megnyílni.}other{Új Crux-frissítés jelent meg, amely az újraindítás után azonnal érvénybe lép. A(z) # inkognitóablak nem fog újra megnyílni.}}</translation>
+<translation id="6907664471612581860">{COUNT, plural,
+          =1 {Elérhető a Crux új frissítése, amely az újraindításkor települ. Egy privát vagy elkülönített ablak van megnyitva. Az újraindítás után nem nyílik meg újra.}
+          other {Elérhető a Crux új frissítése, amely az újraindításkor települ. # privát és elkülönített ablak van megnyitva a profilokban. Az újraindítás után nem nyílnak meg újra.}}</translation>
+<translation id="8837822362959773279">Ez lehetővé teszi, hogy tartalmat ossz meg a Crux-ből a helyi eszközökre, például TV-re vagy hangszóróra.</translation>
+<translation id="9049838465812553812">{COUNT,plural, =0{Rendszergazdája arra kéri, hogy indítsa újra a Cruxot a frissítés alkalmazásához.}=1{Rendszergazdája arra kéri, hogy indítsa újra a Cruxot a frissítés alkalmazásához. Az inkognitóablak nem fog újra megnyílni.}other{Rendszergazdája arra kéri, hogy indítsa újra a Cruxot a frissítés alkalmazásához. A(z) # inkognitóablak nem fog újra megnyílni.}}</translation>
+<translation id="8180011569964671600">{COUNT, plural,
+              =1 {A rendszergazda azt kéri, hogy indítsa újra a Crux-et a frissítés alkalmazásához. Egy privát vagy elkülönített ablak van megnyitva. Az újraindítás után nem nyílik meg újra.}
+              other {A rendszergazda azt kéri, hogy indítsa újra a Crux-et a frissítés alkalmazásához. # privát és elkülönített ablak van megnyitva a profilokban. Az újraindítás után nem nyílnak meg újra.}}</translation>
+<translation id="8679034930321206107">{COUNT,plural, =0{A rendszergazda előírta, hogy újra kell indítania a Cruxot a frissítés alkalmazásához.}=1{A rendszergazda előírta, hogy újra kell indítania a Cruxot a frissítés alkalmazásához. Az inkognitóablak nem fog újra megnyílni.}other{A rendszergazda előírta, hogy újra kell indítania a Cruxot a frissítés alkalmazásához. A(z) # inkognitóablak nem fog újra megnyílni.}}</translation>
+<translation id="6251547029273596789">{COUNT, plural,
+              =1 {A rendszergazda megköveteli, hogy újraindítsa a Crux-et a frissítés alkalmazásához. Egy privát vagy elkülönített ablak van megnyitva. Az újraindítás után nem nyílik meg újra.}
+              other {A rendszergazda megköveteli, hogy újraindítsa a Crux-et a frissítés alkalmazásához. # privát és elkülönített ablak van megnyitva a profilokban. Az újraindítás után nem nyílnak meg újra.}}</translation>
+<translation id="506548151655231405">{COUNT, plural,
+              =0 {A fejlett védelem megköveteli, hogy a frissítés alkalmazásához újraindítsa a Crux-ot}
+              =1 {A fejlett védelem megköveteli, hogy a frissítés alkalmazásához újraindítsa a Crux-ot. A Privát ablak nem nyílik meg újra.}
+              other {A fejlett védelem megköveteli, hogy a Crux-ot újraindítsa a frissítés alkalmazásához. A # Privát ablakok nem nyílnak meg újra.}}</translation>
+<translation id="2881973634288979810">{COUNT, plural,
+              =1 {A Fokozott védelem megköveteli, hogy újraindítsa a Crux-et a frissítés alkalmazásához. Egy privát vagy elkülönített ablak van megnyitva. Az újraindítás után nem nyílik meg újra.}
+              other {A Fokozott védelem megköveteli, hogy újraindítsa a Crux-et a frissítés alkalmazásához. # privát és elkülönített ablak van megnyitva a profilokban. Az újraindítás után nem nyílnak meg újra.}}</translation>
+<translation id="5749154344207139683">Segítsen jobbá tenni a privát módot egy 1 perces kérdőív kitöltésével.</translation>
+<translation id="5370563329723733306">Amikor szöveget ír a címsávba vagy keresőmezőbe, a Crux elküldi a beírt szöveget az alapértelmezett keresőmotornak a javaslatok fejlesztése érdekében. Ez Privát módban ki van kapcsolva.</translation>
+<translation id="9119453856746216377">Crux privát mód</translation>
+<translation id="3719241243997646763">Amikor Privát módban böngészik, a Crux figyelmeztetni fogja Önt, mielőtt betöltene egy nem biztonságos kapcsolatot használó oldalt</translation>
+</translationbundle>

@@ -38,7 +38,7 @@ void HistoryService::InitHistoryRetentionPref(PrefService* prefs) {
   DCHECK(prefs);
 
   history_retention_days_.Init(
-      prefs::kBraveHistoryRetentionDays, prefs,
+      prefs::kCruxHistoryRetentionDays, prefs,
       base::BindRepeating(&HistoryService::OnHistoryRetentionDaysChanged,
                           base::Unretained(this)));
   OnHistoryRetentionDaysChanged();

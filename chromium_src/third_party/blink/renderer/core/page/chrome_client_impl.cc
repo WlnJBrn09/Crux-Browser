@@ -5,7 +5,7 @@
 
 #include <array>
 
-#include "brave/third_party/blink/renderer/core/farbling/brave_session_cache.h"
+#include "crux/third_party/blink/renderer/core/farbling/crux_session_cache.h"
 #include "third_party/blink/renderer/core/execution_context/execution_context.h"
 #include "third_party/blink/renderer/core/frame/local_dom_window.h"
 #include "third_party/blink/renderer/core/frame/local_frame.h"
@@ -32,14 +32,14 @@ constexpr auto allowed_desktop_screen_sizes = std::to_array<const gfx::Size>({
 
 }  // namespace
 
-const display::ScreenInfos& ChromeClientImpl::BraveGetScreenInfos(
+const display::ScreenInfos& ChromeClientImpl::CruxGetScreenInfos(
     LocalFrame& frame) const {
   LocalDOMWindow* dom_window = frame.DomWindow();
   if (!dom_window) {
     return GetScreenInfos(frame);
   }
   ExecutionContext* context = dom_window->GetExecutionContext();
-  if (!brave::BlockScreenFingerprinting(context)) {
+  if (!crux::BlockScreenFingerprinting(context)) {
     return GetScreenInfos(frame);
   }
   display::ScreenInfo screen_info = GetScreenInfo(frame);

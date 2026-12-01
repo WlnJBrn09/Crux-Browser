@@ -1,8 +1,8 @@
 include_rules = [
-  "+brave/net",
+  "+crux/net",
   "+components/component_updater",
   "+components/crx_file",
-  "+components/grit/brave_components_strings.h",
+  "+components/grit/crux_components_strings.h",
   "+components/keyed_service",
   "+components/prefs",
   "+components/tabs/public",

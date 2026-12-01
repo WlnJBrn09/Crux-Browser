@@ -1,0 +1,38 @@
+# Copyright (c) 2024 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//mojo/public/tools/bindings/mojom.gni")
+
+source_set("zcash_decoder") {
+  visibility = [ "//crux/components/services/crux_wallet/*" ]
+
+  sources = [
+    "zcash_decoder.cc",
+    "zcash_decoder.h",
+  ]
+
+  deps = [
+    "//base",
+    "//crux/components/crux_wallet/common",
+    "//crux/components/services/crux_wallet/public/cpp/utils",
+    "//crux/components/services/crux_wallet/public/mojom",
+    "//crux/components/services/crux_wallet/public/proto:zcash_proto",
+  ]
+}
+
+source_set("zcash_decoder_unit_tests") {
+  testonly = true
+  sources = [ "zcash_decoder_unittest.cc" ]
+
+  deps = [
+    "//base/test:test_support",
+    "//crux/components/crux_wallet/common",
+    "//crux/components/crux_wallet/common:test_support",
+    "//crux/components/services/crux_wallet/public/cpp/utils",
+    "//crux/components/services/crux_wallet/public/proto:zcash_proto",
+    "//crux/components/services/crux_wallet/zcash:zcash_decoder",
+    "//testing/gtest",
+  ]
+}

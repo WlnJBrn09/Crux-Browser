@@ -7,7 +7,7 @@
 
 #include <extensions/common/extension_features.cc>
 
-// Adds Brave's MV2 extension features here so that we don't have to patch
+// Adds Crux's MV2 extension features here so that we don't have to patch
 // upstream GN files with dependencies.
 namespace extensions_mv2::features {
 
@@ -20,7 +20,7 @@ BASE_FEATURE_PARAM(bool,
                    &kExtensionsManifestV2,
                    true);
 
-BASE_FEATURE_PARAM(bool, kAutoInstallBraveHosted, &kExtensionsManifestV2, true);
+BASE_FEATURE_PARAM(bool, kAutoInstallCruxHosted, &kExtensionsManifestV2, true);
 
 bool IsSettingsBackupEnabled() {
   return base::FeatureList::IsEnabled(features::kExtensionsManifestV2) &&
@@ -32,7 +32,7 @@ bool IsSettingsImportEnabled() {
 }
 
 bool IsExtensionReplacementEnabled() {
-  return IsSettingsImportEnabled() && features::kAutoInstallBraveHosted.Get();
+  return IsSettingsImportEnabled() && features::kAutoInstallCruxHosted.Get();
 }
 
 }  // namespace extensions_mv2::features
@@ -40,7 +40,7 @@ bool IsExtensionReplacementEnabled() {
 namespace extensions_features {
 
 // Serialize extension updates to avoid concurrent update checks.
-BASE_FEATURE(kBraveSequentialExtensionsUpdate,
+BASE_FEATURE(kCruxSequentialExtensionsUpdate,
              base::FEATURE_ENABLED_BY_DEFAULT);
 
 }  // namespace extensions_features

@@ -5,40 +5,40 @@
 
 // Brand-specific types and constants for Google Chrome.
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_INSTALL_STATIC_CHROMIUM_INSTALL_MODES_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_INSTALL_STATIC_CHROMIUM_INSTALL_MODES_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_INSTALL_STATIC_CHROMIUM_INSTALL_MODES_H_
+#define CRUX_CHROMIUM_SRC_CHROME_INSTALL_STATIC_CHROMIUM_INSTALL_MODES_H_
 
 #include <stdlib.h>
 
 #include <array>
 
-#include "brave/components/brave_origin/buildflags/buildflags.h"
+#include "crux/components/crux_origin/buildflags/buildflags.h"
 #include "chrome/app/chrome_dll_resource.h"
 #include "chrome/common/chrome_icon_resources_win.h"
 #include "chrome/install_static/install_constants.h"
 
 namespace install_static {
 
-// Brand-specific constants and install modes for Brave.
+// Brand-specific constants and install modes for Crux.
 
 // The brand-specific company name to be included as a component of the install
 // and user data directory paths. May be empty if no such dir is to be used.
-inline constexpr wchar_t kCompanyPathName[] = L"BraveSoftware";
+inline constexpr wchar_t kCompanyPathName[] = L"CruxSoftware";
 
 // The brand-specific product name to be included as a component of the install
 // and user data directory paths.
 #if defined(OFFICIAL_BUILD)
-#if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
-// Brave Origin uses "Brave-Origin" instead of "Brave-Browser" to allow
-// side-by-side installation with Brave Browser.
-inline constexpr wchar_t kProductPathName[] = L"Brave-Origin";
+#if BUILDFLAG(IS_CRUX_ORIGIN_BRANDED)
+// Crux Origin uses "Crux-Origin" instead of "Crux-Browser" to allow
+// side-by-side installation with Crux Browser.
+inline constexpr wchar_t kProductPathName[] = L"Crux-Origin";
 #else
-inline constexpr wchar_t kProductPathName[] = L"Brave-Browser";
-#endif  // BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
+inline constexpr wchar_t kProductPathName[] = L"Crux-Browser";
+#endif  // BUILDFLAG(IS_CRUX_ORIGIN_BRANDED)
 #else
 // If you change this, then you also need to change occurrences of this string
 // in mini_installer_constants.cc.
-inline constexpr wchar_t kProductPathName[] = L"Brave-Browser-Development";
+inline constexpr wchar_t kProductPathName[] = L"Crux-Browser-Development";
 #endif
 
 // The brand-specific safe browsing client name.
@@ -66,11 +66,11 @@ enum InstallConstantIndex {
 
 // Regarding the install switch, use the same values that are in
 // chrome/installer/mini_installer/configuration.cc
-#if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
-// Brave Origin uses separate identifiers from Brave Browser to allow
+#if BUILDFLAG(IS_CRUX_ORIGIN_BRANDED)
+// Crux Origin uses separate identifiers from Crux Browser to allow
 // side-by-side installation and independent update infrastructure.
 inline constexpr auto kInstallModes = std::to_array<InstallConstants>({
-    // The primary install mode for stable Brave Origin.
+    // The primary install mode for stable Crux Origin.
     {
         .size = sizeof(InstallConstants),
         .index = STABLE_INDEX,  // The first mode is for stable/beta/dev.
@@ -80,15 +80,15 @@ inline constexpr auto kInstallModes = std::to_array<InstallConstants>({
             L"",  // Empty install suffix - "Origin" is in kProductPathName.
         .logo_suffix = L"",  // No logo suffix for the primary install mode.
         .app_guid = L"{F1EF32DE-F987-4289-81D2-6C4780027F9B}",
-        .base_app_name = L"Brave Origin",         // A distinct base_app_name.
-        .base_app_id = L"BraveOrigin",            // A distinct base_app_id.
-        .browser_prog_id_prefix = L"BraveOHTML",  // Browser ProgID prefix.
+        .base_app_name = L"Crux Origin",         // A distinct base_app_name.
+        .base_app_id = L"CruxOrigin",            // A distinct base_app_id.
+        .browser_prog_id_prefix = L"CruxOHTML",  // Browser ProgID prefix.
         .browser_prog_id_description =
-            L"Brave Origin HTML Document",  // Browser ProgID description.
-        .direct_launch_url_scheme = "brave-origin",
-        .pdf_prog_id_prefix = L"BraveOPDF",  // PDF ProgID prefix.
+            L"Crux Origin HTML Document",  // Browser ProgID description.
+        .direct_launch_url_scheme = "crux-origin",
+        .pdf_prog_id_prefix = L"CruxOPDF",  // PDF ProgID prefix.
         .pdf_prog_id_description =
-            L"Brave Origin PDF Document",  // PDF ProgID description.
+            L"Crux Origin PDF Document",  // PDF ProgID description.
         .active_setup_guid =
             L"{F1EF32DE-F987-4289-81D2-6C4780027F9B}",  // Active Setup GUID.
         .toast_activator_clsid = {0x8a7b6c5d,
@@ -117,7 +117,7 @@ inline constexpr auto kInstallModes = std::to_array<InstallConstants>({
             L"S-1-15-2-3251537155-1984446955-2931258699-841473695-1938553385-"
             L"934012153-",  // App container sid prefix for sandbox.
     },
-    // A secondary install mode for Brave Origin Beta
+    // A secondary install mode for Crux Origin Beta
     {
         .size = sizeof(InstallConstants),
         .index = BETA_INDEX,  // The mode for the side-by-side beta channel.
@@ -126,15 +126,15 @@ inline constexpr auto kInstallModes = std::to_array<InstallConstants>({
         .logo_suffix = L"Beta",           // Logo suffix.
         .app_guid =
             L"{56DA94FD-D872-416B-BFC4-1D7011DA7473}",  // A distinct app GUID.
-        .base_app_name = L"Brave Origin Beta",     // A distinct base_app_name.
-        .base_app_id = L"BraveOriginBeta",         // A distinct base_app_id.
-        .browser_prog_id_prefix = L"BraveOBHTML",  // Browser ProgID prefix.
+        .base_app_name = L"Crux Origin Beta",     // A distinct base_app_name.
+        .base_app_id = L"CruxOriginBeta",         // A distinct base_app_id.
+        .browser_prog_id_prefix = L"CruxOBHTML",  // Browser ProgID prefix.
         .browser_prog_id_description =
-            L"Brave Origin Beta HTML Document",  // Browser ProgID description.
-        .direct_launch_url_scheme = "brave-origin-beta",
-        .pdf_prog_id_prefix = L"BraveOBPDF",  // PDF ProgID prefix.
+            L"Crux Origin Beta HTML Document",  // Browser ProgID description.
+        .direct_launch_url_scheme = "crux-origin-beta",
+        .pdf_prog_id_prefix = L"CruxOBPDF",  // PDF ProgID prefix.
         .pdf_prog_id_description =
-            L"Brave Origin Beta PDF Document",  // PDF ProgID description.
+            L"Crux Origin Beta PDF Document",  // PDF ProgID description.
         .active_setup_guid =
             L"{56DA94FD-D872-416B-BFC4-1D7011DA7473}",  // Active Setup GUID.
         .toast_activator_clsid = {0x3c4d5e6f,
@@ -163,7 +163,7 @@ inline constexpr auto kInstallModes = std::to_array<InstallConstants>({
             L"S-1-15-2-3251537155-1984446955-2931258699-841473695-1938553385-"
             L"934012154-",  // App container sid prefix for sandbox.
     },
-    // A secondary install mode for Brave Origin Dev
+    // A secondary install mode for Crux Origin Dev
     {
         .size = sizeof(InstallConstants),
         .index = DEV_INDEX,  // The mode for the side-by-side dev channel.
@@ -172,15 +172,15 @@ inline constexpr auto kInstallModes = std::to_array<InstallConstants>({
         .logo_suffix = L"Dev",           // Logo suffix.
         .app_guid =
             L"{716D6A4A-D071-47A8-AC64-DBDE3EE3797B}",  // A distinct app GUID.
-        .base_app_name = L"Brave Origin Dev",      // A distinct base_app_name.
-        .base_app_id = L"BraveOriginDev",          // A distinct base_app_id.
-        .browser_prog_id_prefix = L"BraveODHTML",  // Browser ProgID prefix.
+        .base_app_name = L"Crux Origin Dev",      // A distinct base_app_name.
+        .base_app_id = L"CruxOriginDev",          // A distinct base_app_id.
+        .browser_prog_id_prefix = L"CruxODHTML",  // Browser ProgID prefix.
         .browser_prog_id_description =
-            L"Brave Origin Dev HTML Document",  // Browser ProgID description.
-        .direct_launch_url_scheme = "brave-origin-dev",
-        .pdf_prog_id_prefix = L"BraveODPDF",  // PDF ProgID prefix.
+            L"Crux Origin Dev HTML Document",  // Browser ProgID description.
+        .direct_launch_url_scheme = "crux-origin-dev",
+        .pdf_prog_id_prefix = L"CruxODPDF",  // PDF ProgID prefix.
         .pdf_prog_id_description =
-            L"Brave Origin Dev PDF Document",  // PDF ProgID description.
+            L"Crux Origin Dev PDF Document",  // PDF ProgID description.
         .active_setup_guid =
             L"{716D6A4A-D071-47A8-AC64-DBDE3EE3797B}",  // Active Setup GUID.
         .toast_activator_clsid = {0x6f7a8b9c,
@@ -209,7 +209,7 @@ inline constexpr auto kInstallModes = std::to_array<InstallConstants>({
             L"S-1-15-2-3251537155-1984446955-2931258699-841473695-1938553385-"
             L"934012155-",  // App container sid prefix for sandbox.
     },
-    // A secondary install mode for Brave Origin SxS (nightly).
+    // A secondary install mode for Crux Origin SxS (nightly).
     {
         .size = sizeof(InstallConstants),
         .index =
@@ -219,16 +219,16 @@ inline constexpr auto kInstallModes = std::to_array<InstallConstants>({
         .logo_suffix = L"Canary",        // Logo suffix.
         .app_guid =
             L"{50474E96-9CD2-4BC8-B0A7-0D4B6EF2E709}",  // A distinct app GUID.
-        .base_app_name = L"Brave Origin Nightly",  // A distinct base_app_name.
-        .base_app_id = L"BraveOriginNightly",      // A distinct base_app_id.
-        .browser_prog_id_prefix = L"BraveOSHTM",   // Browser ProgID prefix.
+        .base_app_name = L"Crux Origin Nightly",  // A distinct base_app_name.
+        .base_app_id = L"CruxOriginNightly",      // A distinct base_app_id.
+        .browser_prog_id_prefix = L"CruxOSHTM",   // Browser ProgID prefix.
         .browser_prog_id_description =
-            L"Brave Origin Nightly HTML Document",  // Browser ProgID
+            L"Crux Origin Nightly HTML Document",  // Browser ProgID
                                                     // description.
-        .direct_launch_url_scheme = "brave-origin-nightly",
-        .pdf_prog_id_prefix = L"BraveOSPDF",  // PDF ProgID prefix.
+        .direct_launch_url_scheme = "crux-origin-nightly",
+        .pdf_prog_id_prefix = L"CruxOSPDF",  // PDF ProgID prefix.
         .pdf_prog_id_description =
-            L"Brave Origin Nightly PDF Document",  // PDF ProgID description.
+            L"Crux Origin Nightly PDF Document",  // PDF ProgID description.
         .active_setup_guid =
             L"{50474E96-9CD2-4BC8-B0A7-0D4B6EF2E709}",  // Active Setup GUID.
         .toast_activator_clsid = {0x9c0d1e2f,
@@ -258,9 +258,9 @@ inline constexpr auto kInstallModes = std::to_array<InstallConstants>({
             L"934012156-",  // App container sid prefix for sandbox.
     },
 });
-#else   // !BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
+#else   // !BUILDFLAG(IS_CRUX_ORIGIN_BRANDED)
 inline constexpr auto kInstallModes = std::to_array<InstallConstants>({
-    // The primary install mode for stable Brave.
+    // The primary install mode for stable Crux.
     {
         .size = sizeof(InstallConstants),
         .index = STABLE_INDEX,  // The first mode is for stable/beta/dev.
@@ -270,15 +270,15 @@ inline constexpr auto kInstallModes = std::to_array<InstallConstants>({
             L"",  // Empty install_suffix for the primary install mode.
         .logo_suffix = L"",  // No logo suffix for the primary install mode.
         .app_guid = L"{AFE6A462-C574-4B8A-AF43-4CC60DF4563B}",
-        .base_app_name = L"Brave",               // A distinct base_app_name.
-        .base_app_id = L"Brave",                 // A distinct base_app_id.
-        .browser_prog_id_prefix = L"BraveHTML",  // Browser ProgID prefix.
+        .base_app_name = L"Crux",               // A distinct base_app_name.
+        .base_app_id = L"Crux",                 // A distinct base_app_id.
+        .browser_prog_id_prefix = L"CruxHTML",  // Browser ProgID prefix.
         .browser_prog_id_description =
-            L"Brave HTML Document",  // Browser ProgID description.
-        .direct_launch_url_scheme = "brave-browser",
-        .pdf_prog_id_prefix = L"BravePDF",  // PDF ProgID prefix.
+            L"Crux HTML Document",  // Browser ProgID description.
+        .direct_launch_url_scheme = "crux-browser",
+        .pdf_prog_id_prefix = L"CruxPDF",  // PDF ProgID prefix.
         .pdf_prog_id_description =
-            L"Brave PDF Document",  // PDF ProgID description.
+            L"Crux PDF Document",  // PDF ProgID description.
         .active_setup_guid =
             L"{AFE6A462-C574-4B8A-AF43-4CC60DF4563B}",  // Active Setup GUID.
         .toast_activator_clsid = {0x6c9646d,
@@ -307,7 +307,7 @@ inline constexpr auto kInstallModes = std::to_array<InstallConstants>({
             L"S-1-15-2-3251537155-1984446955-2931258699-841473695-1938553385-"
             L"934012149-",  // App container sid prefix for sandbox.
     },
-    // A secondary install mode for Brave Beta
+    // A secondary install mode for Crux Beta
     {
         .size = sizeof(InstallConstants),
         .index = BETA_INDEX,  // The mode for the side-by-side beta channel.
@@ -316,15 +316,15 @@ inline constexpr auto kInstallModes = std::to_array<InstallConstants>({
         .logo_suffix = L"Beta",           // Logo suffix.
         .app_guid =
             L"{103BD053-949B-43A8-9120-2E424887DE11}",  // A distinct app GUID.
-        .base_app_name = L"Brave Beta",           // A distinct base_app_name.
-        .base_app_id = L"BraveBeta",              // A distinct base_app_id.
-        .browser_prog_id_prefix = L"BraveBHTML",  // Browser ProgID prefix.
+        .base_app_name = L"Crux Beta",           // A distinct base_app_name.
+        .base_app_id = L"CruxBeta",              // A distinct base_app_id.
+        .browser_prog_id_prefix = L"CruxBHTML",  // Browser ProgID prefix.
         .browser_prog_id_description =
-            L"Brave Beta HTML Document",  // Browser ProgID description.
-        .direct_launch_url_scheme = "brave-browser-beta",
-        .pdf_prog_id_prefix = L"BraveBPDF",  // PDF ProgID prefix.
+            L"Crux Beta HTML Document",  // Browser ProgID description.
+        .direct_launch_url_scheme = "crux-browser-beta",
+        .pdf_prog_id_prefix = L"CruxBPDF",  // PDF ProgID prefix.
         .pdf_prog_id_description =
-            L"Brave Beta PDF Document",  // PDF ProgID description.
+            L"Crux Beta PDF Document",  // PDF ProgID description.
         .active_setup_guid =
             L"{103BD053-949B-43A8-9120-2E424887DE11}",  // Active Setup GUID.
         .toast_activator_clsid = {0x9560028d,
@@ -353,7 +353,7 @@ inline constexpr auto kInstallModes = std::to_array<InstallConstants>({
             L"S-1-15-2-3251537155-1984446955-2931258699-841473695-1938553385-"
             L"934012150-",  // App container sid prefix for sandbox.
     },
-    // A secondary install mode for Brave Dev
+    // A secondary install mode for Crux Dev
     {
         .size = sizeof(InstallConstants),
         .index = DEV_INDEX,  // The mode for the side-by-side dev channel.
@@ -362,15 +362,15 @@ inline constexpr auto kInstallModes = std::to_array<InstallConstants>({
         .logo_suffix = L"Dev",           // Logo suffix.
         .app_guid =
             L"{CB2150F2-595F-4633-891A-E39720CE0531}",  // A distinct app GUID.
-        .base_app_name = L"Brave Dev",            // A distinct base_app_name.
-        .base_app_id = L"BraveDev",               // A distinct base_app_id.
-        .browser_prog_id_prefix = L"BraveDHTML",  // Browser ProgID prefix.
+        .base_app_name = L"Crux Dev",            // A distinct base_app_name.
+        .base_app_id = L"CruxDev",               // A distinct base_app_id.
+        .browser_prog_id_prefix = L"CruxDHTML",  // Browser ProgID prefix.
         .browser_prog_id_description =
-            L"Brave Dev HTML Document",  // Browser ProgID description.
-        .direct_launch_url_scheme = "brave-browser-dev",
-        .pdf_prog_id_prefix = L"BraveDPDF",  // PDF ProgID prefix.
+            L"Crux Dev HTML Document",  // Browser ProgID description.
+        .direct_launch_url_scheme = "crux-browser-dev",
+        .pdf_prog_id_prefix = L"CruxDPDF",  // PDF ProgID prefix.
         .pdf_prog_id_description =
-            L"Brave Dev PDF Document",  // PDF ProgID description.
+            L"Crux Dev PDF Document",  // PDF ProgID description.
         .active_setup_guid =
             L"{CB2150F2-595F-4633-891A-E39720CE0531}",  // Active Setup GUID.
         .toast_activator_clsid = {0x20b22981,
@@ -399,7 +399,7 @@ inline constexpr auto kInstallModes = std::to_array<InstallConstants>({
             L"S-1-15-2-3251537155-1984446955-2931258699-841473695-1938553385-"
             L"934012151-",  // App container sid prefix for sandbox.
     },
-    // A secondary install mode for Brave SxS (canary).
+    // A secondary install mode for Crux SxS (canary).
     {
         .size = sizeof(InstallConstants),
         .index =
@@ -409,15 +409,15 @@ inline constexpr auto kInstallModes = std::to_array<InstallConstants>({
         .logo_suffix = L"Canary",        // Logo suffix.
         .app_guid =
             L"{C6CB981E-DB30-4876-8639-109F8933582C}",  // A distinct app GUID.
-        .base_app_name = L"Brave Nightly",        // A distinct base_app_name.
-        .base_app_id = L"BraveNightly",           // A distinct base_app_id.
-        .browser_prog_id_prefix = L"BraveSSHTM",  // Browser ProgID prefix.
+        .base_app_name = L"Crux Nightly",        // A distinct base_app_name.
+        .base_app_id = L"CruxNightly",           // A distinct base_app_id.
+        .browser_prog_id_prefix = L"CruxSSHTM",  // Browser ProgID prefix.
         .browser_prog_id_description =
-            L"Brave Nightly HTML Document",  // Browser ProgID description.
-        .direct_launch_url_scheme = "brave-browser-nightly",
-        .pdf_prog_id_prefix = L"BraveSSPDF",  // PDF ProgID prefix.
+            L"Crux Nightly HTML Document",  // Browser ProgID description.
+        .direct_launch_url_scheme = "crux-browser-nightly",
+        .pdf_prog_id_prefix = L"CruxSSPDF",  // PDF ProgID prefix.
         .pdf_prog_id_description =
-            L"Brave Nightly PDF Document",  // PDF ProgID description.
+            L"Crux Nightly PDF Document",  // PDF ProgID description.
         .active_setup_guid =
             L"{C6CB981E-DB30-4876-8639-109F8933582C}",  // Active Setup GUID.
         .toast_activator_clsid = {0xf2edbc59,
@@ -447,14 +447,14 @@ inline constexpr auto kInstallModes = std::to_array<InstallConstants>({
             L"934012152-",  // App container sid prefix for sandbox.
     },
 });
-#endif  // BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
+#endif  // BUILDFLAG(IS_CRUX_ORIGIN_BRANDED)
 #else
 
 // CHROMIUM_SRC_NOLINT
 #define CHROMIUM_INDEX DEVELOPER_INDEX
 
 inline constexpr auto kInstallModes = std::to_array<InstallConstants>({
-    // The primary (and only) install mode for Brave developer build.
+    // The primary (and only) install mode for Crux developer build.
     {
         .size = sizeof(InstallConstants),
         .index = DEVELOPER_INDEX,  // The one and only mode for developer mode.
@@ -464,16 +464,16 @@ inline constexpr auto kInstallModes = std::to_array<InstallConstants>({
             L"",  // Empty install_suffix for the primary install mode.
         .logo_suffix = L"",  // No logo suffix for the primary install mode.
         .app_guid =
-            L"",  // Empty app_guid since no integraion with Brave Update.
-        .base_app_name = L"Brave Development",     // A distinct base_app_name.
-        .base_app_id = L"BraveDevelopment",        // A distinct base_app_id.
-        .browser_prog_id_prefix = L"BraveDevHTM",  // Browser ProgID prefix.
+            L"",  // Empty app_guid since no integraion with Crux Update.
+        .base_app_name = L"Crux Development",     // A distinct base_app_name.
+        .base_app_id = L"CruxDevelopment",        // A distinct base_app_id.
+        .browser_prog_id_prefix = L"CruxDevHTM",  // Browser ProgID prefix.
         .browser_prog_id_description =
-            L"Brave Development HTML Document",  // Browser ProgID description.
-        .direct_launch_url_scheme = "brave-browser-development",
-        .pdf_prog_id_prefix = L"BraveDevPDF",  // PDF ProgID prefix.
+            L"Crux Development HTML Document",  // Browser ProgID description.
+        .direct_launch_url_scheme = "crux-browser-development",
+        .pdf_prog_id_prefix = L"CruxDevPDF",  // PDF ProgID prefix.
         .pdf_prog_id_description =
-            L"Brave Development PDF Document",  // PDF ProgID description.
+            L"Crux Development PDF Document",  // PDF ProgID description.
         .active_setup_guid =
             L"{D6527C63-5CDD-4EF3-9299-1504E17CBD18}",  // Active Setup GUID.
         .toast_activator_clsid = {0xeb41c6e8,
@@ -508,4 +508,4 @@ inline constexpr auto kInstallModes = std::to_array<InstallConstants>({
 
 }  // namespace install_static
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_INSTALL_STATIC_CHROMIUM_INSTALL_MODES_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_INSTALL_STATIC_CHROMIUM_INSTALL_MODES_H_

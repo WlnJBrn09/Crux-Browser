@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_WEBCOMPAT_REPORTER_WEBCOMPAT_REPORTER_SERVICE_DELEGATE_H_
-#define BRAVE_BROWSER_WEBCOMPAT_REPORTER_WEBCOMPAT_REPORTER_SERVICE_DELEGATE_H_
+#ifndef CRUX_BROWSER_WEBCOMPAT_REPORTER_WEBCOMPAT_REPORTER_SERVICE_DELEGATE_H_
+#define CRUX_BROWSER_WEBCOMPAT_REPORTER_WEBCOMPAT_REPORTER_SERVICE_DELEGATE_H_
 
 #include <string>
 #include <vector>
@@ -12,15 +12,15 @@
 #include "base/memory/raw_ptr.h"
 #include "base/memory/raw_ref.h"
 #include "base/memory/scoped_refptr.h"
-#include "brave/components/webcompat_reporter/browser/webcompat_reporter_service_delegate_base.h"
+#include "crux/components/webcompat_reporter/browser/webcompat_reporter_service_delegate_base.h"
 #include "components/content_settings/core/browser/cookie_settings.h"
 #include "components/content_settings/core/browser/host_content_settings_map.h"
 
 class PrefService;
 
-namespace brave_shields {
+namespace crux_shields {
 class AdBlockService;
-}  // namespace brave_shields
+}  // namespace crux_shields
 
 namespace webcompat_reporter {
 
@@ -31,7 +31,7 @@ class WebcompatReporterServiceDelegateImpl
       PrefService& local_state,
       const std::string& application_locale,
       component_updater::ComponentUpdateService* component_update_service,
-      brave_shields::AdBlockService* adblock_service,
+      crux_shields::AdBlockService* adblock_service,
       scoped_refptr<HostContentSettingsMap> host_content_settings_map,
       scoped_refptr<content_settings::CookieSettings> content_settings);
   WebcompatReporterServiceDelegateImpl(
@@ -52,11 +52,11 @@ class WebcompatReporterServiceDelegateImpl
  private:
   const raw_ref<PrefService> local_state_;
   const std::string application_locale_;
-  const raw_ptr<brave_shields::AdBlockService> adblock_service_;
+  const raw_ptr<crux_shields::AdBlockService> adblock_service_;
   scoped_refptr<HostContentSettingsMap> host_content_settings_map_;
   scoped_refptr<content_settings::CookieSettings> cookie_settings_;
 };
 
 }  // namespace webcompat_reporter
 
-#endif  // BRAVE_BROWSER_WEBCOMPAT_REPORTER_WEBCOMPAT_REPORTER_SERVICE_DELEGATE_H_
+#endif  // CRUX_BROWSER_WEBCOMPAT_REPORTER_WEBCOMPAT_REPORTER_SERVICE_DELEGATE_H_

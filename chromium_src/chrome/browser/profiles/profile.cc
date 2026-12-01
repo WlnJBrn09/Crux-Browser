@@ -4,14 +4,14 @@
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
 #include "base/strings/string_util.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/constants/brave_constants.h"
-#include "brave/components/tor/tor_constants.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/constants/crux_constants.h"
+#include "crux/components/tor/tor_constants.h"
 #include "chrome/browser/policy/profile_policy_connector.h"
 #include "components/search_engines/search_engine_choice/search_engine_choice_utils.h"
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
-#include "brave/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/features.h"
 #endif
 
 #include <chrome/browser/profiles/profile.cc>
@@ -32,11 +32,11 @@ bool Profile::IsTor() const {
 }
 
 bool Profile::IsAIChatAgent() const {
-#if BUILDFLAG(ENABLE_BRAVE_AI_CHAT_AGENT_PROFILE)
+#if BUILDFLAG(ENABLE_CRUX_AI_CHAT_AGENT_PROFILE)
   if (!ai_chat::features::IsAIChatAgentProfileEnabled()) {
     return false;
   }
-  return GetPath().BaseName().value() == brave::kAIChatAgentProfileDir;
+  return GetPath().BaseName().value() == crux::kAIChatAgentProfileDir;
 #else
   return false;
 #endif
@@ -58,12 +58,12 @@ const Profile::OTRProfileID Profile::OTRProfileID::AIChatCodeExecutionID() {
 }
 
 // This is to avoid a circular dep on chrome/browser in the Factory for
-// the brave_origin keyed service.
-namespace brave_origin {
+// the crux_origin keyed service.
+namespace crux_origin {
 policy::PolicyService* GetPolicyServiceFromProfile(Profile* profile) {
   if (auto* connector = profile->GetProfilePolicyConnector()) {
     return connector->policy_service();
   }
   return nullptr;
 }
-}  // namespace brave_origin
+}  // namespace crux_origin

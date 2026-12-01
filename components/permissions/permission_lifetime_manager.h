@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_PERMISSIONS_PERMISSION_LIFETIME_MANAGER_H_
-#define BRAVE_COMPONENTS_PERMISSIONS_PERMISSION_LIFETIME_MANAGER_H_
+#ifndef CRUX_COMPONENTS_PERMISSIONS_PERMISSION_LIFETIME_MANAGER_H_
+#define CRUX_COMPONENTS_PERMISSIONS_PERMISSION_LIFETIME_MANAGER_H_
 
 #include <memory>
 #include <string>
@@ -14,8 +14,8 @@
 #include "base/memory/weak_ptr.h"
 #include "base/scoped_observation.h"
 #include "base/timer/wall_clock_timer.h"
-#include "brave/components/permissions/permission_expirations.h"
-#include "brave/components/permissions/permission_origin_lifetime_monitor.h"
+#include "crux/components/permissions/permission_expirations.h"
+#include "crux/components/permissions/permission_origin_lifetime_monitor.h"
 #include "components/content_settings/core/browser/content_settings_observer.h"
 #include "components/content_settings/core/browser/host_content_settings_map.h"
 #include "components/content_settings/core/common/content_settings.h"
@@ -109,4 +109,4 @@ class PermissionLifetimeManager : public KeyedService,
 
 }  // namespace permissions
 
-#endif  // BRAVE_COMPONENTS_PERMISSIONS_PERMISSION_LIFETIME_MANAGER_H_
+#endif  // CRUX_COMPONENTS_PERMISSIONS_PERMISSION_LIFETIME_MANAGER_H_

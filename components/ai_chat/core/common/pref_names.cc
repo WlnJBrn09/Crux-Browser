@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
 
 #include <string_view>
 
 #include "base/time/time.h"
-#include "brave/components/ai_chat/core/common/constants.h"
-#include "brave/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/constants.h"
+#include "crux/components/ai_chat/core/common/features.h"
 #include "components/prefs/pref_registry_simple.h"
 
 namespace ai_chat::prefs {
@@ -17,36 +17,36 @@ namespace ai_chat::prefs {
 void RegisterProfilePrefs(PrefRegistrySimple* registry) {
   if (ai_chat::features::IsAIChatEnabled()) {
     registry->RegisterTimePref(kLastAcceptedDisclaimer, {});
-    registry->RegisterBooleanPref(kBraveChatStorageEnabled, true);
-    registry->RegisterBooleanPref(kBraveChatAutocompleteProviderEnabled, true);
+    registry->RegisterBooleanPref(kCruxChatStorageEnabled, true);
+    registry->RegisterBooleanPref(kCruxChatAutocompleteProviderEnabled, true);
     registry->RegisterBooleanPref(kUserDismissedPremiumPrompt, false);
     registry->RegisterBooleanPref(kUserDismissedStorageNotice, false);
 #if BUILDFLAG(IS_ANDROID)
-    registry->RegisterBooleanPref(kBraveChatSubscriptionActiveAndroid, false);
-    registry->RegisterStringPref(kBraveChatPurchaseTokenAndroid, "");
-    registry->RegisterStringPref(kBraveChatPackageNameAndroid, "");
-    registry->RegisterStringPref(kBraveChatProductIdAndroid, "");
-    registry->RegisterStringPref(kBraveChatOrderIdAndroid, "");
+    registry->RegisterBooleanPref(kCruxChatSubscriptionActiveAndroid, false);
+    registry->RegisterStringPref(kCruxChatPurchaseTokenAndroid, "");
+    registry->RegisterStringPref(kCruxChatPackageNameAndroid, "");
+    registry->RegisterStringPref(kCruxChatProductIdAndroid, "");
+    registry->RegisterStringPref(kCruxChatOrderIdAndroid, "");
     // 0 is not linked
-    registry->RegisterIntegerPref(kBraveChatSubscriptionLinkStatusAndroid, 0);
+    registry->RegisterIntegerPref(kCruxChatSubscriptionLinkStatusAndroid, 0);
 #endif
-    registry->RegisterBooleanPref(kBraveAIChatContextMenuEnabled, true);
-    registry->RegisterBooleanPref(kBraveAIChatShowToolbarButton, true);
-    registry->RegisterBooleanPref(kBraveAIChatToolbarButtonOpensFullPage,
+    registry->RegisterBooleanPref(kCruxAIChatContextMenuEnabled, true);
+    registry->RegisterBooleanPref(kCruxAIChatShowToolbarButton, true);
+    registry->RegisterBooleanPref(kCruxAIChatToolbarButtonOpensFullPage,
                                   false);
-    registry->RegisterBooleanPref(kBraveAIChatTabOrganizationEnabled, true);
-    registry->RegisterStringPref(kBraveAIChatTabOrganizationModelKey,
+    registry->RegisterBooleanPref(kCruxAIChatTabOrganizationEnabled, true);
+    registry->RegisterStringPref(kCruxAIChatTabOrganizationModelKey,
                                  kChatAutomaticModelKey);
     // Off by default: this uploads page content, so it needs its own opt-in.
-    registry->RegisterBooleanPref(kBraveAIChatTabOrganizationSendPageContent,
+    registry->RegisterBooleanPref(kCruxAIChatTabOrganizationSendPageContent,
                                   false);
-    registry->RegisterBooleanPref(kBraveAIChatUserCustomizationEnabled, true);
-    registry->RegisterBooleanPref(kBraveAIChatUserMemoryEnabled, true);
-    registry->RegisterDictionaryPref(kBraveAIChatUserCustomizations);
-    registry->RegisterListPref(kBraveAIChatUserMemories);
-    registry->RegisterDictionaryPref(kBraveAIChatSkills);
-    registry->RegisterBooleanPref(kBraveAIChatOllamaFetchEnabled, false);
-    registry->RegisterStringPref(kBraveAIChatConversationShares, "");
+    registry->RegisterBooleanPref(kCruxAIChatUserCustomizationEnabled, true);
+    registry->RegisterBooleanPref(kCruxAIChatUserMemoryEnabled, true);
+    registry->RegisterDictionaryPref(kCruxAIChatUserCustomizations);
+    registry->RegisterListPref(kCruxAIChatUserMemories);
+    registry->RegisterDictionaryPref(kCruxAIChatSkills);
+    registry->RegisterBooleanPref(kCruxAIChatOllamaFetchEnabled, false);
+    registry->RegisterStringPref(kCruxAIChatConversationShares, "");
     registry->RegisterDictionaryPref(kAIChatObliviousHttpKeyConfigs);
     registry->RegisterTimePref(kRemoteModelsCachedAt, {});
   }
@@ -55,14 +55,14 @@ void RegisterProfilePrefs(PrefRegistrySimple* registry) {
 
 void RegisterProfilePrefsForMigration(PrefRegistrySimple* registry) {
   if (ai_chat::features::IsAIChatEnabled()) {
-    registry->RegisterBooleanPref(kObseleteBraveChatAutoGenerateQuestions,
+    registry->RegisterBooleanPref(kObseleteCruxChatAutoGenerateQuestions,
                                   false);
   }
 }
 
 void RegisterLocalStatePrefs(PrefRegistrySimple* registry) {
   // Added 11/2023
-  registry->RegisterDictionaryPref(kBraveChatPremiumCredentialCache);
+  registry->RegisterDictionaryPref(kCruxChatPremiumCredentialCache);
   registry->RegisterBooleanPref(kNtpInputDayZeroEnabled, false);
   registry->RegisterStringPref(kNtpInputSourceSuffix, "");
 }

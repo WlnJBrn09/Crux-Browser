@@ -2,7 +2,7 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Presubmit checks for brave/browser.
+"""Presubmit checks for crux/browser.
 
 See docs/best-practices/architecture.md (ARCH-074) for where tab-scoped
 features belong.
@@ -12,28 +12,28 @@ import chromium_presubmit_overrides
 
 PRESUBMIT_VERSION = '2.0.0'
 
-_BRAVE_TAB_FEATURES_CC = 'brave_tab_features.cc'
-_BRAVE_TAB_HELPERS_CC = 'brave_tab_helpers.cc'
+_CRUX_TAB_FEATURES_CC = 'crux_tab_features.cc'
+_CRUX_TAB_HELPERS_CC = 'crux_tab_helpers.cc'
 
 # Matches a SupportsUserData-style creation call, capturing the class.
 _CREATE_FOR_CALL = r'([\w:]+)::(\w*CreateFor\w*|CreateIfNeeded)\('
 
-# Calls BraveTabFeatures may make although they contain "CreateFor".
+# Calls CruxTabFeatures may make although they contain "CreateFor".
 #
 # Each must be a helper that also has to attach to WebContents that are not
 # tabs. Justify additions in the change description.
 _ALLOWED_CREATE_FOR_CALLS = ()
 
-# Helpers brave::AttachTabHelpers() may attach to the WebContents.
+# Helpers crux::AttachTabHelpers() may attach to the WebContents.
 #
 # Each must also be attachable to WebContents that are not tabs, so it cannot
-# be owned by BraveTabFeatures. A helper that is only ever tab-scoped belongs
-# in BraveTabFeatures instead. Justify additions in the change description.
+# be owned by CruxTabFeatures. A helper that is only ever tab-scoped belongs
+# in CruxTabFeatures instead. Justify additions in the change description.
 _ALLOWED_WEB_CONTENTS_HELPERS = (
-    # Attached by brave::AttachPrivacySensitiveTabHelpers(), which AI chat also
+    # Attached by crux::AttachPrivacySensitiveTabHelpers(), which AI chat also
     # calls for the WebContents it creates for associated content.
     'content_settings::PageSpecificContentSettings',
-    'brave_shields::BraveShieldsWebContentsObserver',
+    'crux_shields::CruxShieldsWebContentsObserver',
     'ephemeral_storage::EphemeralStorageTabHelper',
 )
 
@@ -66,16 +66,16 @@ def CheckTests(input_api, output_api):
     )
 
 
-def CheckNoCreateForInBraveTabFeatures(input_api, output_api):
-    """Prevents SupportsUserData-style CreateFor* calls in BraveTabFeatures.
+def CheckNoCreateForInCruxTabFeatures(input_api, output_api):
+    """Prevents SupportsUserData-style CreateFor* calls in CruxTabFeatures.
 
-    Brave's counterpart of CheckNoCreateForInTabFeatures in
+    Crux's counterpart of CheckNoCreateForInTabFeatures in
     chrome/browser/ui/tabs/PRESUBMIT.py: tab-scoped features must be owned by
-    BraveTabFeatures as std::unique_ptr members.
+    CruxTabFeatures as std::unique_ptr members.
     """
     results = []
     for f in input_api.AffectedFiles(include_deletes=False):
-        if input_api.os_path.basename(f.LocalPath()) != _BRAVE_TAB_FEATURES_CC:
+        if input_api.os_path.basename(f.LocalPath()) != _CRUX_TAB_FEATURES_CC:
             continue
         for line_num, line in enumerate(f.NewContents(), start=1):
             if 'CreateFor' not in line:
@@ -86,7 +86,7 @@ def CheckNoCreateForInBraveTabFeatures(input_api, output_api):
                 output_api.PresubmitError(
                     f'{f.LocalPath()}:{line_num}: "CreateFor" indicates the '
                     'SupportsUserData anti-pattern. Tab-scoped features must '
-                    'be owned by BraveTabFeatures as a std::unique_ptr member '
+                    'be owned by CruxTabFeatures as a std::unique_ptr member '
                     'instead. If the call attaches nothing to the WebContents, '
                     'add it to _ALLOWED_CREATE_FOR_CALLS in '
                     'browser/PRESUBMIT.py with justification.'
@@ -95,8 +95,8 @@ def CheckNoCreateForInBraveTabFeatures(input_api, output_api):
     return results
 
 
-def CheckNoNewTabHelpersInBraveTabHelpers(input_api, output_api):
-    """Keeps brave::AttachTabHelpers() remove-only for tab-scoped helpers.
+def CheckNoNewTabHelpersInCruxTabHelpers(input_api, output_api):
+    """Keeps crux::AttachTabHelpers() remove-only for tab-scoped helpers.
 
     A helper may be added only if it also has to attach to WebContents that
     are not tabs. Helpers already in the file are not flagged, so lines can be
@@ -105,7 +105,7 @@ def CheckNoNewTabHelpersInBraveTabHelpers(input_api, output_api):
     create_for = input_api.re.compile(_CREATE_FOR_CALL)
     results = []
     for f in input_api.AffectedFiles(include_deletes=False):
-        if input_api.os_path.basename(f.LocalPath()) != _BRAVE_TAB_HELPERS_CC:
+        if input_api.os_path.basename(f.LocalPath()) != _CRUX_TAB_HELPERS_CC:
             continue
         existing = {
             m.group(1)
@@ -124,7 +124,7 @@ def CheckNoNewTabHelpersInBraveTabHelpers(input_api, output_api):
                     output_api.PresubmitError(
                         f'{f.LocalPath()}:{line_num}: {helper} is attached to '
                         'the WebContents. Tab-scoped features must be owned by '
-                        'BraveTabFeatures instead (see ARCH-074 in '
+                        'CruxTabFeatures instead (see ARCH-074 in '
                         'docs/best-practices/architecture.md). If the helper '
                         'must also attach to WebContents that are not tabs, '
                         'add it to _ALLOWED_WEB_CONTENTS_HELPERS in '

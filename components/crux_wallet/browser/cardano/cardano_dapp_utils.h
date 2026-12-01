@@ -1,0 +1,49 @@
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this file,
+ * You can obtain one at https://mozilla.org/MPL/2.0/. */
+
+#ifndef CRUX_COMPONENTS_CRUX_WALLET_BROWSER_CARDANO_CARDANO_DAPP_UTILS_H_
+#define CRUX_COMPONENTS_CRUX_WALLET_BROWSER_CARDANO_CARDANO_DAPP_UTILS_H_
+
+#include <optional>
+#include <string>
+#include <vector>
+
+#include "base/values.h"
+#include "crux/components/crux_wallet/browser/cardano/cardano_rpc_schema.h"
+#include "crux/components/crux_wallet/browser/cardano/cardano_tx_decoder.h"
+#include "crux/components/crux_wallet/common/crux_wallet.mojom.h"
+
+namespace crux_wallet {
+
+class CruxWalletProviderDelegate;
+class KeyringService;
+
+std::vector<std::string> GetCardanoAccountPermissionIdentifiers(
+    KeyringService* keyring_service);
+
+mojom::AccountIdPtr GetCardanoPreferredDappAccount(
+    CruxWalletProviderDelegate* delegate,
+    KeyringService* keyring_service);
+
+mojom::AccountIdPtr GetCardanoPreferredDappAccount(
+    KeyringService* keyring_service,
+    const std::optional<std::vector<std::string>>&
+        allowed_accounts_from_request);
+
+std::optional<cardano_rpc::UnspentOutput> FindUtxoByOutpoint(
+    const cardano_rpc::UnspentOutputs& utxos,
+    const CardanoTxDecoder::SerializableTxInput& input);
+
+// Builds a JSON-serializable representation of `tx_body` (inputs, outputs,
+// mint, withdrawals, collateral, etc.) resolving input/collateral values and
+// addresses against `utxos`. Used to populate the human-readable `details`
+// field shown in the Cardano transaction signing UI.
+base::DictValue FormatCardanoTxDetails(
+    const CardanoTxDecoder::SerializableTxBody& tx_body,
+    const cardano_rpc::UnspentOutputs& utxos);
+
+}  // namespace crux_wallet
+
+#endif  // CRUX_COMPONENTS_CRUX_WALLET_BROWSER_CARDANO_CARDANO_DAPP_UTILS_H_

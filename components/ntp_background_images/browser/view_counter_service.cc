@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ntp_background_images/browser/view_counter_service.h"
+#include "crux/components/ntp_background_images/browser/view_counter_service.h"
 
 #include <memory>
 #include <optional>
@@ -21,37 +21,37 @@
 #include "base/logging.h"
 #include "base/metrics/histogram_macros.h"
 #include "base/task/thread_pool.h"
-#include "brave/components/brave_ads/buildflags/buildflags.h"
-#include "brave/components/brave_ads/core/browser/service/ads_service.h"
-#include "brave/components/brave_ads/core/mojom/brave_ads.mojom.h"
-#include "brave/components/brave_rewards/core/pref_names.h"
-#include "brave/components/ntp_background_images/browser/brave_ntp_custom_background_service.h"
-#include "brave/components/ntp_background_images/browser/ntp_background_images_data.h"
-#include "brave/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/ntp_sponsored_content_data.h"
-#include "brave/components/ntp_background_images/browser/url_constants.h"
-#include "brave/components/ntp_background_images/common/pref_names.h"
-#include "brave/components/ntp_background_images/common/view_counter_pref_names.h"
-#include "brave/components/p3a_utils/bucket.h"
-#include "brave/components/time_period_storage/daily_storage.h"
-#include "brave/components/time_period_storage/weekly_storage.h"
+#include "crux/components/crux_ads/buildflags/buildflags.h"
+#include "crux/components/crux_ads/core/browser/service/ads_service.h"
+#include "crux/components/crux_ads/core/mojom/crux_ads.mojom.h"
+#include "crux/components/crux_rewards/core/pref_names.h"
+#include "crux/components/ntp_background_images/browser/crux_ntp_custom_background_service.h"
+#include "crux/components/ntp_background_images/browser/ntp_background_images_data.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/ntp_sponsored_content_data.h"
+#include "crux/components/ntp_background_images/browser/url_constants.h"
+#include "crux/components/ntp_background_images/common/pref_names.h"
+#include "crux/components/ntp_background_images/common/view_counter_pref_names.h"
+#include "crux/components/p3a_utils/bucket.h"
+#include "crux/components/time_period_storage/daily_storage.h"
+#include "crux/components/time_period_storage/weekly_storage.h"
 #include "components/content_settings/core/browser/host_content_settings_map.h"
 #include "components/content_settings/core/common/content_settings.h"
 #include "components/content_settings/core/common/content_settings_pattern.h"
 #include "components/prefs/pref_service.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
-#include "brave/components/brave_ads/core/public/prefs/pref_names.h"
-#include "brave/components/ntp_background_images/browser/ntp_p3a_util.h"
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+#if BUILDFLAG(ENABLE_CRUX_ADS)
+#include "crux/components/crux_ads/core/public/prefs/pref_names.h"
+#include "crux/components/ntp_background_images/browser/ntp_p3a_util.h"
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
 
 namespace ntp_background_images {
 
 namespace {
 
-constexpr char kNewTabsCreatedHistogramName[] = "Brave.NTP.NewTabsCreated.3";
+constexpr char kNewTabsCreatedHistogramName[] = "Crux.NTP.NewTabsCreated.3";
 constexpr int kNewTabsCreatedMetricBuckets[] = {0, 1, 2, 3, 4, 8, 15};
 constexpr char kSponsoredNewTabsHistogramName[] =
-    "Brave.NTP.SponsoredNewTabsCreated.2";
+    "Crux.NTP.SponsoredNewTabsCreated.2";
 constexpr int kSponsoredNewTabsBuckets[] = {0, 10, 20, 30, 40, 50};
 
 constexpr base::TimeDelta kP3AReportInterval = base::Hours(6);
@@ -61,8 +61,8 @@ constexpr base::TimeDelta kP3AReportInterval = base::Hours(6);
 ViewCounterService::ViewCounterService(
     HostContentSettingsMap* host_content_settings_map,
     NTPBackgroundImagesService* background_images_service,
-    BraveNTPCustomBackgroundService* custom_background_service,
-    brave_ads::AdsService* ads_service,
+    CruxNTPCustomBackgroundService* custom_background_service,
+    crux_ads::AdsService* ads_service,
     PrefService* prefs,
     PrefService* local_state,
     bool is_supported_locale)
@@ -102,15 +102,15 @@ ViewCounterService::ViewCounterService(
 
   pref_change_registrar_.Init(prefs_);
   pref_change_registrar_.Add(
-      brave_rewards::prefs::kEnabled,
+      crux_rewards::prefs::kEnabled,
       base::BindRepeating(&ViewCounterService::OnPreferenceChanged,
                           weak_ptr_factory_.GetWeakPtr()));
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
+#if BUILDFLAG(ENABLE_CRUX_ADS)
   pref_change_registrar_.Add(
-      brave_ads::prefs::kSponsoredEnabled,
+      crux_ads::prefs::kSponsoredEnabled,
       base::BindRepeating(&ViewCounterService::OnPreferenceChanged,
                           weak_ptr_factory_.GetWeakPtr()));
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
   pref_change_registrar_.Add(
       prefs::kNewTabPageShowBackgroundImage,
       base::BindRepeating(&ViewCounterService::OnPreferenceChanged,
@@ -167,23 +167,23 @@ void ViewCounterService::OnContentSettingChanged(
 void ViewCounterService::RecordViewedAdEvent(
     const std::string& placement_id,
     const std::string& creative_instance_id,
-    brave_ads::mojom::NewTabPageAdMetricType mojom_ad_metric_type) {
+    crux_ads::mojom::NewTabPageAdMetricType mojom_ad_metric_type) {
   new_tab_takeover_count_state_->AddDelta(1);
   UpdateP3AValues();
 
   MaybeTriggerNewTabPageAdEvent(
       placement_id, creative_instance_id, mojom_ad_metric_type,
-      brave_ads::mojom::NewTabPageAdEventType::kViewedImpression);
+      crux_ads::mojom::NewTabPageAdEventType::kViewedImpression);
 }
 
 void ViewCounterService::RecordClickedAdEvent(
     const std::string& placement_id,
     const std::string& creative_instance_id,
     const std::string& /*target_url*/,
-    brave_ads::mojom::NewTabPageAdMetricType mojom_ad_metric_type) {
+    crux_ads::mojom::NewTabPageAdMetricType mojom_ad_metric_type) {
   MaybeTriggerNewTabPageAdEvent(
       placement_id, creative_instance_id, mojom_ad_metric_type,
-      brave_ads::mojom::NewTabPageAdEventType::kClicked);
+      crux_ads::mojom::NewTabPageAdEventType::kClicked);
 }
 
 NTPSponsoredContentData* ViewCounterService::GetNewTabTakeover() const {
@@ -330,18 +330,18 @@ void ViewCounterService::ResetModel() {
 }
 
 void ViewCounterService::OnPreferenceChanged(const std::string& pref_name) {
-  if (pref_name == brave_rewards::prefs::kEnabled) {
+  if (pref_name == crux_rewards::prefs::kEnabled) {
     ResetNotificationState();
     return;
   }
 
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
-  if (pref_name == brave_ads::prefs::kSponsoredEnabled ||
+#if BUILDFLAG(ENABLE_CRUX_ADS)
+  if (pref_name == crux_ads::prefs::kSponsoredEnabled ||
       pref_name == prefs::kNewTabPageShowBackgroundImage) {
     RecordSponsoredImagesEnabledP3A(prefs_);
     UpdateSponsoredImagesComponentRegistration();
   }
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
 
   ResetModel();
 }
@@ -401,12 +401,12 @@ bool ViewCounterService::IsShowBackgroundImageOptedIn() const {
 }
 
 bool ViewCounterService::CanShowNewTabTakeoverWallpaper() const {
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
-  return prefs_->GetBoolean(brave_ads::prefs::kSponsoredEnabled) &&
+#if BUILDFLAG(ENABLE_CRUX_ADS)
+  return prefs_->GetBoolean(crux_ads::prefs::kSponsoredEnabled) &&
          is_supported_locale_;
 #else
   return false;
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
 }
 
 void ViewCounterService::UpdateSponsoredImagesComponentRegistration() {
@@ -481,7 +481,7 @@ void ViewCounterService::OnCheckNewTabTakeoverCreativeFileExists(
 
 void ViewCounterService::GetNewTabTakeoverWallpaperFromAdsServiceCallback(
     base::OnceCallback<void(std::optional<base::DictValue>)> callback,
-    brave_ads::mojom::NewTabPageAdInfoPtr ad) {
+    crux_ads::mojom::NewTabPageAdInfoPtr ad) {
   if (!ad) {
     return std::move(callback).Run(std::nullopt);
   }
@@ -503,16 +503,16 @@ void ViewCounterService::GetNewTabTakeoverWallpaperFromAdsServiceCallback(
 void ViewCounterService::MaybeTriggerNewTabPageAdEvent(
     const std::string& placement_id,
     const std::string& creative_instance_id,
-    brave_ads::mojom::NewTabPageAdMetricType mojom_ad_metric_type,
-    brave_ads::mojom::NewTabPageAdEventType mojom_ad_event_type) {
+    crux_ads::mojom::NewTabPageAdMetricType mojom_ad_metric_type,
+    crux_ads::mojom::NewTabPageAdEventType mojom_ad_event_type) {
   if (ads_service_) {
     ads_service_->TriggerNewTabPageAdEvent(
         placement_id, creative_instance_id, mojom_ad_metric_type,
         mojom_ad_event_type,
         base::BindOnce(
             [](const std::string& creative_instance_id,
-               brave_ads::mojom::NewTabPageAdMetricType mojom_ad_metric_type,
-               brave_ads::mojom::NewTabPageAdEventType mojom_ad_event_type,
+               crux_ads::mojom::NewTabPageAdMetricType mojom_ad_metric_type,
+               crux_ads::mojom::NewTabPageAdEventType mojom_ad_event_type,
                bool success) {
               if (!success) {
                 SCOPED_CRASH_KEY_STRING64("Issue50267", "creative_instance_id",

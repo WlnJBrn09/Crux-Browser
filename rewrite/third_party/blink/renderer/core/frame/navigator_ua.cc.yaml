@@ -5,9 +5,9 @@
 
 substitutions:
   - description: |
-      Hide the "Brave" brand in navigator.userAgentData for excepted sites.
+      Hide the "Crux" brand in navigator.userAgentData for excepted sites.
 
-      Sites on the brave-checks.txt list already have "Brave" replaced with
+      Sites on the crux-checks.txt list already have "Crux" replaced with
       "Google Chrome" in their Sec-CH-UA request headers, but that rewrite
       happens in the browser process. Without this, the same brand is still
       readable from JavaScript, which defeats the purpose of the header rewrite.
@@ -17,11 +17,11 @@ substitutions:
     regex:
       re_pattern: '(UserAgentMetadata metadata = )(GetUserAgentMetadata\(\));'
       replace: |-
-        \1brave::MaybeHideBraveBrand(
+        \1crux::MaybeHideCruxBrand(
               GetUAExecutionContext(), \2);
 
   - description: |-
       Include what the substitutions above use
     add_include:
       header:
-        - brave/third_party/blink/renderer/core/farbling/brave_session_cache.h
+        - crux/third_party/blink/renderer/core/farbling/crux_session_cache.h

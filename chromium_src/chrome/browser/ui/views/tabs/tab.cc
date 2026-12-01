@@ -5,9 +5,9 @@
 
 #include "chrome/browser/ui/views/tabs/tab.h"
 
-#include "brave/browser/ui/tabs/public/vertical_tab_controller.h"
-#include "brave/browser/ui/views/tabs/brave_tab_strip_layout_helper.h"
-#include "brave/components/constants/pref_names.h"
+#include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
+#include "crux/browser/ui/views/tabs/crux_tab_strip_layout_helper.h"
+#include "crux/components/constants/pref_names.h"
 #include "chrome/browser/ui/layout_constants.h"
 
 #include <chrome/browser/ui/views/tabs/tab.cc>
@@ -52,7 +52,7 @@ int Tab::GetTabHeight() const {
   auto* vertical_tab_controller =
       VerticalTabController::From(controller()->GetBrowserWindowInterface());
   if (vertical_tab_controller &&
-      vertical_tab_controller->ShouldShowBraveVerticalTabs()) {
+      vertical_tab_controller->ShouldShowCruxVerticalTabs()) {
     return tabs::kVerticalTabHeight;
   }
   return GetLayoutConstant(LayoutConstant::kTabHeight);

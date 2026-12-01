@@ -5,7 +5,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 """
 Ask LUCI Analysis whether an upstream test is a confirmed flake, per variant,
-on the Chromium branch Brave is built from.
+on the Chromium branch Crux is built from.
 
 This is the same question Chromium's CQ asks before exonerating a failure
 (TestVariants.QueryStability, see build/recipes/recipe_modules/test_utils): for

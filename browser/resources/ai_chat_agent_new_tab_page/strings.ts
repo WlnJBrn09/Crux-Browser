@@ -5,7 +5,7 @@
 
 import '$web-common/strings'
 
-import { AiChatAgentNtpStrings } from 'gen/components/grit/brave_components_webui_strings'
+import { AiChatAgentNtpStrings } from 'gen/components/grit/crux_components_webui_strings'
 
 declare global {
   // Expose the AiChatStrings enum on the global `S` enum.

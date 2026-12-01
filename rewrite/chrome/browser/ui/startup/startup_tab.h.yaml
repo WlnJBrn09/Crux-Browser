@@ -4,7 +4,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: 'Append Brave members at the end of struct StartupTab'
+  - description: 'Append Crux members at the end of struct StartupTab'
     regex:
       re_pattern: '(struct StartupTab \{.*?)(\n\};)'
       re_flags: [DOTALL]
@@ -24,12 +24,12 @@ substitutions:
       Include what the substitutions above use
     add_include:
       header:
-        - brave/components/containers/buildflags/buildflags.h
+        - crux/components/containers/buildflags/buildflags.h
 
   - description: |-
       Include what the substitutions above use in `ENABLE_CONTAINERS` builds
     add_after_includes:
       code: |-
         #if BUILDFLAG(ENABLE_CONTAINERS)
-        #include "brave/components/containers/core/browser/container_specifier.h"
+        #include "crux/components/containers/core/browser/container_specifier.h"
         #endif

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/text_recognition_dialog_view.h"
+#include "crux/browser/ui/views/text_recognition_dialog_view.h"
 
 #include <memory>
 #include <optional>
@@ -17,9 +17,9 @@
 #include "base/task/task_traits.h"
 #include "base/task/thread_pool.h"
 #include "base/time/time.h"
-#include "brave/browser/ui/views/text_recognition_dialog_tracker.h"
-#include "brave/components/text_recognition/browser/text_recognition.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/ui/views/text_recognition_dialog_tracker.h"
+#include "crux/components/text_recognition/browser/text_recognition.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "build/build_config.h"
 #include "components/constrained_window/constrained_window_views.h"
 #include "content/public/browser/browser_context.h"
@@ -72,7 +72,7 @@ class TargetLanguageComboboxModel : public ui::ComboboxModel {
 
 }  // namespace
 
-namespace brave {
+namespace crux {
 
 void ShowTextRecognitionDialog(content::WebContents* web_contents,
                                const SkBitmap& image) {
@@ -100,7 +100,7 @@ void ShowTextRecognitionDialog(content::WebContents* web_contents,
   new_dialog->Show();
 }
 
-}  // namespace brave
+}  // namespace crux
 
 TextRecognitionDialogView::TextRecognitionDialogView(const SkBitmap& image,
                                                      bool is_off_the_record)

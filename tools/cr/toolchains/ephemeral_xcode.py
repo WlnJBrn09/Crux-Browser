@@ -392,7 +392,7 @@ class EphemeralXcode:
                 )
             )
 
-        # Brave mirrors the Universal package. That's the default. Only if no
+        # Crux mirrors the Universal package. That's the default. Only if no
         # Universal archive is listed do we consider the remaining
         # (e.g. arm64-only) candidates.
         universal = [c for c in candidates if 'Universal' in c.xip_filename]

@@ -4,7 +4,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Let Brave depend on the crate outside tests.
+  - description: Let Crux depend on the crate outside tests.
     remove_attribute:
       target: lib
       attribute: testonly

@@ -3,14 +3,14 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Lists the tags Brave overrides with `polymer_overriding`, at two tags.
+"""Lists the tags Crux overrides with `polymer_overriding`, at two tags.
 
 For each, it says whether upstream's element is still Polymer.
 
 `polymer_overriding` only hooks Polymer elements, so an override of an element
 that went Lit silently does nothing. Each `Register*('tag', …)` call, and each
-key of a `Register*({'tag': …})` map, in a Brave file importing it is mapped to
-the upstream file whose `is` returns the tag, in the same app (a Brave file
+key of a `Register*({'tag': …})` map, in a Crux file importing it is mapped to
+the upstream file whose `is` returns the tag, in the same app (a Crux file
 under `browser/resources/<app>/` is `chrome/browser/resources/<app>/`'s) or in
 `ui/webui/resources`, and sorted into a bucket:
 
@@ -77,8 +77,8 @@ rule:
 """
 
 _RESOURCES = ('chrome/browser/resources', 'ui/webui/resources')
-# A Brave app's sources, and its upstream app's.
-_BRAVE_APP = re.compile(r'^browser/resources/([^/]+)/')
+# A Crux app's sources, and its upstream app's.
+_CRUX_APP = re.compile(r'^browser/resources/([^/]+)/')
 _UPSTREAM_APP = 'chrome/browser/resources/{}/'
 _SHARED = 'ui/webui/resources/'
 _IS = re.compile(r"return '([a-z][a-z0-9]*(?:-[a-z0-9]+)+)';")
@@ -88,7 +88,7 @@ _IS_ERE = r"return '[a-z][a-z0-9]*(-[a-z0-9]+)+';"
 
 @dataclass(frozen=True)
 class Registration:
-    """A tag Brave registers, with the `Register*` function and where."""
+    """A tag Crux registers, with the `Register*` function and where."""
 
     tag: str
     function: str
@@ -98,20 +98,20 @@ class Registration:
     def scopes(self) -> tuple[str, ...] | None:
         """The upstream paths its element can be in: its app's and the
         shared ones. None when it isn't in an app."""
-        app = _BRAVE_APP.match(self.where)
+        app = _CRUX_APP.match(self.where)
         if app is None:
             return None
         return (_UPSTREAM_APP.format(app.group(1)), _SHARED)
 
 
-class BraveRegistrations:
-    """The tags Brave's sources register with `polymer_overriding`."""
+class CruxRegistrations:
+    """The tags Crux's sources register with `polymer_overriding`."""
 
     def __init__(self, repo: repository.Repository) -> None:
         self._repo = repo
 
     def collect(self) -> list[Registration]:
-        """The registrations of every Brave file importing the module."""
+        """The registrations of every Crux file importing the module."""
         found: list[Registration] = []
         files = self._repo.run_git(
             'grep', '-l', 'polymer_overriding', '--', '*.ts', '*.js'
@@ -296,7 +296,7 @@ def main() -> int:
         parser.error('expected OLD..NEW')
 
     results = TagCheck(old, new).run(
-        BraveRegistrations(repository.brave).collect()
+        CruxRegistrations(repository.crux).collect()
     )
     counts = Counter(r.bucket for r in results)
     for bucket in TagCheck.LISTED:

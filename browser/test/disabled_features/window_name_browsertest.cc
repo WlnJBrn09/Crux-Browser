@@ -6,7 +6,7 @@
 #include "base/path_service.h"
 #include "base/strings/utf_string_conversions.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/components/constants/brave_paths.h"
+#include "crux/components/constants/crux_paths.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/test/base/in_process_browser_test.h"
 #include "chrome/test/base/ui_test_utils.h"
@@ -25,26 +25,26 @@ constexpr char kLinkID[] = "clickme";
 
 }  // namespace
 
-class BraveWindowNameBrowserTest : public InProcessBrowserTest,
+class CruxWindowNameBrowserTest : public InProcessBrowserTest,
                                    public testing::WithParamInterface<bool> {
  public:
-  BraveWindowNameBrowserTest()
+  CruxWindowNameBrowserTest()
       : https_server_(net::EmbeddedTestServer::TYPE_HTTPS) {
     // The param means "RenderDocument disabled".
     feature_list_.InitWithFeatureState(features::kRenderDocument, !GetParam());
   }
 
-  BraveWindowNameBrowserTest(const BraveWindowNameBrowserTest&) = delete;
-  BraveWindowNameBrowserTest& operator=(const BraveWindowNameBrowserTest&) =
+  CruxWindowNameBrowserTest(const CruxWindowNameBrowserTest&) = delete;
+  CruxWindowNameBrowserTest& operator=(const CruxWindowNameBrowserTest&) =
       delete;
 
-  ~BraveWindowNameBrowserTest() override = default;
+  ~CruxWindowNameBrowserTest() override = default;
 
   void SetUpOnMainThread() override {
     InProcessBrowserTest::SetUpOnMainThread();
     https_server_.SetSSLConfig(net::EmbeddedTestServer::CERT_TEST_NAMES);
     base::FilePath test_data_dir;
-    base::PathService::Get(brave::DIR_TEST_DATA, &test_data_dir);
+    base::PathService::Get(crux::DIR_TEST_DATA, &test_data_dir);
     test_data_dir = test_data_dir.AppendASCII(kEmbeddedTestServerDirectory);
     https_server_.ServeFilesFromDirectory(test_data_dir);
     EXPECT_TRUE(https_server_.Start());
@@ -78,9 +78,9 @@ class BraveWindowNameBrowserTest : public InProcessBrowserTest,
   base::test::ScopedFeatureList feature_list_;
 };
 
-INSTANTIATE_TEST_SUITE_P(, BraveWindowNameBrowserTest, ::testing::Bool());
+INSTANTIATE_TEST_SUITE_P(, CruxWindowNameBrowserTest, ::testing::Bool());
 
-IN_PROC_BROWSER_TEST_P(BraveWindowNameBrowserTest, Reload) {
+IN_PROC_BROWSER_TEST_P(CruxWindowNameBrowserTest, Reload) {
   GURL url1 = https_server_.GetURL("a.test", "/get_window_name.html");
   EXPECT_TRUE(ui_test_utils::NavigateToURL(browser(), url1));
   EXPECT_EQ("", EvalJs(web_contents(), kWindowNameScript));
@@ -93,7 +93,7 @@ IN_PROC_BROWSER_TEST_P(BraveWindowNameBrowserTest, Reload) {
   EXPECT_EQ("foo", EvalJs(web_contents(), kWindowNameScript));
 }
 
-IN_PROC_BROWSER_TEST_P(BraveWindowNameBrowserTest, SameOrigin) {
+IN_PROC_BROWSER_TEST_P(CruxWindowNameBrowserTest, SameOrigin) {
   GURL url1 = https_server_.GetURL("a.test", "/set_window_name.html");
   EXPECT_TRUE(ui_test_utils::NavigateToURL(browser(), url1));
   EXPECT_EQ("foo", EvalJs(web_contents(), kWindowNameScript));
@@ -103,7 +103,7 @@ IN_PROC_BROWSER_TEST_P(BraveWindowNameBrowserTest, SameOrigin) {
   EXPECT_EQ("foo", EvalJs(web_contents(), kWindowNameScript));
 }
 
-IN_PROC_BROWSER_TEST_P(BraveWindowNameBrowserTest, SameOriginScript) {
+IN_PROC_BROWSER_TEST_P(CruxWindowNameBrowserTest, SameOriginScript) {
   GURL url1 = https_server_.GetURL("a.test", "/set_window_name.html");
   EXPECT_TRUE(ui_test_utils::NavigateToURL(browser(), url1));
   EXPECT_EQ("foo", EvalJs(web_contents(), kWindowNameScript));
@@ -115,7 +115,7 @@ IN_PROC_BROWSER_TEST_P(BraveWindowNameBrowserTest, SameOriginScript) {
   EXPECT_EQ("foo", EvalJs(web_contents(), kWindowNameScript));
 }
 
-IN_PROC_BROWSER_TEST_P(BraveWindowNameBrowserTest, SameOriginClick) {
+IN_PROC_BROWSER_TEST_P(CruxWindowNameBrowserTest, SameOriginClick) {
   GURL url1 = https_server_.GetURL("a.test", "/set_window_name.html");
   EXPECT_TRUE(ui_test_utils::NavigateToURL(browser(), url1));
   EXPECT_EQ("foo", EvalJs(web_contents(), kWindowNameScript));
@@ -129,7 +129,7 @@ IN_PROC_BROWSER_TEST_P(BraveWindowNameBrowserTest, SameOriginClick) {
   EXPECT_EQ("foo", EvalJs(web_contents(), kWindowNameScript));
 }
 
-IN_PROC_BROWSER_TEST_P(BraveWindowNameBrowserTest, CrossOrigin) {
+IN_PROC_BROWSER_TEST_P(CruxWindowNameBrowserTest, CrossOrigin) {
   GURL url1 = https_server_.GetURL("a.test", "/set_window_name.html");
   GURL url2 = https_server_.GetURL("b.test", "/get_window_name.html");
 
@@ -142,7 +142,7 @@ IN_PROC_BROWSER_TEST_P(BraveWindowNameBrowserTest, CrossOrigin) {
   EXPECT_EQ("", EvalJs(web_contents(), kWindowNameScript));
 }
 
-IN_PROC_BROWSER_TEST_P(BraveWindowNameBrowserTest, CrossOriginAndBack) {
+IN_PROC_BROWSER_TEST_P(CruxWindowNameBrowserTest, CrossOriginAndBack) {
   GURL url1 = https_server_.GetURL("a.test", "/set_window_name.html");
   GURL url2 = https_server_.GetURL("b.test", "/get_window_name.html");
 

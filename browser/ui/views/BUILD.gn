@@ -5,8 +5,8 @@
 
 source_set("layout_provider") {
   sources = [
-    "brave_layout_provider.cc",
-    "brave_layout_provider.h",
+    "crux_layout_provider.cc",
+    "crux_layout_provider.h",
   ]
 
   public_deps = [ "//chrome/browser/ui/views:layout_provider" ]

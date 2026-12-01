@@ -10,8 +10,8 @@
 #include "base/environment.h"
 #include "base/strings/strcat.h"
 #include "base/strings/string_util.h"
-#include "brave/common/brave_channel_info_posix.h"
-#include "brave/components/brave_origin/buildflags/buildflags.h"
+#include "crux/common/crux_channel_info_posix.h"
+#include "crux/components/crux_origin/buildflags/buildflags.h"
 #include "build/build_config.h"
 #include "components/version_info/version_info.h"
 
@@ -19,7 +19,7 @@ namespace chrome {
 
 std::string GetChannelName(WithExtendedStable with_extended_stable) {
   std::string modifier;
-  brave::GetChannelImpl(&modifier, nullptr);
+  crux::GetChannelImpl(&modifier, nullptr);
   return modifier;
 }
 
@@ -55,13 +55,13 @@ std::string GetChannelSuffixForExtraFlagsEnvVarName() {
 
 #if BUILDFLAG(IS_LINUX)
 std::string GetDesktopName(base::Environment* env) {
-  if (auto brave_snap = env->GetVar("BRAVE_SNAP");
-      brave_snap && *brave_snap == "1") {
-    return "brave.desktop";
+  if (auto crux_snap = env->GetVar("CRUX_SNAP");
+      crux_snap && *crux_snap == "1") {
+    return "crux.desktop";
   }
 #if defined(OFFICIAL_BUILD)
   version_info::Channel product_channel(chrome::GetChannel());
-#if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
+#if BUILDFLAG(IS_CRUX_ORIGIN_BRANDED)
   switch (product_channel) {
     case version_info::Channel::DEV:
       return "crux-origin-dev.desktop";
@@ -72,7 +72,7 @@ std::string GetDesktopName(base::Environment* env) {
     default:
       return "crux-origin.desktop";
   }
-#else   // BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
+#else   // BUILDFLAG(IS_CRUX_ORIGIN_BRANDED)
   switch (product_channel) {
     case version_info::Channel::DEV:
       return "crux-browser-dev.desktop";
@@ -83,7 +83,7 @@ std::string GetDesktopName(base::Environment* env) {
     default:
       return "crux-browser.desktop";
   }
-#endif  // BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
+#endif  // BUILDFLAG(IS_CRUX_ORIGIN_BRANDED)
 #else   // defined(OFFICIAL_BUILD)
   // Allow $CHROME_DESKTOP to override the built-in value, so that development
   // versions can set themselves as the default without interfering with
@@ -98,7 +98,7 @@ std::string GetDesktopName(base::Environment* env) {
 #endif  // BUILDFLAG(IS_LINUX)
 
 version_info::Channel GetChannel() {
-  return brave::GetChannelImpl(nullptr, nullptr);
+  return crux::GetChannelImpl(nullptr, nullptr);
 }
 
 bool IsExtendedStableChannel() {

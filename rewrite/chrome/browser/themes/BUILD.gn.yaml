@@ -4,9 +4,9 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Depend on the Brave themes buildflags.
+  - description: Depend on the Crux themes buildflags.
     insert_into_list:
       target: themes
       list_name: deps
       values:
-        - //brave/browser/themes/buildflags
+        - //crux/browser/themes/buildflags

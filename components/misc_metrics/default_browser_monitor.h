@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_MISC_METRICS_DEFAULT_BROWSER_MONITOR_H_
-#define BRAVE_COMPONENTS_MISC_METRICS_DEFAULT_BROWSER_MONITOR_H_
+#ifndef CRUX_COMPONENTS_MISC_METRICS_DEFAULT_BROWSER_MONITOR_H_
+#define CRUX_COMPONENTS_MISC_METRICS_DEFAULT_BROWSER_MONITOR_H_
 
 #include <memory>
 #include <optional>
@@ -19,9 +19,9 @@
 
 namespace misc_metrics {
 
-inline constexpr char kDefaultBrowserHistogramName[] = "Brave.Core.IsDefault";
+inline constexpr char kDefaultBrowserHistogramName[] = "Crux.Core.IsDefault";
 inline constexpr char kDefaultBrowserDailyHistogramName[] =
-    "Brave.Core.IsDefaultDaily.2";
+    "Crux.Core.IsDefaultDaily.2";
 
 // Periodically checks if the browser is the default browser and reports the
 // relevant metrics via P3A.
@@ -84,4 +84,4 @@ class DefaultBrowserMonitor {
 
 }  // namespace misc_metrics
 
-#endif  // BRAVE_COMPONENTS_MISC_METRICS_DEFAULT_BROWSER_MONITOR_H_
+#endif  // CRUX_COMPONENTS_MISC_METRICS_DEFAULT_BROWSER_MONITOR_H_

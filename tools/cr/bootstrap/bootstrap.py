@@ -3,10 +3,10 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Install / uninstall the brave tool shims on the user's `$PATH`.
+"""Install / uninstall the crux tool shims on the user's `$PATH`.
 
 Install tool shims (e.g. brockit, plaster) on `$PATH` and dispatch to the
-`brave-core` checkout the current directory is in (see `launcher.py`). A single
+`crux-core` checkout the current directory is in (see `launcher.py`). A single
 install therefore serves every checkout on the machine.
 
 Usage::
@@ -39,8 +39,8 @@ BOOTSTRAP_DIR = Path(__file__).resolve().parent
 _INSTALL_MARKER = 'brockit'
 
 # Delimiters used to identify the managed block in rc files.
-BEGIN_MARKER = '# >>> brave bootstrap >>>'
-END_MARKER = '# <<< brave bootstrap <<<'
+BEGIN_MARKER = '# >>> crux bootstrap >>>'
+END_MARKER = '# <<< crux bootstrap <<<'
 
 # Shells we know how to wire up on POSIX.
 SHELLS = ('bash', 'zsh', 'fish')
@@ -53,10 +53,10 @@ SHELLS = ('bash', 'zsh', 'fish')
 # their node to `$PATH`, so to win we must sort *after* them: the `zzz-` prefix
 # puts us last. See `fish_drop_in` for the prepend itself.
 _FISH_CONF_D = Path('.config') / 'fish' / 'conf.d'
-_FISH_DROP_IN = _FISH_CONF_D / 'zzz-brave-bootstrap.fish'
+_FISH_DROP_IN = _FISH_CONF_D / 'zzz-crux-bootstrap.fish'
 
 # A legacy name that we used to use.
-_FISH_DROP_IN_LEGACY = _FISH_CONF_D / 'brave-bootstrap.fish'
+_FISH_DROP_IN_LEGACY = _FISH_CONF_D / 'crux-bootstrap.fish'
 
 # -- Pure helpers (unit-tested) ----------------------------------------------
 
@@ -108,7 +108,7 @@ def fish_drop_in(bootstrap_dir: Path) -> str:
     path = bootstrap_dir.as_posix()
     line = f'set -gx PATH "{path}" (string match --invert -- "{path}" $PATH)'
     return (
-        '# Managed by brave bootstrap — do not edit.\n'
+        '# Managed by crux bootstrap — do not edit.\n'
         '# Remove with: bootstrap.py uninstall\n'
         f'{line}\n'
     )
@@ -360,7 +360,7 @@ def _resolve_shells(selection: str | None) -> list[str]:
 def main() -> int:
     """Dispatch the install/uninstall subcommand for the host platform."""
     parser = argparse.ArgumentParser(
-        description='Install/uninstall the brave tool shims on $PATH.'
+        description='Install/uninstall the crux tool shims on $PATH.'
     )
     sub = parser.add_subparsers(dest='command', required=True)
 

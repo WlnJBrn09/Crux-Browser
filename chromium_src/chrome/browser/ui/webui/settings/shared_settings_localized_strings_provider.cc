@@ -4,8 +4,8 @@
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
 #include "base/containers/fixed_flat_map.h"
-#include "brave/components/brave_vpn/common/buildflags/buildflags.h"
-#include "brave/net/dns/secure_dns_endpoints.h"
+#include "crux/components/crux_vpn/common/buildflags/buildflags.h"
+#include "crux/net/dns/secure_dns_endpoints.h"
 #include "build/build_config.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/net/secure_dns_config.h"
@@ -13,32 +13,32 @@
 #include "chrome/browser/net/system_network_context_manager.h"
 #include "chrome/common/pref_names.h"
 #include "chrome/grit/generated_resources.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/prefs/pref_service.h"
 #include "net/base/features.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
-#include "brave/components/brave_vpn/common/features.h"
-#endif  // BUILDFLAG(ENABLE_BRAVE_VPN)
+#if BUILDFLAG(ENABLE_CRUX_VPN)
+#include "crux/components/crux_vpn/common/features.h"
+#endif  // BUILDFLAG(ENABLE_CRUX_VPN)
 
-#if BUILDFLAG(ENABLE_BRAVE_VPN) && BUILDFLAG(IS_WIN)
+#if BUILDFLAG(ENABLE_CRUX_VPN) && BUILDFLAG(IS_WIN)
 namespace {
 
 bool ShouldReplaceSecureDNSDisabledDescription() {
   if (!base::FeatureList::IsEnabled(
-          brave_vpn::features::kBraveVPNDnsProtection))
+          crux_vpn::features::kCruxVPNDnsProtection))
     return false;
   auto dns_config = SystemNetworkContextManager::GetStubResolverConfigReader()
                         ->GetSecureDnsConfiguration(false);
   return !g_browser_process->local_state()
-              ->GetString(prefs::kBraveVpnDnsConfig)
+              ->GetString(prefs::kCruxVpnDnsConfig)
               .empty() ||
          dns_config.mode() == net::SecureDnsMode::kSecure;
 }
 
 }  // namespace
 
-#endif  // BUILDFLAG(ENABLE_BRAVE_VPN) && BUILDFLAG(IS_WIN)
+#endif  // BUILDFLAG(ENABLE_CRUX_VPN) && BUILDFLAG(IS_WIN)
 
 #define AddSecureDnsStrings AddSecureDnsStrings_ChromiumImpl
 
@@ -49,9 +49,9 @@ namespace settings {
 
 void AddSecureDnsStrings(content::WebUIDataSource* html_source) {
   AddSecureDnsStrings_ChromiumImpl(html_source);
-  if (base::FeatureList::IsEnabled(net::features::kBraveFallbackDoHProvider)) {
+  if (base::FeatureList::IsEnabled(net::features::kCruxFallbackDoHProvider)) {
     static const net::DohFallbackEndpointType endpoint =
-        net::features::kBraveFallbackDoHProviderEndpoint.Get();
+        net::features::kCruxFallbackDoHProviderEndpoint.Get();
     if (endpoint != net::DohFallbackEndpointType::kNone) {
       static constexpr auto kAlternateLocalizedStrings =
           base::MakeFixedFlatMap<net::DohFallbackEndpointType, int>({
@@ -66,14 +66,14 @@ void AddSecureDnsStrings(content::WebUIDataSource* html_source) {
                                       kAlternateLocalizedStrings.at(endpoint));
     }
   }
-#if BUILDFLAG(ENABLE_BRAVE_VPN) && BUILDFLAG(IS_WIN)
+#if BUILDFLAG(ENABLE_CRUX_VPN) && BUILDFLAG(IS_WIN)
   if (ShouldReplaceSecureDNSDisabledDescription()) {
     static constexpr webui::LocalizedString kLocalizedStrings[] = {
         {"secureDnsDisabledForManagedEnvironment",
-         IDS_SETTINGS_SECURE_DNS_DISABLED_BY_BRAVE_VPN}};
+         IDS_SETTINGS_SECURE_DNS_DISABLED_BY_CRUX_VPN}};
     html_source->AddLocalizedStrings(kLocalizedStrings);
   }
-#endif  // BUILDFLAG(ENABLE_BRAVE_VPN) && BUILDFLAG(IS_WIN)
+#endif  // BUILDFLAG(ENABLE_CRUX_VPN) && BUILDFLAG(IS_WIN)
 }
 
 }  // namespace settings

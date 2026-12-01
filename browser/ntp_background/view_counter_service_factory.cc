@@ -3,20 +3,20 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ntp_background/view_counter_service_factory.h"
+#include "crux/browser/ntp_background/view_counter_service_factory.h"
 
 #include <memory>
 
 #include "base/no_destructor.h"
-#include "brave/browser/brave_browser_process.h"
-#include "brave/components/brave_ads/buildflags/buildflags.h"
-#include "brave/components/ntp_background_images/browser/ntp_background_images_source.h"
-#include "brave/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/dynamic/ntp_dynamic_new_tab_takeover_source.h"
-#include "brave/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/static/ntp_static_new_tab_takeover_source.h"
-#include "brave/components/ntp_background_images/browser/sponsored_content/site/ntp_sponsored_site_image_source.h"
-#include "brave/components/ntp_background_images/browser/view_counter_service.h"
-#include "brave/components/ntp_background_images/buildflags/buildflags.h"
-#include "brave/components/ntp_background_images/common/view_counter_pref_registry.h"
+#include "crux/browser/crux_browser_process.h"
+#include "crux/components/crux_ads/buildflags/buildflags.h"
+#include "crux/components/ntp_background_images/browser/ntp_background_images_source.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/dynamic/ntp_dynamic_new_tab_takeover_source.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/static/ntp_static_new_tab_takeover_source.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/site/ntp_sponsored_site_image_source.h"
+#include "crux/components/ntp_background_images/browser/view_counter_service.h"
+#include "crux/components/ntp_background_images/buildflags/buildflags.h"
+#include "crux/components/ntp_background_images/common/view_counter_pref_registry.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/content_settings/host_content_settings_map_factory.h"
 #include "chrome/browser/profiles/profile.h"
@@ -26,14 +26,14 @@
 #include "content/public/browser/browser_context.h"
 #include "content/public/browser/url_data_source.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
-#include "brave/browser/brave_ads/ads_service_factory.h"
-#include "brave/components/brave_ads/core/browser/service/ads_service.h"
-#include "brave/components/brave_ads/core/public/ads_util.h"
+#if BUILDFLAG(ENABLE_CRUX_ADS)
+#include "crux/browser/crux_ads/ads_service_factory.h"
+#include "crux/components/crux_ads/core/browser/service/ads_service.h"
+#include "crux/components/crux_ads/core/public/ads_util.h"
 #endif
 
 #if BUILDFLAG(ENABLE_CUSTOM_BACKGROUND)
-#include "brave/browser/ntp_background/brave_ntp_custom_background_service_factory.h"
+#include "crux/browser/ntp_background/crux_ntp_custom_background_service_factory.h"
 #endif
 
 namespace ntp_background_images {
@@ -54,11 +54,11 @@ ViewCounterServiceFactory::ViewCounterServiceFactory()
     : BrowserContextKeyedServiceFactory(
           "ViewCounterService",
           BrowserContextDependencyManager::GetInstance()) {
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
-  DependsOn(brave_ads::AdsServiceFactory::GetInstance());
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+#if BUILDFLAG(ENABLE_CRUX_ADS)
+  DependsOn(crux_ads::AdsServiceFactory::GetInstance());
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
 #if BUILDFLAG(ENABLE_CUSTOM_BACKGROUND)
-  DependsOn(BraveNTPCustomBackgroundServiceFactory::GetInstance());
+  DependsOn(CruxNTPCustomBackgroundServiceFactory::GetInstance());
 #endif
 }
 
@@ -73,15 +73,15 @@ ViewCounterServiceFactory::BuildServiceInstanceForBrowserContext(
   }
 
   if (auto* service =
-          g_brave_browser_process->ntp_background_images_service()) {
+          g_crux_browser_process->ntp_background_images_service()) {
     Profile* profile = Profile::FromBrowserContext(browser_context);
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
-    brave_ads::AdsService* const ads_service =
-        brave_ads::AdsServiceFactory::GetForProfile(profile);
+#if BUILDFLAG(ENABLE_CRUX_ADS)
+    crux_ads::AdsService* const ads_service =
+        crux_ads::AdsServiceFactory::GetForProfile(profile);
     const bool is_supported_locale =
-        ads_service && brave_ads::IsSupportedRegion();
+        ads_service && crux_ads::IsSupportedRegion();
 #else
-    brave_ads::AdsService* const ads_service = nullptr;
+    crux_ads::AdsService* const ads_service = nullptr;
     const bool is_supported_locale = false;
 #endif
 
@@ -100,7 +100,7 @@ ViewCounterServiceFactory::BuildServiceInstanceForBrowserContext(
     return std::make_unique<ViewCounterService>(
         HostContentSettingsMapFactory::GetForProfile(profile), service,
 #if BUILDFLAG(ENABLE_CUSTOM_BACKGROUND)
-        BraveNTPCustomBackgroundServiceFactory::GetForContext(profile),
+        CruxNTPCustomBackgroundServiceFactory::GetForContext(profile),
 #else
         nullptr,
 #endif

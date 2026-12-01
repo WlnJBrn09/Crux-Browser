@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/tabs/brave_tab_hover_card_controller.h"
+#include "crux/browser/ui/views/tabs/crux_tab_hover_card_controller.h"
 #include "build/build_config.h"
 #include "chrome/app/chrome_command_ids.h"
 #include "chrome/browser/ui/browser_command_controller.h"
@@ -18,7 +18,7 @@
 
 namespace {
 
-constexpr char16_t kTabDomain[] = u"brave://settings";
+constexpr char16_t kTabDomain[] = u"crux://settings";
 constexpr char16_t kTabTitle[] = u"Settings - Addresses and more";
 constexpr char kTabUrl[] = "chrome://settings/addresses";
 

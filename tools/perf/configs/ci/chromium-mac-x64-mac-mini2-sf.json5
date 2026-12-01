@@ -10,7 +10,7 @@
   ],
   'benchmarks': [
     {
-      'name': 'loading.desktop.brave',
+      'name': 'loading.desktop.crux',
       'pageset-repeat': 20,
       'stories': ['example.com_cold', 'wikipedia.com_cold', 'IGN_warm'],
     },

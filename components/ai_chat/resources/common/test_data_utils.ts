@@ -104,7 +104,7 @@ export function createConversationTurnWithDefaults(
     edits: undefined,
     uploadedFiles: undefined,
     skill: undefined,
-    fromBraveSearchSERP: false,
+    fromCruxSearchSERP: false,
     modelKey: undefined,
     actionType: Mojom.ActionType.UNSPECIFIED,
     characterType: Mojom.CharacterType.ASSISTANT,

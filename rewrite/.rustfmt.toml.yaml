@@ -5,17 +5,17 @@
 
 substitutions:
   - description: |
-      Ignore Brave's vendored third-party Rust code.
+      Ignore Crux's vendored third-party Rust code.
 
-      Append Brave-specific paths to the end of the upstream `ignore` list so
+      Append Crux-specific paths to the end of the upstream `ignore` list so
       rustfmt leaves our vendored crates alone.
     regex:
       re_pattern: '(ignore = \[.+?",\n)\]'
       re_flags: [DOTALL]
       replace: |-
-        \1  "brave/third_party/",
-          "brave/tools/crates/vendor/",
-          "brave/third_party/wasm/vendor/",
+        \1  "crux/third_party/",
+          "crux/tools/crates/vendor/",
+          "crux/third_party/wasm/vendor/",
         ]
   - description: |
       Do not format submodules.

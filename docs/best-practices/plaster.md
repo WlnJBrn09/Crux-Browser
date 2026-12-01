@@ -46,29 +46,29 @@ replace: 'kNewConstantName'
 
 # ✅ CORRECT - simple symbol replacement with pattern for all instances of a method call
 pattern: 'ChromiumMethod'
-replace: 'BraveMethod'
+replace: 'CruxMethod'
 
 # ✅ CORRECT - a whole statement is fine: every token is text being replaced
 pattern: 'return NavigateWebAppUsingParams(nav_params);'
 replace:
-  'return BraveNavigateWebAppUsingParams(&profile_.get(), *params_, nav_params);'
+  'return CruxNavigateWebAppUsingParams(&profile_.get(), *params_, nav_params);'
 
 # ✅ CORRECT - re_pattern handles flexible whitespace
 re_pattern: '(^\s+)(ChromiumMethod\(\))'
-replace: '\1BraveMethod()'
+replace: '\1CruxMethod()'
 
 # ❌ WRONG - pattern requires exact whitespace match, fragile to upstream changes
 pattern: '    MyMethod()'  # Breaks if upstream changes indentation
-replace: '    BraveMethod()'
+replace: '    CruxMethod()'
 
 # ✅ CORRECT - re_pattern handles flexible whitespace
 re_pattern: '(if\s+\()MyMethod\(\)([\S\s]+?{)'
-replace: '\1BraveMethod()\2'
+replace: '\1CruxMethod()\2'
 
 # ❌ WRONG - drags in adjacent tokens that aren't being replaced; breaks if
 # upstream edits the condition or the brace placement
 pattern: 'if (MyMethod() && my_bool) {'
-replace: 'if (BraveMethod() && my_bool) {'
+replace: 'if (CruxMethod() && my_bool) {'
 ```
 
 The test is not "how long is the literal" but "is every token in it part of what
@@ -98,7 +98,7 @@ all sources included after it, invisibly and often unintentionally.
 
 ```yaml
 # ✅ CORRECT - rewrite/chrome/browser/ui/web_applications/web_app_launch_process.cc.yaml
-# The helper (here renamed Brave*) still lives in chromium_src; only the call
+# The helper (here renamed Crux*) still lives in chromium_src; only the call
 # redirection moves into the plaster.
 substitutions:
   - description: |
@@ -106,7 +106,7 @@ substitutions:
     regex:
       pattern: 'return NavigateWebAppUsingParams(nav_params);'
       replace:
-        'return BraveNavigateWebAppUsingParams(&profile_.get(), *params_,
+        'return CruxNavigateWebAppUsingParams(&profile_.get(), *params_,
         nav_params);'
 ```
 
@@ -124,7 +124,7 @@ them:
 ```yaml
 # ✅ CORRECT - rewrite/chrome/browser/download/bubble/download_display_controller.h.yaml
 substitutions:
-  - description: 'Let BraveDownloadDisplayController override the button state.'
+  - description: 'Let CruxDownloadDisplayController override the button state.'
     make_virtual:
       class_name: DownloadDisplayController
       method_name: UpdateToolbarButtonState
@@ -155,7 +155,7 @@ re_pattern: '(public_deps = \[ "//chrome/browser:browser_public_dependencies" \]
 # ✅ CORRECT - anchors on the target being changed, wildcards the list body
 re_pattern: '(source_set\("web_applications"\).*?\bpublic_deps\s*=\s*\[.*?\])'
 re_flags: [DOTALL]
-replace: '\1\n  public_deps += brave_web_applications_deps'
+replace: '\1\n  public_deps += crux_web_applications_deps'
 ```
 
 Name the thing being changed (the target, the function, the switch variable) and
@@ -177,12 +177,12 @@ whitespace.**
 # ❌ WRONG - regex escaping and a capture group only to preserve indentation
 re_pattern: '\n([^\S\n]*)return NavigateWebAppUsingParams\(nav_params\);'
 replace: |-
-  \n\1return BraveNavigateWebAppUsingParams(&profile_.get(), *params_, nav_params);
+  \n\1return CruxNavigateWebAppUsingParams(&profile_.get(), *params_, nav_params);
 
 # ✅ CORRECT - the literal statement is its own anchor
 pattern: 'return NavigateWebAppUsingParams(nav_params);'
 replace:
-  'return BraveNavigateWebAppUsingParams(&profile_.get(), *params_,
+  'return CruxNavigateWebAppUsingParams(&profile_.get(), *params_,
   nav_params);'
 ```
 

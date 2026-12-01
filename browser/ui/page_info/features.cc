@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/page_info/features.h"
+#include "crux/browser/ui/page_info/features.h"
 
 namespace page_info::features {
 
-BASE_FEATURE(kShowBraveShieldsInPageInfo, base::FEATURE_DISABLED_BY_DEFAULT);
+BASE_FEATURE(kShowCruxShieldsInPageInfo, base::FEATURE_DISABLED_BY_DEFAULT);
 
-bool IsShowBraveShieldsInPageInfoEnabled() {
-  return base::FeatureList::IsEnabled(kShowBraveShieldsInPageInfo);
+bool IsShowCruxShieldsInPageInfoEnabled() {
+  return base::FeatureList::IsEnabled(kShowCruxShieldsInPageInfo);
 }
 
 }  // namespace page_info::features

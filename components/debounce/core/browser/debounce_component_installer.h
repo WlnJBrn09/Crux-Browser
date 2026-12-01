@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_DEBOUNCE_CORE_BROWSER_DEBOUNCE_COMPONENT_INSTALLER_H_
-#define BRAVE_COMPONENTS_DEBOUNCE_CORE_BROWSER_DEBOUNCE_COMPONENT_INSTALLER_H_
+#ifndef CRUX_COMPONENTS_DEBOUNCE_CORE_BROWSER_DEBOUNCE_COMPONENT_INSTALLER_H_
+#define CRUX_COMPONENTS_DEBOUNCE_CORE_BROWSER_DEBOUNCE_COMPONENT_INSTALLER_H_
 
 #include <memory>
 #include <string>
@@ -17,9 +17,9 @@
 #include "base/observer_list.h"
 #include "base/observer_list_types.h"
 #include "base/values.h"
-#include "brave/components/brave_component_updater/browser/local_data_files_observer.h"
-#include "brave/components/debounce/core/browser/debounce_rule.h"
-#include "brave/components/debounce/core/browser/debounce_service.h"
+#include "crux/components/crux_component_updater/browser/local_data_files_observer.h"
+#include "crux/components/debounce/core/browser/debounce_rule.h"
+#include "crux/components/debounce/core/browser/debounce_service.h"
 
 namespace debounce {
 
@@ -31,10 +31,10 @@ inline constexpr char kDebounceConfigFileVersion[] = "1";
 // The debounce download service is in charge
 // of loading and parsing the debounce configuration file
 class DebounceComponentInstaller
-    : public brave_component_updater::LocalDataFilesObserver {
+    : public crux_component_updater::LocalDataFilesObserver {
  public:
   explicit DebounceComponentInstaller(
-      brave_component_updater::LocalDataFilesService* local_data_files_service);
+      crux_component_updater::LocalDataFilesService* local_data_files_service);
   DebounceComponentInstaller(const DebounceComponentInstaller&) = delete;
   DebounceComponentInstaller& operator=(const DebounceComponentInstaller&) =
       delete;
@@ -45,7 +45,7 @@ class DebounceComponentInstaller
   }
   const base::flat_set<std::string>& host_cache() const { return host_cache_; }
 
-  // implementation of brave_component_updater::LocalDataFilesObserver
+  // implementation of crux_component_updater::LocalDataFilesObserver
   void OnComponentReady(const std::string& component_id,
                         const base::FilePath& install_dir,
                         const std::string& manifest) override;
@@ -78,4 +78,4 @@ class DebounceComponentInstaller
 
 }  // namespace debounce
 
-#endif  // BRAVE_COMPONENTS_DEBOUNCE_CORE_BROWSER_DEBOUNCE_COMPONENT_INSTALLER_H_
+#endif  // CRUX_COMPONENTS_DEBOUNCE_CORE_BROWSER_DEBOUNCE_COMPONENT_INSTALLER_H_

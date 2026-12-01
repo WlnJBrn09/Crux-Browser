@@ -259,7 +259,7 @@ Kitu atveju tai bus užblokuota pagal jūsų privatumo nustatymus. Taip turinys,
 <translation id="1422930527989633628">Gali būti prašoma atrasti netoliese esančius „Bluetooth“ įrenginius</translation>
 <translation id="142559998533702194">Nepavyko įkelti</translation>
 <translation id="1426410128494586442">Taip</translation>
-<translation id="1899961398372446111">Naršyklė „Brave“ bando rodyti neskelbtiną informaciją</translation>
+<translation id="1899961398372446111">Naršyklė „Crux“ bando rodyti neskelbtiną informaciją</translation>
 <translation id="1428146450423315676">7 dėtuvė</translation>
 <translation id="142858679511221695">„Cloud“ naudotojas</translation>
 <translation id="1429080515485835353">Lipni juosta</translation>
@@ -367,7 +367,7 @@ Kitu atveju tai bus užblokuota pagal jūsų privatumo nustatymus. Taip turinys,
 <translation id="1611854593425834707">Uždaryti perdavimo įrenginių sąrašą</translation>
 <translation id="1615178538289490617">Anuliuoti prieigą prie „<ph name="PORT_NAME"/>“</translation>
 <translation id="1615402009686901181">Remiantis administratoriaus politika, negalima užfiksuoti ekrano, jei matomas konfidencialus turinys</translation>
-<translation id="5716510827141729993">Paklauskite „Brave“ paieškos apie šį puslapį</translation>
+<translation id="3898332460588192060">Paklauskite „Crux“ paieškos apie šį puslapį</translation>
 <translation id="1619007254056372606">Įrenginyje esančių svetainių duomenų tvarkymas</translation>
 <translation id="1619648179761984213"><ph name="USER_DISPLAY_NAME"/> pašalino skirtuką</translation>
 <translation id="1620510694547887537">Kamera</translation>
@@ -467,7 +467,7 @@ Kitu atveju tai bus užblokuota pagal jūsų privatumo nustatymus. Taip turinys,
 <translation id="1778646502362731194">JIS B0</translation>
 <translation id="1784449499499574899">Sutrumpink mano el. laišką</translation>
 <translation id="1785118555253503473">Įdiegti žiniatinklio programas?</translation>
-<translation id="1791044335740781449">Failas įkeliamas į „Brave“ diską</translation>
+<translation id="1791044335740781449">Failas įkeliamas į „Crux“ diską</translation>
 <translation id="7671616446794359218"><ph name="MANAGE_GOOGLE_ACCOUNT_FOCUSED_FRIENDLY_MATCH_TEXT"/>, paspauskite tabuliavimo klavišą, tada – „Enter“, jei norite tvarkyti savo informaciją, privatumo ir saugos nustatymus „Crux“ paskyroje</translation>
 <translation id="1793631236004319016">Paskutinį kartą naudota prieš <ph name="NUM_HOURS_MINUTES_SECONDS"/></translation>
 <translation id="1798447301915465742"><ph name="MULTIPLE_ACTIONS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, galimi keli veiksmai, paspauskite skirtuką, norėdami juos perjungti</translation>
@@ -483,7 +483,7 @@ Kitu atveju tai bus užblokuota pagal jūsų privatumo nustatymus. Taip turinys,
 <translation id="180757923930449935">(64 bitų emuliacija)</translation>
 <translation id="180991881384371158">Jūsų kortelės saugos kodas (CVC) yra užpakalinėje kortelės pusėje. Tai yra paskutiniai trys skaitmenys parašo laukelio viršuje dešinėje.</translation>
 <translation id="1810391395243432441">Slaptažodžių apsauga naudojant ekrano užraktą</translation>
-<translation id="7568195494933907255">Mokėkite sparčiau išsaugoję kortelę. Išsami kortelės informacija išsaugoma naršyklėje „Brave“ jūsų įrenginyje.</translation>
+<translation id="7568195494933907255">Mokėkite sparčiau išsaugoję kortelę. Išsami kortelės informacija išsaugoma naršyklėje „Crux“ jūsų įrenginyje.</translation>
 <translation id="1812527064848182527">gulsčia</translation>
 <translation id="18139523105317219">EDI šalies pavadinimas</translation>
 <translation id="1816436748874040213">Gali būti prašoma slinkti bendrinamais skirtukais ir keisti jų mastelį</translation>
@@ -576,7 +576,7 @@ Kitu atveju tai bus užblokuota pagal jūsų privatumo nustatymus. Taip turinys,
 <translation id="1978555033938440688">Programinės aparatinės įrangos versija</translation>
 <translation id="1979156660928743046">Medijos informacija</translation>
 <translation id="1980625250417123895">Surenk minčių lietaus sesiją su manimi</translation>
-<translation id="8152900367508796729">Jūsų paieškos, geriausios atitiktys ir jų puslapių turinys siunčiami „Brave“. Tikrinantys žmonės šių duomenų nenaudos DI tobulinti. Organizacija gali bet kada pakeisti šiuos nustatymus.</translation>
+<translation id="8152900367508796729">Jūsų paieškos, geriausios atitiktys ir jų puslapių turinys siunčiami „Crux“. Tikrinantys žmonės šių duomenų nenaudos DI tobulinti. Organizacija gali bet kada pakeisti šiuos nustatymus.</translation>
 <translation id="1988881251331415125">Jei parašyta tinkamai, <ph name="BEGIN_LINK"/>pabandykite paleisti ryšio diagnostiką<ph name="END_LINK"/>.</translation>
 <translation id="1991370806334788445">Pabandykite leisti trečiųjų šalių slapukus: tai reiškia, kad naršydami būsite mažiau apsaugoti, bet labiau tikėtina, kad svetainės funkcijos tinkamai veiks.</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -788,7 +788,7 @@ Kitu atveju tai bus užblokuota pagal jūsų privatumo nustatymus. Taip turinys,
 <translation id="2310789833878085574">Išsaugoti ir automatiškai užpildyti</translation>
 <translation id="2316087952091171402">Mažiau nei <ph name="UPPER_ESTIMATE"/>. Per kitą apsilankymą kai kurios svetainės gali būti įkeltos gerokai lėčiau.</translation>
 <translation id="2316090909467242775">Išbandykite šį atkūrimo slaptažodį</translation>
-<translation id="2316159751672436664">Suasmeninkite pritaikomumo įrankius „Brave“ OS nustatymuose</translation>
+<translation id="2316159751672436664">Suasmeninkite pritaikomumo įrankius „Crux“ OS nustatymuose</translation>
 <translation id="2317259163369394535"><ph name="DOMAIN"/> būtina įvesti naudotojo vardą ir slaptažodį.</translation>
 <translation id="2318594867107319532">Paskutinė politikos laiko žymė:</translation>
 <translation id="2321291402658100099">Tvarkyti informaciją</translation>
@@ -903,7 +903,7 @@ Kitu atveju tai bus užblokuota pagal jūsų privatumo nustatymus. Taip turinys,
 <translation id="251033673027346551">Apsilankykite „Google Wallet“, kad galėtumėte tvarkyti <ph name="BEGIN_LINK"/>duomenų ir privatumo nuostatas<ph name="END_LINK"/>.</translation>
 <translation id="2512101340618156538">Neleidžiama (numatytasis nustatymas)</translation>
 <translation id="4242019586733557890">„Crux“ nustatymo kaip numatytosios naršyklės režimas; paspauskite „Enter“, kad nustatytumėte „Crux“ kaip numatytąją sistemos naršyklę „iOS“ nustatymuose</translation>
-<translation id="4720335700993112610">„Brave“ paskyroje gali būti kito tipo naršymo istorijos, kuri pasiekiama adresu <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, pvz., automatinio naršymo apsilankymų <ph name="BEGIN_LINK_GAA"/>„Gemini Apps“ veikloje<ph name="END_LINK_GAA"/></translation>
+<translation id="4720335700993112610">„Crux“ paskyroje gali būti kito tipo naršymo istorijos, kuri pasiekiama adresu <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, pvz., automatinio naršymo apsilankymų <ph name="BEGIN_LINK_GAA"/>„Gemini Apps“ veikloje<ph name="END_LINK_GAA"/></translation>
 <translation id="2515629240566999685">Patikrinti signalo stiprumą savo srityje</translation>
 <translation id="2518584823165598232">Ši kortelė nepasiekiama. Susisiekite su kortelę išdavusia įstaiga.</translation>
 <translation id="2521385132275182522">Sankabėlė apačioje dešinėje</translation>
@@ -971,7 +971,7 @@ Kitu atveju tai bus užblokuota pagal jūsų privatumo nustatymus. Taip turinys,
 <translation id="2625385379895617796">Jūsų laikrodis skuba</translation>
 <translation id="262745152991669301">Gali būti prašoma prisijungti prie USB įrenginių</translation>
 <translation id="2627847595568876492">Išskiriamas tekstas iš PDF...</translation>
-<translation id="6484547507342500969">Šiam serveriui nepavyko patvirtinti, kad tai yra <ph name="DOMAIN"/>, nes jis naudoja saugos sertifikatą, kuris nėra patikimas naršyklėje „Brave“ arba jūsų žiniatinklio srauto šifruotės sistemos konfigūracijoje. Taip gali būti dėl netinkamos konfigūracijos ar dėl ryšį pertraukusio užpuolėjo.</translation>
+<translation id="6484547507342500969">Šiam serveriui nepavyko patvirtinti, kad tai yra <ph name="DOMAIN"/>, nes jis naudoja saugos sertifikatą, kuris nėra patikimas naršyklėje „Crux“ arba jūsų žiniatinklio srauto šifruotės sistemos konfigūracijoje. Taip gali būti dėl netinkamos konfigūracijos ar dėl ryšį pertraukusio užpuolėjo.</translation>
 <translation id="2628224721443278970">Prisijungti prie „Microsoft OneDrive“</translation>
 <translation id="2631059741268498165">Administratorius nustatė šio įrenginio vietą, kai jis buvo išjungtas. Jis vėl įgalintas ir paruoštas naudoti.</translation>
 <translation id="2634124572758952069">Nepavyko rasti <ph name="HOST_NAME"/> serverio IP adreso.</translation>
@@ -979,7 +979,7 @@ Kitu atveju tai bus užblokuota pagal jūsų privatumo nustatymus. Taip turinys,
 <translation id="2638070510549214427">Pažymėti kaip saugią</translation>
 <translation id="2638567100095052009">Įveskite @, jei norite ieškoti <ph name="FEATURED_SEARCH_LIST"/></translation>
 <translation id="2639739919103226564">Būsena:</translation>
-<translation id="2644219706149911059">Įkeliama į „Brave“ diską...</translation>
+<translation id="2644219706149911059">Įkeliama į „Crux“ diską...</translation>
 <translation id="2645435784669275700">ChromeOS</translation>
 <translation id="2647086987482648627">Audinys (pusiau blizgus)</translation>
 <translation id="264810637653812429">Nerasta jokių suderinamų įrenginių.</translation>
@@ -1041,7 +1041,7 @@ Kitu atveju tai bus užblokuota pagal jūsų privatumo nustatymus. Taip turinys,
 <translation id="2738771556149464852">Iki</translation>
 <translation id="2740531572673183784">Gerai</translation>
 <translation id="2750602117850059078">{COUNT,plural, =0{Nėra}=1{1 įgūdis}one{# įgūdis}few{# įgūdžiai}many{# įgūdžio}other{# įgūdžių}}</translation>
-<translation id="2757727729385895652">Įkeliamą tiek failų: <ph name="COUNT"/> į „Brave“ diską</translation>
+<translation id="2757727729385895652">Įkeliamą tiek failų: <ph name="COUNT"/> į „Crux“ diską</translation>
 <translation id="2759299890026163685">Prieš bandydami dar kartą įsitikinkite, kad interneto ryšys stabilus</translation>
 <translation id="2759825833388495838">užpildyti „<ph name="APP_NAME"/>“ slaptažodį</translation>
 <translation id="2760805590727089264">mm / MM</translation>
@@ -1177,7 +1177,7 @@ Kitu atveju tai bus užblokuota pagal jūsų privatumo nustatymus. Taip turinys,
 <translation id="3030331669969285614">Šios žymos užkerta kelią gedimą sukeliančiam pakeitimui arba jį panaikina ir yra pasiekiamos tik ribotą laiką.</translation>
 <translation id="1164711204843767765">Namų adresas gali padėti atlikti užduotis „Crux“ paslaugose, pvz., gauti aktualesnių paieškos rezultatų ir nuorodų „Crux“ žemėlapiuose. Galite redaguoti arba ištrinti adresą <ph name="BEGIN_LINK"/>„Crux“ paskyroje <ph name="ACCOUNT"/><ph name="END_LINK"/>.</translation>
 <translation id="3033777742142108756">Kol kas leidžiama naudoti judesio ir šviesos jutiklius</translation>
-<translation id="853276203654056047">„Crux“ paieška naršyklėje „Crux“</translation>
+<translation id="232214647395863915">„Crux“ paieška naršyklėje „Crux“</translation>
 <translation id="3034526003882782781">Slinkimas ir mastelio keitimas leidžiamas</translation>
 <translation id="3037177537145227281">Kaina stebima</translation>
 <translation id="3037605927509011580">Oi!</translation>
@@ -1430,7 +1430,7 @@ Jei norite paslėpti mokėjimo vėliau parinktis, eikite į <ph name="BEGIN_LINK
 <translation id="3461824795358126837">Paryškinimo žymeklis</translation>
 <translation id="3462200631372590220">Slėpti išsamią informaciją</translation>
 <translation id="4022994569606205921"><ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, paspauskite „Enter“, jei norite paklausti „Crux“ apie šį puslapį</translation>
-<translation id="3465972433695735758">Šis PDF failas nepasiekiamas. Tekstas išskirtas pagal „Brave“ DI</translation>
+<translation id="3465972433695735758">Šis PDF failas nepasiekiamas. Tekstas išskirtas pagal „Crux“ DI</translation>
 <translation id="3468054117417088249">Šiuo metu atidarytas „<ph name="TAB_SWITCH_SUFFIX"/>“. Paspauskite skirtuką, tada „Enter“, kad perjungtumėte į atidarytą skirtuką</translation>
 <translation id="3472469028191701821">Atidaroma naujame skirtuke</translation>
 <translation id="1580571216315407285">Mygtukas „Tinkinti šriftus naršyklėje „Crux“; suaktyvinkite, kad galėtumėte tinkinti šriftų dydį ir šriftų šeimas naršyklėje „Crux“</translation>
@@ -1600,7 +1600,7 @@ Jei norite paslėpti mokėjimo vėliau parinktis, eikite į <ph name="BEGIN_LINK
 <translation id="3519972404343956940">„Crux“ naršyklėje nebebus reikalaujama piršto atspaudo, kad būtų galima automatiškai užpildyti slaptažodžius</translation>
 <translation id="3729811201279509483">Skirtukų pridėjimas neautomatiškai</translation>
 <translation id="3732370487905329239">Numatyta pristatymo data</translation>
-<translation id="8656776619448807468">„Brave“ naršyklė bando užpildyti jūsų neskelbtiną informaciją programoje „<ph name="APP_NAME"/>“.</translation>
+<translation id="8656776619448807468">„Crux“ naršyklė bando užpildyti jūsų neskelbtiną informaciją programoje „<ph name="APP_NAME"/>“.</translation>
 <translation id="3738166223076830879">Jūsų naršyklę tvarko jūsų administratorius.</translation>
 <translation id="3739842843727261045">Spustelėjus mygtuką „Patinka“ pateikiamas atsiliepimas, kad jums patinka šie rezultatai</translation>
 <translation id="3740447166056383374">Prieš kopijuojant reikia peržiūrėti</translation>
@@ -1786,7 +1786,7 @@ Jei norite paslėpti mokėjimo vėliau parinktis, eikite į <ph name="BEGIN_LINK
 <translation id="4059523390906550209">Sužinokite daugiau apie neskelbtinų duomenų apsaugą</translation>
 <translation id="4060883793524802469">Pašalinti iš lentelių</translation>
 <translation id="4061573458783426621">Nepavyko išsaugoti nuskaityto dokumento „OneDrive“</translation>
-<translation id="7022955130848497285">„Brave“ nori patvirtinti jūsų tapatybę prieš jums keičiant nustatymus</translation>
+<translation id="7022955130848497285">„Crux“ nori patvirtinti jūsų tapatybę prieš jums keičiant nustatymus</translation>
 <translation id="4067774859633143413">Jei norite išeiti iš viso ekrano režimo ir peržiūrėti atsisiuntimą, paspauskite ir palaikykite |<ph name="ACCELERATOR"/>|</translation>
 <translation id="4067947977115446013">Tinkamo adreso pridėjimas</translation>
 <translation id="4072486802667267160">Apdorojant jūsų užsakymą įvyko klaida. Bandykite dar kartą.</translation>
@@ -1843,7 +1843,7 @@ Jei norite paslėpti mokėjimo vėliau parinktis, eikite į <ph name="BEGIN_LINK
 <translation id="4140905530744469899">Profilio ID:</translation>
 <translation id="4142935452406587478">10 dėklas</translation>
 <translation id="4143568335933115324">Atvykimo oro uostas</translation>
-<translation id="4147897805161313378">„Brave“ nuotraukos</translation>
+<translation id="4147897805161313378">„Crux“ nuotraukos</translation>
 <translation id="4148925816941278100">American Express</translation>
 <translation id="4150099059797363385">Nr. 4 kinietiškas vokas</translation>
 <translation id="4152318981910038897">{COUNT,plural, =1{1 psl.}one{{COUNT} psl.}few{{COUNT} psl.}many{{COUNT} psl.}other{{COUNT} psl}}</translation>
@@ -1877,7 +1877,7 @@ Jei norite paslėpti mokėjimo vėliau parinktis, eikite į <ph name="BEGIN_LINK
 <translation id="4202554117186904723">Penktas ritinėlis</translation>
 <translation id="4203769790323223880">Fotoaparatas neleidžiamas</translation>
 <translation id="4203896806696719780"><ph name="BEGIN_LINK"/>Patikrinti užkardos ir antivirusinės sistemos konfigūracijas<ph name="END_LINK"/></translation>
-<translation id="4207195957038009075">„Brave“ disko</translation>
+<translation id="4207195957038009075">„Crux“ disko</translation>
 <translation id="4208390505124702064">Ieškoti <ph name="SITE_NAME"/></translation>
 <translation id="4209092469652827314">Didelis</translation>
 <translation id="4210602799576081649">Patvirtinimo kodas baigė galioti, pateikite užklausą dėl naujo kodo</translation>
@@ -2058,7 +2058,7 @@ Jei norite paslėpti mokėjimo vėliau parinktis, eikite į <ph name="BEGIN_LINK
 <translation id="4506599922270137252">Susisiekti su sistemos administratoriumi</translation>
 <translation id="4506763601327080673">Sukurk struktūrinį temų ir potemių sąrašą</translation>
 <translation id="450710068430902550">Bendrinimas su administratoriumi</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, paspauskite tabuliavimo klavišą, tada – „Enter“, kad šis puslapis būtų išverstas naudojant „Brave“ vertėją</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, paspauskite tabuliavimo klavišą, tada – „Enter“, kad šis puslapis būtų išverstas naudojant „Crux“ vertėją</translation>
 <translation id="4510703642214459906">Vieta</translation>
 <translation id="8858345265077415689">Kortelės ir adresai naudojami iš „Crux“ ir jūsų „Crux“ paskyros (<ph name="ACCOUNT_EMAIL"/>). Galite juos tvarkyti skiltyje <ph name="BEGIN_LINK"/>Nustatymai<ph name="END_LINK"/>.</translation>
 <translation id="451601984112574365">3 žalia</translation>
@@ -2125,7 +2125,7 @@ Jei norite paslėpti mokėjimo vėliau parinktis, eikite į <ph name="BEGIN_LINK
 <translation id="4652266463001779298">Neleidžiama</translation>
 <translation id="4652440160515225514">Jūsų organizacija užblokavo šią svetainę, nes ji pažeidžia politiką.</translation>
 <translation id="4658638640878098064">Sankabėlė viršuje kairėje</translation>
-<translation id="4658801711339831733">Nuskaitytas vaizdas išsaugotas „Brave“ diske</translation>
+<translation id="4658801711339831733">Nuskaitytas vaizdas išsaugotas „Crux“ diske</translation>
 <translation id="4660592918803576381">Atidaryti Diske</translation>
 <translation id="4660780573807106293">Gali būti prašoma naudoti judesio ir šviesos jutiklius</translation>
 <translation id="4661010630350489875">Skrydžio numeris</translation>
@@ -2272,7 +2272,7 @@ Jei norite paslėpti mokėjimo vėliau parinktis, eikite į <ph name="BEGIN_LINK
 <translation id="4881808915112408168">24 x 31,5 col.</translation>
 <translation id="4882314601499260499">Netaikoma jokia naudotojo politika. Kad galėtumėte pridėti naudotojo politiką, organizacija turi <ph name="LINK_BEGIN"/>patvirtinti domeną<ph name="LINK_END"/>.</translation>
 <translation id="4885256590493466218">Mokėti naudojant <ph name="CARD_DETAIL"/> atsiskaitant</translation>
-<translation id="4300808005160908299">Naršyklė „Brave“ nori patvirtinti jūsų tapatybę, prieš jums pakeičiant nustatymus</translation>
+<translation id="4300808005160908299">Naršyklė „Crux“ nori patvirtinti jūsų tapatybę, prieš jums pakeičiant nustatymus</translation>
 <translation id="4887406273302438710">Slaptažodžių apsauga naudojant „Windows Hello“</translation>
 <translation id="4887435305021446590">Atidaryti „Gmail“</translation>
 <translation id="4887785555357166111">Išsaugoti vaizdo įrašo rėmelį</translation>
@@ -2341,7 +2341,7 @@ Jei norite paslėpti mokėjimo vėliau parinktis, eikite į <ph name="BEGIN_LINK
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>, paspauskite tabuliavimo klavišą, tada – „Enter“, kad galėtumėte tvarkyti svetainių paiešką ir numatytąjį paieškos variklį.</translation>
 <translation id="4996709766489151157">Užpildyta kontaktinė informacija</translation>
 <translation id="4998950033665438990">Vienpusis</translation>
-<translation id="2033688757301422080">„Brave“ paieškos DI režimas</translation>
+<translation id="2438159095029543373">„Crux“ paieškos DI režimas</translation>
 <translation id="5001338033791319371">Jei norite išeiti iš viso ekrano režimo ir peržiūrėti atsisiuntimą, vilkite nuo viršaus ir palieskite mygtuką „Atgal“</translation>
 <translation id="5001526427543320409">Trečiųjų šalių slapukai</translation>
 <translation id="5007344584818503324">Bendrinamų skirtukų grupių veikla</translation>
@@ -2402,7 +2402,7 @@ Jei norite paslėpti mokėjimo vėliau parinktis, eikite į <ph name="BEGIN_LINK
 <translation id="5089810972385038852">Valstija</translation>
 <translation id="5093232627742069661">Z formos perlenkimas</translation>
 <translation id="5093417502834168387">Nepavyksta prisijungti? Išbandykite kitą metodą</translation>
-<translation id="4906192414477726331">Šiam serveriui nepavyko patvirtinti, kad tai yra <ph name="DOMAIN"/>; jo saugos sertifikatas nėra patikimas „Brave“. Taip gali nutikti dėl netinkamos konfigūracijos ar dėl ryšį pertraukusio užgrobėjo.</translation>
+<translation id="4906192414477726331">Šiam serveriui nepavyko patvirtinti, kad tai yra <ph name="DOMAIN"/>; jo saugos sertifikatas nėra patikimas „Crux“. Taip gali nutikti dėl netinkamos konfigūracijos ar dėl ryšį pertraukusio užgrobėjo.</translation>
 <translation id="5096066272198024688">Informacija išsaugoma...</translation>
 <translation id="5097099694988056070">Įrenginio statistika, pvz., centrinio procesoriaus / laisvosios prieigos atminties naudojimas</translation>
 <translation id="5097468150760963273">27 x 39 col.</translation>
@@ -2420,7 +2420,7 @@ Jei norite paslėpti mokėjimo vėliau parinktis, eikite į <ph name="BEGIN_LINK
 <translation id="5115232566827194440">Apribotos valdomos svečio sesijos nepaisymas</translation>
 <translation id="5115563688576182185">(64 bitų)</translation>
 <translation id="5116015291385561204">Patvirtinkite savo tapatybę, kad galėtumėte automatiškai užpildyti neskelbtiną informaciją</translation>
-<translation id="2995025030822668865">„Brave“ paieška šoniniame skydelyje</translation>
+<translation id="6694370391229642074">„Crux“ paieška šoniniame skydelyje</translation>
 <translation id="5122786942953798871">Vokas (medvilninis)</translation>
 <translation id="5123063207673082822">Savaitgalis</translation>
 <translation id="5124797626438336458">Funkcijos „Pirkite dabar, mokėkite vėliau“ klaidos ekranas atidarytas per pusę ekrano aukščio.</translation>
@@ -2665,7 +2665,7 @@ Jei norite paslėpti mokėjimo vėliau parinktis, eikite į <ph name="BEGIN_LINK
 <translation id="5523588073846127669">Prekybininkas nepriima šios virtualios kortelės</translation>
 <translation id="5524476634211040742">Sužinokite daugiau apie DI ir privatumą</translation>
 <translation id="5525755241743357906">Failas nukopijuotas arba perkeltas</translation>
-<translation id="5526617258931667850"><ph name="MANAGE_CHROMEOS_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>, paspauskite tabuliavimo klavišą, tada „Enter“, jei norite suasmeninti pritaikomumo įrankius „Brave“ OS nustatymuose</translation>
+<translation id="5526617258931667850"><ph name="MANAGE_CHROMEOS_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>, paspauskite tabuliavimo klavišą, tada „Enter“, jei norite suasmeninti pritaikomumo įrankius „Crux“ OS nustatymuose</translation>
 <translation id="55293785478302737">Kraštų sukabinimas</translation>
 <translation id="5534785731327961487">Dabar geras pasiūlymas</translation>
 <translation id="5536471014287260753">{DOMAIN_COUNT,plural, =1{ir dar vienos svetainės (daugiau sinchronizuotuose įrenginiuose)}one{ir dar # svetainės (daugiau sinchronizuotuose įrenginiuose)}few{ir dar # svetainių (daugiau sinchronizuotuose įrenginiuose)}many{ir dar # svetainės (daugiau sinchronizuotuose įrenginiuose)}other{ir dar # svetainių (daugiau sinchronizuotuose įrenginiuose)}}</translation>
@@ -2720,7 +2720,7 @@ Jei norite paslėpti mokėjimo vėliau parinktis, eikite į <ph name="BEGIN_LINK
 <translation id="5610142619324316209">Patikrinti ryšį</translation>
 <translation id="5610807607761827392">Korteles ir adresus galite tvarkyti skiltyje <ph name="BEGIN_LINK"/>Nustatymai<ph name="END_LINK"/>.</translation>
 <translation id="5611398002774823980">Išsaugoti paskyroje</translation>
-<translation id="2012723355262040739">Verskite šį puslapį naudodami „Brave“ vertėją</translation>
+<translation id="970639264920395051">Verskite šį puslapį naudodami „Crux“ vertėją</translation>
 <translation id="5612720917913232150"><ph name="URL"/> nori naudoti kompiuterio vietovę</translation>
 <translation id="5613117810542399920">Komentaras grąžintas</translation>
 <translation id="5613958591683399697">Paklauskite „<ph name="ENGINE_NAME"/>“</translation>
@@ -2878,7 +2878,7 @@ Jei norite paslėpti mokėjimo vėliau parinktis, eikite į <ph name="BEGIN_LINK
 <translation id="6041757544816602030">Jei norite gauti istoriją iš kitų įrenginių, patvirtinkite savo tapatybę ir sinchronizuokite istoriją bei skirtukus. Galite bet kada sustabdyti sinchronizavimą skiltyje „Nustatymai“. „Crux“ gali suasmeninti Paiešką ir kitas paslaugas pagal jūsų istoriją.</translation>
 <translation id="5895138241574237353">Paleisti iš naujo</translation>
 <translation id="5895187275912066135">Išduota</translation>
-<translation id="3476147989326158506">„Brave“ bando rodyti neskelbtiną informaciją</translation>
+<translation id="3476147989326158506">„Crux“ bando rodyti neskelbtiną informaciją</translation>
 <translation id="5898767305816764989">Mygtukas „Patinka“; paspauskite „Enter“, kad pateiktumėte atsiliepimą apie tai, jog jums patinka, <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/></translation>
 <translation id="5901630391730855834">Geltona</translation>
 <translation id="5902204772823742902">Saugiai pridėkite vairuotojo pažymėjimo duomenis prie „Google Wallet“</translation>
@@ -3014,8 +3014,8 @@ Jei norite paslėpti mokėjimo vėliau parinktis, eikite į <ph name="BEGIN_LINK
 <translation id="6107864469867367783"><ph name="USER_DISPLAY_NAME"/> pakeitė grupės pavadinimą</translation>
 <translation id="6107924765192360631">Tiesiog pradėkite nuo kelių žodžių ar pirmojo juodraščio, kad gautumėte rašymo pasiūlymų.</translation>
 <translation id="6108580855199168381">Išsami sertifikato informacija</translation>
-<translation id="5539282829066374332">Paieškos variklis sistemoje „Brave“</translation>
-<translation id="1715537866439612181">Jūsų paieškos, geriausios atitiktys ir jų puslapių turinys siunčiami „Brave“ ir juos gali matyti tikrinantys žmonės, siekiant patobulinti šią funkciją.</translation>
+<translation id="5539282829066374332">Paieškos variklis sistemoje „Crux“</translation>
+<translation id="1715537866439612181">Jūsų paieškos, geriausios atitiktys ir jų puslapių turinys siunčiami „Crux“ ir juos gali matyti tikrinantys žmonės, siekiant patobulinti šią funkciją.</translation>
 <translation id="6111759749003439722">Gali būti prašoma pasiekti kitas programas ir paslaugas šiame įrenginyje</translation>
 <translation id="6116338172782435947">Peržiūrėti tekstą ir vaizdus, nukopijuotus į iškarpinę</translation>
 <translation id="2868380139519744269">Mygtukas „Tvarkyti duomenis paskyroje“; suaktyvinkite, kad galėtumėte tvarkyti, kokią „Crux“ informaciją išsaugote „Crux“ paskyroje</translation>
@@ -3051,8 +3051,8 @@ Jei norite paslėpti mokėjimo vėliau parinktis, eikite į <ph name="BEGIN_LINK
 <translation id="6165508094623778733">Sužinokite daugiau</translation>
 <translation id="6167577165590485365">Paskutinis bandymas gauti:</translation>
 <translation id="6171968084616623939">„<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>“ nėra tinkama vertė.</translation>
-<translation id="1057223975912338979">„Brave“ bando patvirtinti jūsų tapatybę, kad galėtų užpildyti mokėjimo informaciją.</translation>
-<translation id="6175423614837252320">Nuotrauka išsaugota „Brave“ diske</translation>
+<translation id="1057223975912338979">„Crux“ bando patvirtinti jūsų tapatybę, kad galėtų užpildyti mokėjimo informaciją.</translation>
+<translation id="6175423614837252320">Nuotrauka išsaugota „Crux“ diske</translation>
 <translation id="6176387967264100435">Tai yra didelė kaina</translation>
 <translation id="6177128806592000436">Ryšys su šia svetaine nėra saugus</translation>
 <translation id="6177531123306197852">C2 vokas</translation>
@@ -3075,7 +3075,7 @@ Jei norite paslėpti mokėjimo vėliau parinktis, eikite į <ph name="BEGIN_LINK
 <translation id="5409983246084597965">Pašalinti adresą iš „Crux“?</translation>
 <translation id="622039917539443112">Lygiagretus perlenkimas</translation>
 <translation id="6221286101741304627">Jei norite išeiti iš viso ekrano režimo, paspauskite |<ph name="ACCELERATOR"/>|</translation>
-<translation id="5286511760116495417">Ar norite išsaugoti šios kortelės informaciją „Brave“ paskyroje?</translation>
+<translation id="5286511760116495417">Ar norite išsaugoti šios kortelės informaciją „Crux“ paskyroje?</translation>
 <translation id="6222527803348563979">Laiškinis popierius</translation>
 <translation id="62231116988543150">Įdiegti žiniatinklio programas</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>, paspauskite tabuliavimo klavišą, tada – „Enter“, jei norite suasmeninti pritaikomumo įrankius „Crux“ nustatymuose</translation>
@@ -3111,7 +3111,7 @@ Jei norite paslėpti mokėjimo vėliau parinktis, eikite į <ph name="BEGIN_LINK
 <translation id="6271264012613848937">Jums uždrausta lankytis svetainėje <ph name="URL"/> dėl organizacijos politikos. Jei tai netikėta, susisiekite su administratoriumi.</translation>
 <translation id="2875574153935231812">Tęsti veiksmus, norint matyti atitinkamą veiklą „Crux“ istorijoje</translation>
 <translation id="6874869344264227608">„Crux“ naujinys</translation>
-<translation id="6278015583149890680">„Brave“ disko ir „OneDrive“</translation>
+<translation id="6278015583149890680">„Crux“ disko ir „OneDrive“</translation>
 <translation id="6279228081537458128">Mokėti vėliau</translation>
 <translation id="6280223929691119688">Negalima pristatyti šiuo adresu. Pasirinkite kitą adresą.</translation>
 <translation id="6284292079994426700">26 x 38 col.</translation>
@@ -3266,7 +3266,7 @@ Jei norite paslėpti mokėjimo vėliau parinktis, eikite į <ph name="BEGIN_LINK
 <translation id="9367290439578262">Mygtukas „Tvarkyti pritaikomumo nustatymus“; suaktyvinkite, kad suasmenintumėte pritaikomumo įrankius „Crux“ nustatymuose</translation>
 <translation id="6529173248185917884">Septintas ritinėlis</translation>
 <translation id="6529602333819889595">&amp;Ištrinti dar kartą</translation>
-<translation id="6532101170117367231">Išsaugoti „Brave“ diske</translation>
+<translation id="6532101170117367231">Išsaugoti „Crux“ diske</translation>
 <translation id="6535903140035956341">fotoaparato failus ir atsisiuntimus</translation>
 <translation id="6536221421038631327">Pašalinus „Passpoint“ prenumeratą iš „<ph name="DEVICE_TYPE"/>“ bus pašalinti susiję tinklai. Susisiekite su „<ph name="FRIENDLY_NAME"/>“ ir atlikite prenumeratos plano pakeitimus. <ph name="LEARN_MORE"/></translation>
 <translation id="6539092367496845964">Įvyko klaida. Vėliau bandykite dar kartą.</translation>
@@ -3288,7 +3288,7 @@ Jei norite paslėpti mokėjimo vėliau parinktis, eikite į <ph name="BEGIN_LINK
 <translation id="4826217201892043009">Mygtukas „Tvarkyti mokėjimo metodus“; suaktyvinkite, kad būtų galima tvarkyti mokėjimų ir kredito kortelės informaciją „Crux“ nustatymuose</translation>
 <translation id="6569060085658103619">Peržiūrite plėtinio puslapį</translation>
 <translation id="6573200754375280815">Dvi skylės dešinėje</translation>
-<translation id="2679746641101586196">„Brave“ bando užpildyti jūsų neskelbtiną informaciją programoje „<ph name="APP_NAME"/>“.</translation>
+<translation id="2679746641101586196">„Crux“ bando užpildyti jūsų neskelbtiną informaciją programoje „<ph name="APP_NAME"/>“.</translation>
 <translation id="6578434528542148658">Netinkamas plėtinio ID.</translation>
 <translation id="6048680885549064377">Svetainės, kurioje bandėte apsilankyti, atakos vykdytojai gali įdiegti žalingą programinę įrangą, kuri vagia arba ištrina informaciją, pvz., slaptažodžius, nuotraukas, pranešimus ar kredito kortelių numerius. „Crux“ primygtinai rekomenduoja vėl naudoti saugos režimą. <ph name="BEGIN_LEARN_MORE_LINK"/>Sužinokite daugiau apie šį perspėjimą<ph name="END_LEARN_MORE_LINK"/>.</translation>
 <translation id="6583309742916093092">Saugoma „Google Wallet“</translation>
@@ -3338,8 +3338,8 @@ Jei norite paslėpti mokėjimo vėliau parinktis, eikite į <ph name="BEGIN_LINK
 <translation id="6670729408462528018">Galerija</translation>
 <translation id="6675846980676550611">AR neleidžiama</translation>
 <translation id="6677738644213083042">Perjungti į šį skirtuką</translation>
-<translation id="7691784300114873847">„Brave“ naršyklė bando užpildyti jūsų slaptažodį programoje „<ph name="APP_NAME"/>“.</translation>
-<translation id="668132230070712111">Vaizdo įrašas išsaugotas „Brave“ diske</translation>
+<translation id="7691784300114873847">„Crux“ naršyklė bando užpildyti jūsų slaptažodį programoje „<ph name="APP_NAME"/>“.</translation>
+<translation id="668132230070712111">Vaizdo įrašas išsaugotas „Crux“ diske</translation>
 <translation id="6681790815630918386">CVC išsaugotas</translation>
 <translation id="6687230248707087982">Vokas (paprastas)</translation>
 <translation id="6687335167692595844">Reikia nurodyti šrifto dydį</translation>
@@ -3523,7 +3523,7 @@ Jei norite paslėpti mokėjimo vėliau parinktis, eikite į <ph name="BEGIN_LINK
 <translation id="6973988895180423160">3,5 x 5 col.</translation>
 <translation id="6976229914347655621">Organizacijos reikalaujami plėtiniai liks įjungti; daugiau informacijos rasite adresu <ph name="BEGIN_LINK"/>chrome://extensions<ph name="END_LINK"/></translation>
 <translation id="6978236010531171013">Vis tiek bendrinti</translation>
-<translation id="6979158407327259162">„Brave“ diskas</translation>
+<translation id="6979158407327259162">„Crux“ diskas</translation>
 <translation id="6979440798594660689">Nutildyti (numatytasis)</translation>
 <translation id="6983783921975806247">Registruotas OID</translation>
 <translation id="6984095691972094111">Bandau išmokti naują kalbą. Sukurk testą, kuris padėtų man pasitikrinti žodyno ir gramatikos žinias</translation>
@@ -3819,7 +3819,7 @@ Papildoma išsami informacija:
 <translation id="7485870689360869515">Nerasta jokių duomenų.</translation>
 <translation id="7486880426035242089">„OneDrive“</translation>
 <translation id="7489255442002627311">„<ph name="BNPL_ISSUER_NAME"/>“ patikrins, ar atitinkate reikalavimus (tai neturės įtakos jūsų kreditingumo balui). Jei paraiška bus patvirtinta, „<ph name="BNPL_ISSUER_NAME"/>“ pasiūlys rinktis iš mokėjimo planų ir užbaigti pirkimą.</translation>
-<translation id="7489919936111034362">Jūsų „Brave“ disko saugykla yra pilna</translation>
+<translation id="7489919936111034362">Jūsų „Crux“ disko saugykla yra pilna</translation>
 <translation id="7490622939531327327">Išmanesnis formos supratimas</translation>
 <translation id="7495528107193238112">Šis turinys užblokuotas. Susisiekite su svetainės savininku, kad išspręstų problemą.</translation>
 <translation id="3175106251313302371">Kai perkate naršyklėje „Crux“, pateikiamos el. piniginės ir „Pix“ parinktys</translation>
@@ -3865,7 +3865,7 @@ Papildoma išsami informacija:
 <translation id="7561202748196702434">naršote izoliuotu režimu</translation>
 <translation id="7561784249784255101">Skaitmeninis universalus diskas</translation>
 <translation id="7567204685887185387">Šiam serveriui nepavyko patvirtinti, kad tai yra <ph name="DOMAIN"/>; jo saugos sertifikatas gali būti neteisėtai išduotas. Taip gali nutikti dėl netinkamos konfigūracijos ar dėl ryšį pertraukusio užgrobėjo.</translation>
-<translation id="8661288256654172117">„Brave“ bando užpildyti jūsų slaptažodį programoje „<ph name="APP_NAME"/>“.</translation>
+<translation id="8661288256654172117">„Crux“ bando užpildyti jūsų slaptažodį programoje „<ph name="APP_NAME"/>“.</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{Nėra}=1{Vienas skirtukas šiame įrenginyje}one{# skirtukas šiame įrenginyje}few{# skirtukai šiame įrenginyje}many{# skirtuko šiame įrenginyje}other{# skirtukų šiame įrenginyje}}</translation>
 <translation id="7569983096843329377">Juoda</translation>
 <translation id="7570524564113479209">Atnaujinkite asmens tapatybės kortelę sistemoje „Google Wallet“</translation>
@@ -3881,7 +3881,7 @@ Papildoma išsami informacija:
 <translation id="7584287158780898016">Kainų stebėjimo įspėjimų įgalinimas</translation>
 <translation id="7586676035079382730">Pranešimai neleidžiami</translation>
 <translation id="7588707273764747927">Veidrodinis atspaudas</translation>
-<translation id="8492508688553753267">„Brave“ paskyroje gali būti jūsų <ph name="BEGIN_LINK_GAA"/>„Gemini Apps“ veikla<ph name="END_LINK_GAA"/></translation>
+<translation id="8492508688553753267">„Crux“ paskyroje gali būti jūsų <ph name="BEGIN_LINK_GAA"/>„Gemini Apps“ veikla<ph name="END_LINK_GAA"/></translation>
 <translation id="7591288787774558753">Bendrinti konfidencialų turinį?</translation>
 <translation id="7591636454931265313"><ph name="EMBEDDED_URL"/> nori naudoti slapukus ir svetainės duomenis <ph name="TOP_LEVEL_URL"/></translation>
 <translation id="7592362899630581445">Serverio sertifikatas pažeidžia pavadinimų apribojimus.</translation>
@@ -4171,7 +4171,7 @@ Papildoma išsami informacija:
 <translation id="880462013002041973">Greitai sukurkite naują „Crux“ skaičiuoklę</translation>
 <translation id="8075898834294118863">Tvarkyti svetainių nustatymus</translation>
 <translation id="8076492880354921740">Skirtukai</translation>
-<translation id="546884209099464360">„Brave“ paskyroje gali būti kito tipo naršymo istorijos, kuri pasiekiama adresu <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, pvz., <ph name="BEGIN_LINK_GAA"/>„Gemini Apps“ veikla<ph name="END_LINK_GAA"/></translation>
+<translation id="546884209099464360">„Crux“ paskyroje gali būti kito tipo naršymo istorijos, kuri pasiekiama adresu <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, pvz., <ph name="BEGIN_LINK_GAA"/>„Gemini Apps“ veikla<ph name="END_LINK_GAA"/></translation>
 <translation id="8077465698530018904">Pašalinti pasirinktą sritį</translation>
 <translation id="8077669823243888800">Nr. 8 kinietiškas vokas</translation>
 <translation id="8078006011486731853">{0,plural, =1{Įkelti konfidencialų failą?}one{Įkelti konfidencialius failus?}few{Įkelti konfidencialius failus?}many{Įkelti konfidencialius failus?}other{Įkelti konfidencialius failus?}}</translation>
@@ -4240,7 +4240,7 @@ Papildoma išsami informacija:
 <translation id="8199437620497683918">Optinis diskas (blizgus)</translation>
 <translation id="8202097416529803614">Užsakymo suvestinė</translation>
 <translation id="8202370299023114387">Konfliktas</translation>
-<translation id="912225951896594871">„Brave“ paieškos skydelis</translation>
+<translation id="5927072140642075206">„Crux“ paieškos skydelis</translation>
 <translation id="8208363704094329105">300 x 400 mm</translation>
 <translation id="8208629719488976364">Spausdinamų puslapių turinys ir informacija apie spausdintuvą siunčiami „Google Cloud“ arba trečiosioms šalims analizuoti. Pavyzdžiui, jie gali būti nuskaityti tikrinant, ar juose nėra neskelbtinų duomenų, ir saugomi atsižvelgiant į įmonės politiką bei matomi administratoriui.</translation>
 <translation id="8210490490377416373">Pasirinkite politikos pavadinimą</translation>
@@ -4268,7 +4268,7 @@ Papildoma išsami informacija:
 <translation id="8249296373107784235">Nutraukti</translation>
 <translation id="7166560490624753859">Šis adresas šiuo metu išsaugotas šiame įrenginyje. Jei norite jį naudoti „Crux“ produktuose, išsaugokite „Crux“ paskyroje (<ph name="ACCOUNT"/>).</translation>
 <translation id="8250533425540303610">Diegiama <ph name="LANGUAGE"/>...</translation>
-<translation id="8252991034201168845">Pritaikomumo nustatymų tvarkymo mygtukas; paspauskite „Enter“, kad suasmenintumėte pritaikomumo įrankius „Brave“ OS nustatymuose</translation>
+<translation id="8252991034201168845">Pritaikomumo nustatymų tvarkymo mygtukas; paspauskite „Enter“, kad suasmenintumėte pritaikomumo įrankius „Crux“ OS nustatymuose</translation>
 <translation id="8253091569723639551">Būtina pateikti atsiskaitymo adresą</translation>
 <translation id="8257387598443225809">Ši programa sukurta mobiliesiems įrenginiams</translation>
 <translation id="8258311291367036761">Ar gali padėti man ką nors sugalvoti?</translation>
@@ -4350,7 +4350,7 @@ Papildoma išsami informacija:
 <translation id="8371841335382565017">Rodyti perdavimo įrenginių sąrašą</translation>
 <translation id="8371889962595521444">Tinkinti šakniniai sertifikatai</translation>
 <translation id="8374636051559112948">Kinta</translation>
-<translation id="2790916299775928255">„Brave“ paieškos šoninis skydelis</translation>
+<translation id="3330264575743871593">„Crux“ paieškos šoninis skydelis</translation>
 <translation id="8377507422902936905">Užsakymai</translation>
 <translation id="837840316697671463">Jei nerandate failo įrenginyje, ieškokite jo „<ph name="CLOUD_PROVIDER"/>“.</translation>
 <translation id="8378714024927312812">Tvarko jūsų organizacija</translation>
@@ -4399,7 +4399,7 @@ Papildoma išsami informacija:
 <translation id="8449155699563577224">17 x 24 col.</translation>
 <translation id="8449836157089738489">Atidaryti viską naujoje skirtukų grupėje</translation>
 <translation id="8451518040456311377">Išsaugoti ir užpildyti asmens tapatybės dokumentus</translation>
-<translation id="1785963607001474601">Administratorius gali nuotoliniu būdu atlikti profilio ir naršyklės pakeitimų, analizuoti informaciją apie naršyklę pateikdamas ataskaitas ir atlikti kitas reikiamas užduotis. Veiklą šiame įrenginyje taip pat galima tvarkyti ne naršyklėje „Brave“.  <ph name="BEGIN_LINK"/>Sužinokite daugiau<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">Administratorius gali nuotoliniu būdu atlikti profilio ir naršyklės pakeitimų, analizuoti informaciją apie naršyklę pateikdamas ataskaitas ir atlikti kitas reikiamas užduotis. Veiklą šiame įrenginyje taip pat galima tvarkyti ne naršyklėje „Crux“.  <ph name="BEGIN_LINK"/>Sužinokite daugiau<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">Apatinis lapas uždarytas.</translation>
 <translation id="8456775115498700722">Dabar galite automatiškai užpildyti „<ph name="CARD_ISSUER_NAME"/>“ korteles, nes „<ph name="CARD_ISSUER_NAME"/>“ paskyra susieta su „Google Pay“.</translation>
 <translation id="8457125768502047971">Neribota</translation>
@@ -4568,7 +4568,7 @@ Papildoma išsami informacija:
 <translation id="8776789089819232268">Visi jūsų užsakymai</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">Kai pateikiate išmaniojo automatinio pildymo užklausą, naudojimo duomenys, užklausos ir puslapio išsamios informacijos duomenys bendrinami su „Crux“, kad būtų galima tobulinti automatinio pildymo funkciją</translation>
-<translation id="514805123051954646">Mygtukas „Versti puslapį“; suaktyvinkite, kad galėtumėte išversti šį puslapį naudodami „Brave“ vertėją</translation>
+<translation id="7291863172924635051">Mygtukas „Versti puslapį“; suaktyvinkite, kad galėtumėte išversti šį puslapį naudodami „Crux“ vertėją</translation>
 <translation id="8790007591277257123">&amp;Ištrinti dar kartą</translation>
 <translation id="8790668801880409584">Išsaugoti ir užpildyti kelionių informaciją</translation>
 <translation id="8792272652220298572">Plastikas (blizgus)</translation>
@@ -4624,7 +4624,7 @@ Papildoma išsami informacija:
 <translation id="8877356245007430672">Parenk grojaraštį pagal mano nuotaiką</translation>
 <translation id="888117890813270681">„<ph name="DATA_CONTROLS_RESTRICTION"/>“ negalima nustatyti kaip „<ph name="DATA_CONTROLS_LEVEL"/>“</translation>
 <translation id="888169490072887292">Rask šeimai pritaikytų restoranų su vaikų meniu</translation>
-<translation id="8883863364960302898">„Brave“ disko aplankas</translation>
+<translation id="8883863364960302898">„Crux“ disko aplankas</translation>
 <translation id="8884537526797090108">Negalima įrašyti konfidencialaus turinio</translation>
 <translation id="8889525327610245418">Atnaujinkite vairuotojo pažymėjimo duomenis sistemoje „Google Wallet“</translation>
 <translation id="8890516388109605451">Šaltiniai</translation>
@@ -4732,7 +4732,7 @@ Papildoma išsami informacija:
 <translation id="9073799351042754113">Pasirinkote išjungti šios svetainės saugos įspėjimus.</translation>
 <translation id="907426083053157749">„<ph name="MANUFACTURER"/>“ telefonas</translation>
 <translation id="9075717835386447447">1 gelsvai ruda</translation>
-<translation id="8582968438435503394">Kad būtų galima pateikti pasiūlymų ir patobulinti šią funkciją, puslapio URL ir turinys bendrinami su „Brave“. Bet kada galite pakeisti savo nuomonę ir <ph name="LEARN_MORE"/>.</translation>
+<translation id="8582968438435503394">Kad būtų galima pateikti pasiūlymų ir patobulinti šią funkciją, puslapio URL ir turinys bendrinami su „Crux“. Bet kada galite pakeisti savo nuomonę ir <ph name="LEARN_MORE"/>.</translation>
 <translation id="9078964945751709336">Būtina pateikti daugiau informacijos</translation>
 <translation id="9080712759204168376">Užsakymų suvestinė</translation>
 <translation id="908365381820697818">Dabar galite rasti ir užpildyti informaciją iš „Gmail“ ir kt.</translation>
@@ -4792,11 +4792,11 @@ Papildoma išsami informacija:
 <translation id="9173995187295789444">Nuskaitoma ieškant „Bluetooth“ įrenginių...</translation>
 <translation id="917450738466192189">Serverio sertifikatas negalioja.</translation>
 <translation id="9174917557437862841">Skirtuko perjungimo mygtukas; paspauskite „Enter“, kad perjungtumėte į šį skirtuką</translation>
-<translation id="9177283544810807743">Šis PDF failas nepasiekiamas. Tekstas išskiriamas pagal „Brave“ DI</translation>
+<translation id="9177283544810807743">Šis PDF failas nepasiekiamas. Tekstas išskiriamas pagal „Crux“ DI</translation>
 <translation id="3098241273721250508">Tvarkykite mokėjimų ir kredito kortelės informaciją „Crux“ nustatymuose</translation>
 <translation id="9179766227052716237">Jūsų organizacija sako: „<ph name="CUSTOM_MESSAGE"/>“</translation>
 <translation id="9179907736442194268">Gaukite įspėjimus el. paštu, jei kurioje nors svetainėje sumažės kaina.</translation>
-<translation id="9183302530794969518">„Brave“ dokumentai</translation>
+<translation id="9183302530794969518">„Crux“ dokumentai</translation>
 <translation id="9183425211371246419"><ph name="HOST_NAME"/> naudojamas nepalaikomas protokolas.</translation>
 <translation id="918454845714257218">Patikrinkite kodą, pateiktą <ph name="SIDE_OF_CARD"/>, ir bandykite dar kartą</translation>
 <translation id="6899018320627979903">Mygtukas „Nustatyti „Crux“ kaip numatytąją naršyklę“; suaktyvinkite, kad nustatytumėte „Crux“ kaip numatytąją sistemos naršyklę</translation>
@@ -4844,7 +4844,7 @@ Papildoma išsami informacija:
 <translation id="824628489823658384">Prieigos raktas • „Crux“ slaptažodžių tvarkyklė</translation>
 <translation id="952165179818196872">Pridėkite „<ph name="PROVIDER"/>“, kad galėtumėte mokėti neperjungę programų</translation>
 <translation id="955429569736351433">VR leidžiama</translation>
-<translation id="5304496750543377984">Šios politikos galite atsisakyti <ph name="BEGIN_LINK"/>„Brave“ sinchronizavimo funkcijos nustatymuose<ph name="END_LINK"/>.</translation>
+<translation id="6704202444804262781">Šios politikos galite atsisakyti <ph name="BEGIN_LINK"/>„Crux“ sinchronizavimo funkcijos nustatymuose<ph name="END_LINK"/>.</translation>
 <translation id="95721182352849470">2 geltona</translation>
 <translation id="958952958906914932">Daugiau skirtukų iš kitų įrenginių</translation>
 <translation id="961372935451193190">Skirtukai ir failai</translation>

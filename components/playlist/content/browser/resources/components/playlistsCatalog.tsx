@@ -22,7 +22,7 @@ import {
 import Icon from '@brave/nala/react/icon'
 import { color, spacing } from '@brave/nala/tokens/css/variables'
 
-import { Playlist } from 'gen/brave/components/playlist/core/common/mojom/playlist.mojom.m.js'
+import { Playlist } from 'gen/crux/components/playlist/core/common/mojom/playlist.mojom.m.js'
 
 import PlaylistInfo, { PlaylistName } from './playlistInfo'
 import { useSelector } from 'react-redux'

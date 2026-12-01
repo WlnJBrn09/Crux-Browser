@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/history/history_tab_helper.cc b/chrome/browser/history/history_tab_helper.cc
-index 90b18a1b274105dec4fb0252106192ccd946d161..7c674bca53994d76c7f7bd3e3d936b79e9d3a5e7 100644
+index 90b18a1b274105dec4fb0252106192ccd946d161..2331b6dff5597de402d3e9c337476bd6d2837d6a 100644
 --- a/chrome/browser/history/history_tab_helper.cc
 +++ b/chrome/browser/history/history_tab_helper.cc
 @@ -648,6 +648,9 @@ void HistoryTabHelper::TitleWasSet(NavigationEntry* entry) {
  }
  
  history::HistoryService* HistoryTabHelper::GetHistoryService() {
-+  if (BraveTabRequestedOffTheRecord(web_contents())) {
++  if (CruxTabRequestedOffTheRecord(web_contents())) {
 +    return nullptr;
 +  }
    Profile* profile =

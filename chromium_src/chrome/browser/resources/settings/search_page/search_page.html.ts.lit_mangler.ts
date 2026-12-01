@@ -23,7 +23,7 @@ mangle((root) => {
 }, (t) => t.text.includes('default-search-engine'))
 
 // Swap in our version of the search engine list dialog, which adds the
-// Brave search engine and the guest-mode "save choice" checkbox. It takes
+// Crux search engine and the guest-mode "save choice" checkbox. It takes
 // the same `searchEngines`/`close`/`search-engine-changed` bindings as
 // upstream's, so only the tag name needs to change.
 mangle((root) => {
@@ -52,5 +52,5 @@ mangle((root) => {
   }
   enginesSubpageTrigger.insertAdjacentHTML(
     'beforebegin',
-    '<settings-brave-search-page></settings-brave-search-page>')
+    '<settings-crux-search-page></settings-crux-search-page>')
 }, (t) => t.text.includes('enginesSubpageTrigger'))

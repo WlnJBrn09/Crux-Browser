@@ -5,7 +5,7 @@
 
 #include "third_party/blink/renderer/modules/eventsource/event_source.h"
 
-#include "brave/third_party/blink/renderer/core/farbling/brave_session_cache.h"
+#include "crux/third_party/blink/renderer/core/farbling/crux_session_cache.h"
 #include "third_party/blink/public/common/features.h"
 #include "third_party/blink/public/common/scheme_registry.h"
 #include "third_party/blink/public/platform/web_content_settings_client.h"
@@ -29,19 +29,19 @@
 namespace blink {
 
 void EventSource::ConnectTimerFired(TimerBase* timer_base) {
-  BraveConnect();
+  CruxConnect();
 }
 
-void EventSource::BraveConnect() {
+void EventSource::CruxConnect() {
   if (base::FeatureList::IsEnabled(blink::features::kRestrictEventSourcePool)) {
     ExecutionContext* execution_context = GetExecutionContext();
     const bool is_extension = CommonSchemeRegistry::IsExtensionScheme(
         execution_context->GetSecurityOrigin()->Protocol().Ascii());
     if (!is_extension &&
-        brave::GetBraveFarblingLevelFor(
+        crux::GetCruxFarblingLevelFor(
             execution_context,
-            ContentSettingsType::BRAVE_WEBCOMPAT_EVENT_SOURCE_POOL,
-            BraveFarblingLevel::OFF) != BraveFarblingLevel::OFF) {
+            ContentSettingsType::CRUX_WEBCOMPAT_EVENT_SOURCE_POOL,
+            CruxFarblingLevel::OFF) != CruxFarblingLevel::OFF) {
       event_source_in_use_tracker_ =
           ResourcePoolLimiter::GetInstance().IssueResourceInUseTracker(
               execution_context,

@@ -11,7 +11,7 @@ import { connect } from 'react-redux'
 import { GeneralInfo } from './generalInfo'
 import { Log } from './log'
 import { TorControlEvents } from './torControlEvents'
-import { Tabs } from 'brave-ui/components'
+import { Tabs } from 'crux-ui/components'
 
 // Utils
 import { getLocale } from '../../../../common/locale'

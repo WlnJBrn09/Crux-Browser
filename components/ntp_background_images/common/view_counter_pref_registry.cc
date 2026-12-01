@@ -3,20 +3,20 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ntp_background_images/common/view_counter_pref_registry.h"
+#include "crux/components/ntp_background_images/common/view_counter_pref_registry.h"
 
-#include "brave/components/brave_ads/buildflags/buildflags.h"
-#include "brave/components/ntp_background_images/common/infobar_constants.h"
-#include "brave/components/ntp_background_images/common/new_tab_takeover_disclosure_constants.h"
-#include "brave/components/ntp_background_images/common/pref_names.h"
-#include "brave/components/ntp_background_images/common/view_counter_pref_names.h"
+#include "crux/components/crux_ads/buildflags/buildflags.h"
+#include "crux/components/ntp_background_images/common/infobar_constants.h"
+#include "crux/components/ntp_background_images/common/new_tab_takeover_disclosure_constants.h"
+#include "crux/components/ntp_background_images/common/pref_names.h"
+#include "crux/components/ntp_background_images/common/view_counter_pref_names.h"
 #include "components/pref_registry/pref_registry_syncable.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/pref_service.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
-#include "brave/components/brave_ads/core/public/prefs/pref_names.h"
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+#if BUILDFLAG(ENABLE_CRUX_ADS)
+#include "crux/components/crux_ads/core/public/prefs/pref_names.h"
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
 
 namespace ntp_background_images {
 
@@ -24,28 +24,28 @@ namespace {
 
 // Added 09/2023.
 constexpr char kCountToNewTabTakeoverWallpaperPref[] =
-    "brave.count_to_branded_wallpaper";
+    "crux.count_to_branded_wallpaper";
 
 // Added 05/2025.
 // Migration was needed for the following reasons:
 // - Reset the counter as the infobar was incorrectly displayed due to a bug
 // - Changed preference name as part of using 'display' instead of 'show'
 constexpr char kNewTabTakeoverInfobarShowCount[] =
-    "brave.new_tab_page.new_tab_takeover_infobar_show_count";
+    "crux.new_tab_page.new_tab_takeover_infobar_show_count";
 
 // Added 11/2025.
 constexpr char kNewTabPageSuperReferralThemesOption[] =
-    "brave.new_tab_page.super_referral_themes_option";
+    "crux.new_tab_page.super_referral_themes_option";
 
 // Added 08/2026.
 constexpr char kObsoleteNewTabPageShowSponsoredImages[] =
-    "brave.new_tab_page.show_branded_background_image";
+    "crux.new_tab_page.show_branded_background_image";
 constexpr char kObsoleteNewTabPageShowSponsoredSites[] =
-    "brave.new_tab_page.show_sponsored_sites";
+    "crux.new_tab_page.show_sponsored_sites";
 
 // Added 09/2026.
 constexpr char kObsoleteNewTabPageSponsoredImagesSurveyPanelist[] =
-    "brave.new_tab_page.sponsored_images.survey_panelist";
+    "crux.new_tab_page.sponsored_images.survey_panelist";
 
 }  // namespace
 
@@ -96,15 +96,15 @@ void MigrateObsoleteProfilePrefs(PrefService* prefs) {
   prefs->ClearPref(kNewTabPageSuperReferralThemesOption);
 
   // Added 08/2026.
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
+#if BUILDFLAG(ENABLE_CRUX_ADS)
   if (prefs->HasPrefPath(kObsoleteNewTabPageShowSponsoredImages) ||
       prefs->HasPrefPath(kObsoleteNewTabPageShowSponsoredSites)) {
     prefs->SetBoolean(
-        brave_ads::prefs::kSponsoredEnabled,
+        crux_ads::prefs::kSponsoredEnabled,
         prefs->GetBoolean(kObsoleteNewTabPageShowSponsoredImages) &&
             prefs->GetBoolean(kObsoleteNewTabPageShowSponsoredSites));
   }
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
   prefs->ClearPref(kObsoleteNewTabPageShowSponsoredImages);
   prefs->ClearPref(kObsoleteNewTabPageShowSponsoredSites);
 

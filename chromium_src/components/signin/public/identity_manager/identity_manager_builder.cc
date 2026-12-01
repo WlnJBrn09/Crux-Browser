@@ -12,7 +12,7 @@
 #undef BuildIdentityManagerInitParameters
 #undef BuildIdentityManager
 
-#include "brave/components/signin/internal/identity_manager/brave_primary_account_mutator_impl.h"
+#include "crux/components/signin/internal/identity_manager/crux_primary_account_mutator_impl.h"
 #include "components/signin/public/identity_manager/identity_manager.h"
 
 namespace signin {
@@ -23,7 +23,7 @@ IdentityManager::InitParameters BuildIdentityManagerInitParameters(
       BuildIdentityManagerInitParameters_ChromiumImpl(params);
 
   init_params.primary_account_mutator =
-      std::make_unique<BravePrimaryAccountMutatorImpl>(
+      std::make_unique<CruxPrimaryAccountMutatorImpl>(
           init_params.account_tracker_service.get(),
           init_params.primary_account_manager.get(), params->pref_service,
           params->signin_client);

@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/tools/memory_storage_tool.h"
+#include "crux/components/ai_chat/core/browser/tools/memory_storage_tool.h"
 
 #include <memory>
 #include <string>
@@ -11,9 +11,9 @@
 #include "base/test/task_environment.h"
 #include "base/test/test_future.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/browser/tools/tool.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/browser/tools/tool.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
 #include "build/build_config.h"
 #include "build/buildflag.h"
 #include "components/prefs/testing_pref_service.h"
@@ -56,7 +56,7 @@ TEST_F(MemoryStorageToolTest, UseTool_ValidInput) {
 
   // Verify memory was stored in prefs
   const base::ListValue& memories =
-      pref_service_.GetList(prefs::kBraveAIChatUserMemories);
+      pref_service_.GetList(prefs::kCruxAIChatUserMemories);
   ASSERT_EQ(memories.size(), 1u);
   EXPECT_EQ(memories[0].GetString(), "User prefers TypeScript");
 }
@@ -77,7 +77,7 @@ TEST_F(MemoryStorageToolTest, UseTool_InvalidJson) {
 
   // Verify no memory was stored
   const base::ListValue& memories =
-      pref_service_.GetList(prefs::kBraveAIChatUserMemories);
+      pref_service_.GetList(prefs::kCruxAIChatUserMemories);
   EXPECT_EQ(memories.size(), 0u);
 }
 
@@ -97,7 +97,7 @@ TEST_F(MemoryStorageToolTest, UseTool_MissingMemoryField) {
 
   // Verify no memory was stored
   const base::ListValue& memories =
-      pref_service_.GetList(prefs::kBraveAIChatUserMemories);
+      pref_service_.GetList(prefs::kCruxAIChatUserMemories);
   EXPECT_EQ(memories.size(), 0u);
 }
 
@@ -117,7 +117,7 @@ TEST_F(MemoryStorageToolTest, UseTool_EmptyMemoryField) {
 
   // Verify no memory was stored
   const base::ListValue& memories =
-      pref_service_.GetList(prefs::kBraveAIChatUserMemories);
+      pref_service_.GetList(prefs::kCruxAIChatUserMemories);
   EXPECT_EQ(memories.size(), 0u);
 }
 
@@ -140,7 +140,7 @@ TEST_F(MemoryStorageToolTest, UseTool_TooLongMemory) {
 
   // Verify no memory was stored
   const base::ListValue& memories =
-      pref_service_.GetList(prefs::kBraveAIChatUserMemories);
+      pref_service_.GetList(prefs::kCruxAIChatUserMemories);
   EXPECT_EQ(memories.size(), 0u);
 }
 

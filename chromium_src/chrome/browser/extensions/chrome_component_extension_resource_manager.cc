@@ -6,10 +6,10 @@
 #include "build/android_buildflags.h"
 #include "extensions/buildflags/buildflags.h"
 
-// The Brave extension is desktop-only.
+// The Crux extension is desktop-only.
 #if BUILDFLAG(ENABLE_EXTENSIONS)
-#include "brave/components/brave_extension/grit/brave_extension_generated_map.h"
-#include "brave/components/brave_extension/grit/brave_extension_resources_map.h"
+#include "crux/components/crux_extension/grit/crux_extension_generated_map.h"
+#include "crux/components/crux_extension/grit/crux_extension_resources_map.h"
 #endif  // BUILDFLAG(ENABLE_EXTENSIONS)
 
 #include <chrome/browser/extensions/chrome_component_extension_resource_manager.cc>

@@ -26,11 +26,11 @@ void ContentSettingsManagerImpl::AllowEphemeralStorageAccess(
                               : std::nullopt);
 }
 
-void ContentSettingsManagerImpl::GetBraveShieldsSettings(
+void ContentSettingsManagerImpl::GetCruxShieldsSettings(
     const blink::LocalFrameToken& frame_token,
-    GetBraveShieldsSettingsCallback callback) {
+    GetCruxShieldsSettingsCallback callback) {
   DCHECK_CALLED_ON_VALID_SEQUENCE(sequence_checker_);
-  delegate_->GetBraveShieldsSettings(
+  delegate_->GetCruxShieldsSettings(
       content::GlobalRenderFrameHostToken(render_process_id_, frame_token),
       std::move(callback));
 }

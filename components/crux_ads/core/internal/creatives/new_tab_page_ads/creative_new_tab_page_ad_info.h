@@ -1,0 +1,41 @@
+/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this file,
+ * You can obtain one at https://mozilla.org/MPL/2.0/. */
+
+#ifndef CRUX_COMPONENTS_CRUX_ADS_CORE_INTERNAL_CREATIVES_NEW_TAB_PAGE_ADS_CREATIVE_NEW_TAB_PAGE_AD_INFO_H_
+#define CRUX_COMPONENTS_CRUX_ADS_CORE_INTERNAL_CREATIVES_NEW_TAB_PAGE_ADS_CREATIVE_NEW_TAB_PAGE_AD_INFO_H_
+
+#include <string>
+#include <vector>
+
+#include "crux/components/crux_ads/core/internal/creatives/creative_ad_info.h"
+#include "crux/components/crux_ads/core/internal/creatives/new_tab_page_ads/creative_new_tab_page_ad_wallpaper_type.h"
+
+namespace crux_ads {
+
+struct CreativeNewTabPageAdInfo final : CreativeAdInfo {
+  CreativeNewTabPageAdInfo();
+  explicit CreativeNewTabPageAdInfo(const CreativeAdInfo& creative_ad);
+
+  CreativeNewTabPageAdInfo(const CreativeNewTabPageAdInfo&);
+  CreativeNewTabPageAdInfo& operator=(const CreativeNewTabPageAdInfo&);
+
+  CreativeNewTabPageAdInfo(CreativeNewTabPageAdInfo&&) noexcept;
+  CreativeNewTabPageAdInfo& operator=(CreativeNewTabPageAdInfo&&) noexcept;
+
+  ~CreativeNewTabPageAdInfo();
+
+  bool operator==(const CreativeNewTabPageAdInfo&) const = default;
+
+  CreativeNewTabPageAdWallpaperType wallpaper_type =
+      CreativeNewTabPageAdWallpaperType::kUndefined;
+  std::string company_name;
+  std::string alt;
+};
+
+using CreativeNewTabPageAdList = std::vector<CreativeNewTabPageAdInfo>;
+
+}  // namespace crux_ads
+
+#endif  // CRUX_COMPONENTS_CRUX_ADS_CORE_INTERNAL_CREATIVES_NEW_TAB_PAGE_ADS_CREATIVE_NEW_TAB_PAGE_AD_INFO_H_

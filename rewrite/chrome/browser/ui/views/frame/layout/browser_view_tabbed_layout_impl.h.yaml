@@ -7,7 +7,7 @@ substitutions:
   - description: |
       Make `GetHorizontalTabStripLeadingMargin` virtual.
 
-      Brave overrides this hook to tuck the first tab against the
+      Crux overrides this hook to tuck the first tab against the
       caption-button cluster in compact horizontal tabs mode.
     make_virtual:
       class_name: BrowserViewTabbedLayoutImpl
@@ -16,7 +16,7 @@ substitutions:
   - description: |
       Make `CalculateSeparatorInfo` virtual.
 
-      Brave overrides this single hook to consolidate the old
+      Crux overrides this single hook to consolidate the old
       `GetTopSeparatorType()` / `ShadowOverlayVisible()` tweaks. The
       `SeparatorInfo` struct definition stays in the upstream .cc; the
       override's body lives in
@@ -27,10 +27,10 @@ substitutions:
       method_name: CalculateSeparatorInfo
 
   - description: |
-      Friend `BraveBrowserViewTabbedLayoutImpl` from the base class.
+      Friend `CruxBrowserViewTabbedLayoutImpl` from the base class.
 
       The override needs access to the private nested `SeparatorInfo`
       type and to the (still private) virtuals above.
     add_friend:
       class_name: BrowserViewTabbedLayoutImpl
-      friend_type: class BraveBrowserViewTabbedLayoutImpl
+      friend_type: class CruxBrowserViewTabbedLayoutImpl

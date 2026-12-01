@@ -6,7 +6,7 @@
 import("//build/rust/rust_static_library.gni")
 
 rust_static_library("rust_lib") {
-  visibility = [ "//brave/components/skus/browser" ]
+  visibility = [ "//crux/components/skus/browser" ]
   crate_root = "src/lib.rs"
   allow_unsafe = true
   sources = [
@@ -20,11 +20,11 @@ rust_static_library("rust_lib") {
   public_deps = [ ":shim" ]
 
   deps = [
-    "//brave/components/skus/browser/rs/lib:rust_lib",
-    "//brave/third_party/rust/async_trait/v0_1:lib",
-    "//brave/third_party/rust/futures/v0_3:lib",
-    "//brave/third_party/rust/serde_json/v1:lib",
-    "//brave/third_party/rust/tracing_log/v0_2:lib",
+    "//crux/components/skus/browser/rs/lib:rust_lib",
+    "//crux/third_party/rust/async_trait/v0_1:lib",
+    "//crux/third_party/rust/futures/v0_3:lib",
+    "//crux/third_party/rust/serde_json/v1:lib",
+    "//crux/third_party/rust/tracing_log/v0_2:lib",
     "//third_party/rust/log/v0_4:lib",
   ]
 }
@@ -38,5 +38,5 @@ source_set("shim") {
     "//build/rust:cxx_cppdeps",
   ]
 
-  deps = [ "//brave/components/skus/common:mojom" ]
+  deps = [ "//crux/components/skus/common:mojom" ]
 }

@@ -7,7 +7,7 @@ substitutions:
   - description: |
       Make `UpdateMatches` virtual.
 
-      `BraveSearchProvider` answers arithmetic expressions itself rather than
+      `CruxSearchProvider` answers arithmetic expressions itself rather than
       sending them to the suggest server. It overrides this to add the answer
       to `default_results_`, so the upstream conversion to matches presents it
       exactly as it would a server-provided calculator suggestion.

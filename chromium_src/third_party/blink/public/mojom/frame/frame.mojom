@@ -8,7 +8,7 @@ module blink.mojom;
 import "skia/public/mojom/bitmap.mojom";
 import "ui/gfx/geometry/mojom/geometry.mojom";
 
-[BraveExtend]
+[CruxExtend]
 interface LocalFrame {
   GetImageAt(gfx.mojom.Point window_point)
       => (skia.mojom.BitmapN32? bitmap_image);

@@ -92,7 +92,7 @@ remote if it is `mojo::PendingRemote<mojom::ExampleService>()`.
 
 C++
 
-brave/components/example/example_service_impl.cc
+crux/components/example/example_service_impl.cc
 
 ```cpp
 namespace example {
@@ -102,7 +102,7 @@ class ExampleServiceImpl : public KeyedService, public mojom::ExampleService {
 }  // namespace example
 ```
 
-brave/browser/example/example_service_factory.cc
+crux/browser/example/example_service_factory.cc
 
 ```cpp
 mojo::PendingRemote<mojom::ExampleService> ExampleServiceFactory::GetRemoteForProfile(
@@ -136,7 +136,7 @@ static jlong JNI_ExampleService_GetForProfile(
 
 Java
 
-brave/browser/example/android/java/src/org/chromium/brave/browser/example/ExampleServiceFactory.java
+crux/browser/example/android/java/src/org/chromium/crux/browser/example/ExampleServiceFactory.java
 
 ```java
 public @Nullable ExampleService getForProfile(Profile profile,
@@ -175,7 +175,7 @@ check both `Profile` and `ProfileIOS`
 
 obj-c
 
-brave/ios/browser/example/example_service_factory.mm
+crux/ios/browser/example/example_service_factory.mm
 
 ```cpp
 mojo::PendingRemote<example::mojom::ExampleService> ExampleServiceFactory::GetRemoteForProfile(
@@ -202,7 +202,7 @@ mojo::PendingRemote<example::mojom::ExampleService> ExampleServiceFactory::GetRe
 }
 ```
 
-brave/ios/browser/example/example_service_factory_wrapper.h
+crux/ios/browser/example/example_service_factory_wrapper.h
 
 ```objc
 @protocol ExampleService;

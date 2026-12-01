@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_TABS_PUBLIC_TAB_CYCLING_CONTROLLER_H_
-#define BRAVE_BROWSER_UI_TABS_PUBLIC_TAB_CYCLING_CONTROLLER_H_
+#ifndef CRUX_BROWSER_UI_TABS_PUBLIC_TAB_CYCLING_CONTROLLER_H_
+#define CRUX_BROWSER_UI_TABS_PUBLIC_TAB_CYCLING_CONTROLLER_H_
 
 #include <memory>
 
@@ -67,4 +67,4 @@ class TabCyclingController : public TabStripModelObserver,
   ui::ScopedUnownedUserData<TabCyclingController> scoped_unowned_user_data_;
 };
 
-#endif  // BRAVE_BROWSER_UI_TABS_PUBLIC_TAB_CYCLING_CONTROLLER_H_
+#endif  // CRUX_BROWSER_UI_TABS_PUBLIC_TAB_CYCLING_CONTROLLER_H_

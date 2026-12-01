@@ -273,9 +273,9 @@ class PathApi(RecipeApi):
         return self.workspace / 'b' / 'src'
 
     @property
-    def brave_core(self) -> str | Path | config_types.Path:
-        """brave-core checkout inside Chromium: `<chromium_src>/brave`."""
-        return self.chromium_src / 'brave'
+    def crux_core(self) -> str | Path | config_types.Path:
+        """crux-core checkout inside Chromium: `<chromium_src>/crux`."""
+        return self.chromium_src / 'crux'
 
     @property
     def out(self) -> str | Path | config_types.Path:

@@ -3,20 +3,20 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_WALLPAPERS_NTP_NEW_TAB_TAKEOVER_WALLPAPER_PROVIDER_H_
-#define BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_WALLPAPERS_NTP_NEW_TAB_TAKEOVER_WALLPAPER_PROVIDER_H_
+#ifndef CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_WALLPAPERS_NTP_NEW_TAB_TAKEOVER_WALLPAPER_PROVIDER_H_
+#define CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_WALLPAPERS_NTP_NEW_TAB_TAKEOVER_WALLPAPER_PROVIDER_H_
 
 #include "base/memory/raw_ref.h"
 #include "base/memory/weak_ptr.h"
-#include "brave/components/brave_ads/core/mojom/brave_ads.mojom-forward.h"
-#include "brave/components/ntp_background_images/browser/wallpapers/ntp_wallpaper_provider.h"
+#include "crux/components/crux_ads/core/mojom/crux_ads.mojom-forward.h"
+#include "crux/components/ntp_background_images/browser/wallpapers/ntp_wallpaper_provider.h"
 
 class HostContentSettingsMap;
 class PrefService;
 
-namespace brave_ads {
+namespace crux_ads {
 class AdsService;
-}  // namespace brave_ads
+}  // namespace crux_ads
 
 namespace ntp_background_images {
 
@@ -33,7 +33,7 @@ class NTPNewTabTakeoverWallpaperProvider final : public NTPWallpaperProvider {
       ViewCounterModel& view_counter_model,
       HostContentSettingsMap& host_content_settings_map,
       PrefService& prefs,
-      brave_ads::AdsService& ads_service,
+      crux_ads::AdsService& ads_service,
       bool is_supported_locale);
 
   NTPNewTabTakeoverWallpaperProvider(
@@ -56,7 +56,7 @@ class NTPNewTabTakeoverWallpaperProvider final : public NTPWallpaperProvider {
 
   void MaybeServeNewTabPageAdCallback(
       NTPWallpaperProvider::MaybeGetWallpaperCallback callback,
-      brave_ads::mojom::NewTabPageAdInfoPtr ad);
+      crux_ads::mojom::NewTabPageAdInfoPtr ad);
   void CheckCreativeFileExists(
       NTPWallpaperProvider::MaybeGetWallpaperCallback callback,
       base::DictValue creative_dict);
@@ -69,7 +69,7 @@ class NTPNewTabTakeoverWallpaperProvider final : public NTPWallpaperProvider {
   const raw_ref<ViewCounterModel> view_counter_model_;
   const raw_ref<HostContentSettingsMap> host_content_settings_map_;
   const raw_ref<PrefService> prefs_;
-  const raw_ref<brave_ads::AdsService> ads_service_;
+  const raw_ref<crux_ads::AdsService> ads_service_;
   const bool is_supported_locale_;
 
   base::WeakPtrFactory<NTPNewTabTakeoverWallpaperProvider> weak_ptr_factory_{
@@ -78,4 +78,4 @@ class NTPNewTabTakeoverWallpaperProvider final : public NTPWallpaperProvider {
 
 }  // namespace ntp_background_images
 
-#endif  // BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_WALLPAPERS_NTP_NEW_TAB_TAKEOVER_WALLPAPER_PROVIDER_H_
+#endif  // CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_WALLPAPERS_NTP_NEW_TAB_TAKEOVER_WALLPAPER_PROVIDER_H_

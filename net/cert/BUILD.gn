@@ -6,7 +6,7 @@
 import("//third_party/protobuf/proto_library.gni")
 
 # Generates a replacement root cert list that also includes the Chrome Root
-# Store. See brave/net/cert/generate_root_cert_list.py for details.
+# Store. See crux/net/cert/generate_root_cert_list.py for details.
 action("root_cert_list_generated") {
   script = "generate_root_cert_list.py"
 

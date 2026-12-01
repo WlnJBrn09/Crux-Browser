@@ -15,13 +15,13 @@ const runPerfTests = (
   options: Record<string, any>,
 ) => {
   const args: string[] = [
-    path.join(config.braveCoreDir, 'tools', 'perf', 'run_perftests.py'),
+    path.join(config.cruxCoreDir, 'tools', 'perf', 'run_perftests.py'),
     perfConfig,
   ]
 
   if (perfConfig === 'smoke') {
     // Launch python unit tests before running perf tests.
-    const perfDir = path.join(config.braveCoreDir, 'tools', 'perf')
+    const perfDir = path.join(config.cruxCoreDir, 'tools', 'perf')
     util.run('vpython3', ['-m', 'unittest', 'discover', '-p', '*_test.py'], {
       ...config.defaultOptions,
       cwd: perfDir,
@@ -35,7 +35,7 @@ const runPerfTests = (
     config.buildConfig = targetBuildConfig
     config.update(options)
 
-    let binaryPath = path.join(config.outputDir, 'brave')
+    let binaryPath = path.join(config.outputDir, 'crux')
     if (process.platform === 'win32') {
       binaryPath += '.exe'
     } else if (process.platform === 'darwin') {
@@ -54,12 +54,12 @@ const runPerfTests = (
         process.exit(1)
       }
     }
-    const braveCoreCommit = util.runGit(
-      config.braveCoreDir,
+    const cruxCoreCommit = util.runGit(
+      config.cruxCoreDir,
       ['rev-parse', 'HEAD'],
       true,
     )
-    targetBuildConfig = `${braveCoreCommit}:${binaryPath}`
+    targetBuildConfig = `${cruxCoreCommit}:${binaryPath}`
   }
 
   if (targetBuildConfig !== undefined) {

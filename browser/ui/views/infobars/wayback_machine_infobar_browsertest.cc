@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/views/infobars/wayback_machine_infobar.h"
+#include "crux/browser/ui/views/infobars/wayback_machine_infobar.h"
 
 #include <memory>
 
@@ -11,10 +11,10 @@
 #include "base/strings/strcat.h"
 #include "base/test/run_until.h"
 #include "base/timer/timer.h"
-#include "brave/browser/infobars/wayback_machine_infobar_delegate.h"
-#include "brave/components/brave_wayback_machine/brave_wayback_machine_tab_helper.h"
-#include "brave/components/brave_wayback_machine/url_constants.h"
-#include "brave/components/brave_wayback_machine/wayback_state.h"
+#include "crux/browser/infobars/wayback_machine_infobar_delegate.h"
+#include "crux/components/crux_wayback_machine/crux_wayback_machine_tab_helper.h"
+#include "crux/components/crux_wayback_machine/url_constants.h"
+#include "crux/components/crux_wayback_machine/wayback_state.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
 #include "chrome/test/base/in_process_browser_test.h"
 #include "components/infobars/content/content_infobar_manager.h"
@@ -77,8 +77,8 @@ class WaybackMachineInfoBarBrowserTest : public InProcessBrowserTest {
     return browser()->tab_strip_model()->GetActiveWebContents();
   }
 
-  BraveWaybackMachineTabHelper* GetTabHelper() {
-    return BraveWaybackMachineTabHelper::From(
+  CruxWaybackMachineTabHelper* GetTabHelper() {
+    return CruxWaybackMachineTabHelper::From(
         tabs::TabInterface::MaybeGetFromContents(active_contents()));
   }
 
@@ -89,7 +89,7 @@ class WaybackMachineInfoBarBrowserTest : public InProcessBrowserTest {
   WaybackMachineInfoBar* GetInfoBar() {
     for (infobars::InfoBar* infobar : infobar_manager()->infobars()) {
       if (infobar->delegate()->GetIdentifier() ==
-          infobars::InfoBarDelegate::BRAVE_WAYBACK_MACHINE_INFOBAR_DELEGATE) {
+          infobars::InfoBarDelegate::CRUX_WAYBACK_MACHINE_INFOBAR_DELEGATE) {
         return static_cast<WaybackMachineInfoBar*>(infobar);
       }
     }

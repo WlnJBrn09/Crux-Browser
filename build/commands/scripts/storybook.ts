@@ -55,7 +55,7 @@ program
     config.update(options)
 
     if (options.command === 'build' || options.build_deps) {
-      config.buildTargets = ['brave/build/storybook:storybook_deps']
+      config.buildTargets = ['crux/build/storybook:storybook_deps']
       await util.buildTargets(config.buildTargets, config.defaultOptions)
     }
 
@@ -63,20 +63,20 @@ program
     if (!fs.existsSync(rootGenDir)) {
       program.error(
         `Failed to find build output 'gen' folder at '${rootGenDir}'. `
-          + 'Have you run a brave-core build yet with the specified '
+          + 'Have you run a crux-core build yet with the specified '
           + '(or default) configuration?',
       )
     }
 
     const storybookCli = path.join(
-      config.braveCoreDir,
+      config.cruxCoreDir,
       'node_modules',
       'storybook',
       'bin',
       'index.cjs',
     )
     const storybookConfigDir = path.join(
-      config.braveCoreDir,
+      config.cruxCoreDir,
       'build',
       'storybook',
     )
@@ -107,7 +107,7 @@ program
         ROOT_GEN_DIR: rootGenDir,
       },
       stdio: 'inherit',
-      cwd: config.braveCoreDir,
+      cwd: config.cruxCoreDir,
     })
 
     if (result.status !== 0) {

@@ -5,6 +5,6 @@
 
 substitutions:
   - description: >-
-      Free `settings-people-page` for the Brave subclass to register.
+      Free `settings-people-page` for the Crux subclass to register.
     drop_custom_element_registration:
       class_name: SettingsPeoplePageElement

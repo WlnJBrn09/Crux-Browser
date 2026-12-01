@@ -5,9 +5,9 @@
 
 substitutions:
   - description: |-
-      Map Brave's TREE_NODE collection type in GetTypeFromNode().
+      Map Crux's TREE_NODE collection type in GetTypeFromNode().
 
-      TREE_NODE is Brave-specific type and we need to map collection and node types
+      TREE_NODE is Crux-specific type and we need to map collection and node types
     regex:
       re_pattern: |-
         (TabCollectionNode::Type GetTypeFromNode\([^)]*\)\s*\{.*?\n\s*switch[^{]*\{)
@@ -21,7 +21,7 @@ substitutions:
       Never create a view for a TREE_NODE in CreateViewForNode().
 
       Tree tab node collections are unwrapped in the view model, see
-      BraveTabStripCollection.
+      CruxTabStripCollection.
     regex:
       re_pattern: |-
         (TabCollectionNode::CreateViewForNode\([^)]*\)\s*\{.*?\n\s*switch[^{]*\{)

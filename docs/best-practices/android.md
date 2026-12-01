@@ -153,14 +153,14 @@ thread-safe by leveraging Java's class loading guarantees.
 
 ```java
 // ❌ WRONG - explicit lock-based singleton
-public class BraveAccountServiceFactory {
+public class CruxAccountServiceFactory {
     private static final Object sLock = new Object();
-    private static BraveAccountServiceFactory sInstance;
+    private static CruxAccountServiceFactory sInstance;
 
-    public static BraveAccountServiceFactory getInstance() {
+    public static CruxAccountServiceFactory getInstance() {
         synchronized (sLock) {
             if (sInstance == null) {
-                sInstance = new BraveAccountServiceFactory();
+                sInstance = new CruxAccountServiceFactory();
             }
             return sInstance;
         }
@@ -168,13 +168,13 @@ public class BraveAccountServiceFactory {
 }
 
 // ✅ CORRECT - LazyHolder pattern
-public class BraveAccountServiceFactory {
+public class CruxAccountServiceFactory {
     private static class LazyHolder {
-        static final BraveAccountServiceFactory INSTANCE =
-                new BraveAccountServiceFactory();
+        static final CruxAccountServiceFactory INSTANCE =
+                new CruxAccountServiceFactory();
     }
 
-    public static BraveAccountServiceFactory getInstance() {
+    public static CruxAccountServiceFactory getInstance() {
         return LazyHolder.INSTANCE;
     }
 }
@@ -225,10 +225,10 @@ visual flash before the code hides it.**
 
 ```xml
 <!-- ✅ Prevents flash of preference before programmatic removal -->
-<org.chromium.chrome.browser.settings.BraveAccountPreference
-    android:key="brave_account"
+<org.chromium.chrome.browser.settings.CruxAccountPreference
+    android:key="crux_account"
     app:isPreferenceVisible="false"
-    android:title="@string/brave_account_title" />
+    android:title="@string/crux_account_title" />
 ```
 
 ---
@@ -311,11 +311,11 @@ gracefully handle the test environment.
 ```java
 // ✅ CORRECT - guard JNI calls for Robolectric compatibility
 if (FeatureList.isNativeInitialized()) {
-    ChromeFeatureList.isEnabled(BraveFeatureList.SOME_FEATURE);
+    ChromeFeatureList.isEnabled(CruxFeatureList.SOME_FEATURE);
 }
 ```
 
-See `BraveDynamicColors.java` for an existing example of this pattern.
+See `CruxDynamicColors.java` for an existing example of this pattern.
 
 ---
 
@@ -386,7 +386,7 @@ ensures future changes only need to be made once.
 ## ✅ Group Feature-Specific Java Sources into Separate Build Targets
 
 **When Java sources for a specific feature (e.g., `crypto_wallet`) accumulate in
-`brave_java_sources.gni`, consider creating a separate build target.** This
+`crux_java_sources.gni`, consider creating a separate build target.** This
 improves build isolation and dependency tracking.
 
 ---
@@ -424,7 +424,7 @@ private void handleState() {
 ## ✅ Bytecode Adapter Changes Require Bytecode Tests
 
 **When adding or modifying a bytecode class adapter (files in
-`build/android/bytecode/java/org/brave/bytecode/`), add a corresponding bytecode
+`build/android/bytecode/java/org/crux/bytecode/`), add a corresponding bytecode
 test** in `android/javatests/org/chromium/chrome/browser/BytecodeTest.java`.
 Tests should verify both class existence (in `testClassesExist`) and method
 existence with correct return types (in `testMethodsExist`). This ensures
@@ -462,20 +462,20 @@ For example, an upstream class can appear to construct only itself in source:
 private static final UpstreamClass INSTANCE = new UpstreamClass();
 
 // Rewritten bytecode, conceptually
-private static final UpstreamClass INSTANCE = new BraveClass();
+private static final UpstreamClass INSTANCE = new CruxClass();
 ```
 
-If a read of a `BraveClass` static field is what first triggers `BraveClass`
+If a read of a `CruxClass` static field is what first triggers `CruxClass`
 initialization, Java first initializes `UpstreamClass`. The rewritten allocation
-in `UpstreamClass` can then re-enter the `BraveClass` constructor before
-`BraveClass`'s static fields have initialized.
+in `UpstreamClass` can then re-enter the `CruxClass` constructor before
+`CruxClass`'s static fields have initialized.
 
 ```java
 // ❌ WRONG - a redirected constructor can run before sEntries is initialized
-class BraveClass extends UpstreamClass {
+class CruxClass extends UpstreamClass {
     private static final List<Entry> sEntries = List.of(new Entry());
 
-    BraveClass() {
+    CruxClass() {
         Registry.register(sEntries);
     }
 }
@@ -483,14 +483,14 @@ class BraveClass extends UpstreamClass {
 
 ```java
 // ✅ CORRECT - registration runs after sEntries is initialized
-class BraveClass extends UpstreamClass {
+class CruxClass extends UpstreamClass {
     private static final List<Entry> sEntries = List.of(new Entry());
 
     static {
         Registry.register(sEntries);
     }
 
-    BraveClass() {}
+    CruxClass() {}
 }
 ```
 
@@ -529,14 +529,14 @@ invasive changes, document the trade-off and accept the XML replacement.
 
 <a id="AND-027"></a>
 
-## ✅ Brave Resources Go in `brave-res`, Not Upstream Folders
+## ✅ Crux Resources Go in `crux-res`, Not Upstream Folders
 
-**Brave-specific Android resources (drawables, layouts, etc.) should be placed
-in a dedicated `brave-res` folder, not copied into upstream Chromium resource
+**Crux-specific Android resources (drawables, layouts, etc.) should be placed
+in a dedicated `crux-res` folder, not copied into upstream Chromium resource
 directories.** The upstream resource directories should only be used when
-intentionally overriding an existing upstream resource. Adding new Brave-only
+intentionally overriding an existing upstream resource. Adding new Crux-only
 resources to upstream folders creates confusion about whether a resource is a
-Brave addition or an upstream override.
+Crux addition or an upstream override.
 
 ---
 
@@ -558,7 +558,7 @@ across the codebase.
 
 **Remove Android version checks for API levels below the app's minimum SDK
 version.** Dead code checking for Lollipop (API 21) or Marshmallow (API 23)
-should be cleaned up since Brave's minimum SDK is higher.
+should be cleaned up since Crux's minimum SDK is higher.
 
 ---
 
@@ -577,7 +577,7 @@ have no upstream anchor that might change.
 
 ## ✅ Patches Are Acceptable for Anonymous Inner Classes
 
-**When the Brave override system cannot handle anonymous inner classes in
+**When the Crux override system cannot handle anonymous inner classes in
 upstream Chromium Java code, a `.patch` file is the accepted fallback.**
 Document the reason in the PR and link to the tracking issue for better override
 support.
@@ -589,7 +589,7 @@ support.
 ## ✅ Verify Shared Resource Changes Don't Break Other UIs
 
 **When modifying shared Android resource values (colors, dimensions, styles in
-files like `brave_colors.xml`), verify the impact on ALL UIs that reference
+files like `crux_colors.xml`), verify the impact on ALL UIs that reference
 those resources.** Shared resources can affect multiple screens — always
 cross-check usages before modifying.
 
@@ -612,8 +612,8 @@ with the Dynamic Colors flag both enabled and disabled.
 ## ❌ Don't Modify Upstream String Resource Files
 
 **Never modify upstream Chromium string resource files (e.g.,
-`chrome_strings.grd`, upstream `strings.xml`).** Add Brave-specific strings to
-`android_brave_strings.grd` or the appropriate Brave-owned resource file
+`chrome_strings.grd`, upstream `strings.xml`).** Add Crux-specific strings to
+`android_crux_strings.grd` or the appropriate Crux-owned resource file
 instead. Modifying upstream files creates patch conflicts during Chromium
 upgrades.
 
@@ -623,7 +623,7 @@ upgrades.
 
 ## ✅ Match Upstream Nullability Annotations in Overridden Methods
 
-**When overriding upstream methods in Brave Java code, match the upstream
+**When overriding upstream methods in Crux Java code, match the upstream
 nullability annotations (e.g., `@NullUnmarked`, `@Nullable`, `@NonNull`).**
 Mismatched annotations cause NullAway build failures and prevent merging.
 
@@ -649,10 +649,10 @@ full class name when it adds no value.** Keep TAGs concise and informative.
 
 ```java
 // ❌ WRONG - redundant, TAG just repeats class name
-private static final String TAG = "BraveVpnProfileController";
+private static final String TAG = "CruxVpnProfileController";
 
 // ✅ CORRECT - short and clear
-private static final String TAG = "BraveVPN";
+private static final String TAG = "CruxVPN";
 ```
 
 ---
@@ -1149,9 +1149,9 @@ styled `Button`, `BottomSheetDialogFragment` over hand-rolled sheets,
 `MaterialAlertDialogBuilder` over custom modal views, `Snackbar`, `Chip`,
 `TextInputLayout`, `MaterialCardView`.
 
-**NEVER flag a Brave subclass of a Material component as a custom
-reimplementation.** A class like `BraveSettingsSwitch extends MaterialSwitch` is
-how Brave adds theming or telemetry on top of Material. If a Brave subclass
+**NEVER flag a Crux subclass of a Material component as a custom
+reimplementation.** A class like `CruxSettingsSwitch extends MaterialSwitch` is
+how Crux adds theming or telemetry on top of Material. If a Crux subclass
 exists in the module, callers should use it instead of the raw Material class.
 
 **Flag as `nit:` only. NEVER make this a blocker.** Ask why Material wasn't
@@ -1169,9 +1169,9 @@ just the file in the diff).
 **Default: put new feature-specific Java files in the feature's Android
 directory, not the legacy Android Java tree.** In Chromium, prefer
 `chrome/browser/<feature>/android/` over the deprecated
-`chrome/android/java/src/org/chromium/chrome/browser/...` layout. In Brave, use
+`chrome/android/java/src/org/chromium/chrome/browser/...` layout. In Crux, use
 `browser/<feature>/android/` rather than
-`android/java/org/chromium/chrome/browser/...` (paths relative to `brave-core`).
+`android/java/org/chromium/chrome/browser/...` (paths relative to `crux-core`).
 This keeps Android code with the feature it implements.
 
 Illustrative GN configurations for a new standalone feature class (the
@@ -1180,9 +1180,9 @@ Illustrative GN configurations for a new standalone feature class (the
 
 ```gn
 # ❌ WRONG - append standalone feature code to the legacy source list
-# android/brave_java_sources.gni (after the existing list definition)
-brave_java_sources += [
-  "../../brave/android/java/org/chromium/chrome/browser/my_feature/MyFeatureController.java",
+# android/crux_java_sources.gni (after the existing list definition)
+crux_java_sources += [
+  "../../crux/android/java/org/chromium/chrome/browser/my_feature/MyFeatureController.java",
 ]
 ```
 
@@ -1198,25 +1198,25 @@ android_library("java") {
 ```
 
 Consumers depend on the feature target instead of compiling its sources through
-`brave_java_sources`. For a caller compiled in `//chrome/android:chrome_java`,
+`crux_java_sources`. For a caller compiled in `//chrome/android:chrome_java`,
 use the existing dependency hook:
 
 ```gn
 # ✅ CORRECT - integrate the module as a dependency
 # build/android/config.gni (after the existing list definition)
-brave_chrome_java_deps += [ "//brave/browser/my_feature/android:java" ]
+crux_chrome_java_deps += [ "//crux/browser/my_feature/android:java" ]
 ```
 
 Keep the module's dependencies limited to the APIs it uses; do not add a reverse
 dependency on `//chrome/android:chrome_java`. If the caller is in another
 module, add the feature target to that caller's `deps` instead. Do not also add
-the feature's Java files to `brave_java_sources`.
+the feature's Java files to `crux_java_sources`.
 
 For an existing feature-local example, see
-[`browser/brave_origin/android/BUILD.gn`](../../browser/brave_origin/android/BUILD.gn),
-which defines `android_library("java")` for `BraveOriginServiceFactory.java`
+[`browser/crux_origin/android/BUILD.gn`](../../browser/crux_origin/android/BUILD.gn),
+which defines `android_library("java")` for `CruxOriginServiceFactory.java`
 with its own dependencies and JNI generation. Its target is included in
-`brave_chrome_java_deps` in
+`crux_chrome_java_deps` in
 [`build/android/config.gni`](../../build/android/config.gni).
 
 `chrome/browser/android/` serves a different purpose: common browser-support
@@ -1225,24 +1225,24 @@ code that feature-local Android code can depend on. **NEVER flag
 home for feature-specific Java files.
 
 **Exception: NEVER flag new files that subclass upstream classes in deprecated
-locations for using the corresponding deprecated Brave location.** For example,
-`android/java/org/chromium/chrome/browser/app/bookmarks/BraveBookmarkActivity.java`
+locations for using the corresponding deprecated Crux location.** For example,
+`android/java/org/chromium/chrome/browser/app/bookmarks/CruxBookmarkActivity.java`
 extends upstream `BookmarkActivity` in
 `chrome/android/java/src/org/chromium/chrome/browser/app/bookmarks/`.
 
-The `brave_java_sources` GN source list in
-[`android/brave_java_sources.gni`](../../android/brave_java_sources.gni)
+The `crux_java_sources` GN source list in
+[`android/crux_java_sources.gni`](../../android/crux_java_sources.gni)
 includes these legacy sources under `android/java/org/chromium/chrome/browser/`,
-including `BraveBookmarkActivity.java`, and is appended to upstream
+including `CruxBookmarkActivity.java`, and is appended to upstream
 `chrome_java_sources`. It also aggregates feature-local source lists, so
-membership in `brave_java_sources` alone does not determine a file's location.
+membership in `crux_java_sources` alone does not determine a file's location.
 Use the default and subclass exception above to choose the directory.
 
 ```gn
 # ✅ CORRECT - existing upstream subclass in the corresponding legacy location
-# android/brave_java_sources.gni (excerpt; other entries omitted)
-brave_java_sources = [
-  "../../brave/android/java/org/chromium/chrome/browser/app/bookmarks/BraveBookmarkActivity.java",
+# android/crux_java_sources.gni (excerpt; other entries omitted)
+crux_java_sources = [
+  "../../crux/android/java/org/chromium/chrome/browser/app/bookmarks/CruxBookmarkActivity.java",
 ]
 ```
 
@@ -1264,16 +1264,16 @@ The same applies to `setContentDescription(...)` in Java.
 <!-- ❌ WRONG - icon description repeats the adjacent title -->
 <ImageView
     android:src="@drawable/ic_shield_done"
-    android:contentDescription="@string/brave_shields_title" />
+    android:contentDescription="@string/crux_shields_title" />
 <TextView
-    android:text="@string/brave_shields_title" />
+    android:text="@string/crux_shields_title" />
 
 <!-- ✅ CORRECT - decorative icon is skipped by screen readers -->
 <ImageView
     android:src="@drawable/ic_shield_done"
     android:contentDescription="@null" />
 <TextView
-    android:text="@string/brave_shields_title" />
+    android:text="@string/crux_shields_title" />
 ```
 
 Before flagging, confirm the image really is decorative. Images that carry

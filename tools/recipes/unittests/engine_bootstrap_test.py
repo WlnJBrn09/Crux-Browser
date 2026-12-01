@@ -51,7 +51,7 @@ class MainForwardingTest(unittest.TestCase):
         # on PATH, so the bare name is used (no depot_tools clone).
         deploy.assert_called_once_with(
             Path('/work') / bootstrap.RECIPES_ENGINE_DEST,
-            bootstrap.BRAVE_CORE_REF,
+            bootstrap.CRUX_CORE_REF,
         )
         forwarded = run.call_args[0][0]
         self.assertEqual(

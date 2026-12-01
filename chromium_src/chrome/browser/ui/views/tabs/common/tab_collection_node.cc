@@ -10,8 +10,8 @@
 
 #include "components/tabs/public/tab_collection_types.h"
 
-// Tree tab hook. Defined in brave/browser/ui/views/tabs/tree_tab_view_utils.cc
-// so that this upstream target doesn't depend on Brave targets.
+// Tree tab hook. Defined in crux/browser/ui/views/tabs/tree_tab_view_utils.cc
+// so that this upstream target doesn't depend on Crux targets.
 namespace tree_tab_view_utils {
 std::vector<std::reference_wrapper<const tabs::Child>> GetUnwrappedChildren(
     const tabs::TabCollection& collection);

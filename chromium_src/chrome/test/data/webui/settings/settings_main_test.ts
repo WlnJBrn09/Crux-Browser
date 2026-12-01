@@ -14,7 +14,7 @@ import {
 } from 'chrome://webui-test/chai_assert.js'
 import {microtasksFinished} from 'chrome://webui-test/test_util.js'
 
-// The parts of the Brave Origin elements the tests reach into.
+// The parts of the Crux Origin elements the tests reach into.
 interface OriginHandler {
   refreshPurchaseState(): Promise<{isPurchased: boolean}>
   getNeedsRestart(): Promise<{needsRestart: boolean}>
@@ -26,12 +26,12 @@ interface OriginToggle extends HTMLElement {
   policyKey: string
   inverted: boolean
   checked: boolean
-  braveOriginHandler_: OriginHandler
+  cruxOriginHandler_: OriginHandler
   loadPolicyValue_(): Promise<void>
 }
 
 interface OriginPage extends HTMLElement {
-  braveOriginHandler_: OriginHandler
+  cruxOriginHandler_: OriginHandler
   updateComplete: Promise<boolean>
   onResetToDefaultsClick_(): Promise<void>
 }
@@ -61,18 +61,18 @@ class TestOriginHandler implements OriginHandler {
   }
 }
 
-// The Brave Origin page is Brave's own Lit element, so nothing upstream
+// The Crux Origin page is Crux's own Lit element, so nothing upstream
 // exercises it.
-suite('BraveOriginPage', () => {
+suite('CruxOriginPage', () => {
   let page: OriginPage
   let handler: TestOriginHandler
 
   async function createPage() {
     document.body.replaceChildren()
-    page = document.createElement('settings-brave-origin-page') as unknown as
+    page = document.createElement('settings-crux-origin-page') as unknown as
         OriginPage
     // The element binds the real handler when it is constructed.
-    page.braveOriginHandler_ = handler
+    page.cruxOriginHandler_ = handler
     document.body.appendChild(page)
     await settled()
   }
@@ -98,29 +98,29 @@ suite('BraveOriginPage', () => {
   setup(() => {
     handler = new TestOriginHandler()
     // Branded builds are always purchased, without asking the handler.
-    loadTimeData.overrideValues({isBraveOriginBrandedBuild: true})
+    loadTimeData.overrideValues({isCruxOriginBrandedBuild: true})
   })
 
   test('the toggles are bound to their policies', async () => {
     await createPage()
 
     const p3a = getToggle('toggleP3AButton')
-    assertEquals('BraveP3AEnabled', p3a.policyKey)
+    assertEquals('CruxP3AEnabled', p3a.policyKey)
     assertFalse(p3a.inverted)
 
     const stats = getToggle('toggleStatsReportingButton')
-    assertEquals('BraveStatsPingEnabled', stats.policyKey)
+    assertEquals('CruxStatsPingEnabled', stats.policyKey)
     assertFalse(stats.inverted)
 
-    // <if expr="enable_brave_rewards">
+    // <if expr="enable_crux_rewards">
     // The policy disables Rewards, so the toggle is inverted.
     const rewards = getToggle('toggleRewardsButton')
-    assertEquals('BraveRewardsDisabled', rewards.policyKey)
+    assertEquals('CruxRewardsDisabled', rewards.policyKey)
     assertTrue(rewards.inverted)
     // </if>
 
     // <if expr="enable_ai_chat">
-    assertEquals('BraveAIChatEnabled', getToggle('toggleLeoAiButton').policyKey)
+    assertEquals('CruxAIChatEnabled', getToggle('toggleLeoAiButton').policyKey)
     // </if>
   })
 
@@ -134,23 +134,23 @@ suite('BraveOriginPage', () => {
   })
 
   test('the onboarding is shown instead when not purchased', async () => {
-    loadTimeData.overrideValues({isBraveOriginBrandedBuild: false})
+    loadTimeData.overrideValues({isCruxOriginBrandedBuild: false})
     handler.isPurchased = false
     await createPage()
 
     assertTrue(
-        !!page.shadowRoot!.querySelector('settings-brave-origin-onboarding'))
+        !!page.shadowRoot!.querySelector('settings-crux-origin-onboarding'))
     assertEquals(0, getToggles().length)
   })
 
   test('the toggles are shown once purchased', async () => {
-    loadTimeData.overrideValues({isBraveOriginBrandedBuild: false})
+    loadTimeData.overrideValues({isCruxOriginBrandedBuild: false})
     handler.isPurchased = true
     await createPage()
 
     assertEquals(
         null,
-        page.shadowRoot!.querySelector('settings-brave-origin-onboarding'))
+        page.shadowRoot!.querySelector('settings-crux-origin-onboarding'))
     assertTrue(getToggles().length > 0)
   })
 
@@ -170,13 +170,13 @@ suite('BraveOriginPage', () => {
 
     // Reload the toggles from the test handler, so their state is known.
     // Non-inverted policies are on when true, inverted ones when false.
-    handler.policyValues.set('BraveP3AEnabled', true)
-    handler.policyValues.set('BraveStatsPingEnabled', false)
-    // <if expr="enable_brave_rewards">
-    handler.policyValues.set('BraveRewardsDisabled', false)
+    handler.policyValues.set('CruxP3AEnabled', true)
+    handler.policyValues.set('CruxStatsPingEnabled', false)
+    // <if expr="enable_crux_rewards">
+    handler.policyValues.set('CruxRewardsDisabled', false)
     // </if>
     for (const toggle of getToggles()) {
-      toggle.braveOriginHandler_ = handler
+      toggle.cruxOriginHandler_ = handler
       await toggle.loadPolicyValue_()
     }
     await settled()
@@ -187,9 +187,9 @@ suite('BraveOriginPage', () => {
     await page.onResetToDefaultsClick_()
 
     // Enabled toggles are turned off, accounting for inversion.
-    const expected = [{key: 'BraveP3AEnabled', value: false}]
-    // <if expr="enable_brave_rewards">
-    expected.push({key: 'BraveRewardsDisabled', value: true})
+    const expected = [{key: 'CruxP3AEnabled', value: false}]
+    // <if expr="enable_crux_rewards">
+    expected.push({key: 'CruxRewardsDisabled', value: true})
     // </if>
     for (const call of expected) {
       assertTrue(
@@ -200,7 +200,7 @@ suite('BraveOriginPage', () => {
 
     // Toggles that were already off are left alone.
     assertFalse(
-        handler.setCalls.some((c) => c.key === 'BraveStatsPingEnabled'))
+        handler.setCalls.some((c) => c.key === 'CruxStatsPingEnabled'))
 
     // Nothing is turned on.
     const inverted = new Set(
@@ -208,6 +208,6 @@ suite('BraveOriginPage', () => {
     for (const call of handler.setCalls) {
       assertEquals(inverted.has(call.key), call.value, call.key)
     }
-    assertDeepEquals(false, handler.policyValues.get('BraveP3AEnabled'))
+    assertDeepEquals(false, handler.policyValues.get('CruxP3AEnabled'))
   })
 })

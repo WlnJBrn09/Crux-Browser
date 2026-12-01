@@ -4,6 +4,6 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Load Brave's Polymer overrides before this page's components.
+  - description: Load Crux's Polymer overrides before this page's components.
     add_import:
-      entry: import 'chrome://resources/brave/polymer_overriding.js';
+      entry: import 'chrome://resources/crux/polymer_overriding.js';

@@ -8,7 +8,7 @@ substitutions:
       Move `CanonicalizeHostForMatching()` out of the anonymous namespace.
 
       It is the namespace's last helper, so the namespace closes before it
-      instead, and the helper becomes the `URLPattern` static member Brave's
+      instead, and the helper becomes the `URLPattern` static member Crux's
       Debounce and Request-OTR rules call. The body ends at the helper's own
       closing brace, which the namespace's must follow: a helper added after
       it fails the match rather than leaving the namespace too.

@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_WINDOW_CLOSING_CONFIRM_WINDOW_CLOSING_CONFIRM_CONTROLLER_H_
-#define BRAVE_BROWSER_UI_WINDOW_CLOSING_CONFIRM_WINDOW_CLOSING_CONFIRM_CONTROLLER_H_
+#ifndef CRUX_BROWSER_UI_WINDOW_CLOSING_CONFIRM_WINDOW_CLOSING_CONFIRM_CONTROLLER_H_
+#define CRUX_BROWSER_UI_WINDOW_CLOSING_CONFIRM_WINDOW_CLOSING_CONFIRM_CONTROLLER_H_
 
 #include "base/memory/raw_ref.h"
 #include "base/memory/weak_ptr.h"
@@ -48,4 +48,4 @@ class WindowClosingConfirmController {
   base::WeakPtrFactory<WindowClosingConfirmController> weak_ptr_factory_{this};
 };
 
-#endif  // BRAVE_BROWSER_UI_WINDOW_CLOSING_CONFIRM_WINDOW_CLOSING_CONFIRM_CONTROLLER_H_
+#endif  // CRUX_BROWSER_UI_WINDOW_CLOSING_CONFIRM_WINDOW_CLOSING_CONFIRM_CONTROLLER_H_

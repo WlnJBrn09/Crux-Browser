@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/conversation_share_store.h"
+#include "crux/components/ai_chat/core/browser/conversation_share_store.h"
 
 #include <algorithm>
 #include <functional>
@@ -18,10 +18,10 @@
 #include "base/check_deref.h"
 #include "base/functional/bind.h"
 #include "base/task/bind_post_task.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/ai_chat/core/proto/store.pb.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/proto/store.pb.h"
 #include "components/os_crypt/async/browser/os_crypt_async.h"
 #include "components/os_crypt/async/common/encryptor.h"
 #include "components/prefs/pref_service.h"
@@ -232,7 +232,7 @@ ConversationShareStore::ReadRecords() {
   CHECK(encryptor_);
   auto records = std::make_unique<store::ConversationSharesProto>();
   const std::string stored =
-      prefs_->GetString(prefs::kBraveAIChatConversationShares);
+      prefs_->GetString(prefs::kCruxAIChatConversationShares);
   if (stored.empty()) {
     return records;
   }
@@ -253,7 +253,7 @@ ConversationShareStore::ReadRecords() {
     }
     // Anything else will never be readable, so discard it rather than let it
     // stop shares from being recorded from now on.
-    prefs_->ClearPref(prefs::kBraveAIChatConversationShares);
+    prefs_->ClearPref(prefs::kCruxAIChatConversationShares);
     return records;
   }
 
@@ -341,7 +341,7 @@ void ConversationShareStore::WriteRecords(
     const store::ConversationSharesProto& records) {
   CHECK(encryptor_);
   if (records.shares().empty()) {
-    prefs_->ClearPref(prefs::kBraveAIChatConversationShares);
+    prefs_->ClearPref(prefs::kCruxAIChatConversationShares);
     return;
   }
 
@@ -355,7 +355,7 @@ void ConversationShareStore::WriteRecords(
   if (!ciphertext) {
     return;
   }
-  prefs_->SetString(prefs::kBraveAIChatConversationShares,
+  prefs_->SetString(prefs::kCruxAIChatConversationShares,
                     base::Base64Encode(*ciphertext));
 }
 

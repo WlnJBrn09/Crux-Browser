@@ -6,10 +6,10 @@
 // Adds Sec-GPC to exceptions in ContainsForbiddenSecurityHeader. Otherwise,
 // it gets flagged as a "Forbidden Sec- header from renderer" by
 // CorsURLLoaderFactory.
-#define BRAVE_CONTAINS_FORBIDDEN_SECURITY_HEADER           \
+#define CRUX_CONTAINS_FORBIDDEN_SECURITY_HEADER           \
   if (base::EqualsCaseInsensitiveASCII(name, "Sec-GPC")) { \
     return value == "1";                                   \
   }
 
 #include <services/network/public/cpp/header_util.cc>
-#undef BRAVE_CONTAINS_FORBIDDEN_SECURITY_HEADER
+#undef CRUX_CONTAINS_FORBIDDEN_SECURITY_HEADER

@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/content/browser/ai_chat_tab_helper.h"
+#include "crux/components/ai_chat/content/browser/ai_chat_tab_helper.h"
 
 #include <memory>
 #include <vector>
@@ -12,8 +12,8 @@
 #include "base/functional/bind.h"
 #include "base/memory/raw_ptr.h"
 #include "base/memory/raw_ref.h"
-#include "brave/components/ai_chat/content/browser/associated_web_contents_content.h"
-#include "brave/components/ai_chat/core/browser/associated_content_delegate.h"
+#include "crux/components/ai_chat/content/browser/associated_web_contents_content.h"
+#include "crux/components/ai_chat/core/browser/associated_content_delegate.h"
 #include "components/tabs/public/mock_tab_interface.h"
 #include "components/tabs/public/tab_interface.h"
 #include "content/public/browser/web_contents.h"

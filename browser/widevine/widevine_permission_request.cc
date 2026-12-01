@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/widevine/widevine_permission_request.h"
+#include "crux/browser/widevine/widevine_permission_request.h"
 
 #include <memory>
 
 #include "base/check.h"
-#include "brave/browser/widevine/widevine_utils.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/permissions/permission_widevine_utils.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/widevine/widevine_utils.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/permissions/permission_widevine_utils.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "build/build_config.h"
 #include "chrome/browser/lifetime/application_lifetime.h"
 #include "chrome/browser/profiles/profile.h"

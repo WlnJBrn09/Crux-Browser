@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/workspaces/workspaces_bubble_view.h"
+#include "crux/browser/ui/views/workspaces/workspaces_bubble_view.h"
 
 #include <string>
 
@@ -11,13 +11,13 @@
 #include "base/strings/utf_string_conversions.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/time/time.h"
-#include "brave/browser/ui/views/frame/brave_tab_strip_region_view.h"
-#include "brave/browser/ui/views/workspaces/workspace_row_view.h"
-#include "brave/browser/workspaces/features.h"
-#include "brave/browser/workspaces/workspace_metadata.h"
-#include "brave/browser/workspaces/workspace_service.h"
-#include "brave/browser/workspaces/workspace_service_factory.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/ui/views/frame/crux_tab_strip_region_view.h"
+#include "crux/browser/ui/views/workspaces/workspace_row_view.h"
+#include "crux/browser/workspaces/features.h"
+#include "crux/browser/workspaces/workspace_metadata.h"
+#include "crux/browser/workspaces/workspace_service.h"
+#include "crux/browser/workspaces/workspace_service_factory.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/browser/ui/views/frame/browser_view.h"
 #include "chrome/browser/ui/views/tabs/tab_strip_control_button.h"
 #include "chrome/test/base/in_process_browser_test.h"
@@ -34,10 +34,10 @@
 
 namespace {
 
-BraveHorizontalTabStripRegionView* GetHorizontalTabStripRegion(
+CruxHorizontalTabStripRegionView* GetHorizontalTabStripRegion(
     BrowserWindowInterface* browser) {
   auto* browser_view = BrowserView::GetBrowserViewForBrowser(browser);
-  return views::AsViewClass<BraveHorizontalTabStripRegionView>(
+  return views::AsViewClass<CruxHorizontalTabStripRegionView>(
       browser_view->tab_strip_view());
 }
 

@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_GOOGLE_SIGN_IN_PERMISSION_FEATURES_H_
-#define BRAVE_COMPONENTS_GOOGLE_SIGN_IN_PERMISSION_FEATURES_H_
+#ifndef CRUX_COMPONENTS_GOOGLE_SIGN_IN_PERMISSION_FEATURES_H_
+#define CRUX_COMPONENTS_GOOGLE_SIGN_IN_PERMISSION_FEATURES_H_
 
 #include "base/feature_list.h"
 
 namespace google_sign_in_permission::features {
 
-BASE_DECLARE_FEATURE(kBraveGoogleSignInPermission);
+BASE_DECLARE_FEATURE(kCruxGoogleSignInPermission);
 
 }  // namespace google_sign_in_permission::features
 
-#endif  // BRAVE_COMPONENTS_GOOGLE_SIGN_IN_PERMISSION_FEATURES_H_
+#endif  // CRUX_COMPONENTS_GOOGLE_SIGN_IN_PERMISSION_FEATURES_H_

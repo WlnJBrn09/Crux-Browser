@@ -1,12 +1,12 @@
 diff --git a/components/permissions/BUILD.gn b/components/permissions/BUILD.gn
-index 0ac3930260e708514d3e788cb4cf60de999d8ef7..c9822135a430dc81065ff9e0cd60f393a3775df7 100644
+index 0ac3930260e708514d3e788cb4cf60de999d8ef7..6f3144420b5025f6eb2d22f79fc3819999486167 100644
 --- a/components/permissions/BUILD.gn
 +++ b/components/permissions/BUILD.gn
 @@ -2,11 +2,12 @@
  # Use of this source code is governed by a BSD-style license that can be
  # found in the LICENSE file.
  
-+import("//brave/components/permissions/sources.gni")
++import("//crux/components/permissions/sources.gni")
  import("//components/guest_view/buildflags/buildflags.gni")
  import("//device/vr/buildflags/buildflags.gni")
  import("//services/device/public/cpp/geolocation/buildflags.gni")
@@ -20,7 +20,7 @@ index 0ac3930260e708514d3e788cb4cf60de999d8ef7..c9822135a430dc81065ff9e0cd60f393
      "switches.cc",
      "switches.h",
    ]
-+  sources += brave_components_permissions_sources
++  sources += crux_components_permissions_sources
    deps = [
      "//base",
      "//components/back_forward_cache",
@@ -28,7 +28,7 @@ index 0ac3930260e708514d3e788cb4cf60de999d8ef7..c9822135a430dc81065ff9e0cd60f393
      "//ui/strings:ui_strings_grit",
      "//url",
    ]
-+  deps += brave_components_permissions_deps
++  deps += crux_components_permissions_deps
    if (enable_vr) {
      deps += [ "//device/vr/public/cpp" ]
    }

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/p3a/nitro_utils/attestation.h"
+#include "crux/components/p3a/nitro_utils/attestation.h"
 
 #include <algorithm>
 #include <cstring>
@@ -22,7 +22,7 @@
 #include "base/logging.h"
 #include "base/strings/string_number_conversions.h"
 #include "base/strings/string_util.h"
-#include "brave/components/p3a/nitro_utils/cose.h"
+#include "crux/components/p3a/nitro_utils/cose.h"
 #include "components/cbor/reader.h"
 #include "crypto/random.h"
 #include "net/base/url_util.h"
@@ -71,7 +71,7 @@ net::NetworkTrafficAnnotationTag AttestationAnnotation() {
         "Used to validate an AWS Nitro Enclave attestation document. "
         "Nitro Enclaves are used in services such as P3A, to protect user anonymity."
       trigger:
-        "Attestation requests are automatically sent at intervals while Brave "
+        "Attestation requests are automatically sent at intervals while Crux "
         "is running."
       data: "A random nonce, and attestation document"
       destination: WEBSITE

@@ -3,13 +3,13 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_CONTAINERS_CORE_BROWSER_DEFAULT_CONTAINERS_LIST_H_
-#define BRAVE_COMPONENTS_CONTAINERS_CORE_BROWSER_DEFAULT_CONTAINERS_LIST_H_
+#ifndef CRUX_COMPONENTS_CONTAINERS_CORE_BROWSER_DEFAULT_CONTAINERS_LIST_H_
+#define CRUX_COMPONENTS_CONTAINERS_CORE_BROWSER_DEFAULT_CONTAINERS_LIST_H_
 
 #include <array>
 #include <vector>
 
-#include "brave/components/containers/core/mojom/containers.mojom.h"
+#include "crux/components/containers/core/mojom/containers.mojom.h"
 
 namespace containers {
 
@@ -31,4 +31,4 @@ std::vector<mojom::ContainerPtr> CreateDefaultContainersList();
 
 }  // namespace containers
 
-#endif  // BRAVE_COMPONENTS_CONTAINERS_CORE_BROWSER_DEFAULT_CONTAINERS_LIST_H_
+#endif  // CRUX_COMPONENTS_CONTAINERS_CORE_BROWSER_DEFAULT_CONTAINERS_LIST_H_

@@ -9,9 +9,9 @@
 
 #include "base/path_service.h"
 #include "base/test/run_until.h"
-#include "brave/components/constants/brave_paths.h"
-#include "brave/components/email_aliases/features.h"
-#include "brave/components/email_aliases/pref_names.h"
+#include "crux/components/constants/crux_paths.h"
+#include "crux/components/email_aliases/features.h"
+#include "crux/components/email_aliases/pref_names.h"
 #include "build/build_config.h"
 #include "chrome/browser/autofill/autofill_uitest_util.h"
 #include "chrome/browser/policy/policy_test_utils.h"
@@ -24,7 +24,7 @@
 #include "components/autofill/core/browser/foundations/test_autofill_manager_waiter.h"
 #include "components/autofill/core/browser/suggestions/suggestion.h"
 #include "components/autofill/core/browser/test_utils/autofill_test_util.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "content/public/browser/web_contents.h"
 #include "content/public/test/browser_test.h"
 #include "content/public/test/browser_test_utils.h"
@@ -34,9 +34,9 @@ namespace email_aliases {
 
 namespace {
 
-void ExpectBraveEmailAliasAddressEntry(const autofill::Suggestion& suggestion) {
+void ExpectCruxEmailAliasAddressEntry(const autofill::Suggestion& suggestion) {
   EXPECT_EQ(suggestion.type, autofill::SuggestionType::kAddressEntry);
-  EXPECT_TRUE(suggestion.brave_new_email_alias_suggestion);
+  EXPECT_TRUE(suggestion.crux_new_email_alias_suggestion);
   EXPECT_EQ(suggestion.main_text.value,
             l10n_util::GetStringUTF16(IDS_IDC_NEW_EMAIL_ALIAS));
   ASSERT_EQ(1u, suggestion.labels.size());
@@ -45,10 +45,10 @@ void ExpectBraveEmailAliasAddressEntry(const autofill::Suggestion& suggestion) {
   EXPECT_EQ(suggestion.icon, autofill::Suggestion::Icon::kEmail);
 }
 
-const autofill::Suggestion* FindBraveEmailAliasSuggestion(
+const autofill::Suggestion* FindCruxEmailAliasSuggestion(
     const std::vector<autofill::Suggestion>& suggestions) {
   const auto it = std::ranges::find_if(
-      suggestions, &autofill::Suggestion::brave_new_email_alias_suggestion);
+      suggestions, &autofill::Suggestion::crux_new_email_alias_suggestion);
   return it == suggestions.end() ? nullptr : &*it;
 }
 
@@ -58,8 +58,8 @@ class TestAutofillClient : public autofill::ChromeAutofillClient {
  public:
   explicit TestAutofillClient(content::WebContents* web_contents)
       : autofill::ChromeAutofillClient(web_contents),
-        brave_autofill_client_(
-            autofill::CreateBraveChromeAutofillClientForTesting(web_contents)) {
+        crux_autofill_client_(
+            autofill::CreateCruxChromeAutofillClientForTesting(web_contents)) {
   }
 
   SuggestionUiSessionId ShowAutofillSuggestions(
@@ -76,21 +76,21 @@ class TestAutofillClient : public autofill::ChromeAutofillClient {
 
   void ResetSuggestions() { suggestions_ = {}; }
 
-  void BraveAddSuggestions(
+  void CruxAddSuggestions(
       const autofill::PasswordFormClassification& form_classification,
       const autofill::FormFieldData& field,
       std::vector<autofill::Suggestion>& chrome_suggestions) override {
-    brave_autofill_client_->BraveAddSuggestions(form_classification, field,
+    crux_autofill_client_->CruxAddSuggestions(form_classification, field,
                                                 chrome_suggestions);
   }
 
-  bool BraveHandleSuggestion(const autofill::Suggestion& suggestion,
+  bool CruxHandleSuggestion(const autofill::Suggestion& suggestion,
                              const autofill::FieldGlobalId& field) override {
-    return brave_autofill_client_->BraveHandleSuggestion(suggestion, field);
+    return crux_autofill_client_->CruxHandleSuggestion(suggestion, field);
   }
 
  private:
-  std::unique_ptr<autofill::ChromeAutofillClient> brave_autofill_client_;
+  std::unique_ptr<autofill::ChromeAutofillClient> crux_autofill_client_;
   std::vector<autofill::Suggestion> suggestions_;
 };
 
@@ -130,7 +130,7 @@ class EmailAliasesAutofillTest : public InProcessBrowserTest,
     autofill::WaitForPersonalDataManagerToBeLoaded(browser()->GetProfile());
 
     embedded_test_server()->ServeFilesFromDirectory(
-        base::PathService::CheckedGet(brave::DIR_TEST_DATA));
+        base::PathService::CheckedGet(crux::DIR_TEST_DATA));
     ASSERT_TRUE(embedded_test_server()->Start());
   }
 
@@ -182,31 +182,31 @@ IN_PROC_BROWSER_TEST_P(EmailAliasesAutofillTest, NewEmailAliasSuggestion) {
 
   ASSERT_LE(3u, autofill_client()->suggestions().size());
 
-  // Saved profile suggestion — kAddressEntry without the Brave flag.
+  // Saved profile suggestion — kAddressEntry without the Crux flag.
   EXPECT_EQ(autofill_client()->suggestions()[0].main_text.value,
             u"johndoe@hades.com");
   EXPECT_EQ(autofill_client()->suggestions()[0].type,
             autofill::SuggestionType::kAddressEntry);
   EXPECT_FALSE(
-      autofill_client()->suggestions()[0].brave_new_email_alias_suggestion);
+      autofill_client()->suggestions()[0].crux_new_email_alias_suggestion);
 
-  const autofill::Suggestion* brave_suggestion =
-      FindBraveEmailAliasSuggestion(autofill_client()->suggestions());
+  const autofill::Suggestion* crux_suggestion =
+      FindCruxEmailAliasSuggestion(autofill_client()->suggestions());
   if (GetParam()) {
     ASSERT_LE(4u, autofill_client()->suggestions().size());
-    ASSERT_NE(brave_suggestion, nullptr);
+    ASSERT_NE(crux_suggestion, nullptr);
 
-    // Brave email alias suggestion — last body row, before footer.
-    ExpectBraveEmailAliasAddressEntry(*brave_suggestion);
-    EXPECT_EQ(brave_suggestion, &autofill_client()->suggestions()[1]);
+    // Crux email alias suggestion — last body row, before footer.
+    ExpectCruxEmailAliasAddressEntry(*crux_suggestion);
+    EXPECT_EQ(crux_suggestion, &autofill_client()->suggestions()[1]);
 
     EXPECT_EQ(autofill_client()->suggestions()[2].type,
               autofill::SuggestionType::kSeparator);
     EXPECT_EQ(autofill_client()->suggestions()[3].type,
               autofill::SuggestionType::kManageAddress);
   } else {
-    // Feature is disabled — no Brave email alias suggestion.
-    EXPECT_EQ(brave_suggestion, nullptr);
+    // Feature is disabled — no Crux email alias suggestion.
+    EXPECT_EQ(crux_suggestion, nullptr);
 
     EXPECT_EQ(3u, autofill_client()->suggestions().size());
     EXPECT_EQ(autofill_client()->suggestions()[1].type,
@@ -234,13 +234,13 @@ IN_PROC_BROWSER_TEST_P(EmailAliasesAutofillTest,
   ASSERT_TRUE(base::test::RunUntil(
       [&]() { return !autofill_client()->suggestions().empty(); }));
 
-  // Brave email alias suggestion as the only entry on signup email field.
+  // Crux email alias suggestion as the only entry on signup email field.
   EXPECT_EQ(1u, autofill_client()->suggestions().size());
 
-  const autofill::Suggestion* brave_suggestion =
-      FindBraveEmailAliasSuggestion(autofill_client()->suggestions());
-  ASSERT_NE(brave_suggestion, nullptr);
-  ExpectBraveEmailAliasAddressEntry(*brave_suggestion);
+  const autofill::Suggestion* crux_suggestion =
+      FindCruxEmailAliasSuggestion(autofill_client()->suggestions());
+  ASSERT_NE(crux_suggestion, nullptr);
+  ExpectCruxEmailAliasAddressEntry(*crux_suggestion);
 
   autofill_client()->ResetSuggestions();
 

@@ -1,15 +1,15 @@
 diff --git a/chrome/browser/ui/views/tabs/tab_slot_view.h b/chrome/browser/ui/views/tabs/tab_slot_view.h
-index a984dcf2515d9d9956eed14744c823ae7e17f982..661afc2020c0f88c9caff4b7a29a269452498b08 100644
+index a984dcf2515d9d9956eed14744c823ae7e17f982..9b86f2ed3406802d31fda6893e7e8010fed28b1b 100644
 --- a/chrome/browser/ui/views/tabs/tab_slot_view.h
 +++ b/chrome/browser/ui/views/tabs/tab_slot_view.h
-@@ -7,6 +7,7 @@
- 
- #include <optional>
- 
-+#include "brave/components/tabs/public/tree_tab_node_id.h"
+@@ -10,6 +10,7 @@
  #include "chrome/browser/ui/views/tabs/tab_strip_layout.h"
  #include "components/split_tabs/split_tab_id.h"
  #include "components/tab_groups/tab_group_id.h"
++#include "crux/components/tabs/public/tree_tab_node_id.h"
+ #include "ui/base/metadata/metadata_header_macros.h"
+ #include "ui/views/view.h"
+ 
 @@ -58,6 +59,18 @@ class TabSlotView : public views::View {
    // views::View:
    gfx::Rect GetAnchorBoundsInScreen() const override;

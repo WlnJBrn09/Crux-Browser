@@ -5,13 +5,13 @@
 
 module network.mojom;
 
-[BraveAdd]
+[CruxAdd]
 struct DnsRequestCounts {
   uint64 total_count;
   uint64 upgraded_count;
 };
 
-[BraveExtend]
+[CruxExtend]
 interface NetworkService {
   GetDnsRequestCountsAndReset() => (DnsRequestCounts counts);
 };

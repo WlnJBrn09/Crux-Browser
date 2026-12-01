@@ -10,9 +10,9 @@ substitutions:
       class_name: PermissionContextBase
       rename: PermissionContextBase_ChromiumImpl
 
-  - description: 'Calls BraveCanBypassEmbeddingOriginCheck for wallet handling'
+  - description: 'Calls CruxCanBypassEmbeddingOriginCheck for wallet handling'
     regex:
       pattern: 'CanBypassEmbeddingOriginCheck('
-      replace: 'BraveCanBypassEmbeddingOriginCheck(content_settings_type_, '
+      replace: 'CruxCanBypassEmbeddingOriginCheck(content_settings_type_, '
 
     count: 2

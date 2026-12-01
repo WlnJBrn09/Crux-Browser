@@ -56,8 +56,8 @@ README.*   text eol=lf
 VERSION   text eol=lf
 
 # These files should have CRLF
-win_build_output/midl/brave/**/*.c   text eol=crlf
-win_build_output/midl/brave/**/*.h   text eol=crlf
+win_build_output/midl/crux/**/*.c   text eol=crlf
+win_build_output/midl/crux/**/*.h   text eol=crlf
 win_build_output/midl/chrome/**/*.c   text eol=crlf
 win_build_output/midl/chrome/**/*.h   text eol=crlf
 

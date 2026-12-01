@@ -5,12 +5,12 @@
 
 #include "extensions/buildflags/buildflags.h"
 
-// Android uses its own BraveExtensionManagement implementation; include the
+// Android uses its own CruxExtensionManagement implementation; include the
 // matching header to avoid an ODR violation.
 #if BUILDFLAG(ENABLE_EXTENSIONS)
-#include "brave/browser/extensions/brave_extension_management.h"
+#include "crux/browser/extensions/crux_extension_management.h"
 #elif BUILDFLAG(ENABLE_EXTENSIONS_CORE)
-#include "brave/browser/extensions/android/brave_extension_management.h"
+#include "crux/browser/extensions/android/crux_extension_management.h"
 #endif
 
 #include <chrome/browser/extensions/extension_management.cc>

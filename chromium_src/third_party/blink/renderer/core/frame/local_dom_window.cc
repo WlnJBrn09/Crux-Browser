@@ -5,7 +5,7 @@
 
 #include "third_party/blink/renderer/core/frame/local_dom_window.h"
 
-#include "brave/third_party/blink/renderer/core/farbling/brave_session_cache.h"
+#include "crux/third_party/blink/renderer/core/farbling/crux_session_cache.h"
 // Include mouse_event.h, pointer_event.h here to avoid re-defining
 // tokens named screenX, screenY:
 #include "third_party/blink/renderer/core/events/mouse_event.h"
@@ -19,7 +19,7 @@
 #define resizeTo resizeTo_ChromiumImpl
 #define moveTo moveTo_ChromiumImpl
 
-#define BRAVE_LOCAL_DOM_WINDOW_CAN_EXECUTE_SCRIPTS                 \
+#define CRUX_LOCAL_DOM_WINDOW_CAN_EXECUTE_SCRIPTS                 \
   if (WebContentSettingsClient* settings_client =                  \
           GetFrame()->GetContentSettingsClient()) {                \
     script_enabled = settings_client->AllowScript(script_enabled); \
@@ -30,7 +30,7 @@
 #define ScriptEnabled() ScriptEnabled(Url())
 
 #include <third_party/blink/renderer/core/frame/local_dom_window.cc>
-#undef BRAVE_LOCAL_DOM_WINDOW_CAN_EXECUTE_SCRIPTS
+#undef CRUX_LOCAL_DOM_WINDOW_CAN_EXECUTE_SCRIPTS
 #undef outerHeight
 #undef outerWidth
 #undef screenX
@@ -41,9 +41,9 @@
 
 namespace blink {
 
-using brave::BlockScreenFingerprinting;
-using brave::FarbleInteger;
-using brave::FarbleKey;
+using crux::BlockScreenFingerprinting;
+using crux::FarbleInteger;
+using crux::FarbleKey;
 
 const SecurityOrigin* GetEphemeralStorageOrigin(LocalDOMWindow* window) {
   auto* frame = window->GetFrame();
@@ -64,7 +64,7 @@ int LocalDOMWindow::outerWidth() const {
   ExecutionContext* context = GetExecutionContext();
   auto* top_window = DynamicTo<LocalDOMWindow>(top());
   return BlockScreenFingerprinting(context) && top_window
-             ? FarbleInteger(context, brave::FarbleKey::kWindowInnerWidth,
+             ? FarbleInteger(context, crux::FarbleKey::kWindowInnerWidth,
                              top_window->innerWidth(), 0, 8)
              : outerWidth_ChromiumImpl();
 }
@@ -75,7 +75,7 @@ int LocalDOMWindow::outerHeight() const {
   ExecutionContext* context = GetExecutionContext();
   auto* top_window = DynamicTo<LocalDOMWindow>(top());
   return BlockScreenFingerprinting(context) && top_window
-             ? FarbleInteger(context, brave::FarbleKey::kWindowInnerHeight,
+             ? FarbleInteger(context, crux::FarbleKey::kWindowInnerHeight,
                              top_window->innerHeight(), 0, 8)
              : outerHeight_ChromiumImpl();
 }
@@ -84,7 +84,7 @@ int LocalDOMWindow::screenX() const {
   // Prevent fingerprinter use of screenX, screenLeft by returning value near 0:
   ExecutionContext* context = GetExecutionContext();
   return BlockScreenFingerprinting(context)
-             ? FarbleInteger(context, brave::FarbleKey::kWindowScreenX, 0, 0, 8)
+             ? FarbleInteger(context, crux::FarbleKey::kWindowScreenX, 0, 0, 8)
              : screenX_ChromiumImpl();
 }
 
@@ -92,7 +92,7 @@ int LocalDOMWindow::screenY() const {
   // Prevent fingerprinter use of screenY, screenTop by returning value near 0:
   ExecutionContext* context = GetExecutionContext();
   return BlockScreenFingerprinting(context)
-             ? FarbleInteger(context, brave::FarbleKey::kWindowScreenY, 0, 0, 8)
+             ? FarbleInteger(context, crux::FarbleKey::kWindowScreenY, 0, 0, 8)
              : screenY_ChromiumImpl();
 }
 

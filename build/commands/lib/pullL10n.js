@@ -10,17 +10,17 @@ import l10nUtil from './l10nUtil.ts'
 
 const pullL10n = (options) => {
   const cmdOptions = config.defaultOptions
-  cmdOptions.cwd = config.braveCoreDir
+  cmdOptions.cwd = config.cruxCoreDir
 
   // Revert to originals before string replacement because original grd(p)s are
-  // overwritten with modified versions from ./src/brave during build.
+  // overwritten with modified versions from ./src/crux during build.
   const srcDir = config.srcDir
   const targetFilesForReset = ['*.grd', '*.grdp', '*.xtb']
   targetFilesForReset.forEach((targetFile) => {
     util.run('git', ['checkout', '--', targetFile], { cwd: srcDir })
   })
 
-  l10nUtil.getBraveTopLevelPaths().forEach((sourceStringPath) => {
+  l10nUtil.getCruxTopLevelPaths().forEach((sourceStringPath) => {
     if (
       !options.grd_path
       || sourceStringPath.endsWith(path.sep + options.grd_path)

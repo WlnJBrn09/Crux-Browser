@@ -7,10 +7,10 @@
 #include "third_party/blink/public/web/web_local_frame.h"
 
 #if BUILDFLAG(IS_ANDROID)
-#define BRAVE_RENDER_FRAME_IMPL_SHOULD_USE_USER_AGENT_OVERRIDE
+#define CRUX_RENDER_FRAME_IMPL_SHOULD_USE_USER_AGENT_OVERRIDE
 #else
 // clang-format off
-#define BRAVE_RENDER_FRAME_IMPL_SHOULD_USE_USER_AGENT_OVERRIDE \
+#define CRUX_RENDER_FRAME_IMPL_SHOULD_USE_USER_AGENT_OVERRIDE \
     return true;                                               \
   if (false)                                                   \
 // clang-format on
@@ -21,6 +21,6 @@
   web_frame->SetOriginForClearWindowNameCheck(replicated_state->origin)
 
 #include <content/renderer/render_frame_impl.cc>
-#undef BRAVE_RENDER_FRAME_IMPL_SHOULD_USE_USER_AGENT_OVERRIDE
+#undef CRUX_RENDER_FRAME_IMPL_SHOULD_USE_USER_AGENT_OVERRIDE
 
 #undef CreateProvisional

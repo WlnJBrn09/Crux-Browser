@@ -1,7 +1,7 @@
 # Sweep c: security hardening and forked code. See
 # tools/cr/codehealth/scripts/knowledge_base.py for the fields.
 agentic_review {
-  # Build, test, metrics and OWNERS fixes are never enforcement Brave must
+  # Build, test, metrics and OWNERS fixes are never enforcement Crux must
   # follow; MiraclePtr and other campaigns are sweep e's.
   capability_groups {
     subject_pattern_exclusion: "^(?:Revert \"|\\[(?:ash|chromeos|fuchsia|MiraclePtr)\\])|(?i:\\b(?:OWNERS|deps?|tests?|histograms?|metrics?|enum values|variants|constexpr|raw_ptr)\\b)|^ash:"
@@ -18,7 +18,7 @@ agentic_review {
     subject_pattern_exclusion: "^(?:Revert \"|\\[(?:ash|chromeos|fuchsia|Android|PopupCreator)\\])"
     subject_patterns: "(?i)tabnab|\\b(?:sever|protect|block|restrict|prevent|disallow|harden)\\w*\\b.*\\b(?:opener|popup|window\\.open|untrusted|webui)\\b"
     subject_patterns: "(?i)\\b(?:opener|popup|untrusted webui)\\b.*\\b(?:sever|block|restrict|prevent|disallow|harden)\\w*\\b"
-    rules: "tools/cr/codehealth/rules/security/hardening-closes-brave-workaround.md"
+    rules: "tools/cr/codehealth/rules/security/hardening-closes-crux-workaround.md"
   }
   # Tests and fakes add request paths that never ship.
   capability_groups {
@@ -61,7 +61,7 @@ agentic_review {
     subject_patterns: "(?i)\\bsplit\\b.*\\b(?:buildflag|build flag|gn arg|flag)\\b|\\b(?:buildflag|gn arg)\\b.*\\bsplit\\b"
     rules: "tools/cr/codehealth/rules/security/build-flag-splits.md"
   }
-  # half-reverted-changes starts from Brave's reverts, not from the range,
+  # half-reverted-changes starts from Crux's reverts, not from the range,
   # so it reads the whole range.
   capability_groups {
     rules: "tools/cr/codehealth/rules/security/half-reverted-changes.md"

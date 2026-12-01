@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |-
-      Increase the maximum menu width for Brave from 400 to 500
+      Increase the maximum menu width for Crux from 400 to 500
 
       Chromium limits the width to 400 which causes the menu items to be cut off
       when displayed in German. Upstream doesn't specify a reason for this size

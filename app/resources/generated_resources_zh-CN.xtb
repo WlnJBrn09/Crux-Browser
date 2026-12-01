@@ -135,7 +135,7 @@
 <translation id="1085340215550339505">为了及时提供密码更改建议，系统可在云端私密空间中处理您访问的网页的内容和网址</translation>
 <translation id="1085558727130096638">加入<ph name="OWNER_FIRST_NAME"/>和另外 <ph name="NUM_OTHER_MEMBERS"/> 人所在的标签页分组</translation>
 <translation id="1085618740036066768">未选择“<ph name="ITEM"/>”。第 <ph name="INDEX"/> 个，共 <ph name="COUNT"/> 个。按搜索键 + 空格键即可选择。</translation>
-<translation id="1086486568852410168">使用 Brave 智能镜头搜索</translation>
+<translation id="1086486568852410168">使用 Crux 智能镜头搜索</translation>
 <translation id="1090126737595388931">没有任何后台应用在运行</translation>
 <translation id="109038914521989341">请输入复制此数据的原因：</translation>
 <translation id="1090541560108055381">配对之前，请确保在这两部设备上显示的配对码相同</translation>
@@ -161,7 +161,7 @@
 <translation id="1110155001042129815">等待</translation>
 <translation id="1110965959145884739">选择要在此设备上安装哪些语言。为节省磁盘可用空间，系统会让用户共用语言包文件。<ph name="BEGIN_LINK_LEARN_MORE"/>了解详情<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="111168944932507021">聚焦标签页组</translation>
-<translation id="1112227834592480032">选择“Brave 智能镜头”按钮，然后点击并拖动题目</translation>
+<translation id="1112227834592480032">选择“Crux 智能镜头”按钮，然后点击并拖动题目</translation>
 <translation id="1112420131909513020">背景标签页正在使用蓝牙</translation>
 <translation id="1112998165730922436">投放已暂停</translation>
 <translation id="1114102982691049955"><ph name="PRINTER_MANUFACTURER"/> <ph name="PRINTER_MODEL"/> (USB)</translation>
@@ -187,7 +187,7 @@
 <translation id="1128591060186966949">修改搜索引擎</translation>
 <translation id="1129348283834595293">赛博朋克</translation>
 <translation id="1129420403709586868">查看您手机上的照片和媒体内容</translation>
-<translation id="3124093716955985063">向 Brave 询问此图片</translation>
+<translation id="3124093716955985063">向 Crux 询问此图片</translation>
 <translation id="1129850422003387628">管理应用</translation>
 <translation id="1130116586186908674">创建拆分视图</translation>
 <translation id="1130589222747246278"><ph name="WINDOW_TITLE"/> - 属于“<ph name="GROUP_NAME"/>”群组</translation>
@@ -225,7 +225,7 @@
 <translation id="2677077244135067027">Crux 高级保护计划</translation>
 <translation id="1153802775114315167">开始使用扩展程序</translation>
 <translation id="1155816283571436363">正在连接到您的手机</translation>
-<translation id="3265387852639842086">关闭 Brave 搜索侧边栏</translation>
+<translation id="3265387852639842086">关闭 Crux 搜索侧边栏</translation>
 <translation id="1158080958325422608">转换为大写</translation>
 <translation id="1313576820583665285">Crux 中的 Gemini</translation>
 <translation id="1159879754517035595">管理扩展程序设置</translation>
@@ -243,7 +243,7 @@
 <translation id="1167008614036441342">卡片已被移除，因为您近期未使用它</translation>
 <translation id="1168020859489941584">即将在 <ph name="TIME_REMAINING"/>后打开...</translation>
 <translation id="1168704243733734901">近期创建的<ph name="SUBJECT"/> AI 主题 <ph name="INDEX"/>，样式是<ph name="STYLE"/>，情感基调是<ph name="MOOD"/>。</translation>
-<translation id="3650394793235683541">向 Brave 询问与上一个页面有关的问题</translation>
+<translation id="3650394793235683541">向 Crux 询问与上一个页面有关的问题</translation>
 <translation id="116896278675803795">自动更改语言以匹配所选内容</translation>
 <translation id="1169496364218149825">{NUM_SITES,plural, =1{1 个网站已完成审核}other{{NUM_SITES} 个网站已完成审核}}</translation>
 <translation id="1171515578268894665"><ph name="ORIGIN"/> 想连接到 HID 设备</translation>
@@ -252,7 +252,7 @@
 <translation id="1173332155861271669">Passpoint 来源详细信息</translation>
 <translation id="1173894706177603556">重命名</translation>
 <translation id="1174073918202301297">快捷方式已添加</translation>
-<translation id="4720923867206970346">您的连接始终是安全的，除非 Brave 另有说明</translation>
+<translation id="4720923867206970346">您的连接始终是安全的，除非 Crux 另有说明</translation>
 <translation id="5406524350816866271">前往 Crux</translation>
 <translation id="1175131936083782305">您的管理员已停用此功能。</translation>
 <translation id="1175277108283187866">在地址栏中访问网站或开始搜索</translation>
@@ -264,7 +264,7 @@
 <translation id="1177548198167638471">不再询问</translation>
 <translation id="1177863135347784049">自定义</translation>
 <translation id="1178093605842850860">可以读取和更改此网站</translation>
-<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>系统会共享标签页以提供更相关的回答。<ph name="END_BOLD"/>在您开始新对话时，Brave 会使用打开的标签页的内容和网址。您可以随时更改此设置。</translation>
+<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>系统会共享标签页以提供更相关的回答。<ph name="END_BOLD"/>在您开始新对话时，Crux 会使用打开的标签页的内容和网址。您可以随时更改此设置。</translation>
 <translation id="1178581264944972037">暂停</translation>
 <translation id="117916940443676133">您尚未设置 PIN 码来保护您的安全密钥。要管理登录数据，请先创建一个 PIN 码。</translation>
 <translation id="1179400851034021914">IBAN 无效</translation>
@@ -381,8 +381,8 @@
 <translation id="1264781984427545059">{NUM_SITES,plural, =1{发现了 1 个向用户发送大量通知的网站}other{发现了 {NUM_SITES} 个向用户发送大量通知的网站}}</translation>
 <translation id="1264956950255940376">眯左眼</translation>
 <translation id="1265094893042958831">正在为此页面生成建议…</translation>
-<translation id="1220306721041152328">您的应用和设置会在您使用自己的 Brave 账号登录的所有 ChromeOS Flex 设备上保持同步。如需了解浏览器同步选项，请转到 <ph name="LINK_BEGIN"/>Brave 设置<ph name="LINK_END"/>。</translation>
-<translation id="1267081565119405990">截屏或搜索屏幕后，系统会显示更多操作，例如添加到日历、创建 Brave 文档等。</translation>
+<translation id="1220306721041152328">您的应用和设置会在您使用自己的 Crux 账号登录的所有 ChromeOS Flex 设备上保持同步。如需了解浏览器同步选项，请转到 <ph name="LINK_BEGIN"/>Crux 设置<ph name="LINK_END"/>。</translation>
+<translation id="1267081565119405990">截屏或搜索屏幕后，系统会显示更多操作，例如添加到日历、创建 Crux 文档等。</translation>
 <translation id="126710816202626562">翻译语言：</translation>
 <translation id="1267649802567297774">生成了第 <ph name="INDEX"/> 张<ph name="SUBJECT"/>图片，样式是<ph name="STYLE"/>，情感基调是<ph name="MOOD"/>。</translation>
 <translation id="126768002343224824">16 倍</translation>
@@ -404,7 +404,7 @@
 <translation id="1282689009629709205">技能库</translation>
 <translation id="1284277788676816155">不允许保存数据</translation>
 <translation id="1285320974508926690">一律不翻译此网站</translation>
-<translation id="1285484354230578868">将数据存储在您的 Brave 云端硬盘账号中</translation>
+<translation id="1285484354230578868">将数据存储在您的 Crux 云端硬盘账号中</translation>
 <translation id="1285625592773741684">当前的流量使用设置是“移动数据”</translation>
 <translation id="1285815028662278915">您的移动流量可能不支持热点。<ph name="BEGIN_LINK_LEARN_MORE"/>了解详情<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="1286901453440314450">不可信证书</translation>
@@ -507,7 +507,7 @@
 <translation id="1378613616312864539">此设置由“<ph name="NAME"/>”控制</translation>
 <translation id="1378715594598306389">查看更多标签页</translation>
 <translation id="1380028686461971526">自动联网</translation>
-<translation id="3390076845266164299">系统会将<ph name="LANGUAGE"/>语音发送给 Brave 以供处理</translation>
+<translation id="3390076845266164299">系统会将<ph name="LANGUAGE"/>语音发送给 Crux 以供处理</translation>
 <translation id="138181280295369883">登录即可在自己的所有设备上获取保存的信息等内容</translation>
 <translation id="1382174183118245544">信用卡号</translation>
 <translation id="1383065744946263511">固定到工具栏</translation>
@@ -515,7 +515,7 @@
 <translation id="1383597849754832576">无法下载实时字幕文件。请稍后再试。</translation>
 <translation id="1383861834909034572">完成时打开</translation>
 <translation id="1383876407941801731">搜索</translation>
-<translation id="6782559435608225642">主动为采用其他语言的网站提供 Brave 翻译服务</translation>
+<translation id="8524475968826094866">主动为采用其他语言的网站提供 Crux 翻译服务</translation>
 <translation id="1384959399684842514">已暂停下载</translation>
 <translation id="1386966479075994683">展开标签页</translation>
 <translation id="1388253969141979417">允许使用您的麦克风</translation>
@@ -676,7 +676,7 @@
 <translation id="151501797353681931">从 Safari 中导入</translation>
 <translation id="2105853210427947841">若要使用代码进行投放，请开启 Crux 浏览器同步设置</translation>
 <translation id="1521442365706402292">管理证书</translation>
-<translation id="1521655867290435174">Brave 表格</translation>
+<translation id="1521655867290435174">Crux 表格</translation>
 <translation id="1521933835545997395">已连接到 Android 手机</translation>
 <translation id="1523279371236772909">过去一个月内看过</translation>
 <translation id="1523978563989812243">文字转语音引擎</translation>
@@ -697,7 +697,7 @@
 <translation id="1535753739390684432">让系统大声朗读特定文字。首先，选择屏幕底部的“随选朗读”图标，然后突出显示文字。</translation>
 <translation id="1536754031901697553">正在断开连接…</translation>
 <translation id="1536883206862903762">此操作会停用扩展程序，并将设置重置为安全的默认设置。系统会保留标签页、文件和 Cookie。<ph name="LINK_BEGIN"/>了解详情<ph name="LINK_END"/></translation>
-<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>系统会共享标签页以提供更相关的回答。<ph name="END_BOLD_1"/>在您开始新对话时，Brave 会使用打开的标签页的内容和网址。您随时可以更改此设置。<ph name="BEGIN_BOLD_2"/>组织数据的隐私性和安全性有保障。<ph name="END_BOLD_2"/>此类数据不会用于改进生成式 AI 模型。</translation>
+<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>系统会共享标签页以提供更相关的回答。<ph name="END_BOLD_1"/>在您开始新对话时，Crux 会使用打开的标签页的内容和网址。您随时可以更改此设置。<ph name="BEGIN_BOLD_2"/>组织数据的隐私性和安全性有保障。<ph name="END_BOLD_2"/>此类数据不会用于改进生成式 AI 模型。</translation>
 <translation id="1537254971476575106">全屏放大镜</translation>
 <translation id="1538808328818992871">必须至少包含 <ph name="MIN_LENGTH"/> 个字符</translation>
 <translation id="1539248305642687917">不允许网站替换键盘输入</translation>
@@ -866,7 +866,7 @@
 <translation id="165448107578581061">Gemini 正在处理您的任务…</translation>
 <translation id="1654580009054503925">不得显示请求</translation>
 <translation id="1656528038316521561">背景不透明度</translation>
-<translation id="4711067597921221305">将使用情况统计信息和崩溃报告自动发送给 Brave，帮助我们完善 <ph name="PRODUCT_NAME"/></translation>
+<translation id="4711067597921221305">将使用情况统计信息和崩溃报告自动发送给 Crux，帮助我们完善 <ph name="PRODUCT_NAME"/></translation>
 <translation id="1657937299377480641">要重新登录并访问教育资源，请让您的家长向您授予权限</translation>
 <translation id="1658424621194652532">此网页正在使用您的麦克风。</translation>
 <translation id="1660405268563702784">“<ph name="APP_NAME"/>”有可用更新</translation>
@@ -955,7 +955,7 @@
 <translation id="1722460139690167654">您的<ph name="BEGIN_LINK"/><ph name="DEVICE_TYPE"/><ph name="END_LINK"/>由 <ph name="ENROLLMENT_DOMAIN"/> 管理</translation>
 <translation id="1723824996674794290">打开新的窗口(&amp;N)</translation>
 <translation id="1724801751621173132">输入法</translation>
-<translation id="1725585416709851618">请尝试在“设置”中启用 Brave 云端硬盘，然后选择“重试”，或者选择“在基本编辑器中打开”以便使用有限的查看和编辑选项。</translation>
+<translation id="1725585416709851618">请尝试在“设置”中启用 Crux 云端硬盘，然后选择“重试”，或者选择“在基本编辑器中打开”以便使用有限的查看和编辑选项。</translation>
 <translation id="1729533290416704613">它还能够控制您通过多功能框进行搜索时系统显示的页面。</translation>
 <translation id="1730989807608739928">滚动至最后一个标签页</translation>
 <translation id="1731520826054843792">Microsoft 证书模板</translation>
@@ -993,7 +993,7 @@
 <translation id="1763808908432309942">在新标签页中打开</translation>
 <translation id="1764226536771329714">Beta 版</translation>
 <translation id="1766575458646819543">已退出全屏模式</translation>
-<translation id="2780099046045177382">将密码安全地保存到您的 Brave 账号中，彻底为您免除再次输入的麻烦</translation>
+<translation id="2780099046045177382">将密码安全地保存到您的 Crux 账号中，彻底为您免除再次输入的麻烦</translation>
 <translation id="1767043563165955993">使用此账号登录 Android 应用</translation>
 <translation id="1767508543310534319">标点符号语音提示</translation>
 <translation id="1768212860412467516">针对实验“<ph name="EXPERIMENT_NAME"/>”发送反馈。</translation>
@@ -1165,7 +1165,7 @@
 <translation id="1892453608039100484">1. 点击下方的“<ph name="BUTTON_LABEL"/>”
 2. 在 Windows 设置中点击“<ph name="BUTTON_2"/>”</translation>
 <translation id="1895658205118569222">关机</translation>
-<translation id="1896353439080510710">对话内容会经过人工审核，并用于改进 Brave AI。Gemini 是一款 AI 工具，可能会出错。您可以<ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>管理活动记录<ph name="END_LINK_MANAGE_ACTIVITY"/>，包括您的位置信息。<ph name="BEGIN_LINK_LEARN_MORE"/>详细了解您有哪些选择<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="1896353439080510710">对话内容会经过人工审核，并用于改进 Crux AI。Gemini 是一款 AI 工具，可能会出错。您可以<ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>管理活动记录<ph name="END_LINK_MANAGE_ACTIVITY"/>，包括您的位置信息。<ph name="BEGIN_LINK_LEARN_MORE"/>详细了解您有哪些选择<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="1897120393475391208">使用安全系数高的密码</translation>
 <translation id="1897860317037652061">扫描失败</translation>
 <translation id="1898804291554630487">询问与此页面有关的问题</translation>
@@ -1206,7 +1206,7 @@
 <translation id="192494336144674234">打开方式</translation>
 <translation id="1925017091976104802">按 <ph name="MODIFIER_KEY_DESCRIPTION"/> 即可粘贴</translation>
 <translation id="1925021887439448749">输入自定义网址</translation>
-<translation id="8049922435917813862">2022 年 12 月之后，旧版 Brave 应用将无法在 Windows 设备上开启。您可查看是否有可用的新版本。</translation>
+<translation id="8049922435917813862">2022 年 12 月之后，旧版 Crux 应用将无法在 Windows 设备上开启。您可查看是否有可用的新版本。</translation>
 <translation id="1925907592956229423">不起作用？</translation>
 <translation id="1926339101652878330">这些设置由企业政策控制。如需更多信息，请与管理员联系。</translation>
 <translation id="1926887872692564784">光标</translation>
@@ -1255,7 +1255,7 @@
 <translation id="1956167375087861299">不得使用标识符来播放受保护内容</translation>
 <translation id="1956390763342388273">此操作会上传“<ph name="FOLDER_PATH"/>”下的所有文件。请仅在您信任该网站的情况下执行此操作。</translation>
 <translation id="1956890443345590119">{NUM_EXTENSIONS,plural, =1{已审核 1 个扩展程序}other{已审核 {NUM_EXTENSIONS} 个扩展程序}}</translation>
-<translation id="2359369082067086431">问问 Brave 有关上一个标签页的问题</translation>
+<translation id="2359369082067086431">问问 Crux 有关上一个标签页的问题</translation>
 <translation id="1959421829481337178">请输入您的运营商提供的激活码。</translation>
 <translation id="1960211333621141174">悬崖</translation>
 <translation id="1962356719152496092">在此处自定义键盘快捷键</translation>
@@ -1349,7 +1349,7 @@
 <translation id="2031487800375552010">借助技能，您可以便捷地重复使用提示，轻松完成重复性任务</translation>
 <translation id="2031914984822377766">添加您首选的<ph name="LINK_BEGIN"/>网站语言<ph name="LINK_END"/>。列表中的第一种语言将被用作翻译时的目标语言。</translation>
 <translation id="2034346955588403444">添加其他 Wi-Fi 网络</translation>
-<translation id="2037445849770872822">此 Brave 账号的监管功能已设置完毕。要设置更多家长控制，请选择“继续”。
+<translation id="2037445849770872822">此 Crux 账号的监管功能已设置完毕。要设置更多家长控制，请选择“继续”。
 
 否则，请立即退出，以便在这台设备上反映对此账号所做的更改。
 
@@ -1381,7 +1381,7 @@
 <translation id="2061366302742593739">没有可显示的内容</translation>
 <translation id="206308717637808771">关闭所有窗口时删除数据。在数据处理方面，与您正在查看的网站相同</translation>
 <translation id="2066700471214517561">波束成形麦克风，让 Chromebook 使用者的声音更清晰。</translation>
-<translation id="2067778293100584091">请前往 Brave 钱包控制<ph name="BEGIN_LINK1"/>数据和隐私偏好设置<ph name="END_LINK1"/>，或管理<ph name="BEGIN_LINK2"/>支付方式<ph name="END_LINK2"/>和<ph name="BEGIN_LINK3"/>卡券<ph name="END_LINK3"/>（例如会员卡、身份证件和优惠）</translation>
+<translation id="2067778293100584091">请前往 Crux 钱包控制<ph name="BEGIN_LINK1"/>数据和隐私偏好设置<ph name="END_LINK1"/>，或管理<ph name="BEGIN_LINK2"/>支付方式<ph name="END_LINK2"/>和<ph name="BEGIN_LINK3"/>卡券<ph name="END_LINK3"/>（例如会员卡、身份证件和优惠）</translation>
 <translation id="2068581968816126410">跨设备使用书签</translation>
 <translation id="2069020119963193894">调整大小(&amp;S)</translation>
 <translation id="2071393345806050157">没有本地日志文件。</translation>
@@ -1469,7 +1469,7 @@
 <translation id="2139919072249842737">设置按钮</translation>
 <translation id="2140788884185208305">电池状况</translation>
 <translation id="2142328300403846845">以其他身份打开链接</translation>
-<translation id="7156117418108654782">您需要开启 <ph name="LINK1_BEGIN"/>Crux 同步<ph name="LINK1_END"/>才能查看最近打开的 Crux 标签页。<ph name="LINK2_BEGIN"/>了解详情<ph name="LINK2_END"/></translation>
+<translation id="9115204715486011718">您需要开启 <ph name="LINK1_BEGIN"/>Crux 同步<ph name="LINK1_END"/>才能查看最近打开的 Crux 标签页。<ph name="LINK2_BEGIN"/>了解详情<ph name="LINK2_END"/></translation>
 <translation id="2142826581348795579">未聚焦的标签页组</translation>
 <translation id="2143089736086572103">向某些联系人显示</translation>
 <translation id="2143765403545170146">在全屏模式下始终显示工具栏</translation>
@@ -1483,7 +1483,7 @@
 <translation id="2146263598007866206">网站可能会自动将相关文件一起下载，从而为您节省时间</translation>
 <translation id="2147218225094845757">隐藏侧边栏</translation>
 <translation id="2147282432401652483">Command 键</translation>
-<translation id="2147402320887035428">此文件可能是恶意软件。<ph name="LINE_BREAK"/>Brave 安全浏览功能正在检查此文件是否不安全，扫描通常需要几秒钟的时间。</translation>
+<translation id="2147402320887035428">此文件可能是恶意软件。<ph name="LINE_BREAK"/>Crux 安全浏览功能正在检查此文件是否不安全，扫描通常需要几秒钟的时间。</translation>
 <translation id="2147584561902725329">上次执行定期任务时间：</translation>
 <translation id="2148212683005708350"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="MODIFIER_THREE"/> + <ph name="KEY"/></translation>
 <translation id="2148219725039824548">装载共享资源时出错。在网络上找不到所指定的共享资源。</translation>
@@ -1503,7 +1503,7 @@
 <translation id="2156707722163479690">允许滚动和缩放分享的标签页</translation>
 <translation id="2157457598652721267">按下“/”和“-”键表示选择鼠标左键和右键。按下“*”键表示同时选择左右键。</translation>
 <translation id="215753907730220065">退出全屏模式</translation>
-<translation id="2157632422749995237">之后，Brave 钱包会向您发送有关活动的通知</translation>
+<translation id="2157632422749995237">之后，Crux 钱包会向您发送有关活动的通知</translation>
 <translation id="2158249272743343757">删除个性化数据…</translation>
 <translation id="2158475082070321257">复制指向突出显示的内容的链接</translation>
 <translation id="2159488579268505102">USB-C</translation>
@@ -1533,7 +1533,7 @@
 <translation id="2184272387334793084">登录后即可将密码等信息同步到您的所有设备上</translation>
 <translation id="7766440094882540356">让 Crux 选择何时允许网站播放声音（推荐）</translation>
 <translation id="2184754597051264978">Gemini 将无法再为您自动登录 <ph name="URL"/></translation>
-<translation id="2186206192313702726">Brave 智能镜头</translation>
+<translation id="2186206192313702726">Crux 智能镜头</translation>
 <translation id="2186539124645132614">发起与 Gemini 的新对话</translation>
 <translation id="2187675480456493911">已与您账号中的其他设备同步。其他用户修改的设置不会进行同步。<ph name="LINK_BEGIN"/>了解详情<ph name="LINK_END"/></translation>
 <translation id="2187906491731510095">扩展程序已更新</translation>
@@ -1673,7 +1673,7 @@
 <translation id="2290703778620332549">要替换还是创建新分组？</translation>
 <translation id="229182044471402145">找不到符合要求的字体。</translation>
 <translation id="2292590498047171967">若要分享标签页并与他人协作，请将历史记录和标签页同步到 <ph name="EMAIL"/></translation>
-<translation id="2292848386125228270">请以普通用户的身份启动 <ph name="PRODUCT_NAME"/>。如果您出于开发目的，需要以根用户的身份运行 Brave，请使用 --no-sandbox 标记重新运行 Brave。</translation>
+<translation id="2292848386125228270">请以普通用户的身份启动 <ph name="PRODUCT_NAME"/>。如果您出于开发目的，需要以根用户的身份运行 Crux，请使用 --no-sandbox 标记重新运行 Crux。</translation>
 <translation id="2292862094862078674">请检查您的互联网连接，然后重试。您仍能从之前生成的以下主题中任选其一。</translation>
 <translation id="2294081976975808113">屏幕隐私保护</translation>
 <translation id="2294358108254308676">要安装<ph name="PRODUCT_NAME"/>吗？</translation>
@@ -1758,7 +1758,7 @@
 <translation id="2359345697448000899">您可以通过点击“工具”菜单中的“扩展程序”，管理您的扩展程序。</translation>
 <translation id="2359808026110333948">继续</translation>
 <translation id="2360047907847684514">利用扩展程序和主题让浏览器如虎添翼</translation>
-<translation id="5184079355364489096">若要获取此网页的摘要、进行相关搜索以及查询关于此网页的其他实用信息，请在工具栏中选择“Brave 搜索”侧边栏按钮</translation>
+<translation id="5184079355364489096">若要获取此网页的摘要、进行相关搜索以及查询关于此网页的其他实用信息，请在工具栏中选择“Crux 搜索”侧边栏按钮</translation>
 <translation id="236117173274098341">优化</translation>
 <translation id="2361340419970998028">正在发送反馈…</translation>
 <translation id="236141728043665931">始终禁止使用麦克风</translation>
@@ -1876,7 +1876,7 @@
 <translation id="2457246892030921239">“<ph name="APP_NAME"/>”想从 <ph name="VOLUME_NAME"/>复制文件。</translation>
 <translation id="2457842160081795172">目前位于<ph name="CHANNEL_NAME"/>渠道</translation>
 <translation id="2458379781610688953">更新账号，<ph name="EMAIL"/></translation>
-<translation id="5926798067502023280">系统会共享标签页以提供更相关的回答。在您开始新对话时，Brave 会使用打开的标签页的内容和网址。您随时可以更改此设置。组织数据的隐私性和安全性有保障。此类数据不会用于改进生成式 AI 模型。</translation>
+<translation id="5926798067502023280">系统会共享标签页以提供更相关的回答。在您开始新对话时，Crux 会使用打开的标签页的内容和网址。您随时可以更改此设置。组织数据的隐私性和安全性有保障。此类数据不会用于改进生成式 AI 模型。</translation>
 <translation id="2459703812219683497">检测到激活码</translation>
 <translation id="2459706890611560967">继续将标签页投放到“<ph name="DEVICE_NAME"/>”</translation>
 <translation id="245979889539926662">分享屏幕截图</translation>
@@ -1959,7 +1959,7 @@
 <translation id="2507253002925770350">票据已移除</translation>
 <translation id="2507339521369019923">保存到您的账号</translation>
 <translation id="2507491234071975894">扬声器</translation>
-<translation id="2508747373511408451"><ph name="APPLICATION_NAME"/>应用要求 Brave 云端硬盘必须可用。</translation>
+<translation id="2508747373511408451"><ph name="APPLICATION_NAME"/>应用要求 Crux 云端硬盘必须可用。</translation>
 <translation id="2509495747794740764">缩放值必须是一个介于 10 到 200 之间的数字。</translation>
 <translation id="2509566264613697683">8 倍</translation>
 <translation id="2509918030571808322"><ph name="TASK_TITLE"/>：<ph name="STEP_PROGRESS"/></translation>
@@ -2182,7 +2182,7 @@
 <translation id="2682498795777673382">您的家长已更新设置</translation>
 <translation id="2683638487103917598">文件夹内容已排序</translation>
 <translation id="2685193395980129388">已授权 - <ph name="PERMISSION_DETAILS"/></translation>
-<translation id="4772325112693163883">您不需要记住此密码。系统会将它保存到 <ph name="ACCOUNT"/> 的 Brave 密码管理工具中。</translation>
+<translation id="4772325112693163883">您不需要记住此密码。系统会将它保存到 <ph name="ACCOUNT"/> 的 Crux 密码管理工具中。</translation>
 <translation id="2690024944919328218">显示语言选项</translation>
 <translation id="2691385045260836588">型号</translation>
 <translation id="2692503699962701720">读出元素类型和经过格式化的文字时改变音高</translation>
@@ -2335,7 +2335,7 @@
 <translation id="2789486458103222910">确定</translation>
 <translation id="2790112944253231361">更改了此标签页</translation>
 <translation id="2791529110887957050">移除 Linux</translation>
-<translation id="3807389006914195744">若要查看您手机上最近打开的 Crux 标签页，请开启 Crux 同步</translation>
+<translation id="6247637977456292120">若要查看您手机上最近打开的 Crux 标签页，请开启 Crux 同步</translation>
 <translation id="2792697226874849938">限制图片</translation>
 <translation id="2794522004398861033">请连接到 Wi-Fi 或以太网以设置 eSIM 卡</translation>
 <translation id="2794977172822818797">添加当前网站</translation>
@@ -2368,7 +2368,7 @@
 <translation id="2811205483104563968">账号</translation>
 <translation id="2813094189969465044">家长控制</translation>
 <translation id="2814489978934728345">停止加载此页</translation>
-<translation id="2576226373705473566">若想将密码保存到您的 Brave 账号中，请开启同步功能。</translation>
+<translation id="2576226373705473566">若想将密码保存到您的 Crux 账号中，请开启同步功能。</translation>
 <translation id="281678554528702272">注意：这些网站访问权限设置可能会被企业政策或强大的 API 覆盖。</translation>
 <translation id="2817435998497102771">设置您的壁纸与风格</translation>
 <translation id="2817861546829549432">如果您启用了“请勿跟踪”，您的浏览流量中将会包含一个请求。具体影响取决于网站是否回应该请求以及如何解读该请求。例如：某些网站在收到该请求后，可能会向您展示广告（这些广告并不是根据您访问过的其他网站展示的）。许多网站仍会出于一些目的收集并使用您的浏览数据，例如，为了提高安全性，为了在网站上提供相关内容、服务、广告和推荐内容，以及为了生成报告统计信息。</translation>
@@ -2446,7 +2446,7 @@
 <translation id="2873956234023215251">无法安装应用。出了点问题。</translation>
 <translation id="2874939134665556319">上一首</translation>
 <translation id="8838970305210595370">（Crux 错误页面）</translation>
-<translation id="2876369937070532032">当您面临安全风险时，将您所访问的部分网页的网址发送给 Brave</translation>
+<translation id="2876369937070532032">当您面临安全风险时，将您所访问的部分网页的网址发送给 Crux</translation>
 <translation id="2876484123356705658">选择时间范围</translation>
 <translation id="2876556152483133018">网站搜索</translation>
 <translation id="2877467134191447552">您可添加其他账号以用于访问网站和应用。</translation>
@@ -2472,7 +2472,7 @@
 <translation id="2894757982205307093">在组内添加新标签页</translation>
 <translation id="289695669188700754">密钥 ID：<ph name="KEY_ID"/></translation>
 <translation id="2897878306272793870">是否确实要打开 <ph name="TAB_COUNT"/> 个标签页？</translation>
-<translation id="2900247416110050639">Brave 文档、表格和幻灯片要求将文件存储在 Brave 云端硬盘中。系统会移动本地文件，并复制其他位置的文件。您可在“文件”应用内的 Brave 云端硬盘文件夹中找到您的文件。</translation>
+<translation id="2900247416110050639">Crux 文档、表格和幻灯片要求将文件存储在 Crux 云端硬盘中。系统会移动本地文件，并复制其他位置的文件。您可在“文件”应用内的 Crux 云端硬盘文件夹中找到您的文件。</translation>
 <translation id="290105521672621980">文件使用了不支持的功能</translation>
 <translation id="2901348420151309559">近期的照片和应用</translation>
 <translation id="2901431118738474110">此通行密钥已失效，目前已从 <ph name="RPID"/> 中删除，很快也会从此处删除。&lt;a href='https://support.google.com/chrome/?p=passkeys'&gt;关于通行密钥&lt;/a&gt;</translation>
@@ -2535,7 +2535,7 @@
 <translation id="2946119680249604491">添加连接</translation>
 <translation id="2946190589196900944">显示边界</translation>
 <translation id="2946640296642327832">启用蓝牙</translation>
-<translation id="1130593361639324030">如需分享或加入标签页分组，您必须能够登录 Brave</translation>
+<translation id="1130593361639324030">如需分享或加入标签页分组，您必须能够登录 Crux</translation>
 <translation id="2947605845283690091">浏览网站，快才是王道。请花点时间立即<ph name="BEGIN_LINK"/>检查一下您的扩展程序<ph name="END_LINK"/>吧。</translation>
 <translation id="2948287943780377675">{FILE_COUNT,plural, =1{将文件拖放到此处}other{将文件拖放到此处}}</translation>
 <translation id="2948300991547862301">转到“<ph name="PAGE_TITLE"/>”</translation>
@@ -2547,7 +2547,7 @@
 <translation id="2957987442574819977">Gemini 返回意外结果</translation>
 <translation id="2958721676848865875">打包扩展程序警告</translation>
 <translation id="2959127025785722291">出了点问题。无法完成扫描。请重试。</translation>
-<translation id="2959474507964749987">此加密文件可能是病毒或恶意软件。<ph name="LINE_BREAK"/>若要确定它是否安全，您可将此文件及密码发送到 Brave 安全浏览功能进行检查。扫描通常需要几秒钟的时间。<ph name="LINE_BREAK"/>若要扫描，请添加此文件的密码。</translation>
+<translation id="2959474507964749987">此加密文件可能是病毒或恶意软件。<ph name="LINE_BREAK"/>若要确定它是否安全，您可将此文件及密码发送到 Crux 安全浏览功能进行检查。扫描通常需要几秒钟的时间。<ph name="LINE_BREAK"/>若要扫描，请添加此文件的密码。</translation>
 <translation id="2960942820860729477">刷新率</translation>
 <translation id="2960950037335552881">使用手机扫描此二维码，即可随时随地获取您的书签、密码等信息</translation>
 <translation id="2961040541145689181">新对话</translation>
@@ -2577,7 +2577,7 @@
 <translation id="2979893796619951531">排除网站</translation>
 <translation id="2981113813906970160">显示大号鼠标光标</translation>
 <translation id="2981728693230031897">使用 Gemini 总结此页面</translation>
-<translation id="2796865350547626179">在 Brave 搜索中的 AI 模式下提问</translation>
+<translation id="3534754793500896704">在 Crux 搜索中的 AI 模式下提问</translation>
 <translation id="2983373101216420412">保护套的电池电量为 <ph name="PERCENTAGE"/>%。</translation>
 <translation id="2983818520079887040">设置...</translation>
 <translation id="2984727013951557074">文件仍在同步到云端硬盘中。</translation>
@@ -2668,7 +2668,7 @@
 <translation id="3032204772252313646">自动字幕</translation>
 <translation id="3032272345862007156">近期搜索的 AI 主题 <ph name="INDEX"/></translation>
 <translation id="3033167916029856961">已启用“勿扰”模式</translation>
-<translation id="2503604114553969437">Brave 中的 Brave 搜索</translation>
+<translation id="2503604114553969437">Crux 中的 Crux 搜索</translation>
 <translation id="3036546437875325427">启用 Flash</translation>
 <translation id="3036602651971781493">网站可能会使用内容保护服务来播放受版权保护的内容，或检查您使用的是哪个浏览器</translation>
 <translation id="3036907164806060573">梦幻</translation>
@@ -2676,7 +2676,7 @@
 <translation id="3038612606416062604">手动添加打印机</translation>
 <translation id="3038628620670416486">寻找鼠标按钮</translation>
 <translation id="303955801043931176">标签页已关闭</translation>
-<translation id="3040435070100611531">您的 Brave 钱包卡券</translation>
+<translation id="3040435070100611531">您的 Crux 钱包卡券</translation>
 <translation id="304169924727249890">加入<ph name="OWNER_FIRST_NAME"/>所在的标签页分组</translation>
 <translation id="3042097545107738107">更改优化充电策略。</translation>
 <translation id="3043016484125065343">登录即可查看您的书签</translation>
@@ -2703,7 +2703,7 @@
 <translation id="3060694926634506594">技能</translation>
 <translation id="3060952009917586498">更改设备语言。当前语言为<ph name="LANGUAGE"/>。</translation>
 <translation id="3060987956645097882">我们无法与您的手机建立连接。请确保您的手机就在附近、处于解锁状态，且已开启蓝牙和 Wi-Fi。</translation>
-<translation id="501178722143848696">系统会将所选文字发送给 Brave 以供处理。</translation>
+<translation id="501178722143848696">系统会将所选文字发送给 Crux 以供处理。</translation>
 <translation id="306166624240243643">查看名称和网址更新</translation>
 <translation id="3062037978804523418"><ph name="TASK_TITLE"/>：如果您不尽快做出回应，Gemini 将停止处理此任务以节省电量</translation>
 <translation id="3062655045399308513">删除浏览数据…</translation>
@@ -2742,7 +2742,7 @@
 <translation id="3094080575472025333">屏蔽应用</translation>
 <translation id="3094521107841754472">价格已从 <ph name="PREVIOUS_PRICE"/> 变为 <ph name="CURRENT_PRICE"/>。</translation>
 <translation id="3095871294753148861">书签、密码和其他浏览器数据会与主账号同步。</translation>
-<translation id="5953727807257924988">您的应用和设置会在您使用 Brave 账号登录的所有 ChromeOS Flex 设备上保持同步。如需管理要在 Brave 账号中保存哪些浏览数据，请前往 <ph name="LINK_BEGIN"/>Brave 设置<ph name="LINK_END"/>。</translation>
+<translation id="5953727807257924988">您的应用和设置会在您使用 Crux 账号登录的所有 ChromeOS Flex 设备上保持同步。如需管理要在 Crux 账号中保存哪些浏览数据，请前往 <ph name="LINK_BEGIN"/>Crux 设置<ph name="LINK_END"/>。</translation>
 <translation id="3099754485438181407">在设置中试试新风格。您随时可以切换回经典外观。</translation>
 <translation id="3101126716313987672">暗光</translation>
 <translation id="3101709781009526431">日期和时间</translation>
@@ -2832,14 +2832,14 @@
 <translation id="3165390001037658081">有些运营商可能会屏蔽此功能。</translation>
 <translation id="316542773973815724">导航</translation>
 <translation id="3165734944977250074">此文件不存在，无法移动</translation>
-<translation id="7022835003517353063">直接通过浏览器的地址栏以及在打开新标签页时使用 Brave 搜索。</translation>
+<translation id="2348849367147649268">直接通过浏览器的地址栏以及在打开新标签页时使用 Crux 搜索。</translation>
 <translation id="3166443275568926403">性能和电池状态</translation>
 <translation id="3167446923957429259">将嘴向左移</translation>
 <translation id="3167562202484086668">删除所有 <ph name="BRAND"/>数据</translation>
 <translation id="3175067642577044620">正文</translation>
 <translation id="3175862692832442091">森林</translation>
 <translation id="3176347586396987181">按下“z”键表示按住鼠标按键</translation>
-<translation id="2317361289446458781">在 Edge 中开启 Brave 搜索体验</translation>
+<translation id="5574719510353856321">在 Edge 中开启 Crux 搜索体验</translation>
 <translation id="3177338796769255211">登录即可将书签等信息同步到您的所有设备上</translation>
 <translation id="3177430966804511955">管理独立式 Web 应用（Beta 版）</translation>
 <translation id="31774765611822736">在左侧新增标签页</translation>
@@ -2957,7 +2957,7 @@
 <translation id="3261798996834477302">将底部网站取消静音</translation>
 <translation id="3261832505033014216"><ph name="USER_EMAIL"/> 的通行密钥</translation>
 <translation id="3262261769033093854">不允许网站捕获和使用您的鼠标输入</translation>
-<translation id="2255934964289231599">由于此账号是由 <ph name="DOMAIN"/> 管理，您不会被强制退出自己的 Brave 账号。您的书签、历史记录、密码和其他设置将不再保持同步。不过，您之前同步的数据仍会存储在您的 Brave 账号中，并可通过 <ph name="BEGIN_LINK"/>Brave 信息中心<ph name="END_LINK"/>进行管理。</translation>
+<translation id="2255934964289231599">由于此账号是由 <ph name="DOMAIN"/> 管理，您不会被强制退出自己的 Crux 账号。您的书签、历史记录、密码和其他设置将不再保持同步。不过，您之前同步的数据仍会存储在您的 Crux 账号中，并可通过 <ph name="BEGIN_LINK"/>Crux 信息中心<ph name="END_LINK"/>进行管理。</translation>
 <translation id="3262986719682892278">太大</translation>
 <translation id="3264544094376351444">Sans-serif 字体</translation>
 <translation id="3264582393905923483">上下文</translation>
@@ -3067,7 +3067,7 @@
 <translation id="3348973040180736882">正在解压缩</translation>
 <translation id="3349933790966648062">内存占用</translation>
 <translation id="3351472127384196879">添加或寻找触控笔按钮</translation>
-<translation id="2198340416484774609">2022 年 12 月之后，旧版 Brave 应用将无法在 Mac 设备上开启。您可查看是否有可用的新版本。</translation>
+<translation id="2198340416484774609">2022 年 12 月之后，旧版 Crux 应用将无法在 Mac 设备上开启。您可查看是否有可用的新版本。</translation>
 <translation id="3354972872297836698">无法与设备“<ph name="DEVICE_NAME"/>”配对；请选择设备以重试</translation>
 <translation id="335581015389089642">语音</translation>
 <translation id="3355936511340229503">连接出错</translation>
@@ -3170,7 +3170,7 @@
 <translation id="3431715928297727378"><ph name="WINDOW_TITLE"/> - 已释放 <ph name="MEMORY_VALUE"/></translation>
 <translation id="3432762828853624962">Shared Workers</translation>
 <translation id="3433507769937235446">离开时锁定</translation>
-<translation id="3044702330949941099">Brave 密码管理工具需要更多访问权限</translation>
+<translation id="3044702330949941099">Crux 密码管理工具需要更多访问权限</translation>
 <translation id="3434107140712555581"><ph name="BATTERY_PERCENTAGE"/>%</translation>
 <translation id="3434475275396485144">此设置由您的手机管理员管理</translation>
 <translation id="3434512374684753970">音频和视频</translation>
@@ -3182,7 +3182,7 @@
 <translation id="3437072258256045988">管理 Gemini 应用活动记录</translation>
 <translation id="3437397693214267762">查看您的 Outlook 日历及 SharePoint 和 OneDrive 文件</translation>
 <translation id="3437494162908353428">此网址不允许使用开发者工具。</translation>
-<translation id="3437498061222607130">您已使用 <ph name="USER_EMAIL"/> 账号登录 Brave 搜索</translation>
+<translation id="3437498061222607130">您已使用 <ph name="USER_EMAIL"/> 账号登录 Crux 搜索</translation>
 <translation id="3438633801274389918">忍者</translation>
 <translation id="3439153939049640737">始终允许 <ph name="HOST"/> 使用您的麦克风</translation>
 <translation id="3439970425423980614">准备使用预览程序打开 PDF</translation>
@@ -3477,7 +3477,7 @@
 <translation id="3652181838577940678">寻找触控笔按钮</translation>
 <translation id="3653160965917900914">网络文件共享</translation>
 <translation id="3653227677390502622">自适应</translation>
-<translation id="3653887973853407813">无法使用此扩展程序。你的家长或监护人已在 Brave 中关闭“网站、应用和扩展程序的权限”。</translation>
+<translation id="3653887973853407813">无法使用此扩展程序。你的家长或监护人已在 Crux 中关闭“网站、应用和扩展程序的权限”。</translation>
 <translation id="3653999333232393305">继续允许 <ph name="HOST"/> 使用您的麦克风</translation>
 <translation id="3654045516529121250">读取您的无障碍设置</translation>
 <translation id="3654682977761834281">来自嵌入式网站的数据</translation>
@@ -3558,7 +3558,7 @@
 <translation id="3708295717182051206">字幕</translation>
 <translation id="3708684582558000260">不允许已关闭的网站完成数据收发操作</translation>
 <translation id="3709244229496787112">浏览器已在下载完成前关闭。</translation>
-<translation id="3710438437470197252">在 Brave 云端硬盘中查看更多信息</translation>
+<translation id="3710438437470197252">在 Crux 云端硬盘中查看更多信息</translation>
 <translation id="3710501561113687889">如果您继续操作，<ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/> 会将您的<ph name="FIELDS_STRING"/>分享给此网站。</translation>
 <translation id="3711931198657368127">粘贴并转到 <ph name="URL"/></translation>
 <translation id="3711945201266135623">通过打印服务器找到了 <ph name="NUM_PRINTERS"/> 台打印机</translation>
@@ -3591,7 +3591,7 @@
 <translation id="3727473233247516571">往返缓存版子框架：<ph name="BACK_FORWARD_CACHE_PAGE_URL"/></translation>
 <translation id="3727558469988088200">开始使用通行密钥</translation>
 <translation id="3727843212509629024">PIN 码不正确。请重试</translation>
-<translation id="8077319455765501118">若要将 Brave 密码管理工具与 macOS 钥匙串搭配使用，请重新启动 Brave 并允许访问钥匙串。您的标签页会在重新启动后重新打开。</translation>
+<translation id="8077319455765501118">若要将 Crux 密码管理工具与 macOS 钥匙串搭配使用，请重新启动 Crux 并允许访问钥匙串。您的标签页会在重新启动后重新打开。</translation>
 <translation id="3728188878314831180">通过镜像方式显示您手机上收到的通知</translation>
 <translation id="3728572446941976198">人工审核员不会使用您的内容来改进 AI 技术。您的组织可能会随时更改这些设置</translation>
 <translation id="3728681439294129328">配置网络地址</translation>
@@ -3711,7 +3711,7 @@
 <translation id="380329542618494757">姓名</translation>
 <translation id="3803345858388753269">视频画质</translation>
 <translation id="3803367742635802571">您访问的网站可能会停止按预期运行</translation>
-<translation id="380408572480438692">启用性能数据收集功能有助于 Brave 逐步改进系统。除非您提交反馈报告 (Alt-Shift-I) 并在其中包含性能数据，否则，系统不会发送任何数据。您随时可以返回此页停用性能数据收集功能。</translation>
+<translation id="380408572480438692">启用性能数据收集功能有助于 Crux 逐步改进系统。除非您提交反馈报告 (Alt-Shift-I) 并在其中包含性能数据，否则，系统不会发送任何数据。您随时可以返回此页停用性能数据收集功能。</translation>
 <translation id="3805079316250491151">新按键名称</translation>
 <translation id="3807249107536149332">登录屏幕中不允许使用“<ph name="EXTENSION_NAME"/>”（扩展程序 ID 为“<ph name="EXTENSION_ID"/>”）。</translation>
 <translation id="3807747707162121253">取消(&amp;C)</translation>
@@ -3750,7 +3750,7 @@
 <translation id="3825635794653163640">在应用图标上显示代表应用提醒的圆点</translation>
 <translation id="3826071569074535339">允许使用移动传感器</translation>
 <translation id="3826086052025847742">ChromeOS Flex 日志</translation>
-<translation id="3826440694796503677">您的管理员已禁止添加更多 Brave 账号</translation>
+<translation id="3826440694796503677">您的管理员已禁止添加更多 Crux 账号</translation>
 <translation id="3827548509471720579">显示屏亮度</translation>
 <translation id="3827774300009121996">全屏幕(&amp;F)</translation>
 <translation id="3828029223314399057">搜索书签</translation>
@@ -3793,7 +3793,7 @@
 <translation id="3859869403161297890">在此处发送关于共享标签页分组的反馈</translation>
 <translation id="386009056910366930">管理标签页分组“<ph name="GROUP_NAME"/>”</translation>
 <translation id="862269903875457831">目前使用的是 Crux 账号密码。您可以设置一个 <ph name="DEVICE_TYPE"/> 密码，使登录更便捷。</translation>
-<translation id="3861977424605124250">在 Brave 启动时显示</translation>
+<translation id="3861977424605124250">在 Crux 启动时显示</translation>
 <translation id="3863215163880213672">导入并绑定到<ph name="CERT_GROUP"/></translation>
 <translation id="3864481028928394786">您访问过这些网站，它们请求设为快捷字词。您可以选择启用它们。</translation>
 <translation id="3865414814144988605">分辨率</translation>
@@ -3824,11 +3824,11 @@
 <translation id="3877209288227498506">选择在标签页悬停预览卡片中显示内存用量和图片</translation>
 <translation id="3879748587602334249">下载管理器</translation>
 <translation id="3880513902716032002">预加载您访问的部分网页</translation>
-<translation id="6655425225434903659">使用 Brave 搜索此页面</translation>
+<translation id="6655425225434903659">使用 Crux 搜索此页面</translation>
 <translation id="3884152383786131369">能以多种语言显示的网页内容将会使用此列表中第一项受支持的语言。这些偏好设置会与您的浏览器设置同步。<ph name="BEGIN_LINK_LEARN_MORE"/>了解详情<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="3885112598747515383">更新是由您的管理员管理</translation>
 <translation id="3888501106166145415">关联的 Wi-Fi 网络</translation>
-<translation id="3518294595762833244">您需要开启 Brave 同步才能使用 Wi-Fi 同步功能</translation>
+<translation id="9187973175391273789">您需要开启 Crux 同步才能使用 Wi-Fi 同步功能</translation>
 <translation id="389313931326656921">为“下一项”操作分配开关</translation>
 <translation id="3893268973182382220">暂时无法加载此面板</translation>
 <translation id="3893536212201235195">读取和更改您的无障碍设置</translation>
@@ -3863,8 +3863,8 @@
 <translation id="3917644013202553949">存储空间不足，无法同步您的文件。请尝试释放一些空间。</translation>
 <translation id="3919145445993746351">若想在您的所有计算机上使用您的扩展程序，请开启同步功能</translation>
 <translation id="3919229493046408863">附近有其他设备时关闭通知</translation>
-<translation id="3937043680469836680">2022 年 12 月之后，旧版 Brave 应用将无法在 Mac 设备上开启。请联系您的管理员以更新到新版本或移除此应用。</translation>
-<translation id="3919376399641777316">使用 Brave 云端硬盘存储空间</translation>
+<translation id="3937043680469836680">2022 年 12 月之后，旧版 Crux 应用将无法在 Mac 设备上开启。请联系您的管理员以更新到新版本或移除此应用。</translation>
+<translation id="3919376399641777316">使用 Crux 云端硬盘存储空间</translation>
 <translation id="3919798653937160644">当您关闭以访客身份打开的所有窗口后，您在此窗口中查看过的网页将不会显示在浏览器历史记录中，也不会在计算机上留下其他痕迹（例如 Cookie）。不过，系统会保留您下载的所有文件。</translation>
 <translation id="3920909973552939961">不允许安装付款处理程序</translation>
 <translation id="3920938867981797493">更新程序政策</translation>
@@ -4035,7 +4035,7 @@
 <translation id="4048295959689903187">选择音频输出</translation>
 <translation id="4048384495227695211">在文件夹中显示 <ph name="FILE_NAME"/></translation>
 <translation id="404894744863342743">下载的文件使用完毕后，请及时删除，以防其他使用此设备的人看到您的密码。</translation>
-<translation id="6514195189436761077">{COUNT,plural, =1{有 # 个联系人不可用。如需使用“附近分享”功能与这个联系人分享内容，请将其 Brave 账号所关联的电子邮件地址添加到您的通讯录中。}other{有 # 个联系人不可用。如需使用“附近分享”功能与这些联系人分享内容，请将其 Brave 账号所关联的电子邮件地址添加到您的通讯录中。}}</translation>
+<translation id="6514195189436761077">{COUNT,plural, =1{有 # 个联系人不可用。如需使用“附近分享”功能与这个联系人分享内容，请将其 Crux 账号所关联的电子邮件地址添加到您的通讯录中。}other{有 # 个联系人不可用。如需使用“附近分享”功能与这些联系人分享内容，请将其 Crux 账号所关联的电子邮件地址添加到您的通讯录中。}}</translation>
 <translation id="4050225813016893843">身份验证方法</translation>
 <translation id="4050379682069019014">“<ph name="MAIN_GESTURE"/>”可能与“<ph name="CONFLICTING_GESTURE"/>”有相似之处。如果可能，请尝试选择其他手势。</translation>
 <translation id="4050534976465737778">请确保这两部设备均已解锁、相距很近且均已开启蓝牙。如果您的分享对象是一部不在您通讯录中的 Chromebook，请确保已为它开启“附近分享”的高可见度模式（先打开状态区，然后开启“附近分享”的高可见度模式）。<ph name="LINK_BEGIN"/>了解详情<ph name="LINK_END"/></translation>
@@ -4092,7 +4092,7 @@
 <translation id="4095507791297118304">主显示屏</translation>
 <translation id="4096421352214844684">自动连接到手机的热点。</translation>
 <translation id="4096797685681362305">过去一周内看过</translation>
-<translation id="4888839742663123585">在 Brave 中搜索</translation>
+<translation id="4888839742663123585">在 Crux 中搜索</translation>
 <translation id="4098667039111970300">在工具栏中显示触控笔工具</translation>
 <translation id="4100020874626534113">允许灵活的变音符分配。例如，您可输入“anhs”或“asnh”来获取“ánh”。</translation>
 <translation id="4100733287846229632">设备存储空间严重不足</translation>
@@ -4333,7 +4333,7 @@
 <translation id="429344752071832554">为分组撤销焦点效果</translation>
 <translation id="4294392694389031609">“<ph name="FILE_NAME"/>”已从下载记录中删除，但仍保留在您的设备上</translation>
 <translation id="429530814437327574">堆叠显示</translation>
-<translation id="4295979599050707005">请重新登录，以确认您的账号 (<ph name="USER_EMAIL"/>) 可用于 Brave 和 Google Play 中的网站、应用和扩展程序。您还可以移除此账号。<ph name="LINK_BEGIN"/>了解详情<ph name="LINK_END"/></translation>
+<translation id="4295979599050707005">请重新登录，以确认您的账号 (<ph name="USER_EMAIL"/>) 可用于 Crux 和 Google Play 中的网站、应用和扩展程序。您还可以移除此账号。<ph name="LINK_BEGIN"/>了解详情<ph name="LINK_END"/></translation>
 <translation id="4296632172536745000">我们发现，您在此网站上使用的原密码在某次公开数据泄露事件中外泄。您曾在 <ph name="DATE"/>要求 <ph name="BRAND"/>自动为您更改密码。</translation>
 <translation id="4297219207642690536">重启并重置</translation>
 <translation id="4297813521149011456">显示屏旋转</translation>
@@ -4418,7 +4418,7 @@
 <translation id="4363262124589131906">您在“我的云端硬盘”中保存的新文件将停止自动同步到此 Chromebook</translation>
 <translation id="4364129298304269786">网站可能会使用内容保护服务来播放受版权保护的内容</translation>
 <translation id="4364327530094270451">甜瓜</translation>
-<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{有 1 项内容只保存到此设备上。若要在其他设备上使用它，请将它保存到您的 Brave 账号中。}other{有 {ITEM_COUNT} 项内容只保存到此设备上。若要在其他设备上使用它们，请将它们保存到您的 Brave 账号中。}}</translation>
+<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{有 1 项内容只保存到此设备上。若要在其他设备上使用它，请将它保存到您的 Crux 账号中。}other{有 {ITEM_COUNT} 项内容只保存到此设备上。若要在其他设备上使用它们，请将它们保存到您的 Crux 账号中。}}</translation>
 <translation id="4364567974334641491">“<ph name="APP_NAME"/>”正在分享窗口。</translation>
 <translation id="4364830672918311045">显示通知</translation>
 <translation id="4367971618859387374">显示名称</translation>
@@ -4438,7 +4438,7 @@
 <translation id="4378363201814870400">管理密码、支付方式、地址和身份证件等自动填充信息，加快浏览速度</translation>
 <translation id="4378551569595875038">正在连接…</translation>
 <translation id="4378589147979399051">使用主键盘控制鼠标光标</translation>
-<translation id="30088850081141729">向 Brave 询问“<ph name="SEARCH_TERMS"/>”</translation>
+<translation id="30088850081141729">向 Crux 询问“<ph name="SEARCH_TERMS"/>”</translation>
 <translation id="4379097572583973456">网站还可嵌入其他网站的内容（如图片、广告和文字），这些网站也会保存数据。</translation>
 <translation id="4379281552162875326">卸载“<ph name="APP_NAME"/>”？</translation>
 <translation id="4379623957571212011">选择图片即可立即应用主题</translation>
@@ -4498,7 +4498,7 @@
 <translation id="44137799675104237">使用自然语音朗读文字</translation>
 <translation id="4414051792721275732">当您做出点击手势时，鼠标速度会降低，方便您控制。再次做出相应手势即可完成点击操作。</translation>
 <translation id="441418754432585599"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="KEY"/></translation>
-<translation id="5749788945734786627">管理您的 Brave 账号</translation>
+<translation id="5749788945734786627">管理您的 Crux 账号</translation>
 <translation id="4415815425191869676">始终让以下网站保持活跃状态</translation>
 <translation id="4416582610654027550">请输入一个有效网址</translation>
 <translation id="4417555042033340400">{NUM_TABS,plural, =1{暂停此标签页}other{暂停这些标签页}}</translation>
@@ -4648,7 +4648,7 @@
 <translation id="4553526521109675518">您需要重启 Chromebook 才能更改设备语言。<ph name="BEGIN_LINK_LEARN_MORE"/>了解详情<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="4553807334824079753">此应用需要更新版本</translation>
 <translation id="4555769855065597957">阴影</translation>
-<translation id="4808253054156608144">若想将密码保存到您的 Brave 账号中，请登录账号并开启同步功能。</translation>
+<translation id="4808253054156608144">若想将密码保存到您的 Crux 账号中，请登录账号并开启同步功能。</translation>
 <translation id="4556072422434361369"><ph name="SENDER_NAME"/>与您分享了 <ph name="WEBSITE_NAME"/> 的密码。您可以在登录表单中使用该密码。</translation>
 <translation id="4558542033859106586">正在 <ph name="TARGET_APP"/> 中打开…</translation>
 <translation id="4558946868955275132">此处只显示了支持用户选择语言的应用</translation>
@@ -4700,7 +4700,7 @@
 <translation id="4589197033939192905"><ph name="PASSWORD_DOMAIN"/> 和 <ph name="DOMAIN"/> 似乎相关。请先确认您信任 <ph name="DOMAIN"/>，然后再使用此密码。</translation>
 <translation id="4589713469967853491">已成功将日志写入“下载内容”目录中。</translation>
 <translation id="459204634473266369">尚未将任何设备保存到“<ph name="PRIMARY_EMAIL"/>”</translation>
-<translation id="1653778465074725875">向 Brave 询问此图片</translation>
+<translation id="1653778465074725875">向 Crux 询问此图片</translation>
 <translation id="4592891116925567110">触控笔绘图应用</translation>
 <translation id="4593021220803146968">转到 <ph name="URL"/>(&amp;G)</translation>
 <translation id="4593962599442730215">更改您的偏好设置</translation>
@@ -4722,7 +4722,7 @@
 <translation id="4608500690299898628">查找(&amp;F)...</translation>
 <translation id="4609164937357979319">账号选择</translation>
 <translation id="4610022258080608778">修改用于执行选择操作的快捷键</translation>
-<translation id="5734301252738777383">使用 Brave 搜索此页面</translation>
+<translation id="5734301252738777383">使用 Crux 搜索此页面</translation>
 <translation id="4610493438923139095">不可信</translation>
 <translation id="4610637590575890427">您是不是要访问 <ph name="SITE"/>？</translation>
 <translation id="4611619000650855880">选择鼠标左键后，按下“/”键表示双击</translation>
@@ -4737,7 +4737,7 @@
 <translation id="4619910360235236556">打印所选文本 (&amp;P)…</translation>
 <translation id="4620757807254334872">鼠标</translation>
 <translation id="4620809267248568679">此设置是由扩展程序强制设置的。</translation>
-<translation id="6043913159431614914">您可以使用 Brave 搜索此页面，以获取更多实用信息</translation>
+<translation id="6043913159431614914">您可以使用 Crux 搜索此页面，以获取更多实用信息</translation>
 <translation id="4622051949285931942">关闭自动更新？</translation>
 <translation id="4623167406982293031">验证账号</translation>
 <translation id="4623894491222334521">身份证件</translation>
@@ -4808,7 +4808,7 @@
 <translation id="4676595058027112862">Phone Hub，了解详情</translation>
 <translation id="4676616966096505747">部分数据尚未保存到您的账号</translation>
 <translation id="4677772697204437347">GPU 内存</translation>
-<translation id="467809019005607715">Brave 幻灯片</translation>
+<translation id="467809019005607715">Crux 幻灯片</translation>
 <translation id="4678848110205818817">信用卡/借记卡</translation>
 <translation id="4679018849559620189">这样有助于您在任意设备上访问已保存的通行密钥</translation>
 <translation id="467907880657121641">iPhone</translation>
@@ -4989,7 +4989,7 @@
 <translation id="4814114628197290459">删除 IBAN</translation>
 <translation id="4814378367953456825">请为此指纹输入一个名称</translation>
 <translation id="4816336393325437908">{COUNT,plural, =1{已删除 1 个书签}other{已删除 {COUNT} 个书签}}</translation>
-<translation id="481689174647911539">此文件可能是病毒或恶意软件。<ph name="LINE_BREAK"/>您可将它发送给 Brave 安全浏览服务以检查它是否安全。扫描通常需要几秒钟的时间。</translation>
+<translation id="481689174647911539">此文件可能是病毒或恶意软件。<ph name="LINE_BREAK"/>您可将它发送给 Crux 安全浏览服务以检查它是否安全。扫描通常需要几秒钟的时间。</translation>
 <translation id="4818449958253566215">添加到“开始”菜单</translation>
 <translation id="481852950686014162">在 Gemini 和 AI 模式中从上次停下的地方继续</translation>
 <translation id="4819323978093861656">{0,plural, =0{正在关闭。}=1{将在 1 秒后关闭}other{将在 # 秒后关闭}}</translation>
@@ -5001,7 +5001,7 @@
 <translation id="4823484602432206655">读取和更改用户设置与设备设置</translation>
 <translation id="4824037980212326045">Linux 备份和恢复</translation>
 <translation id="4824263260587281352">更改组合键 <ph name="KEY_COMBINATION"/></translation>
-<translation id="8721059978774585764">Brave 账号：<ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
+<translation id="8721059978774585764">Crux 账号：<ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
 <translation id="4824958205181053313">取消同步？</translation>
 <translation id="5987361654425302510">在新标签页中详细了解 Crux 根存储区。</translation>
 <translation id="4825532258163983651">无法删除通行密钥</translation>
@@ -5009,7 +5009,7 @@
 <translation id="4669521519473361101">Crux 根存储区包含 Chrome Root Program 信任的证书授权机构颁发的证书，并会持续进行审核。</translation>
 <translation id="4827283332383516812">删除卡</translation>
 <translation id="4827675678516992122">无法连接</translation>
-<translation id="4536267179863600153">在 Brave 浏览器中使用增强的“拼写检查”功能（您输入的文字会被发送给 Brave 以方便其提供拼写建议）</translation>
+<translation id="4536267179863600153">在 Crux 浏览器中使用增强的“拼写检查”功能（您输入的文字会被发送给 Crux 以方便其提供拼写建议）</translation>
 <translation id="4827904420700932487">为此图片创建二维码</translation>
 <translation id="4827970183019354123">网址检查工具</translation>
 <translation id="4828567746430452681">“<ph name="EXTENSION_NAME"/>”不再受支持</translation>
@@ -5020,7 +5020,7 @@
 <translation id="4835598628985424375">撅起嘴唇</translation>
 <translation id="4835677468087803981">隐藏 PIN 码</translation>
 <translation id="4836504898754963407">管理指纹</translation>
-<translation id="7528143959514158804">改回 Brave 搜索？</translation>
+<translation id="5874707827918919153">改回 Crux 搜索？</translation>
 <translation id="4838170306476614339">查看您手机上的照片、媒体内容和通知</translation>
 <translation id="4838327282952368871">梦幻</translation>
 <translation id="4838836835474292213">已获准读取剪贴板</translation>
@@ -5056,7 +5056,7 @@
 <translation id="4854603338816296098">地址已移除</translation>
 <translation id="485480310608090163">更多设置和权限</translation>
 <translation id="4857304314344645169">查看任何题目的分步说明</translation>
-<translation id="1913048435257025864">向 Brave 询问与上一个页面有关的问题：<ph name="PAGE_TITLE"/></translation>
+<translation id="1913048435257025864">向 Crux 询问与上一个页面有关的问题：<ph name="PAGE_TITLE"/></translation>
 <translation id="485806788160414322">播放或暂停媒体</translation>
 <translation id="4858913220355269194">足球</translation>
 <translation id="4860012864737017059">“近期”标签页</translation>
@@ -5107,7 +5107,7 @@
 <translation id="4890399733764921729">无法连接。已被其他移动服务商锁定。</translation>
 <translation id="4890585766056792498">保护您免受危险网站的侵害</translation>
 <translation id="4890773143211625964">显示高级打印机选项</translation>
-<translation id="4891089016822695758">Brave（测试版）论坛</translation>
+<translation id="4891089016822695758">Crux（测试版）论坛</translation>
 <translation id="4891795846939730995">如要重新授权此设备访问您的通行密钥，请使用已保存的通行密钥在网站或应用中登录账号</translation>
 <translation id="4892229439761351791">此网站可能会使用蓝牙</translation>
 <translation id="4892328231620815052">准备就绪后，您可在“书签和清单”部分中找到自己的阅读清单</translation>
@@ -5121,7 +5121,7 @@
 <translation id="4895799941222633551">创建快捷方式(&amp;S)…</translation>
 <translation id="4898913189644355814">网站可能会保存您的首选语言或您想购买的商品。这些信息可供该网站及其子网域使用。</translation>
 <translation id="4899052647152077033">反色</translation>
-<translation id="4899813415889597597">无法连接到您的 Brave 云端硬盘账号</translation>
+<translation id="4899813415889597597">无法连接到您的 Crux 云端硬盘账号</translation>
 <translation id="490031510406860025">不允许在此网站上使用</translation>
 <translation id="490051679772058907"><ph name="REFRESH_RATE"/> 赫兹 - 隔行扫描</translation>
 <translation id="4900652253009739885">这是为“选择”操作分配的唯一开关键，因此无法移除。按任意键即可<ph name="RESPONSE"/>。</translation>
@@ -5228,7 +5228,7 @@
 <translation id="4980805016576257426">此扩展程序包含恶意软件。</translation>
 <translation id="1155815349907965796">未能分享密码。请检查互联网连接，确保您已登录 Crux。然后，再试一次。</translation>
 <translation id="498624032394115435">知道链接的任何人都能修改所有标签页。</translation>
-<translation id="6814280300414171363">您随时可在“设置”中选择要同步的内容。Brave 可能会根据您的历史记录在 Brave 搜索和其他服务中为您提供个性化的体验。</translation>
+<translation id="6814280300414171363">您随时可在“设置”中选择要同步的内容。Crux 可能会根据您的历史记录在 Crux 搜索和其他服务中为您提供个性化的体验。</translation>
 <translation id="4986728572522335985">安全密钥上的所有数据（包括它的 PIN 码）都会被删除</translation>
 <translation id="4988526792673242964">页面</translation>
 <translation id="4989479404508898003">您可以根据一般网页内容（而不仅仅是网页标题和网址）搜索您的浏览记录，并获得更优质的搜索结果</translation>
@@ -5247,7 +5247,7 @@
 <translation id="4997086284911172121">未连接到互联网。</translation>
 <translation id="4998430619171209993">已开启</translation>
 <translation id="4999804342505941663">开启“勿扰”模式</translation>
-<translation id="2033688757301422080">Brave 搜索 AI 模式</translation>
+<translation id="2033688757301422080">Crux 搜索 AI 模式</translation>
 <translation id="5001526427543320409">第三方 Cookie</translation>
 <translation id="5003070249435823986">使用手势进入滚动模式，然后将头转向要滚动的方向。再次使用手势可退出滚动模式。</translation>
 <translation id="5003993274120026347">下一句</translation>
@@ -5278,7 +5278,7 @@
 <translation id="5022206631034207923">锁屏状态、控件</translation>
 <translation id="5024511550058813796">您将能够在所有已同步的设备上查看您的历史记录，以继续执行先前未完成的操作</translation>
 <translation id="5024992827689317672">已删除数据</translation>
-<translation id="5026492829171796515">登录后即可添加 Brave 账号</translation>
+<translation id="5026492829171796515">登录后即可添加 Crux 账号</translation>
 <translation id="5026806129670917316">开启 Wi-Fi</translation>
 <translation id="5026874946691314267">不再显示此通知</translation>
 <translation id="5027550639139316293">电子邮件证书</translation>
@@ -5286,7 +5286,7 @@
 <translation id="5031769842769721381">{SELECTED_ITEMS,plural, =0{地址}=1{地址（{SELECTED_ITEMS} 个）}other{地址（{SELECTED_ITEMS} 个）}}</translation>
 <translation id="5032430150487044192">无法创建二维码</translation>
 <translation id="5033137252639132982">不允许使用移动传感器</translation>
-<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> 可以使用 Brave 密码管理工具为您登录账号。<ph name="BEGIN_LINK"/>了解 <ph name="ACTOR_NAME"/> 如何处理您的数据<ph name="END_LINK"/></translation>
+<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> 可以使用 Crux 密码管理工具为您登录账号。<ph name="BEGIN_LINK"/>了解 <ph name="ACTOR_NAME"/> 如何处理您的数据<ph name="END_LINK"/></translation>
 <translation id="5035846135112863536">选择下方的“更多详情”可从 <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/> 处获取更多信息。</translation>
 <translation id="5037676449506322593">全选</translation>
 <translation id="5038621320029329200">可信证书</translation>
@@ -5401,7 +5401,7 @@
 <translation id="5119173345047096771">Mozilla Firefox</translation>
 <translation id="5120886753782992638">点击此处即可访问 <ph name="APPROVED_URL"/></translation>
 <translation id="5121130586824819730">您的硬盘已满。请保存到其他位置或在硬盘上腾出更多空间。</translation>
-<translation id="2995025030822668865">侧边栏中的 Brave 搜索</translation>
+<translation id="2995025030822668865">侧边栏中的 Crux 搜索</translation>
 <translation id="5123433949759960244">篮球</translation>
 <translation id="5125714798187802869">启用</translation>
 <translation id="5125751979347152379">网址无效。</translation>
@@ -5416,11 +5416,11 @@
 <translation id="5130080518784460891">Eten</translation>
 <translation id="5130675701626084557">无法下载配置文件。请稍后再试，或向运营商求助。</translation>
 <translation id="5131591206283983824">触控板点按拖动</translation>
-<translation id="112893101983775894">我们访问您的 Brave 云端硬盘内容，只为提供这项文件搜索功能。它不会用于改进 Brave 搜索。除非您明确上传文件，否则 Brave 不会访问您的 Brave 云端硬盘内容。</translation>
+<translation id="112893101983775894">我们访问您的 Crux 云端硬盘内容，只为提供这项文件搜索功能。它不会用于改进 Crux 搜索。除非您明确上传文件，否则 Crux 不会访问您的 Crux 云端硬盘内容。</translation>
 <translation id="5133035646508467110">如果您与他人共用此设备，那么您每次使用已保存的密码时，都可以使用指纹来验证您的身份</translation>
 <translation id="5135533361271311778">无法创建书签项。</translation>
 <translation id="513555878193063507">添加新 APN</translation>
-<translation id="3013375958255760305">使用 Brave 搜索此图片</translation>
+<translation id="3013375958255760305">使用 Crux 搜索此图片</translation>
 <translation id="5136343472380336530">请确保这两部设备均已解锁、相距很近且均已开启蓝牙。<ph name="LINK_BEGIN"/>了解详情<ph name="LINK_END"/></translation>
 <translation id="5136529877787728692">F7</translation>
 <translation id="5138227688689900538">收起</translation>
@@ -5500,7 +5500,7 @@
 <translation id="519185197579575131">使用 QT</translation>
 <translation id="5192062846343383368">打开 Family Link 应用，查看您的监管设置</translation>
 <translation id="5193602404493965468">*“<ph name="FIELD_LIST"/>”是必填项</translation>
-<translation id="5193978546360574373">此操作会撤消对这部 Chromebook 上的 Brave 云端硬盘（包括所有已可供离线访问的文件）的访问权限</translation>
+<translation id="5193978546360574373">此操作会撤消对这部 Chromebook 上的 Crux 云端硬盘（包括所有已可供离线访问的文件）的访问权限</translation>
 <translation id="5195074424945754995">与这些规则匹配的网址不会触发浏览器切换，而是在<ph name="BROWSER_NAME"/>或<ph name="ALTERNATIVE_BROWSER_NAME"/>中都能打开。</translation>
 <translation id="5196790039230503600">使用手势，然后移动头部，以显示您想要在何处放置该项目。再次使用手势即可放下。</translation>
 <translation id="5197255632782567636">互联网</translation>
@@ -5516,10 +5516,10 @@
 <translation id="5204967432542742771">输入密码</translation>
 <translation id="5205484256512407285">一律不使用移动数据进行传输</translation>
 <translation id="520568280985468584">已成功添加网络。不过，您的移动网络可能要过几分钟才可用。</translation>
-<translation id="5206980963892466043">须遵守<ph name="BEGIN_LINK_TERMS"/>《Brave 条款》<ph name="END_LINK_TERMS"/><ph name="BEGIN_LINK_LOCATION_TERMS"/>《韩国位置信息条款》<ph name="END_LINK_LOCATION_TERMS"/>和<ph name="BEGIN_LINK_PRIVACY"/>《隐私权声明》<ph name="END_LINK_PRIVACY"/>。</translation>
-<translation id="5207395053540207113">允许 Brave 搜索访问云端硬盘内容？</translation>
+<translation id="5206980963892466043">须遵守<ph name="BEGIN_LINK_TERMS"/>《Crux 条款》<ph name="END_LINK_TERMS"/><ph name="BEGIN_LINK_LOCATION_TERMS"/>《韩国位置信息条款》<ph name="END_LINK_LOCATION_TERMS"/>和<ph name="BEGIN_LINK_PRIVACY"/>《隐私权声明》<ph name="END_LINK_PRIVACY"/>。</translation>
+<translation id="5207395053540207113">允许 Crux 搜索访问云端硬盘内容？</translation>
 <translation id="5207949376430453814">突出显示文本插入符号</translation>
-<translation id="520840839826327499"><ph name="SERVICE_NAME"/>需要检查您使用的是否为符合条件的 Brave 操作系统设备。</translation>
+<translation id="520840839826327499"><ph name="SERVICE_NAME"/>需要检查您使用的是否为符合条件的 Crux 操作系统设备。</translation>
 <translation id="5208926629108082192">设备移动网络信息</translation>
 <translation id="5208988882104884956">半角</translation>
 <translation id="5209320130288484488">未找到任何设备</translation>
@@ -5548,7 +5548,7 @@
 <translation id="5228704301508740018">{GROUP_COUNT,plural, =1{要取消标签页分组吗？}other{要取消标签页分组吗？}}</translation>
 <translation id="5230190638672215545">输入“uow”即可显示“ươ”</translation>
 <translation id="5230516054153933099">窗口</translation>
-<translation id="5232714764496316200">借助 Brave 智能镜头获取作业辅导</translation>
+<translation id="5232714764496316200">借助 Crux 智能镜头获取作业辅导</translation>
 <translation id="5233231016133573565">进程 ID</translation>
 <translation id="5233638681132016545">打开新的标签页</translation>
 <translation id="5233736638227740678">粘贴(&amp;P)</translation>
@@ -5578,7 +5578,7 @@
 <translation id="5256861893479663409">在所有网站上</translation>
 <translation id="5258992782919386492">在此设备上安装</translation>
 <translation id="5260334392110301220">智能引号</translation>
-<translation id="5261683757250193089">在 Brave 应用商店中打开</translation>
+<translation id="5261683757250193089">在 Crux 应用商店中打开</translation>
 <translation id="4853073455808549600">此文件可能是病毒或恶意软件。您可将它发送给 Crux 以检查它是否安全。</translation>
 <translation id="5261929928981501666">始终显示滚动条</translation>
 <translation id="4845379641768973729">继续将密码保存在您的 Crux 账号中</translation>
@@ -5591,7 +5591,7 @@
 <translation id="5269659747698455324">开始使用您的通行密钥</translation>
 <translation id="5269977353971873915">打印失败</translation>
 <translation id="5271124474068841290">与 Gemini 分享当前标签页，即使切换标签页也无妨。您的数据不会用于改进生成式 AI 模型。</translation>
-<translation id="5271578170655641944">撤消 Brave 云端硬盘访问权限？</translation>
+<translation id="5271578170655641944">撤消 Crux 云端硬盘访问权限？</translation>
 <translation id="527335345740023523">您目前有 <ph name="NUMBERED_ITEM_1"/>、<ph name="NUMBERED_ITEM_2"/>和 <ph name="NUMBERED_ITEM_3"/>以及其他一些数据。您的组织 (<ph name="ACCOUNT_MANAGER"/>) 将能够查看和管理这些数据。</translation>
 <translation id="5273806377963980154">修改网站网址</translation>
 <translation id="5275084684151588738">用户字典</translation>
@@ -5634,7 +5634,7 @@
 <translation id="5298315677001348398">要继续操作并允许此软件对您的设备进行更改吗？</translation>
 <translation id="5299109548848736476">不跟踪</translation>
 <translation id="5299558715747014286">查看和管理您的标签页组</translation>
-<translation id="5300667117276823109">您与 Gemini 的对话以及您的 <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Brave Workspace 数据<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/>不会经过审核，也不会用于改进生成式 AI 模型。Gemini 是一款 AI 工具，可能会出错。</translation>
+<translation id="5300667117276823109">您与 Gemini 的对话以及您的 <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Crux Workspace 数据<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/>不会经过审核，也不会用于改进生成式 AI 模型。Gemini 是一款 AI 工具，可能会出错。</translation>
 <translation id="5301398529256275325">请尝试提出“总结此页面”之类的请求，或提出您自己的问题。</translation>
 <translation id="5301954838959518834">知道了</translation>
 <translation id="5302032366299160685">请先等待文件打开，然后重试</translation>
@@ -5664,7 +5664,7 @@
 <translation id="5327912693242073631">所有需要使用通知的功能都将无法正常运行</translation>
 <translation id="5328551442597731838">查看其他设备上的标签页</translation>
 <translation id="5329858601952122676">删除(&amp;D)</translation>
-<translation id="5331568967879689647">Brave 操作系统系统应用</translation>
+<translation id="5331568967879689647">Crux 操作系统系统应用</translation>
 <translation id="5331975486040154427">USB-C 设备（左侧后端端口）</translation>
 <translation id="5334113802138581043">麦克风使用权限</translation>
 <translation id="5334142896108694079">脚本缓存</translation>
@@ -5870,7 +5870,7 @@
 <translation id="5493792505296048976">已开启屏幕</translation>
 <translation id="5494016731375030300">最近关闭的标签页</translation>
 <translation id="5494362494988149300">完成后打开(&amp;D)</translation>
-<translation id="5494439739088303974">使用 Brave 智能镜头询问网页上的任何文字或图片</translation>
+<translation id="5494439739088303974">使用 Crux 智能镜头询问网页上的任何文字或图片</translation>
 <translation id="7770686199113631429">请验证您的身份，以便在所有设备上通过您的 Crux 账号获取此密码</translation>
 <translation id="5494920125229734069">全选</translation>
 <translation id="5495466433285976480">执行此操作后，所有本地用户、文件、数据和其他设置都将遭到删除，下次重启后您将再也看不到这些内容。所有用户均必须重新登录。</translation>
@@ -5892,7 +5892,7 @@
 <translation id="5501809658163361512">{COUNT,plural, =1{未能收到“<ph name="DEVICE_NAME"/>”发来的 <ph name="ATTACHMENTS"/>}other{未能收到“<ph name="DEVICE_NAME"/>”发来的 <ph name="ATTACHMENTS"/>}}</translation>
 <translation id="5501979953419946416">写点新内容</translation>
 <translation id="5502500733115278303">从 Firefox 导入</translation>
-<translation id="8276179085852351028">使用 Brave 搜索此图片</translation>
+<translation id="8276179085852351028">使用 Crux 搜索此图片</translation>
 <translation id="5503910407200952415">{NUM_PROFILES,plural, =1{关闭这份个人资料(&amp;C)}other{关闭这份已打开 # 个窗口的个人资料(&amp;C)}}</translation>
 <translation id="5503982651688210506">继续允许 <ph name="HOST"/> 使用和移动您的摄像头，并允许其使用您的麦克风</translation>
 <translation id="5505307013568720083">墨水已耗尽</translation>
@@ -6064,7 +6064,7 @@
 <translation id="5645369002069651355">正在验证邮箱</translation>
 <translation id="5646376287012673985">位置信息</translation>
 <translation id="5646558797914161501">商务人士</translation>
-<translation id="3783963471691739258">在 Brave 上搜索“<ph name="SEARCH_TERMS"/>”</translation>
+<translation id="3783963471691739258">在 Crux 上搜索“<ph name="SEARCH_TERMS"/>”</translation>
 <translation id="5647989922796038257">同时分享所有音频输出</translation>
 <translation id="5648021990716966815">麦克风耳机插孔</translation>
 <translation id="5648166631817621825">过去 7 天</translation>
@@ -6074,7 +6074,7 @@
 <translation id="565461030474814383">要保存到账号吗？</translation>
 <translation id="5654751240928365405">此扩展程序不再受支持，因此已停用</translation>
 <translation id="5655823808357523308">调整屏幕显示颜色的方式</translation>
-<translation id="4196805003686694274">向 Brave 发送反馈</translation>
+<translation id="4196805003686694274">向 Crux 发送反馈</translation>
 <translation id="5656944594833183876">任务助手，为您分忧</translation>
 <translation id="5659593005791499971">邮箱</translation>
 <translation id="5663459693447872156">自动切换至半角</translation>
@@ -6143,7 +6143,7 @@
 <translation id="5724723163580775373">大焦点</translation>
 <translation id="5725112283692663422">发送有关“利用 AI 创建主题”的反馈</translation>
 <translation id="5727728807527375859">扩展功能、应用和主题背景可能会损害您的计算机。您确定要继续吗？</translation>
-<translation id="5538728979139612034">系统会共享标签页以提供更相关的回答。在您开始新对话时，Brave 会使用打开的标签页的内容和网址。您可以随时更改此设置。</translation>
+<translation id="5538728979139612034">系统会共享标签页以提供更相关的回答。在您开始新对话时，Crux 会使用打开的标签页的内容和网址。您可以随时更改此设置。</translation>
 <translation id="2107224060567800228">关联的 Crux 服务</translation>
 <translation id="5729712731028706266">视图(&amp;V)</translation>
 <translation id="5731247495086897348">粘贴并转到(&amp;S)</translation>
@@ -6179,7 +6179,7 @@
 <translation id="5758631781033351321">您的阅读清单会显示在此处</translation>
 <translation id="5759397201362801675">选择情感基调</translation>
 <translation id="5759728514498647443">您通过“<ph name="APP_NAME"/>”发送以进行打印的文档可由“<ph name="APP_NAME"/>”读取。</translation>
-<translation id="479627652412010603">一并删除浏览数据 (<ph name="URL"/>)，这可能会使您在 Brave.com 上退出账号。<ph name="LEARN_MORE"/></translation>
+<translation id="1078284875970359597">一并删除浏览数据 (<ph name="URL"/>)，这可能会使您在 Crux.com 上退出账号。<ph name="LEARN_MORE"/></translation>
 <translation id="576283132499202180">若要使用家长选择的设置更安全地上网，请以 <ph name="USER_EMAIL"/> 身份登录自己的资料</translation>
 <translation id="5763175484528521679">更新出错</translation>
 <translation id="5763751966069581670">未找到任何 USB 设备</translation>
@@ -6199,7 +6199,7 @@
 <translation id="5776450228446082914">可在这两款浏览器中的任一款中打开的网站的列表。</translation>
 <translation id="5776571780337000608">您可以在文件浏览器或其他应用中，使用此应用打开和编辑支持的文件。若要控制哪些文件默认打开此应用，请<ph name="BEGIN_LINK"/>了解如何在设备上设置默认应用<ph name="END_LINK"/>。</translation>
 <translation id="4846204067081059585">打开 Crux</translation>
-<translation id="5778491106820461378">您可从<ph name="LINK_BEGIN"/>设置<ph name="LINK_END"/>中管理已登录的 Brave 账号。您向网站和应用授予的权限可能会应用于所有账号。如果不想让网站或应用获取您的账号信息，您不妨以访客身份登录 <ph name="DEVICE_TYPE"/>。</translation>
+<translation id="5778491106820461378">您可从<ph name="LINK_BEGIN"/>设置<ph name="LINK_END"/>中管理已登录的 Crux 账号。您向网站和应用授予的权限可能会应用于所有账号。如果不想让网站或应用获取您的账号信息，您不妨以访客身份登录 <ph name="DEVICE_TYPE"/>。</translation>
 <translation id="5780011244986845107">您所选的文件夹中包含敏感文件。确定要向“<ph name="APP_NAME"/>”授予对此文件夹的永久读取权限吗？</translation>
 <translation id="5780973441651030252">进程优先级</translation>
 <translation id="5781120434102258025">将学校账号数据转移到个人账号</translation>
@@ -6210,7 +6210,7 @@
 <translation id="5784291589716625675">更改应用的语言</translation>
 <translation id="8024630983852630925">Crux 文件实用程序</translation>
 <translation id="5787420647064736989">设备名称</translation>
-<translation id="5787582109651427233">请访问 Brave 钱包，添加或管理<ph name="BEGIN_LINK_LOYALTY_CARDS"/>会员卡<ph name="END_LINK_LOYALTY_CARDS"/>或 Google Pay <ph name="BEGIN_LINK_PAYMENT_METHODS"/>支付方式<ph name="END_LINK_PAYMENT_METHODS"/></translation>
+<translation id="5787582109651427233">请访问 Crux 钱包，添加或管理<ph name="BEGIN_LINK_LOYALTY_CARDS"/>会员卡<ph name="END_LINK_LOYALTY_CARDS"/>或 Google Pay <ph name="BEGIN_LINK_PAYMENT_METHODS"/>支付方式<ph name="END_LINK_PAYMENT_METHODS"/></translation>
 <translation id="5789581866075720267">如需将密码导入此设备上的 <ph name="BRAND"/>，请选择一个 CSV 文件。</translation>
 <translation id="5790085346892983794">成功</translation>
 <translation id="5790651917470750848">端口转发已存在</translation>
@@ -6267,9 +6267,9 @@
 <translation id="5828545842856466741">添加个人资料…</translation>
 <translation id="5828633471261496623">正在打印...</translation>
 <translation id="5829214552954466783">分享以下用户名的<ph name="CREDENTIAL_TYPE"/>：<ph name="USER_EMAIL"/></translation>
-<translation id="5829544019044013776">您在 Brave 钱包中的支付方式</translation>
+<translation id="5829544019044013776">您在 Crux 钱包中的支付方式</translation>
 <translation id="5830512293931520102">您的密码会经过加密处理，且不会向任何人显示</translation>
-<translation id="5831217499016131155">Brave 钱包</translation>
+<translation id="5831217499016131155">Crux 钱包</translation>
 <translation id="583179300286794292">目前登录的账号是 <ph name="SPAN_START"/><ph name="DRIVE_ACCOUNT_EMAIL"/><ph name="SPAN_END"/></translation>
 <translation id="5831950941058843834">为 <ph name="SITE_NAME"/>、其下属所有网站及其已安装的应用删除网站数据和权限？</translation>
 <translation id="583281660410589416">未知</translation>
@@ -6297,7 +6297,7 @@
 <translation id="5849212445710944278">此前已添加</translation>
 <translation id="5849288995120328556">要停止分享吗？</translation>
 <translation id="584945105664698226">语速</translation>
-<translation id="5851461096964823885">当 Brave 云端硬盘不可用时，无法打开 <ph name="FILE_NAMES"/></translation>
+<translation id="5851461096964823885">当 Crux 云端硬盘不可用时，无法打开 <ph name="FILE_NAMES"/></translation>
 <translation id="5851868085455377790">颁发者</translation>
 <translation id="5853487241227591972">步骤 4/4：导出诊断数据</translation>
 <translation id="5853489528507718113">常用选项</translation>
@@ -6376,7 +6376,7 @@
 <translation id="5906974869830879618">请输入 PIN 码</translation>
 <translation id="5908474332780919512">在您登录时启动应用</translation>
 <translation id="5910363049092958439">图片存储为(&amp;V)...</translation>
-<translation id="2862917592194634846">Brave 翻译</translation>
+<translation id="3401744624913381325">Crux 翻译</translation>
 <translation id="5911497236110691522">若要切换到下一种输入法，请按 <ph name="KEY_CODES"/></translation>
 <translation id="5911545422157959623">在访客模式下无法使用书签</translation>
 <translation id="5914016309240354769">自然</translation>
@@ -6394,7 +6394,7 @@
 <translation id="5922493635960054020">禁止在新访问的网站上使用 JavaScript 优化工具。需要启用安全浏览功能</translation>
 <translation id="6471353945169361413">点击“自定义 Crux”</translation>
 <translation id="5924047253200400718">获取帮助<ph name="SCANNING_STATUS"/></translation>
-<translation id="5924438086390153180">将 Microsoft 文件复制到或移到 Brave 云端硬盘前询问我</translation>
+<translation id="5924438086390153180">将 Microsoft 文件复制到或移到 Crux 云端硬盘前询问我</translation>
 <translation id="5925057331573749968">使用二维码更快登录</translation>
 <translation id="5926936390113611560">打开所有资料</translation>
 <translation id="5718481683272971975">下载 PDF 文件，而不是在 Crux 中自动打开它们</translation>
@@ -6414,7 +6414,7 @@
 <translation id="594048410531370124">无法识别此键。按任意键即可<ph name="RESPONSE"/>。</translation>
 <translation id="5940614040566393493">获取建议</translation>
 <translation id="5941711191222866238">最小化</translation>
-<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{有 1 个密码只保存到此设备上。若要在其他设备上使用它，请将它保存到您的 Brave 账号中。}other{有 {PASSWORD_COUNT} 个密码只保存到此设备上。若要在其他设备上使用它们，请将它们保存到您的 Brave 账号中。}}</translation>
+<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{有 1 个密码只保存到此设备上。若要在其他设备上使用它，请将它保存到您的 Crux 账号中。}other{有 {PASSWORD_COUNT} 个密码只保存到此设备上。若要在其他设备上使用它们，请将它们保存到您的 Crux 账号中。}}</translation>
 <translation id="594221546068848596">使用<ph name="VISUAL_SEARCH_PROVIDER"/>搜索网页</translation>
 <translation id="5942779427914696408">设备公开范围</translation>
 <translation id="5943127421590245687">验证成功。若要解锁并恢复您的本地数据，请输入您的旧 <ph name="DEVICE_TYPE"/>的密码。</translation>
@@ -6484,7 +6484,7 @@
 <translation id="5987624353990540124">{COUNT,plural, =1{重新启动后，先前打开的那个隔离窗口将不会打开}other{重新启动后，先前打开的那 {COUNT} 个隔离窗口将不会重新打开}}</translation>
 <translation id="598810097218913399">移除分配关系</translation>
 <translation id="5988563937187882754">向右看</translation>
-<translation id="1269111638239876694">当您浏览网站时，网页内容会加密并保存到您的设备上。这可能会影响 Brave 的性能</translation>
+<translation id="1269111638239876694">当您浏览网站时，网页内容会加密并保存到您的设备上。这可能会影响 Crux 的性能</translation>
 <translation id="5990266201903445068">仅限 WLAN</translation>
 <translation id="5990386583461751448">已翻译</translation>
 <translation id="5991039386730545918">仅当系统高对比度模式处于开启状态时，才会使用您选择的网页色彩主题</translation>
@@ -6509,7 +6509,7 @@
 <translation id="6007053304250788613">在镜像模式下只能排除一个显示屏</translation>
 <translation id="6007240208646052708">不支持使用您所用的语言执行语音搜索。</translation>
 <translation id="6007858579659393165">标签页采用了全新透明外观</translation>
-<translation id="2626511583221319874">开启此功能后，Brave 翻译会询问您是否要将网站翻译成您的首选语言。这项服务还能自动翻译网站。</translation>
+<translation id="228427071357084599">开启此功能后，Crux 翻译会询问您是否要将网站翻译成您的首选语言。这项服务还能自动翻译网站。</translation>
 <translation id="6011193465932186973">指纹</translation>
 <translation id="6011308810877101166">改进搜索建议</translation>
 <translation id="6011908034087870826">正在将链接发送到“<ph name="DEVICE_NAME"/>”</translation>
@@ -6551,7 +6551,7 @@
 <translation id="6052488962264772833">输入访问代码即可开始投放</translation>
 <translation id="6052557981901634648">制定计划</translation>
 <translation id="6052976518993719690">SSL 证书授权中心</translation>
-<translation id="5270972322901415631">使用 Brave 搜索此页面(&amp;C)…</translation>
+<translation id="5270972322901415631">使用 Crux 搜索此页面(&amp;C)…</translation>
 <translation id="6054284857788651331">最近关闭的标签页组</translation>
 <translation id="6054819000749443354">打开“系统设置”</translation>
 <translation id="6054961935262556546">更改公开范围</translation>
@@ -6628,8 +6628,8 @@
 <translation id="6108952804512516814">利用 AI 创建</translation>
 <translation id="6110794992500777605">我的快捷方式和网站</translation>
 <translation id="611080676871930948">发送阅读模式的相关反馈</translation>
-<translation id="6111718295497931251">撤消 Brave 云端硬盘访问权限</translation>
-<translation id="934027498329250030">向 Brave 询问“<ph name="SEARCH_TERMS"/>”</translation>
+<translation id="6111718295497931251">撤消 Crux 云端硬盘访问权限</translation>
+<translation id="934027498329250030">向 Crux 询问“<ph name="SEARCH_TERMS"/>”</translation>
 <translation id="6112727384379533756">添加票据</translation>
 <translation id="7676995779436500297">为 Crux 浏览器和 <ph name="DEVICE_TYPE"/> 启动器设置默认搜索引擎</translation>
 <translation id="6113832060210023016">启动器键 + 点击</translation>
@@ -6764,7 +6764,7 @@
 <translation id="6212168817037875041">关闭显示屏</translation>
 <translation id="6212752530110374741">通过电子邮件发送链接</translation>
 <translation id="6214106213498203737">水彩</translation>
-<translation id="6214157047210274853">在 Brave 钱包中修改</translation>
+<translation id="6214157047210274853">在 Crux 钱包中修改</translation>
 <translation id="621470880408090483">不允许网站连接到蓝牙设备</translation>
 <translation id="6215039389782910006">{1,plural, =1{为确保您的密码安全，<ph name="BRAND"/>会在闲置 1 分钟后锁定}other{为确保您的密码安全，<ph name="BRAND"/>会在闲置 # 分钟后锁定}}</translation>
 <translation id="6216154119179790291">滚动到第一个标签页</translation>
@@ -6797,7 +6797,7 @@
 <translation id="6239558157302047471">重新加载框架(&amp;F)</translation>
 <translation id="6240637845286751292">已允许。请开启<ph name="LINK_BEGIN"/>系统位置信息使用权<ph name="LINK_END"/>。</translation>
 <translation id="6240821072888636753">每次都询问</translation>
-<translation id="4174528239215311406">若要在您的操作系统中使用 Brave 密码管理工具，请重新启动 Brave 并允许使用计算机的密码管理工具。待 Brave 重新启动后，您的标签页会自动重新打开。</translation>
+<translation id="4174528239215311406">若要在您的操作系统中使用 Crux 密码管理工具，请重新启动 Crux 并允许使用计算机的密码管理工具。待 Crux 重新启动后，您的标签页会自动重新打开。</translation>
 <translation id="6241530762627360640">获取与您的系统配对的蓝牙设备的相关信息，以及发现附近的蓝牙设备。</translation>
 <translation id="6241844896329831164">不需要任何访问权限</translation>
 <translation id="6242589501614145408">重置您的安全密钥</translation>
@@ -6806,7 +6806,7 @@
 <translation id="6243774244933267674">服务器不可用</translation>
 <translation id="6244245036423700521">导入 ONC 文件</translation>
 <translation id="6244558433635108262">{COUNT,plural, =1{隔离窗口将不会重新打开。}other{# 个隔离窗口将不会重新打开。}}</translation>
-<translation id="5455369595872837596">您可以通过 Brave 密码管理工具获取该密码。</translation>
+<translation id="5455369595872837596">您可以通过 Crux 密码管理工具获取该密码。</translation>
 <translation id="2608597470221789302">Crux 密码管理工具</translation>
 <translation id="6247620186971210352">未找到任何应用</translation>
 <translation id="6247708409970142803"><ph name="PERCENTAGE"/>%</translation>
@@ -6833,7 +6833,7 @@
 <translation id="6264485186158353794">返回安全连接</translation>
 <translation id="6264636978858465832">密码管理工具需要更多访问权限</translation>
 <translation id="626495329434552273">允许替换键盘输入</translation>
-<translation id="4597203564165191879">登录后，您可以在所有设备上使用 Brave 账号中保存的书签、扩展程序等信息</translation>
+<translation id="4597203564165191879">登录后，您可以在所有设备上使用 Crux 账号中保存的书签、扩展程序等信息</translation>
 <translation id="6265159465845424232">将 Microsoft 文件复制到或移到 Microsoft OneDrive 前询问我</translation>
 <translation id="6265687851677020761">移除此端口</translation>
 <translation id="6266532094411434237">正在连接到<ph name="DEVICE"/></translation>
@@ -6966,7 +6966,7 @@
 <translation id="6372413553057593904">“<ph name="WINDOW_TITLE"/>”中的闲置标签页</translation>
 <translation id="6374077068638737855">Iceweasel</translation>
 <translation id="6374469231428023295">重试</translation>
-<translation id="3816315808514424202">2022 年 12 月之后，旧版 Brave 应用将无法在 Linux 设备上开启。请联系您的管理员以更新到新版本或移除此应用。</translation>
+<translation id="3816315808514424202">2022 年 12 月之后，旧版 Crux 应用将无法在 Linux 设备上开启。请联系您的管理员以更新到新版本或移除此应用。</translation>
 <translation id="6377268785556383139">1 个与“<ph name="SEARCH_TEXT"/>”相符的搜索结果</translation>
 <translation id="6378392501584240055">在 Wi-Fi 网络中打开</translation>
 <translation id="6379228010899751161">请验证您的身份，以确保您可以一直使用账号 <ph name="ACCOUNT_EMAIL"/> 中的密码</translation>
@@ -6991,7 +6991,7 @@
 <translation id="6395423953133416962">发送<ph name="BEGIN_LINK1"/>系统信息<ph name="END_LINK1"/>和<ph name="BEGIN_LINK2"/>指标<ph name="END_LINK2"/></translation>
 <translation id="6398715114293939307">移除 Google Play 商店</translation>
 <translation id="6398765197997659313">退出全屏模式</translation>
-<translation id="639880411171387127">Brave 智能镜头选定的内容。按 Enter 键或退格键可删除 Brave 智能镜头选定的内容</translation>
+<translation id="639880411171387127">Crux 智能镜头选定的内容。按 Enter 键或退格键可删除 Crux 智能镜头选定的内容</translation>
 <translation id="6399675241776343019">已被拒</translation>
 <translation id="6399774419735315745">间谍</translation>
 <translation id="6400360390396538896">在 <ph name="ORIGIN"/> 上始终允许</translation>
@@ -7010,7 +7010,7 @@
 <translation id="6410257289063177456">图片文件</translation>
 <translation id="6410328738210026208">变更版本并执行 Powerwash</translation>
 <translation id="6410390304316730527">“安全浏览”功能可保护您免受攻击者诱骗，以防做出一些危险操作，例如安装恶意软件或泄露个人信息（如密码、电话号码或信用卡信息）。如果关闭此功能，当浏览不熟悉或信誉不佳的网站时，请一定多加小心。</translation>
-<translation id="6953547846348320454">登录后，您可以在所有设备上使用 Brave 账号中保存的主题、设置等信息</translation>
+<translation id="6953547846348320454">登录后，您可以在所有设备上使用 Crux 账号中保存的主题、设置等信息</translation>
 <translation id="6411135999030237579">按住即可自动重复输入该键对应的字符</translation>
 <translation id="6415757856498750027">输入“w”即可显示“ư”</translation>
 <translation id="6415900369006735853">通过手机连接到互联网</translation>
@@ -7095,7 +7095,7 @@
 <translation id="4548334382185569991">在 Crux 日历中查看更多信息</translation>
 <translation id="6474401088838630457">向 Gemini 询问更多相关信息</translation>
 <translation id="6474498546677193336">无法停止共享，因为有一个应用正在使用此文件夹。系统将会在下次关闭 Linux 时停止共享此文件夹。</translation>
-<translation id="6474884162850599008">取消与 Brave 云端硬盘账号的关联</translation>
+<translation id="6474884162850599008">取消与 Crux 云端硬盘账号的关联</translation>
 <translation id="6476482583633999078">语速</translation>
 <translation id="6476671549211161535">按 <ph name="DEVICE_NAME"/> 上的鼠标左键或右键之外的按钮。</translation>
 <translation id="6477822444490674459">设有工作资料的手机无法同步通知。<ph name="LINK_BEGIN"/>了解详情<ph name="LINK_END"/></translation>
@@ -7130,7 +7130,7 @@
 <translation id="6508261954199872201">应用：<ph name="APP_NAME"/></translation>
 <translation id="6511827214781912955">不妨考虑删除“<ph name="FILENAME"/>”，让使用此设备的他人看不到您的密码</translation>
 <translation id="6512759338201777379">生成了第 <ph name="INDEX"/> 张<ph name="SUBJECT"/>图片，情感基调是<ph name="MOOD"/>。</translation>
-<translation id="6513247462497316522">如果您没有连接到其他网络，则 Brave 会使用移动数据网络。</translation>
+<translation id="6513247462497316522">如果您没有连接到其他网络，则 Crux 会使用移动数据网络。</translation>
 <translation id="6514010653036109809">可用的设备：</translation>
 <translation id="6516990372629061585">查看从 Linux 导入的证书</translation>
 <translation id="6517382055541687102">所选设备已更改为“<ph name="DEVICE_NAME"/>”</translation>
@@ -7155,10 +7155,10 @@
 <translation id="6530030995840538405">生成了第 <ph name="INDEX"/> 张<ph name="SUBJECT"/>图片</translation>
 <translation id="6530186581263215931">这些设置是由您的管理员强制指定的</translation>
 <translation id="6530267432324197764">个人资料由 <ph name="MANAGER"/> 管理</translation>
-<translation id="6532101170117367231">保存到 Brave 云端硬盘</translation>
+<translation id="6532101170117367231">保存到 Crux 云端硬盘</translation>
 <translation id="6532106788206463496">保存更改</translation>
 <translation id="6532663472409656417">已向企业注册</translation>
-<translation id="2326703104633309781">使用 Brave 翻译</translation>
+<translation id="8098455589568010142">使用 Crux 翻译</translation>
 <translation id="65334502113648172">按箭头键可收起或展开显示区域。若要将显示区域四处移动，请按 Shift 和 +，然后使用箭头键。</translation>
 <translation id="6534018044332449019">未安装任何应用。</translation>
 <translation id="6535331821390304775">始终允许 <ph name="ORIGIN"/> 在关联的应用中打开此类链接</translation>
@@ -7177,7 +7177,7 @@
 <translation id="6547354035488017500">请至少释放 512 MB 的空间，否则您的设备将无响应。要释放空间，请将文件从设备存储空间中删除。</translation>
 <translation id="6548240707386871455">增强型自动填充功能的快捷键</translation>
 <translation id="654871471440386944">要开启光标浏览模式吗？</translation>
-<translation id="2892841437207418944">打开 Brave 搜索侧边栏</translation>
+<translation id="2892841437207418944">打开 Crux 搜索侧边栏</translation>
 <translation id="6549038875972762904">重新设置</translation>
 <translation id="6550675742724504774">选项</translation>
 <translation id="6550790536557204077">您的<ph name="BEGIN_LINK"/>个人资料<ph name="END_LINK"/>由 <ph name="MANAGER"/> 管理</translation>
@@ -7275,7 +7275,7 @@
 <translation id="6613267708691765962">正在扫描以检测是否有恶意软件…</translation>
 <translation id="6614219106064338118">开始对话</translation>
 <translation id="6615455863669487791">演示一下</translation>
-<translation id="5146630705831894319">针对其他语言的网站和 PDF 提供谷歌翻译选项</translation>
+<translation id="3900309297645615926">针对其他语言的网站和 PDF 提供谷歌翻译选项</translation>
 <translation id="6618013221808317456">不允许网站使用 JavaScript 优化功能</translation>
 <translation id="6618154741503063152">无法上传，不允许添加附件。</translation>
 <translation id="6619058681307408113">Line Printer Daemon (LPD)</translation>
@@ -7369,7 +7369,7 @@
 <translation id="6686665106869989887">此标签页已移至右侧</translation>
 <translation id="6686676261102452995">您今天打开过</translation>
 <translation id="6686817083349815241">保存您的密码</translation>
-<translation id="8244419959467378067">更改 Brave 密码管理工具 PIN 码</translation>
+<translation id="8244419959467378067">更改 Crux 密码管理工具 PIN 码</translation>
 <translation id="6687079240787935001">隐藏<ph name="MODULE_TITLE"/></translation>
 <translation id="6689092196793298127">整理工具</translation>
 <translation id="6689948774466767379">鼠标键</translation>
@@ -7395,7 +7395,7 @@
 <translation id="6707389671160270963">SSL 客户端证书</translation>
 <translation id="6707671917294473995">不允许网站使用您的摄像头</translation>
 <translation id="6709002550153567782">{NUM_PAGES,plural, =0{<ph name="PAGE_TITLE"/>}=1{<ph name="PAGE_TITLE"/> 及另外 1 个标签页}other{<ph name="PAGE_TITLE"/> 及另外 # 个标签页}}</translation>
-<translation id="8994139474789535427">Brave 服务设置</translation>
+<translation id="8994139474789535427">Crux 服务设置</translation>
 <translation id="6710213216561001401">上一项</translation>
 <translation id="6710394144992407503">在网页上输入文字时检查是否有拼写错误</translation>
 <translation id="6711236403841768371"><ph name="END_DATE"/>之前</translation>
@@ -7482,13 +7482,13 @@
 <translation id="6777817260680419853">已禁止重定向</translation>
 <translation id="6777845730143344223">详细了解 Passpoint 订阅</translation>
 <translation id="6779092717724412415">如需创建与这相似的突出显示内容，请选择任意文本并右键点击它。</translation>
-<translation id="4302311572898487420">Brave 密码管理工具需要获权访问 MacOS 钥匙串</translation>
+<translation id="4302311572898487420">Crux 密码管理工具需要获权访问 MacOS 钥匙串</translation>
 <translation id="677965093459947883">特小</translation>
 <translation id="6781005693196527806">管理搜索引擎(&amp;M)…</translation>
 <translation id="6781284683813954823">涂鸦链接</translation>
 <translation id="6783036716881942511">取消保存此设备？</translation>
 <translation id="6783667414610055871">Microsoft OneDrive 设置</translation>
-<translation id="678520006562636090">在 <ph name="DEVICE_TYPE"/> 上试用 Brave 智能镜头</translation>
+<translation id="678520006562636090">在 <ph name="DEVICE_TYPE"/> 上试用 Crux 智能镜头</translation>
 <translation id="6785594991951195537">使用您的 <ph name="PASSWORD_DOMAIN"/></translation>
 <translation id="6785739405821760313">正在查看已保存的桌面。按 Tab 键即可导航。</translation>
 <translation id="7661453376951951536">按下 <ph name="FOCUS_TOGGLE_HOTKEY"/> 即可打开 Crux 中的 Gemini</translation>
@@ -7559,7 +7559,7 @@
 <translation id="6825184156888454064">按名称排序</translation>
 <translation id="6827121912381363404">允许所有扩展程序读取和更改 <ph name="PERMITTED_SITE"/> 数据</translation>
 <translation id="1553548525520681305">您的应用和设置会在您使用自己的 Crux 账号登录的所有 Crux 操作系统设备上保持同步。如需了解浏览器同步选项，请前往 <ph name="LINK_BEGIN"/>Crux 设置<ph name="LINK_END"/>。</translation>
-<translation id="8295391943105726234">2022 年 12 月之后，旧版 Brave 应用将无法在 Windows 设备上开启。请联系您的管理员以更新到新版本或移除此应用。</translation>
+<translation id="8295391943105726234">2022 年 12 月之后，旧版 Crux 应用将无法在 Windows 设备上开启。请联系您的管理员以更新到新版本或移除此应用。</translation>
 <translation id="6828182567531805778">输入密码以同步您的数据</translation>
 <translation id="6828860976882136098">未能按您的要求为所有用户设置自动更新（执行预定流程时出错：<ph name="ERROR_NUMBER"/>）</translation>
 <translation id="3612701497488177767">通过卡片中的日历可轻松找到 Crux 日历中的下一个活动。
@@ -7631,7 +7631,7 @@
 <translation id="6871644448911473373">OCSP 响应程序：<ph name="LOCATION"/></translation>
 <translation id="6871860225073478239">语言…</translation>
 <translation id="6873156759937047811">PIN 码：</translation>
-<translation id="5189979109199910058">开启此功能后，谷歌翻译会询问您是否要将网站和 PDF 翻译成您的首选语言。这项服务还能自动翻译网站。</translation>
+<translation id="1461267037776518038">开启此功能后，谷歌翻译会询问您是否要将网站和 PDF 翻译成您的首选语言。这项服务还能自动翻译网站。</translation>
 <translation id="6873571253135628430">更改网站权限</translation>
 <translation id="6874986444867497677">无法完成安装。请重试或关闭此窗口。</translation>
 <translation id="6876155724392614295">自行车</translation>
@@ -7664,7 +7664,7 @@
 <translation id="6900654715912436255">确定要删除此搜索引擎吗？</translation>
 <translation id="6900883974539674431">创建标签页分组，这些分组会在您的所有设备上自动保存和更新</translation>
 <translation id="6901024547292737736"><ph name="ACTUAL_CHAR_COUNT"/>/<ph name="MAX_CHAR_COUNT"/></translation>
-<translation id="726370530125960771">当您搜索浏览记录时，您的历史搜索、最匹配的网页内容以及生成的模型输出会发送给 Brave</translation>
+<translation id="726370530125960771">当您搜索浏览记录时，您的历史搜索、最匹配的网页内容以及生成的模型输出会发送给 Crux</translation>
 <translation id="6902066522699286937">要试听的语音</translation>
 <translation id="6902336033320348843">有区段不受支持：<ph name="ERROR_LINE"/></translation>
 <translation id="7118551257572502094">您的数据将在已为该账号开启同步功能的所有 Crux 浏览器之间同步。如需了解 Crux 操作系统同步选项，请前往 <ph name="LINK_BEGIN"/>Crux 操作系统设置<ph name="LINK_END"/>。</translation>
@@ -7733,7 +7733,7 @@
 <translation id="695817292005698051">手势检测阈值</translation>
 <translation id="6959882218873172284">POST 请求</translation>
 <translation id="6960133692707095572">无票据访问</translation>
-<translation id="8979541182892637256">无法下载<ph name="LANGUAGE"/>语音识别结果文件。系统会于晚些时候再次尝试下载。系统会将语音发送给 Brave 以供处理，直到下载完毕。</translation>
+<translation id="8979541182892637256">无法下载<ph name="LANGUAGE"/>语音识别结果文件。系统会于晚些时候再次尝试下载。系统会将语音发送给 Crux 以供处理，直到下载完毕。</translation>
 <translation id="6961327401577924850">网站通常会寻找蓝牙设备以实现某些功能（例如设置或同步低功耗信标、健康/健身智能手环或智能灯泡）</translation>
 <translation id="6963772203726867701">未检测到</translation>
 <translation id="6963872466817251924">文本光标突出显示工具</translation>
@@ -7760,7 +7760,7 @@
 <translation id="6978121630131642226">搜索引擎</translation>
 <translation id="6979041727349121225">节能模式</translation>
 <translation id="6979044105893951891">启动和退出受管理访客会话</translation>
-<translation id="6979158407327259162">Brave 云端硬盘</translation>
+<translation id="6979158407327259162">Crux 云端硬盘</translation>
 <translation id="6979440798594660689">静音（默认）</translation>
 <translation id="6979557074007409812">是，将我的数据与工作数据分开</translation>
 <translation id="6979737339423435258">时间不限</translation>
@@ -7837,7 +7837,7 @@
 <translation id="7030304022046916278">会将网址发送给“安全浏览”功能进行检查</translation>
 <translation id="7030695672997239647">右键点击某个标签页，选择“向组中添加标签页”，然后选择“新建组”</translation>
 <translation id="7031608529463141342"><ph name="WINDOW_TITLE"/> - 已连接到串行端口</translation>
-<translation id="7014059615108255384">Brave 账号：<ph name="USER_EMAIL"/></translation>
+<translation id="7014059615108255384">Crux 账号：<ph name="USER_EMAIL"/></translation>
 <translation id="7033616203784997570">所输入的内容不得超过 62 个字符</translation>
 <translation id="7033731598469029604">自动浏览</translation>
 <translation id="70356134210715500">开始使用您的通行密钥</translation>
@@ -7847,7 +7847,7 @@
 <translation id="7037509989619051237">要试听的文字</translation>
 <translation id="7037633074390821254">DNS 或 CIDR 约束条件</translation>
 <translation id="7038632520572155338">开关控制</translation>
-<translation id="7038710352229712897">为<ph name="USER_NAME"/>再添加一个 Brave 账号</translation>
+<translation id="7038710352229712897">为<ph name="USER_NAME"/>再添加一个 Crux 账号</translation>
 <translation id="7039326228527141150">访问来自<ph name="VENDOR_NAME"/>的 USB 设备</translation>
 <translation id="7039697949826432881">无法上传。文件大小超出了上限 (<ph name="MAX_FILE_SIZE"/> MB)。</translation>
 <translation id="7039912931802252762">Microsoft 智能卡登录</translation>
@@ -7901,7 +7901,7 @@
 <translation id="5104901478213157523">问问 Crux 有关此页面的问题：<ph name="PAGE_TITLE"/></translation>
 <translation id="708550780726587276">（未配置）</translation>
 <translation id="7086377898680121060">调高亮度</translation>
-<translation id="7086672505018440886">将 Brave 日志文件添加到归档中。</translation>
+<translation id="7086672505018440886">将 Crux 日志文件添加到归档中。</translation>
 <translation id="7088434364990739311">无法启动更新检查（错误代码为 <ph name="ERROR"/>）。</translation>
 <translation id="7088960765736518739">开关控制</translation>
 <translation id="7089253021944603172">标签页会重新变为活跃状态</translation>
@@ -8007,7 +8007,7 @@
 <translation id="7175353351958621980">加载来源：</translation>
 <translation id="7176515069119047423">{NUM_TABS,plural, =1{再次按 <ph name="SHORTCUT_TEXT"/> 即可关闭固定标签页}other{再次按 <ph name="SHORTCUT_TEXT"/> 即可关闭固定标签页}}</translation>
 <translation id="7177659256878428843">将标签页分组转换为书签文件夹</translation>
-<translation id="7180569503618416775">Brave 钱包会询问您是否保存正在查看的网页中的信息，例如购买的票券</translation>
+<translation id="7180569503618416775">Crux 钱包会询问您是否保存正在查看的网页中的信息，例如购买的票券</translation>
 <translation id="7180611975245234373">刷新</translation>
 <translation id="7180865173735832675">自定义</translation>
 <translation id="7181117767881540376">隐藏书签栏(&amp;H)</translation>
@@ -8167,7 +8167,7 @@
 <translation id="7292195267473691167"><ph name="LOCALE"/> (<ph name="VARIANT"/>)</translation>
 <translation id="7293774463163321848">可在管理设置中删除搜索记录、Gemini 历史记录和密码</translation>
 <translation id="7296503797589217366">选择“<ph name="FOLDER_TITLE"/>”文件夹</translation>
-<translation id="7297228218361240128">从您查看的网页将信息保存到 Brave 钱包</translation>
+<translation id="7297228218361240128">从您查看的网页将信息保存到 Crux 钱包</translation>
 <translation id="7297726121602187087">深绿色</translation>
 <translation id="7298195798382681320">推荐</translation>
 <translation id="7299515639584427954">为默认应用更改受支持的链接？</translation>
@@ -8201,7 +8201,7 @@
 <translation id="7322515217754205362">网站权限</translation>
 <translation id="7323315405936922211">光标区域大小</translation>
 <translation id="7324020307732396723">打开语言设置</translation>
-<translation id="7324297612904500502">Brave（测试版）论坛</translation>
+<translation id="7324297612904500502">Crux（测试版）论坛</translation>
 <translation id="7325209047678309347">纸张卡住了</translation>
 <translation id="7325953439504232954">是否切换个人资料？</translation>
 <translation id="7328162502911382168">(<ph name="COUNT"/>)</translation>
@@ -8302,7 +8302,7 @@
 <translation id="7395774987022469191">整个屏幕</translation>
 <translation id="7396017167185131589">共享文件夹将会显示在此处</translation>
 <translation id="7396845648024431313"><ph name="APP_NAME"/> 会在系统启动时启动，即使您将其他所有 <ph name="PRODUCT_NAME"/>窗口关闭，它也会继续在后台运行。</translation>
-<translation id="7398815534290329738">对话内容会经过人工审核，并用于改进 Brave AI。Gemini 是一款 AI 工具，可能会出错。部分内容可能并不适合所有人。您可以<ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>管理活动记录<ph name="END_LINK_MANAGE_ACTIVITY"/>，包括您的位置信息。<ph name="BEGIN_LINK_LEARN_MORE"/>详细了解您有哪些选择<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="7398815534290329738">对话内容会经过人工审核，并用于改进 Crux AI。Gemini 是一款 AI 工具，可能会出错。部分内容可能并不适合所有人。您可以<ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>管理活动记录<ph name="END_LINK_MANAGE_ACTIVITY"/>，包括您的位置信息。<ph name="BEGIN_LINK_LEARN_MORE"/>详细了解您有哪些选择<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="7399045143794278225">自定义同步</translation>
 <translation id="7399616692258236448">系统会自动屏蔽除您允许的网站之外的其他所有网站的位置信息请求</translation>
 <translation id="7399802613464275309">安全检查</translation>
@@ -8360,7 +8360,7 @@
 模拟可刷新式盲文显示屏的输出结果</translation>
 <translation id="8426733991937444276"><ph name="FILENAME"/> 可能含有危险内容。如果您想让 Crux 验证该文件，请添加密码；或者您也可以直接下载该文件。</translation>
 <translation id="7431719494109538750">找不到任何 HID 设备</translation>
-<translation id="7431991332293347422">控制 Brave 如何利用您的浏览记录为您提供个性化的 Brave 搜索和其他 Brave 服务</translation>
+<translation id="7431991332293347422">控制 Crux 如何利用您的浏览记录为您提供个性化的 Crux 搜索和其他 Crux 服务</translation>
 <translation id="7432200167665670017">您的管理员已禁用“<ph name="EXTENSION_NAME"/>”- 应用 ID 为 <ph name="EXTENSION_ID"/></translation>
 <translation id="7433103263856598557">归档</translation>
 <translation id="7433333862363162673">清除用于执行选择操作的快捷键</translation>
@@ -8372,12 +8372,12 @@
 <translation id="7434969625063495310">无法添加打印服务器。请检查服务器的配置，然后重试。</translation>
 <translation id="7435500219604275502">应用更新</translation>
 <translation id="7439519621174723623">您必须添加设备名称才能继续操作</translation>
-<translation id="7404610376221341525">Brave 搜索</translation>
+<translation id="2774602160722289395">Crux 搜索</translation>
 <translation id="7441736921018636843">要更改此设置，请<ph name="BEGIN_LINK"/>重置同步功能<ph name="END_LINK"/>以移除同步密码</translation>
 <translation id="7441830548568730290">其他用户</translation>
 <translation id="744341768939279100">创建新的个人资料</translation>
 <translation id="744366959743242014">正在加载数据，这最多可能需要几秒钟的时间。</translation>
-<translation id="6470635120107893736">只要您登录自己的 Brave 账号，即可获取您的密码</translation>
+<translation id="6470635120107893736">只要您登录自己的 Crux 账号，即可获取您的密码</translation>
 <translation id="7444176988908839653">{COUNT,plural, =0{Cookie 将于今天再次屏蔽}=1{Cookie 将于明天再次屏蔽}other{Cookie 将于 # 天后再次屏蔽}}</translation>
 <translation id="7448430327655618736">自动安装应用</translation>
 <translation id="7448664748118305024">在关闭所有窗口时删除网站已保存到设备上的数据</translation>
@@ -8524,7 +8524,7 @@
 <translation id="7563576896417108627">自定义和控制“<ph name="APP_NAME"/>”。应用有更新。</translation>
 <translation id="756445078718366910">打开浏览器窗口</translation>
 <translation id="7564847347806291057">结束进程</translation>
-<translation id="756503097602602175">您可从<ph name="LINK_BEGIN"/>设置<ph name="LINK_END"/>中管理已登录的 Brave 账号。您向网站和应用授予的权限可能会应用于所有账号。如果不想让网站或应用获取您的账号信息，您不妨以访客身份登录 <ph name="DEVICE_TYPE"/>，或者在<ph name="LINK_2_BEGIN"/>无痕式窗口<ph name="LINK_2_END"/>中浏览网页。</translation>
+<translation id="756503097602602175">您可从<ph name="LINK_BEGIN"/>设置<ph name="LINK_END"/>中管理已登录的 Crux 账号。您向网站和应用授予的权限可能会应用于所有账号。如果不想让网站或应用获取您的账号信息，您不妨以访客身份登录 <ph name="DEVICE_TYPE"/>，或者在<ph name="LINK_2_BEGIN"/>无痕式窗口<ph name="LINK_2_END"/>中浏览网页。</translation>
 <translation id="7566723889363720618">F12</translation>
 <translation id="7566969018588966785">创建组合键</translation>
 <translation id="7567100268516475532">将标签页移至拆分视图</translation>
@@ -8558,7 +8558,7 @@
 <translation id="7595547011743502844"><ph name="ERROR"/>（错误代码为：<ph name="ERROR_CODE"/>）。</translation>
 <translation id="7597816893408026784">从 Mac 菜单栏打开</translation>
 <translation id="7600054753482800821">管理搜索引擎和网站搜索(&amp;M)</translation>
-<translation id="7600218158048761260">此账号类型已停用 Brave 云端硬盘。</translation>
+<translation id="7600218158048761260">此账号类型已停用 Crux 云端硬盘。</translation>
 <translation id="7600965453749440009">一律不翻译<ph name="LANGUAGE"/></translation>
 <translation id="760197030861754408">请前往 <ph name="LANDING_PAGE"/> 进行连接。</translation>
 <translation id="7602079150116086782">没有在其他设备打开的标签页</translation>
@@ -8581,7 +8581,7 @@
 <translation id="7612497353238585898">当前打开的网站</translation>
 <translation id="7612655942094160088">启用与已连接的手机相关的功能。</translation>
 <translation id="7612989789287281429">正在登录…</translation>
-<translation id="4524799076012309153">安装 Microsoft Edge 版 Brave 搜索扩展程序</translation>
+<translation id="3918784458766456893">安装 Microsoft Edge 版 Crux 搜索扩展程序</translation>
 <translation id="7615365294369022248">添加账号时出错</translation>
 <translation id="7616964248951412133">网站会使用此功能来捕获和使用鼠标输入，例如在游戏或远程桌面应用中</translation>
 <translation id="7617263010641145920">开启 Play 商店</translation>
@@ -8766,7 +8766,7 @@
 按已分配的开关键或键盘按键即可撤消分配。</translation>
 <translation id="7745554356330788383">请重新加载此页面，以便将更新后的“<ph name="EXTENSION_NAME"/>”相关设置应用于此网站</translation>
 <translation id="7745677556280361868">在 Passpoint 订阅页面中移除此网络？</translation>
-<translation id="240347841419137708">为提供诈骗检测等功能，Brave 可使用直接在设备上运行的 AI 模型。如果关闭此设置，这些功能可能无法正常运行。<ph name="BEGIN_LINK"/>详细了解设备端 AI<ph name="END_LINK"/></translation>
+<translation id="240347841419137708">为提供诈骗检测等功能，Crux 可使用直接在设备上运行的 AI 模型。如果关闭此设置，这些功能可能无法正常运行。<ph name="BEGIN_LINK"/>详细了解设备端 AI<ph name="END_LINK"/></translation>
 <translation id="7750228210027921155">画中画</translation>
 <translation id="7751260505918304024">全部显示</translation>
 <translation id="7752832973194460442">Android 应用信息</translation>
@@ -8814,7 +8814,7 @@
 <translation id="7777624210360383048">“<ph name="EXTENSION_NAME"/>”的快捷方式 <ph name="SHORTCUT"/></translation>
 <translation id="777852709704682967">打开书签管理器(&amp;O)</translation>
 <translation id="7779840061887151693">显示屏</translation>
-<translation id="7780716468751073938">您与 Gemini 的对话以及您的 <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Brave Workspace 数据<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/>不会经过审核，也不会用于改进生成式 AI 模型。Gemini 是一款 AI 工具，可能会出错。部分内容可能并不适合所有人。</translation>
+<translation id="7780716468751073938">您与 Gemini 的对话以及您的 <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Crux Workspace 数据<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/>不会经过审核，也不会用于改进生成式 AI 模型。Gemini 是一款 AI 工具，可能会出错。部分内容可能并不适合所有人。</translation>
 <translation id="7780992949171378848">向网站发送选择拒绝请求，以限制其使用您的数据</translation>
 <translation id="7133029962458727180">Crux 无法提供其他任何建议</translation>
 <translation id="7782717250816686129">存储登录屏幕上的持久性数据，并将凭据插入到会话中。</translation>
@@ -9001,7 +9001,7 @@
 <translation id="7935072572536724392">自动更改密码失败</translation>
 <translation id="7936195481975600746">如要共享屏幕，请使用系统的屏幕选择器</translation>
 <translation id="7937809006412909895">收集诊断数据</translation>
-<translation id="7938881824185772026">Brave 实验室</translation>
+<translation id="7938881824185772026">Crux 实验室</translation>
 <translation id="793923212791838">您的设备无法用于此网站</translation>
 <translation id="7939328347457537652">管理设备证书</translation>
 <translation id="7939918959917132075">由扩展程序更改为此选项</translation>
@@ -9170,7 +9170,7 @@
 <translation id="8048596485169033655">正在下载主要节点标注文件…，进度为 <ph name="PERCENT"/>%</translation>
 <translation id="8048728378294435881">备份数据，在您的任何设备上使用</translation>
 <translation id="8048977114738515028">在设备上创建桌面快捷方式，以便直接访问此个人资料</translation>
-<translation id="8049122382261047457">使用 Brave 智能镜头搜索任意图片</translation>
+<translation id="8049122382261047457">使用 Crux 智能镜头搜索任意图片</translation>
 <translation id="8049948037269924837">触控板反向滚动</translation>
 <translation id="8050038245906040378">Microsoft 商业代码签名</translation>
 <translation id="8050191834453426339">再次验证</translation>
@@ -9217,7 +9217,7 @@
 <translation id="8084417885464859041">安全使用 Gemini</translation>
 <translation id="8084429490152575036">移动网络 APN 设置</translation>
 <translation id="8084628902026812045">此网站使用的不是安全连接，该文件可能已被篡改</translation>
-<translation id="808488435221187916">您可以在任何已登录账号的设备上通过 Brave 钱包查看您的信息</translation>
+<translation id="808488435221187916">您可以在任何已登录账号的设备上通过 Crux 钱包查看您的信息</translation>
 <translation id="8086015605808120405">正在配置<ph name="PRINTER_NAME"/>…</translation>
 <translation id="8086121155774250556">此标签页正在共享屏幕</translation>
 <translation id="80866457114322936">{NUM_FILES,plural, =1{这个文件已加密。请让它的所有者进行解密。}other{这些文件中的部分文件已加密。请让它们的所有者进行解密。}}</translation>
@@ -9244,7 +9244,7 @@
 <translation id="8103484184517840583">退出 AI 模式</translation>
 <translation id="810362914482827094">搜索密钥</translation>
 <translation id="8104088837833760645">下载 eSIM 卡配置文件</translation>
-<translation id="8104388155778519213">与 Brave 智能镜头分享屏幕上的内容</translation>
+<translation id="8104388155778519213">与 Crux 智能镜头分享屏幕上的内容</translation>
 <translation id="9011544869623934230">如需获取<ph name="DEVICE"/>上的历史记录，请同步历史记录。您可以随时在设置中停止同步。Crux 可能会根据历史记录在 Crux 搜索及其他服务中提供个性化的体验。</translation>
 <translation id="8104778744208707085">需要您注意</translation>
 <translation id="8105273883928376822">若要继续，请先登录。</translation>
@@ -9256,7 +9256,7 @@
 <translation id="8109991406044913868">AI 创建的主题</translation>
 <translation id="8110393529211831722">订阅仅会安装在此设备上，不会与您账号下的其他设备同步。<ph name="LINK_BEGIN"/>了解详情<ph name="LINK_END"/></translation>
 <translation id="8110489095782891123">正在下载联系人列表…</translation>
-<translation id="8110781914702267195">请前往 Brave 钱包控制<ph name="BEGIN_LINK1"/>数据和隐私偏好设置<ph name="END_LINK1"/>，或管理<ph name="BEGIN_LINK2"/>支付方式<ph name="END_LINK2"/>和<ph name="BEGIN_LINK3"/>卡券<ph name="END_LINK3"/>（例如会员卡）</translation>
+<translation id="8110781914702267195">请前往 Crux 钱包控制<ph name="BEGIN_LINK1"/>数据和隐私偏好设置<ph name="END_LINK1"/>，或管理<ph name="BEGIN_LINK2"/>支付方式<ph name="END_LINK2"/>和<ph name="BEGIN_LINK3"/>卡券<ph name="END_LINK3"/>（例如会员卡）</translation>
 <translation id="8114925369073821854"><ph name="APP_NAME"/> 麦克风使用权限</translation>
 <translation id="8116497846156149">请家长批准</translation>
 <translation id="8118276691321086429"><ph name="PASSWORD_MANAGER_BRAND"/>会记住您的登录信息，并在情况允许时为您自动登录。若关闭此功能，系统每次都会请您确认是否登录。</translation>
@@ -9302,10 +9302,10 @@
 <translation id="8146287226035613638">添加您的首选语言并为它们排序。网站会尽可能以您的首选语言显示。这些偏好设置会与您的浏览器设置同步。<ph name="BEGIN_LINK_LEARN_MORE"/>了解详情<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="4111947778464994812">自动向 Crux 发送崩溃报告以及诊断数据和使用情况数据，协助改进 Crux 和 Crux 操作系统的功能和性能。</translation>
 <translation id="8147900440966275470">找到了 <ph name="NUM"/> 个标签页</translation>
-<translation id="814870937590541483">可对 Brave 云端硬盘文件执行的更多操作</translation>
+<translation id="814870937590541483">可对 Crux 云端硬盘文件执行的更多操作</translation>
 <translation id="8148760431881541277">限制登录</translation>
 <translation id="8149596686567059924">无法解压缩更新包。</translation>
-<translation id="932155016683443951">如需在手机上使用您已保存的密码，请下载 iOS 版 Brave 并登录您的 Brave 账号。</translation>
+<translation id="932155016683443951">如需在手机上使用您已保存的密码，请下载 iOS 版 Crux 并登录您的 Crux 账号。</translation>
 <translation id="8150396590017071059">更改密码管理工具 PIN 码</translation>
 <translation id="8151057139207656239">已复制版本详情</translation>
 <translation id="815114315010033526">改用二维码</translation>
@@ -9362,7 +9362,7 @@
 <translation id="8199300056570174101">网络（服务）和设备属性</translation>
 <translation id="8200772114523450471">继续</translation>
 <translation id="8202827109322349110">在基本编辑器中打开</translation>
-<translation id="912225951896594871">Brave 搜索面板</translation>
+<translation id="912225951896594871">Crux 搜索面板</translation>
 <translation id="8203152941016626022">“附近分享”功能的设备名称</translation>
 <translation id="8203732864715032075">向您发送通知，并默认记住这台计算机以便在您收到短信时向其发送通知。<ph name="LINK_BEGIN"/>了解详情<ph name="LINK_END"/></translation>
 <translation id="8203795194971602413">点击鼠标右键</translation>
@@ -9598,7 +9598,7 @@
 <translation id="8376451933628734023">如果此 Web 应用试图诱骗您认为它是另一款应用，请卸载它。</translation>
 <translation id="8376532149031784008">正在重新加载“<ph name="DOMAIN"/>”…</translation>
 <translation id="8376610503048439696">由管理员安装的扩展程序仍能读取和更改此网站的数据</translation>
-<translation id="2790916299775928255">Brave 搜索侧边栏</translation>
+<translation id="2790916299775928255">Crux 搜索侧边栏</translation>
 <translation id="837790003026572432">此设备不支持投放标签页中的音频</translation>
 <translation id="8378714024927312812">由您的组织管理</translation>
 <translation id="8379988659465232385">名称不能为空</translation>
@@ -9637,7 +9637,7 @@
 <translation id="8410133743809404768">您可以在地址栏中使用“@history”进行搜索，也可以在“历史记录”页面中搜索</translation>
 <translation id="8411043186249152291">全屏</translation>
 <translation id="8412136526970428322">授予了“<ph name="PERMISSION"/>”权限和另外 <ph name="COUNT"/> 项权限</translation>
-<translation id="4079543638040839237">须遵守<ph name="BEGIN_LINK1"/>《Brave 条款》<ph name="END_LINK1"/>和<ph name="BEGIN_LINK2"/>《Gemini 应用隐私权声明》<ph name="END_LINK2"/>。</translation>
+<translation id="4079543638040839237">须遵守<ph name="BEGIN_LINK1"/>《Crux 条款》<ph name="END_LINK1"/>和<ph name="BEGIN_LINK2"/>《Gemini 应用隐私权声明》<ph name="END_LINK2"/>。</translation>
 <translation id="3557744942374560988">防范已知危险的网站、下载内容和扩展程序。当您访问某个网站时，Crux 会通过可隐藏 IP 地址的隐私保护服务器将经过混淆处理的网址片段发送给 Crux。如果网站有可疑行为，系统也会发送完整网址和少量网页内容。</translation>
 <translation id="8414396119627470038">使用 <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/> 账号登录 <ph name="SITE_ETLD_PLUS_ONE"/></translation>
 <translation id="8415120635186642416">研究任何内容</translation>
@@ -9840,7 +9840,7 @@
 <translation id="8571213806525832805">过去 4 周</translation>
 <translation id="8571323456914890254">在拆分视图中打开</translation>
 <translation id="8571687764447439720">添加 Kerberos 票据</translation>
-<translation id="8572052284359771939">将您访问过的网站网址以及网页内容、下载内容、扩展程序活动和系统信息的少量样本发送至“Brave 安全浏览”功能，以检查这些内容是否有害。</translation>
+<translation id="8572052284359771939">将您访问过的网站网址以及网页内容、下载内容、扩展程序活动和系统信息的少量样本发送至“Crux 安全浏览”功能，以检查这些内容是否有害。</translation>
 <translation id="8573111744706778015">输入“uo7”即可显示“ươ”</translation>
 <translation id="8574990355410201600">始终允许 <ph name="HOST"/> 播放声音</translation>
 <translation id="8575286410928791436">按住 <ph name="KEY_EQUIVALENT"/> 键即可退出</translation>
@@ -9895,7 +9895,7 @@
 <translation id="8619803522055190423">阴影</translation>
 <translation id="8620206585293032550">闲置标签页外观</translation>
 <translation id="8621979332865976405">共享您的整个屏幕</translation>
-<translation id="6089523089512126744">Brave 搜索 AI 模式和关联的应用</translation>
+<translation id="6565234141488818996">Crux 搜索 AI 模式和关联的应用</translation>
 <translation id="8624944202475729958"><ph name="PROFILE_NAME"/>：<ph name="ERROR_DESCRIPTION"/></translation>
 <translation id="8625124982056504555">读取 ChromeOS 设备序列号和组件序列号</translation>
 <translation id="862542460444371744">扩展程序(&amp;E)</translation>
@@ -9910,7 +9910,7 @@
 <translation id="8631032106121706562">花朵</translation>
 <translation id="8632104508818855045">您先前已选择禁止 <ph name="ORIGIN"/> 上的所有扩展程序</translation>
 <translation id="8633025649649592204">近期活动</translation>
-<translation id="423702950449472136">2022 年 12 月之后，旧版 Brave 应用将无法在 Linux 设备上开启。您可查看是否有可用的新版本。</translation>
+<translation id="423702950449472136">2022 年 12 月之后，旧版 Crux 应用将无法在 Linux 设备上开启。您可查看是否有可用的新版本。</translation>
 <translation id="8634348081024879304">您将无法再通过 Google Pay 使用此虚拟卡。<ph name="BEGIN_LINK"/>了解虚拟卡<ph name="END_LINK"/></translation>
 <translation id="8634703204743010992">ChromeOS 虚拟键盘</translation>
 <translation id="8635399646025169806">要保留标签页分组吗？</translation>
@@ -9925,7 +9925,7 @@
 <translation id="8642577642520207435"><ph name="APP_NAME"/> 摄像头使用权限</translation>
 <translation id="8642900771896232685">2 秒</translation>
 <translation id="8642947597466641025">放大文字</translation>
-<translation id="6529597483902964581"><ph name="FILE_NAME"/> 可能含有危险内容。发送给 Brave 高级保护进行扫描？</translation>
+<translation id="6529597483902964581"><ph name="FILE_NAME"/> 可能含有危险内容。发送给 Crux 高级保护进行扫描？</translation>
 <translation id="864423554496711319">已保存在您账号下的设备</translation>
 <translation id="8644655801811752511">无法重置此安全密钥。请尝试在插入此密钥后立即重置它。</translation>
 <translation id="8645354835496065562">继续允许使用传感器</translation>
@@ -9956,7 +9956,7 @@
 <translation id="8662671328352114214">加入<ph name="TYPE"/>网络</translation>
 <translation id="8662795692588422978">用户</translation>
 <translation id="8662911384982557515">将您的主页更改为：<ph name="HOME_PAGE"/></translation>
-<translation id="8662978096466608964">Brave 无法设置壁纸。</translation>
+<translation id="8662978096466608964">Crux 无法设置壁纸。</translation>
 <translation id="8663099077749055505">始终禁止在 <ph name="HOST"/> 上自动下载多个文件</translation>
 <translation id="8664389313780386848">查看网页源代码(&amp;V)</translation>
 <translation id="8665110742939124773">您输入的访问代码不正确。请重试。</translation>
@@ -9984,7 +9984,7 @@
 <translation id="8678538439778360739">数据已于 <ph name="TIME"/>使用您的同步密码加密。这并不包括 Google Pay 中的付款方式和地址。</translation>
 <translation id="8678933587484842200">您希望通过何种方式启动此应用？</translation>
 <translation id="8679054765393461130">渲染网络选择列表会触发 WLAN 频繁扫描，这可能会影响您的 Wi-Fi 网络的性能。</translation>
-<translation id="4251909665067750757">登录后即可在您的任何设备上获取自己的书签、历史记录、密码和其他设置。此外，您还会自动登录到 Brave 服务。</translation>
+<translation id="4251909665067750757">登录后即可在您的任何设备上获取自己的书签、历史记录、密码和其他设置。此外，您还会自动登录到 Crux 服务。</translation>
 <translation id="8681886425883659911">在已知会展示侵扰性或误导性广告的网站上屏蔽广告</translation>
 <translation id="8682730193597992579"><ph name="PRINTER_NAME"/> 已连接且已准备就绪</translation>
 <translation id="8683720831806477407">更新程序作用域</translation>
@@ -10247,7 +10247,7 @@
 <translation id="8877448029301136595">[上级目录]</translation>
 <translation id="8879284080359814990">显示为标签页(&amp;S)</translation>
 <translation id="8879921471468674457">记住登录信息</translation>
-<translation id="1470846537074844955">使用 Brave 搜索此页面(&amp;C)…</translation>
+<translation id="1470846537074844955">使用 Crux 搜索此页面(&amp;C)…</translation>
 <translation id="8880054210564666174">无法下载联系人列表。请检查您的网络连接，或<ph name="LINK_BEGIN"/>重试<ph name="LINK_END"/>。</translation>
 <translation id="8881020143150461183">请重试。如需技术支持，请联系<ph name="CARRIER_NAME"/>。</translation>
 <translation id="8881641623099832249">此账号无法使用 Gemini</translation>
@@ -10350,9 +10350,9 @@
 <translation id="8963117664422609631">转到网站设置</translation>
 <translation id="8964927371396953727">请验证您的身份，以便将密码保存在您的账号 <ph name="ACCOUNT_EMAIL"/> 中并使用这些密码</translation>
 <translation id="8965037249707889821">输入旧密码</translation>
-<translation id="3683930175091707015">正在开发扩展程序？请参阅 Brave 扩展程序开发者文档，及时了解<ph name="BEGIN_LINK"/>最新动态<ph name="END_LINK"/>。</translation>
+<translation id="3683930175091707015">正在开发扩展程序？请参阅 Crux 扩展程序开发者文档，及时了解<ph name="BEGIN_LINK"/>最新动态<ph name="END_LINK"/>。</translation>
 <translation id="8967427617812342790">添加到阅读清单</translation>
-<translation id="8968527460726243404">Brave 操作系统映像写入工具</translation>
+<translation id="8968527460726243404">Crux 操作系统映像写入工具</translation>
 <translation id="8968766641738584599">保存银行卡</translation>
 <translation id="8970232194848546151">将链接发送到另一部设备</translation>
 <translation id="8970887620466824814">出了点问题。</translation>
@@ -10429,7 +10429,7 @@
 <translation id="9011393886518328654">版本说明</translation>
 <translation id="9012013036616593083">目前无法使用 Gemini，请稍后重试。</translation>
 <translation id="9012122671773859802">鼠标指针移动时，画面随之移动</translation>
-<translation id="9012585441087414258">防范已知危险的网站、下载内容和扩展程序。如果发现某个网页有可疑之处，系统会将相应网址连同少量网页内容发送到“Brave 安全浏览”功能进行检查。</translation>
+<translation id="9012585441087414258">防范已知危险的网站、下载内容和扩展程序。如果发现某个网页有可疑之处，系统会将相应网址连同少量网页内容发送到“Crux 安全浏览”功能进行检查。</translation>
 <translation id="9014206344398081366">ChromeVox 教程</translation>
 <translation id="9014674417732091912">已移至第 <ph name="ROW_NUMBER"/> 行</translation>
 <translation id="9015111999662965458">为确保您可以安全地使用此设备，您的组织可能需要查看与设备操作系统、浏览器、设置以及设备上安装的软件相关的信息</translation>
@@ -10473,7 +10473,7 @@
 <translation id="9042827002460091668">请检查互联网连接，然后重试</translation>
 <translation id="9042893549633094279">隐私与安全</translation>
 <translation id="9043264199499366189">订阅 ChromeOS Flex 系统事件</translation>
-<translation id="41663655423711542">联系 Brave 残障人士支持团队</translation>
+<translation id="41663655423711542">联系 Crux 残障人士支持团队</translation>
 <translation id="9044646465488564462">无法连接到网络：<ph name="DETAILS"/></translation>
 <translation id="9045160989383249058">您的阅读清单已移至新增的侧边栏中。点击这里即可试用。</translation>
 <translation id="9048745018038487540">选择所有字体</translation>
@@ -10607,7 +10607,7 @@
 <translation id="9148058034647219655">退出</translation>
 <translation id="9148126808321036104">重新登录</translation>
 <translation id="9148963623915467028">此网站可以使用您的位置信息。</translation>
-<translation id="8612843065211540810">向 Brave 询问此页面</translation>
+<translation id="8612843065211540810">向 Crux 询问此页面</translation>
 <translation id="9149866541089851383">编辑...</translation>
 <translation id="9150045010208374699">使用您的摄像头</translation>
 <translation id="9150079578948279438">无法移除配置文件。请重试，或者向您的运营商寻求技术支持。</translation>
@@ -10626,7 +10626,7 @@
     <ph name="BEGIN_LIST"/>
       <ph name="LIST_ITEM"/>检查网线、调制解调器和路由器
       <ph name="LIST_ITEM"/>重新连接到 Wi-Fi 网络
-      <ph name="LIST_ITEM"/>运行 Brave 连接诊断工具
+      <ph name="LIST_ITEM"/>运行 Crux 连接诊断工具
     <ph name="END_LIST"/></translation>
 <translation id="9161172953291434881">您是否信任此网站处理您的数据？</translation>
 <translation id="9165856803582999927">使用设备的摄像头扫描此二维码，即可在此设备上为 <ph name="APP_NAME"/> 创建并保存通行密钥</translation>
@@ -10652,13 +10652,13 @@
 <translation id="9179524979050048593">在登录屏幕上显示用户名</translation>
 <translation id="9180380851667544951">该网站可能会共享您的屏幕</translation>
 <translation id="9180847522826713506">如需查看密码或添加与密码相关的备注，请点击钥匙图标</translation>
-<translation id="9183302530794969518">Brave 文档</translation>
+<translation id="9183302530794969518">Crux 文档</translation>
 <translation id="918352324374649435">{COUNT,plural, =1{应用}other{# 个应用}}</translation>
 <translation id="9185698642371842814">在 AI 模式下提问</translation>
 <translation id="9186743636216815027">{NUM_APPS,plural,offset:2 =1{管理员可以使用“<ph name="APP0_NAME"/>”录制您的屏幕。录制开始时，您不会收到通知。}=2{管理员可以使用“<ph name="APP0_NAME"/>”和“<ph name="APP1_NAME"/>”录制您的屏幕。录制开始时，您不会收到通知。}=3{管理员可以使用“<ph name="APP0_NAME"/>”“<ph name="APP1_NAME"/>”和另外 1 个应用录制您的屏幕。录制开始时，您不会收到通知。}other{管理员可以使用“<ph name="APP0_NAME"/>”“<ph name="APP1_NAME"/>”和另外 # 个应用录制您的屏幕。录制开始时，您不会收到通知。}}</translation>
 <translation id="9187967020623675250">按的键不匹配。按任意键即可<ph name="RESPONSE"/>。</translation>
 <translation id="9192019773545828776">收听语音反馈，让您无需看屏幕即可使用设备。通过已连接的设备可以获得盲文反馈。使用 Ctrl + Alt + Z 可开启和关闭 ChromeVox。使用搜索键 + 向左键或向右键可进行导航。使用搜索键 + 空格键即可选择（启用）。</translation>
-<translation id="6436745840109002184">如果您所在的组织限制您将内容保存到 Brave 账号，您将无法分享或加入标签页分组</translation>
+<translation id="6436745840109002184">如果您所在的组织限制您将内容保存到 Crux 账号，您将无法分享或加入标签页分组</translation>
 <translation id="9197456336762295195">请使用存有 google.com 通行密钥的设备的摄像头扫描此二维码</translation>
 <translation id="919840898042157087">固定焦点移动</translation>
 <translation id="9199503643457729322">点击即可退出“隐私保护指南”。</translation>
@@ -10693,7 +10693,7 @@
 <translation id="923306663772315007">发送到您的设备(&amp;D)</translation>
 <translation id="923467487918828349">显示全部</translation>
 <translation id="923900195646492191">{NUM_EXTENSIONS,plural, =1{如需管理这款扩展程序，请打开“扩展程序”页面}other{如需管理这些扩展程序，请打开“扩展程序”页面}}</translation>
-<translation id="924818813611903184">在 Brave 操作系统设置中管理语言</translation>
+<translation id="924818813611903184">在 Crux 操作系统设置中管理语言</translation>
 <translation id="925575170771547168">此操作会清除由网站存储的 <ph name="TOTAL_USAGE"/> 数据</translation>
 <translation id="927864230077808465">IWA 无法控制智能卡读卡器</translation>
 <translation id="930268624053534560">详细时间戳</translation>
@@ -10738,15 +10738,15 @@
 <translation id="961856697154696964">删除浏览数据</translation>
 <translation id="962802172452141067">书签文件夹树</translation>
 <translation id="963000966785016697">使用 <ph name="VISUAL_SEARCH_PROVIDER"/>搜索图片</translation>
-<translation id="964286338916298286">您的 IT 管理员已禁止您的设备享用 Brave 附赠的好礼。</translation>
+<translation id="964286338916298286">您的 IT 管理员已禁止您的设备享用 Crux 附赠的好礼。</translation>
 <translation id="964790508619473209">屏幕排列方式</translation>
-<translation id="1959581454088301212">问问 Brave 有关上一个标签页的问题：<ph name="TAB_TITLE"/></translation>
+<translation id="1959581454088301212">问问 Crux 有关上一个标签页的问题：<ph name="TAB_TITLE"/></translation>
 <translation id="2319987523713598165">报告与 Crux Cast 有关的问题</translation>
 <translation id="966588271015727539">选择蓝牙盲文显示屏</translation>
 <translation id="96756691973639907">可对“<ph name="MODULE_NAME"/>”执行的更多操作</translation>
 <translation id="967624055006145463">已存储的数据</translation>
 <translation id="96774243435178359">受管理的打印机</translation>
-<translation id="967745417352972504">请前往 Brave 钱包添加或管理<ph name="BEGIN_LINK_PAYMENT_METHODS"/>支付方式<ph name="END_LINK_PAYMENT_METHODS"/>和<ph name="BEGIN_LINK_PASSES"/>卡券<ph name="END_LINK_PASSES"/>（例如会员卡、身份证件和优惠）</translation>
+<translation id="967745417352972504">请前往 Crux 钱包添加或管理<ph name="BEGIN_LINK_PAYMENT_METHODS"/>支付方式<ph name="END_LINK_PAYMENT_METHODS"/>和<ph name="BEGIN_LINK_PASSES"/>卡券<ph name="END_LINK_PASSES"/>（例如会员卡、身份证件和优惠）</translation>
 <translation id="968000525894980488">开启 Google Play 服务。</translation>
 <translation id="968037381421390582">粘贴并搜索“<ph name="SEARCH_TERMS"/>”</translation>
 <translation id="969096075394517431">更改语言</translation>
@@ -10784,7 +10784,7 @@
 <translation id="995755448277384931">添加 IBAN</translation>
 <translation id="996250603853062861">正在建立安全连接...</translation>
 <translation id="997143476478634194">网站会在您访问时自动采用此设置。网站通常会发送通知，以便您知悉重大新闻或聊天消息。</translation>
-<translation id="3285581355655524751">您需要开启 <ph name="LINK1_BEGIN"/>Brave 同步<ph name="LINK1_END"/>才能使用 Wi-Fi 同步功能。<ph name="LINK2_BEGIN"/>了解详情<ph name="LINK2_END"/></translation>
+<translation id="6403455764917686926">您需要开启 <ph name="LINK1_BEGIN"/>Crux 同步<ph name="LINK1_END"/>才能使用 Wi-Fi 同步功能。<ph name="LINK2_BEGIN"/>了解详情<ph name="LINK2_END"/></translation>
 <translation id="998347228911661591">同步标签页分组</translation>
 <translation id="998747458861718449">检查(&amp;N)</translation>
 <translation id="998852291477823323">配置的政策不允许执行此操作。</translation>

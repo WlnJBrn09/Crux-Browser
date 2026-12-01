@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/frame/multi_contents_view.h b/chrome/browser/ui/views/frame/multi_contents_view.h
-index e39f000c2a9df3a6bc7b65f33a0d6f100840939a..f2df0a33b11048f3f2d4018761299f11b4b91f54 100644
+index e39f000c2a9df3a6bc7b65f33a0d6f100840939a..53a6c14d8121c0c1edd7a0eefa786b810556f09b 100644
 --- a/chrome/browser/ui/views/frame/multi_contents_view.h
 +++ b/chrome/browser/ui/views/frame/multi_contents_view.h
 @@ -64,7 +64,7 @@ class MultiContentsView
@@ -44,7 +44,7 @@ index e39f000c2a9df3a6bc7b65f33a0d6f100840939a..f2df0a33b11048f3f2d4018761299f11
 +  virtual void ResetResizeArea() {}
 +
   private:
-+  friend class BraveMultiContentsView;
++  friend class CruxMultiContentsView;
    FRIEND_TEST_ALL_PREFIXES(MultiContentsViewBrowserTest, DropTargetLayout);
    FRIEND_TEST_ALL_PREFIXES(MultiContentsViewBrowserTest,
                             LeadingSeparatorLayout);

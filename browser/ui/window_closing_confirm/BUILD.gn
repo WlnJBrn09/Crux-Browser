@@ -27,8 +27,8 @@ source_set("window_closing_confirm") {
   ]
 
   deps = [
-    "//brave/app:brave_generated_resources_grit",
-    "//brave/components/constants",
+    "//crux/app:crux_generated_resources_grit",
+    "//crux/components/constants",
     "//chrome/app:branded_strings",
     "//chrome/browser/lifetime",
     "//chrome/browser/profiles:profile",

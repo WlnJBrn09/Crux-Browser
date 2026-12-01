@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/views/page_action/playlist_page_action_controller.h"
+#include "crux/browser/ui/views/page_action/playlist_page_action_controller.h"
 
 #include <memory>
 #include <utility>
@@ -15,15 +15,15 @@
 #include "base/functional/callback_helpers.h"
 #include "base/scoped_observation.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/playlist/playlist_service_factory.h"
-#include "brave/browser/ui/views/page_action/page_action_test_observer.h"
-#include "brave/browser/ui/views/page_action/test_tab_interface.h"
-#include "brave/components/playlist/content/browser/media_detector_component_manager.h"
-#include "brave/components/playlist/content/browser/playlist_service.h"
-#include "brave/components/playlist/content/browser/playlist_tab_helper.h"
-#include "brave/components/playlist/core/common/features.h"
-#include "brave/components/playlist/core/common/mojom/playlist.mojom.h"
-#include "brave/components/playlist/core/common/pref_names.h"
+#include "crux/browser/playlist/playlist_service_factory.h"
+#include "crux/browser/ui/views/page_action/page_action_test_observer.h"
+#include "crux/browser/ui/views/page_action/test_tab_interface.h"
+#include "crux/components/playlist/content/browser/media_detector_component_manager.h"
+#include "crux/components/playlist/content/browser/playlist_service.h"
+#include "crux/components/playlist/content/browser/playlist_tab_helper.h"
+#include "crux/components/playlist/core/common/features.h"
+#include "crux/components/playlist/core/common/mojom/playlist.mojom.h"
+#include "crux/components/playlist/core/common/pref_names.h"
 #include "chrome/browser/prefs/browser_prefs.h"
 #include "chrome/browser/ui/actions/chrome_action_id.h"
 #include "chrome/browser/ui/page_action/page_action_controller.h"
@@ -54,7 +54,7 @@ class PlaylistPageActionControllerTest : public testing::Test {
             kActionShowPlaylistPageAction,
             PageActionProperties{
                 .histogram_name = "Playlist",
-                .type = PageActionIconType::kBravePlaylist,
+                .type = PageActionIconType::kCruxPlaylist,
             },
         }}) {}
 

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/web_discovery/browser/credential_manager.h"
+#include "crux/components/web_discovery/browser/credential_manager.h"
 
 #include <utility>
 
@@ -16,10 +16,10 @@
 #include "base/logging.h"
 #include "base/strings/string_number_conversions.h"
 #include "base/task/thread_pool.h"
-#include "brave/components/web_discovery/browser/background_credential_helper.h"
-#include "brave/components/web_discovery/browser/pref_names.h"
-#include "brave/components/web_discovery/browser/rsa.h"
-#include "brave/components/web_discovery/browser/util.h"
+#include "crux/components/web_discovery/browser/background_credential_helper.h"
+#include "crux/components/web_discovery/browser/pref_names.h"
+#include "crux/components/web_discovery/browser/rsa.h"
+#include "crux/components/web_discovery/browser/util.h"
 #include "components/prefs/pref_service.h"
 #include "components/prefs/scoped_user_pref_update.h"
 #include "net/http/http_status_code.h"
@@ -46,20 +46,20 @@ constexpr char kCredentialDictKey[] = "credential";
 constexpr net::NetworkTrafficAnnotationTag kJoinNetworkTrafficAnnotation =
     net::DefineNetworkTrafficAnnotation("wdp_join", R"(
     semantics {
-      sender: "Brave Web Discovery HPNv2 Join"
+      sender: "Crux Web Discovery HPNv2 Join"
       description:
         "Retrieves anonymous credentials in order to sign Web Discovery
          measurements sent via the HumanWeb Proxy Network."
       trigger:
         "Requests are automatically sent on daily intervals "
-        "while Brave is running."
+        "while Crux is running."
       data: "Configuration attributes"
       destination: WEBSITE
     }
     policy {
       cookies_allowed: NO
       setting:
-        "Users can opt-in or out via brave://settings/search"
+        "Users can opt-in or out via crux://settings/search"
     })");
 
 }  // namespace

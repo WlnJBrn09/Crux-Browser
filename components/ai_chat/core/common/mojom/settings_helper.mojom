@@ -5,14 +5,14 @@
 
 module ai_chat.mojom;
 
-import "brave/components/ai_chat/core/common/mojom/ai_chat.mojom";
-import "brave/components/ai_chat/core/common/mojom/common.mojom";
+import "crux/components/ai_chat/core/common/mojom/ai_chat.mojom";
+import "crux/components/ai_chat/core/common/mojom/common.mojom";
 
 enum OperationResult {
   Success,
   InvalidUrl,
   InvalidContextSize,
-  // for use with the `brave-ai-chat-allow-private-ips` feature.
+  // for use with the `crux-ai-chat-allow-private-ips` feature.
   UrlValidAsPrivateEndpoint,
 };
 

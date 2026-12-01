@@ -9,9 +9,9 @@ import type {SettingsUiElement} from 'chrome://settings/settings.js'
 import {assertEquals, assertTrue} from 'chrome://webui-test/chai_assert.js'
 import {microtasksFinished} from 'chrome://webui-test/test_util.js'
 
-// Brave wraps `settings-ui`'s lifecycle callbacks and injects a style. Check
+// Crux wraps `settings-ui`'s lifecycle callbacks and injects a style. Check
 // they still apply, since they silently stop if upstream changes the element.
-suite('BraveSettingsUI', () => {
+suite('CruxSettingsUI', () => {
   let ui: SettingsUiElement
 
   setup(async () => {
@@ -35,7 +35,7 @@ suite('BraveSettingsUI', () => {
         'LEO-ALERTCENTER', ui.shadowRoot.firstElementChild!.tagName)
   })
 
-  test('Brave styles are applied', () => {
+  test('Crux styles are applied', () => {
     // The right filler only takes up space in Chromium's layout.
     const right = ui.shadowRoot.querySelector<HTMLElement>('#right')
     assertTrue(!!right)

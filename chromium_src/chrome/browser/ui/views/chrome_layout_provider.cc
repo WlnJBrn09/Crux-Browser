@@ -12,5 +12,5 @@
 #include <chrome/browser/ui/views/chrome_layout_provider.cc>
 #undef CreateLayoutProvider
 
-// CreateLayoutProvider() is defined at brave_layout_provider.cc
-// to avoid brave dependencies.
+// CreateLayoutProvider() is defined at crux_layout_provider.cc
+// to avoid crux dependencies.

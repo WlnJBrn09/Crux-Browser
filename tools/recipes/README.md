@@ -1,11 +1,11 @@
-# Brave recipes
+# Crux recipes
 
 > [!WARNING]
 >
 > Highly experimental. The engine, modules, and recipes here are a work in
 > progress and may change or be removed without notice.
 
-A very small recipe engine for Brave, loosely modelled on
+A very small recipe engine for Crux, loosely modelled on
 [chrome-infra's recipes_py](https://chromium.googlesource.com/infra/luci/recipes-py/).
 A _recipe_ describes a pipeline; the _engine_ resolves the recipe's `DEPS`,
 instantiates each _recipe module_, and runs the recipe's `RunSteps`.
@@ -14,7 +14,7 @@ instantiates each _recipe module_, and runs the recipe's `RunSteps`.
 
 ```sh
 vpython3 tools/recipes/engine.py toolchains/rust/package_rust \
-    --properties '{ "brave_subrevision": 2, "chromium_ref": "refs/tags/151.0.7917.1" }'
+    --properties '{ "crux_subrevision": 2, "chromium_ref": "refs/tags/151.0.7917.1" }'
 ```
 
 The recipe name is a `/`-separated path under `recipes/`. `--properties` is a
@@ -24,15 +24,15 @@ file, or from stdin given `-`. `--output` and `--output-result-json` write what
 the recipe produced (see [Results and output properties](#results)).
 
 To run straight from a pipeline without a checkout, `engine_bootstrap.py`
-shallow-clones the engine from brave-core and forwards to `engine.py`:
+shallow-clones the engine from crux-core and forwards to `engine.py`:
 
 ```sh
 curl -sL https://raw.githubusercontent.com/brave/brave-core/refs/heads/master/tools/recipes/engine_bootstrap.py \
     | python3 - toolchains/rust/package_rust \
-        --properties '{ "brave_subrevision": 2, "chromium_ref": "refs/tags/151.0.7917.1" }'
+        --properties '{ "crux_subrevision": 2, "chromium_ref": "refs/tags/151.0.7917.1" }'
 ```
 
-The engine comes from `master` unless `--revision` names another brave-core
+The engine comes from `master` unless `--revision` names another crux-core
 revision. A pipeline running several recipes resolves one commit hash and passes
 it to every bootstrap: a checkout already at that commit is reused as is, like
 recipes-py's `recipes.py`, so later stages run the same engine without fetching.
@@ -88,10 +88,10 @@ sibling `.proto` file:
 ```proto
 // recipes/toolchains/rust/package_rust.proto
 syntax = "proto3";
-package recipes.brave.toolchains.rust.package_rust;
+package recipes.crux.toolchains.rust.package_rust;
 
 message InputProperties {
-  int32 brave_subrevision = 1;
+  int32 crux_subrevision = 1;
   string chromium_ref = 2;
 }
 ```
@@ -100,7 +100,7 @@ Then import the generated message from the `PB` namespace and assign it:
 
 ```python
 # recipes/toolchains/rust/package_rust.py
-from PB.recipes.brave.toolchains.rust.package_rust import InputProperties
+from PB.recipes.crux.toolchains.rust.package_rust import InputProperties
 
 PROPERTIES = InputProperties
 
@@ -115,7 +115,7 @@ An `ENV_PROPERTIES` is very similar to a regular property. An example of a an
 ```proto
 // recipe_modules/git_cache/properties.proto
 syntax = "proto3";
-package recipe_modules.brave.git_cache;
+package recipe_modules.crux.git_cache;
 
 message EnvProperties {
   string GIT_CACHE_PATH = 1;  // All envvar keys must be capitalized.
@@ -149,13 +149,13 @@ def GenTests(api):
     yield api.test(
         'example',
         api.properties(InputProperties(chromium_ref='refs/tags/151.0.7917.1',
-                                       brave_subrevision=1)),
+                                       crux_subrevision=1)),
         api.properties.environ(GIT_CACHE_PATH='/b/cache'),
     )
 ```
 
 `api.properties` also accepts top-level keyword arguments as a shorthand, e.g.
-`api.properties(chromium_ref='refs/tags/151.0.7917.1', brave_subrevision=1)`.
+`api.properties(chromium_ref='refs/tags/151.0.7917.1', crux_subrevision=1)`.
 
 ### Per-module properties
 
@@ -168,7 +168,7 @@ of upstream's `$repo/module`):
 ```proto
 // recipe_modules/hello/properties.proto
 syntax = "proto3";
-package recipe_modules.brave.hello;
+package recipe_modules.crux.hello;
 
 message InputProperties {
   string target = 1;
@@ -180,7 +180,7 @@ Assign the message as `PROPERTIES` in the module's `__init__.py` (next to
 
 ```python
 # recipe_modules/hello/__init__.py
-from PB.recipe_modules.brave.hello.properties import InputProperties
+from PB.recipe_modules.crux.hello.properties import InputProperties
 
 @dataclass
 class DEPS(RecipeScriptApi):
@@ -759,7 +759,7 @@ back as that message.
 ```proto
 // recipe_modules/artefacts/artefacts.proto
 syntax = "proto3";
-package recipe_modules.brave.artefacts;
+package recipe_modules.crux.artefacts;
 
 message Artefact {
   string url = 1;
@@ -778,13 +778,13 @@ def RunSteps(api: DEPS) -> None:
 ```proto
 // recipes/test.proto, the consumer
 syntax = "proto3";
-package recipes.brave.test;
+package recipes.crux.test;
 
-import "recipe_modules/brave/artefacts/artefacts.proto";
+import "recipe_modules/crux/artefacts/artefacts.proto";
 
 message InputProperties {
   string got_revision = 1;
-  recipe_modules.brave.artefacts.Artefact artefact = 2;
+  recipe_modules.crux.artefacts.Artefact artefact = 2;
 }
 ```
 
@@ -848,8 +848,8 @@ def GenTests(api):
     yield api.test(
         'linux',
         api.chromium_checkout.with_git_cache(),                 # seed preconditions
-        api.brave_core_checkout.deployed('tools/cr'),
-        api.properties(brave_subrevision=1, chromium_ref='refs/tags/151.0.7917.1'),
+        api.crux_core_checkout.deployed('tools/cr'),
+        api.properties(crux_subrevision=1, chromium_ref='refs/tags/151.0.7917.1'),
         api.post_process(post_process.MustRun, 'fetch chromium'),
         api.post_process(post_process.StatusSuccess),
     )

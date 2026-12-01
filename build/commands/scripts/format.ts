@@ -54,14 +54,14 @@ program
   .apply(buildOptions.supportQuiet)
   .action(runFormat)
 
-// The paths relative to brave-core. pnpm runs scripts from the package root,
+// The paths relative to crux-core. pnpm runs scripts from the package root,
 // and records where it was started in INIT_CWD.
-const toBraveCorePaths = (paths: string[]) => {
+const toCruxCorePaths = (paths: string[]) => {
   const cwd = process.env.INIT_CWD ?? process.cwd()
   return paths.map((p) => {
-    const relative = path.relative(config.braveCoreDir, path.resolve(cwd, p))
+    const relative = path.relative(config.cruxCoreDir, path.resolve(cwd, p))
     if (relative.startsWith('..') || path.isAbsolute(relative)) {
-      Log.error(`Fatal: ${p} is outside brave-core`)
+      Log.error(`Fatal: ${p} is outside crux-core`)
       process.exit(1)
     }
     return relative.split(path.sep).join('/') || '.'
@@ -84,7 +84,7 @@ const convertDiff = (diffOutput: string, file: string) => {
 const getAllFiles = () => {
   return util
     .runGit(
-      config.braveCoreDir,
+      config.cruxCoreDir,
       ['ls-tree', 'HEAD', '--name-only', '-r'],
       false,
       { encoding: 'utf-8', maxBuffer: 10 * 1024 * 1024 },
@@ -114,11 +114,11 @@ async function runFormat(
   if (!options.base) {
     options.base = 'origin/master'
   }
-  const paths = toBraveCorePaths(rawPaths)
+  const paths = toCruxCorePaths(rawPaths)
   const skipLogging = options.presubmit
 
   let cmdOptions = config.defaultOptions
-  cmdOptions.cwd = config.braveCoreDir
+  cmdOptions.cwd = config.cruxCoreDir
   cmdOptions = util.mergeWithDefault(cmdOptions)
   const args = ['cl', 'format', '--upstream=' + options.base]
 
@@ -174,7 +174,7 @@ async function runFormat(
   const filesToFormat = options.allFiles
     ? getAllFiles()
     : util.getChangedFiles(
-        config.braveCoreDir,
+        config.cruxCoreDir,
         options.base,
         skipLogging,
         paths,
@@ -253,7 +253,7 @@ const runPrettier = async (
   dryRun: boolean,
 ): Promise<string[]> => {
   Log.detail(`run prettier for ${files.length} files`)
-  const ignorePath = path.join(config.braveCoreDir, '.prettierignore')
+  const ignorePath = path.join(config.cruxCoreDir, '.prettierignore')
   if (!fs.existsSync(ignorePath)) {
     throw new Error(`${ignorePath} file not found`)
   }
@@ -281,7 +281,7 @@ const runMojomFormatForFile = async (
     return undefined
   }
   // Mojom formatting is experimental. Only these files are formatted by now.
-  const mojomFormatAllowList = ['**/brave_wallet/**/*.mojom']
+  const mojomFormatAllowList = ['**/crux_wallet/**/*.mojom']
 
   if (
     !mojomFormatAllowList.some((pattern) => path.matchesGlob(file, pattern))

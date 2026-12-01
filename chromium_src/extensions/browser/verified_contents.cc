@@ -12,7 +12,7 @@
 #include "extensions/common/extension.h"
 
 namespace {
-constexpr uint8_t kBraveVerifiedContentsPublicKey[] = {
+constexpr uint8_t kCruxVerifiedContentsPublicKey[] = {
     0x30, 0x82, 0x01, 0x22, 0x30, 0x0d, 0x06, 0x09, 0x2a, 0x86, 0x48, 0x86,
     0xf7, 0x0d, 0x01, 0x01, 0x01, 0x05, 0x00, 0x03, 0x82, 0x01, 0x0f, 0x00,
     0x30, 0x82, 0x01, 0x0a, 0x02, 0x82, 0x01, 0x01, 0x00, 0xc3, 0x8a, 0x2d,
@@ -70,9 +70,9 @@ constexpr uint8_t kBraveVerifiedContentsPublicKey[] = {
      // OK, |contents| signed by |public_key|. Use it.
      return verified_contents;
    }
-   // Trying Brave's key.
+   // Trying Crux's key.
    return Create_ChromiumImpl(
-      new VerifiedContents(kBraveVerifiedContentsPublicKey), contents);
+      new VerifiedContents(kCruxVerifiedContentsPublicKey), contents);
   }
 
   // Checks whether the public key contained in |vc| is suitable for |contents|.
@@ -92,7 +92,7 @@ constexpr uint8_t kBraveVerifiedContentsPublicKey[] = {
     return verified_contents;                                              \
   }                                                                        \
   return Create_ChromiumImpl(                                              \
-      new VerifiedContents(kBraveVerifiedContentsPublicKey), contents);    \
+      new VerifiedContents(kCruxVerifiedContentsPublicKey), contents);    \
   }                                                                        \
                                                                            \
   std::unique_ptr<VerifiedContents> VerifiedContents::Create_ChromiumImpl( \

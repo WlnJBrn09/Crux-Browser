@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/ai_chat_database.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_database.h"
 
 #include <stdint.h>
 
@@ -25,10 +25,10 @@
 #include "base/test/test_future.h"
 #include "base/time/time.h"
 #include "base/uuid.h"
-#include "brave/components/ai_chat/core/browser/test_utils.h"
-#include "brave/components/ai_chat/core/common/constants.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/browser/test_utils.h"
+#include "crux/components/ai_chat/core/common/constants.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
 #include "components/os_crypt/async/browser/test_utils.h"
 #include "components/sync/model/metadata_batch.h"
 #include "components/sync/protocol/data_type_state.pb.h"
@@ -348,7 +348,7 @@ TEST_P(AIChatDatabaseTest, AddAndGetConversationAndEntries) {
           std::nullopt /* selected_text */, std::nullopt /* events */,
           base::Time::Now() + base::Minutes(121), std::nullopt /* edits */,
           std::nullopt /* uploaded_files */, nullptr /* skill */,
-          false /* from_brave_search_SERP */, std::nullopt /* model_key */,
+          false /* from_crux_search_SERP */, std::nullopt /* model_key */,
           nullptr /* near_verification_status */,
           std::vector<std::string>{} /* child_thread_uuids */));
       EXPECT_TRUE(db_->DeleteConversationEntry(last_query->uuid.value()));
@@ -371,7 +371,7 @@ TEST_P(AIChatDatabaseTest, AddAndGetConversationAndEntries) {
           std::nullopt /* selected_text */, std::nullopt /* events */,
           base::Time::Now() + base::Minutes(122), std::nullopt /* edits */,
           std::nullopt /* uploaded_files */, nullptr /* skill */,
-          false /* from_brave_search_SERP */, std::nullopt /* model_key */,
+          false /* from_crux_search_SERP */, std::nullopt /* model_key */,
           nullptr /* near_verification_status */,
           std::vector<std::string>{} /* child_thread_uuids */));
       EXPECT_TRUE(db_->DeleteConversationEntry(last_query->uuid.value()));
@@ -808,7 +808,7 @@ TEST_P(AIChatDatabaseTest, InlineSearchEvent) {
   history[1]->events->emplace_back(
       mojom::ConversationEntryEvent::NewInlineSearchEvent(
           mojom::InlineSearchEvent::New(
-              "brave search",
+              "crux search",
               R"([{"title":"Result 1","url":"https://example.com"}])")));
   history[3]->events->emplace_back(
       mojom::ConversationEntryEvent::NewInlineSearchEvent(
@@ -2106,7 +2106,7 @@ class AIChatDatabaseMigrationTest : public testing::Test,
 
   void SetUp() override {
     CHECK(temp_directory_.CreateUniqueTempDir());
-    database_dump_location_ = database_dump_location_.AppendASCII("brave")
+    database_dump_location_ = database_dump_location_.AppendASCII("crux")
                                   .AppendASCII("components")
                                   .AppendASCII("test")
                                   .AppendASCII("data")

@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_ASSOCIATED_CONTENT_DRIVER_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_ASSOCIATED_CONTENT_DRIVER_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_ASSOCIATED_CONTENT_DRIVER_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_ASSOCIATED_CONTENT_DRIVER_H_
 
 #include <cstdint>
 #include <memory>
@@ -18,10 +18,10 @@
 #include "base/memory/scoped_refptr.h"
 #include "base/memory/weak_ptr.h"
 #include "base/one_shot_event.h"
-#include "brave/components/ai_chat/core/browser/associated_content_delegate.h"
-#include "brave/components/ai_chat/core/browser/model_service.h"
-#include "brave/components/ai_chat/core/browser/types.h"
-#include "brave/components/api_request_helper/api_request_helper.h"
+#include "crux/components/ai_chat/core/browser/associated_content_delegate.h"
+#include "crux/components/ai_chat/core/browser/model_service.h"
+#include "crux/components/ai_chat/core/browser/types.h"
+#include "crux/components/api_request_helper/api_request_helper.h"
 
 FORWARD_DECLARE_TEST(AIChatUIBrowserTest, PrintPreviewFallback);
 class AIChatUIBrowserTest;
@@ -71,7 +71,7 @@ class AssociatedContentDriver : public AssociatedContentDelegate {
   using GetSearchSummarizerKeyCallback =
       base::OnceCallback<void(const std::optional<std::string>&)>;
 
-  // Get summarizer-key meta tag content from Brave Search SERP if exists.
+  // Get summarizer-key meta tag content from Crux Search SERP if exists.
   virtual void GetSearchSummarizerKey(
       GetSearchSummarizerKeyCallback callback) = 0;
 
@@ -134,4 +134,4 @@ class AssociatedContentDriver : public AssociatedContentDelegate {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_ASSOCIATED_CONTENT_DRIVER_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_ASSOCIATED_CONTENT_DRIVER_H_

@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/toolbars_small_icons.h"
+#include "crux/browser/ui/toolbars_small_icons.h"
 
 #include "base/feature_list.h"
-#include "brave/browser/ui/brave_ui_features.h"
+#include "crux/browser/ui/crux_ui_features.h"
 
-namespace brave {
+namespace crux {
 
 bool IsToolbarsSmallIconsEnabled() {
-  return base::FeatureList::IsEnabled(features::kBraveToolbarsSmallIcons);
+  return base::FeatureList::IsEnabled(features::kCruxToolbarsSmallIcons);
 }
 
 std::optional<int> GetToolbarsIconSize() {
@@ -20,4 +20,4 @@ std::optional<int> GetToolbarsIconSize() {
              : std::nullopt;
 }
 
-}  // namespace brave
+}  // namespace crux

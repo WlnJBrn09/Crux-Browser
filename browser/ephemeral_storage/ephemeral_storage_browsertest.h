@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_BROWSERTEST_H_
-#define BRAVE_BROWSER_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_BROWSERTEST_H_
+#ifndef CRUX_BROWSER_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_BROWSERTEST_H_
+#define CRUX_BROWSER_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_BROWSERTEST_H_
 
 #include <string>
 #include <string_view>
@@ -23,9 +23,9 @@
 
 class HostContentSettingsMap;
 
-namespace brave_shields {
-class BraveShieldsSettingsService;
-}  // namespace brave_shields
+namespace crux_shields {
+class CruxShieldsSettingsService;
+}  // namespace crux_shields
 
 class EphemeralStorageBrowserTest : public InProcessBrowserTest {
  public:
@@ -115,11 +115,11 @@ class EphemeralStorageBrowserTest : public InProcessBrowserTest {
   HostContentSettingsMap* content_settings();
   network::mojom::CookieManager* CookieManager();
   std::vector<net::CanonicalCookie> GetAllCookies();
-  brave_shields::BraveShieldsSettingsService* GetBraveShieldsSettingsService();
+  crux_shields::CruxShieldsSettingsService* GetCruxShieldsSettingsService();
 
  protected:
-  raw_ptr<brave_shields::BraveShieldsSettingsService>
-      brave_shields_settings_service_ = nullptr;
+  raw_ptr<crux_shields::CruxShieldsSettingsService>
+      crux_shields_settings_service_ = nullptr;
   net::test_server::EmbeddedTestServer https_server_;
   content::ContentMockCertVerifier mock_cert_verifier_;
   GURL a_site_ephemeral_storage_url_;
@@ -129,4 +129,4 @@ class EphemeralStorageBrowserTest : public InProcessBrowserTest {
   HttpRequestMonitor http_request_monitor_;
 };
 
-#endif  // BRAVE_BROWSER_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_BROWSERTEST_H_
+#endif  // CRUX_BROWSER_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_BROWSERTEST_H_

@@ -24,8 +24,8 @@ if (!is_android) {
 
     deps = [
       "//base",
-      "//brave/browser",
-      "//brave/common",
+      "//crux/browser",
+      "//crux/common",
       "//chrome/browser",
       "//chrome/browser/content_settings:content_settings_factory",
       "//chrome/browser/prefs:util",

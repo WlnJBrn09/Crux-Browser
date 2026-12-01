@@ -22,8 +22,8 @@
 ```
 
 ### `brockit.py lift`
-This is *🚀Brockit!* (Brave Rocket? Brave Rock it? Broke it?): a tool to help
-upgrade Brave to a newer Chromium base version. The main goal is to produce
+This is *🚀Brockit!* (Crux Rocket? Crux Rock it? Broke it?): a tool to help
+upgrade Crux to a newer Chromium base version. The main goal is to produce
 use it to commit the following changes:
 
  * Update from Chromium [from] to [to].
@@ -244,7 +244,7 @@ tools/cr/brockit.py merge --dry-run
 
 ### `brockit.py update-xcode-toolchain`
 The hermetic Xcode toolchain is generated in CI for the macOS SDK that Chromium
-pins in `build/config/mac/mac_sdk.gni`, and published to Brave's download bucket
+pins in `build/config/mac/mac_sdk.gni`, and published to Crux's download bucket
 alongside a sibling YAML index. This command repins
 `build/mac/download_hermetic_xcode.py` to that published toolchain.
 
@@ -267,7 +267,7 @@ If none is provided, `brockit` determines the culprit by looking for the last
 commit that pinned the macOS SDK in `mac_sdk.gni` up to the `--to` ref.
 
 ### `brockit.py update-windows-toolchain`
-This command repins the hermetic windows toolchain override in Brave.
+This command repins the hermetic windows toolchain override in Crux.
 
 Pass `--to` with the Chromium reference whose pinned SDK/toolchain hash to
 repin against. It accepts a concrete version or the same `@latest-*` labels as
@@ -305,16 +305,16 @@ tools/cr/brockit.py gen-rust-toolchain @latest-canary --watch
 
 ### `brockit.py update-rust-wasm-toolchain`
 This command repins the Rust/WASM toolchain objects in `EXTRA_DEPS` to the
-published archive for a given Chromium tag's Rust+Clang revision and Brave
+published archive for a given Chromium tag's Rust+Clang revision and Crux
 sub-revision, and commits the change.
 
 ```sh
 tools/cr/brockit.py update-rust-wasm-toolchain --to=150.0.7850.1 \
-  --brave-subrevision=1
+  --crux-subrevision=1
 ```
 
 The `--to` expects a Chromium referecence, and this includes reference labels
-(e.g. `@latest-tag`, etc). `--brave-subrevision` must name the exact
+(e.g. `@latest-tag`, etc). `--crux-subrevision` must name the exact
 sub-revision already published.
 
 Pass `--culprit=<hash>` to reference a specific Chromium commit in the commit
@@ -332,7 +332,7 @@ tools/cr/brockit.py reassign <commit_hash>
 
 As a shortcut, `git cr commit --fixup=reassign:<commit_hash>` runs this exact
 command. This mirrors git's native `--fixup=amend:` / `--fixup=reword:` modes,
-adding a brave-core `reassign:` mode to the same family.
+adding a crux-core `reassign:` mode to the same family.
 
 This commit acts similarly to a `fixup!` commit but works in tandem with
 `brockit.py rebase`. When `brockit.py rebase` is run, the rebase process detects
@@ -439,9 +439,9 @@ from vpython_utils import VPYTHON3_PATH
 from vscode import VsCodeIpcConnection
 
 # The continuation file for an in-progress lift. Resolved against the
-# brave-core root (rather than the current directory) because both `--continue`
+# crux-core root (rather than the current directory) because both `--continue`
 # and `pnpm run update_patches` look for it there.
-VERSION_UPGRADE_FILE = repository.brave.root / '.version_upgrade'
+VERSION_UPGRADE_FILE = repository.crux.root / '.version_upgrade'
 
 # Commit subject prefixes that identify brockit-managed upgrade commits.
 # Patches whose most recent branch commit carries one of these subjects are
@@ -484,7 +484,7 @@ MINOR_VERSION_BUMP_ISSUE_TEMPLATE = """### Minor Chromium bump
 
 ### Minor Chromium bump
 
-- No specific code changes in Brave (only line number changes in patches)
+- No specific code changes in Crux (only line number changes in patches)
 """
 
 # Banners framing every Brockit task run.
@@ -495,7 +495,7 @@ _BROCKIT_END_BANNER = '[bold]💥 Done!'
 def _get_current_branch_upstream_name() -> str | None:
     """Retrieves the name of the current branch's upstream."""
     try:
-        return repository.brave.run_git(
+        return repository.crux.run_git(
             'rev-parse', '--abbrev-ref', '--symbolic-full-name', '@{upstream}'
         )
     except subprocess.CalledProcessError:
@@ -531,7 +531,7 @@ def _update_pinslist_timestamp() -> str:
     Returns:
         The readable timestamp of the update into the file.
     """
-    content = repository.brave.read_file(versioning.PINSLIST_TIMESTAMP_FILE)
+    content = repository.crux.read_file(versioning.PINSLIST_TIMESTAMP_FILE)
 
     if not versioning.PINSLIST_TIMESTAMP_RE.search(content):
         raise ValueError(
@@ -552,11 +552,11 @@ def _update_pinslist_timestamp() -> str:
     )
 
     # Write back to the file
-    (repository.brave.root / versioning.PINSLIST_TIMESTAMP_FILE).write_text(
+    (repository.crux.root / versioning.PINSLIST_TIMESTAMP_FILE).write_text(
         updated_content, encoding='utf-8', newline=''
     )
 
-    updated = repository.brave.run_git(
+    updated = repository.crux.run_git(
         'diff', versioning.PINSLIST_TIMESTAMP_FILE
     )
     if updated == '':
@@ -684,7 +684,7 @@ class ApplyPatchesRecord:
                         f'{patchfile.plaster}\n{e}'
                     ) from e
             else:
-                if (repository.brave.root / patchfile.path).exists():
+                if (repository.crux.root / patchfile.path).exists():
                     raise InvalidInputException(
                         'Plaster file was deleted but patch still exists: '
                         f'{patchfile.path}'
@@ -700,18 +700,18 @@ class ApplyPatchesRecord:
         """
         for _, patches in self.patch_files.items():
             for patchfile in patches:
-                if not (repository.brave.root / patchfile.path).exists():
+                if not (repository.crux.root / patchfile.path).exists():
                     # Skip deleted files.
                     continue
 
-                repository.brave.run_git('add', patchfile.path)
+                repository.crux.run_git('add', patchfile.path)
 
 
 @dataclass(frozen=True)
 class ContinuationFile:
     """A class to hold the continuation data for the upgrade process."""
 
-    # The target version that brockit is aiming to upgrade brave to.
+    # The target version that brockit is aiming to upgrade crux to.
     target_version: Version
 
     # The version that was in the branch when the upgrade started (which can be
@@ -875,9 +875,9 @@ class Versioned(Task):
         all patches that might have been changed or deleted. Untracked patches are
         excluded from addition at this stage.
         """
-        repository.brave.run_git('add', '-u', '*.patch')
+        repository.crux.run_git('add', '-u', '*.patch')
 
-        repository.brave.git_commit(
+        repository.crux.git_commit(
             f'Update patches from Chromium {self.base_version} '
             f'to Chromium {self.target_version}.'
         )
@@ -888,8 +888,8 @@ class Versioned(Task):
         This function stages, and commits, all changed, updated, or deleted files
         resulting from running pnpm run chromium_rebase_l10n.
         """
-        repository.brave.run_git('add', '*.grd', '*.grdp', '*.xtb')
-        repository.brave.git_commit(
+        repository.crux.run_git('add', '*.grd', '*.grdp', '*.xtb')
+        repository.crux.git_commit(
             f'Updated strings for Chromium {self.target_version}.'
         )
 
@@ -912,8 +912,8 @@ class Versioned(Task):
         if dry_run:
             return
 
-        repository.brave.run_git('add', '-u', 'third_party/rust/')
-        repository.brave.git_commit(
+        repository.crux.run_git('add', '-u', 'third_party/rust/')
+        repository.crux.git_commit(
             f'`gnrt` run for Chromium {self.target_version}.'
         )
 
@@ -983,7 +983,7 @@ class GitHubIssue(Versioned):
 
         This function creates a push request for the upgrade.
         """
-        current_branch = repository.brave.current_branch()
+        current_branch = repository.crux.current_branch()
         if current_branch == 'HEAD':
             raise InvalidInputException(
                 'Cannot create a push request: Not in a branch'
@@ -1056,7 +1056,7 @@ class GitHubIssue(Versioned):
             results = gh.list_milestones('brave/brave-core')
             if not results:
                 raise BadOutcomeException(
-                    'No milestones returned for brave-core'
+                    'No milestones returned for crux-core'
                 )
 
             milestone = next(
@@ -1170,10 +1170,10 @@ class ReUpgrade(Task):
                 f'vs {working_version}'
             )
 
-        starting_change = repository.brave.last_changed(
+        starting_change = repository.crux.last_changed(
             versioning.PINSLIST_TIMESTAMP_FILE
         )
-        commit_message = repository.brave.get_commit_short_description(
+        commit_message = repository.crux.get_commit_short_description(
             starting_change
         )
         if not commit_message.startswith(
@@ -1190,7 +1190,7 @@ class ReUpgrade(Task):
         console.log(
             Padding(
                 '[dim]%s'
-                % repository.brave.run_git(
+                % repository.crux.run_git(
                     'log', '--pretty=%h %s', f'HEAD...{starting_change}~1'
                 ),
                 (0, 4),
@@ -1198,7 +1198,7 @@ class ReUpgrade(Task):
         )
 
         ContinuationFile.clear()
-        repository.brave.run_git('reset', '--hard', f'{starting_change}~1')
+        repository.crux.run_git('reset', '--hard', f'{starting_change}~1')
 
 
 class Upgrade(Versioned):
@@ -1317,7 +1317,7 @@ class Upgrade(Versioned):
                 status: Patchfile.ApplyStatus = patchfile.apply()
 
                 if status == Patchfile.ApplyStatus.CONFLICT:
-                    files_with_conflicts.append(patchfile.source_from_brave())
+                    files_with_conflicts.append(patchfile.source_from_crux())
                 elif status == Patchfile.ApplyStatus.BROKEN:
                     broken_patches.append(patchfile)
                 elif status == Patchfile.ApplyStatus.DELETED:
@@ -1375,12 +1375,12 @@ class Upgrade(Versioned):
                         vscode_files.append(patchfile.path)
                     elif status.status == 'R':
                         renamed_to = Path(
-                            patchfile.repository.from_brave()
+                            patchfile.repository.from_crux()
                             / status.renamed_to
                         )
                         console.log(
                             Padding(
-                                f'✘ {patchfile.source_from_brave()}\n    '
+                                f'✘ {patchfile.source_from_crux()}\n    '
                                 f'([yellow bold]renamed to[/] {renamed_to})',
                                 (0, 4),
                             )
@@ -1403,7 +1403,7 @@ class Upgrade(Versioned):
             )
 
             for patchfile in broken_patches:
-                source = patchfile.source_from_brave()
+                source = patchfile.source_from_crux()
                 console.log(Padding(f'✘ {patchfile.path} ➜ {source}', (0, 4)))
                 vscode_files += [patchfile.path, source]
 
@@ -1414,7 +1414,7 @@ class Upgrade(Versioned):
             )
 
             for patchfile in plaster_broken_patches:
-                source = patchfile.source_from_brave()
+                source = patchfile.source_from_crux()
                 if not source.exists():
                     console.log(
                         Padding(
@@ -1471,16 +1471,16 @@ class Upgrade(Versioned):
         package['config']['projects']['chrome']['tag'] = str(
             self.target_version
         )
-        (repository.brave.root / versioning.PACKAGE_FILE).write_text(
+        (repository.crux.root / versioning.PACKAGE_FILE).write_text(
             json.dumps(package, indent=2) + '\n', encoding='utf-8', newline=''
         )
 
-        repository.brave.run_git('add', versioning.PACKAGE_FILE)
+        repository.crux.run_git('add', versioning.PACKAGE_FILE)
 
         # Pinlist timestamp update occurs with the package version update.
         _update_pinslist_timestamp()
-        repository.brave.run_git('add', versioning.PINSLIST_TIMESTAMP_FILE)
-        repository.brave.git_commit(
+        repository.crux.run_git('add', versioning.PINSLIST_TIMESTAMP_FILE)
+        repository.crux.git_commit(
             f'Update from Chromium {self.base_version} '
             f'to Chromium {self.target_version}.'
         )
@@ -1500,11 +1500,11 @@ class Upgrade(Versioned):
         commit_message.
         """
         if self.is_major():
-            up_to_git_ref = _solve_brave_ref('@previous-major')
+            up_to_git_ref = _solve_crux_ref('@previous-major')
 
             fixup_groups: dict[str, list[str]] = {}
             for patch_path in patch_paths:
-                commits = repository.brave.run_git(
+                commits = repository.crux.run_git(
                     'log',
                     '--pretty=%H %s',
                     f'{up_to_git_ref}..HEAD',
@@ -1526,15 +1526,15 @@ class Upgrade(Versioned):
             fixup_patches: set[str] = set()
             for fixup_target, fixup_patch_paths in fixup_groups.items():
                 for patch_path in fixup_patch_paths:
-                    repository.brave.run_git('add', patch_path)
+                    repository.crux.run_git('add', patch_path)
                     fixup_patches.add(patch_path)
-                repository.brave.git_commit_fixup(fixup_target)
+                repository.crux.git_commit_fixup(fixup_target)
 
             patch_paths -= fixup_patches
 
         if patch_paths:
-            repository.brave.run_git('add', *patch_paths)
-            repository.brave.git_commit(commit_message, no_verify=no_verify)
+            repository.crux.run_git('add', *patch_paths)
+            repository.crux.git_commit(commit_message, no_verify=no_verify)
 
     def _commit_plaster_fixed_patches(self, apply_record: ApplyPatchesRecord):
         """Commits patches that were fixed by plaster."""
@@ -1609,9 +1609,9 @@ class Upgrade(Versioned):
 
         patches_with_hunk_changes = []
         for patch in modified_patches:
-            hunks_before = count_hunks(repository.brave.read_file(patch))
+            hunks_before = count_hunks(repository.crux.read_file(patch))
             hunks_after = count_hunks(
-                (repository.brave.root / patch).read_bytes().decode('utf-8')
+                (repository.crux.root / patch).read_bytes().decode('utf-8')
             )
             if hunks_before != hunks_after:
                 patches_with_hunk_changes.append(
@@ -1803,14 +1803,14 @@ class Upgrade(Versioned):
         ):
             logging.warning(
                 'Chrommium seems to be synced to a version entirely '
-                'unrelated. Brave %s ➜ Chromium %s',
+                'unrelated. Crux %s ➜ Chromium %s',
                 self.working_version,
                 self.chromium_src_version,
             )
         elif self.working_version != self.chromium_src_version:
             logging.warning(
                 'Chromium is checked out with the target version. '
-                'Brave %s ➜ Chromium %s',
+                'Crux %s ➜ Chromium %s',
                 self.working_version,
                 self.chromium_src_version,
             )
@@ -1831,7 +1831,7 @@ class Upgrade(Versioned):
             # When doing a major lift, the branch name should indicate that
             # (e.g. `cr149`).
             expected_branch = f'cr{self.target_version.major}'
-            current_branch = repository.brave.current_branch()
+            current_branch = repository.crux.current_branch()
             if current_branch != expected_branch:
                 raise InvalidInputException(
                     f'Major version upgrades must be done on a branch named '
@@ -1964,7 +1964,7 @@ class Upgrade(Versioned):
             if self.target_version != self.chromium_src_version:
                 raise InvalidInputException(
                     'To run with [bold cyan]--continue[/] the Chromium '
-                    'version has to be in Sync with Brave. Brave '
+                    'version has to be in Sync with Crux. Crux '
                     f'{self.target_version} ➜ '
                     f'Chromium {self.chromium_src_version}'
                 )
@@ -2000,7 +2000,7 @@ class Upgrade(Versioned):
             terminal.log_task('[bold]❌[/] GNRT rerun. Please investigate it.')
 
 
-def _solve_brave_ref(from_ref: str | None) -> str:
+def _solve_crux_ref(from_ref: str | None) -> str:
     """Solves the git reference.
 
     This function is used to resolve the git reference provided by the user.
@@ -2029,7 +2029,7 @@ def _solve_brave_ref(from_ref: str | None) -> str:
 
     if from_ref and from_ref[0] != '@':
         # No special handling needed
-        if not repository.brave.is_valid_git_reference(from_ref):
+        if not repository.crux.is_valid_git_reference(from_ref):
             raise InvalidInputException(
                 'Value provided to [bold cyan]--from-ref[/] is not a valid '
                 f'git ref: {from_ref}'
@@ -2168,7 +2168,7 @@ class RebasePlan:
             rebase_args.append('--no-autosquash')
         rebase_args += ['--onto', base, base, branch]
         try:
-            repository.brave.run_git(*rebase_args, env=env)
+            repository.crux.run_git(*rebase_args, env=env)
         except subprocess.CalledProcessError:
             # Emptying the plan makes git abort with "nothing to do" (exit 1);
             # that is the expected outcome of this dry run.
@@ -2177,7 +2177,7 @@ class RebasePlan:
             # Safety net in case git left a rebase half-started. Errors when no
             # rebase is in progress, which is the common case here.
             try:
-                repository.brave.run_git('rebase', '--abort')
+                repository.crux.run_git('rebase', '--abort')
             except subprocess.CalledProcessError:
                 pass
 
@@ -2233,7 +2233,7 @@ class RebaseState:
         Raises InvalidInputException when no rebase is in progress, when
         brockit did not start it, or when its state cannot be read.
         """
-        if not repository.brave.is_rebase_in_progress():
+        if not repository.crux.is_rebase_in_progress():
             raise InvalidInputException('No rebase is in progress.')
         file = cls._path()
         if not file.exists():
@@ -2277,7 +2277,7 @@ class RebaseState:
 
     @classmethod
     def _path(cls) -> Path:
-        return repository.brave.rebase_merge_dir() / cls._FILE_NAME
+        return repository.crux.rebase_merge_dir() / cls._FILE_NAME
 
 
 class Rebase(Task):
@@ -2392,16 +2392,16 @@ class Rebase(Task):
         `discard_regen_changes`) change it. Unlike `merge --dry-run`, never-
         merge commits such as `[WIP]` don't count: a rebase keeps them.
         """
-        if repository.brave.is_rebase_in_progress():
+        if repository.crux.is_rebase_in_progress():
             raise InvalidInputException('A rebase is already in progress.')
-        branch = repository.brave.current_branch()
-        to_ref = _solve_brave_ref(to_ref)
+        branch = repository.crux.current_branch()
+        to_ref = _solve_crux_ref(to_ref)
         if recommit:
             raise RebaseNeededException(
                 f'{branch} needs a rebase: --recommit always rewrites it.'
             )
-        base = repository.brave.run_git('merge-base', to_ref, 'HEAD')
-        if base != repository.brave.run_git('rev-parse', to_ref):
+        base = repository.crux.run_git('merge-base', to_ref, 'HEAD')
+        if base != repository.crux.run_git('rev-parse', to_ref):
             raise RebaseNeededException(
                 f'{branch} needs a rebase: {to_ref} has moved on since '
                 f'{base[:12]}.'
@@ -2434,7 +2434,7 @@ class Rebase(Task):
 
         Returns the state to carry on with when git stops the rebase.
         """
-        if repository.brave.is_rebase_in_progress():
+        if repository.crux.is_rebase_in_progress():
             raise InvalidInputException(
                 'A rebase is already in progress. Continue it '
                 '([bold cyan]brockit rebase --continue[/]), or abort it '
@@ -2442,18 +2442,18 @@ class Rebase(Task):
                 'one.'
             )
 
-        to_ref = _solve_brave_ref(to_ref)
+        to_ref = _solve_crux_ref(to_ref)
 
         if from_ref is None:
             from_ref = versioning.branch_start('HEAD', to_ref)
 
-        from_ref = _solve_brave_ref(from_ref)
+        from_ref = _solve_crux_ref(from_ref)
 
         # Adding this check to see if `merge-base` differs at all in outcome
         # from the tree-walking type of resolution we have been doing with
         # `from_ref`.
-        merge_base = repository.brave.run_git('merge-base', to_ref, 'HEAD')
-        rebase_base = repository.brave.run_git('rev-parse', from_ref)
+        merge_base = repository.crux.run_git('merge-base', to_ref, 'HEAD')
+        rebase_base = repository.crux.run_git('rev-parse', from_ref)
         if rebase_base != merge_base:
             logging.warning(
                 'This rebase starts from %s (resolved from [bold cyan]%s[/]), '
@@ -2465,7 +2465,7 @@ class Rebase(Task):
                 merge_base[:12],
             )
 
-        current_branch = repository.brave.current_branch()
+        current_branch = repository.crux.current_branch()
         terminal.log_task(
             f'Rebasing {current_branch} onto {to_ref} starting from {from_ref}'
         )
@@ -2535,12 +2535,12 @@ class Rebase(Task):
                 env=env,
                 interactive=True,
             )
-            if recommit and repository.brave.is_rebase_in_progress():
+            if recommit and repository.crux.is_rebase_in_progress():
                 # The rebase stopped at the `edit` of the first commit.
-                repository.brave.run_git('commit', '--amend', '--no-edit')
+                repository.crux.run_git('commit', '--amend', '--no-edit')
         except subprocess.CalledProcessError as e:
             # A stopped rebase is carried on by `_continue`.
-            if not repository.brave.is_rebase_in_progress():
+            if not repository.crux.is_rebase_in_progress():
                 raise InvalidInputException('Rebase failed.') from e
 
         return RebaseState(squash_minor_bumps=squash_minor_bumps)
@@ -2565,7 +2565,7 @@ class Rebase(Task):
         if skip:
             self._drop_carry_of_stop()
             self._run_git_rebase('--skip', env)
-        while repository.brave.is_rebase_in_progress():
+        while repository.crux.is_rebase_in_progress():
             step = conflict_resolution.ConflictedStep.load()
             if step is None and self._settle_empty_stop():
                 self._run_git_rebase('--skip', env)
@@ -2595,7 +2595,7 @@ class Rebase(Task):
     def _entries(name: str) -> list[tuple[int, rebase.EntryLine]]:
         """The entries of the rebase's `done` or `git-rebase-todo` file, with
         their line indices."""
-        file = repository.brave.rebase_merge_dir() / name
+        file = repository.crux.rebase_merge_dir() / name
         if not file.is_file():
             return []
         return [
@@ -2631,7 +2631,7 @@ class Rebase(Task):
         if not step.base_has([step.commit, *(e.hash for _, e in folding)]):
             return False
 
-        todo = repository.brave.rebase_merge_dir() / 'git-rebase-todo'
+        todo = repository.crux.rebase_merge_dir() / 'git-rebase-todo'
         lines = todo.read_text(encoding='utf-8').splitlines(keepends=True)
         # The `exec` lines among them go too: they carry Change-Ids into the
         # commit being skipped.
@@ -2666,14 +2666,14 @@ class Rebase(Task):
         `--empty=stop` makes: a `pick` whose own change is already on HEAD, or
         a `squash`/`fixup` that leaves HEAD changing nothing. A commit that
         was empty to begin with doesn't stop, and isn't one."""
-        brave = repository.brave
+        crux = repository.crux
         lines = [entry for _, entry in cls._entries('done')]
         if not lines:
             return None
 
         def unchanged(*args: str) -> bool:
             return not subprocess.run(
-                ['git', '-C', str(brave.root), 'diff', '--quiet', *args],
+                ['git', '-C', str(crux.root), 'diff', '--quiet', *args],
                 check=False,
             ).returncode
 
@@ -2702,11 +2702,11 @@ class Rebase(Task):
         last = cls._empty_stop()
         if last is None:
             return False
-        brave = repository.brave
+        crux = repository.crux
         if last.command != 'pick':
-            brave.run_git('reset', '--soft', 'HEAD~1')
+            crux.run_git('reset', '--soft', 'HEAD~1')
         cls._drop_carry_of_stop()
-        todo = brave.rebase_merge_dir() / 'git-rebase-todo'
+        todo = crux.rebase_merge_dir() / 'git-rebase-todo'
         lines = todo.read_text(encoding='utf-8').splitlines(keepends=True)
         for index, line in enumerate(lines):
             entry = rebase.EntryLine.parse(line)
@@ -2729,7 +2729,7 @@ class Rebase(Task):
     def _drop_carry_of_stop() -> None:
         """Drops the `exec` lines right after the stop, which carry a
         Change-Id into the commit being skipped, not into the one before it."""
-        todo = repository.brave.rebase_merge_dir() / 'git-rebase-todo'
+        todo = repository.crux.rebase_merge_dir() / 'git-rebase-todo'
         lines = todo.read_text(encoding='utf-8').splitlines(keepends=True)
         while lines and lines[0].startswith('exec '):
             del lines[0]
@@ -2753,21 +2753,21 @@ class Rebase(Task):
         """Whether `commit` has a Change-Id trailer, for `rebase.rewrite_plan`
         to give one to those that don't. One that a culprit quoted without
         its indentation brought isn't the commit's."""
-        message = repository.brave.run_git('log', '-1', '--format=%B', commit)
+        message = repository.crux.run_git('log', '-1', '--format=%B', commit)
         return rebase.change_id_of(chromium_changes.fixed(message)) is not None
 
     @staticmethod
     def foreign_cr_tag(subject: str, branch: str | None = None) -> bool:
         """Whether `subject` has another `cr` branch's `[cr<N>]` tag than the
         one `branch`, by default the one being rebased, gives its commits."""
-        branch = branch or repository.brave.rebased_branch()
+        branch = branch or repository.crux.rebased_branch()
         return rebase.MessageWriter.with_branch_tag(subject, branch) != subject
 
     @staticmethod
     def changed_paths(commit: str) -> list[str]:
         """The paths `commit` changes, for `rebase.rewrite_plan` to keep the
         tooling commits it moves behind the commits they build on."""
-        return repository.brave.run_git(
+        return repository.crux.run_git(
             'diff-tree', '--no-commit-id', '--name-only', '-r', '--root', commit
         ).splitlines()
 
@@ -2779,27 +2779,27 @@ class Rebase(Task):
         the branch's own `[cr<N>]` tag in place of the one a pick from another
         `cr` branch keeps. A culprit quoted without its indentation gets it,
         and its Change-Id stops counting as the commit's."""
-        brave = repository.brave
-        branch = brave.rebased_branch()
+        crux = repository.crux
+        branch = crux.rebased_branch()
         messages = [
             chromium_changes.fixed(
-                brave.run_git('log', '-1', '--format=%B', commit)
+                crux.run_git('log', '-1', '--format=%B', commit)
             )
             for commit in commits
         ]
         subject = messages[0].split('\n', 1)[0]
-        original = brave.run_git('log', '-1', '--format=%B', 'HEAD')
+        original = crux.run_git('log', '-1', '--format=%B', 'HEAD')
         message = chromium_changes.fixed(original)
         change_id = (
             pinned_commits.derived_change_id(branch, subject)
             or next(filter(None, map(rebase.change_id_of, messages)), None)
             or rebase.change_id_of(message)
-            or rebase.new_change_id(brave.run_git('rev-parse', 'HEAD'), message)
+            or rebase.new_change_id(crux.run_git('rev-parse', 'HEAD'), message)
         )
         amended = rebase.MessageWriter.with_branch_tag(message, branch)
         amended = rebase.with_change_id(amended, change_id)
         if amended != original:
-            brave.run_git(
+            crux.run_git(
                 'commit',
                 '--amend',
                 '--no-verify',
@@ -2842,7 +2842,7 @@ class Rebase(Task):
         state.resolutions.extend(resolutions)
         resolved = [resolution.path for resolution in resolutions]
         if resolved:
-            repository.brave.run_git('add', '--', *resolved)
+            repository.crux.run_git('add', '--', *resolved)
             terminal.log_task(
                 f'Resolved conflicts in {self._describe(step)}:\n'
                 + '\n'.join(f'    ✔ {escape(path)}' for path in resolved)
@@ -2859,7 +2859,7 @@ class Rebase(Task):
             + '\n'.join(f'    ✘ {escape(path)}' for path in left)
         )
         VsCodeIpcConnection().open_file(
-            [repository.brave.root / path for path in left]
+            [repository.crux.root / path for path in left]
         )
         raise ActionNeededException(
             '👋 (Resolve the conflicts above, [bold cyan]git add[/] them, and '
@@ -2993,7 +2993,7 @@ class Merge(Versioned):
                 The current branch's base branch in GitHub that we want to merge
                 into. If not provided, then a resolution is attempted for it.
         """
-        current_branch = repository.brave.current_branch()
+        current_branch = repository.crux.current_branch()
         if current_branch == 'HEAD':
             raise InvalidInputException(
                 'Cannot merge: not currently on a branch.'
@@ -3022,11 +3022,11 @@ class Merge(Versioned):
         current_branch = self.current_branch
         upstream = self.upstream
         remote, remote_branch = upstream.split('/', 1)
-        repository.brave.run_git('fetch', remote, remote_branch)
+        repository.crux.run_git('fetch', remote, remote_branch)
 
         # Checking for a previous merge in progress, as we do not want to
         # proceed if that's the case.
-        if repository.brave.is_valid_git_reference('MERGE_HEAD'):
+        if repository.crux.is_valid_git_reference('MERGE_HEAD'):
             raise InvalidInputException(
                 'A merge is already in progress. Do not resolve and commit it: '
                 'abort it ([bold cyan]git merge --abort[/]) and rebase the '
@@ -3037,7 +3037,7 @@ class Merge(Versioned):
 
         # Likewise, a half-finished rebase leaves the branch in an
         # intermediate state that must be concluded before merging.
-        if repository.brave.is_rebase_in_progress():
+        if repository.crux.is_rebase_in_progress():
             raise InvalidInputException(
                 'A rebase is already in progress. Conclude it, or abort it '
                 '([bold cyan]git rebase --abort[/]), before merging.'
@@ -3056,8 +3056,8 @@ class Merge(Versioned):
                 'tree. Please commit or stash them before merging.'
             )
 
-        head_before = repository.brave.run_git('rev-parse', 'HEAD')
-        if head_before == repository.brave.run_git('rev-parse', upstream):
+        head_before = repository.crux.run_git('rev-parse', 'HEAD')
+        if head_before == repository.crux.run_git('rev-parse', upstream):
             raise InvalidInputException(
                 f'Nothing to merge: {current_branch} is already at {upstream}.'
             )
@@ -3083,7 +3083,7 @@ class Merge(Versioned):
             # always a small chance for a fast-forward merge that produces no
             # commit. Passing `--no-verify` too to suppress the hook from adding
             # a `[crNNN]` tag.
-            repository.brave.run_git(
+            repository.crux.run_git(
                 'merge',
                 '--no-verify',
                 '-m',
@@ -3091,10 +3091,10 @@ class Merge(Versioned):
                 upstream,
             )
         except subprocess.CalledProcessError as e:
-            if repository.brave.is_valid_git_reference('MERGE_HEAD'):
+            if repository.crux.is_valid_git_reference('MERGE_HEAD'):
                 # Roll back the conflicted merge so the branch is left exactly
                 # as it was before the command ran.
-                repository.brave.run_git('merge', '--abort')
+                repository.crux.run_git('merge', '--abort')
                 raise BadOutcomeException(
                     f'Merging {upstream} into {current_branch} hits conflicts. '
                     'Rolling back the merge. Please rebase first.'
@@ -3105,7 +3105,7 @@ class Merge(Versioned):
             ) from e
 
         try:
-            repository.brave.run_git('push', remote, f'HEAD:{remote_branch}')
+            repository.crux.run_git('push', remote, f'HEAD:{remote_branch}')
         except subprocess.CalledProcessError as e:
             raise BadOutcomeException(
                 f'Failed to push to {upstream}. The upstream branch may have '
@@ -3125,7 +3125,7 @@ class Merge(Versioned):
         (`[wip]`, `[DO NOT ...]`) and orphaned fixups are dropped from it, so
         that they too make the plan change.
         """
-        base = repository.brave.run_git('merge-base', upstream, 'HEAD')
+        base = repository.crux.run_git('merge-base', upstream, 'HEAD')
         plan = RebasePlan.capture(base, current_branch, pinned_squashed=True)
         return replace(
             plan,
@@ -3172,14 +3172,14 @@ class _MarkChangeTask(Task):
                 % '\n'.join(status.get_all_staged_entries())
             )
 
-        commit, message = repository.brave.run_git(
+        commit, message = repository.crux.run_git(
             'log', '-1', change, '-s', '--format=%h %s'
         ).split(' ', 1)
         body = self._stage(change)
-        repository.brave.git_commit(
+        repository.crux.git_commit(
             f"{self._prefix}{commit}! {message}"
             + (f'\n\n{body}' if body else ''),
-            allows_empty=not repository.brave.has_staged_changes(),
+            allows_empty=not repository.crux.has_staged_changes(),
             no_verify=True,
         )
 
@@ -3226,9 +3226,9 @@ class Drop(_MarkChangeTask):
         (hash, subject), matched as git's `--autosquash` does: by subject or
         by a prefix of the target's hash. Message-only ones are left out, as
         there is nothing to revert in them."""
-        subject = repository.brave.run_git('log', '-1', '--format=%s', target)
+        subject = repository.crux.run_git('log', '-1', '--format=%s', target)
         fixups = []
-        for line in repository.brave.run_git(
+        for line in repository.crux.run_git(
             'log', '--format=%H %s', f'{target}..HEAD'
         ).splitlines():
             commit, _, fixup_subject = line.partition(' ')
@@ -3240,7 +3240,7 @@ class Drop(_MarkChangeTask):
                 len(ref) >= 4 and target.startswith(ref)
             ):
                 continue
-            if repository.brave.run_git(
+            if repository.crux.run_git(
                 'diff-tree', '--no-commit-id', '--name-only', '-r', commit
             ):
                 fixups.append((commit, fixup_subject))
@@ -3249,14 +3249,14 @@ class Drop(_MarkChangeTask):
     def _stage(self, change: str) -> str:
         if not self._revert:
             return ''
-        target = repository.brave.run_git('rev-parse', '--verify', change)
+        target = repository.crux.run_git('rev-parse', '--verify', change)
         fixups = self._fixups(target)
         try:
-            repository.brave.run_git(
+            repository.crux.run_git(
                 'revert', '--no-commit', *(c for c, _ in fixups), target
             )
         except subprocess.CalledProcessError as e:
-            repository.brave.run_git('revert', '--abort')
+            repository.crux.run_git('revert', '--abort')
             raise InvalidInputException(
                 f'Reverting {target[:12]} conflicts with later changes, so '
                 'nothing was committed. Drop it without --revert, or revert '
@@ -3284,18 +3284,18 @@ class ChangeIdGen(Task):
     def execute(self, to_ref: str | None = None) -> None:
         """Rewrites the commits from the branch's start onto `to_ref`
         (`@upstream` by default) to HEAD, and moves the branch there."""
-        brave = repository.brave
-        if brave.is_rebase_in_progress():
+        crux = repository.crux
+        if crux.is_rebase_in_progress():
             raise InvalidInputException('A rebase is in progress.')
-        branch = brave.current_branch()
+        branch = crux.current_branch()
         if branch == 'HEAD':
             raise InvalidInputException('HEAD is not on a branch.')
-        head = brave.run_git('rev-parse', 'HEAD')
-        start = brave.run_git(
+        head = crux.run_git('rev-parse', 'HEAD')
+        start = crux.run_git(
             'rev-parse',
-            versioning.branch_start('HEAD', _solve_brave_ref(to_ref)),
+            versioning.branch_start('HEAD', _solve_crux_ref(to_ref)),
         )
-        if brave.run_git('rev-list', '--merges', f'{start}..HEAD'):
+        if crux.run_git('rev-list', '--merges', f'{start}..HEAD'):
             raise InvalidInputException(
                 f'{branch} has merge commits since {start[:12]}.'
             )
@@ -3303,10 +3303,10 @@ class ChangeIdGen(Task):
         parent = start
         added = []
         indented = []
-        for commit in brave.run_git(
+        for commit in crux.run_git(
             'rev-list', '--reverse', f'{start}..HEAD'
         ).splitlines():
-            original = brave.run_git('log', '-1', '--format=%B', commit)
+            original = crux.run_git('log', '-1', '--format=%B', commit)
             # A culprit quoted without its indentation lends the commit its
             # Change-Id, which stops counting once the quote is indented.
             message = chromium_changes.fixed(original)
@@ -3324,7 +3324,7 @@ class ChangeIdGen(Task):
                 added.append(f'{commit[:12]} {subject}')
             if (
                 message == original
-                and brave.run_git('rev-parse', f'{commit}^') == parent
+                and crux.run_git('rev-parse', f'{commit}^') == parent
             ):
                 parent = commit
                 continue
@@ -3333,7 +3333,7 @@ class ChangeIdGen(Task):
         if not added and not indented:
             terminal.log_task(f'Every commit of {branch} has a Change-Id.')
             return
-        brave.run_git(
+        crux.run_git(
             'update-ref',
             '-m',
             'brockit change-id-gen',
@@ -3357,8 +3357,8 @@ class ChangeIdGen(Task):
     def _recommit(commit: str, parent: str, message: str) -> str:
         """`commit` on `parent` with `message`, keeping its tree, author and
         committer."""
-        brave = repository.brave
-        fields = brave.run_git(
+        crux = repository.crux
+        fields = crux.run_git(
             'log',
             '-1',
             '--date=raw',
@@ -3378,7 +3378,7 @@ class ChangeIdGen(Task):
                 fields,
             )
         )
-        return brave.run_git(
+        return crux.run_git(
             'commit-tree',
             f'{commit}^{{tree}}',
             '-p',
@@ -3503,7 +3503,7 @@ def _fetch_chromium_tag(to: str) -> Version:
         return Version(to)
 
     if to == '@latest-for-branch':
-        branch = repository.brave.current_branch()
+        branch = repository.crux.current_branch()
         match = re.fullmatch(r'cr(\d+)', branch)
         if not match:
             raise InvalidInputException(
@@ -3554,33 +3554,33 @@ def _fetch_chromium_tag(to: str) -> Version:
 
 
 def show(args: argparse.Namespace):
-    """Prints various insights about brave-core.
+    """Prints various insights about crux-core.
 
     This is a helper command line that allows us to inspect a few things about
-    brave-core and how brockit process things.
+    crux-core and how brockit process things.
     """
     if args.package_version is not None:
         console.print(
             'upstream version: '
-            f'{Version.from_git(_solve_brave_ref(args.package_version))}'
+            f'{Version.from_git(_solve_crux_ref(args.package_version))}'
         )
 
     if args.from_ref_value is not None:
-        from_ref_value = Version.from_git(_solve_brave_ref(args.from_ref_value))
+        from_ref_value = Version.from_git(_solve_crux_ref(args.from_ref_value))
         if from_ref_value is not None:
             console.print(f'base version: {from_ref_value}')
 
     if args.from_ref_hash is not None:
-        solved = _solve_brave_ref(args.from_ref_hash)
+        solved = _solve_crux_ref(args.from_ref_hash)
         console.print(
-            f'base commit: {repository.brave.run_git("rev-parse", solved)}'
+            f'base commit: {repository.crux.run_git("rev-parse", solved)}'
         )
 
     if args.log_link:
         console.print(
             'googlesource link: %s'
             % Version.from_git('HEAD').get_googlesource_diff_link(
-                Version.from_git(_solve_brave_ref('@previous'))
+                Version.from_git(_solve_crux_ref('@previous'))
             )
         )
 
@@ -3622,7 +3622,7 @@ def main():
     base_version_parser.add_argument(
         '--from-ref',
         help=(
-            'A brave-core git reference for the Chromium version to upgrade\n'
+            'A crux-core git reference for the Chromium version to upgrade\n'
             'from (branch, commit hash, tag, etc.), or one of these labels:\n'
             '  @upstream        Upstream branch of the current branch (default)\n'
             '  @previous        Commit just before the last version bump\n'
@@ -3771,7 +3771,7 @@ def main():
     )
 
     show_parser = subparsers.add_parser(
-        'show', help='Prints various insights about brave-core.'
+        'show', help='Prints various insights about crux-core.'
     )
     show_parser.add_argument(
         '--package-version',
@@ -3945,12 +3945,12 @@ def main():
         'Triggers the Rust/WASM toolchain Jenkins pipelines.',
     )
     gen_rust_parser.add_argument(
-        '--brave-subrevision',
+        '--crux-subrevision',
         type=int,
         required=True,
-        dest='brave_subrevision',
+        dest='crux_subrevision',
         help=(
-            'The Brave subrevision, if a respin is required for the Rust/WASM'
+            'The Crux subrevision, if a respin is required for the Rust/WASM'
             'toolchain.'
         ),
     )
@@ -3969,7 +3969,7 @@ def main():
         formatter_class=argparse.RawTextHelpFormatter,
         help='Repins the Rust/WASM toolchain objects in '
         'tools/cr/install_extra_deps.py to the published archive for a '
-        'Chromium tag\'s Rust+Clang revision and a given Brave sub-revision, '
+        'Chromium tag\'s Rust+Clang revision and a given Crux sub-revision, '
         'and commits the change.',
     )
     update_rust_parser.add_argument(
@@ -3984,11 +3984,11 @@ def main():
         ),
     )
     update_rust_parser.add_argument(
-        '--brave-subrevision',
+        '--crux-subrevision',
         type=int,
         required=True,
-        dest='brave_subrevision',
-        help='The published Brave sub-revision to repin',
+        dest='crux_subrevision',
+        help='The published Crux sub-revision to repin',
     )
     update_rust_parser.add_argument(
         '--culprit',
@@ -4015,7 +4015,7 @@ def main():
         terminal.set_infra_mode()
 
     def resolve_version_with_from_ref_arg() -> Version:
-        return Version.from_git(_solve_brave_ref(args.from_ref))
+        return Version.from_git(_solve_crux_ref(args.from_ref))
 
     if args.command == 'rebase' and (args.is_continuation or args.skip):
         resumption = '--continue' if args.is_continuation else '--skip'
@@ -4096,7 +4096,7 @@ def main():
             _RepinToolchainTask(toolchain.RustToolchain()).run(
                 chromium_ref=args.to,
                 culprit=args.culprit,
-                brave_subrevision=args.brave_subrevision,
+                crux_subrevision=args.crux_subrevision,
             )
         gen_toolchains = {
             'gen-rust-toolchain': toolchain.RustToolchain,
@@ -4105,7 +4105,7 @@ def main():
         }
         if args.command in gen_toolchains:
             properties = (
-                {'brave_subrevision': args.brave_subrevision}
+                {'crux_subrevision': args.crux_subrevision}
                 if args.command == 'gen-rust-toolchain'
                 else {}
             )
@@ -4248,7 +4248,7 @@ class RebaseHook:
                 writer = rebase.MessageWriter.parse(args.file)
                 if writer is not None:
                     writer.rewrite_with_last_message(
-                        repository.brave.rebased_branch()
+                        repository.crux.rebased_branch()
                     )
             except rebase.EditorRecoverableFailure as e:
                 rebase.hand_off_to_editor(

@@ -6,7 +6,7 @@
 #include "chrome/browser/ssl/https_upgrades_interceptor.h"
 
 #include "base/feature_list.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_utils.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_utils.h"
 #include "chrome/browser/content_settings/host_content_settings_map_factory.h"
 #include "net/base/features.h"
 #include "net/base/url_util.h"
@@ -15,17 +15,17 @@
 #include "chrome/browser/renderer_host/chrome_navigation_ui_data.h"
 
 namespace https_upgrade_exceptions {
-// Defined in //brave/browser/ssl:chromium_impl.
+// Defined in //crux/browser/ssl:chromium_impl.
 HttpsUpgradeExceptionsService* GetHttpsUpgradeExceptionsService();
 }  // namespace https_upgrade_exceptions
 
 #define MaybeCreateLoader(...)                                                 \
   MaybeCreateLoader(__VA_ARGS__) {                                             \
-    if (base::FeatureList::IsEnabled(net::features::kBraveHttpsByDefault)) {   \
+    if (base::FeatureList::IsEnabled(net::features::kCruxHttpsByDefault)) {   \
       HostContentSettingsMap* map =                                            \
           HostContentSettingsMapFactory::GetForProfile(browser_context);       \
       if (!map ||                                                              \
-          !brave_shields::ShouldUpgradeToHttps(                                \
+          !crux_shields::ShouldUpgradeToHttps(                                \
               map, tentative_resource_request.url,                             \
               https_upgrade_exceptions::GetHttpsUpgradeExceptionsService())) { \
         std::move(callback).Run({});                                           \
@@ -39,7 +39,7 @@ HttpsUpgradeExceptionsService* GetHttpsUpgradeExceptionsService();
 
 #define IsEnabled(FLAG)                                \
   IsEnabled(FLAG.name == features::kHttpsUpgrades.name \
-                ? net::features::kBraveHttpsByDefault  \
+                ? net::features::kCruxHttpsByDefault  \
                 : FLAG)
 
 #define IsLocalhost(URL) IsLocalhostOrOnion(URL)

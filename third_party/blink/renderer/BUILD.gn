@@ -5,17 +5,17 @@
 
 component("renderer") {
   sources = [
-    "brave_farbling_constants.h",
-    "brave_font_whitelist.cc",
-    "brave_font_whitelist.h",
+    "crux_farbling_constants.h",
+    "crux_font_whitelist.cc",
+    "crux_font_whitelist.h",
   ]
 
   deps = [
-    "//brave/components/brave_drm:brave_drm_blink",
-    "//brave/components/brave_shields/core/common:mojom",
+    "//crux/components/crux_drm:crux_drm_blink",
+    "//crux/components/crux_shields/core/common:mojom",
   ]
 
   defines = [ "BLINK_IMPLEMENTATION=1" ]
 
-  output_name = "brave_blink_renderer_addon"
+  output_name = "crux_blink_renderer_addon"
 }

@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_PREF_NAMES_H_
-#define BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_PREF_NAMES_H_
+#ifndef CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_PREF_NAMES_H_
+#define CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_PREF_NAMES_H_
 
 #include "base/types/strong_alias.h"
 
@@ -14,32 +14,32 @@ using RequestQueuePrefName =
     base::StrongAlias<class QueuePrefNameTag, std::string_view>;
 
 // Profile prefs
-inline constexpr char kWebDiscoveryEnabled[] = "brave.web_discovery_enabled";
+inline constexpr char kWebDiscoveryEnabled[] = "crux.web_discovery_enabled";
 
 // The following pref values are used for generating
 // anonymous signatures for user submissions.
 // Since they are not used for encrypting sensitive data,
 // they do not require secure storage.
 inline constexpr char kCredentialRSAPrivateKey[] =
-    "brave.web_discovery.rsa_priv_key";
+    "crux.web_discovery.rsa_priv_key";
 inline constexpr char kAnonymousCredentialsDict[] =
-    "brave.web_discovery.anon_creds";
+    "crux.web_discovery.anon_creds";
 
 inline constexpr auto kScheduledDoubleFetches =
-    RequestQueuePrefName("brave.web_discovery.scheduled_double_fetches");
+    RequestQueuePrefName("crux.web_discovery.scheduled_double_fetches");
 inline constexpr auto kScheduledReports =
-    RequestQueuePrefName("brave.web_discovery.scheduled_reports");
+    RequestQueuePrefName("crux.web_discovery.scheduled_reports");
 inline constexpr char kUsedBasenameCounts[] =
-    "brave.web_discovery.used_basename_counts";
-inline constexpr char kPageCounts[] = "brave.web_discovery.page_counts";
+    "crux.web_discovery.used_basename_counts";
+inline constexpr char kPageCounts[] = "crux.web_discovery.page_counts";
 
 // Local state
 
 // Stores the last retrieval time of patterns.json from the
 // Web Discovery server, in order to schedule the next retrieval/update.
 inline constexpr char kPatternsRetrievalTime[] =
-    "brave.web_discovery.patterns_retrieval_time";
+    "crux.web_discovery.patterns_retrieval_time";
 
 }  // namespace web_discovery
 
-#endif  // BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_PREF_NAMES_H_
+#endif  // CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_PREF_NAMES_H_

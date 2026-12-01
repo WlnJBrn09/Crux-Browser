@@ -38,7 +38,7 @@ Parse the arguments to determine the mode:
 
 ## Paths
 
-This skill runs from the `src/brave` (brave-core) directory.
+This skill runs from the `src/crux` (crux-core) directory.
 
 - Chromium source (`src/`) is at `../` relative to this repo
 
@@ -274,7 +274,7 @@ gh api repos/$PR_REPO/issues/$PR_NUMBER/comments --paginate
    ```bash
    # For each changed file, read the full file to understand context
    # Example: If the diff modifies browser/ai_chat/ai_chat_tab_helper.cc
-   # Read: src/brave/browser/ai_chat/ai_chat_tab_helper.cc
+   # Read: src/crux/browser/ai_chat/ai_chat_tab_helper.cc
    ```
 
 2. **Read related files** to understand the module:
@@ -285,7 +285,7 @@ gh api repos/$PR_REPO/issues/$PR_NUMBER/comments --paginate
 
 3. **For chromium_src overrides**, also read the upstream file:
    ```bash
-   # If modifying src/brave/chromium_src/chrome/browser/foo.cc
+   # If modifying src/crux/chromium_src/chrome/browser/foo.cc
    # Also read ../chrome/browser/foo.cc to understand what's being overridden
    ```
 
@@ -615,7 +615,7 @@ Check for **RED FLAGS** indicating insufficient root cause analysis:
 2. **Can you explain HOW the fix addresses the root cause?** (Mechanism, not
    hope)
 3. **Is there a clear causal chain?** (A causes B, fix C breaks the chain)
-4. **Why does this fail in Brave specifically?** (What Brave-specific factors
+4. **Why does this fail in Crux specifically?** (What Crux-specific factors
    contribute - e.g., different UI elements, additional features, different
    timing characteristics, etc.)
 
@@ -634,17 +634,17 @@ Watch for generic explanations that could apply to any bug:
 - WHAT synchronization was missing? What signal is now used?
 - WHERE was the race condition? What two things were racing?
 
-### Brave-Specific Context Required
+### Crux-Specific Context Required
 
-If a test fails in Brave but passes in Chrome (or is flaky in Brave but stable
-in Chrome), the root cause analysis MUST explain what Brave-specific factors
+If a test fails in Crux but passes in Chrome (or is flaky in Crux but stable
+in Chrome), the root cause analysis MUST explain what Crux-specific factors
 contribute:
 
-- Different UI elements (Brave Shields, sidebar, wallet button, etc.)
+- Different UI elements (Crux Shields, sidebar, wallet button, etc.)
 - Additional toolbar items or browser chrome that affects layout/sizing
-- Brave-specific features that change timing or execution order
+- Crux-specific features that change timing or execution order
 - Different default settings or feature flags
-- Additional observers or hooks that Brave adds
+- Additional observers or hooks that Crux adds
 
 Without this explanation, the analysis is incomplete even if the general
 mechanism is understood.
@@ -687,7 +687,7 @@ If the fix is disabling a test:
 
 - Is there thorough documentation of why?
 - Were other approaches tried first?
-- Is this a Chromium test (upstream) or Brave test?
+- Is this a Chromium test (upstream) or Crux test?
 - If Chromium test, is it also disabled upstream?
 
 **CRITICAL: Use the most specific filter file possible.**
@@ -715,12 +715,12 @@ Available specificity levels (prefer most specific):
 
 - Test fails only on Windows ASAN → use `browser_tests-win-asan.filter`
 - Test fails only on Linux → use `browser_tests-linux.filter`
-- Test fails on all platforms due to Brave-specific code → use
+- Test fails on all platforms due to Crux-specific code → use
   `browser_tests.filter`
 
 5. **Is the test flaky upstream? (Chromium tests only)** — This check only
    applies to upstream Chromium tests (defined in `src/` but NOT in
-   `src/brave/`). Brave-specific tests won't appear in the Chromium database.
+   `src/crux/`). Crux-specific tests won't appear in the Chromium database.
    For Chromium tests, check the LUCI Analysis database:
 
    ```bash
@@ -736,7 +736,7 @@ Available specificity levels (prefer most specific):
      builders. Verify the PR comment mentions upstream flakiness and that the
      filter file is no broader than the confirmed builders.
    - **STABLE**: The test is reliable in Chromium — the root cause is likely
-     Brave-specific. The PR must explain what Brave-specific factors cause the
+     Crux-specific. The PR must explain what Crux-specific factors cause the
      failure. A disable without this explanation is a **red flag**.
    - **No variants with data**: Cannot determine from upstream data. Retry with
      `--ref main`; otherwise manual analysis is needed.
@@ -819,7 +819,7 @@ Rate confidence level:
 **CRITICAL: Fill Informational Gaps Yourself**
 
 - If the PR is missing context that you CAN research (e.g., "why does this flake
-  in Brave but not upstream?"), DO THE RESEARCH and provide the answer in your
+  in Crux but not upstream?"), DO THE RESEARCH and provide the answer in your
   analysis
 - Only list something as an "issue requiring iteration" if it requires action
   from the PR author that you cannot provide
@@ -866,9 +866,9 @@ appropriate>
 <Summarize the PR's explanation. If incomplete, research and provide the missing
 context yourself rather than flagging it as an issue.>
 
-### Brave-Specific Factors (if applicable)
+### Crux-Specific Factors (if applicable)
 
-<If this fails in Brave but not upstream, research and explain why. Provide this
+<If this fails in Crux but not upstream, research and explain why. Provide this
 context yourself.>
 
 ### Fix Evaluation
@@ -983,7 +983,7 @@ If no issues: "None - changes look ready for PR."
 - Check related files, headers, and tests
 - For chromium_src changes, also read the upstream Chromium file
 - **Before each review comment, verify your claims by reading the relevant
-  source code in `src/brave/` and `src/`.** Do not make assertions about APIs,
+  source code in `src/crux/` and `src/`.** Do not make assertions about APIs,
   patterns, deprecations, or behavior without first confirming them in the
   actual codebase. Look at how the API/pattern is used elsewhere, check header
   files for documentation, and read upstream Chromium code when relevant. Every
@@ -1110,7 +1110,7 @@ Review a PR by number (assumes brave/brave-core):
 
 ### Both Modes
 
-- [ ] Confirmed running from brave-core directory
+- [ ] Confirmed running from crux-core directory
 - [ ] Analyzed the diff (local changes or PR diff)
 - [ ] Ran discovery script to find applicable best practices documents
 - [ ] Ran chunking script on each discovered document
@@ -1118,7 +1118,7 @@ Review a PR by number (assumes brave/brave-core):
 - [ ] Each subagent produced a full AUDIT trail (one verdict per ## heading)
 - [ ] Aggregated and validated all violations from subagents
 - [ ] Deep-dive validated each violation by reading actual source files
-- [ ] **Read the actual source files in src/brave/** to understand context
+- [ ] **Read the actual source files in src/crux/** to understand context
 - [ ] Validated root cause analysis quality (or assessed code quality for local)
 - [ ] Checked timing-based fixes, nested run loops, and test disables (Step 8)
 - [ ] Assessed fix confidence level

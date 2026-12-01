@@ -1,0 +1,15 @@
+diff --git a/chrome/browser/ui/prefs/pref_watcher.cc b/chrome/browser/ui/prefs/pref_watcher.cc
+index 27243c7416d8db1006aa1f44ed2600a2be6726d4..4195505edc27bd7c7dd09fa323ceae817ed4d4d4 100644
+--- a/chrome/browser/ui/prefs/pref_watcher.cc
++++ b/chrome/browser/ui/prefs/pref_watcher.cc
+@@ -49,6 +49,10 @@ namespace {
+ 
+ // The list of prefs we want to observe.
+ const char* const kWebPrefsToObserve[] = {
++    // Crux arrow-key scrolling (crux/browser/ui/crux_mouse/crux_mouse_prefs.h).
++    "crux.scroll.arrow_acceleration_enabled",
++    "crux.scroll.arrow_base_speed",
++    "crux.scroll.arrow_max_speed",
+ #if BUILDFLAG(ENABLE_EXTENSIONS)
+     prefs::kAnimationPolicy,
+ #endif

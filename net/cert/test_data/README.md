@@ -7,7 +7,7 @@ must not depend on a build. The build itself always uses freshly generated
 bindings.
 
 The `out/` path keeps presubmit's license and lint checks from applying to
-generated code. `brave/.ruff.toml` excludes it from formatting.
+generated code. `crux/.ruff.toml` excludes it from formatting.
 
 ## Regenerating
 
@@ -18,7 +18,7 @@ parse `net/data/ssl/chrome_root_store/root_store.textproto` after
 1. Build the bindings:
 
    ```sh
-   pnpm run build --target=brave/net/cert:root_cert_list
+   pnpm run build --target=crux/net/cert:root_cert_list
    ```
 
 2. Copy them here, replacing `<dir>` with your build output directory:
@@ -28,4 +28,4 @@ parse `net/data/ssl/chrome_root_store/root_store.textproto` after
      net/cert/test_data/out/pyproto/
    ```
 
-Run both commands from `src/brave`.
+Run both commands from `src/crux`.

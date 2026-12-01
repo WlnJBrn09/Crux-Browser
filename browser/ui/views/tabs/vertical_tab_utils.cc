@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/tabs/vertical_tab_utils.h"
+#include "crux/browser/ui/views/tabs/vertical_tab_utils.h"
 
 #include "base/numerics/safe_conversions.h"
-#include "brave/browser/ui/focus_mode/focus_mode_utils.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
+#include "crux/browser/ui/focus_mode/focus_mode_utils.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
 #include "build/build_config.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/views/frame/browser_frame_view.h"
@@ -41,7 +41,7 @@ std::pair<int, int> GetLeadingTrailingCaptionButtonWidth(
 bool IsVerticalTabToggleEnabled(BrowserWindowInterface* browser) {
 #if BUILDFLAG(IS_MAC)
   // Vertical tabs can't be switched in place while the window is fullscreen.
-  // BraveBrowserCommandController defers IDC_TOGGLE_VERTICAL_TABS until the
+  // CruxBrowserCommandController defers IDC_TOGGLE_VERTICAL_TABS until the
   // window leaves fullscreen.
   return !browser || !browser->GetWindow() ||
          !browser->GetWindow()->IsFullscreen();
@@ -53,15 +53,15 @@ bool IsVerticalTabToggleEnabled(BrowserWindowInterface* browser) {
 }  // namespace tabs::utils
 
 // Hooks declared (but not defined) in chromium_src overrides so that those
-// overrides don't need to depend on Brave targets. Resolved at link time.
-bool BraveIsInVerticalTabHotCorner(const gfx::PointF& point_in_screen,
+// overrides don't need to depend on Crux targets. Resolved at link time.
+bool CruxIsInVerticalTabHotCorner(const gfx::PointF& point_in_screen,
                                    BrowserView* browser_view,
                                    bool is_on_right) {
-  auto* brave_browser_view = BraveBrowserView::From(browser_view);
-  CHECK(brave_browser_view);
+  auto* crux_browser_view = CruxBrowserView::From(browser_view);
+  CHECK(crux_browser_view);
 
   gfx::RectF hot_corner(
-      brave_browser_view->GetBoundingBoxInScreenForMouseOverHandling());
+      crux_browser_view->GetBoundingBoxInScreenForMouseOverHandling());
   constexpr int kHotCornerWidth = 16;
   if (is_on_right) {
     hot_corner.set_x(hot_corner.right() - kHotCornerWidth);

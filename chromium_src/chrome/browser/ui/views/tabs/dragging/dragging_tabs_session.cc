@@ -5,7 +5,7 @@
 
 #include "chrome/browser/ui/views/tabs/dragging/dragging_tabs_session.h"
 
-#include "brave/browser/ui/tabs/public/vertical_tab_controller.h"
+#include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
 #include "chrome/browser/ui/tabs/tab_style.h"
 #include "chrome/browser/ui/views/frame/browser_view.h"
@@ -20,7 +20,7 @@ int VerticalTabsDragThresholdScale(TabDragContext& attached_context) {
           attached_context.GetWidget()->GetNativeWindow())
           ->browser());
   return vertical_tab_controller &&
-                 vertical_tab_controller->ShouldShowBraveVerticalTabs()
+                 vertical_tab_controller->ShouldShowCruxVerticalTabs()
              ? 0
              : 1;
 }

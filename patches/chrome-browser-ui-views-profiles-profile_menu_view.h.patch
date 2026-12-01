@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/ui/views/profiles/profile_menu_view.h b/chrome/browser/ui/views/profiles/profile_menu_view.h
-index 0415ed7765abcdb84ff6d4690b0f3b22904e6b0b..1eacc5179271ecc449cc3dc39a10ab7faffd42a5 100644
+index 0415ed7765abcdb84ff6d4690b0f3b22904e6b0b..bf3b99d963c7235b9283b397ff4f667c5391947b 100644
 --- a/chrome/browser/ui/views/profiles/profile_menu_view.h
 +++ b/chrome/browser/ui/views/profiles/profile_menu_view.h
 @@ -62,6 +62,7 @@ class ProfileMenuView : public ProfileMenuViewBase {
    }
  
   private:
-+  friend class BraveProfileMenuView;
++  friend class CruxProfileMenuView;
    friend class ProfileMenuViewExtensionsTest;
    friend class ProfileMenuViewSigninPendingTest;
    friend class ProfileMenuViewSignoutTest;

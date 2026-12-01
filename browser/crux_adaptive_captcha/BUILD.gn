@@ -1,0 +1,40 @@
+# Copyright (c) 2024 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/crux_rewards/core/buildflags/buildflags.gni")
+
+source_set("impl") {
+  visibility = [ "//crux/browser:core" ]
+
+  sources = [ "crux_adaptive_captcha_service_factory.cc" ]
+
+  deps = [
+    ":crux_adaptive_captcha",
+    "//base",
+    "//crux/components/crux_adaptive_captcha",
+    "//crux/components/crux_rewards/core/buildflags",
+    "//chrome/browser/profiles:profile",
+    "//chrome/browser/ui/browser_window",
+    "//components/keyed_service/content",
+    "//components/user_prefs",
+  ]
+
+  if (enable_crux_rewards) {
+    deps += [ "//crux/browser/crux_rewards" ]
+
+    if (!is_android) {
+      deps += [ "//crux/browser/ui/crux_rewards" ]
+    }
+  }
+}
+
+source_set("crux_adaptive_captcha") {
+  sources = [ "crux_adaptive_captcha_service_factory.h" ]
+
+  public_deps = [
+    "//components/keyed_service/content",
+    "//content/public/browser",
+  ]
+}

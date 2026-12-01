@@ -4,16 +4,16 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Import Brave's WebUI test resource lists.
+  - description: Import Crux's WebUI test resource lists.
     add_import:
-      import: //brave/test/data/webui/webui_tests.gni
+      import: //crux/test/data/webui/webui_tests.gni
   - description: |-
-      Bundle Brave's WebUI tests into the chrome://webui-test resources.
+      Bundle Crux's WebUI tests into the chrome://webui-test resources.
 
-      Brave's mocha tests of Brave-only WebUIs live under brave/test/data/webui.
+      Crux's mocha tests of Crux-only WebUIs live under crux/test/data/webui.
     append_to_target:
       target: build_grd
       type: generate_grd
       code: |-
-        deps += brave_webui_test_grdp_deps
-        grdp_files += brave_webui_test_grdp_files
+        deps += crux_webui_test_grdp_deps
+        grdp_files += crux_webui_test_grdp_files

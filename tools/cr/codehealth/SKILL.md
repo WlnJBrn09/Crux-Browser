@@ -2,12 +2,12 @@
 
 Instructions for producing or updating a `tools/cr/codehealth/M<milestone>.md`
 tracker from the upstream Chromium history that a `cr<milestone>` branch lifts
-Brave across. The tracker lists what in the range Brave should fix, migrate to,
+Crux across. The tracker lists what in the range Crux should fix, migrate to,
 or imitate, as checkboxes to track progress.
 
 Build breaks get fixed during the rebase. This review is for everything else,
-and most of it fails silently: the tree compiles and tests pass, but a Brave
-override has stopped applying, a Brave-disabled feature is back, or a Brave copy
+and most of it fails silently: the tree compiles and tests pass, but a Crux
+override has stopped applying, a Crux-disabled feature is back, or a Crux copy
 of upstream code has missed a fix.
 
 ## Inputs
@@ -18,7 +18,7 @@ of upstream code has missed a fix.
   `158.0.8127.2`). The new one is the same field on the branch, or the subject
   of its "Update patches from Chromium X to Y" commit. Review the whole range,
   not just its tail. Expect 4000 to 9000 commits. Run `git log` in `src/`, not
-  in `src/brave`.
+  in `src/crux`.
 - **V8 range:** `v8_revision` in `src/DEPS` at both tags. Run that `git log` in
   `src/v8`.
 - **Milestone:** the major version of the new tag. The tracker is
@@ -29,18 +29,18 @@ of upstream code has missed a fix.
   `brockit rebase` starts them, which
   `brockit show --from-ref-hash=@previous-major` prints with `cr<milestone>`
   checked out: `git log --format='%h %s%n%b' <that commit>..HEAD` in
-  `src/brave`. A range from the base would also take in the base's own commits
+  `src/crux`. A range from the base would also take in the base's own commits
   while it is `origin/cr<N-1>`, or once it is rewritten. These are the build
   fixes made during the rebase. Each one names the upstream commit it follows,
   and shows which patterns recur. A commit marked `[WIP]` isn't a fix yet: list
   what it leaves to verify as an item. Neither is a commit that drops a hook or
-  a pin. After "Drop the X patch/override", grep that the Brave function the
-  hook called still has a caller, and grep Brave's tests for one that asserts
+  a pin. After "Drop the X patch/override", grep that the Crux function the
+  hook called still has a caller, and grep Crux's tests for one that asserts
   the dropped behaviour. After "Drop the X pin", read the commit that added the
   pin
   (`git log origin/master -S'<feature>' -- patches rewrite chromium_src app`;
   without a path it times out) and check that upstream's clean-up didn't keep
-  the branch Brave avoided.
+  the branch Crux avoided.
 
 If the tracker already exists, update it (see
 [Updating a tracker](#updating-a-tracker)) rather than writing a new one.
@@ -48,12 +48,12 @@ If the tracker already exists, update it (see
 ## Ground rules
 
 - Verify every claim statically against the tree: read the upstream diff, the
-  Brave code and the headers. Don't build or run tests, and don't list an item
-  without having checked that it touches Brave. Verify subagents' findings too
+  Crux code and the headers. Don't build or run tests, and don't list an item
+  without having checked that it touches Crux. Verify subagents' findings too
   before writing them in.
-- `src/` has Brave's patches applied. Read pristine upstream with
+- `src/` has Crux's patches applied. Read pristine upstream with
   `git show <tag>:<path>`.
-- An item belongs in the tracker only if Brave has code it affects: a call site,
+- An item belongs in the tracker only if Crux has code it affects: a call site,
   an override, a plaster, a patch, a `chromium_src` file, a lit_mangler, a
   Polymer modification, a test filter, or presubmit config. Upstream-only churn
   is not an item.
@@ -62,8 +62,8 @@ If the tracker already exists, update it (see
   needs work.
 - Check reverts. For every candidate, search the range for `Revert "<subject>"`
   and for a later reland. Only what's left standing counts.
-- Don't trust a green Linux build: grep Brave's platform blocks for constants
-  that "Restrict visibility" commits move. Brave sources listed only under
+- Don't trust a green Linux build: grep Crux's platform blocks for constants
+  that "Restrict visibility" commits move. Crux sources listed only under
   `is_win`, `is_mac`, `is_android` or `is_ios` in `BUILD.gn` aren't compiled
   there.
 - Name the upstream commit that motivates each item, linked as
@@ -72,7 +72,7 @@ If the tracker already exists, update it (see
 - Don't cite `cr<milestone>` branch hashes in the tracker. The branch is rebased
   daily, so they go stale within a day. Name a branch commit by its subject
   (e.g. "[cr157] Keep the system proxy resolver away from Tor profiles").
-  Upstream Chromium and V8 hashes are stable, and so are Brave hashes on
+  Upstream Chromium and V8 hashes are stable, and so are Crux hashes on
   `origin/master`.
 
 ## Procedure
@@ -95,18 +95,18 @@ names rather than running `git grep` at both tags, which times out when repeated
 per name, or `git log -S`: each of its lines is `<hash> <path>:<+/- line>`, so a
 hit names its commit. `range.diff` is the net diff, for what the range left.
 
-The overlap list, the range's commits grouped by the upstream file Brave
-overrides, is sweep [a](#a-overlap-commits-touching-what-brave-overrides)'s
+The overlap list, the range's commits grouped by the upstream file Crux
+overrides, is sweep [a](#a-overlap-commits-touching-what-crux-overrides)'s
 `overridden-files` candidates (`tools/cr/codehealth/scripts/overlap.py`).
 
-Brave's crbug and CL citations, matched against the range's `Bug:`, `Fixed:` and
+Crux's crbug and CL citations, matched against the range's `Bug:`, `Fixed:` and
 `Reviewed-on:` lines, reverts and relands included, are rule
 [obsolete/upstream-bugs-now-fixed](rules/obsolete/upstream-bugs-now-fixed.md)'s
 candidates (`obsolete.py cited-bugs`).
 
 ### 2. Run the sweeps
 
-Each sweep targets one way Brave gets exposed, and has its rules in
+Each sweep targets one way Crux gets exposed, and has its rules in
 `rules/<sweep>/`. They're independent, so give each sweep to a subagent, with
 the ground rules, its rule files and their `.candidates`. An incremental range
 of a few hundred commits has short lists: sweeps can share a subagent, and a
@@ -127,20 +127,20 @@ that splits its list that way can hand back before they report, and their
 results never reach the review. Split a large list (the overlap list) across
 subagents yourself.
 
-#### a. Overlap: commits touching what Brave overrides
+#### a. Overlap: commits touching what Crux overrides
 
 The rules are in [`rules/overlap/`](rules/overlap/), with their candidates in
 `$D/rules/overlap/`. The overlap list is grouped by top-level directory: split
 it across subagents by directory. It leaves out build files, flag metadata,
 histograms and strings; commits that only touch feature lists are better read in
-sweep [b](#b-brave-disablements-and-defaults). It can't see Brave's Polymer
+sweep [b](#b-crux-disablements-and-defaults). It can't see Crux's Polymer
 overrides in `browser/resources/**/br/`, which are keyed by element tag (sweep
 [d](#d-webui)), nor test filters and `build/chromium/resources/` (sweep
-[g](#g-obsolete-brave-code)).
+[g](#g-obsolete-crux-code)).
 
-#### b. Brave disablements and defaults
+#### b. Crux disablements and defaults
 
-Brave turns upstream things off in many places, and upstream keeps moving them.
+Crux turns upstream things off in many places, and upstream keeps moving them.
 The rules are in [`rules/defaults/`](rules/defaults/), with their candidates in
 `$D/rules/defaults/`. Android Java cached flags are in sweep
 [h](#h-android-and-ios).
@@ -152,7 +152,7 @@ line each.
 #### c. Security hardening and forked code
 
 The rules are in [`rules/security/`](rules/security/), with their candidates in
-`$D/rules/security/`. Brave's forks are indexed by
+`$D/rules/security/`. Crux's forks are indexed by
 `tools/cr/codehealth/scripts/forks.py`; add a fork found by hand to its
 `ForkIndex.KNOWN`. Its last section lists copied functions that no longer match
 their original at the new tag, when the range changed the original's function;
@@ -163,7 +163,7 @@ Raw-pointer and other campaign enforcement belongs to sweep
 #### d. WebUI
 
 The rules are in [`rules/webui/`](rules/webui/), with their candidates in
-`$D/rules/webui/`. `polymer_tags.py` indexes Brave's `polymer_overriding` tags,
+`$D/rules/webui/`. `polymer_tags.py` indexes Crux's `polymer_overriding` tags,
 which the override index can't see.
 
 - **Data sources.** See the WebUI CORS item in sweep
@@ -184,14 +184,14 @@ the `v8_revision` range of `src/DEPS`.
 The rules are in [`rules/migrations/`](rules/migrations/), with their
 candidates, `campaigns.py`'s clusters of commits by `Bug:` id, in
 `$D/rules/migrations/`. Large feature-bug clusters (Glic, Actor) are noise
-unless Brave touches the code.
+unless Crux touches the code.
 
-#### g. Obsolete Brave code
+#### g. Obsolete Crux code
 
 The rules are in [`rules/obsolete/`](rules/obsolete/), with their candidates in
 `$D/rules/obsolete/`. Most come from `tools/cr/codehealth/scripts/obsolete.py`,
-which indexes Brave's citations, patches, test filters and overrides; run a
-check with `--brave origin/master` to see what the lift had to fix. Its checks
+which indexes Crux's citations, patches, test filters and overrides; run a
+check with `--crux origin/master` to see what the lift had to fix. Its checks
 keep to the range, and only count what predates it; `--debt` lists those rows,
 for a fresh tracker. Polymer overrides are sweep [d](#d-webui)'s; Java moves are
 sweep [h](#h-android-and-ios)'s.
@@ -201,7 +201,7 @@ sweep [h](#h-android-and-ios)'s.
 The rules are in [`rules/android_ios/`](rules/android_ios/), with their
 candidates in `$D/rules/android_ios/`. Feature-list and `about_flags` overlaps
 are noise here; use the feature default diff from sweep
-[b](#b-brave-disablements-and-defaults) instead.
+[b](#b-crux-disablements-and-defaults) instead.
 
 #### i. Subject triage
 
@@ -209,11 +209,11 @@ The sweeps above cover most of what matters. The rules in
 [`rules/triage/`](rules/triage/) catch the rest by subject: deprecations and
 enforcement, migrations and clean-ups, moves and renames, memory safety and
 crashes, launches and default enables. They are noisy, so skim the subjects and
-open only those naming an area Brave customizes. The noise every group drops is
+open only those naming an area Crux customizes. The noise every group drops is
 the `subject_pattern_exclusion` in
 [`rules/triage/COMMON_METADATA`](rules/triage/COMMON_METADATA): ash, ChromeOS,
 Fuchsia, Perfetto rolls, gardener test disables and test migrations. Keep a
-platform-only subject anyway when a Brave override touches the same code.
+platform-only subject anyway when a Crux override touches the same code.
 
 ### 3. Read the residue
 
@@ -230,14 +230,14 @@ Subagents report hashes of different lengths, hence the fixed-length prefix.
 Drop the subjects that the `subject_pattern_exclusion` in
 [`rules/triage/COMMON_METADATA`](rules/triage/COMMON_METADATA) matches, then
 skim the remaining subjects. Open the `--stat` of any commit that names an area
-Brave customizes, and read its diff as in sweep
-[a](#a-overlap-commits-touching-what-brave-overrides). The residue is most of
+Crux customizes, and read its diff as in sweep
+[a](#a-overlap-commits-touching-what-crux-overrides). The residue is most of
 the range, so split it across subagents by subject prefix or top-level
 directory.
 
 The residue rarely pays, so keep it short. What finds items there is skimming
 subjects for flags and campaigns, and matching full paths of the upstream
-headers and Java classes Brave uses. Matching basenames is noise: generic names
+headers and Java classes Crux uses. Matching basenames is noise: generic names
 (`app.ts`, `README.md`), `BUILD.gn`, `DEPS`, `*.xml` and `features.*` make up
 nearly all of its hits.
 
@@ -248,7 +248,7 @@ mechanism no sweep describes, so record it in the method notes for step 5.
 
 For each item, record:
 
-- what changed upstream, and why it affects Brave (one or two sentences)
+- what changed upstream, and why it affects Crux (one or two sentences)
 - the motivating upstream commit(s), linked
 - one checkbox per unit of work: a call site, field, file, or class, each with
   its path, and a line number when it helps
@@ -281,7 +281,7 @@ it applies to, not the whole range:
   which see each line with its `+` or `-` marker (`content_patterns` see added
   lines only, without it). `scripts/knowledge_base.py`, which `sweep.py` matches
   the groups with, has the rest of the fields: exclusions, required patterns,
-  files Brave overrides, names Brave mentions, ast-grep patterns spanning an
+  files Crux overrides, names Crux mentions, ast-grep patterns spanning an
   added line, subjects and bodies, and tools such as `java_names.py`. A group
   with no field but `rules` reads the whole range.
 
@@ -294,7 +294,7 @@ A pattern only has to find the commit; the reviewer finds the item. The tools,
 # M<milestone> code health follow-ups
 
 Tasks found by reviewing upstream changes in `<range>` (<N> commits) for
-regressions, deprecations and code-health migrations that apply to Brave. Tick
+regressions, deprecations and code-health migrations that apply to Crux. Tick
 items off as they land.
 
 ## 1. Regressions
@@ -303,7 +303,7 @@ items off as they land.
 
 ## 3. Code-health migrations
 
-## 4. Obsolete Brave code
+## 4. Obsolete Crux code
 
 ## 5. Optional
 
@@ -324,7 +324,7 @@ Tick a task with the subject of the commit that fixed it, as
 fixes from a newer one when a minor bump cherry-picks the same upstream change
 (`autolift.py next-tracker` finds them by that subject), and a subject survives
 the rebases a hash doesn't (e.g.
-``(fixed in `[cr159] Restore Brave's version name`)``). A subject that holds
+``(fixed in `[cr159] Restore Crux's version name`)``). A subject that holds
 backticks goes in double ones, ``` ``[cr159] Pin `kFoo` off`` ```, or Prettier
 mangles it. A task closed without a fix says why instead.
 
@@ -350,7 +350,7 @@ When the tracker already exists, for a new range or a re-check:
   [ground rules](#ground-rules)).
 - Update the range and commit count in the intro. Count with
   `git log --oneline <first old tag>..<new tag> | wc -l`; ranges don't add up.
-- Brave's fixes for open items often land on `origin/master` (for example
+- Crux's fixes for open items often land on `origin/master` (for example
   `[bedrock]` commits), not on the cr branch, so `origin/master..HEAD` misses
   them. Search `git log` for the item's files instead.
 - An incremental range (a few days of Chromium) still needs the whole set of
@@ -362,7 +362,7 @@ When the tracker already exists, for a new range or a re-check:
 
 ## When fixing items
 
-- Whole-file formatters can add unrelated churn (e.g. `InsertBraces` in Brave's
+- Whole-file formatters can add unrelated churn (e.g. `InsertBraces` in Crux's
   clang-format config), so format changed lines only.
 - `std::string` results of a removed API are often only an intermediate. Pass
   the bytes on directly (e.g. to `base::Base64Encode` or `base::HexEncode`)
@@ -397,7 +397,7 @@ the mechanism in each, nothing more.
 - **Each verified item**, with the rule that found it. An item no rule describes
   is a missing rule.
 - **Misses:** problems in an already-reviewed range that surfaced later, through
-  a rebase, a bug report or a fix. Look in `src/brave` history for commits whose
+  a rebase, a bug report or a fix. Look in `src/crux` history for commits whose
   "Chromium changes:" link names an upstream commit an earlier tracker's range
   covered. They're the most valuable input.
 
@@ -420,7 +420,7 @@ options. Notes on what a tool should do better are changes to make, not to file.
   rule.
 - One rule per mechanism, under the sweep it belongs to (see [Rules](#rules)),
   with a capability group whose candidates include the example's commit. Create
-  a sweep only for a new way Brave gets exposed.
+  a sweep only for a new way Crux gets exposed.
 - Keep it range-independent: file lists, line numbers and counts go in the
   tracker. Tag examples with their milestone, e.g. `M158, 8127.2:`.
 - If a rule for the mechanism exists, refresh its example or sharpen its check
@@ -429,13 +429,13 @@ options. Notes on what a tool should do better are changes to make, not to file.
 ### Removing a rule
 
 - Delete a rule, its file and its name in the groups, as soon as it is known to
-  be obsolete: its mechanism is gone from Brave (no Polymer overrides left), or
+  be obsolete: its mechanism is gone from Crux (no Polymer overrides left), or
   tooling now enforces it (a presubmit check, a test, a runtime error). Leave a
   one-line pointer to that tool only if it helps a reviewer.
 - Delete a rule whose newest example is three milestones old and that found
   nothing since.
 - When a list only produced false positives, narrow its patterns (an exclusion,
-  `brave_mentions`, `required_diff_patterns`) and say in a `COMMON_METADATA`
+  `crux_mentions`, `required_diff_patterns`) and say in a `COMMON_METADATA`
   comment what the narrowing drops.
 - When a rule's check is mechanical, turn it into a tool and point the rule at
   it.

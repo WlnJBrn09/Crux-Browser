@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_CONSTANTS_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_CONSTANTS_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_CONSTANTS_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_CONSTANTS_H_
 
 #include <stddef.h>
 
@@ -15,8 +15,8 @@
 #include "base/containers/fixed_flat_map.h"
 #include "base/containers/fixed_flat_set.h"
 #include "base/containers/span.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
 #include "ui/base/webui/web_ui_util.h"
 
 namespace ai_chat {
@@ -24,7 +24,7 @@ namespace ai_chat {
 base::span<const webui::LocalizedString> GetLocalizedStrings();
 std::vector<mojom::ActionGroupPtr> GetActionMenuList();
 
-// Serialized into the `brave_capability` request field. Any capability a
+// Serialized into the `crux_capability` request field. Any capability a
 // conversation can enable needs an entry, or CreateJSONRequestBody CHECKs.
 inline constexpr auto kCapabilityStringMap =
     base::MakeFixedFlatMap<mojom::ConversationCapability, std::string_view>(
@@ -58,13 +58,13 @@ inline constexpr char kLeoRefreshPremiumSessionUrl[] =
 
 inline constexpr char kLeoStorageSupportUrl[] =
     "https://support.brave.app/hc/en-us/articles/"
-    "32663367857549-How-do-I-use-Chat-History-in-Brave-Leo";
+    "32663367857549-How-do-I-use-Chat-History-in-Crux-Leo";
 
-inline constexpr char kLeoBraveSearchSupportUrl[] =
+inline constexpr char kLeoCruxSearchSupportUrl[] =
     "https://support.brave.app/hc/en-us/articles/"
     "27586048343309-How-does-Leo-get-current-information";
 
-inline constexpr char kBraveAIChatCustomizationSubPage[] =
+inline constexpr char kCruxAIChatCustomizationSubPage[] =
     "leo-ai/customization";
 
 // Upon registering a custom model, users have the ability to explicitly
@@ -103,8 +103,8 @@ inline constexpr char kClaudeHaikuModelName[] = "claude-3-haiku";
 // Model name to send to the server for Claude Sonnet model.
 inline constexpr char kClaudeSonnetModelName[] = "claude-3-sonnet";
 
-inline constexpr char kBraveNearVerifiedHeader[] = "brave-near-verified";
+inline constexpr char kCruxNearVerifiedHeader[] = "crux-near-verified";
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_CONSTANTS_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_CONSTANTS_H_

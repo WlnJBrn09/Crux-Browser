@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/common/utils.h"
+#include "crux/components/ai_chat/core/common/utils.h"
 
 #include <string_view>
 
@@ -12,26 +12,26 @@
 
 namespace ai_chat {
 
-TEST(AIChatCommonUtilsUnitTest, IsBraveSearchURL) {
-  EXPECT_TRUE(IsBraveSearchURL(GURL("https://search.brave.com")));
-  EXPECT_FALSE(IsBraveSearchURL(GURL("http://search.brave.com")));
-  EXPECT_FALSE(IsBraveSearchURL(GURL("https://test.brave.com/")));
-  EXPECT_FALSE(IsBraveSearchURL(GURL("https://brave.com/")));
-  EXPECT_FALSE(IsBraveSearchURL(GURL()));
+TEST(AIChatCommonUtilsUnitTest, IsCruxSearchURL) {
+  EXPECT_TRUE(IsCruxSearchURL(GURL("https://search.brave.com")));
+  EXPECT_FALSE(IsCruxSearchURL(GURL("http://search.brave.com")));
+  EXPECT_FALSE(IsCruxSearchURL(GURL("https://test.brave.com/")));
+  EXPECT_FALSE(IsCruxSearchURL(GURL("https://brave.com/")));
+  EXPECT_FALSE(IsCruxSearchURL(GURL()));
 }
 
-TEST(AIChatCommonUtilsUnitTest, IsOpenAIChatButtonFromBraveSearchURL) {
-  EXPECT_TRUE(IsOpenAIChatButtonFromBraveSearchURL(
+TEST(AIChatCommonUtilsUnitTest, IsOpenAIChatButtonFromCruxSearchURL) {
+  EXPECT_TRUE(IsOpenAIChatButtonFromCruxSearchURL(
       GURL("https://search.brave.com/leo#5566")));
-  EXPECT_FALSE(IsOpenAIChatButtonFromBraveSearchURL(GURL()));
+  EXPECT_FALSE(IsOpenAIChatButtonFromCruxSearchURL(GURL()));
   EXPECT_FALSE(
-      IsOpenAIChatButtonFromBraveSearchURL(GURL("https://search.brave.com")));
-  EXPECT_FALSE(IsOpenAIChatButtonFromBraveSearchURL(
+      IsOpenAIChatButtonFromCruxSearchURL(GURL("https://search.brave.com")));
+  EXPECT_FALSE(IsOpenAIChatButtonFromCruxSearchURL(
       GURL("https://search.brave.com/leo")));
-  EXPECT_FALSE(IsOpenAIChatButtonFromBraveSearchURL(
+  EXPECT_FALSE(IsOpenAIChatButtonFromCruxSearchURL(
       GURL("https://search.brave.com/leo#")));
   EXPECT_FALSE(
-      IsOpenAIChatButtonFromBraveSearchURL(GURL("https://brave.com/leo#5566")));
+      IsOpenAIChatButtonFromCruxSearchURL(GURL("https://brave.com/leo#5566")));
 }
 
 }  // namespace ai_chat

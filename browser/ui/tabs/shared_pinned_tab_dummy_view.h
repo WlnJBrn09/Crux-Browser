@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_TABS_SHARED_PINNED_TAB_DUMMY_VIEW_H_
-#define BRAVE_BROWSER_UI_TABS_SHARED_PINNED_TAB_DUMMY_VIEW_H_
+#ifndef CRUX_BROWSER_UI_TABS_SHARED_PINNED_TAB_DUMMY_VIEW_H_
+#define CRUX_BROWSER_UI_TABS_SHARED_PINNED_TAB_DUMMY_VIEW_H_
 
 #include "base/memory/raw_ptr.h"
 
@@ -36,4 +36,4 @@ class SharedPinnedTabDummyView {
   raw_ptr<content::WebContents> dummy_contents_;
 };
 
-#endif  // BRAVE_BROWSER_UI_TABS_SHARED_PINNED_TAB_DUMMY_VIEW_H_
+#endif  // CRUX_BROWSER_UI_TABS_SHARED_PINNED_TAB_DUMMY_VIEW_H_

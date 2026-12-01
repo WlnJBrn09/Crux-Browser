@@ -3,8 +3,8 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/ai_chat/core/common/buildflags/buildflags.gni")
-import("//brave/components/local_ai/buildflags/buildflags.gni")
+import("//crux/components/ai_chat/core/common/buildflags/buildflags.gni")
+import("//crux/components/local_ai/buildflags/buildflags.gni")
 
 # Curerntly this target is desktop only because chromium's
 # tab_search_page_handler is desktop only.
@@ -20,13 +20,13 @@ source_set("browser_tests") {
 
   deps = [
     "//base",
-    "//brave/browser/ai_chat",
-    "//brave/components/ai_chat/core/browser",
-    "//brave/components/ai_chat/core/browser:test_support",
-    "//brave/components/ai_chat/core/common",
-    "//brave/components/ai_chat/core/common/mojom",
-    "//brave/components/local_ai/buildflags",
-    "//brave/components/resources:strings_grit",
+    "//crux/browser/ai_chat",
+    "//crux/components/ai_chat/core/browser",
+    "//crux/components/ai_chat/core/browser:test_support",
+    "//crux/components/ai_chat/core/common",
+    "//crux/components/ai_chat/core/common/mojom",
+    "//crux/components/local_ai/buildflags",
+    "//crux/components/resources:strings_grit",
     "//chrome/browser/history",
     "//chrome/browser/ui:browser_tabstrip",
     "//chrome/browser/ui/navigator",
@@ -43,9 +43,9 @@ source_set("browser_tests") {
 
   if (enable_local_ai) {
     deps += [
-      "//brave/components/history_embeddings:test_support",
-      "//brave/components/history_embeddings/core",
-      "//brave/components/local_ai/core",
+      "//crux/components/history_embeddings:test_support",
+      "//crux/components/history_embeddings/core",
+      "//crux/components/local_ai/core",
     ]
   }
 }

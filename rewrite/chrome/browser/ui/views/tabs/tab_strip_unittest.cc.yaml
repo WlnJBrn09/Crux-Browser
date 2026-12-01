@@ -4,7 +4,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Mock BraveTabHoverCardController, which TabStrip now creates.
+  - description: Mock CruxTabHoverCardController, which TabStrip now creates.
     rename_class:
       class_name: TabHoverCardController
-      rename: BraveTabHoverCardController
+      rename: CruxTabHoverCardController

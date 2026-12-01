@@ -61,7 +61,7 @@ describe('ModelIntro', () => {
 
     const modelIntroIcon = container.querySelector<HTMLDivElement>('leo-icon')
     expect(modelIntroIcon).toBeInTheDocument()
-    expect(modelIntroIcon).toHaveAttribute('name', 'product-brave-leo')
+    expect(modelIntroIcon).toHaveAttribute('name', 'leo-chat')
 
     const tooltip = container.querySelector<HTMLDivElement>('leo-tooltip')
     expect(tooltip).toBeInTheDocument()

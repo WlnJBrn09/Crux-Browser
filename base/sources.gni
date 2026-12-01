@@ -3,9 +3,9 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-brave_base_test_support_sources = [
-  "//brave/base/test/launcher/teamcity_reporter.cc",
-  "//brave/base/test/launcher/teamcity_reporter.h",
-  "//brave/base/test/launcher/teamcity_service_messages.cc",
-  "//brave/base/test/launcher/teamcity_service_messages.h",
+crux_base_test_support_sources = [
+  "//crux/base/test/launcher/teamcity_reporter.cc",
+  "//crux/base/test/launcher/teamcity_reporter.h",
+  "//crux/base/test/launcher/teamcity_service_messages.cc",
+  "//crux/base/test/launcher/teamcity_service_messages.h",
 ]

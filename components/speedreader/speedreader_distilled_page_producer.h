@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_SPEEDREADER_SPEEDREADER_DISTILLED_PAGE_PRODUCER_H_
-#define BRAVE_COMPONENTS_SPEEDREADER_SPEEDREADER_DISTILLED_PAGE_PRODUCER_H_
+#ifndef CRUX_COMPONENTS_SPEEDREADER_SPEEDREADER_DISTILLED_PAGE_PRODUCER_H_
+#define CRUX_COMPONENTS_SPEEDREADER_SPEEDREADER_DISTILLED_PAGE_PRODUCER_H_
 
 #include <memory>
 #include <string>
 
 #include "base/memory/weak_ptr.h"
-#include "brave/components/body_sniffer/body_sniffer_url_loader.h"
+#include "crux/components/body_sniffer/body_sniffer_url_loader.h"
 
 namespace speedreader {
 
@@ -45,4 +45,4 @@ class SpeedreaderDistilledPageProducer : public body_sniffer::BodyProducer {
 
 }  // namespace speedreader
 
-#endif  // BRAVE_COMPONENTS_SPEEDREADER_SPEEDREADER_DISTILLED_PAGE_PRODUCER_H_
+#endif  // CRUX_COMPONENTS_SPEEDREADER_SPEEDREADER_DISTILLED_PAGE_PRODUCER_H_

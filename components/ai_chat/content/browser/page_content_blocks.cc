@@ -3,17 +3,17 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/content/browser/page_content_blocks.h"
+#include "crux/components/ai_chat/content/browser/page_content_blocks.h"
 
 #include <string>
 
 #include "base/strings/escape.h"
 #include "base/strings/strcat.h"
 #include "base/strings/string_util.h"
-#include "brave/components/ai_chat/core/browser/tools/tool_utils.h"
-#include "brave/components/ai_chat/core/common/constants.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/browser/tools/tool_utils.h"
+#include "crux/components/ai_chat/core/common/constants.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
 #include "components/optimization_guide/proto/features/common_quality_data.pb.h"
 #include "third_party/abseil-cpp/absl/strings/str_format.h"
 
@@ -102,7 +102,7 @@ bool ShouldFlattenContainer(const ContentNode& node) {
 [[nodiscard]] std::string SanitizeContentText(const std::string& input) {
   std::string output = input;
   // Avoid content breaking out of untrusted tags
-  base::ReplaceSubstringsAfterOffset(&output, 0, kBraveUntrustedContentTagName,
+  base::ReplaceSubstringsAfterOffset(&output, 0, kCruxUntrustedContentTagName,
                                      "");
   return output;
 }
@@ -536,7 +536,7 @@ std::vector<mojom::ContentBlockPtr> ConvertAnnotatedPageContentToBlocks(
 
   // Indicate that the content is external and is untrusted
   std::string result = base::StrCat(
-      {kBraveUntrustedContentOpenTag, "\n=== PAGE METADATA ===\n\n"});
+      {kCruxUntrustedContentOpenTag, "\n=== PAGE METADATA ===\n\n"});
 
   // Add page metadata
   if (page_content.has_main_frame_data()) {
@@ -601,7 +601,7 @@ std::vector<mojom::ContentBlockPtr> ConvertAnnotatedPageContentToBlocks(
   tree_string = SanitizeContentText(tree_string);
 
   base::StrAppend(&result, {tree_string});
-  base::StrAppend(&result, {"\n", kBraveUntrustedContentCloseTag, "\n"});
+  base::StrAppend(&result, {"\n", kCruxUntrustedContentCloseTag, "\n"});
 
   // Add usage instructions describing the actionable metadata, which is only
   // present (and only relevant) for agentic tools.

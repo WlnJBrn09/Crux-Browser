@@ -5,11 +5,11 @@
 
 substitutions:
   - description: |
-      Construct the Brave download manager delegate. A factory is
+      Construct the Crux download manager delegate. A factory is
       used so that chrome/browser/download does not have to include
-      Brave headers, and therefore does not depend on Brave targets.
+      Crux headers, and therefore does not depend on Crux targets.
       The factory is declared in
       chromium_src/chrome/browser/download/download_core_service_impl.cc.
     regex:
       pattern: 'std::make_unique<ChromeDownloadManagerDelegate>'
-      replace: 'CreateBraveDownloadManagerDelegate'
+      replace: 'CreateCruxDownloadManagerDelegate'

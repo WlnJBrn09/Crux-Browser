@@ -75,7 +75,7 @@ def gh_graphql(query, variables):
 
 
 def fetch_pr_data(
-    pr_number, bot_username, repo_owner="brave", repo_name="brave-core"
+    pr_number, bot_username, repo_owner="crux", repo_name="crux-core"
 ):
     """Fetch all bot review data: inline threads + reviews.
 
@@ -151,7 +151,7 @@ def fetch_pr_data(
     # Body text patterns that are just bot signatures, not actual concerns.
     # These should not block approval.
     HARMLESS_BODY_PATTERNS = {
-        "review via brave-dev-bot",
+        "review via crux-dev-bot",
     }
 
     body_comments = []

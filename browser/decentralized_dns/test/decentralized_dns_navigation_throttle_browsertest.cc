@@ -7,12 +7,12 @@
 
 #include "base/strings/string_number_conversions.h"
 #include "base/test/bind.h"
-#include "brave/components/brave_wallet/browser/ens_resolver_task.h"
-#include "brave/components/decentralized_dns/content/decentralized_dns_opt_in_page.h"
-#include "brave/components/decentralized_dns/content/ens_offchain_lookup_opt_in_page.h"
-#include "brave/components/decentralized_dns/core/constants.h"
-#include "brave/components/decentralized_dns/core/pref_names.h"
-#include "brave/components/decentralized_dns/core/utils.h"
+#include "crux/components/crux_wallet/browser/ens_resolver_task.h"
+#include "crux/components/decentralized_dns/content/decentralized_dns_opt_in_page.h"
+#include "crux/components/decentralized_dns/content/ens_offchain_lookup_opt_in_page.h"
+#include "crux/components/decentralized_dns/core/constants.h"
+#include "crux/components/decentralized_dns/core/pref_names.h"
+#include "crux/components/decentralized_dns/core/utils.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
@@ -33,9 +33,9 @@
 #include "testing/gtest/include/gtest/gtest.h"
 #include "url/gurl.h"
 
-using brave_wallet::EnsResolverTask;
-using brave_wallet::EnsResolverTaskError;
-using brave_wallet::EnsResolverTaskResult;
+using crux_wallet::EnsResolverTask;
+using crux_wallet::EnsResolverTaskError;
+using crux_wallet::EnsResolverTaskResult;
 
 namespace {
 
@@ -347,7 +347,7 @@ class DecentralizedDnsNavigationThrottlePolicyTest
         .WillRepeatedly(testing::Return(true));
     policy::BrowserPolicyConnector::SetPolicyProviderForTesting(&provider_);
     policy::PolicyMap policies;
-    policies.Set(policy::key::kBraveWalletDisabled,
+    policies.Set(policy::key::kCruxWalletDisabled,
                  policy::POLICY_LEVEL_MANDATORY, policy::POLICY_SCOPE_USER,
                  policy::POLICY_SOURCE_PLATFORM, base::Value(true), nullptr);
     provider_.UpdateChromePolicy(policies);

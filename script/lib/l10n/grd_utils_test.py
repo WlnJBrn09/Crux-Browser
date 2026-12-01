@@ -19,19 +19,19 @@ import tempfile
 import unittest
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-BRAVE_SOURCE_ROOT = os.path.dirname(
+CRUX_SOURCE_ROOT = os.path.dirname(
     os.path.dirname(os.path.dirname(SCRIPT_DIR))
 )
-SRC_SOURCE_ROOT = os.path.dirname(BRAVE_SOURCE_ROOT)
+SRC_SOURCE_ROOT = os.path.dirname(CRUX_SOURCE_ROOT)
 
-sys.path.insert(0, os.path.join(BRAVE_SOURCE_ROOT, 'script'))
+sys.path.insert(0, os.path.join(CRUX_SOURCE_ROOT, 'script'))
 sys.path.insert(0, os.path.join(SRC_SOURCE_ROOT, 'tools/grit/grit/extern'))
 
 # pylint: disable=wrong-import-position
 import lxml.etree  # pylint: disable=import-error
 from lib.l10n.grd_utils import (
-    braveify_grd_text,
-    braveify_language_forms,
+    cruxify_grd_text,
+    cruxify_language_forms,
     update_xtbs_locally,
 )
 
@@ -74,7 +74,7 @@ class UpdateXtbsLocallyTest(unittest.TestCase):
     def setUp(self):
         self.src_root = tempfile.mkdtemp()
         self.addCleanup(shutil.rmtree, self.src_root)
-        self.brave_root = os.path.join(self.src_root, 'brave')
+        self.crux_root = os.path.join(self.src_root, 'crux')
 
     def write(self, path, content):
         os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -101,11 +101,11 @@ class UpdateXtbsLocallyTest(unittest.TestCase):
                 ('IDS_OTHER', 'Other'),
             ],
         )
-        brave_grd = self.write_grd(
-            self.brave_root,
+        crux_grd = self.write_grd(
+            self.crux_root,
             [
-                ('IDS_REMOVE_CHROMIUM', 'Remove from Brave'),
-                ('IDS_REMOVE_CHROME', 'Remove from Brave'),
+                ('IDS_REMOVE_CHROMIUM', 'Remove from Crux'),
+                ('IDS_REMOVE_CHROME', 'Remove from Crux'),
                 ('IDS_OTHER', 'Other'),
             ],
         )
@@ -118,8 +118,8 @@ class UpdateXtbsLocallyTest(unittest.TestCase):
             )
         }
         self.assertEqual(len(set(chromium_ids.values())), 3)
-        brave_id = fingerprint(brave_grd, 'IDS_REMOVE_CHROMIUM')
-        self.assertEqual(brave_id, fingerprint(brave_grd, 'IDS_REMOVE_CHROME'))
+        crux_id = fingerprint(crux_grd, 'IDS_REMOVE_CHROMIUM')
+        self.assertEqual(crux_id, fingerprint(crux_grd, 'IDS_REMOVE_CHROME'))
 
         translations = '\n'.join(
             [
@@ -135,42 +135,42 @@ class UpdateXtbsLocallyTest(unittest.TestCase):
             os.path.join(self.src_root, 'strings', 'test_strings_fr.xtb'),
             XTB_TEMPLATE.format(translations=translations),
         )
-        brave_xtb = os.path.join(
-            self.brave_root, 'strings', 'test_strings_fr.xtb'
+        crux_xtb = os.path.join(
+            self.crux_root, 'strings', 'test_strings_fr.xtb'
         )
-        self.write(brave_xtb, XTB_TEMPLATE.format(translations=''))
+        self.write(crux_xtb, XTB_TEMPLATE.format(translations=''))
 
-        update_xtbs_locally(brave_grd, self.brave_root, None)
+        update_xtbs_locally(crux_grd, self.crux_root, None)
 
-        with open(brave_xtb, encoding='utf-8') as f:
+        with open(crux_xtb, encoding='utf-8') as f:
             result = f.read()
         ids = re.findall(r'<translation id="(\d+)"', result)
         self.assertEqual(len(ids), len(set(ids)))
-        self.assertEqual(ids.count(brave_id), 1)
-        self.assertIn('Supprimer de Brave', result)
+        self.assertEqual(ids.count(crux_id), 1)
+        self.assertIn('Supprimer de Crux', result)
         self.assertNotIn('Retirer de', result)
         self.assertIn('Autre', result)
 
 
-class BraveifyLanguageFormsTest(unittest.TestCase):
-    def braveify(self, lang, text):
+class CruxifyLanguageFormsTest(unittest.TestCase):
+    def cruxify(self, lang, text):
         node = lxml.etree.fromstring(f'<translation>{text}</translation>')
-        braveify_language_forms(node, lang)
+        cruxify_language_forms(node, lang)
         return node.text
 
     def test_replaces_declined_and_mistyped_forms(self):
         self.assertEqual(
-            self.braveify('sl', 'Prilagajanje Brave Chroma'),
-            'Prilagajanje Brave',
+            self.cruxify('sl', 'Prilagajanje Crux Chroma'),
+            'Prilagajanje Crux',
         )
         self.assertEqual(
-            self.braveify('sl', 'Chromov predlog'), 'Braveov predlog'
+            self.cruxify('sl', 'Chromov predlog'), 'Cruxov predlog'
         )
-        self.assertEqual(self.braveify('cs', 'funkce Chromu.'), 'funkce Brave.')
-        self.assertEqual(self.braveify('fa', 'کنید chrome را'), 'کنید Brave را')
+        self.assertEqual(self.cruxify('cs', 'funkce Chromu.'), 'funkce Crux.')
+        self.assertEqual(self.cruxify('fa', 'کنید chrome را'), 'کنید Crux را')
 
     def test_replaces_chrome_at_end_of_sentence(self):
-        self.assertEqual(self.braveify('fa', 'کنید chrome.'), 'کنید Brave.')
+        self.assertEqual(self.cruxify('fa', 'کنید chrome.'), 'کنید Crux.')
 
     def test_leaves_chrome_urls_alone(self):
         for text in (
@@ -180,31 +180,31 @@ class BraveifyLanguageFormsTest(unittest.TestCase):
             'chrome.google.com',
             'chrome.exe',
         ):
-            self.assertEqual(self.braveify('fa', text), text)
-        self.assertEqual(self.braveify('ky', '\u0421hrome\'ду'), "Brave'ду")
+            self.assertEqual(self.cruxify('fa', text), text)
+        self.assertEqual(self.cruxify('ky', '\u0421hrome\'ду'), "Crux'ду")
 
     def test_leaves_other_locales_alone(self):
-        self.assertEqual(self.braveify('de', 'Chroma Chromu'), 'Chroma Chromu')
+        self.assertEqual(self.cruxify('de', 'Chroma Chromu'), 'Chroma Chromu')
 
 
-class BraveifyKeepGoogleTest(unittest.TestCase):
+class CruxifyKeepGoogleTest(unittest.TestCase):
     def test_keeps_localized_google_service_names(self):
         for text in ('Google 월렛에서', 'Carteira do Google', 'Google 相册'):
-            self.assertEqual(braveify_grd_text(text, True, True, True), text)
+            self.assertEqual(cruxify_grd_text(text, True, True, True), text)
 
     def test_still_replaces_chrome_when_keeping_google(self):
         self.assertEqual(
-            braveify_grd_text('Google 월렛, Chrome', True, True, True),
-            'Google 월렛, Brave',
+            cruxify_grd_text('Google 월렛, Chrome', True, True, True),
+            'Google 월렛, Crux',
         )
 
     def test_replaces_google_by_default(self):
         self.assertEqual(
-            braveify_grd_text('Carteira do Google', True, True),
-            'Carteira do Brave',
+            cruxify_grd_text('Carteira do Google', True, True),
+            'Carteira do Crux',
         )
         self.assertEqual(
-            braveify_grd_text('Google Play', True, True), 'Google Play'
+            cruxify_grd_text('Google Play', True, True), 'Google Play'
         )
 
 

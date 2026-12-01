@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_P3A_STAR_RANDOMNESS_META_H_
-#define BRAVE_COMPONENTS_P3A_STAR_RANDOMNESS_META_H_
+#ifndef CRUX_COMPONENTS_P3A_STAR_RANDOMNESS_META_H_
+#define CRUX_COMPONENTS_P3A_STAR_RANDOMNESS_META_H_
 
 #include <memory>
 #include <optional>
@@ -16,9 +16,9 @@
 #include "base/memory/weak_ptr.h"
 #include "base/time/time.h"
 #include "base/timer/timer.h"
-#include "brave/components/p3a/constellation/rs/cxx/src/lib.rs.h"
-#include "brave/components/p3a/metric_log_type.h"
-#include "brave/components/p3a/p3a_config.h"
+#include "crux/components/p3a/constellation/rs/cxx/src/lib.rs.h"
+#include "crux/components/p3a/metric_log_type.h"
+#include "crux/components/p3a/p3a_config.h"
 #include "net/base/hash_value.h"
 #include "third_party/rust/cxx/v1/cxx.h"
 
@@ -127,4 +127,4 @@ class StarRandomnessMeta {
 
 }  // namespace p3a
 
-#endif  // BRAVE_COMPONENTS_P3A_STAR_RANDOMNESS_META_H_
+#endif  // CRUX_COMPONENTS_P3A_STAR_RANDOMNESS_META_H_

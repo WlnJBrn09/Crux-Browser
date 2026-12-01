@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_NTP_BACKGROUND_NEW_TAB_TAKEOVER_INFOBAR_DELEGATE_H_
-#define BRAVE_BROWSER_NTP_BACKGROUND_NEW_TAB_TAKEOVER_INFOBAR_DELEGATE_H_
+#ifndef CRUX_BROWSER_NTP_BACKGROUND_NEW_TAB_TAKEOVER_INFOBAR_DELEGATE_H_
+#define CRUX_BROWSER_NTP_BACKGROUND_NEW_TAB_TAKEOVER_INFOBAR_DELEGATE_H_
 
 #include <string>
 
 #include "base/memory/raw_ptr.h"
-#include "brave/components/infobars/core/brave_confirm_infobar_delegate.h"
+#include "crux/components/infobars/core/crux_confirm_infobar_delegate.h"
 #include "components/infobars/core/infobar_delegate.h"
 #include "ui/base/mojom/window_open_disposition.mojom-forward.h"
 
@@ -26,7 +26,7 @@ class ImageModel;
 
 namespace ntp_background_images {
 
-class NewTabTakeoverInfoBarDelegate : public BraveConfirmInfoBarDelegate {
+class NewTabTakeoverInfoBarDelegate : public CruxConfirmInfoBarDelegate {
  public:
   explicit NewTabTakeoverInfoBarDelegate(PrefService* prefs);
 
@@ -51,7 +51,7 @@ class NewTabTakeoverInfoBarDelegate : public BraveConfirmInfoBarDelegate {
   bool LinkClicked(ui::mojom::WindowOpenDisposition disposition) override;
   void InfoBarDismissed() override;
 
-  // BraveConfirmInfoBarDelegate:
+  // CruxConfirmInfoBarDelegate:
   bool ShouldSupportMultiLine() const override;
 
  private:
@@ -60,4 +60,4 @@ class NewTabTakeoverInfoBarDelegate : public BraveConfirmInfoBarDelegate {
 
 }  // namespace ntp_background_images
 
-#endif  // BRAVE_BROWSER_NTP_BACKGROUND_NEW_TAB_TAKEOVER_INFOBAR_DELEGATE_H_
+#endif  // CRUX_BROWSER_NTP_BACKGROUND_NEW_TAB_TAKEOVER_INFOBAR_DELEGATE_H_

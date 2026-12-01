@@ -3,20 +3,20 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_TOOLBAR_WALLET_BUTTON_NOTIFICATION_SOURCE_H_
-#define BRAVE_BROWSER_UI_VIEWS_TOOLBAR_WALLET_BUTTON_NOTIFICATION_SOURCE_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_TOOLBAR_WALLET_BUTTON_NOTIFICATION_SOURCE_H_
+#define CRUX_BROWSER_UI_VIEWS_TOOLBAR_WALLET_BUTTON_NOTIFICATION_SOURCE_H_
 
 #include <optional>
 
 #include "base/memory/weak_ptr.h"
-#include "brave/components/brave_wallet/browser/keyring_service_observer_base.h"
-#include "brave/components/brave_wallet/browser/tx_service.h"
-#include "brave/components/brave_wallet/common/brave_wallet.mojom.h"
+#include "crux/components/crux_wallet/browser/keyring_service_observer_base.h"
+#include "crux/components/crux_wallet/browser/tx_service.h"
+#include "crux/components/crux_wallet/common/crux_wallet.mojom.h"
 #include "chrome/browser/profiles/profile.h"
 #include "components/prefs/pref_service.h"
 #include "mojo/public/cpp/bindings/receiver.h"
 
-namespace brave_wallet {
+namespace crux_wallet {
 
 using WalletButtonNotificationSourceCallback =
     base::RepeatingCallback<void(bool /* show suggest */,
@@ -70,6 +70,6 @@ class WalletButtonNotificationSource : mojom::TxServiceObserver,
   base::WeakPtrFactory<WalletButtonNotificationSource> weak_ptr_factory_{this};
 };
 
-}  // namespace brave_wallet
+}  // namespace crux_wallet
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_TOOLBAR_WALLET_BUTTON_NOTIFICATION_SOURCE_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_TOOLBAR_WALLET_BUTTON_NOTIFICATION_SOURCE_H_

@@ -1,6 +1,6 @@
 # browser/history_embeddings/
 
-Brave's local embedder for history embeddings (semantic history search).
+Crux's local embedder for history embeddings (semantic history search).
 
 ## Overview
 
@@ -11,20 +11,20 @@ its `service_remote_` to a `PassageEmbeddingsService`
 upstream-owned `SchedulingEmbedder` drives the job queue and calls into that
 service.
 
-Brave keeps that sandboxed-utility architecture but swaps the model and the
-executor: `BravePassageEmbeddingsServiceController` subclasses
+Crux keeps that sandboxed-utility architecture but swaps the model and the
+executor: `CruxPassageEmbeddingsServiceController` subclasses
 `PassageEmbeddingsServiceController` and launches the real utility via its
 `LitertServiceLauncher`. Inside the utility, a chromium_src override of
 `PassageEmbedderImpl::BuildExecutionTask` runs EmbeddingGemma natively through
 LiteRT's `CompiledModel`
-([`//brave/services/passage_embeddings:litert_model_runner`](../../services/passage_embeddings/))
+([`//crux/services/passage_embeddings:litert_model_runner`](../../services/passage_embeddings/))
 instead of upstream's TFLite executor. The upstream `SchedulingEmbedder`
 (priority re-sort, partial-progress resumption, performance-scenario awareness)
 is unchanged.
 
 The EmbeddingGemma model (`model.tflite` plus its SentencePiece tokenizer) is
 delivered by the local AI component updater and resolved from the component's
-`litert/` subdir; Brave does not use the `optimization_guide` TFLite model.
+`litert/` subdir; Crux does not use the `optimization_guide` TFLite model.
 
 The upstream extraction pipeline is enabled by chromium_src overrides of
 `OptimizationGuideKeyedServiceFactory`, `PageContentAnnotationsServiceFactory`,
@@ -36,14 +36,14 @@ of the upstream feature flags.
 Two prefs gate the feature, via the `IsHistoryEmbeddings*` overrides in
 [`chromium_src/.../history_embeddings_utils.cc`](../../chromium_src/chrome/browser/history_embeddings/history_embeddings_utils.cc):
 
-- **`kBraveLocalAIEnabled`** — local-state master switch (Brave Origin "Local
+- **`kCruxLocalAIEnabled`** — local-state master switch (Crux Origin "Local
   AI"); gates `IsHistoryEmbeddingsFeatureEnabled()`.
-- **`kBraveHistoryEmbeddingsEnabled`** — per-profile "Semantic history search"
-  toggle in brave://settings/privacy; gates
+- **`kCruxHistoryEmbeddingsEnabled`** — per-profile "Semantic history search"
+  toggle in crux://settings/privacy; gates
   `IsHistoryEmbeddingsEnabledForProfile()`.
 
 Whenever either pref leaves the feature unavailable, the Tab Focus page-content
-opt-in (`kBraveAIChatTabOrganizationSendPageContent`) is cleared, so turning
+opt-in (`kCruxAIChatTabOrganizationSendPageContent`) is cleared, so turning
 Semantic History Search back on needs a fresh opt-in rather than silently
 resuming on withdrawn consent.
 
@@ -53,15 +53,15 @@ build without `PassageEmbedderModelObserverFactory`, so
 [`chromium_src/.../passage_embedder_model_observer_factory.cc`](../../chromium_src/chrome/browser/passage_embeddings/passage_embedder_model_observer_factory.cc)
 gates that one shared dependency on `IsHistoryEmbeddingsEnabledForProfile()` —
 toggle off ⇒ neither service is built ⇒ no embedder. (Its other upstream gates,
-`kPassageEmbedder`/`kPermissionsAIv4`, are disabled in Brave.) Applied at
+`kPassageEmbedder`/`kPermissionsAIv4`, are disabled in Crux.) Applied at
 service creation, so changes take effect on restart.
 
 Because of that, the gate reads the setting through
-[`BraveHistoryEmbeddingsStatus`](brave_history_embeddings_status.h), which
+[`CruxHistoryEmbeddingsStatus`](crux_history_embeddings_status.h), which
 captures it as profile user data at profile setup — so the value the services
 were built with is available for the rest of the session. Both consumers of that
 value read it from `loadTimeData`: the settings page shows its "Relaunch" button
-while the toggle differs from it, and brave://history swaps upstream's
+while the toggle differs from it, and crux://history swaps upstream's
 `enableHistoryEmbeddings` for it
 ([`chromium_src/.../history_ui.cc`](../../chromium_src/chrome/browser/ui/webui/history/history_ui.cc))
 so the semantic search input appears only once there is an index behind it.
@@ -71,7 +71,7 @@ so the semantic search input appears only once there is an index behind it.
 The EmbeddingGemma component is shared by every profile, so it is registered for
 download only while at least one profile has Semantic history search on. Each
 loaded profile records its setting by base name in the local-state list
-`kHistoryEmbeddingsEnabledProfiles` (see `BraveHistoryEmbeddingsStatus`), so a
+`kHistoryEmbeddingsEnabledProfiles` (see `CruxHistoryEmbeddingsStatus`), so a
 profile that is not loaded still keeps the model. Turning the setting on or off
 updates the list right away, so the model is downloaded or removed without the
 relaunch the embedding services wait for. A profile deleted in an earlier
@@ -81,7 +81,7 @@ turned off.
 
 `SchedulingEmbedder` waits for `EmbedderMetadataUpdated` before it dispatches
 any work, and the base controller opens the model files the paths point at.
-Brave's model is delivered by the local AI component updater, so the controller
+Crux's model is delivered by the local AI component updater, so the controller
 observes `LocalModelsUpdaterState`: when the EmbeddingGemma component is
 installed, `OnLocalModelsReady` loads the component's `litert/` subdir with
 `optimization_guide::LoadAndVerifyModelInfoOffThread` and hands the resulting
@@ -95,23 +95,23 @@ That subdir is a model dir in optimization guide's own layout — `model.tflite`
 component that ships none of this loads as no model rather than failing later,
 and bumping the version in `model-info.pb` is what makes `SqlDatabase` re-embed
 stored history rather than mix vector spaces. The file is generated in
-[`brave/leo-local-models`](https://github.com/brave/leo-local-models).
+[`crux/leo-local-models`](https://github.com/brave/leo-local-models).
 
 ## Key Files
 
-- **`brave_history_embeddings_status.{h,cc}`** — Profile user data holding the
+- **`crux_history_embeddings_status.{h,cc}`** — Profile user data holding the
   Semantic history search setting the embedding services were built with. The
   passage embedder gate reads through it, and the settings toggle compares
   against it to tell whether the setting is waiting on a relaunch (see "Enabling
   / the Semantic history search setting" above). Also clears the Tab Focus
   page-content opt-in whenever the feature becomes unavailable.
 
-- **`brave_passage_embeddings_service_controller.{h,cc}`** — Singleton subclass
+- **`crux_passage_embeddings_service_controller.{h,cc}`** — Singleton subclass
   of `PassageEmbeddingsServiceController`. Provides `LitertServiceLauncher`,
   which launches the real sandboxed Passage Embeddings utility process. Observes
   `LocalModelsUpdaterState` and loads the component's `litert/` model dir in
   `OnLocalModelsReady`, and ignores `optimization_guide` model updates
-  (`MaybeUpdateModelInfo`) since Brave doesn't use that model — the component's
+  (`MaybeUpdateModelInfo`) since Crux doesn't use that model — the component's
   own `ModelInfo` reaches the base implementation directly. `GetEmbeddings` is
   the base implementation: the upstream launch + `LoadModels` flow opens the
   model files and drives the embedder in the utility.
@@ -131,7 +131,7 @@ stored history rather than mix vector spaces. The file is generated in
 ## The LiteRT embedder
 
 The native embedder lives in
-[`//brave/services/passage_embeddings`](../../services/passage_embeddings/) and
+[`//crux/services/passage_embeddings`](../../services/passage_embeddings/) and
 runs inside the sandboxed utility, wired in by
 [`chromium_src/services/passage_embeddings/passage_embedder_impl.cc`](../../chromium_src/services/passage_embeddings/passage_embedder_impl.cc):
 its `BuildExecutionTask` override builds a `LitertModelRunner` from the loaded
@@ -142,10 +142,10 @@ utility through the standard `LoadModels` mojo call.
 
 ## Related Files
 
-- **`components/history_embeddings/content/brave_history_embeddings_service.h`**
+- **`components/history_embeddings/content/crux_history_embeddings_service.h`**
   — Template wrapping `ChromeHistoryEmbeddingsService` that overrides
   `OnPassageVisibilityCalculated` to synthesize passing visibility scores, since
-  Brave doesn't use `PageContentAnnotationsService` for content visibility
+  Crux doesn't use `PageContentAnnotationsService` for content visibility
   filtering.
 
 - **`chromium_src/chrome/browser/passage_embeddings/passage_embedder_model_observer_factory.cc`**
@@ -154,17 +154,17 @@ utility through the standard `LoadModels` mojo call.
   "Enabling / the Semantic history search setting" above).
 
 - **`rewrite/chrome/browser/history_embeddings/history_embeddings_service_factory.cc.yaml`**
-  — Plaster to use `BravePassageEmbeddingsServiceController` and
-  `BraveHistoryEmbeddingsService`.
+  — Plaster to use `CruxPassageEmbeddingsServiceController` and
+  `CruxHistoryEmbeddingsService`.
 
 - **`chromium_src/services/passage_embeddings/passage_embedder_impl.cc`** —
   Injects the LiteRT runner at the top of
   `PassageEmbedderImpl::BuildExecutionTask` (via a
-  `BRAVE_PASSAGE_EMBEDDER_IMPL_BUILD_EXECUTION_TASK` macro), so the sandboxed
+  `CRUX_PASSAGE_EMBEDDER_IMPL_BUILD_EXECUTION_TASK` macro), so the sandboxed
   utility runs EmbeddingGemma on LiteRT instead of upstream's TFLite executor.
 
 - **`chromium_src/chrome/browser/ui/webui/history/history_ui.cc`** — Swaps
-  brave://history's `enableHistoryEmbeddings` for the session-captured value, so
+  crux://history's `enableHistoryEmbeddings` for the session-captured value, so
   the semantic search input tracks the index rather than the live pref.
 
 - **`chromium_src/chrome/browser/page_content_annotations/`** — Factory

@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/new_tab/new_tab_shows_navigation_throttle.h"
+#include "crux/browser/new_tab/new_tab_shows_navigation_throttle.h"
 
 #include <string>
 
 #include "base/functional/bind.h"
 #include "base/task/sequenced_task_runner.h"
-#include "brave/browser/new_tab/new_tab_shows_options.h"
+#include "crux/browser/new_tab/new_tab_shows_options.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/search/search.h"
 #include "content/public/browser/browser_context.h"
@@ -41,11 +41,11 @@ NewTabShowsNavigationThrottle::WillStartRequest() {
   auto* web_contents = navigation_handle()->GetWebContents();
   auto* context = web_contents->GetBrowserContext();
   Profile* profile = Profile::FromBrowserContext(context);
-  if (brave::ShouldUseNewTabURLForNewTab(profile)) {
+  if (crux::ShouldUseNewTabURLForNewTab(profile)) {
     return content::NavigationThrottle::PROCEED;
   }
 
-  new_tab_options_url_ = brave::GetNewTabPageURL(profile);
+  new_tab_options_url_ = crux::GetNewTabPageURL(profile);
   base::SequencedTaskRunner::GetCurrentDefault()->PostTask(
       FROM_HERE,
       base::BindOnce(&NewTabShowsNavigationThrottle::LoadNewTabOptionsURL,

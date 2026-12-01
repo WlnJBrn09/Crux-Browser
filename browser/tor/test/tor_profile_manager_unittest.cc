@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/tor/tor_profile_manager.h"
+#include "crux/browser/tor/tor_profile_manager.h"
 
 #include <memory>
 
 #include "base/memory/raw_ptr.h"
 #include "base/test/bind.h"
-#include "brave/browser/tor/tor_profile_service_factory.h"
-#include "brave/components/constants/pref_names.h"
+#include "crux/browser/tor/tor_profile_service_factory.h"
+#include "crux/components/constants/pref_names.h"
 #include "chrome/browser/devtools/devtools_window.h"
 #include "chrome/browser/media/router/media_router_feature.h"
 #include "chrome/browser/permissions/permission_decision_auto_blocker_factory.h"

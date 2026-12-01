@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_SKUS_BROWSER_TEST_FAKE_SKUS_SERVICE_H_
-#define BRAVE_COMPONENTS_SKUS_BROWSER_TEST_FAKE_SKUS_SERVICE_H_
+#ifndef CRUX_COMPONENTS_SKUS_BROWSER_TEST_FAKE_SKUS_SERVICE_H_
+#define CRUX_COMPONENTS_SKUS_BROWSER_TEST_FAKE_SKUS_SERVICE_H_
 
 #include <string>
 
-#include "brave/components/skus/common/skus_sdk.mojom.h"
+#include "crux/components/skus/common/skus_sdk.mojom.h"
 #include "mojo/public/cpp/bindings/pending_remote.h"
 #include "mojo/public/cpp/bindings/receiver.h"
 
@@ -64,4 +64,4 @@ class FakeSkusService : public skus::mojom::SkusService {
 
 }  // namespace skus
 
-#endif  // BRAVE_COMPONENTS_SKUS_BROWSER_TEST_FAKE_SKUS_SERVICE_H_
+#endif  // CRUX_COMPONENTS_SKUS_BROWSER_TEST_FAKE_SKUS_SERVICE_H_

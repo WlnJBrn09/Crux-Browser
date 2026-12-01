@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/browser_commands.h"
+#include "crux/browser/ui/browser_commands.h"
 
 #include <algorithm>
 #include <memory>
@@ -26,30 +26,30 @@
 #include "base/strings/stringprintf.h"
 #include "base/strings/utf_string_conversions.h"
 #include "base/time/time.h"
-#include "brave/app/brave_command_ids.h"
-#include "brave/browser/brave_shields/brave_shields_tab_helper.h"
-#include "brave/browser/debounce/debounce_service_factory.h"
-#include "brave/browser/ui/bookmark/brave_bookmark_prefs.h"
-#include "brave/browser/ui/focus_mode/focus_mode_controller.h"
-#include "brave/browser/ui/omnibox/clean_link_utils.h"
-#include "brave/browser/ui/sidebar/sidebar_service_factory.h"
-#include "brave/browser/ui/sidebar/sidebar_utils.h"
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
-#include "brave/browser/ui/tabs/brave_tab_strip_model.h"
-#include "brave/browser/ui/tabs/public/closing_last_tab_controller.h"
-#include "brave/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_container_view.h"
-#include "brave/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_region_view.h"
-#include "brave/browser/ui/views/tabs/vertical_tab_utils.h"
-#include "brave/browser/url_sanitizer/url_sanitizer_service_factory.h"
-#include "brave/components/brave_vpn/common/buildflags/buildflags.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/containers/buildflags/buildflags.h"
-#include "brave/components/debounce/core/browser/debounce_service.h"
-#include "brave/components/query_filter/browser/utils.h"
-#include "brave/components/sidebar/browser/sidebar_service.h"
-#include "brave/components/speedreader/common/buildflags/buildflags.h"
-#include "brave/components/tor/buildflags/buildflags.h"
-#include "brave/components/url_sanitizer/core/browser/url_sanitizer_service.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/browser/crux_shields/crux_shields_tab_helper.h"
+#include "crux/browser/debounce/debounce_service_factory.h"
+#include "crux/browser/ui/bookmark/crux_bookmark_prefs.h"
+#include "crux/browser/ui/focus_mode/focus_mode_controller.h"
+#include "crux/browser/ui/omnibox/clean_link_utils.h"
+#include "crux/browser/ui/sidebar/sidebar_service_factory.h"
+#include "crux/browser/ui/sidebar/sidebar_utils.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/browser/ui/tabs/crux_tab_strip_model.h"
+#include "crux/browser/ui/tabs/public/closing_last_tab_controller.h"
+#include "crux/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_container_view.h"
+#include "crux/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_region_view.h"
+#include "crux/browser/ui/views/tabs/vertical_tab_utils.h"
+#include "crux/browser/url_sanitizer/url_sanitizer_service_factory.h"
+#include "crux/components/crux_vpn/common/buildflags/buildflags.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/containers/buildflags/buildflags.h"
+#include "crux/components/debounce/core/browser/debounce_service.h"
+#include "crux/components/query_filter/browser/utils.h"
+#include "crux/components/sidebar/browser/sidebar_service.h"
+#include "crux/components/speedreader/common/buildflags/buildflags.h"
+#include "crux/components/tor/buildflags/buildflags.h"
+#include "crux/components/url_sanitizer/core/browser/url_sanitizer_service.h"
 #include "chrome/browser/bookmarks/bookmark_html_writer.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile.h"
@@ -98,76 +98,76 @@
 #include "url/origin.h"
 
 #if defined(TOOLKIT_VIEWS)
-#include "brave/browser/ui/sidebar/sidebar_controller.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
+#include "crux/browser/ui/sidebar/sidebar_controller.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
 #include "chrome/browser/ui/side_panel/side_panel_entry.h"
 #include "chrome/browser/ui/side_panel/side_panel_entry_id.h"
 #include "chrome/browser/ui/side_panel/side_panel_enums.h"
 #include "chrome/browser/ui/side_panel/side_panel_ui.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET) && defined(TOOLKIT_VIEWS)
-#include "brave/browser/ui/views/toolbar/wallet_button.h"
+#if BUILDFLAG(ENABLE_CRUX_WALLET) && defined(TOOLKIT_VIEWS)
+#include "crux/browser/ui/views/toolbar/wallet_button.h"
 #endif
 
 #if BUILDFLAG(ENABLE_SPEEDREADER)
-#include "brave/browser/speedreader/speedreader_service_factory.h"
-#include "brave/browser/ui/speedreader/speedreader_tab_helper.h"
-#include "brave/components/speedreader/speedreader_service.h"
+#include "crux/browser/speedreader/speedreader_service_factory.h"
+#include "crux/browser/ui/speedreader/speedreader_tab_helper.h"
+#include "crux/components/speedreader/speedreader_service.h"
 #endif
 
 #if BUILDFLAG(ENABLE_TOR)
-#include "brave/browser/tor/tor_profile_manager.h"
-#include "brave/browser/tor/tor_profile_service_factory.h"
-#include "brave/components/tor/tor_profile_service.h"
+#include "crux/browser/tor/tor_profile_manager.h"
+#include "crux/browser/tor/tor_profile_service_factory.h"
+#include "crux/components/tor/tor_profile_service.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
-#include "brave/browser/brave_vpn/brave_vpn_service_factory.h"
-#include "brave/browser/ui/brave_vpn/brave_vpn_controller.h"
-#include "brave/components/brave_vpn/browser/brave_vpn_service.h"
-#include "brave/components/brave_vpn/common/brave_vpn_constants.h"
-#include "brave/components/brave_vpn/common/brave_vpn_utils.h"
-#include "brave/components/brave_vpn/common/pref_names.h"
-#endif  // BUILDFLAG(ENABLE_BRAVE_VPN)
+#if BUILDFLAG(ENABLE_CRUX_VPN)
+#include "crux/browser/crux_vpn/crux_vpn_service_factory.h"
+#include "crux/browser/ui/crux_vpn/crux_vpn_controller.h"
+#include "crux/components/crux_vpn/browser/crux_vpn_service.h"
+#include "crux/components/crux_vpn/common/crux_vpn_constants.h"
+#include "crux/components/crux_vpn/common/crux_vpn_utils.h"
+#include "crux/components/crux_vpn/common/pref_names.h"
+#endif  // BUILDFLAG(ENABLE_CRUX_VPN)
 
-#if BUILDFLAG(ENABLE_BRAVE_VPN_V1) && BUILDFLAG(IS_WIN)
-#include "brave/browser/brave_vpn/win/storage_utils.h"
-#include "brave/browser/brave_vpn/win/wireguard_utils_win.h"
-#endif  // BUILDFLAG(ENABLE_BRAVE_VPN_V1) && BUILDFLAG(IS_WIN)
+#if BUILDFLAG(ENABLE_CRUX_VPN_V1) && BUILDFLAG(IS_WIN)
+#include "crux/browser/crux_vpn/win/storage_utils.h"
+#include "crux/browser/crux_vpn/win/wireguard_utils_win.h"
+#endif  // BUILDFLAG(ENABLE_CRUX_VPN_V1) && BUILDFLAG(IS_WIN)
 
 #if BUILDFLAG(ENABLE_COMMANDER)
-#include "brave/browser/ui/commander/commander_service.h"
-#include "brave/browser/ui/commander/commander_service_factory.h"
+#include "crux/browser/ui/commander/commander_service.h"
+#include "crux/browser/ui/commander/commander_service_factory.h"
 #endif
 
 #if BUILDFLAG(ENABLE_PLAYLIST_WEBUI)
-#include "brave/browser/ui/tabs/public/brave_tab_features.h"
-#include "brave/browser/ui/views/page_action/playlist_page_action_controller.h"
-#include "brave/browser/ui/views/playlist/playlist_bubbles_controller.h"
+#include "crux/browser/ui/tabs/public/crux_tab_features.h"
+#include "crux/browser/ui/views/page_action/playlist_page_action_controller.h"
+#include "crux/browser/ui/views/playlist/playlist_bubbles_controller.h"
 #endif
 
 #if BUILDFLAG(ENABLE_CONTAINERS)
-#include "brave/browser/containers/containers_service_factory.h"
-#include "brave/browser/ui/tabs/public/brave_tab_features.h"
-#include "brave/browser/ui/views/page_action/partitioned_storage_page_action_controller.h"
-#include "brave/components/containers/content/browser/storage_partition_utils.h"
-#include "brave/components/containers/core/browser/containers_service.h"
-#include "brave/components/containers/core/mojom/containers.mojom.h"
+#include "crux/browser/containers/containers_service_factory.h"
+#include "crux/browser/ui/tabs/public/crux_tab_features.h"
+#include "crux/browser/ui/views/page_action/partitioned_storage_page_action_controller.h"
+#include "crux/components/containers/content/browser/storage_partition_utils.h"
+#include "crux/components/containers/core/browser/containers_service.h"
+#include "crux/components/containers/core/mojom/containers.mojom.h"
 #if defined(TOOLKIT_VIEWS)
 #include "chrome/browser/ui/views/frame/browser_view.h"
 #endif
 #endif
 
 #if BUILDFLAG(ENABLE_PSST)
-#include "brave/browser/ui/tabs/public/brave_tab_features.h"
-#include "brave/browser/ui/views/page_action/psst_action_controller.h"
+#include "crux/browser/ui/tabs/public/crux_tab_features.h"
+#include "crux/browser/ui/views/page_action/psst_action_controller.h"
 #include "chrome/browser/ui/views/frame/browser_view.h"
 #endif
 
 using content::WebContents;
 
-namespace brave {
+namespace crux {
 
 namespace {
 
@@ -305,45 +305,45 @@ void MaybeDistillAndShowSpeedreaderBubble(BrowserWindowInterface* browser) {
 #endif  // BUILDFLAG(ENABLE_SPEEDREADER)
 }
 
-void ShowBraveVPNBubble(BrowserWindowInterface* browser) {
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
-  BraveVPNController::From(browser)->ShowBraveVPNBubble();
+void ShowCruxVPNBubble(BrowserWindowInterface* browser) {
+#if BUILDFLAG(ENABLE_CRUX_VPN)
+  CruxVPNController::From(browser)->ShowCruxVPNBubble();
 #endif
 }
 
-void ToggleBraveVPNTrayIcon() {
-#if BUILDFLAG(ENABLE_BRAVE_VPN_V1) && BUILDFLAG(IS_WIN)
-  brave_vpn::EnableVPNTrayIcon(!brave_vpn::IsVPNTrayIconEnabled());
-  if (brave_vpn::IsVPNTrayIconEnabled()) {
-    brave_vpn::wireguard::ShowBraveVpnStatusTrayIcon();
+void ToggleCruxVPNTrayIcon() {
+#if BUILDFLAG(ENABLE_CRUX_VPN_V1) && BUILDFLAG(IS_WIN)
+  crux_vpn::EnableVPNTrayIcon(!crux_vpn::IsVPNTrayIconEnabled());
+  if (crux_vpn::IsVPNTrayIconEnabled()) {
+    crux_vpn::wireguard::ShowCruxVpnStatusTrayIcon();
   }
 #endif
 }
 
-void ToggleBraveVPNButton(BrowserWindowInterface* browser) {
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
+void ToggleCruxVPNButton(BrowserWindowInterface* browser) {
+#if BUILDFLAG(ENABLE_CRUX_VPN)
   auto* prefs = browser->GetProfile()->GetPrefs();
-  const bool show = prefs->GetBoolean(brave_vpn::prefs::kBraveVPNShowButton);
-  prefs->SetBoolean(brave_vpn::prefs::kBraveVPNShowButton, !show);
+  const bool show = prefs->GetBoolean(crux_vpn::prefs::kCruxVPNShowButton);
+  prefs->SetBoolean(crux_vpn::prefs::kCruxVPNShowButton, !show);
 #endif
 }
 
-void OpenBraveVPNUrls(BrowserWindowInterface* browser, int command_id) {
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
+void OpenCruxVPNUrls(BrowserWindowInterface* browser, int command_id) {
+#if BUILDFLAG(ENABLE_CRUX_VPN)
   auto* vpn_service =
-      brave_vpn::BraveVpnServiceFactory::GetForProfile(browser->GetProfile());
+      crux_vpn::CruxVpnServiceFactory::GetForProfile(browser->GetProfile());
   CHECK(vpn_service);
   std::string target_url;
   switch (command_id) {
-    case IDC_SEND_BRAVE_VPN_FEEDBACK:
-      target_url = brave_vpn::kFeedbackUrl;
+    case IDC_SEND_CRUX_VPN_FEEDBACK:
+      target_url = crux_vpn::kFeedbackUrl;
       break;
-    case IDC_ABOUT_BRAVE_VPN:
-      target_url = brave_vpn::kAboutUrl;
+    case IDC_ABOUT_CRUX_VPN:
+      target_url = crux_vpn::kAboutUrl;
       break;
-    case IDC_MANAGE_BRAVE_VPN_PLAN:
+    case IDC_MANAGE_CRUX_VPN_PLAN:
       target_url =
-          brave_vpn::GetManageUrl(vpn_service->GetCurrentEnvironment());
+          crux_vpn::GetManageUrl(vpn_service->GetCurrentEnvironment());
       break;
     default:
       NOTREACHED() << "This should only be called with one of the above VPN "
@@ -367,7 +367,7 @@ void ToggleAIChat(BrowserWindowInterface* browser) {
   ToggleSidePanel(browser, SidePanelEntryId::kChatUI);
 }
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
 void ShowWalletBubble(BrowserWindowInterface* browser) {
 #if defined(TOOLKIT_VIEWS)
   if (auto* wallet_button = WalletButton::From(browser)) {
@@ -389,7 +389,7 @@ void CopySanitizedURL(BrowserWindowInterface* browser, const GURL& url) {
   if (!browser || !browser->GetProfile()) {
     return;
   }
-  GURL sanitized_url = brave::URLSanitizerServiceFactory::GetForBrowserContext(
+  GURL sanitized_url = crux::URLSanitizerServiceFactory::GetForBrowserContext(
                            browser->GetProfile())
                            ->SanitizeURL(url);
 
@@ -422,7 +422,7 @@ GURL GetLinkWithStrictCleaning(Profile* profile, const GURL& url) {
     final_url = filtered_url.value();
   }
   // Sanitize url.
-  return brave::URLSanitizerServiceFactory::GetForBrowserContext(profile)
+  return crux::URLSanitizerServiceFactory::GetForBrowserContext(profile)
       ->SanitizeURL(final_url);
 }
 
@@ -445,8 +445,8 @@ void ToggleWindowTitleVisibilityForVerticalTabs(
     BrowserWindowInterface* browser) {
   auto* prefs = browser->GetProfile()->GetOriginalProfile()->GetPrefs();
   prefs->SetBoolean(
-      brave_tabs::kVerticalTabsShowTitleOnWindow,
-      !prefs->GetBoolean(brave_tabs::kVerticalTabsShowTitleOnWindow));
+      crux_tabs::kVerticalTabsShowTitleOnWindow,
+      !prefs->GetBoolean(crux_tabs::kVerticalTabsShowTitleOnWindow));
 }
 
 void ToggleVerticalTabStrip(BrowserWindowInterface* browser) {
@@ -457,30 +457,30 @@ void ToggleVerticalTabStrip(BrowserWindowInterface* browser) {
   auto* profile = browser->GetProfile()->GetOriginalProfile();
   auto* prefs = profile->GetPrefs();
   const bool was_using_vertical_tab_strip =
-      prefs->GetBoolean(brave_tabs::kVerticalTabsEnabled);
-  prefs->SetBoolean(brave_tabs::kVerticalTabsEnabled,
+      prefs->GetBoolean(crux_tabs::kVerticalTabsEnabled);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsEnabled,
                     !was_using_vertical_tab_strip);
 }
 
 void ToggleVerticalTabStripFloatingMode(BrowserWindowInterface* browser) {
   auto* prefs = browser->GetProfile()->GetOriginalProfile()->GetPrefs();
   prefs->SetBoolean(
-      brave_tabs::kVerticalTabsFloatingEnabled,
-      !prefs->GetBoolean(brave_tabs::kVerticalTabsFloatingEnabled));
+      crux_tabs::kVerticalTabsFloatingEnabled,
+      !prefs->GetBoolean(crux_tabs::kVerticalTabsFloatingEnabled));
 }
 
 void ToggleVerticalTabStripExpanded(BrowserWindowInterface* browser) {
   auto* prefs = browser->GetProfile()->GetPrefs();
   bool expanded_state_per_window =
-      prefs->GetBoolean(brave_tabs::kVerticalTabsExpandedStatePerWindow);
+      prefs->GetBoolean(crux_tabs::kVerticalTabsExpandedStatePerWindow);
   // Toggle preference if all tabs share the same state (derived from prefs)
   if (!expanded_state_per_window) {
-    prefs->SetBoolean(brave_tabs::kVerticalTabsCollapsed,
-                      !prefs->GetBoolean(brave_tabs::kVerticalTabsCollapsed));
+    prefs->SetBoolean(crux_tabs::kVerticalTabsCollapsed,
+                      !prefs->GetBoolean(crux_tabs::kVerticalTabsCollapsed));
     return;
   }
   // Otherwise, retrieve current vertical tab strip region view
-  auto* browser_view = BraveBrowserView::GetBrowserViewForBrowser(browser);
+  auto* browser_view = CruxBrowserView::GetBrowserViewForBrowser(browser);
   if (!browser_view) {
     return;
   }
@@ -569,13 +569,13 @@ void ToggleShieldsEnabled(BrowserWindowInterface* browser) {
   if (!contents) {
     return;
   }
-  auto* shields = brave_shields::BraveShieldsTabHelper::From(
+  auto* shields = crux_shields::CruxShieldsTabHelper::From(
       tabs::TabInterface::MaybeGetFromContents(contents));
   if (!shields) {
     return;
   }
 
-  shields->SetBraveShieldsEnabled(!shields->IsBraveShieldsEnabled());
+  shields->SetCruxShieldsEnabled(!shields->IsCruxShieldsEnabled());
 }
 
 void ToggleJavascriptEnabled(BrowserWindowInterface* browser) {
@@ -587,7 +587,7 @@ void ToggleJavascriptEnabled(BrowserWindowInterface* browser) {
   if (!contents) {
     return;
   }
-  auto* shields = brave_shields::BraveShieldsTabHelper::From(
+  auto* shields = crux_shields::CruxShieldsTabHelper::From(
       tabs::TabInterface::MaybeGetFromContents(contents));
   if (!shields) {
     return;
@@ -614,7 +614,7 @@ void ShowPlaylistBubble(BrowserWindowInterface* browser) {
   }
 
   if (auto* controller =
-          tabs::BraveTabFeatures::FromTabFeatures(tab->GetTabFeatures())
+          tabs::CruxTabFeatures::FromTabFeatures(tab->GetTabFeatures())
               ->playlist_page_action_controller()) {
     controller->ShowBubble(
         playlist::PlaylistBubblesController::BubbleType::kInfer);
@@ -799,7 +799,7 @@ void CloseUngroupedTabs(BrowserWindowInterface* browser) {
   if (!browser) {
     return;
   }
-  auto* tsm = static_cast<BraveTabStripModel*>(browser->tab_strip_model());
+  auto* tsm = static_cast<CruxTabStripModel*>(browser->tab_strip_model());
   CHECK(tsm);
 
   std::vector<int> indices;
@@ -822,7 +822,7 @@ void CloseTabsNotInCurrentGroup(BrowserWindowInterface* browser) {
     return;
   }
 
-  auto* tsm = static_cast<BraveTabStripModel*>(browser->tab_strip_model());
+  auto* tsm = static_cast<CruxTabStripModel*>(browser->tab_strip_model());
   CHECK(tsm);
 
   auto group_id = tsm->GetTabGroupForTab(tsm->active_index());
@@ -858,7 +858,7 @@ void CloseGroup(BrowserWindowInterface* browser) {
 }
 
 bool CanBringAllTabs(BrowserWindowInterface* browser) {
-  if (!base::FeatureList::IsEnabled(tabs::kBraveBringAllTabsToThisWindow)) {
+  if (!base::FeatureList::IsEnabled(tabs::kCruxBringAllTabsToThisWindow)) {
     return false;
   }
 
@@ -895,9 +895,9 @@ void BringAllTabs(BrowserWindowInterface* browser) {
   std::stack<std::unique_ptr<tabs::TabModel>> detached_unpinned_tabs;
 
   const bool shared_pinned_tab_enabled =
-      base::FeatureList::IsEnabled(tabs::kBraveSharedPinnedTabs) &&
+      base::FeatureList::IsEnabled(tabs::kCruxSharedPinnedTabs) &&
       browser->GetProfile()->GetPrefs()->GetBoolean(
-          brave_tabs::kSharedPinnedTab);
+          crux_tabs::kSharedPinnedTab);
 
   base::flat_set<BrowserWindowInterface*> browsers_to_close;
   std::ranges::for_each(browsers, [&detached_pinned_tabs,
@@ -1011,7 +1011,7 @@ bool HasAnyDuplicateTabs(BrowserWindowInterface* browser) {
 }
 
 void CloseAllDuplicateTabs(BrowserWindowInterface* browser) {
-  auto* tsm = static_cast<BraveTabStripModel*>(browser->tab_strip_model());
+  auto* tsm = static_cast<CruxTabStripModel*>(browser->tab_strip_model());
   CHECK(tsm);
 
   base::flat_set<GURL> urls;
@@ -1144,8 +1144,8 @@ void ExportAllBookmarks(BrowserWindowInterface* browser) {
 void ToggleAllBookmarksButtonVisibility(BrowserWindowInterface* browser) {
   auto* prefs = browser->GetProfile()->GetPrefs();
   prefs->SetBoolean(
-      brave::bookmarks::prefs::kShowAllBookmarksButton,
-      !prefs->GetBoolean(brave::bookmarks::prefs::kShowAllBookmarksButton));
+      crux::bookmarks::prefs::kShowAllBookmarksButton,
+      !prefs->GetBoolean(crux::bookmarks::prefs::kShowAllBookmarksButton));
 }
 
 bool CanOpenNewSplitTabsWithSideBySide(BrowserWindowInterface* browser) {
@@ -1195,7 +1195,7 @@ bool IsSplitTabs(BrowserWindowInterface* browser) {
 
 void SplitTabsWithSideBySide(BrowserWindowInterface* browser,
                              split_tabs::SplitTabCreatedSource source) {
-  CHECK(brave::CanSplitTabsWithSideBySide(browser));
+  CHECK(crux::CanSplitTabsWithSideBySide(browser));
 
   auto selected_indices = GetSelectedIndices(browser);
   CHECK(selected_indices.size() == 2);
@@ -1429,13 +1429,13 @@ void OpenContainerMenuOnPageActionView(BrowserWindowInterface* bwi,
     return;
   }
 
-  tabs::BraveTabFeatures* brave_tab_features =
-      tabs::BraveTabFeatures::FromTabFeatures(
+  tabs::CruxTabFeatures* crux_tab_features =
+      tabs::CruxTabFeatures::FromTabFeatures(
           bwi->GetActiveTabInterface()->GetTabFeatures());
-  CHECK(brave_tab_features);
+  CHECK(crux_tab_features);
 
   page_actions::PartitionedStoragePageActionController* const controller =
-      brave_tab_features->partitioned_storage_page_action_controller();
+      crux_tab_features->partitioned_storage_page_action_controller();
   CHECK(controller);
   controller->ExecuteAction(browser_view->toolbar_button_provider(), item);
 #endif
@@ -1452,17 +1452,17 @@ void OpenPsstMenuOnPageActionView(BrowserWindowInterface* bwi,
     return;
   }
 
-  tabs::BraveTabFeatures* brave_tab_features =
-      tabs::BraveTabFeatures::FromTabFeatures(
+  tabs::CruxTabFeatures* crux_tab_features =
+      tabs::CruxTabFeatures::FromTabFeatures(
           bwi->GetActiveTabInterface()->GetTabFeatures());
-  CHECK(brave_tab_features);
+  CHECK(crux_tab_features);
 
   page_actions::PsstActionController* const controller =
-      brave_tab_features->psst_page_action_controller();
+      crux_tab_features->psst_page_action_controller();
   CHECK(controller);
   controller->ExecuteAction(browser_view->toolbar_button_provider(), item,
                             event_flags);
 }
 #endif  // BUILDFLAG(ENABLE_PSST)
 
-}  // namespace brave
+}  // namespace crux

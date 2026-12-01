@@ -5,17 +5,17 @@
 
 #include "third_party/blink/renderer/core/loader/resource/svg_document_resource.h"
 
-#include "brave/components/brave_page_graph/common/buildflags.h"
+#include "crux/components/crux_page_graph/common/buildflags.h"
 #include "third_party/blink/renderer/platform/loader/fetch/resource.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 #define GetResponse() \
   GetResponse();      \
   content_->set_initiator_dom_node_id(Options().initiator_info.dom_node_id)
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 
 #include <third_party/blink/renderer/core/loader/resource/svg_document_resource.cc>
 
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 #undef GetResponse
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)

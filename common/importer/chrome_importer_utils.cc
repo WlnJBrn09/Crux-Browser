@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/common/importer/chrome_importer_utils.h"
+#include "crux/common/importer/chrome_importer_utils.h"
 
 #include <memory>
 #include <optional>
@@ -14,7 +14,7 @@
 #include "base/files/file_util.h"
 #include "base/json/json_reader.h"
 #include "base/values.h"
-#include "brave/common/importer/importer_constants.h"
+#include "crux/common/importer/importer_constants.h"
 #include "components/user_data_importer/common/importer_data_types.h"
 #include "components/webdata/common/webdata_constants.h"
 
@@ -149,7 +149,7 @@ bool CanImportPasswordsForType(user_data_importer::ImporterType type) {
   }
 #endif
 
-  // Brave-to-Brave password import relies on both installations sharing the
+  // Crux-to-Crux password import relies on both installations sharing the
   // same OS keychain entry, which only holds on macOS and Linux. On Windows
   // each installation instead stores its own random key in its own Local
   // State, encrypted with DPAPI (so DPAPI is still in use, just not the way
@@ -157,7 +157,7 @@ bool CanImportPasswordsForType(user_data_importer::ImporterType type) {
   // is unique per installation, the destination cannot decrypt the source's
   // `Login Data`.
 #if BUILDFLAG(IS_WIN)
-  if (type == user_data_importer::TYPE_BRAVE) {
+  if (type == user_data_importer::TYPE_CRUX) {
     return false;
   }
 #endif

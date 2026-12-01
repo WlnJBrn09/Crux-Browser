@@ -55,15 +55,15 @@
     }
   ],
   "options": {
-    "cwd": "${workspaceFolder}/brave",
+    "cwd": "${workspaceFolder}/crux",
     "env": {
-      "PATH": "${workspaceFolder}/brave/vendor/depot_tools:${env:PATH}"
+      "PATH": "${workspaceFolder}/crux/vendor/depot_tools:${env:PATH}"
     }
   },
   "windows": {
     "options": {
       "env": {
-        "PATH": "${workspaceFolder}/brave/vendor/depot_tools;${env:PATH}"
+        "PATH": "${workspaceFolder}/crux/vendor/depot_tools;${env:PATH}"
       }
     }
   },
@@ -71,7 +71,7 @@
     {
       "type": "pickString",
       "id": "chromeOutputDir",
-      "description": "Brave build config:",
+      "description": "Crux build config:",
       "options": ["Component", "Static", "Debug", "Release"]
     },
     {
@@ -128,7 +128,7 @@
           "fileLocation": ["absolute"],
           "pattern": [
             {
-              "regexp": "^Brave\\sBrowser\\sSync\\sERROR"
+              "regexp": "^Crux\\sBrowser\\sSync\\sERROR"
             },
             {
               "regexp": "^(.*)$",
@@ -206,18 +206,18 @@
     //     "command": "${workspaceFolder}/tools/autotest.py -C ${config:chrome.outputDir} --run-all ${fileDirname}"
     //   },
     {
-      "label": "brave_unit_tests",
+      "label": "crux_unit_tests",
       "type": "shell",
       "group": "test",
-      "command": "pnpm run test brave_unit_tests -C ${config:chrome.outputDir}",
+      "command": "pnpm run test crux_unit_tests -C ${config:chrome.outputDir}",
       "presentation": {
         "group": "test",
         "reveal": "never"
       },
-      "detail": "pnpm run test brave_unit_tests",
+      "detail": "pnpm run test crux_unit_tests",
       "problemMatcher": [
         {
-          "owner": "brave_unit_tests",
+          "owner": "crux_unit_tests",
           "fileLocation": ["relative", "${config:chrome.outputDir}"],
           "pattern": [
             {
@@ -233,7 +233,7 @@
           ]
         },
         {
-          "owner": "brave_unit_tests",
+          "owner": "crux_unit_tests",
           "fileLocation": ["relative", "${config:chrome.outputDir}"],
           "pattern": [
             {
@@ -252,18 +252,18 @@
       ]
     },
     {
-      "label": "brave_browser_tests",
+      "label": "crux_browser_tests",
       "type": "shell",
       "group": "test",
-      "command": "pnpm run test brave_browser_tests -C ${config:chrome.outputDir}",
+      "command": "pnpm run test crux_browser_tests -C ${config:chrome.outputDir}",
       "presentation": {
         "group": "test",
         "reveal": "never"
       },
-      "detail": "pnpm run test brave_browser_tests",
+      "detail": "pnpm run test crux_browser_tests",
       "problemMatcher": [
         {
-          "owner": "brave_browser_tests",
+          "owner": "crux_browser_tests",
           "fileLocation": ["relative", "${config:chrome.outputDir}"],
           "pattern": [
             {
@@ -279,7 +279,7 @@
           ]
         },
         {
-          "owner": "brave_browser_tests",
+          "owner": "crux_browser_tests",
           "fileLocation": ["relative", "${config:chrome.outputDir}"],
           "pattern": [
             {

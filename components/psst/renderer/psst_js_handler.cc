@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/psst/renderer/psst_js_handler.h"
+#include "crux/components/psst/renderer/psst_js_handler.h"
 
 #include <optional>
 #include <string>
@@ -17,8 +17,8 @@
 #include "base/strings/strcat.h"
 #include "base/strings/string_util.h"
 #include "base/values.h"
-#include "brave/components/psst/core/common/constants.h"
-#include "brave/gin/converter_specializations.h"
+#include "crux/components/psst/core/common/constants.h"
+#include "crux/gin/converter_specializations.h"
 #include "content/public/renderer/render_frame.h"
 #include "gin/arguments.h"
 #include "gin/converter.h"
@@ -144,7 +144,7 @@ PsstJSHandler::~PsstJSHandler() = default;
 
 // static
 // The script-facing contract is documented in the "Script logging" section of
-// brave/components/psst/README.md.
+// crux/components/psst/README.md.
 void PsstJSHandler::Install(content::RenderFrame* render_frame,
                             v8::Local<v8::Context> context) {
   CHECK(render_frame);

@@ -12,36 +12,36 @@ cargo_crate("lib") {
   crate_name = "hashbrown"
   epoch = "0.16"
   crate_type = "rlib"
-  crate_root = "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/lib.rs"
+  crate_root = "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/lib.rs"
   sources = [
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/control/bitmask.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/control/group/generic.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/control/group/lsx.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/control/group/mod.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/control/group/neon.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/control/group/sse2.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/control/mod.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/control/tag.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/external_trait_impls/mod.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/external_trait_impls/rayon/helpers.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/external_trait_impls/rayon/map.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/external_trait_impls/rayon/mod.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/external_trait_impls/rayon/raw.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/external_trait_impls/rayon/set.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/external_trait_impls/rayon/table.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/external_trait_impls/serde.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/hasher.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/lib.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/macros.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/map.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/raw/alloc.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/raw/mod.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/raw_entry.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/rustc_entry.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/scopeguard.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/set.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/table.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/util.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/control/bitmask.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/control/group/generic.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/control/group/lsx.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/control/group/mod.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/control/group/neon.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/control/group/sse2.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/control/mod.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/control/tag.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/external_trait_impls/mod.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/external_trait_impls/rayon/helpers.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/external_trait_impls/rayon/map.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/external_trait_impls/rayon/mod.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/external_trait_impls/rayon/raw.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/external_trait_impls/rayon/set.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/external_trait_impls/rayon/table.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/external_trait_impls/serde.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/hasher.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/lib.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/macros.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/map.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/raw/alloc.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/raw/mod.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/raw_entry.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/rustc_entry.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/scopeguard.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/set.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/table.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/hashbrown-v0_16/src/util.rs",
   ]
   inputs = []
 
@@ -56,9 +56,9 @@ cargo_crate("lib") {
   allow_unsafe = true
 
   deps = [
-    "//brave/third_party/rust/allocator_api2/v0_2:lib",
-    "//brave/third_party/rust/equivalent/v1:lib",
-    "//brave/third_party/rust/foldhash/v0_2:lib",
+    "//crux/third_party/rust/allocator_api2/v0_2:lib",
+    "//crux/third_party/rust/equivalent/v1:lib",
+    "//crux/third_party/rust/foldhash/v0_2:lib",
   ]
   features = [
     "allocator-api2",

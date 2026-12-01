@@ -3,13 +3,13 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/constants/webui_url_constants.h"
+#include "crux/components/constants/webui_url_constants.h"
 
 // Include password_manager constants before override so we don't override the
 // definition.
 #include "components/password_manager/content/common/web_ui_constants.h"
 
-// Make sure IsUrlEligibleForWebApp also checks for allowed Brave WebUI hosts
+// Make sure IsUrlEligibleForWebApp also checks for allowed Crux WebUI hosts
 #define IsUrlEligibleForWebApp IsUrlEligibleForWebApp_ChromiumImpl
 
 #include <components/webapps/browser/web_app_url_config.cc>

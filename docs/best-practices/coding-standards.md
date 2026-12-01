@@ -108,31 +108,31 @@ void SaveSavingsDaily();
 
 ```cpp
 // ❌ WRONG
-bool IsBraveCommandIds(int id);  // "Ids" is not grammatically correct
+bool IsCruxCommandIds(int id);  // "Ids" is not grammatically correct
 
 // ✅ CORRECT
-bool IsBraveCommandId(int id);
+bool IsCruxCommandId(int id);
 ```
 
 ---
 
 <a id="CS-007"></a>
 
-## ✅ Naming: Only Use `Brave*` Prefix When Overriding Chromium
+## ✅ Naming: Only Use `Crux*` Prefix When Overriding Chromium
 
-**Only add the `Brave*` prefix to class names when overriding or subclassing
-Chromium classes.** For purely Brave-originated code, use the feature name
+**Only add the `Crux*` prefix to class names when overriding or subclassing
+Chromium classes.** For purely Crux-originated code, use the feature name
 directly.
 
 ```cpp
-// ❌ WRONG - Brave prefix on a new Brave-only class
-class BraveWebcompatReporterService { ... };
+// ❌ WRONG - Crux prefix on a new Crux-only class
+class CruxWebcompatReporterService { ... };
 
-// ✅ CORRECT - no prefix needed for Brave-only code
+// ✅ CORRECT - no prefix needed for Crux-only code
 class WebcompatReporterService { ... };
 
-// ✅ CORRECT - Brave prefix when overriding Chromium
-class BraveOmniboxClientImpl : public ChromeOmniboxClient { ... };
+// ✅ CORRECT - Crux prefix when overriding Chromium
+class CruxOmniboxClientImpl : public ChromeOmniboxClient { ... };
 ```
 
 Also: **filename should match the class name.** `WebcompatReporterService` ->
@@ -191,7 +191,7 @@ std::string user_name;
 
 ## ✅ Copyright Rules
 
-**Never copy a Chromium file and use Brave's copyright.** If you copy or derive
+**Never copy a Chromium file and use Crux's copyright.** If you copy or derive
 from Chromium code, you must include their copyright notice. The original year
 should remain unchanged - don't bump existing copyright years.
 
@@ -373,7 +373,7 @@ section, with one labeled group per parent class.** See
 
 ```cpp
 // ✅ CORRECT - one labeled group per parent class
-class BraveAdsService : public KeyedService,
+class CruxAdsService : public KeyedService,
                         public PrefObserver {
  public:
   // KeyedService:
@@ -400,7 +400,7 @@ void RewardsServiceImpl::RecordP3AMetric1() { ... }
 void RewardsServiceImpl::RecordP3AMetric2() { ... }
 
 // ✅ CORRECT - separate helper file
-// brave/browser/p3a/p3a_core_metrics.h
+// crux/browser/p3a/p3a_core_metrics.h
 void RecordRewardsP3A(RewardsService* service);
 ```
 
@@ -417,8 +417,8 @@ of the codebase, not a changelog.
 
 This also covers comments that **justify a design decision the finished code
 already makes self-evident** — including the development process _within the
-same PR_. If password import lived in `BraveImportDataHandler` in one commit and
-moved to `BraveExternalProcessImporterHost` in a later commit, a reader of the
+same PR_. If password import lived in `CruxImportDataHandler` in one commit and
+moved to `CruxExternalProcessImporterHost` in a later commit, a reader of the
 final diff does not need a comment narrating that migration. A comment
 explaining _why the code is structured this way instead of some other way_ only
 makes sense to someone who knows about the "other way" that was considered or
@@ -441,7 +441,7 @@ int ProcessRequest(const GURL& url);
 
 // ❌ WRONG - justifies the structure against an abandoned alternative;
 // the reader doesn't need to know password import used to live elsewhere.
-// Password import is handled by BraveExternalProcessImporterHost in the
+// Password import is handled by CruxExternalProcessImporterHost in the
 // browser process, alongside the utility-process import, so it participates
 // in the same import lifecycle.
 StartPasswordImport();
@@ -495,12 +495,12 @@ file where the feature is defined, not in the `.h` file.**
 // ❌ WRONG - feature comment in .h
 // my_features.h
 // Enables the new tab workaround for flash prevention.
-BASE_DECLARE_FEATURE(kBraveWorkaroundNewWindowFlash);
+BASE_DECLARE_FEATURE(kCruxWorkaroundNewWindowFlash);
 
 // ✅ CORRECT - feature comment in .cc
 // my_features.cc
 // Enables the new tab workaround for flash prevention.
-BASE_FEATURE(kBraveWorkaroundNewWindowFlash, ...);
+BASE_FEATURE(kCruxWorkaroundNewWindowFlash, ...);
 ```
 
 ---
@@ -823,10 +823,10 @@ runtime overrides, use command line switches.
 
 ```cpp
 // ❌ WRONG
-std::string api_url = std::getenv("BRAVE_API_URL");
+std::string api_url = std::getenv("CRUX_API_URL");
 
 // ✅ CORRECT - GN arg with command line override option
-// In BUILD.gn: defines += [ "BRAVE_API_URL=\"$brave_api_url\"" ]
+// In BUILD.gn: defines += [ "CRUX_API_URL=\"$crux_api_url\"" ]
 ```
 
 ---
@@ -879,7 +879,7 @@ purpose and isn't leftover from debugging.
 ## ✅ VLOG Component Name Should Match Directory
 
 **The component name used in VLOG messages should match the component directory
-name** (e.g., `policy` or `brave/components/brave_policy`).
+name** (e.g., `policy` or `crux/components/crux_policy`).
 
 ---
 
@@ -936,7 +936,7 @@ slow operations, add `SCOPED_UMA_HISTOGRAM_TIMER` to measure performance.**
 ```cpp
 void GetUrlCosmeticResourcesOnUI(const GURL& url) {
   SCOPED_UMA_HISTOGRAM_TIMER(
-      "Brave.CosmeticFilters.GetUrlCosmeticResourcesOnUI");
+      "Crux.CosmeticFilters.GetUrlCosmeticResourcesOnUI");
   // ... potentially slow work ...
 }
 ```
@@ -954,12 +954,12 @@ across multiple call sites.
 ```cpp
 // ❌ WRONG - histogram emitted from multiple places
 void OnButtonClicked() {
-  base::UmaHistogramExactLinear("Brave.NTP.CustomizeUsage", 2, 7);
+  base::UmaHistogramExactLinear("Crux.NTP.CustomizeUsage", 2, 7);
 }
 
 // ✅ CORRECT - single emission point via helper
 void RecordNTPCustomizeUsage(NTPCustomizeUsage usage) {
-  base::UmaHistogramExactLinear("Brave.NTP.CustomizeUsage",
+  base::UmaHistogramExactLinear("Crux.NTP.CustomizeUsage",
                                 static_cast<int>(usage),
                                 static_cast<int>(NTPCustomizeUsage::kSize));
 }
@@ -1020,8 +1020,8 @@ between tests.
 
 ```cpp
 // ❌ WRONG - hard to test
-BraveOriginService* BraveOriginService::GetInstance() {
-  static base::NoDestructor<BraveOriginService> instance;
+CruxOriginService* CruxOriginService::GetInstance() {
+  static base::NoDestructor<CruxOriginService> instance;
   return instance.get();
 }
 
@@ -1297,7 +1297,7 @@ history.
 
 ```cpp
 // ❌ WRONG - dead code left in
-// #include "brave/components/old_feature/old_header.h"
+// #include "crux/components/old_feature/old_header.h"
 // void OldMethod() { ... }
 
 // ✅ CORRECT - remove entirely before merging
@@ -1398,7 +1398,7 @@ where the types are actually used.
 ```cpp
 // ❌ WRONG - full mojom bindings in header for forward-declared usage only
 // prefs_registration.h
-#include "brave/components/containers/core/mojom/containers.mojom.h"
+#include "crux/components/containers/core/mojom/containers.mojom.h"
 
 namespace containers {
 void RegisterProfilePrefs(
@@ -1408,7 +1408,7 @@ void RegisterProfilePrefs(
 
 // ✅ CORRECT - forward header in .h, full include in .cc
 // prefs_registration.h
-#include "brave/components/containers/core/mojom/containers.mojom-forward.h"
+#include "crux/components/containers/core/mojom/containers.mojom-forward.h"
 
 namespace containers {
 void RegisterProfilePrefs(
@@ -1417,7 +1417,7 @@ void RegisterProfilePrefs(
 }
 
 // prefs_registration.cc
-#include "brave/components/containers/core/mojom/containers.mojom.h"
+#include "crux/components/containers/core/mojom/containers.mojom.h"
 ```
 
 This is a mojom-specific application of [CS-014](#CS-014). The
@@ -1485,7 +1485,7 @@ If a decision is still required:
 origin. `GetLastCommittedOrigin()` on that `RenderFrameHost` therefore returns
 the embedder's origin — which is the origin you should use.
 
-[brave-browser#56048](https://github.com/brave/brave-browser/issues/56048) is an
+[crux-browser#56048](https://github.com/brave/brave-browser/issues/56048) is an
 example of getting this wrong: any embedder of a `blob:` URL could bypass
 farbling because the decision was not based on the embedder's origin.
 
@@ -1508,13 +1508,13 @@ uppercased with `/` and `.` replaced by `_`, plus a trailing `_`. See
 // ❌ WRONG
 #pragma once
 
-// ✅ CORRECT - brave/components/foo/bar.h
-#ifndef BRAVE_COMPONENTS_FOO_BAR_H_
-#define BRAVE_COMPONENTS_FOO_BAR_H_
+// ✅ CORRECT - crux/components/foo/bar.h
+#ifndef CRUX_COMPONENTS_FOO_BAR_H_
+#define CRUX_COMPONENTS_FOO_BAR_H_
 
 ...
 
-#endif  // BRAVE_COMPONENTS_FOO_BAR_H_
+#endif  // CRUX_COMPONENTS_FOO_BAR_H_
 ```
 
 ---

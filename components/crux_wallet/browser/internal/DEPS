@@ -1,0 +1,19 @@
+include_rules = [
+  "+crux/third_party/bitcoin-core/src/src/base58.h",
+  "+crux/third_party/bitcoin-core/src/src/crypto/ripemd160.h",
+  "+crux/third_party/bitcoin-core/src/src/secp256k1/include/secp256k1_recovery.h",
+  "+crux/third_party/bitcoin-core/src/src/secp256k1/include/secp256k1.h",
+  "-crux/components/crux_wallet/browser/internal/sr25519.rs.h"
+]
+
+specific_include_rules = {
+  "hd_key\\.cc": [
+    "+crux/vendor/bat-native-tweetnacl/tweetnacl.h",
+  ],
+  "hd_key_sr25519\\.h": [
+    "+third_party/rust/cxx/v1/cxx.h",
+  ],
+  "hd_key_sr25519\\.cc": [
+    "+crux/components/crux_wallet/browser/internal/sr25519.rs.h",
+  ],
+}

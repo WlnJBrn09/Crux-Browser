@@ -161,7 +161,7 @@ class MarkdownTest(unittest.TestCase):
         )
 
     def test_cuts_the_middle_of_long_log_lines(self):
-        command = 'lld-link ' + 'x.obj ' * 400_000 + '/out:brave.exe'
+        command = 'lld-link ' + 'x.obj ' * 400_000 + '/out:crux.exe'
         error = 'lld-link: error: undefined symbol: Foo'
         text = _markdown(
             CheckFailures(

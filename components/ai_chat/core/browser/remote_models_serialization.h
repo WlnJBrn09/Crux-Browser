@@ -3,14 +3,14 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_REMOTE_MODELS_SERIALIZATION_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_REMOTE_MODELS_SERIALIZATION_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_REMOTE_MODELS_SERIALIZATION_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_REMOTE_MODELS_SERIALIZATION_H_
 
 #include <string>
 #include <vector>
 
 #include "base/values.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom-forward.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom-forward.h"
 
 namespace ai_chat {
 
@@ -43,4 +43,4 @@ base::ListValue SerializeModels(const std::vector<mojom::ModelPtr>& models);
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_REMOTE_MODELS_SERIALIZATION_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_REMOTE_MODELS_SERIALIZATION_H_

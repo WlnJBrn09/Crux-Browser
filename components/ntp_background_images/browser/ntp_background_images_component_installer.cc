@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ntp_background_images/browser/ntp_background_images_component_installer.h"
+#include "crux/components/ntp_background_images/browser/ntp_background_images_component_installer.h"
 
 #include <cstdint>
 #include <iterator>
@@ -13,12 +13,12 @@
 
 #include "base/files/file_path.h"
 #include "base/functional/bind.h"
-#include "brave/components/brave_component_updater/browser/brave_on_demand_updater.h"
+#include "crux/components/crux_component_updater/browser/crux_on_demand_updater.h"
 #include "components/component_updater/component_updater_service.h"
 #include "components/crx_file/id_util.h"
 #include "crypto/hash.h"
 
-using brave_component_updater::BraveOnDemandUpdater;
+using crux_component_updater::CruxOnDemandUpdater;
 
 namespace ntp_background_images {
 
@@ -34,7 +34,7 @@ constexpr char kNTPBackgroundImagesComponentName[] = "NTP Background Images";
 
 void RegisterNTPBackgroundImagesComponentCallback(
     const std::string& component_id) {
-  BraveOnDemandUpdater::GetInstance()->EnsureInstalled(component_id);
+  CruxOnDemandUpdater::GetInstance()->EnsureInstalled(component_id);
 }
 
 }  // namespace
@@ -98,7 +98,7 @@ NTPBackgroundImagesComponentInstallerPolicy::GetInstallerAttributes() const {
   return update_client::InstallerAttributes();
 }
 
-bool NTPBackgroundImagesComponentInstallerPolicy::IsBraveComponent() const {
+bool NTPBackgroundImagesComponentInstallerPolicy::IsCruxComponent() const {
   return true;
 }
 
@@ -106,7 +106,7 @@ void RegisterNTPBackgroundImagesComponent(
     component_updater::ComponentUpdateService* component_update_service,
     ComponentReadyCallback callback) {
   if (!component_update_service ||
-      BraveOnDemandUpdater::GetInstance()->is_component_update_disabled()) {
+      CruxOnDemandUpdater::GetInstance()->is_component_update_disabled()) {
     // In test, `component_update_service` could be nullptr.
     return;
   }

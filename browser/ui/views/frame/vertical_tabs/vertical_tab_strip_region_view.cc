@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_region_view.h"
+#include "crux/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_region_view.h"
 
 #include <algorithm>
 #include <memory>
@@ -19,22 +19,22 @@
 #include "base/feature_list.h"
 #include "base/functional/bind.h"
 #include "base/strings/string_split.h"
-#include "brave/app/vector_icons/vector_icons.h"
-#include "brave/browser/ui/color/brave_color_id.h"
-#include "brave/browser/ui/focus_mode/focus_mode_controller.h"
-#include "brave/browser/ui/focus_mode/focus_mode_utils.h"
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
-#include "brave/browser/ui/tabs/public/switches.h"
-#include "brave/browser/ui/tabs/public/vertical_tab_controller.h"
-#include "brave/browser/ui/toolbars_small_icons.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
-#include "brave/browser/ui/views/frame/brave_non_client_hit_test_helper.h"
-#include "brave/browser/ui/views/frame/tab_strip_placement_coordinator.h"
-#include "brave/browser/ui/views/tabs/brave_new_tab_button.h"
-#include "brave/browser/ui/views/tabs/brave_tab_container.h"
-#include "brave/browser/ui/views/tabs/brave_tab_strip_layout_helper.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/vector_icons/vector_icons.h"
+#include "crux/app/vector_icons/vector_icons.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/browser/ui/focus_mode/focus_mode_controller.h"
+#include "crux/browser/ui/focus_mode/focus_mode_utils.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/browser/ui/tabs/public/switches.h"
+#include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
+#include "crux/browser/ui/toolbars_small_icons.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/browser/ui/views/frame/crux_non_client_hit_test_helper.h"
+#include "crux/browser/ui/views/frame/tab_strip_placement_coordinator.h"
+#include "crux/browser/ui/views/tabs/crux_new_tab_button.h"
+#include "crux/browser/ui/views/tabs/crux_tab_container.h"
+#include "crux/browser/ui/views/tabs/crux_tab_strip_layout_helper.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/vector_icons/vector_icons.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/themes/theme_properties.h"
 #include "chrome/browser/ui/color/chrome_color_id.h"
@@ -113,9 +113,9 @@ class ShortcutBox : public views::View {
     const auto shortcut_font = shortcut_part->font_list();
     shortcut_part->SetFontList(shortcut_font.DeriveWithSizeDelta(
         kFontSize - shortcut_font.GetFontSize()));
-    shortcut_part->SetEnabledColor(kColorBraveVerticalTabNTBShortcutTextColor);
+    shortcut_part->SetEnabledColor(kColorCruxVerticalTabNTBShortcutTextColor);
     shortcut_part->SetBorder(views::CreateRoundedRectBorder(
-        /*thickness*/ 1, /*radius*/ 4, kColorBraveVerticalTabSeparator));
+        /*thickness*/ 1, /*radius*/ 4, kColorCruxVerticalTabSeparator));
 
     // Give padding and set minimum to width.
     auto preferred_size = shortcut_part->GetPreferredSize();
@@ -129,13 +129,13 @@ class ShortcutBox : public views::View {
 BEGIN_METADATA(ShortcutBox)
 END_METADATA
 
-class VerticalTabNewTabButton : public BraveNewTabButton {
-  METADATA_HEADER(VerticalTabNewTabButton, BraveNewTabButton)
+class VerticalTabNewTabButton : public CruxNewTabButton {
+  METADATA_HEADER(VerticalTabNewTabButton, CruxNewTabButton)
  public:
   VerticalTabNewTabButton(PressedCallback callback,
                           const std::u16string& shortcut_text,
                           BrowserWindowInterface* browser_window_interface)
-      : BraveNewTabButton(std::move(callback),
+      : CruxNewTabButton(std::move(callback),
                           kLeoPlusAddIcon,
                           browser_window_interface) {
     // Turn off inkdrop to have same bg color with tab's.
@@ -161,9 +161,9 @@ class VerticalTabNewTabButton : public BraveNewTabButton {
     plus_icon_->SetHorizontalAlignment(views::ImageView::Alignment::kCenter);
     plus_icon_->SetVerticalAlignment(views::ImageView::Alignment::kCenter);
     plus_icon_->SetImage(ui::ImageModel::FromVectorIcon(
-        kLeoPlusAddIcon, kColorBraveVerticalTabNTBIconColor,
+        kLeoPlusAddIcon, kColorCruxVerticalTabNTBIconColor,
         /* icon_size= */
-        brave::GetToolbarsIconSize().value_or(16)));
+        crux::GetToolbarsIconSize().value_or(16)));
     plus_icon_->SetProperty(
         views::kFlexBehaviorKey,
         views::FlexSpecification(views::MinimumFlexSizeRule::kPreferred,
@@ -187,7 +187,7 @@ class VerticalTabNewTabButton : public BraveNewTabButton {
     const auto text_font = text_->font_list();
     text_->SetFontList(
         text_font.DeriveWithSizeDelta(kFontSize - text_font.GetFontSize()));
-    text_->SetEnabledColor(kColorBraveVerticalTabNTBTextColor);
+    text_->SetEnabledColor(kColorCruxVerticalTabNTBTextColor);
 
     auto* spacer = AddChildView(std::make_unique<views::View>());
     spacer->SetProperty(
@@ -218,7 +218,7 @@ class VerticalTabNewTabButton : public BraveNewTabButton {
   }
 
   void StateChanged(ButtonState old_state) override {
-    BraveNewTabButton::StateChanged(old_state);
+    CruxNewTabButton::StateChanged(old_state);
     UpdateColors();
   }
 
@@ -231,13 +231,13 @@ class VerticalTabNewTabButton : public BraveNewTabButton {
       return;
     }
 
-    BraveNewTabButton::UpdateColors();
+    CruxNewTabButton::UpdateColors();
 
     int bg_color_id = kColorToolbar;
     if (GetState() == views::Button::STATE_PRESSED) {
-      bg_color_id = kColorBraveVerticalTabActiveBackground;
+      bg_color_id = kColorCruxVerticalTabActiveBackground;
     } else if (GetState() == views::Button::STATE_HOVERED) {
-      bg_color_id = kColorBraveVerticalTabHoveredBackground;
+      bg_color_id = kColorCruxVerticalTabHoveredBackground;
     }
 
     SetBackground(
@@ -254,7 +254,7 @@ END_METADATA
 class ResettableResizeArea : public views::ResizeArea {
   METADATA_HEADER(ResettableResizeArea, views::ResizeArea)
  public:
-  explicit ResettableResizeArea(BraveVerticalTabStripRegionView* region_view)
+  explicit ResettableResizeArea(CruxVerticalTabStripRegionView* region_view)
       : ResizeArea(region_view), region_view_(region_view) {}
   ~ResettableResizeArea() override = default;
 
@@ -268,7 +268,7 @@ class ResettableResizeArea : public views::ResizeArea {
   }
 
  private:
-  raw_ptr<BraveVerticalTabStripRegionView> region_view_;
+  raw_ptr<CruxVerticalTabStripRegionView> region_view_;
 };
 
 BEGIN_METADATA(ResettableResizeArea)
@@ -277,13 +277,13 @@ END_METADATA
 TabStripPlacementCoordinator* GetPlacementCoordinator(
     BrowserView* browser_view) {
   CHECK(browser_view);
-  return BraveBrowserView::From(browser_view)
+  return CruxBrowserView::From(browser_view)
       ->tab_strip_placement_coordinator();
 }
 
 }  // namespace
 
-BraveVerticalTabStripRegionView::BraveVerticalTabStripRegionView(
+CruxVerticalTabStripRegionView::CruxVerticalTabStripRegionView(
     BrowserView* browser_view,
     HorizontalTabStripRegionView* region_view)
     : views::AnimationDelegateViews(this),
@@ -295,7 +295,7 @@ BraveVerticalTabStripRegionView::BraveVerticalTabStripRegionView(
 
   // Register this view to handle caption area hit test, so that users can drag
   // the window by dragging the vertical tab strip region.
-  BraveNonClientHitTestHelper::From(browser_view->browser())
+  CruxNonClientHitTestHelper::From(browser_view->browser())
       ->RegisterCaptionArea(this);
 
   // As we follow user's choice for vertical tab alignment,
@@ -304,7 +304,7 @@ BraveVerticalTabStripRegionView::BraveVerticalTabStripRegionView(
   SetNotifyEnterExitOnChild(true);
 
   auto* container =
-      views::AsViewClass<BraveTabContainer>(tab_strip()->tab_container_);
+      views::AsViewClass<CruxTabContainer>(tab_strip()->tab_container_);
   CHECK(container);
   container->SetVerticalTabStripRegionView(this);
 
@@ -322,7 +322,7 @@ BraveVerticalTabStripRegionView::BraveVerticalTabStripRegionView(
 
   separator_ = AddChildView(std::make_unique<views::View>());
   separator_->SetBackground(
-      views::CreateSolidBackground(kColorBraveVerticalTabSeparator));
+      views::CreateSolidBackground(kColorCruxVerticalTabSeparator));
   new_tab_button_ = AddChildView(std::make_unique<VerticalTabNewTabButton>(
       base::BindRepeating(&TabStrip::NewTabButtonPressed,
                           base::Unretained(original_region_view_->tab_strip_)),
@@ -334,64 +334,64 @@ BraveVerticalTabStripRegionView::BraveVerticalTabStripRegionView(
   auto* prefs = browser_->GetProfile()->GetPrefs();
 
   expanded_width_pref_.Init(
-      brave_tabs::kVerticalTabsExpandedWidth, prefs,
+      crux_tabs::kVerticalTabsExpandedWidth, prefs,
       base::BindRepeating(
-          &BraveVerticalTabStripRegionView::OnExpandedWidthPrefChanged,
+          &CruxVerticalTabStripRegionView::OnExpandedWidthPrefChanged,
           base::Unretained(this)));
   OnExpandedWidthPrefChanged();
 
   show_vertical_tabs_.Init(
-      brave_tabs::kVerticalTabsEnabled, prefs,
+      crux_tabs::kVerticalTabsEnabled, prefs,
       base::BindRepeating(
-          &BraveVerticalTabStripRegionView::OnShowVerticalTabsPrefChanged,
+          &CruxVerticalTabStripRegionView::OnShowVerticalTabsPrefChanged,
           base::Unretained(this)));
   UpdateLayout();
 
   collapsed_pref_.Init(
-      brave_tabs::kVerticalTabsCollapsed, prefs,
+      crux_tabs::kVerticalTabsCollapsed, prefs,
       base::BindRepeating(
-          &BraveVerticalTabStripRegionView::OnCollapsedPrefChanged,
+          &CruxVerticalTabStripRegionView::OnCollapsedPrefChanged,
           base::Unretained(this)));
   OnCollapsedPrefChanged();
 
   expanded_state_per_window_pref_.Init(
-      brave_tabs::kVerticalTabsExpandedStatePerWindow, prefs,
+      crux_tabs::kVerticalTabsExpandedStatePerWindow, prefs,
       base::BindRepeating(
-          &BraveVerticalTabStripRegionView::OnExpandedStatePerWindowPrefChanged,
+          &CruxVerticalTabStripRegionView::OnExpandedStatePerWindowPrefChanged,
           base::Unretained(this)));
 
   floating_mode_pref_.Init(
-      brave_tabs::kVerticalTabsFloatingEnabled, prefs,
+      crux_tabs::kVerticalTabsFloatingEnabled, prefs,
       base::BindRepeating(
-          &BraveVerticalTabStripRegionView::OnFloatingModePrefChanged,
+          &CruxVerticalTabStripRegionView::OnFloatingModePrefChanged,
           base::Unretained(this)));
 
 #if BUILDFLAG(IS_MAC)
   show_toolbar_on_fullscreen_pref_.Init(
       prefs::kShowFullscreenToolbar, prefs,
       base::BindRepeating(
-          &BraveVerticalTabStripRegionView::OnFullscreenStateChanged,
+          &CruxVerticalTabStripRegionView::OnFullscreenStateChanged,
           base::Unretained(this)));
 #endif
 
   vertical_tab_on_right_.Init(
-      brave_tabs::kVerticalTabsOnRight, prefs,
+      crux_tabs::kVerticalTabsOnRight, prefs,
       base::BindRepeating(
-          &BraveVerticalTabStripRegionView::OnVerticalTabSideChanged,
+          &CruxVerticalTabStripRegionView::OnVerticalTabSideChanged,
           base::Unretained(this)));
 
-  if (base::FeatureList::IsEnabled(tabs::kBraveVerticalTabHideCompletely)) {
+  if (base::FeatureList::IsEnabled(tabs::kCruxVerticalTabHideCompletely)) {
     hide_completely_when_collapsed_pref_.Init(
-        brave_tabs::kVerticalTabsHideCompletelyWhenCollapsed, prefs,
-        base::BindRepeating(&BraveVerticalTabStripRegionView::
+        crux_tabs::kVerticalTabsHideCompletelyWhenCollapsed, prefs,
+        base::BindRepeating(&CruxVerticalTabStripRegionView::
                                 OnHideComopletelyWhenCollapsedPrefChanged,
                             base::Unretained(this)));
   }
 
   show_toggle_button_pref_.Init(
-      brave_tabs::kVerticalTabsShowToggleButton, prefs,
+      crux_tabs::kVerticalTabsShowToggleButton, prefs,
       base::BindRepeating(
-          &BraveVerticalTabStripRegionView::OnShowToggleButtonPrefChanged,
+          &CruxVerticalTabStripRegionView::OnShowToggleButtonPrefChanged,
           base::Unretained(this)));
 
   widget_observation_.Observe(browser_view->GetWidget());
@@ -402,13 +402,13 @@ BraveVerticalTabStripRegionView::BraveVerticalTabStripRegionView(
   fullscreen_subscription_ =
       CHECK_DEREF(VerticalTabController::From(browser_))
           .RegisterOnFullscreenStateChanged(base::BindRepeating(
-              &BraveVerticalTabStripRegionView::OnFullscreenStateChanged,
+              &CruxVerticalTabStripRegionView::OnFullscreenStateChanged,
               base::Unretained(this)));
   UpdateFloatingStateForBrowserMode();
 
   // Subscribe browser closing event, so we can dispose of the context menu.
   browser_did_close_subscription_ = browser_->RegisterBrowserDidClose(
-      base::BindRepeating(&BraveVerticalTabStripRegionView::OnBrowserClosing,
+      base::BindRepeating(&CruxVerticalTabStripRegionView::OnBrowserClosing,
                           base::Unretained(this)));
 
   // Note: This should happen after all the PrefMembers have been initialized.
@@ -417,13 +417,13 @@ BraveVerticalTabStripRegionView::BraveVerticalTabStripRegionView(
   set_context_menu_controller(this);
 }
 
-BraveVerticalTabStripRegionView::~BraveVerticalTabStripRegionView() {
+CruxVerticalTabStripRegionView::~CruxVerticalTabStripRegionView() {
   // The tab container can be null here: upstream's own vertical tabs feature
   // resets `tab_container_` whenever `prefs::kVerticalTabsEnabled` toggles on,
   // regardless of whether our own vertical tab strip is what's actually shown.
   // Nothing to unlink from in that case.
   if (auto* container =
-          views::AsViewClass<BraveTabContainer>(tab_strip()->tab_container_)) {
+          views::AsViewClass<CruxTabContainer>(tab_strip()->tab_container_)) {
     container->SetVerticalTabStripRegionView(nullptr);
   }
 
@@ -435,14 +435,14 @@ BraveVerticalTabStripRegionView::~BraveVerticalTabStripRegionView() {
   UpdateLayout();
 }
 
-void BraveVerticalTabStripRegionView::AddedToWidget() {
+void CruxVerticalTabStripRegionView::AddedToWidget() {
   // Retry the placement, in case it was skipped while we weren't attached.
   if (auto* coordinator = GetPlacementCoordinator(browser_view_)) {
     coordinator->UpdatePlacement();
   }
 }
 
-void BraveVerticalTabStripRegionView::RemovedFromWidget() {
+void CruxVerticalTabStripRegionView::RemovedFromWidget() {
   // Only clear the placement data here, no reparenting: Views may be
   // mid-iteration tearing down the tree at this point.
   if (auto* coordinator = GetPlacementCoordinator(browser_view_)) {
@@ -450,7 +450,7 @@ void BraveVerticalTabStripRegionView::RemovedFromWidget() {
   }
 }
 
-void BraveVerticalTabStripRegionView::ToggleState() {
+void CruxVerticalTabStripRegionView::ToggleState() {
   if (state_ == State::kExpanded) {
     collapsed_pref_.SetValue(true);
     SetState(State::kCollapsed);
@@ -460,7 +460,7 @@ void BraveVerticalTabStripRegionView::ToggleState() {
   }
 }
 
-void BraveVerticalTabStripRegionView::OnWidgetActivationChanged(
+void CruxVerticalTabStripRegionView::OnWidgetActivationChanged(
     views::Widget* widget,
     bool active) {
   if (active) {
@@ -477,20 +477,20 @@ void BraveVerticalTabStripRegionView::OnWidgetActivationChanged(
   }
 }
 
-void BraveVerticalTabStripRegionView::OnWidgetDestroying(
+void CruxVerticalTabStripRegionView::OnWidgetDestroying(
     views::Widget* widget) {
   widget_observation_.Reset();
 }
 
-void BraveVerticalTabStripRegionView::OnFullscreenStateChanged() {
+void CruxVerticalTabStripRegionView::OnFullscreenStateChanged() {
   UpdateFloatingStateForBrowserMode();
 }
 
-void BraveVerticalTabStripRegionView::OnFocusModeToggled(bool enabled) {
+void CruxVerticalTabStripRegionView::OnFocusModeToggled(bool enabled) {
   UpdateFloatingStateForBrowserMode();
 }
 
-FullscreenController* BraveVerticalTabStripRegionView::GetFullscreenController()
+FullscreenController* CruxVerticalTabStripRegionView::GetFullscreenController()
     const {
   auto* exclusive_access_manager = ExclusiveAccessManager::From(browser_);
   if (!exclusive_access_manager) {
@@ -500,19 +500,19 @@ FullscreenController* BraveVerticalTabStripRegionView::GetFullscreenController()
   return exclusive_access_manager->fullscreen_controller();
 }
 
-bool BraveVerticalTabStripRegionView::IsTabFullscreen() const {
+bool CruxVerticalTabStripRegionView::IsTabFullscreen() const {
   const auto* fullscreen_controller = GetFullscreenController();
   return fullscreen_controller &&
          fullscreen_controller->IsWindowFullscreenForTabOrPending();
 }
 
-bool BraveVerticalTabStripRegionView::IsBrowserFullscren() const {
+bool CruxVerticalTabStripRegionView::IsBrowserFullscren() const {
   const auto* fullscreen_controller = GetFullscreenController();
   return fullscreen_controller &&
          fullscreen_controller->IsFullscreenForBrowser();
 }
 
-bool BraveVerticalTabStripRegionView::
+bool CruxVerticalTabStripRegionView::
     ShouldShowVerticalTabsInBrowserFullscreen() const {
 #if BUILDFLAG(IS_MAC)
   // Refer to "Always show toolbar in Fullscreen" pref in the app menu
@@ -522,7 +522,7 @@ bool BraveVerticalTabStripRegionView::
 #endif
 }
 
-void BraveVerticalTabStripRegionView::SetState(State state) {
+void CruxVerticalTabStripRegionView::SetState(State state) {
   if (state_ == state) {
     return;
   }
@@ -533,7 +533,7 @@ void BraveVerticalTabStripRegionView::SetState(State state) {
   last_state_ = std::exchange(state_, state);
   resize_area_->SetEnabled(state == State::kExpanded);
 
-  if (!VerticalTabController::From(browser_)->ShouldShowBraveVerticalTabs()) {
+  if (!VerticalTabController::From(browser_)->ShouldShowCruxVerticalTabs()) {
     // This can happen when "float on mouse hover" is enabled and tab strip
     // orientation has been changed.
     return;
@@ -541,7 +541,7 @@ void BraveVerticalTabStripRegionView::SetState(State state) {
 
   auto tab_strip = original_region_view_->tab_strip_;
   tab_strip->SetAvailableWidthCallback(base::BindRepeating(
-      &BraveVerticalTabStripRegionView::GetAvailableWidthForTabContainer,
+      &CruxVerticalTabStripRegionView::GetAvailableWidthForTabContainer,
       base::Unretained(this)));
 
   if (gfx::Animation::ShouldRenderRichAnimation()) {
@@ -561,7 +561,7 @@ void BraveVerticalTabStripRegionView::SetState(State state) {
     // This can happen when
     // * vertical tab strip is expanded temporarily in browser fullscreen mode.
     // * vertical tab strip is shown from collapsed state with
-    // tabs::kBraveVerticalTabHideCompletely on.
+    // tabs::kCruxVerticalTabHideCompletely on.
     SetVisible(true);
   }
 
@@ -577,7 +577,7 @@ void BraveVerticalTabStripRegionView::SetState(State state) {
   }
 }
 
-void BraveVerticalTabStripRegionView::SetExpandedWidth(int dest_width) {
+void CruxVerticalTabStripRegionView::SetExpandedWidth(int dest_width) {
   if (expanded_width_ == dest_width) {
     return;
   }
@@ -591,7 +591,7 @@ void BraveVerticalTabStripRegionView::SetExpandedWidth(int dest_width) {
   PreferredSizeChanged();
 }
 
-void BraveVerticalTabStripRegionView::UpdateStateAfterDragAndDropFinished(
+void CruxVerticalTabStripRegionView::UpdateStateAfterDragAndDropFinished(
     State original_state) {
   DCHECK_NE(original_state, State::kExpanded)
       << "As per ExpandTabStripForDragging(), this shouldn't happen";
@@ -604,14 +604,14 @@ void BraveVerticalTabStripRegionView::UpdateStateAfterDragAndDropFinished(
   SetState(State::kCollapsed);
 }
 
-BraveVerticalTabStripRegionView::ScopedStateResetter
-BraveVerticalTabStripRegionView::ExpandTabStripForDragging() {
+CruxVerticalTabStripRegionView::ScopedStateResetter
+CruxVerticalTabStripRegionView::ExpandTabStripForDragging() {
   if (state_ == State::kExpanded) {
     return {};
   }
 
   auto resetter = std::make_unique<base::ScopedClosureRunner>(base::BindOnce(
-      &BraveVerticalTabStripRegionView::UpdateStateAfterDragAndDropFinished,
+      &CruxVerticalTabStripRegionView::UpdateStateAfterDragAndDropFinished,
       weak_factory_.GetWeakPtr(), state_));
 
   SetState(State::kExpanded);
@@ -622,19 +622,19 @@ BraveVerticalTabStripRegionView::ExpandTabStripForDragging() {
   return resetter;
 }
 
-int BraveVerticalTabStripRegionView::GetAvailableWidthForTabContainer() {
-  DCHECK(VerticalTabController::From(browser_)->ShouldShowBraveVerticalTabs());
+int CruxVerticalTabStripRegionView::GetAvailableWidthForTabContainer() {
+  DCHECK(VerticalTabController::From(browser_)->ShouldShowCruxVerticalTabs());
   return GetPreferredWidthForState(state_, /*include_border=*/false,
                                    /*ignore_animation=*/false);
 }
 
-gfx::Size BraveVerticalTabStripRegionView::CalculatePreferredSize(
+gfx::Size CruxVerticalTabStripRegionView::CalculatePreferredSize(
     const views::SizeBounds& available_size) const {
   return GetPreferredSizeForState(state_, /*include_border=*/true,
                                   /*ignore_animation=*/false);
 }
 
-gfx::Size BraveVerticalTabStripRegionView::GetMinimumSize() const {
+gfx::Size CruxVerticalTabStripRegionView::GetMinimumSize() const {
   if (IsFloatingEnabledForBrowserMode() ||
       ((VerticalTabController::From(browser_)
             ->ShouldHideVerticalTabsCompletelyWhenCollapsed() &&
@@ -646,7 +646,7 @@ gfx::Size BraveVerticalTabStripRegionView::GetMinimumSize() const {
   auto target_state = state_;
 
   // Minimum size is used for host view's preferred size.
-  // See BraveVerticalTabStripContainerView::ChildPreferredSizeChanged().
+  // See CruxVerticalTabStripContainerView::ChildPreferredSizeChanged().
   // When floating, host view's size should not be changed during the floating.
   if (state_ == State::kFloating) {
     target_state = State::kCollapsed;
@@ -662,7 +662,7 @@ gfx::Size BraveVerticalTabStripRegionView::GetMinimumSize() const {
 
   // Add the non-floating border width -- zero with rounded corners, where the
   // separator only shows while floating.
-  if (!BraveBrowserView::ShouldUseBraveWebViewRoundedCornersForContents(
+  if (!CruxBrowserView::ShouldUseCruxWebViewRoundedCornersForContents(
           browser_)) {
     size.Enlarge(GetInsets().width(), 0);
   }
@@ -670,7 +670,7 @@ gfx::Size BraveVerticalTabStripRegionView::GetMinimumSize() const {
   return size;
 }
 
-void BraveVerticalTabStripRegionView::Layout(PassKey) {
+void CruxVerticalTabStripRegionView::Layout(PassKey) {
   if (original_region_view_->parent() != region_view_container_) {
     // When original_region_view_ is not a child of this view, it means that
     // the vertical tab strip is not visible.
@@ -719,11 +719,11 @@ void BraveVerticalTabStripRegionView::Layout(PassKey) {
       contents_bounds.y(), kResizeAreaWidth, contents_bounds.height());
 }
 
-void BraveVerticalTabStripRegionView::OnShowVerticalTabsPrefChanged() {
+void CruxVerticalTabStripRegionView::OnShowVerticalTabsPrefChanged() {
   UpdateFloatingStateForBrowserMode();
   UpdateLayout();
 
-  if (!VerticalTabController::From(browser_)->ShouldShowBraveVerticalTabs() &&
+  if (!VerticalTabController::From(browser_)->ShouldShowCruxVerticalTabs() &&
       state_ == State::kFloating) {
     mouse_enter_timer_.Stop();
     SetState(State::kCollapsed);
@@ -732,18 +732,18 @@ void BraveVerticalTabStripRegionView::OnShowVerticalTabsPrefChanged() {
   UpdateBorder();
 }
 
-void BraveVerticalTabStripRegionView::OnVerticalTabSideChanged() {
+void CruxVerticalTabStripRegionView::OnVerticalTabSideChanged() {
   UpdateBorder();
   PreferredSizeChanged();
 }
 
-void BraveVerticalTabStripRegionView::UpdateLayout() {
+void CruxVerticalTabStripRegionView::UpdateLayout() {
   if (auto* coordinator = GetPlacementCoordinator(browser_view_)) {
     coordinator->UpdatePlacement();
   }
 
   bool vertical_tabs =
-      VerticalTabController::From(browser_)->ShouldShowBraveVerticalTabs();
+      VerticalTabController::From(browser_)->ShouldShowCruxVerticalTabs();
   auto layout_orientation = vertical_tabs
                                 ? views::LayoutOrientation::kVertical
                                 : views::LayoutOrientation::kHorizontal;
@@ -761,13 +761,13 @@ void BraveVerticalTabStripRegionView::UpdateLayout() {
   DeprecatedLayoutImmediately();
 }
 
-void BraveVerticalTabStripRegionView::OnThemeChanged() {
+void CruxVerticalTabStripRegionView::OnThemeChanged() {
   View::OnThemeChanged();
 
   UpdateBorder();
 }
 
-void BraveVerticalTabStripRegionView::OnMouseExited(
+void CruxVerticalTabStripRegionView::OnMouseExited(
     const ui::MouseEvent& event) {
   // This can be called when context menu is shown even if mouse is hovered
   // over vertical tab strip area. Don't want to collapse in that case.
@@ -781,12 +781,12 @@ void BraveVerticalTabStripRegionView::OnMouseExited(
   }
 }
 
-void BraveVerticalTabStripRegionView::OnMouseEntered(
+void CruxVerticalTabStripRegionView::OnMouseEntered(
     const ui::MouseEvent& event) {
   OnMouseEntered();
 }
 
-void BraveVerticalTabStripRegionView::OnMouseEntered() {
+void CruxVerticalTabStripRegionView::OnMouseEntered() {
   if (!IsFloatingVerticalTabsEnabled()) {
     return;
   }
@@ -800,7 +800,7 @@ void BraveVerticalTabStripRegionView::OnMouseEntered() {
   ScheduleFloatingModeTimer();
 }
 
-void BraveVerticalTabStripRegionView::HandleMouseEvent(
+void CruxVerticalTabStripRegionView::HandleMouseEvent(
     const gfx::PointF& point_in_screen) {
   if (ShowVerticalTabStripOnMouseOver(point_in_screen)) {
     return;
@@ -809,7 +809,7 @@ void BraveVerticalTabStripRegionView::HandleMouseEvent(
   CollapseVerticalTabStripOnMouseOut(point_in_screen);
 }
 
-bool BraveVerticalTabStripRegionView::ShowVerticalTabStripOnMouseOver(
+bool CruxVerticalTabStripRegionView::ShowVerticalTabStripOnMouseOver(
     const gfx::PointF& point_in_screen) {
   if (!IsFloatingVerticalTabsEnabled()) {
     return false;
@@ -821,7 +821,7 @@ bool BraveVerticalTabStripRegionView::ShowVerticalTabStripOnMouseOver(
   }
 
   gfx::RectF mouse_event_detect_bounds(
-      BraveBrowserView::From(BrowserView::GetBrowserViewForBrowser(browser_))
+      CruxBrowserView::From(BrowserView::GetBrowserViewForBrowser(browser_))
           ->GetBoundingBoxInScreenForMouseOverHandling());
 
   constexpr int kHotCornerWidth = 7;
@@ -840,7 +840,7 @@ bool BraveVerticalTabStripRegionView::ShowVerticalTabStripOnMouseOver(
   return false;
 }
 
-void BraveVerticalTabStripRegionView::CollapseVerticalTabStripOnMouseOut(
+void CruxVerticalTabStripRegionView::CollapseVerticalTabStripOnMouseOut(
     const gfx::PointF& point_in_screen) {
   if (state_ != State::kFloating) {
     return;
@@ -854,7 +854,7 @@ void BraveVerticalTabStripRegionView::CollapseVerticalTabStripOnMouseOut(
   ScheduleCollapseTimer();
 }
 
-void BraveVerticalTabStripRegionView::OnMousePressedInTree() {
+void CruxVerticalTabStripRegionView::OnMousePressedInTree() {
   if (IsFloatingVerticalTabsEnabled()) {
     return;
   }
@@ -871,9 +871,9 @@ void BraveVerticalTabStripRegionView::OnMousePressedInTree() {
   ScheduleFloatingModeTimer();
 }
 
-void BraveVerticalTabStripRegionView::OnBoundsChanged(
+void CruxVerticalTabStripRegionView::OnBoundsChanged(
     const gfx::Rect& previous_bounds) {
-  if (!VerticalTabController::From(browser_)->ShouldShowBraveVerticalTabs()) {
+  if (!VerticalTabController::From(browser_)->ShouldShowCruxVerticalTabs()) {
     return;
   }
 
@@ -889,7 +889,7 @@ void BraveVerticalTabStripRegionView::OnBoundsChanged(
   }
 }
 
-void BraveVerticalTabStripRegionView::OnResize(int resize_amount,
+void CruxVerticalTabStripRegionView::OnResize(int resize_amount,
                                                bool done_resizing) {
   CHECK_NE(state_, State::kCollapsed);
 
@@ -933,12 +933,12 @@ void BraveVerticalTabStripRegionView::OnResize(int resize_amount,
   SetExpandedWidth(dest_width);
 }
 
-void BraveVerticalTabStripRegionView::AnimationProgressed(
+void CruxVerticalTabStripRegionView::AnimationProgressed(
     const gfx::Animation* animation) {
   PreferredSizeChanged();
 }
 
-void BraveVerticalTabStripRegionView::AnimationEnded(
+void CruxVerticalTabStripRegionView::AnimationEnded(
     const gfx::Animation* animation) {
   PreferredSizeChanged();
 
@@ -947,16 +947,16 @@ void BraveVerticalTabStripRegionView::AnimationEnded(
   }
 }
 
-void BraveVerticalTabStripRegionView::UpdateNewTabButtonVisibility() {
+void CruxVerticalTabStripRegionView::UpdateNewTabButtonVisibility() {
   const bool is_vertical_tabs =
-      VerticalTabController::From(browser_)->ShouldShowBraveVerticalTabs();
+      VerticalTabController::From(browser_)->ShouldShowCruxVerticalTabs();
   auto* original_ntb = original_region_view_->new_tab_button();
   original_ntb->SetVisible(!is_vertical_tabs);
   new_tab_button_->SetVisible(is_vertical_tabs);
   separator_->SetVisible(is_vertical_tabs);
 }
 
-int BraveVerticalTabStripRegionView::GetTabStripViewportMaxHeight() const {
+int CruxVerticalTabStripRegionView::GetTabStripViewportMaxHeight() const {
   // Don't depend on |contents_view_|'s current height. It could be bigger than
   // the actual viewport height.
   return GetContentsBounds().height() -
@@ -964,21 +964,21 @@ int BraveVerticalTabStripRegionView::GetTabStripViewportMaxHeight() const {
          new_tab_button_->height();
 }
 
-void BraveVerticalTabStripRegionView::ResetExpandedWidth() {
+void CruxVerticalTabStripRegionView::ResetExpandedWidth() {
   auto* prefs = browser_->GetProfile()->GetPrefs();
-  prefs->ClearPref(brave_tabs::kVerticalTabsExpandedWidth);
+  prefs->ClearPref(crux_tabs::kVerticalTabsExpandedWidth);
 
   PreferredSizeChanged();
 }
 
-void BraveVerticalTabStripRegionView::UpdateBorder() {
+void CruxVerticalTabStripRegionView::UpdateBorder() {
   auto show_visible_border = [&]() {
     // The color provider might not be available during initialization.
     if (!GetColorProvider()) {
       return false;
     }
 
-    if (!BraveBrowserView::ShouldUseBraveWebViewRoundedCornersForContents(
+    if (!CruxBrowserView::ShouldUseCruxWebViewRoundedCornersForContents(
             browser_)) {
       return true;
     }
@@ -986,7 +986,7 @@ void BraveVerticalTabStripRegionView::UpdateBorder() {
     // Only show the border if the vertical tabs are enabled and in floating
     // mode, and the tabstrip is hovered.
     return VerticalTabController::From(browser_)
-               ->ShouldShowBraveVerticalTabs() &&
+               ->ShouldShowCruxVerticalTabs() &&
            state_ == State::kFloating;
   };
 
@@ -1003,12 +1003,12 @@ void BraveVerticalTabStripRegionView::UpdateBorder() {
   SetBorder(views::CreateSolidSidedBorder(
       is_on_right ? gfx::Insets::TLBR(0, kBorderThickness, 0, 0)
                   : gfx::Insets::TLBR(0, 0, 0, kBorderThickness),
-      GetColorProvider()->GetColor(kColorBraveVerticalTabSeparator)));
+      GetColorProvider()->GetColor(kColorCruxVerticalTabSeparator)));
 
   PreferredSizeChanged();
 }
 
-void BraveVerticalTabStripRegionView::OnCollapsedPrefChanged() {
+void CruxVerticalTabStripRegionView::OnCollapsedPrefChanged() {
   if (!expanded_state_per_window_pref_.GetPrefName().empty() &&
       *expanded_state_per_window_pref_) {
     // On creation(when expanded_state_per_window_pref_ is empty), we set the
@@ -1020,7 +1020,7 @@ void BraveVerticalTabStripRegionView::OnCollapsedPrefChanged() {
   SetState(collapsed_pref_.GetValue() ? State::kCollapsed : State::kExpanded);
 }
 
-void BraveVerticalTabStripRegionView::OnFloatingModePrefChanged() {
+void CruxVerticalTabStripRegionView::OnFloatingModePrefChanged() {
   if (!IsFloatingVerticalTabsEnabled()) {
     if (state_ == State::kFloating) {
       SetState(State::kCollapsed);
@@ -1033,12 +1033,12 @@ void BraveVerticalTabStripRegionView::OnFloatingModePrefChanged() {
   }
 }
 
-void BraveVerticalTabStripRegionView::OnExpandedStatePerWindowPrefChanged() {
+void CruxVerticalTabStripRegionView::OnExpandedStatePerWindowPrefChanged() {
   OnCollapsedPrefChanged();
   OnExpandedWidthPrefChanged();
 }
 
-void BraveVerticalTabStripRegionView::
+void CruxVerticalTabStripRegionView::
     OnHideComopletelyWhenCollapsedPrefChanged() {
   OnFloatingModePrefChanged();
   if (state_ == State::kCollapsed) {
@@ -1050,11 +1050,11 @@ void BraveVerticalTabStripRegionView::
 
   // Call after setting visibility as region view's visibility is referred when
   // updating widget bounds at
-  // BraveVerticalTabStripContainerView::UpdateVerticalTabBounds().
+  // CruxVerticalTabStripContainerView::UpdateVerticalTabBounds().
   PreferredSizeChanged();
 }
 
-void BraveVerticalTabStripRegionView::OnShowToggleButtonPrefChanged() {
+void CruxVerticalTabStripRegionView::OnShowToggleButtonPrefChanged() {
   if (!show_toggle_button_pref_.GetValue()) {
     // There is no other way to expand collapsed vertical tabs when the
     // toggle button is hidden, so force the base/resting state to collapsed.
@@ -1067,7 +1067,7 @@ void BraveVerticalTabStripRegionView::OnShowToggleButtonPrefChanged() {
   OnFloatingModePrefChanged();
 }
 
-void BraveVerticalTabStripRegionView::OnExpandedWidthPrefChanged() {
+void CruxVerticalTabStripRegionView::OnExpandedWidthPrefChanged() {
   if (!expanded_state_per_window_pref_.GetPrefName().empty() &&
       *expanded_state_per_window_pref_) {
     // On creation(when expanded_state_per_window_pref_ is empty), we set the
@@ -1079,11 +1079,11 @@ void BraveVerticalTabStripRegionView::OnExpandedWidthPrefChanged() {
   SetExpandedWidth(*expanded_width_pref_);
 }
 
-gfx::Size BraveVerticalTabStripRegionView::GetPreferredSizeForState(
+gfx::Size CruxVerticalTabStripRegionView::GetPreferredSizeForState(
     State state,
     bool include_border,
     bool ignore_animation) const {
-  if (!VerticalTabController::From(browser_)->ShouldShowBraveVerticalTabs()) {
+  if (!VerticalTabController::From(browser_)->ShouldShowCruxVerticalTabs()) {
     return {};
   }
 
@@ -1095,7 +1095,7 @@ gfx::Size BraveVerticalTabStripRegionView::GetPreferredSizeForState(
           View::CalculatePreferredSize({}).height()};
 }
 
-int BraveVerticalTabStripRegionView::GetPreferredWidthForState(
+int CruxVerticalTabStripRegionView::GetPreferredWidthForState(
     State state,
     bool include_border,
     bool ignore_animation) const {
@@ -1126,7 +1126,7 @@ int BraveVerticalTabStripRegionView::GetPreferredWidthForState(
                                             calculate_expanded_width());
 #if BUILDFLAG(IS_MAC)
     // When region view's width is zero, widget gets hidden by
-    // BraveVerticalTabStripContainerView::UpdateVerticalTabBounds().
+    // CruxVerticalTabStripContainerView::UpdateVerticalTabBounds().
     // Then, width animation seems not working properly on macOS.
     // To avoid widget getting hidden, we set a minimum width when
     // animation goes for showing.
@@ -1147,7 +1147,7 @@ int BraveVerticalTabStripRegionView::GetPreferredWidthForState(
   return calculate_collapsed_width();
 }
 
-bool BraveVerticalTabStripRegionView::IsFloatingVerticalTabsEnabled() const {
+bool CruxVerticalTabStripRegionView::IsFloatingVerticalTabsEnabled() const {
   return IsFloatingEnabledForBrowserMode() ||
          VerticalTabController::From(browser_)
              ->IsFloatingVerticalTabsEnabled() ||
@@ -1155,18 +1155,18 @@ bool BraveVerticalTabStripRegionView::IsFloatingVerticalTabsEnabled() const {
              ->ShouldHideVerticalTabsCompletelyWhenCollapsed();
 }
 
-bool BraveVerticalTabStripRegionView::IsFloatingEnabledForBrowserFullscreen()
+bool CruxVerticalTabStripRegionView::IsFloatingEnabledForBrowserFullscreen()
     const {
   return IsBrowserFullscren() && !ShouldShowVerticalTabsInBrowserFullscreen();
 }
 
-bool BraveVerticalTabStripRegionView::IsFloatingEnabledForBrowserMode() const {
+bool CruxVerticalTabStripRegionView::IsFloatingEnabledForBrowserMode() const {
   return IsFloatingEnabledForBrowserFullscreen() ||
          IsFocusModeEnabled(browser_);
 }
 
-void BraveVerticalTabStripRegionView::UpdateFloatingStateForBrowserMode() {
-  if (!VerticalTabController::From(browser_)->ShouldShowBraveVerticalTabs()) {
+void CruxVerticalTabStripRegionView::UpdateFloatingStateForBrowserMode() {
+  if (!VerticalTabController::From(browser_)->ShouldShowCruxVerticalTabs()) {
     return;
   }
 
@@ -1195,7 +1195,7 @@ void BraveVerticalTabStripRegionView::UpdateFloatingStateForBrowserMode() {
   PreferredSizeChanged();
 }
 
-void BraveVerticalTabStripRegionView::ScheduleFloatingModeTimer() {
+void CruxVerticalTabStripRegionView::ScheduleFloatingModeTimer() {
   if (mouse_enter_timer_.IsRunning()) {
     return;
   }
@@ -1229,12 +1229,12 @@ void BraveVerticalTabStripRegionView::ScheduleFloatingModeTimer() {
 
     mouse_enter_timer_.Start(
         FROM_HERE, base::Milliseconds(delay),
-        base::BindOnce(&BraveVerticalTabStripRegionView::SetState,
+        base::BindOnce(&CruxVerticalTabStripRegionView::SetState,
                        base::Unretained(this), State::kFloating));
   }
 }
 
-void BraveVerticalTabStripRegionView::ScheduleCollapseTimer() {
+void CruxVerticalTabStripRegionView::ScheduleCollapseTimer() {
   if (state_ != State::kFloating) {
     return;
   }
@@ -1271,12 +1271,12 @@ void BraveVerticalTabStripRegionView::ScheduleCollapseTimer() {
 
   mouse_exit_timer_.Start(
       FROM_HERE, base::Milliseconds(delay),
-      base::BindOnce(&BraveVerticalTabStripRegionView::SetState,
+      base::BindOnce(&CruxVerticalTabStripRegionView::SetState,
                      base::Unretained(this), State::kCollapsed));
 }
 
 #if !BUILDFLAG(IS_MAC)
-std::u16string BraveVerticalTabStripRegionView::GetShortcutTextForNewTabButton(
+std::u16string CruxVerticalTabStripRegionView::GetShortcutTextForNewTabButton(
     BrowserView* browser_view) {
   if (ui::Accelerator new_tab_accelerator;
       browser_view->GetAcceleratorForCommandId(IDC_NEW_TAB,
@@ -1288,7 +1288,7 @@ std::u16string BraveVerticalTabStripRegionView::GetShortcutTextForNewTabButton(
 }
 #endif
 
-void BraveVerticalTabStripRegionView::OnCollapseAnimationEnded() {
+void CruxVerticalTabStripRegionView::OnCollapseAnimationEnded() {
   CHECK_EQ(state_, State::kCollapsed);
 
   if (IsFloatingEnabledForBrowserMode() ||
@@ -1301,12 +1301,12 @@ void BraveVerticalTabStripRegionView::OnCollapseAnimationEnded() {
   }
 }
 
-bool BraveVerticalTabStripRegionView::IsMenuShowing() const {
+bool CruxVerticalTabStripRegionView::IsMenuShowing() const {
   return menu_runner_ && menu_runner_->IsRunning();
 }
 
 // Show context menu in unobscured area.
-void BraveVerticalTabStripRegionView::ShowContextMenuForViewImpl(
+void CruxVerticalTabStripRegionView::ShowContextMenuForViewImpl(
     views::View* source,
     const gfx::Point& p,
     ui::mojom::MenuSourceType source_type) {
@@ -1322,7 +1322,7 @@ void BraveVerticalTabStripRegionView::ShowContextMenuForViewImpl(
   menu_runner_ = std::make_unique<views::MenuRunner>(
       browser_view_->browser_widget()->GetSystemMenuModel(),
       views::MenuRunner::HAS_MNEMONICS | views::MenuRunner::CONTEXT_MENU,
-      base::BindRepeating(&BraveVerticalTabStripRegionView::OnMenuClosed,
+      base::BindRepeating(&CruxVerticalTabStripRegionView::OnMenuClosed,
                           base::Unretained(this)));
   menu_runner_->RunMenuAt(source->GetWidget(), nullptr,
                           gfx::Rect(p, gfx::Size(0, 0)),
@@ -1330,11 +1330,11 @@ void BraveVerticalTabStripRegionView::ShowContextMenuForViewImpl(
 #endif
 }
 
-void BraveVerticalTabStripRegionView::OnMenuClosed() {
+void CruxVerticalTabStripRegionView::OnMenuClosed() {
   menu_runner_.reset();
 }
 
-void BraveVerticalTabStripRegionView::OnBrowserClosing(
+void CruxVerticalTabStripRegionView::OnBrowserClosing(
     BrowserWindowInterface* browser) {
   // Resetting the context menu at this stage, as `SystemMenuModelBuilder` is
   // destroyed during `browser_widget_.reset()`, so we want to tear down our
@@ -1342,5 +1342,5 @@ void BraveVerticalTabStripRegionView::OnBrowserClosing(
   menu_runner_.reset();
 }
 
-BEGIN_METADATA(BraveVerticalTabStripRegionView)
+BEGIN_METADATA(CruxVerticalTabStripRegionView)
 END_METADATA

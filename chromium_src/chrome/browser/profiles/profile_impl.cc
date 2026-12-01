@@ -5,22 +5,22 @@
 
 #include "chrome/browser/profiles/profile_impl.h"
 
-#include "brave/browser/brave_browser_features.h"
+#include "crux/browser/crux_browser_features.h"
 #include "build/build_config.h"
 
 #define ShouldRestoreOldSessionCookies \
   ShouldRestoreOldSessionCookies_ChromiumImpl
 
 #if BUILDFLAG(IS_ANDROID)
-namespace brave_policy {
-void SetBraveProfilePolicyProviderProfileID(
+namespace crux_policy {
+void SetCruxProfilePolicyProviderProfileID(
     policy::ConfigurationPolicyProvider* provider,
     const base::FilePath& profile_path);
 }
 
-#define BRAVE_PROFILE_IMPL_TAKE_PREFS_FROM_STARTUP_DATA                 \
-  brave_policy::SetBraveProfilePolicyProviderProfileID(                 \
-      profile_policy_connector_->GetBraveProfilePolicyProvider().get(), \
+#define CRUX_PROFILE_IMPL_TAKE_PREFS_FROM_STARTUP_DATA                 \
+  crux_policy::SetCruxProfilePolicyProviderProfileID(                 \
+      profile_policy_connector_->GetCruxProfilePolicyProvider().get(), \
       GetPath());
 #endif  // BUILDFLAG(IS_ANDROID)
 
@@ -28,13 +28,13 @@ void SetBraveProfilePolicyProviderProfileID(
 
 #undef ShouldRestoreOldSessionCookies
 #if BUILDFLAG(IS_ANDROID)
-#undef BRAVE_PROFILE_IMPL_TAKE_PREFS_FROM_STARTUP_DATA
+#undef CRUX_PROFILE_IMPL_TAKE_PREFS_FROM_STARTUP_DATA
 #endif  // BUILDFLAG(IS_ANDROID)
 
 bool ProfileImpl::ShouldRestoreOldSessionCookies() {
   bool should_restore = ShouldRestoreOldSessionCookies_ChromiumImpl();
   if (base::FeatureList::IsEnabled(
-          features::kBraveCleanupSessionCookiesOnSessionRestore)) {
+          features::kCruxCleanupSessionCookiesOnSessionRestore)) {
 #if BUILDFLAG(IS_ANDROID)
     should_restore = false;
 #else   // !BUILDFLAG(IS_ANDROID)

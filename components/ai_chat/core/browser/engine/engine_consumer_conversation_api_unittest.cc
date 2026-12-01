@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer_conversation_api.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer_conversation_api.h"
 
 #include <optional>
 #include <string>
@@ -20,19 +20,19 @@
 #include "base/test/test_future.h"
 #include "base/test/values_test_util.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/browser/constants.h"
-#include "brave/components/ai_chat/core/browser/engine/conversation_api_client.h"
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer.h"
-#include "brave/components/ai_chat/core/browser/engine/oai_message_utils.h"
-#include "brave/components/ai_chat/core/browser/engine/test_utils.h"
-#include "brave/components/ai_chat/core/browser/model_service.h"
-#include "brave/components/ai_chat/core/browser/test_utils.h"
-#include "brave/components/ai_chat/core/browser/tools/mock_tool.h"
-#include "brave/components/ai_chat/core/browser/tools/tool_input_properties.h"
-#include "brave/components/ai_chat/core/common/constants.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/ai_chat/core/common/test_utils.h"
+#include "crux/components/ai_chat/core/browser/constants.h"
+#include "crux/components/ai_chat/core/browser/engine/conversation_api_client.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer.h"
+#include "crux/components/ai_chat/core/browser/engine/oai_message_utils.h"
+#include "crux/components/ai_chat/core/browser/engine/test_utils.h"
+#include "crux/components/ai_chat/core/browser/model_service.h"
+#include "crux/components/ai_chat/core/browser/test_utils.h"
+#include "crux/components/ai_chat/core/browser/tools/mock_tool.h"
+#include "crux/components/ai_chat/core/browser/tools/tool_input_properties.h"
+#include "crux/components/ai_chat/core/common/constants.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/common/test_utils.h"
 #include "components/os_crypt/async/browser/os_crypt_async.h"
 #include "components/os_crypt/async/browser/test_utils.h"
 #include "components/sync_preferences/testing_pref_service_syncable.h"
@@ -171,7 +171,7 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
         {
           "role": "user",
           "content": [
-            {"type": "brave-page-text", "text": "%s"},
+            {"type": "crux-page-text", "text": "%s"},
             {"type": "text", "text": "%s"}
           ]
         }
@@ -252,8 +252,8 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
         {
           "role": "user",
           "content": [
-            {"type": "brave-page-text", "text": "%s"},
-            {"type": "brave-page-text", "text": "%s"},
+            {"type": "crux-page-text", "text": "%s"},
+            {"type": "crux-page-text", "text": "%s"},
             {"type": "text", "text": "%s"}
           ]
         }
@@ -326,9 +326,9 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
     {
       "role": "user",
       "content": [
-        {"type": "brave-page-text",
+        {"type": "crux-page-text",
          "text": "This is a page about The Mandalorian."},
-        {"type": "brave-page-excerpt", "text": "The Mandalorian"},
+        {"type": "crux-page-excerpt", "text": "The Mandalorian"},
         {"type": "text", "text": "Is this related to a broader series?"}
       ]
     }
@@ -423,9 +423,9 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
     {
       "role": "user",
       "content": [
-        {"type": "brave-page-text",
+        {"type": "crux-page-text",
          "text": "This is my page. I have spoken."},
-        {"type": "brave-page-excerpt", "text": "I have spoken."},
+        {"type": "crux-page-excerpt", "text": "I have spoken."},
         {"type": "text", "text": "Which show is this catchphrase from?"}
       ]
     },
@@ -554,7 +554,7 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
     {
       "role": "user",
       "content": [
-        {"type": "brave-page-text", "text": "I have spoken."},
+        {"type": "crux-page-text", "text": "I have spoken."},
         {"type": "text", "text": "Which show is 'This is the way' from?"}
       ]
     },
@@ -631,9 +631,9 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
     {
       "role": "user",
       "content": [
-        {"type": "brave-page-text",
+        {"type": "crux-page-text",
          "text": "This is a sample page content."},
-        {"type": "brave-request-summary", "text": ""}
+        {"type": "crux-request-summary", "text": ""}
       ]
     }
   ])";
@@ -698,17 +698,17 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
 
   // Test with user customization enabled
   {
-    prefs_.SetBoolean(prefs::kBraveAIChatUserCustomizationEnabled, true);
+    prefs_.SetBoolean(prefs::kCruxAIChatUserCustomizationEnabled, true);
 
     base::DictValue customizations_dict;
     customizations_dict.Set("name", "John Doe");
     customizations_dict.Set("job", "Software Engineer");
     customizations_dict.Set("tone", "Professional");
     customizations_dict.Set("other", "Loves coding");
-    prefs_.SetDict(prefs::kBraveAIChatUserCustomizations,
+    prefs_.SetDict(prefs::kCruxAIChatUserCustomizations,
                    std::move(customizations_dict));
 
-    prefs_.SetBoolean(prefs::kBraveAIChatUserMemoryEnabled, false);
+    prefs_.SetBoolean(prefs::kCruxAIChatUserMemoryEnabled, false);
 
     std::string expected_messages = absl::StrFormat(
         R"([
@@ -716,7 +716,7 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
             "role": "user",
             "content": [
               {
-                "type": "brave-user-memory",
+                "type": "crux-user-memory",
                 "memory": {
                   "job": "Software Engineer",
                   "name": "John Doe",
@@ -724,7 +724,7 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
                   "tone": "Professional"
                 }
               },
-              {"type": "brave-page-text", "text": "%s"},
+              {"type": "crux-page-text", "text": "%s"},
               {"type": "text", "text": "%s"}
             ]
           }
@@ -790,13 +790,13 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
 
   // Test with user memory enabled
   {
-    prefs_.SetBoolean(prefs::kBraveAIChatUserCustomizationEnabled, false);
-    prefs_.SetBoolean(prefs::kBraveAIChatUserMemoryEnabled, true);
+    prefs_.SetBoolean(prefs::kCruxAIChatUserCustomizationEnabled, false);
+    prefs_.SetBoolean(prefs::kCruxAIChatUserMemoryEnabled, true);
 
     base::ListValue memories;
     memories.Append("I prefer concise explanations");
     memories.Append("I work in the tech industry");
-    prefs_.SetList(prefs::kBraveAIChatUserMemories, std::move(memories));
+    prefs_.SetList(prefs::kCruxAIChatUserMemories, std::move(memories));
 
     std::string expected_messages = absl::StrFormat(
         R"([
@@ -804,7 +804,7 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
             "role": "user",
             "content": [
               {
-                "type": "brave-user-memory",
+                "type": "crux-user-memory",
                 "memory": {
                   "memories": [
                     "I prefer concise explanations",
@@ -812,7 +812,7 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
                   ]
                 }
               },
-              {"type": "brave-page-text", "text": "%s"},
+              {"type": "crux-page-text", "text": "%s"},
               {"type": "text", "text": "%s"}
             ]
           }
@@ -876,18 +876,18 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
 
   // Test with both customization and memory enabled
   {
-    prefs_.SetBoolean(prefs::kBraveAIChatUserCustomizationEnabled, true);
-    prefs_.SetBoolean(prefs::kBraveAIChatUserMemoryEnabled, true);
+    prefs_.SetBoolean(prefs::kCruxAIChatUserCustomizationEnabled, true);
+    prefs_.SetBoolean(prefs::kCruxAIChatUserMemoryEnabled, true);
 
     base::DictValue customizations_dict;
     customizations_dict.Set("name", "Alice");
     customizations_dict.Set("job", "Designer");
-    prefs_.SetDict(prefs::kBraveAIChatUserCustomizations,
+    prefs_.SetDict(prefs::kCruxAIChatUserCustomizations,
                    std::move(customizations_dict));
 
     base::ListValue memories;
     memories.Append("I like creative solutions");
-    prefs_.SetList(prefs::kBraveAIChatUserMemories, std::move(memories));
+    prefs_.SetList(prefs::kCruxAIChatUserMemories, std::move(memories));
 
     std::string expected_messages = absl::StrFormat(
         R"([
@@ -895,14 +895,14 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
             "role": "user",
             "content": [
               {
-                "type": "brave-user-memory",
+                "type": "crux-user-memory",
                 "memory": {
                   "job": "Designer",
                   "memories": ["I like creative solutions"],
                   "name": "Alice"
                 }
               },
-              {"type": "brave-page-text", "text": "%s"},
+              {"type": "crux-page-text", "text": "%s"},
               {"type": "text", "text": "%s"}
             ]
           }
@@ -965,15 +965,15 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
 
   // Test with both customization and memory disabled
   {
-    prefs_.SetBoolean(prefs::kBraveAIChatUserCustomizationEnabled, false);
-    prefs_.SetBoolean(prefs::kBraveAIChatUserMemoryEnabled, false);
+    prefs_.SetBoolean(prefs::kCruxAIChatUserCustomizationEnabled, false);
+    prefs_.SetBoolean(prefs::kCruxAIChatUserMemoryEnabled, false);
 
     std::string expected_messages = absl::StrFormat(
         R"([
           {
             "role": "user",
             "content": [
-              {"type": "brave-page-text", "text": "%s"},
+              {"type": "crux-page-text", "text": "%s"},
               {"type": "text", "text": "%s"}
             ]
           }
@@ -1031,12 +1031,12 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
 
   // Test with customization enabled but empty values
   {
-    prefs_.SetBoolean(prefs::kBraveAIChatUserCustomizationEnabled, true);
-    prefs_.SetBoolean(prefs::kBraveAIChatUserMemoryEnabled, false);
+    prefs_.SetBoolean(prefs::kCruxAIChatUserCustomizationEnabled, true);
+    prefs_.SetBoolean(prefs::kCruxAIChatUserMemoryEnabled, false);
 
     // Set empty customizations dict
     base::DictValue empty_customizations_dict;
-    prefs_.SetDict(prefs::kBraveAIChatUserCustomizations,
+    prefs_.SetDict(prefs::kCruxAIChatUserCustomizations,
                    std::move(empty_customizations_dict));
 
     std::string expected_messages = absl::StrFormat(
@@ -1044,7 +1044,7 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
           {
             "role": "user",
             "content": [
-              {"type": "brave-page-text", "text": "%s"},
+              {"type": "crux-page-text", "text": "%s"},
               {"type": "text", "text": "%s"}
             ]
           }
@@ -1102,19 +1102,19 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
 
   // Test with memory enabled but empty values
   {
-    prefs_.SetBoolean(prefs::kBraveAIChatUserCustomizationEnabled, false);
-    prefs_.SetBoolean(prefs::kBraveAIChatUserMemoryEnabled, true);
+    prefs_.SetBoolean(prefs::kCruxAIChatUserCustomizationEnabled, false);
+    prefs_.SetBoolean(prefs::kCruxAIChatUserMemoryEnabled, true);
 
     // Set empty memories list
     base::ListValue empty_memories;
-    prefs_.SetList(prefs::kBraveAIChatUserMemories, std::move(empty_memories));
+    prefs_.SetList(prefs::kCruxAIChatUserMemories, std::move(empty_memories));
 
     std::string expected_messages = absl::StrFormat(
         R"([
           {
             "role": "user",
             "content": [
-              {"type": "brave-page-text", "text": "%s"},
+              {"type": "crux-page-text", "text": "%s"},
               {"type": "text", "text": "%s"}
             ]
           }
@@ -1176,18 +1176,18 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
   auto* mock_api_client = GetMockConversationAPIClient();
 
   // Setup user memory to ensure it's available but should be excluded
-  prefs_.SetBoolean(prefs::kBraveAIChatUserCustomizationEnabled, true);
+  prefs_.SetBoolean(prefs::kCruxAIChatUserCustomizationEnabled, true);
   base::DictValue customizations_dict;
   customizations_dict.Set("name", "John Doe");
   customizations_dict.Set("job", "Software Engineer");
-  prefs_.SetDict(prefs::kBraveAIChatUserCustomizations,
+  prefs_.SetDict(prefs::kCruxAIChatUserCustomizations,
                  std::move(customizations_dict));
 
-  prefs_.SetBoolean(prefs::kBraveAIChatUserMemoryEnabled, true);
+  prefs_.SetBoolean(prefs::kCruxAIChatUserMemoryEnabled, true);
   base::ListValue memories;
   memories.Append("I prefer concise explanations");
   memories.Append("I work in the tech industry");
-  prefs_.SetList(prefs::kBraveAIChatUserMemories, std::move(memories));
+  prefs_.SetList(prefs::kCruxAIChatUserMemories, std::move(memories));
 
   // Expect NO memory content block when is_temporary_chat=true
   std::string expected_messages = absl::StrFormat(
@@ -1195,7 +1195,7 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
         {
           "role": "user",
           "content": [
-            {"type": "brave-page-text", "text": "%s"},
+            {"type": "crux-page-text", "text": "%s"},
             {"type": "text", "text": "%s"}
           ]
         }
@@ -1969,7 +1969,7 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
         {
           "role": "user",
           "content": [
-            {"type": "brave-page-text", "text": "This is a page about The Mandalorian."},
+            {"type": "crux-page-text", "text": "This is a page about The Mandalorian."},
             {"type": "text", "text": "These PDFs are uploaded by the user"},
             {"type": "file", "file": {"filename": "%s", "file_data": "%s"}},
             {"type": "file", "file": {"filename": "%s", "file_data": "%s"}},
@@ -2088,7 +2088,7 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
         {
           "role": "user",
           "content": [
-            {"type": "brave-page-text", "text": "This is a page about The Mandalorian."},
+            {"type": "crux-page-text", "text": "This is a page about The Mandalorian."},
             {"type": "text", "text": "These images are uploaded by the user"},
             {"type": "image_url", "image_url": {"url": "%s"}},
             {"type": "text", "text": "These images are screenshots"},
@@ -2286,7 +2286,7 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
         {
           "role": "user",
           "content": [
-            {"type": "brave-page-text", "text": "This is a page about The Mandalorian."},
+            {"type": "crux-page-text", "text": "This is a page about The Mandalorian."},
             {"type": "text", "text": "These PDFs are uploaded by the user"},
             {"type": "file", "file": {"filename": "%s", "file_data": "%s"}},
             {"type": "file", "file": {"filename": "%s", "file_data": "%s"}},
@@ -2994,9 +2994,9 @@ TEST_F(EngineConsumerConversationAPIUnitTest, GenerateQuestionSuggestions) {
     {
       "role": "user",
       "content": [
-        {"type": "brave-video-transcript", "text": "Sample video content."},
-        {"type": "brave-page-text", "text": "Sample page content."},
-        {"type": "brave-request-questions", "text": ""}
+        {"type": "crux-video-transcript", "text": "Sample video content."},
+        {"type": "crux-page-text", "text": "Sample page content."},
+        {"type": "crux-request-questions", "text": ""}
       ]
     }
   ])";
@@ -3178,7 +3178,7 @@ TEST_P(EngineConsumerConversationAPIUnitTest_GenerateRewrite,
           {
             "role": "user",
             "content": [
-              {"type": "brave-page-excerpt", "text": "%s"},
+              {"type": "crux-page-excerpt", "text": "%s"},
               {"type": "%s", "text": "", "tone": "%s"}
             ]
           }
@@ -3190,7 +3190,7 @@ TEST_P(EngineConsumerConversationAPIUnitTest_GenerateRewrite,
           {
             "role": "user",
             "content": [
-              {"type": "brave-page-excerpt", "text": "%s"},
+              {"type": "crux-page-excerpt", "text": "%s"},
               {"type": "%s", "text": "%s"}
             ]
           }
@@ -3281,40 +3281,40 @@ INSTANTIATE_TEST_SUITE_P(
         GenerateRewriteTestParam{
             "Paraphrase", mojom::ActionType::PARAPHRASE,
             mojom::ContentBlock::Tag::kSimpleRequestContentBlock, "",
-            "brave-request-paraphrase", mojom::SimpleRequestType::kParaphrase},
+            "crux-request-paraphrase", mojom::SimpleRequestType::kParaphrase},
         GenerateRewriteTestParam{
             "Improve", mojom::ActionType::IMPROVE,
             mojom::ContentBlock::Tag::kSimpleRequestContentBlock, "",
-            "brave-request-improve-excerpt-language",
+            "crux-request-improve-excerpt-language",
             mojom::SimpleRequestType::kImprove},
         GenerateRewriteTestParam{
             "Shorten", mojom::ActionType::SHORTEN,
             mojom::ContentBlock::Tag::kSimpleRequestContentBlock, "",
-            "brave-request-shorten", mojom::SimpleRequestType::kShorten},
+            "crux-request-shorten", mojom::SimpleRequestType::kShorten},
         GenerateRewriteTestParam{
             "Expand", mojom::ActionType::EXPAND,
             mojom::ContentBlock::Tag::kSimpleRequestContentBlock, "",
-            "brave-request-expansion", mojom::SimpleRequestType::kExpand},
+            "crux-request-expansion", mojom::SimpleRequestType::kExpand},
         GenerateRewriteTestParam{
             "Academic", mojom::ActionType::ACADEMICIZE,
             mojom::ContentBlock::Tag::kChangeToneContentBlock, "academic",
-            "brave-request-change-tone"},
+            "crux-request-change-tone"},
         GenerateRewriteTestParam{
             "Professional", mojom::ActionType::PROFESSIONALIZE,
             mojom::ContentBlock::Tag::kChangeToneContentBlock, "professional",
-            "brave-request-change-tone"},
+            "crux-request-change-tone"},
         GenerateRewriteTestParam{
             "Casual", mojom::ActionType::CASUALIZE,
             mojom::ContentBlock::Tag::kChangeToneContentBlock, "casual",
-            "brave-request-change-tone"},
+            "crux-request-change-tone"},
         GenerateRewriteTestParam{
             "Funny", mojom::ActionType::FUNNY_TONE,
             mojom::ContentBlock::Tag::kChangeToneContentBlock, "funny",
-            "brave-request-change-tone"},
+            "crux-request-change-tone"},
         GenerateRewriteTestParam{
             "Persuasive", mojom::ActionType::PERSUASIVE_TONE,
             mojom::ContentBlock::Tag::kChangeToneContentBlock, "persuasive",
-            "brave-request-change-tone"}),
+            "crux-request-change-tone"}),
     [](const testing::TestParamInfo<GenerateRewriteTestParam>& info) {
       return info.param.name;
     });
@@ -3482,7 +3482,7 @@ TEST_F(EngineConsumerConversationAPIUnitTest, GetSuggestedTopics) {
           "role": "user",
           "content": [
             {
-              "type": "brave-suggest-focus-topics",
+              "type": "crux-suggest-focus-topics",
               "text": "%s"
             }
           ]
@@ -3495,7 +3495,7 @@ TEST_F(EngineConsumerConversationAPIUnitTest, GetSuggestedTopics) {
           "role": "user",
           "content": [
             {
-              "type": "brave-suggest-focus-topics",
+              "type": "crux-suggest-focus-topics",
               "text": "%s"
             }
           ]
@@ -3507,7 +3507,7 @@ TEST_F(EngineConsumerConversationAPIUnitTest, GetSuggestedTopics) {
       "role": "user",
       "content": [
         {
-          "type": "brave-reduce-focus-topics",
+          "type": "crux-reduce-focus-topics",
           "text": "[\"topic1\",\"topic2\",\"topic3\",\"topic7\",\"topic3\",\"topic4\",\"topic5\",\"topic6\"]"
         }
       ]
@@ -3695,7 +3695,7 @@ TEST_F(EngineConsumerConversationAPIUnitTest, GetSuggestedTopics) {
       "role": "user",
       "content": [
         {
-          "type": "brave-reduce-focus-topics",
+          "type": "crux-reduce-focus-topics",
           "text": "[\"topic1\",\"topic2\",\"topic3\",\"topic7\"]"
         }
       ]
@@ -3875,7 +3875,7 @@ TEST_F(EngineConsumerConversationAPIUnitTest,
           "role": "user",
           "content": [
             {
-              "type": "brave-suggest-focus-topics-emoji",
+              "type": "crux-suggest-focus-topics-emoji",
               "text": "%s"
             }
           ]
@@ -3927,7 +3927,7 @@ TEST_F(EngineConsumerConversationAPIUnitTest, GetFocusTabs) {
           "role": "user",
           "content": [
             {
-              "type": "brave-filter-tabs",
+              "type": "crux-filter-tabs",
               "text": "%s",
               "topic": "test_topic"
             }
@@ -3941,7 +3941,7 @@ TEST_F(EngineConsumerConversationAPIUnitTest, GetFocusTabs) {
           "role": "user",
           "content": [
             {
-              "type": "brave-filter-tabs",
+              "type": "crux-filter-tabs",
               "text": "%s",
               "topic": "test_topic"
             }
@@ -4011,7 +4011,7 @@ TEST_F(EngineConsumerConversationAPIUnitTest, GetFocusTabs) {
           "role": "user",
           "content": [
             {
-              "type": "brave-filter-tabs",
+              "type": "crux-filter-tabs",
               "text": "%s",
               "topic": "test_topic2"
             }
@@ -4025,7 +4025,7 @@ TEST_F(EngineConsumerConversationAPIUnitTest, GetFocusTabs) {
           "role": "user",
           "content": [
             {
-              "type": "brave-filter-tabs",
+              "type": "crux-filter-tabs",
               "text": "%s",
               "topic": "test_topic2"
             }

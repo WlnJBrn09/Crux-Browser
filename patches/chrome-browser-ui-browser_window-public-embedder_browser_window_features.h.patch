@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/ui/browser_window/public/embedder_browser_window_features.h b/chrome/browser/ui/browser_window/public/embedder_browser_window_features.h
-index 67af5a42c04eec3fec5364b13d7715fac7bf5e68..1e4aa760bcb5c86399657aaa6f5f6cc6719757a9 100644
+index 67af5a42c04eec3fec5364b13d7715fac7bf5e68..0e06d4e9278714fe99ff26d312df6604e11006d0 100644
 --- a/chrome/browser/ui/browser_window/public/embedder_browser_window_features.h
 +++ b/chrome/browser/ui/browser_window/public/embedder_browser_window_features.h
 @@ -7,6 +7,8 @@
  
  #include "ui/base/unowned_user_data/scoped_unowned_user_data.h"
  
-+class BraveBrowserWindowFeatures;
++class CruxBrowserWindowFeatures;
 +
  class BrowserView;
  class BrowserWindowInterface;
@@ -16,8 +16,8 @@ index 67af5a42c04eec3fec5364b13d7715fac7bf5e68..1e4aa760bcb5c86399657aaa6f5f6cc6
    void TearDownPreBrowserWindowDestruction();
  
 + protected:
-+  std::unique_ptr<BraveBrowserWindowFeatures>
-+      brave_browser_window_features_;
++  std::unique_ptr<CruxBrowserWindowFeatures>
++      crux_browser_window_features_;
 +
   private:
    // Embedder-specific feature members:

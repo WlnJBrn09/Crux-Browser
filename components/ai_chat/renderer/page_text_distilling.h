@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_RENDERER_PAGE_TEXT_DISTILLING_H_
-#define BRAVE_COMPONENTS_AI_CHAT_RENDERER_PAGE_TEXT_DISTILLING_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_RENDERER_PAGE_TEXT_DISTILLING_H_
+#define CRUX_COMPONENTS_AI_CHAT_RENDERER_PAGE_TEXT_DISTILLING_H_
 
 #include <cstdint>
 #include <optional>
@@ -13,7 +13,7 @@
 
 #include "base/containers/fixed_flat_map.h"
 #include "base/functional/callback_forward.h"
-#include "brave/components/ai_chat/resources/custom_site_distiller_scripts/grit/custom_site_distiller_scripts_generated.h"
+#include "crux/components/ai_chat/resources/custom_site_distiller_scripts/grit/custom_site_distiller_scripts_generated.h"
 
 namespace content {
 class RenderFrame;
@@ -54,4 +54,4 @@ void DistillPageTextViaSiteScript(
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_RENDERER_PAGE_TEXT_DISTILLING_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_RENDERER_PAGE_TEXT_DISTILLING_H_

@@ -25,7 +25,7 @@ import launcher
 class PosixBlockTest(unittest.TestCase):
     """Exercises the bash/zsh managed-block helpers."""
 
-    DIR = Path('/home/dev/src/brave/tools/cr/bootstrap')
+    DIR = Path('/home/dev/src/crux/tools/cr/bootstrap')
 
     def test_apply_block_appends_single_block(self):
         result = bootstrap.apply_block('existing line\n', self.DIR)
@@ -93,7 +93,7 @@ class FishDropInTest(unittest.TestCase):
 class WindowsPathTest(unittest.TestCase):
     """Exercises the Windows PATH add/remove helpers."""
 
-    DIR = Path(r'C:\dev\src\brave\tools\cr\bootstrap')
+    DIR = Path(r'C:\dev\src\crux\tools\cr\bootstrap')
 
     def test_add_prepends_first(self):
         result = bootstrap.add_windows_entry(r'C:\Windows;C:\Tools', self.DIR)
@@ -190,7 +190,7 @@ class ResolveVpython3Test(unittest.TestCase):
         # resolved interpreter is always a vpython3 (vpython3.bat on Windows).
         # shutil.which() mirrors the case of the matched PATHEXT entry (often
         # ".BAT" on Windows), so compare case-insensitively.
-        resolved = launcher._resolve_vpython3(Path('/home/dev/src/brave'))
+        resolved = launcher._resolve_vpython3(Path('/home/dev/src/crux'))
         self.assertIn(resolved.name.lower(), ('vpython3', 'vpython3.bat'))
 
 
@@ -291,7 +291,7 @@ class FindShimTargetTest(unittest.TestCase):
         self.assertTrue(target.path.endswith('node_modules/pnpm/bin/pnpm.mjs'))
         self.assertEqual(
             target.self_update_extra_dep_entry,
-            'src/brave/third_party/node/node_modules',
+            'src/crux/third_party/node/node_modules',
         )
 
     def test_unknown_token_raises(self):
@@ -310,8 +310,8 @@ class ResolveInvocationTest(unittest.TestCase):
 
     def _checkout(self, root: Path) -> Path:
         # resolve_invocation treats checkout.parent.parent as the workspace
-        # root, joining the src/brave-prefixed target paths onto it.
-        return root / 'src' / 'brave'
+        # root, joining the src/crux-prefixed target paths onto it.
+        return root / 'src' / 'crux'
 
     def _make_target(self, root: Path, key: str) -> Path:
         target = root / launcher.SHIM_TARGETS[key].path
@@ -645,7 +645,7 @@ class ResolveInvocationTest(unittest.TestCase):
         # An entry the checkout's EXTRA_DEPS does not pin raises KeyError from
         # check_extra_deps_installed; needs_update() swallows it and self-update
         # is not attempted.
-        updater = launcher.SelfUpdater(Path('/ws/src/brave'), 'src/absent')
+        updater = launcher.SelfUpdater(Path('/ws/src/crux'), 'src/absent')
         module = mock.Mock()
         module.check_extra_deps_installed.side_effect = KeyError('src/absent')
         with mock.patch.object(
@@ -656,9 +656,9 @@ class ResolveInvocationTest(unittest.TestCase):
 
 class ResolveCheckoutTest(unittest.TestCase):
     """Exercises `launcher._resolve_checkout`: env-vs-cwd precedence, and the
-    cwd-upward search for the first ancestor `src/brave` carrying our
+    cwd-upward search for the first ancestor `src/crux` carrying our
     sentinel (by layout, not git) -- covering being inside the checkout,
-    inside a nested DEPS repo, above `src/brave`, and beside it as a sibling
+    inside a nested DEPS repo, above `src/crux`, and beside it as a sibling
     chromium dir.
     """
 
@@ -675,7 +675,7 @@ class ResolveCheckoutTest(unittest.TestCase):
             os.environ[self.ENV_VAR] = self._saved
 
     def _make_checkout(self, root: Path) -> Path:
-        checkout = root / 'src' / 'brave'
+        checkout = root / 'src' / 'crux'
         sentinel = checkout / 'tools' / 'cr' / 'bootstrap' / 'launcher.py'
         sentinel.parent.mkdir(parents=True, exist_ok=True)
         sentinel.write_text('', encoding='utf-8', newline='')
@@ -703,8 +703,8 @@ class ResolveCheckoutTest(unittest.TestCase):
                 self._resolve_from_cwd(nested).resolve(), checkout.resolve()
             )
 
-    def test_resolves_from_above_src_brave(self):
-        # The `npm run init` case: cwd is the workspace root, src/brave a child.
+    def test_resolves_from_above_src_crux(self):
+        # The `npm run init` case: cwd is the workspace root, src/crux a child.
         with tempfile.TemporaryDirectory() as tmp:
             checkout = self._make_checkout(Path(tmp))
             self.assertEqual(
@@ -712,7 +712,7 @@ class ResolveCheckoutTest(unittest.TestCase):
             )
 
     def test_resolves_from_sibling_chromium_dir(self):
-        # A chromium dir like src/chrome resolves to the sibling src/brave.
+        # A chromium dir like src/chrome resolves to the sibling src/crux.
         with tempfile.TemporaryDirectory() as tmp:
             checkout = self._make_checkout(Path(tmp))
             chrome = Path(tmp) / 'src' / 'chrome'
@@ -729,8 +729,8 @@ class ResolveCheckoutTest(unittest.TestCase):
 
     def test_requires_sentinel(self):
         with tempfile.TemporaryDirectory() as tmp:
-            # A bare src/brave without the bootstrap sentinel is not a checkout.
-            (Path(tmp) / 'src' / 'brave').mkdir(parents=True)
+            # A bare src/crux without the bootstrap sentinel is not a checkout.
+            (Path(tmp) / 'src' / 'crux').mkdir(parents=True)
             self.assertIsNone(self._resolve_from_cwd(Path(tmp)))
 
     def test_prefers_env_over_cwd(self):
@@ -760,7 +760,7 @@ class ResolveCheckoutTest(unittest.TestCase):
         # never set.
         with tempfile.TemporaryDirectory() as tmp:
             os.environ[self.ENV_VAR] = str(
-                Path(tmp) / 'stale' / 'src' / 'brave'
+                Path(tmp) / 'stale' / 'src' / 'crux'
             )
             cwd_checkout = self._make_checkout(Path(tmp) / 'cwd')
             checkout = self._resolve_from_cwd(cwd_checkout)
@@ -783,7 +783,7 @@ class ResolveCheckoutTest(unittest.TestCase):
 
 
 class MainPropagatesCheckoutEnvTest(unittest.TestCase):
-    """End-to-end: `main` records the resolved checkout in `$BRAVE_LAUNCHER_
+    """End-to-end: `main` records the resolved checkout in `$CRUX_LAUNCHER_
     CHECKOUT` for the subprocess it launches, so a grandchild shim invocation
     made from outside any checkout (an npm/pnpm lifecycle script running in a
     package manager's temp extraction dir, say) still resolves it -- instead of
@@ -802,7 +802,7 @@ class MainPropagatesCheckoutEnvTest(unittest.TestCase):
             os.environ[self.ENV_VAR] = self._saved
 
     def _make_checkout(self, root: Path) -> Path:
-        checkout = root / 'src' / 'brave'
+        checkout = root / 'src' / 'crux'
         sentinel = checkout / 'tools' / 'cr' / 'bootstrap' / 'launcher.py'
         sentinel.parent.mkdir(parents=True, exist_ok=True)
         sentinel.write_text('', encoding='utf-8', newline='')
@@ -977,7 +977,7 @@ class MainPropagatesCheckoutEnvTest(unittest.TestCase):
             pnpm_target = root / launcher.SHIM_TARGETS['pnpm'].path
             pnpm_target.parent.mkdir(parents=True, exist_ok=True)
             pnpm_target.write_text('', encoding='utf-8', newline='')
-            checkout = root / 'src' / 'brave'
+            checkout = root / 'src' / 'crux'
             sentinel = checkout / 'tools' / 'cr' / 'bootstrap' / 'launcher.py'
             sentinel.parent.mkdir(parents=True, exist_ok=True)
             sentinel.write_text('', encoding='utf-8', newline='')
@@ -985,7 +985,7 @@ class MainPropagatesCheckoutEnvTest(unittest.TestCase):
 
             # cwd is pnpm's own store tmp dir, e.g.
             # ~/.local/share/pnpm/store/v11/tmp/_tmp_DAPDJk -- a sibling tree
-            # with no `src/brave` anywhere above it.
+            # with no `src/crux` anywhere above it.
             pnpm_store_tmp = (
                 Path(tmp)
                 / '.local'
@@ -1077,7 +1077,7 @@ class MainFailsOnBrokenSelfUpdateTest(unittest.TestCase):
             # Resolved, as the launcher resolves the checkout: on Windows the
             # temp dir can be an 8.3 short name (`ADMINI~1`).
             root = Path(tmp).resolve()
-            checkout = root / 'src' / 'brave'
+            checkout = root / 'src' / 'crux'
             sentinel = checkout / 'tools' / 'cr' / 'bootstrap' / 'launcher.py'
             sentinel.parent.mkdir(parents=True, exist_ok=True)
             sentinel.write_text('', encoding='utf-8', newline='')
@@ -1118,13 +1118,13 @@ class MultiRepoSelfUpdaterTest(unittest.TestCase):
     it must always talk to the tree governing the current directory.
     """
 
-    NODE = 'src/brave/third_party/node/node-linux-x64'
+    NODE = 'src/crux/third_party/node/node-linux-x64'
 
     # `tools/cr` of the checkout launcher.py lives in (its "own" checkout).
     _OWN_CR = Path(launcher.__file__).resolve().parents[1]
 
     def _target_cr(self, root: Path) -> Path:
-        cr = root / 'src' / 'brave' / 'tools' / 'cr'
+        cr = root / 'src' / 'crux' / 'tools' / 'cr'
         cr.mkdir(parents=True, exist_ok=True)
         return cr
 
@@ -1138,7 +1138,7 @@ class MultiRepoSelfUpdaterTest(unittest.TestCase):
                 encoding='utf-8',
                 newline='',
             )
-            checkout = root / 'src' / 'brave'
+            checkout = root / 'src' / 'crux'
             module = launcher.SelfUpdater(checkout, 'x')._load_extra_deps()
             self.assertEqual(module.EXTRA_DEPS, {'src/only/in/target': 1})
             self.assertNotIn(self.NODE, module.EXTRA_DEPS)
@@ -1149,7 +1149,7 @@ class MultiRepoSelfUpdaterTest(unittest.TestCase):
             (self._target_cr(root) / 'tarball_installer.py').write_text(
                 '', encoding='utf-8', newline=''
             )
-            checkout = root / 'src' / 'brave'
+            checkout = root / 'src' / 'crux'
             with mock.patch.object(
                 launcher.subprocess, 'call', return_value=0
             ) as call:
@@ -1173,7 +1173,7 @@ class MultiRepoSelfUpdaterTest(unittest.TestCase):
         # target's workspace root, not the launcher's.
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            checkout = root / 'src' / 'brave'
+            checkout = root / 'src' / 'crux'
             # `extra_deps.py` loads the sibling `EXTRA_DEPS` data file, so the
             # target checkout needs both.
             shutil.copy(

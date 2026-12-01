@@ -5,9 +5,9 @@
 
 substitutions:
   - description: |
-      Add Brave-specific pak descriptior
+      Add Crux-specific pak descriptior
 
-      File descriptor for brave_resources.pak, passed from the browser process
+      File descriptor for crux_resources.pak, passed from the browser process
       which opens it from the APK via JNI) to child processes. Native-only
       javaless) renderers have no JVM and cannot open the APK asset themselves,
       so they load the pak from this descriptor instead.
@@ -18,6 +18,6 @@ substitutions:
     regex:
       re_pattern: '(enum \{.+)(\};)'
       replace: |-
-        \1  kBraveResourcesPakDescriptor,
+        \1  kCruxResourcesPakDescriptor,
         \2
       re_flags: [DOTALL]

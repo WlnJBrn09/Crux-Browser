@@ -6,80 +6,83 @@
 # common includes which can help minimize patches for
 # src/third_party/blink/renderer/core/BUILD.gn
 
-import("//brave/third_party/blink/renderer/core/brave_page_graph/sources.gni")
+import("//crux/third_party/blink/renderer/core/crux_page_graph/sources.gni")
 
-brave_blink_renderer_platform_visibility =
-    [ "//brave/third_party/blink/renderer/platform:unit_tests" ]
+crux_blink_renderer_platform_visibility =
+    [ "//crux/third_party/blink/renderer/platform:unit_tests" ]
 
-brave_blink_renderer_platform_public_deps = []
+crux_blink_renderer_platform_public_deps = []
 
-brave_blink_renderer_platform_sources = [
-  "//brave/third_party/blink/renderer/platform/brave_audio_farbling_helper.cc",
-  "//brave/third_party/blink/renderer/platform/brave_audio_farbling_helper.h",
+crux_blink_renderer_platform_sources = [
+  "//crux/third_party/blink/renderer/platform/crux_audio_farbling_helper.cc",
+  "//crux/third_party/blink/renderer/platform/crux_audio_farbling_helper.h",
 ]
 
-brave_blink_renderer_platform_deps = []
+crux_blink_renderer_platform_deps = []
 
-brave_blink_renderer_core_visibility =
-    [ "//brave/third_party/blink/renderer/*" ]
+crux_blink_renderer_core_visibility =
+    [ "//crux/third_party/blink/renderer/*" ]
 
-brave_blink_renderer_core_public_deps = [
-  "//brave/components/brave_page_graph/common:buildflags",
-  "//brave/third_party/blink/renderer",
+crux_blink_renderer_core_public_deps = [
+  "//crux/components/crux_page_graph/common:buildflags",
+  "//crux/third_party/blink/renderer",
 ]
 
-brave_blink_renderer_core_sources = [
-  "//brave/third_party/blink/renderer/bindings/core/webgl/webgl_farbled_extension_handler.cc",
-  "//brave/third_party/blink/renderer/bindings/core/webgl/webgl_farbled_extension_handler.h",
-  "//brave/third_party/blink/renderer/core/farbling/brave_session_cache.cc",
-  "//brave/third_party/blink/renderer/core/farbling/brave_session_cache.h",
-  "//brave/third_party/blink/renderer/core/resource_pool_limiter/resource_pool_limiter.cc",
-  "//brave/third_party/blink/renderer/core/resource_pool_limiter/resource_pool_limiter.h",
+crux_blink_renderer_core_sources = [
+  "//crux/third_party/blink/renderer/bindings/core/webgl/webgl_farbled_extension_handler.cc",
+  "//crux/third_party/blink/renderer/bindings/core/webgl/webgl_farbled_extension_handler.h",
+  "//crux/third_party/blink/renderer/core/crux/crux_arrow_scroll.cc",
+  "//crux/third_party/blink/renderer/core/crux/crux_arrow_scroll.h",
+  "//crux/third_party/blink/renderer/core/farbling/crux_session_cache.cc",
+  "//crux/third_party/blink/renderer/core/farbling/crux_session_cache.h",
+  "//crux/third_party/blink/renderer/core/resource_pool_limiter/resource_pool_limiter.cc",
+  "//crux/third_party/blink/renderer/core/resource_pool_limiter/resource_pool_limiter.h",
 ]
 
-brave_blink_renderer_core_deps = [
-  "//brave/components/brave_shields/core/common:mojom",
-  "//brave/components/brave_shields/core/common/",
-  "//brave/components/brave_user_agent/common",
+crux_blink_renderer_core_deps = [
+  "//crux/components/crux_shields/core/common:mojom",
+  "//crux/components/crux_shields/core/common/",
+  "//crux/components/crux_user_agent/common",
+  "//crux/components/crux_mouse/common",
 ]
 
 if (!is_android && !is_ios) {
-  brave_blink_renderer_core_deps += [ "//brave/components/brave_geolocation_permission/common:brave_geolocation_permission_blink" ]
+  crux_blink_renderer_core_deps += [ "//crux/components/crux_geolocation_permission/common:crux_geolocation_permission_blink" ]
 }
 
-brave_blink_renderer_core_public_deps += brave_page_graph_core_public_deps
-brave_blink_renderer_core_sources += brave_page_graph_core_sources
-brave_blink_renderer_core_deps += brave_page_graph_core_deps
+crux_blink_renderer_core_public_deps += crux_page_graph_core_public_deps
+crux_blink_renderer_core_sources += crux_page_graph_core_sources
+crux_blink_renderer_core_deps += crux_page_graph_core_deps
 
 # common includes which can help minimize patches for
 # src/third_party/blink/renderer/modules/BUILD.gn
-brave_blink_renderer_modules_visibility =
-    [ "//brave/third_party/blink/renderer/*" ]
+crux_blink_renderer_modules_visibility =
+    [ "//crux/third_party/blink/renderer/*" ]
 
-brave_blink_sub_modules = [
-  "//brave/third_party/blink/renderer/modules/brave",
-  "//brave/third_party/blink/renderer/modules/global_privacy_control",
+crux_blink_sub_modules = [
+  "//crux/third_party/blink/renderer/modules/crux",
+  "//crux/third_party/blink/renderer/modules/global_privacy_control",
 ]
 
 # common includes which can help minimize patches for
 # third_party/blink/renderer/bindings/idl_in_modules.gni
-brave_static_idl_files_in_modules = [
-  "//brave/third_party/blink/renderer/modules/brave/brave.idl",
-  "//brave/third_party/blink/renderer/modules/brave/navigator_brave.idl",
-  "//brave/third_party/blink/renderer/modules/brave/worker_navigator_brave.idl",
-  "//brave/third_party/blink/renderer/modules/global_privacy_control/navigator_global_privacy_control.idl",
-  "//brave/third_party/blink/renderer/modules/global_privacy_control/worker_navigator_global_privacy_control.idl",
+crux_static_idl_files_in_modules = [
+  "//crux/third_party/blink/renderer/modules/crux/crux.idl",
+  "//crux/third_party/blink/renderer/modules/crux/navigator_crux.idl",
+  "//crux/third_party/blink/renderer/modules/crux/worker_navigator_crux.idl",
+  "//crux/third_party/blink/renderer/modules/global_privacy_control/navigator_global_privacy_control.idl",
+  "//crux/third_party/blink/renderer/modules/global_privacy_control/worker_navigator_global_privacy_control.idl",
 ]
 
 # We ship our own Navigator/WorkerNavigator globalPrivacyControl bindings which
 # are gated on the user-facing GPC setting rather than upstream's feature flag,
 # so we drop the upstream mixin IDL to avoid duplicate generated attribute
 # callbacks.
-brave_static_idl_files_to_exclude_in_modules = [ "//third_party/blink/renderer/modules/global_privacy_control/navigator_global_privacy_control.idl" ]
+crux_static_idl_files_to_exclude_in_modules = [ "//third_party/blink/renderer/modules/global_privacy_control/navigator_global_privacy_control.idl" ]
 
 # common includes which can help minimize patches for
 # third_party/blink/renderer/bindings/generated_in_modules.gni
-brave_generated_interface_sources_in_modules = [
-  "$root_gen_dir/third_party/blink/renderer/bindings/modules/v8/v8_brave.h",
-  "$root_gen_dir/third_party/blink/renderer/bindings/modules/v8/v8_brave.cc",
+crux_generated_interface_sources_in_modules = [
+  "$root_gen_dir/third_party/blink/renderer/bindings/modules/v8/v8_crux.h",
+  "$root_gen_dir/third_party/blink/renderer/bindings/modules/v8/v8_crux.cc",
 ]

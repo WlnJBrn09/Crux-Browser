@@ -1,0 +1,128 @@
+# Copyright (c) 2025 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//ui/webui/resources/tools/build_webui.gni")
+
+build_webui("build") {
+  grd_prefix = "crux_account"
+
+  static_files = [
+    "crux_account_page.css",
+    "crux_account_page.html",
+  ]
+
+  # Settings is native on Android/iOS, so this WebUI also serves the account
+  # rows as a second page at `crux://account/settings`. On desktop the rows
+  # are compiled into the crux://settings bundle instead - see
+  # //crux/browser/resources/settings/sources.gni.
+  if (is_android || is_ios) {
+    static_files += [ "crux_account_settings_page.html" ]
+  }
+
+  ts_files = [
+    "crux_account_browser_proxy.ts",
+    "crux_account_common.ts",
+    "crux_account_credentials_dialog.html.ts",
+    "crux_account_credentials_dialog.ts",
+    "crux_account_deletion_dialog.html.ts",
+    "crux_account_deletion_dialog.ts",
+    "crux_account_dialog.html.ts",
+    "crux_account_dialog.ts",
+    "crux_account_dialogs.html.ts",
+    "crux_account_dialogs.ts",
+    "crux_account_email_input.html.ts",
+    "crux_account_email_input.ts",
+    "crux_account_email_typo.ts",
+    "crux_account_entry_dialog.html.ts",
+    "crux_account_entry_dialog.ts",
+    "crux_account_otp_dialog.html.ts",
+    "crux_account_otp_dialog.ts",
+    "crux_account_otp_input.html.ts",
+    "crux_account_otp_input.ts",
+    "crux_account_password_icons.html.ts",
+    "crux_account_password_icons.ts",
+    "crux_account_password_input.html.ts",
+    "crux_account_password_input.ts",
+    "crux_account_password_reset_dialog.html.ts",
+    "crux_account_password_reset_dialog.ts",
+    "crux_account_password_strength_meter.html.ts",
+    "crux_account_password_strength_meter.ts",
+    "crux_account_shared.ts",
+    "crux_account_sign_in_dialog.html.ts",
+    "crux_account_sign_in_dialog.ts",
+  ]
+
+  if (is_android || is_ios) {
+    ts_files += [
+      "crux_account_compact_row.html.ts",
+      "crux_account_compact_row.ts",
+      "crux_account_compact_row_browser_proxy.ts",
+      "crux_account_details.html.ts",
+      "crux_account_details.ts",
+      "crux_account_link_row.html.ts",
+      "crux_account_link_row.ts",
+      "crux_account_logged_out_row.html.ts",
+      "crux_account_logged_out_row.ts",
+      "crux_account_row.html.ts",
+      "crux_account_row.ts",
+      "crux_account_row_base.ts",
+      "crux_account_row_browser_proxy.ts",
+      "crux_account_text_truncator.ts",
+    ]
+  }
+
+  css_files = [
+    "crux_account_common.css",
+    "crux_account_deletion_dialog.css",
+    "crux_account_dialog.css",
+    "crux_account_entry_dialog.css",
+    "crux_account_otp_input.css",
+    "crux_account_password_icons.css",
+    "crux_account_password_reset_dialog.css",
+    "crux_account_password_strength_meter.css",
+    "crux_account_sign_in_dialog.css",
+  ]
+
+  if (is_android || is_ios) {
+    css_files += [
+      "crux_account_compact_row.css",
+      "crux_account_details.css",
+      "crux_account_link_row.css",
+      "crux_account_row_common.css",
+    ]
+  }
+
+  webui_context_type = "trusted"
+
+  use_crux_grit = true
+  grit_output_dir = target_gen_dir
+
+  ts_definitions = [ "//tools/typescript/definitions/chrome_send.d.ts" ]
+
+  ts_deps = [
+    "//third_party/lit/v3_0:build_ts",
+    "//ui/webui/resources/js:build_ts",
+    "//ui/webui/resources/mojo:build_ts",
+  ]
+
+  mojo_files = [
+    "$root_gen_dir/crux/components/crux_account/mojom/crux_account.mojom-webui.ts",
+    "$root_gen_dir/crux/components/crux_account/mojom/change_password.mojom-webui.ts",
+    "$root_gen_dir/crux/components/crux_account/mojom/delete_account.mojom-webui.ts",
+    "$root_gen_dir/crux/components/crux_account/mojom/get_service_token.mojom-webui.ts",
+    "$root_gen_dir/crux/components/crux_account/mojom/login.mojom-webui.ts",
+    "$root_gen_dir/crux/components/crux_account/mojom/register.mojom-webui.ts",
+    "$root_gen_dir/crux/components/crux_account/mojom/resend_verification_email.mojom-webui.ts",
+    "$root_gen_dir/crux/components/crux_account/mojom/reset_password.mojom-webui.ts",
+    "$root_gen_dir/crux/components/password_strength_meter/password_strength_meter.mojom-webui.ts",
+    "$root_gen_dir/components/grit/crux_components_webui_strings.ts",
+  ]
+
+  mojo_files_deps = [
+    "//crux/components/crux_account/mojom:mojom_ts__generator",
+    "//crux/components/password_strength_meter:mojom_ts__generator",
+    "//crux/components/resources:strings_grit",
+  ]
+}

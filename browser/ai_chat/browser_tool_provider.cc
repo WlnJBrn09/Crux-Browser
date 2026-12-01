@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ai_chat/browser_tool_provider.h"
+#include "crux/browser/ai_chat/browser_tool_provider.h"
 
 #include <memory>
 #include <vector>
@@ -11,21 +11,21 @@
 #include "base/check_is_test.h"
 #include "base/feature_list.h"
 #include "base/memory/weak_ptr.h"
-#include "brave/browser/ai_chat/tools/attach_workspace_tool.h"
-#include "brave/browser/ai_chat/tools/code_execution_tool.h"
-#include "brave/components/ai_chat/core/browser/tools/tool.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/ai_chat/core/common/features.h"
+#include "crux/browser/ai_chat/tools/attach_workspace_tool.h"
+#include "crux/browser/ai_chat/tools/code_execution_tool.h"
+#include "crux/components/ai_chat/core/browser/tools/tool.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/features.h"
 #include "chrome/browser/profiles/profile.h"
 #include "content/public/browser/browser_context.h"
 
 #if BUILDFLAG(ENABLE_AI_CHAT_TAB_MANAGEMENT_TOOL)
-#include "brave/browser/ai_chat/tools/tab_management_tool.h"
+#include "crux/browser/ai_chat/tools/tab_management_tool.h"
 #endif
 
 #if BUILDFLAG(ENABLE_LOCAL_AI)
-#include "brave/browser/ai_chat/tools/history_search_tool.h"
-#include "brave/browser/history_embeddings/history_embeddings_utils.h"
+#include "crux/browser/ai_chat/tools/history_search_tool.h"
+#include "crux/browser/history_embeddings/history_embeddings_utils.h"
 #endif
 
 namespace ai_chat {

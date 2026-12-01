@@ -6,24 +6,24 @@
 import glob
 import os
 
-import brave_chromium_utils
+import crux_chromium_utils
 import override_utils
 
-# Brave's policy templates directory mirrors the upstream layout, so the
+# Crux's policy templates directory mirrors the upstream layout, so the
 # upstream loader can be pointed at it as-is:
-# `//brave/components/policy/resources/templates/policy_definitions/BraveSoftware` # pylint: disable=line-too-long
-BRAVE_TEMPLATES_PATH = os.path.relpath(
-    brave_chromium_utils.wspath('//brave/components/policy/resources/templates')
+# `//crux/components/policy/resources/templates/policy_definitions/CruxSoftware` # pylint: disable=line-too-long
+CRUX_TEMPLATES_PATH = os.path.relpath(
+    crux_chromium_utils.wspath('//crux/components/policy/resources/templates')
 )
 
-BRAVE_GROUP_NAME = 'BraveSoftware'
+CRUX_GROUP_NAME = 'CruxSoftware'
 
 
 @override_utils.override_function(globals())
 def _GetPoliciesAndGroups(orig_func):
-    # Load Brave's policy definitions in addition to the upstream ones by
+    # Load Crux's policy definitions in addition to the upstream ones by
     # running the upstream loader a second time with `TEMPLATES_PATH` pointing
-    # at Brave's templates directory. Brave policies must never be copied into
+    # at Crux's templates directory. Crux policies must never be copied into
     # the Chromium tree: files created by a build action are unknown to the
     # build graph, which makes the generated depfile reference dependencies the
     # build system doesn't know exist.
@@ -35,19 +35,19 @@ def _GetPoliciesAndGroups(orig_func):
 
     result = orig_func()
     # Ignore leftovers of the old copy-into-Chromium-tree approach.
-    result.pop(BRAVE_GROUP_NAME, None)
+    result.pop(CRUX_GROUP_NAME, None)
 
     chromium_templates_path = TEMPLATES_PATH
-    TEMPLATES_PATH = BRAVE_TEMPLATES_PATH
+    TEMPLATES_PATH = CRUX_TEMPLATES_PATH
     try:
-        brave_result = orig_func()
+        crux_result = orig_func()
     finally:
         TEMPLATES_PATH = chromium_templates_path
 
-    assert BRAVE_GROUP_NAME in brave_result, (
-        f"'{BRAVE_GROUP_NAME}' policies not found in {BRAVE_TEMPLATES_PATH}"
+    assert CRUX_GROUP_NAME in crux_result, (
+        f"'{CRUX_GROUP_NAME}' policies not found in {CRUX_TEMPLATES_PATH}"
     )
-    result.update(brave_result)
+    result.update(crux_result)
 
     return result
 
@@ -62,8 +62,8 @@ def _LoadPolicies(orig_func):
     # there will be one "group" for every folder found under
     # `//components/policy/resources/templates/policy_definitions`
     # Chromium considers the folder name the group name for the policy.
-    # Brave uses the group name "BraveSoftware", loaded from
-    # `//brave/components/policy/resources/templates/policy_definitions`
+    # Crux uses the group name "CruxSoftware", loaded from
+    # `//crux/components/policy/resources/templates/policy_definitions`
     # by the `_GetPoliciesAndGroups` override above. The child element for the
     # group is the policy itself (those are the yaml files in the folder).
     policy_definition_yaml = policies['policy_definitions']
@@ -71,14 +71,14 @@ def _LoadPolicies(orig_func):
         "'policy_definitions' is None (did upstream change?)"
     )  # pylint: disable=line-too-long
 
-    brave_policies = list(
-        policy_definition_yaml[BRAVE_GROUP_NAME]['policies'].keys()
+    crux_policies = list(
+        policy_definition_yaml[CRUX_GROUP_NAME]['policies'].keys()
     )
 
     # 2) "policies"
     # This has the contents of:
     # `//components/policy/resources/templates/policies.yaml`
-    # This is where we need to inject the Brave specific names. The policies
+    # This is where we need to inject the Crux specific names. The policies
     # themselves are already defined (under `policy_definitions`), we just need
     # to add a mapping for ID (integer; unique) and name (matches name under
     # `policy_definitions`).
@@ -91,7 +91,7 @@ def _LoadPolicies(orig_func):
     )  # pylint: disable=line-too-long
 
     offset = max(map(int, policy_section), default=0)
-    for i, entry in enumerate(brave_policies):
+    for i, entry in enumerate(crux_policies):
         policy_section[offset + i + 1] = entry
 
     return policies
@@ -99,14 +99,14 @@ def _LoadPolicies(orig_func):
 
 @override_utils.override_function(globals())
 def _WriteDepFile(orig_func, dep_file, target, source_files):
-    # Upstream only globs its own templates directory, so list Brave's policy
+    # Upstream only globs its own templates directory, so list Crux's policy
     # files as dependencies too. Leftover copies in the Chromium tree (see
     # `_GetPoliciesAndGroups`) are filtered out, they are not used anymore.
-    stale_path = f'/{POLICY_DEFINITIONS_KEY}/{BRAVE_GROUP_NAME}/'
+    stale_path = f'/{POLICY_DEFINITIONS_KEY}/{CRUX_GROUP_NAME}/'
     source_files = [f for f in source_files if stale_path not in f]
-    brave_files = sorted(
+    crux_files = sorted(
         f.replace('\\', '/')
-        for f in glob.glob(f'{BRAVE_TEMPLATES_PATH}/**/*.yaml', recursive=True)
+        for f in glob.glob(f'{CRUX_TEMPLATES_PATH}/**/*.yaml', recursive=True)
     )
 
-    orig_func(dep_file, target, source_files + brave_files)
+    orig_func(dep_file, target, source_files + crux_files)

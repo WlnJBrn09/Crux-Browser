@@ -1,0 +1,14 @@
+diff --git a/base/check.cc b/base/check.cc
+index f935dbad049bd60e39ebe19f1beb485339f4fc43..031460bd8b5c2ce87f533d6c2a7ca17632d1ec2b 100644
+--- a/base/check.cc
++++ b/base/check.cc
+@@ -60,7 +60,8 @@ constexpr char kCheckFailureMessageSeparator[] =
+     ;
+ 
+ LogSeverity GetDumpSeverity() {
+-#if defined(OFFICIAL_BUILD)
++  // Crux ships a non-official, DCHECK-off build: treat it as user-facing.
++#if defined(OFFICIAL_BUILD) || !DCHECK_IS_ON()
+   return DCHECK_IS_ON() ? LOGGING_DCHECK : LOGGING_ERROR;
+ #else
+   // Crash outside official builds (outside user-facing builds) to detect

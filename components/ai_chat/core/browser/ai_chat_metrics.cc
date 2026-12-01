@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/ai_chat_metrics.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_metrics.h"
 
 #include <limits.h>
 
@@ -22,10 +22,10 @@
 #include "base/metrics/histogram_functions_internal_overloads.h"
 #include "base/metrics/histogram_macros.h"
 #include "base/time/time.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/p3a_utils/bucket.h"
-#include "brave/components/p3a_utils/feature_usage.h"
-#include "brave/components/sidebar/common/features.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/p3a_utils/bucket.h"
+#include "crux/components/p3a_utils/feature_usage.h"
+#include "crux/components/sidebar/common/features.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/pref_service.h"
 
@@ -72,7 +72,7 @@ constexpr char kContextMenuEntryPointKey[] = "context_menu";
 constexpr char kToolbarButtonEntryPointKey[] = "toolbar_button";
 constexpr char kMenuItemEntryPointKey[] = "menu_item";
 constexpr char kOmniboxCommandEntryPointKey[] = "omnibox_command";
-constexpr char kBraveSearchEntryPointKey[] = "brave_search";
+constexpr char kCruxSearchEntryPointKey[] = "crux_search";
 constexpr char kNTPWidgetEntryPointKey[] = "ntp_widget";
 
 constexpr auto kContextMenuActionKeys =
@@ -94,7 +94,7 @@ constexpr auto kEntryPointKeys =
          {EntryPoint::kToolbarButton, kToolbarButtonEntryPointKey},
          {EntryPoint::kMenuItem, kMenuItemEntryPointKey},
          {EntryPoint::kOmniboxCommand, kOmniboxCommandEntryPointKey},
-         {EntryPoint::kBraveSearch, kBraveSearchEntryPointKey},
+         {EntryPoint::kCruxSearch, kCruxSearchEntryPointKey},
          {EntryPoint::kNTPWidget, kNTPWidgetEntryPointKey}});
 
 #endif  // !BUILDFLAG(IS_ANDROID) && !BUILDFLAG(IS_IOS)
@@ -187,29 +187,29 @@ constexpr auto kUsageDailyHistogramNames =
 AIChatMetrics::AIChatMetrics(PrefService* local_state,
                              PrefService* profile_prefs)
     : is_premium_(
-          local_state->GetBoolean(prefs::kBraveChatP3ALastPremiumStatus)),
+          local_state->GetBoolean(prefs::kCruxChatP3ALastPremiumStatus)),
       chat_count_storage_(local_state,
-                          prefs::kBraveChatP3AChatCountWeeklyStorage),
+                          prefs::kCruxChatP3AChatCountWeeklyStorage),
       chat_with_history_count_storage_(
           local_state,
-          prefs::kBraveChatP3AChatWithHistoryCountWeeklyStorage),
+          prefs::kCruxChatP3AChatWithHistoryCountWeeklyStorage),
       chat_durations_storage_(local_state,
-                              prefs::kBraveChatP3AChatDurationsWeeklyStorage),
+                              prefs::kCruxChatP3AChatDurationsWeeklyStorage),
       prompt_count_storage_(local_state,
-                            prefs::kBraveChatP3APromptCountWeeklyStorage),
-      rate_limit_storage_(local_state, prefs::kBraveChatP3ARateLimitStops),
-      context_limit_storage_(local_state, prefs::kBraveChatP3AContextLimits),
+                            prefs::kCruxChatP3APromptCountWeeklyStorage),
+      rate_limit_storage_(local_state, prefs::kCruxChatP3ARateLimitStops),
+      context_limit_storage_(local_state, prefs::kCruxChatP3AContextLimits),
 #if !BUILDFLAG(IS_ANDROID) && !BUILDFLAG(IS_IOS)
       omnibox_open_storage_(local_state,
-                            prefs::kBraveChatP3AOmniboxOpenWeeklyStorage,
+                            prefs::kCruxChatP3AOmniboxOpenWeeklyStorage,
                             14),
       omnibox_autocomplete_storage_(
           local_state,
-          prefs::kBraveChatP3AOmniboxAutocompleteWeeklyStorage,
+          prefs::kCruxChatP3AOmniboxAutocompleteWeeklyStorage,
           14),
-      sidebar_usage_storage_(local_state, prefs::kBraveChatP3ASidebarUsages),
+      sidebar_usage_storage_(local_state, prefs::kCruxChatP3ASidebarUsages),
       full_page_switch_storage_(local_state,
-                                prefs::kBraveChatP3AFullPageSwitches),
+                                prefs::kCruxChatP3AFullPageSwitches),
 #endif  // !BUILDFLAG(IS_ANDROID) && !BUILDFLAG(IS_IOS)
       local_state_(local_state),
       profile_prefs_(profile_prefs) {
@@ -217,20 +217,20 @@ AIChatMetrics::AIChatMetrics(PrefService* local_state,
   for (int i = 0; i <= static_cast<int>(ContextMenuAction::kMaxValue); i++) {
     ContextMenuAction action = static_cast<ContextMenuAction>(i);
     context_menu_usage_storages_[action] = std::make_unique<WeeklyStorage>(
-        local_state_, prefs::kBraveChatP3AContextMenuUsages,
+        local_state_, prefs::kCruxChatP3AContextMenuUsages,
         kContextMenuActionKeys.at(action));
   }
   for (int i = 0; i <= static_cast<int>(EntryPoint::kMaxValue); i++) {
     EntryPoint entry_point = static_cast<EntryPoint>(i);
     entry_point_storages_[entry_point] = std::make_unique<WeeklyStorage>(
-        local_state_, prefs::kBraveChatP3AEntryPointUsages,
+        local_state_, prefs::kCruxChatP3AEntryPointUsages,
         kEntryPointKeys.at(entry_point));
   }
 #endif  // !BUILDFLAG(IS_ANDROID) && !BUILDFLAG(IS_IOS)
   for (int i = 0; i <= static_cast<int>(ContextSource::kMaxValue); i++) {
     ContextSource context_source = static_cast<ContextSource>(i);
     context_source_storages_[context_source] = std::make_unique<WeeklyStorage>(
-        local_state_, prefs::kBraveChatP3AContextSourceUsages,
+        local_state_, prefs::kCruxChatP3AContextSourceUsages,
         kContextSourceKeys.at(context_source));
   }
   if (profile_prefs) {
@@ -242,31 +242,31 @@ AIChatMetrics::AIChatMetrics(PrefService* local_state,
 AIChatMetrics::~AIChatMetrics() = default;
 
 void AIChatMetrics::RegisterPrefs(PrefRegistrySimple* registry) {
-  registry->RegisterListPref(prefs::kBraveChatP3AChatCountWeeklyStorage);
+  registry->RegisterListPref(prefs::kCruxChatP3AChatCountWeeklyStorage);
   registry->RegisterListPref(
-      prefs::kBraveChatP3AChatWithHistoryCountWeeklyStorage);
-  registry->RegisterListPref(prefs::kBraveChatP3AChatDurationsWeeklyStorage);
-  registry->RegisterListPref(prefs::kBraveChatP3APromptCountWeeklyStorage);
+      prefs::kCruxChatP3AChatWithHistoryCountWeeklyStorage);
+  registry->RegisterListPref(prefs::kCruxChatP3AChatDurationsWeeklyStorage);
+  registry->RegisterListPref(prefs::kCruxChatP3APromptCountWeeklyStorage);
 #if !BUILDFLAG(IS_ANDROID) && !BUILDFLAG(IS_IOS)
-  registry->RegisterListPref(prefs::kBraveChatP3AOmniboxOpenWeeklyStorage);
+  registry->RegisterListPref(prefs::kCruxChatP3AOmniboxOpenWeeklyStorage);
   registry->RegisterListPref(
-      prefs::kBraveChatP3AOmniboxAutocompleteWeeklyStorage);
-  registry->RegisterDictionaryPref(prefs::kBraveChatP3AContextMenuUsages);
-  registry->RegisterTimePref(prefs::kBraveChatP3ALastContextMenuUsageTime, {});
+      prefs::kCruxChatP3AOmniboxAutocompleteWeeklyStorage);
+  registry->RegisterDictionaryPref(prefs::kCruxChatP3AContextMenuUsages);
+  registry->RegisterTimePref(prefs::kCruxChatP3ALastContextMenuUsageTime, {});
 #endif  // !BUILDFLAG(IS_ANDROID) && !BUILDFLAG(IS_IOS)
-  registry->RegisterTimePref(prefs::kBraveChatP3ALastPremiumCheck, {});
-  registry->RegisterBooleanPref(prefs::kBraveChatP3ALastPremiumStatus, false);
-  registry->RegisterTimePref(prefs::kBraveChatP3AFirstUsageTime, {});
-  registry->RegisterTimePref(prefs::kBraveChatP3ALastUsageTime, {});
-  registry->RegisterBooleanPref(prefs::kBraveChatP3AUsedSecondDay, false);
-  registry->RegisterBooleanPref(prefs::kBraveChatP3AFirstChatPromptsReported,
+  registry->RegisterTimePref(prefs::kCruxChatP3ALastPremiumCheck, {});
+  registry->RegisterBooleanPref(prefs::kCruxChatP3ALastPremiumStatus, false);
+  registry->RegisterTimePref(prefs::kCruxChatP3AFirstUsageTime, {});
+  registry->RegisterTimePref(prefs::kCruxChatP3ALastUsageTime, {});
+  registry->RegisterBooleanPref(prefs::kCruxChatP3AUsedSecondDay, false);
+  registry->RegisterBooleanPref(prefs::kCruxChatP3AFirstChatPromptsReported,
                                 false);
-  registry->RegisterDictionaryPref(prefs::kBraveChatP3AContextSourceUsages);
-  registry->RegisterDictionaryPref(prefs::kBraveChatP3AEntryPointUsages);
-  registry->RegisterListPref(prefs::kBraveChatP3ASidebarUsages);
-  registry->RegisterListPref(prefs::kBraveChatP3AFullPageSwitches);
-  registry->RegisterListPref(prefs::kBraveChatP3ARateLimitStops);
-  registry->RegisterListPref(prefs::kBraveChatP3AContextLimits);
+  registry->RegisterDictionaryPref(prefs::kCruxChatP3AContextSourceUsages);
+  registry->RegisterDictionaryPref(prefs::kCruxChatP3AEntryPointUsages);
+  registry->RegisterListPref(prefs::kCruxChatP3ASidebarUsages);
+  registry->RegisterListPref(prefs::kCruxChatP3AFullPageSwitches);
+  registry->RegisterListPref(prefs::kCruxChatP3ARateLimitStops);
+  registry->RegisterListPref(prefs::kCruxChatP3AContextLimits);
   AIChatTabFocusMetrics::RegisterPrefs(registry);
   SkillsMetrics::RegisterPrefs(registry);
 }
@@ -280,13 +280,13 @@ void AIChatMetrics::RecordEnabled(
     bool is_new_user,
     RetrievePremiumStatusCallback retrieve_premium_status_callback) {
   if (is_enabled && !is_new_user &&
-      local_state_->GetTime(prefs::kBraveChatP3AFirstUsageTime).is_null()) {
+      local_state_->GetTime(prefs::kCruxChatP3AFirstUsageTime).is_null()) {
     // If the user already had AI chat enabled, and we did not record the first
     // & last usage time, set the first & last usage time to a date 90 days ago
     // so we don't skew feature usage metrics.
     base::Time three_months_ago = base::Time::Now() - base::Days(90);
-    local_state_->SetTime(prefs::kBraveChatP3AFirstUsageTime, three_months_ago);
-    local_state_->SetTime(prefs::kBraveChatP3ALastUsageTime, three_months_ago);
+    local_state_->SetTime(prefs::kCruxChatP3AFirstUsageTime, three_months_ago);
+    local_state_->SetTime(prefs::kCruxChatP3ALastUsageTime, three_months_ago);
   }
 
   if (!is_enabled) {
@@ -296,7 +296,7 @@ void AIChatMetrics::RecordEnabled(
 
   if (retrieve_premium_status_callback) {
     base::Time last_premium_check =
-        local_state_->GetTime(prefs::kBraveChatP3ALastPremiumCheck);
+        local_state_->GetTime(prefs::kCruxChatP3ALastPremiumCheck);
     if (last_premium_check.is_null() ||
         (base::Time::Now() - last_premium_check) >= kPremiumCheckInterval) {
       if (!premium_check_in_progress_) {
@@ -336,8 +336,8 @@ void AIChatMetrics::OnPremiumStatusUpdated(bool is_enabled,
                                            mojom::PremiumInfoPtr) {
   is_premium_ = premium_status == mojom::PremiumStatus::Active ||
                 premium_status == mojom::PremiumStatus::ActiveDisconnected;
-  local_state_->SetBoolean(prefs::kBraveChatP3ALastPremiumStatus, is_premium_);
-  local_state_->SetTime(prefs::kBraveChatP3ALastPremiumCheck,
+  local_state_->SetBoolean(prefs::kCruxChatP3ALastPremiumStatus, is_premium_);
+  local_state_->SetTime(prefs::kCruxChatP3ALastPremiumCheck,
                         base::Time::Now());
   premium_check_in_progress_ = false;
   RecordEnabled(is_enabled, is_new_user, {});
@@ -366,8 +366,8 @@ void AIChatMetrics::RecordNewPrompt(ConversationHandlerForMetrics* handler,
   UMA_HISTOGRAM_EXACT_LINEAR(kUsageMonthlyHistogramName, is_premium_ ? 2 : 1,
                              3);
   p3a_utils::RecordFeatureUsage(local_state_,
-                                prefs::kBraveChatP3AFirstUsageTime,
-                                prefs::kBraveChatP3ALastUsageTime);
+                                prefs::kCruxChatP3AFirstUsageTime,
+                                prefs::kCruxChatP3ALastUsageTime);
   ReportFeatureUsageMetrics();
   prompt_count_storage_.AddDelta(1);
   report_debounce_timer_.Start(
@@ -398,7 +398,7 @@ void AIChatMetrics::MaybeRecordLastError(
     ConversationHandlerForMetrics* handler) {
   if (handler->current_error() == mojom::APIError::RateLimitReached &&
       (base::Time::Now() -
-       local_state_->GetTime(prefs::kBraveChatP3AFirstUsageTime)) <=
+       local_state_->GetTime(prefs::kCruxChatP3AFirstUsageTime)) <=
           base::Days(7)) {
     rate_limit_storage_.AddDelta(1u);
     ReportLimitMetrics();
@@ -419,7 +419,7 @@ void AIChatMetrics::RecordConversationsCleared() {
 
 void AIChatMetrics::ReportConversationCount(size_t conversation_count) {
   base::Time last_usage_time =
-      local_state_->GetTime(prefs::kBraveChatP3ALastUsageTime);
+      local_state_->GetTime(prefs::kCruxChatP3ALastUsageTime);
   if (last_usage_time.is_null() ||
       base::Time::Now() - last_usage_time >= base::Days(7)) {
     // Do not report if AI chat was not used within the past week.
@@ -475,7 +475,7 @@ base::Time AIChatMetrics::GetConversationStartTime(
 }
 
 void AIChatMetrics::MaybeReportFirstChatPrompts(bool new_prompt_made) {
-  if (local_state_->GetBoolean(prefs::kBraveChatP3AFirstChatPromptsReported)) {
+  if (local_state_->GetBoolean(prefs::kCruxChatP3AFirstChatPromptsReported)) {
     return;
   }
   if (new_prompt_made) {
@@ -491,7 +491,7 @@ void AIChatMetrics::MaybeReportFirstChatPrompts(bool new_prompt_made) {
   }
   p3a_utils::RecordToHistogramBucket(kFirstChatPromptsHistogramName,
                                      kFirstChatPromptsBuckets, prompt_count);
-  local_state_->SetBoolean(prefs::kBraveChatP3AFirstChatPromptsReported, true);
+  local_state_->SetBoolean(prefs::kCruxChatP3AFirstChatPromptsReported, true);
 }
 
 #if !BUILDFLAG(IS_ANDROID) && !BUILDFLAG(IS_IOS)
@@ -511,7 +511,7 @@ void AIChatMetrics::RecordOmniboxSearchQuery() {
 void AIChatMetrics::RecordContextMenuUsage(ContextMenuAction action) {
   HandleOpenViaEntryPoint(EntryPoint::kContextMenu);
   context_menu_usage_storages_[action]->AddDelta(1);
-  local_state_->SetTime(prefs::kBraveChatP3ALastContextMenuUsageTime,
+  local_state_->SetTime(prefs::kCruxChatP3ALastContextMenuUsageTime,
                         base::Time::Now());
   ReportContextMenuMetrics();
 }
@@ -560,11 +560,11 @@ void AIChatMetrics::ReportAllMetrics() {
 
 void AIChatMetrics::ReportFeatureUsageMetrics() {
   p3a_utils::RecordFeatureNewUserReturning(
-      local_state_, prefs::kBraveChatP3AFirstUsageTime,
-      prefs::kBraveChatP3ALastUsageTime, prefs::kBraveChatP3AUsedSecondDay,
+      local_state_, prefs::kCruxChatP3AFirstUsageTime,
+      prefs::kCruxChatP3ALastUsageTime, prefs::kCruxChatP3AUsedSecondDay,
       kNewUserReturningHistogramName);
   p3a_utils::RecordFeatureLastUsageTimeMetric(
-      local_state_, prefs::kBraveChatP3ALastUsageTime,
+      local_state_, prefs::kCruxChatP3ALastUsageTime,
       kLastUsageTimeHistogramName, true);
 }
 
@@ -719,7 +719,7 @@ void AIChatMetrics::ReportContextMenuMetrics() {
       ContextMenuAction::kMaxValue);
 
   p3a_utils::RecordFeatureLastUsageTimeMetric(
-      local_state_, prefs::kBraveChatP3ALastContextMenuUsageTime,
+      local_state_, prefs::kCruxChatP3ALastContextMenuUsageTime,
       kContextMenuLastUsageTimeHistogramName, true);
 
   const char* total_usage_histogram;

@@ -3,35 +3,35 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/ai_chat/core/common/buildflags/buildflags.gni")
-import("//brave/components/brave_news/common/buildflags/buildflags.gni")
-import("//brave/components/brave_rewards/core/buildflags/buildflags.gni")
-import("//brave/components/brave_vpn/common/buildflags/buildflags.gni")
-import("//brave/components/brave_wallet/common/buildflags/buildflags.gni")
-import("//brave/components/speedreader/common/buildflags/buildflags.gni")
+import("//crux/components/ai_chat/core/common/buildflags/buildflags.gni")
+import("//crux/components/crux_news/common/buildflags/buildflags.gni")
+import("//crux/components/crux_rewards/core/buildflags/buildflags.gni")
+import("//crux/components/crux_vpn/common/buildflags/buildflags.gni")
+import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
+import("//crux/components/speedreader/common/buildflags/buildflags.gni")
 
 source_set("customize_chrome") {
   sources = [
-    "customize_toolbar/brave_action.h",
+    "customize_toolbar/crux_action.h",
     "customize_toolbar/list_action_modifiers.cc",
     "customize_toolbar/list_action_modifiers.h",
   ]
 
   deps = [
     "//base",
-    "//brave/app/vector_icons",
-    "//brave/browser/ui:brave_tab_prefs",
-    "//brave/browser/ui/screenshot",
-    "//brave/components/ai_chat/core/common/buildflags",
-    "//brave/components/brave_news/common/buildflags",
-    "//brave/components/brave_rewards/core",
-    "//brave/components/brave_rewards/core/buildflags",
-    "//brave/components/brave_vpn/common/buildflags",
-    "//brave/components/brave_wallet/common/buildflags",
-    "//brave/components/constants",
-    "//brave/components/resources:strings_grit",
-    "//brave/components/speedreader/common/buildflags",
-    "//brave/components/vector_icons",
+    "//crux/app/vector_icons",
+    "//crux/browser/ui:crux_tab_prefs",
+    "//crux/browser/ui/screenshot",
+    "//crux/components/ai_chat/core/common/buildflags",
+    "//crux/components/crux_news/common/buildflags",
+    "//crux/components/crux_rewards/core",
+    "//crux/components/crux_rewards/core/buildflags",
+    "//crux/components/crux_vpn/common/buildflags",
+    "//crux/components/crux_wallet/common/buildflags",
+    "//crux/components/constants",
+    "//crux/components/resources:strings_grit",
+    "//crux/components/speedreader/common/buildflags",
+    "//crux/components/vector_icons",
     "//chrome/app/vector_icons",
     "//chrome/browser/profiles:profile",
     "//chrome/browser/sharing_hub",
@@ -44,37 +44,37 @@ source_set("customize_chrome") {
     "//content/public/browser",
   ]
 
-  if (enable_brave_rewards) {
-    deps += [ "//brave/browser/brave_rewards:util" ]
+  if (enable_crux_rewards) {
+    deps += [ "//crux/browser/crux_rewards:util" ]
   }
 
-  if (enable_brave_news) {
-    deps += [ "//brave/components/brave_news/common" ]
+  if (enable_crux_news) {
+    deps += [ "//crux/components/crux_news/common" ]
   }
 
-  if (enable_brave_wallet) {
+  if (enable_crux_wallet) {
     deps += [
-      "//brave/browser/brave_wallet",
-      "//brave/components/brave_wallet/browser:pref_names",
+      "//crux/browser/crux_wallet",
+      "//crux/components/crux_wallet/browser:pref_names",
     ]
   }
 
   if (enable_ai_chat) {
     deps += [
-      "//brave/components/ai_chat/core/browser",
-      "//brave/components/ai_chat/core/common",
+      "//crux/components/ai_chat/core/browser",
+      "//crux/components/ai_chat/core/common",
     ]
   }
 
-  if (enable_brave_vpn_panel) {
+  if (enable_crux_vpn_panel) {
     deps += [
-      "//brave/browser/brave_vpn",
-      "//brave/components/brave_vpn/common",
+      "//crux/browser/crux_vpn",
+      "//crux/components/crux_vpn/common",
     ]
   }
 
   if (enable_speedreader) {
-    deps += [ "//brave/components/speedreader/common" ]
+    deps += [ "//crux/components/speedreader/common" ]
   }
 }
 
@@ -106,20 +106,20 @@ source_set("unit_tests") {
   deps = [
     ":customize_chrome",
     "//base",
-    "//brave/app/vector_icons",
-    "//brave/browser/ui:brave_tab_prefs",
-    "//brave/browser/ui/screenshot",
-    "//brave/components/ai_chat/core/common/buildflags",
-    "//brave/components/brave_news/common/buildflags",
-    "//brave/components/brave_rewards/core",
-    "//brave/components/brave_rewards/core/buildflags",
-    "//brave/components/brave_vpn/common/buildflags",
-    "//brave/components/brave_wallet/common/buildflags",
-    "//brave/components/l10n/common:test_support",
-    "//brave/components/resources:strings_grit",
-    "//brave/components/skus/common",
-    "//brave/components/speedreader/common/buildflags",
-    "//brave/components/vector_icons",
+    "//crux/app/vector_icons",
+    "//crux/browser/ui:crux_tab_prefs",
+    "//crux/browser/ui/screenshot",
+    "//crux/components/ai_chat/core/common/buildflags",
+    "//crux/components/crux_news/common/buildflags",
+    "//crux/components/crux_rewards/core",
+    "//crux/components/crux_rewards/core/buildflags",
+    "//crux/components/crux_vpn/common/buildflags",
+    "//crux/components/crux_wallet/common/buildflags",
+    "//crux/components/l10n/common:test_support",
+    "//crux/components/resources:strings_grit",
+    "//crux/components/skus/common",
+    "//crux/components/speedreader/common/buildflags",
+    "//crux/components/vector_icons",
     "//chrome/browser/sharing_hub",
     "//chrome/browser/ui/webui/side_panel/customize_chrome/customize_toolbar",
     "//chrome/browser/ui/webui/util",
@@ -134,36 +134,36 @@ source_set("unit_tests") {
     "//ui/base",
   ]
 
-  if (enable_brave_rewards) {
-    deps += [ "//brave/browser/brave_rewards:util" ]
+  if (enable_crux_rewards) {
+    deps += [ "//crux/browser/crux_rewards:util" ]
   }
 
-  if (enable_brave_news) {
-    deps += [ "//brave/components/brave_news/common" ]
+  if (enable_crux_news) {
+    deps += [ "//crux/components/crux_news/common" ]
   }
 
-  if (enable_brave_wallet) {
+  if (enable_crux_wallet) {
     deps += [
-      "//brave/browser/brave_wallet",
-      "//brave/components/brave_wallet/browser:pref_names",
+      "//crux/browser/crux_wallet",
+      "//crux/components/crux_wallet/browser:pref_names",
     ]
   }
 
   if (enable_ai_chat) {
     deps += [
-      "//brave/components/ai_chat/core/browser",
-      "//brave/components/ai_chat/core/common",
+      "//crux/components/ai_chat/core/browser",
+      "//crux/components/ai_chat/core/common",
     ]
   }
 
-  if (enable_brave_vpn_panel) {
+  if (enable_crux_vpn_panel) {
     deps += [
-      "//brave/browser/brave_vpn",
-      "//brave/components/brave_vpn/common",
+      "//crux/browser/crux_vpn",
+      "//crux/components/crux_vpn/common",
     ]
   }
 
   if (enable_speedreader) {
-    deps += [ "//brave/components/speedreader/common" ]
+    deps += [ "//crux/components/speedreader/common" ]
   }
 }

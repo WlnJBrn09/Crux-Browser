@@ -1,4 +1,4 @@
 html.loading::before {
-  background-image: var(--brave-toolbar-gradient);
+  background-image: var(--crux-toolbar-gradient);
   height: 0 !important;
 }

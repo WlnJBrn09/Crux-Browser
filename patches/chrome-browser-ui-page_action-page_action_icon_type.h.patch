@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/page_action/page_action_icon_type.h b/chrome/browser/ui/page_action/page_action_icon_type.h
-index 3f3af819540f83c6e5531a2c9b202121add64629..e672383e725e2ef096d90cd80e4d21a7aa8aab98 100644
+index 3f3af819540f83c6e5531a2c9b202121add64629..efca10a1191948ebe4f661baf7a2d1e5df263389 100644
 --- a/chrome/browser/ui/page_action/page_action_icon_type.h
 +++ b/chrome/browser/ui/page_action/page_action_icon_type.h
 @@ -63,7 +63,14 @@ enum class PageActionIconType {
@@ -7,14 +7,14 @@ index 3f3af819540f83c6e5531a2c9b202121add64629..e672383e725e2ef096d90cd80e4d21a7
    kWalletReminderNotice = 49,
    kGmailOtpOptIn = 50,
 -  kMaxValue = kGmailOtpOptIn,
-+  kBravePlaylist,
-+  kBraveWaybackMachine,
-+  kBraveSpeedreader,
-+  kBravePartitionedStorage,
-+  kBravePsst,
-+  kBraveOnionLocation,
-+  kBraveNews,
-+  kMaxValue = kBraveNews,
++  kCruxPlaylist,
++  kCruxWaybackMachine,
++  kCruxSpeedreader,
++  kCruxPartitionedStorage,
++  kCruxPsst,
++  kCruxOnionLocation,
++  kCruxNews,
++  kMaxValue = kCruxNews,
  };
  // LINT.ThenChange(//tools/metrics/histograms/metadata/page/enums.xml:PageActionIconType)
  

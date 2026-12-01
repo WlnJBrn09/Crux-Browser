@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_VIEWS_TABS_TAB_GROUP_STYLE_VIEWS_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_VIEWS_TABS_TAB_GROUP_STYLE_VIEWS_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_VIEWS_TABS_TAB_GROUP_STYLE_VIEWS_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_VIEWS_TABS_TAB_GROUP_STYLE_VIEWS_H_
 
 #include <chrome/browser/ui/views/tabs/tab_group_style_views.h>  // IWYU pragma: export
 
@@ -23,7 +23,7 @@ class TabGroupStyleViews : public TabGroupStyleViews_ChromiumImpl {
   SkPath GetUnderlinePath(gfx::Rect local_bounds) const override;
 
  private:
-  bool ShouldShowBraveVerticalTabs() const;
+  bool ShouldShowCruxVerticalTabs() const;
 };
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_VIEWS_TABS_TAB_GROUP_STYLE_VIEWS_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_VIEWS_TABS_TAB_GROUP_STYLE_VIEWS_H_

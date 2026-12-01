@@ -9,7 +9,7 @@ import StyledComponentsProvider from '$web-common/StyledComponentsProvider'
 import { setIconBasePath } from '@brave/nala/react/icon'
 import App from './App'
 
-setIconBasePath('//resources/brave-icons')
+setIconBasePath('//resources/crux-icons')
 
 createRoot(document.querySelector('#root')!).render(
   <StyledComponentsProvider>

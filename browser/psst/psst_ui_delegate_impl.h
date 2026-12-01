@@ -3,20 +3,20 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_PSST_PSST_UI_DELEGATE_IMPL_H_
-#define BRAVE_BROWSER_PSST_PSST_UI_DELEGATE_IMPL_H_
+#ifndef CRUX_BROWSER_PSST_PSST_UI_DELEGATE_IMPL_H_
+#define CRUX_BROWSER_PSST_PSST_UI_DELEGATE_IMPL_H_
 
 #include <cstddef>
 #include <optional>
 #include <vector>
 
-#include "brave/browser/psst/psst_tab_web_contents_observer.h"
-#include "brave/browser/psst/psst_ui_presenter.h"
-#include "brave/components/psst/core/browser/psst_reporter_service.h"
-#include "brave/components/psst/core/browser/psst_settings_service.h"
-#include "brave/components/psst/core/common/psst_script_responses.h"
-#include "brave/components/psst/core/common/psst_ui_common.mojom-shared.h"
-#include "brave/components/psst/core/common/psst_ui_common.mojom.h"
+#include "crux/browser/psst/psst_tab_web_contents_observer.h"
+#include "crux/browser/psst/psst_ui_presenter.h"
+#include "crux/components/psst/core/browser/psst_reporter_service.h"
+#include "crux/components/psst/core/browser/psst_settings_service.h"
+#include "crux/components/psst/core/common/psst_script_responses.h"
+#include "crux/components/psst/core/common/psst_ui_common.mojom-shared.h"
+#include "crux/components/psst/core/common/psst_ui_common.mojom.h"
 #include "components/content_settings/core/browser/host_content_settings_map.h"
 
 namespace psst {
@@ -95,4 +95,4 @@ class PsstUiDelegateImpl : public PsstTabWebContentsObserver::PsstUiDelegate,
 
 }  // namespace psst
 
-#endif  // BRAVE_BROWSER_PSST_PSST_UI_DELEGATE_IMPL_H_
+#endif  // CRUX_BROWSER_PSST_PSST_UI_DELEGATE_IMPL_H_

@@ -1,0 +1,19 @@
+# Copyright (c) 2023 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/crux_news/common/buildflags/buildflags.gni")
+import("//tools/json_schema_compiler/json_schema_api.gni")
+
+assert(enable_crux_news)
+
+generated_types("api") {
+  sources = [
+    "combined_feed.idl",
+    "publisher.idl",
+    "topics.idl",
+  ]
+
+  root_namespace = "crux_news::api::%(namespace)s"
+}

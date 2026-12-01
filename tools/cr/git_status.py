@@ -41,7 +41,7 @@ class GitStatus:
         deleted: list[str] = field(default_factory=list)
 
     def __init__(self):
-        porcelain = repository.brave.run_git(
+        porcelain = repository.crux.run_git(
             'status', '--porcelain', no_trim=True
         )
 

@@ -7,4 +7,4 @@ substitutions:
   - description: Test for indiscriminte replacements
     regex:
       re_pattern: ChromeAutocompleteSchemeClassifier
-      replace: BraveAutocompleteSchemeClassifier
+      replace: CruxAutocompleteSchemeClassifier

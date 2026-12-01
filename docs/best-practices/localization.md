@@ -2,7 +2,7 @@
 
 Technical conventions for GRD/GRDP string resources, placeholders, and i18n
 patterns. For voice, capitalization, punctuation, product naming, and general
-writing style, see the [Brave Style Guide](./style-guide.md).
+writing style, see the [Crux Style Guide](./style-guide.md).
 
 <a id="L10N-001"></a>
 
@@ -76,17 +76,17 @@ the next rebase.
 
 To customize an upstream string:
 
-1. Add a new string in the corresponding Brave GRD/GRDP file (e.g.,
-   `app/brave_generated_resources.grd`, `app/brave_settings_strings.grdp`,
-   `browser/ui/android/strings/android_brave_strings.grd`).
+1. Add a new string in the corresponding Crux GRD/GRDP file (e.g.,
+   `app/crux_generated_resources.grd`, `app/crux_settings_strings.grdp`,
+   `browser/ui/android/strings/android_crux_strings.grd`).
 2. Create a `chromium_src` override that `#undef`s the upstream `IDS_` constant
-   and `#define`s it to your Brave-specific `IDS_` constant.
+   and `#define`s it to your Crux-specific `IDS_` constant.
 
 ```cpp
 // chromium_src/chrome/browser/ui/webui/password_manager/password_manager_ui.cc
 #undef IDS_PASSWORD_MANAGER_UI_EMPTY_STATE_SYNCING_USERS
 #define IDS_PASSWORD_MANAGER_UI_EMPTY_STATE_SYNCING_USERS \
-  IDS_BRAVE_PASSWORD_MANAGER_UI_EMPTY_STATE_SIGNEDOUT_USERS
+  IDS_CRUX_PASSWORD_MANAGER_UI_EMPTY_STATE_SIGNEDOUT_USERS
 ```
 
 ---
@@ -96,7 +96,7 @@ To customize an upstream string:
 ## ✅ Use `grd_string_replacements.py` for Simple Upstream Text Substitutions
 
 **For simple word/phrase substitutions across upstream strings in all locales,
-use `brave/script/lib/l10n/grd_string_replacements.py`** with
+use `crux/script/lib/l10n/grd_string_replacements.py`** with
 `default_replacements` and run `pnpm run chromium_rebase_l10n`. This applies the
 replacement consistently across all localized versions without needing to
 manually edit GRD files or create chromium_src overrides.
@@ -115,7 +115,7 @@ constants for the right bundle.
 ```xml
 <!-- ✅ CORRECT - matches the AI Chat WebUI component -->
 <message name="IDS_CHAT_UI_WELCOME" desc="Welcome message" formatter_data="webui=AiChat">
-  Welcome to Brave AI
+  Welcome to Crux AI
 </message>
 
 <!-- ❌ WRONG - typo or mismatch means string won't be available in the component -->
@@ -158,7 +158,7 @@ value will appear at runtime.
 
 **All strings within a single feature or UI surface must use a consistent
 capitalization style.** Do not mix title case ("Background Image") and sentence
-case ("Brave backgrounds") within the same group of UI controls at the same
+case ("Crux backgrounds") within the same group of UI controls at the same
 hierarchy level.
 
 - **Title case** for: page titles, section headers, button labels, menu items
@@ -172,7 +172,7 @@ hierarchy level.
 
 **Follow these conventions for user-facing string text:**
 
-- **Use "Brave's" instead of "our"** — e.g., "access Brave's premium products"
+- **Use "Crux's" instead of "our"** — e.g., "access Crux's premium products"
   not "access our premium products"
 - **Use "and more" instead of "etc."** — e.g., "bookmarks, passwords, and more"
   not "bookmarks, passwords, etc."
@@ -183,7 +183,7 @@ hierarchy level.
   example value and reading the sentence aloud
 - **Avoid possessive constructions** — prefer "the content of this page" over
   "this page's contents" for better translatability
-- **Be explicit about data-sharing actions** — "send your tabs to Brave AI" not
+- **Be explicit about data-sharing actions** — "send your tabs to Crux AI" not
   just "send your tabs" (where?)
 
 ---
@@ -202,14 +202,14 @@ verify the `IDS_` constant is actually used in the code.
 
 <a id="L10N-012"></a>
 
-## ✅ Replace Upstream Product Names with Brave Equivalents During Rebases
+## ✅ Replace Upstream Product Names with Crux Equivalents During Rebases
 
 **During Chromium rebases, review all new strings in upstream GRD/GRDP files for
 Google product references** (Gemini, Google Pay, Chrome, etc.) that need to be
-replaced with Brave equivalents. New user-facing strings introduced by rebases
-should be reviewed to ensure they show correct Brave branding.
+replaced with Crux equivalents. New user-facing strings introduced by rebases
+should be reviewed to ensure they show correct Crux branding.
 
-Also verify correct product name usage: "Brave Wallet" refers specifically to
+Also verify correct product name usage: "Crux Wallet" refers specifically to
 the cryptocurrency wallet, not general autofill/payment card features.
 
 ---
@@ -299,5 +299,5 @@ should show the actual rendered UI, not just the GRD/GRDP diff.
 Do not add screenshots as inline code comments. Add them to the PR description
 body.
 
-See also: [Brave Style Guide](./style-guide.md) for voice, capitalization,
+See also: [Crux Style Guide](./style-guide.md) for voice, capitalization,
 punctuation, and product naming rules that apply to all user-facing strings.

@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_QUERY_FILTER_BROWSER_QUERY_FILTER_COMPONENT_INSTALLER_H_
-#define BRAVE_COMPONENTS_QUERY_FILTER_BROWSER_QUERY_FILTER_COMPONENT_INSTALLER_H_
+#ifndef CRUX_COMPONENTS_QUERY_FILTER_BROWSER_QUERY_FILTER_COMPONENT_INSTALLER_H_
+#define CRUX_COMPONENTS_QUERY_FILTER_BROWSER_QUERY_FILTER_COMPONENT_INSTALLER_H_
 
 #include <string>
 #include <vector>
@@ -48,7 +48,7 @@ class QueryFilterComponentInstallerPolicy
   void GetHash(std::vector<uint8_t>* hash) const override;
   std::string GetName() const override;
   update_client::InstallerAttributes GetInstallerAttributes() const override;
-  bool IsBraveComponent() const override;
+  bool IsCruxComponent() const override;
 
   // A test only method to set a callback which would be fired when the
   // component has finished attempting to load and parse the file.
@@ -60,4 +60,4 @@ void RegisterQueryFilterComponent(
     component_updater::ComponentUpdateService* cus);
 }  // namespace component_updater
 
-#endif  // BRAVE_COMPONENTS_QUERY_FILTER_BROWSER_QUERY_FILTER_COMPONENT_INSTALLER_H_
+#endif  // CRUX_COMPONENTS_QUERY_FILTER_BROWSER_QUERY_FILTER_COMPONENT_INSTALLER_H_

@@ -12,15 +12,15 @@
 #include "base/test/run_until.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/test/test_future.h"
-#include "brave/browser/ai_chat/ai_chat_service_factory.h"
-#include "brave/components/ai_chat/content/browser/ai_chat_tab_helper.h"
-#include "brave/components/ai_chat/content/browser/associated_web_contents_content.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_service.h"
-#include "brave/components/ai_chat/core/browser/associated_content_delegate.h"
-#include "brave/components/ai_chat/core/browser/associated_content_manager.h"
-#include "brave/components/ai_chat/core/browser/conversation_handler.h"
-#include "brave/components/ai_chat/core/browser/tools/tool.h"
-#include "brave/components/constants/brave_paths.h"
+#include "crux/browser/ai_chat/ai_chat_service_factory.h"
+#include "crux/components/ai_chat/content/browser/ai_chat_tab_helper.h"
+#include "crux/components/ai_chat/content/browser/associated_web_contents_content.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_service.h"
+#include "crux/components/ai_chat/core/browser/associated_content_delegate.h"
+#include "crux/components/ai_chat/core/browser/associated_content_manager.h"
+#include "crux/components/ai_chat/core/browser/conversation_handler.h"
+#include "crux/components/ai_chat/core/browser/tools/tool.h"
+#include "crux/components/constants/crux_paths.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/test/base/in_process_browser_test.h"
 #include "chrome/test/base/ui_test_utils.h"
@@ -69,7 +69,7 @@ class WebMcpBrowserTest : public InProcessBrowserTest {
     host_resolver()->AddRule("*", "127.0.0.1");
 
     base::FilePath test_data_dir =
-        base::PathService::CheckedGet(brave::DIR_TEST_DATA);
+        base::PathService::CheckedGet(crux::DIR_TEST_DATA);
     https_server_.ServeFilesFromDirectory(test_data_dir.AppendASCII("leo"));
     ASSERT_TRUE(https_server_.Start());
   }
@@ -182,7 +182,7 @@ class WebMcpBrowserTest : public InProcessBrowserTest {
 // Registering tools via document.modelContext on the active page should be
 // observable through AssociatedContentManager::GetTools() once a generation
 // loop runs.
-// Diagnostic: confirms the renderer-side path returns script tools to brave's
+// Diagnostic: confirms the renderer-side path returns script tools to crux's
 // content delegate, independent of the AssociatedContentManager wiring.
 IN_PROC_BROWSER_TEST_F(WebMcpBrowserTest,
                        AssociatedWebContentsContent_DirectFetch) {

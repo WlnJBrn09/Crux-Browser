@@ -5,21 +5,21 @@
 
 #include "chrome/browser/permissions/permission_manager_factory.h"
 
-#include "brave/browser/geolocation/brave_geolocation_permission_context_delegate.h"
-#include "brave/browser/permissions/permission_lifetime_manager_factory.h"
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
-#include "brave/components/permissions/contexts/brave_google_sign_in_permission_context.h"
-#include "brave/components/permissions/contexts/brave_open_ai_chat_permission_context.h"
-#include "brave/components/permissions/permission_lifetime_manager.h"
+#include "crux/browser/geolocation/crux_geolocation_permission_context_delegate.h"
+#include "crux/browser/permissions/permission_lifetime_manager_factory.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
+#include "crux/components/permissions/contexts/crux_google_sign_in_permission_context.h"
+#include "crux/components/permissions/contexts/crux_open_ai_chat_permission_context.h"
+#include "crux/components/permissions/permission_lifetime_manager.h"
 #include "components/permissions/features.h"
 #include "components/permissions/permission_manager.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-#include "brave/components/permissions/contexts/brave_wallet_permission_context.h"
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+#include "crux/components/permissions/contexts/crux_wallet_permission_context.h"
 #endif
 
 #define GeolocationPermissionContextDelegate \
-  BraveGeolocationPermissionContextDelegate
+  CruxGeolocationPermissionContextDelegate
 
 #define BuildServiceInstanceForBrowserContext \
   BuildServiceInstanceForBrowserContext_ChromiumImpl
@@ -35,25 +35,25 @@ PermissionManagerFactory::BuildServiceInstanceForBrowserContext(
   Profile* profile = Profile::FromBrowserContext(context);
   auto permission_contexts = CreatePermissionContexts(profile);
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-  permission_contexts[ContentSettingsType::BRAVE_ETHEREUM] =
-      std::make_unique<permissions::BraveWalletPermissionContext>(
-          profile, ContentSettingsType::BRAVE_ETHEREUM);
-  permission_contexts[ContentSettingsType::BRAVE_SOLANA] =
-      std::make_unique<permissions::BraveWalletPermissionContext>(
-          profile, ContentSettingsType::BRAVE_SOLANA);
-  permission_contexts[ContentSettingsType::BRAVE_CARDANO] =
-      std::make_unique<permissions::BraveWalletPermissionContext>(
-          profile, ContentSettingsType::BRAVE_CARDANO);
-  permission_contexts[ContentSettingsType::BRAVE_POLKADOT] =
-      std::make_unique<permissions::BraveWalletPermissionContext>(
-          profile, ContentSettingsType::BRAVE_POLKADOT);
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+  permission_contexts[ContentSettingsType::CRUX_ETHEREUM] =
+      std::make_unique<permissions::CruxWalletPermissionContext>(
+          profile, ContentSettingsType::CRUX_ETHEREUM);
+  permission_contexts[ContentSettingsType::CRUX_SOLANA] =
+      std::make_unique<permissions::CruxWalletPermissionContext>(
+          profile, ContentSettingsType::CRUX_SOLANA);
+  permission_contexts[ContentSettingsType::CRUX_CARDANO] =
+      std::make_unique<permissions::CruxWalletPermissionContext>(
+          profile, ContentSettingsType::CRUX_CARDANO);
+  permission_contexts[ContentSettingsType::CRUX_POLKADOT] =
+      std::make_unique<permissions::CruxWalletPermissionContext>(
+          profile, ContentSettingsType::CRUX_POLKADOT);
 #endif
-  permission_contexts[ContentSettingsType::BRAVE_GOOGLE_SIGN_IN] =
-      std::make_unique<permissions::BraveGoogleSignInPermissionContext>(
+  permission_contexts[ContentSettingsType::CRUX_GOOGLE_SIGN_IN] =
+      std::make_unique<permissions::CruxGoogleSignInPermissionContext>(
           profile);
-  permission_contexts[ContentSettingsType::BRAVE_OPEN_AI_CHAT] =
-      std::make_unique<permissions::BraveOpenAIChatPermissionContext>(profile);
+  permission_contexts[ContentSettingsType::CRUX_OPEN_AI_CHAT] =
+      std::make_unique<permissions::CruxOpenAIChatPermissionContext>(profile);
 
   if (base::FeatureList::IsEnabled(
           permissions::features::kPermissionLifetime)) {

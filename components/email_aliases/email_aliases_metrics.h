@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_EMAIL_ALIASES_EMAIL_ALIASES_METRICS_H_
-#define BRAVE_COMPONENTS_EMAIL_ALIASES_EMAIL_ALIASES_METRICS_H_
+#ifndef CRUX_COMPONENTS_EMAIL_ALIASES_EMAIL_ALIASES_METRICS_H_
+#define CRUX_COMPONENTS_EMAIL_ALIASES_EMAIL_ALIASES_METRICS_H_
 
 #include "base/memory/raw_ref.h"
 #include "base/timer/wall_clock_timer.h"
-#include "brave/components/email_aliases/email_aliases.mojom.h"
-#include "brave/components/time_period_storage/weekly_storage.h"
+#include "crux/components/email_aliases/email_aliases.mojom.h"
+#include "crux/components/time_period_storage/weekly_storage.h"
 #include "components/prefs/pref_change_registrar.h"
 #include "mojo/public/cpp/bindings/pending_receiver.h"
 #include "mojo/public/cpp/bindings/receiver_set.h"
@@ -20,11 +20,11 @@ class PrefService;
 namespace email_aliases {
 
 inline constexpr char kClipboardCopyCountHistogramName[] =
-    "Brave.EmailAliases.ClipboardCopyCount";
+    "Crux.EmailAliases.ClipboardCopyCount";
 inline constexpr char kNotesCountHistogramName[] =
-    "Brave.EmailAliases.NotesCount";
+    "Crux.EmailAliases.NotesCount";
 inline constexpr char kSettingsPageMethodHistogramName[] =
-    "Brave.EmailAliases.SettingsPageMethod";
+    "Crux.EmailAliases.SettingsPageMethod";
 
 enum class SettingsPageMethod {
   kContextMenu = 0,
@@ -67,4 +67,4 @@ class EmailAliasesMetrics : public mojom::EmailAliasesMetrics {
 
 }  // namespace email_aliases
 
-#endif  // BRAVE_COMPONENTS_EMAIL_ALIASES_EMAIL_ALIASES_METRICS_H_
+#endif  // CRUX_COMPONENTS_EMAIL_ALIASES_EMAIL_ALIASES_METRICS_H_

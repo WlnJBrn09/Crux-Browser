@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_NET_ONION_ORIGIN_HEADER_CLIENT_H_
-#define BRAVE_BROWSER_NET_ONION_ORIGIN_HEADER_CLIENT_H_
+#ifndef CRUX_BROWSER_NET_ONION_ORIGIN_HEADER_CLIENT_H_
+#define CRUX_BROWSER_NET_ONION_ORIGIN_HEADER_CLIENT_H_
 
 #include <optional>
 #include <string>
@@ -24,7 +24,7 @@ class HttpRequestHeaders;
 class IPEndPoint;
 }  // namespace net
 
-namespace brave {
+namespace crux {
 
 // Nullifies the Origin header of cross-origin WebSocket handshakes from .onion
 // pages, so they do not disclose the address they came from.
@@ -69,6 +69,6 @@ class OnionOriginHeaderClient : public network::mojom::TrustedHeaderClient {
   base::WeakPtrFactory<OnionOriginHeaderClient> weak_ptr_factory_{this};
 };
 
-}  // namespace brave
+}  // namespace crux
 
-#endif  // BRAVE_BROWSER_NET_ONION_ORIGIN_HEADER_CLIENT_H_
+#endif  // CRUX_BROWSER_NET_ONION_ORIGIN_HEADER_CLIENT_H_

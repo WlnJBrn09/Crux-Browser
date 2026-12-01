@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |
-      Add Brave's WebUI hosts to ChromeURLHosts
+      Add Crux's WebUI hosts to ChromeURLHosts
 
       Anchored at the end of the host list rather than on a specific existing
       entry, since the list has no meaningful ordering of its own and any
@@ -21,7 +21,7 @@ substitutions:
               kRewardsPageHost,
               kRewardsInternalsHost,
               kWelcomeHost,
-        #if BUILDFLAG(ENABLE_BRAVE_WALLET)
+        #if BUILDFLAG(ENABLE_CRUX_WALLET)
               kWalletPageHost,
         #endif
               kTorInternalsHost,

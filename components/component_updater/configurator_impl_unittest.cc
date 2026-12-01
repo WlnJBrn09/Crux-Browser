@@ -5,14 +5,14 @@
 
 #include "components/component_updater/configurator_impl.h"
 
-#include "brave/components/update_client/test_util.h"
+#include "crux/components/update_client/test_util.h"
 #include "components/update_client/command_line_config_policy.h"
 #include "components/update_client/protocol_handler.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
 namespace component_updater {
 
-TEST(BraveComponentUpdaterConfiguratorImplTest,
+TEST(CruxComponentUpdaterConfiguratorImplTest,
      UsesPrivacyPreservingProtocolSerializer) {
   auto configurator = std::make_unique<ConfiguratorImpl>(
       update_client::CommandLineConfigPolicy(), false);

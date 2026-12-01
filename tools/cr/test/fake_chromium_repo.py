@@ -19,7 +19,7 @@ BUILD={build}
 PATCH={patch}
 """
 
-BRAVE_ROOT_FROM_FILE = Path(__file__).resolve().parents[3]
+CRUX_ROOT_FROM_FILE = Path(__file__).resolve().parents[3]
 
 # The branch every fake repository is initialised with. Named explicitly
 # because `init.defaultBranch` varies from machine to machine, and tests need
@@ -52,7 +52,7 @@ class FakeChromiumRepo:
         """Initializes the fake Chromium repository.
 
         Creates a temporary directory and initializes a fake Chromium repository
-        with a `src` directory. Also creates a `brave` repository inside `src`.
+        with a `src` directory. Also creates a `crux` repository inside `src`.
         """
         # Every repository initialised by this fixture, in creation order.
         self._repos: list[Path] = []
@@ -69,9 +69,9 @@ class FakeChromiumRepo:
         if _is_template:
             self._init_repo(self.chromium)
 
-            # Set a brave repository under src/.
-            self._init_repo(self.brave)
-            self.brave_patches.mkdir(parents=True, exist_ok=True)
+            # Set a crux repository under src/.
+            self._init_repo(self.crux)
+            self.crux_patches.mkdir(parents=True, exist_ok=True)
         else:
             # Spawning git is slow on Windows, so the repositories are copied
             # from one built once per process.
@@ -84,45 +84,45 @@ class FakeChromiumRepo:
         self._original_cwd: Path | None = None
 
     def setup(self) -> None:
-        """Creates chromium_src/ and rewrite/, then chdirs into the brave repo.
+        """Creates chromium_src/ and rewrite/, then chdirs into the crux repo.
 
         Pair with `cleanup()` to restore the original cwd. Must be called
-        before any tools/cr code that resolves the brave-core root against
+        before any tools/cr code that resolves the crux-core root against
         cwd.
         """
-        (self.brave / 'chromium_src').mkdir(exist_ok=True)
-        (self.brave / 'rewrite').mkdir(exist_ok=True)
-        (self.brave / 'patches').mkdir(exist_ok=True)
-        # Real brave-core always lists the repositories it patches, so the
+        (self.crux / 'chromium_src').mkdir(exist_ok=True)
+        (self.crux / 'rewrite').mkdir(exist_ok=True)
+        (self.crux / 'patches').mkdir(exist_ok=True)
+        # Real crux-core always lists the repositories it patches, so the
         # fixture does too. Tests adding a repository with `add_repo` rewrite
         # this to name it (see `set_patched_repositories`).
         #
         # It is amended into the initial commit rather than committed on its
         # own, so it is tracked, as it is upstream, without adding a commit
-        # that every test looking at brave's history would have to account
+        # that every test looking at crux's history would have to account
         # for.
         self.set_patched_repositories()
-        self._run_git_command(['add', str(self.repositories_file)], self.brave)
-        self._run_git_command(['commit', '--amend', '--no-edit'], self.brave)
+        self._run_git_command(['add', str(self.repositories_file)], self.crux)
+        self._run_git_command(['commit', '--amend', '--no-edit'], self.crux)
 
         # `FakeChromiumRepo` will change the current directory to a mirro path
-        # inside the fake brave repo, relative to the cwd in brave-core when
+        # inside the fake crux repo, relative to the cwd in crux-core when
         # launched. This is intentional, although it means that tests run from
-        # different cwds will see different relatative paths for brave-core
+        # different cwds will see different relatative paths for crux-core
         # root, and chromium root. This should always work, as none of the code
         # under tools/cr should be calling `chdir`, and it allows us to check
         # that code works correctly no matter from where it was launched.
         self._original_cwd = Path.cwd()
-        brave_root = BRAVE_ROOT_FROM_FILE
+        crux_root = CRUX_ROOT_FROM_FILE
         original_cwd = self._original_cwd.resolve()
         try:
-            rel_from_brave = original_cwd.relative_to(brave_root)
+            rel_from_crux = original_cwd.relative_to(crux_root)
         except ValueError:
             raise ValueError(
                 'FakeChromiumRepo.setup() must be called from within the '
-                f'brave-core tree ({brave_root}).'
+                f'crux-core tree ({crux_root}).'
             ) from None
-        fake_cwd = self.brave / rel_from_brave
+        fake_cwd = self.crux / rel_from_crux
         fake_cwd.mkdir(parents=True, exist_ok=True)
         os.chdir(fake_cwd)
 
@@ -132,22 +132,22 @@ class FakeChromiumRepo:
         return self.base_path / 'src'
 
     @property
-    def brave(self) -> Path:
-        """Returns the path to the Brave directory"""
-        return self.chromium / 'brave'
+    def crux(self) -> Path:
+        """Returns the path to the Crux directory"""
+        return self.chromium / 'crux'
 
     @property
-    def brave_patches(self) -> Path:
-        """Returns the path to the Brave patches directory."""
-        return self.brave / 'patches'
+    def crux_patches(self) -> Path:
+        """Returns the path to the Crux patches directory."""
+        return self.crux / 'patches'
 
     @property
     def repositories_file(self) -> Path:
-        """The file listing every repository brave-core patches."""
-        return self.brave_patches / '.repositories.cfg'
+        """The file listing every repository crux-core patches."""
+        return self.crux_patches / '.repositories.cfg'
 
     def set_patched_repositories(self, *relative_paths: str) -> None:
-        """Lists the repositories brave-core patches, `src` plus the given.
+        """Lists the repositories crux-core patches, `src` plus the given.
 
         Mirrors `patches/.repositories.cfg`: one gn-style source-absolute path
         per line, so `//` names chromium's own `src`, which is always listed,
@@ -165,7 +165,7 @@ class FakeChromiumRepo:
 
     @property
     def remote(self) -> Path:
-        """Returns the path to the Brave directory"""
+        """Returns the path to the Crux directory"""
         return self.base_path / 'remote'
 
     @property
@@ -174,13 +174,13 @@ class FakeChromiumRepo:
 
         This is `src/` plus any repository added with `add_repo`/`add_dep`,
         which together are the repositories `apply_patches` and
-        `update_patches` operate on. `brave/` (whose changes are patches, not
+        `update_patches` operate on. `crux/` (whose changes are patches, not
         patched sources) and the push remote are excluded.
         """
         return [
             path
             for path in self._repos
-            if path != self.brave and path.is_relative_to(self.chromium)
+            if path != self.crux and path.is_relative_to(self.chromium)
         ]
 
     def _run_git_command(
@@ -233,18 +233,18 @@ class FakeChromiumRepo:
         self._run_git_command(['commit', '-m', 'Initial commit'], path)
         self._repos.append(path)
 
-    def create_brave_remote(self) -> None:
-        """Creates a remote repository for Brave and sets it as the origin.
+    def create_crux_remote(self) -> None:
+        """Creates a remote repository for Crux and sets it as the origin.
 
         Initializes a git repository at the path returned by `self.remote` and
-        adds it as the `origin` remote for the Brave repository.
+        adds it as the `origin` remote for the Crux repository.
         """
         # Initialize the remote repository
-        self._init_repo(self.remote / 'brave')
+        self._init_repo(self.remote / 'crux')
 
-        # Add the remote as 'origin' for the Brave repository
+        # Add the remote as 'origin' for the Crux repository
         self._run_git_command(
-            ['remote', 'add', 'origin', str(self.remote / 'brave')], self.brave
+            ['remote', 'add', 'origin', str(self.remote / 'crux')], self.crux
         )
 
     def add_repo(self, relative_path: str) -> None:
@@ -375,8 +375,8 @@ class FakeChromiumRepo:
             file_path.unlink()
         self._run_git_command(['add', str(file_path)], repo_path)
 
-    def update_brave_version(self, version: str) -> str:
-        """Updates the Brave version in package.json and commits the change.
+    def update_crux_version(self, version: str) -> str:
+        """Updates the Crux version in package.json and commits the change.
 
         Args:
             version: The new version string to set.
@@ -384,7 +384,7 @@ class FakeChromiumRepo:
         Returns:
             The hash of the commit made.
         """
-        package_json_path = self.brave / 'package.json'
+        package_json_path = self.crux / 'package.json'
         old_version = None
 
         # Check if package.json exists and read the old version if present
@@ -410,14 +410,14 @@ class FakeChromiumRepo:
             json.dump(package_data, f, indent=2)
 
         # Stage the file and commit the change
-        self._run_git_command(['add', str(package_json_path)], self.brave)
+        self._run_git_command(['add', str(package_json_path)], self.crux)
         commit_message = (
             f'Update from Chromium {old_version or "N/A"} to Chromium {version}'
         )
-        self._run_git_command(['commit', '-m', commit_message], self.brave)
+        self._run_git_command(['commit', '-m', commit_message], self.crux)
 
         # Return the hash of the commit
-        return self._run_git_command(['rev-parse', 'HEAD'], self.brave)
+        return self._run_git_command(['rev-parse', 'HEAD'], self.crux)
 
     def run_update_patches(self) -> None:
         """Emulates `pnpm run update_patches`.
@@ -445,14 +445,14 @@ class FakeChromiumRepo:
 
             # Determine the relative path of the repo to Chromium
             relative_repo_path = repo_path.relative_to(self.chromium)
-            patches_dir = self.brave_patches / relative_repo_path
+            patches_dir = self.crux_patches / relative_repo_path
             if modified_files:
                 patches_dir.mkdir(parents=True, exist_ok=True)
 
             written: set[str] = set()
             for filename in modified_files:
                 # Generate the patch file path
-                patch_file = self.brave / self.get_patchfile_path_for_source(
+                patch_file = self.crux / self.get_patchfile_path_for_source(
                     relative_repo_path, Path(filename)
                 )
                 written.add(patch_file.name)
@@ -488,9 +488,9 @@ class FakeChromiumRepo:
                         stale.unlink()
 
     def commit_patches(self, message: str = 'Add patches') -> str:
-        """Regenerates every patch file and commits the result in brave.
+        """Regenerates every patch file and commits the result in crux.
 
-        This is how patched sources end up represented in brave's history:
+        This is how patched sources end up represented in crux's history:
         `update_patches` writes the patch files out, and all of them (including
         additions and deletions) are committed together.
 
@@ -503,16 +503,16 @@ class FakeChromiumRepo:
         """
         self.run_update_patches()
         self._run_git_command(
-            ['add', '--all', str(self.brave_patches)], self.brave
+            ['add', '--all', str(self.crux_patches)], self.crux
         )
         if (
             self._run_git_command(
-                ['diff', '--cached', '--name-only'], self.brave
+                ['diff', '--cached', '--name-only'], self.crux
             )
             == ''
         ):
-            return self._run_git_command(['rev-parse', 'HEAD'], self.brave)
-        return self.commit(message, self.brave)
+            return self._run_git_command(['rev-parse', 'HEAD'], self.crux)
+        return self.commit(message, self.crux)
 
     def get_patchfile_path_for_source(
         self, repo_path: Path, filename: Path
@@ -531,10 +531,10 @@ class FakeChromiumRepo:
         if repo_path.is_absolute():
             repo_path = repo_path.relative_to(self.chromium)
         return (
-            self.brave_patches
+            self.crux_patches
             / repo_path
             / f'{filename.as_posix().replace("/", "-")}.patch'
-        ).relative_to(self.brave)
+        ).relative_to(self.crux)
 
     def _patch_sources(
         self, patch_file: Path, target_repo_path: Path
@@ -565,18 +565,18 @@ class FakeChromiumRepo:
             One entry per failed patch, shaped exactly like the entries
             `printFailedPatchesInJsonFormat` writes out.
         """
-        if not self.brave_patches.exists():
+        if not self.crux_patches.exists():
             raise FileNotFoundError(
-                f'Patches directory {self.brave_patches} does not exist.'
+                f'Patches directory {self.crux_patches} does not exist.'
             )
 
         failed_patches = []
 
-        for patch_file in sorted(self.brave_patches.rglob('*.patch')):
+        for patch_file in sorted(self.crux_patches.rglob('*.patch')):
             # Using the relative path of the patch file to determine the target
             # repository path.
             relative_repo_path = patch_file.relative_to(
-                self.brave_patches
+                self.crux_patches
             ).parent
             target_repo_path = self.chromium / relative_repo_path
 
@@ -586,7 +586,7 @@ class FakeChromiumRepo:
                 )
 
             failure = {
-                'patchPath': str(patch_file.relative_to(self.brave)),
+                'patchPath': str(patch_file.relative_to(self.crux)),
                 'path': None,
                 'reason': 'PATCH_CHANGED',
             }
@@ -645,9 +645,9 @@ class FakeChromiumRepo:
         return '{MAJOR}.{MINOR}.{BUILD}.{PATCH}'.format(**parts)
 
     def package_version(self) -> str:
-        """The Chromium tag currently set in brave's `package.json`."""
+        """The Chromium tag currently set in crux's `package.json`."""
         package = json.loads(
-            (self.brave / 'package.json').read_bytes().decode('utf-8')
+            (self.crux / 'package.json').read_bytes().decode('utf-8')
         )
         return package['config']['projects']['chrome']['tag']
 
@@ -660,7 +660,7 @@ class FakeChromiumRepo:
 
         Args:
             version: The Chromium tag to sync to. Defaults to the tag set in
-                brave's `package.json`, which is what a real sync uses.
+                crux's `package.json`, which is what a real sync uses.
         """
         for repo_path in self.chromium_repos:
             self._run_git_command(['reset', '--hard', 'HEAD'], repo_path)
@@ -678,13 +678,13 @@ class FakeChromiumRepo:
         """Rewrites each file's generated-for-version marker line.
 
         Args:
-            relative_paths: Brave-relative paths of the generated files.
+            relative_paths: Crux-relative paths of the generated files.
             template: The marker line, with a `{version}` placeholder.
         """
         version = self.chromium_version()
         prefix = template.partition('{version}')[0]
         for relative_path in relative_paths:
-            path = self.brave / relative_path
+            path = self.crux / relative_path
             lines = path.read_bytes().decode('utf-8').splitlines(keepends=True)
             if lines and lines[0].startswith(prefix):
                 lines.pop(0)
@@ -694,16 +694,16 @@ class FakeChromiumRepo:
     def run_chromium_rebase_l10n(self) -> list[str]:
         """Emulates `pnpm run chromium_rebase_l10n`.
 
-        The real command regenerates brave's `.grd`/`.grdp`/`.xtb` files from
+        The real command regenerates crux's `.grd`/`.grdp`/`.xtb` files from
         the strings of the Chromium tree currently synced. Here every tracked
         l10n file is stamped with that version instead, which produces the
         string changes a lift is expected to commit.
 
         Returns:
-            The brave-relative paths of the l10n files regenerated.
+            The crux-relative paths of the l10n files regenerated.
         """
         files = self._run_git_command(
-            ['ls-files', '*.grd', '*.grdp', '*.xtb'], self.brave
+            ['ls-files', '*.grd', '*.grdp', '*.xtb'], self.crux
         ).splitlines()
         self._stamp_version(files, L10N_VERSION_STAMP)
         return files
@@ -711,19 +711,19 @@ class FakeChromiumRepo:
     def run_gnrt(self, subcommand: str) -> list[str]:
         """Emulates `tools/crates/run_gnrt.py <vendor|gen>`.
 
-        `vendor` refreshes the vendored crates, which leaves brave's tree
-        untouched here. `gen` regenerates the `BUILD.gn` files under brave's
+        `vendor` refreshes the vendored crates, which leaves crux's tree
+        untouched here. `gen` regenerates the `BUILD.gn` files under crux's
         `third_party/rust/`, stamped with the version currently synced.
 
         Returns:
-            The brave-relative paths of the files regenerated.
+            The crux-relative paths of the files regenerated.
         """
         if subcommand == 'vendor':
             return []
         if subcommand != 'gen':
             raise ValueError(f'Unsupported gnrt subcommand: {subcommand}')
         files = self._run_git_command(
-            ['ls-files', 'third_party/rust/*BUILD.gn'], self.brave
+            ['ls-files', 'third_party/rust/*BUILD.gn'], self.crux
         ).splitlines()
         self._stamp_version(files, GNRT_VERSION_STAMP)
         return files

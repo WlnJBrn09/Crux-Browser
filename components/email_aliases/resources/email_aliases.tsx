@@ -19,10 +19,10 @@ import {
   EmailAliasesServiceObserverInterface,
   EmailAliasesServiceObserverReceiver,
   EmailAliasesService,
-} from 'gen/brave/components/email_aliases/email_aliases.mojom-webui.js'
+} from 'gen/crux/components/email_aliases/email_aliases.mojom-webui.js'
 import {
   useEmailAliases,
-  useBraveAccountState,
+  useCruxAccountState,
   getLoggedInEmail,
   isAccountLoggedIn,
 } from './content/use_email_aliases'
@@ -60,7 +60,7 @@ export const EmailAliasesManagePage = ({
   bindObserver: (observer: EmailAliasesServiceObserverInterface) => () => void
   metrics?: ReturnType<typeof EmailAliasesMetrics.getRemote>
 }) => {
-  const accountState = useBraveAccountState()
+  const accountState = useCruxAccountState()
   if (!isAccountLoggedIn(accountState)) {
     return null
   }
@@ -83,7 +83,7 @@ export const mount = (
   manageElem: HTMLElement,
   options: EmailAliasesMountOptions,
 ) => {
-  setIconBasePath('//resources/brave-icons')
+  setIconBasePath('//resources/crux-icons')
 
   const emailAliasesService = EmailAliasesService.getRemote()
   const emailAliasesMetrics = EmailAliasesMetrics.getRemote()

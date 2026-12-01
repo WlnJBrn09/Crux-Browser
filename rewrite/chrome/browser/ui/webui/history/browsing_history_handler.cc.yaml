@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |-
-      Never show the history sync promo on brave://history.
+      Never show the history sync promo on crux://history.
 
       Upstream only consults the shown/dismissed pref counters here, so a
       signed-out profile (which reports history sync as kTurnedOff) gets the
@@ -13,7 +13,7 @@ substitutions:
       `SigninViewController::ShowDiceSigninTab()`, which NOTREACHED()s in
       DCHECK builds: `chromium_src/chrome/browser/signin/
       account_consistency_mode_manager.cc` pins account consistency to
-      kDisabled, so the promo offers a sign-in Brave cannot perform. Suppress it
+      kDisabled, so the promo offers a sign-in Crux cannot perform. Suppress it
       the way upstream already does on Android, where the promo is unsupported
       but the Mojo method must still reply for the shared WebUI resources.
 

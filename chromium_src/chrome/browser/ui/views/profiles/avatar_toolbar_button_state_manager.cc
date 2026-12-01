@@ -5,19 +5,19 @@
 
 #include "chrome/browser/ui/views/profiles/avatar_toolbar_button_state_manager.h"
 
-#include "brave/components/vector_icons/vector_icons.h"
+#include "crux/components/vector_icons/vector_icons.h"
 #include "chrome/browser/profiles/profile.h"
 
 namespace profiles {
-// Defined in //brave/browser/profiles:chromium_impl.
-const gfx::VectorIcon& GetBraveGuestAvatarIcon();
+// Defined in //crux/browser/profiles:chromium_impl.
+const gfx::VectorIcon& GetCruxGuestAvatarIcon();
 }  // namespace profiles
 
 namespace {
 
-// Creates a Brave-specific state provider for the avatar toolbar button.
+// Creates a Crux-specific state provider for the avatar toolbar button.
 // Please see comments on IsRegularProfile() override for more details.
-std::unique_ptr<StateProvider> CreateBraveStateProvider(
+std::unique_ptr<StateProvider> CreateCruxStateProvider(
     Profile* profile,
     StateObserver* state_observer);
 
@@ -26,18 +26,18 @@ std::unique_ptr<StateProvider> CreateBraveStateProvider(
 // Overrides profile->IsRegularProfile() in CreateStatesAndListeners() to
 // customize state provider for Tor, Incognito, and Guest profiles.
 // StateProvider provides data to visualize the avatar toolbar button's state
-// according to various situations. But Brave has specific requirements for
+// according to various situations. But Crux has specific requirements for
 // Tor, Incognito, and Guest profiles to show different icons for these. So
-// in these cases, we use Brave-specific state providers and do not add any
+// in these cases, we use Crux-specific state providers and do not add any
 // other state providers.
 // Note that in these cases, we don't add any other state providers than the
-// Brave-specific ones. This is because we don't show any other state in those
+// Crux-specific ones. This is because we don't show any other state in those
 // profiles. i.e., we don't have special avatar button for "signed-in", "sync
 // error", and etc for these profiles.
 #define IsRegularProfile()                                                 \
   IsTor() || profile->IsIncognitoProfile() || profile->IsGuestSession()) { \
     states_[ButtonState::kNormal] =                                        \
-        CreateBraveStateProvider(profile, /*state_observer=*/this);        \
+        CreateCruxStateProvider(profile, /*state_observer=*/this);        \
     return;                                                                \
   }                                                                        \
   if (profile->IsRegularProfile()
@@ -48,14 +48,14 @@ std::unique_ptr<StateProvider> CreateBraveStateProvider(
 
 namespace {
 
-// Brave-specific state providers for the avatar toolbar button. Customizes
+// Crux-specific state providers for the avatar toolbar button. Customizes
 // icons and tooltip texts for Tor, Incognito, and Guest profiles.
 
-// BraveTorStateProvider is used for Tor profiles. As Tor profile is a special
-// case of Brave, we need to provide a icon and tooltip text for this.
-class BraveTorStateProvider : public PrivateBaseStateProvider {
+// CruxTorStateProvider is used for Tor profiles. As Tor profile is a special
+// case of Crux, we need to provide a icon and tooltip text for this.
+class CruxTorStateProvider : public PrivateBaseStateProvider {
  public:
-  BraveTorStateProvider(Profile* profile, StateObserver* state_observer)
+  CruxTorStateProvider(Profile* profile, StateObserver* state_observer)
       : PrivateBaseStateProvider(profile, state_observer) {}
 
   // PrivateBaseStateProvider:
@@ -73,11 +73,11 @@ class BraveTorStateProvider : public PrivateBaseStateProvider {
   }
 };
 
-// BraveIncognitoStateProvider is used for Incognito profiles to override
+// CruxIncognitoStateProvider is used for Incognito profiles to override
 // Chromium's default icon for the profile
-class BraveIncognitoStateProvider : public IncognitoStateProvider {
+class CruxIncognitoStateProvider : public IncognitoStateProvider {
  public:
-  BraveIncognitoStateProvider(Profile* profile, StateObserver* state_observer)
+  CruxIncognitoStateProvider(Profile* profile, StateObserver* state_observer)
       : IncognitoStateProvider(profile, state_observer) {}
 
   // IncognitoStateProvider:
@@ -91,11 +91,11 @@ class BraveIncognitoStateProvider : public IncognitoStateProvider {
   }
 };
 
-// BraveGuestStateProvider is used for Guest sessions to override Chromium's
+// CruxGuestStateProvider is used for Guest sessions to override Chromium's
 // default icon for the guest sessions.
-class BraveGuestStateProvider : public GuestStateProvider {
+class CruxGuestStateProvider : public GuestStateProvider {
  public:
-  BraveGuestStateProvider(Profile* profile, StateObserver* state_observer)
+  CruxGuestStateProvider(Profile* profile, StateObserver* state_observer)
       : GuestStateProvider(profile, state_observer) {}
 
   // GuestStateProvider:
@@ -103,27 +103,27 @@ class BraveGuestStateProvider : public GuestStateProvider {
       int icon_size,
       SkColor icon_color,
       const ui::ColorProvider& color_provider) const override {
-    return {ui::ImageModel::FromVectorIcon(profiles::GetBraveGuestAvatarIcon(),
+    return {ui::ImageModel::FromVectorIcon(profiles::GetCruxGuestAvatarIcon(),
                                            icon_color, icon_size),
             AvatarIconType::kNonPlaceholder};
   }
 };
 
-std::unique_ptr<StateProvider> CreateBraveStateProvider(
+std::unique_ptr<StateProvider> CreateCruxStateProvider(
     Profile* profile,
     StateObserver* state_observer) {
   if (profile->IsTor()) {
-    return std::make_unique<BraveTorStateProvider>(profile, state_observer);
+    return std::make_unique<CruxTorStateProvider>(profile, state_observer);
   }
   if (profile->IsIncognitoProfile()) {
-    return std::make_unique<BraveIncognitoStateProvider>(profile,
+    return std::make_unique<CruxIncognitoStateProvider>(profile,
                                                          state_observer);
   }
   if (profile->IsGuestSession()) {
-    return std::make_unique<BraveGuestStateProvider>(profile, state_observer);
+    return std::make_unique<CruxGuestStateProvider>(profile, state_observer);
   }
 
-  NOTREACHED() << "Unsupported profile type for BraveStateProvider";
+  NOTREACHED() << "Unsupported profile type for CruxStateProvider";
 }
 
 }  // namespace

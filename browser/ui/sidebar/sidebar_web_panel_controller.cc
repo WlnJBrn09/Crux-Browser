@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/sidebar/sidebar_web_panel_controller.h"
+#include "crux/browser/ui/sidebar/sidebar_web_panel_controller.h"
 
 #include "base/check_op.h"
 #include "base/functional/bind.h"
-#include "brave/browser/ui/sidebar/sidebar_utils.h"
-#include "brave/browser/ui/views/frame/split_view/brave_multi_contents_view.h"
+#include "crux/browser/ui/sidebar/sidebar_utils.h"
+#include "crux/browser/ui/views/frame/split_view/crux_multi_contents_view.h"
 #include "chrome/browser/ui/browser_tabstrip.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
 #include "chrome/browser/ui/views/frame/browser_view.h"
@@ -151,14 +151,14 @@ void SidebarWebPanelController::ClearPanelState() {
   web_panel_state_changed_.Run();
 }
 
-BraveMultiContentsView* SidebarWebPanelController::GetMultiContentsView() {
-  return const_cast<BraveMultiContentsView*>(
+CruxMultiContentsView* SidebarWebPanelController::GetMultiContentsView() {
+  return const_cast<CruxMultiContentsView*>(
       std::as_const(*this).GetMultiContentsView());
 }
 
-const BraveMultiContentsView* SidebarWebPanelController::GetMultiContentsView()
+const CruxMultiContentsView* SidebarWebPanelController::GetMultiContentsView()
     const {
-  return static_cast<BraveMultiContentsView*>(
+  return static_cast<CruxMultiContentsView*>(
       browser_view_->multi_contents_view());
 }
 

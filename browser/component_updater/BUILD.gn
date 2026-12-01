@@ -3,18 +3,18 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-import("//brave/components/local_ai/buildflags/buildflags.gni")
+import("//crux/components/local_ai/buildflags/buildflags.gni")
 
 source_set("component_updater") {
   sources = [
-    "brave_component_updater_configurator.cc",
-    "brave_component_updater_configurator.h",
+    "crux_component_updater_configurator.cc",
+    "crux_component_updater_configurator.h",
   ]
 
   deps = [
     "//base",
-    "//brave/components/constants",
-    "//brave/components/local_ai/buildflags",
+    "//crux/components/constants",
+    "//crux/components/local_ai/buildflags",
     "//chrome/common",
     "//components/component_updater",
     "//components/prefs",
@@ -29,7 +29,7 @@ source_set("component_updater") {
   ]
 
   if (enable_local_ai) {
-    deps += [ "//brave/components/local_ai/core" ]
+    deps += [ "//crux/components/local_ai/core" ]
   }
 
   if (is_win) {

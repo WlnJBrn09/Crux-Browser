@@ -8,21 +8,21 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#include "brave/browser/ui/commander/window_command_source.h"
+#include "crux/browser/ui/commander/window_command_source.h"
 
 #include <memory>
 #include <numeric>
 #include <utility>
 #include <vector>
 
-#include "brave/browser/ui/commander/entity_match.h"
-#include "brave/browser/ui/commander/fuzzy_finder.h"
+#include "crux/browser/ui/commander/entity_match.h"
+#include "crux/browser/ui/commander/fuzzy_finder.h"
 #include "chrome/browser/ui/browser_commands.h"
 #include "chrome/browser/ui/browser_window.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/browser_window/public/global_browser_collection.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "ui/base/l10n/l10n_util.h"
 
 namespace commander {

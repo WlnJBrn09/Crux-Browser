@@ -19,7 +19,7 @@ mangle((root) => {
       `[Settings] System page: couldn't find settings-section`)
   }
 
-  // The parent <cr-view-manager> (in brave_system_page_index.html) already
+  // The parent <cr-view-manager> (in crux_system_page_index.html) already
   // has this class; keeping it here too would double up the max-width/
   // margin centering it applies.
   section.classList.remove('cr-centered-card-container')
@@ -28,7 +28,7 @@ mangle((root) => {
     'afterbegin',
     `<cr-link-row id="shortcutsButton" class="hr"
         ?hidden="\${!this.shortcutsSupported_}"
-        label="$i18n{braveShortcutsPage}"
+        label="$i18n{cruxShortcutsPage}"
         role-description="$i18n{subpageArrowRoleDescription}"
         @click="\${this.onShortcutsClick_}">
      </cr-link-row>`)
@@ -49,12 +49,12 @@ mangle((root) => {
   section.insertAdjacentHTML(
     'beforeend',
     `<div class="hr"></div>
-     <settings-toggle-button pref-key="brave.enable_closing_last_tab"
-         label="$i18n{braveClosingLastTab}">
+     <settings-toggle-button pref-key="crux.enable_closing_last_tab"
+         label="$i18n{cruxClosingLastTab}">
      </settings-toggle-button>
      <div class="hr"></div>
-     <settings-toggle-button pref-key="brave.enable_window_closing_confirm"
-         label="$i18n{braveWarnBeforeClosingWindow}">
+     <settings-toggle-button pref-key="crux.enable_window_closing_confirm"
+         label="$i18n{cruxWarnBeforeClosingWindow}">
      </settings-toggle-button>
      \${this.isMac_ ? html\`
        <div class="hr"></div>
@@ -63,7 +63,7 @@ mangle((root) => {
        </settings-toggle-button>
      \` : ''}
      <div class="hr"></div>
-     <settings-toggle-button pref-key="brave.show_fullscreen_reminder"
-         label="$i18n{braveShowFullscreenReminder}">
+     <settings-toggle-button pref-key="crux.show_fullscreen_reminder"
+         label="$i18n{cruxShowFullscreenReminder}">
      </settings-toggle-button>`)
 })

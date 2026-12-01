@@ -1,12 +1,12 @@
 diff --git a/third_party/blink/renderer/bindings/BUILD.gn b/third_party/blink/renderer/bindings/BUILD.gn
-index d4e4451284f182a1c229a5dfda4224ce3db7d9d7..5c35dbf6d01fcbea67a7ec459e76e8d36a43aa15 100644
+index d4e4451284f182a1c229a5dfda4224ce3db7d9d7..a10ced720eb4f36e65e4cf11ad2dfd81dc99f897 100644
 --- a/third_party/blink/renderer/bindings/BUILD.gn
 +++ b/third_party/blink/renderer/bindings/BUILD.gn
 @@ -2,6 +2,7 @@
  # Use of this source code is governed by a BSD-style license that can be
  # found in the LICENSE file.
  
-+import("//brave/third_party/blink/renderer/bindings/sources.gni")
++import("//crux/third_party/blink/renderer/bindings/sources.gni")
  import("//build/buildflag_header.gni")
  import("//build/config/python.gni")
  import("//third_party/blink/renderer/bindings/bindings.gni")
@@ -14,13 +14,13 @@ index d4e4451284f182a1c229a5dfda4224ce3db7d9d7..5c35dbf6d01fcbea67a7ec459e76e8d3
      ":web_idl_in_modules",
      ":web_idl_in_modules_for_testing",
    ]
-+  deps += brave_third_party_blink_renderer_bindings_web_idl_database_deps
++  deps += crux_third_party_blink_renderer_bindings_web_idl_database_deps
    if (use_blink_extensions_webview) {
      input_data_files += get_target_outputs(":web_idl_in_extensions_webview")
      deps += [ ":web_idl_in_extensions_webview" ]
    }
    inputs = input_data_files + [ runtime_enabled_features_file ]
-+  inputs += brave_third_party_blink_renderer_bindings_web_idl_database_inputs
++  inputs += crux_third_party_blink_renderer_bindings_web_idl_database_inputs
    outputs = [ web_idl_database_filepath ]
  
    args = [
@@ -28,7 +28,7 @@ index d4e4451284f182a1c229a5dfda4224ce3db7d9d7..5c35dbf6d01fcbea67a7ec459e76e8d3
        web_idl_database,
        "union_name_map.conf",
      ]
-+    inputs += brave_third_party_blink_renderer_bindings_generate_bindings_inputs
++    inputs += crux_third_party_blink_renderer_bindings_generate_bindings_inputs
      outputs = invoker.outputs
  
      args = [
@@ -36,7 +36,7 @@ index d4e4451284f182a1c229a5dfda4224ce3db7d9d7..5c35dbf6d01fcbea67a7ec459e76e8d3
      args += invoker.targets
  
      deps = [ ":web_idl_database" ]
-+    deps += brave_third_party_blink_renderer_bindings_generate_bindings_deps
++    deps += crux_third_party_blink_renderer_bindings_generate_bindings_deps
    }
  }
  

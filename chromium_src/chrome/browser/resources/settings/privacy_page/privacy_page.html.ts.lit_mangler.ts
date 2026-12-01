@@ -16,10 +16,10 @@ const getById = (root: DocumentFragment, id: string) => {
 mangle((root) => {
   getById(root, 'siteSettingsLinkRow').insertAdjacentHTML(
     'afterend',
-    '<settings-brave-personalization-options>'
-    + '</settings-brave-personalization-options>')
+    '<settings-crux-personalization-options>'
+    + '</settings-crux-personalization-options>')
 
-  // Brave has its own cookies and privacy guide entry points.
+  // Crux has its own cookies and privacy guide entry points.
   getById(root, 'thirdPartyCookiesLinkRow').setAttribute('hidden', '')
 }, (t) => t.text.includes('id="siteSettingsLinkRow"'))
 

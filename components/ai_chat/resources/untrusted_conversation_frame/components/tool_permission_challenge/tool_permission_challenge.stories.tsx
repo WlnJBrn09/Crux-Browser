@@ -64,7 +64,7 @@ export const _ToolPermissionChallenge = {
           : undefined,
         title: args.isWebTool ? 'Tool permission request' : undefined,
         description: args.isWebTool
-          ? 'Brave AI would like to execute **get_stock_price** on **https://example.com**'
+          ? 'Crux AI would like to execute **get_stock_price** on **https://example.com**'
           : undefined,
         implications: undefined,
         supportsAllowSession: args.isWebTool,

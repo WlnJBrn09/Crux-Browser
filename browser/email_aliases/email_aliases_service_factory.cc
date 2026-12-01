@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/email_aliases/email_aliases_service_factory.h"
+#include "crux/browser/email_aliases/email_aliases_service_factory.h"
 
 #include <utility>
 
-#include "brave/browser/brave_account/brave_account_service_factory.h"
-#include "brave/components/brave_account/brave_account_service.h"
-#include "brave/components/email_aliases/email_aliases_service.h"
-#include "brave/components/email_aliases/features.h"
+#include "crux/browser/crux_account/crux_account_service_factory.h"
+#include "crux/components/crux_account/crux_account_service.h"
+#include "crux/components/email_aliases/email_aliases_service.h"
+#include "crux/components/email_aliases/features.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/profiles/profile_selections.h"
 #include "components/prefs/pref_service.h"
@@ -44,7 +44,7 @@ EmailAliasesServiceFactory* EmailAliasesServiceFactory::GetInstance() {
 
 EmailAliasesServiceFactory::EmailAliasesServiceFactory()
     : ProfileKeyedServiceFactory("EmailAliasesService") {
-  DependsOn(brave_account::BraveAccountServiceFactory::GetInstance());
+  DependsOn(crux_account::CruxAccountServiceFactory::GetInstance());
 }
 
 EmailAliasesServiceFactory::~EmailAliasesServiceFactory() = default;
@@ -58,11 +58,11 @@ EmailAliasesServiceFactory::BuildServiceInstanceForBrowserContext(
     return nullptr;
   }
 
-  mojo::PendingRemote<brave_account::mojom::Authentication> brave_account_auth;
-  brave_account::BraveAccountServiceFactory::GetFor(context)->BindInterface(
-      brave_account_auth.InitWithNewPipeAndPassReceiver());
+  mojo::PendingRemote<crux_account::mojom::Authentication> crux_account_auth;
+  crux_account::CruxAccountServiceFactory::GetFor(context)->BindInterface(
+      crux_account_auth.InitWithNewPipeAndPassReceiver());
   return std::make_unique<EmailAliasesService>(
-      std::move(brave_account_auth),
+      std::move(crux_account_auth),
       context->GetDefaultStoragePartition()
           ->GetURLLoaderFactoryForBrowserProcess(),
       *pref_service);

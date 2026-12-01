@@ -6,29 +6,29 @@
 #include "components/sync/service/sync_service_impl.h"
 
 #include "base/logging.h"
-#include "brave/components/brave_sync/brave_sync_prefs.h"
-#include "brave/components/sync/service/brave_sync_auth_manager.h"
-#include "brave/components/sync/service/brave_sync_stopped_reporter.h"
+#include "crux/components/crux_sync/crux_sync_prefs.h"
+#include "crux/components/sync/service/crux_sync_auth_manager.h"
+#include "crux/components/sync/service/crux_sync_stopped_reporter.h"
 #include "components/prefs/pref_service.h"
 #include "components/sync/base/sync_util.h"
 
 namespace syncer {
 
-GURL BraveGetSyncServiceURL(const base::CommandLine& command_line,
+GURL CruxGetSyncServiceURL(const base::CommandLine& command_line,
                             version_info::Channel channel,
                             PrefService* prefs) {
   // Allow group policy to override sync service URL.
   // This has a higher priority than the --sync-url command-line param.
   // https://github.com/brave/brave-browser/issues/20431
-  if (prefs && prefs->IsManagedPreference(brave_sync::kCustomSyncServiceUrl)) {
-    std::string value(prefs->GetString(brave_sync::kCustomSyncServiceUrl));
+  if (prefs && prefs->IsManagedPreference(crux_sync::kCustomSyncServiceUrl)) {
+    std::string value(prefs->GetString(crux_sync::kCustomSyncServiceUrl));
     if (!value.empty()) {
       GURL custom_sync_url(value);
       // Provided URL must be HTTPS.
       if (custom_sync_url.is_valid() &&
           custom_sync_url.SchemeIs(url::kHttpsScheme)) {
         DVLOG(2) << "Sync URL specified via GPO: "
-                 << prefs->GetString(brave_sync::kCustomSyncServiceUrl);
+                 << prefs->GetString(crux_sync::kCustomSyncServiceUrl);
         return custom_sync_url;
       } else {
         LOG(WARNING) << "The following sync URL specified via GPO "
@@ -42,7 +42,7 @@ GURL BraveGetSyncServiceURL(const base::CommandLine& command_line,
   return GetSyncServiceURL(command_line, channel);
 }
 
-// Reporting of sync errors is disabled in Brave to prevent the profile avatar
+// Reporting of sync errors is disabled in Crux to prevent the profile avatar
 // button from providing visual feedback to the user.
 SyncService::UserActionableError SyncServiceImpl::GetUserActionableError()
     const {
@@ -52,10 +52,10 @@ SyncService::UserActionableError SyncServiceImpl::GetUserActionableError()
 }  // namespace syncer
 
 #define GetUserActionableError GetUserActionableError_ChromiumImpl
-#define SyncAuthManager BraveSyncAuthManager
-#define SyncStoppedReporter BraveSyncStoppedReporter
+#define SyncAuthManager CruxSyncAuthManager
+#define SyncStoppedReporter CruxSyncStoppedReporter
 #define GetSyncServiceURL(...) \
-  BraveGetSyncServiceURL(__VA_ARGS__, sync_client_->GetPrefService())
+  CruxGetSyncServiceURL(__VA_ARGS__, sync_client_->GetPrefService())
 
 #include <components/sync/service/sync_service_impl.cc>
 

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/https_upgrade_exceptions/browser/https_upgrade_exceptions_service.h"
+#include "crux/components/https_upgrade_exceptions/browser/https_upgrade_exceptions_service.h"
 
 #include <memory>
 #include <string_view>
@@ -23,7 +23,7 @@ class HttpsUpgradeExceptionsServiceBaseTest : public testing::Test {
  public:
   void SetUp() override {
     local_data_files_service_ =
-        brave_component_updater::LocalDataFilesServiceFactory(nullptr);
+        crux_component_updater::LocalDataFilesServiceFactory(nullptr);
     https_upgrade_exceptions_service_ = std::make_unique<
         https_upgrade_exceptions::HttpsUpgradeExceptionsService>(
         local_data_files_service_.get());
@@ -38,7 +38,7 @@ class HttpsUpgradeExceptionsServiceBaseTest : public testing::Test {
   }
 
  private:
-  std::unique_ptr<brave_component_updater::LocalDataFilesService>
+  std::unique_ptr<crux_component_updater::LocalDataFilesService>
       local_data_files_service_;
   std::unique_ptr<https_upgrade_exceptions::HttpsUpgradeExceptionsService>
       https_upgrade_exceptions_service_;
@@ -48,7 +48,7 @@ class HttpsUpgradeExceptionsServiceFeatureDisabledTest
     : public HttpsUpgradeExceptionsServiceBaseTest {
  public:
   HttpsUpgradeExceptionsServiceFeatureDisabledTest() {
-    feature_list_.InitAndDisableFeature(net::features::kBraveHttpsByDefault);
+    feature_list_.InitAndDisableFeature(net::features::kCruxHttpsByDefault);
   }
 
  private:
@@ -68,7 +68,7 @@ class HttpsUpgradeExceptionsServiceFeatureEnabledTest
     : public HttpsUpgradeExceptionsServiceBaseTest {
  public:
   HttpsUpgradeExceptionsServiceFeatureEnabledTest() {
-    feature_list_.InitAndEnableFeature(net::features::kBraveHttpsByDefault);
+    feature_list_.InitAndEnableFeature(net::features::kCruxHttpsByDefault);
   }
 
  private:

@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_BACKGROUND_WEB_CONTENTSES_H_
-#define BRAVE_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_BACKGROUND_WEB_CONTENTSES_H_
+#ifndef CRUX_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_BACKGROUND_WEB_CONTENTSES_H_
+#define CRUX_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_BACKGROUND_WEB_CONTENTSES_H_
 
 #include <map>
 #include <memory>
@@ -16,8 +16,8 @@
 #include "base/memory/weak_ptr.h"
 #include "base/time/time.h"
 #include "base/timer/timer.h"
-#include "brave/components/playlist/content/browser/playlist_media_handler.h"
-#include "brave/components/playlist/core/common/mojom/playlist.mojom.h"
+#include "crux/components/playlist/content/browser/playlist_media_handler.h"
+#include "crux/components/playlist/core/common/mojom/playlist.mojom.h"
 #include "url/gurl.h"
 
 FORWARD_DECLARE_TEST(CosmeticFilteringPlaylistFlagEnabledTest,
@@ -88,4 +88,4 @@ class PlaylistBackgroundWebContentses final {
 
 }  // namespace playlist
 
-#endif  // BRAVE_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_BACKGROUND_WEB_CONTENTSES_H_
+#endif  // CRUX_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_BACKGROUND_WEB_CONTENTSES_H_

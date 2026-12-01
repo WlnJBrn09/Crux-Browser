@@ -1,0 +1,58 @@
+/* Copyright (c) 2022 The Brave Authors. All rights reserved.
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this file,
+ * You can obtain one at https://mozilla.org/MPL/2.0/. */
+
+#include "crux/components/crux_ads/core/internal/account/deposits/cash_deposit.h"
+
+#include "base/test/test_future.h"
+#include "crux/components/crux_ads/core/internal/ad_units/test/ad_test_constants.h"
+#include "crux/components/crux_ads/core/internal/catalog/catalog_url_request_builder_util.h"
+#include "crux/components/crux_ads/core/internal/common/test/mock_test_util.h"
+#include "crux/components/crux_ads/core/internal/common/test/test_base.h"
+#include "net/http/http_status_code.h"
+
+// pnpm test crux_unit_tests --filter=CruxAds*
+
+namespace crux_ads {
+
+class CruxAdsCashDepositIntegrationTest : public test::TestBase {
+ public:
+  CruxAdsCashDepositIntegrationTest()
+      : test::TestBase(/*is_integration_test=*/true) {}
+
+ protected:
+  void SetUpMocks() override {
+    const test::URLResponseMap url_responses = {
+        {BuildCatalogUrlPath(),
+         {{net::HTTP_OK, /*response_body=*/"/catalog.json"}}}};
+    test::MockUrlResponses(ads_client_mock_, url_responses);
+  }
+};
+
+TEST_F(CruxAdsCashDepositIntegrationTest, GetValue) {
+  // Arrange
+  CashDeposit deposit;
+
+  // Act & Assert
+  base::test::TestFuture<bool, double> test_future;
+  deposit.GetValue(test::kCreativeInstanceId, test_future.GetCallback());
+  const auto [success, value] = test_future.Take();
+  EXPECT_TRUE(success);
+  EXPECT_DOUBLE_EQ(test::kValue, value);
+}
+
+TEST_F(CruxAdsCashDepositIntegrationTest,
+       DoNotGetValueForMissingCreativeInstanceId) {
+  // Arrange
+  CashDeposit deposit;
+
+  // Act & Assert
+  base::test::TestFuture<bool, double> test_future;
+  deposit.GetValue(test::kMissingCreativeInstanceId, test_future.GetCallback());
+  const auto [success, value] = test_future.Take();
+  EXPECT_FALSE(success);
+  EXPECT_DOUBLE_EQ(0.0, value);
+}
+
+}  // namespace crux_ads

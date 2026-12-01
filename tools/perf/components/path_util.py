@@ -16,40 +16,40 @@ def GetSrcDir() -> str:
   )
 
 
-def GetBraveDir() -> str:
-  return os.path.join(GetSrcDir(), 'brave')
+def GetCruxDir() -> str:
+  return os.path.join(GetSrcDir(), 'crux')
 
 
-def GetBravePerfDir() -> str:
-  return os.path.join(GetSrcDir(), 'brave', 'tools', 'perf')
+def GetCruxPerfDir() -> str:
+  return os.path.join(GetSrcDir(), 'crux', 'tools', 'perf')
 
 
 def GetChromiumPerfDir() -> str:
   return os.path.join(GetSrcDir(), 'tools', 'perf')
 
 
-def GetBravePerfProfileDir() -> str:
-  return os.path.join(GetBravePerfDir(), 'profiles')
+def GetCruxPerfProfileDir() -> str:
+  return os.path.join(GetCruxPerfDir(), 'profiles')
 
 
-def GetBravePerfConfigDir() -> str:
-  return os.path.join(GetBravePerfDir(), 'configs')
+def GetCruxPerfConfigDir() -> str:
+  return os.path.join(GetCruxPerfDir(), 'configs')
 
 
-def GetBravePerfBucket() -> str:
-  return 'brave-telemetry'
+def GetCruxPerfBucket() -> str:
+  return 'crux-telemetry'
 
 
 def GetDepotToolsDir() -> str:
-  return os.path.join(GetBraveDir(), 'vendor', 'depot_tools')
+  return os.path.join(GetCruxDir(), 'vendor', 'depot_tools')
 
 
 def GetPyJson5Dir() -> str:
   return os.path.join(GetSrcDir(), 'third_party', 'pyjson5', 'src')
 
 
-def GetBraveScriptDir() -> str:
-  return os.path.join(GetBraveDir(), 'script')
+def GetCruxScriptDir() -> str:
+  return os.path.join(GetCruxDir(), 'script')
 
 
 def GetCatapultDir() -> str:
@@ -75,7 +75,7 @@ def GetAdbPath() -> str:
 
 
 def GetPageSetsDataPath(filename: str) -> str:
-  return os.path.join(GetBravePerfDir(), 'brave_page_sets', 'data', filename)
+  return os.path.join(GetCruxPerfDir(), 'crux_page_sets', 'data', filename)
 
 
 @contextlib.contextmanager

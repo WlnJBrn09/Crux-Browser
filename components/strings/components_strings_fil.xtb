@@ -259,7 +259,7 @@ Kung ayaw mo, iba-block ito ng iyong mga setting ng privacy. Papayagan nito ang 
 <translation id="1422930527989633628">Puwedeng hilinging tumuklas ng mga Bluetooth device na nasa malapit</translation>
 <translation id="142559998533702194">Hindi matagumpay ang pag-upload</translation>
 <translation id="1426410128494586442">Oo</translation>
-<translation id="1899961398372446111">Sinusubukan ng Brave browser na magpakita ng sensitibong impormasyon</translation>
+<translation id="1899961398372446111">Sinusubukan ng Crux browser na magpakita ng sensitibong impormasyon</translation>
 <translation id="1428146450423315676">Stacker 7</translation>
 <translation id="142858679511221695">User ng Cloud</translation>
 <translation id="1429080515485835353">Self-Adhesive Film</translation>
@@ -367,7 +367,7 @@ Kung ayaw mo, iba-block ito ng iyong mga setting ng privacy. Papayagan nito ang 
 <translation id="1611854593425834707">Isara ang listahan ng device para sa pag-cast</translation>
 <translation id="1615178538289490617">Bawiin ang access para sa <ph name="PORT_NAME"/></translation>
 <translation id="1615402009686901181">Dini-disable ng patakaran ng administrator ang screen capture kapag may nakikitang kumpidensyal na content</translation>
-<translation id="5716510827141729993">Magtanong sa Brave Search tungkol sa page na ito</translation>
+<translation id="3898332460588192060">Magtanong sa Crux Search tungkol sa page na ito</translation>
 <translation id="1619007254056372606">Pamahalaan ang on-device na data ng site</translation>
 <translation id="1619648179761984213">Nag-alis ng tab si <ph name="USER_DISPLAY_NAME"/></translation>
 <translation id="1620510694547887537">Camera</translation>
@@ -483,7 +483,7 @@ Kung ayaw mo, iba-block ito ng iyong mga setting ng privacy. Papayagan nito ang 
 <translation id="180757923930449935">(64-bit emulated)</translation>
 <translation id="180991881384371158">Nasa likod ng iyong card ang CVC mo. Ito ang huling 3 digit sa kanang bahagi sa itaas ng kahon para sa lagda.</translation>
 <translation id="1810391395243432441">Protektahan ang mga password gamit ang iyong lock ng screen</translation>
-<translation id="7568195494933907255">Mas mabilis na magbayad kapag naka-save ang iyong card. Sine-save ang mga detalye ng card sa Brave sa iyong device.</translation>
+<translation id="7568195494933907255">Mas mabilis na magbayad kapag naka-save ang iyong card. Sine-save ang mga detalye ng card sa Crux sa iyong device.</translation>
 <translation id="1812527064848182527">landscape</translation>
 <translation id="18139523105317219">EDI Party Name</translation>
 <translation id="1816436748874040213">Puwedeng hilinging mag-scroll at mag-zoom sa mga naka-share na tab</translation>
@@ -576,7 +576,7 @@ Kung ayaw mo, iba-block ito ng iyong mga setting ng privacy. Papayagan nito ang 
 <translation id="1978555033938440688">Bersyon ng Firmware</translation>
 <translation id="1979156660928743046">Impormasyon ng Media</translation>
 <translation id="1980625250417123895">Mag-brainstorm kasama ako</translation>
-<translation id="8152900367508796729">Ipinapadala sa Brave ang iyong mga paghahanap, pinakamahusay na tugma, at ang mga content ng page ng mga ito. Hindi ito gagamitin ng mga taong tagasuri para mapahusay ang AI. Posibleng baguhin ng iyong organisasyon ang mga setting na ito anumang oras.</translation>
+<translation id="8152900367508796729">Ipinapadala sa Crux ang iyong mga paghahanap, pinakamahusay na tugma, at ang mga content ng page ng mga ito. Hindi ito gagamitin ng mga taong tagasuri para mapahusay ang AI. Posibleng baguhin ng iyong organisasyon ang mga setting na ito anumang oras.</translation>
 <translation id="1988881251331415125">Kung tama ang pagbabaybay, <ph name="BEGIN_LINK"/>subukang patakbuhin ang Mga Diagnostic sa Pagkakakonekta<ph name="END_LINK"/>.</translation>
 <translation id="1991370806334788445">Subukang payagan ang third-party na cookies, na nangangahulugang mas mahina ang proteksyon sa pag-browse pero mas malamang na gumana ang mga feature ng site gaya ng inaasahan.</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -903,7 +903,7 @@ Kung ayaw mo, iba-block ito ng iyong mga setting ng privacy. Papayagan nito ang 
 <translation id="251033673027346551">Bisitahin ang Google Wallet para pamahalaan ang <ph name="BEGIN_LINK"/>mga preference sa data at privacy<ph name="END_LINK"/>.</translation>
 <translation id="2512101340618156538">Hindi pinapayagan (default)</translation>
 <translation id="4242019586733557890">Itakda ang Crux bilang default na button ng browser, pindutin ang Enter para itakda ang Crux bilang default na browser ng system sa mga setting ng iOS</translation>
-<translation id="4720335700993112610">Posibleng may iba pang uri ng history ng pag-browse ang Brave sync chain mo sa <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, gaya ng mga pagbisita sa awtomatikong pag-browse sa iyong <ph name="BEGIN_LINK_GAA"/>Aktibidad sa Mga Gemini App<ph name="END_LINK_GAA"/></translation>
+<translation id="4720335700993112610">Posibleng may iba pang uri ng history ng pag-browse ang Crux sync chain mo sa <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, gaya ng mga pagbisita sa awtomatikong pag-browse sa iyong <ph name="BEGIN_LINK_GAA"/>Aktibidad sa Mga Gemini App<ph name="END_LINK_GAA"/></translation>
 <translation id="2515629240566999685">Suriin ang signal sa iyong lugar</translation>
 <translation id="2518584823165598232">Hindi available ang card na ito. Makipag-ugnayan sa provider ng iyong card.</translation>
 <translation id="2521385132275182522">Staple bottom right</translation>
@@ -971,7 +971,7 @@ Kung ayaw mo, iba-block ito ng iyong mga setting ng privacy. Papayagan nito ang 
 <translation id="2625385379895617796">Nauuna ang iyong orasan</translation>
 <translation id="262745152991669301">Puwedeng hilinging kumonekta sa mga USB device</translation>
 <translation id="2627847595568876492">Ine-extract ang text mula sa PDF...</translation>
-<translation id="6484547507342500969">Hindi mapatunayan ng server na ito na <ph name="DOMAIN"/> ito dahil gumagamit ito ng certificate na panseguridad na hindi pinagkakatiwalaan ng Brave o ng iyong configuration ng system para sa pag-encrypt ng trapiko sa web. Posibleng sanhi ito ng maling pag-configure, o ng pag-intercept ng isang attacker sa koneksyon mo.</translation>
+<translation id="6484547507342500969">Hindi mapatunayan ng server na ito na <ph name="DOMAIN"/> ito dahil gumagamit ito ng certificate na panseguridad na hindi pinagkakatiwalaan ng Crux o ng iyong configuration ng system para sa pag-encrypt ng trapiko sa web. Posibleng sanhi ito ng maling pag-configure, o ng pag-intercept ng isang attacker sa koneksyon mo.</translation>
 <translation id="2628224721443278970">Mag-sign in sa Microsoft OneDrive</translation>
 <translation id="2631059741268498165">Nahanap ng iyong administrator ang device na ito habang naka-disable ito. Na-enable ulit ito at handa na itong gamitin.</translation>
 <translation id="2634124572758952069">Hindi makita ang IP address ng server ng <ph name="HOST_NAME"/>.</translation>
@@ -1177,7 +1177,7 @@ Kung ayaw mo, iba-block ito ng iyong mga setting ng privacy. Papayagan nito ang 
 <translation id="3030331669969285614">Pinipigilan o nire-revert ng mga pag-flag na ito ang isang breaking change at magiging available lang ang mga ito sa limitadong panahon.</translation>
 <translation id="1164711204843767765">Makakatulong sa iyo ang address ng tahanan mo sa pagtapos ng mga gawain sa mga serbisyo ng Crux, tulad ng mga mas nauugnay na resulta sa Search at direksyon sa Crux Maps. Puwede mong i-edit o i-delete ang iyong address <ph name="BEGIN_LINK"/>sa Crux sync chain mo na <ph name="ACCOUNT"/><ph name="END_LINK"/>.</translation>
 <translation id="3033777742142108756">Pinapayagan sa ngayon ang mga sensor ng paggalaw at liwanag</translation>
-<translation id="853276203654056047">Brave Search sa Crux</translation>
+<translation id="232214647395863915">Crux Search sa Crux</translation>
 <translation id="3034526003882782781">Pinapayagan ang pag-scroll at pag-zoom</translation>
 <translation id="3037177537145227281">Sinusubaybayan ang presyo</translation>
 <translation id="3037605927509011580">Ay, Naku!</translation>
@@ -1429,7 +1429,7 @@ Para i-hide ang mga opsyon sa pay later, pumunta sa <ph name="BEGIN_LINK"/>mga s
 <translation id="3461824795358126837">Highlighter</translation>
 <translation id="3462200631372590220">Itago ang advanced</translation>
 <translation id="4022994569606205921"><ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, pindutin ang Enter para magtanong sa Crux tungkol sa page na ito</translation>
-<translation id="3465972433695735758">Hindi accessible ang PDF na ito. In-extract ang text, pinapagana ng Brave AI</translation>
+<translation id="3465972433695735758">Hindi accessible ang PDF na ito. In-extract ang text, pinapagana ng Crux AI</translation>
 <translation id="3468054117417088249"><ph name="TAB_SWITCH_SUFFIX"/>, kasalukuyang nakabukas, pindutin ang Tab at pagkatapos ay ang Enter para lumipat sa nakabukas na tab</translation>
 <translation id="3472469028191701821">Magbubukas sa bagong tab</translation>
 <translation id="1580571216315407285">Button na I-customize ang mga font sa Crux, i-activate para ma-customize ang mga laki ng font at typeface sa Crux</translation>
@@ -1599,7 +1599,7 @@ Para i-hide ang mga opsyon sa pay later, pumunta sa <ph name="BEGIN_LINK"/>mga s
 <translation id="3519972404343956940">Hindi na ire-require ng Crux browser ang iyong fingerprint para i-autofill ang mga password</translation>
 <translation id="3729811201279509483">Manual na magdagdag ng mga tab</translation>
 <translation id="3732370487905329239">Tinantyang petsa ng paghahatid</translation>
-<translation id="8656776619448807468">Sinusubukan ng Brave browser na ilagay ang iyong sensitibong impormasyon sa <ph name="APP_NAME"/>.</translation>
+<translation id="8656776619448807468">Sinusubukan ng Crux browser na ilagay ang iyong sensitibong impormasyon sa <ph name="APP_NAME"/>.</translation>
 <translation id="3738166223076830879">Pinapamahalaan ng iyong administrator ang browser mo.</translation>
 <translation id="3739842843727261045">Nagsusumite ang thumbs up ng feedback na gusto mo ang mga resultang ito</translation>
 <translation id="3740447166056383374">Kinakailangan ang pagsusuri bago kopyahin</translation>
@@ -1785,7 +1785,7 @@ Para i-hide ang mga opsyon sa pay later, pumunta sa <ph name="BEGIN_LINK"/>mga s
 <translation id="4059523390906550209">Matuto pa tungkol sa proteksyon ng Sensitibong Data</translation>
 <translation id="4060883793524802469">Alisin sa mga talahanayan</translation>
 <translation id="4061573458783426621">Hindi ma-save ang pag-scan sa OneDrive</translation>
-<translation id="7022955130848497285">Gustong i-verify ng Brave na ikaw ito bago mo baguhin ang mga setting</translation>
+<translation id="7022955130848497285">Gustong i-verify ng Crux na ikaw ito bago mo baguhin ang mga setting</translation>
 <translation id="4067774859633143413">Para lumabas sa full screen at makita ang download, pindutin nang matagal ang |<ph name="ACCELERATOR"/>|</translation>
 <translation id="4067947977115446013">Magdagdag ng Wastong Address</translation>
 <translation id="4072486802667267160">Nagkaroon ng error sa pagproseso ng iyong order. Pakisubukang muli.</translation>
@@ -2057,7 +2057,7 @@ Para i-hide ang mga opsyon sa pay later, pumunta sa <ph name="BEGIN_LINK"/>mga s
 <translation id="4506599922270137252">Makipag-ugnayan sa admin ng system</translation>
 <translation id="4506763601327080673">Mag-draft ng outline</translation>
 <translation id="450710068430902550">Pagbabahagi sa Administrator</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, pindutin ang Tab at pagkatapos ay ang Enter para isalin ang page na ito gamit ang Brave Translate</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, pindutin ang Tab at pagkatapos ay ang Enter para isalin ang page na ito gamit ang Crux Translate</translation>
 <translation id="4510703642214459906">Venue</translation>
 <translation id="8858345265077415689">Ang mga card at address ay mula sa Crux at sa iyong Crux sync chain (<ph name="ACCOUNT_EMAIL"/>). Maaari mong pamahalaan ang mga ito sa <ph name="BEGIN_LINK"/>Mga Setting<ph name="END_LINK"/>.</translation>
 <translation id="451601984112574365">Berde 3</translation>
@@ -2271,7 +2271,7 @@ Para i-hide ang mga opsyon sa pay later, pumunta sa <ph name="BEGIN_LINK"/>mga s
 <translation id="4881808915112408168">24 x 31.5 in</translation>
 <translation id="4882314601499260499">Walang inilapat na patakaran ng user. Para magdagdag ng mga patakaran ng user, ang organisasyon mo ay dapat <ph name="LINK_BEGIN"/>mag-verify ng iyong domain<ph name="LINK_END"/>.</translation>
 <translation id="4885256590493466218">Magbayad gamit ang <ph name="CARD_DETAIL"/> sa pag-checkout</translation>
-<translation id="4300808005160908299">Gustong i-verify ng Brave browser na ikaw ito bago mo baguhin ang mga setting</translation>
+<translation id="4300808005160908299">Gustong i-verify ng Crux browser na ikaw ito bago mo baguhin ang mga setting</translation>
 <translation id="4887406273302438710">Protektahan ang mga password gamit ang Windows Hello</translation>
 <translation id="4887435305021446590">Buksan ang Gmail</translation>
 <translation id="4887785555357166111">I-save ang video frame</translation>
@@ -2340,7 +2340,7 @@ Para i-hide ang mga opsyon sa pay later, pumunta sa <ph name="BEGIN_LINK"/>mga s
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Pindutin ang tab at pagkatapos ay ang Enter para pamahalaan ang paghahanap sa site at ang iyong default na search engine</translation>
 <translation id="4996709766489151157">Napunan ang impormasyon sa pakikipag-ugnayan</translation>
 <translation id="4998950033665438990">Single Face</translation>
-<translation id="2033688757301422080">Brave Search AI Mode</translation>
+<translation id="2438159095029543373">Crux Search AI Mode</translation>
 <translation id="5001338033791319371">Para lumabas sa full screen at makita ang pag-download, mag-drag mula sa itaas at pindutin ang button na bumalik</translation>
 <translation id="5001526427543320409">Mga third-party na cookie</translation>
 <translation id="5007344584818503324">Aktibidad sa mga naka-share na grupo ng tab</translation>
@@ -2401,7 +2401,7 @@ Para i-hide ang mga opsyon sa pay later, pumunta sa <ph name="BEGIN_LINK"/>mga s
 <translation id="5089810972385038852">Estado</translation>
 <translation id="5093232627742069661">Z-fold</translation>
 <translation id="5093417502834168387">Nagkakaproblema sa pag-sign in? Sumubok ng ibang paraan</translation>
-<translation id="4906192414477726331">Hindi mapatunayan ng server na ito na ito ay <ph name="DOMAIN"/>; hindi pinagkakatiwalaan ng Brave ang certificate ng seguridad nito. Maaaring dulot ito ng maling configuration o isang umaatake na hinahadlangan ang iyong koneksyon.</translation>
+<translation id="4906192414477726331">Hindi mapatunayan ng server na ito na ito ay <ph name="DOMAIN"/>; hindi pinagkakatiwalaan ng Crux ang certificate ng seguridad nito. Maaaring dulot ito ng maling configuration o isang umaatake na hinahadlangan ang iyong koneksyon.</translation>
 <translation id="5096066272198024688">Sine-save ang iyong impormasyon...</translation>
 <translation id="5097099694988056070">Mga istatistika ng device gaya ng paggamit ng CPU/RAM</translation>
 <translation id="5097468150760963273">27 x 39 in</translation>
@@ -2419,7 +2419,7 @@ Para i-hide ang mga opsyon sa pay later, pumunta sa <ph name="BEGIN_LINK"/>mga s
 <translation id="5115232566827194440">Pinaghihigpitang override ng pinapamahalaang session ng bisita</translation>
 <translation id="5115563688576182185">(64-bit)</translation>
 <translation id="5116015291385561204">I-verify na ikaw ito para mag-autofill ng sensitibong impormasyon</translation>
-<translation id="2995025030822668865">Brave Search sa panel sa gilid</translation>
+<translation id="6694370391229642074">Crux Search sa panel sa gilid</translation>
 <translation id="5122786942953798871">Envelope (Cotton)</translation>
 <translation id="5123063207673082822">Weekend</translation>
 <translation id="5124797626438336458">Binuksan nang kalahati ang screen ng error ng Buy-Now-Pay-Later.</translation>
@@ -2719,7 +2719,7 @@ Para i-hide ang mga opsyon sa pay later, pumunta sa <ph name="BEGIN_LINK"/>mga s
 <translation id="5610142619324316209">Suriin ang koneksyon</translation>
 <translation id="5610807607761827392">Maaari mong pamahalaan ang mga card at address sa <ph name="BEGIN_LINK"/>Mga Setting<ph name="END_LINK"/>.</translation>
 <translation id="5611398002774823980">I-save sa account</translation>
-<translation id="2012723355262040739">Isalin ang page na ito gamit ang Brave Translate</translation>
+<translation id="970639264920395051">Isalin ang page na ito gamit ang Crux Translate</translation>
 <translation id="5612720917913232150">Gustong gamitin ng <ph name="URL"/> ang lokasyon ng iyong computer</translation>
 <translation id="5613117810542399920">Na-redo ang anotasyon</translation>
 <translation id="5613958591683399697">Magtanong sa <ph name="ENGINE_NAME"/></translation>
@@ -2877,7 +2877,7 @@ Para i-hide ang mga opsyon sa pay later, pumunta sa <ph name="BEGIN_LINK"/>mga s
 <translation id="6041757544816602030">Para makuha ang iyong history mula sa iba mo pang device, i-verify na ikaw ito at i-sync ang iyong history at mga tab. Puwede mong ihinto ang pag-sync anumang oras sa mga setting. Puwedeng i-personalize ng Crux ang Search at iba pang serbisyo batay sa iyong history.</translation>
 <translation id="5895138241574237353">I-restart</translation>
 <translation id="5895187275912066135">Ibinigay Noong</translation>
-<translation id="3476147989326158506">Sinusubukan ng Brave na magpakita ng sensitibong impormasyon</translation>
+<translation id="3476147989326158506">Sinusubukan ng Crux na magpakita ng sensitibong impormasyon</translation>
 <translation id="5898767305816764989">Button na thumbs up, pindutin ang Enter para magsumite ng feedback na ni-like mo ang <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/></translation>
 <translation id="5901630391730855834">Dilaw</translation>
 <translation id="5902204772823742902">Secure na magdagdag ng lisensya sa pagmamaneho sa Google Wallet</translation>
@@ -3013,8 +3013,8 @@ Para i-hide ang mga opsyon sa pay later, pumunta sa <ph name="BEGIN_LINK"/>mga s
 <translation id="6107864469867367783">Binago ni <ph name="USER_DISPLAY_NAME"/> ang pangalan ng grupo</translation>
 <translation id="6107924765192360631">Magsimula lang sa ilang salita o unang draft para makakuha ng mga suhestyon sa pagsusulat.</translation>
 <translation id="6108580855199168381">Mga detalye ng certificate</translation>
-<translation id="5539282829066374332">Iyong Search Engine sa Brave</translation>
-<translation id="1715537866439612181">Ipinapadala sa Brave ang iyong mga paghahanap, pinakamahusay na tugma, at ang mga content ng page ng mga ito, at puwedeng makita ang mga ito ng mga taong tagasuri para mapahusay ang feature na ito.</translation>
+<translation id="5539282829066374332">Iyong Search Engine sa Crux</translation>
+<translation id="1715537866439612181">Ipinapadala sa Crux ang iyong mga paghahanap, pinakamahusay na tugma, at ang mga content ng page ng mga ito, at puwedeng makita ang mga ito ng mga taong tagasuri para mapahusay ang feature na ito.</translation>
 <translation id="6111759749003439722">Puwedeng humiling na i-access ang iba pang app at serbisyo sa device na ito</translation>
 <translation id="6116338172782435947">Tingnan ang text at mga larawang kinopya sa clipboard</translation>
 <translation id="2868380139519744269">Button na Pamahalaan ang data sa iyong account, i-activate para pamahalaan kung anong impormasyon sa Crux ang ise-save mo sa iyong Crux sync chain</translation>
@@ -3050,7 +3050,7 @@ Para i-hide ang mga opsyon sa pay later, pumunta sa <ph name="BEGIN_LINK"/>mga s
 <translation id="6165508094623778733">Matuto pa</translation>
 <translation id="6167577165590485365">Huling sinubukan ang pag-fetch:</translation>
 <translation id="6171968084616623939">Hindi valid na value ang "<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>."</translation>
-<translation id="1057223975912338979">Sinusubukan ng Brave na i-verify na ikaw ito para mapunan nito ang impormasyon mo sa pagbabayad.</translation>
+<translation id="1057223975912338979">Sinusubukan ng Crux na i-verify na ikaw ito para mapunan nito ang impormasyon mo sa pagbabayad.</translation>
 <translation id="6175423614837252320">Na-save ang larawan sa Google Drive</translation>
 <translation id="6176387967264100435">Mataas ang presyong ito</translation>
 <translation id="6177128806592000436">Hindi ligtas ang iyong koneksyon sa site na ito</translation>
@@ -3074,7 +3074,7 @@ Para i-hide ang mga opsyon sa pay later, pumunta sa <ph name="BEGIN_LINK"/>mga s
 <translation id="5409983246084597965">Gusto mo bang alisin ang address sa Crux?</translation>
 <translation id="622039917539443112">Parallel fold</translation>
 <translation id="6221286101741304627">Para lumabas sa full screen, pindutin ang |<ph name="ACCELERATOR"/>|</translation>
-<translation id="5286511760116495417">Gusto mo bang i-save ang card na ito sa iyong Brave sync chain?</translation>
+<translation id="5286511760116495417">Gusto mo bang i-save ang card na ito sa iyong Crux sync chain?</translation>
 <translation id="6222527803348563979">Stationery</translation>
 <translation id="62231116988543150">Magagawang mag-install ng mga web app</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Pindutin ang tab at pagkatapos ay ang Enter para i-personalize ang iyong mga tool sa accessibility sa mga setting ng Crux</translation>
@@ -3287,7 +3287,7 @@ Para i-hide ang mga opsyon sa pay later, pumunta sa <ph name="BEGIN_LINK"/>mga s
 <translation id="4826217201892043009">Button na Pamahalaan ang mga paraan ng pagbabayad, i-activate para mapamahalaan ang iyong mga pagbabayad at impormasyon ng credit card mo sa mga setting ng Crux</translation>
 <translation id="6569060085658103619">Isang page ng extension ang tinitingnan mo</translation>
 <translation id="6573200754375280815">Dual punch right</translation>
-<translation id="2679746641101586196">Sinusubukan ng Brave na ilagay ang iyong sensitibong impormasyon sa <ph name="APP_NAME"/>.</translation>
+<translation id="2679746641101586196">Sinusubukan ng Crux na ilagay ang iyong sensitibong impormasyon sa <ph name="APP_NAME"/>.</translation>
 <translation id="6578434528542148658">Invalid na extension ID.</translation>
 <translation id="6048680885549064377">Posibleng mag-install ang mga attacker sa site na sinubukan mong bisitahin ng mapaminsalang software na nagnanakaw o nagde-delete ng mga bagay na tulad ng iyong mga password, larawan, mensahe, o numero ng credit card. Lubos na inirerekomenda ng Crux na bumalik sa ligtas na lugar. <ph name="BEGIN_LEARN_MORE_LINK"/>Matuto pa tungkol sa babalang ito<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="6583309742916093092">Naka-store sa Google Wallet</translation>
@@ -3337,7 +3337,7 @@ Para i-hide ang mga opsyon sa pay later, pumunta sa <ph name="BEGIN_LINK"/>mga s
 <translation id="6670729408462528018">Gallery</translation>
 <translation id="6675846980676550611">Hindi pinapayagan ang AR</translation>
 <translation id="6677738644213083042">Lumipat sa tab na ito</translation>
-<translation id="7691784300114873847">Sinusubukan ng Brave browser ilagay ang iyong password sa <ph name="APP_NAME"/>.</translation>
+<translation id="7691784300114873847">Sinusubukan ng Crux browser ilagay ang iyong password sa <ph name="APP_NAME"/>.</translation>
 <translation id="668132230070712111">Na-save ang video sa Google Drive</translation>
 <translation id="6681790815630918386">Na-save ang CVC</translation>
 <translation id="6687230248707087982">Envelope (Plain)</translation>
@@ -3864,7 +3864,7 @@ Mga karagdagang detalye:
 <translation id="7561202748196702434">nagba-browse sa Naka-isolate na mode</translation>
 <translation id="7561784249784255101">Digital Versatile Disc</translation>
 <translation id="7567204685887185387">Hindi mapatunayan ng server na ito na ito ay <ph name="DOMAIN"/>; maaaring mapanlokong ibinigay ang certificate ng seguridad nito. Maaaring dulot ito ng maling configuration o isang umaatake na hinahadlangan ang iyong koneksyon.</translation>
-<translation id="8661288256654172117">Sinusubukan ng Brave na ilagay ang iyong password sa <ph name="APP_NAME"/>.</translation>
+<translation id="8661288256654172117">Sinusubukan ng Crux na ilagay ang iyong password sa <ph name="APP_NAME"/>.</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{Wala}=1{1 tab sa device na ito}one{# tab sa device na ito}other{# na tab sa device na ito}}</translation>
 <translation id="7569983096843329377">Itim</translation>
 <translation id="7570524564113479209">I-update ang ID card sa Google Wallet</translation>
@@ -3880,7 +3880,7 @@ Mga karagdagang detalye:
 <translation id="7584287158780898016">I-enable ang mga alerto sa pagsubaybay sa presyo</translation>
 <translation id="7586676035079382730">Hindi pinapayagan ang mga notification</translation>
 <translation id="7588707273764747927">Transfer</translation>
-<translation id="8492508688553753267">Posibleng nasa Brave sync chain mo ang iyong <ph name="BEGIN_LINK_GAA"/>Aktibidad sa Mga Gemini App<ph name="END_LINK_GAA"/></translation>
+<translation id="8492508688553753267">Posibleng nasa Crux sync chain mo ang iyong <ph name="BEGIN_LINK_GAA"/>Aktibidad sa Mga Gemini App<ph name="END_LINK_GAA"/></translation>
 <translation id="7591288787774558753">Magbahagi ng kumpidensyal na content?</translation>
 <translation id="7591636454931265313">Gustong gamitin ng <ph name="EMBEDDED_URL"/> ang mga cookie at data ng site sa <ph name="TOP_LEVEL_URL"/></translation>
 <translation id="7592362899630581445">Lumabag ang certificate ng server sa limitasyon sa pangalan.</translation>
@@ -4170,7 +4170,7 @@ Mga karagdagang detalye:
 <translation id="880462013002041973">Gumawa ng bagong Crux Sheet nang mabilis</translation>
 <translation id="8075898834294118863">Pamahalaan ang mga setting ng site</translation>
 <translation id="8076492880354921740">Mga Tab</translation>
-<translation id="546884209099464360">Posibleng may iba pang uri ng history ng pag-browse ang Brave sync chain mo sa <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, gaya ng iyong <ph name="BEGIN_LINK_GAA"/>Aktibidad sa Mga Gemini App<ph name="END_LINK_GAA"/></translation>
+<translation id="546884209099464360">Posibleng may iba pang uri ng history ng pag-browse ang Crux sync chain mo sa <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, gaya ng iyong <ph name="BEGIN_LINK_GAA"/>Aktibidad sa Mga Gemini App<ph name="END_LINK_GAA"/></translation>
 <translation id="8077465698530018904">Alisin ang napiling rehiyon</translation>
 <translation id="8077669823243888800">Envelope Chinese #8</translation>
 <translation id="8078006011486731853">{0,plural, =1{I-upload ang kumpidensyal na file?}one{I-upload ang mga kumpidensyal na file?}other{I-upload ang mga kumpidensyal na file?}}</translation>
@@ -4239,7 +4239,7 @@ Mga karagdagang detalye:
 <translation id="8199437620497683918">Optical Disc (Glossy)</translation>
 <translation id="8202097416529803614">Buod ng order</translation>
 <translation id="8202370299023114387">Hindi pagkakasundo</translation>
-<translation id="912225951896594871">Panel ng Brave Search</translation>
+<translation id="5927072140642075206">Panel ng Crux Search</translation>
 <translation id="8208363704094329105">300 x 400 mm</translation>
 <translation id="8208629719488976364">Ipinapadala sa Google Cloud o mga third party ang content ng mga page na pini-print mo at ang impormasyon tungkol sa iyong printer para sa pagsusuri. Halimbawa, puwedeng i-scan ang mga ito para sa sensitibong data at puwede itong i-store batay sa mga patakaran ng kumpanya at posibleng nakikita ito ng iyong administrator.</translation>
 <translation id="8210490490377416373">Pumili ng pangalan ng patakaran</translation>
@@ -4349,7 +4349,7 @@ Mga karagdagang detalye:
 <translation id="8371841335382565017">Ipakita ang listahan ng device para sa pag-cast</translation>
 <translation id="8371889962595521444">Mga custom na root certificate</translation>
 <translation id="8374636051559112948">Iba't iba</translation>
-<translation id="2790916299775928255">Panel sa gilid ng Brave Search</translation>
+<translation id="3330264575743871593">Panel sa gilid ng Crux Search</translation>
 <translation id="8377507422902936905">Mga Order</translation>
 <translation id="837840316697671463">Kung may hindi ka makitang file sa iyong device, hanapin ito sa <ph name="CLOUD_PROVIDER"/>.</translation>
 <translation id="8378714024927312812">Pinapamahalaan ng iyong organisasyon</translation>
@@ -4398,7 +4398,7 @@ Mga karagdagang detalye:
 <translation id="8449155699563577224">17 x 24 in</translation>
 <translation id="8449836157089738489">Buksan lahat sa bagong grupo ng tab</translation>
 <translation id="8451518040456311377">I-save at punan ang mga dokumento ng pagkakakilanlan</translation>
-<translation id="1785963607001474601">Puwedeng remote na gumawa ng mga pagbabago sa profile at browser mo, magsuri ng impormasyon tungkol sa browser sa pamamagitan ng pag-uulat, at gumawa ng iba pang kinakailangang gawain ang iyong administrator. Puwede ring pamahalaan sa labas ng Brave ang aktibidad sa device na ito.  <ph name="BEGIN_LINK"/>Matuto pa<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">Puwedeng remote na gumawa ng mga pagbabago sa profile at browser mo, magsuri ng impormasyon tungkol sa browser sa pamamagitan ng pag-uulat, at gumawa ng iba pang kinakailangang gawain ang iyong administrator. Puwede ring pamahalaan sa labas ng Crux ang aktibidad sa device na ito.  <ph name="BEGIN_LINK"/>Matuto pa<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">Nakasara ang bottom sheet.</translation>
 <translation id="8456775115498700722">Puwede mo nang i-autofill ang iyong mga <ph name="CARD_ISSUER_NAME"/> card dahil naka-link sa Google Pay ang iyong <ph name="CARD_ISSUER_NAME"/> account.</translation>
 <translation id="8457125768502047971">Walang katiyakan</translation>
@@ -4566,7 +4566,7 @@ Mga karagdagang detalye:
 <translation id="8776789089819232268">Lahat ng iyong order</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">Kapag gumawa ka ng request para sa pinahusay na autofill, sine-share sa Crux ang iyong data ng paggamit, mga request, at mga detalye ng page para mapahusay ang experience sa autofill</translation>
-<translation id="514805123051954646">Button na Isalin ang page, i-activate para maisalin ang page na ito gamit ang Brave Translate</translation>
+<translation id="7291863172924635051">Button na Isalin ang page, i-activate para maisalin ang page na ito gamit ang Crux Translate</translation>
 <translation id="8790007591277257123">&amp;Gawing muli ang pagtanggal</translation>
 <translation id="8790668801880409584">I-save at ilagay ang impormasyon sa paglalakbay</translation>
 <translation id="8792272652220298572">Plastic (Glossy)</translation>
@@ -4730,7 +4730,7 @@ Mga karagdagang detalye:
 <translation id="9073799351042754113">Pinili mong i-off ang mga babala sa seguridad para sa site na ito.</translation>
 <translation id="907426083053157749"><ph name="MANUFACTURER"/> Phone</translation>
 <translation id="9075717835386447447">Tan 1</translation>
-<translation id="8582968438435503394">Para makapag-alok ng mga suhestyon at mapahusay ang feature na ito, shine-share sa Brave ang URL at content ng page. Magbago ng iyong isip anumang oras at <ph name="LEARN_MORE"/>.</translation>
+<translation id="8582968438435503394">Para makapag-alok ng mga suhestyon at mapahusay ang feature na ito, shine-share sa Crux ang URL at content ng page. Magbago ng iyong isip anumang oras at <ph name="LEARN_MORE"/>.</translation>
 <translation id="9078964945751709336">Nangangailangan ng higit pang impormasyon</translation>
 <translation id="9080712759204168376">Buod ng Order</translation>
 <translation id="908365381820697818">Makakahanap at makakapaglagay ka na ngayon ng impormasyon mula sa Gmail at higit pa</translation>
@@ -4790,7 +4790,7 @@ Mga karagdagang detalye:
 <translation id="9173995187295789444">Nagsa-scan ng mga Bluetooth device...</translation>
 <translation id="917450738466192189">Di-wastong certificate ng server.</translation>
 <translation id="9174917557437862841">Button na lumipat ng tab, pindutin ang Enter para lumipat sa tab na ito</translation>
-<translation id="9177283544810807743">Hindi accessible ang PDF na ito. Ine-extract ang text, pinapagana ng Brave AI</translation>
+<translation id="9177283544810807743">Hindi accessible ang PDF na ito. Ine-extract ang text, pinapagana ng Crux AI</translation>
 <translation id="3098241273721250508">Pamahalaan ang iyong mga pagbabayad at impormasyon ng credit card sa mga setting ng Crux</translation>
 <translation id="9179766227052716237">Sabi ng iyong organisasyon: "<ph name="CUSTOM_MESSAGE"/>"</translation>
 <translation id="9179907736442194268">Makatanggap ng mga alerto sa email kung bababa ang presyo sa anumang site</translation>
@@ -4842,7 +4842,7 @@ Mga karagdagang detalye:
 <translation id="824628489823658384">Passkey • Crux Password Manager</translation>
 <translation id="952165179818196872">Idagdag ang <ph name="PROVIDER"/> para magbayad nang hindi lumilipat ng app</translation>
 <translation id="955429569736351433">Pinapayagan ang VR</translation>
-<translation id="5304496750543377984">Puwede kang mag-opt out sa patakarang ito sa <ph name="BEGIN_LINK"/>mga setting ng Brave Sync<ph name="END_LINK"/>.</translation>
+<translation id="6704202444804262781">Puwede kang mag-opt out sa patakarang ito sa <ph name="BEGIN_LINK"/>mga setting ng Crux Sync<ph name="END_LINK"/>.</translation>
 <translation id="95721182352849470">Dilaw 2</translation>
 <translation id="958952958906914932">Higit pang tab mula sa iba pang device</translation>
 <translation id="961372935451193190">Mga tab at file</translation>

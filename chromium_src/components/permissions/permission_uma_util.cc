@@ -8,7 +8,7 @@
 #include "components/permissions/permissions_client.h"
 
 // We do not record permissions UKM and this can save us from patching
-// in RecordPermissionAction for unhandled switch cases for Brave's content
+// in RecordPermissionAction for unhandled switch cases for Crux's content
 // settings type.
 #define GetUkmSourceId             \
   GetSettingsMap(browser_context); \
@@ -22,10 +22,10 @@
   break;                            \
   case SettingSource::kOsJavascriptOptimizer
 
-// Don't let GetPermissionStringForUma hit NOTREACHED for missing Brave types.
-#define BRAVE_GET_PERMISSION_STRING_FOR_UMA return "";
+// Don't let GetPermissionStringForUma hit NOTREACHED for missing Crux types.
+#define CRUX_GET_PERMISSION_STRING_FOR_UMA return "";
 
 #include <components/permissions/permission_uma_util.cc>
-#undef BRAVE_GET_PERMISSION_STRING_FOR_UMA
+#undef CRUX_GET_PERMISSION_STRING_FOR_UMA
 #undef GetUkmSourceId
 #undef kOsJavascriptOptimizer

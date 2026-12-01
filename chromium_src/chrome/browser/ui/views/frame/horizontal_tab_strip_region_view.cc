@@ -5,15 +5,15 @@
 
 #include "chrome/browser/ui/views/frame/horizontal_tab_strip_region_view.h"
 
-#include "brave/browser/ui/views/frame/brave_tab_strip_region_view.h"
-#include "brave/browser/ui/views/tabs/brave_browser_tab_strip_controller.h"
-#include "brave/browser/ui/views/tabs/brave_new_tab_button.h"
-#include "brave/browser/ui/views/tabs/brave_tab_hover_card_controller.h"
-#include "brave/browser/ui/views/tabs/brave_tab_strip.h"
+#include "crux/browser/ui/views/frame/crux_tab_strip_region_view.h"
+#include "crux/browser/ui/views/tabs/crux_browser_tab_strip_controller.h"
+#include "crux/browser/ui/views/tabs/crux_new_tab_button.h"
+#include "crux/browser/ui/views/tabs/crux_tab_hover_card_controller.h"
+#include "crux/browser/ui/views/tabs/crux_tab_strip.h"
 #include "chrome/browser/ui/tabs/features.h"
 
-// Defined in brave_tab_strip_region_view.cc.
-std::unique_ptr<TabStripRegionView> CreateBraveHorizontalTabStripRegionView(
+// Defined in crux_tab_strip_region_view.cc.
+std::unique_ptr<TabStripRegionView> CreateCruxHorizontalTabStripRegionView(
     BrowserView* browser_view);
 
 #include <chrome/browser/ui/views/frame/horizontal_tab_strip_region_view.cc>

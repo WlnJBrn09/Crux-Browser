@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_NET_DNS_ONION_HOSTNAME_RESOLUTION_H_
-#define BRAVE_NET_DNS_ONION_HOSTNAME_RESOLUTION_H_
+#ifndef CRUX_NET_DNS_ONION_HOSTNAME_RESOLUTION_H_
+#define CRUX_NET_DNS_ONION_HOSTNAME_RESOLUTION_H_
 
 #include <string_view>
 
@@ -20,4 +20,4 @@ bool IsOnionHostnameResolutionBlocked(const ResolveContext* resolve_context,
 
 }  // namespace net
 
-#endif  // BRAVE_NET_DNS_ONION_HOSTNAME_RESOLUTION_H_
+#endif  // CRUX_NET_DNS_ONION_HOSTNAME_RESOLUTION_H_

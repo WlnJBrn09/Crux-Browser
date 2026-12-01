@@ -10,7 +10,7 @@ from dataclasses import dataclass
 
 from recipe_api import RecipeScriptApi
 from recipe_modules import (
-    brave_core_checkout,
+    crux_core_checkout,
     depot_tools,
     json,
     path,
@@ -24,7 +24,7 @@ from .test_api import OSXSDKTestApi as TEST_API
 
 @dataclass
 class DEPS(RecipeScriptApi):
-    brave_core_checkout: brave_core_checkout.API
+    crux_core_checkout: crux_core_checkout.API
     depot_tools: depot_tools.API
     json: json.API
     path: path.API

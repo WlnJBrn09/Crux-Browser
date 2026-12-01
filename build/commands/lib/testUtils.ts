@@ -16,10 +16,10 @@ export function gnTargetToExecutableName(str: string): string {
 
 export function getTestBinary(config: Config, suite: string) {
   let testBinary = suite
-  if (testBinary === 'brave_java_unit_tests') {
-    testBinary = path.join('bin', 'run_brave_java_unit_tests')
-  } else if (testBinary === 'brave_junit_tests') {
-    testBinary = path.join('bin', 'run_brave_junit_tests')
+  if (testBinary === 'crux_java_unit_tests') {
+    testBinary = path.join('bin', 'run_crux_java_unit_tests')
+  } else if (testBinary === 'crux_junit_tests') {
+    testBinary = path.join('bin', 'run_crux_junit_tests')
   }
 
   if (config.isIOS()) {
@@ -121,8 +121,8 @@ function getSuiteFilters(
   }
 
   const filterDirs = [
-    path.join(config.braveCoreDir, 'test', 'filters'),
-    path.join(config.braveCoreDir, 'test', 'filters', 'generated'),
+    path.join(config.cruxCoreDir, 'test', 'filters'),
+    path.join(config.cruxCoreDir, 'test', 'filters', 'generated'),
   ]
   possibleFilters.forEach((filterName) => {
     for (const filterDir of filterDirs) {
@@ -151,7 +151,7 @@ function getSuiteFilters(
 
 export function getDefaultTestSuiteArgs(testSuite: string): string[] {
   switch (testSuite) {
-    case 'brave_network_audit_tests':
+    case 'crux_network_audit_tests':
       return [
         '--ui-test-action-timeout=320000',
         '--test-launcher-timeout=2200000',

@@ -4,18 +4,18 @@
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
 #include "base/auto_reset.h"
-#include "brave/third_party/blink/renderer/core/farbling/brave_session_cache.h"
+#include "crux/third_party/blink/renderer/core/farbling/crux_session_cache.h"
 #include "third_party/blink/public/platform/web_content_settings_client.h"
 #include "ui/gfx/skia_span_util.h"
 
-#define BRAVE_TO_DATA_URL_INTERNAL                                          \
+#define CRUX_TO_DATA_URL_INTERNAL                                          \
   {                                                                         \
     ExecutionContext* execution_context = GetExecutionContext();            \
     if (!execution_context) {                                               \
       execution_context = scoped_execution_context_.Get();                  \
     }                                                                       \
     if (execution_context) {                                                \
-      brave::BraveSessionCache::From(*execution_context)                    \
+      crux::CruxSessionCache::From(*execution_context)                    \
           .PerturbPixels(                                                   \
               gfx::SkPixmapToWritableSpan(data_buffer->pixmap_multable())); \
     }                                                                       \
@@ -42,4 +42,4 @@ String HTMLCanvasElement::toDataURL(ScriptState* script_state,
 
 }  // namespace blink
 
-#undef BRAVE_TO_DATA_URL_INTERNAL
+#undef CRUX_TO_DATA_URL_INTERNAL

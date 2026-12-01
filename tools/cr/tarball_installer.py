@@ -33,7 +33,7 @@ from urllib.request import urlopen
 from extra_deps import EXTRA_DEPS, is_deployed, sidecar_path
 
 # The workspace root (parent of `src`): this file is at
-# `<root>/src/brave/tools/cr/tarball_installer.py`.
+# `<root>/src/crux/tools/cr/tarball_installer.py`.
 _WORKSPACE_ROOT = Path(__file__).resolve().parents[4]
 
 # Only single-object entries can be deployed here: picking an object out of a

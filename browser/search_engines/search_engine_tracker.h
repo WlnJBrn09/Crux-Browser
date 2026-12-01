@@ -3,16 +3,16 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_SEARCH_ENGINES_SEARCH_ENGINE_TRACKER_H_
-#define BRAVE_BROWSER_SEARCH_ENGINES_SEARCH_ENGINE_TRACKER_H_
+#ifndef CRUX_BROWSER_SEARCH_ENGINES_SEARCH_ENGINE_TRACKER_H_
+#define CRUX_BROWSER_SEARCH_ENGINES_SEARCH_ENGINE_TRACKER_H_
 
 #include <memory>
 
 #include "base/memory/raw_ptr.h"
 #include "base/scoped_observation.h"
 #include "base/timer/wall_clock_timer.h"
-#include "brave/components/brave_ads/buildflags/buildflags.h"
-#include "brave/components/web_discovery/buildflags/buildflags.h"
+#include "crux/components/crux_ads/buildflags/buildflags.h"
+#include "crux/components/web_discovery/buildflags/buildflags.h"
 #include "components/keyed_service/content/browser_context_keyed_service_factory.h"
 #include "components/keyed_service/core/keyed_service.h"
 #include "components/pref_registry/pref_registry_syncable.h"
@@ -31,23 +31,23 @@ class NoDestructor;
 
 // Exposed for tests.
 inline constexpr char kDefaultSearchEngineMetric[] =
-    "Brave.Search.DefaultEngine.4";
+    "Crux.Search.DefaultEngine.4";
 inline constexpr char kSwitchSearchEngineMetric[] =
-    "Brave.Search.SwitchEngine.2";
+    "Crux.Search.SwitchEngine.2";
 inline constexpr char kWebDiscoveryEnabledMetric[] =
-    "Brave.Search.WebDiscoveryEnabled";
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
+    "Crux.Search.WebDiscoveryEnabled";
+#if BUILDFLAG(ENABLE_CRUX_ADS)
 inline constexpr char kWebDiscoveryAndAdsMetric[] =
-    "Brave.Search.WebDiscoveryAndAds";
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+    "Crux.Search.WebDiscoveryAndAds";
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
 inline constexpr char kWebDiscoveryDefaultEngineMetric[] =
-    "Brave.Search.WebDiscoveryDefaultEngine";
+    "Crux.Search.WebDiscoveryDefaultEngine";
 inline constexpr char kRewardsDefaultEngineMetric[] =
-    "Brave.Search.DefaultEngine.Rewards";
+    "Crux.Search.DefaultEngine.Rewards";
 inline constexpr char kNonRewardsDefaultEngineMetric[] =
-    "Brave.Search.DefaultEngine.NonRewards";
-inline constexpr char kNonBraveSearchWalletConnectedMetric[] =
-    "Brave.Rewards.NonBraveSearchWalletConnected";
+    "Crux.Search.DefaultEngine.NonRewards";
+inline constexpr char kNonCruxSearchWalletConnectedMetric[] =
+    "Crux.Rewards.NonCruxSearchWalletConnected";
 
 // Note: append-only enumeration! Never remove any existing values, as this enum
 // is used to bucket a UMA histogram, and removing values breaks that.
@@ -60,7 +60,7 @@ enum class SearchEngineP3A {
   kQwant,
   kYandex,
   kEcosia,
-  kBrave,
+  kCrux,
   kDaum,
   kNaver,
   kYahooJP,
@@ -70,14 +70,14 @@ enum class SearchEngineP3A {
 // Note: append-only enumeration! Never remove any existing values, as this enum
 // is used to bucket a UMA histogram, and removing values breaks that.
 enum class SearchEngineSwitchP3A {
-  kNoSwitchBrave,     // No switch, currently using Brave Search
-  kNoSwitchNonBrave,  // No switch, currently using non-Brave search engine
-  kBraveToGoogle,
-  kBraveToDDG,
-  kBraveToOther,
-  kGoogleToBrave,
-  kDDGToBrave,
-  kOtherToBrave,
+  kNoSwitchCrux,     // No switch, currently using Crux Search
+  kNoSwitchNonCrux,  // No switch, currently using non-Crux search engine
+  kCruxToGoogle,
+  kCruxToDDG,
+  kCruxToOther,
+  kGoogleToCrux,
+  kDDGToCrux,
+  kOtherToCrux,
   kOtherToOther,
   kMaxValue = kOtherToOther,
 };
@@ -158,4 +158,4 @@ class SearchEngineTracker : public KeyedService,
   PrefChangeRegistrar pref_change_registrar_;
 };
 
-#endif  // BRAVE_BROWSER_SEARCH_ENGINES_SEARCH_ENGINE_TRACKER_H_
+#endif  // CRUX_BROWSER_SEARCH_ENGINES_SEARCH_ENGINE_TRACKER_H_

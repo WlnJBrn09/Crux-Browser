@@ -139,7 +139,7 @@ describe('util', () => {
 
   beforeEach(() => {
     mockConfig()
-    tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'brave-util-'))
+    tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'crux-util-'))
     config.srcDir = path.join(tmpDir, 'src')
     config.rootDir = tmpDir
 
@@ -316,7 +316,7 @@ describe('util', () => {
         await util.generateInstrumentationFile(output)
         expect(fs.readFileSync(output, 'utf8').split('\n').sort()).toEqual(
           ['a.cc', path.join('sub', 'b.h'), path.join('sub', 'c.mm')]
-            .map((file) => `../../brave/${file}`)
+            .map((file) => `../../crux/${file}`)
             .sort(),
         )
       } finally {
@@ -554,9 +554,9 @@ describe('util', () => {
       expect(run.mock.calls[0]![1]![0]).toBe(
         path.join(config.srcDir, 'tools', 'git', 'mass-rename.py'),
       )
-      expect(run.mock.calls[0]![2]!.cwd).toBe(config.braveCoreDir)
+      expect(run.mock.calls[0]![2]!.cwd).toBe(config.cruxCoreDir)
       expect(run.mock.calls[1]![0]).toBe('vpython3')
-      expect(run.mock.calls[1]![1]![1]).toBe('brave/docs')
+      expect(run.mock.calls[1]![1]![1]).toBe('crux/docs')
     })
 
     it('fetchAndCheckoutRef fetches the ref without its remote', () => {
@@ -670,14 +670,14 @@ describe('util', () => {
 
     it('isGitExclusionExists looks for an exact line', () => {
       fs.mkdirSync(repo())
-      expect(util.isGitExclusionExists(repo(), '/brave/')).toBe(false)
+      expect(util.isGitExclusionExists(repo(), '/crux/')).toBe(false)
 
       initRepo(repo())
       const exclude = path.join(repo(), '.git', 'info', 'exclude')
-      fs.writeFileSync(exclude, '# comment\r\n/brave/\r\nout/\n')
-      expect(util.isGitExclusionExists(repo(), '/brave/')).toBe(true)
+      fs.writeFileSync(exclude, '# comment\r\n/crux/\r\nout/\n')
+      expect(util.isGitExclusionExists(repo(), '/crux/')).toBe(true)
       expect(util.isGitExclusionExists(repo(), 'out/')).toBe(true)
-      expect(util.isGitExclusionExists(repo(), 'brave')).toBe(false)
+      expect(util.isGitExclusionExists(repo(), 'crux')).toBe(false)
     })
 
     it('modifyGitExclusions adds and removes lines', () => {
@@ -718,9 +718,9 @@ describe('util', () => {
     it('writeGnBuildArgs writes the args and imports them from args.gn', () => {
       const updated = util.writeGnBuildArgs(outputDir(), {
         is_asan: true,
-        brave_channel: 'nightly',
+        crux_channel: 'nightly',
         target_cpu: undefined,
-        'import("//brave/build/args/brave_defaults.gni")': null,
+        'import("//crux/build/args/crux_defaults.gni")': null,
         list: ['a', 'b'],
       })
 
@@ -731,9 +731,9 @@ describe('util', () => {
       )
       expect(generated).toContain('# Do not edit')
       expect(generated).toContain('is_asan=true\n')
-      expect(generated).toContain('brave_channel="nightly"\n')
+      expect(generated).toContain('crux_channel="nightly"\n')
       expect(generated).toContain(
-        'import("//brave/build/args/brave_defaults.gni")\n',
+        'import("//crux/build/args/crux_defaults.gni")\n',
       )
       expect(generated).toContain('list=["a","b"]\n')
       expect(generated).not.toContain('target_cpu')
@@ -876,12 +876,12 @@ describe('util', () => {
       const outputDir = config.outputDir
       const sisoOutput = write(path.join(outputDir, 'siso_output'))
 
-      await util.buildTargets(['brave', 'chrome'])
+      await util.buildTargets(['crux', 'chrome'])
 
       expect(runAsync).toHaveBeenCalledTimes(1)
       const [cmd, args, options] = runAsync.mock.calls[0]!
       expect(cmd).toBe('autoninja')
-      expect(args).toEqual(['-C', outputDir, 'brave', 'chrome', '-k', '1'])
+      expect(args).toEqual(['-C', outputDir, 'crux', 'chrome', '-k', '1'])
       expect(options!.continueOnFail).toBe(true)
       expect(options!.env!.AUTONINJA_BUILD_ID).toMatch(/^[0-9a-f-]{36}$/)
       // A stale siso output is cleared and the guard does not linger.
@@ -892,7 +892,7 @@ describe('util', () => {
 
     it('keeps going past compile failures when asked to', async () => {
       config.ignore_compile_failure = true
-      await util.buildTargets(['brave'])
+      await util.buildTargets(['crux'])
       expect(runAsync.mock.calls[0]![1]).toContain('0')
     })
 
@@ -902,7 +902,7 @@ describe('util', () => {
         Object.assign(new Error('build failed'), { statusCode: 1 }),
       )
 
-      await expect(util.buildTargets(['brave'])).rejects.toThrow(
+      await expect(util.buildTargets(['crux'])).rejects.toThrow(
         'process.exit(1) called',
       )
       expect(consoleError).toHaveBeenCalledWith('build failed')
@@ -916,7 +916,7 @@ describe('util', () => {
         Object.assign(new Error('killed'), { statusCode: 137 }),
       )
 
-      await expect(util.buildTargets(['brave'])).rejects.toThrow(
+      await expect(util.buildTargets(['crux'])).rejects.toThrow(
         'process.exit(137) called',
       )
       expect(fs.existsSync(path.join(outputDir, 'build.guard'))).toBe(true)
@@ -924,7 +924,7 @@ describe('util', () => {
 
     it('generateXcodeWorkspace generates a separate Xcode output', () => {
       const runGnGen = jest.spyOn(util, 'runGnGen').mockImplementation(() => {})
-      config.xcode_gen_target = '//brave/ios:*'
+      config.xcode_gen_target = '//crux/ios:*'
       util.generateXcodeWorkspace()
 
       expect(runGnGen).toHaveBeenCalledWith(
@@ -933,7 +933,7 @@ describe('util', () => {
         [
           '--ide=json',
           expect.stringContaining('xcode.py'),
-          '--filters="//brave/ios:*"',
+          '--filters="//crux/ios:*"',
         ],
       )
     })
@@ -943,7 +943,7 @@ describe('util', () => {
     const oldTime = 1000 // seconds
     let chromiumSrc: string
     beforeEach(() => {
-      chromiumSrc = path.join(config.srcDir, 'brave', 'chromium_src')
+      chromiumSrc = path.join(config.srcDir, 'crux', 'chromium_src')
       fs.mkdirSync(chromiumSrc, { recursive: true })
     })
 

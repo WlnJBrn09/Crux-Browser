@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_PLAYLIST_SELECTABLE_LIST_VIEW_H_
-#define BRAVE_BROWSER_UI_VIEWS_PLAYLIST_SELECTABLE_LIST_VIEW_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_PLAYLIST_SELECTABLE_LIST_VIEW_H_
+#define CRUX_BROWSER_UI_VIEWS_PLAYLIST_SELECTABLE_LIST_VIEW_H_
 
 #include <algorithm>
 #include <memory>
@@ -15,11 +15,11 @@
 #include "base/check_op.h"
 #include "base/containers/flat_set.h"
 #include "base/memory/raw_ptr.h"
-#include "brave/browser/ui/views/playlist/thumbnail_provider.h"
-#include "brave/components/playlist/content/browser/playlist_constants.h"
-#include "brave/components/playlist/core/common/mojom/playlist.mojom.h"
+#include "crux/browser/ui/views/playlist/thumbnail_provider.h"
+#include "crux/components/playlist/content/browser/playlist_constants.h"
+#include "crux/components/playlist/core/common/mojom/playlist.mojom.h"
 #include "chrome/grit/generated_resources.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "ui/base/l10n/l10n_util.h"
 #include "ui/gfx/image/image.h"
 #include "ui/views/controls/button/button.h"
@@ -210,4 +210,4 @@ using SelectablePlaylistsView =
                        /*multi_selectable=*/false,
                        /*need_at_least_one_selected=*/true>;
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_PLAYLIST_SELECTABLE_LIST_VIEW_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_PLAYLIST_SELECTABLE_LIST_VIEW_H_

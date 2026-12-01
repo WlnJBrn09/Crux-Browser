@@ -11,22 +11,22 @@
 
 <cr-view-manager id="viewManager" class="cr-centered-card-container"
     show-all$="[[shouldShowAll]]">
-  <brave-settings-getting-started slot="view" id="parent">
-  </brave-settings-getting-started>
+  <crux-settings-getting-started slot="view" id="parent">
+  </crux-settings-getting-started>
 
-  <settings-brave-new-tab-page
+  <settings-crux-new-tab-page
     slot="view"
     id="newTab"
     in-search-mode="[[inSearchMode_]]">
-  </settings-brave-new-tab-page>
+  </settings-crux-new-tab-page>
 
   <settings-manage-profile slot="view" id="manageProfile"
       data-parent-view-id="parent">
   </settings-manage-profile>
 
-  <template is="dom-if" if="[[isBraveAccountEnabled_]]">
-    <settings-brave-account-page slot="view" id="braveAccount"
+  <template is="dom-if" if="[[isCruxAccountEnabled_]]">
+    <settings-crux-account-page slot="view" id="cruxAccount"
         data-parent-view-id="parent">
-    </settings-brave-account-page>
+    </settings-crux-account-page>
   </template>
 </cr-view-manager>

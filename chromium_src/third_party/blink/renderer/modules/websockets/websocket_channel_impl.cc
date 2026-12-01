@@ -5,7 +5,7 @@
 
 #include "third_party/blink/renderer/modules/websockets/websocket_channel_impl.h"
 
-#include "brave/third_party/blink/renderer/core/farbling/brave_session_cache.h"
+#include "crux/third_party/blink/renderer/core/farbling/crux_session_cache.h"
 #include "third_party/blink/public/common/features.h"
 #include "third_party/blink/public/common/scheme_registry.h"
 #include "third_party/blink/public/platform/web_content_settings_client.h"
@@ -42,10 +42,10 @@ bool WebSocketChannelImpl::ShouldDisallowConnection(const KURL& url) {
     const bool is_extension = CommonSchemeRegistry::IsExtensionScheme(
         execution_context_->GetSecurityOrigin()->Protocol().Ascii());
     if (!is_extension &&
-        brave::GetBraveFarblingLevelFor(
+        crux::GetCruxFarblingLevelFor(
             execution_context_,
-            ContentSettingsType::BRAVE_WEBCOMPAT_WEB_SOCKETS_POOL,
-            BraveFarblingLevel::OFF) != BraveFarblingLevel::OFF) {
+            ContentSettingsType::CRUX_WEBCOMPAT_WEB_SOCKETS_POOL,
+            CruxFarblingLevel::OFF) != CruxFarblingLevel::OFF) {
       websocket_in_use_tracker_ =
           ResourcePoolLimiter::GetInstance().IssueResourceInUseTracker(
               execution_context_,

@@ -3,7 +3,7 @@
 <translationbundle lang="pa">
 <translation id="130631256467250065">ਤੁਹਾਡੀਆਂ ਤਬਦੀਲੀਆਂ ਅਗਲੀ ਵਾਰ ਤੁਹਾਡੇ ਡਿਵਾਈਸ ਨੂੰ ਮੁੜ ਚਾਲੂ ਕਰਨ 'ਤੇ ਲਾਗੂ ਹੋਣਗੀਆਂ।</translation>
 <translation id="7989899092388527706">Crux ਨੁਕਤਾ: ਪਾਸਵਰਡ ਰੱਖਿਅਤ ਕਰੋ</translation>
-<translation id="6451924152958941455">Brave
+<translation id="6451924152958941455">Crux
           ਮੀਨੂ&gt;
           <ph name="SETTINGS_TITLE"/>
           &gt;
@@ -11,13 +11,13 @@
           &gt;
           <ph name="PROXIES_TITLE"/> ਤੇ ਜਾਓ 
           ਅਤੇ ਪੱਕਾ ਕਰੋ ਕਿ ਸੰਰੂਪਣ "ਪ੍ਰੌਕਸੀ ਨਹੀਂ ਹੈ" ਜਾਂ "ਡਾਇਰੈਕਟ" ਤੇ ਸੈੱਟ ਹੈ।</translation>
-<translation id="7999989146447764333">ਕ੍ਰੈਸ਼ ਰਿਪੋਰਟਿੰਗ Brave ਵਿੱਚ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।</translation>
-<translation id="1953231710324290369">ਤੁਸੀਂ ਇੱਕ ਸੁਰੱਖਿਅਤ Brave ਪੰਨਾ  ਦੇਖ  ਰਹੇ ਹੋ</translation>
+<translation id="6741884143483269665">ਕ੍ਰੈਸ਼ ਰਿਪੋਰਟਿੰਗ Crux ਵਿੱਚ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।</translation>
+<translation id="7789543621870597501">ਤੁਸੀਂ ਇੱਕ ਸੁਰੱਖਿਅਤ Crux ਪੰਨਾ  ਦੇਖ  ਰਹੇ ਹੋ</translation>
 <translation id="6458068234559791074">ਭੁਗਤਾਨ ਵਿਧੀਆਂ ਨੂੰ ਭਰਨ ਲਈ Crux ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਸੋਧ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰ ਰਿਹਾ ਹੈ।</translation>
-<translation id="4847979153841887006">Brave ਲੋਗੋ</translation>
+<translation id="2675416125127422741">Crux ਲੋਗੋ</translation>
 <translation id="8963517180757193837">Crux ਨੁਕਤਾ: ਵਿਸਤ੍ਰਿਤ ਸੁਰੱਖਿਅਤ ਬ੍ਰਾਊਜ਼ਿੰਗ</translation>
 <translation id="854886415241484411">Crux ਭੁਗਤਾਨ ਵਿਧੀਆਂ ਦਾ ਸੰਪਾਦਨ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰ ਰਿਹਾ ਹੈ।</translation>
-<translation id="7932149101545999102">Brave ਨੂੰ <ph name="BEGIN_LINK_CHROMIUM"/>Brave<ph name="END_LINK_CHROMIUM"/> ਖੁੱਲ੍ਹੇ ਸਰੋਤ ਪ੍ਰੋਜੈਕਟ ਅਤੇ ਹੋਰ <ph name="BEGIN_LINK_OSS"/>ਖੁੱਲ੍ਹੇ ਸਰੋਤ ਸਾਫ਼ਟਵੇਅਰ<ph name="END_LINK_OSS"/> ਵੱਲੋਂ ਸੰਭਵ ਬਣਾਇਆ ਗਿਆ ਹੈ।</translation>
+<translation id="6045465797545094106">Crux ਨੂੰ <ph name="BEGIN_LINK_CHROMIUM"/>Crux<ph name="END_LINK_CHROMIUM"/> ਖੁੱਲ੍ਹੇ ਸਰੋਤ ਪ੍ਰੋਜੈਕਟ ਅਤੇ ਹੋਰ <ph name="BEGIN_LINK_OSS"/>ਖੁੱਲ੍ਹੇ ਸਰੋਤ ਸਾਫ਼ਟਵੇਅਰ<ph name="END_LINK_OSS"/> ਵੱਲੋਂ ਸੰਭਵ ਬਣਾਇਆ ਗਿਆ ਹੈ।</translation>
 <translation id="4908110646649947266">ਇਸ ਪੰਨੇ ਨੂੰ Crux ਵੱਲੋਂ ਬਲਾਕ ਕੀਤਾ ਗਿਆ ਹੈ</translation>
 <translation id="2517102480066817692">Crux ਨੂੰ ਆਪਣੀਆਂ ਫ਼ਾਇਰਵਾਲ ਜਾਂ ਐਂਟੀਵਾਇਰਸ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਨੈੱਟਵਰਕ ਤੱਕ ਪਹੁੰਚ ਕਰਨ ਦਿਓ।</translation>
 <translation id="4949828774841497663">ਐਪਲੀਕੇਸ਼ਨਾਂ &gt; ਸਿਸਟਮ ਸੈਟਿੰਗਾਂ &gt; ਨੈੱਟਵਰਕ 'ਤੇ ਜਾਓ, ਕਿਰਿਆਸ਼ੀਲ ਨੈੱਟਵਰਕ ਦੀ ਚੋਣ ਕਰੋ, ਵੇਰਵੇ... ਬਟਨ 'ਤੇ ਕਲਿੱਕ ਕਰੋ ਅਤੇ ਚੁਣੀ ਗਈ ਕਿਸੇ ਵੀ ਪ੍ਰੌਕਸੀ ਨੂੰ ਅਣ-ਚੁਣਿਆ ਕਰੋ।</translation>
@@ -32,11 +32,11 @@
           ਨੈੱਟਵਰਕ ਅਤੇ ਇੰਟਰਨੈੱਟ &gt; ਪ੍ਰੌਕਸੀ
           ਅਤੇ "ਸੈਟਿੰਗਾਂ ਦਾ ਸਵੈਚਲਿਤ ਤੌਰ 'ਤੇ ਪਤਾ ਲਗਾਓ" ਨੂੰ ਅਣ-ਚੁਣਿਆ ਕਰੋ।</translation>
 <translation id="5148704806740709456">ਇਹ ਪੰਨੇ Crux ਵਿਕਾਸਕਾਰਾਂ ਵੱਲੋਂ ਵਰਤੋਂ ਕਰਨ ਲਈ ਬਣਾਏ ਗਏ ਹਨ ਅਤੇ ਹੋ ਸਕਦਾ ਹੈ ਕਿ ਇਨ੍ਹਾਂ ਦੀ ਸਮੇਂ-ਸਮੇਂ 'ਤੇ ਸਾਂਭ-ਸੰਭਾਲ ਜਾਂ ਜਾਂਚ ਨਾ ਕੀਤੀ ਜਾਂਦੀ ਹੋਵੇ। ਉਨ੍ਹਾਂ ਨੂੰ ਚਾਲੂ ਕਰਨ ਲਈ, <ph name="BEGIN_LINK"/>chrome://chrome-urls<ph name="LINK_END"/> 'ਤੇ ਜਾਓ, ਡੀਬੱਗ ਪੰਨਿਆਂ ਦੀ ਸੈਟਿੰਗ ਨੂੰ ਚਾਲੂ ਕਰਨ ਲਈ ਬਟਨ 'ਤੇ ਕਲਿੱਕ ਕਰੋ ਅਤੇ ਫਿਰ ਇਸ ਪੰਨੇ 'ਤੇ ਦੁਬਾਰਾ ਜਾਓ।</translation>
-<translation id="2765022094254723779">Brave ਨੂੰ ਹੋਰ <ph name="BEGIN_LINK_OSS"/>ਖੁੱਲ੍ਹੇ ਸਰੋਤ ਸਾਫ਼ਟਵੇਅਰ<ph name="END_LINK_OSS"/> ਦੀ ਮਦਦ ਨਾਲ ਵੀ ਸੰਭਵ ਬਣਾਇਆ ਗਿਆ ਹੈ।</translation>
-<translation id="9156965752763025780">ਤੁਹਾਡੀਆਂ ਤਬਦੀਲੀਆਂ ਅਗਲੀ ਵਾਰ ਤੁਹਾਡੇ ਵੱਲੋਂ Brave ਨੂੰ ਰੀਲੌਂਚ ਕਰਨ 'ਤੇ ਲਾਗੂ ਹੋਣਗੀਆਂ।</translation>
+<translation id="7599896929638141383">Crux ਨੂੰ ਹੋਰ <ph name="BEGIN_LINK_OSS"/>ਖੁੱਲ੍ਹੇ ਸਰੋਤ ਸਾਫ਼ਟਵੇਅਰ<ph name="END_LINK_OSS"/> ਦੀ ਮਦਦ ਨਾਲ ਵੀ ਸੰਭਵ ਬਣਾਇਆ ਗਿਆ ਹੈ।</translation>
+<translation id="9156965752763025780">ਤੁਹਾਡੀਆਂ ਤਬਦੀਲੀਆਂ ਅਗਲੀ ਵਾਰ ਤੁਹਾਡੇ ਵੱਲੋਂ Crux ਨੂੰ ਰੀਲੌਂਚ ਕਰਨ 'ਤੇ ਲਾਗੂ ਹੋਣਗੀਆਂ।</translation>
 <translation id="22397090332129629">ਜੋੜਾਬੱਧਕਰਨ ਜਾਰੀ ਰੱਖਣ ਲਈ Crux ਨੂੰ ਬਲੂਟੁੱਥ ਪਹੁੰਚ 
  ਦੀ ਲੋੜ ਹੈ। <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK"/></translation>
-<translation id="6477625882876869143">Brave ਨੂੰ <ph name="BEGIN_LINK_CHROMIUM"/>Brave<ph name="END_LINK_CHROMIUM"/> ਖੁੱਲ੍ਹੇ ਸਰੋਤ ਪ੍ਰੋਜੈਕਟ ਦੀ ਮਦਦ ਨਾਲ ਸੰਭਵ ਬਣਾਇਆ ਗਿਆ ਹੈ।</translation>
+<translation id="958962979613024378">Crux ਨੂੰ <ph name="BEGIN_LINK_CHROMIUM"/>Crux<ph name="END_LINK_CHROMIUM"/> ਖੁੱਲ੍ਹੇ ਸਰੋਤ ਪ੍ਰੋਜੈਕਟ ਦੀ ਮਦਦ ਨਾਲ ਸੰਭਵ ਬਣਾਇਆ ਗਿਆ ਹੈ।</translation>
 <translation id="3030372426400920695">Crux ਮੀਨੂ&gt; ਤੇ ਜਾਓ
           <ph name="SETTINGS_TITLE"/>
           &gt;
@@ -44,7 +44,7 @@
           ਅਤੇ "<ph name="NO_PREFETCH_DESCRIPTION"/>" ਨੂੰ ਅਚੋਣਵਾਂ ਕਰੋ।
           ਜੇਕਰ ਇਸ ਨਾਲ ਸਮੱਸਿਆ ਹੱਲ ਨਹੀਂ ਹੁੰਦੀ , ਤਾਂ ਅਸੀਂ ਬਿਹਤਰ ਪ੍ਰਦਰਸ਼ਨ ਲਈ ਇਸ ਚੋਣ ਨੂੰ ਦੁਬਾਰਾ
           ਚੁਣਨ ਦੀ ਸਲਾਹ ਦਿੰਦੇ ਹਾਂ।</translation>
-<translation id="4159376633403260073">ਤੁਸੀਂ ਇੱਕ ਸੁਰੱਖਿਅਤ Brave for Testing ਪੰਨਾ ਦੇਖ ਰਹੇ ਹੋ</translation>
-<translation id="88187049159266777">Brave ਸਹੀ ਢੰਗ ਨਾਲ ਬੰਦ ਨਹੀਂ ਹੋਇਆ।</translation>
+<translation id="4159376633403260073">ਤੁਸੀਂ ਇੱਕ ਸੁਰੱਖਿਅਤ Crux for Testing ਪੰਨਾ ਦੇਖ ਰਹੇ ਹੋ</translation>
+<translation id="4803460065263142199">Crux ਸਹੀ ਢੰਗ ਨਾਲ ਬੰਦ ਨਹੀਂ ਹੋਇਆ।</translation>
 <translation id="8646367710398206124">Crux ਦਾ ਨੁਕਤਾ: Lens ਰਾਹੀਂ ਖੋਜੋ</translation>
 </translationbundle>

@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_BROWSER_COMMANDS_H_
-#define BRAVE_BROWSER_UI_BROWSER_COMMANDS_H_
+#ifndef CRUX_BROWSER_UI_BROWSER_COMMANDS_H_
+#define CRUX_BROWSER_UI_BROWSER_COMMANDS_H_
 
 #include <optional>
 
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
-#include "brave/components/commander/common/buildflags/buildflags.h"
-#include "brave/components/containers/buildflags/buildflags.h"
-#include "brave/components/playlist/core/common/buildflags/buildflags.h"
-#include "brave/components/psst/buildflags/buildflags.h"
-#include "brave/components/tor/buildflags/buildflags.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
+#include "crux/components/commander/common/buildflags/buildflags.h"
+#include "crux/components/containers/buildflags/buildflags.h"
+#include "crux/components/playlist/core/common/buildflags/buildflags.h"
+#include "crux/components/psst/buildflags/buildflags.h"
+#include "crux/components/tor/buildflags/buildflags.h"
 #include "chrome/browser/ui/side_panel/side_panel_entry_id.h"
 #include "chrome/browser/ui/tabs/split_tab_metrics.h"
 #include "chrome/browser/ui/tabs/tab_model.h"
@@ -29,13 +29,13 @@ class ActionItem;
 }
 
 #if BUILDFLAG(ENABLE_CONTAINERS)
-#include "brave/components/containers/core/mojom/containers.mojom-forward.h"
+#include "crux/components/containers/core/mojom/containers.mojom-forward.h"
 #endif
 
 class BrowserWindowInterface;
 class Profile;
 
-namespace brave {
+namespace crux {
 
 bool HasSelectedURL(BrowserWindowInterface* browser);
 void CleanAndCopySelectedURL(BrowserWindowInterface* browser);
@@ -53,16 +53,16 @@ void ToggleSidePanel(BrowserWindowInterface* browser, SidePanelEntryId id);
 
 void ToggleAIChat(BrowserWindowInterface* browser);
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
 void ShowWalletBubble(BrowserWindowInterface* browser);
 void CloseWalletBubble(BrowserWindowInterface* browser);
 #endif
 
 void MaybeDistillAndShowSpeedreaderBubble(BrowserWindowInterface* browser);
-void ShowBraveVPNBubble(BrowserWindowInterface* browser);
-void ToggleBraveVPNButton(BrowserWindowInterface* browser);
-void ToggleBraveVPNTrayIcon();
-void OpenBraveVPNUrls(BrowserWindowInterface* browser, int command_id);
+void ShowCruxVPNBubble(BrowserWindowInterface* browser);
+void ToggleCruxVPNButton(BrowserWindowInterface* browser);
+void ToggleCruxVPNTrayIcon();
+void OpenCruxVPNUrls(BrowserWindowInterface* browser, int command_id);
 // Copies an url sanitized by URLSanitizerService.
 void CopySanitizedURL(BrowserWindowInterface* browser, const GURL& url);
 // Returns |url| cleared through:
@@ -236,6 +236,6 @@ void OpenPsstMenuOnPageActionView(BrowserWindowInterface* bwi,
                                   int event_flags = ui::EF_NONE);
 #endif
 
-}  // namespace brave
+}  // namespace crux
 
-#endif  // BRAVE_BROWSER_UI_BROWSER_COMMANDS_H_
+#endif  // CRUX_BROWSER_UI_BROWSER_COMMANDS_H_

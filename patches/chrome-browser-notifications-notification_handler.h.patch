@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/notifications/notification_handler.h b/chrome/browser/notifications/notification_handler.h
-index d754bc5dec668393edc6f88b0d65dfd82f0e5fa3..e65e83d9055eff3de30b2cbe1cc357b79bd8f53c 100644
+index d754bc5dec668393edc6f88b0d65dfd82f0e5fa3..a72b1d6dd65c97de5bed23edbe01e3c91a86e622 100644
 --- a/chrome/browser/notifications/notification_handler.h
 +++ b/chrome/browser/notifications/notification_handler.h
 @@ -42,7 +42,9 @@ class NotificationHandler {
@@ -7,9 +7,9 @@ index d754bc5dec668393edc6f88b0d65dfd82f0e5fa3..e65e83d9055eff3de30b2cbe1cc357b7
      EXTENSION_REQUEST = 12,
      GLIC_ACTOR_TASK = 13,
 -    MAX = GLIC_ACTOR_TASK,
-+    BRAVE_ADS,
-+    BRAVE_WALLET,
-+    MAX = BRAVE_WALLET,
++    CRUX_ADS,
++    CRUX_WALLET,
++    MAX = CRUX_WALLET,
    };
  
    virtual ~NotificationHandler();

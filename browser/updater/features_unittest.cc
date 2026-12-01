@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/updater/features.h"
+#include "crux/browser/updater/features.h"
 
 #include <optional>
 
@@ -11,7 +11,7 @@
 #include "base/time/time.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
-namespace brave_updater {
+namespace crux_updater {
 
 class ShouldUseOmaha4Test : public testing::Test {
  protected:
@@ -25,40 +25,40 @@ class ShouldUseOmaha4Test : public testing::Test {
 };
 
 TEST_F(ShouldUseOmaha4Test, ReturnsFalseWhenFeatureDisabled) {
-  scoped_feature_list_.InitAndDisableFeature(kBraveUseOmaha4);
+  scoped_feature_list_.InitAndDisableFeature(kCruxUseOmaha4);
   EXPECT_FALSE(ShouldUseOmaha4(1));
 }
 
 TEST_F(ShouldUseOmaha4Test, ReturnsTrueWhenFeatureEnabled) {
-  scoped_feature_list_.InitAndEnableFeature(kBraveUseOmaha4);
+  scoped_feature_list_.InitAndEnableFeature(kCruxUseOmaha4);
   EXPECT_TRUE(ShouldUseOmaha4(1));
 }
 
 TEST_F(ShouldUseOmaha4Test, LetsLegacyImplRunEvenWhenFeatureEnabled) {
-  scoped_feature_list_.InitAndEnableFeature(kBraveUseOmaha4);
+  scoped_feature_list_.InitAndEnableFeature(kCruxUseOmaha4);
   EXPECT_FALSE(ShouldUseOmaha4(5));
 }
 
 TEST_F(ShouldUseOmaha4Test, StaysConstantWhenFeatureDisabled) {
-  scoped_feature_list_.InitAndDisableFeature(kBraveUseOmaha4);
+  scoped_feature_list_.InitAndDisableFeature(kCruxUseOmaha4);
   for (int day = 1; day < 10; day++) {
     EXPECT_FALSE(ShouldUseOmaha4(day));
   }
 }
 
 TEST_F(ShouldUseOmaha4Test, StaysConstantWhenFeatureEnabled) {
-  scoped_feature_list_.InitAndEnableFeature(kBraveUseOmaha4);
+  scoped_feature_list_.InitAndEnableFeature(kCruxUseOmaha4);
   for (int day = 1; day < 10; day++) {
     EXPECT_TRUE(ShouldUseOmaha4(day));
   }
 }
 
 TEST_F(ShouldUseOmaha4Test, StaysConstantWhenLegacyImplRuns) {
-  scoped_feature_list_.InitAndEnableFeature(kBraveUseOmaha4);
+  scoped_feature_list_.InitAndEnableFeature(kCruxUseOmaha4);
   // Trigger the `% 5 == 0` case on day 0.
   for (int day = 0; day < 10; day++) {
     EXPECT_FALSE(ShouldUseOmaha4(day));
   }
 }
 
-}  // namespace brave_updater
+}  // namespace crux_updater

@@ -4,44 +4,44 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  # Brave-only resource id blocks, grouped with their Chromium/Google Chrome
+  # Crux-only resource id blocks, grouped with their Chromium/Google Chrome
   # counterparts since strings in the same family must start at the same id.
 
   - description: |-
-      Register brave_strings.grd and brave_origin_strings.grd.
+      Register crux_strings.grd and crux_origin_strings.grd.
     regex:
       re_pattern: '(  "chrome/app/chromium_strings\.grd": \{.*?\n  \},)'
       re_flags: [DOTALL]
       replace: |-
         \1
-          "chrome/app/brave_strings.grd": {
+          "chrome/app/crux_strings.grd": {
             "messages": [800],
           },
-          "chrome/app/brave_origin_strings.grd": {
+          "chrome/app/crux_origin_strings.grd": {
             "messages": [800],
           },
 
   - description: |-
-      Register components_brave_strings.grd and
-      components_brave_origin_strings.grd.
+      Register components_crux_strings.grd and
+      components_crux_origin_strings.grd.
     regex:
       re_pattern:
         '(  "components/components_chromium_strings\.grd": \{.*?\n  \},)'
       re_flags: [DOTALL]
       replace: |-
         \1
-          "components/components_brave_strings.grd": {
+          "components/components_crux_strings.grd": {
             "messages": [7020],
           },
-          "components/components_brave_origin_strings.grd": {
+          "components/components_crux_origin_strings.grd": {
             "messages": [7020],
           },
 
-  # Reserved id ranges Brave needs to grow, because it adds resources of its
+  # Reserved id ranges Crux needs to grow, because it adds resources of its
   # own into these upstream .grd files elsewhere.
 
   - description: |-
-      Grow the reserved id range for extensions/resources.grd, since Brave
+      Grow the reserved id range for extensions/resources.grd, since Crux
       adds its own <include>s to it.
     regex:
       re_pattern:
@@ -50,7 +50,7 @@ substitutions:
       replace: '\g<1>123\g<2>'
 
   - description: |-
-      Grow the reserved id range for history/resources.grd, since Brave adds
+      Grow the reserved id range for history/resources.grd, since Crux adds
       its own <include>s to it.
     regex:
       re_pattern:
@@ -59,7 +59,7 @@ substitutions:
       replace: '\g<1>63\g<2>'
 
   - description: |-
-      Grow the reserved id range for settings/resources.grd, since Brave adds
+      Grow the reserved id range for settings/resources.grd, since Crux adds
       its own <include>s to it.
     regex:
       re_pattern:
@@ -69,7 +69,7 @@ substitutions:
 
   - description: |-
       Grow the reserved id range for webui_code_cache_resources.grd, since
-      Brave adds its own <include>s to it.
+      Crux adds its own <include>s to it.
     regex:
       re_pattern:
         '("<\(SHARED_INTERMEDIATE_DIR\)/ui/webui/resources/webui_code_cache_resources\.grd":
@@ -77,7 +77,7 @@ substitutions:
       replace: '\g<1>252\g<2>'
 
   - description: |-
-      Grow the reserved id range for webui_resources.grd, since Brave adds its
+      Grow the reserved id range for webui_resources.grd, since Crux adds its
       own <include>s to it.
     regex:
       re_pattern:

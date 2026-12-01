@@ -3,16 +3,16 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/speedreader/page_distiller.h"
+#include "crux/browser/speedreader/page_distiller.h"
 
 #include <string>
 #include <utility>
 
 #include "base/check_is_test.h"
-#include "brave/browser/brave_browser_process.h"
-#include "brave/browser/speedreader/speedreader_service_factory.h"
-#include "brave/components/speedreader/speedreader_rewriter_service.h"
-#include "brave/components/speedreader/speedreader_util.h"
+#include "crux/browser/crux_browser_process.h"
+#include "crux/browser/speedreader/speedreader_service_factory.h"
+#include "crux/components/speedreader/speedreader_rewriter_service.h"
+#include "crux/components/speedreader/speedreader_util.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/common/chrome_isolated_world_ids.h"
 #include "content/public/browser/web_contents.h"
@@ -64,7 +64,7 @@ void PageDistiller::GetTextToSpeak(TextToSpeechContentCallback callback) {
       kGetTextToSpeak,
       base::BindOnce(&PageDistiller::OnGetTextToSpeak,
                      weak_factory_.GetWeakPtr(), std::move(callback)),
-      ISOLATED_WORLD_ID_BRAVE_INTERNAL);
+      ISOLATED_WORLD_ID_CRUX_INTERNAL);
 }
 
 void PageDistiller::DelayNextPageDistillationForTesting() {
@@ -111,7 +111,7 @@ void PageDistiller::StartDistill(DistillContentCallback callback) {
       (state_ != State::kDistilled) ? kGetDocumentSource : kGetBodySource,
       base::BindOnce(&PageDistiller::OnGetOuterHTML, weak_factory_.GetWeakPtr(),
                      rfh->GetWeakDocumentPtr(), std::move(callback)),
-      ISOLATED_WORLD_ID_BRAVE_INTERNAL);
+      ISOLATED_WORLD_ID_CRUX_INTERNAL);
 }
 
 void PageDistiller::OnGetOuterHTML(content::WeakDocumentPtr source_document,
@@ -127,7 +127,7 @@ void PageDistiller::OnGetOuterHTML(content::WeakDocumentPtr source_document,
     auto* speedreader_service = SpeedreaderServiceFactory::GetForBrowserContext(
         web_contents_->GetBrowserContext());
     auto* speedreader_service_rewriter =
-        g_brave_browser_process->speedreader_rewriter_service();
+        g_crux_browser_process->speedreader_rewriter_service();
     if (!speedreader_service || !speedreader_service_rewriter) {
       return std::move(callback).Run(false, {});
     }
@@ -175,7 +175,7 @@ void PageDistiller::AddStyleSheet(DistillContentCallback callback,
                                   bool success,
                                   std::string html_content) {
   auto* speedreader_service_rewriter =
-      g_brave_browser_process->speedreader_rewriter_service();
+      g_crux_browser_process->speedreader_rewriter_service();
 
   if (!success || !speedreader_service_rewriter || html_content.empty()) {
     return std::move(callback).Run(false, {});

@@ -1,0 +1,16 @@
+/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this file,
+ * You can obtain one at https://mozilla.org/MPL/2.0/. */
+
+#include "crux/components/crux_ads/core/internal/command_line_switches/debug/debug_flag_util.h"
+
+#include "crux/components/crux_ads/core/internal/global_state/global_state.h"
+
+namespace crux_ads {
+
+bool ShouldDebug() {
+  return GlobalState::GetInstance()->CommandLineSwitches().should_debug;
+}
+
+}  // namespace crux_ads

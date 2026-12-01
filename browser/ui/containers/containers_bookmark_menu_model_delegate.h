@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_CONTAINERS_CONTAINERS_BOOKMARK_MENU_MODEL_DELEGATE_H_
-#define BRAVE_BROWSER_UI_CONTAINERS_CONTAINERS_BOOKMARK_MENU_MODEL_DELEGATE_H_
+#ifndef CRUX_BROWSER_UI_CONTAINERS_CONTAINERS_BOOKMARK_MENU_MODEL_DELEGATE_H_
+#define CRUX_BROWSER_UI_CONTAINERS_CONTAINERS_BOOKMARK_MENU_MODEL_DELEGATE_H_
 
 #include "base/memory/raw_ptr.h"
-#include "brave/browser/ui/containers/containers_menu_model.h"
+#include "crux/browser/ui/containers/containers_menu_model.h"
 #include "url/gurl.h"
 
 class BrowserWindowInterface;
@@ -42,4 +42,4 @@ class ContainersBookmarkMenuModelDelegate
 
 }  // namespace containers
 
-#endif  // BRAVE_BROWSER_UI_CONTAINERS_CONTAINERS_BOOKMARK_MENU_MODEL_DELEGATE_H_
+#endif  // CRUX_BROWSER_UI_CONTAINERS_CONTAINERS_BOOKMARK_MENU_MODEL_DELEGATE_H_

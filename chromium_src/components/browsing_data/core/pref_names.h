@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_BROWSING_DATA_CORE_PREF_NAMES_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_BROWSING_DATA_CORE_PREF_NAMES_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_BROWSING_DATA_CORE_PREF_NAMES_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_BROWSING_DATA_CORE_PREF_NAMES_H_
 
 #include <components/browsing_data/core/pref_names.h>  // IWYU pragma: export
 
@@ -27,12 +27,12 @@ inline constexpr char kDeleteHostedAppsDataOnExit[] =
     "browser.clear_data.hosted_apps_data_on_exit";
 inline constexpr char kDeleteSiteSettingsOnExit[] =
     "browser.clear_data.site_settings_on_exit";
-inline constexpr char kDeleteBraveLeoHistory[] = "browser.clear_data.brave_leo";
-inline constexpr char kDeleteBraveLeoHistoryOnExit[] =
-    "browser.clear_data.brave_leo_on_exit";
+inline constexpr char kDeleteCruxLeoHistory[] = "browser.clear_data.crux_leo";
+inline constexpr char kDeleteCruxLeoHistoryOnExit[] =
+    "browser.clear_data.crux_leo_on_exit";
 
 }  // namespace prefs
 
 }  // namespace browsing_data
 
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_BROWSING_DATA_CORE_PREF_NAMES_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_BROWSING_DATA_CORE_PREF_NAMES_H_

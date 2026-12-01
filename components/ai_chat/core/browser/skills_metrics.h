@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_SKILLS_METRICS_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_SKILLS_METRICS_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_SKILLS_METRICS_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_SKILLS_METRICS_H_
 
 #include <optional>
 #include <string>
 
 #include "base/memory/raw_ptr.h"
 #include "base/time/time.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/time_period_storage/monthly_storage.h"
-#include "brave/components/time_period_storage/weekly_storage.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/time_period_storage/monthly_storage.h"
+#include "crux/components/time_period_storage/weekly_storage.h"
 #include "third_party/abseil-cpp/absl/container/flat_hash_map.h"
 
 class PrefRegistrySimple;
@@ -22,21 +22,21 @@ class PrefService;
 namespace ai_chat {
 
 inline constexpr char kSkillsWeeklySessionsHistogramName[] =
-    "Brave.AIChat.SkillsWeeklySessions";
+    "Crux.AIChat.SkillsWeeklySessions";
 inline constexpr char kSkillsEntryPointHistogramName[] =
-    "Brave.AIChat.SkillsEntryPoint";
+    "Crux.AIChat.SkillsEntryPoint";
 inline constexpr char kSkillAvgPromptsHistogramName[] =
-    "Brave.AIChat.SkillAvgPrompts";
+    "Crux.AIChat.SkillAvgPrompts";
 inline constexpr char kPercentChatsWithSkillHistogramName[] =
-    "Brave.AIChat.PercentChatsWithSkill";
+    "Crux.AIChat.PercentChatsWithSkill";
 inline constexpr char kSkillMonthlyPromptsHistogramName[] =
-    "Brave.AIChat.SkillMonthlyPrompts";
+    "Crux.AIChat.SkillMonthlyPrompts";
 inline constexpr char kSessionDurationWithSkillHistogramName[] =
-    "Brave.AIChat.SessionDurationWithSkill";
+    "Crux.AIChat.SessionDurationWithSkill";
 inline constexpr char kSkillsLastEngagementTimeHistogramName[] =
-    "Brave.AIChat.SkillsLastEngagementTime";
-inline constexpr char kSkillsCountHistogramName[] = "Brave.AIChat.SkillsCount";
-inline constexpr char kSkillsUsedHistogramName[] = "Brave.AIChat.SkillsUsed";
+    "Crux.AIChat.SkillsLastEngagementTime";
+inline constexpr char kSkillsCountHistogramName[] = "Crux.AIChat.SkillsCount";
+inline constexpr char kSkillsUsedHistogramName[] = "Crux.AIChat.SkillsUsed";
 
 class SkillsMetrics {
  public:
@@ -92,4 +92,4 @@ class SkillsMetrics {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_SKILLS_METRICS_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_SKILLS_METRICS_H_

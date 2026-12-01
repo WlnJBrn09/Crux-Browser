@@ -3,10 +3,10 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_MODULES_EVENTSOURCE_EVENT_SOURCE_H_
-#define BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_MODULES_EVENTSOURCE_EVENT_SOURCE_H_
+#ifndef CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_MODULES_EVENTSOURCE_EVENT_SOURCE_H_
+#define CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_MODULES_EVENTSOURCE_EVENT_SOURCE_H_
 
-#include "brave/third_party/blink/renderer/core/resource_pool_limiter/resource_pool_limiter.h"
+#include "crux/third_party/blink/renderer/core/resource_pool_limiter/resource_pool_limiter.h"
 
 // Avoid redefining tokens in these headers:
 #include "third_party/blink/renderer/core/html/closewatcher/close_watcher.h"
@@ -19,7 +19,7 @@
 
 #define Connect \
   Connect();    \
-  void BraveConnect
+  void CruxConnect
 
 #define close \
   close();    \
@@ -48,4 +48,4 @@
 #undef DidFailRedirectCheck
 #undef world_
 
-#endif  // BRAVE_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_MODULES_EVENTSOURCE_EVENT_SOURCE_H_
+#endif  // CRUX_CHROMIUM_SRC_THIRD_PARTY_BLINK_RENDERER_MODULES_EVENTSOURCE_EVENT_SOURCE_H_

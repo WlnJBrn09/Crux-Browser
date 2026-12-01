@@ -11,7 +11,7 @@
 
 namespace version_ui {
 
-// Brave always shows full variations names instead of hashes.
+// Crux always shows full variations names instead of hashes.
 base::ListValue GetVariationsList() {
   std::vector<std::string> variations;
   base::FieldTrial::ActiveGroups active_groups;

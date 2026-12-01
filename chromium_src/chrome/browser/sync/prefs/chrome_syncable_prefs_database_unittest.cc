@@ -10,23 +10,23 @@
 #include "components/sync_preferences/syncable_prefs_database.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
-TEST(BraveChromeSyncablePrefsDatabaseTest, BravePrefsAreSyncable) {
+TEST(CruxChromeSyncablePrefsDatabaseTest, CruxPrefsAreSyncable) {
   ChromeSyncablePrefsDatabase db;
 
   const sync_preferences::SyncablePrefMetadata* shields =
       db.GetSyncablePrefMetadata(
-          "profile.content_settings.exceptions.braveShields");
+          "profile.content_settings.exceptions.cruxShields");
   ASSERT_TRUE(shields);
   EXPECT_EQ(shields->syncable_pref_id(), 300008);
   EXPECT_EQ(shields->data_type(), syncer::PREFERENCES);
 
   EXPECT_TRUE(db.IsPreferenceSyncable(
-      "profile.content_settings.exceptions.braveSpeedreader"));
+      "profile.content_settings.exceptions.cruxSpeedreader"));
 }
 
-TEST(BraveChromeSyncablePrefsDatabaseTest, UpstreamPrefsStillSyncable) {
+TEST(CruxChromeSyncablePrefsDatabaseTest, UpstreamPrefsStillSyncable) {
   ChromeSyncablePrefsDatabase db;
   EXPECT_TRUE(db.IsPreferenceSyncable(
       sync_preferences::kSyncablePriorityPrefForTesting));
-  EXPECT_FALSE(db.IsPreferenceSyncable("brave.not_a_syncable_pref"));
+  EXPECT_FALSE(db.IsPreferenceSyncable("crux.not_a_syncable_pref"));
 }

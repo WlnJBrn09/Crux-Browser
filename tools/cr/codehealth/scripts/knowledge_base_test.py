@@ -40,8 +40,8 @@ def _diff(path: str, *lines: str, start: int = 1, old: str = '') -> str:
 
 
 @dataclass
-class FakeBrave:
-    """A `BraveTree` with the words, overrides and adapters a test gives."""
+class FakeCrux:
+    """A `CruxTree` with the words, overrides and adapters a test gives."""
 
     words: set[str] = field(default_factory=set)
     overridden: dict[str, set[str]] = field(default_factory=dict)
@@ -59,7 +59,7 @@ class TextProtoTest(unittest.TestCase):
             '  capability_groups {\n'
             '    path_expression: "a\\\\.cc" "|b\\.cc"\n'
             '    review_capability_skills: [ "x/SKILL.md", "y/SKILL.md" ]\n'
-            '    overridden_by_brave: true\n'
+            '    overridden_by_crux: true\n'
             '  }\n'
             '}\n',
             'f',
@@ -73,7 +73,7 @@ class TextProtoTest(unittest.TestCase):
         self.assertEqual(
             ['x/SKILL.md', 'y/SKILL.md'], group['review_capability_skills']
         )
-        self.assertEqual([True], group['overridden_by_brave'])
+        self.assertEqual([True], group['overridden_by_crux'])
 
     def test_errors(self):
         for text in ('a { b: "x"', 'a: ?', '"x": 1'):
@@ -166,9 +166,9 @@ class KnowledgeBaseTest(unittest.TestCase):
         self.kb.mkdir()
         knowledge_base._RULE_CACHE.clear()
         self.addCleanup(knowledge_base._RULE_CACHE.clear)
-        self.brave = FakeBrave()
+        self.crux = FakeCrux()
         stack.enter_context(
-            mock.patch.object(knowledge_base, 'brave_tree', lambda: self.brave)
+            mock.patch.object(knowledge_base, 'crux_tree', lambda: self.crux)
         )
 
     def _base(self, groups: str, *rules: str) -> KnowledgeBase:
@@ -252,16 +252,16 @@ class KnowledgeBaseTest(unittest.TestCase):
             {'kb/a': {'new/a.cc': ['-x']}}, self._match(base, change)
         )
 
-    def test_brave_predicates(self):
+    def test_crux_predicates(self):
         settings = 'java/src/org/chromium/chrome/browser/settings'
-        self.brave = FakeBrave(
+        self.crux = FakeCrux(
             words={'used'},
             overridden={'ios/b.mm': {'patch'}},
             adapted={'org/chromium/chrome/browser/settings/Main'},
         )
         base = self._base(
             'capability_groups {\n'
-            '  overridden_by_brave: true\n'
+            '  overridden_by_crux: true\n'
             '  rules: "kb/overridden.md"\n'
             '}\n'
             'capability_groups {\n'
@@ -270,7 +270,7 @@ class KnowledgeBaseTest(unittest.TestCase):
             '}\n'
             'capability_groups {\n'
             '  path_expression: ".*\\\\.java"\n'
-            '  brave_mentions: "(\\\\w+)\\\\s*\\\\("\n'
+            '  crux_mentions: "(\\\\w+)\\\\s*\\\\("\n'
             '  rules: "kb/mentions.md"\n'
             '}\n',
             'overridden',
@@ -433,33 +433,33 @@ class _FakeRepoTest(unittest.TestCase):
         self.fake.setup()
         self.addCleanup(self.fake.cleanup)
         for cache in (
-            knowledge_base.brave_tree.cache_clear,
+            knowledge_base.crux_tree.cache_clear,
             knowledge_base._RULE_CACHE.clear,
         ):
             cache()
             self.addCleanup(cache)
 
-    def brave(self, path: str, text: str) -> None:
-        self.fake.write_file(path, text, self.fake.brave)
+    def crux(self, path: str, text: str) -> None:
+        self.fake.write_file(path, text, self.fake.crux)
 
     def chromium(self, path: str, text: str) -> None:
         self.fake.write_file(path, text, self.fake.chromium)
 
 
-class BraveTreeTest(_FakeRepoTest):
+class CruxTreeTest(_FakeRepoTest):
     def test_overrides(self):
         self.chromium('chrome/browser/foo-bar/a_b.cc', '')
         self.chromium('v8/src/x.cc', '')
-        self.brave('chromium_src/chrome/a.cc', '')
-        self.brave('chromium_src/PRESUBMIT.py', '')
-        self.brave('chromium_src/ui/b.html.ts.lit_mangler.ts', '')
-        self.brave('rewrite/base/c.h.yaml', '')
-        self.brave(
+        self.crux('chromium_src/chrome/a.cc', '')
+        self.crux('chromium_src/PRESUBMIT.py', '')
+        self.crux('chromium_src/ui/b.html.ts.lit_mangler.ts', '')
+        self.crux('rewrite/base/c.h.yaml', '')
+        self.crux(
             'patches/net-d.cc.patch', 'diff --git a/net/d.cc b/net/d.cc\n'
         )
-        self.brave('patches/chrome-browser-foo-bar-a_b.cc.patch', '')
-        self.brave('patches/v8/src-x.cc.patch', '')
-        tree = knowledge_base.BraveTree()
+        self.crux('patches/chrome-browser-foo-bar-a_b.cc.patch', '')
+        self.crux('patches/v8/src-x.cc.patch', '')
+        tree = knowledge_base.CruxTree()
         self.assertEqual(
             {
                 'chrome/a.cc': {'chromium_src'},
@@ -484,14 +484,14 @@ class BraveTreeTest(_FakeRepoTest):
 class ReviewTest(_FakeRepoTest):
     def setUp(self):
         super().setUp()
-        self.brave(
+        self.crux(
             'docs/knowledge_base/rules/cxx/blocker.md',
-            _rule('brave/blocker', 'blocking'),
+            _rule('crux/blocker', 'blocking'),
         )
-        self.brave(
-            'docs/knowledge_base/rules/cxx/nit.md', _rule('brave/nit', 'nit')
+        self.crux(
+            'docs/knowledge_base/rules/cxx/nit.md', _rule('crux/nit', 'nit')
         )
-        self.brave(
+        self.crux(
             'docs/knowledge_base/rules/cxx/COMMON_METADATA',
             'agentic_review {\n'
             '  capability_groups {\n'
@@ -500,7 +500,7 @@ class ReviewTest(_FakeRepoTest):
             '  }\n'
             '  capability_groups {\n'
             '    path_expression: "chromium_src/.*"\n'
-            '    content_patterns: "BRAVE_"\n'
+            '    content_patterns: "CRUX_"\n'
             '    rules: "docs/knowledge_base/rules/cxx/blocker.md"\n'
             '  }\n'
             '}\n',
@@ -543,17 +543,17 @@ class ReviewTest(_FakeRepoTest):
             for m in knowledge_base.review(Change.parse(diff))
         }
 
-    def test_brave_files_and_their_overrides(self):
+    def test_crux_files_and_their_overrides(self):
         matches = knowledge_base.review(
             Change.parse(
                 _diff('browser/a.cc', '+x')
-                + _diff('chromium_src/components/sync/b.cc', '+BRAVE_B')
+                + _diff('chromium_src/components/sync/b.cc', '+CRUX_B')
                 + _diff('chromium_src/components/sync/test/c.cc', '+y')
             )
         )
-        # Most severe first, then Brave's.
+        # Most severe first, then Crux's.
         self.assertEqual(
-            ['brave/blocker', 'general/style', 'general/sync', 'brave/nit'],
+            ['crux/blocker', 'general/style', 'general/sync', 'crux/nit'],
             [m.rule.name for m in matches],
         )
         files = {m.rule.name: list(m.files) for m in matches}
@@ -562,7 +562,7 @@ class ReviewTest(_FakeRepoTest):
         )
         self.assertEqual(3, len(files['general/style']))
         self.assertTrue(
-            matches[0].rule.url.startswith(knowledge_base._BRAVE_URL)
+            matches[0].rule.url.startswith(knowledge_base._CRUX_URL)
         )
         self.assertTrue(
             matches[2].rule.url.startswith(knowledge_base._CHROMIUM_URL)
@@ -574,11 +574,11 @@ class ReviewTest(_FakeRepoTest):
             'patches/components-sync-d.cc.patch',
             '+diff --git a/components/sync/d.cc b/components/sync/d.cc',
             '++++ b/components/sync/d.cc',
-            '++  BRAVE_D();',
+            '++  CRUX_D();',
             '+ context',
         )
         self.assertEqual(
-            {'patches/components-sync-d.cc.patch': ['+  BRAVE_D();']},
+            {'patches/components-sync-d.cc.patch': ['+  CRUX_D();']},
             self._review(patch)['general/sync'],
         )
 
@@ -586,15 +586,15 @@ class ReviewTest(_FakeRepoTest):
 class LintTest(_FakeRepoTest):
     def test_problems(self):
         rules = 'docs/knowledge_base/rules/x'
-        self.brave(f'{rules}/good.md', _rule('brave/good'))
-        self.brave(
+        self.crux(f'{rules}/good.md', _rule('crux/good'))
+        self.crux(
             f'{rules}/bad.md',
-            '---\nname: brave/other\nrubric: design\n---\n\nNo paragraphs.\n',
+            '---\nname: crux/other\nrubric: design\n---\n\nNo paragraphs.\n',
         )
-        self.brave(f'{rules}/orphan.md', _rule('brave/good'))
+        self.crux(f'{rules}/orphan.md', _rule('crux/good'))
         # A directory of rules whose metadata isn't written yet.
-        self.brave('docs/knowledge_base/rules/y/new.md', _rule('brave/new'))
-        self.brave(
+        self.crux('docs/knowledge_base/rules/y/new.md', _rule('crux/new'))
+        self.crux(
             f'{rules}/COMMON_METADATA',
             'agentic_review {\n'
             '  capability_groups {\n'
@@ -615,10 +615,10 @@ class LintTest(_FakeRepoTest):
             f'{rules}/missing.md: no such file',
             'capability_groups[1]: names no rules or skills',
             f'{rules}/bad.md: no `severity`',
-            'name brave/other does not end in the file stem',
+            'name crux/other does not end in the file stem',
             f'{rules}/bad.md: no **Rule.** paragraph',
             f'{rules}/orphan.md: no capability group names the rule',
-            f'{rules}/orphan.md: name brave/good is also {rules}/good.md',
+            f'{rules}/orphan.md: name crux/good is also {rules}/good.md',
             'docs/knowledge_base/rules/y/new.md: no capability group names',
         ):
             self.assertIn(expected, text)

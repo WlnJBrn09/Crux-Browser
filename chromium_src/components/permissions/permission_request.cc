@@ -12,57 +12,57 @@
 #include "base/containers/fixed_flat_set.h"
 #include "base/notreached.h"
 #include "build/build_config.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/strings/grit/components_strings.h"
 #include "third_party/widevine/cdm/buildflags.h"
 
 #define PermissionRequest PermissionRequest_ChromiumImpl
 #define IsDuplicateOf IsDuplicateOf_ChromiumImpl
 
-// `kWidevine` and `kBraveOnDeviceSpeechModel` are handled by an override in
-// their own `PermissionRequest` subclass and the Brave Ethereum/Solana
+// `kWidevine` and `kCruxOnDeviceSpeechModel` are handled by an override in
+// their own `PermissionRequest` subclass and the Crux Ethereum/Solana
 // permission has its own permission request prompt.
 #if BUILDFLAG(IS_ANDROID)
 // CHROMIUM_SRC_INTERNAL_USE
-#define BRAVE_ENUM_ITEMS_FOR_SWITCH            \
-  case RequestType::kBraveEthereum:            \
-  case RequestType::kBraveSolana:              \
-  case RequestType::kBraveCardano:             \
-  case RequestType::kBravePolkadot:            \
+#define CRUX_ENUM_ITEMS_FOR_SWITCH            \
+  case RequestType::kCruxEthereum:            \
+  case RequestType::kCruxSolana:              \
+  case RequestType::kCruxCardano:             \
+  case RequestType::kCruxPolkadot:            \
   case RequestType::kWidevine:                 \
-  case RequestType::kBraveOnDeviceSpeechModel: \
+  case RequestType::kCruxOnDeviceSpeechModel: \
     NOTREACHED();
 #else
 // CHROMIUM_SRC_INTERNAL_USE
-#define BRAVE_ENUM_ITEMS_FOR_SWITCH            \
-  case RequestType::kBraveEthereum:            \
-  case RequestType::kBraveSolana:              \
-  case RequestType::kBraveCardano:             \
-  case RequestType::kBravePolkadot:            \
+#define CRUX_ENUM_ITEMS_FOR_SWITCH            \
+  case RequestType::kCruxEthereum:            \
+  case RequestType::kCruxSolana:              \
+  case RequestType::kCruxCardano:             \
+  case RequestType::kCruxPolkadot:            \
   case RequestType::kWidevine:                 \
-  case RequestType::kBraveOnDeviceSpeechModel: \
+  case RequestType::kCruxOnDeviceSpeechModel: \
     NOTREACHED();
 #endif
 
 // For permission strings that we also need on Android, we need to use
 // a string that has a placeholder ($1) in it.
 // CHROMIUM_SRC_INTERNAL_USE
-#define BRAVE_ENUM_ITEMS_FOR_SWITCH_DESKTOP              \
-  BRAVE_ENUM_ITEMS_FOR_SWITCH                            \
-  case RequestType::kBraveGoogleSignInPermission:        \
+#define CRUX_ENUM_ITEMS_FOR_SWITCH_DESKTOP              \
+  CRUX_ENUM_ITEMS_FOR_SWITCH                            \
+  case RequestType::kCruxGoogleSignInPermission:        \
     message_id = IDS_GOOGLE_SIGN_IN_PERMISSION_FRAGMENT; \
     break;                                               \
-  case RequestType::kBraveOpenAIChat:                    \
+  case RequestType::kCruxOpenAIChat:                    \
     message_id = IDS_OPEN_AI_CHAT_PERMISSION_FRAGMENT;   \
     break;
 
 // CHROMIUM_SRC_INTERNAL_USE
-#define BRAVE_ENUM_ITEMS_FOR_SWITCH_ANDROID       \
-  BRAVE_ENUM_ITEMS_FOR_SWITCH                     \
-  case RequestType::kBraveGoogleSignInPermission: \
+#define CRUX_ENUM_ITEMS_FOR_SWITCH_ANDROID       \
+  CRUX_ENUM_ITEMS_FOR_SWITCH                     \
+  case RequestType::kCruxGoogleSignInPermission: \
     message_id = IDS_GOOGLE_SIGN_IN_INFOBAR_TEXT; \
     break;                                        \
-  case RequestType::kBraveOpenAIChat:             \
+  case RequestType::kCruxOpenAIChat:             \
     message_id = IDS_OPEN_AI_CHAT_INFOBAR_TEXT;   \
     break;
 
@@ -81,22 +81,22 @@ const unsigned int IDS_VR_PERMISSION_FRAGMENT_OVERRIDE =
 #define IDS_VR_INFOBAR_TEXT     \
   IDS_VR_INFOBAR_TEXT_OVERRIDE; \
   break;                        \
-  BRAVE_ENUM_ITEMS_FOR_SWITCH_ANDROID
+  CRUX_ENUM_ITEMS_FOR_SWITCH_ANDROID
 #else
 // For PermissionRequest::GetMessageTextFragment
 #undef IDS_VR_PERMISSION_FRAGMENT
 #define IDS_VR_PERMISSION_FRAGMENT     \
   IDS_VR_PERMISSION_FRAGMENT_OVERRIDE; \
   break;                               \
-  BRAVE_ENUM_ITEMS_FOR_SWITCH_DESKTOP
+  CRUX_ENUM_ITEMS_FOR_SWITCH_DESKTOP
 #endif
 
 #include <components/permissions/permission_request.cc>
 #undef IDS_VR_INFOBAR_TEXT
 #undef IDS_VR_PERMISSION_FRAGMENT
-#undef BRAVE_ENUM_ITEMS_FOR_SWITCH_ANDROID
-#undef BRAVE_ENUM_ITEMS_FOR_SWITCH_DESKTOP
-#undef BRAVE_ENUM_ITEMS_FOR_SWITCH
+#undef CRUX_ENUM_ITEMS_FOR_SWITCH_ANDROID
+#undef CRUX_ENUM_ITEMS_FOR_SWITCH_DESKTOP
+#undef CRUX_ENUM_ITEMS_FOR_SWITCH
 #undef IsDuplicateOf
 #undef PermissionRequest
 
@@ -150,7 +150,7 @@ PermissionRequest::GetDialogAnnotatedMessageText(
 bool PermissionRequest::SupportsLifetime() const {
   static constexpr auto kExcludedTypes = base::MakeFixedFlatSet<RequestType>(
       {RequestType::kDiskQuota, RequestType::kMultipleDownloads,
-       RequestType::kBraveOnDeviceSpeechModel,
+       RequestType::kCruxOnDeviceSpeechModel,
 #if BUILDFLAG(IS_ANDROID)
        RequestType::kProtectedMediaIdentifier,
 #else

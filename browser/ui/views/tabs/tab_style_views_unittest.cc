@@ -9,7 +9,7 @@
 #include <vector>
 
 #include "base/memory/raw_ptr.h"
-#include "brave/browser/ui/views/tabs/brave_tab.h"
+#include "crux/browser/ui/views/tabs/crux_tab.h"
 #include "chrome/browser/ui/layout_constants.h"
 #include "chrome/browser/ui/views/tabs/fake_tab_slot_controller.h"
 #include "chrome/test/views/chrome_views_test_base.h"
@@ -47,10 +47,10 @@ class TestTabSlotController : public FakeTabSlotController {
 // CalculateTargetColors() because IsHovering() is not part of the public
 // TabStyleViews interface. We test the observable effect of IsHovering() on
 // tab background colors rather than calling the method directly.
-class BraveTabStyleIsHoveringTest : public ChromeViewsTestBase {
+class CruxTabStyleIsHoveringTest : public ChromeViewsTestBase {
  public:
-  BraveTabStyleIsHoveringTest() = default;
-  ~BraveTabStyleIsHoveringTest() override = default;
+  CruxTabStyleIsHoveringTest() = default;
+  ~CruxTabStyleIsHoveringTest() override = default;
 
   void SetUp() override {
     ChromeViewsTestBase::SetUp();
@@ -73,7 +73,7 @@ class BraveTabStyleIsHoveringTest : public ChromeViewsTestBase {
   // Creates a tab and adds it to the container for testing.
   Tab* CreateTab(int id) {
     auto tab =
-        std::make_unique<BraveTab>(tabs::TabHandle(id), controller_.get());
+        std::make_unique<CruxTab>(tabs::TabHandle(id), controller_.get());
     return container_->AddChildView(std::move(tab));
   }
 
@@ -108,7 +108,7 @@ class BraveTabStyleIsHoveringTest : public ChromeViewsTestBase {
 
 // Verifies that hovering a single tab changes its background color and
 // un-hovering returns it to the original color.
-TEST_F(BraveTabStyleIsHoveringTest, IsHovering_SingleTab) {
+TEST_F(CruxTabStyleIsHoveringTest, IsHovering_SingleTab) {
   Tab* tab = CreateTab(1);
 
   // Tab is not hovered by default.
@@ -142,7 +142,7 @@ TEST_F(BraveTabStyleIsHoveringTest, IsHovering_SingleTab) {
 }
 
 // Verifies that split tabs use transparent background when neither is hovered.
-TEST_F(BraveTabStyleIsHoveringTest, IsHovering_SplitTabs_NeitherHovered) {
+TEST_F(CruxTabStyleIsHoveringTest, IsHovering_SplitTabs_NeitherHovered) {
   Tab* tab1 = CreateTab(1);
   Tab* tab2 = CreateTab(2);
 
@@ -170,8 +170,8 @@ TEST_F(BraveTabStyleIsHoveringTest, IsHovering_SplitTabs_NeitherHovered) {
 }
 
 // Verifies that when hovering the second tab in a split, only that tab's
-// color changes (Brave behavior - not both tabs like upstream).
-TEST_F(BraveTabStyleIsHoveringTest, IsHovering_SplitTabs_SecondTabHovered) {
+// color changes (Crux behavior - not both tabs like upstream).
+TEST_F(CruxTabStyleIsHoveringTest, IsHovering_SplitTabs_SecondTabHovered) {
   Tab* tab1 = CreateTab(1);
   Tab* tab2 = CreateTab(2);
 
@@ -208,7 +208,7 @@ TEST_F(BraveTabStyleIsHoveringTest, IsHovering_SplitTabs_SecondTabHovered) {
 
 // Verifies that when moving hover between split tabs, colors update correctly
 // so only the currently hovered tab has the hover color.
-TEST_F(BraveTabStyleIsHoveringTest, IsHovering_SplitTabs_HoverTransition) {
+TEST_F(CruxTabStyleIsHoveringTest, IsHovering_SplitTabs_HoverTransition) {
   Tab* tab1 = CreateTab(1);
   Tab* tab2 = CreateTab(2);
 

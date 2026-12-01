@@ -5,7 +5,7 @@
 
 #include "chrome/browser/privacy_sandbox/privacy_sandbox_settings_factory.h"
 
-#include "brave/components/privacy_sandbox/brave_privacy_sandbox_settings.h"
+#include "crux/components/privacy_sandbox/crux_privacy_sandbox_settings.h"
 
 #define BuildServiceInstanceForBrowserContext \
   BuildServiceInstanceForBrowserContext_ChromiumImpl
@@ -17,7 +17,7 @@ PrivacySandboxSettingsFactory::BuildServiceInstanceForBrowserContext(
     content::BrowserContext* context) const {
   Profile* profile = Profile::FromBrowserContext(context);
 
-  return std::make_unique<BravePrivacySandboxSettings>(
+  return std::make_unique<CruxPrivacySandboxSettings>(
       nullptr /*host_content_settings_map*/, nullptr /*cookie_settings*/,
       profile->GetPrefs());
 }

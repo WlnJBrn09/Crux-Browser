@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/ollama/ollama_model_fetcher.h"
+#include "crux/components/ai_chat/core/browser/ollama/ollama_model_fetcher.h"
 
 #include <memory>
 #include <string>
@@ -13,9 +13,9 @@
 #include "base/test/gmock_callback_support.h"
 #include "base/test/run_until.h"
 #include "base/test/task_environment.h"
-#include "brave/components/ai_chat/core/browser/model_service.h"
-#include "brave/components/ai_chat/core/common/mojom/ollama.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/browser/model_service.h"
+#include "crux/components/ai_chat/core/common/mojom/ollama.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
 #include "components/os_crypt/async/browser/os_crypt_async.h"
 #include "components/os_crypt/async/browser/test_utils.h"
 #include "components/sync_preferences/testing_pref_service_syncable.h"
@@ -229,7 +229,7 @@ TEST_F(OllamaModelFetcherTest, PrefChangeTriggersModelFetch) {
       .WillOnce(base::test::RunOnceCallback<1>(details));
 
   // Enable Ollama fetching - this will trigger FetchModels
-  pref_service()->SetBoolean(prefs::kBraveAIChatOllamaFetchEnabled, true);
+  pref_service()->SetBoolean(prefs::kCruxAIChatOllamaFetchEnabled, true);
 
   EXPECT_TRUE(base::test::RunUntil([&]() {
     return model_service()->GetModels().size() == initial_count + 2;
@@ -251,7 +251,7 @@ TEST_F(OllamaModelFetcherTest, PrefChangeDoesntTriggersRemove) {
   EXPECT_CALL(*mock_delegate(), ShowModel("mistral:latest", _))
       .WillOnce(base::test::RunOnceCallback<1>(details));
 
-  pref_service()->SetBoolean(prefs::kBraveAIChatOllamaFetchEnabled, true);
+  pref_service()->SetBoolean(prefs::kCruxAIChatOllamaFetchEnabled, true);
 
   EXPECT_TRUE(base::test::RunUntil([&]() {
     const auto& models = model_service()->GetModels();
@@ -267,7 +267,7 @@ TEST_F(OllamaModelFetcherTest, PrefChangeDoesntTriggersRemove) {
   }));
 
   // Disable Ollama fetching
-  pref_service()->SetBoolean(prefs::kBraveAIChatOllamaFetchEnabled, false);
+  pref_service()->SetBoolean(prefs::kCruxAIChatOllamaFetchEnabled, false);
 
   EXPECT_TRUE(base::test::RunUntil([&]() {
     const auto& models = model_service()->GetModels();

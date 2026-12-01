@@ -37,7 +37,7 @@
 <translation id="2327492829706409234">Activer l'application</translation>
 <translation id="2350172092385603347">Localisation utilisée, mais les paramètres régionaux par défaut (default_locale) n'ont pas été indiqués dans le manifeste. </translation>
 <translation id="2576842806987913196">Un autre fichier CRX portant le même nom existe déjà.</translation>
-<translation id="8808478386290700967">Brave Web Store</translation>
+<translation id="8808478386290700967">Crux Web Store</translation>
 <translation id="2678063897982469759">Réactiver</translation>
 <translation id="2743583586211388067">L'accès à cette extension est bloqué en vertu de la règle de votre organisation sur les risques liés aux extensions.</translation>
 <translation id="2766161002040448006">Demander à l'un des parents</translation>
@@ -51,7 +51,7 @@
 <translation id="3144135466825225871">Échec lors du remplacement du fichier CRX. Vérifiez qu'il n'est pas en cours d'utilisation.</translation>
 <translation id="3163201441334626963">Produit inconnu <ph name="PRODUCT_ID"/> du fournisseur <ph name="VENDOR_ID"/></translation>
 <translation id="3174723475300476613">L'accès à cette extension est bloqué par votre organisation.</translation>
-<translation id="3242289508736283383">L'appli dont le fichier manifeste comporte un attribut "kiosk_only" doit être installée en mode Kiosque pour Brave OS</translation>
+<translation id="3242289508736283383">L'appli dont le fichier manifeste comporte un attribut "kiosk_only" doit être installée en mode Kiosque pour Crux OS</translation>
 <translation id="3364986687961713424">Message de votre administrateur : <ph name="ADMIN_MESSAGE"/></translation>
 <translation id="3393440416772303020"><ph name="PRODUCT_NAME"/> (numéro de série : <ph name="SERIAL_NUMBER"/>)</translation>
 <translation id="3466070586188012397"><ph name="PRODUCT_NAME"/> du fournisseur <ph name="VENDOR_ID"/> (numéro de série : <ph name="SERIAL_NUMBER"/>)</translation>
@@ -123,7 +123,7 @@
 <translation id="8047248493720652249">Échec de l'attribution du nom "<ph name="ATTEMPTED_FILENAME"/>" au fichier téléchargé via l'extension, car un nom de fichier différent, "<ph name="ACTUAL_FILENAME"/>", a été attribué via une autre extension (<ph name="EXTENSION_NAME"/>).</translation>
 <translation id="5020222997502215330">Crux a signalé l'extension <ph name="EXTENSION_NAME"/> comme malveillante et a bloqué son installation</translation>
 <translation id="8284835137979141223"><ph name="PRODUCT_NAME"/> de <ph name="VENDOR_NAME"/></translation>
-<translation id="8353683614194668312">Cette extension Brave peut :</translation>
+<translation id="8353683614194668312">Cette extension Crux peut :</translation>
 <translation id="8517576857589387417">Fichier manifeste absent ou illisible</translation>
 <translation id="8565650234829130278">Tentative de passage à une version antérieure de l'application.</translation>
 <translation id="8621383749470166852">Impossible de charger le fichier "<ph name="RELATIVE_PATH"/>" pour le script de contenu. Les scripts de contenu ne peuvent être chargés qu'à partir de fichiers JavaScript compatibles, tels que les fichiers .js.</translation>

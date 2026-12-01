@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |-
-      Square off the extension corner in HorizontalTabStyleViews::GetPath, so Brave
+      Square off the extension corner in HorizontalTabStyleViews::GetPath, so Crux
       tabs don't carry upstream's rounded extension.
     regex:
       re_pattern:

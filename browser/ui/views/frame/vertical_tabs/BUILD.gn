@@ -3,7 +3,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-import("//brave/components/tabs//buildflags/buildflags.gni")
+import("//crux/components/tabs//buildflags/buildflags.gni")
 import("//build/config/ozone.gni")
 import("//build/config/ui.gni")
 
@@ -20,19 +20,19 @@ source_set("vertical_tabs") {
   }
 
   public_deps = [
-    "//brave/browser/ui/focus_mode",
+    "//crux/browser/ui/focus_mode",
     "//chrome/browser/ui/views/frame:horizontal_tab_strip_region_view",
   ]
 
   deps = [
     "//base",
-    "//brave/app/vector_icons",
-    "//brave/browser/ui:brave_tab_prefs",
-    "//brave/browser/ui:ui_features",
-    "//brave/browser/ui/tabs:tabs_public",
-    "//brave/browser/ui/views/frame",
-    "//brave/components/constants",
-    "//brave/components/vector_icons",
+    "//crux/app/vector_icons",
+    "//crux/browser/ui:crux_tab_prefs",
+    "//crux/browser/ui:ui_features",
+    "//crux/browser/ui/tabs:tabs_public",
+    "//crux/browser/ui/views/frame",
+    "//crux/components/constants",
+    "//crux/components/vector_icons",
     "//chrome/app:command_ids",
     "//chrome/browser/profiles",
     "//chrome/browser/themes",
@@ -62,16 +62,16 @@ source_set("browser_tests") {
   deps = [
     ":vertical_tabs",
     "//base/i18n:test_support",
-    "//brave/browser:brave_browser_features",
-    "//brave/browser/ui",
-    "//brave/browser/ui:brave_tab_prefs",
-    "//brave/browser/ui/tabs:tab_menu",
-    "//brave/browser/ui/tabs:tab_strip",
-    "//brave/browser/ui/tabs:tabs_public",
-    "//brave/browser/ui/views/frame",
-    "//brave/browser/ui/views/sidebar",
-    "//brave/components/sidebar/browser",
-    "//brave/components/tabs",
+    "//crux/browser:crux_browser_features",
+    "//crux/browser/ui",
+    "//crux/browser/ui:crux_tab_prefs",
+    "//crux/browser/ui/tabs:tab_menu",
+    "//crux/browser/ui/tabs:tab_strip",
+    "//crux/browser/ui/tabs:tabs_public",
+    "//crux/browser/ui/views/frame",
+    "//crux/browser/ui/views/sidebar",
+    "//crux/components/sidebar/browser",
+    "//crux/components/tabs",
     "//cc/paint",
     "//chrome/browser",
     "//chrome/browser/tab_group_sync:factories",
@@ -119,12 +119,12 @@ source_set("browser_tests") {
     ]
   }
 
-  if (enable_brave_tree_tabs) {
+  if (enable_crux_tree_tabs) {
     sources += [ "upstream_tree_tabs_browsertest.cc" ]
     deps += [
-      "//brave/app:brave_generated_resources_grit",
-      "//brave/browser/ui/tabs:tree_tab",
-      "//brave/browser/ui/views/tabs:tree_tab_view_utils",
+      "//crux/app:crux_generated_resources_grit",
+      "//crux/browser/ui/tabs:tree_tab",
+      "//crux/browser/ui/views/tabs:tree_tab_view_utils",
     ]
   }
 }
@@ -137,11 +137,11 @@ source_set("interactive_ui_tests") {
 
   deps = [
     ":vertical_tabs",
-    "//brave/browser:brave_browser_features",
-    "//brave/browser/ui",
-    "//brave/browser/ui:brave_tab_prefs",
-    "//brave/browser/ui/tabs:tabs_public",
-    "//brave/browser/ui/views/frame",
+    "//crux/browser:crux_browser_features",
+    "//crux/browser/ui",
+    "//crux/browser/ui:crux_tab_prefs",
+    "//crux/browser/ui/tabs:tabs_public",
+    "//crux/browser/ui/views/frame",
     "//chrome/browser",
     "//chrome/browser/ui/exclusive_access",
     "//chrome/browser/ui/views/toolbar",

@@ -24,7 +24,7 @@ substitutions:
       class_name: BrowserProcessImpl
       method_name: PostDestroyThreads
 
-  - description: 'Friend BraveBrowserProcessImpl'
+  - description: 'Friend CruxBrowserProcessImpl'
     add_friend:
       class_name: BrowserProcessImpl
-      friend_type: class BraveBrowserProcessImpl
+      friend_type: class CruxBrowserProcessImpl

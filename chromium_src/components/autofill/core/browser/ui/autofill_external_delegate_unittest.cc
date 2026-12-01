@@ -8,18 +8,18 @@
 namespace autofill {
 namespace {
 
-class BraveMockAutofillClient : public MockAutofillClient {
+class CruxMockAutofillClient : public MockAutofillClient {
  public:
   MOCK_METHOD(bool,
-              BraveHandleSuggestion,
+              CruxHandleSuggestion,
               (const Suggestion&, const FieldGlobalId&),
               (override));
 };
 
-class BraveAutofillExternalDelegateTest
+class CruxAutofillExternalDelegateTest
     : public testing::Test,
       public WithTestAutofillClientDriverManager<
-          NiceMock<BraveMockAutofillClient>,
+          NiceMock<CruxMockAutofillClient>,
           NiceMock<MockAutofillDriver>,
           NiceMock<MockBrowserAutofillManager>,
           MockPaymentsAutofillClient> {
@@ -41,9 +41,9 @@ class BraveAutofillExternalDelegateTest
   test::AutofillUnitTestEnvironment autofill_test_environment_;
 };
 
-// The email alias bubble is anchored on the field Brave gets here, which must
+// The email alias bubble is anchored on the field Crux gets here, which must
 // be the field the suggestion was accepted on, not the last queried one.
-TEST_F(BraveAutofillExternalDelegateTest, HandleSuggestionGetsAcceptedField) {
+TEST_F(CruxAutofillExternalDelegateTest, HandleSuggestionGetsAcceptedField) {
   FormData form = test::GetFormData(
       {.fields = {{.role = EMAIL_ADDRESS}, {.role = EMAIL_ADDRESS}}});
   autofill_manager().OnFormsSeen({form}, {},
@@ -52,7 +52,7 @@ TEST_F(BraveAutofillExternalDelegateTest, HandleSuggestionGetsAcceptedField) {
                               kDefaultSuggestionTriggerSource);
 
   const FieldGlobalId accepted_field_id = form.fields()[1].global_id();
-  EXPECT_CALL(autofill_client(), BraveHandleSuggestion(_, accepted_field_id))
+  EXPECT_CALL(autofill_client(), CruxHandleSuggestion(_, accepted_field_id))
       .WillOnce(Return(true));
   external_delegate().DidAcceptSuggestion(
       Suggestion(u"alias@example.com", SuggestionType::kAddressEntry),

@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_SESSION_CRASHED_BUBBLE_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_SESSION_CRASHED_BUBBLE_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_SESSION_CRASHED_BUBBLE_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_SESSION_CRASHED_BUBBLE_H_
 
 #include <chrome/browser/ui/session_crashed_bubble.h>  // IWYU pragma: export
 
 // Shows the crash report permission dialog instead, when it's due; that dialog
 // shows the session crashed bubble once it closes.
-void ShowSessionCrashedBubbleIfNotOffTheRecordProfileBrave(
+void ShowSessionCrashedBubbleIfNotOffTheRecordProfileCrux(
     BrowserWindowInterface* browser,
     bool skip_tab_checking);
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_SESSION_CRASHED_BUBBLE_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_SESSION_CRASHED_BUBBLE_H_

@@ -7,18 +7,18 @@ import {
   RegisterPolymerTemplateModifications,
   RegisterPolymerPrototypeModification,
   html
-} from 'chrome://resources/brave/polymer_overriding.js'
+} from 'chrome://resources/crux/polymer_overriding.js'
 import { loadTimeData } from "../i18n_setup.js"
 import { pageVisibility } from './page_visibility.js'
 import '../site_settings/site_settings_autoplay.js'
-// <if expr="enable_brave_wallet">
+// <if expr="enable_crux_wallet">
 import '../site_settings/site_settings_cardano.js'
 import '../site_settings/site_settings_ethereum.js'
 import '../site_settings/site_settings_solana.js'
 // </if>
 import '../site_settings/site_settings_google.js'
 import '../site_settings/site_settings_shields.js'
-import '../site_settings/site_settings_brave_ai.js'
+import '../site_settings/site_settings_crux_ai.js'
 import { ContentSettingsTypes } from '../site_settings/constants.js';
 
 RegisterPolymerPrototypeModification({
@@ -34,7 +34,7 @@ RegisterPolymerPrototypeModification({
 
       // <if expr="enable_tor">
       // Add tor view if it should be shown.
-      if (pageVisibility.braveTor) {
+      if (pageVisibility.cruxTor) {
         views.splice(1, 0, 'tor');
       }
       // </if>
@@ -63,20 +63,20 @@ RegisterPolymerTemplateModifications({
 
     // <if expr="enable_tor">
     viewManager.appendChild(html`<template is="dom-if"
-        if="[[showPage_(pageVisibility_.braveTor)]]">
-      <settings-brave-tor-subpage
+        if="[[showPage_(pageVisibility_.cruxTor)]]">
+      <settings-crux-tor-subpage
         id="tor"
         slot="view"
         in-search-mode="[[inSearchMode_]]">
-      </settings-brave-tor-subpage>
+      </settings-crux-tor-subpage>
     </template>`)
     // </if>
 
-    viewManager.appendChild(html`<settings-brave-data-collection-subpage
+    viewManager.appendChild(html`<settings-crux-data-collection-subpage
       id="dataCollection"
       slot="view"
       in-search-mode="[[inSearchMode_]]">
-    </settings-brave-data-collection-subpage>`)
+    </settings-crux-data-collection-subpage>`)
 
     if (loadTimeData.getBoolean('isGoogleSignInFeatureEnabled')) {
       viewManager.appendChild(html`
@@ -99,7 +99,7 @@ RegisterPolymerTemplateModifications({
           routes_.SITE_SETTINGS_SHIELDS_STATUS, currentRoute,
           inSearchMode)]]" update-when-false>
         <site-settings-shields-page
-            id="${ContentSettingsTypes.BRAVE_SHIELDS}"
+            id="${ContentSettingsTypes.CRUX_SHIELDS}"
             route-path$="[[routes_.SITE_SETTINGS_SHIELDS_STATUS.path]]"
             data-parent-view-id="privacy"
             slot="view"
@@ -123,25 +123,25 @@ RegisterPolymerTemplateModifications({
     `)
 
     // <if expr="enable_ai_chat">
-    if (loadTimeData.getBoolean('isOpenAIChatFromBraveSearchEnabled')) {
+    if (loadTimeData.getBoolean('isOpenAIChatFromCruxSearchEnabled')) {
       viewManager.appendChild(html`
         <template is="dom-if" if="[[renderView_(
-                  routes_.SITE_SETTINGS_BRAVE_OPEN_AI_CHAT, currentRoute,
+                  routes_.SITE_SETTINGS_CRUX_OPEN_AI_CHAT, currentRoute,
                   inSearchMode)]]" update-when-false>
-          <site-settings-brave-ai-page
-            id=${ContentSettingsTypes.BRAVE_OPEN_AI_CHAT}
-            route-path$="[[routes_.SITE_SETTINGS_BRAVE_OPEN_AI_CHAT.path]]" 
+          <site-settings-crux-ai-page
+            id=${ContentSettingsTypes.CRUX_OPEN_AI_CHAT}
+            route-path$="[[routes_.SITE_SETTINGS_CRUX_OPEN_AI_CHAT.path]]" 
             data-parent-view-id="privacy"
             slot="view"
             in-search-mode="[[inSearchMode_]]">
-          </site-settings-brave-ai-page>
+          </site-settings-crux-ai-page>
         </template>
       `)
     }
     // </if>
 
-    // <if expr="enable_brave_wallet">
-    if (loadTimeData.getBoolean('isBraveWalletAllowed')) {
+    // <if expr="enable_crux_wallet">
+    if (loadTimeData.getBoolean('isCruxWalletAllowed')) {
       viewManager.appendChild(html`
         <template is="dom-if" if="[[renderView_(
             routes_.SITE_SETTINGS_ETHEREUM, currentRoute,

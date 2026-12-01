@@ -76,15 +76,15 @@ export default (program) =>
       // binaries that include the symbols that are instrumented to generate a report
       // Weirdly it appears that the json export is unaffected.
       // We probably want to use gcov / genhtml instead of llvm-cov
-      // For now - if we can - only use brave_browser_tests binary
+      // For now - if we can - only use crux_browser_tests binary
       // since it will have the most amount of symbols to generate the report.
       // It will still include coverage information of code paths of other test suites
-      // as long as their symbols are present in the brave_browser_test binary
+      // as long as their symbols are present in the crux_browser_test binary
       const hasBBT = allTestSuites.find((x) =>
-        x.includes('brave_browser_tests'),
+        x.includes('crux_browser_tests'),
       )
       const testSuites = hasBBT
-        ? [`${config.outputDir}/brave_browser_tests`]
+        ? [`${config.outputDir}/crux_browser_tests`]
         : allTestSuites
 
       if (!recordings.length) {

@@ -259,7 +259,7 @@
 <translation id="1422930527989633628">Ойролцоох Bluetooth төхөөрөмжүүдийг илрүүлэхийг хүсэх боломжтой</translation>
 <translation id="142559998533702194">Байршуулж чадсангүй</translation>
 <translation id="1426410128494586442">Тийм</translation>
-<translation id="1899961398372446111">Brave хөтөч эмзэг мэдээлэл харуулахаар оролдож байна</translation>
+<translation id="1899961398372446111">Crux хөтөч эмзэг мэдээлэл харуулахаар оролдож байна</translation>
 <translation id="1428146450423315676">Гарах цаасыг зэрэгцүүлэх тавцан 7</translation>
 <translation id="142858679511221695">Үүлний хэрэглэгч</translation>
 <translation id="1429080515485835353">Өөрөө наалддаг хальс</translation>
@@ -367,7 +367,7 @@
 <translation id="1611854593425834707">Дамжуулах төхөөрөмжийн жагсаалтыг хаана уу</translation>
 <translation id="1615178538289490617"><ph name="PORT_NAME"/>-н хандалтыг цуцлах</translation>
 <translation id="1615402009686901181">Администраторын бодлого нь нууцлалтай контентыг харагдаж байх үед дэлгэцийн зураг авахыг идэвхгүй болгодог</translation>
-<translation id="5716510827141729993">Энэ хуудасны талаар Brave Хайлтаас асуух</translation>
+<translation id="3898332460588192060">Энэ хуудасны талаар Crux Хайлтаас асуух</translation>
 <translation id="1619007254056372606">Төхөөрөмж дээрх сайтын өгөгдлийг удирдах</translation>
 <translation id="1619648179761984213"><ph name="USER_DISPLAY_NAME"/> таб хассан</translation>
 <translation id="1620510694547887537">Камер</translation>
@@ -467,7 +467,7 @@
 <translation id="1778646502362731194">JIS B0</translation>
 <translation id="1784449499499574899">Миний имэйлийг богиносгоно уу</translation>
 <translation id="1785118555253503473">Веб аппликэйшнүүдийг суулгах уу?</translation>
-<translation id="1791044335740781449">Brave Драйвт файл байршуулж байна</translation>
+<translation id="1791044335740781449">Crux Драйвт файл байршуулж байна</translation>
 <translation id="7671616446794359218"><ph name="MANAGE_GOOGLE_ACCOUNT_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Crux Бүртгэлийнхээ мэдээлэл, нууцлал болон аюулгүй байдлыг удирдахын тулд эхлээд Tab, дараа нь Enter дээр дарна уу</translation>
 <translation id="1793631236004319016">Хамгийн сүүлд <ph name="NUM_HOURS_MINUTES_SECONDS"/>-н өмнө ашигласан</translation>
 <translation id="1798447301915465742"><ph name="MULTIPLE_ACTIONS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, олон үйлдэл хийх боломжтой, үйлдэл хооронд шилжихийн тулд Таб дээр дарна уу</translation>
@@ -483,7 +483,7 @@
 <translation id="180757923930449935">(64-bit emulated)</translation>
 <translation id="180991881384371158">Таны Карт баталгаажуулалтын код нь картын тань ар талд байдаг. Энэ нь гарын үсгийн нүдний баруун дээд талд байх сүүлийн 3 орон юм.</translation>
 <translation id="1810391395243432441">Дэлгэцийн түгжээгээрээ нууц үгээ хамгаалах</translation>
-<translation id="7568195494933907255">Картаа хадгалсан үед илүү хурдан төлөөрэй. Картын мэдээллийг таны төхөөрөмж дээр Brave-д хадгалдаг.</translation>
+<translation id="7568195494933907255">Картаа хадгалсан үед илүү хурдан төлөөрэй. Картын мэдээллийг таны төхөөрөмж дээр Crux-д хадгалдаг.</translation>
 <translation id="1812527064848182527">газрын гадаргуу</translation>
 <translation id="18139523105317219">EDI Талын нэр</translation>
 <translation id="1816436748874040213">Хуваалцсан табуудыг гүйлгэж, томруулахыг хүсэх боломжтой</translation>
@@ -576,7 +576,7 @@
 <translation id="1978555033938440688">Жижиг программын хувилбар</translation>
 <translation id="1979156660928743046">Медиагийн мэдээлэл</translation>
 <translation id="1980625250417123895">Надтай хамт санаа уралдуулна уу</translation>
-<translation id="8152900367508796729">Таны хайлт, хамгийн сайн таарах илэрц, хуудасных нь агуулгыг Brave-д илгээдэг. Үүнийг ХОУ-ыг сайжруулахын тулд хянагч хүн ашиглахгүй. Танай байгууллага хүссэн үедээ эдгээр тохиргоог өөрчилж болзошгүй.</translation>
+<translation id="8152900367508796729">Таны хайлт, хамгийн сайн таарах илэрц, хуудасных нь агуулгыг Crux-д илгээдэг. Үүнийг ХОУ-ыг сайжруулахын тулд хянагч хүн ашиглахгүй. Танай байгууллага хүссэн үедээ эдгээр тохиргоог өөрчилж болзошгүй.</translation>
 <translation id="1988881251331415125">Хэрэв алдаагүй, зөв бичсэн бол <ph name="BEGIN_LINK"/>Холболтын оношилгоог ажиллуулж үзнэ үү<ph name="END_LINK"/>.</translation>
 <translation id="1991370806334788445">Гуравдагч талын күүкинүүдийг зөвшөөрч үзнэ үү. Ингэснээр үзэх үеийн хамгаалалт багасах ч сайтын онцлогууд хэвийн ажиллах магадлал нэмэгдэнэ.</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -903,7 +903,7 @@
 <translation id="251033673027346551"><ph name="BEGIN_LINK"/>Өгөгдөл, нууцлалын сонголтыг<ph name="END_LINK"/> удирдахын тулд Google Wallet-д зочилно уу.</translation>
 <translation id="2512101340618156538">Зөвшөөрөөгүй (өгөгдмөл)</translation>
 <translation id="4242019586733557890">Crux-г өгөгдмөл хөтчийн товчлуур болгон тохируулах, iOS-н тохиргоонд Crux-г системийн өгөгдмөл хөтөч болгон тохируулахын тулд Enter дээр дарна уу</translation>
-<translation id="4720335700993112610">Таны Brave Бүртгэл <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> дээр таны <ph name="BEGIN_LINK_GAA"/>Gemini-тай харилцдаг аппын үйл ажиллагаа<ph name="END_LINK_GAA"/> дахь автомат хөтчийн зочлол зэрэг хөтчийн түүхийн өөр хэлбэртэй байж болно.</translation>
+<translation id="4720335700993112610">Таны Crux Бүртгэл <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> дээр таны <ph name="BEGIN_LINK_GAA"/>Gemini-тай харилцдаг аппын үйл ажиллагаа<ph name="END_LINK_GAA"/> дахь автомат хөтчийн зочлол зэрэг хөтчийн түүхийн өөр хэлбэртэй байж болно.</translation>
 <translation id="2515629240566999685">Таны байгаа газрын дохиог шалгаж байна</translation>
 <translation id="2518584823165598232">Энэ карт боломжгүй байна. Карт олгогчтойгоо холбогдоно уу.</translation>
 <translation id="2521385132275182522">Баруун доод буланд үдэх</translation>
@@ -971,7 +971,7 @@
 <translation id="2625385379895617796">Таны цаг түрүүлж явж байна.</translation>
 <translation id="262745152991669301">USB төхөөрөмжүүдэд холбогдохыг хүсэх боломжтой</translation>
 <translation id="2627847595568876492">PDF-с текст задалж байна...</translation>
-<translation id="6484547507342500969">Энэ сервер веб урсгалын шифрлэлтэд Brave, таны системийн тохируулгын итгэмжлээгүй аюулгүй байдлын сертификат ашиглаж байгаа тул <ph name="DOMAIN"/> домэйн болохоо баталж чадсангүй. Энэ нь буруу тохируулга, халдагч таны холболтыг саатуулж байгаагаас үүдсэн байж болзошгүй.</translation>
+<translation id="6484547507342500969">Энэ сервер веб урсгалын шифрлэлтэд Crux, таны системийн тохируулгын итгэмжлээгүй аюулгүй байдлын сертификат ашиглаж байгаа тул <ph name="DOMAIN"/> домэйн болохоо баталж чадсангүй. Энэ нь буруу тохируулга, халдагч таны холболтыг саатуулж байгаагаас үүдсэн байж болзошгүй.</translation>
 <translation id="2628224721443278970">Microsoft OneDrive-т нэвтрэх</translation>
 <translation id="2631059741268498165">Танай администратор энэ төхөөрөмжийг идэвхгүй байхад байршлыг нь тогтоосон. Үүнийг дахин идэвхжүүлсэн бөгөөд ашиглахад бэлэн байна.</translation>
 <translation id="2634124572758952069"><ph name="HOST_NAME"/>-н серверийн IP хаяг олдсонгүй.</translation>
@@ -979,7 +979,7 @@
 <translation id="2638070510549214427">Аюулгүй гэж тэмдэглэх</translation>
 <translation id="2638567100095052009"><ph name="FEATURED_SEARCH_LIST"/> дээрээс хайхын тулд @ гэж шивнэ үү</translation>
 <translation id="2639739919103226564">Статус:</translation>
-<translation id="2644219706149911059">Brave Драйвт байршуулж байна...</translation>
+<translation id="2644219706149911059">Crux Драйвт байршуулж байна...</translation>
 <translation id="2645435784669275700">ChromeOS</translation>
 <translation id="2647086987482648627">Даавуу (хагас гялгар)</translation>
 <translation id="264810637653812429">Тохирох төхөөрөмж олдсонгүй.</translation>
@@ -1041,7 +1041,7 @@
 <translation id="2738771556149464852">Дараа нь биш</translation>
 <translation id="2740531572673183784">OK</translation>
 <translation id="2750602117850059078">{COUNT,plural, =0{Байхгүй}=1{1 ур чадвар}other{# ур чадвар}}</translation>
-<translation id="2757727729385895652">Brave Драйвт <ph name="COUNT"/> файл байршуулж байна</translation>
+<translation id="2757727729385895652">Crux Драйвт <ph name="COUNT"/> файл байршуулж байна</translation>
 <translation id="2759299890026163685">Та дахин оролдохоосоо өмнө тогтвортой интернэт холболттой эсэхээ нягтална уу</translation>
 <translation id="2759825833388495838"><ph name="APP_NAME"/> дээр нууц үгээ оруулна уу</translation>
 <translation id="2760805590727089264">СС / ЖЖ</translation>
@@ -1177,7 +1177,7 @@
 <translation id="3030331669969285614">Эдгээр дарцаг огцом өөрчлөлтөөс сэргийлэх эсвэл түүнийг буцаах бөгөөд зөвхөн хязгаарлагдмал хугацааны турш боломжтой байх болно.</translation>
 <translation id="1164711204843767765">Таны гэрийн хаяг танд илүү хамааралтай Хайлтын илэрц харах, Crux Газрын зураг дахь илүү нарийвчилсан чиглэл авах зэрэг Crux-н үйлчилгээн дээр зүйлсийг хийж гүйцэтгэхэд туслах боломжтой. Та <ph name="BEGIN_LINK"/>өөрийн <ph name="ACCOUNT"/> Crux Бүртгэл<ph name="END_LINK"/> дэх хаягаа засах, устгах боломжтой.</translation>
 <translation id="3033777742142108756">Одоогоор хөдөлгөөн, гэрэл мэдрэгчдийг зөвшөөрсөн</translation>
-<translation id="853276203654056047">Crux дахь Crux Хайлт</translation>
+<translation id="232214647395863915">Crux дахь Crux Хайлт</translation>
 <translation id="3034526003882782781">Гүйлгэж, томруулахыг зөвшөөрсөн</translation>
 <translation id="3037177537145227281">Үнийг хянаж байна</translation>
 <translation id="3037605927509011580">Aw, Snap!</translation>
@@ -1244,7 +1244,7 @@
 <translation id="4830477757371297830">Эдгээр тохиргоог идэвхжүүлж, Crux Бүртгэлийнхээ мэдээллийг ашиглахын тулд автоматаар бөглөх хэсгийн үйлчилгээний тохиргоонд зочилно уу</translation>
 <translation id="3141093262818886744">Ямар ч байсан нээх</translation>
 <translation id="3141337053413339205">Энэ таб руу сэлгэнэ үү.</translation>
-<translation id="3144458715650412431">Туршилтын бодлогуудыг хэрэглэсэн. Brave://policy/test дээрээс тэдгээрийг шалгаж шинэчилнэ үү. Админы бодлогуудыг хэрэглээгүй.</translation>
+<translation id="3144458715650412431">Туршилтын бодлогуудыг хэрэглэсэн. Crux://policy/test дээрээс тэдгээрийг шалгаж шинэчилнэ үү. Админы бодлогуудыг хэрэглээгүй.</translation>
 <translation id="3145945101586104090">Хариуг шифрлэж чадсангүй</translation>
 <translation id="3150653042067488994">Серверийн түр хугацааны алдаа</translation>
 <translation id="4238461807095247643">Хүснэгт үүсгэх товчлуур, шинэ Crux Хүснэгтийг шуурхай үүсгэхийн тулд идэвхжүүлнэ үү</translation>
@@ -1430,7 +1430,7 @@
 <translation id="3461824795358126837">Тодруулагч</translation>
 <translation id="3462200631372590220">Дэлгэрэнгүй мэдээллийг нуух</translation>
 <translation id="4022994569606205921"><ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Crux-с энэ хуудасны тухай асуухын тулд Enter дээр дарна уу</translation>
-<translation id="3465972433695735758">Энэ PDF-д хандах боломжгүй. Текстийг задалсан, Brave AI-р дэмжсэн</translation>
+<translation id="3465972433695735758">Энэ PDF-д хандах боломжгүй. Текстийг задалсан, Crux AI-р дэмжсэн</translation>
 <translation id="3468054117417088249"><ph name="TAB_SWITCH_SUFFIX"/> одоогоор нээлттэй байна. Нээлттэй таб руу сэлгэхийн тулд эхлээд Tab, дараа нь Enter дээр дарна уу</translation>
 <translation id="3472469028191701821">Шинэ табд нээгдэнэ</translation>
 <translation id="1580571216315407285">Crux-д фонт өөрчлөх товчлуур, Crux-д фонтын хэмжээ болон үсгийн хэлбэрийг өөрчлөхийн тулд идэвхжүүлнэ үү</translation>
@@ -1600,7 +1600,7 @@
 <translation id="3519972404343956940">Crux хөтөч цаашид нууц үгнүүдийг автоматаар бөглөхөд хурууны хээг тань шаардахгүй</translation>
 <translation id="3729811201279509483">Табуудыг гар аргаар нэмэх</translation>
 <translation id="3732370487905329239">Хүргэлтийн тооцоолсон огноо</translation>
-<translation id="8656776619448807468">Brave хөтөч таны эмзэг мэдээллийг <ph name="APP_NAME"/> дээр бөглөхөөр оролдож байна.</translation>
+<translation id="8656776619448807468">Crux хөтөч таны эмзэг мэдээллийг <ph name="APP_NAME"/> дээр бөглөхөөр оролдож байна.</translation>
 <translation id="3738166223076830879">Танай администратор хөтчийг тань удирддаг.</translation>
 <translation id="3739842843727261045">Сайн тэмдэглэгээ нь танд эдгээр илэрц таалагдсан талаарх санал хүсэлтийг илгээнэ</translation>
 <translation id="3740447166056383374">Хуулахаас өмнө шалгах шаардлагатай</translation>
@@ -1786,7 +1786,7 @@
 <translation id="4059523390906550209">Эмзэг өгөгдөл хамгаалах талаар нэмэлт мэдээлэл авна уу</translation>
 <translation id="4060883793524802469">Хүснэгтээс хасах</translation>
 <translation id="4061573458783426621">Скан хийсэн зүйлийг OneDrive-т хадгалах боломжгүй</translation>
-<translation id="7022955130848497285">Brave таныг тохиргоог өөрчлөхөөс өмнө таныг мөн болохыг баталгаажуулахыг хүсэж байна</translation>
+<translation id="7022955130848497285">Crux таныг тохиргоог өөрчлөхөөс өмнө таныг мөн болохыг баталгаажуулахыг хүсэж байна</translation>
 <translation id="4067774859633143413">Бүтэн дэлгэцээс гараад, таталтыг харахын тулд |<ph name="ACCELERATOR"/>|-г удаан дарна уу</translation>
 <translation id="4067947977115446013">Хүчинтэй хаяг нэмэх</translation>
 <translation id="4072486802667267160">Таны захиалгыг боловсруулахад алдаа гарлаa. Дахин оролдоно уу.</translation>
@@ -1843,7 +1843,7 @@
 <translation id="4140905530744469899">Профайлын ID:</translation>
 <translation id="4142935452406587478">Гарах цаасны тавиур 10</translation>
 <translation id="4143568335933115324">Ирэх нисэх буудал</translation>
-<translation id="4147897805161313378">Brave Зураг</translation>
+<translation id="4147897805161313378">Crux Зураг</translation>
 <translation id="4148925816941278100">Американ Эскпресс</translation>
 <translation id="4150099059797363385">Хятад дугтуй #4</translation>
 <translation id="4152318981910038897">{COUNT,plural, =1{Хуудас 1}other{Хуудас {COUNT}}}</translation>
@@ -1877,7 +1877,7 @@
 <translation id="4202554117186904723">Тав дахь хуйлмал</translation>
 <translation id="4203769790323223880">Камерыг зөвшөөрөөгүй</translation>
 <translation id="4203896806696719780"><ph name="BEGIN_LINK"/>Галт хана болон вирусын эсрэг оновчилгоог шалгаж байна<ph name="END_LINK"/></translation>
-<translation id="4207195957038009075">Brave Драйв</translation>
+<translation id="4207195957038009075">Crux Драйв</translation>
 <translation id="4208390505124702064"><ph name="SITE_NAME"/>-г хайх</translation>
 <translation id="4209092469652827314">Том</translation>
 <translation id="4210602799576081649">Баталгаажуулах кодын хугацаа дууссан. Шинэ код хүснэ үү</translation>
@@ -2058,7 +2058,7 @@
 <translation id="4506599922270137252">Системийн админтай холбогдож байна</translation>
 <translation id="4506763601327080673">Тойм ноороглоно уу</translation>
 <translation id="450710068430902550">Админтай хуваалцаж байна</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, энэ хуудсыг Brave Орчуулагчаар орчуулахын тулд эхлээд Таб дээр, дараа нь Enter дарна уу</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, энэ хуудсыг Crux Орчуулагчаар орчуулахын тулд эхлээд Таб дээр, дараа нь Enter дарна уу</translation>
 <translation id="4510703642214459906">Болох газар</translation>
 <translation id="8858345265077415689">Карт, хаягийг Crux болон Crux Бүртгэлээсээ (<ph name="ACCOUNT_EMAIL"/>) харах боломжтой. Та тэдгээрийг <ph name="BEGIN_LINK"/>Тохиргоо<ph name="END_LINK"/> хэсэгт хянах боломжтой.</translation>
 <translation id="451601984112574365">Ногоон 3</translation>
@@ -2125,7 +2125,7 @@
 <translation id="4652266463001779298">Зөвшөөрөөгүй</translation>
 <translation id="4652440160515225514">Энэ сайт бодлого зөрчиж байгаа тул танай байгууллага үүнийг блоклосон.</translation>
 <translation id="4658638640878098064">Зүүн дээд буланд үдэх</translation>
-<translation id="4658801711339831733">Скан хийсэн зүйлийг Brave Драйвт хадгалсан</translation>
+<translation id="4658801711339831733">Скан хийсэн зүйлийг Crux Драйвт хадгалсан</translation>
 <translation id="4660592918803576381">Драйвт нээх</translation>
 <translation id="4660780573807106293">Таны хөдөлгөөн, гэрэл мэдрэгчдийг ашиглахыг хүсэж чадна</translation>
 <translation id="4661010630350489875">Аяллын дугаар</translation>
@@ -2272,7 +2272,7 @@
 <translation id="4881808915112408168">24 x 31.5 инч</translation>
 <translation id="4882314601499260499">Хэрэглэгчийн ямар ч бодлого хэрэгжүүлээгүй. Хэрэглэгчийн бодлого нэмэхийн тулд танай байгууллага <ph name="LINK_BEGIN"/>домэйнийг тань баталгаажуулах<ph name="LINK_END"/> ёстой.</translation>
 <translation id="4885256590493466218">Тооцоо хийхдээ <ph name="CARD_DETAIL"/>-р төлөөрэй</translation>
-<translation id="4300808005160908299">Brave хөтөч таныг тохиргоог өөрчлөхөөс өмнө таныг мөн болохыг баталгаажуулахыг хүсэж байна</translation>
+<translation id="4300808005160908299">Crux хөтөч таныг тохиргоог өөрчлөхөөс өмнө таныг мөн болохыг баталгаажуулахыг хүсэж байна</translation>
 <translation id="4887406273302438710">Windows Hello-н тусламжтай нууц үгнүүдээ хамгаалаарай</translation>
 <translation id="4887435305021446590">Gmail-г нээх</translation>
 <translation id="4887785555357166111">Видеоны фреймийг хадгалах</translation>
@@ -2341,7 +2341,7 @@
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>, сайтын хайлт болон өгөгдмөл хайлтын системээ удирдахын тулд эхлээд tab, дараа нь Enter дээр дарна уу</translation>
 <translation id="4996709766489151157">Холбоо барих мэдээллийг бөглөсөн</translation>
 <translation id="4998950033665438990">Нэг нүүр</translation>
-<translation id="2033688757301422080">Brave Хайлтын ХОУ-ы горим</translation>
+<translation id="2438159095029543373">Crux Хайлтын ХОУ-ы горим</translation>
 <translation id="5001338033791319371">Бүтэн дэлгэцээс гарч, татаж авсан файлыг харахын тулд дээрээс чирээд, буцах товчинд хүрнэ үү</translation>
 <translation id="5001526427543320409">Гуравдагч талын күүки</translation>
 <translation id="5007344584818503324">Хуваалцсан табын бүлгийн үйл ажиллагаа</translation>
@@ -2402,7 +2402,7 @@
 <translation id="5089810972385038852">Муж</translation>
 <translation id="5093232627742069661">Z-нугалаа</translation>
 <translation id="5093417502834168387">Нэвтрэхэд асуудалтай байна уу? Өөр аргаар оролдож үзэх</translation>
-<translation id="4906192414477726331">Энэ сервер нь <ph name="DOMAIN"/>-аа баталж чадсангүй; учир нь энэхүү сертификатыг Brave хүлээн зөвшөөрдөггүй. Энэ нь тохиргоо буруу хийгдсэнээс эсвэл халдагч таны холболтонд саад учруулж байгаагаас шалтгаалж болох юм.</translation>
+<translation id="4906192414477726331">Энэ сервер нь <ph name="DOMAIN"/>-аа баталж чадсангүй; учир нь энэхүү сертификатыг Crux хүлээн зөвшөөрдөггүй. Энэ нь тохиргоо буруу хийгдсэнээс эсвэл халдагч таны холболтонд саад учруулж байгаагаас шалтгаалж болох юм.</translation>
 <translation id="5096066272198024688">Таны мэдээллийг хадгалж байна...</translation>
 <translation id="5097099694988056070">CPU/RAM-н ашиглалт зэрэг төхөөрөмжийн статистик</translation>
 <translation id="5097468150760963273">27 x 39 инч</translation>
@@ -2420,7 +2420,7 @@
 <translation id="5115232566827194440">Хязгаарласан хяналттай зочны сургалтыг дарах механизм</translation>
 <translation id="5115563688576182185">(64-бит)</translation>
 <translation id="5116015291385561204">Эмзэг мэдээллийг автоматаар бөглөхийн тулд өөрийгөө мөн болохыг баталгаажуулна уу</translation>
-<translation id="2995025030822668865">Хажуугийн самбар дахь Brave Хайлт</translation>
+<translation id="6694370391229642074">Хажуугийн самбар дахь Crux Хайлт</translation>
 <translation id="5122786942953798871">Дугтуй (хөвөн)</translation>
 <translation id="5123063207673082822">Амралтын өдөр</translation>
 <translation id="5124797626438336458">"Одоо ав, дараа төл" төлбөрийн хэрэгслийн алдааны дэлгэцийг тал өндрөөр нээсэн.</translation>
@@ -2720,7 +2720,7 @@
 <translation id="5610142619324316209">Холболтыг шалгаж байна</translation>
 <translation id="5610807607761827392">Та карт, хаягийг <ph name="BEGIN_LINK"/>Тохиргоо<ph name="END_LINK"/> хэсэгт удирдах боломжтой.</translation>
 <translation id="5611398002774823980">Бүртгэлд хадгалах</translation>
-<translation id="2012723355262040739">Энэ хуудсыг Brave Орчуулагчаар орчуулах</translation>
+<translation id="970639264920395051">Энэ хуудсыг Crux Орчуулагчаар орчуулах</translation>
 <translation id="5612720917913232150"><ph name="URL"/> таны компьютерийн байршлыг ашиглах хүсэлтэй байна</translation>
 <translation id="5613117810542399920">Тэмдэглэгээг дахин хийсэн</translation>
 <translation id="5613958591683399697"><ph name="ENGINE_NAME"/>-с асуух</translation>
@@ -2878,7 +2878,7 @@
 <translation id="6041757544816602030">Бусад төхөөрөмжөөсөө түүхээ авахын тулд өөрийгөө мөн болохыг баталгаажуулж, түүх, табаа синк хийнэ үү. Та хүссэн үедээ тохиргооноос синк хийхийг зогсоох боломжтой. Crux таны түүхэд тулгуурлан Хайлт болон бусад үйлчилгээг хувийн болгож магадгүй.</translation>
 <translation id="5895138241574237353">Дахин асаах</translation>
 <translation id="5895187275912066135">Гаргасан огноо</translation>
-<translation id="3476147989326158506">Brave эмзэг мэдээлэл харуулахаар оролдож байна</translation>
+<translation id="3476147989326158506">Crux эмзэг мэдээлэл харуулахаар оролдож байна</translation>
 <translation id="5898767305816764989">"Сайн" товч, танд <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/> таалагдсан талаарх санал хүсэлт илгээхийн тулд Enter дарна уу</translation>
 <translation id="5901630391730855834">Шар</translation>
 <translation id="5902204772823742902">Google Wallet-д жолооны үнэмлэхийг аюулгүй нэмэх</translation>
@@ -3014,8 +3014,8 @@
 <translation id="6107864469867367783"><ph name="USER_DISPLAY_NAME"/> бүлгийн нэрийг өөрчилсөн</translation>
 <translation id="6107924765192360631">Бичих зөвлөмж авахын тулд ердөө хэдхэн үг эсвэл анхны нооргоос эхэлнэ үү.</translation>
 <translation id="6108580855199168381">Сертификатын дэлгэрэнгүй</translation>
-<translation id="5539282829066374332">Таны Brave-н хайлтын систем</translation>
-<translation id="1715537866439612181">Таны хайлт, хамгийн сайн таарах илэрц болон тэдгээрийн хуудасны контентыг Brave рүү илгээдэг бөгөөд энэ онцлогийг сайжруулахын тулд тухайн өгөгдлийг хянагч хүмүүс харж магадгүй.</translation>
+<translation id="5539282829066374332">Таны Crux-н хайлтын систем</translation>
+<translation id="1715537866439612181">Таны хайлт, хамгийн сайн таарах илэрц болон тэдгээрийн хуудасны контентыг Crux рүү илгээдэг бөгөөд энэ онцлогийг сайжруулахын тулд тухайн өгөгдлийг хянагч хүмүүс харж магадгүй.</translation>
 <translation id="6111759749003439722">Энэ төхөөрөмж дээрх бусад апп, үйлчилгээнд хандахыг хүсэх боломжтой</translation>
 <translation id="6116338172782435947">Түр санах ойд хуулсан текст, зургийг харах</translation>
 <translation id="2868380139519744269">Бүртгэлийнхээ өгөгдлийг удирдах товч, Crux Бүртгэлдээ Crux-н ямар мэдээллийг хадгалахыг удирдахын тулд идэвхжүүлнэ үү</translation>
@@ -3050,8 +3050,8 @@
 <translation id="6165508094623778733">Нэмэлт мэдээлэл авах</translation>
 <translation id="6167577165590485365">Сүүлд дуудахаар оролдсон:</translation>
 <translation id="6171968084616623939">"<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>" нь хүчинтэй утга биш байна.</translation>
-<translation id="1057223975912338979">Brave таны төлбөрийн мэдээллийг бөглөх боломжтой болохын тулд таныг мөн болохыг баталгаажуулахаар оролдож байна.</translation>
-<translation id="6175423614837252320">Зургийг Brave Драйвт хадгалсан</translation>
+<translation id="1057223975912338979">Crux таны төлбөрийн мэдээллийг бөглөх боломжтой болохын тулд таныг мөн болохыг баталгаажуулахаар оролдож байна.</translation>
+<translation id="6175423614837252320">Зургийг Crux Драйвт хадгалсан</translation>
 <translation id="6176387967264100435">Энэ нь өндөр үнэ юм</translation>
 <translation id="6177128806592000436">Энэ сайтын холболт аюултай байна</translation>
 <translation id="6177531123306197852">Дугтуй C2</translation>
@@ -3074,7 +3074,7 @@
 <translation id="5409983246084597965">Хаягийг Crux-с устгах уу?</translation>
 <translation id="622039917539443112">Зэрэгцээ нугалаа</translation>
 <translation id="6221286101741304627">Бүтэн дэлгэцээс гарахын тулд |<ph name="ACCELERATOR"/>|-г дарна уу</translation>
-<translation id="5286511760116495417">Та энэ картыг Brave Бүртгэлд хадгалахыг хүсэж байна уу?</translation>
+<translation id="5286511760116495417">Та энэ картыг Crux Бүртгэлд хадгалахыг хүсэж байна уу?</translation>
 <translation id="6222527803348563979">Бичгийн цаас</translation>
 <translation id="62231116988543150">Веб аппликэйшнүүдийг суулгах боломжтой байх</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Crux-н тохиргоонд хүртээмжтэй хэрэгслээ хувийн болгохын тулд эхлээд tab, дараа нь Enter дээр дарна уу</translation>
@@ -3110,7 +3110,7 @@
 <translation id="6271264012613848937">Танай байгууллагын бодлогын улмаас таныг <ph name="URL"/>-д зочлохыг блоклосон. Хэрэв энэ нь гэнэтийн зүйл бол администратортайгаа холбогдоно уу.</translation>
 <translation id="2875574153935231812">Crux-н түүхдээ хамааралтай үйл ажиллагааг харахын тулд аяллаа үргэлжлүүлнэ үү</translation>
 <translation id="6874869344264227608">Crux Шинэчлэл</translation>
-<translation id="6278015583149890680">Brave Драйв болон OneDrive</translation>
+<translation id="6278015583149890680">Crux Драйв болон OneDrive</translation>
 <translation id="6279228081537458128">Дараа төлөх</translation>
 <translation id="6280223929691119688">Энэ хаяг руу хүргэх боломжгүй тул өөр хаяг сонгоно уу.</translation>
 <translation id="6284292079994426700">26 x 38 инч</translation>
@@ -3265,7 +3265,7 @@
 <translation id="9367290439578262">Хүртээмжтэй тохиргоог удирдах товчлуур, Crux-н тохиргоонд хүртээмжтэй хэрэгслээ хувийн болгохын тулд идэвхжүүлнэ үү</translation>
 <translation id="6529173248185917884">Долоо дахь хуйлмал</translation>
 <translation id="6529602333819889595">&amp; Устгах үйлдлийг дахин хийх</translation>
-<translation id="6532101170117367231">Brave Драйвд хадгалах</translation>
+<translation id="6532101170117367231">Crux Драйвд хадгалах</translation>
 <translation id="6535903140035956341">камерын файл, татаж авсан файл</translation>
 <translation id="6536221421038631327">Passpoint-н захиалгыг өөрийн <ph name="DEVICE_TYPE"/>-с хассанаар холбоотой сүлжээнүүдийг хасна. Захиалгын багцдаа өөрчлөлт хийхийн тулд "<ph name="FRIENDLY_NAME"/>"-тай холбогдоно уу. <ph name="LEARN_MORE"/></translation>
 <translation id="6539092367496845964">Алдаа гарлаа. Дараа дахин оролдоно уу.</translation>
@@ -3287,7 +3287,7 @@
 <translation id="4826217201892043009">Төлбөрийн хэрэгсэл удирдах товчлуур, төлбөр болон кредит картаа Crux-н тохиргоонд удирдахын тулд идэвхжүүлнэ үү</translation>
 <translation id="6569060085658103619">Та өргөтгөлийн хуудсыг харж байна.</translation>
 <translation id="6573200754375280815">Баруун ирмэг дагуу хоёр нүх цоолох</translation>
-<translation id="2679746641101586196">Brave <ph name="APP_NAME"/> дээр таны эмзэг мэдээллийг бөглөхөөр оролдож байна.</translation>
+<translation id="2679746641101586196">Crux <ph name="APP_NAME"/> дээр таны эмзэг мэдээллийг бөглөхөөр оролдож байна.</translation>
 <translation id="6578434528542148658">Буруу өргөтгөлийн ID.</translation>
 <translation id="6048680885549064377">Таны зочлохоор оролдсон сайт дээрх халдагчид таны нууц үг, зураг, мессеж, кредит картын дугаар зэрэг зүйлсийг хулгайлдаг эсвэл устгадаг аюултай программ хангамжийг суулгаж магадгүй. Crux аюулгүй байдал руу буцаж очихыг нухацтай зөвлөж байна. <ph name="BEGIN_LEARN_MORE_LINK"/>Энэ сануулгын талаар нэмэлт мэдээлэл авах<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="6583309742916093092">Google Wallet-д хадгалсан</translation>
@@ -3337,8 +3337,8 @@
 <translation id="6670729408462528018">Зургийн цомог</translation>
 <translation id="6675846980676550611">AR-г ашиглахыг зөвшөөрөөгүй</translation>
 <translation id="6677738644213083042">Энэ таб руу сэлгэх</translation>
-<translation id="7691784300114873847">Brave хөтөч таны нууц үгийг <ph name="APP_NAME"/> дээр бөглөхөөр оролдож байна.</translation>
-<translation id="668132230070712111">Видеог Brave Драйвт хадгалсан</translation>
+<translation id="7691784300114873847">Crux хөтөч таны нууц үгийг <ph name="APP_NAME"/> дээр бөглөхөөр оролдож байна.</translation>
+<translation id="668132230070712111">Видеог Crux Драйвт хадгалсан</translation>
 <translation id="6681790815630918386">Карт баталгаажуулалтын кодыг хадгалсан</translation>
 <translation id="6687230248707087982">Дугтуй (энгийн)</translation>
 <translation id="6687335167692595844">Фонтын хэмжээг шаардсан</translation>
@@ -3817,7 +3817,7 @@
 <translation id="7485870689360869515">Мэдээлэл байхгүй байна.</translation>
 <translation id="7486880426035242089">OneDrive</translation>
 <translation id="7489255442002627311"><ph name="BNPL_ISSUER_NAME"/> нь таны зохих эрхтэй байдлыг шалгана (энэ нь таны зээлийн оноонд нөлөөлөхгүй). Зөвшөөрсөн тохиолдолд <ph name="BNPL_ISSUER_NAME"/> танд сонголт хийх, худалдан авалтаа гүйцээх төлбөрийн багцыг гаргаж өгнө.</translation>
-<translation id="7489919936111034362">Таны Brave Драйв сан дүүрсэн байна</translation>
+<translation id="7489919936111034362">Таны Crux Драйв сан дүүрсэн байна</translation>
 <translation id="7490622939531327327">Маягтын илүү ухаалаг ойлголт</translation>
 <translation id="7495528107193238112">Энэ контентыг блоклосон байна. Асуудлыг шийдвэрлэхийн тулд сайтын өмчлөгчтэй холбогдоно уу.</translation>
 <translation id="3175106251313302371">Та Crux-д худалдан авалт хийхдээ цахим хэтэвч, Pix-г сонголт болгон харна уу</translation>
@@ -3863,7 +3863,7 @@
 <translation id="7561202748196702434">Тусгаарласан горимд үзэж байна</translation>
 <translation id="7561784249784255101">Дижитал олон талт диск</translation>
 <translation id="7567204685887185387">Энэ сервер нь <ph name="DOMAIN"/>-аа баталж чадсангүй;  хамгаалалтын сертификат хууль бусаар боловсруулагдсан байж болзошгүй. Энэ нь тохиргоо буруу хийгдсэнээс эсвэл халдагч таны холболтон саад учруулж байж болох юм.</translation>
-<translation id="8661288256654172117">Brave <ph name="APP_NAME"/> дээр таны нууц үгийг бөглөхөөр оролдож байна.</translation>
+<translation id="8661288256654172117">Crux <ph name="APP_NAME"/> дээр таны нууц үгийг бөглөхөөр оролдож байна.</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{Байхгүй}=1{Энэ төхөөрөмж дээрх 1 таб}other{Энэ төхөөрөмж дээрх # таб}}</translation>
 <translation id="7569983096843329377">Хар</translation>
 <translation id="7570524564113479209">Google Wallet-д иргэний үнэмлэхийг шинэчилнэ үү</translation>
@@ -3879,7 +3879,7 @@
 <translation id="7584287158780898016">Үнэ хянах мэдэгдлийг идэвхжүүлэх</translation>
 <translation id="7586676035079382730">Мэдэгдлийг зөвшөөрөөгүй</translation>
 <translation id="7588707273764747927">Дамжуулагч цаас</translation>
-<translation id="8492508688553753267">Таны Brave Бүртгэлд таны <ph name="BEGIN_LINK_GAA"/>Gemini-тай харилцдаг аппын үйл ажиллагаа<ph name="END_LINK_GAA"/> орсон байж магадгүй</translation>
+<translation id="8492508688553753267">Таны Crux Бүртгэлд таны <ph name="BEGIN_LINK_GAA"/>Gemini-тай харилцдаг аппын үйл ажиллагаа<ph name="END_LINK_GAA"/> орсон байж магадгүй</translation>
 <translation id="7591288787774558753">Нууцлалтай контентыг хуваалцах уу?</translation>
 <translation id="7591636454931265313"><ph name="EMBEDDED_URL"/> нь <ph name="TOP_LEVEL_URL"/> дээрх күүки болон сайтын өгөгдлийг ашиглах хүсэлтэй байна</translation>
 <translation id="7592362899630581445">Серверийн сертификат нь нэрийн хязгаарлалтыг зөрчсөн байна.</translation>
@@ -4063,7 +4063,7 @@
 <translation id="7885670691503039914">Хэрэв аль нэг сайт дээр үнэ буурсан тохиолдолд та имэйлээр илгээх сэрэмжлүүлэг авна. Энэ хуудсыг <ph name="LAST_BOOKMARKS_FOLDER"/> хавчуургын фолдерт хадгална.</translation>
 <translation id="7887683347370398519">CVC-гээ шалгаад дахин оролдоно уу</translation>
 <translation id="7887885240995164102">Дэлгэц доторх дэлгэц горимд орох</translation>
-<translation id="7888219259712865185">Brave.com зэрэг имэйл үйлчилгээ үзүүлэгч таны имэйл хаягийг баталгаажуулах боломжтой тул та ирсэн имэйлийн хайрцгаа шалгах шаардлагагүй</translation>
+<translation id="7888219259712865185">Crux.com зэрэг имэйл үйлчилгээ үзүүлэгч таны имэйл хаягийг баталгаажуулах боломжтой тул та ирсэн имэйлийн хайрцгаа шалгах шаардлагагүй</translation>
 <translation id="7888367499748383555">Ямар ч хураамжгүй, жилийн хүү 0%-иас эхэлнэ (зохих шаардлага хангасан байх)</translation>
 <translation id="7888575728750733395">Хэвлэхэд өнгө буулгах тодорхойлолт</translation>
 <translation id="7890748547282909375">Дэлгэцийн агшныг хадгалахын тулд Microsoft OneDrive-д нэвтэрнэ үү</translation>
@@ -4169,7 +4169,7 @@
 <translation id="880462013002041973">Шинэ Crux Хүснэгт шуурхай үүсгээрэй</translation>
 <translation id="8075898834294118863">Сайтын тохиргоог удирдах</translation>
 <translation id="8076492880354921740">Таб</translation>
-<translation id="546884209099464360">Таны Brave Бүртгэл <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> дээр таны <ph name="BEGIN_LINK_GAA"/>Gemini-тай харилцдаг аппын үйл ажиллагаа<ph name="END_LINK_GAA"/> зэрэг хөтчийн түүхийн өөр хэлбэртэй байж болзошгүй.</translation>
+<translation id="546884209099464360">Таны Crux Бүртгэл <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> дээр таны <ph name="BEGIN_LINK_GAA"/>Gemini-тай харилцдаг аппын үйл ажиллагаа<ph name="END_LINK_GAA"/> зэрэг хөтчийн түүхийн өөр хэлбэртэй байж болзошгүй.</translation>
 <translation id="8077465698530018904">Сонгосон бүс нутгийг хасах</translation>
 <translation id="8077669823243888800">Хятад дугтуй #8</translation>
 <translation id="8078006011486731853">{0,plural, =1{Нууцлалтай файлыг байршуулах уу?}other{Нууцлалтай файлуудыг байршуулах уу?}}</translation>
@@ -4238,7 +4238,7 @@
 <translation id="8199437620497683918">Оптик диск (гялгар)</translation>
 <translation id="8202097416529803614">Захиалгын хураангуй</translation>
 <translation id="8202370299023114387">Зөрчил</translation>
-<translation id="912225951896594871">Brave Хайлтын самбар</translation>
+<translation id="5927072140642075206">Crux Хайлтын самбар</translation>
 <translation id="8208363704094329105">300 x 400 мм</translation>
 <translation id="8208629719488976364">Таны хэвлэх хуудасны контент болон хэвлэгчийн талаарх мэдээллийг задлан шинжлүүлэхээр Google Cloud эсвэл гуравдагч талууд руу илгээнэ. Жишээ нь үүнд эмзэг өгөгдөл байгаа эсэхийг скан хийж, үүнийг компанийн бодлогод тулгуурлан хадгалж болох ба танай администратор харна.</translation>
 <translation id="8210490490377416373">Бодлогын нэр сонгох</translation>
@@ -4348,7 +4348,7 @@
 <translation id="8371841335382565017">Дамжуулах төхөөрөмжийн жагсаалтыг харуулах</translation>
 <translation id="8371889962595521444">Захиалгат үндсэн гэрчилгээ</translation>
 <translation id="8374636051559112948">Ялгаатай</translation>
-<translation id="2790916299775928255">Brave Хайлтын хажуугийн самбар</translation>
+<translation id="3330264575743871593">Crux Хайлтын хажуугийн самбар</translation>
 <translation id="8377507422902936905">Захиалга</translation>
 <translation id="837840316697671463">Хэрэв та төхөөрөмж дээрээсээ файл олох боломжгүй байвал тухайн файлыг <ph name="CLOUD_PROVIDER"/> дээрээс хайна уу.</translation>
 <translation id="8378714024927312812">Танай байгууллагаас удирддаг</translation>
@@ -4397,7 +4397,7 @@
 <translation id="8449155699563577224">17 x 24 инч</translation>
 <translation id="8449836157089738489">Бүгдийг шинэ табын бүлэгт нээх</translation>
 <translation id="8451518040456311377">Биеийн байцаалтыг хадгалж, бөглөх</translation>
-<translation id="1785963607001474601">Танай администратор профайл, хөтчид тань зайнаас өөрчлөлт хийх, тайлангаар дамжуулан хөтчийн талаарх мэдээллийг задлан шинжлэх, бусад шаардлагатай ажлыг гүйцэтгэх боломжтой. Энэ төхөөрөмж дээрх үйл ажиллагааг мөн Brave-с гадуур удирдаж болно.  <ph name="BEGIN_LINK"/>Нэмэлт мэдээлэл авах<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">Танай администратор профайл, хөтчид тань зайнаас өөрчлөлт хийх, тайлангаар дамжуулан хөтчийн талаарх мэдээллийг задлан шинжлэх, бусад шаардлагатай ажлыг гүйцэтгэх боломжтой. Энэ төхөөрөмж дээрх үйл ажиллагааг мөн Crux-с гадуур удирдаж болно.  <ph name="BEGIN_LINK"/>Нэмэлт мэдээлэл авах<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">Доод хүснэгтийг хаасан.</translation>
 <translation id="8456775115498700722">Таны <ph name="CARD_ISSUER_NAME"/>-н дансыг Google Pay-д холбосон тул та одоо <ph name="CARD_ISSUER_NAME"/>-н картаа автоматаар бөглөх боломжтой.</translation>
 <translation id="8457125768502047971">Тодорхойгүй</translation>
@@ -4565,7 +4565,7 @@
 <translation id="8776789089819232268">Таны бүх захиалга</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">Таныг сайжруулсан автомат бөглөлтийн хүсэлт гаргахад автомат бөглөлтийн хэрэглээг сайжруулахын тулд таны ашиглалтын өгөгдөл, хүсэлт, хуудасны дэлгэрэнгүй мэдээллийг Crux-тэй хуваалцдаг</translation>
-<translation id="514805123051954646">Хуудсыг орчуулах товчлуур, энэ хуудсыг Brave Орчуулагчаар орчуулахын тулд идэвхжүүлнэ үү</translation>
+<translation id="7291863172924635051">Хуудсыг орчуулах товчлуур, энэ хуудсыг Crux Орчуулагчаар орчуулахын тулд идэвхжүүлнэ үү</translation>
 <translation id="8790007591277257123">&amp; Устгах үйлдлийг дахин хийх</translation>
 <translation id="8790668801880409584">Аяллын мэдээллийг хадгалж, бөглөх</translation>
 <translation id="8792272652220298572">Хуванцар (гялгар)</translation>
@@ -4621,7 +4621,7 @@
 <translation id="8877356245007430672">Миний сэтгэл санааны байдалд тулгуурлан тоглуулах жагсаалт сонгоно уу</translation>
 <translation id="888117890813270681">"<ph name="DATA_CONTROLS_RESTRICTION"/>"-г "<ph name="DATA_CONTROLS_LEVEL"/>" болгож тохируулах боломжгүй</translation>
 <translation id="888169490072887292">Хүүхдийн цэстэй, гэр бүлд ээлтэй ресторанууд олж өгнө үү</translation>
-<translation id="8883863364960302898">Brave Драйв фолдер</translation>
+<translation id="8883863364960302898">Crux Драйв фолдер</translation>
 <translation id="8884537526797090108">Нууцлалтай контентыг бичих боломжгүй</translation>
 <translation id="8889525327610245418">Google Wallet-д жолооны үнэмлэхийг аюулгүй шинэчлээрэй</translation>
 <translation id="8890516388109605451">Эх сурвалж</translation>
@@ -4729,7 +4729,7 @@
 <translation id="9073799351042754113">Та энэ сайтын аюулгүй байдлын сануулгыг унтраахаар сонгосон байна.</translation>
 <translation id="907426083053157749"><ph name="MANUFACTURER"/>-н утас</translation>
 <translation id="9075717835386447447">Бор шаргал 1</translation>
-<translation id="8582968438435503394">Зөвлөмж санал болгож, энэ онцлогийг сайжруулахын тулд хуудасны URL, агуулгыг Brave-тэй хуваалцдаг. Хүссэн үедээ бодлоо өөрчилж, <ph name="LEARN_MORE"/>.</translation>
+<translation id="8582968438435503394">Зөвлөмж санал болгож, энэ онцлогийг сайжруулахын тулд хуудасны URL, агуулгыг Crux-тэй хуваалцдаг. Хүссэн үедээ бодлоо өөрчилж, <ph name="LEARN_MORE"/>.</translation>
 <translation id="9078964945751709336">Дэлгэрэнгүй мэдээлэл шаардлагатай</translation>
 <translation id="9080712759204168376">Захиалгын хураангуй</translation>
 <translation id="908365381820697818">Одоо та Gmail болон бусад үйлчилгээнээс мэдээлэл олж, бөглөх боломжтой</translation>
@@ -4789,11 +4789,11 @@
 <translation id="9173995187295789444">Bluetooth төхөөрөмжүүдийг хайж байна...</translation>
 <translation id="917450738466192189">Серверийн гэрчилгээ хүчингүй байна.</translation>
 <translation id="9174917557437862841">Таб сэлгэх товчлуур, энэ таб руу сэлгэхийн тулд Enter дээр дарна уу</translation>
-<translation id="9177283544810807743">Энэ PDF-д хандах боломжгүй. Текстийг задалж байна, Brave AI-р дэмжсэн</translation>
+<translation id="9177283544810807743">Энэ PDF-д хандах боломжгүй. Текстийг задалж байна, Crux AI-р дэмжсэн</translation>
 <translation id="3098241273721250508">Crux-н тохиргоон дээрээс төлбөр, зээлийн картын мэдээллээ удирдах</translation>
 <translation id="9179766227052716237">Танай байгууллага ингэж хэлж байна: "<ph name="CUSTOM_MESSAGE"/>"</translation>
 <translation id="9179907736442194268">Аль нэг сайт дээр үнэ буурсан тохиолдолд имэйлээр илгээх сэрэмжлүүлэг аваарай</translation>
-<translation id="9183302530794969518">Brave Докс</translation>
+<translation id="9183302530794969518">Crux Докс</translation>
 <translation id="9183425211371246419"><ph name="HOST_NAME"/> нь дэмжигдээгүй протоколыг ашигладаг.</translation>
 <translation id="918454845714257218"><ph name="SIDE_OF_CARD"/> дээрх кодыг шалгаад, дахин оролдоно уу</translation>
 <translation id="6899018320627979903">Crux-г өгөгдмөл хөтөч болгон тохируулах товчлуур, Crux-г системийн өгөгдмөл хөтөч болгон тохируулахын тулд идэвхжүүлнэ үү</translation>
@@ -4841,7 +4841,7 @@
 <translation id="824628489823658384">Нэвтрэх түлхүүр • Crux Нууц үгний менежер</translation>
 <translation id="952165179818196872">Апп сэлгэхгүй төлбөр төлөхийн тулд <ph name="PROVIDER"/>-г нэмнэ үү</translation>
 <translation id="955429569736351433">VR-г ашиглахыг зөвшөөрсөн</translation>
-<translation id="5304496750543377984">Та <ph name="BEGIN_LINK"/>Brave Синкийн тохиргооноос<ph name="END_LINK"/> энэ бодлогоос татгалзаж болно.</translation>
+<translation id="6704202444804262781">Та <ph name="BEGIN_LINK"/>Crux Синкийн тохиргооноос<ph name="END_LINK"/> энэ бодлогоос татгалзаж болно.</translation>
 <translation id="95721182352849470">Шар 2</translation>
 <translation id="958952958906914932">Бусад төхөөрөмжийн илүү олон таб</translation>
 <translation id="961372935451193190">Таб, файл</translation>

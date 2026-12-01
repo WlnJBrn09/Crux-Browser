@@ -14,7 +14,7 @@ substitutions:
       class_name: TabGroupHeader
       method_name: GetDesiredWidth
 
-  - description: 'Friend BraveTabGroupHeader'
+  - description: 'Friend CruxTabGroupHeader'
     add_friend:
       class_name: TabGroupHeader
-      friend_type: class BraveTabGroupHeader
+      friend_type: class CruxTabGroupHeader

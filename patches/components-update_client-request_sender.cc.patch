@@ -1,13 +1,13 @@
 diff --git a/components/update_client/request_sender.cc b/components/update_client/request_sender.cc
-index 1eac39b178609b89a525ecedc577106d4e7c7c1d..181e142d67f21a8e20b2c872088b27ead331f8fe 100644
+index 1eac39b178609b89a525ecedc577106d4e7c7c1d..0be6cd2470b0c80e5263828d63ae1b3c0b2eed4a 100644
 --- a/components/update_client/request_sender.cc
 +++ b/components/update_client/request_sender.cc
 @@ -178,6 +178,8 @@ const std::string& SelectCupServerProof(
  }
  
  client_update_protocol::Cup BuildSigner() {
-+  if ((true)) return client_update_protocol::Cup(kBraveKeyVersion,
-+                                     base::as_byte_span(kBravePublicKey));
++  if ((true)) return client_update_protocol::Cup(kCruxKeyVersion,
++                                     base::as_byte_span(kCruxPublicKey));
    return client_update_protocol::Cup(kCupKeyVersion,
                                       base::as_byte_span(kCupPublicKey));
  }

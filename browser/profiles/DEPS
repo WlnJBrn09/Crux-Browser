@@ -1,7 +1,7 @@
 include_rules = [
-  "+brave/components/brave_wallet/browser",
-  "+brave/components/brave_wallet/common",
-  "+brave/components/content_settings/core/browser",
-  "+brave/components/ntp_background_images/common",
-  "+brave/components/sync/service",
+  "+crux/components/crux_wallet/browser",
+  "+crux/components/crux_wallet/common",
+  "+crux/components/content_settings/core/browser",
+  "+crux/components/ntp_background_images/common",
+  "+crux/components/sync/service",
 ]

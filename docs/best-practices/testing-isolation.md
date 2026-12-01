@@ -253,15 +253,15 @@ macros.
 
 ```cpp
 // ❌ WRONG - proliferating FRIEND_TEST macros
-class BraveTab {
-  FRIEND_TEST_ALL_PREFIXES(BraveTabTest, RenameBasic);
-  FRIEND_TEST_ALL_PREFIXES(BraveTabTest, RenameCancel);
-  FRIEND_TEST_ALL_PREFIXES(BraveTabTest, RenameSubmit);
+class CruxTab {
+  FRIEND_TEST_ALL_PREFIXES(CruxTabTest, RenameBasic);
+  FRIEND_TEST_ALL_PREFIXES(CruxTabTest, RenameCancel);
+  FRIEND_TEST_ALL_PREFIXES(CruxTabTest, RenameSubmit);
   raw_ptr<views::Textfield> rename_textfield_;
 };
 
 // ✅ CORRECT - single accessor
-class BraveTab {
+class CruxTab {
   views::Textfield& rename_textfield_for_testing() { return *rename_textfield_; }
   raw_ptr<views::Textfield> rename_textfield_;
 };
@@ -799,7 +799,7 @@ computation.
 ## ✅ Use chromium_src Include Pattern to Test Upstream Overrides
 
 **When overriding upstream Chromium code via `chromium_src`, include the
-upstream test file and add Brave-specific tests after it.** This runs all
+upstream test file and add Crux-specific tests after it.** This runs all
 upstream tests (catching regressions from your overrides) plus your new tests,
 with minimal effort.
 
@@ -811,9 +811,9 @@ with minimal effort.
 
 namespace foo {
 
-// Add Brave-specific tests using the upstream fixtures and mocks.
-TEST_F(FooServiceTest, BraveSpecificBehavior) {
-  // Tests Brave-specific logic that was added via chromium_src override
+// Add Crux-specific tests using the upstream fixtures and mocks.
+TEST_F(FooServiceTest, CruxSpecificBehavior) {
+  // Tests Crux-specific logic that was added via chromium_src override
 }
 
 }  // namespace foo
@@ -997,19 +997,19 @@ you are using. Several of our test targets are buildflag-gated, so a locally
 configured build can omit them entirely:
 
 ```gn
-# brave/components/ai_chat/core/common/buildflags/buildflags.gni
-enable_ai_chat = !is_brave_origin_branded
+# crux/components/ai_chat/core/common/buildflags/buildflags.gni
+enable_ai_chat = !is_crux_origin_branded
 ```
 
-With `is_brave_origin_branded=true`, `//brave/browser/ai_chat:browser_tests` is
-not part of `brave_browser_tests` at all — every `AIChatPDFOCRBrowserTest.*`
+With `is_crux_origin_branded=true`, `//crux/browser/ai_chat:browser_tests` is
+not part of `crux_browser_tests` at all — every `AIChatPDFOCRBrowserTest.*`
 filter "passes" while running zero tests.
 
 **Before reporting a test as passing, confirm it was actually there:**
 
 ```bash
 # Should list the tests you expect. Empty output = they are not in this binary.
-./out/<dir>/brave_browser_tests --gtest_list_tests --gtest_filter='MyTest.*'
+./out/<dir>/crux_browser_tests --gtest_list_tests --gtest_filter='MyTest.*'
 ```
 
 Then check the run itself: a real pass prints a `[ RUN ]` / `[ OK ]` pair per
@@ -1020,8 +1020,8 @@ If the tests are missing, build a **separate** output directory with the flag
 flipped rather than reconfiguring a shared one:
 
 ```bash
-pnpm run build Component -C ComponentAIChat --target=brave_browser_tests \
-  --gn is_brave_origin_branded:false
+pnpm run build Component -C ComponentAIChat --target=crux_browser_tests \
+  --gn is_crux_origin_branded:false
 ```
 
 `-C` is relative to `out/` (`-C out/Foo` creates `out/out/Foo` and trips a gn
@@ -1030,10 +1030,10 @@ assertion about output-directory depth). `--gn` is what flips the arg:
 and applies `--gn` values last, so the override wins.
 
 `--gn` does not, however, change which branding defaults are imported — that
-choice comes from `config.isBraveOriginBranded`, which `EnvConfig` reads only
+choice comes from `config.isCruxOriginBranded`, which `EnvConfig` reads only
 from `.env` and `package.json`'s `config`, never from a process environment
-variable. The dir you get therefore has `is_brave_origin_branded=false` with
-`brave_origin` branding still imported, which is enough to compile a gated test
+variable. The dir you get therefore has `is_crux_origin_branded=false` with
+`crux_origin` branding still imported, which is enough to compile a gated test
 target back in; edit `.env`/`package.json` if you need the branding to match.
 
 The same "matches nothing, still succeeds" failure mode applies to parameterized

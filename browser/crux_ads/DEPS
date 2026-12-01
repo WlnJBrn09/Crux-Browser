@@ -1,0 +1,6 @@
+include_rules = [
+  "+crux/components/crux_ads/content/browser",
+  "+crux/components/crux_ads/core/browser/service",
+  "+crux/components/crux_ads/core/browser/virtual_pref",
+  "+crux/components/crux_ads/core/mojom",
+]

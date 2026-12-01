@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/views/page_action/onion_location_page_action_controller.h"
+#include "crux/browser/ui/views/page_action/onion_location_page_action_controller.h"
 
 #include <memory>
 #include <vector>
@@ -11,11 +11,11 @@
 #include "base/callback_list.h"
 #include "base/functional/callback_helpers.h"
 #include "base/scoped_observation.h"
-#include "brave/browser/tor/tor_profile_service_factory.h"
-#include "brave/browser/ui/views/page_action/page_action_test_observer.h"
-#include "brave/browser/ui/views/page_action/test_tab_interface.h"
-#include "brave/components/tor/onion_location_tab_helper.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/tor/tor_profile_service_factory.h"
+#include "crux/browser/ui/views/page_action/page_action_test_observer.h"
+#include "crux/browser/ui/views/page_action/test_tab_interface.h"
+#include "crux/components/tor/onion_location_tab_helper.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/actions/chrome_action_id.h"
 #include "chrome/browser/ui/page_action/page_action_controller.h"

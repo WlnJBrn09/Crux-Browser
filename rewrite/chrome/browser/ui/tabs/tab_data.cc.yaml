@@ -13,9 +13,9 @@ substitutions:
       return_value: '*tab_data'
 
   - description: |
-      Apply Brave's favicon-theming/unloaded-status overrides before returning.
+      Apply Crux's favicon-theming/unloaded-status overrides before returning.
     after_function_impl:
       function_name: TabData::FromTabInterface
       result_var: tab_data
       code: |-
-        return MaybeApplyBraveTabDataOverrides(tab_interface, std::move(tab_data));
+        return MaybeApplyCruxTabDataOverrides(tab_interface, std::move(tab_data));

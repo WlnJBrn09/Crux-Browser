@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/content/browser/associated_web_contents_content.h"
+#include "crux/components/ai_chat/content/browser/associated_web_contents_content.h"
 
 #include <memory>
 #include <string>
@@ -13,10 +13,10 @@
 #include "base/test/gmock_callback_support.h"
 #include "base/test/mock_callback.h"
 #include "base/test/test_future.h"
-#include "brave/components/ai_chat/content/browser/ai_chat_tab_helper.h"
-#include "brave/components/ai_chat/core/browser/conversation_handler.h"
-#include "brave/components/ai_chat/core/browser/tools/tool.h"
-#include "brave/components/screenshot/content/pdf_utils.h"
+#include "crux/components/ai_chat/content/browser/ai_chat_tab_helper.h"
+#include "crux/components/ai_chat/core/browser/conversation_handler.h"
+#include "crux/components/ai_chat/core/browser/tools/tool.h"
+#include "crux/components/screenshot/content/pdf_utils.h"
 #include "components/favicon/content/content_favicon_driver.h"
 #include "components/favicon/core/test/mock_favicon_service.h"
 #include "components/pdf/common/constants.h"
@@ -763,7 +763,7 @@ TEST_P(AssociatedWebContentsContentUnitTest,
 // Tests for the WebMCP script-tool plumbing. AssociatedWebContentsContent
 // asks blink's AIPageContentAgent for the page's set of script tools and
 // converts each entry into a ScriptTool. Behaviour is gated on the
-// enable-webmcp-testing flag end-to-end, but at the brave layer the contract
+// enable-webmcp-testing flag end-to-end, but at the crux layer the contract
 // is just: "given a populated AIPageContent response, expose one Tool per
 // entry in frame_data->script_tools". These tests fake that response.
 TEST_P(AssociatedWebContentsContentUnitTest,

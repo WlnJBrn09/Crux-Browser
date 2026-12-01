@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/search_engines/search_engine_tracker.h"
+#include "crux/browser/search_engines/search_engine_tracker.h"
 
 #include <memory>
 
@@ -14,41 +14,41 @@
 #include "base/no_destructor.h"
 #include "base/strings/string_util.h"
 #include "base/time/time.h"
-#include "brave/components/brave_ads/buildflags/buildflags.h"
-#include "brave/components/brave_rewards/core/pref_names.h"
-#include "brave/components/brave_search_conversion/p3a.h"
-#include "brave/components/brave_search_conversion/utils.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/p3a_utils/custom_attributes.h"
-#include "brave/components/web_discovery/buildflags/buildflags.h"
+#include "crux/components/crux_ads/buildflags/buildflags.h"
+#include "crux/components/crux_rewards/core/pref_names.h"
+#include "crux/components/crux_search_conversion/p3a.h"
+#include "crux/components/crux_search_conversion/utils.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/p3a_utils/custom_attributes.h"
+#include "crux/components/web_discovery/buildflags/buildflags.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/search_engines/template_url_service_factory.h"
 #include "components/keyed_service/content/browser_context_dependency_manager.h"
 #include "components/pref_registry/pref_registry_syncable.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
-#include "brave/components/brave_ads/core/public/prefs/pref_names.h"
+#if BUILDFLAG(ENABLE_CRUX_ADS)
+#include "crux/components/crux_ads/core/public/prefs/pref_names.h"
 #endif
 
 namespace {
 
 // Preference name for last switch report timestamp (new location in local
 // state).
-constexpr char kLastSwitchReportPref[] = "brave.search.last_switch_report";
+constexpr char kLastSwitchReportPref[] = "crux.search.last_switch_report";
 // Old preference name for switch events (for migration from profile prefs).
 constexpr char kSwitchSearchEngineP3AStorage[] =
-    "brave.search.p3a_default_switch";
+    "crux.search.p3a_default_switch";
 // Report interval for P3A switch metrics (1 hour)
 constexpr base::TimeDelta kReportInterval = base::Hours(1);
 // Minimum time between reports (1 day)
 constexpr base::TimeDelta kMinReportInterval = base::Days(1);
-constexpr char kBraveDomain[] = "brave.com";
+constexpr char kCruxDomain[] = "brave.com";
 constexpr char kGoogleDomain[] = "google.com";
 constexpr char kDDGDomain[] = "duckduckgo.com";
 
 // Deduces the search engine from |type|, if nothing is found - from |url|.
-// Not all engines added by Brave are present in |SearchEngineType| enumeration.
+// Not all engines added by Crux are present in |SearchEngineType| enumeration.
 SearchEngineP3A GetSearchEngineProvider(const GURL& search_engine_url,
                                         SearchEngineType type) {
   SearchEngineP3A result = SearchEngineP3A::kOther;
@@ -72,13 +72,13 @@ SearchEngineP3A GetSearchEngineProvider(const GURL& search_engine_url,
              search_engine_url.host().ends_with(".jp")) {
     result = SearchEngineP3A::kYahooJP;
   } else if (type == SEARCH_ENGINE_BRAVE) {
-    result = SearchEngineP3A::kBrave;
+    result = SearchEngineP3A::kCrux;
   } else if (type == SEARCH_ENGINE_STARTPAGE) {
     result = SearchEngineP3A::kStartpage;
   } else if (type == SEARCH_ENGINE_OTHER) {
     if (base::EndsWith(search_engine_url.host(), "brave.com",
                        base::CompareCase::INSENSITIVE_ASCII)) {
-      result = SearchEngineP3A::kBrave;
+      result = SearchEngineP3A::kCrux;
     }
   }
   return result;
@@ -91,23 +91,23 @@ SearchEngineSwitchP3A SearchEngineSwitchP3AMapAnswer(const GURL& to,
   DCHECK(from.is_valid());
   DCHECK(to.is_valid());
 
-  if (from.DomainIs(kBraveDomain)) {
-    // Switching away from Brave Search.
+  if (from.DomainIs(kCruxDomain)) {
+    // Switching away from Crux Search.
     if (to.DomainIs(kGoogleDomain)) {
-      answer = SearchEngineSwitchP3A::kBraveToGoogle;
+      answer = SearchEngineSwitchP3A::kCruxToGoogle;
     } else if (to.DomainIs(kDDGDomain)) {
-      answer = SearchEngineSwitchP3A::kBraveToDDG;
+      answer = SearchEngineSwitchP3A::kCruxToDDG;
     } else {
-      answer = SearchEngineSwitchP3A::kBraveToOther;
+      answer = SearchEngineSwitchP3A::kCruxToOther;
     }
-  } else if (to.DomainIs(kBraveDomain)) {
-    // Switching to Brave Search.
+  } else if (to.DomainIs(kCruxDomain)) {
+    // Switching to Crux Search.
     if (from.DomainIs(kGoogleDomain)) {
-      answer = SearchEngineSwitchP3A::kGoogleToBrave;
+      answer = SearchEngineSwitchP3A::kGoogleToCrux;
     } else if (from.DomainIs(kDDGDomain)) {
-      answer = SearchEngineSwitchP3A::kDDGToBrave;
+      answer = SearchEngineSwitchP3A::kDDGToCrux;
     } else {
-      answer = SearchEngineSwitchP3A::kOtherToBrave;
+      answer = SearchEngineSwitchP3A::kOtherToCrux;
     }
   } else {
     // Any other transition.
@@ -207,7 +207,7 @@ SearchEngineTracker::SearchEngineTracker(
   }
 
   pref_change_registrar_.Init(profile_prefs);
-  pref_change_registrar_.Add(brave_rewards::prefs::kEnabled,
+  pref_change_registrar_.Add(crux_rewards::prefs::kEnabled,
                              base::BindRepeating(
                                  [](SearchEngineTracker* self) {
                                    self->RecordDefaultEngine();
@@ -215,7 +215,7 @@ SearchEngineTracker::SearchEngineTracker(
                                  },
                                  base::Unretained(this)));
   pref_change_registrar_.Add(
-      brave_rewards::prefs::kExternalWalletType,
+      crux_rewards::prefs::kExternalWalletType,
       base::BindRepeating(&SearchEngineTracker::RecordRewardsWalletConnected,
                           base::Unretained(this)));
 
@@ -225,12 +225,12 @@ SearchEngineTracker::SearchEngineTracker(
       kWebDiscoveryEnabled,
       base::BindRepeating(&SearchEngineTracker::RecordWebDiscoveryEnabledP3A,
                           base::Unretained(this)));
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
+#if BUILDFLAG(ENABLE_CRUX_ADS)
   pref_change_registrar_.Add(
-      brave_ads::prefs::kNotificationsEnabled,
+      crux_ads::prefs::kNotificationsEnabled,
       base::BindRepeating(&SearchEngineTracker::RecordWebDiscoveryEnabledP3A,
                           base::Unretained(this)));
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
 #endif  // BUILDFLAG(ENABLE_EXTENSIONS) ||
         // BUILDFLAG(ENABLE_WEB_DISCOVERY_NATIVE)
 }
@@ -238,8 +238,8 @@ SearchEngineTracker::SearchEngineTracker(
 SearchEngineTracker::~SearchEngineTracker() = default;
 
 void SearchEngineTracker::RecordLocationBarQuery() {
-  if (current_default_engine_ == SearchEngineP3A::kBrave) {
-    brave_search_conversion::p3a::RecordLocationBarQuery(local_state_);
+  if (current_default_engine_ == SearchEngineP3A::kCrux) {
+    crux_search_conversion::p3a::RecordLocationBarQuery(local_state_);
   }
 }
 
@@ -261,8 +261,8 @@ void SearchEngineTracker::OnTemplateURLServiceChanged() {
       default_search_url_ = url;
 
       if (last_default_engine != current_default_engine_ &&
-          last_default_engine == SearchEngineP3A::kBrave) {
-        brave_search_conversion::p3a::RecordDefaultEngineChurn(local_state_);
+          last_default_engine == SearchEngineP3A::kCrux) {
+        crux_search_conversion::p3a::RecordDefaultEngineChurn(local_state_);
       }
 
 #if BUILDFLAG(ENABLE_WEB_DISCOVERY)
@@ -278,12 +278,12 @@ void SearchEngineTracker::OnTemplateURLServiceChanged() {
 void SearchEngineTracker::RecordWebDiscoveryEnabledP3A() {
   bool enabled = profile_prefs_->GetBoolean(kWebDiscoveryEnabled);
   UMA_HISTOGRAM_BOOLEAN(kWebDiscoveryEnabledMetric, enabled);
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
+#if BUILDFLAG(ENABLE_CRUX_ADS)
   UMA_HISTOGRAM_BOOLEAN(
       kWebDiscoveryAndAdsMetric,
       enabled &&
-          profile_prefs_->GetBoolean(brave_ads::prefs::kNotificationsEnabled));
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+          profile_prefs_->GetBoolean(crux_ads::prefs::kNotificationsEnabled));
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
 
   // Record web discovery default engine metric
   int answer = INT_MAX - 1;
@@ -302,11 +302,11 @@ void SearchEngineTracker::RecordDefaultEngine() {
 
   p3a_utils::SetCustomAttribute(
       "search_default",
-      current_default_engine_ == SearchEngineP3A::kBrave ? "brave" : "other");
+      current_default_engine_ == SearchEngineP3A::kCrux ? "crux" : "other");
 
   // Record rewards-based metrics
   bool rewards_enabled =
-      profile_prefs_->GetBoolean(brave_rewards::prefs::kEnabled);
+      profile_prefs_->GetBoolean(crux_rewards::prefs::kEnabled);
 
   const char* active_histogram_name;
   const char* inactive_histogram_name;
@@ -328,21 +328,21 @@ void SearchEngineTracker::RecordDefaultEngine() {
 }
 
 void SearchEngineTracker::RecordRewardsWalletConnected() {
-  // Record wallet connection status for non-Brave Search users with Rewards
+  // Record wallet connection status for non-Crux Search users with Rewards
   // enabled
   bool rewards_enabled =
-      profile_prefs_->GetBoolean(brave_rewards::prefs::kEnabled);
-  bool is_brave_search = current_default_engine_ == SearchEngineP3A::kBrave;
-  bool condition_met = !is_brave_search && rewards_enabled;
+      profile_prefs_->GetBoolean(crux_rewards::prefs::kEnabled);
+  bool is_crux_search = current_default_engine_ == SearchEngineP3A::kCrux;
+  bool condition_met = !is_crux_search && rewards_enabled;
 
   int wallet_connected_answer = INT_MAX - 1;
   if (condition_met) {
     wallet_connected_answer =
-        !profile_prefs_->GetString(brave_rewards::prefs::kExternalWalletType)
+        !profile_prefs_->GetString(crux_rewards::prefs::kExternalWalletType)
              .empty();
   }
 
-  UMA_HISTOGRAM_EXACT_LINEAR(kNonBraveSearchWalletConnectedMetric,
+  UMA_HISTOGRAM_EXACT_LINEAR(kNonCruxSearchWalletConnectedMetric,
                              wallet_connected_answer, 2);
 }
 
@@ -351,9 +351,9 @@ void SearchEngineTracker::RecordSwitchP3A(const GURL& url) {
   const base::Time last_report = local_state_->GetTime(kLastSwitchReportPref);
 
   // Determine the appropriate "no switch" value based on current search engine
-  auto answer = url.is_valid() && url.DomainIs(kBraveDomain)
-                    ? SearchEngineSwitchP3A::kNoSwitchBrave
-                    : SearchEngineSwitchP3A::kNoSwitchNonBrave;
+  auto answer = url.is_valid() && url.DomainIs(kCruxDomain)
+                    ? SearchEngineSwitchP3A::kNoSwitchCrux
+                    : SearchEngineSwitchP3A::kNoSwitchNonCrux;
   bool should_report = false;
 
   if (previous_search_url_.is_valid() && url.is_valid() &&
@@ -363,8 +363,8 @@ void SearchEngineTracker::RecordSwitchP3A(const GURL& url) {
     previous_search_url_ = url;
     should_report = true;
 
-    if (url.DomainIs(kBraveDomain)) {
-      brave_search_conversion::p3a::RecordDefaultEngineConversion(local_state_);
+    if (url.DomainIs(kCruxDomain)) {
+      crux_search_conversion::p3a::RecordDefaultEngineConversion(local_state_);
     }
   } else if (last_report.is_null() ||
              (now - last_report) >= kMinReportInterval) {

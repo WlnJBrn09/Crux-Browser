@@ -20,13 +20,13 @@ namespace update_client {
 
 namespace {
 
-bool IsBraveComponent(const Component* component) {
+bool IsCruxComponent(const Component* component) {
   CHECK(component);
   const auto& crx_component = component->crx_component();
   if (!crx_component || !crx_component->installer) {
     return false;
   }
-  return crx_component->installer->IsBraveComponent();
+  return crx_component->installer->IsCruxComponent();
 }
 
 }  // namespace
@@ -62,7 +62,7 @@ void SequentialUpdateChecker::CheckForUpdates(
   std::ranges::stable_partition(
       update_context_->components_to_check_for_updates,
       [&](const std::string& id) {
-        return IsBraveComponent(update_context_->components[id].get());
+        return IsCruxComponent(update_context_->components[id].get());
       });
 
   for (const auto& id : update_context_->components_to_check_for_updates) {
@@ -78,11 +78,11 @@ void SequentialUpdateChecker::CheckNext() {
   DCHECK(!remaining_ids_.empty());
   DCHECK(update_context_);
 
-  // Support multiple checks in a single call, but only if they are all Brave.
+  // Support multiple checks in a single call, but only if they are all Crux.
   std::vector<std::string> ids;
   for (auto id_it = remaining_ids_.begin(); id_it != remaining_ids_.end();) {
     const auto& component = update_context_->components[*id_it];
-    if (!ids.empty() && !IsBraveComponent(component.get())) {
+    if (!ids.empty() && !IsCruxComponent(component.get())) {
       break;
     }
     ids.push_back(*id_it);

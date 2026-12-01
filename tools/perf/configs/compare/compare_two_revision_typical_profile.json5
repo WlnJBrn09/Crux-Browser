@@ -5,23 +5,23 @@
     {
       'target': 'v1.37.5',
       'label': 'good_1.37.5',
-      'browser-type': 'brave',
-      'profile': 'brave-typical-win',
+      'browser-type': 'crux',
+      'profile': 'crux-typical-win',
       'extra-browser-args': ['--disable-backgrounding-occluded-windows'],
       'extra-benchmark-args': [],
     },
     {
       'target': 'v1.37.6',
       'label': 'bad_1.37.6',
-      'browser-type': 'brave',
-      'profile': 'brave-typical-win',
+      'browser-type': 'crux',
+      'profile': 'crux-typical-win',
       'extra-browser-args': ['--disable-backgrounding-occluded-windows'],
       'extra-benchmark-args': [],
     },
   ],
   'benchmarks': [
     {
-      'name': 'loading.desktop.brave',
+      'name': 'loading.desktop.crux',
       'pageset-repeat': 10,
       'stories': [
         'example.com_cold',

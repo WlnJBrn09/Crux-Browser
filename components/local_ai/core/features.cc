@@ -3,16 +3,16 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/local_ai/core/features.h"
+#include "crux/components/local_ai/core/features.h"
 
 namespace local_ai {
 
-BASE_FEATURE(kBraveOnDeviceSpeechRecognition,
+BASE_FEATURE(kCruxOnDeviceSpeechRecognition,
              base::FEATURE_DISABLED_BY_DEFAULT);
 
 // Serves languages other than English with the multilingual model. Takes
-// effect only with `kBraveOnDeviceSpeechRecognition` enabled.
-BASE_FEATURE(kBraveOnDeviceSpeechMultilingual,
+// effect only with `kCruxOnDeviceSpeechRecognition` enabled.
+BASE_FEATURE(kCruxOnDeviceSpeechMultilingual,
              base::FEATURE_DISABLED_BY_DEFAULT);
 
 }  // namespace local_ai

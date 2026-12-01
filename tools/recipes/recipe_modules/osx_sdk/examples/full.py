@@ -10,7 +10,7 @@ from dataclasses import dataclass
 import post_process
 from recipe_api import RecipeScriptApi
 from recipe_modules import (
-    brave_core_checkout,
+    crux_core_checkout,
     osx_sdk,
     platform,
     step,
@@ -26,7 +26,7 @@ class DEPS(RecipeScriptApi):
 
 @dataclass
 class TEST_DEPS(RecipeTestApi):
-    brave_core_checkout: brave_core_checkout.TEST_API
+    crux_core_checkout: crux_core_checkout.TEST_API
     osx_sdk: osx_sdk.TEST_API
     platform: platform.TEST_API
 
@@ -43,8 +43,8 @@ def GenTests(api: TEST_DEPS):
     yield api.test(
         'mac',
         api.platform.name('mac'),
-        api.brave_core_checkout.with_git_cache(),
-        api.brave_core_checkout.deployed('tools/cr'),
+        api.crux_core_checkout.with_git_cache(),
+        api.crux_core_checkout.deployed('tools/cr'),
         api.osx_sdk.installed(),
         api.post_process(
             post_process.StepCommandContains,
@@ -64,7 +64,7 @@ def GenTests(api: TEST_DEPS):
     yield api.test(
         'linux',
         api.platform.name('linux'),
-        api.brave_core_checkout.with_git_cache(),
+        api.crux_core_checkout.with_git_cache(),
         api.post_process(post_process.DoesNotRun, 'read mac_sdk.gni'),
         api.post_process(post_process.DoesNotRun, 'install xcode'),
         api.post_process(post_process.DoesNotRun, 'reset xcode'),

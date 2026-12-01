@@ -81,7 +81,7 @@ message SkillEntryProto {
 }
 
 // One share of a conversation, as recorded locally. Stored
-// OSCrypt-encrypted in the brave.ai_chat.conversation_shares pref, rather than
+// OSCrypt-encrypted in the crux.ai_chat.conversation_shares pref, rather than
 // in SQL, because `url` carries the conversation's decryption key and sharing
 // works whether or not conversation history is stored on disk.
 //

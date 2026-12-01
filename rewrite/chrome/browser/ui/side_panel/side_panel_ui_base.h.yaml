@@ -5,11 +5,11 @@
 
 substitutions:
   - description: |-
-      Let BraveSidePanelCoordinator reach SidePanelUIBase internals.
+      Let CruxSidePanelCoordinator reach SidePanelUIBase internals.
 
-      BraveSidePanelCoordinator overrides some of its protected and private
+      CruxSidePanelCoordinator overrides some of its protected and private
       methods and needs access to the private current_key_ member. Inheritance:
-      BraveSidePanelCoordinator -> SidePanelCoordinator -> SidePanelUIBase.
+      CruxSidePanelCoordinator -> SidePanelCoordinator -> SidePanelUIBase.
     add_friend:
       class_name: SidePanelUIBase
-      friend_type: class BraveSidePanelCoordinator
+      friend_type: class CruxSidePanelCoordinator

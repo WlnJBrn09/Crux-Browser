@@ -4,9 +4,9 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Link Brave's checked-in agent skills into the Claude Code discovery dir.
+"""Link Crux's checked-in agent skills into the Claude Code discovery dir.
 
-The source of truth for skills is ``src/brave/agents/skills/<name>/`` (versioned
+The source of truth for skills is ``src/crux/agents/skills/<name>/`` (versioned
 and reviewed, mirroring chromium's ``//agents/skills/``). Claude Code, however,
 only discovers skills under a ``skills/`` directory inside a ``.claude`` config
 dir. This script bridges the two by creating one symlink per skill:
@@ -39,9 +39,9 @@ import shutil
 import sys
 from pathlib import Path
 
-# .../src/brave/agents/skills/setup.py -> parents[2] == .../src/brave
-_BRAVE_SRC = Path(__file__).resolve().parents[2]
-_SKILLS_SRC = _BRAVE_SRC / 'agents' / 'skills'
+# .../src/crux/agents/skills/setup.py -> parents[2] == .../src/crux
+_CRUX_SRC = Path(__file__).resolve().parents[2]
+_SKILLS_SRC = _CRUX_SRC / 'agents' / 'skills'
 _IS_WINDOWS = os.name == 'nt'
 
 
@@ -53,7 +53,7 @@ def _discovery_dir(user: bool) -> Path:
     """Where Claude Code looks for skills."""
     if user:
         return Path.home() / '.claude' / 'skills'
-    return _BRAVE_SRC / '.claude' / 'skills'
+    return _CRUX_SRC / '.claude' / 'skills'
 
 
 def _is_skill_dir(path: Path) -> bool:
@@ -227,7 +227,7 @@ def main() -> int:
         '--user',
         action='store_true',
         help='Target ~/.claude/skills instead of the project '
-        'src/brave/.claude/skills.',
+        'src/crux/.claude/skills.',
     )
     parser.add_argument(
         '-q',

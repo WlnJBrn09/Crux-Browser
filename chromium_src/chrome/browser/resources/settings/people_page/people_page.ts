@@ -16,7 +16,7 @@ class SettingsPeoplePageElement extends SettingsPeoplePageElementChromium {
   }
 
   // We set signin.allowed to false (see
-  // BraveProfileManager::InitProfileUserPrefs), which would otherwise hide
+  // CruxProfileManager::InitProfileUserPrefs), which would otherwise hide
   // both #manage-google-account and #edit-profile ("Profile name and icon").
   // The lit_mangler override for this page already removes
   // #manage-google-account, but #edit-profile needs to stay, so force this

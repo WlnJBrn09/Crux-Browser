@@ -3,12 +3,12 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_COSMETIC_FILTERS_COSMETIC_FILTERS_TAB_HELPER_H_
-#define BRAVE_BROWSER_COSMETIC_FILTERS_COSMETIC_FILTERS_TAB_HELPER_H_
+#ifndef CRUX_BROWSER_COSMETIC_FILTERS_COSMETIC_FILTERS_TAB_HELPER_H_
+#define CRUX_BROWSER_COSMETIC_FILTERS_COSMETIC_FILTERS_TAB_HELPER_H_
 
 #include <string>
 
-#include "brave/components/cosmetic_filters/common/cosmetic_filters.mojom.h"
+#include "crux/components/cosmetic_filters/common/cosmetic_filters.mojom.h"
 #include "content/public/browser/render_frame_host_receiver_set.h"
 #include "content/public/browser/web_contents_user_data.h"
 
@@ -46,4 +46,4 @@ class CosmeticFiltersTabHelper
   WEB_CONTENTS_USER_DATA_KEY_DECL();
 };
 }  // namespace cosmetic_filters
-#endif  // BRAVE_BROWSER_COSMETIC_FILTERS_COSMETIC_FILTERS_TAB_HELPER_H_
+#endif  // CRUX_BROWSER_COSMETIC_FILTERS_COSMETIC_FILTERS_TAB_HELPER_H_

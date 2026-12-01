@@ -9,7 +9,7 @@ substitutions:
   - description: |
       Let the embedder contribute to the extension blocklist.
 
-      Brave ships its own list of malicious extensions via the component
+      Crux ships its own list of malicious extensions via the component
       updater; blocklist.cc.yaml folds the answer into Blocklist's results.
     add_to_public:
       class_name: ExtensionsBrowserClient

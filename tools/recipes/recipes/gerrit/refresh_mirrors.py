@@ -9,7 +9,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 
 import post_process
-from PB.recipes.brave.gerrit.refresh_mirrors import InputProperties
+from PB.recipes.crux.gerrit.refresh_mirrors import InputProperties
 from recipe_api import RecipeScriptApi
 from recipe_modules import (
     chromium_checkout,

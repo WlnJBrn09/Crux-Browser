@@ -9,7 +9,7 @@
 -LegacyCleanupsTest.Do
 
 # This test hardcodes "GoogleUpdateIsMachine" in a non-easily-replaceable way,
-# when we would need "BraveUpdateIsMachine".
+# when we would need "CruxUpdateIsMachine".
 -MiniInstallerConfigurationTest.IsSystemLevel
 
 # This test fails on CI because it runs under Admin account: the failure is due

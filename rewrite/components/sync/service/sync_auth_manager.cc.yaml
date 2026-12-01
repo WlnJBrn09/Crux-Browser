@@ -5,9 +5,9 @@
 
 substitutions:
   - description: |
-      Force a resolved managed status for Brave's fake Sync account.
+      Force a resolved managed status for Crux's fake Sync account.
 
-      Brave Sync uses a fake @brave.com account derived from the sync code,
+      Crux Sync uses a fake @brave.com account derived from the sync code,
       which has no real refresh token in IdentityManager, so
       AccountManagedStatusFinder can never resolve its managed status and it
       stays kPending forever. Upstream removed kSyncDetermineAccountManagedStatus

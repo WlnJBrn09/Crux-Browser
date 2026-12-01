@@ -5,10 +5,10 @@
 
 substitutions:
   - description: |
-      Befriend BraveOmniboxResultView
+      Befriend CruxOmniboxResultView
 
-      BraveOmniboxResultView, Brave's OmniboxResultView subclass, reads the
+      CruxOmniboxResultView, Crux's OmniboxResultView subclass, reads the
       protected `controller()` accessor of OmniboxPopupView.
     add_friend:
       class_name: OmniboxPopupView
-      friend_type: class BraveOmniboxResultView
+      friend_type: class CruxOmniboxResultView

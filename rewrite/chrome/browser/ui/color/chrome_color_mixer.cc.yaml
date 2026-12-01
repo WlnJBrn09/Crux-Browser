@@ -4,8 +4,8 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: 'Add the Brave theme colors after the upstream chrome colors.'
+  - description: 'Add the Crux theme colors after the upstream chrome colors.'
     after_function_impl:
       function_name: AddChromeColorMixer
       code: |-
-        AddBraveColorMixer(provider, key);
+        AddCruxColorMixer(provider, key);

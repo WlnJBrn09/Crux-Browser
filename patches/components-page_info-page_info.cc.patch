@@ -1,12 +1,12 @@
 diff --git a/components/page_info/page_info.cc b/components/page_info/page_info.cc
-index 929a3b29eedf1b8b970204f85834765d81180f77..6089a98de9603bc1ed9df4a15045cfa73e3309ae 100644
+index 929a3b29eedf1b8b970204f85834765d81180f77..8a532b95d5b9a2e754e5ff0071ace6e6b6edc519 100644
 --- a/components/page_info/page_info.cc
 +++ b/components/page_info/page_info.cc
 @@ -1420,6 +1420,9 @@ void PageInfo::PopulatePermissionInfo(PermissionInfo& permission_info,
  // second section, the default behavior used when no per-type exception applies.
  bool PageInfo::ShouldShowPermission(
      const PageInfo::PermissionInfo& info) const {
-+  if (!delegate_->BraveShouldShowPermission(info.type)) {
++  if (!delegate_->CruxShouldShowPermission(info.type)) {
 +    return false;
 +  }
  #if BUILDFLAG(IS_ANDROID)

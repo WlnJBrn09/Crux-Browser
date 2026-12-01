@@ -5,7 +5,7 @@
       "--version"
     ],
     "env": {
-      "CI": "brave"
+      "CI": "crux"
     },
     "env_prefixes": {
       "PATH": [
@@ -21,7 +21,7 @@
     ],
     "cwd": "[WORKSPACE]/out",
     "env": {
-      "CI": "brave"
+      "CI": "crux"
     },
     "env_prefixes": {
       "PATH": [

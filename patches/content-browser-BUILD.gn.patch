@@ -1,12 +1,12 @@
 diff --git a/content/browser/BUILD.gn b/content/browser/BUILD.gn
-index 0666c022908874dcc42bed0936bf71a3c43a092d..dee6557d6691d8f2b0b738f14aa2ac088a3f9fc7 100644
+index 0666c022908874dcc42bed0936bf71a3c43a092d..4dd7cd0890aed78a14cd80e77df1814168f088f1 100644
 --- a/content/browser/BUILD.gn
 +++ b/content/browser/BUILD.gn
 @@ -2,6 +2,7 @@
  # Use of this source code is governed by a BSD-style license that can be
  # found in the LICENSE file.
  
-+import("//brave/content/browser/sources.gni")
++import("//crux/content/browser/sources.gni")
  import("//base/allocator/partition_allocator/partition_alloc.gni")
  import("//build/buildflag_header.gni")
  import("//build/config/compiler/pgo/pgo.gni")
@@ -14,7 +14,7 @@ index 0666c022908874dcc42bed0936bf71a3c43a092d..dee6557d6691d8f2b0b738f14aa2ac08
      "//v8",
      "//v8:v8_version",
    ]
-+  deps += brave_content_browser_deps
++  deps += crux_content_browser_deps
  
    public_deps = [
      "//base",
@@ -22,7 +22,7 @@ index 0666c022908874dcc42bed0936bf71a3c43a092d..dee6557d6691d8f2b0b738f14aa2ac08
      "worker_host/worker_util.cc",
      "worker_host/worker_util.h",
    ]
-+  sources += brave_content_browser_sources
++  sources += crux_content_browser_sources
  
    if (is_android) {
      sources += [
@@ -30,7 +30,7 @@ index 0666c022908874dcc42bed0936bf71a3c43a092d..dee6557d6691d8f2b0b738f14aa2ac08
      "//content/test/*",
      "//content/web_test:web_test_browser",
    ]
-+  visibility += brave_content_browser_for_content_tests_visibility
++  visibility += crux_content_browser_for_content_tests_visibility
    if (!is_component_build) {
      public_deps = [ ":browser" ]
    } else {

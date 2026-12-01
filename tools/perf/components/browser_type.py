@@ -19,34 +19,34 @@ from components.perf_test_utils import (
   DownloadArchiveAndUnpack,
   DownloadFile,
   GetProcessOutput,
-  ToBravePlatformName,
+  ToCruxPlatformName,
   ToChromiumPlatformName,
 )
-from components.version import CHROME_VERSION_RE_PATTERN, BraveVersion
+from components.version import CHROME_VERSION_RE_PATTERN, CruxVersion
 
 
-class BraveChannel(Enum):
+class CruxChannel(Enum):
   NIGHTLY = 'Nightly'
   DEV = 'Dev'
   BETA = 'Beta'
   STABLE = ''
 
 
-def BraveChannelToVariationsChannel(
-  brave_channel: BraveChannel,
+def CruxChannelToVariationsChannel(
+  crux_channel: CruxChannel,
 ) -> Optional[str]:
-  if brave_channel == BraveChannel.NIGHTLY:
+  if crux_channel == CruxChannel.NIGHTLY:
     return 'canary'
-  if brave_channel == BraveChannel.DEV:
+  if crux_channel == CruxChannel.DEV:
     return 'dev'
-  if brave_channel == BraveChannel.BETA:
+  if crux_channel == CruxChannel.BETA:
     return 'beta'
-  if brave_channel == BraveChannel.STABLE:
+  if crux_channel == CruxChannel.STABLE:
     return 'stable'
   return None
 
 
-def _GetBraveDownloadUrl(tag: str, filename: str) -> str:
+def _GetCruxDownloadUrl(tag: str, filename: str) -> str:
   return (
     'https://github.com/brave/brave-browser/releases/download/'
     + f'{tag}/{filename}'
@@ -137,7 +137,7 @@ class BrowserType:
     self._report_as_reference = report_as_reference
 
   @property
-  def is_brave(self) -> bool:
+  def is_crux(self) -> bool:
     return False
 
   @property
@@ -177,7 +177,7 @@ class BrowserType:
   def DownloadBrowserBinary(
     self,
     url: Optional[str],
-    version: BraveVersion,
+    version: CruxVersion,
     out_dir: str,
     common_options: CommonOptions,
   ) -> str:
@@ -197,29 +197,29 @@ class BrowserType:
     raise RuntimeError(f'Unsupported platfrom {sys.platform}')
 
 
-class BraveBrowserTypeImpl(BrowserType):
-  def __init__(self, brave_channel: BraveChannel):
+class CruxBrowserTypeImpl(BrowserType):
+  def __init__(self, crux_channel: CruxChannel):
     super().__init__(
-      'brave', 'Brave Browser', brave_channel.value, [], [], False
+      'crux', 'Crux Browser', crux_channel.value, [], [], False
     )
-    self._brave_channel = brave_channel
+    self._crux_channel = crux_channel
 
   @property
-  def is_brave(self) -> bool:
+  def is_crux(self) -> bool:
     return True
 
   def GetVariationsChannel(self) -> Optional[str]:
-    return BraveChannelToVariationsChannel(self._brave_channel)
+    return CruxChannelToVariationsChannel(self._crux_channel)
 
   def _GetWinInstallPath(self) -> str:
-    app_name = 'Brave-Browser'
+    app_name = 'Crux-Browser'
     if self.channel is not None:
       app_name += '-' + self.channel
     return os.path.join(
       os.path.expanduser('~'),
       'AppData',
       'Local',
-      'BraveSoftware',
+      'CruxSoftware',
       app_name,
       'Application',
     )
@@ -227,7 +227,7 @@ class BraveBrowserTypeImpl(BrowserType):
   def DownloadBrowserBinary(
     self,
     url: Optional[str],
-    version: BraveVersion,
+    version: CruxVersion,
     out_dir: str,
     common_options: CommonOptions,
   ) -> str:
@@ -242,22 +242,22 @@ class BraveBrowserTypeImpl(BrowserType):
       target_os == 'windows' and version_parts[0] == 1 and version_parts[1] < 35
     ):
       if url is None:
-        url = _GetBraveDownloadUrl(
-          tag, f'BraveBrowserStandaloneSilent{self.channel}Setup.exe'
+        url = _GetCruxDownloadUrl(
+          tag, f'CruxBrowserStandaloneSilent{self.channel}Setup.exe'
         )
       return _DownloadWinInstallerAndExtract(
-        out_dir, url, self._GetWinInstallPath(), 'brave.exe'
+        out_dir, url, self._GetWinInstallPath(), 'crux.exe'
       )
     if target_os == 'android':
       if url is None:
-        url = _GetBraveDownloadUrl(tag, 'Bravearm64Universal.apk')
-      apk_filename = os.path.join(out_dir, f'brave-{version.to_string()}.apk')
+        url = _GetCruxDownloadUrl(tag, 'Cruxarm64Universal.apk')
+      apk_filename = os.path.join(out_dir, f'crux-{version.to_string()}.apk')
       DownloadFile(url, apk_filename)
       return apk_filename
 
     if url is None:
-      brave_platform = ToBravePlatformName(target_os)
-      url = _GetBraveDownloadUrl(tag, f'brave-{tag}-{brave_platform}.zip')
+      crux_platform = ToCruxPlatformName(target_os)
+      url = _GetCruxDownloadUrl(tag, f'crux-{tag}-{crux_platform}.zip')
     DownloadArchiveAndUnpack(out_dir, url)
     _FixUpUnpackedBrowser(out_dir)
 
@@ -274,7 +274,7 @@ class ChromiumBrowserTypeImpl(BrowserType):
   def DownloadBrowserBinary(
     self,
     url: Optional[str],
-    version: BraveVersion,
+    version: CruxVersion,
     out_dir: str,
     common_options: CommonOptions,
   ) -> str:
@@ -289,8 +289,8 @@ class ChromiumBrowserTypeImpl(BrowserType):
       DownloadFile(url, apk_path)
       return apk_path
 
-    brave_platform_name = ToBravePlatformName(target_os)
-    filename = f'chromium-{chromium_version_str}-{brave_platform_name}.zip'
+    crux_platform_name = ToCruxPlatformName(target_os)
+    filename = f'chromium-{chromium_version_str}-{crux_platform_name}.zip'
     if url is None:
       url = _GetChromiumDownloadUrl(chromium_version_str, filename)
     DownloadArchiveAndUnpack(out_dir, url)
@@ -305,7 +305,7 @@ class ChromeBrowserTypeImpl(BrowserType):
   def DownloadBrowserBinary(
     self,
     url: Optional[str],
-    version: BraveVersion,
+    version: CruxVersion,
     out_dir: str,
     common_options: CommonOptions,
   ) -> str:
@@ -329,7 +329,7 @@ class ChromeOfficialBrowserTypeImpl(ChromeBrowserTypeImpl):
   def DownloadBrowserBinary(
     self,
     url: Optional[str],
-    version: BraveVersion,
+    version: CruxVersion,
     out_dir: str,
     common_options: CommonOptions,
   ) -> str:
@@ -352,7 +352,7 @@ class ChromeTestingBrowserTypeImpl(ChromeBrowserTypeImpl):
   def DownloadBrowserBinary(
     self,
     url: Optional[str],
-    version: BraveVersion,
+    version: CruxVersion,
     out_dir: str,
     common_options: CommonOptions,
   ) -> str:
@@ -378,12 +378,12 @@ def ParseBrowserType(browser: str) -> BrowserType:
   if browser == 'chrome':
     return ChromeTestingBrowserTypeImpl('for Testing')
 
-  if browser in ['brave', 'brave-nightly']:
-    return BraveBrowserTypeImpl(BraveChannel.NIGHTLY)
-  if browser == 'brave-beta':
-    return BraveBrowserTypeImpl(BraveChannel.BETA)
-  if browser == 'brave-stable':
-    return BraveBrowserTypeImpl(BraveChannel.STABLE)
+  if browser in ['crux', 'crux-nightly']:
+    return CruxBrowserTypeImpl(CruxChannel.NIGHTLY)
+  if browser == 'crux-beta':
+    return CruxBrowserTypeImpl(CruxChannel.BETA)
+  if browser == 'crux-stable':
+    return CruxBrowserTypeImpl(CruxChannel.STABLE)
   if browser.startswith('custom'):
     return BrowserType(browser, browser, '', [], [], False)
 

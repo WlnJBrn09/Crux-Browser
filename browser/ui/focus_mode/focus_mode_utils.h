@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_FOCUS_MODE_FOCUS_MODE_UTILS_H_
-#define BRAVE_BROWSER_UI_FOCUS_MODE_FOCUS_MODE_UTILS_H_
+#ifndef CRUX_BROWSER_UI_FOCUS_MODE_FOCUS_MODE_UTILS_H_
+#define CRUX_BROWSER_UI_FOCUS_MODE_FOCUS_MODE_UTILS_H_
 
 class BrowserWindowInterface;
 
@@ -16,4 +16,4 @@ bool BrowserSupportsFocusMode(const BrowserWindowInterface* browser);
 // specified browser.
 bool IsFocusModeEnabled(const BrowserWindowInterface* browser);
 
-#endif  // BRAVE_BROWSER_UI_FOCUS_MODE_FOCUS_MODE_UTILS_H_
+#endif  // CRUX_BROWSER_UI_FOCUS_MODE_FOCUS_MODE_UTILS_H_

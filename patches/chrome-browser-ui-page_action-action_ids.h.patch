@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/page_action/action_ids.h b/chrome/browser/ui/page_action/action_ids.h
-index 31b76346aad5520407205c6f4d33a2f737df1c82..a93e677eb6087558a0e070a2b9613bd781e833b7 100644
+index 31b76346aad5520407205c6f4d33a2f737df1c82..1f6d0bf32fd339ccc9b98900841b2004cc963aea 100644
 --- a/chrome/browser/ui/page_action/action_ids.h
 +++ b/chrome/browser/ui/page_action/action_ids.h
 @@ -22,6 +22,13 @@ namespace page_actions {
@@ -12,7 +12,7 @@ index 31b76346aad5520407205c6f4d33a2f737df1c82..a93e677eb6087558a0e070a2b9613bd7
 +    kActionShowWaybackMachine,
 +    kActionShowPlaylistPageAction,
 +    kActionShowOnionLocation,
-+    kActionShowBraveNews,
++    kActionShowCruxNews,
      kActionSidePanelShowLensOverlayResults,
      kActionLensOverlayHomework,
      kActionShowTranslate,

@@ -3,25 +3,25 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/ai_chat/core/common/buildflags/buildflags.gni")
-import("//brave/components/brave_ads/buildflags/buildflags.gni")
-import("//brave/components/brave_wallet/common/buildflags/buildflags.gni")
+import("//crux/components/ai_chat/core/common/buildflags/buildflags.gni")
+import("//crux/components/crux_ads/buildflags/buildflags.gni")
+import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
 import("//extensions/buildflags/buildflags.gni")
 
 source_set("misc_metrics") {
   sources = [
-    "//brave/browser/misc_metrics/media_session_metrics_impl.h",
-    "//brave/browser/misc_metrics/process_misc_metrics.h",
-    "//brave/browser/misc_metrics/profile_misc_metrics_service.h",
-    "//brave/browser/misc_metrics/profile_misc_metrics_service_factory.h",
+    "//crux/browser/misc_metrics/media_session_metrics_impl.h",
+    "//crux/browser/misc_metrics/process_misc_metrics.h",
+    "//crux/browser/misc_metrics/profile_misc_metrics_service.h",
+    "//crux/browser/misc_metrics/profile_misc_metrics_service_factory.h",
   ]
 
   deps = [
     "//base",
-    "//brave/components/ai_chat/core/common/buildflags",
-    "//brave/components/misc_metrics",
-    "//brave/components/p3a_utils",
-    "//brave/components/time_period_storage",
+    "//crux/components/ai_chat/core/common/buildflags",
+    "//crux/components/misc_metrics",
+    "//crux/components/p3a_utils",
+    "//crux/components/time_period_storage",
     "//chrome/browser/profiles:profile",
     "//components/keyed_service/content",
     "//components/keyed_service/core",
@@ -34,51 +34,51 @@ source_set("misc_metrics") {
 
 static_library("misc_metrics_impl") {
   visibility = [
-    "//brave/browser:core",
-    "//brave/browser/misc_metrics/*",
+    "//crux/browser:core",
+    "//crux/browser/misc_metrics/*",
   ]
   if (!is_android) {
-    visibility += [ "//brave/browser/ui/tabs:impl" ]
+    visibility += [ "//crux/browser/ui/tabs:impl" ]
   } else {
-    visibility += [ "//brave/browser/android:tabs_impl" ]
+    visibility += [ "//crux/browser/android:tabs_impl" ]
   }
 
   sources = [
-    "//brave/browser/misc_metrics/captcha_metrics.cc",
-    "//brave/browser/misc_metrics/captcha_metrics.h",
-    "//brave/browser/misc_metrics/doh_metrics.cc",
-    "//brave/browser/misc_metrics/doh_metrics.h",
-    "//brave/browser/misc_metrics/fingerprint_frequency_metrics.cc",
-    "//brave/browser/misc_metrics/fingerprint_frequency_metrics.h",
-    "//brave/browser/misc_metrics/media_session_metrics_impl.cc",
-    "//brave/browser/misc_metrics/page_metrics_tab_helper.cc",
-    "//brave/browser/misc_metrics/page_metrics_tab_helper.h",
-    "//brave/browser/misc_metrics/process_misc_metrics.cc",
-    "//brave/browser/misc_metrics/profile_misc_metrics_service.cc",
-    "//brave/browser/misc_metrics/profile_misc_metrics_service_factory.cc",
-    "//brave/browser/misc_metrics/uptime_monitor_impl.cc",
-    "//brave/browser/misc_metrics/uptime_monitor_impl.h",
+    "//crux/browser/misc_metrics/captcha_metrics.cc",
+    "//crux/browser/misc_metrics/captcha_metrics.h",
+    "//crux/browser/misc_metrics/doh_metrics.cc",
+    "//crux/browser/misc_metrics/doh_metrics.h",
+    "//crux/browser/misc_metrics/fingerprint_frequency_metrics.cc",
+    "//crux/browser/misc_metrics/fingerprint_frequency_metrics.h",
+    "//crux/browser/misc_metrics/media_session_metrics_impl.cc",
+    "//crux/browser/misc_metrics/page_metrics_tab_helper.cc",
+    "//crux/browser/misc_metrics/page_metrics_tab_helper.h",
+    "//crux/browser/misc_metrics/process_misc_metrics.cc",
+    "//crux/browser/misc_metrics/profile_misc_metrics_service.cc",
+    "//crux/browser/misc_metrics/profile_misc_metrics_service_factory.cc",
+    "//crux/browser/misc_metrics/uptime_monitor_impl.cc",
+    "//crux/browser/misc_metrics/uptime_monitor_impl.h",
   ]
 
   deps = [
     "//base",
-    "//brave/browser:browser_process",
-    "//brave/browser/brave_search",
-    "//brave/browser/brave_stats",
-    "//brave/browser/misc_metrics",
-    "//brave/browser/profiles:util",
-    "//brave/browser/search_engines",
-    "//brave/browser/serp_metrics",
-    "//brave/components/brave_ads/buildflags",
-    "//brave/components/brave_shields/core/common",
-    "//brave/components/constants",
-    "//brave/components/misc_metrics",
-    "//brave/components/ntp_background_images/browser",
-    "//brave/components/ntp_background_images/common",
-    "//brave/components/p3a_utils",
-    "//brave/components/resources:static_resources_grit",
-    "//brave/components/script_injector/common/mojom",
-    "//brave/components/time_period_storage",
+    "//crux/browser:browser_process",
+    "//crux/browser/crux_search",
+    "//crux/browser/crux_stats",
+    "//crux/browser/misc_metrics",
+    "//crux/browser/profiles:util",
+    "//crux/browser/search_engines",
+    "//crux/browser/serp_metrics",
+    "//crux/components/crux_ads/buildflags",
+    "//crux/components/crux_shields/core/common",
+    "//crux/components/constants",
+    "//crux/components/misc_metrics",
+    "//crux/components/ntp_background_images/browser",
+    "//crux/components/ntp_background_images/common",
+    "//crux/components/p3a_utils",
+    "//crux/components/resources:static_resources_grit",
+    "//crux/components/script_injector/common/mojom",
+    "//crux/components/time_period_storage",
     "//chrome/browser:browser_process",
     "//chrome/browser:shell_integration",
     "//chrome/browser/autofill",
@@ -112,11 +112,11 @@ static_library("misc_metrics_impl") {
   ]
 
   if (enable_ai_chat) {
-    deps += [ "//brave/components/ai_chat/core/browser" ]
+    deps += [ "//crux/components/ai_chat/core/browser" ]
   }
 
-  if (enable_brave_ads) {
-    deps += [ "//brave/components/brave_ads/core/public:headers" ]
+  if (enable_crux_ads) {
+    deps += [ "//crux/components/crux_ads/core/public:headers" ]
   }
 
   # profile_misc_metrics_service.cc/profile_misc_metrics_service_factory.cc's
@@ -131,38 +131,38 @@ static_library("misc_metrics_impl") {
 
   if (enable_extensions) {
     sources += [
-      "//brave/browser/misc_metrics/extension_metrics.cc",
-      "//brave/browser/misc_metrics/extension_metrics.h",
+      "//crux/browser/misc_metrics/extension_metrics.cc",
+      "//crux/browser/misc_metrics/extension_metrics.h",
     ]
 
-    deps += [ "//brave/browser/extensions/manifest_v2" ]
+    deps += [ "//crux/browser/extensions/manifest_v2" ]
   }
 
   if (!is_android) {
     sources += [
-      "//brave/browser/misc_metrics/default_browser_monitor_delegate_impl.cc",
-      "//brave/browser/misc_metrics/default_browser_monitor_delegate_impl.h",
-      "//brave/browser/misc_metrics/profile_new_tab_metrics.cc",
-      "//brave/browser/misc_metrics/profile_new_tab_metrics.h",
-      "//brave/browser/misc_metrics/theme_metrics.cc",
-      "//brave/browser/misc_metrics/theme_metrics.h",
-      "//brave/browser/misc_metrics/vertical_tab_metrics.cc",
-      "//brave/browser/misc_metrics/vertical_tab_metrics.h",
+      "//crux/browser/misc_metrics/default_browser_monitor_delegate_impl.cc",
+      "//crux/browser/misc_metrics/default_browser_monitor_delegate_impl.h",
+      "//crux/browser/misc_metrics/profile_new_tab_metrics.cc",
+      "//crux/browser/misc_metrics/profile_new_tab_metrics.h",
+      "//crux/browser/misc_metrics/theme_metrics.cc",
+      "//crux/browser/misc_metrics/theme_metrics.h",
+      "//crux/browser/misc_metrics/vertical_tab_metrics.cc",
+      "//crux/browser/misc_metrics/vertical_tab_metrics.h",
     ]
     deps += [
       ":usage_clock",
-      "//brave/browser/extensions/manifest_v2",
-      "//brave/browser/new_tab",
-      "//brave/browser/themes",
-      "//brave/browser/ui:brave_tab_prefs",
+      "//crux/browser/extensions/manifest_v2",
+      "//crux/browser/new_tab",
+      "//crux/browser/themes",
+      "//crux/browser/ui:crux_tab_prefs",
       "//chrome/browser/themes",
       "//chrome/browser/ui/tabs:tab_strip",
     ]
   } else {
     sources += [
-      "//brave/browser/misc_metrics/misc_android_metrics.cc",
-      "//brave/browser/misc_metrics/misc_android_metrics.h",
-      "//brave/browser/misc_metrics/misc_android_metrics_factory_android.cc",
+      "//crux/browser/misc_metrics/misc_android_metrics.cc",
+      "//crux/browser/misc_metrics/misc_android_metrics.h",
+      "//crux/browser/misc_metrics/misc_android_metrics_factory_android.cc",
     ]
     deps += [
       "//chrome/android:chrome_jni_headers",
@@ -175,8 +175,8 @@ static_library("misc_metrics_impl") {
 if (!is_android) {
   source_set("usage_clock") {
     sources = [
-      "//brave/browser/misc_metrics/usage_clock.cc",
-      "//brave/browser/misc_metrics/usage_clock.h",
+      "//crux/browser/misc_metrics/usage_clock.cc",
+      "//crux/browser/misc_metrics/usage_clock.h",
     ]
 
     deps = [
@@ -201,12 +201,12 @@ source_set("unit_tests") {
   deps = [
     "//base",
     "//base/test:test_support",
-    "//brave/browser",
-    "//brave/browser/misc_metrics",
-    "//brave/browser/misc_metrics:misc_metrics_impl",
-    "//brave/components/brave_rewards/core",
-    "//brave/components/misc_metrics",
-    "//brave/components/p3a_utils:test_support",
+    "//crux/browser",
+    "//crux/browser/misc_metrics",
+    "//crux/browser/misc_metrics:misc_metrics_impl",
+    "//crux/components/crux_rewards/core",
+    "//crux/components/misc_metrics",
+    "//crux/components/p3a_utils:test_support",
     "//chrome/browser",
     "//chrome/browser/bookmarks",
     "//chrome/browser/content_settings:content_settings_factory",
@@ -234,8 +234,8 @@ source_set("unit_tests") {
 
     deps += [
       ":usage_clock",
-      "//brave/browser/new_tab",
-      "//brave/browser/themes",
+      "//crux/browser/new_tab",
+      "//crux/browser/themes",
       "//chrome/browser/metrics/desktop_session_duration",
       "//chrome/browser/themes",
       "//chrome/test/base:testing_browser_process",
@@ -245,7 +245,7 @@ source_set("unit_tests") {
   if (enable_extensions) {
     sources += [ "extension_metrics_unittest.cc" ]
 
-    deps += [ "//brave/browser/extensions/manifest_v2" ]
+    deps += [ "//crux/browser/extensions/manifest_v2" ]
   }
 }
 
@@ -258,7 +258,7 @@ source_set("browser_tests") {
   ]
 
   # The web3 proxy is only injected alongside a wallet provider.
-  if (enable_brave_wallet) {
+  if (enable_crux_wallet) {
     sources += [ "web3_metrics_browsertest.cc" ]
   }
 
@@ -269,12 +269,12 @@ source_set("browser_tests") {
   deps = [
     "//base",
     "//base/test:test_support",
-    "//brave/browser:browser_process",
-    "//brave/browser/misc_metrics",
-    "//brave/browser/misc_metrics:misc_metrics_impl",
-    "//brave/browser/ui:brave_tab_prefs",
-    "//brave/components/constants",
-    "//brave/components/misc_metrics",
+    "//crux/browser:browser_process",
+    "//crux/browser/misc_metrics",
+    "//crux/browser/misc_metrics:misc_metrics_impl",
+    "//crux/browser/ui:crux_tab_prefs",
+    "//crux/components/constants",
+    "//crux/components/misc_metrics",
     "//chrome/browser:browser_process",
     "//chrome/browser/page_load_metrics",
     "//chrome/browser/profiles:profile",
@@ -298,11 +298,11 @@ source_set("browser_tests") {
     ]
   }
 
-  if (enable_brave_wallet) {
+  if (enable_crux_wallet) {
     deps += [
-      "//brave/browser/brave_wallet",
-      "//brave/components/brave_wallet/browser",
-      "//brave/components/brave_wallet/browser:test_support",
+      "//crux/browser/crux_wallet",
+      "//crux/components/crux_wallet/browser",
+      "//crux/components/crux_wallet/browser:test_support",
     ]
   }
 

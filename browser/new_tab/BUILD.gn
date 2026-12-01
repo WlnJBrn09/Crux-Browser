@@ -22,7 +22,7 @@ if (!is_android) {
   }
 
   source_set("impl") {
-    visibility = [ "//brave/browser:core" ]
+    visibility = [ "//crux/browser:core" ]
 
     sources = [
       "new_tab_shows_navigation_throttle.cc",
@@ -33,8 +33,8 @@ if (!is_android) {
 
     deps = [
       "//base",
-      "//brave/app:brave_generated_resources_grit",
-      "//brave/components/constants",
+      "//crux/app:crux_generated_resources_grit",
+      "//crux/components/constants",
       "//chrome/browser/profiles:profile",
       "//chrome/browser/search",
       "//chrome/common",
@@ -80,9 +80,9 @@ source_set("unittest") {
     sources = [ "new_tab_shows_options_unittest.cc" ]
     deps = [
       ":new_tab",
-      "//brave/browser",
-      "//brave/common",
-      "//brave/components/constants",
+      "//crux/browser",
+      "//crux/common",
+      "//crux/components/constants",
       "//chrome/common",
       "//chrome/test:test_support",
       "//chrome/test/base:testing_browser_process",

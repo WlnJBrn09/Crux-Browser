@@ -11,9 +11,9 @@ import { parseEnv } from 'node:util'
 import * as Log from './log.ts'
 
 /**
- * EnvConfig - Unified configuration loader for Brave build system
+ * EnvConfig - Unified configuration loader for Crux build system
  *
- * This class manages all configuration loading for the Brave build system,
+ * This class manages all configuration loading for the Crux build system,
  * combining values from multiple sources with a clear priority order:
  *   1. Variables from .env files (highest priority)
  *   2. Package configuration from package.json

@@ -7,7 +7,7 @@
 #include "base/functional/bind.h"
 #include "base/test/launcher/unit_test_launcher.h"
 #include "base/test/test_io_thread.h"
-#include "brave/test/base/brave_unit_test_suite.h"
+#include "crux/test/base/crux_unit_test_suite.h"
 #include "build/build_config.h"
 #include "content/public/test/unittest_test_suite.h"
 #include "mojo/core/embedder/scoped_ipc_support.h"
@@ -18,7 +18,7 @@
 
 int main(int argc, char **argv) {
   content::UnitTestTestSuite test_suite(
-      new BraveUnitTestSuite(argc, argv),
+      new CruxUnitTestSuite(argc, argv),
       base::BindRepeating(
           content::UnitTestTestSuite::CreateTestContentClients));
 

@@ -2,13 +2,13 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""git_cr follow-renames — repair brave-core artefacts after upstream renames.
+"""git_cr follow-renames — repair crux-core artefacts after upstream renames.
 
 For each file rename found in the Chromium git log for the given revision
-reference or range, updates every brave-core artefact that references the old
+reference or range, updates every crux-core artefact that references the old
 path: chromium_src/ shadow files (move + shadow include + include guard) and
-copies in Brave-only subdirectories, with the GN strings naming them,
-rewrite/ plaster files (move + patch deletion), and all cross-brave-core
+copies in Crux-only subdirectories, with the GN strings naming them,
+rewrite/ plaster files (move + patch deletion), and all cross-crux-core
 #include/#import/comment/BUILD.gn references.
 
 Usage
@@ -52,7 +52,7 @@ from alias.source_rewrite import (
     rewrite_guard_in_file,
     update_references,
     update_shadow_include,
-    walk_brave_core,
+    walk_crux_core,
 )
 
 _RenamePair = tuple[Path, Path]
@@ -63,7 +63,7 @@ def cmd_follow_renames(args: list[str]) -> int:
     parser = argparse.ArgumentParser(
         prog='git cr follow-renames',
         description=(
-            'Repair brave-core artefacts after upstream Chromium file renames.'
+            'Repair crux-core artefacts after upstream Chromium file renames.'
         ),
     )
     parser.add_argument(
@@ -138,7 +138,7 @@ _EXTENDS = re.compile(r'\bclass\s+\w+(?:\s*<[^>{]*>)?\s+extends\s+([\w.]+)')
 def _follow_moved_packages(
     renames: list[_RenamePair], no_git: bool
 ) -> list[Path]:
-    """Moves Brave's Java subclasses of classes upstream moved to another
+    """Moves Crux's Java subclasses of classes upstream moved to another
     package along with them, and returns them at their new paths.
 
     A subclass in the class's old package relies on its package-private
@@ -157,10 +157,10 @@ def _follow_moved_packages(
             moved_classes[old_fqn] = new_fqn
     if not moved_classes:
         return []
-    brave_root = repository.brave.root.resolve()
-    brave_in_src = brave_root.relative_to(repository.chromium.root.resolve())
+    crux_root = repository.crux.root.resolve()
+    crux_in_src = crux_root.relative_to(repository.chromium.root.resolve())
     moved = []
-    for path in sorted((brave_root / 'android').rglob('*.java')):
+    for path in sorted((crux_root / 'android').rglob('*.java')):
         text = path.read_bytes().decode('utf-8')
         package = _PACKAGE.search(text)
         base = _EXTENDS.search(text)
@@ -180,7 +180,7 @@ def _follow_moved_packages(
             None,
         )
         old_dir = old_package.replace('.', '/')
-        rel = path.relative_to(brave_root)
+        rel = path.relative_to(crux_root)
         if new_fqn is None or not rel.parent.as_posix().endswith(old_dir):
             continue
         new_package = new_fqn.rpartition('.')[0]
@@ -191,7 +191,7 @@ def _follow_moved_packages(
             )
             / rel.name
         )
-        new_path = brave_root / new_rel
+        new_path = crux_root / new_rel
         new_path.parent.mkdir(parents=True, exist_ok=True)
         if no_git:
             path.rename(new_path)
@@ -207,7 +207,7 @@ def _follow_moved_packages(
             flags=re.MULTILINE,
         )
         new_path.write_text(text, encoding='utf-8', newline='\n')
-        update_references(brave_in_src / rel, brave_in_src / new_rel)
+        update_references(crux_in_src / rel, crux_in_src / new_rel)
         moved.append(new_path)
     return moved
 
@@ -272,13 +272,13 @@ def _repair_chromium_src(
     """
     moved = []
     old_mangler = (
-        repository.brave.root
+        repository.crux.root
         / 'chromium_src'
         / f'{old_chromium}.lit_mangler.ts'
     )
     if old_mangler.exists():
         new_mangler = (
-            repository.brave.root
+            repository.crux.root
             / 'chromium_src'
             / f'{new_chromium}.lit_mangler.ts'
         )
@@ -289,11 +289,11 @@ def _repair_chromium_src(
             terminal.run_git('mv', str(old_mangler), str(new_mangler))
         moved.append(new_mangler)
 
-    old_shadow = repository.brave.root / 'chromium_src' / old_chromium
+    old_shadow = repository.crux.root / 'chromium_src' / old_chromium
     if not old_shadow.exists():
         return moved
 
-    new_shadow = repository.brave.root / 'chromium_src' / new_chromium
+    new_shadow = repository.crux.root / 'chromium_src' / new_chromium
     new_shadow.parent.mkdir(parents=True, exist_ok=True)
 
     if no_git:
@@ -325,15 +325,15 @@ def _repair_chromium_src_copies(
     no_git: bool,
 ) -> list[Path]:
     """Moves the `chromium_src` copies of a renamed file that sit in
-    Brave-only subdirectories of its directory, and returns them at their new
+    Crux-only subdirectories of its directory, and returns them at their new
     paths.
 
-    Brave keeps one replacement per branding there (e.g.
-    `chromium_src/chrome/installer/linux/common/brave-browser/`). A
+    Crux keeps one replacement per branding there (e.g.
+    `chromium_src/chrome/installer/linux/common/crux-browser/`). A
     subdirectory upstream has, or renamed files out of, holds shadows of other
     upstream files instead, which their own renames move.
     """
-    chromium_src = repository.brave.root / 'chromium_src'
+    chromium_src = repository.crux.root / 'chromium_src'
     old_dir = chromium_src / old_chromium.parent
     if not old_dir.is_dir():
         return []
@@ -362,16 +362,16 @@ _GN_STRING = re.compile(r'"([^"\n]*)"')
 
 
 def _rewrite_gn_strings(old_chromium: Path, new_chromium: Path) -> None:
-    """Rewrites the strings in Brave's GN files that name a renamed file
-    Brave replaces: its `chromium_src` copies, whatever lies between
-    (`//brave/chromium_src/<dir>/$branding/<name>`), and the file itself, from
+    """Rewrites the strings in Crux's GN files that name a renamed file
+    Crux replaces: its `chromium_src` copies, whatever lies between
+    (`//crux/chromium_src/<dir>/$branding/<name>`), and the file itself, from
     the source root or relative to one of its directories (`common/<name>`, in
     a list excluding upstream's copy)."""
     old_name, new_name = old_chromium.name, new_chromium.name
     old_parent = old_chromium.parent.as_posix()
     new_parent = new_chromium.parent.as_posix()
-    old_copies = f'//brave/chromium_src/{old_parent}/'
-    new_copies = f'//brave/chromium_src/{new_parent}/'
+    old_copies = f'//crux/chromium_src/{old_parent}/'
+    new_copies = f'//crux/chromium_src/{new_parent}/'
 
     def rewrite(match: re.Match[str]) -> str:
         text = match[1]
@@ -393,7 +393,7 @@ def _rewrite_gn_strings(old_chromium: Path, new_chromium: Path) -> None:
         relative = posixpath.relpath(new_chromium.as_posix(), base or '.')
         return f'"{relative}"'
 
-    for path in walk_brave_core():
+    for path in walk_crux_core():
         if path.suffix not in ('.gn', '.gni'):
             continue
         content = path.read_bytes().decode('utf-8')
@@ -472,7 +472,7 @@ def _repair_patch_files(
     path, the file is renamed, then git apply --3way is attempted. A warning
     is logged if the apply fails.
     """
-    patches_path = repository.brave.root / 'patches'
+    patches_path = repository.crux.root / 'patches'
     old_patch = patches_path / patch_name_for(old_chromium)
     if not old_patch.exists():
         return
@@ -505,7 +505,7 @@ def _repair_patch_files(
 
     try:
         # `git apply` runs with chromium as its cwd (via run_git's `-C`), so
-        # pass the patch path resolved to absolute; a brave-relative path
+        # pass the patch path resolved to absolute; a crux-relative path
         # would not be found from chromium's cwd.
         repository.chromium.run_git(
             'apply',

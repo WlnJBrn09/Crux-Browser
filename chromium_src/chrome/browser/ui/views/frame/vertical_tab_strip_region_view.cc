@@ -20,8 +20,8 @@
 #include "ui/display/screen.h"
 #include "ui/gfx/geometry/rect_f.h"
 
-// Defined in //brave/browser/ui/views/tabs/vertical_tab_utils.cc.
-bool BraveIsInVerticalTabHotCorner(const gfx::PointF& point_in_screen,
+// Defined in //crux/browser/ui/views/tabs/vertical_tab_utils.cc.
+bool CruxIsInVerticalTabHotCorner(const gfx::PointF& point_in_screen,
                                    BrowserView* browser_view,
                                    bool is_on_right);
 
@@ -115,7 +115,7 @@ gfx::Point VerticalTabStripRegionView::GetLinkDropArrowPosition(
   return point;
 }
 void VerticalTabStripRegionView::ObserveHideCompletelyPref() {
-  if (!base::FeatureList::IsEnabled(tabs::kBraveVerticalTabHideCompletely)) {
+  if (!base::FeatureList::IsEnabled(tabs::kCruxVerticalTabHideCompletely)) {
     return;
   }
 
@@ -126,7 +126,7 @@ void VerticalTabStripRegionView::ObserveHideCompletelyPref() {
   PrefService* prefs = browser_view()->GetProfile()->GetPrefs();
   hide_completely_pref_registrar_.Init(prefs);
   hide_completely_pref_registrar_.Add(
-      brave_tabs::kVerticalTabsHideCompletelyWhenCollapsed,
+      crux_tabs::kVerticalTabsHideCompletelyWhenCollapsed,
       base::BindRepeating(
           &VerticalTabStripRegionView::OnHideCompletelyPrefChanged,
           base::Unretained(this)));
@@ -149,7 +149,7 @@ void VerticalTabStripRegionView::HandleMouseMoveEvent(
 
   UpdateExpandOnHoverState(
       IsMouseHovered() ||
-      BraveIsInVerticalTabHotCorner(point_in_screen, browser_view(),
+      CruxIsInVerticalTabHotCorner(point_in_screen, browser_view(),
                                     state_controller_->IsVerticalTabOnRight()));
 }
 
@@ -158,7 +158,7 @@ bool VerticalTabStripRegionView_ChromiumImpl::IsMouseInHotCorner() const {
     return false;
   }
 
-  return BraveIsInVerticalTabHotCorner(
+  return CruxIsInVerticalTabHotCorner(
       gfx::PointF(display::Screen::Get()->GetCursorScreenPoint()),
       browser_view(), state_controller_->IsVerticalTabOnRight());
 }
@@ -171,12 +171,12 @@ bool VerticalTabStripRegionView::IsVerticalTabStripLeading() const {
 }
 
 // Upstream has no left/right placement of the vertical tab strip, so observe
-// Brave's kVerticalTabsOnRight pref to relayout the region when it changes.
+// Crux's kVerticalTabsOnRight pref to relayout the region when it changes.
 void VerticalTabStripRegionView::ObserveVerticalTabOnRightPref() {
   vertical_tab_on_right_pref_registrar_.Init(
       browser_view()->GetProfile()->GetPrefs());
   vertical_tab_on_right_pref_registrar_.Add(
-      brave_tabs::kVerticalTabsOnRight,
+      crux_tabs::kVerticalTabsOnRight,
       base::BindRepeating(
           &VerticalTabStripRegionView::OnVerticalTabOnRightPrefChanged,
           base::Unretained(this)));

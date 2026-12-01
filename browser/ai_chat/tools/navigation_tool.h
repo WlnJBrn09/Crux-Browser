@@ -3,13 +3,13 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_AI_CHAT_TOOLS_NAVIGATION_TOOL_H_
-#define BRAVE_BROWSER_AI_CHAT_TOOLS_NAVIGATION_TOOL_H_
+#ifndef CRUX_BROWSER_AI_CHAT_TOOLS_NAVIGATION_TOOL_H_
+#define CRUX_BROWSER_AI_CHAT_TOOLS_NAVIGATION_TOOL_H_
 
-#include "brave/browser/ai_chat/content_agent_task_provider.h"
-#include "brave/components/ai_chat/core/browser/tools/tool.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/browser/ai_chat/content_agent_task_provider.h"
+#include "crux/components/ai_chat/core/browser/tools/tool.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
 
 namespace ai_chat {
 
@@ -48,4 +48,4 @@ class NavigationTool : public Tool {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_BROWSER_AI_CHAT_TOOLS_NAVIGATION_TOOL_H_
+#endif  // CRUX_BROWSER_AI_CHAT_TOOLS_NAVIGATION_TOOL_H_

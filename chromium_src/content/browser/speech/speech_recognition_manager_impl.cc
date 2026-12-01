@@ -5,15 +5,15 @@
 
 #include <memory>
 
-#include "brave/components/local_ai/buildflags/buildflags.h"
+#include "crux/components/local_ai/buildflags/buildflags.h"
 #include "build/build_config.h"
 #include "content/public/browser/speech_recognition_session_config.h"
 
-// Hooks are defined in brave/content/browser/speech/
-// brave_speech_recognition_manager_impl.cc, which is compiled into
-// //content/browser through brave_content_browser_sources.
+// Hooks are defined in crux/content/browser/speech/
+// crux_speech_recognition_manager_impl.cc, which is compiled into
+// //content/browser through crux_content_browser_sources.
 #if BUILDFLAG(ENABLE_LOCAL_AI)
-#include "brave/content/browser/speech/brave_speech_recognition_manager_impl.h"
+#include "crux/content/browser/speech/crux_speech_recognition_manager_impl.h"
 #endif
 
 #if !BUILDFLAG(IS_ANDROID)
@@ -25,7 +25,7 @@
 
 namespace content {
 
-bool IsBraveOnDeviceSpeechRecognitionEnabled() {
+bool IsCruxOnDeviceSpeechRecognitionEnabled() {
   return false;
 }
 

@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/toolbar/app_menu.h b/chrome/browser/ui/views/toolbar/app_menu.h
-index d459bef093e66c98b39260262c99ee354f76908f..41808d59aa61ba48383038a89bcb08fae324825f 100644
+index d459bef093e66c98b39260262c99ee354f76908f..67eafd52defbe4d52ac3050c28136ced00364507 100644
 --- a/chrome/browser/ui/views/toolbar/app_menu.h
 +++ b/chrome/browser/ui/views/toolbar/app_menu.h
 @@ -35,7 +35,7 @@ class MenuRunner;
@@ -36,7 +36,7 @@ index d459bef093e66c98b39260262c99ee354f76908f..41808d59aa61ba48383038a89bcb08fa
    static views::View* GetZoomAppMenuViewForTest(views::MenuItemView* root);
  
   private:
-+  friend class BraveAppMenu;
++  friend class CruxAppMenu;
    class CutCopyPasteView;
    class RecentTabsMenuModelDelegate;
    class ZoomView;

@@ -19,7 +19,7 @@ substitutions:
       class_name: ProfileMenuView
       method_name: MaybeBuildCloseBrowsersButton
 
-  - description: 'Friend BraveProfileMenuView'
+  - description: 'Friend CruxProfileMenuView'
     add_friend:
       class_name: ProfileMenuView
-      friend_type: class BraveProfileMenuView
+      friend_type: class CruxProfileMenuView

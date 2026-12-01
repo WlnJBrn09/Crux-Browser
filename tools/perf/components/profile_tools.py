@@ -19,7 +19,7 @@ from components import git_tools
 from components import perf_test_runner
 from components import perf_config
 
-from components.path_util import GetBravePerfProfileDir
+from components.path_util import GetCruxPerfProfileDir
 from components.perf_profile import GetProfilePath
 from components.perf_config import RunnerConfig
 from components.common_options import CommonOptions
@@ -116,13 +116,13 @@ def _FixupPreferences(profile_dir: str):
   if not os.path.isfile(preferences_path):
     return
 
-  # Cleanup Brave News preferences. They could vary depending on the locale.
+  # Cleanup Crux News preferences. They could vary depending on the locale.
   with open(preferences_path, 'r', encoding='utf8') as f:
     preferences = json.load(f)
-    if brave := preferences.get('brave'):
-      brave.pop('news', None)
-      if new_tab_page := brave.get('new_tab_page'):
-        new_tab_page.pop('show_brave_news', None)
+    if crux := preferences.get('crux'):
+      crux.pop('news', None)
+      if new_tab_page := crux.get('new_tab_page'):
+        new_tab_page.pop('show_crux_news', None)
 
   with open(preferences_path, 'w', encoding='utf8') as f:
     json.dump(preferences, f)
@@ -185,10 +185,10 @@ def MakeUpdatedProfileArchive(
     )
     files: Dict[str, str] = {}
     files[new_profile_sha1_path] = os.path.join(
-      GetBravePerfProfileDir(), zip_filename + '.sha1'
+      GetCruxPerfProfileDir(), zip_filename + '.sha1'
     )
     files[profile_zip_sizes] = os.path.join(
-      GetBravePerfProfileDir(), sizes_filename
+      GetCruxPerfProfileDir(), sizes_filename
     )
     version_str = cfg.version.to_string()
     commit_message = f'Update perf profile {cfg.profile} using {version_str}'
@@ -204,7 +204,7 @@ def MakeUpdatedProfileArchive(
         target='master',
         title=f'Roll perf profiles update ({branch})',
         body=_PR_BODY,
-        reviewers=[git_tools.GH_BRAVE_PERF_TEAM],
+        reviewers=[git_tools.GH_CRUX_PERF_TEAM],
         extra_args=['--label', 'CI/skip'],
       )
   return profile_dir
@@ -279,7 +279,7 @@ def _GetComponentGroup(
     return 'Ntp'
   if 'Wallet' in name:
     return 'Wallet'
-  if 'Brave' in name or re.match(r'[a-z]{32}', path) is not None:
+  if 'Crux' in name or re.match(r'[a-z]{32}', path) is not None:
     return 'Other'
   return None if skip_chromium_components else 'chromium'
 
@@ -318,16 +318,16 @@ def GetProfileStats(
 
 
 def RunUpdateProfile(
-  brave_config: perf_config.PerfConfig,
+  crux_config: perf_config.PerfConfig,
   chromium_config: perf_config.PerfConfig,
   options: CommonOptions,
 ) -> bool:
-  brave_profile = _RunUpdateProfileForConfig(brave_config, options, [])
-  if not brave_profile:
+  crux_profile = _RunUpdateProfileForConfig(crux_config, options, [])
+  if not crux_profile:
     return False
 
-  # Take Safe Browsing database from Brave profile
-  safe_browsing = _GetSafeBrowsingDir(brave_profile)
+  # Take Safe Browsing database from Crux profile
+  safe_browsing = _GetSafeBrowsingDir(crux_profile)
   extra_dirs_to_add = []
   if os.path.isdir(safe_browsing):
     extra_dirs_to_add.append(safe_browsing)
@@ -361,7 +361,7 @@ def _RunUpdateProfileForConfig(
   def make_benchmark_config(delay: int):
     return perf_config.BenchmarkConfig(
       {
-        'name': 'brave_utils.online',
+        'name': 'crux_utils.online',
         'pageset-repeat': 1,
         'stories': ['UpdateProfile'],
         'stories_exclude': [],

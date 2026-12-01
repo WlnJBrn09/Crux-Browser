@@ -5,8 +5,8 @@
 
 #include "chrome/browser/ntp_tiles/chrome_popular_sites_factory.h"
 
-#include "brave/components/ntp_tiles/brave_popular_sites_impl.h"
+#include "crux/components/ntp_tiles/crux_popular_sites_impl.h"
 
-#define PopularSitesImpl BravePopularSitesImpl
+#define PopularSitesImpl CruxPopularSitesImpl
 #include <chrome/browser/ntp_tiles/chrome_popular_sites_factory.cc>
 #undef PopularSitesImpl

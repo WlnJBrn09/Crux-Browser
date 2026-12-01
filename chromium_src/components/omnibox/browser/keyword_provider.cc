@@ -9,12 +9,12 @@
 
 // In `KeywordProvider::FillInUrlAndContents`, when the "@ask" keyword is in
 // use, we want the empty query placeholder text to be "question oriented"
-// rather than "search oriented". Use the same logic for kAskBraveSearch as
+// rather than "search oriented". Use the same logic for kAskCruxSearch as
 // upstream uses for kAiMode.
 #define kAiMode                  \
   kAiMode ||                     \
       turl->starter_pack_id() == \
-          template_url_starter_pack_data::StarterPackId::kAskBraveSearch
+          template_url_starter_pack_data::StarterPackId::kAskCruxSearch
 
 #include <components/omnibox/browser/keyword_provider.cc>
 

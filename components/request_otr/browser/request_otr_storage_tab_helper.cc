@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/request_otr/browser/request_otr_storage_tab_helper.h"
+#include "crux/components/request_otr/browser/request_otr_storage_tab_helper.h"
 
 #include <utility>
 
 #include "base/check.h"
 #include "base/logging.h"
-#include "brave/components/request_otr/browser/request_otr_p3a.h"
-#include "brave/components/request_otr/common/features.h"
+#include "crux/components/request_otr/browser/request_otr_p3a.h"
+#include "crux/components/request_otr/common/features.h"
 #include "components/user_prefs/user_prefs.h"
 #include "content/public/browser/browser_context.h"
 #include "content/public/browser/web_contents.h"
@@ -27,7 +27,7 @@ RequestOTRStorageTabHelper::~RequestOTRStorageTabHelper() = default;
 RequestOTRStorageTabHelper* RequestOTRStorageTabHelper::GetOrCreate(
     content::WebContents* web_contents) {
   if (!base::FeatureList::IsEnabled(
-          request_otr::features::kBraveRequestOTRTab)) {
+          request_otr::features::kCruxRequestOTRTab)) {
     return nullptr;
   }
   RequestOTRStorageTabHelper* storage = FromWebContents(web_contents);

@@ -5,22 +5,22 @@
 
 #include "third_party/blink/renderer/core/svg/svg_use_element.h"
 
-#include "brave/components/brave_page_graph/common/buildflags.h"
+#include "crux/components/crux_page_graph/common/buildflags.h"
 #include "third_party/blink/renderer/core/probe/core_probes.h"
 #include "third_party/blink/renderer/platform/graphics/dom_node_id.h"
 #include "third_party/blink/renderer/platform/loader/fetch/fetch_parameters.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 #define initiator_info                                          \
   initiator_info.dom_node_id =                                  \
       CoreProbeSink::HasAgentsGlobal(CoreProbeSink::kPageGraph) \
           ? GetDomNodeId()                                      \
           : kInvalidDOMNodeId;                                  \
   options.initiator_info
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 
 #include <third_party/blink/renderer/core/svg/svg_use_element.cc>
 
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 #undef initiator_info
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)

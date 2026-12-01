@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/brave_component_updater/browser/brave_on_demand_updater.h"
+#include "crux/components/crux_component_updater/browser/crux_on_demand_updater.h"
 
 namespace component_updater {
 
@@ -11,7 +11,7 @@ constexpr char kFileTypePoliciesComponentId[] =
     "khaoiebndkojlmppeemjhbpbandiljpe";
 
 void OnFileTypePoliciesRegistered() {
-  brave_component_updater::BraveOnDemandUpdater::GetInstance()->EnsureInstalled(
+  crux_component_updater::CruxOnDemandUpdater::GetInstance()->EnsureInstalled(
       kFileTypePoliciesComponentId);
 }
 

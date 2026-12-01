@@ -5,8 +5,8 @@
 
 source_set("sync") {
   sources = [
-    "brave_sync_service_impl_delegate.cc",
-    "brave_sync_service_impl_delegate.h",
+    "crux_sync_service_impl_delegate.cc",
+    "crux_sync_service_impl_delegate.h",
   ]
 
   deps = [
@@ -20,10 +20,10 @@ source_set("sync") {
 if (!is_ios) {
   source_set("alerts") {
     sources = [
-      "brave_sync_alerts_service.cc",
-      "brave_sync_alerts_service.h",
-      "brave_sync_alerts_service_factory.cc",
-      "brave_sync_alerts_service_factory.h",
+      "crux_sync_alerts_service.cc",
+      "crux_sync_alerts_service.h",
+      "crux_sync_alerts_service_factory.cc",
+      "crux_sync_alerts_service_factory.h",
     ]
 
     public_deps = [
@@ -34,7 +34,7 @@ if (!is_ios) {
 
     deps = [
       "//base",
-      "//brave/components/brave_sync:prefs",
+      "//crux/components/crux_sync:prefs",
       "//chrome/browser/profiles",
       "//chrome/browser/profiles:profile",
       "//chrome/browser/sync",
@@ -44,10 +44,10 @@ if (!is_ios) {
     ]
 
     if (is_android) {
-      deps += [ "//brave/build/android:jni_headers" ]
+      deps += [ "//crux/build/android:jni_headers" ]
     } else {
       deps += [
-        "//brave/browser/infobars",
+        "//crux/browser/infobars",
         "//chrome/browser/ui/tabs:tab_strip",
       ]
     }
@@ -56,16 +56,16 @@ if (!is_ios) {
   source_set("browser_tests") {
     testonly = true
     sources = [
-      "brave_sync_smoke_browsertest.cc",
+      "crux_sync_smoke_browsertest.cc",
       "network_time_helper_browsertest.cc",
     ]
 
     deps = [
       "//base",
       "//base/test:test_support",
-      "//brave/components/brave_sync:network_time_helper",
-      "//brave/components/brave_sync:prefs",
-      "//brave/components/brave_sync/test:test_support",
+      "//crux/components/crux_sync:network_time_helper",
+      "//crux/components/crux_sync:prefs",
+      "//crux/components/crux_sync/test:test_support",
       "//chrome/browser",
       "//chrome/browser/sync",
       "//chrome/test:test_support",

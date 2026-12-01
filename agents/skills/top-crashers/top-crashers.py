@@ -4,7 +4,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 """
-Query Brave's Backtrace instance for top crashers.
+Query Crux's Backtrace instance for top crashers.
 
 Outputs developer-actionable crash data: signatures, stack traces,
 platform/version
@@ -41,7 +41,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 
 BACKTRACE_ENDPOINT = "https://brave.sp.backtrace.io"
-BACKTRACE_UNIVERSE = "brave"
+BACKTRACE_UNIVERSE = "crux"
 
 MAX_RETRIES = 2
 RETRY_BACKOFF = [1, 3]  # seconds
@@ -61,18 +61,18 @@ def _safe_urlopen(req, **kwargs):
     return urllib.request.urlopen(req, **kwargs)  # nosemgrep
 
 
-# Brave-specific namespace/prefix patterns for code origin classification
-BRAVE_CODE_PATTERNS = [
-    re.compile(r'\bbrave[:_]', re.IGNORECASE),
+# Crux-specific namespace/prefix patterns for code origin classification
+CRUX_CODE_PATTERNS = [
+    re.compile(r'\bcrux[:_]', re.IGNORECASE),
     re.compile(r'\bntp_background_images::', re.IGNORECASE),
-    re.compile(r'\bbrave_ads::', re.IGNORECASE),
-    re.compile(r'\bbrave_new_tab_page', re.IGNORECASE),
-    re.compile(r'\bbrave_wallet::', re.IGNORECASE),
-    re.compile(r'\bbrave_rewards::', re.IGNORECASE),
-    re.compile(r'\bbrave_shields::', re.IGNORECASE),
+    re.compile(r'\bcrux_ads::', re.IGNORECASE),
+    re.compile(r'\bcrux_new_tab_page', re.IGNORECASE),
+    re.compile(r'\bcrux_wallet::', re.IGNORECASE),
+    re.compile(r'\bcrux_rewards::', re.IGNORECASE),
+    re.compile(r'\bcrux_shields::', re.IGNORECASE),
     re.compile(r'\bmisc_metrics::', re.IGNORECASE),
-    re.compile(r'\bBraveProfile', re.IGNORECASE),
-    re.compile(r'\bBraveBrowser', re.IGNORECASE),
+    re.compile(r'\bCruxProfile', re.IGNORECASE),
+    re.compile(r'\bCruxBrowser', re.IGNORECASE),
     re.compile(r'\bspeedreader::', re.IGNORECASE),
     re.compile(r'\bipfs::', re.IGNORECASE),
     re.compile(r'\btor::', re.IGNORECASE),
@@ -80,11 +80,11 @@ BRAVE_CODE_PATTERNS = [
     re.compile(r'\bskus::', re.IGNORECASE),
     re.compile(r'\bplaylist::', re.IGNORECASE),
     re.compile(r'\bdecentralized_dns::', re.IGNORECASE),
-    re.compile(r'\bbrave_vpn::', re.IGNORECASE),
-    re.compile(r'\bbrave_sync::', re.IGNORECASE),
-    re.compile(r'\bbrave_search', re.IGNORECASE),
-    re.compile(r'\bbrave_news::', re.IGNORECASE),
-    re.compile(r'\bbrave_federated::', re.IGNORECASE),
+    re.compile(r'\bcrux_vpn::', re.IGNORECASE),
+    re.compile(r'\bcrux_sync::', re.IGNORECASE),
+    re.compile(r'\bcrux_search', re.IGNORECASE),
+    re.compile(r'\bcrux_news::', re.IGNORECASE),
+    re.compile(r'\bcrux_federated::', re.IGNORECASE),
 ]
 
 # Fallback channel versions if wiki fetch fails
@@ -112,14 +112,14 @@ PII_PATH_PATTERNS = [
 # ---------------------------------------------------------------------------
 
 
-def find_brave_src(explicit_path=None):
-    """Find the brave source directory (src/brave).
+def find_crux_src(explicit_path=None):
+    """Find the crux source directory (src/crux).
 
     Args:
-        explicit_path: Explicit path from --brave-src flag.
+        explicit_path: Explicit path from --crux-src flag.
 
     Returns:
-        Absolute path to src/brave directory, or None if not found.
+        Absolute path to src/crux directory, or None if not found.
     """
     if explicit_path:
         normalized = os.path.normpath(explicit_path)
@@ -130,8 +130,8 @@ def find_brave_src(explicit_path=None):
     # Auto-discover relative to script location
     script_dir = os.path.dirname(os.path.abspath(__file__))
     candidates = [
-        os.path.join(script_dir, "..", "..", "src", "brave"),
-        os.path.join(script_dir, "..", "src", "brave"),
+        os.path.join(script_dir, "..", "..", "src", "crux"),
+        os.path.join(script_dir, "..", "src", "crux"),
     ]
     for path in candidates:
         normalized = os.path.normpath(path)
@@ -143,21 +143,21 @@ def find_brave_src(explicit_path=None):
 _symbol_grep_cache = {}
 
 
-def symbol_in_brave_src(symbol, brave_src_path):
-    """Check if a crashing symbol is defined/implemented in brave source.
+def symbol_in_crux_src(symbol, crux_src_path):
+    """Check if a crashing symbol is defined/implemented in crux source.
 
     Extracts the short function name from a qualified C++ symbol and greps
-    for it in the brave source tree. Uses ripgrep if available, falls back
+    for it in the crux source tree. Uses ripgrep if available, falls back
     to grep.
 
     Args:
         symbol: Qualified C++ symbol (e.g. "BrowserView::NonClientHitTest").
-        brave_src_path: Path to the src/brave directory.
+        crux_src_path: Path to the src/crux directory.
 
     Returns:
-        True if the symbol is found in brave source.
+        True if the symbol is found in crux source.
     """
-    if not brave_src_path or not symbol or symbol == "unknown":
+    if not crux_src_path or not symbol or symbol == "unknown":
         return False
 
     # Skip unqualified C/system function names (no :: means it's likely a
@@ -205,7 +205,7 @@ def symbol_in_brave_src(symbol, brave_src_path):
                     "-m",
                     "1",
                     search_name,
-                    brave_src_path,
+                    crux_src_path,
                 ],
                 capture_output=True,
                 text=True,
@@ -223,7 +223,7 @@ def symbol_in_brave_src(symbol, brave_src_path):
                     "--include=*.h",
                     "--include=*.mm",
                     search_name,
-                    brave_src_path,
+                    crux_src_path,
                 ],
                 capture_output=True,
                 text=True,
@@ -238,49 +238,49 @@ def symbol_in_brave_src(symbol, brave_src_path):
     return found
 
 
-def is_brave_frame(frame):
-    """Check if a stack frame belongs to Brave-specific code (by namespace)."""
-    for pattern in BRAVE_CODE_PATTERNS:
+def is_crux_frame(frame):
+    """Check if a stack frame belongs to Crux-specific code (by namespace)."""
+    for pattern in CRUX_CODE_PATTERNS:
         if pattern.search(frame):
             return True
     return False
 
 
-def classify_code_origin(frames, brave_src_path=None):
-    """Classify whether a crash is in Brave or Chromium code.
+def classify_code_origin(frames, crux_src_path=None):
+    """Classify whether a crash is in Crux or Chromium code.
 
     Uses two strategies:
-    1. Namespace heuristics (fast check for brave_*, brave::, etc.)
-    2. Source grep (greps for the symbol in src/brave/ when available)
+    1. Namespace heuristics (fast check for crux_*, crux::, etc.)
+    2. Source grep (greps for the symbol in src/crux/ when available)
 
     Args:
         frames: List of sanitized stack frame strings.
-        brave_src_path: Path to src/brave directory for grep-based checking.
+        crux_src_path: Path to src/crux directory for grep-based checking.
 
     Returns:
-        "brave" if top frame or majority of top frames are brave code,
-        "chromium" if no brave frames found,
-        "mixed" if both brave and non-brave frames in top 3.
+        "crux" if top frame or majority of top frames are crux code,
+        "chromium" if no crux frames found,
+        "mixed" if both crux and non-crux frames in top 3.
     """
     if not frames:
         return "chromium"
 
     top_frames = frames[:3]
 
-    # Strategy 1: namespace heuristics (fast, checks for brave_ prefixes)
-    brave_count = sum(1 for f in top_frames if is_brave_frame(f))
+    # Strategy 1: namespace heuristics (fast, checks for crux_ prefixes)
+    crux_count = sum(1 for f in top_frames if is_crux_frame(f))
 
-    # Strategy 2: grep the crashing function (frame[0]) in brave source.
+    # Strategy 2: grep the crashing function (frame[0]) in crux source.
     # Only checks the top frame to avoid false positives from generic method
     # names deeper in the stack.
-    if brave_count == 0 and brave_src_path:
-        if symbol_in_brave_src(frames[0], brave_src_path):
-            brave_count = 1
+    if crux_count == 0 and crux_src_path:
+        if symbol_in_crux_src(frames[0], crux_src_path):
+            crux_count = 1
 
-    if brave_count == 0:
+    if crux_count == 0:
         return "chromium"
-    if brave_count == len(top_frames):
-        return "brave"
+    if crux_count == len(top_frames):
+        return "crux"
     return "mixed"
 
 
@@ -290,7 +290,7 @@ def classify_code_origin(frames, brave_src_path=None):
 
 
 def fetch_channel_versions(verbose=False):
-    """Fetch current channel versions from Brave Release Schedule wiki.
+    """Fetch current channel versions from Crux Release Schedule wiki.
 
     The wiki table format is transposed (channels as columns):
         | **Channel**     | Release |  Beta  | Nightly |
@@ -298,7 +298,7 @@ def fetch_channel_versions(verbose=False):
         | **Milestone**   | 1.87.x  | 1.88.x | 1.89.x |
 
     Returns:
-        Dict mapping channel name to Brave major.minor version string,
+        Dict mapping channel name to Crux major.minor version string,
         e.g. {"nightly": "1.89", "beta": "1.88", "release": "1.87"}.
     """
     try:
@@ -358,17 +358,17 @@ def fetch_channel_versions(verbose=False):
     return dict(DEFAULT_CHANNEL_VERSIONS)
 
 
-def parse_brave_version(version_str):
-    """Extract Brave major.minor version from full version string.
+def parse_crux_version(version_str):
+    """Extract Crux major.minor version from full version string.
 
-    Version format: CHROMIUM_MAJOR.BRAVE_MAJOR.BRAVE_MINOR.BRAVE_PATCH
+    Version format: CHROMIUM_MAJOR.CRUX_MAJOR.CRUX_MINOR.CRUX_PATCH
     e.g. "145.1.87.42" -> "1.87"
 
     Args:
         version_str: Full version string.
 
     Returns:
-        Brave "MAJOR.MINOR" string, or None if unparseable.
+        Crux "MAJOR.MINOR" string, or None if unparseable.
     """
     parts = str(version_str).split(".")
     if len(parts) >= 3:
@@ -379,10 +379,10 @@ def parse_brave_version(version_str):
     return None
 
 
-def format_brave_version(version_str):
+def format_crux_version(version_str):
     """Format version string for human display.
 
-    "145.1.87.42" -> "Brave 1.87.42 (Cr 145)"
+    "145.1.87.42" -> "Crux 1.87.42 (Cr 145)"
 
     Args:
         version_str: Full version string.
@@ -392,9 +392,9 @@ def format_brave_version(version_str):
     """
     parts = str(version_str).split(".")
     if len(parts) >= 4:
-        return f"Brave {parts[1]}.{parts[2]}.{parts[3]} (Cr {parts[0]})"
+        return f"Crux {parts[1]}.{parts[2]}.{parts[3]} (Cr {parts[0]})"
     if len(parts) >= 3:
-        return f"Brave {parts[1]}.{parts[2]} (Cr {parts[0]})"
+        return f"Crux {parts[1]}.{parts[2]} (Cr {parts[0]})"
     return str(version_str)
 
 
@@ -417,9 +417,9 @@ def build_channel_breakdown(version_hist, channel_versions):
     breakdown = {"nightly": 0, "beta": 0, "release": 0, "older": 0}
 
     for version_str, count in version_hist.items():
-        brave_ver = parse_brave_version(version_str)
-        if brave_ver and brave_ver in ver_to_channel:
-            breakdown[ver_to_channel[brave_ver]] += count
+        crux_ver = parse_crux_version(version_str)
+        if crux_ver and crux_ver in ver_to_channel:
+            breakdown[ver_to_channel[crux_ver]] += count
         else:
             breakdown["older"] += count
 
@@ -751,7 +751,7 @@ def parse_response(
     lookback_start_ts,
     project,
     channel_versions=None,
-    brave_src_path=None,
+    crux_src_path=None,
 ):
     """Parse the Backtrace query response into a list of crash group dicts.
 
@@ -877,9 +877,9 @@ def parse_response(
         # Crash type: "dump" (DumpWithoutCrashing) vs "crash" (real)
         crash_type = classify_crash_type(classifier)
 
-        # Code origin: "brave", "chromium", or "mixed"
+        # Code origin: "crux", "chromium", or "mixed"
         code_origin = classify_code_origin(
-            frames, brave_src_path=brave_src_path
+            frames, crux_src_path=crux_src_path
         )
 
         # Channel breakdown
@@ -900,7 +900,7 @@ def parse_response(
         # Build signature for issue titles
         platform_label = top_platform or "unknown"
         version_label = (
-            format_brave_version(top_version) if top_version else "unknown"
+            format_crux_version(top_version) if top_version else "unknown"
         )
         sig = f"{top_frame} ({classifier}) on {platform_label} {version_label}"
 
@@ -916,8 +916,8 @@ def parse_response(
             labels.append(top_platform.lower().replace(" ", "-"))
         if is_new:
             labels.append("regression")
-        if code_origin == "brave":
-            labels.append("brave-code")
+        if code_origin == "crux":
+            labels.append("crux-code")
 
         # Triage URL
         triage_url = (
@@ -1105,7 +1105,7 @@ def format_markdown(crashers, days, compare_mode=False):
             )
         if c.get("top_version"):
             lines.append(
-                f"| Top version | {format_brave_version(c['top_version'])} "
+                f"| Top version | {format_crux_version(c['top_version'])} "
                 f"({c['version_pct']}%) |"
             )
 
@@ -1161,7 +1161,7 @@ def format_markdown(crashers, days, compare_mode=False):
                 c["versions"].items(), key=lambda x: x[1], reverse=True
             )
             ver_parts = [
-                f"{format_brave_version(v)} ({round(n / total * 100)}%)"
+                f"{format_crux_version(v)} ({round(n / total * 100)}%)"
                 for v, n in sorted_vers[:5]
             ]
             lines.append(f"**Versions:** {', '.join(ver_parts)}")
@@ -1310,17 +1310,17 @@ def format_csv_output(crashers, compare_mode=False):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Query Brave's Backtrace instance for top crashers.",
+        description="Query Crux's Backtrace instance for top crashers.",
         epilog=(
             "Examples:\n"
-            "  python3 scripts/top-crashers.py --project brave-browser --days 7\n"
+            "  python3 scripts/top-crashers.py --project crux-browser --days 7\n"
             "  python3 scripts/top-crashers.py"
-            " --project brave-browser"
+            " --project crux-browser"
             " --format json --limit 10\n"
             "  python3 scripts/top-crashers.py"
-            " --project brave-browser --compare 2\n"
+            " --project crux-browser --compare 2\n"
             "  python3 scripts/top-crashers.py"
-            " --project brave-browser --new-only\n"
+            " --project crux-browser --new-only\n"
         ),
         formatter_class=argparse.RawDescriptionHelpFormatter,
     )
@@ -1400,13 +1400,13 @@ def main():
         "(comma-separated: nightly,beta,release, or 'all'; default: all)",
     )
     parser.add_argument(
-        "--brave-only",
+        "--crux-only",
         action="store_true",
-        help="Only show crashes in Brave-specific code (not upstream Chromium)",
+        help="Only show crashes in Crux-specific code (not upstream Chromium)",
     )
     parser.add_argument(
-        "--brave-src",
-        help="Path to src/brave directory for code origin detection "
+        "--crux-src",
+        help="Path to src/crux directory for code origin detection "
         "(auto-discovered if not set)",
     )
     parser.add_argument(
@@ -1526,21 +1526,21 @@ def main():
 
         sys.exit(0)
 
-    # Find brave source directory for code origin detection
-    brave_src_path = find_brave_src(explicit_path=args.brave_src)
+    # Find crux source directory for code origin detection
+    crux_src_path = find_crux_src(explicit_path=args.crux_src)
     if args.verbose:
-        if brave_src_path:
-            print(f"  Brave source: {brave_src_path}", file=sys.stderr)
+        if crux_src_path:
+            print(f"  Crux source: {crux_src_path}", file=sys.stderr)
         else:
             print(
-                "  Brave source not found, using namespace heuristics only",
+                "  Crux source not found, using namespace heuristics only",
                 file=sys.stderr,
             )
-    if args.brave_only and not brave_src_path:
+    if args.crux_only and not crux_src_path:
         print(
-            "Warning: --brave-only used but src/brave not found. "
+            "Warning: --crux-only used but src/crux not found. "
             "Code origin detection will use namespace heuristics only. "
-            "Use --brave-src to specify the path.",
+            "Use --crux-src to specify the path.",
             file=sys.stderr,
         )
 
@@ -1566,7 +1566,7 @@ def main():
         start_ts,
         args.project,
         channel_versions=channel_versions,
-        brave_src_path=brave_src_path,
+        crux_src_path=crux_src_path,
     )
 
     if args.verbose:
@@ -1607,7 +1607,7 @@ def main():
             baseline_start,
             args.project,
             channel_versions=channel_versions,
-            brave_src_path=brave_src_path,
+            crux_src_path=crux_src_path,
         )
 
         if args.verbose:
@@ -1642,9 +1642,9 @@ def main():
                 for ch in selected_channels
             )
         ]
-    if args.brave_only:
+    if args.crux_only:
         crashers = [
-            c for c in crashers if c.get("code_origin") in ("brave", "mixed")
+            c for c in crashers if c.get("code_origin") in ("crux", "mixed")
         ]
 
     # Re-rank after filtering

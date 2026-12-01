@@ -14,9 +14,9 @@ namespace {
 // Our specifics support for SelfDeleteSupport.
 SelfDeleteSupport SpecificsToSelfDeleteSupport(
     const sync_pb::DeviceInfoSpecifics& specifics) {
-  if (specifics.has_brave_fields() &&
-      specifics.brave_fields().has_is_self_delete_supported() &&
-      specifics.brave_fields().is_self_delete_supported()) {
+  if (specifics.has_crux_fields() &&
+      specifics.crux_fields().has_is_self_delete_supported() &&
+      specifics.crux_fields().is_self_delete_supported()) {
     return SelfDeleteSupport::kSupported;
   }
   return SelfDeleteSupport::kNotSupported;
@@ -44,7 +44,7 @@ std::unique_ptr<DeviceInfoSpecifics> MakeLocalDeviceSpecifics(
     const DeviceInfo& info) {
   std::unique_ptr<DeviceInfoSpecifics> specifics =
       MakeLocalDeviceSpecifics_ChromiumImpl(info);
-  specifics->mutable_brave_fields()->set_is_self_delete_supported(true);
+  specifics->mutable_crux_fields()->set_is_self_delete_supported(true);
   return specifics;
 }
 
@@ -86,9 +86,9 @@ void DeviceInfoSyncBridge::OnDeviceInfoDeleted(const std::string& client_id,
   }
 }
 
-std::vector<DeviceInfo> DeviceInfoSyncBridge::GetAllBraveDeviceInfo() const {
+std::vector<DeviceInfo> DeviceInfoSyncBridge::GetAllCruxDeviceInfo() const {
   DCHECK_CALLED_ON_VALID_SEQUENCE(sequence_checker_);
-  TRACE_EVENT0("sync", "DeviceInfoSyncBridge::GetAllBraveDeviceInfo");
+  TRACE_EVENT0("sync", "DeviceInfoSyncBridge::GetAllCruxDeviceInfo");
   std::vector<DeviceInfo> list;
   for (const auto& data : all_data_) {
     list.push_back(SpecificsToModel(data.second.specifics()));
@@ -100,7 +100,7 @@ std::vector<DeviceInfo> DeviceInfoSyncBridge::GetAllBraveDeviceInfo() const {
 // translation unit, and the clang plugin wont allow the definition in the
 // header. This function has to provide a dead definition, otherwise there are
 // certain types of breakages that require patching upstream code.
-std::vector<DeviceInfo> DeviceInfoTracker::GetAllBraveDeviceInfo() const {
+std::vector<DeviceInfo> DeviceInfoTracker::GetAllCruxDeviceInfo() const {
   NOTREACHED() << "This function must be overriden";
 }
 

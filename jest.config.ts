@@ -50,7 +50,7 @@ function getReporters() {
 
 function getBuildConfig() {
   // Try to find the build config in any of the possible build directories
-  const possiblePaths = getBuildOutputPathList('gen/brave/build_flags.json')
+  const possiblePaths = getBuildOutputPathList('gen/crux/build_flags.json')
 
   for (const configPath of possiblePaths) {
     // Remove <rootDir> placeholder and resolve the actual path
@@ -67,7 +67,7 @@ function getBuildConfig() {
   // Default to all features enabled if no config found
   return {
     enable_ai_chat: true,
-    enable_brave_wallet: true,
+    enable_crux_wallet: true,
     enable_email_aliases: true,
   }
 }
@@ -108,9 +108,9 @@ const jestConfig: Config = {
     '<rootDir>/third_party',
     '<rootDir>/tools/crates/vendor',
     ...(buildConfig.enable_ai_chat ? [] : ['<rootDir>/components/ai_chat']),
-    ...(buildConfig.enable_brave_wallet
+    ...(buildConfig.enable_crux_wallet
       ? []
-      : ['<rootDir>/components/brave_wallet_ui']),
+      : ['<rootDir>/components/crux_wallet_ui']),
     ...(buildConfig.enable_email_aliases
       ? []
       : ['<rootDir>/components/email_aliases']),
@@ -132,17 +132,19 @@ const jestConfig: Config = {
       '<rootDir>/components/test/fileMock.ts',
     '\\.(css|less|scss)$': 'identity-obj-proxy',
     '^\\$web-common\\/(.*)': '<rootDir>/components/common/$1',
-    '^\\$wallet\\/(.*)': '<rootDir>/components/brave_wallet_ui/$1',
-    '^brave-ui$': '<rootDir>/node_modules/@brave/brave-ui',
-    '^brave-ui\\/(.*)': '<rootDir>/node_modules/@brave/brave-ui/$1',
+    '^\\$wallet\\/(.*)': '<rootDir>/components/crux_wallet_ui/$1',
+    '^crux-ui/theme/crux-(default|dark)$':
+      '<rootDir>/node_modules/@brave/brave-ui/theme/brave-$1',
+    '^crux-ui$': '<rootDir>/node_modules/@brave/brave-ui',
+    '^crux-ui\\/(.*)': '<rootDir>/node_modules/@brave/brave-ui/$1',
     '^\\$test-utils\\/(.*)': '<rootDir>/components/test/$1',
 
-    // mocks for brave-wallet and brave-rewards proxies
-    '\\/brave_rewards_api_proxy$':
-      '<rootDir>/components/brave_wallet_ui/'
-      + 'common/async/__mocks__/brave_rewards_api_proxy.ts',
+    // mocks for crux-wallet and crux-rewards proxies
+    '\\/crux_rewards_api_proxy$':
+      '<rootDir>/components/crux_wallet_ui/'
+      + 'common/async/__mocks__/crux_rewards_api_proxy.ts',
     '\\/bridge$':
-      '<rootDir>/components/brave_wallet_ui/common/async/__mocks__/bridge.ts',
+      '<rootDir>/components/crux_wallet_ui/common/async/__mocks__/bridge.ts',
 
     // TODO(https://github.com/brave/brave-browser/issues/54640): The ordering
     // here can get problematic for devs who have more than 1 build type at a
@@ -151,7 +153,7 @@ const jestConfig: Config = {
     // It can also break if CI or devs perform a build in a directory not known
     // by this list.
     // Instead, we should get the directory from config.js:outputDir.
-    // TypeScript Mojo bindings: Brave's are only generated as `.ts`, and they
+    // TypeScript Mojo bindings: Crux's are only generated as `.ts`, and they
     // import the bindings library and other modules from `//resources/mojo`.
     '^gen\\/(.*)\\.mojom-webui\\.js$': [
       ...getBuildOutputPathList('gen/$1.mojom-webui.ts'),

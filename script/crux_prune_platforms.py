@@ -3,16 +3,16 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Prune brave-core down to what a Linux (Arch) desktop build needs.
+"""Prune crux-core down to what a Linux (Arch) desktop build needs.
 
-Crux ships only on Arch Linux. This removes, from src/brave:
+Crux ships only on Arch Linux. This removes, from src/crux:
   * macOS / Windows only code, build rules, installers, updaters, signing,
   * Chromium patches that only touch macOS / Windows files,
   * deb / rpm (Ubuntu, Fedora, openSUSE) installer branding and patches,
   * Android and iOS trees and their Chromium patches.
 
 Vendored/third-party code and dev tooling are left alone. The run is
-idempotent: re-run it after every upstream brave-core merge (upstream keeps
+idempotent: re-run it after every upstream crux-core merge (upstream keeps
 editing these files, which shows up as modify/delete conflicts; resolve them
 by re-running this script).
 
@@ -21,7 +21,7 @@ listed as a source/input of any target in a Linux `gn gen` graph, or read as a
 header by an actual Linux compile (siso deps log). Pass the out dir of a
 completed Linux build with --out-dir.
 
-Usage (from src/brave):
+Usage (from src/crux):
   python3 script/crux_prune_platforms.py --out-dir ../out/Release [--apply]
 """
 
@@ -32,8 +32,8 @@ import re
 import subprocess
 import sys
 
-BRAVE = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
-SRC = os.path.dirname(BRAVE)
+CRUX = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
+SRC = os.path.dirname(CRUX)
 
 # Never touched: other platforms we do not prune, vendored code, dev tooling
 # (tools/cr imports its Windows/Xcode toolchain modules unconditionally).
@@ -41,7 +41,7 @@ EXCLUDE = re.compile(r'(^|/)(third_party|vendor|node_modules)/|^tools/|^\.')
 
 # Android and iOS: whole trees plus platform-suffixed files elsewhere.
 MOBILE = re.compile(
-    r'(^|/)(ios|android|brave-ios)/|^third_party/android_deps/|'
+    r'(^|/)(ios|android|crux-ios)/|^third_party/android_deps/|'
     r'_(ios|android)(_[a-z_]*test)?\.(h|cc|mm|m|py|gn|gni)$|'
     r'\.(java|kt|swift|gradle|aidl|xcconfig|storyboard|pbxproj|'
     r'entitlements)$')
@@ -68,6 +68,9 @@ DISTRO_TARGETS = ('//chrome/installer/linux',)
 
 
 def is_candidate(path):
+  # Cargo checksums every file of a vendored crate; removing one breaks it.
+  if '/vendor/' in path:
+    return False
   if MOBILE.search(path):
     return True
   if EXCLUDE.search(path):
@@ -76,7 +79,7 @@ def is_candidate(path):
               or PLATFORM_FILES.search(path) or DISTRO.search(path))
 
 
-def git(*args, cwd=BRAVE):
+def git(*args, cwd=CRUX):
   r = subprocess.run(['git', *args], cwd=cwd, capture_output=True, text=True)
   if r.returncode:
     sys.exit('git %s failed: %s' % (args[0], r.stderr.strip()))
@@ -116,7 +119,7 @@ def linux_used_files(out_dir):
   # The deb/rpm installer is removed as a unit (BUILD.gn hook + branding), so
   # GN loading it does not protect it.
   return {p for p in used
-          if not DISTRO.search(p[len('brave/'):] if p.startswith('brave/')
+          if not DISTRO.search(p[len('crux/'):] if p.startswith('crux/')
                                else p)}
 
 
@@ -127,17 +130,17 @@ def patch_target(patch_path):
 
 
 def drop_dangling_imports():
-  """Removes import("//brave/...") lines whose target no longer exists."""
-  imp = re.compile(r'^[ \t]*import\("//brave/([^"]+)"\)[ \t]*\n', re.M)
+  """Removes import("//crux/...") lines whose target no longer exists."""
+  imp = re.compile(r'^[ \t]*import\("//crux/([^"]+)"\)[ \t]*\n', re.M)
   for path in git('ls-files', '*.gn', '*.gni').splitlines():
-    full = os.path.join(BRAVE, path)
+    full = os.path.join(CRUX, path)
     if not os.path.exists(full):
       continue
     with open(full, encoding='utf-8') as f:
       content = f.read()
     new = imp.sub(
         lambda m: m.group(0)
-        if os.path.exists(os.path.join(BRAVE, m.group(1))) else '', content)
+        if os.path.exists(os.path.join(CRUX, m.group(1))) else '', content)
     if new != content:
       with open(full, 'w', encoding='utf-8') as f:
         f.write(new)
@@ -158,7 +161,7 @@ def main():
   for path in git('ls-files').splitlines():
     if path.startswith('patches/') or not is_candidate(path):
       continue
-    (kept if 'brave/' + path in used else remove).append(path)
+    (kept if 'crux/' + path in used else remove).append(path)
 
   # GN never lists BUILD.gn/.gni/DEPS as sources; keep them wherever a file in
   # the same directory is still used by Linux.
@@ -171,17 +174,17 @@ def main():
 
   revert_upstream = []
   stale_patchinfo = []
-  for name in sorted(os.listdir(os.path.join(BRAVE, 'patches'))):
+  for name in sorted(os.listdir(os.path.join(CRUX, 'patches'))):
     if not name.endswith('.patch'):
       continue
-    target = patch_target(os.path.join(BRAVE, 'patches', name))
+    target = patch_target(os.path.join(CRUX, 'patches', name))
     if not target or not is_candidate(target):
       continue
     if target in used:
       kept.append('patches/' + name + ' (' + target + ')')
       continue
     remove.append('patches/' + name)
-    info = os.path.join(BRAVE, 'patches',
+    info = os.path.join(CRUX, 'patches',
                         name[:-len('.patch')] + '.patchinfo')
     if os.path.exists(info):
       stale_patchinfo.append(info)  # generated by apply_patches, untracked

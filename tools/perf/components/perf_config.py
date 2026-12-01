@@ -15,7 +15,7 @@ from enum import Enum
 from components.field_trials import FieldTrialsMode, ParseFieldTrialsMode
 from components.browser_type import BrowserType, ParseBrowserType
 from components.perf_test_utils import GetProcessOutput
-from components.version import BraveVersion
+from components.version import CruxVersion
 
 
 class ProfileRebaseType(Enum):
@@ -37,7 +37,7 @@ def _ParseProfileRebaseType(rebase_type: str) -> ProfileRebaseType:
 class RunnerConfig:
   """A description of a browser configuration that is able to run tests."""
 
-  version: Optional[BraveVersion] = None
+  version: Optional[CruxVersion] = None
   location: Optional[str] = None
   label: Optional[str] = None
   profile = 'clean'
@@ -72,7 +72,7 @@ class RunnerConfig:
       setattr(self, key_, json[key])
 
 
-def ParseVersionFromBinary(binary: str) -> BraveVersion:
+def ParseVersionFromBinary(binary: str) -> CruxVersion:
   _, output = GetProcessOutput([binary, '--version'])
   logging.info('Get binary version: %s for %s', output.strip(), binary)
 
@@ -81,15 +81,15 @@ def ParseVersionFromBinary(binary: str) -> BraveVersion:
     raise RuntimeError(f'Can parse version from binary {output}')
 
   version = version.group(0).split('.')[1:]
-  return BraveVersion('v' + '.'.join(version))
+  return CruxVersion('v' + '.'.join(version))
 
 
-def ParseTarget(target: str) -> Tuple[Optional[BraveVersion], str]:
+def ParseTarget(target: str) -> Tuple[Optional[CruxVersion], str]:
   """
   Parse the version and location from the passed string `target`.
   target = [<version>:][<location>]
   <version> could be:
-  1. Brave tag (i.e. v1.62.1);
+  1. Crux tag (i.e. v1.62.1);
   2. Git hash;
   3. empty (for comparing builds when you don't need it).
   4. binary path (version is parsed from the binary output)
@@ -101,7 +101,7 @@ def ParseTarget(target: str) -> Tuple[Optional[BraveVersion], str]:
   m = re.match(r'^(v\d+\.\d+\.\d+|\w+)(?::(.+)|$)', target)
   if not m:
     return None, target
-  version = BraveVersion(m.group(1))
+  version = CruxVersion(m.group(1))
   location = m.group(2)
   logging.debug(
     'Parsed version: %s, location : %s', version.to_string(), location

@@ -4,8 +4,8 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave cached flags java sources.
+  - description: Add the Crux cached flags java sources.
     add_literal_to_list:
       target: java
       list_name: sources
-      literal: brave_components_cached_flags_java_sources
+      literal: crux_components_cached_flags_java_sources

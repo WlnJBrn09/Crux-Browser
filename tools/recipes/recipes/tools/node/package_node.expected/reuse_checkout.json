@@ -8,8 +8,8 @@
       "origin",
       "refs/heads/master"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
-    "name": "fetch brave-core ref"
+    "cwd": "[WORKSPACE]/b/src/crux",
+    "name": "fetch crux-core ref"
   },
   {
     "cmd": [
@@ -18,8 +18,8 @@
       "--force",
       "FETCH_HEAD"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
-    "name": "checkout brave-core ref"
+    "cwd": "[WORKSPACE]/b/src/crux",
+    "name": "checkout crux-core ref"
   },
   {
     "cmd": [
@@ -27,7 +27,7 @@
       "sparse-checkout",
       "list"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
+    "cwd": "[WORKSPACE]/b/src/crux",
     "name": "sparse-checkout list"
   },
   {
@@ -38,7 +38,7 @@
       "third_party/node",
       "tools/cr"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
+    "cwd": "[WORKSPACE]/b/src/crux",
     "name": "sparse-checkout add"
   },
   {
@@ -61,7 +61,7 @@
   {
     "cmd": [
       "[WORKSPACE]/b/src/third_party/depot_tools/vpython3",
-      "[WORKSPACE]/b/src/brave/third_party/node/download_node.py",
+      "[WORKSPACE]/b/src/crux/third_party/node/download_node.py",
       "--clear"
     ],
     "name": "download node"
@@ -69,7 +69,7 @@
   {
     "cmd": [
       "[WORKSPACE]/b/src/third_party/depot_tools/vpython3",
-      "[WORKSPACE]/b/src/brave/third_party/node/package_node.py",
+      "[WORKSPACE]/b/src/crux/third_party/node/package_node.py",
       "--output-dir",
       "[WORKSPACE]/out",
       "--upload"

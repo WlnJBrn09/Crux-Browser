@@ -4,8 +4,8 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave sync protocol sources.
+  - description: Add the Crux sync protocol sources.
     add_literal_to_variable:
       variable: sync_protocol_sources
-      literal: brave_sync_protocol_sources
-      import: //brave/components/sync/protocol/protocol_sources.gni
+      literal: crux_sync_protocol_sources
+      import: //crux/components/sync/protocol/protocol_sources.gni

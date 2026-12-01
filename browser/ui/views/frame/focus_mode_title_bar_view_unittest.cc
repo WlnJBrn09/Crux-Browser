@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/frame/focus_mode_title_bar_view.h"
+#include "crux/browser/ui/views/frame/focus_mode_title_bar_view.h"
 
 #include <memory>
 #include <string>
@@ -113,7 +113,7 @@ TEST_F(FocusModeTitleBarViewTest, UpdatesOnNavigation) {
   EXPECT_EQ(GetDomainText(), u"http://insecure.example.com");
 
   tab->NavigateAndCommit(GURL("chrome://abc"));
-  EXPECT_EQ(GetDomainText(), u"brave://abc");
+  EXPECT_EQ(GetDomainText(), u"crux://abc");
 
   tab->NavigateAndCommit(GURL("chrome-untrusted://print"));
   EXPECT_EQ(GetDomainText(), u"chrome-untrusted://print");

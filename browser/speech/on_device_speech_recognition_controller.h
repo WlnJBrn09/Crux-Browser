@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_SPEECH_ON_DEVICE_SPEECH_RECOGNITION_CONTROLLER_H_
-#define BRAVE_BROWSER_SPEECH_ON_DEVICE_SPEECH_RECOGNITION_CONTROLLER_H_
+#ifndef CRUX_BROWSER_SPEECH_ON_DEVICE_SPEECH_RECOGNITION_CONTROLLER_H_
+#define CRUX_BROWSER_SPEECH_ON_DEVICE_SPEECH_RECOGNITION_CONTROLLER_H_
 
 #include <memory>
 #include <vector>
@@ -15,10 +15,10 @@
 #include "base/scoped_observation.h"
 #include "base/time/time.h"
 #include "base/timer/timer.h"
-#include "brave/browser/local_ai/background_web_contents_factory.h"
-#include "brave/components/local_ai/core/background_web_contents.h"
-#include "brave/components/local_ai/core/on_device_speech_models_state.h"
-#include "brave/components/local_ai/core/on_device_speech_recognition.mojom.h"
+#include "crux/browser/local_ai/background_web_contents_factory.h"
+#include "crux/components/local_ai/core/background_web_contents.h"
+#include "crux/components/local_ai/core/on_device_speech_models_state.h"
+#include "crux/components/local_ai/core/on_device_speech_recognition.mojom.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/profiles/profile_manager_observer.h"
 #include "chrome/browser/profiles/profile_observer.h"
@@ -235,4 +235,4 @@ class OnDeviceSpeechRecognitionController
 
 }  // namespace speech
 
-#endif  // BRAVE_BROWSER_SPEECH_ON_DEVICE_SPEECH_RECOGNITION_CONTROLLER_H_
+#endif  // CRUX_BROWSER_SPEECH_ON_DEVICE_SPEECH_RECOGNITION_CONTROLLER_H_

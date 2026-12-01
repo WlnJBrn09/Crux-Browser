@@ -11,6 +11,6 @@ new tag.
 `mangleAll`, `?.` and `if (el)` guards skip silently when upstream renames or
 moves the node.
 
-**How to check.** The candidates change templates Brave mangles. For each, check
+**How to check.** The candidates change templates Crux mangles. For each, check
 the mangler's `mangleAll`, `?.` and `if (el)` targets against the template at
 the new tag.

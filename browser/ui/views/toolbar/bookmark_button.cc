@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/toolbar/bookmark_button.h"
+#include "crux/browser/ui/views/toolbar/bookmark_button.h"
 
 #include <utility>
 
-#include "brave/browser/ui/color/brave_color_id.h"
-#include "brave/components/vector_icons/vector_icons.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/components/vector_icons/vector_icons.h"
 #include "chrome/app/chrome_command_ids.h"
 #include "chrome/browser/ui/color/chrome_color_id.h"
 #include "chrome/browser/ui/view_ids.h"
@@ -21,28 +21,28 @@
 #include "ui/gfx/paint_vector_icon.h"
 #include "ui/views/controls/label.h"
 
-namespace brave {
+namespace crux {
 void RestyleBookmarkLabel(views::Label* label) {
   label->SetPaintToLayer();
   label->SetSubpixelRenderingEnabled(false);
   label->layer()->SetFillsBoundsOpaquely(false);
 }
-}  // namespace brave
+}  // namespace crux
 
-BraveBookmarkButton::BraveBookmarkButton(PressedCallback callback)
+CruxBookmarkButton::CruxBookmarkButton(PressedCallback callback)
     : ToolbarButton(std::move(callback)) {
   SetID(VIEW_ID_STAR_BUTTON);
   set_tag(IDC_BOOKMARK_THIS_TAB);
 }
 
-BraveBookmarkButton::~BraveBookmarkButton() = default;
+CruxBookmarkButton::~CruxBookmarkButton() = default;
 
-void BraveBookmarkButton::SetToggled(bool on) {
+void CruxBookmarkButton::SetToggled(bool on) {
   active_ = on;
   UpdateImageAndText();
 }
 
-void BraveBookmarkButton::UpdateImageAndText() {
+void CruxBookmarkButton::UpdateImageAndText() {
   const gfx::VectorIcon& icon =
       active_ ? kLeoBookmarkAddedIcon : kLeoBrowserBookmarkNormalIcon;
   // Match other toolbar buttons while the bookmark bubble is open.
@@ -59,9 +59,9 @@ void BraveBookmarkButton::UpdateImageAndText() {
   SetTooltipText(l10n_util::GetStringUTF16(tooltip_id));
 }
 
-void BraveBookmarkButton::UpdateIcon() {
+void CruxBookmarkButton::UpdateIcon() {
   UpdateImageAndText();
 }
 
-BEGIN_METADATA(BraveBookmarkButton)
+BEGIN_METADATA(CruxBookmarkButton)
 END_METADATA

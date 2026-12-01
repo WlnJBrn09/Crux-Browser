@@ -86,7 +86,7 @@ select.md-select:not(.z) {
   width: 20px;
   height: 20px;
   background-color: currentColor;
-  mask-image: url(//resources/brave-icons/carat-down.svg);
+  mask-image: url(//resources/crux-icons/carat-down.svg);
 
   transition: transform 0.12s ease-in-out;
 }

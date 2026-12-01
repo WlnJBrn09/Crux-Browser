@@ -8,7 +8,7 @@ import {AdBlockOnlyModeMixin} from './ad_block_only_mode_mixin.js'
 
 import {getTemplate} from './ad_block_only_mode_alert.html.js'
 
-class BraveSettingsAdBlockOnlyModeAlert extends AdBlockOnlyModeMixin(PolymerElement) {
+class CruxSettingsAdBlockOnlyModeAlert extends AdBlockOnlyModeMixin(PolymerElement) {
   static get is() {
     return 'settings-ad-block-only-mode-alert'
   }
@@ -22,5 +22,5 @@ class BraveSettingsAdBlockOnlyModeAlert extends AdBlockOnlyModeMixin(PolymerElem
   }
 }
 
-customElements.define(BraveSettingsAdBlockOnlyModeAlert.is,
-                      BraveSettingsAdBlockOnlyModeAlert);
+customElements.define(CruxSettingsAdBlockOnlyModeAlert.is,
+                      CruxSettingsAdBlockOnlyModeAlert);

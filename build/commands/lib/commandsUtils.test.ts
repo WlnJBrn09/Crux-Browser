@@ -30,28 +30,28 @@ describe('getPassthroughArgs', () => {
   it.each([
     {
       name: 'suite only',
-      argv: ['brave_unit_tests'],
+      argv: ['crux_unit_tests'],
       expected: [],
     },
     {
       name: 'suite and build_config',
-      argv: ['brave_unit_tests', 'Debug'],
+      argv: ['crux_unit_tests', 'Debug'],
       expected: [],
     },
     {
       name: 'suite with known options only',
-      argv: ['brave_unit_tests', '--target_os', 'win', '--filter', 'Foo.*'],
+      argv: ['crux_unit_tests', '--target_os', 'win', '--filter', 'Foo.*'],
       expected: [],
     },
     {
       name: 'unknown option after suite (skipped build_config)',
-      argv: ['brave_unit_tests', '--gtest_filter=Foo'],
+      argv: ['crux_unit_tests', '--gtest_filter=Foo'],
       expected: ['--gtest_filter=Foo'],
     },
     {
       name: 'build_config then unknown options',
       argv: [
-        'brave_unit_tests',
+        'crux_unit_tests',
         'Debug',
         '--gtest_repeat=2',
         '--gtest_filter=Foo.*',
@@ -60,7 +60,7 @@ describe('getPassthroughArgs', () => {
     },
     {
       name: 'known option, then unknown option',
-      argv: ['brave_unit_tests', '--filter', 'Foo', '--gtest_repeat=2'],
+      argv: ['crux_unit_tests', '--filter', 'Foo', '--gtest_repeat=2'],
       expected: ['--gtest_repeat=2'],
     },
     {
@@ -79,7 +79,7 @@ describe('getPassthroughArgs', () => {
     },
     {
       name: 'excess positional args after build_config',
-      argv: ['brave_unit_tests', 'Release', 'extra', 'args'],
+      argv: ['crux_unit_tests', 'Release', 'extra', 'args'],
       expected: ['extra', 'args'],
     },
   ])('$name', ({ argv, expected }) => {

@@ -1,0 +1,12 @@
+# Copyright (c) 2026 The Crux Browser Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//third_party/wayland/wayland_protocol.gni")
+
+# wlr-protocols virtual pointer (MIT). Not vendored by Chromium; used by Crux
+# Mouse to press real pointer buttons through the compositor.
+wayland_protocol("wlr_virtual_pointer_protocol") {
+  sources = [ "wlr-virtual-pointer-unstable-v1.xml" ]
+}

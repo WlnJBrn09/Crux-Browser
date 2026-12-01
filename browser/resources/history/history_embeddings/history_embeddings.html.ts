@@ -10,15 +10,15 @@
 
 import { html } from '//resources/lit/v3_0/lit.rollup.js'
 
-import type { BraveHistoryEmbeddingsElement } from './history_embeddings.js'
+import type { CruxHistoryEmbeddingsElement } from './history_embeddings.js'
 
-export function getHtml(this: BraveHistoryEmbeddingsElement) {
+export function getHtml(this: CruxHistoryEmbeddingsElement) {
   // clang-format off
   return html`<!--_html_template_start_-->
     ${this.enabled_
       ? html`
           <div id="disclaimer">
-            ${this.i18n('braveHistoryEmbeddingsDisclaimer')}
+            ${this.i18n('cruxHistoryEmbeddingsDisclaimer')}
           </div>
         `
       : ''}
@@ -105,7 +105,7 @@ export function getHtml(this: BraveHistoryEmbeddingsElement) {
                     </div>
 
                     <div class="footer">
-                      <div>${this.i18n('braveHistoryEmbeddingsFooter')}</div>
+                      <div>${this.i18n('cruxHistoryEmbeddingsFooter')}</div>
                     </div>
                   </div>
                 `}

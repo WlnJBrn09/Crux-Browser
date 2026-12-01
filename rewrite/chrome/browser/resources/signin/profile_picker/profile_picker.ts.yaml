@@ -5,10 +5,10 @@
 
 substitutions:
   - description: |
-      Load Brave's Polymer overrides before this page's components.
+      Load Crux's Polymer overrides before this page's components.
 
-      polymer_overriding.js hooks Polymer's registration so Brave's branding
+      polymer_overriding.js hooks Polymer's registration so Crux's branding
       overrides (e.g. for `cr-button`) are picked up as each component is
       defined, which means it has to run before any of them.
     add_import:
-      entry: import 'chrome://resources/brave/polymer_overriding.js'
+      entry: import 'chrome://resources/crux/polymer_overriding.js'

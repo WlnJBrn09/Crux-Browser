@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_PASSWORD_MANAGER_CORE_BROWSER_IMPORT_CSV_SAFARI_PASSWORD_SEQUENCE_H_
-#define BRAVE_COMPONENTS_PASSWORD_MANAGER_CORE_BROWSER_IMPORT_CSV_SAFARI_PASSWORD_SEQUENCE_H_
+#ifndef CRUX_COMPONENTS_PASSWORD_MANAGER_CORE_BROWSER_IMPORT_CSV_SAFARI_PASSWORD_SEQUENCE_H_
+#define CRUX_COMPONENTS_PASSWORD_MANAGER_CORE_BROWSER_IMPORT_CSV_SAFARI_PASSWORD_SEQUENCE_H_
 
 #include <optional>
 #include <string_view>
 
 #include "base/compiler_specific.h"
 #include "base/types/expected.h"
-#include "brave/components/password_manager/core/browser/import/csv_safari_password.h"
+#include "crux/components/password_manager/core/browser/import/csv_safari_password.h"
 
 namespace password_manager {
 
@@ -45,4 +45,4 @@ class CSVSafariPasswordSequence {
 
 }  // namespace password_manager
 
-#endif  // BRAVE_COMPONENTS_PASSWORD_MANAGER_CORE_BROWSER_IMPORT_CSV_SAFARI_PASSWORD_SEQUENCE_H_
+#endif  // CRUX_COMPONENTS_PASSWORD_MANAGER_CORE_BROWSER_IMPORT_CSV_SAFARI_PASSWORD_SEQUENCE_H_

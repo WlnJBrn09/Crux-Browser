@@ -4,20 +4,20 @@
 <translation id="130631256467250065">Modificările dvs. se vor aplica următoarea dată când reporniți dispozitivul.</translation>
 <translation id="7989899092388527706">Sfat pentru Crux: salvează parolele</translation>
 <translation id="6451924152958941455">Accesează
-          meniul Brave &gt;
+          meniul Crux &gt;
           <ph name="SETTINGS_TITLE"/>
           &gt;
           <ph name="SYSTEM_TITLE"/>
           &gt;
           <ph name="PROXIES_TITLE"/>
           și asigură-te că ai setat pentru configurație valoarea Fără proxy sau Directă.</translation>
-<translation id="7999989146447764333">Raportarea blocărilor nu este disponibilă în Brave.</translation>
-<translation id="1953231710324290369">Se afișează o pagină Brave securizată</translation>
+<translation id="6741884143483269665">Raportarea blocărilor nu este disponibilă în Crux.</translation>
+<translation id="7789543621870597501">Se afișează o pagină Crux securizată</translation>
 <translation id="6458068234559791074">Crux încearcă să modifice setările pentru completarea metodelor de plată.</translation>
-<translation id="4847979153841887006">Sigla Brave</translation>
+<translation id="2675416125127422741">Sigla Crux</translation>
 <translation id="8963517180757193837">Sfat pentru Crux: Navigarea sigură îmbunătățită</translation>
 <translation id="854886415241484411">Crux încearcă să modifice metodele de plată.</translation>
-<translation id="7932149101545999102">Brave există mulțumită proiectului open source <ph name="BEGIN_LINK_CHROMIUM"/>Brave<ph name="END_LINK_CHROMIUM"/> și a altor <ph name="BEGIN_LINK_OSS"/>produse software open source<ph name="END_LINK_OSS"/>.</translation>
+<translation id="6045465797545094106">Crux există mulțumită proiectului open source <ph name="BEGIN_LINK_CHROMIUM"/>Crux<ph name="END_LINK_CHROMIUM"/> și a altor <ph name="BEGIN_LINK_OSS"/>produse software open source<ph name="END_LINK_OSS"/>.</translation>
 <translation id="4908110646649947266">Pagina a fost blocată de Crux</translation>
 <translation id="2517102480066817692">Din setările pentru firewall sau antivirus, permite browserului Crux să acceseze
           rețeaua.</translation>
@@ -35,10 +35,10 @@
           Rețea și internet &gt; Proxy
           și debifează opțiunea Detectează automat setările.</translation>
 <translation id="5148704806740709456">Aceste pagini sunt destinate utilizării de către dezvoltatorii Crux și este posibil să nu fie întreținute sau testate în mod activ. Pentru a le activa, accesează <ph name="BEGIN_LINK"/>chrome://chrome-urls<ph name="LINK_END"/>, dă clic pe butonul pentru a activa paginile de remediere a erorilor, apoi accesează din nou această pagină.</translation>
-<translation id="2765022094254723779">Brave acceptă și alte opțiuni de <ph name="BEGIN_LINK_OSS"/>software open source<ph name="END_LINK_OSS"/>.</translation>
-<translation id="9156965752763025780">Modificările dvs. vor intra în vigoare următoarea dată când reporniți Brave.</translation>
+<translation id="7599896929638141383">Crux acceptă și alte opțiuni de <ph name="BEGIN_LINK_OSS"/>software open source<ph name="END_LINK_OSS"/>.</translation>
+<translation id="9156965752763025780">Modificările dvs. vor intra în vigoare următoarea dată când reporniți Crux.</translation>
 <translation id="22397090332129629">Crux are nevoie de acces la Bluetooth pentru a continua conectarea. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK"/></translation>
-<translation id="6477625882876869143">Brave există datorită proiectului open source <ph name="BEGIN_LINK_CHROMIUM"/>Brave<ph name="END_LINK_CHROMIUM"/>.</translation>
+<translation id="958962979613024378">Crux există datorită proiectului open source <ph name="BEGIN_LINK_CHROMIUM"/>Crux<ph name="END_LINK_CHROMIUM"/>.</translation>
 <translation id="3030372426400920695">Accesează
           meniul Crux &gt;
           <ph name="SETTINGS_TITLE"/>
@@ -47,7 +47,7 @@
           și debifează „<ph name="NO_PREFETCH_DESCRIPTION"/>”.
           Dacă această acțiune nu rezolvă problema, îți recomandăm să selectezi din nou
           această opțiune pentru performanță îmbunătățită.</translation>
-<translation id="4159376633403260073">Se afișează o pagină Brave for Testing</translation>
-<translation id="88187049159266777">Brave nu s-a închis corect.</translation>
+<translation id="4159376633403260073">Se afișează o pagină Crux for Testing</translation>
+<translation id="4803460065263142199">Crux nu s-a închis corect.</translation>
 <translation id="8646367710398206124">Sfat pentru Crux: caută cu Lens</translation>
 </translationbundle>

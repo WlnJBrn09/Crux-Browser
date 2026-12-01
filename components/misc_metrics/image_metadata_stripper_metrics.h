@@ -2,12 +2,12 @@
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
-#ifndef BRAVE_COMPONENTS_MISC_METRICS_IMAGE_METADATA_STRIPPER_METRICS_H_
-#define BRAVE_COMPONENTS_MISC_METRICS_IMAGE_METADATA_STRIPPER_METRICS_H_
+#ifndef CRUX_COMPONENTS_MISC_METRICS_IMAGE_METADATA_STRIPPER_METRICS_H_
+#define CRUX_COMPONENTS_MISC_METRICS_IMAGE_METADATA_STRIPPER_METRICS_H_
 
 #include "base/memory/raw_ptr.h"
 #include "base/timer/wall_clock_timer.h"
-#include "brave/components/image_metadata_stripper/common/stripping_client.h"
+#include "crux/components/image_metadata_stripper/common/stripping_client.h"
 
 class PrefRegistrySimple;
 class PrefService;
@@ -22,18 +22,18 @@ namespace misc_metrics {
 // that window tight across process restarts. See
 // image_metadata_stripper_metrics.cc for implementation details.
 inline constexpr char kLastRecordedTimePref[] =
-    "brave.image_metadata_stripper.last_recorded_time";
+    "crux.image_metadata_stripper.last_recorded_time";
 
 // This is the main pref key mapping to a dictionary in the local state which
 // will keep track of all actual the counts.
-// "brave.image_metadata_stripper.metric_counts" : {
+// "crux.image_metadata_stripper.metric_counts" : {
 //   "fbmd": {
 //     "download_stripped": value,
 //     "upload_stripped": value,
 //   },
 // }
 inline constexpr char kRootPrefKey[] =
-    "brave.image_metadata_stripper.metric_counts";
+    "crux.image_metadata_stripper.metric_counts";
 
 // Nested under |kRootPrefKey| for FBMD stripping counts.
 inline constexpr char kFbmdPrefKey[] = "fbmd";
@@ -42,9 +42,9 @@ inline constexpr char kUploadStrippedPrefKey[] = "upload_stripped";
 
 // Histogram goes here. Keep them in sync with components/p3a/metric_names.h.
 inline constexpr char kDownloadFBMDCountStrippedHistogramName[] =
-    "Brave.Shields.DownloadFBMDStripped";
+    "Crux.Shields.DownloadFBMDStripped";
 inline constexpr char kUploadFBMDCountStrippedHistogramName[] =
-    "Brave.Shields.UploadFBMDStripped";
+    "Crux.Shields.UploadFBMDStripped";
 
 // Collects the FBMD metadata stripping counts and reports them to P3A once a
 // week. Owned by the browser (e.g. ProcessMiscMetrics) and created on the UI
@@ -79,4 +79,4 @@ class ImageMetadataStripperMetrics {
 
 }  // namespace misc_metrics
 
-#endif  // BRAVE_COMPONENTS_MISC_METRICS_IMAGE_METADATA_STRIPPER_METRICS_H_
+#endif  // CRUX_COMPONENTS_MISC_METRICS_IMAGE_METADATA_STRIPPER_METRICS_H_

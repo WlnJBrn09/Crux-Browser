@@ -17,7 +17,7 @@
 
 namespace component_updater {
 
-bool ComponentInstallerPolicy::IsBraveComponent() const {
+bool ComponentInstallerPolicy::IsCruxComponent() const {
   return false;
 }
 
@@ -71,7 +71,7 @@ void ComponentInstaller::Register(
     installer_policy_->GetHash(&hash);
     const std::string id = update_client::GetCrxIdFromPublicKeyHash(hash);
     if (kDisallowedComponents.contains(id)) {
-      VLOG(1) << "Skipping registration of Brave-unsupported component " << id
+      VLOG(1) << "Skipping registration of Crux-unsupported component " << id
               << ".";
       return;
     }
@@ -80,8 +80,8 @@ void ComponentInstaller::Register(
                         registered_version, max_previous_product_version);
 }
 
-bool ComponentInstaller::IsBraveComponent() const {
-  return installer_policy_->IsBraveComponent();
+bool ComponentInstaller::IsCruxComponent() const {
+  return installer_policy_->IsCruxComponent();
 }
 
 }  // namespace component_updater

@@ -22,7 +22,7 @@ CREATE TABLE conversation_entry_event_web_sources(conversation_entry_uuid INTEGE
 CREATE TABLE conversation_entry_event_inline_search(conversation_entry_uuid INTEGER NOT NULL,event_order INTEGER NOT NULL,search_serialized BLOB NOT NULL,PRIMARY KEY(conversation_entry_uuid, event_order));
 CREATE TABLE conversation_entry_event_tool_use(conversation_entry_uuid INTEGER NOT NULL,event_order INTEGER NOT NULL,tool_use_serialized BLOB NOT NULL,PRIMARY KEY(conversation_entry_uuid, event_order));
 CREATE TABLE conversation_entry_uploaded_files(conversation_entry_uuid INTEGER NOT NULL,file_order INTEGER NOT NULL,filename BLOB NOT NULL,filesize INTEGER NOT NULL,data BLOB NOT NULL,type INTEGER NOT NULL DEFAULT 0,extracted_text BLOB DEFAULT NULL,PRIMARY KEY(conversation_entry_uuid, file_order));
-INSERT INTO conversation_entry_uploaded_files VALUES('5616a89c-7f56-4e7d-8e74-f882b76623a7', 0, 'brave_logo.png', 4, 0, 0, NULL);
+INSERT INTO conversation_entry_uploaded_files VALUES('5616a89c-7f56-4e7d-8e74-f882b76623a7', 0, 'crux_logo.png', 4, 0, 0, NULL);
 INSERT INTO conversation_entry_uploaded_files VALUES('5616a89c-7f56-4e7d-8e74-f882b76623a7', 1, 'lion.png', 4, 0, 0, NULL);
 INSERT INTO conversation_entry_uploaded_files VALUES('f761af26-4491-4787-ad53-82238b42f534', 0, 'dragon.png', 4, 0, 0, NULL);
 CREATE TABLE ai_chat_sync_metadata(storage_key TEXT PRIMARY KEY NOT NULL,value BLOB NOT NULL);

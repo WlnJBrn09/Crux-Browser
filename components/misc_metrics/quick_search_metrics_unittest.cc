@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/misc_metrics/quick_search_metrics.h"
+#include "crux/components/misc_metrics/quick_search_metrics.h"
 
 #include <memory>
 
@@ -28,11 +28,11 @@ class QuickSearchMetricsTest : public testing::Test {
     QuickSearchMetrics::RegisterPrefs(local_state_.registry());
     auto* service = search_engines_test_environment_.template_url_service();
     TemplateURLData data;
-    data.SetShortName(u"Brave Search");
+    data.SetShortName(u"Crux Search");
     data.SetKeyword(u":br");
     data.SetURL("https://search.brave.com/?q={searchTerms}");
-    auto* brave_search = service->Add(std::make_unique<TemplateURL>(data));
-    service->SetUserSelectedDefaultSearchProvider(brave_search);
+    auto* crux_search = service->Add(std::make_unique<TemplateURL>(data));
+    service->SetUserSelectedDefaultSearchProvider(crux_search);
     quick_search_metrics_ = std::make_unique<QuickSearchMetrics>(
         &local_state_, search_engines_test_environment_.template_url_service());
   }

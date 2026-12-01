@@ -1,0 +1,79 @@
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this file,
+ * You can obtain one at https://mozilla.org/MPL/2.0/. */
+
+#ifndef CRUX_BROWSER_SPEECH_CRUX_SODA_INSTALLER_H_
+#define CRUX_BROWSER_SPEECH_CRUX_SODA_INSTALLER_H_
+
+#include <string>
+#include <string_view>
+#include <vector>
+
+#include "base/files/file_path.h"
+#include "base/memory/weak_ptr.h"
+#include "crux/components/local_ai/core/on_device_speech_models_state.h"
+#include "components/soda/soda_installer.h"
+
+class PrefService;
+
+namespace speech {
+
+// The global `SodaInstaller`, replaced so that `SpeechRecognition.install()`
+// installs Crux's own model rather than SODA. Availability is answered
+// elsewhere, by `GetCruxOnDeviceSpeechAvailability`, so nothing here is
+// consulted for it.
+//
+// `OnDeviceSpeechRecognitionImpl::Install` reads this class to decide whether
+// to act and whether the work is already done, then parks a reply settled by
+// `OnSodaInstalled` or `OnSodaInstallError`.
+class CruxSodaInstaller final
+    : public SodaInstaller,
+      public local_ai::OnDeviceSpeechModelsState::Observer {
+ public:
+  CruxSodaInstaller();
+  ~CruxSodaInstaller() override;
+  CruxSodaInstaller(const CruxSodaInstaller&) = delete;
+  CruxSodaInstaller& operator=(const CruxSodaInstaller&) = delete;
+
+  // SodaInstaller:
+  void InstallLanguage(std::string_view language,
+                       PrefService* global_prefs) override;
+  std::vector<std::string> GetLiveCaptionEnabledLanguages() const override;
+  std::vector<std::string> GetAvailableLanguages() const override;
+
+  // Empty paths. Crux ships no SODA library and no language pack, and only
+  // Live Caption and ChromeOS ask for them.
+  base::FilePath GetSodaBinaryPath() const override;
+  base::FilePath GetLanguagePath(std::string_view language) const override;
+
+  // No-ops. SODA's own install and uninstall lifecycle acts on component ids,
+  // directories and language pack prefs Crux does not have.
+  void Init(PrefService* profile_prefs, PrefService* global_prefs) override {}
+  void UninstallLanguage(std::string_view language,
+                         PrefService* global_prefs) override {}
+  void RegisterLanguage(std::string_view language,
+                        PrefService* global_prefs) override {}
+  void UnregisterLanguage(std::string_view language,
+                          PrefService* global_prefs) override {}
+
+ protected:
+  // SodaInstaller:
+  void InstallSoda(PrefService* global_prefs) override {}
+  void UninstallSoda(PrefService* global_prefs) override {}
+
+ private:
+  // local_ai::OnDeviceSpeechModelsState::Observer:
+  void OnSpeechModelDirChanged(local_ai::OnDeviceSpeechModel model,
+                               const base::FilePath& model_dir) override;
+
+  // Called when the install `InstallLanguage` asked for finishes. `success` is
+  // whether a model ended up installed.
+  void OnSpeechModelInstallFinished(bool success);
+
+  base::WeakPtrFactory<CruxSodaInstaller> weak_factory_{this};
+};
+
+}  // namespace speech
+
+#endif  // CRUX_BROWSER_SPEECH_CRUX_SODA_INSTALLER_H_

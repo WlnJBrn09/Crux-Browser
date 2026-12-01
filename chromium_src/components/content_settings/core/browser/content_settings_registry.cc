@@ -3,21 +3,21 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#define BRAVE_INIT BraveInit();
+#define CRUX_INIT CruxInit();
 #include <components/content_settings/core/browser/content_settings_registry.cc>
-#undef BRAVE_INIT
+#undef CRUX_INIT
 
 #include "base/containers/fixed_flat_map.h"
-#include "brave/components/brave_shields/core/common/brave_shield_constants.h"
-#include "brave/components/brave_shields/core/common/brave_shields_settings_values.h"
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
-#include "brave/components/psst/buildflags/buildflags.h"
+#include "crux/components/crux_shields/core/common/crux_shield_constants.h"
+#include "crux/components/crux_shields/core/common/crux_shields_settings_values.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
+#include "crux/components/psst/buildflags/buildflags.h"
 #include "components/content_settings/core/common/content_settings.h"
 #include "components/content_settings/core/common/content_settings.mojom.h"
 #include "net/base/features.h"
 
 #if BUILDFLAG(ENABLE_PSST)
-#include "brave/components/psst/core/common/constants.h"
+#include "crux/components/psst/core/common/constants.h"
 #endif  // BUILDFLAG(ENABLE_PSST)
 
 namespace content_settings {
@@ -26,33 +26,33 @@ namespace {
 using enum ContentSettingsType;
 constexpr auto kSettingsNames =
     base::MakeFixedFlatMap<ContentSettingsType, const char*>({
-        {BRAVE_WEBCOMPAT_NONE, "brave-webcompat-none"},
-        {BRAVE_WEBCOMPAT_AUDIO, "brave-webcompat-audio"},
-        {BRAVE_WEBCOMPAT_CANVAS, "brave-webcompat-canvas"},
-        {BRAVE_WEBCOMPAT_DEVICE_MEMORY, "brave-webcompat-device-memory"},
-        {BRAVE_WEBCOMPAT_EVENT_SOURCE_POOL,
-         "brave-webcompat-event-source-pool"},
-        {BRAVE_WEBCOMPAT_FONT, "brave-webcompat-font"},
-        {BRAVE_WEBCOMPAT_HARDWARE_CONCURRENCY,
-         "brave-webcompat-hardware-concurrency"},
-        {BRAVE_WEBCOMPAT_KEYBOARD, "brave-webcompat-keyboard"},
-        {BRAVE_WEBCOMPAT_LANGUAGE, "brave-webcompat-language"},
-        {BRAVE_WEBCOMPAT_MEDIA_DEVICES, "brave-webcompat-media-devices"},
-        {BRAVE_WEBCOMPAT_PLUGINS, "brave-webcompat-plugins"},
-        {BRAVE_WEBCOMPAT_SCREEN, "brave-webcompat-screen"},
-        {BRAVE_WEBCOMPAT_SPEECH_SYNTHESIS, "brave-webcompat-speech-synthesis"},
-        {BRAVE_WEBCOMPAT_USB_DEVICE_SERIAL_NUMBER,
-         "brave-webcompat-usb-device-serial-number"},
-        {BRAVE_WEBCOMPAT_USER_AGENT, "brave-webcompat-user-agent"},
-        {BRAVE_WEBCOMPAT_WEBGL, "brave-webcompat-webgl"},
-        {BRAVE_WEBCOMPAT_WEBGL2, "brave-webcompat-webgl2"},
-        {BRAVE_WEBCOMPAT_WEBGPU, "brave-webcompat-webgpu"},
-        {BRAVE_WEBCOMPAT_WEB_SOCKETS_POOL, "brave-webcompat-web-sockets-pool"},
+        {CRUX_WEBCOMPAT_NONE, "crux-webcompat-none"},
+        {CRUX_WEBCOMPAT_AUDIO, "crux-webcompat-audio"},
+        {CRUX_WEBCOMPAT_CANVAS, "crux-webcompat-canvas"},
+        {CRUX_WEBCOMPAT_DEVICE_MEMORY, "crux-webcompat-device-memory"},
+        {CRUX_WEBCOMPAT_EVENT_SOURCE_POOL,
+         "crux-webcompat-event-source-pool"},
+        {CRUX_WEBCOMPAT_FONT, "crux-webcompat-font"},
+        {CRUX_WEBCOMPAT_HARDWARE_CONCURRENCY,
+         "crux-webcompat-hardware-concurrency"},
+        {CRUX_WEBCOMPAT_KEYBOARD, "crux-webcompat-keyboard"},
+        {CRUX_WEBCOMPAT_LANGUAGE, "crux-webcompat-language"},
+        {CRUX_WEBCOMPAT_MEDIA_DEVICES, "crux-webcompat-media-devices"},
+        {CRUX_WEBCOMPAT_PLUGINS, "crux-webcompat-plugins"},
+        {CRUX_WEBCOMPAT_SCREEN, "crux-webcompat-screen"},
+        {CRUX_WEBCOMPAT_SPEECH_SYNTHESIS, "crux-webcompat-speech-synthesis"},
+        {CRUX_WEBCOMPAT_USB_DEVICE_SERIAL_NUMBER,
+         "crux-webcompat-usb-device-serial-number"},
+        {CRUX_WEBCOMPAT_USER_AGENT, "crux-webcompat-user-agent"},
+        {CRUX_WEBCOMPAT_WEBGL, "crux-webcompat-webgl"},
+        {CRUX_WEBCOMPAT_WEBGL2, "crux-webcompat-webgl2"},
+        {CRUX_WEBCOMPAT_WEBGPU, "crux-webcompat-webgpu"},
+        {CRUX_WEBCOMPAT_WEB_SOCKETS_POOL, "crux-webcompat-web-sockets-pool"},
     });
 }  // namespace
 
-void ContentSettingsRegistry::BraveInit() {
-  Register(ContentSettingsType::BRAVE_ADS, brave_shields::kAds,
+void ContentSettingsRegistry::CruxInit() {
+  Register(ContentSettingsType::CRUX_ADS, crux_shields::kAds,
            CONTENT_SETTING_BLOCK, WebsiteSettingsInfo::SYNCABLE,
            /*allowlisted_schemes=*/{},
            /*valid_settings=*/{CONTENT_SETTING_ALLOW, CONTENT_SETTING_BLOCK},
@@ -63,7 +63,7 @@ void ContentSettingsRegistry::BraveInit() {
            ContentSettingsInfo::INHERIT_IN_INCOGNITO,
            PermissionSettingsInfo::EXCEPTIONS_ON_SECURE_AND_INSECURE_ORIGINS);
 
-  Register(ContentSettingsType::BRAVE_TRACKERS, brave_shields::kTrackers,
+  Register(ContentSettingsType::CRUX_TRACKERS, crux_shields::kTrackers,
            CONTENT_SETTING_BLOCK, WebsiteSettingsInfo::SYNCABLE,
            /*allowlisted_schemes=*/{},
            /*valid_settings=*/{CONTENT_SETTING_ALLOW, CONTENT_SETTING_BLOCK},
@@ -74,8 +74,8 @@ void ContentSettingsRegistry::BraveInit() {
            ContentSettingsInfo::INHERIT_IN_INCOGNITO,
            PermissionSettingsInfo::EXCEPTIONS_ON_SECURE_AND_INSECURE_ORIGINS);
 
-  Register(ContentSettingsType::BRAVE_HTTPS_UPGRADE,
-           brave_shields::kHTTPSUpgrades, CONTENT_SETTING_ASK,
+  Register(ContentSettingsType::CRUX_HTTPS_UPGRADE,
+           crux_shields::kHTTPSUpgrades, CONTENT_SETTING_ASK,
            WebsiteSettingsInfo::SYNCABLE, /*allowlisted_schemes=*/{},
            /*valid_settings=*/
            {CONTENT_SETTING_ALLOW, CONTENT_SETTING_ASK, CONTENT_SETTING_BLOCK},
@@ -85,8 +85,8 @@ void ContentSettingsRegistry::BraveInit() {
            ContentSettingsInfo::INHERIT_IF_LESS_PERMISSIVE,
            PermissionSettingsInfo::EXCEPTIONS_ON_SECURE_AND_INSECURE_ORIGINS);
 
-  Register(ContentSettingsType::BRAVE_HTTP_UPGRADABLE_RESOURCES,
-           brave_shields::kHTTPUpgradableResources, CONTENT_SETTING_BLOCK,
+  Register(ContentSettingsType::CRUX_HTTP_UPGRADABLE_RESOURCES,
+           crux_shields::kHTTPUpgradableResources, CONTENT_SETTING_BLOCK,
            WebsiteSettingsInfo::SYNCABLE, /*allowlisted_schemes=*/{},
            /*valid_settings=*/{CONTENT_SETTING_ALLOW, CONTENT_SETTING_BLOCK},
            WebsiteSettingsInfo::TOP_ORIGIN_ONLY_SCOPE,
@@ -95,7 +95,7 @@ void ContentSettingsRegistry::BraveInit() {
            ContentSettingsInfo::INHERIT_IN_INCOGNITO,
            PermissionSettingsInfo::EXCEPTIONS_ON_SECURE_AND_INSECURE_ORIGINS);
 
-  Register(ContentSettingsType::BRAVE_REFERRERS, brave_shields::kReferrers,
+  Register(ContentSettingsType::CRUX_REFERRERS, crux_shields::kReferrers,
            CONTENT_SETTING_BLOCK, WebsiteSettingsInfo::SYNCABLE,
            /*allowlisted_schemes=*/{},
            /*valid_settings=*/{CONTENT_SETTING_ALLOW, CONTENT_SETTING_BLOCK},
@@ -105,13 +105,13 @@ void ContentSettingsRegistry::BraveInit() {
            ContentSettingsInfo::INHERIT_IN_INCOGNITO,
            PermissionSettingsInfo::EXCEPTIONS_ON_SECURE_AND_INSECURE_ORIGINS);
 
-  /* The default value for BRAVE_COOKIES specified during registration isn't
+  /* The default value for CRUX_COOKIES specified during registration isn't
    * important because the GetCookieControlType function identifies the default
    * by looking for a (*,*) pattern and uses the COOKIES value.
-   * BRAVE_COOKIES is registered with CONTENT_SETTING_ALLOW for consistency with
+   * CRUX_COOKIES is registered with CONTENT_SETTING_ALLOW for consistency with
    * the COOKIES type. */
   Register(
-      ContentSettingsType::BRAVE_COOKIES, brave_shields::kCookies,
+      ContentSettingsType::CRUX_COOKIES, crux_shields::kCookies,
       CONTENT_SETTING_ALLOW, WebsiteSettingsInfo::SYNCABLE,
       /*allowlisted_schemes=*/{kChromeUIScheme, kChromeDevToolsScheme},
       /*valid_settings=*/
@@ -122,8 +122,8 @@ void ContentSettingsRegistry::BraveInit() {
       ContentSettingsInfo::INHERIT_IN_INCOGNITO,
       PermissionSettingsInfo::EXCEPTIONS_ON_SECURE_AND_INSECURE_ORIGINS);
 
-  Register(ContentSettingsType::BRAVE_FINGERPRINTING_V2,
-           brave_shields::kFingerprintingV2, CONTENT_SETTING_ASK,
+  Register(ContentSettingsType::CRUX_FINGERPRINTING_V2,
+           crux_shields::kFingerprintingV2, CONTENT_SETTING_ASK,
            WebsiteSettingsInfo::SYNCABLE, /*allowlisted_schemes=*/{},
            /*valid_settings=*/
            {CONTENT_SETTING_ALLOW, CONTENT_SETTING_BLOCK, CONTENT_SETTING_ASK},
@@ -134,7 +134,7 @@ void ContentSettingsRegistry::BraveInit() {
            ContentSettingsInfo::INHERIT_IN_INCOGNITO,
            PermissionSettingsInfo::EXCEPTIONS_ON_SECURE_AND_INSECURE_ORIGINS);
 
-  Register(ContentSettingsType::BRAVE_SHIELDS, brave_shields::kBraveShields,
+  Register(ContentSettingsType::CRUX_SHIELDS, crux_shields::kCruxShields,
            CONTENT_SETTING_ALLOW, WebsiteSettingsInfo::SYNCABLE,
            /*allowlisted_schemes=*/{},
            /*valid_settings=*/{CONTENT_SETTING_ALLOW, CONTENT_SETTING_BLOCK},
@@ -145,7 +145,7 @@ void ContentSettingsRegistry::BraveInit() {
            ContentSettingsInfo::INHERIT_IN_INCOGNITO,
            PermissionSettingsInfo::EXCEPTIONS_ON_SECURE_AND_INSECURE_ORIGINS);
 
-  Register(ContentSettingsType::BRAVE_SPEEDREADER, "braveSpeedreader",
+  Register(ContentSettingsType::CRUX_SPEEDREADER, "cruxSpeedreader",
            // CONTENT_SETTING_ASK is used because the default is to defer to
            // the "use when possible" pref which looks at heuristics to
            // determine if the site looks like "readable". This will not
@@ -176,9 +176,9 @@ void ContentSettingsRegistry::BraveInit() {
            ContentSettingsInfo::INHERIT_IN_INCOGNITO,
            PermissionSettingsInfo::EXCEPTIONS_ON_SECURE_AND_INSECURE_ORIGINS);
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
   // Register ethereum default value as Ask.
-  Register(ContentSettingsType::BRAVE_ETHEREUM, "brave_ethereum",
+  Register(ContentSettingsType::CRUX_ETHEREUM, "crux_ethereum",
            CONTENT_SETTING_ASK, WebsiteSettingsInfo::UNSYNCABLE,
            /*allowlisted_schemes=*/{},
            /*valid_settings=*/
@@ -190,7 +190,7 @@ void ContentSettingsRegistry::BraveInit() {
            PermissionSettingsInfo::EXCEPTIONS_ON_SECURE_AND_INSECURE_ORIGINS);
 
   // Register solana default value as Ask.
-  Register(ContentSettingsType::BRAVE_SOLANA, "brave_solana",
+  Register(ContentSettingsType::CRUX_SOLANA, "crux_solana",
            CONTENT_SETTING_ASK, WebsiteSettingsInfo::UNSYNCABLE,
            /*allowlisted_schemes=*/{},
            /*valid_settings=*/
@@ -202,7 +202,7 @@ void ContentSettingsRegistry::BraveInit() {
            PermissionSettingsInfo::EXCEPTIONS_ON_SECURE_AND_INSECURE_ORIGINS);
 
   // Register cardano default value as Ask.
-  Register(ContentSettingsType::BRAVE_CARDANO, "brave_cardano",
+  Register(ContentSettingsType::CRUX_CARDANO, "crux_cardano",
            CONTENT_SETTING_ASK, WebsiteSettingsInfo::UNSYNCABLE,
            /*allowlisted_schemes=*/{},
            /*valid_settings=*/
@@ -214,7 +214,7 @@ void ContentSettingsRegistry::BraveInit() {
            PermissionSettingsInfo::EXCEPTIONS_ON_SECURE_AND_INSECURE_ORIGINS);
 
   // Register polkadot default value as Ask.
-  Register(ContentSettingsType::BRAVE_POLKADOT, "brave_polkadot",
+  Register(ContentSettingsType::CRUX_POLKADOT, "crux_polkadot",
            CONTENT_SETTING_ASK, WebsiteSettingsInfo::UNSYNCABLE,
            /*allowlisted_schemes=*/{},
            /*valid_settings=*/
@@ -224,13 +224,13 @@ void ContentSettingsRegistry::BraveInit() {
                WebsiteSettingsRegistry::PLATFORM_ANDROID,
            ContentSettingsInfo::INHERIT_IF_LESS_PERMISSIVE,
            PermissionSettingsInfo::EXCEPTIONS_ON_SECURE_AND_INSECURE_ORIGINS);
-#endif  // BUILDFLAG(ENABLE_BRAVE_WALLET)
+#endif  // BUILDFLAG(ENABLE_CRUX_WALLET)
 
   // Register google sign in social media permission default value as Ask.
   // This is INHERIT_IN_INCOGNITO because it sets cookie rules, and cookies
   // are INHERIT_IN_INCOGNITO.
   // See https://github.com/brave/brave-core/pull/15330#discussion_r1049643580
-  Register(ContentSettingsType::BRAVE_GOOGLE_SIGN_IN, "brave_google_sign_in",
+  Register(ContentSettingsType::CRUX_GOOGLE_SIGN_IN, "crux_google_sign_in",
            CONTENT_SETTING_ASK, WebsiteSettingsInfo::UNSYNCABLE,
            /*allowlisted_schemes=*/{},
            /*valid_settings=*/
@@ -241,9 +241,9 @@ void ContentSettingsRegistry::BraveInit() {
            ContentSettingsInfo::INHERIT_IN_INCOGNITO,
            PermissionSettingsInfo::EXCEPTIONS_ON_SECURE_AND_INSECURE_ORIGINS);
 
-  Register(ContentSettingsType::BRAVE_REMEMBER_1P_STORAGE,
-           "brave_remember_1p_storage",
-           net::features::kBraveForgetFirstPartyStorageByDefault.Get()
+  Register(ContentSettingsType::CRUX_REMEMBER_1P_STORAGE,
+           "crux_remember_1p_storage",
+           net::features::kCruxForgetFirstPartyStorageByDefault.Get()
                ? CONTENT_SETTING_BLOCK
                : CONTENT_SETTING_ALLOW,
            WebsiteSettingsInfo::UNSYNCABLE, {},
@@ -255,7 +255,7 @@ void ContentSettingsRegistry::BraveInit() {
            PermissionSettingsInfo::EXCEPTIONS_ON_SECURE_AND_INSECURE_ORIGINS);
 
   // Register AI chat permission default value as Ask.
-  Register(ContentSettingsType::BRAVE_OPEN_AI_CHAT, "brave_open_ai_chat",
+  Register(ContentSettingsType::CRUX_OPEN_AI_CHAT, "crux_open_ai_chat",
            CONTENT_SETTING_ASK, WebsiteSettingsInfo::UNSYNCABLE,
            /*allowlisted_schemes=*/{},
            /*valid_settings=*/
@@ -341,8 +341,8 @@ void ContentSettingsRegistry::BraveInit() {
            ContentSettingsInfo::INHERIT_IF_LESS_PERMISSIVE,
            PermissionSettingsInfo::EXCEPTIONS_ON_SECURE_AND_INSECURE_ORIGINS);
 
-  for (auto settings_type = ContentSettingsType::BRAVE_WEBCOMPAT_NONE;
-       settings_type != ContentSettingsType::BRAVE_WEBCOMPAT_ALL;
+  for (auto settings_type = ContentSettingsType::CRUX_WEBCOMPAT_NONE;
+       settings_type != ContentSettingsType::CRUX_WEBCOMPAT_ALL;
        settings_type = static_cast<ContentSettingsType>(
            static_cast<int32_t>(settings_type) + 1)) {
     const auto match = kSettingsNames.find(settings_type);
@@ -361,8 +361,8 @@ void ContentSettingsRegistry::BraveInit() {
   }
 
   website_settings_registry_->Register(
-      ContentSettingsType::BRAVE_SHIELDS_METADATA,
-      brave_shields::kBraveShieldsMetadata, base::Value(),
+      ContentSettingsType::CRUX_SHIELDS_METADATA,
+      crux_shields::kCruxShieldsMetadata, base::Value(),
       WebsiteSettingsInfo::UNSYNCABLE, WebsiteSettingsInfo::NOT_LOSSY,
       WebsiteSettingsInfo::REQUESTING_SCHEMEFUL_SITE_ONLY_SCOPE,
       WebsiteSettingsRegistry::DESKTOP |
@@ -384,9 +384,9 @@ void ContentSettingsRegistry::BraveInit() {
       WebsiteSettingsInfo::DONT_INHERIT_IN_INCOGNITO);
 
   website_settings_registry_->Register(
-      ContentSettingsType::BRAVE_COSMETIC_FILTERING,
-      brave_shields::kCosmeticFiltering,
-      brave_shields::CosmeticFilteringSetting::DefaultValue(),
+      ContentSettingsType::CRUX_COSMETIC_FILTERING,
+      crux_shields::kCosmeticFiltering,
+      crux_shields::CosmeticFilteringSetting::DefaultValue(),
       WebsiteSettingsInfo::SYNCABLE, WebsiteSettingsInfo::NOT_LOSSY,
       WebsiteSettingsInfo::TOP_ORIGIN_ONLY_SCOPE,
       WebsiteSettingsRegistry::DESKTOP |
@@ -395,8 +395,8 @@ void ContentSettingsRegistry::BraveInit() {
       WebsiteSettingsInfo::INHERIT_IN_INCOGNITO);
 
   website_settings_registry_->Register(
-      ContentSettingsType::BRAVE_AUTO_SHRED, brave_shields::kBraveAutoShred,
-      brave_shields::AutoShredSetting::DefaultValue(),
+      ContentSettingsType::CRUX_AUTO_SHRED, crux_shields::kCruxAutoShred,
+      crux_shields::AutoShredSetting::DefaultValue(),
       WebsiteSettingsInfo::UNSYNCABLE, WebsiteSettingsInfo::NOT_LOSSY,
       WebsiteSettingsInfo::TOP_ORIGIN_ONLY_SCOPE,
       WebsiteSettingsRegistry::DESKTOP |
@@ -406,7 +406,7 @@ void ContentSettingsRegistry::BraveInit() {
 
 #if BUILDFLAG(ENABLE_PSST)
   website_settings_registry_->Register(
-      ContentSettingsType::BRAVE_PSST, psst::kBravePsst, base::Value(),
+      ContentSettingsType::CRUX_PSST, psst::kCruxPsst, base::Value(),
       WebsiteSettingsInfo::UNSYNCABLE, WebsiteSettingsInfo::NOT_LOSSY,
       WebsiteSettingsInfo::TOP_ORIGIN_ONLY_SCOPE,
       WebsiteSettingsRegistry::DESKTOP |

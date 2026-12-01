@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_TRANSLATE_CORE_BROWSER_TRANSLATE_SCRIPT_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_TRANSLATE_CORE_BROWSER_TRANSLATE_SCRIPT_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_TRANSLATE_CORE_BROWSER_TRANSLATE_SCRIPT_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_TRANSLATE_CORE_BROWSER_TRANSLATE_SCRIPT_H_
 
 namespace translate {
 class TranslateScript;
-using BraveTranslateScript = TranslateScript;
+using CruxTranslateScript = TranslateScript;
 }  // namespace translate
 
 #define TranslateScript ChromiumTranslateScript
@@ -17,7 +17,7 @@ using BraveTranslateScript = TranslateScript;
 #define callback_list_                             \
   callback_list_;                                  \
   static GURL AddHostLocaleToUrl(const GURL& url); \
-  friend BraveTranslateScript
+  friend CruxTranslateScript
 #include <components/translate/core/browser/translate_script.h>  // IWYU pragma: export
 #undef callback_list_
 #undef Request
@@ -38,4 +38,4 @@ class TranslateScript : public ChromiumTranslateScript {
 
 }  // namespace translate
 
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_TRANSLATE_CORE_BROWSER_TRANSLATE_SCRIPT_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_TRANSLATE_CORE_BROWSER_TRANSLATE_SCRIPT_H_

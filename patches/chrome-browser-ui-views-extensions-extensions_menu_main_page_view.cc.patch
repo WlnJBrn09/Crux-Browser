@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/extensions/extensions_menu_main_page_view.cc b/chrome/browser/ui/views/extensions/extensions_menu_main_page_view.cc
-index d21ef5ab22f570e0f5010ea657291ffb44ef6e2b..6ba5f6f1dd5b91d449ed4b99fafaa3d39de507f7 100644
+index d21ef5ab22f570e0f5010ea657291ffb44ef6e2b..82247279ef79991c352b7cd29e01007e42af86ed 100644
 --- a/chrome/browser/ui/views/extensions/extensions_menu_main_page_view.cc
 +++ b/chrome/browser/ui/views/extensions/extensions_menu_main_page_view.cc
 @@ -260,6 +260,11 @@ void ExtensionsMenuMainPageView::CreateAndInsertMenuEntry(
@@ -7,7 +7,7 @@ index d21ef5ab22f570e0f5010ea657291ffb44ef6e2b..6ba5f6f1dd5b91d449ed4b99fafaa3d3
      ExtensionsMenuViewModel::MenuEntryState entry_state,
      int index) {
 +  if ((true)) {
-+    CreateAndInsertBraveMenuEntry(browser_, menu_handler_, action_model,
++    CreateAndInsertCruxMenuEntry(browser_, menu_handler_, action_model,
 +                                  entry_state, index, menu_entries_);
 +    return;
 +  }

@@ -41,7 +41,7 @@ PR_REPO = "brave/brave-core"
 
 CACHE_PATH = os.path.join(_repo_dir, ".ignore", "review-prs-cache.json")
 ORG_MEMBERS_PATH = os.environ.get(
-    "BRAVE_ORG_MEMBERS_PATH",
+    "CRUX_ORG_MEMBERS_PATH",
     os.path.join(_repo_dir, ".ignore", "org-members.txt"),
 )
 SKIP_PREFIXES = ["CI run for", "Backport", "Update l10n"]
@@ -210,11 +210,11 @@ def load_cache():
 
 
 def load_org_members():
-    """Load Brave org member logins from the cached file."""
+    """Load Crux org member logins from the cached file."""
     if not os.path.isfile(ORG_MEMBERS_PATH):
         print(
             f"ERROR: org members file not found at {ORG_MEMBERS_PATH}\n"
-            "Set BRAVE_ORG_MEMBERS_PATH to the correct location.",
+            "Set CRUX_ORG_MEMBERS_PATH to the correct location.",
             file=sys.stderr,
         )
         sys.exit(1)

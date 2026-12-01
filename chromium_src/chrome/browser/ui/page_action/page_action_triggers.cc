@@ -11,5 +11,5 @@
 
 namespace page_actions {
 
-DEFINE_UI_CLASS_PROPERTY_KEY(int, kBravePageActionEventFlagKey, ui::EF_NONE)
+DEFINE_UI_CLASS_PROPERTY_KEY(int, kCruxPageActionEventFlagKey, ui::EF_NONE)
 }  // namespace page_actions

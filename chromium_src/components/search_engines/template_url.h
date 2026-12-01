@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_SEARCH_ENGINES_TEMPLATE_URL_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_SEARCH_ENGINES_TEMPLATE_URL_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_SEARCH_ENGINES_TEMPLATE_URL_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_SEARCH_ENGINES_TEMPLATE_URL_H_
 
-// Return true for any Brave-specific starter packs that are "ask" oriented,
+// Return true for any Crux-specific starter packs that are "ask" oriented,
 // rather than search oriented.
 #define is_ask_type()                                                     \
   is_ask_type() const {                                                   \
     if (starter_pack_id() ==                                              \
-        template_url_starter_pack_data::StarterPackId::kAskBraveSearch) { \
+        template_url_starter_pack_data::StarterPackId::kAskCruxSearch) { \
       return true;                                                        \
     }                                                                     \
     return is_ask_type_chromium();                                        \
@@ -22,4 +22,4 @@
 
 #undef is_ask_type
 
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_SEARCH_ENGINES_TEMPLATE_URL_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_SEARCH_ENGINES_TEMPLATE_URL_H_

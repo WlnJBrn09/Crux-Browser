@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_TABS_SHARED_PINNED_TAB_SERVICE_H_
-#define BRAVE_BROWSER_UI_TABS_SHARED_PINNED_TAB_SERVICE_H_
+#ifndef CRUX_BROWSER_UI_TABS_SHARED_PINNED_TAB_SERVICE_H_
+#define CRUX_BROWSER_UI_TABS_SHARED_PINNED_TAB_SERVICE_H_
 
 #include <memory>
 #include <vector>
@@ -160,4 +160,4 @@ class SharedPinnedTabService : public KeyedService,
   base::WeakPtrFactory<SharedPinnedTabService> weak_ptr_factory_{this};
 };
 
-#endif  // BRAVE_BROWSER_UI_TABS_SHARED_PINNED_TAB_SERVICE_H_
+#endif  // CRUX_BROWSER_UI_TABS_SHARED_PINNED_TAB_SERVICE_H_

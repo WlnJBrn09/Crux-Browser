@@ -7,11 +7,11 @@
 
 #include "base/memory/scoped_refptr.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/history_embeddings/history_embeddings_service_factory.h"
-#include "brave/browser/history_embeddings/history_embeddings_utils.h"
-#include "brave/components/history_embeddings/core/history_embeddings_features.h"
-#include "brave/components/local_ai/core/pref_names.h"
-#include "brave/components/omnibox/browser/brave_history_embeddings_provider.h"
+#include "crux/browser/history_embeddings/history_embeddings_service_factory.h"
+#include "crux/browser/history_embeddings/history_embeddings_utils.h"
+#include "crux/components/history_embeddings/core/history_embeddings_features.h"
+#include "crux/components/local_ai/core/pref_names.h"
+#include "crux/components/omnibox/browser/crux_history_embeddings_provider.h"
 #include "chrome/browser/autocomplete/chrome_autocomplete_provider_client.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/test/base/in_process_browser_test.h"
@@ -45,12 +45,12 @@ class HistoryEmbeddingsOmniboxBrowserTest : public InProcessBrowserTest {
 
   void SetSemanticHistorySearchEnabled(Profile* profile, bool enabled) {
     profile->GetPrefs()->SetBoolean(
-        local_ai::prefs::kBraveHistoryEmbeddingsEnabled, enabled);
+        local_ai::prefs::kCruxHistoryEmbeddingsEnabled, enabled);
   }
 
   bool IsEnabledForOmnibox(Profile* profile) {
     return ChromeAutocompleteProviderClient(profile)
-               .GetBraveHistoryEmbeddingsSearch() != nullptr;
+               .GetCruxHistoryEmbeddingsSearch() != nullptr;
   }
 
   // Enough words to get past `search_query_minimum_word_count`. The provider
@@ -59,7 +59,7 @@ class HistoryEmbeddingsOmniboxBrowserTest : public InProcessBrowserTest {
   void StartHistoryEmbeddingsProvider(Profile* profile) {
     auto client = std::make_unique<ChromeAutocompleteProviderClient>(profile);
     TestProviderListener listener;
-    auto provider = base::MakeRefCounted<BraveHistoryEmbeddingsProvider>(
+    auto provider = base::MakeRefCounted<CruxHistoryEmbeddingsProvider>(
         client.get(), &listener);
 
     TestSchemeClassifier scheme_classifier;
@@ -78,11 +78,11 @@ IN_PROC_BROWSER_TEST_F(HistoryEmbeddingsOmniboxBrowserTest,
                        NotEnabledForOmniboxUntilRelaunch) {
   Profile* profile = browser()->GetProfile();
   ASSERT_FALSE(profile->GetPrefs()->GetBoolean(
-      local_ai::prefs::kBraveHistoryEmbeddingsEnabled));
+      local_ai::prefs::kCruxHistoryEmbeddingsEnabled));
 
   SetSemanticHistorySearchEnabled(profile, true);
 
-  // What the brave://history toggle shows.
+  // What the crux://history toggle shows.
   EXPECT_TRUE(IsHistoryEmbeddingsEnabledForProfile(profile));
   ASSERT_FALSE(HistoryEmbeddingsServiceFactory::GetForProfile(profile));
   EXPECT_FALSE(IsEnabledForOmnibox(profile));
@@ -101,7 +101,7 @@ IN_PROC_BROWSER_TEST_F(HistoryEmbeddingsOmniboxBrowserTest,
                        EnabledForOmniboxAfterRelaunch) {
   Profile* profile = browser()->GetProfile();
   ASSERT_TRUE(profile->GetPrefs()->GetBoolean(
-      local_ai::prefs::kBraveHistoryEmbeddingsEnabled));
+      local_ai::prefs::kCruxHistoryEmbeddingsEnabled));
 
   ASSERT_TRUE(HistoryEmbeddingsServiceFactory::GetForProfile(profile));
   EXPECT_TRUE(IsEnabledForOmnibox(profile));

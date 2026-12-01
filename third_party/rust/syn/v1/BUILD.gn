@@ -13,60 +13,60 @@ cargo_crate("lib") {
   epoch = "1"
   crate_type = "rlib"
   crate_root =
-      "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/lib.rs"
+      "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/lib.rs"
   sources = [
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/attr.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/await.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/bigint.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/buffer.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/custom_keyword.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/custom_punctuation.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/data.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/derive.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/discouraged.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/drops.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/error.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/export.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/expr.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/ext.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/file.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/gen/clone.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/gen/debug.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/gen/eq.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/gen/fold.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/gen/hash.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/gen/visit.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/gen/visit_mut.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/gen_helper.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/generics.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/group.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/ident.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/item.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/lib.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/lifetime.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/lit.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/lookahead.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/mac.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/macros.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/op.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/parse.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/parse_macro_input.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/parse_quote.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/pat.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/path.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/print.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/punctuated.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/reserved.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/sealed.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/span.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/spanned.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/stmt.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/thread.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/token.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/tt.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/ty.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/verbatim.rs",
-    "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/src/whitespace.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/attr.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/await.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/bigint.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/buffer.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/custom_keyword.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/custom_punctuation.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/data.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/derive.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/discouraged.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/drops.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/error.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/export.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/expr.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/ext.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/file.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/gen/clone.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/gen/debug.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/gen/eq.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/gen/fold.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/gen/hash.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/gen/visit.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/gen/visit_mut.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/gen_helper.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/generics.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/group.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/ident.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/item.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/lib.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/lifetime.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/lit.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/lookahead.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/mac.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/macros.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/op.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/parse.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/parse_macro_input.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/parse_quote.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/pat.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/path.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/print.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/punctuated.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/reserved.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/sealed.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/span.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/spanned.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/stmt.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/thread.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/token.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/tt.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/ty.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/verbatim.rs",
+    "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/src/whitespace.rs",
   ]
   inputs = []
 
@@ -81,9 +81,9 @@ cargo_crate("lib") {
   allow_unsafe = true
 
   deps = [
-    "//brave/third_party/rust/proc_macro2/v1:lib",
-    "//brave/third_party/rust/quote/v1:lib",
-    "//brave/third_party/rust/unicode_ident/v1:lib",
+    "//crux/third_party/rust/proc_macro2/v1:lib",
+    "//crux/third_party/rust/quote/v1:lib",
+    "//crux/third_party/rust/unicode_ident/v1:lib",
   ]
   features = [
     "clone-impls",
@@ -98,21 +98,21 @@ cargo_crate("lib") {
     "visit-mut",
   ]
   build_root =
-      "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/build.rs"
+      "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/build.rs"
   build_sources =
-      [ "//brave/third_party/rust/chromium_crates_io/vendor/syn-v1/build.rs" ]
+      [ "//crux/third_party/rust/chromium_crates_io/vendor/syn-v1/build.rs" ]
   rustenv = []
   rustflags = []
   if (target_name == "buildrs_support" && epoch == "1") {
     deps -= [
-      "//brave/third_party/rust/proc_macro2/v1:lib",
-      "//brave/third_party/rust/quote/v1:lib",
-      "//brave/third_party/rust/unicode_ident/v1:lib",
+      "//crux/third_party/rust/proc_macro2/v1:lib",
+      "//crux/third_party/rust/quote/v1:lib",
+      "//crux/third_party/rust/unicode_ident/v1:lib",
     ]
     deps += [
-      "//brave/third_party/rust/proc_macro2/v1:buildrs_support",
-      "//brave/third_party/rust/quote/v1:buildrs_support",
-      "//brave/third_party/rust/unicode_ident/v1:buildrs_support",
+      "//crux/third_party/rust/proc_macro2/v1:buildrs_support",
+      "//crux/third_party/rust/quote/v1:buildrs_support",
+      "//crux/third_party/rust/unicode_ident/v1:buildrs_support",
     ]
   }
 

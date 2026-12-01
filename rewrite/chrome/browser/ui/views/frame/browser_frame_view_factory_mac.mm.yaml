@@ -5,10 +5,10 @@
 
 substitutions:
   - description: |-
-      Replace BrowserFrameViewMac with BraveBrowserFrameViewMac
+      Replace BrowserFrameViewMac with CruxBrowserFrameViewMac
 
-      This will create BraveBrowserFrameViewMac instead of
+      This will create CruxBrowserFrameViewMac instead of
       BrowserFrameViewMac in a factory function.
     rename_class:
       class_name: BrowserFrameViewMac
-      rename: BraveBrowserFrameViewMac
+      rename: CruxBrowserFrameViewMac

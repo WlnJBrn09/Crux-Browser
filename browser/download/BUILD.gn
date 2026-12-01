@@ -5,45 +5,45 @@
 
 source_set("download") {
   sources = [
-    "brave_download_manager_delegate.cc",
-    "brave_download_manager_delegate.h",
+    "crux_download_manager_delegate.cc",
+    "crux_download_manager_delegate.h",
   ]
 
   deps = [
     "//base",
-    "//brave/browser:browser_process",
-    "//brave/browser/misc_metrics",
-    "//brave/components/image_metadata_stripper",
-    "//brave/components/image_metadata_stripper/common",
-    "//brave/components/misc_metrics",
+    "//crux/browser:browser_process",
+    "//crux/browser/misc_metrics",
+    "//crux/components/image_metadata_stripper",
+    "//crux/components/image_metadata_stripper/common",
+    "//crux/components/misc_metrics",
     "//chrome/browser/download",
     "//chrome/browser/profiles:profile",
   ]
 }
 
 source_set("chromium_impl") {
-  visibility = [ "//brave/browser:core" ]
+  visibility = [ "//crux/browser:core" ]
   sources = [ "background_download_service_factory.cc" ]
   deps = [
     "//base",
-    "//brave/browser:browser_process",
-    "//brave/components/brave_shields/core/browser",
+    "//crux/browser:browser_process",
+    "//crux/components/crux_shields/core/browser",
   ]
 }
 
 source_set("browser_tests") {
   testonly = true
 
-  sources = [ "brave_download_manager_delegate_browsertest.cc" ]
+  sources = [ "crux_download_manager_delegate_browsertest.cc" ]
 
   deps = [
     ":download",
     "//base",
     "//base/test:test_support",
-    "//brave/browser/misc_metrics",
-    "//brave/components/image_metadata_stripper/common",
-    "//brave/components/misc_metrics",
-    "//brave/components/misc_metrics:test_support",
+    "//crux/browser/misc_metrics",
+    "//crux/components/image_metadata_stripper/common",
+    "//crux/components/misc_metrics",
+    "//crux/components/misc_metrics:test_support",
     "//chrome/browser/download",
     "//chrome/browser/profiles:profile",
     "//chrome/common",
@@ -58,7 +58,7 @@ source_set("browser_tests") {
     "//url",
   ]
 
-  data = [ "//brave/test/data/image_metadata_stripper/" ]
+  data = [ "//crux/test/data/image_metadata_stripper/" ]
 
   defines = [ "HAS_OUT_OF_PROC_TEST_RUNNER" ]
 }

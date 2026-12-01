@@ -1,0 +1,5 @@
+include_rules = [
+  "+crux/components/crux_referrals/common",
+  "+crux/components/crux_stats/browser",
+  "+crux/components/version_info",
+]

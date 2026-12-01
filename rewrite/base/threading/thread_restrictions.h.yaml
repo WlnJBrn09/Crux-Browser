@@ -7,19 +7,19 @@ blank_macros_for_ast_parsing: true
 
 substitutions:
   - description: |
-      Let BraveBrowsingDataRemoverDelegate and brave::ProcessLauncher
+      Let CruxBrowsingDataRemoverDelegate and crux::ProcessLauncher
       construct ScopedAllowBaseSyncPrimitives directly.
     add_friend:
       class_name: ScopedAllowBaseSyncPrimitives
       friend_type:
-        - class ::BraveBrowsingDataRemoverDelegate
-        - class brave::ProcessLauncher
+        - class ::CruxBrowsingDataRemoverDelegate
+        - class crux::ProcessLauncher
 
   - description: |-
       Forward declare the types the substitutions above use
     add_after_includes:
       code: |-
-        class BraveBrowsingDataRemoverDelegate;
-        namespace brave {
+        class CruxBrowsingDataRemoverDelegate;
+        namespace crux {
         class ProcessLauncher;
         }

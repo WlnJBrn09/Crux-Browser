@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_EXTENSIONS_COMMON_CONSTANTS_H_
-#define BRAVE_CHROMIUM_SRC_EXTENSIONS_COMMON_CONSTANTS_H_
+#ifndef CRUX_CHROMIUM_SRC_EXTENSIONS_COMMON_CONSTANTS_H_
+#define CRUX_CHROMIUM_SRC_EXTENSIONS_COMMON_CONSTANTS_H_
 
 #include "extensions/buildflags/buildflags.h"
 
@@ -23,9 +23,9 @@ inline constexpr char kExtensionScheme[] = "chrome-extension";
 #include "base/containers/fixed_flat_map.h"
 #include "extensions/common/extension_id.h"
 
-inline constexpr int kBraveActionLeftMarginExtra = -2;
+inline constexpr int kCruxActionLeftMarginExtra = -2;
 
-inline constexpr char brave_extension_id[] = "mnojpmjdmbbfmejpflffifhffcmidifd";
+inline constexpr char crux_extension_id[] = "mnojpmjdmbbfmejpflffifhffcmidifd";
 inline constexpr char crl_set_extension_id[] =
     "hfnkpimlhhgieaddgfemjhofmfblmnib";
 
@@ -45,7 +45,7 @@ inline constexpr char kWebStoreUBlockId[] = "cjpalhdlnbpafiamejdnhcphjbkeiagm";
 inline constexpr char kWebStoreUMatrixId[] = "ogfcmafjalglgifnmanfmnieipoejdcf";
 inline constexpr char kWebStoreAdGuardId[] = "gfggjaccafhcbfogfkogggoepomehbjl";
 
-inline constexpr auto kBraveHosted =
+inline constexpr auto kCruxHosted =
     base::MakeFixedFlatMap<std::string_view, std::string_view>(
         {{kNoScriptId, kWebStoreNoScriptId},
          {kUBlockId, kWebStoreUBlockId},
@@ -59,17 +59,17 @@ inline constexpr auto kWebStoreHosted =
          {kWebStoreUMatrixId, kUMatrixId},
          {kWebStoreAdGuardId, kAdGuardId}});
 
-// In future there can be more brave-hosted mv2 extensions than published on
+// In future there can be more crux-hosted mv2 extensions than published on
 // WebStore.
-static_assert(kBraveHosted.size() >= kWebStoreHosted.size());
+static_assert(kCruxHosted.size() >= kWebStoreHosted.size());
 
 namespace internal {
-consteval std::array<std::string_view, kBraveHosted.size()>
+consteval std::array<std::string_view, kCruxHosted.size()>
 GetPreconfiguredManifestV2Extensions() {
   // This can be made more idiomatic once Chromium style allows
   // std::views::keys
-  std::array<std::string_view, kBraveHosted.size()> result{};
-  std::ranges::transform(kBraveHosted, result.begin(),
+  std::array<std::string_view, kCruxHosted.size()> result{};
+  std::ranges::transform(kCruxHosted, result.begin(),
                          [](const auto& p) { return p.first; });
   return result;
 }
@@ -78,26 +78,26 @@ GetPreconfiguredManifestV2Extensions() {
 inline constexpr auto kPreconfiguredManifestV2Extensions =
     internal::GetPreconfiguredManifestV2Extensions();
 
-static_assert(kPreconfiguredManifestV2Extensions.size() == kBraveHosted.size());
+static_assert(kPreconfiguredManifestV2Extensions.size() == kCruxHosted.size());
 
-EXTENSIONS_EXPORT bool IsKnownBraveHostedExtension(
+EXTENSIONS_EXPORT bool IsKnownCruxHostedExtension(
     const extensions::ExtensionId& id);
 EXTENSIONS_EXPORT bool IsKnownWebStoreHostedExtension(
     const extensions::ExtensionId& id);
 
-// Returns the Brave-hosted extension id for a given WebStore-hosted.
+// Returns the Crux-hosted extension id for a given WebStore-hosted.
 // In case if the given id is unknown returns nullopt.
 EXTENSIONS_EXPORT std::optional<extensions::ExtensionId>
-GetBraveHostedExtensionId(const extensions::ExtensionId& webstore_extension_id);
+GetCruxHostedExtensionId(const extensions::ExtensionId& webstore_extension_id);
 
-// Returns the WebStore-hosted extension id for a given Brave-hosted.
+// Returns the WebStore-hosted extension id for a given Crux-hosted.
 // In case if the given id is unknown returns nullopt.
 EXTENSIONS_EXPORT std::optional<extensions::ExtensionId>
 GetWebStoreHostedExtensionId(
-    const extensions::ExtensionId& brave_hosted_extension_id);
+    const extensions::ExtensionId& crux_hosted_extension_id);
 
 }  // namespace extensions_mv2
 
 #endif
 
-#endif  // BRAVE_CHROMIUM_SRC_EXTENSIONS_COMMON_CONSTANTS_H_
+#endif  // CRUX_CHROMIUM_SRC_EXTENSIONS_COMMON_CONSTANTS_H_

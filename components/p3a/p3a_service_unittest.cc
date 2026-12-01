@@ -3,14 +3,14 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/p3a/p3a_service.h"
+#include "crux/components/p3a/p3a_service.h"
 
 #include <memory>
 
 #include "base/metrics/histogram_functions.h"
 #include "base/time/time.h"
-#include "brave/components/p3a/pref_names.h"
-#include "brave/components/p3a_utils/custom_attributes.h"
+#include "crux/components/p3a/pref_names.h"
+#include "crux/components/p3a_utils/custom_attributes.h"
 #include "components/component_updater/mock_component_updater_service.h"
 #include "components/prefs/testing_pref_service.h"
 #include "content/public/test/browser_task_environment.h"
@@ -20,9 +20,9 @@
 
 namespace p3a {
 
-constexpr char kTestExpressHistogramName[] = "Brave.Core.UsageDaily";
-constexpr char kTestSlowHistogramName[] = "Brave.Core.UsageMonthly";
-constexpr char kTestTypicalHistogramName[] = "Brave.Core.IsDefault";
+constexpr char kTestExpressHistogramName[] = "Crux.Core.UsageDaily";
+constexpr char kTestSlowHistogramName[] = "Crux.Core.UsageMonthly";
+constexpr char kTestTypicalHistogramName[] = "Crux.Core.IsDefault";
 
 class P3AServiceTest : public testing::Test {
  public:

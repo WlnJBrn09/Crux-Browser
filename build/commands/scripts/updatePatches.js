@@ -103,7 +103,7 @@ export default async function RunCommand(filePaths, options) {
 
   const repositories = getPatchedRepositories()
   const chromiumPathFilter = loadChromiumPathFilter(
-    path.join(config.braveCoreDir, 'build', 'update_patches_exclusions.cfg'),
+    path.join(config.cruxCoreDir, 'build', 'update_patches_exclusions.cfg'),
   )
 
   // Plaster is passed a filter per repository it supports, since a plaster
@@ -113,7 +113,7 @@ export default async function RunCommand(filePaths, options) {
   // `--no-plaster-check` is passed, as in both cases we want update_patches to
   // regenerate plaster-managed patches like any other patch.
   const duringBrockitLift = fs.existsSync(
-    path.join(config.braveCoreDir, versionUpgradeFile),
+    path.join(config.cruxCoreDir, versionUpgradeFile),
   )
   const noPlasterCheckFlag = options.plasterCheck === false
 
@@ -131,7 +131,7 @@ export default async function RunCommand(filePaths, options) {
     ? () => undefined
     : await loadPlasterPathFilters(
         repositories,
-        path.join(config.braveCoreDir, 'rewrite'),
+        path.join(config.cruxCoreDir, 'rewrite'),
       )
 
   // Every repository is updated the same way, from the directories the

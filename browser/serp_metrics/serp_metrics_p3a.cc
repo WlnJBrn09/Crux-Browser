@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/serp_metrics/serp_metrics_p3a.h"
+#include "crux/browser/serp_metrics/serp_metrics_p3a.h"
 
 #include <climits>
 #include <cstddef>
@@ -21,12 +21,12 @@
 #include "base/metrics/histogram_functions.h"
 #include "base/time/time.h"
 #include "base/values.h"
-#include "brave/browser/serp_metrics/serp_metrics_all_profiles_aggregator.h"
-#include "brave/components/p3a/p3a_service.h"
-#include "brave/components/p3a_utils/bucket.h"
-#include "brave/components/serp_metrics/pref_names.h"
-#include "brave/components/serp_metrics/serp_metric_type.h"
-#include "brave/components/serp_metrics/serp_metrics_feature.h"
+#include "crux/browser/serp_metrics/serp_metrics_all_profiles_aggregator.h"
+#include "crux/components/p3a/p3a_service.h"
+#include "crux/components/p3a_utils/bucket.h"
+#include "crux/components/serp_metrics/pref_names.h"
+#include "crux/components/serp_metrics/serp_metric_type.h"
+#include "crux/components/serp_metrics/serp_metrics_feature.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/pref_service.h"
 #include "components/prefs/scoped_user_pref_update.h"
@@ -35,21 +35,21 @@ namespace serp_metrics {
 
 namespace {
 
-constexpr std::string_view kBraveSerpDictKey = "brave";
+constexpr std::string_view kCruxSerpDictKey = "crux";
 constexpr std::string_view kGoogleSerpDictKey = "google";
 constexpr std::string_view kOtherSerpDictKey = "other";
 constexpr std::string_view kStaleSerpDictKey = "stale";
 
 constexpr auto kSerpHistogramToDictKey =
     base::MakeFixedFlatMap<std::string_view, std::string_view>({
-        {kBraveSerpHistogramName, kBraveSerpDictKey},
+        {kCruxSerpHistogramName, kCruxSerpDictKey},
         {kGoogleSerpHistogramName, kGoogleSerpDictKey},
         {kOtherSerpHistogramName, kOtherSerpDictKey},
         {kStaleSerpHistogramName, kStaleSerpDictKey},
     });
 
 // P3A bucket boundaries (inclusive upper bounds).
-constexpr int kBraveSerpBuckets[] = {0, 1, 2, 3, 4, 5, 6, 7, 8, 12, 17};
+constexpr int kCruxSerpBuckets[] = {0, 1, 2, 3, 4, 5, 6, 7, 8, 12, 17};
 constexpr int kGoogleSerpBuckets[] = {0, 1, 2, 3, 4, 5, 6, 7, 8, 13, 21, 34};
 constexpr int kOtherSerpBuckets[] = {0, 1, 2, 3, 4};
 constexpr int kStaleSerpBuckets[] = {0, 1, 2, 3, 4, 5, 10, 15};
@@ -130,8 +130,8 @@ void SerpMetricsP3A::ReportMetrics() {
   SerpMetricsAllProfilesAggregator aggregator(&local_state_.get(),
                                               *profile_attributes_storage_);
 
-  const size_t brave_count = aggregator.GetSearchCountForYesterday(
-      SerpMetricType::kBrave, GetLastReportedTime(kBraveSerpDictKey));
+  const size_t crux_count = aggregator.GetSearchCountForYesterday(
+      SerpMetricType::kCrux, GetLastReportedTime(kCruxSerpDictKey));
   const size_t google_count = aggregator.GetSearchCountForYesterday(
       SerpMetricType::kGoogle, GetLastReportedTime(kGoogleSerpDictKey));
   const size_t other_count = aggregator.GetSearchCountForYesterday(
@@ -139,7 +139,7 @@ void SerpMetricsP3A::ReportMetrics() {
   const size_t stale_count = aggregator.GetSearchCountForStalePeriod(
       GetLastReportedTime(kStaleSerpDictKey));
 
-  ReportMetric(kBraveSerpHistogramName, kBraveSerpBuckets, brave_count,
+  ReportMetric(kCruxSerpHistogramName, kCruxSerpBuckets, crux_count,
                /*suppress_when_zero=*/false);
   ReportMetric(kGoogleSerpHistogramName, kGoogleSerpBuckets, google_count,
                /*suppress_when_zero=*/true);

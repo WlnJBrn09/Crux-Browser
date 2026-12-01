@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_WEB_MCP_CORE_BROWSER_WEB_MCP_COMPONENT_INSTALLER_H_
-#define BRAVE_COMPONENTS_WEB_MCP_CORE_BROWSER_WEB_MCP_COMPONENT_INSTALLER_H_
+#ifndef CRUX_COMPONENTS_WEB_MCP_CORE_BROWSER_WEB_MCP_COMPONENT_INSTALLER_H_
+#define CRUX_COMPONENTS_WEB_MCP_CORE_BROWSER_WEB_MCP_COMPONENT_INSTALLER_H_
 
 #include <cstdint>
 #include <iterator>
@@ -17,7 +17,7 @@ class ComponentUpdateService;
 
 namespace web_mcp {
 
-inline constexpr char kWebMcpComponentName[] = "Brave WebMCP Tool Scripts";
+inline constexpr char kWebMcpComponentName[] = "Crux WebMCP Tool Scripts";
 inline constexpr uint8_t kWebMcpComponentPublicKeySHA256[32] = {
     0x48, 0xd6, 0x37, 0x4b, 0xd0, 0xeb, 0x1f, 0x23, 0xa6, 0x33, 0x4a,
     0x78, 0x52, 0x95, 0xa0, 0xb5, 0xef, 0x18, 0x30, 0xed, 0xbf, 0x91,
@@ -32,4 +32,4 @@ void RegisterWebMcpComponent(component_updater::ComponentUpdateService* cus);
 
 }  // namespace web_mcp
 
-#endif  // BRAVE_COMPONENTS_WEB_MCP_CORE_BROWSER_WEB_MCP_COMPONENT_INSTALLER_H_
+#endif  // CRUX_COMPONENTS_WEB_MCP_CORE_BROWSER_WEB_MCP_COMPONENT_INSTALLER_H_

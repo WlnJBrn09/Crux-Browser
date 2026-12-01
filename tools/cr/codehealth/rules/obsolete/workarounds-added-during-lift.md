@@ -18,7 +18,7 @@ lines they changed, each with the range commits that touched its upstream file.
 Read those commits against the override. Overrides no range commit touches are
 only counted: an earlier range's review read them. A regenerated patch whose `+`
 lines didn't change isn't listed: sweep
-[a](../../SKILL.md#a-overlap-commits-touching-what-brave-overrides) reads the
+[a](../../SKILL.md#a-overlap-commits-touching-what-crux-overrides) reads the
 range commits touching it.
 
 ## Examples

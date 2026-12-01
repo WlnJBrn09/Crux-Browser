@@ -10,7 +10,7 @@
 
 namespace passage_embeddings {
 
-// Null implementation for builds without local AI (Android, Brave Origin). The
+// Null implementation for builds without local AI (Android, Crux Origin). The
 // override calls the hook unconditionally, so a definition must always link.
 std::unique_ptr<passage_embeddings::PassageEmbedderExecutor>
 MaybeCreateLitertExecutor(base::File&, int, int, int, int) {

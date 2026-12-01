@@ -8,7 +8,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from PB.recipe_modules.brave.proto.examples.full import Config
+from PB.recipe_modules.crux.proto.examples.full import Config
 
 import post_process
 from recipe_api import RecipeScriptApi

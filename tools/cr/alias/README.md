@@ -2,7 +2,7 @@
 
 The `git cr` command is maintained by the Chromium Rebase team to simplify many
 of the rebase tasks. This directory provides the `git cr` implementation and the
-supporting commit-msg hook used when committing to `brave-core`.
+supporting commit-msg hook used when committing to `crux-core`.
 
 ## Quick start
 
@@ -75,7 +75,7 @@ git cr commit --format --culprit abc123 -m "Adjust to the new API" \
 #### `--fixup=reassign:<ref>`
 
 Git understands `--fixup=<ref>`, `--fixup=amend:<ref>`, and
-`--fixup=reword:<ref>`. `git cr commit` extends this family with a brave-core
+`--fixup=reword:<ref>`. `git cr commit` extends this family with a crux-core
 `reassign:` mode, which is a shortcut for `brockit.py reassign <ref>`:
 
 ```sh
@@ -106,19 +106,19 @@ finds its target, but gets its culprit links and issues.
 
 ### `git cr mv`
 
-Move a file or directory inside `brave-core` and repair every artefact that
+Move a file or directory inside `crux-core` and repair every artefact that
 references the old path.
 
 ```sh
 git cr mv components/api_request_helper/ components/api_foo
-pnpm run build --target=brave:all
+pnpm run build --target=crux:all
 ```
 
 What it repairs after the rename:
 
 - C++ include guards in moved `.h` files (regenerated to match the new path).
 - `#include <…>` shadow-include lines in moved `chromium_src/` files.
-- `#include` / `#import` directives across `brave-core` (both quoted and
+- `#include` / `#import` directives across `crux-core` (both quoted and
   angle-bracket forms, including `.mojom` files and their derived `*.mojom.h`,
   `*.mojom-blink.h`, etc.).
 - `// path/to/file` style references inside C++ comments and `.gn`/`.gni` files.
@@ -151,7 +151,7 @@ extra things:
    `patches/…` patch file (and `.patchinfo`), then re-run plaster on the new
    plaster file so a fresh patch is produced.
 3. Update every `#include`, `#import`, `// comment`, `BUILD.gn`, and `.gni`
-   reference across `brave-core` (same logic as `git cr mv`).
+   reference across `crux-core` (same logic as `git cr mv`).
 4. For any patch that is **not** managed by plaster, rewrite the patch's
    `--- a/old`, `+++ b/new`, and `diff --git` lines, rename the file, and try
    `git apply --3way` against the Chromium tree so conflicts surface
@@ -159,14 +159,14 @@ extra things:
 
 ## Why the use of a git commit message hook
 
-Chromium rebases usually involve hundreds of fixes to Brave. These fixes are the
+Chromium rebases usually involve hundreds of fixes to Crux. These fixes are the
 result of the way Chromium evolves. Therefore, `cr` have to provide a
 significant amount of information regading the project history when introducing
 these fixes. This is vital when trying to understand when and why certain
 changes were introduced in the project.
 
 The hook provides several helpers for commit messages that are relevant to
-practices we have for `brave-core`. Check `commit-msg.py` for the full
+practices we have for `crux-core`. Check `commit-msg.py` for the full
 documentation. A few examples that we use it for:
 
 ```sh

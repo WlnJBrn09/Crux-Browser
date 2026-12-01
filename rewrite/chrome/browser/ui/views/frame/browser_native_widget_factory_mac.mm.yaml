@@ -5,9 +5,9 @@
 
 substitutions:
   - description: |-
-      Replace BrowserNativeWidgetMac with BraveBrowserNativeWidgetMac
+      Replace BrowserNativeWidgetMac with CruxBrowserNativeWidgetMac
 
-      This will create BraveBrowserNativeWidgetMac instead of BrowserNativeWidgetMac
+      This will create CruxBrowserNativeWidgetMac instead of BrowserNativeWidgetMac
     rename_class:
       class_name: BrowserNativeWidgetMac
-      rename: BraveBrowserNativeWidgetMac
+      rename: CruxBrowserNativeWidgetMac

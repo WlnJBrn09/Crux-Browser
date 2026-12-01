@@ -3,10 +3,10 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/side_panel/side_panel_utils.h"
+#include "crux/browser/ui/views/side_panel/side_panel_utils.h"
 
-#include "brave/browser/ui/views/brave_layout_provider.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
+#include "crux/browser/ui/views/crux_layout_provider.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/layout_constants.h"
 #include "chrome/browser/ui/views/side_panel/side_panel.h"
@@ -16,7 +16,7 @@
 #include "ui/views/view.h"
 
 
-namespace brave {
+namespace crux {
 
 bool ShouldShowSidePanelHeader(SidePanelEntryId id) {
   return id == SidePanelEntryId::kReadingList ||
@@ -25,10 +25,10 @@ bool ShouldShowSidePanelHeader(SidePanelEntryId id) {
 }
 
 int GetPanelOuterEdgeMargin(BrowserView* browser_view) {
-  auto* brave_browser_view = BraveBrowserView::From(browser_view);
-  CHECK(brave_browser_view);
+  auto* crux_browser_view = CruxBrowserView::From(browser_view);
+  CHECK(crux_browser_view);
 
-  if (brave_browser_view->IsSidebarVisible()) {
+  if (crux_browser_view->IsSidebarVisible()) {
     return kRoundedCornersContentsOutlineThickness;
   }
 
@@ -40,9 +40,9 @@ int GetPanelOuterEdgeMargin(BrowserView* browser_view) {
 gfx::RoundedCornersF GetPanelContentsRoundedCorners(
     BrowserView* browser_view,
     bool flatten_top_for_header) {
-  auto* brave_browser_view = BraveBrowserView::From(browser_view);
-  CHECK(brave_browser_view);
-  auto* prefs = brave_browser_view->GetProfile()->GetPrefs();
+  auto* crux_browser_view = CruxBrowserView::From(browser_view);
+  CHECK(crux_browser_view);
+  auto* prefs = crux_browser_view->GetProfile()->GetPrefs();
   const bool has_header =
       browser_view->side_panel()->GetHeaderView<views::View>() != nullptr;
 
@@ -50,7 +50,7 @@ gfx::RoundedCornersF GetPanelContentsRoundedCorners(
   gfx::RoundedCornersF rounded_corners(
       layout_provider->GetCornerRadiusMetric(kRoundedCornersBorderRadius));
 
-  // When a Brave header is attached it paints the rounded top, so flatten the
+  // When a Crux header is attached it paints the rounded top, so flatten the
   // content's top corners to avoid double-rounding.
   if (has_header && flatten_top_for_header) {
     rounded_corners.set_upper_left(0);
@@ -59,7 +59,7 @@ gfx::RoundedCornersF GetPanelContentsRoundedCorners(
 
   // When the sidebar is visible it sits between the panel and the window edge,
   // so the panel's bottom corner is not a window corner — use regular radius.
-  if (brave_browser_view->IsSidebarVisible()) {
+  if (crux_browser_view->IsSidebarVisible()) {
     return rounded_corners;
   }
 
@@ -84,4 +84,4 @@ gfx::RoundedCornersF GetPanelContentsRoundedCorners(
   return rounded_corners;
 }
 
-}  // namespace brave
+}  // namespace crux

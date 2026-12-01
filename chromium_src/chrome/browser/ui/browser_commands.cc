@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/browser_commands.h"
+#include "crux/browser/ui/browser_commands.h"
 
 #include <memory>
 #include <optional>
 
 #include "base/check.h"
-#include "brave/browser/ui/tabs/brave_tab_strip_model.h"
-#include "brave/components/commander/common/buildflags/buildflags.h"
-#include "brave/components/tor/buildflags/buildflags.h"
+#include "crux/browser/ui/tabs/crux_tab_strip_model.h"
+#include "crux/components/commander/common/buildflags/buildflags.h"
+#include "crux/components/tor/buildflags/buildflags.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_commands.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
@@ -26,15 +26,15 @@ class ReadingListModel;
 
 namespace {
 
-// Returns true if the reload was handled by Brave (a new Tor connection was
+// Returns true if the reload was handled by Crux (a new Tor connection was
 // triggered) and the caller should return early.
-bool BraveMaybeHandleReloadBypassingCache(BrowserWindowInterface* browser) {
+bool CruxMaybeHandleReloadBypassingCache(BrowserWindowInterface* browser) {
 #if BUILDFLAG(ENABLE_TOR)
   Profile* profile = browser->GetProfile();
   DCHECK(profile);
   // NewTorConnectionForSite will do hard reload after obtaining new identity
   if (profile->IsTor()) {
-    brave::NewTorConnectionForSite(browser);
+    crux::NewTorConnectionForSite(browser);
     return true;
   }
 #endif  // BUILDFLAG(ENABLE_TOR)
@@ -48,7 +48,7 @@ bool BraveMaybeHandleReloadBypassingCache(BrowserWindowInterface* browser) {
 // duplicated as the opener instead, so that the new tab is placed in the
 // source tab's tree. This is limited to tree tab mode to keep the upstream
 // behavior, which tab gets activated after closing the duplicated tab, intact.
-int BraveInsertDuplicatedTab(TabStripModel* tab_strip_model,
+int CruxInsertDuplicatedTab(TabStripModel* tab_strip_model,
                              int source_index,
                              int dst_index,
                              std::unique_ptr<content::WebContents> contents,
@@ -56,7 +56,7 @@ int BraveInsertDuplicatedTab(TabStripModel* tab_strip_model,
                              std::optional<tab_groups::TabGroupId> group) {
   auto tab =
       std::make_unique<tabs::TabModel>(std::move(contents), tab_strip_model);
-  if (static_cast<BraveTabStripModel*>(tab_strip_model)->tree_model() &&
+  if (static_cast<CruxTabStripModel*>(tab_strip_model)->tree_model() &&
       source_index != tab_strip_model->active_index()) {
     add_types &= ~AddTabTypes::ADD_INHERIT_OPENER;
     tab->set_opener(tab_strip_model->GetTabAtIndex(source_index));

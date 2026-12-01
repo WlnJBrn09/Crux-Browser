@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_PERMISSIONS_PERMISSION_REQUEST_MANAGER_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_PERMISSIONS_PERMISSION_REQUEST_MANAGER_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_PERMISSIONS_PERMISSION_REQUEST_MANAGER_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_PERMISSIONS_PERMISSION_REQUEST_MANAGER_H_
 
 class SplitViewBrowserTest;
 
@@ -18,7 +18,7 @@ class SplitViewBrowserTest;
  private:                                                                      \
   void UpdateTabIsHiddenWithTabActivationState();                              \
   bool ShouldBeGrouppedInRequests(PermissionRequest* a) const;                 \
-  bool IsCurrentRequestBraveWalletInitiated() const;                           \
+  bool IsCurrentRequestCruxWalletInitiated() const;                           \
   friend class ::SplitViewBrowserTest;                                         \
   bool tab_is_active_for_testing() const {                                     \
     return tab_is_active_;                                                     \
@@ -32,4 +32,4 @@ class SplitViewBrowserTest;
 
 #undef set_view_factory_for_testing
 
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_PERMISSIONS_PERMISSION_REQUEST_MANAGER_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_PERMISSIONS_PERMISSION_REQUEST_MANAGER_H_

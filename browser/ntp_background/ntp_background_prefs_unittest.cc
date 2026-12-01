@@ -3,9 +3,9 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ntp_background/ntp_background_prefs.h"
+#include "crux/browser/ntp_background/ntp_background_prefs.h"
 
-#include "brave/components/constants/pref_names.h"
+#include "crux/components/constants/pref_names.h"
 #include "chrome/test/base/testing_profile.h"
 #include "components/sync_preferences/testing_pref_service_syncable.h"
 #include "testing/gtest/include/gtest/gtest.h"
@@ -28,7 +28,7 @@ TEST_F(NTPBackgroundPrefsTest, RegisterDefaultPref) {
 }
 
 TEST_F(NTPBackgroundPrefsTest, TypeAccessor) {
-  EXPECT_TRUE(background_prefs_.IsBraveType());
+  EXPECT_TRUE(background_prefs_.IsCruxType());
 
   background_prefs_.SetType(NTPBackgroundPrefs::Type::kCustomImage);
   EXPECT_TRUE(background_prefs_.IsCustomImageType());
@@ -43,11 +43,11 @@ TEST_F(NTPBackgroundPrefsTest, MigrationTest) {
   EXPECT_FALSE(service_.GetBoolean(NTPBackgroundPrefs::kDeprecatedPrefName));
 
   // Check default value
-  EXPECT_TRUE(background_prefs_.IsBraveType());
+  EXPECT_TRUE(background_prefs_.IsCruxType());
 
   // Check if migration does nothing when custom background was not enabled.
   background_prefs_.MigrateOldPref();
-  EXPECT_TRUE(background_prefs_.IsBraveType());
+  EXPECT_TRUE(background_prefs_.IsCruxType());
 
   // Check if migration works properly.
   service_.SetBoolean(NTPBackgroundPrefs::kDeprecatedPrefName, true);
@@ -57,7 +57,7 @@ TEST_F(NTPBackgroundPrefsTest, MigrationTest) {
 }
 
 TEST_F(NTPBackgroundPrefsTest, SelectedValue) {
-  EXPECT_TRUE(background_prefs_.IsBraveType());
+  EXPECT_TRUE(background_prefs_.IsCruxType());
 
   constexpr char kSelectedURL[] = "http://selected.com/img.jpg";
   background_prefs_.SetSelectedValue(kSelectedURL);

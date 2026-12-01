@@ -11,7 +11,7 @@ flipped in the range has an override behind it.
 upstream's default: when upstream flips it, the test fails while the feature
 ships.
 
-**How to check.** The candidates are flips of features Brave names. For each one
+**How to check.** The candidates are flips of features Crux names. For each one
 in `app/feature_defaults_unittest.cc`, look for its override in `rewrite/`
 (`set_feature_flag_default_state`) and `chromium_src`.
 

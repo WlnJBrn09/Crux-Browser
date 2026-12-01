@@ -1,0 +1,21 @@
+{
+  "compile": [
+    "crux",
+    "crux_components_unittests",
+    "crux_unit_tests",
+    "crux_installer_unittests",
+    "crux_updater_unittests",
+    "crux_browser_tests",
+    "crux_interactive_ui_tests",
+    "crux_network_audit_tests"
+  ],
+  "tests": [
+    "crux_components_unittests",
+    "crux_unit_tests",
+    "crux_installer_unittests",
+    "crux_updater_unittests",
+    "crux_browser_tests",
+    "crux_interactive_ui_tests",
+    "crux_network_audit_tests"
+  ]
+}

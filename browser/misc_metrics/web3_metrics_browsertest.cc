@@ -3,16 +3,16 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/misc_metrics/web3_metrics.h"
+#include "crux/components/misc_metrics/web3_metrics.h"
 
 #include "base/path_service.h"
 #include "base/test/metrics/histogram_tester.h"
 #include "base/test/run_until.h"
-#include "brave/browser/brave_wallet/brave_wallet_service_factory.h"
-#include "brave/components/brave_wallet/browser/brave_wallet_service.h"
-#include "brave/components/brave_wallet/browser/keyring_service.h"
-#include "brave/components/brave_wallet/browser/test_utils.h"
-#include "brave/components/constants/brave_paths.h"
+#include "crux/browser/crux_wallet/crux_wallet_service_factory.h"
+#include "crux/components/crux_wallet/browser/crux_wallet_service.h"
+#include "crux/components/crux_wallet/browser/keyring_service.h"
+#include "crux/components/crux_wallet/browser/test_utils.h"
+#include "crux/components/constants/crux_paths.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/test/base/chrome_test_utils.h"
 #include "chrome/test/base/platform_browser_test.h"
@@ -54,15 +54,15 @@ class Web3MetricsBrowserTest : public PlatformBrowserTest {
     // The proxy is only injected while a wallet provider is installed, which
     // itself requires a created wallet.
     auto* keyring_service =
-        brave_wallet::BraveWalletServiceFactory::GetServiceForContext(
+        crux_wallet::CruxWalletServiceFactory::GetServiceForContext(
             chrome_test_utils::GetProfile(this))
             ->keyring_service();
     ASSERT_TRUE(keyring_service->RestoreWalletSync(
-        brave_wallet::kMnemonicScarePiece, brave_wallet::kTestWalletPassword,
+        crux_wallet::kMnemonicScarePiece, crux_wallet::kTestWalletPassword,
         false));
 
     base::FilePath test_data_dir;
-    base::PathService::Get(brave::DIR_TEST_DATA, &test_data_dir);
+    base::PathService::Get(crux::DIR_TEST_DATA, &test_data_dir);
     https_server_.ServeFilesFromDirectory(test_data_dir);
     mock_cert_verifier_.mock_cert_verifier()->set_default_result(net::OK);
     host_resolver()->AddRule("*", "127.0.0.1");
@@ -125,7 +125,7 @@ IN_PROC_BROWSER_TEST_F(Web3MetricsBrowserTest, ProviderAccessReported) {
 // assignable `window.ethereum`.
 IN_PROC_BROWSER_TEST_F(Web3MetricsBrowserTest, NoWalletNotInstrumented) {
   auto* keyring_service =
-      brave_wallet::BraveWalletServiceFactory::GetServiceForContext(
+      crux_wallet::CruxWalletServiceFactory::GetServiceForContext(
           chrome_test_utils::GetProfile(this))
           ->keyring_service();
   keyring_service->Reset(false);

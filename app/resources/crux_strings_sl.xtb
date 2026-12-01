@@ -1,0 +1,907 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="sl">
+<translation id="1026101648481255140">Nadaljuj namestitev</translation>
+<translation id="7099479769133613710">Znova zaženite, če želite posodobiti &amp;Chrome OS</translation>
+<translation id="927927138331879799">Crux priporoča, da pregledate to razširitev</translation>
+<translation id="5980195582422109325">Ko spletno mesto zahteva zasebno vnaprejšnje nalaganje povezav na svoji strani, Crux uporabi Googlove strežnike. S tem je vaša identiteta skrita pred vnaprej naloženim mestom, vendar Crux izve, katera spletna mesta se vnaprej nalagajo.</translation>
+<translation id="1065672644894730302">Nastavitev ni mogoče prebrati.
+
+Nekatere funkcije morda niso na voljo in spremembe nastavitev ne bodo shranjene.</translation>
+<translation id="4372385308332345686">Tvoj starš je izklopil »Dovoljenja za spletna mesta, aplikacije in razširitve« za Crux</translation>
+<translation id="3385591666211264678">Crux potrebuje dostop do lokalnega omrežja, da lahko odkrije in uporablja naprave v bližini</translation>
+<translation id="8748788836467712276">Če želite iskati po določeni funkciji ali razširitvi Cruxa, v naslovni vrstici vnesite ustrezno bližnjico in nato izbrano tipko na tipkovnici</translation>
+<translation id="6425875260927927303">Prikaz iskanja s Cruxom v sistemski vrstici in vklop bližnjičnih tipk</translation>
+<translation id="7400119398225202793">Crux želi izvoziti gesla. Če želite omogočiti to, vnesite geslo za Windows.</translation>
+<translation id="112640046208448578">Določite stvari ali mesta in kopirajte ali prevedite besedilo. Če uporabljate slikovno iskanje, se posnetek zaslona strani pošlje strežniku. <ph name="LEARN_MORE"/></translation>
+<translation id="1760820139517580881">Crux je privzeti brskalnik</translation>
+<translation id="445496925778466439">Če želite preveriti, ali so gesla varna pred podatkovnimi kršitvami in drugimi varnostnimi težavami, <ph name="BEGIN_LINK"/>se prijavite v Crux<ph name="END_LINK"/>.</translation>
+<translation id="2902908574161502420">Gumb »Stransko podokno Iskanja Crux« v orodni vrstici ima novo ikono. Kliknite ga, če želite med brskanjem s stranskim podoknom Iskanja Crux postavljati vprašanja.</translation>
+<translation id="3414942400265732842">Kliknite Cruxov meni</translation>
+<translation id="3265387852639842086">Zapiranje stranskega podokna Iskanja Crux</translation>
+<translation id="1157985233335035034">Nedavni jeziki</translation>
+<translation id="1184145431117212167">Namestitev ni uspela, ker vaša različica sistema Windows ni podprta.</translation>
+<translation id="8534939204224039801">O Cruxu</translation>
+<translation id="7300211300641425187">Prejemanje opozoril o spremljanju cen s Cruxom v telefonu</translation>
+<translation id="1203500561924088507">Hvala, ker ste se odločili za namestitev. Preden uporabite <ph name="BUNDLE_NAME"/>, morate znova zagnati brskalnik.</translation>
+<translation id="1232234696885483911">Ko odprete slikovno iskanje, se naslov strani, URL in vsebina, vključno z datotekami PDF, samodejno pošljejo v strežnik. <ph name="LEARN_MORE"/></translation>
+<translation id="4991721305460656589">Ko ste prijavljeni, lahko v Cruxu uporabljate svoja gesla in drugo iz računa Crux. Če želite to spremeniti, odprite »Vaš račun v Cruxu«.</translation>
+<translation id="583633806828413086">Prikaz Geminija v Cruxu v menijski vrstici Maca</translation>
+<translation id="2890989142882076585">Če želite v Geminiju v Cruxu izbrati del zaslona, uporabite bližnjične tipke.</translation>
+<translation id="8535395645476766992">Ko je bil ta zavihek neaktiven, je bil pomnilnik sproščen, da je bil Crux še naprej hiter. Izberete lahko, da to spletno mesto ni nikoli neaktivno.</translation>
+<translation id="3238084502904934065">Crux je blokiral ta prenos, ker je datoteka nevarna</translation>
+<translation id="2662867211795143819">Pri prijavi v Googlove storitve, kot je Gmail ali YouTube, z računom <ph name="USER_EMAIL"/> se lahko z istim računom samodejno prijavite v Crux</translation>
+<translation id="2361010885606704231">Prenesite Crux v telefon</translation>
+<translation id="1290883685122687410">Napaka pri nastavitvi: <ph name="METAINSTALLER_EXIT_CODE"/>. <ph name="WINDOWS_ERROR"/></translation>
+<translation id="5715584999096051551">Nastavitev novega profila v Cruxu</translation>
+<translation id="736016619417394618">Preizkusite z Geminijem v Cruxu</translation>
+<translation id="5790373257610503221">Crux potrebuje dostop do Bluetootha za raziskovanje 
+ naprav Bluetooth. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK"/></translation>
+<translation id="6502647272235385305">Prijava v Crux v telefonu</translation>
+<translation id="1330562121671411446">Zaznaj jezik</translation>
+<translation id="1594861192456330921">Iz Cruxa izbriši tudi podatke (<ph name="URL"/>)</translation>
+<translation id="1345251407431278948">Pripeto. Do slikovnega iskanja lahko znova dostopate z novim gumbom v orodni vrstici.</translation>
+<translation id="1383876407941801731">Išči</translation>
+<translation id="146602677552717416">Uporabite aplikacijo Crux za brskanje na poti</translation>
+<translation id="141901961143729572">Povejte svoje mnenje</translation>
+<translation id="5198974252529555570">Iskanje Crux lahko znova odprete v stranskem podoknu in med brskanjem postavljate vprašanja</translation>
+<translation id="3999893175265527611">Če želite deliti okno, v sistemskih nastavitvah omogočite snemanje zaslona za Crux.</translation>
+<translation id="9205485849822107840">Iskanje Crux lahko znova odprete v Chromu in med brskanjem postavljate vprašanja</translation>
+<translation id="1586284627848250203">Pomoč za Crux for Testing</translation>
+<translation id="8525943359399335114">Če želite dostopati do shranjenih informacij in drugega v napravi <ph name="DEVICE"/>, se prijavite v Crux</translation>
+<translation id="1497802159252041924">Napaka pri namestitvi: <ph name="INSTALL_ERROR"/></translation>
+<translation id="1518627427551567882">Ta stran je zaščitena</translation>
+<translation id="5128994504786722809">Deljenje zavihka v Cruxu</translation>
+<translation id="8434734357425638777">Vnovično odpiranje Iskanja Crux v Chromu</translation>
+<translation id="4913931860675793775">Prijava v Crux</translation>
+<translation id="1547469039832541117">Konča označeno opravilo.</translation>
+<translation id="2715794585281207974">Pripni Crux</translation>
+<translation id="5353876266893708293">Varnostna orodja v Cruxu</translation>
+<translation id="7025819286984175903">Crux želi izbrisati podatke upravitelja gesel. Če želite to omogočiti, vnesite geslo za Windows.</translation>
+<translation id="4070997918496081439">Z aplikacijo Crux v telefonu izkoristite najboljše, kar ponuja Crux</translation>
+<translation id="8586355657552235185">Oglejte si ključne kontrolnike zasebnosti in varnosti v Cruxu.</translation>
+<translation id="1640672724030957280">Prenos ...</translation>
+<translation id="1648201623125974721">Nova ikona, ista bližnjica: Kliknite, če želite med brskanjem s kontekstualnimi opravili postavljati vprašanja.</translation>
+<translation id="1665602916345474427">Prijavljeni ste kot <ph name="USER_NAME"/>, <ph name="USER_EMAIL"/>, naročnina. Odpri meni računa</translation>
+<translation id="1627699991702262702">Crux lahko uporabljate ob vsakem kliku povezav v sporočilih, dokumentih in drugih aplikacijah. Pripet bo tudi v opravilno vrstico.</translation>
+<translation id="1709772298389099340">Zagotovi povečane pravice za brskalnik <ph name="BROWSER_NAME"/>.</translation>
+<translation id="9208990226412016608">Crux bo kmalu izbrisal podatke brskanja</translation>
+<translation id="3899800932266388812">Crux bo poskusil nadgraditi pomikanje na HTTPS</translation>
+<translation id="6353867001966266354">Podatki Cruxa so izbrisani</translation>
+<translation id="3615960358336436637">Crux se bo znova zagnal čez toliko časa: <ph name="REMAINING_TIME"/></translation>
+<translation id="7892315911322540346">Če HTTPS ni na voljo, Crux uporabi povezavo, ki ni varna, ne da bi vas opozoril</translation>
+<translation id="6867246956836366047">Podokno Iskanja Crux lahko znova odprete in med brskanjem postavljate vprašanja</translation>
+<translation id="1751162872657063370">Naj se Crux izvaja v ozadju</translation>
+<translation id="3530000375586828097">Kliknite <ph name="BEGIN_BOLD"/>Da<ph name="END_BOLD"/> v obvestilu sistema Windows, če želite Crux pripeti v opravilno vrstico za hitri dostop.</translation>
+<translation id="1119037129382418653">Vnovična namestitev Cruxa</translation>
+<translation id="250518149224028031">Crux poskuša <ph name="AUTHENTICATION_PURPOSE"/></translation>
+<translation id="2933280644695628708">Uporabnik <ph name="EXISTING_USER"/> je že prijavljen. Če želite ločiti brskanje, se v Cruxu prijavite v svoj profil kot <ph name="USER_EMAIL_ADDRESS"/>. V napravi <ph name="DEVICE"/> boste imeli na voljo tudi razširitve in drugo.</translation>
+<translation id="348627807205706918">Ko boste naslednjič odprli Crux v napravi <ph name="DEVICE_TYPE"/>, bo prikazan poziv za uporabo Googlovega upravitelja gesel.</translation>
+<translation id="1838374766361614909">Čiščenje iskanja</translation>
+<translation id="268406316847336049">Če želite izbrisati podatke brskanja samo iz te naprave, v računu Crux pa jih želite ohraniti, <ph name="BEGIN_LINK"/>se odjavite iz Cruxa<ph name="END_LINK"/>.</translation>
+<translation id="9001503574808234091">Prenesite Crux v telefon, da boste lahko na poti odpirali ali ustvarjali nove skupine zavihkov.</translation>
+<translation id="1560128069653260930">Upravljate lahko račune Crux, v katere ste prijavljeni. Računi Crux se uporabljajo za brskalnik Crux, Trgovino Play, Gmail in drugo. Če želite dodati račun za nekoga drugega, na primer družinskega člana, v napravo <ph name="DEVICE_TYPE"/> dodajte novo osebo. <ph name="LINK_BEGIN"/>Več o tem<ph name="LINK_END"/></translation>
+<translation id="1862852878885210965">Iskanje s slikovnim iskanjem</translation>
+<translation id="5143455082214363805">Uporabnik <ph name="EXISTING_USER"/> je že prijavljen. Če želite ločiti brskanje, se v Cruxu prijavite v svoj profil kot <ph name="USER_EMAIL_ADDRESS"/>. Dostopali boste lahko tudi do zaznamkov in drugega v <ph name="DEVICE"/>.</translation>
+<translation id="1880677175115548835">Izbira besedila</translation>
+<translation id="1455573410507840697">Prijavljate se z upravljanim računom in s tem njegovemu skrbniku omogočate nadzor vašega profila v Cruxu. Vaši podatki v Cruxu, kot so aplikacije, zaznamki, zgodovina, gesla in druge nastavitve, bodo postali trajno povezani z uporabnikom <ph name="USER_NAME"/>. Te podatke boste lahko izbrisali na nadzorni plošči za Crux Račune, vendar jih ne boste mogli povezati z drugim računom. Če želite, lahko ustvarite nov profil, da bodo obstoječi podatki v Cruxu ostali ločeni. <ph name="LEARN_MORE"/></translation>
+<translation id="1216581668748007287">Crux varčuje z energijo baterije tako, da omeji dejavnost v ozadju in vizualne učinke, kot sta tekoče pomikanje in število sličic v sekundi pri videoposnetkih. <ph name="BEGIN_LINK"/>Preberite več o varčevanju z energijo<ph name="END_LINK"/></translation>
+<translation id="1248002810312450202">Cruxova storitev za posodabljanje</translation>
+<translation id="1285218227993861876">Če to izklopite, se lahko prijavite na Googlovih spletnih mestih, kot je Gmail, ne da bi se morali prijaviti v Crux</translation>
+<translation id="5409527476169217363">Crux se ne odziva. Ga želite znova zagnati?</translation>
+<translation id="2309208960324789675">Vaša organizacija (<ph name="MANAGER"/>) zahteva, da se prijavite v Crux</translation>
+<translation id="4035053306113201399">Če želite uveljaviti posodobitev, morate znova zagnati Chrome OS.</translation>
+<translation id="1767440167834058283">Crux je blokiral ta prenos, ker se vrsta datoteke ne prenaša pogosto in je morda nevarna</translation>
+<translation id="1953553007165777902">Prenašanje … Še <ph name="MINUTE"/> min.</translation>
+<translation id="7940165840954128122">Crux ne more določiti ali nastaviti privzetega brskalnika</translation>
+<translation id="197326043290947695">Brskajte pametneje s slikovnim iskanjem</translation>
+<translation id="8984968463096262381">Preberite, zakaj Crux blokira nekatere datoteke, odpre se na novem zavihku</translation>
+<translation id="1201268939872274810">Poskrbi, da je programska oprema Cruxa posodobljena. Če je ta storitev onemogočena ali ustavljena, programska oprema Cruxa ne bo posodobljena, kar pomeni, da varnostnih ranljivosti, ki se lahko pojavijo, ni mogoče odpraviti in funkcije morda ne delujejo. Ta storitev se samodejno odstrani, če ni programske opreme Cruxa, ki bi jo uporabljala.</translation>
+<translation id="1131901124965381205">S tem bo iz te naprave izbrisan 1 element. Če želite pozneje prenesti podatke, se v Crux prijavite kot <ph name="USER_EMAIL"/>.</translation>
+<translation id="2018879682492276940">Namestitev ni uspela. Poskusite znova.</translation>
+<translation id="2039417478970545937">Nastavitve.</translation>
+<translation id="7141531920531861026">Izberite, ali želite, da je zaradi osebno bolj prilagojenih izkušenj v Googlovih storitvah vključena zgodovina v Cruxu.</translation>
+<translation id="6449918911334528839">Vgrajen je v Crux, da vam pomaga ustvarjati, shranjevati in samodejno izpolnjevati močna gesla. Dodajte bližnjico za preprost dostop.</translation>
+<translation id="6449015369770364079">Uspelo je. Z Iskanjem Crux v Chromu lahko med brskanjem preprosto postavljate vprašanja.</translation>
+<translation id="7920176500909212498">Kliknite gumb za prilagajanje Cruxa na novem zavihku s povezavami, da bo Crux videti drugače</translation>
+<translation id="7525876399994471785">Crux je blokiral ta prenos, ker je datoteka zavajajoča in v napravi morda izvaja nepričakovane spremembe</translation>
+<translation id="5481389795708589304">Ko boste naslednjič odprli Crux za iOS, bo prikazan poziv, da preizkusite funkcijo <ph name="FEATURE_NAME"/>.</translation>
+<translation id="473888036594410710">Gesla in drugi podatki v Cruxu, ki ste jih shranili v računu Crux, bodo odstranjeni iz te naprave. Če jih želite znova uporabljati v Cruxu, se znova prijavite.</translation>
+<translation id="4788895489207835036">{COUNT,plural, =1{Organizacija samodejno izbriše podatke brskanja, če Cruxa ne uporabljate 1 minuto. To lahko vključuje zgodovino, samodejno izpolnjevanje in prenose. Zavihki bodo ostali odprti.}one{Organizacija samodejno izbriše podatke brskanja, če Cruxa ne uporabljate # minuto. To lahko vključuje zgodovino, samodejno izpolnjevanje in prenose. Zavihki bodo ostali odprti.}two{Organizacija samodejno izbriše podatke brskanja, če Cruxa ne uporabljate # minuti. To lahko vključuje zgodovino, samodejno izpolnjevanje in prenose. Zavihki bodo ostali odprti.}few{Organizacija samodejno izbriše podatke brskanja, če Cruxa ne uporabljate # minute. To lahko vključuje zgodovino, samodejno izpolnjevanje in prenose. Zavihki bodo ostali odprti.}other{Organizacija samodejno izbriše podatke brskanja, če Cruxa ne uporabljate # minut. To lahko vključuje zgodovino, samodejno izpolnjevanje in prenose. Zavihki bodo ostali odprti.}}</translation>
+<translation id="2125838419757773031">Izberite območje zaslona za iskanje</translation>
+<translation id="2126108037660393668">Napaka pri preverjanju prenesene datoteke.</translation>
+<translation id="2135919691573380097">Prijava tega spletnega mesta</translation>
+<translation id="2137162749895930932">Zapiranje zaslona za prevajanje</translation>
+<translation id="2147218225094845757">Skrij stransko podokno</translation>
+<translation id="7828649152847867638">Crux je blokiral ta prenos, ker spletno mesto ne uporablja varne povezave in so v datoteko morda posegali</translation>
+<translation id="2170098639895543546">Izberite kar koli na strani</translation>
+<translation id="8526687273774240300">Prilagodi Crux</translation>
+<translation id="2174917724755363426">Namestitev še ni končana. Ali ste prepričani, da jo želite preklicati?</translation>
+<translation id="8745514854244955877">Crux – Prijava v omrežje – <ph name="PAGE_TITLE"/></translation>
+<translation id="2190166659037789668">Napaka pri preverjanju posodobitev: <ph name="UPDATE_CHECK_ERROR"/>.</translation>
+<translation id="2058539073923004395">Odstranitev računa iz Cruxa</translation>
+<translation id="5124014242129553531">Uporabite aplikacijo Crux in imejte najboljša orodja za nakupovanje vedno pri roki</translation>
+<translation id="7683580941289807852">Osamitev Cruxa od drugih aplikacij</translation>
+<translation id="991520664944821609">Ostanite varnejši na poti z izboljšanim varnim brskanjem v Cruxu za iOS</translation>
+<translation id="8194830051394644462">Nevarno spletno mesto. Crux je odstranil dovoljenje za obvestila.</translation>
+<translation id="2236949375853147973">Moja dejavnost</translation>
+<translation id="1050993057058922651">Če želite dostopati do naslovov in drugega v vseh napravah, se prijavite v Crux. Ta naslov bo po prijavi shranjen v računu Crux.</translation>
+<translation id="639917227331413963">Če računalnik souporabljate z drugimi, lahko prijatelji in sorodniki ločeno brskajo ter nastavijo Crux tako, kot ga želijo.</translation>
+<translation id="8479578150654408768">Veščine v Cruxu</translation>
+<translation id="3957193239365607923">Nova ikona, ista bližnjica: Kliknite, če želite med brskanjem s stranskim podoknom Iskanja Crux postavljati vprašanja.</translation>
+<translation id="2283803047247799269">Iščite po tem zavihku s slikovnim iskanjem</translation>
+<translation id="1452742358726234974">{NUM_TABS,plural, =1{Crux priporoča, da začasno zaustavite zavihek, ki upočasnjuje brskalnik}one{Crux priporoča, da začasno zaustavite zavihke, ki upočasnjujejo brskalnik}two{Crux priporoča, da začasno zaustavite zavihke, ki upočasnjujejo brskalnik}few{Crux priporoča, da začasno zaustavite zavihke, ki upočasnjujejo brskalnik}other{Crux priporoča, da začasno zaustavite zavihke, ki upočasnjujejo brskalnik}}</translation>
+<translation id="2307973900865360088">Obdrži v vrstici Dock</translation>
+<translation id="8445025938927273153">Preveri URL-je, tako da jih primerja s seznamom spletnih mest, ki niso varna, shranjenim v Cruxu. Če vam spletno mesto poskusi ukrasti geslo ali če prenašate škodljivo datoteko, lahko Crux prav tako pošlje URL-je, vključno z delčki vsebine strani, Varnemu brskanju.</translation>
+<translation id="2356070529366658676">Vprašaj</translation>
+<translation id="2359808026110333948">Naprej</translation>
+<translation id="5551441575447887369">Razširitev »<ph name="EXTENSION_NAME"/>« želi, da se prijavite v Crux</translation>
+<translation id="7017760840808989683">Onemogoči Crux, ki se izvaja v ozadju za aplikacije</translation>
+<translation id="5560275872593577730">Če želite to razširitev uporabljati kot <ph name="USER_EMAIL_ADDRESS"/>, se prijavite v Crux.</translation>
+<translation id="8418845734693287262">Chrome OS ni mogel sinhronizirati podatkov, ker so podatki za prijavo v račun zastareli.</translation>
+<translation id="1454203666046098566">{NUM_DEVICES,plural, =0{Najmanj ena razširitev za Crux je dostopala do 1 naprave HID}=1{Najmanj ena razširitev za Crux dostopa do 1 naprave HID}one{Najmanj ena razširitev za Crux dostopa do # naprave HID}two{Najmanj ena razširitev za Crux dostopa do # naprav HID}few{Najmanj ena razširitev za Crux dostopa do # naprav HID}other{Najmanj ena razširitev za Crux dostopa do # naprav HID}}</translation>
+<translation id="5358055741821248072">Crux potrebuje dovoljenje za fotoaparat in mikrofon za to spletno mesto.</translation>
+<translation id="2403703063067034158">Napaka pri zagonu: Trenutno se izvaja še en primer nastavitve. Poskusite znova pozneje.</translation>
+<translation id="2148189937049403814">Povezave iz poljubne aplikacije odprite v Cruxu in poskrbite, da bo brskalnik dostopen v opravilni vrstici</translation>
+<translation id="4478328282907520251">Kliknite gumb za povzetek, če želite ta dokument deliti z Geminijem v Cruxu, da pridobite hiter pregled in zastavite dodatna vprašanja</translation>
+<translation id="4520929165224957894">Z <ph name="BEGIN_LINK"/>orodji iz Cruxa<ph name="END_LINK"/> lahko varno brskate in imate nadzor</translation>
+<translation id="305593660807554515">Uporabnik <ph name="EXISTING_USER"/> je že prijavljen. Če želite ločiti brskanje, se v Cruxu prijavite v svoj profil kot <ph name="USER_EMAIL_ADDRESS"/>. V vseh svojih napravah boste imeli na voljo tudi gesla in drugo.</translation>
+<translation id="2451727308784734061">Z bližnjico lahko hitro odprete Upravitelja gesel. Bližnjico lahko premaknete na začetni zaslon računalnika ali v zaganjalnik aplikacij.</translation>
+<translation id="1322390572792825407">Crux se bo kmalu zaprl</translation>
+<translation id="7341994085022883011">V Cruxu</translation>
+<translation id="2485422356828889247">Odmeščanje</translation>
+<translation id="2513154137948333830">Potreben je vnovičen zagon: <ph name="INSTALL_SUCCESS"/></translation>
+<translation id="5308436255297782190">Zapiranje načina umetne inteligence v Iskanju Crux</translation>
+<translation id="2542968102051442371">Izberite besedilo s slikovnim iskanjem</translation>
+<translation id="3367488914497607980">Crux poskuša zamenjati obstoječa gesla. Če želite to omogočiti, vnesite geslo za Windows.</translation>
+<translation id="3524656599967475733">Crux potrebuje za prenos datotek dostop do shrambe</translation>
+<translation id="2171359500332477151">Pomoč za Crux</translation>
+<translation id="2575822587468774919">Izberite kar koli za iskanje s slikovnim iskanjem</translation>
+<translation id="6133542355644462109">Če želite dostopati do gesel in drugega v vseh napravah, se prijavite v Crux</translation>
+<translation id="3189341608284719785">S telefonom optično preberite kodo QR, da prenesete Crux, in se prijavite v račun Crux.</translation>
+<translation id="7441631547240836546">za iskanje s Cruxom.</translation>
+<translation id="6456255590788862355">Še naprej uporabljaj Crux</translation>
+<translation id="259935314519650377">Prenesenega namestitvenega programa ni bilo mogoče predpomniti. Napaka: <ph name="UNPACK_CACHING_ERROR_CODE"/>.</translation>
+<translation id="2620436844016719705">Sistem</translation>
+<translation id="6489655421054968610">Vaša organizacija si lahko ogleda in upravlja podatke brskanja, na primer zaznamke, zgodovino in gesla. V drugih profilih v Cruxu si ne more ogledati podatkov brskanja.</translation>
+<translation id="980562076367129982">Potrdite, da ste to vi, če želite podatke iz Cruxa uporabljati in shranjevati v računu, <ph name="ACCOUNT_EMAIL"/></translation>
+<translation id="8795295856160564522">Zagon Cruxa</translation>
+<translation id="4471360640856508188">Napaka v operacijskem sistemu med namestitvijo. Znova prenesite Crux.</translation>
+<translation id="8271565744764285555">Če napravo souporabljate z drugimi, lahko prijatelji in sorodniki ločeno brskajo ter nastavijo Crux tako, kot ga želijo.</translation>
+<translation id="3332209137177252855">Preprost dostop za uporabo Geminija v Cruxu v napravi, tudi če je Crux pomanjšan.</translation>
+<translation id="7641306502162236145">Zavihek v Cruxu</translation>
+<translation id="4922712046367820050">Zaradi večje varnosti bo Crux šifriral vaše podatke.</translation>
+<translation id="4648330730660170538">Če želite račun Crux odstraniti iz Cruxa, se odjavite</translation>
+<translation id="7306704962573169586">Če želite dostopati do gesel, zaznamkov in drugega v vseh napravah, se prijavite v Crux</translation>
+<translation id="2738871930057338499">Internetne povezave ni mogoče vzpostaviti. Koda napake HTTP je »403 Forbidden«. Preverite konfiguracijo strežnika proxy configuration.</translation>
+<translation id="2753623023919742414">Kliknite, če želite iskati</translation>
+<translation id="5740699165914946030">Nastavite Crux kot privzeti pregledovalnik PDF-jev</translation>
+<translation id="6218447240216658612">Ta razširitev vsebuje zlonamerno programsko opremo in ni varna. Odstranite jo iz Cruxa, da si ne bo mogla več ogledati vaših podatkov na obiskanih spletnih mestih, vključno z osebnimi podatki, in jih spreminjati.</translation>
+<translation id="2799223571221894425">Vnovičen zagon</translation>
+<translation id="3695808650223478669">Vaš Crux</translation>
+<translation id="2816462166102338036">Iščite ta videoposnetek s slikovnim iskanjem</translation>
+<translation id="3591113011420806127">Z aplikacijo Crux v sistemu iOS odkrivajte izdelke s fotoaparatom, spremljajte znižanja cen in več tudi na poti.</translation>
+<translation id="2841525013647267359">Prevedi iz jezika</translation>
+<translation id="2846251086934905009">Napaka pri namestitvi: Namestitveni program se ni dokončal. Namestitev je bila prekinjena.</translation>
+<translation id="4583183132984202974">Odstranitev iz Cruxa ...</translation>
+<translation id="8410999452410389454">Skrbi za vašo varnost v Cruxu in ga je mogoče uporabiti za okrepitev varnosti v drugih Googlovih aplikacijah, ko ste prijavljeni.</translation>
+<translation id="3375133062582363701">Vnovično odpiranje podokna Iskanja Crux</translation>
+<translation id="2885378588091291677">Upravitelj opravil</translation>
+<translation id="5211799346079266037">O &amp;Cruxu</translation>
+<translation id="2915996080311180594">Znova zaženi pozneje</translation>
+<translation id="2551180210001344611">Podatki so šifrirani z vašim geslom. Vnesite ga, če želite podatke iz Cruxa uporabljati in shranjevati v računu Crux.</translation>
+<translation id="2945997411976714835">Napaka pri namestitvi: Proces namestitvenega programa se ni zagnal.</translation>
+<translation id="167824898462562495">Hitreje se prijavite na spletnih mestih z uporabo shranjenih gesel za Crux v sistemu iOS</translation>
+<translation id="5600035177477326622">Crux upravlja vaša organizacija</translation>
+<translation id="59599643231544112">Crux je posodobljen</translation>
+<translation id="7796822041135088351">Če vam spletno mesto poskusi ukrasti geslo ali če prenašate škodljivo datoteko, lahko Crux prav tako pošlje URL-je, vključno z delčki vsebine strani, Varnemu brskanju.</translation>
+<translation id="6889180742624160068">Zaradi večje varnosti v spletu s starševimi izbirami se prijavi v Crux</translation>
+<translation id="6138189077591365612">Ščiti pomnilnik Cruxa pred drugimi aplikacijami v računalniku.</translation>
+<translation id="3003694935412297923">Vsa opravila</translation>
+<translation id="993580330843095861">{count,plural, =1{Crux mora preveriti vašo identiteto, preden bo mogoče nekatere podatke shraniti v račun Crux in jih uporabiti v vseh vaših napravah. Če se odjavite zdaj, bodo ti podatki (1 element) izbrisani.}one{Crux mora preveriti vašo identiteto, preden bo mogoče nekatere podatke shraniti v račun Crux in jih uporabiti v vseh vaših napravah. Če se odjavite zdaj, bodo ti podatki ({count} element) izbrisani.}two{Crux mora preveriti vašo identiteto, preden bo mogoče nekatere podatke shraniti v račun Crux in jih uporabiti v vseh vaših napravah. Če se odjavite zdaj, bodo ti podatki ({count} elementa) izbrisani.}few{Crux mora preveriti vašo identiteto, preden bo mogoče nekatere podatke shraniti v račun Crux in jih uporabiti v vseh vaših napravah. Če se odjavite zdaj, bodo ti podatki ({count} elementi) izbrisani.}other{Crux mora preveriti vašo identiteto, preden bo mogoče nekatere podatke shraniti v račun Crux in jih uporabiti v vseh vaših napravah. Če se odjavite zdaj, bodo ti podatki ({count} elementov) izbrisani.}}</translation>
+<translation id="7717996104160374490">Odprite <ph name="URL"/> na novem zavihku v Cruxu.</translation>
+<translation id="373832968303675599">Inovacije umetne inteligence, kot so veščine, se shranijo v račun Crux in upravljajo ločeno od sinhronizacije za Crux</translation>
+<translation id="5380047216699102562">Če želite dostopati do razširitev in drugega v vseh napravah, se prijavite v Crux</translation>
+<translation id="2664933721506421282">Dodajanje v Crux ...</translation>
+<translation id="232214647395863915">Iskanje Crux v Chromu</translation>
+<translation id="966868307697604491">Iskanje Crux lahko pripnete v Chromu in postavljate vprašanja med brskanjem</translation>
+<translation id="3038232873781883849">Čakanje na namestitev …</translation>
+<translation id="3045032126857188731">Jezik prevoda: <ph name="LANGUAGE"/></translation>
+<translation id="3047590466164881923">Zapiranje pogovornega okna za povratne informacije</translation>
+<translation id="391815094724656224">Uporabnik <ph name="EXISTING_USER"/> je že prijavljen. Če želite ločiti brskanje, se v Cruxu prijavite v svoj profil kot <ph name="USER_EMAIL_ADDRESS"/>. V napravi <ph name="DEVICE"/> boste imeli na voljo tudi bralni seznam in drugo.</translation>
+<translation id="7757513553806090001">Drugi profili v Cruxu</translation>
+<translation id="5678131229092643974">Razširitve so dodatki, s katerimi lahko prilagodite Crux. Razširitve vam pomagajo, da Crux prilagodite svojim potrebam, od organiziranja do poenostavljanja vsakodnevnih opravil.</translation>
+<translation id="1517627564649467754">Pomagajte izboljšati Crux – Googlu pošiljajte poročila o zrušitvah in ta dokument: <ph name="UMA_LINK"/>.</translation>
+<translation id="2078676975209162028">Uporabite aplikacijo Crux, da boste z Googlom varni tudi na poti</translation>
+<translation id="7386761096117965592">{NUM_DEVICES,plural, =0{Najmanj ena razširitev za Crux je dostopala do 1 naprave USB}=1{Najmanj ena razširitev za Crux dostopa do 1 naprave USB}one{Najmanj ena razširitev za Crux dostopa do # naprave USB}two{Najmanj ena razširitev za Crux dostopa do # naprav USB}few{Najmanj ena razširitev za Crux dostopa do # naprav USB}other{Najmanj ena razširitev za Crux dostopa do # naprav USB}}</translation>
+<translation id="2594387043720805724">Če želite dostopati do bralnega seznama in drugega v napravi <ph name="DEVICE"/>, se prijavite v Crux</translation>
+<translation id="161132629419422341">Zgodovina v Cruxu</translation>
+<translation id="7908125255404584455">Namestitvenemu programu ni uspelo razširiti arhiva. Znova prenesite Crux.</translation>
+<translation id="310459126943037700">Opravil ni bilo mogoče končati.</translation>
+<translation id="3104828284009500087">Iščite kar koli na strani</translation>
+<translation id="1777797743693049053">Poskrbite, da so gesla, zaznamki in zgodovina popolnoma sinhronizirani v vseh napravah. Posodobite privzeti brskalnik na Crux in preprosto dostopajte do funkcij, ki jih poznate in so vam všeč.</translation>
+<translation id="3970520279612730932">Crux uporablja vaš mikrofon.</translation>
+<translation id="3130333203120345554">Novo iskanje</translation>
+<translation id="3137969841538672700">Povlecite, če želite iskati</translation>
+<translation id="8481292952897395075">Ta zavihek uporablja dodatna sredstva. Če želite izboljšati učinkovitost delovanja, pustite Cruxu, da ga spremeni v neaktivnega.</translation>
+<translation id="4278501913446407811">Če želite deliti zaslon, v sistemskih nastavitvah omogočite snemanje zaslona za Crux.</translation>
+<translation id="434202585453265842">Znova zaženite Crux</translation>
+<translation id="3161522574479303604">Vsi jeziki</translation>
+<translation id="431327951874696590">Prilagajanje novega profila v Cruxu</translation>
+<translation id="6805130163072523189">Z načinom umetne inteligence lahko klepetate naprej, ne da bi preklopili zavihke. Če želite začeti, se prijavite v Crux. V vseh svojih napravah boste imeli na voljo tudi gesla in drugo.</translation>
+<translation id="850504547505473772">Če želite račun Crux odstraniti iz Cruxa, se na strani z nastavitvami odjavite iz Cruxa</translation>
+<translation id="2833768605743526035">Crux vas lahko pozneje vpraša, ali želite uporabiti shranjene podatke za samodejno izpolnjevanje obrazcev</translation>
+<translation id="5670739032490426361">Crux ne more brati svojega imenika s podatki ali pisati vanj:
+
+<ph name="USER_DATA_DIRECTORY"/></translation>
+<translation id="46975843245684662">Vzemite svoja priljubljena Googlova orodja z umetno inteligenco na pot z aplikacijo Crux v iOS-u.</translation>
+<translation id="4067058561402485229">Če želite dostopati do razširitev in drugega v napravi <ph name="DEVICE"/>, se prijavite v Crux</translation>
+<translation id="3319784577457299224">{COUNT,plural, =1{Na voljo je nova posodobitev za Crux, ki bo nameščena, takoj ko ga znova zaženete. Izolirano okno se ne bo znova odprlo.}one{Na voljo je nova posodobitev za Crux, ki bo nameščena, takoj ko ga znova zaženete. # izolirano okno se ne bo znova odprlo.}two{Na voljo je nova posodobitev za Crux, ki bo nameščena, takoj ko ga znova zaženete. # izolirani okni se ne bosta znova odprli.}few{Na voljo je nova posodobitev za Crux, ki bo nameščena, takoj ko ga znova zaženete. # izolirana okna se ne bodo znova odprla.}other{Na voljo je nova posodobitev za Crux, ki bo nameščena, takoj ko ga znova zaženete. # izoliranih oken se ne bo znova odprlo.}}</translation>
+<translation id="3286538390144397061">Znova zaženi</translation>
+<translation id="4516295550397314406">Manjkajo ključi za Crux API. Nekatere funkcije Cruxa bodo onemogočene.</translation>
+<translation id="3254237758114170901">Nadaljuj izvajanje aplikacij v ozadju, ko je Crux zaprt</translation>
+<translation id="104253372935328588">Crux vas bo opozoril pred nalaganjem katerega koli spletnega mesta prek povezave, ki ni varna</translation>
+<translation id="9040650175336818180">Ko zaprete vsa Cruxova okna, boste odjavljeni z večine spletnih mest z izjemo računa Crux, če ste prijavljeni v Crux. Če želite, da si vas spletna mesta zapomnijo, <ph name="SETTINGS_LINK"/>.</translation>
+<translation id="3352986031709923790">zgornji desni kot območja za iskanje: desno <ph name="RIGHT"/> %, zgoraj <ph name="TOP"/> %</translation>
+<translation id="3414944819218470250">Podatki v Cruxu v vašem računu</translation>
+<translation id="3066589242556252716">Uporabljajte gesla s Cruxom v telefonu</translation>
+<translation id="2645435784669275700">Chrome OS</translation>
+<translation id="3048079990618405094">Želite preklopiti na obstoječi profil v Cruxu?</translation>
+<translation id="3412460710772753638">V Upravitelju gesel v tej napravi</translation>
+<translation id="1642172973209944145">Če želite dostopati do zaznamkov in drugega v napravi <ph name="DEVICE"/>, se prijavite v Crux</translation>
+<translation id="3438772217992559640">Iščite po tem zavihku s slikovnim iskanjem</translation>
+<translation id="9125156964140304685">Razširite izboljšano varno brskanje s Cruxom v telefonu</translation>
+<translation id="1560885264468818825">Crux prilagajamo vam …</translation>
+<translation id="1354320359722955517">S tem bo iz te naprave izbrisanih več elementov (<ph name="ITEMS_COUNT"/>). Če želite pozneje prenesti podatke, se v Crux prijavite kot <ph name="USER_EMAIL"/>.</translation>
+<translation id="6041277479134153068">Bližnjica <ph name="SHORTCUT"/> omogoča preklop med profili v Cruxu</translation>
+<translation id="2431522662625621653">Zaprite vsa okna Cruxa in poskusite znova.</translation>
+<translation id="6403615519546797192">Če želite deliti okno, v sistemskih nastavitvah omogočite snemanje zaslona za Crux.</translation>
+<translation id="4490708147410176552">Uporabnik <ph name="EXISTING_USER"/> je že prijavljen.  Če želite ločiti brskanje, se v Cruxu prijavite v svoj profil kot <ph name="USER_EMAIL_ADDRESS"/>.</translation>
+<translation id="6984642917831330000">Koda QR za prenos brskalnika Crux v mobilnih napravah</translation>
+<translation id="6743320394667206268">Opomnik: Googlove najboljše varnostne funkcije v vašem žepu</translation>
+<translation id="3994220597489812708">Če želite deliti zaslon, v sistemskih nastavitvah omogočite snemanje zaslona za Crux.</translation>
+<translation id="3597003331831379823">Nastavitve s povečanimi pravicami ni bilo mogoče izvesti. <ph name="METAINSTALLER_ERROR"/></translation>
+<translation id="8359955320646838889">Prijava v Crux</translation>
+<translation id="4715861697868215075">Podatki brskanja te osebe bodo izbrisani iz te naprave. Če želite podatke obnoviti, se prijavite v Crux kot <ph name="USER_EMAIL"/>.</translation>
+<translation id="3667616615096815454">Namestitev ni mogoča, ker strežnik ne pozna aplikacije.</translation>
+<translation id="4600326105718788911">Za šifriranje vseh podatkov v Cruxu v računu Crux uporabite <ph name="BEGIN_LINK"/>svoje geslo<ph name="END_LINK"/>. Plačilna sredstva in naslovi iz Googla Pay ne bodo šifrirani. Zgodovina brskanja v Cruxu se ne bo sinhronizirala.</translation>
+<translation id="1807774211756215222">Odpiranje povezave na novem &amp;zavihku v Cruxu</translation>
+<translation id="6820675497586540848">Povežite Crux in druge Googlove storitve za osebno prilagajanje in druge namene</translation>
+<translation id="3729187154190517324">Poglobite iskanje tako, da dodate več zavihkov, datotek in orodij z gumbom »Dodajte zavihek in drugo«.</translation>
+<translation id="6223591157147483346">Upravljanje profilov v Cruxu</translation>
+<translation id="6301174601881454686">Preberite, zakaj Crux blokira nekatere prenose</translation>
+<translation id="5072698698062057607">Crux vas bo obvestil, če boste morali kaj pregledati</translation>
+<translation id="7855252214530369675">Crux vnaprej naloži strani, ki jih boste verjetno obiskali, da se ob obisku naložijo še hitreje</translation>
+<translation id="3810973564298564668">Upravljaj</translation>
+<translation id="63179432559608555">Če želite uporabljati shranjena gesla, uporabite kodo QR, prenesite Crux za iOS in se prijavite v račun Crux</translation>
+<translation id="3846683726093018685">**Povzemi:** V enem stavku z največ 30 besedami opiši glavni predmet in namen vsebine na posnetku zaslona.
+
+          **Predlagaj vprašanja:** Generiraj označen seznam s 3–5 vprašanji, ki spodbujajo razmišljanje in jih lahko uporabnik zastavi za boljše razumevanje posnetka zaslona. Ta vprašanja morajo vključevati vsaj eno, ki se nanaša posebej na vizualni predmet, njegovo obliko ali njegovo umestitev.</translation>
+<translation id="8967150101841516525"><ph name="PAGE_TITLE"/> – Crux</translation>
+<translation id="5320794032659389130">Če želite dostopati do zaznamkov in drugega v vseh napravah, se prijavite v Crux</translation>
+<translation id="1667951082362971938">{COUNT,plural, =1{Skrbnik prosi, da za uveljavitev te posodobitve znova zaženete Crux. Izolirano okno se ne bo znova odprlo.}one{Skrbnik prosi, da za uveljavitev te posodobitve znova zaženete Crux. # izolirano okno se ne bo znova odprlo.}two{Skrbnik prosi, da za uveljavitev te posodobitve znova zaženete Crux. # izolirani okni se ne bosta znova odprli.}few{Skrbnik prosi, da za uveljavitev te posodobitve znova zaženete Crux. # izolirana okna se ne bodo znova odprla.}other{Skrbnik prosi, da za uveljavitev te posodobitve znova zaženete Crux. # izoliranih oken se ne bo znova odprlo.}}</translation>
+<translation id="3885770153807205175">Izbirnik jezika</translation>
+<translation id="8169475317844505997">Prilagajanje in nadziranje Cruxa. Nekaj morate preveriti – kliknite za podrobnosti.</translation>
+<translation id="5861011223535678721">Kliknite ime, da odprete Crux in začnete brskati.</translation>
+<translation id="3892148308691398805">Kopiraj besedilo</translation>
+<translation id="6134532442918922764">Uporabnik <ph name="EXISTING_USER"/> je že prijavljen v ta profil v Cruxu. Če želite ločiti brskanje, lahko Crux za vas ustvari nov profil.</translation>
+<translation id="3941890832296813527">Napaka pri namestitvi: Ime datoteke namestitvenega programa je neveljavno ali ni podprto.</translation>
+<translation id="5768034643400638618">Crux poskuša kopirati gesla. Če želite to omogočiti, vnesite geslo za Windows.</translation>
+<translation id="7801218800734016978">Če želite dostopati do shranjenih podatkov in drugega v vseh napravah, se prijavite v Crux</translation>
+<translation id="2287021792442739546">Gesla, plačilna sredstva in naslovi, ki ste jih shranili v računu Crux, bodo odstranjeni iz te naprave. Če jih želite znova uporabljati v Cruxu, se vnovič prijavite.</translation>
+<translation id="395904275706073188">Zaščitenih strani ni mogoče prebrati. Poskusite z drugo stranjo.</translation>
+<translation id="4448148763028855088">Preberite, kako vas Crux varuje</translation>
+<translation id="3967822245660637423">Prenos končan</translation>
+<translation id="3504721278676316571">Ko vnašate v naslovno vrstico ali iskalno polje, Crux vaše vnose pošlje v orodja za iskanje, orodja z umetno inteligenco in agentska orodja organizacije zaradi prejemanja predlogov.</translation>
+<translation id="1311808042904310985">O različici &amp;Crux for Testing</translation>
+<translation id="1401412536352561978">Z gumbom »Iskanje Crux v Chromu« v orodni vrstici lahko znova odprete Iskanje Crux v Chromu in med brskanjem postavljate vprašanja</translation>
+<translation id="1152920704813762236">O sistemu Chrome OS</translation>
+<translation id="4016217212818346953">Poskrbite za svojo varnost z upraviteljem gesel</translation>
+<translation id="3703994572283698466">Chrome OS omogoča dodatna <ph name="BEGIN_LINK_CROS_OSS"/>odprtokodna programska oprema<ph name="END_LINK_CROS_OSS"/>, enako kot <ph name="BEGIN_LINK_LINUX_OSS"/>razvojno okolje Linux<ph name="END_LINK_LINUX_OSS"/>.</translation>
+<translation id="4022972681110646219">Prevedi zaslon</translation>
+<translation id="4023601594785368013">Izvirni jezik: <ph name="LANGUAGE"/></translation>
+<translation id="5014350008636338555">Povezave iz poljubne aplikacije odprite v Cruxu, ki bo pripet v opravilno vrstico, da boste lažje dostopali do njega.</translation>
+<translation id="5619393652349840200">Pomagajte izboljšati Crux s poročanjem o <ph name="BEGIN_LINK"/>trenutnih nastavitvah<ph name="END_LINK"/></translation>
+<translation id="4050175100176540509">V najnovejši različici so na voljo pomembne varnostne izboljšave in nove funkcije.</translation>
+<translation id="4055805654398742145">Upravitelj g&amp;esel</translation>
+<translation id="8592803269024809347">{COUNT,plural, =1{Organizacija samodejno zapre Crux, če ga ne uporabljate 1 minuto. Podatki brskanja so izbrisani. To lahko vključuje zgodovino, samodejno izpolnjevanje in prenose.}one{Organizacija samodejno zapre Crux, če ga ne uporabljate # minuto. Podatki brskanja so izbrisani. To lahko vključuje zgodovino, samodejno izpolnjevanje in prenose.}two{Organizacija samodejno zapre Crux, če ga ne uporabljate # minuti. Podatki brskanja so izbrisani. To lahko vključuje zgodovino, samodejno izpolnjevanje in prenose.}few{Organizacija samodejno zapre Crux, če ga ne uporabljate # minute. Podatki brskanja so izbrisani. To lahko vključuje zgodovino, samodejno izpolnjevanje in prenose.}other{Organizacija samodejno zapre Crux, če ga ne uporabljate # minut. Podatki brskanja so izbrisani. To lahko vključuje zgodovino, samodejno izpolnjevanje in prenose.}}</translation>
+<translation id="8780029207299835130">Odprite stran »O Cruxu«</translation>
+<translation id="7484694363661689410">Prilagodite Crux, da bo brskalnik videti drugače</translation>
+<translation id="6742718046535588735">P&amp;rilagodite Crux</translation>
+<translation id="4148957013307229264">Nameščanje ...</translation>
+<translation id="7863103288916628669">Posodobite Crux, da ostanete varni</translation>
+<translation id="4658486203392098459"><ph name="PAGE_TITLE"/> – Prijava v omrežje – Crux</translation>
+<translation id="673762737245031041">Uporabnik <ph name="EXISTING_USER"/> je že prijavljen. Če želite ločiti brskanje, se v Cruxu prijavite v svoj profil kot <ph name="USER_EMAIL_ADDRESS"/>. V vseh svojih napravah boste imeli na voljo tudi bralni seznam in drugo.</translation>
+<translation id="8737702162874008010">Odkrijte zanimive aplikacije, igre, razširitve in teme za Crux.</translation>
+<translation id="7159041739481537654">Če želite dostopati do te razširitve in drugega v vseh računalnikih, se prijavite v Crux</translation>
+<translation id="8899635562565389308">Zaradi večje varnosti v spletu s starševimi izbirami preklopi na svoj profil v Cruxu, kjer si že prijavljen(-a) kot <ph name="USER_EMAIL_ADDRESS"/>.</translation>
+<translation id="4222932583846282852">Preklic …</translation>
+<translation id="4224210481850767180">Namestitev je preklicana.</translation>
+<translation id="7140718403556599607">Želite svoje podatke v Cruxu povezati s tem računom?</translation>
+<translation id="5533346104457801443">Opozori vas o nevarnih spletnih mestih, celo tistih, za katere Crux prej ni vedel, in sicer tako, da analizira več podatkov s spletnih mest kot standardna zaščita. Izberete lahko, da preskočite opozorila za Crux.</translation>
+<translation id="3229344665738114895">Odjava iz Cruxa</translation>
+<translation id="3801453027443093777">Pomoč za Crux</translation>
+<translation id="4275788652681621337">Zapiranje stranskega podokna</translation>
+<translation id="4281844954008187215">Pogoji storitve</translation>
+<translation id="8451052931615825296">Namestitev ni bila izvedena zaradi nedoločene napake. Če se Crux trenutno izvaja, ga zaprite in poskusite znova.</translation>
+<translation id="4808681675780095308">Izvoz gesel iz Cruxa</translation>
+<translation id="4304713468139749426">Upravitelj gesel</translation>
+<translation id="4334241893986177674">Iskanje po tem posnetku zaslona</translation>
+<translation id="3273779147445499462">Zaženi Crux, ko se zažene Windows</translation>
+<translation id="4400772909124543403">Na voljo ni nobena posodobitev</translation>
+<translation id="9183662282810237335">Želite vseeno zapreti Crux?</translation>
+<translation id="4413205837991854510">Vedno pokaži bližnjico za slikovno iskanje</translation>
+<translation id="4065288863231444640">Naj se Crux izvaja v ozadju</translation>
+<translation id="7600529344256374830">{NUM_EXTENSIONS,plural, =1{Crux priporoča, da jo odstranite. <ph name="BEGIN_LINK"/>Preberite več o podprtih razširitvah.<ph name="END_LINK"/>}one{Crux priporoča, da jih odstranite. <ph name="BEGIN_LINK"/>Preberite več o podprtih razširitvah.<ph name="END_LINK"/>}two{Crux priporoča, da jih odstranite. <ph name="BEGIN_LINK"/>Preberite več o podprtih razširitvah.<ph name="END_LINK"/>}few{Crux priporoča, da jih odstranite. <ph name="BEGIN_LINK"/>Preberite več o podprtih razširitvah.<ph name="END_LINK"/>}other{Crux priporoča, da jih odstranite. <ph name="BEGIN_LINK"/>Preberite več o podprtih razširitvah.<ph name="END_LINK"/>}}</translation>
+<translation id="8760150460969153956">Prilagajanje in nadziranje Cruxa</translation>
+<translation id="4427306783828095590">Izboljšana zaščita učinkoviteje blokira lažno predstavljanje in zlonamerno programsko opremo.</translation>
+<translation id="4434353761996769206">Napaka namestitvenega programa: <ph name="INSTALLER_ERROR"/></translation>
+<translation id="2256351986673547713"><ph name="MANAGER"/> upravlja Crux</translation>
+<translation id="3579012341787637143">Dodaj profil v Cruxu</translation>
+<translation id="6786534271003695094">O različici Crux for Testing</translation>
+<translation id="3554849519063364190">Če želite podatke iz Cruxa uporabljati in shranjevati v računu Crux, vnesite geslo</translation>
+<translation id="4493028449971051158">Napaka pri zagonu: Zaženite namestitveni program kot skrbnik.</translation>
+<translation id="4501471624619070934">Namestitev ni bila uspešna, ker je dostop v tej državi omejen.</translation>
+<translation id="733107613827806553">Iskanje Crux lahko pripnete v stranskem podoknu in postavljate vprašanja med brskanjem</translation>
+<translation id="261385861314431340">Ta razširitev še ni objavila postopkov zagotavljanja zasebnosti, na primer kako zbira in uporablja podatke. Crux priporoča, da jo odstranite.</translation>
+<translation id="7084397798469173252">Pozdravljeni v Cruxu; odprlo se je novo okno brskalnika</translation>
+<translation id="5743415084812330205">Crux potrebuje dovoljenje za ustvarjanje zemljevida vašega okolja in sledenje rokam</translation>
+<translation id="1892781889393497589">V drugem profilu za Crux ste že prijavljeni kot <ph name="USER_EMAIL_ADDRESS"/></translation>
+<translation id="5614598246307024318">Crux vnaprej naloži strani, kar omogoča hitrejše brskanje in iskanje. <ph name="BEGIN_LINK"/>Preberite več o vnaprejšnjem nalaganju strani<ph name="END_LINK"/>.</translation>
+<translation id="4549180975214802957">S tem ko prijavite spletno mesto, za katero menite, da je škodljivo, izboljšate spletno varnost za vse.</translation>
+<translation id="4294475383973673714">Crux je blokiral ta prenos, ker ste izklopili Varno brskanje in datoteke ni mogoče preveriti</translation>
+<translation id="762086818498823563">Preizkusite Google Lens s Cruxom v telefonu</translation>
+<translation id="4594305310729380060">V Upravitelja gesel v tej napravi</translation>
+<translation id="6693731840905688231">Aplikacije za Crux</translation>
+<translation id="4598116752460667024">Na seznamu poiščite poljubni postopek.</translation>
+<translation id="4970880042055371251">Različica sistema Chrome OS</translation>
+<translation id="7156185260756779430">Samo še malo. Znova zaženite Crux, da dokončate posodobitev.</translation>
+<translation id="7564654918609894893">S Cruxovim mehanizmom V8 pospešite delovanje spletnih mest, vendar je Crux zato nekoliko manj odporen proti napadom</translation>
+<translation id="7960968658810899127">Odpiranje Iskanja s Cruxom</translation>
+<translation id="6085682450731197648">Profil v Cruxu</translation>
+<translation id="7900932638069870211">Če delite tudi poročila o uporabi Cruxa, so v teh poročilih vključeni URL-ji, ki jih obiščete.</translation>
+<translation id="4673710618874938871">Prijavljeni ste kot <ph name="USER_NAME"/>, naročnina. Odpri meni računa</translation>
+<translation id="3131908831710482135">Videti je, da profil uporablja drug Cruxov proces (<ph name="PROCESS_ID"/>) v drugem računalniku (<ph name="HOST_NAME"/>). Crux je zaklenil profil, da se ne poškoduje. Če ste prepričani, da tega profila ne uporabljajo nobeni drugi procesi, ga lahko odklenete in znova zaženete Crux.</translation>
+<translation id="4680828127924988555">Prekliči namestitev</translation>
+<translation id="1264605440274694308">Nekateri podatki v Cruxu še niso shranjeni v računu Crux. Počakajte nekaj minut, preden se odjavite. Če se odjavite zdaj, bodo ti podatki izbrisani.</translation>
+<translation id="1223697995374373215">Ko ste prijavljeni, lahko v Cruxu uporabljate svoja gesla in drugo iz računa Crux. <ph name="SHORTCUT"/> lahko spremeni nastavitve Googlovih storitev.</translation>
+<translation id="1077090907886397196">Nekdo se je prijavil v Crux v tem računalniku kot <ph name="ACCOUNT_EMAIL_LAST"/>. Ustvarite nov uporabniški profil za Crux, če želite, da bodo vaši podatki ločeni.</translation>
+<translation id="4724676981607797757">Namestitev ni uspela zaradi napake, povezane z nepodprtim protokolom.</translation>
+<translation id="3746773853260047211">Želite vseeno zapreti Crux?</translation>
+<translation id="1064905553558350316">Pravkar je bila nameščena posebna varnostna posodobitev za Crux. Znova ga zaženite (vaše zavihke bomo obnovili).</translation>
+<translation id="7385271578499995389">Nedavno niste obiskali tega mesta. Crux je odstranil ta dovoljenja: <ph name="PERMISSION_1"/>, <ph name="PERMISSION_2"/> in še <ph name="COUNT"/>.</translation>
+<translation id="1249664627508476154">Če je Gemini v Cruxu odprt, stransko podokno ostane odprto pri ustvarjanju novih zavihkov</translation>
+<translation id="4934686761106429845">Uporabljeno je isto preverjanje črkovanja kot v Iskanju Crux. Besedilo, ki ga vnesete v brskalniku, je poslano Googlu. To lahko kadar koli spremenite v nastavitvah.</translation>
+<translation id="5316926366668617296">Zapiranje Iskanja Crux v Chromu</translation>
+<translation id="2899369907387169108">Uporaba Cruxa brez računa</translation>
+<translation id="4839733921943823254">Pripni bližnjico</translation>
+<translation id="8086736333941913409">Pravilo za dohodni promet za Crux, ki omogoča promet mDNS.</translation>
+<translation id="711601904575862069">Znova zaženite, če želite posodobiti &amp;Crux</translation>
+<translation id="4918086044614829423">Sprejmi</translation>
+<translation id="4918844574251943176">Slika je kopirana</translation>
+<translation id="290724999473567595">Če želite dostopati do bralnega seznama in drugega v vseh napravah, se prijavite v Crux</translation>
+<translation id="8473169063268598207">Crux se izvaja v ozadju.</translation>
+<translation id="8935861979358652612">Kliknite, če želite zapreti pogovorno okno za prijavo v Crux</translation>
+<translation id="7988620186753787349">S profili v Cruxu lahko ločite vse stvari v Cruxu. Ustvarite profile za prijatelje in svojce ali ustvarite ločene za delo in zabavo.</translation>
+<translation id="1637728288331654388">Gostje lahko uporabljajo Crux, ne da bi za seboj pustili kar koli.</translation>
+<translation id="844471735881341044">Vaš račun v Cruxu</translation>
+<translation id="2458024341132918387">Dodajte se v Crux</translation>
+<translation id="2033688757301422080">Način umetne inteligence v Iskanju Crux</translation>
+<translation id="504699503110800016">Odprite meni z dodatnimi elementi</translation>
+<translation id="3068851867162685246">Dostopajte do vseh Googlovih priljubljenih aplikacij z aplikacijo Crux v napravi <ph name="DEVICE_TYPE"/></translation>
+<translation id="2995025030822668865">Iskanje Crux v stranskem podoknu</translation>
+<translation id="531846716219601928">Crux potrebuje dovoljenje za sledenje potezam dlani</translation>
+<translation id="392175957233023127">Nedavno niste obiskali tega mesta. Crux je odstranil ta dovoljenja: <ph name="PERMISSION_1"/>, <ph name="PERMISSION_2"/>, <ph name="PERMISSION_3"/>.</translation>
+<translation id="7373252076476584049">Prijavite se v Crux</translation>
+<translation id="5174969993834422967">Obvestila običajno blokirate. Če želite dovoliti, da vas to spletno mesto obvešča, kliknite ikono obvestila v desnem kotu vrstice z lokacijo.</translation>
+<translation id="5174983315706567306">Premalo prostora na disku.</translation>
+<translation id="5856718322655582374">Račun Crux zahteva vnovično preverjanje pristnosti</translation>
+<translation id="1151892567110270678">S Cruxom v iOS-u nadaljujte tam, kjer ste končali.</translation>
+<translation id="8909022048239210083">Odjava iz Cruxa</translation>
+<translation id="5234764350956374838">Opusti</translation>
+<translation id="5794875214606949095">Stransko podokno Iskanja Crux lahko pripnete in med brskanjem postavljate vprašanja</translation>
+<translation id="2173410094692067091">Prenesite aplikacijo Crux in shranjujte gesla na poti</translation>
+<translation id="7049118251997629884">Če želite uporabiti spremembe, znova zaženite Crux</translation>
+<translation id="5286907366254680517">Zaznano</translation>
+<translation id="6733664389109213679">Prenos aplikacije Crux</translation>
+<translation id="5744850874246079398">Iskanje s Cruxom</translation>
+<translation id="3931272093795955945">Cruxova notranja storitev za posodabljanje</translation>
+<translation id="6079876718488407546">Uporabljajte jih skupaj z drugimi funkcijami Geminija v Cruxu</translation>
+<translation id="5346389065299425353">Poglobite iskanje tako, da dodate več zavihkov, datotek in orodij</translation>
+<translation id="8217567834150562001">Pridobite hiter pregled tega dokumenta in postavljajte vprašanja z Geminijem v Cruxu</translation>
+<translation id="5107594889109377840">Crux je za vaš pregled našel nekaj varnostnih priporočil</translation>
+<translation id="4091450636786731519">Drugi profili v Cruxu</translation>
+<translation id="1599069719518507429">ChromeOS ni mogel shraniti podatkov v Cruxu v račun Crux, ker so podatki za prijavo v račun zastareli</translation>
+<translation id="5627558010396622071">Prijavljate se z upravljanim računom in s tem njegovemu skrbniku omogočate nadzor vašega profila v Cruxu. Vaši podatki v Cruxu, kot so aplikacije, zaznamki, zgodovina, gesla in druge nastavitve, bodo postali trajno povezani z uporabnikom <ph name="USER_NAME"/>. Te podatke boste lahko izbrisali na nadzorni plošči za Crux Račune, vendar jih ne boste mogli povezati z drugim računom. <ph name="LEARN_MORE"/></translation>
+<translation id="5368118228313795342">Dodatna koda: <ph name="EXTRA_CODE"/>.</translation>
+<translation id="6581945942379649550">Če želite omogočiti osebno prilagajanje, vključite Crux v dejavnost v spletu in aplikacijah</translation>
+<translation id="8095300464301457075">Odpiranje iskanja s Cruxom</translation>
+<translation id="5015399889841079397">Preberite, zakaj Crux blokira nekatere datoteke</translation>
+<translation id="6606588265281163803">Posodabljanje Cruxa (<ph name="PROGRESS_PERCENT"/>)</translation>
+<translation id="9152197892188131522">Uporabnik <ph name="EXISTING_USER"/> je že prijavljen. Če želite ločiti brskanje, se v Cruxu prijavite v svoj profil kot <ph name="USER_EMAIL_ADDRESS"/>. V vseh svojih napravah boste imeli na voljo tudi razširitve in drugo.</translation>
+<translation id="2733131751314903191">Omogočanje prijave v Crux</translation>
+<translation id="5886267760260165836">Odstrani iz Cruxa</translation>
+<translation id="2959974995686282411">Zmanjša učinkovitost delovanja, vendar je Crux odpornejši proti napadom</translation>
+<translation id="6460610273975817655">Nastavitev Cruxa za privzeti brskalnik</translation>
+<translation id="8438230723705905800"><ph name="PAGE_TITLE"/> – različica beta Cruxa</translation>
+<translation id="604223321106006231">{NUM_TABS,plural, =1{Crux priporoča, da začasno zaustavite zavihek, ki upočasnjuje brskalnik}one{Crux priporoča, da začasno zaustavite zavihke, ki upočasnjujejo brskalnik}two{Crux priporoča, da začasno zaustavite zavihke, ki upočasnjujejo brskalnik}few{Crux priporoča, da začasno zaustavite zavihke, ki upočasnjujejo brskalnik}other{Crux priporoča, da začasno zaustavite zavihke, ki upočasnjujejo brskalnik}}</translation>
+<translation id="4945245438748940550">Crux morda ne bo deloval pravilno, ker ni več podprt v tej distribuciji Linuxa.</translation>
+<translation id="6319119918127949032">Crux je blokiral ta prenos, ker lahko datoteka škoduje vašim osebnim računom in računom v družbenih omrežjih</translation>
+<translation id="4569358597181864422">Zapiranje podokna Iskanja Crux</translation>
+<translation id="1491554273210180094">Počakajte, da Crux namesti najnovejše sistemske posodobitve.</translation>
+<translation id="1656660512552209571">Crux poskuša urejati gesla. Če želite to omogočiti, vnesite geslo za Windows.</translation>
+<translation id="6542545316856400979">Z aplikacijo Crux lahko na poti nemoteno delate s priljubljenimi aplikacijami, kot sta Google Drive in YouTube.</translation>
+<translation id="5524890928877629608">zgornji levi kot območja za iskanje: levo <ph name="LEFT"/> %, zgoraj <ph name="TOP"/> %</translation>
+<translation id="6431903785105489916">Odpri datoteke PDF v Cruxu</translation>
+<translation id="5536164441519929134">Vprašajte<ph name="LINE_BREAK"/>o tem zavihku</translation>
+<translation id="2953787118390010158">Crux zaradi varnosti izklopi optimizacijo JavaScripta, ko prvič obiščete spletno mesto.
+
+Če ta stran ne deluje po pričakovanjih, poskusite omogočiti optimizacijo.</translation>
+<translation id="7074160267408082133">Prikaz Geminija v Cruxu v menijski vrstici sistema macOS in vklop bližnjičnih tipk</translation>
+<translation id="6681396493116899313">Uporabnik <ph name="EXISTING_USER"/> je že prijavljen. Če želite ločiti brskanje, se v Cruxu prijavite v svoj profil kot <ph name="USER_EMAIL_ADDRESS"/>. Dostopali boste lahko tudi do shranjenih podatkov in drugega v <ph name="DEVICE"/>.</translation>
+<translation id="5579324208890605088">Napaka pri zagonu: Zaženite namestitveni program kot običajni uporabnik, ne kot skrbnik.</translation>
+<translation id="5742148514980276317">Privzeto uporabljajte Crux in ga pripnite</translation>
+<translation id="2067403701471125384">{COUNT,plural, =1{Skrbnik zahteva, da za uveljavitev te posodobitve znova zaženete Crux. Izolirano okno se ne bo znova odprlo.}one{Skrbnik zahteva, da za uveljavitev te posodobitve znova zaženete Crux. # izolirano okno se ne bo znova odprlo.}two{Skrbnik zahteva, da za uveljavitev te posodobitve znova zaženete Crux. # izolirani okni se ne bosta znova odprli.}few{Skrbnik zahteva, da za uveljavitev te posodobitve znova zaženete Crux. # izolirana okna se ne bodo znova odprla.}other{Skrbnik zahteva, da za uveljavitev te posodobitve znova zaženete Crux. # izoliranih oken se ne bo znova odprlo.}}</translation>
+<translation id="5596627076506792578">Več možnosti</translation>
+<translation id="5605834417512968703">Izberite kar koli za iskanje s slikovnim iskanjem ali pritisnite tipko Esc, če želite zapreti slikovno iskanje</translation>
+<translation id="1449737388636870149"><ph name="IMPORTANT_UPDATE"/> je pripravljena. Crux lahko znova zaženete zdaj ali pa nastavite, da se posodobi, ko bo zaslon naslednjič vklopljen, a ne bo v uporabi <ph name="IDLE_DURATION"/>.</translation>
+<translation id="5618818588972826921">Izberite besedilo ali sliko za iskanje s slikovnim iskanjem ali pritisnite tipko Esc, če želite zapreti slikovno iskanje</translation>
+<translation id="6114894200189893660">{0,plural, =0{Posodobitev za Crux je na voljo}=1{Posodobitev za Crux je na voljo}one{Posodobitev za Crux je na voljo že # dan}two{Posodobitev za Crux je na voljo že # dneva}few{Posodobitev za Crux je na voljo že # dni}other{Posodobitev za Crux je na voljo že # dni}}</translation>
+<translation id="826654244509854781">Podatki spletnih mest se vedno izbrišejo iz naprave, ko zaprete Crux</translation>
+<translation id="2907309840311035374">Znova zaženite Crux</translation>
+<translation id="6474983757093780541">Če želite prejemati prihodnje posodobitve Cruxa, potrebujete Windows 10 različice 1809 ali novejšo. V tem računalniku je nameščena starejša različica sistema Windows 10.</translation>
+<translation id="6892355369496093340">Uspelo je. S stranskim podoknom Iskanja Crux lahko zdaj med brskanjem preprosto postavljate vprašanja.</translation>
+<translation id="3117204675033805491">Crux LLC</translation>
+<translation id="5256674242010163046">Prikaži Crux v tem jeziku</translation>
+<translation id="569897634095159764">Internetne povezave ni mogoče vzpostaviti. Strežnik proxy zahteva preverjanje pristnosti.</translation>
+<translation id="1183436663903275677">Crux sprosti pomnilnik z neaktivnih zavihkov. Tako imajo aktivni zavihki in druge aplikacije več računalniških sredstev, Crux pa je še naprej hiter. Neaktivni zavihki znova postanejo aktivni, ko se vrnete nanje. <ph name="BEGIN_LINK"/>Preberite več o varčevanju s pomnilnikom<ph name="END_LINK"/></translation>
+<translation id="37982648192387092">Če ste pozabili geslo ali želite to nastavitev spremeniti, <ph name="SETTINGS_LINK"/> podatke iz Cruxa v računu</translation>
+<translation id="6496432428231122892">Prilagajanje in nadziranje Cruxa. Nastavite Crux kot privzeto možnost.</translation>
+<translation id="3006867070710912425">Poskrbite, da so gesla, zaznamki in zgodovina popolnoma sinhronizirani v vseh napravah tako, da Crux nastavite kot privzeti brskalnik.</translation>
+<translation id="5809516625706423866">Internetne povezave ni mogoče vzpostaviti. Koda napake HTTP je »401 Unauthorized«. Preverite konfiguracijo strežnika proxy.</translation>
+<translation id="4357233141939741487">S Cruxovim mehanizmom V8 pospešite delovanje spletnih mest, vendar je Crux zato nekoliko manj odporen proti napadom. Ta nastavitev je izklopljena.</translation>
+<translation id="189181393319017690">Če želite v računu Crux uporabljati in shranjevati podatke iz Cruxa, posodobite Crux</translation>
+<translation id="5824893331272123205">Tega podokna ni bilo mogoče naložiti. Poskusite znova.</translation>
+<translation id="7207456302801184289">Pozdravljeni v Cruxu</translation>
+<translation id="5871205389137001634">Kliknite, če želite zapreti slikovno iskanje</translation>
+<translation id="2841570169150499142">Crux je ugotovil, da ti elementi vsebujejo zlonamerno programsko opremo:</translation>
+<translation id="6317307691762511721">Crux redno preverja, ali so v brskalniku na voljo najvarnejše nastavitve Če boste morali kaj pregledati, vam bomo sporočili.</translation>
+<translation id="5895138241574237353">Znova zaženi</translation>
+<translation id="1693800346164681684">Gemini Enterprise v Cruxu</translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE"/> – Prijava v omrežje</translation>
+<translation id="5924017743176219022">Vzpostavljanje povezave z internetom …</translation>
+<translation id="5941711191222866238">Minimiziraj</translation>
+<translation id="6817360509700050713">Če želite dostopati do tega zaznamka in drugega v vseh napravah, se prijavite v Crux</translation>
+<translation id="8358992257552281597">Prilagodite Crux</translation>
+<translation id="5960071705175224773">Neznana aplikacija je spremenila vaše nastavitve</translation>
+<translation id="8185626977310596514">{COUNT,plural, =1{Organizacija samodejno zapre Crux, če ga ne uporabljate 1 minuto.}one{Organizacija samodejno zapre Crux, če ga ne uporabljate # minuto.}two{Organizacija samodejno zapre Crux, če ga ne uporabljate # minuti.}few{Organizacija samodejno zapre Crux, če ga ne uporabljate # minute.}other{Organizacija samodejno zapre Crux, če ga ne uporabljate # minut.}}</translation>
+<translation id="4824935505328440023">Posodobite Crux, če želite začeti sinhronizacijo</translation>
+<translation id="5990360079535151574">Z gumbom »Kontekstualna opravila« v orodni vrstici lahko znova odprete kontekstualna opravila in med brskanjem postavljate vprašanja</translation>
+<translation id="6003112304606738118">Prenašanje … Še <ph name="HOURS"/> h.</translation>
+<translation id="6009821354356307391">Zastavite podvprašanje</translation>
+<translation id="6040143037577758943">Zapri</translation>
+<translation id="4355316461031065576">Kar najbolje izkoristite spletno nakupovanje, ko v napravi <ph name="DEVICE_TYPE"/> uporabljate aplikacijo Crux</translation>
+<translation id="5111274909618141041">Zaradi zaščite podatkov dovolite Cruxu, da odstrani dovoljenja za spletna mesta, ki jih nedavno niste obiskali. Prikazovanje obvestil se ne ustavi.</translation>
+<translation id="6108870085013051624">&amp;Odpri v Cruxu</translation>
+<translation id="6069027071882229820">Kopiraj kot sliko</translation>
+<translation id="2227637324665471725">Razširitev <ph name="EXTENSION_NAME"/> je dodana v Crux</translation>
+<translation id="8544202331300175414">Prilagodite in nadzirajte Crux. Posodobitev je na voljo.</translation>
+<translation id="2384462470408036561">Vklopljeno • Crux ne more preveriti, od kod izvira ta razširitev</translation>
+<translation id="1801492385073796430">Vaš račun v Cruxu</translation>
+<translation id="683569473304300446">Omogočanje razširitve za prikaz zahtev za dostop v orodni vrstici Cruxa</translation>
+<translation id="1051724191135574918">Datoteka <ph name="FILE_NAME"/> je nevarna, zato jo je Crux blokiral.</translation>
+<translation id="4134877951993214073">Crux se bo kmalu zaprl in izbrisal bo podatke</translation>
+<translation id="6430838767149890437">Med profili v Cruxu lahko preklapljate tukaj</translation>
+<translation id="4812854662745242531">Če omogočite piškotke, jih bo Crux morda uporabil za vnaprejšnje nalaganje</translation>
+<translation id="6165508094623778733">Več o tem</translation>
+<translation id="2385148067273402682">Izbris podatkov iz Cruxa v računu</translation>
+<translation id="3595098593951803706">Ta datoteka je morda nevarna<ph name="LINE_BREAK"/>Crux lahko preveri ta prenos, če navedete geslo. Podatki o datoteki se pošljejo v Crux Varno brskanje, vsebina datoteke in geslo pa ostaneta v napravi.</translation>
+<translation id="6182736845697986886">Namestitev ni uspela zaradi notranje napake strežnika za posodobitve.</translation>
+<translation id="7160280630144873689">Preverite, ali ste v napravi <ph name="TARGET_DEVICE_NAME"/> prijavljeni v Crux, nato poskusite znova poslati.</translation>
+<translation id="7533261615376681547">Iščite in postavljajte vprašanja kjer koli, tudi če je Crux pomanjšan. Omogoča izvajanje Cruxa v ozadju.</translation>
+<translation id="3198092434501739035">Ta računalnik že ima novejšo različico Cruxa. Če programska oprema ne deluje, odstranite Crux in poskusite znova.</translation>
+<translation id="6674834343317525985">{0,plural, =0{Crux se bo zdaj znova zagnal}=1{Crux se bo znova zagnal čez eno sekundo}one{Crux se bo znova zagnal čez # sekundo}two{Crux se bo znova zagnal čez # sekundi}few{Crux se bo znova zagnal čez # sekunde}other{Crux se bo znova zagnal čez # sekund}}</translation>
+<translation id="1067668493276060947">Crux se bo posodobil, ko zaslon ne bo v uporabi</translation>
+<translation id="2118209887795867570">Crux potrebuje dovoljenje za dostop do shrambe za prenos datotek.</translation>
+<translation id="4671876370002336850">Preveri URL-je, tako da jih primerja s seznamom spletnih mest, ki niso varna, shranjenim v Cruxu.</translation>
+<translation id="3067121964085011295">Nastavi Crux kot privzeti brskalnik</translation>
+<translation id="6248988683584659830">Nastavitve iskanja</translation>
+<translation id="1069816456501198519">Z aplikacijo Crux v telefonu si zagotovite Googlove najboljše varnostne funkcije na poti</translation>
+<translation id="1493876212397696488">Se želite odjaviti iz Cruxa?</translation>
+<translation id="4080794466140282710">Ti zavihki porabljajo dodatna sredstva. Če želite izboljšati učinkovitost delovanja, pustite Cruxu, da jih spremeni v neaktivne.</translation>
+<translation id="8207615854604075814">Prilagajanje profila v Cruxu</translation>
+<translation id="4021463595247554288">Poimenujte profil v Cruxu</translation>
+<translation id="9183069048396182343">Z gumbom »Stransko podokno Iskanja Crux« v orodni vrstici lahko znova odprete stransko podokno Iskanja Crux in med brskanjem postavljate vprašanja</translation>
+<translation id="8225342855247269800">Razširitev želi, da se prijavite v Crux</translation>
+<translation id="3170512686800728745">Datoteka <ph name="FILE_NAME"/> je morda nevarna, zato jo je Crux blokiral.</translation>
+<translation id="3481381799804660597">Gumb »Podokno Iskanja Crux« v orodni vrstici ima novo ikono. Kliknite ga, če želite med brskanjem s podoknom Iskanja Crux postavljati vprašanja.</translation>
+<translation id="907289010412428759">Crux uporablja vašo kamero.</translation>
+<translation id="6808654310801743869">Poteka druga operacija v Cruxu. Poskusite znova pozneje.</translation>
+<translation id="4170089732624594017">Zdaj je Crux lažje uporabljati z Crux Računom in v računalnikih, ki so v skupni rabi.</translation>
+<translation id="3347140333536981335">Nastavite Crux kot privzeti brskalnik in si zagotovite preprost dostop do funkcij, ki jih poznate, so vam všeč in jim zaupate.</translation>
+<translation id="8478158719511672893">Bližnjica za Crux</translation>
+<translation id="8915717746157955154">Crux je blokiral ta prenos, ker se datoteka ne prenaša pogosto in je morda nevarna</translation>
+<translation id="8173573245876783365">Ali ste prepričani, da želite odstraniti Cruxa?</translation>
+<translation id="6375219077595103062">Dodajanje bližnjice do Upravitelja gesel</translation>
+<translation id="6388799252195623474">pomagaj mi pri tem</translation>
+<translation id="2787646371244561663">Če želite nadaljevati, se prijavite v Crux kot <ph name="EMAIL"/>. S tem zagotovite, da imate pravilnike organizacije.</translation>
+<translation id="7089673221097159302">Cruxov logotip na zaslonu računalnika.</translation>
+<translation id="6373767849825830651">Crux je spletni brskalnik, ki bliskovito odpira spletne strani in izvaja aplikacije. Je hiter, stabilen in preprost za uporabo. Z vgrajeno zaščito pred zlonamerno programsko opremo in lažnim predstavljanjem je brskanje po spletu varno.</translation>
+<translation id="763463904949686878">Če želite poskrbeti, da boste v računu Crux vedno lahko uporabljali in shranjevali podatke Cruxa, potrdite, da ste to vi</translation>
+<translation id="7012466031058111855">Crux se izvaja hitreje, funkcije, ki uporabljajo JavaScript, pa bi morale delovati, kot je predvideno</translation>
+<translation id="6436260184216827876">Slikovno iskanje ni na voljo. Poskusite znova pozneje.</translation>
+<translation id="2139300032719313227">Vnovičen zagon sistema Chrome OS</translation>
+<translation id="583950576441619149">Crux vnaprej naloži še več strani, ki jih boste verjetno obiskali, da se ob obisku naložijo še hitreje</translation>
+<translation id="4657587172725940276">Prenesite Crux v telefon, če želite spremljati cene in prejemati opozorila, ko se cena zniža na katerem koli spletnem mestu</translation>
+<translation id="4076494832259847294">Izklopljeno • Crux ne more preveriti, od kod izvira ta razširitev</translation>
+<translation id="6194743976785011691">Pozdravljeni v profilih za Crux</translation>
+<translation id="8281717372265672890">Ko boste naslednjič odprli Crux v napravi <ph name="DEVICE_TYPE"/>, bo prikazan poziv za uporabo skupin zavihkov.</translation>
+<translation id="8256664954817526867">Odstranitev računa iz Cruxa</translation>
+<translation id="8152914866290888470">Določa tudi, katera stran je prikazana, ko zaženete Crux.</translation>
+<translation id="648319183876919572">Izboljšano varno brskanje vas še bolje varuje pred nevarnimi spletnimi mesti in prenosi</translation>
+<translation id="3930719200159509384">Odstranitev Cruxa</translation>
+<translation id="7592219126930053442">Bližnjice, odprte v Cruxu</translation>
+<translation id="786036475668985451">Vaša organizacija zapre Crux, če se ne uporablja <ph name="TIMEOUT_DURATION"/>. Podatki brskanja so bili izbrisani. To lahko vključuje zgodovino, samodejno izpolnjene podatke in prenose.</translation>
+<translation id="5305887575972213089">Vsak profil ima svoje podatke v Cruxu, kot so zaznamki, zgodovina, gesla in drugo.</translation>
+<translation id="6556755379298048869">Iščite z bližnjičnimi tipkami.</translation>
+<translation id="5314804765075972098">Preberite več o tem, <ph name="BEGIN_LINK"/>kako Crux zagotavlja zasebnost vaših podatkov<ph name="END_LINK"/></translation>
+<translation id="6606063247777771162">Spremembe te nastavitve bodo uveljavljene, ko se bo Crux znova zagnal.</translation>
+<translation id="5833064835611964498">Razširitve lahko upravljate tako, da v glavnem meniju Cruxa kliknete »Razširitve«.</translation>
+<translation id="5156238302907107418">Če si želite ogledati gesla v drugem profilu za Crux, lahko preklopite</translation>
+<translation id="6842502477154349979">Uporabite aplikacijo Crux, da bodo najboljša orodja z umetno inteligenco vedno pri roki</translation>
+<translation id="758759243175591209">Crux zaradi odpravljanja napak pri črkovanju Googlu pošlje besedilo, ki ga vnesete v besedilna polja</translation>
+<translation id="5938103172960053581">Odprite nastavitve obvestil v Cruxu</translation>
+<translation id="6600016381025017075">Poiščite kar koli na tej strani</translation>
+<translation id="2601438189618122775">Spremembe bodo začele veljati ob naslednjem zagonu Cruxa.</translation>
+<translation id="3747021031001574118">Crux se zdaj zažene, ko se zažene Windows, tako da lahko takoj začnete brskati. To lahko izklopite v nastavitvah.</translation>
+<translation id="7020571962707580945">Nadaljujte, kjer ste končali: Crux je obnovil zavihke iz zadnje seje. To lahko izklopite v</translation>
+<translation id="6308875059490397395">Crux potrebuje dovoljenje za dostop do fotoaparata zaradi ustvarjanja tridimenzionalnega zemljevida okolice.</translation>
+<translation id="671098376544609914">Če v računu Crux shranite tudi zaznamke, lahko v Cruxu spremljate cene izdelkov in prejmete obvestilo, ko se cena zniža</translation>
+<translation id="6676384891291319759">Dostop do interneta</translation>
+<translation id="1363996462118479832">Chrome OS ni mogel sinhronizirati podatkov zaradi napake pri prijavi.</translation>
+<translation id="2212597491862278062">Odstrani podatke te aplikacije iz Cruxa</translation>
+<translation id="3623535459613448597">Crux potrebuje dovoljenje za mikrofon za to spletno mesto.</translation>
+<translation id="6712881677154121168">Napaka pri prenosu: <ph name="DOWNLOAD_ERROR"/>.</translation>
+<translation id="4986910339988424658">Vašega profila ni mogoče uporabiti, ker je iz novejše različice Cruxa.
+
+Nekatere funkcije morda ne bodo na voljo. Določite drug imenik profila ali uporabite novejšo različico Cruxa.</translation>
+<translation id="3438328722637131805">Če želite uporabljati osebno prilagajanje in druge funkcije, vključite Crux v dejavnost v spletu in aplikacijah ter povezane Googlove storitve</translation>
+<translation id="7379721615457107459">Crux je že nameščen za vse uporabnike v računalniku.</translation>
+<translation id="7473499803734736867">Če želite dostopati do zaznamkov in drugega v vseh napravah, se prijavite v Crux. Ta zaznamek bo po prijavi shranjen v računu Crux.</translation>
+<translation id="674891594898436429">Opustitev aktivnega iskanja na tem zavihku</translation>
+<translation id="6378975371608323412">S Cruxovim mehanizmom V8 pospešite delovanje spletnih mest, vendar je Crux zato nekoliko manj odporen proti napadom. Ta nastavitev je vklopljena.</translation>
+<translation id="679033889281266671">{count,plural, =1{Nekateri podatki v Cruxu še niso shranjeni v računu Crux. Počakajte nekaj minut, preden se odjavite. Če se odjavite zdaj, bodo ti podatki (1 element) izbrisani.}one{Nekateri podatki v Cruxu še niso shranjeni v računu Crux. Počakajte nekaj minut, preden se odjavite. Če se odjavite zdaj, bodo ti podatki ({count} element) izbrisani.}two{Nekateri podatki v Cruxu še niso shranjeni v računu Crux. Počakajte nekaj minut, preden se odjavite. Če se odjavite zdaj, bodo ti podatki ({count} elementa) izbrisani.}few{Nekateri podatki v Cruxu še niso shranjeni v računu Crux. Počakajte nekaj minut, preden se odjavite. Če se odjavite zdaj, bodo ti podatki ({count} elementi) izbrisani.}other{Nekateri podatki v Cruxu še niso shranjeni v računu Crux. Počakajte nekaj minut, preden se odjavite. Če se odjavite zdaj, bodo ti podatki ({count} elementov) izbrisani.}}</translation>
+<translation id="1834162840669143355">Crux priporoča, da pregledate to datoteko, saj je morda nevarna.</translation>
+<translation id="1547295885616600893">Chrome OS omogoča dodatna <ph name="BEGIN_LINK_CROS_OSS"/>odprtokodna programska oprema<ph name="END_LINK_CROS_OSS"/>.</translation>
+<translation id="6804256634866838775">Opustitev aktivnega iskanja</translation>
+<translation id="6831043979455480757">Prevedi</translation>
+<translation id="2383653183216139682">Crux vam sporoči, ali so gesla ogrožena</translation>
+<translation id="684888714667046800">Internetne povezave ni mogoče vzpostaviti. Če uporabljate požarni zid, poskrbite, da je <ph name="PRODUCT_EXE_NAME"/> na seznamu dovoljenih.</translation>
+<translation id="2041672161284699854">Crux – <ph name="PAGE_TITLE"/></translation>
+<translation id="6859580922007887573">Pritisnite tabulatorko za nadaljevanje</translation>
+<translation id="6862030660799253820">Iščite to sliko s slikovnim iskanjem</translation>
+<translation id="6869568587896659271">Preprost dostop do spletnih mest pod naslovno vrstico</translation>
+<translation id="5405147844803252873">Crux je ugotovil, da razširitev »<ph name="EXTENSION_NAME"/>« vsebuje zlonamerno programsko opremo.</translation>
+<translation id="6877155553248388166">spodnji desni kot območja za iskanje: desno <ph name="RIGHT"/> %, spodaj <ph name="BOTTOM"/> %</translation>
+<translation id="6896758677409633944">Kopiraj</translation>
+<translation id="6898028264630240901">Kontekstualna opravila lahko pripnete, da lahko med brskanjem postavljate vprašanja</translation>
+<translation id="582595091319072173">Nastavite Crux kot privzeti brskalnik in ga pripnite v opravilno vrstico</translation>
+<translation id="2420631585126106317">&amp;Upravljanje profilov v Cruxu</translation>
+<translation id="6995921847081718550">S tem dejanjem se bo zgodilo naslednje:
+          <ph name="LINE_BREAKS"/>
+            • ponastavljena bo začetna stran, stran »nov zavihek«, iskalnik in pripeti zavihki;
+            <ph name="LINE_BREAK"/>
+            • onemogočene bodo razširitve;
+            <ph name="LINE_BREAK"/>
+            • izbrisani bodo piškotki in drugi začasni podatki spletnih mest;
+            <ph name="LINE_BREAK"/>
+            • ponastavljene bodo bližnjice za Crux.
+            <ph name="LINE_BREAKS"/>
+            To ne bo vplivalo na zaznamke, zgodovino in shranjena gesla.</translation>
+<translation id="1595916616078249151">Gumb »Iskanje Crux v Chromu« v orodni vrstici ima novo ikono. Kliknite ga, če želite med brskanjem z Iskanjem Crux v Chromu postavljati vprašanja.</translation>
+<translation id="1297134553991087177">Dosegli ste omejitev Cruxa za toliko zaznamkov: <ph name="BOOKMARK_LIMIT"/>, zato nekateri zaznamki še niso bili shranjeni v računu Crux.
+
+Novih zaznamkov ni mogoče shraniti v račun, dokler nekaterih ne izbrišete. Če se odjavite zdaj, bodo neshranjeni zaznamki izbrisani.</translation>
+<translation id="6965382102122355670">V redu</translation>
+<translation id="3453763134178591239">Pogoji za Chrome OS</translation>
+<translation id="3451439421346807431">Vnesite geslo, če želite podatke iz Cruxa uporabljati in shranjevati v računu, <ph name="ACCOUNT_EMAIL"/></translation>
+<translation id="7011190694940573312">Namestitev ni uspela, ker ta različica operacijskega sistema ni podprta.</translation>
+<translation id="7024536598735240744">Napaka pri odpakiranju: <ph name="UNPACK_ERROR"/>.</translation>
+<translation id="3680469411214687266">{COUNT,plural, =1{Dodatna zaščita zahteva, da za uveljavitev posodobitve znova zaženete Crux. Izolirano okno se ne bo znova odprlo.}one{Dodatna zaščita zahteva, da za uveljavitev posodobitve znova zaženete Crux. # izolirano okno se ne bo znova odprlo.}two{Dodatna zaščita zahteva, da za uveljavitev posodobitve znova zaženete Crux. # izolirani okni se ne bosta znova odprli.}few{Dodatna zaščita zahteva, da za uveljavitev posodobitve znova zaženete Crux. # izolirana okna se ne bodo znova odprla.}other{Dodatna zaščita zahteva, da za uveljavitev posodobitve znova zaženete Crux. # izoliranih oken se ne bo znova odprlo.}}</translation>
+<translation id="5229075332967791874">Prilagodite si Crux</translation>
+<translation id="7047386856539490735">Ali so ti rezultati uporabni?</translation>
+<translation id="2632788232678949478">Posodobi Crux</translation>
+<translation id="620044288438451794">Če slika nima koristnega opisa, ga bo Crux poskušal zagotoviti. Opisi se ustvarijo tako, da se slike pošljejo Googlu.</translation>
+<translation id="8578675808075837805">Izkoristite prednosti umetne inteligence, ko v napravi <ph name="DEVICE_TYPE"/> uporabljate aplikacijo Crux</translation>
+<translation id="5330147913070376678">Z aplikacijo Crux v telefonu vzemite gesla, zavihke in drugo s seboj na pot</translation>
+<translation id="5966368554860795750">Prilagajanje različice Crux for Testing</translation>
+<translation id="4262002496323751341">Crux lahko uporabljate ob vsakem kliku povezav v sporočilih, dokumentih in drugih aplikacijah</translation>
+<translation id="8357651869992566596">Odstranitev razširitve <ph name="EXTENSION_NAME"/> iz Cruxa</translation>
+<translation id="1165113871743350134">Organizacija izbriše podatke v Cruxu, če se ne uporablja <ph name="TIMEOUT_DURATION"/>. To lahko vključuje zgodovino, samodejno izpolnjene podatke in prenose.</translation>
+<translation id="4860452758815957968">Crux potrebuje dovoljenje za fotoaparat za to spletno mesto.</translation>
+<translation id="6837470990961410732">Cruxa ni bilo mogoče zagnati. Poskusite znova.</translation>
+<translation id="7675210761093253941">Z Geminijem v Cruxu lahko vprašate kar koli, kjer koli ste</translation>
+<translation id="9131130106671567268">Crux naj ostane v vrstici Dock, da lahko kadar koli hitro dostopate do njega</translation>
+<translation id="3380646427969382238">Uporaba Cruxa ob vsakem kliku povezav v sporočilih, dokumentih in drugih aplikacijah</translation>
+<translation id="7216228761061470870">Če uporabljate slikovno iskanje v namiznem računalniku, se naslov strani, URL in vsebina, vključno s datotekami PDF, pošljejo v strežnik.</translation>
+<translation id="3066270262851770733">Upravitelj opravil – Crux</translation>
+<translation id="910468318539067171">Vprašajte o vsebini zunaj Cruxa, na primer o drugih aplikacijah ali datotekah</translation>
+<translation id="1212809426790916666">Uporabnik <ph name="EXISTING_USER"/> je že prijavljen. Če želite ločiti brskanje, se v Cruxu prijavite v svoj profil kot <ph name="USER_EMAIL_ADDRESS"/>. V vseh svojih napravah boste imeli na voljo tudi shranjene informacije in drugo.</translation>
+<translation id="2402156229305390984">Takoj začnite brskati: Crux se lahko zdaj zažene, ko se zažene Windows.</translation>
+<translation id="7274695763216404502">Pripeto. Slikovno iskanje lahko znova uporabite v orodni vrstici.</translation>
+<translation id="7288567540154601580">Zavihki in razširitve</translation>
+<translation id="7892133827991119196">Z gumbom »Podokno Iskanja Crux« v orodni vrstici lahko znova odprete podokno Iskanja Crux in med brskanjem postavljate vprašanja</translation>
+<translation id="4218086793151925430">{NUM_EXTENSIONS,plural, =1{Crux priporoča, da jo odstranite}one{Crux priporoča, da jih odstranite}two{Crux priporoča, da jih odstranite}few{Crux priporoča, da jih odstranite}other{Crux priporoča, da jih odstranite}}</translation>
+<translation id="6987970746688758215">Če želite deliti sistemski zvok, odprite sistemske nastavitve in za Crux omogočite »Snemanje samo sistemskega zvoka«. Nato boste morali znova zagnati Crux.</translation>
+<translation id="7299899569525778554">Iskanje v namiznem računalniku</translation>
+<translation id="4658908623713004028">Posodabljanje Cruxa</translation>
+<translation id="1547193262256824486">Datoteka z nastavitvami je poškodovana ali neveljavna.
+
+Crux ne more obnoviti vaših nastavitev.</translation>
+<translation id="7324051657739063017">Kontekstualna opravila lahko znova odprete, da lahko med brskanjem postavljate vprašanja</translation>
+<translation id="9029090002961985915">Tu so shranjeni vaš splet, zaznamki in druge stvari v Cruxu.</translation>
+<translation id="1171005069628864221">Vaše šifrirane podatke lahko bere samo oseba, ki ima vaše geslo. Geslo ni poslano Googlu in ga Crux ne hrani. Če pozabite geslo ali želite to nastavitev spremeniti, morate <ph name="BEGIN_LINK"/>izbrisati podatke iz Cruxa v računu<ph name="END_LINK"/>.</translation>
+<translation id="6229732845676135070">Skrbnik sistema je Crux nastavil tako, da za dostop do <ph name="TARGET_URL_HOSTNAME"/> odpre brskalnik <ph name="ALTERNATIVE_BROWSER_NAME"/>.</translation>
+<translation id="7352651011704765696">Prišlo je do neznane težave</translation>
+<translation id="8049542766420458044">Če želite prejemati prihodnje posodobitve Cruxa, potrebujete macOS 13 ali novejšo različico. V tem računalniku je nameščen macOS 12.</translation>
+<translation id="7736294490148484313">Stransko podokno Iskanja Crux lahko znova odprete in med brskanjem postavljate vprašanja</translation>
+<translation id="5687787328574966849">Nedavno niste obiskali tega mesta. Crux je odstranil ti dovoljenji: <ph name="PERMISSION_1"/>, <ph name="PERMISSION_2"/>.</translation>
+<translation id="4410383827288645075">Prikaz Geminija v Cruxu v sistemski vrstici</translation>
+<translation id="7401687852903179959">Iščite ta videoposnetek s slikovnim iskanjem</translation>
+<translation id="1808338396913208317">Crux je zdaj privzeti brskalnik</translation>
+<translation id="2612934670834780563">Nadaljujte, kjer ste končali: Crux ob vsakem vnovičnem zagonu obnovi zavihke. Če želite to izklopiti, odprite</translation>
+<translation id="532607815474919937">Uvoz gesel v Crux</translation>
+<translation id="1761585261265723225">1. Kliknite <ph name="BUTTON_LABEL"/> spodaj
+2. V nastavitvah sistema Windows kliknite <ph name="BUTTON_2"/>
+3. Kliknite <ph name="BUTTON_3"/> v obvestilu sistema Windows, da Crux pripnete v opravilno vrstico za hitri dostop</translation>
+<translation id="3210923947245285042"><ph name="PAGE_TITLE"/> – različica Cruxa za razvijalce</translation>
+<translation id="7450541714075000668">Besedilo je kopirano.</translation>
+<translation id="447226621216490605">Če želite uporabljati mikrofon, omogočite Cruxu dostop v <ph name="BEGIN_LINK"/>sistemskih nastavitvah<ph name="END_LINK"/></translation>
+<translation id="1184276725997946023">Če želite prejemati prihodnje posodobitve Cruxa, potrebujete Windows 10 ali novejšega. V tem računalniku je nameščen Windows 7.</translation>
+<translation id="7735329973452233198">Želite znova zagnati Crux?</translation>
+<translation id="4166629185940773268">Ni mogoče namestiti iste različice Cruxa, ki se trenutno izvaja. Zaprite Crux in poskusite znova.</translation>
+<translation id="8185156733575346066">Opomnik: Najboljše od Googla v vašem žepu</translation>
+<translation id="4100765618359599718">Spletna mesta bodo verjetno delovala po pričakovanjih. Ko zaprete vsa Cruxova okna, boste odjavljeni z večine spletnih mest z izjemo računa Crux, če ste prijavljeni v Crux.</translation>
+<translation id="1758792904342559509">{0,plural, =1{Crux se bo znova zagnal čez eno minuto}one{Crux se bo znova zagnal čez # minuto}two{Crux se bo znova zagnal čez # minuti}few{Crux se bo znova zagnal čez # minute}other{Crux se bo znova zagnal čez # minut}}</translation>
+<translation id="7608961562954547798">Zaradi zaščite podatkov dovolite Cruxu, da odstrani dovoljenja za spletna mesta, ki jih nedavno niste obiskali.</translation>
+<translation id="6815963344553693451">Samodejni zagon Cruxa, da lahko takoj začnete brskati.</translation>
+<translation id="7583399374488819119">Namestitveni program za <ph name="COMPANY_NAME"/></translation>
+<translation id="240752840036045121">Crux uporablja vašo kamero in mikrofon.</translation>
+<translation id="8662954870618535834">Crux je pravkar postal še boljši</translation>
+<translation id="9195256687760306907">V Cruxu je zdaj na voljo več funkcij</translation>
+<translation id="7624307931717240213">Podatke uporabljamo za izboljšanje te storitve. Oglejte si pravilnik o zasebnosti in pogoje storitve.</translation>
+<translation id="7649070708921625228">Pomoč</translation>
+<translation id="222435847253721602">Prenos aplikacije Crux</translation>
+<translation id="7658239707568436148">Prekliči</translation>
+<translation id="4647578967650348657">Crux ni privzeti brskalnik</translation>
+<translation id="3867640643346811038">V vseh svojih napravah sinhronizirajte in prilagodite Crux</translation>
+<translation id="5582338528101584467">Posodobitev za Crux</translation>
+<translation id="8213702832408480829">Vaše delo je varno v Cruxu</translation>
+<translation id="7716950018788545737">Opravila so končana.</translation>
+<translation id="77283119132245232">Zagotavlja storitve sledenja sistema za <ph name="BROWSER_NAME"/>. Če je ta storitev onemogočena, sledi zmogljivosti, ki jih ustvari brskalnik, ne bodo vključevale sistemskih dogodkov, kot so preklapljanje konteksta in dogodki pripravljenih niti.</translation>
+<translation id="3521340416447706032">S tem bodo iz te naprave izbrisani podatki brskanja. Če želite pozneje prenesti podatke, se v Crux prijavite kot <ph name="USER_EMAIL"/>.</translation>
+<translation id="7747138024166251722">Namestitvenemu programu ni uspelo ustvariti začasnega imenika. Preverite, ali je na disku dovolj prostora in ali imate dovoljenje za namestitev programske opreme.</translation>
+<translation id="8117528049177682472">Ponastavitev Cruxa na privzete nastavitve</translation>
+<translation id="7121047801526009402">Zaradi zaščite vašega dela v Cruxu si bo organizacija lahko ogledala nekatere podatke ali jih upravljala, ko boste prijavljeni v Crux.</translation>
+<translation id="3276610354481400416">Nastavite Crux kot privzeti brskalnik in ga pripnite v opravilno vrstico</translation>
+<translation id="4382570135664581522">Pospešite Crux</translation>
+<translation id="2767100515127652226"><ph name="PAGE_TITLE"/> – delovna različica Cruxa</translation>
+<translation id="7580050617050789361">Zapiranje Iskanja Crux v stranskem podoknu</translation>
+<translation id="7400606738145418883">Nova ikona, ista bližnjica: Kliknite, če želite med brskanjem s podoknom Iskanja Crux postavljati vprašanja.</translation>
+<translation id="632953258329759353">Ljudem z dostopom do vašega internetnega prometa otežite ogled spletnih mest, ki jih obiskujete. Crux uporablja varno povezavo za iskanje naslova IP spletnega mesta v DNS-ju (imenskem sistemu domen).</translation>
+<translation id="7810005234485217901">Slikovno iskanje lahko pripnete za preprost dostop</translation>
+<translation id="7217801150029438680">Izberite, kaj želite deliti s Cruxom</translation>
+<translation id="6811064993536138646">Profil v Cruxu s tem računom že obstaja v tej napravi.</translation>
+<translation id="7845233973568007926">Hvala, ker ste se odločili za namestitev. Preden uporabite <ph name="BUNDLE_NAME"/>, morate znova zagnati računalnik.</translation>
+<translation id="540505484001754817">Iskalnik je bil spremenjen zunaj Cruxa. Crux ga je ponastavil na prvotno privzeto vrednost zaradi vaše zaščite. <ph name="LEARN_MORE_LINK"/></translation>
+<translation id="2706873055884297479">Prilagodite Crux, da bo videti drugače</translation>
+<translation id="1509718136025950421">Cruxa ni bilo mogoče posodobiti na najnovejšo različico, zato nimate novih funkcij in varnostnih popravkov.</translation>
+<translation id="7872446069773932638">Prenašanje … Še <ph name="SECONDS"/> s.</translation>
+<translation id="3310217471113173503">Če ste pozabili geslo ali želite to nastavitev spremeniti, <ph name="BEGIN_LINK"/>izbrišite podatke iz Cruxa v računu<ph name="END_LINK"/>.</translation>
+<translation id="4019952545950695775">Hitro odprite Geminija v Cruxu, ko ga potrebujete</translation>
+<translation id="1645137560757985801">Nastavite Crux kot privzeto možnost</translation>
+<translation id="9167317264877343570">Vnovično odpiranje Iskanja Crux v stranskem podoknu</translation>
+<translation id="2909928448914960636">Povezave, ki niso varne, Crux samodejno nadgradi na HTTPS, ko je to mogoče</translation>
+<translation id="153559728611319505">V Crux ste bili prijavljeni kot <ph name="USER_EMAIL_ADDRESS"/>. Pri vnovični prijavi uporabite isti račun.</translation>
+<translation id="1444625104085038432">Uporabnik <ph name="EXISTING_USER"/> je že prijavljen. Če želite ločiti brskanje, se v Cruxu prijavite v svoj profil kot <ph name="USER_EMAIL_ADDRESS"/>. V vseh svojih napravah boste imeli na voljo tudi zaznamke in drugo.</translation>
+<translation id="8069211414169027093">To je sekundarna namestitev Cruxa in ga ni mogoče nastaviti kot privzeti brskalnik.</translation>
+<translation id="6660353008817271699">Z aplikacijo Crux v napravi <ph name="DEVICE_TYPE"/> izkoristite najboljše, kar ponuja Crux</translation>
+<translation id="8004582292198964060">Brskalnik</translation>
+<translation id="8010081455002666927">Samodejno zaznavanje</translation>
+<translation id="1127924506542823716">Ko bo imel Crux dostop, vas bodo spletna mesta lahko pozvala k omogočanju dostopa.</translation>
+<translation id="3797872317111139164">Pripnite Crux v opravilno vrstico, da lahko kadar koli hitro dostopate do njega</translation>
+<translation id="80471789339884597">Hvala, ker ste se odločili za namestitev. Preden uporabite <ph name="BUNDLE_NAME"/>, morate znova zagnati vse brskalnike.</translation>
+<translation id="8054112667659782652">Vedno pokaži bližnjico za slikovno iskanje</translation>
+<translation id="8069447462453318634">Izberite »Pripni v orodno vrstico«</translation>
+<translation id="218328164404414238">Onemogoči Crux, ki se izvaja v ozadju za aplikacije</translation>
+<translation id="80790299200510644">Slikovno iskanje</translation>
+<translation id="8086881907087796310">Namestitev ni uspela, ker računalnik ne izpolnjuje najnižjih zahtev za strojno opremo.</translation>
+<translation id="8263061319795838019"><ph name="PAGE_TITLE"/> – Crux for Testing</translation>
+<translation id="4218539594875760406">Crux potrebuje dovoljenje za lokacijo za to spletno mesto.</translation>
+<translation id="4228600124583450846">Ko boste naslednjič odprli Crux v napravi <ph name="DEVICE_TYPE"/>, bo prikazan poziv za omogočanje opozoril o spremljanju cen.</translation>
+<translation id="7531839894252438075">Z aplikacijo Crux v telefonu prejemajte opozorila o znižanju cen izdelkov, ki vas zanimajo</translation>
+<translation id="8118331347066725040">Pošiljanje povratnih informacij za iskanje z Googlom Lens</translation>
+<translation id="4900833817701222908">Prilagodite Crux</translation>
+<translation id="5334309298019785904">Chrome OS ni mogel sinhronizirati podatkov, ker sinhronizacija ni na voljo za vašo domeno.</translation>
+<translation id="813913629614996137">Inicializiranje ...</translation>
+<translation id="4402993561566858533">Odprite Geminija v Cruxu z bližnjično tipko.</translation>
+<translation id="1081849497974110565">Dodatni pogoji storitve za Crux</translation>
+<translation id="6605249894512725647">Ta datoteka je nevarna, zato jo je Crux blokiral.</translation>
+<translation id="8177472873527554730">Vsebine na strani ni mogoče najti</translation>
+<translation id="494088114227491834">Vnesite geslo, če želite podatke iz Cruxa uporabljati in shranjevati v računu, <ph name="USER_EMAIL"/></translation>
+<translation id="912225951896594871">Podokno Iskanja Crux</translation>
+<translation id="820759916613250543">Iščite to sliko s slikovnim iskanjem</translation>
+<translation id="8221491193165283816">Obvestila običajno blokirate. Če želite dovoliti, da vas to spletno mesto obvešča, kliknite tukaj.</translation>
+<translation id="726572838046309756">Če želite uporabljati kamero, omogočite Cruxu dostop v <ph name="BEGIN_LINK"/>sistemskih nastavitvah<ph name="END_LINK"/>.</translation>
+<translation id="1845359491202956714">Crux ne more preveriti, od kod je ta razširitev, in morda ni varna. Odstranite jo iz Cruxa, da si ne bo mogla več ogledati vaših podatkov na obiskanih spletnih mestih, vključno z osebnimi podatki, in jih spreminjati.</translation>
+<translation id="196566376843249951">Če slika nima koristnega opisa, ga bo Crux poskušal zagotoviti. Opisi se ustvarijo tako, da se slike pošljejo Googlu. To lahko kadar koli izklopite v nastavitvah.</translation>
+<translation id="7179855736537212589">Se želite v Crux prijaviti v novem profilu?</translation>
+<translation id="2304457032343189168">Uporabnik <ph name="EXISTING_USER"/> je že prijavljen. Če želite ločiti brskanje, se v Cruxu prijavite v svoj profil kot <ph name="USER_EMAIL_ADDRESS"/>. Dostopali boste lahko tudi do gesel in drugega v <ph name="DEVICE"/>.</translation>
+<translation id="7511659263648640997">Prikaz Geminija v Cruxu v sistemski vrstici in vklop bližnjičnih tipk</translation>
+<translation id="9029210146665620374"><ph name="BEGIN_LINK"/>Crux vas opozori<ph name="END_LINK"/> glede spletnih mest in prenosov, ki niso varni</translation>
+<translation id="4752244248480989716">Nedavno niste obiskali tega mesta. Crux je odstranil to dovoljenje: <ph name="PERMISSION"/>.</translation>
+<translation id="8217638640779328830">Uporabite fotoaparat v aplikaciji Crux za iOS, da boste lahko nakupovali, prevajali in prepoznavali, kaj je prikazano</translation>
+<translation id="6508475422237902459">Koda QR za prijavo v Crux kot <ph name="USER_NAME"/></translation>
+<translation id="8313851650939857356">Napaka pri zagonu: <ph name="STARTUP_ERROR"/>.</translation>
+<translation id="2324414572138168747">Vaša organizacija zapre Crux, če se ne uporablja <ph name="TIMEOUT_DURATION"/>.</translation>
+<translation id="4476125605937770850">Uspelo je. S podoknom Iskanja Crux lahko med brskanjem preprosto postavljate vprašanja.</translation>
+<translation id="8321888067342493336">Shrani kot sliko</translation>
+<translation id="4516358071074712349">Uporabnik <ph name="USER_EMAIL_ADDRESS"/> je prej uporabljal Crux</translation>
+<translation id="1751190753648733707">Omogoči veščine v Cruxu</translation>
+<translation id="2021984248621183989">Posodobite Crux, če želite podatke v Cruxu še naprej uporabljati v računu Crux, <ph name="ACCOUNT_EMAIL"/></translation>
+<translation id="3225647001522065293">Če želite prejemati prihodnje posodobitve Cruxa, potrebujete Windows 10 ali novejšega. V tem računalniku je nameščen Windows 8.</translation>
+<translation id="8362914115861174987">Prevedi v jezik</translation>
+<translation id="8367705492654390392">Vprašajte kar koli</translation>
+<translation id="2306398787203214634">Če želite dostopati do gesel in drugega v vseh napravah, se prijavite v Crux. To geslo bo po prijavi shranjeno v računu Crux.</translation>
+<translation id="3114415548302012096">Nato boste morali znova zagnati Crux.</translation>
+<translation id="2790916299775928255">Stransko podokno Iskanja Crux</translation>
+<translation id="5097200488487372506">Crux priporoča, da jo odstranite. <ph name="BEGIN_LINK"/>Preberite več o podprtih razširitvah.<ph name="END_LINK"/></translation>
+<translation id="7532185781643580968">Razvijalec je preklical objavo te razširitve in morda ni varna. Odstranite jo iz Cruxa, da si ne bo mogla več ogledati vaših podatkov na obiskanih spletnih mestih, vključno z osebnimi podatki, in jih spreminjati.</translation>
+<translation id="3585092488454683150">Z gumbom »Iskanje Crux v stranskem podoknu« v orodni vrstici lahko znova odprete Iskanje Crux v stranskem podoknu in med brskanjem postavljate vprašanja</translation>
+<translation id="7547771267735584070">Crux mora preveriti vašo identiteto, preden bo mogoče nekatere podatke shraniti v račun Crux in jih uporabiti v vseh vaših napravah. Če se odjavite zdaj, bodo ti podatki izbrisani.</translation>
+<translation id="2782106589483521825">{0,plural, =1{Crux znova zaženite v enem dnevu}one{Crux znova zaženite v # dnevu}two{Crux znova zaženite v # dnevih}few{Crux znova zaženite v # dnevih}other{Crux znova zaženite v # dnevih}}</translation>
+<translation id="8438543370129609977">Če uporabljate slikovno iskanje, se naslov strani, URL in vsebina, vključno s datotekami PDF, pošljejo v strežnik. <ph name="LEARN_MORE"/></translation>
+<translation id="4301089336224471372">Preberite več o iskanju s slikovnim iskanjem v Cruxu</translation>
+<translation id="6640179766687772176">Arhiv namestitvenega programa je poškodovan ali neveljaven. Znova prenesite Crux.</translation>
+<translation id="6371109167565840790">Izbirno: Pomagajte izboljšati funkcije sistema Chrome OS in njegovo delovanje s samodejnim pošiljanjem diagnostičnih podatkov in podatkov o uporabi Googlu.</translation>
+<translation id="2032723599775757134">Če želite v računu Crux uporabljati in shranjevati podatke iz Cruxa, potrdite, da ste to vi</translation>
+<translation id="8920561129867483448">Pokaže pozive za prijavo v Crux</translation>
+<translation id="2097604701283463988">Crux je zastarel</translation>
+<translation id="5831474201592297003">Hvala, ker ste izbrali Crux kot privzeti brskalnik.</translation>
+<translation id="7677806737418964156">Vnovično odpiranje stranskega podokna Iskanja Crux</translation>
+<translation id="7294716516034844719">Crux lahko preveri gesla, če jih shranite</translation>
+<translation id="8525579356836940628">Namestitev je prekinjena</translation>
+<translation id="6806351597301285981">Z aplikacijo Crux v napravi <ph name="DEVICE_TYPE"/> vzemite gesla, zavihke in drugo s seboj na pot</translation>
+<translation id="8555465886620020932">Napaka storitve: <ph name="SERVICE_ERROR"/>.</translation>
+<translation id="7977161739724997456">Nekatere funkcije in razširitve Cruxa imajo bližnjice. Lahko jih znova vklopite.</translation>
+<translation id="8556420416730706394">Slikovno iskanje lahko pripnete za preprost dostop. Kliknite gumb za pripenjanje na vrhu stranskega podokna.</translation>
+<translation id="4217246192410813907">Uspelo je. Z Iskanjem Crux v stranskem podoknu lahko med brskanjem preprosto postavljate vprašanja</translation>
+<translation id="856656450041460113">Iskanje po seznamu jezikov</translation>
+<translation id="9155507251055730572">Podokno Iskanja Crux lahko pripnete in med brskanjem postavljate vprašanja</translation>
+<translation id="2808869957567409775">Crux upravlja več organizacij</translation>
+<translation id="899718691100921243">Copyright © <ph name="YEAR"/> Ustvarjalci Cruxa. Vse pravice pridržane.</translation>
+<translation id="2780543994625123896">Vnovično odpiranje načina umetne inteligence v Iskanju Crux</translation>
+<translation id="6832226979463648248">Zagon Cruxa …</translation>
+<translation id="8624541899164515475">Nastavitve, odpre se na novem zavihku.</translation>
+<translation id="5128665650717824082">Brskalnika Crux for Testing ni mogoče nastaviti kot privzetega brskalnika.</translation>
+<translation id="1821656077008069366">Iskanje s Cruxom kjer koli</translation>
+<translation id="897895272597281424">Gumb »Iskanje Crux v stranskem podoknu« v orodni vrstici ima novo ikono. Kliknite ga, če želite med brskanjem z Iskanjem Crux v stranskem podoknu postavljati vprašanja.</translation>
+<translation id="5899307464911882034">Določa tudi, katera stran je prikazana, ko zaženete Crux ali iščete v naslovni vrstici.</translation>
+<translation id="6008702122436445557">Če želite ta zavihek poslati v drugo napravo, se v njej prijavite v Crux</translation>
+<translation id="1666919796413715495">To je vaš Crux</translation>
+<translation id="8712637175834984815">Razumem</translation>
+<translation id="7619356255850387443">Se želite prijaviti v Crux?</translation>
+<translation id="8747073452963259673">spodnji levi kot območja za iskanje: levo <ph name="LEFT"/> %, spodaj <ph name="BOTTOM"/> %</translation>
+<translation id="878572486461146056">Napaka pri namestitvi: Skrbnik omrežja je uveljavil pravilnik skupine, ki preprečuje namestitev: <ph name="INSTALL_ERROR"/></translation>
+<translation id="8813277370772331957">Opomni me pozneje</translation>
+<translation id="8265938275543694079">Delite ta dokument z Geminijem v Cruxu, če želite hiter pregled in zastaviti dodatna vprašanja</translation>
+<translation id="7849002835873380237">Ali se želite prijaviti v Crux?</translation>
+<translation id="614883074655085163">Nastavi Crux kot privzeti brskalnik in ga pripni v opravilno vrstico</translation>
+<translation id="8826492472752484139">Kliknite »Upravitelj gesel«</translation>
+<translation id="6933858244219479645">Sistem Chrome OS</translation>
+<translation id="6483826255996406254">Ta jezik se uporablja za prikaz menijev, nastavitev, opozoril in drugega besedila v Cruxu</translation>
+<translation id="8862326446509486874">Nimate ustreznih pravic za namestitev na ravni sistema. Poskusite znova zagnati namestitveni program kot skrbnik.</translation>
+<translation id="5206144487674289206">Dodaj profil v Cruxu</translation>
+<translation id="4880713767341538607">ChromeOS ni mogel shraniti podatkov v Cruxu v račun Crux zaradi napake pri prijavi</translation>
+<translation id="4759482952678809019">Vaša organizacija zahteva, da se prijavite v Crux</translation>
+<translation id="4629069867170579958">Nova ikona, ista bližnjica: Kliknite, če želite med brskanjem z Iskanjem Crux v stranskem podoknu postavljati vprašanja.</translation>
+<translation id="609586544665936650">Crux zahteva Windows 10 različice 1809 ali novejšo.</translation>
+<translation id="2284352519701711013">Crux poskuša prikazati gesla. Če želite omogočiti to, vnesite geslo za Windows.</translation>
+<translation id="8997386590985330043">Crux ni več privzeti brskalnik. Želite Crux nastaviti kot privzeti brskalnik?</translation>
+<translation id="1552045472789847842">Cruxa ni mogoče posodobiti</translation>
+<translation id="8944232836376404813">S tem dejanjem se bo zgodilo naslednje:
+          <ph name="LINE_BREAKS"/>
+            • ponastavljena bo začetna stran, stran »nov zavihek«, iskalnik in pripeti zavihki;
+            <ph name="LINE_BREAK"/>
+            • onemogočene bodo razširitve;
+            <ph name="LINE_BREAK"/>
+            • izbrisani bodo piškotki in drugi začasni podatki spletnih mest.
+            <ph name="LINE_BREAKS"/>
+            To ne bo vplivalo na zaznamke, zgodovino in shranjena gesla.</translation>
+<translation id="2801464230465557773">Prikaz bližnjic do spletnih mest v Cruxu</translation>
+<translation id="2122488017109626826">Logotip za Crux Enterprise</translation>
+<translation id="1534505076131321168">Vzemite Googlovo varnost s sabo na pot z aplikacijo Crux v napravi <ph name="DEVICE_TYPE"/></translation>
+<translation id="2727505787992113202">Cruxa ni mogoče zagnati, ker je prišlo do težave pri odpiranju profila. Poskusite znova zagnati Crux.</translation>
+<translation id="7772645910500534018">za iskanje s Cruxom ali prilagajanje v <ph name="BEGIN_LINK"/>nastavitvah<ph name="END_LINK"/></translation>
+<translation id="3424657754843264466">Upravljanje profilov v Cruxu</translation>
+<translation id="5121965267138854306">S tipkovnico se pomikajte med Geminijem v Cruxu in odprtim zavihkom.</translation>
+<translation id="9018218886431812662">Namestitev je dokončana</translation>
+<translation id="6790630505689188859">Prijava v Crux</translation>
+<translation id="7428750281620987416">Prikaz iskanja s Cruxom v menijski vrstici sistema macOS in vklop bližnjičnih tipk</translation>
+<translation id="7207058799394664785">Crux je blokiral ta prenos, ker arhivska datoteka vsebuje druge datoteke, ki morda skrivajo zlonamerno programsko opremo</translation>
+<translation id="9071464065326672210">Poskrbite, da so gesla, zaznamki in zgodovina popolnoma sinhronizirani v vseh napravah. Posodobite privzeti brskalnik na Crux in preprosto dostopajte do funkcij, ki jih poznate in so vam všeč. Crux bo pripet v opravilno vrstico za hitri dostop.</translation>
+<translation id="3405652821614207375">Z aplikacijo Crux v telefonu uporabljajte Googlova najboljša orodja z umetno inteligenco</translation>
+<translation id="4271080838277755368">Če želite dostopati do gesel in drugega v napravi <ph name="DEVICE"/>, se prijavite v Crux</translation>
+<translation id="6444243809109728141">Prijavite se v Crux, ko se prijavite v druge Googlove storitve</translation>
+<translation id="4548206306913630058">Uspelo je. Z načinom umetne inteligence v Iskanju Crux lahko med brskanjem preprosto postavljate vprašanja</translation>
+<translation id="8262226452007282554">Nova ikona, ista bližnjica: Kliknite, če želite med brskanjem z Iskanjem Crux v Chromu postavljati vprašanja.</translation>
+<translation id="5380635954763042156">Crux se je samodejno zaprl</translation>
+<translation id="212765011900947971">Crux je zastarel</translation>
+<translation id="3487988176066975443">{0,plural, =1{Crux se bo znova zagnal čez eno uro}one{Crux se bo znova zagnal čez # uro}two{Crux se bo znova zagnal čez # uri}few{Crux se bo znova zagnal čez # ure}other{Crux se bo znova zagnal čez # ur}}</translation>
+<translation id="9106236359747881194">Izberite besedilo, če želite iskati</translation>
+<translation id="4366658431343514749">Če želite prejemati prihodnje posodobitve Cruxa, potrebujete Windows 10 ali novejšega. V tem računalniku je nameščen Windows 8.1.</translation>
+<translation id="6241959296949025810">Odpiranje povezave na novem &amp;zavihku v Cruxu</translation>
+<translation id="911206726377975832">Ali želite izbrisati tudi podatke brskanja?</translation>
+<translation id="9118146721060781133">Gumb »Kontekstualna opravila« v orodni vrstici ima novo ikono. Kliknite ga, če želite med brskanjem s kontekstualnimi opravili postavljati vprašanja.</translation>
+<translation id="9134482777260927479">Pomoč za domačo nalogo</translation>
+<translation id="9148058034647219655">Zapri</translation>
+<translation id="773556065202272780">Nadaljujte, kjer ste končali: Crux lahko ob vsakem vnovičnem zagonu obnovi zavihke. Če želite to vklopiti, odprite</translation>
+<translation id="6201395775999039176">Skrbnik sistema je Crux nastavil tako, da za dostop do <ph name="TARGET_URL_HOSTNAME"/> odpre drug brskalnik.</translation>
+<translation id="7902365066753170041">Znova zaženite, če želite posodobiti &amp;Crux</translation>
+<translation id="912985140215554233">Crux (mDNS-In)</translation>
+<translation id="6650324781509462315">Prilagodite si Crux</translation>
+<translation id="8122328278525766081">Crux morda ne bo deloval pravilno, ker ni več podprt v sistemu Windows XP ali Windows Vista</translation>
+<translation id="1681505509647072868">Z aplikacijo Crux izkoristite Googlove najboljše varnostne funkcije na poti.</translation>
+<translation id="945522503751344254">Pošiljanje povratnih informacij</translation>
+<translation id="7954487073092891053">Kdo uporablja Crux?</translation>
+<translation id="6402999366637906358">Prejmite Cruxovo najmočnejšo varnost</translation>
+<translation id="983803489796659991">Namestitev ni uspela, ker strežnik za posodobitve nima podatkov o zgoščeni vrednosti za aplikacijo.</translation>
+<translation id="7530396117968735009">Uporaba Cruxa brez računa</translation>
+<translation id="8992261409816268381">Ustvarjalci Cruxa</translation>
+<translation id="989970834842471429">Izberite besedilo ali sliko za iskanje s slikovnim iskanjem</translation>
+<translation id="3848797572637585360">Če želite uporabljati lokacijo, omogočite Cruxu dostop v <ph name="BEGIN_LINK"/>sistemskih nastavitvah<ph name="END_LINK"/></translation>
+<translation id="137466361146087520">Google Chrome Beta</translation>
+<translation id="7535429826459677826">Google Chrome Dev</translation>
+<translation id="432091383087229903">Namestitev ni uspela zaradi nenavedene napake. Znova prenesite Crux.</translation>
+<translation id="3103771219143588675">Razširitve, aplikacije in teme iz neznanih virov lahko škodujejo napravi. Crux priporoča, da jih namestite samo iz <ph name="IDS_EXTENSION_WEB_STORE_TITLE"/></translation>
+<translation id="5840822070878669614">Odpiranje Spletne trgovine Crux</translation>
+<translation id="7926397777641667295">Ta razširitev krši pravilnik spletne trgovine in morda ni varna. Odstranite jo iz Crux, da ne bo mogla več videti in spreminjati vaših podatkov na spletnih mestih, ki jih obiščete, vključno z vašimi osebnimi podatki.</translation>
+<translation id="4152202166413768276">Opozorilo: brskalnik Crux ne more preprečiti, da bi vtičniki beležili zgodovino vašega brskanja. Če želite ta vtičnik v načinu brez beleženja zgodovine onemogočiti, odznačite to možnost.</translation>
+<translation id="1597644283424213237">Zaradi večje varnosti smo v Cruxu onemogočili nekatere razširitve, ki niso navedene v storitvi <ph name="IDS_EXTENSION_WEB_STORE_TITLE"/> in so bile morda dodane brez vaše vednosti.</translation>
+<translation id="3025204128973337784">Zaradi večje varnosti smo v Cruxu onemogočili razširitve, ki niso navedene v storitvi <ph name="IDS_EXTENSION_WEB_STORE_TITLE"/> in so bile morda dodane brez vaše vednosti.</translation>
+<translation id="4624945300945265642">Odpri povezavo v Cruxovem oknu brez bele&amp;ženja zgodovine</translation>
+<translation id="1069969567644851798">Odpri povezavo v zasebnem oknu brskalnika Crux &amp;</translation>
+<translation id="3972067714525711875">Odpri povezavo v Cruxovem oknu brez bele&amp;ženja zgodovine</translation>
+<translation id="8274659559228306809">{COUNT,plural, =0{Na voljo je nova posodobitev za Crux, ki bo nameščena, takoj ko ga znova zaženete.}=1{Na voljo je nova posodobitev za Crux, ki bo nameščena, takoj ko ga znova zaženete. Okno brez beleženja zgodovine se ne bo znova odprlo.}one{Na voljo je nova posodobitev za Crux, ki bo nameščena, takoj ko ga znova zaženete. # okno brez beleženja zgodovine se ne bo znova odprlo.}two{Na voljo je nova posodobitev za Crux, ki bo nameščena, takoj ko ga znova zaženete. # okni brez beleženja zgodovine se ne bosta znova odprli.}few{Na voljo je nova posodobitev za Crux, ki bo nameščena, takoj ko ga znova zaženete. # okna brez beleženja zgodovine se ne bodo znova odprla.}other{Na voljo je nova posodobitev za Crux, ki bo nameščena, takoj ko ga znova zaženete. # oken brez beleženja zgodovine se ne bo znova odprlo.}}</translation>
+<translation id="6907664471612581860">{COUNT, plural,
+          =1 {Na voljo je nova posodobitev za Crux, ki bo uporabljena takoj, ko znova zaženete brskalnik. Odprto je eno zasebno ali izolirano okno. Po ponovnem zagonu se ne bo znova odprlo.}
+          two {Na voljo je nova posodobitev za Crux, ki bo uporabljena takoj, ko znova zaženete brskalnik. Odprti sta # zasebni in izolirani okni v vseh profilih. Po ponovnem zagonu se ne bosta znova odprli.}
+          few {Na voljo je nova posodobitev za Crux, ki bo uporabljena takoj, ko znova zaženete brskalnik. Odprta so # zasebna in izolirana okna v vseh profilih. Po ponovnem zagonu se ne bodo znova odprla.}
+          other {Na voljo je nova posodobitev za Crux, ki bo uporabljena takoj, ko znova zaženete brskalnik. Odprtih je # zasebnih in izoliranih oken v vseh profilih. Po ponovnem zagonu se ne bodo znova odprla.}}</translation>
+<translation id="8837822362959773279">To vam bo omogočilo deljenje vsebine iz Crux v vaše lokalne naprave, kot so televizor ali zvočnik.</translation>
+<translation id="9049838465812553812">{COUNT,plural, =0{Skrbnik prosi, da za uveljavitev te posodobitve znova zaženete Crux.}=1{Skrbnik prosi, da za uveljavitev te posodobitve znova zaženete Crux. Okno brez beleženja zgodovine se ne bo znova odprlo.}one{Skrbnik prosi, da za uveljavitev te posodobitve znova zaženete Crux. # okno brez beleženja zgodovine se ne bo znova odprlo.}two{Skrbnik prosi, da za uveljavitev te posodobitve znova zaženete Crux. # okni brez beleženja zgodovine se ne bosta znova odprli.}few{Skrbnik prosi, da za uveljavitev te posodobitve znova zaženete Crux. # okna brez beleženja zgodovine se ne bodo znova odprla.}other{Skrbnik prosi, da za uveljavitev te posodobitve znova zaženete Crux. # oken brez beleženja zgodovine se ne bo znova odprlo.}}</translation>
+<translation id="8180011569964671600">{COUNT, plural,
+              =1 {Skrbnik zahteva, da za uporabo te posodobitve znova zaženete Crux. Odprto je eno zasebno ali izolirano okno. Po ponovnem zagonu se ne bo znova odprlo.}
+              two {Skrbnik zahteva, da za uporabo te posodobitve znova zaženete Crux. Odprti sta # zasebni in izolirani okni v vseh profilih. Po ponovnem zagonu se ne bosta znova odprli.}
+              few {Skrbnik zahteva, da za uporabo te posodobitve znova zaženete Crux. Odprta so # zasebna in izolirana okna v vseh profilih. Po ponovnem zagonu se ne bodo znova odprla.}
+              other {Skrbnik zahteva, da za uporabo te posodobitve znova zaženete Crux. Odprtih je # zasebnih in izoliranih oken v vseh profilih. Po ponovnem zagonu se ne bodo znova odprla.}}</translation>
+<translation id="8679034930321206107">{COUNT,plural, =0{Skrbnik zahteva, da za uveljavitev te posodobitve znova zaženete Crux.}=1{Skrbnik zahteva, da za uveljavitev te posodobitve znova zaženete Crux. Okno brez beleženja zgodovine se ne bo znova odprlo.}one{Skrbnik zahteva, da za uveljavitev te posodobitve znova zaženete Crux. # okno brez beleženja zgodovine se ne bo znova odprlo.}two{Skrbnik zahteva, da za uveljavitev te posodobitve znova zaženete Crux. # okni brez beleženja zgodovine se ne bosta znova odprli.}few{Skrbnik zahteva, da za uveljavitev te posodobitve znova zaženete Crux. # okna brez beleženja zgodovine se ne bodo znova odprla.}other{Skrbnik zahteva, da za uveljavitev te posodobitve znova zaženete Crux. # oken brez beleženja zgodovine se ne bo znova odprlo.}}</translation>
+<translation id="6251547029273596789">{COUNT, plural,
+              =1 {Skrbnik zahteva, da za uporabo posodobitve znova zaženete Crux. Odprto je eno zasebno ali izolirano okno. Po ponovnem zagonu se ne bo znova odprlo.}
+              two {Skrbnik zahteva, da za uporabo posodobitve znova zaženete Crux. Odprti sta # zasebni in izolirani okni v vseh profilih. Po ponovnem zagonu se ne bosta znova odprli.}
+              few {Skrbnik zahteva, da za uporabo posodobitve znova zaženete Crux. Odprta so # zasebna in izolirana okna v vseh profilih. Po ponovnem zagonu se ne bodo znova odprla.}
+              other {Skrbnik zahteva, da za uporabo posodobitve znova zaženete Crux. Odprtih je # zasebnih in izoliranih oken v vseh profilih. Po ponovnem zagonu se ne bodo znova odprla.}}</translation>
+<translation id="506548151655231405">{COUNT, plural,
+              =0 {Napredna zaščita zahteva, da za uporabo posodobitve ponovno zaženete Crux}
+              =1 {Napredna zaščita zahteva, da za uporabo posodobitve ponovno zaženete Crux. Vaše zasebno okno se ne odpre ponovno.}
+              other {Napredna zaščita zahteva, da za uporabo posodobitve ponovno zaženete Crux. Vaša # Zasebna okna se ne odprejo ponovno.}}</translation>
+<translation id="2881973634288979810">{COUNT, plural,
+              =1 {Napredna zaščita zahteva, da za uporabo posodobitve znova zaženete Crux. Odprto je eno zasebno ali izolirano okno. Po ponovnem zagonu se ne bo znova odprlo.}
+              two {Napredna zaščita zahteva, da za uporabo posodobitve znova zaženete Crux. Odprti sta # zasebni in izolirani okni v vseh profilih. Po ponovnem zagonu se ne bosta znova odprli.}
+              few {Napredna zaščita zahteva, da za uporabo posodobitve znova zaženete Crux. Odprta so # zasebna in izolirana okna v vseh profilih. Po ponovnem zagonu se ne bodo znova odprla.}
+              other {Napredna zaščita zahteva, da za uporabo posodobitve znova zaženete Crux. Odprtih je # zasebnih in izoliranih oken v vseh profilih. Po ponovnem zagonu se ne bodo znova odprla.}}</translation>
+<translation id="5749154344207139683">Pomagajte nam izboljšati storitev Private z izpolnitvijo te 1-minutne ankete.</translation>
+<translation id="5370563329723733306">Ko v naslovno vrstico ali iskalno polje vtipkate besedilo, Crux vneseno besedilo pošlje vašemu privzetemu iskalniku, da tako dobi boljše predloge. Ta funkcija je v zasebnem načinu izključena.</translation>
+<translation id="9119453856746216377">Crux Private</translation>
+<translation id="3719241243997646763">Ko brskate v zasebnem načinu, vas Crux opozori pred nalaganjem spletnega mesta prek nezanesljive povezave.</translation>
+</translationbundle>

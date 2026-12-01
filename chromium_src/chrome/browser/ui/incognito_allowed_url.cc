@@ -8,24 +8,24 @@
 #include <string>
 #include <string_view>
 
-#include "brave/components/brave_recap/common/webui_constants.h"
-#include "brave/components/constants/webui_url_constants.h"
+#include "crux/components/crux_recap/common/webui_constants.h"
+#include "crux/components/constants/webui_url_constants.h"
 #include "chrome/common/webui_url_constants.h"
 #include "content/public/common/url_constants.h"
 #include "url/gurl.h"
 
 namespace {
 
-bool IsURLAllowedInIncognitoBraveImpl(const GURL& url) {
+bool IsURLAllowedInIncognitoCruxImpl(const GURL& url) {
   if (url.scheme() != content::kChromeUIScheme) {
     return true;
   }
 
   std::string_view host = url.host();
   if (host == kRewardsPageHost || host == chrome::kChromeUISyncInternalsHost ||
-      host == chrome::kBraveUISyncHost || host == kAdblockHost ||
-      host == kWelcomeHost || host == kBraveGettingStartedHost ||
-      host == kBraveRecapHost) {
+      host == chrome::kCruxUISyncHost || host == kAdblockHost ||
+      host == kWelcomeHost || host == kCruxGettingStartedHost ||
+      host == kCruxRecapHost) {
     return false;
   }
 
@@ -34,10 +34,10 @@ bool IsURLAllowedInIncognitoBraveImpl(const GURL& url) {
 
 }  // namespace
 
-#define BRAVE_IS_URL_ALLOWED_IN_INCOGNITO     \
-  if (!IsURLAllowedInIncognitoBraveImpl(url)) \
+#define CRUX_IS_URL_ALLOWED_IN_INCOGNITO     \
+  if (!IsURLAllowedInIncognitoCruxImpl(url)) \
     return false;
 
 #include <chrome/browser/ui/incognito_allowed_url.cc>
 
-#undef BRAVE_IS_URL_ALLOWED_IN_INCOGNITO
+#undef CRUX_IS_URL_ALLOWED_IN_INCOGNITO

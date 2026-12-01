@@ -3,7 +3,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/build/config.gni")
+import("//crux/build/config.gni")
 import("//build/linux/extract_symbols.gni")
 
 if (should_generate_symbols) {
@@ -12,12 +12,12 @@ if (should_generate_symbols) {
     # See chrome/updater/mac:syms
     dump_syms =
         "//third_party/breakpad:dump_syms($host_system_allocator_toolchain)"
-    symbols_dir = "$brave_dist_dir/$brave_product_name.breakpad.syms"
+    symbols_dir = "$crux_dist_dir/$crux_product_name.breakpad.syms"
     outputs = [ symbols_dir ]
 
-    start = [ brave_product_name ]
+    start = [ crux_product_name ]
 
-    script = "//brave/tools/posix/generate_breakpad_symbols.py"
+    script = "//crux/tools/posix/generate_breakpad_symbols.py"
     args = [
       "--symbols-dir=" + rebase_path(symbols_dir),
       "--jobs=16",
@@ -31,7 +31,7 @@ if (should_generate_symbols) {
     ]
 
     deps = [
-      "//chrome",  # To be sure brave executable is ready now
+      "//chrome",  # To be sure crux executable is ready now
       dump_syms,
     ]
   }
@@ -42,7 +42,7 @@ if (should_generate_symbols) {
 
 group("symbol_dist_resources") {
   public_deps = [
-    ":brave_symbols",
+    ":crux_symbols",
     ":generate_breakpad_symbols",
   ]
 }
@@ -50,15 +50,15 @@ group("symbol_dist_resources") {
 group("dist_resources") {
 }
 
-extract_symbols("brave_symbols") {
-  binary = "$brave_dist_dir/$brave_product_name"
+extract_symbols("crux_symbols") {
+  binary = "$crux_dist_dir/$crux_product_name"
 
   if (current_cpu == "x86") {
     # Use "ia32" instead of "x86" for GYP compat.
-    symbol_file = "$root_out_dir/$brave_product_name.breakpad.ia32"
+    symbol_file = "$root_out_dir/$crux_product_name.breakpad.ia32"
   } else {
-    symbol_file = "$root_out_dir/$brave_product_name.breakpad.$current_cpu"
+    symbol_file = "$root_out_dir/$crux_product_name.breakpad.$current_cpu"
   }
 
-  deps = [ "//brave:brave_dist_resources" ]
+  deps = [ "//crux:crux_dist_resources" ]
 }

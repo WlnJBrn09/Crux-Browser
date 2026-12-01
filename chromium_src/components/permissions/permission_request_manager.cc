@@ -13,15 +13,15 @@
 
 #include "base/check.h"
 #include "base/check_is_test.h"
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
 #include "components/permissions/permission_request.h"
 #include "components/permissions/permission_request_queue.h"
 #include "components/permissions/request_type.h"
 #include "content/public/browser/web_contents.h"
 #include "url/origin.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-#include "brave/components/brave_wallet/browser/permission_utils.h"
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+#include "crux/components/crux_wallet/browser/permission_utils.h"
 #endif
 
 namespace permissions {
@@ -44,7 +44,7 @@ bool HasUncommittedNavigationBlockingPrompt(
     next = pending_requests.Peek();
   }
   return !next ||
-         next->request_type() != RequestType::kBraveGoogleSignInPermission;
+         next->request_type() != RequestType::kCruxGoogleSignInPermission;
 }
 
 }  // namespace
@@ -56,18 +56,18 @@ namespace permissions {
 
 bool PermissionRequestManager::ShouldGroupRequests(PermissionRequest* a,
                                                    PermissionRequest* b) const {
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
   url::Origin origin_a;
   url::Origin origin_b;
-  if (a->request_type() == RequestType::kBraveEthereum ||
-      a->request_type() == RequestType::kBraveSolana ||
-      a->request_type() == RequestType::kBraveCardano ||
-      a->request_type() == RequestType::kBravePolkadot) {
+  if (a->request_type() == RequestType::kCruxEthereum ||
+      a->request_type() == RequestType::kCruxSolana ||
+      a->request_type() == RequestType::kCruxCardano ||
+      a->request_type() == RequestType::kCruxPolkadot) {
     if (a->request_type() == b->request_type() &&
-        brave_wallet::ParseRequestingOriginFromSubRequest(
+        crux_wallet::ParseRequestingOriginFromSubRequest(
             a->request_type(), url::Origin::Create(a->requesting_origin()),
             &origin_a, nullptr) &&
-        brave_wallet::ParseRequestingOriginFromSubRequest(
+        crux_wallet::ParseRequestingOriginFromSubRequest(
             b->request_type(), url::Origin::Create(b->requesting_origin()),
             &origin_b, nullptr) &&
         origin_a == origin_b) {
@@ -91,16 +91,16 @@ bool PermissionRequestManager::ShouldBeGrouppedInRequests(
   return ShouldGroupRequests(requests_.front().get(), a);
 }
 
-bool PermissionRequestManager::IsCurrentRequestBraveWalletInitiated() const {
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+bool PermissionRequestManager::IsCurrentRequestCruxWalletInitiated() const {
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
   if (!IsRequestInProgress()) {
     return false;
   }
   const RequestType request_type = requests_.front()->request_type();
-  return request_type == RequestType::kBraveEthereum ||
-         request_type == RequestType::kBraveSolana ||
-         request_type == RequestType::kBraveCardano ||
-         request_type == RequestType::kBravePolkadot;
+  return request_type == RequestType::kCruxEthereum ||
+         request_type == RequestType::kCruxSolana ||
+         request_type == RequestType::kCruxCardano ||
+         request_type == RequestType::kCruxPolkadot;
 #else
   return false;
 #endif

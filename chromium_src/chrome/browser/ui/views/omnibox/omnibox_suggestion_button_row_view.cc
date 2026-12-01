@@ -6,7 +6,7 @@
 #include "chrome/browser/ui/layout_constants.h"
 
 // Change button's raidus directly instead of changing TOOLBAR_CORNER_RADIUS
-// constants from our brave_layout_constants.cc because we already override
+// constants from our crux_layout_constants.cc because we already override
 // TOOLBAR_CORNER_RADIUS with different value.
 // Not re-defined SetCornerRadius() like below because it is declared from many
 // headers. #define SetCornerRadius(...) SetCornerRadius(8)

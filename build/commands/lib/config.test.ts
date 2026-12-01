@@ -75,7 +75,7 @@ describe('with --builder', () => {
   const builder: Builder = {
     name: 'fake-builder',
     spec: {
-      builder_group: 'brave.test',
+      builder_group: 'crux.test',
       chromium_config: { target_platform: 'android', build_config: 'Release' },
       gclient_config: {
         target_os: ['android'],
@@ -83,10 +83,10 @@ describe('with --builder', () => {
         custom_deps: { 'src/dep': null },
         custom_vars: { checkout_x: true },
       },
-      brave_config: {
-        is_brave_release_build: false,
+      crux_config: {
+        is_crux_release_build: false,
         ignore_patch_version_number: false,
-        use_brave_hermetic_toolchain: false,
+        use_crux_hermetic_toolchain: false,
       },
     },
     buildTarget: { targetOS: 'android', targetArch: 'arm64' },
@@ -110,7 +110,7 @@ describe('with --builder', () => {
     expect(installed.targetOS).toBe('android')
     expect(installed.targetArch).toBe('arm64')
     expect(installed.buildConfig).toBe('Release')
-    expect(installed.isBraveReleaseBuild()).toBe(false)
+    expect(installed.isCruxReleaseBuild()).toBe(false)
   })
 
   it('takes from the builder what .env otherwise says', () => {
@@ -122,31 +122,31 @@ describe('with --builder', () => {
           ...builder.spec.gclient_config,
           global_vars: { a: 1 },
         },
-        brave_config: {
-          is_brave_release_build: true,
+        crux_config: {
+          is_crux_release_build: true,
           ignore_patch_version_number: false,
-          use_brave_hermetic_toolchain: true,
+          use_crux_hermetic_toolchain: true,
         },
       },
     }
     const release = mockConfig({}, releaseBuilder)
-    expect(release.isBraveReleaseBuild()).toBe(true)
+    expect(release.isCruxReleaseBuild()).toBe(true)
     expect(release.ignorePatchVersionNumber).toBe(false)
-    expect(release.useBraveHermeticToolchain).toBe(true)
+    expect(release.useCruxHermeticToolchain).toBe(true)
     expect(release.gclientGlobalVars).toEqual({ a: 1 })
 
     // Not from rbe_service, whatever service it names.
     const plain = mockConfig({ rbe_service: 'rbe.ba.brave.com:443' }, builder)
-    expect(plain.useBraveHermeticToolchain).toBe(false)
+    expect(plain.useCruxHermeticToolchain).toBe(false)
     expect(plain.gclientGlobalVars).toEqual({})
   })
 
   it('takes none of them when the spec leaves them out', () => {
-    const { brave_config: _, ...spec } = builder.spec
+    const { crux_config: _, ...spec } = builder.spec
     const installed = mockConfig({}, { ...builder, spec })
-    expect(installed.isBraveReleaseBuild()).toBe(false)
+    expect(installed.isCruxReleaseBuild()).toBe(false)
     expect(installed.ignorePatchVersionNumber).toBe(false)
-    expect(installed.useBraveHermeticToolchain).toBe(false)
+    expect(installed.useCruxHermeticToolchain).toBe(false)
     expect(installed.gclientGlobalVars).toEqual({})
   })
 
@@ -157,7 +157,7 @@ describe('with --builder', () => {
     )
     const chrome = JSON.parse(
       fs.readFileSync(
-        path.join(rootDir, 'src', 'brave', 'package.json'),
+        path.join(rootDir, 'src', 'crux', 'package.json'),
         'utf8',
       ),
     ).config.projects.chrome
@@ -189,7 +189,7 @@ describe('with --builder', () => {
   })
 
   it('leaves anything else in .env unread, the builder secrets included', () => {
-    const installed = mockConfig({ brave_services_key: 'secret' }, builder)
+    const installed = mockConfig({ crux_services_key: 'secret' }, builder)
     expect(installed.isBuilderSet()).toBe(true)
   })
 

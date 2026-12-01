@@ -4,7 +4,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Enable the syn features Brave uses.
+  - description: Enable the syn features Crux uses.
     insert_into_list:
       target: lib
       list_name: features

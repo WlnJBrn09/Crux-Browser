@@ -6,12 +6,12 @@
 #include "build/build_config.h"
 
 #if BUILDFLAG(IS_ANDROID)
-#define BRAVE_ACCOUNT_PASSWORD_STORE_FACTORY_BUILD_PASSWORD_STORE \
+#define CRUX_ACCOUNT_PASSWORD_STORE_FACTORY_BUILD_PASSWORD_STORE \
   affiliation_service = AffiliationServiceFactory::GetForProfile(profile);
 #else
-#define BRAVE_ACCOUNT_PASSWORD_STORE_FACTORY_BUILD_PASSWORD_STORE
+#define CRUX_ACCOUNT_PASSWORD_STORE_FACTORY_BUILD_PASSWORD_STORE
 #endif
 
 #include <chrome/browser/password_manager/factories/account_password_store_factory.cc>
 
-#undef BRAVE_ACCOUNT_PASSWORD_STORE_FACTORY_BUILD_PASSWORD_STORE
+#undef CRUX_ACCOUNT_PASSWORD_STORE_FACTORY_BUILD_PASSWORD_STORE

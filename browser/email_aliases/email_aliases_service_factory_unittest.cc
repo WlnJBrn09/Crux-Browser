@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/email_aliases/email_aliases_service_factory.h"
+#include "crux/browser/email_aliases/email_aliases_service_factory.h"
 
 #include <memory>
 
 #include "base/test/bind.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/brave_account/brave_account_service_factory.h"
-#include "brave/components/brave_account/brave_account_service.h"
-#include "brave/components/brave_account/features.h"
-#include "brave/components/email_aliases/features.h"
-#include "brave/components/email_aliases/pref_names.h"
+#include "crux/browser/crux_account/crux_account_service_factory.h"
+#include "crux/components/crux_account/crux_account_service.h"
+#include "crux/components/crux_account/features.h"
+#include "crux/components/email_aliases/features.h"
+#include "crux/components/email_aliases/pref_names.h"
 #include "chrome/test/base/testing_browser_process.h"
 #include "chrome/test/base/testing_profile.h"
 #include "chrome/test/base/testing_profile_manager.h"
@@ -40,20 +40,20 @@ class EmailAliasesServiceFactoryTest : public ::testing::Test {
           /*is_sync_for_unittests=*/true);
 };
 
-// Email Aliases depends on Brave Account. When Email Aliases is enabled,
-// brave_account::features::IsBraveAccountEnabled() returns true,
-// so the service is created even if kBraveAccount is explicitly disabled.
+// Email Aliases depends on Crux Account. When Email Aliases is enabled,
+// crux_account::features::IsCruxAccountEnabled() returns true,
+// so the service is created even if kCruxAccount is explicitly disabled.
 TEST_F(EmailAliasesServiceFactoryTest,
-       ServiceCreatedWhenEmailAliasesEnabledEvenIfBraveAccountDisabled) {
+       ServiceCreatedWhenEmailAliasesEnabledEvenIfCruxAccountDisabled) {
   scoped_feature_list_.Reset();
   scoped_feature_list_.InitWithFeatures(
       {features::kEmailAliases},
-      {brave_account::features::BraveAccountFeatureForTesting()});
+      {crux_account::features::CruxAccountFeatureForTesting()});
   auto* profile = profile_manager_.CreateTestingProfile("test");
-  brave_account::BraveAccountServiceFactory::GetInstance()->SetTestingFactory(
+  crux_account::CruxAccountServiceFactory::GetInstance()->SetTestingFactory(
       profile, base::BindLambdaForTesting([&](content::BrowserContext* context)
                                               -> std::unique_ptr<KeyedService> {
-        return std::make_unique<brave_account::BraveAccountService>(
+        return std::make_unique<crux_account::CruxAccountService>(
             user_prefs::UserPrefs::Get(context),
             test_url_loader_factory_.GetSafeWeakWrapper(),
             os_crypt_async_.get());
@@ -65,7 +65,7 @@ TEST_F(EmailAliasesServiceFactoryTest,
 TEST_F(EmailAliasesServiceFactoryTest, NoServiceWhenFeatureDisabled) {
   scoped_feature_list_.Reset();
   scoped_feature_list_.InitWithFeatures(
-      {brave_account::features::BraveAccountFeatureForTesting()},
+      {crux_account::features::CruxAccountFeatureForTesting()},
       {features::kEmailAliases});
   auto* profile = profile_manager_.CreateTestingProfile("test");
   auto* service = EmailAliasesServiceFactory::GetServiceForProfile(profile);
@@ -75,17 +75,17 @@ TEST_F(EmailAliasesServiceFactoryTest, NoServiceWhenFeatureDisabled) {
 TEST_F(EmailAliasesServiceFactoryTest, ServiceEnableByPref) {
   scoped_feature_list_.Reset();
   scoped_feature_list_.InitWithFeatures(
-      {brave_account::features::BraveAccountFeatureForTesting(),
+      {crux_account::features::CruxAccountFeatureForTesting(),
        features::kEmailAliases},
       {});
   auto* profile = profile_manager_.CreateTestingProfile("test");
   profile->GetTestingPrefService()->SetManagedPref(prefs::kEmailAliasesEnabled,
                                                    base::Value(true));
 
-  brave_account::BraveAccountServiceFactory::GetInstance()->SetTestingFactory(
+  crux_account::CruxAccountServiceFactory::GetInstance()->SetTestingFactory(
       profile, base::BindLambdaForTesting([&](content::BrowserContext* context)
                                               -> std::unique_ptr<KeyedService> {
-        return std::make_unique<brave_account::BraveAccountService>(
+        return std::make_unique<crux_account::CruxAccountService>(
             user_prefs::UserPrefs::Get(context),
             test_url_loader_factory_.GetSafeWeakWrapper(),
             os_crypt_async_.get());
@@ -98,17 +98,17 @@ TEST_F(EmailAliasesServiceFactoryTest, ServiceEnableByPref) {
 TEST_F(EmailAliasesServiceFactoryTest, ServiceDisableByPref) {
   scoped_feature_list_.Reset();
   scoped_feature_list_.InitWithFeatures(
-      {brave_account::features::BraveAccountFeatureForTesting(),
+      {crux_account::features::CruxAccountFeatureForTesting(),
        features::kEmailAliases},
       {});
   auto* profile = profile_manager_.CreateTestingProfile("test");
   profile->GetTestingPrefService()->SetManagedPref(prefs::kEmailAliasesEnabled,
                                                    base::Value(false));
 
-  brave_account::BraveAccountServiceFactory::GetInstance()->SetTestingFactory(
+  crux_account::CruxAccountServiceFactory::GetInstance()->SetTestingFactory(
       profile, base::BindLambdaForTesting([&](content::BrowserContext* context)
                                               -> std::unique_ptr<KeyedService> {
-        return std::make_unique<brave_account::BraveAccountService>(
+        return std::make_unique<crux_account::CruxAccountService>(
             user_prefs::UserPrefs::Get(context),
             test_url_loader_factory_.GetSafeWeakWrapper(),
             os_crypt_async_.get());
@@ -121,7 +121,7 @@ TEST_F(EmailAliasesServiceFactoryTest, ServiceDisableByPref) {
 #if !BUILDFLAG(IS_ANDROID)
 TEST_F(EmailAliasesServiceFactoryTest, NoServiceForGuestOrSystemProfile) {
   scoped_feature_list_.InitWithFeatures(
-      {brave_account::features::BraveAccountFeatureForTesting(),
+      {crux_account::features::CruxAccountFeatureForTesting(),
        features::kEmailAliases},
       {});
   auto* guest_profile = profile_manager_.CreateGuestProfile();
@@ -137,16 +137,16 @@ TEST_F(EmailAliasesServiceFactoryTest, NoServiceForGuestOrSystemProfile) {
 
 TEST_F(EmailAliasesServiceFactoryTest, RegularAndIncognito) {
   scoped_feature_list_.InitWithFeatures(
-      {brave_account::features::BraveAccountFeatureForTesting(),
+      {crux_account::features::CruxAccountFeatureForTesting(),
        features::kEmailAliases},
       {});
 
   auto* profile = profile_manager_.CreateTestingProfile("test");
   auto* incognito = profile->GetPrimaryOTRProfile(/*create_if_needed=*/true);
-  brave_account::BraveAccountServiceFactory::GetInstance()->SetTestingFactory(
+  crux_account::CruxAccountServiceFactory::GetInstance()->SetTestingFactory(
       profile, base::BindLambdaForTesting([&](content::BrowserContext* context)
                                               -> std::unique_ptr<KeyedService> {
-        return std::make_unique<brave_account::BraveAccountService>(
+        return std::make_unique<crux_account::CruxAccountService>(
             user_prefs::UserPrefs::Get(context),
             test_url_loader_factory_.GetSafeWeakWrapper(),
             os_crypt_async_.get());

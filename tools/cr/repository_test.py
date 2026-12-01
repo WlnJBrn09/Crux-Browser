@@ -30,11 +30,11 @@ class RepositoryTest(unittest.TestCase):
         # Pin the relative-path contract that the rest of tools/cr depends on
         # for cwd-portability across tests and subprocesses: both paths must
         # be relative (so they re-resolve against the *current* cwd) and
-        # resolve to the fake brave/chromium roots set up by FakeChromiumRepo.
-        self.assertFalse(repository.brave.root.is_absolute())
+        # resolve to the fake crux/chromium roots set up by FakeChromiumRepo.
+        self.assertFalse(repository.crux.root.is_absolute())
         self.assertFalse(repository.chromium.root.is_absolute())
         self.assertEqual(
-            repository.brave.root.resolve(), self.fake_chromium_src.brave
+            repository.crux.root.resolve(), self.fake_chromium_src.crux
         )
         self.assertEqual(
             repository.chromium.root.resolve(), self.fake_chromium_src.chromium
@@ -45,53 +45,53 @@ class RepositoryTest(unittest.TestCase):
             repository.chromium.root.resolve(), self.fake_chromium_src.chromium
         )
         self.assertTrue(repository.chromium.is_chromium)
-        self.assertFalse(repository.chromium.is_brave)
+        self.assertFalse(repository.chromium.is_crux)
 
-    def test_brave_repository(self):
+    def test_crux_repository(self):
         self.assertEqual(
-            repository.brave.root.resolve(), self.fake_chromium_src.brave
+            repository.crux.root.resolve(), self.fake_chromium_src.crux
         )
-        self.assertTrue(repository.brave.is_brave)
-        self.assertFalse(repository.brave.is_chromium)
+        self.assertTrue(repository.crux.is_crux)
+        self.assertFalse(repository.crux.is_chromium)
 
-    def test_to_brave(self):
-        self.assertEqual(repository.chromium.to_brave(), Path('brave'))
-        self.assertEqual(repository.brave.to_brave(), Path('../brave'))
+    def test_to_crux(self):
+        self.assertEqual(repository.chromium.to_crux(), Path('crux'))
+        self.assertEqual(repository.crux.to_crux(), Path('../crux'))
         self.assertEqual(
-            Repository(repository.chromium.root / 'v8').to_brave(),
-            Path('../brave'),
+            Repository(repository.chromium.root / 'v8').to_crux(),
+            Path('../crux'),
         )
         self.assertEqual(
             Repository(
                 repository.chromium.root / 'third_party/test1'
-            ).to_brave(),
-            Path('../../brave'),
+            ).to_crux(),
+            Path('../../crux'),
         )
 
-    def test_from_brave(self):
+    def test_from_crux(self):
         self.assertEqual(
-            repository.chromium.from_brave().resolve(),
-            repository.brave.root.resolve().parent,
+            repository.chromium.from_crux().resolve(),
+            repository.crux.root.resolve().parent,
         )
         self.assertEqual(
-            repository.brave.from_brave().resolve(),
-            repository.brave.root.resolve(),
+            repository.crux.from_crux().resolve(),
+            repository.crux.root.resolve(),
         )
         self.assertEqual(
-            Repository(repository.chromium.root / 'v8').from_brave().resolve(),
-            repository.brave.root.resolve().parent / 'v8',
-        )
-        self.assertEqual(
-            Repository(repository.chromium.root / 'third_party/test1')
-            .from_brave()
-            .resolve(),
-            repository.brave.root.resolve().parent / 'third_party/test1',
+            Repository(repository.chromium.root / 'v8').from_crux().resolve(),
+            repository.crux.root.resolve().parent / 'v8',
         )
         self.assertEqual(
             Repository(repository.chromium.root / 'third_party/test1')
-            .from_brave(Path('test_file.txt'))
+            .from_crux()
             .resolve(),
-            repository.brave.root.resolve().parent
+            repository.crux.root.resolve().parent / 'third_party/test1',
+        )
+        self.assertEqual(
+            Repository(repository.chromium.root / 'third_party/test1')
+            .from_crux(Path('test_file.txt'))
+            .resolve(),
+            repository.crux.root.resolve().parent
             / 'third_party/test1/test_file.txt',
         )
 
@@ -100,9 +100,9 @@ class RepositoryTest(unittest.TestCase):
         # Verify the hash of the last commit using Repository.run_git
         self.assertEqual(
             self.fake_chromium_src.commit_empty(
-                "Empty commit in brave", self.fake_chromium_src.brave
+                "Empty commit in crux", self.fake_chromium_src.crux
             ),
-            repository.brave.run_git("rev-parse", "HEAD"),
+            repository.crux.run_git("rev-parse", "HEAD"),
         )
         self.assertEqual(
             self.fake_chromium_src.commit_empty(
@@ -131,8 +131,8 @@ class RepositoryTest(unittest.TestCase):
     def test_run_git_no_trim(self):
         """Test that no_trim is correctly passed to run_git."""
         with patch("terminal.terminal.run_git") as mock_run_git:
-            # Call run_git with no_trim=True for brave repository
-            repository.brave.run_git("log", no_trim=True)
+            # Call run_git with no_trim=True for crux repository
+            repository.crux.run_git("log", no_trim=True)
             mock_run_git.assert_called_once()
             args, kwargs = mock_run_git.call_args
             self.assertEqual(args[-1], "log")
@@ -140,7 +140,7 @@ class RepositoryTest(unittest.TestCase):
 
             # Reset mock and call run_git with no_trim=False
             mock_run_git.reset_mock()
-            repository.brave.run_git("log", no_trim=False)
+            repository.crux.run_git("log", no_trim=False)
             mock_run_git.assert_called_once()
             args, kwargs = mock_run_git.call_args
             self.assertEqual(args[-1], "log")
@@ -210,19 +210,19 @@ class RepositoryTest(unittest.TestCase):
         """Even with `no_verify`, which brockit's own commits use, so the
         hook doesn't run."""
         subject = 'Updated strings for Chromium 1.0.0.1.'
-        brave = self.fake_chromium_src.brave
+        crux = self.fake_chromium_src.crux
         self.fake_chromium_src._run_git_command(
-            ['checkout', '-q', '-b', 'cr150'], brave
+            ['checkout', '-q', '-b', 'cr150'], crux
         )
         for name, message, change_id in (
             ('pinned.txt', subject, derived_change_id('cr150', subject)),
             ('other.txt', 'Feature work', None),
         ):
             with self.subTest(message):
-                self.fake_chromium_src.write_and_stage_file(name, 'x\n', brave)
-                repository.brave.git_commit(message, no_verify=True)
+                self.fake_chromium_src.write_and_stage_file(name, 'x\n', crux)
+                repository.crux.git_commit(message, no_verify=True)
                 self.assertEqual(
-                    repository.brave.run_git('log', '-1', '--format=%B'),
+                    repository.crux.run_git('log', '-1', '--format=%B'),
                     f'{message}\n\nChange-Id: {change_id}'
                     if change_id
                     else message,
@@ -522,12 +522,12 @@ class RepositoryTest(unittest.TestCase):
         )
 
         (self.fake_chromium_src.chromium / test_file).write_text(
-            'line1\nline2\nline3\nbrave_line\n'
+            'line1\nline2\nline3\ncrux_line\n'
         )
         self.fake_chromium_src.run_update_patches()
 
         patch_path = Path(
-            'brave'
+            'crux'
         ) / self.fake_chromium_src.get_patchfile_path_for_source(
             self.fake_chromium_src.chromium, test_file
         )
@@ -555,11 +555,11 @@ class RepositoryTest(unittest.TestCase):
 
         for test_file in [file1, file2]:
             target = self.fake_chromium_src.chromium / test_file
-            target.write_text(target.read_text() + 'brave_line\n')
+            target.write_text(target.read_text() + 'crux_line\n')
         self.fake_chromium_src.run_update_patches()
 
         patch_paths = [
-            Path('brave')
+            Path('crux')
             / self.fake_chromium_src.get_patchfile_path_for_source(
                 self.fake_chromium_src.chromium, f
             )
@@ -622,13 +622,13 @@ class RepositoryTest(unittest.TestCase):
             ).resolve(),
             repository.chromium.root.resolve(),
         )
-        # Brave root should be relative to chromium as 'brave'
+        # Crux root should be relative to chromium as 'crux'
         self.assertEqual(
             (
                 self.fake_chromium_src.chromium
-                / repository.brave.relative_to_chromium
+                / repository.crux.relative_to_chromium
             ).resolve(),
-            repository.brave.root.resolve(),
+            repository.crux.root.resolve(),
         )
         # Subdirectory v8 should be relative as 'v8'
         self.assertEqual(

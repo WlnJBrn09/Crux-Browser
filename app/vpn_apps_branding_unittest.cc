@@ -10,7 +10,7 @@
 
 #include "base/files/file_path.h"
 #include "base/strings/string_util.h"
-#include "brave/components/brave_vpn/app/v2/shared/app_utils.h"
+#include "crux/components/crux_vpn/app/v2/shared/app_utils.h"
 #include "build/build_config.h"
 #include "chrome/common/chrome_paths_internal.h"
 #include "testing/gtest/include/gtest/gtest.h"
@@ -30,7 +30,7 @@ base::FilePath GetDefaultUserDataDirectory() {
       sizeof(install_static::InstallConstants), 0, "", L"", L"", L"", L""};
   std::wstring result, invalid;
   bool policy_set = true;
-  install_static::GetUserDataDirectoryImpl(L"brave.exe", kFakeInstallConstants,
+  install_static::GetUserDataDirectoryImpl(L"crux.exe", kFakeInstallConstants,
                                            &result, &invalid, &policy_set);
   user_data_dir = base::FilePath(result);
 #else   // BUILDFLAG(IS_WIN)
@@ -60,8 +60,8 @@ std::optional<size_t> FindLastComponentIndexWithPrefix(
 // Extracts the "company" segment of a "<...>/<company>/<product>" data
 // directory -- i.e. the directory immediately preceding the component that
 // starts with |product_prefix|. For example, given
-// ".../BraveSoftware/Brave-Browser" and the prefix "Brave-Browser", this
-// returns "BraveSoftware". Returns std::nullopt if no matching product
+// ".../CruxSoftware/Crux-Browser" and the prefix "Crux-Browser", this
+// returns "CruxSoftware". Returns std::nullopt if no matching product
 // component exists, or if nothing precedes it.
 std::optional<std::string> GetCompanyName(const base::FilePath& path,
                                           std::string_view product_prefix) {
@@ -81,17 +81,17 @@ TEST(VpnAppsBrandingTest, UnprivilegedDataDirMatchesChromeDataDir) {
   ASSERT_FALSE(chrome_user_data_dir.empty());
 
   const base::FilePath vpn_unprivileged_data_dir =
-      brave_vpn::v2::app_utils::GetUserDataDir("app",
+      crux_vpn::v2::app_utils::GetUserDataDir("app",
                                                /*is_privileged_process=*/false);
   ASSERT_FALSE(vpn_unprivileged_data_dir.empty());
 
   const auto chrome_components = chrome_user_data_dir.GetComponents();
   const auto vpn_components = vpn_unprivileged_data_dir.GetComponents();
 
-  // Locate the product directory in each path: the "Brave-*" directory
+  // Locate the product directory in each path: the "Crux-*" directory
   // for the browser and the "app" directory for the VPN. Everything before it
-  // is the shared "<...>/BraveSoftware" prefix we want to compare.
-  const std::string browser_product_name_prefix = "Brave-";
+  // is the shared "<...>/CruxSoftware" prefix we want to compare.
+  const std::string browser_product_name_prefix = "Crux-";
   const std::optional<size_t> chrome_product_index =
       FindLastComponentIndexWithPrefix(chrome_components,
                                        browser_product_name_prefix);
@@ -123,20 +123,20 @@ TEST(VpnAppsBrandingTest, PrivilegedDataDirHasCorrectCompanyName) {
   ASSERT_FALSE(chrome_user_data_dir.empty());
 
   // Extract the company name from chrome_user_data_dir, e.g. the
-  // "BraveSoftware" part of ".../BraveSoftware/Brave-BrowserBeta".
-  const std::string browser_product_name_prefix = "Brave-";
+  // "CruxSoftware" part of ".../CruxSoftware/Crux-BrowserBeta".
+  const std::string browser_product_name_prefix = "Crux-";
   const std::optional<std::string> chrome_company_name =
       GetCompanyName(chrome_user_data_dir, browser_product_name_prefix);
   ASSERT_TRUE(chrome_company_name.has_value())
       << "Could not extract a company name from " << chrome_user_data_dir;
 
   const base::FilePath vpn_privileged_data_dir =
-      brave_vpn::v2::app_utils::GetUserDataDir("app",
+      crux_vpn::v2::app_utils::GetUserDataDir("app",
                                                /*is_privileged_process=*/true);
   ASSERT_FALSE(vpn_privileged_data_dir.empty());
 
   // Extract the company name from vpn_privileged_data_dir, e.g. the
-  // "BraveSoftware" part of ".../BraveSoftware/app".
+  // "CruxSoftware" part of ".../CruxSoftware/app".
   const std::optional<std::string> vpn_company_name =
       GetCompanyName(vpn_privileged_data_dir, "app");
   ASSERT_TRUE(vpn_company_name.has_value())

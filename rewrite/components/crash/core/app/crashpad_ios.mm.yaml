@@ -14,4 +14,4 @@ substitutions:
       Override crashpad annotations for iOS
     regex:
       pattern: return process_annotations;
-      replace: return AddBraveProcessAnnotations(process_annotations);
+      replace: return AddCruxProcessAnnotations(process_annotations);

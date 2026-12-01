@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |
-      Exclude Brave's own hosts from the CT policy
+      Exclude Crux's own hosts from the CT policy
 
       The hook is defined in the chromium_src override of this file.
     regex:
@@ -13,7 +13,7 @@ substitutions:
         '^( *)(return network::mojom::CTPolicy::New\(std::move\(excluded\),)'
       re_flags: [MULTILINE]
       replace: |-
-        \1BRAVE_PROFILE_NETWORK_CONTEXT_SERVICE_GET_CT_POLICY
+        \1CRUX_PROFILE_NETWORK_CONTEXT_SERVICE_GET_CT_POLICY
         \1\2
   - description: |
       Don't give Tor profiles the system proxy resolver

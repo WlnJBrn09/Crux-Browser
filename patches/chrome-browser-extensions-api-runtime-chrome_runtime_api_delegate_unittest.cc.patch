@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/extensions/api/runtime/chrome_runtime_api_delegate_unittest.cc b/chrome/browser/extensions/api/runtime/chrome_runtime_api_delegate_unittest.cc
-index e508503548e762a958c4c900b77d4a6d45045afd..a1716cc0e6a7d3cfc7322995d0b4525b2eaa1c34 100644
+index e508503548e762a958c4c900b77d4a6d45045afd..2367c3b30c4946a3c5de81bbc1c5960c76c2a515 100644
 --- a/chrome/browser/extensions/api/runtime/chrome_runtime_api_delegate_unittest.cc
 +++ b/chrome/browser/extensions/api/runtime/chrome_runtime_api_delegate_unittest.cc
 @@ -17,8 +17,10 @@
@@ -9,7 +9,7 @@ index e508503548e762a958c4c900b77d4a6d45045afd..a1716cc0e6a7d3cfc7322995d0b4525b
 +#include "base/test/scoped_feature_list.h"
  #include "base/test/simple_test_tick_clock.h"
  #include "base/threading/thread_restrictions.h"
-+#include "brave/browser/extensions/updater/features.h"
++#include "crux/browser/extensions/updater/features.h"
  #include "chrome/browser/extensions/chrome_test_extension_loader.h"
  #include "chrome/browser/extensions/extension_service.h"
  #include "chrome/browser/extensions/extension_service_test_with_install.h"
@@ -18,7 +18,7 @@ index e508503548e762a958c4c900b77d4a6d45045afd..a1716cc0e6a7d3cfc7322995d0b4525b
  
    void SetUp() override {
 +    scoped_feature_list_.InitAndDisableFeature(
-+        features::kBraveAutoUpdateExtensions);
++        features::kCruxAutoUpdateExtensions);
      ExtensionServiceTestWithInstall::SetUp();
      ExtensionDownloader::set_test_delegate(&downloader_test_delegate_);
      ChromeRuntimeAPIDelegate::set_tick_clock_for_tests(&clock_);

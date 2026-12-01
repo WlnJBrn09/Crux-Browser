@@ -3,19 +3,19 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_SIDEBAR_SIDEBAR_SERVICE_FACTORY_H_
-#define BRAVE_BROWSER_UI_SIDEBAR_SIDEBAR_SERVICE_FACTORY_H_
+#ifndef CRUX_BROWSER_UI_SIDEBAR_SIDEBAR_SERVICE_FACTORY_H_
+#define CRUX_BROWSER_UI_SIDEBAR_SIDEBAR_SERVICE_FACTORY_H_
 
 #include <array>
 #include <memory>
 #include <vector>
 
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/brave_news/common/buildflags/buildflags.h"
-#include "brave/components/brave_talk/buildflags/buildflags.h"
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
-#include "brave/components/playlist/core/common/buildflags/buildflags.h"
-#include "brave/components/sidebar/browser/sidebar_item.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/crux_news/common/buildflags/buildflags.h"
+#include "crux/components/crux_talk/buildflags/buildflags.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
+#include "crux/components/playlist/core/common/buildflags/buildflags.h"
+#include "crux/components/sidebar/browser/sidebar_item.h"
 #include "components/keyed_service/content/browser_context_keyed_service_factory.h"
 #include "components/keyed_service/core/keyed_service.h"
 
@@ -45,10 +45,10 @@ class SidebarServiceFactory : public BrowserContextKeyedServiceFactory {
 #if BUILDFLAG(ENABLE_AI_CHAT)
           SidebarItem::BuiltInItemType::kChatUI,
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-          SidebarItem::BuiltInItemType::kBraveTalk,
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+          SidebarItem::BuiltInItemType::kCruxTalk,
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
           SidebarItem::BuiltInItemType::kWallet,
 #endif
           SidebarItem::BuiltInItemType::kBookmarks,
@@ -57,8 +57,8 @@ class SidebarServiceFactory : public BrowserContextKeyedServiceFactory {
 #if BUILDFLAG(ENABLE_PLAYLIST)
           SidebarItem::BuiltInItemType::kPlaylist,
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-          SidebarItem::BuiltInItemType::kBraveNews,
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+          SidebarItem::BuiltInItemType::kCruxNews,
 #endif
       });
 
@@ -87,4 +87,4 @@ class SidebarServiceFactory : public BrowserContextKeyedServiceFactory {
 
 }  // namespace sidebar
 
-#endif  // BRAVE_BROWSER_UI_SIDEBAR_SIDEBAR_SERVICE_FACTORY_H_
+#endif  // CRUX_BROWSER_UI_SIDEBAR_SIDEBAR_SERVICE_FACTORY_H_

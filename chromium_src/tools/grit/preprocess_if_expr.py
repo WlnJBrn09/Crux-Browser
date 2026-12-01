@@ -9,16 +9,16 @@ import os
 import shutil
 import json
 
-import brave_chromium_utils
+import crux_chromium_utils
 
-with brave_chromium_utils.sys_path('//third_party/node'):
+with crux_chromium_utils.sys_path('//third_party/node'):
     import node
 
 
 def purge_overrides(out_folder, in_files):
     """Deletes all overridden upstream files from the preprocess directory - we
     need this so removing an override doesn't break the build."""
-    for file in brave_chromium_utils.get_webui_overridden_but_referenced_files(
+    for file in crux_chromium_utils.get_webui_overridden_but_referenced_files(
         out_folder, in_files
     ):
         os.remove(os.path.join(out_folder, file))
@@ -28,11 +28,11 @@ def maybe_keep_upstream_version(override_in_folder, out_folder, override_file):
     """Decides whether we should keep the upstream version of a file by looking
     at the override and see if it references the upstream version.
     Returns the path to the upstream file, if we keep it."""
-    overridden_name = brave_chromium_utils.get_webui_overriden_file_name(
+    overridden_name = crux_chromium_utils.get_webui_overriden_file_name(
         override_file
     )
 
-    # The path to the brave-core override file
+    # The path to the crux-core override file
     override_in_path = os.path.join(override_in_folder, override_file)
 
     # The path to the upstream file
@@ -53,8 +53,8 @@ def maybe_keep_upstream_version(override_in_folder, out_folder, override_file):
 
 def run_mangler(out_folder, mangler_file, preprocess_file):
     """Runs the mangler on the given file"""
-    lit_mangler = brave_chromium_utils.wspath(
-        "//brave/tools/chromium_src/lit_mangler/lit_mangler_cli.ts"
+    lit_mangler = crux_chromium_utils.wspath(
+        "//crux/tools/chromium_src/lit_mangler/lit_mangler_cli.ts"
     )
 
     # Note: We read from and write to the preprocess file - this way any
@@ -77,12 +77,12 @@ def run_mangler(out_folder, mangler_file, preprocess_file):
 
 
 def get_chromium_src_files(in_folder, in_files):
-    """Gets all the overrides we have in brave-core for this target"""
+    """Gets all the overrides we have in crux-core for this target"""
     override_files = []
     lit_mangler_files = []
 
     for file in in_files:
-        override_file = brave_chromium_utils.get_chromium_src_override(
+        override_file = crux_chromium_utils.get_chromium_src_override(
             os.path.join(in_folder, file)
         )
         if os.path.exists(override_file):
@@ -122,7 +122,7 @@ def main(original_function, argv):
         cwd = os.getcwd()
         out_folder = os.path.normpath(os.path.join(cwd, args.out_folder))
         in_folder = os.path.normpath(os.path.join(cwd, args.in_folder))
-        override_root_folder = brave_chromium_utils.get_chromium_src_override(
+        override_root_folder = crux_chromium_utils.get_chromium_src_override(
             in_folder
         )
 
@@ -157,7 +157,7 @@ def main(original_function, argv):
             if overridden_name and args.out_manifest:
                 manifest_data['files'].append(overridden_name)
 
-        args.in_folder = brave_chromium_utils.get_chromium_src_override(
+        args.in_folder = crux_chromium_utils.get_chromium_src_override(
             args.in_folder
         )
         args.in_files = overrides

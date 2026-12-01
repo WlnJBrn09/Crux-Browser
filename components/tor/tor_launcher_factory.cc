@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/tor/tor_launcher_factory.h"
+#include "crux/components/tor/tor_launcher_factory.h"
 
 #include <utility>
 #include <vector>
@@ -17,11 +17,11 @@
 #include "base/strings/to_string.h"
 #include "base/task/bind_post_task.h"
 #include "base/task/sequenced_task_runner.h"
-#include "brave/components/tor/constants.h"
-#include "brave/components/tor/tor_file_watcher.h"
-#include "brave/components/tor/tor_launcher_observer.h"
-#include "brave/components/tor/tor_utils.h"
-#include "components/grit/brave_components_strings.h"
+#include "crux/components/tor/constants.h"
+#include "crux/components/tor/tor_file_watcher.h"
+#include "crux/components/tor/tor_launcher_observer.h"
+#include "crux/components/tor/tor_utils.h"
+#include "components/grit/crux_components_strings.h"
 #include "content/public/browser/browser_task_traits.h"
 #include "content/public/browser/browser_thread.h"
 #include "content/public/browser/service_process_host.h"

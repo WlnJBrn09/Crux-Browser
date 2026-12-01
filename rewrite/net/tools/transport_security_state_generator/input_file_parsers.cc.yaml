@@ -5,37 +5,37 @@
 
 substitutions:
   - description: |
-      Build the pinsets from Brave's roots instead of Chrome's.
+      Build the pinsets from Crux's roots instead of Chrome's.
 
-      Brave pins against its own set of roots, so the certificates file the
+      Crux pins against its own set of roots, so the certificates file the
       generator was handed is of no interest.
     preempt_function_impl:
       function_name: ParseCertificatesFile
       code: |-
-        certs_input = kBraveCerts;
+        certs_input = kCruxCerts;
 
   - description: |
-      Preload Brave's pins instead of Chrome's.
+      Preload Crux's pins instead of Chrome's.
 
       Google has asked us not to ship the pins that come with Chrome, so the
       pins file the generator was handed is of no interest.
     preempt_function_impl:
       function_name: ParsePkpJson
       code: |-
-        pins_json = kBravePinsJson;
+        pins_json = kCruxPinsJson;
 
   - description: |
-      Preload Brave's HSTS entries alongside Chrome's.
+      Preload Crux's HSTS entries alongside Chrome's.
 
       Chrome's entries that are not force-https are only there to carry pins
-      we drop, so they go before Brave's own entries are parsed in a second
+      we drop, so they go before Crux's own entries are parsed in a second
       pass through the same body.
     after_function_impl:
       function_name: ParseHstsJson
       result_var: parsed
       code: |-
-        if (!parsed || hsts_json == kBraveHstsJson) {
+        if (!parsed || hsts_json == kCruxHstsJson) {
           return parsed;
         }
         KeepOnlyForceHttpsEntries(entries);
-        return ParseHstsJson(kBraveHstsJson, entries);
+        return ParseHstsJson(kCruxHstsJson, entries);

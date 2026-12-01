@@ -3,11 +3,11 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/views/page_action/playlist_page_action_controller.h"
+#include "crux/browser/ui/views/page_action/playlist_page_action_controller.h"
 
 #include "base/functional/bind.h"
-#include "brave/components/playlist/core/common/pref_names.h"
-#include "brave/components/vector_icons/vector_icons.h"
+#include "crux/components/playlist/core/common/pref_names.h"
+#include "crux/components/vector_icons/vector_icons.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/actions/chrome_action_id.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"

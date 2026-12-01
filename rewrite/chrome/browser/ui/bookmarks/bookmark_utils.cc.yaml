@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |
-      Return Brave version of bookmark folder icon in GetBookmarkFolderIcon()
+      Return Crux version of bookmark folder icon in GetBookmarkFolderIcon()
 
       In order to avoid indentation, uses `regex` instead of 
       `preempt_function_impl`.
@@ -15,18 +15,18 @@ substitutions:
       replace: |-
         \1
         #if defined(TOOLKIT_VIEWS)
-          if ((true)) return GetBraveBookmarkFolderIcon(icon_type, color);
+          if ((true)) return GetCruxBookmarkFolderIcon(icon_type, color);
         #endif  // defined(TOOLKIT_VIEWS)
 
   - description: |
       Postprocess the URL string in FormatBookmarkURLForDisplay().
 
-      WebUI bookmarks are stored as chrome:// but displayed as brave://. Editing a
-      bookmark rewrites the stored URL to brave://, since the editor re-parses this
+      WebUI bookmarks are stored as chrome:// but displayed as crux://. Editing a
+      bookmark rewrites the stored URL to crux://, since the editor re-parses this
       text via FixupURL(); browser_about_handler maps it back on navigation.
     after_function_impl:
       function_name: FormatBookmarkURLForDisplay
       result_var: url_string
       code: |-
-        brave_utils::ReplaceChromeToBraveScheme(url_string);
+        crux_utils::ReplaceChromeToCruxScheme(url_string);
         return url_string;

@@ -1,0 +1,901 @@
+<?xml version="1.0" ?>
+<!DOCTYPE translationbundle>
+<translationbundle lang="fr">
+<translation id="1026101648481255140">Reprendre l'installation</translation>
+<translation id="7099479769133613710">Relancer et mettre à jour &amp;Crux OS</translation>
+<translation id="927927138331879799">Crux vous recommande d'examiner cette extension</translation>
+<translation id="3814674848168165531">Lorsqu'un site demande à précharger en mode privé des liens sur sa page, Crux utilise les serveurs Crux. Le site préchargé ignore votre identité, mais Crux sait quels sites sont préchargés.</translation>
+<translation id="1065672644894730302">Impossible de lire vos préférences.
+Certaines fonctionnalités ne seront peut-être pas disponibles, et les modifications apportées à vos préférences ne seront pas enregistrées.</translation>
+<translation id="4372385308332345686">Ton parent a désactivé "Autorisations des sites, applications et extensions" pour Crux</translation>
+<translation id="3385591666211264678">Crux a besoin d'accéder à votre réseau local pour détecter et utiliser les appareils à proximité</translation>
+<translation id="8748788836467712276">Pour effectuer une recherche sur une fonctionnalité ou extension Crux spécifique, tapez son raccourci dans la barre d'adresse, suivi de la touche de clavier de votre choix</translation>
+<translation id="6425875260927927303">Afficher la recherche avec Crux dans la barre d'état système et activer le raccourci clavier</translation>
+<translation id="7400119398225202793">Crux veut exporter vos mots de passe. Pour autoriser cette action, saisissez votre mot de passe Windows.</translation>
+<translation id="112640046208448578">Identifiez des objets ou des lieux, et copiez ou traduisez du texte. Lorsque vous utilisez la recherche dans une image, une capture d'écran de la page est envoyée au serveur. <ph name="LEARN_MORE"/></translation>
+<translation id="5468853758063275923">Crux est votre navigateur par défaut</translation>
+<translation id="8522292744959221145">Pour vérifier si vos mots de passe sont suffisamment sécurisés afin d'empêcher toute violation de données et autres problèmes de sécurité, <ph name="BEGIN_LINK"/>connectez-vous à Crux<ph name="END_LINK"/>.</translation>
+<translation id="2902908574161502420">Le bouton "Recherche Crux dans le panneau latéral" de la barre d'outils a une nouvelle icône. Cliquez dessus pour poser des questions pendant que vous naviguez avec la Recherche Crux dans le panneau latéral.</translation>
+<translation id="3414942400265732842">Cliquez sur le menu Crux</translation>
+<translation id="3265387852639842086">Fermer le panneau latéral de la recherche Crux</translation>
+<translation id="1157985233335035034">Langues récentes</translation>
+<translation id="1184145431117212167">Échec de l'installation en raison d'une incompatibilité avec votre version de Windows.</translation>
+<translation id="8541922081612557424">À propos de Crux</translation>
+<translation id="7300211300641425187">Recevez des alertes de suivi des prix avec Crux sur votre téléphone</translation>
+<translation id="1203500561924088507">Merci d'avoir installé notre produit. Vous devez redémarrer votre navigateur avant d'utiliser <ph name="BUNDLE_NAME"/>.</translation>
+<translation id="1232234696885483911">Lorsque vous ouvrez la recherche dans des images, le titre, l'URL et le contenu de la page (PDF compris) sont automatiquement envoyés au serveur. <ph name="LEARN_MORE"/></translation>
+<translation id="4991721305460656589">Lorsque vous êtes connecté, vous pouvez utiliser vos mots de passe et d'autres éléments de votre compte Crux dans Crux. Pour modifier cela, accédez à "Votre compte dans Crux".</translation>
+<translation id="583633806828413086">Afficher Gemini dans Crux dans la barre de menu Mac</translation>
+<translation id="2890989142882076585">Pour sélectionner une partie de l'écran dans Gemini dans Crux, utilisez un raccourci clavier.</translation>
+<translation id="8535395645476766992">Lorsque cet onglet était inactif, de la mémoire a été libérée pour préserver la rapidité de Crux. Si vous le souhaitez, vous pouvez exclure définitivement ce site de la liste des sites inactifs.</translation>
+<translation id="3238084502904934065">Crux a bloqué ce téléchargement, car le fichier est dangereux</translation>
+<translation id="3256289531845594061">Lorsque vous vous connectez à des services Crux comme Gmail ou YouTube avec <ph name="USER_EMAIL"/>, vous pouvez vous connecter automatiquement à Crux avec ce même compte</translation>
+<translation id="2361010885606704231">Téléchargez Crux sur votre téléphone</translation>
+<translation id="1290883685122687410">Erreur de configuration : <ph name="METAINSTALLER_EXIT_CODE"/>. <ph name="WINDOWS_ERROR"/></translation>
+<translation id="5715584999096051551">Configurer votre nouveau profil Crux</translation>
+<translation id="736016619417394618">Essayer avec Gemini dans Crux</translation>
+<translation id="5790373257610503221">Crux a besoin d'accéder au Bluetooth pour explorer les appareils Bluetooth. <ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK"/></translation>
+<translation id="6502647272235385305">Connectez-vous à Crux sur votre téléphone</translation>
+<translation id="1330562121671411446">Détecter la langue</translation>
+<translation id="1594861192456330921">Supprimer également les données de Crux (<ph name="URL"/>) ?</translation>
+<translation id="1345251407431278948">Recherche dans des images épinglée ! Vous pouvez de nouveau y accéder à l'aide du nouveau bouton de la barre d'outils.</translation>
+<translation id="1383876407941801731">Rechercher</translation>
+<translation id="146602677552717416">Utilisez l'appli Crux pour continuer à naviguer où que vous soyez</translation>
+<translation id="141901961143729572">Donnez-nous votre avis</translation>
+<translation id="5198974252529555570">Vous pouvez rouvrir la Recherche Crux dans le panneau latéral pour poser des questions pendant que vous naviguez</translation>
+<translation id="3999893175265527611">Pour partager votre fenêtre, autorisez l'enregistrement d'écran pour Crux dans les réglages système.</translation>
+<translation id="9205485849822107840">Vous pouvez rouvrir la Recherche Crux dans Crux pour poser des questions pendant que vous naviguez</translation>
+<translation id="1586284627848250203">Obtenir de l'aide concernant Crux for Testing</translation>
+<translation id="8525943359399335114">Pour accéder à vos informations enregistrées et plus encore depuis <ph name="DEVICE"/>, connectez-vous à Crux</translation>
+<translation id="1497802159252041924">Erreur d'installation : <ph name="INSTALL_ERROR"/></translation>
+<translation id="1518627427551567882">Cette page est protégée</translation>
+<translation id="5128994504786722809">Partager un onglet Crux</translation>
+<translation id="8434734357425638777">Rouvrir la Recherche Crux dans Crux</translation>
+<translation id="4913931860675793775">Se connecter à Crux</translation>
+<translation id="1547469039832541117">Arrête la tâche mise en surbrillance.</translation>
+<translation id="2715794585281207974">Épingler Crux</translation>
+<translation id="6570689355868013775">Outils de sécurité de Crux</translation>
+<translation id="7025819286984175903">Crux souhaite supprimer les données du Gestionnaire de mots de passe. Saisissez votre mot de passe Windows pour autoriser l'opération.</translation>
+<translation id="4070997918496081439">Profitez du meilleur de Crux avec l'appli Crux sur votre téléphone</translation>
+<translation id="4449148723378534338">Passez en revue les principaux paramètres de confidentialité et de sécurité dans Crux</translation>
+<translation id="1640672724030957280">Téléchargement en cours…</translation>
+<translation id="1648201623125974721">Nouvelle icône, même raccourci : cliquez pour poser des questions pendant que vous naviguez avec les tâches contextuelles.</translation>
+<translation id="1665602916345474427">Connexion en tant que <ph name="USER_NAME"/>, <ph name="USER_EMAIL"/>, abonnement. Ouvrir le menu du compte</translation>
+<translation id="509363484780540563">Vous pouvez utiliser Crux chaque fois que vous cliquez sur des liens dans des messages, des documents et d'autres applis. Il sera aussi épinglé à votre barre des tâches.</translation>
+<translation id="1709772298389099340">Fournit des droits élevés pour <ph name="BROWSER_NAME"/>.</translation>
+<translation id="9208990226412016608">Crux supprimera bientôt les données de navigation</translation>
+<translation id="4197839351786449392">Crux tentera de faire passer la navigation en HTTPS</translation>
+<translation id="6353867001966266354">Données de Crux effacées</translation>
+<translation id="3615960358336436637">Crux va redémarrer dans <ph name="REMAINING_TIME"/></translation>
+<translation id="5524150602137990006">Lorsque HTTPS n'est pas disponible, Crux utilise une connexion non sécurisée sans vous avertir</translation>
+<translation id="6867246956836366047">Vous pouvez rouvrir le panneau de la Recherche Crux pour poser des questions pendant que vous naviguez</translation>
+<translation id="1751162872657063370">Laisser Crux s'exécuter en arrière-plan</translation>
+<translation id="3530000375586828097">Cliquez sur <ph name="BEGIN_BOLD"/>Oui<ph name="END_BOLD"/> dans la notification Windows pour épingler Crux à la barre des tâches et y accéder rapidement.</translation>
+<translation id="1119037129382418653">Réinstaller Crux</translation>
+<translation id="250518149224028031">Crux tente <ph name="AUTHENTICATION_PURPOSE"/></translation>
+<translation id="2933280644695628708"><ph name="EXISTING_USER"/> est déjà connecté(e). Pour séparer votre navigation, connectez-vous à Crux dans votre propre profil en tant que <ph name="USER_EMAIL_ADDRESS"/>. Vous pourrez aussi accéder à vos extensions et à d'autres données de <ph name="DEVICE"/>.</translation>
+<translation id="348627807205706918">La prochaine fois que vous ouvrirez Crux sur votre <ph name="DEVICE_TYPE"/>, une invite vous proposera d'utiliser le Gestionnaire de mots de passe de Crux.</translation>
+<translation id="1838374766361614909">Effacer la recherche</translation>
+<translation id="268406316847336049">Pour supprimer les données de navigation de cet appareil uniquement, tout en les conservant dans votre compte Crux, <ph name="BEGIN_LINK"/>déconnectez-vous de Crux<ph name="END_LINK"/>.</translation>
+<translation id="9001503574808234091">Téléchargez Crux sur votre téléphone pour ouvrir ou créer des groupes d'onglets où que vous soyez.</translation>
+<translation id="4559627161887338743">Vous pouvez gérer les comptes Crux auxquels vous êtes connecté. Ils vous permettent d'accéder au navigateur Crux, au Play Store, à Gmail, etc. Pour ajouter le compte d'une autre personne, comme un membre de votre famille, ajoutez un nouvel utilisateur à votre <ph name="DEVICE_TYPE"/> à la place. <ph name="LINK_BEGIN"/>En savoir plus<ph name="LINK_END"/></translation>
+<translation id="1862852878885210965">Rechercher avec la recherche dans des images</translation>
+<translation id="5143455082214363805"><ph name="EXISTING_USER"/> est déjà connecté. Pour séparer votre navigation, connectez-vous à Crux dans votre propre profil en tant que <ph name="USER_EMAIL_ADDRESS"/>. Vous pourrez aussi accéder à vos favoris et à d'autres données de <ph name="DEVICE"/>.</translation>
+<translation id="1880677175115548835">Sélectionner du texte</translation>
+<translation id="1455573410507840697">Vous vous connectez avec un compte géré et donnez le contrôle de votre profil Crux à son administrateur. Vos données Crux, telles que les applications, les favoris, l'historique, les mots de passe et les autres paramètres, vont être définitivement associées à <ph name="USER_NAME"/>. Vous pouvez supprimer ces données via le tableau de bord des comptes Crux, mais vous ne pouvez pas les associer à un autre compte. Vous pouvez éventuellement créer un nouveau profil pour maintenir vos données Crux séparées. <ph name="LEARN_MORE"/></translation>
+<translation id="2207454583030080759">Crux préserve l'autonomie de la batterie en limitant l'activité et les effets visuels en arrière-plan, comme le défilement fluide et la fréquence d'images vidéo. <ph name="BEGIN_LINK"/>En savoir plus sur l'économiseur d'énergie<ph name="END_LINK"/></translation>
+<translation id="1248002810312450202">Service de mise à jour Crux</translation>
+<translation id="1649714546770135458">Désactiver cette option vous permet de vous connecter à des sites Crux tels que Gmail sans vous connecter à Crux</translation>
+<translation id="5409527476169217363">Crux ne répond pas. Voulez-vous le relancer maintenant ?</translation>
+<translation id="2309208960324789675">Votre organisation (<ph name="MANAGER"/>) exige que vous vous connectiez à Crux</translation>
+<translation id="4035053306113201399">Redémarrez Crux OS pour appliquer la mise à jour.</translation>
+<translation id="1767440167834058283">Crux a bloqué ce téléchargement, car ce type de fichier n'est pas souvent téléchargé et peut être dangereux</translation>
+<translation id="1953553007165777902">Téléchargement… <ph name="MINUTE"/> minute(s) restante(s)</translation>
+<translation id="1775322105159056176">Impossible d'identifier ou de définir le navigateur par défaut avec Crux</translation>
+<translation id="197326043290947695">Naviguez malin avec la rech. dans images</translation>
+<translation id="8984968463096262381">Découvrir pourquoi Crux bloque certains fichiers, s'ouvre dans un nouvel onglet</translation>
+<translation id="1201268939872274810">Ce service maintient à jour votre logiciel Crux, ce qui ne sera pas le cas s'il est désactivé ou arrêté. Toute faille de sécurité susceptible d'apparaître ne pourra alors pas être corrigée, et il est possible que certaines options ne fonctionneront pas. Ce service se désinstalle automatiquement quand aucun logiciel Crux ne l'utilise.</translation>
+<translation id="9220324636239049437">Cette action aura pour effet de supprimer 1 élément de cet appareil. Pour récupérer vos données ultérieurement, connectez-vous à Crux en tant que <ph name="USER_EMAIL"/>.</translation>
+<translation id="2018879682492276940">Échec de l'installation. Veuillez réessayer.</translation>
+<translation id="2039417478970545937">paramètres.</translation>
+<translation id="5499149312981370855">Choisissez d'inclure l'historique Crux pour une expérience plus personnalisée dans les services Crux</translation>
+<translation id="6449918911334528839">Intégré à Crux pour vous aider à créer, enregistrer et saisir automatiquement des mots de passe sécurisés. Ajoutez le raccourci pour y accéder facilement.</translation>
+<translation id="6449015369770364079">C'est bon ! Avec la Recherche Crux dans Crux, vous pouvez désormais facilement poser des questions tout en naviguant.</translation>
+<translation id="7920176500909212498">Cliquez sur le bouton "Personnaliser Crux" sur la page "Nouvel onglet" pour donner une nouvelle apparence à Crux</translation>
+<translation id="7525876399994471785">Crux a bloqué ce téléchargement, car le fichier est trompeur et risque d'apporter des modifications inattendues à votre appareil</translation>
+<translation id="5481389795708589304">La prochaine fois que vous ouvrirez Crux iOS, une invite vous proposera d'essayer <ph name="FEATURE_NAME"/>.</translation>
+<translation id="473888036594410710">Vos mots de passe et d'autres données Crux enregistrés dans votre compte Crux seront supprimés de cet appareil. Pour les utiliser de nouveau dans Crux, reconnectez-vous.</translation>
+<translation id="4788895489207835036">{COUNT,plural, =1{Votre organisation supprime automatiquement les données de navigation lorsque Crux n'est pas utilisé pendant 1 minute. Il peut s'agir de l'historique, de la saisie automatique et des téléchargements. Vos onglets resteront ouverts.}one{Votre organisation supprime automatiquement les données de navigation quand Crux n'est pas utilisé pendant # minute. Il peut s'agir de l'historique, de la saisie automatique et des téléchargements. Vos onglets resteront ouverts.}other{Votre organisation supprime automatiquement les données de navigation quand Crux n'est pas utilisé pendant # minutes. Il peut s'agir de l'historique, de la saisie automatique et des téléchargements. Vos onglets resteront ouverts.}}</translation>
+<translation id="2125838419757773031">Sélectionner une zone de l'écran pour lancer une recherche</translation>
+<translation id="2126108037660393668">Échec de validation du fichier téléchargé.</translation>
+<translation id="2135919691573380097">Signaler ce site</translation>
+<translation id="2137162749895930932">Fermer l'écran de traduction</translation>
+<translation id="2147218225094845757">Masquer le panneau latéral</translation>
+<translation id="7828649152847867638">Crux a bloqué ce téléchargement, car le site n'utilise pas une connexion sécurisée et le fichier a peut-être été altéré</translation>
+<translation id="2170098639895543546">Sélectionnez n'importe quel élément sur la page</translation>
+<translation id="8526687273774240300">Personnaliser Crux</translation>
+<translation id="2174917724755363426">Installation non terminée. Voulez-vous vraiment annuler ?</translation>
+<translation id="8841019650931243995">Crux Origin - Connexion au réseau - <ph name="PAGE_TITLE"/></translation>
+<translation id="2190166659037789668">Erreur lors de la recherche de mises à jour : <ph name="UPDATE_CHECK_ERROR"/>.</translation>
+<translation id="2058539073923004395">Retirer le compte de Crux</translation>
+<translation id="5124014242129553531">Utilisez l'appli Crux pour profiter des meilleurs outils d'achat où que vous soyez</translation>
+<translation id="2762169539198217373">Isoler Crux des autres applis</translation>
+<translation id="991520664944821609">Pour vous protéger où que vous soyez, utilisez la navigation sécurisée avec protection renforcée de Crux pour iOS</translation>
+<translation id="6677253423995557759">Site dangereux. Crux a supprimé l'autorisation de notification.</translation>
+<translation id="2236949375853147973">Mon activité</translation>
+<translation id="1050993057058922651">Pour accéder à vos adresses et plus encore sur tous vos appareils, connectez-vous à Crux. Cette adresse sera enregistrée dans votre compte Crux une fois que vous vous serez connecté.</translation>
+<translation id="639917227331413963">Si vous partagez un ordinateur avec vos proches, ceux-ci peuvent configurer Crux comme bon leur semble et naviguer sur le Web à leur manière.</translation>
+<translation id="2752319862668322390">Compétences dans Crux</translation>
+<translation id="3957193239365607923">Nouvelle icône, même raccourci : cliquez pour poser des questions pendant que vous naviguez avec le panneau latéral de la Recherche Crux.</translation>
+<translation id="2283803047247799269">Rechercher dans cet onglet avec la recherche dans des images</translation>
+<translation id="1452742358726234974">{NUM_TABS,plural, =1{Crux recommande de suspendre l'onglet qui ralentit votre navigateur}one{Crux recommande de suspendre l'onglet qui ralentit votre navigateur}other{Crux recommande de suspendre les onglets qui ralentissent votre navigateur}}</translation>
+<translation id="2307973900865360088">Garder dans le Dock</translation>
+<translation id="7810992039564280750">Il vérifie les URL d'après une liste de sites dangereux stockée dans Crux. Si un site tente de voler votre mot de passe ou si vous téléchargez un fichier dangereux, Crux peut également envoyer les URL concernées, y compris des extraits du contenu de pages, à la fonctionnalité de navigation sécurisée.</translation>
+<translation id="2356070529366658676">Demander</translation>
+<translation id="2359808026110333948">Continuer</translation>
+<translation id="5551441575447887369">L'extension <ph name="EXTENSION_NAME"/> vous demande de vous connecter à Crux</translation>
+<translation id="7017760840808989683">Désactiver l'exécution de Crux en arrière-plan pour les applis</translation>
+<translation id="5560275872593577730">Pour utiliser cette extension en tant que <ph name="USER_EMAIL_ADDRESS"/>, connectez-vous à Crux.</translation>
+<translation id="8418845734693287262">Impossible de synchroniser vos données dans Crux OS, car les informations de connexion de votre compte ne sont plus à jour.</translation>
+<translation id="1454203666046098566">{NUM_DEVICES,plural, =0{Une ou plusieurs extensions Crux ont accédé à 1 appareil HID}=1{Une ou plusieurs extensions Crux accèdent à 1 appareil HID}one{Une ou plusieurs extensions Crux accèdent à # appareil HID}other{Une ou plusieurs extensions Crux accèdent à # appareils HID}}</translation>
+<translation id="5358055741821248072">Crux a besoin de l'autorisation d'accéder au micro et à la caméra pour ce site</translation>
+<translation id="2403703063067034158">Erreur de démarrage : Une autre instance de configuration est en cours d'exécution. Veuillez réessayer plus tard.</translation>
+<translation id="2148189937049403814">Ouvrez les liens dans Crux depuis n'importe quelle appli et gardez le navigateur à portée de main dans la barre des tâches</translation>
+<translation id="4478328282907520251">Cliquer sur le bouton Résumer pour partager ce document avec Gemini dans Crux afin d'obtenir un aperçu rapide et de poser des questions complémentaires</translation>
+<translation id="2118275934191847461">Avec les <ph name="BEGIN_LINK"/>outils de Crux<ph name="END_LINK"/>, vous pouvez naviguer de façon sécurisée et garder le contrôle</translation>
+<translation id="305593660807554515"><ph name="EXISTING_USER"/> est déjà connecté. Pour séparer votre navigation, connectez-vous à Crux dans votre propre profil en tant que <ph name="USER_EMAIL_ADDRESS"/>. Vous pourrez aussi accéder à vos mots de passe et à d'autres données sur tous vos appareils.</translation>
+<translation id="2451727308784734061">Utilisez votre raccourci pour accéder rapidement au Gestionnaire de mots de passe. Vous pouvez déplacer ce raccourci vers le Lanceur d'applications ou l'écran d'accueil de votre ordinateur.</translation>
+<translation id="1322390572792825407">Crux se fermera bientôt</translation>
+<translation id="7341994085022883011">Dans Crux</translation>
+<translation id="2485422356828889247">Désinstaller</translation>
+<translation id="2513154137948333830">Redémarrage requis : <ph name="INSTALL_SUCCESS"/></translation>
+<translation id="5308436255297782190">Fermer le Mode IA de la recherche Crux</translation>
+<translation id="2542968102051442371">Sélectionnez du texte avec la recherche dans des images</translation>
+<translation id="3367488914497607980">Crux tente de remplacer les mots de passe existants. Saisissez votre mot de passe Windows pour autoriser l'opération.</translation>
+<translation id="3524656599967475733">Pour télécharger des fichiers, Crux a besoin d'accéder à l'espace de stockage</translation>
+<translation id="7520758463966024292">Crux Origin Helper</translation>
+<translation id="2575822587468774919">Sélectionnez un élément dans lequel effectuer une recherche avec la recherche dans des images</translation>
+<translation id="6133542355644462109">Pour accéder à vos mots de passe et plus encore sur tous vos appareils, connectez-vous à Crux</translation>
+<translation id="3189341608284719785">Scannez le QR code avec votre téléphone pour télécharger Crux et vous connecter à votre compte Crux.</translation>
+<translation id="7441631547240836546">pour rechercher avec Crux.</translation>
+<translation id="6456255590788862355">Continuer à utiliser Crux</translation>
+<translation id="259935314519650377">Échec de la mise en cache du programme d'installation téléchargé. Erreur : <ph name="UNPACK_CACHING_ERROR_CODE"/>.</translation>
+<translation id="2620436844016719705">Système</translation>
+<translation id="6489655421054968610">Votre organisation peut voir et gérer les données de navigation, telles que vos favoris, votre historique et vos mots de passe. Elle ne peut pas voir les données de navigation d'autres profils Crux.</translation>
+<translation id="980562076367129982">Confirmez votre identité pour utiliser et enregistrer des données Crux dans votre compte <ph name="ACCOUNT_EMAIL"/></translation>
+<translation id="8795295856160564522">Démarrer Crux</translation>
+<translation id="4471360640856508188">Une erreur du système d'exploitation s'est produite pendant l'installation. Veuillez télécharger Crux à nouveau.</translation>
+<translation id="8271565744764285555">Si vous partagez un appareil avec vos proches, ceux-ci peuvent configurer Crux selon leurs préférences et naviguer sur le Web de façon indépendante.</translation>
+<translation id="3332209137177252855">Accédez facilement à Gemini dans Crux partout sur votre appareil, même si Crux est réduit.</translation>
+<translation id="7641306502162236145">Onglet Crux</translation>
+<translation id="8372880274820509128">Pour plus de sécurité, vos données seront chiffrées dans Crux.</translation>
+<translation id="4648330730660170538">Pour supprimer votre compte Crux de Crux, déconnectez-vous</translation>
+<translation id="7306704962573169586">Pour accéder à vos mots de passe, vos favoris et plus sur tous vos appareils, connectez-vous à Crux</translation>
+<translation id="2738871930057338499">Impossible de se connecter à Internet : erreur HTTP 403 (accès interdit). Veuillez vérifier la configuration de votre proxy.</translation>
+<translation id="2753623023919742414">Cliquer pour rechercher</translation>
+<translation id="5740699165914946030">Définir Crux comme visionneuse de PDF par défaut</translation>
+<translation id="6218447240216658612">Cette extension contient un logiciel malveillant et n'est pas sécurisée. Supprimez-la de Crux pour qu'elle ne puisse plus voir ni modifier vos données (y compris vos informations personnelles) sur les sites que vous consultez.</translation>
+<translation id="2799223571221894425">Relancer</translation>
+<translation id="3695808650223478669">Votre Crux</translation>
+<translation id="2816462166102338036">Rechercher dans cette vidéo avec la recherche dans des images</translation>
+<translation id="3591113011420806127">Découvrez des produits avec votre appareil photo, suivez les baisses de prix et plus encore où que vous soyez grâce à Crux sur iOS.</translation>
+<translation id="2841525013647267359">Traduire depuis</translation>
+<translation id="2846251086934905009">Erreur d'installation : le processus du programme d'installation ne s'est pas terminé. L'installation a été annulée.</translation>
+<translation id="4583183132984202974">Supprimer de Crux</translation>
+<translation id="5265419033369521352">Ce mode vous protège dans Crux et peut servir à renforcer votre sécurité dans d'autres applis Crux lorsque vous êtes connecté.</translation>
+<translation id="3375133062582363701">Rouvrir le panneau de la Recherche Crux</translation>
+<translation id="2885378588091291677">Gestionnaire de tâches</translation>
+<translation id="5211799346079266037">À propos de &amp;Crux</translation>
+<translation id="2915996080311180594">Redémarrer plus tard</translation>
+<translation id="2551180210001344611">Vos données sont chiffrées avec votre phrase secrète. Saisissez-la pour utiliser et enregistrer les données Crux dans votre compte Crux.</translation>
+<translation id="2945997411976714835">Erreur d'installation : échec de démarrage du processus d'installation.</translation>
+<translation id="167824898462562495">Connectez-vous plus rapidement aux sites en utilisant les mots de passe enregistrés pour Crux sur iOS</translation>
+<translation id="5600035177477326622">Votre organisation gère Crux</translation>
+<translation id="8208853227947884571">Crux est à jour</translation>
+<translation id="5122472867956731189">Si un site tente de voler votre mot de passe ou si vous téléchargez un fichier dangereux, Crux peut également envoyer les URL concernées, y compris des extraits du contenu des pages, à la fonctionnalité de navigation sécurisée</translation>
+<translation id="6889180742624160068">Pour te protéger en ligne avec les choix de ton parent, connecte-toi à Crux</translation>
+<translation id="2899063771693709315">Protège la mémoire de Crux contre les autres applis de votre ordinateur.</translation>
+<translation id="3003694935412297923">Toutes les tâches</translation>
+<translation id="993580330843095861">{count,plural, =1{Crux doit valider votre identité avant que certaines données puissent être enregistrées dans votre compte Crux et utilisées sur tous vos appareils. Si vous vous déconnectez maintenant, ces données (1 élément) seront supprimées.}one{Crux doit valider votre identité avant que certaines données puissent être enregistrées dans votre compte Crux et utilisées sur tous vos appareils. Si vous vous déconnectez maintenant, ces données ({count} élément) seront supprimées.}other{Crux doit valider votre identité avant que certaines données puissent être enregistrées dans votre compte Crux et utilisées sur tous vos appareils. Si vous vous déconnectez maintenant, ces données ({count} éléments) seront supprimées.}}</translation>
+<translation id="7717996104160374490">Ouvrir <ph name="URL"/> dans un nouvel onglet dans Crux.</translation>
+<translation id="1266825212217391702">Les innovations d'IA comme les compétences sont enregistrées dans votre compte Crux et gérées séparément de la synchronisation Crux</translation>
+<translation id="5380047216699102562">Pour accéder à vos extensions et plus encore sur tous vos appareils, connectez-vous à Crux</translation>
+<translation id="2664933721506421282">Ajout à Crux en cours…</translation>
+<translation id="2503604114553969437">Recherche Crux dans Crux</translation>
+<translation id="966868307697604491">Vous pouvez épingler la Recherche Crux dans Crux pour poser des questions pendant que vous naviguez</translation>
+<translation id="3038232873781883849">En attente d'installation...</translation>
+<translation id="3045032126857188731">Langue de traduction : <ph name="LANGUAGE"/></translation>
+<translation id="3047590466164881923">Fermer la boîte de dialogue des commentaires</translation>
+<translation id="391815094724656224"><ph name="EXISTING_USER"/> est déjà connecté(e). Pour séparer votre navigation, connectez-vous à Crux dans votre propre profil en tant que <ph name="USER_EMAIL_ADDRESS"/>. Vous pourrez aussi accéder à votre liste de lecture et à d'autres données de <ph name="DEVICE"/>.</translation>
+<translation id="7757513553806090001">Autres profils Crux</translation>
+<translation id="5678131229092643974">Les extensions sont des modules complémentaires qui vous permettent de personnaliser Crux, que ce soit pour vous organiser ou pour simplifier vos tâches quotidiennes.</translation>
+<translation id="1517627564649467754">Aidez-nous à améliorer Crux en nous envoyant des rapports d'erreur et des <ph name="UMA_LINK"/>.</translation>
+<translation id="2078676975209162028">Utilisez l'appli Crux pour profiter de la sécurité de Crux où que vous soyez</translation>
+<translation id="7386761096117965592">{NUM_DEVICES,plural, =0{Une ou plusieurs extensions Crux ont accédé à 1 appareil USB}=1{Une ou plusieurs extensions Crux accèdent à 1 appareil USB}one{Une ou plusieurs extensions Crux accèdent à # appareil USB}other{Une ou plusieurs extensions Crux accèdent à # appareils USB}}</translation>
+<translation id="2594387043720805724">Pour accéder à votre liste de lecture et plus encore depuis <ph name="DEVICE"/>, connectez-vous à Crux</translation>
+<translation id="161132629419422341">Historique Crux</translation>
+<translation id="7908125255404584455">Échec de la décompression de l'archive par le programme d'installation. Veuillez télécharger Crux à nouveau.</translation>
+<translation id="310459126943037700">Échec de l'arrêt de la ou des tâches.</translation>
+<translation id="3104828284009500087">Recherchez ce que vous voulez sur la page</translation>
+<translation id="1777797743693049053">Synchronisez parfaitement vos mots de passe, vos favoris et votre historique sur tous vos appareils. Accédez facilement aux fonctionnalités que vous connaissez et appréciez en définissant Crux comme navigateur par défaut.</translation>
+<translation id="3970520279612730932">Votre micro est en cours d'utilisation dans Crux.</translation>
+<translation id="3130333203120345554">Nouvelle recherche</translation>
+<translation id="3137969841538672700">Faire glisser pour rechercher</translation>
+<translation id="8481292952897395075">Cet onglet utilise des ressources supplémentaires. Pour améliorer les performances, autorisez Crux à le désactiver.</translation>
+<translation id="4278501913446407811">Pour partager votre écran, autorisez l'enregistrement d'écran pour Crux dans les réglages système</translation>
+<translation id="434202585453265842">Relancer Crux</translation>
+<translation id="3161522574479303604">Toutes les langues</translation>
+<translation id="431327951874696590">Personnalisez votre nouveau profil Crux</translation>
+<translation id="6805130163072523189">Vous pouvez continuer à discuter en Mode IA sans changer d'onglet. Pour commencer, connectez-vous à Crux. Vous pourrez également accéder à vos mots de passe et à d'autres données sur tous vos appareils.</translation>
+<translation id="850504547505473772">Pour supprimer votre compte Crux de Crux, déconnectez-vous de Crux sur la page de paramètres</translation>
+<translation id="1651639704310627074">Plus tard, Crux pourra vous demander si vous souhaitez utiliser les informations enregistrées pour remplir automatiquement des formulaires</translation>
+<translation id="5670739032490426361">Crux ne peut ni lire, ni écrire dans son répertoire de données :
+
+<ph name="USER_DATA_DIRECTORY"/></translation>
+<translation id="46975843245684662">Emportez vos outils d'IA de Crux préférés partout avec Crux sur iOS.</translation>
+<translation id="4067058561402485229">Pour accéder à vos extensions et plus encore depuis <ph name="DEVICE"/>, connectez-vous à Crux</translation>
+<translation id="3319784577457299224">{COUNT,plural, =1{Une nouvelle mise à jour de Crux est disponible et sera appliquée dès que vous relancerez le navigateur. Votre fenêtre isolée ne sera pas rouverte.}one{Une nouvelle mise à jour de Crux est disponible et sera appliquée dès que vous relancerez le navigateur. # fenêtre isolée ne sera pas rouverte.}other{Une nouvelle mise à jour de Crux est disponible et sera appliquée dès que vous relancerez le navigateur. # fenêtres isolées ne seront pas rouvertes.}}</translation>
+<translation id="3286538390144397061">Redémarrer maintenant</translation>
+<translation id="4516295550397314406">Les clés API Crux sont manquantes. Certaines fonctionnalités de Crux vont être désactivées.</translation>
+<translation id="8926637909431618259">Poursuivre l'exécution des applications en arrière-plan après la fermeture de Crux</translation>
+<translation id="518125528057094977">Crux vous avertit avant de charger un site à l'aide d'une connexion non sécurisée</translation>
+<translation id="9040650175336818180">Lorsque vous fermerez toutes les fenêtres Crux, vous serez déconnecté de la plupart des sites, à l'exception de votre compte Crux si vous êtes connecté à Crux. Pour autoriser les sites à se souvenir de vous, <ph name="SETTINGS_LINK"/>.</translation>
+<translation id="3352986031709923790">angle supérieur droit de la zone de recherche : <ph name="RIGHT"/> % droite, <ph name="TOP"/> % haut</translation>
+<translation id="7261356974224431851">Données Crux de votre compte</translation>
+<translation id="3066589242556252716">Utilisez vos mots de passe avec Crux sur votre téléphone</translation>
+<translation id="2645435784669275700">Crux OS</translation>
+<translation id="3048079990618405094">Passer au profil Crux existant ?</translation>
+<translation id="3412460710772753638">Dans le Gestionnaire de mots de passe sur cet appareil</translation>
+<translation id="1642172973209944145">Pour accéder à vos favoris et plus encore depuis <ph name="DEVICE"/>, connectez-vous à Crux</translation>
+<translation id="3438772217992559640">Utiliser la recherche dans des images sur cet onglet</translation>
+<translation id="9125156964140304685">Profitez de la navigation sécurisée avec protection renforcée avec Crux sur votre téléphone</translation>
+<translation id="1560885264468818825">Personnalisation de Crux...</translation>
+<translation id="5853262807109651878">Cette action aura pour effet de supprimer <ph name="ITEMS_COUNT"/> éléments de cet appareil. Pour récupérer vos données ultérieurement, connectez-vous à Crux en tant que <ph name="USER_EMAIL"/>.</translation>
+<translation id="6041277479134153068"><ph name="SHORTCUT"/> permet de passer d'un profil Crux à un autre</translation>
+<translation id="2431522662625621653">Veuillez fermer toutes les fenêtres de Crux, puis réessayer.</translation>
+<translation id="6403615519546797192">Pour partager votre fenêtre, autorisez l'enregistrement d'écran pour Crux dans les réglages système</translation>
+<translation id="4490708147410176552"><ph name="EXISTING_USER"/> est déjà connecté.  Pour séparer votre navigation, connectez-vous à Crux dans votre propre profil en tant que <ph name="USER_EMAIL_ADDRESS"/>.</translation>
+<translation id="6984642917831330000">QR code pour télécharger le navigateur Crux sur des appareils mobiles</translation>
+<translation id="6743320394667206268">Rappel : Les meilleures fonctionnalités de sécurité de Crux dans votre poche</translation>
+<translation id="3994220597489812708">Pour partager votre écran, autorisez l'enregistrement d'écran pour Crux dans les réglages système.</translation>
+<translation id="3597003331831379823">Échec de l'exécution de la configuration avec des droits élevés. <ph name="METAINSTALLER_ERROR"/></translation>
+<translation id="8359955320646838889">Connectez-vous à Crux</translation>
+<translation id="4715861697868215075">Les données de navigation de cet utilisateur vont être supprimées de cet appareil. Pour les récupérer, connectez-vous à Crux en tant que <ph name="USER_EMAIL"/>.</translation>
+<translation id="3667616615096815454">Installation impossible. Le serveur ne reconnaît pas l'appli.</translation>
+<translation id="1128485277465085828">Utiliser votre <ph name="BEGIN_LINK"/>propre phrase secrète<ph name="END_LINK"/> pour chiffrer toutes les données Crux de votre compte Crux. Les adresses et les modes de paiement Crux Pay ne seront pas chiffrés. L'historique de navigation de Crux ne sera pas synchronisé.</translation>
+<translation id="1807774211756215222">Ouvrir le lien dans un nouvel ongle&amp;t Crux</translation>
+<translation id="387105482057676379">Associez Crux et d'autres services Crux à des fins de personnalisation et autres</translation>
+<translation id="3729187154190517324">Approfondissez votre recherche en ajoutant plusieurs onglets, fichiers et outils avec le bouton "Ajouter un onglet et plus".</translation>
+<translation id="6223591157147483346">Gérer les profils Crux</translation>
+<translation id="6301174601881454686">Découvrez pourquoi Crux bloque certains téléchargements</translation>
+<translation id="2189149060536531804">Crux vous avertira si quelque chose doit être examiné</translation>
+<translation id="6324134303015966238">Crux précharge des pages susceptibles de vous intéresser afin qu'elles se chargent plus rapidement lorsque vous les consultez</translation>
+<translation id="3810973564298564668">Gérer</translation>
+<translation id="63179432559608555">Pour utiliser vos mots de passe enregistrés, scannez le QR code, téléchargez Crux pour iOS et connectez-vous à votre compte Crux</translation>
+<translation id="3846683726093018685">**Résume :** En une seule phrase de moins de 30 mots, décris le sujet principal et l'objectif du contenu de la capture d'écran.
+
+          **Suggère des questions** : génère une liste à puces de trois à cinq questions qui poussent à la réflexion et qu'un utilisateur pourrait poser pour mieux comprendre la capture d'écran. Ces questions doivent inclure au moins une question portant spécifiquement sur un objet visuel, sa conception ou son emplacement.</translation>
+<translation id="8712243328390627600"><ph name="PAGE_TITLE"/> – Crux Origin</translation>
+<translation id="5320794032659389130">Pour accéder à vos favoris et plus encore sur tous vos appareils, connectez-vous à Crux</translation>
+<translation id="1667951082362971938">{COUNT,plural, =1{Votre administrateur vous demande de relancer Crux pour installer cette mise à jour. Votre fenêtre isolée ne sera pas rouverte.}one{Votre administrateur vous demande de relancer Crux pour installer cette mise à jour. # fenêtre isolée ne sera pas rouverte.}other{Votre administrateur vous demande de relancer Crux pour installer cette mise à jour. # fenêtres isolées ne seront pas rouvertes.}}</translation>
+<translation id="3885770153807205175">Outil de sélection de langue</translation>
+<translation id="8169475317844505997">Personnalisez et contrôlez Crux. Une action de votre part est requise. Cliquez pour en savoir plus.</translation>
+<translation id="5861011223535678721">Cliquez sur votre nom pour ouvrir Crux et commencer à naviguer.</translation>
+<translation id="3892148308691398805">Copier le texte</translation>
+<translation id="6134532442918922764">L'utilisateur <ph name="EXISTING_USER"/> est déjà connecté à ce profil Crux. Crux peut vous créer un profil de navigation individuel.</translation>
+<translation id="3941890832296813527">Erreur d'installation : le nom de fichier du programme d'installation est incorrect ou non compatible.</translation>
+<translation id="5768034643400638618">Crux tente de copier les mots de passe. Saisissez votre mot de passe Windows pour autoriser cette opération.</translation>
+<translation id="7801218800734016978">Pour accéder à vos informations enregistrées et plus encore sur tous vos appareils, connectez-vous à Crux</translation>
+<translation id="2287021792442739546">Les mots de passe, modes de paiement et adresses que vous avez enregistrés dans votre compte Crux seront supprimés de cet appareil. Pour les utiliser de nouveau dans Crux, reconnectez-vous.</translation>
+<translation id="395904275706073188">Impossible de lire les pages protégées. Essayez une autre page.</translation>
+<translation id="4194619960643453552">Découvrir comment Crux vous protège</translation>
+<translation id="3967822245660637423">Téléchargement terminé</translation>
+<translation id="1486377520191913768">Lorsque vous tapez du texte dans la barre d'adresse ou le champ de recherche, Crux l'envoie aux outils de recherche, d'IA et d'agent de votre organisation pour obtenir des suggestions.</translation>
+<translation id="1311808042904310985">À propos de &amp;Crux for Testing</translation>
+<translation id="1401412536352561978">Vous pouvez utiliser le bouton "Recherche Crux dans Crux" situé dans la barre d'outils pour rouvrir la Recherche Crux dans Crux afin de poser des questions pendant que vous naviguez</translation>
+<translation id="1152920704813762236">À propos de Crux OS</translation>
+<translation id="4016217212818346953">Protégez-vous avec Gestionnaire de mots de passe</translation>
+<translation id="3703994572283698466">Crux OS dépend d'autres <ph name="BEGIN_LINK_CROS_OSS"/>logiciels Open Source<ph name="END_LINK_CROS_OSS"/>, et l'<ph name="BEGIN_LINK_LINUX_OSS"/>environnement de développement Linux<ph name="END_LINK_LINUX_OSS"/> en est un.</translation>
+<translation id="4022972681110646219">Traduire l'écran</translation>
+<translation id="4023601594785368013">Langue d'origine : <ph name="LANGUAGE"/></translation>
+<translation id="5014350008636338555">Ouvrez les liens dans Crux depuis n'importe quelle appli. Crux est épinglé à la barre des tâches pour un accès plus simple.</translation>
+<translation id="6056473803837713617">Aidez-nous à améliorer Crux en nous signalant vos <ph name="BEGIN_LINK"/>paramètres actuels<ph name="END_LINK"/></translation>
+<translation id="4050175100176540509">La dernière version propose d'importantes améliorations de la sécurité ainsi que de nouvelles fonctionnalités.</translation>
+<translation id="4055805654398742145">Gestionnaire de mots de p&amp;asse</translation>
+<translation id="8592803269024809347">{COUNT,plural, =1{Votre organisation ferme automatiquement Crux lorsqu'il n'est pas utilisé pendant 1 minute. Les données de navigation sont supprimées. Il peut s'agir de l'historique, de la saisie automatique et des téléchargements.}one{Votre organisation ferme automatiquement Crux lorsqu'il n'est pas utilisé pendant # minute. Les données de navigation sont supprimées. Il peut s'agir de l'historique, de la saisie automatique et des téléchargements.}other{Votre organisation ferme automatiquement Crux lorsqu'il n'est pas utilisé pendant # minutes. Les données de navigation sont supprimées. Il peut s'agir de l'historique, de la saisie automatique et des téléchargements.}}</translation>
+<translation id="5794951150713244901">Accéder à la page "À propos de Crux"</translation>
+<translation id="7484694363661689410">Personnalisez Crux pour donner un nouveau look à votre navigateur</translation>
+<translation id="6742718046535588735">P&amp;ersonnaliser Crux</translation>
+<translation id="4148957013307229264">Installation...</translation>
+<translation id="7863103288916628669">Mettre à jour Crux pour rester protégé</translation>
+<translation id="5011704081781303429"><ph name="PAGE_TITLE"/> - Connexion au réseau - Crux Origin</translation>
+<translation id="673762737245031041"><ph name="EXISTING_USER"/> est déjà connecté(e). Pour séparer votre navigation, connectez-vous à Crux dans votre propre profil en tant que <ph name="USER_EMAIL_ADDRESS"/>. Vous pourrez aussi accéder à votre liste de lecture et à d'autres données sur tous vos appareils.</translation>
+<translation id="8737702162874008010">Découvrez des applications, des jeux, des extensions et des thèmes exceptionnels pour Crux.</translation>
+<translation id="7159041739481537654">Pour accéder à cette extension et plus encore sur tous vos ordinateurs, connectez-vous à Crux</translation>
+<translation id="8899635562565389308">Pour te protéger en ligne avec les choix de ton parent, passe au profil Crux sur lequel tu es déjà connecté en tant que <ph name="USER_EMAIL_ADDRESS"/></translation>
+<translation id="4222932583846282852">Annulation…</translation>
+<translation id="4224210481850767180">L'installation a été annulée.</translation>
+<translation id="7140718403556599607">Associer vos données Crux à ce compte ?</translation>
+<translation id="4732930052828648898">Vous avertit en cas de sites dangereux, y compris ceux dont Crux n'avait pas connaissance, en analysant plus de données provenant des sites que la protection standard. Vous pouvez ignorer les avertissements de Crux.</translation>
+<translation id="3229344665738114895">Se déconnecter de Crux</translation>
+<translation id="3262506503470845422">Obtenir de l'aide avec Crux</translation>
+<translation id="4275788652681621337">Fermer le panneau latéral</translation>
+<translation id="4281844954008187215">Conditions d'utilisation</translation>
+<translation id="8451052931615825296">Échec de l'installation suite à une erreur non spécifiée. Si Crux est en cours d'exécution, veuillez le fermer, puis réessayer.</translation>
+<translation id="4808681675780095308">Exporter les mots de passe depuis Crux</translation>
+<translation id="4304713468139749426">Gestionnaire de mots de passe</translation>
+<translation id="4334241893986177674">Rechercher dans cette capture d'écran</translation>
+<translation id="3273779147445499462">Lancer Crux au démarrage de Windows</translation>
+<translation id="4400772909124543403">Aucune mise à jour disponible</translation>
+<translation id="9183662282810237335">Quitter Crux quand même ?</translation>
+<translation id="4413205837991854510">Toujours afficher le raccourci de recherche dans des images</translation>
+<translation id="4065288863231444640">Laisser Crux s'exécuter en arrière-plan</translation>
+<translation id="7600529344256374830">{NUM_EXTENSIONS,plural, =1{Crux vous recommande de la supprimer. <ph name="BEGIN_LINK"/>En savoir plus sur les extensions prises en charge<ph name="END_LINK"/>}one{Crux vous recommande de la supprimer. <ph name="BEGIN_LINK"/>En savoir plus sur les extensions prises en charge<ph name="END_LINK"/>}other{Crux vous recommande de les supprimer <ph name="BEGIN_LINK"/>En savoir plus sur les extensions prises en charge<ph name="END_LINK"/>}}</translation>
+<translation id="8760150460969153956">Personnaliser et contrôler Crux</translation>
+<translation id="4427306783828095590">La protection renforcée assure une meilleure protection contre l'hameçonnage et les logiciels malveillants</translation>
+<translation id="4434353761996769206">Erreur du programme d'installation : <ph name="INSTALLER_ERROR"/></translation>
+<translation id="2256351986673547713"><ph name="MANAGER"/> gère Crux</translation>
+<translation id="3579012341787637143">Ajouter un profil Crux</translation>
+<translation id="6786534271003695094">À propos de Crux for Testing</translation>
+<translation id="3554849519063364190">Pour utiliser et enregistrer des données Crux dans votre compte Crux, saisissez votre phrase secrète</translation>
+<translation id="4493028449971051158">Erreur au démarrage : Veuillez exécuter le programme d'installation en tant qu'administrateur.</translation>
+<translation id="4501471624619070934">L'installation a échoué, car l'accès est limité dans ce pays.</translation>
+<translation id="733107613827806553">Vous pouvez épingler la Recherche Crux dans le panneau latéral pour poser des questions pendant que vous naviguez</translation>
+<translation id="261385861314431340">Cette extension n'a pas publié de pratiques en matière de confidentialité, comme la façon dont elle collecte et utilise les données. Crux vous recommande de la supprimer.</translation>
+<translation id="1543743817527538925">Bienvenue dans Crux Origin, une nouvelle fenêtre du navigateur a été ouverte</translation>
+<translation id="5743415084812330205">Crux a besoin de votre autorisation pour cartographier votre environnement et suivre vos mains</translation>
+<translation id="1892781889393497589">Vous êtes déjà connecté en tant que <ph name="USER_EMAIL_ADDRESS"/> dans un autre profil Crux</translation>
+<translation id="1878185978731985193">Crux précharge les pages, ce qui accélère la navigation et la recherche. <ph name="BEGIN_LINK"/>En savoir plus sur le préchargement des pages<ph name="END_LINK"/></translation>
+<translation id="4549180975214802957">Améliorez la sécurité en ligne pour tous en signalant un site que vous jugez dangereux.</translation>
+<translation id="4294475383973673714">Crux a bloqué ce téléchargement, car vous avez désactivé la navigation sécurisée et le fichier ne peut pas être validé</translation>
+<translation id="762086818498823563">Essayez Crux Lens avec Crux sur votre téléphone</translation>
+<translation id="4594305310729380060">Dans le Gestionnaire de mots de passe sur cet appareil</translation>
+<translation id="6793158849355298579">Applications Crux Origin</translation>
+<translation id="4598116752460667024">Rechercher n'importe quel processus dans la liste.</translation>
+<translation id="4970880042055371251">Version de Crux OS</translation>
+<translation id="2182657378556811785">Mise à jour presque terminée. Relancez Crux pour la finaliser.</translation>
+<translation id="7564654918609894893">Accélère les sites avec le moteur V8 de Crux, mais rend Crux légèrement moins résistant aux attaques</translation>
+<translation id="7960968658810899127">Ouvrir Rechercher avec Crux</translation>
+<translation id="6085682450731197648">Profil Crux</translation>
+<translation id="7402642357351265733">Si vous partagez aussi les rapports d'utilisation Crux, ceux-ci incluent les URL que vous consultez</translation>
+<translation id="4673710618874938871">Connexion en tant que <ph name="USER_NAME"/>, abonnement. Ouvrir le menu du compte</translation>
+<translation id="3131908831710482135">Le profil semble être utilisé dans le cadre d'un autre processus Crux (<ph name="PROCESS_ID"/>) sur un autre ordinateur (<ph name="HOST_NAME"/>). Ce profil a été verrouillé de sorte qu'il ne soit pas endommagé. Si vous êtes sûr que le profil n'est utilisé dans le cadre d'aucun autre processus, vous pouvez le déverrouiller et relancer Crux.</translation>
+<translation id="4680828127924988555">Annuler l'installation</translation>
+<translation id="1264605440274694308">Certaines de vos données Crux n'ont pas encore été enregistrées dans votre compte Crux. Patientez quelques minutes avant de vous déconnecter. Si vous vous déconnectez maintenant, ces données seront supprimées.</translation>
+<translation id="1223697995374373215">Lorsque vous êtes connecté, vous pouvez utiliser vos mots de passe et d'autres éléments de votre compte Crux dans Crux. <ph name="SHORTCUT"/> peut modifier les paramètres de vos services Crux.</translation>
+<translation id="1077090907886397196">Un utilisateur s'est récemment connecté à Crux sur cet ordinateur en tant que <ph name="ACCOUNT_EMAIL_LAST"/>. Veuillez créer un autre utilisateur Crux pour séparer vos informations.</translation>
+<translation id="4724676981607797757">Échec de l'installation en raison d'une erreur de protocole non compatible.</translation>
+<translation id="3746773853260047211">Quitter Crux quand même ?</translation>
+<translation id="1064905553558350316">Une mise à jour spéciale de sécurité pour Crux vient d'être installée. Veuillez redémarrer le navigateur. Vos onglets seront restaurés.</translation>
+<translation id="4941816441131888792">Vous n'avez pas consulté le site récemment. Crux a supprimé "<ph name="PERMISSION_2"/>", "<ph name="PERMISSION_1"/>" et <ph name="COUNT"/> autre(s).</translation>
+<translation id="1249664627508476154">Si Gemini dans Crux est ouvert, le panneau latéral reste ouvert lorsque vous créez des onglets</translation>
+<translation id="4934686761106429845">Le correcteur orthographique utilisé est le même que celui employé dans la recherche Crux. Le texte que vous saisissez dans le navigateur est envoyé à Crux. Vous pouvez toujours modifier ce comportement dans les paramètres.</translation>
+<translation id="5316926366668617296">Fermer la Recherche Crux dans Crux</translation>
+<translation id="2899369907387169108">Utiliser Crux sans compte</translation>
+<translation id="4839733921943823254">Épingler le raccourci</translation>
+<translation id="2324590196947515494">Règle de trafic entrant pour Crux Origin autorisant le trafic mDNS</translation>
+<translation id="711601904575862069">Relancer et mettre à jour &amp;Crux</translation>
+<translation id="4918086044614829423">Accepter</translation>
+<translation id="4918844574251943176">Image copiée</translation>
+<translation id="290724999473567595">Pour accéder à votre liste de lecture et plus encore sur tous vos appareils, connectez-vous à Crux</translation>
+<translation id="8473169063268598207">Crux est exécuté en mode arrière-plan</translation>
+<translation id="8935861979358652612">Cliquer pour fermer la boîte de dialogue de connexion Crux</translation>
+<translation id="7988620186753787349">Utilisez les profils Crux pour dissocier toutes vos données Crux. Créez des profils pour vos amis et votre famille, ou créez un profil pour travailler et un autre pour vous divertir.</translation>
+<translation id="1637728288331654388">Les invités peuvent utiliser Crux sans laisser aucune trace.</translation>
+<translation id="844471735881341044">Votre compte dans Crux</translation>
+<translation id="2458024341132918387">Ajouter un utilisateur à Crux</translation>
+<translation id="2033688757301422080">Mode IA de la recherche Crux</translation>
+<translation id="504699503110800016">Ouvrez le menu à développer</translation>
+<translation id="3068851867162685246">Accédez à tous vos services Crux préférés avec Crux sur votre <ph name="DEVICE_TYPE"/></translation>
+<translation id="2995025030822668865">Recherche Crux dans le panneau latéral</translation>
+<translation id="531846716219601928">Crux a besoin de l'autorisation de suivre vos mains</translation>
+<translation id="5406591571925937375">Vous n'avez pas consulté le site récemment. Crux a supprimé "<ph name="PERMISSION_1"/>", "<ph name="PERMISSION_2"/>" et "<ph name="PERMISSION_3"/>".</translation>
+<translation id="7373252076476584049">Connectez-vous à Crux</translation>
+<translation id="5174969993834422967">Vous bloquez généralement les notifications. Pour autoriser ce site à vous en envoyer, cliquez sur l'icône de notification dans l'angle droit de la barre d'adresse.</translation>
+<translation id="5174983315706567306">Espace disque insuffisant.</translation>
+<translation id="5856718322655582374">Le compte Crux nécessite une réauthentification</translation>
+<translation id="1151892567110270678">Reprenez là où vous en étiez avec Crux sur iOS.</translation>
+<translation id="6234515504547364178">Se déconnecter de Crux</translation>
+<translation id="5234764350956374838">Ignorer</translation>
+<translation id="5794875214606949095">Vous pouvez épingler le panneau latéral de la Recherche Crux pour poser des questions pendant que vous naviguez</translation>
+<translation id="2173410094692067091">Téléchargez l'appli Crux pour enregistrer des mots de passe où que vous soyez</translation>
+<translation id="8586264863973514035">Pour appliquer vos modifications, relancez Crux</translation>
+<translation id="5286907366254680517">Détecté</translation>
+<translation id="6733664389109213679">Télécharger l'appli Crux</translation>
+<translation id="5744850874246079398">Rechercher avec Crux</translation>
+<translation id="3931272093795955945">Service interne de mise à jour Crux</translation>
+<translation id="6214255602211289863">Utilisez-les avec d'autres fonctionnalités Gemini dans Crux</translation>
+<translation id="5346389065299425353">Approfondissez votre recherche en ajoutant plusieurs onglets, fichiers et outils</translation>
+<translation id="8217567834150562001">Consultez un aperçu rapide de ce document et posez des questions avec Gemini dans Crux</translation>
+<translation id="7573068992266397941">Crux a identifié des recommandations de sécurité à examiner</translation>
+<translation id="4091450636786731519">Autres profils Crux</translation>
+<translation id="1599069719518507429">ChromeOS n'a pas pu enregistrer les données Crux dans votre compte Crux, car les informations de connexion de votre compte ne sont plus à jour</translation>
+<translation id="5627558010396622071">Vous vous connectez avec un compte géré et donnez le contrôle de votre profil Crux à son administrateur. Vos données Crux, telles que les applications, les favoris, l'historique, les mots de passe et les autres paramètres, vont être définitivement associées à <ph name="USER_NAME"/>. Vous pouvez supprimer ces données via le tableau de bord des comptes Crux, mais vous ne pouvez pas les associer à un autre compte. <ph name="LEARN_MORE"/></translation>
+<translation id="5368118228313795342">Code supplémentaire : <ph name="EXTRA_CODE"/>.</translation>
+<translation id="2487133103111559902">Pour bénéficier de la personnalisation, ajoutez Crux à l'activité sur le Web et les applications</translation>
+<translation id="8095300464301457075">Ouvrir Rechercher avec Crux</translation>
+<translation id="5015399889841079397">Découvrez pourquoi Crux bloque certains fichiers</translation>
+<translation id="1786715389543715322">Mise à jour de Crux (<ph name="PROGRESS_PERCENT"/>)…</translation>
+<translation id="9152197892188131522"><ph name="EXISTING_USER"/> est déjà connecté(e). Pour séparer votre navigation, connectez-vous à Crux dans votre propre profil en tant que <ph name="USER_EMAIL_ADDRESS"/>. Vous pourrez aussi accéder à vos extensions et à d'autres données sur tous vos appareils.</translation>
+<translation id="7021823858304886493">Autoriser la connexion à Crux</translation>
+<translation id="5886267760260165836">Supprimer de Crux</translation>
+<translation id="2959974995686282411">Réduit les performances, mais rend Crux plus résistant aux attaques</translation>
+<translation id="6460610273975817655">Définir Crux comme navigateur par défaut</translation>
+<translation id="4516139103417182282"><ph name="PAGE_TITLE"/> – Crux Origin Bêta</translation>
+<translation id="604223321106006231">{NUM_TABS,plural, =1{Crux recommande de suspendre l'onglet qui ralentit votre navigateur}one{Crux recommande de suspendre l'onglet qui ralentit votre navigateur}other{Crux recommande de suspendre les onglets qui ralentissent votre navigateur}}</translation>
+<translation id="4945245438748940550">Crux risque de ne pas fonctionner correctement, car la compatibilité n'est plus assurée sur cette distribution Linux.</translation>
+<translation id="6319119918127949032">Crux a bloqué ce téléchargement, car le fichier peut compromettre vos comptes personnels et de réseaux sociaux</translation>
+<translation id="4569358597181864422">Fermer le panneau de la Recherche Crux</translation>
+<translation id="1491554273210180094">Veuillez patienter pendant que Crux installe les dernières mises à jour du système.</translation>
+<translation id="1656660512552209571">Crux tente de modifier les mots de passe. Saisissez votre mot de passe Windows pour autoriser cette opération.</translation>
+<translation id="6542545316856400979">Travaillez de manière fluide avec vos applis préférées, comme Crux Drive et YouTube, où que vous soyez grâce à Crux.</translation>
+<translation id="5524890928877629608">angle supérieur gauche de la zone de recherche : <ph name="LEFT"/> % gauche, <ph name="TOP"/> % haut</translation>
+<translation id="232381795826373334">Ouvrir les PDF dans Crux</translation>
+<translation id="5536164441519929134">Posez une question<ph name="LINE_BREAK"/>concernant cet onglet</translation>
+<translation id="2953787118390010158">Pour des raisons de sécurité, Crux désactive l'optimisation JavaScript lorsque vous consultez un site pour la première fois.
+
+Si cette page ne fonctionne pas comme prévu, essayez d'autoriser l'optimisation.</translation>
+<translation id="7074160267408082133">Afficher Gemini dans Crux dans la barre de menu Mac et activer le raccourci clavier</translation>
+<translation id="6681396493116899313"><ph name="EXISTING_USER"/> est déjà connecté. Pour séparer votre navigation, connectez-vous à Crux dans votre propre profil en tant que <ph name="USER_EMAIL_ADDRESS"/>. Vous pourrez aussi accéder à vos informations enregistrées et à d'autres données de <ph name="DEVICE"/>.</translation>
+<translation id="5579324208890605088">Erreur au démarrage : Veuillez exécuter le programme d'installation en tant qu'utilisateur standard, et non en tant qu'administrateur.</translation>
+<translation id="5742148514980276317">Utilisez Crux par défaut et épinglez-le</translation>
+<translation id="2067403701471125384">{COUNT,plural, =1{Votre administrateur exige que vous relanciez Crux pour installer une mise à jour. Votre fenêtre isolée ne sera pas rouverte.}one{Votre administrateur exige que vous relanciez Crux pour installer une mise à jour. # fenêtre isolée ne sera pas rouverte.}other{Votre administrateur exige que vous relanciez Crux pour installer une mise à jour. # fenêtres isolées ne seront pas rouvertes.}}</translation>
+<translation id="5596627076506792578">Plus d'options</translation>
+<translation id="5605834417512968703">Sélectionnez un objet dans lequel effectuer une recherche à l'aide de la recherche dans des images ou appuyez sur Échap pour quitter cette fonctionnalité</translation>
+<translation id="1449737388636870149">Une <ph name="IMPORTANT_UPDATE"/> est prête. Vous pouvez relancer Crux maintenant ou le configurer pour qu'il se mette à jour la prochaine fois que votre écran restera allumé et inutilisé pendant <ph name="IDLE_DURATION"/>.</translation>
+<translation id="5618818588972826921">Sélectionnez le texte ou l'image à rechercher, ou appuyez sur Échap pour quitter la recherche dans une image</translation>
+<translation id="6114894200189893660">{0,plural, =0{Une mise à jour de Crux est disponible}=1{Une mise à jour de Crux est disponible}one{Une mise à jour de Crux est disponible depuis # jour}other{Une mise à jour de Crux est disponible depuis # jours}}</translation>
+<translation id="1023472437588692618">Toujours supprimer les données des sites de votre appareil lorsque vous fermez Crux</translation>
+<translation id="2907309840311035374">Veuillez redémarrer Crux maintenant</translation>
+<translation id="6474983757093780541">Pour recevoir les futures mises à jour de Crux, vous devez disposer de Windows 10 version 1809 ou d'une version ultérieure. Cet ordinateur utilise une ancienne version de Windows 10.</translation>
+<translation id="6892355369496093340">C'est bon ! Avec la Recherche Crux dans le panneau latéral, vous pouvez désormais facilement poser des questions tout en naviguant.</translation>
+<translation id="3117204675033805491">Crux LLC</translation>
+<translation id="2335583906071111058">Afficher Crux dans cette langue</translation>
+<translation id="569897634095159764">Impossible de se connecter à Internet. Le serveur proxy exige que vous vous authentifiiez.</translation>
+<translation id="1834213228893578875">Crux libère de la mémoire dans les onglets inactifs. Ainsi, les onglets actifs et d'autres applis peuvent utiliser davantage de ressources, et Crux reste rapide. Vos onglets inactifs redeviennent actifs lorsque vous les consultez. <ph name="BEGIN_LINK"/>En savoir plus sur l'économiseur de mémoire<ph name="END_LINK"/></translation>
+<translation id="37982648192387092">Si vous avez oublié votre phrase secrète ou si vous souhaitez modifier ce paramètre, <ph name="SETTINGS_LINK"/> les données Crux de votre compte</translation>
+<translation id="6496432428231122892">Personnaliser et contrôler Crux. Définir Crux comme navigateur par défaut.</translation>
+<translation id="3006867070710912425">Synchronisez parfaitement vos mots de passe, vos favoris et votre historique sur tous vos appareils en définissant Crux comme navigateur par défaut.</translation>
+<translation id="5809516625706423866">Impossible de se connecter à Internet : erreur HTTP 401 (accès non autorisé). Veuillez vérifier la configuration de votre proxy.</translation>
+<translation id="4357233141939741487">Accélère les sites avec le moteur V8 de Crux, mais rend Crux légèrement moins résistant aux attaques. Ce paramètre est désactivé.</translation>
+<translation id="189181393319017690">Pour utiliser et enregistrer des données Crux dans votre compte Crux, mettez à jour Crux</translation>
+<translation id="5824893331272123205">Impossible de charger ce panneau. Réessayez.</translation>
+<translation id="4097586589414304558">Bienvenue dans Crux Origin</translation>
+<translation id="5871205389137001634">Cliquer pour quitter la recherche dans des images</translation>
+<translation id="2841570169150499142">Crux a détecté que ces éléments contiennent des logiciels malveillants :</translation>
+<translation id="3955583201925082436">Crux vérifie régulièrement que les paramètres de votre navigateur sont les plus sûrs possibles. Si vous devez examiner quoi que ce soit, nous vous le signalerons.</translation>
+<translation id="5895138241574237353">Redémarrer</translation>
+<translation id="1693800346164681684">Gemini Enterprise dans Crux</translation>
+<translation id="5903106910045431592"><ph name="PAGE_TITLE"/> - Connexion au réseau</translation>
+<translation id="5924017743176219022">Connexion à Internet…</translation>
+<translation id="5941711191222866238">Réduire</translation>
+<translation id="6817360509700050713">Pour accéder à ce favori et plus encore sur tous vos appareils, connectez-vous à Crux</translation>
+<translation id="8358992257552281597">Personnalisez Crux</translation>
+<translation id="5960071705175224773">Vos paramètres ont été modifiés par une appli inconnue</translation>
+<translation id="8185626977310596514">{COUNT,plural, =1{Votre organisation ferme automatiquement Crux lorsqu'il n'est pas utilisé pendant 1 minute.}one{Votre organisation ferme automatiquement Crux lorsqu'il n'est pas utilisé pendant # minute.}other{Votre organisation ferme automatiquement Crux lorsqu'il n'est pas utilisé pendant # minutes.}}</translation>
+<translation id="4824935505328440023">Mettre à jour Crux pour lancer la synchronisation</translation>
+<translation id="5990360079535151574">Vous pouvez rouvrir les tâches contextuelles à partir du bouton "Tâches contextuelles" de la barre d'outils pour poser des questions pendant que vous naviguez</translation>
+<translation id="6003112304606738118">Téléchargement… <ph name="HOURS"/> heure(s) restante(s)</translation>
+<translation id="6009821354356307391">Posez une question complémentaire</translation>
+<translation id="6040143037577758943">Fermer</translation>
+<translation id="4355316461031065576">Faites vos achats en ligne en toute simplicité avec l'appli Crux sur votre <ph name="DEVICE_TYPE"/></translation>
+<translation id="700488072601322385">Pour protéger vos données, autorisez Crux à supprimer les autorisations des sites que vous n'avez pas consultés récemment. Ne bloque pas les notifications.</translation>
+<translation id="6108870085013051624">&amp;Ouvrir dans Crux</translation>
+<translation id="6069027071882229820">Copier en tant qu'image</translation>
+<translation id="2227637324665471725">L'extension <ph name="EXTENSION_NAME"/> a été ajoutée à Crux</translation>
+<translation id="8544202331300175414">Personnalisez et contrôlez Crux. Une mise à jour est disponible.</translation>
+<translation id="2384462470408036561">Activée • Crux ne peut pas vérifier d'où vient cette extension</translation>
+<translation id="1801492385073796430">Votre compte dans Crux</translation>
+<translation id="683569473304300446">Autoriser l'extension à afficher les demandes d'accès dans la barre d'outils Crux</translation>
+<translation id="1051724191135574918">Crux a bloqué <ph name="FILE_NAME"/>, car ce fichier est dangereux.</translation>
+<translation id="4134877951993214073">Crux se fermera bientôt et supprimera les données</translation>
+<translation id="6430838767149890437">Vous pouvez passer d'un profil Crux à un autre ici</translation>
+<translation id="7815000350132166985">Si vous autorisez les cookies, Crux peut les utiliser pour le préchargement</translation>
+<translation id="6165508094623778733">En savoir plus</translation>
+<translation id="2385148067273402682">Effacer les données Crux de votre compte</translation>
+<translation id="3595098593951803706">Ce fichier est peut-être dangereux<ph name="LINE_BREAK"/>Si vous fournissez le mot de passe, Crux peut vérifier ce téléchargement. Des infos sur le fichier sont envoyées à la navigation sécurisée Crux, mais son contenu et le mot de passe restent sur votre appareil.</translation>
+<translation id="6182736845697986886">Échec de l'installation en raison d'une erreur interne du serveur de mise à jour.</translation>
+<translation id="7160280630144873689">Vérifiez si vous êtes bien connecté à Crux sur votre <ph name="TARGET_DEVICE_NAME"/>, puis procédez de nouveau à l'envoi.</translation>
+<translation id="7533261615376681547">Recherchez des informations et posez des questions depuis n'importe où, même si Crux est réduit. Permet à Crux de s'exécuter en arrière-plan.</translation>
+<translation id="3198092434501739035">Cet ordinateur dispose déjà d'une version plus récente de Crux. Si le logiciel ne fonctionne pas, veuillez le désinstaller, puis réessayer.</translation>
+<translation id="6674834343317525985">{0,plural, =0{Crux va être relancé maintenant}=1{Crux va être relancé dans 1 seconde}one{Crux va être relancé dans # seconde}other{Crux va être relancé dans # secondes}}</translation>
+<translation id="1067668493276060947">Crux se mettra à jour quand l'écran ne sera pas utilisé</translation>
+<translation id="2118209887795867570">Pour télécharger des fichiers, Crux a besoin de l'autorisation d'accéder à l'espace de stockage</translation>
+<translation id="7651600795135059130">Les URL sont vérifiées d'après une liste de sites dangereux stockée dans Crux</translation>
+<translation id="3067121964085011295">Définir Crux en tant que navigateur par défaut</translation>
+<translation id="6248988683584659830">Rechercher dans les paramètres</translation>
+<translation id="1069816456501198519">Profitez des meilleures fonctionnalités de sécurité de Crux où que vous soyez avec l'appli Crux sur votre téléphone</translation>
+<translation id="1493876212397696488">Se déconnecter de Crux ?</translation>
+<translation id="4080794466140282710">Ces onglets utilisent des ressources supplémentaires. Pour améliorer les performances, autorisez Crux à les désactiver.</translation>
+<translation id="8207615854604075814">Personnaliser votre profil Crux</translation>
+<translation id="3792238845239580301">Nommer votre profil Crux</translation>
+<translation id="9183069048396182343">Vous pouvez utiliser le bouton "Recherche Crux dans le panneau latéral" situé dans la barre d'outils pour rouvrir la Recherche Crux dans le panneau latéral afin de poser des questions pendant que vous naviguez</translation>
+<translation id="8225342855247269800">Une extension vous demande de vous connecter à Crux</translation>
+<translation id="3170512686800728745">Crux a bloqué <ph name="FILE_NAME"/>, car ce fichier peut être dangereux.</translation>
+<translation id="3481381799804660597">Le bouton "Panneau de la Recherche Crux" de la barre d'outils a une nouvelle icône. Cliquez dessus pour poser des questions pendant que vous naviguez avec le panneau de la Recherche Crux.</translation>
+<translation id="907289010412428759">Votre webcam est en cours d'utilisation dans Crux.</translation>
+<translation id="6808654310801743869">Une autre opération est en cours dans Crux. Veuillez réessayer plus tard.</translation>
+<translation id="4170089732624594017">Il est désormais plus facile d'utiliser Crux avec votre compte Crux et sur des ordinateurs partagés.</translation>
+<translation id="3347140333536981335">Accédez facilement aux fonctionnalités que vous connaissez, appréciez et auxquelles vous faites confiance en définissant Crux comme navigateur par défaut.</translation>
+<translation id="8478158719511672893">Raccourci Crux</translation>
+<translation id="8915717746157955154">Crux a bloqué ce téléchargement, car le fichier n'est pas souvent téléchargé et peut être dangereux</translation>
+<translation id="8173573245876783365">Voulez-vous vraiment désinstaller Crux ?</translation>
+<translation id="6375219077595103062">Ajouter un raccourci vers le Gestionnaire de mots de passe</translation>
+<translation id="6388799252195623474">aide-moi avec ça</translation>
+<translation id="2787646371244561663">Pour continuer, connectez-vous à Crux en tant que <ph name="EMAIL"/>. Cela permet de vérifier que vous avez bien les règles de votre organisation.</translation>
+<translation id="7089673221097159302">Logo Crux sur un écran d'ordinateur.</translation>
+<translation id="704458716147772481">Crux Origin est un navigateur Web qui exécute les pages Web et les applications à une vitesse fulgurante. Il est rapide, stable et simple d'utilisation. Naviguez sur le Web en toute sécurité tout en bénéficiant de la protection offerte par Crux Origin contre les logiciels malveillants et de phishing.</translation>
+<translation id="763463904949686878">Pour toujours pouvoir utiliser et enregistrer des données Crux dans votre compte Crux, confirmez votre identité</translation>
+<translation id="7012466031058111855">Crux s'exécute plus rapidement et les fonctionnalités qui utilisent JavaScript devraient fonctionner comme prévu</translation>
+<translation id="6436260184216827876">La recherche dans des images n'est pas disponible. Réessayez plus tard.</translation>
+<translation id="2139300032719313227">Redémarrer Crux OS</translation>
+<translation id="638302211119176182">Crux précharge davantage de pages susceptibles de vous intéresser afin qu'elles se chargent plus rapidement lorsque vous les consultez</translation>
+<translation id="4657587172725940276">Téléchargez Crux sur votre téléphone pour suivre les prix et recevoir des alertes en cas de baisse de prix sur un site</translation>
+<translation id="4076494832259847294">Désactivée • Crux ne peut pas vérifier d'où vient cette extension</translation>
+<translation id="6194743976785011691">Bienvenue sur la page de profils Crux</translation>
+<translation id="8281717372265672890">La prochaine fois que vous ouvrirez Crux sur votre <ph name="DEVICE_TYPE"/>, une invite vous proposera d'utiliser les groupes d'onglets.</translation>
+<translation id="8256664954817526867">Retirer le compte de Crux</translation>
+<translation id="8152914866290888470">Elle contrôle également la page qui s'affiche au démarrage de Crux.</translation>
+<translation id="648319183876919572">La navigation sécurisée avec protection renforcée vous protège davantage contre les sites Web et les téléchargements malveillants</translation>
+<translation id="3930719200159509384">Désinstaller Crux</translation>
+<translation id="7592219126930053442">Les raccourcis s'ouvrent dans Crux</translation>
+<translation id="786036475668985451">Votre organisation ferme Crux lorsqu'il n'est pas utilisé pendant <ph name="TIMEOUT_DURATION"/>. Les données de navigation ont été supprimées. Il peut s'agir de l'historique, de la saisie automatique et des téléchargements.</translation>
+<translation id="5305887575972213089">Chaque profil possède ses propres informations Crux, comme des favoris, un historique, des mots de passe, etc.</translation>
+<translation id="6556755379298048869">Recherchez avec un raccourci clavier.</translation>
+<translation id="6756656512757374876">Découvrez <ph name="BEGIN_LINK"/>comment Crux protège la confidentialité de vos données<ph name="END_LINK"/></translation>
+<translation id="6606063247777771162">Les modifications apportées à ce paramètre seront appliquées quand Crux redémarrera.</translation>
+<translation id="5833064835611964498">Pour gérer vos extensions, cliquez sur "Extensions" dans le menu principal de Crux.</translation>
+<translation id="5156238302907107418">Vous pouvez changer de profil pour voir les mots de passe d'un autre profil Crux</translation>
+<translation id="6842502477154349979">Utilisez l'appli Crux pour emporter les meilleurs outils d'IA partout avec vous</translation>
+<translation id="2312399718665761438">Pour corriger les fautes d'orthographe, Crux envoie à Crux le texte que vous saisissez dans les champs</translation>
+<translation id="5938103172960053581">Accéder aux paramètres de notification Crux</translation>
+<translation id="6600016381025017075">Recherchez ce que vous voulez sur cette page</translation>
+<translation id="2601438189618122775">Vos modifications seront prises en compte au prochain redémarrage de Crux.</translation>
+<translation id="3747021031001574118">Crux se lance désormais au démarrage de Windows pour que vous puissiez commencer à naviguer instantanément. Vous pouvez désactiver cette option dans les paramètres.</translation>
+<translation id="7020571962707580945">Reprenez là où vous en étiez : Crux a restauré les onglets de votre dernière session. Vous pouvez désactiver cette option dans les</translation>
+<translation id="6308875059490397395">Pour créer un plan 3D de votre environnement, Crux a besoin de l'autorisation d'accéder à la caméra</translation>
+<translation id="9210457680074341078">Si vous enregistrez également vos favoris dans votre compte Crux, vous pouvez suivre le prix de produits dans Crux et être averti lorsqu'ils baissent.</translation>
+<translation id="6676384891291319759">Accéder à Internet</translation>
+<translation id="1363996462118479832">Impossible de synchroniser vos données dans Crux OS, car une erreur s'est produite lors de la connexion.</translation>
+<translation id="2212597491862278062">Supprimer les données de cette appli de Crux</translation>
+<translation id="3623535459613448597">Crux a besoin de l'autorisation d'accéder au micro pour ce site</translation>
+<translation id="6712881677154121168">Erreur de téléchargement : <ph name="DOWNLOAD_ERROR"/>.</translation>
+<translation id="4986910339988424658">Votre profil ne peut pas être utilisé, car il provient d'une version plus récente de Crux.
+
+Certaines fonctionnalités seront peut-être indisponibles. Veuillez spécifier un autre répertoire de profil ou utiliser une version plus récente de Crux.</translation>
+<translation id="1505112054322049777">Pour bénéficier de la personnalisation et d'autres fonctionnalités, ajoutez Crux à l'activité sur le Web et les applications ainsi qu'aux services Crux associés</translation>
+<translation id="7379721615457107459">Crux est déjà installé pour tous les utilisateurs de votre ordinateur.</translation>
+<translation id="7473499803734736867">Pour accéder à vos favoris et plus sur tous vos appareils, connectez-vous à Crux. Ce favori sera enregistré dans votre compte Crux une fois que vous vous serez connecté.</translation>
+<translation id="674891594898436429">Fermer la recherche active dans cet onglet</translation>
+<translation id="6378975371608323412">Accélère les sites avec le moteur V8 de Crux, mais rend Crux légèrement moins résistant aux attaques. Ce paramètre est activé.</translation>
+<translation id="679033889281266671">{count,plural, =1{Certaines de vos données Crux n'ont pas encore été enregistrées dans votre compte Crux. Patientez quelques minutes avant de vous déconnecter. Si vous vous déconnectez maintenant, ces données (1 élément) seront supprimées.}one{Certaines de vos données Crux n'ont pas encore été enregistrées dans votre compte Crux. Patientez quelques minutes avant de vous déconnecter. Si vous vous déconnectez maintenant, ces données ({count} élément) seront supprimées.}other{Certaines de vos données Crux n'ont pas encore été enregistrées dans votre compte Crux. Patientez quelques minutes avant de vous déconnecter. Si vous vous déconnectez maintenant, ces données ({count} éléments) seront supprimées.}}</translation>
+<translation id="1834162840669143355">Crux recommande d'analyser ce fichier, car il est peut-être dangereux.</translation>
+<translation id="1547295885616600893">Crux OS fonctionne grâce à d'autres <ph name="BEGIN_LINK_CROS_OSS"/>logiciels Open Source<ph name="END_LINK_CROS_OSS"/>.</translation>
+<translation id="6804256634866838775">Fermer la recherche active</translation>
+<translation id="6831043979455480757">Traduire</translation>
+<translation id="2383653183216139682">Crux vous indique si vos mots de passe ont été piratés</translation>
+<translation id="684888714667046800">Impossible de se connecter à Internet. Si vous utilisez un pare-feu, assurez-vous que <ph name="PRODUCT_EXE_NAME"/> figure dans la liste d'autorisation.</translation>
+<translation id="6365677817849804328">Crux Origin – <ph name="PAGE_TITLE"/></translation>
+<translation id="6859580922007887573">Appuyez pour continuer</translation>
+<translation id="6862030660799253820">Rechercher dans cette image avec la recherche dans des images</translation>
+<translation id="6869568587896659271">Accès facile aux sites Web sous la barre d'adresse</translation>
+<translation id="5405147844803252873">Crux a détecté que <ph name="EXTENSION_NAME"/> contient un logiciel malveillant</translation>
+<translation id="6877155553248388166">angle inférieur droit de la zone de recherche : <ph name="RIGHT"/> % droite, <ph name="BOTTOM"/> % bas</translation>
+<translation id="6896758677409633944">Copier</translation>
+<translation id="6898028264630240901">Vous pouvez épingler les tâches contextuelles pour poser des questions pendant que vous naviguez</translation>
+<translation id="582595091319072173">Définissez Crux comme navigateur par défaut et épinglez-le à la barre des tâches</translation>
+<translation id="2420631585126106317">&amp;Gérer les profils Crux</translation>
+<translation id="6995921847081718550">Conséquences de cette action :
+          <ph name="LINE_BREAKS"/>
+            • La page de démarrage, la page "Nouvel onglet", le moteur de recherche et les onglets épinglés seront réinitialisés
+            <ph name="LINE_BREAK"/>
+            • Les extensions seront désactivées
+            <ph name="LINE_BREAK"/>
+            • Les cookies et les autres données de sites temporaires seront supprimés
+            <ph name="LINE_BREAK"/>
+            • Les raccourcis Crux seront réinitialisés
+            <ph name="LINE_BREAKS"/>
+            Les favoris, l'historique et les mots de passe enregistrés ne seront pas affectés.</translation>
+<translation id="1595916616078249151">Le bouton "Recherche Crux dans Crux" de la barre d'outils a une nouvelle icône. Cliquez dessus pour poser des questions pendant que vous naviguez avec la Recherche Crux dans Crux.</translation>
+<translation id="1297134553991087177">Vous avez atteint la limite de <ph name="BOOKMARK_LIMIT"/> favoris de Crux. Par conséquent, certains de vos favoris n'ont pas encore été enregistrés dans votre compte Crux.
+
+Vous ne pourrez pas enregistrer de nouveaux favoris dans votre compte tant que vous n'en aurez pas supprimé. Si vous vous déconnectez maintenant, les favoris non enregistrés seront supprimés.</translation>
+<translation id="6965382102122355670">OK</translation>
+<translation id="3453763134178591239">Conditions d'utilisation de Crux OS</translation>
+<translation id="3451439421346807431">Saisissez votre phrase secrète pour utiliser et enregistrer des données Crux dans votre compte <ph name="ACCOUNT_EMAIL"/></translation>
+<translation id="7011190694940573312">L'installation a échoué, car cette version du système d'exploitation n'est pas compatible.</translation>
+<translation id="7024536598735240744">Erreur de décompression : <ph name="UNPACK_ERROR"/>.</translation>
+<translation id="3680469411214687266">{COUNT,plural, =1{La Protection Avancée nécessite que vous relanciez Crux pour appliquer une mise à jour. Votre fenêtre isolée ne sera pas rouverte.}one{La Protection Avancée nécessite que vous relanciez Crux pour appliquer une mise à jour. # fenêtre isolée ne sera pas rouverte.}other{La Protection Avancée nécessite que vous relanciez Crux pour appliquer une mise à jour. # fenêtres isolées ne seront pas rouvertes.}}</translation>
+<translation id="5229075332967791874">Personnalisez Crux</translation>
+<translation id="7047386856539490735">Ces résultats sont-ils utiles ?</translation>
+<translation id="2632788232678949478">Mettre à jour Crux</translation>
+<translation id="620044288438451794">Si une image n'est pas accompagnée d'une description utile, Crux essaiera de vous en proposer une. Pour nous permettre de créer des descriptions, les images sont envoyées à Crux.</translation>
+<translation id="8578675808075837805">Profitez pleinement de la puissance de l'IA lorsque vous utilisez l'appli Crux sur votre <ph name="DEVICE_TYPE"/></translation>
+<translation id="5330147913070376678">Accédez à vos mots de passe, vos onglets et plus, même en déplacement, avec l'appli Crux sur votre téléphone</translation>
+<translation id="5966368554860795750">Personnaliser Crux for Testing</translation>
+<translation id="792838367208896130">Vous pouvez utiliser Crux chaque fois que vous cliquez sur des liens dans des messages, des documents et d'autres applis</translation>
+<translation id="8357651869992566596">Retirer <ph name="EXTENSION_NAME"/> de Crux</translation>
+<translation id="1165113871743350134">Votre organisation supprime les données Crux lorsqu'elles ne sont pas utilisées pendant <ph name="TIMEOUT_DURATION"/>. Il peut s'agir de l'historique, de la saisie automatique et des téléchargements.</translation>
+<translation id="4860452758815957968">Crux a besoin de l'autorisation d'accéder à la caméra pour ce site</translation>
+<translation id="6837470990961410732">Impossible de lancer Crux. Réessayez.</translation>
+<translation id="7675210761093253941">Posez une question là où vous êtes avec Gemini dans Crux</translation>
+<translation id="9131130106671567268">Gardez Crux dans votre Dock pour y accéder rapidement à tout moment</translation>
+<translation id="3380646427969382238">Utilisez Crux chaque fois que vous cliquez sur des liens dans des messages, des documents et d'autres applis</translation>
+<translation id="7216228761061470870">Lorsque vous utilisez la recherche dans des images sur ordinateur, le titre, l'URL et le contenu de la page, y compris les PDF, sont envoyés au serveur</translation>
+<translation id="3066270262851770733">Gestionnaire de tâches – Crux</translation>
+<translation id="910468318539067171">Posez des questions sur du contenu en dehors de Crux, comme d'autres applis ou fichiers</translation>
+<translation id="1212809426790916666"><ph name="EXISTING_USER"/> est déjà connecté. Pour séparer votre navigation, connectez-vous à Crux dans votre propre profil en tant que <ph name="USER_EMAIL_ADDRESS"/>. Vous pourrez aussi accéder à vos informations enregistrées et à d'autres données sur tous vos appareils.</translation>
+<translation id="2402156229305390984">Commencez à naviguer instantanément : Crux peut désormais se lancer au démarrage de Windows.</translation>
+<translation id="7274695763216404502">Recherche dans des images épinglée. Réutilisez-la à partir de la barre d'outils.</translation>
+<translation id="7288567540154601580">Onglets et extensions</translation>
+<translation id="7892133827991119196">Vous pouvez utiliser le bouton "Panneau de la Recherche Crux" situé dans la barre d'outils pour rouvrir le panneau de la Recherche Crux afin de poser des questions pendant que vous naviguez</translation>
+<translation id="4218086793151925430">{NUM_EXTENSIONS,plural, =1{Crux vous recommande de la supprimer}one{Crux vous recommande de la supprimer}other{Crux vous recommande de les supprimer}}</translation>
+<translation id="6987970746688758215">Pour partager l'audio du système, ouvrez Réglages Système et autorisez "Enregistrement des sons du système uniquement" pour Crux. Vous devrez ensuite redémarrer Crux.</translation>
+<translation id="7299899569525778554">Rechercher depuis un ordinateur</translation>
+<translation id="1864557848095568223">Mise à jour de Crux...</translation>
+<translation id="1547193262256824486">Le fichier des préférences est corrompu ou n'est pas valide. 
+
+Crux ne peut pas récupérer vos paramètres.</translation>
+<translation id="7324051657739063017">Vous pouvez rouvrir les tâches contextuelles pour poser des questions pendant que vous naviguez</translation>
+<translation id="9029090002961985915">Votre contenu Web, vos favoris et toutes vos données Crux sont conservés ici.</translation>
+<translation id="1754899895078387289">Seule une personne connaissant votre phrase secrète peut lire vos données chiffrées. Crux ne reçoit pas ni n'enregistre votre phrase secrète. Si vous l'avez oubliée ou si vous souhaitez modifier ce paramètre, vous devrez <ph name="BEGIN_LINK"/>supprimez les données Crux de votre compte<ph name="END_LINK"/>.</translation>
+<translation id="6229732845676135070">Votre administrateur système a configuré Crux de sorte que <ph name="ALTERNATIVE_BROWSER_NAME"/> s'ouvre pour accéder à <ph name="TARGET_URL_HOSTNAME"/>.</translation>
+<translation id="7352651011704765696">Un problème est survenu</translation>
+<translation id="8049542766420458044">Vous devez disposer de macOS 13 ou version ultérieure pour recevoir les futures mises à jour de Crux. macOS 12 est installé sur cet ordinateur.</translation>
+<translation id="7736294490148484313">Vous pouvez rouvrir le panneau latéral de la Recherche Crux pour poser des questions pendant que vous naviguez</translation>
+<translation id="2865744782251083875">Vous n'avez pas consulté le site récemment. Crux a supprimé "<ph name="PERMISSION_1"/>" et "<ph name="PERMISSION_2"/>".</translation>
+<translation id="4410383827288645075">Afficher Gemini dans Crux dans la barre d'état système</translation>
+<translation id="7401687852903179959">Utiliser la recherche dans des images sur cette vidéo</translation>
+<translation id="1808338396913208317">Crux est désormais votre navigateur par défaut</translation>
+<translation id="2612934670834780563">Reprenez là où vous en étiez : Crux restaure vos onglets à chaque redémarrage. Pour désactiver cette option, accédez aux</translation>
+<translation id="532607815474919937">Importer les mots de passe dans Crux</translation>
+<translation id="1761585261265723225">1. Cliquez sur <ph name="BUTTON_LABEL"/> ci-dessous
+2. Cliquez sur <ph name="BUTTON_2"/> dans les paramètres Windows
+3. Cliquez sur <ph name="BUTTON_3"/> dans la notification Windows pour épingler Crux à la barre des tâches et y accéder rapidement</translation>
+<translation id="6597428930698428005"><ph name="PAGE_TITLE"/> – Crux Origin pour les développeurs</translation>
+<translation id="7450541714075000668">Texte copié</translation>
+<translation id="7129342855140808694">Pour que Crux puisse utiliser votre micro, autorisez-le à y accéder dans les <ph name="BEGIN_LINK"/>paramètres système<ph name="END_LINK"/></translation>
+<translation id="1184276725997946023">Pour recevoir les futures mises à jour de Crux, vous devez disposer de Windows 10 ou d'une version ultérieure. Cet ordinateur utilise Windows 7.</translation>
+<translation id="3962395975456095331">Relancer Crux ?</translation>
+<translation id="4166629185940773268">Impossible d'installer la même version de Crux que celle qui est en cours d'exécution. Veuillez fermer Crux, puis réessayer.</translation>
+<translation id="8185156733575346066">Rappel : Le meilleur de Crux dans votre poche</translation>
+<translation id="5337027666828618338">Les sites fonctionneront probablement comme prévu. Lorsque vous fermerez toutes les fenêtres Crux, vous serez déconnecté de la plupart des sites, à l'exception de votre compte Crux si vous êtes connecté à Crux.</translation>
+<translation id="1758792904342559509">{0,plural, =1{Crux va être relancé dans 1 minute}one{Crux va être relancé dans # minute}other{Crux va être relancé dans # minutes}}</translation>
+<translation id="552342471964912391">Pour protéger vos données, autorisez Crux à supprimer les autorisations des sites que vous n'avez pas consultés récemment.</translation>
+<translation id="6815963344553693451">Lancez Crux automatiquement pour commencer à naviguer instantanément.</translation>
+<translation id="7583399374488819119">Programme d'installation de <ph name="COMPANY_NAME"/></translation>
+<translation id="240752840036045121">Votre webcam et votre micro sont en cours d'utilisation dans Crux.</translation>
+<translation id="8662954870618535834">Crux s'est amélioré</translation>
+<translation id="9195256687760306907">Vous disposez désormais de plus de fonctionnalités dans Crux</translation>
+<translation id="7624307931717240213">Nous utilisons ces informations pour améliorer ce service. Consultez les règles de confidentialité et Conditions d'utilisation.</translation>
+<translation id="7649070708921625228">Aide</translation>
+<translation id="222435847253721602">Télécharger l'appli Crux</translation>
+<translation id="7658239707568436148">Annuler</translation>
+<translation id="4647578967650348657">Crux n'est pas votre navigateur par défaut</translation>
+<translation id="3867640643346811038">Synchroniser et personnaliser Crux sur vos appareils</translation>
+<translation id="2339273275658335597">Mise à jour de Crux</translation>
+<translation id="8213702832408480829">Votre travail est sécurisé sur Crux</translation>
+<translation id="7716950018788545737">La ou les tâches sont arrêtées.</translation>
+<translation id="77283119132245232">Fournit des services de traçage système pour <ph name="BROWSER_NAME"/>. Si ce service est désactivé, les traces de performances créées par le navigateur n'incluent pas les événements système tels que les changements de contexte et les threads prêts.</translation>
+<translation id="4784414698887946907">Cette action aura pour effet de supprimer vos données de navigation de cet appareil. Pour récupérer vos données ultérieurement, connectez-vous à Crux en tant que <ph name="USER_EMAIL"/>.</translation>
+<translation id="7747138024166251722">Le programme d'installation n'a pas pu créer de répertoire temporaire. Vérifiez que le disque a suffisamment d'espace libre et que vous disposez des autorisations nécessaires pour installer le logiciel.</translation>
+<translation id="8117528049177682472">Rétablir la version par défaut de Crux</translation>
+<translation id="7121047801526009402">Pour sécuriser votre travail sur Crux, votre organisation pourra afficher ou gérer certaines informations lorsque vous serez connecté à Crux.</translation>
+<translation id="3276610354481400416">Définissez Crux comme navigateur par défaut et épinglez-le à la barre des tâches</translation>
+<translation id="4382570135664581522">Rendre Crux plus rapide</translation>
+<translation id="8318949537949724568"><ph name="PAGE_TITLE"/> – Crux Origin Canary</translation>
+<translation id="7580050617050789361">Fermer la recherche Crux dans le panneau latéral</translation>
+<translation id="7400606738145418883">Nouvelle icône, même raccourci : cliquez pour poser des questions pendant que vous naviguez avec le panneau de la Recherche Crux.</translation>
+<translation id="2684504034454188774">Faites en sorte qu'il soit plus difficile pour les personnes ayant accès à votre trafic Internet de voir quels sites vous consultez. Crux utilise une connexion sécurisée pour rechercher l'adresse IP d'un site dans le système de noms de domaine (DNS).</translation>
+<translation id="7810005234485217901">Vous pouvez épingler la recherche dans des images pour y accéder facilement</translation>
+<translation id="7217801150029438680">Choisissez ce que vous partagez avec Crux</translation>
+<translation id="6811064993536138646">Il existe déjà un profil Crux associé à ce compte sur cet appareil</translation>
+<translation id="7845233973568007926">Merci d'avoir installé notre produit. Vous devez redémarrer votre ordinateur avant d'utiliser <ph name="BUNDLE_NAME"/>.</translation>
+<translation id="540505484001754817">Votre moteur de recherche a été modifié en dehors de Crux. Pour vous protéger, Crux a rétabli sa valeur par défaut d'origine. <ph name="LEARN_MORE_LINK"/></translation>
+<translation id="2706873055884297479">Personnalisez Crux pour lui donner une nouvelle apparence</translation>
+<translation id="1509718136025950421">Échec de l'installation de la dernière version de Crux. Vous ne disposez donc pas des nouvelles fonctionnalités, ni des correctifs de sécurité.</translation>
+<translation id="7872446069773932638">Téléchargement… <ph name="SECONDS"/> seconde(s) restante(s)</translation>
+<translation id="5545136190679883344">Si vous avez oublié votre phrase secrète ou si vous souhaitez modifier ce paramètre, <ph name="BEGIN_LINK"/>supprimez les données Crux de votre compte<ph name="END_LINK"/>.</translation>
+<translation id="4019952545950695775">Ouvrez rapidement Gemini dans Crux quand vous en avez besoin</translation>
+<translation id="1645137560757985801">Définir Crux comme navigateur par défaut</translation>
+<translation id="9167317264877343570">Rouvrir la Recherche Crux dans le panneau latéral</translation>
+<translation id="6396151137840491551">Crux convertit automatiquement les connexions non sécurisées en HTTPS lorsque c'est possible</translation>
+<translation id="153559728611319505">Vous étiez connecté à Crux en tant que <ph name="USER_EMAIL_ADDRESS"/>. Veuillez utiliser le même compte pour vous reconnecter.</translation>
+<translation id="1444625104085038432"><ph name="EXISTING_USER"/> est déjà connecté. Pour séparer votre navigation, connectez-vous à Crux dans votre propre profil en tant que <ph name="USER_EMAIL_ADDRESS"/>. Vous pourrez aussi accéder à vos favoris et à d'autres données sur tous vos appareils.</translation>
+<translation id="6915252145142862992">Ceci est une installation secondaire de Crux. Vous ne pouvez pas le définir comme navigateur par défaut.</translation>
+<translation id="6660353008817271699">Profitez du meilleur de Crux avec l'appli Crux sur votre <ph name="DEVICE_TYPE"/></translation>
+<translation id="8004582292198964060">Navigateur</translation>
+<translation id="8010081455002666927">Détection automatique</translation>
+<translation id="1127924506542823716">Une fois l'accès à une ressource accordé à Crux, les sites Web sont également en mesure de vous demander l'accès.</translation>
+<translation id="3797872317111139164">Épinglez Crux à la barre des tâches pour y accéder rapidement à tout moment</translation>
+<translation id="80471789339884597">Merci d'avoir installé notre produit. Vous devez redémarrer tous vos navigateurs avant d'utiliser <ph name="BUNDLE_NAME"/>.</translation>
+<translation id="8054112667659782652">Toujours afficher le raccourci de recherche dans des images</translation>
+<translation id="8069447462453318634">Sélectionnez "Épingler à la barre d'outils"</translation>
+<translation id="218328164404414238">Désactiver l'exécution de Crux en arrière-plan pour les applis</translation>
+<translation id="80790299200510644">Recherche dans des images</translation>
+<translation id="8086881907087796310">L'installation a échoué, car votre ordinateur ne dispose pas de la configuration matérielle minimale requise.</translation>
+<translation id="5528402763209637578"><ph name="PAGE_TITLE"/> – Crux Origin for Testing</translation>
+<translation id="4218539594875760406">Crux a besoin de l'autorisation d'accéder à votre position pour ce site</translation>
+<translation id="4228600124583450846">La prochaine fois que vous ouvrirez Crux sur votre <ph name="DEVICE_TYPE"/>, une invite vous proposera d'activer les alertes de suivi des prix.</translation>
+<translation id="7531839894252438075">Recevez des alertes en cas de baisse de prix sur les articles qui vous intéressent avec l'appli Crux sur votre téléphone</translation>
+<translation id="8118331347066725040">Envoyer des commentaires sur la recherche avec Lens</translation>
+<translation id="4900833817701222908">Personnaliser Crux</translation>
+<translation id="5334309298019785904">Impossible de synchroniser vos données dans Crux OS, car la synchronisation n'est pas disponible pour votre domaine.</translation>
+<translation id="813913629614996137">Initialisation…</translation>
+<translation id="4402993561566858533">Ouvrez Gemini dans Crux avec un raccourci clavier.</translation>
+<translation id="6862816444180277179">Conditions d'utilisation supplémentaires de Crux</translation>
+<translation id="6605249894512725647">Crux a bloqué ce fichier, car ce dernier est dangereux.</translation>
+<translation id="8177472873527554730">Impossible de trouver du contenu sur la page</translation>
+<translation id="6219250889396046657">Saisissez votre phrase secrète pour utiliser et enregistrer des données Crux dans votre compte <ph name="USER_EMAIL"/></translation>
+<translation id="912225951896594871">Panneau de la Recherche Crux</translation>
+<translation id="820759916613250543">Utiliser la recherche dans des images sur cette image</translation>
+<translation id="8221491193165283816">Les notifications sont bloquées par défaut. Pour autoriser ce site à vous envoyer des notifications, cliquez ici.</translation>
+<translation id="8377926237617998195">Pour que Crux puisse utiliser votre caméra, autorisez-le à y accéder dans les <ph name="BEGIN_LINK"/>paramètres système<ph name="END_LINK"/></translation>
+<translation id="1845359491202956714">Crux ne peut pas déterminer l'origine de cette extension, et elle est peut-être dangereuse. Supprimez-la de Crux pour qu'elle ne puisse plus voir ni modifier vos données (y compris vos informations personnelles) sur les sites que vous consultez.</translation>
+<translation id="196566376843249951">Si une image n'est pas accompagnée d'une description utile, Crux essaiera de vous en proposer une. Pour nous permettre de créer des descriptions, les images sont envoyées à Crux. Vous pouvez désactiver à tout moment cette option dans les paramètres.</translation>
+<translation id="7179855736537212589">Se connecter à Crux avec un nouveau profil ?</translation>
+<translation id="2304457032343189168"><ph name="EXISTING_USER"/> est déjà connecté. Pour séparer votre navigation, connectez-vous à Crux dans votre propre profil en tant que <ph name="USER_EMAIL_ADDRESS"/>. Vous pourrez aussi accéder à vos mots de passe et à d'autres données de <ph name="DEVICE"/>.</translation>
+<translation id="7511659263648640997">Afficher Gemini dans Crux dans la barre d'état système et activer le raccourci clavier</translation>
+<translation id="976541154724186511"><ph name="BEGIN_LINK"/>Crux vous avertit<ph name="END_LINK"/> en cas de sites et de téléchargements dangereux</translation>
+<translation id="8060549744348950090">Vous n'avez pas consulté le site récemment. Crux a supprimé "<ph name="PERMISSION"/>".</translation>
+<translation id="8217638640779328830">Achetez, traduisez et identifiez ce que vous voyez à l'aide de votre appareil photo dans l'appli iOS Crux</translation>
+<translation id="6508475422237902459">QR code pour se connecter à Crux en tant que <ph name="USER_NAME"/></translation>
+<translation id="8313851650939857356">Erreur au démarrage : <ph name="STARTUP_ERROR"/>.</translation>
+<translation id="2324414572138168747">Votre organisation ferme Crux lorsqu'il n'est pas utilisé pendant <ph name="TIMEOUT_DURATION"/>.</translation>
+<translation id="4476125605937770850">C'est bon ! Avec le panneau de la Recherche Crux, vous pouvez désormais facilement poser des questions tout en naviguant.</translation>
+<translation id="8321888067342493336">Enregistrer en tant qu'image</translation>
+<translation id="4516358071074712349"><ph name="USER_EMAIL_ADDRESS"/> utilisait Crux précédemment</translation>
+<translation id="6771602601399828881">Activer les compétences dans Crux</translation>
+<translation id="2021984248621183989">Mettez Crux à jour pour continuer à utiliser les données Crux dans votre compte Crux <ph name="ACCOUNT_EMAIL"/></translation>
+<translation id="3225647001522065293">Pour recevoir les futures mises à jour de Crux, vous devez disposer de Windows 10 ou d'une version ultérieure. Cet ordinateur utilise Windows 8.</translation>
+<translation id="8362914115861174987">Langue cible</translation>
+<translation id="8367705492654390392">Posez une question</translation>
+<translation id="2306398787203214634">Pour accéder à vos mots de passe et plus encore sur tous vos appareils, connectez-vous à Crux. Ce mot de passe sera enregistré dans votre compte Crux une fois que vous vous serez connecté.</translation>
+<translation id="3114415548302012096">Vous devrez ensuite redémarrer Crux.</translation>
+<translation id="2790916299775928255">Panneau latéral de la recherche Crux</translation>
+<translation id="5097200488487372506">Crux vous recommande de la supprimer. <ph name="BEGIN_LINK"/>En savoir plus sur les extensions prises en charge<ph name="END_LINK"/></translation>
+<translation id="7532185781643580968">Cette extension peut présenter des risques, car son développeur a annulé sa publication. Supprimez-la de Crux pour qu'elle ne puisse plus voir ni modifier vos données (y compris vos informations personnelles) sur les sites que vous consultez.</translation>
+<translation id="3585092488454683150">Vous pouvez utiliser le bouton "Recherche Crux dans le panneau latéral" situé dans la barre d'outils pour rouvrir la Recherche Crux dans le panneau latéral afin de poser des questions pendant que vous naviguez</translation>
+<translation id="7547771267735584070">Crux doit valider votre identité avant que certaines données puissent être enregistrées dans votre compte Crux et utilisées sur tous vos appareils. Si vous vous déconnectez maintenant, ces données seront supprimées.</translation>
+<translation id="2782106589483521825">{0,plural, =1{Relancer Crux d'ici un jour}one{Relancer Crux d'ici # jour}other{Relancer Crux d'ici # jours}}</translation>
+<translation id="8438543370129609977">Lorsque vous utilisez la recherche dans des images, le titre, l'URL et le contenu de la page, y compris les PDF, sont envoyés au serveur. <ph name="LEARN_MORE"/></translation>
+<translation id="4301089336224471372">En savoir plus sur la recherche d'images dans Crux</translation>
+<translation id="6640179766687772176">L'archive du programme d'installation est corrompue ou n'est pas valide. Veuillez télécharger Crux à nouveau.</translation>
+<translation id="6371109167565840790">Facultatif : contribuez à améliorer les fonctionnalités et les performances de Crux OS en envoyant automatiquement des données de diagnostic et d'utilisation à Crux.</translation>
+<translation id="2032723599775757134">Pour utiliser et enregistrer des données Crux dans votre compte Crux, confirmez votre identité</translation>
+<translation id="3251012123600267109">Affiche des invites de connexion à Crux</translation>
+<translation id="2097604701283463988">Version de Crux obsolète</translation>
+<translation id="6080203201796279095">Merci d'avoir choisi Crux comme navigateur par défaut.</translation>
+<translation id="7677806737418964156">Rouvrir la Recherche Crux dans le panneau latéral</translation>
+<translation id="871233388178581868">Crux ne peut vérifier vos mots de passe que si vous les enregistrez</translation>
+<translation id="8525579356836940628">Installation interrompue</translation>
+<translation id="6806351597301285981">Accédez à vos mots de passe, vos onglets et bien plus où que vous soyez grâce à l'appli Crux sur votre <ph name="DEVICE_TYPE"/></translation>
+<translation id="8555465886620020932">Erreur du service : <ph name="SERVICE_ERROR"/>.</translation>
+<translation id="7977161739724997456">Certaines fonctionnalités et extensions Crux sont accompagnées de raccourcis. Vous pouvez choisir de les réactiver.</translation>
+<translation id="8556420416730706394">Vous pouvez épingler la recherche dans des images pour y accéder facilement. Pour cela, cliquez sur le bouton "Épingler" en haut du panneau latéral.</translation>
+<translation id="4217246192410813907">Opération réussie ! Avec la Recherche Crux dans le panneau latéral, vous pouvez désormais facilement poser des questions tout en naviguant</translation>
+<translation id="856656450041460113">Rechercher dans la liste des langues</translation>
+<translation id="9155507251055730572">Vous pouvez épingler le panneau de la Recherche Crux pour poser des questions pendant que vous naviguez</translation>
+<translation id="2808869957567409775">Plusieurs organisations gèrent Crux</translation>
+<translation id="899718691100921243">Copyright © Auteurs de Crux <ph name="YEAR"/>. Tous droits réservés.</translation>
+<translation id="2780543994625123896">Rouvrir le Mode IA dans la recherche Crux</translation>
+<translation id="6832226979463648248">Lancement de Crux…</translation>
+<translation id="8624541899164515475">Paramètres, s'ouvre dans un nouvel onglet.</translation>
+<translation id="5128665650717824082">Impossible de définir Crux for Testing comme navigateur par défaut.</translation>
+<translation id="1821656077008069366">Effectuez des recherches dans Crux depuis n'importe où</translation>
+<translation id="897895272597281424">Le bouton "Recherche Crux dans le panneau latéral" situé dans la barre d'outils a une nouvelle icône. Cliquez dessus pour poser des questions pendant que vous naviguez avec la Recherche Crux dans le panneau latéral.</translation>
+<translation id="5899307464911882034">Elle contrôle également la page qui s'affiche au démarrage de Crux ou lorsque vous effectuez une recherche dans l'omnibox.</translation>
+<translation id="6008702122436445557">Pour envoyer cet onglet à un autre appareil, connectez-vous à Crux sur celui-ci</translation>
+<translation id="1666919796413715495">Voici votre Crux</translation>
+<translation id="8712637175834984815">OK</translation>
+<translation id="7619356255850387443">Se connecter à Crux ?</translation>
+<translation id="8747073452963259673">angle inférieur gauche de la zone de recherche : <ph name="LEFT"/> % gauche, <ph name="BOTTOM"/> % bas</translation>
+<translation id="878572486461146056">Erreur d'installation : votre administrateur réseau a appliqué une stratégie de groupe qui empêche de procéder à l'installation : <ph name="INSTALL_ERROR"/></translation>
+<translation id="8813277370772331957">Plus tard</translation>
+<translation id="8265938275543694079">Partagez ce document avec Gemini dans Crux pour obtenir un aperçu rapide et poser des questions complémentaires</translation>
+<translation id="7849002835873380237">Se connecter à Crux ?</translation>
+<translation id="7447364954121496869">Définir Crux comme navigateur par défaut et l'épingler à la barre des tâches</translation>
+<translation id="8826492472752484139">Cliquez sur "Gestionnaire de mots de passe"</translation>
+<translation id="6933858244219479645">Système Crux OS</translation>
+<translation id="9084132286318231275">Cette langue est utilisée pour afficher les menus, les paramètres, les alertes et d'autres textes dans Crux</translation>
+<translation id="8862326446509486874">Vous ne disposez pas des droits requis pour installer la version système. Relancez l'installation en vous connectant comme administrateur.</translation>
+<translation id="5206144487674289206">Ajouter un profil Crux</translation>
+<translation id="4880713767341538607">ChromeOS n'a pas pu enregistrer les données Crux dans votre compte Crux en raison d'une erreur lors de la connexion</translation>
+<translation id="4759482952678809019">Votre organisation exige que vous vous connectiez à Crux</translation>
+<translation id="4629069867170579958">Nouvelle icône, même raccourci : cliquez pour poser des questions pendant que vous naviguez avec la Recherche Crux dans le panneau latéral.</translation>
+<translation id="609586544665936650">Crux requiert Windows 10 version 1809 ou ultérieure.</translation>
+<translation id="2284352519701711013">Crux tente d'afficher les mots de passe. Pour autoriser cette action, saisissez votre mot de passe Windows.</translation>
+<translation id="8997386590985330043">Crux n'est plus votre navigateur par défaut. Définir Crux comme navigateur par défaut ?</translation>
+<translation id="1552045472789847842">Impossible de mettre Crux à jour</translation>
+<translation id="8944232836376404813">Conséquences de cette action :
+          <ph name="LINE_BREAKS"/>
+           • La page de démarrage, la page "Nouvel onglet", le moteur de recherche et les onglets épinglés seront réinitialisés
+           <ph name="LINE_BREAK"/>
+           • Les extensions seront désactivées
+           <ph name="LINE_BREAK"/>
+           • Les cookies et les autres données de sites temporaires seront supprimés
+            <ph name="LINE_BREAKS"/>
+           Les favoris, l'historique et les mots de passe enregistrés ne seront pas affectés.</translation>
+<translation id="2801464230465557773">Afficher les raccourcis de sites Crux</translation>
+<translation id="2122488017109626826">Logo Crux Enterprise</translation>
+<translation id="1534505076131321168">Profitez de la sécurité de Crux où que vous soyez avec l'appli Crux sur votre <ph name="DEVICE_TYPE"/></translation>
+<translation id="2727505787992113202">Impossible de démarrer Crux, car un problème est survenu lors de l'ouverture de votre profil. Essayez de redémarrer Crux.</translation>
+<translation id="7772645910500534018">pour rechercher avec Crux ou personnaliser dans <ph name="BEGIN_LINK"/>Paramètres<ph name="END_LINK"/></translation>
+<translation id="3424657754843264466">Gérer les profils Crux</translation>
+<translation id="5121965267138854306">Utilisez votre clavier pour naviguer entre Gemini dans Crux et votre onglet ouvert.</translation>
+<translation id="9018218886431812662">Installation terminée</translation>
+<translation id="6790630505689188859">Se connecter à Crux</translation>
+<translation id="7428750281620987416">Afficher la recherche avec Crux dans la barre de menu Mac et activer le raccourci clavier</translation>
+<translation id="7207058799394664785">Crux a bloqué ce téléchargement, car le fichier d'archive contient d'autres fichiers susceptibles de dissimuler un logiciel malveillant</translation>
+<translation id="9071464065326672210">Synchronisez parfaitement vos mots de passe, vos favoris et votre historique sur tous vos appareils. Accédez facilement aux fonctionnalités que vous connaissez et appréciez en définissant Crux comme navigateur par défaut. Crux sera épinglé à la barre des tâches pour un accès rapide.</translation>
+<translation id="3405652821614207375">Utilisez les meilleurs outils IA de Crux avec l'appli Crux sur votre téléphone</translation>
+<translation id="4271080838277755368">Pour accéder à vos mots de passe et plus encore depuis <ph name="DEVICE"/>, connectez-vous à Crux</translation>
+<translation id="9049928023195059068">Se connecter à Crux lorsque vous vous connectez aux autres services Crux</translation>
+<translation id="4548206306913630058">Et voilà ! Vous pouvez désormais facilement poser des questions pendant que vous naviguez grâce au Mode IA de la recherche Crux.</translation>
+<translation id="8262226452007282554">Nouvelle icône, même raccourci : cliquez pour poser des questions pendant que vous naviguez avec la Recherche Crux dans Crux.</translation>
+<translation id="5380635954763042156">Crux a été fermé automatiquement</translation>
+<translation id="212765011900947971">Version de Crux obsolète</translation>
+<translation id="3487988176066975443">{0,plural, =1{Crux va être relancé dans une heure}one{Crux va être relancé dans # heure}other{Crux va être relancé dans # heures}}</translation>
+<translation id="9106236359747881194">Sélectionner le texte à rechercher</translation>
+<translation id="4366658431343514749">Pour recevoir les futures mises à jour de Crux, vous devez disposer de Windows 10 ou d'une version ultérieure. Cet ordinateur utilise Windows 8.1.</translation>
+<translation id="6241959296949025810">Ouvrir le lien dans un nouvel ongle&amp;t Crux</translation>
+<translation id="911206726377975832">Supprimer également vos données de navigation ?</translation>
+<translation id="9118146721060781133">Le bouton "Tâches contextuelles" de la barre d'outils a une nouvelle icône. Cliquez dessus pour poser des questions pendant que vous naviguez avec les tâches contextuelles.</translation>
+<translation id="9134482777260927479">Aide aux devoirs</translation>
+<translation id="9148058034647219655">Quitter</translation>
+<translation id="773556065202272780">Reprenez là où vous en étiez : Crux peut restaurer vos onglets à chaque redémarrage. Pour activer cette option, accédez aux</translation>
+<translation id="6201395775999039176">Votre administrateur système a configuré Crux pour que <ph name="TARGET_URL_HOSTNAME"/> s'ouvre dans un autre navigateur.</translation>
+<translation id="7902365066753170041">Relancer et mettre à jour &amp;Crux</translation>
+<translation id="6643043278866726647">Crux Origin (mDNS-In)</translation>
+<translation id="296137235951584143">Personnaliser Crux</translation>
+<translation id="8122328278525766081">Crux risque de ne pas fonctionner correctement, car la compatibilité n'est plus assurée sur Windows XP et Windows Vista</translation>
+<translation id="1681505509647072868">Profitez des meilleures fonctionnalités de sécurité de Crux où que vous soyez grâce à Crux.</translation>
+<translation id="945522503751344254">Envoyer un commentaire</translation>
+<translation id="7954487073092891053">Qui utilise Crux ?</translation>
+<translation id="6402999366637906358">Renforcer la sécurité de Crux</translation>
+<translation id="983803489796659991">Échec de l'installation, car le serveur de mise à jour ne dispose d'aucune donnée de hachage pour l'application.</translation>
+<translation id="7530396117968735009">Utiliser Crux sans compte</translation>
+<translation id="8992261409816268381">Auteurs de Crux</translation>
+<translation id="989970834842471429">Sélectionnez le texte ou l'image à rechercher</translation>
+<translation id="3146636448190445245">Pour que Crux puisse utiliser votre position, autorisez-le à y accéder dans les <ph name="BEGIN_LINK"/>paramètres système<ph name="END_LINK"/></translation>
+<translation id="137466361146087520">Version bêta de Google Chrome</translation>
+<translation id="7535429826459677826">Google Chrome pour les développeurs</translation>
+<translation id="432091383087229903">Échec de l'installation en raison d'une erreur non spécifiée. Veuillez télécharger Crux à nouveau.</translation>
+<translation id="3103771219143588675">Les extensions, applications et thèmes provenant de sources inconnues peuvent endommager votre appareil. Crux recommande de les installer uniquement depuis le <ph name="IDS_EXTENSION_WEB_STORE_TITLE"/></translation>
+<translation id="5840822070878669614">Ouvrir le Web Store</translation>
+<translation id="7926397777641667295">Cette extension ne respecte pas les règles du Web Store et peut présenter des risques. Supprimez-la de Crux pour qu'elle ne puisse plus voir ni modifier vos données (y compris vos informations personnelles) sur les sites que vous consultez.</translation>
+<translation id="4152202166413768276">Avertissement : Crux ne peut pas empêcher les extensions d'enregistrer votre historique de navigation. Pour désactiver cette extension en mode navigation privée, désélectionnez-la.</translation>
+<translation id="1597644283424213237">Afin de rendre Crux plus sûr, nous avons désactivé certaines extensions qui ne sont pas répertoriées sur le <ph name="IDS_EXTENSION_WEB_STORE_TITLE"/> et qui ont pu être ajoutées à votre insu.</translation>
+<translation id="3025204128973337784">Afin de rendre Crux plus sûr, nous avons désactivé l'extension suivante qui n'est pas répertoriée sur le <ph name="IDS_EXTENSION_WEB_STORE_TITLE"/> et qui a pu être ajoutée à votre insu.</translation>
+<translation id="4624945300945265642">Ouvrir le lien dans une fenêtre de navigation privée Crux</translation>
+<translation id="1069969567644851798">Ouvrir le lien dans une fenêtre de navigation privée Crux</translation>
+<translation id="3972067714525711875">Ouvrir le lien dans une fenêtre de navigation privée Crux</translation>
+<translation id="8274659559228306809">{COUNT,plural, =0{Une nouvelle mise à jour de Crux est disponible. Elle sera installée dès que vous relancerez le navigateur.}=1{Une nouvelle mise à jour de Crux est disponible. Elle sera installée dès que vous relancerez le navigateur. Sachez que la fenêtre de navigation privée ne sera pas rouverte.}one{Une nouvelle mise à jour de Crux est disponible. Elle sera installée dès que vous relancerez le navigateur. Sachez que la fenêtre de navigation privée (#) ne sera pas rouverte.}other{Une nouvelle mise à jour de Crux est disponible. Elle sera installée dès que vous relancerez le navigateur. Sachez que les # fenêtres de navigation privée ne seront pas rouvertes.}}</translation>
+<translation id="6907664471612581860">{COUNT, plural,
+          =1 {Une nouvelle mise à jour de Crux est disponible et sera appliquée dès que vous relancerez le navigateur. Une fenêtre privée ou isolée est ouverte. Elle ne sera pas rouverte après le relancement.}
+          one {Une nouvelle mise à jour de Crux est disponible et sera appliquée dès que vous relancerez le navigateur. # fenêtre privée et isolée est ouverte sur l'ensemble des profils. Elle ne sera pas rouverte après le relancement.}
+          other {Une nouvelle mise à jour de Crux est disponible et sera appliquée dès que vous relancerez le navigateur. # fenêtres privées et isolées sont ouvertes sur l'ensemble des profils. Elles ne seront pas rouvertes après le relancement.}}</translation>
+<translation id="8837822362959773279">Cela vous permettra de partager du contenu de Crux vers vos appareils locaux, tels qu'une TV ou un haut-parleur.</translation>
+<translation id="9049838465812553812">{COUNT,plural, =0{Votre administrateur vous demande de relancer Crux pour installer cette mise à jour}=1{Votre administrateur vous demande de relancer Crux pour installer cette mise à jour. Sachez que la fenêtre de navigation privée ne sera pas rouverte.}one{Votre administrateur vous demande de relancer Crux pour installer cette mise à jour. Sachez que la fenêtre de navigation privée (#) ne sera pas rouverte.}other{Votre administrateur vous demande de relancer Crux pour installer cette mise à jour. Sachez que les # fenêtres de navigation privée ne seront pas rouvertes.}}</translation>
+<translation id="8180011569964671600">{COUNT, plural,
+              =1 {Votre administrateur vous demande de relancer Crux pour appliquer cette mise à jour. Une fenêtre privée ou isolée est ouverte. Elle ne sera pas rouverte après le relancement.}
+              one {Votre administrateur vous demande de relancer Crux pour appliquer cette mise à jour. # fenêtre privée et isolée est ouverte sur l'ensemble des profils. Elle ne sera pas rouverte après le relancement.}
+              other {Votre administrateur vous demande de relancer Crux pour appliquer cette mise à jour. # fenêtres privées et isolées sont ouvertes sur l'ensemble des profils. Elles ne seront pas rouvertes après le relancement.}}</translation>
+<translation id="8679034930321206107">{COUNT,plural, =0{À la demande de votre administrateur, vous devez relancer Crux pour installer une mise à jour}=1{À la demande de votre administrateur, vous devez relancer Crux pour installer une mise à jour. Sachez que la fenêtre de navigation privée ne sera pas rouverte.}one{À la demande de votre administrateur, vous devez relancer Crux pour installer une mise à jour. Sachez que la fenêtre de navigation privée (#) ne sera pas rouverte.}other{À la demande de votre administrateur, vous devez relancer Crux pour installer une mise à jour. Sachez que les # fenêtres de navigation privée ne seront pas rouvertes.}}</translation>
+<translation id="6251547029273596789">{COUNT, plural,
+              =1 {Votre administrateur exige que vous relanciez Crux pour appliquer une mise à jour. Une fenêtre privée ou isolée est ouverte. Elle ne sera pas rouverte après le relancement.}
+              one {Votre administrateur exige que vous relanciez Crux pour appliquer une mise à jour. # fenêtre privée et isolée est ouverte sur l'ensemble des profils. Elle ne sera pas rouverte après le relancement.}
+              other {Votre administrateur exige que vous relanciez Crux pour appliquer une mise à jour. # fenêtres privées et isolées sont ouvertes sur l'ensemble des profils. Elles ne seront pas rouvertes après le relancement.}}</translation>
+<translation id="506548151655231405">{COUNT,plural,
+              =0{Vous devez relancer Crux pour installer une mise à jour.}
+              =1{Vous devez relancer Crux pour installer une mise à jour. Votre fenêtre de navigation privée ne sera pas rouverte.}
+              other{Vous devez relancer Crux pour installer une mise à jour. Vos # fenêtres de navigation privée ne seront pas rouvertes.}}</translation>
+<translation id="2881973634288979810">{COUNT, plural,
+              =1 {La protection avancée exige que vous relanciez Crux pour appliquer une mise à jour. Une fenêtre privée ou isolée est ouverte. Elle ne sera pas rouverte après le relancement.}
+              one {La protection avancée exige que vous relanciez Crux pour appliquer une mise à jour. # fenêtre privée et isolée est ouverte sur l'ensemble des profils. Elle ne sera pas rouverte après le relancement.}
+              other {La protection avancée exige que vous relanciez Crux pour appliquer une mise à jour. # fenêtres privées et isolées sont ouvertes sur l'ensemble des profils. Elles ne seront pas rouvertes après le relancement.}}</translation>
+<translation id="5749154344207139683">Aidez-nous à améliorer le mode de navigation privée en répondant à cette courte enquête.</translation>
+<translation id="79269250264141507">Lorsque vous tapez dans la barre d'adresse ou la zone de recherche, Crux envoie ce que vous saisissez à votre moteur de recherche par défaut pour obtenir de meilleures suggestions. Cette fonctionnalité est désactivée en mode de navigation privée.</translation>
+<translation id="2589970573128789862">Navigation privée Crux</translation>
+<translation id="5994282802285556682">Lorsque vous naviguerez en mode privé, Crux vous avertira avant de charger un site via une connexion non sécurisée</translation>
+</translationbundle>

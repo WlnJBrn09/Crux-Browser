@@ -1,0 +1,34 @@
+# Copyright (c) 2022 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//tools/grit/grit_rule.gni")
+
+crux_grit_resource_id_target = "//crux/resources:crux_resource_ids"
+crux_grit_resource_id_file =
+    get_label_info(crux_grit_resource_id_target, "target_gen_dir") +
+    "/crux_resource_ids"
+
+template("crux_grit") {
+  grit(target_name) {
+    forward_variables_from(invoker, "*")
+    resource_ids = crux_grit_resource_id_file
+    if (!defined(deps)) {
+      deps = []
+    }
+    deps += [ crux_grit_resource_id_target ]
+  }
+}
+
+template("crux_or_default_grit") {
+  if (defined(invoker.use_crux_grit) && invoker.use_crux_grit) {
+    crux_grit(target_name) {
+      forward_variables_from(invoker, "*", TESTONLY_AND_VISIBILITY)
+    }
+  } else {
+    grit(target_name) {
+      forward_variables_from(invoker, "*", TESTONLY_AND_VISIBILITY)
+    }
+  }
+}

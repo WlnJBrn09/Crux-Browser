@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_SERP_METRICS_SERP_METRICS_MIGRATION_H_
-#define BRAVE_BROWSER_SERP_METRICS_SERP_METRICS_MIGRATION_H_
+#ifndef CRUX_BROWSER_SERP_METRICS_SERP_METRICS_MIGRATION_H_
+#define CRUX_BROWSER_SERP_METRICS_SERP_METRICS_MIGRATION_H_
 
 class PrefService;
 class ProfileAttributesEntry;
@@ -19,4 +19,4 @@ void MaybeMigrateSerpMetricsToProfileAttributes(PrefService& prefs,
 
 }  // namespace serp_metrics
 
-#endif  // BRAVE_BROWSER_SERP_METRICS_SERP_METRICS_MIGRATION_H_
+#endif  // CRUX_BROWSER_SERP_METRICS_SERP_METRICS_MIGRATION_H_

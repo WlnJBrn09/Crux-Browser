@@ -3,9 +3,9 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/brave_ads/buildflags/buildflags.gni")
-import("//brave/components/brave_rewards/core/buildflags/buildflags.gni")
-import("//brave/components/tor/buildflags/buildflags.gni")
+import("//crux/components/crux_ads/buildflags/buildflags.gni")
+import("//crux/components/crux_rewards/core/buildflags/buildflags.gni")
+import("//crux/components/tor/buildflags/buildflags.gni")
 import("//extensions/buildflags/buildflags.gni")
 
 assert(enable_tor)
@@ -18,9 +18,9 @@ source_set("unit_tests") {
   deps = [
     "//base",
     "//base/test:test_support",
-    "//brave/browser/tor",
-    "//brave/components/constants",
-    "//brave/components/tor",
+    "//crux/browser/tor",
+    "//crux/components/constants",
+    "//crux/components/tor",
     "//chrome/browser/devtools",
     "//chrome/browser/permissions",
     "//chrome/common",
@@ -42,8 +42,8 @@ source_set("unit_tests") {
 source_set("browser_tests") {
   testonly = true
   sources = [
-    "brave_local_state_browsertest.cc",
-    "brave_tor_browsertest.cc",
+    "crux_local_state_browsertest.cc",
+    "crux_tor_browsertest.cc",
     "onion_cors_origin_browsertest.cc",
     "onion_domain_throttle_browsertest.cc",
     "onion_hostname_resolution_browsertest.cc",
@@ -57,21 +57,21 @@ source_set("browser_tests") {
   deps = [
     "//base",
     "//base/test:test_support",
-    "//brave/app:brave_generated_resources_grit",
-    "//brave/browser",
-    "//brave/browser:browser_process",
-    "//brave/browser/tor",
-    "//brave/browser/ui",
-    "//brave/common",
-    "//brave/components/brave_ads/buildflags",
-    "//brave/components/brave_component_updater/browser",
-    "//brave/components/brave_rewards/core/buildflags",
-    "//brave/components/brave_shields/core/browser",
-    "//brave/components/constants",
-    "//brave/components/tor",
-    "//brave/components/tor:constants",
-    "//brave/components/tor:pref_names",
-    "//brave/components/tor:test_support",
+    "//crux/app:crux_generated_resources_grit",
+    "//crux/browser",
+    "//crux/browser:browser_process",
+    "//crux/browser/tor",
+    "//crux/browser/ui",
+    "//crux/common",
+    "//crux/components/crux_ads/buildflags",
+    "//crux/components/crux_component_updater/browser",
+    "//crux/components/crux_rewards/core/buildflags",
+    "//crux/components/crux_shields/core/browser",
+    "//crux/components/constants",
+    "//crux/components/tor",
+    "//crux/components/tor:constants",
+    "//crux/components/tor:pref_names",
+    "//crux/components/tor:test_support",
     "//build/config/linux/dbus:buildflags",
     "//chrome/browser",
     "//chrome/browser:browser_process",
@@ -115,14 +115,14 @@ source_set("browser_tests") {
     "//url",
   ]
 
-  if (enable_brave_rewards) {
-    deps += [ "//brave/browser/brave_rewards" ]
+  if (enable_crux_rewards) {
+    deps += [ "//crux/browser/crux_rewards" ]
   }
 
-  if (enable_brave_ads) {
+  if (enable_crux_ads) {
     deps += [
-      "//brave/browser/brave_ads",
-      "//brave/components/brave_ads/browser",
+      "//crux/browser/crux_ads",
+      "//crux/components/crux_ads/browser",
     ]
   }
 

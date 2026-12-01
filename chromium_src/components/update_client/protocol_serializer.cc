@@ -5,7 +5,7 @@
 
 #include <optional>
 
-#include "brave/components/constants/brave_services_key.h"
+#include "crux/components/constants/crux_services_key.h"
 #include "components/update_client/protocol_serializer.h"
 
 #define BuildUpdateCheckExtraRequestHeaders \
@@ -22,7 +22,7 @@ base::flat_map<std::string, std::string> BuildUpdateCheckExtraRequestHeaders(
     bool is_foreground) {
   auto headers = BuildUpdateCheckExtraRequestHeaders_ChromiumImpl(
       prod_id, browser_version, ids, is_foreground);
-  headers.insert({"BraveServiceKey", BUILDFLAG(BRAVE_SERVICES_KEY)});
+  headers.insert({"BraveServiceKey", BUILDFLAG(CRUX_SERVICES_KEY)});
   return headers;
 }
 

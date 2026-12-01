@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_DECENTRALIZED_DNS_CONTENT_ENS_OFFCHAIN_LOOKUP_INTERSTITIAL_CONTROLLER_CLIENT_H_
-#define BRAVE_COMPONENTS_DECENTRALIZED_DNS_CONTENT_ENS_OFFCHAIN_LOOKUP_INTERSTITIAL_CONTROLLER_CLIENT_H_
+#ifndef CRUX_COMPONENTS_DECENTRALIZED_DNS_CONTENT_ENS_OFFCHAIN_LOOKUP_INTERSTITIAL_CONTROLLER_CLIENT_H_
+#define CRUX_COMPONENTS_DECENTRALIZED_DNS_CONTENT_ENS_OFFCHAIN_LOOKUP_INTERSTITIAL_CONTROLLER_CLIENT_H_
 
 #include <memory>
 #include <string>
 
 #include "base/memory/raw_ptr.h"
-#include "brave/components/decentralized_dns/core/utils.h"
+#include "crux/components/decentralized_dns/core/utils.h"
 #include "components/security_interstitials/content/security_interstitial_controller_client.h"
 #include "url/gurl.h"
 
@@ -59,4 +59,4 @@ class EnsOffchainLookupInterstitialControllerClient
 
 }  // namespace decentralized_dns
 
-#endif  // BRAVE_COMPONENTS_DECENTRALIZED_DNS_CONTENT_ENS_OFFCHAIN_LOOKUP_INTERSTITIAL_CONTROLLER_CLIENT_H_
+#endif  // CRUX_COMPONENTS_DECENTRALIZED_DNS_CONTENT_ENS_OFFCHAIN_LOOKUP_INTERSTITIAL_CONTROLLER_CLIENT_H_

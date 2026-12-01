@@ -3,7 +3,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/common/typescript.gni")
+import("//crux/components/common/typescript.gni")
 import("//tools/grit/grit_rule.gni")
 import("//tools/grit/repack.gni")
 
@@ -22,7 +22,7 @@ transpile_web_ui("cosmetic_filters_resources") {
     ]
   } else {
     # iOS builds the element picker as a JavaScriptFeature script instead, see
-    # //brave/ios/browser/brave_shields/element_picker.
+    # //crux/ios/browser/crux_shields/element_picker.
     entry_points = [ [
           "content_cosmetic_ios",
           rebase_path("content_cosmetic_ios.js"),
@@ -30,11 +30,11 @@ transpile_web_ui("cosmetic_filters_resources") {
   }
 
   resource_name = "cosmetic_filters"
-  imports_from = [ "//brave/components/cosmetic_filters/resources/data/" ]
+  imports_from = [ "//crux/components/cosmetic_filters/resources/data/" ]
 }
 
 pack_web_resources("generated_resources") {
   resource_name = "cosmetic_filters"
-  output_dir = "$root_gen_dir/brave/components/cosmetic_filters/resources"
+  output_dir = "$root_gen_dir/crux/components/cosmetic_filters/resources"
   deps = [ ":cosmetic_filters_resources" ]
 }

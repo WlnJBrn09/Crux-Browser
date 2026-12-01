@@ -7,12 +7,12 @@ substitutions:
   - description: |
       Keep the window open when its last tab closes, if that is disabled
 
-      Brave's `kEnableClosingLastTab` pref lets the window stay open (with a
+      Crux's `kEnableClosingLastTab` pref lets the window stay open (with a
       fresh tab) instead of closing.
     regex:
       re_pattern: '(void UnloadController::TabStripEmpty\(\) \{\n)'
       replace: |
-        \1  if (!browser_->GetProfile()->GetPrefs()->GetBoolean(brave_tabs::kEnableClosingLastTab)) {
+        \1  if (!browser_->GetProfile()->GetPrefs()->GetBoolean(crux_tabs::kEnableClosingLastTab)) {
             return;
           }
   - description: |

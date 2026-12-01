@@ -122,7 +122,7 @@ class Rule(enum.Enum):
 class Resolution:
     """A conflicted file a rule resolved."""
 
-    # The file, relative to the brave root.
+    # The file, relative to the crux root.
     path: str
 
     # The rule that resolved it.
@@ -142,7 +142,7 @@ class ConflictedStep:
     onto: str
     orig_head: str
 
-    # The conflicted files, relative to the brave root.
+    # The conflicted files, relative to the crux root.
     paths: tuple[str, ...]
 
     @staticmethod
@@ -153,18 +153,18 @@ class ConflictedStep:
         on an `edit`, or when every conflict has already been resolved and
         staged.
         """
-        brave = repository.brave
-        paths = brave.run_git(
+        crux = repository.crux
+        paths = crux.run_git(
             'diff', '--name-only', '--diff-filter=U'
         ).splitlines()
         if not paths:
             return None
 
         # Git records where the rebase started from in its state directory.
-        state_dir = brave.rebase_merge_dir()
+        state_dir = crux.rebase_merge_dir()
         return ConflictedStep(
-            commit=brave.run_git('rev-parse', 'REBASE_HEAD'),
-            subject=brave.get_commit_short_description('REBASE_HEAD'),
+            commit=crux.run_git('rev-parse', 'REBASE_HEAD'),
+            subject=crux.get_commit_short_description('REBASE_HEAD'),
             onto=_read_commit_file(state_dir / 'onto'),
             orig_head=_read_commit_file(state_dir / 'orig-head'),
             paths=tuple(paths),
@@ -177,7 +177,7 @@ class ConflictedStep:
         conflict that deleted the file.
         """
         try:
-            return repository.brave.read_file(path, commit=f':{stage.value}')
+            return repository.crux.read_file(path, commit=f':{stage.value}')
         except subprocess.CalledProcessError:
             return None
 
@@ -238,11 +238,11 @@ class ConflictedStep:
         Then the base picked those commits, squashed into one: it has their
         change, though not as a patch git can match to any of them.
         """
-        brave = repository.brave
+        crux = repository.crux
         touched = {
             path
             for commit in commits
-            for path in brave.run_git(
+            for path in crux.run_git(
                 'diff-tree',
                 '--no-commit-id',
                 '--name-only',
@@ -251,7 +251,7 @@ class ConflictedStep:
                 commit,
             ).splitlines()
         }
-        differing = brave.run_git(
+        differing = crux.run_git(
             'diff', '--name-only', '--no-renames', self.onto, self.orig_head
         ).splitlines()
         return bool(touched) and touched.isdisjoint(differing)
@@ -267,7 +267,7 @@ class ConflictedStep:
         plaster_file = patchfile.plaster_path_for_patch(Path(path))
         if plaster_file is None:
             return False
-        plaster_path = repository.brave.to_repo_relative(plaster_file)
+        plaster_path = repository.crux.to_repo_relative(plaster_file)
         if plaster_path.as_posix() in self.paths:
             return False
         if not self._chromium_in_sync:
@@ -293,7 +293,7 @@ class ConflictedStep:
             return False
         if _has_file(self.onto, path) or not _has_file(self.orig_head, path):
             return False
-        repository.brave.run_git('checkout', self.orig_head, '--', path)
+        repository.crux.run_git('checkout', self.orig_head, '--', path)
         return True
 
     def _settle_version_bump(self, path: str) -> bool:
@@ -315,7 +315,7 @@ class ConflictedStep:
         if choose is None:
             return False
 
-        file = repository.brave.root / path
+        file = repository.crux.root / path
         conflict = _SingleConflict.parse(file.read_bytes().decode('utf-8'))
         if conflict is None:
             return False
@@ -354,7 +354,7 @@ class ConflictedStep:
         plaster_file = patchfile.plaster_path_for_patch(Path(path))
         if plaster_file is None or self._chromium_in_sync:
             return False
-        plaster_path = repository.brave.to_repo_relative(plaster_file)
+        plaster_path = repository.crux.to_repo_relative(plaster_file)
         if plaster_path.as_posix() in self.paths:
             return False
         return self._take_commit_patch_if_context_only(path)
@@ -372,7 +372,7 @@ class ConflictedStep:
             return False
 
         # In a rebase, `--theirs` is the commit being applied.
-        repository.brave.run_git('checkout', '--theirs', '--', path)
+        repository.crux.run_git('checkout', '--theirs', '--', path)
         return True
 
 
@@ -464,7 +464,7 @@ def _changed_lines(patch: str) -> list[str]:
 def _has_file(commit: str, path: str) -> bool:
     """Whether `path` exists in `commit`."""
     try:
-        repository.brave.run_git('cat-file', '-e', f'{commit}:{path}')
+        repository.crux.run_git('cat-file', '-e', f'{commit}:{path}')
     except subprocess.CalledProcessError:
         return False
     return True

@@ -310,7 +310,7 @@ are declared in tools/grit/grit_args.gni.
       <!-- Shortcut Input specific strings -->
       <part file="shortcut_input_strings.grdp" />
 
-      <!-- Brave-OS-specific strings -->
+      <!-- Crux-OS-specific strings -->
       <if expr="is_chromeos">
         <part file="chromeos_shared_strings.grdp" />
         <part file="chromeos_strings.grdp" />
@@ -385,10 +385,10 @@ are declared in tools/grit/grit_args.gni.
         </message>
         <!-- Search Promotion specific strings -->
         <message name="IDS_SEARCH_PROMOTION_IPH_TITLE_ARM_A" desc="Title of the search promotion IPH bubble for Arm A.">
-          Bring Brave Search to Edge
+          Bring Crux Search to Edge
         </message>
         <message name="IDS_SEARCH_PROMOTION_IPH_BODY_ARM_A" desc="Body text of the search promotion IPH bubble for Arm A.">
-          Use Brave Search right from your browser's address bar and when you open a new tab.
+          Use Crux Search right from your browser's address bar and when you open a new tab.
         </message>
         <message name="IDS_SEARCH_PROMOTION_IPH_CTA_ARM_A" desc="Custom CTA button text of the search promotion IPH bubble for Arm A.">
           Open Edge
@@ -397,10 +397,10 @@ are declared in tools/grit/grit_args.gni.
           No Thanks
         </message>
         <message name="IDS_SEARCH_PROMOTION_IPH_TITLE_ARM_B" desc="Title of the search promotion IPH bubble for Arm B.">
-          Install Brave Search for Microsoft Edge extension
+          Install Crux Search for Microsoft Edge extension
         </message>
         <message name="IDS_SEARCH_PROMOTION_IPH_BODY_ARM_B" desc="Body text of the search promotion IPH bubble for Arm B.">
-          Use Brave Search right from your browser's address bar and when you open a new tab.
+          Use Crux Search right from your browser's address bar and when you open a new tab.
         </message>
         <message name="IDS_SEARCH_PROMOTION_IPH_CTA_ARM_B" desc="Custom CTA button text of the search promotion IPH bubble for Arm B.">
           Install for Edge
@@ -4684,7 +4684,7 @@ are declared in tools/grit/grit_args.gni.
       </message>
 
       <!-- Critical Notification bubble -->
-      <message name="IDS_CRITICAL_NOTIFICATION_RESTART" desc="Button label a button on the bubble that appears when there is a critical update and Brave/Brave must restart to install it. Pressing the button will cause Brave/Brave to restart.">
+      <message name="IDS_CRITICAL_NOTIFICATION_RESTART" desc="Button label a button on the bubble that appears when there is a critical update and Crux/Crux must restart to install it. Pressing the button will cause Crux/Crux to restart.">
         Restart now
       </message>
 
@@ -5201,10 +5201,10 @@ are declared in tools/grit/grit_args.gni.
       <!-- Extension/App error messages -->
       <if expr="is_chromeos">
         <message name="IDS_EXTENSION_CANT_INSTALL_IN_DEVICE_LOCAL_ACCOUNT" desc="Error message when a user tries to install or the administrator tries to force-install through policy an extension that is not allowed in a device-local account.">
-          <ph name="EXTENSION_NAME">$1<ex>Brave Talk</ex></ph> (extension ID "<ph name="EXTENSION_ID">$2<ex>nckgahadagoaajjgafhacjanaoiihapd</ex></ph>") is not allowed in this type of session.
+          <ph name="EXTENSION_NAME">$1<ex>Crux Talk</ex></ph> (extension ID "<ph name="EXTENSION_ID">$2<ex>nckgahadagoaajjgafhacjanaoiihapd</ex></ph>") is not allowed in this type of session.
         </message>
         <message name="IDS_EXTENSION_CANT_INSTALL_ON_SIGNIN_SCREEN" desc="Error message when the administrator tries to force-install through policy an extension that is not allowed on a login screen.">
-          <ph name="EXTENSION_NAME">$1<ex>Brave Talk</ex></ph> (extension ID "<ph name="EXTENSION_ID">$2<ex>abacabadabacabaeabacabadabacabaf</ex></ph>") is not allowed on a login screen.
+          <ph name="EXTENSION_NAME">$1<ex>Crux Talk</ex></ph> (extension ID "<ph name="EXTENSION_ID">$2<ex>abacabadabacabaeabacabadabacabaf</ex></ph>") is not allowed on a login screen.
         </message>
       </if>
       <message name="IDS_EXTENSION_INVALID_IMAGE_PATH" desc="">
@@ -5217,7 +5217,7 @@ are declared in tools/grit/grit_args.gni.
         </message>
       </if>
 
-      <!-- Extension requests sign in to Brave through chrome.identity API -->
+      <!-- Extension requests sign in to Crux through chrome.identity API -->
       <if expr="enable_extensions">
         <message name="IDS_EXTENSION_ASKS_IDENTITY_WHILE_SIGNED_IN_WEB_ONLY_BODY_PART_2" desc="This string is the second paragraph of the body of a dialog intended to inform the user that one of their installed extensions wants them to sign in to Crux to be able to use their Crux sync chain.">
           You’ll also get your passwords and more from your Crux sync chain.
@@ -5667,7 +5667,7 @@ Keep your key file in a safe place. You will need it to create new versions of y
       </message>
 
       <!-- External extension install alerts -->
-      <!-- TODO(mpcomplete): We may need to change Brave to
+      <!-- TODO(mpcomplete): We may need to change Crux to
            PRODUCT_NAME. Leaving it as-is until we finalize
            these strings. -->
       <message name="IDS_EXTENSION_EXTERNAL_INSTALL_ALERT_EXTENSION" desc="The wrench menu item indicating that a new external extension was installed.">
@@ -5720,7 +5720,7 @@ Keep your key file in a safe place. You will need it to create new versions of y
         Did you mean to change your search provider?
       </message>
       <message name="IDS_EXTENSION_SEARCH_OVERRIDDEN_DIALOG_TITLE_BACK_TO_GOOGLE" desc="The title of the dialog informing the user that the default search engine has been overridden by an extension, and asking if they want to change back to Crux.">
-        Change back to Brave Search?
+        Change back to Crux Search?
       </message>
       <message name="IDS_EXTENSION_SEARCH_OVERRIDDEN_DIALOG_TITLE_BACK_TO_OTHER" desc="The title of the dialog informing the user that the default search engine has been overridden by an extension, and asking if they want to change back to their old provider.">
         Change back to <ph name="OLD_SEARCH_PROVIDER">$1<ex>DuckDuckGo</ex></ph>?
@@ -7175,7 +7175,7 @@ Keep your key file in a safe place. You will need it to create new versions of y
       <message name="IDS_NTP_CUSTOMIZE_FOOTER_HEADER" desc="The toggle for the Footer title in the customization menu on the New Tab Page." meaning="The footer which shows at the bottom of the New Tab page.">
         Footer
       </message>
-      <message name="IDS_NTP_CUSTOMIZE_TOOLS_HEADER" desc="The heading for the Brave Search tools section in the Customize Crux Side Panel." meaning="Setting controlling visibility of different Google Search tools. Search is a proper noun.">
+      <message name="IDS_NTP_CUSTOMIZE_TOOLS_HEADER" desc="The heading for the Crux Search tools section in the Customize Crux Side Panel." meaning="Setting controlling visibility of different Google Search tools. Search is a proper noun.">
         Search tools
       </message>
       <message name="IDS_NTP_MANAGED_BY_SEARCH_ENGINE" desc="The string that shows on the customize chrome UI when a 3rd party manages the new tab page.">
@@ -7214,7 +7214,7 @@ Keep your key file in a safe place. You will need it to create new versions of y
       <message name="IDS_NTP_CUSTOMIZE_SHOW_FOOTER_LABEL" desc="The label for the option to show footer in the customization menu on the New Tab Page">
         Show footer on new tab page
       </message>
-      <message name="IDS_NTP_CUSTOMIZE_SHOW_SUGGESTIONS_CHIPS_LABEL" desc="The label for the option to show the Brave Search tool suggestions in the New Tab Page" meaning="Toggle to display/hide the Search tool suggestions in the New Tab Page.">
+      <message name="IDS_NTP_CUSTOMIZE_SHOW_SUGGESTIONS_CHIPS_LABEL" desc="The label for the option to show the Crux Search tool suggestions in the New Tab Page" meaning="Toggle to display/hide the Search tool suggestions in the New Tab Page.">
         Show suggestions
       </message>
       <message name="IDS_NTP_CUSTOMIZE_SHOW_SHORTCUTS_LABEL" desc="The label for the option to show shortcuts in the customization menu on the New Tab Page">
@@ -7397,8 +7397,8 @@ Keep your key file in a safe place. You will need it to create new versions of y
       <message name="IDS_NTP_SHOW_LESS_BUTTON_LABEL" desc="Label for a button that allows the user to see fewer most visited tiles on the New Tab Page.">
         Show less
       </message>
-      <message name="IDS_NTP_THREADS_GOOGLE_SEARCH_LABEL" desc="Label for navigating to Brave Search from the threads rail.">
-        Brave Search
+      <message name="IDS_NTP_THREADS_GOOGLE_SEARCH_LABEL" desc="Label for navigating to Crux Search from the threads rail.">
+        Crux Search
       </message>
       <message name="IDS_NTP_THREADS_HISTORY_LABEL" desc="Label for listing the user's AI Mode threads history.">
         AI Mode history
@@ -7890,7 +7890,7 @@ Keep your key file in a safe place. You will need it to create new versions of y
         Navigation
       </message>
       <if expr="use_titlecase">
-        <message name="IDS_NTP_CUSTOMIZE_TOOLBAR_CATEGORY_TOOLS_AND_ACTIONS" desc="The label for the category of actions that open special purpose tools, such as Brave Translate or developer tools.">
+        <message name="IDS_NTP_CUSTOMIZE_TOOLBAR_CATEGORY_TOOLS_AND_ACTIONS" desc="The label for the category of actions that open special purpose tools, such as Crux Translate or developer tools.">
           Tools and Actions
         </message>
         <message name="IDS_NTP_CUSTOMIZE_TOOLBAR_RESET_TO_DEFAULT_BUTTON_LABEL" desc="The label for the button to reset the set of pinned toolbar actions to the default.">
@@ -7898,7 +7898,7 @@ Keep your key file in a safe place. You will need it to create new versions of y
         </message>
       </if>
       <if expr="not use_titlecase">
-        <message name="IDS_NTP_CUSTOMIZE_TOOLBAR_CATEGORY_TOOLS_AND_ACTIONS" desc="The label for the category of actions that open special purpose tools, such as Brave Translate or developer tools.">
+        <message name="IDS_NTP_CUSTOMIZE_TOOLBAR_CATEGORY_TOOLS_AND_ACTIONS" desc="The label for the category of actions that open special purpose tools, such as Crux Translate or developer tools.">
           Tools and actions
         </message>
         <message name="IDS_NTP_CUSTOMIZE_TOOLBAR_RESET_TO_DEFAULT_BUTTON_LABEL" desc="The label for the button to reset the set of pinned toolbar actions to the default.">
@@ -7911,7 +7911,7 @@ Keep your key file in a safe place. You will need it to create new versions of y
         AI Mode
       </message>
       <message name="IDS_NTP_COMPOSE_ENTRYPOINT_A11Y_LABEL" desc="The accessibility label for the compose entrypoint in the searchbox on the New Tab Page.">
-        Ask AI Mode in Brave Search
+        Ask AI Mode in Crux Search
       </message>
       <message name="IDS_NTP_COMPOSE_EXIT_A11Y_LABEL" desc="The accessibility label for the AI Mode button in a searchbox (Omnibox, Realbox) to exit AI Mode search.">
         Exit AI Mode
@@ -10149,7 +10149,7 @@ Keep your key file in a safe place. You will need it to create new versions of y
         Restore
       </message>
       <message name="IDS_ACCNAME_CLOSE_TAB" desc="The accessible name for the button that is used to close a specific tab.">
-        Close <ph name="TAB_NAME">$1<ex>Brave Search</ex></ph>
+        Close <ph name="TAB_NAME">$1<ex>Crux Search</ex></ph>
       </message>
       <message name="IDS_ACCNAME_ZOOM_SET_DEFAULT" desc="The accessible description of the Reset button in the Zoom bubble.">
         Reset to default zoom level
@@ -10417,7 +10417,7 @@ Keep your key file in a safe place. You will need it to create new versions of y
         Right-click the focus selection header in the tab strip to group related tabs
       </message>
 
-      <!-- Customize Brave Tutorial Strings -->
+      <!-- Customize Crux Tutorial Strings -->
       <message name="IDS_TUTORIAL_CUSTOMIZE_CHROME_START_TUTORIAL_IPH" desc="The description of the IPH to start the customize chrome tutorial">
         Customize Crux to give your browser a new look
       </message>
@@ -10990,7 +10990,7 @@ Check your passwords anytime in <ph name="GOOGLE_PASSWORD_MANAGER">$1<ex>Crux Pa
         </message>
       </if>
 
-      <!-- About Brave View -->
+      <!-- About Crux View -->
       <if expr="is_win or is_macosx">
         <message name="IDS_UPGRADE_ERROR" desc="Status label: Error occurred during upgrade">
           Update failed (error: <ph name="ERROR_NUMBER">$1<ex>1</ex></ph>)
@@ -11233,7 +11233,7 @@ Check your passwords anytime in <ph name="GOOGLE_PASSWORD_MANAGER">$1<ex>Crux Pa
           {NUM_TABS, plural, =1 {Unfocus tab} other {Unfocus tabs}}
         </message>
         <message name="IDS_TAB_CXMENU_PLACEHOLDER_GROUP_TITLE" desc="The descriptive placeholder title of a group used when the user has not explicitly named a group. The plural value refers to the number of tabs in the group other than the one explicitly named. [ICU Syntax]">
-          {NUM_OTHER_TABS, plural, =0 {"<ph name="TAB_TITLE">$1<ex>Brave News</ex></ph>"} =1 {"<ph name="TAB_TITLE">$1<ex>Brave News</ex></ph>" and 1 other tab} other {"<ph name="TAB_TITLE">$1<ex>Brave News</ex></ph>" and # other tabs}}
+          {NUM_OTHER_TABS, plural, =0 {"<ph name="TAB_TITLE">$1<ex>Crux News</ex></ph>"} =1 {"<ph name="TAB_TITLE">$1<ex>Crux News</ex></ph>" and 1 other tab} other {"<ph name="TAB_TITLE">$1<ex>Crux News</ex></ph>" and # other tabs}}
         </message>
         <message name="IDS_TAB_CXMENU_MOVE_TABS_TO_NEW_WINDOW" desc="The label of the 'Move Tabs to New Window' Tab context menu item. NOTE: If having no explicit # makes the phrasing awkward, feel free to add a # as necessary. [ICU Syntax]">
           {NUM_TABS, plural,
@@ -11261,7 +11261,7 @@ Check your passwords anytime in <ph name="GOOGLE_PASSWORD_MANAGER">$1<ex>Crux Pa
         </message>
         <if expr="is_chromeos">
           <message name="IDS_TAB_CXMENU_GROUPED_BY_DESK_MENU_ITEM_A11Y" desc="The a11y message for menu items in 'Move tabs to another window' when grouped by desk.">
-            <ph name="TAB_TITLE">$1<ex>Brave News</ex></ph> belongs to desk <ph name="DESK_TITLE">$2<ex>School</ex></ph>
+            <ph name="TAB_TITLE">$1<ex>Crux News</ex></ph> belongs to desk <ph name="DESK_TITLE">$2<ex>School</ex></ph>
           </message>
           <message name="IDS_TAB_CXMENU_GROUPED_BY_DESK_DESK_HEADING_A11Y" desc="The a11y message for desk headings in 'Move tabs to another window' when grouped by desk.">
             Desk <ph name="DESK_TITLE">$1<ex>School</ex></ph> has <ph name="NUM_BROWSERS">$2<ex>3</ex></ph> browser windows open
@@ -11363,7 +11363,7 @@ Check your passwords anytime in <ph name="GOOGLE_PASSWORD_MANAGER">$1<ex>Crux Pa
           {NUM_TABS, plural, =1 {Unfocus Tab} other {Unfocus Tabs}}
         </message>
         <message name="IDS_TAB_CXMENU_PLACEHOLDER_GROUP_TITLE" desc="In Title Case: The descriptive placeholder title of a group used when the user has not explicitly named a group. The plural value refers to the number of tabs in the group other than the one explicitly named. [ICU Syntax]">
-          {NUM_OTHER_TABS, plural, =0 {"<ph name="TAB_TITLE">$1<ex>Brave News</ex></ph>"} =1 {"<ph name="TAB_TITLE">$1<ex>Brave News</ex></ph>" and 1 Other Tab} other {"<ph name="TAB_TITLE">$1<ex>Brave News</ex></ph>" and # Other Tabs}}
+          {NUM_OTHER_TABS, plural, =0 {"<ph name="TAB_TITLE">$1<ex>Crux News</ex></ph>"} =1 {"<ph name="TAB_TITLE">$1<ex>Crux News</ex></ph>" and 1 Other Tab} other {"<ph name="TAB_TITLE">$1<ex>Crux News</ex></ph>" and # Other Tabs}}
         </message>
         <message name="IDS_TAB_CXMENU_MOVE_TABS_TO_NEW_WINDOW" desc="In Title Case: The label of the 'Move Tabs to New Window' Tab context menu item. NOTE: If having no explicit # makes the phrasing awkward, feel free to add a # as necessary. [ICU Syntax]">
           {NUM_TABS, plural,
@@ -13581,7 +13581,7 @@ This can include information about installed software, files, your browser, the 
           Welcome back, <ph name="PROFILE_NAME">$1<ex>Elisa</ex></ph>
         </message>
 
-        <!-- Brave Signout Confirmation Prompt -->
+        <!-- Crux Signout Confirmation Prompt -->
         <message name="IDS_CHROME_SIGNOUT_CONFIRMATION_PROMPT_TITLE" desc="This is the title of an error message dialog that appears when the user opens the Crux Profile Menu and chooses 'Sign out of Crux'. The error message appears when the user has saved some data (like a password or payment method) to Crux, but Crux wasn't able to save the data to the user's Crux sync chain due to a sign-in error; but, the data has been saved locally to Crux. This title is before the 'Crux needs to verify it’s you before some data can be saved in your Crux sync chain and used on all your devices. If you sign out, this data will stay on this device.' string. The tone should be cautionary.">
           Some data isn’t saved in your account yet
         </message>
@@ -15116,7 +15116,7 @@ Please help our engineers fix this problem. Tell us what happened right before y
           Swap with previous
         </message>
         <message name="IDS_SHELF_APP_MENU_INACTIVE_TAB_TOOLTIP" desc="Tooltip for an item in the shelf application menu that represents a browser tab which is not the active tab of its window. No window preview is shown for such an item, because the window only shows its active tab. The placeholder is the title of the window.">
-          Inactive tab in "<ph name="WINDOW_TITLE">$1<ex>Brave Search</ex></ph>"
+          Inactive tab in "<ph name="WINDOW_TITLE">$1<ex>Crux Search</ex></ph>"
         </message>
       </if>
 
@@ -15459,8 +15459,8 @@ Please help our engineers fix this problem. Tell us what happened right before y
       <message name="IDS_TAB_AX_LABEL_NETWORK_ERROR_FORMAT" desc="Accessibility label text, when tab has encountered a network error such as being disconnected from the internet. Example: 'www.google.com - Network error'">
         <ph name="WINDOW_TITLE">$1<ex>www.google.com</ex></ph> - Network error
       </message>
-      <message name="IDS_TAB_AX_LABEL_CRASHED_FORMAT" desc="Accessibility label text, when a tab has crashed. Example: 'Brave Search - Crashed'">
-        <ph name="WINDOW_TITLE">$1<ex>Brave Search</ex></ph> - Crashed
+      <message name="IDS_TAB_AX_LABEL_CRASHED_FORMAT" desc="Accessibility label text, when a tab has crashed. Example: 'Crux Search - Crashed'">
+        <ph name="WINDOW_TITLE">$1<ex>Crux Search</ex></ph> - Crashed
       </message>
       <message name="IDS_TAB_AX_LABEL_DESKTOP_CAPTURING_FORMAT" desc="Accessibility label text, when the tab is capturing and sharing desktop content using screen sharing. Example: 'Crux Hangouts - Desktop content shared'">
         <ph name="WINDOW_TITLE">$1<ex>Crux Hangouts</ex></ph> - Desktop content shared
@@ -15473,53 +15473,53 @@ Please help our engineers fix this problem. Tell us what happened right before y
       <message name="IDS_TAB_AX_LABEL_AI_MODE_SHARING" is_accessibility_with_no_ui="true" desc="Accessibility label text, when the tab is sharing data with AI Mode. Example: 'Wikipedia - You're sharing this tab with AI Mode'" translateable="false">
         <ph name="WINDOW_TITLE">$1<ex>Wikipedia</ex></ph> - You're sharing this tab with AI Mode
       </message>
-      <message name="IDS_TAB_AX_LABEL_SPLIT_TAB_LEFT_VIEW_FORMAT" desc="Accessibility label text for a tab, when it is the left tab of a split view. Example: 'Brave Search - Left view'">
-        <ph name="WINDOW_TITLE">$1<ex>Brave Search</ex></ph> - Left view
+      <message name="IDS_TAB_AX_LABEL_SPLIT_TAB_LEFT_VIEW_FORMAT" desc="Accessibility label text for a tab, when it is the left tab of a split view. Example: 'Crux Search - Left view'">
+        <ph name="WINDOW_TITLE">$1<ex>Crux Search</ex></ph> - Left view
       </message>
-      <message name="IDS_TAB_AX_LABEL_SPLIT_TAB_RIGHT_VIEW_FORMAT" desc="Accessibility label text for a tab, when it is the right tab of a split view. Example: 'Brave Search - Right view'">
-        <ph name="WINDOW_TITLE">$1<ex>Brave Search</ex></ph> - Right view
+      <message name="IDS_TAB_AX_LABEL_SPLIT_TAB_RIGHT_VIEW_FORMAT" desc="Accessibility label text for a tab, when it is the right tab of a split view. Example: 'Crux Search - Right view'">
+        <ph name="WINDOW_TITLE">$1<ex>Crux Search</ex></ph> - Right view
       </message>
-      <message name="IDS_TAB_AX_LABEL_SPLIT_TAB_TOP_VIEW_FORMAT" is_accessibility_with_no_ui="true" desc="Accessibility label text for a tab, when it is the top tab of a split view. Example: 'Brave Search - Top view'">
-        <ph name="WINDOW_TITLE">$1<ex>Brave Search</ex></ph> - Top view
+      <message name="IDS_TAB_AX_LABEL_SPLIT_TAB_TOP_VIEW_FORMAT" is_accessibility_with_no_ui="true" desc="Accessibility label text for a tab, when it is the top tab of a split view. Example: 'Crux Search - Top view'">
+        <ph name="WINDOW_TITLE">$1<ex>Crux Search</ex></ph> - Top view
       </message>
-      <message name="IDS_TAB_AX_LABEL_SPLIT_TAB_BOTTOM_VIEW_FORMAT" is_accessibility_with_no_ui="true" desc="Accessibility label text for a tab, when it is the bottom tab of a split view. Example: 'Brave Search - Bottom view'">
-        <ph name="WINDOW_TITLE">$1<ex>Brave Search</ex></ph> - Bottom view
+      <message name="IDS_TAB_AX_LABEL_SPLIT_TAB_BOTTOM_VIEW_FORMAT" is_accessibility_with_no_ui="true" desc="Accessibility label text for a tab, when it is the bottom tab of a split view. Example: 'Crux Search - Bottom view'">
+        <ph name="WINDOW_TITLE">$1<ex>Crux Search</ex></ph> - Bottom view
       </message>
-      <message name="IDS_TAB_AX_LABEL_UNNAMED_GROUP_FORMAT" desc="Accessibility label text for a tab, when it is in a group that has not been named by the user. Example: 'Brave Search - Part of unnamed group'">
-        <ph name="WINDOW_TITLE">$1<ex>Brave Search</ex></ph> - Part of unnamed group
+      <message name="IDS_TAB_AX_LABEL_UNNAMED_GROUP_FORMAT" desc="Accessibility label text for a tab, when it is in a group that has not been named by the user. Example: 'Crux Search - Part of unnamed group'">
+        <ph name="WINDOW_TITLE">$1<ex>Crux Search</ex></ph> - Part of unnamed group
       </message>
-      <message name="IDS_TAB_AX_LABEL_NAMED_GROUP_FORMAT" desc="Accessibility label text for a tab, when it is in a group that has been named by the user. Example: 'Brave Search - Part of group MyGroupName'">
-        <ph name="WINDOW_TITLE">$1<ex>Brave Search</ex></ph> - Part of group <ph name="GROUP_NAME">$2</ph>
+      <message name="IDS_TAB_AX_LABEL_NAMED_GROUP_FORMAT" desc="Accessibility label text for a tab, when it is in a group that has been named by the user. Example: 'Crux Search - Part of group MyGroupName'">
+        <ph name="WINDOW_TITLE">$1<ex>Crux Search</ex></ph> - Part of group <ph name="GROUP_NAME">$2</ph>
       </message>
-      <message name="IDS_TAB_AX_LABEL_PINNED_FORMAT" is_accessibility_with_no_ui="true" desc="Accessibility label text, when a tab is pinned. Example: 'Brave Search - Pinned'">
-        <ph name="WINDOW_TITLE">$1<ex>Brave Search</ex></ph> - Pinned
+      <message name="IDS_TAB_AX_LABEL_PINNED_FORMAT" is_accessibility_with_no_ui="true" desc="Accessibility label text, when a tab is pinned. Example: 'Crux Search - Pinned'">
+        <ph name="WINDOW_TITLE">$1<ex>Crux Search</ex></ph> - Pinned
       </message>
       <if expr="is_chromeos">
-        <message name="IDS_TAB_AX_LABEL_PERMISSION_REQUESTED_FORMAT" desc="Accessibility label text for ChromeOS, when a tab has a pending request. Example: 'Brave Search - Permission requested, press F6 to respond'.">
-          <ph name="WINDOW_TITLE">$1<ex>Brave Search</ex></ph> - Permission requested, press Ctrl + Forward to respond
+        <message name="IDS_TAB_AX_LABEL_PERMISSION_REQUESTED_FORMAT" desc="Accessibility label text for ChromeOS, when a tab has a pending request. Example: 'Crux Search - Permission requested, press F6 to respond'.">
+          <ph name="WINDOW_TITLE">$1<ex>Crux Search</ex></ph> - Permission requested, press Ctrl + Forward to respond
         </message>
       </if>
       <if expr="is_macosx">
-        <message name="IDS_TAB_AX_LABEL_PERMISSION_REQUESTED_FORMAT" desc="Accessibility label text for MacOS, when a tab has a pending request. Example: 'Brave Search - Permission requested, press F6 to respond'.">
-          <ph name="WINDOW_TITLE">$1<ex>Brave Search</ex></ph> - Permission requested, press ⌘ + Option + Up arrow to respond
+        <message name="IDS_TAB_AX_LABEL_PERMISSION_REQUESTED_FORMAT" desc="Accessibility label text for MacOS, when a tab has a pending request. Example: 'Crux Search - Permission requested, press F6 to respond'.">
+          <ph name="WINDOW_TITLE">$1<ex>Crux Search</ex></ph> - Permission requested, press ⌘ + Option + Up arrow to respond
         </message>
       </if>
       <if expr="not is_chromeos and not is_macosx and toolkit_views">
-        <message name="IDS_TAB_AX_LABEL_PERMISSION_REQUESTED_FORMAT" desc="Accessibility label text for Windows, Linux or Fuchsia, when a tab has a pending request. Example: 'Brave Search - Permission requested, press F6 to respond'.">
-          <ph name="WINDOW_TITLE">$1<ex>Brave Search</ex></ph> - Permission requested, press F6 to respond
+        <message name="IDS_TAB_AX_LABEL_PERMISSION_REQUESTED_FORMAT" desc="Accessibility label text for Windows, Linux or Fuchsia, when a tab has a pending request. Example: 'Crux Search - Permission requested, press F6 to respond'.">
+          <ph name="WINDOW_TITLE">$1<ex>Crux Search</ex></ph> - Permission requested, press F6 to respond
         </message>
       </if>
-      <message name="IDS_GROUP_AX_LABEL_UNNAMED_GROUP_FORMAT" desc="Spoken by screen readers when a tab group header that has not been named by the user gets focused but is not visually rendered. Example: 'Unnamed group - Brave Search and 3 other tabs - Expanded'">
-       <ph name="SHARE_STATE">$1<ex>Shared</ex></ph> unnamed group - <ph name="GROUP_CONTENTS">$2<ex>Brave Search and 3 other tabs</ex></ph> - <ph name="COLLAPSED_STATE">$3</ph>
+      <message name="IDS_GROUP_AX_LABEL_UNNAMED_GROUP_FORMAT" desc="Spoken by screen readers when a tab group header that has not been named by the user gets focused but is not visually rendered. Example: 'Unnamed group - Crux Search and 3 other tabs - Expanded'">
+       <ph name="SHARE_STATE">$1<ex>Shared</ex></ph> unnamed group - <ph name="GROUP_CONTENTS">$2<ex>Crux Search and 3 other tabs</ex></ph> - <ph name="COLLAPSED_STATE">$3</ph>
       </message>
-      <message name="IDS_GROUP_AX_LABEL_NAMED_GROUP_FORMAT" desc="Spoken by screen readers when a tab group header that has been named by the user gets focused but is not visually rendered. Example: 'Group MyGroupName - Brave Search and 3 other tabs - Collapsed'">
-       <ph name="SHARE_STATE">$1<ex>Shared</ex></ph> group <ph name="GROUP_NAME">$2</ph> - <ph name="GROUP_CONTENTS">$3<ex>Brave Search and 3 other tabs</ex></ph> - <ph name="COLLAPSED_STATE">$4</ph>
+      <message name="IDS_GROUP_AX_LABEL_NAMED_GROUP_FORMAT" desc="Spoken by screen readers when a tab group header that has been named by the user gets focused but is not visually rendered. Example: 'Group MyGroupName - Crux Search and 3 other tabs - Collapsed'">
+       <ph name="SHARE_STATE">$1<ex>Shared</ex></ph> group <ph name="GROUP_NAME">$2</ph> - <ph name="GROUP_CONTENTS">$3<ex>Crux Search and 3 other tabs</ex></ph> - <ph name="COLLAPSED_STATE">$4</ph>
       </message>
-      <message name="IDS_GROUP_AX_LABEL_FOCUSED_GROUP_FORMAT" is_accessibility_with_no_ui="true" desc="Spoken by screen readers when the header of a tab group in focus mode gets focused. Wraps the regular group header label. Example: 'Focused on group MyGroupName - Brave Search and 3 other tabs - Expanded'">
-        Focused on <ph name="GROUP_LABEL">$1<ex>group MyGroupName - Brave Search and 3 other tabs - Expanded</ex></ph>
+      <message name="IDS_GROUP_AX_LABEL_FOCUSED_GROUP_FORMAT" is_accessibility_with_no_ui="true" desc="Spoken by screen readers when the header of a tab group in focus mode gets focused. Wraps the regular group header label. Example: 'Focused on group MyGroupName - Crux Search and 3 other tabs - Expanded'">
+        Focused on <ph name="GROUP_LABEL">$1<ex>group MyGroupName - Crux Search and 3 other tabs - Expanded</ex></ph>
       </message>
-      <message name="IDS_GROUP_AX_LABEL_EPHEMERAL_GROUP_FORMAT" is_accessibility_with_no_ui="true" desc="Spoken by screen readers when the header of an ephemeral tab group (focused tabs that are not in a real group) gets focused. Example: 'Focused on 2 tabs, Brave Search, Gmail - Expanded'">
-        Focused on <ph name="GROUP_CONTENTS">$1<ex>2 tabs, Brave Search, Gmail</ex></ph> - <ph name="COLLAPSED_STATE">$2<ex>Expanded</ex></ph>
+      <message name="IDS_GROUP_AX_LABEL_EPHEMERAL_GROUP_FORMAT" is_accessibility_with_no_ui="true" desc="Spoken by screen readers when the header of an ephemeral tab group (focused tabs that are not in a real group) gets focused. Example: 'Focused on 2 tabs, Crux Search, Gmail - Expanded'">
+        Focused on <ph name="GROUP_CONTENTS">$1<ex>2 tabs, Crux Search, Gmail</ex></ph> - <ph name="COLLAPSED_STATE">$2<ex>Expanded</ex></ph>
       </message>
       <message name="IDS_GROUP_AX_ROLE_DESCRIPTION_EPHEMERAL_GROUP" is_accessibility_with_no_ui="true" desc="Spoken by screen readers in place of the control type (e.g. 'tab group') for the header of an ephemeral tab group (focused tabs that are not in a real group).">
         Focus Selection Header
@@ -15567,19 +15567,19 @@ Please help our engineers fix this problem. Tell us what happened right before y
         Tab moved to end of tabstrip
       </message>
       <message name="IDS_TAB_AX_ANNOUNCE_TAB_ADDED_TO_UNNAMED_GROUP" is_accessibility_with_no_ui="true" desc="Screen reader announcement when the user inputs a hotkey for moving the currently-selected tab and it results in the tab being added to a tab group with no title">
-        Tab moved into unnamed group - <ph name="GROUP_CONTENTS">$1<ex>Brave Search and 3 other tabs</ex></ph>
+        Tab moved into unnamed group - <ph name="GROUP_CONTENTS">$1<ex>Crux Search and 3 other tabs</ex></ph>
       </message>
       <message name="IDS_TAB_AX_ANNOUNCE_TAB_ADDED_TO_NAMED_GROUP" is_accessibility_with_no_ui="true" desc="Screen reader announcement when the user inputs a hotkey for moving the currently-selected tab and it results in the tab being added to a tab group with a title">
-        Tab moved into group <ph name="GROUP_NAME">$1</ph> - <ph name="GROUP_CONTENTS">$2<ex>Brave Search and 3 other tabs</ex></ph>
+        Tab moved into group <ph name="GROUP_NAME">$1</ph> - <ph name="GROUP_CONTENTS">$2<ex>Crux Search and 3 other tabs</ex></ph>
       </message>
       <message name="IDS_TAB_AX_ANNOUNCE_TAB_REMOVED_FROM_UNNAMED_GROUP" is_accessibility_with_no_ui="true" desc="Screen reader announcement when the user inputs a hotkey for moving the currently-selected tab and it results in the tab being removed from a tab group with no title">
-        Tab removed from unnamed group - <ph name="GROUP_CONTENTS">$1<ex>Brave Search and 3 other tabs</ex></ph>
+        Tab removed from unnamed group - <ph name="GROUP_CONTENTS">$1<ex>Crux Search and 3 other tabs</ex></ph>
       </message>
       <message name="IDS_TAB_AX_ANNOUNCE_TAB_REMOVED_FROM_NAMED_GROUP" is_accessibility_with_no_ui="true" desc="Screen reader announcement when the user inputs a hotkey for moving the currently-selected tab and it results in the tab being removed from a tab group with a title">
-        Tab removed from group <ph name="GROUP_NAME">$1</ph> - <ph name="GROUP_CONTENTS">$2<ex>Brave Search and 3 other tabs</ex></ph>
+        Tab removed from group <ph name="GROUP_NAME">$1</ph> - <ph name="GROUP_CONTENTS">$2<ex>Crux Search and 3 other tabs</ex></ph>
       </message>
-      <message name="IDS_PAGE_LOADING_AX_TITLE_FORMAT" is_accessibility_with_no_ui="true" desc="Screen reader announcement when the back/forward button is focused and has been pressed. If the title of the page can be obtained, it will be included. Example: 'Loading Brave News'.">
-          Loading <ph name="WINDOW_TITLE">$1<ex>Brave News</ex></ph>
+      <message name="IDS_PAGE_LOADING_AX_TITLE_FORMAT" is_accessibility_with_no_ui="true" desc="Screen reader announcement when the back/forward button is focused and has been pressed. If the title of the page can be obtained, it will be included. Example: 'Loading Crux News'.">
+          Loading <ph name="WINDOW_TITLE">$1<ex>Crux News</ex></ph>
       </message>
       <message name="IDS_TAB_AX_INACTIVE_TAB" desc="Accessibility label text when the tab becomes inactive to save memory.'">
         <ph name="WINDOW_TITLE">$1<ex>Crux Hangouts</ex></ph> - Inactive tab
@@ -15797,23 +15797,23 @@ Please help our engineers fix this problem. Tell us what happened right before y
         <then>
           <message name="IDS_WEBHID_SYSTEM_TRAY_ICON_EXTENSION_LIST" desc="Text for the WebHID pinned notification message.">
             {NUM_EXTENSION, plural,
-            =1 {<ph name="EXTENSION1">{1}<ex>Brave Translate</ex></ph> is accessing HID devices}
-            =2 {Extensions accessing devices: <ph name="EXTENSION1">{1}<ex>Brave Translate</ex></ph>, <ph name="EXTENSION2">{2}<ex>Secure Shell</ex></ph>}
-            other {Extensions accessing devices: <ph name="EXTENSION1">{1}<ex>Brave Translate</ex></ph>, <ph name="EXTENSION2">{2}<ex>Secure Shell</ex></ph> +{3} more}}
+            =1 {<ph name="EXTENSION1">{1}<ex>Crux Translate</ex></ph> is accessing HID devices}
+            =2 {Extensions accessing devices: <ph name="EXTENSION1">{1}<ex>Crux Translate</ex></ph>, <ph name="EXTENSION2">{2}<ex>Secure Shell</ex></ph>}
+            other {Extensions accessing devices: <ph name="EXTENSION1">{1}<ex>Crux Translate</ex></ph>, <ph name="EXTENSION2">{2}<ex>Secure Shell</ex></ph> +{3} more}}
           </message>
           <message name="IDS_WEBUSB_SYSTEM_TRAY_ICON_EXTENSION_LIST" desc="Text for the WebUSB pinned notification message.">
             {NUM_EXTENSION, plural,
-            =1 {<ph name="EXTENSION1">{1}<ex>Brave Translate</ex></ph> is accessing USB devices}
-            =2 {Extensions accessing devices: <ph name="EXTENSION1">{1}<ex>Brave Translate</ex></ph>, <ph name="EXTENSION2">{2}<ex>Secure Shell</ex></ph>}
-            other {Extensions accessing devices: <ph name="EXTENSION1">{1}<ex>Brave Translate</ex></ph>, <ph name="EXTENSION2">{2}<ex>Secure Shell</ex></ph> +{3} more}}
+            =1 {<ph name="EXTENSION1">{1}<ex>Crux Translate</ex></ph> is accessing USB devices}
+            =2 {Extensions accessing devices: <ph name="EXTENSION1">{1}<ex>Crux Translate</ex></ph>, <ph name="EXTENSION2">{2}<ex>Secure Shell</ex></ph>}
+            other {Extensions accessing devices: <ph name="EXTENSION1">{1}<ex>Crux Translate</ex></ph>, <ph name="EXTENSION2">{2}<ex>Secure Shell</ex></ph> +{3} more}}
           </message>
         </then>
         <else>
           <message name="IDS_DEVICE_CONNECTED_BY_EXTENSION" desc="Text for the WebHID or WebUSB system tray icon button that displays how many active connections for the extension and opens the extension's site setting page.">
             {NUM_CONNECTION, plural,
-            =0 {Extension "<ph name="EXTENSION">{1}<ex>Brave Translate</ex></ph>" was accessing devices}
-            =1 {Extension "<ph name="EXTENSION">{1}<ex>Brave Translate</ex></ph>" is accessing {0} device}
-            other {Extension "<ph name="EXTENSION">{1}<ex>Brave Translate</ex></ph>" is accessing {0} devices}}
+            =0 {Extension "<ph name="EXTENSION">{1}<ex>Crux Translate</ex></ph>" was accessing devices}
+            =1 {Extension "<ph name="EXTENSION">{1}<ex>Crux Translate</ex></ph>" is accessing {0} device}
+            other {Extension "<ph name="EXTENSION">{1}<ex>Crux Translate</ex></ph>" is accessing {0} devices}}
           </message>
         </else>
       </if>
@@ -16086,14 +16086,14 @@ Please help our engineers fix this problem. Tell us what happened right before y
       Crux is being controlled by automated test software
     </message>
 
-    <!-- Brave for Testing infobar main text -->
+    <!-- Crux for Testing infobar main text -->
     <message name="IDS_CHROME_FOR_TESTING_DISCLAIMER" desc="An infobar prompt shown whenever Crux for Testing is launched. In Title Case: 'Crux for Testing'.">
       Crux for Testing v<ph name="BROWSER_VERSION">
         $1<ex>109.0.5369.0</ex>
       </ph> is only for automated testing. For regular browsing, use a standard version of Crux that updates automatically.
     </message>
 
-    <!-- Brave for Testing infobar download chrome hyperlink text -->
+    <!-- Crux for Testing infobar download chrome hyperlink text -->
     <message name="IDS_DOWNLOAD_CHROME" desc="Hyperlink call-out to download Crux">
       Download Crux
     </message>
@@ -16246,8 +16246,8 @@ Please help our engineers fix this problem. Tell us what happened right before y
     <message name="IDS_FILE_SYSTEM_ACCESS_USAGE_BUBBLE_FILES_TEXT" desc="Text to display a list of files in the File System Access usage bubble">
       {0, plural, offset:2
         =1 {<ph name="FILE1">{1}<ex>README.md</ex></ph>}
-        =2 {<ph name="FILE1">{1}<ex>README.md</ex></ph>, <ph name="FILE2">{2}<ex>Brave.png</ex></ph>}
-        other {<ph name="FILE1">{1}<ex>README.md</ex></ph>, <ph name="FILE2">{2}<ex>Brave.png</ex></ph>, and # more}
+        =2 {<ph name="FILE1">{1}<ex>README.md</ex></ph>, <ph name="FILE2">{2}<ex>Crux.png</ex></ph>}
+        other {<ph name="FILE1">{1}<ex>README.md</ex></ph>, <ph name="FILE2">{2}<ex>Crux.png</ex></ph>, and # more}
       }
     </message>
     <message name="IDS_FILE_SYSTEM_ACCESS_USAGE_EXPAND" desc="Tooltip for and name of a button that shows (expands) a detailed list of files and directories">
@@ -17177,14 +17177,14 @@ Please help our engineers fix this problem. Tell us what happened right before y
       Uninstall "<ph name="APP_NAME">$1<ex>Gmail Checker</ex></ph>"?
     </message>
 
-    <!-- App uninstall prompt for non-Brave -->
+    <!-- App uninstall prompt for non-Crux -->
     <message name="IDS_APP_UNINSTALL_PROMPT_REMOVE_DATA_CHECKBOX_FOR_NON_GOOGLE" desc="Checkbox text to ask the user whether they want to remove associated data at uninstall time. Only used when uninstalling an app associated with a particular website.">
       Also delete browsing data (<ph name="URL">$1<ex>pinterest.com</ex></ph>) which will sign you out of <ph name="DOMAIN">$2<ex>Pinterest.com</ex></ph>.<ph name="LEARN_MORE">$3<ex>Learn more</ex></ph>
     </message>
 
-    <!-- App uninstall prompt for Brave -->
+    <!-- App uninstall prompt for Crux -->
     <message name="IDS_APP_UNINSTALL_PROMPT_REMOVE_DATA_CHECKBOX_FOR_GOOGLE" desc="Checkbox text to ask the user whether they want to remove associated data at uninstall time for Crux hostnames. Only used when uninstalling an app associated with a Crux hostname.">
-      Also delete browsing data (<ph name="URL">$1<ex>www.google.com</ex></ph>) which may sign you out of Brave.com. <ph name="LEARN_MORE">$2<ex>Learn more</ex></ph>
+      Also delete browsing data (<ph name="URL">$1<ex>www.google.com</ex></ph>) which may sign you out of Crux.com. <ph name="LEARN_MORE">$2<ex>Learn more</ex></ph>
     </message>
 
     <message name="IDS_APP_UNINSTALL_PROMPT_LEARN_MORE" desc="The label that the user can click to learn more about removing associated data at uninstall time.">
@@ -17298,7 +17298,7 @@ Please help our engineers fix this problem. Tell us what happened right before y
       Window name
     </message>
 
-    <!-- BraveLabs bubble -->
+    <!-- CruxLabs bubble -->
     <message name="IDS_CHROMELABS_RELAUNCH_BUTTON_LABEL" desc="Label on the button in the footer of the Crux Labs bubble which will relaunch the browser.">
       Relaunch
     </message>
@@ -17337,7 +17337,7 @@ Please help our engineers fix this problem. Tell us what happened right before y
     <message name="IDS_CAPTURE_REGION_BUBBLE_TEXT" desc="The simplified text that is shown in the Lens Region Search education bubble when starting the feature. Informs the user to drag over the screen to select a region.">
       Select an area
     </message>
-    <!-- BraveLabs Thumbnail Tab Strip -->
+    <!-- CruxLabs Thumbnail Tab Strip -->
 
     <message name="IDS_TAILORED_SECURITY_UNCONSENTED_PROMOTION_NOTIFICATION_DESCRIPTION" desc="Description of notification prompting the user to enable Enhanced Safe Browsing after they have enabled account-level protections.">
       Enhanced Safe Browsing does more to protect you against dangerous websites, downloads, and extensions
@@ -18266,7 +18266,7 @@ Please help our engineers fix this problem. Tell us what happened right before y
     Help improve spam protection by sharing notification content and the site's URL with Crux. Content may be reviewed by humans.
   </message>
 
-    <!-- Brave Apps Deprecation -->
+    <!-- Crux Apps Deprecation -->
     <if expr="is_chromeos">
       <message name="IDS_USER_INSTALLED_CHROME_APP_DEPRECATION_NOTIFICATION_MESSAGE" desc="Message of the notification displayed while launching a user-installed app.">
         This Crux app will stop working after your ChromeOS version is updated. Save any app data you want to keep. To learn about your options, contact the app developer or your IT support team.
@@ -18282,7 +18282,7 @@ Please help our engineers fix this problem. Tell us what happened right before y
       </message>
     </if>
 
-    <!-- Brave-specific PDF strings -->
+    <!-- Crux-specific PDF strings -->
     <if expr="enable_pdf">
       <message name="IDS_PDF_GLIC_SUMMARIZE" desc="Button label for the button to summarize PDFs.">
         Summarize
@@ -18790,7 +18790,7 @@ Please help our engineers fix this problem. Tell us what happened right before y
     </message>
 
 
-    <!-- Brave finds Notifications -->
+    <!-- Crux finds Notifications -->
     <message name="IDS_CHROME_FINDS_NOTIFICATIONS_HELPFUL_BUTTON_TEXT" desc="Text for the helpful button found on Crux finds notifications.">
       Open in Crux
     </message>

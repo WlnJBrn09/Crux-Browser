@@ -5,7 +5,7 @@
 
 #include "chrome/browser/ui/views/tabs/tab_strip_control_button.h"
 
-#include "brave/browser/ui/toolbars_small_icons.h"
+#include "crux/browser/ui/toolbars_small_icons.h"
 #include "chrome/browser/ui/views/chrome_layout_provider.h"
 
 #include <chrome/browser/ui/views/tabs/tab_strip_control_button.cc>
@@ -23,7 +23,7 @@ void TabStripControlButton::UpdateIcon() {
   TabStripControlButton_ChromiumImpl::UpdateIcon();
 
   // Upstream draws these icons at kIconSize (16).
-  if (!brave::IsToolbarsSmallIconsEnabled()) {
+  if (!crux::IsToolbarsSmallIconsEnabled()) {
     return;
   }
   for (const auto state :
@@ -36,7 +36,7 @@ void TabStripControlButton::UpdateIcon() {
     const ui::VectorIconModel vector_icon = model->GetVectorIcon();
     SetImageModel(state, ui::ImageModel::FromVectorIcon(
                              *vector_icon.vector_icon(), vector_icon.color(),
-                             brave::kToolbarsSmallIconSize));
+                             crux::kToolbarsSmallIconSize));
   }
 }
 

@@ -1,13 +1,13 @@
 diff --git a/base/threading/thread_restrictions.h b/base/threading/thread_restrictions.h
-index b825a5801daca5f9ae698dbd2d1086771936d577..19abcd465fb06e8a7d9cc203e1d96f8e4a28c33d 100644
+index b825a5801daca5f9ae698dbd2d1086771936d577..f3f9e92558045889c324fe39a6c86cd11a3fbae4 100644
 --- a/base/threading/thread_restrictions.h
 +++ b/base/threading/thread_restrictions.h
 @@ -15,6 +15,11 @@
  #include "base/location.h"
  #include "build/build_config.h"
  
-+class BraveBrowsingDataRemoverDelegate;
-+namespace brave {
++class CruxBrowsingDataRemoverDelegate;
++namespace crux {
 +class ProcessLauncher;
 +}
 +
@@ -18,8 +18,8 @@ index b825a5801daca5f9ae698dbd2d1086771936d577..19abcd465fb06e8a7d9cc203e1d96f8e
        const ScopedAllowBaseSyncPrimitives&) = delete;
  
   private:
-+  friend class ::BraveBrowsingDataRemoverDelegate;
-+  friend class brave::ProcessLauncher;
++  friend class ::CruxBrowsingDataRemoverDelegate;
++  friend class crux::ProcessLauncher;
    // This can only be instantiated by friends. Use
    // ScopedAllowBaseSyncPrimitivesForTesting in unit tests to avoid the friend
    // requirement.

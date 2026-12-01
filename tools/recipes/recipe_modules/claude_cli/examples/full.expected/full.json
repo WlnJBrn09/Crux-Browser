@@ -25,7 +25,7 @@
       "--logs",
       "[WORKSPACE]/rc/claude",
       "--must-read",
-      "[WORKSPACE]/b/src/brave/tools/cr/autolift/SKILL.md",
+      "[WORKSPACE]/b/src/crux/tools/cr/autolift/SKILL.md",
       "--report",
       "[WORKSPACE]/rc/claude/report.md",
       "--",

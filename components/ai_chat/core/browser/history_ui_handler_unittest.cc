@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/history_ui_handler.h"
+#include "crux/components/ai_chat/core/browser/history_ui_handler.h"
 
 #include <memory>
 #include <string>
@@ -17,7 +17,7 @@
 #include "base/test/task_environment.h"
 #include "base/test/test_future.h"
 #include "base/time/time.h"
-#include "brave/components/ai_chat/core/common/mojom/history.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/history.mojom.h"
 #include "components/history/core/browser/history_database_params.h"
 #include "components/history/core/browser/history_service.h"
 #include "components/history/core/browser/history_types.h"
@@ -111,14 +111,14 @@ TEST_F(HistoryUIHandlerTest, GetMultipleHistoryEntries) {
 
 TEST_F(HistoryUIHandlerTest, SearchWithQuery) {
   // Add history entries with different titles
-  AddTestHistoryEntry("Brave Browser", GURL("https://brave.com"));
+  AddTestHistoryEntry("Crux Browser", GURL("https://brave.com"));
   AddTestHistoryEntry("Google Search", GURL("https://google.com"));
-  AddTestHistoryEntry("Brave Search", GURL("https://search.brave.com"));
+  AddTestHistoryEntry("Crux Search", GURL("https://search.brave.com"));
 
-  // Search for "Brave"
-  auto history = GetHistory("Brave");
+  // Search for "Crux"
+  auto history = GetHistory("Crux");
 
-  // Should return only entries matching "Brave"
+  // Should return only entries matching "Crux"
   ASSERT_EQ(2u, history.size());
 
   std::vector<std::string> titles;
@@ -126,7 +126,7 @@ TEST_F(HistoryUIHandlerTest, SearchWithQuery) {
     titles.push_back(entry->title);
   }
 
-  ExpectResults(FROM_HERE, {"Brave Browser", "Brave Search"},
+  ExpectResults(FROM_HERE, {"Crux Browser", "Crux Search"},
                 {GURL("https://brave.com"), GURL("https://search.brave.com")},
                 history);
 }

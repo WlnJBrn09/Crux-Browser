@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/psst/psst_tab_web_contents_observer.h"
+#include "crux/browser/psst/psst_tab_web_contents_observer.h"
 
 #include <memory>
 #include <utility>
@@ -17,9 +17,9 @@
 #include "base/time/time.h"
 #include "base/timer/timer.h"
 #include "base/values.h"
-#include "brave/components/psst/core/browser/psst_rule.h"
-#include "brave/components/psst/core/browser/psst_rule_registry.h"
-#include "brave/components/psst/core/common/features.h"
+#include "crux/components/psst/core/browser/psst_rule.h"
+#include "crux/components/psst/core/browser/psst_rule_registry.h"
+#include "crux/components/psst/core/common/features.h"
 #include "components/sessions/content/session_tab_helper.h"
 #include "components/variations/service/variations_service.h"
 #include "content/public/browser/browser_context.h"
@@ -48,8 +48,8 @@ enum class ScriptSourceType {
 };
 
 // Prepends a JSON-serialized parameters dictionary to `script` as
-// `window.__bravePsstParams`, e.g.:
-// window.__bravePsstParams = {
+// `window.__cruxPsstParams`, e.g.:
+// window.__cruxPsstParams = {
 //    "tasks": [ {
 //       "description": "Ads Preferences",
 //       "url": "https://a.test/settings/ads_preferences"
@@ -86,7 +86,7 @@ std::string MaybeAddParamsToScript(const MatchedRule& current_rule,
   }
 
   return base::StrCat(
-      {"window.__bravePsstParams = ", *params_json, ";\n", script});
+      {"window.__cruxPsstParams = ", *params_json, ";\n", script});
 }
 
 void PrepareParametersForPolicyExecution(

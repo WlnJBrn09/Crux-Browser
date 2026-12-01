@@ -141,7 +141,7 @@ IN_PROC_BROWSER_TEST_F(CustomizeChromeSidePanelBrowserTest, CloseButton) {
 // Note that we use this browser test as the upstream unit test depend on banned
 // BrowserWithTestWindowTest, which is practically a browser test.
 IN_PROC_BROWSER_TEST_F(CustomizeChromeSidePanelBrowserTest,
-                       ListActionsFiltersAndAddsBraveActions) {
+                       ListActionsFiltersAndAddsCruxActions) {
   content::WebContents* const web_contents = OpenCustomizeChromeSidePanel();
   const base::ListValue actions = ListActions(web_contents);
 
@@ -159,13 +159,13 @@ IN_PROC_BROWSER_TEST_F(CustomizeChromeSidePanelBrowserTest,
   EXPECT_FALSE(ContainsAction(actions, ActionId::kShowReadAnything));
   EXPECT_FALSE(ContainsAction(actions, ActionId::kShowAddresses));
 
-  // LensOverlay is disabled in Brave, so its action is never created upstream
+  // LensOverlay is disabled in Crux, so its action is never created upstream
   // in the first place (this is the reason
   // CustomizeToolbarHandlerTest.ListActions/ActionsUpdatedOnVisibilityChange
   // are disabled in unit_tests.filter).
   EXPECT_FALSE(ContainsAction(actions, ActionId::kShowLensOverlay));
 
-  // Brave-specific actions are added.
+  // Crux-specific actions are added.
   EXPECT_TRUE(ContainsAction(actions, ActionId::kShowAddBookmarkButton,
                              CategoryId::kNavigation));
   EXPECT_TRUE(ContainsAction(actions, ActionId::kShowSidePanel,

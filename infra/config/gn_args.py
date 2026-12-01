@@ -4,7 +4,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 """Named GN-arg configs, composed by builders in `builders/ci/*.py`.
 
-Values here are reverse-engineered from a real `linux-x64-asan-brave` nightly
+Values here are reverse-engineered from a real `linux-x64-asan-crux` nightly
 run (captured `args.gn`/`.env`), not from reading `buildArgs.ts` in the
 abstract, so they hold for that job today. A wider audit across all of
 `config.ts`'s `envConfig.*` call sites (see the ASan migration design doc's
@@ -50,11 +50,11 @@ gn_args.config(
     },
 )
 
-gn_args.config(name='nightly', args={'brave_channel': 'nightly'})
+gn_args.config(name='nightly', args={'crux_channel': 'nightly'})
 
-# brave/build/args/brave_defaults.gni
+# crux/build/args/crux_defaults.gni
 gn_args.config(
-    name='brave_defaults',
+    name='crux_defaults',
     args={
         'disable_fieldtrial_testing_config': True,
         'translate_genders': False,
@@ -62,12 +62,12 @@ gn_args.config(
         'enable_pseudolocales': False,
         'ignore_missing_widevine_signing_cert': False,
         'root_extra_deps': [
-            '//brave',
+            '//crux',
         ],
     },
 )
 
-# brave/build/args/blink_platform_defaults.gni (non-iOS only)
+# crux/build/args/blink_platform_defaults.gni (non-iOS only)
 gn_args.config(
     name='blink_platform_defaults',
     args={
@@ -79,16 +79,16 @@ gn_args.config(
     },
 )
 
-# brave/build/args/branding_defaults.gni
+# crux/build/args/branding_defaults.gni
 gn_args.config(
     name='branding_defaults',
     args={
-        'branding_path_component': 'brave',
-        'branding_path_product': 'brave',
+        'branding_path_component': 'crux',
+        'branding_path_product': 'crux',
     },
 )
 
-# brave/build/args/desktop_defaults.gni (non-mobile only)
+# crux/build/args/desktop_defaults.gni (non-mobile only)
 gn_args.config(
     name='desktop_defaults',
     args={
@@ -97,9 +97,9 @@ gn_args.config(
 )
 
 gn_args.config(
-    name='brave_desktop_defaults',
+    name='crux_desktop_defaults',
     configs=[
-        'brave_defaults',
+        'crux_defaults',
         'blink_platform_defaults',
         'branding_defaults',
         'desktop_defaults',
@@ -117,14 +117,14 @@ gn_args.config(
 )
 
 gn_args.config(
-    name='brave_service_keys',
+    name='crux_service_keys',
     args={
         # Unconditionally "dummy" today regardless of secrets availability.
-        'brave_google_api_key': 'dummy',
+        'crux_google_api_key': 'dummy',
     },
     secrets={
-        'brave_services_key': 'BRAVE_SERVICES_KEY',
-        'brave_stats_api_key': 'BRAVE_STATS_API_KEY',
+        'crux_services_key': 'CRUX_SERVICES_KEY',
+        'crux_stats_api_key': 'CRUX_STATS_API_KEY',
         'google_default_client_id': 'GOOGLE_OAUTH_CLIENT_ID',
         'google_default_client_secret': 'GOOGLE_OAUTH_CLIENT_SECRET',
         # These three are are not env values actually, but we are going to
@@ -138,9 +138,9 @@ gn_args.config(
 gn_args.config(
     name='asan',
     configs=[
-        'brave_desktop_defaults',
+        'crux_desktop_defaults',
         'ci_desktop_defaults',
-        'brave_service_keys',
+        'crux_service_keys',
     ],
     args={
         'is_asan': True,

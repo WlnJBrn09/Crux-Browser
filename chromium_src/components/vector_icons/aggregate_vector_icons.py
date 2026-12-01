@@ -8,7 +8,7 @@ import os
 import shlex
 import shutil
 
-import brave_chromium_utils
+import crux_chromium_utils
 import override_utils
 
 VERBOSE = False  # Set to True to print verbose messages.
@@ -16,10 +16,10 @@ VERBOSE = False  # Set to True to print verbose messages.
 
 # Loads the leo overrides from leo_overrides.json.
 def LoadLeoOverrides():
-    leo_overrides_config_path = brave_chromium_utils.wspath(
-        '//brave/components/vector_icons/leo_overrides.json'
+    leo_overrides_config_path = crux_chromium_utils.wspath(
+        '//crux/components/vector_icons/leo_overrides.json'
     )
-    leo_override_format = '//brave/node_modules/@brave/nala/icons-skia/{}.icon'
+    leo_override_format = '//crux/node_modules/@brave/nala/icons-skia/{}.icon'
 
     with open(leo_overrides_config_path, 'r', encoding='utf-8') as f:
         leo_overrides_config = json.load(f)
@@ -28,7 +28,7 @@ def LoadLeoOverrides():
     for icon, leo_override in leo_overrides_config.items():
         if not icon.startswith("//"):
             raise ValueError(f'Invalid icon path: {icon}, must start with //')
-        leo_override = brave_chromium_utils.wspath(
+        leo_override = crux_chromium_utils.wspath(
             leo_override_format.format(leo_override)
         )
         if not os.path.exists(leo_override):
@@ -48,13 +48,13 @@ def RewriteFileListWithOverrides(file_list):
 
     rewritten_icon_list = []
     for icon_path in icon_list:
-        icon_ws_path = brave_chromium_utils.to_wspath(icon_path)
-        chromium_src_override = brave_chromium_utils.get_chromium_src_override(
+        icon_ws_path = crux_chromium_utils.to_wspath(icon_path)
+        chromium_src_override = crux_chromium_utils.get_chromium_src_override(
             icon_path
         )
 
         # Leo override may have a different name than the original icon.
-        # Copy the override to gen/brave/vector_icons_overrides with the
+        # Copy the override to gen/crux/vector_icons_overrides with the
         # original name.
         leo_override = leo_overrides.get(icon_ws_path)
         if leo_override:
@@ -64,7 +64,7 @@ def RewriteFileListWithOverrides(file_list):
                     f'{icon_path}'
                 )
 
-            gen_file = f'gen/brave/vector_icons_overrides/{icon_ws_path[2:]}'
+            gen_file = f'gen/crux/vector_icons_overrides/{icon_ws_path[2:]}'
             os.makedirs(os.path.dirname(gen_file), exist_ok=True)
             shutil.copyfile(leo_override, gen_file)
             rewritten_icon_list.append(gen_file)

@@ -7,4 +7,4 @@
 from lib.config import targets
 
 # The browser, what `pnpm run build` builds by default.
-targets.compile_target(name='brave', label='//brave:brave')
+targets.compile_target(name='crux', label='//crux:crux')

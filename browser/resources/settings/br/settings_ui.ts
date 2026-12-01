@@ -3,28 +3,28 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-import {injectStyle} from '//resources/brave/lit_overriding.js'
+import {injectStyle} from '//resources/crux/lit_overriding.js'
 import {css} from '//resources/lit/v3_0/lit.rollup.js'
 // Registers <leo-alertcenter>.
-import 'chrome://resources/brave/leo.bundle.js'
+import 'chrome://resources/crux/leo.bundle.js'
 
 import {SettingsUiElement} from '../settings_ui/settings_ui.js'
 import {setGlobalScrollTarget, resetGlobalScrollTargetForTesting} from '../global_scroll_target_mixin.js';
-import * as BraveOriginMojom from '../brave_origin_settings.mojom-webui.js';
+import * as CruxOriginMojom from '../crux_origin_settings.mojom-webui.js';
 
-// Expose BraveOriginHandler to window object for devtools console access
-function initializeBraveOriginHandler() {
-  const handler = BraveOriginMojom.BraveOriginSettingsHandler.getRemote();
+// Expose CruxOriginHandler to window object for devtools console access
+function initializeCruxOriginHandler() {
+  const handler = CruxOriginMojom.CruxOriginSettingsHandler.getRemote();
   (window as unknown as {
-    BraveOriginHandler: BraveOriginMojom.BraveOriginSettingsHandlerRemote
-  }).BraveOriginHandler = handler;
+    CruxOriginHandler: CruxOriginMojom.CruxOriginSettingsHandlerRemote
+  }).CruxOriginHandler = handler;
 }
 
 // Initialize when DOM is ready
 if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', initializeBraveOriginHandler);
+  document.addEventListener('DOMContentLoaded', initializeCruxOriginHandler);
 } else {
-  initializeBraveOriginHandler();
+  initializeCruxOriginHandler();
 }
 
 // TODO: move throttle utility to a chrome://resources module
@@ -48,18 +48,18 @@ injectStyle(SettingsUiElement, css`
       top-down, rather than chromium's strategy of children setting their max width
       bottom-up, which can be confusing, especially when our layout is different. */
     --cr-centered-card-container_-_max-width: 100% !important; /* was 680px */
-    --brave-settings-content-max-width: 708px;
-    --brave-settings-menu-width: var(--settings-menu-width);
-    --brave-settings-menu-margin: 12px;
+    --crux-settings-content-max-width: 708px;
+    --crux-settings-menu-width: var(--settings-menu-width);
+    --crux-settings-menu-margin: 12px;
     background-color: var(--leo-color-container-background);
   }
 
   /** Styling tweaks for the settings-menu when we display it inside the
     * drawer. */
   cr-drawer settings-menu {
-    --brave-settings-menu-margin-v: 0;
-    --brave-settings-menu-padding: 24px;
-    --brave-settings-menu-margin: 0;
+    --crux-settings-menu-margin-v: 0;
+    --crux-settings-menu-padding: 24px;
+    --crux-settings-menu-margin: 0;
   }
 
   cr-drawer settings-menu::part(header) {
@@ -151,7 +151,7 @@ function clearSettingsMenuHighlight(this: SettingsUiElement) {
   })
 }
 
-// In Brave we scroll the settings-main element, not the container.
+// In Crux we scroll the settings-main element, not the container.
 function useMainAsScrollTarget(this: SettingsUiElement) {
   // Note: We abuse resetGlobalScrollTargetForTesting() to clear the global
   // scroll target, as the promise it uses can only be resolved once.

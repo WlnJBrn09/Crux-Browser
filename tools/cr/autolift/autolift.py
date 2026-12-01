@@ -7,7 +7,7 @@
 
 `prepare`, `publish`, `autofix`, `ci-failures` and `status` take either a
 milestone N, for a `cr<N>` run, or a Chromium TAG (e.g. 157.0.8103.38), for a
-channel bump: a branch off each of Brave's release channels (master, then the
+channel bump: a branch off each of Crux's release channels (master, then the
 beta and release `1.<minor>.x` branches) on TAG's milestone M<N> and behind
 it, `cr<N>.x` off master and `cr<N>.x-on-<channel>` off the others, lifted to
 TAG and published together, each with its pull request against its channel.
@@ -169,7 +169,7 @@ _REBASE_NEEDED = RebaseNeededException.EXIT_CODE
 
 # Logs and the run's report live in the workspace rather than in a temporary
 # directory, and outside `out/`, so that a clean rebuild keeps them.
-_RUN_ROOT = repository.brave.root / '.autolift'
+_RUN_ROOT = repository.crux.root / '.autolift'
 
 # Brockit's log lines carry a `[hh:mm:ss]` prefix and a right-aligned
 # `file.py:NNN` suffix.
@@ -377,19 +377,19 @@ def _same_commit(hashes: list[str], others: list[str]) -> bool:
 class Commit:
     sha: str
     subject: str
-    # Culprits for a Brave commit; cherry-pick origins for a Chromium one.
+    # Culprits for a Crux commit; cherry-pick origins for a Chromium one.
     # Either way, the hashes that identify the upstream change.
     upstream: list[str]
     # The files a Chromium commit changed, when asked for.
     files: tuple[str, ...] = ()
     # The Gerrit Change-Ids of the upstream change, which every cherry-pick
-    # of it keeps: a Chromium commit's own, or those of a Brave commit's
+    # of it keeps: a Chromium commit's own, or those of a Crux commit's
     # culprits, as its "Chromium changes:" block quotes them.
     change_ids: tuple[str, ...] = ()
 
     # An unquoted trailer: a revert or reland quotes the original's with `>`.
     _CHANGE_ID = re.compile(r'^[ \t]*Change-Id: (I[0-9a-f]{40})[ \t]*$', re.M)
-    # As `git log` quotes it, indented: the Brave commit's own trailer isn't.
+    # As `git log` quotes it, indented: the Crux commit's own trailer isn't.
     _QUOTED_CHANGE_ID = re.compile(
         r'^[ \t]+Change-Id: (I[0-9a-f]{40})[ \t]*$', re.M
     )
@@ -401,7 +401,7 @@ class Commit:
 
     @classmethod
     def culprit_change_ids(cls, message: str) -> tuple[str, ...]:
-        """The Change-Ids of a Brave commit's culprits, from the upstream
+        """The Change-Ids of a Crux commit's culprits, from the upstream
         messages its "Chromium changes:" block quotes."""
         _, found, quoted = message.partition('Chromium changes:')
         if not found:
@@ -447,7 +447,7 @@ class TrackerMatch:
     cited: list[Commit]
     # (file the item names, pick that changed it).
     named: list[tuple[str, Commit]]
-    # Every file the item names, upstream's and Brave's.
+    # Every file the item names, upstream's and Crux's.
     paths: tuple[str, ...] = ()
     # Its `- [x]` and `- [ ]` tasks.
     ticked: int = 0
@@ -477,14 +477,14 @@ class TrackerMatch:
             return [
                 line
                 for subject in self.fixed_in
-                for line in repository.brave.run_git(
+                for line in repository.crux.run_git(
                     *log, '--fixed-strings', f'--grep={subject}'
                 ).splitlines()
                 if line.split(' ', 1)[1] == subject
             ]
         if not self.paths:
             return []
-        return repository.brave.run_git(
+        return repository.crux.run_git(
             *log, '--', *(f':(glob)**/{path}*' for path in self.paths)
         ).splitlines()
 
@@ -561,7 +561,7 @@ class TrackerMatch:
 
 @dataclass(frozen=True)
 class NextFix:
-    """A Brave fix on a newer branch for an upstream change this bump picked."""
+    """A Crux fix on a newer branch for an upstream change this bump picked."""
 
     cherry_pick: Commit
     branch: str
@@ -625,21 +625,21 @@ def choose_base(milestone: int, master_major: int) -> str:
 
 def _unpushed_commits(branch: str) -> int:
     """Commits on the local branch that origin's copy lacks (0 if no branch)."""
-    brave = repository.brave
+    crux = repository.crux
     try:
-        brave.run_git(
+        crux.run_git(
             'rev-parse', '--verify', '--quiet', f'refs/heads/{branch}'
         )
     except subprocess.CalledProcessError:
         return 0
     return int(
-        brave.run_git('rev-list', '--count', f'origin/{branch}..{branch}')
+        crux.run_git('rev-list', '--count', f'origin/{branch}..{branch}')
     )
 
 
 def _remote_branch_exists(branch: str) -> bool:
     try:
-        repository.brave.run_git(
+        repository.crux.run_git(
             'ls-remote', '--exit-code', '--heads', 'origin', branch
         )
     except subprocess.CalledProcessError:
@@ -651,7 +651,7 @@ def _brockit_show(option: str, prefix: str) -> Version | None:
     """The version `brockit show <option>` prints after `prefix`, if any."""
     output = subprocess.run(
         [_BROCKIT, 'show', option],
-        cwd=repository.brave.root,
+        cwd=repository.crux.root,
         check=False,
         capture_output=True,
         text=True,
@@ -720,8 +720,8 @@ def left_to_squash(base: str) -> bool | None:
     squash (fixups, repeated pinned subjects, minor bumps), whatever the
     base did since: by the dry run of a rebase onto the branch's own fork
     point. None when the dry run fails."""
-    brave = repository.brave
-    fork = brave.run_git('merge-base', base, 'HEAD')
+    crux = repository.crux
+    fork = crux.run_git('merge-base', base, 'HEAD')
     returncode = subprocess.run(
         [
             _BROCKIT,
@@ -730,7 +730,7 @@ def left_to_squash(base: str) -> bool | None:
             f'--to-ref={fork}',
             '--dry-run',
         ],
-        cwd=brave.root,
+        cwd=crux.root,
         check=False,
         capture_output=True,
     ).returncode
@@ -743,9 +743,9 @@ def _since_rebase(base: str, head: str = 'HEAD') -> timedelta:
     """How long ago `head` was last rebased onto `base`: a rebase rewrites
     every commit, so the oldest one's committer date says when, which a
     commit pushed on top later doesn't change."""
-    brave = repository.brave
-    commits = brave.run_git('rev-list', '--reverse', f'{base}..{head}').split()
-    stamp = brave.run_git(
+    crux = repository.crux
+    commits = crux.run_git('rev-list', '--reverse', f'{base}..{head}').split()
+    stamp = crux.run_git(
         'log', '-1', '--format=%ct', commits[0] if commits else head
     )
     return datetime.now() - datetime.fromtimestamp(int(stamp))
@@ -756,7 +756,7 @@ def merge_conflicts(base: str, head: str = 'HEAD') -> list[str]:
     pull request shows them on GitHub."""
     try:
         # `--quiet` exits 0 even on conflicts; `--name-only` exits 1 then.
-        repository.brave.run_git(
+        repository.crux.run_git(
             'merge-tree',
             '--write-tree',
             '--name-only',
@@ -848,7 +848,7 @@ def moves_to_master(milestone: int, base: str, fork_major: int | None) -> bool:
 
 
 def _fork_major(branch: str) -> int | None:
-    fork = repository.brave.run_git(
+    fork = repository.crux.run_git(
         'merge-base', f'origin/{branch}', 'origin/master'
     )
     return Version.from_git(fork).major
@@ -860,8 +860,8 @@ def chromium_mismatch() -> str | None:
     `brockit rebase` regenerates conflicted patches from their plasters
     against the checkout, only when it is on the version rebased so far: the
     branch's own, for almost all of its commits. The checkout's version is
-    `HEAD:chrome/VERSION`, as Brockit reads it: Brave's patches rewrite the
-    working copy with Brave's own version.
+    `HEAD:chrome/VERSION`, as Brockit reads it: Crux's patches rewrite the
+    working copy with Crux's own version.
     """
     checkout = read_chromium_version_file()
     branch = Version.from_git('HEAD')
@@ -876,7 +876,7 @@ def sync_chromium(run: Run) -> int:
     with log.open('wb') as file:
         returncode = subprocess.run(
             ['pnpm', 'run', 'sync'],
-            cwd=repository.brave.root,
+            cwd=repository.crux.root,
             stdout=file,
             stderr=subprocess.STDOUT,
             check=False,
@@ -892,12 +892,12 @@ def _synced_tooling(milestone: int, branch: str) -> bool:
     marker = Run.cr(milestone).state / 'synced-head'
     if not marker.exists():
         return False
-    brave = repository.brave
-    head = brave.run_git('rev-parse', 'HEAD')
+    crux = repository.crux
+    head = crux.run_git('rev-parse', 'HEAD')
     if marker.read_text(encoding='utf-8').strip() != head:
         return False
     try:
-        brave.run_git('merge-base', '--is-ancestor', f'origin/{branch}', 'HEAD')
+        crux.run_git('merge-base', '--is-ancestor', f'origin/{branch}', 'HEAD')
     except subprocess.CalledProcessError:
         return False
     return True
@@ -933,14 +933,14 @@ def _cmd_autofix(args: argparse.Namespace) -> int:
     """Starts an autofix run: cr<N> as GitHub has it, with no rebase."""
     if isinstance(args.target, Version):
         return ChannelBump(args.target).autofix(dry_run=args.dry_run)
-    brave = repository.brave
+    crux = repository.crux
     run = Run.cr(args.target)
     branch = run.branch
-    if brave.is_rebase_in_progress():
+    if crux.is_rebase_in_progress():
         print('A rebase is in progress; finish or abort it first.')
         return 1
     dry_run = run.set_dry_run(args.dry_run)
-    if brave.run_git('status', '--porcelain', '--untracked-files=no'):
+    if crux.run_git('status', '--porcelain', '--untracked-files=no'):
         print(
             f'Tracked files have changes, and resetting {branch} would '
             'discard them. Commit or stash them first.'
@@ -949,7 +949,7 @@ def _cmd_autofix(args: argparse.Namespace) -> int:
     if not _remote_branch_exists(branch):
         print(f'{branch} is not on GitHub: there is no CI to fix.')
         return 1
-    brave.run_git('fetch', 'origin', 'master', branch)
+    crux.run_git('fetch', 'origin', 'master', branch)
     # The tooling `sync_tooling.py` picked from the newer branches is the
     # run's own, and what it runs: kept, and pushed with the fixups.
     synced = _synced_tooling(run.milestone, branch)
@@ -961,12 +961,12 @@ def _cmd_autofix(args: argparse.Namespace) -> int:
         return 1
     base = choose_base(run.milestone, Version.from_git('origin/master').major)
     if base != 'origin/master':
-        brave.run_git('fetch', 'origin', base.removeprefix('origin/'))
-    start = brave.run_git('rev-parse', 'HEAD') if synced else f'origin/{branch}'
-    brave.run_git('checkout', '-B', branch, start)
-    brave.run_git('branch', f'--set-upstream-to={base}')
-    head = brave.run_git('rev-parse', 'HEAD')
-    Publish.record_start(run, brave.run_git('rev-parse', f'origin/{branch}'))
+        crux.run_git('fetch', 'origin', base.removeprefix('origin/'))
+    start = crux.run_git('rev-parse', 'HEAD') if synced else f'origin/{branch}'
+    crux.run_git('checkout', '-B', branch, start)
+    crux.run_git('branch', f'--set-upstream-to={base}')
+    head = crux.run_git('rev-parse', 'HEAD')
+    Publish.record_start(run, crux.run_git('rev-parse', f'origin/{branch}'))
     run.lift_target_file.write_text('none\n', encoding='utf-8')
     where = (
         f'kept on origin/{branch} with the tooling `sync_tooling.py` picked'
@@ -1011,14 +1011,14 @@ class RunPlan:
     def fetched(cls, milestone: int) -> RunPlan:
         """The plan of a run of cr<milestone>, with the branch and its base
         fetched; a branch GitHub doesn't have yet needs nothing fetched."""
-        brave = repository.brave
+        crux = repository.crux
         branch = f'cr{milestone}'
         if not _remote_branch_exists(branch):
             return cls(milestone, '', exists=False)
-        brave.run_git('fetch', 'origin', 'master', branch)
+        crux.run_git('fetch', 'origin', 'master', branch)
         base = choose_base(milestone, Version.from_git('origin/master').major)
         if base != 'origin/master':
-            brave.run_git('fetch', 'origin', base.removeprefix('origin/'))
+            crux.run_git('fetch', 'origin', base.removeprefix('origin/'))
         return cls(milestone, base, exists=True)
 
     def verdict(self) -> tuple[str, str] | None:
@@ -1132,7 +1132,7 @@ class RunPlan:
         """Why the run isn't worth it, after `decide_lift`, if it isn't."""
         lifts = bool(self.lift_to)
         base_commits = int(
-            repository.brave.run_git(
+            repository.crux.run_git(
                 'rev-list', '--count', f'HEAD..{self.base}'
             )
         )
@@ -1179,13 +1179,13 @@ def _cmd_prepare(args: argparse.Namespace) -> int:
         return ChannelBump(args.target).prepare(
             force=args.force, dry_run=args.dry_run
         )
-    brave = repository.brave
+    crux = repository.crux
     run = Run.cr(args.target)
     milestone, branch = run.milestone, run.branch
-    if brave.is_rebase_in_progress():
+    if crux.is_rebase_in_progress():
         print('A rebase is in progress; finish or abort it first.')
         return 1
-    if not args.force and brave.run_git(
+    if not args.force and crux.run_git(
         'status', '--porcelain', '--untracked-files=no'
     ):
         print(
@@ -1198,7 +1198,7 @@ def _cmd_prepare(args: argparse.Namespace) -> int:
     exists = _remote_branch_exists(branch)
     synced = False
     if exists and not args.force:
-        brave.run_git('fetch', 'origin', branch)
+        crux.run_git('fetch', 'origin', branch)
         # Commits `sync_tooling.py` just made are the run's own.
         synced = _synced_tooling(milestone, branch)
         if not synced and (unpushed := _unpushed_commits(branch)):
@@ -1208,11 +1208,11 @@ def _cmd_prepare(args: argparse.Namespace) -> int:
                 '--force.'
             )
             return 1
-    brave.run_git('fetch', 'origin', 'master', *([branch] if exists else []))
+    crux.run_git('fetch', 'origin', 'master', *([branch] if exists else []))
     master_version = Version.from_git('origin/master')
     base = choose_base(milestone, master_version.major)
     if base != 'origin/master':
-        brave.run_git('fetch', 'origin', base.removeprefix('origin/'))
+        crux.run_git('fetch', 'origin', base.removeprefix('origin/'))
 
     transition = exists and moves_to_master(
         milestone, base, _fork_major(branch)
@@ -1220,22 +1220,22 @@ def _cmd_prepare(args: argparse.Namespace) -> int:
 
     start = f'origin/{branch}' if exists else base
     if synced:
-        start = brave.run_git('rev-parse', 'HEAD')
-    brave.run_git('checkout', '-B', branch, start)
+        start = crux.run_git('rev-parse', 'HEAD')
+    crux.run_git('checkout', '-B', branch, start)
     # A stopped run's lift is not this run's to continue.
     run.lift_stopped_file.unlink(missing_ok=True)
     # What `publish` takes as GitHub's tip when the run started.
     Publish.record_start(
         run,
-        brave.run_git('rev-parse', f'origin/{branch}' if synced else 'HEAD'),
+        crux.run_git('rev-parse', f'origin/{branch}' if synced else 'HEAD'),
     )
-    brave.run_git('branch', f'--set-upstream-to={base}')
-    upstream = brave.run_git('rev-parse', '--abbrev-ref', '@{upstream}')
+    crux.run_git('branch', f'--set-upstream-to={base}')
+    upstream = crux.run_git('rev-parse', '--abbrev-ref', '@{upstream}')
     if upstream != base:
         print(f'Upstream is {upstream}, expected {base}.')
         return 1
     if synced:
-        picked = brave.run_git('rev-list', '--count', f'origin/{branch}..HEAD')
+        picked = crux.run_git('rev-list', '--count', f'origin/{branch}..HEAD')
         where = (
             f'kept on origin/{branch} with the {picked} tooling commit(s) '
             '`sync_tooling.py` picked from the newer branches'
@@ -1296,7 +1296,7 @@ def _cmd_prepare(args: argparse.Namespace) -> int:
     # Without a lift or `brockit regen` to remake them, they must stay.
     if lift_to or regen:
         cmd.append('--discard-regen-changes')
-    return subprocess.run(cmd, cwd=brave.root, check=False).returncode
+    return subprocess.run(cmd, cwd=crux.root, check=False).returncode
 
 
 # The lines of a diff's file header, which say nothing about its content.
@@ -1392,7 +1392,7 @@ class Publish:
         # whenever `publish` changes it: all but a channel bump's lower
         # channels, which their pull requests' CI covers.
         self.builds = builds
-        self._brave = repository.brave
+        self._crux = repository.crux
         self._notes: list[str] = []
 
     @classmethod
@@ -1456,7 +1456,7 @@ class Publish:
     def _own_fixes(self, remote: str, start: str) -> list[tuple[str, str]]:
         """`(sha, subject)` of the run's own commits, those GitHub's `remote`
         has no copy of, other than the tooling `sync_tooling.py` picked."""
-        own = self._brave.run_git(
+        own = self._crux.run_git(
             'log',
             '--reverse',
             '--right-only',
@@ -1473,13 +1473,13 @@ class Publish:
     ) -> bool:
         """Whether `fixes` include any that a push without a rebase can't
         carry."""
-        brave = self._brave
+        crux = self._crux
         refused = [
             subject
             for _, subject in fixes
             if not allow_new and not squashes_into_branch(subject)
         ]
-        merges = brave.run_git('rev-list', '--merges', f'{remote}..HEAD')
+        merges = crux.run_git('rev-list', '--merges', f'{remote}..HEAD')
         if not refused and not merges:
             return False
         self._note(
@@ -1494,11 +1494,11 @@ class Publish:
 
     def _not_ready(self) -> str | None:
         """Why the checkout can't be published from, if it can't."""
-        if self._brave.current_branch() != self.branch:
+        if self._crux.current_branch() != self.branch:
             return f'Check out {self.branch} first.'
         if stopped := self._in_progress():
             return f'A {stopped} is in progress; finish it first.'
-        if self._brave.run_git('status', '--porcelain', '--untracked-files=no'):
+        if self._crux.run_git('status', '--porcelain', '--untracked-files=no'):
             return 'Tracked files have changes; commit them first.'
         return None
 
@@ -1510,16 +1510,16 @@ class Publish:
             return set()
         synced = marker.read_text(encoding='utf-8').strip()
         try:
-            self._brave.run_git('merge-base', '--is-ancestor', tip, synced)
-            self._brave.run_git('merge-base', '--is-ancestor', synced, 'HEAD')
+            self._crux.run_git('merge-base', '--is-ancestor', tip, synced)
+            self._crux.run_git('merge-base', '--is-ancestor', synced, 'HEAD')
         except subprocess.CalledProcessError:
             return set()
-        return set(self._brave.run_git('rev-list', f'{tip}..{synced}').split())
+        return set(self._crux.run_git('rev-list', f'{tip}..{synced}').split())
 
     def _ready(
         self, *, built: bool, rebase: bool, allow_new: bool
     ) -> int | Publish.Ready:
-        brave = self._brave
+        crux = self._crux
         if reason := self._not_ready():
             print(reason)
             return 1
@@ -1567,7 +1567,7 @@ class Publish:
 
         # Set before changing anything, so that a pick or rebase that stops,
         # and is finished by hand, still asks for a sync and rebuild.
-        head = brave.run_git('rev-parse', 'HEAD')
+        head = crux.run_git('rev-parse', 'HEAD')
         rebuild.touch()
         if not new and remote != expected:
             if returncode := self._pick_landed(expected, remote):
@@ -1577,11 +1577,11 @@ class Publish:
             self._sync_base()
             if returncode := self._rebase():
                 return returncode
-        if brave.run_git('rev-parse', 'HEAD') != head:
+        if crux.run_git('rev-parse', 'HEAD') != head:
             if self.builds:
                 self._note(self.REBUILD)
                 return self.AGAIN
-            head = brave.run_git('rev-parse', 'HEAD')
+            head = crux.run_git('rev-parse', 'HEAD')
             self._note(
                 f'{self.branch} changed; a lower channel isn\'t built or '
                 'checked, so its CI is left to cover it.'
@@ -1590,7 +1590,7 @@ class Publish:
             if returncode := self._squash_in_place():
                 return returncode
             # Squashing without conflicts leaves the tree as it was built.
-            head = brave.run_git('rev-parse', 'HEAD')
+            head = crux.run_git('rev-parse', 'HEAD')
         rebuild.unlink()
 
         if not new and head == expected:
@@ -1608,7 +1608,7 @@ class Publish:
         if reason := self._not_ready():
             print(reason)
             return 1
-        if self._brave.run_git('rev-parse', 'HEAD') != ready.head:
+        if self._crux.run_git('rev-parse', 'HEAD') != ready.head:
             print(f'{self.branch} moved since it was found ready.')
             return 1
         if self.target_run.dry_run:
@@ -1639,14 +1639,14 @@ class Publish:
             and passed.read_text(encoding='utf-8').strip() == head
         ):
             return True
-        upstream = self._brave.run_git(
+        upstream = self._crux.run_git(
             'rev-parse', '--abbrev-ref', '@{upstream}'
         )
         log = self._state('presubmit.log')
         with log.open('w', encoding='utf-8') as output:
             returncode = subprocess.run(
                 ['pnpm', 'run', 'presubmit', '--base', upstream],
-                cwd=self._brave.root,
+                cwd=self._crux.root,
                 stdout=output,
                 stderr=subprocess.STDOUT,
                 check=False,
@@ -1671,7 +1671,7 @@ class Publish:
     def _brockit(self, *args: str) -> int:
         return subprocess.run(
             [_BROCKIT, *args],
-            cwd=self._brave.root,
+            cwd=self._crux.root,
             check=False,
         ).returncode
 
@@ -1688,7 +1688,7 @@ class Publish:
         """
         result = subprocess.run(
             [_BROCKIT, *rebase_args, '--dry-run'],
-            cwd=self._brave.root,
+            cwd=self._crux.root,
             check=False,
             capture_output=True,
             text=True,
@@ -1701,7 +1701,7 @@ class Publish:
                 f'branch lacks `{onto}`.'
             )
             try:
-                self._brave.run_git('merge-base', '--is-ancestor', onto, 'HEAD')
+                self._crux.run_git('merge-base', '--is-ancestor', onto, 'HEAD')
             except subprocess.CalledProcessError:
                 return True
             return False
@@ -1711,10 +1711,10 @@ class Publish:
 
     def _in_progress(self) -> str | None:
         """A rebase or cherry-pick left stopped, if any."""
-        if self._brave.is_rebase_in_progress():
+        if self._crux.is_rebase_in_progress():
             return 'rebase'
         try:
-            self._brave.run_git(
+            self._crux.run_git(
                 'rev-parse', '--verify', '--quiet', 'CHERRY_PICK_HEAD'
             )
         except subprocess.CalledProcessError:
@@ -1728,10 +1728,10 @@ class Publish:
         fetches from the mirror's directory, and pushes to GitHub.
         """
         cache_dir = os.environ.get('GIT_CACHE_PATH')
-        fetch_url = self._brave.run_git('remote', 'get-url', 'origin')
+        fetch_url = self._crux.run_git('remote', 'get-url', 'origin')
         if not cache_dir or not Path(fetch_url).is_dir():
             return None
-        return cache_dir, self._brave.run_git(
+        return cache_dir, self._crux.run_git(
             'remote', 'get-url', '--push', 'origin'
         )
 
@@ -1743,7 +1743,7 @@ class Publish:
         """
         if cache := self._git_cache():
             cache_dir, url = cache
-            self._brave.run_git(
+            self._crux.run_git(
                 'cache',
                 'populate',
                 '--cache-dir',
@@ -1758,12 +1758,12 @@ class Publish:
 
         As recent as `origin` is: `_refresh_origin()` first for GitHub's.
         """
-        output = self._brave.run_git(
+        output = self._crux.run_git(
             'ls-remote', '--heads', 'origin', f'refs/heads/{branch}'
         )
         if not output:
             return None
-        self._brave.run_git('fetch', 'origin', branch)
+        self._crux.run_git('fetch', 'origin', branch)
         return output.split()[0]
 
     def _pick_landed(self, expected: str, remote: str) -> int | None:
@@ -1771,9 +1771,9 @@ class Publish:
 
         Returns an exit status to stop with, or None once picked.
         """
-        brave = self._brave
+        crux = self._crux
         try:
-            brave.run_git('merge-base', '--is-ancestor', expected, remote)
+            crux.run_git('merge-base', '--is-ancestor', expected, remote)
         except subprocess.CalledProcessError:
             self._note(
                 f'{self.branch} on GitHub was rewritten: {remote[:12]} no '
@@ -1783,14 +1783,14 @@ class Publish:
         # Recorded before picking: once the picks are done, `remote` is the
         # lease. Not before the check, or a rerun would push over a rewrite.
         self._state('synced').write_text(f'{remote}\n', encoding='utf-8')
-        landed = brave.run_git(
+        landed = crux.run_git(
             'log', '--reverse', '--format=%h %s', f'{expected}..{remote}'
         )
         self._note(f'Picked what landed on GitHub since {expected[:12]}:')
         self._notes += [f'  - `{line}`' for line in landed.splitlines()]
         try:
             # Brockit's `reassign!`/`drop!` markers are empty to begin with.
-            brave.run_git(
+            crux.run_git(
                 'cherry-pick',
                 '--allow-empty',
                 '--empty=drop',
@@ -1815,11 +1815,11 @@ class Publish:
         synced = self._state('base-synced')
         if synced.exists():
             return
-        upstream = self._brave.run_git(
+        upstream = self._crux.run_git(
             'rev-parse', '--abbrev-ref', '@{upstream}'
         )
         base = upstream.removeprefix('origin/')
-        before = self._brave.run_git('rev-parse', upstream)
+        before = self._crux.run_git('rev-parse', upstream)
         version = Version.from_git(upstream)
         after = self._origin_tip(base)
         if after is None:
@@ -1878,7 +1878,7 @@ class Publish:
         base's tip. A branch `brockit rebase` would still change fails the
         Gerrit upload, its repeats sharing a Change-Id. Returns an exit status
         to stop with, or 0."""
-        fork = self._brave.run_git('merge-base', '@{upstream}', 'HEAD')
+        fork = self._crux.run_git('merge-base', '@{upstream}', 'HEAD')
         rebase_args = ['rebase', '--squash-minor-bumps', f'--to-ref={fork}']
         needed = self._rebase_needed(rebase_args, onto=fork)
         if needed is None:
@@ -1915,7 +1915,7 @@ class Publish:
             return False
         # No --set-upstream: the upstream must stay the base, which is also
         # the base of the pull request.
-        self._brave.run_git(
+        self._crux.run_git(
             'push',
             f'--force-with-lease=refs/heads/{self.branch}:{expected}',
             'origin',
@@ -1925,17 +1925,17 @@ class Publish:
 
     def _push_new(self) -> int:
         """Pushes a new milestone, and opens its version issue and PR."""
-        upstream = self._brave.run_git(
+        upstream = self._crux.run_git(
             'rev-parse', '--abbrev-ref', '@{upstream}'
         )
-        ahead = self._brave.run_git('rev-list', '--count', f'{upstream}..HEAD')
+        ahead = self._crux.run_git('rev-list', '--count', f'{upstream}..HEAD')
         if not int(ahead):
             print(f'{self.branch} has no commits on top of {upstream}.')
             return 1
         if not self._push(''):
             return self.AGAIN
         self._state('synced').write_text(
-            f'{self._brave.run_git("rev-parse", "HEAD")}\n', encoding='utf-8'
+            f'{self._crux.run_git("rev-parse", "HEAD")}\n', encoding='utf-8'
         )
         self._note(f'Pushed the new {self.branch}.')
         self._note_for_review('')
@@ -2006,7 +2006,7 @@ class Publish:
         """
         if not pushed_over:
             return []
-        upstream = self._brave.run_git(
+        upstream = self._crux.run_git(
             'rev-parse', '--abbrev-ref', '@{upstream}'
         )
         before = self._diffs_by_change(f'{upstream}..{pushed_over}')
@@ -2025,7 +2025,7 @@ class Publish:
         """`{Change-Id or subject: (sha, subject, diff)}` of the commits of
         `revision_range`, oldest first, without context lines: the first
         commit of each key, with the diffs of all its commits."""
-        output = self._brave.run_git(
+        output = self._crux.run_git(
             'log',
             '--reverse',
             '-p',
@@ -2057,7 +2057,7 @@ class Publish:
 
     def _commit_url_base(self) -> str:
         """`https://github.com/<owner>/<repo>/commit/`, from the push URL."""
-        url = self._brave.run_git('remote', 'get-url', '--push', 'origin')
+        url = self._crux.run_git('remote', 'get-url', '--push', 'origin')
         match = re.search(r'github\.com[:/]([^/]+/[^/]+?)(?:\.git)?/?$', url)
         repo = match.group(1) if match else 'brave/brave-core'
         return f'https://github.com/{repo}/commit/'
@@ -2065,7 +2065,7 @@ class Publish:
 
 @dataclass(frozen=True)
 class Channel:
-    """A Brave release channel, and its branch in a channel bump."""
+    """A Crux release channel, and its branch in a channel bump."""
 
     # `nightly`, `beta` or `release`.
     name: str
@@ -2085,9 +2085,9 @@ class Channel:
 
 
 class ChannelBump:
-    """A minor bump of Brave's release channels to a Chromium tag.
+    """A minor bump of Crux's release channels to a Chromium tag.
 
-    The channels are master (nightly) and, from master's Brave version
+    The channels are master (nightly) and, from master's Crux version
     `1.<minor>`, the `1.<minor - 1>.x` (beta) and `1.<minor - 2>.x` (release)
     branches. Each one on the tag's milestone M<N>, and behind the tag, gets
     a branch off it (`cr<N>.x` off master, `cr<N>.x-on-<channel>` off the
@@ -2146,7 +2146,7 @@ class ChannelBump:
 
     @staticmethod
     def channel_branches() -> list[str]:
-        """The channels' branches, highest first, from origin/master's Brave
+        """The channels' branches, highest first, from origin/master's Crux
         version."""
         version = load_package_file('origin/master')['version']
         major, minor = map(int, version.split('.')[:2])
@@ -2154,14 +2154,14 @@ class ChannelBump:
 
     def channels(self) -> list[Channel]:
         """Every channel on GitHub, highest first, fetched."""
-        brave = repository.brave
-        brave.run_git('fetch', 'origin', 'master')
+        crux = repository.crux
+        crux.run_git('fetch', 'origin', 'master')
         named = [
             (name, branch)
             for name, branch in zip(self.NAMES, self.channel_branches())
             if _remote_branch_exists(branch)
         ]
-        brave.run_git('fetch', 'origin', *(branch for _, branch in named))
+        crux.run_git('fetch', 'origin', *(branch for _, branch in named))
         return [
             Channel(
                 name,
@@ -2175,12 +2175,12 @@ class ChannelBump:
     def on_github(self, channel: Channel) -> str | None:
         """The tip of `channel`'s bump branch on GitHub, fetched, if there is
         one: this bump's, or an earlier one's of the milestone."""
-        output = repository.brave.run_git(
+        output = repository.crux.run_git(
             'ls-remote', '--heads', 'origin', f'refs/heads/{channel.run.branch}'
         )
         if not output:
             return None
-        repository.brave.run_git('fetch', 'origin', channel.run.branch)
+        repository.crux.run_git('fetch', 'origin', channel.run.branch)
         return output.split()[0]
 
     def published(self, channel: Channel) -> bool:
@@ -2264,7 +2264,7 @@ class ChannelBump:
         `.gitignore` doesn't list it, through the repository's own exclude
         file rather than a tracked one."""
         path = Path(
-            repository.brave.run_git(
+            repository.crux.run_git(
                 'rev-parse',
                 '--path-format=absolute',
                 '--git-path',
@@ -2280,10 +2280,10 @@ class ChannelBump:
         path.write_text(f'{text}{separator}{entry}\n', encoding='utf-8')
 
     def _refuse_to_reset(self, force: bool) -> str | None:
-        brave = repository.brave
-        if brave.is_rebase_in_progress():
+        crux = repository.crux
+        if crux.is_rebase_in_progress():
             return 'A rebase is in progress; finish or abort it first.'
-        if not force and brave.run_git(
+        if not force and crux.run_git(
             'status', '--porcelain', '--untracked-files=no'
         ):
             return (
@@ -2296,7 +2296,7 @@ class ChannelBump:
     def _check_out(self, channels: list[Channel], starts: list[str]) -> None:
         """Points each channel's branch at its start, upstream the channel,
         and checks out the highest one the run works on."""
-        brave = repository.brave
+        crux = repository.crux
         pairs = list(zip(channels, starts))
         # Checked out first, so that the others can be moved.
         first = next(
@@ -2306,19 +2306,19 @@ class ChannelBump:
         for index, (channel, start) in enumerate(pairs):
             branch = channel.run.branch
             if index == 0:
-                brave.run_git('checkout', '-B', branch, start)
+                crux.run_git('checkout', '-B', branch, start)
             else:
-                brave.run_git('branch', '--force', branch, start)
-            brave.run_git(
+                crux.run_git('branch', '--force', branch, start)
+            crux.run_git(
                 'branch', f'--set-upstream-to=origin/{channel.branch}', branch
             )
         self._record(channels)
 
     def _local_commits(self, channel: Channel) -> int:
         """Commits a local bump branch has on top of its channel."""
-        brave = repository.brave
+        crux = repository.crux
         try:
-            brave.run_git(
+            crux.run_git(
                 'rev-parse',
                 '--verify',
                 '--quiet',
@@ -2327,7 +2327,7 @@ class ChannelBump:
         except subprocess.CalledProcessError:
             return 0
         return int(
-            brave.run_git(
+            crux.run_git(
                 'rev-list',
                 '--count',
                 f'origin/{channel.branch}..{channel.run.branch}',
@@ -2392,7 +2392,7 @@ class ChannelBump:
 
     def prepare(self, force: bool, dry_run: bool = False) -> int:
         """`prepare TAG`: sets the bump's branches up off their channels."""
-        brave = repository.brave
+        crux = repository.crux
         if reason := self._refuse_to_reset(force):
             print(reason)
             return 1
@@ -2423,7 +2423,7 @@ class ChannelBump:
         # A bump on GitHub starts from GitHub's copy; a new one from its
         # channel.
         starts = [
-            brave.run_git(
+            crux.run_git(
                 'rev-parse',
                 f'origin/{c.branch}'
                 if c.action == 'lift'
@@ -2470,9 +2470,9 @@ class ChannelBump:
         """How far a bump on GitHub is behind its channel, the files it
         conflicts with it in, and why a rebase isn't worth it (None when it
         is), by `not_worth_a_run`'s rules for a run without a lift."""
-        brave = repository.brave
+        crux = repository.crux
         bump, base = f'origin/{channel.run.branch}', f'origin/{channel.branch}'
-        behind = int(brave.run_git('rev-list', '--count', f'{bump}..{base}'))
+        behind = int(crux.run_git('rev-list', '--count', f'{bump}..{base}'))
         conflicts = merge_conflicts(base, bump) if behind else []
         reason = not_worth_a_run(
             False, behind, _since_rebase(base, bump), conflicts
@@ -2491,7 +2491,7 @@ class ChannelBump:
 
     def autofix(self, dry_run: bool = False) -> int:
         """`autofix TAG`: the bump's branches as GitHub has them."""
-        brave = repository.brave
+        crux = repository.crux
         if reason := self._refuse_to_reset(force=False):
             print(reason)
             return 1
@@ -2513,7 +2513,7 @@ class ChannelBump:
         tooling = self.stage_tooling()
         self.exclude_run_directory()
         starts = [
-            brave.run_git('rev-parse', f'origin/{c.run.branch}')
+            crux.run_git('rev-parse', f'origin/{c.run.branch}')
             for c in published
         ]
         self._check_out(published, starts)
@@ -2542,20 +2542,20 @@ class ChannelBump:
     def ci_failures(self) -> int:
         """`ci-failures TAG`: of each of the bump's pull requests, checking
         out each branch for its leads."""
-        brave = repository.brave
+        crux = repository.crux
         channels = self.recorded()
         if not channels:
             print(f'Run `autolift.py autofix {self.tag}` first.')
             return 1
-        if brave.run_git('status', '--porcelain', '--untracked-files=no'):
+        if crux.run_git('status', '--porcelain', '--untracked-files=no'):
             print('Tracked files have changes; commit or stash them first.')
             return 1
-        start = brave.current_branch()
+        start = crux.current_branch()
         statuses = []
         try:
             for channel in channels:
                 run = channel.run
-                brave.run_git('checkout', run.branch)
+                crux.run_git('checkout', run.branch)
                 status, summary = PullRequestFailures(run).report(
                     self.directory / f'ci-failures-{channel.branch}.md'
                 )
@@ -2563,7 +2563,7 @@ class ChannelBump:
                 run.append_report(run.title(f'ci-failures {self.tag}'), summary)
                 statuses.append(status)
         finally:
-            brave.run_git('checkout', start)
+            crux.run_git('checkout', start)
         if CI_FAILED in statuses:
             return CI_FAILED
         return CI_PENDING if CI_PENDING in statuses else 0
@@ -2572,15 +2572,15 @@ class ChannelBump:
         """`publish TAG`: brings every branch up to date and checks it, then
         pushes them all, highest channel first. `built` is for the branch
         checked out, which a branch that changed is left as."""
-        brave = repository.brave
+        crux = repository.crux
         channels = self.recorded()
         if not channels:
             print(f'Run `autolift.py prepare {self.tag}` first.')
             return 1
-        if brave.run_git('status', '--porcelain', '--untracked-files=no'):
+        if crux.run_git('status', '--porcelain', '--untracked-files=no'):
             print('Tracked files have changes; commit them first.')
             return 1
-        current = brave.current_branch()
+        current = crux.current_branch()
         ready = []
         # A channel left as it is publishes only what the run committed on
         # top of GitHub's copy, which `prepare` reset it to, and isn't rebased.
@@ -2588,7 +2588,7 @@ class ChannelBump:
             index
             for index, channel in enumerate(channels)
             if channel.active
-            or brave.run_git(
+            or crux.run_git(
                 'rev-list',
                 f'origin/{channel.run.branch}..{channel.run.branch}',
             )
@@ -2601,9 +2601,9 @@ class ChannelBump:
             channel = channels[index]
             run = channel.run
             rebases = rebase and channel.active
-            hopped = brave.current_branch() != run.branch
+            hopped = crux.current_branch() != run.branch
             if hopped:
-                brave.run_git('checkout', run.branch)
+                crux.run_git('checkout', run.branch)
             # A bump builds and checks only the highest channel it works on
             # (see `_CHANNEL_STEPS`). An autofix run does a lower one only for
             # a fix of its own: one picked from a higher channel is left to
@@ -2633,7 +2633,7 @@ class ChannelBump:
                 continue
             ready.append((publish, result, rebases))
         for publish, result, rebases in ready:
-            brave.run_git('checkout', publish.branch)
+            crux.run_git('checkout', publish.branch)
             if returncode := publish.push(result):
                 return returncode
             # Pushed over an earlier bump, whose pull request may be merged
@@ -2641,8 +2641,8 @@ class ChannelBump:
             if rebases and not result.new:
                 if returncode := publish.open_pull_request():
                     return returncode
-        if brave.current_branch() != channels[first].run.branch:
-            brave.run_git('checkout', channels[first].run.branch)
+        if crux.current_branch() != channels[first].run.branch:
+            crux.run_git('checkout', channels[first].run.branch)
         return 0
 
     @staticmethod
@@ -2676,11 +2676,11 @@ class ChannelBump:
 
     def status(self) -> str:
         """`status TAG`: where the run is, on every branch, and what next."""
-        brave = repository.brave
-        current = brave.current_branch()
+        crux = repository.crux
+        current = crux.current_branch()
         lines = [
             f'Channel bump to {self.tag}: on {current} at '
-            + brave.run_git('log', '-1', '--format=%h %s')
+            + crux.run_git('log', '-1', '--format=%h %s')
         ]
         report_path = self.directory / 'report.md'
         report = (
@@ -2694,7 +2694,7 @@ class ChannelBump:
         if run is not None and run.channel:
             lines += [f'- In progress: {op}' for op in _in_progress(run)]
         if uncommitted := len(
-            brave.run_git('status', '--porcelain').splitlines()
+            crux.run_git('status', '--porcelain').splitlines()
         ):
             lines.append(f'- {uncommitted} uncommitted change(s).')
         lines += [f'- Build running: {build}' for build in _running_builds()]
@@ -2711,7 +2711,7 @@ class ChannelBump:
         channels = self.recorded()
         for channel in channels:
             branch = channel.run.branch
-            ahead = brave.run_git(
+            ahead = crux.run_git(
                 'rev-list', '--count', f'origin/{channel.branch}..{branch}'
             )
             lines.append(
@@ -2741,11 +2741,11 @@ class ChannelBump:
         """The subjects of the checked-out branch's commits since GitHub's
         copy that no `higher` channel's bump branch has an equivalent of (as
         `git cherry` finds them): fixes of its own, rather than picks."""
-        brave = repository.brave
-        branch = brave.current_branch()
+        crux = repository.crux
+        branch = crux.current_branch()
         own: dict[str, str] | None = None
         for channel in higher:
-            output = brave.run_git(
+            output = crux.run_git(
                 'cherry', '-v', channel.run.branch, 'HEAD', f'origin/{branch}'
             )
             lacking = {
@@ -2803,16 +2803,16 @@ class ChannelBump:
         first, oldest first on each, and once each: a fix a channel in
         between left out, as it didn't apply there, is still one for this
         channel to try."""
-        brave = repository.brave
+        crux = repository.crux
         have = set(
-            brave.run_git(
+            crux.run_git(
                 'log', '--format=%s', '@{upstream}..HEAD'
             ).splitlines()
         )
         picks = []
         for channel in higher:
             # `+ <sha> <subject>` for a change HEAD lacks, `-` for one it has.
-            output = brave.run_git(
+            output = crux.run_git(
                 'cherry',
                 '-v',
                 'HEAD',
@@ -2845,12 +2845,12 @@ class ChannelBump:
         channel never had (cr157: a revert of a backport only master had),
         so it is for the agent to look at rather than to pick.
         """
-        brave = repository.brave
-        head = brave.run_git('rev-parse', 'HEAD')
+        crux = repository.crux
+        head = crux.run_git('rev-parse', 'HEAD')
         clean, conflicting, empty = [], [], []
         for sha, subject in picks:
             try:
-                tree = brave.run_git(
+                tree = crux.run_git(
                     'merge-tree',
                     '--write-tree',
                     '--no-messages',
@@ -2863,17 +2863,17 @@ class ChannelBump:
                     raise
                 conflicting.append((sha, subject))
                 continue
-            if tree == brave.run_git('rev-parse', f'{head}^{{tree}}'):
+            if tree == crux.run_git('rev-parse', f'{head}^{{tree}}'):
                 empty.append((sha, subject))
                 continue
             # A commit nothing refers to, for the next fix to be tried on.
-            head = brave.run_git('commit-tree', tree, '-p', head, '-m', subject)
+            head = crux.run_git('commit-tree', tree, '-p', head, '-m', subject)
             clean.append((sha, subject))
         return clean, conflicting, empty
 
 
 def _cmd_channel_picks(args: argparse.Namespace) -> int:
-    brave = repository.brave
+    crux = repository.crux
     run = Run.current()
     if run is None or not run.channel:
         print('Check out a channel bump branch first.')
@@ -2910,7 +2910,7 @@ def _cmd_channel_picks(args: argparse.Namespace) -> int:
         return 0
     conflict = False
     try:
-        brave.run_git('cherry-pick', *(sha for sha, _ in picks))
+        crux.run_git('cherry-pick', *(sha for sha, _ in picks))
     except subprocess.CalledProcessError:
         conflict = True
         lines.append(
@@ -3386,7 +3386,7 @@ def _fixture_renames(
 
 def _filters_history(suite: str) -> tuple[str, ...]:
     return tuple(
-        repository.brave.run_git(
+        repository.crux.run_git(
             'log', '-3', '--format=%h %s', f'-S{suite}', '--', 'test/filters'
         ).splitlines()
     )
@@ -3418,16 +3418,16 @@ def _leads_markdown(leads: list[TestLeads], tracker_name: str) -> str:
 
 def _collect_leads(milestone: int, found: list) -> list[TestLeads]:
     """`test_leads` for every test that failed in `found`."""
-    brave = repository.brave.root
-    tracker_path = brave / 'tools' / 'cr' / 'codehealth' / f'M{milestone}.md'
+    crux = repository.crux.root
+    tracker_path = crux / 'tools' / 'cr' / 'codehealth' / f'M{milestone}.md'
     tracker = (
         tracker_path.read_bytes().decode('utf-8')
         if tracker_path.exists()
         else ''
     )
     filters = {
-        path.relative_to(brave).as_posix(): path.read_bytes().decode('utf-8')
-        for path in sorted((brave / 'test' / 'filters').glob('*.filter'))
+        path.relative_to(crux).as_posix(): path.read_bytes().decode('utf-8')
+        for path in sorted((crux / 'test' / 'filters').glob('*.filter'))
     }
     names = [
         test.name
@@ -3500,7 +3500,7 @@ class PullRequestFailures:
             f'- PR {checks.number} at {checks.head[:12]}: {found.counts()} '
             f'Details in {output}.'
         ]
-        head = repository.brave.run_git('rev-parse', 'HEAD')
+        head = repository.crux.run_git('rev-parse', 'HEAD')
         if head != checks.head:
             lines.append(
                 f'- The checks ran on {checks.head[:12]}, not HEAD '
@@ -3591,7 +3591,7 @@ class Advice:
             'says that run stopped. The milestone N is {target}.'
         ),
         (True, 'lift'): (
-            "Bump Brave's release channels to Chromium {target} by following "
+            "Bump Crux's release channels to Chromium {target} by following "
             '{bump}. The tag is {target}.'
         ),
         (True, 'resume'): (
@@ -3775,7 +3775,7 @@ class Run:
 
     @classmethod
     def current(cls) -> Run | None:
-        return cls.of_branch(repository.brave.current_branch())
+        return cls.of_branch(repository.crux.current_branch())
 
     @staticmethod
     def target(value: str) -> int | Version:
@@ -3990,23 +3990,23 @@ def unfinished(run: Run) -> list[str]:
     """What keeps the checked-out branch from being a finished run's: work
     left in progress or uncommitted, or commits GitHub's branch lacks other
     than the picked tooling, which `publish` doesn't push alone."""
-    brave = repository.brave
+    crux = repository.crux
     found = [f'{operation} in progress' for operation in _in_progress(run)]
-    if brave.run_git('status', '--porcelain', '--untracked-files=no'):
+    if crux.run_git('status', '--porcelain', '--untracked-files=no'):
         found.append('uncommitted changes to tracked files')
     if run.dry_run:
         return found
     # The push URL is GitHub's, whichever mirror `origin` fetches from.
-    github = brave.run_git('remote', 'get-url', '--push', 'origin')
-    tip = brave.run_git(
+    github = crux.run_git('remote', 'get-url', '--push', 'origin')
+    tip = crux.run_git(
         'ls-remote', '--heads', github, f'refs/heads/{run.branch}'
     ).split()[:1]
     if not tip:
         found.append(f'{run.branch} is not on GitHub')
         return found
-    brave.run_git('fetch', '-q', github, f'refs/heads/{run.branch}')
+    crux.run_git('fetch', '-q', github, f'refs/heads/{run.branch}')
     unpushed = set(
-        brave.run_git('rev-list', f'{tip[0]}..HEAD').split()
+        crux.run_git('rev-list', f'{tip[0]}..HEAD').split()
     ) - Publish(run).picked_tooling(tip[0])
     if unpushed:
         found.append(f'{len(unpushed)} commit(s) GitHub\'s {run.branch} lacks')
@@ -4138,10 +4138,10 @@ def format_status(status: RunStatus) -> str:
 
 
 def _in_progress(run: Run) -> list[str]:
-    brave = repository.brave
-    git_dir = Path(brave.run_git('rev-parse', '--absolute-git-dir'))
+    crux = repository.crux
+    git_dir = Path(crux.run_git('rev-parse', '--absolute-git-dir'))
     found = []
-    if brave.is_rebase_in_progress():
+    if crux.is_rebase_in_progress():
         found.append('a rebase (`brockit.py rebase --continue`)')
     if (git_dir / 'CHERRY_PICK_HEAD').exists():
         found.append('a cherry-pick (`git cherry-pick --continue`)')
@@ -4165,7 +4165,7 @@ def _running_builds() -> list[str]:
 
 
 def _cmd_status(args: argparse.Namespace) -> int:
-    brave = repository.brave
+    crux = repository.crux
     target = args.target
     if target is None and (run := Run.current()):
         if not run.channel:
@@ -4183,10 +4183,10 @@ def _cmd_status(args: argparse.Namespace) -> int:
         return 0
     run = Run.cr(target)
     milestone = run.milestone
-    branch = brave.current_branch()
+    branch = crux.current_branch()
     origin = None
     if _remote_branch_exists(run.branch):
-        behind, ahead = brave.run_git(
+        behind, ahead = crux.run_git(
             'rev-list',
             '--left-right',
             '--count',
@@ -4199,10 +4199,10 @@ def _cmd_status(args: argparse.Namespace) -> int:
     status = RunStatus(
         milestone=milestone,
         branch=branch,
-        head=brave.run_git('log', '-1', '--format=%h %s'),
+        head=crux.run_git('log', '-1', '--format=%h %s'),
         origin=origin,
         in_progress=_in_progress(run),
-        uncommitted=len(brave.run_git('status', '--porcelain').splitlines()),
+        uncommitted=len(crux.run_git('status', '--porcelain').splitlines()),
         builds=_running_builds(),
         prepared=bool(_RUN_START.search(report_text)),
         not_worth_it=run_not_worth_it(report_text),
@@ -4300,7 +4300,7 @@ def summarize_lift(log: str) -> LiftSummary:
 
 def _brockit_kept_continuation() -> bool:
     """Whether Brockit's `lift --continue` has a continuation to resume."""
-    return (repository.brave.root / '.version_upgrade').exists()
+    return (repository.crux.root / '.version_upgrade').exists()
 
 
 def _package_range() -> str | None:
@@ -4399,7 +4399,7 @@ def _cmd_lift(args: argparse.Namespace) -> int:
     with log.open('wb') as file:
         returncode = subprocess.run(
             cmd,
-            cwd=repository.brave.root,
+            cwd=repository.crux.root,
             stdout=file,
             stderr=subprocess.STDOUT,
             check=False,
@@ -4532,7 +4532,7 @@ def _chromium_origins(commit: str) -> list[str]:
 
 def _newer_branches(milestone: int) -> list[str]:
     """The `cr<M>` branches on origin with M > milestone, fetched."""
-    output = repository.brave.run_git(
+    output = repository.crux.run_git(
         'ls-remote', '--heads', 'origin', 'refs/heads/cr*'
     )
     majors = sorted(
@@ -4540,14 +4540,14 @@ def _newer_branches(milestone: int) -> list[str]:
     )
     branches = [f'cr{major}' for major in majors if major > milestone]
     if branches:
-        repository.brave.run_git('fetch', 'origin', *branches)
+        repository.crux.run_git('fetch', 'origin', *branches)
     return branches
 
 
 def _fixes_on(ref: str, since: str) -> list[Commit]:
     """Commits on `ref` that `since` lacks, with culprits."""
     fixes = []
-    for sha, subject, body in _log(repository.brave, f'{since}..{ref}'):
+    for sha, subject, body in _log(repository.crux, f'{since}..{ref}'):
         culprits = parse_culprit_hashes(body)
         if not culprits:
             continue
@@ -4653,7 +4653,7 @@ class FixSources:
         for match in matches:
             pick, fix = match.cherry_pick, match.fix
             done = _same_commit([pick.sha, *pick.identities()], list(picked))
-            files = repository.brave.run_git(
+            files = repository.crux.run_git(
                 'show', '--name-only', '--format=', fix.sha
             ).split()
             lines.append(
@@ -4685,13 +4685,13 @@ class FixSources:
         Change-Id: from its upstream, or for a channel, from master, uplifts
         included."""
         fork = (
-            repository.brave.run_git('merge-base', 'HEAD', 'origin/master')
+            repository.crux.run_git('merge-base', 'HEAD', 'origin/master')
             if self.run.channel
             else '@{upstream}'
         )
         return {
             name
-            for _, _, body in _log(repository.brave, f'{fork}..HEAD')
+            for _, _, body in _log(repository.crux, f'{fork}..HEAD')
             for name in (
                 *parse_culprit_hashes(body),
                 *Commit.culprit_change_ids(body),
@@ -4725,7 +4725,7 @@ def _cmd_next_tracker(args: argparse.Namespace) -> int:
             f'tools/cr/M{major}_codehealth.md',
         ):
             try:
-                tracker = repository.brave.run_git(
+                tracker = repository.crux.run_git(
                     'show', f'origin/{branch}:{path}', no_trim=True
                 )
                 break
@@ -4785,7 +4785,7 @@ def _cmd_next_fixes(args: argparse.Namespace) -> int:
 
 
 def _cmd_pick_fix(args: argparse.Namespace) -> int:
-    brave = repository.brave
+    crux = repository.crux
     if Run.current() is None:
         print('Check out a cr<N> or channel bump branch first.')
         return 1
@@ -4793,7 +4793,7 @@ def _cmd_pick_fix(args: argparse.Namespace) -> int:
     # lists it, and is picked as it is.
     if args.culprit:
         culprit = repository.chromium.run_git('rev-parse', args.culprit)
-        _, _, message = _log(brave, '-1', args.commit)[0]
+        _, _, message = _log(crux, '-1', args.commit)[0]
         fix_upstream = list(parse_culprit_hashes(message))
         for hash_ in list(fix_upstream):
             fix_upstream += _chromium_origins(hash_)
@@ -4815,7 +4815,7 @@ def _cmd_pick_fix(args: argparse.Namespace) -> int:
             return 1
     # The message stays as it is, `[cr<M>]` prefix and culprits included.
     try:
-        brave.run_git('cherry-pick', args.commit)
+        crux.run_git('cherry-pick', args.commit)
     except subprocess.CalledProcessError:
         print(
             'The cherry-pick conflicts. Resolve it, `git add` the files, '

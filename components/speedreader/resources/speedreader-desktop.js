@@ -28,9 +28,9 @@ class speedreaderUtils {
             style.disabled = true
         }
 
-        const braveStyles =
-            document.querySelectorAll('script[type="brave-style-data"]')
-        for (const styleData of braveStyles) {
+        const cruxStyles =
+            document.querySelectorAll('script[type="crux-style-data"]')
+        for (const styleData of cruxStyles) {
             const style = new CSSStyleSheet()
             style.replaceSync(styleData.innerText)
             document.adoptedStyleSheets.push(style)

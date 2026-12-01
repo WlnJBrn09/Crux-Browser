@@ -1,12 +1,12 @@
 diff --git a/services/preferences/tracked/BUILD.gn b/services/preferences/tracked/BUILD.gn
-index dbb17669cf76569f84aede2a5119d085f5c72054..347f6bdffd6618fd7db009996fd918bb51fc1551 100644
+index dbb17669cf76569f84aede2a5119d085f5c72054..febf29cc7e63ac58cfababffdcc18517c18ed777 100644
 --- a/services/preferences/tracked/BUILD.gn
 +++ b/services/preferences/tracked/BUILD.gn
 @@ -2,6 +2,8 @@
  # Use of this source code is governed by a BSD-style license that can be
  # found in the LICENSE file.
  
-+import("//brave/services/preferences/tracked/sources.gni")
++import("//crux/services/preferences/tracked/sources.gni")
 +
  source_set("tracked") {
    sources = [
@@ -15,7 +15,7 @@ index dbb17669cf76569f84aede2a5119d085f5c72054..347f6bdffd6618fd7db009996fd918bb
      "//components/safe_browsing/core/common:features",
      "//crypto",
    ]
-+  deps += brave_services_preferences_tracked_deps
++  deps += crux_services_preferences_tracked_deps
  
    if (is_mac) {
      frameworks = [ "IOKit.framework" ]

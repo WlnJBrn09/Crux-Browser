@@ -12,7 +12,7 @@ import enum
 from ci import systems
 from gh_cli import GhCli
 
-_BRAVE_CORE = 'brave/brave-core'
+_CRUX_CORE = 'brave/brave-core'
 
 
 class State(enum.StrEnum):
@@ -80,17 +80,17 @@ def _parse_rollup(rollup: list[dict]) -> tuple[Check, ...]:
 
 
 def has_pull_request(branch: str) -> bool:
-    """Whether brave-core's `branch` has an open pull request."""
+    """Whether crux-core's `branch` has an open pull request."""
     return bool(
-        GhCli().list_prs(head=branch, fields='number', repo=_BRAVE_CORE)
+        GhCli().list_prs(head=branch, fields='number', repo=_CRUX_CORE)
     )
 
 
 def pr_checks(pr: int | str) -> PullRequestChecks:
-    """The checks of brave-core's pull request `pr`, a number or a branch."""
+    """The checks of crux-core's pull request `pr`, a number or a branch."""
     data = GhCli().view_pr(
         pr,
-        repo=_BRAVE_CORE,
+        repo=_CRUX_CORE,
         fields='number,headRefName,headRefOid,statusCheckRollup',
     )
     return PullRequestChecks(

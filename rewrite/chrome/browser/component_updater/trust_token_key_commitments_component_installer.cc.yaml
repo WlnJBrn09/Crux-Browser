@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |
-      Never register the Trust Tokens component; Brave does not support
+      Never register the Trust Tokens component; Crux does not support
       Trust Tokens aka Private State Tokens aka FLEDGE PST.
     preempt_function_impl:
       function_name: RegisterTrustTokenKeyCommitmentsComponentIfTrustTokensEnabled

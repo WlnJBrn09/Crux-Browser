@@ -3,19 +3,19 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/traffic_control/traffic_control_apply.h"
+#include "crux/browser/traffic_control/traffic_control_apply.h"
 
 #include <string>
 #include <utility>
 
 #include "base/logging.h"
-#include "brave/browser/containers/containers_service_factory.h"
-#include "brave/browser/traffic_control/traffic_control_tab_utils.h"
-#include "brave/components/containers/content/browser/storage_partition_utils.h"
-#include "brave/components/containers/core/browser/containers_service.h"
-#include "brave/components/containers/core/browser/temporary_container.h"
-#include "brave/components/containers/core/mojom/containers.mojom.h"
-#include "brave/components/traffic_control/core/mojom/traffic_control.mojom.h"
+#include "crux/browser/containers/containers_service_factory.h"
+#include "crux/browser/traffic_control/traffic_control_tab_utils.h"
+#include "crux/components/containers/content/browser/storage_partition_utils.h"
+#include "crux/components/containers/core/browser/containers_service.h"
+#include "crux/components/containers/core/browser/temporary_container.h"
+#include "crux/components/containers/core/mojom/containers.mojom.h"
+#include "crux/components/traffic_control/core/mojom/traffic_control.mojom.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/navigator/browser_navigator.h"

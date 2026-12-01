@@ -257,7 +257,7 @@ class TarballInstallerTest(unittest.TestCase):
     def test_install_extracts_zip_preserves_mode_bits_and_symlinks(self):
         # `zipfile.extractall` drops the Unix permission bits zip stores in
         # `external_attr` and writes symlinks out as regular files holding the
-        # link target as text -- exactly what BraveUpdater-*.zip needs kept
+        # link target as text -- exactly what CruxUpdater-*.zip needs kept
         # (mode-0755 executables plus a `ksadmin` symlink) for the updater
         # bundle to still run after extraction.
         data = _make_zip_with_unix_modes(
@@ -313,7 +313,7 @@ class TarballInstallerTest(unittest.TestCase):
     def test_overlay_keeps_existing_tree(self):
         self.dest.mkdir()
         (self.dest / 'base.txt').write_text('upstream')
-        data = _make_tar([('overlay.txt', b'brave')])
+        data = _make_tar([('overlay.txt', b'crux')])
         self._installer(data, owns_dest=False).install(self._download(data))
         self.assertEqual((self.dest / 'base.txt').read_text(), 'upstream')
         self.assertTrue((self.dest / 'overlay.txt').exists())
@@ -520,7 +520,7 @@ class MainTest(unittest.TestCase):
     """Tests for the `tarball_installer.py` CLI."""
 
     def test_installs_the_requested_single_object_dep(self):
-        dep = 'src/brave/third_party/node/node-linux-x64'
+        dep = 'src/crux/third_party/node/node-linux-x64'
         with mock.patch.object(
             m.TarballInstaller, 'install', autospec=True, return_value=True
         ) as install:

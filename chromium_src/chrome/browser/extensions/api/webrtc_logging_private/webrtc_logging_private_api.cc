@@ -5,8 +5,8 @@
 
 #include "chrome/browser/extensions/api/webrtc_logging_private/webrtc_logging_private_api.h"
 
-#define BRAVE_DISABLE_RPH_FROM_REQUEST \
+#define CRUX_DISABLE_RPH_FROM_REQUEST \
     *error = "Unsupported"; return nullptr;
 
 #include <chrome/browser/extensions/api/webrtc_logging_private/webrtc_logging_private_api.cc>
-#undef BRAVE_DISABLE_RPH_FROM_REQUEST
+#undef CRUX_DISABLE_RPH_FROM_REQUEST

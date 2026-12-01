@@ -12,20 +12,20 @@ import type { BuilderSpec } from './builderTypes.ts'
 
 // The spec of the builders writeMockBuilder() writes.
 export const mockBuilderSpec: BuilderSpec = {
-  builder_group: 'brave.test',
+  builder_group: 'crux.test',
   chromium_config: { target_platform: 'linux', build_config: 'Release' },
   gclient_config: { target_os: ['android'], target_cpu: [] },
-  brave_config: {
-    is_brave_release_build: false,
+  crux_config: {
+    is_crux_release_build: false,
     ignore_patch_version_number: false,
-    use_brave_hermetic_toolchain: false,
+    use_crux_hermetic_toolchain: false,
   },
 }
 
 // A `properties.json` with `mockBuilderSpec` as `name`'s.
 export function mockBuilderProperties(name: string): object {
   return {
-    $brave_tests_builder_config: {
+    $crux_tests_builder_config: {
       builder_config: {
         builder_db: {
           entries: [
@@ -35,8 +35,8 @@ export function mockBuilderProperties(name: string): object {
         builder_ids: [{ builder: name }],
       },
     },
-    builder_group: 'brave.test',
-    recipe: 'brave_builder',
+    builder_group: 'crux.test',
+    recipe: 'crux_builder',
   }
 }
 
@@ -63,6 +63,6 @@ export function writeMockBuilder(dir: string, name: string): void {
   )
   fs.writeFileSync(
     path.join(builderDir, 'targets.json'),
-    JSON.stringify({ compile: ['brave:all'], tests: ['brave_unit_tests'] }),
+    JSON.stringify({ compile: ['crux:all'], tests: ['crux_unit_tests'] }),
   )
 }

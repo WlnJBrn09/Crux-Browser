@@ -14,78 +14,78 @@ const srcDir = path.join(rootDir, 'src')
 
 const resetChromeStringFiles = () => {
   // Revert to originals before string replacement because original grd(p)s are
-  // overwritten with modified versions from ./src/brave during build.
+  // overwritten with modified versions from ./src/crux during build.
   const targetFilesForReset = ['*.grd', '*.grdp']
   targetFilesForReset.forEach((targetFile) => {
     util.run('git', ['checkout', '--', targetFile], { cwd: srcDir })
   })
 }
 
-// Copy post-processed Brave strings to Brave Origin strings.
-const copyBraveStringsToOrigin = () => {
-  // Copy components_brave_strings.grd to components_brave_origin_strings.grd
+// Copy post-processed Crux strings to Crux Origin strings.
+const copyCruxStringsToOrigin = () => {
+  // Copy components_crux_strings.grd to components_crux_origin_strings.grd
   // (no XTB path changes needed as they share the same XTB files).
   const componentsSrc = path.join(
     srcDir,
-    'brave',
+    'crux',
     'components',
-    'components_brave_strings.grd',
+    'components_crux_strings.grd',
   )
   const componentsDest = path.join(
     srcDir,
-    'brave',
+    'crux',
     'components',
-    'components_brave_origin_strings.grd',
+    'components_crux_origin_strings.grd',
   )
   console.log(
-    'Copying Brave Origin strings: '
+    'Copying Crux Origin strings: '
       + path.relative(srcDir, componentsDest)
       + ' <- '
       + path.relative(srcDir, componentsSrc),
   )
   fs.copyFileSync(componentsSrc, componentsDest)
 
-  // Copy brave_strings.grd to brave_origin_strings.grd and update XTB paths.
-  const braveStringsSrc = path.join(srcDir, 'brave', 'app', 'brave_strings.grd')
-  const braveStringsDest = path.join(
+  // Copy crux_strings.grd to crux_origin_strings.grd and update XTB paths.
+  const cruxStringsSrc = path.join(srcDir, 'crux', 'app', 'crux_strings.grd')
+  const cruxStringsDest = path.join(
     srcDir,
-    'brave',
+    'crux',
     'app',
-    'brave_origin_strings.grd',
+    'crux_origin_strings.grd',
   )
   console.log(
-    'Copying Brave Origin strings: '
-      + path.relative(srcDir, braveStringsDest)
+    'Copying Crux Origin strings: '
+      + path.relative(srcDir, cruxStringsDest)
       + ' <- '
-      + path.relative(srcDir, braveStringsSrc),
+      + path.relative(srcDir, cruxStringsSrc),
   )
-  let grdContent = fs.readFileSync(braveStringsSrc, 'utf8')
-  // Update XTB file paths from brave_strings_*.xtb to
-  // brave_origin_strings_*.xtb
+  let grdContent = fs.readFileSync(cruxStringsSrc, 'utf8')
+  // Update XTB file paths from crux_strings_*.xtb to
+  // crux_origin_strings_*.xtb
   grdContent = grdContent.replace(
-    /brave_strings_([^"]+\.xtb)/g,
-    'brave_origin_strings_$1',
+    /crux_strings_([^"]+\.xtb)/g,
+    'crux_origin_strings_$1',
   )
-  fs.writeFileSync(braveStringsDest, grdContent, 'utf8')
+  fs.writeFileSync(cruxStringsDest, grdContent, 'utf8')
 
-  // Copy XTB files for brave_strings (brave_origin_strings uses different XTB
-  // files than brave_strings, unlike components which share the same XTB
+  // Copy XTB files for crux_strings (crux_origin_strings uses different XTB
+  // files than crux_strings, unlike components which share the same XTB
   // files).
-  const resourcesDir = path.join(srcDir, 'brave', 'app', 'resources')
+  const resourcesDir = path.join(srcDir, 'crux', 'app', 'resources')
   const xtbFiles = fs
     .readdirSync(resourcesDir)
     .filter(
-      (file) => file.startsWith('brave_strings_') && file.endsWith('.xtb'),
+      (file) => file.startsWith('crux_strings_') && file.endsWith('.xtb'),
     )
   for (const sourceFile of xtbFiles) {
     const sourceXtb = path.join(resourcesDir, sourceFile)
     const destFile = sourceFile.replace(
-      'brave_strings_',
-      'brave_origin_strings_',
+      'crux_strings_',
+      'crux_origin_strings_',
     )
     const destXtb = path.join(resourcesDir, destFile)
     console.log(
-      'Copying Brave Origin XTB: '
+      'Copying Crux Origin XTB: '
         + path.relative(srcDir, destXtb)
         + ' <- '
         + path.relative(srcDir, sourceXtb),
@@ -93,17 +93,17 @@ const copyBraveStringsToOrigin = () => {
     fs.copyFileSync(sourceXtb, destXtb)
   }
 
-  // Apply "Brave Origin" branding to the copied origin strings.
+  // Apply "Crux Origin" branding to the copied origin strings.
   const cmdOptions = config.defaultOptions
-  cmdOptions.cwd = config.braveCoreDir
+  cmdOptions.cwd = config.cruxCoreDir
   util.run(
     'vpython3',
     [
       'script/chromium-rebase-l10n.py',
       '--source_string_path',
       path.relative(
-        config.braveCoreDir,
-        path.join(srcDir, 'brave', 'app', 'brave_origin_strings.grd'),
+        config.cruxCoreDir,
+        path.join(srcDir, 'crux', 'app', 'crux_origin_strings.grd'),
       ),
     ],
     cmdOptions,
@@ -113,10 +113,10 @@ const copyBraveStringsToOrigin = () => {
 // Fails if an upstream GRD(P) with brand names is not in the mapping.
 const checkCoverage = () => {
   const mappedChromiumPaths = Object.values(
-    l10nUtil.getAutoGeneratedBraveToChromiumMapping(),
+    l10nUtil.getAutoGeneratedCruxToChromiumMapping(),
   ).map((grdPath) => path.relative(srcDir, grdPath).split(path.sep).join('/'))
   const cmdOptions = config.defaultOptions
-  cmdOptions.cwd = config.braveCoreDir
+  cmdOptions.cwd = config.cruxCoreDir
   util.run(
     'vpython3',
     ['script/check-l10n-coverage.py', '--mapped', ...mappedChromiumPaths],
@@ -126,10 +126,10 @@ const checkCoverage = () => {
 
 const chromiumRebaseL10n = async () => {
   resetChromeStringFiles()
-  const removed = await l10nUtil.rebaseBraveStringFilesOnChromiumL10nFiles()
-  l10nUtil.getBraveAutoGeneratedPaths().forEach((sourceStringPath) => {
+  const removed = await l10nUtil.rebaseCruxStringFilesOnChromiumL10nFiles()
+  l10nUtil.getCruxAutoGeneratedPaths().forEach((sourceStringPath) => {
     const cmdOptions = config.defaultOptions
-    cmdOptions.cwd = config.braveCoreDir
+    cmdOptions.cwd = config.cruxCoreDir
     util.run(
       'vpython3',
       [
@@ -141,7 +141,7 @@ const chromiumRebaseL10n = async () => {
     )
   })
   l10nUtil.logRemovedGRDParts(removed)
-  copyBraveStringsToOrigin()
+  copyCruxStringsToOrigin()
   checkCoverage()
 }
 

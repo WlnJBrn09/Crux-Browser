@@ -3,16 +3,16 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/new_tab_takeover_disclosure_tooltip_util.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/new_tab_takeover_disclosure_tooltip_util.h"
 
 #include <cstddef>
 
 #include "base/test/gtest_util.h"
-#include "brave/components/brave_rewards/core/pref_names.h"
-#include "brave/components/brave_rewards/core/pref_registry.h"
-#include "brave/components/ntp_background_images/common/infobar_constants.h"
-#include "brave/components/ntp_background_images/common/pref_names.h"
-#include "brave/components/ntp_background_images/common/view_counter_pref_registry.h"
+#include "crux/components/crux_rewards/core/pref_names.h"
+#include "crux/components/crux_rewards/core/pref_registry.h"
+#include "crux/components/ntp_background_images/common/infobar_constants.h"
+#include "crux/components/ntp_background_images/common/pref_names.h"
+#include "crux/components/ntp_background_images/common/view_counter_pref_registry.h"
 #include "components/sync_preferences/testing_pref_service_syncable.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
@@ -22,7 +22,7 @@ class NewTabTakeoverDisclosureTooltipUtilTest : public testing::Test {
  public:
   NewTabTakeoverDisclosureTooltipUtilTest() {
     RegisterProfilePrefs(pref_service_.registry());
-    brave_rewards::RegisterProfilePrefs(pref_service_.registry());
+    crux_rewards::RegisterProfilePrefs(pref_service_.registry());
   }
 
   ~NewTabTakeoverDisclosureTooltipUtilTest() override = default;
@@ -30,7 +30,7 @@ class NewTabTakeoverDisclosureTooltipUtilTest : public testing::Test {
   PrefService* pref_service() { return &pref_service_; }
 
   void SetRewardsEnabled(bool enabled) {
-    pref_service()->SetBoolean(brave_rewards::prefs::kEnabled, enabled);
+    pref_service()->SetBoolean(crux_rewards::prefs::kEnabled, enabled);
   }
 
  private:

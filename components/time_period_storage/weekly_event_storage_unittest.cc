@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/time_period_storage/weekly_event_storage.h"
+#include "crux/components/time_period_storage/weekly_event_storage.h"
 
 #include <memory>
 #include <optional>
@@ -15,7 +15,7 @@
 #include "testing/gtest/include/gtest/gtest.h"
 
 namespace {
-constexpr char kPrefName[] = "brave.weekly_event_test";
+constexpr char kPrefName[] = "crux.weekly_event_test";
 }
 
 class WeeklyEventStorageTest : public ::testing::Test {
@@ -24,8 +24,8 @@ class WeeklyEventStorageTest : public ::testing::Test {
     kNull,
     kFoo,
     kBar,
-    kBrave,
-    kMaxValue = kBrave,
+    kCrux,
+    kMaxValue = kCrux,
   };
 
   WeeklyEventStorageTest() {
@@ -54,8 +54,8 @@ TEST_F(WeeklyEventStorageTest, AddEvents) {
   EXPECT_TRUE(state_->HasEvent());
   EXPECT_EQ(state_->GetLatest(), std::optional<TestValues>(TestValues::kNull));
 
-  state_->Add(TestValues::kBrave);
-  EXPECT_EQ(state_->GetLatest(), std::optional<TestValues>(TestValues::kBrave));
+  state_->Add(TestValues::kCrux);
+  EXPECT_EQ(state_->GetLatest(), std::optional<TestValues>(TestValues::kCrux));
 }
 
 TEST_F(WeeklyEventStorageTest, ForgetsOldEvents) {
@@ -100,13 +100,13 @@ TEST_F(WeeklyEventStorageTest, SerializationOrder) {
   state_->Add(TestValues::kBar);
   task_environment_.AdvanceClock(base::Days(1));
   state_->Add(TestValues::kFoo);
-  state_->Add(TestValues::kBrave);
+  state_->Add(TestValues::kCrux);
   task_environment_.AdvanceClock(base::Days(1));
-  EXPECT_EQ(state_->GetLatest(), std::optional<TestValues>(TestValues::kBrave));
+  EXPECT_EQ(state_->GetLatest(), std::optional<TestValues>(TestValues::kCrux));
 
   // Create a new WeeklyEventStorage object.
   CreateWeeklyEventStorage();
 
   // Most recently added event should still be the latest.
-  EXPECT_EQ(state_->GetLatest(), std::optional<TestValues>(TestValues::kBrave));
+  EXPECT_EQ(state_->GetLatest(), std::optional<TestValues>(TestValues::kCrux));
 }

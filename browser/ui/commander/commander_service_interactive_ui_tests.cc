@@ -5,10 +5,10 @@
 
 #include "base/strings/strcat.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/ui/commander/commander_service.h"
-#include "brave/browser/ui/commander/commander_service_factory.h"
-#include "brave/components/commander/common/constants.h"
-#include "brave/components/commander/common/features.h"
+#include "crux/browser/ui/commander/commander_service.h"
+#include "crux/browser/ui/commander/commander_service_factory.h"
+#include "crux/components/commander/common/constants.h"
+#include "crux/components/commander/common/features.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_window.h"
 #include "chrome/browser/ui/location_bar/location_bar.h"
@@ -20,7 +20,7 @@
 class CommanderServiceInteractiveUITest : public InteractiveBrowserTest {
  public:
   CommanderServiceInteractiveUITest() {
-    features_.InitAndEnableFeature(features::kBraveCommander);
+    features_.InitAndEnableFeature(features::kCruxCommander);
   }
   ~CommanderServiceInteractiveUITest() override = default;
 

@@ -4,7 +4,7 @@
 #
 # Ported verbatim from chromium //agents/testing/asserts/check_changes.py.
 # These asserts only shell to `git status` and read files, so there is no
-# Chromium coupling — Brave reuses them unchanged for structural (non-prose)
+# Chromium coupling — Crux reuses them unchanged for structural (non-prose)
 # assertions on eval results.
 """Asserts for checking changed files in git."""
 

@@ -8,13 +8,13 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#include "brave/components/history_embeddings/core/passages_util.h"
+#include "crux/components/history_embeddings/core/passages_util.h"
 
 #include <string>
 
 #include "base/numerics/safe_conversions.h"
 #include "base/system/sys_info.h"
-#include "brave/components/history_embeddings/proto/history_embeddings.pb.h"
+#include "crux/components/history_embeddings/proto/history_embeddings.pb.h"
 #include "components/os_crypt/async/common/encryptor.h"
 #include "third_party/zlib/google/compression_utils.h"
 

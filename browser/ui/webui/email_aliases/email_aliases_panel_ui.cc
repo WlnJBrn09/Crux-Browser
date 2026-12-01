@@ -3,18 +3,18 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/webui/email_aliases/email_aliases_panel_ui.h"
+#include "crux/browser/ui/webui/email_aliases/email_aliases_panel_ui.h"
 
 #include "base/check_deref.h"
-#include "brave/browser/brave_account/brave_account_service_factory.h"
-#include "brave/browser/email_aliases/email_aliases_service_factory.h"
-#include "brave/browser/resources/settings/grit/brave_settings_resources.h"
-#include "brave/components/brave_account/brave_account_service.h"
-#include "brave/components/constants/webui_url_constants.h"
+#include "crux/browser/crux_account/crux_account_service_factory.h"
+#include "crux/browser/email_aliases/email_aliases_service_factory.h"
+#include "crux/browser/resources/settings/grit/crux_settings_resources.h"
+#include "crux/components/crux_account/crux_account_service.h"
+#include "crux/components/constants/webui_url_constants.h"
 #include "build/build_config.h"
 #include "chrome/browser/profiles/profile.h"
-#include "components/grit/brave_components_resources.h"
-#include "components/grit/brave_components_webui_strings.h"
+#include "components/grit/crux_components_resources.h"
+#include "components/grit/crux_components_webui_strings.h"
 #include "content/public/browser/web_contents.h"
 #include "content/public/browser/web_ui.h"
 #include "content/public/browser/web_ui_data_source.h"
@@ -23,7 +23,7 @@
 #include "ui/webui/webui_util.h"
 
 #if !BUILDFLAG(IS_ANDROID)
-#include "brave/browser/ui/webui/email_aliases/theme_helper.h"
+#include "crux/browser/ui/webui/email_aliases/theme_helper.h"
 #endif
 
 namespace {
@@ -79,11 +79,11 @@ void EmailAliasesPanelUI::BindInterface(
 }
 
 void EmailAliasesPanelUI::BindInterface(
-    mojo::PendingReceiver<brave_account::mojom::Authentication> receiver) {
+    mojo::PendingReceiver<crux_account::mojom::Authentication> receiver) {
   auto* profile = Profile::FromWebUI(web_ui());
-  auto* brave_account_service =
-      brave_account::BraveAccountServiceFactory::GetFor(profile);
-  CHECK_DEREF(brave_account_service).BindInterface(std::move(receiver));
+  auto* crux_account_service =
+      crux_account::CruxAccountServiceFactory::GetFor(profile);
+  CHECK_DEREF(crux_account_service).BindInterface(std::move(receiver));
 }
 
 void EmailAliasesPanelUI::OnAliasCreated(const std::string& email) {

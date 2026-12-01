@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |
-      Build a BraveComponentLoader instead of a ComponentLoader.
+      Build a CruxComponentLoader instead of a ComponentLoader.
     regex:
       pattern: 'new ComponentLoader('
       replace: 'new CurrentComponentLoader('

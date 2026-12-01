@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/engine/oblivious_http_api_client.h"
+#include "crux/components/ai_chat/core/browser/engine/oblivious_http_api_client.h"
 
 #include <memory>
 #include <optional>
@@ -17,12 +17,12 @@
 #include "base/test/bind.h"
 #include "base/test/task_environment.h"
 #include "base/test/test_future.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_credential_manager.h"
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer.h"
-#include "brave/components/ai_chat/core/browser/engine/oai_message_utils.h"
-#include "brave/components/ai_chat/core/browser/engine/oblivious_http_config_manager.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_credential_manager.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer.h"
+#include "crux/components/ai_chat/core/browser/engine/oai_message_utils.h"
+#include "crux/components/ai_chat/core/browser/engine/oblivious_http_config_manager.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
 #include "components/prefs/testing_pref_service.h"
 #include "mojo/public/cpp/bindings/remote.h"
 #include "net/http/http_status_code.h"
@@ -318,14 +318,14 @@ TEST_F(ObliviousHttpAPIClientUnitTest,
       "data: {\"choices\":[{\"delta\":{\"tool_calls\":[{"
       "\"id\":\"call_abc\","
       "\"function\":{\"name\":\"web_context_search\","
-      "\"arguments\":\"{\\\"query\\\":\\\"brave browser\\\"}\"}"
+      "\"arguments\":\"{\\\"query\\\":\\\"crux browser\\\"}\"}"
       "}]}}]}\n");
 
   // Emit a nearai server tool result for the same tool call.
   EmitRawChunk(
       "data: {\"choices\":[{\"delta\":{\"nearai_tool_result\":{"
       "\"tool_call_id\":\"call_abc\","
-      "\"output\":\"Brave is a privacy-focused browser.\""
+      "\"output\":\"Crux is a privacy-focused browser.\""
       "}}}]}\n");
 
   CompleteWithInnerResponse(net::HTTP_OK, "");
@@ -338,7 +338,7 @@ TEST_F(ObliviousHttpAPIClientUnitTest,
   const auto& tool_call = received_chunks_[0].event->get_tool_use_event();
   EXPECT_EQ("web_context_search", tool_call->tool_name);
   EXPECT_EQ("call_abc", tool_call->id);
-  EXPECT_EQ("{\"query\":\"brave browser\"}", tool_call->arguments_json);
+  EXPECT_EQ("{\"query\":\"crux browser\"}", tool_call->arguments_json);
   EXPECT_FALSE(tool_call->is_server_result);
   ASSERT_TRUE(received_chunks_[0].model_key.has_value());
   EXPECT_EQ("chat-test-model", *received_chunks_[0].model_key);
@@ -351,7 +351,7 @@ TEST_F(ObliviousHttpAPIClientUnitTest,
   ASSERT_TRUE(tool_result->output.has_value());
   ASSERT_EQ(1u, tool_result->output->size());
   ASSERT_TRUE((*tool_result->output)[0]->is_text_content_block());
-  EXPECT_EQ("Brave is a privacy-focused browser.",
+  EXPECT_EQ("Crux is a privacy-focused browser.",
             (*tool_result->output)[0]->get_text_content_block()->text);
   ASSERT_TRUE(received_chunks_[1].model_key.has_value());
   EXPECT_EQ("chat-test-model", *received_chunks_[1].model_key);

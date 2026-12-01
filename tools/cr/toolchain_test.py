@@ -37,7 +37,7 @@ import toolchain
 from test.fake_chromium_repo import FakeChromiumRepo
 from versioning import Version
 
-# Source of the commit-msg hook, run from the fake brave repo so the
+# Source of the commit-msg hook, run from the fake crux repo so the
 # `tags` / `culprit` env wiring is exercised exactly as in production.
 HOOK_SOURCE: Path = Path(__file__).resolve().parent / 'alias' / 'commit-msg.py'
 
@@ -215,11 +215,11 @@ class TriggerTest(unittest.TestCase):
     def test_rust_codifies_properties_and_no_build_param(self):
         spec = toolchain.RustToolchain().spec
         self.assertIsNone(spec.build_param)
-        self.assertEqual(spec.properties, ('brave_subrevision', 'chromium_ref'))
+        self.assertEqual(spec.properties, ('crux_subrevision', 'chromium_ref'))
 
     def test_rust_triggers_three_jobs_with_properties_payload(self):
         rust = toolchain.RustToolchain()
-        launcher = self._trigger(rust, brave_subrevision=7)
+        launcher = self._trigger(rust, crux_subrevision=7)
         launcher.trigger.assert_called_once()
         args, kwargs = launcher.trigger.call_args
         self.assertEqual(args[0], rust.spec.job_urls)
@@ -231,13 +231,13 @@ class TriggerTest(unittest.TestCase):
         self.assertEqual(
             kwargs['properties'],
             {
-                'brave_subrevision': 7,
+                'crux_subrevision': 7,
                 'chromium_ref': f'refs/tags/{CHROMIUM_TAG}',
             },
         )
 
-    def test_rust_defaults_its_brave_subrevision(self):
-        # `brave_subrevision` is not derivable from the version, but a build
+    def test_rust_defaults_its_crux_subrevision(self):
+        # `crux_subrevision` is not derivable from the version, but a build
         # nobody has made is always the first one -- which is what lets
         # `ensure_published` trigger without supplying it.
         rust = toolchain.RustToolchain()
@@ -246,7 +246,7 @@ class TriggerTest(unittest.TestCase):
         self.assertEqual(
             kwargs['properties'],
             {
-                'brave_subrevision': toolchain.FIRST_BRAVE_SUBREVISION,
+                'crux_subrevision': toolchain.FIRST_CRUX_SUBREVISION,
                 'chromium_ref': f'refs/tags/{CHROMIUM_TAG}',
             },
         )
@@ -284,7 +284,7 @@ class TriggerTest(unittest.TestCase):
         with patch('toolchain.JenkinsCi.from_config', return_value=launcher):
             with self.assertRaises(toolchain.InvalidInputException):
                 toolchain.XcodeToolchain().trigger(
-                    Version(CHROMIUM_TAG), brave_subrevision=1
+                    Version(CHROMIUM_TAG), crux_subrevision=1
                 )
         launcher.trigger.assert_not_called()
 
@@ -320,7 +320,7 @@ class _FakeRepoTest(unittest.TestCase):
         self.repo = FakeChromiumRepo()
         self.repo.setup()
         self.addCleanup(self.repo.cleanup)
-        self.repo._run_git_command(['checkout', '-b', 'cr150'], self.repo.brave)
+        self.repo._run_git_command(['checkout', '-b', 'cr150'], self.repo.crux)
         # The hook links culprits through Chromium's origin.
         self.repo._run_git_command(
             [
@@ -334,7 +334,7 @@ class _FakeRepoTest(unittest.TestCase):
         self._install_commit_msg_hook()
 
     def _install_commit_msg_hook(self) -> None:
-        hooks_dir = self.repo.brave / '.git' / 'hooks'
+        hooks_dir = self.repo.crux / '.git' / 'hooks'
         hooks_dir.mkdir(exist_ok=True)
         dest = hooks_dir / 'commit-msg'
         if dest.exists() or dest.is_symlink():
@@ -350,14 +350,14 @@ class _FakeRepoTest(unittest.TestCase):
             dest.stat().st_mode | stat.S_IXUSR | stat.S_IXGRP | stat.S_IXOTH
         )
 
-    def _brave_head(self) -> str:
+    def _crux_head(self) -> str:
         return self.repo._run_git_command(
-            ['rev-parse', 'HEAD'], self.repo.brave
+            ['rev-parse', 'HEAD'], self.repo.crux
         )
 
-    def _last_brave_message(self) -> str:
+    def _last_crux_message(self) -> str:
         return self.repo._run_git_command(
-            ['log', '-1', '--format=%B'], self.repo.brave
+            ['log', '-1', '--format=%B'], self.repo.crux
         )
 
 
@@ -369,10 +369,10 @@ class RustRepinTest(_FakeRepoTest):
     # Matches the revision constants `_seed_rust_revision_bump` writes, via
     # `RustToolchain._upstream_stem`.
     UPSTREAM_STEM = 'rust-toolchain-abc123def-2-llvmorg-23-init-10931-g20b6ec66'
-    BRAVE_SUBREVISION = 1
+    CRUX_SUBREVISION = 1
 
     @staticmethod
-    def _fake_extra_dep(upstream_stem: str, brave_subrevision: int) -> dict:
+    def _fake_extra_dep(upstream_stem: str, crux_subrevision: int) -> dict:
         """A deterministic stand-in for
         `build_rust_toolchain.rust_toolchain_extra_dep`: derives a fake
         `sha256sum`/`size_bytes` per platform from its object name, so each
@@ -384,7 +384,7 @@ class RustRepinTest(_FakeRepoTest):
             condition,
         ) in build_rust_toolchain.SUPPORTED_PLATFORM_CONDITIONS.items():
             object_name = (
-                f'{platform_prefix}-{upstream_stem}-{brave_subrevision}.tar.xz'
+                f'{platform_prefix}-{upstream_stem}-{crux_subrevision}.tar.xz'
             )
             host_os = build_rust_toolchain.PLATFORM_PREFIX_TO_CHROMIUM_HOST_OS[
                 platform_prefix
@@ -419,12 +419,12 @@ class RustRepinTest(_FakeRepoTest):
         self.addCleanup(patcher.stop)
 
     def _seed_installer(self, content: str = SAMPLE_INSTALLER) -> None:
-        path = self.repo.brave / self.INSTALLER
+        path = self.repo.crux / self.INSTALLER
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding='utf-8', newline='')
-        self.repo._run_git_command(['add', str(path)], self.repo.brave)
+        self.repo._run_git_command(['add', str(path)], self.repo.crux)
         self.repo._run_git_command(
-            ['commit', '--no-verify', '-m', 'Seed installer'], self.repo.brave
+            ['commit', '--no-verify', '-m', 'Seed installer'], self.repo.crux
         )
 
     def _seed_rust_revision_bump(self) -> str:
@@ -448,13 +448,13 @@ class RustRepinTest(_FakeRepoTest):
         return culprit
 
     def _installer_text(self) -> str:
-        return (self.repo.brave / self.INSTALLER).read_bytes().decode('utf-8')
+        return (self.repo.crux / self.INSTALLER).read_bytes().decode('utf-8')
 
     def _repin(self, culprit: str | None) -> None:
         self.rust.repin(
             Version(CHROMIUM_TAG),
             culprit=culprit,
-            brave_subrevision=self.BRAVE_SUBREVISION,
+            crux_subrevision=self.CRUX_SUBREVISION,
         )
 
     def test_updates_and_commits_with_auto_culprit(self):
@@ -476,13 +476,13 @@ class RustRepinTest(_FakeRepoTest):
         self.assertNotIn('old-upstream.tar.xz', text)
         # Every platform's object is read from its sibling index in one call.
         self.fetch.assert_called_once_with(
-            self.UPSTREAM_STEM, self.BRAVE_SUBREVISION
+            self.UPSTREAM_STEM, self.CRUX_SUBREVISION
         )
         # Everything setdep does not touch survives byte for byte.
         self.assertIn("'src/other-dep'", text)
         self.assertIn('OTHER_CONSTANT = 1', text)
 
-        message = self._last_brave_message()
+        message = self._last_crux_message()
         subject = message.splitlines()[0]
         self.assertIn('[cr150]', subject)
         self.assertIn('[toolchain]', subject)
@@ -504,7 +504,7 @@ class RustRepinTest(_FakeRepoTest):
 
         self._repin(culprit=culprit)
 
-        message = self._last_brave_message()
+        message = self._last_crux_message()
         self.assertIn(
             f'https://chromium.googlesource.com/chromium/src/+/{culprit}',
             message,
@@ -516,13 +516,13 @@ class RustRepinTest(_FakeRepoTest):
         self._seed_rust_revision_bump()
 
         self._repin(culprit=None)
-        head_after_first = self._brave_head()
+        head_after_first = self._crux_head()
 
         self._repin(culprit=None)
-        self.assertEqual(self._brave_head(), head_after_first)
+        self.assertEqual(self._crux_head(), head_after_first)
 
     def test_staged_files_block_the_update(self):
-        self.repo.write_and_stage_file('staged.txt', 'wip\n', self.repo.brave)
+        self.repo.write_and_stage_file('staged.txt', 'wip\n', self.repo.crux)
         with self.assertRaises(toolchain.InvalidInputException):
             self._repin(culprit='deadbeef')
 
@@ -599,13 +599,13 @@ class XcodeRepinTest(_FakeRepoTest):
     def _seed_hermetic_xcode_script(
         self, content: str = HERMETIC_XCODE_SCRIPT_INITIAL
     ) -> None:
-        script_path = self.repo.brave / self.xcode.spec.script
+        script_path = self.repo.crux / self.xcode.spec.script
         script_path.parent.mkdir(parents=True, exist_ok=True)
         script_path.write_text(content, encoding='utf-8', newline='')
-        self.repo._run_git_command(['add', str(script_path)], self.repo.brave)
+        self.repo._run_git_command(['add', str(script_path)], self.repo.crux)
         self.repo._run_git_command(
             ['commit', '--no-verify', '-m', 'Seed hermetic xcode script'],
-            self.repo.brave,
+            self.repo.crux,
         )
 
     def _seed_mac_sdk_bump(
@@ -632,7 +632,7 @@ class XcodeRepinTest(_FakeRepoTest):
         return culprit
 
     def _read_hermetic_xcode_script(self) -> str:
-        return (self.repo.brave / self.xcode.spec.script).read_text(
+        return (self.repo.crux / self.xcode.spec.script).read_text(
             encoding='utf-8'
         )
 
@@ -665,7 +665,7 @@ class XcodeRepinTest(_FakeRepoTest):
 
         self.assertEqual(self.fetch_index.call_args.args[0], sdk_info)
 
-        message = self._last_brave_message()
+        message = self._last_crux_message()
         subject = message.splitlines()[0]
         self.assertIn('[cr150]', subject)
         self.assertIn('[toolchain]', subject)
@@ -717,7 +717,7 @@ class XcodeRepinTest(_FakeRepoTest):
 
         self.xcode.repin(Version(CHROMIUM_TAG), culprit=override)
 
-        message = self._last_brave_message()
+        message = self._last_crux_message()
         self.assertIn(
             f'https://chromium.googlesource.com/chromium/src/+/{override}',
             message,
@@ -732,19 +732,19 @@ class XcodeRepinTest(_FakeRepoTest):
         self._seed_mac_sdk_bump()
 
         self.xcode.repin(Version(CHROMIUM_TAG), culprit=None)
-        head_after_first = self._brave_head()
+        head_after_first = self._crux_head()
 
         self.xcode.repin(Version(CHROMIUM_TAG), culprit=None)
-        self.assertEqual(self._brave_head(), head_after_first)
+        self.assertEqual(self._crux_head(), head_after_first)
 
     def test_index_fetch_failure_raises(self):
         self._seed_mac_sdk_bump()
         self.fetch_index.side_effect = RuntimeError('index not found')
-        head_before = self._brave_head()
+        head_before = self._crux_head()
 
         with self.assertRaises(toolchain.BadOutcomeException):
             self.xcode.repin(Version(CHROMIUM_TAG), culprit=None)
-        self.assertEqual(self._brave_head(), head_before)
+        self.assertEqual(self._crux_head(), head_before)
 
     def test_is_published_true_when_index_resolves(self):
         self._seed_mac_sdk_bump()
@@ -765,24 +765,24 @@ class XcodeRepinTest(_FakeRepoTest):
         self._seed_mac_sdk_bump(
             mac_toolchain_py='# upstream with no min-os block\nFOO = 1\n'
         )
-        head_before = self._brave_head()
+        head_before = self._crux_head()
 
         with self.assertRaises(toolchain.InvalidInputException):
             self.xcode.repin(Version(CHROMIUM_TAG), culprit=None)
-        self.assertEqual(self._brave_head(), head_before)
+        self.assertEqual(self._crux_head(), head_before)
 
     def test_staged_files_block_the_update(self):
-        self.repo.write_and_stage_file('staged.txt', 'wip\n', self.repo.brave)
+        self.repo.write_and_stage_file('staged.txt', 'wip\n', self.repo.crux)
         with self.assertRaises(toolchain.InvalidInputException):
             self.xcode.repin(Version(CHROMIUM_TAG), culprit='deadbeef')
 
 
 # Fixtures for the windows repin test.
 CONFIG_TS_INITIAL = """\
-if (!this.useBraveHermeticToolchain) {
+if (!this.useCruxHermeticToolchain) {
   env.DEPOT_TOOLS_WIN_TOOLCHAIN = '0'
 } else {
-  env.USE_BRAVE_HERMETIC_TOOLCHAIN = '1'
+  env.USE_CRUX_HERMETIC_TOOLCHAIN = '1'
   env.DEPOT_TOOLS_WIN_TOOLCHAIN = '1'
   env.GYP_MSVS_HASH_oldhash123a = 'oldhash123a'
   env.DEPOT_TOOLS_WIN_TOOLCHAIN_BASE_URL = `${this.internalDepsUrl}/windows-hermetic-toolchain/`
@@ -813,7 +813,7 @@ MSVS_VERSIONS = collections.OrderedDict([
 
 # Deliberately distinct from the upstream `TOOLCHAIN_HASH` above (`3bfcb536c8`)
 # -- that's the whole point of the `GYP_MSVS_HASH_<upstream>` indirection:
-# Microsoft's own toolchain build is not always byte-reproducible, so Brave's
+# Microsoft's own toolchain build is not always byte-reproducible, so Crux's
 # actual published hash can differ from what upstream produced for the same
 # pin.
 FAKE_WINDOWS_INDEX = {
@@ -830,7 +830,7 @@ FAKE_WINDOWS_INDEX = {
     'installed_vs_version': '18.2.34567.89',
     'installed_vs_display_name': 'Visual Studio Community 2026',
     'chromium_tag': CHROMIUM_TAG,
-    'brave_core_commit': 'deadbeef',
+    'crux_core_commit': 'deadbeef',
 }
 
 
@@ -850,12 +850,12 @@ class WindowsRepinTest(_FakeRepoTest):
         self.addCleanup(patcher.stop)
 
     def _seed_config_ts(self, content: str = CONFIG_TS_INITIAL) -> None:
-        script_path = self.repo.brave / self.windows.spec.script
+        script_path = self.repo.crux / self.windows.spec.script
         script_path.parent.mkdir(parents=True, exist_ok=True)
         script_path.write_text(content, encoding='utf-8', newline='')
-        self.repo._run_git_command(['add', str(script_path)], self.repo.brave)
+        self.repo._run_git_command(['add', str(script_path)], self.repo.crux)
         self.repo._run_git_command(
-            ['commit', '--no-verify', '-m', 'Seed config.ts'], self.repo.brave
+            ['commit', '--no-verify', '-m', 'Seed config.ts'], self.repo.crux
         )
 
     def _seed_vs_toolchain_bump(self) -> str:
@@ -884,7 +884,7 @@ class WindowsRepinTest(_FakeRepoTest):
         return culprit
 
     def _read_config_ts(self) -> str:
-        return (self.repo.brave / self.windows.spec.script).read_text(
+        return (self.repo.crux / self.windows.spec.script).read_text(
             encoding='utf-8'
         )
 
@@ -898,7 +898,7 @@ class WindowsRepinTest(_FakeRepoTest):
         self.assertNotIn('GYP_MSVS_HASH_oldhash123a', config)
         # Surrounding, untouched lines survive byte for byte.
         self.assertIn('DEPOT_TOOLS_WIN_TOOLCHAIN_BASE_URL', config)
-        self.assertIn('USE_BRAVE_HERMETIC_TOOLCHAIN', config)
+        self.assertIn('USE_CRUX_HERMETIC_TOOLCHAIN', config)
 
         expected_sdk_info = toolchain.build_windows_toolchain.WinSdkInfo(
             sdk_version='10.0.28000.0',
@@ -909,7 +909,7 @@ class WindowsRepinTest(_FakeRepoTest):
         )
         self.assertEqual(self.fetch_index.call_args.args[0], expected_sdk_info)
 
-        message = self._last_brave_message()
+        message = self._last_crux_message()
         subject = message.splitlines()[0]
         self.assertIn('[cr150]', subject)
         self.assertIn('[toolchain]', subject)
@@ -931,7 +931,7 @@ class WindowsRepinTest(_FakeRepoTest):
 
         self.windows.repin(Version(CHROMIUM_TAG), culprit=override)
 
-        message = self._last_brave_message()
+        message = self._last_crux_message()
         self.assertIn(
             f'https://chromium.googlesource.com/chromium/src/+/{override}',
             message,
@@ -944,19 +944,19 @@ class WindowsRepinTest(_FakeRepoTest):
         self._seed_vs_toolchain_bump()
 
         self.windows.repin(Version(CHROMIUM_TAG), culprit=None)
-        head_after_first = self._brave_head()
+        head_after_first = self._crux_head()
 
         self.windows.repin(Version(CHROMIUM_TAG), culprit=None)
-        self.assertEqual(self._brave_head(), head_after_first)
+        self.assertEqual(self._crux_head(), head_after_first)
 
     def test_index_fetch_failure_raises(self):
         self._seed_vs_toolchain_bump()
         self.fetch_index.side_effect = RuntimeError('index not found')
-        head_before = self._brave_head()
+        head_before = self._crux_head()
 
         with self.assertRaises(toolchain.BadOutcomeException):
             self.windows.repin(Version(CHROMIUM_TAG), culprit=None)
-        self.assertEqual(self._brave_head(), head_before)
+        self.assertEqual(self._crux_head(), head_before)
 
     def test_is_published_true_when_index_resolves(self):
         self._seed_vs_toolchain_bump()
@@ -984,23 +984,23 @@ class WindowsRepinTest(_FakeRepoTest):
         )
         self.repo.commit('win: malformed', self.repo.chromium)
         self.repo._run_git_command(['tag', CHROMIUM_TAG], self.repo.chromium)
-        head_before = self._brave_head()
+        head_before = self._crux_head()
 
         with self.assertRaises(toolchain.BadOutcomeException):
             self.windows.repin(Version(CHROMIUM_TAG), culprit=None)
-        self.assertEqual(self._brave_head(), head_before)
+        self.assertEqual(self._crux_head(), head_before)
 
     def test_missing_gyp_msvs_hash_override_raises(self):
         self._seed_config_ts(content='// no override here\n')
         self._seed_vs_toolchain_bump()
-        head_before = self._brave_head()
+        head_before = self._crux_head()
 
         with self.assertRaises(toolchain.InvalidInputException):
             self.windows.repin(Version(CHROMIUM_TAG), culprit=None)
-        self.assertEqual(self._brave_head(), head_before)
+        self.assertEqual(self._crux_head(), head_before)
 
     def test_staged_files_block_the_update(self):
-        self.repo.write_and_stage_file('staged.txt', 'wip\n', self.repo.brave)
+        self.repo.write_and_stage_file('staged.txt', 'wip\n', self.repo.crux)
         with self.assertRaises(toolchain.InvalidInputException):
             self.windows.repin(Version(CHROMIUM_TAG), culprit='deadbeef')
 
@@ -1105,7 +1105,7 @@ class IsPublishedTest(unittest.TestCase):
     def test_published_when_200(self):
         published, head = self._head(status=200)
         self.assertTrue(published)
-        # The probed URL carries the revision triple and the first brave
+        # The probed URL carries the revision triple and the first crux
         # sub-revision suffix.
         self.assertIn('r-s-c-1.tar.xz', head.call_args.args[0])
 
@@ -1146,7 +1146,7 @@ class EnsurePublishedTest(unittest.TestCase):
                 patch.object(tc, 'repin') as repin,
             ):
                 self.assertTrue(tc.ensure_published(self.version))
-                # No toolchain-specific arguments: `brave_subrevision` reaches
+                # No toolchain-specific arguments: `crux_subrevision` reaches
                 # the Rust job through the PROPERTIES payload.
                 trigger.assert_called_once_with(self.version, watch=True)
                 # The repin is left to the lift, after its version commit.

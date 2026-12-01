@@ -6,9 +6,9 @@ Usually you'll run:
 
 where test suite is any of:
 
-- brave_components_unittests (C++ unit tests in brave/components)
-- brave_unit_tests (C++ unit tests anywhere else in brave/)
-- brave_browser_tests
+- crux_components_unittests (C++ unit tests in crux/components)
+- crux_unit_tests (C++ unit tests anywhere else in crux/)
+- crux_browser_tests
 - chromium_unit_tests (Chromium C++ unit tests in src/)
 - browser_tests (Chromium browser tests in src/)
 

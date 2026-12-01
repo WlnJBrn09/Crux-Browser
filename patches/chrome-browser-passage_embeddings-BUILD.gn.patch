@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/passage_embeddings/BUILD.gn b/chrome/browser/passage_embeddings/BUILD.gn
-index bac8cfc4858ded88f974c7e61587f4d2779fe048..ab6dd98543fd3d324f75ce3b9fa47725f38c297c 100644
+index bac8cfc4858ded88f974c7e61587f4d2779fe048..3b8ef658c810338fea1d7d28a91915a9fbda2ab9 100644
 --- a/chrome/browser/passage_embeddings/BUILD.gn
 +++ b/chrome/browser/passage_embeddings/BUILD.gn
 @@ -2,6 +2,8 @@
  # Use of this source code is governed by a BSD-style license that can be
  # found in the LICENSE file.
  
-+import("//brave/chromium_src/chrome/browser/passage_embeddings/sources.gni")
++import("//crux/chromium_src/chrome/browser/passage_embeddings/sources.gni")
 +
  source_set("passage_embeddings") {
    sources = [
@@ -15,7 +15,7 @@ index bac8cfc4858ded88f974c7e61587f4d2779fe048..ab6dd98543fd3d324f75ce3b9fa47725
      "//content/public/browser",
      "//services/passage_embeddings/public/mojom",
    ]
-+  deps += brave_chromium_src_chrome_browser_passage_embeddings_deps
++  deps += crux_chromium_src_chrome_browser_passage_embeddings_deps
    if (is_chromeos) {
      deps += [ "//chromeos/constants" ]
    }

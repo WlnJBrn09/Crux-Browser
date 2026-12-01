@@ -1,23 +1,23 @@
 diff --git a/chrome/test/base/testing_browser_process.cc b/chrome/test/base/testing_browser_process.cc
-index 9260cd0647bcda5bb9105dc8062de26725c4c053..473a9a3178ea1a7c731a233d6c8a68b7ee6858c2 100644
+index 9260cd0647bcda5bb9105dc8062de26725c4c053..5313ae043cf8483ee2887f0e8708bbd53ac6611a 100644
 --- a/chrome/test/base/testing_browser_process.cc
 +++ b/chrome/test/base/testing_browser_process.cc
 @@ -163,15 +163,18 @@ void TestingBrowserProcess::CreateInstance() {
          std::move(fake_geolocation_system_permission_manager));
    }
  #endif  // BUILDFLAG(OS_LEVEL_GEOLOCATION_PERMISSION_SUPPORTED)
-+  BRAVE_TESTING_BROWSER_PROCESS_CREATE_INSTANCE
++  CRUX_TESTING_BROWSER_PROCESS_CREATE_INSTANCE
  }
  
  // static
  void TestingBrowserProcess::DeleteInstance() {
-+  BRAVE_TESTING_BROWSER_PROCESS_DELETE_INSTANCE
++  CRUX_TESTING_BROWSER_PROCESS_DELETE_INSTANCE
    delete g_browser_process;
  }
  
  // static
  void TestingBrowserProcess::TearDownAndDeleteInstance() {
-+  BRAVE_TESTING_BROWSER_PROCESS_TEAR_DOWN_AND_DELETE_INSTANCE
++  CRUX_TESTING_BROWSER_PROCESS_TEAR_DOWN_AND_DELETE_INSTANCE
    TestingBrowserProcess::DeleteInstance();
  }
  

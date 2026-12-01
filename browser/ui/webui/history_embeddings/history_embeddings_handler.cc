@@ -8,7 +8,7 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#include "brave/browser/ui/webui/history_embeddings/history_embeddings_handler.h"
+#include "crux/browser/ui/webui/history_embeddings/history_embeddings_handler.h"
 
 #include <optional>
 #include <utility>
@@ -17,10 +17,10 @@
 #include "base/i18n/time_formatting.h"
 #include "base/logging.h"
 #include "base/strings/utf_string_conversions.h"
-#include "brave/browser/history_embeddings/history_embeddings_service_factory.h"
-#include "brave/components/history_embeddings/content/history_embeddings_service.h"
-#include "brave/components/history_embeddings/core/history_embeddings_features.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/history_embeddings/history_embeddings_service_factory.h"
+#include "crux/components/history_embeddings/content/history_embeddings_service.h"
+#include "crux/components/history_embeddings/core/history_embeddings_features.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/webui/history/history_ui.h"
 #include "components/history_clusters/core/history_clusters_util.h"
@@ -149,28 +149,28 @@ DOCUMENT_USER_DATA_KEY_IMPL(HistoryEmbeddingsPageHandlerFactory);
 }  // namespace history_embeddings
 
 // Forward declared by the chromium_src override of
-// history_ui_platform_handlers_desktop.cc, which builds brave://history's data
+// history_ui_platform_handlers_desktop.cc, which builds crux://history's data
 // source.
-void BravePopulateHistoryEmbeddingsSource(content::WebUI* web_ui,
+void CruxPopulateHistoryEmbeddingsSource(content::WebUI* web_ui,
                                           content::WebUIDataSource* source) {
   source->AddBoolean(
-      "enableBraveHistoryEmbeddings",
+      "enableCruxHistoryEmbeddings",
       !!history_embeddings::HistoryEmbeddingsServiceFactory::GetForProfile(
           Profile::FromWebUI(web_ui)));
   static constexpr webui::LocalizedString kStrings[] = {
-      {"braveHistoryEmbeddingsDisclaimer",
-       IDS_BRAVE_HISTORY_EMBEDDINGS_DISCLAIMER},
-      {"braveHistoryEmbeddingsFooter", IDS_BRAVE_HISTORY_EMBEDDINGS_FOOTER},
-      {"braveHistoryEmbeddingsHeading", IDS_BRAVE_HISTORY_EMBEDDINGS_HEADING},
-      {"braveHistoryEmbeddingsHeadingLoading",
-       IDS_BRAVE_HISTORY_EMBEDDINGS_HEADING_LOADING},
-      {"braveHistoryEmbeddingsMatch",
-       IDS_BRAVE_HISTORY_EMBEDDINGS_MATCH_RESULT},
-      {"braveHistoryEmbeddingsMatches",
-       IDS_BRAVE_HISTORY_EMBEDDINGS_MATCH_RESULTS},
+      {"cruxHistoryEmbeddingsDisclaimer",
+       IDS_CRUX_HISTORY_EMBEDDINGS_DISCLAIMER},
+      {"cruxHistoryEmbeddingsFooter", IDS_CRUX_HISTORY_EMBEDDINGS_FOOTER},
+      {"cruxHistoryEmbeddingsHeading", IDS_CRUX_HISTORY_EMBEDDINGS_HEADING},
+      {"cruxHistoryEmbeddingsHeadingLoading",
+       IDS_CRUX_HISTORY_EMBEDDINGS_HEADING_LOADING},
+      {"cruxHistoryEmbeddingsMatch",
+       IDS_CRUX_HISTORY_EMBEDDINGS_MATCH_RESULT},
+      {"cruxHistoryEmbeddingsMatches",
+       IDS_CRUX_HISTORY_EMBEDDINGS_MATCH_RESULTS},
   };
   source->AddLocalizedStrings(kStrings);
-  source->AddInteger("braveHistoryEmbeddingsSearchMinimumWordCount",
+  source->AddInteger("cruxHistoryEmbeddingsSearchMinimumWordCount",
                      history_embeddings::GetFeatureParameters()
                          .search_query_minimum_word_count);
 }

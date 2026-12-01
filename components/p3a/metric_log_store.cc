@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/p3a/metric_log_store.h"
+#include "crux/components/p3a/metric_log_store.h"
 
 #include <optional>
 #include <string_view>
@@ -17,9 +17,9 @@
 #include "base/notreached.h"
 #include "base/rand_util.h"
 #include "base/strings/string_number_conversions.h"
-#include "brave/components/p3a/metric_log_type.h"
-#include "brave/components/p3a/pref_names.h"
-#include "brave/components/p3a/uploader.h"
+#include "crux/components/p3a/metric_log_type.h"
+#include "crux/components/p3a/pref_names.h"
+#include "crux/components/p3a/uploader.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/pref_service.h"
 #include "components/prefs/scoped_user_pref_update.h"
@@ -41,7 +41,7 @@ void RecordSentAnswersCount(uint64_t answers_count) {
   } else if (10 <= answers_count) {
     answer = 3;
   }
-  UMA_HISTOGRAM_EXACT_LINEAR("Brave.P3A.SentAnswersCount", answer, 3);
+  UMA_HISTOGRAM_EXACT_LINEAR("Crux.P3A.SentAnswersCount", answer, 3);
 }
 
 bool IsMetricCreative(const std::string& histogram_name) {

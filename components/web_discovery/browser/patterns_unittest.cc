@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/web_discovery/browser/patterns.h"
+#include "crux/components/web_discovery/browser/patterns.h"
 
 #include <memory>
 #include <string>
@@ -11,7 +11,7 @@
 #include "base/files/file_path.h"
 #include "base/files/file_util.h"
 #include "base/path_service.h"
-#include "brave/components/constants/brave_paths.h"
+#include "crux/components/constants/crux_paths.h"
 #include "testing/gtest/include/gtest/gtest.h"
 #include "third_party/re2/src/re2/re2.h"
 
@@ -24,7 +24,7 @@ class WebDiscoveryPatternsTest : public testing::Test {
  protected:
   std::unique_ptr<PatternsGroup> LoadAndParsePatterns() {
     base::FilePath data_path =
-        base::PathService::CheckedGet(brave::DIR_TEST_DATA);
+        base::PathService::CheckedGet(crux::DIR_TEST_DATA);
 
     std::string patterns_json;
     bool read_result = base::ReadFileToString(

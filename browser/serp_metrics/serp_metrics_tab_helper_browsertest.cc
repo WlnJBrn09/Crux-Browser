@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/serp_metrics/serp_metrics_tab_helper.h"
+#include "crux/browser/serp_metrics/serp_metrics_tab_helper.h"
 
 #include <memory>
 #include <optional>
@@ -18,13 +18,13 @@
 #include "base/test/bind.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/test/test_future.h"
-#include "brave/browser/serp_metrics/serp_metrics_all_profiles_aggregator.h"
-#include "brave/browser/serp_metrics/serp_metrics_service_factory.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/serp_metrics/serp_metric_type.h"
-#include "brave/components/serp_metrics/serp_metrics.h"
-#include "brave/components/serp_metrics/serp_metrics_feature.h"
-#include "brave/components/serp_metrics/serp_metrics_service.h"
+#include "crux/browser/serp_metrics/serp_metrics_all_profiles_aggregator.h"
+#include "crux/browser/serp_metrics/serp_metrics_service_factory.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/serp_metrics/serp_metric_type.h"
+#include "crux/components/serp_metrics/serp_metrics.h"
+#include "crux/components/serp_metrics/serp_metrics_feature.h"
+#include "crux/components/serp_metrics/serp_metrics_service.h"
 #include "build/build_config.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile.h"
@@ -249,23 +249,23 @@ class SerpMetricsTabHelperTest : public PlatformBrowserTest {
 };
 
 IN_PROC_BROWSER_TEST_F(SerpMetricsTabHelperTest,
-                       RecordBraveSearchEngineResultsPage) {
+                       RecordCruxSearchEngineResultsPage) {
   content::NavigateToURLBlockUntilNavigationsComplete(
       GetWebContents(),
       https_server_->GetURL("search.brave.com", "/search?q=test"),
       /*number_of_navigations=*/1, /*ignore_uncommitted_navigations=*/true);
   EXPECT_EQ(1U,
-            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kBrave));
+            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kCrux));
 }
 
 IN_PROC_BROWSER_TEST_F(SerpMetricsTabHelperTest,
-                       RecordAskBraveSearchEngineResultsPage) {
+                       RecordAskCruxSearchEngineResultsPage) {
   content::NavigateToURLBlockUntilNavigationsComplete(
       GetWebContents(),
       https_server_->GetURL("search.brave.com", "/ask?q=test"),
       /*number_of_navigations=*/1, /*ignore_uncommitted_navigations=*/true);
   EXPECT_EQ(1U,
-            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kBrave));
+            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kCrux));
 }
 
 IN_PROC_BROWSER_TEST_F(SerpMetricsTabHelperTest,
@@ -325,12 +325,12 @@ IN_PROC_BROWSER_TEST_F(SerpMetricsTabHelperTest,
       GetWebContents(), https_server->GetURL("plugh.xyzzy.com", "/thud"),
       /*number_of_navigations=*/1, /*ignore_uncommitted_navigations=*/true);
   ASSERT_EQ(0U,
-            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kBrave));
+            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kCrux));
 
   SimulateClickingAnchorLink();
 
   EXPECT_EQ(1U,
-            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kBrave));
+            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kCrux));
 }
 
 IN_PROC_BROWSER_TEST_F(SerpMetricsTabHelperTest, RecordForHttp4xxResponse) {
@@ -346,7 +346,7 @@ IN_PROC_BROWSER_TEST_F(SerpMetricsTabHelperTest, RecordForHttp4xxResponse) {
       https_server->GetURL("search.brave.com", "/search?q=test"),
       /*number_of_navigations=*/1, /*ignore_uncommitted_navigations=*/true);
   EXPECT_EQ(1U,
-            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kBrave));
+            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kCrux));
 }
 
 IN_PROC_BROWSER_TEST_F(SerpMetricsTabHelperTest, RecordForHttp5xxResponse) {
@@ -371,7 +371,7 @@ IN_PROC_BROWSER_TEST_F(SerpMetricsTabHelperTest, DoNotRecordNonSearchUrl) {
       GetWebContents(), https_server_->GetURL("plugh.xyzzy.com", "/thud"),
       /*number_of_navigations=*/1, /*ignore_uncommitted_navigations=*/true);
   EXPECT_EQ(0U,
-            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kBrave));
+            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kCrux));
   EXPECT_EQ(
       0U, GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kGoogle));
   EXPECT_EQ(0U,
@@ -410,7 +410,7 @@ IN_PROC_BROWSER_TEST_F(SerpMetricsTabHelperTest,
       /*ignore_uncommitted_navigations=*/true);
 
   EXPECT_EQ(1U,
-            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kBrave));
+            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kCrux));
 }
 
 IN_PROC_BROWSER_TEST_F(SerpMetricsTabHelperTest,
@@ -430,7 +430,7 @@ IN_PROC_BROWSER_TEST_F(SerpMetricsTabHelperTest,
       /*ignore_uncommitted_navigations=*/true);
 
   EXPECT_EQ(1U,
-            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kBrave));
+            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kCrux));
 }
 
 IN_PROC_BROWSER_TEST_F(SerpMetricsTabHelperTest,
@@ -446,7 +446,7 @@ IN_PROC_BROWSER_TEST_F(SerpMetricsTabHelperTest,
       /*number_of_navigations=*/1, /*ignore_uncommitted_navigations=*/true);
 
   EXPECT_EQ(1U,
-            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kBrave));
+            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kCrux));
 }
 
 IN_PROC_BROWSER_TEST_F(SerpMetricsTabHelperTest,
@@ -559,7 +559,7 @@ IN_PROC_BROWSER_TEST_F(SerpMetricsTabHelperTest,
       https_server->GetURL("search.brave.com", "/search?q=test"),
       /*number_of_navigations=*/1, /*ignore_uncommitted_navigations=*/true);
   ASSERT_EQ(1U,
-            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kBrave));
+            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kCrux));
 
   Reload();
 
@@ -567,7 +567,7 @@ IN_PROC_BROWSER_TEST_F(SerpMetricsTabHelperTest,
   SimulateClickingAnchorLink();
 
   EXPECT_EQ(3U,
-            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kBrave));
+            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kCrux));
 }
 
 IN_PROC_BROWSER_TEST_F(
@@ -590,7 +590,7 @@ IN_PROC_BROWSER_TEST_F(
       /*number_of_navigations=*/1, /*ignore_uncommitted_navigations=*/true);
 
   EXPECT_EQ(1U,
-            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kBrave));
+            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kCrux));
 }
 
 IN_PROC_BROWSER_TEST_F(SerpMetricsTabHelperTest, RecordBackForwardNavigation) {
@@ -707,7 +707,7 @@ IN_PROC_BROWSER_TEST_F(SerpMetricsTabHelperTest,
       https_server->GetURL("search.brave.com", "/search?q=test"),
       /*number_of_navigations=*/1, /*ignore_uncommitted_navigations=*/true);
   ASSERT_EQ(1U,
-            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kBrave));
+            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kCrux));
 
   ASSERT_TRUE(content::HistoryGoBack(GetWebContents()));
   ASSERT_TRUE(content::HistoryGoForward(GetWebContents()));
@@ -716,7 +716,7 @@ IN_PROC_BROWSER_TEST_F(SerpMetricsTabHelperTest,
   SimulateClickingAnchorLink();
 
   EXPECT_EQ(3U,
-            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kBrave));
+            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kCrux));
 }
 
 IN_PROC_BROWSER_TEST_F(
@@ -742,7 +742,7 @@ IN_PROC_BROWSER_TEST_F(
       /*number_of_navigations=*/1, /*ignore_uncommitted_navigations=*/true);
 
   EXPECT_EQ(1U,
-            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kBrave));
+            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kCrux));
 }
 
 IN_PROC_BROWSER_TEST_F(SerpMetricsTabHelperTest, RecordWithoutUserGesture) {
@@ -765,7 +765,7 @@ IN_PROC_BROWSER_TEST_F(SerpMetricsTabHelperTest,
       https_server_->GetURL("search.brave.com", "/search?q=test"),
       /*number_of_navigations=*/1, /*ignore_uncommitted_navigations=*/true);
   EXPECT_EQ(0U,
-            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kBrave));
+            GetSerpMetrics()->GetSearchCountForTesting(SerpMetricType::kCrux));
 
   content::NavigateToURLBlockUntilNavigationsComplete(
       GetWebContents(),
@@ -876,7 +876,7 @@ IN_PROC_BROWSER_TEST_F(SerpMetricsTabHelperTest, RecordForMultipleProfiles) {
       g_browser_process->local_state(),
       g_browser_process->profile_manager()->GetProfileAttributesStorage());
   EXPECT_EQ(2U, all_profiles_aggregator.GetSearchCountForTesting(
-                    SerpMetricType::kBrave));
+                    SerpMetricType::kCrux));
   EXPECT_EQ(1U, all_profiles_aggregator.GetSearchCountForTesting(
                     SerpMetricType::kGoogle));
   EXPECT_EQ(1U, all_profiles_aggregator.GetSearchCountForTesting(

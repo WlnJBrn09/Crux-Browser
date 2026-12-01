@@ -19,7 +19,7 @@ substitutions:
       class_name: BrowserFrameViewWin
       method_name: FrameTopBorderThickness
 
-  - description: 'Friend BraveBrowserFrameViewWin'
+  - description: 'Friend CruxBrowserFrameViewWin'
     add_friend:
       class_name: BrowserFrameViewWin
-      friend_type: class BraveBrowserFrameViewWin
+      friend_type: class CruxBrowserFrameViewWin

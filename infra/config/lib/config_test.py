@@ -403,14 +403,14 @@ class BuildersRegistryTest(unittest.TestCase):
             },
         )
         builder = self.builders.builder(
-            name='linux-x64-asan-brave',
+            name='linux-x64-asan-crux',
             builder_spec=self._spec(),
             gn_args='asan',
             targets=self._targets(),
         )
-        self.assertEqual(builder.name, 'linux-x64-asan-brave')
+        self.assertEqual(builder.name, 'linux-x64-asan-crux')
         self.assertTrue(
-            self.gn_args.resolve('linux-x64-asan-brave')['gn_args']['is_asan']
+            self.gn_args.resolve('linux-x64-asan-crux')['gn_args']['is_asan']
         )
 
     def test_builder_with_anonymous_gn_args_config(self):
@@ -504,8 +504,8 @@ class BuildersRegistryTest(unittest.TestCase):
 
     def test_defaults_are_applied_and_overridable(self):
         self.builders.defaults.set(
-            builder_group='brave.sanitizers',
-            recipe='brave_builder',
+            builder_group='crux.sanitizers',
+            recipe='crux_builder',
             execution_timeout_mins=270,
             channel='nightly',
             notifies=['browser-sanitizers-bot'],
@@ -521,8 +521,8 @@ class BuildersRegistryTest(unittest.TestCase):
             ),
             targets=self._targets(),
         )
-        self.assertEqual(inherited.builder_group, 'brave.sanitizers')
-        self.assertEqual(inherited.recipe, 'brave_builder')
+        self.assertEqual(inherited.builder_group, 'crux.sanitizers')
+        self.assertEqual(inherited.recipe, 'crux_builder')
         self.assertEqual(inherited.execution_timeout_mins, 270)
         self.assertEqual(inherited.channel, 'nightly')
         self.assertEqual(inherited.notifies, ('browser-sanitizers-bot',))
@@ -540,7 +540,7 @@ class BuildersRegistryTest(unittest.TestCase):
             channel='beta',
             notifies=['browser-bot'],
         )
-        self.assertEqual(overridden.builder_group, 'brave.sanitizers')
+        self.assertEqual(overridden.builder_group, 'crux.sanitizers')
         self.assertEqual(overridden.channel, 'beta')
         self.assertEqual(overridden.notifies, ('browser-bot',))
 
@@ -602,7 +602,7 @@ class BuilderConfigTest(unittest.TestCase):
         self.assertEqual(builder_config.build_config.RELEASE, 'Release')
         self.assertIn('android', builder_config.target_platform.values)
 
-    def test_enums_leave_out_platforms_brave_does_not_build(self):
+    def test_enums_leave_out_platforms_crux_does_not_build(self):
         self.assertNotIn('chromeos', builder_config.target_platform.values)
         self.assertNotIn('fuchsia', builder_config.target_platform.values)
         self.assertNotIn('mips', builder_config.target_arch.values)

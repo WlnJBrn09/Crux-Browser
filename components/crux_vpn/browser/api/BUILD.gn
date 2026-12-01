@@ -1,0 +1,49 @@
+# Copyright (c) 2022 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/crux_vpn/common/buildflags/buildflags.gni")
+
+assert(enable_crux_vpn)
+
+source_set("api") {
+  sources = [
+    "crux_vpn_api_helper.cc",
+    "crux_vpn_api_helper.h",
+    "crux_vpn_api_request.cc",
+    "crux_vpn_api_request.h",
+    "vpn_response_parser.cc",
+    "vpn_response_parser.h",
+  ]
+
+  deps = [
+    "//base",
+    "//crux/components/api_request_helper",
+    "//crux/components/crux_vpn/common",
+    "//crux/components/crux_vpn/common/mojom",
+    "//crux/components/skus/browser",
+    "//components/prefs",
+    "//net/traffic_annotation",
+    "//services/network/public/cpp",
+    "//third_party/icu",
+    "//url",
+  ]
+}
+
+source_set("unit_tests") {
+  testonly = true
+
+  sources = [
+    "crux_vpn_api_helper_unittest.cc",
+    "vpn_response_parser_unittest.cc",
+  ]
+
+  deps = [
+    ":api",
+    "//base",
+    "//base/test:test_support",
+    "//crux/components/crux_vpn/common",
+    "//testing/gtest",
+  ]
+}

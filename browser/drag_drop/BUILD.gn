@@ -5,8 +5,8 @@
 
 source_set("drag_drop") {
   sources = [
-    "brave_drag_drop_image_metadata_stripper.cc",
-    "brave_drag_drop_image_metadata_stripper.h",
+    "crux_drag_drop_image_metadata_stripper.cc",
+    "crux_drag_drop_image_metadata_stripper.h",
   ]
 
   public_deps = [
@@ -17,9 +17,9 @@ source_set("drag_drop") {
   ]
 
   deps = [
-    "//brave/browser/image_metadata_stripper",
-    "//brave/components/image_metadata_stripper",
-    "//brave/components/image_metadata_stripper/common",
+    "//crux/browser/image_metadata_stripper",
+    "//crux/components/image_metadata_stripper",
+    "//crux/components/image_metadata_stripper/common",
     "//components/tabs:public",
     "//content/public/common",
     "//ui/base/clipboard:file_info",
@@ -29,14 +29,14 @@ source_set("drag_drop") {
 source_set("unit_tests") {
   testonly = true
 
-  sources = [ "brave_drag_drop_image_metadata_stripper_unittest.cc" ]
+  sources = [ "crux_drag_drop_image_metadata_stripper_unittest.cc" ]
 
   deps = [
     ":drag_drop",
     "//base",
     "//base/test:test_support",
-    "//brave/browser/image_metadata_stripper",
-    "//brave/components/image_metadata_stripper/common",
+    "//crux/browser/image_metadata_stripper",
+    "//crux/components/image_metadata_stripper/common",
     "//chrome/browser/ui/tabs:tabs_public",
     "//chrome/common:constants",
     "//components/tabs:impl",
@@ -49,5 +49,5 @@ source_set("unit_tests") {
     "//ui/base/clipboard:file_info",
   ]
 
-  data = [ "//brave/test/data/image_metadata_stripper/" ]
+  data = [ "//crux/test/data/image_metadata_stripper/" ]
 }

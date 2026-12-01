@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |
-      Reinstall via `BraveGetUpdateUrl()` instead of Chrome's redirect URL.
+      Reinstall via `CruxGetUpdateUrl()` instead of Chrome's redirect URL.
 
       Patched at the source of `update_url`, not at its use in
       `OnDialogAccepted()`, so that parameter stays in genuine use.
@@ -13,4 +13,4 @@ substitutions:
       re_pattern:
         'auto update_url =
         std::string\(kUpdateBrowserRedirectUrl\)\s*\+\s*GetUpdateUrlChannelSuffix\(chrome::GetChannel\(\)\);'
-      replace: 'auto update_url = BraveGetUpdateUrl().spec();'
+      replace: 'auto update_url = CruxGetUpdateUrl().spec();'

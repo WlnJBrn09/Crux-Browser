@@ -3,14 +3,14 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/views/toolbar/screenshot_button.h"
+#include "crux/browser/ui/views/toolbar/screenshot_button.h"
 
 #include "base/functional/bind.h"
 #include "base/task/single_thread_task_runner.h"
-#include "brave/browser/ui/screenshot/screenshot_controller.h"
-#include "brave/browser/ui/views/toolbar/screenshot_bubble_view.h"
-#include "brave/components/vector_icons/vector_icons.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/ui/screenshot/screenshot_controller.h"
+#include "crux/browser/ui/views/toolbar/screenshot_bubble_view.h"
+#include "crux/components/vector_icons/vector_icons.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "components/tabs/public/tab_interface.h"
 #include "ui/base/l10n/l10n_util.h"
@@ -26,7 +26,7 @@ ScreenshotButton::ScreenshotButton(
       browser_window_interface_(browser_window_interface) {
   SetVectorIcon(kLeoScreenshotIcon);
   SetTooltipText(
-      l10n_util::GetStringUTF16(IDS_BRAVE_SCREENSHOT_TOOLBAR_BUTTON_TOOLTIP));
+      l10n_util::GetStringUTF16(IDS_CRUX_SCREENSHOT_TOOLBAR_BUTTON_TOOLTIP));
 }
 
 ScreenshotButton::~ScreenshotButton() {

@@ -7,14 +7,14 @@
 
 #include "base/notreached.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/ui/browser_commands.h"
-#include "brave/browser/ui/sidebar/sidebar_controller.h"
-#include "brave/browser/ui/sidebar/sidebar_model.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/constants/webui_url_constants.h"
-#include "brave/components/sidebar/browser/sidebar_item.h"
-#include "brave/components/speedreader/common/buildflags/buildflags.h"
-#include "brave/components/tor/buildflags/buildflags.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/browser/ui/sidebar/sidebar_controller.h"
+#include "crux/browser/ui/sidebar/sidebar_model.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/constants/webui_url_constants.h"
+#include "crux/components/sidebar/browser/sidebar_item.h"
+#include "crux/components/speedreader/common/buildflags/buildflags.h"
+#include "crux/components/tor/buildflags/buildflags.h"
 #include "chrome/browser/profiles/profile_window.h"
 #include "chrome/browser/renderer_context_menu/render_view_context_menu_test_util.h"
 #include "chrome/browser/ui/browser_window.h"
@@ -94,7 +94,7 @@ class AIChatProfilesEnabledTest
 #if BUILDFLAG(ENABLE_TOR)
       case ProfileType::kTor: {
         ui_test_utils::BrowserCreatedObserver browser_created_observer;
-        brave::NewOffTheRecordWindowTor(browser());
+        crux::NewOffTheRecordWindowTor(browser());
         return browser_created_observer.Wait();
       }
 #endif
@@ -138,7 +138,7 @@ IN_PROC_BROWSER_TEST_P(AIChatProfilesEnabledTest, Autocomplete) {
   const auto& providers = autocomplete_controller->providers();
   bool is_in_providers =
       std::ranges::any_of(providers, [](const auto& provider) {
-        return provider->type() == AutocompleteProvider::Type::kBraveLeo;
+        return provider->type() == AutocompleteProvider::Type::kCruxLeo;
       });
   if (IsAIChatEnabled()) {
     EXPECT_TRUE(is_in_providers);
@@ -151,7 +151,7 @@ IN_PROC_BROWSER_TEST_P(AIChatProfilesEnabledTest, ContextMenu) {
   content::ContextMenuParams params;
   params.is_editable = false;
   params.page_url = GURL("http://test.page/");
-  params.selection_text = u"brave";
+  params.selection_text = u"crux";
   TestRenderViewContextMenu menu(*web_contents()->GetPrimaryMainFrame(),
                                  params);
   menu.Init();

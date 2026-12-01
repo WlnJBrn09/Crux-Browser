@@ -3,28 +3,28 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_SKUS_RENDERER_SKUS_JS_HANDLER_H_
-#define BRAVE_COMPONENTS_SKUS_RENDERER_SKUS_JS_HANDLER_H_
+#ifndef CRUX_COMPONENTS_SKUS_RENDERER_SKUS_JS_HANDLER_H_
+#define CRUX_COMPONENTS_SKUS_RENDERER_SKUS_JS_HANDLER_H_
 
 #include <memory>
 #include <string>
 
-#include "brave/components/brave_vpn/common/buildflags/buildflags.h"
-#include "brave/components/skus/common/skus_sdk.mojom.h"
+#include "crux/components/crux_vpn/common/buildflags/buildflags.h"
+#include "crux/components/skus/common/skus_sdk.mojom.h"
 #include "content/public/renderer/render_frame.h"
 #include "content/public/renderer/render_frame_observer.h"
 #include "gin/wrappable.h"
 #include "mojo/public/cpp/bindings/remote.h"
 #include "v8/include/v8.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
-#include "brave/components/brave_vpn/common/mojom/brave_vpn.mojom.h"
+#if BUILDFLAG(ENABLE_CRUX_VPN)
+#include "crux/components/crux_vpn/common/mojom/crux_vpn.mojom.h"
 #endif
 
 namespace skus {
 
 // If present, this will inject a few methods (used by SKU SDK)
-// into window.chrome.braveSkus.*
+// into window.chrome.cruxSkus.*
 //
 // This is only intended to be used on account.brave.com and the dev / staging
 // counterparts. The accounts website will use this if present which allows a
@@ -59,7 +59,7 @@ class SkusJSHandler final : public gin::Wrappable<SkusJSHandler>,
       v8::Isolate* isolate) override;
   const gin::WrapperInfo* wrapper_info() const override;
 
-  // window.chrome.braveSkus.refresh_order
+  // window.chrome.cruxSkus.refresh_order
   v8::Local<v8::Promise> RefreshOrder(v8::Isolate* isolate,
                                       std::string order_id);
   void OnRefreshOrder(v8::Global<v8::Promise::Resolver> promise_resolver,
@@ -67,7 +67,7 @@ class SkusJSHandler final : public gin::Wrappable<SkusJSHandler>,
                       v8::Global<v8::Context> context_old,
                       skus::mojom::SkusResultPtr response);
 
-  // window.chrome.braveSkus.fetch_order_credentials
+  // window.chrome.cruxSkus.fetch_order_credentials
   v8::Local<v8::Promise> FetchOrderCredentials(v8::Isolate* isolate,
                                                std::string order_id);
   void OnFetchOrderCredentials(
@@ -76,7 +76,7 @@ class SkusJSHandler final : public gin::Wrappable<SkusJSHandler>,
       v8::Global<v8::Context> context_old,
       skus::mojom::SkusResultPtr response);
 
-  // window.chrome.braveSkus.prepare_credentials_presentation
+  // window.chrome.cruxSkus.prepare_credentials_presentation
   v8::Local<v8::Promise> PrepareCredentialsPresentation(v8::Isolate* isolate,
                                                         std::string domain,
                                                         std::string path);
@@ -86,7 +86,7 @@ class SkusJSHandler final : public gin::Wrappable<SkusJSHandler>,
       v8::Global<v8::Context> context_old,
       skus::mojom::SkusResultPtr response);
 
-  // window.chrome.braveSkus.credential_summary
+  // window.chrome.cruxSkus.credential_summary
   v8::Local<v8::Promise> CredentialSummary(v8::Isolate* isolate,
                                            std::string domain);
   void OnCredentialSummary(const std::string& domain,
@@ -96,11 +96,11 @@ class SkusJSHandler final : public gin::Wrappable<SkusJSHandler>,
                            skus::mojom::SkusResultPtr response);
 
   mojo::Remote<skus::mojom::SkusService> skus_service_;
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
-  mojo::Remote<brave_vpn::mojom::ServiceHandler> vpn_service_;
+#if BUILDFLAG(ENABLE_CRUX_VPN)
+  mojo::Remote<crux_vpn::mojom::ServiceHandler> vpn_service_;
 #endif
 };
 
 }  // namespace skus
 
-#endif  // BRAVE_COMPONENTS_SKUS_RENDERER_SKUS_JS_HANDLER_H_
+#endif  // CRUX_COMPONENTS_SKUS_RENDERER_SKUS_JS_HANDLER_H_

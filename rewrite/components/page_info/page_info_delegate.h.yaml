@@ -5,12 +5,12 @@
 
 substitutions:
   - description: |
-      Add BraveShouldShowPermission to the base PageInfoDelegate interface.
+      Add CruxShouldShowPermission to the base PageInfoDelegate interface.
 
-      Brave needs BraveShouldShowPermission on the base PageInfoDelegate
+      Crux needs CruxShouldShowPermission on the base PageInfoDelegate
       interface so components/page_info/page_info.cc can call it polymorphically
-      for Brave-specific permission checks.
+      for Crux-specific permission checks.
     add_to_public:
       class_name: PageInfoDelegate
       code: |
-        virtual bool BraveShouldShowPermission(ContentSettingsType type) = 0;
+        virtual bool CruxShouldShowPermission(ContentSettingsType type) = 0;

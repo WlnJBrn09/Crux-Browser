@@ -13,7 +13,7 @@ import type { PathMap } from './path-map.ts'
  * current build's gen/ directory (e.g. mojom-generated JS).
  *
  * @param pathMap prepared webpack path aliases
- * @param genPath precompiled brave-core gen dir full path
+ * @param genPath precompiled crux-core gen dir full path
  * @param name name of tsconfig file, e.g. tsconfig-webpack.json
  * @param extendsFrom full path of tsconfig to extend
  * @returns full path to created tsconfig file

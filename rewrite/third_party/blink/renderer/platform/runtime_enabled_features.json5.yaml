@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |-
-      Declare the brave_base_feature_overridden parameter.
+      Declare the crux_base_feature_overridden parameter.
 
       `set_blink_runtime_enabled_feature_state` marks the entries it
       overrides with it, and features_generated.cc.tmpl generates them with
@@ -24,23 +24,23 @@ substitutions:
               default: "enabled_or_overridden",
             },
 
-            // Brave: the base::Feature has a default state Brave overrides at
+            // Crux: the base::Feature has a default state Crux overrides at
             // compile time, so it is reported as overridden and its state is
             // always copied into the flag.
-            brave_base_feature_overridden: {
+            crux_base_feature_overridden: {
               default: false,
               value_type: "bool",
             },
 
   - description: |-
-      Declare the Brave-only IsInTorContext runtime flag.
+      Declare the Crux-only IsInTorContext runtime flag.
     regex:
       re_pattern: '(  data: \[.*)\n  \],\n\}'
       re_flags: [DOTALL]
       replace: |2-
         \1
             {
-              name: "BraveIsInTorContext",
+              name: "CruxIsInTorContext",
               public: true,
               base_feature: "none",
             },
@@ -58,7 +58,7 @@ substitutions:
               status: "stable",
       replace: |2-
               name: "CompositorTimelineTrigger",
-              status: "experimental", // Brave: revert when crbug.com/541924666 is fixed.
+              status: "experimental", // Crux: revert when crbug.com/541924666 is fixed.
 
   # The two following entries are plastered to generate no `base::Feature` at
   # all.
@@ -87,7 +87,7 @@ substitutions:
 
   # These plaster override the `base::Feature` value for the blink runtime
   # features, and with it the runtime flag. Each must be listed in
-  # brave/base/compile_overridden_features.inc. Keep them in alphabetical order.
+  # crux/base/compile_overridden_features.inc. Keep them in alphabetical order.
   - description: "Ship the Decision Model API's base feature disabled."
     set_blink_runtime_enabled_feature_state:
       feature_name: AIDecisionModelAPI

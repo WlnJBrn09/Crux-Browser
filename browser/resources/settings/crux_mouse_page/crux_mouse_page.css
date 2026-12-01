@@ -1,0 +1,35 @@
+/* Copyright (c) 2026 The Crux Browser Authors. All rights reserved.
+   This Source Code Form is subject to the terms of the Mozilla Public
+   License, v. 2.0. If a copy of the MPL was not distributed with this file,
+   You can obtain one at https://mozilla.org/MPL/2.0/. */
+
+/* #css_wrapper_metadata_start
+ * #type=style-lit
+ * #import=//resources/cr_elements/cr_shared_style_lit.css.js
+ * #import=../settings_shared_lit.css.js
+ * #include=cr-shared-style-lit settings-shared-lit
+ * #css_wrapper_metadata_end */
+
+settings-slider {
+  width: 260px;
+}
+
+#keybindings {
+  border-collapse: collapse;
+  margin-block: 4px 12px;
+}
+
+#keybindings td {
+  padding-block: 4px;
+  padding-inline-end: 24px;
+  vertical-align: middle;
+}
+
+kbd {
+  background: var(--leo-color-container-highlight);
+  border: 1px solid var(--leo-color-divider-subtle);
+  border-radius: 4px;
+  font: var(--leo-font-small-regular);
+  font-family: monospace;
+  padding: 1px 5px;
+}

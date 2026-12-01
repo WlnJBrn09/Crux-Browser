@@ -1,0 +1,90 @@
+# Copyright (c) 2019 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//build/config/features.gni")
+
+if (is_android) {
+  import("//build/config/android/rules.gni")
+  import("//third_party/jni_zero/jni_zero.gni")
+}
+
+static_library("browser") {
+  sources = [
+    "crux_referrals_service.cc",
+    "crux_referrals_service.h",
+  ]
+
+  public_deps = [ "//crux/components/crux_referrals/common" ]
+
+  deps = [
+    "//base",
+    "//crux/crux_domains",
+    "//crux/components/crux_stats/browser",
+    "//crux/components/constants",
+    "//crux/components/version_info",
+    "//crux/vendor/crux_base",
+    "//build:blink_buildflags",
+    "//components/prefs",
+    "//components/url_matcher",
+    "//net",
+    "//services/network/public/cpp",
+  ]
+
+  if (use_blink) {
+    deps += [ "//content/public/browser" ]
+  } else {
+    deps += [ "//ios/web/public/thread" ]
+  }
+
+  if (is_mac) {
+    sources += [
+      "file_extended_attribute.cc",
+      "file_extended_attribute.h",
+    ]
+  }
+
+  if (is_android) {
+    sources += [
+      "android_crux_referrer.cc",
+      "android_crux_referrer.h",
+    ]
+
+    deps += [ ":jni_headers" ]
+  }
+}
+
+if (is_android) {
+  generate_jni("jni_headers") {
+    sources = [ "//crux/android/java/org/chromium/chrome/browser/referrer/CruxReferrer.java" ]
+  }
+}
+
+source_set("unit_tests") {
+  testonly = true
+  sources = [ "crux_referrals_service_unittest.cc" ]
+  deps = [
+    ":browser",
+    "//base",
+    "//base/test:test_support",
+    "//crux/components/crux_referrals/common",
+    "//crux/components/constants",
+    "//build:blink_buildflags",
+    "//components/prefs:test_support",
+    "//net",
+    "//services/network:test_support",
+    "//services/network/public/cpp",
+    "//testing/gtest",
+  ]
+
+  if (use_blink) {
+    deps += [ "//content/test:test_support" ]
+  } else {
+    deps += [ "//ios/web/public/test" ]
+  }
+
+  if (is_mac) {
+    sources += [ "file_extended_attribute_unittest.cc" ]
+  }
+}

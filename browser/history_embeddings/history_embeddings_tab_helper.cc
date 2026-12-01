@@ -8,15 +8,15 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#include "brave/browser/history_embeddings/history_embeddings_tab_helper.h"
+#include "crux/browser/history_embeddings/history_embeddings_tab_helper.h"
 
 #include "base/check.h"
 #include "base/functional/bind.h"
 #include "base/functional/callback_helpers.h"
 #include "base/memory/weak_ptr.h"
-#include "brave/browser/history_embeddings/history_embeddings_service_factory.h"
-#include "brave/browser/history_embeddings/history_embeddings_utils.h"
-#include "brave/components/history_embeddings/content/history_embeddings_service.h"
+#include "crux/browser/history_embeddings/history_embeddings_service_factory.h"
+#include "crux/browser/history_embeddings/history_embeddings_utils.h"
+#include "crux/components/history_embeddings/content/history_embeddings_service.h"
 #include "chrome/browser/history/history_service_factory.h"
 #include "chrome/browser/history/history_tab_helper.h"
 #include "chrome/browser/passage_embeddings/passage_embedder_model_observer_factory.h"

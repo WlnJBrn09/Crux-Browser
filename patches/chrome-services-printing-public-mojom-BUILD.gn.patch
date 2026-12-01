@@ -1,12 +1,12 @@
 diff --git a/chrome/services/printing/public/mojom/BUILD.gn b/chrome/services/printing/public/mojom/BUILD.gn
-index 42b0c6205413d5aed27d4e9a00df77cbba381589..e01127d61fb891884fb102585024ae89dbe005fa 100644
+index 42b0c6205413d5aed27d4e9a00df77cbba381589..b5d952a6f18cf06d67f3ad0fa72a3ff3be698154 100644
 --- a/chrome/services/printing/public/mojom/BUILD.gn
 +++ b/chrome/services/printing/public/mojom/BUILD.gn
 @@ -2,6 +2,7 @@
  # Use of this source code is governed by a BSD-style license that can be
  # found in the LICENSE file.
  
-+import("//brave/services/printing/public/mojom/sources.gni")
++import("//crux/services/printing/public/mojom/sources.gni")
  import("//mojo/public/tools/bindings/mojom.gni")
  import("//printing/buildflags/buildflags.gni")
  
@@ -14,7 +14,7 @@ index 42b0c6205413d5aed27d4e9a00df77cbba381589..e01127d61fb891884fb102585024ae89
      "pdf_to_pwg_raster_converter.mojom",
      "printing_service.mojom",
    ]
-+  sources += brave_services_printing_public_mojom_sources
++  sources += crux_services_printing_public_mojom_sources
  
    public_deps = [
      "//mojo/public/mojom/base",
@@ -22,7 +22,7 @@ index 42b0c6205413d5aed27d4e9a00df77cbba381589..e01127d61fb891884fb102585024ae89
      "//ui/gfx/geometry/mojom",
      "//url/mojom:url_mojom_gurl",
    ]
-+  public_deps += brave_services_printing_public_mojom_public_deps
++  public_deps += crux_services_printing_public_mojom_public_deps
  
    enabled_features = []
  

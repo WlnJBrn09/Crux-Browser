@@ -10,7 +10,7 @@ import {
   Alias,
   EmailAliasesServiceInterface,
   DEFAULT_MAX_ALIASES,
-} from 'gen/brave/components/email_aliases/email_aliases.mojom-webui.js'
+} from 'gen/crux/components/email_aliases/email_aliases.mojom-webui.js'
 import { clickLeoButton } from './test_utils'
 
 const MAX_ALIASES = DEFAULT_MAX_ALIASES
@@ -31,16 +31,16 @@ const mockEmailAliasesService: EmailAliasesServiceInterface = {
 }
 
 describe('AliasList', () => {
-  const mockAuthEmail = 'test@brave.com'
+  const mockAuthEmail = 'test@example.com'
 
   const mockAliases: Alias[] = [
     {
-      email: 'test1@brave.com',
+      email: 'test1@example.com',
       note: 'Test Alias 1',
       domains: ['brave.com'],
     },
     {
-      email: 'test2@brave.com',
+      email: 'test2@example.com',
       note: 'Test Alias 2',
       domains: ['brave.com'],
     },
@@ -89,16 +89,16 @@ describe('AliasList', () => {
   it('renders the alias list', async () => {
     renderAliasList()
     await waitForTexts([
-      /test1@brave\.com/,
+      /test1@example\.com/,
       /Test Alias 1/,
-      /test2@brave\.com/,
+      /test2@example\.com/,
       /Test Alias 2/,
     ])
   })
 
   it('disables create button when max aliases reached', () => {
     const maxAliases: Alias[] = Array.from({ length: MAX_ALIASES }, (_, i) => ({
-      email: `alias${i}@brave.com`,
+      email: `alias${i}@example.com`,
       note: `Note ${i}`,
       domains: ['brave.com'],
     }))

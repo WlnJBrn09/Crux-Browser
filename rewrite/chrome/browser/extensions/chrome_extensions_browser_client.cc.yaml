@@ -13,18 +13,18 @@ substitutions:
       function_name: ChromeExtensionsBrowserClient::CreateUpdateClient
       code: |-
         if (base::FeatureList::IsEnabled(
-          extensions_features::kBraveSequentialExtensionsUpdate)) {
+          extensions_features::kCruxSequentialExtensionsUpdate)) {
           return update_client::SequentialUpdateClientFactory(configurator);
         }
 
   - description: |
-      Use a BraveExtensionsAPIClient instead of a ChromeExtensionsAPIClient.
+      Use a CruxExtensionsAPIClient instead of a ChromeExtensionsAPIClient.
     regex:
       pattern: 'ChromeExtensionsAPIClient'
-      replace: 'BraveExtensionsAPIClient'
+      replace: 'CruxExtensionsAPIClient'
 
   - description: |
-      Use a BraveUpdateClientConfig instead of a ChromeUpdateClientConfig.
+      Use a CruxUpdateClientConfig instead of a ChromeUpdateClientConfig.
     regex:
       pattern: 'ChromeUpdateClientConfig'
-      replace: 'BraveUpdateClientConfig'
+      replace: 'CruxUpdateClientConfig'

@@ -5,8 +5,8 @@
 
 #include <string_view>
 
-#include "brave/components/oblivious_http/oblivious_http_chunk_processor.h"
-#include "brave/components/oblivious_http/utils.h"
+#include "crux/components/oblivious_http/oblivious_http_chunk_processor.h"
+#include "crux/components/oblivious_http/utils.h"
 #include "net/base/net_errors.h"
 #include "url/gurl.h"
 
@@ -17,18 +17,18 @@ constexpr std::string_view kChunkedObliviousHttpRequestMimeType =
 
 }  // namespace
 
-// BRAVE_OBLIVIOUS_HTTP_REQUEST_STATE_MEMBERS adds the chunked-OHTTP handler
+// CRUX_OBLIVIOUS_HTTP_REQUEST_STATE_MEMBERS adds the chunked-OHTTP handler
 // field to ObliviousHttpRequestHandler::RequestState.
-#define BRAVE_OBLIVIOUS_HTTP_REQUEST_STATE_MEMBERS \
+#define CRUX_OBLIVIOUS_HTTP_REQUEST_STATE_MEMBERS \
   std::unique_ptr<oblivious_http::ObliviousHttpChunkProcessor> chunk_handler;
 
-// BRAVE_OBLIVIOUS_HTTP_MAYBE_ENCRYPT_AS_CHUNKED runs before non-chunked
+// CRUX_OBLIVIOUS_HTTP_MAYBE_ENCRYPT_AS_CHUNKED runs before non-chunked
 // encryption in ContinueHandlingRequest. When chunking is enabled it delegates
 // key parsing and client creation to ObliviousHttpChunkHandler::Create, then
 // encrypts the request payload via EncryptRequest(). The encrypted blob is
 // stored in a function-local for use in
-// BRAVE_OBLIVIOUS_HTTP_CONTINUE_HANDLING_REQUEST.
-#define BRAVE_OBLIVIOUS_HTTP_MAYBE_ENCRYPT_AS_CHUNKED                       \
+// CRUX_OBLIVIOUS_HTTP_CONTINUE_HANDLING_REQUEST.
+#define CRUX_OBLIVIOUS_HTTP_MAYBE_ENCRYPT_AS_CHUNKED                       \
   std::optional<std::string> chunked_encrypted_blob;                        \
   if (state->request->enable_chunking) {                                    \
     CHECK(state->request->chunk_client);                                    \
@@ -52,13 +52,13 @@ constexpr std::string_view kChunkedObliviousHttpRequestMimeType =
     }                                                                       \
   }
 
-// BRAVE_OBLIVIOUS_HTTP_CONTINUE_HANDLING_REQUEST applies Brave relay headers
+// CRUX_OBLIVIOUS_HTTP_CONTINUE_HANDLING_REQUEST applies Crux relay headers
 // then, when chunking is enabled, handles the full streaming path: creates the
 // loader, attaches the encrypted upload with the chunked MIME type, sets the
 // timeout, calls DownloadAsStream, and returns early so the upstream
 // DownloadToString path is never reached.
-#define BRAVE_OBLIVIOUS_HTTP_CONTINUE_HANDLING_REQUEST                         \
-  oblivious_http::ApplyBraveRelayHeaders(*state->request,                      \
+#define CRUX_OBLIVIOUS_HTTP_CONTINUE_HANDLING_REQUEST                         \
+  oblivious_http::ApplyCruxRelayHeaders(*state->request,                      \
                                          state->request->enable_chunking       \
                                              ? *chunked_encrypted_blob         \
                                              : *maybe_encrypted_blob,          \
@@ -77,12 +77,12 @@ constexpr std::string_view kChunkedObliviousHttpRequestMimeType =
     return;                                                                    \
   }
 
-// BRAVE_OBLIVIOUS_HTTP_MAYBE_NOTIFY_COMPLETE_FROM_CHUNKS runs in
+// CRUX_OBLIVIOUS_HTTP_MAYBE_NOTIFY_COMPLETE_FROM_CHUNKS runs in
 // OnRequestComplete before decryption. When chunking is enabled and the
 // response string is empty (posted by OnChunksDone), we skip decryption and
 // call NotifyComplete directly. A nullopt response falls through to the
 // existing error-extraction path.
-#define BRAVE_OBLIVIOUS_HTTP_MAYBE_NOTIFY_COMPLETE_FROM_CHUNKS    \
+#define CRUX_OBLIVIOUS_HTTP_MAYBE_NOTIFY_COMPLETE_FROM_CHUNKS    \
   if (state->request->enable_chunking) {                          \
     CHECK(response && response->empty());                         \
     NotifyComplete(id, state->chunk_handler->inner_status_code(), \
@@ -92,7 +92,7 @@ constexpr std::string_view kChunkedObliviousHttpRequestMimeType =
 
 #include <services/network/oblivious_http_request_handler.cc>
 
-#undef BRAVE_OBLIVIOUS_HTTP_MAYBE_NOTIFY_COMPLETE_FROM_CHUNKS
-#undef BRAVE_OBLIVIOUS_HTTP_CONTINUE_HANDLING_REQUEST
-#undef BRAVE_OBLIVIOUS_HTTP_MAYBE_ENCRYPT_AS_CHUNKED
-#undef BRAVE_OBLIVIOUS_HTTP_REQUEST_STATE_MEMBERS
+#undef CRUX_OBLIVIOUS_HTTP_MAYBE_NOTIFY_COMPLETE_FROM_CHUNKS
+#undef CRUX_OBLIVIOUS_HTTP_CONTINUE_HANDLING_REQUEST
+#undef CRUX_OBLIVIOUS_HTTP_MAYBE_ENCRYPT_AS_CHUNKED
+#undef CRUX_OBLIVIOUS_HTTP_REQUEST_STATE_MEMBERS

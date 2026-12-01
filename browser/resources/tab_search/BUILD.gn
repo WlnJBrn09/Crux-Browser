@@ -8,13 +8,13 @@ import("//ui/webui/resources/tools/generate_grd.gni")
 import("sources.gni")
 
 generate_grd("static_files") {
-  grd_prefix = "brave_extras"
-  out_grd = brave_tab_search_extras_grdp
-  input_files = brave_tab_search_static_files
+  grd_prefix = "crux_extras"
+  out_grd = crux_tab_search_extras_grdp
+  input_files = crux_tab_search_static_files
   input_files_base_dir = rebase_path(".", "//")
 }
 
 preprocess_if_expr("preprocess") {
   out_folder = "$root_gen_dir/chrome/browser/resources/tab_search/preprocessed"
-  in_files = brave_tab_search_ts_files + brave_tab_search_css_files
+  in_files = crux_tab_search_ts_files + crux_tab_search_css_files
 }

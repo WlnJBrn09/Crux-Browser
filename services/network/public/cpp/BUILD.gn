@@ -5,11 +5,11 @@
 
 component("cpp") {
   visibility = [
-    "//brave/browser:core",
+    "//crux/browser:core",
     "//services/network/public/cpp",
   ]
 
-  output_name = "brave_network_cpp"
+  output_name = "crux_network_cpp"
 
   sources = [
     "system_request_handler.cc",

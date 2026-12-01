@@ -24,7 +24,7 @@ substitutions:
       class_name: VideoOverlayWindowViews
       method_name: IsTrustedForMediaPlayback
 
-  - description: 'Friend BraveVideoOverlayWindowViews'
+  - description: 'Friend CruxVideoOverlayWindowViews'
     add_friend:
       class_name: VideoOverlayWindowViews
-      friend_type: class BraveVideoOverlayWindowViews
+      friend_type: class CruxVideoOverlayWindowViews

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/services/tor/tor_launcher_impl.h"
+#include "crux/components/services/tor/tor_launcher_impl.h"
 
 #include <utility>
 
@@ -12,7 +12,7 @@
 #include "base/files/file_util.h"
 #include "base/process/launch.h"
 #include "base/strings/string_number_conversions.h"
-#include "brave/components/tor/constants.h"
+#include "crux/components/tor/constants.h"
 #include "build/build_config.h"
 
 namespace tor {
@@ -32,7 +32,7 @@ base::FilePath CreateIfNotExists(const base::FilePath& path) {
 
 TorLauncherImpl::TorLauncherImpl(
     mojo::PendingReceiver<mojom::TorLauncher> receiver)
-    : child_monitor_(std::make_unique<brave::ChildProcessMonitor>()),
+    : child_monitor_(std::make_unique<crux::ChildProcessMonitor>()),
       receiver_(this, std::move(receiver)) {
   DCHECK_CALLED_ON_VALID_SEQUENCE(sequence_checker_);
   receiver_.set_disconnect_handler(base::BindOnce(

@@ -5,7 +5,7 @@
 
 #include "third_party/blink/renderer/core/css/media_values.h"
 
-#include "brave/third_party/blink/renderer/core/farbling/brave_session_cache.h"
+#include "crux/third_party/blink/renderer/core/farbling/crux_session_cache.h"
 #include "third_party/blink/renderer/core/frame/local_dom_window.h"
 #include "third_party/blink/renderer/core/frame/screen.h"
 
@@ -13,9 +13,9 @@
   CalculateDeviceWidth(__VA_ARGS__, bool early) {                              \
     ExecutionContext* context = frame->DomWindow()->GetExecutionContext();     \
     auto* top_frame = DynamicTo<LocalFrame>(frame->Top());                     \
-    return top_frame && brave::BlockScreenFingerprinting(context, early)       \
-               ? brave::FarbleInteger(context,                                 \
-                                      brave::FarbleKey::kWindowInnerWidth,     \
+    return top_frame && crux::BlockScreenFingerprinting(context, early)       \
+               ? crux::FarbleInteger(context,                                 \
+                                      crux::FarbleKey::kWindowInnerWidth,     \
                                       CalculateViewportWidth(top_frame), 0, 8) \
                : CalculateDeviceWidth_ChromiumImpl(frame);                     \
   }                                                                            \
@@ -25,9 +25,9 @@
   CalculateDeviceHeight(__VA_ARGS__, bool early) {                         \
     ExecutionContext* context = frame->DomWindow()->GetExecutionContext(); \
     auto* top_frame = DynamicTo<LocalFrame>(frame->Top());                 \
-    return top_frame && brave::BlockScreenFingerprinting(context, early)   \
-               ? brave::FarbleInteger(                                     \
-                     context, brave::FarbleKey::kWindowInnerHeight,        \
+    return top_frame && crux::BlockScreenFingerprinting(context, early)   \
+               ? crux::FarbleInteger(                                     \
+                     context, crux::FarbleKey::kWindowInnerHeight,        \
                      CalculateViewportHeight(top_frame), 0, 8)             \
                : CalculateDeviceHeight_ChromiumImpl(frame);                \
   }                                                                        \

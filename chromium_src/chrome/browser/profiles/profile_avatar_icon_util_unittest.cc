@@ -7,7 +7,7 @@
 
 #include "base/memory/raw_ptr.h"
 #include "base/values.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "build/build_config.h"
 #include "chrome/grit/theme_resources.h"
 #include "chrome/test/base/testing_browser_process.h"
@@ -29,27 +29,27 @@ TEST(ProfileUtilTest, KeepChromiumChoice) {
   EXPECT_EQ(actual, expected);
 }
 
-TEST(ProfileUtilTest, BraveAvatarIconChoices) {
-  // Test that the avatar icon choices presented to the user are brave's.
+TEST(ProfileUtilTest, CruxAvatarIconChoices) {
+  // Test that the avatar icon choices presented to the user are crux's.
   base::ListValue avatars = profiles::GetCustomProfileAvatarIconsAndLabels(0);
 
   const size_t expected_selectable_avatar_count =
-      profiles::kBraveDefaultAvatarIconsCount;
+      profiles::kCruxDefaultAvatarIconsCount;
   const size_t actual_selectable_avatar_count = avatars.size();
 
-  // Avatars are Brave's, not Chromium's
+  // Avatars are Crux's, not Chromium's
   EXPECT_EQ(actual_selectable_avatar_count,
       expected_selectable_avatar_count);
 }
 
 TEST(ProfileUtilTest, RandomIconNeverFirstIcon) {
-  // Test that for Brave, a call to get a random
+  // Test that for Crux, a call to get a random
   // avatar icon will *never* get the placeholder icon.
 
   // Unfortunately this uses an implementation detail that may change,
   // and if so this test will need updating.
   // It checks that the 'ModernAvatarIconStartIndex' is greater than
-  // the placeholder index (which for brave is always the first item).
+  // the placeholder index (which for crux is always the first item).
   size_t placeholder_index = profiles::GetPlaceholderAvatarIndex();
   size_t random_start_index = profiles::GetModernAvatarIconStartIndex();
   EXPECT_GT(random_start_index, placeholder_index);
@@ -83,7 +83,7 @@ class ProfileAvatarSelectorTest : public testing::Test {
 
 TEST_F(ProfileAvatarSelectorTest, ProfileAvatarSelectorPlaceholder) {
   // Test that the default avatar presented to the user in the profile
-  // customiztion UI is Brave's.
+  // customiztion UI is Crux's.
   base::ListValue avatars =
       profiles::GetIconsAndLabelsForProfileAvatarSelector(profile()->GetPath());
   ASSERT_FALSE(avatars.empty());
@@ -95,7 +95,7 @@ TEST_F(ProfileAvatarSelectorTest, ProfileAvatarSelectorPlaceholder) {
 
   const std::string expected_label =
       ui::ResourceBundle::GetSharedInstance().LoadLocalizedResourceString(
-          IDS_BRAVE_AVATAR_LABEL_PLACEHOLDER);
+          IDS_CRUX_AVATAR_LABEL_PLACEHOLDER);
 
   EXPECT_EQ(expected_label, *label);
 }

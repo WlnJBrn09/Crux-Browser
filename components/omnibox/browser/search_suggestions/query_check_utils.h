@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_OMNIBOX_BROWSER_SEARCH_SUGGESTIONS_QUERY_CHECK_UTILS_H_
-#define BRAVE_COMPONENTS_OMNIBOX_BROWSER_SEARCH_SUGGESTIONS_QUERY_CHECK_UTILS_H_
+#ifndef CRUX_COMPONENTS_OMNIBOX_BROWSER_SEARCH_SUGGESTIONS_QUERY_CHECK_UTILS_H_
+#define CRUX_COMPONENTS_OMNIBOX_BROWSER_SEARCH_SUGGESTIONS_QUERY_CHECK_UTILS_H_
 
 #include <string>
 
@@ -19,9 +19,9 @@ bool IsSafeQueryUrl(const std::string& query);
 //
 // Called by `IsSuspiciousQuery` but needs to be public so we can provide local
 // calculations as a fallback when query is flagged as suspicious. For more
-// info, see `BraveSearchProvider::MaybeEvaluateLocally`.
+// info, see `CruxSearchProvider::MaybeEvaluateLocally`.
 bool HasLongNumberInQuery(const std::string& query);
 
 }  // namespace search_suggestions
 
-#endif  // BRAVE_COMPONENTS_OMNIBOX_BROWSER_SEARCH_SUGGESTIONS_QUERY_CHECK_UTILS_H_
+#endif  // CRUX_COMPONENTS_OMNIBOX_BROWSER_SEARCH_SUGGESTIONS_QUERY_CHECK_UTILS_H_

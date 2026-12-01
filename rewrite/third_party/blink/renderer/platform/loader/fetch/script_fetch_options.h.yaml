@@ -14,12 +14,12 @@ substitutions:
     add_to_public:
       class_name: ScriptFetchOptions
       code: |-
-        #if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+        #if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
         void SetDOMNodeId(DOMNodeId dom_node_id);
         DOMNodeId GetDOMNodeId() const;
         void SetParentScriptId(int parent_script_id);
         int GetParentScriptId() const;
-        #endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+        #endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 
   - description: |-
       Store the page graph initiator in the private section.
@@ -33,7 +33,7 @@ substitutions:
       replace: |-
         \1
 
-        #if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+        #if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
           DOMNodeId dom_node_id_ = kInvalidDOMNodeId;
           int parent_script_id_ = 0;
-        #endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)\2
+        #endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)\2

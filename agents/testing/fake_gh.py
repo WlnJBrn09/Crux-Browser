@@ -6,7 +6,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 """A stub `gh` for skill evals — serves canned GitHub data, records mutations.
 
-Brave's `gh`/git-orchestration skills hit real GitHub. Evals must NOT touch
+Crux's `gh`/git-orchestration skills hit real GitHub. Evals must NOT touch
 real state, so the provider puts this stub first on PATH (as an executable
 named `gh`). It reads a canned-data JSON file from $FAKE_GH_DATA and answers the
 read calls that `review-prs` makes, while RECORDING (never performing) any
@@ -150,7 +150,7 @@ def main(argv):
         endpoint = next((a for a in argv[1:] if not a.startswith('-')), '')
         # gh api user --jq .login  (bot identity resolution)
         if endpoint == 'user':
-            login = data.get('bot_username', 'brave-builds')
+            login = data.get('bot_username', 'crux-builds')
             if '--jq' in argv:
                 print(login)
             else:

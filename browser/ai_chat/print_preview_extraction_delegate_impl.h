@@ -3,14 +3,14 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_AI_CHAT_PRINT_PREVIEW_EXTRACTION_DELEGATE_IMPL_H_
-#define BRAVE_BROWSER_AI_CHAT_PRINT_PREVIEW_EXTRACTION_DELEGATE_IMPL_H_
+#ifndef CRUX_BROWSER_AI_CHAT_PRINT_PREVIEW_EXTRACTION_DELEGATE_IMPL_H_
+#define CRUX_BROWSER_AI_CHAT_PRINT_PREVIEW_EXTRACTION_DELEGATE_IMPL_H_
 
 #include <memory>
 
 #include "base/memory/raw_ptr.h"
-#include "brave/browser/screenshot/print_preview_extractor.h"
-#include "brave/components/ai_chat/content/browser/associated_web_contents_content.h"
+#include "crux/browser/screenshot/print_preview_extractor.h"
+#include "crux/components/ai_chat/content/browser/associated_web_contents_content.h"
 #include "printing/buildflags/buildflags.h"
 
 static_assert(BUILDFLAG(ENABLE_PRINT_PREVIEW));
@@ -46,4 +46,4 @@ class PrintPreviewExtractionDelegateImpl
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_BROWSER_AI_CHAT_PRINT_PREVIEW_EXTRACTION_DELEGATE_IMPL_H_
+#endif  // CRUX_BROWSER_AI_CHAT_PRINT_PREVIEW_EXTRACTION_DELEGATE_IMPL_H_

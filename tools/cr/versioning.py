@@ -12,7 +12,7 @@ import re
 
 import repository
 
-# The path to the package.json file in brave-core
+# The path to the package.json file in crux-core
 PACKAGE_FILE = 'package.json'
 
 # The file holding the pinslist timestamp, which every version bump refreshes.
@@ -46,7 +46,7 @@ def load_package_file(branch):
       branch:
         A branch or hash to load the file from.
     """
-    package = repository.brave.read_file(PACKAGE_FILE, commit=branch)
+    package = repository.crux.read_file(PACKAGE_FILE, commit=branch)
     return json.loads(package)
 
 
@@ -131,7 +131,7 @@ class Version:
         if major is not None:
             args.append(f'refs/tags/{major}.*')
         # It doesn't matter which repo we are in when doing this command.
-        output = repository.brave.run_git(*args)
+        output = repository.crux.run_git(*args)
 
         for line in output.splitlines():
             line = line.strip()
@@ -170,11 +170,11 @@ def previous_version_commit(ref: str = 'HEAD', *, major: bool = False) -> str:
     merge-base, so it holds when the base has since been rewritten. On a
     branch with no bump of its own yet, it finds its base's.
     """
-    brave = repository.brave
+    crux = repository.crux
     starting = Version.from_git(ref)
     # `package.json` rather than the pinslist timestamp: a bump made by hand
     # may not refresh the timestamp.
-    bump = brave.last_changed(PACKAGE_FILE, ref)
+    bump = crux.last_changed(PACKAGE_FILE, ref)
     while True:
         before = Version.from_git(f'{bump}~1')
         if major:
@@ -182,8 +182,8 @@ def previous_version_commit(ref: str = 'HEAD', *, major: bool = False) -> str:
         else:
             changed = before != starting
         if changed:
-            return brave.run_git('rev-parse', f'{bump}~1')
-        bump = brave.last_changed(PACKAGE_FILE, f'{bump}~1')
+            return crux.run_git('rev-parse', f'{bump}~1')
+        bump = crux.last_changed(PACKAGE_FILE, f'{bump}~1')
 
 
 def branch_start(ref: str, base: str) -> str:

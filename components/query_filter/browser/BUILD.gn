@@ -17,16 +17,16 @@ static_library("browser") {
 
   public_deps = [
     "//base",
-    "//brave/components/query_filter/common:schema",
+    "//crux/components/query_filter/common:schema",
     "//components/component_updater",
     "//components/update_client",
     "//url",
   ]
 
   deps = [
-    "//brave/components/brave_component_updater/browser:public",
-    "//brave/components/query_filter/common",
-    "//brave/components/query_filter/common/internal",
+    "//crux/components/crux_component_updater/browser:public",
+    "//crux/components/query_filter/common",
+    "//crux/components/query_filter/common/internal",
     "//components/url_pattern_index",
     "//net",
     "//third_party/re2",
@@ -44,8 +44,8 @@ if (use_blink) {
 
     deps = [
       "//base",
-      "//brave/components/brave_shields/core/browser",
-      "//brave/components/query_filter/common",
+      "//crux/components/crux_shields/core/browser",
+      "//crux/components/query_filter/common",
       "//net",
       "//services/network/public/cpp",
       "//url",
@@ -66,10 +66,10 @@ source_set("unit_tests") {
     ":browser",
     "//base",
     "//base/test:test_support",
-    "//brave/components/brave_component_updater/browser:test_support",
-    "//brave/components/query_filter/browser/test_support",
-    "//brave/components/query_filter/common",
-    "//brave/components/query_filter/common/internal:unit_tests",
+    "//crux/components/crux_component_updater/browser:test_support",
+    "//crux/components/query_filter/browser/test_support",
+    "//crux/components/query_filter/common",
+    "//crux/components/query_filter/common/internal:unit_tests",
     "//components/component_updater:test_support",
     "//components/update_client",
     "//testing/gmock",
@@ -81,7 +81,7 @@ source_set("unit_tests") {
     sources += [ "query_filter_throttle_unittest.cc" ]
     deps += [
       ":throttle",
-      "//brave/components/brave_shields/core/browser",
+      "//crux/components/crux_shields/core/browser",
       "//components/content_settings/core/browser",
       "//components/prefs:test_support",
       "//components/sync_preferences:test_support",

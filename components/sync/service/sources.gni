@@ -3,28 +3,28 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/ai_chat/core/common/buildflags/buildflags.gni")
+import("//crux/components/ai_chat/core/common/buildflags/buildflags.gni")
 
-brave_components_sync_driver_sources = [
-  "//brave/components/sync/service/brave_sync_auth_manager.cc",
-  "//brave/components/sync/service/brave_sync_auth_manager.h",
-  "//brave/components/sync/service/brave_sync_service_impl.cc",
-  "//brave/components/sync/service/brave_sync_service_impl.h",
-  "//brave/components/sync/service/brave_sync_stopped_reporter.cc",
-  "//brave/components/sync/service/brave_sync_stopped_reporter.h",
-  "//brave/components/sync/service/sync_service_impl_delegate.h",
+crux_components_sync_driver_sources = [
+  "//crux/components/sync/service/crux_sync_auth_manager.cc",
+  "//crux/components/sync/service/crux_sync_auth_manager.h",
+  "//crux/components/sync/service/crux_sync_service_impl.cc",
+  "//crux/components/sync/service/crux_sync_service_impl.h",
+  "//crux/components/sync/service/crux_sync_stopped_reporter.cc",
+  "//crux/components/sync/service/crux_sync_stopped_reporter.h",
+  "//crux/components/sync/service/sync_service_impl_delegate.h",
 ]
-brave_components_sync_driver_deps = [
-  "//brave/components/ai_chat/core/common/buildflags",
-  "//brave/components/brave_sync",
-  "//brave/components/brave_sync:crypto",
-  "//brave/components/brave_sync:features",
-  "//brave/components/brave_sync:network_time_helper",
-  "//brave/components/brave_sync:prefs",
-  "//brave/components/constants",
+crux_components_sync_driver_deps = [
+  "//crux/components/ai_chat/core/common/buildflags",
+  "//crux/components/crux_sync",
+  "//crux/components/crux_sync:crypto",
+  "//crux/components/crux_sync:features",
+  "//crux/components/crux_sync:network_time_helper",
+  "//crux/components/crux_sync:prefs",
+  "//crux/components/constants",
 ]
 
 if (enable_ai_chat) {
-  brave_components_sync_driver_deps +=
-      [ "//brave/components/ai_chat/core/common" ]
+  crux_components_sync_driver_deps +=
+      [ "//crux/components/ai_chat/core/common" ]
 }

@@ -4,7 +4,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: 'Inject Brave bookmark context menu items for Containers'
+  - description: 'Inject Crux bookmark context menu items for Containers'
     add_before_line:
       line: |-
         if (menu_model->GetCommandIdAt(i) == IDC_BOOKMARK_BAR_SUBMENU) {
@@ -12,7 +12,7 @@ substitutions:
         MaybeAppendContainerSubmenu(i, menu_model, menu_);
 
   - description: |-
-      Rename BookmarkContextMenuController to BraveBookmarkContextMenuController
+      Rename BookmarkContextMenuController to CruxBookmarkContextMenuController
     rename_class:
       class_name: 'BookmarkContextMenuController'
-      rename: 'BraveBookmarkContextMenuController'
+      rename: 'CruxBookmarkContextMenuController'

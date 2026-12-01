@@ -8,7 +8,7 @@ substitutions:
       Route command line PWA launches through the containers storage partition.
 
       WebAppLaunchProcess::Run() navigates a command line launch via
-      Navigate(&nav_params). Redirect that call to the Brave helper, which is
+      Navigate(&nav_params). Redirect that call to the Crux helper, which is
       defined in chromium_src and internally applies the container storage
       partition, so --container / --temporary-container match the normal
       command line tab path.

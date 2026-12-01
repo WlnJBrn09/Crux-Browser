@@ -10,14 +10,14 @@
 #include "base/memory/raw_ptr.h"
 #include "base/scoped_observation.h"
 #include "base/strings/string_number_conversions.h"
-#include "brave/browser/ui/sidebar/sidebar_model.h"
-#include "brave/browser/ui/sidebar/sidebar_service_factory.h"
-#include "brave/browser/ui/sidebar/sidebar_utils.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/brave_origin/buildflags/buildflags.h"
-#include "brave/components/brave_talk/buildflags/buildflags.h"
-#include "brave/components/sidebar/browser/constants.h"
-#include "brave/components/sidebar/browser/sidebar_service.h"
+#include "crux/browser/ui/sidebar/sidebar_model.h"
+#include "crux/browser/ui/sidebar/sidebar_service_factory.h"
+#include "crux/browser/ui/sidebar/sidebar_utils.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/crux_origin/buildflags/buildflags.h"
+#include "crux/components/crux_talk/buildflags/buildflags.h"
+#include "crux/components/sidebar/browser/constants.h"
+#include "crux/components/sidebar/browser/sidebar_service.h"
 #include "chrome/browser/history/history_service_factory.h"
 #include "chrome/common/pref_names.h"
 #include "chrome/test/base/testing_profile.h"
@@ -30,8 +30,8 @@
 #include "ui/views/bubble/bubble_border.h"
 #include "url/gurl.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-#include "brave/components/brave_wallet/common/web_ui_constants.h"
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+#include "crux/components/crux_wallet/common/web_ui_constants.h"
 #endif
 
 using ::testing::Eq;
@@ -110,12 +110,12 @@ TEST_F(SidebarModelTest, ItemsChangedTest) {
   // Add custom items to ensure we have enough items for testing moves.
   // We need at least 4 items to test all the move scenarios.
   SidebarItem new_item = SidebarItem::CreateWebTabItem(
-      GURL("https://www.brave.com/"), u"brave software");
+      GURL("https://www.brave.com/"), u"crux software");
 
   service()->AddItem(new_item);
 
-  // The "brave software" item is at the initial_item_count index.
-  const size_t brave_item_index = initial_item_count;
+  // The "crux software" item is at the initial_item_count index.
+  const size_t crux_item_index = initial_item_count;
 
   // Add more custom items if needed to reach at least 4 items total.
   while (service()->items().size() < 4) {
@@ -129,12 +129,12 @@ TEST_F(SidebarModelTest, ItemsChangedTest) {
   const auto items_count = service()->items().size();
   ASSERT_GE(items_count, 4u) << "Need at least 4 items for move tests";
 
-  // Update the "brave software" item w/ url change.
-  SidebarItemUpdate expected_update{brave_item_index, false, true};
+  // Update the "crux software" item w/ url change.
+  SidebarItemUpdate expected_update{crux_item_index, false, true};
   EXPECT_CALL(observer_, OnItemUpdated(testing::_, expected_update)).Times(1);
   service()->UpdateItem(GURL("https://www.brave.com/"),
-                        GURL("https://brave.com/"), u"brave software",
-                        u"brave software");
+                        GURL("https://brave.com/"), u"crux software",
+                        u"crux software");
   testing::Mock::VerifyAndClearExpectations(&observer_);
 
   // Update the same item w/o url change.
@@ -142,7 +142,7 @@ TEST_F(SidebarModelTest, ItemsChangedTest) {
   expected_update.title_updated = true;
   EXPECT_CALL(observer_, OnItemUpdated(testing::_, expected_update)).Times(1);
   service()->UpdateItem(GURL("https://brave.com/"), GURL("https://brave.com/"),
-                        u"brave software", u"brave");
+                        u"crux software", u"crux");
   testing::Mock::VerifyAndClearExpectations(&observer_);
 
   // Move item at 1 to at index 2.
@@ -194,7 +194,7 @@ TEST_F(SidebarModelTest, ItemsChangedTest) {
   EXPECT_THAT(model()->active_index(), Optional(3u));
 }
 
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
+#if BUILDFLAG(ENABLE_CRUX_TALK)
 TEST_F(SidebarModelTest, CanUseNotAddedBuiltInItemInsteadOfTest) {
   GURL talk("https://talk.brave.com/1Ar1vHfLBWX2sAdi");
   // False because builtin talk item is already added.
@@ -204,27 +204,27 @@ TEST_F(SidebarModelTest, CanUseNotAddedBuiltInItemInsteadOfTest) {
   // instead of adding |talk| url.
   const auto items = service()->items();
   const auto talk_iter =
-      std::ranges::find(items, SidebarItem::BuiltInItemType::kBraveTalk,
+      std::ranges::find(items, SidebarItem::BuiltInItemType::kCruxTalk,
                         &SidebarItem::built_in_item_type);
   ASSERT_NE(talk_iter, items.cend());
   service()->RemoveItemAt(std::distance(items.cbegin(), talk_iter));
   EXPECT_TRUE(HiddenDefaultSidebarItemsContains(service(), talk));
 }
-#endif  // BUILDFLAG(ENABLE_BRAVE_TALK)
+#endif  // BUILDFLAG(ENABLE_CRUX_TALK)
 
 TEST_F(SidebarModelTest, ActiveIndexChangedAfterItemAdded) {
   model()->SetActiveIndex(1);
   EXPECT_THAT(model()->active_index(), Optional(1u));
 
   SidebarItem item_1 = SidebarItem::CreateWebTabItem(
-      GURL("https://www.brave.com/"), u"brave software");
+      GURL("https://www.brave.com/"), u"crux software");
 
   // Check active index is still 1 when new item is added at 2.
   model()->AddItem(item_1, 2, true);
   EXPECT_THAT(model()->active_index(), Optional(1u));
 
   SidebarItem item_2 = SidebarItem::CreateWebTabItem(
-      GURL("https://www.braves.com/"), u"brave software");
+      GURL("https://www.braves.com/"), u"crux software");
 
   // Check active index is changed to 2 when new item is added at 1.
   model()->AddItem(item_2, 1, true);
@@ -238,14 +238,14 @@ TEST_F(SidebarModelTest, TopItemTest) {
   // Leo should be the top item when AI Chat is enabled.
   EXPECT_EQ(first_item.built_in_item_type,
             SidebarItem::BuiltInItemType::kChatUI);
-#elif BUILDFLAG(ENABLE_BRAVE_TALK)
-  // Brave Talk should be the top item when AI Chat is disabled but Talk is
+#elif BUILDFLAG(ENABLE_CRUX_TALK)
+  // Crux Talk should be the top item when AI Chat is disabled but Talk is
   // enabled.
   EXPECT_EQ(first_item.built_in_item_type,
-            SidebarItem::BuiltInItemType::kBraveTalk);
+            SidebarItem::BuiltInItemType::kCruxTalk);
 #else
-  // When AI Chat and Brave Talk are disabled, Bookmarks is first
-  // (Wallet is only shown when brave_wallet::IsAllowed() returns true).
+  // When AI Chat and Crux Talk are disabled, Bookmarks is first
+  // (Wallet is only shown when crux_wallet::IsAllowed() returns true).
   EXPECT_EQ(first_item.built_in_item_type,
             SidebarItem::BuiltInItemType::kBookmarks);
 #endif
@@ -255,7 +255,7 @@ TEST(SidebarUtilTest, SidebarShowOptionsDefaultTest) {
   EXPECT_EQ(SidebarService::ShowSidebarOption::kShowNever,
             GetDefaultShowSidebarOption(version_info::Channel::STABLE));
   constexpr auto kNonStableDefault =
-#if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
+#if BUILDFLAG(IS_CRUX_ORIGIN_BRANDED)
       SidebarService::ShowSidebarOption::kShowNever;
 #else
       SidebarService::ShowSidebarOption::kShowAlways;
@@ -267,22 +267,22 @@ TEST(SidebarUtilTest, SidebarShowOptionsDefaultTest) {
 }
 
 TEST(SidebarUtilTest, ConvertURLToBuiltInItemURLTest) {
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-  EXPECT_EQ(GURL(kBraveTalkURL),
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+  EXPECT_EQ(GURL(kCruxTalkURL),
             ConvertURLToBuiltInItemURL(GURL("https://talk.brave.com")));
-  EXPECT_EQ(GURL(kBraveTalkURL),
+  EXPECT_EQ(GURL(kCruxTalkURL),
             ConvertURLToBuiltInItemURL(
                 GURL("https://talk.brave.com/1Ar1vHfLBWX2sAdi")));
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
   EXPECT_EQ(
-      GURL(kBraveUIWalletPageURL),
+      GURL(kCruxUIWalletPageURL),
       ConvertURLToBuiltInItemURL(GURL("chrome://wallet/crypto/onboarding")));
 #endif
 
   // Not converted for url that doesn't relavant builtin item.
-  GURL brave_com("https://www.brave.com/");
-  EXPECT_EQ(brave_com, ConvertURLToBuiltInItemURL(brave_com));
+  GURL crux_com("https://www.brave.com/");
+  EXPECT_EQ(crux_com, ConvertURLToBuiltInItemURL(crux_com));
 }
 
 TEST(SidebarUtilTest, GetBubbleArrowForSidebarTest) {

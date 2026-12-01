@@ -5,7 +5,7 @@
 
 import '$web-common/strings'
 
-import { AiChatStrings } from 'gen/components/grit/brave_components_webui_strings'
+import { AiChatStrings } from 'gen/components/grit/crux_components_webui_strings'
 
 declare global {
   // Expose the feature's enum set on the global `S` enum

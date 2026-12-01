@@ -7,12 +7,12 @@
 
 #include "base/test/task_environment.h"
 #include "base/time/time.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/serp_metrics/pref_names.h"
-#include "brave/components/serp_metrics/serp_metric_type.h"
-#include "brave/components/serp_metrics/serp_metrics.h"
-#include "brave/components/serp_metrics/test/fake_serp_metrics_time_period_store.h"
-#include "brave/components/serp_metrics/time_period_storage/test/scoped_timezone_for_testing.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/serp_metrics/pref_names.h"
+#include "crux/components/serp_metrics/serp_metric_type.h"
+#include "crux/components/serp_metrics/serp_metrics.h"
+#include "crux/components/serp_metrics/test/fake_serp_metrics_time_period_store.h"
+#include "crux/components/serp_metrics/time_period_storage/test/scoped_timezone_for_testing.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/testing_pref_service.h"
 #include "testing/gtest/include/gtest/gtest.h"
@@ -62,108 +62,108 @@ class SerpMetricsLastReportedAtPrefMigrationTest : public ::testing::Test {
 TEST_F(SerpMetricsLastReportedAtPrefMigrationTest,
        SerpMetricsCountsUsesUTCMidnightOfLegacyLastCheckYMD) {
   // Day 0
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextUTCMidnight();
 
   // Day 1
   // Day 0: Stale (not counted as earlier than legacy last check time)
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   SetLegacyLastCheckYMDPref(base::Time::Now().LocalMidnight());
   AdvanceClockToNextUTCMidnight();
 
   // Day 1: Stale
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextUTCMidnight();
 
   // Day 2: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextUTCMidnight();
 
   // Day 3: Today
   EXPECT_EQ(5U, serp_metrics_->GetSearchCountForStalePeriod());
   EXPECT_EQ(4U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
 }
 
 TEST_F(SerpMetricsLastReportedAtPrefMigrationTest,
        LastCheckedAtPrefTakesPriorityOverLegacyLastCheckYMD) {
   // Day 0: Stale (not counted as earlier than legacy last check time)
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   SetLegacyLastCheckYMDPref(base::Time::Now().LocalMidnight());
   AdvanceClockToNextUTCMidnight();
 
   // Day 1: Stale
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   local_state_.SetTime(prefs::kLastReportedAt, base::Time::Now());
   AdvanceClockToNextUTCMidnight();
 
   // Day 2: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextUTCMidnight();
 
   // Day 3: Today
   EXPECT_EQ(1U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(1U, serp_metrics_->GetSearchCountForStalePeriod());
 }
 
 TEST_F(SerpMetricsLastReportedAtPrefMigrationTest,
        LegacyLastCheckYMDForTodayDropsSearchCountsAsAlreadyReported) {
   // Day 0: Stale
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextUTCMidnight();
 
   // Day 1: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextUTCMidnight();
 
   // Day 2: Today
   SetLegacyLastCheckYMDPref(base::Time::Now());
 
   EXPECT_EQ(0U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(0U, serp_metrics_->GetSearchCountForStalePeriod());
 }
 
 TEST_F(SerpMetricsLastReportedAtPrefMigrationTest,
        LegacyLastCheckYMDForYesterdayYieldsZeroStaleAndFullYesterdayCount) {
   // Day 0: Stale
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextUTCMidnight();
 
   // Day 1: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   SetLegacyLastCheckYMDPref(base::Time::Now().LocalMidnight());
   AdvanceClockToNextUTCMidnight();
 
   // Day 2: Today
   EXPECT_EQ(2U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(0U, serp_metrics_->GetSearchCountForStalePeriod());
 }
 
 TEST_F(SerpMetricsLastReportedAtPrefMigrationTest,
        EmptyLegacyLastCheckYMDAssumesFullTimePeriod) {
   // Day 0: Stale
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextUTCMidnight();
 
   // Day 1: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextUTCMidnight();
 
   // Day 2: Today
   EXPECT_EQ(2U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(1U, serp_metrics_->GetSearchCountForStalePeriod());
 }
 
@@ -172,17 +172,17 @@ TEST_F(SerpMetricsLastReportedAtPrefMigrationTest,
   local_state_.SetString(kLastCheckYMD, "InvalidDate");
 
   // Day 0: Stale
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextUTCMidnight();
 
   // Day 1: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextUTCMidnight();
 
   // Day 2: Today
   EXPECT_EQ(0U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(0U, serp_metrics_->GetSearchCountForStalePeriod());
 }
 
@@ -191,36 +191,36 @@ TEST_F(SerpMetricsLastReportedAtPrefMigrationTest,
   local_state_.SetString(kLastCheckYMD, "InvalidDate");
 
   // Day 0: Stale
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextUTCMidnight();
 
   // Day 1: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   local_state_.SetTime(prefs::kLastReportedAt, base::Time::Now());
   AdvanceClockToNextUTCMidnight();
 
   // Day 2: Today
   EXPECT_EQ(2U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(0U, serp_metrics_->GetSearchCountForStalePeriod());
 }
 
 TEST_F(SerpMetricsLastReportedAtPrefMigrationTest,
        LastReportedAtTakesPriorityOverEmptyLegacyLastCheckYMD) {
   // Day 0: Stale
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   AdvanceClockToNextUTCMidnight();
 
   // Day 1: Yesterday
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
-  serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
+  serp_metrics_->RecordSearch(SerpMetricType::kCrux);
   local_state_.SetTime(prefs::kLastReportedAt, base::Time::Now());
   AdvanceClockToNextUTCMidnight();
 
   // Day 2: Today
   EXPECT_EQ(2U,
-            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kBrave));
+            serp_metrics_->GetSearchCountForYesterday(SerpMetricType::kCrux));
   EXPECT_EQ(0U, serp_metrics_->GetSearchCountForStalePeriod());
 }
 

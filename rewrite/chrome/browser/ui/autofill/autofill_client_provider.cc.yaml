@@ -5,11 +5,11 @@
 
 substitutions:
   - description: |-
-      Route the Android autofill availability query through Brave's jni_zero-generated
-      BraveAutofillClientProviderUtils stub.
+      Route the Android autofill availability query through Crux's jni_zero-generated
+      CruxAutofillClientProviderUtils stub.
 
-      The declaration for the Brave version comes from the chromium_src override's
-      include of the generated Brave JNI header (BraveAutofillClientProviderUtils_jni.h).
+      The declaration for the Crux version comes from the chromium_src override's
+      include of the generated Crux JNI header (CruxAutofillClientProviderUtils_jni.h).
     regex:
       pattern: Java_AutofillClientProviderUtils_getAndroidAutofillFrameworkAvailability
-      replace: Java_BraveAutofillClientProviderUtils_getAndroidAutofillFrameworkAvailability
+      replace: Java_CruxAutofillClientProviderUtils_getAndroidAutofillFrameworkAvailability

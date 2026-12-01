@@ -50,7 +50,7 @@
       "type": "card",
       "user": {
         "id": "f5e37294-68f1-49ae-89e2-b24b64aedd37",
-        "username": "braveintl"
+        "username": "cruxintl"
       }
     },
     "rate": "1",
@@ -61,7 +61,7 @@
       }
     ],
     "type": "card",
-    "username": "braveintl"
+    "username": "cruxintl"
   },
   "destination": {
     "amount": "0.05",
@@ -77,11 +77,11 @@
       "type": "card",
       "user": {
         "id": "f5e37294-68f1-49ae-89e2-b24b64aedd37",
-        "username": "braveintl"
+        "username": "cruxintl"
       }
     },
     "rate": "1",
     "type": "card",
-    "username": "braveintl"
+    "username": "cruxintl"
   }
 }

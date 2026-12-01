@@ -3,19 +3,19 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/serp_metrics/serp_metrics_tab_helper.h"
+#include "crux/browser/serp_metrics/serp_metrics_tab_helper.h"
 
 #include "base/check.h"
 #include "base/check_deref.h"
 #include "base/feature_list.h"
-#include "brave/browser/serp_metrics/serp_metrics_service_factory.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/serp_metrics/serp_classifier.h"
-#include "brave/components/serp_metrics/serp_classifier_utils.h"
-#include "brave/components/serp_metrics/serp_metric_type.h"
-#include "brave/components/serp_metrics/serp_metrics.h"
-#include "brave/components/serp_metrics/serp_metrics_feature.h"
-#include "brave/components/serp_metrics/serp_metrics_service.h"
+#include "crux/browser/serp_metrics/serp_metrics_service_factory.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/serp_metrics/serp_classifier.h"
+#include "crux/components/serp_metrics/serp_classifier_utils.h"
+#include "crux/components/serp_metrics/serp_metric_type.h"
+#include "crux/components/serp_metrics/serp_metrics.h"
+#include "crux/components/serp_metrics/serp_metrics_feature.h"
+#include "crux/components/serp_metrics/serp_metrics_service.h"
 #include "chrome/browser/browser_process.h"
 #include "components/prefs/pref_service.h"
 #include "components/search_engines/search_engine_utils.h"
@@ -102,7 +102,7 @@ void SerpMetricsTabHelper::RecordSearchEngine(
     SearchEngineType search_engine_type) {
   switch (search_engine_type) {
     case SEARCH_ENGINE_BRAVE: {
-      serp_metrics_->RecordSearch(SerpMetricType::kBrave);
+      serp_metrics_->RecordSearch(SerpMetricType::kCrux);
       break;
     }
 

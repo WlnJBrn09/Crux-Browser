@@ -4,20 +4,20 @@
 <translation id="130631256467250065">Vos modifications seront prises en compte au prochain démarrage de l'appareil.</translation>
 <translation id="7989899092388527706">Astuce Crux : enregistrez vos mots de passe</translation>
 <translation id="6451924152958941455">Accédez au
-          menu Brave &gt;
+          menu Crux &gt;
           <ph name="SETTINGS_TITLE"/> 
           &gt;
           <ph name="SYSTEM_TITLE"/> 
           &gt;
           <ph name="PROXIES_TITLE"/> 
           et assurez-vous que vos paramètres sont définis sur "sans proxy" ou "direct".</translation>
-<translation id="7999989146447764333">Les rapports sur les plantages ne sont pas disponibles dans Brave.</translation>
-<translation id="1953231710324290369">Cette page Brave est sécurisée</translation>
+<translation id="6741884143483269665">Les rapports sur les plantages ne sont pas disponibles dans Crux.</translation>
+<translation id="7789543621870597501">Cette page Crux est sécurisée</translation>
 <translation id="6458068234559791074">Crux tente de modifier les paramètres de saisie des modes de paiement.</translation>
-<translation id="4847979153841887006">Logo Brave</translation>
+<translation id="2675416125127422741">Logo Crux</translation>
 <translation id="8963517180757193837">Astuce Crux : navigation sécurisée avec protection renforcée</translation>
 <translation id="854886415241484411">Crux essaie de modifier les modes de paiement.</translation>
-<translation id="7932149101545999102">Brave fonctionne grâce au projet Open Source <ph name="BEGIN_LINK_CHROMIUM"/>Brave<ph name="END_LINK_CHROMIUM"/> et à <ph name="BEGIN_LINK_OSS"/>d'autres logiciels libres<ph name="END_LINK_OSS"/>.</translation>
+<translation id="6045465797545094106">Crux fonctionne grâce au projet Open Source <ph name="BEGIN_LINK_CHROMIUM"/>Crux<ph name="END_LINK_CHROMIUM"/> et à <ph name="BEGIN_LINK_OSS"/>d'autres logiciels libres<ph name="END_LINK_OSS"/>.</translation>
 <translation id="4908110646649947266">Cette page a été bloquée par Crux</translation>
 <translation id="2517102480066817692">Autorisez Crux à accéder au réseau depuis les paramètres du pare-feu ou
         de l'antivirus.</translation>
@@ -31,11 +31,11 @@
           &gt; Réseau et Internet &gt; Proxy,
           puis désélectionnez "Détecter automatiquement les paramètres".</translation>
 <translation id="5148704806740709456">Ces pages sont destinées aux développeurs Crux, et il est possible qu'elles ne fassent pas l'objet d'une maintenance ni de tests actifs. Pour les activer, accédez à <ph name="BEGIN_LINK"/>chrome://chrome-urls<ph name="LINK_END"/>, cliquez sur le bouton pour activer les pages de débogage, puis accédez à nouveau à cette page.</translation>
-<translation id="2765022094254723779">Brave fonctionne également grâce à d'autres <ph name="BEGIN_LINK_OSS"/>logiciels Open Source<ph name="END_LINK_OSS"/>.</translation>
-<translation id="9156965752763025780">Vos modifications seront prises en compte au prochain redémarrage de Brave.</translation>
+<translation id="7599896929638141383">Crux fonctionne également grâce à d'autres <ph name="BEGIN_LINK_OSS"/>logiciels Open Source<ph name="END_LINK_OSS"/>.</translation>
+<translation id="9156965752763025780">Vos modifications seront prises en compte au prochain redémarrage de Crux.</translation>
 <translation id="22397090332129629">Crux a besoin d'accéder au Bluetooth pour continuer 
  l'association. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK"/></translation>
-<translation id="6477625882876869143">Brave fonctionne grâce au projet Open Source <ph name="BEGIN_LINK_CHROMIUM"/>Brave<ph name="END_LINK_CHROMIUM"/>.</translation>
+<translation id="958962979613024378">Crux fonctionne grâce au projet Open Source <ph name="BEGIN_LINK_CHROMIUM"/>Crux<ph name="END_LINK_CHROMIUM"/>.</translation>
 <translation id="3030372426400920695">Accédez
           au menu Crux &gt;
           <ph name="SETTINGS_TITLE"/>
@@ -44,7 +44,7 @@
           puis désélectionnez "<ph name="NO_PREFETCH_DESCRIPTION"/>".
           Si le problème persiste, nous vous conseillons de
           réactiver cette option pour des performances optimales.</translation>
-<translation id="4159376633403260073">Cette page Brave for Testing est sécurisée</translation>
-<translation id="88187049159266777">Brave n'a pas été arrêté correctement.</translation>
+<translation id="4159376633403260073">Cette page Crux for Testing est sécurisée</translation>
+<translation id="4803460065263142199">Crux n'a pas été arrêté correctement.</translation>
 <translation id="8646367710398206124">Astuce Crux : recherchez avec Lens</translation>
 </translationbundle>

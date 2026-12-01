@@ -100,39 +100,39 @@ generated_types("generated_api_types") {
 
   deps = [ "//base" ]
 
-  root_namespace = "brave_account::%(namespace)s"
+  root_namespace = "crux_account::%(namespace)s"
 }
 ```
 
-Then define the endpoint in a header file using `BraveEndpoint<>`.
+Then define the endpoint in a header file using `CruxEndpoint<>`.
 
 `login_init.h`:
 
 ```cpp
-namespace brave_account::endpoints {
+namespace crux_account::endpoints {
 
-using LoginInit = BraveEndpoint<
+using LoginInit = CruxEndpoint<
     "accounts.bsg",         // service domain prefix
     "/v2/auth/login/init",  // URL path
     Post<LoginInitRequestBody>,
     Response<LoginInitSuccessBody, LoginInitErrorBody>>;
 
-}  // namespace brave_account::endpoints
+}  // namespace crux_account::endpoints
 ```
 
-The `BraveEndpoint<>` `template` simplifies defining endpoints for Brave
-services. It uses `brave_domains::GetServicesDomain()` under the hood to
+The `CruxEndpoint<>` `template` simplifies defining endpoints for Crux
+services. It uses `crux_domains::GetServicesDomain()` under the hood to
 automatically resolve the service domain to the correct environment. It lives in
-its own `//brave/components/endpoint_client:brave_endpoint` target, so only
-endpoints that use it depend on `//brave/brave_domains`.
+its own `//crux/components/endpoint_client:crux_endpoint` target, so only
+endpoints that use it depend on `//crux/crux_domains`.
 
 Non-official builds resolve to staging, so that local testing never writes to
 production. Official builds always resolve to production. Either way, the
 environment can be overridden per service domain prefix with
 `--env-<prefix>={dev,staging,prod}`, or globally with
-`--brave-services-env={dev,staging,prod}`.
+`--crux-services-env={dev,staging,prod}`.
 
-For non-Brave services, you can define an endpoint manually:
+For non-Crux services, you can define an endpoint manually:
 
 ```cpp
 struct MyEndpoint {
@@ -312,7 +312,7 @@ In tests, construct and configure a `network::TestURLLoaderFactory` and pass it
 to `Send<>()` directly.
 
 Helpers for registering typed mock responses are available in
-`//brave/components/endpoint_client:test_support`.
+`//crux/components/endpoint_client:test_support`.
 
 This allows you to simulate transport errors, HTTP failures, and both
 success/error bodies without introducing additional mock layers.
@@ -386,4 +386,4 @@ The `Client<>` API surface and behavioral semantics are intentionally
 constrained, with ongoing plans to extend its capabilities as needed.
 
 To keep the design coherent, please discuss proposed changes before opening pull
-requests against `//brave/components/endpoint_client`.
+requests against `//crux/components/endpoint_client`.

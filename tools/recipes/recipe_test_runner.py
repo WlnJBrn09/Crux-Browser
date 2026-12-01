@@ -2,7 +2,7 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Simulation-test runner for Brave recipes (`engine.py test run|train`).
+"""Simulation-test runner for Crux recipes (`engine.py test run|train`).
 
 Discovers every testable recipe -- those under `recipes/` and the module
 example/test recipes under `recipe_modules/<mod>/{examples,tests}/` that define
@@ -521,7 +521,7 @@ def _report(
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
-        prog='engine.py test', description='Run Brave recipe simulation tests.'
+        prog='engine.py test', description='Run Crux recipe simulation tests.'
     )
     parser.add_argument(
         'subcommand',

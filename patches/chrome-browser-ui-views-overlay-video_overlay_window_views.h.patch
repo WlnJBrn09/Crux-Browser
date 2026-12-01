@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/overlay/video_overlay_window_views.h b/chrome/browser/ui/views/overlay/video_overlay_window_views.h
-index 222a5167b5e719403268e672372acd809a043263..81a0f1b16c37c73192ff2fa4c60da86a4d32c490 100644
+index 222a5167b5e719403268e672372acd809a043263..956040c031cfac0d696b044a20dbfd90be7f95f4 100644
 --- a/chrome/browser/ui/views/overlay/video_overlay_window_views.h
 +++ b/chrome/browser/ui/views/overlay/video_overlay_window_views.h
 @@ -146,7 +146,7 @@ class VideoOverlayWindowViews : public content::VideoOverlayWindow,
@@ -24,7 +24,7 @@ index 222a5167b5e719403268e672372acd809a043263..81a0f1b16c37c73192ff2fa4c60da86a
        content::VideoPictureInPictureWindowController* controller);
  
   private:
-+  friend class BraveVideoOverlayWindowViews;
++  friend class CruxVideoOverlayWindowViews;
    friend class VideoPictureInPictureWindowControllerBrowserTest;
  
    // Return the work area for the nearest display the widget is on.

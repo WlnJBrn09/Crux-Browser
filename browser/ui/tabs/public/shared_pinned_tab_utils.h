@@ -3,18 +3,18 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_TABS_PUBLIC_SHARED_PINNED_TAB_UTILS_H_
-#define BRAVE_BROWSER_UI_TABS_PUBLIC_SHARED_PINNED_TAB_UTILS_H_
+#ifndef CRUX_BROWSER_UI_TABS_PUBLIC_SHARED_PINNED_TAB_UTILS_H_
+#define CRUX_BROWSER_UI_TABS_PUBLIC_SHARED_PINNED_TAB_UTILS_H_
 
 class BrowserWindowInterface;
 
-namespace brave_tabs {
+namespace crux_tabs {
 
 // Called after a tab of `browser` closes. When only shared pinned tabs remain
 // and the profile has another window, closes `browser` without asking, as its
 // shared pinned tabs also live in the other window.
 void MaybeCloseWindowWithOnlySharedPinnedTabs(BrowserWindowInterface* browser);
 
-}  // namespace brave_tabs
+}  // namespace crux_tabs
 
-#endif  // BRAVE_BROWSER_UI_TABS_PUBLIC_SHARED_PINNED_TAB_UTILS_H_
+#endif  // CRUX_BROWSER_UI_TABS_PUBLIC_SHARED_PINNED_TAB_UTILS_H_

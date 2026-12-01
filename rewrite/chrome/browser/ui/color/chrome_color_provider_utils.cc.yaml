@@ -7,10 +7,10 @@ substitutions:
   - description: |-
       Never apply upstream's Material color overrides.
 
-      Brave installs its own Material-based colors, so upstream's
+      Crux installs its own Material-based colors, so upstream's
       ShouldApplyChromeMaterialOverrides() decision must be false for every
       key; otherwise the upstream Material mixers would apply their overrides
-      on top of Brave's colors.
+      on top of Crux's colors.
     preempt_function_impl:
       function_name: ShouldApplyChromeMaterialOverrides
       return_if: '(true)'

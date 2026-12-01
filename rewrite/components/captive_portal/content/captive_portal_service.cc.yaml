@@ -7,7 +7,7 @@ substitutions:
   - description: |
       Keep captive portal detection enabled regardless of settings.
 
-      Brave does not enable resolve_errors_with_web_service_ by default,
+      Crux does not enable resolve_errors_with_web_service_ by default,
       which would otherwise leave captive portal detection permanently
       disabled; enabled_ should depend only on the testing state.
     regex:

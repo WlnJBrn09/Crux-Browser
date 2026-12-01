@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_API_REQUEST_HELPER_MOCK_API_REQUEST_HELPER_H_
-#define BRAVE_COMPONENTS_API_REQUEST_HELPER_MOCK_API_REQUEST_HELPER_H_
+#ifndef CRUX_COMPONENTS_API_REQUEST_HELPER_MOCK_API_REQUEST_HELPER_H_
+#define CRUX_COMPONENTS_API_REQUEST_HELPER_MOCK_API_REQUEST_HELPER_H_
 
 #include <string>
 
 #include "base/containers/flat_map.h"
 #include "base/memory/scoped_refptr.h"
-#include "brave/components/api_request_helper/api_request_helper.h"
+#include "crux/components/api_request_helper/api_request_helper.h"
 #include "net/traffic_annotation/network_traffic_annotation.h"
 #include "testing/gmock/include/gmock/gmock.h"
 
@@ -57,4 +57,4 @@ class MockAPIRequestHelper : public APIRequestHelper {
 
 }  // namespace api_request_helper
 
-#endif  // BRAVE_COMPONENTS_API_REQUEST_HELPER_MOCK_API_REQUEST_HELPER_H_
+#endif  // CRUX_COMPONENTS_API_REQUEST_HELPER_MOCK_API_REQUEST_HELPER_H_

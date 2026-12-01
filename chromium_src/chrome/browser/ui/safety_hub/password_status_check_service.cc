@@ -5,9 +5,9 @@
 
 #include "chrome/browser/ui/safety_hub/password_status_check_service.h"
 
-// We hide the password card in brave://settings/safetyCheck, so we don't want
+// We hide the password card in crux://settings/safetyCheck, so we don't want
 // to return recommendations that involve that card
-#define BRAVE_PASSWORD_STATUS_CHECK_SERVICE_GET_PASSWORD_CARD_DATA   \
+#define CRUX_PASSWORD_STATUS_CHECK_SERVICE_GET_PASSWORD_CARD_DATA   \
   base::DictValue dict;                                              \
   dict.Set(safety_hub::kCardStateKey,                                \
            static_cast<int>(safety_hub::SafetyHubCardState::kSafe)); \
@@ -15,4 +15,4 @@
 
 #include <chrome/browser/ui/safety_hub/password_status_check_service.cc>
 
-#undef BRAVE_PASSWORD_STATUS_CHECK_SERVICE_GET_PASSWORD_CARD_DATA
+#undef CRUX_PASSWORD_STATUS_CHECK_SERVICE_GET_PASSWORD_CARD_DATA

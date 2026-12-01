@@ -6,7 +6,7 @@
 // If tab's web contents is not active(not foremost), it should be
 // treated as hidden. This situation can happen from inactive split tab.
 // Otherwise, dialog could be launched from inactive split tab.
-#define BRAVE_TAB_MODAL_DIALOG_MANAGER_ON_VISIBILITY_CHANGED \
+#define CRUX_TAB_MODAL_DIALOG_MANAGER_ON_VISIBILITY_CHANGED \
   if (visibility != content::Visibility::HIDDEN &&           \
       !delegate_->IsWebContentsForemost()) {                 \
     visibility = content::Visibility::HIDDEN;                \
@@ -14,7 +14,7 @@
 
 #include <components/javascript_dialogs/tab_modal_dialog_manager.cc>
 
-#undef BRAVE_TAB_MODAL_DIALOG_MANAGER_ON_VISIBILITY_CHANGED
+#undef CRUX_TAB_MODAL_DIALOG_MANAGER_ON_VISIBILITY_CHANGED
 
 namespace javascript_dialogs {
 

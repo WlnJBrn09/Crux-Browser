@@ -5,7 +5,7 @@
 
 #include "chrome/browser/ui/views/extensions/extensions_menu_view.h"
 
-#include "brave/browser/ui/views/extensions/brave_extension_menu_item_view.h"
+#include "crux/browser/ui/views/extensions/crux_extension_menu_item_view.h"
 #include "chrome/browser/ui/views/extensions/extensions_menu_item_view.h"
 
 #include <chrome/browser/ui/views/extensions/extensions_menu_view.cc>

@@ -5,9 +5,9 @@
 
 substitutions:
   - description: |-
-      Drop the extended locales Brave does not ship
+      Drop the extended locales Crux does not ship
 
       Subtracted before `inputs` is derived from the list.
     add_before_line:
       line: inputs = process_file_template(
-      code: '  _locales -= brave_extended_locales_exclusions'
+      code: '  _locales -= crux_extended_locales_exclusions'

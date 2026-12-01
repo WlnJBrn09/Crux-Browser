@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/request_otr/browser/request_otr_component_installer.h"
+#include "crux/components/request_otr/browser/request_otr_component_installer.h"
 
 #include <string>
 
 #include "base/command_line.h"
 #include "base/task/thread_pool.h"
-#include "brave/components/brave_component_updater/browser/dat_file_util.h"
-#include "brave/components/brave_component_updater/browser/local_data_files_service.h"
+#include "crux/components/crux_component_updater/browser/dat_file_util.h"
+#include "crux/components/crux_component_updater/browser/local_data_files_service.h"
 
-using brave_component_updater::LocalDataFilesObserver;
-using brave_component_updater::LocalDataFilesService;
+using crux_component_updater::LocalDataFilesObserver;
+using crux_component_updater::LocalDataFilesService;
 
 namespace request_otr {
 
@@ -29,7 +29,7 @@ void RequestOTRComponentInstallerPolicy::LoadDirectlyFromResourcePath() {
       resource_dir_.AppendASCII(kRequestOTRConfigFile);
   base::ThreadPool::PostTaskAndReplyWithResult(
       FROM_HERE, {base::MayBlock()},
-      base::BindOnce(&brave_component_updater::GetDATFileAsString,
+      base::BindOnce(&crux_component_updater::GetDATFileAsString,
                      dat_file_path),
       base::BindOnce(&RequestOTRComponentInstallerPolicy::OnDATFileDataReady,
                      weak_factory_.GetWeakPtr()));

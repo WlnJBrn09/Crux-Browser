@@ -187,7 +187,7 @@
 <translation id="1128591060186966949">Muokkaa hakukonetta</translation>
 <translation id="1129348283834595293">Cyberpunk</translation>
 <translation id="1129420403709586868">katsella puhelimesi kuvia ja mediaa</translation>
-<translation id="3124093716955985063">Kysy Bravelta tästä kuvasta</translation>
+<translation id="3124093716955985063">Kysy Cruxlta tästä kuvasta</translation>
 <translation id="1129850422003387628">Sovellusvalinnat</translation>
 <translation id="1130116586186908674">Luo jaettu näkymä</translation>
 <translation id="1130589222747246278"><ph name="WINDOW_TITLE"/> – kuuluu ryhmään: <ph name="GROUP_NAME"/></translation>
@@ -225,7 +225,7 @@
 <translation id="2677077244135067027">Cruxn Lisäsuojaus-ohjelma</translation>
 <translation id="1153802775114315167">Aloita laajennusten käyttö</translation>
 <translation id="1155816283571436363">Yhdistetään puhelimeen</translation>
-<translation id="3265387852639842086">Sulje Brave Haun sivupaneeli</translation>
+<translation id="3265387852639842086">Sulje Crux Haun sivupaneeli</translation>
 <translation id="1158080958325422608">Muuta isoiksi kirjaimiksi</translation>
 <translation id="1313576820583665285">Gemini in Crux</translation>
 <translation id="1159879754517035595">Muokkaa laajennusasetuksia</translation>
@@ -243,7 +243,7 @@
 <translation id="1167008614036441342">Kortti poistettu, koska et ole vähään aikaan käyttänyt sitä</translation>
 <translation id="1168020859489941584">Avautuu ajassa <ph name="TIME_REMAINING"/>...</translation>
 <translation id="1168704243733734901">Viimeaikainen AI-teema <ph name="INDEX"/> / <ph name="SUBJECT"/>, tyyli: <ph name="STYLE"/>, tunnelma: <ph name="MOOD"/></translation>
-<translation id="3650394793235683541">Kysy Bravelta edellisestä sivusta</translation>
+<translation id="3650394793235683541">Kysy Cruxlta edellisestä sivusta</translation>
 <translation id="116896278675803795">Vaihda kieli automaattisesti vastaamaan valittua sisältöä</translation>
 <translation id="1169496364218149825">{NUM_SITES,plural, =1{1 sivuston tarkistus valmis}other{{NUM_SITES} sivuston tarkistus valmis}}</translation>
 <translation id="1171515578268894665"><ph name="ORIGIN"/> haluaa yhdistää HID-laitteeseen</translation>
@@ -252,7 +252,7 @@
 <translation id="1173332155861271669">Passpoint-palveluntarjoajan tiedot</translation>
 <translation id="1173894706177603556">Muuta nimeä</translation>
 <translation id="1174073918202301297">Pikanäppäin lisätty</translation>
-<translation id="4720923867206970346">Yhteytesi on aina suojattu, ellei Brave ilmoita toisin</translation>
+<translation id="4720923867206970346">Yhteytesi on aina suojattu, ellei Crux ilmoita toisin</translation>
 <translation id="5406524350816866271">Siirry Cruxen</translation>
 <translation id="1175131936083782305">Järjestelmänvalvoja on poistanut tämän ominaisuuden käytöstä.</translation>
 <translation id="1175277108283187866">Siirry sivustolle tai aloita haku osoitepalkista</translation>
@@ -264,7 +264,7 @@
 <translation id="1177548198167638471">Älä kysy uudelleen</translation>
 <translation id="1177863135347784049">Muokattu</translation>
 <translation id="1178093605842850860">Tämän sivuston lukeminen ja muuttaminen sallittu</translation>
-<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Välilehdet jaetaan, jotta saat relevantimpia vastauksia.<ph name="END_BOLD"/> Brave käyttää avoimen välilehden sisältöä ja URL-osoitetta, kun aloitat uuden keskustelun. Voit muuttaa asetusta milloin tahansa.</translation>
+<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Välilehdet jaetaan, jotta saat relevantimpia vastauksia.<ph name="END_BOLD"/> Crux käyttää avoimen välilehden sisältöä ja URL-osoitetta, kun aloitat uuden keskustelun. Voit muuttaa asetusta milloin tahansa.</translation>
 <translation id="1178581264944972037">Tauko</translation>
 <translation id="117916940443676133">Suojausavaintasi ei ole suojattu PIN-koodilla. Luo PIN-koodi, jotta voit ylläpitää kirjautumisdataa.</translation>
 <translation id="1179400851034021914">IBAN on virheellinen</translation>
@@ -381,7 +381,7 @@
 <translation id="1264781984427545059">{NUM_SITES,plural, =1{Löytyi 1 sivusto, joka lähetti paljon ilmoituksia}other{Löytyi {NUM_SITES} sivustoa, jotka lähettivät paljon ilmoituksia}}</translation>
 <translation id="1264956950255940376">Siristä vasenta silmää</translation>
 <translation id="1265094893042958831">Luodaan ehdotuksia tälle sivulle…</translation>
-<translation id="1220306721041152328">Sovelluksesi ja asetuksesi synkronoidaan kaikilla ChromeOS Flex ‑laitteilla, joilla olet kirjautuneena Brave-tilillesi. Näet selaimen synkronointiasetukset <ph name="LINK_BEGIN"/>Braven asetuksista<ph name="LINK_END"/>.</translation>
+<translation id="1220306721041152328">Sovelluksesi ja asetuksesi synkronoidaan kaikilla ChromeOS Flex ‑laitteilla, joilla olet kirjautuneena Crux-tilillesi. Näet selaimen synkronointiasetukset <ph name="LINK_BEGIN"/>Cruxn asetuksista<ph name="LINK_END"/>.</translation>
 <translation id="1267081565119405990">Kun olet ottanut kuvakaappauksen tai hakenut näytöltä, näytä lisätoimintoja, kuten Lisää kalenteriin ja Luo Google Docs.</translation>
 <translation id="126710816202626562">Käännöksen kieli:</translation>
 <translation id="1267649802567297774">Luotu kuva <ph name="INDEX"/> / <ph name="SUBJECT"/>, tyyli: <ph name="STYLE"/>, tunnelma: <ph name="MOOD"/></translation>
@@ -507,7 +507,7 @@
 <translation id="1378613616312864539"><ph name="NAME"/> hallinnoi tätä asetusta.</translation>
 <translation id="1378715594598306389">Katso lisää välilehtiä</translation>
 <translation id="1380028686461971526">Yhdistä verkkoon automaattisesti</translation>
-<translation id="3390076845266164299">Puhe (<ph name="LANGUAGE"/>) lähetetään Bravelle käsiteltäväksi</translation>
+<translation id="3390076845266164299">Puhe (<ph name="LANGUAGE"/>) lähetetään Cruxlle käsiteltäväksi</translation>
 <translation id="138181280295369883">Kirjaudu sisään, niin voit käyttää esimerkiksi tallennettuja tietoja kaikilla laitteilla</translation>
 <translation id="1382174183118245544">Credit-korttien numerot</translation>
 <translation id="1383065744946263511">Kiinnitä yläpalkkiin</translation>
@@ -515,7 +515,7 @@
 <translation id="1383597849754832576">Puhetiedostoja ei voi ladata. Yritä myöhemmin uudelleen.</translation>
 <translation id="1383861834909034572">Avautuu, kun valmis</translation>
 <translation id="1383876407941801731">Haku</translation>
-<translation id="6782559435608225642">Tarjoa Brave Kääntäjää muunkielisillä sivustoilla</translation>
+<translation id="8524475968826094866">Tarjoa Crux Kääntäjää muunkielisillä sivustoilla</translation>
 <translation id="1384959399684842514">Lataus keskeytettiin.</translation>
 <translation id="1386966479075994683">Laajenna välilehdet</translation>
 <translation id="1388253969141979417">Mikrofonin käyttö sallittu</translation>
@@ -677,7 +677,7 @@
 <translation id="151501797353681931">Tuotu Safarista</translation>
 <translation id="2105853210427947841">Laita Crux-selaimen synkronointiasetukset päälle, jotta voit striimata koodin avulla</translation>
 <translation id="1521442365706402292">Hallinnoi varmenteita</translation>
-<translation id="1521655867290435174">Brave Sheets</translation>
+<translation id="1521655867290435174">Crux Sheets</translation>
 <translation id="1521933835545997395">Yhdistetty Android-puhelimeen</translation>
 <translation id="1523279371236772909">Nähty viimeisen kuukauden aikana</translation>
 <translation id="1523978563989812243">Tekstistä puheeksi ‑moottorit</translation>
@@ -698,7 +698,7 @@
 <translation id="1535753739390684432">Kuuntele tietty teksti ääneen luettuna. Valitse ensin Teksti puhuttuna ‐kuvake näytön alareunasta ja korosta sitten tekstiä.</translation>
 <translation id="1536754031901697553">Katkaistaan yhteyttä...</translation>
 <translation id="1536883206862903762">Tämä poistaa laajennukset käytöstä ja palauttaa asetuksesi turvallisiin oletusasetuksiin. Välilehdet, tiedostot ja evästeet säilytetään. <ph name="LINK_BEGIN"/>Lue lisää<ph name="LINK_END"/></translation>
-<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Välilehdet jaetaan, jotta saat relevantimpia vastauksia.<ph name="END_BOLD_1"/> Brave käyttää avoimen välilehden sisältöä ja URL-osoitetta, kun aloitat uuden keskustelun. Voit muuttaa asetusta milloin tahansa. <ph name="BEGIN_BOLD_2"/>Organisaation data pysyy yksityisenä ja suojattuna.<ph name="END_BOLD_2"/> Sitä ei käytetä generatiivisten tekoälymallien parantamiseen.</translation>
+<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Välilehdet jaetaan, jotta saat relevantimpia vastauksia.<ph name="END_BOLD_1"/> Crux käyttää avoimen välilehden sisältöä ja URL-osoitetta, kun aloitat uuden keskustelun. Voit muuttaa asetusta milloin tahansa. <ph name="BEGIN_BOLD_2"/>Organisaation data pysyy yksityisenä ja suojattuna.<ph name="END_BOLD_2"/> Sitä ei käytetä generatiivisten tekoälymallien parantamiseen.</translation>
 <translation id="1537254971476575106">Koko näytön suurennus</translation>
 <translation id="1538808328818992871">Salasanassa on oltava vähintään <ph name="MIN_LENGTH"/> merkkiä</translation>
 <translation id="1539248305642687917">Älä salli sivustojen ohittaa näppäimistösyöttöä</translation>
@@ -867,7 +867,7 @@
 <translation id="165448107578581061">Gemini suorittaa tehtävääsi…</translation>
 <translation id="1654580009054503925">Pyyntöjen näyttäminen kielletty</translation>
 <translation id="1656528038316521561">Taustan läpinäkyvyys</translation>
-<translation id="4711067597921221305">Auta parantamaan tuotetta <ph name="PRODUCT_NAME"/> lähettämällä automaattisesti käyttötilastoja ja virheraportteja Bravelle.</translation>
+<translation id="4711067597921221305">Auta parantamaan tuotetta <ph name="PRODUCT_NAME"/> lähettämällä automaattisesti käyttötilastoja ja virheraportteja Cruxlle.</translation>
 <translation id="1657937299377480641">Pyydä vanhemmalta lupaa, jotta voit kirjautua uudelleen ja päästä käsiksi oppimateriaaliin.</translation>
 <translation id="1658424621194652532">Tämä sivu käyttää mikrofoniasi.</translation>
 <translation id="1660405268563702784">Päivitys saatavilla: <ph name="APP_NAME"/></translation>
@@ -1001,7 +1001,7 @@
 <translation id="1763808908432309942">Avautuu uuteen välilehteen</translation>
 <translation id="1764226536771329714">beta</translation>
 <translation id="1766575458646819543">Poistuttiin koko näytön tilasta</translation>
-<translation id="2780099046045177382">Tallenna salasanat turvallisesti Brave-tilillesi, niin et joudu koskaan enää kirjoittamaan niitä.</translation>
+<translation id="2780099046045177382">Tallenna salasanat turvallisesti Crux-tilillesi, niin et joudu koskaan enää kirjoittamaan niitä.</translation>
 <translation id="1767043563165955993">Käytä Android-sovelluksissa</translation>
 <translation id="1767508543310534319">Välimerkkien puhuminen</translation>
 <translation id="1768212860412467516">Lähetä palautetta kokeilusta (<ph name="EXPERIMENT_NAME"/>)</translation>
@@ -1174,7 +1174,7 @@
 <translation id="1892453608039100484">1. Klikkaa <ph name="BUTTON_LABEL"/> alta
 2. Klikkaa Windowsin asetuksista <ph name="BUTTON_2"/></translation>
 <translation id="1895658205118569222">Sulkeminen</translation>
-<translation id="1896353439080510710">Keskustelut tarkastetaan ja niitä käytetään Braven tekoälyn kehittämiseen. Gemini on tekoäly ja voi tehdä virheitä. Voit <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>ylläpitää toimintaa<ph name="END_LINK_MANAGE_ACTIVITY"/>, mukaan lukien sijaintitietoja. <ph name="BEGIN_LINK_LEARN_MORE"/>Lue lisää vaihtoehdoista<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="1896353439080510710">Keskustelut tarkastetaan ja niitä käytetään Cruxn tekoälyn kehittämiseen. Gemini on tekoäly ja voi tehdä virheitä. Voit <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>ylläpitää toimintaa<ph name="END_LINK_MANAGE_ACTIVITY"/>, mukaan lukien sijaintitietoja. <ph name="BEGIN_LINK_LEARN_MORE"/>Lue lisää vaihtoehdoista<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="1897120393475391208">Käytä vahvaa salasanaa</translation>
 <translation id="1897860317037652061">Skannaus epäonnistui</translation>
 <translation id="1898804291554630487">Kysy tästä sivusta</translation>
@@ -1215,7 +1215,7 @@
 <translation id="192494336144674234">Avaa sovelluksessa</translation>
 <translation id="1925017091976104802">Liitä painamalla <ph name="MODIFIER_KEY_DESCRIPTION"/></translation>
 <translation id="1925021887439448749">Lisää muokattu verkko-osoite</translation>
-<translation id="8049922435917813862">Brave-sovellusten vanhoja versioita ei voi avata Windows-laitteilla joulukuun 2022 jälkeen. Voit tarkistaa, onko uutta versiota saatavilla.</translation>
+<translation id="8049922435917813862">Crux-sovellusten vanhoja versioita ei voi avata Windows-laitteilla joulukuun 2022 jälkeen. Voit tarkistaa, onko uutta versiota saatavilla.</translation>
 <translation id="1925907592956229423">Eikö se toiminut?</translation>
 <translation id="1926339101652878330">Näitä asetuksia hallinnoidaan yrityskäytännön mukaisesti. Kysy lisätietoja järjestelmänvalvojaltasi.</translation>
 <translation id="1926887872692564784">Kohdistin</translation>
@@ -1264,7 +1264,7 @@
 <translation id="1956167375087861299">Tunnisteiden käyttö ei ole sallittua suojatun sisällön toistamisessa</translation>
 <translation id="1956390763342388273">Kaikki tämän polun (<ph name="FOLDER_PATH"/>) tiedostot ladataan sivustoon. Tee tämä vain luotettavien sivustojen kohdalla.</translation>
 <translation id="1956890443345590119">{NUM_EXTENSIONS,plural, =1{1 laajennus tarkastettu}other{{NUM_EXTENSIONS} laajennusta tarkastettu}}</translation>
-<translation id="2359369082067086431">Kysy Bravelta edellisestä välilehdestä</translation>
+<translation id="2359369082067086431">Kysy Cruxlta edellisestä välilehdestä</translation>
 <translation id="1959421829481337178">Lisää operaattorilta saamasi aktivointikoodi.</translation>
 <translation id="1960211333621141174">Kallio</translation>
 <translation id="1962356719152496092">Muokkaa pikanäppäintä täällä</translation>
@@ -1358,7 +1358,7 @@
 <translation id="2031487800375552010">Taitojen avulla voit helposti käyttää kehotteita uudelleen toistuvissa tehtävissä</translation>
 <translation id="2031914984822377766">Lisää <ph name="LINK_BEGIN"/>sivustojen ensisijaiset kielet<ph name="LINK_END"/>. Käännöksiin käytetään listan ensimmäistä kieltä.</translation>
 <translation id="2034346955588403444">Lisää muu Wi-Fi-verkko</translation>
-<translation id="2037445849770872822">Tälle Brave-tilille on määritetty valvonta. Jos haluat määrittää lisää lapsilukkoja, valitse Jatka.
+<translation id="2037445849770872822">Tälle Crux-tilille on määritetty valvonta. Jos haluat määrittää lisää lapsilukkoja, valitse Jatka.
 
 Muussa tapauksessa kirjaudu ulos nyt, jotta tilin muutokset näkyvät laitteella.
 
@@ -1478,7 +1478,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="2139919072249842737">Määritä‑painike</translation>
 <translation id="2140788884185208305">Akun toiminta</translation>
 <translation id="2142328300403846845">Avaa linkki käyttäjänä</translation>
-<translation id="7156117418108654782">Laita <ph name="LINK1_BEGIN"/>Cruxn synkronointi<ph name="LINK1_END"/> päälle, jos haluat katsella viimeaikaisia Crux-välilehtiä. <ph name="LINK2_BEGIN"/>Lue lisää<ph name="LINK2_END"/></translation>
+<translation id="9115204715486011718">Laita <ph name="LINK1_BEGIN"/>Cruxn synkronointi<ph name="LINK1_END"/> päälle, jos haluat katsella viimeaikaisia Crux-välilehtiä. <ph name="LINK2_BEGIN"/>Lue lisää<ph name="LINK2_END"/></translation>
 <translation id="2142826581348795579">Välilehtiryhmän tarkennus lopetettu</translation>
 <translation id="2143089736086572103">Näkyy joillekin yhteystiedoille</translation>
 <translation id="2143765403545170146">Näytä työkalupalkki aina koko näytön tilassa</translation>
@@ -1492,7 +1492,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="2146263598007866206">Sivustot voivat ladata toisiinsa liittyviä tiedostoja automaattisesti yhdessä säästääkseen aikaa</translation>
 <translation id="2147218225094845757">Piilota sivupaneeli</translation>
 <translation id="2147282432401652483">komento</translation>
-<translation id="2147402320887035428">Tämä tiedosto saattaa olla haittaohjelma.<ph name="LINE_BREAK"/>Braven selaussuoja tarkistaa, onko tiedosto vaarallinen – tarkistuksessa kuluu yleensä muutama sekunti.</translation>
+<translation id="2147402320887035428">Tämä tiedosto saattaa olla haittaohjelma.<ph name="LINE_BREAK"/>Cruxn selaussuoja tarkistaa, onko tiedosto vaarallinen – tarkistuksessa kuluu yleensä muutama sekunti.</translation>
 <translation id="2147584561902725329">Viimeisin toistuvan tehtävän suoritus:</translation>
 <translation id="2148212683005708350"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="MODIFIER_THREE"/> + <ph name="KEY"/></translation>
 <translation id="2148219725039824548">Virhe jaon käyttöönotossa. Kyseistä jakoa ei löytynyt verkosta.</translation>
@@ -1770,7 +1770,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="2359345697448000899">Hallinnoi laajennuksiasi valitsemalla Työkalut-valikosta Laajennukset.</translation>
 <translation id="2359808026110333948">Jatka</translation>
 <translation id="2360047907847684514">Selaimen tehostaminen laajennuksilla ja teemoilla</translation>
-<translation id="5184079355364489096">Saat yhteenvedon sivusta, samantyyppisiä hakuja ja muita hyödyllisiä tietoja sivusta, kun valitset yläpalkista Brave Haun sivupaneelin</translation>
+<translation id="5184079355364489096">Saat yhteenvedon sivusta, samantyyppisiä hakuja ja muita hyödyllisiä tietoja sivusta, kun valitset yläpalkista Crux Haun sivupaneelin</translation>
 <translation id="236117173274098341">Optimoi</translation>
 <translation id="2361340419970998028">Lähetetään palautetta…</translation>
 <translation id="236141728043665931">Estä aina mikrofonin käyttö</translation>
@@ -1888,7 +1888,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="2457246892030921239"><ph name="APP_NAME"/> pyytää lupaa kopioida tiedostoja tallennusvälineeltä <ph name="VOLUME_NAME"/>.</translation>
 <translation id="2457842160081795172">Nyt <ph name="CHANNEL_NAME"/>-kanavalla</translation>
 <translation id="2458379781610688953">Päivitä tili, <ph name="EMAIL"/></translation>
-<translation id="5926798067502023280">Välilehdet jaetaan, jotta saat relevantimpia vastauksia. Brave käyttää avoimen välilehden sisältöä ja URL-osoitetta, kun aloitat uuden keskustelun. Voit muuttaa asetusta milloin tahansa. Organisaation data pysyy yksityisenä ja suojattuna. Sitä ei käytetä generatiivisten tekoälymallien parantamiseen.</translation>
+<translation id="5926798067502023280">Välilehdet jaetaan, jotta saat relevantimpia vastauksia. Crux käyttää avoimen välilehden sisältöä ja URL-osoitetta, kun aloitat uuden keskustelun. Voit muuttaa asetusta milloin tahansa. Organisaation data pysyy yksityisenä ja suojattuna. Sitä ei käytetä generatiivisten tekoälymallien parantamiseen.</translation>
 <translation id="2459703812219683497">Aktivointikoodi havaittu</translation>
 <translation id="2459706890611560967">Jatka välilehden striimausta: <ph name="DEVICE_NAME"/></translation>
 <translation id="245979889539926662">Jaa kuvakaappaus</translation>
@@ -2194,7 +2194,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="2682498795777673382">Päivitys vanhemmalta</translation>
 <translation id="2683638487103917598">Kansio lajiteltu</translation>
 <translation id="2685193395980129388">Sallittu: <ph name="PERMISSION_DETAILS"/></translation>
-<translation id="4772325112693163883">Sinun ei tarvitse muistaa tätä salasanaa. Se tallennetaan Braven Salasanojen ylläpitoon sähköpostiosoitteella <ph name="ACCOUNT"/>.</translation>
+<translation id="4772325112693163883">Sinun ei tarvitse muistaa tätä salasanaa. Se tallennetaan Cruxn Salasanojen ylläpitoon sähköpostiosoitteella <ph name="ACCOUNT"/>.</translation>
 <translation id="2690024944919328218">Näytä kieliasetukset</translation>
 <translation id="2691385045260836588">Malli</translation>
 <translation id="2692503699962701720">Muuta äänenkorkeutta, kun ääneen luetaan elementtityyppejä ja muotoiltua tekstiä</translation>
@@ -2333,7 +2333,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="2776560192867872731">Vaihda laitteen nimeksi <ph name="DEVICE_NAME"/></translation>
 <translation id="2777525873368474674">Liitä linkki kuvaan</translation>
 <translation id="2777815813197804919">{NUM_SITES,plural, =1{Löytyi 1 sivusto, joka lähetti paljon ilmoituksia}other{Löytyi {NUM_SITES} sivustoa, jotka lähettivät paljon ilmoituksia}}</translation>
-<translation id="2778471504622896352">Etäsovellusten lisääminen Brave-käyttöjärjestelmän käynnistysohjelmaan</translation>
+<translation id="2778471504622896352">Etäsovellusten lisääminen Crux-käyttöjärjestelmän käynnistysohjelmaan</translation>
 <translation id="2244577023215169995">Jos haluat käyttää historiaa muilta laitteilta, synkronoi historia. Voit lopettaa synkronoinnin milloin tahansa asetuksista. Crux voi personoida Hakua ja muita palveluita historiasi perusteella.</translation>
 <translation id="2781459437789641557"><ph name="ATTRIBUTION_LINE_1"/>, <ph name="ATTRIBUTION_LINE_2"/></translation>
 <translation id="2781692009645368755">Google Pay</translation>
@@ -2347,7 +2347,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="2789486458103222910">OK</translation>
 <translation id="2790112944253231361">Muutti tätä välilehteä</translation>
 <translation id="2791529110887957050">Poista Linux</translation>
-<translation id="3807389006914195744">Laita Cruxn synkronointi päälle, jotta voit nähdä viimeaikaiset Crux-välilehdet puhelimellasi</translation>
+<translation id="6247637977456292120">Laita Cruxn synkronointi päälle, jotta voit nähdä viimeaikaiset Crux-välilehdet puhelimellasi</translation>
 <translation id="2792697226874849938">Rajoituskuva</translation>
 <translation id="2794522004398861033">Yhdistä Wi-Fi- tai Ethernet-verkkoon, niin voit ottaa eSIMin käyttöön</translation>
 <translation id="2794977172822818797">Lisää nykyiset sivustot</translation>
@@ -2380,7 +2380,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="2811205483104563968">Tilit</translation>
 <translation id="2813094189969465044">Lapsilukko</translation>
 <translation id="2814489978934728345">Pysäytä tämän sivun lataus</translation>
-<translation id="2576226373705473566">Jos haluat tallentaa salasanoja Brave-tilillesi, ota synkronointi käyttöön.</translation>
+<translation id="2576226373705473566">Jos haluat tallentaa salasanoja Crux-tilillesi, ota synkronointi käyttöön.</translation>
 <translation id="281678554528702272">Huom. Yrityskäytännöt tai tehokkaat APIt voivat ohittaa nämä sivuston pääsyoikeusasetukset.</translation>
 <translation id="2817435998497102771">Aseta taustakuva ja tyyli</translation>
 <translation id="2817861546829549432">Do Not Track -toiminnon käyttöönotto tarkoittaa sitä, että selausliikenteeseesi sisällytetään pyyntö. Sen vaikutus riippuu siitä, vastaako verkkosivu pyyntöön ja miten pyyntöä tulkitaan. Jotkin verkkosivut voivat vastata tähän pyyntöön esimerkiksi niin, että ne näyttävät sinulle mainoksia, jotka eivät perustu muihin verkkosivuihin, joilla olet vieraillut. Monet verkkosivustot keräävät ja käyttävät silti edelleen selaustietojasi esimerkiksi parantaakseen turvallisuutta, tarjotakseen verkkosivustossaan sisältöä, palveluita, mainoksia ja suosituksia sekä luodakseen raportointitilastoja.</translation>
@@ -2458,7 +2458,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="2873956234023215251">Sovellusta ei voi asentaa. Jotain meni pieleen.</translation>
 <translation id="2874939134665556319">Edellinen kappale</translation>
 <translation id="8838970305210595370">(Cruxn virhesivut)</translation>
-<translation id="2876369937070532032">Lähettää joidenkin avattujen sivujen URL-osoitteet Bravelle, kun turvallisuutesi on vaarassa</translation>
+<translation id="2876369937070532032">Lähettää joidenkin avattujen sivujen URL-osoitteet Cruxlle, kun turvallisuutesi on vaarassa</translation>
 <translation id="2876484123356705658">Valitse aikaväli</translation>
 <translation id="2876556152483133018">Sivustohaku</translation>
 <translation id="2877467134191447552">Voit lisätä muita tilejä, jotta pääset sivustoille ja sovelluksiin.</translation>
@@ -2547,7 +2547,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="2946119680249604491">Lisää yhteys</translation>
 <translation id="2946190589196900944">Näytön rajat</translation>
 <translation id="2946640296642327832">Ota Bluetooth käyttöön</translation>
-<translation id="1130593361639324030">Sinun on voitava kirjautua Braveen, jotta voit jakaa välilehtiryhmiä tai liittyä niihin</translation>
+<translation id="1130593361639324030">Sinun on voitava kirjautua Cruxen, jotta voit jakaa välilehtiryhmiä tai liittyä niihin</translation>
 <translation id="2947605845283690091">Verkon selaamisen pitäisi käydä nopeasti. Käytä nyt hetki <ph name="BEGIN_LINK"/>laajennusten tarkistamiseen<ph name="END_LINK"/>.</translation>
 <translation id="2948287943780377675">{FILE_COUNT,plural, =1{Pudota tiedosto tähän}other{Pudota tiedostot tähän}}</translation>
 <translation id="2948300991547862301">Siirry kohtaan <ph name="PAGE_TITLE"/></translation>
@@ -2559,7 +2559,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="2957987442574819977">Odottamattomia tuloksia Geminiltä</translation>
 <translation id="2958721676848865875">Varoitus: pakattu laajennus</translation>
 <translation id="2959127025785722291">Jotain meni pieleen. Tarkistusta ei voitu suorittaa loppuun. Yritä uudelleen.</translation>
-<translation id="2959474507964749987">Salattu tiedosto saattaa olla virus tai haittaohjelma.<ph name="LINE_BREAK"/>Voit tarkistaa, onko se vaarallinen, lähettämällä tiedoston ja salasanan Braven selaussuojalle. Tarkastuksessa menee yleensä muutama sekunti.<ph name="LINE_BREAK"/>Lisää tiedoston salasana tarkastusta varten.</translation>
+<translation id="2959474507964749987">Salattu tiedosto saattaa olla virus tai haittaohjelma.<ph name="LINE_BREAK"/>Voit tarkistaa, onko se vaarallinen, lähettämällä tiedoston ja salasanan Cruxn selaussuojalle. Tarkastuksessa menee yleensä muutama sekunti.<ph name="LINE_BREAK"/>Lisää tiedoston salasana tarkastusta varten.</translation>
 <translation id="2960942820860729477">Päivittymistiheys</translation>
 <translation id="2960950037335552881">Skannaa tämä puhelimella, niin saat esimerkiksi kirjanmerkit ja salasanat käyttöösi missä tahansa</translation>
 <translation id="2961040541145689181">Uusi chat</translation>
@@ -2589,7 +2589,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="2979893796619951531">Poissulje sivusto</translation>
 <translation id="2981113813906970160">Näytä suuri hiiren osoitin</translation>
 <translation id="2981728693230031897">Tee yhteenveto tästä sivusta Geminillä</translation>
-<translation id="2796865350547626179">Kysy tekoälyltä ‑tila Brave Haussa</translation>
+<translation id="3534754793500896704">Kysy tekoälyltä ‑tila Crux Haussa</translation>
 <translation id="2983373101216420412">Kotelon akun varaustaso <ph name="PERCENTAGE"/> %.</translation>
 <translation id="2983818520079887040">Asetukset...</translation>
 <translation id="2984727013951557074">Tiedostoa synkronoidaan edelleen Driveen.</translation>
@@ -2614,7 +2614,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="2995472388018163047">{NUM_GROUPS,plural, =1{Säilytä ryhmä, niin voit lisätä siihen välilehtiä myöhemmin, tai poistu ryhmästä, jos et enää halua käyttää sitä}other{Säilytä ryhmät, niin voit lisätä niihin välilehtiä myöhemmin, tai poistu niistä, jos et enää halua käyttää niitä}}</translation>
 <translation id="2984373571523149149">Lue lisää tekoälyn vaikutuksesta käyttökokemukseen ja Cruxn tarjoamista asetuksista</translation>
 <translation id="2996108796702395498">Laitteesi sarjanumero on <ph name="SERIAL_NUMBER"/>. Numeroa voi käyttää palvelun aktivointiin.</translation>
-<translation id="2996286169319737844">Data salataan Brave-salasanallasi. Tämä ei koske Google Payhin tallennettuja maksutapoja tai osoitteita.</translation>
+<translation id="2996286169319737844">Data salataan Crux-salasanallasi. Tämä ei koske Google Payhin tallennettuja maksutapoja tai osoitteita.</translation>
 <translation id="2996722619877761919">Käännä pitkän reunan ympäri</translation>
 <translation id="2998267783395280091">Verkko löydetty</translation>
 <translation id="3000378525979847272">Sallittu: <ph name="PERMISSION_1"/>, <ph name="PERMISSION_2"/></translation>
@@ -2680,7 +2680,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="3032204772252313646">Automaattiset tekstitykset</translation>
 <translation id="3032272345862007156">Viimeaikainen AI-teema <ph name="INDEX"/></translation>
 <translation id="3033167916029856961">Älä häiritse ‑tila käytössä</translation>
-<translation id="2503604114553969437">Brave Haku Bravessa</translation>
+<translation id="2503604114553969437">Crux Haku Cruxssa</translation>
 <translation id="3036546437875325427">Ota Flash käyttöön</translation>
 <translation id="3036602651971781493">Sivustot voivat käyttää sisällönsuojauspalvelua tekijänoikeudella suojatun sisällön toistamiseen tai tarkistaa, mitä selainta käytät</translation>
 <translation id="3036907164806060573">Uni</translation>
@@ -2715,7 +2715,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="3060694926634506594">Taidot</translation>
 <translation id="3060952009917586498">Vaihda laitteen kieltä. Nykyinen kieli on <ph name="LANGUAGE"/>.</translation>
 <translation id="3060987956645097882">Puhelimeesi ei voitu muodostaa yhteyttä. Varmista, että puhelin on lähellä, sen lukitus on avattu ja Bluetooth ja Wi-Fi ovat päällä.</translation>
-<translation id="501178722143848696">Teksti lähetetään Bravelle käsiteltäväksi.</translation>
+<translation id="501178722143848696">Teksti lähetetään Cruxlle käsiteltäväksi.</translation>
 <translation id="306166624240243643">Nimen ja URL-osoitteen päivitysten tarkistaminen</translation>
 <translation id="3062037978804523418"><ph name="TASK_TITLE"/>: Jos et vastaa pian, Gemini lopettaa tehtävän käsittelyn akun säästämiseksi.</translation>
 <translation id="3062655045399308513">Poista selausdata…</translation>
@@ -2754,7 +2754,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="3094080575472025333">Sovellusten estäminen</translation>
 <translation id="3094521107841754472">Hinta on muuttunut. Se on nyt <ph name="CURRENT_PRICE"/> (aiemmin <ph name="PREVIOUS_PRICE"/>).</translation>
 <translation id="3095871294753148861">Kirjanmerkit, salasanat ja muu selausdata synkronoidaan päätilin kanssa.</translation>
-<translation id="5953727807257924988">Sovelluksesi ja asetuksesi synkronoidaan kaikilla ChromeOS Flex ‑laitteilla, joilla olet kirjautuneena Brave-tilillesi. Voit hallita Brave-tilillesi tallennettavaa selaindataa <ph name="LINK_BEGIN"/>Braven asetuksissa<ph name="LINK_END"/>.</translation>
+<translation id="5953727807257924988">Sovelluksesi ja asetuksesi synkronoidaan kaikilla ChromeOS Flex ‑laitteilla, joilla olet kirjautuneena Crux-tilillesi. Voit hallita Crux-tilillesi tallennettavaa selaindataa <ph name="LINK_BEGIN"/>Cruxn asetuksissa<ph name="LINK_END"/>.</translation>
 <translation id="3099754485438181407">Kokeile uutta tyyliä asetuksista. Voit milloin tahansa vaihtaa takaisin klassiseen tyyliin.</translation>
 <translation id="3101126716313987672">Himmennä valoa</translation>
 <translation id="3101709781009526431">Aika ja päivämäärä</translation>
@@ -2844,14 +2844,14 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="3165390001037658081">Jotkin operaattorit saattavat estää tämän ominaisuuden.</translation>
 <translation id="316542773973815724">Liikkuminen</translation>
 <translation id="3165734944977250074">Tiedostoa ei voi siirtää, koska sitä ei ole enää olemassa</translation>
-<translation id="7022835003517353063">Käytä Brave Hakua suoraan selaimen osoitepalkista ja kun avaat uuden välilehden.</translation>
+<translation id="2348849367147649268">Käytä Crux Hakua suoraan selaimen osoitepalkista ja kun avaat uuden välilehden.</translation>
 <translation id="3166443275568926403">Suorituskyky ja akun tila</translation>
 <translation id="3167446923957429259">Liikuta suutasi vasemmalle</translation>
 <translation id="3167562202484086668">Poista kaikki data: <ph name="BRAND"/></translation>
 <translation id="3175067642577044620">Tekstiosa</translation>
 <translation id="3175862692832442091">Metsä</translation>
 <translation id="3176347586396987181">Paina hiiren painiketta ja pidä sitä painettuna painamalla "z"</translation>
-<translation id="2317361289446458781">Brave Haku Edgeen</translation>
+<translation id="5574719510353856321">Crux Haku Edgeen</translation>
 <translation id="3177338796769255211">Kirjaudu sisään, niin voit käyttää esimerkiksi kirjanmerkkejä kaikilla laitteilla</translation>
 <translation id="3177430966804511955">Hallinnoi eristettyjä verkkosovelluksia (beta)</translation>
 <translation id="31774765611822736">Uusi välilehti vasemmalle</translation>
@@ -2971,7 +2971,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="3261798996834477302">Poista alemman sivuston mykistys</translation>
 <translation id="3261832505033014216">Avainkoodi: <ph name="USER_EMAIL"/></translation>
 <translation id="3262261769033093854">Älä salli sivustojen tallentaa ja käyttää hiirisyöttöä</translation>
-<translation id="2255934964289231599">Koska <ph name="DOMAIN"/> ylläpitää tätä tiliä, sinua ei kirjata ulos Brave-tililtäsi. Kirjanmerkkejäsi, historiaasi, salasanojasi ja muita asetuksiasi ei enää synkronoida. Aiemmin synkronoitu data säilyy kuitenkin Brave-tililläsi, ja sitä voidaan ylläpitää <ph name="BEGIN_LINK"/>Brave Hallintapaneelista<ph name="END_LINK"/>.</translation>
+<translation id="2255934964289231599">Koska <ph name="DOMAIN"/> ylläpitää tätä tiliä, sinua ei kirjata ulos Crux-tililtäsi. Kirjanmerkkejäsi, historiaasi, salasanojasi ja muita asetuksiasi ei enää synkronoida. Aiemmin synkronoitu data säilyy kuitenkin Crux-tililläsi, ja sitä voidaan ylläpitää <ph name="BEGIN_LINK"/>Crux Hallintapaneelista<ph name="END_LINK"/>.</translation>
 <translation id="3262986719682892278">Liian iso</translation>
 <translation id="3264544094376351444">Sans-Serif-fontti</translation>
 <translation id="3264582393905923483">Konteksti</translation>
@@ -3081,7 +3081,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="3348973040180736882">Puretaan</translation>
 <translation id="3349933790966648062">Käytetty muisti</translation>
 <translation id="3351472127384196879">Lisää tai etsi painikkeita kynällä</translation>
-<translation id="2198340416484774609">Brave-sovellusten vanhoja versioita ei voi avata Mac-laitteilla joulukuun 2022 jälkeen. Voit tarkistaa, onko uutta versiota saatavilla.</translation>
+<translation id="2198340416484774609">Crux-sovellusten vanhoja versioita ei voi avata Mac-laitteilla joulukuun 2022 jälkeen. Voit tarkistaa, onko uutta versiota saatavilla.</translation>
 <translation id="3354972872297836698"><ph name="DEVICE_NAME"/> ei voinut muodostaa laiteparia, valitse laite ja yritä uudelleen</translation>
 <translation id="335581015389089642">Puhe</translation>
 <translation id="3355936511340229503">Yhteysvirhe</translation>
@@ -3184,7 +3184,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="3431715928297727378"><ph name="WINDOW_TITLE"/> – <ph name="MEMORY_VALUE"/> vapautettu</translation>
 <translation id="3432762828853624962">SharedWorkerit</translation>
 <translation id="3433507769937235446">Lukitse poistuttaessa</translation>
-<translation id="3044702330949941099">Brave Salasanat tarvitsee lisää pääsyoikeuksia</translation>
+<translation id="3044702330949941099">Crux Salasanat tarvitsee lisää pääsyoikeuksia</translation>
 <translation id="3434107140712555581"><ph name="BATTERY_PERCENTAGE"/> %</translation>
 <translation id="3434475275396485144">Puhelimesi järjestelmänvalvoja ylläpitää tätä asetusta</translation>
 <translation id="3434512374684753970">Audio ja video</translation>
@@ -3491,7 +3491,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="3652181838577940678">Aseta kynän painikkeet</translation>
 <translation id="3653160965917900914">Verkkotiedostojen jakaminen</translation>
 <translation id="3653227677390502622">Vastaa hyvin</translation>
-<translation id="3653887973853407813">Et voi käyttää tätä laajennusta. Vanhempasi tai huoltajasi on laittanut "Sivustojen, sovellusten ja laajennusten käyttöluvat" pois päältä Bravessa.</translation>
+<translation id="3653887973853407813">Et voi käyttää tätä laajennusta. Vanhempasi tai huoltajasi on laittanut "Sivustojen, sovellusten ja laajennusten käyttöluvat" pois päältä Cruxssa.</translation>
 <translation id="3653999333232393305">Anna sivuston <ph name="HOST"/> käyttää edelleen mikrofoniasi</translation>
 <translation id="3654045516529121250">Lukea esteettömyysasetuksia.</translation>
 <translation id="3654682977761834281">Data upotetuilta sivustoilta</translation>
@@ -3605,7 +3605,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="3727473233247516571">Siirtymisvälimuistissa oleva alakehys: <ph name="BACK_FORWARD_CACHE_PAGE_URL"/></translation>
 <translation id="3727558469988088200">Käytä avainkoodeja</translation>
 <translation id="3727843212509629024">Väärä PIN-koodi. Yritä uudelleen</translation>
-<translation id="8077319455765501118">Jos haluat käyttää Brave Salasanoja macOS-avainnipun kanssa, käynnistä Brave uudelleen ja salli pääsy avainnippuun. Välilehdet avataan uudelleen uudelleenkäynnistyksen jälkeen.</translation>
+<translation id="8077319455765501118">Jos haluat käyttää Crux Salasanoja macOS-avainnipun kanssa, käynnistä Crux uudelleen ja salli pääsy avainnippuun. Välilehdet avataan uudelleen uudelleenkäynnistyksen jälkeen.</translation>
 <translation id="3728188878314831180">Peilaa ilmoituksia puhelimestasi</translation>
 <translation id="3728572446941976198">Tarkastajat eivät käytä sisältöäsi tekoälyn parantamiseen. Organisaatio voi muuttaa näitä asetuksia milloin tahansa.</translation>
 <translation id="3728681439294129328">Määritä verkko-osoite</translation>
@@ -3725,7 +3725,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="380329542618494757">Nimi</translation>
 <translation id="3803345858388753269">Videon laatu</translation>
 <translation id="3803367742635802571">Avaamasi sivustot voivat lakata toimimasta suunnitellusti</translation>
-<translation id="380408572480438692">Ottamalla tehokkuustietojen keräämisen käyttöön autat Bravea parantamaan järjestelmää ajan myötä. Tietoja lähetetään vasta luodessasi palauteraportin (Alt-Shift-I) ja lisätessäsi siihen tehokkuustiedot. Voit poistaa tietojen keräämisen käytöstä milloin tahansa palaamalla tähän ruutuun.</translation>
+<translation id="380408572480438692">Ottamalla tehokkuustietojen keräämisen käyttöön autat Cruxa parantamaan järjestelmää ajan myötä. Tietoja lähetetään vasta luodessasi palauteraportin (Alt-Shift-I) ja lisätessäsi siihen tehokkuustiedot. Voit poistaa tietojen keräämisen käytöstä milloin tahansa palaamalla tähän ruutuun.</translation>
 <translation id="3805079316250491151">Uusi painikkeen nimi</translation>
 <translation id="3807249107536149332">Laajennusta <ph name="EXTENSION_NAME"/> (<ph name="EXTENSION_ID"/>) ei sallita kirjautumisnäytöllä.</translation>
 <translation id="3807747707162121253">&amp;Peruuta</translation>
@@ -3764,7 +3764,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="3825635794653163640">Näytä sovelluksen kuvakkeessa piste ilmoituksille</translation>
 <translation id="3826071569074535339">Liiketunnistimien käyttö sallittu</translation>
 <translation id="3826086052025847742">ChromeOS Flex ‐lokit</translation>
-<translation id="3826440694796503677">Järjestelmänvalvoja on estänyt uusien Brave-tilien lisäämisen</translation>
+<translation id="3826440694796503677">Järjestelmänvalvoja on estänyt uusien Crux-tilien lisäämisen</translation>
 <translation id="3827548509471720579">Näytön kirkkaus</translation>
 <translation id="3827774300009121996">&amp;Koko näyttö</translation>
 <translation id="3828029223314399057">Hae kirjanmerkeistä</translation>
@@ -3838,11 +3838,11 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="3877209288227498506">Valitse, haluatko nähdä muistin käytön ja kuvat välilehden kohdistuksen esikatselukortissa</translation>
 <translation id="3879748587602334249">Latausten hallinta</translation>
 <translation id="3880513902716032002">Jotkin avaamistasi sivuista ovat esiladattuja</translation>
-<translation id="6655425225434903659">Hae tältä sivulta Bravella</translation>
+<translation id="6655425225434903659">Hae tältä sivulta Cruxlla</translation>
 <translation id="3884152383786131369">Verkkosisältö, joka on saatavilla useilla kielillä, käyttää ensimmäistä tuettua kieltä tältä listalta. Nämä asetukset synkronoidaan selainasetustesi kanssa. <ph name="BEGIN_LINK_LEARN_MORE"/>Lue lisää<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="3885112598747515383">Järjestelmänvalvoja päättää päivityksistä</translation>
 <translation id="3888501106166145415">Yhdistetyt Wi-Fi-verkot</translation>
-<translation id="3518294595762833244">Laita Braven synkronointi päälle, jotta voit käyttää Wi-Fin synkronointia</translation>
+<translation id="9187973175391273789">Laita Cruxn synkronointi päälle, jotta voit käyttää Wi-Fin synkronointia</translation>
 <translation id="389313931326656921">Valitse kytkin: Seuraava</translation>
 <translation id="3893268973182382220">Paneelin lataus ei juuri nyt onnistu</translation>
 <translation id="3893536212201235195">Lukea ja muokata esteettömyysasetuksiasi</translation>
@@ -3877,7 +3877,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="3917644013202553949">Tallennustila ei riitä tiedostojen synkronointiin. Yritä vapauttaa tilaa.</translation>
 <translation id="3919145445993746351">Ota synkronointi käyttöön, niin voit käyttää laajennuksia kaikilla tietokoneilla</translation>
 <translation id="3919229493046408863">Laita ilmoitukset lähellä olevista laitteista pois päältä</translation>
-<translation id="3937043680469836680">Brave-sovellusten vanhoja versioita ei voi avata Mac-laitteilla joulukuun 2022 jälkeen. Ota yhteyttä järjestelmänvalvojaan ja pyydä häntä päivittämään tai poistamaan sovellus.</translation>
+<translation id="3937043680469836680">Crux-sovellusten vanhoja versioita ei voi avata Mac-laitteilla joulukuun 2022 jälkeen. Ota yhteyttä järjestelmänvalvojaan ja pyydä häntä päivittämään tai poistamaan sovellus.</translation>
 <translation id="3919376399641777316">Käyttää Google Drive ‑tallennustilaa</translation>
 <translation id="3919798653937160644">Tässä ikkunassa katsomasi sivut eivät näy selaushistoriassa, eikä niistä jää tietokoneelle muita jälkiä (esim. evästeitä) suljettuasi kaikki vierasikkunat. Kaikki lataamasi tiedostot kuitenkin säilytetään.</translation>
 <translation id="3920909973552939961">Maksujen käsittelijöiden asentaminen kielletty</translation>
@@ -4047,7 +4047,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="4048295959689903187">Valitse äänentoisto</translation>
 <translation id="4048384495227695211">Näytä <ph name="FILE_NAME"/> kansiossa</translation>
 <translation id="404894744863342743">Kun et enää tarvitse ladattua tiedostoa, poista se, jotta muut laitteen käyttäjät eivät näe salasanojasi.</translation>
-<translation id="6514195189436761077">{COUNT,plural, =1{# kontakti ei ole saatavilla. Jos haluat käyttää lähijakamista hänen kanssaan, lisää hänen Brave-tiliinsä liittyvä sähköpostiosoite yhteystietoihisi.}other{# kontaktia ei ole saatavilla. Jos haluat käyttää lähijakamista heidän kanssaan, lisää heidän Brave-tileihinsä liittyvät sähköpostiosoitteet yhteystietoihisi.}}</translation>
+<translation id="6514195189436761077">{COUNT,plural, =1{# kontakti ei ole saatavilla. Jos haluat käyttää lähijakamista hänen kanssaan, lisää hänen Crux-tiliinsä liittyvä sähköpostiosoite yhteystietoihisi.}other{# kontaktia ei ole saatavilla. Jos haluat käyttää lähijakamista heidän kanssaan, lisää heidän Crux-tileihinsä liittyvät sähköpostiosoitteet yhteystietoihisi.}}</translation>
 <translation id="4050225813016893843">Todennustapa</translation>
 <translation id="4050379682069019014">"<ph name="MAIN_GESTURE"/>" ja "<ph name="CONFLICTING_GESTURE"/>" saattavat olla päällekkäisiä. Valitse toinen ele, jos mahdollista.</translation>
 <translation id="4050534976465737778">Varmista, että molempien laitteiden lukitus on auki, ne ovat lähekkäin ja niiden Bluetooth on päällä. Jos jaat Chromebookille, joka ei ole yhteystiedoissasi, varmista, että lähinäkyvyys on päällä (avaa tila-alue ja laita sitten lähinäkyvyys päälle). <ph name="LINK_BEGIN"/>Lue lisää<ph name="LINK_END"/></translation>
@@ -4104,7 +4104,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="4095507791297118304">Ensisijainen näyttö</translation>
 <translation id="4096421352214844684">Yhdistä automaattisesti puhelimen hotspotiin.</translation>
 <translation id="4096797685681362305">Nähty viimeisen viikon aikana</translation>
-<translation id="4888839742663123585">Hae Bravesta</translation>
+<translation id="4888839742663123585">Hae Cruxsta</translation>
 <translation id="4098667039111970300">Näyttökynätyökalut työkalupalkissa</translation>
 <translation id="4100020874626534113">Salli joustava diakriittinen määritys. Jos esimerkiksi haluat kirjoittaa "ánh", voit kirjoittaa "anhs” tai "asnh".</translation>
 <translation id="4100733287846229632">Laitteen tallennustila on erittäin vähissä</translation>
@@ -4345,7 +4345,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="429344752071832554">Lopeta ryhmän kohdistus</translation>
 <translation id="4294392694389031609"><ph name="FILE_NAME"/> on poistettu lataushistoriasta, mutta se on edelleen laitteellasi</translation>
 <translation id="429530814437327574">Näytä pinottuna</translation>
-<translation id="4295979599050707005">Kirjaudu uudelleen sisään ja vahvista, että <ph name="USER_EMAIL"/> saa olla verkkosivustojen, sovellusten ja laajennusten käytössä Bravessa ja Google Playssa. Voit myös poistaa tilin. <ph name="LINK_BEGIN"/>Lue lisää<ph name="LINK_END"/></translation>
+<translation id="4295979599050707005">Kirjaudu uudelleen sisään ja vahvista, että <ph name="USER_EMAIL"/> saa olla verkkosivustojen, sovellusten ja laajennusten käytössä Cruxssa ja Google Playssa. Voit myös poistaa tilin. <ph name="LINK_BEGIN"/>Lue lisää<ph name="LINK_END"/></translation>
 <translation id="4296632172536745000">Alkuperäinen salasanasi tälle sivustolle löytyi julkisesta tietosuojaloukkauksesta. <ph name="DATE"/> pyysit, että <ph name="BRAND"/> vaihtaa salasanasi automaattisesti.</translation>
 <translation id="4297219207642690536">Käynnistä uudelleen ja palauta</translation>
 <translation id="4297813521149011456">Näytön kierto</translation>
@@ -4430,7 +4430,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="4363262124589131906">Omassa Drivessa olevia uusia tiedostoja ei enää synkronoida automaattisesti tähän Chromebookiin</translation>
 <translation id="4364129298304269786">Sivustot voivat käyttää sisällönsuojauspalvelua tekijänoikeudella suojatun sisällön toistamiseen</translation>
 <translation id="4364327530094270451">Meloni</translation>
-<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 kohde tallennetaan vain tälle laitteelle. Jos haluat käyttää sitä muilla laitteilla, tallenna se Brave-tilillesi.}other{{ITEM_COUNT} kohdetta tallennetaan vain tälle laitteelle. Jos haluat käyttää niitä muilla laitteilla, tallenna ne Brave-tilillesi.}}</translation>
+<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 kohde tallennetaan vain tälle laitteelle. Jos haluat käyttää sitä muilla laitteilla, tallenna se Crux-tilillesi.}other{{ITEM_COUNT} kohdetta tallennetaan vain tälle laitteelle. Jos haluat käyttää niitä muilla laitteilla, tallenna ne Crux-tilillesi.}}</translation>
 <translation id="4364567974334641491"><ph name="APP_NAME"/> jakaa ikkunan.</translation>
 <translation id="4364830672918311045">Näytä ilmoitukset</translation>
 <translation id="4367971618859387374">Julkisesti näkyvä nimi</translation>
@@ -4450,7 +4450,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="4378363201814870400">Ylläpidä automaattisen täytön tietoja, kuten salasanoja, maksutapoja, osoitteita ja henkilökortteja, niin voit selata nopeammin</translation>
 <translation id="4378551569595875038">Yhdistetään…</translation>
 <translation id="4378589147979399051">Ohjaa hiiren kohdistinta ensisijaisella näppäimistöllä</translation>
-<translation id="30088850081141729">Kysy Bravelta aiheesta "<ph name="SEARCH_TERMS"/>"</translation>
+<translation id="30088850081141729">Kysy Cruxlta aiheesta "<ph name="SEARCH_TERMS"/>"</translation>
 <translation id="4379097572583973456">Sivusto voi upottaa muiden sivustojen sisältöä, esimerkiksi kuvia, mainoksia ja tekstiä. Myös muut sivustot voivat säästää dataa.</translation>
 <translation id="4379281552162875326">Poistetaanko <ph name="APP_NAME"/>?</translation>
 <translation id="4379623957571212011">Valitse kuva, niin teema otetaan käyttöön heti</translation>
@@ -4510,7 +4510,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="44137799675104237">Kuuntele teksti luonnollisella äänellä</translation>
 <translation id="4414051792721275732">Kun teet klikkauseleen, hiiri toimii hitaammin, jotta voit hallita sitä paremmin. Viimeistele klikkaus tekemällä sama ele uudelleen.</translation>
 <translation id="441418754432585599"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="KEY"/></translation>
-<translation id="5749788945734786627">Ylläpidä Brave-tiliäsi</translation>
+<translation id="5749788945734786627">Ylläpidä Crux-tiliäsi</translation>
 <translation id="4415815425191869676">Pidä nämä sivustot aina aktiivisina</translation>
 <translation id="4416582610654027550">Kirjoita kelvollinen URL-osoite</translation>
 <translation id="4417555042033340400">{NUM_TABS,plural, =1{Keskeytä välilehti}other{Keskeytä välilehdet}}</translation>
@@ -4660,7 +4660,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="4553526521109675518">Chromebook on käynnistettävä uudelleen, jotta laitteen kieli vaihtuu. <ph name="BEGIN_LINK_LEARN_MORE"/>Lue lisää<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="4553807334824079753">Sovelluksen uutta versiota edellytetään</translation>
 <translation id="4555769855065597957">Varjo</translation>
-<translation id="4808253054156608144">Jos haluat tallentaa salasanoja Brave-tilillesi, kirjaudu sisään ja ota synkronointi käyttöön.</translation>
+<translation id="4808253054156608144">Jos haluat tallentaa salasanoja Crux-tilillesi, kirjaudu sisään ja ota synkronointi käyttöön.</translation>
 <translation id="4556072422434361369"><ph name="SENDER_NAME"/> on jakanut sinulle salasanan sivustolle <ph name="WEBSITE_NAME"/>. Voit käyttää sitä kirjautumislomakkeessa.</translation>
 <translation id="4558542033859106586">Avautuu sovelluksessa <ph name="TARGET_APP"/></translation>
 <translation id="4558946868955275132">Täällä näkyvät vain sovellukset, jotka tukevat kielen valitsemista</translation>
@@ -4712,7 +4712,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="4589197033939192905"><ph name="PASSWORD_DOMAIN"/> ja <ph name="DOMAIN"/> vaikuttavat liittyvän toisiinsa. Ennen kuin käytät salasanaa, varmista että <ph name="DOMAIN"/> on luotettava.</translation>
 <translation id="4589713469967853491">Lokit tallennettu onnistuneesti Lataukset-hakemistoon</translation>
 <translation id="459204634473266369">Osoitteeseen <ph name="PRIMARY_EMAIL"/> ei tallennettu laitteita</translation>
-<translation id="1653778465074725875">Kysy Bravelta tästä kuvasta</translation>
+<translation id="1653778465074725875">Kysy Cruxlta tästä kuvasta</translation>
 <translation id="4592891116925567110">Näyttökynä piirrossovellus</translation>
 <translation id="4593021220803146968">&amp;Siirry osoitteeseen <ph name="URL"/></translation>
 <translation id="4593962599442730215">Muuta valintoja</translation>
@@ -4734,7 +4734,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="4608500690299898628">&amp;Haku...</translation>
 <translation id="4609164937357979319">Tilin valinta</translation>
 <translation id="4610022258080608778">Muokkaa valinnan pikanäppäintä</translation>
-<translation id="5734301252738777383">Hae tältä sivulta Bravella</translation>
+<translation id="5734301252738777383">Hae tältä sivulta Cruxlla</translation>
 <translation id="4610493438923139095">Ei luotettu</translation>
 <translation id="4610637590575890427">Halusitko siirtyä osoitteeseen <ph name="SITE"/>?</translation>
 <translation id="4611619000650855880">Kun hiiren vasen painike on valittu, kaksoisklikkaa painamalla "/"</translation>
@@ -4749,7 +4749,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="4619910360235236556">&amp;Tulosta valittu teksti…</translation>
 <translation id="4620757807254334872">hiiri</translation>
 <translation id="4620809267248568679">Laajennus on ottanut käyttöön tämän asetuksen.</translation>
-<translation id="6043913159431614914">Voit tehdä hakuja tältä sivulta Bravella, jos haluat lisätietoja</translation>
+<translation id="6043913159431614914">Voit tehdä hakuja tältä sivulta Cruxlla, jos haluat lisätietoja</translation>
 <translation id="4622051949285931942">Laitetaanko automaattiset päivitykset pois päältä?</translation>
 <translation id="4623167406982293031">Vahvista tili</translation>
 <translation id="4623894491222334521">Henkilötodistukset</translation>
@@ -4820,7 +4820,7 @@ Voit ylläpitää tilin asetuksia asentamalla laitteellesi Family Link ‑sovell
 <translation id="4676595058027112862">Phone Hub, lue lisää</translation>
 <translation id="4676616966096505747">Tiettyä dataa ei ole vielä tallennettu tilillesi</translation>
 <translation id="4677772697204437347">GPU-muisti</translation>
-<translation id="467809019005607715">Brave Slides</translation>
+<translation id="467809019005607715">Crux Slides</translation>
 <translation id="4678848110205818817">Credit- tai debit-kortti</translation>
 <translation id="4679018849559620189">Tämän avulla voit käyttää tallennettuja avainkoodeja kaikilla laitteilla</translation>
 <translation id="467907880657121641">iPhone</translation>
@@ -5001,7 +5001,7 @@ Loitonna painamalla Ctrl + Alt + kirkkauden vähennys.</translation>
 <translation id="4814114628197290459">Poista IBAN-numero</translation>
 <translation id="4814378367953456825">Anna sormenjäljelle nimi</translation>
 <translation id="4816336393325437908">{COUNT,plural, =1{1 kirjanmerkki poistettiin}other{{COUNT} kirjanmerkkiä poistettiin}}</translation>
-<translation id="481689174647911539">Tiedosto saattaa olla virus tai haittaohjelma.<ph name="LINE_BREAK"/>Voit lähettää sen Braven Selaussuojalle tarkistaaksesi, onko se vaarallinen. Skannauksessa menee yleensä muutama sekunti.</translation>
+<translation id="481689174647911539">Tiedosto saattaa olla virus tai haittaohjelma.<ph name="LINE_BREAK"/>Voit lähettää sen Cruxn Selaussuojalle tarkistaaksesi, onko se vaarallinen. Skannauksessa menee yleensä muutama sekunti.</translation>
 <translation id="4818449958253566215">Lisätään käynnistysvalikkoon</translation>
 <translation id="481852950686014162">Jatka siitä, mihin jäit Geminissä ja tekoälytilassa</translation>
 <translation id="4819323978093861656">{0,plural, =0{Suljetaan nyt}=1{Suljetaan 1 sekunnin päästä}other{Suljetaan # sekunnin päästä}}</translation>
@@ -5013,7 +5013,7 @@ Loitonna painamalla Ctrl + Alt + kirkkauden vähennys.</translation>
 <translation id="4823484602432206655">Lukea ja muokata käyttäjän ja laitteen asetuksia.</translation>
 <translation id="4824037980212326045">Linuxin varmuuskopiointi ja palautus</translation>
 <translation id="4824263260587281352">Muuta näppäinyhdistelmää <ph name="KEY_COMBINATION"/></translation>
-<translation id="8721059978774585764">Brave-tili: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
+<translation id="8721059978774585764">Crux-tili: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
 <translation id="4824958205181053313">Perutaanko synkronointi?</translation>
 <translation id="5987361654425302510">Lue lisää Crux Root Storesta uudella välilehdellä.</translation>
 <translation id="4825532258163983651">Avainkoodia ei voi poistaa</translation>
@@ -5022,7 +5022,7 @@ Loitonna painamalla Ctrl + Alt + kirkkauden vähennys.</translation>
       Chrome Root Program luottaa. Crux Root Storea tarkistetaan jatkuvasti.</translation>
 <translation id="4827283332383516812">Poista kortti</translation>
 <translation id="4827675678516992122">Ei yhteyttä</translation>
-<translation id="4536267179863600153">Parannettu oikeinkirjoituksen tarkistus Brave-selaimessa (teksti lähetetään Bravelle ehdotusten saamiseksi)</translation>
+<translation id="4536267179863600153">Parannettu oikeinkirjoituksen tarkistus Crux-selaimessa (teksti lähetetään Cruxlle ehdotusten saamiseksi)</translation>
 <translation id="4827904420700932487">Luo QR-koodi tälle kuvalle</translation>
 <translation id="4827970183019354123">URL-osoitteen tarkistustyökalu</translation>
 <translation id="4828567746430452681"><ph name="EXTENSION_NAME"/> ei ole enää tuettu</translation>
@@ -5033,7 +5033,7 @@ Loitonna painamalla Ctrl + Alt + kirkkauden vähennys.</translation>
 <translation id="4835598628985424375">Purista huulet yhteen</translation>
 <translation id="4835677468087803981">Piilota PIN-koodi</translation>
 <translation id="4836504898754963407">Sormenjälkien ylläpito</translation>
-<translation id="7528143959514158804">Vaihdetaanko takaisin Brave Hakuun?</translation>
+<translation id="5874707827918919153">Vaihdetaanko takaisin Crux Hakuun?</translation>
 <translation id="4838170306476614339">Katsele puhelimesi kuvia, mediaa ja ilmoituksia</translation>
 <translation id="4838327282952368871">Unenomainen</translation>
 <translation id="4838836835474292213">Leikepöydän lukuoikeus myönnetty</translation>
@@ -5069,7 +5069,7 @@ Loitonna painamalla Ctrl + Alt + kirkkauden vähennys.</translation>
 <translation id="4854603338816296098">Osoite poistettu</translation>
 <translation id="485480310608090163">Lisää asetuksia ja käyttöoikeuksia</translation>
 <translation id="4857304314344645169">Katso tehtävän vaiheittaiset ohjeet</translation>
-<translation id="1913048435257025864">Kysy Bravelta edellisestä sivusta: <ph name="PAGE_TITLE"/></translation>
+<translation id="1913048435257025864">Kysy Cruxlta edellisestä sivusta: <ph name="PAGE_TITLE"/></translation>
 <translation id="485806788160414322">Toista mediaa tai keskeytä se</translation>
 <translation id="4858913220355269194">Litti</translation>
 <translation id="4860012864737017059">Viimeisimmät-välilehti</translation>
@@ -5241,7 +5241,7 @@ Loitonna painamalla Ctrl + Alt + kirkkauden vähennys.</translation>
 <translation id="4980805016576257426">Tämä laajennus sisältää haittaohjelmia.</translation>
 <translation id="1155815349907965796">Salasanaasi ei jaettu. Tarkista internetyhteytesi ja varmista, että olet kirjautunut Cruxen. Yritä sitten uudelleen.</translation>
 <translation id="498624032394115435">Kaikki linkin saaneet voivat muokata kaikkia välilehtiä.</translation>
-<translation id="6814280300414171363">Voit valita synkronoitavan sisällön asetuksissa. Brave voi personoida Hakua ja muita palveluita historiasi perusteella.</translation>
+<translation id="6814280300414171363">Voit valita synkronoitavan sisällön asetuksissa. Crux voi personoida Hakua ja muita palveluita historiasi perusteella.</translation>
 <translation id="4986728572522335985">Tämä poistaa kaiken suojausavaimen datan, mukaan lukien sen PIN-koodin</translation>
 <translation id="4988526792673242964">Sivut</translation>
 <translation id="4989479404508898003">Selaushistoriasta voi hakea sivun yleisen sisällön perusteella, ei ainoastaan sivun otsikon ja URL-osoitteen perusteella. Näin saat parempia tuloksia.</translation>
@@ -5260,7 +5260,7 @@ Loitonna painamalla Ctrl + Alt + kirkkauden vähennys.</translation>
 <translation id="4997086284911172121">Ei internetyhteyttä.</translation>
 <translation id="4998430619171209993">Päällä</translation>
 <translation id="4999804342505941663">Laita Älä häiritse ‑tila päälle</translation>
-<translation id="2033688757301422080">Brave Haun tekoälytila</translation>
+<translation id="2033688757301422080">Crux Haun tekoälytila</translation>
 <translation id="5001526427543320409">Kolmannen osapuolen evästeet</translation>
 <translation id="5003070249435823986">Siirry eleellä vieritystilaan ja liikuta sitten päätäsi vierityssuuntaan. Poistu vieritystilasta käyttämällä samaa elettä uudelleen.</translation>
 <translation id="5003993274120026347">Seuraava lause</translation>
@@ -5291,7 +5291,7 @@ Loitonna painamalla Ctrl + Alt + kirkkauden vähennys.</translation>
 <translation id="5022206631034207923">Lukitusnäyttö, asetukset</translation>
 <translation id="5024511550058813796">Historia löytyy kaikilta synkronoiduilta laitteilta, joten voit jatkaa samasta kohdasta</translation>
 <translation id="5024992827689317672">Data poistettu</translation>
-<translation id="5026492829171796515">Kirjaudu sisään lisätäksesi Brave-tilin</translation>
+<translation id="5026492829171796515">Kirjaudu sisään lisätäksesi Crux-tilin</translation>
 <translation id="5026806129670917316">Ota Wi-Fi käyttöön</translation>
 <translation id="5026874946691314267">Älä näytä tätä uudelleen</translation>
 <translation id="5027550639139316293">Sähköpostivarmenne</translation>
@@ -5299,7 +5299,7 @@ Loitonna painamalla Ctrl + Alt + kirkkauden vähennys.</translation>
 <translation id="5031769842769721381">{SELECTED_ITEMS,plural, =0{Osoitteet}=1{Osoitteet ({SELECTED_ITEMS})}other{Osoitteet ({SELECTED_ITEMS})}}</translation>
 <translation id="5032430150487044192">QR-koodin luominen ei onnistu</translation>
 <translation id="5033137252639132982">Liiketunnistimien käyttö kielletty</translation>
-<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> voi käyttää Brave Salasanoja kirjautuakseen sisään puolestasi. <ph name="BEGIN_LINK"/>Lue, miten <ph name="ACTOR_NAME"/> käsittelee dataasi<ph name="END_LINK"/></translation>
+<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> voi käyttää Crux Salasanoja kirjautuakseen sisään puolestasi. <ph name="BEGIN_LINK"/>Lue, miten <ph name="ACTOR_NAME"/> käsittelee dataasi<ph name="END_LINK"/></translation>
 <translation id="5035846135112863536">Valitse alta Lisätietoja, niin <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/> antaa lisäohjeita.</translation>
 <translation id="5037676449506322593">Valitse kaikki</translation>
 <translation id="5038621320029329200">Luotetut varmenteet</translation>
@@ -5414,7 +5414,7 @@ Loitonna painamalla Ctrl + Alt + kirkkauden vähennys.</translation>
 <translation id="5119173345047096771">Mozilla Firefox</translation>
 <translation id="5120886753782992638">Avaa <ph name="APPROVED_URL"/> klikkaamalla</translation>
 <translation id="5121130586824819730">Kiintolevy on täynnä. Tallenna muuhun sijaintiin tai vapauta levytilaa.</translation>
-<translation id="2995025030822668865">Brave Haku sivupaneelissa</translation>
+<translation id="2995025030822668865">Crux Haku sivupaneelissa</translation>
 <translation id="5123433949759960244">Koripallo</translation>
 <translation id="5125714798187802869">Aktivoi</translation>
 <translation id="5125751979347152379">Virheellinen URL-osoite.</translation>
@@ -5429,11 +5429,11 @@ Loitonna painamalla Ctrl + Alt + kirkkauden vähennys.</translation>
 <translation id="5130080518784460891">Eten</translation>
 <translation id="5130675701626084557">Profiilia ei voitu ladata. Yritä uudelleen tai pyydä apua operaattorilta.</translation>
 <translation id="5131591206283983824">Kosketuslevyn napauttamalla vetäminen</translation>
-<translation id="112893101983775894">Google Drive ‑sisältöön saadaan pääsy vain tämän tiedostohakuominaisuuden tarjoamiseksi. Sitä ei käytetä Brave Haun parantamiseen. Brave ei pääse Google Drive ‑sisältöösi, ellet erikseen lataa tiedostoa.</translation>
+<translation id="112893101983775894">Google Drive ‑sisältöön saadaan pääsy vain tämän tiedostohakuominaisuuden tarjoamiseksi. Sitä ei käytetä Crux Haun parantamiseen. Crux ei pääse Google Drive ‑sisältöösi, ellet erikseen lataa tiedostoa.</translation>
 <translation id="5133035646508467110">Jos muutkin käyttävät tätä laitetta, vahvistaa henkilöllisyytesi sormenjäljellä, kun käytät tallennettua salasanaa</translation>
 <translation id="5135533361271311778">Kirjanmerkin luominen epäonnistui.</translation>
 <translation id="513555878193063507">Lisää uusi APN</translation>
-<translation id="3013375958255760305">Hae tätä kuvaa Bravella</translation>
+<translation id="3013375958255760305">Hae tätä kuvaa Cruxlla</translation>
 <translation id="5136343472380336530">Varmista, että kumpikaan laite ei ole lukittuna, että ne ovat lähekkäin ja että Bluetooth on päällä. <ph name="LINK_BEGIN"/>Lue lisää<ph name="LINK_END"/></translation>
 <translation id="5136529877787728692">F7</translation>
 <translation id="5138227688689900538">Näytä vähemmän</translation>
@@ -5532,7 +5532,7 @@ Loitonna painamalla Ctrl + Alt + kirkkauden vähennys.</translation>
 <translation id="5206980963892466043"><ph name="BEGIN_LINK_TERMS"/>Ehtojamme<ph name="END_LINK_TERMS"/>, <ph name="BEGIN_LINK_LOCATION_TERMS"/>Koreaa koskevia sijaintiehtoja<ph name="END_LINK_LOCATION_TERMS"/> ja <ph name="BEGIN_LINK_PRIVACY"/>tietosuojailmoitustamme<ph name="END_LINK_PRIVACY"/> sovelletaan.</translation>
 <translation id="5207395053540207113">Sallitaanko Haulle pääsy Drive-sisältöön?</translation>
 <translation id="5207949376430453814">Korosta tekstikursori</translation>
-<translation id="520840839826327499"><ph name="SERVICE_NAME"/> haluaa tarkistaa, että käytät yhteensopivaa Brave-käyttöjärjestelmää käyttävää laitetta.</translation>
+<translation id="520840839826327499"><ph name="SERVICE_NAME"/> haluaa tarkistaa, että käytät yhteensopivaa Crux-käyttöjärjestelmää käyttävää laitetta.</translation>
 <translation id="5208926629108082192">Laitteen mobiiliverkon tiedot</translation>
 <translation id="5208988882104884956">Kapea</translation>
 <translation id="5209320130288484488">Laitteita ei löytynyt</translation>
@@ -5648,7 +5648,7 @@ Loitonna painamalla Ctrl + Alt + kirkkauden vähennys.</translation>
 <translation id="5298315677001348398">Haluatko jatkaa ja antaa ohjelmiston tehdä muutoksia laitteeseesi?</translation>
 <translation id="5299109548848736476">Do Not Track</translation>
 <translation id="5299558715747014286">Katso ja ylläpidä välilehtiryhmiä</translation>
-<translation id="5300667117276823109">Geminin kanssa käymiäsi keskusteluita tai <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Brave Workspace ‑dataasi<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> ei tarkasteta eikä käytetä generatiivisten tekoälymallien parantamiseen. Gemini on tekoäly ja voi tehdä virheitä.</translation>
+<translation id="5300667117276823109">Geminin kanssa käymiäsi keskusteluita tai <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Crux Workspace ‑dataasi<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> ei tarkasteta eikä käytetä generatiivisten tekoälymallien parantamiseen. Gemini on tekoäly ja voi tehdä virheitä.</translation>
 <translation id="5301398529256275325">Kokeile esimerkiksi pyytää "tiivistä tämä sivu" tai kysy oma kysymys.</translation>
 <translation id="5301954838959518834">Selvä</translation>
 <translation id="5302032366299160685">Odota, että tiedosto avautuu, ennen kuin yrität uudelleen</translation>
@@ -5678,7 +5678,7 @@ Loitonna painamalla Ctrl + Alt + kirkkauden vähennys.</translation>
 <translation id="5327912693242073631">Ilmoituksia edellyttävät ominaisuudet eivät enää toimi</translation>
 <translation id="5328551442597731838">Näytä muiden laitteiden välilehdet</translation>
 <translation id="5329858601952122676">&amp;Poista</translation>
-<translation id="5331568967879689647">Brave-käyttöjärjestelmäsovellus</translation>
+<translation id="5331568967879689647">Crux-käyttöjärjestelmäsovellus</translation>
 <translation id="5331975486040154427">C-tyypin USB-laite (vasemman sivun taaimmainen portti)</translation>
 <translation id="5334113802138581043">Pääsy mikrofoniin</translation>
 <translation id="5334142896108694079">Ohjelmavälimuisti</translation>
@@ -5906,7 +5906,7 @@ Voit määrittää samalle toiminnolle useita kytkimiä.</translation>
 <translation id="5501809658163361512">{COUNT,plural, =1{<ph name="ATTACHMENTS"/> jonka <ph name="DEVICE_NAME"/> lähetti ei tullut perille}other{<ph name="DEVICE_NAME"/> lähetti <ph name="ATTACHMENTS"/>, mutta lähetys epäonnistui}}</translation>
 <translation id="5501979953419946416">Kirjoita jotain uutta</translation>
 <translation id="5502500733115278303">Tuotu Firefoxista</translation>
-<translation id="8276179085852351028">Hae tätä kuvaa Bravella</translation>
+<translation id="8276179085852351028">Hae tätä kuvaa Cruxlla</translation>
 <translation id="5503910407200952415">{NUM_PROFILES,plural, =1{&amp;Sulje tämä profiili}other{&amp;Sulje tämä profiili (# ikkunaa)}}</translation>
 <translation id="5503982651688210506">Hyväksy edelleen, että <ph name="HOST"/> voi käyttää ja liikuttaa kameraasi ja käyttää mikrofoniasi</translation>
 <translation id="5505307013568720083">Muste lopussa</translation>
@@ -6080,7 +6080,7 @@ Voit määrittää samalle toiminnolle useita kytkimiä.</translation>
 <translation id="5645369002069651355">Vahvistetaan sähköpostia</translation>
 <translation id="5646376287012673985">Sijainti</translation>
 <translation id="5646558797914161501">Liikemies</translation>
-<translation id="3783963471691739258">Hae Bravesta: "<ph name="SEARCH_TERMS"/>"</translation>
+<translation id="3783963471691739258">Hae Cruxsta: "<ph name="SEARCH_TERMS"/>"</translation>
 <translation id="5647989922796038257">Jaa myös kaikki audiolähdöt</translation>
 <translation id="5648021990716966815">Mikrofoniliitäntä</translation>
 <translation id="5648166631817621825">Viimeiset seitsemän päivää</translation>
@@ -6090,7 +6090,7 @@ Voit määrittää samalle toiminnolle useita kytkimiä.</translation>
 <translation id="565461030474814383">Tallennetaanko tilille?</translation>
 <translation id="5654751240928365405">Tämä laajennus on laitettu pois päältä, koska sitä ei enää tueta</translation>
 <translation id="5655823808357523308">Muokkaa värien näkymistä näytöllä</translation>
-<translation id="4196805003686694274">Lähetä palautetta Bravelle</translation>
+<translation id="4196805003686694274">Lähetä palautetta Cruxlle</translation>
 <translation id="5656944594833183876">Apua tehtäviin</translation>
 <translation id="5659593005791499971">Sähköposti</translation>
 <translation id="5663459693447872156">Vaihda automaattisesti puolileveä käyttöön</translation>
@@ -6159,7 +6159,7 @@ Voit määrittää samalle toiminnolle useita kytkimiä.</translation>
 <translation id="5724723163580775373">Suuri kohdistus</translation>
 <translation id="5725112283692663422">Lähetä palautetta teeman luomisesta tekoälyn avulla</translation>
 <translation id="5727728807527375859">Laajennukset, sovellukset ja teemat saattavat vahingoittaa tietokonettasi. Haluatko varmasti jatkaa?</translation>
-<translation id="5538728979139612034">Välilehdet jaetaan, jotta saat relevantimpia vastauksia. Brave käyttää avoimen välilehden sisältöä ja URL-osoitetta, kun aloitat uuden keskustelun. Voit muuttaa asetusta milloin tahansa.</translation>
+<translation id="5538728979139612034">Välilehdet jaetaan, jotta saat relevantimpia vastauksia. Crux käyttää avoimen välilehden sisältöä ja URL-osoitetta, kun aloitat uuden keskustelun. Voit muuttaa asetusta milloin tahansa.</translation>
 <translation id="2107224060567800228">Linkitetyt Cruxn palvelut</translation>
 <translation id="5729712731028706266">&amp;Näytä</translation>
 <translation id="5731247495086897348">Liitä ja &amp;siirry</translation>
@@ -6195,7 +6195,7 @@ Voit määrittää samalle toiminnolle useita kytkimiä.</translation>
 <translation id="5758631781033351321">Näet lukulistasi täällä</translation>
 <translation id="5759397201362801675">Valitse mieliala</translation>
 <translation id="5759728514498647443"><ph name="APP_NAME"/> voi lukea dokumentteja, jotka lähetät tulostettavaksi sovelluksen <ph name="APP_NAME"/> kautta.</translation>
-<translation id="479627652412010603">Poista lisäksi selausdata (<ph name="URL"/>). Tämä saattaa kirjata sinut ulos Brave.comista. <ph name="LEARN_MORE"/></translation>
+<translation id="1078284875970359597">Poista lisäksi selausdata (<ph name="URL"/>). Tämä saattaa kirjata sinut ulos Crux.comista. <ph name="LEARN_MORE"/></translation>
 <translation id="576283132499202180">Jos haluat pysyä turvassa verkossa vanhempasi valintojen avulla, kirjaudu omaan profiiliisi tilillä <ph name="USER_EMAIL"/></translation>
 <translation id="5763175484528521679">Päivitysvirhe</translation>
 <translation id="5763751966069581670">USB-laitteita ei löytynyt.</translation>
@@ -6215,7 +6215,7 @@ Voit määrittää samalle toiminnolle useita kytkimiä.</translation>
 <translation id="5776450228446082914">Verkkosivustot, jotka avautuvat molemmissa selaimissa.</translation>
 <translation id="5776571780337000608">Tällä sovelluksella voit avata ja muokata tuettuja tiedostoja tiedostoselaimesta tai muista sovelluksista. Jos haluat valita, mitkä tiedostot avautuvat oletuksena tässä sovelluksessa, <ph name="BEGIN_LINK"/>lue lisää oletussovelluksen valitsemisesta laitteella<ph name="END_LINK"/>.</translation>
 <translation id="4846204067081059585">Avaa Crux</translation>
-<translation id="5778491106820461378">Voit ylläpitää sisäänkirjautuneita Brave-tilejä <ph name="LINK_BEGIN"/>asetuksista<ph name="LINK_END"/>. Sivustoille ja sovelluksille antamasi luvat saattavat koskea kaikkia tilejä. Jos et halua, että sivustot ja sovellukset saavat pääsyn tilitietoihisi, voit kirjautua laitteelle (<ph name="DEVICE_TYPE"/>) vieraana.</translation>
+<translation id="5778491106820461378">Voit ylläpitää sisäänkirjautuneita Crux-tilejä <ph name="LINK_BEGIN"/>asetuksista<ph name="LINK_END"/>. Sivustoille ja sovelluksille antamasi luvat saattavat koskea kaikkia tilejä. Jos et halua, että sivustot ja sovellukset saavat pääsyn tilitietoihisi, voit kirjautua laitteelle (<ph name="DEVICE_TYPE"/>) vieraana.</translation>
 <translation id="5780011244986845107">Valitsemasi kansio sisältää arkaluontoisia tiedostoja. Haluatko varmasti, että <ph name="APP_NAME"/> saa pysyvän lukuoikeuden tähän kansioon?</translation>
 <translation id="5780973441651030252">Prosessien tärkeysjärjestys</translation>
 <translation id="5781120434102258025">Siirrä koulutilin data henkilökohtaiselle tilille</translation>
@@ -6392,7 +6392,7 @@ Voit määrittää samalle toiminnolle useita kytkimiä.</translation>
 <translation id="5906974869830879618">Syötä PIN-koodi</translation>
 <translation id="5908474332780919512">Käynnistä sovellus kun kirjaudut sisään</translation>
 <translation id="5910363049092958439">T&amp;allenna kuva nimellä...</translation>
-<translation id="2862917592194634846">Brave Kääntäjä</translation>
+<translation id="3401744624913381325">Crux Kääntäjä</translation>
 <translation id="5911497236110691522">Vaihda seuraavaan syöttötapaan painamalla <ph name="KEY_CODES"/></translation>
 <translation id="5911545422157959623">Kirjanmerkit eivät ole käytettävissä vierastilassa</translation>
 <translation id="5914016309240354769">Luonto</translation>
@@ -6430,7 +6430,7 @@ Julkinen eksponentti (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bittiä):
 <translation id="594048410531370124">Tuntematon näppäin. <ph name="RESPONSE"/> painamalla mitä tahansa näppäintä.</translation>
 <translation id="5940614040566393493">Pyydä apua</translation>
 <translation id="5941711191222866238">Pienennä</translation>
-<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 salasana tallennetaan vain tälle laitteelle. Jos haluat käyttää sitä muilla laitteilla, tallenna se Brave-tilillesi.}other{{PASSWORD_COUNT} salasanaa tallennetaan vain tälle laitteelle. Jos haluat käyttää niitä muilla laitteilla, tallenna ne Brave-tilillesi.}}</translation>
+<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 salasana tallennetaan vain tälle laitteelle. Jos haluat käyttää sitä muilla laitteilla, tallenna se Crux-tilillesi.}other{{PASSWORD_COUNT} salasanaa tallennetaan vain tälle laitteelle. Jos haluat käyttää niitä muilla laitteilla, tallenna ne Crux-tilillesi.}}</translation>
 <translation id="594221546068848596">Hae sivua tällä: <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
 <translation id="5942779427914696408">Laitteen näkyvyys</translation>
 <translation id="5943127421590245687">Vahvistus onnistui. Jos haluat avata paikallisen datasi lukituksen ja palauttaa sen, anna vanhan laitteen (<ph name="DEVICE_TYPE"/>) salasana.</translation>
@@ -6501,7 +6501,7 @@ Julkinen eksponentti (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bittiä):
 <translation id="5987624353990540124">{COUNT,plural, =1{Eristettyä selainikkunaa ei avata uudelleenkäynnistyksen jälkeen}other{{COUNT} eristettyä selainikkunaa ei avata uudelleenkäynnistyksen jälkeen}}</translation>
 <translation id="598810097218913399">Poista määritys</translation>
 <translation id="5988563937187882754">Katso oikealle</translation>
-<translation id="1269111638239876694">Kun selaat sivustoja, sivujen sisältö salataan ja tallennetaan laitteelle. Tämä voi vaikuttaa Braven suorituskykyyn</translation>
+<translation id="1269111638239876694">Kun selaat sivustoja, sivujen sisältö salataan ja tallennetaan laitteelle. Tämä voi vaikuttaa Cruxn suorituskykyyn</translation>
 <translation id="5990266201903445068">Vain Wi-Fi</translation>
 <translation id="5990386583461751448">Käännetty</translation>
 <translation id="5991039386730545918">Valittua sivun väriteemaa käytetään vain, kun järjestelmän suuri kontrasti on päällä</translation>
@@ -6526,7 +6526,7 @@ Julkinen eksponentti (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bittiä):
 <translation id="6007053304250788613">Vain yhden näytön voi jättää pois peilaustilasta</translation>
 <translation id="6007240208646052708">Puhehaku ei ole käytettävissä kielelläsi.</translation>
 <translation id="6007858579659393165">Välilehdillä on uusi läpinäkyvä ulkoasu</translation>
-<translation id="2626511583221319874">Kun tämä on päällä, Brave Kääntäjä tarjoaa sivustojen kääntämistä haluamallesi kielelle. Se voi myös kääntää sivustoja automaattisesti.</translation>
+<translation id="228427071357084599">Kun tämä on päällä, Crux Kääntäjä tarjoaa sivustojen kääntämistä haluamallesi kielelle. Se voi myös kääntää sivustoja automaattisesti.</translation>
 <translation id="6011193465932186973">Sormenjälki</translation>
 <translation id="6011308810877101166">Paranna hakuehdotuksia</translation>
 <translation id="6011908034087870826">Lähetetään linkki: <ph name="DEVICE_NAME"/></translation>
@@ -6568,7 +6568,7 @@ Julkinen eksponentti (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bittiä):
 <translation id="6052488962264772833">Aloita striimaus kirjoittamalla käyttökoodi</translation>
 <translation id="6052557981901634648">Suunnittele</translation>
 <translation id="6052976518993719690">SSL-varmenteen myöntäjä</translation>
-<translation id="5270972322901415631">Ha&amp;e tätä sivua Braven avulla…</translation>
+<translation id="5270972322901415631">Ha&amp;e tätä sivua Cruxn avulla…</translation>
 <translation id="6054284857788651331">Äskettäin suljettu välilehtiryhmä</translation>
 <translation id="6054819000749443354">Avaa järjestelmäasetukset</translation>
 <translation id="6054961935262556546">Muuta näkyvyyttä</translation>
@@ -6646,7 +6646,7 @@ Julkinen eksponentti (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bittiä):
 <translation id="6110794992500777605">Omat pikakuvakkeet ja sivustot</translation>
 <translation id="611080676871930948">Lähetä palautetta lukutilasta</translation>
 <translation id="6111718295497931251">Poista pääsy Google Driveen</translation>
-<translation id="934027498329250030">Kysy Bravelta aiheesta "<ph name="SEARCH_TERMS"/>"</translation>
+<translation id="934027498329250030">Kysy Cruxlta aiheesta "<ph name="SEARCH_TERMS"/>"</translation>
 <translation id="6112727384379533756">Lisää tukipyyntö</translation>
 <translation id="7676995779436500297">Valitse oletushakukone Crux-selainta ja käynnistysohjelmaa (<ph name="DEVICE_TYPE"/>) varten</translation>
 <translation id="6113832060210023016">käynnistysohjelma + klikkaus</translation>
@@ -6814,7 +6814,7 @@ Julkinen eksponentti (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bittiä):
 <translation id="6239558157302047471">Lataa kehys uudelleen</translation>
 <translation id="6240637845286751292">Sallittu. Ota käyttöön <ph name="LINK_BEGIN"/>järjestelmän sijainnin käyttö<ph name="LINK_END"/>.</translation>
 <translation id="6240821072888636753">Kysy aina</translation>
-<translation id="4174528239215311406">Jos haluat käyttää Brave Salasanoja käyttöjärjestelmäsi kanssa, käynnistä Brave uudelleen ja salli pääsy tietokoneesi Salasanoihin. Välilehdet avataan uudelleen uudelleenkäynnistyksen jälkeen.</translation>
+<translation id="4174528239215311406">Jos haluat käyttää Crux Salasanoja käyttöjärjestelmäsi kanssa, käynnistä Crux uudelleen ja salli pääsy tietokoneesi Salasanoihin. Välilehdet avataan uudelleen uudelleenkäynnistyksen jälkeen.</translation>
 <translation id="6241530762627360640">Käyttää järjestelmäsi kanssa laitepariksi liitettyjen Bluetooth-laitteiden tietoja ja löytää lähellä olevia Bluetooth-laitteita.</translation>
 <translation id="6241844896329831164">Käyttöoikeutta ei tarvita</translation>
 <translation id="6242589501614145408">Nollaa suojausavain</translation>
@@ -6823,7 +6823,7 @@ Julkinen eksponentti (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bittiä):
 <translation id="6243774244933267674">Palvelin ei ole käytettävissä</translation>
 <translation id="6244245036423700521">Tuo ONC-tiedosto</translation>
 <translation id="6244558433635108262">{COUNT,plural, =1{Eristettyä selainikkunaa ei avata uudelleen.}other{# eristettyä selainikkunaa ei avata uudelleen.}}</translation>
-<translation id="5455369595872837596">Pääset siihen Braven Salasanojen kautta.</translation>
+<translation id="5455369595872837596">Pääset siihen Cruxn Salasanojen kautta.</translation>
 <translation id="2608597470221789302">Cruxn Salasanojen ylläpito</translation>
 <translation id="6247620186971210352">Sovelluksia ei löytynyt.</translation>
 <translation id="6247708409970142803"><ph name="PERCENTAGE"/> %</translation>
@@ -6850,7 +6850,7 @@ Julkinen eksponentti (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bittiä):
 <translation id="6264485186158353794">Takaisin suojaukseen</translation>
 <translation id="6264636978858465832">Salasanat tarvitsee lisää pääsyoikeuksia</translation>
 <translation id="626495329434552273">Salli näppäimistösyötön ohittaminen</translation>
-<translation id="4597203564165191879">Kun olet kirjautunut sisään, voit käyttää esimerkiksi Brave-tilille tallennettuja kirjanmerkkejä ja laajennuksia kaikilla laitteillasi</translation>
+<translation id="4597203564165191879">Kun olet kirjautunut sisään, voit käyttää esimerkiksi Crux-tilille tallennettuja kirjanmerkkejä ja laajennuksia kaikilla laitteillasi</translation>
 <translation id="6265159465845424232">Kysy ennen Microsoft-tiedostojen kopioimista tai siirtämistä Microsoft OneDriveen</translation>
 <translation id="6265687851677020761">Poista portti</translation>
 <translation id="6266532094411434237">Yhdistetään: <ph name="DEVICE"/></translation>
@@ -6983,7 +6983,7 @@ Julkinen eksponentti (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bittiä):
 <translation id="6372413553057593904">Ei-aktiivinen välilehti: <ph name="WINDOW_TITLE"/></translation>
 <translation id="6374077068638737855">Iceweasel</translation>
 <translation id="6374469231428023295">Yritä uudelleen</translation>
-<translation id="3816315808514424202">Brave-sovellusten vanhoja versioita ei voi avata Linux-laitteilla joulukuun 2022 jälkeen. Ota yhteyttä järjestelmänvalvojaan ja pyydä häntä päivittämään tai poistamaan sovellus.</translation>
+<translation id="3816315808514424202">Crux-sovellusten vanhoja versioita ei voi avata Linux-laitteilla joulukuun 2022 jälkeen. Ota yhteyttä järjestelmänvalvojaan ja pyydä häntä päivittämään tai poistamaan sovellus.</translation>
 <translation id="6377268785556383139">1 tulos: <ph name="SEARCH_TEXT"/></translation>
 <translation id="6378392501584240055">Avaa Wi-Fi-verkkojen lista</translation>
 <translation id="6379228010899751161">Vahvista henkilöllisyytesi, jotta voit aina käyttää tililläsi olevia salasanoja: <ph name="ACCOUNT_EMAIL"/></translation>
@@ -7027,7 +7027,7 @@ Julkinen eksponentti (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bittiä):
 <translation id="6410257289063177456">Kuvatiedostot </translation>
 <translation id="6410328738210026208">Vaihda kanavaa ja tee Powerwash</translation>
 <translation id="6410390304316730527">Selaussuoja parantaa suojaustasi, jos hyökkääjä yrittää huijata sinua tekemään jotain vaarallista, kuten asentamaan haittaohjelmia tai paljastamaan henkilötietoja (esimerkiksi salasanoja, puhelinnumeroita tai credit-kortin tietoja). Jos laitat sen pois päältä, ole varovainen tuntemattomilla tai huonomaineisilla sivustoilla.</translation>
-<translation id="6953547846348320454">Kun olet kirjautunut sisään, voit käyttää esimerkiksi Brave-tilille tallennettuja teemoja ja asetuksia kaikilla laitteillasi</translation>
+<translation id="6953547846348320454">Kun olet kirjautunut sisään, voit käyttää esimerkiksi Crux-tilille tallennettuja teemoja ja asetuksia kaikilla laitteillasi</translation>
 <translation id="6411135999030237579">Toista näppäin automaattisesti painamalla pitkään</translation>
 <translation id="6415757856498750027">Saat kirjaimen "u" kirjoittamalla "w".</translation>
 <translation id="6415900369006735853">Yhdistä internetiin puhelimella</translation>
@@ -7147,7 +7147,7 @@ Julkinen eksponentti (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bittiä):
 <translation id="6508261954199872201">Sovellus: <ph name="APP_NAME"/></translation>
 <translation id="6511827214781912955">Sinun kannattaa poistaa <ph name="FILENAME"/>, jotta laitteen muut käyttäjät eivät näe salasanojasi</translation>
 <translation id="6512759338201777379">Luotu kuva <ph name="INDEX"/> / <ph name="SUBJECT"/>, tunnelma: <ph name="MOOD"/></translation>
-<translation id="6513247462497316522">Brave käyttää mobiilitiedonsiirtoa, jos et ole yhteydessä toiseen verkkoon.</translation>
+<translation id="6513247462497316522">Crux käyttää mobiilitiedonsiirtoa, jos et ole yhteydessä toiseen verkkoon.</translation>
 <translation id="6514010653036109809">Käytettävissä oleva laite:</translation>
 <translation id="6516990372629061585">Katso Linuxista tuodut varmenteet</translation>
 <translation id="6517382055541687102">Valituksi laitteeksi vaihdettu <ph name="DEVICE_NAME"/></translation>
@@ -7175,7 +7175,7 @@ Julkinen eksponentti (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bittiä):
 <translation id="6532101170117367231">Tallenna Google Driveen</translation>
 <translation id="6532106788206463496">Tallenna muutokset</translation>
 <translation id="6532663472409656417">Yritys rekisteröity</translation>
-<translation id="2326703104633309781">Käytä Brave Kääntäjää</translation>
+<translation id="8098455589568010142">Käytä Crux Kääntäjää</translation>
 <translation id="65334502113648172">Pienennä tai laajenna näyttöaluetta nuolinäppäimillä. Voit liikkua näyttöalueella painamalla vaihto ja + ja käyttämällä sitten nuolinäppäimiä.</translation>
 <translation id="6534018044332449019">Sovelluksia ei ole asennettu.</translation>
 <translation id="6535331821390304775"><ph name="ORIGIN"/> saa aina avata tällaiset linkit sovelluksessaan</translation>
@@ -7194,7 +7194,7 @@ Julkinen eksponentti (<ph name="PUBLIC_EXPONENT_NUM_BITS"/> bittiä):
 <translation id="6547354035488017500">Vapauta vähintään 512 Mt tilaa, tai laite ei enää vastaa. Voit vapauttaa tilaa poistamalla laitteelle tallennettuja tiedostoja.</translation>
 <translation id="6548240707386871455">Parannetun automaattisen täytön pikanäppäinyhdistelmä</translation>
 <translation id="654871471440386944">Laitetaanko näppäimistöselaaminen päälle?</translation>
-<translation id="2892841437207418944">Avaa Brave Haun sivupaneeli</translation>
+<translation id="2892841437207418944">Avaa Crux Haun sivupaneeli</translation>
 <translation id="6549038875972762904">Valitse asetukset uudelleen</translation>
 <translation id="6550675742724504774">Asetukset</translation>
 <translation id="6550790536557204077"><ph name="MANAGER"/> <ph name="BEGIN_LINK"/>ylläpitää profiiliasi<ph name="END_LINK"/></translation>
@@ -7292,7 +7292,7 @@ Sinulla on vielä # vaarantunutta salasanaa. Crux Salasanat suosittelee, että t
 <translation id="6613267708691765962">Haittaohjelmien tarkistus käynnissä…</translation>
 <translation id="6614219106064338118">Aloita chat</translation>
 <translation id="6615455863669487791">Näytä</translation>
-<translation id="5146630705831894319">Tarjoa Brave Kääntäjää muunkielisillä sivustoilla ja PDF-tiedostoissa</translation>
+<translation id="3900309297645615926">Tarjoa Crux Kääntäjää muunkielisillä sivustoilla ja PDF-tiedostoissa</translation>
 <translation id="6618013221808317456">Älä salli sivustojen käyttää JavaScript-optimointia</translation>
 <translation id="6618154741503063152">Ei voi ladata. Liitteitä ei sallita.</translation>
 <translation id="6619058681307408113">Line Printer Daemon ‑protokolla (LPD)</translation>
@@ -7386,7 +7386,7 @@ Sinulla on vielä # vaarantunutta salasanaa. Crux Salasanat suosittelee, että t
 <translation id="6686665106869989887">Välilehti siirretty oikealle</translation>
 <translation id="6686676261102452995">Avasit tänään</translation>
 <translation id="6686817083349815241">Tallenna salasanasi</translation>
-<translation id="8244419959467378067">Vaihda Brave Salasanojen PIN-koodi</translation>
+<translation id="8244419959467378067">Vaihda Crux Salasanojen PIN-koodi</translation>
 <translation id="6687079240787935001">Piilota <ph name="MODULE_TITLE"/></translation>
 <translation id="6689092196793298127">Järjestäjä</translation>
 <translation id="6689948774466767379">Hiiren painikkeet</translation>
@@ -7408,11 +7408,11 @@ Sinulla on vielä # vaarantunutta salasanaa. Crux Salasanat suosittelee, että t
 <translation id="6703109186846420472">,</translation>
 <translation id="670431355064244920">Pieni kohdistus</translation>
 <translation id="6706210727756204531">Laajuus</translation>
-<translation id="6707122714992751648">Suorittaa Brave-käyttöjärjestelmän diagnostiikkatestit</translation>
+<translation id="6707122714992751648">Suorittaa Crux-käyttöjärjestelmän diagnostiikkatestit</translation>
 <translation id="6707389671160270963">SSL-asiakasvarmenne</translation>
 <translation id="6707671917294473995">Verkkosivustot eivät saa käyttää kameraasi</translation>
 <translation id="6709002550153567782">{NUM_PAGES,plural, =0{<ph name="PAGE_TITLE"/>}=1{<ph name="PAGE_TITLE"/> ja 1 muu välilehti}other{<ph name="PAGE_TITLE"/> ja # muuta välilehteä}}</translation>
-<translation id="8994139474789535427">Braven palveluiden asetukset</translation>
+<translation id="8994139474789535427">Cruxn palveluiden asetukset</translation>
 <translation id="6710213216561001401">Edellinen</translation>
 <translation id="6710394144992407503">Tarkista kirjoitusvirheet, kun kirjoitat tekstiä verkkosivuilla</translation>
 <translation id="6711236403841768371">Ennen <ph name="END_DATE"/></translation>
@@ -7499,7 +7499,7 @@ Sinulla on vielä # vaarantunutta salasanaa. Crux Salasanat suosittelee, että t
 <translation id="6777817260680419853">Uudelleenohjaus estetty</translation>
 <translation id="6777845730143344223">Lue lisää Passpoint-tilauksista</translation>
 <translation id="6779092717724412415">Jos haluat luoda tällaisen korostuksen, valitse tekstiä ja klikkaa sitä hiiren kakkospainikkeella.</translation>
-<translation id="4302311572898487420">Brave Salasanat tarvitsee pääsyn MacOS-avainnippuun</translation>
+<translation id="4302311572898487420">Crux Salasanat tarvitsee pääsyn MacOS-avainnippuun</translation>
 <translation id="677965093459947883">Hyvin pieni</translation>
 <translation id="6781005693196527806">Ylläpidä (&amp;M) hakukoneita…</translation>
 <translation id="6781284683813954823">Doodle-linkki</translation>
@@ -7576,7 +7576,7 @@ Sinulla on vielä # vaarantunutta salasanaa. Crux Salasanat suosittelee, että t
 <translation id="6825184156888454064">Lajittele nimen mukaan</translation>
 <translation id="6827121912381363404">Salli kaikkien laajennuksien lukea ja muuttaa sivustoa (<ph name="PERMITTED_SITE"/>)</translation>
 <translation id="1553548525520681305">Sovelluksesi ja asetuksesi synkronoidaan kaikilla Crux-käyttöjärjestelmää käyttävillä laitteilla, joilla olet kirjautuneena Crux-tilillesi. Näet selaimen synkronointiasetukset <ph name="LINK_BEGIN"/>Cruxn asetuksista<ph name="LINK_END"/>.</translation>
-<translation id="8295391943105726234">Brave-sovellusten vanhoja versioita ei voi avata Windows-laitteilla joulukuun 2022 jälkeen. Ota yhteyttä järjestelmänvalvojaan ja pyydä häntä päivittämään tai poistamaan sovellus.</translation>
+<translation id="8295391943105726234">Crux-sovellusten vanhoja versioita ei voi avata Windows-laitteilla joulukuun 2022 jälkeen. Ota yhteyttä järjestelmänvalvojaan ja pyydä häntä päivittämään tai poistamaan sovellus.</translation>
 <translation id="6828182567531805778">Synkronoi datasi lisäämällä tunnuslauseesi</translation>
 <translation id="6828860976882136098">Automaattisten päivitysten käyttöönotto kaikille käyttäjille epäonnistui (suoritusvirhe valmistelun aikana: <ph name="ERROR_NUMBER"/>).</translation>
 <translation id="3612701497488177767">Näet kalenterisi, joten voit helposti siirtyä seuraavaan tapahtumaan Crux Kalenterissa.
@@ -7648,7 +7648,7 @@ Sinulla on vielä # vaarantunutta salasanaa. Crux Salasanat suosittelee, että t
 <translation id="6871644448911473373">OCSP-vastaus: <ph name="LOCATION"/></translation>
 <translation id="6871860225073478239">Kielet…</translation>
 <translation id="6873156759937047811">PIN-koodi:</translation>
-<translation id="5189979109199910058">Kun Brave Kääntäjä on päällä, se tarjoaa sivustojen ja PDF-tiedostojen kääntämistä haluamallesi kielelle. Se voi myös kääntää sivustoja automaattisesti.</translation>
+<translation id="1461267037776518038">Kun Crux Kääntäjä on päällä, se tarjoaa sivustojen ja PDF-tiedostojen kääntämistä haluamallesi kielelle. Se voi myös kääntää sivustoja automaattisesti.</translation>
 <translation id="6873571253135628430">Muuta sivuston lupia</translation>
 <translation id="6874986444867497677">Asennus ei onnistunut. Yritä uudelleen tai sulje tämä ikkuna.</translation>
 <translation id="6876155724392614295">Pyörä</translation>
@@ -7681,7 +7681,7 @@ Sinulla on vielä # vaarantunutta salasanaa. Crux Salasanat suosittelee, että t
 <translation id="6900654715912436255">Haluatko varmasti poistaa tämän hakukoneen?</translation>
 <translation id="6900883974539674431">Luo välilehtiryhmiä, jotka tallentuvat ja päivittyvät automaattisesti kaikilla laitteillasi</translation>
 <translation id="6901024547292737736"><ph name="ACTUAL_CHAR_COUNT"/>/<ph name="MAX_CHAR_COUNT"/></translation>
-<translation id="726370530125960771">Kun haet selaushistoriaa, historiahaut, parhaiden vastaavuuksien sivusisältö ja luodut tekoälymallin tuotokset lähetetään Bravelle</translation>
+<translation id="726370530125960771">Kun haet selaushistoriaa, historiahaut, parhaiden vastaavuuksien sivusisältö ja luodut tekoälymallin tuotokset lähetetään Cruxlle</translation>
 <translation id="6902066522699286937">Esikatselun ääni</translation>
 <translation id="6902336033320348843">Osiota ei tueta: <ph name="ERROR_LINE"/></translation>
 <translation id="7118551257572502094">Datasi synkronoidaan kaikilla Crux-selaimilla, joille olet laittanut synkronoinnin päälle tällä tilillä. Löydät Crux-käyttöjärjestelmän synkronointiasetukset <ph name="LINK_BEGIN"/>Crux-käyttöjärjestelmän asetuksista<ph name="LINK_END"/>.</translation>
@@ -7750,7 +7750,7 @@ Sinulla on vielä # vaarantunutta salasanaa. Crux Salasanat suosittelee, että t
 <translation id="695817292005698051">Eleen tunnistuksen kynnys</translation>
 <translation id="6959882218873172284">POST-pyyntö</translation>
 <translation id="6960133692707095572">Jatka ilman tukipyyntöä</translation>
-<translation id="8979541182892637256">Puhetiedostojen (<ph name="LANGUAGE"/>) lataaminen epäonnistui. Lataamista yritetään myöhemmin. Puhe lähetetään Bravelle käsittelyyn, kunnes lataus on valmis.</translation>
+<translation id="8979541182892637256">Puhetiedostojen (<ph name="LANGUAGE"/>) lataaminen epäonnistui. Lataamista yritetään myöhemmin. Puhe lähetetään Cruxlle käsittelyyn, kunnes lataus on valmis.</translation>
 <translation id="6961327401577924850">Sivustot etsivät yleensä Bluetooth-laitteita esimerkiksi ottaakseen käyttöön tai synkronoidakseen vähän virtaa käyttävän majakan, terveys- tai liikuntaseurannan tai älylampun</translation>
 <translation id="6963772203726867701">Ei havaittu</translation>
 <translation id="6963872466817251924">Tekstikohdistimen korostus</translation>
@@ -7854,7 +7854,7 @@ Sinulla on vielä # vaarantunutta salasanaa. Crux Salasanat suosittelee, että t
 <translation id="7030304022046916278">Lähettää URL-osoitteita Selaussuojan tarkistettavaksi</translation>
 <translation id="7030695672997239647">Klikkaa välilehteä kakkospainikkeella, valitse Lisää välilehti ryhmään ja valitse sitten Uusi ryhmä</translation>
 <translation id="7031608529463141342"><ph name="WINDOW_TITLE"/> – Sarjaportti yhdistetty</translation>
-<translation id="7014059615108255384">Brave-tili: <ph name="USER_EMAIL"/></translation>
+<translation id="7014059615108255384">Crux-tili: <ph name="USER_EMAIL"/></translation>
 <translation id="7033616203784997570">Syöte voi olla enintään 62 merkkiä</translation>
 <translation id="7033731598469029604">Automaattiselaus</translation>
 <translation id="70356134210715500">Ota avainkoodit käyttöön</translation>
@@ -7864,7 +7864,7 @@ Sinulla on vielä # vaarantunutta salasanaa. Crux Salasanat suosittelee, että t
 <translation id="7037509989619051237">Esikatseltava teksti</translation>
 <translation id="7037633074390821254">DNS- tai CIDR-rajoitus</translation>
 <translation id="7038632520572155338">Kytkimen käyttö</translation>
-<translation id="7038710352229712897">Lisää toinen Brave-tili: <ph name="USER_NAME"/></translation>
+<translation id="7038710352229712897">Lisää toinen Crux-tili: <ph name="USER_NAME"/></translation>
 <translation id="7039326228527141150">Käyttää myyjän <ph name="VENDOR_NAME"/> USB-laitteita</translation>
 <translation id="7039697949826432881">Ei voi ladata. Tiedosto ylittää suurimman tuetun koon (<ph name="MAX_FILE_SIZE"/> Mt).</translation>
 <translation id="7039912931802252762">Microsoftin älykorttikirjautuminen</translation>
@@ -7918,7 +7918,7 @@ Sinulla on vielä # vaarantunutta salasanaa. Crux Salasanat suosittelee, että t
 <translation id="5104901478213157523">Kysy Cruxlta tästä sivusta: <ph name="PAGE_TITLE"/></translation>
 <translation id="708550780726587276">(ei määritetty)</translation>
 <translation id="7086377898680121060">Lisää kirkkautta.</translation>
-<translation id="7086672505018440886">Sisällytä Braven lokitiedostot arkistoon.</translation>
+<translation id="7086672505018440886">Sisällytä Cruxn lokitiedostot arkistoon.</translation>
 <translation id="7088434364990739311">Päivitystarkistuksen käynnistäminen epäonnistui (virhekoodi <ph name="ERROR"/>).</translation>
 <translation id="7088960765736518739">Kytkimen käyttö</translation>
 <translation id="7089253021944603172">Välilehti on taas aktiivinen</translation>
@@ -8319,7 +8319,7 @@ Sinulla on vielä # vaarantunutta salasanaa. Crux Salasanat suosittelee, että t
 <translation id="7395774987022469191">Koko näyttö</translation>
 <translation id="7396017167185131589">Jaetut kansiot näkyvät täällä</translation>
 <translation id="7396845648024431313"><ph name="APP_NAME"/> käynnistyy tietokoneen käynnistyksen yhteydessä ja on käynnissä taustalla vielä kaikkien <ph name="PRODUCT_NAME"/> -ikkunoiden sulkemisen jälkeen.</translation>
-<translation id="7398815534290329738">Keskustelut tarkastetaan ja niitä käytetään Braven tekoälyn kehittämiseen. Gemini on tekoäly ja voi tehdä virheitä. Osa sisällöstä ei välttämättä sovi kaikille. Voit <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>ylläpitää toimintaa<ph name="END_LINK_MANAGE_ACTIVITY"/>, mukaan lukien sijaintitietoja. <ph name="BEGIN_LINK_LEARN_MORE"/>Lue lisää vaihtoehdoista<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="7398815534290329738">Keskustelut tarkastetaan ja niitä käytetään Cruxn tekoälyn kehittämiseen. Gemini on tekoäly ja voi tehdä virheitä. Osa sisällöstä ei välttämättä sovi kaikille. Voit <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>ylläpitää toimintaa<ph name="END_LINK_MANAGE_ACTIVITY"/>, mukaan lukien sijaintitietoja. <ph name="BEGIN_LINK_LEARN_MORE"/>Lue lisää vaihtoehdoista<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="7399045143794278225">Muokkaa synkronointia</translation>
 <translation id="7399616692258236448">Sijaintipyynnöt estetään automaattisesti kaikilla muilla paitsi sallituilla sivustoilla</translation>
 <translation id="7399802613464275309">Turvatarkistus</translation>
@@ -8389,12 +8389,12 @@ Sinulla on vielä # vaarantunutta salasanaa. Crux Salasanat suosittelee, että t
 <translation id="7434969625063495310">Tulostuspalvelinta ei voitu asentaa. Tarkista palvelimen asetukset ja yritä uudelleen.</translation>
 <translation id="7435500219604275502">Ota päivitys käyttöön</translation>
 <translation id="7439519621174723623">Jatka lisäämällä laitteen nimi</translation>
-<translation id="7404610376221341525">Brave Haku</translation>
+<translation id="2774602160722289395">Crux Haku</translation>
 <translation id="7441736921018636843">Jos haluat muuttaa tätä, <ph name="BEGIN_LINK"/>nollaa synkronointi<ph name="END_LINK"/> poistaaksesi synkronoinnin tunnuslauseen</translation>
 <translation id="7441830548568730290">Muut käyttäjät</translation>
 <translation id="744341768939279100">Luo uusi profiili</translation>
 <translation id="744366959743242014">Ladataan dataa – tämä voi kestää muutaman sekunnin.</translation>
-<translation id="6470635120107893736">Käytä salasanojasi kaikkialla ollessasi kirjautuneena Brave-tilille</translation>
+<translation id="6470635120107893736">Käytä salasanojasi kaikkialla ollessasi kirjautuneena Crux-tilille</translation>
 <translation id="7444176988908839653">{COUNT,plural, =0{Evästeet estetään uudelleen tänään}=1{Evästeet estetään uudelleen huomenna}other{# päivää ennen kuin evästeet estetään uudelleen}}</translation>
 <translation id="7448430327655618736">asentaa sovellukset automaattisesti</translation>
 <translation id="7448664748118305024">Poista data, jota sivustot ovat tallentaneet laitteellesi, sulkiessasi kaikki ikkunat</translation>
@@ -8541,7 +8541,7 @@ Sinulla on vielä # vaarantunutta salasanaa. Crux Salasanat suosittelee, että t
 <translation id="7563576896417108627">Muokkaus ja hallinta: <ph name="APP_NAME"/>. Päivitys on saatavilla.</translation>
 <translation id="756445078718366910">Avaa selainikkuna</translation>
 <translation id="7564847347806291057">Lopeta prosessi</translation>
-<translation id="756503097602602175">Voit ylläpitää sisäänkirjautuneita Brave-tilejä <ph name="LINK_BEGIN"/>asetuksista<ph name="LINK_END"/>. Sivustoille ja sovelluksille antamasi luvat saattavat koskea kaikkia tilejä. Jos et halua, että sivustot ja sovellukset saavat pääsyn tilitietoihisi, voit kirjautua laitteelle (<ph name="DEVICE_TYPE"/>) vieraana tai selata verkkoa <ph name="LINK_2_BEGIN"/>incognito-ikkunassa<ph name="LINK_2_END"/>.</translation>
+<translation id="756503097602602175">Voit ylläpitää sisäänkirjautuneita Crux-tilejä <ph name="LINK_BEGIN"/>asetuksista<ph name="LINK_END"/>. Sivustoille ja sovelluksille antamasi luvat saattavat koskea kaikkia tilejä. Jos et halua, että sivustot ja sovellukset saavat pääsyn tilitietoihisi, voit kirjautua laitteelle (<ph name="DEVICE_TYPE"/>) vieraana tai selata verkkoa <ph name="LINK_2_BEGIN"/>incognito-ikkunassa<ph name="LINK_2_END"/>.</translation>
 <translation id="7566723889363720618">F12</translation>
 <translation id="7566969018588966785">Luo näppäinyhdistelmä</translation>
 <translation id="7567100268516475532">Siirrä välilehti jaettuun näkymään</translation>
@@ -8598,7 +8598,7 @@ Sinulla on vielä # vaarantunutta salasanaa. Crux Salasanat suosittelee, että t
 <translation id="7612497353238585898">Aktiivinen sivusto</translation>
 <translation id="7612655942094160088">Liitettyjen puhelimien ominaisuuksien käyttöönotto.</translation>
 <translation id="7612989789287281429">Kirjaudutaan sisään…</translation>
-<translation id="4524799076012309153">Asenna Brave Haku ‑laajennus Microsoft Edgelle</translation>
+<translation id="3918784458766456893">Asenna Crux Haku ‑laajennus Microsoft Edgelle</translation>
 <translation id="7615365294369022248">Tilin lisäämisessä tapahtui virhe</translation>
 <translation id="7616964248951412133">Sivustot käyttävät tätä ominaisuutta hiiren syötön tallentamiseen ja käyttämiseen (esimerkiksi peleissä tai etäkäyttösovelluksissa)</translation>
 <translation id="7617263010641145920">Ota Play Kauppa käyttöön</translation>
@@ -8783,7 +8783,7 @@ Tällaisia tietoja voivat olla esimerkiksi asennetut ohjelmistot, tiedostot, sel
 Poista määritys painamalla määritettyä kytkintä tai näppäintä.</translation>
 <translation id="7745554356330788383">Päivitä tämä sivu, jos haluat ottaa laajennuksen (<ph name="EXTENSION_NAME"/>) päivitetyt asetukset käyttöön tällä sivustolla</translation>
 <translation id="7745677556280361868">Poistetaanko tämä verkko Passpoint-tilaussivulta?</translation>
-<translation id="240347841419137708">Brave voi käyttää tekoälymalleja, jotka toimivat suoraan laitteellasi, tarjotakseen esimerkiksi huijausten tunnistuksen. Kun asetus on pois päältä, nämä ominaisuudet eivät välttämättä toimi. <ph name="BEGIN_LINK"/>Lue lisää laitepohjaisesta tekoälystä<ph name="END_LINK"/>.</translation>
+<translation id="240347841419137708">Crux voi käyttää tekoälymalleja, jotka toimivat suoraan laitteellasi, tarjotakseen esimerkiksi huijausten tunnistuksen. Kun asetus on pois päältä, nämä ominaisuudet eivät välttämättä toimi. <ph name="BEGIN_LINK"/>Lue lisää laitepohjaisesta tekoälystä<ph name="END_LINK"/>.</translation>
 <translation id="7750228210027921155">Kuva kuvassa</translation>
 <translation id="7751260505918304024">Näytä kaikki</translation>
 <translation id="7752832973194460442">Android-sovelluksen tiedot</translation>
@@ -8831,7 +8831,7 @@ Poista määritys painamalla määritettyä kytkintä tai näppäintä.</transla
 <translation id="7777624210360383048">Pikanäppäin <ph name="SHORTCUT"/>: <ph name="EXTENSION_NAME"/></translation>
 <translation id="777852709704682967">&amp;Avaa kirjanmerkkien hallinta</translation>
 <translation id="7779840061887151693">näyttö</translation>
-<translation id="7780716468751073938">Geminin kanssa käymiäsi keskusteluita tai <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Brave Workspace ‑dataasi<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> ei tarkasteta eikä käytetä generatiivisten tekoälymallien parantamiseen. Gemini on tekoäly ja voi tehdä virheitä. Osa sisällöstä ei välttämättä sovi kaikille.</translation>
+<translation id="7780716468751073938">Geminin kanssa käymiäsi keskusteluita tai <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Crux Workspace ‑dataasi<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> ei tarkasteta eikä käytetä generatiivisten tekoälymallien parantamiseen. Gemini on tekoäly ja voi tehdä virheitä. Osa sisällöstä ei välttämättä sovi kaikille.</translation>
 <translation id="7780992949171378848">Lähetä sivustoille pyyntö olla käyttämättä dataasi</translation>
 <translation id="7133029962458727180">Ei enää ehdotuksia Cruxlta</translation>
 <translation id="7782717250816686129">Tallenna kirjautumisnäytölle pysyvää dataa ja lisää kirjautumistiedot käyttökertaan.</translation>
@@ -9322,7 +9322,7 @@ Tallenna avaintiedosto suojattuun sijaintiin. Tarvitset sitä, jos haluat luoda 
 <translation id="814870937590541483">Lisää Google Drive ‑tiedostojen toimintoja</translation>
 <translation id="8148760431881541277">Rajoita sisäänkirjautumista</translation>
 <translation id="8149596686567059924">Päivityspakettia ei voitu purkaa.</translation>
-<translation id="932155016683443951">Jos haluat käyttää tallennettuja salasanoja puhelimellasi, lataa Brave iOS:lle ja kirjaudu sisään Brave-tilille.</translation>
+<translation id="932155016683443951">Jos haluat käyttää tallennettuja salasanoja puhelimellasi, lataa Crux iOS:lle ja kirjaudu sisään Crux-tilille.</translation>
 <translation id="8150396590017071059">Vaihda Salasanojen PIN-koodi</translation>
 <translation id="8151057139207656239">Koontiversion tiedot kopioitu</translation>
 <translation id="815114315010033526">Käytä QR-koodia</translation>
@@ -9379,7 +9379,7 @@ Tallenna avaintiedosto suojattuun sijaintiin. Tarvitset sitä, jos haluat luoda 
 <translation id="8199300056570174101">Verkon ja laitteen ominaisuudet</translation>
 <translation id="8200772114523450471">Jatka</translation>
 <translation id="8202827109322349110">Avaa perusmuokkaajassa</translation>
-<translation id="912225951896594871">Brave Haun paneeli</translation>
+<translation id="912225951896594871">Crux Haun paneeli</translation>
 <translation id="8203152941016626022">Lähijakaminen laitteen nimi</translation>
 <translation id="8203732864715032075">Voit saada ilmoituksia, ja tämä tietokone voidaan muistaa oletuksena Messages-sovellusta käytettäessä. <ph name="LINK_BEGIN"/>Lisätietoja<ph name="LINK_END"/></translation>
 <translation id="8203795194971602413">Klikkaus kakkospainikkeella</translation>
@@ -9615,7 +9615,7 @@ Tallenna avaintiedosto suojattuun sijaintiin. Tarvitset sitä, jos haluat luoda 
 <translation id="8376451933628734023">Jos tämä verkkosovellus yrittää huijata sinua luulemaan, että se on jokin toinen sovellus, poista se.</translation>
 <translation id="8376532149031784008">Päivitetään sivua <ph name="DOMAIN"/>…</translation>
 <translation id="8376610503048439696">Järjestelmänvalvojan asentamat laajennukset voivat edelleen lukea ja muuttaa tätä sivustoa</translation>
-<translation id="2790916299775928255">Brave Haun sivupaneeli</translation>
+<translation id="2790916299775928255">Crux Haun sivupaneeli</translation>
 <translation id="837790003026572432">Tämä laite ei tue välilehden äänten striimausta</translation>
 <translation id="8378714024927312812">Organisaatiosi ylläpitämä</translation>
 <translation id="8379988659465232385">Nimi ei voi olla tyhjä</translation>
@@ -9654,7 +9654,7 @@ Tallenna avaintiedosto suojattuun sijaintiin. Tarvitset sitä, jos haluat luoda 
 <translation id="8410133743809404768">Voit hakea osoitepalkista @history-komennolla tai Historia-sivulta</translation>
 <translation id="8411043186249152291">koko näyttö</translation>
 <translation id="8412136526970428322">Sallittu: <ph name="PERMISSION"/> ja <ph name="COUNT"/> muuta</translation>
-<translation id="4079543638040839237"><ph name="BEGIN_LINK1"/>Braven ehtoja<ph name="END_LINK1"/> ja <ph name="BEGIN_LINK2"/>Gemini-sovellusten tietosuojailmoitusta<ph name="END_LINK2"/> sovelletaan.</translation>
+<translation id="4079543638040839237"><ph name="BEGIN_LINK1"/>Cruxn ehtoja<ph name="END_LINK1"/> ja <ph name="BEGIN_LINK2"/>Gemini-sovellusten tietosuojailmoitusta<ph name="END_LINK2"/> sovelletaan.</translation>
 <translation id="3557744942374560988">Suojaa vaaralliseksi tiedettyjä sivustoja, latauksia ja laajennuksia vastaan. Kun käyt sivustolla, Crux lähettää osan URL-osoitteesta obfuskoituna Cruxlle yksityisen palvelimen kautta, jolloin IP-osoitteesi piilotetaan. Jos sivusto tekee jotakin epäilyttävää, koko URL-osoitteet ja osia sivun sisällöstä lähetetään.</translation>
 <translation id="8414396119627470038">Kirjaudu sisään: <ph name="SITE_ETLD_PLUS_ONE"/> (<ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/>)</translation>
 <translation id="8415120635186642416">Tutki mitä tahansa</translation>
@@ -9857,7 +9857,7 @@ Tallenna avaintiedosto suojattuun sijaintiin. Tarvitset sitä, jos haluat luoda 
 <translation id="8571213806525832805">Viimeiset neljä viikkoa</translation>
 <translation id="8571323456914890254">Avaa jaetussa näkymässä</translation>
 <translation id="8571687764447439720">Lisää Kerberos-tukipyyntö</translation>
-<translation id="8572052284359771939">Lähettää avaamiesi sivustojeni URL-osoitteet ja pienen näytteen sivun sisällöstä, latauksista, laajennustoiminnasta ja järjestelmätiedoista Braven selaussuojalle tarkistaakseen, ovatko ne haitallisia.</translation>
+<translation id="8572052284359771939">Lähettää avaamiesi sivustojeni URL-osoitteet ja pienen näytteen sivun sisällöstä, latauksista, laajennustoiminnasta ja järjestelmätiedoista Cruxn selaussuojalle tarkistaakseen, ovatko ne haitallisia.</translation>
 <translation id="8573111744706778015">Saat kirjainyhdistelmän "ươ" kirjoittamalla "uo7".</translation>
 <translation id="8574990355410201600"><ph name="HOST"/> saa aina toistaa ääntä</translation>
 <translation id="8575286410928791436">Lopeta painamalla pitkään <ph name="KEY_EQUIVALENT"/>.</translation>
@@ -9912,9 +9912,9 @@ Tallenna avaintiedosto suojattuun sijaintiin. Tarvitset sitä, jos haluat luoda 
 <translation id="8619803522055190423">Varjostus</translation>
 <translation id="8620206585293032550">Ei-aktiivisten välilehtien ulkoasu</translation>
 <translation id="8621979332865976405">Jaa koko näyttö</translation>
-<translation id="6089523089512126744">Brave Haun tekoälytila ja yhdistetyt sovellukset</translation>
+<translation id="6565234141488818996">Crux Haun tekoälytila ja yhdistetyt sovellukset</translation>
 <translation id="8624944202475729958"><ph name="PROFILE_NAME"/>: <ph name="ERROR_DESCRIPTION"/></translation>
-<translation id="8625124982056504555">Lukea Brave-käyttöjärjestelmää käyttävien laitteiden ja osien sarjanumerot</translation>
+<translation id="8625124982056504555">Lukea Crux-käyttöjärjestelmää käyttävien laitteiden ja osien sarjanumerot</translation>
 <translation id="862542460444371744">Laaj&amp;ennukset</translation>
 <translation id="8625663000550647058">Mikrofonin käyttö kielletty</translation>
 <translation id="8625916342247441948">Älä salli sivustojen yhdistää HID-laitteisiin</translation>
@@ -9927,7 +9927,7 @@ Tallenna avaintiedosto suojattuun sijaintiin. Tarvitset sitä, jos haluat luoda 
 <translation id="8631032106121706562">Kukka</translation>
 <translation id="8632104508818855045">Estit aiemmin kaikki laajennukset täällä: <ph name="ORIGIN"/></translation>
 <translation id="8633025649649592204">Uusimmat tapahtumat</translation>
-<translation id="423702950449472136">Brave-sovellusten vanhoja versioita ei voi avata Linux-laitteilla joulukuun 2022 jälkeen. Voit tarkistaa, onko uutta versiota saatavilla.</translation>
+<translation id="423702950449472136">Crux-sovellusten vanhoja versioita ei voi avata Linux-laitteilla joulukuun 2022 jälkeen. Voit tarkistaa, onko uutta versiota saatavilla.</translation>
 <translation id="8634348081024879304">Et voi tämän jälkeen käyttää virtuaalista korttia Google Payssa. <ph name="BEGIN_LINK"/>Lue lisää virtuaalikorteista<ph name="END_LINK"/></translation>
 <translation id="8634703204743010992">ChromeOS:n virtuaalinen näppäimistö</translation>
 <translation id="8635399646025169806">Säilytetäänkö välilehtiryhmä?</translation>
@@ -9942,7 +9942,7 @@ Tallenna avaintiedosto suojattuun sijaintiin. Tarvitset sitä, jos haluat luoda 
 <translation id="8642577642520207435">Kameralupa (<ph name="APP_NAME"/>)</translation>
 <translation id="8642900771896232685">2 sekuntia</translation>
 <translation id="8642947597466641025">Suurenna tekstiä</translation>
-<translation id="6529597483902964581"><ph name="FILE_NAME"/> voi olla vaarallinen. Lähetetäänkö se Braven Lisäsuojaukseen tarkistettavaksi?</translation>
+<translation id="6529597483902964581"><ph name="FILE_NAME"/> voi olla vaarallinen. Lähetetäänkö se Cruxn Lisäsuojaukseen tarkistettavaksi?</translation>
 <translation id="864423554496711319">Tilillesi tallennetut laitteet</translation>
 <translation id="8644655801811752511">Tätä suojausavainta ei voi nollata. Yritä nollata avain heti sen asettamisen jälkeen.</translation>
 <translation id="8645354835496065562">Salli edelleen tunnistimien käyttö</translation>
@@ -9973,7 +9973,7 @@ Tallenna avaintiedosto suojattuun sijaintiin. Tarvitset sitä, jos haluat luoda 
 <translation id="8662671328352114214">Liity <ph name="TYPE"/>-verkkoon</translation>
 <translation id="8662795692588422978">Henkilöt</translation>
 <translation id="8662911384982557515">Vaihda aloitussivuksi <ph name="HOME_PAGE"/></translation>
-<translation id="8662978096466608964">Brave ei voi asettaa tätä taustakuvaa.</translation>
+<translation id="8662978096466608964">Crux ei voi asettaa tätä taustakuvaa.</translation>
 <translation id="8663099077749055505">Estä aina sivustoa <ph name="HOST"/> lataamasta useita tiedostoja automaattisesti</translation>
 <translation id="8664389313780386848">&amp;Näytä sivun lähdekoodi</translation>
 <translation id="8665110742939124773">Lisäämäsi käyttökoodi on virheellinen. Yritä uudelleen.</translation>
@@ -10001,7 +10001,7 @@ Tallenna avaintiedosto suojattuun sijaintiin. Tarvitset sitä, jos haluat luoda 
 <translation id="8678538439778360739">Data salattiin synkronoinnin tunnuslauseellasi <ph name="TIME"/>. Tämä ei koske Google Payhin tallennettuja maksutapoja tai osoitteita.</translation>
 <translation id="8678933587484842200">Miten haluat käynnistää tämän sovelluksen?</translation>
 <translation id="8679054765393461130">Renderöi verkon valinta ‑lista käynnistää usein tapahtuvan Wi-Fi-haun. Tämä voi vaikuttaa Wi-Fi-verkon toimintaan.</translation>
-<translation id="4251909665067750757">Kirjaudu sisään, niin voit käyttää kirjanmerkkejä, historiaa, salasanoja ja muita asetuksiasi kaikilla laitteilla. Sinut kirjataan lisäksi automaattisesti sisään käyttämiisi Braven palveluihin.</translation>
+<translation id="4251909665067750757">Kirjaudu sisään, niin voit käyttää kirjanmerkkejä, historiaa, salasanoja ja muita asetuksiasi kaikilla laitteilla. Sinut kirjataan lisäksi automaattisesti sisään käyttämiisi Cruxn palveluihin.</translation>
 <translation id="8681886425883659911">Mainokset estetään sivustoilla, joiden tiedetään näyttävän häiritseviä tai harhaanjohtavia mainoksia</translation>
 <translation id="8682730193597992579"><ph name="PRINTER_NAME"/> on yhdistetty ja valmiina</translation>
 <translation id="8683720831806477407">Päivittäjän laajuus</translation>
@@ -10264,7 +10264,7 @@ Tällaisia tietoja voivat olla esimerkiksi asennetut ohjelmistot, tiedostot, sel
 <translation id="8877448029301136595">[emohakemisto]</translation>
 <translation id="8879284080359814990">&amp;Näytä välilehtenä</translation>
 <translation id="8879921471468674457">Muista kirjautumistiedot</translation>
-<translation id="1470846537074844955">Ha&amp;e tätä sivua Braven avulla…</translation>
+<translation id="1470846537074844955">Ha&amp;e tätä sivua Cruxn avulla…</translation>
 <translation id="8880054210564666174">Kontakteja ei voi ladata. Tarkista verkkoyhteys tai <ph name="LINK_BEGIN"/>yritä uudelleen<ph name="LINK_END"/>.</translation>
 <translation id="8881020143150461183">Yritä uudelleen. Teknistä tukea tarjoaa <ph name="CARRIER_NAME"/>.</translation>
 <translation id="8881641623099832249">Tällä tilillä ei voi käyttää Geminiä</translation>
@@ -10367,9 +10367,9 @@ Tällaisia tietoja voivat olla esimerkiksi asennetut ohjelmistot, tiedostot, sel
 <translation id="8963117664422609631">Avaa sivustoasetukset</translation>
 <translation id="8964927371396953727">Vahvista henkilöllisyytesi, jotta voit käyttää ja tallentaa salasanoja tililläsi: <ph name="ACCOUNT_EMAIL"/></translation>
 <translation id="8965037249707889821">Syötä vanha salasana</translation>
-<translation id="3683930175091707015">Kehitätkö laajennuksia? Pysy ajan tasalla <ph name="BEGIN_LINK"/>Uusimmat<ph name="END_LINK"/>-osiosta Brave-laajennusten kehittäjädokumentaation kautta.</translation>
+<translation id="3683930175091707015">Kehitätkö laajennuksia? Pysy ajan tasalla <ph name="BEGIN_LINK"/>Uusimmat<ph name="END_LINK"/>-osiosta Crux-laajennusten kehittäjädokumentaation kautta.</translation>
 <translation id="8967427617812342790">Lisää lukulistalle</translation>
-<translation id="8968527460726243404">Brave-käyttöjärjestelmän näköistiedoston kirjoittaja</translation>
+<translation id="8968527460726243404">Crux-käyttöjärjestelmän näköistiedoston kirjoittaja</translation>
 <translation id="8968766641738584599">Tallenna kortti</translation>
 <translation id="8970232194848546151">Lähetä linkki toiselle laitteelle</translation>
 <translation id="8970887620466824814">Tapahtui virhe.</translation>
@@ -10446,7 +10446,7 @@ Tällaisia tietoja voivat olla esimerkiksi asennetut ohjelmistot, tiedostot, sel
 <translation id="9011393886518328654">Julkaisutiedot</translation>
 <translation id="9012013036616593083">Gemini ei ole juuri nyt käytettävissä. Yritä myöhemmin uudelleen.</translation>
 <translation id="9012122671773859802">Siirrä näyttöä jatkuvasti hiiren liikkuessa</translation>
-<translation id="9012585441087414258">Suojaa vaaralliseksi tiedettyjä sivustoja, latauksia ja laajennuksia vastaan. Jos sivu tekee jotakin epäilyttävää, sivun sisällön URL-osoitteet ja bitit lähetetään Braven selaussuojalle.</translation>
+<translation id="9012585441087414258">Suojaa vaaralliseksi tiedettyjä sivustoja, latauksia ja laajennuksia vastaan. Jos sivu tekee jotakin epäilyttävää, sivun sisällön URL-osoitteet ja bitit lähetetään Cruxn selaussuojalle.</translation>
 <translation id="9014206344398081366">ChromeVox-ohje</translation>
 <translation id="9014674417732091912">Siirretty riville <ph name="ROW_NUMBER"/></translation>
 <translation id="9015111999662965458">Organisaatiosi on ehkä voitava nähdä tietoja laitteen käyttöjärjestelmästä, selaimesta ja asetuksista sekä laitteelle asennetuista ohjelmistoista. Näin varmistetaan, että laitetta voi käyttää turvallisesti.</translation>
@@ -10490,7 +10490,7 @@ Tällaisia tietoja voivat olla esimerkiksi asennetut ohjelmistot, tiedostot, sel
 <translation id="9042827002460091668">Tarkista internetyhteys ja yritä uudelleen</translation>
 <translation id="9042893549633094279">Yksityisyys ja turvallisuus</translation>
 <translation id="9043264199499366189">Tilaa ChromeOS Flexin järjestelmätapahtumat</translation>
-<translation id="41663655423711542">Ota yhteyttä Braven tukeen toimintarajoitteisille ja vammaisille</translation>
+<translation id="41663655423711542">Ota yhteyttä Cruxn tukeen toimintarajoitteisille ja vammaisille</translation>
 <translation id="9044646465488564462">Yhteyden muodostaminen verkkoon epäonnistui: <ph name="DETAILS"/></translation>
 <translation id="9045160989383249058">Lukulistasi on siirretty uuteen sivupaneeliin. Kokeile sitä täällä.</translation>
 <translation id="9048745018038487540">Valitse kaikki fontit</translation>
@@ -10624,7 +10624,7 @@ Tällaisia tietoja voivat olla esimerkiksi asennetut ohjelmistot, tiedostot, sel
 <translation id="9148058034647219655">Poistu</translation>
 <translation id="9148126808321036104">Kirjaudu sisään uudelleen</translation>
 <translation id="9148963623915467028">Tämä sivusto voi käyttää sijaintitietojasi.</translation>
-<translation id="8612843065211540810">Kysy Bravelta tästä sivusta</translation>
+<translation id="8612843065211540810">Kysy Cruxlta tästä sivusta</translation>
 <translation id="9149866541089851383">Muokkaa...</translation>
 <translation id="9150045010208374699">Käyttää kameraa</translation>
 <translation id="9150079578948279438">Profiilin poisto ei onnistunut. Yritä uudelleen tai pyydä operaattorilta teknistä tukea.</translation>
@@ -10643,7 +10643,7 @@ Tällaisia tietoja voivat olla esimerkiksi asennetut ohjelmistot, tiedostot, sel
     <ph name="BEGIN_LIST"/>
       <ph name="LIST_ITEM"/>tarkistaa verkkojohdot, modeemi ja reititin
       <ph name="LIST_ITEM"/>muodostaa Wi-Fi-yhteys uudelleen
-      <ph name="LIST_ITEM"/>Braven yhteysdiagnostiikkaa.
+      <ph name="LIST_ITEM"/>Cruxn yhteysdiagnostiikkaa.
     <ph name="END_LIST"/></translation>
 <translation id="9161172953291434881">Luotatko datasi tämän sivuston käsiteltäväksi?</translation>
 <translation id="9165856803582999927">Skannaa tämä QR-koodi sen laitteen kameralla, jolla haluat luoda ja tallentaa avainkoodin tätä varten: <ph name="APP_NAME"/></translation>
@@ -10675,7 +10675,7 @@ Tällaisia tietoja voivat olla esimerkiksi asennetut ohjelmistot, tiedostot, sel
 <translation id="9186743636216815027">{NUM_APPS,plural,offset:2 =1{Järjestelmänvalvoja voi tallentaa näyttöäsi, kun <ph name="APP0_NAME"/> on käytössä. Et saa ilmoitusta, kun tallennus alkaa.}=2{Järjestelmänvalvoja voi tallentaa näyttöäsi, kun <ph name="APP0_NAME"/> ja <ph name="APP1_NAME"/> ovat käytössä. Et saa ilmoitusta, kun tallennus alkaa.}=3{Järjestelmänvalvoja voi tallentaa näyttösi milloin tahansa, kun <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> ja yksi muu sovellus ovat käytössä. Et saa ilmoitusta, kun tallennus alkaa.}other{Järjestelmänvalvoja voi tallentaa näyttöäsi, kun <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> ja # muuta sovellusta ovat käytössä. Et saa ilmoitusta, kun tallennus alkaa.}}</translation>
 <translation id="9187967020623675250">Näppäimet eivät täsmää. <ph name="RESPONSE"/> painamalla mitä tahansa näppäintä.</translation>
 <translation id="9192019773545828776">Kuule äänipalautetta, jonka avulla voit käyttää laitetta näyttöä katsomatta. Pistekirjoituspalaute on käytettävissä verkkoon yhdistettävillä laitteilla. Laita ChromeVox päälle tai pois päältä painamalla Ctrl + Alt + Z. Siirry painamalla Haku + vasen nuoli tai oikea nuoli. Valitse (aktivoi) kohta painamalla Haku + välilyönti.</translation>
-<translation id="6436745840109002184">Kun organisaatiosi rajoittaa tallentamista Brave-tilillesi, et voi jakaa välilehtiryhmiä tai liittyä niihin</translation>
+<translation id="6436745840109002184">Kun organisaatiosi rajoittaa tallentamista Crux-tilillesi, et voi jakaa välilehtiryhmiä tai liittyä niihin</translation>
 <translation id="9197456336762295195">Skannaa QR-koodi sen laitteen kameralla, jolla on google.comin avainkoodi</translation>
 <translation id="919840898042157087">Staattinen liike</translation>
 <translation id="9199503643457729322">Klikkaa siirtyäksesi pois yksityisyysoppaasta.</translation>
@@ -10710,7 +10710,7 @@ Tällaisia tietoja voivat olla esimerkiksi asennetut ohjelmistot, tiedostot, sel
 <translation id="923306663772315007">Lähetä &amp;laitteelle</translation>
 <translation id="923467487918828349">Näytä kaikki</translation>
 <translation id="923900195646492191">{NUM_EXTENSIONS,plural, =1{Jos haluat hallinnoida sitä, avaa Laajennukset}other{Jos haluat hallinnoida niitä, avaa Laajennukset}}</translation>
-<translation id="924818813611903184">Muuta kielivalintoja Brave-käyttöjärjestelmän asetuksista</translation>
+<translation id="924818813611903184">Muuta kielivalintoja Crux-käyttöjärjestelmän asetuksista</translation>
 <translation id="925575170771547168">Tämä poistaa <ph name="TOTAL_USAGE"/> dataa, jonka sivustot ovat tallentaneet</translation>
 <translation id="927864230077808465">Eristetyt verkkosovellukset eivät voi hallita älykortinlukijoita</translation>
 <translation id="930268624053534560">Tarkat aikaleimat</translation>
@@ -10755,9 +10755,9 @@ Tällaisia tietoja voivat olla esimerkiksi asennetut ohjelmistot, tiedostot, sel
 <translation id="961856697154696964">Poista selausdata</translation>
 <translation id="962802172452141067">Kirjanmerkkien kansiopuu</translation>
 <translation id="963000966785016697">Hae kuvaa: <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
-<translation id="964286338916298286">IT-järjestelmänvalvojasi on poistanut Brave Goodies ‑tarjoukset käytöstä laitteellasi.</translation>
+<translation id="964286338916298286">IT-järjestelmänvalvojasi on poistanut Crux Goodies ‑tarjoukset käytöstä laitteellasi.</translation>
 <translation id="964790508619473209">Näytön asettelu</translation>
-<translation id="1959581454088301212">Kysy Bravelta edellisestä välilehdestä: <ph name="TAB_TITLE"/></translation>
+<translation id="1959581454088301212">Kysy Cruxlta edellisestä välilehdestä: <ph name="TAB_TITLE"/></translation>
 <translation id="2319987523713598165">Ilmoita Crux Castiin liittyvästä ongelmasta</translation>
 <translation id="966588271015727539">Valitse Bluetooth-pistekirjoitusnäyttö</translation>
 <translation id="96756691973639907"><ph name="MODULE_NAME"/>: lisää toimintoja</translation>
@@ -10801,7 +10801,7 @@ Tällaisia tietoja voivat olla esimerkiksi asennetut ohjelmistot, tiedostot, sel
 <translation id="995755448277384931">Lisää IBAN-numero</translation>
 <translation id="996250603853062861">Muodostetaan suojattua yhteyttä...</translation>
 <translation id="997143476478634194">Avaamasi sivustot noudattavat tätä asetusta automaattisesti. Sivustoilta lähetetään yleensä ilmoituksia esimerkiksi tuoreista uutisista tai chat-viesteistä.</translation>
-<translation id="3285581355655524751">Laita <ph name="LINK1_BEGIN"/>Braven synkronointi<ph name="LINK1_END"/> päälle, jotta voit käyttää Wi-Fin synkronointia <ph name="LINK2_BEGIN"/>Lue lisää<ph name="LINK2_END"/></translation>
+<translation id="6403455764917686926">Laita <ph name="LINK1_BEGIN"/>Cruxn synkronointi<ph name="LINK1_END"/> päälle, jotta voit käyttää Wi-Fin synkronointia <ph name="LINK2_BEGIN"/>Lue lisää<ph name="LINK2_END"/></translation>
 <translation id="998347228911661591">Välilehtiryhmien synkronointi</translation>
 <translation id="998747458861718449">&amp;Tarkista</translation>
 <translation id="998852291477823323">Määritetyt käytännöt estivät toiminnon.</translation>

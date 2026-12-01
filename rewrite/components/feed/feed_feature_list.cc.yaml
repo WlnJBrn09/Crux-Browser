@@ -3,7 +3,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-# These features are declared unconditionally upstream, but Brave only wants
+# These features are declared unconditionally upstream, but Crux only wants
 # them off on Android; desktop keeps the upstream default.
 
 substitutions:

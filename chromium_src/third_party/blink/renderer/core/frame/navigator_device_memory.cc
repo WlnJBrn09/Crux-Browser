@@ -7,24 +7,24 @@
 
 #include <algorithm>
 
-#include "brave/components/brave_shields/core/common/farbling_prng.h"
-#include "brave/third_party/blink/renderer/brave_farbling_constants.h"
-#include "brave/third_party/blink/renderer/core/farbling/brave_session_cache.h"
+#include "crux/components/crux_shields/core/common/farbling_prng.h"
+#include "crux/third_party/blink/renderer/crux_farbling_constants.h"
+#include "crux/third_party/blink/renderer/core/farbling/crux_session_cache.h"
 #include "third_party/blink/public/common/device_memory/approximated_device_memory.h"
 
-namespace brave {
+namespace crux {
 
-using brave_shields::FarblingPRNG;
+using crux_shields::FarblingPRNG;
 
 float FarbleDeviceMemory(blink::ExecutionContext* context) {
   float true_value =
       blink::ApproximatedDeviceMemory::GetApproximatedDeviceMemory();
-  BraveFarblingLevel farbling_level = brave::GetBraveFarblingLevelFor(
-      context, ContentSettingsType::BRAVE_WEBCOMPAT_DEVICE_MEMORY,
-      BraveFarblingLevel::OFF);
-  // If Brave Shields are down or anti-fingerprinting is off for this site,
+  CruxFarblingLevel farbling_level = crux::GetCruxFarblingLevelFor(
+      context, ContentSettingsType::CRUX_WEBCOMPAT_DEVICE_MEMORY,
+      CruxFarblingLevel::OFF);
+  // If Crux Shields are down or anti-fingerprinting is off for this site,
   // return the true value.
-  if (farbling_level == BraveFarblingLevel::OFF) {
+  if (farbling_level == CruxFarblingLevel::OFF) {
     return true_value;
   }
 
@@ -34,7 +34,7 @@ float FarbleDeviceMemory(blink::ExecutionContext* context) {
 
   size_t min_farbled_index;
   size_t max_farbled_index;
-  if (farbling_level == BraveFarblingLevel::MAXIMUM) {
+  if (farbling_level == CruxFarblingLevel::MAXIMUM) {
     // If anti-fingerprinting is at maximum, select a pseudo-random valid value
     // based on domain + sesson key.
     min_farbled_index = 0;
@@ -60,18 +60,18 @@ float FarbleDeviceMemory(blink::ExecutionContext* context) {
     }
   }
   FarblingPRNG prng =
-      BraveSessionCache::From(*context).MakePseudoRandomGenerator();
+      CruxSessionCache::From(*context).MakePseudoRandomGenerator();
   return valid_values[min_farbled_index +
                       (prng() % (max_farbled_index + 1 - min_farbled_index))];
 }
 
-}  // namespace brave
+}  // namespace crux
 
 namespace blink {
 
 float NavigatorDeviceMemory::deviceMemory(ScriptState* script_state) const {
   ExecutionContext* context = ExecutionContext::From(script_state);
-  return brave::FarbleDeviceMemory(context);
+  return crux::FarbleDeviceMemory(context);
 }
 
 }  // namespace blink

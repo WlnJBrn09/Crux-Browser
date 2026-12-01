@@ -8,15 +8,15 @@
 #include "base/check.h"
 #include "base/logging.h"
 
-#define BRAVE_RENDER_FRAME_HOST_IMPL_COMPUTE_ISOLATION_INFO_INTERNAL \
+#define CRUX_RENDER_FRAME_HOST_IMPL_COMPUTE_ISOLATION_INFO_INTERNAL \
   SetEphemeralStorageToken(top_frame_origin);
 
-#define BRAVE_RENDER_FRAME_HOST_IMPL_COMPUTE_NONCE                 \
+#define CRUX_RENDER_FRAME_HOST_IMPL_COMPUTE_NONCE                 \
   if (auto ephemeral_storage_token = GetEphemeralStorageToken()) { \
     return *ephemeral_storage_token;                               \
   }
 
-#define BRAVE_RENDER_FRAME_HOST_IMPL_CREATE_NEW_WINDOW \
+#define CRUX_RENDER_FRAME_HOST_IMPL_CREATE_NEW_WINDOW \
   params->no_javascript_access = no_javascript_access;
 
 #define BindTrustTokenQueryAnswerer BindTrustTokenQueryAnswerer_ChromiumImpl
@@ -24,9 +24,9 @@
 #include <content/browser/renderer_host/render_frame_host_impl.cc>
 
 #undef BindTrustTokenQueryAnswerer
-#undef BRAVE_RENDER_FRAME_HOST_IMPL_CREATE_NEW_WINDOW
-#undef BRAVE_RENDER_FRAME_HOST_IMPL_COMPUTE_NONCE
-#undef BRAVE_RENDER_FRAME_HOST_IMPL_COMPUTE_ISOLATION_INFO_INTERNAL
+#undef CRUX_RENDER_FRAME_HOST_IMPL_CREATE_NEW_WINDOW
+#undef CRUX_RENDER_FRAME_HOST_IMPL_COMPUTE_NONCE
+#undef CRUX_RENDER_FRAME_HOST_IMPL_COMPUTE_ISOLATION_INFO_INTERNAL
 
 namespace content {
 

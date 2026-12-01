@@ -6,13 +6,13 @@
 import("//build/buildflag_header.gni")
 
 declare_args() {
-  brave_google_api_key = "AIzaSyAREPLACEWITHYOUROWNGOOGLEAPIKEY2Q"
-  brave_google_api_endpoint = "https://location.brave.com/v1/geolocate?key="
+  crux_google_api_key = "AIzaSyAREPLACEWITHYOUROWNGOOGLEAPIKEY2Q"
+  crux_google_api_endpoint = "https://location.brave.com/v1/geolocate?key="
 }
 
 buildflag_header("geolocation") {
-  header = "brave_geolocation_buildflags.h"
+  header = "crux_geolocation_buildflags.h"
 
   flags =
-      [ "GOOGLEAPIS_URL=\"$brave_google_api_endpoint$brave_google_api_key\"" ]
+      [ "GOOGLEAPIS_URL=\"$crux_google_api_endpoint$crux_google_api_key\"" ]
 }

@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/misc_metrics/profile_new_tab_metrics.h"
+#include "crux/browser/misc_metrics/profile_new_tab_metrics.h"
 
 #include <optional>
 
 #include "base/metrics/histogram_macros.h"
-#include "brave/browser/new_tab/new_tab_shows_options.h"
-#include "brave/components/constants/pref_names.h"
+#include "crux/browser/new_tab/new_tab_shows_options.h"
+#include "crux/components/constants/pref_names.h"
 #include "chrome/common/pref_names.h"
 #include "components/prefs/pref_service.h"
 #include "url/gurl.h"
@@ -34,13 +34,13 @@ ProfileNewTabMetrics::~ProfileNewTabMetrics() = default;
 
 void ProfileNewTabMetrics::ReportNewTabPageDefault() {
   std::optional<NewTabPageDefaultType> type;
-  brave::NewTabPageShowsOptions option =
-      static_cast<brave::NewTabPageShowsOptions>(
+  crux::NewTabPageShowsOptions option =
+      static_cast<crux::NewTabPageShowsOptions>(
           profile_prefs_->GetInteger(kNewTabPageShowsOptions));
 
-  if (option == brave::NewTabPageShowsOptions::kDashboard) {
+  if (option == crux::NewTabPageShowsOptions::kDashboard) {
     type = NewTabPageDefaultType::kDashboard;
-  } else if (option == brave::NewTabPageShowsOptions::kHomepage) {
+  } else if (option == crux::NewTabPageShowsOptions::kHomepage) {
     if (profile_prefs_->GetBoolean(prefs::kHomePageIsNewTabPage)) {
       type = NewTabPageDefaultType::kDashboard;
     } else {
@@ -48,7 +48,7 @@ void ProfileNewTabMetrics::ReportNewTabPageDefault() {
 
       std::string_view host = homepage_url.host();
       if (host == "search.brave.com") {
-        type = NewTabPageDefaultType::kHomepageBraveSearch;
+        type = NewTabPageDefaultType::kHomepageCruxSearch;
       } else if (host.contains("google")) {
         type = NewTabPageDefaultType::kHomepageGoogle;
       } else if (host.contains("duckduckgo")) {
@@ -57,7 +57,7 @@ void ProfileNewTabMetrics::ReportNewTabPageDefault() {
         type = NewTabPageDefaultType::kHomepageOther;
       }
     }
-  } else if (option == brave::NewTabPageShowsOptions::kBlankpage) {
+  } else if (option == crux::NewTabPageShowsOptions::kBlankpage) {
     type = NewTabPageDefaultType::kBlank;
   }
 

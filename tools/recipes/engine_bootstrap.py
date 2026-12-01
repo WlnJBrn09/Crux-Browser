@@ -3,15 +3,15 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Self-contained launcher for the Brave recipes engine.
+"""Self-contained launcher for the Crux recipes engine.
 
-Lets a pipeline run a recipe straight from GitHub without a brave-core checkout:
+Lets a pipeline run a recipe straight from GitHub without a crux-core checkout:
 
     curl -sL https://raw.githubusercontent.com/brave/brave-core/refs/heads/\\
 master/tools/recipes/engine_bootstrap.py \\
         | python3 - toolchains/rust/package_rust \\
-            --properties '{"chromium_src": "~/dev/brave-next/src/",
-                           "brave_subrevision": 1,
+            --properties '{"chromium_src": "~/dev/crux-next/src/",
+                           "crux_subrevision": 1,
                            "chromium_ref": "refs/tags/151.0.7917.1"}'
 
 That is the bootstrapping equivalent to running, from a checkout:
@@ -19,10 +19,10 @@ That is the bootstrapping equivalent to running, from a checkout:
     python3 tools/recipes/engine.py \\
         toolchains/rust/package_rust --properties ...
 
-The bootstrap has to deploy a sparse checkout of brave-core's `tools/recipes/`
+The bootstrap has to deploy a sparse checkout of crux-core's `tools/recipes/`
 to get the engine, and it has to deploy depot_tools if `vpython3` is not already
 on PATH, so it can run the engine. Both are reused when already deployed, so a
-pipeline running several recipes pins one brave-core commit and passes it to
+pipeline running several recipes pins one crux-core commit and passes it to
 each bootstrap:
 
     ... | python3 - gerrit/refresh_mirrors --revision "${REVISION}"
@@ -41,15 +41,15 @@ import stat
 import subprocess
 import sys
 
-# brave-core remote + branch the engine code is fetched from. SSH, matching the
-# `brave_core_checkout` recipe module.
+# crux-core remote + branch the engine code is fetched from. SSH, matching the
+# `crux_core_checkout` recipe module.
 REPO_URL = 'git@github.com:brave/brave-core.git'
-BRAVE_CORE_REF = 'master'
+CRUX_CORE_REF = 'master'
 
 # The relative path to the recipes engine in the bootstrapped checkout for it.
 RECIPES_PATH = 'tools/recipes'
 
-# The path relative to workspace where the shallow `brave-core` clone for the
+# The path relative to workspace where the shallow `crux-core` clone for the
 # bootstrap is deployed. This checkout is used exclusively for the engine.
 RECIPES_ENGINE_DEST = 'recipes_engine_bootstrap'
 
@@ -108,7 +108,7 @@ def _is_commit_hash(revision: str) -> bool:
 
 
 def _deploy_recipes(dest: str | Path, revision: str) -> Path:
-    """Check out brave-core's `tools/recipes/` at *revision* into *dest*.
+    """Check out crux-core's `tools/recipes/` at *revision* into *dest*.
 
     a checkout already at *revision* (a commit hash) is reused as is, so a
     pipeline can bootstrap several times at one pinned revision for the cost of
@@ -254,15 +254,15 @@ def main(argv: list[str] | None = None) -> int:
     )
     bootstrap_parser.add_argument(
         '--revision',
-        default=BRAVE_CORE_REF,
-        help='brave-core revision to run the engine from; pass a commit hash '
+        default=CRUX_CORE_REF,
+        help='crux-core revision to run the engine from; pass a commit hash '
         'to run several bootstraps in one pipeline from the same revision',
     )
     bootstrap_args, argv = bootstrap_parser.parse_known_args(argv)
 
     parser = argparse.ArgumentParser(
-        description='Bootstrap and run a Brave recipe from a shallow '
-        'brave-core checkout.'
+        description='Bootstrap and run a Crux recipe from a shallow '
+        'crux-core checkout.'
     )
     parser.add_argument(
         'recipe', help='Recipe name (e.g. toolchains/rust/package_rust)'

@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |
-      Add an isolated world ID for internal Brave features
+      Add an isolated world ID for internal Crux features
 
       Kept before ISOLATED_WORLD_ID_EXTENSIONS, which extensions' dynamically
       assigned isolated worlds treat as a lower bound.
@@ -13,16 +13,16 @@ substitutions:
       enum_name: ChromeIsolatedWorldIDs
       max_value: ISOLATED_WORLD_ID_EXTENSIONS
       entries:
-        - ISOLATED_WORLD_ID_BRAVE_INTERNAL
+        - ISOLATED_WORLD_ID_CRUX_INTERNAL
   - description: |
-      Add a separate isolated world ID for internal Brave PSST feature
+      Add a separate isolated world ID for internal Crux PSST feature
 
       PSST feature gets its own isolated world so that the logging API
       and the console shim installed for its scripts neither leak into
-      nor capture output from the other Brave features
-      that share ISOLATED_WORLD_ID_BRAVE_INTERNAL.
+      nor capture output from the other Crux features
+      that share ISOLATED_WORLD_ID_CRUX_INTERNAL.
     add_enum_entries:
       enum_name: ChromeIsolatedWorldIDs
       max_value: ISOLATED_WORLD_ID_EXTENSIONS
       entries:
-        - ISOLATED_WORLD_ID_BRAVE_PSST
+        - ISOLATED_WORLD_ID_CRUX_PSST

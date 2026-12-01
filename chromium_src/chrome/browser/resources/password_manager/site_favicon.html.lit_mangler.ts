@@ -10,7 +10,7 @@ mangle((root) => {
   const downloadedFavicon = root.querySelector('#downloadedFavicon')
   if (!downloadedFavicon) {
     throw new Error(
-      `[Brave Password Manager Overrides] Could not find '#downloadedFavicon'`,
+      `[Crux Password Manager Overrides] Could not find '#downloadedFavicon'`,
     )
   }
   downloadedFavicon.removeAttribute('auto-src')

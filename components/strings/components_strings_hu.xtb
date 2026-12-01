@@ -259,7 +259,7 @@ Ezt egyéb esetben letiltják az Ön adatvédelmi beállításai. Az engedélyez
 <translation id="1422930527989633628">Engedélyt kérhet a közeli Bluetooth-eszközök felfedezésére</translation>
 <translation id="142559998533702194">A feltöltés sikertelen volt</translation>
 <translation id="1426410128494586442">Igen</translation>
-<translation id="1899961398372446111">A Brave böngésző megpróbál bizalmas információkat megjeleníteni</translation>
+<translation id="1899961398372446111">A Crux böngésző megpróbál bizalmas információkat megjeleníteni</translation>
 <translation id="1428146450423315676">7. kötegelő</translation>
 <translation id="142858679511221695">Felhőalapú szolgáltatás – felhasználó</translation>
 <translation id="1429080515485835353">Öntapadós film</translation>
@@ -367,7 +367,7 @@ Ezt egyéb esetben letiltják az Ön adatvédelmi beállításai. Az engedélyez
 <translation id="1611854593425834707">Az átküldéshez használható eszközök listájának bezárása</translation>
 <translation id="1615178538289490617"><ph name="PORT_NAME"/> hozzáférésének visszavonása</translation>
 <translation id="1615402009686901181">Rendszergazdai házirend tiltja képernyőfelvétel készítését, ha bizalmas tartalom látható a képernyőn.</translation>
-<translation id="5716510827141729993">Az erre az oldalra vonatkozó kérdés feltevése a Brave Keresőnek</translation>
+<translation id="3898332460588192060">Az erre az oldalra vonatkozó kérdés feltevése a Crux Keresőnek</translation>
 <translation id="1619007254056372606">Eszközön tárolt webhelyadatok kezelése</translation>
 <translation id="1619648179761984213"><ph name="USER_DISPLAY_NAME"/> eltávolított egy lapot</translation>
 <translation id="1620510694547887537">Kamera</translation>
@@ -483,7 +483,7 @@ Ezt egyéb esetben letiltják az Ön adatvédelmi beállításai. Az engedélyez
 <translation id="180757923930449935">(64-bit emulated)</translation>
 <translation id="180991881384371158">A CVC-kód a kártyája hátulján található. Ez az aláírásmező jobb felső sarkában található utolsó 3 számjegy.</translation>
 <translation id="1810391395243432441">Megvédheti jelszavait a képernyőzár segítségével</translation>
-<translation id="7568195494933907255">Mentett kártyával gyorsabban fizethet. A kártyaadatok az eszközére telepített Brave-ba lesznek mentve.</translation>
+<translation id="7568195494933907255">Mentett kártyával gyorsabban fizethet. A kártyaadatok az eszközére telepített Crux-ba lesznek mentve.</translation>
 <translation id="1812527064848182527">fekvő</translation>
 <translation id="18139523105317219">EDI fél neve</translation>
 <translation id="1816436748874040213">Engedélyt kérhet a megosztott lapok görgetésére és nagyítására</translation>
@@ -576,7 +576,7 @@ Ezt egyéb esetben letiltják az Ön adatvédelmi beállításai. Az engedélyez
 <translation id="1978555033938440688">Firmware verziószáma</translation>
 <translation id="1979156660928743046">Médiainformációk</translation>
 <translation id="1980625250417123895">Ötletelj velem</translation>
-<translation id="8152900367508796729">A rendszer elküldi a kereséseket, a legjobb egyezéseket és az oldalak tartalmát a Brave-nak. A felülvizsgálatot végző emberek nem használják fel őket az AI továbbfejlesztésére. Szervezete bármikor módosíthatja ezeket a beállításokat.</translation>
+<translation id="8152900367508796729">A rendszer elküldi a kereséseket, a legjobb egyezéseket és az oldalak tartalmát a Crux-nak. A felülvizsgálatot végző emberek nem használják fel őket az AI továbbfejlesztésére. Szervezete bármikor módosíthatja ezeket a beállításokat.</translation>
 <translation id="1988881251331415125">Ha helyesen írta, <ph name="BEGIN_LINK"/>próbálkozzon a kapcsolódási diagnosztika futtatásával<ph name="END_LINK"/>.</translation>
 <translation id="1991370806334788445">Próbálja meg engedélyezni a harmadik felektől származó cookie-kat, ami kisebb böngészési védelmet jelent, de a webhelyfunkciók nagyobb valószínűséggel működnek majd megfelelően.</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -903,7 +903,7 @@ Ezt egyéb esetben letiltják az Ön adatvédelmi beállításai. Az engedélyez
 <translation id="251033673027346551">A <ph name="BEGIN_LINK"/>adatok és az adatvédelmi beállítások<ph name="END_LINK"/> kezeléséhez nyissa meg a Google Walletet.</translation>
 <translation id="2512101340618156538">Nem engedélyezett (alapértelmezett)</translation>
 <translation id="4242019586733557890">A Crux beállítása alapértelmezett böngészőként gomb. Nyomja le az Entert, ha a Crux-ot szeretné beállítani a rendszer alapértelmezett böngészőjeként az iOS beállításaiban</translation>
-<translation id="4720335700993112610">Előfordulhat, hogy a böngészési előzmények más formái még megtalálhatók Brave-fiókjában a <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> webhelyen – például az automatikus böngészési látogatások a <ph name="BEGIN_LINK_GAA"/>Gemini-appokban végzett tevékenységek<ph name="END_LINK_GAA"/> között.</translation>
+<translation id="4720335700993112610">Előfordulhat, hogy a böngészési előzmények más formái még megtalálhatók Crux-fiókjában a <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> webhelyen – például az automatikus böngészési látogatások a <ph name="BEGIN_LINK_GAA"/>Gemini-appokban végzett tevékenységek<ph name="END_LINK_GAA"/> között.</translation>
 <translation id="2515629240566999685">A térerő ellenőrzése tartózkodási helyén</translation>
 <translation id="2518584823165598232">Ez a kártya nem áll rendelkezésre. Forduljon a kártyát biztosító szolgáltatóhoz.</translation>
 <translation id="2521385132275182522">Kapocs jobbra lent</translation>
@@ -971,7 +971,7 @@ Ezt egyéb esetben letiltják az Ön adatvédelmi beállításai. Az engedélyez
 <translation id="2625385379895617796">Az órája siet</translation>
 <translation id="262745152991669301">Engedélyt kérhet az USB-eszközökhöz való csatlakozásra</translation>
 <translation id="2627847595568876492">Szöveg kinyerése PDF-ből…</translation>
-<translation id="6484547507342500969">A szerver nem tudta bizonyítani, hogy valóban a(z) <ph name="DOMAIN"/> domain, mert olyan biztonsági tanúsítványt használ, amelyet a Brave vagy a rendszerkonfiguráció nem tart megbízhatónak a webes forgalom titkosításához. Ezt okozhatja konfigurációs hiba, vagy az, hogy egy támadó eltérítette az Ön kapcsolatát.</translation>
+<translation id="6484547507342500969">A szerver nem tudta bizonyítani, hogy valóban a(z) <ph name="DOMAIN"/> domain, mert olyan biztonsági tanúsítványt használ, amelyet a Crux vagy a rendszerkonfiguráció nem tart megbízhatónak a webes forgalom titkosításához. Ezt okozhatja konfigurációs hiba, vagy az, hogy egy támadó eltérítette az Ön kapcsolatát.</translation>
 <translation id="2628224721443278970">Bejelentkezés a Microsoft OneDrive szolgáltatásba</translation>
 <translation id="2631059741268498165">Az adminisztrátor megtalálta ezt az eszközt, miközben le volt tiltva. Az eszköz ismét engedélyezve lett, és használatra kész.</translation>
 <translation id="2634124572758952069">A(z) <ph name="HOST_NAME"/> szerver IP-címe nem található.</translation>
@@ -1177,7 +1177,7 @@ Ezt egyéb esetben letiltják az Ön adatvédelmi beállításai. Az engedélyez
 <translation id="3030331669969285614">Ezek a jelzők megakadályozzák vagy visszaállítják a kompatibilitástörő változást, és csak korlátozott ideig állnak rendelkezésre.</translation>
 <translation id="1164711204843767765">Az otthoni cím segítségével hatékonyabban végezheti el feladatait a Crux-szolgáltatásokban, például relevánsabb keresési találatokat és útvonalterveket kaphat a Crux Térképben. Címét <ph name="BEGIN_LINK"/>Crux-fiókjában (<ph name="ACCOUNT"/>)<ph name="END_LINK"/> szerkesztheti vagy törölheti.</translation>
 <translation id="3033777742142108756">A mozgás- és fényérzékelők használata jelenleg engedélyezve van</translation>
-<translation id="853276203654056047">Crux Kereső a Crux-ban</translation>
+<translation id="232214647395863915">Crux Kereső a Crux-ban</translation>
 <translation id="3034526003882782781">A görgetés és nagyítás engedélyezve van</translation>
 <translation id="3037177537145227281">Ár nyomon követése…</translation>
 <translation id="3037605927509011580">A manóba!</translation>
@@ -1427,7 +1427,7 @@ A későbbi fizetési lehetőségek elrejtéséhez lépjen a <ph name="BEGIN_LIN
 <translation id="3461824795358126837">Szövegkiemelő</translation>
 <translation id="3462200631372590220">Speciális beállítások elrejtése</translation>
 <translation id="4022994569606205921"><ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, nyomja le az Enter billentyűt, hogy megkérdezze a Crux-t az oldallal kapcsolatban</translation>
-<translation id="3465972433695735758">A PDF nem áll rendelkezésre. Szöveg kinyerve; a Brave AI által.</translation>
+<translation id="3465972433695735758">A PDF nem áll rendelkezésre. Szöveg kinyerve; a Crux AI által.</translation>
 <translation id="3468054117417088249"><ph name="TAB_SWITCH_SUFFIX"/>, jelenleg meg van nyitva, a Tab, majd az Enter billentyűk lenyomásával válthat a megnyitott lapra</translation>
 <translation id="3472469028191701821">Új lapon nyílik meg</translation>
 <translation id="1580571216315407285">Betűtípusok személyre szabása a Crux-ban gomb. A gombot megnyomva személyre szabhatja a Crux-ban megjelenő betűméreteket és betűképeket.</translation>
@@ -1597,7 +1597,7 @@ A későbbi fizetési lehetőségek elrejtéséhez lépjen a <ph name="BEGIN_LIN
 <translation id="3519972404343956940">A Crux böngésző a továbbiakban nem fogja előírni az ujjlenyomat használatát a jelszavak automatikus kitöltéséhez</translation>
 <translation id="3729811201279509483">Lapok manuális hozzáadása</translation>
 <translation id="3732370487905329239">Becsült szállítási idő</translation>
-<translation id="8656776619448807468">A Brave böngésző megpróbálja kitölteni az Ön bizalmas információit a(z) <ph name="APP_NAME"/> alkalmazásban.</translation>
+<translation id="8656776619448807468">A Crux böngésző megpróbálja kitölteni az Ön bizalmas információit a(z) <ph name="APP_NAME"/> alkalmazásban.</translation>
 <translation id="3738166223076830879">Böngészőjét a rendszergazdája kezeli.</translation>
 <translation id="3739842843727261045">A „Tetszik” értékeléssel azt a visszajelzést küldi, hogy tetszenek Önnek ezek a találatok.</translation>
 <translation id="3740447166056383374">Másolás előtt ellenőrzés szükséges</translation>
@@ -1782,7 +1782,7 @@ A későbbi fizetési lehetőségek elrejtéséhez lépjen a <ph name="BEGIN_LIN
 <translation id="4059523390906550209">További információ a bizalmas adatok védelméről</translation>
 <translation id="4060883793524802469">Eltávolítás a táblázatokból</translation>
 <translation id="4061573458783426621">Nem sikerült menteni a szkennelést a OneDrive-ra</translation>
-<translation id="7022955130848497285">A Brave szeretné ellenőrizni az Ön személyazonosságát a beállítások módosítása előtt</translation>
+<translation id="7022955130848497285">A Crux szeretné ellenőrizni az Ön személyazonosságát a beállítások módosítása előtt</translation>
 <translation id="4067774859633143413">A teljes képernyős nézetből való kilépéshez és a letöltés megtekintéséhez tartsa lenyomva a következőt: |<ph name="ACCELERATOR"/>|</translation>
 <translation id="4067947977115446013">Érvényes címet adjon meg</translation>
 <translation id="4072486802667267160">Hiba történt a rendelés feldolgozása közben. Kérjük, próbálja újra.</translation>
@@ -1839,7 +1839,7 @@ A későbbi fizetési lehetőségek elrejtéséhez lépjen a <ph name="BEGIN_LIN
 <translation id="4140905530744469899">Profilazonosító:</translation>
 <translation id="4142935452406587478">10. tálca</translation>
 <translation id="4143568335933115324">Érkezési repülőtér</translation>
-<translation id="4147897805161313378">Brave Fotók</translation>
+<translation id="4147897805161313378">Crux Fotók</translation>
 <translation id="4148925816941278100">American Express</translation>
 <translation id="4150099059797363385">4. kínai boríték</translation>
 <translation id="4152318981910038897">{COUNT,plural, =1{1. oldal}other{{COUNT}. oldal}}</translation>
@@ -2054,7 +2054,7 @@ A későbbi fizetési lehetőségek elrejtéséhez lépjen a <ph name="BEGIN_LIN
 <translation id="4506599922270137252">Kapcsolatfelvétel a rendszergazdával</translation>
 <translation id="4506763601327080673">Készíts vázlatot</translation>
 <translation id="450710068430902550">Megosztás a rendszergazdával</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, nyomja le a Tab, majd az Enter billentyűt az oldalnak a Brave Fordítóval történő lefordításához</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, nyomja le a Tab, majd az Enter billentyűt az oldalnak a Crux Fordítóval történő lefordításához</translation>
 <translation id="4510703642214459906">Helyszín</translation>
 <translation id="8858345265077415689">A kártyák és a címek a Crux-ból és az Ön Crux-fiókjából (<ph name="ACCOUNT_EMAIL"/>) származnak. A <ph name="BEGIN_LINK"/>Beállításokban<ph name="END_LINK"/> kezelheti őket.</translation>
 <translation id="451601984112574365">Zöld 3</translation>
@@ -2268,7 +2268,7 @@ A későbbi fizetési lehetőségek elrejtéséhez lépjen a <ph name="BEGIN_LIN
 <translation id="4881808915112408168">24 × 31,5 hüvelyk</translation>
 <translation id="4882314601499260499">Nincsenek alkalmazva felhasználói szabályzatok. Felhasználói szabályzatok hozzáadásához a szervezetének <ph name="LINK_BEGIN"/>igazolnia kell a domainjét<ph name="LINK_END"/>.</translation>
 <translation id="4885256590493466218">Fizetés a(z) <ph name="CARD_DETAIL"/> kártyával</translation>
-<translation id="4300808005160908299">A Brave böngésző szeretné ellenőrizni az Ön személyazonosságát a beállítások módosítása előtt</translation>
+<translation id="4300808005160908299">A Crux böngésző szeretné ellenőrizni az Ön személyazonosságát a beállítások módosítása előtt</translation>
 <translation id="4887406273302438710">Jelszavak védelme a Windows Hellóval</translation>
 <translation id="4887435305021446590">A Gmail megnyitása</translation>
 <translation id="4887785555357166111">Videóképkocka mentése</translation>
@@ -2337,7 +2337,7 @@ A későbbi fizetési lehetőségek elrejtéséhez lépjen a <ph name="BEGIN_LIN
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Nyomja le a Tab, majd az Enter gombot a Site Search és az alapértelmezett keresőmotor kezeléséhez.</translation>
 <translation id="4996709766489151157">Kapcsolatfelvételi adatok kitöltve</translation>
 <translation id="4998950033665438990">Egyoldalú</translation>
-<translation id="2033688757301422080">A Brave Kereső AI-módja</translation>
+<translation id="2438159095029543373">A Crux Kereső AI-módja</translation>
 <translation id="5001338033791319371">A teljes képernyős nézetből való kilépéshez és a letöltés megtekintéséhez húzza lefelé ujját a képernyő tetejéről, és érintse meg a Vissza gombot.</translation>
 <translation id="5001526427543320409">Harmadik felektől származó cookie-k</translation>
 <translation id="5007344584818503324">Megosztott lapcsoportok tevékenységei</translation>
@@ -2398,7 +2398,7 @@ A későbbi fizetési lehetőségek elrejtéséhez lépjen a <ph name="BEGIN_LIN
 <translation id="5089810972385038852">Állam</translation>
 <translation id="5093232627742069661">Z-hajtás</translation>
 <translation id="5093417502834168387">Gond van a bejelentkezéssel? Próbálkozás máshogy</translation>
-<translation id="4906192414477726331">A szerver nem tudta bizonyítani, hogy valóban a(z) <ph name="DOMAIN"/> domainbe tartozik; biztonsági tanúsítványa a Brave szerint nem megbízható. Ennek oka lehet konfigurációs hiba, vagy hogy egy támadó eltérítette az Ön kapcsolódását.</translation>
+<translation id="4906192414477726331">A szerver nem tudta bizonyítani, hogy valóban a(z) <ph name="DOMAIN"/> domainbe tartozik; biztonsági tanúsítványa a Crux szerint nem megbízható. Ennek oka lehet konfigurációs hiba, vagy hogy egy támadó eltérítette az Ön kapcsolódását.</translation>
 <translation id="5096066272198024688">Adatok mentése…</translation>
 <translation id="5097099694988056070">Eszközstatisztikák, például processzor- és memóriahasználat</translation>
 <translation id="5097468150760963273">27 × 39 hüvelyk</translation>
@@ -2416,7 +2416,7 @@ A későbbi fizetési lehetőségek elrejtéséhez lépjen a <ph name="BEGIN_LIN
 <translation id="5115232566827194440">Korlátozott felügyelt vendégmunkamenet felülírása</translation>
 <translation id="5115563688576182185">(64 bites)</translation>
 <translation id="5116015291385561204">Személyazonosság igazolása bizalmas információk automatikus kitöltéséhez</translation>
-<translation id="2995025030822668865">Brave Kereső az oldalsó panelen</translation>
+<translation id="6694370391229642074">Crux Kereső az oldalsó panelen</translation>
 <translation id="5122786942953798871">Boríték (karton)</translation>
 <translation id="5123063207673082822">Hétvége</translation>
 <translation id="5124797626438336458">A Késleltetett fizetés hibajelző képernyője félmagasságban van megnyitva.</translation>
@@ -2716,7 +2716,7 @@ A későbbi fizetési lehetőségek elrejtéséhez lépjen a <ph name="BEGIN_LIN
 <translation id="5610142619324316209">A kapcsolat ellenőrzése</translation>
 <translation id="5610807607761827392">A kártyákat és a címeket a <ph name="BEGIN_LINK"/>Beállítások<ph name="END_LINK"/> menüpontban kezelheti.</translation>
 <translation id="5611398002774823980">Mentés a fiókba</translation>
-<translation id="2012723355262040739">Oldal fordítása a Brave Fordítóval</translation>
+<translation id="970639264920395051">Oldal fordítása a Crux Fordítóval</translation>
 <translation id="5612720917913232150">A(z) <ph name="URL"/> webhely a számítógép helyadatait szeretné használni</translation>
 <translation id="5613117810542399920">Jelölés újra</translation>
 <translation id="5613958591683399697">Kérdezés a következőtől: <ph name="ENGINE_NAME"/></translation>
@@ -2874,7 +2874,7 @@ A későbbi fizetési lehetőségek elrejtéséhez lépjen a <ph name="BEGIN_LIN
 <translation id="6041757544816602030">Ha a többi eszközén lévő előzményeihez is szeretne hozzáférni, igazolja személyazonosságát, majd szinkronizálja az előzményeit és a lapjait. A beállítások között bármikor leállíthatja a szinkronizálást. A Crux az Ön előzményei alapján személyre szabhatja a Keresőt és más szolgáltatásokat.</translation>
 <translation id="5895138241574237353">Újraindítás</translation>
 <translation id="5895187275912066135">Kiállítva</translation>
-<translation id="3476147989326158506">A Brave megpróbál bizalmas információkat megjeleníteni</translation>
+<translation id="3476147989326158506">A Crux megpróbál bizalmas információkat megjeleníteni</translation>
 <translation id="5898767305816764989">„Tetszik” gomb. Az Enter billentyű lenyomásával visszajelzést küldhet arról, hogy tetszik Önnek a következő: <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/></translation>
 <translation id="5901630391730855834">Sárga</translation>
 <translation id="5902204772823742902">Vezetői engedély biztonságos hozzáadása a Google Wallethez</translation>
@@ -3010,8 +3010,8 @@ A későbbi fizetési lehetőségek elrejtéséhez lépjen a <ph name="BEGIN_LIN
 <translation id="6107864469867367783"><ph name="USER_DISPLAY_NAME"/> módosította a csoport nevét</translation>
 <translation id="6107924765192360631">Kezdje el néhány szóval vagy az első piszkozattal, hogy írási javaslatokat kaphasson.</translation>
 <translation id="6108580855199168381">Tanúsítványadatok</translation>
-<translation id="5539282829066374332">Az Ön keresőmotorja a Braveban</translation>
-<translation id="1715537866439612181">A rendszer elküldi a kereséseket, a legjobb egyezéseket és az oldalak tartalmát a Brave-nak, és a funkció továbbfejlesztése érdekében előfordulhat, hogy ellenőrök is átnézik őket.</translation>
+<translation id="5539282829066374332">Az Ön keresőmotorja a Cruxban</translation>
+<translation id="1715537866439612181">A rendszer elküldi a kereséseket, a legjobb egyezéseket és az oldalak tartalmát a Crux-nak, és a funkció továbbfejlesztése érdekében előfordulhat, hogy ellenőrök is átnézik őket.</translation>
 <translation id="6111759749003439722">Engedélyt kérhet arra, hogy hozzáférjen az eszközön lévő más alkalmazásokhoz és szolgáltatásokhoz</translation>
 <translation id="6116338172782435947">Megtekinteni a vágólapra másolt szövegeket és képeket</translation>
 <translation id="2868380139519744269">A fiókban lévő adatok kezelése gomb, ezt megnyomva kezelheti, hogy milyen Crux-adatokat mentsen a rendszer az Ön Crux-fiókjába</translation>
@@ -3047,7 +3047,7 @@ A későbbi fizetési lehetőségek elrejtéséhez lépjen a <ph name="BEGIN_LIN
 <translation id="6165508094623778733">További információ</translation>
 <translation id="6167577165590485365">Legutóbbi lekérési próbálkozás:</translation>
 <translation id="6171968084616623939">A(z) „<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>” nem érvényes érték.</translation>
-<translation id="1057223975912338979">A Brave megpróbálja ellenőrizni az Ön személyazonosságát, hogy kitölthesse a fizetési adatokat.</translation>
+<translation id="1057223975912338979">A Crux megpróbálja ellenőrizni az Ön személyazonosságát, hogy kitölthesse a fizetési adatokat.</translation>
 <translation id="6175423614837252320">Fotó mentve a Google Drive-ra</translation>
 <translation id="6176387967264100435">Ez az ár magas</translation>
 <translation id="6177128806592000436">Kapcsolata a webhellyel nem biztonságos</translation>
@@ -3071,7 +3071,7 @@ A későbbi fizetési lehetőségek elrejtéséhez lépjen a <ph name="BEGIN_LIN
 <translation id="5409983246084597965">Eltávolítja a címet a Cruxból?</translation>
 <translation id="622039917539443112">Paralel hajtás</translation>
 <translation id="6221286101741304627">A teljes képernyős nézetből való kilépéshez nyomja le a következőt: |<ph name="ACCELERATOR"/>|</translation>
-<translation id="5286511760116495417">Menti ezt a kártyát Brave-fiókjába?</translation>
+<translation id="5286511760116495417">Menti ezt a kártyát Crux-fiókjába?</translation>
 <translation id="6222527803348563979">Levélpapír</translation>
 <translation id="62231116988543150">Internetes alkalmazások telepítése</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Nyomja le a Tab, majd az Enter billentyűt a kisegítő eszközöknek a Crux beállításaiban való személyre szabásához.</translation>
@@ -3284,7 +3284,7 @@ A későbbi fizetési lehetőségek elrejtéséhez lépjen a <ph name="BEGIN_LIN
 <translation id="4826217201892043009">Fizetési módok kezelése gomb. A gombot megnyomva kezelheti fizetési és hitelkártyaadatait a Crux-beállítások között.</translation>
 <translation id="6569060085658103619">Jelenleg bővítményoldalt tekint meg</translation>
 <translation id="6573200754375280815">Kettő lyuk a jobb oldalon</translation>
-<translation id="2679746641101586196">A Brave megpróbálja kitölteni az Ön bizalmas információit a(z) <ph name="APP_NAME"/> alkalmazásban.</translation>
+<translation id="2679746641101586196">A Crux megpróbálja kitölteni az Ön bizalmas információit a(z) <ph name="APP_NAME"/> alkalmazásban.</translation>
 <translation id="6578434528542148658">Érvénytelen bővítményazonosító.</translation>
 <translation id="6048680885549064377">Előfordulhat, hogy az Ön által felkeresni próbált webhelyen a támadók olyan kártékony szoftvereket telepítenek, amelyek ellopják vagy törlik például az Ön jelszavait, fotóit, üzeneteit és bankkártyaszámait. A Crux kifejezetten javasolja, hogy térjen vissza biztonságos webhelyre. <ph name="BEGIN_LEARN_MORE_LINK"/>További információ erről a figyelmeztetésről<ph name="END_LEARN_MORE_LINK"/>.</translation>
 <translation id="6583309742916093092">A Google Walletben tárolva</translation>
@@ -3334,7 +3334,7 @@ A későbbi fizetési lehetőségek elrejtéséhez lépjen a <ph name="BEGIN_LIN
 <translation id="6670729408462528018">Galéria</translation>
 <translation id="6675846980676550611">AR nincs engedélyezve</translation>
 <translation id="6677738644213083042">Váltás erre a lapra</translation>
-<translation id="7691784300114873847">A Brave böngésző megpróbálja kitölteni a jelszavát itt: <ph name="APP_NAME"/>.</translation>
+<translation id="7691784300114873847">A Crux böngésző megpróbálja kitölteni a jelszavát itt: <ph name="APP_NAME"/>.</translation>
 <translation id="668132230070712111">A videó mentve a Google Drive-ra</translation>
 <translation id="6681790815630918386">CVC mentve</translation>
 <translation id="6687230248707087982">Boríték (sima)</translation>
@@ -3861,7 +3861,7 @@ További részletek:
 <translation id="7561202748196702434">böngészés izolált módban</translation>
 <translation id="7561784249784255101">Digitális sokoldalú lemez</translation>
 <translation id="7567204685887185387">A szerver nem tudta bizonyítani, hogy valóban a(z) <ph name="DOMAIN"/> domainbe tartozik; biztonsági tanúsítványát csalással állíthatták ki. Ennek oka lehet konfigurációs hiba, vagy hogy egy támadó eltérítette az Ön kapcsolódását.</translation>
-<translation id="8661288256654172117">A Brave megpróbálja kitölteni a jelszavát itt: <ph name="APP_NAME"/>.</translation>
+<translation id="8661288256654172117">A Crux megpróbálja kitölteni a jelszavát itt: <ph name="APP_NAME"/>.</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{Nincs}=1{1 lap ezen az eszközön}other{# lap ezen az eszközön}}</translation>
 <translation id="7569983096843329377">Fekete</translation>
 <translation id="7570524564113479209">Igazolvány frissítése a Google Walletben</translation>
@@ -3877,7 +3877,7 @@ További részletek:
 <translation id="7584287158780898016">Árfigyelési értesítések engedélyezése</translation>
 <translation id="7586676035079382730">Értesítések nem engedélyezettek</translation>
 <translation id="7588707273764747927">Transzfer</translation>
-<translation id="8492508688553753267">Előfordulhat, hogy Brave-fiókjában megtalálhatók a <ph name="BEGIN_LINK_GAA"/>Gemini-appokban végzett tevékenységek<ph name="END_LINK_GAA"/></translation>
+<translation id="8492508688553753267">Előfordulhat, hogy Crux-fiókjában megtalálhatók a <ph name="BEGIN_LINK_GAA"/>Gemini-appokban végzett tevékenységek<ph name="END_LINK_GAA"/></translation>
 <translation id="7591288787774558753">Biztosan megosztja a bizalmas tartalmat?</translation>
 <translation id="7591636454931265313">A(z) <ph name="EMBEDDED_URL"/> cookie-kat és webhelyadatokat szeretne használni a következő webhelyen: <ph name="TOP_LEVEL_URL"/></translation>
 <translation id="7592362899630581445">A szervertanúsítvány sérti a névre vonatkozó megkötéseket.</translation>
@@ -4167,7 +4167,7 @@ További részletek:
 <translation id="880462013002041973">Új Crux-táblázat létrehozása gyorsan</translation>
 <translation id="8075898834294118863">Webhelybeállítások kezelése</translation>
 <translation id="8076492880354921740">Lapok</translation>
-<translation id="546884209099464360">Előfordulhat, hogy a böngészési előzmények más formái még megtalálhatók Brave-fiókjában a <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> webhelyen, például a <ph name="BEGIN_LINK_GAA"/>Gemini-appokban végzett tevékenységek<ph name="END_LINK_GAA"/>.</translation>
+<translation id="546884209099464360">Előfordulhat, hogy a böngészési előzmények más formái még megtalálhatók Crux-fiókjában a <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> webhelyen, például a <ph name="BEGIN_LINK_GAA"/>Gemini-appokban végzett tevékenységek<ph name="END_LINK_GAA"/>.</translation>
 <translation id="8077465698530018904">Kiválasztott régió eltávolítása</translation>
 <translation id="8077669823243888800">8. kínai boríték</translation>
 <translation id="8078006011486731853">{0,plural, =1{Feltölti a bizalmas fájlt?}other{Feltölti a bizalmas fájlokat?}}</translation>
@@ -4236,7 +4236,7 @@ További részletek:
 <translation id="8199437620497683918">Optikai lemez (fényes)</translation>
 <translation id="8202097416529803614">Rendelés összegzése</translation>
 <translation id="8202370299023114387">Ütközés</translation>
-<translation id="912225951896594871">Brave Kereső panel</translation>
+<translation id="5927072140642075206">Crux Kereső panel</translation>
 <translation id="8208363704094329105">300 × 400 mm</translation>
 <translation id="8208629719488976364">A böngésző elemzés céljából a Google Cloudnak vagy harmadik feleknek továbbítja az Ön által kinyomtatott oldalak tartalmát és a nyomtatójával kapcsolatos adatokat. Például előfordulhat, hogy bizalmas adatokat keresnek, a vállalati irányelvek alapján tárolják majd őket, illetve láthatók lesznek a rendszergazda számára.</translation>
 <translation id="8210490490377416373">Házirend nevének kiválasztása</translation>
@@ -4346,7 +4346,7 @@ További részletek:
 <translation id="8371841335382565017">Az átküldéshez használható eszközlista megjelenítése</translation>
 <translation id="8371889962595521444">Egyéni gyökérszintű tanúsítványok</translation>
 <translation id="8374636051559112948">Változó</translation>
-<translation id="2790916299775928255">A Brave Kereső oldalsó panelje</translation>
+<translation id="3330264575743871593">A Crux Kereső oldalsó panelje</translation>
 <translation id="8377507422902936905">Megrendelések</translation>
 <translation id="837840316697671463">Ha nem találja a kívánt fájlt az eszközén, keresse meg itt: <ph name="CLOUD_PROVIDER"/>.</translation>
 <translation id="8378714024927312812">Az Ön szervezete kezeli</translation>
@@ -4395,7 +4395,7 @@ További részletek:
 <translation id="8449155699563577224">17 × 24 hüvelyk</translation>
 <translation id="8449836157089738489">Az összes megnyitása új lapcsoportban</translation>
 <translation id="8451518040456311377">Személyazonosító okmányok mentése és kitöltése</translation>
-<translation id="1785963607001474601">A rendszergazda távolról módosításokat végezhet az Ön profiljában és böngészőjében, jelentésekkel elemezheti a böngészőadatait, és egyéb szükséges feladatokat is elvégezhet. Az is lehetséges, hogy az eszközön végzett tevékenységeket a Brave-on kívülről felügyelik.  <ph name="BEGIN_LINK"/>További információ<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">A rendszergazda távolról módosításokat végezhet az Ön profiljában és böngészőjében, jelentésekkel elemezheti a böngészőadatait, és egyéb szükséges feladatokat is elvégezhet. Az is lehetséges, hogy az eszközön végzett tevékenységeket a Crux-on kívülről felügyelik.  <ph name="BEGIN_LINK"/>További információ<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">Az alsó lap be van zárva.</translation>
 <translation id="8456775115498700722">Mostantól automatikusan kitöltheti <ph name="CARD_ISSUER_NAME"/>-kártyái adatait, mert <ph name="CARD_ISSUER_NAME"/>-fiókja össze van kapcsolva a Google Pay szolgáltatással.</translation>
 <translation id="8457125768502047971">Határozatlan</translation>
@@ -4564,7 +4564,7 @@ További részletek:
 <translation id="8776789089819232268">Az összes rendelése</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">Amikor továbbfejlesztett automatikus kitöltést kér, a használati adatait, a kéréseit és az oldal részleteit megosztjuk a Crux-lal az automatikus kitöltési élmény javítása érdekében.</translation>
-<translation id="514805123051954646">Oldal lefordítása gomb. A gombot megnyomva lefordíthatja ezt az oldalt a Brave Fordító segítségével.</translation>
+<translation id="7291863172924635051">Oldal lefordítása gomb. A gombot megnyomva lefordíthatja ezt az oldalt a Crux Fordító segítségével.</translation>
 <translation id="8790007591277257123">&amp;Törlés újra</translation>
 <translation id="8790668801880409584">Utazási adatok mentése és kitöltése</translation>
 <translation id="8792272652220298572">Műanyag (fényes)</translation>
@@ -4728,7 +4728,7 @@ További részletek:
 <translation id="9073799351042754113">Ön kikapcsolta a biztonsági figyelmeztetéseket ezen a webhelyen.</translation>
 <translation id="907426083053157749"><ph name="MANUFACTURER"/>-telefon</translation>
 <translation id="9075717835386447447">Barna 1</translation>
-<translation id="8582968438435503394">Javaslatok biztosítása és a funkció továbbfejlesztése érdekében az oldal URL-je és tartalma meg lesz osztva a Brave-lal. Bármikor meggondolhatja magát. <ph name="LEARN_MORE"/>.</translation>
+<translation id="8582968438435503394">Javaslatok biztosítása és a funkció továbbfejlesztése érdekében az oldal URL-je és tartalma meg lesz osztva a Crux-lal. Bármikor meggondolhatja magát. <ph name="LEARN_MORE"/>.</translation>
 <translation id="9078964945751709336">Több információra van szükség</translation>
 <translation id="9080712759204168376">Megrendelés összegzése</translation>
 <translation id="908365381820697818">Mostantól megtalálhatja és kitöltheti a Gmailből és más szolgáltatásokból származó információkat</translation>
@@ -4788,11 +4788,11 @@ További részletek:
 <translation id="9173995187295789444">Bluetooth-eszközök keresése…</translation>
 <translation id="917450738466192189">A szerver tanúsítványa érvénytelen.</translation>
 <translation id="9174917557437862841">Lapváltó gomb. Az Enter billentyűvel erre a lapra válthat.</translation>
-<translation id="9177283544810807743">A PDF nem áll rendelkezésre. Szöveg kinyerése folyamatban; a Brave AI által.</translation>
+<translation id="9177283544810807743">A PDF nem áll rendelkezésre. Szöveg kinyerése folyamatban; a Crux AI által.</translation>
 <translation id="3098241273721250508">A fizetéssel és a hitelkártyával kapcsolatos adatait a Crux-beállítások között kezelheti</translation>
 <translation id="9179766227052716237">Szervezete üzenete: „<ph name="CUSTOM_MESSAGE"/>”</translation>
 <translation id="9179907736442194268">E-mailes értesítést küldünk, ha valamelyik webhelyen csökken az ár</translation>
-<translation id="9183302530794969518">Brave Dokumentumok</translation>
+<translation id="9183302530794969518">Crux Dokumentumok</translation>
 <translation id="9183425211371246419">A(z) <ph name="HOST_NAME"/> egy nem támogatott protokollt használ.</translation>
 <translation id="918454845714257218">Ellenőrizze <ph name="SIDE_OF_CARD"/> található kódot, majd próbálja újra</translation>
 <translation id="6899018320627979903">A Crux beállítása alapértelmezett böngészőként gomb. Nyomja meg a gombot, ha a Crux-ot szeretné beállítani a rendszer alapértelmezett böngészőjeként.</translation>
@@ -4840,7 +4840,7 @@ További részletek:
 <translation id="824628489823658384">Azonosítókulcs • Crux Jelszókezelő</translation>
 <translation id="952165179818196872">Adja hozzá a(z) <ph name="PROVIDER"/> szolgáltatást, hogy alkalmazásváltás nélkül fizethessen</translation>
 <translation id="955429569736351433">VR engedélyezve</translation>
-<translation id="5304496750543377984">A <ph name="BEGIN_LINK"/>Brave-szinkronizálás beállításaiban<ph name="END_LINK"/> leiratkozhat erről a házirendről.</translation>
+<translation id="6704202444804262781">A <ph name="BEGIN_LINK"/>Crux-szinkronizálás beállításaiban<ph name="END_LINK"/> leiratkozhat erről a házirendről.</translation>
 <translation id="95721182352849470">Sárga 2</translation>
 <translation id="958952958906914932">További lapok más eszközökről</translation>
 <translation id="961372935451193190">Lapok és fájlok</translation>

@@ -47,7 +47,7 @@ class IsMessageClassTest(unittest.TestCase):
         # A real compiled message class (compile + put PB on sys.path once).
         engine._ensure_protos()
         # pylint: disable=import-outside-toplevel,import-error
-        from PB.recipes.brave.toolchains.rust.package_rust import (
+        from PB.recipes.crux.toolchains.rust.package_rust import (
             InputProperties,
         )
 
@@ -62,28 +62,28 @@ class CheckPackageTest(unittest.TestCase):
     """_check_package validates the .proto package matches its location."""
 
     def test_recipe_package_matches_full_path(self):
-        relpath_base = os.path.join('recipes', 'brave', 'foo', 'bar')
-        body = _fake_pb2_body('recipes.brave.foo.bar')
+        relpath_base = os.path.join('recipes', 'crux', 'foo', 'bar')
+        body = _fake_pb2_body('recipes.crux.foo.bar')
         self.assertIsNone(proto_support._check_package(body, relpath_base))
 
     def test_recipe_package_mismatch_reports_error(self):
-        relpath_base = os.path.join('recipes', 'brave', 'foo', 'bar')
-        body = _fake_pb2_body('recipes.brave.wrong.bar')
+        relpath_base = os.path.join('recipes', 'crux', 'foo', 'bar')
+        body = _fake_pb2_body('recipes.crux.wrong.bar')
         err = proto_support._check_package(body, relpath_base)
         self.assertIsNotNone(err)
         self.assertIn('bad package', err)
 
     def test_module_example_matches_full_path(self):
         relpath_base = os.path.join(
-            'recipe_modules', 'brave', 'mod', 'examples', 'full'
+            'recipe_modules', 'crux', 'mod', 'examples', 'full'
         )
-        body = _fake_pb2_body('recipe_modules.brave.mod.examples.full')
+        body = _fake_pb2_body('recipe_modules.crux.mod.examples.full')
         self.assertIsNone(proto_support._check_package(body, relpath_base))
 
     def test_module_non_test_drops_last_token(self):
         # Non-example/test module protos are packaged one token short.
-        relpath_base = os.path.join('recipe_modules', 'brave', 'mod', 'props')
-        body = _fake_pb2_body('recipe_modules.brave.mod')
+        relpath_base = os.path.join('recipe_modules', 'crux', 'mod', 'props')
+        body = _fake_pb2_body('recipe_modules.crux.mod')
         self.assertIsNone(proto_support._check_package(body, relpath_base))
 
     def test_engine_package_drops_last_token(self):
@@ -102,13 +102,13 @@ class GatherProtoInfoTest(unittest.TestCase):
         }
         self.assertEqual(
             by_relpath.get('recipes/toolchains/rust/package_rust.proto'),
-            'recipes/brave/toolchains/rust/package_rust.proto',
+            'recipes/crux/toolchains/rust/package_rust.proto',
         )
         self.assertEqual(
             by_relpath.get(
                 'recipe_modules/chromium_checkout/examples/full.proto'
             ),
-            'recipe_modules/brave/chromium_checkout/examples/full.proto',
+            'recipe_modules/crux/chromium_checkout/examples/full.proto',
         )
         # The engine's own protos sit under its name.
         self.assertEqual(
@@ -151,14 +151,14 @@ class RecompileTest(unittest.TestCase):
             proto = root / 'recipes' / 'x.proto'
             proto.write_text(
                 'syntax = "proto3";\n'
-                'package recipes.brave.x;\n'
+                'package recipes.crux.x;\n'
                 'message M { string a = 1; }\n'
             )
             with mock.patch.object(proto_support, 'RECIPES_ROOT', root):
                 dgst_before, _ = proto_support._gather_protos()
                 proto.write_text(
                     'syntax = "proto3";\n'
-                    'package recipes.brave.x;\n'
+                    'package recipes.crux.x;\n'
                     'message M { string a = 1; string b = 2; }\n'
                 )
                 dgst_after, _ = proto_support._gather_protos()
@@ -175,7 +175,7 @@ class CompileErrorTest(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as tmp:
             proto_tree = os.path.join(tmp, 'tree')
-            dest_relpath = 'recipes/brave/norp.proto'
+            dest_relpath = 'recipes/crux/norp.proto'
             src = os.path.join(proto_tree, dest_relpath)
             os.makedirs(os.path.dirname(src))
             with open(src, 'w', encoding='utf-8') as proto:

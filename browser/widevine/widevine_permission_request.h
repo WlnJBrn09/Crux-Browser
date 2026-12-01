@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_WIDEVINE_WIDEVINE_PERMISSION_REQUEST_H_
-#define BRAVE_BROWSER_WIDEVINE_WIDEVINE_PERMISSION_REQUEST_H_
+#ifndef CRUX_BROWSER_WIDEVINE_WIDEVINE_PERMISSION_REQUEST_H_
+#define CRUX_BROWSER_WIDEVINE_WIDEVINE_PERMISSION_REQUEST_H_
 
 #include "base/gtest_prod_util.h"
 #include "base/memory/raw_ptr.h"
@@ -52,4 +52,4 @@ class WidevinePermissionRequest : public permissions::PermissionRequest {
   bool for_restart_ = false;
 };
 
-#endif  // BRAVE_BROWSER_WIDEVINE_WIDEVINE_PERMISSION_REQUEST_H_
+#endif  // CRUX_BROWSER_WIDEVINE_WIDEVINE_PERMISSION_REQUEST_H_

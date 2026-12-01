@@ -10,7 +10,7 @@
      screenshots are required. -->
 <!--This file is created by l10nUtil.js. Do not edit manually.-->
 <grit-part>
-  <!-- kActionShowPasswordManager: "Brave Password Manager". -->
+  <!-- kActionShowPasswordManager: "Crux Password Manager". -->
   <message name="IDS_ACTION_SYNONYMS_SHOW_PASSWORD_MANAGER" is_accessibility_with_no_ui="true" desc="Comma-separated list of search terms (other than the title 'Crux Password Manager') that users might type in the Crux menu search bar to find the 'Crux Password Manager' action. Do not translate the list 1:1; list the terms users typing in the target language might search for, delimited by commas.">
     credentials, sign-in, passkey, lock, vault, keys
   </message>
@@ -22,7 +22,7 @@
   <message name="IDS_ACTION_SYNONYMS_SHOW_CONTACT_INFO" is_accessibility_with_no_ui="true" desc="Comma-separated list of search terms (other than the title 'Contact Info') that users might type in the Crux menu search bar to find the 'Contact Info' action, which manages saved addresses and contact details. Do not translate the list 1:1; list the terms users typing in the target language might search for, delimited by commas.">
     autofill, shipping, home, work, checkout, forms, post code, zip, personal, info, phone, number
   </message>
-  <!-- kActionCustomizeBrave: "Customize your Brave". -->
+  <!-- kActionCustomizeCrux: "Customize your Crux". -->
   <message name="IDS_ACTION_SYNONYMS_CUSTOMIZE_CHROME" is_accessibility_with_no_ui="true" desc="Comma-separated list of search terms (other than the title 'Customize your Crux') that users might type in the Crux menu search bar to find the 'Customize your Crux' action in the profile menu. Do not translate the list 1:1; list the terms users typing in the target language might search for, delimited by commas.">
     theme, color, avatar, name, background, account
   </message>
@@ -30,7 +30,7 @@
   <message name="IDS_ACTION_SYNONYMS_CLOSE_PROFILE" is_accessibility_with_no_ui="true" desc="Comma-separated list of search terms (other than the title 'Close this profile') that users might type in the Crux menu search bar to find the 'Close this profile' action. Do not translate the list 1:1; list the terms users typing in the target language might search for, delimited by commas.">
     exit, quit, logout, windows, workspace, end
   </message>
-  <!-- kActionManageBraveAccount: "Manage your Brave sync chain". -->
+  <!-- kActionManageCruxAccount: "Manage your Crux sync chain". -->
   <message name="IDS_ACTION_SYNONYMS_MANAGE_GOOGLE_ACCOUNT" is_accessibility_with_no_ui="true" desc="Comma-separated list of search terms (other than the title 'Manage your Crux sync chain') that users might type in the Crux menu search bar to find the 'Manage your Crux sync chain' action. Do not translate the list 1:1; list the terms users typing in the target language might search for, delimited by commas.">
     security, privacy, personal info, data, password, subscription, profile
   </message>
@@ -42,7 +42,7 @@
   <message name="IDS_ACTION_SYNONYMS_ADD_NEW_PROFILE" is_accessibility_with_no_ui="true" desc="Comma-separated list of search terms (other than the title 'Add new profile') that users might type in the Crux menu search bar to find the 'Add new profile' action. Do not translate the list 1:1; list the terms users typing in the target language might search for, delimited by commas.">
     switch, multiple, accounts, family, work, profile, person, separate, history
   </message>
-  <!-- kActionManageBraveProfiles: "Manage Brave profiles". -->
+  <!-- kActionManageCruxProfiles: "Manage Crux profiles". -->
   <message name="IDS_ACTION_SYNONYMS_MANAGE_CHROME_PROFILES" is_accessibility_with_no_ui="true" desc="Comma-separated list of search terms (other than the title 'Manage Crux profiles') that users might type in the Crux menu search bar to find the 'Manage Crux profiles' action. Do not translate the list 1:1; list the terms users typing in the target language might search for, delimited by commas.">
     switch, multiple, accounts, users, account, settings, profile
   </message>
@@ -82,7 +82,7 @@
   <message name="IDS_ACTION_SYNONYMS_MANAGE_EXTENSIONS" is_accessibility_with_no_ui="true" desc="Comma-separated list of search terms (other than the title 'Manage extensions') that users might type in the Crux menu search bar to find the 'Manage extensions' action. Do not translate the list 1:1; list the terms users typing in the target language might search for, delimited by commas.">
     plugins, developer, tools, blocks, adblock, safety, customize, widgets
   </message>
-  <!-- kActionExtensionsSubmenuVisitBraveWebStore: "Visit Web Store". -->
+  <!-- kActionExtensionsSubmenuVisitCruxWebStore: "Visit Web Store". -->
   <message name="IDS_ACTION_SYNONYMS_VISIT_CHROME_WEB_STORE" is_accessibility_with_no_ui="true" desc="Comma-separated list of search terms (other than the title 'Visit Web Store') that users might type in the Crux menu search bar to find the 'Visit Web Store' action. Do not translate the list 1:1; list the terms users typing in the target language might search for, delimited by commas.">
     plugins, themes, install, extensions, customization, manage
   </message>
@@ -126,7 +126,7 @@
   <message name="IDS_ACTION_SYNONYMS_TOGGLE_VERTICAL_TABS" is_accessibility_with_no_ui="true" desc="Comma-separated list of search terms (other than the title 'Show tabs vertically') that users might type in the Crux menu search bar to find the 'Show tabs vertically' action, which moves the tab strip to a vertical list on the side of the window. Do not translate the list 1:1; list the terms users typing in the target language might search for, delimited by commas.">
     layout, sidebar, vertical, side, visible, screen, space, wide, monitors, organization
   </message>
-  <!-- kActionSidePanelShowCustomizeBrave: "Customize Brave". -->
+  <!-- kActionSidePanelShowCustomizeCrux: "Customize Crux". -->
   <message name="IDS_ACTION_SYNONYMS_SIDE_PANEL_CUSTOMIZE_CHROME" is_accessibility_with_no_ui="true" desc="Comma-separated list of search terms (other than the title 'Customize Crux') that users might type in the Crux menu search bar to find the 'Customize Crux' action, which opens a side panel for changing the browser's theme, colors, and appearance. Do not translate the list 1:1; list the terms users typing in the target language might search for, delimited by commas.">
     themes, backgrounds, wallpaper, colors, dark, mode, personal, styling, aesthetic
   </message>
@@ -154,7 +154,7 @@
   <message name="IDS_ACTION_SYNONYMS_SHOW_LENS_OVERLAY" is_accessibility_with_no_ui="true" desc="Comma-separated list of search terms (other than the title 'Search this tab with Google Lens') that users might type in the Crux menu search bar to find the 'Search this tab with Google Lens' action, which lets the user visually search, translate, or copy text from anything on the current page. Do not translate the list 1:1; list the terms users typing in the target language might search for, delimited by commas.">
     camera, visual search, AI, OCR, translation, photo, find item, page, screen, capture
   </message>
-  <!-- kActionOpenGlic: "Open Gemini in Brave". -->
+  <!-- kActionOpenGlic: "Open Gemini in Crux". -->
   <message name="IDS_ACTION_SYNONYMS_OPEN_GLIC" is_accessibility_with_no_ui="true" desc="Comma-separated list of search terms (other than the title 'Open Gemini in Crux') that users might type in the Crux menu search bar to find the 'Open Gemini in Crux' action, which opens the Gemini AI assistant in the browser. Do not translate the list 1:1; list the terms users typing in the target language might search for, delimited by commas.">
     artificial, intelligence, writing, aid, helper, search, assistant, chat, query, prompt, Gemini, AI
   </message>

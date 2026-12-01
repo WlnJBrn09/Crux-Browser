@@ -1,12 +1,12 @@
 diff --git a/third_party/polymer/v3_0/BUILD.gn b/third_party/polymer/v3_0/BUILD.gn
-index 7defa0ff4496a6b0185bf80efb3b78fb389f993e..b64bccce3c30620191e7b8acbc9e49fa5091532a 100644
+index 7defa0ff4496a6b0185bf80efb3b78fb389f993e..6136bc13cf2a1592f403cc59afa73efe89b2bfd1 100644
 --- a/third_party/polymer/v3_0/BUILD.gn
 +++ b/third_party/polymer/v3_0/BUILD.gn
 @@ -2,6 +2,7 @@
  # Use of this source code is governed by a BSD-style license that can be
  # found in the LICENSE file.
  
-+import("//brave/third_party/polymer/v3_0/sources.gni")
++import("//crux/third_party/polymer/v3_0/sources.gni")
  import("//chrome/common/features.gni")
  import("//tools/typescript/ts_library.gni")
  import("//ui/webui/resources/tools/generate_code_cache.gni")
@@ -23,7 +23,7 @@ index 7defa0ff4496a6b0185bf80efb3b78fb389f993e..b64bccce3c30620191e7b8acbc9e49fa
      "//chrome/test/data/webui/settings:build_ts",
      "//ui/webui/resources/cr_elements:build_ts",
    ]
-+  visibility += brave_polymer_library_visibility
++  visibility += crux_polymer_library_visibility
  
 -  if (is_chromeos) {
 +  if (!is_android) {

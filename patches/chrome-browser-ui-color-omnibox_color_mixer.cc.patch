@@ -1,15 +1,15 @@
 diff --git a/chrome/browser/ui/color/omnibox_color_mixer.cc b/chrome/browser/ui/color/omnibox_color_mixer.cc
-index fe10d60cc48a3a8c35939d92f4052aaa7d15074a..e9638557d924837696a177199d2652989b55ccb1 100644
+index fe10d60cc48a3a8c35939d92f4052aaa7d15074a..53dc5f5c1e1b45f9685b4fbffd1af1ce06cac561 100644
 --- a/chrome/browser/ui/color/omnibox_color_mixer.cc
 +++ b/chrome/browser/ui/color/omnibox_color_mixer.cc
-@@ -6,6 +6,7 @@
- 
- #include "base/feature_list.h"
+@@ -8,6 +8,7 @@
  #include "base/strings/string_number_conversions.h"
-+#include "brave/browser/ui/color/brave_color_mixer.h"
  #include "chrome/browser/ui/color/chrome_color_id.h"
  #include "chrome/browser/ui/color/chrome_color_provider_utils.h"
++#include "crux/browser/ui/color/crux_color_mixer.h"
  #include "third_party/skia/include/core/SkColor.h"
+ #include "ui/base/ui_base_features.h"
+ #include "ui/color/color_id.h"
 @@ -264,6 +265,7 @@ void ApplyOmniboxCR2023Colors(ui::ColorMixer& mixer,
  
  void AddOmniboxColorMixer(ui::ColorProvider* provider,
@@ -24,6 +24,6 @@ index fe10d60cc48a3a8c35939d92f4052aaa7d15074a..e9638557d924837696a177199d265298
    ApplyComposeboxBaselineColors(mixer, key);
 +  }();
 +  #if !BUILDFLAG(IS_ANDROID)
-+  AddBraveOmniboxColorMixer(provider, key);
++  AddCruxOmniboxColorMixer(provider, key);
 +  #endif  // #if !BUILDFLAG(IS_ANDROID)
  }

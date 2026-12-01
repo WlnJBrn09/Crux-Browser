@@ -1,11 +1,11 @@
 include_rules = [
-  "+brave/components/permissions",
-  "+brave/components/brave_shields/core/test",
-  "+brave/components/ephemeral_storage",
+  "+crux/components/permissions",
+  "+crux/components/crux_shields/core/test",
+  "+crux/components/ephemeral_storage",
 ]
 
 specific_include_rules = {
   "localhost_access_permission_browsertest\\.cc": [
-    "+brave/components/brave_component_updater/browser/local_data_files_service.h",
+    "+crux/components/crux_component_updater/browser/local_data_files_service.h",
   ],
 }

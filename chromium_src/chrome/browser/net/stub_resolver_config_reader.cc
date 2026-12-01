@@ -5,7 +5,7 @@
 
 #include "chrome/browser/net/stub_resolver_config_reader.h"
 #include "base/feature_list.h"
-#include "brave/components/brave_vpn/common/buildflags/buildflags.h"
+#include "crux/components/crux_vpn/common/buildflags/buildflags.h"
 #include "build/buildflag.h"
 #include "chrome/browser/net/secure_dns_config.h"
 #include "chrome/common/pref_names.h"
@@ -14,26 +14,26 @@
 #include "net/dns/public/dns_over_https_config.h"
 #include "services/network/public/mojom/network_service.mojom.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
-#include "brave/components/brave_vpn/common/features.h"
+#if BUILDFLAG(ENABLE_CRUX_VPN)
+#include "crux/components/crux_vpn/common/features.h"
 #endif
 
-#if BUILDFLAG(IS_WIN) && BUILDFLAG(ENABLE_BRAVE_VPN)
+#if BUILDFLAG(IS_WIN) && BUILDFLAG(ENABLE_CRUX_VPN)
 namespace {
 
-bool IsBraveVPNConnected(PrefService* local_state) {
+bool IsCruxVPNConnected(PrefService* local_state) {
   if (!base::FeatureList::IsEnabled(
-          brave_vpn::features::kBraveVPNDnsProtection)) {
+          crux_vpn::features::kCruxVPNDnsProtection)) {
     return false;
   }
-  return !local_state->GetString(prefs::kBraveVpnDnsConfig).empty();
+  return !local_state->GetString(prefs::kCruxVpnDnsConfig).empty();
 }
 
 bool ShouldOverride(net::SecureDnsMode secure_dns_mode,
                     PrefService* local_state,
                     SecureDnsConfig::ManagementMode management_mode,
                     bool is_managed) {
-  if (!IsBraveVPNConnected(local_state))
+  if (!IsCruxVPNConnected(local_state))
     return false;
   if (secure_dns_mode == net::SecureDnsMode::kSecure)
     return false;
@@ -82,7 +82,7 @@ net::DnsOverHttpsConfig MaybeOverrideDnsConfig(
   if (ShouldOverride(secure_dns_mode, local_state, management_mode,
                      is_managed)) {
     return net::DnsOverHttpsConfig::FromStringLax(
-        local_state->GetString(prefs::kBraveVpnDnsConfig));
+        local_state->GetString(prefs::kCruxVpnDnsConfig));
   }
   return doh_config;
 }
@@ -100,7 +100,7 @@ SecureDnsConfig::ManagementMode MaybeOverrideForcedManagementMode(
 
   // Otherwise always block changes to the doh config while the VPN
   // is connected
-  if (IsBraveVPNConnected(local_state))
+  if (IsCruxVPNConnected(local_state))
     return SecureDnsConfig::ManagementMode::kDisabledManaged;
 
   return management_mode;
@@ -153,15 +153,15 @@ std::vector<net::IPEndPoint> MaybeOverrideFallbackDohNameservers(
       MaybeOverrideFallbackDohNameservers(SECURE_DNS_MODE, local_state_,      \
                                           forced_management_mode, is_managed, \
                                           FALLBACK_DOH_NAMESERVERS))
-#endif  // BUILDFLAG(IS_WIN) && BUILDFLAG(ENABLE_BRAVE_VPN)
+#endif  // BUILDFLAG(IS_WIN) && BUILDFLAG(ENABLE_CRUX_VPN)
 
 #define StubResolverConfigReader StubResolverConfigReader_ChromiumImpl
 #include <chrome/browser/net/stub_resolver_config_reader.cc>
 #undef StubResolverConfigReader
-#if BUILDFLAG(IS_WIN) && BUILDFLAG(ENABLE_BRAVE_VPN)
+#if BUILDFLAG(IS_WIN) && BUILDFLAG(ENABLE_CRUX_VPN)
 #undef ConfigureStubHostResolver
 #undef SecureDnsConfig
-#endif  // BUILDFLAG(IS_WIN) && BUILDFLAG(ENABLE_BRAVE_VPN)
+#endif  // BUILDFLAG(IS_WIN) && BUILDFLAG(ENABLE_CRUX_VPN)
 
 bool StubResolverConfigReader::ShouldDisableDohForManaged() {
   return false;

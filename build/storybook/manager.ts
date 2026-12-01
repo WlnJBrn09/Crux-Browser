@@ -8,9 +8,9 @@ import { addons } from '@storybook/manager-api'
 // eslint-disable-next-line import/named
 import { create } from '@storybook/theming'
 
-const braveTheme = create({
+const cruxTheme = create({
   base: 'dark',
-  brandTitle: 'Brave Browser UI',
+  brandTitle: 'Crux Browser UI',
   brandUrl: 'https://github.com/brave/brave-core',
 })
 
@@ -19,5 +19,5 @@ addons.setConfig({
   showNav: true,
   showPanel: true,
   panelPosition: 'right',
-  theme: braveTheme,
+  theme: cruxTheme,
 })

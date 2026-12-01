@@ -3,12 +3,12 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_AI_CHAT_TEXT_FILE_EXTRACTOR_H_
-#define BRAVE_BROWSER_AI_CHAT_TEXT_FILE_EXTRACTOR_H_
+#ifndef CRUX_BROWSER_AI_CHAT_TEXT_FILE_EXTRACTOR_H_
+#define CRUX_BROWSER_AI_CHAT_TEXT_FILE_EXTRACTOR_H_
 
 #include "base/gtest_prod_util.h"
 #include "base/memory/weak_ptr.h"
-#include "brave/browser/ai_chat/file_text_extractor_base.h"
+#include "crux/browser/ai_chat/file_text_extractor_base.h"
 
 namespace ai_chat {
 
@@ -42,4 +42,4 @@ class TextFileExtractor : public FileTextExtractorBase {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_BROWSER_AI_CHAT_TEXT_FILE_EXTRACTOR_H_
+#endif  // CRUX_BROWSER_AI_CHAT_TEXT_FILE_EXTRACTOR_H_

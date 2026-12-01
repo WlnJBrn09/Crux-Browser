@@ -41,7 +41,7 @@ function AppearanceControl (props: AppearanceControlProps) {
         onClick={props.onFontSizeChange}
       />
       <S.CloseButton onClick={props.onClose}>
-        {getLocale('braveReaderModeClose')}
+        {getLocale('cruxReaderModeClose')}
       </S.CloseButton>
     </S.Box>
   )

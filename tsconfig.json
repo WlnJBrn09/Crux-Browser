@@ -28,8 +28,10 @@
     "moduleResolution": "node",
     "baseUrl": ".",
     "paths": {
-      "brave-ui": ["node_modules/@brave/brave-ui"],
-      "brave-ui/*": ["node_modules/@brave/brave-ui/*"],
+      "crux-ui/theme/crux-default": ["node_modules/@brave/brave-ui/theme/brave-default"],
+      "crux-ui/theme/crux-dark": ["node_modules/@brave/brave-ui/theme/brave-dark"],
+      "crux-ui": ["node_modules/@brave/brave-ui"],
+      "crux-ui/*": ["node_modules/@brave/brave-ui/*"],
       "gen/*": [
         // This list of paths in the format [configuration]/gen is not used at compile-time
         // since we don't want results from 1 compilation to affect another.
@@ -71,19 +73,19 @@
         "../out/Release_arm64/gen/ui/webui/resources/tsc/*",
         "../out/Debug_arm64/gen/ui/webui/resources/tsc/*",
       ],
-      "chrome://resources/brave/*": [
-        "../out/Component/gen/brave/ui/webui/resources/tsc/*",
-        "../out/Static/gen/brave/ui/webui/resources/tsc/*",
-        "../out/Release/gen/brave/ui/webui/resources/tsc/*",
-        "../out/Debug/gen/brave/ui/webui/resources/tsc/*",
-        "../out/Component_arm64/gen/brave/ui/webui/resources/tsc/*",
-        "../out/Static_arm64/gen/brave/ui/webui/resources/tsc/*",
-        "../out/Release_arm64/gen/brave/ui/webui/resources/tsc/*",
-        "../out/Debug_arm64/gen/brave/ui/webui/resources/tsc/*",
+      "chrome://resources/crux/*": [
+        "../out/Component/gen/crux/ui/webui/resources/tsc/*",
+        "../out/Static/gen/crux/ui/webui/resources/tsc/*",
+        "../out/Release/gen/crux/ui/webui/resources/tsc/*",
+        "../out/Debug/gen/crux/ui/webui/resources/tsc/*",
+        "../out/Component_arm64/gen/crux/ui/webui/resources/tsc/*",
+        "../out/Static_arm64/gen/crux/ui/webui/resources/tsc/*",
+        "../out/Release_arm64/gen/crux/ui/webui/resources/tsc/*",
+        "../out/Debug_arm64/gen/crux/ui/webui/resources/tsc/*",
       ],
       "$storybook/*": ["web/storybook/*"],
       "$web-common/*": ["components/common/*"],
-      "$wallet/*": ["components/brave_wallet_ui/*"],
+      "$wallet/*": ["components/crux_wallet_ui/*"],
     },
     // Do not set typeRoots here: nested tsconfigs extend this file, and a
     // relative typeRoots path is resolved against those configs (hiding

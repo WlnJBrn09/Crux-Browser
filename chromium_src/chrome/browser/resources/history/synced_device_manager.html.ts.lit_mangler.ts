@@ -10,7 +10,7 @@ mangle(
     const signInGuide = element.querySelector('#signInGuide')
     if (!signInGuide) {
       throw new Error(
-        '[Brave History] Could not find #signInGuide. Has upstream changed?',
+        '[Crux History] Could not find #signInGuide. Has upstream changed?',
       )
     }
     signInGuide.setAttribute('style', 'display: none')

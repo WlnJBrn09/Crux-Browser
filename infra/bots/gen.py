@@ -158,7 +158,7 @@ def add_subparser(subparsers) -> argparse.ArgumentParser:
         'gen', description="Write a builder's args.gn and run `gn gen`."
     )
     generated_output.add_builder_argument(
-        gen_parser, help_text='A builder name, e.g. "linux-x64-asan-brave".'
+        gen_parser, help_text='A builder name, e.g. "linux-x64-asan-crux".'
     )
     gen_parser.add_argument(
         '--out-dir',

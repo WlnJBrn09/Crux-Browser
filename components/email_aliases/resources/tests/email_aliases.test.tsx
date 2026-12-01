@@ -12,7 +12,7 @@ import {
   AliasesUpdate,
   EmailAliasesServiceInterface,
   EmailAliasesServiceObserverInterface,
-} from 'gen/brave/components/email_aliases/email_aliases.mojom-webui.js'
+} from 'gen/crux/components/email_aliases/email_aliases.mojom-webui.js'
 
 // Mock the email aliases service
 class MockEmailAliasesService implements EmailAliasesServiceInterface {
@@ -51,7 +51,7 @@ const createBindObserver =
     return () => {}
   }
 
-const mockEmail = 'test@brave.com'
+const mockEmail = 'test@example.com'
 
 // Test setup helpers
 const setupTest = async () => {
@@ -71,12 +71,12 @@ const setupTest = async () => {
 
 const mockAliases = [
   {
-    email: 'alias1@brave.com',
+    email: 'alias1@example.com',
     note: 'Test Alias 1',
     domains: null,
   },
   {
-    email: 'alias2@brave.com',
+    email: 'alias2@example.com',
     note: 'Test Alias 2',
     domains: null,
   },
@@ -111,41 +111,41 @@ describe('ManagePageConnected', () => {
     // Add an alias
     await updateAliases(service, [
       {
-        email: 'alias1@brave.com',
+        email: 'alias1@example.com',
         note: 'Test Alias 1',
         domains: null,
       },
     ])
 
     await waitFor(() => {
-      expect(screen.queryByText('alias1@brave.com')).toBeInTheDocument()
-      expect(screen.queryByText('alias2@brave.com')).not.toBeInTheDocument()
-      expect(screen.queryByText('alias3@brave.com')).not.toBeInTheDocument()
+      expect(screen.queryByText('alias1@example.com')).toBeInTheDocument()
+      expect(screen.queryByText('alias2@example.com')).not.toBeInTheDocument()
+      expect(screen.queryByText('alias3@example.com')).not.toBeInTheDocument()
     })
 
     // Add more aliases
     await updateAliases(service, [
       {
-        email: 'alias1@brave.com',
+        email: 'alias1@example.com',
         note: 'Test Alias 1',
         domains: null,
       },
       {
-        email: 'alias2@brave.com',
+        email: 'alias2@example.com',
         note: 'Test Alias 2',
         domains: null,
       },
       {
-        email: 'alias3@brave.com',
+        email: 'alias3@example.com',
         note: 'Test Alias 3',
         domains: null,
       },
     ])
 
     await waitFor(() => {
-      expect(screen.queryByText('alias1@brave.com')).toBeInTheDocument()
-      expect(screen.queryByText('alias2@brave.com')).toBeInTheDocument()
-      expect(screen.queryByText('alias3@brave.com')).toBeInTheDocument()
+      expect(screen.queryByText('alias1@example.com')).toBeInTheDocument()
+      expect(screen.queryByText('alias2@example.com')).toBeInTheDocument()
+      expect(screen.queryByText('alias3@example.com')).toBeInTheDocument()
     })
   })
 
@@ -155,41 +155,41 @@ describe('ManagePageConnected', () => {
     // Add aliases
     await updateAliases(service, [
       {
-        email: 'alias1@brave.com',
+        email: 'alias1@example.com',
         note: 'Test Alias 1',
         domains: null,
       },
       {
-        email: 'alias2@brave.com',
+        email: 'alias2@example.com',
         note: 'Test Alias 2',
         domains: null,
       },
       {
-        email: 'alias3@brave.com',
+        email: 'alias3@example.com',
         note: 'Test Alias 3',
         domains: null,
       },
     ])
 
     await waitFor(() => {
-      expect(screen.queryByText('alias1@brave.com')).toBeInTheDocument()
-      expect(screen.queryByText('alias2@brave.com')).toBeInTheDocument()
-      expect(screen.queryByText('alias3@brave.com')).toBeInTheDocument()
+      expect(screen.queryByText('alias1@example.com')).toBeInTheDocument()
+      expect(screen.queryByText('alias2@example.com')).toBeInTheDocument()
+      expect(screen.queryByText('alias3@example.com')).toBeInTheDocument()
     })
 
     // remove first and last alias
     await updateAliases(service, [
       {
-        email: 'alias2@brave.com',
+        email: 'alias2@example.com',
         note: 'Test Alias 2',
         domains: null,
       },
     ])
 
     await waitFor(() => {
-      expect(screen.queryByText('alias1@brave.com')).not.toBeInTheDocument()
-      expect(screen.queryByText('alias2@brave.com')).toBeInTheDocument()
-      expect(screen.queryByText('alias3@brave.com')).not.toBeInTheDocument()
+      expect(screen.queryByText('alias1@example.com')).not.toBeInTheDocument()
+      expect(screen.queryByText('alias2@example.com')).toBeInTheDocument()
+      expect(screen.queryByText('alias3@example.com')).not.toBeInTheDocument()
     })
   })
 
@@ -199,42 +199,42 @@ describe('ManagePageConnected', () => {
     // Add aliases
     await updateAliases(service, [
       {
-        email: 'alias1@brave.com',
+        email: 'alias1@example.com',
         note: 'Test Alias 1',
         domains: null,
       },
       {
-        email: 'alias2@brave.com',
+        email: 'alias2@example.com',
         note: 'Test Alias 2',
         domains: null,
       },
       {
-        email: 'alias3@brave.com',
+        email: 'alias3@example.com',
         note: 'Test Alias 3',
         domains: null,
       },
     ])
 
     await waitFor(() => {
-      expect(screen.queryByText('alias1@brave.com')).toBeInTheDocument()
-      expect(screen.queryByText('alias2@brave.com')).toBeInTheDocument()
-      expect(screen.queryByText('alias3@brave.com')).toBeInTheDocument()
+      expect(screen.queryByText('alias1@example.com')).toBeInTheDocument()
+      expect(screen.queryByText('alias2@example.com')).toBeInTheDocument()
+      expect(screen.queryByText('alias3@example.com')).toBeInTheDocument()
     })
 
     // swap first/last alias and rename second alias
     await updateAliases(service, [
       {
-        email: 'alias3@brave.com',
+        email: 'alias3@example.com',
         note: 'Test Alias 3',
         domains: null,
       },
       {
-        email: '2.alias@brave.com',
+        email: '2.alias@example.com',
         note: 'Test Alias 2',
         domains: null,
       },
       {
-        email: 'alias1@brave.com',
+        email: 'alias1@example.com',
         note: 'Test Alias 1',
         domains: null,
       },
@@ -243,10 +243,10 @@ describe('ManagePageConnected', () => {
     // Note: We don't actually care about ordering so we don't check that the
     // order of first/last was swapped.
     await waitFor(() => {
-      expect(screen.queryByText('alias1@brave.com')).toBeInTheDocument()
-      expect(screen.queryByText('alias2@brave.com')).not.toBeInTheDocument()
-      expect(screen.queryByText('2.alias@brave.com')).toBeInTheDocument()
-      expect(screen.queryByText('alias3@brave.com')).toBeInTheDocument()
+      expect(screen.queryByText('alias1@example.com')).toBeInTheDocument()
+      expect(screen.queryByText('alias2@example.com')).not.toBeInTheDocument()
+      expect(screen.queryByText('2.alias@example.com')).toBeInTheDocument()
+      expect(screen.queryByText('alias3@example.com')).toBeInTheDocument()
     })
   })
 
@@ -256,35 +256,35 @@ describe('ManagePageConnected', () => {
     // Add aliases
     await updateAliases(service, [
       {
-        email: 'alias1@brave.com',
+        email: 'alias1@example.com',
         note: 'Test Alias 1',
         domains: null,
       },
       {
-        email: 'alias2@brave.com',
+        email: 'alias2@example.com',
         note: 'Test Alias 2',
         domains: null,
       },
       {
-        email: 'alias3@brave.com',
+        email: 'alias3@example.com',
         note: 'Test Alias 3',
         domains: null,
       },
     ])
 
     await waitFor(() => {
-      expect(screen.queryByText('alias1@brave.com')).toBeInTheDocument()
-      expect(screen.queryByText('alias2@brave.com')).toBeInTheDocument()
-      expect(screen.queryByText('alias3@brave.com')).toBeInTheDocument()
+      expect(screen.queryByText('alias1@example.com')).toBeInTheDocument()
+      expect(screen.queryByText('alias2@example.com')).toBeInTheDocument()
+      expect(screen.queryByText('alias3@example.com')).toBeInTheDocument()
     })
 
     // clear aliases
     await updateAliases(service, [])
 
     await waitFor(() => {
-      expect(screen.queryByText('alias1@brave.com')).not.toBeInTheDocument()
-      expect(screen.queryByText('alias2@brave.com')).not.toBeInTheDocument()
-      expect(screen.queryByText('alias3@brave.com')).not.toBeInTheDocument()
+      expect(screen.queryByText('alias1@example.com')).not.toBeInTheDocument()
+      expect(screen.queryByText('alias2@example.com')).not.toBeInTheDocument()
+      expect(screen.queryByText('alias3@example.com')).not.toBeInTheDocument()
     })
   })
 

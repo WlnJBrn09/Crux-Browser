@@ -3,10 +3,10 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_PASSWORD_STRENGTH_METER_PASSWORD_STRENGTH_METER_H_
-#define BRAVE_COMPONENTS_PASSWORD_STRENGTH_METER_PASSWORD_STRENGTH_METER_H_
+#ifndef CRUX_COMPONENTS_PASSWORD_STRENGTH_METER_PASSWORD_STRENGTH_METER_H_
+#define CRUX_COMPONENTS_PASSWORD_STRENGTH_METER_PASSWORD_STRENGTH_METER_H_
 
-#include "brave/components/password_strength_meter/password_strength_meter.mojom.h"
+#include "crux/components/password_strength_meter/password_strength_meter.mojom.h"
 #include "mojo/public/cpp/bindings/pending_receiver.h"
 
 namespace password_strength_meter {
@@ -16,4 +16,4 @@ void BindInterface(
 
 }  // namespace password_strength_meter
 
-#endif  // BRAVE_COMPONENTS_PASSWORD_STRENGTH_METER_PASSWORD_STRENGTH_METER_H_
+#endif  // CRUX_COMPONENTS_PASSWORD_STRENGTH_METER_PASSWORD_STRENGTH_METER_H_

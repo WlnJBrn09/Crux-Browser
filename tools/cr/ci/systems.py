@@ -2,7 +2,7 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Builds on Brave's CI systems, by URL: what failed, the log, a rerun.
+"""Builds on Crux's CI systems, by URL: what failed, the log, a rerun.
 
 A URL is a check's link, or a build a report lists. Each system's client is
 made once, on first use.

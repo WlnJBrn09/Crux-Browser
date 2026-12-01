@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_WEBUI_TAB_SEARCH_TAB_SEARCH_UI_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_WEBUI_TAB_SEARCH_TAB_SEARCH_UI_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_WEBUI_TAB_SEARCH_TAB_SEARCH_UI_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_WEBUI_TAB_SEARCH_TAB_SEARCH_UI_H_
 
 #define TabSearchUI TabSearchUI_ChromiumImpl
 #define TabSearchUIConfig TabSearchUIConfig_Unused
@@ -16,7 +16,7 @@
 
 class TabSearchUI : public TabSearchUI_ChromiumImpl {
  public:
-  // To update WebUIDataSource for TabSearchUI with Brave specific resources.
+  // To update WebUIDataSource for TabSearchUI with Crux specific resources.
   // Also override tab organization enabled boolean value with our own feature
   // flags.
   explicit TabSearchUI(content::WebUI* web_ui);
@@ -35,4 +35,4 @@ class TabSearchUIConfig : public DefaultTopChromeWebUIConfig<TabSearchUI> {
   std::optional<int> GetCommandIdForTesting() override;
 };
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_WEBUI_TAB_SEARCH_TAB_SEARCH_UI_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_WEBUI_TAB_SEARCH_TAB_SEARCH_UI_H_

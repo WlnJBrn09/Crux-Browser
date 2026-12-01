@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/common/prefs.h"
+#include "crux/components/ai_chat/core/common/prefs.h"
 
 #include <utility>
 
@@ -12,9 +12,9 @@
 #include "base/time/time.h"
 #include "base/uuid.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/customization_settings.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/customization_settings.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
 #include "components/prefs/pref_service.h"
 #include "components/prefs/scoped_user_pref_update.h"
 
@@ -81,7 +81,7 @@ bool IsValidAndUniqueShortcut(const PrefService& prefs,
   }
 
   // Check for duplicates
-  const base::DictValue& skills_dict = prefs.GetDict(prefs::kBraveAIChatSkills);
+  const base::DictValue& skills_dict = prefs.GetDict(prefs::kCruxAIChatSkills);
 
   for (const auto [id, skill_value] : skills_dict) {
     if (!skill_value.is_dict()) {
@@ -107,7 +107,7 @@ bool IsValidAndUniqueShortcut(const PrefService& prefs,
 
 mojom::CustomizationsPtr GetCustomizationsFromPrefs(const PrefService& prefs) {
   const base::DictValue& customizations_dict =
-      prefs.GetDict(prefs::kBraveAIChatUserCustomizations);
+      prefs.GetDict(prefs::kCruxAIChatUserCustomizations);
 
   auto get_string_or_empty =
       [&customizations_dict](const std::string& key) -> std::string {
@@ -127,16 +127,16 @@ void SetCustomizationsToPrefs(const mojom::CustomizationsPtr& customizations,
                   .Set("job", customizations->job)
                   .Set("tone", customizations->tone)
                   .Set("other", customizations->other);
-  prefs.SetDict(prefs::kBraveAIChatUserCustomizations, std::move(dict));
+  prefs.SetDict(prefs::kCruxAIChatUserCustomizations, std::move(dict));
 }
 
 void ResetCustomizationsPref(PrefService& prefs) {
-  prefs.ClearPref(prefs::kBraveAIChatUserCustomizations);
+  prefs.ClearPref(prefs::kCruxAIChatUserCustomizations);
 }
 
 std::vector<std::string> GetMemoriesFromPrefs(const PrefService& prefs) {
   const base::ListValue& memories_list =
-      prefs.GetList(prefs::kBraveAIChatUserMemories);
+      prefs.GetList(prefs::kCruxAIChatUserMemories);
   std::vector<std::string> memories;
   for (const auto& memory : memories_list) {
     memories.push_back(memory.GetString());
@@ -145,7 +145,7 @@ std::vector<std::string> GetMemoriesFromPrefs(const PrefService& prefs) {
 }
 
 void AddMemoryToPrefs(const std::string& memory, PrefService& prefs) {
-  ScopedListPrefUpdate update(&prefs, prefs::kBraveAIChatUserMemories);
+  ScopedListPrefUpdate update(&prefs, prefs::kCruxAIChatUserMemories);
   for (auto& item : *update) {
     if (item.is_string() && item.GetString() == memory) {
       // Silently ignore duplicate items.
@@ -158,7 +158,7 @@ void AddMemoryToPrefs(const std::string& memory, PrefService& prefs) {
 bool UpdateMemoryInPrefs(const std::string& old_memory,
                          const std::string& new_memory,
                          PrefService& prefs) {
-  ScopedListPrefUpdate update(&prefs, prefs::kBraveAIChatUserMemories);
+  ScopedListPrefUpdate update(&prefs, prefs::kCruxAIChatUserMemories);
   for (auto& item : *update) {
     if (item.is_string() && item.GetString() == old_memory) {
       item = base::Value(new_memory);
@@ -169,13 +169,13 @@ bool UpdateMemoryInPrefs(const std::string& old_memory,
 }
 
 void DeleteMemoryFromPrefs(const std::string& memory, PrefService& prefs) {
-  ScopedListPrefUpdate update(&prefs, prefs::kBraveAIChatUserMemories);
+  ScopedListPrefUpdate update(&prefs, prefs::kCruxAIChatUserMemories);
   update->EraseValue(base::Value(memory));
 }
 
 bool HasMemoryFromPrefs(const std::string& memory, const PrefService& prefs) {
   const base::ListValue& memories_list =
-      prefs.GetList(prefs::kBraveAIChatUserMemories);
+      prefs.GetList(prefs::kCruxAIChatUserMemories);
   for (const auto& item : memories_list) {
     if (item.is_string() && item.GetString() == memory) {
       return true;
@@ -185,13 +185,13 @@ bool HasMemoryFromPrefs(const std::string& memory, const PrefService& prefs) {
 }
 
 void DeleteAllMemoriesFromPrefs(PrefService& prefs) {
-  prefs.ClearPref(prefs::kBraveAIChatUserMemories);
+  prefs.ClearPref(prefs::kCruxAIChatUserMemories);
 }
 
 std::optional<base::DictValue> GetUserMemoryDictFromPrefs(PrefService& prefs) {
   bool customization_enabled =
-      prefs.GetBoolean(prefs::kBraveAIChatUserCustomizationEnabled);
-  bool memory_enabled = prefs.GetBoolean(prefs::kBraveAIChatUserMemoryEnabled);
+      prefs.GetBoolean(prefs::kCruxAIChatUserCustomizationEnabled);
+  bool memory_enabled = prefs.GetBoolean(prefs::kCruxAIChatUserMemoryEnabled);
   if (!customization_enabled && !memory_enabled) {
     return std::nullopt;
   }
@@ -199,7 +199,7 @@ std::optional<base::DictValue> GetUserMemoryDictFromPrefs(PrefService& prefs) {
   base::DictValue user_memory;
   if (customization_enabled) {
     const base::DictValue& customizations_dict =
-        prefs.GetDict(prefs::kBraveAIChatUserCustomizations);
+        prefs.GetDict(prefs::kCruxAIChatUserCustomizations);
 
     // Only set values when they have actual content
     if (const std::string* name = customizations_dict.FindString("name")) {
@@ -226,7 +226,7 @@ std::optional<base::DictValue> GetUserMemoryDictFromPrefs(PrefService& prefs) {
 
   if (memory_enabled) {
     const base::ListValue& memories =
-        prefs.GetList(prefs::kBraveAIChatUserMemories);
+        prefs.GetList(prefs::kCruxAIChatUserMemories);
     if (!memories.empty()) {
       user_memory.Set("memories", memories.Clone());
     }
@@ -240,7 +240,7 @@ std::optional<base::DictValue> GetUserMemoryDictFromPrefs(PrefService& prefs) {
 }
 
 std::vector<mojom::SkillPtr> GetSkillsFromPrefs(const PrefService& prefs) {
-  const base::DictValue& skills_dict = prefs.GetDict(prefs::kBraveAIChatSkills);
+  const base::DictValue& skills_dict = prefs.GetDict(prefs::kCruxAIChatSkills);
 
   std::vector<mojom::SkillPtr> skills;
 
@@ -260,7 +260,7 @@ std::vector<mojom::SkillPtr> GetSkillsFromPrefs(const PrefService& prefs) {
 
 mojom::SkillPtr GetSkillFromPrefs(const PrefService& prefs,
                                   const std::string& id) {
-  const base::DictValue& skills_dict = prefs.GetDict(prefs::kBraveAIChatSkills);
+  const base::DictValue& skills_dict = prefs.GetDict(prefs::kCruxAIChatSkills);
 
   const base::Value* skill_value = skills_dict.Find(id);
   if (!skill_value || !skill_value->is_dict()) {
@@ -283,7 +283,7 @@ void AddSkillToPrefs(const std::string& shortcut,
 
   auto skill = mojom::Skill::New(id, shortcut, prompt, model, now, now);
 
-  ScopedDictPrefUpdate update(&prefs, prefs::kBraveAIChatSkills);
+  ScopedDictPrefUpdate update(&prefs, prefs::kCruxAIChatSkills);
   base::DictValue& skills_dict = update.Get();
 
   skills_dict.Set(id, SkillStructToDict(skill));
@@ -298,7 +298,7 @@ void UpdateSkillInPrefs(const std::string& id,
     return;
   }
 
-  ScopedDictPrefUpdate update(&prefs, prefs::kBraveAIChatSkills);
+  ScopedDictPrefUpdate update(&prefs, prefs::kCruxAIChatSkills);
   base::DictValue& skills_dict = update.Get();
 
   base::DictValue* skill_dict = skills_dict.FindDict(id);
@@ -316,13 +316,13 @@ void UpdateSkillInPrefs(const std::string& id,
 }
 
 void DeleteSkillFromPrefs(const std::string& id, PrefService& prefs) {
-  ScopedDictPrefUpdate update(&prefs, prefs::kBraveAIChatSkills);
+  ScopedDictPrefUpdate update(&prefs, prefs::kCruxAIChatSkills);
   base::DictValue& skills_dict = update.Get();
   skills_dict.Remove(id);
 }
 
 void UpdateSkillLastUsedInPrefs(const std::string& id, PrefService& prefs) {
-  ScopedDictPrefUpdate update(&prefs, prefs::kBraveAIChatSkills);
+  ScopedDictPrefUpdate update(&prefs, prefs::kCruxAIChatSkills);
   base::DictValue* skill_dict = update->FindDict(id);
   if (!skill_dict) {
     return;

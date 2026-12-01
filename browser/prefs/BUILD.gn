@@ -8,13 +8,13 @@ assert(!is_android)
 source_set("unit_tests") {
   testonly = true
 
-  sources = [ "brave_browser_prefs_unittest.cc" ]
+  sources = [ "crux_browser_prefs_unittest.cc" ]
 
   deps = [
     "//base",
-    "//brave/browser",
-    "//brave/browser/ui",
-    "//brave/components/constants",
+    "//crux/browser",
+    "//crux/browser/ui",
+    "//crux/components/constants",
     "//chrome/browser:browser_process",
     "//chrome/browser/prefs",
     "//chrome/browser/profiles:profile_util",

@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_PSST_CORE_BROWSER_PSST_RULE_REGISTRY_H_
-#define BRAVE_COMPONENTS_PSST_CORE_BROWSER_PSST_RULE_REGISTRY_H_
+#ifndef CRUX_COMPONENTS_PSST_CORE_BROWSER_PSST_RULE_REGISTRY_H_
+#define CRUX_COMPONENTS_PSST_CORE_BROWSER_PSST_RULE_REGISTRY_H_
 
 #include <memory>
 #include <string>
@@ -12,8 +12,8 @@
 
 #include "base/functional/callback.h"
 #include "base/functional/callback_forward.h"
-#include "brave/components/psst/core/browser/matched_rule.h"
-#include "brave/components/psst/core/browser/psst_rule.h"
+#include "crux/components/psst/core/browser/matched_rule.h"
+#include "crux/components/psst/core/browser/psst_rule.h"
 #include "url/gurl.h"
 
 namespace psst {
@@ -39,4 +39,4 @@ class PsstRuleRegistry {
 
 }  // namespace psst
 
-#endif  // BRAVE_COMPONENTS_PSST_CORE_BROWSER_PSST_RULE_REGISTRY_H_
+#endif  // CRUX_COMPONENTS_PSST_CORE_BROWSER_PSST_RULE_REGISTRY_H_

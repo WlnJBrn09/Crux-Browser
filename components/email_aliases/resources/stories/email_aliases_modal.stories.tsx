@@ -12,7 +12,7 @@ import { StubEmailAliasesService, demoData } from './utils/stubs'
 import {
   Alias,
   DEFAULT_MAX_ALIASES,
-} from 'gen/brave/components/email_aliases/email_aliases.mojom-webui.js'
+} from 'gen/crux/components/email_aliases/email_aliases.mojom-webui.js'
 
 const MAX_ALIASES = DEFAULT_MAX_ALIASES
 
@@ -77,7 +77,7 @@ export const Panel = () => {
 const atLimitAliases: Alias[] = Array.from(
   { length: MAX_ALIASES + Math.round(Math.random() * MAX_ALIASES) },
   (_, i) => ({
-    email: `isolating-cubicle${i}@bravealias.com`,
+    email: `isolating-cubicle${i}@alias.example`,
     note: null,
     domains: null,
   }),

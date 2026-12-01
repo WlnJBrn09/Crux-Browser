@@ -11,13 +11,13 @@ substitutions:
       replace: 'GetAutofillOptimizationGuideDecider() const override;'
 
   - description: |-
-      Let BraveChromeAutofillClient override IsAutofillEnabled.
+      Let CruxChromeAutofillClient override IsAutofillEnabled.
     regex:
       pattern: 'bool IsAutofillEnabled() const final;'
       replace: 'bool IsAutofillEnabled() const override;'
 
   - description: |-
-      Let BraveChromeAutofillClient override IsAutocompleteEnabled.
+      Let CruxChromeAutofillClient override IsAutocompleteEnabled.
     regex:
       pattern: 'bool IsAutocompleteEnabled() const final;'
       replace: 'bool IsAutocompleteEnabled() const override;'

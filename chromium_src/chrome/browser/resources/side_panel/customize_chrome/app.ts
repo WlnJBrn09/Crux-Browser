@@ -52,7 +52,7 @@ customElements.define(ClosePanelButtonElement.is, ClosePanelButtonElement)
 // eslint-disable-next-line
 class DarkerThemeToggleElement extends I18nMixinLit(CrLitElement) {
   static get is() {
-    return 'brave-darker-theme-toggle'
+    return 'crux-darker-theme-toggle'
   }
 
   static override get styles(): CSSResultGroup {
@@ -144,7 +144,7 @@ class DarkerThemeToggleElement extends I18nMixinLit(CrLitElement) {
 
 declare global {
   interface HTMLElementTagNameMap {
-    'brave-darker-theme-toggle': DarkerThemeToggleElement
+    'crux-darker-theme-toggle': DarkerThemeToggleElement
   }
 }
 

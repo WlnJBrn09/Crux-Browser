@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_BASE_DEBUG_ALIAS_H_
-#define BRAVE_CHROMIUM_SRC_BASE_DEBUG_ALIAS_H_
+#ifndef CRUX_CHROMIUM_SRC_BASE_DEBUG_ALIAS_H_
+#define CRUX_CHROMIUM_SRC_BASE_DEBUG_ALIAS_H_
 
 #include <base/debug/alias.h>  // IWYU pragma: export
 
@@ -73,4 +73,4 @@ class StackObjectCopy {
   const ::base::debug::StackObjectCopy var_name(object); \
   ::base::debug::Alias(&var_name)
 
-#endif  // BRAVE_CHROMIUM_SRC_BASE_DEBUG_ALIAS_H_
+#endif  // CRUX_CHROMIUM_SRC_BASE_DEBUG_ALIAS_H_

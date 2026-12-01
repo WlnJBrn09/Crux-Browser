@@ -83,7 +83,7 @@
 <translation id="1143142264369994168">인증서 서명자</translation>
 <translation id="1149617035358809955">결제 정보를 입력하기 위해 본인 인증을 시도 중입니다.</translation>
 <translation id="1150979032973867961">이 서버가 <ph name="DOMAIN"/>임을 입증할 수 없으며 컴퓨터의 운영체제에서 신뢰하는 보안 인증서가 아닙니다. 서버를 잘못 설정했거나 불법 사용자가 연결을 가로채고 있기 때문일 수 있습니다.</translation>
-<translation id="1151858212483238980">Brave 월렛에 저장된 카드를 자동 입력할 수 있습니다</translation>
+<translation id="1151858212483238980">Crux 월렛에 저장된 카드를 자동 입력할 수 있습니다</translation>
 <translation id="1151972924205500581">비밀번호를 입력해야 합니다.</translation>
 <translation id="1156303062776767266">표시된 파일은 로컬 또는 공유 파일입니다.</translation>
 <translation id="1158211211994409885"><ph name="HOST_NAME"/>와(과)의 연결이 예기치 않게 종료되었습니다.</translation>
@@ -120,7 +120,7 @@
 <translation id="1201402288615127009">다음</translation>
 <translation id="1201895884277373915">이 사이트에서 더보기</translation>
 <translation id="1204184165594298176">{0,plural, =1{파일 복사 차단됨}other{파일 <ph name="FILE_COUNT"/>개 복사 차단됨}}</translation>
-<translation id="1205344127823614428">Brave 월렛에 저장된 카드를 자동 입력할 수 있습니다.</translation>
+<translation id="1205344127823614428">Crux 월렛에 저장된 카드를 자동 입력할 수 있습니다.</translation>
 <translation id="1206967143813997005">잘못된 초기 서명</translation>
 <translation id="1209206284964581585">지금 숨기기</translation>
 <translation id="121201262018556460"><ph name="DOMAIN"/>에 접속하려 했으나 서버가 안전성이 낮은 키가 포함된 인증서를 전달했습니다. 공격자가 비공개 키를 손상시켰을 수 있으며 서버를 가장한 공격자와 통신 중일 수 있습니다.</translation>
@@ -193,7 +193,7 @@
 <translation id="1323433172918577554">더보기</translation>
 <translation id="1326962902431997202">취소선</translation>
 <translation id="1330449323196174374">왼쪽 게이트 폴드</translation>
-<translation id="1330952240988133220">Brave 월렛에 안전하게 리드레스 번호 저장하기</translation>
+<translation id="1330952240988133220">Crux 월렛에 안전하게 리드레스 번호 저장하기</translation>
 <translation id="133173645041092770">웹사이트 닫기</translation>
 <translation id="7490780823719296122">Crux 공룡 게임 플레이</translation>
 <translation id="1333989956347591814">내 활동 내역을 <ph name="BEGIN_EMPHASIS"/>확인할 수도 있는<ph name="END_EMPHASIS"/> 주체:
@@ -234,7 +234,7 @@
 <translation id="1392813880755413602">OpenDocument 프레젠테이션</translation>
 <translation id="139305205187523129"><ph name="HOST_NAME"/>에서 전송한 데이터가 없습니다.</translation>
 <translation id="3712921739204033421">방문하려고 한 사이트의 공격자가 속임수를 써서 소프트웨어를 설치하거나 비밀번호, 전화번호, 신용카드 번호 등을 공개하도록 유도할 수 있습니다. Crux에서는 안전한 위치로 돌아갈 것을 적극 권장합니다. <ph name="BEGIN_LEARN_MORE_LINK"/>이 경고에 대해 자세히 알아보기<ph name="END_LEARN_MORE_LINK"/></translation>
-<translation id="1397342126322860141">Brave 월렛에 안전하게 신분증 추가</translation>
+<translation id="1397342126322860141">Crux 월렛에 안전하게 신분증 추가</translation>
 <translation id="1398743098754840707">여기에 추가한 사이트는 탭이 열려 있어도 대답의 참조로 사용되지 않습니다. 추가한 사이트가 현재 대화목록에서 사용 중인 경우 대화목록에서 해당 사이트를 참조하지 않게 되는 데 최대 30분이 걸릴 수 있습니다.</translation>
 <translation id="1403359480263156644">카드 소지자 이름 업데이트됨</translation>
 <translation id="1405567553485452995">연한 녹색</translation>
@@ -248,7 +248,7 @@
 <translation id="1410306713026702438"><ph name="SUGGESTION_TITLE"/>, <ph name="SUGGESTION_DESCRIPTION"/>. <ph name="SUGGESTION_TYPE"/> <ph name="GROUP_HEADER"/> 그룹의 <ph name="NUM_MATCHES_IN_GROUP"/>개 중 <ph name="MATCH_POSITION"/>번째 항목입니다.</translation>
 <translation id="5565716707643679513">이 기기를 사용하는 다른 사용자가 내 활동을 볼 수 없으므로 비공개로 탐색할 수 있습니다. 방문하는 웹사이트와 Crux을 비롯하여 해당 웹사이트에서 사용하는 서비스에서 데이터를 수집하는 방식은 변경되지 않습니다. 다운로드, 북마크, 읽기 목록 항목은 계속해서 저장됩니다</translation>
 <translation id="1410941016594047814">봉투 Invite</translation>
-<translation id="1413235258620101697">더 빠른 결제를 위해 이 카드의 CVC가 암호화되고 Brave 월렛에 저장됩니다.</translation>
+<translation id="1413235258620101697">더 빠른 결제를 위해 이 카드의 CVC가 암호화되고 Crux 월렛에 저장됩니다.</translation>
 <translation id="1413809658975081374">개인 정보 보호 오류</translation>
 <translation id="6006692928813519684">Crux 다운로드 관리 버튼, Crux에서 다운로드한 파일을 관리하려면 활성화하세요.</translation>
 <translation id="8391202476140680728">저장된 자동 결제 수단이 이 결제에 사용될 수 있습니다. Crux에서 전자 지갑을 사용 중지하려면 <ph name="BEGIN_LINK1"/>결제 설정<ph name="END_LINK1"/>으로 이동하세요.</translation>
@@ -259,7 +259,7 @@
 <translation id="1422930527989633628">주변 블루투스 기기를 조회하도록 요청할 수 있음</translation>
 <translation id="142559998533702194">업로드 실패</translation>
 <translation id="1426410128494586442">예</translation>
-<translation id="1899961398372446111">Brave 브라우저에서 민감한 정보를 표시하려고 합니다.</translation>
+<translation id="1899961398372446111">Crux 브라우저에서 민감한 정보를 표시하려고 합니다.</translation>
 <translation id="1428146450423315676">스태커 7</translation>
 <translation id="142858679511221695">Cloud 사용자</translation>
 <translation id="1429080515485835353">접착 필름</translation>
@@ -275,7 +275,7 @@
 <translation id="1445896388055045436">결제 시 사용 가능한 카드 혜택 및 리워드를 표시합니다. 발급기관의 약관이 적용됩니다.</translation>
 <translation id="1447067628680007684">(x86_64)</translation>
 <translation id="1448166547804028941">"<ph name="DATA_CONTROLS_FIRST_KEY_SET"/>" 키는 "<ph name="DATA_CONTROLS_SECOND_KEY_SET"/>" 키와 같은 사전에서 설정할 수 없습니다.</translation>
-<translation id="1449251255954293933">Brave 월렛에 리드레스 넘버 저장</translation>
+<translation id="1449251255954293933">Crux 월렛에 리드레스 넘버 저장</translation>
 <translation id="1455413310270022028">지우개</translation>
 <translation id="1456749217800922313">인증 코드</translation>
 <translation id="1457992721081300557">{NUM_REVIEWS,plural, =0{리뷰 0개 보기}=1{리뷰 1개 보기}other{리뷰 #개 보기}}</translation>
@@ -367,7 +367,7 @@
 <translation id="1611854593425834707">전송 기기 목록 닫기</translation>
 <translation id="1615178538289490617"><ph name="PORT_NAME"/>의 액세스 권한 취소</translation>
 <translation id="1615402009686901181">기밀 콘텐츠가 보일 때 관리자 정책에서 화면 캡처를 사용 중지합니다.</translation>
-<translation id="5716510827141729993">Brave 검색에 이 페이지에 관해 질문하기</translation>
+<translation id="3898332460588192060">Crux 검색에 이 페이지에 관해 질문하기</translation>
 <translation id="1619007254056372606">기기 내 사이트 데이터 관리</translation>
 <translation id="1619648179761984213"><ph name="USER_DISPLAY_NAME"/>님이 탭을 삭제했습니다.</translation>
 <translation id="1620510694547887537">카메라</translation>
@@ -440,7 +440,7 @@
 <translation id="173080396488393970">이 유형의 카드는 지원되지 않습니다.</translation>
 <translation id="1731563515262205847">ML-DSA-65</translation>
 <translation id="1732445923934584865">직접 요청하기</translation>
-<translation id="1732796940245838248">Brave 월렛에 저장된 리드레스 번호 업데이트</translation>
+<translation id="1732796940245838248">Crux 월렛에 저장된 리드레스 번호 업데이트</translation>
 <translation id="1733064249834771892">글꼴</translation>
 <translation id="1733762317901693627">평소에 안전한 사이트도 가끔은 공격자에 의해 해킹당할 수 있습니다. 이러한 위험에 대해 제대로 알고 있다고 생각하는 경우에만 <ph name="BEGIN_LINK"/>안전하지 않은 사이트<ph name="END_LINK"/>를 방문하세요.</translation>
 <translation id="1734864079702812349">Amex</translation>
@@ -483,12 +483,12 @@
 <translation id="180757923930449935">(64비트 에뮬레이션됨)</translation>
 <translation id="180991881384371158">CVC는 카드 뒷면에 있습니다. 서명란 오른쪽 상단의 마지막 3자리 숫자입니다.</translation>
 <translation id="1810391395243432441">화면 잠금으로 비밀번호 보호</translation>
-<translation id="7568195494933907255">카드를 저장하면 더 빠르게 결제할 수 있습니다. 카드 세부정보는 기기의 Brave에 저장됩니다.</translation>
+<translation id="7568195494933907255">카드를 저장하면 더 빠르게 결제할 수 있습니다. 카드 세부정보는 기기의 Crux에 저장됩니다.</translation>
 <translation id="1812527064848182527">가로 모드</translation>
 <translation id="18139523105317219">EDI측 이름</translation>
 <translation id="1816436748874040213">공유한 탭의 스크롤 및 확대/축소를 요청할 수 있음</translation>
 <translation id="1816707915923025275">방문 기록을 검색하려면 @history를 입력하세요.</translation>
-<translation id="1816771466809215784">결제 시 자동으로 입력되도록 하려면 이 카드의 소지자 이름을 Brave 월렛에 저장하세요.</translation>
+<translation id="1816771466809215784">결제 시 자동으로 입력되도록 하려면 이 카드의 소지자 이름을 Crux 월렛에 저장하세요.</translation>
 <translation id="6170014364874548690">역할: Crux 도움말. 접근성 라벨: <ph name="CHROME_TIP"/></translation>
 <translation id="182139138257690338">자동 다운로드</translation>
 <translation id="1821930232296380041">잘못된 요청 또는 요청 매개변수</translation>
@@ -496,7 +496,7 @@
 <translation id="1823768272150895732">글꼴</translation>
 <translation id="1824402189105105503">8번째 롤</translation>
 <translation id="1826516787628120939">확인 중</translation>
-<translation id="1829026591231985685">설정에서 Brave 월렛에 정보 저장</translation>
+<translation id="1829026591231985685">설정에서 Crux 월렛에 정보 저장</translation>
 <translation id="1832474362231610822">사진이 OneDrive에 저장됨</translation>
 <translation id="1832730227369924598">데스크 동기화</translation>
 <translation id="1837606605602726453">관리자가 확장 프로그램을 명시적으로 허용하거나 차단했으므로 위험 점수와 카테고리가 무시됩니다.</translation>
@@ -534,7 +534,7 @@
 <translation id="1902576642799138955">유효성 기간</translation>
 <translation id="1908217026282415406">카메라 사용 및 이동</translation>
 <translation id="1908690643053136980">관리자가 이 사이트에 <ph name="PERMISSION"/> 권한을 허용하지 않습니다.</translation>
-<translation id="1912750443952232242">Brave 월렛에 신분증 저장</translation>
+<translation id="1912750443952232242">Crux 월렛에 신분증 저장</translation>
 <translation id="1913037223029790376">이 가상 카드의 CVC 사용</translation>
 <translation id="191374271204266022">JSON으로 복사</translation>
 <translation id="1914326953223720820">압축 해제 서비스</translation>
@@ -576,7 +576,7 @@
 <translation id="1978555033938440688">펌웨어 버전</translation>
 <translation id="1979156660928743046">미디어 정보</translation>
 <translation id="1980625250417123895">같이 브레인스토밍해 줘</translation>
-<translation id="8152900367508796729">검색어, 가장 일치하는 결과, 페이지 콘텐츠가 Brave로 전송됩니다. 이러한 데이터는 인적 검토자가 AI를 개선하는 데 사용되지 않습니다. 조직에서 언제든지 이 설정을 변경할 수 있습니다.</translation>
+<translation id="8152900367508796729">검색어, 가장 일치하는 결과, 페이지 콘텐츠가 Crux로 전송됩니다. 이러한 데이터는 인적 검토자가 AI를 개선하는 데 사용되지 않습니다. 조직에서 언제든지 이 설정을 변경할 수 있습니다.</translation>
 <translation id="1988881251331415125">철자가 올바르다면 <ph name="BEGIN_LINK"/>연결 진단을 실행<ph name="END_LINK"/>해 보세요.</translation>
 <translation id="1991370806334788445">서드 파티 쿠키를 허용해 보세요. 브라우징 보호 수준은 낮아지지만, 사이트 기능이 예상대로 작동할 가능성은 높아집니다.</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -659,7 +659,7 @@
 <translation id="6784184792058110227">Crux 브라우저 클라우드 관리가 사용 중지되어 무시되었습니다.</translation>
 <translation id="2122214041802369259">가격이 비쌈</translation>
 <translation id="2122719317867821810">이 정책은 정상 작동 중이나 다른 곳에 충돌하는 값이 설정되어 있어 이 정책에 의해 재정의되었습니다.</translation>
-<translation id="2124081665399116863">Brave 월렛에 저장된 차량 업데이트</translation>
+<translation id="2124081665399116863">Crux 월렛에 저장된 차량 업데이트</translation>
 <translation id="2126374524350484896">PDF 변환 프로그램:</translation>
 <translation id="2127090458081644412">비밀번호가 이 기기에 저장됨</translation>
 <translation id="2127747486437921899">기울임꼴</translation>
@@ -794,7 +794,7 @@
 <translation id="2321291402658100099">정보 관리</translation>
 <translation id="2322254345061973671">{COUNT,plural, =1{창 1개}other{창 #개}}</translation>
 <translation id="2325722389016720813">자동 완성을 사용하려면 위쪽 또는 아래쪽 화살표를 누르세요. 자동 완성하려면 입력하세요.</translation>
-<translation id="2326283484705860548">이제 Brave 월렛에서 더 많은 정보를 자동 완성할 수 있습니다</translation>
+<translation id="2326283484705860548">이제 Crux 월렛에서 더 많은 정보를 자동 완성할 수 있습니다</translation>
 <translation id="2326747055382936979">향상된 자동 완성 관리</translation>
 <translation id="2328651992442742497">허용(기본값)</translation>
 <translation id="2330137317877982892"><ph name="CREDIT_CARD"/>, 만료일: <ph name="EXPIRATION_DATE_ABBR"/></translation>
@@ -840,7 +840,7 @@
 <translation id="2396249848217231973">삭제 실행 취소(&amp;U)</translation>
 <translation id="7120899293711323815">이 IBAN은 Crux 계정에 저장되므로 다양한 Crux 서비스에서 사용할 수 있습니다.</translation>
 <translation id="2400263725572336749">여권 추가</translation>
-<translation id="2400271059665846158">Brave 월렛에서 포인트 카드 관리</translation>
+<translation id="2400271059665846158">Crux 월렛에서 포인트 카드 관리</translation>
 <translation id="2400600116338235695">직렬 포트에 연결하도록 요청할 수 있음</translation>
 <translation id="2403474027143565107">정확한 위치</translation>
 <translation id="240450251994300576">보조 헤더 로고</translation>
@@ -857,7 +857,7 @@
 <translation id="2438874542388153331">오른쪽 4공 펀칭</translation>
 <translation id="2442033148418774391">더욱 스마트한 자동 완성, 비공개로 보호되는 개인 정보 알림 닫힘</translation>
 <translation id="2448295565072560657">로그인되어 있는 동안 이 기기에 연결된 주변기기</translation>
-<translation id="2450019289047528273">Brave 월렛의 결제 수단 및 기타 정보</translation>
+<translation id="2450019289047528273">Crux 월렛의 결제 수단 및 기타 정보</translation>
 <translation id="2451201933352935301"><ph name="URL"/>에서 모든 디스플레이의 창을 관리하려고 합니다.</translation>
 <translation id="2451607499823206582">추적</translation>
 <translation id="2452837234288608067">이와 관련해 도움을 드릴 수 없습니다. 다시 시도하세요.</translation>
@@ -876,7 +876,7 @@
 <translation id="2469153820345007638">1-to-N 순서</translation>
 <translation id="24699311393038040">용지(코팅됨)</translation>
 <translation id="2471632709106952369">비교 테이블</translation>
-<translation id="2472396075297339227">Brave 월렛에 안전하게 Known Traveler Number 저장하기</translation>
+<translation id="2472396075297339227">Crux 월렛에 안전하게 Known Traveler Number 저장하기</translation>
 <translation id="4571781197780226095">기타 Crux 데이터</translation>
 <translation id="247903268499247848">움직임 감지 센서 및 조도 센서가 허용되지 않았습니다</translation>
 <translation id="2479148705183875116">설정으로 이동</translation>
@@ -900,10 +900,10 @@
 <translation id="2505063700931618106">카드 정보 저장됨</translation>
 <translation id="2505268675989099013">계정 보호</translation>
 <translation id="2508626115198287271"><ph name="BENEFIT_DESCRIPTION"/>(약관 적용됨)</translation>
-<translation id="251033673027346551">Brave 월렛으로 이동하여 <ph name="BEGIN_LINK"/>데이터 및 개인 정보 보호 환경설정<ph name="END_LINK"/>을 관리하세요.</translation>
+<translation id="251033673027346551">Crux 월렛으로 이동하여 <ph name="BEGIN_LINK"/>데이터 및 개인 정보 보호 환경설정<ph name="END_LINK"/>을 관리하세요.</translation>
 <translation id="2512101340618156538">허용 안함(기본값)</translation>
 <translation id="4242019586733557890">Crux을 기본 브라우저로 설정하는 버튼, Enter 키를 눌러 iOS 설정에서 Crux을 시스템 기본 브라우저로 설정</translation>
-<translation id="4720335700993112610">Brave 계정의 내 활동(<ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>)에 방문 기록이 다른 형식(<ph name="BEGIN_LINK_GAA"/>Gemini 앱 활동<ph name="END_LINK_GAA"/>의 자동 탐색 방문 등)으로 남아 있을 수도 있습니다.</translation>
+<translation id="4720335700993112610">Crux 계정의 내 활동(<ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>)에 방문 기록이 다른 형식(<ph name="BEGIN_LINK_GAA"/>Gemini 앱 활동<ph name="END_LINK_GAA"/>의 자동 탐색 방문 등)으로 남아 있을 수도 있습니다.</translation>
 <translation id="2515629240566999685">현재 지역의 신호 확인</translation>
 <translation id="2518584823165598232">이 카드는 사용할 수 없습니다. 카드 제공업체에 문의해 주세요.</translation>
 <translation id="2521385132275182522">오른쪽 하단 스테이플</translation>
@@ -971,7 +971,7 @@
 <translation id="2625385379895617796">시간이 너무 먼 미래로 설정되어 있습니다.</translation>
 <translation id="262745152991669301">USB 기기에 연결하도록 요청할 수 있음</translation>
 <translation id="2627847595568876492">PDF에서 텍스트를 추출하는 중…</translation>
-<translation id="6484547507342500969">이 서버가 Brave이나 웹 트래픽 암호화를 위한 시스템 구성에서 신뢰하지 않는 보안 인증서를 사용하고 있기 때문에 <ph name="DOMAIN"/>임을 입증할 수 없습니다. 설정이 잘못되었거나 공격자가 연결을 가로채고 있기 때문일 수 있습니다.</translation>
+<translation id="6484547507342500969">이 서버가 Crux이나 웹 트래픽 암호화를 위한 시스템 구성에서 신뢰하지 않는 보안 인증서를 사용하고 있기 때문에 <ph name="DOMAIN"/>임을 입증할 수 없습니다. 설정이 잘못되었거나 공격자가 연결을 가로채고 있기 때문일 수 있습니다.</translation>
 <translation id="2628224721443278970">Microsoft OneDrive에 로그인</translation>
 <translation id="2631059741268498165">이 기기가 사용 중지된 상태에서 관리자가 이 기기를 찾았습니다. 기기가 다시 사용 설정되었으며, 사용할 준비가 되었습니다.</translation>
 <translation id="2634124572758952069"><ph name="HOST_NAME"/>의 서버 IP 주소를 찾을 수 없습니다.</translation>
@@ -1177,7 +1177,7 @@
 <translation id="3030331669969285614">이 플래그는 브레이킹 체인지를 방지하거나 되돌리며 제한된 기간 동안만 사용할 수 있습니다.</translation>
 <translation id="1164711204843767765">집 주소를 입력하면 더 관련성 높은 Crux 검색 결과를 확인하고 Crux 지도에서 경로 안내를 받는 등 Crux 서비스 전반에서 작업을 처리하는 데 도움이 됩니다. <ph name="BEGIN_LINK"/>Crux 계정(<ph name="ACCOUNT"/>)에서<ph name="END_LINK"/> 주소를 수정하거나 삭제할 수 있습니다.</translation>
 <translation id="3033777742142108756">현재 움직임 감지 센서 및 조도 센서가 허용되어 있습니다</translation>
-<translation id="853276203654056047">Crux에서 Crux 검색</translation>
+<translation id="232214647395863915">Crux에서 Crux 검색</translation>
 <translation id="3034526003882782781">스크롤 및 확대/축소가 허용됨</translation>
 <translation id="3037177537145227281">가격 추적</translation>
 <translation id="3037605927509011580">앗, 이런!</translation>
@@ -1272,7 +1272,7 @@
 <translation id="3190736958609431397">추적 취소</translation>
 <translation id="3194737229810486521"><ph name="URL"/>에서 내 기기에 데이터를 영구 저장하려고 합니다</translation>
 <translation id="3194765668709099364">Klarna</translation>
-<translation id="3194768112587954116">Brave 월렛에 운전면허증 추가</translation>
+<translation id="3194768112587954116">Crux 월렛에 운전면허증 추가</translation>
 <translation id="3195213714973468956"><ph name="SERVER_NAME"/>의 <ph name="PRINTER_NAME"/></translation>
 <translation id="3196374699162453920">예약 코드</translation>
 <translation id="3196902089458890316">더 나은 대답을 얻기 위해 항상 관련 탭을 공유하시겠습니까?</translation>
@@ -1308,7 +1308,7 @@
 <translation id="323585066388831737">연한 빨간색</translation>
 <translation id="3235902901585019063">로컬 파일이 <ph name="DATE_TIME"/>에 삭제됩니다. 중요한 비즈니스 정보와 개인 정보는 외부에 저장해야 합니다.</translation>
 <translation id="3236212803136366317">카드 혜택</translation>
-<translation id="3237427677128462778">Brave 월렛에 저장할 수 없습니다.</translation>
+<translation id="3237427677128462778">Crux 월렛에 저장할 수 없습니다.</translation>
 <translation id="3240683217920639535"><ph name="MANAGE_CHROME_THEMES_FOCUSED_FRIENDLY_MATCH_TEXT"/>, 브라우저 테마를 맞춤설정하려면 Tab과 Enter를 차례로 누르세요</translation>
 <translation id="3243131902823383230"><ph name="MANUFACTURER"/> 노트북</translation>
 <translation id="3243650379537999343">그리기</translation>
@@ -1332,7 +1332,7 @@
 <translation id="6184039869475626441">관리자는 프로필과 브라우저를 원격으로 변경하고, 보고를 통해 브라우저에 대한 정보를 분석하고, 기타 필요한 작업을 수행할 수 있습니다. 이 기기의 활동은 Crux 외부에서도 관리할 수 있습니다. <ph name="BEGIN_LINK"/>자세히 알아보기<ph name="END_LINK"/></translation>
 <translation id="3273757719652748628">IBAN 저장이 전체 높이로 열렸습니다.</translation>
 <translation id="327455571215090823">더욱 스마트한 자동 완성, 비공개로 보호되는 개인 정보</translation>
-<translation id="3280440382387335343">Brave 월렛에서 안전하게 여권 업데이트하기</translation>
+<translation id="3280440382387335343">Crux 월렛에서 안전하게 여권 업데이트하기</translation>
 <translation id="3281350579597955952">{0,plural, =1{관리자 정책에 따라 이 파일을 <ph name="DESTINATION_NAME"/>에서 열지 않는 것이 좋습니다.}other{관리자 정책에 따라 이 파일을 <ph name="DESTINATION_NAME"/>에서 열지 않는 것이 좋습니다.}}</translation>
 <translation id="3282085321714087552"><ph name="ENROLLMENT_DOMAIN"/> 조직에서 다음 웹사이트로 설정 또는 정책과 같은 정보를 전송했습니다.</translation>
 <translation id="3286372614333682499">세로 모드</translation>
@@ -1383,7 +1383,7 @@
 <translation id="3380864720620200369">클라이언트 ID:</translation>
 <translation id="3383566085871012386">현재 우선 순서</translation>
 <translation id="3383713837163550889">로컬 파일이 1분 후 삭제됩니다</translation>
-<translation id="33837817515081754">Brave 월렛에 Known Traveler Number 추가</translation>
+<translation id="33837817515081754">Crux 월렛에 Known Traveler Number 추가</translation>
 <translation id="3384522979010096022">조직에서 이 사이트를 보도록 허용하지 않습니다.</translation>
 <translation id="3391030046425686457">배송지 주소</translation>
 <translation id="3391482648489541560">파일 수정</translation>
@@ -1406,7 +1406,7 @@
 <translation id="3422472998109090673">현재 <ph name="HOST_NAME"/>에 연결할 수 없습니다.</translation>
 <translation id="3422794267539320056">플레이하려면 공룡을 탭하거나 스페이스바를 누르세요</translation>
 <translation id="3423742043356668186">시스템 지정 값</translation>
-<translation id="3426672782316020729">Brave 월렛에 저장된 여권 업데이트</translation>
+<translation id="3426672782316020729">Crux 월렛에 저장된 여권 업데이트</translation>
 <translation id="3427342743765426898">수정 다시 실행(&amp;R)</translation>
 <translation id="3428151540071562330">하나 이상의 DnsOverHttpsTemplates 서버 템플릿 URI가 유효하지 않아 앞으로 사용되지 않습니다.</translation>
 <translation id="3432601291244612633">페이지 닫기</translation>
@@ -1429,7 +1429,7 @@
 <translation id="3461824795358126837">형광펜</translation>
 <translation id="3462200631372590220">세부정보 숨기기</translation>
 <translation id="4022994569606205921"><ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, 이 페이지에 대해 Crux에 질문하려면 Enter 키를 누르세요</translation>
-<translation id="3465972433695735758">이 PDF에 액세스할 수 없습니다. Brave AI를 통해 텍스트가 추출되었습니다</translation>
+<translation id="3465972433695735758">이 PDF에 액세스할 수 없습니다. Crux AI를 통해 텍스트가 추출되었습니다</translation>
 <translation id="3468054117417088249"><ph name="TAB_SWITCH_SUFFIX"/>, 현재 열려 있음, Tab을 누른 다음 Enter를 눌러 열린 탭으로 전환</translation>
 <translation id="3472469028191701821">새 탭에서 열기</translation>
 <translation id="1580571216315407285">Crux의 글꼴 맞춤설정 버튼, Crux 글꼴 크기와 서체를 맞춤설정하려면 활성화하세요.</translation>
@@ -1455,7 +1455,7 @@
 <translation id="3517264445792388751">관리자가 파일 시스템을 사용 중지했습니다</translation>
 <translation id="3518941727116570328">다중 객체 처리</translation>
 <translation id="3519670528214225835"><ph name="KEYWORD_SUFFIX"/> 질문하기</translation>
-<translation id="3520762308733579540">Brave 월렛에 차량 추가</translation>
+<translation id="3520762308733579540">Crux 월렛에 차량 추가</translation>
 <translation id="3525130752944427905">10x14인치</translation>
 <translation id="3525435918300186947">MIDI 기기를 제어하고 다시 프로그래밍하시겠습니까?</translation>
 <translation id="3527624163937328588">첨부파일 삭제</translation>
@@ -1481,7 +1481,7 @@
 <translation id="3549904448933807997">브라우저 및 프로필 정보(개인 프로필 및 직장 프로필 포함)</translation>
 <translation id="3552155506104542239">경고: 이 정책은 <ph name="POLICY_NAME"/> 정책과 충돌하므로 Android 앱에 영향을 미치지 않습니다. 충돌하지 않는 경우 이 정책이 정상적으로 작동합니다.</translation>
 <translation id="3552297013052089404">산세리프 글꼴</translation>
-<translation id="3558335486599406178">Brave 월렛에 IBAN이 저장되었습니다.</translation>
+<translation id="3558335486599406178">Crux 월렛에 IBAN이 저장되었습니다.</translation>
 <translation id="3558573058928565255">낮</translation>
 <translation id="3559897352860026926">관리자에게 <ph name="CLOUD_PROVIDER"/> 구성 설정을 확인해 달라고 요청하세요.</translation>
 <translation id="3560824484345057728">관련 사이트 보기</translation>
@@ -1509,7 +1509,7 @@
 <translation id="3586931643579894722">세부정보 숨기기</translation>
 <translation id="3587725436724465984">조직에서 <ph name="BEGIN_BOLD"/><ph name="DOMAIN"/><ph name="END_BOLD"/> 도메인을 정책 위반 가능성이 있는 사이트로 식별했습니다. <ph name="BEGIN_LEARN_MORE_LINK"/>이 경고에 대해 자세히 알아보기<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="3587738293690942763">보통</translation>
-<translation id="3589519427766620380">Brave 렌즈에 이 페이지에 관해 질문하기</translation>
+<translation id="3589519427766620380">Crux 렌즈에 이 페이지에 관해 질문하기</translation>
 <translation id="3596918995172292499">번호판 발행 주</translation>
 <translation id="3600246354004376029"><ph name="TITLE"/>, <ph name="DOMAIN"/>, <ph name="TIME"/></translation>
 <translation id="4749638379274050980">Crux 개인 정보 보호 설정 관리 버튼, Crux 계정 개인 정보 보호 설정 페이지를 방문하려면 활성화하세요.</translation>
@@ -1599,7 +1599,7 @@
 <translation id="3519972404343956940">Crux 브라우저에서 비밀번호를 자동 완성하기 위해 더 이상 지문이 필요하지 않습니다.</translation>
 <translation id="3729811201279509483">수동으로 탭 추가</translation>
 <translation id="3732370487905329239">배송 예정일</translation>
-<translation id="8656776619448807468">Brave 브라우저가 <ph name="APP_NAME"/>에서 민감한 정보를 입력하려고 합니다.</translation>
+<translation id="8656776619448807468">Crux 브라우저가 <ph name="APP_NAME"/>에서 민감한 정보를 입력하려고 합니다.</translation>
 <translation id="3738166223076830879">관리자가 관리하는 브라우저입니다.</translation>
 <translation id="3739842843727261045">좋아요를 누르면 이러한 결과가 마음에 든다는 의견이 제출됩니다</translation>
 <translation id="3740447166056383374">복사하기 전에 검토 필요</translation>
@@ -1785,7 +1785,7 @@
 <translation id="4059523390906550209">Sensitive Data Protection에 관해 자세히 알아보기</translation>
 <translation id="4060883793524802469">표에서 삭제</translation>
 <translation id="4061573458783426621">스캔한 항목을 OneDrive에 저장할 수 없음</translation>
-<translation id="7022955130848497285">Brave에서 설정을 변경하기 전에 본인 확인을 요청합니다.</translation>
+<translation id="7022955130848497285">Crux에서 설정을 변경하기 전에 본인 확인을 요청합니다.</translation>
 <translation id="4067774859633143413">전체 화면을 종료하고 다운로드를 보려면 |<ph name="ACCELERATOR"/>| 키를 길게 누르세요.</translation>
 <translation id="4067947977115446013">유효한 주소 추가</translation>
 <translation id="4072486802667267160">주문을 처리하는 중에 오류가 발생했습니다. 다시 시도하세요.</translation>
@@ -1842,7 +1842,7 @@
 <translation id="4140905530744469899">프로필 ID:</translation>
 <translation id="4142935452406587478">트레이 10</translation>
 <translation id="4143568335933115324">도착 공항</translation>
-<translation id="4147897805161313378">Brave 포토</translation>
+<translation id="4147897805161313378">Crux 포토</translation>
 <translation id="4148925816941278100">American Express</translation>
 <translation id="4150099059797363385">봉투 Chinese #4</translation>
 <translation id="4152318981910038897">{COUNT,plural, =1{페이지 1}other{페이지 {COUNT}}}</translation>
@@ -1855,7 +1855,7 @@
 <translation id="4159784952369912983">보라색</translation>
 <translation id="4165422751765527461">새 탭에서 고객센터 도움말을 엽니다</translation>
 <translation id="4165986682804962316">사이트 설정</translation>
-<translation id="4169189393773057143">Brave 월렛에서 포인트 카드를 관리하거나 추천을 사용 중지하세요.</translation>
+<translation id="4169189393773057143">Crux 월렛에서 포인트 카드를 관리하거나 추천을 사용 중지하세요.</translation>
 <translation id="4169535189173047238">허용 안함</translation>
 <translation id="4170851022123611628">포인트 카드 목록이 닫혔습니다.</translation>
 <translation id="4171400957073367226">잘못된 인증 서명입니다.</translation>
@@ -1872,7 +1872,7 @@
 <translation id="1438573512837613509">Crux 도움말 보기 버튼, Crux 기능에 관해 자세히 알아보려면 활성화하세요.</translation>
 <translation id="4195643157523330669">새 탭에서 열기</translation>
 <translation id="4196861286325780578">이동 다시 실행(&amp;R)</translation>
-<translation id="4199131764832701740">Brave 월렛에 여권 추가</translation>
+<translation id="4199131764832701740">Crux 월렛에 여권 추가</translation>
 <translation id="4202554117186904723">5번째 롤</translation>
 <translation id="4203769790323223880">카메라가 허용되지 않음</translation>
 <translation id="4203896806696719780"><ph name="BEGIN_LINK"/>방화벽 및 바이러스 백신 소프트웨어 설정 확인<ph name="END_LINK"/></translation>
@@ -1893,7 +1893,7 @@
 <translation id="4231448684371260244">8x13인치</translation>
 <translation id="5557859582797810993">Crux에서 앱을 전환할 필요 없이 Pix로 결제</translation>
 <translation id="4238607350028440048">면접을 연습할 수 있게 채용 담당자처럼 질문해 줘.</translation>
-<translation id="4239215166147486528">Brave 월렛에 안전하게 운전면허증 저장하기</translation>
+<translation id="4239215166147486528">Crux 월렛에 안전하게 운전면허증 저장하기</translation>
 <translation id="4239799716689808527">라벨</translation>
 <translation id="424063167283213501">KTN(Known Traveler Number) 저장</translation>
 <translation id="4241830393007970744">방문하려고 한 사이트의 공격자가 속임수를 써서 소프트웨어를 설치하거나 비밀번호, 전화번호, 신용카드 번호 등을 공개하도록 유도할 수 있습니다.</translation>
@@ -2006,7 +2006,7 @@
 <translation id="5751917656986650259">보안을 유지하기 위해 조직에서는 Crux에서 비밀번호를 재사용하는 것을 허용하지 않습니다. Crux의 비밀번호는 사용자 개인 정보를 보호하기 위해 암호화됩니다.</translation>
 <translation id="4409271659088619928">기본 검색엔진은 <ph name="DSE"/>입니다. 해당 검색엔진에서 검색 기록을 삭제할 수 있는 경우 검색 기록 삭제 안내를 확인하세요.</translation>
 <translation id="4409556632583862731">새 대화목록</translation>
-<translation id="4410614037742891410">Brave 월렛에서 안전하게 신분증 업데이트하기</translation>
+<translation id="4410614037742891410">Crux 월렛에서 안전하게 신분증 업데이트하기</translation>
 <translation id="441152911646545600"><ph name="CLOSE_ISOLATED_WINDOWS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Tab을 누른 다음 Enter를 눌러 현재 열려 있는 모든 보안 시크릿 창을 닫습니다</translation>
 <translation id="4412074349188076601">이 구성은 설치 가능으로 표시되지만 이 아키텍처에 제공된 이미지가 없으므로 설치할 수 없습니다.</translation>
 <translation id="4412377069090572315">다른 사람들의 의견</translation>
@@ -2057,7 +2057,7 @@
 <translation id="4506599922270137252">시스템 관리자에게 문의</translation>
 <translation id="4506763601327080673">개요 초안을 작성해 줘</translation>
 <translation id="450710068430902550">관리자와 공유</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Brave 번역으로 이 페이지를 번역하려면 Tab을 누른 다음 Enter 누르기</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Crux 번역으로 이 페이지를 번역하려면 Tab을 누른 다음 Enter 누르기</translation>
 <translation id="4510703642214459906">장소</translation>
 <translation id="8858345265077415689">카드와 주소는 Crux 및 Crux 계정(<ph name="ACCOUNT_EMAIL"/>)에서 가져왔습니다. 이 정보는 <ph name="BEGIN_LINK"/>설정<ph name="END_LINK"/>에서 관리할 수 있습니다.</translation>
 <translation id="451601984112574365">초록색 3</translation>
@@ -2084,7 +2084,7 @@
 <translation id="455113658016510503">A9</translation>
 <translation id="4556069465387849460">비밀번호 입력 시 화면 잠금 사용 중</translation>
 <translation id="4558551763791394412">확장 프로그램 사용 중지해 보기</translation>
-<translation id="4568572491321119037">Brave 월렛에 저장된 신분증 업데이트</translation>
+<translation id="4568572491321119037">Crux 월렛에 저장된 신분증 업데이트</translation>
 <translation id="4569155249847375786">확인됨</translation>
 <translation id="4570008401337135432">텍스트 정렬</translation>
 <translation id="457875822857220463">배송</translation>
@@ -2096,7 +2096,7 @@
 <translation id="4592951414987517459"><ph name="DOMAIN"/>에 대한 연결은 최신 암호화 기술을 사용하여 암호화됩니다.</translation>
 <translation id="4594403342090139922">삭제 실행 취소(&amp;U)</translation>
 <translation id="4598556348158889687">저장용량 관리</translation>
-<translation id="4599572944836204718">카드를 저장하면 Google Pay로 더 빠르게 결제할 수 있습니다. 카드 세부정보는 Brave 월렛에 암호화되어 저장됩니다.</translation>
+<translation id="4599572944836204718">카드를 저장하면 Google Pay로 더 빠르게 결제할 수 있습니다. 카드 세부정보는 Crux 월렛에 암호화되어 저장됩니다.</translation>
 <translation id="4603727370377253901">항공편 예약</translation>
 <translation id="4280725761104081663">Crux 도움말 보기</translation>
 <translation id="460848736049414407">관리자가 차단함</translation>
@@ -2105,7 +2105,7 @@
 <translation id="4612904677925722054">이 사이트에는 미성년자 부적합 콘텐츠가 포함되어 있을 수 있습니다. 부모님 또는 보호자가 이 웹사이트 방문을 허용해야 합니다.</translation>
 <translation id="4613873770449493819">URL은 <ph name="GEMINI_ENTERPRISE_PRODUCT_NAME"/> 도메인을 가리켜야 합니다.</translation>
 <translation id="4619564267100705184">본인 인증</translation>
-<translation id="4619669610757527494">Brave 월렛에 운전면허증 저장</translation>
+<translation id="4619669610757527494">Crux 월렛에 운전면허증 저장</translation>
 <translation id="4622292761762557753">무시하고 전송</translation>
 <translation id="4622647778991854660">알림 센터에서 알림을 사용 설정합니다. <ph name="LINK"/>를 엽니다.</translation>
 <translation id="4623894491222334521">신원 확인 문서</translation>
@@ -2201,7 +2201,7 @@
 <translation id="4766713847338118463">하단 듀얼 스테이플</translation>
 <translation id="4768816584204270288">기간별 결제를 할 때 일회성 가상 카드 번호가 자동 입력됩니다. 클릭하여 이 구매의 카드 세부정보를 복사하여 붙여넣을 수 있습니다.</translation>
 <translation id="4768864802656530630">세부 시스템 로그입니다. <ph name="BEGIN_LINK"/>자세히 알아보기<ph name="END_LINK"/></translation>
-<translation id="4770909831299304090">Brave 월렛에 저장된 KTN 업데이트</translation>
+<translation id="4770909831299304090">Crux 월렛에 저장된 KTN 업데이트</translation>
 <translation id="4771973620359291008">알 수 없는 오류가 발생했습니다.</translation>
 <translation id="4775456404799771098">파일이 영구적으로 삭제됩니다.</translation>
 <translation id="477945296921629067">{NUM_POPUPS,plural, =1{팝업 1개 차단됨}other{팝업 #개 차단됨}}</translation>
@@ -2220,10 +2220,10 @@
 <translation id="4803924862070940586"><ph name="CURRENCY_CODE"/> <ph name="FORMATTED_TOTAL_AMOUNT"/></translation>
 <translation id="4805128460707321168">안전하게 신분증 업데이트하기</translation>
 <translation id="4807098396393229769">카드에 표기된 이름</translation>
-<translation id="4808598252755230865">Brave 월렛에 안전하게 Known Traveler Number 추가</translation>
+<translation id="4808598252755230865">Crux 월렛에 안전하게 Known Traveler Number 추가</translation>
 <translation id="4809079943450490359">기기 관리자가 제공하는 지침:</translation>
 <translation id="4811450222531576619">출처와 주제에 관해 자세히 알아보기</translation>
-<translation id="4811696127853690432">Brave 월렛에 안전하게 차량 저장하기</translation>
+<translation id="4811696127853690432">Crux 월렛에 안전하게 차량 저장하기</translation>
 <translation id="4811918461974803225">Google Pay, Affirm 로고</translation>
 <translation id="4813512666221746211">네트워크 오류</translation>
 <translation id="4814114628197290459">IBAN 삭제</translation>
@@ -2271,7 +2271,7 @@
 <translation id="4881808915112408168">24x31.5인치</translation>
 <translation id="4882314601499260499">적용된 사용자 정책이 없습니다. 사용자 정책을 추가하려면 조직에서 <ph name="LINK_BEGIN"/>도메인을 확인<ph name="LINK_END"/>해야 합니다.</translation>
 <translation id="4885256590493466218">결제 시 <ph name="CARD_DETAIL"/> 사용</translation>
-<translation id="4300808005160908299">Brave 브라우저에서 설정을 변경하기 전에 본인 확인을 요청합니다.</translation>
+<translation id="4300808005160908299">Crux 브라우저에서 설정을 변경하기 전에 본인 확인을 요청합니다.</translation>
 <translation id="4887406273302438710">Windows Hello로 비밀번호 보호</translation>
 <translation id="4887435305021446590">Gmail 열기</translation>
 <translation id="4887785555357166111">동영상 프레임 저장</translation>
@@ -2316,7 +2316,7 @@
 <translation id="495170559598752135">작업</translation>
 <translation id="4953689047182316270">접근성 이벤트에 응답</translation>
 <translation id="3984353025450778364">추천을 제공하고 이 기능을 개선하기 위해 페이지의 URL 및 콘텐츠가 Crux과 공유됩니다</translation>
-<translation id="4954891067389874142">카드를 저장하면 더 빠르게 결제할 수 있습니다. 카드 세부정보는 Brave 월렛에 암호화되어 저장됩니다.</translation>
+<translation id="4954891067389874142">카드를 저장하면 더 빠르게 결제할 수 있습니다. 카드 세부정보는 Crux 월렛에 암호화되어 저장됩니다.</translation>
 <translation id="8931279326991426574">Crux 방문 기록 보기 버튼, Crux 설정에서 방문 기록을 보고 관리하려면 활성화하세요.</translation>
 <translation id="4957781475307065660">{DOMAIN_COUNT,plural, =1{외 사이트 1개}other{외 사이트 #개}}</translation>
 <translation id="4958444002117714549">펼치기 목록</translation>
@@ -2340,7 +2340,7 @@
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Tab을 누른 다음 Enter를 눌러 사이트 검색과 기본 검색엔진 관리</translation>
 <translation id="4996709766489151157">연락처 정보 입력됨</translation>
 <translation id="4998950033665438990">단면</translation>
-<translation id="2033688757301422080">Brave 검색 AI 모드</translation>
+<translation id="2438159095029543373">Crux 검색 AI 모드</translation>
 <translation id="5001338033791319371">전체 화면을 종료하고 다운로드를 확인하려면 상단에서 드래그한 후 뒤로 버튼을 터치하세요.</translation>
 <translation id="5001526427543320409">서드 파티 쿠키</translation>
 <translation id="5007344584818503324">공유 탭 그룹 활동</translation>
@@ -2368,7 +2368,7 @@
 <translation id="5026121202864677765">자기소개서 작성해 줘</translation>
 <translation id="5030338702439866405">발급 기관</translation>
 <translation id="503069730517007720">'<ph name="SOFTWARE_NAME"/>'의 루트 인증서가 필요하지만 설치되어 있지 않습니다. IT 관리자가 '<ph name="SOFTWARE_NAME"/>'의 설정 안내에 따라 이 문제를 해결해야 합니다. <ph name="FURTHER_EXPLANATION"/></translation>
-<translation id="5034488401832901795">Brave 월렛에 안전하게 KTN 저장하기</translation>
+<translation id="5034488401832901795">Crux 월렛에 안전하게 KTN 저장하기</translation>
 <translation id="503498442187459473"><ph name="HOST"/>에서 카메라와 마이크를 사용하려고 합니다.</translation>
 <translation id="503574301575803523">SRA3</translation>
 <translation id="5039762155821394373">글꼴 크기</translation>
@@ -2379,7 +2379,7 @@
 <translation id="5045550434625856497">비밀번호가 잘못되었습니다.</translation>
 <translation id="5051254010007014901"><ph name="TOOLBELT_PRECEDING_MATCH_TEXT"/>, 이 추천 검색어 이후에 사용할 수 있는 더 많은 검색 바로가기를 보려면 Tab 키를 누르세요</translation>
 <translation id="5052488928733955073">정보를 입력하는 중에 문제가 발생했습니다. 연결 상태를 확인하세요.</translation>
-<translation id="5053116470141135293">이 카드로 결제하면 실제 정보를 보호하기 위해 가상 카드 번호가 입력됩니다. Brave 월렛에서 관리하세요. <ph name="IDS_AUTOFILL_VIRTUAL_CARD_ENROLLMENT_LEARN_MORE_LINK_LABEL"/></translation>
+<translation id="5053116470141135293">이 카드로 결제하면 실제 정보를 보호하기 위해 가상 카드 번호가 입력됩니다. Crux 월렛에서 관리하세요. <ph name="IDS_AUTOFILL_VIRTUAL_CARD_ENROLLMENT_LEARN_MORE_LINK_LABEL"/></translation>
 <translation id="5056425809654826431">{NUM_FILES,plural, =1{Nearby Share를 사용해 이 파일을 전송하려면 기기에서 여유 공간(<ph name="DISK_SPACE_SIZE"/>)을 확보하세요.}other{Nearby Share를 사용해 파일을 전송하려면 기기에서 여유 공간(<ph name="DISK_SPACE_SIZE"/>)을 확보하세요.}}</translation>
 <translation id="5056587122125565772">이미지 만들기</translation>
 <translation id="505757197798929356">열려는 이유 입력(필수)</translation>
@@ -2401,7 +2401,7 @@
 <translation id="5089810972385038852">시/도</translation>
 <translation id="5093232627742069661">Z 폴드</translation>
 <translation id="5093417502834168387">로그인하는 데 문제가 있나요? 다른 방법 시도</translation>
-<translation id="4906192414477726331">이 서버가 <ph name="DOMAIN"/>임을 입증할 수 없으며 Brave에서 신뢰하는 보안 인증서가 아닙니다. 서버를 잘못 설정했거나 불법 사용자가 연결을 가로채고 있기 때문일 수 있습니다.</translation>
+<translation id="4906192414477726331">이 서버가 <ph name="DOMAIN"/>임을 입증할 수 없으며 Crux에서 신뢰하는 보안 인증서가 아닙니다. 서버를 잘못 설정했거나 불법 사용자가 연결을 가로채고 있기 때문일 수 있습니다.</translation>
 <translation id="5096066272198024688">정보 저장 중...</translation>
 <translation id="5097099694988056070">CPU/RAM 사용 등의 기기 통계</translation>
 <translation id="5097468150760963273">27x39인치</translation>
@@ -2419,7 +2419,7 @@
 <translation id="5115232566827194440">제한된 관리 게스트 세션 재정의</translation>
 <translation id="5115563688576182185">(64비트)</translation>
 <translation id="5116015291385561204">본인 인증을 완료하여 민감한 정보 자동 완성</translation>
-<translation id="2995025030822668865">측면 패널의 Brave 검색</translation>
+<translation id="6694370391229642074">측면 패널의 Crux 검색</translation>
 <translation id="5122786942953798871">봉투(면)</translation>
 <translation id="5123063207673082822">주말</translation>
 <translation id="5124797626438336458">선구매 후지불 오류 화면이 절반 높이로 열렸습니다.</translation>
@@ -2583,7 +2583,7 @@
 <translation id="5396631636586785122">오른쪽 에지 스티치</translation>
 <translation id="5396837962335265787"><ph name="ATTRIBUTE_NAME"/>(이전 가격: <ph name="OLD_ATTRIBUTE_ATTRIBUTE"/>)</translation>
 <translation id="5397794290049113714">나</translation>
-<translation id="5398461103557553443">다음번에 이 IBAN을 자동 완성하려면 Brave 월렛에 저장하세요.</translation>
+<translation id="5398461103557553443">다음번에 이 IBAN을 자동 완성하려면 Crux 월렛에 저장하세요.</translation>
 <translation id="5398772614898833570">광고 차단됨</translation>
 <translation id="5400836586163650660">그레이</translation>
 <translation id="540949333488055151">플라스틱(컬러)</translation>
@@ -2607,12 +2607,12 @@
             <ph name="LIST_ITEM"/>쿠키 및 사이트 데이터
             <ph name="LIST_ITEM"/>양식에 입력된 정보
           <ph name="END_LIST"/></translation>
-<translation id="5434803328547504573">더 빠르게 결제하려면 Brave 월렛(<ph name="ACCOUNT_EMAIL"/>)에 이 CVC를 저장하세요.</translation>
+<translation id="5434803328547504573">더 빠르게 결제하려면 Crux 월렛(<ph name="ACCOUNT_EMAIL"/>)에 이 CVC를 저장하세요.</translation>
 <translation id="5436307623797390637">기기에 있는 앱</translation>
 <translation id="543656192084990644">움직임 감지 센서가 허용되지 않았습니다</translation>
 <translation id="5441409130426352029"><ph name="ATTRIBUTE_VALUE"/>, 이전 값: <ph name="PREVIOUS_VALUE"/></translation>
 <translation id="5443468954631487277">역순으로 인쇄면이 위를 향하게</translation>
-<translation id="5447103258548475868">Brave 월렛에 여권 저장</translation>
+<translation id="5447103258548475868">Crux 월렛에 여권 저장</translation>
 <translation id="5447235695608032700"><ph name="SITE"/>에서 나에 관해 저장한 정보를 사용하도록 허용</translation>
 <translation id="5447973833955560753">비밀번호 복구</translation>
 <translation id="5452270690849572955"><ph name="HOST_NAME"/> 페이지를 찾을 수 없음</translation>
@@ -2689,7 +2689,7 @@
 <translation id="5561747310506483298">신분증</translation>
 <translation id="55635442646131152">문서 개요</translation>
 <translation id="7635873558721488123">위치를 사용하려면 <ph name="LINK"/>에서 Crux에 액세스 권한을 부여하세요.</translation>
-<translation id="5565613377956908865">Brave 월렛에 신분증 추가</translation>
+<translation id="5565613377956908865">Crux 월렛에 신분증 추가</translation>
 <translation id="5565735124758917034">활성</translation>
 <translation id="5570825185877910964">계정 보호</translation>
 <translation id="5571083550517324815">이 주소에서 수령할 수 없습니다. 다른 주소를 선택하세요.</translation>
@@ -2719,7 +2719,7 @@
 <translation id="5610142619324316209">연결 확인</translation>
 <translation id="5610807607761827392"><ph name="BEGIN_LINK"/>설정<ph name="END_LINK"/>에서 카드와 주소를 관리할 수 있습니다.</translation>
 <translation id="5611398002774823980">계정에 저장</translation>
-<translation id="2012723355262040739">Brave 번역으로 이 페이지를 번역하세요.</translation>
+<translation id="970639264920395051">Crux 번역으로 이 페이지를 번역하세요.</translation>
 <translation id="5612720917913232150"><ph name="URL"/>에서 내 컴퓨터의 위치에 액세스하려고 합니다</translation>
 <translation id="5613117810542399920">주석 재실행됨</translation>
 <translation id="5613958591683399697"><ph name="ENGINE_NAME"/>에 물어보기</translation>
@@ -2746,7 +2746,7 @@
 <translation id="5648166631817621825">지난 7일</translation>
 <translation id="5649053991847567735">자동 다운로드</translation>
 <translation id="5651323159439184939">트랙터 피드</translation>
-<translation id="5653681867130739344">Brave 월렛에서 안전하게 신분증 업데이트하기</translation>
+<translation id="5653681867130739344">Crux 월렛에서 안전하게 신분증 업데이트하기</translation>
 <translation id="5654927323611874862">업로드된 비정상 종료 보고서 ID:</translation>
 <translation id="5654965123204121933">URL에 필수 대체 문자열(<ph name="SEARCH_TERMS_REPLACEMENT"/>)이 없습니다. <ph name="SEARCH_URL"/></translation>
 <translation id="5659593005791499971">이메일</translation>
@@ -2775,7 +2775,7 @@
 <translation id="5715150588940290235">저장된 보안 코드를 삭제하시겠습니까?</translation>
 <translation id="5715918316982363436">이 기기의 창 <ph name="WINDOW_COUNT"/>개에 탭 <ph name="TAB_COUNT"/>개</translation>
 <translation id="5716325061445053985">휴대전화에서 탭을 열려면 탭하세요.</translation>
-<translation id="5717281954932320486">온라인 결제 시 카드 세부정보를 자동으로 입력합니다. 카드는 Brave 월렛에 안전하게 저장됩니다.</translation>
+<translation id="5717281954932320486">온라인 결제 시 카드 세부정보를 자동으로 입력합니다. 카드는 Crux 월렛에 안전하게 저장됩니다.</translation>
 <translation id="5718326209176373202">텍스트 주석 추가</translation>
 <translation id="5718601519531438273">여권, 운전면허증 등의 정보가 포함됩니다.</translation>
 <translation id="5720705177508910913">현재 사용자</translation>
@@ -2841,7 +2841,7 @@
 <translation id="5820751560028604030">로컬 다운로드 차단됨</translation>
 <translation id="5826507051599432481">일반 이름(CN)</translation>
 <translation id="5830698870816298009">카메라 사용 및 이동</translation>
-<translation id="5831217499016131155">Brave 월렛</translation>
+<translation id="5831217499016131155">Crux 월렛</translation>
 <translation id="5832976493438355584">잠김</translation>
 <translation id="5837220895135257862">다시 시도하기 전에 <ph name="CLOUD_PROVIDER"/>에서 여유 공간을 확보하세요.</translation>
 <translation id="5838278095973806738">이 사이트에 입력하는 비밀번호나 신용카드 번호 등의 정보가 공격자에 의해 도용될 수 있습니다.</translation>
@@ -2850,7 +2850,7 @@
 <translation id="5841007907672481419"><ph name="TYPE_1"/>에서</translation>
 <translation id="5843987376989109187">아직 지원되지 않는 언어입니다.
     <ph name="BEGIN_LINK"/>자세히 알아보기<ph name="END_LINK"/></translation>
-<translation id="5848445080378515710">주문을 검토한 후에는 <ph name="BNPL_ISSUER_NAME"/>에 로그인하거나 계정을 만들어야 합니다. 이 계정은 Brave 월렛에 자동으로 연결됩니다.</translation>
+<translation id="5848445080378515710">주문을 검토한 후에는 <ph name="BNPL_ISSUER_NAME"/>에 로그인하거나 계정을 만들어야 합니다. 이 계정은 Crux 월렛에 자동으로 연결됩니다.</translation>
 <translation id="4888128565913009936">Pix 계정이 <ph name="ACCOUNT_EMAIL"/>에 연결됩니다. Pix 코드 감지를 사용 중지하려면 <ph name="BEGIN_LINK1"/>Crux 설정<ph name="END_LINK1"/>으로 이동하세요.</translation>
 <translation id="5851548754964597211">탭 목록</translation>
 <translation id="5851868085455377790">발행기관</translation>
@@ -2865,7 +2865,7 @@
 <translation id="5866898949289125849">개발자 도구 페이지를 보는 중입니다.</translation>
 <translation id="5869405914158311789">사이트에 연결할 수 없음</translation>
 <translation id="5869522115854928033">저장된 비밀번호</translation>
-<translation id="5872115357279348603">Brave 월렛에서 안전하게 KTN 업데이트하기</translation>
+<translation id="5872115357279348603">Crux 월렛에서 안전하게 KTN 업데이트하기</translation>
 <translation id="5872215789867188990">"<ph name="GROUP_TITLE"/>" 탭 그룹을 더 이상 사용할 수 없음</translation>
 <translation id="5872692522325383488">IBAN이 저장됨</translation>
 <translation id="5879989559903563723">게스트 모드에서 허용되지 않음</translation>
@@ -2877,17 +2877,17 @@
 <translation id="6041757544816602030">다른 기기에서 방문 기록을 가져오려면 본인 인증을 하고 방문 기록 및 탭을 동기화하세요. 언제든지 설정에서 동기화를 중지할 수 있습니다. Crux에서는 사용자의 방문 기록을 기반으로 Crux 검색 및 기타 서비스를 맞춤설정할 수 있습니다.</translation>
 <translation id="5895138241574237353">다시 시작</translation>
 <translation id="5895187275912066135">발급일:</translation>
-<translation id="3476147989326158506">Brave에서 민감한 정보를 표시하려고 합니다.</translation>
+<translation id="3476147989326158506">Crux에서 민감한 정보를 표시하려고 합니다.</translation>
 <translation id="5898767305816764989">좋아요 버튼, 다음 추천이 마음에 든다는 의견을 제출하려면 Enter 키를 누르세요. <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/></translation>
 <translation id="5901630391730855834">노란색</translation>
-<translation id="5902204772823742902">Brave 월렛에 안전하게 운전면허증 추가</translation>
+<translation id="5902204772823742902">Crux 월렛에 안전하게 운전면허증 추가</translation>
 <translation id="5903264686717710770">직책:</translation>
 <translation id="3490716697187977931">직장 주소를 입력하면 더 관련성 높은 Crux 검색 결과를 확인하고 Crux 지도에서 경로 안내를 받는 등 Crux 서비스 전반에서 작업을 처리하는 데 도움이 됩니다. <ph name="BEGIN_LINK"/>Crux 계정(<ph name="ACCOUNT"/>)에서<ph name="END_LINK"/> 주소를 수정하거나 삭제할 수 있습니다.</translation>
 <translation id="5908541034548427511"><ph name="TYPE_1"/>(동기화됨)</translation>
 <translation id="5910140988253729859">자동 완성 실행취소</translation>
 <translation id="5911110632211230665">파일 열기 차단됨</translation>
-<translation id="5912796581727968237">Brave 월렛 열기</translation>
-<translation id="5914185423510719251">Brave 월렛에 KTN 저장</translation>
+<translation id="5912796581727968237">Crux 월렛 열기</translation>
+<translation id="5914185423510719251">Crux 월렛에 KTN 저장</translation>
 <translation id="5914465277418006379"><ph name="MEMBER_FIRST_NAME"/>님이 이 탭을 추가했습니다.</translation>
 <translation id="59174027418879706">사용 가능</translation>
 <translation id="5917538780499455803">안전하게 신분증 저장하기</translation>
@@ -2995,7 +2995,7 @@
 <translation id="6085149458302186532">라벨(색상 있음)</translation>
 <translation id="6087312102907839798">관련 검색어</translation>
 <translation id="7338908465647679530">Crux 방문 기록에서 삭제한 탭은 비교 테이블에 계속 표시됩니다</translation>
-<translation id="6091115085465716987">Brave 월렛 로고</translation>
+<translation id="6091115085465716987">Crux 월렛 로고</translation>
 <translation id="6091691259076781835">더 빠르게 결제하려면 기기에 이 CVC를 저장하세요.</translation>
 <translation id="6093599771645355227">노란색 1</translation>
 <translation id="6093795393556121384">카드가 인증되었습니다.</translation>
@@ -3013,8 +3013,8 @@
 <translation id="6107864469867367783"><ph name="USER_DISPLAY_NAME"/>님이 그룹 이름을 변경했습니다.</translation>
 <translation id="6107924765192360631">몇 단어 또는 첫 번째 초안으로 시작하면 추천 단어를 받을 수 있습니다.</translation>
 <translation id="6108580855199168381">인증서 세부정보</translation>
-<translation id="5539282829066374332">Brave의 검색엔진</translation>
-<translation id="1715537866439612181">검색어, 최적 일치 항목, 페이지 콘텐츠가 Brave로 전송되며 이 기능을 개선하기 위해 인적 검토자가 이를 확인할 수 있습니다.</translation>
+<translation id="5539282829066374332">Crux의 검색엔진</translation>
+<translation id="1715537866439612181">검색어, 최적 일치 항목, 페이지 콘텐츠가 Crux로 전송되며 이 기능을 개선하기 위해 인적 검토자가 이를 확인할 수 있습니다.</translation>
 <translation id="6111759749003439722">이 기기의 다른 앱 및 서비스에 대한 액세스 권한을 요청할 수 있음</translation>
 <translation id="6116338172782435947">클립보드에 복사된 텍스트 및 이미지를 확인합니다.</translation>
 <translation id="2868380139519744269">계정의 데이터 관리 버튼을 활성화하여 Crux 계정에 저장하는 Crux 정보 관리</translation>
@@ -3050,7 +3050,7 @@
 <translation id="6165508094623778733">자세히 알아보기</translation>
 <translation id="6167577165590485365">마지막 가져오기 시도:</translation>
 <translation id="6171968084616623939">"<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>" 값은 유효한 값이 아닙니다.</translation>
-<translation id="1057223975912338979">Brave에서 결제 정보를 입력할 수 있도록 본인 인증을 시도하고 있습니다.</translation>
+<translation id="1057223975912338979">Crux에서 결제 정보를 입력할 수 있도록 본인 인증을 시도하고 있습니다.</translation>
 <translation id="6175423614837252320">사진이 Google Drive에 저장됨</translation>
 <translation id="6176387967264100435">높은 가격</translation>
 <translation id="6177128806592000436">이 사이트는 보안 연결(HTTPS)이 사용되지 않았습니다.</translation>
@@ -3074,7 +3074,7 @@
 <translation id="5409983246084597965">Crux에서 주소를 삭제하시겠습니까?</translation>
 <translation id="622039917539443112">평행 폴드</translation>
 <translation id="6221286101741304627">전체 화면을 종료하려면 |<ph name="ACCELERATOR"/>| 키를 누르세요.</translation>
-<translation id="5286511760116495417">이 카드를 Brave 계정에 저장하시겠습니까?</translation>
+<translation id="5286511760116495417">이 카드를 Crux 계정에 저장하시겠습니까?</translation>
 <translation id="6222527803348563979">편지지</translation>
 <translation id="62231116988543150">웹 앱을 설치할 수 있음</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Crux 설정에서 접근성 도구를 맞춤설정하려면 Tab과 Enter를 차례로 누르세요</translation>
@@ -3095,7 +3095,7 @@
 <translation id="6248988683584659830">설정 검색</translation>
 <translation id="6251906504834538140">{0,plural, =1{파일 이동 차단됨}other{파일 <ph name="FILE_COUNT"/>개의 이동 차단됨}}</translation>
 <translation id="1666940053345569128"><ph name="MANAGE_CHROME_DOWNLOADS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Tab을 누른 다음 Enter를 눌러 Crux에서 다운로드한 파일 관리</translation>
-<translation id="6253380015872250643">Brave 월렛에 카드 저장</translation>
+<translation id="6253380015872250643">Crux 월렛에 카드 저장</translation>
 <translation id="6254436959401408446">페이지를 열기 위한 메모리가 충분하지 않음</translation>
 <translation id="625463612687472648">권한 허용 중지</translation>
 <translation id="6259156558325130047">재정렬 다시 실행(&amp;R)</translation>
@@ -3202,7 +3202,7 @@
 <translation id="6412543105195503444">부모 승인 대화상자</translation>
 <translation id="6416877227920300343">EDP</translation>
 <translation id="6418199314628742460">중요한 비즈니스 정보와 개인 정보는 외부에 저장해야 합니다.</translation>
-<translation id="6422648598133086441">Brave 월렛에서 안전하게 차량 업데이트하기</translation>
+<translation id="6422648598133086441">Crux 월렛에서 안전하게 차량 업데이트하기</translation>
 <translation id="6425092077175753609">머티리얼</translation>
 <translation id="6427730057873428458">게이트 폴드</translation>
 <translation id="6429267199680088961">A4 Tab</translation>
@@ -3287,10 +3287,10 @@
 <translation id="4826217201892043009">결제 수단 관리 버튼, Crux 설정에서 결제 및 신용카드 정보를 관리하려면 활성화하세요.</translation>
 <translation id="6569060085658103619">확장 프로그램 페이지를 보는 중</translation>
 <translation id="6573200754375280815">오른쪽 2공 펀칭</translation>
-<translation id="2679746641101586196">Brave이 <ph name="APP_NAME"/>에서 민감한 정보를 입력하려고 합니다.</translation>
+<translation id="2679746641101586196">Crux이 <ph name="APP_NAME"/>에서 민감한 정보를 입력하려고 합니다.</translation>
 <translation id="6578434528542148658">확장 프로그램 ID가 잘못되었습니다.</translation>
 <translation id="6048680885549064377">방문하려고 한 사이트의 공격자가 비밀번호, 사진, 메시지, 신용카드 번호 등을 도용하거나 삭제하는 유해한 소프트웨어를 설치할 수도 있습니다. Crux에서는 안전한 위치로 돌아갈 것을 적극 권장합니다. <ph name="BEGIN_LEARN_MORE_LINK"/>이 경고에 대해 자세히 알아보기<ph name="END_LEARN_MORE_LINK"/></translation>
-<translation id="6583309742916093092">Brave 월렛에 저장됨</translation>
+<translation id="6583309742916093092">Crux 월렛에 저장됨</translation>
 <translation id="695814649143970687">다양한 Crux 제품에서 사용할 수 있도록 Crux 월렛에 카드가 저장되었습니다.</translation>
 <translation id="6587893660316489419">봉투 B5</translation>
 <translation id="6587923378399804057">복사한 링크</translation>
@@ -3304,7 +3304,7 @@
 <translation id="2657580905078731535">Crux의 검색엔진에 관해 자세히 알아보기</translation>
 <translation id="6615297766614333076">스태커 2</translation>
 <translation id="6619496928666593220">IBAN이 입력되지 않음</translation>
-<translation id="662009501953240458">Brave 월렛에 안전하게 차량 추가</translation>
+<translation id="662009501953240458">Crux 월렛에 안전하게 차량 추가</translation>
 <translation id="6624427990725312378">연락처 정보</translation>
 <translation id="6625629379283886932">코딩하는 방법 알려 줘</translation>
 <translation id="6628463337424475685"><ph name="ENGINE"/> 검색</translation>
@@ -3337,7 +3337,7 @@
 <translation id="6670729408462528018">갤러리</translation>
 <translation id="6675846980676550611">AR 허용되지 않음</translation>
 <translation id="6677738644213083042">이 탭으로 전환</translation>
-<translation id="7691784300114873847">Brave 브라우저가 <ph name="APP_NAME"/>에서 비밀번호를 입력하려고 합니다.</translation>
+<translation id="7691784300114873847">Crux 브라우저가 <ph name="APP_NAME"/>에서 비밀번호를 입력하려고 합니다.</translation>
 <translation id="668132230070712111">동영상이 Google Drive에 저장됨</translation>
 <translation id="6681790815630918386">CVC 저장됨</translation>
 <translation id="6687230248707087982">봉투(일반)</translation>
@@ -3486,7 +3486,7 @@
 <translation id="6927878187051807444">카메라 파일 및 스크린샷</translation>
 <translation id="8053763150868966043"><ph name="BEGIN_BOLD"/>기본 검색엔진을 사용하면 웹을 검색할 수 있으며 Crux 기능<ph name="END_BOLD"/>(예: 주소 표시줄 및 웹페이지의 이미지 검색)을 사용할 수 있습니다. 선택한 검색엔진에서 지원하지 않는 기능은 사용하지 못할 수도 있습니다.</translation>
 <translation id="682780861464760533">Crux 계정에 등록된 이름입니다.</translation>
-<translation id="6935077351544118151">이제 Brave 월렛에서 포인트 카드를 자동 완성할 수 있습니다</translation>
+<translation id="6935077351544118151">이제 Crux 월렛에서 포인트 카드를 자동 완성할 수 있습니다</translation>
 <translation id="6935179587384421592"><ph name="SIZE"/>입니다. 일부 사이트는 다음 방문 시 로드 속도가 느려질 수 있습니다.</translation>
 <translation id="6936976777388162184">번들 기기이므로 Kiosk &amp; Signage 업그레이드에 등록할 수 없습니다.</translation>
 <translation id="6942444979237658241">댓글 - <ph name="GROUP_NAME"/></translation>
@@ -3566,7 +3566,7 @@
 <translation id="7058163556978339998"><ph name="BROWSER"/>에서 <ph name="ISSUER"/> 업체가 이 웹사이트 인증서를 발급했음을 확인했습니다.</translation>
 <translation id="7058774143982824355">CSV 비밀번호 파서 서비스</translation>
 <translation id="7059913660448028407">현재 사용할 수 없음</translation>
-<translation id="7062344833049251424">다음번에 더 빠르게 결제할 수 있도록 Brave 월렛에 카드 및 청구서 수신 주소를 저장합니다.</translation>
+<translation id="7062344833049251424">다음번에 더 빠르게 결제할 수 있도록 Crux 월렛에 카드 및 청구서 수신 주소를 저장합니다.</translation>
 <translation id="451301936389928787">Crux 설정에서 주소 추가 및 관리</translation>
 <translation id="7063157783216323487">녹색 2</translation>
 <translation id="7064851114919012435">연락처 정보</translation>
@@ -3629,7 +3629,7 @@
 <translation id="7162277662076933695">스마트 카드 리더</translation>
 <translation id="7163295244162773898">{0,plural, =1{기밀 파일을 복사하시겠습니까?}other{기밀 파일을 복사하시겠습니까?}}</translation>
 <translation id="7168625890036931112">"<ph name="DATA_CONTROLS_RESTRICTION"/>"은(는) 이 플랫폼에서 지원되는 제한이 아닙니다.</translation>
-<translation id="7170930892977483182">기기 및 Brave 월렛에 저장된 모든 보안 코드가 삭제됩니다.</translation>
+<translation id="7170930892977483182">기기 및 Crux 월렛에 저장된 모든 보안 코드가 삭제됩니다.</translation>
 <translation id="717330890047184534">GAIA ID:</translation>
 <translation id="7173338713290252554">웹에서의 가격 변동 내역</translation>
 <translation id="7174545416324379297">병합됨</translation>
@@ -3673,7 +3673,7 @@
 추가 세부정보:
 <ph name="DEBUG_INFO"/></translation>
 <translation id="7252424535852086046">이 데이터를 삭제하려면 데이터의 관리 설정으로 이동하세요.</translation>
-<translation id="7253051586755429279">Brave 월렛에서 안전하게 리드레스 번호 업데이트하기</translation>
+<translation id="7253051586755429279">Crux 월렛에서 안전하게 리드레스 번호 업데이트하기</translation>
 <translation id="7255540419660272073">싫어요 버튼, 양식을 열어 다음 추천이 마음에 들지 않는 이유에 관한 자세한 의견을 제출하려면 Enter 키를 누르세요. <ph name="THUMBS_DOWN_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/></translation>
 <translation id="7256634549594854023">후면 트레이</translation>
 <translation id="725866823122871198">컴퓨터의 날짜와 시간(<ph name="DATE_AND_TIME"/>)이 잘못되어 <ph name="BEGIN_BOLD"/><ph name="DOMAIN"/><ph name="END_BOLD"/>에 대한 비공개 연결을 설정할 수 없습니다.</translation>
@@ -3681,7 +3681,7 @@
 <translation id="7261463765917514051">자동 완성으로 안전하게 결제하기</translation>
 <translation id="7265608370113700582">주소는 이 기기에서만 사용할 수 있습니다</translation>
 <translation id="7266094331715305887">기기에 있는 앱</translation>
-<translation id="7268742523336093718">Brave 월렛에 안전하게 여권 추가</translation>
+<translation id="7268742523336093718">Crux 월렛에 안전하게 여권 추가</translation>
 <translation id="7269151392155523061">바로가기는 <ph name="SEARCH_AGGREGATOR_SETTINGS_POLICY"/>에서 정의한 검색 애그리게이터 키워드와 같을 수 없습니다. <ph name="SHORTCUT_NAME"/></translation>
 <translation id="7271135282910524932">조직에서 설정한 보호 조치 또는 정책에 문제가 발생했습니다. 나중에 다시 시도하거나 관리자에게 문의하세요.</translation>
 <translation id="7273111226200291353">다운로드한 파일은 분석을 위해 Google Cloud 또는 서드 파티로 전송됩니다. 예를 들어, 민감한 정보 또는 멀웨어를 찾기 위해 파일을 스캔할 수 있으며 회사 정책에 따라 보관되어 관리자가 볼 수도 있습니다.</translation>
@@ -3691,11 +3691,11 @@
 <translation id="7286908876112207905">이 사이트에는 이 콘텐츠를 붙여넣을 수 없습니다</translation>
 <translation id="7291578327729322058">운전면허증 추가</translation>
 <translation id="7292031607255951991">수취인 이름</translation>
-<translation id="7297228218361240128">조회한 페이지에서 Brave 월렛에 정보 저장</translation>
+<translation id="7297228218361240128">조회한 페이지에서 Crux 월렛에 정보 저장</translation>
 <translation id="7298195798382681320">권장</translation>
 <translation id="7299471494012161875">디스플레이 주변기기 연결됨</translation>
 <translation id="7299721129597238157">북마크 삭제</translation>
-<translation id="7299769361777046949">Brave 월렛에서 포인트 카드 관리</translation>
+<translation id="7299769361777046949">Crux 월렛에서 포인트 카드 관리</translation>
 <translation id="7304030187361489308">높음</translation>
 <translation id="4395924994758366901">Crux 계정 개인 정보 보호 설정 관리</translation>
 <translation id="7305756307268530424">느린 속도로 시작</translation>
@@ -3771,7 +3771,7 @@
       &lt;li&gt;&lt;a href="https://support.google.com/chrome/answer/6098869"&gt;Crux 고객센터&lt;/a&gt;를 방문하여 컴퓨터에서 소프트웨어를 영구적으로 삭제하는 방법을 알아보세요.      &lt;/ol&gt;</translation>
 <translation id="7410852728357935715">기기로 전송</translation>
 <translation id="741204030948306876">사용</translation>
-<translation id="7412081313067625215">카드가 Brave 월렛에 저장되었므로 향후 구매 시 자동으로 입력됩니다.</translation>
+<translation id="7412081313067625215">카드가 Crux 월렛에 저장되었므로 향후 구매 시 자동으로 입력됩니다.</translation>
 <translation id="7416351320495623771">비밀번호 관리...</translation>
 <translation id="741772962178517671">Affirm</translation>
 <translation id="7419106976560586862">프로필 경로</translation>
@@ -3863,10 +3863,10 @@
 <translation id="7561202748196702434">분리 모드에서 탐색</translation>
 <translation id="7561784249784255101">디지털 다용도 디스크</translation>
 <translation id="7567204685887185387">이 서버가 <ph name="DOMAIN"/>임을 입증할 수 없으며 서버의 보안 인증서가 부정한 방식으로 발행되었을 수 있습니다. 서버를 잘못 설정했거나 불법 사용자가 연결을 가로채고 있기 때문일 수 있습니다.</translation>
-<translation id="8661288256654172117">Brave이 <ph name="APP_NAME"/>에서 비밀번호를 입력하려고 합니다.</translation>
+<translation id="8661288256654172117">Crux이 <ph name="APP_NAME"/>에서 비밀번호를 입력하려고 합니다.</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{없음}=1{이 기기의 탭 1개}other{이 기기의 탭 #개}}</translation>
 <translation id="7569983096843329377">검정색</translation>
-<translation id="7570524564113479209">Brave 월렛에 저장된 신분증 업데이트</translation>
+<translation id="7570524564113479209">Crux 월렛에 저장된 신분증 업데이트</translation>
 <translation id="7570862164055912832">리드레스 번호</translation>
 <translation id="2153725407532431107">Crux AI 모드</translation>
 <translation id="7575207903026901870">추천 삭제 버튼, Enter 키를 눌러 이 추천 삭제</translation>
@@ -3879,7 +3879,7 @@
 <translation id="7584287158780898016">가격 추적 알림 사용 설정</translation>
 <translation id="7586676035079382730">알림이 허용되지 않음</translation>
 <translation id="7588707273764747927">전송</translation>
-<translation id="8492508688553753267">Brave 계정에 <ph name="BEGIN_LINK_GAA"/>Gemini 앱 활동<ph name="END_LINK_GAA"/>이 남아 있을 수도 있습니다.</translation>
+<translation id="8492508688553753267">Crux 계정에 <ph name="BEGIN_LINK_GAA"/>Gemini 앱 활동<ph name="END_LINK_GAA"/>이 남아 있을 수도 있습니다.</translation>
 <translation id="7591288787774558753">기밀 콘텐츠를 공유하시겠습니까?</translation>
 <translation id="7591636454931265313"><ph name="EMBEDDED_URL"/>에서 <ph name="TOP_LEVEL_URL"/>의 쿠키 및 사이트 데이터를 사용하려고 합니다.</translation>
 <translation id="7592362899630581445">서버의 인증서가 이름 제약 조건을 위반합니다.</translation>
@@ -3889,7 +3889,7 @@
 <translation id="7599089013883397081">다운로드 시간 초과</translation>
 <translation id="2437899040928812010">이 페이지에 대해 Crux에 질문하기</translation>
 <translation id="7606123685356405076">Gemini 3 모델</translation>
-<translation id="760632772920590778">Brave 월렛에 차량 저장</translation>
+<translation id="760632772920590778">Crux 월렛에 차량 저장</translation>
 <translation id="7610193165460212391">값(<ph name="VALUE"/>)이 범위를 벗어났습니다.</translation>
 <translation id="761261689936461781">굵게</translation>
 <translation id="7613889955535752492">만료일: <ph name="EXPIRATION_MONTH"/>/<ph name="EXPIRATION_YEAR"/></translation>
@@ -3911,13 +3911,13 @@
 <translation id="4982082907016489032">Crux에서 신용카드를 삭제하시겠습니까?</translation>
 <translation id="7637586430889951925">{COUNT,plural, =0{없음}=1{계정에 비밀번호가 1개 저장되어 있음(<ph name="DOMAIN_LIST"/>)}other{계정에 비밀번호가 #개 저장되어 있음(<ph name="DOMAIN_LIST"/>)}}</translation>
 <translation id="7638605456503525968">직렬 포트</translation>
-<translation id="7644100755247241229">Brave 월렛을 사용하여 친구 및 비즈니스에 Pix 송금</translation>
+<translation id="7644100755247241229">Crux 월렛을 사용하여 친구 및 비즈니스에 Pix 송금</translation>
 <translation id="7040150532019601592">방금 사용한 비밀번호가 정보 유출로 인해 노출된 것으로 확인됩니다. 지금 바로 비밀번호를 변경하는 것이 좋습니다.</translation>
 <translation id="7647206758853451655">인쇄 품질</translation>
 <translation id="7648133459447652947">커서를 표시하려면 앱을 전환하거나, 페이지를 새로고침하거나, 뒤로 돌아가세요.</translation>
 <translation id="764847582138410250">스캔하여 휴대전화로 로그인</translation>
 <translation id="7648527891719919697"><ph name="BEGIN_ANDROID_SETTINGS_LINK"/>Android 설정<ph name="END_ANDROID_SETTINGS_LINK"/>에서 고급 보호를 사용 설정했기 때문에 이 사이트는 차단된 상태로 유지됩니다. <ph name="BEGIN_LEARN_MORE_LINK"/>이 경고 자세히 알아보기<ph name="END_LEARN_MORE_LINK"/></translation>
-<translation id="7648900539798595789">Brave 월렛에 KTN(Known Traveler Number) 저장</translation>
+<translation id="7648900539798595789">Crux 월렛에 KTN(Known Traveler Number) 저장</translation>
 <translation id="7648992873808071793">이 기기에 파일 저장</translation>
 <translation id="7649070708921625228">도움말</translation>
 <translation id="7650141368285545431">다른 기기의 패스키 사용</translation>
@@ -4006,9 +4006,9 @@
 <translation id="7773005668374414287">같은 순서로 인쇄면이 위를 향하게</translation>
 <translation id="7779418012194492374"><ph name="DEVICE_NAME"/>의 액세스 권한 취소</translation>
 <translation id="7781829728241885113">어제</translation>
-<translation id="7782228658217918863">Brave 월렛에 신분증 저장</translation>
+<translation id="7782228658217918863">Crux 월렛에 신분증 저장</translation>
 <translation id="7782465647372057580">계정 정보가 암호화되어 비공개로 유지됩니다.</translation>
-<translation id="7785471469930192436">Brave이 아닌 다른 검색엔진을 사용 중이라면 해당 검색엔진의 검색 기록 삭제 안내를 확인하세요.</translation>
+<translation id="7785471469930192436">Crux이 아닌 다른 검색엔진을 사용 중이라면 해당 검색엔진의 검색 기록 삭제 안내를 확인하세요.</translation>
 <translation id="7785790577395078482">이 태블릿</translation>
 <translation id="7786368602962652765">필수 입력란이 비어 있습니다. 저장하기 전에 필수 입력란을 작성하세요.</translation>
 <translation id="7791011319128895129">미공개</translation>
@@ -4169,7 +4169,7 @@
 <translation id="880462013002041973">빠르게 새 Crux 시트 만들기</translation>
 <translation id="8075898834294118863">사이트 설정 관리</translation>
 <translation id="8076492880354921740">탭</translation>
-<translation id="546884209099464360">Brave 계정의 내 활동(<ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>)에 방문 기록이 다른 형식(<ph name="BEGIN_LINK_GAA"/>Gemini 앱 활동<ph name="END_LINK_GAA"/>)으로 남아 있을 수도 있습니다.</translation>
+<translation id="546884209099464360">Crux 계정의 내 활동(<ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>)에 방문 기록이 다른 형식(<ph name="BEGIN_LINK_GAA"/>Gemini 앱 활동<ph name="END_LINK_GAA"/>)으로 남아 있을 수도 있습니다.</translation>
 <translation id="8077465698530018904">선택한 영역 삭제</translation>
 <translation id="8077669823243888800">봉투 Chinese #8</translation>
 <translation id="8078006011486731853">{0,plural, =1{기밀 파일을 업로드하시겠습니까?}other{기밀 파일을 업로드하시겠습니까?}}</translation>
@@ -4218,7 +4218,7 @@
 <translation id="8155253549374198915">마지막으로 연 탭</translation>
 <translation id="978770609792736127">Crux에는 Crux 세이프 브라우징과 같이 인터넷을 사용하는 동안 사용자를 보호해 주는 안전 기능이 내장되어 있으며, 사용자님이 방문하려고 한 사이트에서 <ph name="BEGIN_LINK"/>최근에 멀웨어를 발견<ph name="END_LINK"/>했습니다.</translation>
 <translation id="8161095570253161196">둘러보기 재개</translation>
-<translation id="8163468049564974856">자동 완성을 사용 설정하여 온라인에서 안전하게 결제하세요. 카드 세부정보는 Brave 월렛에 암호화되어 저장됩니다.</translation>
+<translation id="8163468049564974856">자동 완성을 사용 설정하여 온라인에서 안전하게 결제하세요. 카드 세부정보는 Crux 월렛에 암호화되어 저장됩니다.</translation>
 <translation id="8163866351304776260">왼쪽 4공 펀칭</translation>
 <translation id="8164078261547504572">가격이 인하되면 이메일을 받고 싶으신가요?</translation>
 <translation id="8169175551046720804">"<ph name="DATA_CONTROLS_KEYS"/>" 키는 동일한 사전에 설정할 수 없습니다.</translation>
@@ -4238,7 +4238,7 @@
 <translation id="8199437620497683918">광디스크(유광)</translation>
 <translation id="8202097416529803614">주문 요약</translation>
 <translation id="8202370299023114387">충돌</translation>
-<translation id="912225951896594871">Brave 검색 패널</translation>
+<translation id="5927072140642075206">Crux 검색 패널</translation>
 <translation id="8208363704094329105">300x400mm</translation>
 <translation id="8208629719488976364">인쇄하는 페이지의 콘텐츠와 프린터 정보가 분석을 위해 Google Cloud 또는 서드 파티로 전송됩니다. 예를 들어, 민감한 정보를 찾기 위해 내용을 스캔할 수 있으며 회사 정책에 따라 보관되어 관리자가 볼 수도 있습니다.</translation>
 <translation id="8210490490377416373">정책 이름 선택</translation>
@@ -4286,7 +4286,7 @@
 <translation id="8280630997017109758">트레이 11</translation>
 <translation id="8281886186245836920">건너뛰기</translation>
 <translation id="8282292167096638950">운전면허증 삭제</translation>
-<translation id="828282277746732142">Brave 월렛에 IBAN 저장</translation>
+<translation id="828282277746732142">Crux 월렛에 IBAN 저장</translation>
 <translation id="8282947398454257691">고유 기기 식별자 조회</translation>
 <translation id="8283946103133796868">가중치가 적용된 GPA를 계산해 줘</translation>
 <translation id="8927468025532925340">Crux 설정에서 세이프 브라우징 등 관리</translation>
@@ -4305,7 +4305,7 @@
 <translation id="8297545700510100061">예를 들어 로그인하거나 광고를 맞춤설정하기 위해 사용자를 기억하는 데 쿠키와 기타 사이트 데이터가 사용됩니다. 모든 사이트의 쿠키를 관리하려면 <ph name="SETTINGS"/> 페이지를 확인하세요.</translation>
 <translation id="8298115750975731693">사용 중인 Wi-Fi(<ph name="WIFI_NAME"/>)에서 <ph name="BEGIN_BOLD"/><ph name="LOGIN_URL"/><ph name="END_BOLD"/> 방문을 요청할 수 있습니다.</translation>
 <translation id="8298399736867690281">카드가 기기에만 저장됨</translation>
-<translation id="8300302621078931927">Brave 월렛에 안전하게 신분증 저장하기</translation>
+<translation id="8300302621078931927">Crux 월렛에 안전하게 신분증 저장하기</translation>
 <translation id="8301894345671534559">코드 입력</translation>
 <translation id="830342764194666561">사이트 설정 변경됨</translation>
 <translation id="830498451218851433">폴드 하프</translation>
@@ -4348,7 +4348,7 @@
 <translation id="8371841335382565017">전송 기기 목록 표시</translation>
 <translation id="8371889962595521444">맞춤 루트 인증서</translation>
 <translation id="8374636051559112948">다양함</translation>
-<translation id="2790916299775928255">Brave 검색 측면 패널</translation>
+<translation id="3330264575743871593">Crux 검색 측면 패널</translation>
 <translation id="8377507422902936905">주문</translation>
 <translation id="837840316697671463">기기에서 파일을 찾을 수 없는 경우 <ph name="CLOUD_PROVIDER"/>에서 파일을 찾으세요.</translation>
 <translation id="8378714024927312812">조직에서 관리</translation>
@@ -4358,7 +4358,7 @@
 <translation id="8389532092404711541">보통 <ph name="LOW_PRICE"/></translation>
 <translation id="8390725133630534698">관리자 정책에 의해 <ph name="ORIGIN_NAME"/>에서 <ph name="VM_NAME"/> VM으로 공유하는 작업이 차단되었습니다.</translation>
 <translation id="8392783408127179588">정책 새로고침 중</translation>
-<translation id="8393948304336153065">Brave 월렛에 저장된 운전면허증 업데이트</translation>
+<translation id="8393948304336153065">Crux 월렛에 저장된 운전면허증 업데이트</translation>
 <translation id="8396522675989118466"><ph name="SIDE_OF_CARD"/>의 <ph name="NUMBER_OF_DIGITS"/>자리 코드</translation>
 <translation id="8398335999901363925">터치하여 입력할 수 있는 결제 수단이 전체 높이로 열렸습니다.</translation>
 <translation id="8398446215576328011">적용된 정책 되돌리기</translation>
@@ -4397,7 +4397,7 @@
 <translation id="8449155699563577224">17x24인치</translation>
 <translation id="8449836157089738489">새로운 탭 그룹에서 모두 열기</translation>
 <translation id="8451518040456311377">신원 확인 문서 저장 및 자동 완성</translation>
-<translation id="1785963607001474601">관리자는 프로필과 브라우저를 원격으로 변경하고, 보고를 통해 브라우저에 대한 정보를 분석하고, 기타 필요한 작업을 수행할 수 있습니다. 이 기기의 활동은 Brave 외부에서도 관리할 수 있습니다.  <ph name="BEGIN_LINK"/>자세히 알아보기<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">관리자는 프로필과 브라우저를 원격으로 변경하고, 보고를 통해 브라우저에 대한 정보를 분석하고, 기타 필요한 작업을 수행할 수 있습니다. 이 기기의 활동은 Crux 외부에서도 관리할 수 있습니다.  <ph name="BEGIN_LINK"/>자세히 알아보기<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">하단 시트가 닫혔습니다.</translation>
 <translation id="8456775115498700722">이제 <ph name="CARD_ISSUER_NAME"/> 계정이 Google Pay에 연결되어 있으므로 <ph name="CARD_ISSUER_NAME"/> 카드를 자동 완성할 수 있습니다.</translation>
 <translation id="8457125768502047971">무기한</translation>
@@ -4524,7 +4524,7 @@
 <translation id="8712637175834984815">확인</translation>
 <translation id="6804882040582411624">Crux에서 방금 방문하려고 한 웹사이트를 신고했습니다. 1분 정도 소요되는 설문조사에 참여하여 이러한 경고를 개선하는 데 도움을 주세요.</translation>
 <translation id="8716983145825913456">안전하게 차량 저장하기</translation>
-<translation id="8717177139469452440">Brave 월렛에 안전하게 여권 저장하기</translation>
+<translation id="8717177139469452440">Crux 월렛에 안전하게 여권 저장하기</translation>
 <translation id="8718314106902482036">결제가 완료되지 않음</translation>
 <translation id="8719263113926255150"><ph name="ENTITY"/>, <ph name="DESCRIPTION"/>, 추천 검색어</translation>
 <translation id="8719528812645237045">상단 다공 펀칭</translation>
@@ -4565,7 +4565,7 @@
 <translation id="8776789089819232268">모든 주문</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">향상된 자동 완성을 요청하면 자동 완성 경험을 개선하기 위해 사용 데이터, 요청, 페이지 세부정보를 Crux과 공유하게 됩니다.</translation>
-<translation id="514805123051954646">페이지 번역 버튼, Brave 번역으로 이 페이지를 번역하려면 활성화하세요.</translation>
+<translation id="7291863172924635051">페이지 번역 버튼, Crux 번역으로 이 페이지를 번역하려면 활성화하세요.</translation>
 <translation id="8790007591277257123">삭제 다시 실행(&amp;R)</translation>
 <translation id="8790668801880409584">여행 정보 저장 및 자동 완성</translation>
 <translation id="8792272652220298572">플라스틱(유광)</translation>
@@ -4623,7 +4623,7 @@
 <translation id="888169490072887292">어린이 메뉴가 있는 가족 친화적인 레스토랑을 찾아 줘</translation>
 <translation id="8883863364960302898">Google Drive 폴더</translation>
 <translation id="8884537526797090108">기밀 콘텐츠는 녹화할 수 없음</translation>
-<translation id="8889525327610245418">Brave 월렛에서 안전하게 운전면허증 업데이트하기</translation>
+<translation id="8889525327610245418">Crux 월렛에서 안전하게 운전면허증 업데이트하기</translation>
 <translation id="8890516388109605451">소스</translation>
 <translation id="8891031436559779793">사이트에서 가격이 인하되면 알림을 받게 됩니다</translation>
 <translation id="8891727572606052622">프록시 모드가 잘못되었습니다.</translation>
@@ -4729,7 +4729,7 @@
 <translation id="9073799351042754113">이 사이트의 보안 경고를 끄기로 설정했습니다.</translation>
 <translation id="907426083053157749"><ph name="MANUFACTURER"/> 휴대전화</translation>
 <translation id="9075717835386447447">황갈색 1</translation>
-<translation id="8582968438435503394">추천을 제공하고 이 기능을 개선하기 위해 페이지의 URL 및 콘텐츠가 Brave과 공유됩니다. 언제든지 변경하고 <ph name="LEARN_MORE"/>할 수 있습니다.</translation>
+<translation id="8582968438435503394">추천을 제공하고 이 기능을 개선하기 위해 페이지의 URL 및 콘텐츠가 Crux과 공유됩니다. 언제든지 변경하고 <ph name="LEARN_MORE"/>할 수 있습니다.</translation>
 <translation id="9078964945751709336">자세한 정보 필요</translation>
 <translation id="9080712759204168376">주문 요약</translation>
 <translation id="908365381820697818">이제 Gmail 등에서 정보를 찾고 자동으로 입력할 수 있습니다</translation>
@@ -4788,7 +4788,7 @@
 <translation id="9173995187295789444">블루투스 기기 검색 중...</translation>
 <translation id="917450738466192189">서버의 인증서가 유효하지 않습니다.</translation>
 <translation id="9174917557437862841">탭 전환 버튼, 이 탭으로 전환하려면 Enter를 누르세요</translation>
-<translation id="9177283544810807743">이 PDF에 액세스할 수 없습니다. Brave AI를 통해 텍스트를 추출하고 있습니다</translation>
+<translation id="9177283544810807743">이 PDF에 액세스할 수 없습니다. Crux AI를 통해 텍스트를 추출하고 있습니다</translation>
 <translation id="3098241273721250508">Crux 설정에서 결제 및 신용카드 정보를 관리하세요.</translation>
 <translation id="9179766227052716237">조직에서 보낸 알림: "<ph name="CUSTOM_MESSAGE"/>"</translation>
 <translation id="9179907736442194268">사이트에서 가격이 인하되면 이메일 알림이 전송됩니다.</translation>
@@ -4834,13 +4834,13 @@
 <translation id="859960617734630289"><ph name="CREATE_GOOGLE_SITE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Tab을 누른 다음 Enter를 눌러 Crux Sites에서 빠르게 새 사이트 만들기</translation>
 <translation id="949026252328034572"><ph name="MEMBER_COUNT"/>명의 구성원이 "<ph name="GROUP_NAME"/>" 탭 그룹에 참여했습니다.</translation>
 <translation id="949314938206378263">이 사이트의 방문을 요청했습니다. 부모님은 Family Link에서 답장을 보낼 수 있습니다.</translation>
-<translation id="949484466204182817">Brave 월렛에 리드레스 번호 추가</translation>
+<translation id="949484466204182817">Crux 월렛에 리드레스 번호 추가</translation>
 <translation id="950533895669718124">설정에서 이 기능에 관해 자세히 알아보세요</translation>
 <translation id="950736567201356821">상단 3공 펀칭</translation>
 <translation id="824628489823658384">패스키 • Crux 비밀번호 관리자</translation>
 <translation id="952165179818196872">앱을 전환하지 않고 결제하려면 <ph name="PROVIDER"/> 추가</translation>
 <translation id="955429569736351433">VR 허용됨</translation>
-<translation id="5304496750543377984"><ph name="BEGIN_LINK"/>Brave 동기화 설정<ph name="END_LINK"/>에서 이 정책을 선택 해제할 수 있습니다.</translation>
+<translation id="6704202444804262781"><ph name="BEGIN_LINK"/>Crux 동기화 설정<ph name="END_LINK"/>에서 이 정책을 선택 해제할 수 있습니다.</translation>
 <translation id="95721182352849470">노란색 2</translation>
 <translation id="958952958906914932">다른 기기의 탭 더보기</translation>
 <translation id="961372935451193190">탭 및 파일</translation>
@@ -4849,7 +4849,7 @@
 <translation id="961930410699694996">현재 위치 허용됨</translation>
 <translation id="962484866189421427">이 콘텐츠에서 다른 앱인 것처럼 가장하거나 사용자를 추적하는 데 사용될 수 있는 데이터를 수집하는 사기성 앱을 설치할 수도 있습니다. <ph name="BEGIN_LINK"/>그래도 표시하기<ph name="END_LINK"/></translation>
 <translation id="3964495712839163339">거주 지역의 법률에 따라 사용자에게 기본 검색엔진을 선택하도록 요청하는 메시지가 Crux에 표시됩니다. 거주 지역에서 인기 있는 검색엔진이 임의의 순서로 표시됩니다.</translation>
-<translation id="963988220224168636">Brave 월렛에 안전하게 리드레스 번호 추가</translation>
+<translation id="963988220224168636">Crux 월렛에 안전하게 리드레스 번호 추가</translation>
 <translation id="964050462028070434">비밀번호 및 패스키 관리…</translation>
 <translation id="964681140808832181">예, 취소하겠습니다.</translation>
 <translation id="969892804517981540">공식 빌드</translation>
@@ -4860,7 +4860,7 @@
 <translation id="6993972153684926394">Crux 월렛에 저장하면 Crux에서 구매 시 이 카드를 자동 완성합니다.</translation>
 <translation id="979107176848483472"><ph name="DOMAIN"/>에서 브라우저와 프로필을 관리합니다</translation>
 <translation id="981121421437150478">오프라인</translation>
-<translation id="98237783946365638">Brave 월렛에 안전하게 신분증 저장하기</translation>
+<translation id="98237783946365638">Crux 월렛에 안전하게 신분증 저장하기</translation>
 <translation id="983587187183716432"><ph name="AI_ENGINE_NAME"/> 버튼을 누른 후 Enter 키를 눌러 <ph name="AI_ENGINE_NAME"/>에 질문하세요</translation>
 <translation id="984275831282074731">결제 수단</translation>
 <translation id="984950103108016064"><ph name="EMAIL"/> 제공</translation>

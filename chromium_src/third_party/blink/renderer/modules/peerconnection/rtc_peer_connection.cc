@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/common/constants.h"
+#include "crux/components/ai_chat/core/common/constants.h"
 #include "third_party/blink/renderer/core/frame/local_dom_window.h"
 #include "third_party/blink/renderer/core/frame/local_frame.h"
 #include "third_party/blink/renderer/core/messaging/message_port.h"
@@ -35,7 +35,7 @@ bool IsInAIChatCodeSandbox(LocalDOMWindow* window) {
 
 #define IncrementCounter(...)                                              \
   IncrementCounter(__VA_ARGS__);                                           \
-  if (RuntimeEnabledFeatures::BraveIsInTorContextEnabled() ||              \
+  if (RuntimeEnabledFeatures::CruxIsInTorContextEnabled() ||              \
       IsInAIChatCodeSandbox(window)) {                                     \
     exception_state.ThrowDOMException(DOMExceptionCode::kNotAllowedError,  \
                                       "RTCPeerConnection is not allowed"); \

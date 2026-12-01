@@ -4,7 +4,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 """
-Update the vendored sources under brave/third_party/boringtun/vendor/.
+Update the vendored sources under crux/third_party/boringtun/vendor/.
 
 Run the update after bumping the pinned BoringTun rev in Cargo.toml
 (and any explicit `cargo update` you want for transitive deps). It:
@@ -31,11 +31,11 @@ import subprocess
 import sys
 from pathlib import Path
 
-# Add script directory to path for brave_chromium_utils import
+# Add script directory to path for crux_chromium_utils import
 _SCRIPT_DIR = os.path.join(os.path.dirname(__file__), '..', '..', 'script')
 sys.path.insert(0, os.path.abspath(_SCRIPT_DIR))
 
-import brave_chromium_utils
+import crux_chromium_utils
 
 PRESERVE_PATTERNS = [
     'vendor/.clang-format',
@@ -158,7 +158,7 @@ def get_excluded_files(vendor_dir: str) -> list[str]:
     return result.stdout.splitlines()
 
 
-with brave_chromium_utils.sys_path('//tools/rust'):
+with crux_chromium_utils.sys_path('//tools/rust'):
     import update_rust
 
     CARGO = os.path.join(

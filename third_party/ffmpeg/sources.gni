@@ -14,17 +14,17 @@ import("//third_party/ffmpeg/ffmpeg_options.gni")
 enable_ffmpeg_hevc_support =
     is_linux && enable_hevc_parser_and_hw_decoder && ffmpeg_branding == "Chrome"
 
-brave_third_party_ffmpeg_c_sources = []
-brave_third_party_ffmpeg_asm_sources = []
-brave_third_party_ffmpeg_asm_deps = []
-brave_third_party_ffmpeg_gas_sources = []
+crux_third_party_ffmpeg_c_sources = []
+crux_third_party_ffmpeg_asm_sources = []
+crux_third_party_ffmpeg_asm_deps = []
+crux_third_party_ffmpeg_gas_sources = []
 
 if (enable_ffmpeg_hevc_support) {
-  brave_third_party_ffmpeg_c_sources += [
+  crux_third_party_ffmpeg_c_sources += [
     # HEVC core decoder
-    "//brave/third_party/ffmpeg/libavcodec/hevc/libavcodec_hevc_cabac.c",
-    "//brave/third_party/ffmpeg/libavcodec/hevc/libavcodec_hevc_parse.c",
-    "//brave/third_party/ffmpeg/libavcodec/hevc/libavcodec_hevc_parser.c",
+    "//crux/third_party/ffmpeg/libavcodec/hevc/libavcodec_hevc_cabac.c",
+    "//crux/third_party/ffmpeg/libavcodec/hevc/libavcodec_hevc_parse.c",
+    "//crux/third_party/ffmpeg/libavcodec/hevc/libavcodec_hevc_parser.c",
     "libavcodec/hevc/data.c",
     "libavcodec/hevc/dsp.c",
     "libavcodec/hevc/filter.c",
@@ -38,12 +38,12 @@ if (enable_ffmpeg_hevc_support) {
 
   # HEVC x86_64 optimizations.
   if (current_cpu == "x64") {
-    brave_third_party_ffmpeg_c_sources += [
+    crux_third_party_ffmpeg_c_sources += [
       "libavcodec/x86/h26x/h2656dsp.c",
       "libavcodec/x86/hevc/dsp_init.c",
       "libavcodec/x86/hevc/pred_init.c",
     ]
-    brave_third_party_ffmpeg_asm_sources += [
+    crux_third_party_ffmpeg_asm_sources += [
       "libavcodec/x86/h26x/h2656_inter.asm",
       "libavcodec/x86/hevc/add_res.asm",
       "libavcodec/x86/hevc/deblock.asm",
@@ -54,7 +54,7 @@ if (enable_ffmpeg_hevc_support) {
       "libavcodec/x86/hevc/sao.asm",
       "libavcodec/x86/hevc/sao_10bit.asm",
     ]
-    brave_third_party_ffmpeg_asm_deps += [
+    crux_third_party_ffmpeg_asm_deps += [
       "libavcodec/x86/h26x/h2656_sao.asm",
       "libavcodec/x86/h26x/h2656_sao_10bit.asm",
     ]
@@ -62,11 +62,11 @@ if (enable_ffmpeg_hevc_support) {
 
   # HEVC arm64 NEON optimizations.
   if (current_cpu == "arm64") {
-    brave_third_party_ffmpeg_c_sources += [
+    crux_third_party_ffmpeg_c_sources += [
       "libavcodec/aarch64/hevcdsp_init_aarch64.c",
       "libavcodec/aarch64/hevcpred_init_aarch64.c",
     ]
-    brave_third_party_ffmpeg_gas_sources += [
+    crux_third_party_ffmpeg_gas_sources += [
       "libavcodec/aarch64/h26x/epel_neon.S",
       "libavcodec/aarch64/h26x/qpel_neon.S",
       "libavcodec/aarch64/h26x/sao_neon.S",

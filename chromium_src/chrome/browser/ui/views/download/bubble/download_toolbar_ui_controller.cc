@@ -48,7 +48,7 @@ bool HasInsecureDownloads(BrowserView* browser_view) {
   });
 }
 
-void UpdateIcon_BraveImpl(BrowserView* browser_view,
+void UpdateIcon_CruxImpl(BrowserView* browser_view,
                           const gfx::VectorIcon& icon,
                           DownloadDisplay::IconState state,
                           DownloadDisplay::IconActive active,
@@ -60,7 +60,7 @@ void UpdateIcon_BraveImpl(BrowserView* browser_view,
 
 namespace {
 
-void UpdateIcon_BraveImpl(BrowserView* browser_view,
+void UpdateIcon_CruxImpl(BrowserView* browser_view,
                           const gfx::VectorIcon& icon,
                           DownloadDisplay::IconState state,
                           DownloadDisplay::IconActive active,

@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ephemeral_storage/ephemeral_storage_service_factory.h"
+#include "crux/browser/ephemeral_storage/ephemeral_storage_service_factory.h"
 
 #include <memory>
 
 #include "base/feature_list.h"
 #include "base/no_destructor.h"
-#include "brave/browser/brave_shields/brave_shields_settings_service_factory.h"
-#include "brave/browser/ephemeral_storage/brave_ephemeral_storage_service_delegate.h"
-#include "brave/browser/ephemeral_storage/browsing_history_cleaner.h"
-#include "brave/components/ephemeral_storage/ephemeral_storage_pref_names.h"
-#include "brave/components/ephemeral_storage/ephemeral_storage_service.h"
+#include "crux/browser/crux_shields/crux_shields_settings_service_factory.h"
+#include "crux/browser/ephemeral_storage/crux_ephemeral_storage_service_delegate.h"
+#include "crux/browser/ephemeral_storage/browsing_history_cleaner.h"
+#include "crux/components/ephemeral_storage/ephemeral_storage_pref_names.h"
+#include "crux/components/ephemeral_storage/ephemeral_storage_service.h"
 #include "chrome/browser/content_settings/cookie_settings_factory.h"
 #include "chrome/browser/content_settings/host_content_settings_map_factory.h"
 #include "chrome/browser/history/history_service_factory.h"
@@ -72,7 +72,7 @@ EphemeralStorageServiceFactory::EphemeralStorageServiceFactory()
 #endif
   DependsOn(HostContentSettingsMapFactory::GetInstance());
   DependsOn(CookieSettingsFactory::GetInstance());
-  DependsOn(BraveShieldsSettingsServiceFactory::GetInstance());
+  DependsOn(CruxShieldsSettingsServiceFactory::GetInstance());
   DependsOn(HistoryServiceFactory::GetInstance());
   DependsOn(SyncServiceFactory::GetInstance());
 }
@@ -89,9 +89,9 @@ std::unique_ptr<KeyedService>
 EphemeralStorageServiceFactory::BuildServiceInstanceForBrowserContext(
     content::BrowserContext* context) const {
   if (!base::FeatureList::IsEnabled(
-          net::features::kBraveFirstPartyEphemeralStorage) &&
+          net::features::kCruxFirstPartyEphemeralStorage) &&
       !base::FeatureList::IsEnabled(
-          net::features::kBraveForgetFirstPartyStorage)) {
+          net::features::kCruxForgetFirstPartyStorage)) {
     return nullptr;
   }
   // The HostContentSettingsMap might be null for some irregular profiles, e.g.
@@ -104,10 +104,10 @@ EphemeralStorageServiceFactory::BuildServiceInstanceForBrowserContext(
   Profile* profile = Profile::FromBrowserContext(context);
   return std::make_unique<ephemeral_storage::EphemeralStorageService>(
       context, host_content_settings_map,
-      std::make_unique<ephemeral_storage::BraveEphemeralStorageServiceDelegate>(
+      std::make_unique<ephemeral_storage::CruxEphemeralStorageServiceDelegate>(
           context, host_content_settings_map,
           CookieSettingsFactory::GetForProfile(profile),
-          BraveShieldsSettingsServiceFactory::GetForProfile(profile),
+          CruxShieldsSettingsServiceFactory::GetForProfile(profile),
           CreateBrowsingHistoryCleanerForProfile(profile)));
 }
 

@@ -5,7 +5,7 @@
 
 #include "third_party/blink/renderer/core/page/create_window.h"
 
-#include "brave/third_party/blink/renderer/core/farbling/brave_session_cache.h"
+#include "crux/third_party/blink/renderer/core/farbling/crux_session_cache.h"
 #include "third_party/blink/public/web/web_window_features.h"
 #include "third_party/blink/renderer/core/execution_context/execution_context.h"
 #include "third_party/blink/renderer/core/frame/local_dom_window.h"
@@ -26,7 +26,7 @@ blink::WebWindowFeatures MaybeFarbleWindowFeatures(
   blink::WebWindowFeatures window_features =
       GetWindowFeaturesFromString_ChromiumImpl(feature_string, dom_window);
   blink::ExecutionContext* context = dom_window->GetExecutionContext();
-  if (brave::BlockScreenFingerprinting(context)) {
+  if (crux::BlockScreenFingerprinting(context)) {
     if (window_features.x_set) {
       window_features.x += dom_window->screenX_ChromiumImpl();
     }

@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_OMNIBOX_BROWSER_ARITHMETIC_EVALUATOR_H_
-#define BRAVE_COMPONENTS_OMNIBOX_BROWSER_ARITHMETIC_EVALUATOR_H_
+#ifndef CRUX_COMPONENTS_OMNIBOX_BROWSER_ARITHMETIC_EVALUATOR_H_
+#define CRUX_COMPONENTS_OMNIBOX_BROWSER_ARITHMETIC_EVALUATOR_H_
 
 #include <optional>
 #include <string>
@@ -21,7 +21,7 @@ namespace omnibox {
 // Declared here rather than with the other omnibox features because this
 // target is only built when the strict query check is, which is the only
 // caller.
-BASE_DECLARE_FEATURE(kBraveLocalCalculator);
+BASE_DECLARE_FEATURE(kCruxLocalCalculator);
 
 // Evaluates `text` as an arithmetic expression, returning the answer formatted
 // for the user's locale.
@@ -38,4 +38,4 @@ std::optional<std::u16string> EvaluateArithmeticExpression(
 
 }  // namespace omnibox
 
-#endif  // BRAVE_COMPONENTS_OMNIBOX_BROWSER_ARITHMETIC_EVALUATOR_H_
+#endif  // CRUX_COMPONENTS_OMNIBOX_BROWSER_ARITHMETIC_EVALUATOR_H_

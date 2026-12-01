@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_CONTAINERS_CORE_BROWSER_CONTAINERS_SERVICE_H_
-#define BRAVE_COMPONENTS_CONTAINERS_CORE_BROWSER_CONTAINERS_SERVICE_H_
+#ifndef CRUX_COMPONENTS_CONTAINERS_CORE_BROWSER_CONTAINERS_SERVICE_H_
+#define CRUX_COMPONENTS_CONTAINERS_CORE_BROWSER_CONTAINERS_SERVICE_H_
 
 #include <memory>
 #include <optional>
@@ -16,9 +16,9 @@
 #include "base/memory/raw_ref.h"
 #include "base/memory/weak_ptr.h"
 #include "base/observer_list.h"
-#include "brave/components/containers/core/browser/container_specifier.h"
-#include "brave/components/containers/core/browser/containers_service_observer.h"
-#include "brave/components/containers/core/mojom/containers.mojom-forward.h"
+#include "crux/components/containers/core/browser/container_specifier.h"
+#include "crux/components/containers/core/browser/containers_service_observer.h"
+#include "crux/components/containers/core/mojom/containers.mojom-forward.h"
 #include "components/keyed_service/core/keyed_service.h"
 #include "components/prefs/pref_change_registrar.h"
 
@@ -162,4 +162,4 @@ class ContainersService : public KeyedService {
 
 }  // namespace containers
 
-#endif  // BRAVE_COMPONENTS_CONTAINERS_CORE_BROWSER_CONTAINERS_SERVICE_H_
+#endif  // CRUX_COMPONENTS_CONTAINERS_CORE_BROWSER_CONTAINERS_SERVICE_H_

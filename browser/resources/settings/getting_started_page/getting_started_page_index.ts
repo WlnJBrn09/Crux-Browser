@@ -4,7 +4,7 @@
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
 import 'chrome://resources/cr_elements/cr_view_manager/cr_view_manager.js';
-import './brave_account_page.js';
+import './crux_account_page.js';
 import './getting_started.js';
 import '../people_page/manage_profile.js';
 import '../settings_shared.css.js';
@@ -43,14 +43,14 @@ export class SettingsGettingStartedPageIndexElement extends
 
   static get properties() {
     return {
-      isBraveAccountEnabled_: {
+      isCruxAccountEnabled_: {
         type: Boolean,
-        value: () => loadTimeData.getBoolean('isBraveAccountEnabled'),
+        value: () => loadTimeData.getBoolean('isCruxAccountEnabled'),
       },
     };
   }
 
-  declare private isBraveAccountEnabled_: boolean;
+  declare private isCruxAccountEnabled_: boolean;
 
   private showDefaultViews_() {
     this.$.viewManager.switchViews(
@@ -72,9 +72,9 @@ export class SettingsGettingStartedPageIndexElement extends
           this.$.viewManager.switchView(
             'manageProfile', 'no-animation', 'no-animation');
           break;
-        case routes.BRAVE_ACCOUNT:
+        case routes.CRUX_ACCOUNT:
           this.$.viewManager.switchView(
-            'braveAccount', 'no-animation', 'no-animation');
+            'cruxAccount', 'no-animation', 'no-animation');
           break;
         case routes.BASIC:
           // Switch back to the default view in case they are part of search

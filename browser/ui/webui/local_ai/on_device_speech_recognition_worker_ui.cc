@@ -3,16 +3,16 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/webui/local_ai/on_device_speech_recognition_worker_ui.h"
+#include "crux/browser/ui/webui/local_ai/on_device_speech_recognition_worker_ui.h"
 
 #include <memory>
 
-#include "brave/browser/speech/on_device_speech_recognition_controller.h"
-#include "brave/components/local_ai/core/on_device_speech_recognition.mojom.h"
-#include "brave/components/local_ai/core/url_constants.h"
-#include "brave/components/local_ai/resources/grit/on_device_speech_recognition_worker_generated.h"
-#include "brave/components/local_ai/resources/grit/on_device_speech_recognition_worker_generated_map.h"
-#include "components/grit/brave_components_resources.h"
+#include "crux/browser/speech/on_device_speech_recognition_controller.h"
+#include "crux/components/local_ai/core/on_device_speech_recognition.mojom.h"
+#include "crux/components/local_ai/core/url_constants.h"
+#include "crux/components/local_ai/resources/grit/on_device_speech_recognition_worker_generated.h"
+#include "crux/components/local_ai/resources/grit/on_device_speech_recognition_worker_generated_map.h"
+#include "components/grit/crux_components_resources.h"
 #include "content/public/browser/web_contents.h"
 #include "content/public/browser/web_ui.h"
 #include "content/public/browser/web_ui_data_source.h"
@@ -82,7 +82,7 @@ UntrustedOnDeviceSpeechRecognitionWorkerUI::
   // speech_worker.ts, accepting solely our own same-origin worker glue). This
   // line only narrows the broad policy allowlist SetupWebUIDataSource sets down
   // to what this page uses; the `default` policy name it relies on is appended
-  // automatically by Brave's chromium_src override of WebUIDataSourceImpl.
+  // automatically by Crux's chromium_src override of WebUIDataSourceImpl.
   source->OverrideContentSecurityPolicy(
       network::mojom::CSPDirectiveName::TrustedTypes, "trusted-types;");
 }

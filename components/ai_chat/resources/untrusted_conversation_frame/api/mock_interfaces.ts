@@ -125,7 +125,7 @@ export function createMockUntrustedUIHandler(
     bindConversationHandler: () => {},
     bindUntrustedUI: () => {},
     openSearchURL: () => {},
-    openLearnMoreAboutBraveSearchWithLeo: () => {},
+    openLearnMoreAboutCruxSearchWithLeo: () => {},
     openAIChatCustomizationSettings: () => {},
     addTabToThumbnailTracker: () => {},
     removeTabFromThumbnailTracker: () => {},

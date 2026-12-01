@@ -3,7 +3,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-# Bucket-hosted archives Brave installs during checkout, inspired by gclient's
+# Bucket-hosted archives Crux installs during checkout, inspired by gclient's
 # `gcs` dependency and loaded by `tools/cr/extra_deps.py`. Keyed by the
 # checkout-relative destination path; each entry:
 #
@@ -46,7 +46,7 @@ extra_deps = {
             },
         ],
     },
-    'src/brave/third_party/node/node-linux-x64': {
+    'src/crux/third_party/node/node-linux-x64': {
         'bucket': 'https://brave-build-deps-public.s3.brave.com/nodejs/',
         'condition': 'host_os == "linux"',
         'objects': [
@@ -57,7 +57,7 @@ extra_deps = {
             },
         ],
     },
-    'src/brave/third_party/node/node-mac-x64': {
+    'src/crux/third_party/node/node-mac-x64': {
         'bucket': 'https://brave-build-deps-public.s3.brave.com/nodejs/',
         'condition': 'host_os == "mac" and host_cpu == "x64"',
         'objects': [
@@ -68,7 +68,7 @@ extra_deps = {
             },
         ],
     },
-    'src/brave/third_party/node/node-mac-arm64': {
+    'src/crux/third_party/node/node-mac-arm64': {
         'bucket': 'https://brave-build-deps-public.s3.brave.com/nodejs/',
         'condition': 'host_os == "mac" and host_cpu == "arm64"',
         'objects': [
@@ -79,7 +79,7 @@ extra_deps = {
             },
         ],
     },
-    'src/brave/third_party/node/node-win-x64': {
+    'src/crux/third_party/node/node-win-x64': {
         'bucket': 'https://brave-build-deps-public.s3.brave.com/nodejs/',
         'condition': 'host_os == "win"',
         'objects': [
@@ -90,7 +90,7 @@ extra_deps = {
             },
         ],
     },
-    'src/brave/third_party/node/node_modules': {
+    'src/crux/third_party/node/node_modules': {
         'bucket': 'https://brave-build-deps-public.s3.brave.com/nodejs/',
         'objects': [
             {
@@ -100,7 +100,7 @@ extra_deps = {
             },
         ],
     },
-    'src/brave/third_party/ast-grep/ast-grep-linux': {
+    'src/crux/third_party/ast-grep/ast-grep-linux': {
         'bucket': 'https://brave-build-deps-public.s3.brave.com/ast-grep/',
         'condition': 'host_os == "linux"',
         'objects': [
@@ -111,7 +111,7 @@ extra_deps = {
             },
         ],
     },
-    'src/brave/third_party/ast-grep/ast-grep-mac': {
+    'src/crux/third_party/ast-grep/ast-grep-mac': {
         'bucket': 'https://brave-build-deps-public.s3.brave.com/ast-grep/',
         'condition': 'host_os == "mac" and host_cpu == "x64"',
         'objects': [
@@ -122,7 +122,7 @@ extra_deps = {
             },
         ],
     },
-    'src/brave/third_party/ast-grep/ast-grep-mac_arm64': {
+    'src/crux/third_party/ast-grep/ast-grep-mac_arm64': {
         'bucket': 'https://brave-build-deps-public.s3.brave.com/ast-grep/',
         'condition': 'host_os == "mac" and host_cpu == "arm64"',
         'objects': [
@@ -133,7 +133,7 @@ extra_deps = {
             },
         ],
     },
-    'src/brave/third_party/ast-grep/ast-grep-win': {
+    'src/crux/third_party/ast-grep/ast-grep-win': {
         'bucket': 'https://brave-build-deps-public.s3.brave.com/ast-grep/',
         'condition': 'host_os == "win"',
         'objects': [
@@ -154,11 +154,11 @@ extra_deps = {
             },
         ],
     },
-    'src/brave/third_party/updater/mac': {
+    'src/crux/third_party/updater/mac': {
         'bucket': 'https://brave-build-deps-public.s3.brave.com/omaha4/',
         'objects': [
             {
-                'object_name': 'BraveUpdater-143.1.87.74.zip',
+                'object_name': 'CruxUpdater-143.1.87.74.zip',
                 'sha256sum': 'ca3255dca4dd0e197a6f1a2d57456d0ce33ac4f62c95664a7c32671397fe00a6',
                 'size_bytes': 10989909,
             },
@@ -166,41 +166,41 @@ extra_deps = {
     },
     # Test builds of the above. updater_tests upgrade from them. They go next to
     # upstream's Chromium equivalents, which come from CIPD.
-    'src/third_party/updater/chromium_mac_amd64/cipd/BraveUpdater_test.app': {
+    'src/third_party/updater/chromium_mac_amd64/cipd/CruxUpdater_test.app': {
         'bucket': 'https://brave-build-deps-public.s3.brave.com/omaha4/',
         'objects': [
             {
-                'object_name': 'BraveUpdater_test-143.1.87.74-mac-x64-7740576af934.zip',
+                'object_name': 'CruxUpdater_test-143.1.87.74-mac-x64-7740576af934.zip',
                 'sha256sum': '7740576af9342e4dcc603d235473aeacaa12e0286bbe8c34b3828c970ba6379f',
                 'size_bytes': 6015107,
             },
         ],
     },
-    'src/third_party/updater/chromium_mac_arm64/cipd/BraveUpdater_test.app': {
+    'src/third_party/updater/chromium_mac_arm64/cipd/CruxUpdater_test.app': {
         'bucket': 'https://brave-build-deps-public.s3.brave.com/omaha4/',
         'objects': [
             {
-                'object_name': 'BraveUpdater_test-143.1.87.74-mac-arm64-a348ed2e5f8d.zip',
+                'object_name': 'CruxUpdater_test-143.1.87.74-mac-arm64-a348ed2e5f8d.zip',
                 'sha256sum': 'a348ed2e5f8d836c77897af019706f39f1eea2366cb81b2890cad9072c5363aa',
                 'size_bytes': 5304118,
             },
         ],
     },
-    'src/brave/third_party/brave-vpn-wireguard-nt-dlls': {
+    'src/crux/third_party/crux-vpn-wireguard-nt-dlls': {
         'bucket': 'https://brave-build-deps-public.s3.brave.com/brave-vpn-wireguard-dlls/',
         'objects': [
             {
-                'object_name': 'brave-vpn-wireguard-nt-dlls-0.10.1.zip',
+                'object_name': 'crux-vpn-wireguard-nt-dlls-0.10.1.zip',
                 'sha256sum': '31ed28a2b7178d51ece415bfc2fdde546ed76325b4153067204524e3c37a5326',
                 'size_bytes': 1309246,
             },
         ],
     },
-    'src/brave/third_party/brave-vpn-wireguard-tunnel-dlls': {
+    'src/crux/third_party/crux-vpn-wireguard-tunnel-dlls': {
         'bucket': 'https://brave-build-deps-public.s3.brave.com/brave-vpn-wireguard-dlls/',
         'objects': [
             {
-                'object_name': 'brave-vpn-wireguard-tunnel-dlls-v0.5.3.zip',
+                'object_name': 'crux-vpn-wireguard-tunnel-dlls-v0.5.3.zip',
                 'sha256sum': '316db78a5a090e013f980b7068e3a1182e18da10e14159b7f5ef80699ce79c98',
                 'size_bytes': 3593760,
             },

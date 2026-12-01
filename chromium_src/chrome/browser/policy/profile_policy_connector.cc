@@ -5,18 +5,18 @@
 
 #include "components/policy/core/common/configuration_policy_provider.h"
 
-namespace brave_policy {
+namespace crux_policy {
 std::unique_ptr<policy::ConfigurationPolicyProvider>
-CreateBraveProfilePolicyProvider();
-}  // namespace brave_policy
+CreateCruxProfilePolicyProvider();
+}  // namespace crux_policy
 
-// Create and Init the Brave Profile Policy Provider which is used
-// for Brave Origin and other Brave specific policies.
+// Create and Init the Crux Profile Policy Provider which is used
+// for Crux Origin and other Crux specific policies.
 // We do not need to define a patch for Shutdown since anything in
 // wrapped_policy_providers_ will automatically call Shutdown.
-#define BRAVE_PROFILE_POLICY_CONNECTOR_INIT                         \
-  auto provider = brave_policy::CreateBraveProfilePolicyProvider(); \
-  brave_profile_policy_provider_ = provider.get();                  \
+#define CRUX_PROFILE_POLICY_CONNECTOR_INIT                         \
+  auto provider = crux_policy::CreateCruxProfilePolicyProvider(); \
+  crux_profile_policy_provider_ = provider.get();                  \
   policy_providers_.push_back(provider.get());                      \
   provider->Init(schema_registry);                                  \
   wrapped_policy_providers_.push_back(std::move(provider));
@@ -25,9 +25,9 @@ CreateBraveProfilePolicyProvider();
 
 namespace policy {
 raw_ptr<policy::ConfigurationPolicyProvider>
-ProfilePolicyConnector::GetBraveProfilePolicyProvider() {
-  return brave_profile_policy_provider_;
+ProfilePolicyConnector::GetCruxProfilePolicyProvider() {
+  return crux_profile_policy_provider_;
 }
 }  // namespace policy
 
-#undef BRAVE_PROFILE_POLICY_CONNECTOR_INIT
+#undef CRUX_PROFILE_POLICY_CONNECTOR_INIT

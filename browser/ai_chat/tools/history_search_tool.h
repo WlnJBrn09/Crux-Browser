@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_AI_CHAT_TOOLS_HISTORY_SEARCH_TOOL_H_
-#define BRAVE_BROWSER_AI_CHAT_TOOLS_HISTORY_SEARCH_TOOL_H_
+#ifndef CRUX_BROWSER_AI_CHAT_TOOLS_HISTORY_SEARCH_TOOL_H_
+#define CRUX_BROWSER_AI_CHAT_TOOLS_HISTORY_SEARCH_TOOL_H_
 
 #include <optional>
 #include <string>
@@ -15,8 +15,8 @@
 #include "base/memory/raw_ptr.h"
 #include "base/memory/weak_ptr.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/browser/tools/tool.h"
-#include "brave/components/history_embeddings/core/history_embeddings_search.h"
+#include "crux/components/ai_chat/core/browser/tools/tool.h"
+#include "crux/components/history_embeddings/core/history_embeddings_search.h"
 
 class Profile;
 
@@ -37,7 +37,7 @@ std::string BuildHistorySearchResultJson(
 
 }  // namespace internal
 
-// Exposes Brave's local history semantic search (history embeddings) as a
+// Exposes Crux's local history semantic search (history embeddings) as a
 // tool callable by the AI Chat assistant. The tool runs the user's natural
 // language query against the on-device embeddings index and returns the
 // matching pages as a JSON-encoded TextContentBlock.
@@ -87,4 +87,4 @@ class HistorySearchTool : public Tool {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_BROWSER_AI_CHAT_TOOLS_HISTORY_SEARCH_TOOL_H_
+#endif  // CRUX_BROWSER_AI_CHAT_TOOLS_HISTORY_SEARCH_TOOL_H_

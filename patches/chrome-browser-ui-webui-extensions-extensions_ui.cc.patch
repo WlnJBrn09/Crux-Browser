@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/webui/extensions/extensions_ui.cc b/chrome/browser/ui/webui/extensions/extensions_ui.cc
-index 94c66bc85e205ca14e282acaf66fb54745f6d9f9..4d3c5bcdf848787d9845b25f2ce94f4f4e4fa0d9 100644
+index 94c66bc85e205ca14e282acaf66fb54745f6d9f9..96944ddd9cdf3d6934452abf7c87add8668c93b2 100644
 --- a/chrome/browser/ui/webui/extensions/extensions_ui.cc
 +++ b/chrome/browser/ui/webui/extensions/extensions_ui.cc
 @@ -126,7 +126,7 @@ content::WebUIDataSource* CreateAndAddExtensionsSource(Profile* profile,
@@ -7,7 +7,7 @@ index 94c66bc85e205ca14e282acaf66fb54745f6d9f9..4d3c5bcdf848787d9845b25f2ce94f4f
        {"noExtensionsOrApps", IDS_EXTENSIONS_NO_INSTALLED_ITEMS},
        {"noDescription", IDS_EXTENSIONS_NO_DESCRIPTION},
 -      {"viewInStore", IDS_EXTENSIONS_ITEM_CHROME_WEB_STORE},
-+      {"viewInStore", IDS_EXTENSIONS_BRAVE_ITEM_CHROME_WEB_STORE},
++      {"viewInStore", IDS_EXTENSIONS_CRUX_ITEM_CHROME_WEB_STORE},
        {"extensionWebsite", IDS_EXTENSIONS_ITEM_EXTENSION_WEBSITE},
        {"dropToInstall", IDS_EXTENSIONS_INSTALL_DROP_TARGET},
        {"editSitePermissionsAllowAllExtensions",
@@ -16,7 +16,7 @@ index 94c66bc85e205ca14e282acaf66fb54745f6d9f9..4d3c5bcdf848787d9845b25f2ce94f4f
        {"itemSourceSideloaded", IDS_EXTENSIONS_ITEM_SOURCE_SIDELOADED},
        {"itemSourceUnpacked", IDS_EXTENSIONS_ITEM_SOURCE_UNPACKED},
 -      {"itemSourceWebstore", IDS_EXTENSIONS_ITEM_SOURCE_WEBSTORE},
-+      {"itemSourceWebstore", IDS_EXTENSIONS_BRAVE_ITEM_SOURCE_WEBSTORE},
++      {"itemSourceWebstore", IDS_EXTENSIONS_CRUX_ITEM_SOURCE_WEBSTORE},
        {"itemVersion", IDS_EXTENSIONS_ITEM_VERSION},
        {"itemReloaded", IDS_EXTENSIONS_ITEM_RELOADED},
        {"itemReloading", IDS_EXTENSIONS_ITEM_RELOADING},
@@ -24,7 +24,7 @@ index 94c66bc85e205ca14e282acaf66fb54745f6d9f9..4d3c5bcdf848787d9845b25f2ce94f4f
                                              ? "webui-refresh-2026"
                                              : "");
  
-+  BraveAddExtensionsResources(source, profile);
++  CruxAddExtensionsResources(source, profile);
    return source;
  }
  

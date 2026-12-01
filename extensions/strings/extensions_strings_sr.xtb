@@ -37,7 +37,7 @@
 <translation id="2327492829706409234">Омогући апликацију</translation>
 <translation id="2350172092385603347">Коришћена је локализација, али параметар default_locale није наведен у манифесту.</translation>
 <translation id="2576842806987913196">Већ постоји CRX датотека са овим називом.</translation>
-<translation id="8808478386290700967">Brave Web Store</translation>
+<translation id="8808478386290700967">Crux Web Store</translation>
 <translation id="2678063897982469759">Поново омогући</translation>
 <translation id="2743583586211388067">Приступ овом додатку је блокиран у складу са смерницама организације у вези са ризиком од додатака.</translation>
 <translation id="2766161002040448006">Замоли родитеља</translation>
@@ -51,7 +51,7 @@
 <translation id="3144135466825225871">Замена crx датотеке није успела. Проверите да ли се датотека користи.</translation>
 <translation id="3163201441334626963">Непознати производ <ph name="PRODUCT_ID"/> продавца <ph name="VENDOR_ID"/></translation>
 <translation id="3174723475300476613">Организација је блокирала приступ овом додатку.</translation>
-<translation id="3242289508736283383">Апликација са атрибутом манифеста „kiosk_only“ мора да се инсталира у режиму киоска у Brave ОС-у</translation>
+<translation id="3242289508736283383">Апликација са атрибутом манифеста „kiosk_only“ мора да се инсталира у режиму киоска у Crux ОС-у</translation>
 <translation id="3364986687961713424">Од администратора: <ph name="ADMIN_MESSAGE"/></translation>
 <translation id="3393440416772303020"><ph name="PRODUCT_NAME"/> (серијски број <ph name="SERIAL_NUMBER"/>)</translation>
 <translation id="3466070586188012397"><ph name="PRODUCT_NAME"/> продавца <ph name="VENDOR_ID"/> (серијски број <ph name="SERIAL_NUMBER"/>)</translation>

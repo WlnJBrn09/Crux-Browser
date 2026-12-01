@@ -19,7 +19,7 @@ substitutions:
       class_name: TabGroupUnderline
       method_name: CalculateTabGroupUnderlineBounds
 
-  - description: 'Friend BraveTabGroupUnderline'
+  - description: 'Friend CruxTabGroupUnderline'
     add_friend:
       class_name: TabGroupUnderline
-      friend_type: class BraveTabGroupUnderline
+      friend_type: class CruxTabGroupUnderline

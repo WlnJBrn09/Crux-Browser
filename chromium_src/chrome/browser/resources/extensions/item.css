@@ -18,7 +18,7 @@
   height: calc(208px + 32px);
 }
 
-.brave-hosted {
+.crux-hosted {
   padding-inline: var(--leo-spacing-s);
   padding-block: var(--leo-spacing-xs);
   margin-block: calc(-1 * var(--leo-spacing-s)) var(--leo-spacing-s);
@@ -29,6 +29,6 @@
   width: fit-content;
 }
 
-#brave-socket-learn-more {
+#crux-socket-learn-more {
   margin-inline-start: var(--leo-spacing-s);
 }

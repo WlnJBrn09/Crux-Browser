@@ -7,7 +7,7 @@
 
 #include <string>
 
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "ui/base/l10n/l10n_util.h"
 #include "ui/strings/grit/ui_strings.h"
 
@@ -16,7 +16,7 @@ namespace {
 
 // We make significant changes to the `ApplyLongFormModifiers` method, and
 // instead of adding multiple patches it's easier to implement our own version.
-std::vector<std::u16string> BraveGetLongFormModifiers(bool shift,
+std::vector<std::u16string> CruxGetLongFormModifiers(bool shift,
                                                       bool ctrl,
                                                       bool alt,
                                                       bool cmd,
@@ -51,10 +51,10 @@ std::vector<std::u16string> BraveGetLongFormModifiers(bool shift,
 
 // Upstream doesn't support accelerators with Control+Alt - we do, but only for
 // user defined shortcuts.
-#define BRAVE_UI_BASE_ACCELERATOR_GET_LONG_FORM_MODIFIERS                    \
-  return BraveGetLongFormModifiers(IsShiftDown(), IsCtrlDown(), IsAltDown(), \
+#define CRUX_UI_BASE_ACCELERATOR_GET_LONG_FORM_MODIFIERS                    \
+  return CruxGetLongFormModifiers(IsShiftDown(), IsCtrlDown(), IsAltDown(), \
                                    IsCmdDown(), IsFunctionDown());
 
 #include <ui/base/accelerators/accelerator.cc>
 
-#undef BRAVE_UI_BASE_ACCELERATOR_GET_LONG_FORM_MODIFIERS
+#undef CRUX_UI_BASE_ACCELERATOR_GET_LONG_FORM_MODIFIERS

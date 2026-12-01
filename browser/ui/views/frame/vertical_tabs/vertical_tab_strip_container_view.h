@@ -3,32 +3,32 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_FRAME_VERTICAL_TABS_VERTICAL_TAB_STRIP_CONTAINER_VIEW_H_
-#define BRAVE_BROWSER_UI_VIEWS_FRAME_VERTICAL_TABS_VERTICAL_TAB_STRIP_CONTAINER_VIEW_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_FRAME_VERTICAL_TABS_VERTICAL_TAB_STRIP_CONTAINER_VIEW_H_
+#define CRUX_BROWSER_UI_VIEWS_FRAME_VERTICAL_TABS_VERTICAL_TAB_STRIP_CONTAINER_VIEW_H_
 
 #include "base/scoped_observation.h"
 #include "ui/views/view.h"
 #include "ui/views/view_observer.h"
 
 class BrowserView;
-class BraveVerticalTabStripRegionView;
+class CruxVerticalTabStripRegionView;
 
-// A layer-backed view, sibling to |host_| inside BraveBrowserView, that wraps
-// BraveVerticalTabStripRegionView. Its bounds are derived from the observed
+// A layer-backed view, sibling to |host_| inside CruxBrowserView, that wraps
+// CruxVerticalTabStripRegionView. Its bounds are derived from the observed
 // |host_|: same origin (left-aligned) or right edge (right-aligned), but its
 // width tracks the region view's preferred width rather than the host's width.
 // This lets the strip expand beyond the host and overlap the web contents in
 // floating mode. SetPaintToLayer() ensures it renders above the contents view
 // in that case.
-class BraveVerticalTabStripContainerView : public views::View,
+class CruxVerticalTabStripContainerView : public views::View,
                                            public views::ViewObserver {
-  METADATA_HEADER(BraveVerticalTabStripContainerView, views::View)
+  METADATA_HEADER(CruxVerticalTabStripContainerView, views::View)
  public:
-  BraveVerticalTabStripContainerView(BrowserView* browser_view,
+  CruxVerticalTabStripContainerView(BrowserView* browser_view,
                                      views::View* host);
-  ~BraveVerticalTabStripContainerView() override;
+  ~CruxVerticalTabStripContainerView() override;
 
-  BraveVerticalTabStripRegionView* vertical_tab_strip_region_view() const {
+  CruxVerticalTabStripRegionView* vertical_tab_strip_region_view() const {
     return region_view_;
   }
 
@@ -47,10 +47,10 @@ class BraveVerticalTabStripContainerView : public views::View,
 
   raw_ptr<BrowserView> browser_view_ = nullptr;
   raw_ptr<views::View> host_ = nullptr;
-  raw_ptr<BraveVerticalTabStripRegionView> region_view_ = nullptr;
+  raw_ptr<CruxVerticalTabStripRegionView> region_view_ = nullptr;
 
   base::ScopedObservation<views::View, views::ViewObserver>
       host_view_observation_{this};
 };
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_FRAME_VERTICAL_TABS_VERTICAL_TAB_STRIP_CONTAINER_VIEW_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_FRAME_VERTICAL_TABS_VERTICAL_TAB_STRIP_CONTAINER_VIEW_H_

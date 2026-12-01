@@ -6,7 +6,7 @@
 import("//testing/test.gni")
 
 if (is_win || is_mac || is_linux) {
-  test("brave_updater_unittests") {
+  test("crux_updater_unittests") {
     testonly = true
     sources = [
       "configurator_unittest.cc",
@@ -23,7 +23,7 @@ if (is_win || is_mac || is_linux) {
     deps = [
       "//base",
       "//base/test:test_support",
-      "//brave/components/update_client:test_util",
+      "//crux/components/update_client:test_util",
       "//chrome/updater:base",
       "//chrome/updater:constants_test",
       "//components/prefs:test_support",

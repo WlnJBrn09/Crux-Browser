@@ -1,13 +1,13 @@
 diff --git a/remoting/host/installer/linux/installer.include b/remoting/host/installer/linux/installer.include
-index 465f87e8dd06696c292c6c2b5a83bc5b4f36d7b0..f6251e193c15076c548388d5d928b94174ac4eec 100644
+index 465f87e8dd06696c292c6c2b5a83bc5b4f36d7b0..a3f2f409025803316c85dfec761f92aabea7e103 100644
 --- a/remoting/host/installer/linux/installer.include
 +++ b/remoting/host/installer/linux/installer.include
 @@ -147,6 +147,8 @@ stage_install_common() {
      install -m 644 "${OUTPUTDIR}/ui_resources_100_percent.pak" "${STAGEDIR}/${INSTALLDIR}/"
    fi
  
-+  source "${OUTPUTDIR}/installer/common/brave_installer.include"
-+  brave_stage_install_common
++  source "${OUTPUTDIR}/installer/common/crux_installer.include"
++  crux_stage_install_common
    # ICU data file; Necessary when the GN icu_use_data_file flag is true.
    install -m 644 "${OUTPUTDIR}/icudtl.dat" "${STAGEDIR}/${INSTALLDIR}/"
  
@@ -16,7 +16,7 @@ index 465f87e8dd06696c292c6c2b5a83bc5b4f36d7b0..f6251e193c15076c548388d5d928b941
    # app icons
    local icon_suffix=""
 -  if [ "$BRANDING" = "google_chrome" ]; then
-+  if [ "$BRANDING" = "brave" ]; then
++  if [ "$BRANDING" = "crux" ]; then
      if [ "$CHANNEL" = "beta" ]; then
        icon_suffix="_beta"
 -    elif [ "$CHANNEL" = "unstable" ]; then

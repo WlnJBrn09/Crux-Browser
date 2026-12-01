@@ -12,7 +12,7 @@
 #include "base/memory/scoped_refptr.h"
 #include "base/test/task_environment.h"
 #include "base/test/test_future.h"
-#include "brave/components/tor/buildflags/buildflags.h"
+#include "crux/components/tor/buildflags/buildflags.h"
 #include "net/base/address_family.h"
 #include "net/base/host_port_pair.h"
 #include "net/base/ip_address.h"

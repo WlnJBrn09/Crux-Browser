@@ -3,11 +3,11 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_BOOKMARKS_PAGE_HANDLER_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_BOOKMARKS_PAGE_HANDLER_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_BOOKMARKS_PAGE_HANDLER_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_BOOKMARKS_PAGE_HANDLER_H_
 
 #include "base/memory/raw_ptr.h"
-#include "brave/components/ai_chat/core/common/mojom/bookmarks.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/bookmarks.mojom.h"
 #include "components/bookmarks/browser/bookmark_model.h"
 #include "mojo/public/cpp/bindings/pending_receiver.h"
 #include "mojo/public/cpp/bindings/receiver.h"
@@ -40,4 +40,4 @@ class BookmarksPageHandler : public mojom::BookmarksPageHandler {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_BOOKMARKS_PAGE_HANDLER_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_BOOKMARKS_PAGE_HANDLER_H_

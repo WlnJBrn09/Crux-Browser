@@ -5,6 +5,6 @@
 import { provideStrings } from '$storybook/locale'
 
 provideStrings({
-  braveReaderModeCaption: 'Reader mode',
-  braveReaderModeClose: 'Close',
+  cruxReaderModeCaption: 'Reader mode',
+  cruxReaderModeClose: 'Close',
 })

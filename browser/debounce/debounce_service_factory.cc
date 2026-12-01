@@ -3,16 +3,16 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/debounce/debounce_service_factory.h"
+#include "crux/browser/debounce/debounce_service_factory.h"
 
 #include <memory>
 #include <string>
 
 #include "base/feature_list.h"
 #include "base/no_destructor.h"
-#include "brave/browser/brave_browser_process.h"
-#include "brave/components/debounce/core/browser/debounce_service.h"
-#include "brave/components/debounce/core/common/features.h"
+#include "crux/browser/crux_browser_process.h"
+#include "crux/components/debounce/core/browser/debounce_service.h"
+#include "crux/components/debounce/core/common/features.h"
 #include "chrome/browser/profiles/incognito_helpers.h"
 #include "chrome/browser/profiles/profile.h"
 #include "components/keyed_service/content/browser_context_dependency_manager.h"
@@ -43,15 +43,15 @@ std::unique_ptr<KeyedService>
 DebounceServiceFactory::BuildServiceInstanceForBrowserContext(
     content::BrowserContext* context) const {
   // Don't create service is debounce feature is disabled
-  if (!base::FeatureList::IsEnabled(debounce::features::kBraveDebounce))
+  if (!base::FeatureList::IsEnabled(debounce::features::kCruxDebounce))
     return nullptr;
 
   debounce::DebounceComponentInstaller* component_installer = nullptr;
-  // Brave browser process may be null if we are being created within a unit
+  // Crux browser process may be null if we are being created within a unit
   // test.
-  if (g_brave_browser_process)
+  if (g_crux_browser_process)
     component_installer =
-        g_brave_browser_process->debounce_component_installer();
+        g_crux_browser_process->debounce_component_installer();
   return std::make_unique<DebounceService>(
       component_installer, Profile::FromBrowserContext(context)->GetPrefs());
 }

@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_WEBUI_AI_CHAT_AI_CHAT_UI_PAGE_HANDLER_H_
-#define BRAVE_BROWSER_UI_WEBUI_AI_CHAT_AI_CHAT_UI_PAGE_HANDLER_H_
+#ifndef CRUX_BROWSER_UI_WEBUI_AI_CHAT_AI_CHAT_UI_PAGE_HANDLER_H_
+#define CRUX_BROWSER_UI_WEBUI_AI_CHAT_AI_CHAT_UI_PAGE_HANDLER_H_
 
 #include <memory>
 #include <optional>
@@ -16,22 +16,22 @@
 #include "base/memory/weak_ptr.h"
 #include "base/scoped_observation.h"
 #include "base/task/cancelable_task_tracker.h"
-#include "brave/browser/ai_chat/file_text_extractor_base.h"
+#include "crux/browser/ai_chat/file_text_extractor_base.h"
 #include "build/build_config.h"
 #include "pdf/buildflags.h"
 
 #if !BUILDFLAG(IS_ANDROID)
-#include "brave/browser/ai_chat/text_file_extractor.h"
+#include "crux/browser/ai_chat/text_file_extractor.h"
 #endif
 
 #if BUILDFLAG(ENABLE_PDF)
-#include "brave/browser/ai_chat/pdf_text_extractor.h"
+#include "crux/browser/ai_chat/pdf_text_extractor.h"
 #endif
-#include "brave/components/ai_chat/content/browser/ai_chat_tab_helper.h"
-#include "brave/components/ai_chat/core/browser/associated_content_driver.h"
-#include "brave/components/ai_chat/core/browser/conversation_handler.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/content/browser/ai_chat_tab_helper.h"
+#include "crux/components/ai_chat/core/browser/associated_content_driver.h"
+#include "crux/components/ai_chat/core/browser/conversation_handler.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
 #include "build/build_config.h"
 #include "content/public/browser/web_contents_observer.h"
 #include "mojo/public/cpp/bindings/pending_receiver.h"
@@ -234,4 +234,4 @@ class AIChatUIPageHandler : public mojom::AIChatUIHandler,
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_BROWSER_UI_WEBUI_AI_CHAT_AI_CHAT_UI_PAGE_HANDLER_H_
+#endif  // CRUX_BROWSER_UI_WEBUI_AI_CHAT_AI_CHAT_UI_PAGE_HANDLER_H_

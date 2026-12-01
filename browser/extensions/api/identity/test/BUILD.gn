@@ -14,8 +14,8 @@ source_set("browsertests") {
   deps = [
     "//base",
     "//base/test:test_support",
-    "//brave/browser/extensions",
-    "//brave/components/constants",
+    "//crux/browser/extensions",
+    "//crux/components/constants",
     "//chrome/test:test_support",
     "//components/signin/public/base",
     "//content/test:test_support",

@@ -16,12 +16,12 @@ substitutions:
         std::map<tab_groups::TabGroupId, gfx::Rect>& group_header_ideal_bounds() {
           return group_header_ideal_bounds_;
         }
-        BraveTabStrip* GetBraveTabStrip();
+        CruxTabStrip* GetCruxTabStrip();
 
-  - description: Let BraveTabContainer reach the private vertical tab state.
+  - description: Let CruxTabContainer reach the private vertical tab state.
     add_friend:
       class_name: TabStripLayoutHelper
-      friend_type: class BraveTabContainer
+      friend_type: class CruxTabContainer
 
   - description: Add the vertical tab methods and state.
     add_to_protected:

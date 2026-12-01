@@ -1,0 +1,52 @@
+# Copyright (c) 2023 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/crux_vpn/common/buildflags/buildflags.gni")
+import("//crux/components/common/typescript.gni")
+import("//mojo/public/tools/bindings/mojom.gni")
+
+transpile_web_ui("crux_new_tab_ui") {
+  entry_points = [ [
+        "crux_new_tab",
+        rebase_path("crux_new_tab.tsx"),
+      ] ]
+  public_deps = [
+    ":mojom_js",
+    "//crux/components/crux_news/common:mojom_js",
+    "//crux/components/crux_rewards/core/mojom:mojom_js",
+    "//crux/components/crux_vpn/common/mojom:mojom_js",
+    "//crux/components/resources:strings",
+  ]
+  if (!is_android && !is_ios) {
+    public_deps += [
+      "//components/omnibox/browser:mojo_bindings",
+      "//ui/webui/resources/mojo:build_ts",
+    ]
+  }
+  resource_name = "crux_new_tab"
+  imports_from = [
+    "//crux/components/crux_new_tab_ui/",
+    "//crux/components/crux_news/browser/resources/",
+    "//crux/components/crux_rewards/resources/shared/",
+  ]
+}
+
+pack_web_resources("generated_resources") {
+  resource_name = "crux_new_tab"
+  output_dir = "$root_gen_dir/crux/components/crux_new_tab/resources"
+  deps = [ ":crux_new_tab_ui" ]
+}
+
+mojom("mojom") {
+  sources = [ "crux_new_tab_page.mojom" ]
+  public_deps = [
+    "//crux/components/crux_vpn/common/mojom",
+    "//crux/components/ntp_background_images/browser/mojom",
+    "//url/mojom:url_mojom_gurl",
+  ]
+  if (enable_crux_vpn) {
+    enabled_features = [ "enable_crux_vpn" ]
+  }
+}

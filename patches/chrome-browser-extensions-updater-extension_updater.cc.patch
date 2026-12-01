@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/extensions/updater/extension_updater.cc b/chrome/browser/extensions/updater/extension_updater.cc
-index fd6684c9250831d33fbae85a3473255a83b9bbb8..b8a378d8898119efb29a69ca924b86b6baae0b53 100644
+index fd6684c9250831d33fbae85a3473255a83b9bbb8..1543526d3351a84bd0527e5a30b6b4f46dfbdd3b 100644
 --- a/chrome/browser/extensions/updater/extension_updater.cc
 +++ b/chrome/browser/extensions/updater/extension_updater.cc
 @@ -231,7 +231,8 @@ void ExtensionUpdater::Start() {
@@ -8,7 +8,7 @@ index fd6684c9250831d33fbae85a3473255a83b9bbb8..b8a378d8898119efb29a69ca924b86b6
    // Check soon, and set up the first delayed check.
 -  if (!g_skip_scheduled_checks_for_tests) {
 +  if (!g_skip_scheduled_checks_for_tests && base::FeatureList::IsEnabled(
-+        extensions::features::kBraveAutoUpdateExtensions)) {
++        extensions::features::kCruxAutoUpdateExtensions)) {
      CheckSoon();
      ScheduleNextCheck();
    }
@@ -17,7 +17,7 @@ index fd6684c9250831d33fbae85a3473255a83b9bbb8..b8a378d8898119efb29a69ca924b86b6
  
  void ExtensionUpdater::NextCheck() {
 +  if (!base::FeatureList::IsEnabled(
-+      extensions::features::kBraveAutoUpdateExtensions)) return;
++      extensions::features::kCruxAutoUpdateExtensions)) return;
    if (!alive_) {
      return;
    }

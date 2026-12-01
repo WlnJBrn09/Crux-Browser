@@ -11,9 +11,9 @@ source_set("browser_tests") {
 
   deps = [
     "//base/test:test_support",
-    "//brave/browser",
-    "//brave/components/skus/browser",
-    "//brave/components/skus/common",
+    "//crux/browser",
+    "//crux/components/skus/browser",
+    "//crux/components/skus/common",
     "//chrome/browser:browser_process",
     "//chrome/test:test_support",
     "//chrome/test/base:chrome_test_utils",

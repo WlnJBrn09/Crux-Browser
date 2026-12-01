@@ -40,7 +40,7 @@ TRACKER = 'tools/cr/codehealth/M158.md'
 OLD_TRACKER = 'tools/cr/M158_codehealth.md'
 NOT_A_TRACKER = 'tools/cr/README.md'
 
-# A Chromium source brave patches with a plaster, its plaster, and its patch.
+# A Chromium source crux patches with a plaster, its plaster, and its patch.
 FOO = 'chrome/browser/foo.cc'
 FOO_PLASTER = f'rewrite/{FOO}.yaml'
 FOO_PATCH = 'patches/chrome-browser-foo.cc.patch'
@@ -52,7 +52,7 @@ RAW_PATCH = 'patches/chrome-browser-bar.cc.patch'
 VERSION_SUBJECT = 'Update from Chromium 157.0.8103.15 to Chromium 158.0.8127.2.'
 OTHER_SUBJECT = '[cr158] Some change'
 
-# The Chromium version brave and the Chromium checkout are on, in the tests
+# The Chromium version crux and the Chromium checkout are on, in the tests
 # regenerating patches from their plaster.
 CHROMIUM_VERSION = '158.0.8127.2'
 
@@ -65,7 +65,7 @@ def _plaster_body(replacement: str) -> str:
     """A plaster for `FOO`, rewriting its upstream symbol to `replacement`."""
     return (
         'substitutions:\n'
-        '  - description: Rewrite the thing brave owns\n'
+        '  - description: Rewrite the thing crux owns\n'
         '    regex:\n'
         '      re_pattern: ChromeThing\n'
         f'      replace: {replacement}\n'
@@ -89,15 +89,15 @@ def _raw_patch(*, index: str, change: str, context: str) -> str:
 
 
 def _package_json(*, version: str = '1.0.0', tag: str) -> str:
-    """A `package.json` with brave's `version` and the Chromium `tag`.
+    """A `package.json` with crux's `version` and the Chromium `tag`.
 
     The two are far enough apart for git to merge changes to them separately.
     """
     return (
         '{\n'
-        '  "name": "brave-core",\n'
+        '  "name": "crux-core",\n'
         f'  "version": "{version}",\n'
-        '  "description": "Brave browser",\n'
+        '  "description": "Crux browser",\n'
         '  "main": "index.js",\n'
         '  "type": "module",\n'
         '  "config": {\n'
@@ -115,19 +115,19 @@ def _package_json(*, version: str = '1.0.0', tag: str) -> str:
     )
 
 
-def _pinslist(*, timestamp: int, root: str = 'BraveRootCA') -> str:
+def _pinslist(*, timestamp: int, root: str = 'CruxRootCA') -> str:
     """A pinslist file stamped with `timestamp`, listing the `root` CA.
 
     The root is far enough from the timestamp for git to merge changes to the
     two separately.
     """
     return (
-        'constexpr std::string_view kBraveCerts = R"brave_certs(\n'
+        'constexpr std::string_view kCruxCerts = R"crux_certs(\n'
         f'# Last updated: stamped at {timestamp}\n'
         'PinsListTimestamp\n'
         f'{timestamp}\n'
         '\n'
-        '# =====BEGIN BRAVE ROOTS ASC=====\n'
+        '# =====BEGIN CRUX ROOTS ASC=====\n'
         '#From https://example.com/repository/\n'
         '#\n'
         '#\n'
@@ -135,7 +135,7 @@ def _pinslist(*, timestamp: int, root: str = 'BraveRootCA') -> str:
         '-----BEGIN CERTIFICATE-----\n'
         'MIIDQTCCAimgAwIBAgITBmyfz5m/jAo54vB4ikPmljZbyjANBgkqhkiG9w0BAQsF\n'
         '-----END CERTIFICATE-----\n'
-        ')brave_certs";\n'
+        ')crux_certs";\n'
     )
 
 
@@ -204,11 +204,11 @@ class ChangedLinesTest(unittest.TestCase):
             conflict_resolution._changed_lines(
                 _raw_patch(
                     index='1111111..2222222',
-                    change='BraveThing',
+                    change='CruxThing',
                     context='// context',
                 )
             ),
-            ['-  ChromeThing thing;', '+  BraveThing thing;'],
+            ['-  ChromeThing thing;', '+  CruxThing thing;'],
         )
 
     def test_covers_every_file_in_the_patch(self):
@@ -228,10 +228,10 @@ class ChangedLinesTest(unittest.TestCase):
     def test_is_blind_to_context_and_index_changes(self):
         self.assertEqual(
             conflict_resolution._changed_lines(
-                _raw_patch(index='1..2', change='Brave', context='// old')
+                _raw_patch(index='1..2', change='Crux', context='// old')
             ),
             conflict_resolution._changed_lines(
-                _raw_patch(index='3..4', change='Brave', context='// new')
+                _raw_patch(index='3..4', change='Crux', context='// new')
             ),
         )
 
@@ -295,7 +295,7 @@ class VersionBumpChoiceTest(unittest.TestCase):
 
 
 class _RebaseStopTestCase(unittest.TestCase):
-    """Builds brave histories that stop a rebase on a conflict."""
+    """Builds crux histories that stop a rebase on a conflict."""
 
     def setUp(self):
         self.repo = FakeChromiumRepo()
@@ -305,23 +305,23 @@ class _RebaseStopTestCase(unittest.TestCase):
         # is this test's own.
         plaster.Repositories._instance = None
         self.addCleanup(setattr, plaster.Repositories, '_instance', None)
-        # The tests run from `tools/cr` in the fake brave repo, which git
+        # The tests run from `tools/cr` in the fake crux repo, which git
         # removes when checking out a branch without any file under it.
         self.commit({'tools/cr/.keep': ''}, 'Keep tools/cr')
 
     def git(self, *args: str) -> str:
-        """Runs a git command in the fake brave repo."""
+        """Runs a git command in the fake crux repo."""
         # pylint: disable=protected-access
-        return self.repo._run_git_command(list(args), self.repo.brave)
+        return self.repo._run_git_command(list(args), self.repo.crux)
 
     def commit(self, files: dict[str, str | None], subject: str) -> str:
-        """Commits `files` to brave, where None deletes a file."""
+        """Commits `files` to crux, where None deletes a file."""
         for path, contents in files.items():
             if contents is None:
-                self.repo.delete_file(path, self.repo.brave)
+                self.repo.delete_file(path, self.repo.crux)
             else:
-                self.repo.write_and_stage_file(path, contents, self.repo.brave)
-        return self.repo.commit(subject, self.repo.brave)
+                self.repo.write_and_stage_file(path, contents, self.repo.crux)
+        return self.repo.commit(subject, self.repo.crux)
 
     def stop_rebase(
         self,
@@ -350,11 +350,11 @@ class _RebaseStopTestCase(unittest.TestCase):
         return step
 
     def read(self, path: str) -> str:
-        """The working tree contents of a brave file."""
-        return (self.repo.brave / path).read_bytes().decode('utf-8')
+        """The working tree contents of a crux file."""
+        return (self.repo.crux / path).read_bytes().decode('utf-8')
 
     def conflicted(self) -> list[str]:
-        """The brave files still conflicted in the index."""
+        """The crux files still conflicted in the index."""
         return self.git('diff', '--name-only', '--diff-filter=U').splitlines()
 
 
@@ -408,19 +408,19 @@ class ResolveTest(_RebaseStopTestCase):
             ancestor={
                 'a.txt': 'ancestor\n',
                 RAW_PATCH: _raw_patch(
-                    index='1..2', change='BraveThing', context='// ancestor'
+                    index='1..2', change='CruxThing', context='// ancestor'
                 ),
             },
             base={
                 'a.txt': 'base\n',
                 RAW_PATCH: _raw_patch(
-                    index='3..4', change='BraveThing', context='// base'
+                    index='3..4', change='CruxThing', context='// base'
                 ),
             },
             commit={
                 'a.txt': 'commit\n',
                 RAW_PATCH: _raw_patch(
-                    index='5..6', change='BraveThing', context='// commit'
+                    index='5..6', change='CruxThing', context='// commit'
                 ),
             },
         )
@@ -448,14 +448,14 @@ class PlasterRuleTest(_RebaseStopTestCase):
             self.repo.chromium,
         )
         self.repo.commit('Add foo.cc', self.repo.chromium)
-        # Patches are only regenerated against a checkout on brave's version.
+        # Patches are only regenerated against a checkout on crux's version.
         self.repo.add_tag(CHROMIUM_VERSION)
-        self.repo.update_brave_version(CHROMIUM_VERSION)
+        self.repo.update_crux_version(CHROMIUM_VERSION)
 
     def plastered(self, replacement: str) -> dict[str, str]:
         """The plaster rewriting `FOO` to `replacement`, and its patch."""
         self.repo.write_file(
-            FOO_PLASTER, _plaster_body(replacement), self.repo.brave
+            FOO_PLASTER, _plaster_body(replacement), self.repo.crux
         )
         plaster.PlasterFile(plaster.PLASTER_FILES_PATH / f'{FOO}.yaml').apply()
         return {
@@ -464,8 +464,8 @@ class PlasterRuleTest(_RebaseStopTestCase):
         }
 
     def test_regenerates_the_patch(self):
-        ancestor = self.plastered('BraveThing')
-        commit = self.plastered('BraveOtherThing')
+        ancestor = self.plastered('CruxThing')
+        commit = self.plastered('CruxOtherThing')
         # The base's patch only differs in the blob hashes it records.
         base = {FOO_PATCH: ancestor[FOO_PATCH].replace('index ', 'index 0')}
         step = self.stop_rebase(ancestor=ancestor, base=base, commit=commit)
@@ -478,8 +478,8 @@ class PlasterRuleTest(_RebaseStopTestCase):
         self.assertEqual(self.read(FOO_PATCH), commit[FOO_PATCH])
 
     def test_takes_the_commit_patch_when_chromium_is_on_another_version(self):
-        ancestor = self.plastered('BraveThing')
-        commit = self.plastered('BraveOtherThing')
+        ancestor = self.plastered('CruxThing')
+        commit = self.plastered('CruxOtherThing')
         # The base's patch only differs in the blob hashes it records.
         base = {FOO_PATCH: ancestor[FOO_PATCH].replace('index ', 'index 0')}
         step = self.stop_rebase(ancestor=ancestor, base=base, commit=commit)
@@ -507,11 +507,11 @@ class PlasterRuleTest(_RebaseStopTestCase):
     def test_leaves_the_patch_the_base_changed_on_another_version(self):
         """The base's plaster change shows in its patch's lines, so the
         commit's patch would drop it."""
-        ancestor = self.plastered('BraveThing')
-        commit = self.plastered('BraveOtherThing')
+        ancestor = self.plastered('CruxThing')
+        commit = self.plastered('CruxOtherThing')
         base = {
             FOO_PATCH: ancestor[FOO_PATCH].replace(
-                'BraveThing', 'BraveBaseThing'
+                'CruxThing', 'CruxBaseThing'
             )
         }
         step = self.stop_rebase(ancestor=ancestor, base=base, commit=commit)
@@ -524,9 +524,9 @@ class PlasterRuleTest(_RebaseStopTestCase):
         self.assertEqual(self.read(FOO_PATCH), conflicted_patch)
 
     def test_leaves_the_patch_when_its_plaster_is_conflicted_too(self):
-        ancestor = self.plastered('BraveThing')
-        base = self.plastered('BraveBaseThing')
-        commit = self.plastered('BraveOtherThing')
+        ancestor = self.plastered('CruxThing')
+        base = self.plastered('CruxBaseThing')
+        commit = self.plastered('CruxOtherThing')
         step = self.stop_rebase(ancestor=ancestor, base=base, commit=commit)
         self.assertEqual(step.paths, (FOO_PATCH, FOO_PLASTER))
 
@@ -536,10 +536,10 @@ class PlasterRuleTest(_RebaseStopTestCase):
         """The base only changed the patch's context here, but with Chromium on
         the version rebased so far, a patch with a plaster is only ever
         regenerated, never taken from the commit."""
-        ancestor = self.plastered('BraveThing')
+        ancestor = self.plastered('CruxThing')
         commit = {
             # Nothing in the source matches this plaster anymore.
-            FOO_PLASTER: _plaster_body('BraveThing').replace(
+            FOO_PLASTER: _plaster_body('CruxThing').replace(
                 'ChromeThing', 'MissingThing'
             ),
             FOO_PATCH: ancestor[FOO_PATCH].replace('index ', 'index 1'),
@@ -734,17 +734,17 @@ class ContextOnlyPatchRuleTest(_RebaseStopTestCase):
 
     def test_takes_the_commit_version(self):
         commit_patch = _raw_patch(
-            index='5..6', change='BraveThing', context='// for the commit'
+            index='5..6', change='CruxThing', context='// for the commit'
         )
         step = self.stop_rebase(
             ancestor={
                 RAW_PATCH: _raw_patch(
-                    index='1..2', change='BraveThing', context='// ancestor'
+                    index='1..2', change='CruxThing', context='// ancestor'
                 )
             },
             base={
                 RAW_PATCH: _raw_patch(
-                    index='3..4', change='BraveThing', context='// for the base'
+                    index='3..4', change='CruxThing', context='// for the base'
                 )
             },
             commit={RAW_PATCH: commit_patch},
@@ -762,7 +762,7 @@ class ContextOnlyPatchRuleTest(_RebaseStopTestCase):
         step = self.stop_rebase(
             ancestor={
                 RAW_PATCH: _raw_patch(
-                    index='1..2', change='BraveThing', context='// ancestor'
+                    index='1..2', change='CruxThing', context='// ancestor'
                 )
             },
             base={
@@ -772,7 +772,7 @@ class ContextOnlyPatchRuleTest(_RebaseStopTestCase):
             },
             commit={
                 RAW_PATCH: _raw_patch(
-                    index='5..6', change='BraveThing', context='// commit'
+                    index='5..6', change='CruxThing', context='// commit'
                 )
             },
         )
@@ -784,12 +784,12 @@ class ContextOnlyPatchRuleTest(_RebaseStopTestCase):
             ancestor={'a.txt': 'ancestor\n'},
             base={
                 RAW_PATCH: _raw_patch(
-                    index='3..4', change='BraveThing', context='// for the base'
+                    index='3..4', change='CruxThing', context='// for the base'
                 )
             },
             commit={
                 RAW_PATCH: _raw_patch(
-                    index='5..6', change='BraveThing', context='// commit'
+                    index='5..6', change='CruxThing', context='// commit'
                 )
             },
         )
@@ -864,7 +864,7 @@ class CrBranchRebaseTest(_RebaseStopTestCase):
                 from_ref=fork, to_ref=DEFAULT_BRANCH, squash_minor_bumps=True
             )
 
-        self.assertFalse(repository.brave.is_rebase_in_progress())
+        self.assertFalse(repository.crux.is_rebase_in_progress())
         self.assertEqual(
             self.git(
                 'log', '--reverse', '--format=%s', f'{DEFAULT_BRANCH}..HEAD'

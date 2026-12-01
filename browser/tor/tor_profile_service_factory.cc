@@ -3,18 +3,18 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/tor/tor_profile_service_factory.h"
+#include "crux/browser/tor/tor_profile_service_factory.h"
 
 #include <memory>
 
 #include "base/no_destructor.h"
-#include "brave/browser/brave_browser_process.h"
-#include "brave/browser/tor/util.h"
-#include "brave/components/tor/brave_tor_client_updater.h"
-#include "brave/components/tor/brave_tor_pluggable_transport_updater.h"
-#include "brave/components/tor/pref_names.h"
-#include "brave/components/tor/tor_profile_service_impl.h"
-#include "brave/components/tor/tor_utils.h"
+#include "crux/browser/crux_browser_process.h"
+#include "crux/browser/tor/util.h"
+#include "crux/components/tor/crux_tor_client_updater.h"
+#include "crux/components/tor/crux_tor_pluggable_transport_updater.h"
+#include "crux/components/tor/pref_names.h"
+#include "crux/components/tor/tor_profile_service_impl.h"
+#include "crux/components/tor/tor_utils.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile.h"
 #include "components/keyed_service/content/browser_context_dependency_manager.h"
@@ -117,13 +117,13 @@ TorProfileServiceFactory::~TorProfileServiceFactory() = default;
 std::unique_ptr<KeyedService>
 TorProfileServiceFactory::BuildServiceInstanceForBrowserContext(
     content::BrowserContext* context) const {
-  tor::BraveTorClientUpdater* tor_client_updater = nullptr;
-  tor::BraveTorPluggableTransportUpdater* tor_pluggable_transport_updater =
+  tor::CruxTorClientUpdater* tor_client_updater = nullptr;
+  tor::CruxTorPluggableTransportUpdater* tor_pluggable_transport_updater =
       nullptr;
-  if (g_brave_browser_process) {
-    tor_client_updater = g_brave_browser_process->tor_client_updater();
+  if (g_crux_browser_process) {
+    tor_client_updater = g_crux_browser_process->tor_client_updater();
     tor_pluggable_transport_updater =
-        g_brave_browser_process->tor_pluggable_transport_updater();
+        g_crux_browser_process->tor_pluggable_transport_updater();
   }
   return std::make_unique<tor::TorProfileServiceImpl>(
       Profile::FromBrowserContext(context)

@@ -2,7 +2,7 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Finds upstream GRD/GRDP files whose strings Brave would rebrand but that
+"""Finds upstream GRD/GRDP files whose strings Crux would rebrand but that
 are not in the localization mapping."""
 
 import posixpath
@@ -15,7 +15,7 @@ from lib.l10n.grd_string_replacements import (
     fixup_replacements,
 )
 
-# Directories whose strings are not part of any Brave build.
+# Directories whose strings are not part of any Crux build.
 EXCLUDED_PREFIXES = (
     'ios/',
     'ash/',
@@ -43,11 +43,11 @@ ALLOWLIST = {
     'chrome/app/chromeos_strings.grdp': (
         'ChromeOS only; excluded in l10nUtil.ts'
     ),
-    'chrome/app/brave_strings.grd': 'Brave-owned file',
-    'chrome/app/brave_origin_strings.grd': 'Brave-owned file',
-    'chrome/app/settings_brave_strings.grdp': 'Brave-owned file',
-    'components/components_brave_strings.grd': 'Brave-owned file',
-    'components/components_brave_origin_strings.grd': 'Brave-owned file',
+    'chrome/app/crux_strings.grd': 'Crux-owned file',
+    'chrome/app/crux_origin_strings.grd': 'Crux-owned file',
+    'chrome/app/settings_crux_strings.grdp': 'Crux-owned file',
+    'components/components_crux_strings.grd': 'Crux-owned file',
+    'components/components_crux_origin_strings.grd': 'Crux-owned file',
     'chrome/credential_provider/gaiacp/gaia_resources.grd': (
         'Windows Google Credential Provider, not shipped'
     ),

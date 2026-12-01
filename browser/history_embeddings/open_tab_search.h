@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_HISTORY_EMBEDDINGS_OPEN_TAB_SEARCH_H_
-#define BRAVE_BROWSER_HISTORY_EMBEDDINGS_OPEN_TAB_SEARCH_H_
+#ifndef CRUX_BROWSER_HISTORY_EMBEDDINGS_OPEN_TAB_SEARCH_H_
+#define CRUX_BROWSER_HISTORY_EMBEDDINGS_OPEN_TAB_SEARCH_H_
 
 #include <cstdint>
 #include <string>
@@ -65,4 +65,4 @@ void SearchOpenTabsByContent(
 
 }  // namespace history_embeddings
 
-#endif  // BRAVE_BROWSER_HISTORY_EMBEDDINGS_OPEN_TAB_SEARCH_H_
+#endif  // CRUX_BROWSER_HISTORY_EMBEDDINGS_OPEN_TAB_SEARCH_H_

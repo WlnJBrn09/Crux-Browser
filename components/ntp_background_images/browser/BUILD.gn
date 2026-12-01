@@ -3,8 +3,8 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at http://mozilla.org/MPL/2.0/.
 
-import("//brave/components/brave_ads/buildflags/buildflags.gni")
-import("//brave/components/ntp_background_images/buildflags/buildflags.gni")
+import("//crux/components/crux_ads/buildflags/buildflags.gni")
+import("//crux/components/ntp_background_images/buildflags/buildflags.gni")
 import("//build/config/features.gni")
 
 static_library("browser") {
@@ -63,15 +63,15 @@ static_library("browser") {
 
   deps = [
     "//base",
-    "//brave/components/brave_ads/buildflags",
-    "//brave/components/brave_ads/core/browser/service",
-    "//brave/components/brave_component_updater/browser:public",
-    "//brave/components/brave_rewards/core",
-    "//brave/components/constants",
-    "//brave/components/ntp_background_images/buildflags",
-    "//brave/components/ntp_background_images/common",
-    "//brave/components/p3a_utils",
-    "//brave/components/time_period_storage",
+    "//crux/components/crux_ads/buildflags",
+    "//crux/components/crux_ads/core/browser/service",
+    "//crux/components/crux_component_updater/browser:public",
+    "//crux/components/crux_rewards/core",
+    "//crux/components/constants",
+    "//crux/components/ntp_background_images/buildflags",
+    "//crux/components/ntp_background_images/common",
+    "//crux/components/p3a_utils",
+    "//crux/components/time_period_storage",
     "//components/content_settings/core/browser",
     "//components/content_settings/core/common",
     "//components/crx_file",
@@ -86,13 +86,13 @@ static_library("browser") {
   ]
 
   public_deps = [
-    "//brave/components/ntp_background_images/browser/mojom",
+    "//crux/components/ntp_background_images/browser/mojom",
     "//components/component_updater",
     "//crypto",
   ]
 
   if (is_ios) {
-    deps += [ "//brave/extensions:common" ]
+    deps += [ "//crux/extensions:common" ]
   } else {
     deps += [
       "//content/public/browser",
@@ -101,7 +101,7 @@ static_library("browser") {
     ]
   }
 
-  if (enable_brave_ads) {
+  if (enable_crux_ads) {
     sources += [
       "ntp_p3a_util.cc",
       "ntp_p3a_util.h",
@@ -109,21 +109,21 @@ static_library("browser") {
       "wallpapers/ntp_new_tab_takeover_wallpaper_provider.h",
     ]
 
-    deps += [ "//brave/components/brave_ads/core" ]
+    deps += [ "//crux/components/crux_ads/core" ]
 
     if (!is_ios) {
-      deps += [ "//brave/components/brave_ads/browser" ]
+      deps += [ "//crux/components/crux_ads/browser" ]
     }
   }
 
   if (enable_custom_background) {
     sources += [
-      "brave_ntp_custom_background_service.cc",
-      "brave_ntp_custom_background_service.h",
+      "crux_ntp_custom_background_service.cc",
+      "crux_ntp_custom_background_service.h",
       "ntp_custom_images_source.cc",
       "ntp_custom_images_source.h",
-      "wallpapers/ntp_brave_background_wallpaper_provider.cc",
-      "wallpapers/ntp_brave_background_wallpaper_provider.h",
+      "wallpapers/ntp_crux_background_wallpaper_provider.cc",
+      "wallpapers/ntp_crux_background_wallpaper_provider.h",
       "wallpapers/ntp_custom_background_delegate.h",
       "wallpapers/ntp_gradient_wallpaper_provider.cc",
       "wallpapers/ntp_gradient_wallpaper_provider.h",
@@ -143,7 +143,7 @@ source_set("test_support") {
   deps = [
     ":browser",
     "//base",
-    "//brave/components/brave_ads/core/mojom",
+    "//crux/components/crux_ads/core/mojom",
     "//testing/gmock",
   ]
 
@@ -182,7 +182,7 @@ source_set("unit_tests") {
     sources += [ "ntp_background_images_source_unittest.cc" ]
   }
 
-  if (enable_brave_ads) {
+  if (enable_crux_ads) {
     sources += [
       "sponsored_content/new_tab_takeover/dynamic/ntp_dynamic_new_tab_takeover_ad_event_handler_unittest.cc",
       "view_counter_service_unittest.cc",
@@ -192,7 +192,7 @@ source_set("unit_tests") {
 
   if (enable_custom_background) {
     sources += [
-      "wallpapers/ntp_brave_background_wallpaper_provider_unittest.cc",
+      "wallpapers/ntp_crux_background_wallpaper_provider_unittest.cc",
       "wallpapers/ntp_gradient_wallpaper_provider_unittest.cc",
       "wallpapers/ntp_solid_color_wallpaper_provider_unittest.cc",
       "wallpapers/ntp_use_your_own_wallpaper_provider_unittest.cc",
@@ -205,11 +205,11 @@ source_set("unit_tests") {
     ":test_support",
     "//base",
     "//base/test:test_support",
-    "//brave/components/brave_ads/buildflags",
-    "//brave/components/brave_component_updater/browser:test_support",
-    "//brave/components/brave_rewards/core",
-    "//brave/components/ntp_background_images/buildflags",
-    "//brave/components/ntp_background_images/common",
+    "//crux/components/crux_ads/buildflags",
+    "//crux/components/crux_component_updater/browser:test_support",
+    "//crux/components/crux_rewards/core",
+    "//crux/components/ntp_background_images/buildflags",
+    "//crux/components/ntp_background_images/common",
     "//components/component_updater:test_support",
     "//components/country_codes",
     "//components/crx_file",
@@ -226,10 +226,10 @@ source_set("unit_tests") {
     deps += [ "//content/test:test_support" ]
   }
 
-  if (enable_brave_ads) {
+  if (enable_crux_ads) {
     deps += [
-      "//brave/components/brave_ads/core",
-      "//brave/components/brave_ads/core/browser/service:test_support",
+      "//crux/components/crux_ads/core",
+      "//crux/components/crux_ads/core/browser/service:test_support",
       "//components/content_settings/core/browser",
     ]
   }

@@ -217,7 +217,7 @@ class TriggerTest(unittest.TestCase):
         """Windows jobs escape every quote; other jobs keep the JSON as-is."""
         win_infix = (
             'https://ci.brave.com/view/toolchains/job/'
-            'brave-browser-rust-toolchain-aux-build-windows-x64/'
+            'crux-browser-rust-toolchain-aux-build-windows-x64/'
         )
         # The hermetic Windows toolchain job's own naming: `windows` leads the
         # job name rather than appearing as an infix.
@@ -227,7 +227,7 @@ class TriggerTest(unittest.TestCase):
         )
         linux = (
             'https://ci.brave.com/view/toolchains/job/'
-            'brave-browser-rust-toolchain-aux-build-linux-x64/'
+            'crux-browser-rust-toolchain-aux-build-linux-x64/'
         )
         session = self._make_session()
         with patch('ci.jenkins.requests.Session', return_value=session):
@@ -855,7 +855,7 @@ class FailedBuildsTest(unittest.TestCase):
         self.assertEqual(tests.tests[0].details, 'Expected 1')
 
     def test_history_names_the_last_run_that_reported_the_test(self):
-        def revisions(brave_core):
+        def revisions(crux_core):
             return [
                 None,
                 {
@@ -864,7 +864,7 @@ class FailedBuildsTest(unittest.TestCase):
                 },
                 {
                     'remoteUrls': ['git@github.com:brave/brave-core.git'],
-                    'lastBuiltRevision': {'SHA1': brave_core * 40},
+                    'lastBuiltRevision': {'SHA1': crux_core * 40},
                 },
             ]
 

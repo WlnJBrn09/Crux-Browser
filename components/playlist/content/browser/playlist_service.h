@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_SERVICE_H_
-#define BRAVE_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_SERVICE_H_
+#ifndef CRUX_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_SERVICE_H_
+#define CRUX_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_SERVICE_H_
 
 #include <memory>
 #include <optional>
@@ -17,12 +17,12 @@
 #include "base/memory/weak_ptr.h"
 #include "base/time/time.h"
 #include "base/values.h"
-#include "brave/components/playlist/content/browser/playlist_media_file_download_manager.h"
-#include "brave/components/playlist/content/browser/playlist_p3a.h"
-#include "brave/components/playlist/content/browser/playlist_streaming.h"
-#include "brave/components/playlist/content/browser/playlist_thumbnail_downloader.h"
-#include "brave/components/playlist/core/common/buildflags/buildflags.h"
-#include "brave/components/playlist/core/common/mojom/playlist.mojom.h"
+#include "crux/components/playlist/content/browser/playlist_media_file_download_manager.h"
+#include "crux/components/playlist/content/browser/playlist_p3a.h"
+#include "crux/components/playlist/content/browser/playlist_streaming.h"
+#include "crux/components/playlist/content/browser/playlist_thumbnail_downloader.h"
+#include "crux/components/playlist/core/common/buildflags/buildflags.h"
+#include "crux/components/playlist/core/common/mojom/playlist.mojom.h"
 #include "components/keyed_service/core/keyed_service.h"
 #include "components/prefs/pref_member.h"
 #include "mojo/public/cpp/bindings/remote_set.h"
@@ -399,4 +399,4 @@ class PlaylistService : public KeyedService,
 
 }  // namespace playlist
 
-#endif  // BRAVE_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_SERVICE_H_
+#endif  // CRUX_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_SERVICE_H_

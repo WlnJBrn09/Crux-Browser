@@ -8,7 +8,7 @@ into a shared library ast-grep loads at runtime.
 ## Run
 
 ```sh
-brave/third_party/ast-grep/build_ast_grep.py
+crux/third_party/ast-grep/build_ast_grep.py
 ```
 
 Useful flags: `--clean` (wipe source and build dirs, start fresh), `-j N`,

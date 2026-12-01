@@ -67,7 +67,7 @@ for (;;) {
   NonBlockingDelay(base::Milliseconds(10));
   if (content::EvalJs(web_contents, "!!document.getElementById('foo')",
                       content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                      ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                      ISOLATED_WORLD_ID_CRUX_INTERNAL)
           .ExtractBool()) {
     break;
   }
@@ -83,13 +83,13 @@ for (;;) {
 
 ## Use Isolated Worlds for Test Code
 
-When evaluating JavaScript in tests, use `ISOLATED_WORLD_ID_BRAVE_INTERNAL` to
+When evaluating JavaScript in tests, use `ISOLATED_WORLD_ID_CRUX_INTERNAL` to
 avoid interfering with page scripts:
 
 ```cpp
 content::EvalJs(web_contents, "document.getElementById('foo')",
                 content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                ISOLATED_WORLD_ID_CRUX_INTERNAL)
 ```
 
 ---
@@ -105,21 +105,21 @@ content::EvalJs(web_contents, "document.getElementById('foo')",
 ```cpp
 // ❌ WRONG - WaitForSolanaProviderBinding only waits for mojo, not JS
 WaitForSolanaProviderBinding();
-// window.braveSolana.on might not be ready yet!
+// window.cruxSolana.on might not be ready yet!
 
 // ✅ CORRECT - Manual polling for JS API readiness
 const base::TimeTicks deadline = base::TimeTicks::Now() + base::Seconds(5);
 for (;;) {
   NonBlockingDelay(base::Milliseconds(10));
   if (content::EvalJs(web_contents,
-                      "typeof window.braveSolana?.on === 'function'",
+                      "typeof window.cruxSolana?.on === 'function'",
                       content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                      ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                      ISOLATED_WORLD_ID_CRUX_INTERNAL)
           .ExtractBool()) {
     break;
   }
   if (base::TimeTicks::Now() >= deadline) {
-    FAIL() << "Timeout waiting for braveSolana.on";
+    FAIL() << "Timeout waiting for cruxSolana.on";
   }
 }
 ```

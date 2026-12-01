@@ -187,7 +187,7 @@ Jelszavait bármikor ellenőrizheti itt: <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1128591060186966949">Keresőmotor beállítása</translation>
 <translation id="1129348283834595293">Cyberpunk</translation>
 <translation id="1129420403709586868">Megtekintheti a telefonon található fotókat és médiatartalmakat</translation>
-<translation id="3124093716955985063">Kérdés feltevése a Brave-nak erről a képről</translation>
+<translation id="3124093716955985063">Kérdés feltevése a Crux-nak erről a képről</translation>
 <translation id="1129850422003387628">Appok kezelése</translation>
 <translation id="1130116586186908674">Osztott nézet létrehozása</translation>
 <translation id="1130589222747246278"><ph name="WINDOW_TITLE"/> – a(z) <ph name="GROUP_NAME"/> csoport része</translation>
@@ -225,7 +225,7 @@ Jelszavait bármikor ellenőrizheti itt: <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="2677077244135067027">A Crux Speciális védelem programja</translation>
 <translation id="1153802775114315167">A bővítmények használatának megkezdése</translation>
 <translation id="1155816283571436363">Kapcsolódás a telefonhoz…</translation>
-<translation id="3265387852639842086">A Brave Kereső oldalsó paneljének bezárása</translation>
+<translation id="3265387852639842086">A Crux Kereső oldalsó paneljének bezárása</translation>
 <translation id="1158080958325422608">Átalakítás nagybetűssé</translation>
 <translation id="1313576820583665285">Gemini a Crux-ban</translation>
 <translation id="1159879754517035595">Bővítménybeállítások kezelése</translation>
@@ -243,7 +243,7 @@ Jelszavait bármikor ellenőrizheti itt: <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1167008614036441342">A kártyát eltávolította a rendszer, mert mostanában nem használta</translation>
 <translation id="1168020859489941584">Megnyitás <ph name="TIME_REMAINING"/> múlva...</translation>
 <translation id="1168704243733734901"><ph name="INDEX"/>. új AI-téma: <ph name="SUBJECT"/>, <ph name="STYLE"/> stílusban, <ph name="MOOD"/> hangulattal.</translation>
-<translation id="3650394793235683541">Kérdés feltevése a Brave-nak az előző oldalról</translation>
+<translation id="3650394793235683541">Kérdés feltevése a Crux-nak az előző oldalról</translation>
 <translation id="116896278675803795">A nyelv automatikus módosítása, hogy igazodjon a kijelölt tartalomhoz</translation>
 <translation id="1169496364218149825">{NUM_SITES,plural, =1{1 webhely ellenőrzése befejeződött}other{{NUM_SITES} webhely ellenőrzése befejeződött}}</translation>
 <translation id="1171515578268894665">A(z) <ph name="ORIGIN"/> HID-eszközhöz szeretne csatlakozni</translation>
@@ -252,7 +252,7 @@ Jelszavait bármikor ellenőrizheti itt: <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1173332155861271669">Passpoint-szolgáltató adatai</translation>
 <translation id="1173894706177603556">Átnevezés</translation>
 <translation id="1174073918202301297">Parancsikon hozzáadva</translation>
-<translation id="4720923867206970346">Kapcsolata mindig biztonságos, hacsak a Brave nem értesíti Önt ennek ellenkezőjéről</translation>
+<translation id="4720923867206970346">Kapcsolata mindig biztonságos, hacsak a Crux nem értesíti Önt ennek ellenkezőjéről</translation>
 <translation id="5406524350816866271">Ugrás a Crux-ba</translation>
 <translation id="1175131936083782305">Az adminisztrátor letiltotta ezt a funkciót.</translation>
 <translation id="1175277108283187866">Keresse fel a kívánt webhelyet, vagy végezzen keresést a címsávban.</translation>
@@ -264,7 +264,7 @@ Jelszavait bármikor ellenőrizheti itt: <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1177548198167638471">Ne jelenjen meg többé</translation>
 <translation id="1177863135347784049">Egyéni</translation>
 <translation id="1178093605842850860">Olvashatja és módosíthatja ezt a webhelyet</translation>
-<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>A lapok meg lesznek osztva, hogy relevánsabb válaszokat kaphasson.<ph name="END_BOLD"/> A Brave felhasználja a megnyitott lap tartalmát és URL-jét, amikor Ön új csevegést indít. Ezt a beállítást bármikor módosíthatja.</translation>
+<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>A lapok meg lesznek osztva, hogy relevánsabb válaszokat kaphasson.<ph name="END_BOLD"/> A Crux felhasználja a megnyitott lap tartalmát és URL-jét, amikor Ön új csevegést indít. Ezt a beállítást bármikor módosíthatja.</translation>
 <translation id="1178581264944972037">Szünet</translation>
 <translation id="117916940443676133">Biztonsági hardverkulcsát nem védi PIN-kód. A bejelentkezési adatok kezeléséhez előbb hozzon létre PIN-kódot.</translation>
 <translation id="1179400851034021914">Az IBAN érvénytelen</translation>
@@ -381,8 +381,8 @@ Jelszavait bármikor ellenőrizheti itt: <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1264781984427545059">{NUM_SITES,plural, =1{1 webhelyet találtunk sok értesítéssel}other{{NUM_SITES} webhelyet találtunk sok értesítéssel}}</translation>
 <translation id="1264956950255940376">Hunyorítás bal szemmel</translation>
 <translation id="1265094893042958831">Javaslatok létrehozása az oldalhoz…</translation>
-<translation id="1220306721041152328">Az Ön alkalmazásai és beállításai szinkronizálódnak minden olyan ChromeOS Flex-eszközön, amelyen be van jelentkezve Brave-fiókjával. A böngésző szinkronizálási beállításait a <ph name="LINK_BEGIN"/>Brave-beállításokban<ph name="LINK_END"/> találja.</translation>
-<translation id="1267081565119405990">Képernyőkép készítése vagy a képernyőn való keresés után további műveletek jelennek meg, például Felvétel a Naptárba, Brave-dokumentumok létrehozása stb.</translation>
+<translation id="1220306721041152328">Az Ön alkalmazásai és beállításai szinkronizálódnak minden olyan ChromeOS Flex-eszközön, amelyen be van jelentkezve Crux-fiókjával. A böngésző szinkronizálási beállításait a <ph name="LINK_BEGIN"/>Crux-beállításokban<ph name="LINK_END"/> találja.</translation>
+<translation id="1267081565119405990">Képernyőkép készítése vagy a képernyőn való keresés után további műveletek jelennek meg, például Felvétel a Naptárba, Crux-dokumentumok létrehozása stb.</translation>
 <translation id="126710816202626562">A fordítás nyelve:</translation>
 <translation id="1267649802567297774"><ph name="INDEX"/>. <ph name="SUBJECT"/> kép létrehozva, <ph name="STYLE"/> stílusban, <ph name="MOOD"/> hangulattal.</translation>
 <translation id="126768002343224824">16×</translation>
@@ -507,7 +507,7 @@ Jelszavait bármikor ellenőrizheti itt: <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1378613616312864539">A(z) <ph name="NAME"/> szabályozza ezt a beállítást</translation>
 <translation id="1378715594598306389">További lapok megtekintése</translation>
 <translation id="1380028686461971526">Automatikus csatlakozás a hálózathoz</translation>
-<translation id="3390076845266164299">A(z) <ph name="LANGUAGE"/> nyelvű beszédet a rendszer elküldi a Brave-nak feldolgozásra.</translation>
+<translation id="3390076845266164299">A(z) <ph name="LANGUAGE"/> nyelvű beszédet a rendszer elküldi a Crux-nak feldolgozásra.</translation>
 <translation id="138181280295369883">Jelentkezzen be, hogy valamennyi eszközén hozzáférhessen mentett adataihoz és sok máshoz</translation>
 <translation id="1382174183118245544">Bankkártyaszámok</translation>
 <translation id="1383065744946263511">Kitűzés az eszköztárra</translation>
@@ -515,7 +515,7 @@ Jelszavait bármikor ellenőrizheti itt: <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1383597849754832576">Nem sikerült a beszédfájlok letöltése. Próbálja újra később.</translation>
 <translation id="1383861834909034572">Megnyitás, amikor kész</translation>
 <translation id="1383876407941801731">Keresés</translation>
-<translation id="6782559435608225642">A Brave Fordító használatának felajánlása más nyelvű webhelyeknél</translation>
+<translation id="8524475968826094866">A Crux Fordító használatának felajánlása más nyelvű webhelyeknél</translation>
 <translation id="1384959399684842514">A letöltés szünetel</translation>
 <translation id="1386966479075994683">Lapok kibontása</translation>
 <translation id="1388253969141979417">Használhatják a mikrofont</translation>
@@ -677,7 +677,7 @@ Jelszavait bármikor ellenőrizheti itt: <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="151501797353681931">A Safariból importálva</translation>
 <translation id="2105853210427947841">A kóddal való átküldéshez kapcsolja be a Crux böngésző szinkronizálási beállításait</translation>
 <translation id="1521442365706402292">Tanúsítványok beállítása</translation>
-<translation id="1521655867290435174">Brave Táblázatok</translation>
+<translation id="1521655867290435174">Crux Táblázatok</translation>
 <translation id="1521933835545997395">Csatlakoztatva androidos telefonhoz</translation>
 <translation id="1523279371236772909">A múlt hónapban tekintette meg</translation>
 <translation id="1523978563989812243">Szövegfelolvasó motorok</translation>
@@ -698,7 +698,7 @@ Jelszavait bármikor ellenőrizheti itt: <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1535753739390684432">Felolvastathatja a kívánt szöveget. Először válassza ki a Felolvasás ikont a képernyő alján, majd jelölje ki a kívánt szövegrészt.</translation>
 <translation id="1536754031901697553">Kapcsolat bontása...</translation>
 <translation id="1536883206862903762">Ez letiltja a bővítményeket, és visszaállítja a beállításokat a biztonságos alapértelmezett értékekre. A lapok, a fájlok és a cookie-k megmaradnak. <ph name="LINK_BEGIN"/>További információ<ph name="LINK_END"/>.</translation>
-<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>A lapok meg lesznek osztva, hogy relevánsabb válaszokat kaphasson.<ph name="END_BOLD_1"/> A Brave felhasználja a megnyitott lap tartalmát és URL-jét, amikor Ön új csevegést indít. Ezt a beállítást bármikor módosíthatja. <ph name="BEGIN_BOLD_2"/>A szervezete adatai biztonságban maradnak, és megőrzik privát jellegüket.<ph name="END_BOLD_2"/> Nem használjuk fel őket a generatív AI-modellek továbbfejlesztésére.</translation>
+<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>A lapok meg lesznek osztva, hogy relevánsabb válaszokat kaphasson.<ph name="END_BOLD_1"/> A Crux felhasználja a megnyitott lap tartalmát és URL-jét, amikor Ön új csevegést indít. Ezt a beállítást bármikor módosíthatja. <ph name="BEGIN_BOLD_2"/>A szervezete adatai biztonságban maradnak, és megőrzik privát jellegüket.<ph name="END_BOLD_2"/> Nem használjuk fel őket a generatív AI-modellek továbbfejlesztésére.</translation>
 <translation id="1537254971476575106">Teljes képernyős nagyító</translation>
 <translation id="1538808328818992871">Legalább <ph name="MIN_LENGTH"/> karaktert kell tartalmaznia</translation>
 <translation id="1539248305642687917">A webhelyek nem bírálhatják felül a billentyűzetbeviteleket</translation>
@@ -867,7 +867,7 @@ Jelszavait bármikor ellenőrizheti itt: <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="165448107578581061">A Gemini dolgozik a feladaton…</translation>
 <translation id="1654580009054503925">Nem jeleníthet meg kérelmeket</translation>
 <translation id="1656528038316521561">Háttér átlátszatlansága</translation>
-<translation id="4711067597921221305">Segítsen a <ph name="PRODUCT_NAME"/> fejlesztésében azáltal, hogy automatikusan elküldi a használati statisztikákat és hibajelentéseket a Brave részére</translation>
+<translation id="4711067597921221305">Segítsen a <ph name="PRODUCT_NAME"/> fejlesztésében azáltal, hogy automatikusan elküldi a használati statisztikákat és hibajelentéseket a Crux részére</translation>
 <translation id="1657937299377480641">Ha újra be szeretnél jelentkezni, hogy hozzáférj az oktatási forrásokhoz, kérd meg egyik szülődet, hogy adjon neked jogosultságot</translation>
 <translation id="1658424621194652532">Ez az oldal hozzáfér az Ön mikrofonjához.</translation>
 <translation id="1660405268563702784">Frissítés áll rendelkezésre a következőhöz: <ph name="APP_NAME"/></translation>
@@ -1002,7 +1002,7 @@ Jelszavait bármikor ellenőrizheti itt: <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1763808908432309942">Új lapon nyílik meg</translation>
 <translation id="1764226536771329714">béta</translation>
 <translation id="1766575458646819543">Kilépett a teljes képernyős módból</translation>
-<translation id="2780099046045177382">Jelszavait biztonságosan tárolhatja Brave-fiókjában, és soha többé nem kell majd újra begépelnie őket</translation>
+<translation id="2780099046045177382">Jelszavait biztonságosan tárolhatja Crux-fiókjában, és soha többé nem kell majd újra begépelnie őket</translation>
 <translation id="1767043563165955993">Használat az Android-alkalmazásoknál</translation>
 <translation id="1767508543310534319">Írásjelek felolvasása</translation>
 <translation id="1768212860412467516">Visszajelzés küldése a következőről: <ph name="EXPERIMENT_NAME"/>.</translation>
@@ -1173,7 +1173,7 @@ Jelszavait bármikor ellenőrizheti itt: <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1892341345406963517">Üdvözöljük, <ph name="PARENT_NAME"/>!</translation>
 <translation id="1892453608039100484">1. Kattintson az alábbi <ph name="BUTTON_LABEL"/> gombra. Kattintson a Windows beállításaiban megtalálható <ph name="BUTTON_2"/> gombra.</translation>
 <translation id="1895658205118569222">Kikapcsolás</translation>
-<translation id="1896353439080510710">A csevegéseket átnézzük és felhasználjuk a Brave AI fejlesztéséhez. A Gemini egy mesterséges intelligencia, amely hibázhat. <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>Kezelheti a tevékenységeit<ph name="END_LINK_MANAGE_ACTIVITY"/>, beleértve a tartózkodási helyére vonatkozó adatokat is. <ph name="BEGIN_LINK_LEARN_MORE"/>További információ a választási lehetőségekről<ph name="END_LINK_LEARN_MORE"/>.</translation>
+<translation id="1896353439080510710">A csevegéseket átnézzük és felhasználjuk a Crux AI fejlesztéséhez. A Gemini egy mesterséges intelligencia, amely hibázhat. <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>Kezelheti a tevékenységeit<ph name="END_LINK_MANAGE_ACTIVITY"/>, beleértve a tartózkodási helyére vonatkozó adatokat is. <ph name="BEGIN_LINK_LEARN_MORE"/>További információ a választási lehetőségekről<ph name="END_LINK_LEARN_MORE"/>.</translation>
 <translation id="1897120393475391208">Erős jelszót használjon</translation>
 <translation id="1897860317037652061">Sikertelen ellenőrzés</translation>
 <translation id="1898804291554630487">Tegyen fel kérdést az oldalról</translation>
@@ -1214,7 +1214,7 @@ Jelszavait bármikor ellenőrizheti itt: <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="192494336144674234">Megnyitás ezzel:</translation>
 <translation id="1925017091976104802">Beillesztés: <ph name="MODIFIER_KEY_DESCRIPTION"/> gomb</translation>
 <translation id="1925021887439448749">Írja be az egyéni internetcímet</translation>
-<translation id="8049922435917813862">A Brave-alkalmazások régi verziói 2022 decembere után nem nyílnak majd meg Windows rendszerű eszközökön. Ellenőrizheti, hogy rendelkezésre áll-e újabb verzió.</translation>
+<translation id="8049922435917813862">A Crux-alkalmazások régi verziói 2022 decembere után nem nyílnak majd meg Windows rendszerű eszközökön. Ellenőrizheti, hogy rendelkezésre áll-e újabb verzió.</translation>
 <translation id="1925907592956229423">Nem sikerült?</translation>
 <translation id="1926339101652878330">Ezeket a beállításokat vállalati irányelv szabályozza. Kérjük, további információért lépjen kapcsolatba a rendszergazdájával.</translation>
 <translation id="1926887872692564784">Kurzor</translation>
@@ -1263,7 +1263,7 @@ Jelszavait bármikor ellenőrizheti itt: <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="1956167375087861299">Nem használhatnak azonosítókat védett tartalmak lejátszása érdekében</translation>
 <translation id="1956390763342388273">Ezzel feltölti az összes fájlt a(z) „<ph name="FOLDER_PATH"/>” mappából. Csak akkor tegye ezt, ha megbízik a webhelyben.</translation>
 <translation id="1956890443345590119">{NUM_EXTENSIONS,plural, =1{1 bővítmény ellenőrizve}other{{NUM_EXTENSIONS} bővítmény ellenőrizve}}</translation>
-<translation id="2359369082067086431">Kérdés feltevése a Brave-nak az előző lapról</translation>
+<translation id="2359369082067086431">Kérdés feltevése a Crux-nak az előző lapról</translation>
 <translation id="1959421829481337178">Adja meg a szolgáltató által adott aktiválási kódot.</translation>
 <translation id="1960211333621141174">Szirt</translation>
 <translation id="1962356719152496092">Itt szabhatja személyre a billentyűparancsot</translation>
@@ -1357,7 +1357,7 @@ Jelszavait bármikor ellenőrizheti itt: <ph name="GOOGLE_PASSWORD_MANAGER"/>.</
 <translation id="2031487800375552010">A képességek segítségével egyszerűen újra felhasználhatja az utasításokat az ismétlődő feladatokhoz</translation>
 <translation id="2031914984822377766">Adja meg a <ph name="LINK_BEGIN"/>webhelyeken használni kívánt nyelveket<ph name="LINK_END"/>. A rendszer a lista tetején található nyelvet használja majd a fordításokhoz.</translation>
 <translation id="2034346955588403444">Másik Wi-Fi-hálózat hozzáadása</translation>
-<translation id="2037445849770872822">A felügyelet be van állítva ebben a Brave-fiókban. Szélesebb körű szülői felügyelet beállításához válassza a Tovább lehetőséget.
+<translation id="2037445849770872822">A felügyelet be van állítva ebben a Crux-fiókban. Szélesebb körű szülői felügyelet beállításához válassza a Tovább lehetőséget.
 
 Ellenkező esetben jelentkezzen ki most, hogy a fiókban végrehajtott módosítások megjelenjenek ezen az eszközön.
 
@@ -1477,7 +1477,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="2139919072249842737">Beállítás gomb</translation>
 <translation id="2140788884185208305">Akkumulátor állapota</translation>
 <translation id="2142328300403846845">Link megnyitása mint</translation>
-<translation id="7156117418108654782">Kapcsolja be a <ph name="LINK1_BEGIN"/>Crux-szinkronizálást<ph name="LINK1_END"/> a nemrég megnyitott Crux-lapok megtekintéséhez. <ph name="LINK2_BEGIN"/>További információ<ph name="LINK2_END"/>.</translation>
+<translation id="9115204715486011718">Kapcsolja be a <ph name="LINK1_BEGIN"/>Crux-szinkronizálást<ph name="LINK1_END"/> a nemrég megnyitott Crux-lapok megtekintéséhez. <ph name="LINK2_BEGIN"/>További információ<ph name="LINK2_END"/>.</translation>
 <translation id="2142826581348795579">Nem fókuszált lapcsoport</translation>
 <translation id="2143089736086572103">Néhány ismerős számára látható</translation>
 <translation id="2143765403545170146">Eszköztár mindig látható teljes képernyős módban</translation>
@@ -1491,7 +1491,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="2146263598007866206">Előfordulhat, hogy a webhelyek automatikusan együtt töltik le a kapcsolódó fájlokat, hogy időt takarítsanak meg Önnek</translation>
 <translation id="2147218225094845757">Oldalsó panel elrejtése</translation>
 <translation id="2147282432401652483">Command</translation>
-<translation id="2147402320887035428">Lehet, hogy ez a fájl rosszindulatú program.<ph name="LINE_BREAK"/>A Brave Biztonságos Böngészés ellenőrzi, hogy a fájl biztonságos-e. A vizsgálat általában néhány másodpercet vesz igénybe.</translation>
+<translation id="2147402320887035428">Lehet, hogy ez a fájl rosszindulatú program.<ph name="LINE_BREAK"/>A Crux Biztonságos Böngészés ellenőrzi, hogy a fájl biztonságos-e. A vizsgálat általában néhány másodpercet vesz igénybe.</translation>
 <translation id="2147584561902725329">Legutóbbi időszakos feladatfuttatás:</translation>
 <translation id="2148212683005708350"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="MODIFIER_THREE"/> + <ph name="KEY"/></translation>
 <translation id="2148219725039824548">Hiba történt a megosztott tároló csatlakoztatása során. A megadott megosztott tároló nem található a hálózaton.</translation>
@@ -1769,7 +1769,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="2359345697448000899">Bővítményeit az Eszközök menü Bővítmények elemére kattintva kezelheti.</translation>
 <translation id="2359808026110333948">Tovább</translation>
 <translation id="2360047907847684514">Turbózza fel böngészőjét bővítményekkel és témákkal</translation>
-<translation id="5184079355364489096">Az oldalösszegzés, a kapcsolódó keresések és az oldallal kapcsolatos egyéb hasznos információk megjelenítéséhez kattintson a Brave Kereső oldalsó paneljének gombjára az eszköztáron</translation>
+<translation id="5184079355364489096">Az oldalösszegzés, a kapcsolódó keresések és az oldallal kapcsolatos egyéb hasznos információk megjelenítéséhez kattintson a Crux Kereső oldalsó paneljének gombjára az eszköztáron</translation>
 <translation id="236117173274098341">Optimalizálás</translation>
 <translation id="2361340419970998028">Visszajelzés küldése…</translation>
 <translation id="236141728043665931">Mikrofon elérésének állandó tiltása</translation>
@@ -1887,7 +1887,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="2457246892030921239">A(z) <ph name="APP_NAME"/> fájlokat szeretne másolni a következőről: <ph name="VOLUME_NAME"/>.</translation>
 <translation id="2457842160081795172">Jelenleg <ph name="CHANNEL_NAME"/> csatornán</translation>
 <translation id="2458379781610688953">Fiók frissítése, <ph name="EMAIL"/></translation>
-<translation id="5926798067502023280">A lapok meg lesznek osztva, hogy relevánsabb válaszokat kaphasson. A Brave felhasználja a megnyitott lap tartalmát és URL-jét, amikor Ön új csevegést indít. Ezt a beállítást bármikor módosíthatja. A szervezete adatai biztonságban maradnak, és megőrzik privát jellegüket. Nem használjuk fel őket a generatív AI-modellek továbbfejlesztésére.</translation>
+<translation id="5926798067502023280">A lapok meg lesznek osztva, hogy relevánsabb válaszokat kaphasson. A Crux felhasználja a megnyitott lap tartalmát és URL-jét, amikor Ön új csevegést indít. Ezt a beállítást bármikor módosíthatja. A szervezete adatai biztonságban maradnak, és megőrzik privát jellegüket. Nem használjuk fel őket a generatív AI-modellek továbbfejlesztésére.</translation>
 <translation id="2459703812219683497">Aktivációs kód észlelve</translation>
 <translation id="2459706890611560967">Lap következőre való átküldésének folytatása: <ph name="DEVICE_NAME"/></translation>
 <translation id="245979889539926662">Képernyőkép megosztása</translation>
@@ -2193,7 +2193,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="2682498795777673382">Frissítés a szülőtől</translation>
 <translation id="2683638487103917598">A mappa rendezése kész</translation>
 <translation id="2685193395980129388">Engedélyezve – <ph name="PERMISSION_DETAILS"/></translation>
-<translation id="4772325112693163883">Nem kell megjegyeznie a jelszót. A rendszer elmenti a fiókhoz (<ph name="ACCOUNT"/>) tartozó Brave Jelszókezelőbe.</translation>
+<translation id="4772325112693163883">Nem kell megjegyeznie a jelszót. A rendszer elmenti a fiókhoz (<ph name="ACCOUNT"/>) tartozó Crux Jelszókezelőbe.</translation>
 <translation id="2690024944919328218">Nyelvi lehetőségek megjelenítése</translation>
 <translation id="2691385045260836588">Modell</translation>
 <translation id="2692503699962701720">Hangmagasság megváltoztatása az elemtípusok és a formázott szövegek kimondásakor</translation>
@@ -2346,7 +2346,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="2789486458103222910">OK</translation>
 <translation id="2790112944253231361">Módosította ezt a lapot</translation>
 <translation id="2791529110887957050">A Linux eltávolítása</translation>
-<translation id="3807389006914195744">Kapcsolja be a Crux-szinkronizálást a telefonján nemrég megnyitott Crux-lapok megtekintéséhez</translation>
+<translation id="6247637977456292120">Kapcsolja be a Crux-szinkronizálást a telefonján nemrég megnyitott Crux-lapok megtekintéséhez</translation>
 <translation id="2792697226874849938">Korlátozás képe</translation>
 <translation id="2794522004398861033">Csatlakozzon Wi-Fi- vagy Ethernet-hálózathoz az eSIM beállításához</translation>
 <translation id="2794977172822818797">Aktuális webhelyek hozzáadása</translation>
@@ -2379,7 +2379,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="2811205483104563968">Fiókok</translation>
 <translation id="2813094189969465044">Szülői felügyelet</translation>
 <translation id="2814489978934728345">Oldal betöltésének leállítása</translation>
-<translation id="2576226373705473566">Ha szeretné jelszavait Brave-fiókjába menteni, kapcsolja be a szinkronizálást.</translation>
+<translation id="2576226373705473566">Ha szeretné jelszavait Crux-fiókjába menteni, kapcsolja be a szinkronizálást.</translation>
 <translation id="281678554528702272">Megjegyzés: Ezeket a webhely-hozzáférési beállításokat felülbírálhatják a vállalati irányelvek vagy a hatékony API-k.</translation>
 <translation id="2817435998497102771">Háttérkép és stílus beállítása</translation>
 <translation id="2817861546829549432">A „Nincs nyomon követés” engedélyezése azt jelenti, hogy a rendszer egy kérelmet is csatol a böngészési forgalomhoz. Ennek hatása attól függ, hogy a webhely válaszol-e a kérelemre, és hogyan értelmezi azt. Egyes webhelyek például válaszolhatnak rá úgy, hogy olyan hirdetéseket jelenítenek meg, amelyek nem a már felkeresett egyéb webhelyeken alapulnak. Számos webhely ilyenkor is begyűjti és felhasználja a böngészési adatokat például a biztonság növelése, továbbá tartalom, szolgáltatások, hirdetések és ajánlások biztosítása, valamint jelentésekhez használt statisztika előállítása céljából.</translation>
@@ -2457,7 +2457,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="2873956234023215251">Nem sikerült telepíteni az alkalmazást – Hiba történt</translation>
 <translation id="2874939134665556319">Előző szám</translation>
 <translation id="8838970305210595370">(Crux-hibaoldalak)</translation>
-<translation id="2876369937070532032">Elküldi egyes felkeresett oldalak URL-jét a Brave-nak, ha veszélyben van az Ön biztonsága</translation>
+<translation id="2876369937070532032">Elküldi egyes felkeresett oldalak URL-jét a Crux-nak, ha veszélyben van az Ön biztonsága</translation>
 <translation id="2876484123356705658">Időtartomány kiválasztása</translation>
 <translation id="2876556152483133018">Webhelyen történő keresés</translation>
 <translation id="2877467134191447552">Hozzáadhat további fiókokat a webhelyekhez és az alkalmazásokhoz való hozzáférés érdekében.</translation>
@@ -2483,7 +2483,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="2894757982205307093">Új lap a csoportban</translation>
 <translation id="289695669188700754">Kulcsazonosító: <ph name="KEY_ID"/></translation>
 <translation id="2897878306272793870">Biztosan meg szeretne nyitni <ph name="TAB_COUNT"/> lapot?</translation>
-<translation id="2900247416110050639">A Brave Dokumentumok, Táblázatok és Diák használatához a Google Drive-on kell tárolnia a fájlokat. A helyi fájlokat áthelyezi a rendszer, a más helyekről származó fájlokat pedig átmásolja. Fájljait a Fájlok alkalmazás Google Drive mappájában találhatja meg.</translation>
+<translation id="2900247416110050639">A Crux Dokumentumok, Táblázatok és Diák használatához a Google Drive-on kell tárolnia a fájlokat. A helyi fájlokat áthelyezi a rendszer, a más helyekről származó fájlokat pedig átmásolja. Fájljait a Fájlok alkalmazás Google Drive mappájában találhatja meg.</translation>
 <translation id="290105521672621980">A fájl nem támogatott funkciókat használ</translation>
 <translation id="2901348420151309559">Friss fotók és alkalmazások</translation>
 <translation id="2901431118738474110">Ez az azonosítókulcs már nem működik. A(z) <ph name="RPID"/> webhelyről már töröltük, és hamarosan innen is töröljük. &lt;a href='https://support.google.com/chrome/?p=passkeys'&gt;További információ a jelszavakról&lt;/a&gt;</translation>
@@ -2546,7 +2546,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="2946119680249604491">Kapcsolat hozzáadása</translation>
 <translation id="2946190589196900944">A kijelző határai</translation>
 <translation id="2946640296642327832">Bluetooth engedélyezése</translation>
-<translation id="1130593361639324030">Be kell tudnia jelentkezni a Brave-ba, hogy megoszthasson lapcsoportokat vagy csatlakozhasson hozzájuk</translation>
+<translation id="1130593361639324030">Be kell tudnia jelentkezni a Crux-ba, hogy megoszthasson lapcsoportokat vagy csatlakozhasson hozzájuk</translation>
 <translation id="2947605845283690091">Az internetes böngészésnek gyorsnak kell lennie. Szánjon egy pillanatot <ph name="BEGIN_LINK"/>bővítményeinek ellenőrzésére<ph name="END_LINK"/>.</translation>
 <translation id="2948287943780377675">{FILE_COUNT,plural, =1{Húzzon ide egy fájlt}other{Húzzon ide fájlokat}}</translation>
 <translation id="2948300991547862301">Ugrás: <ph name="PAGE_TITLE"/></translation>
@@ -2558,7 +2558,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="2957987442574819977">Váratlan eredmények a Geminitől</translation>
 <translation id="2958721676848865875">Csomagbővítménnyel kapcsolatos figyelmeztetés</translation>
 <translation id="2959127025785722291">Hiba történt. A vizsgálatot nem sikerült elvégezni. Próbálja újra.</translation>
-<translation id="2959474507964749987">Előfordulhat hogy ez a titkosított fájl vírus vagy rosszindulatú program.<ph name="LINE_BREAK"/>Ha szeretné ellenőrizni, hogy biztonságos-e, elküldheti a fájlt és a jelszót a Brave Biztonságos Böngészésnek. A vizsgálat általában néhány másodpercet vesz igénybe.<ph name="LINE_BREAK"/>Az ellenőrzés elindításához adja meg a fájl jelszavát.</translation>
+<translation id="2959474507964749987">Előfordulhat hogy ez a titkosított fájl vírus vagy rosszindulatú program.<ph name="LINE_BREAK"/>Ha szeretné ellenőrizni, hogy biztonságos-e, elküldheti a fájlt és a jelszót a Crux Biztonságos Böngészésnek. A vizsgálat általában néhány másodpercet vesz igénybe.<ph name="LINE_BREAK"/>Az ellenőrzés elindításához adja meg a fájl jelszavát.</translation>
 <translation id="2960942820860729477">Frissítési gyakoriság</translation>
 <translation id="2960950037335552881">Olvassa be ezt a kódot telefonjával, hogy útközben is hozzáférhessen könyvjelzőihez, jelszavaihoz és egyéb tartalmaihoz.</translation>
 <translation id="2961040541145689181">Új csevegés</translation>
@@ -2588,7 +2588,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="2979893796619951531">Webhely kizárása</translation>
 <translation id="2981113813906970160">Nagy egérmutató megjelenítése</translation>
 <translation id="2981728693230031897">Az oldal összefoglalása a Geminivel</translation>
-<translation id="2796865350547626179">Kérdezés az AI-módtól a Brave Keresőben</translation>
+<translation id="3534754793500896704">Kérdezés az AI-módtól a Crux Keresőben</translation>
 <translation id="2983373101216420412">Tok akkumulátorszintje: <ph name="PERCENTAGE"/>%.</translation>
 <translation id="2983818520079887040">Beállítások...</translation>
 <translation id="2984727013951557074">A fájl Drive-val való szinkronizálása még folyamatban van.</translation>
@@ -2679,7 +2679,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="3032204772252313646">Automatikus feliratok</translation>
 <translation id="3032272345862007156"><ph name="INDEX"/>. új AI-téma</translation>
 <translation id="3033167916029856961">Ne zavarjanak mód engedélyezve</translation>
-<translation id="2503604114553969437">Brave Kereső a Brave-ban</translation>
+<translation id="2503604114553969437">Crux Kereső a Crux-ban</translation>
 <translation id="3036546437875325427">Flash engedélyezése</translation>
 <translation id="3036602651971781493">A webhelyek tartalomvédelmi szolgáltatást használhatnak a szerzői jog által védett tartalmak lejátszásához, vagy ellenőrizhetik, hogy Ön milyen böngészőt használ</translation>
 <translation id="3036907164806060573">Álom</translation>
@@ -2714,7 +2714,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="3060694926634506594">Szakértelem</translation>
 <translation id="3060952009917586498">Módosítsa az eszköz nyelvét. Jelenleg beállított nyelv: <ph name="LANGUAGE"/>.</translation>
 <translation id="3060987956645097882">Nem tudtunk kapcsolatot létesíteni a telefonjával. Gondoskodjon arról, hogy telefonja fel legyen oldva, és a közelben legyen, bekapcsolt Bluetooth és Wi-Fi funkcióval.</translation>
-<translation id="501178722143848696">A szöveg el lesz küldve a Brave-nak feldolgozásra.</translation>
+<translation id="501178722143848696">A szöveg el lesz küldve a Crux-nak feldolgozásra.</translation>
 <translation id="306166624240243643">Név és URL módosításainak áttekintése</translation>
 <translation id="3062037978804523418"><ph name="TASK_TITLE"/>: Ha nem válaszol hamarosan, a Gemini leállítja a feladat végrehajtását az akkumulátor kímélése érdekében</translation>
 <translation id="3062655045399308513">Böngészési adatok törlése…</translation>
@@ -2753,7 +2753,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="3094080575472025333">Alkalmazások letiltása</translation>
 <translation id="3094521107841754472">Az ár megváltozott. Korábbi ár: <ph name="PREVIOUS_PRICE"/>, jelenlegi ár: <ph name="CURRENT_PRICE"/>.</translation>
 <translation id="3095871294753148861">A könyvjelzők, jelszavak és más böngészőadatok szinkronizálva vannak az elsődleges fiókkal.</translation>
-<translation id="5953727807257924988">Az Ön alkalmazásai és beállításai szinkronizálódnak minden olyan ChromeOS Flex-eszközön, amelyen be van jelentkezve Brave-fiókjával. Ha kezelni szeretné, hogy milyen böngészési adatokat mentsen a rendszer az Ön Brave-fiókjába, nyissa meg a <ph name="LINK_BEGIN"/>Brave beállításait<ph name="LINK_END"/>.</translation>
+<translation id="5953727807257924988">Az Ön alkalmazásai és beállításai szinkronizálódnak minden olyan ChromeOS Flex-eszközön, amelyen be van jelentkezve Crux-fiókjával. Ha kezelni szeretné, hogy milyen böngészési adatokat mentsen a rendszer az Ön Crux-fiókjába, nyissa meg a <ph name="LINK_BEGIN"/>Crux beállításait<ph name="LINK_END"/>.</translation>
 <translation id="3099754485438181407">Próbálja ki az új stílust a beállításokban. Bármikor visszaválthat a klasszikus megjelenésre.</translation>
 <translation id="3101126716313987672">Fényerő halványítása</translation>
 <translation id="3101709781009526431">Dátum és idő</translation>
@@ -2843,14 +2843,14 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="3165390001037658081">Egyes szolgáltatók letilthatják ezt a funkciót.</translation>
 <translation id="316542773973815724">Navigálás</translation>
 <translation id="3165734944977250074">A fájl nem helyezhető át, mert már nem létezik</translation>
-<translation id="7022835003517353063">A Brave Keresőt közvetlenül a böngésző címsávjában és új lap megnyitásakor is használhatja.</translation>
+<translation id="2348849367147649268">A Crux Keresőt közvetlenül a böngésző címsávjában és új lap megnyitásakor is használhatja.</translation>
 <translation id="3166443275568926403">Teljesítmény- és akkumulátorállapot</translation>
 <translation id="3167446923957429259">Száj elhúzása balra</translation>
 <translation id="3167562202484086668"><ph name="BRAND"/> minden adatának törlése</translation>
 <translation id="3175067642577044620">Szöveg</translation>
 <translation id="3175862692832442091">Erdő</translation>
 <translation id="3176347586396987181">A „z” billentyűvel nyomva tarthatja az egérgombot.</translation>
-<translation id="2317361289446458781">A Brave Kereső használata az Edge-ben</translation>
+<translation id="5574719510353856321">A Crux Kereső használata az Edge-ben</translation>
 <translation id="3177338796769255211">Bejelentkezve valamennyi eszközén hozzáférhet könyvjelzőihez és egyebekhez.</translation>
 <translation id="3177430966804511955">Izolált internetes alkalmazások kezelése (béta)</translation>
 <translation id="31774765611822736">Új lap balra</translation>
@@ -2970,7 +2970,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="3261798996834477302">Alsó webhely némításának feloldása</translation>
 <translation id="3261832505033014216"><ph name="USER_EMAIL"/> azonosítókulcsa</translation>
 <translation id="3262261769033093854">Ne engedélyezze, hogy a webhelyek rögzítsék és használják az egéralapú bevitelt</translation>
-<translation id="2255934964289231599">Mivel ezt a fiókot a(z) <ph name="DOMAIN"/> kezeli, a rendszer nem jelentkezteti ki Önt a Brave-fiókjából. Könyvjelzői, előzményei, jelszavai és más beállításai a továbbiakban már nem lesznek szinkronizálva. A korábban szinkronizált adatai azonban továbbra is megtalálhatók lesznek a Brave-fiókjában, és a <ph name="BEGIN_LINK"/>Brave Irányítópulton<ph name="END_LINK"/> kezelheti őket.</translation>
+<translation id="2255934964289231599">Mivel ezt a fiókot a(z) <ph name="DOMAIN"/> kezeli, a rendszer nem jelentkezteti ki Önt a Crux-fiókjából. Könyvjelzői, előzményei, jelszavai és más beállításai a továbbiakban már nem lesznek szinkronizálva. A korábban szinkronizált adatai azonban továbbra is megtalálhatók lesznek a Crux-fiókjában, és a <ph name="BEGIN_LINK"/>Crux Irányítópulton<ph name="END_LINK"/> kezelheti őket.</translation>
 <translation id="3262986719682892278">Túl nagy</translation>
 <translation id="3264544094376351444">Talp nélküli betűtípus</translation>
 <translation id="3264582393905923483">Kontextus</translation>
@@ -3080,7 +3080,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="3348973040180736882">Kibontás…</translation>
 <translation id="3349933790966648062">Memóriamennyiség</translation>
 <translation id="3351472127384196879">A tollon lévő gombok hozzáadása vagy megkeresése</translation>
-<translation id="2198340416484774609">A Brave-alkalmazások régi verziói 2022 decembere után nem nyílnak majd meg Mac rendszerű eszközökön. Ellenőrizheti, hogy rendelkezésre áll-e újabb verzió.</translation>
+<translation id="2198340416484774609">A Crux-alkalmazások régi verziói 2022 decembere után nem nyílnak majd meg Mac rendszerű eszközökön. Ellenőrizheti, hogy rendelkezésre áll-e újabb verzió.</translation>
 <translation id="3354972872297836698">Nem sikerült a következő eszközzel való párosítás: <ph name="DEVICE_NAME"/>; az újrapróbálkozáshoz válassza ki az eszközt</translation>
 <translation id="335581015389089642">Beszéd</translation>
 <translation id="3355936511340229503">Kapcsolódási hiba</translation>
@@ -3183,7 +3183,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="3431715928297727378"><ph name="WINDOW_TITLE"/> – <ph name="MEMORY_VALUE"/> felszabadítva</translation>
 <translation id="3432762828853624962">Shared workers</translation>
 <translation id="3433507769937235446">Zárolás távozáskor</translation>
-<translation id="3044702330949941099">A Brave Jelszókezelőnek további hozzáférésre van szüksége</translation>
+<translation id="3044702330949941099">A Crux Jelszókezelőnek további hozzáférésre van szüksége</translation>
 <translation id="3434107140712555581"><ph name="BATTERY_PERCENTAGE"/>%</translation>
 <translation id="3434475275396485144">Ezt a beállítást a telefon rendszergazdája kezeli</translation>
 <translation id="3434512374684753970">Hang és videó</translation>
@@ -3490,7 +3490,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="3652181838577940678">A toll gombjai helyének meghatározása</translation>
 <translation id="3653160965917900914">Hálózati fájlmegosztások</translation>
 <translation id="3653227677390502622">Reszponzív</translation>
-<translation id="3653887973853407813">Nem használhatod ezt a bővítményt. A szülőd vagy a gyámod kikapcsolta az „Engedélyek webhelyek, alkalmazások és bővítmények számára” beállítást a Brave-ra vonatkozóan.</translation>
+<translation id="3653887973853407813">Nem használhatod ezt a bővítményt. A szülőd vagy a gyámod kikapcsolta az „Engedélyek webhelyek, alkalmazások és bővítmények számára” beállítást a Crux-ra vonatkozóan.</translation>
 <translation id="3653999333232393305">A(z) <ph name="HOST"/> továbbra is hozzáférhet az Ön mikrofonjához</translation>
 <translation id="3654045516529121250">A kisegítő lehetőségek beállításainak áttekintése</translation>
 <translation id="3654682977761834281">Beágyazott webhelyekről származó adatok</translation>
@@ -3604,7 +3604,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="3727473233247516571">Előre-vissza gyorsítótárazott alkeret: <ph name="BACK_FORWARD_CACHE_PAGE_URL"/></translation>
 <translation id="3727558469988088200">Azonosítókulcsok használata</translation>
 <translation id="3727843212509629024">Helytelen PIN-kód. Próbálja újra.</translation>
-<translation id="8077319455765501118">Ha a Brave Jelszókezelőt a macOS Keychain szolgáltatásával szeretné használni, indítsa újra a Brave-ot, és engedélyezze a Keychain-hozzáférést. Megnyitott lapjai az újraindítás után újra meg fognak nyílni.</translation>
+<translation id="8077319455765501118">Ha a Crux Jelszókezelőt a macOS Keychain szolgáltatásával szeretné használni, indítsa újra a Crux-ot, és engedélyezze a Keychain-hozzáférést. Megnyitott lapjai az újraindítás után újra meg fognak nyílni.</translation>
 <translation id="3728188878314831180">Értesítéseket tükrözhet a telefonról</translation>
 <translation id="3728572446941976198">Az Ön tartalmát nem használják fel a felülvizsgálatot végző emberi ellenőrök az AI fejlesztésére. Szervezete bármikor módosíthatja ezeket a beállításokat</translation>
 <translation id="3728681439294129328">Hálózati cím konfigurálása</translation>
@@ -3724,7 +3724,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="380329542618494757">Név</translation>
 <translation id="3803345858388753269">Videóminőség</translation>
 <translation id="3803367742635802571">Előfordulhat, hogy az Ön által felkeresett webhelyek nem rendeltetésszerűen működnek</translation>
-<translation id="380408572480438692">A teljesítményadatok gyűjtésének engedélyezésével hozzásegíti a Brave-t a rendszer továbbfejlesztéséhez. A rendszer nem küld adatokat, amíg Ön nem nyújt be visszajelzést (Alt-Shift-I), illetve nem mellékeli a teljesítményadatokat. Bármikor visszatérhet erre a képernyőre a gyűjtés letiltásához.</translation>
+<translation id="380408572480438692">A teljesítményadatok gyűjtésének engedélyezésével hozzásegíti a Crux-t a rendszer továbbfejlesztéséhez. A rendszer nem küld adatokat, amíg Ön nem nyújt be visszajelzést (Alt-Shift-I), illetve nem mellékeli a teljesítményadatokat. Bármikor visszatérhet erre a képernyőre a gyűjtés letiltásához.</translation>
 <translation id="3805079316250491151">Új gombnév</translation>
 <translation id="3807249107536149332">A(z) <ph name="EXTENSION_NAME"/> (bővítményazonosító: „<ph name="EXTENSION_ID"/>”) használata nem engedélyezett a bejelentkezési képernyőn.</translation>
 <translation id="3807747707162121253">&amp;Törlés</translation>
@@ -3763,7 +3763,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="3825635794653163640">Pont megjelenítése az alkalmazás ikonján, ha van alkalmazásértesítés</translation>
 <translation id="3826071569074535339">Használhatják a mozgásérzékelőket</translation>
 <translation id="3826086052025847742">ChromeOS Flex-naplók</translation>
-<translation id="3826440694796503677">A rendszergazda kikapcsolta a további Brave-fiókok hozzáadásának lehetőségét</translation>
+<translation id="3826440694796503677">A rendszergazda kikapcsolta a további Crux-fiókok hozzáadásának lehetőségét</translation>
 <translation id="3827548509471720579">A kijelző fényereje</translation>
 <translation id="3827774300009121996">&amp;Teljes képernyő</translation>
 <translation id="3828029223314399057">Könyvjelzők keresése</translation>
@@ -3837,11 +3837,11 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="3877209288227498506">Kiválaszthatja, hogy meg szeretné-e jeleníteni a memóriahasználatot és a képeket a lapra való rámutatáskor megjelenő előnézeti kártyán</translation>
 <translation id="3879748587602334249">Letöltéskezelő</translation>
 <translation id="3880513902716032002">Az Ön által felkeresett oldalak némelyikét előre betölti a rendszer</translation>
-<translation id="6655425225434903659">Keresés az oldalon a Brave-lal</translation>
+<translation id="6655425225434903659">Keresés az oldalon a Crux-lal</translation>
 <translation id="3884152383786131369">A több nyelven hozzáférhető webes tartalmak az ezen a listán szereplő első támogatott nyelvet használják majd. Ezeket a preferenciákat a rendszer szinkronizálja a böngésző beállításaival. <ph name="BEGIN_LINK_LEARN_MORE"/>További információ<ph name="END_LINK_LEARN_MORE"/>.</translation>
 <translation id="3885112598747515383">A frissítéseket a rendszergazdája kezeli</translation>
 <translation id="3888501106166145415">Társított Wi-Fi-hálózatok</translation>
-<translation id="3518294595762833244">A Wi-Fi-szinkronizálás használatához kapcsolja be a Brave-szinkronizálás funkciót</translation>
+<translation id="9187973175391273789">A Wi-Fi-szinkronizálás használatához kapcsolja be a Crux-szinkronizálás funkciót</translation>
 <translation id="389313931326656921">Kapcsoló hozzárendelése a „Következő” művelethez</translation>
 <translation id="3893268973182382220">Jelenleg nem lehet betölteni a panelt</translation>
 <translation id="3893536212201235195">Hozzáférhetőségi beállításainak olvasása és módosítása</translation>
@@ -3876,7 +3876,7 @@ Ha kezelni szeretné a fiók beállításait, telepítse eszközére a Family Li
 <translation id="3917644013202553949">Nincs elég tárhely a fájljai szinkronizálásához. Szabadítson fel tárhelyet.</translation>
 <translation id="3919145445993746351">Ha az összes számítógépén szeretné elérni bővítményeit, kapcsolja be a szinkronizálást.</translation>
 <translation id="3919229493046408863">Közeli eszközökre vonatkozó értesítések kikapcsolása</translation>
-<translation id="3937043680469836680">A Brave-alkalmazások régi verziói 2022 decembere után nem nyílnak majd meg Mac rendszerű eszközökön. Kérje meg a rendszergazdát, hogy frissítsen az új verzióra, vagy távolítsa el ezt az alkalmazást.</translation>
+<translation id="3937043680469836680">A Crux-alkalmazások régi verziói 2022 decembere után nem nyílnak majd meg Mac rendszerű eszközökön. Kérje meg a rendszergazdát, hogy frissítsen az új verzióra, vagy távolítsa el ezt az alkalmazást.</translation>
 <translation id="3919376399641777316">Google Drive-tárhelyet használ</translation>
 <translation id="3919798653937160644">Az ebben az ablakban megtekintett oldalak a vendég módban megnyitott ablakok bezárását követően nem fognak megjelenni a böngészési előzmények között, és nem hagynak egyéb nyomokat, például cookie-kat a számítógépen. Az Ön által letöltött fájlokat azonban megőrzi a rendszer.</translation>
 <translation id="3920909973552939961">Nem telepíthetnek fizetéskezelőket</translation>
@@ -4048,7 +4048,7 @@ Elindítja a következőt: <ph name="CONTROL_PANEL_APPLET_NAME"/>?</translation>
 <translation id="4048295959689903187">Hangkimenet kiválasztása</translation>
 <translation id="4048384495227695211">A következő fájl megjelenítése mappában: <ph name="FILE_NAME"/></translation>
 <translation id="404894744863342743">Ha már nem használja a letöltött fájlt, törölje, hogy az eszközt használó többi személy ne láthassa az Ön jelszavait.</translation>
-<translation id="6514195189436761077">{COUNT,plural, =1{# ismerős nem áll rendelkezésre. Ha vele szeretné használni a Közeli megosztás funkciót, adja hozzá a Brave-fiókjához tartozó e-mail-címet a névjegyzékhez.}other{# ismerős nem áll rendelkezésre. Ha velük szeretné használni a Közeli megosztás funkciót, adja hozzá a Brave-fiókjukhoz tartozó e-mail-címüket a névjegyzékhez.}}</translation>
+<translation id="6514195189436761077">{COUNT,plural, =1{# ismerős nem áll rendelkezésre. Ha vele szeretné használni a Közeli megosztás funkciót, adja hozzá a Crux-fiókjához tartozó e-mail-címet a névjegyzékhez.}other{# ismerős nem áll rendelkezésre. Ha velük szeretné használni a Közeli megosztás funkciót, adja hozzá a Crux-fiókjukhoz tartozó e-mail-címüket a névjegyzékhez.}}</translation>
 <translation id="4050225813016893843">Hitelesítési mód</translation>
 <translation id="4050379682069019014">A(z) „<ph name="MAIN_GESTURE"/>” arckifejezés ütközhet a(z) „<ph name="CONFLICTING_GESTURE"/>” arckifejezéssel. Ha lehetséges, próbáljon meg másik arckifejezést választani.</translation>
 <translation id="4050534976465737778">Győződjön meg arról, hogy az eszközök fel vannak oldva, közel vannak egymáshoz, és be van rajtuk kapcsolva a Bluetooth. Ha olyan Chromebookkal oszt meg tartalmat, amely nem szerepel a névjegyei között, a Közeli láthatóság funkciónak bekapcsolva kell lennie rajta (nyissa meg az állapotsort, majd kapcsolja be a Közeli láthatóság beállítást). <ph name="LINK_BEGIN"/>További információ<ph name="LINK_END"/>.</translation>
@@ -4105,7 +4105,7 @@ Elindítja a következőt: <ph name="CONTROL_PANEL_APPLET_NAME"/>?</translation>
 <translation id="4095507791297118304">Elsődleges kijelző</translation>
 <translation id="4096421352214844684">Automatikusan csatlakozhat a telefon hotspotjához.</translation>
 <translation id="4096797685681362305">Az elmúlt héten tekintette meg</translation>
-<translation id="4888839742663123585">Keresés a Brave-on</translation>
+<translation id="4888839742663123585">Keresés a Crux-on</translation>
 <translation id="4098667039111970300">Érintőceruza eszközei az eszköztáron</translation>
 <translation id="4100020874626534113">Engedélyezheti a rugalmas diakritikus jelölést. Beírhatja például az „anhs” vagy az „asnh” karakterláncot az „ánh” megjelenítéséhez.</translation>
 <translation id="4100733287846229632">Az eszköz nagyon kevés szabad tárhellyel rendelkezik</translation>
@@ -4346,7 +4346,7 @@ Elindítja a következőt: <ph name="CONTROL_PANEL_APPLET_NAME"/>?</translation>
 <translation id="429344752071832554">Csoport fókuszának megszüntetése</translation>
 <translation id="4294392694389031609">A(z) <ph name="FILE_NAME"/> törölve a letöltési előzmények közül, de az eszközön továbbra is megtalálható</translation>
 <translation id="429530814437327574">Megjelenítés halmozva</translation>
-<translation id="4295979599050707005">Jelentkezzen be ismét annak megerősítése céljából, hogy fiókja (<ph name="USER_EMAIL"/>) használható webhelyekkel, alkalmazásokkal és bővítményekkel a Brave-ban, illetve a Google Playjel. El is távolíthatja ezt a fiókot. <ph name="LINK_BEGIN"/>További információ.<ph name="LINK_END"/></translation>
+<translation id="4295979599050707005">Jelentkezzen be ismét annak megerősítése céljából, hogy fiókja (<ph name="USER_EMAIL"/>) használható webhelyekkel, alkalmazásokkal és bővítményekkel a Crux-ban, illetve a Google Playjel. El is távolíthatja ezt a fiókot. <ph name="LINK_BEGIN"/>További információ.<ph name="LINK_END"/></translation>
 <translation id="4296632172536745000">A webhelyhez tartozó eredeti jelszava nyilvános adatvédelmi incidensben volt érintett. <ph name="DATE"/> dátummal arra kérte a(z) <ph name="BRAND"/> alkalmazást, hogy automatikusan módosítsa a jelszavát.</translation>
 <translation id="4297219207642690536">Újraindítás és visszaállítás</translation>
 <translation id="4297813521149011456">Kijelző elforgatása</translation>
@@ -4431,7 +4431,7 @@ Elindítja a következőt: <ph name="CONTROL_PANEL_APPLET_NAME"/>?</translation>
 <translation id="4363262124589131906">A Saját meghajtón lévő új fájlok nem lesznek automatikusan szinkronizálva ezzel a Chromebookkal.</translation>
 <translation id="4364129298304269786">A webhelyek tartalomvédelmi szolgáltatást használhatnak a szerzői jog által védett tartalmak lejátszásához</translation>
 <translation id="4364327530094270451">Dinnye</translation>
-<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 elemet csak erre az eszközre ment a rendszer. Ha szeretné más eszközökön is használni, mentse Brave-fiókjába.}other{{ITEM_COUNT} elemet csak erre az eszközre ment a rendszer. Ha a többi eszközén is használni szeretné őket, mentse őket a Brave-fiókjába.}}</translation>
+<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 elemet csak erre az eszközre ment a rendszer. Ha szeretné más eszközökön is használni, mentse Crux-fiókjába.}other{{ITEM_COUNT} elemet csak erre az eszközre ment a rendszer. Ha a többi eszközén is használni szeretné őket, mentse őket a Crux-fiókjába.}}</translation>
 <translation id="4364567974334641491">A(z) <ph name="APP_NAME"/> megoszt egy ablakot.</translation>
 <translation id="4364830672918311045">Értesítések megjelenítése</translation>
 <translation id="4367971618859387374">Megjelenített név</translation>
@@ -4451,7 +4451,7 @@ Elindítja a következőt: <ph name="CONTROL_PANEL_APPLET_NAME"/>?</translation>
 <translation id="4378363201814870400">Kezelheti az automatikus kitöltés adatait (például a jelszavakat, fizetési módokat, címeket és személyi igazolványokat), hogy gyorsabban és zökkenőmentesebben böngészhessen.</translation>
 <translation id="4378551569595875038">Kapcsolódás…</translation>
 <translation id="4378589147979399051">Az egérkurzor vezérlése az elsődleges billentyűzettel</translation>
-<translation id="30088850081141729">Kérdés feltevése a Brave-nak erről: „<ph name="SEARCH_TERMS"/>”</translation>
+<translation id="30088850081141729">Kérdés feltevése a Crux-nak erről: „<ph name="SEARCH_TERMS"/>”</translation>
 <translation id="4379097572583973456">A webhelyek beágyazhatnak más webhelyekről származó tartalmakat, például képeket, hirdetéseket és szöveget. Ezek a további webhelyek is menthetnek adatokat.</translation>
 <translation id="4379281552162875326">Eltávolítja a következőt: <ph name="APP_NAME"/>?</translation>
 <translation id="4379623957571212011">Válasszon képet a téma azonnali alkalmazásához</translation>
@@ -4511,7 +4511,7 @@ Elindítja a következőt: <ph name="CONTROL_PANEL_APPLET_NAME"/>?</translation>
 <translation id="44137799675104237">A szöveg felolvasása természetes hangon</translation>
 <translation id="4414051792721275732">Amikor kattintásos kézmozdulatot hajt végre, az egér sebessége csökken, hogy jobban lehessen irányítani. A kattintás befejezéséhez ismételje meg a kézmozdulatot.</translation>
 <translation id="441418754432585599"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="KEY"/></translation>
-<translation id="5749788945734786627">Brave-fiók kezelése</translation>
+<translation id="5749788945734786627">Crux-fiók kezelése</translation>
 <translation id="4415815425191869676">Ezek a webhelyek mindig legyenek aktívak</translation>
 <translation id="4416582610654027550">Érvényes URL-t írjon be</translation>
 <translation id="4417555042033340400">{NUM_TABS,plural, =1{Lap szüneteltetése}other{Lapok szüneteltetése}}</translation>
@@ -4661,7 +4661,7 @@ Elindítja a következőt: <ph name="CONTROL_PANEL_APPLET_NAME"/>?</translation>
 <translation id="4553526521109675518">Az eszköz nyelvének módosításához újra kell indítani a Chromebookot. <ph name="BEGIN_LINK_LEARN_MORE"/>További információ<ph name="END_LINK_LEARN_MORE"/>.</translation>
 <translation id="4553807334824079753">Szükség van az alkalmazás új verziójára</translation>
 <translation id="4555769855065597957">Árnyék</translation>
-<translation id="4808253054156608144">A jelszavak Brave-fiókba való mentéséhez jelentkezzen be, és kapcsolja be a szinkronizálást.</translation>
+<translation id="4808253054156608144">A jelszavak Crux-fiókba való mentéséhez jelentkezzen be, és kapcsolja be a szinkronizálást.</translation>
 <translation id="4556072422434361369"><ph name="SENDER_NAME"/> jelszót osztott meg Önnel a következőhöz: <ph name="WEBSITE_NAME"/>. A jelszó a bejelentkezési űrlapon használható.</translation>
 <translation id="4558542033859106586">Megnyitás itt: <ph name="TARGET_APP"/></translation>
 <translation id="4558946868955275132">Csak azok az alkalmazások láthatók itt, amelyek támogatják a nyelvválasztást.</translation>
@@ -4713,7 +4713,7 @@ Elindítja a következőt: <ph name="CONTROL_PANEL_APPLET_NAME"/>?</translation>
 <translation id="4589197033939192905">Úgy tűnik, hogy a(z) <ph name="PASSWORD_DOMAIN"/> és a(z) <ph name="DOMAIN"/> kapcsolódik egymáshoz. A jelszó használata előtt győződjön meg róla, hogy a(z) <ph name="DOMAIN"/> megbízható.</translation>
 <translation id="4589713469967853491">Naplóesemények sikeresen mentve a Letöltések mappába.</translation>
 <translation id="459204634473266369">Nincs eszköz mentve a következő fiókba: <ph name="PRIMARY_EMAIL"/></translation>
-<translation id="1653778465074725875">Kérdés feltevése a Brave-nak erről a képről</translation>
+<translation id="1653778465074725875">Kérdés feltevése a Crux-nak erről a képről</translation>
 <translation id="4592891116925567110">Érintőceruza rajzalkalmazása</translation>
 <translation id="4593021220803146968">&amp;Ugrás: <ph name="URL"/></translation>
 <translation id="4593962599442730215">Beállítások módosítása</translation>
@@ -4735,7 +4735,7 @@ Elindítja a következőt: <ph name="CONTROL_PANEL_APPLET_NAME"/>?</translation>
 <translation id="4608500690299898628">&amp;Keresés...</translation>
 <translation id="4609164937357979319">Fiókválasztó</translation>
 <translation id="4610022258080608778">Kiválasztási billentyűparancs szerkesztése</translation>
-<translation id="5734301252738777383">Keresés az oldalon a Brave-lal</translation>
+<translation id="5734301252738777383">Keresés az oldalon a Crux-lal</translation>
 <translation id="4610493438923139095">Nem megbízható</translation>
 <translation id="4610637590575890427">Valójában ide szeretett volna menni: <ph name="SITE"/>?</translation>
 <translation id="4611619000650855880">Ha a bal egérgomb van kiválasztva, a „/” karakterrel duplán kattinthat.</translation>
@@ -4750,7 +4750,7 @@ Elindítja a következőt: <ph name="CONTROL_PANEL_APPLET_NAME"/>?</translation>
 <translation id="4619910360235236556">&amp;Kijelölt szöveg nyomtatása…</translation>
 <translation id="4620757807254334872">egér</translation>
 <translation id="4620809267248568679">Ezt a beállítást egy bővítmény kényszeríti ki.</translation>
-<translation id="6043913159431614914">További hasznos információkhoz juthat az oldalon a Brave-lal való kereséssel</translation>
+<translation id="6043913159431614914">További hasznos információkhoz juthat az oldalon a Crux-lal való kereséssel</translation>
 <translation id="4622051949285931942">Kikapcsolja az automatikus frissítéseket?</translation>
 <translation id="4623167406982293031">Fiók ellenőrzése</translation>
 <translation id="4623894491222334521">Személyazonosító okmányok</translation>
@@ -4821,7 +4821,7 @@ Elindítja a következőt: <ph name="CONTROL_PANEL_APPLET_NAME"/>?</translation>
 <translation id="4676595058027112862">Telefonközpont, további információ</translation>
 <translation id="4676616966096505747">Egyes adatok még nincsenek mentve a fiókjába</translation>
 <translation id="4677772697204437347">GPU memóriája</translation>
-<translation id="467809019005607715">Brave Diák</translation>
+<translation id="467809019005607715">Crux Diák</translation>
 <translation id="4678848110205818817">Hitel-/bankkártya</translation>
 <translation id="4679018849559620189">Segítségével bármely eszközön hozzáférhet mentett azonosítókulcsaihoz.</translation>
 <translation id="467907880657121641">iPhone</translation>
@@ -5002,7 +5002,7 @@ kicsinyítéshez pedig a Ctrl + Alt + Fényerő csökkentése billentyűpara
 <translation id="4814114628197290459">IBAN törlése</translation>
 <translation id="4814378367953456825">Nevezze el ezt az ujjlenyomatot</translation>
 <translation id="4816336393325437908">{COUNT,plural, =1{1 könyvjelző törölve}other{{COUNT} könyvjelző törölve}}</translation>
-<translation id="481689174647911539">Lehet, hogy ez a fájl vírus vagy rosszindulatú program.<ph name="LINE_BREAK"/>Elküldheti a Brave Biztonságos Böngészésnek, ha szeretne meggyőződni arról, hogy biztonságos. A vizsgálat általában néhány másodpercet vesz igénybe.</translation>
+<translation id="481689174647911539">Lehet, hogy ez a fájl vírus vagy rosszindulatú program.<ph name="LINE_BREAK"/>Elküldheti a Crux Biztonságos Böngészésnek, ha szeretne meggyőződni arról, hogy biztonságos. A vizsgálat általában néhány másodpercet vesz igénybe.</translation>
 <translation id="4818449958253566215">Hozzáadás a Start menühöz…</translation>
 <translation id="481852950686014162">Ott folytathatja a Geminiben és az AI módban, ahol abbahagyta</translation>
 <translation id="4819323978093861656">{0,plural, =0{Bezárás most.}=1{Bezárás 1 másodperc múlva}other{Bezárás # másodperc múlva}}</translation>
@@ -5014,7 +5014,7 @@ kicsinyítéshez pedig a Ctrl + Alt + Fényerő csökkentése billentyűpara
 <translation id="4823484602432206655">A felhasználó és az eszköz beállításainak olvasása és módosítása</translation>
 <translation id="4824037980212326045">Biztonsági mentés és helyreállítás Linuxon</translation>
 <translation id="4824263260587281352">A következő billentyűkombináció módosítása: <ph name="KEY_COMBINATION"/></translation>
-<translation id="8721059978774585764">Brave-fiók: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
+<translation id="8721059978774585764">Crux-fiók: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
 <translation id="4824958205181053313">Megszakítja a szinkronizálást?</translation>
 <translation id="5987361654425302510">További információ a Crux Root Store-ról új lapon.</translation>
 <translation id="4825532258163983651">Nem sikerült törölni az azonosítókulcsot</translation>
@@ -5023,7 +5023,7 @@ kicsinyítéshez pedig a Ctrl + Alt + Fényerő csökkentése billentyűpara
       tanúsítványokat tartalmazza, amelyeket rendszeresen ellenőriznek.</translation>
 <translation id="4827283332383516812">Kártya törlése</translation>
 <translation id="4827675678516992122">Nem sikerült csatlakozni</translation>
-<translation id="4536267179863600153">Továbbfejlesztett helyesírás-ellenőrzés a Brave böngészőben (a rendszer elküldi a szöveget a Brave-nak helyesírási javaslatokért)</translation>
+<translation id="4536267179863600153">Továbbfejlesztett helyesírás-ellenőrzés a Crux böngészőben (a rendszer elküldi a szöveget a Crux-nak helyesírási javaslatokért)</translation>
 <translation id="4827904420700932487">QR-kód létrehozása ehhez a képhez</translation>
 <translation id="4827970183019354123">URL-ellenőrző</translation>
 <translation id="4828567746430452681">A(z) „<ph name="EXTENSION_NAME"/>” bővítmény már nem támogatott</translation>
@@ -5034,7 +5034,7 @@ kicsinyítéshez pedig a Ctrl + Alt + Fényerő csökkentése billentyűpara
 <translation id="4835598628985424375">Ajkak ráncolása az összehúzásukkal</translation>
 <translation id="4835677468087803981">PIN-kód elrejtése</translation>
 <translation id="4836504898754963407">Ujjlenyomatok kezelése</translation>
-<translation id="7528143959514158804">Visszaállítja a Brave Keresőt?</translation>
+<translation id="5874707827918919153">Visszaállítja a Crux Keresőt?</translation>
 <translation id="4838170306476614339">Megtekintheti a telefonon található fotókat, médiatartalmakat és értesítéseket</translation>
 <translation id="4838327282952368871">Álmodozó</translation>
 <translation id="4838836835474292213">A vágólap olvasásához szükséges hozzáférés megadva</translation>
@@ -5070,7 +5070,7 @@ kicsinyítéshez pedig a Ctrl + Alt + Fényerő csökkentése billentyűpara
 <translation id="4854603338816296098">Cím eltávolítva</translation>
 <translation id="485480310608090163">További beállítások és engedélyek</translation>
 <translation id="4857304314344645169">Megtekintheti bármilyen probléma részletes magyarázatát</translation>
-<translation id="1913048435257025864">Kérdés feltevése a Brave-nak az előző oldalról: <ph name="PAGE_TITLE"/></translation>
+<translation id="1913048435257025864">Kérdés feltevése a Crux-nak az előző oldalról: <ph name="PAGE_TITLE"/></translation>
 <translation id="485806788160414322">Médiatartalom lejátszása vagy szüneteltetése</translation>
 <translation id="4858913220355269194">Foci</translation>
 <translation id="4860012864737017059">Legutóbbi lap</translation>
@@ -5242,7 +5242,7 @@ kicsinyítéshez pedig a Ctrl + Alt + Fényerő csökkentése billentyűpara
 <translation id="4980805016576257426">Ez a bővítmény rosszindulatú programot tartalmaz.</translation>
 <translation id="1155815349907965796">A jelszó megosztása nem sikerült. Ellenőrizze az internetkapcsolatot, és győződjön meg arról, hogy be van jelentkezve a Crux-ba. Ezután próbálkozzon újra.</translation>
 <translation id="498624032394115435">A link birtokában bárki szerkesztheti az összes lapot.</translation>
-<translation id="6814280300414171363">A beállítások között bármikor módosíthatja a szinkronizálni kívánt elemeket. A Brave az Ön előzményei alapján személyre szabhatja a Keresőt és más szolgáltatásokat.</translation>
+<translation id="6814280300414171363">A beállítások között bármikor módosíthatja a szinkronizálni kívánt elemeket. A Crux az Ön előzményei alapján személyre szabhatja a Keresőt és más szolgáltatásokat.</translation>
 <translation id="4986728572522335985">Ezzel törli a biztonsági kulcson tárolt összes adatot, köztük a PIN-kódot is</translation>
 <translation id="4988526792673242964">Oldal</translation>
 <translation id="4989479404508898003">A böngészési előzmények között nem csak az oldal címe és URL-címe, de az oldal általános tartalma alapján is kereshet, és javított találatokat láthat.</translation>
@@ -5261,7 +5261,7 @@ kicsinyítéshez pedig a Ctrl + Alt + Fényerő csökkentése billentyűpara
 <translation id="4997086284911172121">Nincs internetkapcsolat.</translation>
 <translation id="4998430619171209993">Be</translation>
 <translation id="4999804342505941663">A Ne zavarjanak mód bekapcsolása</translation>
-<translation id="2033688757301422080">A Brave Kereső AI-módja</translation>
+<translation id="2033688757301422080">A Crux Kereső AI-módja</translation>
 <translation id="5001526427543320409">Harmadik felektől származó cookie-k</translation>
 <translation id="5003070249435823986">Az arckifejezés segítségével lépjen görgetési módba, majd mozdítsa a fejét abba az irányba, amerre görgetni szeretne. A görgetési módból való kilépéshez használja ismét az arckifejezést.</translation>
 <translation id="5003993274120026347">Következő mondat</translation>
@@ -5292,7 +5292,7 @@ kicsinyítéshez pedig a Ctrl + Alt + Fényerő csökkentése billentyűpara
 <translation id="5022206631034207923">Lezárási képernyő, vezérlők</translation>
 <translation id="5024511550058813796">Előzményeihez az összes szinkronizált eszközén hozzáférhet, így ott folytathatja a böngészést, ahol abbahagyta.</translation>
 <translation id="5024992827689317672">Adatok törölve</translation>
-<translation id="5026492829171796515">Jelentkezzen be Brave-fiók hozzáadásához</translation>
+<translation id="5026492829171796515">Jelentkezzen be Crux-fiók hozzáadásához</translation>
 <translation id="5026806129670917316">Wi-Fi bekapcsolása</translation>
 <translation id="5026874946691314267">Ez ne jelenjen meg többé</translation>
 <translation id="5027550639139316293">E-mail tanúsítvány</translation>
@@ -5300,7 +5300,7 @@ kicsinyítéshez pedig a Ctrl + Alt + Fényerő csökkentése billentyűpara
 <translation id="5031769842769721381">{SELECTED_ITEMS,plural, =0{Címek}=1{Címek ({SELECTED_ITEMS})}other{Címek ({SELECTED_ITEMS})}}</translation>
 <translation id="5032430150487044192">Nem lehet létrehozni a QR-kódot.</translation>
 <translation id="5033137252639132982">Nem használhatnak mozgásérzékelőket</translation>
-<translation id="4823808348311910890">A(z) <ph name="ACTOR_NAME"/> használhatja a Brave Jelszókezelőt az Ön nevében történő bejelentkezéshez. <ph name="BEGIN_LINK"/>További információ arról, hogy a(z) <ph name="ACTOR_NAME"/> hogyan kezeli az Ön adatait<ph name="END_LINK"/>.</translation>
+<translation id="4823808348311910890">A(z) <ph name="ACTOR_NAME"/> használhatja a Crux Jelszókezelőt az Ön nevében történő bejelentkezéshez. <ph name="BEGIN_LINK"/>További információ arról, hogy a(z) <ph name="ACTOR_NAME"/> hogyan kezeli az Ön adatait<ph name="END_LINK"/>.</translation>
 <translation id="5035846135112863536">Az alábbi „További részletek” lehetőséget választva további információt kaphat a következőről: <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/>.</translation>
 <translation id="5037676449506322593">Összes kiválasztása</translation>
 <translation id="5038621320029329200">Megbízható tanúsítványok</translation>
@@ -5415,7 +5415,7 @@ kicsinyítéshez pedig a Ctrl + Alt + Fényerő csökkentése billentyűpara
 <translation id="5119173345047096771">Mozilla Firefox</translation>
 <translation id="5120886753782992638">Kattints ide a következő megnyitásához: <ph name="APPROVED_URL"/></translation>
 <translation id="5121130586824819730">A merevlemez megtelt. Kérjük, mentsen másik helyre, vagy szabadítson fel elegendő helyet a merevlemezen.</translation>
-<translation id="2995025030822668865">Brave Kereső az oldalsó panelen</translation>
+<translation id="2995025030822668865">Crux Kereső az oldalsó panelen</translation>
 <translation id="5123433949759960244">Kosárlabda</translation>
 <translation id="5125714798187802869">Bekapcsolás</translation>
 <translation id="5125751979347152379">Érvénytelen URL</translation>
@@ -5430,11 +5430,11 @@ kicsinyítéshez pedig a Ctrl + Alt + Fényerő csökkentése billentyűpara
 <translation id="5130080518784460891">Eten</translation>
 <translation id="5130675701626084557">Nem sikerült a profil letöltése. Próbálja újra később, vagy forduljon segítségért a szolgáltatóhoz.</translation>
 <translation id="5131591206283983824">Koppintással húzás az érintőpadon</translation>
-<translation id="112893101983775894">A Google Drive-tartalmaihoz való hozzáférés csak a fájlkeresési funkció biztosítása érdekében szükséges. Nem használjuk fel a Brave Kereső továbbfejlesztésére. A Brave nem fér hozzá az Ön Google Drive-tartalmaihoz, kivéve, ha Ön kifejezetten feltölt egy fájlt.</translation>
+<translation id="112893101983775894">A Google Drive-tartalmaihoz való hozzáférés csak a fájlkeresési funkció biztosítása érdekében szükséges. Nem használjuk fel a Crux Kereső továbbfejlesztésére. A Crux nem fér hozzá az Ön Google Drive-tartalmaihoz, kivéve, ha Ön kifejezetten feltölt egy fájlt.</translation>
 <translation id="5133035646508467110">Ha másokkal is megosztja ezt az eszközt, ujjlenyomata segítségével igazolhatja személyazonosságát, amikor mentett jelszót használ.</translation>
 <translation id="5135533361271311778">Nem sikerült létrehozni a könyvjelzőelemet.</translation>
 <translation id="513555878193063507">Új APN hozzáadása</translation>
-<translation id="3013375958255760305">A kép megkeresése a Brave-lal</translation>
+<translation id="3013375958255760305">A kép megkeresése a Crux-lal</translation>
 <translation id="5136343472380336530">Győződjön meg arról, hogy mindkét eszköz fel van oldva, közel vannak egymáshoz, és be van rajtuk kapcsolva a Bluetooth. <ph name="LINK_BEGIN"/>További információ<ph name="LINK_END"/>.</translation>
 <translation id="5136529877787728692">F7</translation>
 <translation id="5138227688689900538">Kevesebb megjelenítése</translation>
@@ -5649,7 +5649,7 @@ kicsinyítéshez pedig a Ctrl + Alt + Fényerő csökkentése billentyűpara
 <translation id="5298315677001348398">Biztosan folytatja, és engedélyezi, hogy ez a szoftver módosításokat végezhessen az eszközön?</translation>
 <translation id="5299109548848736476">Nincs nyomon követés</translation>
 <translation id="5299558715747014286">Lapcsoportok megtekintése és kezelése</translation>
-<translation id="5300667117276823109">Sem a Geminivel folytatott beszélgetéseit, sem a <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Brave Workspace-adatait<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> nem vizsgáljuk felül, és nem használjuk fel őket a generatív AI-modellek továbbfejlesztéséhez sem. A Gemini egy mesterséges intelligencia, amely hibázhat.</translation>
+<translation id="5300667117276823109">Sem a Geminivel folytatott beszélgetéseit, sem a <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Crux Workspace-adatait<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> nem vizsgáljuk felül, és nem használjuk fel őket a generatív AI-modellek továbbfejlesztéséhez sem. A Gemini egy mesterséges intelligencia, amely hibázhat.</translation>
 <translation id="5301398529256275325">Próbáljon meg olyan kérdéseket feltenni, mint például „foglald össze ezt az oldalt”, vagy tegyen fel saját kérdést.</translation>
 <translation id="5301954838959518834">Rendben, értem</translation>
 <translation id="5302032366299160685">Az újrapróbálkozás előtt várja meg, amíg megnyílik a fájl</translation>
@@ -5907,7 +5907,7 @@ Több kapcsolót is hozzárendelhet ehhez a művelethez.</translation>
 <translation id="5501809658163361512">{COUNT,plural, =1{Nem sikerült <ph name="ATTACHMENTS"/> fogadása innen: <ph name="DEVICE_NAME"/>}other{Nem sikerült <ph name="ATTACHMENTS"/> fogadása innen: <ph name="DEVICE_NAME"/>}}</translation>
 <translation id="5501979953419946416">Valami új írása</translation>
 <translation id="5502500733115278303">A Firefox alkalmazásból importálva</translation>
-<translation id="8276179085852351028">A kép megkeresése a Brave-lal</translation>
+<translation id="8276179085852351028">A kép megkeresése a Crux-lal</translation>
 <translation id="5503910407200952415">{NUM_PROFILES,plural, =1{A profil &amp;bezárása}other{A profil &amp;bezárása (# ablak)}}</translation>
 <translation id="5503982651688210506">A(z) <ph name="HOST"/> továbbra is használhatja és mozgathatja a kamerát, valamint használhatja a mikrofont</translation>
 <translation id="5505307013568720083">Elfogyott a tinta</translation>
@@ -6082,7 +6082,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="5645369002069651355">E-mail-cím ellenőrzése</translation>
 <translation id="5646376287012673985">Tartózkodási hely</translation>
 <translation id="5646558797914161501">Üzletember</translation>
-<translation id="3783963471691739258">A(z) „<ph name="SEARCH_TERMS"/>” keresése a Brave-on</translation>
+<translation id="3783963471691739258">A(z) „<ph name="SEARCH_TERMS"/>” keresése a Crux-on</translation>
 <translation id="5647989922796038257">Az összes hangkimenet is legyen megosztva</translation>
 <translation id="5648021990716966815">Mikrofon jack csatlakozója</translation>
 <translation id="5648166631817621825">Az elmúlt 7 napból</translation>
@@ -6092,7 +6092,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="565461030474814383">Menti a fiókba?</translation>
 <translation id="5654751240928365405">Ez a bővítmény ki lett kapcsolva, mert már nem támogatott</translation>
 <translation id="5655823808357523308">Beállíthatja, hogy a színek miként jelenjenek meg a képernyőn</translation>
-<translation id="4196805003686694274">Visszajelzés küldése a Brave-nak</translation>
+<translation id="4196805003686694274">Visszajelzés küldése a Crux-nak</translation>
 <translation id="5656944594833183876">Segítségkérés a feladatokhoz</translation>
 <translation id="5659593005791499971">E-mail</translation>
 <translation id="5663459693447872156">Automatikus váltás félszélesség módra</translation>
@@ -6161,7 +6161,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="5724723163580775373">Nagy fókusz</translation>
 <translation id="5725112283692663422">Visszajelzés küldése a Téma létrehozása AI-jal funkcióval kapcsolatban</translation>
 <translation id="5727728807527375859">A bővítmények, alkalmazások és témák esetleg károsíthatják számítógépét. Biztosan folytatja?</translation>
-<translation id="5538728979139612034">A lapok meg lesznek osztva, hogy relevánsabb válaszokat kaphasson. A Brave felhasználja a megnyitott lap tartalmát és URL-jét, amikor Ön új csevegést indít. Ezt a beállítást bármikor módosíthatja.</translation>
+<translation id="5538728979139612034">A lapok meg lesznek osztva, hogy relevánsabb válaszokat kaphasson. A Crux felhasználja a megnyitott lap tartalmát és URL-jét, amikor Ön új csevegést indít. Ezt a beállítást bármikor módosíthatja.</translation>
 <translation id="2107224060567800228">Összekapcsolt Crux-szolgáltatások</translation>
 <translation id="5729712731028706266">&amp;Megtekintés</translation>
 <translation id="5731247495086897348">Beille&amp;sztés</translation>
@@ -6197,7 +6197,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="5758631781033351321">Itt láthatja majd az olvasólistáját</translation>
 <translation id="5759397201362801675">Válasszon hangulatot</translation>
 <translation id="5759728514498647443">A(z) <ph name="APP_NAME"/> alkalmazáson keresztül nyomtatásra küldött dokumentumait a(z) <ph name="APP_NAME"/> is elolvashatja.</translation>
-<translation id="479627652412010603">A böngészési adatok (<ph name="URL"/>) törlésével együtt, ami kiléptetheti a google.com webhelyéről. <ph name="LEARN_MORE"/></translation>
+<translation id="1078284875970359597">A böngészési adatok (<ph name="URL"/>) törlésével együtt, ami kiléptetheti a google.com webhelyéről. <ph name="LEARN_MORE"/></translation>
 <translation id="576283132499202180">Ha szeretnéd, hogy a szülőd beállításaival nagyobb biztonságban legyél az interneten, jelentkezz be a saját profilodba a következő e-mail-címmel: <ph name="USER_EMAIL"/></translation>
 <translation id="5763175484528521679">Frissítési hiba</translation>
 <translation id="5763751966069581670">Nem található USB-eszköz</translation>
@@ -6217,7 +6217,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="5776450228446082914">Olyan webhelyek listája, amelyek bármelyik böngészőben megnyithatók.</translation>
 <translation id="5776571780337000608">Ezzel az alkalmazással támogatott fájlokat nyithat meg és szerkeszthet a fájlböngészőben és más alkalmazásokban. Ha szabályozni szeretné, hogy mely fájlok nyíljanak meg alapértelmezés szerint ebben az alkalmazásban, <ph name="BEGIN_LINK"/>itt tájékozódhat arról, hogy miként állíthat be alapértelmezett alkalmazásokat az eszközén<ph name="END_LINK"/>.</translation>
 <translation id="4846204067081059585">A Crux megnyitása</translation>
-<translation id="5778491106820461378">A bejelentkezett Brave-fiókokat a <ph name="LINK_BEGIN"/>Beállításokban<ph name="LINK_END"/> kezelheti. A webhelyek és alkalmazások számára megadott engedélyek az összes fiókra érvényesek lehetnek. Ha nem szeretné, hogy a webhelyek és alkalmazások hozzáférjenek a fiókadataihoz, vendégként jelentkezzen be a(z) <ph name="DEVICE_TYPE"/> eszközön.</translation>
+<translation id="5778491106820461378">A bejelentkezett Crux-fiókokat a <ph name="LINK_BEGIN"/>Beállításokban<ph name="LINK_END"/> kezelheti. A webhelyek és alkalmazások számára megadott engedélyek az összes fiókra érvényesek lehetnek. Ha nem szeretné, hogy a webhelyek és alkalmazások hozzáférjenek a fiókadataihoz, vendégként jelentkezzen be a(z) <ph name="DEVICE_TYPE"/> eszközön.</translation>
 <translation id="5780011244986845107">A kiválasztott mappa bizalmas fájlokat tartalmaz. Biztosan állandó olvasási hozzáférést szeretne adni a(z) „<ph name="APP_NAME"/>” alkalmazásnak a mappához?</translation>
 <translation id="5780973441651030252">Folyamatprioritás</translation>
 <translation id="5781120434102258025">Az iskolai fiókjában lévő adatok személyes fiókba történő áthelyezése</translation>
@@ -6394,7 +6394,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="5906974869830879618">Adja meg a PIN-kódot</translation>
 <translation id="5908474332780919512">Alkalmazás indítása bejelentkezéskor</translation>
 <translation id="5910363049092958439">Ké&amp;p mentése másként...</translation>
-<translation id="2862917592194634846">Brave Fordító</translation>
+<translation id="3401744624913381325">Crux Fordító</translation>
 <translation id="5911497236110691522">A következő beviteli módszerre való váltáshoz nyomja le a(z) <ph name="KEY_CODES"/> billentyűkombinációt</translation>
 <translation id="5911545422157959623">Vendég módban nem állnak rendelkezésre a könyvjelzők</translation>
 <translation id="5914016309240354769">Természet</translation>
@@ -6432,7 +6432,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="594048410531370124">Ismeretlen billentyű. Nyomja le bármelyik billentyűt <ph name="RESPONSE"/>.</translation>
 <translation id="5940614040566393493">Tanács kérése</translation>
 <translation id="5941711191222866238">Kis méret</translation>
-<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 jelszót csak erre az eszközre ment a rendszer. Ha szeretné más eszközökön is használni, mentse Brave-fiókjába.}other{{PASSWORD_COUNT} jelszó csak ezen az eszközön kerül mentésre. Ha a többi eszközén is használni szeretné őket, mentse őket a Brave-fiókjába.}}</translation>
+<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 jelszót csak erre az eszközre ment a rendszer. Ha szeretné más eszközökön is használni, mentse Crux-fiókjába.}other{{PASSWORD_COUNT} jelszó csak ezen az eszközön kerül mentésre. Ha a többi eszközén is használni szeretné őket, mentse őket a Crux-fiókjába.}}</translation>
 <translation id="594221546068848596">Keresés az oldalon a következővel: <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
 <translation id="5942779427914696408">Az eszköz láthatósága</translation>
 <translation id="5943127421590245687">Sikeres igazolás. Helyi adatainak feloldásához és helyreállításához adja meg régi <ph name="DEVICE_TYPE"/>-jelszavát.</translation>
@@ -6503,7 +6503,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="5987624353990540124">{COUNT,plural, =1{Az izolált ablak nem fog megnyílni az újraindítás után.}other{{COUNT} izolált ablak nem fog újra megnyílni az újraindítás után.}}</translation>
 <translation id="598810097218913399">Hozzárendelés eltávolítása</translation>
 <translation id="5988563937187882754">Jobbra nézés</translation>
-<translation id="1269111638239876694">A webhelyek közötti böngészés során az oldalak tartalmát a rendszer titkosítja és az Ön eszközére menti. Ez hatással lehet a Brave teljesítményére.</translation>
+<translation id="1269111638239876694">A webhelyek közötti böngészés során az oldalak tartalmát a rendszer titkosítja és az Ön eszközére menti. Ez hatással lehet a Crux teljesítményére.</translation>
 <translation id="5990266201903445068">Csak Wi-Fi</translation>
 <translation id="5990386583461751448">Fordítás</translation>
 <translation id="5991039386730545918">A kiválasztott oldalszín-összeállítás csak akkor van használatban, ha a rendszer nagy kontrasztú módja be van kapcsolva</translation>
@@ -6528,7 +6528,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="6007053304250788613">Csak egy kijelző zárható ki Tükör módban</translation>
 <translation id="6007240208646052708">A hangalapú keresés nem áll rendelkezésre az Ön nyelvén.</translation>
 <translation id="6007858579659393165">A lapok új, átlátszó megjelenést kaptak</translation>
-<translation id="2626511583221319874">Ha be van kapcsolva, a Brave Fordító lefordítja a webhelyeket a kívánt nyelvre. A webhelyek automatikus lefordítására is alkalmas.</translation>
+<translation id="228427071357084599">Ha be van kapcsolva, a Crux Fordító lefordítja a webhelyeket a kívánt nyelvre. A webhelyek automatikus lefordítására is alkalmas.</translation>
 <translation id="6011193465932186973">Ujjlenyomat</translation>
 <translation id="6011308810877101166">Keresési javaslatok javítása</translation>
 <translation id="6011908034087870826">Link küldése a következő eszközre: <ph name="DEVICE_NAME"/></translation>
@@ -6570,7 +6570,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="6052488962264772833">Az átküldés elindításához írja be a hozzáférési kódot</translation>
 <translation id="6052557981901634648">Terv készítése</translation>
 <translation id="6052976518993719690">SSL tanúsítványkibocsátó</translation>
-<translation id="5270972322901415631">Keresés az oldalon a Brave-lal…</translation>
+<translation id="5270972322901415631">Keresés az oldalon a Crux-lal…</translation>
 <translation id="6054284857788651331">Legutóbb bezárt lapcsoport</translation>
 <translation id="6054819000749443354">Rendszerbeállítások megnyitása</translation>
 <translation id="6054961935262556546">Láthatóság módosítása</translation>
@@ -6648,7 +6648,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="6110794992500777605">Saját parancsikonok és webhelyek</translation>
 <translation id="611080676871930948">Visszajelzés küldése az olvasási módról</translation>
 <translation id="6111718295497931251">A Google Drive-hozzáférés megvonása</translation>
-<translation id="934027498329250030">Kérdés feltevése a Brave-nak erről: „<ph name="SEARCH_TERMS"/>”</translation>
+<translation id="934027498329250030">Kérdés feltevése a Crux-nak erről: „<ph name="SEARCH_TERMS"/>”</translation>
 <translation id="6112727384379533756">Jegy felvétele</translation>
 <translation id="7676995779436500297">Állítsa be az alapértelmezett keresőmotort a Crux böngészőhöz és a(z) <ph name="DEVICE_TYPE"/> indítójához</translation>
 <translation id="6113832060210023016">indító + kattintás</translation>
@@ -6816,7 +6816,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="6239558157302047471">&amp;Keret újratöltése</translation>
 <translation id="6240637845286751292">Engedélyezve. Kapcsolja be a <ph name="LINK_BEGIN"/>rendszer helyhozzáférését<ph name="LINK_END"/>.</translation>
 <translation id="6240821072888636753">Mindig kérdezzen rá</translation>
-<translation id="4174528239215311406">Ha az operációs rendszerrel szeretné használni a Jelszókezelőt, indítsa újra a Brave-ot, és engedélyezze a számítógép jelszókezelőjéhez való hozzáférést. Megnyitott lapjai az újraindítás után újra meg fognak nyílni.</translation>
+<translation id="4174528239215311406">Ha az operációs rendszerrel szeretné használni a Jelszókezelőt, indítsa újra a Crux-ot, és engedélyezze a számítógép jelszókezelőjéhez való hozzáférést. Megnyitott lapjai az újraindítás után újra meg fognak nyílni.</translation>
 <translation id="6241530762627360640">A rendszerrel párosított Bluetooth-eszközökkel kapcsolatos információk elérése és a közeli Bluetooth-eszközök felderítése.</translation>
 <translation id="6241844896329831164">Nincs szükség hozzáférésre</translation>
 <translation id="6242589501614145408">Biztonsági hardverkulcs visszaállítása</translation>
@@ -6825,7 +6825,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="6243774244933267674">A szerver nem érhető el</translation>
 <translation id="6244245036423700521">ONC-fájl importálása</translation>
 <translation id="6244558433635108262">{COUNT,plural, =1{Az izolált ablak nem fog újra megnyílni.}other{A(z) # izolált ablak nem fog újra megnyílni.}}</translation>
-<translation id="5455369595872837596">Mentett jelszavához a Brave Jelszókezelőben férhet hozzá.</translation>
+<translation id="5455369595872837596">Mentett jelszavához a Crux Jelszókezelőben férhet hozzá.</translation>
 <translation id="2608597470221789302">Crux Jelszókezelő</translation>
 <translation id="6247620186971210352">Nem található alkalmazás</translation>
 <translation id="6247708409970142803"><ph name="PERCENTAGE"/>%</translation>
@@ -6852,7 +6852,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="6264485186158353794">Vissza a biztonsághoz</translation>
 <translation id="6264636978858465832">A Jelszókezelőnek további hozzáférésre van szüksége</translation>
 <translation id="626495329434552273">A következők felülbírálhatják a billentyűzetbeviteleket</translation>
-<translation id="4597203564165191879">Amikor be van jelentkezve, az összes eszközén használhatja a Brave-fiókjába mentett könyvjelzőket, bővítményeket és egyebeket.</translation>
+<translation id="4597203564165191879">Amikor be van jelentkezve, az összes eszközén használhatja a Crux-fiókjába mentett könyvjelzőket, bővítményeket és egyebeket.</translation>
 <translation id="6265159465845424232">Kérdezzen rá a Microsoft-fájlok Microsoft OneDrive-ba való másolása vagy áthelyezése előtt</translation>
 <translation id="6265687851677020761">Port eltávolítása</translation>
 <translation id="6266532094411434237">Csatlakozás a következőhöz: <ph name="DEVICE"/></translation>
@@ -6985,7 +6985,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="6372413553057593904">Inaktív lap a következőben: „<ph name="WINDOW_TITLE"/>”</translation>
 <translation id="6374077068638737855">Iceweasel</translation>
 <translation id="6374469231428023295">Próbálja újra</translation>
-<translation id="3816315808514424202">A Brave-alkalmazások régi verziói 2022 decembere után nem nyílnak majd meg Linux rendszerű eszközökön. Kérje meg a rendszergazdát, hogy frissítsen az új verzióra, vagy távolítsa el ezt az alkalmazást.</translation>
+<translation id="3816315808514424202">A Crux-alkalmazások régi verziói 2022 decembere után nem nyílnak majd meg Linux rendszerű eszközökön. Kérje meg a rendszergazdát, hogy frissítsen az új verzióra, vagy távolítsa el ezt az alkalmazást.</translation>
 <translation id="6377268785556383139">1 találat a következőre: <ph name="SEARCH_TEXT"/></translation>
 <translation id="6378392501584240055">Wi-Fi-hálózatok megnyitása</translation>
 <translation id="6379228010899751161">Igazolja személyazonosságát, hogy mindig használhassa a fiókjában (<ph name="ACCOUNT_EMAIL"/>) lévő jelszavakat</translation>
@@ -7029,7 +7029,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="6410257289063177456">Képfájlok</translation>
 <translation id="6410328738210026208">Csatorna módosítása és Powerwash</translation>
 <translation id="6410390304316730527">A Biztonságos Böngészés megvédi azoktól a támadóktól, akik megpróbálják csellel rávenni Önt valamilyen kockázatos dologra, például arra, hogy rosszindulatú szoftvert telepítsen, vagy felfedje személyes adatait (jelszavakat, telefonszámokat, bankkártyaadatokat stb). Ha kikapcsolja, legyen óvatos, amikor ismeretlen vagy kétes hírű webhelyeket keres fel.</translation>
-<translation id="6953547846348320454">Amikor be van jelentkezve, az összes eszközén használhatja a Brave-fiókjába mentett témákat, beállításokat és egyebeket.</translation>
+<translation id="6953547846348320454">Amikor be van jelentkezve, az összes eszközén használhatja a Crux-fiókjába mentett témákat, beállításokat és egyebeket.</translation>
 <translation id="6411135999030237579">A billentyű automatikus újbóli bevitele nyomva tartás esetén</translation>
 <translation id="6415757856498750027">A „w” karakter beírása a „ư” karakter megjelenítéséhez</translation>
 <translation id="6415900369006735853">Internetkapcsolat telefonon keresztül</translation>
@@ -7149,7 +7149,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="6508261954199872201">Alkalmazás: <ph name="APP_NAME"/></translation>
 <translation id="6511827214781912955">Fontolja meg a(z) <ph name="FILENAME"/> törlését, hogy az eszközt használó többi személy ne láthassa az Ön jelszavait</translation>
 <translation id="6512759338201777379"><ph name="INDEX"/>. generált <ph name="SUBJECT"/> kép, <ph name="MOOD"/> hangulattal.</translation>
-<translation id="6513247462497316522">A Brave mobil-adatforgalmat fog használni, ha nem kapcsolódik másik hálózathoz.</translation>
+<translation id="6513247462497316522">A Crux mobil-adatforgalmat fog használni, ha nem kapcsolódik másik hálózathoz.</translation>
 <translation id="6514010653036109809">Rendelkezésre álló eszköz:</translation>
 <translation id="6516990372629061585">Linux rendszerről importált tanúsítványok megtekintése</translation>
 <translation id="6517382055541687102">A kiválasztott eszköz a következőre módosult: <ph name="DEVICE_NAME"/></translation>
@@ -7177,7 +7177,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="6532101170117367231">Mentés a Google Drive-ba</translation>
 <translation id="6532106788206463496">Módosítások mentése</translation>
 <translation id="6532663472409656417">Vállalati regisztráció</translation>
-<translation id="2326703104633309781">A Brave Fordító használata</translation>
+<translation id="8098455589568010142">A Crux Fordító használata</translation>
 <translation id="65334502113648172">A nyílbillentyűkkel szűkítheti vagy bővítheti a megjelenítési területet. A megjelenítési terület mozgatásához nyomja le a Shift és a + billentyűt, majd használja a nyílbillentyűket.</translation>
 <translation id="6534018044332449019">Nincsenek telepítve alkalmazások.</translation>
 <translation id="6535331821390304775">Engedélyezze, hogy a(z) <ph name="ORIGIN"/> az ilyen típusú linkeket mindig a társított alkalmazással nyissa meg</translation>
@@ -7196,7 +7196,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="6547354035488017500">Szabadítson fel legalább 512 MB tárhelyet, máskülönben eszköze lefagy. Tárhely felszabadításához töröljön fájlokat az eszköz tárhelyéről.</translation>
 <translation id="6548240707386871455">A továbbfejlesztett automatikus kitöltés billentyűparancsa</translation>
 <translation id="654871471440386944">Bekapcsolja a billentyűzettel böngészést?</translation>
-<translation id="2892841437207418944">A Brave Kereső oldalsó paneljének megnyitása</translation>
+<translation id="2892841437207418944">A Crux Kereső oldalsó paneljének megnyitása</translation>
 <translation id="6549038875972762904">Újbóli beállítás</translation>
 <translation id="6550675742724504774">Beállítások</translation>
 <translation id="6550790536557204077"><ph name="BEGIN_LINK"/>Profilját a következő kezeli<ph name="END_LINK"/>: <ph name="MANAGER"/></translation>
@@ -7294,7 +7294,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="6613267708691765962">Rosszindulatú programok keresése…</translation>
 <translation id="6614219106064338118">Csevegés indítása</translation>
 <translation id="6615455863669487791">Megjelenítés</translation>
-<translation id="5146630705831894319">A Brave Fordító használatának felajánlása más nyelvű webhelyeknél és PDF-eknél</translation>
+<translation id="3900309297645615926">A Crux Fordító használatának felajánlása más nyelvű webhelyeknél és PDF-eknél</translation>
 <translation id="6618013221808317456">A webhelyek nem használhatnak JavaScript-optimalizálást</translation>
 <translation id="6618154741503063152">Nem sikerült a feltöltés. A mellékletek nem engedélyezettek.</translation>
 <translation id="6619058681307408113">Line Printer Daemon (LPD)</translation>
@@ -7388,7 +7388,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="6686665106869989887">Lap jobbra helyezve</translation>
 <translation id="6686676261102452995">Ma nyitotta meg</translation>
 <translation id="6686817083349815241">Jelszó mentése</translation>
-<translation id="8244419959467378067">A Brave Jelszókezelő PIN-kódjának módosítása</translation>
+<translation id="8244419959467378067">A Crux Jelszókezelő PIN-kódjának módosítása</translation>
 <translation id="6687079240787935001">A következők elrejtése: <ph name="MODULE_TITLE"/></translation>
 <translation id="6689092196793298127">Rendező</translation>
 <translation id="6689948774466767379">Egérgombok</translation>
@@ -7414,7 +7414,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="6707389671160270963">SSL-ügyféltanúsítvány</translation>
 <translation id="6707671917294473995">A webhelyek nem használhatják a kamerát</translation>
 <translation id="6709002550153567782">{NUM_PAGES,plural, =0{<ph name="PAGE_TITLE"/>}=1{<ph name="PAGE_TITLE"/> és további 1 lap}other{<ph name="PAGE_TITLE"/> és további # lap}}</translation>
-<translation id="8994139474789535427">Brave-szolgáltatások beállításai</translation>
+<translation id="8994139474789535427">Crux-szolgáltatások beállításai</translation>
 <translation id="6710213216561001401">Előző</translation>
 <translation id="6710394144992407503">Helyesírási hibák keresése szöveg weboldalakon való beírásakor</translation>
 <translation id="6711236403841768371"><ph name="END_DATE"/> előtt</translation>
@@ -7501,7 +7501,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="6777817260680419853">Átirányítás letiltva</translation>
 <translation id="6777845730143344223">További információ a Passpoint-előfizetésekről</translation>
 <translation id="6779092717724412415">Ehhez hasonló kiemelés létrehozásához válassza ki a kívánt szöveget, majd kattintson a jobb egérgombbal.</translation>
-<translation id="4302311572898487420">A Brave Jelszókezelő hozzáférést igényel a macOS Keychain szolgáltatásához</translation>
+<translation id="4302311572898487420">A Crux Jelszókezelő hozzáférést igényel a macOS Keychain szolgáltatásához</translation>
 <translation id="677965093459947883">Nagyon kicsi</translation>
 <translation id="6781005693196527806">&amp;Keresők beállítása…</translation>
 <translation id="6781284683813954823">Ünnepi embléma linkje</translation>
@@ -7578,7 +7578,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="6825184156888454064">Rendezés név szerint</translation>
 <translation id="6827121912381363404">Az összes bővítmény olvashatja és módosíthatja a következőt: <ph name="PERMITTED_SITE"/></translation>
 <translation id="1553548525520681305">Az Ön alkalmazásai és beállításai szinkronizálódnak minden olyan ChromeOS-eszközön, amelyen be van jelentkezve a Crux-fiókjával. A böngésző szinkronizálási beállításait a <ph name="LINK_BEGIN"/>Crux-beállításokban<ph name="LINK_END"/> találja.</translation>
-<translation id="8295391943105726234">A Brave-alkalmazások régi verziói 2022 decembere után nem nyílnak majd meg Windows rendszerű eszközökön. Kérje meg a rendszergazdát, hogy frissítsen az új verzióra, vagy távolítsa el ezt az alkalmazást.</translation>
+<translation id="8295391943105726234">A Crux-alkalmazások régi verziói 2022 decembere után nem nyílnak majd meg Windows rendszerű eszközökön. Kérje meg a rendszergazdát, hogy frissítsen az új verzióra, vagy távolítsa el ezt az alkalmazást.</translation>
 <translation id="6828182567531805778">Az adatok szinkronizálásához adja meg az összetett jelszavát</translation>
 <translation id="6828860976882136098">Nem sikerült beállítani az automatikus frissítéseket az összes felhasználó számára (előzetes lekérdezés végrehajtási hibája: <ph name="ERROR_NUMBER"/>)</translation>
 <translation id="3612701497488177767">Azért van szem előtt a naptára, hogy könnyedén el tudjon navigálni a következő eseményéhez a Crux Naptárban.
@@ -7650,7 +7650,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="6871644448911473373">OCSP válaszadó: <ph name="LOCATION"/></translation>
 <translation id="6871860225073478239">Nyelvek…</translation>
 <translation id="6873156759937047811">PIN-kód:</translation>
-<translation id="5189979109199910058">Ha be van kapcsolva, a Brave Fordító lefordítja a webhelyeket és a PDF-eket a kívánt nyelvre. A webhelyek automatikus lefordítására is alkalmas.</translation>
+<translation id="1461267037776518038">Ha be van kapcsolva, a Crux Fordító lefordítja a webhelyeket és a PDF-eket a kívánt nyelvre. A webhelyek automatikus lefordítására is alkalmas.</translation>
 <translation id="6873571253135628430">Webhelyengedélyek módosítása</translation>
 <translation id="6874986444867497677">A telepítést nem sikerült befejezni. Próbálja újra, vagy zárja be ezt az ablakot.</translation>
 <translation id="6876155724392614295">Kerékpár</translation>
@@ -7683,7 +7683,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="6900654715912436255">Biztosan törölni szeretné ezt a keresőmotort?</translation>
 <translation id="6900883974539674431">Létrehozhat lapcsoportokat, amelyeket a böngésző automatikusan ment és frissít az összes eszközén</translation>
 <translation id="6901024547292737736"><ph name="MAX_CHAR_COUNT"/>/<ph name="ACTUAL_CHAR_COUNT"/></translation>
-<translation id="726370530125960771">A böngészési előzmények közötti kereséskor a böngésző elküldi az előzmények közötti kereséseket, a legjobb egyezések oldaltartalmait, valamint a modell által generált kimeneteket a Brave-nak.</translation>
+<translation id="726370530125960771">A böngészési előzmények közötti kereséskor a böngésző elküldi az előzmények közötti kereséseket, a legjobb egyezések oldaltartalmait, valamint a modell által generált kimeneteket a Crux-nak.</translation>
 <translation id="6902066522699286937">Meghallgatni kívánt hang</translation>
 <translation id="6902336033320348843">Nem támogatott szakasz: <ph name="ERROR_LINE"/></translation>
 <translation id="7118551257572502094">Adatait szinkronizálja a rendszer az összes olyan Crux böngészőben, amelyeken bekapcsolta a szinkronizálást erre a fiókra vonatkozóan. A ChromeOS szinkronizálási lehetőségeiért lépjen a <ph name="LINK_BEGIN"/>ChromeOS beállításaihoz<ph name="LINK_END"/>.</translation>
@@ -7752,7 +7752,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="695817292005698051">Kézmozdulat-észlelési küszöb</translation>
 <translation id="6959882218873172284">POST-kérés</translation>
 <translation id="6960133692707095572">Felkeresés jegy nélkül</translation>
-<translation id="8979541182892637256">Nem sikerült letölteni a(z) <ph name="LANGUAGE"/> nyelvű beszédfájlokat. A letöltést később kísérli meg a rendszer. A letöltés befejeződéséig a rendszer elküldi a beszédet a Brave-nak feldolgozásra.</translation>
+<translation id="8979541182892637256">Nem sikerült letölteni a(z) <ph name="LANGUAGE"/> nyelvű beszédfájlokat. A letöltést később kísérli meg a rendszer. A letöltés befejeződéséig a rendszer elküldi a beszédet a Crux-nak feldolgozásra.</translation>
 <translation id="6961327401577924850">A webhelyek általában olyan funkciók használatához keresnek Bluetooth-eszközöket, mint például a kevés energiát fogyasztó jelzők, az egészségügyi vagy sportsegédeszközök, illetve az okosizzók beállítása és szinkronizálása.</translation>
 <translation id="6963772203726867701">Nincs észlelve</translation>
 <translation id="6963872466817251924">Szövegkurzor-kiemelő</translation>
@@ -7856,7 +7856,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="7030304022046916278">Elküldi az URL-eket a Biztonságos Böngészésnek ellenőrzésre.</translation>
 <translation id="7030695672997239647">Kattintson jobb gombbal valamelyik lapfülre, és válassza a „Lap hozzáadása csoporthoz”, majd az „Új csoport” lehetőséget.</translation>
 <translation id="7031608529463141342"><ph name="WINDOW_TITLE"/> – soros port csatlakoztatva</translation>
-<translation id="7014059615108255384">Brave-fiók: <ph name="USER_EMAIL"/></translation>
+<translation id="7014059615108255384">Crux-fiók: <ph name="USER_EMAIL"/></translation>
 <translation id="7033616203784997570">Legfeljebb 62 karaktert adhat meg</translation>
 <translation id="7033731598469029604">Automatikus böngészés</translation>
 <translation id="70356134210715500">Azonosítókulcsok használata</translation>
@@ -7866,7 +7866,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="7037509989619051237">Szövegfelolvasó előnézete</translation>
 <translation id="7037633074390821254">DNS- vagy CIDR-korlátozás</translation>
 <translation id="7038632520572155338">Kapcsolóalapú hozzáférés</translation>
-<translation id="7038710352229712897">Másik Brave-fiók létrehozása <ph name="USER_NAME"/> számára</translation>
+<translation id="7038710352229712897">Másik Crux-fiók létrehozása <ph name="USER_NAME"/> számára</translation>
 <translation id="7039326228527141150"><ph name="VENDOR_NAME"/> szolgáltatótól származó USB-eszközök elérése</translation>
 <translation id="7039697949826432881">Nem sikerült a feltöltés. A fájl meghaladja a maximális támogatott méretet (<ph name="MAX_FILE_SIZE"/> MB).</translation>
 <translation id="7039912931802252762">Microsoft - bejelentkezés intelligens kártya használatával</translation>
@@ -7920,7 +7920,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="5104901478213157523">Kérdés feltétele a Crux-nak az oldalról: <ph name="PAGE_TITLE"/></translation>
 <translation id="708550780726587276">(nincs konfigurálva)</translation>
 <translation id="7086377898680121060">fényerő növelése</translation>
-<translation id="7086672505018440886">A Brave naplófájljai is kerüljenek be az archívumba.</translation>
+<translation id="7086672505018440886">A Crux naplófájljai is kerüljenek be az archívumba.</translation>
 <translation id="7088434364990739311">A frissítés ellenőrzésének elindítása sikertelen (hibakód: <ph name="ERROR"/>).</translation>
 <translation id="7088960765736518739">Kapcsolóalapú hozzáférés</translation>
 <translation id="7089253021944603172">A lap újra aktív</translation>
@@ -8321,7 +8321,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="7395774987022469191">Teljes képernyő</translation>
 <translation id="7396017167185131589">A megosztott mappák itt jelennek meg</translation>
 <translation id="7396845648024431313">A(z) <ph name="APP_NAME"/>  el fog indulni a rendszer indításakor, és akkor is tovább fut a háttérben, ha már bezárta az összes többi <ph name="PRODUCT_NAME"/>-ablakot.</translation>
-<translation id="7398815534290329738">A csevegéseket átnézzük és felhasználjuk a Brave AI fejlesztéséhez. A Gemini egy mesterséges intelligencia, amely hibázhat. Előfordulhat, hogy egyes tartalmak nem mindenki számára megfelelők. <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>Kezelheti a tevékenységeit<ph name="END_LINK_MANAGE_ACTIVITY"/>, beleértve a tartózkodási helyére vonatkozó adatokat is. <ph name="BEGIN_LINK_LEARN_MORE"/>További információ a választási lehetőségekről<ph name="END_LINK_LEARN_MORE"/>.</translation>
+<translation id="7398815534290329738">A csevegéseket átnézzük és felhasználjuk a Crux AI fejlesztéséhez. A Gemini egy mesterséges intelligencia, amely hibázhat. Előfordulhat, hogy egyes tartalmak nem mindenki számára megfelelők. <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>Kezelheti a tevékenységeit<ph name="END_LINK_MANAGE_ACTIVITY"/>, beleértve a tartózkodási helyére vonatkozó adatokat is. <ph name="BEGIN_LINK_LEARN_MORE"/>További információ a választási lehetőségekről<ph name="END_LINK_LEARN_MORE"/>.</translation>
 <translation id="7399045143794278225">A szinkronizálás személyre szabása</translation>
 <translation id="7399616692258236448">Az Ön által engedélyezett webhelyek kivételével a rendszer automatikusan letiltja a helykérelmeket.</translation>
 <translation id="7399802613464275309">Biztonsági ellenőrzés</translation>
@@ -8390,12 +8390,12 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="7434969625063495310">Nem sikerült hozzáadni a nyomtatószervert. Ellenőrizze a szerver beállításait, majd próbálja újra.</translation>
 <translation id="7435500219604275502">Frissítés alkalmazása</translation>
 <translation id="7439519621174723623">A folytatáshoz adja meg az eszköz nevét</translation>
-<translation id="7404610376221341525">Brave Kereső</translation>
+<translation id="2774602160722289395">Crux Kereső</translation>
 <translation id="7441736921018636843">A beállítás módosításához <ph name="BEGIN_LINK"/>állítsa alaphelyzetbe a szinkronizálást<ph name="END_LINK"/>, hogy eltávolíthassa összetett szinkronizálási jelszavát.</translation>
 <translation id="7441830548568730290">Más felhasználók</translation>
 <translation id="744341768939279100">Új profil létrehozása</translation>
 <translation id="744366959743242014">Adatok betöltése – ez néhány másodpercet vesz igénybe.</translation>
-<translation id="6470635120107893736">Bármikor hozzáférhet jelszavaihoz, ha be van jelentkezve Brave-fiókjába.</translation>
+<translation id="6470635120107893736">Bármikor hozzáférhet jelszavaihoz, ha be van jelentkezve Crux-fiókjába.</translation>
 <translation id="7444176988908839653">{COUNT,plural, =0{A cookie-k ma ismét le lesznek tiltva}=1{A cookie-k holnap ismét le lesznek tiltva}other{# nap múlva a cookie-k ismét le lesznek tiltva}}</translation>
 <translation id="7448430327655618736">Alkalmazások automatikus telepítése</translation>
 <translation id="7448664748118305024">Az összes ablak bezárásakor a webhelyek által az eszközre mentett adatok törlése</translation>
@@ -8542,7 +8542,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="7563576896417108627">A(z) <ph name="APP_NAME"/> személyre szabása és beállításai. Rendelkezésre áll frissítés.</translation>
 <translation id="756445078718366910">Böngészőablak megnyitása</translation>
 <translation id="7564847347806291057">Folyamat leállítása</translation>
-<translation id="756503097602602175">A bejelentkezett Brave-fiókokat a <ph name="LINK_BEGIN"/>Beállításokban<ph name="LINK_END"/> kezelheti. A webhelyek és alkalmazások számára megadott engedélyek az összes fiókra érvényesek lehetnek. Ha nem szeretné, hogy a webhelyek és alkalmazások hozzáférjenek a fiókadataihoz, vendégként jelentkezzen be a(z) <ph name="DEVICE_TYPE"/> eszközön, vagy <ph name="LINK_2_BEGIN"/>inkognitó ablakban<ph name="LINK_2_END"/> böngésszen.</translation>
+<translation id="756503097602602175">A bejelentkezett Crux-fiókokat a <ph name="LINK_BEGIN"/>Beállításokban<ph name="LINK_END"/> kezelheti. A webhelyek és alkalmazások számára megadott engedélyek az összes fiókra érvényesek lehetnek. Ha nem szeretné, hogy a webhelyek és alkalmazások hozzáférjenek a fiókadataihoz, vendégként jelentkezzen be a(z) <ph name="DEVICE_TYPE"/> eszközön, vagy <ph name="LINK_2_BEGIN"/>inkognitó ablakban<ph name="LINK_2_END"/> böngésszen.</translation>
 <translation id="7566723889363720618">F12</translation>
 <translation id="7566969018588966785">Billentyűkombináció létrehozása</translation>
 <translation id="7567100268516475532">Lap áthelyezése osztott nézetbe</translation>
@@ -8599,7 +8599,7 @@ Győződjön meg arról, hogy nem ad ki bizalmas adatokat.</translation>
 <translation id="7612497353238585898">Aktív webhely</translation>
 <translation id="7612655942094160088">Telefonos kapcsolatot használó funkciók engedélyezése.</translation>
 <translation id="7612989789287281429">Bejelentkezés…</translation>
-<translation id="4524799076012309153">A Brave Search for Microsoft Edge bővítmény telepítése</translation>
+<translation id="3918784458766456893">A Crux Search for Microsoft Edge bővítmény telepítése</translation>
 <translation id="7615365294369022248">A fiók hozzáadásakor hiba történt</translation>
 <translation id="7616964248951412133">A webhelyek ezzel a funkcióval rögzítik és használják az egéralapú bevitelt (például játékok vagy távoliasztal-alkalmazások esetében)</translation>
 <translation id="7617263010641145920">A Play Áruház bekapcsolása</translation>
@@ -8784,7 +8784,7 @@ Ide tartozhatnak a telepített szoftverekkel, valamint a fájlokkal, a böngész
 Nyomja meg valamelyik hozzárendelt kapcsolót vagy billentyűt a hozzárendelés megszüntetéséhez.</translation>
 <translation id="7745554356330788383">Az oldal újratöltésével alkalmazhatja a(z) „<ph name="EXTENSION_NAME"/>” frissített beállításait erre a webhelyre</translation>
 <translation id="7745677556280361868">Eltávolítja ezt a hálózatot a Passpoint-előfizetés oldalán?</translation>
-<translation id="240347841419137708">Az olyan funkciók működtetéséhez, mint a csalásészlelés, a Brave használhat közvetlenül az eszközön futó AI-modelleket. Ha az eszközalapú AI ki van kapcsolva, akkor előfordulhat, hogy ezek a funkciók nem működnek. <ph name="BEGIN_LINK"/>További információ az eszközalapú AI-ról<ph name="END_LINK"/></translation>
+<translation id="240347841419137708">Az olyan funkciók működtetéséhez, mint a csalásészlelés, a Crux használhat közvetlenül az eszközön futó AI-modelleket. Ha az eszközalapú AI ki van kapcsolva, akkor előfordulhat, hogy ezek a funkciók nem működnek. <ph name="BEGIN_LINK"/>További információ az eszközalapú AI-ról<ph name="END_LINK"/></translation>
 <translation id="7750228210027921155">Kép a képben</translation>
 <translation id="7751260505918304024">Összes megjelenítése</translation>
 <translation id="7752832973194460442">Android-alkalmazás adatai</translation>
@@ -8832,7 +8832,7 @@ Nyomja meg valamelyik hozzárendelt kapcsolót vagy billentyűt a hozzárendelé
 <translation id="7777624210360383048">A(z) <ph name="EXTENSION_NAME"/> billentyűparancsa: <ph name="SHORTCUT"/></translation>
 <translation id="777852709704682967">&amp;Könyvjelzőkezelő megnyitása</translation>
 <translation id="7779840061887151693">kijelző</translation>
-<translation id="7780716468751073938">Sem a Geminivel folytatott beszélgetéseit, sem a <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Brave Workspace-adatait<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> nem vizsgáljuk felül, és nem használjuk fel őket a generatív AI-modellek továbbfejlesztéséhez sem. A Gemini egy mesterséges intelligencia, amely hibázhat. Előfordulhat, hogy egyes tartalmak nem mindenki számára megfelelők.</translation>
+<translation id="7780716468751073938">Sem a Geminivel folytatott beszélgetéseit, sem a <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Crux Workspace-adatait<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> nem vizsgáljuk felül, és nem használjuk fel őket a generatív AI-modellek továbbfejlesztéséhez sem. A Gemini egy mesterséges intelligencia, amely hibázhat. Előfordulhat, hogy egyes tartalmak nem mindenki számára megfelelők.</translation>
 <translation id="7780992949171378848">Leiratkozási kérelem küldése a webhelyeknek az Ön adatainak felhasználásával kapcsolatban</translation>
 <translation id="7133029962458727180">Nincs több javaslat a Crux-tól</translation>
 <translation id="7782717250816686129">Állandó adatok tárolása a bejelentkezési képernyőn, és hitelesítő adatok beillesztése a munkamenetbe.</translation>
@@ -9323,7 +9323,7 @@ A kulcsfájlt tartsa biztonságos helyen. Szüksége lesz rá ahhoz, hogy új ve
 <translation id="814870937590541483">További műveletek Google Drive-fájlokhoz</translation>
 <translation id="8148760431881541277">Bejelentkezés korlátozása</translation>
 <translation id="8149596686567059924">Nem sikerült kibontani a frissítési csomagot.</translation>
-<translation id="932155016683443951">Ha szeretné mentett jelszavait használni telefonján, töltse le a Brave iOS rendszerhez tervezett verzióját, és jelentkezzen be Brave-fiókjába.</translation>
+<translation id="932155016683443951">Ha szeretné mentett jelszavait használni telefonján, töltse le a Crux iOS rendszerhez tervezett verzióját, és jelentkezzen be Crux-fiókjába.</translation>
 <translation id="8150396590017071059">A Jelszókezelő PIN-kódjának módosítása</translation>
 <translation id="8151057139207656239">Build részletei vágólapra másolva</translation>
 <translation id="815114315010033526">Inkább QR-kód használata</translation>
@@ -9380,7 +9380,7 @@ A kulcsfájlt tartsa biztonságos helyen. Szüksége lesz rá ahhoz, hogy új ve
 <translation id="8199300056570174101">Hálózati (szolgáltatási) és eszköztulajdonságok</translation>
 <translation id="8200772114523450471">Folytatás</translation>
 <translation id="8202827109322349110">Megnyitás az alapszintű szerkesztőben</translation>
-<translation id="912225951896594871">Brave Kereső panel</translation>
+<translation id="912225951896594871">Crux Kereső panel</translation>
 <translation id="8203152941016626022">Közeli megosztás eszköznév</translation>
 <translation id="8203732864715032075">Értesítések küldése, valamint a számítógép alapértelmezettként való megjegyzése a Messages alkalmazásban. <ph name="LINK_BEGIN"/>További információ<ph name="LINK_END"/>.</translation>
 <translation id="8203795194971602413">Kattintás jobb egérgombbal</translation>
@@ -9616,7 +9616,7 @@ A kulcsfájlt tartsa biztonságos helyen. Szüksége lesz rá ahhoz, hogy új ve
 <translation id="8376451933628734023">Ha ez az internetes alkalmazás azt próbálja elhitetni Önnel, hogy egy másik alkalmazás, akkor távolítsa el.</translation>
 <translation id="8376532149031784008"><ph name="DOMAIN"/> újratöltése…</translation>
 <translation id="8376610503048439696">A rendszergazda által telepített bővítmények továbbra is olvashatják és módosíthatják ezt a webhelyet.</translation>
-<translation id="2790916299775928255">A Brave Kereső oldalsó panelje</translation>
+<translation id="2790916299775928255">A Crux Kereső oldalsó panelje</translation>
 <translation id="837790003026572432">A lap hangjának átküldése nem támogatott ezen az eszközön</translation>
 <translation id="8378714024927312812">Az Ön szervezete kezeli</translation>
 <translation id="8379988659465232385">A név megadása kötelező</translation>
@@ -9655,7 +9655,7 @@ A kulcsfájlt tartsa biztonságos helyen. Szüksége lesz rá ahhoz, hogy új ve
 <translation id="8410133743809404768">A címsávban a „@history” kifejezés használatával, valamint az Előzmények oldalon kereshet</translation>
 <translation id="8411043186249152291">teljes képernyő</translation>
 <translation id="8412136526970428322">Engedélyezve: <ph name="PERMISSION"/> és további <ph name="COUNT"/></translation>
-<translation id="4079543638040839237">A funkció használatára <ph name="BEGIN_LINK1"/>A Brave Feltételei<ph name="END_LINK1"/> és <ph name="BEGIN_LINK2"/>A Gemini-appok adatvédelmi közleménye<ph name="END_LINK2"/> vonatkozik.</translation>
+<translation id="4079543638040839237">A funkció használatára <ph name="BEGIN_LINK1"/>A Crux Feltételei<ph name="END_LINK1"/> és <ph name="BEGIN_LINK2"/>A Gemini-appok adatvédelmi közleménye<ph name="END_LINK2"/> vonatkozik.</translation>
 <translation id="3557744942374560988">Védelmet nyújt az ismert veszélyes webhelyekkel, letöltésekkel és bővítményekkel szemben. Amikor Ön felkeresi valamelyik webhelyet, a Crux az URL obfuszkált részét egy olyan adatvédelmi szerveren keresztül küldi el a Crux-nak, amely elrejti az Ön IP-címét. Ha valamelyik oldalon gyanús műveletet észlel, akkor a böngésző a teljes URL-eket és az oldal tartalmának egyes részeit is elküldi.</translation>
 <translation id="8414396119627470038">Jelentkezzen be a(z) <ph name="SITE_ETLD_PLUS_ONE"/> webhelyre a következővel: <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/></translation>
 <translation id="8415120635186642416">Bármire rákereshet</translation>
@@ -9858,7 +9858,7 @@ A kulcsfájlt tartsa biztonságos helyen. Szüksége lesz rá ahhoz, hogy új ve
 <translation id="8571213806525832805">Az elmúlt 4 hétből</translation>
 <translation id="8571323456914890254">Megnyitás osztott nézetben</translation>
 <translation id="8571687764447439720">Kerberos-jegy hozzáadása</translation>
-<translation id="8572052284359771939">Elküldi az Ön által meglátogatott webhelyek URL-címeit és egy kis mintát az oldaltartalomból, a letöltésekből, a bővítménytevékenységekből és a rendszer-információkból a Brave Biztonságos Böngészésnek, hogy ellenőrizze, nem ártalmasak-e.</translation>
+<translation id="8572052284359771939">Elküldi az Ön által meglátogatott webhelyek URL-címeit és egy kis mintát az oldaltartalomból, a letöltésekből, a bővítménytevékenységekből és a rendszer-információkból a Crux Biztonságos Böngészésnek, hogy ellenőrizze, nem ártalmasak-e.</translation>
 <translation id="8573111744706778015">Az „uo7” karakterlánc beírása a „ươ” karakter megjelenítéséhez</translation>
 <translation id="8574990355410201600">Hangok folyamatos engedélyezése a következőn: <ph name="HOST"/></translation>
 <translation id="8575286410928791436">A kilépéshez tartsa lenyomva a következő billentyűkombinációt: <ph name="KEY_EQUIVALENT"/>.</translation>
@@ -9913,7 +9913,7 @@ A kulcsfájlt tartsa biztonságos helyen. Szüksége lesz rá ahhoz, hogy új ve
 <translation id="8619803522055190423">Árnyékvetés</translation>
 <translation id="8620206585293032550">Inaktív lapok megjelenése</translation>
 <translation id="8621979332865976405">Teljes képernyő megosztása</translation>
-<translation id="6089523089512126744">A Brave Kereső AI-módja és az összekapcsolt alkalmazások</translation>
+<translation id="6565234141488818996">A Crux Kereső AI-módja és az összekapcsolt alkalmazások</translation>
 <translation id="8624944202475729958"><ph name="PROFILE_NAME"/>: <ph name="ERROR_DESCRIPTION"/></translation>
 <translation id="8625124982056504555">A ChromeOS-eszköz és az összetevő sorozatszámának olvasása</translation>
 <translation id="862542460444371744">Bővítménye&amp;k</translation>
@@ -9928,7 +9928,7 @@ A kulcsfájlt tartsa biztonságos helyen. Szüksége lesz rá ahhoz, hogy új ve
 <translation id="8631032106121706562">Virág</translation>
 <translation id="8632104508818855045">Ön korábban egyetlen bővítményt sem engedélyezett itt: <ph name="ORIGIN"/></translation>
 <translation id="8633025649649592204">Legutóbbi tevékenységek</translation>
-<translation id="423702950449472136">A Brave-alkalmazások régi verziói 2022 decembere után nem nyílnak majd meg Linux rendszerű eszközökön. Ellenőrizheti, hogy rendelkezésre áll-e újabb verzió.</translation>
+<translation id="423702950449472136">A Crux-alkalmazások régi verziói 2022 decembere után nem nyílnak majd meg Linux rendszerű eszközökön. Ellenőrizheti, hogy rendelkezésre áll-e újabb verzió.</translation>
 <translation id="8634348081024879304">A továbbiakban nem tudja majd használni virtuális kártyáját a Google Pay alkalmazással. <ph name="BEGIN_LINK"/>További információ a virtuális kártyákról<ph name="END_LINK"/>.</translation>
 <translation id="8634703204743010992">ChromeOS-beli virtuális billentyűzet</translation>
 <translation id="8635399646025169806">Megtartja a lapcsoportot?</translation>
@@ -9943,7 +9943,7 @@ A kulcsfájlt tartsa biztonságos helyen. Szüksége lesz rá ahhoz, hogy új ve
 <translation id="8642577642520207435"><ph name="APP_NAME"/> kamera-hozzáférési engedélye</translation>
 <translation id="8642900771896232685">2 másodperc</translation>
 <translation id="8642947597466641025">Szöveg nagyítása</translation>
-<translation id="6529597483902964581">A(z) <ph name="FILE_NAME"/> veszélyes lehet. Elküldi a Brave Speciális védelem szolgáltatásának vizsgálatra?</translation>
+<translation id="6529597483902964581">A(z) <ph name="FILE_NAME"/> veszélyes lehet. Elküldi a Crux Speciális védelem szolgáltatásának vizsgálatra?</translation>
 <translation id="864423554496711319">Fiókjába mentett eszközök</translation>
 <translation id="8644655801811752511">Nem lehetséges a biztonsági hardverkulcs visszaállítása. Próbálkozzon meg a hardverkulcs visszaállításával közvetlenül az eszköz csatlakoztatása után.</translation>
 <translation id="8645354835496065562">Érzékelőhöz való hozzáférés engedélyezésének fenntartása</translation>
@@ -9974,7 +9974,7 @@ A kulcsfájlt tartsa biztonságos helyen. Szüksége lesz rá ahhoz, hogy új ve
 <translation id="8662671328352114214">Csatlakozás <ph name="TYPE"/>-hálózatra</translation>
 <translation id="8662795692588422978">Személy</translation>
 <translation id="8662911384982557515">Kezdőlap módosítása a következőre: <ph name="HOME_PAGE"/></translation>
-<translation id="8662978096466608964">A Brave nem tud háttérképet beállítani.</translation>
+<translation id="8662978096466608964">A Crux nem tud háttérképet beállítani.</translation>
 <translation id="8663099077749055505">Mindig blokkolja több fájl automatikus letöltését itt: <ph name="HOST"/></translation>
 <translation id="8664389313780386848">&amp;Oldal forrásának megtekintése</translation>
 <translation id="8665110742939124773">Helytelen hozzáférési kódot adott meg. Próbálja újra.</translation>
@@ -10002,7 +10002,7 @@ A kulcsfájlt tartsa biztonságos helyen. Szüksége lesz rá ahhoz, hogy új ve
 <translation id="8678538439778360739">Az adatok titkosítva lettek az Ön összetett szinkronizálási jelszavával ekkor: <ph name="TIME"/>. Ez nem tartalmazza a Google Pay szolgáltatásban megadott fizetési módokat és címeket.</translation>
 <translation id="8678933587484842200">Hogyan szeretné elindítani ezt az alkalmazást?</translation>
 <translation id="8679054765393461130">A hálózatok kiválasztására szolgáló lista megjelenítése a Wi-Fi gyakori keresésével jár; ez pedig befolyásolhatja a Wi-Fi-hálózat teljesítményét.</translation>
-<translation id="4251909665067750757">Ha bejelentkezik, könyvjelzőit, előzményeit és egyéb beállításait bármilyen eszközről elérheti. Ráadásul automatikusan bejelentkezik a Brave-szolgáltatásokba.</translation>
+<translation id="4251909665067750757">Ha bejelentkezik, könyvjelzőit, előzményeit és egyéb beállításait bármilyen eszközről elérheti. Ráadásul automatikusan bejelentkezik a Crux-szolgáltatásokba.</translation>
 <translation id="8681886425883659911">A hirdetések le vannak tiltva a köztudottan tolakodó vagy félrevezető hirdetéseket megjelenítő webhelyeken</translation>
 <translation id="8682730193597992579">A(z) <ph name="PRINTER_NAME"/> csatlakoztatva van, és használatra kész</translation>
 <translation id="8683720831806477407">Frissítő hatóköre</translation>
@@ -10265,7 +10265,7 @@ Ide tartozhatnak a telepített szoftverekkel, valamint a fájlokkal, a böngész
 <translation id="8877448029301136595">[szülőkönyvtár]</translation>
 <translation id="8879284080359814990">Megjeleníté&amp;s lapként</translation>
 <translation id="8879921471468674457">Bejelentkezési adatok megjegyzése</translation>
-<translation id="1470846537074844955">Keresés az oldalon a Brave-lal…</translation>
+<translation id="1470846537074844955">Keresés az oldalon a Crux-lal…</translation>
 <translation id="8880054210564666174">Nem sikerült a névjegylista letöltése. Ellenőrizze a hálózati kapcsolatot, vagy <ph name="LINK_BEGIN"/>próbálja újra<ph name="LINK_END"/>.</translation>
 <translation id="8881020143150461183">Próbálja újra. Műszaki támogatásért forduljon a(z) <ph name="CARRIER_NAME"/> szolgáltatóhoz.</translation>
 <translation id="8881641623099832249">Ezzel a fiókkal nem használható a Gemini</translation>
@@ -10368,7 +10368,7 @@ Ide tartozhatnak a telepített szoftverekkel, valamint a fájlokkal, a böngész
 <translation id="8963117664422609631">A webhely beállításainak megnyitása</translation>
 <translation id="8964927371396953727">Igazolja személyazonosságát, hogy használhassa és tárolhassa a jelszavakat a fiókjában (<ph name="ACCOUNT_EMAIL"/>)</translation>
 <translation id="8965037249707889821">Adja meg a régi jelszót</translation>
-<translation id="3683930175091707015">Bővítményeket fejleszt? A Brave-bővítmény fejlesztői dokumentációjával mindig naprakész lehet az <ph name="BEGIN_LINK"/>Újdonságok<ph name="END_LINK"/> szakaszban.</translation>
+<translation id="3683930175091707015">Bővítményeket fejleszt? A Crux-bővítmény fejlesztői dokumentációjával mindig naprakész lehet az <ph name="BEGIN_LINK"/>Újdonságok<ph name="END_LINK"/> szakaszban.</translation>
 <translation id="8967427617812342790">Hozzáadás olvasási listához</translation>
 <translation id="8968527460726243404">ChromeOS System Image Writer</translation>
 <translation id="8968766641738584599">Kártya mentése</translation>
@@ -10447,7 +10447,7 @@ Ide tartozhatnak a telepített szoftverekkel, valamint a fájlokkal, a böngész
 <translation id="9011393886518328654">Kibocsátási megjegyzések</translation>
 <translation id="9012013036616593083">A Gemini jelenleg nem áll rendelkezésre. Próbálja újra később.</translation>
 <translation id="9012122671773859802">Képernyő folyamatos mozgatása az egérmutató mozgatásával együtt</translation>
-<translation id="9012585441087414258">Védelmet nyújt az ismert veszélyes webhelyekkel, letöltésekkel és bővítményekkel szemben. Ha valamelyik oldalon gyanús műveletet észlel, akkor a böngésző elküldi az URL-eket és az oldal tartalmának egyes részeit a Brave Biztonságos Böngészésnek.</translation>
+<translation id="9012585441087414258">Védelmet nyújt az ismert veszélyes webhelyekkel, letöltésekkel és bővítményekkel szemben. Ha valamelyik oldalon gyanús műveletet észlel, akkor a böngésző elküldi az URL-eket és az oldal tartalmának egyes részeit a Crux Biztonságos Böngészésnek.</translation>
 <translation id="9014206344398081366">ChromeVox-útmutató</translation>
 <translation id="9014674417732091912">Áthelyezve a következő sorba: <ph name="ROW_NUMBER"/></translation>
 <translation id="9015111999662965458">Az eszköz biztonságos használata érdekében előfordulhat, hogy szervezetének szüksége van bizonyos információkra az eszköz által használt operációs rendszerről, böngészőről és beállításokról, valamint az eszközre telepített szoftverekről.</translation>
@@ -10491,7 +10491,7 @@ Ide tartozhatnak a telepített szoftverekkel, valamint a fájlokkal, a böngész
 <translation id="9042827002460091668">Ellenőrizze az internetkapcsolatot, és próbálja újra</translation>
 <translation id="9042893549633094279">Adatvédelem és biztonság</translation>
 <translation id="9043264199499366189">Feliratkozás a ChromeOS Flex rendszereseményeire</translation>
-<translation id="41663655423711542">A Brave fogyatékossággal élők számára létrehozott ügyfélszolgálatának felkeresése</translation>
+<translation id="41663655423711542">A Crux fogyatékossággal élők számára létrehozott ügyfélszolgálatának felkeresése</translation>
 <translation id="9044646465488564462">Nem sikerült csatlakozni a hálózathoz: <ph name="DETAILS"/></translation>
 <translation id="9045160989383249058">Az olvasólistája átkerült az új oldalsó panelre. Itt kipróbálhatja.</translation>
 <translation id="9048745018038487540">Az összes betűtípus kiválasztása</translation>
@@ -10625,7 +10625,7 @@ Ide tartozhatnak a telepített szoftverekkel, valamint a fájlokkal, a böngész
 <translation id="9148058034647219655">Kilépés</translation>
 <translation id="9148126808321036104">Jelentkezzen be újra</translation>
 <translation id="9148963623915467028">Ez a webhely hozzáférhet az Ön tartózkodási helyéhez.</translation>
-<translation id="8612843065211540810">Kérdés feltevése a Brave-nak az oldalról</translation>
+<translation id="8612843065211540810">Kérdés feltevése a Crux-nak az oldalról</translation>
 <translation id="9149866541089851383">Szerkesztés...</translation>
 <translation id="9150045010208374699">Kamera használata</translation>
 <translation id="9150079578948279438">A profilt nem sikerült eltávolítani. Próbálja újra, vagy technikai segítségért forduljon a szolgáltatójához.</translation>
@@ -10644,7 +10644,7 @@ Ide tartozhatnak a telepített szoftverekkel, valamint a fájlokkal, a böngész
     <ph name="BEGIN_LIST"/>
       <ph name="LIST_ITEM"/>Ellenőrizze a hálózati kábeleket, a modemet és a routert
       <ph name="LIST_ITEM"/>Csatlakozzon újra a Wi-Fi-hez
-      <ph name="LIST_ITEM"/>Futtassa a Brave kapcsolati diagnosztikát
+      <ph name="LIST_ITEM"/>Futtassa a Crux kapcsolati diagnosztikát
     <ph name="END_LIST"/></translation>
 <translation id="9161172953291434881">Rábízza a webhelyre az adatait?</translation>
 <translation id="9165856803582999927">Olvassa be ezt a QR-kódot annak az eszköznek a kamerájával, amelyen azonosítókulcsot szeretne létrehozni és menteni a(z) <ph name="APP_NAME"/> alkalmazáshoz.</translation>
@@ -10670,13 +10670,13 @@ Ide tartozhatnak a telepített szoftverekkel, valamint a fájlokkal, a böngész
 <translation id="9179524979050048593">Felhasználónév a bejelentkezési képernyőn</translation>
 <translation id="9180380851667544951">A webhely megoszthatja a képernyőjét</translation>
 <translation id="9180847522826713506">Jelszava megtekintéséhez vagy hozzá tartozó megjegyzés hozzáadásához kattintson a kulcs ikonra.</translation>
-<translation id="9183302530794969518">Brave Dokumentumok</translation>
+<translation id="9183302530794969518">Crux Dokumentumok</translation>
 <translation id="918352324374649435">{COUNT,plural, =1{Alkalmazás}other{# alkalmazás}}</translation>
 <translation id="9185698642371842814">Kérdezés AI-módban</translation>
 <translation id="9186743636216815027">{NUM_APPS,plural,offset:2 =1{Az adminisztrátor rögzítheti a képernyőjét a(z) <ph name="APP0_NAME"/> segítségével. A rögzítés megkezdéséről nem kap értesítést.}=2{Az adminisztrátor rögzítheti a képernyőjét a(z) <ph name="APP0_NAME"/> és a(z) <ph name="APP1_NAME"/> segítségével. A rögzítés megkezdéséről nem kap értesítést.}=3{A rendszergazda rögzítheti a képernyőjét a(z) <ph name="APP0_NAME"/>, a(z) <ph name="APP1_NAME"/> és 1 további alkalmazás segítségével. A rögzítés megkezdéséről nem kap értesítést.}other{Az adminisztrátor rögzítheti a képernyőjét a(z) <ph name="APP0_NAME"/>, a(z) <ph name="APP1_NAME"/> és # további alkalmazás segítségével. A rögzítés megkezdéséről nem kap értesítést.}}</translation>
 <translation id="9187967020623675250">A billentyűk nem egyeznek. Nyomja le bármelyik billentyűt a következőhöz: <ph name="RESPONSE"/>.</translation>
 <translation id="9192019773545828776">Hangos visszajelzést kaphat, így anélkül használhatja eszközét, hogy a képernyőre kellene néznie. A Braille-visszajelzés csatlakoztatott eszközökön áll rendelkezésre. Használja a Ctrl + Alt + Z billentyűparancsot a ChromeVox be- vagy kikapcsolásához. A navigáláshoz használja a Keresés + balra vagy jobbra nyíl kombinációt. A kiválasztáshoz (aktiváláshoz) használja a Keresés + Szóköz billentyűparancsot.</translation>
-<translation id="6436745840109002184">Ha a szervezete korlátozza a Brave-fiókba történő mentést, akkor nem oszthat meg lapcsoportokat, valamint nem csatlakozhat hozzájuk</translation>
+<translation id="6436745840109002184">Ha a szervezete korlátozza a Crux-fiókba történő mentést, akkor nem oszthat meg lapcsoportokat, valamint nem csatlakozhat hozzájuk</translation>
 <translation id="9197456336762295195">Olvassa be ezt a QR-kódot annak az eszköznek a kamerájával, amely az Ön google.com-hoz tartozó azonosítókulcsával rendelkezik.</translation>
 <translation id="919840898042157087">Statikus mozgás</translation>
 <translation id="9199503643457729322">Kattintson, ha el kívánja hagyni az Adatvédelmi útmutatót.</translation>
@@ -10756,9 +10756,9 @@ Ide tartozhatnak a telepített szoftverekkel, valamint a fájlokkal, a böngész
 <translation id="961856697154696964">Böngészési adatok törlése</translation>
 <translation id="962802172452141067">Könyvjelzők mapparendszere</translation>
 <translation id="963000966785016697">Képkeresés a következővel: <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
-<translation id="964286338916298286">Rendszergazdája letiltotta a Brave-ajánlatokat az Ön eszközén.</translation>
+<translation id="964286338916298286">Rendszergazdája letiltotta a Crux-ajánlatokat az Ön eszközén.</translation>
 <translation id="964790508619473209">Képernyőelrendezés</translation>
-<translation id="1959581454088301212">Kérdés feltevése a Brave-nak az előző lapról: <ph name="TAB_TITLE"/></translation>
+<translation id="1959581454088301212">Kérdés feltevése a Crux-nak az előző lapról: <ph name="TAB_TITLE"/></translation>
 <translation id="2319987523713598165">A Crux Casttal kapcsolatos hiba bejelentése</translation>
 <translation id="966588271015727539">Bluetooth-os Braille-kijelző választása</translation>
 <translation id="96756691973639907">További műveletek a következőhöz: <ph name="MODULE_NAME"/></translation>
@@ -10802,7 +10802,7 @@ Ide tartozhatnak a telepített szoftverekkel, valamint a fájlokkal, a böngész
 <translation id="995755448277384931">IBAN hozzáadása</translation>
 <translation id="996250603853062861">Biztonságos kapcsolat létesítése...</translation>
 <translation id="997143476478634194">A webhelyek automatikusan ezt a beállítást követik, amikor felkeresi őket. A webhelyek általában akkor küldenek értesítéseket, ha rendkívüli hírekről vagy csevegőüzenetekről szeretnék tájékoztatni Önt.</translation>
-<translation id="3285581355655524751">A Wi-Fi-szinkronizálás használatához kapcsolja be a <ph name="LINK1_BEGIN"/>Brave-szinkronizálás<ph name="LINK1_END"/> funkciót. <ph name="LINK2_BEGIN"/>További információ<ph name="LINK2_END"/>.</translation>
+<translation id="6403455764917686926">A Wi-Fi-szinkronizálás használatához kapcsolja be a <ph name="LINK1_BEGIN"/>Crux-szinkronizálás<ph name="LINK1_END"/> funkciót. <ph name="LINK2_BEGIN"/>További információ<ph name="LINK2_END"/>.</translation>
 <translation id="998347228911661591">Lapcsoportok szinkronizálása</translation>
 <translation id="998747458861718449">&amp;Vizsgálat</translation>
 <translation id="998852291477823323">A műveletet letiltották a konfigurált házirendek.</translation>

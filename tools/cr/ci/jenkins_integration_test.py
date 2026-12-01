@@ -46,10 +46,10 @@ TAG = '150.0.7850.1'
 
 # Four job names, matching the shape of the Rust toolchain's fan-out.
 JOB_NAMES = (
-    'brave-browser-rust-toolchain-aux-build-linux-x64',
-    'brave-browser-rust-toolchain-aux-build-macos-arm64',
-    'brave-browser-rust-toolchain-aux-build-macos-x64',
-    'brave-browser-rust-toolchain-aux-build-windows-x64',
+    'crux-browser-rust-toolchain-aux-build-linux-x64',
+    'crux-browser-rust-toolchain-aux-build-macos-arm64',
+    'crux-browser-rust-toolchain-aux-build-macos-x64',
+    'crux-browser-rust-toolchain-aux-build-windows-x64',
 )
 
 # Maps the canonical `final_status` onto the equivalent Pipeline Stage View

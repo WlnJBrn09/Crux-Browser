@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/infobars/wayback_machine_infobar_delegate.h"
+#include "crux/browser/infobars/wayback_machine_infobar_delegate.h"
 
 #include <algorithm>
 #include <memory>
@@ -16,9 +16,9 @@
 #include "base/memory/weak_ptr.h"
 #include "base/task/sequenced_task_runner.h"
 #include "base/time/time.h"
-#include "brave/browser/infobars/wayback_machine_infobar_creator.h"
-#include "brave/components/brave_wayback_machine/brave_wayback_machine_tab_helper.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/infobars/wayback_machine_infobar_creator.h"
+#include "crux/components/crux_wayback_machine/crux_wayback_machine_tab_helper.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "components/infobars/content/content_infobar_manager.h"
 #include "components/infobars/core/infobar.h"
 #include "components/tabs/public/tab_interface.h"
@@ -64,7 +64,7 @@ void WaybackMachineInfoBarDelegate::Remove(content::WebContents* contents) {
   }
   for (infobars::InfoBar* infobar : infobar_manager->infobars()) {
     if (infobar->delegate()->GetIdentifier() ==
-        BRAVE_WAYBACK_MACHINE_INFOBAR_DELEGATE) {
+        CRUX_WAYBACK_MACHINE_INFOBAR_DELEGATE) {
       base::SequencedTaskRunner::GetCurrentDefault()->PostTask(
           FROM_HERE,
           base::BindOnce(&infobars::InfoBar::RemoveSelf, infobar->AsWeakPtr()));
@@ -87,13 +87,13 @@ void WaybackMachineInfoBarDelegate::SetCountdownChangedCallback(
 }
 
 std::u16string WaybackMachineInfoBarDelegate::GetTitleText() const {
-  return l10n_util::GetStringUTF16(IDS_BRAVE_WAYBACK_MACHINE_INFOBAR_TITLE);
+  return l10n_util::GetStringUTF16(IDS_CRUX_WAYBACK_MACHINE_INFOBAR_TITLE);
 }
 
 std::u16string WaybackMachineInfoBarDelegate::GetDescriptionText() const {
   if (snapshot_info_.time.is_null()) {
     return l10n_util::GetStringUTF16(
-        IDS_BRAVE_WAYBACK_MACHINE_INFOBAR_DESCRIPTION_NO_DATE);
+        IDS_CRUX_WAYBACK_MACHINE_INFOBAR_DESCRIPTION_NO_DATE);
   }
   const base::TimeDelta age =
       std::max(base::Time::Now() - snapshot_info_.time, base::TimeDelta());
@@ -101,18 +101,18 @@ std::u16string WaybackMachineInfoBarDelegate::GetDescriptionText() const {
       ui::TimeFormat::FORMAT_ELAPSED, ui::TimeFormat::LENGTH_LONG, age,
       /*use_month_and_year=*/true);
   return l10n_util::GetStringFUTF16(
-      IDS_BRAVE_WAYBACK_MACHINE_INFOBAR_DESCRIPTION,
+      IDS_CRUX_WAYBACK_MACHINE_INFOBAR_DESCRIPTION,
       FormatSnapshotDate(snapshot_info_.time), time_ago);
 }
 
 std::u16string WaybackMachineInfoBarDelegate::GetRedirectButtonText() const {
   return l10n_util::GetStringFUTF16Int(
-      IDS_BRAVE_WAYBACK_MACHINE_INFOBAR_REDIRECT_BUTTON, seconds_remaining_);
+      IDS_CRUX_WAYBACK_MACHINE_INFOBAR_REDIRECT_BUTTON, seconds_remaining_);
 }
 
 std::u16string WaybackMachineInfoBarDelegate::GetCancelButtonText() const {
   return l10n_util::GetStringUTF16(
-      IDS_BRAVE_WAYBACK_MACHINE_BUBBLE_DISMISS_BUTTON_TEXT);
+      IDS_CRUX_WAYBACK_MACHINE_BUBBLE_DISMISS_BUTTON_TEXT);
 }
 
 void WaybackMachineInfoBarDelegate::Accept() {
@@ -126,7 +126,7 @@ void WaybackMachineInfoBarDelegate::Cancel() {
 
 infobars::InfoBarDelegate::InfoBarIdentifier
 WaybackMachineInfoBarDelegate::GetIdentifier() const {
-  return BRAVE_WAYBACK_MACHINE_INFOBAR_DELEGATE;
+  return CRUX_WAYBACK_MACHINE_INFOBAR_DELEGATE;
 }
 
 bool WaybackMachineInfoBarDelegate::EqualsDelegate(
@@ -166,7 +166,7 @@ void WaybackMachineInfoBarDelegate::NavigateToSnapshot() {
   auto* contents =
       infobars::ContentInfoBarManager::WebContentsFromInfoBar(infobar());
   auto* tab_helper =
-      contents ? BraveWaybackMachineTabHelper::From(
+      contents ? CruxWaybackMachineTabHelper::From(
                      tabs::TabInterface::MaybeGetFromContents(contents))
                : nullptr;
   if (tab_helper) {

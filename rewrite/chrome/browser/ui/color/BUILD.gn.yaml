@@ -4,14 +4,14 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave colour mixer sources.
+  - description: Add the Crux colour mixer sources.
     add_literal_to_list:
       target: mixers
       list_name: sources
-      literal: brave_browser_ui_color_mixers_sources
+      literal: crux_browser_ui_color_mixers_sources
 
-  - description: Add the Brave colour mixer deps.
+  - description: Add the Crux colour mixer deps.
     add_literal_to_list:
       target: mixers
       list_name: deps
-      literal: brave_browser_ui_color_mixers_deps
+      literal: crux_browser_ui_color_mixers_deps

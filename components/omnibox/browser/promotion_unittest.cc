@@ -9,15 +9,15 @@
 
 #include "base/metrics/field_trial.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/components/brave_origin/buildflags/buildflags.h"
-#include "brave/components/brave_search_conversion/features.h"
-#include "brave/components/brave_search_conversion/types.h"
-#include "brave/components/brave_search_conversion/utils.h"
-#include "brave/components/l10n/common/test/scoped_default_locale.h"
-#include "brave/components/omnibox/browser/brave_omnibox_prefs.h"
-#include "brave/components/omnibox/browser/promotion_provider.h"
-#include "brave/components/omnibox/browser/promotion_utils.h"
-#include "brave/components/search_engines/brave_prepopulated_engines.h"
+#include "crux/components/crux_origin/buildflags/buildflags.h"
+#include "crux/components/crux_search_conversion/features.h"
+#include "crux/components/crux_search_conversion/types.h"
+#include "crux/components/crux_search_conversion/utils.h"
+#include "crux/components/l10n/common/test/scoped_default_locale.h"
+#include "crux/components/omnibox/browser/crux_omnibox_prefs.h"
+#include "crux/components/omnibox/browser/promotion_provider.h"
+#include "crux/components/omnibox/browser/promotion_utils.h"
+#include "crux/components/search_engines/crux_prepopulated_engines.h"
 #include "components/omnibox/browser/autocomplete_controller.h"
 #include "components/omnibox/browser/autocomplete_input.h"
 #include "components/omnibox/browser/autocomplete_match.h"
@@ -33,8 +33,8 @@
 #include "testing/gmock/include/gmock/gmock.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
-using brave_search_conversion::ConversionType;
-using brave_search_conversion::GetPromoURL;
+using crux_search_conversion::ConversionType;
+using crux_search_conversion::GetPromoURL;
 using ::testing::Eq;
 using ::testing::NiceMock;
 using ::testing::Return;
@@ -56,7 +56,7 @@ class DummyProvider : public AutocompleteProvider {
       AutocompleteMatch match(
           nullptr, 800, true,
           omnibox::AutocompleteMatchType::kSearchWhatYouTyped);
-      match.keyword = u"brave";
+      match.keyword = u"crux";
       matches_.push_back(match);
 
       match.keyword = u"browser";
@@ -82,13 +82,13 @@ class OmniboxPromotionTest : public testing::Test {
 
   void SetUp() override {
     scoped_default_locale_ =
-        std::make_unique<brave_l10n::test::ScopedDefaultLocale>("en_US");
+        std::make_unique<crux_l10n::test::ScopedDefaultLocale>("en_US");
   }
 
   void RegisterAndInitializePrefs(TestingPrefServiceSimple* pref_service) {
-    brave_search_conversion::RegisterPrefs(pref_service->registry());
+    crux_search_conversion::RegisterPrefs(pref_service->registry());
     omnibox::RegisterProfilePrefs(pref_service->registry());
-    omnibox::RegisterBraveProfilePrefs(pref_service->registry());
+    omnibox::RegisterCruxProfilePrefs(pref_service->registry());
     pref_service->SetBoolean(omnibox::kOnDeviceSuggestionsEnabled, false);
   }
 
@@ -96,9 +96,9 @@ class OmniboxPromotionTest : public testing::Test {
       search_engines::SearchEnginesTestEnvironment&
           search_engines_test_environment,
       bool incognito) {
-    // Set non brave search provider to get promotion match.
+    // Set non crux search provider to get promotion match.
     auto bing_data = TemplateURLDataFromPrepopulatedEngine(
-        TemplateURLPrepopulateData::brave_bing);
+        TemplateURLPrepopulateData::crux_bing);
     auto bing_template_url = std::make_unique<TemplateURL>(*bing_data);
     auto* template_url_service =
         search_engines_test_environment.template_url_service();
@@ -144,7 +144,7 @@ class OmniboxPromotionTest : public testing::Test {
 
   bool HasPromotionMatch(const AutocompleteController* controller) {
     for (const auto& match : controller->result()) {
-      if (IsBraveSearchPromotionMatch(match)) {
+      if (IsCruxSearchPromotionMatch(match)) {
         return true;
       }
     }
@@ -153,18 +153,18 @@ class OmniboxPromotionTest : public testing::Test {
 
   content::BrowserTaskEnvironment browser_task_environment_;
   TestSchemeClassifier classifier_;
-  std::unique_ptr<brave_l10n::test::ScopedDefaultLocale> scoped_default_locale_;
+  std::unique_ptr<crux_l10n::test::ScopedDefaultLocale> scoped_default_locale_;
 };
 
 // Promotion match should not be added for private profile.
-// Brave Search conversion promotions are suppressed in branded builds.
-#if !BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
+// Crux Search conversion promotions are suppressed in branded builds.
+#if !BUILDFLAG(IS_CRUX_ORIGIN_BRANDED)
 TEST_F(OmniboxPromotionTest, ProfileTest) {
   base::test::ScopedFeatureList feature_list;
   feature_list.InitAndEnableFeatureWithParameters(
-      brave_search_conversion::features::kOmniboxBanner,
-      {{brave_search_conversion::features::kBannerTypeParamName, "type_B"}});
-  AutocompleteInput input(u"brave", metrics::OmniboxEventProto::OTHER,
+      crux_search_conversion::features::kOmniboxBanner,
+      {{crux_search_conversion::features::kBannerTypeParamName, "type_B"}});
+  AutocompleteInput input(u"crux", metrics::OmniboxEventProto::OTHER,
                           classifier_);
 
   {
@@ -187,20 +187,20 @@ TEST_F(OmniboxPromotionTest, ProfileTest) {
 TEST_F(OmniboxPromotionTest, PromotionEntrySortTest) {
   constexpr int kTotalMatchCount = 6;
 
-  AutocompleteInput input(u"brave", metrics::OmniboxEventProto::OTHER,
+  AutocompleteInput input(u"crux", metrics::OmniboxEventProto::OTHER,
                           classifier_);
   int promotion_match_count = 0;
   base::test::ScopedFeatureList feature_list_banner;
   feature_list_banner.InitAndEnableFeatureWithParameters(
-      brave_search_conversion::features::kOmniboxBanner,
-      {{brave_search_conversion::features::kBannerTypeParamName, "type_B"}});
+      crux_search_conversion::features::kOmniboxBanner,
+      {{crux_search_conversion::features::kBannerTypeParamName, "type_B"}});
 
   search_engines::SearchEnginesTestEnvironment search_engines_test_environment;
   auto controller = CreateController(search_engines_test_environment, false);
   EXPECT_TRUE(controller->result().empty());
   controller->Start(input);
   for (const auto& match : controller->result()) {
-    if (IsBraveSearchPromotionMatch(match)) {
+    if (IsCruxSearchPromotionMatch(match)) {
       promotion_match_count++;
     }
   }
@@ -208,26 +208,26 @@ TEST_F(OmniboxPromotionTest, PromotionEntrySortTest) {
   // There is one banner promotion entry.
   EXPECT_EQ(1, promotion_match_count);
 
-  auto brave_search_conversion_match =
-      std::ranges::find_if(controller->result(), IsBraveSearchPromotionMatch);
-  EXPECT_NE(brave_search_conversion_match, controller->result().end());
+  auto crux_search_conversion_match =
+      std::ranges::find_if(controller->result(), IsCruxSearchPromotionMatch);
+  EXPECT_NE(crux_search_conversion_match, controller->result().end());
 
   // Located as last entry for banner type.
   EXPECT_EQ(kTotalMatchCount - 1, std::distance(controller->result().begin(),
-                                                brave_search_conversion_match));
+                                                crux_search_conversion_match));
 
   feature_list_banner.Reset();
   feature_list_banner.InitAndDisableFeature(
-      brave_search_conversion::features::kOmniboxBanner);
+      crux_search_conversion::features::kOmniboxBanner);
 
   // Check promotion match is not added when feature is off.
   controller->Start(input);
   EXPECT_FALSE(HasPromotionMatch(controller.get()));
 }
-#endif  // !BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
+#endif  // !BUILDFLAG(IS_CRUX_ORIGIN_BRANDED)
 
 TEST_F(OmniboxPromotionTest, AutocompleteResultTest) {
-  AutocompleteInput input(u"brave", metrics::OmniboxEventProto::OTHER,
+  AutocompleteInput input(u"crux", metrics::OmniboxEventProto::OTHER,
                           classifier_);
 
   AutocompleteResult result;
@@ -237,8 +237,8 @@ TEST_F(OmniboxPromotionTest, AutocompleteResultTest) {
   matches[2].destination_url = GetPromoURL(input.text());
   SetConversionTypeToMatch(ConversionType::kBannerTypeB, &matches[2]);
   result.AppendMatches(matches);
-  SortBraveSearchPromotionMatch(&result);
-  EXPECT_TRUE(IsBraveSearchPromotionMatch(*result.match_at(3)));
+  SortCruxSearchPromotionMatch(&result);
+  EXPECT_TRUE(IsCruxSearchPromotionMatch(*result.match_at(3)));
 
   result.Reset();
   matches = CreateTestMatches();
@@ -248,8 +248,8 @@ TEST_F(OmniboxPromotionTest, AutocompleteResultTest) {
   // Make first match is not search query with default provider.
   result.begin()->type = omnibox::AutocompleteMatchType::kNavsuggest;
   // Check promotion match is deleted from |result|.
-  SortBraveSearchPromotionMatch(&result);
+  SortCruxSearchPromotionMatch(&result);
   for (const auto& match : result) {
-    EXPECT_FALSE(IsBraveSearchPromotionMatch(match));
+    EXPECT_FALSE(IsCruxSearchPromotionMatch(match));
   }
 }

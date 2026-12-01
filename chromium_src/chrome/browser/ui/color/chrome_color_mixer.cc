@@ -5,14 +5,14 @@
 
 #include "chrome/browser/ui/color/chrome_color_mixer.h"
 
-#include "brave/browser/ui/color/brave_color_mixer.h"
+#include "crux/browser/ui/color/crux_color_mixer.h"
 
 namespace {
 
-void AddBraveColorMixer(ui::ColorProvider* provider,
+void AddCruxColorMixer(ui::ColorProvider* provider,
                         const ui::ColorProviderKey& key) {
 #if !BUILDFLAG(IS_ANDROID)
-  AddBraveThemeColorMixer(provider, key);
+  AddCruxThemeColorMixer(provider, key);
   AddBravifiedChromeThemeColorMixer(provider, key);
 #endif  // !BUILDFLAG(IS_ANDROID)
 }

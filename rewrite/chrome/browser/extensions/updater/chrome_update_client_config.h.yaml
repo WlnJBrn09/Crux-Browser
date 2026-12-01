@@ -5,8 +5,8 @@
 
 substitutions:
   - description: |
-      Let BraveUpdateClientConfig reach protected members of
+      Let CruxUpdateClientConfig reach protected members of
       ChromeUpdateClientConfig.
     add_to_protected:
       class_name: ChromeUpdateClientConfig
-      code: 'friend class BraveUpdateClientConfig;'
+      code: 'friend class CruxUpdateClientConfig;'

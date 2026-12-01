@@ -27,7 +27,7 @@ const cards = [
   {
     title: getLocale(S.AI_AGENT_NTP_SWITCHING_BACK_CARD_TITLE),
     description: getLocale(S.AI_AGENT_NTP_SWITCHING_BACK_CARD_DESCRIPTION),
-    icon: 'product-brave-leo',
+    icon: 'leo-chat',
   },
 ]
 

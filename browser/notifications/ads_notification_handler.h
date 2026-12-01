@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_NOTIFICATIONS_ADS_NOTIFICATION_HANDLER_H_
-#define BRAVE_BROWSER_NOTIFICATIONS_ADS_NOTIFICATION_HANDLER_H_
+#ifndef CRUX_BROWSER_NOTIFICATIONS_ADS_NOTIFICATION_HANDLER_H_
+#define CRUX_BROWSER_NOTIFICATIONS_ADS_NOTIFICATION_HANDLER_H_
 
 #include <optional>
 #include <string>
@@ -16,7 +16,7 @@
 class GURL;
 class Profile;
 
-namespace brave_ads {
+namespace crux_ads {
 
 class AdsNotificationHandler : public NotificationHandler {
  public:
@@ -50,6 +50,6 @@ class AdsNotificationHandler : public NotificationHandler {
   bool did_click_notification_ad_ = false;
 };
 
-}  // namespace brave_ads
+}  // namespace crux_ads
 
-#endif  // BRAVE_BROWSER_NOTIFICATIONS_ADS_NOTIFICATION_HANDLER_H_
+#endif  // CRUX_BROWSER_NOTIFICATIONS_ADS_NOTIFICATION_HANDLER_H_

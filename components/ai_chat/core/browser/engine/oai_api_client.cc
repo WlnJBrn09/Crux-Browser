@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/engine/oai_api_client.h"
+#include "crux/components/ai_chat/core/browser/engine/oai_api_client.h"
 
 #include <optional>
 #include <ostream>
@@ -21,14 +21,14 @@
 #include "base/strings/string_util.h"
 #include "base/strings/utf_string_conversions.h"
 #include "base/types/expected.h"
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer.h"
-#include "brave/components/ai_chat/core/browser/engine/oai_message_utils.h"
-#include "brave/components/ai_chat/core/browser/engine/oai_parsing.h"
-#include "brave/components/ai_chat/core/browser/engine/oai_serialization_utils.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/constants/brave_services_key.h"
-#include "components/grit/brave_components_strings.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer.h"
+#include "crux/components/ai_chat/core/browser/engine/oai_message_utils.h"
+#include "crux/components/ai_chat/core/browser/engine/oai_parsing.h"
+#include "crux/components/ai_chat/core/browser/engine/oai_serialization_utils.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/constants/crux_services_key.h"
+#include "components/grit/crux_components_strings.h"
 #include "net/http/http_request_headers.h"
 #include "net/traffic_annotation/network_traffic_annotation.h"
 #include "services/network/public/cpp/shared_url_loader_factory.h"
@@ -127,7 +127,7 @@ base::ListValue OAIAPIClient::SerializeOAIMessages(
           break;
 
         case mojom::ContentBlock::Tag::kFileExtractedTextContentBlock:
-          // Local LLMs don't understand the Brave-specific type; pass the
+          // Local LLMs don't understand the Crux-specific type; pass the
           // extracted text through as a plain text block.
           content_block_dict.Set("type", "text");
           content_block_dict.Set(

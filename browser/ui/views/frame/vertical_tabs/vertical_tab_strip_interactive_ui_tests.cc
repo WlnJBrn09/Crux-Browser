@@ -5,13 +5,13 @@
 
 #include "base/test/run_until.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/brave_browser_features.h"
-#include "brave/browser/ui/browser_commands.h"
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
-#include "brave/browser/ui/tabs/public/vertical_tab_controller.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
-#include "brave/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_container_view.h"
-#include "brave/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_region_view.h"
+#include "crux/browser/crux_browser_features.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_container_view.h"
+#include "crux/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_region_view.h"
 #include "build/build_config.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_window.h"
@@ -27,20 +27,20 @@
 #include "content/public/test/browser_test.h"
 #include "ui/gfx/geometry/point.h"
 
-using State = BraveVerticalTabStripRegionView::State;
+using State = CruxVerticalTabStripRegionView::State;
 
 class VerticalTabStripInteractiveUITest : public InteractiveBrowserTest {
  public:
   VerticalTabStripInteractiveUITest() {
-    feature_list_.InitAndEnableFeature(features::kBraveRoundedCornersByDefault);
+    feature_list_.InitAndEnableFeature(features::kCruxRoundedCornersByDefault);
   }
 
-  BraveBrowserView* browser_view() {
-    return static_cast<BraveBrowserView*>(
+  CruxBrowserView* browser_view() {
+    return static_cast<CruxBrowserView*>(
         BrowserWindow::FromBrowser(browser()));
   }
 
-  void ToggleVerticalTabStrip() { brave::ToggleVerticalTabStrip(browser()); }
+  void ToggleVerticalTabStrip() { crux::ToggleVerticalTabStrip(browser()); }
 
   // macOS drops the move without a window hint when the cursor isn't over one.
   [[nodiscard]] bool MoveMouseTo(const gfx::Point& point_in_screen) {
@@ -185,7 +185,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripInteractiveUITest, FloatingOnHover) {
   ASSERT_TRUE(MoveMouseTo(outside));
 
   auto* prefs = browser()->GetProfile()->GetOriginalProfile()->GetPrefs();
-  prefs->SetBoolean(brave_tabs::kVerticalTabsCollapsed, true);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsCollapsed, true);
   ASSERT_EQ(State::kCollapsed, region_view->state());
   ASSERT_TRUE(base::test::RunUntil(
       [&]() { return !region_view->GetBoundsInScreen().IsEmpty(); }));
@@ -203,7 +203,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripInteractiveUITest, FloatingOnHover) {
   EXPECT_EQ(0, region_view->GetInsets().width());
 
   // With floating mode disabled, hovering doesn't float the strip.
-  prefs->SetBoolean(brave_tabs::kVerticalTabsFloatingEnabled, false);
+  prefs->SetBoolean(crux_tabs::kVerticalTabsFloatingEnabled, false);
   ASSERT_TRUE(MoveMouseTo(region_view->GetBoundsInScreen().CenterPoint()));
   EXPECT_NE(State::kFloating, region_view->state());
 }

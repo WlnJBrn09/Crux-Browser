@@ -6,8 +6,8 @@
 substitutions:
   - description: >-
       Our configuration_policy_handler_list_factory.cc override includes
-      brave_simple_policy_map.h.
+      crux_simple_policy_map.h.
     add_literal_to_list:
       target: impl
       list_name: deps
-      literal: '[ "//brave/browser/policy:brave_simple_policy_map" ]'
+      literal: '[ "//crux/browser/policy:crux_simple_policy_map" ]'

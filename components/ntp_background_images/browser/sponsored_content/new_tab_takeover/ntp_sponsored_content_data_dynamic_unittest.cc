@@ -7,8 +7,8 @@
 #include "base/files/file_util.h"
 #include "base/files/scoped_temp_dir.h"
 #include "base/test/values_test_util.h"
-#include "brave/components/brave_ads/core/mojom/brave_ads.mojom.h"
-#include "brave/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/ntp_sponsored_content_data.h"
+#include "crux/components/crux_ads/core/mojom/crux_ads.mojom.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/ntp_sponsored_content_data.h"
 #include "testing/gmock/include/gmock/gmock.h"
 #include "testing/gtest/include/gtest/gtest.h"
 #include "ui/gfx/geometry/point.h"
@@ -79,7 +79,7 @@ TEST_F(NTPSponsoredContentDataDynamicTest, ParseSponsoredDynamicCampaign) {
       sponsored_content_data.campaigns,
       testing::ElementsAre(testing::FieldsAre(
           /*id=*/"c27a3fae-ee9e-48a2-b3a7-f4675744e6ec",
-          /*type=*/brave_ads::mojom::NewTabPageAdCampaignType::kPaid,
+          /*type=*/crux_ads::mojom::NewTabPageAdCampaignType::kPaid,
           /*creatives=*/
           testing::ElementsAre(testing::FieldsAre(
               WallpaperType::kDynamicNewTabTakeover,
@@ -90,7 +90,7 @@ TEST_F(NTPSponsoredContentDataDynamicTest, ParseSponsoredDynamicCampaign) {
                   .AppendASCII(kDynamicCreativeInstanceId)
                   .AppendASCII("index.html"),
               gfx::Point(), kDynamicCreativeInstanceId,
-              brave_ads::mojom::NewTabPageAdMetricType::kConfirmation,
+              crux_ads::mojom::NewTabPageAdMetricType::kConfirmation,
               /*logo=*/
               testing::FieldsAre(base::FilePath(),
                                  /*image_url=*/testing::IsEmpty(),

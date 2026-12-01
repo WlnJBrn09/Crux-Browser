@@ -5,12 +5,12 @@
 
 import("//build/config/ozone.gni")
 
-import("//brave/components/tabs//buildflags/buildflags.gni")
+import("//crux/components/tabs//buildflags/buildflags.gni")
 
 # Tree tab hooks for Chromium's tab strip views. The chromium_src overrides of
 # //chrome/browser/ui/views/tabs/common forward-declare these, and
-# //brave/browser:core links them.
-if (enable_brave_tree_tabs) {
+# //crux/browser:core links them.
+if (enable_crux_tree_tabs) {
   source_set("tree_tab_view_utils") {
     sources = [
       "tree_tab_view_utils.cc",
@@ -20,10 +20,10 @@ if (enable_brave_tree_tabs) {
     public_deps = [ "//components/tabs:public" ]
     deps = [
       "//base",
-      "//brave/app:brave_generated_resources_grit",
-      "//brave/browser/ui/tabs:tab_strip",
-      "//brave/browser/ui/tabs:tree_tab",
-      "//brave/components/tabs",
+      "//crux/app:crux_generated_resources_grit",
+      "//crux/browser/ui/tabs:tab_strip",
+      "//crux/browser/ui/tabs:tree_tab",
+      "//crux/components/tabs",
       "//chrome/browser/ui:layout_constants",
       "//chrome/browser/ui/browser_window",
       "//chrome/browser/ui/tabs:tab_strip",
@@ -39,18 +39,18 @@ source_set("browser_tests") {
   defines = [ "HAS_OUT_OF_PROC_TEST_RUNNER" ]
 
   sources = [
-    "//brave/browser/ui/views/tabs/brave_tab_container_browsertest.cc",
-    "//brave/browser/ui/views/tabs/brave_tab_hover_browsertest.cc",
-    "//brave/browser/ui/views/tabs/brave_tab_strip_browsertest.cc",
+    "//crux/browser/ui/views/tabs/crux_tab_container_browsertest.cc",
+    "//crux/browser/ui/views/tabs/crux_tab_hover_browsertest.cc",
+    "//crux/browser/ui/views/tabs/crux_tab_strip_browsertest.cc",
   ]
 
   deps = [
     "//base",
     "//base/test:test_support",
-    "//brave/browser/ui",
-    "//brave/browser/ui:brave_tab_prefs",
-    "//brave/browser/ui/tabs:tabs_public",
-    "//brave/browser/ui/views/frame/vertical_tabs",
+    "//crux/browser/ui",
+    "//crux/browser/ui:crux_tab_prefs",
+    "//crux/browser/ui/tabs:tabs_public",
+    "//crux/browser/ui/views/frame/vertical_tabs",
     "//chrome:resources",
     "//chrome:strings",
     "//chrome/browser",
@@ -88,11 +88,11 @@ source_set("unit_tests") {
     "//chrome/browser/ui/views/tabs/fake_base_tab_strip_controller.h",
     "//chrome/browser/ui/views/tabs/fake_tab_slot_controller.cc",
     "//chrome/browser/ui/views/tabs/fake_tab_slot_controller.h",
-    "brave_new_tab_button_unittest.cc",
-    "brave_tab_group_header_unittest.cc",
-    "brave_tab_strip_layout_helper_unittest.cc",
-    "brave_tab_strip_unittest.cc",
-    "brave_tab_unittest.cc",
+    "crux_new_tab_button_unittest.cc",
+    "crux_tab_group_header_unittest.cc",
+    "crux_tab_strip_layout_helper_unittest.cc",
+    "crux_tab_strip_unittest.cc",
+    "crux_tab_unittest.cc",
     "mock_browser_window_interface_with_vertical_tab_controller.cc",
     "mock_browser_window_interface_with_vertical_tab_controller.h",
     "tab_style_views_unittest.cc",
@@ -101,13 +101,13 @@ source_set("unit_tests") {
   deps = [
     "//base",
     "//base/test:test_support",
-    "//brave/browser/ui",
-    "//brave/browser/ui:brave_tab_prefs",
-    "//brave/browser/ui/focus_mode",
-    "//brave/browser/ui/tabs:tabs_public",
-    "//brave/common",
-    "//brave/components/tabs",
-    "//brave/components/vector_icons",
+    "//crux/browser/ui",
+    "//crux/browser/ui:crux_tab_prefs",
+    "//crux/browser/ui/focus_mode",
+    "//crux/browser/ui/tabs:tabs_public",
+    "//crux/common",
+    "//crux/components/tabs",
+    "//crux/components/vector_icons",
     "//chrome/browser/ui:layout_constants",
     "//chrome/browser/ui/browser_window",
     "//chrome/browser/ui/tabs:features",

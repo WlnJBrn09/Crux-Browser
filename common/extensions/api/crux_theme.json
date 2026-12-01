@@ -1,0 +1,27 @@
+// This Source Code Form is subject to the terms of the Mozilla Public
+// License, v. 2.0. If a copy of the MPL was not distributed with this
+// file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+[
+  {
+    "namespace": "cruxTheme",
+    "description": "Use the <code>chrome.cruxTheme</code> API to get/set crux theme",
+    "compiler_options": {
+      "implemented_in": "crux/browser/extensions/api/crux_theme_api.h"
+    },
+    "functions": [
+      {
+        "name": "setCruxThemeType",
+        "type": "function",
+        "description": "Set current theme type",
+        "parameters": [
+          {
+            "name": "type",
+            "type": "string",
+            "description": "current theme type (Dark or Light)"
+          }
+        ]
+      }
+    ]
+  }
+]

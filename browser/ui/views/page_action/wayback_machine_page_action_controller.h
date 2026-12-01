@@ -3,12 +3,12 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_PAGE_ACTION_WAYBACK_MACHINE_PAGE_ACTION_CONTROLLER_H_
-#define BRAVE_BROWSER_UI_VIEWS_PAGE_ACTION_WAYBACK_MACHINE_PAGE_ACTION_CONTROLLER_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_PAGE_ACTION_WAYBACK_MACHINE_PAGE_ACTION_CONTROLLER_H_
+#define CRUX_BROWSER_UI_VIEWS_PAGE_ACTION_WAYBACK_MACHINE_PAGE_ACTION_CONTROLLER_H_
 
 #include "base/callback_list.h"
 #include "base/memory/raw_ref.h"
-#include "brave/components/brave_wayback_machine/wayback_state.h"
+#include "crux/components/crux_wayback_machine/wayback_state.h"
 #include "chrome/browser/ui/page_action/page_action_controller.h"
 #include "components/tabs/public/tab_interface.h"
 #include "ui/views/view_tracker.h"
@@ -57,7 +57,7 @@ class WaybackMachinePageActionController {
   void MaybeAutoShowBubble();
 
   // (Re-)registers for wayback-state updates on |contents|'
-  // BraveWaybackMachineTabHelper, dropping any previous registration, since the
+  // CruxWaybackMachineTabHelper, dropping any previous registration, since the
   // tab's contents can be swapped out (e.g. tab discarding).
   void AttachToTabHelper(content::WebContents* contents);
 
@@ -75,4 +75,4 @@ class WaybackMachinePageActionController {
 
 }  // namespace page_actions
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_PAGE_ACTION_WAYBACK_MACHINE_PAGE_ACTION_CONTROLLER_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_PAGE_ACTION_WAYBACK_MACHINE_PAGE_ACTION_CONTROLLER_H_

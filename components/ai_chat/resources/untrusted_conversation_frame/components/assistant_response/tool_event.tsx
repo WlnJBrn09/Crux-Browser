@@ -145,7 +145,7 @@ function ToolEventContent(
     Component = ToolEventCodeExecution
   }
 
-  if (toolUseEvent.toolName === Mojom.BRAVE_WEB_SEARCH_TOOL_NAME) {
+  if (toolUseEvent.toolName === Mojom.CRUX_WEB_SEARCH_TOOL_NAME) {
     Component = ToolEventSearch
   }
 

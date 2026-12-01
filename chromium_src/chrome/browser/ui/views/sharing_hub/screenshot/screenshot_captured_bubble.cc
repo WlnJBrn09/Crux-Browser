@@ -12,20 +12,20 @@
 
 namespace {
 
-std::u16string GetBraveFilenameForURL(const GURL& url) {
+std::u16string GetCruxFilenameForURL(const GURL& url) {
   if (!url.has_host() || url.HostIsIPAddress()) {
-    return u"brave_screenshot.png";
+    return u"crux_screenshot.png";
   }
 
   return base::ASCIIToUTF16(
-      base::StrCat({"brave_screenshot_", url.host(), ".png"}));
+      base::StrCat({"crux_screenshot_", url.host(), ".png"}));
 }
 
 }  // namespace
 
 #define set_suggested_name(...) \
   set_suggested_name(           \
-      GetBraveFilenameForURL(web_contents_->GetLastCommittedURL()))
+      GetCruxFilenameForURL(web_contents_->GetLastCommittedURL()))
 
 #include <chrome/browser/ui/views/sharing_hub/screenshot/screenshot_captured_bubble.cc>
 

@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_TOOLS_TOOL_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_TOOLS_TOOL_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_TOOLS_TOOL_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_TOOLS_TOOL_H_
 
 #include <optional>
 #include <string>
@@ -15,9 +15,9 @@
 #include "base/functional/callback_forward.h"
 #include "base/memory/weak_ptr.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/browser/types.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom-forward.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom-forward.h"
+#include "crux/components/ai_chat/core/browser/types.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom-forward.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom-forward.h"
 
 namespace ai_chat {
 
@@ -150,4 +150,4 @@ class Tool {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_TOOLS_TOOL_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_TOOLS_TOOL_H_

@@ -1,11 +1,11 @@
 # Modularization and Circular Dependencies
 
-Rules for splitting Brave code into small GN targets and for removing
+Rules for splitting Crux code into small GN targets and for removing
 `allow_circular_includes_from`. They follow upstream's Project Bedrock
 ([`//docs/chrome_browser_design_principles.md`](https://chromium.googlesource.com/chromium/src/+/main/docs/chrome_browser_design_principles.md))
 and the "Remove allow_circular_includes_from" LSC
 ([crbug.com/556482973](https://crbug.com/556482973)). For the task list see
-[brave-browser#59199](https://github.com/brave/brave-browser/issues/59199).
+[crux-browser#59199](https://github.com/brave/brave-browser/issues/59199).
 
 <a id="MOD-001"></a>
 
@@ -15,15 +15,15 @@ and the "Remove allow_circular_includes_from" LSC
 new target.** There are no exceptions. This covers:
 
 - a new entry in an existing list, such as
-  `brave_chrome_browser_allow_circular_includes_from` or
-  `brave_ui_allow_circular_includes_from`;
+  `crux_chrome_browser_allow_circular_includes_from` or
+  `crux_ui_allow_circular_includes_from`;
 - the key on a new target, including an `:impl` that lists
   `//chrome/browser:browser_public_dependencies`, a pattern found in some
   upstream code.
 
 Only the second case fails the build:
 [`//.gn`](https://chromium.googlesource.com/chromium/src/+/main/.gn) accepts the
-key only on the targets in `//brave/build/circular_includes_brave.gni`. A new
+key only on the targets in `//crux/build/circular_includes_crux.gni`. A new
 entry in an existing list builds cleanly, so reviewers must catch it.
 
 When a file needs a header that it can only reach through a cycle, leave the
@@ -36,11 +36,11 @@ file where it is (MOD-005), or remove the cycle with MOD-003 or MOD-006.
 ## ✅ Every Directory Gets Its Own `BUILD.gn`
 
 **New code goes in a feature directory with a standalone `BUILD.gn`, never in
-`brave_chrome_browser_sources` (`sources.gni`, compiled into
-`//brave/browser:core`), `//brave/browser/ui:ui` or the `//brave/test:*` source
-lists.** Place it in `//brave/components/<feature>` when it has no `//chrome`
-dependency, otherwise in `//brave/browser/<feature>` (or
-`//brave/browser/ui/<feature>`).
+`crux_chrome_browser_sources` (`sources.gni`, compiled into
+`//crux/browser:core`), `//crux/browser/ui:ui` or the `//crux/test:*` source
+lists.** Place it in `//crux/components/<feature>` when it has no `//chrome`
+dependency, otherwise in `//crux/browser/<feature>` (or
+`//crux/browser/ui/<feature>`).
 
 Adding deps and other non-source configuration to upstream targets through
 `sources.gni` is fine.
@@ -56,7 +56,7 @@ See also [BS-057](./build-system.md#BS-057) and
 
 **A target that other modules include from is a headers target; the `.cc` files
 go in `:impl`.** Consumers depend on the headers target. Only the linking
-targets (`//brave/browser:core` through `brave_chrome_browser_deps`, or
+targets (`//crux/browser:core` through `crux_chrome_browser_deps`, or
 `//chrome/browser:browser`) depend on `:impl`.
 
 ```gn
@@ -102,9 +102,9 @@ headers (or `sources` with `friend`); `A` should depend on `B` exactly then.
 | Situation                                                                                                                                              | Fix                                                                                                                                          |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
 | `A` does not transitively depend on `B`, or `B` does not include `A`                                                                                   | The entry is dead. Run `gn check --fix`.                                                                                                     |
-| `B` includes a header that is in `A` only because `A` is a monolith (`brave_chrome_browser_sources`, `//brave/browser/ui:ui`, `//chrome/browser:core`) | Brave header: move it into its own headers target (MOD-003). Upstream header: keep the entry and record it as blocked in the tracking issue. |
+| `B` includes a header that is in `A` only because `A` is a monolith (`crux_chrome_browser_sources`, `//crux/browser/ui:ui`, `//chrome/browser:core`) | Crux header: move it into its own headers target (MOD-003). Upstream header: keep the entry and record it as blocked in the tracking issue. |
 | `A` includes `B` and `B` includes `A`                                                                                                                  | Real cycle. Extract the shared declarations into a third headers target, or merge the two targets.                                           |
-| `A` is a `component`/`static_library` with `public`/`sources`                                                                                          | Move the sources into `A_sources`, make `A` a `group` (see the `/modularize-brave-browser` skill).                                           |
+| `A` is a `component`/`static_library` with `public`/`sources`                                                                                          | Move the sources into `A_sources`, make `A` a `group` (see the `/modularize-crux-browser` skill).                                           |
 | `B` includes `A`, and `A` depends on `B` without including it                                                                                          | Backwards arrow. Make `B` depend on `A`, then fix the loop `gn gen` reports by deleting the edge with no matching `#include`.                |
 
 Verify with `gn check` on every platform the files build on, and for pure
@@ -145,10 +145,10 @@ files.
   `tab->GetBrowserWindowInterface()`.
 - **Feature state**: expose through `UnownedUserData` (`X::From(tab)`) so
   consumers depend on the headers target of `X`, not on the owner
-  (`BraveTabFeatures`, `BrowserWindowFeatures`).
-- **Subclassing an upstream class from `//brave`**: make the Brave class a
-  template over its base, so the Brave target does not depend on the upstream
-  target. Only the upstream target depends on the Brave one, through the
+  (`CruxTabFeatures`, `BrowserWindowFeatures`).
+- **Subclassing an upstream class from `//crux`**: make the Crux class a
+  template over its base, so the Crux target does not depend on the upstream
+  target. Only the upstream target depends on the Crux one, through the
   `chromium_src` override that swaps the class in (example below).
 - **Push vs pull**: a coordinator that both queries and is called back by its
   children forms a cycle. Pick one direction.
@@ -157,17 +157,17 @@ files.
   `:impl`.
 
 ```cpp
-// brave/browser/foo/brave_foo.h
+// crux/browser/foo/crux_foo.h
 template <typename ChromeFoo>
-class BraveFoo : public ChromeFoo {
+class CruxFoo : public ChromeFoo {
   ...
 };
 
 // chromium_src/chrome/browser/foo/foo_owner.cc
-#include "brave/browser/foo/brave_foo.h"
+#include "crux/browser/foo/crux_foo.h"
 // Included before the define so the declaration of ChromeFoo is not renamed.
 #include "chrome/browser/foo/chrome_foo.h"
-#define ChromeFoo BraveFoo<ChromeFoo>
+#define ChromeFoo CruxFoo<ChromeFoo>
 #include <chrome/browser/foo/foo_owner.cc>
 #undef ChromeFoo
 ```
@@ -184,8 +184,8 @@ and
 ## ✅ Chromium Patches Shape the Graph
 
 **Prefer `chromium_src` overrides and plaster rewrites that add a dep on a
-narrow Brave headers target, not on `//brave/browser`.** An upstream file
-including `brave/browser/foo.h` forces the upstream target to depend on whatever
+narrow Crux headers target, not on `//crux/browser`.** An upstream file
+including `crux/browser/foo.h` forces the upstream target to depend on whatever
 owns that header. Put the header in a small target so the dep adds one edge
 instead of a cycle. `gn check` does not see includes made from `chromium_src`
 files, so a missing dep shows up only at link time.
@@ -200,7 +200,7 @@ files, so a missing dep shows up only at link time.
 - Do not mix a move with a behaviour change.
 - When a CL leaves a target with no `allow_circular_includes_from` entries, the
   same CL removes the key from that target and the target from
-  `circular_includes_brave.gni`.
+  `circular_includes_crux.gni`.
 - Demote transitional `public_deps` to `deps` in a follow-up, after consumers
   have direct deps. A demotion can pass `gn check` and still fail at link time;
   build before uploading.

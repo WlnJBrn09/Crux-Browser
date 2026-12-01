@@ -5,8 +5,8 @@
 
 static_library("core") {
   sources = [
-    "brave_confirm_infobar_delegate.cc",
-    "brave_confirm_infobar_delegate.h",
+    "crux_confirm_infobar_delegate.cc",
+    "crux_confirm_infobar_delegate.h",
   ]
 
   public_deps = [ "//components/infobars/core" ]

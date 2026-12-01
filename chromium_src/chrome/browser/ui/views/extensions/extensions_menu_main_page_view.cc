@@ -8,21 +8,21 @@
 #include <memory>
 
 #include "base/functional/bind.h"
-#include "brave/browser/ui/views/extensions/brave_extensions_menu_entry_view.h"
+#include "crux/browser/ui/views/extensions/crux_extensions_menu_entry_view.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/extensions/extension_action_view_model.h"
 #include "chrome/browser/ui/extensions/extensions_menu_handler.h"
 
 namespace {
 
-void CreateAndInsertBraveMenuEntry(
+void CreateAndInsertCruxMenuEntry(
     BrowserWindowInterface* browser,
     ExtensionsMenuHandler* menu_handler,
     ExtensionActionViewModel* action_model,
     ExtensionsMenuViewModel::MenuEntryState entry_state,
     int index,
     views::View* menu_entries) {
-  auto item = std::make_unique<BraveExtensionsMenuEntryView>(
+  auto item = std::make_unique<CruxExtensionsMenuEntryView>(
       browser, entry_state.is_enterprise, action_model,
       base::BindRepeating(&ExtensionsMenuHandler::OnActionButtonClicked,
                           base::Unretained(menu_handler),

@@ -1,0 +1,37 @@
+diff --git a/ui/ozone/platform/wayland/host/wayland_connection.h b/ui/ozone/platform/wayland/host/wayland_connection.h
+index 3eb4d8327e09c920e7881f19903d0d3320d6f671..1d6aeb672310242ba244a7e37a5e50935872a37c 100644
+--- a/ui/ozone/platform/wayland/host/wayland_connection.h
++++ b/ui/ozone/platform/wayland/host/wayland_connection.h
+@@ -15,6 +15,7 @@
+ #include "base/containers/flat_map.h"
+ #include "base/memory/raw_ptr.h"
+ #include "base/time/time.h"
++#include "crux/ui/ozone/platform/wayland/host/crux_pointer_wayland.h"
+ #include "ui/gl/gl_display.h"
+ #include "ui/ozone/platform/wayland/common/wayland_object.h"
+ #include "ui/ozone/platform/wayland/host/wayland_serial_tracker.h"
+@@ -252,6 +253,8 @@ class WaylandConnection {
+     return single_pixel_buffer_.get();
+   }
+ 
++  CRUX_WAYLAND_CONNECTION_CRUX_POINTER_ACCESSORS
++
+   XdgSessionManager* session_manager() { return session_manager_.get(); }
+ 
+   // Returns whether protocols that support setting window geometry are
+@@ -328,6 +331,7 @@ class WaylandConnection {
+   friend class OrgKdeKwinIdle;
+   friend class OverlayPrioritizer;
+   friend class SinglePixelBuffer;
++  CRUX_WAYLAND_CONNECTION_CRUX_POINTER_FRIENDS
+   friend class ToplevelIconManager;
+   friend class WaylandCursorFactory;
+   friend class WaylandDataDeviceManager;
+@@ -469,6 +473,7 @@ class WaylandConnection {
+   std::unique_ptr<ExtIdleNotifier> ext_idle_notifier_;
+   std::unique_ptr<OverlayPrioritizer> overlay_prioritizer_;
+   std::unique_ptr<SinglePixelBuffer> single_pixel_buffer_;
++  CRUX_WAYLAND_CONNECTION_CRUX_POINTER_MEMBERS
+ 
+   // Clipboard-related objects. |clipboard_| must be declared after all
+   // DeviceManager instances it depends on, otherwise tests may crash with

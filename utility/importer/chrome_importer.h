@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_UTILITY_IMPORTER_CHROME_IMPORTER_H_
-#define BRAVE_UTILITY_IMPORTER_CHROME_IMPORTER_H_
+#ifndef CRUX_UTILITY_IMPORTER_CHROME_IMPORTER_H_
+#define CRUX_UTILITY_IMPORTER_CHROME_IMPORTER_H_
 
 #include <stdint.h>
 
@@ -74,4 +74,4 @@ class ChromeImporter : public Importer {
   std::u16string importer_name_;
 };
 
-#endif  // BRAVE_UTILITY_IMPORTER_CHROME_IMPORTER_H_
+#endif  // CRUX_UTILITY_IMPORTER_CHROME_IMPORTER_H_

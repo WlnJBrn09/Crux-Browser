@@ -4,12 +4,12 @@
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
 // The macros INSTALL_FAILED, NO_STAGE, UNCOMPRESSING and the enum ArchiveType
-// below contain code that used to be upstream and had to be restored in Brave
+// below contain code that used to be upstream and had to be restored in Crux
 // to support delta updates on Windows until we are on Omaha 4. See:
 // github.com/brave/brave-core/pull/31937
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_INSTALLER_UTIL_UTIL_CONSTANTS_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_INSTALLER_UTIL_UTIL_CONSTANTS_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_INSTALLER_UTIL_UTIL_CONSTANTS_H_
+#define CRUX_CHROMIUM_SRC_CHROME_INSTALLER_UTIL_UTIL_CONSTANTS_H_
 
 #define INSTALL_FAILED                                  \
   SETUP_PATCH_FAILED = 8, APPLY_DIFF_PATCH_FAILED = 42, \
@@ -22,11 +22,11 @@
   UNCOMPRESSING, PATCHING  // Patching chrome.7z with differential update.
 
 #define kGoogleUpdateIsMachineEnvVar                               \
-  kGoogleUpdateIsMachineEnvVar[] = "BraveSoftwareUpdateIsMachine"; \
+  kGoogleUpdateIsMachineEnvVar[] = "CruxSoftwareUpdateIsMachine"; \
   inline constexpr char kGoogleUpdateIsMachineEnvVar_UnUsed
 
 #define kChromeExe             \
-  kChromeExe[] = L"brave.exe"; \
+  kChromeExe[] = L"crux.exe"; \
   inline constexpr wchar_t kChromeExe_UnUsed
 
 #include <chrome/installer/util/util_constants.h>  // IWYU pragma: export
@@ -40,7 +40,7 @@
 namespace installer::switches {
 
 // The switches kNewSetupExe, kPreviousVersion and kUpdateSetupExe used to be
-// upstream and had to be restored in Brave to support delta updates on Windows
+// upstream and had to be restored in Crux to support delta updates on Windows
 // until we are on Omaha 4. See github.com/brave/brave-core/pull/31937.
 
 // Useful only when used with --update-setup-exe; otherwise ignored. Specifies
@@ -70,4 +70,4 @@ enum ArchiveType {
 
 }  // namespace installer
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_INSTALLER_UTIL_UTIL_CONSTANTS_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_INSTALLER_UTIL_UTIL_CONSTANTS_H_

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/content/browser/page_content_fetcher.h"
+#include "crux/components/ai_chat/content/browser/page_content_fetcher.h"
 
 #include <array>
 #include <optional>
@@ -14,8 +14,8 @@
 #include "base/path_service.h"
 #include "base/strings/string_util.h"
 #include "base/test/test_future.h"
-#include "brave/components/ai_chat/content/browser/ai_chat_tab_helper.h"
-#include "brave/components/constants/brave_paths.h"
+#include "crux/components/ai_chat/content/browser/ai_chat_tab_helper.h"
+#include "crux/components/constants/crux_paths.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
 #include "chrome/test/base/in_process_browser_test.h"
 #include "chrome/test/base/ui_test_utils.h"
@@ -43,7 +43,7 @@ class PageContentFetcherBrowserTest : public InProcessBrowserTest {
     content::SetupCrossSiteRedirector(&https_server_);
 
     base::FilePath test_data_dir;
-    test_data_dir = base::PathService::CheckedGet(brave::DIR_TEST_DATA);
+    test_data_dir = base::PathService::CheckedGet(crux::DIR_TEST_DATA);
     test_data_dir = test_data_dir.AppendASCII(kEmbeddedTestServerDirectory);
     https_server_.ServeFilesFromDirectory(test_data_dir);
     shared_url_loader_factory_ =

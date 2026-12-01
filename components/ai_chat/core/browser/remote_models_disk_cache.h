@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_REMOTE_MODELS_DISK_CACHE_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_REMOTE_MODELS_DISK_CACHE_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_REMOTE_MODELS_DISK_CACHE_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_REMOTE_MODELS_DISK_CACHE_H_
 
 #include <optional>
 #include <vector>
@@ -14,7 +14,7 @@
 #include "base/memory/raw_ptr.h"
 #include "base/memory/weak_ptr.h"
 #include "base/sequence_checker.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom-forward.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom-forward.h"
 
 class PrefService;
 
@@ -71,4 +71,4 @@ class RemoteModelsDiskCache {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_REMOTE_MODELS_DISK_CACHE_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_REMOTE_MODELS_DISK_CACHE_H_

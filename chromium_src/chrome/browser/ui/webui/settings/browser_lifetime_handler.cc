@@ -5,10 +5,10 @@
 
 #include "chrome/browser/ui/webui/settings/browser_lifetime_handler.h"
 
-#include "brave/browser/sparkle_buildflags.h"
+#include "crux/browser/sparkle_buildflags.h"
 
 #if BUILDFLAG(ENABLE_SPARKLE)
-#include "brave/browser/ui/webui/settings/brave_relaunch_handler_mac.h"
+#include "crux/browser/ui/webui/settings/crux_relaunch_handler_mac.h"
 #endif
 
 #define BrowserLifetimeHandler BrowserLifetimeHandler_ChromiumImpl
@@ -21,7 +21,7 @@ BrowserLifetimeHandler::~BrowserLifetimeHandler() {}
 
 void BrowserLifetimeHandler::HandleRelaunch(const base::ListValue& args) {
 #if BUILDFLAG(ENABLE_SPARKLE)
-  if (brave_relaunch_handler::RelaunchOnMac()) {
+  if (crux_relaunch_handler::RelaunchOnMac()) {
     return;
   }
 #endif

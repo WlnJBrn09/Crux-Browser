@@ -1,0 +1,65 @@
+# Copyright (c) 2026 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/crux_ads/buildflags/buildflags.gni")
+import("//crux/components/crux_rewards/core/buildflags/buildflags.gni")
+import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
+
+assert(enable_crux_wallet)
+
+source_set("wallet_page") {
+  sources = [
+    "wallet_page_handler.h",
+    "wallet_page_ui.cc",
+    "wallet_page_ui.h",
+  ]
+
+  deps = [
+    "//crux/browser/crux_wallet",
+    "//crux/browser/crux_wallet:tab_helper",
+    "//crux/components/crux_ads/buildflags",
+    "//crux/components/crux_rewards/core/buildflags",
+    "//crux/components/crux_wallet/browser",
+    "//crux/components/crux_wallet/browser:constants",
+    "//crux/components/crux_wallet/browser:permission_utils",
+    "//crux/components/crux_wallet/browser:wallet_handler",
+    "//crux/components/crux_wallet/common",
+    "//crux/components/crux_wallet/common:common_constants",
+    "//crux/components/crux_wallet/common:mojom",
+    "//crux/components/crux_wallet/common/buildflags",
+    "//crux/components/crux_wallet_ui:resources",
+    "//crux/components/crux_wallet_ui/page:crux_wallet_page_generated",
+    "//crux/components/resources:static_resources_grit",
+    "//crux/components/resources:strings_grit",
+    "//chrome/browser/ui/webui",
+    "//chrome/browser/ui/webui:favicon_source",
+    "//chrome/browser/ui/webui:theme_source",
+    "//chrome/browser/ui/webui/sanitized_image:sanitized_image_source",
+    "//components/favicon_base",
+    "//ui/webui",
+  ]
+
+  if (is_android) {
+    sources += [ "wallet_page_handler_android.cc" ]
+  } else {
+    sources += [ "wallet_page_handler_desktop.cc" ]
+    deps += [
+      "//crux/browser/ui/crux_wallet",
+      "//chrome/browser/ui/webui/sanitized_image:sanitized_image_source",
+    ]
+  }
+
+  if (enable_crux_rewards) {
+    deps += [
+      "//crux/browser/crux_rewards",
+      "//crux/browser/crux_rewards:util",
+      "//crux/browser/ui/webui/crux_rewards:rewards_page_handler",
+      "//crux/components/crux_rewards/core/mojom:webui",
+    ]
+  }
+  if (enable_crux_ads) {
+    deps += [ "//crux/browser/crux_ads" ]
+  }
+}

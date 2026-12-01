@@ -3,54 +3,54 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_SPEEDREADER_COMMON_CONSTANTS_H_
-#define BRAVE_COMPONENTS_SPEEDREADER_COMMON_CONSTANTS_H_
+#ifndef CRUX_COMPONENTS_SPEEDREADER_COMMON_CONSTANTS_H_
+#define CRUX_COMPONENTS_SPEEDREADER_COMMON_CONSTANTS_H_
 
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "ui/base/webui/web_ui_util.h"
 
 namespace speedreader {
 
 inline constexpr webui::LocalizedString kLocalizedStrings[] = {
-    {"braveReaderModeCaption", IDS_READER_MODE_CAPTION},
-    {"braveReaderModeClose", IDS_READER_MODE_CLOSE},
-    {"braveReaderModeExit", IDS_READER_MODE_EXIT},
-    {"braveReaderModeVoice", IDS_READER_MODE_VOICE},
-    {"braveReaderModeTune", IDS_READER_MODE_TUNE},
-    {"braveReaderModeAppearance", IDS_READER_MODE_APPEARANCE},
-    {"braveReaderModeAppearanceThemeLight",
+    {"cruxReaderModeCaption", IDS_READER_MODE_CAPTION},
+    {"cruxReaderModeClose", IDS_READER_MODE_CLOSE},
+    {"cruxReaderModeExit", IDS_READER_MODE_EXIT},
+    {"cruxReaderModeVoice", IDS_READER_MODE_VOICE},
+    {"cruxReaderModeTune", IDS_READER_MODE_TUNE},
+    {"cruxReaderModeAppearance", IDS_READER_MODE_APPEARANCE},
+    {"cruxReaderModeAppearanceThemeLight",
      IDS_READER_MODE_APPEARANCE_THEME_LIGHT},
-    {"braveReaderModeAppearanceThemeSepia",
+    {"cruxReaderModeAppearanceThemeSepia",
      IDS_READER_MODE_APPEARANCE_THEME_SEPIA},
-    {"braveReaderModeAppearanceThemeDark",
+    {"cruxReaderModeAppearanceThemeDark",
      IDS_READER_MODE_APPEARANCE_THEME_DARK},
-    {"braveReaderModeAppearanceThemeSystem",
+    {"cruxReaderModeAppearanceThemeSystem",
      IDS_READER_MODE_APPEARANCE_THEME_SYSTEM},
-    {"braveReaderModeAppearanceFontSans", IDS_READER_MODE_APPEARANCE_FONT_SANS},
-    {"braveReaderModeAppearanceFontSerif",
+    {"cruxReaderModeAppearanceFontSans", IDS_READER_MODE_APPEARANCE_FONT_SANS},
+    {"cruxReaderModeAppearanceFontSerif",
      IDS_READER_MODE_APPEARANCE_FONT_SERIF},
-    {"braveReaderModeAppearanceFontMono", IDS_READER_MODE_APPEARANCE_FONT_MONO},
-    {"braveReaderModeAppearanceFontDyslexic",
+    {"cruxReaderModeAppearanceFontMono", IDS_READER_MODE_APPEARANCE_FONT_MONO},
+    {"cruxReaderModeAppearanceFontDyslexic",
      IDS_READER_MODE_APPEARANCE_FONT_DYSLEXIC},
-    {"braveReaderModeAppearanceColumnWidthNarrow",
+    {"cruxReaderModeAppearanceColumnWidthNarrow",
      IDS_READER_MODE_APPEARANCE_COLUMN_WIDTH_NARROW},
-    {"braveReaderModeAppearanceColumnWidthWide",
+    {"cruxReaderModeAppearanceColumnWidthWide",
      IDS_READER_MODE_APPEARANCE_COLUMN_WIDTH_WIDE},
-    {"braveReaderModeTextToSpeech", IDS_READER_MODE_TEXT_TO_SPEECH},
-    {"braveReaderModeAI", IDS_READER_MODE_AI},
-    {"braveReaderModeFontSizeDecrease",
+    {"cruxReaderModeTextToSpeech", IDS_READER_MODE_TEXT_TO_SPEECH},
+    {"cruxReaderModeAI", IDS_READER_MODE_AI},
+    {"cruxReaderModeFontSizeDecrease",
      IDS_READER_MODE_APPEARANCE_FONT_SIZE_DECREASE},
-    {"braveReaderModeFontSizeIncrease",
+    {"cruxReaderModeFontSizeIncrease",
      IDS_READER_MODE_APPEARANCE_FONT_SIZE_INCREASE},
-    {"braveReaderModeTtsRewind", IDS_READER_MODE_TEXT_TO_SPEECH_REWIND},
-    {"braveReaderModeTtsPlayPause", IDS_READER_MODE_TEXT_TO_SPEECH_PLAY_PAUSE},
-    {"braveReaderModeTtsForward", IDS_READER_MODE_TEXT_TO_SPEECH_FORWARD},
-    {"braveReaderModeTtsSpeedDecrease",
+    {"cruxReaderModeTtsRewind", IDS_READER_MODE_TEXT_TO_SPEECH_REWIND},
+    {"cruxReaderModeTtsPlayPause", IDS_READER_MODE_TEXT_TO_SPEECH_PLAY_PAUSE},
+    {"cruxReaderModeTtsForward", IDS_READER_MODE_TEXT_TO_SPEECH_FORWARD},
+    {"cruxReaderModeTtsSpeedDecrease",
      IDS_READER_MODE_TEXT_TO_SPEECH_SPEED_DECREASE},
-    {"braveReaderModeTtsSpeedIncrease",
+    {"cruxReaderModeTtsSpeedIncrease",
      IDS_READER_MODE_TEXT_TO_SPEECH_SPEED_INCREASE},
 };
 
 }  // namespace speedreader
 
-#endif  // BRAVE_COMPONENTS_SPEEDREADER_COMMON_CONSTANTS_H_
+#endif  // CRUX_COMPONENTS_SPEEDREADER_COMMON_CONSTANTS_H_

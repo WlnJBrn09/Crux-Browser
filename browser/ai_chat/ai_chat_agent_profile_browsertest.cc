@@ -8,18 +8,18 @@
 #include "base/test/run_until.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/test/test_future.h"
-#include "brave/browser/ai_chat/ai_chat_agent_profile_helper.h"
-#include "brave/browser/ai_chat/ai_chat_service_factory.h"
-#include "brave/browser/ui/side_panel/ai_chat/ai_chat_side_panel_utils.h"
-#include "brave/browser/ui/webui/ai_chat/ai_chat_ui.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_service.h"
-#include "brave/components/ai_chat/core/browser/conversation_handler.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/brave_origin/brave_origin_policy_manager.h"
-#include "brave/components/brave_origin/profile_id.h"
-#include "brave/components/constants/brave_constants.h"
+#include "crux/browser/ai_chat/ai_chat_agent_profile_helper.h"
+#include "crux/browser/ai_chat/ai_chat_service_factory.h"
+#include "crux/browser/ui/side_panel/ai_chat/ai_chat_side_panel_utils.h"
+#include "crux/browser/ui/webui/ai_chat/ai_chat_ui.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_service.h"
+#include "crux/components/ai_chat/core/browser/conversation_handler.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/crux_origin/crux_origin_policy_manager.h"
+#include "crux/components/crux_origin/profile_id.h"
+#include "crux/components/constants/crux_constants.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/profiles/profile_attributes_storage.h"
@@ -142,7 +142,7 @@ IN_PROC_BROWSER_TEST_F(AIChatAgentProfileBrowserTest,
   EXPECT_TRUE(ai_chat_browser->GetProfile()->IsAIChatAgent());
   // Verify the profile path matches the AI Chat profile path
   EXPECT_TRUE(ai_chat_browser->GetProfile()->GetPath().BaseName().value() ==
-              brave::kAIChatAgentProfileDir);
+              crux::kAIChatAgentProfileDir);
   // Verify the built-in profile title is set as the local user name
   ProfileAttributesEntry* profile_attributes =
       GetProfileAttributesFromProfile(ai_chat_browser->GetProfile());
@@ -157,7 +157,7 @@ IN_PROC_BROWSER_TEST_F(AIChatAgentProfileBrowserTest,
   ASSERT_TRUE(ntp_rfh);
   EXPECT_TRUE(content::EvalJs(ntp_rfh,
                               "!!document.querySelector(`html[data-testid="
-                              "'brave-ai-chat-agent-new-tab-page']`)")
+                              "'crux-ai-chat-agent-new-tab-page']`)")
                   .ExtractBool());
 
   // Verify content agent tools are available in the agent profile
@@ -267,7 +267,7 @@ IN_PROC_BROWSER_TEST_F(AIChatAgentProfileBrowserTest,
   VerifyAIChatSidePanelShowing(third_opened_browser);
 }
 
-// Regression test for a crash seen on Brave Origin installs. Brave Origin
+// Regression test for a crash seen on Crux Origin installs. Crux Origin
 // manages AI Chat as a profile-scoped policy that defaults to disabled for
 // newly-created profiles. When the source profile has AI Chat enabled but the
 // freshly-created agent profile inherits the default-disabled policy, the agent
@@ -275,18 +275,18 @@ IN_PROC_BROWSER_TEST_F(AIChatAgentProfileBrowserTest,
 // registered, and showing it used to CHECK-crash. The agent profile must
 // instead inherit the source profile's AI Chat policy value.
 IN_PROC_BROWSER_TEST_F(AIChatAgentProfileBrowserTest,
-                       OpenBrowserWindowInheritsAIChatPolicyUnderBraveOrigin) {
-  auto* origin_manager = brave_origin::BraveOriginPolicyManager::GetInstance();
+                       OpenBrowserWindowInheritsAIChatPolicyUnderCruxOrigin) {
+  auto* origin_manager = crux_origin::CruxOriginPolicyManager::GetInstance();
   ASSERT_TRUE(origin_manager->IsInitialized());
 
-  // Mark the source profile's AI Chat policy as enabled, like a Brave Origin
+  // Mark the source profile's AI Chat policy as enabled, like a Crux Origin
   // user who has kept AI Chat on. New profiles still default to disabled.
   origin_manager->SetPolicyValue(
-      policy::key::kBraveAIChatEnabled, true,
-      brave_origin::GetProfileId(GetProfile()->GetPath()));
+      policy::key::kCruxAIChatEnabled, true,
+      crux_origin::GetProfileId(GetProfile()->GetPath()));
 
   // Re-assert the purchased state inside the wait loop: the source profile's
-  // BraveOriginService runs a SKU purchase check at startup that can reset it
+  // CruxOriginService runs a SKU purchase check at startup that can reset it
   // (there is no real purchase in tests), so keep setting it until the managed
   // AI Chat policy has propagated to the source profile.
   ASSERT_TRUE(base::test::RunUntil([&]() {
@@ -314,28 +314,28 @@ IN_PROC_BROWSER_TEST_F(AIChatAgentProfileBrowserTest,
 }
 
 // Regression test for existing users: an agent profile created before this fix
-// shipped has AI Chat left disabled in its persisted Brave Origin policy.
+// shipped has AI Chat left disabled in its persisted Crux Origin policy.
 // Opening such a profile must repair it (re-enable AI Chat) rather than crash.
 // This pre-seeds the agent profile's stored policy as disabled to simulate that
 // state, since browser tests retain profiles in memory and cannot reload an
 // existing profile within a single test.
 IN_PROC_BROWSER_TEST_F(AIChatAgentProfileBrowserTest,
-                       DisabledAgentProfilePolicyIsRepairedUnderBraveOrigin) {
-  auto* origin_manager = brave_origin::BraveOriginPolicyManager::GetInstance();
+                       DisabledAgentProfilePolicyIsRepairedUnderCruxOrigin) {
+  auto* origin_manager = crux_origin::CruxOriginPolicyManager::GetInstance();
   ASSERT_TRUE(origin_manager->IsInitialized());
 
   // The source profile has AI Chat enabled.
   origin_manager->SetPolicyValue(
-      policy::key::kBraveAIChatEnabled, true,
-      brave_origin::GetProfileId(GetProfile()->GetPath()));
+      policy::key::kCruxAIChatEnabled, true,
+      crux_origin::GetProfileId(GetProfile()->GetPath()));
 
-  // Simulate an agent profile created before this fix: its persisted Brave
+  // Simulate an agent profile created before this fix: its persisted Crux
   // Origin policy has AI Chat explicitly disabled.
   const base::FilePath agent_path =
       base::PathService::CheckedGet(chrome::DIR_USER_DATA)
-          .Append(brave::kAIChatAgentProfileDir);
-  origin_manager->SetPolicyValue(policy::key::kBraveAIChatEnabled, false,
-                                 brave_origin::GetProfileId(agent_path));
+          .Append(crux::kAIChatAgentProfileDir);
+  origin_manager->SetPolicyValue(policy::key::kCruxAIChatEnabled, false,
+                                 crux_origin::GetProfileId(agent_path));
 
   ASSERT_TRUE(base::test::RunUntil([&]() {
     origin_manager->SetPurchased(true);
@@ -356,11 +356,11 @@ IN_PROC_BROWSER_TEST_F(AIChatAgentProfileBrowserTest,
 
 // The agent profile manager observes every profile, so guard against it
 // accidentally enabling AI Chat for regular (non-agent) profiles: only the
-// dedicated agent profile should be enabled. A regular profile must keep Brave
+// dedicated agent profile should be enabled. A regular profile must keep Crux
 // Origin's default and never have its AI Chat policy written by the manager.
 IN_PROC_BROWSER_TEST_F(AIChatAgentProfileBrowserTest,
                        RegularProfileNotEnabledForAIChatByAgentManager) {
-  auto* origin_manager = brave_origin::BraveOriginPolicyManager::GetInstance();
+  auto* origin_manager = crux_origin::CruxOriginPolicyManager::GetInstance();
   ASSERT_TRUE(origin_manager->IsInitialized());
   origin_manager->SetPurchased(true);
 
@@ -373,11 +373,11 @@ IN_PROC_BROWSER_TEST_F(AIChatAgentProfileBrowserTest,
   ASSERT_FALSE(regular_profile.IsAIChatAgent());
 
   // The manager must not have written an AI Chat policy value for the regular
-  // profile; it keeps Brave Origin's default (disabled).
+  // profile; it keeps Crux Origin's default (disabled).
   EXPECT_FALSE(origin_manager
                    ->GetPolicyValue(
-                       policy::key::kBraveAIChatEnabled,
-                       brave_origin::GetProfileId(regular_profile.GetPath()))
+                       policy::key::kCruxAIChatEnabled,
+                       crux_origin::GetProfileId(regular_profile.GetPath()))
                    .value_or(false));
 }
 

@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_PLAYLIST_CONTENT_BROWSER_TYPE_CONVERTER_H_
-#define BRAVE_COMPONENTS_PLAYLIST_CONTENT_BROWSER_TYPE_CONVERTER_H_
+#ifndef CRUX_COMPONENTS_PLAYLIST_CONTENT_BROWSER_TYPE_CONVERTER_H_
+#define CRUX_COMPONENTS_PLAYLIST_CONTENT_BROWSER_TYPE_CONVERTER_H_
 
 #include "base/values.h"
-#include "brave/components/playlist/core/common/mojom/playlist.mojom.h"
+#include "crux/components/playlist/core/common/mojom/playlist.mojom.h"
 
 namespace playlist {
 
@@ -31,4 +31,4 @@ base::DictValue ConvertPlaylistToValue(const mojom::PlaylistPtr& playlist);
 
 }  // namespace playlist
 
-#endif  // BRAVE_COMPONENTS_PLAYLIST_CONTENT_BROWSER_TYPE_CONVERTER_H_
+#endif  // CRUX_COMPONENTS_PLAYLIST_CONTENT_BROWSER_TYPE_CONVERTER_H_

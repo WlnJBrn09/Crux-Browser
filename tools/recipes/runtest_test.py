@@ -25,7 +25,7 @@ import runtest as m
 def _options(**overrides) -> m.Options:
     defaults = {
         'build_dir': m.SRC_DIR / 'out' / 'Component',
-        'test_type': 'brave_unit_tests',
+        'test_type': 'crux_unit_tests',
         'builder_name': None,
         'run_python_script': False,
         'xvfb': None,
@@ -89,7 +89,7 @@ class _GeneratedConfigTest(unittest.TestCase):
         )
         stack.enter_context(
             mock.patch.object(
-                m, '_BRAVE_FILTER_DIRS', (self.root / 'no_filters',)
+                m, '_CRUX_FILTER_DIRS', (self.root / 'no_filters',)
             )
         )
         for cached in (m._isolate_map, m._emulator_suite_args):
@@ -149,7 +149,7 @@ class DesktopCommandTest(_GeneratedConfigTest):
 
     def test_suites_upstream_does_not_list_are_windowed(self):
         self.assertEqual(
-            self._command('brave_unit_tests')[1], '../../testing/xvfb.py'
+            self._command('crux_unit_tests')[1], '../../testing/xvfb.py'
         )
 
     def test_xvfb_flags_override_the_suite_type(self):
@@ -191,11 +191,11 @@ class DesktopCommandTest(_GeneratedConfigTest):
         )
         command = self._command(
             'browser_tests',
-            args=['--test-launcher-filter-file=../../brave.filter'],
+            args=['--test-launcher-filter-file=../../crux.filter'],
         )
         self.assertEqual(
             command[9:],
-            ['--test-launcher-filter-file=../../up.filter;../../brave.filter'],
+            ['--test-launcher-filter-file=../../up.filter;../../crux.filter'],
         )
 
     def _write_asan_specs(self):
@@ -258,12 +258,12 @@ class DesktopCommandTest(_GeneratedConfigTest):
         self.assertIn('--plain', command)
 
 
-class BraveFilterFilesTest(unittest.TestCase):
+class CruxFilterFilesTest(unittest.TestCase):
     def setUp(self):
         stack = contextlib.ExitStack()
         self.addCleanup(stack.close)
         self.root = Path(stack.enter_context(tempfile.TemporaryDirectory()))
-        self.filters = self.root / 'brave' / 'test' / 'filters'
+        self.filters = self.root / 'crux' / 'test' / 'filters'
         (self.filters / 'generated').mkdir(parents=True)
         (self.root / 'testing' / 'buildbot' / 'filters').mkdir(parents=True)
         self.build_dir = self.root / 'out' / 'Asan'
@@ -272,7 +272,7 @@ class BraveFilterFilesTest(unittest.TestCase):
         stack.enter_context(
             mock.patch.object(
                 m,
-                '_BRAVE_FILTER_DIRS',
+                '_CRUX_FILTER_DIRS',
                 (self.filters, self.filters / 'generated'),
             )
         )
@@ -284,7 +284,7 @@ class BraveFilterFilesTest(unittest.TestCase):
     def _files(self, suite, **options):
         return [
             Path(path).relative_to(self.root).as_posix()
-            for path in m.brave_filter_files(
+            for path in m.crux_filter_files(
                 _options(build_dir=self.build_dir, **options), suite
             )
         ]
@@ -299,21 +299,21 @@ class BraveFilterFilesTest(unittest.TestCase):
             encoding='utf-8',
         )
         self._touch(
-            'brave/test/filters/unit_tests.filter',
-            'brave/test/filters/generated/unit_tests-win.filter',
-            'brave/test/filters/unit_tests-win-x86.filter',
-            'brave/test/filters/unit_tests-win-asan.filter',
-            'brave/test/filters/unit_tests-win-msan.filter',
-            'brave/test/filters/unit_tests-linux.filter',
+            'crux/test/filters/unit_tests.filter',
+            'crux/test/filters/generated/unit_tests-win.filter',
+            'crux/test/filters/unit_tests-win-x86.filter',
+            'crux/test/filters/unit_tests-win-asan.filter',
+            'crux/test/filters/unit_tests-win-msan.filter',
+            'crux/test/filters/unit_tests-linux.filter',
             'testing/buildbot/filters/win.asan.unit_tests.filter',
         )
         self.assertEqual(
             self._files('unit_tests'),
             [
-                'brave/test/filters/unit_tests.filter',
-                'brave/test/filters/generated/unit_tests-win.filter',
-                'brave/test/filters/unit_tests-win-x86.filter',
-                'brave/test/filters/unit_tests-win-asan.filter',
+                'crux/test/filters/unit_tests.filter',
+                'crux/test/filters/generated/unit_tests-win.filter',
+                'crux/test/filters/unit_tests-win-x86.filter',
+                'crux/test/filters/unit_tests-win-asan.filter',
                 'testing/buildbot/filters/win.asan.unit_tests.filter',
             ],
         )
@@ -323,19 +323,19 @@ class BraveFilterFilesTest(unittest.TestCase):
             'target_os = "win"\n', encoding='utf-8'
         )
         self._touch(
-            'brave/test/filters/updater_tests.filter',
-            'brave/test/filters/updater_tests_system-win.filter',
+            'crux/test/filters/updater_tests.filter',
+            'crux/test/filters/updater_tests_system-win.filter',
         )
         self.assertEqual(
             self._files('updater_tests_system'),
             [
-                'brave/test/filters/updater_tests.filter',
-                'brave/test/filters/updater_tests_system-win.filter',
+                'crux/test/filters/updater_tests.filter',
+                'crux/test/filters/updater_tests_system-win.filter',
             ],
         )
 
     def test_no_test_filters_drops_the_upstream_ones_too(self):
-        self._touch('brave/test/filters/unit_tests.filter')
+        self._touch('crux/test/filters/unit_tests.filter')
         self.assertEqual(
             m.suite_filters(
                 _options(build_dir=self.build_dir, test_filters=False),
@@ -354,7 +354,7 @@ class BraveFilterFilesTest(unittest.TestCase):
                 '--test-launcher-filter-file=up.filter',
                 # Relative to the build dir, as upstream's specs name theirs.
                 '--test-launcher-filter-file='
-                '../../brave/test/filters/unit_tests.filter',
+                '../../crux/test/filters/unit_tests.filter',
             ],
         )
 
@@ -495,7 +495,7 @@ class ReportOutcomeTest(unittest.TestCase):
     def _report(self, exit_code, parser):
         buffer = io.StringIO()
         with contextlib.redirect_stdout(buffer):
-            m.report_outcome('brave_unit_tests', exit_code, parser)
+            m.report_outcome('crux_unit_tests', exit_code, parser)
         return buffer.getvalue()
 
     def test_success_is_silent(self):
@@ -606,13 +606,13 @@ class BuildAndroidTestCommandTest(_GeneratedConfigTest):
     def test_suites_upstream_does_not_run_get_the_emulator_mixin(self):
         (self.generated / 'builders' / 'ci').mkdir(parents=True)
         command = m.build_android_test_command(
-            'brave_java_unit_tests', 'instrumentation', 'android_33_x64'
+            'crux_java_unit_tests', 'instrumentation', 'android_33_x64'
         )
         self.assertEqual(
             command,
             self._WRAPPER_PREFIX
             + [
-                'brave_java_unit_tests',
+                'crux_java_unit_tests',
                 '--store-tombstones',
                 _AVD,
                 '--recover-devices',
@@ -622,9 +622,9 @@ class BuildAndroidTestCommandTest(_GeneratedConfigTest):
     def test_junit_suites_run_their_wrapper_on_the_host(self):
         self.assertEqual(
             m.build_android_test_command(
-                'brave_junit_tests', 'junit', 'android_33_x64'
+                'crux_junit_tests', 'junit', 'android_33_x64'
             ),
-            ['bin/run_brave_junit_tests'],
+            ['bin/run_crux_junit_tests'],
         )
 
 
@@ -660,7 +660,7 @@ class RunAndroidTestTest(_GeneratedConfigTest):
         self.assertEqual(kwargs['env']['CHROMIUM_OUTPUT_DIR'], temp_dir)
         self.assertEqual(
             kwargs['env']['PYTHONPATH'].split(os.pathsep)[0],
-            str(m._BRAVE_SCRIPT_DIR),
+            str(m._CRUX_SCRIPT_DIR),
         )
         self.assertIn('TMPDIR', kwargs['env'])
 

@@ -1,28 +1,28 @@
-name: brave
+name: crux
 version: 1.102.28
 grade: stable
 architectures:
   - build-on: amd64
   - build-on: arm64
-summary: Browse faster and safer with Brave.
+summary: Browse faster and safer with Crux.
 description: |
- The new Brave browser automatically blocks ads and trackers, making it
+ The new Crux browser automatically blocks ads and trackers, making it
  faster and safer than your current browser. Start supporting publishers
- today with our new Brave Payments system.
+ today with our new Crux Payments system.
 confinement: strict
 compression: lzo
 base: core22
 apps:
-  brave:
+  crux:
     command: opt/brave.com/brave/brave-browser
-    desktop: usr/share/applications/brave.desktop
+    desktop: usr/share/applications/crux.desktop
     extensions:
       - gnome
     environment:
       GTK_USE_PORTAL: 1
-      BRAVE_SNAP: 1
-      BRAVE_DESKTOP: brave.desktop
-      BRAVE_CONFIG_HOME: $SNAP_USER_COMMON
+      CRUX_SNAP: 1
+      CRUX_DESKTOP: crux.desktop
+      CRUX_CONFIG_HOME: $SNAP_USER_COMMON
       MAN_TEST_DISABLE_SYSTEM_CONFIG: 1
       MANPATH: $SNAP/usr/share/man
       GROFF_FONT_PATH: $SNAP/usr/share/groff/current/font
@@ -59,18 +59,18 @@ plugs:
 slots:
   mpris:
     interface: mpris
-    name: brave
+    name: crux
 parts:
-  brave:
+  crux:
     plugin: dump
     source: https://github.com/brave/brave-browser/releases/download/v$SNAPCRAFT_PROJECT_VERSION/brave-browser_$SNAPCRAFT_PROJECT_VERSION_$SNAPCRAFT_TARGET_ARCH.deb
     override-pull: |
       set -eu
       craftctl default
       chmod 4555 ./opt/brave.com/brave/chrome-sandbox
-      rm -rf etc/cron.daily/ usr/bin/brave-browser usr/bin/brave-browser-stable
-      sed -i 's|Icon=brave-browser|Icon=/opt/brave.com/brave/product_logo_128\.png|g' usr/share/applications/brave-browser.desktop
-      mv usr/share/applications/brave-browser.desktop usr/share/applications/brave.desktop
+      rm -rf etc/cron.daily/ usr/bin/crux-browser usr/bin/crux-browser-stable
+      sed -i 's|Icon=crux-browser|Icon=/opt/brave.com/brave/product_logo_128\.png|g' usr/share/applications/crux-browser.desktop
+      mv usr/share/applications/crux-browser.desktop usr/share/applications/crux.desktop
     prime:
       - -etc/gss
       - -etc/init.d
@@ -100,7 +100,7 @@ parts:
       - -usr/share/zsh
       - -var
     organize:
-      usr/share/man/man1/brave-browser.1.gz: usr/share/man/man1/brave.1.gz
+      usr/share/man/man1/crux-browser.1.gz: usr/share/man/man1/crux.1.gz
 
   # Create a symlink xdg-email -> xdg-open, as the latter is perfectly able to
   # handle mailto: URLs (see https://launchpad.net/bugs/1849774).

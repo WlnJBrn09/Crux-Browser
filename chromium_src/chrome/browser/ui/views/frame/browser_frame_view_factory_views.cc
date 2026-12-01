@@ -5,26 +5,26 @@
 
 #include <type_traits>
 
-#include "brave/browser/ui/views/frame/brave_opaque_browser_frame_view.h"
+#include "crux/browser/ui/views/frame/crux_opaque_browser_frame_view.h"
 #include "build/build_config.h"
 
 #if BUILDFLAG(IS_WIN)
-#include "brave/browser/ui/views/frame/brave_browser_frame_view_win.h"
+#include "crux/browser/ui/views/frame/crux_browser_frame_view_win.h"
 #endif
 
 #if BUILDFLAG(IS_LINUX)
-#include "brave/browser/ui/views/frame/brave_browser_frame_view_linux_native.h"
+#include "crux/browser/ui/views/frame/crux_browser_frame_view_linux_native.h"
 #endif
 
 #include <chrome/browser/ui/views/frame/browser_frame_view_factory_views.cc>
 
 #if BUILDFLAG(IS_LINUX)
 static_assert(
-    std::is_same_v<std::unique_ptr<BraveOpaqueBrowserFrameView>,
+    std::is_same_v<std::unique_ptr<CruxOpaqueBrowserFrameView>,
                    std::invoke_result_t<
                        decltype(chrome::CreateOpaqueBrowserFrameViewLinux),
                        BrowserWidget*,
                        BrowserView*>>,
     "CreateOpaqueBrowserFrameViewLinux is not returning "
-    "BraveOpaqueBrowserFrameView");
+    "CruxOpaqueBrowserFrameView");
 #endif  // BUILDFLAG(IS_LINUX)

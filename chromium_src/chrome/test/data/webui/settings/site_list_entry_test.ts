@@ -19,7 +19,7 @@ import {createSiteException} from './test_util.js'
 
 // Exceptions that Shields or Google sign-in control can't be reset from the
 // list: the reset button is disabled, and explains why on hover.
-suite('BraveSiteListEntryReset', () => {
+suite('CruxSiteListEntryReset', () => {
   let testElement: SiteListEntryElement
 
   setup(() => {
@@ -49,7 +49,7 @@ suite('BraveSiteListEntryReset', () => {
   test('reset is disabled with a tooltip under Shields', async () => {
     testElement.model = createSiteException('https://example.com', {
       category: ContentSettingsTypes.COOKIES,
-      braveCookieType: 'shields settings',
+      cruxCookieType: 'shields settings',
     })
     await microtasksFinished()
 
@@ -68,7 +68,7 @@ suite('BraveSiteListEntryReset', () => {
   test('reset is disabled with a tooltip under Google sign-in', async () => {
     testElement.model = createSiteException('https://example.com', {
       category: ContentSettingsTypes.COOKIES,
-      braveCookieType: 'google sign-in',
+      cruxCookieType: 'google sign-in',
     })
     await microtasksFinished()
 

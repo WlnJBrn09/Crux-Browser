@@ -6,7 +6,7 @@
 #include "extensions/browser/manifest_v2_handler.h"
 
 // This override is used to allow using MV2 extensions.
-#define BRAVE_SHOULD_DISABLE_LEGACY_EXTENSIONS return false;
+#define CRUX_SHOULD_DISABLE_LEGACY_EXTENSIONS return false;
 
 #include <extensions/browser/manifest_v2_handler.cc>
-#undef BRAVE_SHOULD_DISABLE_LEGACY_EXTENSIONS
+#undef CRUX_SHOULD_DISABLE_LEGACY_EXTENSIONS

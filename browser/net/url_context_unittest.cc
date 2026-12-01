@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/net/url_context.h"
+#include "crux/browser/net/url_context.h"
 
 #include "chrome/test/base/testing_profile.h"
 #include "content/public/browser/browser_task_traits.h"
@@ -19,7 +19,7 @@
 #include "url/gurl.h"
 #include "url/origin.h"
 
-namespace brave {
+namespace crux {
 namespace {
 
 net::IsolationInfo MakeIsolationInfo(const url::Origin& top_frame_origin) {
@@ -28,12 +28,12 @@ net::IsolationInfo MakeIsolationInfo(const url::Origin& top_frame_origin) {
       top_frame_origin, net::SiteForCookies::FromOrigin(top_frame_origin));
 }
 
-class BraveRequestInfoTest : public testing::Test {
+class CruxRequestInfoTest : public testing::Test {
  protected:
   content::BrowserTaskEnvironment task_environment_;
 };
 
-TEST_F(BraveRequestInfoTest,
+TEST_F(CruxRequestInfoTest,
        UsesFactoryContextWhenWorkerRequestOmitsRequestContext) {
   TestingProfile profile;
   network::ResourceRequest request;
@@ -48,7 +48,7 @@ TEST_F(BraveRequestInfoTest,
   const net::IsolationInfo factory_isolation_info =
       MakeIsolationInfo(factory_top_frame_origin);
 
-  auto ctx = BraveRequestInfo::MakeCTX(
+  auto ctx = CruxRequestInfo::MakeCTX(
       request, content::GlobalRenderFrameHostToken(), 1, &profile,
       /*old_ctx=*/nullptr, /*original_request_initiator=*/std::nullopt,
       content::ContentBrowserClient::URLLoaderFactoryType::kWorkerSubResource,
@@ -63,7 +63,7 @@ TEST_F(BraveRequestInfoTest,
 
 // The request intentionally omits both initiator sources available after
 // construction so only the worker factory initiator can populate the context.
-TEST_F(BraveRequestInfoTest, WorkerRequestFallsBackToFactoryInitiator) {
+TEST_F(CruxRequestInfoTest, WorkerRequestFallsBackToFactoryInitiator) {
   TestingProfile profile;
   network::ResourceRequest request;
   request.url = GURL("https://worker.example/fetch");
@@ -72,7 +72,7 @@ TEST_F(BraveRequestInfoTest, WorkerRequestFallsBackToFactoryInitiator) {
   const url::Origin factory_initiator =
       url::Origin::Create(GURL("https://factory-initiator.example"));
 
-  auto ctx = BraveRequestInfo::MakeCTX(
+  auto ctx = CruxRequestInfo::MakeCTX(
       request, content::GlobalRenderFrameHostToken(), 1, &profile,
       /*old_ctx=*/nullptr, /*original_request_initiator=*/std::nullopt,
       content::ContentBrowserClient::URLLoaderFactoryType::kWorkerSubResource,
@@ -82,7 +82,7 @@ TEST_F(BraveRequestInfoTest, WorkerRequestFallsBackToFactoryInitiator) {
   EXPECT_EQ(factory_initiator, *ctx->request_initiator());
 }
 
-TEST_F(BraveRequestInfoTest, OriginalInitiatorOverridesRequestInitiator) {
+TEST_F(CruxRequestInfoTest, OriginalInitiatorOverridesRequestInitiator) {
   TestingProfile profile;
   const url::Origin original_request_initiator =
       url::Origin::Create(GURL("https://original-initiator.example"));
@@ -91,7 +91,7 @@ TEST_F(BraveRequestInfoTest, OriginalInitiatorOverridesRequestInitiator) {
   request.request_initiator =
       url::Origin::Create(GURL("https://request-initiator.example"));
 
-  auto ctx = BraveRequestInfo::MakeCTX(
+  auto ctx = CruxRequestInfo::MakeCTX(
       request, content::GlobalRenderFrameHostToken(), 1, &profile,
       /*old_ctx=*/nullptr, original_request_initiator);
 
@@ -101,7 +101,7 @@ TEST_F(BraveRequestInfoTest, OriginalInitiatorOverridesRequestInitiator) {
       << ", request initiator: " << *request.request_initiator;
 }
 
-TEST_F(BraveRequestInfoTest, RequestContextOverridesFactoryContext) {
+TEST_F(CruxRequestInfoTest, RequestContextOverridesFactoryContext) {
   TestingProfile profile;
   const url::Origin request_initiator =
       url::Origin::Create(GURL("https://request-initiator.example"));
@@ -119,7 +119,7 @@ TEST_F(BraveRequestInfoTest, RequestContextOverridesFactoryContext) {
   request.trusted_params->isolation_info =
       MakeIsolationInfo(request_top_frame_origin);
 
-  auto ctx = BraveRequestInfo::MakeCTX(
+  auto ctx = CruxRequestInfo::MakeCTX(
       request, content::GlobalRenderFrameHostToken(), 1, &profile,
       /*old_ctx=*/nullptr, /*original_request_initiator=*/std::nullopt,
       content::ContentBrowserClient::URLLoaderFactoryType::kWorkerSubResource,
@@ -132,7 +132,7 @@ TEST_F(BraveRequestInfoTest, RequestContextOverridesFactoryContext) {
             request.trusted_params->isolation_info.network_anonymization_key());
 }
 
-TEST_F(BraveRequestInfoTest,
+TEST_F(CruxRequestInfoTest,
        NonWorkerFactoryTypeIgnoresFactoryContextFallback) {
   TestingProfile profile;
   network::ResourceRequest request;
@@ -145,7 +145,7 @@ TEST_F(BraveRequestInfoTest,
   const url::Origin factory_top_frame_origin =
       url::Origin::Create(GURL("https://factory-top-frame.example"));
 
-  auto ctx = BraveRequestInfo::MakeCTX(
+  auto ctx = CruxRequestInfo::MakeCTX(
       request, content::GlobalRenderFrameHostToken(), 1, &profile,
       /*old_ctx=*/nullptr, /*original_request_initiator=*/std::nullopt,
       content::ContentBrowserClient::URLLoaderFactoryType::kDocumentSubResource,
@@ -156,7 +156,7 @@ TEST_F(BraveRequestInfoTest,
   EXPECT_TRUE(ctx->network_anonymization_key().IsEmpty());
 }
 
-TEST_F(BraveRequestInfoTest, WorkerWebSocketFallsBackToInitiatorTabOrigin) {
+TEST_F(CruxRequestInfoTest, WorkerWebSocketFallsBackToInitiatorTabOrigin) {
   TestingProfile profile;
   const url::Origin initiator =
       url::Origin::Create(GURL("https://worker-initiator.example"));
@@ -165,7 +165,7 @@ TEST_F(BraveRequestInfoTest, WorkerWebSocketFallsBackToInitiatorTabOrigin) {
   request.request_initiator = initiator;
   ASSERT_FALSE(request.trusted_params);
 
-  auto ctx = BraveRequestInfo::MakeCTX(
+  auto ctx = CruxRequestInfo::MakeCTX(
       request, content::GlobalRenderFrameHostToken(), 1, &profile,
       /*old_ctx=*/nullptr);
 
@@ -175,4 +175,4 @@ TEST_F(BraveRequestInfoTest, WorkerWebSocketFallsBackToInitiatorTabOrigin) {
 }
 
 }  // namespace
-}  // namespace brave
+}  // namespace crux

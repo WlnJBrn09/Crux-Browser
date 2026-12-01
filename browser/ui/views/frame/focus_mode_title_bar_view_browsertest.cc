@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/frame/focus_mode_title_bar_view.h"
+#include "crux/browser/ui/views/frame/focus_mode_title_bar_view.h"
 
 #include <string>
 #include <string_view>
@@ -11,9 +11,9 @@
 #include "base/strings/utf_string_conversions.h"
 #include "base/test/run_until.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/ui/focus_mode/focus_mode_controller.h"
-#include "brave/browser/ui/focus_mode/focus_mode_features.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
+#include "crux/browser/ui/focus_mode/focus_mode_controller.h"
+#include "crux/browser/ui/focus_mode/focus_mode_features.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
 #include "chrome/browser/ui/views/frame/browser_view.h"
 #include "chrome/test/base/in_process_browser_test.h"
@@ -33,14 +33,14 @@
 #include "ui/views/test/views_test_utils.h"
 #include "url/gurl.h"
 
-// Exercises the BraveBrowserView wiring for the Focus Mode title bar. The title
+// Exercises the CruxBrowserView wiring for the Focus Mode title bar. The title
 // bar's own content formatting is covered by unit tests.
 class FocusModeTitleBarViewBrowserTest : public InProcessBrowserTest {
  protected:
   FocusModeTitleBarViewBrowserTest()
       : https_server_(net::EmbeddedTestServer::TYPE_HTTPS) {
     feature_list_.InitAndEnableFeatureWithParameters(
-        features::kBraveFocusMode, {{"FocusModeUrlDisplay", "title-bar"}});
+        features::kCruxFocusMode, {{"FocusModeUrlDisplay", "title-bar"}});
   }
 
   void SetUpOnMainThread() override {
@@ -56,8 +56,8 @@ class FocusModeTitleBarViewBrowserTest : public InProcessBrowserTest {
     ASSERT_TRUE(https_server_.Start());
   }
 
-  BraveBrowserView* browser_view() {
-    return BraveBrowserView::From(
+  CruxBrowserView* browser_view() {
+    return CruxBrowserView::From(
         BrowserView::GetBrowserViewForBrowser(browser()));
   }
 

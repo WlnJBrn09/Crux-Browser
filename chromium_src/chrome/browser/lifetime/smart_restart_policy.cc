@@ -7,8 +7,8 @@
 
 #if BUILDFLAG(IS_MAC)
 namespace keystone_glue {
-// Implemented in brave/browser/mac/keystone_glue.mm.
-bool BraveIsSparkleTheUpdater();
+// Implemented in crux/browser/mac/keystone_glue.mm.
+bool CruxIsSparkleTheUpdater();
 }  // namespace keystone_glue
 #endif  // BUILDFLAG(IS_MAC)
 
@@ -16,9 +16,9 @@ namespace {
 
 // Called at the top of both SmartRestart checks by
 // rewrite/chrome/browser/lifetime/smart_restart_policy.cc.yaml.
-bool IsSmartRestartBlockedByBrave() {
+bool IsSmartRestartBlockedByCrux() {
 #if BUILDFLAG(IS_MAC)
-  return keystone_glue::BraveIsSparkleTheUpdater();
+  return keystone_glue::CruxIsSparkleTheUpdater();
 #else
   return false;
 #endif  // BUILDFLAG(IS_MAC)

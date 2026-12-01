@@ -4,8 +4,8 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave devtools unbundled grd sources.
+  - description: Add the Crux devtools unbundled grd sources.
     add_literal_to_variable:
       variable: grd_files_unbundled_sources
-      literal: brave_grd_files_unbundled_sources
-      import: //brave/third_party/devtools-frontend/src/config/gni/sources.gni
+      literal: crux_grd_files_unbundled_sources
+      import: //crux/third_party/devtools-frontend/src/config/gni/sources.gni

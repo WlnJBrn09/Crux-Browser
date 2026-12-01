@@ -3,17 +3,17 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/omnibox/browser/open_here_action.h"
+#include "crux/components/omnibox/browser/open_here_action.h"
 
 #include <utility>
 
 #include "build/build_config.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/omnibox/browser/buildflags.h"
 #include "ui/base/mojom/window_open_disposition.mojom.h"
 
 #if defined(SUPPORT_PEDALS_VECTOR_ICONS)
-#include "brave/components/vector_icons/vector_icons.h"
+#include "crux/components/vector_icons/vector_icons.h"
 #endif
 
 OpenHereAction::OpenHereAction(GURL url)

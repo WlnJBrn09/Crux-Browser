@@ -3,24 +3,24 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/toolbar/ai_chat_button.h"
+#include "crux/browser/ui/views/toolbar/ai_chat_button.h"
 
 #include <memory>
 
 #include "base/functional/bind.h"
 #include "base/types/to_address.h"
-#include "brave/app/brave_command_ids.h"
-#include "brave/browser/misc_metrics/profile_misc_metrics_service.h"
-#include "brave/browser/misc_metrics/profile_misc_metrics_service_factory.h"
-#include "brave/browser/ui/brave_pages.h"
-#include "brave/browser/ui/sidebar/sidebar_controller.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_metrics.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/constants/url_constants.h"
-#include "brave/components/constants/webui_url_constants.h"
-#include "brave/components/sidebar/browser/sidebar_item.h"
-#include "brave/components/vector_icons/vector_icons.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/browser/misc_metrics/profile_misc_metrics_service.h"
+#include "crux/browser/misc_metrics/profile_misc_metrics_service_factory.h"
+#include "crux/browser/ui/crux_pages.h"
+#include "crux/browser/ui/sidebar/sidebar_controller.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_metrics.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/constants/url_constants.h"
+#include "crux/components/constants/webui_url_constants.h"
+#include "crux/components/sidebar/browser/sidebar_item.h"
+#include "crux/components/vector_icons/vector_icons.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_commands.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
@@ -40,7 +40,7 @@ AIChatButton::AIChatButton(BrowserWindowInterface* browser)
       prefs_(*browser_->GetProfile()->GetOriginalProfile()->GetPrefs()) {
   SetMenuModel(CreateMenuModel());
 
-  SetVectorIcon(kLeoProductBraveLeoIcon);
+  SetVectorIcon(kLeoLeoChatIcon);
 
   // Visibility is managed by |ToolbarView|.
   SetVisible(false);
@@ -74,8 +74,8 @@ void AIChatButton::OnActiveIndexChanged(std::optional<size_t> /*old_index*/,
 void AIChatButton::ButtonPressed() {
   auto* prefs = browser_->GetProfile()->GetOriginalProfile()->GetPrefs();
   if (prefs->GetBoolean(
-          ai_chat::prefs::kBraveAIChatToolbarButtonOpensFullPage)) {
-    brave::ShowFullpageChat(base::to_address(browser_));
+          ai_chat::prefs::kCruxAIChatToolbarButtonOpensFullPage)) {
+    crux::ShowFullpageChat(base::to_address(browser_));
   } else {
     chrome::ExecuteCommand(&browser_.get(), IDC_TOGGLE_AI_CHAT);
   }
@@ -96,27 +96,27 @@ void AIChatButton::ButtonPressed() {
 std::unique_ptr<ui::SimpleMenuModel> AIChatButton::CreateMenuModel() {
   auto model = std::make_unique<ui::SimpleMenuModel>(this);
   model->AddCheckItemWithStringId(ContextMenuCommand::kOpenInSidebar,
-                                  IDS_OPEN_BRAVE_AI_CHAT_SIDE_PANEL);
+                                  IDS_OPEN_CRUX_AI_CHAT_SIDE_PANEL);
   model->AddCheckItemWithStringId(ContextMenuCommand::kOpenInFullPage,
-                                  IDS_OPEN_BRAVE_AI_CHAT_FULL_PAGE);
+                                  IDS_OPEN_CRUX_AI_CHAT_FULL_PAGE);
   model->AddSeparator(ui::NORMAL_SEPARATOR);
   model->AddItemWithStringId(ContextMenuCommand::kAboutLeoAI,
-                             IDS_ABOUT_BRAVE_AI_CHAT);
+                             IDS_ABOUT_CRUX_AI_CHAT);
   model->AddItemWithStringId(ContextMenuCommand::kManageLeoAI,
-                             IDS_MANAGE_BRAVE_AI_CHAT);
+                             IDS_MANAGE_CRUX_AI_CHAT);
   model->AddItemWithStringId(ContextMenuCommand::kHideAIChatButton,
-                             IDS_HIDE_BRAVE_AI_CHAT_ICON_ON_TOOLBAR);
+                             IDS_HIDE_CRUX_AI_CHAT_ICON_ON_TOOLBAR);
   return model;
 }
 
 void AIChatButton::ExecuteCommand(int command_id, int event_flags) {
   switch (command_id) {
     case ContextMenuCommand::kOpenInFullPage:
-      prefs_->SetBoolean(ai_chat::prefs::kBraveAIChatToolbarButtonOpensFullPage,
+      prefs_->SetBoolean(ai_chat::prefs::kCruxAIChatToolbarButtonOpensFullPage,
                          true);
       break;
     case ContextMenuCommand::kOpenInSidebar:
-      prefs_->SetBoolean(ai_chat::prefs::kBraveAIChatToolbarButtonOpensFullPage,
+      prefs_->SetBoolean(ai_chat::prefs::kCruxAIChatToolbarButtonOpensFullPage,
                          false);
       break;
     case ContextMenuCommand::kAboutLeoAI:
@@ -126,7 +126,7 @@ void AIChatButton::ExecuteCommand(int command_id, int event_flags) {
       ShowSingletonTab(base::to_address(browser_), GURL(kAIChatSettingsURL));
       break;
     case ContextMenuCommand::kHideAIChatButton:
-      prefs_->SetBoolean(ai_chat::prefs::kBraveAIChatShowToolbarButton, false);
+      prefs_->SetBoolean(ai_chat::prefs::kCruxAIChatShowToolbarButton, false);
       break;
     default:
       NOTREACHED();
@@ -135,7 +135,7 @@ void AIChatButton::ExecuteCommand(int command_id, int event_flags) {
 
 bool AIChatButton::IsCommandIdChecked(int command_id) const {
   const bool open_in_full_page = prefs_->GetBoolean(
-      ai_chat::prefs::kBraveAIChatToolbarButtonOpensFullPage);
+      ai_chat::prefs::kCruxAIChatToolbarButtonOpensFullPage);
   if (command_id == ContextMenuCommand::kOpenInFullPage) {
     return open_in_full_page;
   }

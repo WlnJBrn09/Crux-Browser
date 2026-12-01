@@ -3,13 +3,13 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ipfs/ipfs_component_cleaner.h"
+#include "crux/components/ipfs/ipfs_component_cleaner.h"
 
 #include "base/files/file_path.h"
 #include "base/files/file_util.h"
 #include "base/files/scoped_temp_dir.h"
 #include "base/path_service.h"
-#include "brave/components/ipfs/ipfs_common.h"
+#include "crux/components/ipfs/ipfs_common.h"
 #include "build/build_config.h"
 #include "chrome/browser/prefs/browser_prefs.h"
 #include "chrome/common/chrome_paths.h"
@@ -40,7 +40,7 @@ class IpfsComponentCleanerUnitTest : public testing::Test {
 TEST_F(IpfsComponentCleanerUnitTest, CleanIpfsComponent) {
   EXPECT_FALSE(user_data_path_.empty());
   base::FilePath cache_folder =
-      user_data_path_.Append(FILE_PATH_LITERAL("brave_ipfs"));
+      user_data_path_.Append(FILE_PATH_LITERAL("crux_ipfs"));
   base::CreateDirectory(cache_folder);
   EXPECT_TRUE(base::PathExists(cache_folder));
   base::FilePath cache_folder_subdir =

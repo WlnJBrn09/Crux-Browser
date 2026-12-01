@@ -4,19 +4,19 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave settings TypeScript definitions.
+  - description: Add the Crux settings TypeScript definitions.
     add_literal_to_list:
       target: build
       list_name: ts_definitions
-      literal: brave_settings_ts_definitions
-      import: //brave/browser/resources/settings/sources.gni
+      literal: crux_settings_ts_definitions
+      import: //crux/browser/resources/settings/sources.gni
 
   - description: |-
-      Pass the Brave buildflags to the settings test preprocessor
+      Pass the Crux buildflags to the settings test preprocessor
 
-      Brave's settings tests use <if expr="..."> with them.
+      Crux's settings tests use <if expr="..."> with them.
     append_to_target:
       target: build
       type: build_webui_tests
       code: |-
-        preprocessor_defines = brave_settings_preprocessor_defines
+        preprocessor_defines = crux_settings_preprocessor_defines

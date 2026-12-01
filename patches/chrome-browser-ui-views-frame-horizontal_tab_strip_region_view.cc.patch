@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/frame/horizontal_tab_strip_region_view.cc b/chrome/browser/ui/views/frame/horizontal_tab_strip_region_view.cc
-index 0605ec4e47cadd7d742adeee3eecb0dafa55f197..93a7b6c2a965a584a45c93b70a175c3f84147564 100644
+index 0605ec4e47cadd7d742adeee3eecb0dafa55f197..e3cedb02a264bd5b8531ac359769cac320fea0f5 100644
 --- a/chrome/browser/ui/views/frame/horizontal_tab_strip_region_view.cc
 +++ b/chrome/browser/ui/views/frame/horizontal_tab_strip_region_view.cc
 @@ -155,13 +155,13 @@ void UpdateBorderInsetsIfNeeded(views::View* view,
@@ -7,16 +7,16 @@ index 0605ec4e47cadd7d742adeee3eecb0dafa55f197..93a7b6c2a965a584a45c93b70a175c3f
      TabStripRegionView* tab_strip_region_view,
      BrowserView* browser_view) {
 -  auto tabstrip_controller = std::make_unique<BrowserTabStripController>(
-+  auto tabstrip_controller = std::make_unique<BraveBrowserTabStripController>(
++  auto tabstrip_controller = std::make_unique<CruxBrowserTabStripController>(
        browser_view->browser()->GetTabStripModel(), browser_view);
  
 -  std::unique_ptr<TabHoverCardController> hover_card_controller(
 -      std::make_unique<TabHoverCardController>(tab_strip_region_view,
-+  std::unique_ptr<BraveTabHoverCardController> hover_card_controller(
-+      std::make_unique<BraveTabHoverCardController>(tab_strip_region_view,
++  std::unique_ptr<CruxTabHoverCardController> hover_card_controller(
++      std::make_unique<CruxTabHoverCardController>(tab_strip_region_view,
                                                 browser_view->browser()));
 -  auto tab_strip = std::make_unique<TabStrip>(std::move(tabstrip_controller),
-+  auto tab_strip = std::make_unique<BraveTabStrip>(std::move(tabstrip_controller),
++  auto tab_strip = std::make_unique<CruxTabStrip>(std::move(tabstrip_controller),
                                                std::move(hover_card_controller));
    return tab_strip;
  }
@@ -25,7 +25,7 @@ index 0605ec4e47cadd7d742adeee3eecb0dafa55f197..93a7b6c2a965a584a45c93b70a175c3f
    if (ShouldShowNewTabButton(browser)) {
      std::unique_ptr<TabStripControlButton> tab_strip_control_button =
 -        std::make_unique<NewTabButton>(
-+        std::make_unique<BraveNewTabButton>(
++        std::make_unique<CruxNewTabButton>(
              base::BindRepeating(&TabStrip::NewTabButtonPressed,
                                  base::Unretained(tab_strip_)),
              features::IsRoundedIconsEnabled()
@@ -34,7 +34,7 @@ index 0605ec4e47cadd7d742adeee3eecb0dafa55f197..93a7b6c2a965a584a45c93b70a175c3f
  
    tab_strip_->Initialize();
 -  static_cast<BrowserTabStripController*>(tab_strip_->controller())
-+  static_cast<BraveBrowserTabStripController*>(tab_strip_->controller())
++  static_cast<CruxBrowserTabStripController*>(tab_strip_->controller())
        ->InitFromModel(tab_strip_);
    tab_strip_set_ = true;
  }
@@ -42,7 +42,7 @@ index 0605ec4e47cadd7d742adeee3eecb0dafa55f197..93a7b6c2a965a584a45c93b70a175c3f
  void HorizontalTabStripRegionViewOld::ResetTabStrip() {
    tab_strip_set_ = false;
 -  static_cast<BrowserTabStripController*>(tab_strip_->controller())->Reset();
-+  static_cast<BraveBrowserTabStripController*>(tab_strip_->controller())->Reset();
++  static_cast<CruxBrowserTabStripController*>(tab_strip_->controller())->Reset();
    tab_strip_->Reset();
  }
  
@@ -51,7 +51,7 @@ index 0605ec4e47cadd7d742adeee3eecb0dafa55f197..93a7b6c2a965a584a45c93b70a175c3f
        GetLayoutConstant(LayoutConstant::kTabStripHeight) -
        GetLayoutConstant(LayoutConstant::kTabstripToolbarOverlap) -
 -      NewTabButton::kButtonSize.height();
-+      BraveNewTabButton::GetButtonSize().height();
++      CruxNewTabButton::GetButtonSize().height();
    const int top_inset = extra_vertical_space / 2;
    const int bottom_inset =
        extra_vertical_space - top_inset +
@@ -65,7 +65,7 @@ index 0605ec4e47cadd7d742adeee3eecb0dafa55f197..93a7b6c2a965a584a45c93b70a175c3f
  std::unique_ptr<TabStripRegionView> CreateHorizontalTabStripRegionView(
      BrowserView* browser_view) {
 +  if (!base::FeatureList::IsEnabled(tabs::kTabStripUnification)) {
-+    return CreateBraveHorizontalTabStripRegionView(browser_view);
++    return CreateCruxHorizontalTabStripRegionView(browser_view);
 +  }
    if (base::FeatureList::IsEnabled(tabs::kTabStripUnification)) {
      return std::make_unique<HorizontalTabStripRegionViewNew>(browser_view);

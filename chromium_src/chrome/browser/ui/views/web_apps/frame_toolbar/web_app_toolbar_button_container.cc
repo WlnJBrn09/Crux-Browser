@@ -8,11 +8,11 @@
 #include "base/check.h"
 #include "base/functional/bind.h"
 #include "base/memory/raw_ptr.h"
-#include "brave/browser/ui/page_info/features.h"
-#include "brave/browser/ui/views/brave_actions/brave_shields_action_view.h"
-#include "brave/browser/ui/views/brave_actions/brave_shields_toolbar_button.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
-#include "brave/browser/ui/webui/brave_shields/shields_panel_ui.h"
+#include "crux/browser/ui/page_info/features.h"
+#include "crux/browser/ui/views/crux_actions/crux_shields_action_view.h"
+#include "crux/browser/ui/views/crux_actions/crux_shields_toolbar_button.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/browser/ui/webui/crux_shields/shields_panel_ui.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/views/bubble/webui_bubble_manager.h"
 #include "chrome/browser/ui/views/extensions/extensions_toolbar_desktop.h"
@@ -51,12 +51,12 @@ void MaybeAddPwaShieldsToolbarButton(WebAppToolbarButtonContainer* container) {
 
   CHECK(web_app::AppBrowserController::IsWebApp(browser));
 
-  if (page_info::features::IsShowBraveShieldsInPageInfoEnabled()) {
+  if (page_info::features::IsShowCruxShieldsInPageInfoEnabled()) {
     // Page Info owns Shields; do not add a duplicate title-bar control.
     return;
   }
 
-  if (BraveBrowserView::From(base_browser_view)->GetPwaShieldsToolbarButton()) {
+  if (CruxBrowserView::From(base_browser_view)->GetPwaShieldsToolbarButton()) {
     // Already added a PWA Shields toolbar button for this window.
     return;
   }
@@ -70,7 +70,7 @@ void MaybeAddPwaShieldsToolbarButton(WebAppToolbarButtonContainer* container) {
       container->GetIndexOf(container->web_app_menu_button())
           .value_or(container->children().size());
 
-  auto button = std::make_unique<BraveShieldsToolbarButton>(
+  auto button = std::make_unique<CruxShieldsToolbarButton>(
       browser,
       base::BindRepeating(&WebUIBubbleManager::Create<ShieldsPanelUI>));
   ConfigureWebAppToolbarButton(button.get(), frame_toolbar);
@@ -82,7 +82,7 @@ void MaybeAddPwaShieldsToolbarButton(WebAppToolbarButtonContainer* container) {
       views::FlexSpecification(views::LayoutOrientation::kHorizontal,
                                views::MinimumFlexSizeRule::kPreferredSnapToZero)
           .WithWeight(0));
-  BraveBrowserView::From(base_browser_view)->SetPwaShieldsToolbarButton(ptr);
+  CruxBrowserView::From(base_browser_view)->SetPwaShieldsToolbarButton(ptr);
 }
 
 }  // namespace

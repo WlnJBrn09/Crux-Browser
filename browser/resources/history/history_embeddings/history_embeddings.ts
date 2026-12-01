@@ -39,17 +39,17 @@ import type {
  * loading animation from flashing. */
 export const LOADING_STATE_MINIMUM_MS = 300
 
-export interface BraveHistoryEmbeddingsElement {
+export interface CruxHistoryEmbeddingsElement {
   $: {
     sharedMenu: CrLazyRenderLitElement<CrActionMenuElement>
   }
 }
 
-const BraveHistoryEmbeddingsElementBase = I18nMixinLit(CrLitElement)
+const CruxHistoryEmbeddingsElementBase = I18nMixinLit(CrLitElement)
 
-export class BraveHistoryEmbeddingsElement extends BraveHistoryEmbeddingsElementBase {
+export class CruxHistoryEmbeddingsElement extends CruxHistoryEmbeddingsElementBase {
   static get is() {
-    return 'brave-history-embeddings'
+    return 'crux-history-embeddings'
   }
 
   static override get styles() {
@@ -76,8 +76,8 @@ export class BraveHistoryEmbeddingsElement extends BraveHistoryEmbeddingsElement
   // Whether the profile's HistoryEmbeddingsService was built. It is built
   // once at profile setup, so this holds for the whole session.
   protected accessor enabled_: boolean =
-    loadTimeData.valueExists('enableBraveHistoryEmbeddings')
-      && loadTimeData.getBoolean('enableBraveHistoryEmbeddings')
+    loadTimeData.valueExists('enableCruxHistoryEmbeddings')
+      && loadTimeData.getBoolean('enableCruxHistoryEmbeddings')
   protected accessor loadingResults_ = false
   private loadingStateMinimumMs_ = LOADING_STATE_MINIMUM_MS
   protected accessor searchResult_: SearchResult | null = null
@@ -153,16 +153,16 @@ export class BraveHistoryEmbeddingsElement extends BraveHistoryEmbeddingsElement
     }
     return (
       this.searchQuery.split(' ').filter((part) => part.length > 0).length
-      >= loadTimeData.getInteger('braveHistoryEmbeddingsSearchMinimumWordCount')
+      >= loadTimeData.getInteger('cruxHistoryEmbeddingsSearchMinimumWordCount')
     )
   }
 
   protected getHeadingText_(): string {
     if (this.loadingResults_) {
-      return this.i18n('braveHistoryEmbeddingsHeadingLoading', this.searchQuery)
+      return this.i18n('cruxHistoryEmbeddingsHeadingLoading', this.searchQuery)
     }
 
-    return this.i18n('braveHistoryEmbeddingsHeading', this.searchQuery)
+    return this.i18n('cruxHistoryEmbeddingsHeading', this.searchQuery)
   }
 
   protected onMoreActionsClick_(e: Event) {
@@ -268,8 +268,8 @@ export class BraveHistoryEmbeddingsElement extends BraveHistoryEmbeddingsElement
     if (shouldAnnounceForResults) {
       const resultsLabelId =
         result.items.length === 1
-          ? 'braveHistoryEmbeddingsMatch'
-          : 'braveHistoryEmbeddingsMatches'
+          ? 'cruxHistoryEmbeddingsMatch'
+          : 'cruxHistoryEmbeddingsMatches'
       const message = loadTimeData.getStringF(
         'foundSearchResults',
         result.items.length,
@@ -287,11 +287,11 @@ export class BraveHistoryEmbeddingsElement extends BraveHistoryEmbeddingsElement
 
 declare global {
   interface HTMLElementTagNameMap {
-    'brave-history-embeddings': BraveHistoryEmbeddingsElement
+    'crux-history-embeddings': CruxHistoryEmbeddingsElement
   }
 }
 
 customElements.define(
-  BraveHistoryEmbeddingsElement.is,
-  BraveHistoryEmbeddingsElement,
+  CruxHistoryEmbeddingsElement.is,
+  CruxHistoryEmbeddingsElement,
 )

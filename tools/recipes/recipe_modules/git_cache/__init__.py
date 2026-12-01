@@ -6,7 +6,7 @@
 
 from dataclasses import dataclass
 
-from PB.recipe_modules.brave.git_cache.properties import EnvProperties
+from PB.recipe_modules.crux.git_cache.properties import EnvProperties
 from recipe_api import RecipeScriptApi
 from recipe_modules import (
     env,

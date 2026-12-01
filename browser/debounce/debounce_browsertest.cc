@@ -9,17 +9,17 @@
 #include "base/memory/raw_ptr.h"
 #include "base/scoped_observation.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/brave_browser_process.h"
-#include "brave/browser/brave_content_browser_client.h"
-#include "brave/browser/brave_shields/ad_block_browser_test_helper.h"
-#include "brave/browser/extensions/brave_base_local_data_files_browsertest.h"
-#include "brave/components/brave_shields/core/browser/ad_block_service.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_utils.h"
-#include "brave/components/brave_shields/core/test/ad_block_service_test_observer.h"
-#include "brave/components/brave_shields/core/test/test_filters_provider.h"
-#include "brave/components/debounce/core/browser/debounce_component_installer.h"
-#include "brave/components/debounce/core/common/features.h"
-#include "brave/components/debounce/core/common/pref_names.h"
+#include "crux/browser/crux_browser_process.h"
+#include "crux/browser/crux_content_browser_client.h"
+#include "crux/browser/crux_shields/ad_block_browser_test_helper.h"
+#include "crux/browser/extensions/crux_base_local_data_files_browsertest.h"
+#include "crux/components/crux_shields/core/browser/ad_block_service.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_utils.h"
+#include "crux/components/crux_shields/core/test/ad_block_service_test_observer.h"
+#include "crux/components/crux_shields/core/test/test_filters_provider.h"
+#include "crux/components/debounce/core/browser/debounce_component_installer.h"
+#include "crux/components/debounce/core/common/features.h"
+#include "crux/components/debounce/core/common/pref_names.h"
 #include "chrome/browser/content_settings/host_content_settings_map_factory.h"
 #include "chrome/browser/interstitials/security_interstitial_page_test_utils.h"
 #include "chrome/browser/profiles/profile.h"
@@ -38,8 +38,8 @@ constexpr char kTestDataDirectory[] = "debounce-data";
 static base::NoDestructor<std::string> gLastSiteForCookies("");
 }  // namespace
 
-using brave_shields::ControlType;
-using brave_shields::SetCosmeticFilteringControlType;
+using crux_shields::ControlType;
+using crux_shields::SetCosmeticFilteringControlType;
 using debounce::DebounceComponentInstaller;
 
 class DebounceComponentInstallerWaiter
@@ -83,7 +83,7 @@ class SpyThrottle : public blink::URLLoaderThrottle {
   }
 };
 
-class SpyContentBrowserClient : public BraveContentBrowserClient {
+class SpyContentBrowserClient : public CruxContentBrowserClient {
  public:
   SpyContentBrowserClient() = default;
   ~SpyContentBrowserClient() override = default;
@@ -98,7 +98,7 @@ class SpyContentBrowserClient : public BraveContentBrowserClient {
       content::FrameTreeNodeId frame_tree_node_id,
       std::optional<int64_t> navigation_id) override {
     std::vector<std::unique_ptr<blink::URLLoaderThrottle>> throttles =
-        BraveContentBrowserClient::CreateURLLoaderThrottles(
+        CruxContentBrowserClient::CreateURLLoaderThrottles(
             request, browser_context, wc_getter, navigation_ui_data,
             frame_tree_node_id, navigation_id);
     throttles.push_back(std::make_unique<SpyThrottle>());
@@ -110,28 +110,28 @@ class DebounceBrowserTest : public BaseLocalDataFilesBrowserTest {
  public:
   void SetUp() override {
     scoped_feature_list_.InitAndEnableFeature(
-        debounce::features::kBraveDebounce);
+        debounce::features::kCruxDebounce);
     BaseLocalDataFilesBrowserTest::SetUp();
   }
 
   void SetUpInProcessBrowserTestFixture() override {
     BaseLocalDataFilesBrowserTest::SetUpInProcessBrowserTestFixture();
     ad_block_test_helper_ =
-        std::make_unique<brave_shields::AdBlockBrowserTestHelper>();
+        std::make_unique<crux_shields::AdBlockBrowserTestHelper>();
   }
 
   // BaseLocalDataFilesBrowserTest overrides
   const char* test_data_directory() override { return kTestDataDirectory; }
   const char* embedded_test_server_directory() override { return ""; }
-  brave_component_updater::LocalDataFilesObserver* service() override {
-    return g_brave_browser_process->debounce_component_installer();
+  crux_component_updater::LocalDataFilesObserver* service() override {
+    return g_crux_browser_process->debounce_component_installer();
   }
 
   void WaitForService() override {
     // Wait for debounce download service to load and parse its
     // configuration file.
     debounce::DebounceComponentInstaller* component_installer =
-        g_brave_browser_process->debounce_component_installer();
+        g_crux_browser_process->debounce_component_installer();
     DebounceComponentInstallerWaiter(component_installer).Wait();
   }
 
@@ -190,12 +190,12 @@ class DebounceBrowserTest : public BaseLocalDataFilesBrowserTest {
     ad_block_test_helper_->WaitForAdBlockEngineInitialLoad();
 
     auto source_provider =
-        std::make_unique<brave_shields::TestFiltersProvider>("||blocked.com^");
+        std::make_unique<crux_shields::TestFiltersProvider>("||blocked.com^");
     source_provider->RegisterAsSourceProvider(
-        g_brave_browser_process->ad_block_service());
+        g_crux_browser_process->ad_block_service());
     source_providers_.push_back(std::move(source_provider));
-    brave_shields::AdBlockServiceTestObserver observer(
-        g_brave_browser_process->ad_block_service());
+    crux_shields::AdBlockServiceTestObserver observer(
+        g_crux_browser_process->ad_block_service());
     observer.WaitForDefault();
   }
 
@@ -213,9 +213,9 @@ class DebounceBrowserTest : public BaseLocalDataFilesBrowserTest {
 
  private:
   base::test::ScopedFeatureList scoped_feature_list_;
-  std::vector<std::unique_ptr<brave_shields::TestFiltersProvider>>
+  std::vector<std::unique_ptr<crux_shields::TestFiltersProvider>>
       source_providers_;
-  std::unique_ptr<brave_shields::AdBlockBrowserTestHelper>
+  std::unique_ptr<crux_shields::AdBlockBrowserTestHelper>
       ad_block_test_helper_;
 };
 
@@ -445,7 +445,7 @@ IN_PROC_BROWSER_TEST_F(DebounceBrowserTest, IgnoreHostnameMismatch) {
   ASSERT_TRUE(InstallMockExtension());
   ToggleDebouncePref(true);
   // The destination decodes to http://evil.com\\@apps.apple.com
-  // If you paste that in Chrome or Brave, the backslashes are changed
+  // If you paste that in Chrome or Crux, the backslashes are changed
   // to slashes and you end up on http://evil.com//@apps.apple.com
   GURL original_url = embedded_test_server()->GetURL(
       "simple.a.com", "/?url=http%3A%2F%2Fevil.com%5C%5C%40apps.apple.com");

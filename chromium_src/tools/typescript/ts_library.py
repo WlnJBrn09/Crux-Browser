@@ -11,20 +11,20 @@ import shlex
 
 import override_utils
 
-from brave_chromium_utils import (
+from crux_chromium_utils import (
     get_webui_overridden_but_referenced_files,
     sys_path,
 )
 
-with sys_path('//brave/tools/typescript'):
+with sys_path('//crux/tools/typescript'):
     import tsc_timeout_retry
 
 
-def is_gen_brave_dir(out_dir):
-    GEN_BRAVE = 'gen/brave'
+def is_gen_crux_dir(out_dir):
+    GEN_CRUX = 'gen/crux'
     dirs = out_dir.split('/')
-    # Test gen/brave/... and <target_toolchain>/gen/brave/...
-    return '/'.join(dirs[:2]) == GEN_BRAVE or '/'.join(dirs[1:3]) == GEN_BRAVE
+    # Test gen/crux/... and <target_toolchain>/gen/crux/...
+    return '/'.join(dirs[:2]) == GEN_CRUX or '/'.join(dirs[1:3]) == GEN_CRUX
 
 
 @override_utils.override_function(globals())
@@ -66,7 +66,7 @@ def main(original_function, argv):
             #
             # "error TS5055: Cannot write file '...' because it would overwrite
             # input file."
-            if args.root_dir != args.out_dir and is_gen_brave_dir(args.out_dir):
+            if args.root_dir != args.out_dir and is_gen_crux_dir(args.out_dir):
                 to_check = os.path.join(args.out_dir, pathname + '.d.ts')
                 if os.path.exists(to_check):
                     os.remove(to_check)

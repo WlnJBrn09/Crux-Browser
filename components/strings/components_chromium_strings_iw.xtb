@@ -4,20 +4,20 @@
 <translation id="130631256467250065">השינויים ייכנסו לתוקף בפעם הבאה שהמכשיר יופעל מחדש.</translation>
 <translation id="7989899092388527706">‏טיפ ל-Crux: שמירת סיסמאות</translation>
 <translation id="6451924152958941455">‏צריך להיכנס אל
-          תפריט Brave‏ &gt;
+          תפריט Crux‏ &gt;
           <ph name="SETTINGS_TITLE"/>
           ‏&gt;
           <ph name="SYSTEM_TITLE"/>
           ‏&gt;
           <ph name="PROXIES_TITLE"/>
           ולבדוק שהתצורה מוגדרת לאפשרות no proxy (ללא שרת proxy‏) או direct (ישיר).</translation>
-<translation id="7999989146447764333">‏דיווח על התרסקויות אינו זמין ב-Brave.</translation>
-<translation id="1953231710324290369">‏זהו דף מאובטח של Brave</translation>
+<translation id="6741884143483269665">‏דיווח על התרסקויות אינו זמין ב-Crux.</translation>
+<translation id="7789543621870597501">‏זהו דף מאובטח של Crux</translation>
 <translation id="6458068234559791074">‏Crux מנסה לשנות את ההגדרות למילוי אמצעי התשלום.</translation>
-<translation id="4847979153841887006">‏לוגו של Brave</translation>
+<translation id="2675416125127422741">‏לוגו של Crux</translation>
 <translation id="8963517180757193837">‏טיפ ל-Crux: הגרסה המשופרת של הגלישה הבטוחה</translation>
 <translation id="854886415241484411">‏Crux מנסה לערוך את אמצעי התשלום.</translation>
-<translation id="7932149101545999102">‏Brave קיים הודות לפרויקט הקוד הפתוח של <ph name="BEGIN_LINK_CHROMIUM"/> Brave‏<ph name="END_LINK_CHROMIUM"/> ו<ph name="BEGIN_LINK_OSS"/>תוכנות קוד פתוח<ph name="END_LINK_OSS"/> אחרות.</translation>
+<translation id="6045465797545094106">‏Crux קיים הודות לפרויקט הקוד הפתוח של <ph name="BEGIN_LINK_CHROMIUM"/> Crux‏<ph name="END_LINK_CHROMIUM"/> ו<ph name="BEGIN_LINK_OSS"/>תוכנות קוד פתוח<ph name="END_LINK_OSS"/> אחרות.</translation>
 <translation id="4908110646649947266">‏הדף הזה נחסם על ידי Crux</translation>
 <translation id="2517102480066817692">‏שינוי הגדרות חומת האש או האנטי-וירוס כדי לאפשר ל-Crux
           לגשת לרשת.</translation>
@@ -35,11 +35,11 @@
           Network &amp; internet (רשת ואינטרנט) &gt; Proxy (שרת proxy)
           ולבטל את הבחירה באפשרות Automatically detect settings (זיהוי אוטומטי של ההגדרות).</translation>
 <translation id="5148704806740709456">‏הדפים האלה מיועדים למפתחי Crux. יכול להיות שהם לא מתוחזקים או נבדקים באופן פעיל. כדי להפעיל אותם, עוברים לכתובת <ph name="BEGIN_LINK"/>chrome://chrome-urls<ph name="LINK_END"/>, לוחצים על הכפתור כדי להפעיל את מצב ניפוי הבאגים בדפים, ואז מנווטים בחזרה לדף הזה.</translation>
-<translation id="2765022094254723779">‏Brave קיים גם הודות ל<ph name="BEGIN_LINK_OSS"/>תוכנת קוד פתוח<ph name="END_LINK_OSS"/> אחרת.</translation>
-<translation id="9156965752763025780">‏השינויים שביצעת ייכנסו לתוקף בפעם הבאה שתפעיל מחדש את Brave‏.</translation>
+<translation id="7599896929638141383">‏Crux קיים גם הודות ל<ph name="BEGIN_LINK_OSS"/>תוכנת קוד פתוח<ph name="END_LINK_OSS"/> אחרת.</translation>
+<translation id="9156965752763025780">‏השינויים שביצעת ייכנסו לתוקף בפעם הבאה שתפעיל מחדש את Crux‏.</translation>
 <translation id="22397090332129629">‏ל-Crux נדרשת גישה ל-Bluetooth כדי להמשיך 
  את ההתאמה. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK"/></translation>
-<translation id="6477625882876869143">‏Brave קיים הודות לפרויקט הקוד הפתוח של <ph name="BEGIN_LINK_CHROMIUM"/>Brave<ph name="END_LINK_CHROMIUM"/>.</translation>
+<translation id="958962979613024378">‏Crux קיים הודות לפרויקט הקוד הפתוח של <ph name="BEGIN_LINK_CHROMIUM"/>Crux<ph name="END_LINK_CHROMIUM"/>.</translation>
 <translation id="3030372426400920695">‏יש להיכנס אל
         תפריט Crux &gt;
         <ph name="SETTINGS_TITLE"/>
@@ -48,7 +48,7 @@
         ולבטל את הבחירה באפשרות '<ph name="NO_PREFETCH_DESCRIPTION"/>'.
         אם פעולה זו אינה פותרת את הבעיה, מומלץ לבחור שוב באפשרות זו
         לקבלת ביצועים משופרים.</translation>
-<translation id="4159376633403260073">‏זהו דף מאובטח של Brave for Testing</translation>
-<translation id="88187049159266777">‏כיבוי Brave לא בוצע כהלכה.</translation>
+<translation id="4159376633403260073">‏זהו דף מאובטח של Crux for Testing</translation>
+<translation id="4803460065263142199">‏כיבוי Crux לא בוצע כהלכה.</translation>
 <translation id="8646367710398206124">‏טיפ ל-Crux: חיפוש באמצעות Lens</translation>
 </translationbundle>

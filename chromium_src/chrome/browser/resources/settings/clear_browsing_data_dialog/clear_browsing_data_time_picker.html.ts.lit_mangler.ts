@@ -5,7 +5,7 @@
 
 import { mangle } from 'lit_mangler'
 
-// Brave puts the check after the time period's label, and uses Leo's icon for
+// Crux puts the check after the time period's label, and uses Leo's icon for
 // it. This used to be done with a RegisterPolymerTemplateModifications override
 // (browser/resources/settings/br/clear_browsing_data_time_picker.ts) before
 // settings-clear-browsing-data-time-picker was migrated to Lit; that mechanism

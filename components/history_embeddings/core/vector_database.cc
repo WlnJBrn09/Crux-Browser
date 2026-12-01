@@ -8,7 +8,7 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#include "brave/components/history_embeddings/core/vector_database.h"
+#include "crux/components/history_embeddings/core/vector_database.h"
 
 #include <algorithm>
 #include <queue>
@@ -18,7 +18,7 @@
 #include "base/strings/string_tokenizer.h"
 #include "base/strings/string_util.h"
 #include "base/timer/elapsed_timer.h"
-#include "brave/components/history_embeddings/core/history_embeddings_features.h"
+#include "crux/components/history_embeddings/core/history_embeddings_features.h"
 #include "third_party/abseil-cpp/absl/container/flat_hash_set.h"
 #include "third_party/farmhash/src/src/farmhash.h"
 

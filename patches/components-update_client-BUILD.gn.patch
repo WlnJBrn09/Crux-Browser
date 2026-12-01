@@ -1,12 +1,12 @@
 diff --git a/components/update_client/BUILD.gn b/components/update_client/BUILD.gn
-index eb7008217e82993a60f0925e08b8c39e9d9ec4fd..cb0cf41fc90dbef7238e56a951635a814ed44777 100644
+index eb7008217e82993a60f0925e08b8c39e9d9ec4fd..3322a5f1df80a8cd440a8b659bfe3376470fe939 100644
 --- a/components/update_client/BUILD.gn
 +++ b/components/update_client/BUILD.gn
 @@ -86,6 +86,7 @@ group("common_impl") {
  }
  
  static_library("update_client") {
-+  public_deps = brave_components_update_client_public_deps
++  public_deps = crux_components_update_client_public_deps
    include_dirs = [ "//third_party/puffin/src/include" ]
    sources = [
      "action_runner.cc",
@@ -14,7 +14,7 @@ index eb7008217e82993a60f0925e08b8c39e9d9ec4fd..cb0cf41fc90dbef7238e56a951635a81
      "utils.cc",
      "utils.h",
    ]
-+  sources += brave_components_update_client_sources
++  sources += crux_components_update_client_sources
  
    deps = [
      "//base",
@@ -22,7 +22,7 @@ index eb7008217e82993a60f0925e08b8c39e9d9ec4fd..cb0cf41fc90dbef7238e56a951635a81
      "//third_party/zlib/google:compression_utils",
      "//url",
    ]
-+  deps += brave_components_update_client_deps
++  deps += crux_components_update_client_deps
  
    if (is_mac) {
      sources += [

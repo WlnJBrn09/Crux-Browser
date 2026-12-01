@@ -5,10 +5,10 @@
 
 substitutions:
   - description: |
-      Befriend BraveBrowsingDataRemoverDelegate
+      Befriend CruxBrowsingDataRemoverDelegate
     add_friend:
       class_name: ChromeBrowsingDataRemoverDelegate
-      friend_type: class BraveBrowsingDataRemoverDelegate
+      friend_type: class CruxBrowsingDataRemoverDelegate
 
   - description: |
       Append kIPFSCache as the new last data-removal task
@@ -22,4 +22,4 @@ substitutions:
       Forward declare the types the substitutions above use
     add_after_includes:
       code: |-
-        class BraveBrowsingDataRemoverDelegate;
+        class CruxBrowsingDataRemoverDelegate;

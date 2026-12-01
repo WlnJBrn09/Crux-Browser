@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/p3a/p3a_message.h"
+#include "crux/components/p3a/p3a_message.h"
 
 #include <algorithm>
 #include <array>
@@ -20,18 +20,18 @@
 #include "base/strings/string_split.h"
 #include "base/strings/string_util.h"
 #include "base/strings/to_string.h"
-#include "brave/components/brave_stats/browser/brave_stats_updater_util.h"
-#include "brave/components/p3a/metric_config.h"
-#include "brave/components/p3a/pref_names.h"
-#include "brave/components/p3a/region.h"
-#include "brave/components/p3a/uploader.h"
-#include "brave/components/version_info/version_info.h"
+#include "crux/components/crux_stats/browser/crux_stats_updater_util.h"
+#include "crux/components/p3a/metric_config.h"
+#include "crux/components/p3a/pref_names.h"
+#include "crux/components/p3a/region.h"
+#include "crux/components/p3a/uploader.h"
+#include "crux/components/version_info/version_info.h"
 #include "components/country_codes/country_codes.h"
 #include "components/prefs/pref_service.h"
 #include "third_party/abseil-cpp/absl/strings/str_format.h"
 
 #if !BUILDFLAG(IS_IOS)
-#include "brave/components/brave_referrals/common/pref_names.h"
+#include "crux/components/crux_referrals/common/pref_names.h"
 #endif  // !BUILDFLAG(IS_IOS)
 
 namespace p3a {
@@ -101,7 +101,7 @@ std::string InferActivationDate(const MessageMetainfo& meta,
     return kNone;
   }
   if (truncate_to_week) {
-    activation_date = brave_stats::GetLastMondayTime(*activation_date);
+    activation_date = crux_stats::GetLastMondayTime(*activation_date);
   }
   return FormatUTCDateFromTime(*activation_date);
 }
@@ -293,17 +293,17 @@ std::string GenerateP3AConstellationMessage(std::string_view metric_name,
 }
 
 void MessageMetainfo::Init(PrefService* local_state,
-                           std::string brave_channel,
+                           std::string crux_channel,
                            base::Time first_run_time) {
   local_state_ = local_state;
-  platform_ = brave_stats::GetPlatformIdentifier();
-  general_platform_ = brave_stats::GetGeneralPlatformIdentifier();
-  channel_ = brave_channel;
+  platform_ = crux_stats::GetPlatformIdentifier();
+  general_platform_ = crux_stats::GetGeneralPlatformIdentifier();
+  channel_ = crux_channel;
   InitVersion();
   InitRef();
 
   date_of_install_ = first_run_time;
-  woi_ = brave_stats::GetIsoWeekNumber(date_of_install_);
+  woi_ = crux_stats::GetIsoWeekNumber(date_of_install_);
 
   country_code_from_timezone_raw_ =
       base::ToUpperASCII(base::CountryCodeForCurrentTimezone());
@@ -331,7 +331,7 @@ void MessageMetainfo::Update() {
 
 void MessageMetainfo::InitVersion() {
   std::string full_version =
-      version_info::GetBraveVersionWithoutChromiumMajorVersion();
+      version_info::GetCruxVersionWithoutChromiumMajorVersion();
   std::vector<std::string> version_numbers = base::SplitString(
       full_version, ".", base::WhitespaceHandling::TRIM_WHITESPACE,
       base::SplitResult::SPLIT_WANT_ALL);

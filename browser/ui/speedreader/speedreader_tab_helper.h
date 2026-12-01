@@ -3,21 +3,21 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_SPEEDREADER_SPEEDREADER_TAB_HELPER_H_
-#define BRAVE_BROWSER_UI_SPEEDREADER_SPEEDREADER_TAB_HELPER_H_
+#ifndef CRUX_BROWSER_UI_SPEEDREADER_SPEEDREADER_TAB_HELPER_H_
+#define CRUX_BROWSER_UI_SPEEDREADER_SPEEDREADER_TAB_HELPER_H_
 
 #include <memory>
 #include <string>
 
 #include "base/memory/weak_ptr.h"
 #include "base/scoped_observation.h"
-#include "brave/browser/speedreader/page_distiller.h"
-#include "brave/components/speedreader/common/speedreader.mojom.h"
-#include "brave/components/speedreader/common/speedreader_toolbar.mojom.h"
-#include "brave/components/speedreader/speedreader_delegate.h"
-#include "brave/components/speedreader/speedreader_service.h"
-#include "brave/components/speedreader/speedreader_util.h"
-#include "brave/components/speedreader/tts_player.h"
+#include "crux/browser/speedreader/page_distiller.h"
+#include "crux/components/speedreader/common/speedreader.mojom.h"
+#include "crux/components/speedreader/common/speedreader_toolbar.mojom.h"
+#include "crux/components/speedreader/speedreader_delegate.h"
+#include "crux/components/speedreader/speedreader_service.h"
+#include "crux/components/speedreader/speedreader_util.h"
+#include "crux/components/speedreader/tts_player.h"
 #include "chrome/browser/ui/tabs/contents_observing_tab_feature.h"
 #include "components/web_distiller/content/browser/distillable_page_utils.h"
 #include "mojo/public/cpp/bindings/associated_receiver.h"
@@ -49,7 +49,7 @@ enum class SpeedreaderBubbleLocation : int {
 };
 
 // Determines if speedreader should be active for a given top-level navigation.
-// Distills the page shown in a tab. Owned by BraveTabFeatures.
+// Distills the page shown in a tab. Owned by CruxTabFeatures.
 class SpeedreaderTabHelper : public tabs::ContentsObservingTabFeature,
                              public PageDistiller,
                              public SpeedreaderDelegate,
@@ -240,4 +240,4 @@ class SpeedreaderTabHelper : public tabs::ContentsObservingTabFeature,
 
 }  // namespace speedreader
 
-#endif  // BRAVE_BROWSER_UI_SPEEDREADER_SPEEDREADER_TAB_HELPER_H_
+#endif  // CRUX_BROWSER_UI_SPEEDREADER_SPEEDREADER_TAB_HELPER_H_

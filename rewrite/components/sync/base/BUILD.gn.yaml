@@ -4,9 +4,9 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave sync base public_deps.
+  - description: Add the Crux sync base public_deps.
     add_literal_to_list:
       target: base
       list_name: public_deps
-      literal: brave_components_sync_base_public_deps
-      import: //brave/components/sync/base/sources.gni
+      literal: crux_components_sync_base_public_deps
+      import: //crux/components/sync/base/sources.gni

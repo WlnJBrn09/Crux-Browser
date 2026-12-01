@@ -40,28 +40,28 @@
 
 namespace settings {
 
-class BraveTestSecureDnsHandler : public SecureDnsHandler {
+class CruxTestSecureDnsHandler : public SecureDnsHandler {
  public:
   // Pull WebUIMessageHandler::set_web_ui() into public so tests can call it.
   using SecureDnsHandler::set_web_ui;
 };
 
-class BraveSecureDnsHandlerTest : public InProcessBrowserTest {
+class CruxSecureDnsHandlerTest : public InProcessBrowserTest {
  public:
-  BraveSecureDnsHandlerTest(const BraveSecureDnsHandlerTest&) = delete;
-  BraveSecureDnsHandlerTest& operator=(const BraveSecureDnsHandlerTest&) =
+  CruxSecureDnsHandlerTest(const CruxSecureDnsHandlerTest&) = delete;
+  CruxSecureDnsHandlerTest& operator=(const CruxSecureDnsHandlerTest&) =
       delete;
 
  protected:
 #if BUILDFLAG(IS_WIN)
-  BraveSecureDnsHandlerTest()
+  CruxSecureDnsHandlerTest()
       // Mark as not enterprise managed to prevent the secure DNS mode from
       // being downgraded to off.
       : scoped_domain_(false) {}
 #else
-  BraveSecureDnsHandlerTest() = default;
+  CruxSecureDnsHandlerTest() = default;
 #endif
-  ~BraveSecureDnsHandlerTest() override = default;
+  ~CruxSecureDnsHandlerTest() override = default;
 
   // InProcessBrowserTest:
   void SetUpInProcessBrowserTestFixture() override {
@@ -72,7 +72,7 @@ class BraveSecureDnsHandlerTest : public InProcessBrowserTest {
   }
 
   void SetUpOnMainThread() override {
-    handler_ = std::make_unique<BraveTestSecureDnsHandler>();
+    handler_ = std::make_unique<CruxTestSecureDnsHandler>();
     web_ui_.set_web_contents(
         browser()->tab_strip_model()->GetActiveWebContents());
     handler_->set_web_ui(&web_ui_);
@@ -140,7 +140,7 @@ class BraveSecureDnsHandlerTest : public InProcessBrowserTest {
     }));
   }
 
-  std::unique_ptr<BraveTestSecureDnsHandler> handler_;
+  std::unique_ptr<CruxTestSecureDnsHandler> handler_;
   content::TestWebUI web_ui_;
   testing::NiceMock<policy::MockConfigurationPolicyProvider> provider_;
 
@@ -153,8 +153,8 @@ class BraveSecureDnsHandlerTest : public InProcessBrowserTest {
 // If an install is considered managed (one or more policies in place),
 // Chromium will disable the secure DNS feature (set to `off`). This was
 // intentionally done upstream to let the administrator control the policy.
-// Brave removes this restriction. Managed or not, the value can be modified.
-IN_PROC_BROWSER_TEST_F(BraveSecureDnsHandlerTest, OtherPoliciesSet) {
+// Crux removes this restriction. Managed or not, the value can be modified.
+IN_PROC_BROWSER_TEST_F(CruxSecureDnsHandlerTest, OtherPoliciesSet) {
   policy::PolicyMap policy_map;
   SetPolicyForPolicyKey(&policy_map, policy::key::kIncognitoModeAvailability,
                         base::Value(1));

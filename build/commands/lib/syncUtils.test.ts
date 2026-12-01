@@ -40,12 +40,12 @@ let tmpDir: string
 beforeEach(() => {
   mockConfig()
 
-  tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'brave-sync-utils-'))
+  tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'crux-sync-utils-'))
   config.rootDir = tmpDir
   config.srcDir = path.join(tmpDir, 'src')
-  config.braveCoreDir = path.join(tmpDir, 'src', 'brave')
+  config.cruxCoreDir = path.join(tmpDir, 'src', 'crux')
   config.gclientFile = path.join(tmpDir, '.gclient')
-  fs.mkdirSync(config.braveCoreDir, { recursive: true })
+  fs.mkdirSync(config.cruxCoreDir, { recursive: true })
 
   config.chromiumRepo = 'https://chromium.example.com/src.git'
   config.gitCachePath = path.join(tmpDir, 'cache')
@@ -71,8 +71,8 @@ afterEach(() => {
 })
 
 describe('writeGclientConfig', () => {
-  const braveGclientFile = () =>
-    path.join(config.braveCoreDir, '.brave_gclient')
+  const cruxGclientFile = () =>
+    path.join(config.cruxCoreDir, '.crux_gclient')
   const read = (file: string) => fs.readFileSync(file, 'utf8')
 
   it('writes Python-like values into both files', () => {
@@ -93,11 +93,11 @@ describe('writeGclientConfig', () => {
     expect(gclient).toContain('"checkout_clangd": True')
     expect(gclient).toContain('"other": False')
     expect(gclient).toContain('"src/third_party/dep": None')
-    expect(gclient).toContain('"name": "src/brave"')
+    expect(gclient).toContain('"name": "src/crux"')
 
-    const braveGclient = read(braveGclientFile())
-    expect(braveGclient).toContain('"name": "."')
-    expect(braveGclient).toContain('target_os = ["linux"]')
+    const cruxGclient = read(cruxGclientFile())
+    expect(cruxGclient).toContain('"name": "."')
+    expect(cruxGclient).toContain('target_os = ["linux"]')
   })
 
   it('puts values longer than 80 characters on multiple lines', () => {
@@ -116,11 +116,11 @@ describe('writeGclientConfig', () => {
     expect(read(config.gclientFile)).not.toContain('cache_dir')
   })
 
-  it('skips brave-core when only Chromium is wanted', () => {
+  it('skips crux-core when only Chromium is wanted', () => {
     syncUtils.writeGclientConfig(['linux'], ['x64'], true)
 
-    expect(fs.existsSync(braveGclientFile())).toBe(false)
-    expect(read(config.gclientFile)).not.toContain('src/brave')
+    expect(fs.existsSync(cruxGclientFile())).toBe(false)
+    expect(read(config.gclientFile)).not.toContain('src/crux')
   })
 
   it('only reports the files that changed', () => {
@@ -165,7 +165,7 @@ describe('readGclientConfig', () => {
 describe('syncChromium', () => {
   const ref = 'origin/main'
   const syncInfoPath = () =>
-    path.join(tmpDir, '.brave_latest_successful_sync.json')
+    path.join(tmpDir, '.crux_latest_successful_sync.json')
   let headSHA: string
   let targetSHA: string
   let latestSyncInfo: object
@@ -229,8 +229,8 @@ describe('syncChromium', () => {
       `src@${ref}`,
     ])
     expect(util.modifyGitExclusions).toHaveBeenCalledWith(config.srcDir, {
-      remove: ['brave/', 'brave_origin/'],
-      add: ['/brave/'],
+      remove: ['crux/', 'crux_origin/'],
+      add: ['/crux/'],
     })
     expect(util.writeJSON).toHaveBeenCalledWith(
       syncInfoPath(),
@@ -302,7 +302,7 @@ describe('syncChromium', () => {
   })
 
   describe('--delete_unused_deps', () => {
-    it('is passed on when the brave exclusion exists', () => {
+    it('is passed on when the crux exclusion exists', () => {
       headSHA = 'bbb'
 
       syncUtils.syncChromium({ delete_unused_deps: true })
@@ -319,7 +319,7 @@ describe('syncChromium', () => {
 
       expect(gclientArgs()).not.toContain('-D')
       expect(Log.warn).toHaveBeenCalledWith(
-        expect.stringContaining('exclusion for the src/brave/'),
+        expect.stringContaining('exclusion for the src/crux/'),
       )
     })
 
@@ -480,7 +480,7 @@ describe('checkInternalDepsEndpoint', () => {
   let fetchMock: jest.Mock
 
   beforeEach(() => {
-    config.useBraveHermeticToolchain = true
+    config.useCruxHermeticToolchain = true
     config.internalDepsUrl = 'https://deps.example.com'
     fetchMock = jest.fn()
     globalThis.fetch = fetchMock as unknown as typeof fetch
@@ -491,7 +491,7 @@ describe('checkInternalDepsEndpoint', () => {
   })
 
   it('is reachable without the hermetic toolchain', async () => {
-    config.useBraveHermeticToolchain = false
+    config.useCruxHermeticToolchain = false
 
     await expect(syncUtils.checkInternalDepsEndpoint()).resolves.toBe(true)
     expect(fetchMock).not.toHaveBeenCalled()

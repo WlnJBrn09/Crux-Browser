@@ -3,15 +3,15 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at http://mozilla.org/MPL/2.0/.
 
-import("//brave/components/ai_chat/core/common/buildflags/buildflags.gni")
+import("//crux/components/ai_chat/core/common/buildflags/buildflags.gni")
 import("//build/config/ui.gni")
 
 group("ui") {
-  deps = [ "//brave/components/brave_vpn/common/buildflags" ]
+  deps = [ "//crux/components/crux_vpn/common/buildflags" ]
 
   if (!is_android) {
     deps += [
-      "//brave/browser/ui/tabs:tree_tab_session_manager",
+      "//crux/browser/ui/tabs:tree_tab_session_manager",
       "//chrome/browser/ui/tabs:tab_strip",
       "//components/tabs:public",
       "//content/public/browser",
@@ -20,17 +20,17 @@ group("ui") {
 
   if (toolkit_views) {
     deps += [
-      "//brave/browser/ui/darker_theme",
-      "//brave/browser/ui/tabs:tabs_public",
-      "//brave/components/brave_news/common/buildflags",
-      "//brave/components/sidebar/browser",
+      "//crux/browser/ui/darker_theme",
+      "//crux/browser/ui/tabs:tabs_public",
+      "//crux/components/crux_news/common/buildflags",
+      "//crux/components/sidebar/browser",
     ]
 
     if (enable_ai_chat) {
       deps += [
-        "//brave/components/ai_chat/content/browser",
-        "//brave/components/ai_chat/core/browser",
-        "//brave/components/ai_chat/core/common",
+        "//crux/components/ai_chat/content/browser",
+        "//crux/components/ai_chat/core/browser",
+        "//crux/components/ai_chat/core/common",
       ]
     }
   }

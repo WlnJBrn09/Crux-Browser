@@ -5,9 +5,9 @@
 
 #include "chrome/browser/ui/webui/cr_components/searchbox/searchbox_omnibox_client.h"
 
-#include "brave/browser/brave_stats/first_run_util.h"
-#include "brave/components/brave_search/common/brave_search_utils.h"
-#include "brave/components/search_engines/brave_prepopulated_engines.h"
+#include "crux/browser/crux_stats/first_run_util.h"
+#include "crux/components/crux_search/common/crux_search_utils.h"
+#include "crux/components/search_engines/crux_prepopulated_engines.h"
 #include "chrome/browser/browser_process.h"
 #include "components/omnibox/browser/autocomplete_match.h"
 #include "components/search_engines/template_url_service.h"
@@ -15,8 +15,8 @@
 
 namespace {
 
-// When `match` is a keyword search against Brave Search, tag the destination
-// URL with `source=newtab` so Brave Search can distinguish NTP searchbox
+// When `match` is a keyword search against Crux Search, tag the destination
+// URL with `source=newtab` so Crux Search can distinguish NTP searchbox
 // traffic. Plumbing the source through upstream's `{source}` replacement isn't
 // viable: it only works for Google Search, and it can't tell the NTP realbox
 // and the omnibox apart. The accompanying plaster wraps the `OpenURL()` params
@@ -33,10 +33,10 @@ content::OpenURLParams MaybeOverrideURLParams(
       template_url_service->GetTemplateURLForKeyword(match.keyword);
   if (template_url &&
       template_url->prepopulate_id() ==
-          TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE) {
+          TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX) {
     auto* local_state = g_browser_process->local_state();
-    params.url = brave_search::OverrideWithNewTabSource(
-        params.url, local_state, brave_stats::IsFirstRun(local_state));
+    params.url = crux_search::OverrideWithNewTabSource(
+        params.url, local_state, crux_stats::IsFirstRun(local_state));
   }
   return params;
 }

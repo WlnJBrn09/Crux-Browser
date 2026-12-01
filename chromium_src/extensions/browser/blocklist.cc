@@ -26,7 +26,7 @@ bool ShouldAddEmbedderMalwareStates(content::BrowserContext* context) {
 }
 
 // Bound over Blocklist::GetBlocklistedIDs()'s callback by
-// //brave/rewrite/extensions/browser/blocklist.cc.yaml.
+// //crux/rewrite/extensions/browser/blocklist.cc.yaml.
 void AddEmbedderMalwareStates(std::set<ExtensionId> ids,
                               Blocklist::GetBlocklistedIDsCallback callback,
                               const Blocklist::BlocklistStateMap& state_map) {

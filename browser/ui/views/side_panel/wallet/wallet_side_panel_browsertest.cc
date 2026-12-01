@@ -4,9 +4,9 @@
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/ui/sidebar/sidebar_utils.h"
-#include "brave/components/brave_wallet/browser/brave_wallet_utils.h"
-#include "brave/components/brave_wallet/common/features.h"
+#include "crux/browser/ui/sidebar/sidebar_utils.h"
+#include "crux/components/crux_wallet/browser/crux_wallet_utils.h"
+#include "crux/components/crux_wallet/common/features.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/side_panel/side_panel_entry.h"
 #include "chrome/browser/ui/side_panel/side_panel_entry_id.h"
@@ -18,12 +18,12 @@
 #include "testing/gtest/include/gtest/gtest.h"
 
 // Verifies Wallet registers as a contextual (per-tab) side panel entry when
-// kBraveWalletSidePanel is enabled.
+// kCruxWalletSidePanel is enabled.
 class WalletSidePanelBrowserTest : public InProcessBrowserTest {
  public:
   WalletSidePanelBrowserTest() {
     scoped_feature_list_.InitAndEnableFeature(
-        brave_wallet::features::kBraveWalletSidePanel);
+        crux_wallet::features::kCruxWalletSidePanel);
   }
   WalletSidePanelBrowserTest(const WalletSidePanelBrowserTest&) = delete;
   WalletSidePanelBrowserTest& operator=(const WalletSidePanelBrowserTest&) =
@@ -36,7 +36,7 @@ class WalletSidePanelBrowserTest : public InProcessBrowserTest {
 
 IN_PROC_BROWSER_TEST_F(WalletSidePanelBrowserTest,
                        RegistersContextualEntryForTab) {
-  ASSERT_TRUE(brave_wallet::IsAllowed(browser()->GetProfile()->GetPrefs()));
+  ASSERT_TRUE(crux_wallet::IsAllowed(browser()->GetProfile()->GetPrefs()));
   ASSERT_TRUE(sidebar::CanUseSidebar(browser()));
 
   auto* registry = SidePanelRegistry::From(browser()->GetActiveTabInterface());
@@ -56,12 +56,12 @@ IN_PROC_BROWSER_TEST_F(WalletSidePanelBrowserTest, ShowsWalletSidePanel) {
 }
 
 // Verifies Wallet does not register a contextual entry when
-// kBraveWalletSidePanel is disabled.
+// kCruxWalletSidePanel is disabled.
 class WalletSidePanelDisabledBrowserTest : public InProcessBrowserTest {
  public:
   WalletSidePanelDisabledBrowserTest() {
     scoped_feature_list_.InitAndDisableFeature(
-        brave_wallet::features::kBraveWalletSidePanel);
+        crux_wallet::features::kCruxWalletSidePanel);
   }
   WalletSidePanelDisabledBrowserTest(
       const WalletSidePanelDisabledBrowserTest&) = delete;

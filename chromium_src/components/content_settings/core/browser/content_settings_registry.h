@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_BROWSER_CONTENT_SETTINGS_REGISTRY_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_BROWSER_CONTENT_SETTINGS_REGISTRY_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_BROWSER_CONTENT_SETTINGS_REGISTRY_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_BROWSER_CONTENT_SETTINGS_REGISTRY_H_
 
 // Pull in all includes from content_settings_registry.h because Init is too
 // common a name.
@@ -23,11 +23,11 @@
 
 #define Init                                                              \
   Init();                                                                 \
-  void RegisterBraveContentSettingsTypes(const ContentSettingsType& type, \
+  void RegisterCruxContentSettingsTypes(const ContentSettingsType& type, \
                                          const std::string& name);        \
-  void BraveInit
+  void CruxInit
 
 #include <components/content_settings/core/browser/content_settings_registry.h>  // IWYU pragma: export
 #undef Init
 
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_BROWSER_CONTENT_SETTINGS_REGISTRY_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_BROWSER_CONTENT_SETTINGS_REGISTRY_H_

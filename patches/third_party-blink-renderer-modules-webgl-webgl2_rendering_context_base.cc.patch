@@ -1,12 +1,12 @@
 diff --git a/third_party/blink/renderer/modules/webgl/webgl2_rendering_context_base.cc b/third_party/blink/renderer/modules/webgl/webgl2_rendering_context_base.cc
-index 9eb36fe26cc59e1d248b41b1f02adff133585474..2f796e06ff22f08e1858dfc828d276f84d4c824f 100644
+index 9eb36fe26cc59e1d248b41b1f02adff133585474..0ba9b4135447f8730acd39a785a0a68a2ecc7798 100644
 --- a/third_party/blink/renderer/modules/webgl/webgl2_rendering_context_base.cc
 +++ b/third_party/blink/renderer/modules/webgl/webgl2_rendering_context_base.cc
 @@ -4838,6 +4838,7 @@ ScriptValue WebGL2RenderingContextBase::getParameter(ScriptState* script_state,
                                                       GLenum pname) {
    if (isContextLost())
      return ScriptValue::CreateNull(script_state->GetIsolate());
-+  BRAVE_WEBGL2_RENDERING_CONTEXT_BASE_GETPARAMETER
++  CRUX_WEBGL2_RENDERING_CONTEXT_BASE_GETPARAMETER
    switch (pname) {
      case GL_SHADING_LANGUAGE_VERSION: {
        return WebGLAny(
@@ -14,7 +14,7 @@ index 9eb36fe26cc59e1d248b41b1f02adff133585474..2f796e06ff22f08e1858dfc828d276f8
    if (isContextLost() || !ValidateGetFramebufferAttachmentParameterFunc(
                               kFunctionName, target, attachment))
      return ScriptValue::CreateNull(script_state->GetIsolate());
-+  BRAVE_WEBGL2_RENDERING_CONTEXT_BASE
++  CRUX_WEBGL2_RENDERING_CONTEXT_BASE
  
    WebGLFramebuffer* framebuffer_binding = GetFramebufferBinding(target);
    DCHECK(!framebuffer_binding || framebuffer_binding->Object());
@@ -22,7 +22,7 @@ index 9eb36fe26cc59e1d248b41b1f02adff133585474..2f796e06ff22f08e1858dfc828d276f8
      GLenum pname) {
    if (isContextLost() || !ValidateTextureBinding("getTexParameter", target))
      return ScriptValue::CreateNull(script_state->GetIsolate());
-+  BRAVE_WEBGL2_RENDERING_CONTEXT_BASE
++  CRUX_WEBGL2_RENDERING_CONTEXT_BASE
  
    switch (pname) {
      case GL_TEXTURE_WRAP_R:

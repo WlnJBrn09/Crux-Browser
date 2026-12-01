@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_P3A_UTILS_CUSTOM_ATTRIBUTES_H_
-#define BRAVE_COMPONENTS_P3A_UTILS_CUSTOM_ATTRIBUTES_H_
+#ifndef CRUX_COMPONENTS_P3A_UTILS_CUSTOM_ATTRIBUTES_H_
+#define CRUX_COMPONENTS_P3A_UTILS_CUSTOM_ATTRIBUTES_H_
 
 #include <optional>
 #include <string_view>
@@ -20,4 +20,4 @@ void SetCustomAttribute(std::string_view attribute_name,
 
 }  // namespace p3a_utils
 
-#endif  // BRAVE_COMPONENTS_P3A_UTILS_CUSTOM_ATTRIBUTES_H_
+#endif  // CRUX_COMPONENTS_P3A_UTILS_CUSTOM_ATTRIBUTES_H_

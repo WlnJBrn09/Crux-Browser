@@ -11,8 +11,8 @@
 #include "base/debug/crash_logging.h"
 #include "base/debug/dump_without_crashing.h"
 #include "base/logging.h"
-#include "brave/components/brave_shields/core/common/brave_shield_utils.h"
-#include "brave/components/content_settings/renderer/brave_content_settings_agent_impl.h"
+#include "crux/components/crux_shields/core/common/crux_shield_utils.h"
+#include "crux/components/content_settings/renderer/crux_content_settings_agent_impl.h"
 #include "components/content_settings/renderer/content_settings_agent_impl.h"
 #include "net/base/features.h"
 #include "net/base/registry_controlled_domains/registry_controlled_domain.h"
@@ -23,15 +23,15 @@
 
 #undef WorkerContentSettingsClient
 
-WorkerContentSettingsClient_BraveImpl::WorkerContentSettingsClient_BraveImpl(
+WorkerContentSettingsClient_CruxImpl::WorkerContentSettingsClient_CruxImpl(
     content::RenderFrame* render_frame)
     : WorkerContentSettingsClient_ChromiumImpl(render_frame) {}
 
-WorkerContentSettingsClient_BraveImpl::
-    ~WorkerContentSettingsClient_BraveImpl() = default;
+WorkerContentSettingsClient_CruxImpl::
+    ~WorkerContentSettingsClient_CruxImpl() = default;
 
-WorkerContentSettingsClient_BraveImpl::WorkerContentSettingsClient_BraveImpl(
-    const WorkerContentSettingsClient_BraveImpl& other)
+WorkerContentSettingsClient_CruxImpl::WorkerContentSettingsClient_CruxImpl(
+    const WorkerContentSettingsClient_CruxImpl& other)
     : WorkerContentSettingsClient_ChromiumImpl(other) {
   if (other.shields_settings_) {
     shields_settings_ = other.shields_settings_->Clone();
@@ -39,33 +39,33 @@ WorkerContentSettingsClient_BraveImpl::WorkerContentSettingsClient_BraveImpl(
 }
 
 std::unique_ptr<blink::WebContentSettingsClient>
-WorkerContentSettingsClient_BraveImpl::Clone() {
-  return base::WrapUnique(new WorkerContentSettingsClient_BraveImpl(*this));
+WorkerContentSettingsClient_CruxImpl::Clone() {
+  return base::WrapUnique(new WorkerContentSettingsClient_CruxImpl(*this));
 }
 
-brave_shields::mojom::ShieldsSettingsPtr
-WorkerContentSettingsClient_BraveImpl::GetBraveShieldsSettings(
+crux_shields::mojom::ShieldsSettingsPtr
+WorkerContentSettingsClient_CruxImpl::GetCruxShieldsSettings(
     ContentSettingsType webcompat_settings_type) {
   const GURL& primary_url = top_frame_origin_.GetURL();
   if (!primary_url.SchemeIsHTTPOrHTTPS()) {
-    return brave_shields::mojom::ShieldsSettings::New();
+    return crux_shields::mojom::ShieldsSettings::New();
   }
 
   EnsureShieldsSettings();
 
-  brave_shields::mojom::FarblingLevel farbling_level =
+  crux_shields::mojom::FarblingLevel farbling_level =
       shields_settings_ ? shields_settings_->farbling_level
-                        : brave_shields::mojom::FarblingLevel::OFF;
+                        : crux_shields::mojom::FarblingLevel::OFF;
   if (content_setting_rules_ && shields_settings_ &&
       shields_settings_->farbling_level !=
-          brave_shields::mojom::FarblingLevel::OFF &&
-      webcompat_settings_type != ContentSettingsType::BRAVE_WEBCOMPAT_NONE) {
+          crux_shields::mojom::FarblingLevel::OFF &&
+      webcompat_settings_type != ContentSettingsType::CRUX_WEBCOMPAT_NONE) {
     auto webcompat_setting =
-        brave_shields::GetBraveWebcompatContentSettingFromRules(
+        crux_shields::GetCruxWebcompatContentSettingFromRules(
             content_setting_rules_->webcompat_rules, primary_url,
             webcompat_settings_type);
     if (webcompat_setting == CONTENT_SETTING_ALLOW) {
-      farbling_level = brave_shields::mojom::FarblingLevel::OFF;
+      farbling_level = crux_shields::mojom::FarblingLevel::OFF;
     }
   }
 
@@ -81,21 +81,21 @@ WorkerContentSettingsClient_BraveImpl::GetBraveShieldsSettings(
     // Trigger a crash in DCHECK-enabled builds.
     DCHECK(false);
     // Add top frame and current frame origins to the crash dump.
-    SCOPED_CRASH_KEY_STRING64("BraveShieldsSettings", "top_frame_origin",
+    SCOPED_CRASH_KEY_STRING64("CruxShieldsSettings", "top_frame_origin",
                               top_frame_origin_.GetDebugString(false));
-    SCOPED_CRASH_KEY_STRING64("BraveShieldsSettings", "frame_origin",
+    SCOPED_CRASH_KEY_STRING64("CruxShieldsSettings", "frame_origin",
                               document_origin_.GetDebugString(false));
-    SCOPED_CRASH_KEY_BOOL("BraveShieldsSettings", "has_cs_rules",
+    SCOPED_CRASH_KEY_BOOL("CruxShieldsSettings", "has_cs_rules",
                           HasContentSettingsRules());
     base::debug::DumpWithoutCrashing();
-    return brave_shields::mojom::ShieldsSettings::New(
+    return crux_shields::mojom::ShieldsSettings::New(
         farbling_level, base::Token(), std::vector<std::string>(), false, false,
         false);
   }
 }
 
 blink::WebSecurityOrigin
-WorkerContentSettingsClient_BraveImpl::GetEphemeralStorageOriginSync() {
+WorkerContentSettingsClient_CruxImpl::GetEphemeralStorageOriginSync() {
   if (is_unique_origin_) {
     return {};
   }
@@ -103,7 +103,7 @@ WorkerContentSettingsClient_BraveImpl::GetEphemeralStorageOriginSync() {
   // If first party ephemeral storage is enabled, we should always ask the
   // browser if a worker should use ephemeral storage or not.
   if (!base::FeatureList::IsEnabled(
-          net::features::kBraveFirstPartyEphemeralStorage) &&
+          net::features::kCruxFirstPartyEphemeralStorage) &&
       net::registry_controlled_domains::SameDomainOrHost(
           top_frame_origin_, document_origin_,
           net::registry_controlled_domains::INCLUDE_PRIVATE_REGISTRIES)) {
@@ -117,24 +117,24 @@ WorkerContentSettingsClient_BraveImpl::GetEphemeralStorageOriginSync() {
       frame_token_, document_origin_, site_for_cookies_, top_frame_origin_,
       &optional_ephemeral_storage_origin);
   // Don't cache the value intentionally as other
-  // WorkerContentSettingsClient_BraveImpl methods do.
+  // WorkerContentSettingsClient_CruxImpl methods do.
   return blink::WebSecurityOrigin(
       optional_ephemeral_storage_origin
           ? blink::WebSecurityOrigin(*optional_ephemeral_storage_origin)
           : blink::WebSecurityOrigin());
 }
 
-void WorkerContentSettingsClient_BraveImpl::EnsureShieldsSettings() {
+void WorkerContentSettingsClient_CruxImpl::EnsureShieldsSettings() {
   if (!shields_settings_) {
     EnsureContentSettingsManager();
 
-    if (!content_settings_manager_->GetBraveShieldsSettings(
+    if (!content_settings_manager_->GetCruxShieldsSettings(
             frame_token_, &shields_settings_)) {
-      shields_settings_ = brave_shields::mojom::ShieldsSettings::New();
+      shields_settings_ = crux_shields::mojom::ShieldsSettings::New();
     }
   }
 }
 
-bool WorkerContentSettingsClient_BraveImpl::HasContentSettingsRules() const {
+bool WorkerContentSettingsClient_CruxImpl::HasContentSettingsRules() const {
   return content_setting_rules_.get();
 }

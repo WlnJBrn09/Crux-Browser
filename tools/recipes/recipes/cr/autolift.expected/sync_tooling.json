@@ -70,7 +70,7 @@
       "gc.auto",
       "0"
     ],
-    "cwd": "/b/cache/github.com-brave-brave-core",
+    "cwd": "/b/cache/github.com-crux-crux-core",
     "name": "git cache populate disable (after): gc.auto=0"
   },
   {
@@ -80,7 +80,7 @@
       "gc.autodetach",
       "0"
     ],
-    "cwd": "/b/cache/github.com-brave-brave-core",
+    "cwd": "/b/cache/github.com-crux-crux-core",
     "name": "git cache populate disable (after): gc.autodetach=0"
   },
   {
@@ -90,7 +90,7 @@
       "gc.autopacklimit",
       "0"
     ],
-    "cwd": "/b/cache/github.com-brave-brave-core",
+    "cwd": "/b/cache/github.com-crux-crux-core",
     "name": "git cache populate disable (after): gc.autopacklimit=0"
   },
   {
@@ -100,7 +100,7 @@
       "maintenance.gc.enabled",
       "false"
     ],
-    "cwd": "/b/cache/github.com-brave-brave-core",
+    "cwd": "/b/cache/github.com-crux-crux-core",
     "name": "git cache populate disable (after): maintenance.gc.enabled=false"
   },
   {
@@ -110,7 +110,7 @@
       "maintenance.auto",
       "false"
     ],
-    "cwd": "/b/cache/github.com-brave-brave-core",
+    "cwd": "/b/cache/github.com-crux-crux-core",
     "name": "git cache populate disable (after): maintenance.auto=false"
   },
   {
@@ -120,10 +120,10 @@
       "--no-checkout",
       "--local",
       "--shared",
-      "/b/cache/github.com-brave-brave-core",
-      "[WORKSPACE]/b/src/brave"
+      "/b/cache/github.com-crux-crux-core",
+      "[WORKSPACE]/b/src/crux"
     ],
-    "name": "brave-core clone from git cache"
+    "name": "crux-core clone from git cache"
   },
   {
     "cmd": [
@@ -132,8 +132,8 @@
       "gc.auto",
       "0"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
-    "name": "brave-core disable auto-gc: gc.auto=0"
+    "cwd": "[WORKSPACE]/b/src/crux",
+    "name": "crux-core disable auto-gc: gc.auto=0"
   },
   {
     "cmd": [
@@ -142,8 +142,8 @@
       "gc.autodetach",
       "0"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
-    "name": "brave-core disable auto-gc: gc.autodetach=0"
+    "cwd": "[WORKSPACE]/b/src/crux",
+    "name": "crux-core disable auto-gc: gc.autodetach=0"
   },
   {
     "cmd": [
@@ -152,8 +152,8 @@
       "gc.autopacklimit",
       "0"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
-    "name": "brave-core disable auto-gc: gc.autopacklimit=0"
+    "cwd": "[WORKSPACE]/b/src/crux",
+    "name": "crux-core disable auto-gc: gc.autopacklimit=0"
   },
   {
     "cmd": [
@@ -162,8 +162,8 @@
       "maintenance.gc.enabled",
       "false"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
-    "name": "brave-core disable auto-gc: maintenance.gc.enabled=false"
+    "cwd": "[WORKSPACE]/b/src/crux",
+    "name": "crux-core disable auto-gc: maintenance.gc.enabled=false"
   },
   {
     "cmd": [
@@ -172,8 +172,8 @@
       "maintenance.auto",
       "false"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
-    "name": "brave-core disable auto-gc: maintenance.auto=false"
+    "cwd": "[WORKSPACE]/b/src/crux",
+    "name": "crux-core disable auto-gc: maintenance.auto=false"
   },
   {
     "cmd": [
@@ -183,8 +183,8 @@
       "origin/cr158",
       "--"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
-    "name": "brave-core checkout ref"
+    "cwd": "[WORKSPACE]/b/src/crux",
+    "name": "crux-core checkout ref"
   },
   {
     "cmd": [
@@ -195,8 +195,8 @@
       "origin",
       "https://github.com/brave/brave-core.git"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
-    "name": "brave-core restore origin push url"
+    "cwd": "[WORKSPACE]/b/src/crux",
+    "name": "crux-core restore origin push url"
   },
   {
     "cmd": [
@@ -206,8 +206,8 @@
       "-B",
       "cr158"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
-    "name": "brave-core checkout branch"
+    "cwd": "[WORKSPACE]/b/src/crux",
+    "name": "crux-core checkout branch"
   },
   {
     "cmd": [
@@ -217,8 +217,8 @@
       "--json-output",
       "/path/to/tmp/json",
       "copy",
-      "brave_extra_gn_gen_opts=--check\ngclient_global_vars_target_os=[\"android\", \"linux\"]\nlean_sync=true\nuse_remoteexec=false\n",
-      "[WORKSPACE]/b/src/brave/.env"
+      "crux_extra_gn_gen_opts=--check\ngclient_global_vars_target_os=[\"android\", \"linux\"]\nlean_sync=true\nuse_remoteexec=false\n",
+      "[WORKSPACE]/b/src/crux/.env"
     ],
     "name": "write .env"
   },
@@ -228,13 +228,13 @@
       "run",
       "sync"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
+    "cwd": "[WORKSPACE]/b/src/crux",
     "env": {
       "CHROME_HEADLESS": "1"
     },
     "env_prefixes": {
       "PATH": [
-        "[WORKSPACE]/b/src/brave/tools/cr/bootstrap"
+        "[WORKSPACE]/b/src/crux/tools/cr/bootstrap"
       ]
     },
     "name": "pnpm run sync"
@@ -245,13 +245,13 @@
       "cr",
       "install-hook"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
+    "cwd": "[WORKSPACE]/b/src/crux",
     "env": {
       "CHROME_HEADLESS": "1"
     },
     "env_prefixes": {
       "PATH": [
-        "[WORKSPACE]/b/src/brave/tools/cr/bootstrap"
+        "[WORKSPACE]/b/src/crux/tools/cr/bootstrap"
       ]
     },
     "name": "install commit-msg hook"
@@ -265,13 +265,13 @@
       "--json-output",
       "/path/to/tmp/json"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
+    "cwd": "[WORKSPACE]/b/src/crux",
     "env": {
       "CHROME_HEADLESS": "1"
     },
     "env_prefixes": {
       "PATH": [
-        "[WORKSPACE]/b/src/brave/tools/cr/bootstrap"
+        "[WORKSPACE]/b/src/crux/tools/cr/bootstrap"
       ]
     },
     "name": "advise"
@@ -284,15 +284,15 @@
       "--json-output",
       "/path/to/tmp/json",
       "rmtree",
-      "[WORKSPACE]/b/src/brave/.autolift/cr158"
+      "[WORKSPACE]/b/src/crux/.autolift/cr158"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
+    "cwd": "[WORKSPACE]/b/src/crux",
     "env": {
       "CHROME_HEADLESS": "1"
     },
     "env_prefixes": {
       "PATH": [
-        "[WORKSPACE]/b/src/brave/tools/cr/bootstrap"
+        "[WORKSPACE]/b/src/crux/tools/cr/bootstrap"
       ]
     },
     "name": "clear earlier run"
@@ -307,13 +307,13 @@
       "rmtree",
       "[WORKSPACE]/b/src/out"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
+    "cwd": "[WORKSPACE]/b/src/crux",
     "env": {
       "CHROME_HEADLESS": "1"
     },
     "env_prefixes": {
       "PATH": [
-        "[WORKSPACE]/b/src/brave/tools/cr/bootstrap"
+        "[WORKSPACE]/b/src/crux/tools/cr/bootstrap"
       ]
     },
     "name": "clear out dir"
@@ -326,15 +326,15 @@
       "--json-output",
       "/path/to/tmp/json",
       "remove",
-      "[WORKSPACE]/b/src/brave/.autolift/cr158/outcome.json"
+      "[WORKSPACE]/b/src/crux/.autolift/cr158/outcome.json"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
+    "cwd": "[WORKSPACE]/b/src/crux",
     "env": {
       "CHROME_HEADLESS": "1"
     },
     "env_prefixes": {
       "PATH": [
-        "[WORKSPACE]/b/src/brave/tools/cr/bootstrap"
+        "[WORKSPACE]/b/src/crux/tools/cr/bootstrap"
       ]
     },
     "name": "clear outcome"
@@ -348,13 +348,13 @@
       "--json-output",
       "/path/to/tmp/json"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
+    "cwd": "[WORKSPACE]/b/src/crux",
     "env": {
       "CHROME_HEADLESS": "1"
     },
     "env_prefixes": {
       "PATH": [
-        "[WORKSPACE]/b/src/brave/tools/cr/bootstrap"
+        "[WORKSPACE]/b/src/crux/tools/cr/bootstrap"
       ]
     },
     "name": "sync tooling"
@@ -364,13 +364,13 @@
       "[WORKSPACE]/b/src/third_party/depot_tools/vpython3",
       "RECIPE_MODULE[claude_cli]/resources/run_claude.py",
       "--log",
-      "[WORKSPACE]/b/src/brave/.autolift/cr158/claude.jsonl",
+      "[WORKSPACE]/b/src/crux/.autolift/cr158/claude.jsonl",
       "--logs",
-      "[WORKSPACE]/b/src/brave/.autolift/cr158",
+      "[WORKSPACE]/b/src/crux/.autolift/cr158",
       "--must-read",
-      "[WORKSPACE]/b/src/brave/tools/cr/autolift/SKILL.md",
+      "[WORKSPACE]/b/src/crux/tools/cr/autolift/SKILL.md",
       "--report",
-      "[WORKSPACE]/b/src/brave/.autolift/cr158/report.md",
+      "[WORKSPACE]/b/src/crux/.autolift/cr158/report.md",
       "--",
       "claude",
       "--print",
@@ -393,7 +393,7 @@
       "Edit(/[WORKSPACE]/rc/tmp/**)",
       "Write(/[WORKSPACE]/rc/tmp/**)"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
+    "cwd": "[WORKSPACE]/b/src/crux",
     "env": {
       "CHROME_HEADLESS": "1",
       "CLAUDE_BASH_MAINTAIN_PROJECT_WORKING_DIR": "1",
@@ -402,7 +402,7 @@
     },
     "env_prefixes": {
       "PATH": [
-        "[WORKSPACE]/b/src/brave/tools/cr/bootstrap"
+        "[WORKSPACE]/b/src/crux/tools/cr/bootstrap"
       ]
     },
     "name": "autolift"
@@ -416,13 +416,13 @@
       "--json-output",
       "/path/to/tmp/json"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
+    "cwd": "[WORKSPACE]/b/src/crux",
     "env": {
       "CHROME_HEADLESS": "1"
     },
     "env_prefixes": {
       "PATH": [
-        "[WORKSPACE]/b/src/brave/tools/cr/bootstrap"
+        "[WORKSPACE]/b/src/crux/tools/cr/bootstrap"
       ]
     },
     "name": "outcome",
@@ -436,15 +436,15 @@
   {
     "cmd": [
       "cat",
-      "[WORKSPACE]/b/src/brave/.autolift/cr158/report.md"
+      "[WORKSPACE]/b/src/crux/.autolift/cr158/report.md"
     ],
-    "cwd": "[WORKSPACE]/b/src/brave",
+    "cwd": "[WORKSPACE]/b/src/crux",
     "env": {
       "CHROME_HEADLESS": "1"
     },
     "env_prefixes": {
       "PATH": [
-        "[WORKSPACE]/b/src/brave/tools/cr/bootstrap"
+        "[WORKSPACE]/b/src/crux/tools/cr/bootstrap"
       ]
     },
     "name": "report"

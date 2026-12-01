@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/notifications/ads_notification_handler.h"
+#include "crux/browser/notifications/ads_notification_handler.h"
 
 #include <optional>
 
 #include "base/check.h"
-#include "brave/browser/brave_ads/ads_service_factory.h"
-#include "brave/components/brave_ads/core/browser/service/ads_service.h"
+#include "crux/browser/crux_ads/ads_service_factory.h"
+#include "crux/components/crux_ads/core/browser/service/ads_service.h"
 #include "build/build_config.h"
 #include "url/gurl.h"
 
-namespace brave_ads {
+namespace crux_ads {
 
 namespace {
 const void* const kUserDataKey = &kUserDataKey;
@@ -86,4 +86,4 @@ void AdsNotificationHandler::OpenSettings(Profile* profile,
   ads_service->OnNotificationAdClicked(std::string(origin.query()));
 }
 
-}  // namespace brave_ads
+}  // namespace crux_ads

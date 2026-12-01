@@ -5,11 +5,11 @@
 
 #include "base/memory/raw_ptr.h"
 #include "base/path_service.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_utils.h"
-#include "brave/components/brave_shields/core/common/brave_shield_constants.h"
-#include "brave/components/constants/brave_paths.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/google_sign_in_permission/features.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_utils.h"
+#include "crux/components/crux_shields/core/common/crux_shield_constants.h"
+#include "crux/components/constants/crux_paths.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/google_sign_in_permission/features.h"
 #include "chrome/browser/content_settings/cookie_settings_factory.h"
 #include "chrome/browser/content_settings/host_content_settings_map_factory.h"
 #include "chrome/browser/profiles/profile.h"
@@ -61,7 +61,7 @@ class GoogleSignInBrowserTest : public InProcessBrowserTest {
  public:
   GoogleSignInBrowserTest() {
     feature_list_.InitAndEnableFeature(
-        google_sign_in_permission::features::kBraveGoogleSignInPermission);
+        google_sign_in_permission::features::kCruxGoogleSignInPermission);
   }
 
   void SetUpOnMainThread() override {
@@ -71,7 +71,7 @@ class GoogleSignInBrowserTest : public InProcessBrowserTest {
     current_browser_ = InProcessBrowserTest::browser();
 
     base::FilePath test_data_dir;
-    base::PathService::Get(brave::DIR_TEST_DATA, &test_data_dir);
+    base::PathService::Get(crux::DIR_TEST_DATA, &test_data_dir);
 
     https_server_ = std::make_unique<net::EmbeddedTestServer>(
         net::test_server::EmbeddedTestServer::TYPE_HTTPS);
@@ -145,33 +145,33 @@ class GoogleSignInBrowserTest : public InProcessBrowserTest {
   }
 
   void DefaultBlockAllCookies() {
-    brave_shields::SetCookieControlType(
+    crux_shields::SetCookieControlType(
         content_settings(), browser()->GetProfile()->GetPrefs(),
-        brave_shields::ControlType::BLOCK, GURL());
+        crux_shields::ControlType::BLOCK, GURL());
   }
 
   void DefaultAllowAllCookies() {
-    brave_shields::SetCookieControlType(
+    crux_shields::SetCookieControlType(
         content_settings(), browser()->GetProfile()->GetPrefs(),
-        brave_shields::ControlType::ALLOW, GURL());
+        crux_shields::ControlType::ALLOW, GURL());
   }
 
   void AllowCookies(const GURL& url) {
-    brave_shields::SetCookieControlType(content_settings(),
+    crux_shields::SetCookieControlType(content_settings(),
                                         browser()->GetProfile()->GetPrefs(),
-                                        brave_shields::ControlType::ALLOW, url);
+                                        crux_shields::ControlType::ALLOW, url);
   }
 
   void BlockThirdPartyCookies(const GURL& url) {
-    brave_shields::SetCookieControlType(
+    crux_shields::SetCookieControlType(
         content_settings(), browser()->GetProfile()->GetPrefs(),
-        brave_shields::ControlType::BLOCK_THIRD_PARTY, url);
+        crux_shields::ControlType::BLOCK_THIRD_PARTY, url);
   }
 
   void BlockCookies(const GURL& url) {
-    brave_shields::SetCookieControlType(content_settings(),
+    crux_shields::SetCookieControlType(content_settings(),
                                         browser()->GetProfile()->GetPrefs(),
-                                        brave_shields::ControlType::BLOCK, url);
+                                        crux_shields::ControlType::BLOCK, url);
   }
 
   void NavigateToPageWithFrame(const GURL& url) {
@@ -218,7 +218,7 @@ class GoogleSignInBrowserTest : public InProcessBrowserTest {
                                      ContentSetting cookie_setting) {
     EXPECT_EQ(content_settings()->GetContentSetting(
                   embedding_url_, embedding_url_,
-                  ContentSettingsType::BRAVE_GOOGLE_SIGN_IN),
+                  ContentSettingsType::CRUX_GOOGLE_SIGN_IN),
               content_setting);
     EXPECT_EQ(cookie_settings()->GetCookieSetting(
                   GURL(kAccountsGoogleUrl), net::SiteForCookies(),
@@ -488,9 +488,9 @@ class GoogleSignInFlagDisabledTest : public GoogleSignInBrowserTest {
   GoogleSignInFlagDisabledTest() {
     // With feature flag for new Google Sign-In behaviour turned off,
     // behave like before. These tests are copied over from
-    // browser/net/brave_network_delegate_browsertest.cc
+    // browser/net/crux_network_delegate_browsertest.cc
     feature_list_.InitAndDisableFeature(
-        google_sign_in_permission::features::kBraveGoogleSignInPermission);
+        google_sign_in_permission::features::kCruxGoogleSignInPermission);
   }
 
  private:

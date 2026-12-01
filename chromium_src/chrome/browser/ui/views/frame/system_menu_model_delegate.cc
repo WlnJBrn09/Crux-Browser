@@ -8,10 +8,10 @@
 #include <optional>
 #include <string>
 
-#include "brave/app/brave_command_ids.h"
-#include "brave/browser/ui/focus_mode/focus_mode_utils.h"
-#include "brave/browser/ui/tabs/public/vertical_tab_controller.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/browser/ui/focus_mode/focus_mode_utils.h"
+#include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/app/chrome_command_ids.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_features.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
@@ -20,11 +20,11 @@
 
 namespace {
 
-std::optional<bool> MaybeHandleBraveCommand(int command_id,
+std::optional<bool> MaybeHandleCruxCommand(int command_id,
                                             BrowserWindowInterface* browser) {
   if (command_id == IDC_TOGGLE_VERTICAL_TABS) {
     auto* vtc = VerticalTabController::From(browser);
-    return vtc && vtc->ShouldShowBraveVerticalTabs();
+    return vtc && vtc->ShouldShowCruxVerticalTabs();
   }
   if (command_id == IDC_TOGGLE_FOCUS_MODE) {
     return IsFocusModeEnabled(browser);
@@ -33,13 +33,13 @@ std::optional<bool> MaybeHandleBraveCommand(int command_id,
   return std::nullopt;
 }
 
-std::optional<std::u16string> MaybeGetLabelForBraveCommand(
+std::optional<std::u16string> MaybeGetLabelForCruxCommand(
     int command_id,
     BrowserWindowInterface* browser) {
   if (command_id == IDC_TOGGLE_VERTICAL_TABS) {
     // We're reusing upstream's |IDC_TOGGLE_VERTICAL_TABS| command id and it's
     // added to system menu from
-    // BraveSystemMenuModelBuilder::InsertBraveSystemMenuForBrowserWindow(). As
+    // CruxSystemMenuModelBuilder::InsertCruxSystemMenuForBrowserWindow(). As
     // upstream made this command as dynamic, its label is fetched from this
     // method. Upstream's GetLabelForCommandId() refers
     // tabs::VerticalTabStripStateController::From(browser_) to get label for

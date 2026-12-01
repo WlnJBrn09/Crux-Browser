@@ -24,8 +24,8 @@ from lib.l10n.grd_utils import (
 )
 
 
-BRAVE_SOURCE_ROOT = os.path.abspath(os.path.dirname(os.path.dirname(__file__)))
-SOURCE_ROOT = os.path.dirname(BRAVE_SOURCE_ROOT)
+CRUX_SOURCE_ROOT = os.path.abspath(os.path.dirname(os.path.dirname(__file__)))
+SOURCE_ROOT = os.path.dirname(CRUX_SOURCE_ROOT)
 
 
 def parse_args():
@@ -65,7 +65,7 @@ def main():
     print(f'[push-l10n] Channel: {channel}')
 
     source_string_path = os.path.join(
-        BRAVE_SOURCE_ROOT, args.source_string_path[0]
+        CRUX_SOURCE_ROOT, args.source_string_path[0]
     )
     filename = os.path.basename(source_string_path).split('.')[0]
 
@@ -143,23 +143,23 @@ def upload_grd_translations(
 
 
 def check_for_chromium_upgrade_extra_langs(src_root, grd_file_path):
-    """Checks the Brave GRD file vs the Chromium GRD file for extra
+    """Checks the Crux GRD file vs the Chromium GRD file for extra
     languages."""
     chromium_grd_file_path = get_original_grd(src_root, grd_file_path)
     if not chromium_grd_file_path:
         return
-    brave_langs = get_grd_languages(grd_file_path)
+    crux_langs = get_grd_languages(grd_file_path)
     chromium_langs = get_grd_languages(chromium_grd_file_path)
-    x_brave_extra_langs = brave_langs - chromium_langs
-    assert len(x_brave_extra_langs) == 0, (
-        f'Brave GRD {grd_file_path} has extra languages '
-        f'{list(x_brave_extra_langs)} over Chromium GRD '
+    x_crux_extra_langs = crux_langs - chromium_langs
+    assert len(x_crux_extra_langs) == 0, (
+        f'Crux GRD {grd_file_path} has extra languages '
+        f'{list(x_crux_extra_langs)} over Chromium GRD '
         f'{chromium_grd_file_path}'
     )
-    x_chromium_extra_langs = chromium_langs - brave_langs
+    x_chromium_extra_langs = chromium_langs - crux_langs
     assert len(x_chromium_extra_langs) == 0, (
         f'Chromium GRD {chromium_grd_file_path} has extra languages '
-        f'{list(x_chromium_extra_langs)} over Brave GRD {grd_file_path}'
+        f'{list(x_chromium_extra_langs)} over Crux GRD {grd_file_path}'
     )
 
 

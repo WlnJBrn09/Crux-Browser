@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/model_service.h"
+#include "crux/components/ai_chat/core/browser/model_service.h"
 
 #include <algorithm>
 #include <array>
@@ -21,13 +21,13 @@
 #include "base/test/bind.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/test/task_environment.h"
-#include "brave/components/ai_chat/core/browser/constants.h"
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer.h"
-#include "brave/components/ai_chat/core/browser/model_validator.h"
-#include "brave/components/ai_chat/core/common/constants.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "components/grit/brave_components_webui_strings.h"
+#include "crux/components/ai_chat/core/browser/constants.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer.h"
+#include "crux/components/ai_chat/core/browser/model_validator.h"
+#include "crux/components/ai_chat/core/common/constants.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "components/grit/crux_components_webui_strings.h"
 #include "components/os_crypt/async/browser/os_crypt_async.h"
 #include "components/os_crypt/async/browser/test_utils.h"
 #include "components/prefs/testing_pref_service.h"
@@ -215,7 +215,7 @@ class ModelServiceTestWithRemoteOnlyDefaultModel : public ModelServiceTest {
 
 TEST_F(ModelServiceTest, MigrateOldClaudeDefaultModelKey) {
   // Set default to the old key for claude
-  pref_service_.SetString("brave.ai_chat.default_model_key",
+  pref_service_.SetString("crux.ai_chat.default_model_key",
                           "chat-claude-instant");
   // Call Migrate even though it shouldn't touch this pref value, precisely
   // to test that it doesn't interfere with the translation from old claude to
@@ -229,7 +229,7 @@ TEST_F(ModelServiceTest, MigrateOldClaudeDefaultModelKey) {
 
 TEST_F(ModelServiceTest, MigrateOldClaudeDefaultModelKey_OnlyOnce) {
   // Set default to the old key for claude
-  pref_service_.SetString("brave.ai_chat.default_model_key",
+  pref_service_.SetString("crux.ai_chat.default_model_key",
                           "chat-claude-instant");
   // Call Migrate even though it shouldn't touch this pref value, precisely
   // to test that it doesn't interfere with the translation from old claude to

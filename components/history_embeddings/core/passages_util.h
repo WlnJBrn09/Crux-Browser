@@ -8,13 +8,13 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef BRAVE_COMPONENTS_HISTORY_EMBEDDINGS_CORE_PASSAGES_UTIL_H_
-#define BRAVE_COMPONENTS_HISTORY_EMBEDDINGS_CORE_PASSAGES_UTIL_H_
+#ifndef CRUX_COMPONENTS_HISTORY_EMBEDDINGS_CORE_PASSAGES_UTIL_H_
+#define CRUX_COMPONENTS_HISTORY_EMBEDDINGS_CORE_PASSAGES_UTIL_H_
 
 #include <optional>
 
 #include "base/containers/span.h"
-#include "brave/components/history_embeddings/proto/history_embeddings.pb.h"
+#include "crux/components/history_embeddings/proto/history_embeddings.pb.h"
 #include "components/os_crypt/async/common/encryptor.h"
 
 namespace history_embeddings {
@@ -34,4 +34,4 @@ std::optional<proto::PassagesValue> PassagesBlobToProto(
 
 }  // namespace history_embeddings
 
-#endif  // BRAVE_COMPONENTS_HISTORY_EMBEDDINGS_CORE_PASSAGES_UTIL_H_
+#endif  // CRUX_COMPONENTS_HISTORY_EMBEDDINGS_CORE_PASSAGES_UTIL_H_

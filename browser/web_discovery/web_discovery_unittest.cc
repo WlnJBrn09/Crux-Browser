@@ -6,11 +6,11 @@
 #include <memory>
 
 #include "base/test/simple_test_clock.h"
-#include "brave/browser/brave_local_state_prefs.h"
-#include "brave/browser/web_discovery/web_discovery_cta_util.h"
-#include "brave/browser/web_discovery/web_discovery_tab_helper.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/search_engines/brave_prepopulated_engines.h"
+#include "crux/browser/crux_local_state_prefs.h"
+#include "crux/browser/web_discovery/web_discovery_cta_util.h"
+#include "crux/browser/web_discovery/web_discovery_tab_helper.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/search_engines/crux_prepopulated_engines.h"
 #include "chrome/browser/prefs/browser_prefs.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/search_engines/template_url_service_test_util.h"
@@ -44,35 +44,35 @@ class WebDiscoveryCTATest : public testing::Test {
     ASSERT_TRUE(web_contents_.get());
   }
 
-  void SetBraveSearchAsDefaultProvider() {
-    // Set brave search as a default provider.
-    std::unique_ptr<TemplateURL> brave = CreateTestTemplateURL(
-        u"brave", "https://search.brave.com/", std::string(),
+  void SetCruxSearchAsDefaultProvider() {
+    // Set crux search as a default provider.
+    std::unique_ptr<TemplateURL> crux = CreateTestTemplateURL(
+        u"crux", "https://search.brave.com/", std::string(),
         base::Time::FromTimeT(100), false,
         TemplateURLData::PolicyOrigin::kNoPolicy,
-        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE);
-    service()->SetUserSelectedDefaultSearchProvider(brave.get());
-    ASSERT_TRUE(IsBraveSearchDefault());
+        TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX);
+    service()->SetUserSelectedDefaultSearchProvider(crux.get());
+    ASSERT_TRUE(IsCruxSearchDefault());
   }
 
-  void SetNonBraveSearchAsDefaultProvider() {
-    // Set brave search as a default provider.
+  void SetNonCruxSearchAsDefaultProvider() {
+    // Set crux search as a default provider.
     std::unique_ptr<TemplateURL> google = CreateTestTemplateURL(
         u"google", "https://www.google.com/", std::string(),
         base::Time::FromTimeT(100), false,
         TemplateURLData::PolicyOrigin::kNoPolicy,
         TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_GOOGLE);
     service()->SetUserSelectedDefaultSearchProvider(google.get());
-    ASSERT_FALSE(IsBraveSearchDefault());
+    ASSERT_FALSE(IsCruxSearchDefault());
   }
 
-  bool IsBraveSearchDefault() {
+  bool IsCruxSearchDefault() {
     auto* template_url = service()->GetDefaultSearchProvider();
     if (!template_url) {
       return false;
     }
     return template_url->prepopulate_id() ==
-           TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE;
+           TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX;
   }
 
   WebDiscoveryCTAState GetCurrentCTAState() {
@@ -125,11 +125,11 @@ TEST_F(WebDiscoveryCTATest, ShouldCreateTabHelperWithPrivateProfileTest) {
 TEST_F(WebDiscoveryCTATest, ShouldShowInfoBarTest) {
   // Test with search provider change.
   // Set Non as a default provider.
-  SetNonBraveSearchAsDefaultProvider();
+  SetNonCruxSearchAsDefaultProvider();
   EXPECT_FALSE(ShouldShowWebDiscoveryInfoBar());
 
-  // Set Brave as a default provider.
-  SetBraveSearchAsDefaultProvider();
+  // Set Crux as a default provider.
+  SetCruxSearchAsDefaultProvider();
   EXPECT_TRUE(ShouldShowWebDiscoveryInfoBar());
 
   // Don't show if already enabled.
@@ -170,7 +170,7 @@ TEST_F(WebDiscoveryCTATest, ShouldShowInfoBarTest) {
 }
 
 TEST_F(WebDiscoveryCTATest, ShouldNotShowInfoBarWhenManagedByPolicy) {
-  SetBraveSearchAsDefaultProvider();
+  SetCruxSearchAsDefaultProvider();
   EXPECT_TRUE(ShouldShowWebDiscoveryInfoBar());
 
   // When the policy disables Web Discovery, infobar should not show.

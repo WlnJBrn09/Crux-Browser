@@ -21,8 +21,8 @@ source_set("importer") {
   ]
 
   deps = [
-    "//brave/components/password_manager/services/csv_password:lib",
-    "//brave/components/password_manager/services/csv_password/public/mojom",
+    "//crux/components/password_manager/services/csv_password:lib",
+    "//crux/components/password_manager/services/csv_password/public/mojom",
     "//build:blink_buildflags",
     "//components/password_manager/core/browser/ui",
     "//components/password_manager/core/common:constants",
@@ -32,7 +32,7 @@ source_set("importer") {
 
   if (use_blink) {
     deps +=
-        [ "//brave/components/password_manager/services/csv_password:service" ]
+        [ "//crux/components/password_manager/services/csv_password:service" ]
   }
 
   configs += [ "//build/config/compiler:wexit_time_destructors" ]

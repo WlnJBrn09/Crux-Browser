@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
 
-#include "brave/components/time_period_storage/daily_storage.h"
+#include "crux/components/time_period_storage/daily_storage.h"
 
 #include <memory>
 
@@ -16,7 +16,7 @@
 class DailyStorageTest : public ::testing::Test {
  public:
   DailyStorageTest() {
-    constexpr char kPrefName[] = "brave.daily_test";
+    constexpr char kPrefName[] = "crux.daily_test";
     pref_service_.registry()->RegisterListPref(kPrefName);
     state_ = std::make_unique<DailyStorage>(&pref_service_, kPrefName);
   }

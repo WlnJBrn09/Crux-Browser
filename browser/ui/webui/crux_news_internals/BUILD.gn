@@ -1,0 +1,25 @@
+# Copyright (c) 2024 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/crux_news/common/buildflags/buildflags.gni")
+
+assert(enable_crux_news)
+
+source_set("crux_news_internals") {
+  sources = [
+    "crux_news_internals_ui.cc",
+    "crux_news_internals_ui.h",
+  ]
+
+  deps = [
+    "//crux/browser/ui/webui:crux_webui_source",
+    "//crux/components/crux_news/browser",
+    "//crux/components/crux_news/browser/resources:generated_resources",
+    "//crux/components/crux_news/common:mojom",
+    "//crux/components/resources:static_resources",
+  ]
+
+  public_deps = [ "//content/public/browser" ]
+}

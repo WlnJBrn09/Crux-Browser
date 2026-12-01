@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ntp_background_images/browser/sponsored_content/test/ntp_sponsored_content_source_test_util.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/test/ntp_sponsored_content_source_test_util.h"
 
 #include <string>
 
@@ -22,7 +22,7 @@ namespace ntp_background_images::test {
 
 base::FilePath GetSponsoredImagesComponentPath() {
   return base::PathService::CheckedGet(base::DIR_SRC_TEST_DATA_ROOT)
-      .AppendASCII("brave")
+      .AppendASCII("crux")
       .AppendASCII("test")
       .AppendASCII("data")
       .AppendASCII("components")

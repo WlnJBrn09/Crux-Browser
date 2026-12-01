@@ -7,7 +7,7 @@ import config from './config.ts'
 
 const versions = () => {
   console.log('chrome ' + config.getProjectRef('chrome'))
-  console.log('brave-core ' + config.getProjectRef('brave-core'))
+  console.log('crux-core ' + config.getProjectRef('crux-core'))
 }
 
 export default versions

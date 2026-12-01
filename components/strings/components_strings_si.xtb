@@ -259,7 +259,7 @@
 <translation id="1422930527989633628">අවට බ්ලූටූත් උපාංග සොයා ගැනීමට ඉල්ලිය හැකිය</translation>
 <translation id="142559998533702194">උඩුගත කිරීම අසාර්ථකයි</translation>
 <translation id="1426410128494586442">ඔව්</translation>
-<translation id="1899961398372446111">Brave බ්‍රවුසරය සංවේදී තතු පෙන්වීමට උත්සාහ කරයි</translation>
+<translation id="1899961398372446111">Crux බ්‍රවුසරය සංවේදී තතු පෙන්වීමට උත්සාහ කරයි</translation>
 <translation id="1428146450423315676">අට්ටිය 7</translation>
 <translation id="142858679511221695">ක්ලවුඩ් පරිශීලක</translation>
 <translation id="1429080515485835353">ස්වයං ආසක්ත චිත්‍රපටය</translation>
@@ -367,7 +367,7 @@
 <translation id="1611854593425834707">විකාශය කිරීම සඳහා උපාංග ලැයිස්තුව වසන්න</translation>
 <translation id="1615178538289490617"><ph name="PORT_NAME"/> සඳහා ප්‍රවේශය අහෝසි කරන්න</translation>
 <translation id="1615402009686901181">රහසිගත අන්තර්ගතය දෘශ්‍යමාන විට පරිපාලක ප්‍රතිපත්තිය තිර ග්‍රහණය අබල කරයි</translation>
-<translation id="5716510827141729993">මෙම පිටුව ගැන Brave සෙවීමෙන් විමසන්න</translation>
+<translation id="3898332460588192060">මෙම පිටුව ගැන Crux සෙවීමෙන් විමසන්න</translation>
 <translation id="1619007254056372606">උපාංගය මත අඩවි දත්ත කළමනා කරන්න</translation>
 <translation id="1619648179761984213"><ph name="USER_DISPLAY_NAME"/> පටිත්ත ඉවත් කරන ලදි</translation>
 <translation id="1620510694547887537">කැමරාව</translation>
@@ -483,7 +483,7 @@
 <translation id="180757923930449935">(බිටු 64 ක අනුකරණය විය)</translation>
 <translation id="180991881384371158">ඔබේ CVC ඔබේ කාඩ්පතෙහි පිටුපස ඇත. එය අත්සන් කොටුවෙහි ඉහළ දකුණේ ඇති අවසාන සංඛ්‍යා 3 වේ.</translation>
 <translation id="1810391395243432441">ඔබේ තිර අගුල සමග මුරපද ආරක්ෂා කරන්න</translation>
-<translation id="7568195494933907255">ඔබේ කාඩ්පත සුරකින විට වේගයෙන් ගෙවන්න. කාඩ්පත් විස්තර ඔබේ උපාංගයෙහි Brave වෙත සුරකිනු ලැබේ.</translation>
+<translation id="7568195494933907255">ඔබේ කාඩ්පත සුරකින විට වේගයෙන් ගෙවන්න. කාඩ්පත් විස්තර ඔබේ උපාංගයෙහි Crux වෙත සුරකිනු ලැබේ.</translation>
 <translation id="1812527064848182527">භූ දර්ශනය</translation>
 <translation id="18139523105317219">EDI සාද නාමය</translation>
 <translation id="1816436748874040213">බෙදා ගත් පටිති අනුචලනය කිරීමට සහ විශාලනය කිරීමට විමසිය හැක</translation>
@@ -576,7 +576,7 @@
 <translation id="1978555033938440688">නිත්‍ය මෘදුකාංග අනුවාදය</translation>
 <translation id="1979156660928743046">මාධ්‍ය තොරතුරු</translation>
 <translation id="1980625250417123895">මා සමග සාමූහිකව සාකච්ඡා කරන්න</translation>
-<translation id="8152900367508796729">ඔබේ සෙවීම්, හොඳම ගැළපීම් සහ ඒවායේ පිටු අන්තර්ගතය Brave වෙත යවනු ලැබේ. AI වැඩි දියුණු කිරීම සඳහා මානව සමාලෝචකයින් විසින් එය භාවිතා නොකරනු ඇත. ඔබේ සංවිධානය ඕනෑම අවස්ථාවක දී මෙම සැකසීම් වෙනස් කළ හැක.</translation>
+<translation id="8152900367508796729">ඔබේ සෙවීම්, හොඳම ගැළපීම් සහ ඒවායේ පිටු අන්තර්ගතය Crux වෙත යවනු ලැබේ. AI වැඩි දියුණු කිරීම සඳහා මානව සමාලෝචකයින් විසින් එය භාවිතා නොකරනු ඇත. ඔබේ සංවිධානය ඕනෑම අවස්ථාවක දී මෙම සැකසීම් වෙනස් කළ හැක.</translation>
 <translation id="1988881251331415125">අක්ෂර වින්‍යාසය නිවැරදි නම්, <ph name="BEGIN_LINK"/>සබැඳුම් හැකියා දෝෂ නිර්ණ ධාවනය කිරීම උත්සාහ කරන්න<ph name="END_LINK"/>.</translation>
 <translation id="1991370806334788445">තෙවන-පාර්ශ්ව කුකි වලට ඉඩ දීමට උත්සාහ කරන්න, එයින් අදහස් කරන්නේ බ්‍රවුස් කිරීමේ ආරක්ෂාව අඩු නමුත් වෙබ් අඩවි විශේෂාංග අපේක්ෂා කළ පරිදි ක්‍රියා කිරීමට වැඩි ඉඩක් ඇති බවයි.</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -903,7 +903,7 @@
 <translation id="251033673027346551"><ph name="BEGIN_LINK"/>දත්ත සහ පෞද්ගලිකත්ව මනාප<ph name="END_LINK"/> කළමනාකරණය කිරීමට Google Wallet වෙත පිවිසෙන්න.</translation>
 <translation id="2512101340618156538">ඉඩ නොදේ (පෙරනිමි)</translation>
 <translation id="4242019586733557890">Crux පෙරනිමි බ්‍රවුසර බොත්තම ලෙස සකසන්න, iOS සැකසීම් තුළ Crux පද්ධතියේ පෙරනිමි බ්‍රවුසරය ලෙස සැකසීමට Enter ඔබන්න</translation>
-<translation id="4720335700993112610">ඔබගේ Brave ගිණුමේ <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> හි ඔබගේ <ph name="BEGIN_LINK_GAA"/>Gemini යෙදුම් ක්‍රියාකාරකම්<ph name="END_LINK_GAA"/> හි ස්වයංක්‍රීය බ්‍රවුස් කිරීම් වැනි වෙනත් ආකාරයේ බ්‍රවුස් කිරීමේ ඉතිහාසයක් තිබිය හැකිය.</translation>
+<translation id="4720335700993112610">ඔබගේ Crux ගිණුමේ <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> හි ඔබගේ <ph name="BEGIN_LINK_GAA"/>Gemini යෙදුම් ක්‍රියාකාරකම්<ph name="END_LINK_GAA"/> හි ස්වයංක්‍රීය බ්‍රවුස් කිරීම් වැනි වෙනත් ආකාරයේ බ්‍රවුස් කිරීමේ ඉතිහාසයක් තිබිය හැකිය.</translation>
 <translation id="2515629240566999685">ඔබේ ප්‍රදේශයේ සංඥා පරීක්ෂා කරමින්</translation>
 <translation id="2518584823165598232">මෙම කාඩ්පත ලබා ගත නොහැක. ඔබේ කාඩ්පත් සැපයුම්කරු අමතන්න.</translation>
 <translation id="2521385132275182522">පහළ දකුණ ස්ටේපල් කරන්න</translation>
@@ -971,7 +971,7 @@
 <translation id="2625385379895617796">ඔබගේ ඔරලෝසුව ඉදිරියෙන් සිටියි</translation>
 <translation id="262745152991669301">USB උපාංග වෙත සම්බන්ධ වීමට ඉල්ලිය හැකිය</translation>
 <translation id="2627847595568876492">PDF වෙතින් පෙළ උපුටා ගනිමින්...</translation>
-<translation id="6484547507342500969">මෙම සේවාදායකයට එය <ph name="DOMAIN"/> බව ඔප්පු කිරීමට නොහැකි වූයේ එය Brave හෝ වෙබ් ගමනාගමන සංකේතනය සඳහා ඔබේ පද්ධති වින්‍යාසය මගින් විශ්වාස නොකරන ආරක්ෂක සහතිකයක් භාවිතා කරන බැවිනි. මෙය වැරදි වින්‍යාස කිරීමක් හෝ ප්‍රහාරකයෙකු ඔබේ සබැඳුමට බාධා කිරීමක් නිසා විය හැක.</translation>
+<translation id="6484547507342500969">මෙම සේවාදායකයට එය <ph name="DOMAIN"/> බව ඔප්පු කිරීමට නොහැකි වූයේ එය Crux හෝ වෙබ් ගමනාගමන සංකේතනය සඳහා ඔබේ පද්ධති වින්‍යාසය මගින් විශ්වාස නොකරන ආරක්ෂක සහතිකයක් භාවිතා කරන බැවිනි. මෙය වැරදි වින්‍යාස කිරීමක් හෝ ප්‍රහාරකයෙකු ඔබේ සබැඳුමට බාධා කිරීමක් නිසා විය හැක.</translation>
 <translation id="2628224721443278970">Microsoft OneDrive වෙත පුරන්න</translation>
 <translation id="2631059741268498165">ඔබේ පරිපාලකයා මෙම උපාංගය අබල කර ඇති අතරේ එය සොයා ගත්තේ ය. එය නැවත සබල කර ඇති අතර භාවිතයට සූදානම් වේ.</translation>
 <translation id="2634124572758952069"><ph name="HOST_NAME"/> සේවාදායකයේ IP ලිපිනය සොයා ගත නොහැකි විය.</translation>
@@ -1177,7 +1177,7 @@
 <translation id="3030331669969285614">මෙම සලකුණු බිඳෙන වෙනසක් වළක්වන හෝ ආපසු හැරවිය හැකි අතර සීමිත කාලයක් සඳහා පමණක් ලබා ගත හැකි වනු ඇත.</translation>
 <translation id="1164711204843767765">ඔබේ නිවසේ ලිපිනය මඟින් Crux සේවාවන් හරහා දේවල් සිදු කිරීමට ඔබට උදවු වේ, උදාහරණයක් ලෙස Crux සිතියම්වල වඩාත් අදාළ සෙවීම් ප්‍රතිඵල සහ දිශාවන්. ඔබට ඔබේ <ph name="BEGIN_LINK"/>Crux ගිණුම <ph name="ACCOUNT"/><ph name="END_LINK"/> තුළ ඔබේ ලිපිනය සංස්කරණය කිරීමට හෝ මකා දැමීමට හැක.</translation>
 <translation id="3033777742142108756">චලන සහ ආලෝක සංවේදකවලට දැනට ඉඩ දී ඇත</translation>
-<translation id="853276203654056047">Crux හි Crux සෙවීම</translation>
+<translation id="232214647395863915">Crux හි Crux සෙවීම</translation>
 <translation id="3034526003882782781">අනුචලනය කිරීමට සහ විශාලනය කිරීමට ඉඩ දී ඇත</translation>
 <translation id="3037177537145227281">මිල හඹා යාම</translation>
 <translation id="3037605927509011580">අනේ, අපොයි!</translation>
@@ -1429,7 +1429,7 @@
 <translation id="3461824795358126837">උද්දීපකය</translation>
 <translation id="3462200631372590220">සැඟවීම උසස් කළ</translation>
 <translation id="4022994569606205921"><ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, මෙම පිටුව ගැන Crux වෙතින් විමසීමට Enter ඔබන්න</translation>
-<translation id="3465972433695735758">මෙම PDF වෙත ප්‍රවේශ විය නොහැක. Brave AI මගින් බලගන්වන ලද, පෙළ උපුටා ගන්නා ලදි</translation>
+<translation id="3465972433695735758">මෙම PDF වෙත ප්‍රවේශ විය නොහැක. Crux AI මගින් බලගන්වන ලද, පෙළ උපුටා ගන්නා ලදි</translation>
 <translation id="3468054117417088249"><ph name="TAB_SWITCH_SUFFIX"/>, දැනට විවෘතයි, Tab ඔබා, ඉන් පසුව විවෘත පටිත්තට මාරු වීමට Enter ඔබන්න</translation>
 <translation id="3472469028191701821">නව පටිත්තක විවෘත වේ</translation>
 <translation id="1580571216315407285">Crux තුළ අකුරු වර්ග අභිරුචිකරණය කරන්න බොත්තම, Crux තුළ අකුරු ප්‍රමාණ සහ අකුරු මුහුණු අභිරුචිකරණය කිරීමට සක්‍රිය කරන්න</translation>
@@ -1599,7 +1599,7 @@
 <translation id="3519972404343956940">Crux බ්‍රවුසරයට තවදුරටත් මුරපද ස්වයංව පිරවීමට ඔබේ ඇඟිලි සලකුණ අවශ්‍ය නොවේ</translation>
 <translation id="3729811201279509483">පටිති හස්තීයව එක් කරන්න</translation>
 <translation id="3732370487905329239">ඇස්තමේන්තුගත බෙදා හැරීමේ දිනය</translation>
-<translation id="8656776619448807468">Brave බ්‍රවුසරය <ph name="APP_NAME"/> හි ඔබේ සංවේදී තතු පිරවීමට උත්සාහ කරයි.</translation>
+<translation id="8656776619448807468">Crux බ්‍රවුසරය <ph name="APP_NAME"/> හි ඔබේ සංවේදී තතු පිරවීමට උත්සාහ කරයි.</translation>
 <translation id="3738166223076830879">ඔබේ බ්‍රවුසරය ඔබේ පරිපාලක විසින් කළමනාකරණය කරයි.</translation>
 <translation id="3739842843727261045">ලකුණක් ඉහළට ඔබ මෙම ප්‍රතිඵල වලට කැමති බවට ප්‍රතිපෝෂණය ඉදිරිපත් කරයි</translation>
 <translation id="3740447166056383374">පිටපත් කිරීමට පෙර සමාලෝචනය අවශ්‍යයි</translation>
@@ -1785,7 +1785,7 @@
 <translation id="4059523390906550209">සංවේදී දත්ත ආරක්ෂණය පිළිබඳව තව දැන ගන්න</translation>
 <translation id="4060883793524802469">වගු වලින් ඉවත් කරන්න</translation>
 <translation id="4061573458783426621">ස්කෑන් කිරීම OneDrive වෙත සුරැකිය නොහැක</translation>
-<translation id="7022955130848497285">ඔබ සැකසීම් වෙනස් කිරීමට පෙර Brave හට ඒ ඔබ බව සත්‍යාපනය කිරීමට අවශ්‍යයි</translation>
+<translation id="7022955130848497285">ඔබ සැකසීම් වෙනස් කිරීමට පෙර Crux හට ඒ ඔබ බව සත්‍යාපනය කිරීමට අවශ්‍යයි</translation>
 <translation id="4067774859633143413">පූර්ණ තිරයෙන් පිටවී බාගැනීම බැලීමට, |<ph name="ACCELERATOR"/>| ඔබා සිටින්න</translation>
 <translation id="4067947977115446013">වලංගු ලිපිනයක් එක් කරන්න</translation>
 <translation id="4072486802667267160">ඔබේ ඇණවුම සැකසීමේ දෝෂයක් විය. නැවත උත්සාහ කරන්න.</translation>
@@ -1842,7 +1842,7 @@
 <translation id="4140905530744469899">පැතිකඩ ID:</translation>
 <translation id="4142935452406587478">බඳුන 10</translation>
 <translation id="4143568335933115324">පැමිණීමේ ගුවන් තොටුපළ</translation>
-<translation id="4147897805161313378">Brave ඡායාරූප</translation>
+<translation id="4147897805161313378">Crux ඡායාරූප</translation>
 <translation id="4148925816941278100">ඇමරිකන් එක්ස්ප්‍රස්</translation>
 <translation id="4150099059797363385">ලියුම් කවරය චීන #4</translation>
 <translation id="4152318981910038897">{COUNT,plural, =1{1 වෙනි පිටුව}one{{COUNT} වෙනි පිටුව}other{{COUNT} වෙනි පිටුව}}</translation>
@@ -2057,7 +2057,7 @@
 <translation id="4506599922270137252">පද්ධති පරිපාලක අමතමින්</translation>
 <translation id="4506763601327080673">දළ සටහනක් කටු සටහන් කරන්න</translation>
 <translation id="450710068430902550">පරිපාලක සමඟ බෙදා ගැනීම</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Brave පරිවර්තනය සමගින් මෙම පිටුව පරිවර්තනය කිරීමට Tab ඔබා අනතුරුව Enter ඔබන්න</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Crux පරිවර්තනය සමගින් මෙම පිටුව පරිවර්තනය කිරීමට Tab ඔබා අනතුරුව Enter ඔබන්න</translation>
 <translation id="4510703642214459906">ස්ථානය</translation>
 <translation id="8858345265077415689">කාඩ්පත් සහ ලිපින Crux සහ ඔබේ Crux ගිණුම (<ph name="ACCOUNT_EMAIL"/>) වෙතිනි. ඔබට ඒවා <ph name="BEGIN_LINK"/>සැකසීම්<ph name="END_LINK"/> තුළ කළමනාකරණය කළ හැකිය.</translation>
 <translation id="451601984112574365">කොළ 3</translation>
@@ -2271,7 +2271,7 @@
 <translation id="4881808915112408168">අඟ 24 x 31.5</translation>
 <translation id="4882314601499260499">පරිශීලක ප්‍රතිපත්ති යොදා නැත. පරිශීලක ප්‍රතිපත්ති එක් කිරීම සඳහා, ඔබේ සංවිධානය <ph name="LINK_BEGIN"/>ඔබේ වසම සත්‍යාපනය කළ<ph name="LINK_END"/> යුතු වේ.</translation>
 <translation id="4885256590493466218">ගෙවීමේදී <ph name="CARD_DETAIL"/> සමගින් ගෙවන්න</translation>
-<translation id="4300808005160908299">ඔබ සැකසීම් වෙනස් කිරීමට පෙර Brave බ්‍රවුසරය ඒ ඔබ බව තහවුරු කිරීමට කැමතියි</translation>
+<translation id="4300808005160908299">ඔබ සැකසීම් වෙනස් කිරීමට පෙර Crux බ්‍රවුසරය ඒ ඔබ බව තහවුරු කිරීමට කැමතියි</translation>
 <translation id="4887406273302438710">Windows Hello සමග මුරපද ආරක්ෂා කරන්න</translation>
 <translation id="4887435305021446590">Gmail විවෘත කරන්න</translation>
 <translation id="4887785555357166111">වීඩියෝ රාමුව සුරකින්න</translation>
@@ -2340,7 +2340,7 @@
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>, අඩවි සෙවීම සහ ඔබගේ පෙරනිමි සෙවීම් යන්ත්‍රය කළමනාකරණය කිරීමට Tab ඔබා අනතුරුව Enter ඔබන්න</translation>
 <translation id="4996709766489151157">සම්බන්ධතා තතු පුරවා ඇත</translation>
 <translation id="4998950033665438990">තනි මුහුණ</translation>
-<translation id="2033688757301422080">Brave සෙවීම AI මාදිලිය</translation>
+<translation id="2438159095029543373">Crux සෙවීම AI මාදිලිය</translation>
 <translation id="5001338033791319371">සම්පූර්ණ තිරයෙන් ඉවත් වී බාගැනීම බැලීමට, ඉහළ සිට ඇදගෙන ආපසු බොත්තම ස්පර්ශ කරන්න</translation>
 <translation id="5001526427543320409">තෙවන පාර්ශ්ව කුකීස්</translation>
 <translation id="5007344584818503324">බෙදා ගත් පටිති සමූහ ක්‍රියාකාරකම්</translation>
@@ -2401,7 +2401,7 @@
 <translation id="5089810972385038852">ජනපදය</translation>
 <translation id="5093232627742069661">Z-නැමීම</translation>
 <translation id="5093417502834168387">පිරීමේ ගැටලුවක්ද? වෙනත් ආකාරයකින් උත්සාහ කරන්න</translation>
-<translation id="4906192414477726331">මෙම සේවාදායකයට එය <ph name="DOMAIN"/> බව සනාථ කිරීමට නොහැකි විය; එහි ආරක්ෂණ සහතිකය Brave මගින් විශ්වාස නොකරයි. මෙය වැරදි වින්‍යාස කිරීමක් හෝ ප්‍රහාරකයකු ඔබගේ සබැඳුමට බාධා කිරීමක් නිසා විය හැකිය.</translation>
+<translation id="4906192414477726331">මෙම සේවාදායකයට එය <ph name="DOMAIN"/> බව සනාථ කිරීමට නොහැකි විය; එහි ආරක්ෂණ සහතිකය Crux මගින් විශ්වාස නොකරයි. මෙය වැරදි වින්‍යාස කිරීමක් හෝ ප්‍රහාරකයකු ඔබගේ සබැඳුමට බාධා කිරීමක් නිසා විය හැකිය.</translation>
 <translation id="5096066272198024688">ඔබේ තතු සුරකිමින්...</translation>
 <translation id="5097099694988056070">CPU/RAM භාවිතය වැනි උපාංග සංඛ්‍යාන</translation>
 <translation id="5097468150760963273">අඟ 27 x 39</translation>
@@ -2419,7 +2419,7 @@
 <translation id="5115232566827194440">සීමා කළ කළමනාකරණය කළ ආරාධිත සැසි ප්‍රතික්ෂේප කිරීම</translation>
 <translation id="5115563688576182185">(64-bit)</translation>
 <translation id="5116015291385561204">සංවේදී තතු ස්වයංව පිරවීමට ඒ ඔබ බව සත්‍යාපනය කරන්න</translation>
-<translation id="2995025030822668865">පැති පැනලයේ Brave සෙවීම</translation>
+<translation id="6694370391229642074">පැති පැනලයේ Crux සෙවීම</translation>
 <translation id="5122786942953798871">ලියුම් කවරය (කපු)</translation>
 <translation id="5123063207673082822">සති අන්තය</translation>
 <translation id="5124797626438336458">දැන් මිලදී ගන්න-පසුව ගෙවන්න දෝෂ තිරය අඩක් උසින් විවෘත විය.</translation>
@@ -2719,7 +2719,7 @@
 <translation id="5610142619324316209">සම්බන්ධතාව පරීක්ෂා කරමින්</translation>
 <translation id="5610807607761827392">ඔබට කාඩ්පත් සහ ලිපින <ph name="BEGIN_LINK"/>සැකසීම්<ph name="END_LINK"/> තුළ කළමනාකරණය කළ හැකිය.</translation>
 <translation id="5611398002774823980">ගිණුමේ සුරකින්න</translation>
-<translation id="2012723355262040739">Brave පරිවර්තනය සමඟ මෙම පිටුව පරිවර්තනය කරන්න</translation>
+<translation id="970639264920395051">Crux පරිවර්තනය සමඟ මෙම පිටුව පරිවර්තනය කරන්න</translation>
 <translation id="5612720917913232150"><ph name="URL"/> හට ඔබේ පරිගණකයේ පිහිටීම භාවිතා කිරීමට අවශ්‍යයි</translation>
 <translation id="5613117810542399920">අනුසටහන නැවත කරන ලදි</translation>
 <translation id="5613958591683399697"><ph name="ENGINE_NAME"/> වෙතින් විමසන්න</translation>
@@ -2877,7 +2877,7 @@
 <translation id="6041757544816602030">ඔබේ අනෙකුත් උපාංගවලින් ඔබේ ඉතිහාසය ලබා ගැනීමට, ඒ ඔබ බව සත්‍යාපනය කර ඔබේ ඉතිහාසය සහ පටිති සමමුහුර්ත කරන්න. ඔබට සැකසීම් තුළ ඕනෑම වේලාවකට සමමුහූර්ත කිරීම නැවැත්විය හැක. Crux ඔබේ ඉතිහාසය මත පදනම්ව සෙවීම් සහ අනෙකුත් සේවාවන් පුද්ගලායනය කිරීමට ඉඩ ඇත.</translation>
 <translation id="5895138241574237353">යළි අරඹන්න</translation>
 <translation id="5895187275912066135">නිකුත් කළේ</translation>
-<translation id="3476147989326158506">Brave සංවේදී තතු පෙන්වීමට උත්සාහ කරයි</translation>
+<translation id="3476147989326158506">Crux සංවේදී තතු පෙන්වීමට උත්සාහ කරයි</translation>
 <translation id="5898767305816764989">මාපටැඟිල්ල ඉහළට බොත්තම, ඔබ කැමති ප්‍රතිපෝෂණ ඉදිරිපත් කිරීමට Enter ඔබන්න,<ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/></translation>
 <translation id="5901630391730855834">කහ</translation>
 <translation id="5902204772823742902">රියදුරු බලපත්‍රය Google Wallet වෙත සුරක්ෂිතව එක් කරන්න</translation>
@@ -3013,8 +3013,8 @@
 <translation id="6107864469867367783"><ph name="USER_DISPLAY_NAME"/> සමූහයේ නම වෙනස් කරන ලදි</translation>
 <translation id="6107924765192360631">ලිවීමේ යෝජනා ලබා ගැනීමට වචන කිහිපයකින් හෝ පළමු කෙටුම්පතකින් ආරම්භ කරන්න.</translation>
 <translation id="6108580855199168381">සහතික විස්තර</translation>
-<translation id="5539282829066374332">Brave හි ඔබේ සෙවීම් යන්ත්‍රය</translation>
-<translation id="1715537866439612181">ඔබේ සෙවීම්, හොඳම ගැළපීම්, සහ ඒවායේ පිටු අන්තර්ගත Brave වෙත යවනු ලබන අතර මෙම විශේෂාංගය දියුණු කිරීමට මානව සමාලෝචකයින් විසින් දකිනු ලැබේවි.</translation>
+<translation id="5539282829066374332">Crux හි ඔබේ සෙවීම් යන්ත්‍රය</translation>
+<translation id="1715537866439612181">ඔබේ සෙවීම්, හොඳම ගැළපීම්, සහ ඒවායේ පිටු අන්තර්ගත Crux වෙත යවනු ලබන අතර මෙම විශේෂාංගය දියුණු කිරීමට මානව සමාලෝචකයින් විසින් දකිනු ලැබේවි.</translation>
 <translation id="6111759749003439722">මෙම උපාංගයේ වෙනත් යෙදුම් සහ සේවා වෙත ප්‍රවේශ වීමට විමසිය හැක</translation>
 <translation id="6116338172782435947">පසුරු පුවරුවට පිටපත් කළ පෙළ සහ රූප බලන්න</translation>
 <translation id="2868380139519744269">ඔබේ ගිණුමේ දත්ත කළමනාකරණය කරන්න බොත්තම, ඔබ ඔබේ Crux ගිණුමේ සුරකින Crux තතු කළමනාකරණය කිරීමට සක්‍රිය කරන්න</translation>
@@ -3050,7 +3050,7 @@
 <translation id="6165508094623778733">තව දැන ගන්න</translation>
 <translation id="6167577165590485365">අවසන් ගෙන ඒම උත්සාහ කළේ:</translation>
 <translation id="6171968084616623939">"<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>" වලංගු අගයක් නොවේ.</translation>
-<translation id="1057223975912338979">Brave එයට ඔබේ ගෙවීම් තතු පිරවිය හැකි පරිදි ඒ ඔබ බව සත්‍යාපනය කිරීමට උත්සාහ කරයි</translation>
+<translation id="1057223975912338979">Crux එයට ඔබේ ගෙවීම් තතු පිරවිය හැකි පරිදි ඒ ඔබ බව සත්‍යාපනය කිරීමට උත්සාහ කරයි</translation>
 <translation id="6175423614837252320">ඡායාරූපය Google Drive වෙත සුරකින ලදි</translation>
 <translation id="6176387967264100435">මෙම මිල වැඩි ය</translation>
 <translation id="6177128806592000436">මෙම අඩවිය වෙත ඔබගේ සම්බන්ධතාවය සුරක්ෂිත නොවේ</translation>
@@ -3074,7 +3074,7 @@
 <translation id="5409983246084597965">Crux වෙතින් ලිපිනය ඉවත් කරන්නද?</translation>
 <translation id="622039917539443112">සමාන්තර නැමීම</translation>
 <translation id="6221286101741304627">පූර්ණ තිරයෙන් පිටවීමට, |<ph name="ACCELERATOR"/>| ඔබන්න</translation>
-<translation id="5286511760116495417">ඔබට ඔබේ Brave ගිණුම තුළ මෙම කාඩ්පත සුරැකීමට අවශ්‍යයි ද?</translation>
+<translation id="5286511760116495417">ඔබට ඔබේ Crux ගිණුම තුළ මෙම කාඩ්පත සුරැකීමට අවශ්‍යයි ද?</translation>
 <translation id="6222527803348563979">ලිපි ද්‍රව්‍ය</translation>
 <translation id="62231116988543150">වෙබ් යෙදුම් ස්ථාපනය කළ හැක</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>, Crux සැකසීම් තුළ ඔබගේ ප්‍රවේශ්‍යතා මෙවලම් පුද්ගලිකකරණය කිරීමට Tab ඔබා අනතුරුව Enter ඔබන්න</translation>
@@ -3287,7 +3287,7 @@
 <translation id="4826217201892043009">ගෙවීම් ක්‍රම කළමනාකරණය කරන්න බොත්තම, Crux සැකසීම් තුළ ඔබේ ගෙවීම් සහ ණයපත් තොරතුරු කළමනාකරණය කිරීමට සක්‍රිය කරන්න</translation>
 <translation id="6569060085658103619">ඔබ දිගු පිටුවක් බලමින් සිටී</translation>
 <translation id="6573200754375280815">දකුණට දෙවරක් අනින්න</translation>
-<translation id="2679746641101586196">Brave <ph name="APP_NAME"/> හි ඔබේ සංවේදී තතු පිරවීමට උත්සාහ කරයි.</translation>
+<translation id="2679746641101586196">Crux <ph name="APP_NAME"/> හි ඔබේ සංවේදී තතු පිරවීමට උත්සාහ කරයි.</translation>
 <translation id="6578434528542148658">අවලංගු දිගු හැඳුනුම.</translation>
 <translation id="6048680885549064377">ඔබ පිවිසීමට උත්සාහ කළ වෙබ් අඩවියේ ප්‍රහාරකයින් ඔබේ මුරපද, ඡායාරූප, පණිවිඩ, හෝ ණය කාඩ්පත් අංක වැනි දේවල් සොරකම් කරන හෝ මකා දමන හානිකර මෘදුකාංග ස්ථාපනය කළ හැක. සුරක්ෂිතව ආපසු යාමට Crux දැඩි ලෙස නිර්දේශ කරයි. <ph name="BEGIN_LEARN_MORE_LINK"/>මෙම අනතුරු ඇඟවීම ගැන තව දැන ගන්න<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="6583309742916093092">Google Wallet හි ගබඩා කර ඇත</translation>
@@ -3337,7 +3337,7 @@
 <translation id="6670729408462528018">ගැලරිය</translation>
 <translation id="6675846980676550611">AR ඉඩ දී නැත</translation>
 <translation id="6677738644213083042">මෙම පටිත්තට මාරු වන්න</translation>
-<translation id="7691784300114873847">Brave බ්‍රවුසරය <ph name="APP_NAME"/> හි ඔබේ මුරපදය පිරවීමට උත්සාහ කරයි.</translation>
+<translation id="7691784300114873847">Crux බ්‍රවුසරය <ph name="APP_NAME"/> හි ඔබේ මුරපදය පිරවීමට උත්සාහ කරයි.</translation>
 <translation id="668132230070712111">වීඩියෝව Google Drive වෙත සුරකින ලදි</translation>
 <translation id="6681790815630918386">CVC සුරැකිණි</translation>
 <translation id="6687230248707087982">ලියුම් කවරය (පැහැදිලි)</translation>
@@ -3863,7 +3863,7 @@
 <translation id="7561202748196702434">හුදකලා ප්‍රකාරයේ බ්‍රවුස් කිරීම</translation>
 <translation id="7561784249784255101">ඩිජිටල් බහුකාර්ය තැටිය</translation>
 <translation id="7567204685887185387">මෙම සේවාදායකයට එය <ph name="DOMAIN"/> බව සනාථ කිරීමට නොහැකි විය; එහි ආරක්ෂණ සහතිකය වංචාකාරි ලෙස නිකුත් කර තිබිය හැකිය. මෙය වැරදි වින්‍යාස කිරීමක් හෝ ප්‍රහාරකයකු ඔබගේ සබැඳුමට බාධා කිරීමක් නිසා විය හැකිය.</translation>
-<translation id="8661288256654172117">Brave <ph name="APP_NAME"/> හි ඔබේ මුරපදය පිරවීමට උත්සාහ කරයි</translation>
+<translation id="8661288256654172117">Crux <ph name="APP_NAME"/> හි ඔබේ මුරපදය පිරවීමට උත්සාහ කරයි</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{කිසිවක් නැත}=1{මෙම උපාංගය මත 1 පටිත්තක්}one{මෙම උපාංගය මත පටිති # ක්}other{මෙම උපාංගය මත පටිති # ක්}}</translation>
 <translation id="7569983096843329377">කළු</translation>
 <translation id="7570524564113479209">Google Wallet තුළ ID කාඩ්පත යාවත්කාලීන කරන්න</translation>
@@ -3879,7 +3879,7 @@
 <translation id="7584287158780898016">මිල නිරීක්ෂණ ඇඟවීම් සබල කරන්න</translation>
 <translation id="7586676035079382730">දැනුම්දීම්වලට ඉඩ දී නැත</translation>
 <translation id="7588707273764747927">මාරු කරන්න</translation>
-<translation id="8492508688553753267">ඔබේ Brave ගිණුමේ ඔබේ <ph name="BEGIN_LINK_GAA"/>Gemini යෙදුම් ක්‍රියාකාරකම්<ph name="END_LINK_GAA"/> තිබිය හැක</translation>
+<translation id="8492508688553753267">ඔබේ Crux ගිණුමේ ඔබේ <ph name="BEGIN_LINK_GAA"/>Gemini යෙදුම් ක්‍රියාකාරකම්<ph name="END_LINK_GAA"/> තිබිය හැක</translation>
 <translation id="7591288787774558753">රහසිගත අන්තර්ගතය බෙදා ගන්නද?</translation>
 <translation id="7591636454931265313"><ph name="EMBEDDED_URL"/> හට <ph name="TOP_LEVEL_URL"/> මත කුකී සහ වෙබ් අඩවි දත්ත භාවිත කිරීමට අවශ්‍යයි</translation>
 <translation id="7592362899630581445">සර්වර් සහතිකය නාමකරණ කොන්දේසි කඩ කරයි</translation>
@@ -4169,7 +4169,7 @@
 <translation id="880462013002041973">ඉක්මනින් නව Crux Sheet එකක් තනන්න</translation>
 <translation id="8075898834294118863">අඩවි සැකසීම් කළමනාකරණය කරන්න</translation>
 <translation id="8076492880354921740">පටිති</translation>
-<translation id="546884209099464360">ඔබේ Brave ගිණුමේ <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> හි ඔබේ <ph name="BEGIN_LINK_GAA"/>Gemini යෙදුම් ක්‍රියාකාරකම්<ph name="END_LINK_GAA"/> වැනි වෙනත් ආකාරයේ බ්‍රවුස් කිරීමේ ඉතිහාසයක් තිබිය හැක</translation>
+<translation id="546884209099464360">ඔබේ Crux ගිණුමේ <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> හි ඔබේ <ph name="BEGIN_LINK_GAA"/>Gemini යෙදුම් ක්‍රියාකාරකම්<ph name="END_LINK_GAA"/> වැනි වෙනත් ආකාරයේ බ්‍රවුස් කිරීමේ ඉතිහාසයක් තිබිය හැක</translation>
 <translation id="8077465698530018904">තෝරාගත් කලාපය ඉවත් කරන්න</translation>
 <translation id="8077669823243888800">ලියුම් කවරය චීන #8</translation>
 <translation id="8078006011486731853">{0,plural, =1{රහස්‍ය ගොනුව උඩුගත කරන්න ද?}one{රහස්‍ය ගොනු උඩුගත කරන්න ද?}other{රහස්‍ය ගොනු උඩුගත කරන්න ද?}}</translation>
@@ -4238,7 +4238,7 @@
 <translation id="8199437620497683918">ප්‍රකාශ තැටිය (දීප්තිමත්)</translation>
 <translation id="8202097416529803614">ඇණවුම් සාරාංශය</translation>
 <translation id="8202370299023114387">ගැටුම</translation>
-<translation id="912225951896594871">Brave සෙවීම් පැනලය</translation>
+<translation id="5927072140642075206">Crux සෙවීම් පැනලය</translation>
 <translation id="8208363704094329105">මිමි 300 x 400</translation>
 <translation id="8208629719488976364">ඔබ මුද්‍රණ කරන පිටුවල අන්තර්ගතය සහ ඔබේ මුද්‍රණ යන්ත්‍රයේ තොරතුරු විශ්ලේෂණය සඳහා Google Cloud හෝ තෙවන පාර්ශ්ව වෙත යවනු ලැබේ. උදාහරණයක් ලෙස, එය සංවේදී දත්ත සඳහා ස්කෑන් කළ හැකි අතර සමාගම් ප්‍රතිපත්ති මත පදනම්ව ගබඩා කර ඔබේ පරිපාලකයාට දෘශ්‍යමාන විය හැක.</translation>
 <translation id="8210490490377416373">ප්‍රතිපත්ති නම තෝරන්න</translation>
@@ -4348,7 +4348,7 @@
 <translation id="8371841335382565017">විකාශය කිරීම සඳහා උපාංග ලැයිස්තුව පෙන්වන්න</translation>
 <translation id="8371889962595521444">අභිරුචි මූල සහතික</translation>
 <translation id="8374636051559112948">වෙනස් වේ</translation>
-<translation id="2790916299775928255">Brave සෙවීම් පැති පැනලය</translation>
+<translation id="3330264575743871593">Crux සෙවීම් පැති පැනලය</translation>
 <translation id="8377507422902936905">ඇණවුම්</translation>
 <translation id="837840316697671463">ඔබට ඔබේ උපාංගයේ ගොනුවක් සොයාගත නොහැකි නම්, <ph name="CLOUD_PROVIDER"/> හි එය සොයන්න.</translation>
 <translation id="8378714024927312812">ඔබේ ආයතනය විසින් කළමනා කෙරේ</translation>
@@ -4397,7 +4397,7 @@
 <translation id="8449155699563577224">අඟ 17 x 24</translation>
 <translation id="8449836157089738489">නව ටැබ සමූහයක සියල්ල විවෘත කරන්න</translation>
 <translation id="8451518040456311377">අනන්‍යතා ලේඛන සුරකින්න සහ පුරවන්න</translation>
-<translation id="1785963607001474601">ඔබේ පරිපාලකයාට දුරස්ථව ඔබේ පැතිකඩ සහ බ්‍රවුසරය වෙත වෙනස්කම් කිරීමට, වාර්තා කිරීම හරහා බ්‍රවුසරය ගැන තොරතුරු විශ්ලේෂණ කිරීමට, සහ වෙනත් අත්‍යවශ්‍ය කාර්යභාර ඉටු කිරීමට හැකි ය. මෙම උපාංගය මත ක්‍රියාකාරකම Brave හට පිටතින් ද කළමනා කරනු ලැබිය හැක.  <ph name="BEGIN_LINK"/>තව දැන ගන්න<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">ඔබේ පරිපාලකයාට දුරස්ථව ඔබේ පැතිකඩ සහ බ්‍රවුසරය වෙත වෙනස්කම් කිරීමට, වාර්තා කිරීම හරහා බ්‍රවුසරය ගැන තොරතුරු විශ්ලේෂණ කිරීමට, සහ වෙනත් අත්‍යවශ්‍ය කාර්යභාර ඉටු කිරීමට හැකි ය. මෙම උපාංගය මත ක්‍රියාකාරකම Crux හට පිටතින් ද කළමනා කරනු ලැබිය හැක.  <ph name="BEGIN_LINK"/>තව දැන ගන්න<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">පහළ පත්‍රය වසා ඇත.</translation>
 <translation id="8456775115498700722">ඔබේ <ph name="CARD_ISSUER_NAME"/> ගිණුම Google Pay වෙත සම්බන්ධ කර ඇති නිසා දැන් ඔබට ඔබේ <ph name="CARD_ISSUER_NAME"/> කාඩ්පත් ස්වයංව පිරවිය හැක.</translation>
 <translation id="8457125768502047971">අනියත</translation>
@@ -4565,7 +4565,7 @@
 <translation id="8776789089819232268">ඔබේ සියලු ඇණවුම්</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">ඔබ වැඩිදියුණු කළ ස්වයංක්‍රීය පිරවීම සඳහා ඉල්ලීමක් කරන විට, එම අත්දැකීම තවදුරටත් දියුණු කිරීම සඳහා ඔබේ භාවිතයේ දත්ත, ඉල්ලීම් සහ පිටු විස්තර Crux සමඟ බෙදා ගනු ලැබේ</translation>
-<translation id="514805123051954646">පිටුව පරිවර්තනය කරන්න බොත්තම, මෙම පිටුව Brave පරිවර්තනය සමග පරිවර්තනය කිරීමට සක්‍රිය කරන්න</translation>
+<translation id="7291863172924635051">පිටුව පරිවර්තනය කරන්න බොත්තම, මෙම පිටුව Crux පරිවර්තනය සමග පරිවර්තනය කිරීමට සක්‍රිය කරන්න</translation>
 <translation id="8790007591277257123">මැකීම &amp;යළි කරන්න</translation>
 <translation id="8790668801880409584">ගමන් තතු සුරකින්න සහ පුරවන්න</translation>
 <translation id="8792272652220298572">ප්ලාස්ටික් (දීප්තිමත්)</translation>
@@ -4729,7 +4729,7 @@
 <translation id="9073799351042754113">ඔබ මෙම අඩවිය සඳහා ආරක්ෂක අනතුරු ඇඟවීම් ක්‍රියාවිරහිත කිරීමට තෝරා ඇත.</translation>
 <translation id="907426083053157749"><ph name="MANUFACTURER"/> දුරකථනය</translation>
 <translation id="9075717835386447447">ටෑන් 1</translation>
-<translation id="8582968438435503394">යෝජනා ඉදිරිපත් කිරීමට සහ මෙම විශේෂාංගය වැඩි දියුණු කිරීමට, පිටුවේ URL සහ අන්තර්ගතය Brave සමග බෙදා ගනු ලැබේ. ඕනෑම වේලාවක ඔබේ අදහස වෙනස් කර <ph name="LEARN_MORE"/>.</translation>
+<translation id="8582968438435503394">යෝජනා ඉදිරිපත් කිරීමට සහ මෙම විශේෂාංගය වැඩි දියුණු කිරීමට, පිටුවේ URL සහ අන්තර්ගතය Crux සමග බෙදා ගනු ලැබේ. ඕනෑම වේලාවක ඔබේ අදහස වෙනස් කර <ph name="LEARN_MORE"/>.</translation>
 <translation id="9078964945751709336">තවත් තොරතුරු අවශ්‍යයි</translation>
 <translation id="9080712759204168376">ඇණවුම් සාරාංශය</translation>
 <translation id="908365381820697818">දැන් ඔබට Gmail සහ තවත් දේවලින් තතු සොයා පුරවා ගත හැක</translation>
@@ -4788,7 +4788,7 @@
 <translation id="9173995187295789444">බ්ලූටූත් උපාංග සඳහා ස්කෑන් කරමින්...</translation>
 <translation id="917450738466192189">සේවා සහතිකය වලංගු නැත.</translation>
 <translation id="9174917557437862841">පටිත්ත මාරු කිරීමේ බොත්තම, මෙම පටිත්තට මාරු වීමට Enter ඔබන්න</translation>
-<translation id="9177283544810807743">මෙම PDF වෙත ප්‍රවේශ විය නොහැක. Brave AI මගින් බල ගැන්වෙන, පෙළ උපුටා ගැනීම</translation>
+<translation id="9177283544810807743">මෙම PDF වෙත ප්‍රවේශ විය නොහැක. Crux AI මගින් බල ගැන්වෙන, පෙළ උපුටා ගැනීම</translation>
 <translation id="3098241273721250508">Crux සැකසීම් තුළ ඔබගේ ගෙවීම් සහ ණය කාඩ්පත් තතු කළමනාකරණය කරන්න</translation>
 <translation id="9179766227052716237">ඔබේ සංවිධානය මෙසේ පවසයි: "<ph name="CUSTOM_MESSAGE"/>"</translation>
 <translation id="9179907736442194268">කිනම් හෝ අඩවියක මිල අඩු වුවහොත් ඉ-තැපැල් ඇඟවීම් ලබා ගන්න</translation>
@@ -4840,7 +4840,7 @@
 <translation id="824628489823658384">මුරයතුර • Crux මුරපද කළමනාකරු</translation>
 <translation id="952165179818196872">යෙදුම් මාරු නොකර ගෙවීමට <ph name="PROVIDER"/> එක් කරන්න</translation>
 <translation id="955429569736351433">VR ඉඩ දී ඇත</translation>
-<translation id="5304496750543377984">ඔබට <ph name="BEGIN_LINK"/>Brave සමමුහුර්තකරණ සැකසීම්<ph name="END_LINK"/> තුළ මෙම ප්‍රතිපත්තියෙන් ඉවත් විය හැක.</translation>
+<translation id="6704202444804262781">ඔබට <ph name="BEGIN_LINK"/>Crux සමමුහුර්තකරණ සැකසීම්<ph name="END_LINK"/> තුළ මෙම ප්‍රතිපත්තියෙන් ඉවත් විය හැක.</translation>
 <translation id="95721182352849470">කහ 2</translation>
 <translation id="958952958906914932">වෙනත් උපාංගවලින් තවත් පටිති</translation>
 <translation id="961372935451193190">පටිති සහ ගොනු</translation>

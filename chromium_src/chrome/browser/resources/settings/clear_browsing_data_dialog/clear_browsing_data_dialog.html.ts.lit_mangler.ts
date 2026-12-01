@@ -23,9 +23,9 @@ function hideUnless(element: Element, expression: string) {
     + outerHtml.slice(openingTagNameEnd)
 }
 
-// Brave splits this dialog into two tabs -- upstream's "delete now" flow, and
+// Crux splits this dialog into two tabs -- upstream's "delete now" flow, and
 // an "On exit" tab holding the clear-on-exit prefs -- and adds rows for
-// clearing Brave Ads data / resetting Brave Rewards. This used to be done with
+// clearing Crux Ads data / resetting Crux Rewards. This used to be done with
 // a RegisterPolymerTemplateModifications override
 // (browser/resources/settings/br/clear_browsing_data_dialog.ts) before
 // settings-clear-browsing-data-dialog was migrated to Lit; that mechanism only
@@ -45,7 +45,7 @@ mangle((root) => {
   title.insertAdjacentHTML(
     'afterend',
     `<div slot="header">
-       \${this.renderBraveTabs_()}
+       \${this.renderCruxTabs_()}
        <div id="tabsDivider"></div>
      </div>`)
 
@@ -64,7 +64,7 @@ mangle((root) => {
       `[Settings] Delete browsing data dialog: couldn't find the body`)
   }
 
-  // Brave has no Google account data to manage.
+  // Crux has no Google account data to manage.
   const manageOtherGoogleDataRow =
     root.getElementById('manageOtherGoogleDataRow')
   if (!manageOtherGoogleDataRow) {
@@ -87,10 +87,10 @@ mangle((root) => {
     'afterend',
     `<div slot="body" id="onExitBody"
          ?hidden="\${!this.isOnExitTabSelected_()}">
-       <settings-brave-clear-browsing-data-on-exit-page id="onExitTab"
+       <settings-crux-clear-browsing-data-on-exit-page id="onExitTab"
            @clear-data-on-exit-page-change=
                "\${this.onClearDataOnExitPageChange_}">
-       </settings-brave-clear-browsing-data-on-exit-page>
+       </settings-crux-clear-browsing-data-on-exit-page>
      </div>`)
 
   const buttonContainer = root.querySelector('div[slot="button-container"]')
@@ -104,17 +104,17 @@ mangle((root) => {
   // (which covers ads data) once it is.
   buttonContainer.insertAdjacentHTML(
     'beforebegin',
-    `\${this.showBraveDataOptions_ ? html\`
-       <div slot="body" id="braveDataOptions">
-         <a id="clearBraveAdsData" href="chrome://settings/privacy"
-             ?hidden="\${this.braveRewardsEnabled_}"
-             @click="\${this.onClearBraveAdsDataClick_}">
-           <span id="clearBraveAdsDataLabel">$i18n{clearBraveAdsData}</span>
+    `\${this.showCruxDataOptions_ ? html\`
+       <div slot="body" id="cruxDataOptions">
+         <a id="clearCruxAdsData" href="chrome://settings/privacy"
+             ?hidden="\${this.cruxRewardsEnabled_}"
+             @click="\${this.onClearCruxAdsDataClick_}">
+           <span id="clearCruxAdsDataLabel">$i18n{clearCruxAdsData}</span>
          </a>
-         <a id="resetBraveRewardsData" href="chrome://rewards/#reset"
-             ?hidden="\${!this.braveRewardsEnabled_}">
+         <a id="resetCruxRewardsData" href="chrome://rewards/#reset"
+             ?hidden="\${!this.cruxRewardsEnabled_}">
            <leo-icon name="product-bat-outline"></leo-icon>
-           <span id="resetBraveRewardsDataLabel">$i18n{resetRewardsData}</span>
+           <span id="resetCruxRewardsDataLabel">$i18n{resetRewardsData}</span>
            <leo-icon name="launch"></leo-icon>
          </a>
        </div>

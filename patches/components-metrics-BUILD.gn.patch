@@ -1,12 +1,12 @@
 diff --git a/components/metrics/BUILD.gn b/components/metrics/BUILD.gn
-index 29b5f3a3ca13bd6194885cd07ead275ed4145aad..aafa669d65c3cb094253b3880b9b189dd71ab59b 100644
+index 29b5f3a3ca13bd6194885cd07ead275ed4145aad..e7b92be78b134c954401be5f847f1e292f7b5f97 100644
 --- a/components/metrics/BUILD.gn
 +++ b/components/metrics/BUILD.gn
 @@ -2,6 +2,7 @@
  # Use of this source code is governed by a BSD-style license that can be
  # found in the LICENSE file.
  
-+import("//brave/components/metrics/sources.gni")
++import("//crux/components/metrics/sources.gni")
  import("//build/config/cronet/config.gni")
  import("//build/config/features.gni")
  import("//testing/test.gni")
@@ -14,7 +14,7 @@ index 29b5f3a3ca13bd6194885cd07ead275ed4145aad..aafa669d65c3cb094253b3880b9b189d
        "//ui/base",
        "//url",
      ]
-+    deps += brave_components_metrics_deps
++    deps += crux_components_metrics_deps
  
      if (is_android) {
        sources += [

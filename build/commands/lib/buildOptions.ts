@@ -116,7 +116,7 @@ export function supportGnArgs<
         '--build_sparkle',
         'Build the Sparkle macOS update framework from source',
       )
-      .option('--use_clang_coverage', 'enable coverage for brave source code')
+      .option('--use_clang_coverage', 'enable coverage for crux source code')
       .option('--is_asan', 'is asan enabled')
       .option('--is_ubsan', 'is ubsan enabled')
       .option(
@@ -244,7 +244,7 @@ export function supportTestOptions<
         + 'All output files are generated in the src directory',
     )
     .option('--quiet', 'enable quiet mode')
-    .option('--disable_brave_extension', 'disable loading the Brave extension')
+    .option('--disable_crux_extension', 'disable loading the Crux extension')
     .option(
       '--single_process',
       'uses a single process to run tests to help with debugging',

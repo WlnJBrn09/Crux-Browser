@@ -8,7 +8,7 @@ substitutions:
       Disable the Glic actor UI task icon by default
 
       It includes google-specific branding and causes a crash when interacted
-      with. Brave will make its own version, or fix the Chromium version and
+      with. Crux will make its own version, or fix the Chromium version and
       remove this override.
     regex:
       re_pattern:

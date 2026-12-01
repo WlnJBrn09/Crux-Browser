@@ -4,7 +4,7 @@
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
 import '$web-common/strings'
-import { PsstStrings } from 'gen/components/grit/brave_components_webui_strings'
+import { PsstStrings } from 'gen/components/grit/crux_components_webui_strings'
 
 declare global {
   interface Strings {

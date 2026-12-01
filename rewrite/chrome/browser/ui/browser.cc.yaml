@@ -5,19 +5,19 @@
 
 substitutions:
   - description: |
-      Use BraveTabStripModel for the browser's tab strip model
+      Use CruxTabStripModel for the browser's tab strip model
     regex:
       pattern: 'std::make_unique<TabStripModel>'
-      replace: 'std::make_unique<BraveTabStripModel>'
+      replace: 'std::make_unique<CruxTabStripModel>'
 
   - description: |
-      Use chrome::BraveTabStripModelDelegate for the tab strip model delegate
+      Use chrome::CruxTabStripModelDelegate for the tab strip model delegate
 
       Replaces the former `#define BrowserTabStripModelDelegate
-      BraveTabStripModelDelegate` from the chromium_src override.
+      CruxTabStripModelDelegate` from the chromium_src override.
     regex:
       pattern: 'std::make_unique<chrome::BrowserTabStripModelDelegate>'
-      replace: 'std::make_unique<chrome::BraveTabStripModelDelegate>'
+      replace: 'std::make_unique<chrome::CruxTabStripModelDelegate>'
 
   - description: |-
       Close windows left with only shared pinned tabs.
@@ -27,7 +27,7 @@ substitutions:
       the same tabs.
     after_function_impl:
       function_name: Browser::OnTabClosing
-      code: 'brave_tabs::MaybeCloseWindowWithOnlySharedPinnedTabs(this);'
+      code: 'crux_tabs::MaybeCloseWindowWithOnlySharedPinnedTabs(this);'
 
   - description: |-
       Keep the window open when its last tab closes.

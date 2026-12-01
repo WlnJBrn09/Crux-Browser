@@ -3,9 +3,9 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/resources/brave_grit.gni")
+import("//crux/resources/crux_grit.gni")
 
-brave_grit("tab_strip_resources") {
+crux_grit("tab_strip_resources") {
   source = "tab_strip_resources.grd"
   outputs = [
     "grit/tab_strip_resources.h",
@@ -15,5 +15,5 @@ brave_grit("tab_strip_resources") {
     "tab_strip_resources_200_percent.pak",
   ]
 
-  output_dir = "$root_gen_dir/brave/browser/resources/tab_strip"
+  output_dir = "$root_gen_dir/crux/browser/resources/tab_strip"
 }

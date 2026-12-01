@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/playlist/selectable_list_view.h"
+#include "crux/browser/ui/views/playlist/selectable_list_view.h"
 
 #include "base/strings/utf_string_conversions.h"
-#include "brave/app/vector_icons/vector_icons.h"
-#include "brave/browser/ui/color/brave_color_id.h"
-#include "brave/browser/ui/views/playlist/thumbnail_view.h"
-#include "brave/components/vector_icons/vector_icons.h"
+#include "crux/app/vector_icons/vector_icons.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/browser/ui/views/playlist/thumbnail_view.h"
+#include "crux/components/vector_icons/vector_icons.h"
 #include "ui/base/metadata/metadata_impl_macros.h"
 #include "ui/views/background.h"
 #include "ui/views/controls/image_view.h"
@@ -45,7 +45,7 @@ SelectableView::SelectableView(const std::string& id,
 
   selected_icon_ = AddChildView(std::make_unique<views::ImageView>());
   selected_icon_->SetImage(ui::ImageModel::FromVectorIcon(
-      kLeoCheckCircleOutlineIcon, kColorBravePlaylistCheckedIcon, 20));
+      kLeoCheckCircleOutlineIcon, kColorCruxPlaylistCheckedIcon, 20));
   selected_icon_->SetVisible(selected_);
 }
 
@@ -86,7 +86,7 @@ void SelectableView::UpdateBackground() {
 
   if (selected_) {
     SetBackground(views::CreateSolidBackground(
-        cp->GetColor(kColorBravePlaylistSelectedBackground)));
+        cp->GetColor(kColorCruxPlaylistSelectedBackground)));
   } else {
     SetBackground(nullptr);
   }

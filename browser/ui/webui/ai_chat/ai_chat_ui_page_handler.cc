@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/webui/ai_chat/ai_chat_ui_page_handler.h"
+#include "crux/browser/ui/webui/ai_chat/ai_chat_ui_page_handler.h"
 
 #include <algorithm>
 #include <memory>
@@ -20,33 +20,33 @@
 #include "base/functional/callback_forward.h"
 #include "base/strings/utf_string_conversions.h"
 #include "base/task/thread_pool.h"
-#include "brave/browser/ai_chat/ai_chat_service_factory.h"
-#include "brave/browser/brave_tab_helpers.h"
-#include "brave/browser/misc_metrics/profile_misc_metrics_service.h"
-#include "brave/browser/misc_metrics/profile_misc_metrics_service_factory.h"
-#include "brave/browser/ui/side_panel/ai_chat/ai_chat_side_panel_utils.h"
-#include "brave/browser/ui/webui/ai_chat/workspace_folder_chooser.h"
-#include "brave/components/ai_chat/content/browser/associated_url_content.h"
-#include "brave/components/ai_chat/content/browser/workspace_associated_content.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_service.h"
-#include "brave/components/ai_chat/core/browser/associated_content_manager.h"
-#include "brave/components/ai_chat/core/browser/constants.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/ai_chat_urls.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/ai_chat/core/common/constants.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/tab_tracker.mojom.h"
-#include "brave/components/constants/webui_url_constants.h"
-#include "brave/components/screenshot/core/browser/utils.h"
+#include "crux/browser/ai_chat/ai_chat_service_factory.h"
+#include "crux/browser/crux_tab_helpers.h"
+#include "crux/browser/misc_metrics/profile_misc_metrics_service.h"
+#include "crux/browser/misc_metrics/profile_misc_metrics_service_factory.h"
+#include "crux/browser/ui/side_panel/ai_chat/ai_chat_side_panel_utils.h"
+#include "crux/browser/ui/webui/ai_chat/workspace_folder_chooser.h"
+#include "crux/components/ai_chat/content/browser/associated_url_content.h"
+#include "crux/components/ai_chat/content/browser/workspace_associated_content.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_service.h"
+#include "crux/components/ai_chat/core/browser/associated_content_manager.h"
+#include "crux/components/ai_chat/core/browser/constants.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/ai_chat_urls.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/constants.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/tab_tracker.mojom.h"
+#include "crux/components/constants/webui_url_constants.h"
+#include "crux/components/screenshot/core/browser/utils.h"
 #include "chrome/browser/favicon/favicon_service_factory.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/singleton_tabs.h"
 #include "components/favicon/core/favicon_service.h"
 #include "components/favicon_base/favicon_types.h"
-#include "components/grit/brave_components_webui_strings.h"
+#include "components/grit/crux_components_webui_strings.h"
 #include "components/keyed_service/core/service_access_type.h"
 #include "components/tabs/public/tab_interface.h"
 #include "content/public/browser/browser_context.h"
@@ -69,7 +69,7 @@
 
 #if BUILDFLAG(IS_ANDROID)
 #include "base/notimplemented.h"
-#include "brave/browser/ui/android/ai_chat/brave_leo_settings_launcher_helper.h"
+#include "crux/browser/ui/android/ai_chat/crux_leo_settings_launcher_helper.h"
 #include "chrome/browser/android/tab_android.h"
 #include "chrome/browser/ui/android/tab_model/tab_model.h"
 #include "chrome/browser/ui/android/tab_model/tab_model_list.h"
@@ -80,8 +80,8 @@
 #include "chrome/browser/ui/tabs/tab_strip_model_observer.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_AI_CHAT_AGENT_PROFILE)
-#include "brave/browser/ai_chat/ai_chat_agent_profile_helper.h"
+#if BUILDFLAG(ENABLE_CRUX_AI_CHAT_AGENT_PROFILE)
+#include "crux/browser/ai_chat/ai_chat_agent_profile_helper.h"
 #endif
 
 namespace {
@@ -442,7 +442,7 @@ void AIChatUIPageHandler::OnWorkspaceFolderChosen(
   conversation->associated_content_manager()->AddOwnedContent(
       std::make_unique<ai_chat::WorkspaceAssociatedContent>(
           *selected, context,
-          base::BindOnce(&brave::AttachPrivacySensitiveTabHelpers)));
+          base::BindOnce(&crux::AttachPrivacySensitiveTabHelpers)));
   std::move(callback).Run(selected->AsUTF8Unsafe());
 }
 
@@ -479,14 +479,14 @@ void AIChatUIPageHandler::OpenAIChatSettings() {
   const GURL url(kAIChatSettingsURL);
   ShowSingletonTab(profile_, url);
 #else
-  ai_chat::ShowBraveLeoSettings(owner_web_contents_.get());
+  ai_chat::ShowCruxLeoSettings(owner_web_contents_.get());
 #endif
 }
 
 void AIChatUIPageHandler::OpenMemorySettings() {
 #if !BUILDFLAG(IS_ANDROID)
   chrome::ShowSettingsSubPageForProfile(
-      profile_, ai_chat::kBraveAIChatCustomizationSubPage);
+      profile_, ai_chat::kCruxAIChatCustomizationSubPage);
 #else
   NOTIMPLEMENTED();
 #endif
@@ -524,7 +524,7 @@ void AIChatUIPageHandler::OpenConversationFullPage(
 
 void AIChatUIPageHandler::OpenAIChatAgentProfile() {
   CHECK(ai_chat::features::IsAIChatAgentProfileEnabled());
-#if BUILDFLAG(ENABLE_BRAVE_AI_CHAT_AGENT_PROFILE)
+#if BUILDFLAG(ENABLE_CRUX_AI_CHAT_AGENT_PROFILE)
   ai_chat::OpenBrowserWindowForAIChatAgentProfile(*profile_);
 #endif
 }
@@ -772,7 +772,7 @@ void AIChatUIPageHandler::AssociateUrlContent(
   auto* service = AIChatServiceFactory::GetForBrowserContext(context);
   auto content = std::make_unique<ai_chat::AssociatedURLContent>(
       url, base::UTF8ToUTF16(title), context,
-      base::BindOnce(&brave::AttachPrivacySensitiveTabHelpers));
+      base::BindOnce(&crux::AttachPrivacySensitiveTabHelpers));
   service->AssociateOwnedContent(std::move(content), conversation_uuid);
 }
 
@@ -813,7 +813,7 @@ void AIChatUIPageHandler::NewConversation(
       base::FeatureList::IsEnabled(features::kAIChatWorkspaceTools)) {
     if (auto workspace = WorkspaceAssociatedContent::CreateFromUrl(
             *workspace_url, /*content_uuid=*/std::nullopt, profile_,
-            base::BindOnce(&brave::AttachPrivacySensitiveTabHelpers))) {
+            base::BindOnce(&crux::AttachPrivacySensitiveTabHelpers))) {
       conversation->associated_content_manager()->AddOwnedContent(
           std::move(workspace));
     }

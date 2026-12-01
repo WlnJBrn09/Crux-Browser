@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/ai_chat_credential_manager.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_credential_manager.h"
 
 #include <compare>
 #include <optional>
@@ -20,8 +20,8 @@
 #include "base/time/time.h"
 #include "base/value_iterators.h"
 #include "base/values.h"
-#include "brave/brave_domains/service_domains.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
+#include "crux/crux_domains/service_domains.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
 #include "components/prefs/pref_service.h"
 #include "components/prefs/scoped_user_pref_update.h"
 #include "mojo/public/cpp/bindings/pending_remote.h"
@@ -71,7 +71,7 @@ void AIChatCredentialManager::GetPremiumStatus(
   bool credential_in_cache = false;
 
   const auto& cached_creds_dict =
-      prefs_service_->GetDict(prefs::kBraveChatPremiumCredentialCache);
+      prefs_service_->GetDict(prefs::kCruxChatPremiumCredentialCache);
   for (const auto [credential, expires_at_value] : cached_creds_dict) {
     std::optional<base::Time> expires_at = base::ValueToTime(expires_at_value);
     if (!expires_at) {
@@ -84,8 +84,8 @@ void AIChatCredentialManager::GetPremiumStatus(
     }
   }
 
-  const std::string leo_sku_domain = brave_domains::GetServicesDomain(
-      kLeoSkuHostnamePart, brave_domains::ServicesEnvironment::STAGING);
+  const std::string leo_sku_domain = crux_domains::GetServicesDomain(
+      kLeoSkuHostnamePart, crux_domains::ServicesEnvironment::STAGING);
 
   // Check the CredentialSummary to get the number of remaining credentials
   // and time when next batch is active.
@@ -209,8 +209,8 @@ void AIChatCredentialManager::OnGetPremiumStatus(mojom::PremiumStatus status,
     CompleteFetchPremiumCredential(std::nullopt);
     return;
   }
-  const std::string leo_sku_domain = brave_domains::GetServicesDomain(
-      kLeoSkuHostnamePart, brave_domains::ServicesEnvironment::STAGING);
+  const std::string leo_sku_domain = crux_domains::GetServicesDomain(
+      kLeoSkuHostnamePart, crux_domains::ServicesEnvironment::STAGING);
 
   if (!EnsureMojoConnected()) {
     CompleteFetchPremiumCredential(std::nullopt);
@@ -274,7 +274,7 @@ void AIChatCredentialManager::ProcessNextFetchPremiumCredential() {
   // there is more than one valid credential, use the one that is expiring
   // soonest. Also, remove any expired credentials as we go.
   ScopedDictPrefUpdate update(prefs_service_,
-                              prefs::kBraveChatPremiumCredentialCache);
+                              prefs::kCruxChatPremiumCredentialCache);
   base::DictValue& dict = update.Get();
   base::Time now = base::Time::Now();
   CredentialCacheEntry valid_credential;
@@ -343,7 +343,7 @@ void AIChatCredentialManager::CompleteFetchPremiumCredential(
 void AIChatCredentialManager::PutCredentialInCache(
     CredentialCacheEntry credential) {
   ScopedDictPrefUpdate update(prefs_service_,
-                              prefs::kBraveChatPremiumCredentialCache);
+                              prefs::kCruxChatPremiumCredentialCache);
   base::DictValue& dict = update.Get();
   dict.Set(credential.credential, base::TimeToValue(credential.expires_at));
 }
@@ -360,8 +360,8 @@ void AIChatCredentialManager::CreateOrderFromReceipt(
                                      "EnsureMojoConnected Failed"));
     return;
   }
-  const std::string leo_sku_domain = brave_domains::GetServicesDomain(
-      kLeoSkuHostnamePart, brave_domains::ServicesEnvironment::STAGING);
+  const std::string leo_sku_domain = crux_domains::GetServicesDomain(
+      kLeoSkuHostnamePart, crux_domains::ServicesEnvironment::STAGING);
 
   base::DictValue request;
   request.Set("type", "android");
@@ -387,8 +387,8 @@ void AIChatCredentialManager::FetchOrderCredentials(
     return;
   }
 
-  const std::string leo_sku_domain = brave_domains::GetServicesDomain(
-      kLeoSkuHostnamePart, brave_domains::ServicesEnvironment::STAGING);
+  const std::string leo_sku_domain = crux_domains::GetServicesDomain(
+      kLeoSkuHostnamePart, crux_domains::ServicesEnvironment::STAGING);
 
   skus_service_->FetchOrderCredentials(leo_sku_domain, order_id,
                                        std::move(callback));
@@ -404,8 +404,8 @@ void AIChatCredentialManager::RefreshOrder(
     return;
   }
 
-  const std::string leo_sku_domain = brave_domains::GetServicesDomain(
-      kLeoSkuHostnamePart, brave_domains::ServicesEnvironment::STAGING);
+  const std::string leo_sku_domain = crux_domains::GetServicesDomain(
+      kLeoSkuHostnamePart, crux_domains::ServicesEnvironment::STAGING);
 
   skus_service_->RefreshOrder(leo_sku_domain, order_id, std::move(callback));
 }

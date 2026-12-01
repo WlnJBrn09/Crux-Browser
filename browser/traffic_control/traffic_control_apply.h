@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_TRAFFIC_CONTROL_TRAFFIC_CONTROL_APPLY_H_
-#define BRAVE_BROWSER_TRAFFIC_CONTROL_TRAFFIC_CONTROL_APPLY_H_
+#ifndef CRUX_BROWSER_TRAFFIC_CONTROL_TRAFFIC_CONTROL_APPLY_H_
+#define CRUX_BROWSER_TRAFFIC_CONTROL_TRAFFIC_CONTROL_APPLY_H_
 
 #include <optional>
 
 #include "base/memory/raw_ptr.h"
 #include "base/memory/weak_ptr.h"
-#include "brave/components/containers/core/mojom/containers.mojom.h"
-#include "brave/components/traffic_control/core/mojom/traffic_control.mojom.h"
+#include "crux/components/containers/core/mojom/containers.mojom.h"
+#include "crux/components/traffic_control/core/mojom/traffic_control.mojom.h"
 #include "components/tabs/public/tab_interface.h"
 #include "content/public/browser/web_contents.h"
 #include "ui/base/page_transition_types.h"
@@ -79,4 +79,4 @@ class TrafficControlApplier {
 
 }  // namespace traffic_control
 
-#endif  // BRAVE_BROWSER_TRAFFIC_CONTROL_TRAFFIC_CONTROL_APPLY_H_
+#endif  // CRUX_BROWSER_TRAFFIC_CONTROL_TRAFFIC_CONTROL_APPLY_H_

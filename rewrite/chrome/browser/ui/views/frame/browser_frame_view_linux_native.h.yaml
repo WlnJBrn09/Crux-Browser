@@ -5,10 +5,10 @@
 
 # Note: MaybeUpdateCachedFrameButtonImages is already declared `virtual`
 # upstream, so no make_virtual substitution is needed — only the friend
-# declaration so BraveBrowserFrameViewLinuxNative can reach private members
+# declaration so CruxBrowserFrameViewLinuxNative can reach private members
 # (nav_button_provider_, cache_).
 substitutions:
-  - description: 'Friend BraveBrowserFrameViewLinuxNative'
+  - description: 'Friend CruxBrowserFrameViewLinuxNative'
     add_friend:
       class_name: BrowserFrameViewLinuxNative
-      friend_type: class BraveBrowserFrameViewLinuxNative
+      friend_type: class CruxBrowserFrameViewLinuxNative

@@ -7,25 +7,25 @@ substitutions:
   - description: |-
       Make NotifyImportEnded overridable.
 
-      BraveExternalProcessImporterHost overrides NotifyImportEnded() to run
-      Brave-specific bookkeeping when an import finishes.
+      CruxExternalProcessImporterHost overrides NotifyImportEnded() to run
+      Crux-specific bookkeeping when an import finishes.
     make_virtual:
       class_name: ExternalProcessImporterHost
       method_name: NotifyImportEnded
 
   - description: |-
-      Befriend BraveExternalProcessImporterHost.
+      Befriend CruxExternalProcessImporterHost.
 
-      The Brave subclass drives the import through the base's private members,
+      The Crux subclass drives the import through the base's private members,
       so it needs friend access to them.
     add_friend:
       class_name: ExternalProcessImporterHost
-      friend_type: class BraveExternalProcessImporterHost
+      friend_type: class CruxExternalProcessImporterHost
 
   - description: |-
       Add a parent-view accessor to the public interface.
 
-      Brave shows the importer lock dialog from a NativeView context, so the
+      Crux shows the importer lock dialog from a NativeView context, so the
       host must carry a NativeView parent to hand to ShowImportLockDialog.
     add_to_public:
       class_name: ExternalProcessImporterHost

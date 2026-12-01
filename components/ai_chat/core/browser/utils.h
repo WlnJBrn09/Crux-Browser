@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_UTILS_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_UTILS_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_UTILS_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_UTILS_H_
 
 #include <optional>
 #include <string>
@@ -12,12 +12,12 @@
 
 #include "base/containers/flat_map.h"
 #include "base/functional/callback_forward.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_credential_manager.h"
-#include "brave/components/ai_chat/core/browser/conversation_handler.h"
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom-forward.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom-forward.h"
-#include "brave/components/text_recognition/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_credential_manager.h"
+#include "crux/components/ai_chat/core/browser/conversation_handler.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom-forward.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom-forward.h"
+#include "crux/components/text_recognition/common/buildflags/buildflags.h"
 #include "third_party/skia/include/core/SkBitmap.h"
 #include "url/gurl.h"
 
@@ -34,10 +34,10 @@ bool IsAIChatEnabled(PrefService* prefs);
 bool HasUserOptedIn(PrefService* prefs);
 void SetUserOptedIn(PrefService* prefs, bool opted_in);
 
-bool IsBraveSearchSERP(const GURL& url);
+bool IsCruxSearchSERP(const GURL& url);
 
-// Check if tool_name is a Brave server-side search tool
-bool IsBraveSearchTool(std::string_view tool_name);
+// Check if tool_name is a Crux server-side search tool
+bool IsCruxSearchTool(std::string_view tool_name);
 
 bool IsPremiumStatus(mojom::PremiumStatus status);
 
@@ -53,11 +53,11 @@ EngineConsumer::GenerationDataCallback BindParseRewriteReceivedData(
 
 GURL GetEndpointUrl(bool premium, const std::string& path);
 
-// Builds the standard Brave AI Chat relay request headers: the Leo premium SKU
+// Builds the standard Crux AI Chat relay request headers: the Leo premium SKU
 // Cookie header (when |credential| is provided) and the x-brave-key header.
-base::flat_map<std::string, std::string> GetBraveHeaders(
+base::flat_map<std::string, std::string> GetCruxHeaders(
     std::optional<CredentialCacheEntry> credential);
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_UTILS_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_UTILS_H_

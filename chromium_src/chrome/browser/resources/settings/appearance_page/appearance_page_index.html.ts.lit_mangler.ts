@@ -5,7 +5,7 @@
 
 import { mangle } from 'lit_mangler'
 
-// Append Brave's Tabs and Sidebar sections as additional views in the same
+// Append Crux's Tabs and Sidebar sections as additional views in the same
 // <cr-view-manager>, shown alongside the Appearance view (see
 // currentRouteChanged in the companion appearance_page_index.ts override).
 mangle((root) => {
@@ -16,8 +16,8 @@ mangle((root) => {
   }
   viewManager.insertAdjacentHTML(
     'beforeend',
-    `<settings-brave-appearance-tabs id="tabs" slot="view">
-     </settings-brave-appearance-tabs>
-     <settings-brave-appearance-sidebar id="sidebar" slot="view">
-     </settings-brave-appearance-sidebar>`)
+    `<settings-crux-appearance-tabs id="tabs" slot="view">
+     </settings-crux-appearance-tabs>
+     <settings-crux-appearance-sidebar id="sidebar" slot="view">
+     </settings-crux-appearance-sidebar>`)
 })

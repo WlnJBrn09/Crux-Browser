@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ntp_background_images/browser/sponsored_content/ntp_sponsored_content_source_util.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/ntp_sponsored_content_source_util.h"
 
 #include <vector>
 
 #include "base/files/file_path.h"
-#include "brave/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/ntp_sponsored_content_data.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/ntp_sponsored_content_data.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
 namespace ntp_background_images {

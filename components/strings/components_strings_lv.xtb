@@ -30,7 +30,7 @@
 <translation id="1056898198331236512">Brīdinājums</translation>
 <translation id="4124349090193336303"><ph name="PLAY_CHROME_DINO_GAME_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Lai spēlētu dinozaura skriešanas spēli pārlūkā Crux, nospiediet tabulēšanas taustiņu un pēc tam — taustiņu Enter.</translation>
 <translation id="1060320201901229167">Aploksne Kaku 5</translation>
-<translation id="1060985736456216896">Brave Pay, Zip logotips</translation>
+<translation id="1060985736456216896">Crux Pay, Zip logotips</translation>
 <translation id="1062407476771304334">Aizstāt</translation>
 <translation id="1063822554756965137">Faili ir sekmīgi dzēsti</translation>
 <translation id="1064054731605354900">A3x5</translation>
@@ -83,7 +83,7 @@
 <translation id="1143142264369994168">Sertifikāta parakstītājs</translation>
 <translation id="1149617035358809955">verificēt jūsu identitāti, lai varētu ievadīt jūsu maksājumu informāciju</translation>
 <translation id="1150979032973867961">Šis serveris nevarēja pierādīt, ka šī ir vietne <ph name="DOMAIN"/>; tās drošības sertifikāts netiek uzskatīts par uzticamu jūsu datora operētājsistēmā. Iespējams, tas ir nepareizas konfigurācijas dēļ vai arī kāds ir ļaunprātīgi izmantojis jūsu savienojumu.</translation>
-<translation id="1151858212483238980">Varat automātiski aizpildīt kartes, kas ir saglabātas lietotnē Brave maks.</translation>
+<translation id="1151858212483238980">Varat automātiski aizpildīt kartes, kas ir saglabātas lietotnē Crux maks.</translation>
 <translation id="1151972924205500581">Nepieciešama parole</translation>
 <translation id="1156303062776767266">Jūs skatāt vietēju vai kopīgotu failu</translation>
 <translation id="1158211211994409885"><ph name="HOST_NAME"/> negaidīti pārtrauca savienojumu.</translation>
@@ -120,7 +120,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="1201402288615127009">Tālāk</translation>
 <translation id="1201895884277373915">Vairāk no šīs vietnes</translation>
 <translation id="1204184165594298176">{0,plural, =1{Faila kopēšana ir bloķēta}zero{<ph name="FILE_COUNT"/> failu kopēšana ir bloķēta}one{<ph name="FILE_COUNT"/> faila kopēšana ir bloķēta}other{<ph name="FILE_COUNT"/> failu kopēšana ir bloķēta}}</translation>
-<translation id="1205344127823614428">Varat automātiski aizpildīt kartes, kas ir saglabātas lietotnē Brave maks.</translation>
+<translation id="1205344127823614428">Varat automātiski aizpildīt kartes, kas ir saglabātas lietotnē Crux maks.</translation>
 <translation id="1206967143813997005">Sākotnējais paraksts nav derīgs</translation>
 <translation id="1209206284964581585">Pagaidām slēpt</translation>
 <translation id="121201262018556460">Jūs centāties sasniegt <ph name="DOMAIN"/>, bet servera uzrādītais sertifikāts satur vāju atslēgu. Iespējams, uzbrucējs ir uzlauzis privāto atslēgu un serveris var nebūt tas, ko centāties sasniegt (iespējams, jūs sazināties ar uzbrucēju).</translation>
@@ -193,7 +193,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="1323433172918577554">Rādīt vairāk</translation>
 <translation id="1326962902431997202">Pārsvītrojums</translation>
 <translation id="1330449323196174374">Abpusējs locījums pa kreisi</translation>
-<translation id="1330952240988133220">Kompensācijas numura droša saglabāšana Brave makā</translation>
+<translation id="1330952240988133220">Kompensācijas numura droša saglabāšana Crux makā</translation>
 <translation id="133173645041092770">Aizvērt vietni</translation>
 <translation id="7490780823719296122">Spēlēt Crux dinozaura spēli</translation>
 <translation id="1333989956347591814">Iespējams, jūsu darbības <ph name="BEGIN_EMPHASIS"/>joprojām būs redzamas<ph name="END_EMPHASIS"/>:
@@ -234,7 +234,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="1392813880755413602">OpenDocument prezentācija</translation>
 <translation id="139305205187523129"><ph name="HOST_NAME"/> nenosūtīja nekādus datus.</translation>
 <translation id="3712921739204033421">Vietnē, kuru mēģinājāt apmeklēt, uzbrucēji var jūs maldināt, lai pamudinātu instalēt programmatūru vai atklāt kādu informāciju, piemēram, jūsu paroles, tālruņa numuru vai kredītkaršu numurus. Crux stingri iesaka doties atpakaļ. <ph name="BEGIN_LEARN_MORE_LINK"/>Uzziniet vairāk par šo brīdinājumu.<ph name="END_LEARN_MORE_LINK"/></translation>
-<translation id="1397342126322860141">ID kartes droša pievienošana lietotnei Brave maks</translation>
+<translation id="1397342126322860141">ID kartes droša pievienošana lietotnei Crux maks</translation>
 <translation id="1398743098754840707">Šeit pievienotās vietnes netiks izmantotas atbilžu sniegšanai, pat ja cilne būs atvērta. Ja pavedienā pašlaik tiek izmantota jūsu pievienotā vietne, var paiet līdz 30 minūtēm, līdz pavedienā vairs netiks izmantota atsauce uz šo vietni.</translation>
 <translation id="1403359480263156644">Kartes īpašnieka vārds ir atjaunināts</translation>
 <translation id="1405567553485452995">Gaiši zaļa</translation>
@@ -248,7 +248,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="1410306713026702438"><ph name="SUGGESTION_TITLE"/>, <ph name="SUGGESTION_DESCRIPTION"/>. <ph name="SUGGESTION_TYPE"/>. Pozīcija grupā “<ph name="GROUP_HEADER"/>” ir <ph name="MATCH_POSITION"/>. no <ph name="NUM_MATCHES_IN_GROUP"/>.</translation>
 <translation id="5565716707643679513">Citiem lietotājiem, kuri izmanto šo ierīci, netiks rādītas jūsu darbības, tādējādi varat veikt pārlūkošanu ar augstāku privātuma līmeni. Tas nemainīs to, kā tiek vākti dati jūsu apmeklētajās vietnēs un to izmantotajos pakalpojumos, tostarp Crux. Tiks saglabātas lejupielādes, grāmatzīmes un lasīšanas saraksta vienumi.</translation>
 <translation id="1410941016594047814">Aploksne Invite</translation>
-<translation id="1413235258620101697">Šīs kartes CVC tiks šifrēts un saglabāts lietotnē Brave maks ātrākiem norēķiniem.</translation>
+<translation id="1413235258620101697">Šīs kartes CVC tiks šifrēts un saglabāts lietotnē Crux maks ātrākiem norēķiniem.</translation>
 <translation id="1413809658975081374">Konfidencialitātes kļūda</translation>
 <translation id="6006692928813519684">Pārlūka Crux poga “Pārvaldīt lejupielādes”. Aktivizējiet, lai pārvaldītu pārlūkā Crux lejupielādētos failus.</translation>
 <translation id="8391202476140680728">Šim maksājumam var tikt izmantots jūsu saglabātais automātiskā maksājuma veids. Lai pārlūkā Crux izslēgtu e-makus, pārejiet uz <ph name="BEGIN_LINK1"/>maksājumu iestatījumiem<ph name="END_LINK1"/>.</translation>
@@ -259,7 +259,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="1422930527989633628">Var pieprasīt atļauju noteikt tuvumā esošas Bluetooth ierīces</translation>
 <translation id="142559998533702194">Augšupielāde nesekmīga</translation>
 <translation id="1426410128494586442">Jā</translation>
-<translation id="1899961398372446111">Brave mēģina parādīt sensitīvu informāciju</translation>
+<translation id="1899961398372446111">Crux mēģina parādīt sensitīvu informāciju</translation>
 <translation id="1428146450423315676">7. izvades vieta</translation>
 <translation id="142858679511221695">Mākoņa lietotājs</translation>
 <translation id="1429080515485835353">Pašlīmējoša plēve</translation>
@@ -275,7 +275,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="1445896388055045436">Norēķināšanās laikā rādīt pieejamās kartes priekšrocības un atlīdzības. Ir spēkā kartes izsniedzēja noteikumi.</translation>
 <translation id="1447067628680007684">(x86_64)</translation>
 <translation id="1448166547804028941">Atslēgas “<ph name="DATA_CONTROLS_FIRST_KEY_SET"/>” nevar iestatīt tajā pašā vārdnīcā, kurā ir atslēgas “<ph name="DATA_CONTROLS_SECOND_KEY_SET"/>”.</translation>
-<translation id="1449251255954293933">Kompensācijas numura saglabāšana lietotnē Brave maks</translation>
+<translation id="1449251255954293933">Kompensācijas numura saglabāšana lietotnē Crux maks</translation>
 <translation id="1455413310270022028">Dzēšgumija</translation>
 <translation id="1456749217800922313">Verifikācijas kods</translation>
 <translation id="1457992721081300557">{NUM_REVIEWS,plural, =0{Skatīt 0 atsauksmes}=1{Skatīt 1 atsauksmi}zero{Skatīt visas atsauksmes (#)}one{Skatīt visas atsauksmes (#)}other{Skatīt visas atsauksmes (#)}}</translation>
@@ -367,7 +367,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="1611854593425834707">Aizvērt apraidei pieejamo ierīču sarakstu</translation>
 <translation id="1615178538289490617">Atsaukt vietnes <ph name="PORT_NAME"/> piekļuves atļauju</translation>
 <translation id="1615402009686901181">Ja ekrānā ir redzams konfidenciāls saturs, administratora politika atspējo ekrāna uzņemšanu</translation>
-<translation id="5716510827141729993">Jautāt Brave meklēšanai par šo lapu</translation>
+<translation id="3898332460588192060">Jautāt Crux meklēšanai par šo lapu</translation>
 <translation id="1619007254056372606">Pārvaldīt vietņu datus ierīcē</translation>
 <translation id="1619648179761984213"><ph name="USER_DISPLAY_NAME"/> noņēma cilni</translation>
 <translation id="1620510694547887537">Kamera</translation>
@@ -440,7 +440,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="173080396488393970">Šis kartes veids netiek atbalstīts</translation>
 <translation id="1731563515262205847">ML-DSA-65</translation>
 <translation id="1732445923934584865">Jautāt klātienē</translation>
-<translation id="1732796940245838248">Kompensācijas numura atjaunināšana lietotnē Brave maks</translation>
+<translation id="1732796940245838248">Kompensācijas numura atjaunināšana lietotnē Crux maks</translation>
 <translation id="1733064249834771892">fonti</translation>
 <translation id="1733762317901693627">Dažkārt uzbrucēji apdraud pat vietnes, kuras parasti ir drošas. Apmeklējiet <ph name="BEGIN_LINK"/>šo nedrošo vietni<ph name="END_LINK"/> tikai tad, ja esat pārliecināts, ka izprotat riskus.</translation>
 <translation id="1734864079702812349">Amex</translation>
@@ -467,7 +467,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="1778646502362731194">JIS B0</translation>
 <translation id="1784449499499574899">Saīsini manu e-pasta ziņojumu</translation>
 <translation id="1785118555253503473">Vai instalēt tīmekļa lietotnes?</translation>
-<translation id="1791044335740781449">Notiek faila augšupielāde Brave diskā…</translation>
+<translation id="1791044335740781449">Notiek faila augšupielāde Crux diskā…</translation>
 <translation id="7671616446794359218"><ph name="MANAGE_GOOGLE_ACCOUNT_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Lai pārvaldītu savu informāciju, konfidencialitāti un drošību savā Crux kontā, nospiediet tabulēšanas taustiņu un pēc tam — taustiņu Enter.</translation>
 <translation id="1793631236004319016">Pēdējoreiz lietota pirms: <ph name="NUM_HOURS_MINUTES_SECONDS"/></translation>
 <translation id="1798447301915465742"><ph name="MULTIPLE_ACTIONS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, ir pieejamas vairākas darbības. Lai pēc kārtas pārietu starp šīm darbībām, nospiediet tabulēšanas taustiņu.</translation>
@@ -483,12 +483,12 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="180757923930449935">(64 biti, emulēts)</translation>
 <translation id="180991881384371158">CVC kods ir norādīts kartes aizmugurē. Tie ir pēdējie trīs cipari paraksta lodziņa augšējā labajā stūrī.</translation>
 <translation id="1810391395243432441">Aizsargājiet paroles, izmantojot ekrāna bloķēšanu</translation>
-<translation id="7568195494933907255">Maksājiet ērtāk, izmantojot saglabāto karti. Kartes informācija tiek saglabāta pārlūkā Brave jūsu ierīcē.</translation>
+<translation id="7568195494933907255">Maksājiet ērtāk, izmantojot saglabāto karti. Kartes informācija tiek saglabāta pārlūkā Crux jūsu ierīcē.</translation>
 <translation id="1812527064848182527">ainava</translation>
 <translation id="18139523105317219">EDI puses nosaukums</translation>
 <translation id="1816436748874040213">Var pieprasīt atļaut ritināšanu un tālummaiņu kopīgotās cilnēs</translation>
 <translation id="1816707915923025275">Ievadiet “@history”, lai meklētu saturu savā pārlūkošanas vēsturē.</translation>
-<translation id="1816771466809215784">Lai norēķināšanās laikā kartes īpašnieka vārds tiktu aizpildīts automātiski, saglabājiet šīs kartes īpašnieka vārdu lietotnē Brave maks.</translation>
+<translation id="1816771466809215784">Lai norēķināšanās laikā kartes īpašnieka vārds tiktu aizpildīts automātiski, saglabājiet šīs kartes īpašnieka vārdu lietotnē Crux maks.</translation>
 <translation id="6170014364874548690">Loma: Crux padoms. Pieejamības iezīme: <ph name="CHROME_TIP"/></translation>
 <translation id="182139138257690338">automātiskās lejupielādes</translation>
 <translation id="1821930232296380041">Pieprasījums vai tā parametri nebija derīgi.</translation>
@@ -496,7 +496,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="1823768272150895732">Fonts</translation>
 <translation id="1824402189105105503">Astotais rullis</translation>
 <translation id="1826516787628120939">Pārbaude</translation>
-<translation id="1829026591231985685">informācijas saglabāšanu lietotnes Brave maks iestatījumos</translation>
+<translation id="1829026591231985685">informācijas saglabāšanu lietotnes Crux maks iestatījumos</translation>
 <translation id="1832474362231610822">Fotoattēls ir saglabāts pakalpojumā OneDrive</translation>
 <translation id="1832730227369924598">Darbvietas sinhronizācija</translation>
 <translation id="1837606605602726453">Riska novērtējums un kategorijas tiek ignorētas, jo administrators ir skaidri atļāvis vai bloķējis paplašinājumu.</translation>
@@ -534,7 +534,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="1902576642799138955">Derīguma laiks</translation>
 <translation id="1908217026282415406">Kameras izmantošana un kustināšana</translation>
 <translation id="1908690643053136980">Jūsu administrators neļauj šajā vietnē izmantot atļauju “<ph name="PERMISSION"/>”.</translation>
-<translation id="1912750443952232242">Identifikācijas kartes saglabāšana lietotnē Brave maks</translation>
+<translation id="1912750443952232242">Identifikācijas kartes saglabāšana lietotnē Crux maks</translation>
 <translation id="1913037223029790376">Izmantojiet šīs virtuālās kartes CVC</translation>
 <translation id="191374271204266022">Kopēt kā JSON failu</translation>
 <translation id="1914326953223720820">Pakalpojums failu izgūšanai no arhīva</translation>
@@ -576,7 +576,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="1978555033938440688">Aparātprogrammatūras versija</translation>
 <translation id="1979156660928743046">Multivides informācija</translation>
 <translation id="1980625250417123895">Piedalies prāta vētrā kopā ar mani</translation>
-<translation id="8152900367508796729">Jūsu meklēšanas vaicājumi, precīzākās atbilstības un to lapu saturs tiek nosūtīts Brave serveriem. Pārskatītāji to neizmantos, lai uzlabotu MI. Jūsu organizācija var jebkurā laikā mainīt šos iestatījumus.</translation>
+<translation id="8152900367508796729">Jūsu meklēšanas vaicājumi, precīzākās atbilstības un to lapu saturs tiek nosūtīts Crux serveriem. Pārskatītāji to neizmantos, lai uzlabotu MI. Jūsu organizācija var jebkurā laikā mainīt šos iestatījumus.</translation>
 <translation id="1988881251331415125">Ja nav pareizrakstības kļūdu, <ph name="BEGIN_LINK"/>mēģiniet palaist savienojamības diagnostiku<ph name="END_LINK"/>.</translation>
 <translation id="1991370806334788445">Atļaujiet izmantot trešo pušu sīkfailus. Tas nozīmē, ka pārlūkošanas aizsardzības līmenis būs zemāks, taču pastāv lielāka iespēja, ka vietnes funkcijas darbosies, kā paredzēts.</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -659,7 +659,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="6784184792058110227">Ignorēta, jo pārlūka Crux mākoņa pārvaldība ir atspējota.</translation>
 <translation id="2122214041802369259">Cena ir augsta</translation>
 <translation id="2122719317867821810">Šī politika darbojas, kā paredzēts, taču citur ir iestatīta konfliktējoša vērtība, kas tiek ignorēta šīs politikas dēļ.</translation>
-<translation id="2124081665399116863">Transportlīdzekļa informācijas atjaunināšana lietotnē Brave maks</translation>
+<translation id="2124081665399116863">Transportlīdzekļa informācijas atjaunināšana lietotnē Crux maks</translation>
 <translation id="2126374524350484896">PDF izveides rīks:</translation>
 <translation id="2127090458081644412">Parole ir saglabāta šajā ierīcē</translation>
 <translation id="2127747486437921899">Slīpraksts</translation>
@@ -788,13 +788,13 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="2310789833878085574">Saglabāt un automātiski aizpildīt</translation>
 <translation id="2316087952091171402">Mazāk nekā <ph name="UPPER_ESTIMATE"/>. Dažas vietnes nākamā apmeklējuma laikā, iespējams, tiks ielādētas lēnāk.</translation>
 <translation id="2316090909467242775">Izmēģiniet šo atkopšanas paroli</translation>
-<translation id="2316159751672436664">Personalizēt pieejamības rīkus Brave OS iestatījumos</translation>
+<translation id="2316159751672436664">Personalizēt pieejamības rīkus Crux OS iestatījumos</translation>
 <translation id="2317259163369394535">Vietnē <ph name="DOMAIN"/> ir jāievada lietotājvārds un parole.</translation>
 <translation id="2318594867107319532">Pēdējais politikas laikspiedols:</translation>
 <translation id="2321291402658100099">Pārvaldīt informāciju</translation>
 <translation id="2322254345061973671">{COUNT,plural, =1{vienā logā}zero{# logos}one{# logā}other{# logos}}</translation>
 <translation id="2325722389016720813">Lai skatītu automātiskās aizpildīšanas iespējas, nospiediet augšupvērsto vai lejupvērsto bultiņu. Rakstiet, lai izmantotu automātisko pabeigšanu.</translation>
-<translation id="2326283484705860548">Tagad varat automātiski aizpildīt vairāk informācijas no lietotnes Brave maks</translation>
+<translation id="2326283484705860548">Tagad varat automātiski aizpildīt vairāk informācijas no lietotnes Crux maks</translation>
 <translation id="2326747055382936979">Pārvaldīt uzlaboto automātisko aizpildi</translation>
 <translation id="2328651992442742497">Atļauja piešķirta (noklusējums)</translation>
 <translation id="2330137317877982892"><ph name="CREDIT_CARD"/>, derīguma termiņš: <ph name="EXPIRATION_DATE_ABBR"/></translation>
@@ -802,7 +802,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="2334327033751265975">Jūsu kopīgotās ciļņu grupas atkal ir pieejamas.</translation>
 <translation id="2337852623177822836">Iestatījumu kontrolē jūsu administrators</translation>
 <translation id="2340263603246777781"><ph name="ORIGIN"/> vēlas savienot pārī</translation>
-<translation id="2344529975040861103">Varat automātiski aizpildīt šīs kartes informāciju, jo jūsu konts ir saistīts ar Brave Pay.</translation>
+<translation id="2344529975040861103">Varat automātiski aizpildīt šīs kartes informāciju, jo jūsu konts ir saistīts ar Crux Pay.</translation>
 <translation id="2346319942568447007">Kopētais attēls</translation>
 <translation id="2347764072711098973">Maksājiet pa daļām, izmantojot Affirm, Zip vai Klarna</translation>
 <translation id="2348509731468399833">Cenu izsekošana ir apturēta.</translation>
@@ -840,7 +840,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="2396249848217231973">&amp;Atsaukt dzēšanu</translation>
 <translation id="7120899293711323815">Šis IBAN ir saglabāts jūsu Crux kontā, tādējādi varat to izmantot Crux pakalpojumos.</translation>
 <translation id="2400263725572336749">Pases pievienošana</translation>
-<translation id="2400271059665846158">Pārvaldiet lojalitātes kartes lietotnē Brave maks</translation>
+<translation id="2400271059665846158">Pārvaldiet lojalitātes kartes lietotnē Crux maks</translation>
 <translation id="2400600116338235695">Var pieprasīt atļauju veidot savienojumu ar seriālajiem portiem</translation>
 <translation id="2403474027143565107">Precīza</translation>
 <translation id="240450251994300576">Galvenes sekundārais logotips</translation>
@@ -857,7 +857,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="2438874542388153331">Četri caurumi labajā pusē</translation>
 <translation id="2442033148418774391">Paziņojums par viedāku automātisko aizpildi, saglabājot jūsu datu konfidencialitāti, ir aizvērts</translation>
 <translation id="2448295565072560657">Perifērijas ierīces, kas ir pievienotas šai ierīcei, kamēr esat pieteicies</translation>
-<translation id="2450019289047528273">Maksājumu veidi un cita informācija no lietotnes Brave maks</translation>
+<translation id="2450019289047528273">Maksājumu veidi un cita informācija no lietotnes Crux maks</translation>
 <translation id="2451201933352935301">Vietne <ph name="URL"/> pieprasa atļauju pārvaldīt logus visos jūsu displejos</translation>
 <translation id="2451607499823206582">Izsekošana</translation>
 <translation id="2452837234288608067">Pieprasījumu nevarēja izpildīt. Mēģiniet vēlreiz.</translation>
@@ -876,7 +876,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="2469153820345007638">Secība: no 1 līdz N</translation>
 <translation id="24699311393038040">Papīrs (pārklāts)</translation>
 <translation id="2471632709106952369">Salīdzinājuma tabulas</translation>
-<translation id="2472396075297339227">Zināmā ceļotāja numura saglabāšana Brave makā</translation>
+<translation id="2472396075297339227">Zināmā ceļotāja numura saglabāšana Crux makā</translation>
 <translation id="4571781197780226095">Citi Crux dati</translation>
 <translation id="247903268499247848">Nav atļauts izmantot kustību un gaismas sensorus</translation>
 <translation id="2479148705183875116">Atvērt iestatījumus</translation>
@@ -900,10 +900,10 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="2505063700931618106">Kartes informācija ir saglabāta</translation>
 <translation id="2505268675989099013">Aizsargāt kontu</translation>
 <translation id="2508626115198287271"><ph name="BENEFIT_DESCRIPTION"/> (ir spēkā noteikumi)</translation>
-<translation id="251033673027346551">Pārejiet uz lietotni Brave maks, lai pārvaldītu <ph name="BEGIN_LINK"/>datu un konfidencialitātes preferences<ph name="END_LINK"/>.</translation>
+<translation id="251033673027346551">Pārejiet uz lietotni Crux maks, lai pārvaldītu <ph name="BEGIN_LINK"/>datu un konfidencialitātes preferences<ph name="END_LINK"/>.</translation>
 <translation id="2512101340618156538">Atļauja nav piešķirta (noklusējums)</translation>
 <translation id="4242019586733557890">Poga “Iestatīt Crux kā noklusējuma pārlūku”; nospiediet taustiņu Enter, lai iestatītu Crux kā sistēmas noklusējuma pārlūku iOS iestatījumos.</translation>
-<translation id="4720335700993112610">Jūsu Brave kontam var būt citu veidu pārlūkošanas vēstures dati vietnē <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, piemēram, automātiskās pārlūkošanas apmeklējumi sadaļā <ph name="BEGIN_LINK_GAA"/>Gemini Apps darbības<ph name="END_LINK_GAA"/>.</translation>
+<translation id="4720335700993112610">Jūsu Crux kontam var būt citu veidu pārlūkošanas vēstures dati vietnē <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, piemēram, automātiskās pārlūkošanas apmeklējumi sadaļā <ph name="BEGIN_LINK_GAA"/>Gemini Apps darbības<ph name="END_LINK_GAA"/>.</translation>
 <translation id="2515629240566999685">Pārbaudiet signālu savā apkaimē.</translation>
 <translation id="2518584823165598232">Šī karte nav pieejama. Lūdzu, sazinieties ar kartes izsniedzēju.</translation>
 <translation id="2521385132275182522">Skavojums apakšējā labajā malā</translation>
@@ -971,7 +971,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="2625385379895617796">Norādītais laiks ir pārāk tālu nākotnē</translation>
 <translation id="262745152991669301">Var pieprasīt atļauju veidot savienojumu ar USB ierīcēm</translation>
 <translation id="2627847595568876492">Iegūst tekstu no PDF faila...</translation>
-<translation id="6484547507342500969">Šis serveris nevarēja pierādīt, ka šī ir vietne <ph name="DOMAIN"/>, jo tajā tiek izmantots drošības sertifikāts, kas netiek uzskatīts par uzticamu pārlūkā Brave vai jūsu sistēmas konfigurācijā, lai šifrētu tīmekļa datplūsmu. Šī problēma var rasties nepareizas konfigurācijas dēļ vai tādēļ, ka kāds uzbrucējs ir pārtvēris jūsu savienojumu.</translation>
+<translation id="6484547507342500969">Šis serveris nevarēja pierādīt, ka šī ir vietne <ph name="DOMAIN"/>, jo tajā tiek izmantots drošības sertifikāts, kas netiek uzskatīts par uzticamu pārlūkā Crux vai jūsu sistēmas konfigurācijā, lai šifrētu tīmekļa datplūsmu. Šī problēma var rasties nepareizas konfigurācijas dēļ vai tādēļ, ka kāds uzbrucējs ir pārtvēris jūsu savienojumu.</translation>
 <translation id="2628224721443278970">Pierakstīties pakalpojumā Microsoft OneDrive</translation>
 <translation id="2631059741268498165">Jūsu administrators noteica šīs ierīces atrašanās vietu, kad tā bija atspējota. Tā ir atkārtoti iespējota un gatava lietošanai.</translation>
 <translation id="2634124572758952069">Nevarēja atrast vietnes <ph name="HOST_NAME"/> servera IP adresi.</translation>
@@ -979,7 +979,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="2638070510549214427">Atzīmēt kā drošu</translation>
 <translation id="2638567100095052009">Ievadiet @, lai meklētu vietnē <ph name="FEATURED_SEARCH_LIST"/></translation>
 <translation id="2639739919103226564">Statuss:</translation>
-<translation id="2644219706149911059">Notiek augšupielāde Brave diskā…</translation>
+<translation id="2644219706149911059">Notiek augšupielāde Crux diskā…</translation>
 <translation id="2645435784669275700">ChromeOS</translation>
 <translation id="2647086987482648627">Audums (pusglancēts)</translation>
 <translation id="264810637653812429">Netika atrasta neviena saderīga ierīce.</translation>
@@ -1026,7 +1026,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="271663710482723385">Nospiediet |<ph name="ACCELERATOR1"/>| + |<ph name="ACCELERATOR2"/>|, lai izietu no pilnekrāna režīma.</translation>
 <translation id="2717336592027046789">Rullis</translation>
 <translation id="2718207025093645426">Pārvaldītajam lietotājam vai ierīcei nav ielādēta neviena politika.</translation>
-<translation id="271850739643214113">Jūsu Pix konts ir sekmīgi saistīts ar lietotni Brave Pay</translation>
+<translation id="271850739643214113">Jūsu Pix konts ir sekmīgi saistīts ar lietotni Crux Pay</translation>
 <translation id="2719233594187778789">Ignorēts URL dublikāts: <ph name="URL_NAME"/></translation>
 <translation id="2721148159707890343">Pieprasījums bija veiksmīgs.</translation>
 <translation id="2723284907371508295">Poga “Vairāk ciļņu no citām ierīcēm”; nospiediet taustiņu Enter, lai skatītu vairāk ciļņu no citām ierīcēm</translation>
@@ -1041,7 +1041,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="2738771556149464852">Nevis pēc</translation>
 <translation id="2740531572673183784">Labi</translation>
 <translation id="2750602117850059078">{COUNT,plural, =0{Nav}=1{1 prasme}zero{# prasmes}one{# prasme}other{# prasmes}}</translation>
-<translation id="2757727729385895652">Notiek <ph name="COUNT"/> failu augšupielāde Brave diskā…</translation>
+<translation id="2757727729385895652">Notiek <ph name="COUNT"/> failu augšupielāde Crux diskā…</translation>
 <translation id="2759299890026163685">Pirms mēģināt vēlreiz, pārbaudiet, vai ir izveidots stabils interneta savienojums</translation>
 <translation id="2759825833388495838">ievadīt jūsu paroli lietotnē <ph name="APP_NAME"/></translation>
 <translation id="2760805590727089264">MM/GG</translation>
@@ -1051,7 +1051,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="277133753123645258">Nosūtīšanas veids</translation>
 <translation id="277499241957683684">Trūkst ierīces ieraksta.</translation>
 <translation id="2775884851269838147">Pirmā drukas lapa</translation>
-<translation id="2781692009645368755">Brave Pay</translation>
+<translation id="2781692009645368755">Crux Pay</translation>
 <translation id="2781799097551205934">Notiek sagatavošana norēķiniem</translation>
 <translation id="2784474685437057136">B5 Extra</translation>
 <translation id="2784949926578158345">Savienojums tika atiestatīts.</translation>
@@ -1177,7 +1177,7 @@ Pretējā gadījumā šī iespēja būtu liegta saskaņā ar jūsu konfidenciali
 <translation id="3030331669969285614">Šie karodziņi novērš vai atsauc traucējumus radošas izmaiņas, un tie būs pieejami tikai ierobežotu laiku.</translation>
 <translation id="1164711204843767765">Jūsu mājas adrese var palīdzēt jums paveikt vairāk dažādos Crux pakalpojumos, piemēram, iegūt atbilstošākus meklēšanas rezultātus un norādes pakalpojumā Crux Maps. Varat rediģēt vai dzēst adresi <ph name="BEGIN_LINK"/>savā Crux kontā <ph name="ACCOUNT"/><ph name="END_LINK"/>.</translation>
 <translation id="3033777742142108756">Pašlaik ir atļauts izmantot kustību un gaismas sensorus</translation>
-<translation id="853276203654056047">Crux meklēšana pārlūkā Crux</translation>
+<translation id="232214647395863915">Crux meklēšana pārlūkā Crux</translation>
 <translation id="3034526003882782781">Ritināšana un tālummaiņa ir atļauta</translation>
 <translation id="3037177537145227281">Notiek cenas izsekošana</translation>
 <translation id="3037605927509011580">Cilnes avārija.</translation>
@@ -1272,7 +1272,7 @@ Lai paslēptu vēlākas maksāšanas iespējas, pārejiet uz <ph name="BEGIN_LIN
 <translation id="3190736958609431397">Atcelt izsekošanu</translation>
 <translation id="3194737229810486521">Vietnē <ph name="URL"/> tiek pieprasīta atļauja pastāvīgi glabāt datus jūsu ierīcē.</translation>
 <translation id="3194765668709099364">Klarna</translation>
-<translation id="3194768112587954116">Autovadītāja apliecības pievienošana lietotnei Brave maks</translation>
+<translation id="3194768112587954116">Autovadītāja apliecības pievienošana lietotnei Crux maks</translation>
 <translation id="3195213714973468956"><ph name="PRINTER_NAME"/> serverī <ph name="SERVER_NAME"/></translation>
 <translation id="3196374699162453920">Rezervācijas kods</translation>
 <translation id="3196902089458890316">Vai vienmēr kopīgot atbilstošās cilnes, lai saņemtu labākas atbildes?</translation>
@@ -1308,7 +1308,7 @@ Lai paslēptu vēlākas maksāšanas iespējas, pārejiet uz <ph name="BEGIN_LIN
 <translation id="323585066388831737">Sārta</translation>
 <translation id="3235902901585019063">Lokālie faili tiks izdzēsti šādā datumā: <ph name="DATE_TIME"/>. Noteikti saglabājiet visus svarīgos uzņēmuma vai personas datus ārēji.</translation>
 <translation id="3236212803136366317">Kartes priekšrocības</translation>
-<translation id="3237427677128462778">Nevarēja saglabāt lietotnē Brave maks.</translation>
+<translation id="3237427677128462778">Nevarēja saglabāt lietotnē Crux maks.</translation>
 <translation id="3240683217920639535"><ph name="MANAGE_CHROME_THEMES_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Lai pielāgotu pārlūka izskatu, nospiediet tabulēšanas taustiņu un pēc tam — taustiņu Enter.</translation>
 <translation id="3243131902823383230"><ph name="MANUFACTURER"/> klēpjdators</translation>
 <translation id="3243650379537999343">Zīmēt</translation>
@@ -1332,7 +1332,7 @@ Lai paslēptu vēlākas maksāšanas iespējas, pārejiet uz <ph name="BEGIN_LIN
 <translation id="6184039869475626441">Administrators var attālināti veikt izmaiņas jūsu profilā un pārlūkā, analizēt informāciju par pārlūku, izmantojot pārskatus, kā arī veikt citus nepieciešamos uzdevumus. Darbības šajā ierīcē var pārvaldīt arī ārpus pārlūka Crux. <ph name="BEGIN_LINK"/>Uzziniet vairāk<ph name="END_LINK"/>.</translation>
 <translation id="3273757719652748628">Uzvedne “Saglabāt IBAN” ir atvērta pilnā augstumā.</translation>
 <translation id="327455571215090823">Viedāka automātiskā aizpilde, saglabājot jūsu datu konfidencialitāti</translation>
-<translation id="3280440382387335343">Pases informācijas droša atjaunināšana Brave makā</translation>
+<translation id="3280440382387335343">Pases informācijas droša atjaunināšana Crux makā</translation>
 <translation id="3281350579597955952">{0,plural, =1{Administratora politika nosaka, ka nav ieteicams atvērt šo failu šeit: <ph name="DESTINATION_NAME"/>.}zero{Administratora politika nosaka, ka nav ieteicams atvērt šo failu šeit: <ph name="DESTINATION_NAME"/>.}one{Administratora politika nosaka, ka nav ieteicams atvērt šo failu šeit: <ph name="DESTINATION_NAME"/>.}other{Administratora politika nosaka, ka nav ieteicams atvērt šo failu šeit: <ph name="DESTINATION_NAME"/>.}}</translation>
 <translation id="3282085321714087552">Jūsu organizācija (<ph name="ENROLLMENT_DOMAIN"/>) ir nosūtījusi informāciju, piemēram, iestatījumus vai politikas, uz tālāk norādītajām vietnēm.</translation>
 <translation id="3286372614333682499">portrets</translation>
@@ -1383,7 +1383,7 @@ Lai paslēptu vēlākas maksāšanas iespējas, pārejiet uz <ph name="BEGIN_LIN
 <translation id="3380864720620200369">Klienta ID:</translation>
 <translation id="3383566085871012386">Pašreizējā prioritārā secība</translation>
 <translation id="3383713837163550889">Jūsu lokālie faili tiks dzēsti pēc vienas minūtes</translation>
-<translation id="33837817515081754">Zināmā ceļotāja numura pievienošana lietotnei Brave maks</translation>
+<translation id="33837817515081754">Zināmā ceļotāja numura pievienošana lietotnei Crux maks</translation>
 <translation id="3384522979010096022">Jūsu organizācija neatļauj skatīt šo vietni</translation>
 <translation id="3391030046425686457">Piegādes adrese</translation>
 <translation id="3391482648489541560">failu rediģēšana</translation>
@@ -1406,12 +1406,12 @@ Lai paslēptu vēlākas maksāšanas iespējas, pārejiet uz <ph name="BEGIN_LIN
 <translation id="3422472998109090673">Vietne <ph name="HOST_NAME"/> pašlaik nav sasniedzama.</translation>
 <translation id="3422794267539320056">Pieskarieties dinozauram vai nospiediet atstarpes taustiņu, lai spēlētu</translation>
 <translation id="3423742043356668186">Sistēmas noteikta</translation>
-<translation id="3426672782316020729">Pases informācijas atjaunināšana lietotnē Brave maks</translation>
+<translation id="3426672782316020729">Pases informācijas atjaunināšana lietotnē Crux maks</translation>
 <translation id="3427342743765426898">&amp;Labojuma atsaukuma atcelšana</translation>
 <translation id="3428151540071562330">Viens vai vairāki DnsOverHttpsTemplates servera veidņu identifikatori URI nav derīgi un netiks izmantoti.</translation>
 <translation id="3432601291244612633">Aizvērt lapu</translation>
 <translation id="8740622971871699419">Crux paroļu pārvaldniekam ir nepieciešama plašāka piekļuve</translation>
-<translation id="343474037147570563">Jūsu augšupielādētie vai pievienotie faili tiek nosūtīti uz Brave Cloud vai trešajām pusēm, lai veiktu analīzi. Piemēram, šie faili var tikt pārmeklēti, lai konstatētu, vai tajos ir sensitīvi dati vai ļaunprātīga programmatūra, un uzglabāti saskaņā ar uzņēmuma politikām, turklāt tie var būt redzami jūsu administratoram.</translation>
+<translation id="343474037147570563">Jūsu augšupielādētie vai pievienotie faili tiek nosūtīti uz Crux Cloud vai trešajām pusēm, lai veiktu analīzi. Piemēram, šie faili var tikt pārmeklēti, lai konstatētu, vai tajos ir sensitīvi dati vai ļaunprātīga programmatūra, un uzglabāti saskaņā ar uzņēmuma politikām, turklāt tie var būt redzami jūsu administratoram.</translation>
 <translation id="3435557549311968410">Vienlaidu (īsā mala)</translation>
 <translation id="3435738964857648380">Drošība</translation>
 <translation id="3436125638121079308">Vai automātiski kopīgot atbilstošās cilnes, lai šajā pavedienā saņemtu labākas atbildes?</translation>
@@ -1429,7 +1429,7 @@ Lai paslēptu vēlākas maksāšanas iespējas, pārejiet uz <ph name="BEGIN_LIN
 <translation id="3461824795358126837">Marķieris</translation>
 <translation id="3462200631372590220">Slēpt papildu informāciju</translation>
 <translation id="4022994569606205921"><ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/>; nospiediet taustiņu Enter; lai jautātu Crux par šo lapu</translation>
-<translation id="3465972433695735758">Šis PDF fails nav pieejams. Teksts iegūts. Pakalpojumu nodrošina Brave MI.</translation>
+<translation id="3465972433695735758">Šis PDF fails nav pieejams. Teksts iegūts. Pakalpojumu nodrošina Crux MI.</translation>
 <translation id="3468054117417088249"><ph name="TAB_SWITCH_SUFFIX"/>, šobrīd atvērta. Nospiediet tabulēšanas taustiņu, pēc tam — ievadīšanas taustiņu, lai atvērtu cilni.</translation>
 <translation id="3472469028191701821">Saite tiks atvērta jaunā cilnē</translation>
 <translation id="1580571216315407285">Crux poga “Pielāgot fontus”. Aktivizējiet, lai pārlūkā Crux pielāgotu fontu izmērus un burtveidolus.</translation>
@@ -1455,7 +1455,7 @@ Lai paslēptu vēlākas maksāšanas iespējas, pārejiet uz <ph name="BEGIN_LIN
 <translation id="3517264445792388751">Jūsu administrators atspējoja failu sistēmu.</translation>
 <translation id="3518941727116570328">Vairāku objektu apstrāde</translation>
 <translation id="3519670528214225835">Jautāt <ph name="KEYWORD_SUFFIX"/></translation>
-<translation id="3520762308733579540">Transportlīdzekļa pievienošana lietotnei Brave maks</translation>
+<translation id="3520762308733579540">Transportlīdzekļa pievienošana lietotnei Crux maks</translation>
 <translation id="3525130752944427905">10 x 14 collas</translation>
 <translation id="3525435918300186947">MIDI ierīču kontrolēšana un pārprogrammēšana?</translation>
 <translation id="3527624163937328588">Noņemt pielikumu</translation>
@@ -1481,7 +1481,7 @@ Lai paslēptu vēlākas maksāšanas iespējas, pārejiet uz <ph name="BEGIN_LIN
 <translation id="3549904448933807997">Informācija par pārlūkiem un profiliem (tostarp personīgajiem un darba profiliem)</translation>
 <translation id="3552155506104542239">Brīdinājums! Šī politika ir pretrunā ar politiku <ph name="POLICY_NAME"/> un neietekmēs Android lietotnes. Citos gadījumos šī politika darbojas, kā paredzēts.</translation>
 <translation id="3552297013052089404">Sans Serif fonts</translation>
-<translation id="3558335486599406178">IBAN ir saglabāts lietotnē Brave maks.</translation>
+<translation id="3558335486599406178">IBAN ir saglabāts lietotnē Crux maks.</translation>
 <translation id="3558573058928565255">diena</translation>
 <translation id="3559897352860026926">Lūdziet, lai administrators pārbauda konfigurācijas iestatījumus pakalpojumam <ph name="CLOUD_PROVIDER"/>.</translation>
 <translation id="3560824484345057728">Skatīt saistītās vietnes</translation>
@@ -1509,7 +1509,7 @@ Lai paslēptu vēlākas maksāšanas iespējas, pārejiet uz <ph name="BEGIN_LIN
 <translation id="3586931643579894722">Slēpt detaļas</translation>
 <translation id="3587725436724465984">Jūsu organizācija ir identificējusi vietni <ph name="BEGIN_BOLD"/><ph name="DOMAIN"/><ph name="END_BOLD"/> kā vietni, kurā, iespējams, tiek pārkāpta politika. <ph name="BEGIN_LEARN_MORE_LINK"/>Uzzināt vairāk par šo brīdinājumu<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="3587738293690942763">vidējais</translation>
-<translation id="3589519427766620380">Jautāt Brave Lens par šo lapu</translation>
+<translation id="3589519427766620380">Jautāt Crux Lens par šo lapu</translation>
 <translation id="3596918995172292499">Numura zīmes valsts</translation>
 <translation id="3600246354004376029"><ph name="TITLE"/>, <ph name="DOMAIN"/>, <ph name="TIME"/></translation>
 <translation id="4749638379274050980">Poga “Pārvaldīt Crux konfidencialitātes iestatījumus”. Aktivizējiet, lai atvērtu sava Crux konta konfidencialitātes iestatījumus.</translation>
@@ -1598,7 +1598,7 @@ Lai paslēptu vēlākas maksāšanas iespējas, pārejiet uz <ph name="BEGIN_LIN
 <translation id="3519972404343956940">Paroļu automātiskai aizpildei pārlūkā Crux vairs nebūs jāizmanto pirksta nospiedums.</translation>
 <translation id="3729811201279509483">Manuāla ciļņu pievienošana</translation>
 <translation id="3732370487905329239">Paredzētais piegādes datums</translation>
-<translation id="8656776619448807468">Pārlūkā Brave tiek mēģināts ievadīt jūsu sensitīvo informāciju lietotnē <ph name="APP_NAME"/>.</translation>
+<translation id="8656776619448807468">Pārlūkā Crux tiek mēģināts ievadīt jūsu sensitīvo informāciju lietotnē <ph name="APP_NAME"/>.</translation>
 <translation id="3738166223076830879">Jūsu pārlūku pārvalda administrators.</translation>
 <translation id="3739842843727261045">Nospiežot pogu “Patīk”, varat norādīt, ka jums patīk šie rezultāti.</translation>
 <translation id="3740447166056383374">Pirms kopēšanas jāveic pārskatīšana</translation>
@@ -1739,7 +1739,7 @@ Lai paslēptu vēlākas maksāšanas iespējas, pārejiet uz <ph name="BEGIN_LIN
 <translation id="3973234410852337861">Vietne <ph name="HOST_NAME"/> ir bloķēta</translation>
 <translation id="3984581365661308170">Aploksne 11</translation>
 <translation id="3985750352229496475">Pārvaldīt adreses…</translation>
-<translation id="3986557181852957825">Brave Pay, Klarna logotips</translation>
+<translation id="3986557181852957825">Crux Pay, Klarna logotips</translation>
 <translation id="3986705137476756801">Pagaidām izslēgt subtitrus reāllaikā</translation>
 <translation id="3987460020348247775"><ph name="EXPRESSION"/> = <ph name="ANSWER"/></translation>
 <translation id="3987940399970879459">Mazāk nekā 1 MB</translation>
@@ -1783,7 +1783,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="4059523390906550209">Uzzināt vairāk par sensitīvu datu aizsardzību</translation>
 <translation id="4060883793524802469">Noņemt no tabulām</translation>
 <translation id="4061573458783426621">Nevar saglabāt skenējumu pakalpojumā OneDrive</translation>
-<translation id="7022955130848497285">Pirms iestatījumu maiņas pārlūkā Brave ir jāverificē jūsu identitāte.</translation>
+<translation id="7022955130848497285">Pirms iestatījumu maiņas pārlūkā Crux ir jāverificē jūsu identitāte.</translation>
 <translation id="4067774859633143413">Lai izietu no pilnekrāna režīma un skatītu lejupielādi, nospiediet un turiet taustiņu |<ph name="ACCELERATOR"/>|.</translation>
 <translation id="4067947977115446013">Derīgas adreses pievienošana</translation>
 <translation id="4072486802667267160">Apstrādājot pasūtījumu, radās kļūda. Lūdzu, mēģiniet vēlreiz.</translation>
@@ -1818,7 +1818,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="4106101218644797743">sinhronizācijas iestatījumos</translation>
 <translation id="4106887816571530227">Iegultais saturs nav atļauts</translation>
 <translation id="4107047499377819067">Ir sākta VPN fona pakalpojumu instalēšana. Tā var ilgt dažas minūtes.</translation>
-<translation id="4110642094637545339">Brave Pay, AfterPay logotips</translation>
+<translation id="4110642094637545339">Crux Pay, AfterPay logotips</translation>
 <translation id="4110652170750985508">Maksājuma pārskatīšana</translation>
 <translation id="411071007970303441">Visi lietotāji</translation>
 <translation id="4112140312785995938">Pārtīt atpakaļ</translation>
@@ -1840,7 +1840,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="4140905530744469899">Profila ID:</translation>
 <translation id="4142935452406587478">10. paplāte</translation>
 <translation id="4143568335933115324">Ielidošanas lidosta</translation>
-<translation id="4147897805161313378">Brave fotoattēli</translation>
+<translation id="4147897805161313378">Crux fotoattēli</translation>
 <translation id="4148925816941278100">American Express</translation>
 <translation id="4150099059797363385">Ķīniešu aploksne 4</translation>
 <translation id="4152318981910038897">{COUNT,plural, =1{1. lapa}zero{{COUNT}. lapa}one{{COUNT}. lapa}other{{COUNT}. lapa}}</translation>
@@ -1853,7 +1853,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="4159784952369912983">Violets</translation>
 <translation id="4165422751765527461">Atvērt palīdzības centra rakstu jaunā cilnē</translation>
 <translation id="4165986682804962316">Vietnes iestatījumi</translation>
-<translation id="4169189393773057143">Pārvaldiet lojalitātes kartes vai izslēdziet šos ieteikumus lietotnē Brave maks</translation>
+<translation id="4169189393773057143">Pārvaldiet lojalitātes kartes vai izslēdziet šos ieteikumus lietotnē Crux maks</translation>
 <translation id="4169535189173047238">Neatļaut</translation>
 <translation id="4170851022123611628">Lojalitātes karšu saraksts ir aizvērts.</translation>
 <translation id="4171400957073367226">Verifikācijas paraksts nav derīgs.</translation>
@@ -1870,11 +1870,11 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="1438573512837613509">Poga “Skatīt Crux padomus”. Aktivizējiet, lai uzzinātu par Crux funkcijām.</translation>
 <translation id="4195643157523330669">Atvērt jaunā cilnē</translation>
 <translation id="4196861286325780578">&amp;Atcelt pārvietošanas atsaukšanu</translation>
-<translation id="4199131764832701740">Pases pievienošana lietotnei Brave maks</translation>
+<translation id="4199131764832701740">Pases pievienošana lietotnei Crux maks</translation>
 <translation id="4202554117186904723">Piektais rullis</translation>
 <translation id="4203769790323223880">Piekļuve kamerai nav atļauta</translation>
 <translation id="4203896806696719780"><ph name="BEGIN_LINK"/>Pārbaudiet ugunsmūri un pretvīrusu programmu konfigurācijas<ph name="END_LINK"/>.</translation>
-<translation id="4207195957038009075">Brave diska</translation>
+<translation id="4207195957038009075">Crux diska</translation>
 <translation id="4208390505124702064">Meklēt vietnē <ph name="SITE_NAME"/></translation>
 <translation id="4209092469652827314">Liels</translation>
 <translation id="4210602799576081649">Verifikācijas koda termiņš ir beidzies. Pieprasiet jaunu kodu.</translation>
@@ -1891,7 +1891,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="4231448684371260244">8 x 13 collas</translation>
 <translation id="5557859582797810993">Maksājiet ar Pix, nepārslēdzot lietotnes pārlūkā Crux</translation>
 <translation id="4238607350028440048">Palīdzi man sagatavoties intervijai, uzdodot jautājumus tā, it kā tu būtu personāla atlases vadītājs.</translation>
-<translation id="4239215166147486528">Autovadītāja apliecības droša saglabāšana Brave makā</translation>
+<translation id="4239215166147486528">Autovadītāja apliecības droša saglabāšana Crux makā</translation>
 <translation id="4239799716689808527">Etiķešu papīrs</translation>
 <translation id="424063167283213501">Zināmā ceļotāja numura saglabāšana</translation>
 <translation id="4241830393007970744">Vietnē, kuru mēģinājāt apmeklēt, uzbrucēji var jūs maldināt, lai pamudinātu instalēt programmatūru vai atklāt kādu informāciju, piemēram, jūsu paroles, tālruņa numuru vai kredītkaršu numurus.</translation>
@@ -1913,7 +1913,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="4265635050210404830">Jūsu lojalitātes kartes</translation>
 <translation id="4265872034478892965">Atļāva jūsu administrators</translation>
 <translation id="6358056233957658004">Lai iegūtu vēsturi no citām savām ierīcēm, pierakstieties un sinhronizējiet vēsturi. Jūs varēsiet arī piekļūt parolēm un citiem datiem visās savās ierīcēs. Jebkurā brīdī iestatījumos varat pārtraukt sinhronizēšanu. Crux var personalizēt pakalpojumu Meklēšana un citus pakalpojumus, ņemot vērā jūsu vēsturi.</translation>
-<translation id="4267837382000002014">Jūsu apmeklēto lapu vietrāži URL un nosaukumi tiek nosūtīti uz Brave mākoni vai trešajām pusēm, lai veiktu analīzi, un tie var būt redzami jūsu administratoram. Piemēram, šie vietrāži var tikt pārmeklēti, lai konstatētu nedrošas vietnes vai filtrētu vietnes, pamatojoties uz administratora iestatītajām kārtulām.</translation>
+<translation id="4267837382000002014">Jūsu apmeklēto lapu vietrāži URL un nosaukumi tiek nosūtīti uz Crux mākoni vai trešajām pusēm, lai veiktu analīzi, un tie var būt redzami jūsu administratoram. Piemēram, šie vietrāži var tikt pārmeklēti, lai konstatētu nedrošas vietnes vai filtrētu vietnes, pamatojoties uz administratora iestatītajām kārtulām.</translation>
 <translation id="4268025649754414643">Atslēgas šifrēšana</translation>
 <translation id="4269599248168651462">Servera sertifikāts ir izsniegts nosaukumam, kas nav unikāls.</translation>
 <translation id="4270541775497538019">6. izvades vieta</translation>
@@ -1936,7 +1936,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="4297502707443874121">Lappuses numur <ph name="THUMBNAIL_PAGE"/> sīktēls</translation>
 <translation id="4297937944457164390">Atribūts “<ph name="ATTRIBUTE_NAME"/>” ir atjaunināts</translation>
 <translation id="4298148761711700950">Maksājiet uzreiz bez kvadrātkoda augšupielādes</translation>
-<translation id="4298925811540301889">Šīs vietnes sīkfaili tiek sinhronizēti visās jūsu Brave OS ierīcēs. Lai pārvaldītu sinhronizētos datus, pārejiet uz vietni <ph name="SYNC_SETTINGS"/>.</translation>
+<translation id="4298925811540301889">Šīs vietnes sīkfaili tiek sinhronizēti visās jūsu Crux OS ierīcēs. Lai pārvaldītu sinhronizētos datus, pārejiet uz vietni <ph name="SYNC_SETTINGS"/>.</translation>
 <translation id="4299919199185766032">Saīsnes nosaukums pārsniedz maksimālo atļauto garumu (<ph name="MAX_LENGTH"/> rakstzīmes).</translation>
 <translation id="4300272766492248925">Atvērt lietotni</translation>
 <translation id="4300675098767811073">Vairāki caurumi labajā pusē</translation>
@@ -2004,7 +2004,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="5751917656986650259">Drošības nolūkos jūsu organizācija neļauj pārlūkā Crux atkārtoti izmantot paroles. Lai aizsargātu lietotāju konfidencialitāti, pārlūkā Crux paroles tiek šifrētas.</translation>
 <translation id="4409271659088619928">Jūsu meklētājprogramma ir <ph name="DSE"/>. Skatiet tās norādījumus par meklēšanas vēstures dzēšanu, ja šāda iespēja ir pieejama.</translation>
 <translation id="4409556632583862731">Jauns pavediens</translation>
-<translation id="4410614037742891410">ID kartes droša atjaunināšana Brave makā</translation>
+<translation id="4410614037742891410">ID kartes droša atjaunināšana Crux makā</translation>
 <translation id="441152911646545600"><ph name="CLOSE_ISOLATED_WINDOWS_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Lai aizvērtu visus pašlaik atvērtos izolētos logus, nospiediet tabulēšanas taustiņu un pēc tam — taustiņu Enter.</translation>
 <translation id="4412074349188076601">Šī konfigurācija ir atzīmēta kā instalējama, taču šai arhitektūrai nav attēla, tāpēc to nevar instalēt.</translation>
 <translation id="4412377069090572315">Lietotāju atsauksmes</translation>
@@ -2055,7 +2055,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="4506599922270137252">Sazinieties ar sistēmas administratoru.</translation>
 <translation id="4506763601327080673">Izveido izklāsta melnrakstu</translation>
 <translation id="450710068430902550">Kopīgošana ar administratoru</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Lai tulkotu šo lapu, izmantojot Brave tulkotāju, nospiediet tabulēšanas taustiņu un pēc tam — ievadīšanas taustiņu.</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Lai tulkotu šo lapu, izmantojot Crux tulkotāju, nospiediet tabulēšanas taustiņu un pēc tam — ievadīšanas taustiņu.</translation>
 <translation id="4510703642214459906">Vieta</translation>
 <translation id="8858345265077415689">Kartes un adreses tiek iegūtas no Crux un jūsu Crux konta (<ph name="ACCOUNT_EMAIL"/>). Varat tās pārvaldīt <ph name="BEGIN_LINK"/>iestatījumos<ph name="END_LINK"/>.</translation>
 <translation id="451601984112574365">Zaļa 3</translation>
@@ -2082,7 +2082,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="455113658016510503">A9</translation>
 <translation id="4556069465387849460">Jūs izmantojat ekrāna bloķēšanu paroļu aizpildei</translation>
 <translation id="4558551763791394412">Atspējojiet paplašinājumus.</translation>
-<translation id="4568572491321119037">Identifikācijas kartes informācijas atjaunināšana lietotnē Brave maks</translation>
+<translation id="4568572491321119037">Identifikācijas kartes informācijas atjaunināšana lietotnē Crux maks</translation>
 <translation id="4569155249847375786">Verificēts</translation>
 <translation id="4570008401337135432">Teksta izlīdzināšana</translation>
 <translation id="457875822857220463">Piegāde</translation>
@@ -2094,7 +2094,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="4592951414987517459">Savienojums ar domēnu <ph name="DOMAIN"/> ir šifrēts, izmantojot mūsdienīgu šifra komplektu.</translation>
 <translation id="4594403342090139922">&amp;Dzēšanas atsaukšana</translation>
 <translation id="4598556348158889687">Krātuves pārvaldība</translation>
-<translation id="4599572944836204718">Maksājiet ātrāk ar Brave Pay, izmantojot saglabāto karti. Kartes informācija lietotnē Brave maks tiek šifrēta.</translation>
+<translation id="4599572944836204718">Maksājiet ātrāk ar Crux Pay, izmantojot saglabāto karti. Kartes informācija lietotnē Crux maks tiek šifrēta.</translation>
 <translation id="4603727370377253901">Lidojumu rezervācijas</translation>
 <translation id="4280725761104081663">Skatīt Crux padomus</translation>
 <translation id="460848736049414407">Bloķējis administrators</translation>
@@ -2103,7 +2103,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="4612904677925722054">Šajā vietnē var būt ietverts galvenokārt pieaugušajiem paredzēts saturs. Kādam no vecākiem vai aizbildnim ir jāapstiprina, ka jūs drīkstat apmeklēt šo vietni.</translation>
 <translation id="4613873770449493819">URL ir jānorāda uz <ph name="GEMINI_ENTERPRISE_PRODUCT_NAME"/> domēnu.</translation>
 <translation id="4619564267100705184">Apstiprināt identitāti</translation>
-<translation id="4619669610757527494">Autovadītāja apliecības informācijas saglabāšana lietotnē Brave maks</translation>
+<translation id="4619669610757527494">Autovadītāja apliecības informācijas saglabāšana lietotnē Crux maks</translation>
 <translation id="4622292761762557753">Tomēr pārsūtīt</translation>
 <translation id="4622647778991854660">Paziņojumu centrā iespējojiet paziņojumus. Atveriet sadaļu “<ph name="LINK"/>”.</translation>
 <translation id="4623894491222334521">Personu apliecinoši dokumenti</translation>
@@ -2122,7 +2122,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="4652266463001779298">Atļauja nav piešķirta</translation>
 <translation id="4652440160515225514">Jūsu organizācija bloķēja šo vietni, jo vietnē ir pārkāpta politika.</translation>
 <translation id="4658638640878098064">Skavojums augšējā kreisajā malā</translation>
-<translation id="4658801711339831733">Ieskenētais fails ir saglabāts Brave diskā</translation>
+<translation id="4658801711339831733">Ieskenētais fails ir saglabāts Crux diskā</translation>
 <translation id="4660592918803576381">Atvērt Diskā</translation>
 <translation id="4660780573807106293">Var pieprasīt atļauju izmantot jūsu kustību un gaismas sensorus</translation>
 <translation id="4661010630350489875">Lidojuma numurs</translation>
@@ -2199,7 +2199,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="4766713847338118463">Dubults skavojums apakšdaļā</translation>
 <translation id="4768816584204270288">Izmantojot maksāšanu pa daļām, tiek ievadīts vienreizējs virtuālās kartes numurs. Varat noklikšķināt, lai kopētu un ielīmētu kartes datus šim pirkumam.</translation>
 <translation id="4768864802656530630">Sistēmas žurnāli ar detalizētu informāciju. <ph name="BEGIN_LINK"/>Uzziniet vairāk<ph name="END_LINK"/>.</translation>
-<translation id="4770909831299304090">KTN atjaunināšana lietotnē Brave maks</translation>
+<translation id="4770909831299304090">KTN atjaunināšana lietotnē Crux maks</translation>
 <translation id="4771973620359291008">Radās nezināma kļūda.</translation>
 <translation id="4775456404799771098">Jūs neatgriezeniski zaudēsiet failu.</translation>
 <translation id="477945296921629067">{NUM_POPUPS,plural, =1{Uznirstošais logs ir bloķēts}zero{# uznirstošie logi ir bloķēti}one{# uznirstošais logs ir bloķēts}other{# uznirstošie logi ir bloķēti}}</translation>
@@ -2218,11 +2218,11 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="4803924862070940586"><ph name="CURRENCY_CODE"/> <ph name="FORMATTED_TOTAL_AMOUNT"/></translation>
 <translation id="4805128460707321168">Identifikācijas kartes droša atjaunināšana</translation>
 <translation id="4807098396393229769">Vārds uz kartes</translation>
-<translation id="4808598252755230865">Zināmā ceļotāja numura droša pievienošana lietotnei Brave maks</translation>
+<translation id="4808598252755230865">Zināmā ceļotāja numura droša pievienošana lietotnei Crux maks</translation>
 <translation id="4809079943450490359">Ierīces administratora norādījumi</translation>
 <translation id="4811450222531576619">Uzziniet par tās avotu un tēmu.</translation>
-<translation id="4811696127853690432">Transportlīdzekļa informācijas droša saglabāšana Brave makā</translation>
-<translation id="4811918461974803225">Brave Pay, Affirm logotips</translation>
+<translation id="4811696127853690432">Transportlīdzekļa informācijas droša saglabāšana Crux makā</translation>
+<translation id="4811918461974803225">Crux Pay, Affirm logotips</translation>
 <translation id="4813512666221746211">Tīkla kļūda</translation>
 <translation id="4814114628197290459">IBAN dzēšana</translation>
 <translation id="4816492930507672669">Ietilpināt lapā</translation>
@@ -2269,7 +2269,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="4881808915112408168">24 x 31,5 collas</translation>
 <translation id="4882314601499260499">Netika piemērotas lietotāju politikas. Lai pievienotu lietotāju politikas, jūsu organizācijai ir <ph name="LINK_BEGIN"/>jāverificē jūsu domēns<ph name="LINK_END"/>.</translation>
 <translation id="4885256590493466218">Maksājiet ar karti <ph name="CARD_DETAIL"/></translation>
-<translation id="4300808005160908299">Pirms iestatījumu maiņas Brave pārlūks vēlas verificēt jūsu identitāti.</translation>
+<translation id="4300808005160908299">Pirms iestatījumu maiņas Crux pārlūks vēlas verificēt jūsu identitāti.</translation>
 <translation id="4887406273302438710">Paroļu aizsardzība, izmantojot Windows Hello</translation>
 <translation id="4887435305021446590">Atvērt Gmail</translation>
 <translation id="4887785555357166111">Saglabāt video kadru</translation>
@@ -2299,7 +2299,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="4930153903256238152">Liela ietilpība</translation>
 <translation id="4930714375720679147">Ieslēgt</translation>
 <translation id="4931347573573430180">Izsniegšanas datums</translation>
-<translation id="4932035752129140860">Jūsu ielīmētais vai pievienotais teksts tiek nosūtīts uz Brave Cloud vai trešajām pusēm, lai veiktu analīzi. Piemēram, šis teksts var tikt pārmeklēts, lai konstatētu, vai tajā ir sensitīvi dati, un uzglabāts saskaņā ar uzņēmuma politikām, turklāt tas var būt redzams jūsu administratoram.</translation>
+<translation id="4932035752129140860">Jūsu ielīmētais vai pievienotais teksts tiek nosūtīts uz Crux Cloud vai trešajām pusēm, lai veiktu analīzi. Piemēram, šis teksts var tikt pārmeklēts, lai konstatētu, vai tajā ir sensitīvi dati, un uzglabāts saskaņā ar uzņēmuma politikām, turklāt tas var būt redzams jūsu administratoram.</translation>
 <translation id="4932733599132424254">Datums</translation>
 <translation id="4933788293078559286">Maksāt, izmantojot Pix</translation>
 <translation id="4934780484581617878">Logu pārvaldība</translation>
@@ -2310,11 +2310,11 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="4943620199112228840">Izmantot jūsu mikrofonus</translation>
 <translation id="4943872375798546930">Nav rezultātu</translation>
 <translation id="494701040141924538">Labi, aizvērt paziņojumu</translation>
-<translation id="4951038790614970523">Teksts, ko izgriežat vai kopējat starpliktuvē, tiek nosūtīts uz Brave Cloud vai trešajām pusēm, lai veiktu analīzi. Piemēram, šis saturs un informācija var tikt pārmeklēta, lai konstatētu, vai tajā ir sensitīvi dati, un uzglabāta saskaņā ar uzņēmuma politikām, turklāt tā var būt redzama jūsu administratoram.</translation>
+<translation id="4951038790614970523">Teksts, ko izgriežat vai kopējat starpliktuvē, tiek nosūtīts uz Crux Cloud vai trešajām pusēm, lai veiktu analīzi. Piemēram, šis saturs un informācija var tikt pārmeklēta, lai konstatētu, vai tajā ir sensitīvi dati, un uzglabāta saskaņā ar uzņēmuma politikām, turklāt tā var būt redzama jūsu administratoram.</translation>
 <translation id="495170559598752135">Darbības</translation>
 <translation id="4953689047182316270">Atbildēt uz pieejamības notikumiem</translation>
 <translation id="3984353025450778364">Lai sniegtu ieteikumus un uzlabotu šo funkciju, ar uzņēmumu Crux tiek kopīgots lapas URL un saturs.</translation>
-<translation id="4954891067389874142">Maksājiet ērtāk, izmantojot saglabāto karti. Kartes informācija lietotnē Brave maks tiek šifrēta.</translation>
+<translation id="4954891067389874142">Maksājiet ērtāk, izmantojot saglabāto karti. Kartes informācija lietotnē Crux maks tiek šifrēta.</translation>
 <translation id="8931279326991426574">Poga “Skatīt Crux vēsturi”. Aktivizējiet, lai Crux iestatījumos skatītu un pārvaldītu pārlūkošanas vēsturi.</translation>
 <translation id="4957781475307065660">{DOMAIN_COUNT,plural, =1{un vēl 1 vietne}zero{un vēl # vietnes}one{un vēl # vietne}other{un vēl # vietnes}}</translation>
 <translation id="4958444002117714549">Izvērst sarakstu</translation>
@@ -2338,7 +2338,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>, lai pārvaldītu meklēšanu vietnēs un noklusējuma meklētājprogrammu, nospiediet tabulēšanas taustiņu un pēc tam — taustiņu Enter</translation>
 <translation id="4996709766489151157">Tika aizpildīta kontaktinformācija</translation>
 <translation id="4998950033665438990">Vienpusējs</translation>
-<translation id="2033688757301422080">Brave meklēšanas MI režīms</translation>
+<translation id="2438159095029543373">Crux meklēšanas MI režīms</translation>
 <translation id="5001338033791319371">Lai izietu no pilnekrāna režīma un skatītu lejupielādi, velciet no augšdaļas un pieskarieties pogai Atpakaļ.</translation>
 <translation id="5001526427543320409">Trešo pušu sīkfaili</translation>
 <translation id="5007344584818503324">Kopīgotās ciļņu grupu darbības</translation>
@@ -2366,7 +2366,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="5026121202864677765">Uzraksti manu motivācijas vēstuli</translation>
 <translation id="5030338702439866405">Izsniedzis</translation>
 <translation id="503069730517007720">Programmatūrai <ph name="SOFTWARE_NAME"/> ir nepieciešams saknes sertifikāts, taču tas nav instalēts. Lai novērstu šo problēmu, tīkla administratoram ir jāapskata <ph name="SOFTWARE_NAME"/> konfigurācijas norādījumi. <ph name="FURTHER_EXPLANATION"/></translation>
-<translation id="5034488401832901795">Zināmā ceļotāja numura (KTN) droša saglabāšana Brave makā</translation>
+<translation id="5034488401832901795">Zināmā ceļotāja numura (KTN) droša saglabāšana Crux makā</translation>
 <translation id="503498442187459473"><ph name="HOST"/> vēlas lietot jūsu kameru un mikrofonu.</translation>
 <translation id="503574301575803523">SRA3</translation>
 <translation id="5039762155821394373">Fonta lielums</translation>
@@ -2377,7 +2377,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="5045550434625856497">Nepareiza parole</translation>
 <translation id="5051254010007014901"><ph name="TOOLBELT_PRECEDING_MATCH_TEXT"/>; nospiediet tabulēšanas taustiņu, lai skatītu citas meklēšanas saīsnes, kas pieejamas pēc šī meklēšanas ieteikuma.</translation>
 <translation id="5052488928733955073">Nevar aizpildīt jūsu informāciju. Pārbaudiet savienojumu.</translation>
-<translation id="5053116470141135293">Kad norēķināsieties, izmantojot šo karti, tiks ievadīts virtuālās kartes numurs, lai aizsargātu jūsu faktiskās kartes informāciju. Pārvaldiet to lietotnē Brave maks. <ph name="IDS_AUTOFILL_VIRTUAL_CARD_ENROLLMENT_LEARN_MORE_LINK_LABEL"/></translation>
+<translation id="5053116470141135293">Kad norēķināsieties, izmantojot šo karti, tiks ievadīts virtuālās kartes numurs, lai aizsargātu jūsu faktiskās kartes informāciju. Pārvaldiet to lietotnē Crux maks. <ph name="IDS_AUTOFILL_VIRTUAL_CARD_ENROLLMENT_LEARN_MORE_LINK_LABEL"/></translation>
 <translation id="5056425809654826431">{NUM_FILES,plural, =1{Lai nosūtītu šo failu, izmantojot funkciju “Kopīgošana tuvumā”, atbrīvojiet vietu krātuvē (<ph name="DISK_SPACE_SIZE"/>)}zero{Lai nosūtītu šos failus, izmantojot funkciju “Kopīgošana tuvumā”, atbrīvojiet vietu krātuvē (<ph name="DISK_SPACE_SIZE"/>)}one{Lai nosūtītu šos failus, izmantojot funkciju “Kopīgošana tuvumā”, atbrīvojiet vietu krātuvē (<ph name="DISK_SPACE_SIZE"/>)}other{Lai nosūtītu šos failus, izmantojot funkciju “Kopīgošana tuvumā”, atbrīvojiet vietu krātuvē (<ph name="DISK_SPACE_SIZE"/>)}}</translation>
 <translation id="5056587122125565772">Izveidot attēlu</translation>
 <translation id="505757197798929356">Norādiet atvēršanas iemeslu (obligāti)</translation>
@@ -2399,7 +2399,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="5089810972385038852">Štats</translation>
 <translation id="5093232627742069661">Z-veida locījums</translation>
 <translation id="5093417502834168387">Vai nevarat pierakstīties? Mēģiniet to izdarīt citā veidā.</translation>
-<translation id="4906192414477726331">Šis serveris nevarēja pierādīt, ka šī ir vietne <ph name="DOMAIN"/>; tās drošības sertifikāts netiek uzskatīts par uzticamu Brave sistēmā. Iespējams, tas ir nepareizas konfigurācijas dēļ vai arī kāds ir ļaunprātīgi izmantojis jūsu savienojumu.</translation>
+<translation id="4906192414477726331">Šis serveris nevarēja pierādīt, ka šī ir vietne <ph name="DOMAIN"/>; tās drošības sertifikāts netiek uzskatīts par uzticamu Crux sistēmā. Iespējams, tas ir nepareizas konfigurācijas dēļ vai arī kāds ir ļaunprātīgi izmantojis jūsu savienojumu.</translation>
 <translation id="5096066272198024688">Notiek jūsu informācijas saglabāšana…</translation>
 <translation id="5097099694988056070">Ierīces statistika, piemēram, CPU/RAM lietojums</translation>
 <translation id="5097468150760963273">27 x 39 collas</translation>
@@ -2417,7 +2417,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="5115232566827194440">Ierobežotas, pārvaldītas viesa sesijas ignorēšana</translation>
 <translation id="5115563688576182185">(64 bitu)</translation>
 <translation id="5116015291385561204">Verificēt identitāti, lai automātiski aizpildītu sensitīvu informāciju</translation>
-<translation id="2995025030822668865">Brave meklēšana sānu panelī</translation>
+<translation id="6694370391229642074">Crux meklēšana sānu panelī</translation>
 <translation id="5122786942953798871">Aploksne (kokvilna)</translation>
 <translation id="5123063207673082822">Nedēļas nogale</translation>
 <translation id="5124797626438336458">Funkcijas “Pērciet tūlīt, maksājiet vēlāk” kļūdas ekrāns ir atvērts pusekrāna augstumā.</translation>
@@ -2581,7 +2581,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="5396631636586785122">Malu sašuvums labajā pusē</translation>
 <translation id="5396837962335265787"><ph name="ATTRIBUTE_NAME"/>, iepriekš bija <ph name="OLD_ATTRIBUTE_ATTRIBUTE"/></translation>
 <translation id="5397794290049113714">Jūs</translation>
-<translation id="5398461103557553443">Lai nākamreiz automātiski aizpildītu šo IBAN, saglabājiet to lietotnē Brave maks.</translation>
+<translation id="5398461103557553443">Lai nākamreiz automātiski aizpildītu šo IBAN, saglabājiet to lietotnē Crux maks.</translation>
 <translation id="5398772614898833570">Reklāmu rādīšana bloķēta</translation>
 <translation id="5400836586163650660">Pelēka</translation>
 <translation id="540949333488055151">Plastmasa (krāsaina)</translation>
@@ -2590,7 +2590,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="5412040515238827314">Nederīgs formāts: ir jābūt rakstu sarakstam.</translation>
 <translation id="5412245327974352290"><ph name="TRADITIONAL_TEXT"/> — <ph name="ADDITIONAL_TEXT"/></translation>
 <translation id="541416427766103491">4. izvades vieta</translation>
-<translation id="5414306071315087019">Maksājuma veids “Pērciet tūlīt, maksājiet vēlāk” ir pieejams, izmantojot Brave Pay.</translation>
+<translation id="5414306071315087019">Maksājuma veids “Pērciet tūlīt, maksājiet vēlāk” ir pieejams, izmantojot Crux Pay.</translation>
 <translation id="5414446060143308245">Pirms pārsūtīšanas jāveic pārskatīšana</translation>
 <translation id="5414511064953050917">Tik un tā pārvietot</translation>
 <translation id="5419311651396341287">Jūsu administrators, iespējams, var skatīt tālāk norādīto informāciju.</translation>
@@ -2605,12 +2605,12 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
             <ph name="LIST_ITEM"/>sīkfaili un vietņu dati;
             <ph name="LIST_ITEM"/>veidlapās ievadītā informācija.
           <ph name="END_LIST"/></translation>
-<translation id="5434803328547504573">Ātrākiem norēķiniem saglabājiet šo CVC kodu lietotnē Brave maks (<ph name="ACCOUNT_EMAIL"/>)</translation>
+<translation id="5434803328547504573">Ātrākiem norēķiniem saglabājiet šo CVC kodu lietotnē Crux maks (<ph name="ACCOUNT_EMAIL"/>)</translation>
 <translation id="5436307623797390637">Lietotnes ierīcē</translation>
 <translation id="543656192084990644">Nav atļauts izmantot kustību sensorus</translation>
 <translation id="5441409130426352029"><ph name="ATTRIBUTE_VALUE"/>, iepriekš bija <ph name="PREVIOUS_VALUE"/></translation>
 <translation id="5443468954631487277">Pretēja secība, virspuse uz augšu</translation>
-<translation id="5447103258548475868">Pases informācijas saglabāšana lietotnē Brave maks</translation>
+<translation id="5447103258548475868">Pases informācijas saglabāšana lietotnē Crux maks</translation>
 <translation id="5447235695608032700">Atļaujiet vietnei <ph name="SITE"/> izmantot informāciju, kas tajā saglabāta par jums.</translation>
 <translation id="5447973833955560753">Atkopšanas parole</translation>
 <translation id="5452270690849572955">Šo vietnes <ph name="HOST_NAME"/> lapu nevar atrast</translation>
@@ -2662,7 +2662,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="5523588073846127669">Tirgotājs nepieņem šo virtuālo karti</translation>
 <translation id="5524476634211040742">Uzzināt vairāk par MI un konfidencialitāti</translation>
 <translation id="5525755241743357906">Fails tiek kopēts vai pārvietots</translation>
-<translation id="5526617258931667850"><ph name="MANAGE_CHROMEOS_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Lai Brave OS iestatījumos personalizētu pieejamības rīkus, nospiediet tabulēšanas taustiņu un pēc tam — taustiņu Enter.</translation>
+<translation id="5526617258931667850"><ph name="MANAGE_CHROMEOS_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Lai Crux OS iestatījumos personalizētu pieejamības rīkus, nospiediet tabulēšanas taustiņu un pēc tam — taustiņu Enter.</translation>
 <translation id="55293785478302737">Malu sašuvums</translation>
 <translation id="5534785731327961487">Izdevīgs piedāvājums</translation>
 <translation id="5536471014287260753">{DOMAIN_COUNT,plural, =1{un vēl 1 vietne (vairāk sinhronizētajās ierīcēs)}zero{un vēl # vietnes (vairāk sinhronizētajās ierīcēs)}one{un vēl # vietne (vairāk sinhronizētajās ierīcēs)}other{un vēl # vietnes (vairāk sinhronizētajās ierīcēs)}}</translation>
@@ -2687,7 +2687,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="5561747310506483298">Identifikācijas kartes</translation>
 <translation id="55635442646131152">Dokumenta struktūrskats</translation>
 <translation id="7635873558721488123">Lai izmantotu atrašanās vietu, piešķiriet pārlūkam Crux piekļuvi šeit: <ph name="LINK"/>.</translation>
-<translation id="5565613377956908865">ID kartes pievienošana lietotnei Brave maks</translation>
+<translation id="5565613377956908865">ID kartes pievienošana lietotnei Crux maks</translation>
 <translation id="5565735124758917034">Aktīvs</translation>
 <translation id="5570825185877910964">Aizsargāt kontu</translation>
 <translation id="5571083550517324815">Nevar saņemt sūtījumu šajā adresē. Atlasiet citu adresi.</translation>
@@ -2717,7 +2717,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="5610142619324316209">Pārbaudiet savienojumu.</translation>
 <translation id="5610807607761827392">Varat pārvaldīt karšu un adrešu informāciju sadaļā <ph name="BEGIN_LINK"/>Iestatījumi<ph name="END_LINK"/>.</translation>
 <translation id="5611398002774823980">Saglabāt kontā</translation>
-<translation id="2012723355262040739">Tulkojiet šīs lapas saturu, izmantojot Brave tulkotāju.</translation>
+<translation id="970639264920395051">Tulkojiet šīs lapas saturu, izmantojot Crux tulkotāju.</translation>
 <translation id="5612720917913232150">Vietnē <ph name="URL"/> tiek pieprasīta atļauja izmantot jūsu datora atrašanās vietu.</translation>
 <translation id="5613117810542399920">Komentāra atsaukšana ir atcelta</translation>
 <translation id="5613958591683399697">Jautāt <ph name="ENGINE_NAME"/></translation>
@@ -2744,7 +2744,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="5648166631817621825">Pēdējās 7 dienas</translation>
 <translation id="5649053991847567735">Automātiskās lejupielādes</translation>
 <translation id="5651323159439184939">Vilces padeve</translation>
-<translation id="5653681867130739344">Identifikācijas kartes droša atjaunināšana Brave makā</translation>
+<translation id="5653681867130739344">Identifikācijas kartes droša atjaunināšana Crux makā</translation>
 <translation id="5654927323611874862">Augšupielādētā avārijas pārskata ID:</translation>
 <translation id="5654965123204121933">Vietrādī URL nav iekļauta obligātā aizstāšanas virkne <ph name="SEARCH_TERMS_REPLACEMENT"/>: <ph name="SEARCH_URL"/></translation>
 <translation id="5659593005791499971">E-pasts</translation>
@@ -2755,7 +2755,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="5675959228867414813">Rādīt pēc datuma</translation>
 <translation id="567604591393105935">Komercijas ekrāna apakšdaļas lapa ir atvērta pusekrāna augstumā</translation>
 <translation id="5676124785522323481">Pārvaldīt piesaistītās lietotnes</translation>
-<translation id="5676641328629468296">Brave Pay, Pix</translation>
+<translation id="5676641328629468296">Crux Pay, Pix</translation>
 <translation id="5678007133659493065">Folija</translation>
 <translation id="5679086391497468752">Mājas adrese</translation>
 <translation id="568292603005599551">Attēla pozīcija uz X ass</translation>
@@ -2773,7 +2773,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="5715150588940290235">Vai dzēst saglabātos drošības kodus?</translation>
 <translation id="5715918316982363436"><ph name="TAB_COUNT"/> <ph name="WINDOW_COUNT"/> šajā ierīcē</translation>
 <translation id="5716325061445053985">Pieskarieties, lai atvērtu cilni tālrunī.</translation>
-<translation id="5717281954932320486">Automātiski aizpildiet kartes datus, norēķinoties tiešsaistē. Kartes droši tiek glabātas lietotnē Brave maks.</translation>
+<translation id="5717281954932320486">Automātiski aizpildiet kartes datus, norēķinoties tiešsaistē. Kartes droši tiek glabātas lietotnē Crux maks.</translation>
 <translation id="5718326209176373202">Pievienot teksta piezīmes</translation>
 <translation id="5718601519531438273">Ietver informāciju, piemēram, par pasēm un autovadītāja apliecībām.</translation>
 <translation id="5720705177508910913">Pašreizējais lietotājs</translation>
@@ -2835,11 +2835,11 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="5813274153495000141">Saglabājiet savu informāciju, lai ātrāk aizpildītu veidlapas. Informācija tiek saglabāta ierīcē.</translation>
 <translation id="5815645614496570556">X.400 adrese</translation>
 <translation id="5817918615728894473">Savienot pārī</translation>
-<translation id="5820625124144807242">Pēc pasūtījuma pārskatīšanas jums ir jāpierakstās <ph name="BNPL_ISSUER_NAME"/> kontā vai jāizveido šāds konts. Šis konts tiks automātiski saistīts ar pakalpojumu Brave Pay.</translation>
+<translation id="5820625124144807242">Pēc pasūtījuma pārskatīšanas jums ir jāpierakstās <ph name="BNPL_ISSUER_NAME"/> kontā vai jāizveido šāds konts. Šis konts tiks automātiski saistīts ar pakalpojumu Crux Pay.</translation>
 <translation id="5820751560028604030">Lokālā lejupielāde ir bloķēta</translation>
 <translation id="5826507051599432481">Kopējais nosaukums (CN)</translation>
 <translation id="5830698870816298009">Kameras lietojums un kustība</translation>
-<translation id="5831217499016131155">Brave maks</translation>
+<translation id="5831217499016131155">Crux maks</translation>
 <translation id="5832976493438355584">Bloķēta</translation>
 <translation id="5837220895135257862">Atbrīvojiet vietu pakalpojumā <ph name="CLOUD_PROVIDER"/> un mēģiniet vēlreiz.</translation>
 <translation id="5838278095973806738">Neievadiet šajā vietnē sensitīvu informāciju (piemēram, paroles vai kredītkartes), jo to var nozagt uzbrucēji.</translation>
@@ -2848,7 +2848,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="5841007907672481419">No: <ph name="TYPE_1"/></translation>
 <translation id="5843987376989109187">Šī valoda vēl netiek atbalstīta.
     <ph name="BEGIN_LINK"/>Uzziniet vairāk<ph name="END_LINK"/>.</translation>
-<translation id="5848445080378515710">Pēc pasūtījuma pārskatīšanas jums ir jāpierakstās <ph name="BNPL_ISSUER_NAME"/> kontā vai jāizveido šāds konts. Šis konts tiks automātiski saistīts lietotnē Brave maks.</translation>
+<translation id="5848445080378515710">Pēc pasūtījuma pārskatīšanas jums ir jāpierakstās <ph name="BNPL_ISSUER_NAME"/> kontā vai jāizveido šāds konts. Šis konts tiks automātiski saistīts lietotnē Crux maks.</translation>
 <translation id="4888128565913009936">Pix konts tiks saistīts ar e-pasta adresi <ph name="ACCOUNT_EMAIL"/>. Lai izslēgtu Pix kodu noteikšanu, pārejiet uz <ph name="BEGIN_LINK1"/>Crux iestatījumiem<ph name="END_LINK1"/>.</translation>
 <translation id="5851548754964597211">Ciļņu saraksts</translation>
 <translation id="5851868085455377790">Izdevējs</translation>
@@ -2863,7 +2863,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="5866898949289125849">Jūs skatāt izstrādātāja rīku lapu</translation>
 <translation id="5869405914158311789">Šī vietne nav sasniedzama</translation>
 <translation id="5869522115854928033">Saglabātās paroles</translation>
-<translation id="5872115357279348603">Zināmā ceļotāja numura (KTN) droša atjaunināšana Brave makā</translation>
+<translation id="5872115357279348603">Zināmā ceļotāja numura (KTN) droša atjaunināšana Crux makā</translation>
 <translation id="5872215789867188990">Ciļņu grupa “<ph name="GROUP_TITLE"/>” vairs nav pieejama.</translation>
 <translation id="5872692522325383488">IBAN ir saglabāts</translation>
 <translation id="5879989559903563723">Nav atļauta viesa režīmā</translation>
@@ -2875,17 +2875,17 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="6041757544816602030">Lai iegūtu vēsturi no citām savām ierīcēm, verificējiet savu identitāti un sinhronizējiet vēsturi un cilnes. Jebkurā brīdī iestatījumos varat pārtraukt sinhronizēšanu. Crux var personalizēt pakalpojumu Meklēšana un citus pakalpojumus, ņemot vērā jūsu vēsturi.</translation>
 <translation id="5895138241574237353">Restartēt</translation>
 <translation id="5895187275912066135">Izsniegšanas datums</translation>
-<translation id="3476147989326158506">Brave mēģina parādīt sensitīvu informāciju</translation>
+<translation id="3476147989326158506">Crux mēģina parādīt sensitīvu informāciju</translation>
 <translation id="5898767305816764989">Poga “Patīk”; nospiediet taustiņu Enter, lai iesniegtu atsauksmi, ka jums patīk; <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/></translation>
 <translation id="5901630391730855834">Dzeltena</translation>
-<translation id="5902204772823742902">Autovadītāja apliecības droša pievienošana lietotnei Brave maks</translation>
+<translation id="5902204772823742902">Autovadītāja apliecības droša pievienošana lietotnei Crux maks</translation>
 <translation id="5903264686717710770">Nosaukums:</translation>
 <translation id="3490716697187977931">Jūsu darbavietas adrese var palīdzēt jums paveikt vairāk dažādos Crux pakalpojumos, piemēram, iegūt atbilstošākus meklēšanas rezultātus un norādes pakalpojumā Crux Maps. Varat rediģēt vai dzēst adresi <ph name="BEGIN_LINK"/>savā Crux kontā <ph name="ACCOUNT"/><ph name="END_LINK"/>.</translation>
 <translation id="5908541034548427511"><ph name="TYPE_1"/> (veikta sinhronizācija)</translation>
 <translation id="5910140988253729859">Atsaukt automātisko aizpildi</translation>
 <translation id="5911110632211230665">Atvēršana bloķēta</translation>
-<translation id="5912796581727968237">Atvērt lietotni Brave maks</translation>
-<translation id="5914185423510719251">KTN saglabāšana lietotnē Brave maks</translation>
+<translation id="5912796581727968237">Atvērt lietotni Crux maks</translation>
+<translation id="5914185423510719251">KTN saglabāšana lietotnē Crux maks</translation>
 <translation id="5914465277418006379"><ph name="MEMBER_FIRST_NAME"/> pievienoja šo cilni</translation>
 <translation id="59174027418879706">Iespējots</translation>
 <translation id="5917538780499455803">ID kartes droša saglabāšana</translation>
@@ -2993,7 +2993,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="6085149458302186532">Etiķešu papīrs (krāsains)</translation>
 <translation id="6087312102907839798">Saistītie meklēšanas vaicājumi</translation>
 <translation id="7338908465647679530">No Crux vēstures dzēstās cilnes joprojām būs redzamas salīdzinājuma tabulās.</translation>
-<translation id="6091115085465716987">Lietotnes Brave maks logotips</translation>
+<translation id="6091115085465716987">Lietotnes Crux maks logotips</translation>
 <translation id="6091691259076781835">Ātrākiem norēķiniem saglabājiet šo CVC kodu savā ierīcē.</translation>
 <translation id="6093599771645355227">Dzeltena 1</translation>
 <translation id="6093795393556121384">Jūsu karte ir verificēta.</translation>
@@ -3011,8 +3011,8 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="6107864469867367783"><ph name="USER_DISPLAY_NAME"/> mainīja grupas nosaukumu</translation>
 <translation id="6107924765192360631">Sāciet ar dažiem vārdiem vai melnraksta pirmo versiju, lai saņemtu rakstīšanas ieteikumus.</translation>
 <translation id="6108580855199168381">Sertifikāta informācija</translation>
-<translation id="5539282829066374332">Jūsu meklētājprogramma pārlūkā Brave</translation>
-<translation id="1715537866439612181">Jūsu meklēšanas vaicājumi, precīzākās atbilstības un to lapas saturs tiek nosūtīti Brave serveriem, un šo saturu var skatīt pārskatītāji, lai uzlabotu šo funkciju.</translation>
+<translation id="5539282829066374332">Jūsu meklētājprogramma pārlūkā Crux</translation>
+<translation id="1715537866439612181">Jūsu meklēšanas vaicājumi, precīzākās atbilstības un to lapas saturs tiek nosūtīti Crux serveriem, un šo saturu var skatīt pārskatītāji, lai uzlabotu šo funkciju.</translation>
 <translation id="6111759749003439722">Var pieprasīt atļauju piekļūt citām lietotnēm un pakalpojumiem šajā ierīcē</translation>
 <translation id="6116338172782435947">Skatīt starpliktuvē kopēto tekstu un attēlus</translation>
 <translation id="2868380139519744269">Poga “Pārvaldīt datus savā kontā”. Aktivizējiet to, lai pārvaldītu, kāda Crux informācija tiek saglabāta jūsu Crux kontā.</translation>
@@ -3048,8 +3048,8 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="6165508094623778733">Uzzināt vairāk</translation>
 <translation id="6167577165590485365">Pēdējais ienešanas mēģinājums:</translation>
 <translation id="6171968084616623939">“<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>” nav derīga vērtība.</translation>
-<translation id="1057223975912338979">Pārlūkā Brave tiek mēģināts verificēt jūsu identitāti, lai varētu ievadīt jūsu maksājumu informāciju.</translation>
-<translation id="6175423614837252320">Fotoattēls ir saglabāts Brave diskā</translation>
+<translation id="1057223975912338979">Pārlūkā Crux tiek mēģināts verificēt jūsu identitāti, lai varētu ievadīt jūsu maksājumu informāciju.</translation>
+<translation id="6175423614837252320">Fotoattēls ir saglabāts Crux diskā</translation>
 <translation id="6176387967264100435">Šī cena ir augsta</translation>
 <translation id="6177128806592000436">Savienojums ar šo vietni nav drošs.</translation>
 <translation id="6177531123306197852">Aploksne C2</translation>
@@ -3072,7 +3072,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="5409983246084597965">Vai noņemt adresi no pārlūka Crux?</translation>
 <translation id="622039917539443112">Paralēls locījums</translation>
 <translation id="6221286101741304627">Lai izietu no pilnekrāna režīma, nospiediet taustiņu |<ph name="ACCELERATOR"/>|.</translation>
-<translation id="5286511760116495417">Vai vēlaties saglabāt šo karti savā Brave kontā?</translation>
+<translation id="5286511760116495417">Vai vēlaties saglabāt šo karti savā Crux kontā?</translation>
 <translation id="6222527803348563979">Rakstāmpapīrs</translation>
 <translation id="62231116988543150">instalēt tīmekļa lietotnes</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Lai Crux iestatījumos personalizētu pieejamības rīkus, nospiediet tabulēšanas taustiņu un pēc tam — taustiņu Enter.</translation>
@@ -3080,7 +3080,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="6234122620015464377">Apgriešana pēc katra dokumenta</translation>
 <translation id="6236290670123303279">Pārvaldīt iestatījumus</translation>
 <translation id="623825323736974198">Pārvaldiet vietnes, kas vienmēr būs aktīvas un netiks noņemtas, lai atbrīvotu atmiņu.</translation>
-<translation id="6240447795304464094">Brave Pay logotips</translation>
+<translation id="6240447795304464094">Crux Pay logotips</translation>
 <translation id="6240553182907836376">Identifikācijas kartes atjaunināšana</translation>
 <translation id="6240601837375010619">Pases informācijas saglabāšana</translation>
 <translation id="8519003557201428759">Lai izmantotu Crux paroļu pārvaldnieku ar savu operētājsistēmu, atkārtoti palaidiet pārlūku Crux un atļaujiet piekļuvi datora paroļu pārvaldniekam. Jūsu cilnes tiks atkal atvērtas pēc atkārtotas palaišanas.</translation>
@@ -3093,7 +3093,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="6248988683584659830">Meklēt iestatījumus</translation>
 <translation id="6251906504834538140">{0,plural, =1{Faila pārvietošana ir bloķēta}zero{<ph name="FILE_COUNT"/> failu pārvietošana ir bloķēta}one{<ph name="FILE_COUNT"/> faila pārvietošana ir bloķēta}other{<ph name="FILE_COUNT"/> failu pārvietošana ir bloķēta}}</translation>
 <translation id="1666940053345569128"><ph name="MANAGE_CHROME_DOWNLOADS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, lai pārvaldītu pārlūkā Crux lejupielādētos failus, nospiediet tabulēšanas taustiņu un pēc tam — taustiņu Enter</translation>
-<translation id="6253380015872250643">Kartes saglabāšana lietotnē Brave maks</translation>
+<translation id="6253380015872250643">Kartes saglabāšana lietotnē Crux maks</translation>
 <translation id="6254436959401408446">Nav pietiekami daudz vietas atmiņā, lai atvērtu šo lapu</translation>
 <translation id="625463612687472648">Atsaukt atļauju</translation>
 <translation id="6259156558325130047">&amp;Pārkārtošanas atsaukuma atcelšana</translation>
@@ -3108,7 +3108,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="6271264012613848937">Jūsu organizācijas politiku dēļ jums tika bloķēta piekļuve vietnei <ph name="URL"/>. Ja tas notika negaidīti, sazinieties ar administratoru.</translation>
 <translation id="2875574153935231812">Atsāciet meklēšanas ceļu, lai skatītu atbilstošās darbības savā Crux vēsturē</translation>
 <translation id="6874869344264227608">Crux atjauninājums</translation>
-<translation id="6278015583149890680">Brave diska un OneDrive</translation>
+<translation id="6278015583149890680">Crux diska un OneDrive</translation>
 <translation id="6279228081537458128">Maksāt vēlāk</translation>
 <translation id="6280223929691119688">Nevar piegādāt uz šo adresi. Atlasiet citu adresi.</translation>
 <translation id="6284292079994426700">26 x 38 collas</translation>
@@ -3200,7 +3200,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="6412543105195503444">Vecāku apstiprinājuma dialoglodziņš</translation>
 <translation id="6416877227920300343">EDP</translation>
 <translation id="6418199314628742460">Noteikti saglabājiet visus svarīgos uzņēmuma vai personas datus ārēji.</translation>
-<translation id="6422648598133086441">Transportlīdzekļa informācijas droša atjaunināšana Brave makā</translation>
+<translation id="6422648598133086441">Transportlīdzekļa informācijas droša atjaunināšana Crux makā</translation>
 <translation id="6425092077175753609">Materiāls</translation>
 <translation id="6427730057873428458">Abpusējs locījums</translation>
 <translation id="6429267199680088961">A4 Tab</translation>
@@ -3263,7 +3263,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="9367290439578262">Poga “Pārvaldīt pieejamības iestatījumus”. Aktivizējiet, lai Crux iestatījumos personalizētu pieejamības rīkus.</translation>
 <translation id="6529173248185917884">Septītais rullis</translation>
 <translation id="6529602333819889595">&amp;Dzēšanas atsaukuma atcelšana</translation>
-<translation id="6532101170117367231">Saglabāt Brave diskā</translation>
+<translation id="6532101170117367231">Saglabāt Crux diskā</translation>
 <translation id="6535903140035956341">kameras faili un lejupielādes</translation>
 <translation id="6536221421038631327">Noņemot no ierīces (<ph name="DEVICE_TYPE"/>) Passpoint abonementu, tiks noņemti saistītie tīkli. Sazinieties ar “<ph name="FRIENDLY_NAME"/>”, lai veiktu izmaiņas abonēšanas plānā. <ph name="LEARN_MORE"/></translation>
 <translation id="6539092367496845964">Radās kļūda. Vēlāk mēģiniet vēlreiz.</translation>
@@ -3285,10 +3285,10 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="4826217201892043009">Poga “Pārvaldīt maksājumu veidus”. Aktivizējiet, lai Crux iestatījumos pārvaldītu savus maksājumu un kredītkaršu informāciju.</translation>
 <translation id="6569060085658103619">Jūs skatāt paplašinājumu lapu.</translation>
 <translation id="6573200754375280815">Divi caurumi labajā pusē</translation>
-<translation id="2679746641101586196">Pārlūkā Brave tiek mēģināts ievadīt jūsu sensitīvo informāciju lietotnē <ph name="APP_NAME"/>.</translation>
+<translation id="2679746641101586196">Pārlūkā Crux tiek mēģināts ievadīt jūsu sensitīvo informāciju lietotnē <ph name="APP_NAME"/>.</translation>
 <translation id="6578434528542148658">Nederīgs paplašinājuma ID.</translation>
 <translation id="6048680885549064377">Vietnē, kuru mēģinājāt apmeklēt, uzbrucēji var instalēt kaitīgu programmatūru, kas zog vai dzēš kādu informāciju, piemēram, jūsu paroles, fotoattēlus, ziņojumus vai kredītkaršu numurus. Crux stingri iesaka doties atpakaļ. <ph name="BEGIN_LEARN_MORE_LINK"/>Uzziniet vairāk par šo brīdinājumu.<ph name="END_LEARN_MORE_LINK"/></translation>
-<translation id="6583309742916093092">Saglabātas lietotnē Brave maks</translation>
+<translation id="6583309742916093092">Saglabātas lietotnē Crux maks</translation>
 <translation id="695814649143970687">Šī karte ir saglabāta lietotnē Crux maks, tādējādi varat to izmantot Crux produktos.</translation>
 <translation id="6587893660316489419">Aploksne B5</translation>
 <translation id="6587923378399804057">Jūsu kopētā saite</translation>
@@ -3302,7 +3302,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="2657580905078731535">Uzzināt vairāk par savu meklētājprogrammu pārlūkā Crux</translation>
 <translation id="6615297766614333076">2. izvades vieta</translation>
 <translation id="6619496928666593220">Nav aizpildīts IBAN</translation>
-<translation id="662009501953240458">Transportlīdzekļa informācijas droša pievienošana lietotnei Brave maks</translation>
+<translation id="662009501953240458">Transportlīdzekļa informācijas droša pievienošana lietotnei Crux maks</translation>
 <translation id="6624427990725312378">Kontaktinformācija</translation>
 <translation id="6625629379283886932">Iemāci man kodēt</translation>
 <translation id="6628463337424475685"><ph name="ENGINE"/> meklēšana</translation>
@@ -3335,8 +3335,8 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="6670729408462528018">Galerija</translation>
 <translation id="6675846980676550611">Nav atļauts izmantot PR</translation>
 <translation id="6677738644213083042">Pāriet uz šo cilni</translation>
-<translation id="7691784300114873847">Brave mēģina ievadīt jūsu paroli lietotnē <ph name="APP_NAME"/>.</translation>
-<translation id="668132230070712111">Videoklips ir saglabāts Brave diskā</translation>
+<translation id="7691784300114873847">Crux mēģina ievadīt jūsu paroli lietotnē <ph name="APP_NAME"/>.</translation>
+<translation id="668132230070712111">Videoklips ir saglabāts Crux diskā</translation>
 <translation id="6681790815630918386">CVC saglabāts</translation>
 <translation id="6687230248707087982">Aploksne (vienkārša)</translation>
 <translation id="6687335167692595844">Tika pieprasīts fonta lielums</translation>
@@ -3484,7 +3484,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="6927878187051807444">kameras faili un ekrānuzņēmumi</translation>
 <translation id="8053763150868966043"><ph name="BEGIN_BOLD"/>Jūsu noklusējuma meklētājprogramma ļauj veikt meklēšanu tīmeklī un nodrošina Crux funkcijas<ph name="END_BOLD"/>, piemēram, meklēšanu adreses joslā un pēc attēliem tīmekļa lapās. Ja jūsu meklētājprogramma neatbalsta kādu funkciju, iespējams, šī funkcija nebūs pieejama.</translation>
 <translation id="682780861464760533">Šis vārds ir no jūsu Crux konta</translation>
-<translation id="6935077351544118151">Tagad varat automātiski aizpildīt lojalitātes karšu datus no lietotnes Brave maks</translation>
+<translation id="6935077351544118151">Tagad varat automātiski aizpildīt lojalitātes karšu datus no lietotnes Crux maks</translation>
 <translation id="6935179587384421592"><ph name="SIZE"/>. Dažas vietnes nākamā apmeklējuma laikā, iespējams, tiks ielādētas lēnāk.</translation>
 <translation id="6936976777388162184">Šī ierīce ir daļa no komplekta, un to nevar reģistrēt licencei Kiosk &amp; Signage Upgrade.</translation>
 <translation id="6942444979237658241">Komentāri — <ph name="GROUP_NAME"/></translation>
@@ -3520,7 +3520,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="6973988895180423160">3,5 x 5 collas</translation>
 <translation id="6976229914347655621">Jūsu organizācijas pieprasītie paplašinājumi joprojām būs ieslēgti. Lai iegūtu plašāku informāciju, pārejiet uz vietni <ph name="BEGIN_LINK"/>chrome://extensions<ph name="END_LINK"/>.</translation>
 <translation id="6978236010531171013">Tomēr kopīgot</translation>
-<translation id="6979158407327259162">Brave disks</translation>
+<translation id="6979158407327259162">Crux disks</translation>
 <translation id="6979440798594660689">Izslēgt skaņu (noklusējums)</translation>
 <translation id="6983783921975806247">Reģistrētais OID</translation>
 <translation id="6984095691972094111">Es mēģinu apgūt jaunu valodu. Izveido viktorīnu, kas man palīdzēs vingrināties lietot vārdu krājumu un gramatiku.</translation>
@@ -3564,7 +3564,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="7058163556978339998"><ph name="BROWSER"/> apstiprināja, ka <ph name="ISSUER"/> izsniedza šīs vietnes sertifikātu.</translation>
 <translation id="7058774143982824355">CSV failā saglabātu paroļu parsētāja pakalpojums</translation>
 <translation id="7059913660448028407">Pašlaik nav pieejams</translation>
-<translation id="7062344833049251424">Lai nākamreiz veiktu maksājumu ātrāk, saglabājiet kartes datus un norēķinu adresi lietotnē Brave maks.</translation>
+<translation id="7062344833049251424">Lai nākamreiz veiktu maksājumu ātrāk, saglabājiet kartes datus un norēķinu adresi lietotnē Crux maks.</translation>
 <translation id="451301936389928787">Crux iestatījumos pievienojiet un pārvaldiet adreses.</translation>
 <translation id="7063157783216323487">Zaļa 2</translation>
 <translation id="7064851114919012435">Kontaktinformācija</translation>
@@ -3627,7 +3627,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 <translation id="7162277662076933695">Viedkaršu lasītājs</translation>
 <translation id="7163295244162773898">{0,plural, =1{Vai kopēt konfidenciālu failu?}zero{Vai kopēt konfidenciālus failus?}one{Vai kopēt konfidenciālus failus?}other{Vai kopēt konfidenciālus failus?}}</translation>
 <translation id="7168625890036931112">Ierobežojums “<ph name="DATA_CONTROLS_RESTRICTION"/>” šajā platformā netiek atbalstīts.</translation>
-<translation id="7170930892977483182">Tiks dzēsti visi drošības kodi, kas ir saglabāti jūsu ierīcē un lietotnē Brave maks.</translation>
+<translation id="7170930892977483182">Tiks dzēsti visi drošības kodi, kas ir saglabāti jūsu ierīcē un lietotnē Crux maks.</translation>
 <translation id="717330890047184534">GAIA ID:</translation>
 <translation id="7173338713290252554">Cenu vēsture tīmeklī</translation>
 <translation id="7174545416324379297">Apvienota</translation>
@@ -3671,7 +3671,7 @@ Varat arī sazināties ar vietnes īpašnieku un ieteikt jaunināt vietni uz pro
 Papildu informācija:
 <ph name="DEBUG_INFO"/></translation>
 <translation id="7252424535852086046">Lai dzēstu šos datus, pārejiet uz to pārvaldības iestatījumiem.</translation>
-<translation id="7253051586755429279">Kompensācijas numura droša atjaunināšana Brave makā</translation>
+<translation id="7253051586755429279">Kompensācijas numura droša atjaunināšana Crux makā</translation>
 <translation id="7255540419660272073">Poga “Nepatīk”; nospiediet taustiņu Enter, lai atvērtu veidlapu un iesniegtu detalizētu atsauksmi par to, kāpēc jums nepatīk; <ph name="THUMBS_DOWN_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/></translation>
 <translation id="7256634549594854023">Aizmugurējā paplāte</translation>
 <translation id="725866823122871198">Nevar izveidot privātu savienojumu ar <ph name="BEGIN_BOLD"/><ph name="DOMAIN"/><ph name="END_BOLD"/>, jo jūsu datora datums un laiks (<ph name="DATE_AND_TIME"/>) nav pareizs.</translation>
@@ -3679,21 +3679,21 @@ Papildu informācija:
 <translation id="7261463765917514051">Droši norēķini, izmantojot automātisko aizpildi</translation>
 <translation id="7265608370113700582">Adrese ir pieejama tikai šajā ierīcē.</translation>
 <translation id="7266094331715305887">lietotnes ierīcē</translation>
-<translation id="7268742523336093718">Pases droša pievienošana lietotnei Brave maks</translation>
+<translation id="7268742523336093718">Pases droša pievienošana lietotnei Crux maks</translation>
 <translation id="7269151392155523061">Saīsne nedrīkst būt tāda pati kā meklēšanas apkopotāja atslēgvārds, kas definēts politikā <ph name="SEARCH_AGGREGATOR_SETTINGS_POLICY"/>: <ph name="SHORTCUT_NAME"/></translation>
 <translation id="7271135282910524932">Radās problēma ar jūsu organizācijas iestatītajiem aizsardzības līdzekļiem vai politikām. Vēlāk mēģiniet vēlreiz vai sazinieties ar savu administratoru.</translation>
-<translation id="7273111226200291353">Jūsu lejupielādētie faili tiek nosūtīti uz Brave Cloud vai trešajām pusēm, lai veiktu analīzi. Piemēram, šie faili var tikt pārmeklēti, lai konstatētu, vai tajos ir sensitīvi dati vai ļaunprātīga programmatūra, un uzglabāti saskaņā ar uzņēmuma politikām, turklāt tie var būt redzami jūsu administratoram.</translation>
+<translation id="7273111226200291353">Jūsu lejupielādētie faili tiek nosūtīti uz Crux Cloud vai trešajām pusēm, lai veiktu analīzi. Piemēram, šie faili var tikt pārmeklēti, lai konstatētu, vai tajos ir sensitīvi dati vai ļaunprātīga programmatūra, un uzglabāti saskaņā ar uzņēmuma politikām, turklāt tie var būt redzami jūsu administratoram.</translation>
 <translation id="7275334191706090484">Pārvaldītās grāmatzīmes</translation>
 <translation id="7278933725460302617">Tagad izmantojat izolēto režīmu</translation>
 <translation id="2857715230968711382"><ph name="CHANGE_GOOGLE_PASSWORD_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Lai nomainītu Crux konta paroli, nospiediet tabulēšanas taustiņu un pēc tam — taustiņu Enter.</translation>
 <translation id="7286908876112207905">Šī satura ielīmēšana šajā vietnē nav atļauta</translation>
 <translation id="7291578327729322058">Autovadītāja apliecības pievienošana</translation>
 <translation id="7292031607255951991">Saņēmēja vārds</translation>
-<translation id="7297228218361240128">Informācijas saglabāšana lietotnē Brave maks no skatītajām lapām</translation>
+<translation id="7297228218361240128">Informācijas saglabāšana lietotnē Crux maks no skatītajām lapām</translation>
 <translation id="7298195798382681320">Ieteicams</translation>
 <translation id="7299471494012161875">Pievienotās perifērās attēlojuma ierīces</translation>
 <translation id="7299721129597238157">Dzēst grāmatzīmi</translation>
-<translation id="7299769361777046949">Pārvaldiet lojalitātes kartes lietotnē Brave maks</translation>
+<translation id="7299769361777046949">Pārvaldiet lojalitātes kartes lietotnē Crux maks</translation>
 <translation id="7304030187361489308">Augsts</translation>
 <translation id="4395924994758366901">Pārvaldīt Crux konta konfidencialitātes iestatījumus</translation>
 <translation id="7305756307268530424">Sākt lēnāk</translation>
@@ -3770,7 +3770,7 @@ Papildu informācija:
       &lt;/ol&gt;</translation>
 <translation id="7410852728357935715">Apraide uz ierīci</translation>
 <translation id="741204030948306876">Jā, piekrītu</translation>
-<translation id="7412081313067625215">Jūsu karte ir saglabāta lietotnē Brave maks, lai turpmākajos pirkumos tās informāciju varētu aizpildīt automātiski.</translation>
+<translation id="7412081313067625215">Jūsu karte ir saglabāta lietotnē Crux maks, lai turpmākajos pirkumos tās informāciju varētu aizpildīt automātiski.</translation>
 <translation id="7416351320495623771">Pārvaldīt paroles…</translation>
 <translation id="741772962178517671">Affirm</translation>
 <translation id="7419106976560586862">Profila ceļš</translation>
@@ -3816,7 +3816,7 @@ Papildu informācija:
 <translation id="7485870689360869515">Dati netika atrasti.</translation>
 <translation id="7486880426035242089">OneDrive</translation>
 <translation id="7489255442002627311"><ph name="BNPL_ISSUER_NAME"/> pārbaudīs jūsu piemērotību (tas neietekmēs jūsu kredīta rādītājus). Ja piemērotība tiks apstiprināta, <ph name="BNPL_ISSUER_NAME"/> nodrošinās maksājumu plānus, no kuriem varēsiet izvēlēties, un varēsiet pabeigt pirkumu.</translation>
-<translation id="7489919936111034362">Jūsu Brave diska krātuve ir pilna.</translation>
+<translation id="7489919936111034362">Jūsu Crux diska krātuve ir pilna.</translation>
 <translation id="7490622939531327327">Viedāka veidlapu izpratne</translation>
 <translation id="7495528107193238112">Šis saturs ir bloķēts. Lai novērstu problēmu, sazinieties ar vietnes īpašnieku.</translation>
 <translation id="3175106251313302371">Rādīt e-maku un Pix kā iespējas, kad veicat pirkumus pārlūkā Crux</translation>
@@ -3862,10 +3862,10 @@ Papildu informācija:
 <translation id="7561202748196702434">pārlūkošana izolētā režīmā</translation>
 <translation id="7561784249784255101">Ciparvideodisks</translation>
 <translation id="7567204685887185387">Šis serveris nevarēja pierādīt, ka šī ir vietne <ph name="DOMAIN"/>; tās drošības sertifikāts, iespējams, ir izveidots krāpnieciski. Iespējams, tas ir nepareizas konfigurācijas dēļ vai arī kāds ir ļaunprātīgi izmantojis jūsu savienojumu.</translation>
-<translation id="8661288256654172117">Pārlūkā Brave tiek mēģināts ievadīt jūsu paroli vietnē <ph name="APP_NAME"/>.</translation>
+<translation id="8661288256654172117">Pārlūkā Crux tiek mēģināts ievadīt jūsu paroli vietnē <ph name="APP_NAME"/>.</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{Neviena cilne}=1{Viena cilne šajā ierīcē}zero{# ciļņu šajā ierīcē}one{# cilne šajā ierīcē}other{# cilnes šajā ierīcē}}</translation>
 <translation id="7569983096843329377">Melna</translation>
-<translation id="7570524564113479209">ID kartes atjaunināšana lietotnē Brave maks</translation>
+<translation id="7570524564113479209">ID kartes atjaunināšana lietotnē Crux maks</translation>
 <translation id="7570862164055912832">Kompensācijas numuri</translation>
 <translation id="2153725407532431107">Crux MI režīms</translation>
 <translation id="7575207903026901870">Ieteikuma noņemšanas poga, nospiediet ievadīšanas taustiņu, lai noņemtu šo ieteikumu</translation>
@@ -3878,7 +3878,7 @@ Papildu informācija:
 <translation id="7584287158780898016">Brīdinājumu iespējošana par cenu izsekošanu</translation>
 <translation id="7586676035079382730">Paziņojumi nav atļauti</translation>
 <translation id="7588707273764747927">Pārneses papīrs</translation>
-<translation id="8492508688553753267">Jūsu Brave kontā var būt saglabātas jūsu <ph name="BEGIN_LINK_GAA"/>Gemini Apps darbības<ph name="END_LINK_GAA"/>.</translation>
+<translation id="8492508688553753267">Jūsu Crux kontā var būt saglabātas jūsu <ph name="BEGIN_LINK_GAA"/>Gemini Apps darbības<ph name="END_LINK_GAA"/>.</translation>
 <translation id="7591288787774558753">Vai kopīgot konfidenciālu saturu?</translation>
 <translation id="7591636454931265313"><ph name="EMBEDDED_URL"/> vēlas izmantot sīkfailus un vietnes datus šeit: <ph name="TOP_LEVEL_URL"/></translation>
 <translation id="7592362899630581445">Servera sertifikātā ir pārkāpti nosaukuma ierobežojumi.</translation>
@@ -3888,7 +3888,7 @@ Papildu informācija:
 <translation id="7599089013883397081">Lejupielādei iestājās noildze</translation>
 <translation id="2437899040928812010">Jautāt Crux par šo lapu</translation>
 <translation id="7606123685356405076">Gemini 3 modeļi</translation>
-<translation id="760632772920590778">Transportlīdzekļa informācijas saglabāšana lietotnē Brave maks</translation>
+<translation id="760632772920590778">Transportlīdzekļa informācijas saglabāšana lietotnē Crux maks</translation>
 <translation id="7610193165460212391">Vērtība pārsniedz diapazonu: <ph name="VALUE"/>.</translation>
 <translation id="761261689936461781">Plats</translation>
 <translation id="7613889955535752492">Derīguma termiņš: <ph name="EXPIRATION_MONTH"/>/<ph name="EXPIRATION_YEAR"/></translation>
@@ -3910,13 +3910,13 @@ Papildu informācija:
 <translation id="4982082907016489032">Vai noņemt kredītkarti no pārlūka Crux?</translation>
 <translation id="7637586430889951925">{COUNT,plural, =0{Nav}=1{1 parole jūsu kontā (<ph name="DOMAIN_LIST"/>)}zero{# paroles jūsu kontā (<ph name="DOMAIN_LIST"/>)}one{# parole jūsu kontā (<ph name="DOMAIN_LIST"/>)}other{# paroles jūsu kontā (<ph name="DOMAIN_LIST"/>)}}</translation>
 <translation id="7638605456503525968">Seriālie porti</translation>
-<translation id="7644100755247241229">Sūtiet naudu draugiem un uzņēmumiem lietotnē Brave maks, izmantojot Pix</translation>
+<translation id="7644100755247241229">Sūtiet naudu draugiem un uzņēmumiem lietotnē Crux maks, izmantojot Pix</translation>
 <translation id="7040150532019601592">Nupat izmantotā parole ir atklāta datu aizsardzības pārkāpuma dēļ. Crux paroļu pārvaldnieks iesaka nekavējoties nomainīt paroli.</translation>
 <translation id="7647206758853451655">Drukas kvalitāte</translation>
 <translation id="7648133459447652947">Lai parādītu kursoru, pārslēgtu lietotnes, atkārtoti ielādētu lapu vai pārietu atpakaļ</translation>
 <translation id="764847582138410250">Skenējiet, lai pierakstītos, izmantojot tālruni</translation>
 <translation id="7648527891719919697">Šī vietne joprojām būs bloķēta, jo <ph name="BEGIN_ANDROID_SETTINGS_LINK"/>Android iestatījumos<ph name="END_ANDROID_SETTINGS_LINK"/> esat ieslēdzis papildu aizsardzību. <ph name="BEGIN_LEARN_MORE_LINK"/>Uzziniet vairāk par šo brīdinājumu<ph name="END_LEARN_MORE_LINK"/>.</translation>
-<translation id="7648900539798595789">Zināmā ceļotāja numura saglabāšana lietotnē Brave maks</translation>
+<translation id="7648900539798595789">Zināmā ceļotāja numura saglabāšana lietotnē Crux maks</translation>
 <translation id="7648992873808071793">saglabāt failus šajā ierīcē</translation>
 <translation id="7649070708921625228">Palīdzība</translation>
 <translation id="7650141368285545431">Izmantot piekļuves atslēgu no citas ierīces</translation>
@@ -3963,7 +3963,7 @@ Papildu informācija:
 <translation id="7704050614460855821"><ph name="BEGIN_LINK"/>Apmeklēt vietni <ph name="SITE"/> (nav droša)<ph name="END_LINK"/></translation>
 <translation id="7705085181312584869">Palīdzība rakstīšanā</translation>
 <translation id="7705992072972338699">Optiskais disks (augsti glancēts)</translation>
-<translation id="7706689436519265630">Jūsu kopētie vai pārvietotie faili tiek nosūtīti uz Brave mākoni vai trešajām pusēm, lai veiktu analīzi. Piemēram, saturs var tikt pārmeklēts, lai konstatētu, vai tajā nav ietverti sensitīvi dati vai ļaunprātīga programmatūra, un tas var tikt glabāts saskaņā ar uzņēmuma politikām.</translation>
+<translation id="7706689436519265630">Jūsu kopētie vai pārvietotie faili tiek nosūtīti uz Crux mākoni vai trešajām pusēm, lai veiktu analīzi. Piemēram, saturs var tikt pārmeklēts, lai konstatētu, vai tajā nav ietverti sensitīvi dati vai ļaunprātīga programmatūra, un tas var tikt glabāts saskaņā ar uzņēmuma politikām.</translation>
 <translation id="7709934467582922028">E-pasta adreses verifikācijas uzvedne ir aizvērta.</translation>
 <translation id="7714351089363296478">Jūs tikko apmeklējāt</translation>
 <translation id="7714404809393719981">Fotopapīrs (pusglancēts)</translation>
@@ -4005,7 +4005,7 @@ Papildu informācija:
 <translation id="7773005668374414287">Tāda pati secība, apdrukātā puse uz augšu</translation>
 <translation id="7779418012194492374">Atsaukt piešķirto atļauju piekļūt ierīcei <ph name="DEVICE_NAME"/></translation>
 <translation id="7781829728241885113">Vakar</translation>
-<translation id="7782228658217918863">Identifikācijas kartes saglabāšana lietotnē Brave maks</translation>
+<translation id="7782228658217918863">Identifikācijas kartes saglabāšana lietotnē Crux maks</translation>
 <translation id="7782465647372057580">Konta informācija tiek šifrēta un aizsargāta.</translation>
 <translation id="7785471469930192436">Skatiet savas meklētājprogrammas norādījumus par meklēšanas vēstures dzēšanu, ja šāda iespēja ir pieejama</translation>
 <translation id="7785790577395078482">šo planšetdatoru</translation>
@@ -4168,7 +4168,7 @@ Papildu informācija:
 <translation id="880462013002041973">Ātri izveidot jaunu Crux izklājlapu</translation>
 <translation id="8075898834294118863">Pārvaldīt vietnes iestatījumus</translation>
 <translation id="8076492880354921740">Cilnes</translation>
-<translation id="546884209099464360">Jūsu Brave kontam var būt citu veidu pārlūkošanas vēstures dati vietnē <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, piemēram, <ph name="BEGIN_LINK_GAA"/>Gemini Apps darbības<ph name="END_LINK_GAA"/>.</translation>
+<translation id="546884209099464360">Jūsu Crux kontam var būt citu veidu pārlūkošanas vēstures dati vietnē <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, piemēram, <ph name="BEGIN_LINK_GAA"/>Gemini Apps darbības<ph name="END_LINK_GAA"/>.</translation>
 <translation id="8077465698530018904">Noņemt atlasīto reģionu</translation>
 <translation id="8077669823243888800">Ķīniešu aploksne 8</translation>
 <translation id="8078006011486731853">{0,plural, =1{Vai augšupielādēt konfidenciālo failu?}zero{Vai augšupielādēt konfidenciālos failus?}one{Vai augšupielādēt konfidenciālos failus?}other{Vai augšupielādēt konfidenciālos failus?}}</translation>
@@ -4217,7 +4217,7 @@ Papildu informācija:
 <translation id="8155253549374198915">Pēdējās atvērtās cilnes</translation>
 <translation id="978770609792736127">Lai aizsargātu jūs pārlūkošanas laikā, pārlūkā Crux ir iebūvētas drošības funkcijas, piemēram, funkcija Crux droša pārlūkošana, kas <ph name="BEGIN_LINK"/>nesen konstatēja ļaunprātīgu programmatūru<ph name="END_LINK"/> vietnē, kuru mēģināt apmeklēt.</translation>
 <translation id="8161095570253161196">Atsākt pārlūkošanu</translation>
-<translation id="8163468049564974856">Ieslēdziet automātisko aizpildi, lai droši norēķinātos tiešsaistē. Jūsu kartes dati lietotnē Brave maks tiek šifrēti.</translation>
+<translation id="8163468049564974856">Ieslēdziet automātisko aizpildi, lai droši norēķinātos tiešsaistē. Jūsu kartes dati lietotnē Crux maks tiek šifrēti.</translation>
 <translation id="8163866351304776260">Četri caurumi kreisajā malā</translation>
 <translation id="8164078261547504572">Vai vēlaties saņemt e-pasta ziņojumus par cenu kritumu?</translation>
 <translation id="8169175551046720804">Atslēgas “<ph name="DATA_CONTROLS_KEYS"/>” nevar iestatīt vienā vārdnīcā</translation>
@@ -4237,9 +4237,9 @@ Papildu informācija:
 <translation id="8199437620497683918">Optiskais disks (glancēts)</translation>
 <translation id="8202097416529803614">Pasūtījuma kopsavilkums</translation>
 <translation id="8202370299023114387">Konflikts</translation>
-<translation id="912225951896594871">Brave meklēšanas panelis</translation>
+<translation id="5927072140642075206">Crux meklēšanas panelis</translation>
 <translation id="8208363704094329105">300 x 400 mm</translation>
-<translation id="8208629719488976364">Jūsu izdrukāto lapu saturs un informācija par printeri tiek nosūtīta uz Brave Cloud vai trešajām pusēm, lai veiktu analīzi. Piemēram, šis saturs un informācija var tikt pārmeklēta, lai konstatētu, vai tajā ir sensitīvi dati, un uzglabāta saskaņā ar uzņēmuma politikām, turklāt tā var būt redzama jūsu administratoram.</translation>
+<translation id="8208629719488976364">Jūsu izdrukāto lapu saturs un informācija par printeri tiek nosūtīta uz Crux Cloud vai trešajām pusēm, lai veiktu analīzi. Piemēram, šis saturs un informācija var tikt pārmeklēta, lai konstatētu, vai tajā ir sensitīvi dati, un uzglabāta saskaņā ar uzņēmuma politikām, turklāt tā var būt redzama jūsu administratoram.</translation>
 <translation id="8210490490377416373">Atlasīt politikas nosaukumu</translation>
 <translation id="8211406090763984747">Savienojums ir drošs</translation>
 <translation id="8213803874191593803">{NUM_SOURCES,plural, =1{un vēl 1 avots}zero{un vēl # avotu}one{un vēl # avots}other{un vēl # avoti}}</translation>
@@ -4265,7 +4265,7 @@ Papildu informācija:
 <translation id="8249296373107784235">Priekšlaikus pārtraukt</translation>
 <translation id="7166560490624753859">Šī adrese pašlaik ir saglabāta šajā ierīcē. Lai izmantotu šo adresi citos Crux produktos, saglabājiet to savā Crux kontā (<ph name="ACCOUNT"/>).</translation>
 <translation id="8250533425540303610">Notiek valodas pakotnes “<ph name="LANGUAGE"/>” instalēšana…</translation>
-<translation id="8252991034201168845">Poga “Pārvaldīt pieejamības iestatījumus”. Lai Brave OS iestatījumos personalizētu pieejamības rīkus, nospiediet taustiņu Enter.</translation>
+<translation id="8252991034201168845">Poga “Pārvaldīt pieejamības iestatījumus”. Lai Crux OS iestatījumos personalizētu pieejamības rīkus, nospiediet taustiņu Enter.</translation>
 <translation id="8253091569723639551">Jānorāda norēķinu adrese.</translation>
 <translation id="8257387598443225809">Šī lietotne ir paredzēta mobilajām ierīcēm</translation>
 <translation id="8258311291367036761">Vai vari man palīdzēt kaut ko apdomāt?</translation>
@@ -4285,7 +4285,7 @@ Papildu informācija:
 <translation id="8280630997017109758">11. paplāte</translation>
 <translation id="8281886186245836920">Izlaist</translation>
 <translation id="8282292167096638950">Dzēst autovadītāja apliecību</translation>
-<translation id="828282277746732142">IBAN saglabāšana lietotnē Brave maks</translation>
+<translation id="828282277746732142">IBAN saglabāšana lietotnē Crux maks</translation>
 <translation id="8282947398454257691">uzzināt jūsu unikālo ierīces identifikatoru</translation>
 <translation id="8283946103133796868">Aprēķini manu vidējo sekmju rādītāju</translation>
 <translation id="8927468025532925340">Crux iestatījumos pārvaldiet funkciju Droša pārlūkošana un citas opcijas.</translation>
@@ -4304,7 +4304,7 @@ Papildu informācija:
 <translation id="8297545700510100061">Sīkfaili un citi vietņu dati tiek izmantoti, lai saglabātu jūsu datus un tos izmantotu, piemēram, kad pierakstāties, vai reklāmu personalizēšanai. Lai pārvaldītu visu vietņu sīkfailus, pārejiet uz sadaļu <ph name="SETTINGS"/>.</translation>
 <translation id="8298115750975731693">Iespējams, izmantotajā Wi-Fi tīklā (<ph name="WIFI_NAME"/>) tiks pieprasīts apmeklēt vietni <ph name="BEGIN_BOLD"/><ph name="LOGIN_URL"/><ph name="END_BOLD"/>.</translation>
 <translation id="8298399736867690281">Karte ir saglabāta tikai ierīcē</translation>
-<translation id="8300302621078931927">ID kartes droša saglabāšana Brave makā</translation>
+<translation id="8300302621078931927">ID kartes droša saglabāšana Crux makā</translation>
 <translation id="8301894345671534559">Ievadīt kodu</translation>
 <translation id="830342764194666561">Tika mainīti vietnes iestatījumi</translation>
 <translation id="830498451218851433">Locījums uz pusēm</translation>
@@ -4347,7 +4347,7 @@ Papildu informācija:
 <translation id="8371841335382565017">Rādīt ierīču sarakstu apraidei</translation>
 <translation id="8371889962595521444">Pielāgoti saknes sertifikāti</translation>
 <translation id="8374636051559112948">Atšķiras</translation>
-<translation id="2790916299775928255">Brave meklēšanas sānu panelis</translation>
+<translation id="3330264575743871593">Crux meklēšanas sānu panelis</translation>
 <translation id="8377507422902936905">Pasūtījumi</translation>
 <translation id="837840316697671463">Ja neizdodas atrast kādu failu ierīcē, meklējiet to pakalpojumā <ph name="CLOUD_PROVIDER"/>.</translation>
 <translation id="8378714024927312812">Pārvalda jūsu organizācija</translation>
@@ -4357,7 +4357,7 @@ Papildu informācija:
 <translation id="8389532092404711541">Parasti: <ph name="LOW_PRICE"/></translation>
 <translation id="8390725133630534698">Saskaņā ar administratora iestatīto politiku kopīgošana no <ph name="ORIGIN_NAME"/> uz <ph name="VM_NAME"/> ir bloķēta.</translation>
 <translation id="8392783408127179588">Notiek politiku atkārtota ielāde</translation>
-<translation id="8393948304336153065">Autovadītāja apliecības informācijas atjaunināšana lietotnē Brave maks</translation>
+<translation id="8393948304336153065">Autovadītāja apliecības informācijas atjaunināšana lietotnē Crux maks</translation>
 <translation id="8396522675989118466">Tas ir <ph name="NUMBER_OF_DIGITS"/> ciparu kods, kas norādīts šeit: <ph name="SIDE_OF_CARD"/></translation>
 <translation id="8398335999901363925">Maksājumu veidi, kas pieejami aizpildīšanai pieskaroties, ir atvērti pilnā augstumā.</translation>
 <translation id="8398446215576328011">Atcelt piemērotās politikas</translation>
@@ -4396,9 +4396,9 @@ Papildu informācija:
 <translation id="8449155699563577224">17 x 24 collas</translation>
 <translation id="8449836157089738489">Atvērt visu jaunā ciļņu grupā</translation>
 <translation id="8451518040456311377">Saglabāt un aizpildīt identifikācijas dokumentu informāciju</translation>
-<translation id="1785963607001474601">Administrators var attālināti veikt izmaiņas jūsu profilā un pārlūkā, analizēt informāciju par pārlūku, izmantojot pārskatus, kā arī veikt citus nepieciešamos uzdevumus. Darbības šajā ierīcē var pārvaldīt arī ārpus pārlūka Brave.  <ph name="BEGIN_LINK"/>Uzziniet vairāk<ph name="END_LINK"/>.</translation>
+<translation id="1785963607001474601">Administrators var attālināti veikt izmaiņas jūsu profilā un pārlūkā, analizēt informāciju par pārlūku, izmantojot pārskatus, kā arī veikt citus nepieciešamos uzdevumus. Darbības šajā ierīcē var pārvaldīt arī ārpus pārlūka Crux.  <ph name="BEGIN_LINK"/>Uzziniet vairāk<ph name="END_LINK"/>.</translation>
 <translation id="8456383681414356368">Ekrāna apakšdaļas lapa ir aizvērta.</translation>
-<translation id="8456775115498700722">Tagad varat automātiski aizpildīt savu <ph name="CARD_ISSUER_NAME"/> karšu informāciju, jo jūsu <ph name="CARD_ISSUER_NAME"/> konts ir saistīts ar Brave Pay.</translation>
+<translation id="8456775115498700722">Tagad varat automātiski aizpildīt savu <ph name="CARD_ISSUER_NAME"/> karšu informāciju, jo jūsu <ph name="CARD_ISSUER_NAME"/> konts ir saistīts ar Crux Pay.</translation>
 <translation id="8457125768502047971">Nenoteiktu periodu</translation>
 <translation id="8458202188076138974">Letter Extra</translation>
 <translation id="8461289985785035071">Kompensācijas numura rediģēšana</translation>
@@ -4524,7 +4524,7 @@ Papildu informācija:
 <translation id="8712637175834984815">Sapratu!</translation>
 <translation id="6804882040582411624">Tikko pārlūkā Crux tika atzīmēta tīmekļa vietne, kuru mēģinājāt apmeklēt. Palīdziet mums uzlabot šos brīdinājumus, aizpildot vienas minūtes aptauju.</translation>
 <translation id="8716983145825913456">Transportlīdzekļa informācijas droša saglabāšana</translation>
-<translation id="8717177139469452440">Pases droša saglabāšana Brave makā</translation>
+<translation id="8717177139469452440">Pases droša saglabāšana Crux makā</translation>
 <translation id="8718314106902482036">Maksājums nav pabeigts</translation>
 <translation id="8719263113926255150"><ph name="ENTITY"/>, <ph name="DESCRIPTION"/>, meklēšanas ieteikums</translation>
 <translation id="8719528812645237045">Vairāki caurumi augšdaļā</translation>
@@ -4545,7 +4545,7 @@ Papildu informācija:
 <translation id="8753913772043329557">Politiku žurnāli</translation>
 <translation id="8755125092386286553">A4x9</translation>
 <translation id="875657606603537618">iegultais saturs</translation>
-<translation id="8757526089434340176">Pieejams Brave Pay piedāvājums</translation>
+<translation id="8757526089434340176">Pieejams Crux Pay piedāvājums</translation>
 <translation id="5780558847240537054">Varat rediģēt savu vārdu savā <ph name="BEGIN_LINK"/>Crux kontā<ph name="END_LINK"/> (<ph name="ACCOUNT"/>).</translation>
 <translation id="8759274551635299824">Kartes derīguma termiņš ir beidzies</translation>
 <translation id="87601671197631245">Šajā vietnē tiek izmantota novecojusi drošības konfigurācija, tādēļ var tikt atklāta jūsu informācija (piemēram, paroles, ziņojumi vai kredītkaršu dati), kad tā tiek nosūtīta uz šo vietni.</translation>
@@ -4565,7 +4565,7 @@ Papildu informācija:
 <translation id="8776789089819232268">Visi jūsu pasūtījumi</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">Kad iesniedzat pieprasījumu par uzlabotu automātisko aizpildi, jūsu lietojuma dati, pieprasījumi un lapas informācija tiek kopīgota ar uzņēmumu Crux, lai uzlabotu automātisko aizpildi.</translation>
-<translation id="514805123051954646">Poga “Tulkot lapu”. Aktivizējiet, lai tulkotu šo lapu, izmantojot Brave tulkotāju.</translation>
+<translation id="7291863172924635051">Poga “Tulkot lapu”. Aktivizējiet, lai tulkotu šo lapu, izmantojot Crux tulkotāju.</translation>
 <translation id="8790007591277257123">&amp;Atcelt dzēšanas atsaukšanu</translation>
 <translation id="8790668801880409584">Saglabāt un aizpildīt informāciju par ceļošanu</translation>
 <translation id="8792272652220298572">Plastmasa (glancēta)</translation>
@@ -4621,9 +4621,9 @@ Papildu informācija:
 <translation id="8877356245007430672">Izveido atskaņošanas sarakstu pēc mana noskaņojuma</translation>
 <translation id="888117890813270681">Laukam “<ph name="DATA_CONTROLS_RESTRICTION"/>” nevar iestatīt vērtību “<ph name="DATA_CONTROLS_LEVEL"/>”.</translation>
 <translation id="888169490072887292">Atrodi ģimenēm piemērotus restorānus, kas piedāvā ēdienkarti bērniem</translation>
-<translation id="8883863364960302898">Brave diska mape</translation>
+<translation id="8883863364960302898">Crux diska mape</translation>
 <translation id="8884537526797090108">Konfidenciālu saturu nevar ierakstīt</translation>
-<translation id="8889525327610245418">Autovadītāja apliecības informācijas droša atjaunināšana Brave makā</translation>
+<translation id="8889525327610245418">Autovadītāja apliecības informācijas droša atjaunināšana Crux makā</translation>
 <translation id="8890516388109605451">Avoti</translation>
 <translation id="8891031436559779793">Jūs saņemsiet paziņojumu, ja kādā vietnē tiks konstatēts cenas kritums.</translation>
 <translation id="8891727572606052622">Nederīgs starpniekservera režīms.</translation>
@@ -4729,7 +4729,7 @@ Papildu informācija:
 <translation id="9073799351042754113">Jūs esat izvēlējies izslēgt drošības brīdinājumus šai vietnei.</translation>
 <translation id="907426083053157749"><ph name="MANUFACTURER"/> tālrunis</translation>
 <translation id="9075717835386447447">Gaiši brūna 1</translation>
-<translation id="8582968438435503394">Lai sniegtu ieteikumus un uzlabotu šo funkciju, ar uzņēmumu Brave tiek kopīgots lapas URL un saturs. Jebkurā laikā varat pārdomāt un <ph name="LEARN_MORE"/>.</translation>
+<translation id="8582968438435503394">Lai sniegtu ieteikumus un uzlabotu šo funkciju, ar uzņēmumu Crux tiek kopīgots lapas URL un saturs. Jebkurā laikā varat pārdomāt un <ph name="LEARN_MORE"/>.</translation>
 <translation id="9078964945751709336">Nepieciešama plašāka informācija.</translation>
 <translation id="9080712759204168376">Pasūtījuma kopsavilkums</translation>
 <translation id="908365381820697818">Tagad varat atrast un aizpildīt informāciju no pakalpojuma Gmail un citiem avotiem</translation>
@@ -4765,7 +4765,7 @@ Papildu informācija:
 <translation id="9141435142213469335">Adreses saglabāšana ar papildu informāciju</translation>
 <translation id="9141510259469546089">Minimālā pirkuma summa: <ph name="CHECKOUT_AMOUNT_MINIMUM"/></translation>
 <translation id="9141672681283222114">Atļauts šoreiz izmantot PR</translation>
-<translation id="9143898823728499852">Varat automātiski aizpildīt šīs kartes informāciju, jo jūsu <ph name="CARD_ISSUER_NAME"/> konts ir saistīts ar Brave Pay.</translation>
+<translation id="9143898823728499852">Varat automātiski aizpildīt šīs kartes informāciju, jo jūsu <ph name="CARD_ISSUER_NAME"/> konts ir saistīts ar Crux Pay.</translation>
 <translation id="9144951720726881238">Derīguma termiņš:</translation>
 <translation id="9145910032514306808">Vēlreiz <ph name="BEGIN_LINK"/>pierakstieties<ph name="END_LINK"/> un pēc tam atgriezieties šajā cilnē, lai saņemtu palīdzību rakstīšanā.</translation>
 <translation id="9148507642005240123">&amp;Atsaukt labojumu</translation>
@@ -4788,11 +4788,11 @@ Papildu informācija:
 <translation id="9173995187295789444">Notiek Bluetooth ierīču meklēšana...</translation>
 <translation id="917450738466192189">Servera sertifikāts ir nederīgs.</translation>
 <translation id="9174917557437862841">Ciļņu pārslēgšanas poga. Nospiediet ievadīšanas taustiņu, lai pārslēgtu šo cilni.</translation>
-<translation id="9177283544810807743">Šis PDF fails nav pieejams. Notiek teksta iegūšana. Pakalpojumu nodrošina Brave MI.</translation>
+<translation id="9177283544810807743">Šis PDF fails nav pieejams. Notiek teksta iegūšana. Pakalpojumu nodrošina Crux MI.</translation>
 <translation id="3098241273721250508">Pārvaldiet savu maksājumu un kredītkaršu informāciju Crux iestatījumos.</translation>
 <translation id="9179766227052716237">Ziņojums no jūsu organizācijas: “<ph name="CUSTOM_MESSAGE"/>”</translation>
 <translation id="9179907736442194268">Saņemiet e-pasta brīdinājumus, ja kādā vietnē tiek konstatēts cenas kritums.</translation>
-<translation id="9183302530794969518">Brave dokumenti</translation>
+<translation id="9183302530794969518">Crux dokumenti</translation>
 <translation id="9183425211371246419"><ph name="HOST_NAME"/> izmanto neatbalstītu protokolu.</translation>
 <translation id="918454845714257218">Pārbaudiet kodu (atrodas šeit: <ph name="SIDE_OF_CARD"/>) un mēģiniet vēlreiz.</translation>
 <translation id="6899018320627979903">Poga “Iestatīt Crux kā noklusējuma pārlūku”. Aktivizējiet, lai iestatītu Crux kā sistēmas noklusējuma pārlūku.</translation>
@@ -4834,13 +4834,13 @@ Papildu informācija:
 <translation id="859960617734630289"><ph name="CREATE_GOOGLE_SITE_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Lai ātri izveidotu jaunu vietni pakalpojumā Crux vietnes, nospiediet tabulēšanas taustiņu un pēc tam — taustiņu Enter.</translation>
 <translation id="949026252328034572">Vairāki dalībnieki (<ph name="MEMBER_COUNT"/>) pievienojās ciļņu grupai “<ph name="GROUP_NAME"/>”.</translation>
 <translation id="949314938206378263">Jūs lūdzāt atļauju apmeklēt šo vietni. Kāds no jūsu vecākiem var atbildēt lietotnē Family Link.</translation>
-<translation id="949484466204182817">Kompensācijas numura pievienošana lietotnei Brave maks</translation>
+<translation id="949484466204182817">Kompensācijas numura pievienošana lietotnei Crux maks</translation>
 <translation id="950533895669718124">uzzināt vairāk par šo funkciju iestatījumos</translation>
 <translation id="950736567201356821">Trīs caurumi augšdaļā</translation>
 <translation id="824628489823658384">Piekļuves atslēga • Crux paroļu pārvaldnieks</translation>
 <translation id="952165179818196872">Pievienojiet <ph name="PROVIDER"/>, lai maksātu, nepārslēdzot lietotnes</translation>
 <translation id="955429569736351433">Atļauts izmantot VR</translation>
-<translation id="5304496750543377984"><ph name="BEGIN_LINK"/>Brave sinhronizācijas iestatījumos<ph name="END_LINK"/> varat atteikties no šīs politikas.</translation>
+<translation id="6704202444804262781"><ph name="BEGIN_LINK"/>Crux sinhronizācijas iestatījumos<ph name="END_LINK"/> varat atteikties no šīs politikas.</translation>
 <translation id="95721182352849470">Dzeltena 2</translation>
 <translation id="958952958906914932">Vairāk ciļņu no citām ierīcēm</translation>
 <translation id="961372935451193190">Cilnes un faili</translation>
@@ -4849,7 +4849,7 @@ Papildu informācija:
 <translation id="961930410699694996">Ir atļauts šoreiz izmantot atrašanās vietas datus</translation>
 <translation id="962484866189421427">Šis saturs jūsu ierīcē var mēģināt instalēt maldinošas lietotnes, kas tiek uzdodas par cita veida saturu, vai vākt datus, kas var tikt izmantoti jūsu izsekošanai. <ph name="BEGIN_LINK"/>Tāpat rādīt<ph name="END_LINK"/>.</translation>
 <translation id="3964495712839163339">Saskaņā ar kādu tiesību aktu, kas ir spēkā jūsu reģionā, pārlūks Crux aicina jūs izvēlēties noklusējuma meklētājprogrammu. Šīs meklētājprogrammas ir populāras jūsu reģionā un tiek rādītas nejaušā secībā.</translation>
-<translation id="963988220224168636">Kompensācijas numura droša pievienošana lietotnei Brave maks</translation>
+<translation id="963988220224168636">Kompensācijas numura droša pievienošana lietotnei Crux maks</translation>
 <translation id="964050462028070434">Pārvaldīt paroles un piekļuves atslēgas…</translation>
 <translation id="964681140808832181">Jā, es vēlos atcelt</translation>
 <translation id="969892804517981540">Oficiālā Uzbūve</translation>
@@ -4860,7 +4860,7 @@ Papildu informācija:
 <translation id="6993972153684926394">Automātiski aizpildiet šīs kartes datus pirkumiem, kas tiek veikti pārlūkā Crux, kad šī karte ir saglabāta lietotnē Crux maks.</translation>
 <translation id="979107176848483472">Jūsu pārlūku un profilu pārvalda <ph name="DOMAIN"/></translation>
 <translation id="981121421437150478">Bezsaistē</translation>
-<translation id="98237783946365638">Identifikācijas kartes droša saglabāšana Brave makā</translation>
+<translation id="98237783946365638">Identifikācijas kartes droša saglabāšana Crux makā</translation>
 <translation id="983587187183716432">Poga <ph name="AI_ENGINE_NAME"/>; nospiediet taustiņu Enter, lai jautātu: <ph name="AI_ENGINE_NAME"/></translation>
 <translation id="984275831282074731">Maksājumu veidi</translation>
 <translation id="984950103108016064">No: <ph name="EMAIL"/></translation>
@@ -4882,7 +4882,7 @@ Papildu informācija:
 <translation id="994346157028146140">JIS B1</translation>
 <translation id="995755448277384931">IBAN pievienošana</translation>
 <translation id="995782501881226248">YouTube</translation>
-<translation id="997986563973421916">No pakalpojuma Brave Pay</translation>
+<translation id="997986563973421916">No pakalpojuma Crux Pay</translation>
 <translation id="7029809446516969842">Paroles</translation>
 <translation id="8820817407110198400">Grāmatzīmes</translation>
 <translation id="676689908809408009">Šo lapu nav iespējams apmeklēt Privātajā režīmā</translation>

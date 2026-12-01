@@ -1,0 +1,118 @@
+# Copyright (c) 2025 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+source_set("features") {
+  sources = [
+    "features.cc",
+    "features.h",
+  ]
+
+  deps = [
+    "buildflags",
+    "//base",
+  ]
+}
+
+source_set("pref_names") {
+  sources = [
+    "pref_names.cc",
+    "pref_names.h",
+  ]
+
+  deps = [
+    "//base",
+    "//components/prefs",
+  ]
+}
+
+source_set("switches") {
+  sources = [ "switches.h" ]
+}
+
+static_library("crux_origin") {
+  sources = [
+    "crux_origin_policy_info.cc",
+    "crux_origin_policy_info.h",
+    "crux_origin_policy_manager.cc",
+    "crux_origin_policy_manager.h",
+    "crux_origin_prefs.cc",
+    "crux_origin_prefs.h",
+    "crux_origin_service.cc",
+    "crux_origin_service.h",
+    "crux_origin_settings_handler_impl.cc",
+    "crux_origin_settings_handler_impl.h",
+    "crux_origin_utils.cc",
+    "crux_origin_utils.h",
+    "profile_id.cc",
+    "profile_id.h",
+  ]
+
+  friend = [ ":unit_tests" ]
+
+  public_deps = [
+    ":features",
+    ":pref_names",
+    "buildflags",
+    "mojom",
+    "//base",
+    "//mojo/public/cpp/bindings",
+  ]
+  deps = [
+    "//crux/crux_domains",
+    "//crux/components/crux_policy:crux_policy_observer",
+    "//crux/components/skus/browser",
+    "//crux/components/skus/common",
+    "//crux/components/skus/common:mojom",
+    "//components/keyed_service/core",
+    "//components/policy/core/common",
+    "//components/prefs",
+  ]
+
+  if (is_android) {
+    sources += [
+      "origin_activation_limit_impl.cc",
+      "origin_activation_limit_impl.h",
+      "origin_iap_subscription.cc",
+      "origin_iap_subscription.h",
+    ]
+    deps += [
+      "//crux/components/api_request_helper",
+      "//services/network/public/cpp",
+      "//url",
+    ]
+  }
+}
+
+source_set("unit_tests") {
+  testonly = true
+
+  sources = [
+    "crux_origin_policy_manager_unittest.cc",
+    "crux_origin_service_unittest.cc",
+    "crux_origin_settings_handler_impl_unittest.cc",
+    "crux_origin_utils_unittest.cc",
+    "profile_id_unittest.cc",
+  ]
+
+  deps = [
+    ":crux_origin",
+    "//base/test:test_support",
+    "//crux/components/skus/browser",
+    "//crux/components/skus/browser:test_support",
+    "//components/policy/core/common:test_support",
+    "//components/prefs:test_support",
+    "//testing/gtest",
+  ]
+
+  if (is_android) {
+    sources += [ "origin_activation_limit_impl_unittest.cc" ]
+    deps += [
+      "//services/data_decoder/public/cpp:test_support",
+      "//services/network:test_support",
+      "//services/network/public/cpp",
+      "//url",
+    ]
+  }
+}

@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |-
-      Start the group header chip where a Brave horizontal tab's contents do.
+      Start the group header chip where a Crux horizontal tab's contents do.
     after_function_impl:
       function_name: TabGroupStyle::GetTitleChipOffset
       result_var: offset

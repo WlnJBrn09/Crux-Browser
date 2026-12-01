@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/permissions/permission_expirations.h"
+#include "crux/components/permissions/permission_expirations.h"
 
 #include <memory>
 #include <string_view>
@@ -12,8 +12,8 @@
 #include "base/strings/string_util.h"
 #include "base/test/bind.h"
 #include "base/test/values_test_util.h"
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
-#include "brave/components/permissions/permission_lifetime_pref_names.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
+#include "crux/components/permissions/permission_lifetime_pref_names.h"
 #include "components/prefs/pref_service.h"
 #include "components/sync_preferences/testing_pref_service_syncable.h"
 #include "testing/gtest/include/gtest/gtest.h"
@@ -167,12 +167,12 @@ class PermissionExpirationsTest : public testing::Test {
       "d2xlv9fgj53n6ds3t8cs4fvzs05yzmz"};
   const GURL kOrigin2WithADAAccount{
       "https://"
-      "brave1.com__"
+      "crux1.com__"
       "addr1q8gg2r3vf9zggn48g7m8vx62rwf6warcs4k7ej8mdzmqmesj30jz7psduyk6n4n2qru"
       "d2xlv9fgj53n6ds3t8cs4fvzs05yzmz"};
   const GURL kOrigin3WithADAAccount{
       "https://"
-      "brave2.com__"
+      "crux2.com__"
       "addr1q8gg2r3vf9zggn48g7m8vx62rwf6warcs4k7ej8mdzmqmesj30jz7psduyk6n4n2qru"
       "d2xlv9fgj53n6ds3t8cs4fvzs05yzmz"};
   const base::TimeDelta kLifetime{base::Seconds(5)};
@@ -190,13 +190,13 @@ TEST_F(PermissionExpirationsTest, AddAndRemoveAfterExpiration) {
     ContentSettingsType type;
     const char* type_key;
   } cases[] = {{kOrigin, ContentSettingsType::NOTIFICATIONS, "notifications"},
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-               {kOriginWithETHAccount, ContentSettingsType::BRAVE_ETHEREUM,
-                "brave_ethereum"},
-               {kOriginWithSOLAccount, ContentSettingsType::BRAVE_SOLANA,
-                "brave_solana"},
-               {kOriginWithADAAccount, ContentSettingsType::BRAVE_CARDANO,
-                "brave_cardano"}
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+               {kOriginWithETHAccount, ContentSettingsType::CRUX_ETHEREUM,
+                "crux_ethereum"},
+               {kOriginWithSOLAccount, ContentSettingsType::CRUX_SOLANA,
+                "crux_solana"},
+               {kOriginWithADAAccount, ContentSettingsType::CRUX_CARDANO,
+                "crux_cardano"}
 #endif
   };
 
@@ -233,13 +233,13 @@ TEST_F(PermissionExpirationsTest, AddWithAllAndRemoveDataAfterExpiration) {
     const char* type_key;
   } cases[] = {
       {kOrigin, kOrigin2, ContentSettingsType::NOTIFICATIONS, "notifications"},
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
       {kOriginWithETHAccount, kOrigin2WithETHAccount,
-       ContentSettingsType::BRAVE_ETHEREUM, "brave_ethereum"},
+       ContentSettingsType::CRUX_ETHEREUM, "crux_ethereum"},
       {kOriginWithSOLAccount, kOrigin2WithSOLAccount,
-       ContentSettingsType::BRAVE_SOLANA, "brave_solana"},
+       ContentSettingsType::CRUX_SOLANA, "crux_solana"},
       {kOriginWithADAAccount, kOrigin2WithADAAccount,
-       ContentSettingsType::BRAVE_CARDANO, "brave_cardano"}
+       ContentSettingsType::CRUX_CARDANO, "crux_cardano"}
 #endif
   };
   for (const auto& entry : cases) {
@@ -280,13 +280,13 @@ TEST_F(PermissionExpirationsTest, AddAndRemoveExpiring) {
     const char* type_key;
   } cases[] = {
       {kOrigin, kOrigin2, ContentSettingsType::NOTIFICATIONS, "notifications"},
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
       {kOriginWithETHAccount, kOrigin2WithETHAccount,
-       ContentSettingsType::BRAVE_ETHEREUM, "brave_ethereum"},
+       ContentSettingsType::CRUX_ETHEREUM, "crux_ethereum"},
       {kOriginWithSOLAccount, kOrigin2WithSOLAccount,
-       ContentSettingsType::BRAVE_SOLANA, "brave_solana"},
+       ContentSettingsType::CRUX_SOLANA, "crux_solana"},
       {kOriginWithADAAccount, kOrigin2WithADAAccount,
-       ContentSettingsType::BRAVE_CARDANO, "brave_cardano"}
+       ContentSettingsType::CRUX_CARDANO, "crux_cardano"}
 #endif
   };
   for (const auto& entry : cases) {
@@ -341,13 +341,13 @@ TEST_F(PermissionExpirationsTest, RemoveExpiredDifferentTypes) {
   } cases[] = {
       {kOrigin, ContentSettingsType::NOTIFICATIONS, "notifications",
        ContentSettingsType::GEOLOCATION, "geolocation"},
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-      {kOriginWithETHAccount, ContentSettingsType::BRAVE_ETHEREUM,
-       "brave_ethereum", ContentSettingsType::BRAVE_SOLANA, "brave_solana"},
-      {kOriginWithSOLAccount, ContentSettingsType::BRAVE_SOLANA, "brave_solana",
-       ContentSettingsType::BRAVE_ETHEREUM, "brave_ethereum"},
-      {kOriginWithADAAccount, ContentSettingsType::BRAVE_CARDANO,
-       "brave_cardano", ContentSettingsType::BRAVE_ETHEREUM, "brave_ethereum"}
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+      {kOriginWithETHAccount, ContentSettingsType::CRUX_ETHEREUM,
+       "crux_ethereum", ContentSettingsType::CRUX_SOLANA, "crux_solana"},
+      {kOriginWithSOLAccount, ContentSettingsType::CRUX_SOLANA, "crux_solana",
+       ContentSettingsType::CRUX_ETHEREUM, "crux_ethereum"},
+      {kOriginWithADAAccount, ContentSettingsType::CRUX_CARDANO,
+       "crux_cardano", ContentSettingsType::CRUX_ETHEREUM, "crux_ethereum"}
 #endif
   };
   for (const auto& entry : cases) {
@@ -410,16 +410,16 @@ TEST_F(PermissionExpirationsTest, AddRemoveDomainExpiration) {
     const char* type_key2;
   } cases[] = {{kOrigin, ContentSettingsType::NOTIFICATIONS, "notifications",
                 kOrigin2, ContentSettingsType::GEOLOCATION, "geolocation"},
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-               {kOriginWithETHAccount, ContentSettingsType::BRAVE_ETHEREUM,
-                "brave_ethereum", kOriginWithSOLAccount,
-                ContentSettingsType::BRAVE_SOLANA, "brave_solana"},
-               {kOriginWithSOLAccount, ContentSettingsType::BRAVE_SOLANA,
-                "brave_solana", kOriginWithETHAccount,
-                ContentSettingsType::BRAVE_ETHEREUM, "brave_ethereum"},
-               {kOriginWithADAAccount, ContentSettingsType::BRAVE_CARDANO,
-                "brave_cardano", kOriginWithETHAccount,
-                ContentSettingsType::BRAVE_ETHEREUM, "brave_ethereum"}
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+               {kOriginWithETHAccount, ContentSettingsType::CRUX_ETHEREUM,
+                "crux_ethereum", kOriginWithSOLAccount,
+                ContentSettingsType::CRUX_SOLANA, "crux_solana"},
+               {kOriginWithSOLAccount, ContentSettingsType::CRUX_SOLANA,
+                "crux_solana", kOriginWithETHAccount,
+                ContentSettingsType::CRUX_ETHEREUM, "crux_ethereum"},
+               {kOriginWithADAAccount, ContentSettingsType::CRUX_CARDANO,
+                "crux_cardano", kOriginWithETHAccount,
+                ContentSettingsType::CRUX_ETHEREUM, "crux_ethereum"}
 #endif
   };
   for (const auto& entry : cases) {
@@ -465,16 +465,16 @@ TEST_F(PermissionExpirationsTest, RemoveDomainThenTimeExpirations) {
     const char* type_key2;
   } cases[] = {{kOrigin, ContentSettingsType::NOTIFICATIONS, "notifications",
                 kOrigin2, ContentSettingsType::GEOLOCATION, "geolocation"},
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-               {kOriginWithETHAccount, ContentSettingsType::BRAVE_ETHEREUM,
-                "brave_ethereum", kOriginWithSOLAccount,
-                ContentSettingsType::BRAVE_SOLANA, "brave_solana"},
-               {kOriginWithSOLAccount, ContentSettingsType::BRAVE_SOLANA,
-                "brave_solana", kOriginWithETHAccount,
-                ContentSettingsType::BRAVE_ETHEREUM, "brave_ethereum"},
-               {kOriginWithADAAccount, ContentSettingsType::BRAVE_CARDANO,
-                "brave_cardano", kOriginWithETHAccount,
-                ContentSettingsType::BRAVE_ETHEREUM, "brave_ethereum"}
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+               {kOriginWithETHAccount, ContentSettingsType::CRUX_ETHEREUM,
+                "crux_ethereum", kOriginWithSOLAccount,
+                ContentSettingsType::CRUX_SOLANA, "crux_solana"},
+               {kOriginWithSOLAccount, ContentSettingsType::CRUX_SOLANA,
+                "crux_solana", kOriginWithETHAccount,
+                ContentSettingsType::CRUX_ETHEREUM, "crux_ethereum"},
+               {kOriginWithADAAccount, ContentSettingsType::CRUX_CARDANO,
+                "crux_cardano", kOriginWithETHAccount,
+                ContentSettingsType::CRUX_ETHEREUM, "crux_ethereum"}
 #endif
   };
   for (const auto& entry : cases) {
@@ -520,16 +520,16 @@ TEST_F(PermissionExpirationsTest, RemoveTimeThenDomainExpirations) {
     const char* type_key2;
   } cases[] = {{kOrigin, ContentSettingsType::NOTIFICATIONS, "notifications",
                 kOrigin2, ContentSettingsType::GEOLOCATION, "geolocation"},
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-               {kOriginWithETHAccount, ContentSettingsType::BRAVE_ETHEREUM,
-                "brave_ethereum", kOriginWithSOLAccount,
-                ContentSettingsType::BRAVE_SOLANA, "brave_solana"},
-               {kOriginWithSOLAccount, ContentSettingsType::BRAVE_SOLANA,
-                "brave_solana", kOriginWithETHAccount,
-                ContentSettingsType::BRAVE_ETHEREUM, "brave_ethereum"},
-               {kOriginWithADAAccount, ContentSettingsType::BRAVE_CARDANO,
-                "brave_cardano", kOriginWithETHAccount,
-                ContentSettingsType::BRAVE_ETHEREUM, "brave_ethereum"}
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+               {kOriginWithETHAccount, ContentSettingsType::CRUX_ETHEREUM,
+                "crux_ethereum", kOriginWithSOLAccount,
+                ContentSettingsType::CRUX_SOLANA, "crux_solana"},
+               {kOriginWithSOLAccount, ContentSettingsType::CRUX_SOLANA,
+                "crux_solana", kOriginWithETHAccount,
+                ContentSettingsType::CRUX_ETHEREUM, "crux_ethereum"},
+               {kOriginWithADAAccount, ContentSettingsType::CRUX_CARDANO,
+                "crux_cardano", kOriginWithETHAccount,
+                ContentSettingsType::CRUX_ETHEREUM, "crux_ethereum"}
 #endif
   };
   for (const auto& entry : cases) {
@@ -574,13 +574,13 @@ TEST_F(PermissionExpirationsTest, RemoveAllDomainExpirations) {
   } cases[] = {
       {kOrigin, kOrigin2, kOrigin3, ContentSettingsType::NOTIFICATIONS,
        "notifications"},
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
       {kOriginWithETHAccount, kOrigin2WithETHAccount, kOrigin3WithETHAccount,
-       ContentSettingsType::BRAVE_ETHEREUM, "brave_ethereum"},
+       ContentSettingsType::CRUX_ETHEREUM, "crux_ethereum"},
       {kOriginWithSOLAccount, kOrigin2WithSOLAccount, kOrigin3WithSOLAccount,
-       ContentSettingsType::BRAVE_SOLANA, "brave_solana"},
+       ContentSettingsType::CRUX_SOLANA, "crux_solana"},
       {kOriginWithADAAccount, kOrigin2WithADAAccount, kOrigin3WithADAAccount,
-       ContentSettingsType::BRAVE_CARDANO, "brave_cardano"}
+       ContentSettingsType::CRUX_CARDANO, "crux_cardano"}
 #endif
   };
   for (const auto& entry : cases) {

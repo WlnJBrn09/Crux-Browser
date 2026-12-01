@@ -112,7 +112,7 @@ def add_subparser(subparsers) -> argparse.ArgumentParser:
     describe_parser.add_argument(
         'builder',
         nargs='?',
-        help='A builder name, e.g. "linux-x64-asan-brave". Omit to '
+        help='A builder name, e.g. "linux-x64-asan-crux". Omit to '
         'describe every generated builder.',
     )
     describe_parser.add_argument(

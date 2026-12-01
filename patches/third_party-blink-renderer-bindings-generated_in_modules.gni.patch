@@ -1,12 +1,12 @@
 diff --git a/third_party/blink/renderer/bindings/generated_in_modules.gni b/third_party/blink/renderer/bindings/generated_in_modules.gni
-index b2d47801d157a3916203b721c76a5d0ec527444a..e7b4fd8a9d505f3421372bbbd869428c0347775e 100644
+index b2d47801d157a3916203b721c76a5d0ec527444a..9c30897e4f4a2a6e93e455c274c9ef042b4292d2 100644
 --- a/third_party/blink/renderer/bindings/generated_in_modules.gni
 +++ b/third_party/blink/renderer/bindings/generated_in_modules.gni
 @@ -3280,6 +3280,7 @@ generated_interface_sources_in_modules = [
    "$root_gen_dir/third_party/blink/renderer/bindings/modules/v8/v8_xr_webgl_sub_image.cc",
    "$root_gen_dir/third_party/blink/renderer/bindings/modules/v8/v8_xr_webgl_sub_image.h",
  ]
-+generated_interface_sources_in_modules += brave_generated_interface_sources_in_modules
++generated_interface_sources_in_modules += crux_generated_interface_sources_in_modules
  
  generated_namespace_sources_in_modules = [
    "$root_gen_dir/third_party/blink/renderer/bindings/modules/v8/v8_css.cc",

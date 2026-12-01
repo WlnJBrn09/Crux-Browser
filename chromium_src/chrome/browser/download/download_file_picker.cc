@@ -14,7 +14,7 @@
 #include "url/origin.h"
 
 #if !BUILDFLAG(IS_ANDROID)
-#include "brave/browser/ui/brave_file_select_utils.h"
+#include "crux/browser/ui/crux_file_select_utils.h"
 #endif
 
 namespace {
@@ -29,10 +29,10 @@ std::u16string GetTitle(content::RenderFrameHost* render_frame_host,
     return original_title;
   }
   CHECK(caller);
-  return brave::GetFileSelectTitle(
+  return crux::GetFileSelectTitle(
       content::WebContents::FromRenderFrameHost(render_frame_host),
       render_frame_host->GetLastCommittedOrigin(), url::Origin::Create(*caller),
-      brave::FileSelectTitleType::kSave);
+      crux::FileSelectTitleType::kSave);
 #endif
 }
 

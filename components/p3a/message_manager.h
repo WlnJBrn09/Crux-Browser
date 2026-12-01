@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_P3A_MESSAGE_MANAGER_H_
-#define BRAVE_COMPONENTS_P3A_MESSAGE_MANAGER_H_
+#ifndef CRUX_COMPONENTS_P3A_MESSAGE_MANAGER_H_
+#define CRUX_COMPONENTS_P3A_MESSAGE_MANAGER_H_
 
 #include <memory>
 #include <optional>
@@ -16,10 +16,10 @@
 #include "base/memory/raw_ptr.h"
 #include "base/memory/raw_ref.h"
 #include "base/timer/timer.h"
-#include "brave/components/p3a/constellation_log_store.h"
-#include "brave/components/p3a/metric_log_store.h"
-#include "brave/components/p3a/metric_log_type.h"
-#include "brave/components/p3a/p3a_message.h"
+#include "crux/components/p3a/constellation_log_store.h"
+#include "crux/components/p3a/metric_log_store.h"
+#include "crux/components/p3a/metric_log_type.h"
+#include "crux/components/p3a/p3a_message.h"
 
 class PrefService;
 
@@ -155,4 +155,4 @@ class MessageManager : public MetricLogStore::Delegate,
 
 }  // namespace p3a
 
-#endif  // BRAVE_COMPONENTS_P3A_MESSAGE_MANAGER_H_
+#endif  // CRUX_COMPONENTS_P3A_MESSAGE_MANAGER_H_

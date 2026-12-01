@@ -9,13 +9,13 @@ namespace {
 
 constexpr char kSafeBrowsingHelpCenterURL[] =
     "https://support.brave.app/hc/en-us/articles/"
-    "15222663599629-Safe-Browsing-in-Brave";
+    "15222663599629-Safe-Browsing-in-Crux";
 
 }  // namespace
 
 namespace security_interstitials {
 
-class BraveSafeBrowsingLoudErrorUI : public SafeBrowsingLoudErrorUI {
+class CruxSafeBrowsingLoudErrorUI : public SafeBrowsingLoudErrorUI {
  public:
   using SafeBrowsingLoudErrorUI::SafeBrowsingLoudErrorUI;
 
@@ -31,6 +31,6 @@ class BraveSafeBrowsingLoudErrorUI : public SafeBrowsingLoudErrorUI {
 
 }  // namespace security_interstitials
 
-#define SafeBrowsingLoudErrorUI BraveSafeBrowsingLoudErrorUI
+#define SafeBrowsingLoudErrorUI CruxSafeBrowsingLoudErrorUI
 #include <components/safe_browsing/content/browser/interstitials/base_blocking_page.cc>
 #undef SafeBrowsingLoudErrorUI

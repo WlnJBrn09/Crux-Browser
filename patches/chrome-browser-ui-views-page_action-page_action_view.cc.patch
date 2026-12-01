@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/page_action/page_action_view.cc b/chrome/browser/ui/views/page_action/page_action_view.cc
-index c34fb8acb36fb5a11c1b14541ff1e07ac6c6a8d9..2ef4fac0a03a490b16a0dfeb91bbd616e2a13c57 100644
+index c34fb8acb36fb5a11c1b14541ff1e07ac6c6a8d9..f2513958ab5e5a84486ca0ae9818e0067f2955cb 100644
 --- a/chrome/browser/ui/views/page_action/page_action_view.cc
 +++ b/chrome/browser/ui/views/page_action/page_action_view.cc
 @@ -85,7 +85,7 @@ PageActionView::PageActionView(actions::ActionItem* action_item,
@@ -71,7 +71,7 @@ index c34fb8acb36fb5a11c1b14541ff1e07ac6c6a8d9..2ef4fac0a03a490b16a0dfeb91bbd616
                                               *side_panel_trigger);
    }
 +  builder = std::move(builder).SetProperty(
-+      kBravePageActionEventFlagKey,
++      kCruxPageActionEventFlagKey,
 +      event.IsMouseEvent() ? event.flags() : ui::EF_NONE);
    action_item_->InvokeAction(std::move(builder).Build());
  }
@@ -104,7 +104,7 @@ index c34fb8acb36fb5a11c1b14541ff1e07ac6c6a8d9..2ef4fac0a03a490b16a0dfeb91bbd616
  }
  
  SkColor PageActionView::GetBackgroundColor() const {
-+  if (auto color = GetBraveBackgroundColor(observation_.GetSource())) {
++  if (auto color = GetCruxBackgroundColor(observation_.GetSource())) {
 +    return *color;
 +  }
    if (observation_.IsObserving() &&
@@ -114,7 +114,7 @@ index c34fb8acb36fb5a11c1b14541ff1e07ac6c6a8d9..2ef4fac0a03a490b16a0dfeb91bbd616
  }
  
  SkColor PageActionView::GetForegroundColor() const {
-+  if (auto color = GetBraveForegroundColor(observation_.GetSource())) {
++  if (auto color = GetCruxForegroundColor(observation_.GetSource())) {
 +    return *color;
 +  }
    if (observation_.IsObserving() &&

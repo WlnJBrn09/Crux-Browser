@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_COMMON_URL_CONSTANTS_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_COMMON_URL_CONSTANTS_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_COMMON_URL_CONSTANTS_H_
+#define CRUX_CHROMIUM_SRC_CHROME_COMMON_URL_CONSTANTS_H_
 
 #include <stddef.h>
 
@@ -31,7 +31,7 @@ inline constexpr char kAdPrivacyLearnMoreURL[] = "https://support.brave.app/";
 // "Learn more" URL for when profile settings are automatically reset.
 inline constexpr char kAutomaticSettingsResetLearnMoreURL[] =
     "https://support.brave.app/hc/en-us/articles/"
-    "360017903152-How-do-I-reset-Brave-settings-to-default-";
+    "360017903152-How-do-I-reset-Crux-settings-to-default-";
 
 // "Learn more" URL for Advanced Protection download warnings.
 inline constexpr char kAdvancedProtectionDownloadLearnMoreURL[] =
@@ -45,7 +45,7 @@ inline constexpr char kBrowserSettingsSearchEngineURL[] =
 inline constexpr char16_t kBatterySaverModeLearnMoreUrl[] =
     u"https://support.brave.app/hc/en-us/articles/"
     u"13383683902733-How-do-I-use-the-Memory-and-Energy-Saver-features-in-"
-    u"Brave#energy-saver";
+    u"Crux#energy-saver";
 
 // The URL for providing help when the Bluetooth adapter is off.
 inline constexpr char kBluetoothAdapterOffHelpURL[] =
@@ -177,7 +177,7 @@ inline constexpr char kCrashReasonFeedbackDisplayedURL[] =
 // "Learn more" URL for the inactive tabs appearance setting.
 inline constexpr char16_t kDiscardRingTreatmentLearnMoreUrl[] =
     u"https://support.brave.app/hc/en-us/articles/"
-    u"13383683902733-How-do-I-use-the-Memory-Saver-feature-in-Brave";
+    u"13383683902733-How-do-I-use-the-Memory-Saver-feature-in-Crux";
 
 // "Learn more" URL for the "Do not track" setting in the privacy section.
 inline constexpr char16_t kDoNotTrackLearnMoreURL[] =
@@ -443,22 +443,22 @@ inline constexpr char kPrivacyLearnMoreURL[] =
 // The URL for the Learn More link of the non-CWS bubble.
 inline constexpr char kRemoveNonCWSExtensionURL[] =
     "https://support.brave.app/hc/en-us/articles/"
-    "360017914832-Why-am-I-seeing-the-message-extensions-disabled-by-Brave-";
+    "360017914832-Why-am-I-seeing-the-message-extensions-disabled-by-Crux-";
 
 // "Learn more" URL for resetting profile preferences.
 inline constexpr char kResetProfileSettingsLearnMoreURL[] =
     "https://support.brave.app/hc/en-us/articles/"
-    "360017903152-How-do-I-reset-Brave-settings-to-default-";
+    "360017903152-How-do-I-reset-Crux-settings-to-default-";
 
 // "Learn more" URL for Safebrowsing
 inline constexpr char kSafeBrowsingHelpCenterURL[] =
     "https://support.brave.app/hc/en-us/articles/"
-    "15222663599629-Safe-Browsing-in-Brave";
+    "15222663599629-Safe-Browsing-in-Crux";
 
 // "Learn more" URL for unsafe site warnings.
 inline constexpr char kUnsafeSiteWarningHelpCenterURL[] =
     "https://support.brave.app/hc/en-us/articles/"
-    "15222663599629-Safe-Browsing-in-Brave";
+    "15222663599629-Safe-Browsing-in-Crux";
 
 // Updated "Info icon" URL for Safebrowsing
 inline constexpr char kSafeBrowsingHelpCenterUpdatedURL[] =
@@ -603,7 +603,7 @@ inline constexpr char16_t kUserBypassHelpCenterURL[] =
 
 inline constexpr char kUpgradeHelpCenterBaseURL[] =
     "https://support.brave.app/hc/en-us/articles/"
-    "360025390311-How-do-I-download-and-install-Brave-";
+    "360025390311-How-do-I-download-and-install-Crux-";
 
 // Help center URL for who the account administrator is.
 inline constexpr char16_t kWhoIsMyAdministratorHelpURL[] =
@@ -708,4 +708,4 @@ inline constexpr char kPrivacySandboxAdTopicsURL[] = "";
 
 }  // namespace chrome
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_COMMON_URL_CONSTANTS_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_COMMON_URL_CONSTANTS_H_

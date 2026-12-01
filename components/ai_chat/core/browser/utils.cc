@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
 
 #include <string>
 #include <string_view>
@@ -18,16 +18,16 @@
 #include "base/strings/strcat.h"
 #include "base/strings/string_util.h"
 #include "base/time/time.h"
-#include "brave/brave_domains/service_domains.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/ai_chat/core/common/constants.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom-forward.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom-forward.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/constants/brave_services_key.h"
-#include "components/grit/brave_components_strings.h"
+#include "crux/crux_domains/service_domains.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/constants.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom-forward.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom-forward.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/constants/crux_services_key.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/prefs/pref_service.h"
 #include "mojo/public/cpp/bindings/struct_ptr.h"
 #include "third_party/skia/include/core/SkCanvas.h"
@@ -44,11 +44,11 @@
 #if BUILDFLAG(IS_WIN)
 #include "base/task/bind_post_task.h"
 #include "base/task/single_thread_task_runner.h"
-#include "brave/components/l10n/common/locale_util.h"
+#include "crux/components/l10n/common/locale_util.h"
 #endif  // BUILDFLAG(IS_WIN)
 
 #if BUILDFLAG(ENABLE_TEXT_RECOGNITION)
-#include "brave/components/text_recognition/browser/text_recognition.h"
+#include "crux/components/text_recognition/browser/text_recognition.h"
 #endif
 
 namespace ai_chat {
@@ -147,7 +147,7 @@ void SetUserOptedIn(PrefService* prefs, bool opted_in) {
   }
 }
 
-bool IsBraveSearchSERP(const GURL& url) {
+bool IsCruxSearchSERP(const GURL& url) {
   if (!url.is_valid()) {
     return false;
   }
@@ -155,14 +155,14 @@ bool IsBraveSearchSERP(const GURL& url) {
   // https://search.brave.com/search?q=test
   return url.SchemeIs(url::kHttpsScheme) &&
          url.host() ==
-             brave_domains::GetServicesDomain(kBraveSearchURLPrefix) &&
+             crux_domains::GetServicesDomain(kCruxSearchURLPrefix) &&
          url.path() == "/search" && url.query().starts_with("q=");
 }
 
-bool IsBraveSearchTool(std::string_view tool_name) {
-  return tool_name == mojom::kBraveWebSearchToolName ||
-         tool_name == mojom::kBraveNewsSearchToolName ||
-         tool_name == mojom::kBraveFaqsSearchToolName;
+bool IsCruxSearchTool(std::string_view tool_name) {
+  return tool_name == mojom::kCruxWebSearchToolName ||
+         tool_name == mojom::kCruxNewsSearchToolName ||
+         tool_name == mojom::kCruxFaqsSearchToolName;
 }
 
 bool IsPremiumStatus(mojom::PremiumStatus status) {
@@ -180,8 +180,8 @@ void GetOCRText(const SkBitmap& image, GetOCRTextCallback callback) {
       base::BindOnce(&OnGetTextFromImage, std::move(callback)));
 #endif
 #if BUILDFLAG(IS_WIN)
-  const std::string& locale = brave_l10n::GetDefaultLocaleString();
-  const std::string language_code = brave_l10n::GetISOLanguageCode(locale);
+  const std::string& locale = crux_l10n::GetDefaultLocaleString();
+  const std::string language_code = crux_l10n::GetISOLanguageCode(locale);
   base::ThreadPool::CreateCOMSTATaskRunner({base::MayBlock()})
       ->PostTask(FROM_HERE,
                  base::BindOnce(
@@ -237,8 +237,8 @@ GURL GetEndpointUrl(bool premium, const std::string& path) {
 #endif
 
   auto* prefix = premium ? "ai-chat-premium.bsg" : "ai-chat.bsg";
-  auto hostname = brave_domains::GetServicesDomain(
-      prefix, brave_domains::ServicesEnvironment::DEV);
+  auto hostname = crux_domains::GetServicesDomain(
+      prefix, crux_domains::ServicesEnvironment::DEV);
 
   GURL url{base::StrCat(
       {url::kHttpsScheme, url::kStandardSchemeSeparator, hostname, "/", path})};
@@ -248,14 +248,14 @@ GURL GetEndpointUrl(bool premium, const std::string& path) {
   return url;
 }
 
-base::flat_map<std::string, std::string> GetBraveHeaders(
+base::flat_map<std::string, std::string> GetCruxHeaders(
     std::optional<CredentialCacheEntry> credential) {
   base::flat_map<std::string, std::string> headers;
   if (credential) {
     headers.emplace("Cookie", base::StrCat({"__Secure-sku#brave-leo-premium=",
                                             credential->credential}));
   }
-  headers.emplace("x-brave-key", BUILDFLAG(BRAVE_SERVICES_KEY));
+  headers.emplace("x-brave-key", BUILDFLAG(CRUX_SERVICES_KEY));
   return headers;
 }
 

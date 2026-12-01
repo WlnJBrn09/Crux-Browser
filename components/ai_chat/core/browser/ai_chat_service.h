@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_SERVICE_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_SERVICE_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_SERVICE_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_SERVICE_H_
 
 #include <stddef.h>
 
@@ -27,21 +27,21 @@
 #include "base/memory/weak_ptr.h"
 #include "base/scoped_multi_source_observation.h"
 #include "base/threading/sequence_bound.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_credential_manager.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_database.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_feedback_api.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_metrics.h"
-#include "brave/components/ai_chat/core/browser/associated_content_delegate.h"
-#include "brave/components/ai_chat/core/browser/conversation_handler.h"
-#include "brave/components/ai_chat/core/browser/conversation_share_manager.h"
-#include "brave/components/ai_chat/core/browser/conversation_share_store.h"
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer.h"
-#include "brave/components/ai_chat/core/browser/tools/tool_provider_factory.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom-forward.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom-forward.h"
-#include "brave/components/ai_chat/core/common/mojom/tab_tracker.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/untrusted_frame.mojom.h"
-#include "brave/components/skus/common/skus_sdk.mojom.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_credential_manager.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_database.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_feedback_api.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_metrics.h"
+#include "crux/components/ai_chat/core/browser/associated_content_delegate.h"
+#include "crux/components/ai_chat/core/browser/conversation_handler.h"
+#include "crux/components/ai_chat/core/browser/conversation_share_manager.h"
+#include "crux/components/ai_chat/core/browser/conversation_share_store.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer.h"
+#include "crux/components/ai_chat/core/browser/tools/tool_provider_factory.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom-forward.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom-forward.h"
+#include "crux/components/ai_chat/core/common/mojom/tab_tracker.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/untrusted_frame.mojom.h"
+#include "crux/components/skus/common/skus_sdk.mojom.h"
 #include "components/keyed_service/core/keyed_service.h"
 #include "components/prefs/pref_change_registrar.h"
 #include "mojo/public/cpp/bindings/pending_receiver.h"
@@ -572,4 +572,4 @@ class AIChatService : public KeyedService,
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_SERVICE_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_SERVICE_H_

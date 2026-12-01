@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/tabs/public/shared_pinned_tab_utils.h"
+#include "crux/browser/ui/tabs/public/shared_pinned_tab_utils.h"
 
 #include "base/feature_list.h"
 #include "base/functional/bind.h"
 #include "base/location.h"
 #include "base/memory/weak_ptr.h"
 #include "base/task/sequenced_task_runner.h"
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_commands.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
@@ -20,12 +20,12 @@
 #include "chrome/browser/ui/unload_controller.h"
 #include "components/prefs/pref_service.h"
 
-namespace brave_tabs {
+namespace crux_tabs {
 
 namespace {
 
 bool AreAllTabsSharedPinnedTabs(BrowserWindowInterface* browser) {
-  if (!base::FeatureList::IsEnabled(tabs::kBraveSharedPinnedTabs)) {
+  if (!base::FeatureList::IsEnabled(tabs::kCruxSharedPinnedTabs)) {
     return false;
   }
 
@@ -76,4 +76,4 @@ void MaybeCloseWindowWithOnlySharedPinnedTabs(BrowserWindowInterface* browser) {
       });
 }
 
-}  // namespace brave_tabs
+}  // namespace crux_tabs

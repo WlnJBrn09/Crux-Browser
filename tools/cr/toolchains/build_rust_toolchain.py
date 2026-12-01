@@ -32,15 +32,15 @@ the archive can be extracted directly over `src/third_party/rust-toolchain`:
 The output archive is named:
 
     <platform>-rust-toolchain-<RUST_REVISION>-<RUST_SUB_REVISION>
-        -llvmorg-<CLANG_REVISION>-<BRAVE_SUB_REVISION>.tar.xz
+        -llvmorg-<CLANG_REVISION>-<CRUX_SUB_REVISION>.tar.xz
 
-For example, on Linux with `--brave-subrevision=1`:
+For example, on Linux with `--crux-subrevision=1`:
 
     linux-x64-rust-toolchain-4c4205163abcbd08948b3efab796c543ba1ea687-2
         -llvmorg-23-init-10931-g20b6ec66-1.tar.xz
 
-`<BRAVE_SUB_REVISION>` is supplied by the caller via `--brave-subrevision`. Bump
-it for every Brave-side respin that should land as a distinct sibling archive,
+`<CRUX_SUB_REVISION>` is supplied by the caller via `--crux-subrevision`. Bump
+it for every Crux-side respin that should land as a distinct sibling archive,
 including rebuilds against a different Chromium version with the same upstream
 Rust+Clang stack, since the Chromium version is no longer encoded in the
 filename.
@@ -49,11 +49,11 @@ Alongside the archive, a sibling YAML index sharing its name stem is also
 written to `--out-dir`:
 
     <platform>-rust-toolchain-<RUST_REVISION>-<RUST_SUB_REVISION>
-        -llvmorg-<CLANG_REVISION>-<BRAVE_SUB_REVISION>.yaml
+        -llvmorg-<CLANG_REVISION>-<CRUX_SUB_REVISION>.yaml
 
 The index records the just-built tarball's metadata (bucket URL, SHA-256, size,
-Chromium/brave-core provenance). Publishing refuses if an index already exists
-for this exact `<BRAVE_SUB_REVISION>` (bump `--brave-subrevision` for a fresh
+Chromium/crux-core provenance). Publishing refuses if an index already exists
+for this exact `<CRUX_SUB_REVISION>` (bump `--crux-subrevision` for a fresh
 respin instead). With `--upload`, the archive and its sibling index are
 published to `TOOLCHAIN_BUCKET_URL`.
 
@@ -202,7 +202,7 @@ CHROME_VERSION_FILE = Path('chrome/VERSION')
 CLANG_CHERRY_PICK_COMMITS = []
 
 # The bucket + key prefix in our infra where the rust toolchain is archived.
-TOOLCHAIN_BUCKET = 'brave-build-deps-public'
+TOOLCHAIN_BUCKET = 'crux-build-deps-public'
 TOOLCHAIN_BUCKET_PREFIX = 'rust-toolchain-aux'
 TOOLCHAIN_BUCKET_URL = (
     f'https://{TOOLCHAIN_BUCKET}.s3.brave.com/{TOOLCHAIN_BUCKET_PREFIX}'
@@ -218,7 +218,7 @@ SUPPORTED_PLATFORM_CONDITIONS = {
     'win': 'host_os == "win"',
 }
 
-# Chromium GCS `host_os` directory for each supported platform prefix. The Brave
+# Chromium GCS `host_os` directory for each supported platform prefix. The Crux
 # WASM archive is an *overlay* on top of the upstream Chromium-built Rust
 # toolchain that gclient downloads as a `gcs` dep, so each published object
 # records the upstream archive it sits on top of (`overlayed_on`). This maps our
@@ -239,13 +239,13 @@ RUST_TOOLCHAIN_DEP_CONDITION = 'not rust_force_head_revision'
 
 
 def toolchain_index_name(
-    platform_prefix: str, upstream_stem: str, brave_subrevision: int
+    platform_prefix: str, upstream_stem: str, crux_subrevision: int
 ) -> str:
-    """`<platform>-<upstream_stem>-<brave_subrevision>.yaml`.
+    """`<platform>-<upstream_stem>-<crux_subrevision>.yaml`.
 
     The sibling YAML index for one platform's archive, sharing its name stem.
     """
-    return f'{platform_prefix}-{upstream_stem}-{brave_subrevision}.yaml'
+    return f'{platform_prefix}-{upstream_stem}-{crux_subrevision}.yaml'
 
 
 def _fetch_index_object(index_url: str, expected_object_name: str) -> dict:
@@ -281,7 +281,7 @@ def _fetch_index_object(index_url: str, expected_object_name: str) -> dict:
 
 
 def rust_toolchain_extra_dep(
-    upstream_stem: str, brave_subrevision: int
+    upstream_stem: str, crux_subrevision: int
 ) -> dict[str, dict]:
     """Assemble the complete `EXTRA_DEPS` entry for the published toolchain.
 
@@ -308,7 +308,7 @@ def rust_toolchain_extra_dep(
         upstream_stem: The upstream toolchain package stem (i.e.
             `package_rust.RUST_TOOLCHAIN_PACKAGE_NAME` without the `.tar.xz`
             suffix).
-        brave_subrevision: The exact Brave respin counter to pin, naming each
+        crux_subrevision: The exact Crux respin counter to pin, naming each
             platform's sibling index (see `toolchain_index_name`).
 
     Raises:
@@ -317,9 +317,9 @@ def rust_toolchain_extra_dep(
     objects = []
     for platform_prefix, condition in SUPPORTED_PLATFORM_CONDITIONS.items():
         stem = f'{platform_prefix}-{upstream_stem}'
-        object_name = f'{stem}-{brave_subrevision}.tar.xz'
+        object_name = f'{stem}-{crux_subrevision}.tar.xz'
         index_name = toolchain_index_name(
-            platform_prefix, upstream_stem, brave_subrevision
+            platform_prefix, upstream_stem, crux_subrevision
         )
         index_url = f'{TOOLCHAIN_BUCKET_URL}/{index_name}'
         entry = _fetch_index_object(index_url, object_name)
@@ -373,13 +373,13 @@ class ToolchainBuilder:
     `config.toml.template` (inherited from the host stanza).
     """
 
-    def __init__(self, chromium_src: str, out_dir: str, brave_subrevision: int):
+    def __init__(self, chromium_src: str, out_dir: str, crux_subrevision: int):
         """Initialses the builder fields.
 
         Args:
             chromium_src: Path to the Chromium `src/` directory.
             out_dir: Directory where the output `.tar.xz` archive is written.
-            brave_subrevision: Integer respin counter encoded as the last
+            crux_subrevision: Integer respin counter encoded as the last
                 section of the output archive name.  See
                 `_package_name` for the full naming schema.
         """
@@ -409,7 +409,7 @@ class ToolchainBuilder:
 
         # Integer respin counter encoded as the last section of the
         # output archive name.
-        self._brave_subrevision: int = brave_subrevision
+        self._crux_subrevision: int = crux_subrevision
 
     def _native_target_stanza(self) -> dict[str, str | bool]:
         """Return the `[target.<native-triple>]` table from the template.
@@ -656,7 +656,7 @@ class ToolchainBuilder:
 
         # Assemble into a clean sysroot so stale crates from a prior run cannot
         # leak in (they would surface as the E0514 "multiple `core`" failure).
-        sysroot_root = build_dir / 'brave-wasm-sysroot'
+        sysroot_root = build_dir / 'crux-wasm-sysroot'
         if sysroot_root.exists():
             shutil.rmtree(sysroot_root)
         wasm_dir = sysroot_root / 'lib' / 'rustlib' / WASM32_UNKNOWN_UNKNOWN
@@ -751,7 +751,7 @@ class ToolchainBuilder:
         Full naming schema:
 
             <platform>-rust-toolchain-<RUST_REVISION>-<RUST_SUB_REVISION>-
-            llvmorg-<CLANG_REVISION>-<BRAVE_SUB_REVISION>.tar.xz
+            llvmorg-<CLANG_REVISION>-<CRUX_SUB_REVISION>.tar.xz
 
         Sections, left to right:
 
@@ -764,10 +764,10 @@ class ToolchainBuilder:
              `tools/rust/update_rust.py`.
           5. `llvmorg-<CLANG_REVISION>` — LLVM/Clang version Rust was built
              against, from `tools/clang/scripts/update.py`.
-          6. `<BRAVE_SUB_REVISION>` — integer respin counter for this script,
-             supplied via `--brave-subrevision`.
+          6. `<CRUX_SUB_REVISION>` — integer respin counter for this script,
+             supplied via `--crux-subrevision`.
         """
-        return f'{self._toolchain_name_stem()}-{self._brave_subrevision}.tar.xz'
+        return f'{self._toolchain_name_stem()}-{self._crux_subrevision}.tar.xz'
 
     def _platform_prefix(self) -> str:
         """GCS-style platform prefix for the current host.
@@ -800,14 +800,14 @@ class ToolchainBuilder:
         """Filename of the sibling YAML index for this exact build.
 
         Sibling of the output archive: shares `_package_name`'s full stem
-        (including `<BRAVE_SUB_REVISION>`), so every respin gets its own index
+        (including `<CRUX_SUB_REVISION>`), so every respin gets its own index
         rather than all of them updating one shared file. See
         `toolchain_index_name`.
         """
         return toolchain_index_name(
             self._platform_prefix(),
             self._upstream_stem(),
-            self._brave_subrevision,
+            self._crux_subrevision,
         )
 
     def _write_index(self, archive_path: Path) -> None:
@@ -826,7 +826,7 @@ class ToolchainBuilder:
           * `chromium_commit`  — HEAD commit hash in the Chromium checkout.
           * `command_line`     — shell-quoted command line this script was
                                  invoked with (from `sys.argv`).
-          * `brave_core_commit` — brave-core HEAD commit this builder ran from.
+          * `crux_core_commit` — crux-core HEAD commit this builder ran from.
         """
         index_path = self._out_dir / self._index_name()
 
@@ -839,7 +839,7 @@ class ToolchainBuilder:
             'chromium_commit': self._chromium_commit(),
             'command_line': self._command_line(),
         }
-        index['brave_core_commit'] = toolchain_publish.brave_core_commit()
+        index['crux_core_commit'] = toolchain_publish.crux_core_commit()
 
         toolchain_publish.write_index_file(index_path, index)
 
@@ -989,7 +989,7 @@ class ToolchainBuilder:
           exercising the shipped linker and the self-contained wasm objects.
 
         Either failure aborts before publishing, so a broken toolchain never
-        reaches a downstream Brave build.
+        reaches a downstream Crux build.
 
         Raises:
             RuntimeError: if the wasm32 crate fails to compile or link.
@@ -1010,7 +1010,7 @@ class ToolchainBuilder:
 
         rustc = toolchain / 'bin' / RUSTC
         # rust-lld ships in the toolchain's bin/; putting it on PATH is how the
-        # real Brave build lets `rustc` find it for the wasm32 link step.
+        # real Crux build lets `rustc` find it for the wasm32 link step.
         link_env = {
             **os.environ,
             'PATH': os.pathsep.join(
@@ -1264,7 +1264,7 @@ def main():
         '--out-dir', required=True, help='Output directory for the archive'
     )
     parser.add_argument(
-        '--brave-subrevision',
+        '--crux-subrevision',
         required=True,
         type=int,
         help='Integer respin counter, used to publish a sibling distinct '
@@ -1332,7 +1332,7 @@ def main():
     ToolchainBuilder(
         args.chromium_src,
         args.out_dir,
-        brave_subrevision=args.brave_subrevision,
+        crux_subrevision=args.crux_subrevision,
     ).run(
         clear=args.clear,
         upload=args.upload,

@@ -9,7 +9,7 @@ import override_utils
 @override_utils.override_function(globals())
 def GetConfigurationForBuild(original_function, defines):
     base = original_function(defines)
-    merged = _merge_dicts(_BRAVE_VALUES, base)
+    merged = _merge_dicts(_CRUX_VALUES, base)
 
     # Remove Google.Policies namespace. Microsoft.Policies.Windows remains, as it is hardcoded in admx_writer.py.
     merged.pop('admx_using_namespaces', None)
@@ -17,28 +17,28 @@ def GetConfigurationForBuild(original_function, defines):
     return merged
 
 
-_BRAVE_VALUES = {
-    'build': 'brave',
-    'app_name': 'Brave',
+_CRUX_VALUES = {
+    'build': 'crux',
+    'app_name': 'Crux',
     'doc_url': 'https://support.brave.app/hc/en-us/articles/360039248271-Group-Policy',
-    'frame_name': 'Brave Frame',
-    'webview_name': 'Brave WebView',
+    'frame_name': 'Crux Frame',
+    'webview_name': 'Crux WebView',
     'win_config': {
         'win': {
-            'reg_mandatory_key_name': 'Software\\Policies\\BraveSoftware\\Brave',
-            'reg_recommended_key_name': 'Software\\Policies\\BraveSoftware\\Brave\\Recommended',
-            'mandatory_category_path': ['Cat_Brave', 'brave'],
-            'recommended_category_path': ['Cat_Brave', 'brave_recommended'],
+            'reg_mandatory_key_name': 'Software\\Policies\\CruxSoftware\\Crux',
+            'reg_recommended_key_name': 'Software\\Policies\\CruxSoftware\\Crux\\Recommended',
+            'mandatory_category_path': ['Cat_Crux', 'crux'],
+            'recommended_category_path': ['Cat_Crux', 'crux_recommended'],
             'category_path_strings': {
-                'Cat_Brave': 'Brave Software',
-                'brave': 'Brave',
-                'brave_recommended': 'Brave - {doc_recommended}',
+                'Cat_Crux': 'Brave Software',
+                'crux': 'Crux',
+                'crux_recommended': 'Crux - {doc_recommended}',
             },
-            'namespace': 'BraveSoftware.Policies.Brave',
+            'namespace': 'CruxSoftware.Policies.Crux',
         },
     },
-    'admx_prefix': 'brave',
-    'linux_policy_path': '/etc/brave/policies/',
+    'admx_prefix': 'crux',
+    'linux_policy_path': '/etc/crux/policies/',
     'bundle_id': 'com.brave.ios.core',
 }
 

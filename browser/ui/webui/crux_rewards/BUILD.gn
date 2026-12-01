@@ -1,0 +1,42 @@
+# Copyright (c) 2026 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/crux_ads/buildflags/buildflags.gni")
+import("//crux/components/crux_rewards/core/buildflags/buildflags.gni")
+
+assert(enable_crux_rewards)
+
+source_set("rewards_page_handler") {
+  sources = [
+    "rewards_page_handler.cc",
+    "rewards_page_handler.h",
+  ]
+
+  public_deps = [
+    "//base",
+    "//crux/components/crux_ads/core/mojom",
+    "//crux/components/crux_rewards/core/buildflags",
+    "//crux/components/crux_rewards/core/mojom:webui",
+    "//mojo/public/cpp/bindings",
+  ]
+
+  deps = [
+    "//crux/components/crux_adaptive_captcha",
+    "//crux/components/crux_ads/buildflags",
+    "//crux/components/crux_ads/core/browser/service",
+    "//crux/components/crux_rewards/content",
+    "//crux/components/crux_rewards/core",
+    "//crux/components/crux_rewards/core/mojom",
+    "//crux/components/constants",
+    "//crux/components/l10n/common",
+    "//crux/components/resources:strings_grit",
+    "//components/prefs",
+    "//ui/base",
+  ]
+
+  if (enable_crux_ads) {
+    deps += [ "//crux/components/crux_ads/core" ]
+  }
+}

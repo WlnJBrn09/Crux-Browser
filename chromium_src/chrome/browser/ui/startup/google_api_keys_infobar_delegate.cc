@@ -6,10 +6,10 @@
 #include "google_apis/google_api_keys.h"
 
 namespace google_apis {
-constexpr char kBraveAPIKeysDevelopersHowToURL[] =
+constexpr char kCruxAPIKeysDevelopersHowToURL[] =
     "https://community.brave.app";
 }  // namespace google_apis
 
-#define kAPIKeysDevelopersHowToURL kBraveAPIKeysDevelopersHowToURL
+#define kAPIKeysDevelopersHowToURL kCruxAPIKeysDevelopersHowToURL
 #include <chrome/browser/ui/startup/google_api_keys_infobar_delegate.cc>
 #undef kAPIKeysDevelopersHowToURL

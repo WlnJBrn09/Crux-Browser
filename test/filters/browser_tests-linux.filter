@@ -23,7 +23,7 @@
 -PermissionElementBrowserTest.DoubleClickDoesNotTriggerTwoRequests
 -WebViewNewWindowTest.UserAgent_NewWindow/InnerWebContents
 
-# FlushForTesting() deadlocks on Linux because Brave background services (AI
+# FlushForTesting() deadlocks on Linux because Crux background services (AI
 # Chat, etc.) trigger D-Bus thread pool tasks that post replies to the blocked
 # main thread.
 # https://github.com/brave/brave-browser/issues/54038
@@ -51,8 +51,8 @@
 # FetchCountryId to get locale from device instead of the variations service.
 -RegionalCapabilitiesServiceFactoryBrowserTestForVariationsCountry.GetCountryId/FR
 
-# These tests fail because Brave enables screen farbling
-# (kBraveBlockScreenFingerprinting) by default on desktop, which modifies
+# These tests fail because Crux enables screen farbling
+# (kCruxBlockScreenFingerprinting) by default on desktop, which modifies
 # screen dimension values returned to web content.
 -MultiscreenWindowManagementPermissionContextTest.IsExtendedCrossOriginAllow
 -MultiscreenWindowManagementPermissionContextTest.IsExtendedCrossOriginDeny
@@ -65,7 +65,7 @@
 # Chromium test: race between document.cookie setter (CookieJar mojo pipe, async
 # with AsyncSetCookie) and cookieStore.get() (CookieStore API, separate mojo pipe).
 # These use independent RestrictedCookieManager pipes with no ordering guarantee.
-# Brave's ephemeral storage checks (FillEphemeralStorageParams,
+# Crux's ephemeral storage checks (FillEphemeralStorageParams,
 # IsEphemeralCookieAccessible) add processing overhead that widens the race window.
 # Stable upstream: 0.2% flake rate over 30 days per LUCI Analysis.
 # https://github.com/brave/brave-browser/issues/55325
@@ -76,7 +76,7 @@
 # mechanism. The test relies on an async chain (DebuggerPaused event → SourcesPanel
 # module loading → bringToFront IPC) that sometimes doesn't complete before the
 # test timeout. Already disabled upstream on Windows ASAN (crbug.com/337141755).
-# 0.2% upstream flake rate over 30 days per LUCI Analysis. No Brave-specific code
+# 0.2% upstream flake rate over 30 days per LUCI Analysis. No Crux-specific code
 # affects this path.
 # https://github.com/brave/brave-browser/issues/53358
 # https://github.com/brave/brave-browser/issues/59188
@@ -90,9 +90,9 @@
 # prompt widget is never shown, so the test times out after 30s. Reported 22
 # times between 2026-10-29 and 2026-11-05 on Linux x64 builds with Chromium
 # 157 (master, beta and release), always with the same failure. It passes
-# upstream (0.08% over 30 days per LUCI Analysis). The cause in Brave is not
-# identified: the widget does not depend on the Glic extension Brave denies
-# and no Brave override on this path was found.
+# upstream (0.08% over 30 days per LUCI Analysis). The cause in Crux is not
+# identified: the widget does not depend on the Glic extension Crux denies
+# and no Crux override on this path was found.
 # https://github.com/brave/brave-browser/issues/60298
 -GlicSelectionPromptContextMenuBrowserTest.ContextMenuDismissesSelectionWidget
 
@@ -108,10 +108,10 @@
 
 # These fail because OsIntegrationTestOverride::GetShortcutPath and
 # OsIntegrationTestOverride::IsRunOnOsLoginEnabled on Linux hard-codes "chrome-"
-# into the shortcut name but our shortcut starts with "brave-".
+# into the shortcut name but our shortcut starts with "crux-".
 -ShortcutSubManagerBrowserTest.CleanUpEphemeralProfileDeletesShortcuts
 
-# Brave's canvas farbling (PerturbPixels) modifies getImageData() results,
+# Crux's canvas farbling (PerturbPixels) modifies getImageData() results,
 # breaking this test's canvas-based video playback detection. The test only
 # compiles on Linux non-sanitizer builds (#if BUILDFLAG(IS_LINUX)). The
 # 3840x2160 variant passes. Upstream stable: 0.6% flake rate (30-day LUCI).
@@ -120,7 +120,7 @@
 
 # Chromium test: ApplyDefaultSearchChangeForTesting(FROM_EXTENSION) on Linux
 # leaves default_search_provider_ null (extension DSEs unsupported on Linux)
-# while default_search_provider_source_ stays FROM_EXTENSION. Brave's
+# while default_search_provider_source_ stays FROM_EXTENSION. Crux's
 # DefaultSearchManager override causes MaybeShowDialog() to record the
 # histogram twice with differing conditions (kControlledByPolicy and
 # kExtensionControlled), failing the ExpectUniqueSample assertion.
@@ -151,10 +151,10 @@
 # the assertion. Whether the background request lands inside that window is
 # pure timing, hence the intermittency.
 #
-# Not caused by Brave. Brave has no chromium_src override or patch under
+# Not caused by Crux. Crux has no chromium_src override or patch under
 # components/webapps/browser/installable/, none under
 # chrome/browser/web_applications/ outside os_integration/mac/ (macOS app
-# shims), and none on the test itself. The only Brave override anywhere near
+# shims), and none on the test itself. The only Crux override anywhere near
 # this path is chromium_src/components/webapps/browser/features.cc disabling
 # kWebAppsEnableMLModelForPromotion, and it is inert here: on this path that
 # flag is read only by MLInstallabilityPromoter, and the fixture sets
@@ -164,11 +164,11 @@
 #
 # LUCI Analysis reports an aggregate flake rate of 0.8% over 60 days, i.e.
 # below the 1% bar, so this entry rests on the mechanism above and on
-# Brave being provably not at fault, not on the flake rate. The rate only
+# Crux being provably not at fault, not on the flake rate. The rate only
 # decides which file the entry belongs in: over that window linux-rel and
 # win-rel both sit at ~0.2%, the Linux ASAN/LSAN builders show no failures at
 # all, and macOS shows 1 flake in 10922 verdicts. The per-OS Ubuntu-22.04
-# figure of 1.13% is dominated by ChromeOS builders, which Brave does not ship.
+# figure of 1.13% is dominated by ChromeOS builders, which Crux does not ship.
 #
 # So not browser_tests-linux-asan.filter: the race needs no sanitizer to occur,
 # and upstream's own Linux ASAN/LSAN builders are the clean ones, so filtering
@@ -214,19 +214,19 @@
 # .GetTabs is disabled on Linux dbg/asan/msan with no bug referenced; and
 # TabsNotChanged itself is already disabled on ChromeOS (crbug.com/537468010).
 #
-# Brave is not the cause. Every Brave entry point into this mechanism was
+# Crux is not the cause. Every Crux entry point into this mechanism was
 # checked:
-#  - The only Brave code that invalidates tab UI at all is Tor's:
+#  - The only Crux code that invalidates tab UI at all is Tor's:
 #    tor_profile_manager.cc passes INVALIDATE_TYPE_ALL from
 #    OnTorCircuitEstablished() on a Tor window's NTP tab, and
 #    INVALIDATE_TYPE_URL from that same file's OpenURL() and from
 #    onion_location_tab_helper.cc. ScheduleUIUpdate() handles the URL-only
 #    invalidations synchronously and strips the flag before anything is
 #    queued for the coalesced kAll path, and the ALL site is not reachable
-#    for an about:blank tab in a non-Tor profile. Nothing else under brave/
+#    for an about:blank tab in a non-Tor profile. Nothing else under crux/
 #    calls NavigationStateChanged(), UpdateWebContentsStateAt(),
 #    NotifyTabChanged(), TabChangeType::kAll or SetNeedsAttention(), and
-#    Brave has no patch or chromium_src override on tab_ui_helper.* or the
+#    Crux has no patch or chromium_src override on tab_ui_helper.* or the
 #    tab alert controller, which are what TabData::FromTabInterface() reads
 #    and whose inequality gates the kAll notify.
 #  - The patch on browser_ui_controller.cc injects
@@ -235,10 +235,10 @@
 #    set for the active tab and its only effect is
 #    Sidebar::UpdateSidebarItemsState(), a views-only refresh. It schedules no
 #    task and touches no tab state.
-#  - The patch on tab_model.cc swaps in BraveTabFeatures for every tab, which
+#  - The patch on tab_model.cc swaps in CruxTabFeatures for every tab, which
 #    attaches per-tab page-action controllers and WebContents observers (AI
 #    Chat, PSST, containers, Speedreader, Wayback Machine, Playlist, Tor,
-#    Brave News) plus a contextual side panel registration. None of them
+#    Crux News) plus a contextual side panel registration. None of them
 #    reach the entry points above.
 #  - The tab_search_page_handler and tab_search_ui chromium_src overrides only
 #    add tab-organization and content-search mojo methods, a pref observer
@@ -253,7 +253,7 @@
 # tab).
 #
 # LUCI Analysis reports an aggregate flake rate of 0.2% over 30 days, below
-# the 1% bar, so this entry rests on the mechanism above and on Brave being
+# the 1% bar, so this entry rests on the mechanism above and on Crux being
 # ruled out rather than on the aggregate rate. That aggregate is
 # diluted by two high-volume CQ trybots, linux-rel (~29k verdicts) and win-rel
 # (~28k), together ~66% of all verdicts, whose events are all "failed" and
@@ -265,10 +265,10 @@
 # 4 across every Windows and macOS builder combined. That gradient tracks how
 # loaded the builder is, which is what a 200ms coalescing window predicts.
 #
-# Hence this file and not the all-platform browser_tests.filter: both Brave
+# Hence this file and not the all-platform browser_tests.filter: both Crux
 # reports (browser linux x64 beta v1.95.92, origin linux x64 nightly v1.96.30)
 # are Linux x64. And not browser_tests-linux-asan.filter: upstream's
-# non-sanitizer Linux builders flake too, and Brave's own failures are Release
+# non-sanitizer Linux builders flake too, and Crux's own failures are Release
 # builds.
 #
 # https://github.com/brave/brave-browser/issues/58475
@@ -312,22 +312,22 @@
 # 30 days, 0.7% and 0.5% over 60 — i.e. below the 1% bar, so the flake rate
 # alone does not justify the entry. The TUF-002 checks come back
 # clean: no chromium_src override under chrome/browser/ui/views/payments/ or
-# components/payments/, no patch touching either tree, and no Brave override
+# components/payments/, no patch touching either tree, and no Crux override
 # of the payments::features::kPaymentRequestMandatoryPaymentAppUi default that
-# the two fixtures toggle. All Brave code matching "payments" is credit card
+# the two fixtures toggle. All Crux code matching "payments" is credit card
 # autofill (components/autofill/core/browser/payments/ and its iOS and rewrite
 # counterparts), a different subsystem. Locally both tests pass — 38 runs on
 # Linux across single-process and test-launcher configurations, 30 of them at
-# --test-launcher-jobs=12 — too few to prove much on their own. So no Brave
+# --test-launcher-jobs=12 — too few to prove much on their own. So no Crux
 # cause was found, but the gap between the failure rate on these builders and
 # upstream's remains unexplained.
 #
 # Linux-only filter: every occurrence since the first report on 2026-08-13 is
 # linux-x64, on both the browser and origin builders (58146 on nightly and
-# release, 58147 on nightly and beta). Brave files browser_tests failures for
+# release, 58147 on nightly and beta). Crux files browser_tests failures for
 # macOS and Windows too and neither has reported these, so there is no reason
 # to drop coverage there. Per TUF-001 a filter is preferred over patching
-# upstream test code for an intermittent failure, and since no Brave override
+# upstream test code for an intermittent failure, and since no Crux override
 # or patch is responsible, there is nothing on our side to fix instead.
 #
 # Only the MandatoryUiEnabledTest half is filtered here: the

@@ -5,7 +5,7 @@
 
 substitutions:
   - description:
-      'Insert Brave `SiteSettingSource` entries before kNumSources sentinel'
+      'Insert Crux `SiteSettingSource` entries before kNumSources sentinel'
     regex:
       re_pattern: '(enum class SiteSettingSource\s*\{.*?)(\n\s*kNumSources,)'
       re_flags: [DOTALL]

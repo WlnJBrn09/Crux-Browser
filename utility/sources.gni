@@ -3,30 +3,30 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/brave_rewards/core/buildflags/buildflags.gni")
-import("//brave/components/brave_wallet/common/buildflags/buildflags.gni")
-import("//brave/components/tor/buildflags/buildflags.gni")
-import("//brave/utility/importer/sources.gni")
+import("//crux/components/crux_rewards/core/buildflags/buildflags.gni")
+import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
+import("//crux/components/tor/buildflags/buildflags.gni")
+import("//crux/utility/importer/sources.gni")
 
-brave_utility_sources = [
-  "//brave/utility/brave_content_utility_client.cc",
-  "//brave/utility/brave_content_utility_client.h",
+crux_utility_sources = [
+  "//crux/utility/crux_content_utility_client.cc",
+  "//crux/utility/crux_content_utility_client.h",
 ]
 
-brave_utility_sources += brave_utility_importer_sources
+crux_utility_sources += crux_utility_importer_sources
 
-brave_utility_deps = [
-  "//brave/components/brave_rewards/core/buildflags",
-  "//brave/components/brave_wallet/common/buildflags",
-  "//brave/components/tor/buildflags",
-  "//brave/services/passage_embeddings:chromium_impl",
+crux_utility_deps = [
+  "//crux/components/crux_rewards/core/buildflags",
+  "//crux/components/crux_wallet/common/buildflags",
+  "//crux/components/tor/buildflags",
+  "//crux/services/passage_embeddings:chromium_impl",
   "//mojo/public/cpp/bindings",
 ]
 
-if (enable_brave_wallet) {
-  brave_utility_deps += [
-    "//brave/components/services/brave_wallet:lib",
-    "//brave/components/services/brave_wallet/public/mojom",
+if (enable_crux_wallet) {
+  crux_utility_deps += [
+    "//crux/components/services/crux_wallet:lib",
+    "//crux/components/services/crux_wallet/public/mojom",
   ]
 }
 
@@ -34,24 +34,24 @@ if (is_android) {
   # This deps is only to suppress gn check error:
   # ERROR at //chrome/utility/services.cc:56:11: Include not allowed.
   #  #include "chrome/common/importer/profile_import.mojom.h"
-  brave_utility_deps += [ "//chrome/common/importer:interfaces" ]
+  crux_utility_deps += [ "//chrome/common/importer:interfaces" ]
 }
 
-brave_utility_deps += brave_utility_importer_deps
+crux_utility_deps += crux_utility_importer_deps
 
-if (enable_brave_rewards) {
-  brave_utility_deps += [
-    "//brave/components/services/bat_rewards:lib",
-    "//brave/components/services/bat_rewards/public/interfaces",
+if (enable_crux_rewards) {
+  crux_utility_deps += [
+    "//crux/components/services/bat_rewards:lib",
+    "//crux/components/services/bat_rewards/public/interfaces",
   ]
 }
 
 if (enable_tor) {
-  brave_utility_deps += [
-    "//brave/components/services/tor",
-    "//brave/components/services/tor/public/interfaces",
+  crux_utility_deps += [
+    "//crux/components/services/tor",
+    "//crux/components/services/tor/public/interfaces",
   ]
 }
 
-brave_utility_public_deps = []
-brave_utility_public_deps += brave_utility_importer_public_deps
+crux_utility_public_deps = []
+crux_utility_public_deps += crux_utility_importer_public_deps

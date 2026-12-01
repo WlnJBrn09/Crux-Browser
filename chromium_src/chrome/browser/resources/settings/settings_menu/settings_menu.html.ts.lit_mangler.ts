@@ -13,7 +13,7 @@ const getById = (root: DocumentFragment, id: string) => {
   return element
 }
 
-// Brave's menu items are shown according to `pageVisibility`, with the same
+// Crux's menu items are shown according to `pageVisibility`, with the same
 // markup as upstream's items. `id` doubles as the page visibility key.
 const menuItem = (
   id: string,
@@ -42,38 +42,39 @@ mangle((root) => {
 
   // Get Started and Origin lead the menu, then Appearance, Content, Shields and
   // Privacy. Upstream's People and Home items sit in nested templates, and
-  // Brave hides People.
+  // Crux hides People.
   // eslint-disable-next-line no-unsanitized/method
   getById(root, 'menu').insertAdjacentHTML('afterbegin',
-    menuItem('getStarted', '/getStarted', 'rocket', 'braveGetStartedTitle')
-    + menuItem('origin', '/origin', 'product-origin', 'braveOriginTitle'))
+    menuItem('getStarted', '/getStarted', 'rocket', 'cruxGetStartedTitle')
+    + menuItem('origin', '/origin', 'product-origin', 'cruxOriginTitle'))
 
   const appearance = getById(root, 'appearance')
   getById(root, 'origin').after(appearance)
   insertAfter(appearance,
-    menuItem('content', '/braveContent', 'window-content',
+    menuItem('content', '/cruxContent', 'window-content',
              'contentSettingsContentSection')
-    + menuItem('shields', '/shields', 'shield-done', 'braveShieldsTitle'))
+    + menuItem('shields', '/shields', 'shield-done', 'cruxShieldsTitle')
+    + menuItem('cruxMouse', '/cruxMouse', 'mouse-two-buttons',
+               'cruxMouseTitle'))
 
-  const shields = getById(root, 'shields')
-  shields.after(getById(root, 'privacy'))
+  getById(root, 'cruxMouse').after(getById(root, 'privacy'))
 
   // Web3 and Leo are hidden by `pageVisibility` when disallowed.
   insertAfter(getById(root, 'privacy'),
-    menuItem('braveWallet', '/web3', 'product-brave-wallet', 'braveWeb3')
-    + menuItem('leoAssistant', '/leo-ai', 'product-brave-leo', 'leoAssistant')
-    + menuItem('braveSync', '/braveSync', 'product-sync', 'braveSync'))
+    menuItem('cruxWallet', '/web3', 'crypto-wallets', 'cruxWeb3')
+    + menuItem('leoAssistant', '/leo-ai', 'leo-chat', 'leoAssistant')
+    + menuItem('cruxSync', '/cruxSync', 'product-sync', 'cruxSync'))
 
   // Search and Extensions follow Sync. Upstream's Search items are removed
   // below.
-  insertAfter(getById(root, 'braveSync'),
+  insertAfter(getById(root, 'cruxSync'),
     `<a role="menuitem" id="search" href="/search" class="cr-nav-menu-item">
       <cr-icon icon="settings:search"></cr-icon>
       <span class="menu-label">$i18n{searchPageTitle}</span>
       <cr-ripple></cr-ripple>
     </a>`
     + menuItem('extensions', '/extensions', 'browser-extensions',
-               'braveDefaultExtensions'))
+               'cruxDefaultExtensions'))
 
   // Autofill is an advanced setting.
   getById(root, 'languages').before(getById(root, 'autofill'))
@@ -84,23 +85,23 @@ mangle((root) => {
   const about = getById(root, 'about-menu')
   about.insertAdjacentHTML('afterend',
     `<a role="menuitem" id="about-menu" href="/help">
-      <div class="brave-about-graphic">
+      <div class="crux-about-graphic">
         <img srcset="chrome://theme/current-channel-logo@1x,
                      chrome://theme/current-channel-logo@2x 2x"
             width="20px" height="20px">
       </div>
-      <div class="brave-about-meta">
-        <span class="brave-about-item brave-about-menu-link-text">
+      <div class="crux-about-meta">
+        <span class="crux-about-item crux-about-menu-link-text">
           $i18n{aboutPageTitle}</span>
-        <span class="brave-about-item brave-about-menu-version">
-          v $i18n{braveProductVersion}</span>
+        <span class="crux-about-item crux-about-menu-version">
+          v $i18n{cruxProductVersion}</span>
       </div>
     </a>`)
   about.remove()
 })
 
 // Upstream places Search in one of two nested templates, depending on
-// `settingsRefresh2026Enabled_`; Brave shows it after Sync either way.
+// `settingsRefresh2026Enabled_`; Crux shows it after Sync either way.
 mangleAll(
   (root) => getById(root, 'search').remove(),
   (t) => t.text.trimStart().startsWith('<a role="menuitem" id="search"'),

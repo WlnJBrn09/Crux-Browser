@@ -9,7 +9,7 @@
 
 namespace ui {
 
-void AddBraveCoreDefaultColorMixer(ColorProvider* provider,
+void AddCruxCoreDefaultColorMixer(ColorProvider* provider,
                                    const ColorProviderKey& key) {
   ColorMixer& mixer = provider->AddMixer();
 
@@ -23,7 +23,7 @@ void AddBraveCoreDefaultColorMixer(ColorProvider* provider,
 void AddCoreDefaultColorMixer(ColorProvider* provider,
                               const ColorProviderKey& key) {
   AddCoreDefaultColorMixer_Chromium(provider, key);
-  AddBraveCoreDefaultColorMixer(provider, key);
+  AddCruxCoreDefaultColorMixer(provider, key);
 }
 
 }  // namespace ui

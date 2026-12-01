@@ -4,7 +4,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: 'Let BraveExtensionsMenuMainPageView reach private members.'
+  - description: 'Let CruxExtensionsMenuMainPageView reach private members.'
     add_friend:
       class_name: ExtensionsMenuMainPageView
-      friend_type: class BraveExtensionsMenuMainPageView
+      friend_type: class CruxExtensionsMenuMainPageView

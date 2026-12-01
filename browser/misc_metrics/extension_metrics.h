@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_MISC_METRICS_EXTENSION_METRICS_H_
-#define BRAVE_BROWSER_MISC_METRICS_EXTENSION_METRICS_H_
+#ifndef CRUX_BROWSER_MISC_METRICS_EXTENSION_METRICS_H_
+#define CRUX_BROWSER_MISC_METRICS_EXTENSION_METRICS_H_
 
 #include <string>
 
@@ -27,11 +27,11 @@ class ExtensionRegistry;
 namespace misc_metrics {
 
 inline constexpr char kAdblockExtensionsHistogramName[] =
-    "Brave.Extensions.AdBlock";
+    "Crux.Extensions.AdBlock";
 inline constexpr char kManifestV2ExtensionsHistogramName[] =
-    "Brave.Extensions.ManifestV2";
+    "Crux.Extensions.ManifestV2";
 inline constexpr char kSelectManifestV2ExtensionsHistogramName[] =
-    "Brave.Extensions.SelectManifestV2";
+    "Crux.Extensions.SelectManifestV2";
 
 // Monitors installation/uninstallation of third-party extensions
 // and reports relevant metrics via P3A.
@@ -70,4 +70,4 @@ class ExtensionMetrics : public extensions::ExtensionRegistryObserver {
 
 }  // namespace misc_metrics
 
-#endif  // BRAVE_BROWSER_MISC_METRICS_EXTENSION_METRICS_H_
+#endif  // CRUX_BROWSER_MISC_METRICS_EXTENSION_METRICS_H_

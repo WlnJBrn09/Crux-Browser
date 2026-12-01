@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_PLAYLIST_CORE_COMMON_PLAYLIST_RENDER_FRAME_OBSERVER_HELPER_H_
-#define BRAVE_COMPONENTS_PLAYLIST_CORE_COMMON_PLAYLIST_RENDER_FRAME_OBSERVER_HELPER_H_
+#ifndef CRUX_COMPONENTS_PLAYLIST_CORE_COMMON_PLAYLIST_RENDER_FRAME_OBSERVER_HELPER_H_
+#define CRUX_COMPONENTS_PLAYLIST_CORE_COMMON_PLAYLIST_RENDER_FRAME_OBSERVER_HELPER_H_
 
 #include <vector>
 
 #include "base/values.h"
-#include "brave/components/playlist/core/common/mojom/playlist.mojom.h"
+#include "crux/components/playlist/core/common/mojom/playlist.mojom.h"
 
 class GURL;
 
@@ -20,4 +20,4 @@ std::vector<mojom::PlaylistItemPtr> ExtractPlaylistItems(const GURL& url,
 
 }  // namespace playlist
 
-#endif  // BRAVE_COMPONENTS_PLAYLIST_CORE_COMMON_PLAYLIST_RENDER_FRAME_OBSERVER_HELPER_H_
+#endif  // CRUX_COMPONENTS_PLAYLIST_CORE_COMMON_PLAYLIST_RENDER_FRAME_OBSERVER_HELPER_H_

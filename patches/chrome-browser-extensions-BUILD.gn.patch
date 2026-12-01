@@ -1,20 +1,20 @@
 diff --git a/chrome/browser/extensions/BUILD.gn b/chrome/browser/extensions/BUILD.gn
-index 6f019132d9a5b21e42ae57fec82014d70dffc673..12d224d1dcf3d46a0bc5a6e0d2dd7604a7c22728 100644
+index 6f019132d9a5b21e42ae57fec82014d70dffc673..46da6d5de9763767069c11ae795cec5cb96b6c62 100644
 --- a/chrome/browser/extensions/BUILD.gn
 +++ b/chrome/browser/extensions/BUILD.gn
-@@ -2,6 +2,7 @@
- # Use of this source code is governed by a BSD-style license that can be
- # found in the LICENSE file.
- 
-+import("//brave/browser/extensions/resources.gni")
- import("//build/config/chromebox_for_meetings/buildflags.gni")
- import("//build/config/features.gni")
- import("//build/config/ozone.gni")
+@@ -13,6 +13,7 @@ import("//components/safe_browsing/buildflags.gni")
+ import("//components/spellcheck/spellcheck_build_features.gni")
+ import("//content/browser/devtools/features.gni")
+ import("//content/public/common/features.gni")
++import("//crux/browser/extensions/resources.gni")
+ import("//extensions/buildflags/buildflags.gni")
+ import("//mojo/public/tools/bindings/mojom.gni")
+ import("//pdf/features.gni")
 @@ -656,6 +657,7 @@ source_set("extensions") {
      "//ui/native_window_tracker",
      "//ui/shell_dialogs",
    ]
-+  deps += brave_extensions_resources
++  deps += crux_extensions_resources
    public_deps = [
      "//chrome/browser/extensions/api/messaging",
      "//chrome/browser/media/webrtc",
@@ -27,14 +27,14 @@ index 6f019132d9a5b21e42ae57fec82014d70dffc673..12d224d1dcf3d46a0bc5a6e0d2dd7604
        sources += [
          # These files are temporary workarounds to allow for a lightweight
          # extensions runtime in desktop-android builds. They should be removed
-@@ -2047,6 +2049,7 @@ source_set("unit_tests") {
-     "//base",
-     "//base/test:test_config",
-     "//base/test:test_support",
-+    "//brave/browser/extensions",
-     "//chrome/browser:global_features",
-     "//chrome/browser/background",
-     "//chrome/browser/bookmarks",
+@@ -2105,6 +2107,7 @@ source_set("unit_tests") {
+     "//components/user_manager",
+     "//components/value_store:test_support",
+     "//content/test:test_support",
++    "//crux/browser/extensions",
+     "//extensions:test_support",
+     "//extensions/browser:crx_installer",
+     "//extensions/browser:cws_item_service_proto_gen",
 @@ -2223,7 +2226,7 @@ source_set("unit_tests") {
        ]
      }

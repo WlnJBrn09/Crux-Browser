@@ -3,7 +3,7 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Generates Java constants file from Brave policy YAML definitions."""
+"""Generates Java constants file from Crux policy YAML definitions."""
 
 import argparse
 import os
@@ -14,7 +14,7 @@ import zipfile
 def extract_policy_name_from_filename(filename):
     """Extract policy name from YAML filename.
 
-    Example: 'BraveWebDiscoveryEnabled.yaml' -> 'BraveWebDiscoveryEnabled'
+    Example: 'CruxWebDiscoveryEnabled.yaml' -> 'CruxWebDiscoveryEnabled'
     """
     basename = os.path.basename(filename)
     if basename.endswith('.yaml'):
@@ -42,10 +42,10 @@ def generate_java_constant_name(policy_name):
     """Convert policy name to Java constant name.
 
     Handles acronyms properly:
-    - 'BraveWebDiscoveryEnabled' -> 'BRAVE_WEB_DISCOVERY_ENABLED'
-    - 'BraveP3AEnabled' -> 'BRAVE_P3A_ENABLED'
-    - 'BraveAIChatEnabled' -> 'BRAVE_AI_CHAT_ENABLED'
-    - 'BraveVPNDisabled' -> 'BRAVE_VPN_DISABLED'
+    - 'CruxWebDiscoveryEnabled' -> 'CRUX_WEB_DISCOVERY_ENABLED'
+    - 'CruxP3AEnabled' -> 'CRUX_P3A_ENABLED'
+    - 'CruxAIChatEnabled' -> 'CRUX_AI_CHAT_ENABLED'
+    - 'CruxVPNDisabled' -> 'CRUX_VPN_DISABLED'
     """
     result = []
     i = 0
@@ -107,13 +107,13 @@ def generate_java_content(policy_names):
 package org.chromium.chrome.browser.policy;
 
 /**
- * Policy key constants for Brave policies.
+ * Policy key constants for Crux policies.
  *
  * <p>This file is auto-generated from policy YAML definitions.
  * Do not edit manually.
  */
-public final class BravePolicyConstants {
-    private BravePolicyConstants() {
+public final class CruxPolicyConstants {
+    private CruxPolicyConstants() {
         // Prevent instantiation
     }
 
@@ -136,7 +136,7 @@ def generate_srcjar(policy_names, output_srcjar):
     java_content = generate_java_content(policy_names)
 
     # Create srcjar (zip file) with the Java file at the correct path
-    java_path = "org/chromium/chrome/browser/policy/BravePolicyConstants.java"
+    java_path = "org/chromium/chrome/browser/policy/CruxPolicyConstants.java"
 
     os.makedirs(os.path.dirname(output_srcjar), exist_ok=True)
     with zipfile.ZipFile(output_srcjar, 'w', zipfile.ZIP_DEFLATED) as zf:
@@ -150,7 +150,7 @@ def generate_srcjar(policy_names, output_srcjar):
 
 def main():
     parser = argparse.ArgumentParser(
-        description='Generate Java constants from Brave policy YAML files'
+        description='Generate Java constants from Crux policy YAML files'
     )
     parser.add_argument(
         '--policy-dir',

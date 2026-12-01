@@ -4,8 +4,8 @@ rubric: overlap
 severity: regression
 ---
 
-**Rule.** Every range commit touching an upstream file Brave overrides
-(`chromium_src`, a patch, a plaster or a Lit mangler) leaves Brave's override
+**Rule.** Every range commit touching an upstream file Crux overrides
+(`chromium_src`, a patch, a plaster or a Lit mangler) leaves Crux's override
 applying, on the path that matters.
 
 **Why.** Most real breaks are semantic: the tree compiles and the override's
@@ -14,12 +14,12 @@ other overlap rules read; each names the mechanism to look for.
 
 **How to check.** Group the candidates by overridden file, so that each override
 is read once against every commit that touches it. For each commit, read only
-the Brave-relevant part: `git show <hash> -- <overridden paths>`. In an
+the Crux-relevant part: `git show <hash> -- <overridden paths>`. In an
 incremental range, the net `git diff -U3 $A $B -- <path>` per overridden file is
-cheaper and reads the same. Two mechanical checks are cheap: every non-`BRAVE_`
+cheaper and reads the same. Two mechanical checks are cheap: every non-`CRUX_`
 `#define` token still appears in the pristine upstream file (see
 `define-reach`), and the identifiers on each diff's `+`/`-` lines intersect
-Brave's anchors.
+Crux's anchors.
 
 ## Examples
 

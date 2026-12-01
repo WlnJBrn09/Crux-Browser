@@ -88,7 +88,7 @@ def _GetMessageText(msg_or_ph):
 
 def _GetWebuiMessageAndIds(root):
     """Collects webui messages grouped by their webui attribute value.
-    Supports comma-separated values, e.g. webui=BraveAccount,BraveSettings
+    Supports comma-separated values, e.g. webui=CruxAccount,CruxSettings
     will add the message to both groups.
     """
 

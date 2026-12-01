@@ -1,9 +1,9 @@
 # Sweep i: subject triage. See tools/cr/codehealth/scripts/knowledge_base.py
 # for the fields.
-# Every group drops platform-only subjects Brave doesn't build or customize
+# Every group drops platform-only subjects Crux doesn't build or customize
 # (ash, ChromeOS, Fuchsia), Perfetto rolls, gardener test disables and Android
 # test migrations. Test migrations are dropped on every platform: a renamed test
-# that breaks a Brave filter is sweep g's test filter check.
+# that breaks a Crux filter is sweep g's test filter check.
 agentic_review {
   capability_groups {
     subject_patterns: "(?i)codehealth|code health|deprecat|replace .* with|enforce|compile-time|\\buse .* form\\b"

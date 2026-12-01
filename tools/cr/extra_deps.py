@@ -4,7 +4,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 """Loads the `EXTRA_DEPS` table and provides the cheap deployment check.
 
-`EXTRA_DEPS` itself lives in the sibling `src/brave/EXTRA_DEPS` data file (see
+`EXTRA_DEPS` itself lives in the sibling `src/crux/EXTRA_DEPS` data file (see
 its header for the entry schema); it is loaded here as data, never executed, so
 this module stays stdlib-only and importable under plain `python3`.
 """

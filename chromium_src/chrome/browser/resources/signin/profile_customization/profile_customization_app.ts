@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-// <if expr="enable_brave_custom_profile_image_webui">
-import '//resources/brave/custom_profile_image_row.js'
+// <if expr="enable_crux_custom_profile_image_webui">
+import '//resources/crux/custom_profile_image_row.js'
 // </if>
 
 import { loadTimeData } from '//resources/js/load_time_data.js'

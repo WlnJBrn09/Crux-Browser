@@ -185,8 +185,8 @@ EXCLUDE_COMMANDS = [
     "IDC_SIDEBAR_SHOW_OPTION_ALWAYS",
     "IDC_SIDEBAR_SHOW_OPTION_MOUSEOVER",
     "IDC_SIDEBAR_SHOW_OPTION_NEVER",
-    "IDC_BRAVE_VPN_MENU",
-    # Brave Containers: This command needs additional user input to decide
+    "IDC_CRUX_VPN_MENU",
+    # Crux Containers: This command needs additional user input to decide
     # which container to use, so not useful. We might want to try opening the
     # current tab in the default container, but that would be undesirable as
     # Containers are security/privacy sensitive feature.
@@ -195,8 +195,8 @@ EXCLUDE_COMMANDS = [
     "IDC_OPEN_IN_CONTAINER_END",
     "IDC_OPEN_CONTAINERS_SETTING",
     # Not actually commands
-    "IDC_BRAVE_COMMANDS_START",
-    "IDC_BRAVE_COMMANDS_LAST",
+    "IDC_CRUX_COMMANDS_START",
+    "IDC_CRUX_COMMANDS_LAST",
 ]
 
 # A number of commands have existing good translations which we can reuse.
@@ -229,12 +229,12 @@ EXISTING_TRANSLATIONS = {
     "IDC_MANAGE_EXTENSIONS": "IDS_MANAGE_EXTENSIONS",
     "IDC_CHROME_WHATS_NEW": "IDS_CHROME_WHATS_NEW",
     "IDC_STATUS_TRAY_KEEP_CHROME_RUNNING_IN_BACKGROUND": "IDS_STATUS_TRAY_KEEP_CHROME_RUNNING_IN_BACKGROUND",
-    "IDC_SHOW_BRAVE_REWARDS": "IDS_SHOW_BRAVE_REWARDS",
+    "IDC_SHOW_CRUX_REWARDS": "IDS_SHOW_CRUX_REWARDS",
     "IDC_NEW_TOR_CONNECTION_FOR_SITE": "IDS_NEW_TOR_CONNECTION_FOR_SITE",
     "IDC_NEW_OFFTHERECORD_WINDOW_TOR": "IDS_NEW_OFFTHERECORD_WINDOW_TOR",
-    "IDC_SHOW_BRAVE_SYNC": "IDS_SHOW_BRAVE_SYNC",
-    "IDC_SHOW_BRAVE_WALLET": "IDS_SHOW_BRAVE_WALLET",
-    "IDC_SHOW_BRAVE_WEBCOMPAT_REPORTER": "IDS_SHOW_BRAVE_WEBCOMPAT_REPORTER",
+    "IDC_SHOW_CRUX_SYNC": "IDS_SHOW_CRUX_SYNC",
+    "IDC_SHOW_CRUX_WALLET": "IDS_SHOW_CRUX_WALLET",
+    "IDC_SHOW_CRUX_WEBCOMPAT_REPORTER": "IDS_SHOW_CRUX_WEBCOMPAT_REPORTER",
     "IDC_SHOW_EMAIL_ALIASES": "IDS_SHOW_EMAIL_ALIASES",
     "IDC_WINDOW_CLOSE_TABS_TO_LEFT": "IDS_TAB_CXMENU_CLOSETABSTOLEFT",
     "IDC_DEV_TOOLS_DEVICES": "IDS_DEV_TOOLS_DEVICES",  # &amp;Inspect devices
@@ -247,7 +247,7 @@ EXISTING_TRANSLATIONS = {
     "IDC_NEW_INCOGNITO_WINDOW": "IDS_NEW_INCOGNITO_WINDOW",  # New &amp;Private window
     "IDC_NEW_SPLIT_TAB": "IDS_TAB_CXMENU_NEW_SPLIT_WITH_CURRENT",
     "IDC_OPEN_GUEST_PROFILE": "IDS_OPEN_GUEST_PROFILE",  # &amp;Open Guest profile
-    "IDC_OPEN_IN_CHROME": "IDS_OPEN_IN_CHROME",  # &amp;Open in Brave
+    "IDC_OPEN_IN_CHROME": "IDS_OPEN_IN_CHROME",  # &amp;Open in Crux
     "IDC_OPTIONS": "IDS_SETTINGS",  # &amp;Settings
     # Pa&amp;ste and go to
     # <ph name="URL">$1<ex>http://www.google.com/</ex></ph>

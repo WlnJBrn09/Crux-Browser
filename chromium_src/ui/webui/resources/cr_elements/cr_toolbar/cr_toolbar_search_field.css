@@ -10,7 +10,7 @@
  * #include=cr-toolbar-search-field-chromium
  * #css_wrapper_metadata_end */
 
-/* Override search field styling to match Brave/Leo design system (Figma) */
+/* Override search field styling to match Crux/Leo design system (Figma) */
 
 :host(:not([narrow])) {
   /* Match Figma design: 8px border radius, 44px height */

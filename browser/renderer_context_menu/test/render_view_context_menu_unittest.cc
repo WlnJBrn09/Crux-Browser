@@ -12,9 +12,9 @@
 #include "base/check.h"
 #include "base/strings/utf_string_conversions.h"
 #include "base/test/run_until.h"
-#include "brave/app/brave_command_ids.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/query_filter/browser/test_support/query_filter_test_helper.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/query_filter/browser/test_support/query_filter_test_helper.h"
 #include "build/build_config.h"
 #include "chrome/app/chrome_command_ids.h"
 #include "chrome/browser/autocomplete/autocomplete_classifier_factory.h"
@@ -45,7 +45,7 @@
 #include "ui/base/models/menu_model.h"
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
-#include "brave/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
 #endif
 
 namespace {
@@ -78,7 +78,7 @@ std::unique_ptr<KeyedService> BuildProtocolHandlerRegistry(
 
 }  // namespace
 
-class BraveRenderViewContextMenuMock : public RenderViewContextMenu {
+class CruxRenderViewContextMenuMock : public RenderViewContextMenu {
  public:
   using RenderViewContextMenu::RenderViewContextMenu;
 
@@ -97,18 +97,18 @@ class BraveRenderViewContextMenuMock : public RenderViewContextMenu {
   raw_ptr<BrowserWindowInterface> browser_ = nullptr;
 };
 
-class BraveRenderViewContextMenuTest : public testing::Test {
+class CruxRenderViewContextMenuTest : public testing::Test {
  protected:
-  BraveRenderViewContextMenuTest() = default;
+  CruxRenderViewContextMenuTest() = default;
   content::WebContents* GetWebContents() { return web_contents_.get(); }
 
   // Returns a test context menu.
-  std::unique_ptr<BraveRenderViewContextMenuMock> CreateContextMenu(
+  std::unique_ptr<CruxRenderViewContextMenuMock> CreateContextMenu(
       content::WebContents* web_contents,
       content::ContextMenuParams params,
       bool is_pwa_browser = false) {
     ResetBrowser();
-    auto menu = std::make_unique<BraveRenderViewContextMenuMock>(
+    auto menu = std::make_unique<CruxRenderViewContextMenuMock>(
         *web_contents->GetPrimaryMainFrame(), params,
         /*is_paste_enabled=*/false, /*is_paste_and_match_style_enabled=*/false);
 
@@ -174,7 +174,7 @@ class BraveRenderViewContextMenuTest : public testing::Test {
   std::unique_ptr<content::WebContents> web_contents_;
 };
 
-TEST_F(BraveRenderViewContextMenuTest, MenuForPlainText) {
+TEST_F(CruxRenderViewContextMenuTest, MenuForPlainText) {
   content::ContextMenuParams params = CreateSelectedTextParams(u"plain text");
   auto context_menu = CreateContextMenu(GetWebContents(), params);
   EXPECT_TRUE(context_menu);
@@ -183,7 +183,7 @@ TEST_F(BraveRenderViewContextMenuTest, MenuForPlainText) {
   EXPECT_FALSE(clean_link_index.has_value());
 }
 
-TEST_F(BraveRenderViewContextMenuTest, MenuForSelectedUrl) {
+TEST_F(CruxRenderViewContextMenuTest, MenuForSelectedUrl) {
   content::ContextMenuParams params = CreateSelectedTextParams(u"brave.com");
   auto context_menu = CreateContextMenu(GetWebContents(), params);
   EXPECT_TRUE(context_menu);
@@ -193,7 +193,7 @@ TEST_F(BraveRenderViewContextMenuTest, MenuForSelectedUrl) {
   EXPECT_TRUE(context_menu->IsCommandIdEnabled(IDC_COPY_CLEAN_LINK));
 }
 
-TEST_F(BraveRenderViewContextMenuTest, MenuForLinkWithTrackingParams) {
+TEST_F(CruxRenderViewContextMenuTest, MenuForLinkWithTrackingParams) {
   content::ContextMenuParams params =
       CreateLinkParams(GURL("https://brave.com/?fbclid=123&foo=bar"));
   auto context_menu = CreateContextMenu(GetWebContents(), params);
@@ -204,7 +204,7 @@ TEST_F(BraveRenderViewContextMenuTest, MenuForLinkWithTrackingParams) {
   EXPECT_TRUE(context_menu->IsCommandIdEnabled(IDC_COPY_CLEAN_LINK));
 }
 
-TEST_F(BraveRenderViewContextMenuTest, MenuForLink) {
+TEST_F(CruxRenderViewContextMenuTest, MenuForLink) {
   // A link which is already clean shouldn't get the "Copy clean link" item.
   content::ContextMenuParams params =
       CreateLinkParams(GURL("https://brave.com/?foo=bar"));
@@ -238,11 +238,11 @@ TEST_F(BraveRenderViewContextMenuTest, MenuForLink) {
 }
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
-TEST_F(BraveRenderViewContextMenuTest, MenuForAIChat) {
+TEST_F(CruxRenderViewContextMenuTest, MenuForAIChat) {
   content::ContextMenuParams params = CreateSelectedTextParams(u"hello");
 
   for (auto enabled : {true, false}) {
-    GetPrefs()->SetBoolean(ai_chat::prefs::kBraveAIChatContextMenuEnabled,
+    GetPrefs()->SetBoolean(ai_chat::prefs::kCruxAIChatContextMenuEnabled,
                            enabled);
     auto context_menu = CreateContextMenu(GetWebContents(), params);
     EXPECT_TRUE(context_menu);
@@ -255,10 +255,10 @@ TEST_F(BraveRenderViewContextMenuTest, MenuForAIChat) {
   }
 }
 
-TEST_F(BraveRenderViewContextMenuTest, MenuForAIChat_PWA) {
+TEST_F(CruxRenderViewContextMenuTest, MenuForAIChat_PWA) {
   content::ContextMenuParams params = CreateSelectedTextParams(u"hello");
 
-  GetPrefs()->SetBoolean(ai_chat::prefs::kBraveAIChatContextMenuEnabled, true);
+  GetPrefs()->SetBoolean(ai_chat::prefs::kCruxAIChatContextMenuEnabled, true);
   auto context_menu = CreateContextMenu(GetWebContents(), params,
                                         /*is_pwa_browser=*/true);
   EXPECT_TRUE(context_menu);
@@ -293,7 +293,7 @@ class OpenedUrlRecorder : public content::WebContentsDelegate {
 
 // Tests the "Search for" and "Go to" items for selected text, in regular and
 // off-the-record profiles, by checking the URL they open.
-class BraveRenderViewContextMenuSelectionTest : public testing::Test {
+class CruxRenderViewContextMenuSelectionTest : public testing::Test {
  protected:
   static constexpr char16_t kRegularName[] = u"Regular Search";
   static constexpr char16_t kOtrName[] = u"Private Search";
@@ -308,7 +308,7 @@ class BraveRenderViewContextMenuSelectionTest : public testing::Test {
         TemplateURLServiceFactory::GetInstance(),
         base::BindRepeating(&TemplateURLServiceFactory::BuildInstanceFor));
     profile_ = builder.Build();
-    // Brave gives OTR profiles their own TemplateURLService.
+    // Crux gives OTR profiles their own TemplateURLService.
     TestingProfile::Builder otr_builder;
     otr_builder.AddTestingFactory(
         TemplateURLServiceFactory::GetInstance(),
@@ -363,7 +363,7 @@ class BraveRenderViewContextMenuSelectionTest : public testing::Test {
   Profile* regular() { return profile_.get(); }
   Profile* otr() { return otr_profile_; }
 
-  BraveRenderViewContextMenuMock* CreateMenu(Profile* profile,
+  CruxRenderViewContextMenuMock* CreateMenu(Profile* profile,
                                              const std::u16string& selection) {
     web_contentses_.push_back(content::WebContents::Create(
         content::WebContents::CreateParams(profile)));
@@ -374,7 +374,7 @@ class BraveRenderViewContextMenuSelectionTest : public testing::Test {
     content::ContextMenuParams params = CreateSelectedTextParams(selection);
     params.properties[prefs::kDefaultSearchProviderContextMenuAccessAllowed] =
         "";
-    auto menu = std::make_unique<BraveRenderViewContextMenuMock>(
+    auto menu = std::make_unique<CruxRenderViewContextMenuMock>(
         *web_contents->GetPrimaryMainFrame(), params,
         /*is_paste_enabled=*/false, /*is_paste_and_match_style_enabled=*/false);
 
@@ -383,18 +383,18 @@ class BraveRenderViewContextMenuSelectionTest : public testing::Test {
     return menus_.back().get();
   }
 
-  static bool HasCommand(BraveRenderViewContextMenuMock* menu, int command) {
+  static bool HasCommand(CruxRenderViewContextMenuMock* menu, int command) {
     return menu->menu_model().GetIndexOfCommandId(command).has_value();
   }
 
-  static std::u16string LabelOf(BraveRenderViewContextMenuMock* menu,
+  static std::u16string LabelOf(CruxRenderViewContextMenuMock* menu,
                                 int command) {
     return menu->menu_model().GetLabelAt(
         *menu->menu_model().GetIndexOfCommandId(command));
   }
 
   // Executes `command` and returns the URLs the menu asked to open.
-  std::vector<GURL> Execute(BraveRenderViewContextMenuMock* menu, int command) {
+  std::vector<GURL> Execute(CruxRenderViewContextMenuMock* menu, int command) {
     menu->ExecuteCommand(command, /*event_flags=*/0);
     for (size_t i = 0; i < menus_.size(); ++i) {
       if (menus_[i].get() == menu) {
@@ -412,10 +412,10 @@ class BraveRenderViewContextMenuSelectionTest : public testing::Test {
   raw_ptr<TestingProfile> otr_profile_ = nullptr;
   std::vector<std::unique_ptr<content::WebContents>> web_contentses_;
   std::vector<std::unique_ptr<OpenedUrlRecorder>> recorders_;
-  std::vector<std::unique_ptr<BraveRenderViewContextMenuMock>> menus_;
+  std::vector<std::unique_ptr<CruxRenderViewContextMenuMock>> menus_;
 };
 
-TEST_F(BraveRenderViewContextMenuSelectionTest, RegularPlainText) {
+TEST_F(CruxRenderViewContextMenuSelectionTest, RegularPlainText) {
   auto* menu = CreateMenu(regular(), u"plain text");
   ASSERT_TRUE(HasCommand(menu, IDC_CONTENT_CONTEXT_SEARCHWEBFOR));
   EXPECT_FALSE(HasCommand(menu, IDC_CONTENT_CONTEXT_GOTOURL));
@@ -427,7 +427,7 @@ TEST_F(BraveRenderViewContextMenuSelectionTest, RegularPlainText) {
                                         "plain+text")));
 }
 
-TEST_F(BraveRenderViewContextMenuSelectionTest, OtrPlainTextUsesOtrProvider) {
+TEST_F(CruxRenderViewContextMenuSelectionTest, OtrPlainTextUsesOtrProvider) {
   auto* menu = CreateMenu(otr(), u"plain text");
   ASSERT_TRUE(HasCommand(menu, IDC_CONTENT_CONTEXT_SEARCHWEBFOR));
   EXPECT_FALSE(HasCommand(menu, IDC_CONTENT_CONTEXT_GOTOURL));
@@ -439,7 +439,7 @@ TEST_F(BraveRenderViewContextMenuSelectionTest, OtrPlainTextUsesOtrProvider) {
       testing::ElementsAre(GURL("https://private.example/find?q=plain+text")));
 }
 
-TEST_F(BraveRenderViewContextMenuSelectionTest, RegularUrlLike) {
+TEST_F(CruxRenderViewContextMenuSelectionTest, RegularUrlLike) {
   auto* menu = CreateMenu(regular(), u"example.com");
   ASSERT_TRUE(HasCommand(menu, IDC_CONTENT_CONTEXT_GOTOURL));
   EXPECT_FALSE(HasCommand(menu, IDC_CONTENT_CONTEXT_SEARCHWEBFOR));
@@ -447,7 +447,7 @@ TEST_F(BraveRenderViewContextMenuSelectionTest, RegularUrlLike) {
               testing::ElementsAre(GURL("http://example.com/")));
 }
 
-TEST_F(BraveRenderViewContextMenuSelectionTest, OtrUrlLike) {
+TEST_F(CruxRenderViewContextMenuSelectionTest, OtrUrlLike) {
   auto* menu = CreateMenu(otr(), u"example.com");
   ASSERT_TRUE(HasCommand(menu, IDC_CONTENT_CONTEXT_GOTOURL));
   EXPECT_FALSE(HasCommand(menu, IDC_CONTENT_CONTEXT_SEARCHWEBFOR));
@@ -455,7 +455,7 @@ TEST_F(BraveRenderViewContextMenuSelectionTest, OtrUrlLike) {
               testing::ElementsAre(GURL("http://example.com/")));
 }
 
-TEST_F(BraveRenderViewContextMenuSelectionTest, EmptyAndWhitespaceSelection) {
+TEST_F(CruxRenderViewContextMenuSelectionTest, EmptyAndWhitespaceSelection) {
   for (Profile* profile : {regular(), otr()}) {
     for (const char16_t* selection : {u"", u"   ", u" \t\n "}) {
       auto* menu = CreateMenu(profile, selection);
@@ -465,7 +465,7 @@ TEST_F(BraveRenderViewContextMenuSelectionTest, EmptyAndWhitespaceSelection) {
   }
 }
 
-TEST_F(BraveRenderViewContextMenuSelectionTest, NoDefaultSearchProvider) {
+TEST_F(CruxRenderViewContextMenuSelectionTest, NoDefaultSearchProvider) {
   // The OTR profile shares the regular profile's prefs.
   base::DictValue disabled;
   disabled.Set(DefaultSearchManager::kDisabledByPolicy, true);

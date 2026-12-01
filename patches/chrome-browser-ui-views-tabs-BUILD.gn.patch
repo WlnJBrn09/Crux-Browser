@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/ui/views/tabs/BUILD.gn b/chrome/browser/ui/views/tabs/BUILD.gn
-index ec3e6a78b71994c420f17b24591c83813cbfaeda..02c181659aaf3e2bc674618e2cb04fa2290754a8 100644
+index ec3e6a78b71994c420f17b24591c83813cbfaeda..e7bc40c3be37a038dbad4e6dad96a4d0b153ded6 100644
 --- a/chrome/browser/ui/views/tabs/BUILD.gn
 +++ b/chrome/browser/ui/views/tabs/BUILD.gn
-@@ -22,6 +22,7 @@ source_set("base") {
- 
-   deps = [
-     "//base",
-+    "//brave/components/tabs",
-     "//chrome/browser/ui/tabs",
+@@ -26,6 +26,7 @@ source_set("base") {
      "//chrome/browser/ui/views/tabs/shared",
      "//components/split_tabs",
+     "//components/tab_groups",
++    "//crux/components/tabs",
+     "//skia",
+     "//ui/base",
+     "//ui/base/metadata",

@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/ui/views/tabs/common/horizontal_tab_style_views.h b/chrome/browser/ui/views/tabs/common/horizontal_tab_style_views.h
-index 7c4998c649fec42249fb58c647d1de940de880eb..1bd6df2696fb9e01dff6982b9b81f688561a475a 100644
+index 7c4998c649fec42249fb58c647d1de940de880eb..f85d0d257ebf4af2f44080d587f183d85c5ef96a 100644
 --- a/chrome/browser/ui/views/tabs/common/horizontal_tab_style_views.h
 +++ b/chrome/browser/ui/views/tabs/common/horizontal_tab_style_views.h
 @@ -50,11 +50,12 @@ class HorizontalTabStyleViews : public TabStyleViews {
    TabStyle::SeparatorOpacities GetSeparatorOpacitiesForTesting() const override;
  
   private:
-+  friend class BraveVerticalTabStyle;
++  friend class CruxVerticalTabStyle;
    // Returns the color for the separator.
    SkColor GetTabSeparatorColor() const;
  

@@ -10,7 +10,7 @@
 # the standard library too.
 
 # This script has several convenience features when committing changes to
-# brave-core.
+# crux-core.
 #
 # 1. Chromium upgrade branches automatically added as tags
 #
@@ -150,7 +150,7 @@ _SQUASH_MARKERS = ('fixup!', 'amend!', 'squash!')
 _DIRECTIVE = re.compile(r'[a-z]+!')
 _SCISSORS = '------------------------ >8 ------------------------'
 
-# In the Chromium checkout around `src/brave`. It keeps to the standard library.
+# In the Chromium checkout around `src/crux`. It keeps to the standard library.
 _WRAP_LINES = (
     Path(__file__).resolve().parents[4]
     / 'agents/shared/skills/cl-description/scripts/wrap_lines.py'
@@ -248,7 +248,7 @@ def resolve_commit(git_dir: str, commit_hash: str) -> str | None:
 
 
 def _chromium_tag(ref: str) -> str | None:
-    """The Chromium tag brave-core's `package.json` pins at `ref`."""
+    """The Chromium tag crux-core's `package.json` pins at `ref`."""
     result = _git('show', f'{ref}:package.json')
     if result.returncode:
         return None
@@ -716,7 +716,7 @@ def main():
             [
                 f"Resolves https://github.com/brave/brave-browser/issues/{issue}"
                 for issue in issues
-                if f'brave-browser/issues/{issue}' not in commit_message
+                if f'crux-browser/issues/{issue}' not in commit_message
             ]
         )
 

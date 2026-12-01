@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/model_service.h"
+#include "crux/components/ai_chat/core/browser/model_service.h"
 
 #include <algorithm>
 #include <array>
@@ -31,20 +31,20 @@
 #include "base/strings/string_util.h"
 #include "base/uuid.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/browser/constants.h"
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer.h"
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer_conversation_api.h"
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer_oai.h"
-#include "brave/components/ai_chat/core/browser/engine/oblivious_http_config_manager.h"
-#include "brave/components/ai_chat/core/browser/model_validator.h"
-#include "brave/components/ai_chat/core/browser/remote_models_provider.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/constants.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "components/grit/brave_components_strings.h"
+#include "crux/components/ai_chat/core/browser/constants.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer_conversation_api.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer_oai.h"
+#include "crux/components/ai_chat/core/browser/engine/oblivious_http_config_manager.h"
+#include "crux/components/ai_chat/core/browser/model_validator.h"
+#include "crux/components/ai_chat/core/browser/remote_models_provider.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/constants.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/os_crypt/async/browser/os_crypt_async.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/pref_service.h"
@@ -59,8 +59,8 @@ namespace ai_chat {
 class AIChatCredentialManager;
 
 namespace {
-constexpr char kDefaultModelKey[] = "brave.ai_chat.default_model_key";
-constexpr char kCustomModelsList[] = "brave.ai_chat.custom_models";
+constexpr char kDefaultModelKey[] = "crux.ai_chat.default_model_key";
+constexpr char kCustomModelsList[] = "crux.ai_chat.custom_models";
 constexpr char kCustomModelItemLabelKey[] = "label";
 constexpr char kCustomModelContextSizeKey[] = "context_size";
 constexpr char kCustomModelSystemPromptKey[] = "model_system_prompt";
@@ -412,11 +412,11 @@ const std::vector<mojom::ModelPtr>& GetLeoModels() {
       models.push_back(std::move(model));
     }
 
-    // Brave Summary (Ocelot)
-    if (features::IsBraveSummaryModelEnabled()) {
+    // Crux Summary (Ocelot)
+    if (features::IsCruxSummaryModelEnabled()) {
       auto options = mojom::LeoModelOptions::New();
-      options->display_maker = "Brave";
-      options->name = "brave-summary";
+      options->display_maker = "Crux";
+      options->name = "crux-summary";
       options->category = mojom::ModelCategory::SUMMARY;
       options->access = features::kFreemiumAvailable.Get()
                             ? mojom::ModelAccess::BASIC_AND_PREMIUM
@@ -425,8 +425,8 @@ const std::vector<mojom::ModelPtr>& GetLeoModels() {
       options->long_conversation_warning_character_limit = 320000;
 
       auto model = mojom::Model::New();
-      model->key = "chat-brave-summary";
-      model->display_name = "Brave Ocelot";
+      model->key = "chat-crux-summary";
+      model->display_name = "Crux Ocelot";
       model->vision_support = true;
       model->supports_tools = false;
       model->supported_capabilities = {
@@ -633,7 +633,7 @@ void ModelService::RegisterProfilePrefs(PrefRegistrySimple* registry) {
 // static
 void ModelService::MigrateProfilePrefs(PrefService* profile_prefs) {
   if (ai_chat::features::IsAIChatEnabled()) {
-    profile_prefs->ClearPref(prefs::kObseleteBraveChatAutoGenerateQuestions);
+    profile_prefs->ClearPref(prefs::kObseleteCruxChatAutoGenerateQuestions);
 
     // Migrate old model keys to "chat-automatic"
     constexpr std::array<const char*, 20> kOldModelKeys = {

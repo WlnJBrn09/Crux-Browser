@@ -4,20 +4,20 @@
 <translation id="130631256467250065">Вашите промени ќе стапат на сила следниот пат кога ќе го рестартирате уредот.</translation>
 <translation id="7989899092388527706">Совет за Crux: Зачувувајте ги лозинките</translation>
 <translation id="6451924152958941455">Одете во
-          менито на Brave, па во
+          менито на Crux, па во
           „<ph name="SETTINGS_TITLE"/>
           &gt;
           <ph name="SYSTEM_TITLE"/>
           &gt;
           <ph name="PROXIES_TITLE"/>“
           и погрижете се вашата конфигурација да биде поставена на „без прокси“ или „директно“.</translation>
-<translation id="7999989146447764333">Не е достапно пријавување падови на Brave.</translation>
-<translation id="1953231710324290369">Гледате безбедна страница на Brave</translation>
+<translation id="6741884143483269665">Не е достапно пријавување падови на Crux.</translation>
+<translation id="7789543621870597501">Гледате безбедна страница на Crux</translation>
 <translation id="6458068234559791074">Crux се обидува да ги измени поставките за пополнување на начините на плаќање.</translation>
-<translation id="4847979153841887006">Лого на Brave</translation>
+<translation id="2675416125127422741">Лого на Crux</translation>
 <translation id="8963517180757193837">Совет за Crux: Подобрено безбедно прелистување</translation>
 <translation id="854886415241484411">Crux се обидува да ги измени начините на плаќање.</translation>
-<translation id="7932149101545999102">Brave е овозможен од проектот со отворен код <ph name="BEGIN_LINK_CHROMIUM"/>Brave<ph name="END_LINK_CHROMIUM"/> и друг <ph name="BEGIN_LINK_OSS"/>софтвер со отворен код<ph name="END_LINK_OSS"/>.</translation>
+<translation id="6045465797545094106">Crux е овозможен од проектот со отворен код <ph name="BEGIN_LINK_CHROMIUM"/>Crux<ph name="END_LINK_CHROMIUM"/> и друг <ph name="BEGIN_LINK_OSS"/>софтвер со отворен код<ph name="END_LINK_OSS"/>.</translation>
 <translation id="4908110646649947266">Страницава е блокирана од Crux</translation>
 <translation id="2517102480066817692">Дозволете Crux да пристапи на мрежата во поставките за
         заштитен ѕид или антивирус.</translation>
@@ -35,11 +35,11 @@
           Мрежа и интернет &gt; Прокси“
           и поништете го изборот на „Автоматско откривање поставки“.</translation>
 <translation id="5148704806740709456">Странициве се наменети за да ги користат програмерите на Crux и може да не се одржуваат или тестираат активно. За да ги овозможите, одете на <ph name="BEGIN_LINK"/>chrome://chrome-urls<ph name="LINK_END"/>, кликнете го копчето за да ги овозможите страниците за отстранување грешки, па одете на страницава повторно.</translation>
-<translation id="2765022094254723779">Brave го овозможува и друг <ph name="BEGIN_LINK_OSS"/>софтвер со отворен код<ph name="END_LINK_OSS"/>.</translation>
-<translation id="9156965752763025780">Промените ќе стапат на сила следниот пат кога ќе го стартувате Brave повторно.</translation>
+<translation id="7599896929638141383">Crux го овозможува и друг <ph name="BEGIN_LINK_OSS"/>софтвер со отворен код<ph name="END_LINK_OSS"/>.</translation>
+<translation id="9156965752763025780">Промените ќе стапат на сила следниот пат кога ќе го стартувате Crux повторно.</translation>
 <translation id="22397090332129629">Crux бара пристап до Bluetooth за да продолжи со 
  спарувањето. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK"/></translation>
-<translation id="6477625882876869143">Brave го овозможува проектот за софтвер со отворен код на <ph name="BEGIN_LINK_CHROMIUM"/>Brave<ph name="END_LINK_CHROMIUM"/>.</translation>
+<translation id="958962979613024378">Crux го овозможува проектот за софтвер со отворен код на <ph name="BEGIN_LINK_CHROMIUM"/>Crux<ph name="END_LINK_CHROMIUM"/>.</translation>
 <translation id="3030372426400920695">Одете во
           менито на Crux &gt;
           <ph name="SETTINGS_TITLE"/>
@@ -48,7 +48,7 @@
           и поништете го изборот на „<ph name="NO_PREFETCH_DESCRIPTION"/>“.
           Доколку со ова не се реши проблемот, препорачуваме повторно да ја изберете опцијата
           за подобра изведба.</translation>
-<translation id="4159376633403260073">Прегледувате безбедна страница на „Brave за тестирање“</translation>
-<translation id="88187049159266777">Brave не се исклучи правилно.</translation>
+<translation id="4159376633403260073">Прегледувате безбедна страница на „Crux за тестирање“</translation>
+<translation id="4803460065263142199">Crux не се исклучи правилно.</translation>
 <translation id="8646367710398206124">Совет за Crux: Пребарувајте со Lens</translation>
 </translationbundle>

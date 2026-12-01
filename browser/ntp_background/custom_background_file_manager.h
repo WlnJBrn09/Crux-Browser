@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_NTP_BACKGROUND_CUSTOM_BACKGROUND_FILE_MANAGER_H_
-#define BRAVE_BROWSER_NTP_BACKGROUND_CUSTOM_BACKGROUND_FILE_MANAGER_H_
+#ifndef CRUX_BROWSER_NTP_BACKGROUND_CUSTOM_BACKGROUND_FILE_MANAGER_H_
+#define CRUX_BROWSER_NTP_BACKGROUND_CUSTOM_BACKGROUND_FILE_MANAGER_H_
 
 #include <memory>
 #include <string>
@@ -16,7 +16,7 @@
 #include "base/memory/ref_counted_memory.h"
 #include "base/memory/weak_ptr.h"
 #include "base/strings/strcat.h"
-#include "brave/components/ntp_background_images/browser/url_constants.h"
+#include "crux/components/ntp_background_images/browser/url_constants.h"
 #include "url/gurl.h"
 #include "url/url_util.h"
 
@@ -189,4 +189,4 @@ class CustomBackgroundFileManager final {
   base::WeakPtrFactory<CustomBackgroundFileManager> weak_factory_{this};
 };
 
-#endif  // BRAVE_BROWSER_NTP_BACKGROUND_CUSTOM_BACKGROUND_FILE_MANAGER_H_
+#endif  // CRUX_BROWSER_NTP_BACKGROUND_CUSTOM_BACKGROUND_FILE_MANAGER_H_

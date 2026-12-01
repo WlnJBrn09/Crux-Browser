@@ -7,7 +7,7 @@
 
 #include "components/pref_registry/pref_registry_syncable.h"
 
-// Overrides the upstream class to be a no-op. Brave does not prewarm the fonts
+// Overrides the upstream class to be a no-op. Crux does not prewarm the fonts
 // of search results pages, so this observes nothing and never touches prefs.
 
 namespace {

@@ -33,9 +33,9 @@ const getTestTargets = (outDir, filters = ['//*']) => {
 }
 
 const asGnTarget = (file) => {
-  const gnAbsolutePath = file.startsWith('//') ? file : '//brave/' + file
+  const gnAbsolutePath = file.startsWith('//') ? file : '//crux/' + file
 
-  return gnAbsolutePath.replace('brave/chromium_src/', '')
+  return gnAbsolutePath.replace('crux/chromium_src/', '')
 }
 
 async function getModifiedFiles(target = 'HEAD~', base = null) {
@@ -91,7 +91,7 @@ async function analyzeAffectedTests(
   // We currently don't reason about patches
   // Let's just assume that everything needs to re-run if they are changed
   // TODO(https://github.com/brave/brave-browser/issues/48117): analyze impact of patch files
-  if (modifiedFiles.find((x) => x.startsWith('//brave/patches'))) {
+  if (modifiedFiles.find((x) => x.startsWith('//crux/patches'))) {
     if (!quiet) {
       console.warn(
         'a patch file has been modified! assuming all tests need to run',

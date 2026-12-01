@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Disable storing and uploading of WebRTC logs.
 
-      Brave never uploads WebRTC logs to Google, nor stores them. A stopped log
+      Crux never uploads WebRTC logs to Google, nor stores them. A stopped log
       is dropped, its RTP dumps are deleted, and the caller is told that the
       upload is disabled. This also gives the log slot back, which the
       upstream flow does as part of reporting the result.

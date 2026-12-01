@@ -4,7 +4,7 @@
 <translation id="130631256467250065">O‘zgartirishlar qurimla qaytadan ishga tushirilganda kuchga kiradi.</translation>
 <translation id="7989899092388527706">Crux maslahati: Parollarni saqlang</translation>
 <translation id="6451924152958941455">Bularni oching:
-          Brave menyusi &gt;
+          Crux menyusi &gt;
           <ph name="SETTINGS_TITLE"/>
           &gt;
           <ph name="SYSTEM_TITLE"/>
@@ -12,13 +12,13 @@
           <ph name="PROXIES_TITLE"/>
           &gt;
           va sozlamalarda “proksi-serversiz” yoki “bevosita” ulanish belgilanganini tekshiring.</translation>
-<translation id="7999989146447764333">Brave‘da xatoliklar haqidagi hisobot funksiyasi mavjud emas.</translation>
-<translation id="1953231710324290369">Xavfsiz Brave sahifasini ko‘rmoqdasiz.</translation>
+<translation id="6741884143483269665">Crux‘da xatoliklar haqidagi hisobot funksiyasi mavjud emas.</translation>
+<translation id="7789543621870597501">Xavfsiz Crux sahifasini ko‘rmoqdasiz.</translation>
 <translation id="6458068234559791074">Crux toʻlov usuli kiritilishi sozlamasini oʻzgaritishga urinmoqda.</translation>
-<translation id="4847979153841887006">Brave logotipi</translation>
+<translation id="2675416125127422741">Crux logotipi</translation>
 <translation id="8963517180757193837">Crux maslahati: Saytlarni kuchaytirilgan rejimda xavfsiz kezish</translation>
 <translation id="854886415241484411">Crux toʻlov usullarini oʻzgartirishga urinmoqda.</translation>
-<translation id="7932149101545999102">Brave yaratilishida <ph name="BEGIN_LINK_CHROMIUM"/>Brave<ph name="END_LINK_CHROMIUM"/> ochiq kodli loyiha va boshqa <ph name="BEGIN_LINK_OSS"/>ochiq kodli dasturiy ta’minotning<ph name="END_LINK_OSS"/> katta o‘rni bor.</translation>
+<translation id="6045465797545094106">Crux yaratilishida <ph name="BEGIN_LINK_CHROMIUM"/>Crux<ph name="END_LINK_CHROMIUM"/> ochiq kodli loyiha va boshqa <ph name="BEGIN_LINK_OSS"/>ochiq kodli dasturiy ta’minotning<ph name="END_LINK_OSS"/> katta o‘rni bor.</translation>
 <translation id="4908110646649947266">Bu sahifa Crux tomonidan bloklandi</translation>
 <translation id="2517102480066817692">Himoya devori va antivirus dasturlari sozlamalarida Crux tarmoqqa ulanishiga ruxsat bering.</translation>
 <translation id="4949828774841497663">Ilovalar &gt; tizim sozlamalari &gt; tarmoq sahifasini ochib,
@@ -35,11 +35,11 @@
           Tarmoq va internet &gt; Proksi-server
           va keyin “Sozlamalarni avtomatik aniqlash” tanlovini bekor qiling.</translation>
 <translation id="5148704806740709456">Bu sahifalar Crux dastur ishlab chiquvchilari foydalanishi uchun moʻljallangan va faol ishlatish yoki sinovdan oʻtkazish mumkin emas. Ularni yoqish uchun <ph name="BEGIN_LINK"/>chrome://chrome-urls<ph name="LINK_END"/> havolasiga oʻting, debag sahifalarini yoqish uchun tugmani bosib, keyin yana bu sahifaga oʻting.</translation>
-<translation id="2765022094254723779">Brave paydo boʻlishida boshqa <ph name="BEGIN_LINK_OSS"/>ochiq kodli dastur<ph name="END_LINK_OSS"/> taʼminotining katta oʻrni bor.</translation>
-<translation id="9156965752763025780">O‘zgartirishlar Brave qaytadan ishga tushirilganda kuchga kiradi.</translation>
+<translation id="7599896929638141383">Crux paydo boʻlishida boshqa <ph name="BEGIN_LINK_OSS"/>ochiq kodli dastur<ph name="END_LINK_OSS"/> taʼminotining katta oʻrni bor.</translation>
+<translation id="9156965752763025780">O‘zgartirishlar Crux qaytadan ishga tushirilganda kuchga kiradi.</translation>
 <translation id="22397090332129629">Crux ulanishi uchun Bluetooth orqali kirish ruxsati 
  kerak. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK"/></translation>
-<translation id="6477625882876869143">Brave paydo boʻlishida <ph name="BEGIN_LINK_CHROMIUM"/>Brave<ph name="END_LINK_CHROMIUM"/> ochiq kodli dastur loyihasining katta oʻrni bor.</translation>
+<translation id="958962979613024378">Crux paydo boʻlishida <ph name="BEGIN_LINK_CHROMIUM"/>Crux<ph name="END_LINK_CHROMIUM"/> ochiq kodli dastur loyihasining katta oʻrni bor.</translation>
 <translation id="3030372426400920695">Bu yerga o‘ting
           Crux menyusi &gt;
           <ph name="SETTINGS_TITLE"/>
@@ -48,7 +48,7 @@
           va "<ph name="NO_PREFETCH_DESCRIPTION"/>"dan tanlanishni olib tashlang.
           Shunda muammo hal bo‘lmasa, samaradorlikni oshirish uchun
           yana shu parametrni tanlashni tavsiya qilamiz.</translation>
-<translation id="4159376633403260073">Xavfsiz Brave for Testing sahifasidasiz.</translation>
-<translation id="88187049159266777">Brave faoliyati noto‘g‘ri yakunlandi.</translation>
+<translation id="4159376633403260073">Xavfsiz Crux for Testing sahifasidasiz.</translation>
+<translation id="4803460065263142199">Crux faoliyati noto‘g‘ri yakunlandi.</translation>
 <translation id="8646367710398206124">Crux maslahati: Lens bilan qidiring</translation>
 </translationbundle>

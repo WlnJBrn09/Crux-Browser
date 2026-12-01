@@ -253,9 +253,9 @@ class InstallTest(unittest.TestCase):
         }
         with mock.patch.object(runner, '_validate_overlay_target') as validate:
             with self._faked_download(data):
-                runner.install('src/brave/third_party/node', spec)
+                runner.install('src/crux/third_party/node', spec)
             validate.assert_not_called()
-        dest = self.root / 'src/brave/third_party/node'
+        dest = self.root / 'src/crux/third_party/node'
         self.assertEqual((dest / 'bin/node').read_bytes(), b'node')
 
     def test_validates_overlay_base_before_installing(self):
@@ -434,8 +434,8 @@ class FromCheckoutIntegrationTest(unittest.TestCase):
         }
         runner = m.ExtraDepsRunner.from_checkout()
         with self._faked_download(data):
-            runner.install('src/brave/third_party/node', spec)
-        dest = self.repo.chromium / 'brave/third_party/node'
+            runner.install('src/crux/third_party/node', spec)
+        dest = self.repo.chromium / 'crux/third_party/node'
         self.assertEqual((dest / 'bin/node').read_bytes(), b'node')
         self.assertTrue((dest / '.node-linux_tar_gz_hash.stamp').is_file())
 
@@ -456,10 +456,10 @@ class FromCheckoutIntegrationTest(unittest.TestCase):
         }
         runner = m.ExtraDepsRunner.from_checkout()
         with self._faked_download(data) as download:
-            runner.install('src/brave/third_party/node', spec)
+            runner.install('src/crux/third_party/node', spec)
             download.assert_not_called()
         self.assertFalse(
-            (self.repo.chromium / 'brave/third_party/node').exists()
+            (self.repo.chromium / 'crux/third_party/node').exists()
         )
 
 

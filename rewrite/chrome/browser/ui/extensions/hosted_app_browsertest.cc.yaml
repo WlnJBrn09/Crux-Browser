@@ -5,15 +5,15 @@
 
 substitutions:
   - description: |-
-      Derive JitChromeContentBrowserClient from BraveContentBrowserClient.
+      Derive JitChromeContentBrowserClient from CruxContentBrowserClient.
 
-      The Brave header is supplied by the chromium_src override.
+      The Crux header is supplied by the chromium_src override.
     rename_class:
       class_name: ChromeContentBrowserClient
-      rename: BraveContentBrowserClient
+      rename: CruxContentBrowserClient
 
   - description: |-
       Include what the substitutions above use
     add_include:
       header:
-        - brave/browser/brave_content_browser_client.h
+        - crux/browser/crux_content_browser_client.h

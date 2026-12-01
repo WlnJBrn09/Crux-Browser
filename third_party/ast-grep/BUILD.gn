@@ -20,17 +20,17 @@ if (host_os == "win") {
     _ast_grep_platform = "linux"
   }
 }
-_ast_grep_dir = "brave/third_party/ast-grep/ast-grep-$_ast_grep_platform"
+_ast_grep_dir = "crux/third_party/ast-grep/ast-grep-$_ast_grep_platform"
 
 config("tree_sitter_gn_config") {
-  include_dirs = [ "//brave/third_party/tree-sitter-gn-src/src" ]
+  include_dirs = [ "//crux/third_party/tree-sitter-gn-src/src" ]
 }
 
 shared_library("tree_sitter_gn") {
   output_name = "gn"
   sources = [
-    "//brave/third_party/tree-sitter-gn-src/src/parser.c",
-    "//brave/third_party/tree-sitter-gn-src/src/scanner.c",
+    "//crux/third_party/tree-sitter-gn-src/src/parser.c",
+    "//crux/third_party/tree-sitter-gn-src/src/scanner.c",
   ]
   configs -= [ "//build/config/compiler:chromium_code" ]
   configs += [

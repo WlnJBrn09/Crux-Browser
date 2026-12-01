@@ -9,20 +9,20 @@ substitutions:
       pattern: 'STYLE_BODY_4_EMPHASIS'
       replace: 'STYLE_PRIMARY'
 
-  - description: 'Create the Brave omnibox client.'
+  - description: 'Create the Crux omnibox client.'
     regex:
       pattern: 'std::make_unique<ChromeOmniboxClient>'
-      replace: 'std::make_unique<BraveOmniboxClientImpl>'
+      replace: 'std::make_unique<CruxOmniboxClientImpl>'
 
-  - description: 'Create the Brave omnibox view.'
+  - description: 'Create the Crux omnibox view.'
     regex:
       pattern: 'std::make_unique<OmniboxViewViews>'
-      replace: 'std::make_unique<BraveOmniboxViewViews>'
+      replace: 'std::make_unique<CruxOmniboxViewViews>'
 
-  - description: 'Create the Brave omnibox popup view.'
+  - description: 'Create the Crux omnibox popup view.'
     regex:
       pattern: 'std::make_unique<OmniboxPopupViewViews>'
-      replace: 'std::make_unique<BraveOmniboxPopupViewViews>'
+      replace: 'std::make_unique<CruxOmniboxPopupViewViews>'
 
   - description: |-
       Use location bar colors for an unfocused omnibox with user input.
@@ -69,7 +69,7 @@ substitutions:
                 GetSearchPromotionButton());
           \1
 
-  - description: 'Lay out the Brave right-most trailing views.'
+  - description: 'Lay out the Crux right-most trailing views.'
     regex:
       re_pattern: '(\n)(\s*)(add_trailing_decoration\(\s*page_action_container_,)'
       replace: |-
@@ -81,7 +81,7 @@ substitutions:
         \2}
         \2\3
 
-  - description: 'Lay out the Brave left-most trailing views.'
+  - description: 'Lay out the Crux left-most trailing views.'
     regex:
       re_pattern: '(add_trailing_decoration\(clear_all_button_,[^;]*;)'
       replace: |-

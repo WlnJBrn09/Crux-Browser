@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/webui/ai_chat/ai_chat_untrusted_conversation_ui.h"
+#include "crux/browser/ui/webui/ai_chat/ai_chat_untrusted_conversation_ui.h"
 
 #include <optional>
 #include <string>
@@ -19,14 +19,14 @@
 #include "base/strings/string_split.h"
 #include "base/test/run_until.h"
 #include "base/time/time.h"
-#include "brave/browser/ai_chat/ai_chat_service_factory.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_service.h"
-#include "brave/components/ai_chat/core/browser/conversation_handler.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/ai_chat_urls.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/constants/brave_paths.h"
-#include "brave/components/constants/webui_url_constants.h"
+#include "crux/browser/ai_chat/ai_chat_service_factory.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_service.h"
+#include "crux/components/ai_chat/core/browser/conversation_handler.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/ai_chat_urls.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/constants/crux_paths.h"
+#include "crux/components/constants/webui_url_constants.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/common/chrome_isolated_world_ids.h"
 #include "chrome/test/base/chrome_test_utils.h"
@@ -82,7 +82,7 @@ class AIChatUntrustedConversationUIBrowserTest : public PlatformBrowserTest {
     PlatformBrowserTest::SetUpOnMainThread();
 
     https_server_.ServeFilesFromDirectory(
-        base::PathService::CheckedGet(brave::DIR_TEST_DATA));
+        base::PathService::CheckedGet(crux::DIR_TEST_DATA));
     mock_cert_verifier_.mock_cert_verifier()->set_default_result(net::OK);
     host_resolver()->AddRule("*", "127.0.0.1");
     ASSERT_TRUE(https_server_.Start());
@@ -219,7 +219,7 @@ class AIChatSourceLinkBrowserTest : public PlatformBrowserTest {
     const std::string body =
         content::EvalJs(contents, "document.body.innerText",
                         content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                        ISOLATED_WORLD_ID_BRAVE_INTERNAL)
+                        ISOLATED_WORLD_ID_CRUX_INTERNAL)
             .ExtractString();
     const std::vector<std::string> lines = base::SplitString(
         body, "\n", base::TRIM_WHITESPACE, base::SPLIT_WANT_ALL);
@@ -319,7 +319,7 @@ class AIChatSourceLinkBrowserTest : public PlatformBrowserTest {
               content::EvalJs(frame,
                               content::JsReplace(kWaitForLinkScript, url, text),
                               content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                              ISOLATED_WORLD_ID_BRAVE_INTERNAL));
+                              ISOLATED_WORLD_ID_CRUX_INTERNAL));
 
     constexpr char kClickLinkScript[] = R"(
       [...document.querySelectorAll('a[target=_blank]')]
@@ -332,7 +332,7 @@ class AIChatSourceLinkBrowserTest : public PlatformBrowserTest {
     EXPECT_TRUE(content::ExecJs(frame,
                                 content::JsReplace(kClickLinkScript, url, text),
                                 content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                                ISOLATED_WORLD_ID_BRAVE_INTERNAL));
+                                ISOLATED_WORLD_ID_CRUX_INTERNAL));
     navigation_observer.Wait();
     content::WebContents* new_tab = new_tab_observer.GetWebContents();
     EXPECT_EQ(new_tab->GetLastCommittedURL(), final_url);

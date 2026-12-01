@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/query_filter/browser/query_filter_throttle.h"
+#include "crux/components/query_filter/browser/query_filter_throttle.h"
 
 #include <memory>
 #include <optional>
 
 #include "base/feature_list.h"
 #include "base/memory/ptr_util.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_settings_service.h"
-#include "brave/components/query_filter/common/features.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_settings_service.h"
+#include "crux/components/query_filter/common/features.h"
 #include "net/base/isolation_info.h"
 #include "services/network/public/cpp/resource_request.h"
 #include "url/gurl.h"
@@ -21,10 +21,10 @@ namespace query_filter {
 
 namespace {
 
-// Mirrors how BraveRequestInfo::MakeCTX picks the Shields origin for the
+// Mirrors how CruxRequestInfo::MakeCTX picks the Shields origin for the
 // network delegate: top-frame origin first, then the request initiator.
 // TODO(https://github.com/brave/brave-browser/issues/23742): Make this shared
-// with BraveRequestInfo::MakeCTX.
+// with CruxRequestInfo::MakeCTX.
 GURL GetShieldsSettingsURL(const network::ResourceRequest& request) {
   // TODO(https://github.com/brave/brave-browser/issues/23742): Add logic to
   // handle cases where the request is initiated inside a subframe.
@@ -40,7 +40,7 @@ QueryFilterThrottle::~QueryFilterThrottle() = default;
 // static
 std::unique_ptr<blink::URLLoaderThrottle>
 QueryFilterThrottle::MaybeCreateThrottle(
-    brave_shields::BraveShieldsSettingsService* shields_settings_service,
+    crux_shields::CruxShieldsSettingsService* shields_settings_service,
     const network::ResourceRequest& request) {
   // Kill-switch in-case throttling creates any issues.
   if (!base::FeatureList::IsEnabled(

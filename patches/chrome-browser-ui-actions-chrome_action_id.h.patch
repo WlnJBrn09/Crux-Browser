@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/actions/chrome_action_id.h b/chrome/browser/ui/actions/chrome_action_id.h
-index 04e31117fcf973ac2507a6c18823f376b8ef0154..092b64dc83d6c38aefabadcfc573f35287e0cc3c 100644
+index 04e31117fcf973ac2507a6c18823f376b8ef0154..ce9970066c92f4723f4ddf853458e18f4c7bf229 100644
 --- a/chrome/browser/ui/actions/chrome_action_id.h
 +++ b/chrome/browser/ui/actions/chrome_action_id.h
 @@ -18,6 +18,10 @@
@@ -19,7 +19,7 @@ index 04e31117fcf973ac2507a6c18823f376b8ef0154..092b64dc83d6c38aefabadcfc573f352
  #define SIDE_PANEL_ACTION_IDS \
 +  E(kActionSidePanelShowPlaylist) \
 +  E(kActionSidePanelShowChatUI) \
-+  E(kActionSidePanelShowBraveNews) \
++  E(kActionSidePanelShowCruxNews) \
 +  E(kActionSidePanelShowWallet) \
    /* Side Panel items */ \
    E(kActionSidePanelShowAboutThisSite) \
@@ -34,7 +34,7 @@ index 04e31117fcf973ac2507a6c18823f376b8ef0154..092b64dc83d6c38aefabadcfc573f352
 +  E(kActionShowWaybackMachine) \
 +  E(kActionShowPlaylistPageAction) \
 +  E(kActionShowOnionLocation) \
-+  E(kActionShowBraveNews) \
++  E(kActionShowCruxNews) \
    E(kActionHome, IDC_HOME) \
    E(kActionForward, IDC_FORWARD) \
    E(kActionNewIncognitoWindow, IDC_NEW_INCOGNITO_WINDOW) \

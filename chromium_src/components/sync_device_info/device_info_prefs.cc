@@ -18,7 +18,7 @@ namespace {
 // was done. This happens when we need to re-fetch the devices which were
 // expired and are hidden on the client but still present on the server.
 constexpr char kResetDevicesProgressTokenTime[] =
-    "brave_sync_v2.reset_devices_progress_token_time";
+    "crux_sync_v2.reset_devices_progress_token_time";
 
 }  // namespace
 

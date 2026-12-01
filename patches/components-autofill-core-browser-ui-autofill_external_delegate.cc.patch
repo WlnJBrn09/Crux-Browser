@@ -1,5 +1,5 @@
 diff --git a/components/autofill/core/browser/ui/autofill_external_delegate.cc b/components/autofill/core/browser/ui/autofill_external_delegate.cc
-index ca3200dad9f9574ccf5580dc6f150ffebe12216a..1018cee7f8c3d92e2e33a773dab95f6dd49978f8 100644
+index ca3200dad9f9574ccf5580dc6f150ffebe12216a..23a5aa42ea0c52b069bc3208fc41038e22b2d9eb 100644
 --- a/components/autofill/core/browser/ui/autofill_external_delegate.cc
 +++ b/components/autofill/core/browser/ui/autofill_external_delegate.cc
 @@ -33,6 +33,7 @@
@@ -15,7 +15,7 @@ index ca3200dad9f9574ccf5580dc6f150ffebe12216a..1018cee7f8c3d92e2e33a773dab95f6d
    InsertDataListValues(last_query_.field_datalist_options, suggestions);
  
 +  if (trigger_field.has_value()) {
-+    manager_->client().BraveAddSuggestions(
++    manager_->client().CruxAddSuggestions(
 +        manager_->client().ClassifyAsPasswordForm(
 +            *manager_, last_query_.form_id, last_query_.field_id),
 +        *trigger_field, suggestions);
@@ -28,7 +28,7 @@ index ca3200dad9f9574ccf5580dc6f150ffebe12216a..1018cee7f8c3d92e2e33a773dab95f6d
      const SuggestionMetadata& metadata,
      const FormGlobalId& form_id,
      const FieldGlobalId& field_id) {
-+  if (manager_->client().BraveHandleSuggestion(suggestion, field_id)) {
++  if (manager_->client().CruxHandleSuggestion(suggestion, field_id)) {
 +    return;
 +  }
    CHECK(suggestion.IsAcceptable());

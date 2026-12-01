@@ -18,7 +18,7 @@ Commit hashes are immutable and ensure reproducible builds.
 ## ✅ Reuse Existing GN Config Args
 
 **Check for existing GN args before creating new ones.** Duplicating config
-arguments (e.g., creating `brave_android_keystore_path` when
+arguments (e.g., creating `crux_android_keystore_path` when
 `android_keystore_path` already exists) adds confusion and maintenance burden.
 
 ---
@@ -64,7 +64,7 @@ source_set("browser") {
 # ✅ CORRECT - grouped by feature
 source_set("branded_wallpaper") {
   sources = [ "branded_wallpaper.cc" ]
-  deps = [ "//brave/components/ntp_background_images" ]
+  deps = [ "//crux/components/ntp_background_images" ]
 }
 ```
 
@@ -76,7 +76,7 @@ source_set("branded_wallpaper") {
 
 **There should almost never be more than one of the same guard in any given
 BUILD.gn target.** If you find yourself repeating the same
-`if (enable_brave_foo)` block multiple times, consolidate.
+`if (enable_crux_foo)` block multiple times, consolidate.
 
 ---
 
@@ -110,22 +110,22 @@ currently used by that feature.
 
 ## ✅ Buildflag Naming Convention
 
-**Use `enable_brave_<feature>` as the naming convention for buildflags when the
-flag needs to be distinguished from a Chromium flag or is a top-level Brave
+**Use `enable_crux_<feature>` as the naming convention for buildflags when the
+flag needs to be distinguished from a Chromium flag or is a top-level Crux
 feature.**
 
-**NEVER require the `enable_brave_` prefix for flags that are clearly
-Brave-specific by context** (e.g., a flag scoped within a Brave component's own
+**NEVER require the `enable_crux_` prefix for flags that are clearly
+Crux-specific by context** (e.g., a flag scoped within a Crux component's own
 buildflags file).
 
 ```gn
 # ❌ WRONG - non-standard naming
-brave_perf_predictor_enabled = true
+crux_perf_predictor_enabled = true
 
 # ✅ CORRECT - standard prefix
-enable_brave_perf_predictor = true
+enable_crux_perf_predictor = true
 
-# ✅ ALSO OK - scoped within a Brave component's buildflags, no ambiguity with Chromium
+# ✅ ALSO OK - scoped within a Crux component's buildflags, no ambiguity with Chromium
 # (e.g., in components/ai_chat/core/common/buildflags/buildflags.gni)
 enable_tab_management_tool = !is_android
 ```
@@ -149,26 +149,26 @@ or references instead.
 from disk.** This allows the same data to be used from both C++ and JS.
 
 See
-`brave/components/brave_rewards/resources/brave_rewards_static_resources.grd`
+`crux/components/crux_rewards/resources/crux_rewards_static_resources.grd`
 for an example.
 
 ---
 
 <a id="BS-013"></a>
 
-## ✅ Use `//brave/` Deps Instead of Modifying Visibility Lists
+## ✅ Use `//crux/` Deps Instead of Modifying Visibility Lists
 
-**When adding deps from Chromium targets to Brave code, use high-level
-`//brave/` targets (e.g., `//brave/utility`) instead of modifying Chromium
+**When adding deps from Chromium targets to Crux code, use high-level
+`//crux/` targets (e.g., `//crux/utility`) instead of modifying Chromium
 visibility lists.** Visibility lists exist to prevent exactly this kind of
 cross-boundary dependency.
 
 ```gn
 # ❌ WRONG - modifying Chromium visibility list
-visibility += [ "//brave/components/brave_rewards/browser" ]
+visibility += [ "//crux/components/crux_rewards/browser" ]
 
-# ✅ CORRECT - use a brave target that already has visibility
-deps += [ "//brave/utility" ]
+# ✅ CORRECT - use a crux target that already has visibility
+deps += [ "//crux/utility" ]
 ```
 
 ---
@@ -181,9 +181,9 @@ deps += [ "//brave/utility" ]
 that uses them.** For example, if a script is only used by a GN `action()` in a
 specific directory, place the script in that directory. If a utility script is
 referenced from `DEPS`, place it near the related dependency or configuration
-instead of adding it to a shared `brave/script` directory.
+instead of adding it to a shared `crux/script` directory.
 
-**Avoid adding new build or utility scripts to `brave/script`.** Keep that
+**Avoid adding new build or utility scripts to `crux/script`.** Keep that
 directory for existing scripts and use a more local location for new script
 logic.
 
@@ -193,9 +193,9 @@ logic.
 
 ## ❌ Avoid Separate Repositories
 
-**Avoid creating separate repositories for Brave features.** Separate repos are
+**Avoid creating separate repositories for Crux features.** Separate repos are
 harder to manage, code review, and maintain. Prefer keeping code within
-brave-core.
+crux-core.
 
 ---
 
@@ -205,7 +205,7 @@ brave-core.
 
 **When adding a new network endpoint URL that does not require user opt-in, it
 must be added to the network audit allowed list** in
-`brave/browser/net/brave_network_audit_allowed_lists.h`. Without this, the
+`crux/browser/net/crux_network_audit_allowed_lists.h`. Without this, the
 network audit check will fail. **NEVER require a network audit allowed-list
 entry for endpoints that only make requests based on explicit user action**
 (e.g., clicking a button).
@@ -216,19 +216,19 @@ entry for endpoints that only make requests based on explicit user action**
 
 ## ❌ Don't Use OS Guards as Proxy for Feature Guards
 
-**Use the correct feature guard (`brave_wallet_enabled`, `enable_extensions`)
+**Use the correct feature guard (`crux_wallet_enabled`, `enable_extensions`)
 instead of approximating with OS guards (`!is_android && !is_ios`).** OS guards
 can get out of sync with the actual feature flag logic.
 
 ```gn
 # ❌ WRONG - OS guard as proxy for feature
 if (!is_android && !is_ios) {
-  sources += [ "brave_wallet_utils.cc" ]
+  sources += [ "crux_wallet_utils.cc" ]
 }
 
 # ✅ CORRECT - actual feature guard
-if (brave_wallet_enabled) {
-  sources += [ "brave_wallet_utils.cc" ]
+if (crux_wallet_enabled) {
+  sources += [ "crux_wallet_utils.cc" ]
 }
 ```
 
@@ -299,36 +299,36 @@ changes trigger rebuilds of large upstream targets.
 
 **Unit test files should have a `unit_tests` target in the component's own
 `BUILD.gn`, not be individually listed in a top-level test target. For code
-under `//brave/components/...`, default to wiring that `:unit_tests` target into
-the aggregate `brave_components_unittests` target in `components/BUILD.gn`.**
-Only add it to `brave_unit_tests` in `test/BUILD.gn` when the test genuinely
+under `//crux/components/...`, default to wiring that `:unit_tests` target into
+the aggregate `crux_components_unittests` target in `components/BUILD.gn`.**
+Only add it to `crux_unit_tests` in `test/BUILD.gn` when the test genuinely
 requires the heavier chrome/browser-layer test support (e.g. `//chrome/...`,
-profile/browser-process scaffolding) that `brave_components_unittests` does not
+profile/browser-process scaffolding) that `crux_components_unittests` does not
 provide.
 
 ```gn
 # ❌ WRONG - individual test files listed in a top-level test target
-sources += [ "//brave/components/ai_chat/core/credential_manager_unittest.cc" ]
+sources += [ "//crux/components/ai_chat/core/credential_manager_unittest.cc" ]
 
-# ❌ WRONG - component :unit_tests dep added to brave_unit_tests in test/BUILD.gn
+# ❌ WRONG - component :unit_tests dep added to crux_unit_tests in test/BUILD.gn
 #            when it doesn't need chrome/browser-layer test support
-# test/BUILD.gn -> test("brave_unit_tests")
-deps += [ "//brave/components/brave_vpn/browser/v2:unit_tests" ]
+# test/BUILD.gn -> test("crux_unit_tests")
+deps += [ "//crux/components/crux_vpn/browser/v2:unit_tests" ]
 
 # ✅ CORRECT - test target lives in the component's own BUILD.gn
-# components/brave_vpn/browser/v2/BUILD.gn
+# components/crux_vpn/browser/v2/BUILD.gn
 source_set("unit_tests") {
   testonly = true
   sources = [ "..._unittest.cc" ]
   deps = [ ... ]
 }
 
-# ✅ CORRECT - aggregated by brave_components_unittests in components/BUILD.gn
-# components/BUILD.gn -> test("brave_components_unittests")
-deps += [ "//brave/components/brave_vpn/browser/v2:unit_tests" ]
+# ✅ CORRECT - aggregated by crux_components_unittests in components/BUILD.gn
+# components/BUILD.gn -> test("crux_components_unittests")
+deps += [ "//crux/components/crux_vpn/browser/v2:unit_tests" ]
 ```
 
-Note: many component `:unit_tests` targets currently live in `brave_unit_tests`
+Note: many component `:unit_tests` targets currently live in `crux_unit_tests`
 for historical reasons. **NEVER flag an existing dependency as a violation
 solely because it lives there.** The rule above is the target state.
 
@@ -427,7 +427,7 @@ source_set("my_service") {
 
 ## ✅ Utility Scripts Should Be Python, Not Node.js or Shell
 
-**Build and utility scripts in brave-core should be written in Python (using
+**Build and utility scripts in crux-core should be written in Python (using
 `vpython` from depot tools), not Node.js or shell scripts.** This follows
 Chromium conventions, avoids additional runtime dependencies, and works on all
 platforms including Windows.
@@ -446,19 +446,19 @@ to verify.
 
 ```gn
 # ❌ WRONG - buildflags dep only inside conditional
-if (enable_brave_rewards) {
+if (enable_crux_rewards) {
   deps += [
-    "//brave/components/brave_rewards/common/buildflags",
-    "//brave/components/brave_rewards/browser",
+    "//crux/components/crux_rewards/common/buildflags",
+    "//crux/components/crux_rewards/browser",
   ]
 }
 
 # ✅ CORRECT - buildflags dep unconditional
 deps += [
-  "//brave/components/brave_rewards/common/buildflags",
+  "//crux/components/crux_rewards/common/buildflags",
 ]
-if (enable_brave_rewards) {
-  deps += [ "//brave/components/brave_rewards/browser" ]
+if (enable_crux_rewards) {
+  deps += [ "//crux/components/crux_rewards/browser" ]
 }
 ```
 
@@ -519,15 +519,15 @@ include should only be allowed in specific files.
 # ❌ WRONG - using specific_include_rules for commonly needed includes
 specific_include_rules = {
   ".*\.cc": [
-    "+brave/components/content_settings/core/common",
-    "+brave/components/content_settings/core/browser",
+    "+crux/components/content_settings/core/common",
+    "+crux/components/content_settings/core/browser",
   ],
 }
 
 # ✅ CORRECT - include_rules for generally allowed includes
 include_rules = [
-  "+brave/components/content_settings/core/common",
-  "+brave/components/content_settings/core/browser",
+  "+crux/components/content_settings/core/common",
+  "+crux/components/content_settings/core/browser",
 ]
 ```
 
@@ -556,8 +556,8 @@ for service implementations.
 
 ## ❌ Unit Tests for Components Must NOT Live in Browser
 
-**Unit tests for code in `//brave/components` must not be placed in
-`//brave/browser`.** Tests should live alongside the code they test. Use
+**Unit tests for code in `//crux/components` must not be placed in
+`//crux/browser`.** Tests should live alongside the code they test. Use
 `content::RenderViewHostTestHarness` for component-level tests that need content
 layer support.
 
@@ -594,14 +594,14 @@ at the top** rather than wrapping individual blocks in `if (enable_feature)`.
 
 ```gn
 # ❌ WRONG - wrapping everything inside a conditional
-if (enable_brave_wallet) {
+if (enable_crux_wallet) {
   source_set("wallet_tests") {
     sources = [ ... ]
   }
 }
 
 # ✅ CORRECT - assert at top
-assert(enable_brave_wallet)
+assert(enable_crux_wallet)
 source_set("wallet_tests") {
   sources = [ ... ]
 }
@@ -618,7 +618,7 @@ source_set("wallet_tests") {
 either direction: runtime feature flags cannot gate build-time deps, and
 buildflag-guarded code does not need a redundant runtime feature flag on top.
 
-- **Build flags** (e.g., `enable_brave_wallet`, `BUILDFLAG(ENABLE_EXTENSIONS)`)
+- **Build flags** (e.g., `enable_crux_wallet`, `BUILDFLAG(ENABLE_EXTENSIONS)`)
   are set at compile time via GN args. They can guard `deps`, `sources`,
   `#include` blocks, and code blocks.
 - **Feature flags** (e.g., `base::FeatureList::IsEnabled(kMyFeature)`) are
@@ -628,17 +628,17 @@ buildflag-guarded code does not need a redundant runtime feature flag on top.
 ```gn
 # ❌ WRONG - runtime feature flag cannot gate build-time deps
 if (kLocalAIModels) {  # Does not exist in GN!
-  deps += [ "//brave/components/local_ai/resources" ]
+  deps += [ "//crux/components/local_ai/resources" ]
 }
 
 # ✅ CORRECT - use a build flag if one exists
 if (enable_local_ai) {
-  deps += [ "//brave/components/local_ai/resources" ]
+  deps += [ "//crux/components/local_ai/resources" ]
 }
 
 # ✅ ALSO CORRECT - if no build flag exists yet, don't invent one
 # Include deps unconditionally and let runtime feature checks handle enablement
-deps += [ "//brave/components/local_ai/resources" ]
+deps += [ "//crux/components/local_ai/resources" ]
 ```
 
 ---
@@ -653,7 +653,7 @@ smell that masks real build dependency issues.
 
 ```cpp
 // ❌ WRONG - suppressing the real problem
-#include "brave/components/foo/bar.h"  // nogncheck
+#include "crux/components/foo/bar.h"  // nogncheck
 
 // ✅ CORRECT - fix the GN dep to be properly guarded
 // Ensure the dep is conditionally added in BUILD.gn
@@ -673,13 +673,13 @@ match.
 # ❌ WRONG - nested inside platform guard
 if (is_mac) {
   if (enable_tor) {
-    deps += [ "//brave/components/tor" ]
+    deps += [ "//crux/components/tor" ]
   }
 }
 
 # ✅ CORRECT - feature flag only
 if (enable_tor) {
-  deps += [ "//brave/components/tor" ]
+  deps += [ "//crux/components/tor" ]
 }
 ```
 
@@ -697,17 +697,17 @@ nothing to do with blink/iOS) creates incorrect build configurations and can
 cause missing symbol errors on platforms where the guard evaluates to false.
 
 ```gn
-# ❌ WRONG - "//brave/components/constants" has nothing to do with blink
+# ❌ WRONG - "//crux/components/constants" has nothing to do with blink
 if (use_blink) {
   deps += [
-    "//brave/components/constants",
+    "//crux/components/constants",
     "//content/public/browser",
   ]
 }
 
 # ✅ CORRECT - only guard deps that actually relate to the guard
 deps += [
-  "//brave/components/constants",
+  "//crux/components/constants",
 ]
 if (use_blink) {
   deps += [ "//content/public/browser" ]
@@ -726,10 +726,10 @@ by adjusting test dependencies.
 
 ```gn
 # ❌ WRONG - fixing deps to make disabled feature tests compile
-deps += [ "//brave/components/brave_rewards" ]  # just for tests
+deps += [ "//crux/components/crux_rewards" ]  # just for tests
 
 # ✅ CORRECT - compile out disabled feature tests
-if (enable_brave_rewards) {
+if (enable_crux_rewards) {
   sources += [ "rewards_service_unittest.cc" ]
 }
 ```
@@ -773,9 +773,9 @@ when Feature A is enabled** rather than making Feature A work without Feature B
 for unsupported configurations.
 
 ```gn
-# In brave/components/brave_rewards/BUILD.gn
-assert(enable_brave_wallet,
-       "Rewards requires Wallet (enable_brave_wallet=true)")
+# In crux/components/crux_rewards/BUILD.gn
+assert(enable_crux_wallet,
+       "Rewards requires Wallet (enable_crux_wallet=true)")
 ```
 
 ---
@@ -815,19 +815,19 @@ target within the component that owns them.
 
 ```gn
 # ❌ WRONG - adding to the legacy catch-all
-# components/constants/brave_constants.h
+# components/constants/crux_constants.h
 inline constexpr char kGate3OAuthUrl[] = "...";
 
 # ✅ CORRECT - in the owning component's common target
-# components/brave_rewards/common/constants.h
+# components/crux_rewards/common/constants.h
 inline constexpr char kGate3OAuthUrl[] = "...";
 ```
 
-Do not add new `deps` on `//brave/components/constants` either — migrate
+Do not add new `deps` on `//crux/components/constants` either — migrate
 existing usages to proper component-owned targets when you encounter them.
 
 If a constant (especially a URL) is shared across multiple components with no
-clear owner, place it in a `brave_domains` target.
+clear owner, place it in a `crux_domains` target.
 
 ---
 
@@ -887,7 +887,7 @@ only headers listed in `public` can be `#include`d by dependent targets.
 
 ## ✅ Add New Endpoints to the HSTS Pin List
 
-**When adding any new Brave endpoint, it must be added to the HSTS pin list** in
+**When adding any new Crux endpoint, it must be added to the HSTS pin list** in
 `chromium_src/net/tools/transport_security_state_generator/input_file_parsers.cc`.
 New endpoints must be added to both the pins `"entries"` list and the HSTS
 `"entries"` list in that file. This applies to all new endpoints regardless of
@@ -900,27 +900,27 @@ whether they require user opt-in.
 ## ❌ Don't Add New Source Files to `browser/ui/BUILD.gn`
 
 **Don't add new `sources` entries to the `source_set("ui")` target in
-`brave/browser/ui/BUILD.gn`.** Adding source files here is flagged in review
-because `//chrome/browser/ui` is prone to circular dependencies, and Brave
+`crux/browser/ui/BUILD.gn`.** Adding source files here is flagged in review
+because `//chrome/browser/ui` is prone to circular dependencies, and Crux
 should avoid adding to that problem. Place the new files in a more specific,
 lower-level target instead.
 
 ```gn
-# ❌ WRONG - new source files added to source_set("ui") in brave/browser/ui/BUILD.gn
+# ❌ WRONG - new source files added to source_set("ui") in crux/browser/ui/BUILD.gn
 source_set("ui") {
   sources = [
     ...
-    "webui/history/brave_history_embeddings_page_handler.cc",
-    "webui/history/brave_history_embeddings_page_handler.h",
+    "webui/history/crux_history_embeddings_page_handler.cc",
+    "webui/history/crux_history_embeddings_page_handler.h",
   ]
 }
 
 # ✅ CORRECT - put the files in a feature-specific lower-level target
-# e.g. brave/browser/ui/webui/history/BUILD.gn
+# e.g. crux/browser/ui/webui/history/BUILD.gn
 source_set("history") {
   sources = [
-    "brave_history_embeddings_page_handler.cc",
-    "brave_history_embeddings_page_handler.h",
+    "crux_history_embeddings_page_handler.cc",
+    "crux_history_embeddings_page_handler.h",
   ]
   deps = [ ... ]
 }
@@ -935,7 +935,7 @@ To break the circular dependencies this causes, see
 
 ## ❌ Don't Use System-Absolute Paths in GN
 
-**Targets that are part of the Brave build must never use system-absolute paths
+**Targets that are part of the Crux build must never use system-absolute paths
 in GN. When calling `rebase_path()`, pass the path's expected base as
 `new_base`—usually `root_build_dir` for GN actions—so the generated Ninja file
 uses a relative, relocatable path.**
@@ -949,7 +949,7 @@ args = [ "--output=" + rebase_path(output, root_build_dir) ]
 ```
 
 One-argument `rebase_path()` produces a system-absolute, checkout-specific path,
-so never use it for a target that is part of the Brave build. Such paths can
+so never use it for a target that is part of the Crux build. Such paths can
 interfere with remote build execution and fail when build artifacts are reused
 from a cloned or relocated checkout. The exceptions are host-side tooling and
 targets that generate wrapper scripts or configuration exclusively for local

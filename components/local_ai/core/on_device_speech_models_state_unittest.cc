@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/local_ai/core/on_device_speech_models_state.h"
+#include "crux/components/local_ai/core/on_device_speech_models_state.h"
 
 #include "base/files/file_path.h"
 #include "base/scoped_observation.h"
@@ -43,7 +43,7 @@ class OnDeviceSpeechModelsStateUnitTest : public testing::Test {
   }
 
   // No test here touches the filesystem, so this never has to exist.
-  const base::FilePath install_dir_{FILE_PATH_LITERAL("/brave/speech/models")};
+  const base::FilePath install_dir_{FILE_PATH_LITERAL("/crux/speech/models")};
 };
 
 // Tests that the model dir and what `IsModelInstalled` reports both follow the
@@ -69,8 +69,8 @@ TEST_F(OnDeviceSpeechModelsStateUnitTest, IsModelInstalledFollowsInstallDir) {
 // deletes the old one, and removal takes the model away entirely, so a
 // consumer holding anything derived from the last directory has to redo it.
 TEST_F(OnDeviceSpeechModelsStateUnitTest, ObservesEveryModelDirChange) {
-  const base::FilePath v1{FILE_PATH_LITERAL("/brave/speech/models/1.0")};
-  const base::FilePath v2{FILE_PATH_LITERAL("/brave/speech/models/2.0")};
+  const base::FilePath v1{FILE_PATH_LITERAL("/crux/speech/models/1.0")};
+  const base::FilePath v2{FILE_PATH_LITERAL("/crux/speech/models/2.0")};
 
   // Strict, so a directory published twice for an update that landed on the
   // same one is a failure rather than an extra call nobody looks at.
@@ -120,8 +120,8 @@ TEST_F(OnDeviceSpeechModelsStateUnitTest, ObservesEveryModelDirChange) {
 // Tests that each model has its own directory, and that an observer hears about
 // each model with the model named.
 TEST_F(OnDeviceSpeechModelsStateUnitTest, KeepsEachModelApart) {
-  const base::FilePath english_dir{FILE_PATH_LITERAL("/brave/speech/en")};
-  const base::FilePath multilingual_dir{FILE_PATH_LITERAL("/brave/speech/ml")};
+  const base::FilePath english_dir{FILE_PATH_LITERAL("/crux/speech/en")};
+  const base::FilePath multilingual_dir{FILE_PATH_LITERAL("/crux/speech/ml")};
 
   state()->SetInstallDir(kEnglish, english_dir);
   EXPECT_TRUE(state()->IsModelInstalled(kEnglish));

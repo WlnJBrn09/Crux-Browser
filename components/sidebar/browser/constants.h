@@ -3,10 +3,10 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_SIDEBAR_BROWSER_CONSTANTS_H_
-#define BRAVE_COMPONENTS_SIDEBAR_BROWSER_CONSTANTS_H_
+#ifndef CRUX_COMPONENTS_SIDEBAR_BROWSER_CONSTANTS_H_
+#define CRUX_COMPONENTS_SIDEBAR_BROWSER_CONSTANTS_H_
 
-#include "brave/components/brave_talk/buildflags/buildflags.h"
+#include "crux/components/crux_talk/buildflags/buildflags.h"
 
 namespace sidebar {
 
@@ -18,12 +18,12 @@ inline constexpr char kSidebarItemTitleKey[] = "title";
 // which predates built-in items being able to open panels too.
 inline constexpr char kSidebarItemWebPanelKey[] = "open_in_panel";
 
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
+#if BUILDFLAG(ENABLE_CRUX_TALK)
 // list is provided from chrome layer.
-inline constexpr char kBraveTalkURL[] = "https://talk.brave.com/widget";
-inline constexpr char kBraveTalkHost[] = "talk.brave.com";
+inline constexpr char kCruxTalkURL[] = "https://talk.brave.com/widget";
+inline constexpr char kCruxTalkHost[] = "talk.brave.com";
 #endif
 
 }  // namespace sidebar
 
-#endif  // BRAVE_COMPONENTS_SIDEBAR_BROWSER_CONSTANTS_H_
+#endif  // CRUX_COMPONENTS_SIDEBAR_BROWSER_CONSTANTS_H_

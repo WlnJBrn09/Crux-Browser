@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_P3A_STAR_RANDOMNESS_TEST_UTIL_H_
-#define BRAVE_COMPONENTS_P3A_STAR_RANDOMNESS_TEST_UTIL_H_
+#ifndef CRUX_COMPONENTS_P3A_STAR_RANDOMNESS_TEST_UTIL_H_
+#define CRUX_COMPONENTS_P3A_STAR_RANDOMNESS_TEST_UTIL_H_
 
 #include <stdint.h>
 
 #include <string>
 
-#include "brave/components/p3a/metric_log_type.h"
+#include "crux/components/p3a/metric_log_type.h"
 
 class GURL;
 
@@ -31,4 +31,4 @@ std::string HandleInfoRequest(const network::ResourceRequest& request,
 
 }  // namespace p3a
 
-#endif  // BRAVE_COMPONENTS_P3A_STAR_RANDOMNESS_TEST_UTIL_H_
+#endif  // CRUX_COMPONENTS_P3A_STAR_RANDOMNESS_TEST_UTIL_H_

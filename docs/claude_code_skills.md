@@ -1,7 +1,7 @@
 # Claude Code Skills
 
 Claude Code skills are slash commands that automate common development tasks in
-`brave-core`. Skills are defined under `agents/skills/` (the checked-in source
+`crux-core`. Skills are defined under `agents/skills/` (the checked-in source
 of truth) and linked into the generated `.claude/skills/` discovery dir by
 `agents/skills/setup.py` on every sync; best practices live in
 `docs/best-practices/`.
@@ -21,7 +21,7 @@ of truth) and linked into the generated `.claude/skills/` discovery dir by
 | `/impl-review`              | Implement PR review feedback                                                      |
 | `/implement-backlog`        | Implement a bounded issue search in one PR with reviewed, validated issue commits |
 | `/make-ci-green`            | Re-run failed CI jobs (Experimental)                                              |
-| `/modularize-brave-browser` | Carries out modularisation for browser components                                 |
+| `/modularize-crux-browser` | Carries out modularisation for browser components                                 |
 | `/plaster-from-patch`       | Convert an existing Chromium `.patch` into a Plaster (`rewrite/*.yaml`) config    |
 | `/pr`                       | Create a pull request for the current branch                                      |
 | `/preflight`                | Run all preflight checks (format, build, test)                                    |

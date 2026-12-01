@@ -3,10 +3,10 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_AI_CHAT_TAB_DATA_WEB_CONTENTS_OBSERVER_H_
-#define BRAVE_BROWSER_AI_CHAT_TAB_DATA_WEB_CONTENTS_OBSERVER_H_
+#ifndef CRUX_BROWSER_AI_CHAT_TAB_DATA_WEB_CONTENTS_OBSERVER_H_
+#define CRUX_BROWSER_AI_CHAT_TAB_DATA_WEB_CONTENTS_OBSERVER_H_
 
-#include "brave/components/ai_chat/core/browser/tab_tracker_service.h"
+#include "crux/components/ai_chat/core/browser/tab_tracker_service.h"
 #include "chrome/browser/ui/tabs/contents_observing_tab_feature.h"
 
 namespace content {
@@ -49,4 +49,4 @@ class TabDataWebContentsObserver : public tabs::ContentsObservingTabFeature {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_BROWSER_AI_CHAT_TAB_DATA_WEB_CONTENTS_OBSERVER_H_
+#endif  // CRUX_BROWSER_AI_CHAT_TAB_DATA_WEB_CONTENTS_OBSERVER_H_

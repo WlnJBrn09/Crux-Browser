@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_LOCAL_AI_CORE_ON_DEVICE_SPEECH_MODELS_STATE_H_
-#define BRAVE_COMPONENTS_LOCAL_AI_CORE_ON_DEVICE_SPEECH_MODELS_STATE_H_
+#ifndef CRUX_COMPONENTS_LOCAL_AI_CORE_ON_DEVICE_SPEECH_MODELS_STATE_H_
+#define CRUX_COMPONENTS_LOCAL_AI_CORE_ON_DEVICE_SPEECH_MODELS_STATE_H_
 
 #include <string_view>
 
@@ -17,7 +17,7 @@
 
 namespace local_ai {
 
-// Brave's on-device speech recognition models.
+// Crux's on-device speech recognition models.
 enum class OnDeviceSpeechModel {
   kEnglish,
   kMultilingual,
@@ -31,7 +31,7 @@ std::string_view GetModelDirName(OnDeviceSpeechModel model);
 // download. Only has to be close, so it need not follow every model update.
 inline constexpr base::ByteSize kApproxModelSize = base::MiB(636);
 
-// Singleton holding the install directory of each of Brave's on-device speech
+// Singleton holding the install directory of each of Crux's on-device speech
 // recognition models. The component installer of each model populates its
 // directory on `ComponentReady`.
 class OnDeviceSpeechModelsState {
@@ -96,4 +96,4 @@ class OnDeviceSpeechModelsState {
 
 }  // namespace local_ai
 
-#endif  // BRAVE_COMPONENTS_LOCAL_AI_CORE_ON_DEVICE_SPEECH_MODELS_STATE_H_
+#endif  // CRUX_COMPONENTS_LOCAL_AI_CORE_ON_DEVICE_SPEECH_MODELS_STATE_H_

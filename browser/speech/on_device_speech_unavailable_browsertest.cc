@@ -8,7 +8,7 @@
 
 #include "base/test/scoped_feature_list.h"
 #include "base/test/test_future.h"
-#include "brave/components/local_ai/buildflags/buildflags.h"
+#include "crux/components/local_ai/buildflags/buildflags.h"
 #include "chrome/browser/speech/on_device_speech_recognition_impl.h"
 #include "chrome/test/base/chrome_test_utils.h"
 #include "chrome/test/base/in_process_browser_test.h"
@@ -23,7 +23,7 @@
 #include "testing/gtest/include/gtest/gtest.h"
 
 #if BUILDFLAG(ENABLE_LOCAL_AI)
-#include "brave/components/local_ai/core/features.h"
+#include "crux/components/local_ai/core/features.h"
 #endif
 
 namespace speech {
@@ -38,17 +38,17 @@ constexpr char kEnglish[] = "en-US";
 }  // namespace
 
 // Makes sure Web Speech's `available()` and `install()` offer nothing for any
-// quality a page can ask for while Brave's feature is off or Local AI is not
-// built, since Brave then serves no on-device speech model.
+// quality a page can ask for while Crux's feature is off or Local AI is not
+// built, since Crux then serves no on-device speech model.
 class OnDeviceSpeechUnavailableBrowserTest : public InProcessBrowserTest {
  public:
   OnDeviceSpeechUnavailableBrowserTest() {
     std::vector<base::test::FeatureRef> disabled;
 #if BUILDFLAG(ENABLE_LOCAL_AI)
-    disabled.push_back(local_ai::kBraveOnDeviceSpeechRecognition);
+    disabled.push_back(local_ai::kCruxOnDeviceSpeechRecognition);
 #endif
-    // Every upstream on-device gate is enabled and Brave's own feature is
-    // pinned off, so each case below measures what Brave answers instead of a
+    // Every upstream on-device gate is enabled and Crux's own feature is
+    // pinned off, so each case below measures what Crux answers instead of a
     // default a roll or a launch could flip.
     scoped_feature_list_.InitWithFeatures(
         {media::kOnDeviceWebSpeech, media::kOnDeviceWebSpeechSmallExpertModel,

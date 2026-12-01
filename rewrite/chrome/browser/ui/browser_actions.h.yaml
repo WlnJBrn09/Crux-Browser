@@ -14,7 +14,7 @@ substitutions:
       class_name: BrowserActions
       method_name: InitializeBrowserActions
 
-  - description: 'Friend BraveBrowserActions'
+  - description: 'Friend CruxBrowserActions'
     add_friend:
       class_name: BrowserActions
-      friend_type: class BraveBrowserActions
+      friend_type: class CruxBrowserActions

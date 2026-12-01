@@ -19,7 +19,7 @@
 
 #include <chrome/browser/media/webrtc/webrtc_log_uploader_unittest.cc>
 
-// The upstream tests that upload or store logs are filtered out, as Brave's
+// The upstream tests that upload or store logs are filtered out, as Crux's
 // WebRtcLogUploader does neither. These tests cover what it does instead, under
 // a different fixture name so that the filter does not exclude them.
 

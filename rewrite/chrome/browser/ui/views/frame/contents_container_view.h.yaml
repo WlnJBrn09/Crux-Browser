@@ -14,7 +14,7 @@ substitutions:
       class_name: ContentsContainerView
       method_name: UpdateBorderRoundedCorners
 
-  - description: 'Friend BraveContentsContainerView'
+  - description: 'Friend CruxContentsContainerView'
     add_friend:
       class_name: ContentsContainerView
-      friend_type: class BraveContentsContainerView
+      friend_type: class CruxContentsContainerView

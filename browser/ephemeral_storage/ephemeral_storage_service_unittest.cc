@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ephemeral_storage/ephemeral_storage_service.h"
+#include "crux/components/ephemeral_storage/ephemeral_storage_service.h"
 
 #include <cstddef>
 #include <optional>
@@ -13,17 +13,17 @@
 #include "base/functional/bind.h"
 #include "base/functional/callback_helpers.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/brave_shields/brave_shields_settings_service_factory.h"
-#include "brave/browser/ephemeral_storage/brave_ephemeral_storage_service_delegate.h"
-#include "brave/browser/ephemeral_storage/ephemeral_storage_service_factory.h"
-#include "brave/browser/ephemeral_storage/tld_ephemeral_lifetime.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_settings_service.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_utils.h"
-#include "brave/components/brave_shields/core/common/features.h"
-#include "brave/components/brave_shields/core/common/shields_settings.mojom-data-view.h"
-#include "brave/components/content_settings/core/browser/brave_content_settings_pref_provider.h"
-#include "brave/components/ephemeral_storage/ephemeral_storage_pref_names.h"
-#include "brave/components/ephemeral_storage/ephemeral_storage_types.h"
+#include "crux/browser/crux_shields/crux_shields_settings_service_factory.h"
+#include "crux/browser/ephemeral_storage/crux_ephemeral_storage_service_delegate.h"
+#include "crux/browser/ephemeral_storage/ephemeral_storage_service_factory.h"
+#include "crux/browser/ephemeral_storage/tld_ephemeral_lifetime.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_settings_service.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_utils.h"
+#include "crux/components/crux_shields/core/common/features.h"
+#include "crux/components/crux_shields/core/common/shields_settings.mojom-data-view.h"
+#include "crux/components/content_settings/core/browser/crux_content_settings_pref_provider.h"
+#include "crux/components/ephemeral_storage/ephemeral_storage_pref_names.h"
+#include "crux/components/ephemeral_storage/ephemeral_storage_types.h"
 #include "build/build_config.h"
 #include "chrome/browser/content_settings/host_content_settings_map_factory.h"
 #include "chrome/browser/history/history_service_factory.h"
@@ -87,7 +87,7 @@ class MockDelegate : public EphemeralStorageServiceDelegate {
               (const std::vector<std::string>& ephemeral_domains,
                const bool enforced_by_user),
               (override));
-  MOCK_METHOD(std::optional<brave_shields::mojom::AutoShredMode>,
+  MOCK_METHOD(std::optional<crux_shields::mojom::AutoShredMode>,
               GetAutoShredMode,
               (const GURL& url),
               (override));
@@ -283,18 +283,18 @@ TEST_F(EphemeralStorageServiceTest,
 #endif  // BUILDFLAG(IS_ANDROID)
 
 // Regression test: CleanupTLDFirstPartyStorage() can be invoked from a
-// tab-bound caller (BraveShieldsTabHelper) racing with profile teardown,
+// tab-bound caller (CruxShieldsTabHelper) racing with profile teardown,
 // after Shutdown() has already reset delegate_ to null, while the
 // KeyedService object itself is still alive. It must no-op instead of
 // dereferencing the null delegate_.
 TEST_F(EphemeralStorageServiceTest,
        CleanupTLDFirstPartyStorageAfterShutdownDoesNotCrash) {
-  // kBraveShredFeature is disabled by default outside Android/iOS; enable it
+  // kCruxShredFeature is disabled by default outside Android/iOS; enable it
   // so this call reaches the delegate_ use instead of returning early at the
   // feature check.
   base::test::ScopedFeatureList scoped_feature_list;
   scoped_feature_list.InitAndEnableFeature(
-      brave_shields::features::kBraveShredFeature);
+      crux_shields::features::kCruxShredFeature);
 
   mock_delegate_ = nullptr;
   service_->Shutdown();
@@ -365,7 +365,7 @@ class EphemeralStorageServiceNoKeepAliveTest
  public:
   EphemeralStorageServiceNoKeepAliveTest() {
     scoped_feature_list_.InitAndDisableFeature(
-        net::features::kBraveEphemeralStorageKeepAlive);
+        net::features::kCruxEphemeralStorageKeepAlive);
   }
 
  private:
@@ -469,7 +469,7 @@ class EphemeralStorageServiceForgetFirstPartyTest
  public:
   EphemeralStorageServiceForgetFirstPartyTest() {
     scoped_feature_list_.InitAndEnableFeature(
-        net::features::kBraveForgetFirstPartyStorage);
+        net::features::kCruxForgetFirstPartyStorage);
   }
 
  private:
@@ -506,7 +506,7 @@ TEST_F(EphemeralStorageServiceForgetFirstPartyTest, CleanupFirstPartyStorage) {
                  << test_case.shields_enabled << test_case.forget_first_party
                  << test_case.should_cleanup);
     host_content_settings_map()->SetContentSettingDefaultScope(
-        url, url, ContentSettingsType::BRAVE_REMEMBER_1P_STORAGE,
+        url, url, ContentSettingsType::CRUX_REMEMBER_1P_STORAGE,
         test_case.forget_first_party ? CONTENT_SETTING_BLOCK
                                      : CONTENT_SETTING_ALLOW);
 
@@ -554,7 +554,7 @@ TEST_F(EphemeralStorageServiceForgetFirstPartyTest, CleanupOnRestart) {
       content::StoragePartitionConfig::CreateDefault(profile_.get());
 
   host_content_settings_map()->SetContentSettingDefaultScope(
-      url, url, ContentSettingsType::BRAVE_REMEMBER_1P_STORAGE,
+      url, url, ContentSettingsType::CRUX_REMEMBER_1P_STORAGE,
       CONTENT_SETTING_BLOCK);
 
   EXPECT_CALL(*mock_delegate_, GetAutoShredMode(url))
@@ -621,7 +621,7 @@ TEST_F(EphemeralStorageServiceForgetFirstPartyTest, CleanupOnAppStateChange) {
       content::StoragePartitionConfig::CreateDefault(profile_.get());
 
   host_content_settings_map()->SetContentSettingDefaultScope(
-      url, url, ContentSettingsType::BRAVE_REMEMBER_1P_STORAGE,
+      url, url, ContentSettingsType::CRUX_REMEMBER_1P_STORAGE,
       CONTENT_SETTING_BLOCK);
 
   EXPECT_CALL(*mock_delegate_, GetAutoShredMode(url))
@@ -702,7 +702,7 @@ TEST_F(EphemeralStorageServiceForgetFirstPartyTest,
       content::StoragePartitionConfig::CreateDefault(profile_.get());
 
   host_content_settings_map()->SetContentSettingDefaultScope(
-      url, url, ContentSettingsType::BRAVE_REMEMBER_1P_STORAGE,
+      url, url, ContentSettingsType::CRUX_REMEMBER_1P_STORAGE,
       CONTENT_SETTING_BLOCK);
 
   EXPECT_CALL(*mock_delegate_, GetAutoShredMode(url))
@@ -761,7 +761,7 @@ TEST_F(EphemeralStorageServiceForgetFirstPartyTest,
           profile_.get(), "partition_domain", "partition_name", false);
 
   host_content_settings_map()->SetContentSettingDefaultScope(
-      url, url, ContentSettingsType::BRAVE_REMEMBER_1P_STORAGE,
+      url, url, ContentSettingsType::CRUX_REMEMBER_1P_STORAGE,
       CONTENT_SETTING_BLOCK);
 
   EXPECT_CALL(*mock_delegate_, GetAutoShredMode(url))
@@ -835,7 +835,7 @@ TEST_F(EphemeralStorageServiceForgetFirstPartyTest,
       content::StoragePartitionConfig::CreateDefault(profile_.get());
 
   host_content_settings_map()->SetContentSettingDefaultScope(
-      url, url, ContentSettingsType::BRAVE_REMEMBER_1P_STORAGE,
+      url, url, ContentSettingsType::CRUX_REMEMBER_1P_STORAGE,
       CONTENT_SETTING_BLOCK);
 
   EXPECT_CALL(*mock_delegate_, GetAutoShredMode(url))
@@ -917,7 +917,7 @@ TEST_F(EphemeralStorageServiceForgetFirstPartyTest, OffTheRecordSkipsPrefs) {
       otr_profile, mock_delegate_, &mock_observer_, std::nullopt);
   host_content_settings_map(otr_profile)
       ->SetContentSettingDefaultScope(
-          url, url, ContentSettingsType::BRAVE_REMEMBER_1P_STORAGE,
+          url, url, ContentSettingsType::CRUX_REMEMBER_1P_STORAGE,
           CONTENT_SETTING_BLOCK);
 
   EXPECT_CALL(*mock_delegate_, GetAutoShredMode(url)).Times(0);
@@ -957,22 +957,22 @@ class EphemeralStorageServiceAutoShredForgetFirstPartyTest
   EphemeralStorageServiceAutoShredForgetFirstPartyTest() = default;
   void SetUp() override {
     scoped_feature_list_.InitWithFeatureStates({
-        {net::features::kBraveForgetFirstPartyStorage, true},
-        {brave_shields::features::kBraveShredFeature, true},
+        {net::features::kCruxForgetFirstPartyStorage, true},
+        {crux_shields::features::kCruxShredFeature, true},
     });
     EphemeralStorageServiceTest::SetUp();
-    brave_shields_settings_service_ =
-        BraveShieldsSettingsServiceFactory::GetForProfile(profile_.get());
+    crux_shields_settings_service_ =
+        CruxShieldsSettingsServiceFactory::GetForProfile(profile_.get());
   }
 
-  brave_shields::BraveShieldsSettingsService* brave_shields_settings_service() {
-    return brave_shields_settings_service_;
+  crux_shields::CruxShieldsSettingsService* crux_shields_settings_service() {
+    return crux_shields_settings_service_;
   }
 
  private:
   base::test::ScopedFeatureList scoped_feature_list_;
-  raw_ptr<brave_shields::BraveShieldsSettingsService>
-      brave_shields_settings_service_ = nullptr;
+  raw_ptr<crux_shields::CruxShieldsSettingsService>
+      crux_shields_settings_service_ = nullptr;
 };
 
 TEST_F(EphemeralStorageServiceAutoShredForgetFirstPartyTest,
@@ -981,7 +981,7 @@ TEST_F(EphemeralStorageServiceAutoShredForgetFirstPartyTest,
     const char* name;
     bool shields_enabled;
     bool forget_first_party;
-    std::optional<brave_shields::mojom::AutoShredMode> auto_shred_mode;
+    std::optional<crux_shields::mojom::AutoShredMode> auto_shred_mode;
     size_t cleanup_list_size;
     size_t cleanup_list_size_after_wait;
     bool should_cleanup_ephemeral_area;
@@ -1021,7 +1021,7 @@ TEST_F(EphemeralStorageServiceAutoShredForgetFirstPartyTest,
       {.name = "Case: Shields enabled, forget first party, no AutoShred",
        .shields_enabled = true,
        .forget_first_party = true,
-       .auto_shred_mode = brave_shields::mojom::AutoShredMode::NEVER,
+       .auto_shred_mode = crux_shields::mojom::AutoShredMode::NEVER,
        .cleanup_list_size = 0,
        .cleanup_list_size_after_wait = 0,
        .should_cleanup_ephemeral_area = true,
@@ -1034,7 +1034,7 @@ TEST_F(EphemeralStorageServiceAutoShredForgetFirstPartyTest,
       {.name = "Case: Shields enabled, ManualShred, skip Browsing History",
        .shields_enabled = true,
        .forget_first_party = true,
-       .auto_shred_mode = brave_shields::mojom::AutoShredMode::NEVER,
+       .auto_shred_mode = crux_shields::mojom::AutoShredMode::NEVER,
        .cleanup_list_size = 0,
        .cleanup_list_size_after_wait = 0,
        .should_cleanup_ephemeral_area = true,
@@ -1047,7 +1047,7 @@ TEST_F(EphemeralStorageServiceAutoShredForgetFirstPartyTest,
       {.name = "Case: Shields enabled, ManualShred, clean Browsing History",
        .shields_enabled = true,
        .forget_first_party = true,
-       .auto_shred_mode = brave_shields::mojom::AutoShredMode::NEVER,
+       .auto_shred_mode = crux_shields::mojom::AutoShredMode::NEVER,
        .cleanup_list_size = 0,
        .cleanup_list_size_after_wait = 0,
        .should_cleanup_ephemeral_area = true,
@@ -1060,7 +1060,7 @@ TEST_F(EphemeralStorageServiceAutoShredForgetFirstPartyTest,
       {.name = "Case: Shields disabled, ManualShred, clean Browsing History",
        .shields_enabled = false,
        .forget_first_party = true,
-       .auto_shred_mode = brave_shields::mojom::AutoShredMode::NEVER,
+       .auto_shred_mode = crux_shields::mojom::AutoShredMode::NEVER,
        .cleanup_list_size = 0,
        .cleanup_list_size_after_wait = 0,
        .should_cleanup_ephemeral_area = true,
@@ -1074,7 +1074,7 @@ TEST_F(EphemeralStorageServiceAutoShredForgetFirstPartyTest,
                "LAST_TAB_CLOSED",
        .shields_enabled = true,
        .forget_first_party = true,
-       .auto_shred_mode = brave_shields::mojom::AutoShredMode::LAST_TAB_CLOSED,
+       .auto_shred_mode = crux_shields::mojom::AutoShredMode::LAST_TAB_CLOSED,
        .cleanup_list_size = 1,
        .cleanup_list_size_after_wait = 0,
        .should_cleanup_ephemeral_area = true,
@@ -1088,7 +1088,7 @@ TEST_F(EphemeralStorageServiceAutoShredForgetFirstPartyTest,
                "LAST_TAB_CLOSED",
        .shields_enabled = true,
        .forget_first_party = false,
-       .auto_shred_mode = brave_shields::mojom::AutoShredMode::LAST_TAB_CLOSED,
+       .auto_shred_mode = crux_shields::mojom::AutoShredMode::LAST_TAB_CLOSED,
        .cleanup_list_size = 1,
        .cleanup_list_size_after_wait = 0,
        .should_cleanup_ephemeral_area = true,
@@ -1103,7 +1103,7 @@ TEST_F(EphemeralStorageServiceAutoShredForgetFirstPartyTest,
               "Case: Shields enabled, forget first party, AutoShred APP_EXIT",
           .shields_enabled = true,
           .forget_first_party = true,
-          .auto_shred_mode = brave_shields::mojom::AutoShredMode::APP_EXIT,
+          .auto_shred_mode = crux_shields::mojom::AutoShredMode::APP_EXIT,
           .cleanup_list_size = 1,
           .cleanup_list_size_after_wait = 1,
           .should_cleanup_ephemeral_area = false,
@@ -1124,17 +1124,17 @@ TEST_F(EphemeralStorageServiceAutoShredForgetFirstPartyTest,
   for (const auto& test_case : kTestCases) {
     SCOPED_TRACE(testing::Message() << test_case.name);
 
-    brave_shields_settings_service()->SetForgetFirstPartyStorageEnabled(
+    crux_shields_settings_service()->SetForgetFirstPartyStorageEnabled(
         test_case.forget_first_party, url);
 
     profile_->GetPrefs()->ClearPref(
-        content_settings::kBraveRemember1PStorageMigration);
-    content_settings::BravePrefProvider provider(
+        content_settings::kCruxRemember1PStorageMigration);
+    content_settings::CruxPrefProvider provider(
         profile_->GetPrefs(), false /* incognito */,
         true /* store_last_modified */, false /* restore_session */);
 
     if (test_case.auto_shred_mode) {
-      brave_shields_settings_service()->SetAutoShredMode(
+      crux_shields_settings_service()->SetAutoShredMode(
           test_case.auto_shred_mode.value(), url);
     }
 
@@ -1191,7 +1191,7 @@ TEST_F(EphemeralStorageServiceAutoShredForgetFirstPartyTest,
 TEST_F(EphemeralStorageServiceAutoShredForgetFirstPartyTest, CleanupOnRestart) {
   struct TestCase {
     const char* name;
-    std::optional<brave_shields::mojom::AutoShredMode> auto_shred_mode;
+    std::optional<crux_shields::mojom::AutoShredMode> auto_shred_mode;
     bool forget_first_party;
     bool saved_to_cleanup_list;
     int on_cleanup_tld_ephemeral_calls;
@@ -1214,7 +1214,7 @@ TEST_F(EphemeralStorageServiceAutoShredForgetFirstPartyTest, CleanupOnRestart) {
        .is_shred_browsing_history_result = std::nullopt,
        .cleanup_browsing_history_calls = 0},
       {.name = "AutoShred: APP_EXIT mode",
-       .auto_shred_mode = brave_shields::mojom::AutoShredMode::APP_EXIT,
+       .auto_shred_mode = crux_shields::mojom::AutoShredMode::APP_EXIT,
        .forget_first_party = true,
        .saved_to_cleanup_list = true,
        .on_cleanup_tld_ephemeral_calls = 0,
@@ -1225,7 +1225,7 @@ TEST_F(EphemeralStorageServiceAutoShredForgetFirstPartyTest, CleanupOnRestart) {
        .is_shred_browsing_history_result = true,
        .cleanup_browsing_history_calls = 1},
       {.name = "AutoShred: APP_EXIT mode, Cleanup Browser History disabled",
-       .auto_shred_mode = brave_shields::mojom::AutoShredMode::APP_EXIT,
+       .auto_shred_mode = crux_shields::mojom::AutoShredMode::APP_EXIT,
        .forget_first_party = true,
        .saved_to_cleanup_list = true,
        .on_cleanup_tld_ephemeral_calls = 0,
@@ -1236,7 +1236,7 @@ TEST_F(EphemeralStorageServiceAutoShredForgetFirstPartyTest, CleanupOnRestart) {
        .is_shred_browsing_history_result = false,
        .cleanup_browsing_history_calls = 0},
       {.name = "AutoShred: LAST_TAB_CLOSED mode",
-       .auto_shred_mode = brave_shields::mojom::AutoShredMode::LAST_TAB_CLOSED,
+       .auto_shred_mode = crux_shields::mojom::AutoShredMode::LAST_TAB_CLOSED,
        .forget_first_party = false,
        .saved_to_cleanup_list = true,
        .on_cleanup_tld_ephemeral_calls = 0,
@@ -1248,7 +1248,7 @@ TEST_F(EphemeralStorageServiceAutoShredForgetFirstPartyTest, CleanupOnRestart) {
        .cleanup_browsing_history_calls = 1},
       {.name =
            "AutoShred: LAST_TAB_CLOSED mode, Cleanup Browser History disabled",
-       .auto_shred_mode = brave_shields::mojom::AutoShredMode::LAST_TAB_CLOSED,
+       .auto_shred_mode = crux_shields::mojom::AutoShredMode::LAST_TAB_CLOSED,
        .forget_first_party = false,
        .saved_to_cleanup_list = true,
        .on_cleanup_tld_ephemeral_calls = 0,
@@ -1259,7 +1259,7 @@ TEST_F(EphemeralStorageServiceAutoShredForgetFirstPartyTest, CleanupOnRestart) {
        .is_shred_browsing_history_result = false,
        .cleanup_browsing_history_calls = 0},
       {.name = "AutoShred: NEVER mode",
-       .auto_shred_mode = brave_shields::mojom::AutoShredMode::NEVER,
+       .auto_shred_mode = crux_shields::mojom::AutoShredMode::NEVER,
        .forget_first_party = false,
        .saved_to_cleanup_list = false,
        .on_cleanup_tld_ephemeral_calls = 0,
@@ -1279,17 +1279,17 @@ TEST_F(EphemeralStorageServiceAutoShredForgetFirstPartyTest, CleanupOnRestart) {
   for (const auto& test_case : kTestCases) {
     SCOPED_TRACE(testing::Message() << test_case.name);
 
-    brave_shields_settings_service()->SetForgetFirstPartyStorageEnabled(
+    crux_shields_settings_service()->SetForgetFirstPartyStorageEnabled(
         test_case.forget_first_party, url);
 
     profile_->GetPrefs()->ClearPref(
-        content_settings::kBraveRemember1PStorageMigration);
-    content_settings::BravePrefProvider provider(
+        content_settings::kCruxRemember1PStorageMigration);
+    content_settings::CruxPrefProvider provider(
         profile_->GetPrefs(), false /* incognito */,
         true /* store_last_modified */, false /* restore_session */);
 
     if (test_case.auto_shred_mode) {
-      brave_shields_settings_service()->SetAutoShredMode(
+      crux_shields_settings_service()->SetAutoShredMode(
           test_case.auto_shred_mode.value(), url);
     }
 
@@ -1345,7 +1345,7 @@ TEST_F(EphemeralStorageServiceAutoShredForgetFirstPartyTest, CleanupOnRestart) {
       TLDEphemeralAreaKey key(ephemeral_domain, storage_partition_config);
 
       if (test_case.auto_shred_mode !=
-          brave_shields::mojom::AutoShredMode::NEVER) {
+          crux_shields::mojom::AutoShredMode::NEVER) {
         EXPECT_CALL(*mock_delegate_, GetAutoShredMode(url))
             .WillOnce(testing::Return(test_case.auto_shred_mode));
       }
@@ -1369,7 +1369,7 @@ TEST_F(EphemeralStorageServiceAutoShredForgetFirstPartyTest, CleanupOnRestart) {
       EXPECT_CALL(*mock_delegate_, CleanupFirstPartyStorageArea(key))
           .Times(test_case.cleanup_first_party_calls);
       if (test_case.auto_shred_mode ==
-          brave_shields::mojom::AutoShredMode::APP_EXIT) {
+          crux_shields::mojom::AutoShredMode::APP_EXIT) {
         service_->ScheduleFirstPartyStorageAreasCleanupOnStartup();
       }
       task_environment_.FastForwardBy(base::Seconds(5));

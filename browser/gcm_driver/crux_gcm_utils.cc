@@ -1,0 +1,33 @@
+/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this file,
+ * You can obtain one at http://mozilla.org/MPL/2.0/. */
+
+#include "crux/browser/gcm_driver/crux_gcm_utils.h"
+
+#include "base/values.h"
+#include "crux/components/constants/pref_names.h"
+#include "components/pref_registry/pref_registry_syncable.h"
+#include "components/prefs/pref_service.h"
+
+namespace gcm {
+
+// Chromium pref deprecated as of 01/2020.
+constexpr char kGCMChannelStatus[] = "gcm.channel_status";
+
+void RegisterGCMProfilePrefs(user_prefs::PrefRegistrySyncable* registry) {
+  // Deprecated Chromium pref.
+  registry->RegisterBooleanPref(kGCMChannelStatus, false);
+  // Current Crux equivalent of the deprecated pref.
+  registry->RegisterBooleanPref(kCruxGCMChannelStatus, false);
+}
+
+void MigrateGCMPrefs(PrefService* prefs) {
+  // The default was false (see above).
+  auto* pref = prefs->FindPreference(kGCMChannelStatus);
+  if (pref && !pref->IsDefaultValue())
+    prefs->SetBoolean(kCruxGCMChannelStatus, pref->GetValue()->GetBool());
+  prefs->ClearPref(kGCMChannelStatus);
+}
+
+}  // namespace gcm

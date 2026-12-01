@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_EXTENSIONS_API_WEB_DISCOVERY_API_H_
-#define BRAVE_BROWSER_EXTENSIONS_API_WEB_DISCOVERY_API_H_
+#ifndef CRUX_BROWSER_EXTENSIONS_API_WEB_DISCOVERY_API_H_
+#define CRUX_BROWSER_EXTENSIONS_API_WEB_DISCOVERY_API_H_
 
 #include <string>
 
-#include "brave/components/brave_search/browser/backup_results_service.h"
+#include "crux/components/crux_search/browser/backup_results_service.h"
 #include "extensions/browser/extension_function.h"
 
 namespace extensions::api {
@@ -23,7 +23,7 @@ class WebDiscoveryRetrieveBackupResultsFunction : public ExtensionFunction {
 
  private:
   void HandleBackupResults(
-      std::optional<brave_search::BackupResultsService::BackupResults> results);
+      std::optional<crux_search::BackupResultsService::BackupResults> results);
 };
 
 class WebDiscoveryIsWebDiscoveryExtensionEnabledFunction
@@ -40,4 +40,4 @@ class WebDiscoveryIsWebDiscoveryExtensionEnabledFunction
 
 }  // namespace extensions::api
 
-#endif  // BRAVE_BROWSER_EXTENSIONS_API_WEB_DISCOVERY_API_H_
+#endif  // CRUX_BROWSER_EXTENSIONS_API_WEB_DISCOVERY_API_H_

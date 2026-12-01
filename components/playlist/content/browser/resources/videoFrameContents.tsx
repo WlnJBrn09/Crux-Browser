@@ -26,6 +26,6 @@ function initialize () {
 }
 
 startReceivingAPIRequest()
-setIconBasePath('chrome-untrusted://resources/brave-icons')
+setIconBasePath('chrome-untrusted://resources/crux-icons')
 
 document.addEventListener('DOMContentLoaded', initialize)

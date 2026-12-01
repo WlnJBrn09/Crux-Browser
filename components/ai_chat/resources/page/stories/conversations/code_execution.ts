@@ -14,7 +14,7 @@ const conversation: ConversationDataJson = {
           '$bigint': '13421965400704068',
         },
       },
-      'fromBraveSearchSERP': false,
+      'fromCruxSearchSERP': false,
       'actionType': 5,
       'characterType': 0,
       'text':
@@ -47,7 +47,7 @@ const conversation: ConversationDataJson = {
           '$bigint': '13421965407189766',
         },
       },
-      'fromBraveSearchSERP': false,
+      'fromCruxSearchSERP': false,
       'actionType': 1,
       'characterType': 1,
       'text': '',
@@ -68,7 +68,7 @@ const conversation: ConversationDataJson = {
           '$bigint': '13421965409430729',
         },
       },
-      'fromBraveSearchSERP': false,
+      'fromCruxSearchSERP': false,
       'actionType': 1,
       'characterType': 1,
       'text':

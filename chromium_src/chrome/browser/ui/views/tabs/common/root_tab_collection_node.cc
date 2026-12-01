@@ -3,14 +3,14 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/tabs/public/tree_tab_node.h"
+#include "crux/components/tabs/public/tree_tab_node.h"
 
 namespace tabs {
 class TabInterface;
 }  // namespace tabs
 
-// Defined in brave/browser/ui/views/tabs/tree_tab_view_utils.cc so that this
-// upstream target doesn't depend on Brave targets.
+// Defined in crux/browser/ui/views/tabs/tree_tab_view_utils.cc so that this
+// upstream target doesn't depend on Crux targets.
 namespace tree_tab_view_utils {
 void ExpandCollapsedTreeTabAncestorsAsync(tabs::TabInterface* tab);
 }  // namespace tree_tab_view_utils

@@ -5,16 +5,16 @@
 
 substitutions:
   - description: |
-      Construct a BraveMainDelegate instead of a ChromeMainDelegate
+      Construct a CruxMainDelegate instead of a ChromeMainDelegate
 
-      Brave subclasses ChromeMainDelegate as BraveMainDelegate, so ChromeMain()
+      Crux subclasses ChromeMainDelegate as CruxMainDelegate, so ChromeMain()
       should instantiate ours instead of upstream's.
     rename_class:
       class_name: ChromeMainDelegate
-      rename: BraveMainDelegate
+      rename: CruxMainDelegate
 
   - description: |-
       Include what the substitutions above use
     add_include:
       header:
-        - brave/app/brave_main_delegate.h
+        - crux/app/crux_main_delegate.h

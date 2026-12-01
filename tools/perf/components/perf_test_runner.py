@@ -15,7 +15,7 @@ from lib.util import scoped_cwd
 from components import path_util
 from components import perf_test_utils
 from components.browser_binary_fetcher import BrowserBinary, PrepareBinary
-from components.browser_type import BraveVersion
+from components.browser_type import CruxVersion
 from components.common_options import CommonOptions
 from components.field_trials import MaybeInjectSeedToLocalState
 from components.perf_config import (
@@ -28,7 +28,7 @@ from components.perf_config import (
 
 def ReportToDashboardImpl(
   dashboard_bot_name: str,
-  version: BraveVersion,
+  version: CruxVersion,
   griffin_rev: Optional[str],
   output_dir: str,
 ) -> Tuple[bool, List[str], Optional[str]]:
@@ -45,7 +45,7 @@ def ReportToDashboardImpl(
 
   build_properties = {}
   build_properties['bot_id'] = 'test_bot'
-  build_properties['perf_dashboard_machine_group'] = 'BravePerf'
+  build_properties['perf_dashboard_machine_group'] = 'CruxPerf'
 
   build_properties['recipe'] = 'chromium'
   build_properties['slavename'] = 'test_bot'
@@ -60,13 +60,13 @@ def ReportToDashboardImpl(
 
   chromium_version_str = version.chromium_version.to_string()
   env = os.environ.copy()
-  env['DASHBOARD_EXTRA_DIAG_brave_chrome_version'] = chromium_version_str
-  env['DASHBOARD_EXTRA_DIAG_brave_tag'] = version.to_string()
-  env['DASHBOARD_EXTRA_DIAG_brave_job_name'] = job_name
-  env['DASHBOARD_EXTRA_DIAG_brave_job_id'] = build_number
+  env['DASHBOARD_EXTRA_DIAG_crux_chrome_version'] = chromium_version_str
+  env['DASHBOARD_EXTRA_DIAG_crux_tag'] = version.to_string()
+  env['DASHBOARD_EXTRA_DIAG_crux_job_name'] = job_name
+  env['DASHBOARD_EXTRA_DIAG_crux_job_id'] = build_number
 
   if griffin_rev is not None:
-    env['DASHBOARD_EXTRA_DIAG_brave_variations_revisions'] = griffin_rev
+    env['DASHBOARD_EXTRA_DIAG_crux_variations_revisions'] = griffin_rev
 
   build_properties['got_revision_cp'] = (
     'refs/heads/main@{#%s}' % version.revision_number
@@ -118,7 +118,7 @@ class RunableConfiguration:
     if self.common_options.is_android and self.binary.binary_path is not None:
       if self.config.version is not None:
         expected_version = None
-        if self.config.browser_type.is_brave:
+        if self.config.browser_type.is_crux:
           expected_version = self.config.version.last_tag[1:]
         else:
           expected_version = self.config.version.chromium_version.to_string()
@@ -139,7 +139,7 @@ class RunableConfiguration:
     online_rebase = self.config.profile_rebase == ProfileRebaseType.ONLINE
     rebase_benchmark = BenchmarkConfig()
     rebase_benchmark.name = (
-      'brave_utils.online' if online_rebase else 'brave_utils.offline'
+      'crux_utils.online' if online_rebase else 'crux_utils.offline'
     )
     rebase_benchmark.stories = ['UpdateProfile']
     rebase_benchmark.stories_exclude = []

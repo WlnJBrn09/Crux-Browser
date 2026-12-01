@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/metrics/metrics_reporting_util.h"
+#include "crux/browser/metrics/metrics_reporting_util.h"
 
 #include <utility>
 
 #include "base/notreached.h"
-#include "brave/browser/metrics/brave_metrics_service_accessor.h"
-#include "brave/browser/metrics/buildflags/buildflags.h"
-#include "brave/components/brave_origin/buildflags/buildflags.h"
-#include "brave/components/constants/pref_names.h"
+#include "crux/browser/metrics/crux_metrics_service_accessor.h"
+#include "crux/browser/metrics/buildflags/buildflags.h"
+#include "crux/components/crux_origin/buildflags/buildflags.h"
+#include "crux/components/constants/pref_names.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/metrics/metrics_reporting_state.h"
 #include "chrome/common/channel_info.h"
@@ -19,7 +19,7 @@
 #include "components/version_info/channel.h"
 
 bool GetDefaultPrefValueForMetricsReporting() {
-#if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
+#if BUILDFLAG(IS_CRUX_ORIGIN_BRANDED)
   return false;
 #else
   auto channel = chrome::GetChannel();
@@ -35,7 +35,7 @@ bool GetDefaultPrefValueForMetricsReporting() {
   }
   NOTREACHED() << "Unexpected value for channel: "
                << std::to_underlying(channel);
-#endif  // BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
+#endif  // BUILDFLAG(IS_CRUX_ORIGIN_BRANDED)
 }
 
 bool ShouldShowCrashReportPermissionAskDialog() {
@@ -49,7 +49,7 @@ bool ShouldShowCrashReportPermissionAskDialog() {
     return false;
   }
 
-  if (BraveMetricsServiceAccessor::IsMetricsAndCrashReportingEnabled()) {
+  if (CruxMetricsServiceAccessor::IsMetricsAndCrashReportingEnabled()) {
     return false;
   }
 

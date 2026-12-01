@@ -26,15 +26,15 @@ source_set("workspaces") {
 
   public_deps = [
     "//base",
-    "//brave/browser/workspaces",
+    "//crux/browser/workspaces",
     "//ui/base/unowned_user_data",
     "//ui/menus",
     "//ui/views",
   ]
 
   deps = [
-    "//brave/app:brave_generated_resources_grit",
-    "//brave/components/vector_icons",
+    "//crux/app:crux_generated_resources_grit",
+    "//crux/components/vector_icons",
     "//chrome/browser/ui/browser_window",
     "//components/constrained_window",
     "//ui/base",
@@ -51,10 +51,10 @@ source_set("browser_tests") {
     ":workspaces",
     "//base",
     "//base/test:test_support",
-    "//brave/app:brave_generated_resources_grit",
-    "//brave/browser/ui",
-    "//brave/browser/ui/views/frame",
-    "//brave/browser/workspaces",
+    "//crux/app:crux_generated_resources_grit",
+    "//crux/browser/ui",
+    "//crux/browser/ui/views/frame",
+    "//crux/browser/workspaces",
     "//chrome/browser",
     "//chrome/browser/ui/views/tabs:tab_strip_button",
     "//chrome/test:test_support",

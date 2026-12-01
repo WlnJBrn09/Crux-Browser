@@ -3,7 +3,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/brave_ads/buildflags/buildflags.gni")
+import("//crux/components/crux_ads/buildflags/buildflags.gni")
 import("//extensions/buildflags/buildflags.gni")
 
 source_set("search_engines") {
@@ -14,15 +14,15 @@ source_set("search_engines") {
     "search_engine_tracker.h",
   ]
   public_deps = [
-    "//brave/components/brave_ads/buildflags",
-    "//brave/components/web_discovery/buildflags",
+    "//crux/components/crux_ads/buildflags",
+    "//crux/components/web_discovery/buildflags",
   ]
   deps = [
     "//base",
-    "//brave/components/brave_rewards/core",
-    "//brave/components/brave_search_conversion",
-    "//brave/components/constants",
-    "//brave/components/p3a_utils",
+    "//crux/components/crux_rewards/core",
+    "//crux/components/crux_search_conversion",
+    "//crux/components/constants",
+    "//crux/components/p3a_utils",
     "//chrome/browser:browser_process",
     "//chrome/browser/profiles",
     "//chrome/browser/profiles:profile",
@@ -37,7 +37,7 @@ source_set("search_engines") {
 
   if (is_android) {
     sources += [
-      "brave_search_engine_pref_helper_android.cc",
+      "crux_search_engine_pref_helper_android.cc",
       "normal_window_search_engine_provider_service_android.cc",
       "normal_window_search_engine_provider_service_android.h",
       "private_window_search_engine_provider_service_android.cc",
@@ -45,8 +45,8 @@ source_set("search_engines") {
     ]
 
     deps += [
-      "//brave/android/java/org/chromium/chrome/browser/search_engines:jni_headers",
-      "//brave/components/brave_search/browser",
+      "//crux/android/java/org/chromium/chrome/browser/search_engines:jni_headers",
+      "//crux/components/crux_search/browser",
     ]
   } else {
     sources += [
@@ -64,17 +64,17 @@ source_set("search_engines") {
     ]
 
     deps += [
-      "//brave/browser/profiles:util",
-      "//brave/components/l10n/common",
-      "//brave/components/search_engines",
+      "//crux/browser/profiles:util",
+      "//crux/components/l10n/common",
+      "//crux/components/search_engines",
       "//chrome/common:constants",
       "//components/country_codes",
       "//extensions/buildflags",
     ]
   }
 
-  if (enable_brave_ads) {
-    deps += [ "//brave/components/brave_ads/core/public:headers" ]
+  if (enable_crux_ads) {
+    deps += [ "//crux/components/crux_ads/core/public:headers" ]
   }
 
   if (enable_extensions) {

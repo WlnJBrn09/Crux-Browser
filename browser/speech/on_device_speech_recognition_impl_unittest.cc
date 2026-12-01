@@ -14,10 +14,10 @@
 #include "base/files/file_path.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/test/test_future.h"
-#include "brave/browser/speech/brave_soda_installer.h"
-#include "brave/components/local_ai/core/features.h"
-#include "brave/components/local_ai/core/on_device_speech_models_state.h"
-#include "brave/components/local_ai/core/pref_names.h"
+#include "crux/browser/speech/crux_soda_installer.h"
+#include "crux/components/local_ai/core/features.h"
+#include "crux/components/local_ai/core/on_device_speech_models_state.h"
+#include "crux/components/local_ai/core/pref_names.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/test/base/chrome_render_view_host_test_harness.h"
 #include "chrome/test/base/testing_browser_process.h"
@@ -38,20 +38,20 @@ using ResponseType = permissions::PermissionRequestManager::AutoResponseType;
 
 }  // namespace
 
-// What `install()` prompts for before Brave's model is downloaded. No
+// What `install()` prompts for before Crux's model is downloaded. No
 // component registrar runs here, so a download that starts answers false.
-class BraveOnDeviceSpeechInstallPromptUnitTest
+class CruxOnDeviceSpeechInstallPromptUnitTest
     : public ChromeRenderViewHostTestHarness {
  public:
-  BraveOnDeviceSpeechInstallPromptUnitTest() {
+  CruxOnDeviceSpeechInstallPromptUnitTest() {
     feature_list_.InitAndEnableFeature(
-        local_ai::kBraveOnDeviceSpeechRecognition);
+        local_ai::kCruxOnDeviceSpeechRecognition);
   }
 
  protected:
   void SetUp() override {
     ChromeRenderViewHostTestHarness::SetUp();
-    soda_installer_ = std::make_unique<BraveSodaInstaller>();
+    soda_installer_ = std::make_unique<CruxSodaInstaller>();
   }
 
   void TearDown() override {
@@ -137,24 +137,24 @@ class BraveOnDeviceSpeechInstallPromptUnitTest
 
  private:
   base::test::ScopedFeatureList feature_list_;
-  std::unique_ptr<BraveSodaInstaller> soda_installer_;
+  std::unique_ptr<CruxSodaInstaller> soda_installer_;
   std::unique_ptr<TestingProfile> guest_profile_;
 };
 
 // `install()` runs again after Allow, and does not prompt again.
-TEST_F(BraveOnDeviceSpeechInstallPromptUnitTest, AllowEnablesTheModel) {
+TEST_F(CruxOnDeviceSpeechInstallPromptUnitTest, AllowEnablesTheModel) {
   Install({"en-US"});
   EXPECT_EQ(1, show_count());
   EXPECT_TRUE(IsEnabled());
 }
 
-TEST_F(BraveOnDeviceSpeechInstallPromptUnitTest, DenyPromptsOnce) {
+TEST_F(CruxOnDeviceSpeechInstallPromptUnitTest, DenyPromptsOnce) {
   EXPECT_FALSE(Install({"en-US"}, ResponseType::DENY_ALL));
   EXPECT_EQ(1, show_count());
   EXPECT_FALSE(IsEnabled());
 }
 
-TEST_F(BraveOnDeviceSpeechInstallPromptUnitTest, NoPromptWhenEnabled) {
+TEST_F(CruxOnDeviceSpeechInstallPromptUnitTest, NoPromptWhenEnabled) {
   local_state()->SetBoolean(local_ai::prefs::kOnDeviceSpeechEnglishModelEnabled,
                             true);
   Install({"en-US"});
@@ -162,14 +162,14 @@ TEST_F(BraveOnDeviceSpeechInstallPromptUnitTest, NoPromptWhenEnabled) {
 }
 
 // Upstream refuses these, so a prompt would be for nothing.
-TEST_F(BraveOnDeviceSpeechInstallPromptUnitTest, NoPromptForWhatIsRefused) {
+TEST_F(CruxOnDeviceSpeechInstallPromptUnitTest, NoPromptForWhatIsRefused) {
   EXPECT_FALSE(Install({}));
   EXPECT_EQ(0, show_count());
   EXPECT_FALSE(Install({"en-US", "fr-FR"}));
   EXPECT_EQ(0, show_count());
 }
 
-TEST_F(BraveOnDeviceSpeechInstallPromptUnitTest, NoPromptAfterDontAskAgain) {
+TEST_F(CruxOnDeviceSpeechInstallPromptUnitTest, NoPromptAfterDontAskAgain) {
   profile()->GetPrefs()->SetBoolean(
       local_ai::prefs::kAskEnableOnDeviceSpeechModel, false);
   EXPECT_FALSE(Install({"en-US"}));
@@ -178,7 +178,7 @@ TEST_F(BraveOnDeviceSpeechInstallPromptUnitTest, NoPromptAfterDontAskAgain) {
 
 // Private, Tor and Guest profiles get no model, so `install()` gets false
 // without a prompt.
-TEST_F(BraveOnDeviceSpeechInstallPromptUnitTest,
+TEST_F(CruxOnDeviceSpeechInstallPromptUnitTest,
        NoPromptOutsideRegularProfiles) {
   for (const auto& [name, profile] : NonRegularProfiles()) {
     SCOPED_TRACE(name);
@@ -191,13 +191,13 @@ TEST_F(BraveOnDeviceSpeechInstallPromptUnitTest,
 
 // They get false with the model turned on and on disk too, where a regular
 // profile gets true.
-TEST_F(BraveOnDeviceSpeechInstallPromptUnitTest,
+TEST_F(CruxOnDeviceSpeechInstallPromptUnitTest,
        RefusedOutsideRegularProfilesWithTheModel) {
   local_state()->SetBoolean(local_ai::prefs::kOnDeviceSpeechEnglishModelEnabled,
                             true);
   local_ai::OnDeviceSpeechModelsState::GetInstance()->SetInstallDir(
       local_ai::OnDeviceSpeechModel::kEnglish,
-      base::FilePath(FILE_PATH_LITERAL("/brave/speech/models")));
+      base::FilePath(FILE_PATH_LITERAL("/crux/speech/models")));
   EXPECT_TRUE(Install({"en-US"}));
 
   for (const auto& [name, profile] : NonRegularProfiles()) {
@@ -210,7 +210,7 @@ TEST_F(BraveOnDeviceSpeechInstallPromptUnitTest,
 
 // A tab closing with the prompt open still answers `install()`, and saves
 // nothing.
-TEST_F(BraveOnDeviceSpeechInstallPromptUnitTest, TabClosedWithPromptOpen) {
+TEST_F(CruxOnDeviceSpeechInstallPromptUnitTest, TabClosedWithPromptOpen) {
   OpenPage(ResponseType::NONE);
   base::test::TestFuture<bool> installed;
   StartInstall({"en-US"}, installed.GetCallback());
@@ -227,7 +227,7 @@ TEST_F(BraveOnDeviceSpeechInstallPromptUnitTest, TabClosedWithPromptOpen) {
 
 // A second `install()` while the prompt is open joins it, and both run again
 // once the user allows.
-TEST_F(BraveOnDeviceSpeechInstallPromptUnitTest, TwoInstallsShareOnePrompt) {
+TEST_F(CruxOnDeviceSpeechInstallPromptUnitTest, TwoInstallsShareOnePrompt) {
   OpenPage(ResponseType::ACCEPT_ALL);
   base::test::TestFuture<bool> first;
   base::test::TestFuture<bool> second;

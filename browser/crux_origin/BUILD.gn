@@ -1,0 +1,151 @@
+# Copyright (c) 2025 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/ai_chat/core/common/buildflags/buildflags.gni")
+import("//crux/components/crux_news/common/buildflags/buildflags.gni")
+import("//crux/components/crux_rewards/core/buildflags/buildflags.gni")
+import("//crux/components/crux_talk/buildflags/buildflags.gni")
+import("//crux/components/crux_vpn/common/buildflags/buildflags.gni")
+import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
+import("//crux/components/crux_wayback_machine/buildflags/buildflags.gni")
+import("//crux/components/email_aliases/buildflags/buildflags.gni")
+import("//crux/components/ipfs/buildflags/buildflags.gni")
+import("//crux/components/local_ai/buildflags/buildflags.gni")
+import("//crux/components/playlist/core/common/buildflags/buildflags.gni")
+import("//crux/components/psst/buildflags/buildflags.gni")
+import("//crux/components/speedreader/common/buildflags/buildflags.gni")
+import("//crux/components/tor/buildflags/buildflags.gni")
+import("//build/config/features.gni")
+
+source_set("crux_origin") {
+  sources = [
+    "crux_origin_navigation.h",
+    "crux_origin_service_factory.cc",
+    "crux_origin_service_factory.h",
+  ]
+
+  public_deps = [ "//crux/components/crux_origin" ]
+
+  deps = [
+    "//base",
+    "//crux/browser/policy:crux_simple_policy_map",
+    "//crux/browser/skus",
+    "//crux/components/ai_chat/core/common/buildflags",
+    "//crux/components/crux_news/common/buildflags",
+    "//crux/components/crux_policy",
+    "//crux/components/crux_rewards/core",
+    "//crux/components/crux_rewards/core/buildflags",
+    "//crux/components/crux_talk/buildflags",
+    "//crux/components/crux_vpn/common/buildflags",
+    "//crux/components/crux_wallet/common/buildflags",
+    "//crux/components/crux_wayback_machine/buildflags",
+    "//crux/components/constants",
+    "//crux/components/email_aliases/buildflags",
+    "//crux/components/ipfs/buildflags",
+    "//crux/components/local_ai/buildflags",
+    "//crux/components/p3a",
+    "//crux/components/playlist/core/common/buildflags",
+    "//crux/components/psst/buildflags",
+    "//crux/components/speedreader/common/buildflags",
+    "//crux/components/tor/buildflags",
+    "//chrome/browser:browser_process",
+    "//chrome/browser/profiles",
+    "//components/keyed_service/content",
+    "//components/policy/core/browser",
+    "//components/policy/core/common",
+  ]
+
+  if (is_android) {
+    sources += [ "android/crux_origin_service_factory_android.cc" ]
+    deps += [
+      "//crux/browser/crux_origin/android:jni_headers",
+      "//services/network/public/cpp",
+    ]
+  }
+
+  if (enable_ai_chat) {
+    deps += [ "//crux/components/ai_chat/core/common" ]
+  }
+
+  if (enable_crux_news) {
+    deps += [ "//crux/components/crux_news/common" ]
+  }
+
+  if (enable_crux_vpn) {
+    deps += [ "//crux/components/crux_vpn/common" ]
+  }
+
+  if (enable_local_ai) {
+    deps += [ "//crux/components/local_ai/core" ]
+  }
+
+  if (enable_crux_wayback_machine) {
+    deps += [ "//crux/components/crux_wayback_machine" ]
+  }
+
+  if (enable_speedreader) {
+    deps += [ "//crux/components/speedreader" ]
+  }
+
+  if (enable_playlist) {
+    deps += [ "//crux/components/playlist/core/common" ]
+  }
+
+  if (enable_tor) {
+    deps += [ "//crux/components/tor:pref_names" ]
+  }
+
+  if (deprecate_ipfs) {
+    deps += [ "//crux/components/ipfs" ]
+  }
+
+  if (enable_crux_wallet) {
+    deps += [ "//crux/components/crux_wallet/browser:pref_names" ]
+  }
+
+  if (enable_crux_talk) {
+    deps += [ "//crux/components/crux_talk" ]
+  }
+
+  if (enable_email_aliases) {
+    deps += [
+      "//crux/components/email_aliases:pref_names",
+      "//crux/components/email_aliases:service",
+    ]
+  }
+
+  if (enable_psst) {
+    deps += [ "//crux/components/psst/core/browser" ]
+  }
+}
+
+source_set("unit_tests") {
+  testonly = true
+
+  sources = [ "crux_origin_service_factory_unittest.cc" ]
+
+  deps = [
+    ":crux_origin",
+    "//base/test:test_support",
+    "//crux/browser/policy:crux_simple_policy_map",
+    "//crux/browser/ui/crux_origin",
+    "//crux/components/crux_origin",
+    "//crux/components/crux_rewards/core",
+    "//crux/components/crux_rewards/core/buildflags",
+    "//crux/components/constants",
+    "//crux/components/p3a",
+    "//chrome/browser/profiles",
+    "//chrome/test:test_support",
+    "//chrome/test/base:testing_browser_process",
+    "//components/policy:generated",
+    "//components/policy/core/common:test_support",
+    "//content/test:test_support",
+    "//testing/gtest",
+  ]
+
+  if (enable_tor) {
+    deps += [ "//crux/components/tor:pref_names" ]
+  }
+}

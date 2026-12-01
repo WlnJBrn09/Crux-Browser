@@ -3,24 +3,24 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#define BRAVE_SYNC_SCHEDULER_IMPL_HANDLE_FAILURE \
-  HandleBraveConfigurationFailure(model_neutral_state);
+#define CRUX_SYNC_SCHEDULER_IMPL_HANDLE_FAILURE \
+  HandleCruxConfigurationFailure(model_neutral_state);
 
 #include "base/functional/callback_forward.h"
 #include "base/logging.h"
 
 #include <components/sync/engine/sync_scheduler_impl.cc>
 
-#undef BRAVE_SYNC_SCHEDULER_IMPL_HANDLE_FAILURE
+#undef CRUX_SYNC_SCHEDULER_IMPL_HANDLE_FAILURE
 
-#include "brave/components/sync/engine/brave_sync_server_commands.h"
+#include "crux/components/sync/engine/crux_sync_server_commands.h"
 
 #include "base/functional/callback.h"
 #include "components/sync/engine/sync_protocol_error.h"
 
 namespace syncer {
 
-void SyncSchedulerImpl::HandleBraveConfigurationFailure(
+void SyncSchedulerImpl::HandleCruxConfigurationFailure(
     const ModelNeutralState& model_neutral_state) {
   if (model_neutral_state.last_server_error_message ==
       kNigoriFolderNotReadyError) {
@@ -46,7 +46,7 @@ void SyncSchedulerImpl::PermanentlyDeleteAccountImpl(
   DCHECK_CALLED_ON_VALID_SEQUENCE(sequence_checker_);
 
   SyncCycle cycle(cycle_context_, this, signin::AccessTokenInfo());
-  BraveSyncServerCommands::PermanentlyDeleteAccount(&cycle,
+  CruxSyncServerCommands::PermanentlyDeleteAccount(&cycle,
                                                     std::move(callback));
 }
 

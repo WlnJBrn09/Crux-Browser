@@ -1,12 +1,12 @@
 diff --git a/components/sync/service/BUILD.gn b/components/sync/service/BUILD.gn
-index ea7b0dddbe1629d008b3a5d6755b025726985c98..dad27bf1d0f7996bf2f8c2cb9d8f581e012f999b 100644
+index ea7b0dddbe1629d008b3a5d6755b025726985c98..6b8c36f42c58a2121a0fb3a4a37cb89cec67cd3d 100644
 --- a/components/sync/service/BUILD.gn
 +++ b/components/sync/service/BUILD.gn
 @@ -2,6 +2,8 @@
  # Use of this source code is governed by a BSD-style license that can be
  # found in the LICENSE file.
  
-+import("//brave/components/sync/service/sources.gni")
++import("//crux/components/sync/service/sources.gni")
 +
  static_library("service") {
    sources = [
@@ -15,7 +15,7 @@ index ea7b0dddbe1629d008b3a5d6755b025726985c98..dad27bf1d0f7996bf2f8c2cb9d8f581e
      "trusted_vault_synthetic_field_trial.h",
      "type_status_map_for_debugging.h",
    ]
-+  sources += brave_components_sync_driver_sources
++  sources += crux_components_sync_driver_sources
  
    public_deps = [
      "//base",
@@ -23,7 +23,7 @@ index ea7b0dddbe1629d008b3a5d6755b025726985c98..dad27bf1d0f7996bf2f8c2cb9d8f581e
      "//services/network/public/cpp",
      "//ui/base",
    ]
-+  deps += brave_components_sync_driver_deps
++  deps += crux_components_sync_driver_deps
  
    if (is_android) {
      sources += [

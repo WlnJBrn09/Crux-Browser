@@ -4,12 +4,12 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: 'Build a BraveConfigurator instead of a ChromeConfigurator.'
+  - description: 'Build a CruxConfigurator instead of a ChromeConfigurator.'
     regex:
       pattern:
         'return base::MakeRefCounted<ChromeConfigurator>(cmdline, pref_service);'
       replace: |-
-        return base::MakeRefCounted<BraveConfigurator>(
+        return base::MakeRefCounted<CruxConfigurator>(
               cmdline, pref_service,
               g_browser_process->system_network_context_manager()
                   ->GetSharedURLLoaderFactory());

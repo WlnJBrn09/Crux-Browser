@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at https://mozilla.org/MPL/2.0/.
 
-import IBraveTheme from 'brave-ui/theme/theme-interface'
+import ICruxTheme from 'crux-ui/theme/theme-interface'
 
 declare module 'styled-components' {
-  export interface DefaultTheme extends IBraveTheme {}
+  export interface DefaultTheme extends ICruxTheme {}
 }

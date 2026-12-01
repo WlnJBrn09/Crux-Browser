@@ -7,7 +7,7 @@
 
 #define SOURCE_SAFARI_IMPORTED \
   SOURCE_CHROME_IMPORTED:      \
-  case SOURCE_BRAVE_IMPORTED:  \
+  case SOURCE_CRUX_IMPORTED:  \
   case SOURCE_SAFARI_IMPORTED
 
 #include <components/history/core/browser/visit_database.cc>

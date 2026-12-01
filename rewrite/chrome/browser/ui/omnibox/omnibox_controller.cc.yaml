@@ -5,9 +5,9 @@
 
 substitutions:
   - description: |
-      Skip upstream autocomplete when the Brave autocomplete pref is off
+      Skip upstream autocomplete when the Crux autocomplete pref is off
 
-      Brave gates autocomplete on its own `kAutocompleteEnabled` pref. When it
+      Crux gates autocomplete on its own `kAutocompleteEnabled` pref. When it
       is off, keyword mode is cleared and the upstream autocomplete start is
       never performed. `IsAutocompleteEnabled` lives in the chromium_src
       shadow.
@@ -22,7 +22,7 @@ substitutions:
   - description: |
       Disable zero suggest prefetch
 
-      Per the security/privacy team, Brave must not prefetch zero-suggest
+      Per the security/privacy team, Crux must not prefetch zero-suggest
       results, so the upstream body is replaced by a no-op.
     preempt_function_impl:
       function_name: 'OmniboxController::StartZeroSuggestPrefetch'

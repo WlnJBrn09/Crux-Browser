@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_SKUS_RENDERER_SKUS_UTILS_H_
-#define BRAVE_COMPONENTS_SKUS_RENDERER_SKUS_UTILS_H_
+#ifndef CRUX_COMPONENTS_SKUS_RENDERER_SKUS_UTILS_H_
+#define CRUX_COMPONENTS_SKUS_RENDERER_SKUS_UTILS_H_
 
 namespace blink {
 class WebSecurityOrigin;
@@ -19,10 +19,10 @@ namespace skus {
 // `blink::WebString` if you're not in a blink context (tests are fine).
 //
 // For use in a non-renderer context, please see:
-// `//brave/components/skus/common/skus_utils.h`
+// `//crux/components/skus/common/skus_utils.h`
 //
 // See //third_party/blink/renderer/platform/weborigin/security_origin.cc
 bool IsSafeOrigin(const blink::WebSecurityOrigin& origin);
 }  // namespace skus
 
-#endif  // BRAVE_COMPONENTS_SKUS_RENDERER_SKUS_UTILS_H_
+#endif  // CRUX_COMPONENTS_SKUS_RENDERER_SKUS_UTILS_H_

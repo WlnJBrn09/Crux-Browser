@@ -1,6 +1,6 @@
 # Test-quality verification brief
 
-An earlier audit pass over Brave's **{TYPE_NAME}** produced findings of the form
+An earlier audit pass over Crux's **{TYPE_NAME}** produced findings of the form
 "test X would still pass if production behavior Y broke". These findings may
 become public GitHub issues. Your job is to **independently verify each
 finding** and decide whether it is a real problem. Assume the audit made

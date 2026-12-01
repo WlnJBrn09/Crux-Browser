@@ -27,7 +27,7 @@ namespace net {
 class HSTSPartitionHashHelper {
  public:
   static std::string GetPartitionDomain(const SchemefulSite& schemeful_site) {
-    DCHECK(base::FeatureList::IsEnabled(features::kBravePartitionHSTS));
+    DCHECK(base::FeatureList::IsEnabled(features::kCruxPartitionHSTS));
     if (schemeful_site.has_registrable_domain_or_host()) {
       return schemeful_site.registrable_domain_or_host();
     }
@@ -57,7 +57,7 @@ bool IsTopFrameOriginCryptographic(const IsolationInfo& isolation_info) {
 
 TransportSecurityState::HashedHost GetHSTSPartitionHash(
     const NetworkAnonymizationKey& network_anonymization_key) {
-  DCHECK(base::FeatureList::IsEnabled(features::kBravePartitionHSTS));
+  DCHECK(base::FeatureList::IsEnabled(features::kCruxPartitionHSTS));
   // An empty top frame site cannot be used as a partition key, return an empty
   // hash which will be treated as a non-persistable partition.
   if (!network_anonymization_key.GetTopFrameSite().has_value()) {
@@ -86,7 +86,7 @@ TransportSecurityState::HashedHost GetHSTSPartitionHash(
 // that's why we're using it only when parsing new HSTS state.
 std::optional<TransportSecurityState::HashedHost> GetPartitionHashForAddingHSTS(
     const IsolationInfo& isolation_info) {
-  if (!base::FeatureList::IsEnabled(features::kBravePartitionHSTS)) {
+  if (!base::FeatureList::IsEnabled(features::kCruxPartitionHSTS)) {
     return std::nullopt;
   }
 
@@ -107,7 +107,7 @@ std::optional<TransportSecurityState::HashedHost> GetPartitionHashForAddingHSTS(
 // data.
 std::optional<TransportSecurityState::HashedHost> GetPartitionHashForHSTS(
     const NetworkAnonymizationKey& network_anonymization_key) {
-  if (!base::FeatureList::IsEnabled(features::kBravePartitionHSTS)) {
+  if (!base::FeatureList::IsEnabled(features::kCruxPartitionHSTS)) {
     return std::nullopt;
   }
   return GetHSTSPartitionHash(network_anonymization_key);
@@ -119,7 +119,7 @@ std::optional<TransportSecurityState::HashedHost> GetPartitionHashForHSTS(
 // methods will use this.
 std::optional<TransportSecurityState::HashedHost>
 GetHostBoundPartitionHashForHSTS(std::string_view host) {
-  if (!base::FeatureList::IsEnabled(features::kBravePartitionHSTS)) {
+  if (!base::FeatureList::IsEnabled(features::kCruxPartitionHSTS)) {
     return std::nullopt;
   }
   SchemefulSite schemeful_site(
@@ -234,20 +234,20 @@ bool TransportSecurityState::DeleteDynamicDataForHost(std::string_view host) {
   const bool chromium_deleted =
       TransportSecurityState_ChromiumImpl::DeleteDynamicDataForHost(host);
 
-  bool brave_deleted = false;
-  if (base::FeatureList::IsEnabled(features::kBravePartitionHSTS)) {
+  bool crux_deleted = false;
+  if (base::FeatureList::IsEnabled(features::kCruxPartitionHSTS)) {
     const std::vector<uint8_t> canonicalized_host = CanonicalizeHost(host);
     if (!canonicalized_host.empty()) {
       if (enabled_sts_hosts_.DeleteDataInAllPartitions(
               HashHost(canonicalized_host))) {
-        brave_deleted = true;
+        crux_deleted = true;
       }
     }
   }
 
-  if (brave_deleted)
+  if (crux_deleted)
     DirtyNotify();
-  return chromium_deleted || brave_deleted;
+  return chromium_deleted || crux_deleted;
 }
 
 }  // namespace net

@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/skills_metrics.h"
+#include "crux/components/ai_chat/core/browser/skills_metrics.h"
 
 #include <string_view>
 
 #include "base/json/values_util.h"
 #include "base/metrics/histogram_macros.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/p3a_utils/bucket.h"
-#include "brave/components/p3a_utils/feature_usage.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/p3a_utils/bucket.h"
+#include "crux/components/p3a_utils/feature_usage.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/pref_service.h"
 #include "components/prefs/scoped_user_pref_update.h"
@@ -43,30 +43,30 @@ SkillsMetrics::SkillsMetrics(PrefService* local_state,
       local_state_(local_state),
       profile_prefs_(profile_prefs),
       skills_sessions_storage_(local_state,
-                               prefs::kBraveChatP3ASkillsWeeklySessionsStorage),
+                               prefs::kCruxChatP3ASkillsWeeklySessionsStorage),
       skill_explicit_selection_storage_(
           local_state,
-          prefs::kBraveChatP3ASkillsExplicitSelectionStorage),
+          prefs::kCruxChatP3ASkillsExplicitSelectionStorage),
       skills_prompt_count_storage_(
           local_state,
-          prefs::kBraveChatP3ASkillsPromptCountStorage),
+          prefs::kCruxChatP3ASkillsPromptCountStorage),
       session_duration_with_skill_storage_(
           local_state,
-          prefs::kBraveChatP3ASessionDurationWithSkillStorage) {
+          prefs::kCruxChatP3ASessionDurationWithSkillStorage) {
   CHECK(delegate_);
 }
 
 SkillsMetrics::~SkillsMetrics() = default;
 
 void SkillsMetrics::RegisterPrefs(PrefRegistrySimple* registry) {
-  registry->RegisterListPref(prefs::kBraveChatP3ASkillsWeeklySessionsStorage);
+  registry->RegisterListPref(prefs::kCruxChatP3ASkillsWeeklySessionsStorage);
   registry->RegisterListPref(
-      prefs::kBraveChatP3ASkillsExplicitSelectionStorage);
-  registry->RegisterListPref(prefs::kBraveChatP3ASkillsPromptCountStorage);
+      prefs::kCruxChatP3ASkillsExplicitSelectionStorage);
+  registry->RegisterListPref(prefs::kCruxChatP3ASkillsPromptCountStorage);
   registry->RegisterListPref(
-      prefs::kBraveChatP3ASessionDurationWithSkillStorage);
-  registry->RegisterTimePref(prefs::kBraveChatP3ASkillsLastEngagementTime, {});
-  registry->RegisterDictionaryPref(prefs::kBraveChatP3ASkillsUsedStorage);
+      prefs::kCruxChatP3ASessionDurationWithSkillStorage);
+  registry->RegisterTimePref(prefs::kCruxChatP3ASkillsLastEngagementTime, {});
+  registry->RegisterDictionaryPref(prefs::kCruxChatP3ASkillsUsedStorage);
 }
 
 void SkillsMetrics::MaybeRecordNewPrompt(mojom::ConversationTurnPtr& entry,
@@ -104,13 +104,13 @@ void SkillsMetrics::MaybeRecordNewPrompt(mojom::ConversationTurnPtr& entry,
 
   if (!entry->skill->shortcut.empty()) {
     ScopedDictPrefUpdate update(local_state_,
-                                prefs::kBraveChatP3ASkillsUsedStorage);
+                                prefs::kCruxChatP3ASkillsUsedStorage);
     update->Set(entry->skill->shortcut, base::TimeToValue(base::Time::Now()));
   }
 
   clicked_skill_shortcut_ = std::nullopt;
 
-  local_state_->SetTime(prefs::kBraveChatP3ASkillsLastEngagementTime,
+  local_state_->SetTime(prefs::kCruxChatP3ASkillsLastEngagementTime,
                         base::Time::Now());
 
   ReportAllMetrics();
@@ -142,7 +142,7 @@ void SkillsMetrics::ReportAllMetrics() {
   ReportMonthlyPrompts();
   ReportSessionDurationWithSkill();
   p3a_utils::RecordFeatureLastUsageTimeMetric(
-      local_state_, prefs::kBraveChatP3ASkillsLastEngagementTime,
+      local_state_, prefs::kCruxChatP3ASkillsLastEngagementTime,
       kSkillsLastEngagementTimeHistogramName, false);
   ReportSkillsCount();
   ReportSkillsUsed();
@@ -229,7 +229,7 @@ void SkillsMetrics::ReportSessionDurationWithSkill() {
 }
 
 void SkillsMetrics::ReportSkillsCount() {
-  const auto& skills_dict = profile_prefs_->GetDict(prefs::kBraveAIChatSkills);
+  const auto& skills_dict = profile_prefs_->GetDict(prefs::kCruxAIChatSkills);
   int skills_count = skills_dict.size();
 
   if (skills_count == 0) {
@@ -244,7 +244,7 @@ void SkillsMetrics::ReportSkillsUsed() {
   base::Time one_week_ago = base::Time::Now() - base::Days(7);
 
   ScopedDictPrefUpdate update(local_state_,
-                              prefs::kBraveChatP3ASkillsUsedStorage);
+                              prefs::kCruxChatP3ASkillsUsedStorage);
   auto& skills_dict = update.Get();
 
   std::vector<std::string> keys_to_remove;

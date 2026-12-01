@@ -22,7 +22,7 @@ export function AddMediaFromPageButton () {
       <div slot='icon-before'>
         <Icon name='product-playlist-add' />
       </div>
-      <div>{getLocalizedString('bravePlaylistAddMediaFromPage')}</div>
+      <div>{getLocalizedString('cruxPlaylistAddMediaFromPage')}</div>
     </Button>
   )
 }

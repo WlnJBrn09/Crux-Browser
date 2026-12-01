@@ -726,9 +726,9 @@ class FooBubbleController {
 
 // const raw_ref<T> - replaces T& fields (mandatory, cannot be null or reseated)
 // Constructor takes a reference when the caller already holds one
-class BraveBrowserDelegate {
+class CruxBrowserDelegate {
  public:
-  explicit BraveBrowserDelegate(BrowserWindowInterface& window)
+  explicit CruxBrowserDelegate(BrowserWindowInterface& window)
       : window_(window) {}
 
  private:

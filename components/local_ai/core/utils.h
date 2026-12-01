@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_LOCAL_AI_CORE_UTILS_H_
-#define BRAVE_COMPONENTS_LOCAL_AI_CORE_UTILS_H_
+#ifndef CRUX_COMPONENTS_LOCAL_AI_CORE_UTILS_H_
+#define CRUX_COMPONENTS_LOCAL_AI_CORE_UTILS_H_
 
 #include <optional>
 #include <string_view>
@@ -21,7 +21,7 @@ namespace local_ai {
 
 enum class OnDeviceSpeechModel;
 
-// Whether Brave's feature and the Local AI master switch both allow on-device
+// Whether Crux's feature and the Local AI master switch both allow on-device
 // speech recognition. A null `local_state` reads as the switch's default, on.
 bool CanOfferOnDeviceSpeech(const PrefService* local_state);
 
@@ -31,7 +31,7 @@ bool CanOfferOnDeviceSpeech(const PrefService* local_state);
 std::string_view GetOnDeviceSpeechModelEnabledPref(OnDeviceSpeechModel model);
 
 // Whether `model` is to be on disk. True when `CanOfferOnDeviceSpeech` is true,
-// `kBraveOnDeviceSpeechMultilingual` is enabled for the multilingual model, and
+// `kCruxOnDeviceSpeechMultilingual` is enabled for the multilingual model, and
 // the user enabled `model`. A null `local_state` reads as not enabled.
 bool ShouldInstallOnDeviceSpeechModel(const PrefService* local_state,
                                       OnDeviceSpeechModel model);
@@ -44,4 +44,4 @@ std::optional<mojo_base::BigBuffer> ReadFileToBigBuffer(
 
 }  // namespace local_ai
 
-#endif  // BRAVE_COMPONENTS_LOCAL_AI_CORE_UTILS_H_
+#endif  // CRUX_COMPONENTS_LOCAL_AI_CORE_UTILS_H_

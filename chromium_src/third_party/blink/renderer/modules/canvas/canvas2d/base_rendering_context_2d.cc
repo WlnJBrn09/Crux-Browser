@@ -7,32 +7,32 @@
 
 #include "base/compiler_specific.h"
 #include "base/notreached.h"
-#include "brave/third_party/blink/renderer/core/farbling/brave_session_cache.h"
+#include "crux/third_party/blink/renderer/core/farbling/crux_session_cache.h"
 #include "third_party/blink/renderer/platform/graphics/image_data_buffer.h"
 #include "ui/gfx/skia_span_util.h"
 
 // SAFETY: writable_addr() returns a valid pointer to a contiguous buffer
 // of exactly computeByteSize() bytes owned by the SkPixmap.
-#define BRAVE_GET_IMAGE_DATA                                              \
+#define CRUX_GET_IMAGE_DATA                                              \
   if (ExecutionContext* context = ExecutionContext::From(script_state)) { \
     SkPixmap image_data_pixmap = image_data->GetSkPixmap();               \
-    brave::BraveSessionCache::From(*context).PerturbPixels(               \
+    crux::CruxSessionCache::From(*context).PerturbPixels(               \
         gfx::SkPixmapToWritableSpan(image_data_pixmap));                  \
   }
 
-#define BRAVE_BASE_RENDERING_CONTEXT_2D_MEASURE_TEXT      \
-  if (brave::IsStrictFingerprintingEnabled(               \
+#define CRUX_BASE_RENDERING_CONTEXT_2D_MEASURE_TEXT      \
+  if (crux::IsStrictFingerprintingEnabled(               \
           GetTopExecutionContext(),                       \
-          ContentSettingsType::BRAVE_WEBCOMPAT_LANGUAGE)) \
+          ContentSettingsType::CRUX_WEBCOMPAT_LANGUAGE)) \
     return MakeGarbageCollected<ShapedText>();
 
-#define BRAVE_GET_IMAGE_DATA_PARAMS ScriptState *script_state,
+#define CRUX_GET_IMAGE_DATA_PARAMS ScriptState *script_state,
 #define getImageData getImageData_Unused
 #include <third_party/blink/renderer/modules/canvas/canvas2d/base_rendering_context_2d.cc>
 #undef getImageData
-#undef BRAVE_GET_IMAGE_DATA_PARAMS
-#undef BRAVE_GET_IMAGE_DATA
-#undef BRAVE_BASE_RENDERING_CONTEXT_2D_MEASURE_TEXT
+#undef CRUX_GET_IMAGE_DATA_PARAMS
+#undef CRUX_GET_IMAGE_DATA
+#undef CRUX_BASE_RENDERING_CONTEXT_2D_MEASURE_TEXT
 
 namespace blink {
 

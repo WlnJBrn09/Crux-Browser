@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_PERMISSIONS_PERMISSION_EXPIRATIONS_H_
-#define BRAVE_COMPONENTS_PERMISSIONS_PERMISSION_EXPIRATIONS_H_
+#ifndef CRUX_COMPONENTS_PERMISSIONS_PERMISSION_EXPIRATIONS_H_
+#define CRUX_COMPONENTS_PERMISSIONS_PERMISSION_EXPIRATIONS_H_
 
 #include <map>
 #include <string>
@@ -14,8 +14,8 @@
 #include "base/containers/flat_set.h"
 #include "base/functional/callback.h"
 #include "base/memory/raw_ptr.h"
-#include "brave/components/permissions/permission_expiration_key.h"
-#include "brave/components/permissions/permission_origins.h"
+#include "crux/components/permissions/permission_expiration_key.h"
+#include "crux/components/permissions/permission_origins.h"
 #include "components/content_settings/core/common/content_settings.h"
 
 namespace user_prefs {
@@ -88,4 +88,4 @@ class PermissionExpirations {
 
 }  // namespace permissions
 
-#endif  // BRAVE_COMPONENTS_PERMISSIONS_PERMISSION_EXPIRATIONS_H_
+#endif  // CRUX_COMPONENTS_PERMISSIONS_PERMISSION_EXPIRATIONS_H_

@@ -5,17 +5,17 @@
 
 substitutions:
   - description: |
-      Let BraveSpellingOptionsSubMenuObserver access private submenu state
+      Let CruxSpellingOptionsSubMenuObserver access private submenu state
 
       Its `InitMenu()` override reaches into the private `submenu_model_`,
       `proxy_`, and `use_spelling_service_` directly, to drop a trailing
       separator and disable the submenu when it ends up empty.
     add_friend:
       class_name: SpellingOptionsSubMenuObserver
-      friend_type: class BraveSpellingOptionsSubMenuObserver
+      friend_type: class CruxSpellingOptionsSubMenuObserver
 
   - description: |-
       Forward declare the types the substitutions above use
     add_after_includes:
       code: |-
-        class BraveSpellingOptionsSubMenuObserver;
+        class CruxSpellingOptionsSubMenuObserver;

@@ -24,7 +24,7 @@ substitutions:
       class_name: TabDragController
       method_name: StartDraggingTabsSession
 
-  - description: 'Friend BraveTabDragController'
+  - description: 'Friend CruxTabDragController'
     add_friend:
       class_name: TabDragController
-      friend_type: class BraveTabDragController
+      friend_type: class CruxTabDragController

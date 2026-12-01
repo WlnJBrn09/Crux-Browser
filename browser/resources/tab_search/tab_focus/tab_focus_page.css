@@ -7,7 +7,7 @@
  * #type=style-lit
  * #css_wrapper_metadata_end */
 
-#brave-tab-focus {
+#crux-tab-focus {
   display: flex;
   flex-direction: column;
   width: 100%;
@@ -188,7 +188,7 @@
 }
 
 .enable-tab-focus-illustration {
-  background-image: url(/brave/tab_organizer_illustration.svg);
+  background-image: url(/crux/tab_organizer_illustration.svg);
   background-size: cover;
   align-items: stretch;
   height: 174px;

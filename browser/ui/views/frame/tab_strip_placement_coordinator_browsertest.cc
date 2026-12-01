@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/frame/tab_strip_placement_coordinator.h"
+#include "crux/browser/ui/views/frame/tab_strip_placement_coordinator.h"
 
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
-#include "brave/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_container_view.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_container_view.h"
 #include "build/build_config.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/views/frame/browser_view.h"
@@ -19,17 +19,17 @@
 
 class TabStripPlacementCoordinatorBrowserTest : public InProcessBrowserTest {
  protected:
-  BraveBrowserView* brave_browser_view() {
-    return BraveBrowserView::From(
+  CruxBrowserView* crux_browser_view() {
+    return CruxBrowserView::From(
         BrowserView::GetBrowserViewForBrowser(browser()));
   }
 
   TabStripPlacementCoordinator* coordinator() {
-    return brave_browser_view()->tab_strip_placement_coordinator();
+    return crux_browser_view()->tab_strip_placement_coordinator();
   }
 
   views::View* tab_strip_region_view() {
-    return brave_browser_view()->tab_strip_view();
+    return crux_browser_view()->tab_strip_view();
   }
 
   views::View* tab_strip_region_view_parent() {
@@ -38,7 +38,7 @@ class TabStripPlacementCoordinatorBrowserTest : public InProcessBrowserTest {
 
   void SetVerticalTabsEnabled(bool enabled) {
     browser()->GetProfile()->GetPrefs()->SetBoolean(
-        brave_tabs::kVerticalTabsEnabled, enabled);
+        crux_tabs::kVerticalTabsEnabled, enabled);
     RunScheduledLayouts();
   }
 };
@@ -53,7 +53,7 @@ IN_PROC_BROWSER_TEST_F(TabStripPlacementCoordinatorBrowserTest,
   SetVerticalTabsEnabled(true);
   EXPECT_NE(default_parent, tab_strip_region_view_parent());
   EXPECT_TRUE(
-      brave_browser_view()->vertical_tab_strip_container_view()->Contains(
+      crux_browser_view()->vertical_tab_strip_container_view()->Contains(
           tab_strip_region_view()));
 
   SetVerticalTabsEnabled(false);
@@ -66,13 +66,13 @@ IN_PROC_BROWSER_TEST_F(TabStripPlacementCoordinatorBrowserTest,
 IN_PROC_BROWSER_TEST_F(TabStripPlacementCoordinatorBrowserTest,
                        VerticalTabsTeardownDoesNotDangleTabStrip) {
   browser()->GetProfile()->GetPrefs()->SetBoolean(
-      brave_tabs::kVerticalTabsEnabled, true);
+      crux_tabs::kVerticalTabsEnabled, true);
 
   BrowserWindowInterface* second = CreateBrowser(browser()->GetProfile());
   ASSERT_TRUE(second);
 
   auto* second_view =
-      BraveBrowserView::From(BrowserView::GetBrowserViewForBrowser(second));
+      CruxBrowserView::From(BrowserView::GetBrowserViewForBrowser(second));
   ASSERT_TRUE(second_view);
   ASSERT_TRUE(second_view->vertical_tab_strip_container_view()->Contains(
       second_view->tab_strip_view()));

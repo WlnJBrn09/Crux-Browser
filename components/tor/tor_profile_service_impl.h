@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_TOR_TOR_PROFILE_SERVICE_IMPL_H_
-#define BRAVE_COMPONENTS_TOR_TOR_PROFILE_SERVICE_IMPL_H_
+#ifndef CRUX_COMPONENTS_TOR_TOR_PROFILE_SERVICE_IMPL_H_
+#define CRUX_COMPONENTS_TOR_TOR_PROFILE_SERVICE_IMPL_H_
 
 #include <memory>
 #include <optional>
@@ -13,11 +13,11 @@
 #include "base/memory/raw_ptr.h"
 #include "base/memory/scoped_refptr.h"
 #include "base/memory/weak_ptr.h"
-#include "brave/components/tor/brave_tor_client_updater.h"
-#include "brave/components/tor/brave_tor_pluggable_transport_updater.h"
-#include "brave/components/tor/tor_launcher_factory.h"
-#include "brave/components/tor/tor_launcher_observer.h"
-#include "brave/components/tor/tor_profile_service.h"
+#include "crux/components/tor/crux_tor_client_updater.h"
+#include "crux/components/tor/crux_tor_pluggable_transport_updater.h"
+#include "crux/components/tor/tor_launcher_factory.h"
+#include "crux/components/tor/tor_launcher_observer.h"
+#include "crux/components/tor/tor_profile_service.h"
 #include "components/prefs/pref_change_registrar.h"
 #include "net/proxy_resolution/proxy_info.h"
 
@@ -41,16 +41,16 @@ using NewTorCircuitCallback =
 
 class TorProfileServiceImpl
     : public TorProfileService,
-      public BraveTorClientUpdater::Observer,
-      public BraveTorPluggableTransportUpdater::Observer,
+      public CruxTorClientUpdater::Observer,
+      public CruxTorPluggableTransportUpdater::Observer,
       public TorLauncherObserver {
  public:
   TorProfileServiceImpl(
       scoped_refptr<network::SharedURLLoaderFactory> direct_url_loader_factory,
       content::BrowserContext* context,
       PrefService* local_state,
-      BraveTorClientUpdater* tor_client_updater,
-      BraveTorPluggableTransportUpdater* to_pluggable_transport_updater);
+      CruxTorClientUpdater* tor_client_updater,
+      CruxTorPluggableTransportUpdater* to_pluggable_transport_updater);
   TorProfileServiceImpl(const TorProfileServiceImpl&) = delete;
   TorProfileServiceImpl& operator=(const TorProfileServiceImpl&) = delete;
   ~TorProfileServiceImpl() override;
@@ -71,10 +71,10 @@ class TorProfileServiceImpl
  private:
   void LaunchTor();
 
-  // BraveTorClientUpdater::Observer
+  // CruxTorClientUpdater::Observer
   void OnExecutableReady(const base::FilePath& path) override;
 
-  // BraveTorPluggableTransportUpdater::Observer
+  // CruxTorPluggableTransportUpdater::Observer
   void OnPluggableTransportReady(bool success) override;
 
   void OnBridgesConfigChanged();
@@ -84,8 +84,8 @@ class TorProfileServiceImpl
   scoped_refptr<network::SharedURLLoaderFactory> direct_url_loader_factory_;
   raw_ptr<content::BrowserContext> context_ = nullptr;
   raw_ptr<PrefService> local_state_ = nullptr;
-  raw_ptr<BraveTorClientUpdater> tor_client_updater_ = nullptr;
-  raw_ptr<BraveTorPluggableTransportUpdater> tor_pluggable_transport_updater_ =
+  raw_ptr<CruxTorClientUpdater> tor_client_updater_ = nullptr;
+  raw_ptr<CruxTorPluggableTransportUpdater> tor_pluggable_transport_updater_ =
       nullptr;
   raw_ptr<TorLauncherFactory> tor_launcher_factory_ = nullptr;  // Singleton
   raw_ptr<net::ProxyConfigServiceTor, DanglingUntriaged> proxy_config_service_ =
@@ -97,4 +97,4 @@ class TorProfileServiceImpl
 
 }  // namespace tor
 
-#endif  // BRAVE_COMPONENTS_TOR_TOR_PROFILE_SERVICE_IMPL_H_
+#endif  // CRUX_COMPONENTS_TOR_TOR_PROFILE_SERVICE_IMPL_H_

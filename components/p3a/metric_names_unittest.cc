@@ -6,10 +6,10 @@
 #include <string>
 
 #include "base/logging.h"
-#include "brave/components/p3a/metric_names.h"
+#include "crux/components/p3a/metric_names.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
-// npm run test -- brave_unit_tests --filter=P3AMetrics*
+// npm run test -- crux_unit_tests --filter=P3AMetrics*
 
 namespace p3a {
 
@@ -17,11 +17,11 @@ TEST(P3AMetrics, Searchable) {
   // Check that some expected elements made it into the set.
   // This set was chosen as likely to be long-lived; it will need
   // to be updated if any of them are retired.
-  EXPECT_TRUE(kCollectedTypicalHistograms.contains("Brave.Core.IsDefault"));
+  EXPECT_TRUE(kCollectedTypicalHistograms.contains("Crux.Core.IsDefault"));
   EXPECT_TRUE(
-      kCollectedTypicalHistograms.contains("Brave.P3A.SentAnswersCount"));
+      kCollectedTypicalHistograms.contains("Crux.P3A.SentAnswersCount"));
   // Verify set membership testing isn't returning true unconditionally.
-  EXPECT_FALSE(kCollectedTypicalHistograms.contains("Not.A.Brave.Metric"));
+  EXPECT_FALSE(kCollectedTypicalHistograms.contains("Not.A.Crux.Metric"));
   EXPECT_FALSE(kCollectedTypicalHistograms.contains("antimetric"));
 }
 

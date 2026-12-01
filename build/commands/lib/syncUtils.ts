@@ -55,17 +55,17 @@ export function writeGclientConfig(
     ...config.gclientGlobalVars,
   }
 
-  // Add brave-core as a non-managed solution to handle DEPS.
+  // Add crux-core as a non-managed solution to handle DEPS.
   if (!onlyChromium) {
     gclientConfig.solutions.push({
       managed: false,
-      name: 'src/brave',
-      // We do not use gclient to manage brave-core, so this should not
+      name: 'src/crux',
+      // We do not use gclient to manage crux-core, so this should not
       // actually get used.
       url: 'https://github.com/brave/brave-core.git',
     })
 
-    const braveGclientConfig = {
+    const cruxGclientConfig = {
       solutions: [
         {
           managed: false,
@@ -80,8 +80,8 @@ export function writeGclientConfig(
     }
 
     writeGclientConfigFile(
-      braveGclientConfig,
-      path.join(config.braveCoreDir, '.brave_gclient'),
+      cruxGclientConfig,
+      path.join(config.cruxCoreDir, '.crux_gclient'),
       '# Auto-updated on each sync.\n\n',
     )
   }
@@ -92,7 +92,7 @@ export function writeGclientConfig(
     config.gclientFile,
     `# Auto-updated on each sync.
 #
-# Customize via brave/.env:
+# Customize via crux/.env:
 #   - projects_chrome_custom_deps: Override chromium solution's custom_deps
 #       Example: projects_chrome_custom_deps={"src/third_party/some_dep": null}
 #   - projects_chrome_custom_vars: Override chromium solution's custom_vars
@@ -217,7 +217,7 @@ function shouldUpdateChromium(
 
 // Generates the git config that includes the global one plus redirects of
 // upstream fetches to our Gerrit mirrors, then points GIT_CONFIG_GLOBAL at it.
-// Fetches authenticate as BRAVE_USE_GERRIT_MIRRORS_USER. An existing file is
+// Fetches authenticate as CRUX_USE_GERRIT_MIRRORS_USER. An existing file is
 // only regenerated when `update` is set. No-op unless that user is set. The
 // file is inert without GIT_CONFIG_GLOBAL being set.
 function configureGerritMirrors(update: boolean) {
@@ -227,11 +227,11 @@ function configureGerritMirrors(update: boolean) {
 
   const args = [
     path.join(
-      config.braveCoreDir,
+      config.cruxCoreDir,
       'tools',
       'recipes',
       'recipe_modules',
-      'brave_core_checkout',
+      'crux_core_checkout',
       'resources',
       'mirror_git_config.py',
     ),
@@ -288,7 +288,7 @@ export function syncChromium(program: SyncOptions) {
 
   const latestSyncInfoFilePath = path.join(
     config.rootDir,
-    '.brave_latest_successful_sync.json',
+    '.crux_latest_successful_sync.json',
   )
   const latestSyncInfo = util.readJSON(latestSyncInfoFilePath, {})
   const expectedSyncInfo = {
@@ -302,7 +302,7 @@ export function syncChromium(program: SyncOptions) {
   )
   const shouldSyncChromium = chromiumNeedsUpdate || syncWithForce
 
-  // Before any fetch, so both the Chromium and Brave syncs go through the
+  // Before any fetch, so both the Chromium and Crux syncs go through the
   // mirrors when enabled. The mirror list is only refreshed alongside a
   // Chromium update or a forced sync (`init`, `--force`), so no-op syncs stay
   // offline.
@@ -319,12 +319,12 @@ export function syncChromium(program: SyncOptions) {
   }
 
   if (deleteUnusedDeps) {
-    if (util.isGitExclusionExists(config.srcDir, '/brave/')) {
+    if (util.isGitExclusionExists(config.srcDir, '/crux/')) {
       args.push('-D')
     } else if (!isCI) {
       Log.warn(
         '--delete_unused_deps is ignored because sync has not yet added '
-          + 'the exclusion for the src/brave/ directory, likely because sync '
+          + 'the exclusion for the src/crux/ directory, likely because sync '
           + 'has not previously successfully run before.',
       )
     }
@@ -358,8 +358,8 @@ export function syncChromium(program: SyncOptions) {
 
   util.runGclient(args)
   util.modifyGitExclusions(config.srcDir, {
-    remove: ['brave/', 'brave_origin/'],
-    add: ['/brave/'],
+    remove: ['crux/', 'crux_origin/'],
+    add: ['/crux/'],
   })
   util.writeJSON(latestSyncInfoFilePath, expectedSyncInfo)
 
@@ -369,7 +369,7 @@ export function syncChromium(program: SyncOptions) {
 }
 
 export async function checkInternalDepsEndpoint() {
-  if (!config.useBraveHermeticToolchain) {
+  if (!config.useCruxHermeticToolchain) {
     return true
   }
 

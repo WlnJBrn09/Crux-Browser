@@ -7,13 +7,13 @@
 
 namespace blink {
 
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 void HTMLDocumentParser::HTMLDocumentParserConstructed() {
   if (CoreProbeSink::HasAgentsGlobal(CoreProbeSink::kPageGraph)) {
     // Fully disable preloader if a PageGraph session is active.
     preloader_ = nullptr;
   }
 }
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 
 }  // namespace blink

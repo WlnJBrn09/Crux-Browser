@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/brave_sync/network_time_helper.h"
+#include "crux/components/crux_sync/network_time_helper.h"
 
 #include "base/base64.h"
 #include "base/functional/callback_helpers.h"
 #include "base/test/bind.h"
 #include "base/test/gtest_util.h"
-#include "brave/components/brave_sync/brave_sync_prefs.h"
-#include "brave/components/brave_sync/test/test_sync_code.h"
+#include "crux/components/crux_sync/crux_sync_prefs.h"
+#include "crux/components/crux_sync/test/test_sync_code.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/test/base/platform_browser_test.h"
@@ -29,7 +29,7 @@
 //    1. Sync chain is set up
 //    2. Command line has --sync-deferred-startup-timeout-seconds=0
 
-class BraveSyncNetworkTimeHelperBrowserTest : public PlatformBrowserTest {
+class CruxSyncNetworkTimeHelperBrowserTest : public PlatformBrowserTest {
  public:
   void SetUpCommandLine(base::CommandLine* command_line) override {
     PlatformBrowserTest::SetUpCommandLine(command_line);
@@ -42,7 +42,7 @@ class BraveSyncNetworkTimeHelperBrowserTest : public PlatformBrowserTest {
     create_services_subscription_ =
         BrowserContextDependencyManager::GetInstance()
             ->RegisterCreateServicesCallbackForTesting(
-                base::BindRepeating(&BraveSyncNetworkTimeHelperBrowserTest::
+                base::BindRepeating(&CruxSyncNetworkTimeHelperBrowserTest::
                                         OnWillCreateBrowserContextServices,
                                     base::Unretained(this)));
   }
@@ -54,15 +54,15 @@ class BraveSyncNetworkTimeHelperBrowserTest : public PlatformBrowserTest {
     // --sync-deferred-startup-timeout-seconds=0 will cause
     // SyncServiceImpl::Initialize() immediately post
     // SyncServiceImpl::TryStartImpl() and this would crash without
-    // brave-core/pull/27499.
+    // crux-core/pull/27499.
     // OSCryptAsync is already initialized by browser startup before profile
     // creation, so GetInstance fires synchronously here.
     g_browser_process->os_crypt_async()->GetInstance(base::BindLambdaForTesting(
         [context](scoped_refptr<os_crypt_async::Encryptor> e) {
           std::string encrypted_seed;
-          if (e->EncryptString(brave_sync::kValidSyncCode, &encrypted_seed)) {
+          if (e->EncryptString(crux_sync::kValidSyncCode, &encrypted_seed)) {
             static_cast<Profile*>(context)->GetPrefs()->SetString(
-                brave_sync::Prefs::GetSeedPath(),
+                crux_sync::Prefs::GetSeedPath(),
                 base::Base64Encode(encrypted_seed));
           }
         }));
@@ -72,10 +72,10 @@ class BraveSyncNetworkTimeHelperBrowserTest : public PlatformBrowserTest {
   base::CallbackListSubscription create_services_subscription_;
 };
 
-IN_PROC_BROWSER_TEST_F(BraveSyncNetworkTimeHelperBrowserTest, DidntCrash) {
+IN_PROC_BROWSER_TEST_F(CruxSyncNetworkTimeHelperBrowserTest, DidntCrash) {
   // The actual test is the fact we didn't crashed at
-  //    brave_sync::NetworkTimeHelper::GetNetworkTime()
-  //    syncer::BraveSyncAuthManager::RequestAccessToken()
+  //    crux_sync::NetworkTimeHelper::GetNetworkTime()
+  //    syncer::CruxSyncAuthManager::RequestAccessToken()
   //    syncer::SyncAuthManager::ConnectionOpened()
   //    syncer::SyncServiceImpl::TryStartImpl()
   // because NetworkTimeHelper::ui_task_runner_ wasn't set at the time.
@@ -85,10 +85,10 @@ IN_PROC_BROWSER_TEST_F(BraveSyncNetworkTimeHelperBrowserTest, DidntCrash) {
   EXPECT_TRUE(true);
 }
 
-// Deliberately does NOT derive from BraveSyncNetworkTimeHelperBrowserTest: the
+// Deliberately does NOT derive from CruxSyncNetworkTimeHelperBrowserTest: the
 // death test only needs `NetworkTimeHelper`, which is owned by the browser
 // process and is initialized independently of sync, in
-// BraveBrowserProcessImpl::PreMainMessageLoopRun(). Configuring a sync chain
+// CruxBrowserProcessImpl::PreMainMessageLoopRun(). Configuring a sync chain
 // here would start the sync engine, whose
 // `HttpBridge::MakeSynchronousPost()` blocks one `MayBlock()` ThreadPool
 // sequence until a second ThreadPool sequence completes the request. Death
@@ -102,14 +102,14 @@ IN_PROC_BROWSER_TEST_F(BraveSyncNetworkTimeHelperBrowserTest, DidntCrash) {
 // tests already fail external DNS instantly via content::TestHostResolver.
 // See https://github.com/brave/brave-browser/issues/50706 and
 // https://github.com/brave/brave-browser/issues/57184
-using BraveSyncNetworkTimeHelperBrowserDeathTest = PlatformBrowserTest;
+using CruxSyncNetworkTimeHelperBrowserDeathTest = PlatformBrowserTest;
 
-IN_PROC_BROWSER_TEST_F(BraveSyncNetworkTimeHelperBrowserDeathTest,
+IN_PROC_BROWSER_TEST_F(CruxSyncNetworkTimeHelperBrowserDeathTest,
                        CrashNoUiTaskRunner) {
-  brave_sync::NetworkTimeHelper::GetInstance()->SetNetworkTimeTracker(
+  crux_sync::NetworkTimeHelper::GetInstance()->SetNetworkTimeTracker(
       g_browser_process->network_time_tracker(), nullptr);
 
-  EXPECT_DEATH(brave_sync::NetworkTimeHelper::GetInstance()->GetNetworkTime(
+  EXPECT_DEATH(crux_sync::NetworkTimeHelper::GetInstance()->GetNetworkTime(
                    base::DoNothing()),
                "");
 }

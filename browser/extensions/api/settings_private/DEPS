@@ -1,5 +1,5 @@
 include_rules = [
-  "+brave/components/ntp_background_images/common",
-  "+brave/components/traffic_control/buildflags",
-  "+brave/components/traffic_control/core/browser",
+  "+crux/components/ntp_background_images/common",
+  "+crux/components/traffic_control/buildflags",
+  "+crux/components/traffic_control/core/browser",
 ]

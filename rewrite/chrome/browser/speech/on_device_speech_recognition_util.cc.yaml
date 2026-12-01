@@ -9,15 +9,15 @@ blank_macros_for_ast_parsing: true
 
 substitutions:
   - description: |
-      Answer on-device speech availability from Brave's own policy, since Brave
+      Answer on-device speech availability from Crux's own policy, since Crux
       ships its own on-device speech model.
 
-      `GetBraveOnDeviceSpeechRecognitionAvailabilityStatus` is defined in the
+      `GetCruxOnDeviceSpeechRecognitionAvailabilityStatus` is defined in the
       chromium_src override of this source.
     preempt_function_impl:
       function_name: GetOnDeviceSpeechRecognitionAvailabilityStatus
       code: |-
-        return GetBraveOnDeviceSpeechRecognitionAvailabilityStatus(context, language, quality);
+        return GetCruxOnDeviceSpeechRecognitionAvailabilityStatus(context, language, quality);
 
   - description: |
       Answer the same way, so the two Web Speech entry points agree.
@@ -29,5 +29,5 @@ substitutions:
       function_name: GetOnDeviceSpeechRecognitionAvailabilityStatusAsync
       code: |-
         std::move(callback).Run(
-            GetBraveOnDeviceSpeechRecognitionAvailabilityStatus(context, language, quality));
+            GetCruxOnDeviceSpeechRecognitionAvailabilityStatus(context, language, quality));
         return;

@@ -1,0 +1,43 @@
+# Copyright (c) 2025 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+# This file contains strict overrides for gn values in Chromium which we always
+# override in Crux builds.
+
+# Please provide a reason if you are adding new overrides to this file.
+
+disable_fieldtrial_testing_config = true
+root_extra_deps = [ "//crux" ]
+
+# Chromium_src overrides do not work with precompiled headers.
+enable_precompiled_headers = false
+
+enable_pseudolocales = false
+
+# Our copy of signature_generator.py doesn't support --ignore_missing_cert:
+ignore_missing_widevine_signing_cert = false
+
+# Crux doesn't report activity via //components/activity_reporter. The value
+# upstream is currently gated on is_chrome_branded, but if that ever changes
+# we want to make sure no reporting to the Google endpoint can happen.
+report_activity = false
+
+# Crux Browser: enforce debloated feature set in GN args so builds cannot
+# silently re-enable crypto, ads, AI, VPN, news, talk, Tor, or telemetry.
+enable_ai_chat = false
+enable_local_ai = false
+enable_crux_ads = false
+enable_crux_education = false
+enable_crux_news = false
+enable_crux_rewards = false
+enable_crux_stats_updater = false
+enable_crux_talk = false
+enable_crux_vpn_v1 = false
+enable_crux_vpn_v2 = false
+enable_crux_wallet = false
+enable_tor = false
+enable_web_discovery = false
+enable_web_discovery_native = false
+deprecate_ipfs = true

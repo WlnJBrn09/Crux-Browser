@@ -8,12 +8,12 @@
 #include <vector>
 
 #include "base/values.h"
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_OAI_PARSING_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_OAI_PARSING_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_OAI_PARSING_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_OAI_PARSING_H_
 
 namespace ai_chat {
 
@@ -40,7 +40,7 @@ std::vector<mojom::ConversationEntryEventPtr> ExtractWebSourceEvents(
     const std::vector<mojom::ContentBlockPtr>& content_blocks);
 
 // Parse a JSON dict into ContentBlock based on its "type" field.
-// Supports "text" and "brave-chat.webSources" types.
+// Supports "text" and "crux-chat.webSources" types.
 // Returns nullopt if type is unsupported or parsing fails.
 std::optional<mojom::ContentBlockPtr> ParseContentBlockFromDict(
     const base::DictValue& dict);
@@ -70,4 +70,4 @@ std::optional<EngineConsumer::GenerationResultData> ParseOAICompletionResponse(
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_OAI_PARSING_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_OAI_PARSING_H_

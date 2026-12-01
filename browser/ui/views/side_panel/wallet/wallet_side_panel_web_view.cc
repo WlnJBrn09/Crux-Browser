@@ -3,18 +3,18 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/side_panel/wallet/wallet_side_panel_web_view.h"
+#include "crux/browser/ui/views/side_panel/wallet/wallet_side_panel_web_view.h"
 
 #include <utility>
 
 #include "base/check.h"
 #include "base/functional/callback.h"
-#include "brave/browser/ui/views/side_panel/wallet/wallet_side_panel_contents_wrapper.h"
-#include "brave/browser/ui/webui/brave_wallet/wallet_panel/wallet_panel_ui.h"
-#include "brave/components/brave_wallet/common/web_ui_constants.h"
+#include "crux/browser/ui/views/side_panel/wallet/wallet_side_panel_contents_wrapper.h"
+#include "crux/browser/ui/webui/crux_wallet/wallet_panel/wallet_panel_ui.h"
+#include "crux/components/crux_wallet/common/web_ui_constants.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/side_panel/side_panel_entry_scope.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/tabs/public/tab_interface.h"
 #include "ui/base/metadata/metadata_impl_macros.h"
 #include "url/gurl.h"
@@ -29,7 +29,7 @@ std::unique_ptr<views::View> WalletSidePanelWebView::CreateView(
   CHECK(profile);
 
   auto contents_wrapper = std::make_unique<WalletSidePanelContentsWrapper>(
-      GURL(kBraveUIWalletSidePanelURL), profile, IDS_SIDEBAR_WALLET_ITEM_TITLE,
+      GURL(kCruxUIWalletSidePanelURL), profile, IDS_SIDEBAR_WALLET_ITEM_TITLE,
       /*esc_closes_ui=*/false);
   contents_wrapper->GetWebUIController()->SetTabWebContents(
       scope.GetTabInterface().GetContents());

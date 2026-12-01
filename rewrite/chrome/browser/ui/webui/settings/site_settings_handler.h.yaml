@@ -9,7 +9,7 @@ substitutions:
       class_name: SiteSettingsHandler
       method_name: RemoveNonModelData
 
-  - description: 'Friend BraveSiteSettingsHandler'
+  - description: 'Friend CruxSiteSettingsHandler'
     add_friend:
       class_name: SiteSettingsHandler
-      friend_type: class BraveSiteSettingsHandler
+      friend_type: class CruxSiteSettingsHandler

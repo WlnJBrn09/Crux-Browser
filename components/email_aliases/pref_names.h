@@ -3,36 +3,36 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_EMAIL_ALIASES_PREF_NAMES_H_
-#define BRAVE_COMPONENTS_EMAIL_ALIASES_PREF_NAMES_H_
+#ifndef CRUX_COMPONENTS_EMAIL_ALIASES_PREF_NAMES_H_
+#define CRUX_COMPONENTS_EMAIL_ALIASES_PREF_NAMES_H_
 
 namespace email_aliases::prefs {
 
-inline constexpr char kEmailAliasesEnabled[] = "brave.email_aliases.enabled";
+inline constexpr char kEmailAliasesEnabled[] = "crux.email_aliases.enabled";
 
 // Preference key for storing the aliases notes.
-inline constexpr char kEmailAliasesNotes[] = "brave.email_aliases.notes";
+inline constexpr char kEmailAliasesNotes[] = "crux.email_aliases.notes";
 
 // Set to true once the user has at least one alias.
-inline constexpr char kAliasesPresent[] = "brave.email_aliases.aliases_present";
+inline constexpr char kAliasesPresent[] = "crux.email_aliases.aliases_present";
 
 // Weekly storage list for clipboard copy count metric.
 inline constexpr char kClipboardCopyCountStorage[] =
-    "brave.email_aliases.clipboard_copy_count_storage";
+    "crux.email_aliases.clipboard_copy_count_storage";
 
 // Set to true once the settings page access method metric has been recorded.
 inline constexpr char kSettingsPageMethodReported[] =
-    "brave.email_aliases.settings_page_method_reported";
+    "crux.email_aliases.settings_page_method_reported";
 
-inline constexpr char kPromoShown[] = "brave.email_aliases.promo_shown";
+inline constexpr char kPromoShown[] = "crux.email_aliases.promo_shown";
 
 // Whether to suggest email aliases in autofill.
 inline constexpr char kEmailAliasesNewAliasAutofillSuggestionEnabled[] =
-    "brave.email_aliases.new_alias_autofill_suggestion_enabled";
+    "crux.email_aliases.new_alias_autofill_suggestion_enabled";
 
 // List of alias email addresses cached from the last successful refresh.
-inline constexpr char kCachedAliases[] = "brave.email_aliases.cached_aliases";
+inline constexpr char kCachedAliases[] = "crux.email_aliases.cached_aliases";
 
 }  // namespace email_aliases::prefs
 
-#endif  // BRAVE_COMPONENTS_EMAIL_ALIASES_PREF_NAMES_H_
+#endif  // CRUX_COMPONENTS_EMAIL_ALIASES_PREF_NAMES_H_

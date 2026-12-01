@@ -5,20 +5,20 @@
 
 #include "chrome/browser/themes/theme_service_factory.h"
 
-#include "brave/browser/themes/buildflags/buildflags.h"
+#include "crux/browser/themes/buildflags/buildflags.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_THEME_SERVICE)
-#include "brave/browser/themes/brave_theme_service.h"
+#if BUILDFLAG(ENABLE_CRUX_THEME_SERVICE)
+#include "crux/browser/themes/crux_theme_service.h"
 
-#define BRAVE_THEMESERVICEFACTORY_BUILDSERVICEINSTANCEFOR \
-  using ThemeService = BraveThemeService;
+#define CRUX_THEMESERVICEFACTORY_BUILDSERVICEINSTANCEFOR \
+  using ThemeService = CruxThemeService;
 #else
-// On Linux ThemeServiceAuraLinux derives from BraveThemeService instead.
-// On Android BraveThemeService isn't built at all, see
-// brave/browser/themes/sources.gni.
-#define BRAVE_THEMESERVICEFACTORY_BUILDSERVICEINSTANCEFOR
+// On Linux ThemeServiceAuraLinux derives from CruxThemeService instead.
+// On Android CruxThemeService isn't built at all, see
+// crux/browser/themes/sources.gni.
+#define CRUX_THEMESERVICEFACTORY_BUILDSERVICEINSTANCEFOR
 #endif
 
 #include <chrome/browser/themes/theme_service_factory.cc>
 
-#undef BRAVE_THEMESERVICEFACTORY_BUILDSERVICEINSTANCEFOR
+#undef CRUX_THEMESERVICEFACTORY_BUILDSERVICEINSTANCEFOR

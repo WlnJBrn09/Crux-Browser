@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/sidebar/browser/sidebar_service.h"
+#include "crux/components/sidebar/browser/sidebar_service.h"
 
 #include <algorithm>
 #include <iterator>
@@ -19,45 +19,45 @@
 #include "base/notreached.h"
 #include "base/strings/utf_string_conversions.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/brave_news/common/buildflags/buildflags.h"
-#include "brave/components/brave_talk/buildflags/buildflags.h"
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
-#include "brave/components/constants/webui_url_constants.h"
-#include "brave/components/playlist/core/common/buildflags/buildflags.h"
-#include "brave/components/sidebar/browser/constants.h"
-#include "brave/components/sidebar/browser/pref_names.h"
-#include "brave/components/sidebar/browser/sidebar_item.h"
-#include "components/grit/brave_components_strings.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/crux_news/common/buildflags/buildflags.h"
+#include "crux/components/crux_talk/buildflags/buildflags.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
+#include "crux/components/constants/webui_url_constants.h"
+#include "crux/components/playlist/core/common/buildflags/buildflags.h"
+#include "crux/components/sidebar/browser/constants.h"
+#include "crux/components/sidebar/browser/pref_names.h"
+#include "crux/components/sidebar/browser/sidebar_item.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/pref_service.h"
 #include "components/prefs/scoped_user_pref_update.h"
 #include "ui/base/l10n/l10n_util.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-#include "brave/components/brave_talk/pref_names.h"
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+#include "crux/components/crux_talk/pref_names.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-#include "brave/components/brave_wallet/browser/brave_wallet_utils.h"
-#include "brave/components/brave_wallet/browser/pref_names.h"
-#include "brave/components/brave_wallet/common/features.h"
-#include "brave/components/brave_wallet/common/web_ui_constants.h"
-#endif  // BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+#include "crux/components/crux_wallet/browser/crux_wallet_utils.h"
+#include "crux/components/crux_wallet/browser/pref_names.h"
+#include "crux/components/crux_wallet/common/features.h"
+#include "crux/components/crux_wallet/common/web_ui_constants.h"
+#endif  // BUILDFLAG(ENABLE_CRUX_WALLET)
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
 #endif  // BUILDFLAG(ENABLE_AI_CHAT)
 
 #if BUILDFLAG(ENABLE_PLAYLIST)
-#include "brave/components/playlist/core/browser/utils.h"
-#include "brave/components/playlist/core/common/pref_names.h"
+#include "crux/components/playlist/core/browser/utils.h"
+#include "crux/components/playlist/core/common/pref_names.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-#include "brave/components/brave_news/common/features.h"
-#include "brave/components/brave_news/common/pref_names.h"
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+#include "crux/components/crux_news/common/features.h"
+#include "crux/components/crux_news/common/pref_names.h"
 #endif
 
 namespace sidebar {
@@ -69,14 +69,14 @@ SidebarItem::BuiltInItemType GetBuiltInItemTypeForLegacyURL(
   // A previous version of prefs used the URL even for built-in items, and not
   // the |SidebarItem::BuiltInItemType|. Therefore, this list should not
   // need to be updated.
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
+#if BUILDFLAG(ENABLE_CRUX_TALK)
   if (url == "https://together.brave.com/" ||
       url == "https://talk.brave.com/") {
-    return SidebarItem::BuiltInItemType::kBraveTalk;
+    return SidebarItem::BuiltInItemType::kCruxTalk;
   }
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
   if (url == "chrome://wallet/") {
     return SidebarItem::BuiltInItemType::kWallet;
   }
@@ -143,27 +143,27 @@ SidebarService::SidebarService(
                           base::Unretained(this)));
 
   // Watch for pref changes that affect built-in item visibility.
-#if BUILDFLAG(ENABLE_AI_CHAT) || BUILDFLAG(ENABLE_BRAVE_TALK) ||    \
-    BUILDFLAG(ENABLE_BRAVE_WALLET) || BUILDFLAG(ENABLE_PLAYLIST) || \
-    BUILDFLAG(ENABLE_BRAVE_NEWS)
+#if BUILDFLAG(ENABLE_AI_CHAT) || BUILDFLAG(ENABLE_CRUX_TALK) ||    \
+    BUILDFLAG(ENABLE_CRUX_WALLET) || BUILDFLAG(ENABLE_PLAYLIST) || \
+    BUILDFLAG(ENABLE_CRUX_NEWS)
   auto cb = base::BindRepeating(&SidebarService::OnBuiltInItemPolicyChanged,
                                 base::Unretained(this));
 #endif
 #if BUILDFLAG(ENABLE_AI_CHAT)
   pref_change_registrar_.Add(ai_chat::prefs::kEnabledByPolicy, cb);
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-  pref_change_registrar_.Add(brave_talk::prefs::kDisabledByPolicy, cb);
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+  pref_change_registrar_.Add(crux_talk::prefs::kDisabledByPolicy, cb);
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-  pref_change_registrar_.Add(brave_wallet::kBraveWalletDisabledByPolicy, cb);
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+  pref_change_registrar_.Add(crux_wallet::kCruxWalletDisabledByPolicy, cb);
 #endif
 #if BUILDFLAG(ENABLE_PLAYLIST)
   pref_change_registrar_.Add(playlist::kPlaylistEnabledPref, cb);
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-  // Show/hide the Brave News item as the user opts in or out.
-  pref_change_registrar_.Add(brave_news::prefs::kBraveNewsOptedIn, cb);
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+  // Show/hide the Crux News item as the user opts in or out.
+  pref_change_registrar_.Add(crux_news::prefs::kCruxNewsOptedIn, cb);
 #endif
 }
 
@@ -199,11 +199,11 @@ void SidebarService::MigratePrefSidebarBuiltInItemsToHidden() {
   }
   // Only include items that were known prior to this migration
   std::vector<SidebarItem> built_in_items_to_hide;
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
+#if BUILDFLAG(ENABLE_CRUX_TALK)
   built_in_items_to_hide.push_back(
-      GetBuiltInItemForType(SidebarItem::BuiltInItemType::kBraveTalk));
+      GetBuiltInItemForType(SidebarItem::BuiltInItemType::kCruxTalk));
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
   built_in_items_to_hide.push_back(
       GetBuiltInItemForType(SidebarItem::BuiltInItemType::kWallet));
 #endif
@@ -516,8 +516,8 @@ std::optional<SidebarItem> SidebarService::GetDefaultPanelItem() const {
 #if BUILDFLAG(ENABLE_AI_CHAT)
       SidebarItem::BuiltInItemType::kChatUI,
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-      SidebarItem::BuiltInItemType::kBraveNews,
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+      SidebarItem::BuiltInItemType::kCruxNews,
 #endif
       SidebarItem::BuiltInItemType::kReadingList,
       SidebarItem::BuiltInItemType::kBookmarks,
@@ -673,37 +673,37 @@ std::vector<SidebarItem> SidebarService::GetDefaultSidebarItems() const {
 SidebarItem SidebarService::GetBuiltInItemForType(
     SidebarItem::BuiltInItemType type) const {
   switch (type) {
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-    case SidebarItem::BuiltInItemType::kBraveTalk:
-      if (!prefs_->GetBoolean(brave_talk::prefs::kDisabledByPolicy)) {
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+    case SidebarItem::BuiltInItemType::kCruxTalk:
+      if (!prefs_->GetBoolean(crux_talk::prefs::kDisabledByPolicy)) {
         return SidebarItem::CreateBuiltInItem(
-            SidebarItem::BuiltInItemType::kBraveTalk,
-            l10n_util::GetStringUTF16(IDS_SIDEBAR_BRAVE_TALK_ITEM_TITLE),
-            SidebarItem::PanelType::kWebPanel, GURL(kBraveTalkURL));
+            SidebarItem::BuiltInItemType::kCruxTalk,
+            l10n_util::GetStringUTF16(IDS_SIDEBAR_CRUX_TALK_ITEM_TITLE),
+            SidebarItem::PanelType::kWebPanel, GURL(kCruxTalkURL));
       }
       return SidebarItem();
-#endif  // BUILDFLAG(ENABLE_BRAVE_TALK)
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#endif  // BUILDFLAG(ENABLE_CRUX_TALK)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
     case SidebarItem::BuiltInItemType::kWallet: {
-      if (brave_wallet::IsAllowed(prefs_)) {
+      if (crux_wallet::IsAllowed(prefs_)) {
         if (base::FeatureList::IsEnabled(
-                brave_wallet::features::kBraveWalletSidePanel)) {
+                crux_wallet::features::kCruxWalletSidePanel)) {
           // Keep the wallet page URL so IsURLAlreadyAddedToSidebar() /
-          // HiddenDefaultSidebarItemsContains() match brave://wallet and the
+          // HiddenDefaultSidebarItemsContains() match crux://wallet and the
           // + bubble does not offer a duplicate web-type shortcut.
           return SidebarItem::CreateBuiltInItem(
               SidebarItem::BuiltInItemType::kWallet,
               l10n_util::GetStringUTF16(IDS_SIDEBAR_WALLET_ITEM_TITLE),
-              SidebarItem::PanelType::kSidePanel, GURL(kBraveUIWalletPageURL));
+              SidebarItem::PanelType::kSidePanel, GURL(kCruxUIWalletPageURL));
         }
         return SidebarItem::CreateBuiltInItem(
             SidebarItem::BuiltInItemType::kWallet,
             l10n_util::GetStringUTF16(IDS_SIDEBAR_WALLET_ITEM_TITLE),
-            SidebarItem::PanelType::kNone, GURL(kBraveUIWalletPageURL));
+            SidebarItem::PanelType::kNone, GURL(kCruxUIWalletPageURL));
       }
       return SidebarItem();
     }
-#endif  // BUILDFLAG(ENABLE_BRAVE_WALLET)
+#endif  // BUILDFLAG(ENABLE_CRUX_WALLET)
     case SidebarItem::BuiltInItemType::kBookmarks:
       return SidebarItem::CreateBuiltInItem(
           SidebarItem::BuiltInItemType::kBookmarks,
@@ -712,7 +712,7 @@ SidebarItem SidebarService::GetBuiltInItemForType(
     case SidebarItem::BuiltInItemType::kReadingList:
       return SidebarItem::CreateBuiltInItem(
           SidebarItem::BuiltInItemType::kReadingList,
-          // TODO(petemill): Have these items created under brave/browser
+          // TODO(petemill): Have these items created under crux/browser
           // so that we can access common strings, like IDS_READ_LATER_TITLE.
           l10n_util::GetStringUTF16(IDS_SIDEBAR_READING_LIST_ITEM_TITLE),
           SidebarItem::PanelType::kSidePanel);
@@ -751,21 +751,21 @@ SidebarItem SidebarService::GetBuiltInItemForType(
       return SidebarItem();
     }
 #endif  // BUILDFLAG(ENABLE_AI_CHAT)
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-    case SidebarItem::BuiltInItemType::kBraveNews: {
-      // Only offer the Brave News item once the user has opted in, mirroring
-      // the toolbar Brave News button which is also gated on this pref.
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+    case SidebarItem::BuiltInItemType::kCruxNews: {
+      // Only offer the Crux News item once the user has opted in, mirroring
+      // the toolbar Crux News button which is also gated on this pref.
       if (base::FeatureList::IsEnabled(
-              brave_news::features::kBraveNewsSidebar) &&
-          prefs_->GetBoolean(brave_news::prefs::kBraveNewsOptedIn)) {
+              crux_news::features::kCruxNewsSidebar) &&
+          prefs_->GetBoolean(crux_news::prefs::kCruxNewsOptedIn)) {
         return SidebarItem::CreateBuiltInItem(
-            SidebarItem::BuiltInItemType::kBraveNews,
-            l10n_util::GetStringUTF16(IDS_BRAVE_NEWS_TITLE),
-            SidebarItem::PanelType::kSidePanel, GURL(kBraveNewsURL));
+            SidebarItem::BuiltInItemType::kCruxNews,
+            l10n_util::GetStringUTF16(IDS_CRUX_NEWS_TITLE),
+            SidebarItem::PanelType::kSidePanel, GURL(kCruxNewsURL));
       }
       return SidebarItem();
     }
-#endif  // BUILDFLAG(ENABLE_BRAVE_NEWS)
+#endif  // BUILDFLAG(ENABLE_CRUX_NEWS)
     case SidebarItem::BuiltInItemType::kNone:
       break;
   }

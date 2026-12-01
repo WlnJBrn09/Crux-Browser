@@ -9,16 +9,16 @@
 
 namespace content {
 
-void SharedWorkerHost::GetBraveShieldsSettings(
+void SharedWorkerHost::GetCruxShieldsSettings(
     const GURL& url,
-    base::OnceCallback<void(brave_shields::mojom::ShieldsSettingsPtr)>
+    base::OnceCallback<void(crux_shields::mojom::ShieldsSettingsPtr)>
         callback) {
   const StoragePartitionConfig* storage_partition_config = nullptr;
   if (StoragePartitionImpl* storage_partition = GetStoragePartitionImpl()) {
     storage_partition_config = &storage_partition->GetConfig();
   }
   std::move(callback).Run(
-      GetContentClient()->browser()->WorkerGetBraveShieldSettings(
+      GetContentClient()->browser()->WorkerGetCruxShieldSettings(
           url, GetProcessHost()->GetBrowserContext(),
           storage_partition_config));
 }

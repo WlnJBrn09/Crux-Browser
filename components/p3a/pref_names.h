@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_P3A_PREF_NAMES_H_
-#define BRAVE_COMPONENTS_P3A_PREF_NAMES_H_
+#ifndef CRUX_COMPONENTS_P3A_PREF_NAMES_H_
+#define CRUX_COMPONENTS_P3A_PREF_NAMES_H_
 
 namespace p3a {
 
-inline constexpr char kP3AEnabled[] = "brave.p3a.enabled";
+inline constexpr char kP3AEnabled[] = "crux.p3a.enabled";
 inline constexpr char kP3ANoticeAcknowledged[] =
-    "brave.p3a.notice_acknowledged";
+    "crux.p3a.notice_acknowledged";
 inline constexpr char kActivationDatesDictPref[] = "p3a.activation_dates";
 
 // Metric log store preference names
@@ -44,9 +44,9 @@ inline constexpr char kCustomAttributesDictPref[] = "p3a.custom_attributes";
 inline constexpr char kDynamicMetricsDictPref[] = "p3a.dynamic_metrics";
 
 // Star randomness meta preference names
-inline constexpr char kApprovedCertFPPrefName[] = "brave.p3a.approved_cert_fp";
+inline constexpr char kApprovedCertFPPrefName[] = "crux.p3a.approved_cert_fp";
 inline constexpr char kRandomnessMetaDictPrefName[] =
-    "brave.p3a.randomness_meta";
+    "crux.p3a.randomness_meta";
 
 // Constellation log store preference names
 inline constexpr char kTypicalConstellationLogsPrefName[] =
@@ -58,4 +58,4 @@ inline constexpr char kExpressV2ConstellationLogsPrefName[] =
 
 }  // namespace p3a
 
-#endif  // BRAVE_COMPONENTS_P3A_PREF_NAMES_H_
+#endif  // CRUX_COMPONENTS_P3A_PREF_NAMES_H_

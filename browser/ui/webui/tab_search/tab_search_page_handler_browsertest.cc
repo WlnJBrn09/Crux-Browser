@@ -23,16 +23,16 @@
 #include "base/test/run_until.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/test/test_future.h"
-#include "brave/browser/ai_chat/ai_chat_service_factory.h"
-#include "brave/browser/ai_chat/tab_tracker_service_factory.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_service.h"
-#include "brave/components/ai_chat/core/browser/engine/mock_engine_consumer.h"
-#include "brave/components/ai_chat/core/browser/tab_tracker_service.h"
-#include "brave/components/ai_chat/core/browser/types.h"
-#include "brave/components/ai_chat/core/common/mojom/tab_tracker.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/constants/brave_paths.h"
-#include "brave/components/local_ai/buildflags/buildflags.h"
+#include "crux/browser/ai_chat/ai_chat_service_factory.h"
+#include "crux/browser/ai_chat/tab_tracker_service_factory.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_service.h"
+#include "crux/components/ai_chat/core/browser/engine/mock_engine_consumer.h"
+#include "crux/components/ai_chat/core/browser/tab_tracker_service.h"
+#include "crux/components/ai_chat/core/browser/types.h"
+#include "crux/components/ai_chat/core/common/mojom/tab_tracker.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/constants/crux_paths.h"
+#include "crux/components/local_ai/buildflags/buildflags.h"
 #include "chrome/browser/history/history_service_factory.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_commands.h"
@@ -45,7 +45,7 @@
 #include "chrome/common/webui_url_constants.h"
 #include "chrome/test/base/in_process_browser_test.h"
 #include "chrome/test/base/ui_test_utils.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/history/core/browser/history_service.h"
 #include "components/history/core/browser/history_types.h"
 #include "components/keyed_service/core/service_access_type.h"
@@ -66,9 +66,9 @@
 #include "url/origin.h"
 
 #if BUILDFLAG(ENABLE_LOCAL_AI)
-#include "brave/components/history_embeddings/core/history_embeddings_features.h"
-#include "brave/components/history_embeddings/test/fake_history_embeddings_search.h"
-#include "brave/components/local_ai/core/pref_names.h"
+#include "crux/components/history_embeddings/core/history_embeddings_features.h"
+#include "crux/components/history_embeddings/test/fake_history_embeddings_search.h"
+#include "crux/components/local_ai/core/pref_names.h"
 #endif  // BUILDFLAG(ENABLE_LOCAL_AI)
 
 namespace {
@@ -140,7 +140,7 @@ class TabSearchPageHandlerBrowserTest : public InProcessBrowserTest {
     InProcessBrowserTest::SetUpOnMainThread();
 
     base::FilePath test_data_dir =
-        base::PathService::CheckedGet(brave::DIR_TEST_DATA);
+        base::PathService::CheckedGet(crux::DIR_TEST_DATA);
     mock_cert_verifier_.mock_cert_verifier()->set_default_result(net::OK);
     https_server_.ServeFilesFromDirectory(test_data_dir);
     host_resolver()->AddRule("*", "127.0.0.1");
@@ -469,9 +469,9 @@ using TabSearchPageHandlerSearchTabsByContentBrowserTest =
 
 IN_PROC_BROWSER_TEST_F(TabSearchPageHandlerSearchTabsByContentBrowserTest,
                        SearchTabsByContent) {
-  // `IsHistoryEmbeddingsEnabledForProfile` also requires the Brave-owned pref.
+  // `IsHistoryEmbeddingsEnabledForProfile` also requires the Crux-owned pref.
   profile1()->GetPrefs()->SetBoolean(
-      local_ai::prefs::kBraveHistoryEmbeddingsEnabled, true);
+      local_ai::prefs::kCruxHistoryEmbeddingsEnabled, true);
 
   AppendTabWithTitle(browser(),
                      https_server()->GetURL("foo.com", "/empty.html"),
@@ -553,11 +553,11 @@ using TabSearchPageHandlerTabPassagesBrowserTest =
 
 IN_PROC_BROWSER_TEST_F(TabSearchPageHandlerTabPassagesBrowserTest,
                        GetSuggestedTopicsSendsPassages) {
-  // `IsHistoryEmbeddingsEnabledForProfile` also requires the Brave-owned pref.
+  // `IsHistoryEmbeddingsEnabledForProfile` also requires the Crux-owned pref.
   profile1()->GetPrefs()->SetBoolean(
-      local_ai::prefs::kBraveHistoryEmbeddingsEnabled, true);
+      local_ai::prefs::kCruxHistoryEmbeddingsEnabled, true);
   profile1()->GetPrefs()->SetBoolean(
-      ai_chat::prefs::kBraveAIChatTabOrganizationSendPageContent, true);
+      ai_chat::prefs::kCruxAIChatTabOrganizationSendPageContent, true);
 
   AppendTabWithTitle(browser(),
                      https_server()->GetURL("foo.com", "/empty.html"),
@@ -606,9 +606,9 @@ IN_PROC_BROWSER_TEST_F(TabSearchPageHandlerTabPassagesBrowserTest,
                        NoPassagesWithoutSendPageContentPref) {
   // History embeddings on, but the page-content opt-in left at its default.
   ASSERT_FALSE(profile1()->GetPrefs()->GetBoolean(
-      ai_chat::prefs::kBraveAIChatTabOrganizationSendPageContent));
+      ai_chat::prefs::kCruxAIChatTabOrganizationSendPageContent));
   profile1()->GetPrefs()->SetBoolean(
-      local_ai::prefs::kBraveHistoryEmbeddingsEnabled, true);
+      local_ai::prefs::kCruxHistoryEmbeddingsEnabled, true);
 
   AppendTabWithTitle(browser(),
                      https_server()->GetURL("foo.com", "/empty.html"),
@@ -643,9 +643,9 @@ IN_PROC_BROWSER_TEST_F(TabSearchPageHandlerTabPassagesBrowserTest,
 IN_PROC_BROWSER_TEST_F(TabSearchPageHandlerTabPassagesBrowserTest,
                        NoPassagesWhenConsentWithdrawnMidRead) {
   profile1()->GetPrefs()->SetBoolean(
-      local_ai::prefs::kBraveHistoryEmbeddingsEnabled, true);
+      local_ai::prefs::kCruxHistoryEmbeddingsEnabled, true);
   profile1()->GetPrefs()->SetBoolean(
-      ai_chat::prefs::kBraveAIChatTabOrganizationSendPageContent, true);
+      ai_chat::prefs::kCruxAIChatTabOrganizationSendPageContent, true);
 
   AppendTabWithTitle(browser(),
                      https_server()->GetURL("foo.com", "/empty.html"),
@@ -658,7 +658,7 @@ IN_PROC_BROWSER_TEST_F(TabSearchPageHandlerTabPassagesBrowserTest,
         fetched = true;
         // The user turns the opt-in off while the read is outstanding.
         profile1()->GetPrefs()->SetBoolean(
-            ai_chat::prefs::kBraveAIChatTabOrganizationSendPageContent, false);
+            ai_chat::prefs::kCruxAIChatTabOrganizationSendPageContent, false);
         std::move(callback).Run(
             std::vector<std::vector<std::string>>(urls.size(), {kPassage}));
       }));
@@ -683,9 +683,9 @@ IN_PROC_BROWSER_TEST_F(TabSearchPageHandlerTabPassagesBrowserTest,
   // The opt-in on its own isn't enough: without the index there is nothing
   // on-device to read, so the passage path must stay shut.
   profile1()->GetPrefs()->SetBoolean(
-      ai_chat::prefs::kBraveAIChatTabOrganizationSendPageContent, true);
+      ai_chat::prefs::kCruxAIChatTabOrganizationSendPageContent, true);
   profile1()->GetPrefs()->SetBoolean(
-      local_ai::prefs::kBraveHistoryEmbeddingsEnabled, false);
+      local_ai::prefs::kCruxHistoryEmbeddingsEnabled, false);
 
   AppendTabWithTitle(browser(),
                      https_server()->GetURL("foo.com", "/empty.html"),

@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import { injectStyle } from '//resources/brave/lit_overriding.js'
+import { injectStyle } from '//resources/crux/lit_overriding.js'
 import { css } from '//resources/lit/v3_0/lit.rollup.js'
 
 import { SiteListEntryElement } from '../site_settings/site_list_entry.js'
@@ -23,7 +23,7 @@ injectStyle(SiteListEntryElement, css`
   }
 `)
 
-enum BraveCookieTypes {
+enum CruxCookieTypes {
   SHIELDS_DOWN = 'shields down',
   SHIELDS_SETTINGS = 'shields settings',
   GOOGLE_SIGN_IN = 'google sign-in'
@@ -31,7 +31,7 @@ enum BraveCookieTypes {
 
 SiteListEntryElement.prototype.shouldDisableReset_ = function(
     this: SiteListEntryElement) {
-  return this.model.braveCookieType !== undefined
+  return this.model.cruxCookieType !== undefined
 }
 
 SiteListEntryElement.prototype.onResetSiteMouseenter_ = function(
@@ -39,13 +39,13 @@ SiteListEntryElement.prototype.onResetSiteMouseenter_ = function(
   const button = this.shadowRoot.querySelector('#resetSite')
 
   if (
-    this.model.braveCookieType === BraveCookieTypes.SHIELDS_SETTINGS ||
-    this.model.braveCookieType === BraveCookieTypes.SHIELDS_DOWN
+    this.model.cruxCookieType === CruxCookieTypes.SHIELDS_SETTINGS ||
+    this.model.cruxCookieType === CruxCookieTypes.SHIELDS_DOWN
   ) {
     const text = this.i18n('cookieControlledByShieldsTooltip')
     this.fire('show-tooltip', { target: button, text })
   } else if (
-    this.model.braveCookieType === BraveCookieTypes.GOOGLE_SIGN_IN
+    this.model.cruxCookieType === CruxCookieTypes.GOOGLE_SIGN_IN
   ) {
     const text = this.i18n('cookieControlledByGoogleSigninTooltip')
     this.fire('show-tooltip', { target: button, text })

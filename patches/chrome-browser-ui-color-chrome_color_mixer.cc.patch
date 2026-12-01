@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/color/chrome_color_mixer.cc b/chrome/browser/ui/color/chrome_color_mixer.cc
-index 709e3cee53f274ef3fb22f0a8a1b6737b0e0713a..0d35c96a5497623d84e7a369893caed7cae20a8e 100644
+index 709e3cee53f274ef3fb22f0a8a1b6737b0e0713a..e6aae25b75832f3fa6665f6566b0234120374fc3 100644
 --- a/chrome/browser/ui/color/chrome_color_mixer.cc
 +++ b/chrome/browser/ui/color/chrome_color_mixer.cc
 @@ -204,6 +204,7 @@ TabGroupColorParams CreateColorParams(
@@ -15,5 +15,5 @@ index 709e3cee53f274ef3fb22f0a8a1b6737b0e0713a..0d35c96a5497623d84e7a369893caed7
    mixer[ui::kColorFrameActive] = {SK_ColorDKGRAY};
    mixer[ui::kColorFrameInactive] = {SK_ColorGRAY};
 +  }();
-+  AddBraveColorMixer(provider, key);
++  AddCruxColorMixer(provider, key);
  }

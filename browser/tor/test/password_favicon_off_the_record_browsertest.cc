@@ -12,7 +12,7 @@
 #include "base/functional/bind.h"
 #include "base/test/gmock_callback_support.h"
 #include "base/test/test_future.h"
-#include "brave/browser/tor/tor_profile_manager.h"
+#include "crux/browser/tor/tor_profile_manager.h"
 #include "chrome/browser/image_fetcher/image_fetcher_service_factory.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/profiles/profile_key.h"

@@ -22,15 +22,15 @@ ContentBrowserClient::GetEphemeralStorageToken(
   return std::nullopt;
 }
 
-brave_shields::mojom::ShieldsSettingsPtr
-ContentBrowserClient::WorkerGetBraveShieldSettings(
+crux_shields::mojom::ShieldsSettingsPtr
+ContentBrowserClient::WorkerGetCruxShieldSettings(
     const GURL& url,
     BrowserContext* browser_context,
     const StoragePartitionConfig* storage_partition_config) {
-  // BraveContentBrowserClient should implement this. It's possible this is
+  // CruxContentBrowserClient should implement this. It's possible this is
   // reached somehow, add dumps to see if it's true.
   base::debug::DumpWithoutCrashing();
-  return brave_shields::mojom::ShieldsSettingsPtr();
+  return crux_shields::mojom::ShieldsSettingsPtr();
 }
 
 void ContentBrowserClient::CreateWebSocketWithFrameId(
@@ -45,7 +45,7 @@ void ContentBrowserClient::CreateWebSocketWithFrameId(
     int /*process_id*/,
     const url::Origin& /*initiator_origin*/) {
   // The frameless SharedWorker/ServiceWorker context (crbug.com/40195467) is
-  // only consumed by the Brave override; the default path ignores it and
+  // only consumed by the Crux override; the default path ignores it and
   // forwards to the regular CreateWebSocket.
   CreateWebSocket(frame, std::move(factory), url, site_for_cookies, user_agent,
                   std::move(handshake_client), std::move(options));

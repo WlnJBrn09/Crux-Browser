@@ -7,10 +7,10 @@
 
 #include "testing/gtest/include/gtest/gtest.h"
 
-namespace brave {
+namespace crux {
 
 TEST(SidePanelEntryTest, DefaultContentWidthIs400) {
   EXPECT_EQ(400, SidePanelEntry::kSidePanelDefaultContentWidth);
 }
 
-}  // namespace brave
+}  // namespace crux

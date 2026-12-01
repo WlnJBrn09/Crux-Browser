@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/webui/ai_chat/ai_chat_ui.h"
+#include "crux/browser/ui/webui/ai_chat/ai_chat_ui.h"
 
 #include <algorithm>
 #include <memory>
@@ -12,34 +12,34 @@
 #include "base/check.h"
 #include "base/check_op.h"
 #include "base/feature_list.h"
-#include "brave/browser/ai_chat/ai_chat_service_factory.h"
-#include "brave/browser/ai_chat/tab_tracker_service_factory.h"
-#include "brave/browser/ui/side_panel/ai_chat/ai_chat_full_page_link_observer.h"
-#include "brave/browser/ui/side_panel/ai_chat/ai_chat_side_panel_utils.h"
-#include "brave/browser/ui/webui/ai_chat/ai_chat_ui_page_handler.h"
-#include "brave/browser/ui/webui/brave_webui_source.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_service.h"
-#include "brave/components/ai_chat/core/browser/bookmarks_page_handler.h"
-#include "brave/components/ai_chat/core/browser/constants.h"
-#include "brave/components/ai_chat/core/browser/tab_tracker_service.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/ai_chat/core/common/constants.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/ai_chat/resources/grit/ai_chat_ui_generated_map.h"
-#include "brave/components/constants/webui_url_constants.h"
-#include "brave/components/version_info/version_info.h"
+#include "crux/browser/ai_chat/ai_chat_service_factory.h"
+#include "crux/browser/ai_chat/tab_tracker_service_factory.h"
+#include "crux/browser/ui/side_panel/ai_chat/ai_chat_full_page_link_observer.h"
+#include "crux/browser/ui/side_panel/ai_chat/ai_chat_side_panel_utils.h"
+#include "crux/browser/ui/webui/ai_chat/ai_chat_ui_page_handler.h"
+#include "crux/browser/ui/webui/crux_webui_source.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_service.h"
+#include "crux/components/ai_chat/core/browser/bookmarks_page_handler.h"
+#include "crux/components/ai_chat/core/browser/constants.h"
+#include "crux/components/ai_chat/core/browser/tab_tracker_service.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/constants.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/resources/grit/ai_chat_ui_generated_map.h"
+#include "crux/components/constants/webui_url_constants.h"
+#include "crux/components/version_info/version_info.h"
 #include "chrome/browser/bookmarks/bookmark_model_factory.h"
 #include "chrome/browser/history/history_service_factory.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/webui/favicon_source.h"
 #include "chrome/browser/ui/webui/theme_source.h"
 #include "components/favicon_base/favicon_url_parser.h"
-#include "components/grit/brave_components_resources.h"
-#include "components/grit/brave_components_webui_strings.h"
+#include "components/grit/crux_components_resources.h"
+#include "components/grit/crux_components_webui_strings.h"
 #include "components/prefs/pref_service.h"
 #include "components/user_prefs/user_prefs.h"
 #include "content/public/browser/web_contents.h"
@@ -110,9 +110,9 @@ AIChatUI::AIChatUI(content::WebUI* web_ui)
   source->AddBoolean(
       "isAIChatExportJSONEnabled",
       base::FeatureList::IsEnabled(ai_chat::features::kAIChatExportJSON));
-  // Brave client version, used to tag serialized conversations for sharing.
-  source->AddString("braveVersion",
-                    version_info::GetBraveVersionWithoutChromiumMajorVersion());
+  // Crux client version, used to tag serialized conversations for sharing.
+  source->AddString("cruxVersion",
+                    version_info::GetCruxVersionWithoutChromiumMajorVersion());
   source->AddBoolean(
       "isWorkspaceToolsEnabled",
       base::FeatureList::IsEnabled(ai_chat::features::kAIChatWorkspaceTools));

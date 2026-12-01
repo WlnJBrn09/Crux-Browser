@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/misc_metrics/doh_metrics.h"
+#include "crux/browser/misc_metrics/doh_metrics.h"
 
 #include <algorithm>
 #include <string>
@@ -11,8 +11,8 @@
 
 #include "base/functional/callback_helpers.h"
 #include "base/metrics/histogram_macros.h"
-#include "brave/components/misc_metrics/pref_names.h"
-#include "brave/components/p3a_utils/bucket.h"
+#include "crux/components/misc_metrics/pref_names.h"
+#include "crux/components/p3a_utils/bucket.h"
 #include "chrome/common/pref_names.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/pref_service.h"
@@ -22,8 +22,8 @@
 namespace misc_metrics {
 
 using net::DohFallbackEndpointType;
-using net::features::kBraveFallbackDoHProvider;
-using net::features::kBraveFallbackDoHProviderEndpoint;
+using net::features::kCruxFallbackDoHProvider;
+using net::features::kCruxFallbackDoHProviderEndpoint;
 
 namespace {
 
@@ -37,8 +37,8 @@ constexpr base::TimeDelta kAutoSecureReportInterval = base::Seconds(20);
 const char* GetAutoSecureRequestsHistogramName() {
   std::string histogram_name = kAutoSecureRequestsHistogramName;
 
-  if (base::FeatureList::IsEnabled(net::features::kBraveFallbackDoHProvider)) {
-    auto endpoint_type = kBraveFallbackDoHProviderEndpoint.Get();
+  if (base::FeatureList::IsEnabled(net::features::kCruxFallbackDoHProvider)) {
+    auto endpoint_type = kCruxFallbackDoHProviderEndpoint.Get();
 
     switch (endpoint_type) {
       case DohFallbackEndpointType::kQuad9:
@@ -78,9 +78,9 @@ std::vector<const char*> GetDisabledAutoSecureRequestsHistogramNames() {
 
 DohMetrics::DohMetrics(PrefService* local_state) : local_state_(local_state) {
   int current_fallback_int = static_cast<int>(DohFallbackEndpointType::kNone);
-  if (base::FeatureList::IsEnabled(net::features::kBraveFallbackDoHProvider)) {
+  if (base::FeatureList::IsEnabled(net::features::kCruxFallbackDoHProvider)) {
     current_fallback_int =
-        static_cast<int>(kBraveFallbackDoHProviderEndpoint.Get());
+        static_cast<int>(kCruxFallbackDoHProviderEndpoint.Get());
   }
   int last_fallback_int = local_state->GetInteger(kMiscMetricsLastDohFallback);
   if (current_fallback_int != last_fallback_int) {

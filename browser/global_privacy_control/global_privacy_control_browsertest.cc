@@ -8,8 +8,8 @@
 #include "base/feature_list.h"
 #include "base/path_service.h"
 #include "base/thread_annotations.h"
-#include "brave/components/constants/brave_paths.h"
-#include "brave/components/constants/network_constants.h"
+#include "crux/components/constants/crux_paths.h"
+#include "crux/components/constants/network_constants.h"
 #include "chrome/test/base/chrome_test_utils.h"
 #include "chrome/test/base/platform_browser_test.h"
 #include "components/policy/core/browser/browser_policy_connector.h"
@@ -25,7 +25,7 @@
 #include "net/test/embedded_test_server/http_request.h"
 #include "third_party/blink/public/common/features.h"
 
-using blink::features::kBraveGlobalPrivacyControl;
+using blink::features::kCruxGlobalPrivacyControl;
 
 enum class GPCHeaderResult {
   kOk,
@@ -65,7 +65,7 @@ class GlobalPrivacyControlBrowserTest : public PlatformBrowserTest {
                             base::Unretained(this)));
 
     base::FilePath test_data_dir =
-        base::PathService::CheckedGet(brave::DIR_TEST_DATA);
+        base::PathService::CheckedGet(crux::DIR_TEST_DATA);
     https_server_.ServeFilesFromDirectory(test_data_dir);
 
     ASSERT_TRUE(https_server_.Start());
@@ -134,7 +134,7 @@ IN_PROC_BROWSER_TEST_F(GlobalPrivacyControlBrowserTest, IncludesSecGPCHeader) {
 }
 
 // The Global Privacy Control spec also defines the
-// `navigator.globalPrivacyControl` JS property, which is read-only. In Brave
+// `navigator.globalPrivacyControl` JS property, which is read-only. In Crux
 // it will always return `true`.
 IN_PROC_BROWSER_TEST_F(GlobalPrivacyControlBrowserTest,
                        NavigatorGlobalPrivacyAPI) {
@@ -152,7 +152,7 @@ IN_PROC_BROWSER_TEST_F(GlobalPrivacyControlBrowserTest,
 }
 
 // The Global Privacy Control spec also defines the
-// `navigator.globalPrivacyControl` JS property, which is read-only. In Brave
+// `navigator.globalPrivacyControl` JS property, which is read-only. In Crux
 // it will always return `true`.
 IN_PROC_BROWSER_TEST_F(GlobalPrivacyControlBrowserTest,
                        ServiceWorkerGPCAvailable) {
@@ -177,7 +177,7 @@ class GlobalPrivacyControlFlagDisabledTest
     : public GlobalPrivacyControlBrowserTest {
  public:
   GlobalPrivacyControlFlagDisabledTest() {
-    feature_list_.InitAndDisableFeature(kBraveGlobalPrivacyControl);
+    feature_list_.InitAndDisableFeature(kCruxGlobalPrivacyControl);
   }
 
  private:
@@ -216,7 +216,7 @@ class GlobalPrivacyControlPolicyTest : public GlobalPrivacyControlBrowserTest {
 
   void SetGlobalPrivacyControlPolicy(bool enabled) {
     policy::PolicyMap policies;
-    policies.Set(policy::key::kBraveGlobalPrivacyControlEnabled,
+    policies.Set(policy::key::kCruxGlobalPrivacyControlEnabled,
                  policy::POLICY_LEVEL_MANDATORY, policy::POLICY_SCOPE_USER,
                  policy::POLICY_SOURCE_PLATFORM, base::Value(enabled), nullptr);
     provider_.UpdateChromePolicy(policies);

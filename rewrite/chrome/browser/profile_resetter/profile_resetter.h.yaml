@@ -9,7 +9,7 @@ substitutions:
       class_name: ProfileResetter
       method_name: ResetDefaultSearchEngine
 
-  - description: 'Friend BraveProfileResetter'
+  - description: 'Friend CruxProfileResetter'
     add_friend:
       class_name: ProfileResetter
-      friend_type: class BraveProfileResetter
+      friend_type: class CruxProfileResetter

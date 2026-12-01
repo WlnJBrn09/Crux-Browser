@@ -16,7 +16,7 @@ void TabStripCollection::AddTabRecursive(
     bool new_pinned_state,
     TabInterface* opener) {
   // Default implementation just calls the base class method without opener.
-  // This method will be overriden in BraveTabStripCollection and use opener
+  // This method will be overriden in CruxTabStripCollection and use opener
   // for tree tab mod
   AddTabRecursive(std::move(tab), index, new_group_id, new_pinned_state);
 }

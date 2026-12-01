@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_SPEEDREADER_SPEEDREADER_SERVICE_H_
-#define BRAVE_COMPONENTS_SPEEDREADER_SPEEDREADER_SERVICE_H_
+#ifndef CRUX_COMPONENTS_SPEEDREADER_SPEEDREADER_SERVICE_H_
+#define CRUX_COMPONENTS_SPEEDREADER_SPEEDREADER_SERVICE_H_
 
 #include <string>
 
 #include "base/memory/raw_ptr.h"
 #include "base/observer_list.h"
-#include "brave/components/speedreader/common/speedreader_toolbar.mojom.h"
-#include "brave/components/speedreader/speedreader_metrics.h"
+#include "crux/components/speedreader/common/speedreader_toolbar.mojom.h"
+#include "crux/components/speedreader/speedreader_metrics.h"
 #include "components/content_settings/core/common/content_settings.h"
 #include "components/keyed_service/core/keyed_service.h"
 
@@ -116,4 +116,4 @@ class SpeedreaderService : public KeyedService {
 
 }  // namespace speedreader
 
-#endif  // BRAVE_COMPONENTS_SPEEDREADER_SPEEDREADER_SERVICE_H_
+#endif  // CRUX_COMPONENTS_SPEEDREADER_SPEEDREADER_SERVICE_H_

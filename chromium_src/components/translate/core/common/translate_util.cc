@@ -5,7 +5,7 @@
 
 #include "components/translate/core/common/translate_util.h"
 
-#include "brave/components/translate/core/common/brave_translate_constants.h"
+#include "crux/components/translate/core/common/crux_translate_constants.h"
 
 #define GetTranslateSecurityOrigin GetTranslateSecurityOrigin_Chromium
 #define IsTFLiteLanguageDetectionEnabled \
@@ -19,7 +19,7 @@ namespace translate {
 // Redirect native translate requests to the translate.brave.com (expect the
 // script request).
 GURL GetTranslateSecurityOrigin() {
-  std::string security_origin(kBraveTranslateOrigin);
+  std::string security_origin(kCruxTranslateOrigin);
   base::CommandLine* command_line = base::CommandLine::ForCurrentProcess();
   if (command_line->HasSwitch(switches::kTranslateSecurityOrigin)) {
     security_origin =
@@ -29,7 +29,7 @@ GURL GetTranslateSecurityOrigin() {
 }
 
 bool IsTFLiteLanguageDetectionEnabled() {
-  // This feature is always disabled in Brave.
+  // This feature is always disabled in Crux.
   return false;
 }
 

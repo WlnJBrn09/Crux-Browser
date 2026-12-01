@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/image_metadata_stripper/file_upload_controller.h"
+#include "crux/browser/image_metadata_stripper/file_upload_controller.h"
 
 #include <memory>
 #include <optional>
@@ -20,8 +20,8 @@
 #include "base/test/task_environment.h"
 #include "base/test/test_future.h"
 #include "base/threading/thread_restrictions.h"
-#include "brave/components/image_metadata_stripper/common/features.h"
-#include "brave/components/image_metadata_stripper/common/stripping_client.h"
+#include "crux/components/image_metadata_stripper/common/features.h"
+#include "crux/components/image_metadata_stripper/common/stripping_client.h"
 #include "chrome/common/chrome_paths.h"
 #include "components/tabs/public/mock_tab_interface.h"
 #include "content/public/browser/web_contents.h"
@@ -137,7 +137,7 @@ class FileUploadControllerPrimaryPageChangedTest
     ASSERT_TRUE(source_dir_.CreateUniqueTempDir());
 
     // The harness WebContents already has a primary page. Navigating here goes
-    // through Brave's WebUI factory, which requires a Profile.
+    // through Crux's WebUI factory, which requires a Profile.
     ON_CALL(tab_, GetContents()).WillByDefault(testing::Return(web_contents()));
     ON_CALL(tab_, RegisterWillDiscardContents(testing::_))
         .WillByDefault([](tabs::TabInterface::WillDiscardContentsCallback) {
@@ -156,7 +156,7 @@ class FileUploadControllerPrimaryPageChangedTest
   base::FilePath CreateSelectableFbmdImage() {
     const base::FilePath test_image =
         base::PathService::CheckedGet(base::DIR_SRC_TEST_DATA_ROOT)
-            .AppendASCII("brave/test/data/image_metadata_stripper")
+            .AppendASCII("crux/test/data/image_metadata_stripper")
             .AppendASCII("fbmd_test_image.jpg");
     const base::FilePath selected =
         source_dir_.GetPath().AppendASCII("fbmd_test_image.jpg");

@@ -3,7 +3,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/local_ai/buildflags/buildflags.gni")
+import("//crux/components/local_ai/buildflags/buildflags.gni")
 import("//mojo/public/tools/bindings/mojom.gni")
 
 assert(enable_local_ai)
@@ -14,7 +14,7 @@ mojom("mojo_bindings") {
   public_deps = [ "//url/mojom:url_mojom_gurl" ]
 }
 
-# The brave://history semantic search handler.
+# The crux://history semantic search handler.
 source_set("history_embeddings") {
   sources = [
     "history_embeddings_handler.cc",
@@ -24,16 +24,16 @@ source_set("history_embeddings") {
   public_deps = [
     ":mojo_bindings",
     "//base",
-    "//brave/components/history_embeddings/core",
+    "//crux/components/history_embeddings/core",
     "//content/public/browser",
     "//mojo/public/cpp/bindings",
   ]
 
   deps = [
     "//base:i18n",
-    "//brave/app:brave_generated_resources_grit",
-    "//brave/browser/history_embeddings:service",
-    "//brave/components/history_embeddings/content",
+    "//crux/app:crux_generated_resources_grit",
+    "//crux/browser/history_embeddings:service",
+    "//crux/components/history_embeddings/content",
     "//chrome/browser/profiles:profile",
     "//chrome/browser/ui/webui/history",
     "//components/history_clusters/core",

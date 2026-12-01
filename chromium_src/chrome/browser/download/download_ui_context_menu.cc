@@ -52,7 +52,7 @@ void MaybeAddCopyDownloadLinkMenuItem(DownloadUIModel& download,
   }
 }
 
-void InsertBraveSpecificCommandsToModel(
+void InsertCruxSpecificCommandsToModel(
     const base::WeakPtr<DownloadUIModel>& download,
     ui::SimpleMenuModel* model) {
   if (!download) {
@@ -67,7 +67,7 @@ void InsertBraveSpecificCommandsToModel(
 
 #define RecordCommandsEnabled RecordCommandsEnabled_Unused
 
-// Add switch-case handling for Brave-specific commands.
+// Add switch-case handling for Crux-specific commands.
 // These cases are not used by the DownloadUIContextMenu, so just fall
 // through.
 #define EDIT_WITH_MEDIA_APP                 \
@@ -86,6 +86,6 @@ void InsertBraveSpecificCommandsToModel(
 
 ui::SimpleMenuModel* DownloadUiContextMenu::GetMenuModel() {
   auto* model = GetMenuModel_Chromium();
-  InsertBraveSpecificCommandsToModel(download_, model);
+  InsertCruxSpecificCommandsToModel(download_, model);
   return model;
 }

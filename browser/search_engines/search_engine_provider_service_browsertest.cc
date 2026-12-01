@@ -9,17 +9,17 @@
 #include "base/check.h"
 #include "base/path_service.h"
 #include "base/test/run_until.h"
-#include "brave/browser/profile_resetter/brave_profile_resetter.h"
-#include "brave/browser/profiles/brave_profile_manager.h"
-#include "brave/browser/profiles/profile_util.h"
-#include "brave/browser/search_engines/pref_names.h"
-#include "brave/browser/search_engines/search_engine_provider_service_factory.h"
-#include "brave/browser/search_engines/search_engine_provider_util.h"
-#include "brave/browser/ui/browser_commands.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/l10n/common/test/scoped_default_locale.h"
-#include "brave/components/search_engines/brave_prepopulated_engines.h"
-#include "brave/components/tor/buildflags/buildflags.h"
+#include "crux/browser/profile_resetter/crux_profile_resetter.h"
+#include "crux/browser/profiles/crux_profile_manager.h"
+#include "crux/browser/profiles/profile_util.h"
+#include "crux/browser/search_engines/pref_names.h"
+#include "crux/browser/search_engines/search_engine_provider_service_factory.h"
+#include "crux/browser/search_engines/search_engine_provider_util.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/l10n/common/test/scoped_default_locale.h"
+#include "crux/components/search_engines/crux_prepopulated_engines.h"
+#include "crux/components/tor/buildflags/buildflags.h"
 #include "build/build_config.h"
 #include "chrome/browser/profile_resetter/brandcoded_default_settings.h"
 #include "chrome/browser/profile_resetter/profile_resetter_test_base.h"
@@ -56,7 +56,7 @@
 #endif
 
 #if BUILDFLAG(ENABLE_TOR)
-#include "brave/browser/tor/tor_profile_manager.h"
+#include "crux/browser/tor/tor_profile_manager.h"
 #endif
 
 using SearchEngineProviderServiceTest = InProcessBrowserTest;
@@ -81,14 +81,14 @@ TemplateURLData CreateTestSearchEngine() {
   return result;
 }
 
-std::string GetBraveSearchProviderSyncGUID(Profile* profile) {
+std::string GetCruxSearchProviderSyncGUID(Profile* profile) {
   CHECK(profile);
   auto data = TemplateURLPrepopulateData::GetPrepopulatedEngine(
       *profile->GetPrefs(),
       regional_capabilities::RegionalCapabilitiesServiceFactory::GetForProfile(
           profile)
           ->GetRegionalPrepopulatedEngines(),
-      TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE);
+      TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX);
   DCHECK(data);
   return data->sync_guid;
 }
@@ -110,7 +110,7 @@ IN_PROC_BROWSER_TEST_F(SearchEngineProviderServiceTest,
   auto* service = TemplateURLServiceFactory::GetForProfile(profile);
   EXPECT_TRUE(VerifyTemplateURLServiceLoad(service));
 
-  EXPECT_EQ(GetBraveSearchProviderSyncGUID(profile),
+  EXPECT_EQ(GetCruxSearchProviderSyncGUID(profile),
             profile->GetPrefs()->GetString(
                 prefs::kSyncedDefaultPrivateSearchProviderGUID));
 }
@@ -160,9 +160,9 @@ IN_PROC_BROWSER_TEST_F(SearchEngineProviderServiceTest,
       service->GetDefaultSearchProvider()->prepopulate_id();
   const int initial_private_provider_id =
       incognito_service->GetDefaultSearchProvider()->prepopulate_id();
-  // Check Brave Search is default provider for private window.
+  // Check Crux Search is default provider for private window.
   EXPECT_EQ(static_cast<int>(
-                TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE),
+                TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX),
             initial_private_provider_id);
 
   // Check changing normal provider doesn't affect private provider.
@@ -188,7 +188,7 @@ IN_PROC_BROWSER_TEST_F(SearchEngineProviderServiceTest,
             incognito_service->GetDefaultSearchProvider()->prepopulate_id());
 
   // Reset and check initial one is set.
-  BraveProfileResetter resetter(profile);
+  CruxProfileResetter resetter(profile);
   std::unique_ptr<BrandcodedDefaultSettings> master_settings(
       new BrandcodedDefaultSettings);
   ProfileResetterMockObject mock_object;
@@ -204,7 +204,7 @@ IN_PROC_BROWSER_TEST_F(SearchEngineProviderServiceTest,
   // properly.
   profile->GetPrefs()->SetString(prefs::kSyncedDefaultPrivateSearchProviderGUID,
                                  "invalid_id");
-  EXPECT_EQ(GetBraveSearchProviderSyncGUID(profile),
+  EXPECT_EQ(GetCruxSearchProviderSyncGUID(profile),
             profile->GetPrefs()->GetString(
                 prefs::kSyncedDefaultPrivateSearchProviderGUID));
   EXPECT_EQ(initial_private_provider_id,
@@ -224,7 +224,7 @@ IN_PROC_BROWSER_TEST_F(SearchEngineProviderServiceTest,
   }));
 
   const int default_provider_id =
-      TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE_TOR;
+      TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX_TOR;
   auto* tor_service = TemplateURLServiceFactory::GetForProfile(tor_profile);
   EXPECT_EQ(tor_service->GetDefaultSearchProvider()->prepopulate_id(),
             default_provider_id);
@@ -248,7 +248,7 @@ class SearchSuggestionsEnabledTest : public InProcessBrowserTest,
   bool IsNewUser() const { return std::get<1>(GetParam()); }
   bool IsSearchSuggestionsEnabled() const { return std::get<2>(GetParam()); }
 
-  const brave_l10n::test::ScopedDefaultLocale default_locale;
+  const crux_l10n::test::ScopedDefaultLocale default_locale;
 };
 
 IN_PROC_BROWSER_TEST_P(SearchSuggestionsEnabledTest,
@@ -256,12 +256,12 @@ IN_PROC_BROWSER_TEST_P(SearchSuggestionsEnabledTest,
   auto* prefs = browser()->GetProfile()->GetPrefs();
   auto* service =
       TemplateURLServiceFactory::GetForProfile(browser()->GetProfile());
-  auto brave_search_data = TemplateURLDataFromPrepopulatedEngine(
-      TemplateURLPrepopulateData::brave_search);
-  TemplateURL brave_template_url(*brave_search_data);
+  auto crux_search_data = TemplateURLDataFromPrepopulatedEngine(
+      TemplateURLPrepopulateData::crux_search);
+  TemplateURL crux_template_url(*crux_search_data);
 
   auto bing_search_data = TemplateURLDataFromPrepopulatedEngine(
-      TemplateURLPrepopulateData::brave_bing);
+      TemplateURLPrepopulateData::crux_bing);
   TemplateURL bing_template_url(*bing_search_data);
 
   EXPECT_EQ(IsSearchSuggestionsEnabled(),
@@ -271,7 +271,7 @@ IN_PROC_BROWSER_TEST_P(SearchSuggestionsEnabledTest,
   EXPECT_EQ(IsSearchSuggestionsEnabled(),
             prefs->GetBoolean(prefs::kSearchSuggestEnabled));
 
-  service->SetUserSelectedDefaultSearchProvider(&brave_template_url);
+  service->SetUserSelectedDefaultSearchProvider(&crux_template_url);
   EXPECT_EQ(IsSearchSuggestionsEnabled(),
             prefs->GetBoolean(prefs::kSearchSuggestEnabled));
 }
@@ -308,7 +308,7 @@ class MigrateSearchEnginePrefsInJPTest : public InProcessBrowserTest {
   PrefService* prefs() { return browser()->GetProfile()->GetPrefs(); }
 
  private:
-  const brave_l10n::test::ScopedDefaultLocale default_locale{"ja_JP"};
+  const crux_l10n::test::ScopedDefaultLocale default_locale{"ja_JP"};
 };
 
 IN_PROC_BROWSER_TEST_F(MigrateSearchEnginePrefsInJPTest,
@@ -318,7 +318,7 @@ IN_PROC_BROWSER_TEST_F(MigrateSearchEnginePrefsInJPTest,
   // To simulate existing user at next launch, set 31
   // as we set yahoo as a default in jp at 31.
   // At the next launch, default provider will be yahoo with this setting.
-  prefs()->SetInteger(prefs::kBraveDefaultSearchVersion, 31);
+  prefs()->SetInteger(prefs::kCruxDefaultSearchVersion, 31);
 
   // To run migration code again at the next launch.
   prefs()->ClearPref(kMigratedSearchDefaultInJP);
@@ -342,7 +342,7 @@ IN_PROC_BROWSER_TEST_F(MigrateSearchEnginePrefsInJPTest,
   // as we set yahoo as a default in jp at 31.
   // At the next launch, default provider will be non-yahoo by setting old
   // version number.
-  prefs()->SetInteger(prefs::kBraveDefaultSearchVersion, 30);
+  prefs()->SetInteger(prefs::kCruxDefaultSearchVersion, 30);
 
   // To make migration code run at the next launch, clear related prefs.
   prefs()->ClearPref(kMigratedSearchDefaultInJP);
@@ -470,11 +470,11 @@ IN_PROC_BROWSER_TEST_F(ExtensionBrowserTest,
   UnloadExtension(extension->id());
   EXPECT_EQ(default_provider, url_service->GetDefaultSearchProvider());
 
-  // Check Brave Search is back to as a default provider for private window
+  // Check Crux Search is back to as a default provider for private window
   // after unloading extension.
   current_incognito_dse = incognito_url_service->GetDefaultSearchProvider();
   EXPECT_EQ(static_cast<int>(
-                TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_BRAVE),
+                TemplateURLPrepopulateData::PREPOPULATED_ENGINE_ID_CRUX),
             current_incognito_dse->prepopulate_id());
   EXPECT_EQ(TemplateURL::NORMAL, current_incognito_dse->type());
 }

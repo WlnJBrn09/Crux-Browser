@@ -14,17 +14,17 @@ substitutions:
         (void TabModel::UpdateProperties\(\)[\s\S]*?case TabCollection::Type::UNPINNED:)
       replace: |-
         \1
-        #if BUILDFLAG(ENABLE_BRAVE_TREE_TABS)
+        #if BUILDFLAG(ENABLE_CRUX_TREE_TABS)
               case TabCollection::Type::TREE_NODE:
-        #endif  // BUILDFLAG(ENABLE_BRAVE_TREE_TABS)
+        #endif  // BUILDFLAG(ENABLE_CRUX_TREE_TABS)
 
   - description: |
-      Use BraveTabFeatures instead of TabFeatures.
+      Use CruxTabFeatures instead of TabFeatures.
 
-      BraveTabFeatures subclasses TabFeatures to add Brave-specific per-tab
+      CruxTabFeatures subclasses TabFeatures to add Crux-specific per-tab
       features.
     regex:
       pattern: |-
         tab_features_ = std::make_unique<TabFeatures>();
       replace: |-
-        tab_features_ = std::make_unique<BraveTabFeatures>();
+        tab_features_ = std::make_unique<CruxTabFeatures>();

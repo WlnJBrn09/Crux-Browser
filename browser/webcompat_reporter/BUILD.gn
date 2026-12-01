@@ -12,8 +12,8 @@ source_set("webcompat_reporter") {
   ]
 
   public_deps = [
-    "//brave/components/webcompat_reporter/browser",
-    "//brave/components/webcompat_reporter/common:mojom",
+    "//crux/components/webcompat_reporter/browser",
+    "//crux/components/webcompat_reporter/common:mojom",
     "//chrome/browser/profiles:profile",
     "//components/content_settings/core/browser",
     "//components/content_settings/core/browser:cookie_settings",
@@ -24,12 +24,12 @@ source_set("webcompat_reporter") {
 
   deps = [
     "//base",
-    "//brave/browser:browser_process",
-    "//brave/common",
-    "//brave/components/brave_shields/content/browser",
-    "//brave/components/brave_shields/core/browser",
-    "//brave/components/brave_shields/core/common",
-    "//brave/components/webcompat_reporter/common",
+    "//crux/browser:browser_process",
+    "//crux/common",
+    "//crux/components/crux_shields/content/browser",
+    "//crux/components/crux_shields/core/browser",
+    "//crux/components/crux_shields/core/common",
+    "//crux/components/webcompat_reporter/common",
     "//chrome/browser:browser_process",
     "//chrome/browser/content_settings:content_settings_factory",
     "//chrome/browser/profiles",
@@ -41,8 +41,8 @@ source_set("webcompat_reporter") {
   if (is_android) {
     sources += [ "android/webcompat_report_service_factory_android.cc" ]
     deps += [
-      "//brave/browser/android:android_browser_process",
-      "//brave/build/android:jni_headers",
+      "//crux/browser/android:android_browser_process",
+      "//crux/build/android:jni_headers",
     ]
   }
 }

@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/content/browser/workspace_associated_content.h"
+#include "crux/components/ai_chat/content/browser/workspace_associated_content.h"
 
 #include <optional>
 #include <string>
@@ -19,8 +19,8 @@
 #include "base/strings/strcat.h"
 #include "base/time/time.h"
 #include "base/uuid.h"
-#include "brave/components/ai_chat/content/browser/content_tool.h"
-#include "brave/components/ai_chat/core/common/constants.h"
+#include "crux/components/ai_chat/content/browser/content_tool.h"
+#include "crux/components/ai_chat/core/common/constants.h"
 #include "components/content_settings/core/browser/host_content_settings_map.h"
 #include "components/content_settings/core/common/content_settings.h"
 #include "components/content_settings/core/common/content_settings_types.h"

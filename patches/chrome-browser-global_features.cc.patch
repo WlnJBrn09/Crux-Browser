@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/global_features.cc b/chrome/browser/global_features.cc
-index 5287fe5c6f13198c8f9526fb83964d33ea6138a1..4fc4b64c8f23362dcf3574ccf85d0aa5c62bc230 100644
+index 5287fe5c6f13198c8f9526fb83964d33ea6138a1..2c19ef87f73749479f54d5f03bb2b3ca39a1f9a5 100644
 --- a/chrome/browser/global_features.cc
 +++ b/chrome/browser/global_features.cc
 @@ -277,6 +277,7 @@ void GlobalFeatures::PostBrowserProcessInitCore() {
  }
  
  void GlobalFeatures::Init() {
-+  brave_global_features_ = std::make_unique<BraveGlobalFeatures>();
++  crux_global_features_ = std::make_unique<CruxGlobalFeatures>();
    global_browser_collection_ = CreateGlobalBrowserCollection();
  }
  

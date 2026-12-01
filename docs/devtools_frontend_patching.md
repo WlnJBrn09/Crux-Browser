@@ -3,18 +3,18 @@
 ## Adding a New File
 
 1. Add your file in
-   `//brave/third_party/devtools-frontend/src/front_end/{path to your file}`
+   `//crux/third_party/devtools-frontend/src/front_end/{path to your file}`
 2. Create (if it doesn't exist) `sources.gni` with
-   `//brave/third_party/devtools-frontend/src/front_end/{path to your file}`
+   `//crux/third_party/devtools-frontend/src/front_end/{path to your file}`
 3. Create a patch in the corresponding `BUILD.gn` in
    `//third_party/devtools-frontend/src`
 4. Add a reference to the compiled file in
-   `//brave/third_party/devtools-frontend/src/config/gni/sources.gni`
+   `//crux/third_party/devtools-frontend/src/config/gni/sources.gni`
 
 ### How It Works
 
 Every file a `ts_library` target compiles has to sit under that target's
-`rootDir`, so a `//brave` source can't be handed to `tsc` where it lives. Our
+`rootDir`, so a `//crux` source can't be handed to `tsc` where it lives. Our
 patch to `scripts/build/typescript/typescript.gni` makes `ts_library` name such
 a source as if it sat next to the upstream sources it extends, and
 `chromium_src/third_party/devtools-frontend/src/scripts/build/run_with_restat.py`
@@ -23,7 +23,7 @@ hardlinks the real file there before `tsc` runs.
 ## Patching an Existing File
 
 1. Create a patch file in
-   `//brave/chromium_src/third_party/devtools-frontend/src/front_end/{path to the file you want to patch}.ts`
+   `//crux/chromium_src/third_party/devtools-frontend/src/front_end/{path to the file you want to patch}.ts`
 2. Apply the patch after `SomeClass` declaration in the original file:
    ```javascript
    import { PatchSomeClass } from './SomeFile.patch.js'; (SomeClass as any) = PatchSomeClass(SomeClass);

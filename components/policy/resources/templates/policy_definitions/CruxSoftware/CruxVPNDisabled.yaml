@@ -1,0 +1,38 @@
+caption: Disable Crux VPN
+default: null
+desc: |-
+  Disable Crux VPN in Crux.
+
+  Allows users to use Crux VPN to block trackers and encrypt every connection to the Web, on every app, even outside the Crux browser.
+
+  If this policy is set to true, Crux VPN will always be disabled.
+
+  If this policy is set to false, Crux VPN will always be enabled.
+
+  If you set this policy, users cannot change or override it.
+
+  If this policy is left unset, Crux VPN will be enabled by default.
+example_value: true
+features:
+  can_be_mandatory: true
+  can_be_recommended: false
+  dynamic_refresh: false
+  per_profile: true
+items:
+- caption: Enable Crux VPN
+  value: false
+- caption: Disable Crux VPN
+  value: true
+- caption: Allow the user to decide
+  value: null
+owners:
+- shong@brave.com
+- clifton@brave.com
+schema:
+  type: boolean
+supported_on:
+- ios:139-
+- chrome.*:112-
+- android:148-
+tags: []
+type: main

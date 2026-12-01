@@ -5,7 +5,7 @@
 
 group("app") {
   deps = [
-    "//brave/components/update_client:buildflags",
+    "//crux/components/update_client:buildflags",
     "//components/web_distiller/content/browser",
     "//google_apis",
     "//media",

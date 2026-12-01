@@ -16,7 +16,7 @@ import {
   Alias,
   EmailAliasesServiceInterface,
   DEFAULT_MAX_ALIASES,
-} from 'gen/brave/components/email_aliases/email_aliases.mojom-webui.js'
+} from 'gen/crux/components/email_aliases/email_aliases.mojom-webui.js'
 
 const MAX_ALIASES = 5
 
@@ -32,9 +32,9 @@ const mockEmailAliasesService: EmailAliasesServiceInterface = {
 
 describe('EmailAliasModal', () => {
   const mockOnReturnToMain = jest.fn()
-  const mockEmail = 'test@brave.com'
+  const mockEmail = 'test@example.com'
   const mockAlias: Alias = {
-    email: 'existing@brave.com',
+    email: 'existing@example.com',
     note: 'Existing Alias',
     domains: ['brave.com'],
   }
@@ -52,7 +52,7 @@ describe('EmailAliasModal', () => {
       })
     mockEmailAliasesService.generateAlias = jest
       .fn()
-      .mockResolvedValue('generated@brave.com')
+      .mockResolvedValue('generated@example.com')
   })
 
   it('renders create mode correctly', async () => {
@@ -79,7 +79,7 @@ describe('EmailAliasModal', () => {
 
   it('renders edit mode correctly', () => {
     const mockEditAlias: Alias = {
-      email: 'existing@brave.com',
+      email: 'existing@example.com',
       note: 'Existing Alias',
       domains: ['brave.com'],
     }
@@ -101,7 +101,7 @@ describe('EmailAliasModal', () => {
     ).toBeInTheDocument()
 
     // Check that existing alias is displayed
-    expect(screen.getByText(/existing@brave\.com/)).toBeInTheDocument()
+    expect(screen.getByText(/existing@example\.com/)).toBeInTheDocument()
     expect(
       screen.getByPlaceholderText(
         S.SETTINGS_EMAIL_ALIASES_EDIT_NOTE_PLACEHOLDER,
@@ -114,7 +114,7 @@ describe('EmailAliasModal', () => {
       + 'is clicked',
     async () => {
       const mockAlias: Alias = {
-        email: 'existing@brave.com',
+        email: 'existing@example.com',
         note: 'Existing Alias',
         domains: ['brave.com'],
       }
@@ -179,7 +179,7 @@ describe('EmailAliasModal', () => {
       ).toBeInTheDocument()
       expect(screen.queryByTestId('loading-icon')).not.toBeInTheDocument()
       const generatedEmailContainer = screen.getByTestId('generated-email')
-      expect(generatedEmailContainer).toHaveTextContent('generated@brave.com')
+      expect(generatedEmailContainer).toHaveTextContent('generated@example.com')
     })
 
     // Ensure the save button is enabled
@@ -231,7 +231,7 @@ describe('EmailAliasModal', () => {
 
   it('shows limit reached dialog in bubble mode without generating an alias', async () => {
     const atLimitAliases: Alias[] = Array.from({ length: 5 }, (_, i) => ({
-      email: `alias-${i}@bravealias.com`,
+      email: `alias-${i}@alias.example`,
       note: null,
       domains: null,
     }))
@@ -255,7 +255,7 @@ describe('EmailAliasModal', () => {
     })
 
     expect(mockEmailAliasesService.generateAlias).not.toHaveBeenCalled()
-    expect(screen.getByText('alias-0@bravealias.com')).toBeInTheDocument()
+    expect(screen.getByText('alias-0@alias.example')).toBeInTheDocument()
     expect(
       screen.queryByText(S.SETTINGS_EMAIL_ALIASES_CREATE_ALIAS_BUTTON),
     ).not.toBeInTheDocument()
@@ -274,19 +274,19 @@ describe('EmailAliasModal', () => {
     const copyButtons = screen.getAllByTestId('copy-toast')
     fireEvent.click(copyButtons[0])
     expect(navigator.clipboard.writeText).toHaveBeenCalledWith(
-      'alias-0@bravealias.com',
+      'alias-0@alias.example',
     )
   })
 
   it('does not show limit reached dialog in editing mode', async () => {
     const atLimitAliases: Alias[] = Array.from({ length: 5 }, (_, i) => ({
-      email: `alias-${i}@bravealias.com`,
+      email: `alias-${i}@alias.example`,
       note: 'Existing Alias',
       domains: null,
     }))
 
     const mockEditAlias: Alias = {
-      email: 'alias-0@bravealias.com',
+      email: 'alias-0@alias.example',
       note: 'Existing Alias',
       domains: ['brave.com'],
     }
@@ -315,7 +315,7 @@ describe('EmailAliasModal', () => {
     expect(mockEmailAliasesService.generateAlias).not.toHaveBeenCalled()
 
     // Check that existing alias is displayed
-    expect(screen.getByText(/alias-0@bravealias\.com/)).toBeInTheDocument()
+    expect(screen.getByText(/alias-0@alias\.example/)).toBeInTheDocument()
     expect(
       screen.getByPlaceholderText(
         S.SETTINGS_EMAIL_ALIASES_EDIT_NOTE_PLACEHOLDER,
@@ -341,7 +341,7 @@ describe('EmailAliasModal', () => {
   })
 
   it('shows loading state while generating alias', async () => {
-    const aliasEmail = 'new@brave.com'
+    const aliasEmail = 'new@example.com'
     mockEmailAliasesService.generateAlias = jest
       .fn()
       .mockImplementation(() => Promise.resolve(aliasEmail))
@@ -417,7 +417,7 @@ describe('EmailAliasModal', () => {
 
   it('handles alias updates', async () => {
     const mockEditAlias: Alias = {
-      email: 'existing@brave.com',
+      email: 'existing@example.com',
       note: 'Existing Alias',
       domains: ['brave.com'],
     }
@@ -434,7 +434,7 @@ describe('EmailAliasModal', () => {
 
     // Wait for initial state to be set
     await waitFor(() => {
-      expect(screen.getByText(/existing@brave\.com/)).toBeInTheDocument()
+      expect(screen.getByText(/existing@example\.com/)).toBeInTheDocument()
       expect(
         screen.getByPlaceholderText(
           S.SETTINGS_EMAIL_ALIASES_EDIT_NOTE_PLACEHOLDER,
@@ -454,7 +454,7 @@ describe('EmailAliasModal', () => {
     // Check that updateAlias was called
     await waitFor(() => {
       expect(mockEmailAliasesService.updateAlias).toHaveBeenCalledWith(
-        'existing@brave.com',
+        'existing@example.com',
         { note: 'Existing Alias', active: null, domains: null },
       )
       expect(mockOnReturnToMain).toHaveBeenCalled()
@@ -463,12 +463,12 @@ describe('EmailAliasModal', () => {
 
   const aliases: Alias[] = [
     {
-      email: 'new@brave.com',
+      email: 'new@example.com',
       note: 'New Alias',
       domains: null,
     },
     {
-      email: 'existing@brave.com',
+      email: 'existing@example.com',
       note: 'Existing Alias',
       domains: ['brave.com'],
     },
@@ -482,7 +482,7 @@ describe('EmailAliasModal', () => {
           Promise.reject(S.SETTINGS_EMAIL_ALIASES_UPDATE_ALIAS_ERROR),
         )
 
-      const isEditing = alias.email === 'existing@brave.com'
+      const isEditing = alias.email === 'existing@example.com'
 
       render(
         <EmailAliasModal

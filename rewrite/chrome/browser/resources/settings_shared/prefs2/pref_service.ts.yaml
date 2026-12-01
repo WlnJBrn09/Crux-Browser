@@ -5,11 +5,11 @@
 
 substitutions:
   - description: |-
-      Add Brave's site-settings categories to the category default prefs.
+      Add Crux's site-settings categories to the category default prefs.
 
       `settings-category-default-radio-group` keeps its selection in a
       `synthetic.settings.category_default.<category>` pref, which `PrefService`
-      only creates for the listed categories. Without Brave's, their default
+      only creates for the listed categories. Without Crux's, their default
       radios show no selection and don't save.
     regex:
       re_pattern: >-
@@ -18,7 +18,7 @@ substitutions:
       replace: |-
         \1
           'autoplay',
-          'braveOpenAIChat',
+          'cruxOpenAIChat',
           'cardano',
           'ethereum',
           'googleSignIn',

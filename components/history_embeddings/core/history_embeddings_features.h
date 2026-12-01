@@ -8,8 +8,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef BRAVE_COMPONENTS_HISTORY_EMBEDDINGS_CORE_HISTORY_EMBEDDINGS_FEATURES_H_
-#define BRAVE_COMPONENTS_HISTORY_EMBEDDINGS_CORE_HISTORY_EMBEDDINGS_FEATURES_H_
+#ifndef CRUX_COMPONENTS_HISTORY_EMBEDDINGS_CORE_HISTORY_EMBEDDINGS_FEATURES_H_
+#define CRUX_COMPONENTS_HISTORY_EMBEDDINGS_CORE_HISTORY_EMBEDDINGS_FEATURES_H_
 
 #include "base/feature_list.h"
 #include "base/functional/callback.h"
@@ -109,4 +109,4 @@ void SetFeatureParametersForTesting(FeatureParameters parameters);
 
 }  // namespace history_embeddings
 
-#endif  // BRAVE_COMPONENTS_HISTORY_EMBEDDINGS_CORE_HISTORY_EMBEDDINGS_FEATURES_H_
+#endif  // CRUX_COMPONENTS_HISTORY_EMBEDDINGS_CORE_HISTORY_EMBEDDINGS_FEATURES_H_

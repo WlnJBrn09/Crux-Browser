@@ -3,14 +3,14 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_SKUS_BROWSER_SKUS_URL_LOADER_IMPL_H_
-#define BRAVE_COMPONENTS_SKUS_BROWSER_SKUS_URL_LOADER_IMPL_H_
+#ifndef CRUX_COMPONENTS_SKUS_BROWSER_SKUS_URL_LOADER_IMPL_H_
+#define CRUX_COMPONENTS_SKUS_BROWSER_SKUS_URL_LOADER_IMPL_H_
 
 #include <memory>
 #include <string>
 
-#include "brave/components/api_request_helper/api_request_helper.h"
-#include "brave/components/skus/browser/rs/cxx/src/lib.rs.h"
+#include "crux/components/api_request_helper/api_request_helper.h"
+#include "crux/components/skus/browser/rs/cxx/src/lib.rs.h"
 #include "services/network/public/cpp/shared_url_loader_factory.h"
 #include "third_party/rust/cxx/v1/cxx.h"
 
@@ -60,4 +60,4 @@ class SkusUrlLoaderImpl : public SkusUrlLoader {
 
 }  // namespace skus
 
-#endif  // BRAVE_COMPONENTS_SKUS_BROWSER_SKUS_URL_LOADER_IMPL_H_
+#endif  // CRUX_COMPONENTS_SKUS_BROWSER_SKUS_URL_LOADER_IMPL_H_

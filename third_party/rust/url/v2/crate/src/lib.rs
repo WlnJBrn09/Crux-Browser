@@ -82,7 +82,7 @@ mod ffi {
     }
 
     unsafe extern "C++" {
-        include!("brave/third_party/rust/url/v2/crate/parse.h");
+        include!("crux/third_party/rust/url/v2/crate/parse.h");
         #[allow(dead_code)]
         fn InitializeICUForTesting();
         fn ParseURL(url: &str) -> ParseResult;
@@ -261,7 +261,7 @@ impl AsRef<str> for Url {
 
 // Tests from original url crate
 // To build tests run
-// `pnpm run build --target=brave/third_party/rust/url/v0_2:lib_url_v0_2_unittests`
+// `pnpm run build --target=crux/third_party/rust/url/v0_2:lib_url_v0_2_unittests`
 // and then run `out_dir/lib_url_v0_2_unittests`
 #[test]
 fn test_relative() {

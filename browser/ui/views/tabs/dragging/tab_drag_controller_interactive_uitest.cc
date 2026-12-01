@@ -13,11 +13,11 @@
 #include "base/scoped_observation.h"
 #include "base/test/bind.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
-#include "brave/browser/ui/tabs/brave_tab_strip_model.h"
-#include "brave/browser/ui/tabs/tree_tab_model.h"
-#include "brave/components/tabs/public/tree_tab_node_id.h"
-#include "brave/components/tabs/public/tree_tab_node_tab_collection.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/browser/ui/tabs/crux_tab_strip_model.h"
+#include "crux/browser/ui/tabs/tree_tab_model.h"
+#include "crux/components/tabs/public/tree_tab_node_id.h"
+#include "crux/components/tabs/public/tree_tab_node_tab_collection.h"
 #include "build/build_config.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_element_identifiers.h"
@@ -240,7 +240,7 @@ class TreeTabDragControllerTest
     : public TabDragControllerInteractiveTestMixin<InProcessBrowserTest> {
  public:
   TreeTabDragControllerTest() {
-    tree_tab_feature_list_.InitAndEnableFeature(tabs::kBraveTreeTab);
+    tree_tab_feature_list_.InitAndEnableFeature(tabs::kCruxTreeTab);
   }
 
   void SetUp() override {
@@ -256,9 +256,9 @@ class TreeTabDragControllerTest
   void SetUpOnMainThread() override {
     InProcessBrowserTest::SetUpOnMainThread();
     browser()->GetProfile()->GetPrefs()->SetBoolean(
-        brave_tabs::kVerticalTabsEnabled, true);
+        crux_tabs::kVerticalTabsEnabled, true);
     browser()->GetProfile()->GetPrefs()->SetBoolean(
-        brave_tabs::kTreeTabsEnabled, true);
+        crux_tabs::kTreeTabsEnabled, true);
   }
 
   // Creates a new Browser and resizes browser() and the new browser to be
@@ -384,8 +384,8 @@ void DetachAndThenAttachToTargetWindow(
 IN_PROC_BROWSER_TEST_F(
     TreeTabDragControllerTest,
     MAYBE_DragParentWithChild_ToSeparateWindow_KeepsChildNested) {
-  BraveTabStripModel& source_model =
-      *static_cast<BraveTabStripModel*>(browser()->tab_strip_model());
+  CruxTabStripModel& source_model =
+      *static_cast<CruxTabStripModel*>(browser()->tab_strip_model());
 
   tabs::TabInterface* const parent_tab = source_model.GetTabAtIndex(0);
   auto child_interface = std::make_unique<tabs::TabModel>(
@@ -433,7 +433,7 @@ IN_PROC_BROWSER_TEST_F(
   CHECK(tab_strip2);
 
   // Tab::OnMousePressed() calls SelectTab() (selects the whole subtree, per
-  // BraveTabStripModel's selection logic) and then MaybeStartDrag().
+  // CruxTabStripModel's selection logic) and then MaybeStartDrag().
   Tab* const parent_tab_view = tab_strip->tab_at(0);
   ASSERT_TRUE(PressInputAtCenter(parent_tab_view));
   ASSERT_TRUE(source_model.IsTabSelected(0));
@@ -465,8 +465,8 @@ IN_PROC_BROWSER_TEST_F(
   ASSERT_FALSE(IsDragSessionActive(tab_strip));
   ASSERT_FALSE(TabDragController::IsActive());
 
-  BraveTabStripModel& dest_model =
-      *static_cast<BraveTabStripModel*>(browser2->tab_strip_model());
+  CruxTabStripModel& dest_model =
+      *static_cast<CruxTabStripModel*>(browser2->tab_strip_model());
   ASSERT_NE(dest_model.GetIndexOfTab(parent_tab), TabStripModel::kNoTab);
   ASSERT_NE(dest_model.GetIndexOfTab(child_tab), TabStripModel::kNoTab);
 

@@ -4,7 +4,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Extend the file-scope renderer visibility with Brave entries.
+  - description: Extend the file-scope renderer visibility with Crux entries.
     add_literal_to_variable:
       variable: visibility
-      literal: brave_blink_renderer_modules_visibility
+      literal: crux_blink_renderer_modules_visibility

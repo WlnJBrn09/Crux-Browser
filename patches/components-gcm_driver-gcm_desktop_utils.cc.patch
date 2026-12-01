@@ -1,5 +1,5 @@
 diff --git a/components/gcm_driver/gcm_desktop_utils.cc b/components/gcm_driver/gcm_desktop_utils.cc
-index fa54097d05b38776f51247ea79ff8c78078085ce..bf4eeda9cf46b447f6ce8e227f6555f1809e7098 100644
+index fa54097d05b38776f51247ea79ff8c78078085ce..b9b60c2f6235fc5d550fb3b00c6d4617ca013800 100644
 --- a/components/gcm_driver/gcm_desktop_utils.cc
 +++ b/components/gcm_driver/gcm_desktop_utils.cc
 @@ -32,7 +32,7 @@ std::unique_ptr<GCMDriver> CreateGCMDriverDesktop(
@@ -7,7 +7,7 @@ index fa54097d05b38776f51247ea79ff8c78078085ce..bf4eeda9cf46b447f6ce8e227f6555f1
      const scoped_refptr<base::SequencedTaskRunner>& blocking_task_runner,
      os_crypt_async::OSCryptAsync* os_crypt_async) {
 -  return std::unique_ptr<GCMDriver>(new GCMDriverDesktop(
-+  return std::unique_ptr<GCMDriver>(new BraveGCMDriverDesktop(
++  return std::unique_ptr<GCMDriver>(new CruxGCMDriverDesktop(
        std::move(gcm_client_factory),
        fcm::GetChromeBuildInfo(channel, product_category_for_subtypes),
        store_path, get_socket_factory_callback, std::move(url_loader_factory),

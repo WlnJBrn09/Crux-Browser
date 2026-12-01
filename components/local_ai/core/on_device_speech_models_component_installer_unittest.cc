@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/local_ai/core/on_device_speech_models_component_installer.h"
+#include "crux/components/local_ai/core/on_device_speech_models_component_installer.h"
 
 #include <cstdint>
 #include <memory>
@@ -28,12 +28,12 @@
 #include "base/threading/thread_restrictions.h"
 #include "base/values.h"
 #include "base/version.h"
-#include "brave/components/brave_component_updater/browser/brave_on_demand_updater.h"
-#include "brave/components/brave_component_updater/browser/mock_on_demand_updater.h"
-#include "brave/components/local_ai/core/features.h"
-#include "brave/components/local_ai/core/on_device_speech_models_state.h"
-#include "brave/components/local_ai/core/pref_names.h"
-#include "brave/components/local_ai/core/utils.h"
+#include "crux/components/crux_component_updater/browser/crux_on_demand_updater.h"
+#include "crux/components/crux_component_updater/browser/mock_on_demand_updater.h"
+#include "crux/components/local_ai/core/features.h"
+#include "crux/components/local_ai/core/on_device_speech_models_state.h"
+#include "crux/components/local_ai/core/pref_names.h"
+#include "crux/components/local_ai/core/utils.h"
 #include "components/component_updater/component_updater_paths.h"
 #include "components/component_updater/component_updater_service.h"
 #include "components/component_updater/mock_component_updater_service.h"
@@ -79,7 +79,7 @@ class OnDeviceSpeechModelsComponentInstallerTestBase : public testing::Test {
       : task_environment_(base::test::TaskEnvironment::TimeSource::MOCK_TIME),
         model_(model) {
     feature_list_.InitWithFeatures(
-        {kBraveOnDeviceSpeechRecognition, kBraveOnDeviceSpeechMultilingual},
+        {kCruxOnDeviceSpeechRecognition, kCruxOnDeviceSpeechMultilingual},
         {});
   }
 
@@ -187,7 +187,7 @@ class OnDeviceSpeechModelsComponentInstallerTestBase : public testing::Test {
   }
 
  protected:
-  brave_component_updater::MockOnDemandUpdater on_demand_updater_;
+  crux_component_updater::MockOnDemandUpdater on_demand_updater_;
   std::unique_ptr<component_updater::MockComponentUpdateService> cus_;
   std::unique_ptr<TestingPrefServiceSimple> local_state_;
   base::test::TaskEnvironment task_environment_;
@@ -440,14 +440,14 @@ TEST_P(OnDeviceSpeechModelsComponentInstallerUnitTest,
 TEST_P(OnDeviceSpeechModelsComponentInstallerUnitTest,
        ComponentReady_NoInstallWhenFeatureDisabled) {
   base::test::ScopedFeatureList feature_list;
-  feature_list.InitAndDisableFeature(kBraveOnDeviceSpeechRecognition);
+  feature_list.InitAndDisableFeature(kCruxOnDeviceSpeechRecognition);
   ExpectComponentReadyRefused();
 }
 
 // Tests the same for the master switch.
 TEST_P(OnDeviceSpeechModelsComponentInstallerUnitTest,
        ComponentReady_NoInstallWhenLocalAIDisabled) {
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, false);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, false);
   ExpectComponentReadyRefused();
 }
 
@@ -490,13 +490,13 @@ TEST_P(OnDeviceSpeechModelsComponentInstallerUnitTest,
 }
 
 // Tests that `ManageOnDeviceSpeechModelsComponentRegistration` removes both
-// models, and clears both prefs, when Brave's own feature flag is off, one of
+// models, and clears both prefs, when Crux's own feature flag is off, one of
 // the two conditions `CanOfferOnDeviceSpeech` requires.
 TEST_P(
     OnDeviceSpeechModelsComponentInstallerUnitTest,
     ManageOnDeviceSpeechModelsComponentRegistration_RemovesWhenFeatureDisabled) {
   base::test::ScopedFeatureList feature_list;
-  feature_list.InitAndDisableFeature(kBraveOnDeviceSpeechRecognition);
+  feature_list.InitAndDisableFeature(kCruxOnDeviceSpeechRecognition);
   // A shared gate takes both models away, so enable the other one too.
   local_state_->SetBoolean(GetOnDeviceSpeechModelEnabledPref(other_model()),
                            true);
@@ -506,12 +506,12 @@ TEST_P(
 
 // Tests that `ManageOnDeviceSpeechModelsComponentRegistration` removes both
 // models, and clears both prefs, when the Local AI master switch is off, the
-// other condition `CanOfferOnDeviceSpeech` requires. Brave Origin manages this
+// other condition `CanOfferOnDeviceSpeech` requires. Crux Origin manages this
 // one, so it can turn off long after startup.
 TEST_P(
     OnDeviceSpeechModelsComponentInstallerUnitTest,
     ManageOnDeviceSpeechModelsComponentRegistration_RemovesWhenLocalAIDisabled) {
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, false);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, false);
   // A shared gate takes both models away, so enable the other one too.
   local_state_->SetBoolean(GetOnDeviceSpeechModelEnabledPref(other_model()),
                            true);
@@ -525,8 +525,8 @@ TEST_P(
     OnDeviceSpeechModelsComponentInstallerUnitTest,
     ManageOnDeviceSpeechModelsComponentRegistration_RemovesEvenWhenComponentUpdateDisabled) {
   base::test::ScopedFeatureList feature_list;
-  feature_list.InitAndDisableFeature(kBraveOnDeviceSpeechRecognition);
-  brave_component_updater::BraveOnDemandUpdater::GetInstance()
+  feature_list.InitAndDisableFeature(kCruxOnDeviceSpeechRecognition);
+  crux_component_updater::CruxOnDemandUpdater::GetInstance()
       ->RegisterOnDemandUpdater(/*is_component_update_disabled=*/true,
                                 &on_demand_updater_);
   // A shared gate takes both models away, so enable the other one too.
@@ -538,7 +538,7 @@ TEST_P(
 
 // Tests that the pref is followed for the rest of the session rather than read
 // once, so both models, already registered and downloaded, are taken away when
-// the switch turns off later. Brave Origin resolves it asynchronously, so it
+// the switch turns off later. Crux Origin resolves it asynchronously, so it
 // can land well after components are registered.
 TEST_P(
     OnDeviceSpeechModelsComponentInstallerUnitTest,
@@ -557,7 +557,7 @@ TEST_P(
       .WillOnce(testing::Return(true));
   EXPECT_CALL(*cus_, UnregisterComponent(ComponentIdOf(other_model())))
       .WillOnce(testing::Return(true));
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, false);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, false);
 
   auto* state = OnDeviceSpeechModelsState::GetInstance();
   EXPECT_FALSE(state->IsModelInstalled(model()));
@@ -572,15 +572,15 @@ TEST_P(
   ShutdownOnDeviceSpeechModelsComponentRegistration();
   state->SetInstallDir(model(), install_dir_);
   state->SetInstallDir(other_model(), other_install_dir_);
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, true);
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, false);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, true);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, false);
   EXPECT_TRUE(state->IsModelInstalled(model()));
   EXPECT_TRUE(state->IsModelInstalled(other_model()));
 }
 
 // The other direction, and the one a first run takes: the switch is off while
 // components are registered, so nothing is registered and whatever was on disk
-// goes, and it turns on once Brave Origin has verified the purchase. Turning
+// goes, and it turns on once Crux Origin has verified the purchase. Turning
 // it on downloads nothing, because enabling the model does not outlive the
 // switch. The model registers once it is enabled again, and goes when it is
 // disabled.
@@ -588,7 +588,7 @@ TEST_P(
     OnDeviceSpeechModelsComponentInstallerUnitTest,
     ManageOnDeviceSpeechModelsComponentRegistration_RegistersWhenModelEnabledAfterLocalAIPrefTurnsOn) {
   ASSERT_TRUE(CreateDirectory(install_dir_));
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, false);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, false);
 
   EXPECT_CALL(*cus_, RegisterComponent(testing::_)).Times(0);
   EXPECT_CALL(on_demand_updater_, EnsureInstalled(ComponentId(), testing::_))
@@ -615,7 +615,7 @@ TEST_P(
   EXPECT_CALL(*cus_, UnregisterComponent(ComponentId()))
       .Times(1)
       .WillOnce(testing::Return(false));
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, true);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, true);
   testing::Mock::VerifyAndClearExpectations(cus_.get());
   testing::Mock::VerifyAndClearExpectations(&on_demand_updater_);
 
@@ -664,8 +664,8 @@ TEST_P(
 
   ManageOnDeviceSpeechModelsComponentRegistration(cus_.get(),
                                                   local_state_.get());
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, false);
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, true);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, false);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, true);
   local_state_->SetBoolean(EnabledPref(), true);
   run_loop.Run();
   EXPECT_TRUE(PathExists(install_dir_));
@@ -675,7 +675,7 @@ TEST_P(
   // seeing them go is what makes the single `RegisterComponent` expectation
   // proof that no second registration was started, rather than that none had
   // landed yet.
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, false);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, false);
   ASSERT_TRUE(
       base::test::RunUntil([&]() { return !PathExists(install_dir_); }));
 }
@@ -702,8 +702,8 @@ TEST_P(OnDeviceSpeechModelsComponentInstallerUnitTest,
                                                   local_state_.get());
   ASSERT_TRUE(base::test::RunUntil([&]() { return installers.size() == 1u; }));
 
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, false);
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, true);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, false);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, true);
   local_state_->SetBoolean(EnabledPref(), true);
   ASSERT_TRUE(base::test::RunUntil([&]() { return installers.size() == 2u; }));
 
@@ -722,7 +722,7 @@ TEST_P(
     OnDeviceSpeechModelsComponentInstallerUnitTest,
     MaybeRegisterOnDeviceSpeechModelsComponent_NoRegisterWhenFeatureDisabled) {
   base::test::ScopedFeatureList feature_list;
-  feature_list.InitAndDisableFeature(kBraveOnDeviceSpeechRecognition);
+  feature_list.InitAndDisableFeature(kCruxOnDeviceSpeechRecognition);
   ExpectMaybeRegisterRefused();
 }
 
@@ -730,7 +730,7 @@ TEST_P(
 TEST_P(
     OnDeviceSpeechModelsComponentInstallerUnitTest,
     MaybeRegisterOnDeviceSpeechModelsComponent_NoRegisterWhenLocalAIDisabled) {
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, false);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, false);
   ExpectMaybeRegisterRefused();
 }
 
@@ -841,11 +841,11 @@ TEST_P(
 
 // Component updates turned off: still registered, because registering is what
 // publishes a copy already on disk, but the download is refused. Asking for it
-// is what that switch forbids, and what trips a DCHECK in BraveOnDemandUpdater.
+// is what that switch forbids, and what trips a DCHECK in CruxOnDemandUpdater.
 TEST_P(
     OnDeviceSpeechModelsComponentInstallerUnitTest,
     MaybeRegisterOnDeviceSpeechModelsComponent_RegistersWithoutDownloadWhenComponentUpdateDisabled) {
-  brave_component_updater::BraveOnDemandUpdater::GetInstance()
+  crux_component_updater::CruxOnDemandUpdater::GetInstance()
       ->RegisterOnDemandUpdater(/*is_component_update_disabled=*/true,
                                 &on_demand_updater_);
 
@@ -870,7 +870,7 @@ TEST_P(
     OnDeviceSpeechModelsComponentInstallerUnitTest,
     MaybeRegisterOnDeviceSpeechModelsComponent_UnregistersWhenSwitchedOffDuringRegistration) {
   ExpectRegistrationAbandonedAfter(base::BindLambdaForTesting(
-      [&]() { local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, false); }));
+      [&]() { local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, false); }));
 }
 
 // Model disabled while the registration was in flight, with the switch still
@@ -909,8 +909,8 @@ TEST_P(OnDeviceSpeechModelsComponentInstallerUnitTest,
 
   base::test::TestFuture<bool> future;
   MaybeRegisterOnDeviceSpeechModelsComponent(model(), future.GetCallback());
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, false);
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, true);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, false);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, true);
   local_state_->SetBoolean(EnabledPref(), true);
 
   EXPECT_TRUE(future.Get());
@@ -1030,7 +1030,7 @@ TEST_P(OnDeviceSpeechModelsComponentInstallerUnitTest,
   ASSERT_TRUE(WaitForDownloadRequests(2));
   ASSERT_NE(nullptr, cus_observer_);
 
-  local_state_->SetBoolean(prefs::kBraveLocalAIEnabled, false);
+  local_state_->SetBoolean(prefs::kCruxLocalAIEnabled, false);
 
   EXPECT_FALSE(future.Get());
   EXPECT_EQ(nullptr, cus_observer_);
@@ -1153,14 +1153,14 @@ INSTANTIATE_TEST_SUITE_P(
       return info.param == kEnglish ? "English" : "Multilingual";
     });
 
-// Tests that `kBraveOnDeviceSpeechMultilingual` off takes the multilingual
+// Tests that `kCruxOnDeviceSpeechMultilingual` off takes the multilingual
 // model away. The model goes off disk, its pref is cleared and a request for it
 // is refused.
 TEST_F(OnDeviceSpeechMultilingualModelComponentInstallerUnitTest,
        MultilingualFeatureOffRemovesTheModel) {
   base::test::ScopedFeatureList disabled;
-  disabled.InitWithFeatures({kBraveOnDeviceSpeechRecognition},
-                            {kBraveOnDeviceSpeechMultilingual});
+  disabled.InitWithFeatures({kCruxOnDeviceSpeechRecognition},
+                            {kCruxOnDeviceSpeechMultilingual});
 
   // Also checks that the pref is cleared.
   ExpectNoRegistrationAndDeletedCopy();
@@ -1169,13 +1169,13 @@ TEST_F(OnDeviceSpeechMultilingualModelComponentInstallerUnitTest,
   EXPECT_FALSE(refused.Get());
 }
 
-// Tests that `kBraveOnDeviceSpeechMultilingual` off leaves the English model
+// Tests that `kCruxOnDeviceSpeechMultilingual` off leaves the English model
 // alone. The model registers, and stays installed and enabled.
 TEST_F(OnDeviceSpeechEnglishModelComponentInstallerUnitTest,
        MultilingualFeatureOffKeepsTheModel) {
   base::test::ScopedFeatureList disabled;
-  disabled.InitWithFeatures({kBraveOnDeviceSpeechRecognition},
-                            {kBraveOnDeviceSpeechMultilingual});
+  disabled.InitWithFeatures({kCruxOnDeviceSpeechRecognition},
+                            {kCruxOnDeviceSpeechMultilingual});
 
   auto* state = OnDeviceSpeechModelsState::GetInstance();
   state->SetInstallDir(model(), install_dir_);

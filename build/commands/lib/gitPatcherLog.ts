@@ -17,7 +17,7 @@ type PatchStatus = {
 
 export function printFailedPatchesInJsonFormat(
   allPatchStatus: PatchStatus[],
-  bravePath: string,
+  cruxPath: string,
 ) {
   const failedPatches = allPatchStatus.filter((patch) => patch.error)
   if (!failedPatches.length) {
@@ -26,10 +26,10 @@ export function printFailedPatchesInJsonFormat(
 
   const patchFailuresOutput = failedPatches.map((patchStatus: PatchStatus) => {
     return {
-      // Trimming the patch path to be relative to the brave core repo. We skip
+      // Trimming the patch path to be relative to the crux core repo. We skip
       // the first character to avoid the trailing slash from the absolute
       // path.
-      patchPath: patchStatus.patchPath.replace(bravePath, '').substring(1),
+      patchPath: patchStatus.patchPath.replace(cruxPath, '').substring(1),
       reason: getReasonName(patchStatus.reason),
       path: patchStatus.path,
     }

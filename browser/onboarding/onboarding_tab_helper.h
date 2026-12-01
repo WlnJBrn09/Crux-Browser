@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_ONBOARDING_ONBOARDING_TAB_HELPER_H_
-#define BRAVE_BROWSER_ONBOARDING_ONBOARDING_TAB_HELPER_H_
+#ifndef CRUX_BROWSER_ONBOARDING_ONBOARDING_TAB_HELPER_H_
+#define CRUX_BROWSER_ONBOARDING_ONBOARDING_TAB_HELPER_H_
 
 #include <memory>
 #include <string>
@@ -29,8 +29,8 @@ namespace onboarding {
 void RegisterLocalStatePrefs(PrefRegistrySimple* registry);
 }  // namespace onboarding
 
-// Highlights the Brave Shields icon once, for users who installed Brave in the
-// last seven days. Owned by BraveTabFeatures.
+// Highlights the Crux Shields icon once, for users who installed Crux in the
+// last seven days. Owned by CruxTabFeatures.
 class OnboardingTabHelper : public tabs::ContentsObservingTabFeature {
  public:
   using WebContentsCallback =
@@ -75,9 +75,9 @@ class OnboardingTabHelper : public tabs::ContentsObservingTabFeature {
 
   void SetCanHighlight();
   void OnSevenDaysPassedSinceFirstRunChecked(bool passed);
-  void PerformBraveShieldsChecksAndShowHelpBubble();
-  bool CanHighlightBraveShields();
-  void ShowBraveHelpBubbleView();
+  void PerformCruxShieldsChecksAndShowHelpBubble();
+  bool CanHighlightCruxShields();
+  void ShowCruxHelpBubbleView();
   std::string GetTextForOnboardingShieldsBubble();
   void CleanUp();
 
@@ -93,4 +93,4 @@ class OnboardingTabHelper : public tabs::ContentsObservingTabFeature {
   base::WeakPtrFactory<OnboardingTabHelper> weak_factory_{this};
 };
 
-#endif  // BRAVE_BROWSER_ONBOARDING_ONBOARDING_TAB_HELPER_H_
+#endif  // CRUX_BROWSER_ONBOARDING_ONBOARDING_TAB_HELPER_H_

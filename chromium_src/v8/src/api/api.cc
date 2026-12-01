@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/v8/include/v8-isolate-page-graph-utils.h"
+#include "crux/v8/include/v8-isolate-page-graph-utils.h"
 
 #include <v8/src/api/api.cc>
 
-#if BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#if BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)
 
 namespace v8::page_graph {
 
@@ -29,4 +29,4 @@ void SetPageGraphDelegate(Isolate* isolate,
 
 }  // namespace v8::page_graph
 
-#endif  // BUILDFLAG(ENABLE_BRAVE_PAGE_GRAPH)
+#endif  // BUILDFLAG(ENABLE_CRUX_PAGE_GRAPH)

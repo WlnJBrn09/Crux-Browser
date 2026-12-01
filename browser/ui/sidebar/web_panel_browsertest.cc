@@ -18,29 +18,29 @@
 #include "base/test/run_until.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/test/values_test_util.h"
-#include "brave/browser/ui/browser_commands.h"
-#include "brave/browser/ui/sidebar/sidebar_browsertest_base.h"
-#include "brave/browser/ui/sidebar/sidebar_controller.h"
-#include "brave/browser/ui/sidebar/sidebar_model.h"
-#include "brave/browser/ui/sidebar/sidebar_service_factory.h"
-#include "brave/browser/ui/sidebar/sidebar_utils.h"
-#include "brave/browser/ui/sidebar/sidebar_web_panel_controller.h"
-#include "brave/browser/ui/tabs/brave_tab_menu_model.h"
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
-#include "brave/browser/ui/views/animations/web_panel_animations.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
-#include "brave/browser/ui/views/frame/split_view/brave_multi_contents_view.h"
-#include "brave/browser/ui/views/sidebar/sidebar_container_view.h"
-#include "brave/browser/ui/views/sidebar/sidebar_item_view.h"
-#include "brave/browser/ui/views/sidebar/sidebar_items_contents_view.h"
-#include "brave/browser/ui/views/tabs/brave_browser_tab_strip_controller.h"
-#include "brave/common/pref_names.h"
-#include "brave/components/brave_talk/buildflags/buildflags.h"
-#include "brave/components/sidebar/browser/constants.h"
-#include "brave/components/sidebar/browser/pref_names.h"
-#include "brave/components/sidebar/browser/sidebar_item.h"
-#include "brave/components/sidebar/browser/sidebar_service.h"
-#include "brave/components/sidebar/common/features.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/browser/ui/sidebar/sidebar_browsertest_base.h"
+#include "crux/browser/ui/sidebar/sidebar_controller.h"
+#include "crux/browser/ui/sidebar/sidebar_model.h"
+#include "crux/browser/ui/sidebar/sidebar_service_factory.h"
+#include "crux/browser/ui/sidebar/sidebar_utils.h"
+#include "crux/browser/ui/sidebar/sidebar_web_panel_controller.h"
+#include "crux/browser/ui/tabs/crux_tab_menu_model.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/browser/ui/views/animations/web_panel_animations.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/browser/ui/views/frame/split_view/crux_multi_contents_view.h"
+#include "crux/browser/ui/views/sidebar/sidebar_container_view.h"
+#include "crux/browser/ui/views/sidebar/sidebar_item_view.h"
+#include "crux/browser/ui/views/sidebar/sidebar_items_contents_view.h"
+#include "crux/browser/ui/views/tabs/crux_browser_tab_strip_controller.h"
+#include "crux/common/pref_names.h"
+#include "crux/components/crux_talk/buildflags/buildflags.h"
+#include "crux/components/sidebar/browser/constants.h"
+#include "crux/components/sidebar/browser/pref_names.h"
+#include "crux/components/sidebar/browser/sidebar_item.h"
+#include "crux/components/sidebar/browser/sidebar_service.h"
+#include "crux/components/sidebar/common/features.h"
 #include "chrome/app/chrome_command_ids.h"
 #include "chrome/browser/prefs/session_startup_pref.h"
 #include "chrome/browser/profiles/profile.h"
@@ -138,7 +138,7 @@ class WebPanelBrowserTest : public SidebarBrowserTest {
     SCOPED_TRACE(location.ToString());
 
     auto* container = views::AsViewClass<ContentsContainerView>(
-        GetBraveMultiContentsView()->GetWebPanelContainerForTesting());
+        GetCruxMultiContentsView()->GetWebPanelContainerForTesting());
     ASSERT_TRUE(container);
     auto* close_button = container->mini_toolbar()->close_button_for_testing();
     ASSERT_TRUE(close_button->GetVisible());
@@ -151,7 +151,7 @@ class WebPanelBrowserTest : public SidebarBrowserTest {
   }
 
   bool ShouldUseRoundedCorners() const {
-    return BraveBrowserView::ShouldUseBraveWebViewRoundedCornersForContents(
+    return CruxBrowserView::ShouldUseCruxWebViewRoundedCornersForContents(
         browser());
   }
 
@@ -166,7 +166,7 @@ class WebPanelBrowserTest : public SidebarBrowserTest {
 
   gfx::RoundedCornersF WebPanelRadii() {
     auto* contents_view = views::AsViewClass<ContentsWebView>(
-        GetBraveMultiContentsView()->GetWebPanelContentsViewForTesting());
+        GetCruxMultiContentsView()->GetWebPanelContentsViewForTesting());
     CHECK(contents_view);
     return contents_view->GetBackgroundRadii();
   }
@@ -197,14 +197,14 @@ class WebPanelSessionRestoreBrowserTest : public WebPanelBrowserTest {
   }
 };
 
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-// Brave Talk is the only built-in item declared as a web panel.
-IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest, BraveTalkOpensWebPanel) {
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+// Crux Talk is the only built-in item declared as a web panel.
+IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest, CruxTalkOpensWebPanel) {
   const auto talk_index =
-      model()->GetIndexOf(SidebarItem::BuiltInItemType::kBraveTalk);
+      model()->GetIndexOf(SidebarItem::BuiltInItemType::kCruxTalk);
   ASSERT_TRUE(talk_index);
   const auto talk_item = model()->GetAllSidebarItems()[*talk_index];
-  EXPECT_EQ(GURL(kBraveTalkURL), talk_item.url);
+  EXPECT_EQ(GURL(kCruxTalkURL), talk_item.url);
   EXPECT_EQ(SidebarItem::PanelType::kWebPanel, talk_item.panel_type);
   EXPECT_TRUE(talk_item.is_web_panel_type());
   EXPECT_TRUE(talk_item.opens_in_panel());
@@ -219,12 +219,12 @@ IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest, BraveTalkOpensWebPanel) {
   // Pressing opens Talk in the web panel's own pinned tab and leaves the
   // active tab alone.
   controller()->OnItemPressed(*talk_index);
-  EXPECT_TRUE(GetBraveMultiContentsView()->IsWebPanelVisible());
+  EXPECT_TRUE(GetCruxMultiContentsView()->IsWebPanelVisible());
   ASSERT_EQ(2, tab_strip_model->count());
   auto* panel_contents = tab_strip_model->GetTabAtIndex(0)->GetContents();
   EXPECT_TRUE(tab_strip_model->GetTabAtIndex(0)->IsPinned());
   EXPECT_EQ(panel_contents, web_panel_controller()->panel_contents());
-  EXPECT_EQ(GURL(kBraveTalkURL), panel_contents->GetVisibleURL());
+  EXPECT_EQ(GURL(kCruxTalkURL), panel_contents->GetVisibleURL());
   EXPECT_EQ(initial_url,
             tab_strip_model->GetActiveWebContents()->GetVisibleURL());
   EXPECT_EQ(talk_index, model()->active_index());
@@ -232,16 +232,16 @@ IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest, BraveTalkOpensWebPanel) {
   // Pressing the active item toggles the panel off.
   controller()->OnItemPressed(*talk_index);
   EXPECT_FALSE(web_panel_controller()->panel_contents());
-  EXPECT_FALSE(GetBraveMultiContentsView()->IsWebPanelVisible());
+  EXPECT_FALSE(GetCruxMultiContentsView()->IsWebPanelVisible());
   EXPECT_EQ(1, tab_strip_model->count());
   EXPECT_FALSE(model()->active_index());
 }
 
 // Without the feature, Talk keeps its declared type but behaves like a
 // shortcut item.
-IN_PROC_BROWSER_TEST_F(WebPanelDisabledBrowserTest, BraveTalkOpensInTab) {
+IN_PROC_BROWSER_TEST_F(WebPanelDisabledBrowserTest, CruxTalkOpensInTab) {
   const auto talk_index =
-      model()->GetIndexOf(SidebarItem::BuiltInItemType::kBraveTalk);
+      model()->GetIndexOf(SidebarItem::BuiltInItemType::kCruxTalk);
   ASSERT_TRUE(talk_index);
   const auto talk_item = model()->GetAllSidebarItems()[*talk_index];
   EXPECT_EQ(SidebarItem::PanelType::kWebPanel, talk_item.panel_type);
@@ -251,15 +251,15 @@ IN_PROC_BROWSER_TEST_F(WebPanelDisabledBrowserTest, BraveTalkOpensInTab) {
 
   // There is no web panel to open into.
   EXPECT_FALSE(
-      GetBraveMultiContentsView()->GetWebPanelContentsViewForTesting());
+      GetCruxMultiContentsView()->GetWebPanelContentsViewForTesting());
 
   auto* tab_strip_model = browser()->tab_strip_model();
   ASSERT_EQ(1, tab_strip_model->count());
-  ASSERT_NE(GURL(kBraveTalkURL),
+  ASSERT_NE(GURL(kCruxTalkURL),
             tab_strip_model->GetActiveWebContents()->GetVisibleURL());
 
   controller()->OnItemPressed(*talk_index);
-  EXPECT_EQ(GURL(kBraveTalkURL),
+  EXPECT_EQ(GURL(kCruxTalkURL),
             tab_strip_model->GetActiveWebContents()->GetVisibleURL());
   EXPECT_EQ(1, tab_strip_model->count());
   EXPECT_FALSE(model()->active_index());
@@ -269,15 +269,15 @@ IN_PROC_BROWSER_TEST_F(WebPanelDisabledBrowserTest, BraveTalkOpensInTab) {
 // AddItemForSidePanelIdIfNeeded() walks on every side panel show. It must not
 // be mistaken for a side panel item there, which would terminate in
 // SidePanelIdFromSideBarItemType().
-IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest, SidePanelAfterHidingBraveTalk) {
+IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest, SidePanelAfterHidingCruxTalk) {
   auto* service = SidebarServiceFactory::GetForProfile(browser()->GetProfile());
   const auto talk_index =
-      model()->GetIndexOf(SidebarItem::BuiltInItemType::kBraveTalk);
+      model()->GetIndexOf(SidebarItem::BuiltInItemType::kCruxTalk);
   ASSERT_TRUE(talk_index);
   ASSERT_TRUE(model()->GetAllSidebarItems()[*talk_index].is_web_panel_type());
 
   service->RemoveItemAt(*talk_index);
-  ASSERT_FALSE(model()->GetIndexOf(SidebarItem::BuiltInItemType::kBraveTalk));
+  ASSERT_FALSE(model()->GetIndexOf(SidebarItem::BuiltInItemType::kCruxTalk));
   ASSERT_FALSE(service->GetHiddenDefaultSidebarItems().empty());
 
   const auto bookmarks_index =
@@ -287,22 +287,22 @@ IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest, SidePanelAfterHidingBraveTalk) {
   ASSERT_TRUE(
       base::test::RunUntil([&]() { return GetSidePanel()->GetVisible(); }));
   EXPECT_EQ(bookmarks_index, model()->active_index());
-  EXPECT_FALSE(GetBraveMultiContentsView()->IsWebPanelVisible());
+  EXPECT_FALSE(GetCruxMultiContentsView()->IsWebPanelVisible());
 }
-#endif  // BUILDFLAG(ENABLE_BRAVE_TALK)
+#endif  // BUILDFLAG(ENABLE_CRUX_TALK)
 
 IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest, WebPanelForcesRoundedCornersTest) {
   browser()->GetProfile()->GetPrefs()->SetBoolean(kWebViewRoundedCorners,
                                                   false);
   RunScheduledLayouts();
 
-  ASSERT_FALSE(GetBraveMultiContentsView()->IsWebPanelVisible());
+  ASSERT_FALSE(GetCruxMultiContentsView()->IsWebPanelVisible());
   EXPECT_FALSE(ShouldUseRoundedCorners());
   EXPECT_TRUE(ContentsRadii().IsEmpty());
 
   OpenWebPanel(GURL(kTestWebPanelURL));
   RunScheduledLayouts();
-  ASSERT_TRUE(GetBraveMultiContentsView()->IsWebPanelVisible());
+  ASSERT_TRUE(GetCruxMultiContentsView()->IsWebPanelVisible());
 
   EXPECT_TRUE(ShouldUseRoundedCorners());
   EXPECT_FALSE(ContentsRadii().IsEmpty());
@@ -310,14 +310,14 @@ IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest, WebPanelForcesRoundedCornersTest) {
 
   web_panel_controller()->CloseWebPanel();
   ASSERT_TRUE(base::test::RunUntil(
-      [&]() { return !GetBraveMultiContentsView()->IsWebPanelVisible(); }));
+      [&]() { return !GetCruxMultiContentsView()->IsWebPanelVisible(); }));
   RunScheduledLayouts();
 
   EXPECT_FALSE(ShouldUseRoundedCorners());
   EXPECT_TRUE(ContentsRadii().IsEmpty());
 }
 
-// Regression test for a crash caused by BraveMultiContentsView's web-panel
+// Regression test for a crash caused by CruxMultiContentsView's web-panel
 // container never being registered in
 // MultiContentsView::container_focusable_map_, which left
 // BrowserView::MaybeUpdateStoredFocusForWebContents() dereferencing a null
@@ -345,7 +345,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest,
   // Open the web panel. This creates a pinned tab for it at index 0, without
   // making it the active/foreground tab.
   controller()->OnItemPressed(web_panel_item_index);
-  ASSERT_TRUE(GetBraveMultiContentsView()->IsWebPanelVisible());
+  ASSERT_TRUE(GetCruxMultiContentsView()->IsWebPanelVisible());
   ASSERT_EQ(3, tab_strip_model->count());
   ASSERT_EQ(tab_strip_model->GetTabAtIndex(0)->GetContents(),
             web_panel_controller()->panel_contents());
@@ -354,11 +354,11 @@ IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest,
   // trigger the crash because the panel's WebContents has never held focus
   // yet (matches the existing WebPanelTest coverage).
   tab_strip_model->ActivateTabAt(0);
-  ASSERT_TRUE(GetBraveMultiContentsView()->IsWebPanelVisible());
+  ASSERT_TRUE(GetCruxMultiContentsView()->IsWebPanelVisible());
 
   // Force real UI focus onto the panel's contents view.
-  GetBraveMultiContentsView()->GetActiveContentsView()->RequestFocus();
-  ASSERT_TRUE(GetBraveMultiContentsView()->GetActiveContentsView()->HasFocus());
+  GetCruxMultiContentsView()->GetActiveContentsView()->RequestFocus();
+  ASSERT_TRUE(GetCruxMultiContentsView()->GetActiveContentsView()->HasFocus());
 
   // Switch to another tab. This stores the focused view against the panel's
   // WebContents via ChromeWebContentsViewFocusHelper::StoreFocus().
@@ -371,10 +371,10 @@ IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest,
   // If we get here, the crash didn't happen. Sanity-check the panel still
   // works correctly afterwards.
   EXPECT_EQ(0, tab_strip_model->active_index());
-  EXPECT_TRUE(GetBraveMultiContentsView()->IsWebPanelVisible());
+  EXPECT_TRUE(GetCruxMultiContentsView()->IsWebPanelVisible());
   EXPECT_EQ(
       web_panel_controller()->panel_contents(),
-      GetBraveMultiContentsView()->GetActiveContentsView()->GetWebContents());
+      GetCruxMultiContentsView()->GetActiveContentsView()->GetWebContents());
 }
 
 // Dragging the resize area between the contents area and the panel changes
@@ -394,7 +394,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest, WebPanelResize) {
       model()->GetAllSidebarItems()[web_panel_item_index].is_web_panel_type());
   controller()->OnItemPressed(web_panel_item_index);
 
-  auto* multi_contents_view = GetBraveMultiContentsView();
+  auto* multi_contents_view = GetCruxMultiContentsView();
   ASSERT_TRUE(multi_contents_view->IsWebPanelVisible());
 
   auto* resize_area = multi_contents_view->web_panel_resize_area_for_testing();
@@ -487,7 +487,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest, WebPanelResizeThenShrinkHost) {
       model()->GetAllSidebarItems()[web_panel_item_index].is_web_panel_type());
   controller()->OnItemPressed(web_panel_item_index);
 
-  auto* multi_contents_view = GetBraveMultiContentsView();
+  auto* multi_contents_view = GetCruxMultiContentsView();
   ASSERT_TRUE(multi_contents_view->IsWebPanelVisible());
   auto* resize_area = multi_contents_view->web_panel_resize_area_for_testing();
   ASSERT_TRUE(resize_area);
@@ -550,7 +550,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest, WebPanelPositionInRTLTest) {
 
   OpenWebPanel(GURL(kTestWebPanelURL));
 
-  auto* multi_contents_view = GetBraveMultiContentsView();
+  auto* multi_contents_view = GetCruxMultiContentsView();
   ASSERT_TRUE(multi_contents_view->IsWebPanelVisible());
   auto* panel_contents_view =
       multi_contents_view->GetWebPanelContentsViewForTesting();
@@ -647,7 +647,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest, WebPanelItemActiveStateTest) {
   SimulateSidebarItemClickAt(index_a);
   EXPECT_EQ(model()->active_index(), index_a);
   EXPECT_EQ(views::InkDropState::ACTIVATED, ink_drop_state_at(index_a));
-  EXPECT_TRUE(GetBraveMultiContentsView()->IsWebPanelVisible());
+  EXPECT_TRUE(GetCruxMultiContentsView()->IsWebPanelVisible());
 
   // Switching panels moves the highlight.
   SimulateSidebarItemClickAt(index_b);
@@ -675,7 +675,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest, WebPanelItemActiveStateTest) {
   ASSERT_TRUE(
       base::test::RunUntil([&]() { return panel_ui->IsSidePanelShowing(); }));
   EXPECT_FALSE(web_panel_controller()->panel_contents());
-  EXPECT_FALSE(GetBraveMultiContentsView()->IsWebPanelVisible());
+  EXPECT_FALSE(GetCruxMultiContentsView()->IsWebPanelVisible());
   EXPECT_EQ(views::InkDropState::HIDDEN, ink_drop_state_at(index_b));
   const auto side_panel_item_index =
       model()->GetIndexOf(SidebarItem::BuiltInItemType::kBookmarks);
@@ -731,7 +731,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest, CloseButtonClosesWebPanel) {
 
   ASSERT_TRUE(base::test::RunUntil(
       [&]() { return !web_panel_controller()->HasOpenPanel(); }));
-  EXPECT_FALSE(GetBraveMultiContentsView()->IsWebPanelVisible());
+  EXPECT_FALSE(GetCruxMultiContentsView()->IsWebPanelVisible());
   EXPECT_EQ(1, tab_model()->count());
   EXPECT_TRUE(tab_restore_service->entries().empty())
       << "the web panel's pinned tab is restorable";
@@ -776,14 +776,14 @@ IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest,
   controller()->OnItemPressed(web_panel_index);
   EXPECT_EQ(SidePanel::State::kClosed, side_panel->state());
   EXPECT_FALSE(side_panel->GetVisible());
-  ASSERT_TRUE(GetBraveMultiContentsView()->IsWebPanelVisible());
+  ASSERT_TRUE(GetCruxMultiContentsView()->IsWebPanelVisible());
 
   // The same open now skips the animation, because it replaces the web panel.
   panel_ui->Show(SidePanelEntryId::kBookmarks);
   EXPECT_EQ(SidePanel::State::kOpen, side_panel->state());
   ASSERT_TRUE(side_panel->GetVisible());
   // Showing the side panel is what closed the web panel.
-  ASSERT_FALSE(GetBraveMultiContentsView()->IsWebPanelVisible());
+  ASSERT_FALSE(GetCruxMultiContentsView()->IsWebPanelVisible());
 
   // Closing on its own animates out and stays on screen meanwhile.
   panel_ui->Close();
@@ -796,7 +796,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest,
   controller()->OnItemPressed(web_panel_index);
   EXPECT_EQ(SidePanel::State::kClosed, side_panel->state());
   EXPECT_FALSE(side_panel->GetVisible());
-  EXPECT_TRUE(GetBraveMultiContentsView()->IsWebPanelVisible());
+  EXPECT_TRUE(GetCruxMultiContentsView()->IsWebPanelVisible());
 }
 
 // The web panel is backed by a pinned tab, so it has to be closed while the
@@ -956,7 +956,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest,
   // Keeps the process alive once |browser()| goes away.
   ASSERT_TRUE(CreateBrowser(browser()->GetProfile()));
   ASSERT_TRUE(browser()->GetProfile()->GetPrefs()->GetBoolean(
-      brave_tabs::kEnableClosingLastTab));
+      crux_tabs::kEnableClosingLastTab));
 
   // Held before the panel opens, so normal_contents->Close() is unambiguously
   // closing the user's own tab and can't silently become the panel's.
@@ -984,7 +984,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest,
 IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest,
                        ClosingLastTabWithWebPanelAddsNewTabWhenPrefIsOff) {
   browser()->GetProfile()->GetPrefs()->SetBoolean(
-      brave_tabs::kEnableClosingLastTab, false);
+      crux_tabs::kEnableClosingLastTab, false);
   // Navigated away from the new tab URL so the added tab is distinguishable.
   ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), GURL(kRegularTabURL)));
   auto* normal_contents = tab_model()->GetActiveWebContents();
@@ -1002,7 +1002,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest,
   }));
   // The panel is window-level UI, so it outlives the tab it was opened beside.
   EXPECT_TRUE(web_panel_controller()->HasOpenPanel());
-  EXPECT_TRUE(GetBraveMultiContentsView()->IsWebPanelVisible());
+  EXPECT_TRUE(GetCruxMultiContentsView()->IsWebPanelVisible());
   EXPECT_EQ(1u, GlobalBrowserCollection::GetInstance()->GetSize());
 }
 
@@ -1011,7 +1011,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest,
 IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest,
                        UserPinnedTabKeepsWindowOpenWithWebPanel) {
   ASSERT_TRUE(browser()->GetProfile()->GetPrefs()->GetBoolean(
-      brave_tabs::kEnableClosingLastTab));
+      crux_tabs::kEnableClosingLastTab));
 
   auto* normal_contents = tab_model()->GetActiveWebContents();
 
@@ -1041,7 +1041,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest,
 IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest,
                        DetachingLastTabWithWebPanelClosesWindow) {
   browser()->GetProfile()->GetPrefs()->SetBoolean(
-      brave_tabs::kEnableClosingLastTab, false);
+      crux_tabs::kEnableClosingLastTab, false);
   auto* browser2 = CreateBrowser(browser()->GetProfile());
   ASSERT_TRUE(browser2);
 
@@ -1067,7 +1067,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest,
 IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest,
                        DeferredCloseGivesUpWhenTabArrives) {
   browser()->GetProfile()->GetPrefs()->SetBoolean(
-      brave_tabs::kEnableClosingLastTab, false);
+      crux_tabs::kEnableClosingLastTab, false);
   auto* browser2 = CreateBrowser(browser()->GetProfile());
   ASSERT_TRUE(browser2);
 
@@ -1157,7 +1157,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelBeforeUnloadBrowserTest,
   // Keeps the process alive once |browser()| goes away.
   ASSERT_TRUE(CreateBrowser(browser()->GetProfile()));
   ASSERT_TRUE(browser()->GetProfile()->GetPrefs()->GetBoolean(
-      brave_tabs::kEnableClosingLastTab));
+      crux_tabs::kEnableClosingLastTab));
 
   auto* normal_contents = tab_model()->GetActiveWebContents();
   auto* panel_contents = OpenWebPanelWithBeforeUnload();
@@ -1345,13 +1345,13 @@ class WebPanelAnimationBrowserTest : public WebPanelBrowserTest {
   // zero-width rect for it, and ApplyLayout() skips empty bounds, so the
   // container keeps whatever width it last had.
   int LaidOutPanelWidth() {
-    auto* container = GetBraveMultiContentsView()
+    auto* container = GetCruxMultiContentsView()
                           ->GetWebPanelContainerForTesting();  // IN-TEST
     return container && container->GetVisible() ? container->width() : 0;
   }
 
   int LaidOutContentsWidth() {
-    return GetBraveMultiContentsView()
+    return GetCruxMultiContentsView()
         ->GetActiveContentsContainerView()
         ->width();
   }
@@ -1360,7 +1360,7 @@ class WebPanelAnimationBrowserTest : public WebPanelBrowserTest {
   // exactly, on every frame of the animation.
   void ExpectStripTilesHost(const base::Location& location = FROM_HERE) {
     SCOPED_TRACE(location.ToString());
-    auto* multi_contents_view = GetBraveMultiContentsView();
+    auto* multi_contents_view = GetCruxMultiContentsView();
     auto* resize_area =
         multi_contents_view->web_panel_resize_area_for_testing();  // IN-TEST
     EXPECT_EQ(
@@ -1377,7 +1377,7 @@ class WebPanelAnimationBrowserTest : public WebPanelBrowserTest {
 // The panel is on screen from the first frame, and its strip grows into place
 // rather than appearing at full width.
 IN_PROC_BROWSER_TEST_F(WebPanelAnimationBrowserTest, OpenGrowsTheStrip) {
-  auto* multi_contents_view = GetBraveMultiContentsView();
+  auto* multi_contents_view = GetCruxMultiContentsView();
 
   auto* service = SidebarServiceFactory::GetForProfile(browser()->GetProfile());
   service->AddItem(
@@ -1418,7 +1418,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelAnimationBrowserTest, CloseKeepsTabUntilTheEnd) {
   OpenWebPanel(GURL(kTestWebPanelURL));
   FinishAnimation();
 
-  auto* multi_contents_view = GetBraveMultiContentsView();
+  auto* multi_contents_view = GetCruxMultiContentsView();
   const int target_width =
       multi_contents_view->web_panel_width_for_testing();  // IN-TEST
   const int tab_count = tab_model()->count();
@@ -1458,7 +1458,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelAnimationBrowserTest,
   OpenWebPanel(GURL(kTestWebPanelURL));
   FinishAnimation();
 
-  auto* multi_contents_view = GetBraveMultiContentsView();
+  auto* multi_contents_view = GetCruxMultiContentsView();
   const int target_width =
       multi_contents_view->web_panel_width_for_testing();  // IN-TEST
   const int tab_count = tab_model()->count();
@@ -1513,7 +1513,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelAnimationBrowserTest, ReopenMidCloseReverses) {
   EXPECT_GE(*reversed_value, *midway_value);
 
   FinishAnimation();
-  auto* multi_contents_view = GetBraveMultiContentsView();
+  auto* multi_contents_view = GetCruxMultiContentsView();
   RunScheduledLayouts();
   EXPECT_TRUE(multi_contents_view->IsWebPanelVisible());
   EXPECT_EQ(multi_contents_view->web_panel_width_for_testing(),  // IN-TEST
@@ -1532,7 +1532,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelAnimationBrowserTest, SwapDoesNotAnimate) {
   controller()->OnItemPressed(items - 2);
   FinishAnimation();
 
-  auto* multi_contents_view = GetBraveMultiContentsView();
+  auto* multi_contents_view = GetCruxMultiContentsView();
   RunScheduledLayouts();
   const int width_before = LaidOutPanelWidth();
   ASSERT_GT(width_before, 0);
@@ -1558,7 +1558,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelAnimationBrowserTest,
   panel_ui->SetNoDelaysForTesting(true);
   auto* side_panel = GetSidePanel();
 
-  auto* multi_contents_view = GetBraveMultiContentsView();
+  auto* multi_contents_view = GetCruxMultiContentsView();
   auto* service = SidebarServiceFactory::GetForProfile(browser()->GetProfile());
   service->AddItem(
       SidebarItem::CreateWebPanelItem(GURL(kTestWebPanelURL), u"title"));
@@ -1601,7 +1601,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelAnimationBrowserTest,
   OpenWebPanel(GURL(kTestWebPanelURL));
   FinishAnimation();
 
-  auto* multi_contents_view = GetBraveMultiContentsView();
+  auto* multi_contents_view = GetCruxMultiContentsView();
   web_panel_controller()->CloseWebPanel();
   ASSERT_TRUE(IsPanelAnimating());
   AdvanceAnimation(base::Milliseconds(175));
@@ -1630,7 +1630,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelAnimationBrowserTest,
   controller()->OnItemPressed(item_index);
   FinishAnimation();
 
-  auto* multi_contents_view = GetBraveMultiContentsView();
+  auto* multi_contents_view = GetCruxMultiContentsView();
   const int target_width =
       multi_contents_view->web_panel_width_for_testing();  // IN-TEST
 
@@ -1692,7 +1692,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelAnimationBrowserTest,
                        ReducedMotionIsSynchronous) {
   ForceReducedMotion();
 
-  auto* multi_contents_view = GetBraveMultiContentsView();
+  auto* multi_contents_view = GetCruxMultiContentsView();
 
   auto* service = SidebarServiceFactory::GetForProfile(browser()->GetProfile());
   service->AddItem(
@@ -1731,19 +1731,19 @@ class WebPanelSplitViewBrowserTest : public WebPanelBrowserTest {
 
  protected:
   // Builds the tab context menu for `tab_index` the way the tab strip does.
-  std::unique_ptr<BraveTabMenuModel> CreateTabMenuModelAt(int tab_index) {
-    auto* strip_controller = static_cast<BraveBrowserTabStripController*>(
+  std::unique_ptr<CruxTabMenuModel> CreateTabMenuModelAt(int tab_index) {
+    auto* strip_controller = static_cast<CruxBrowserTabStripController*>(
         BrowserView::GetBrowserViewForBrowser(browser())
             ->horizontal_tab_strip_for_testing()
             ->controller());
     menu_controller_ = std::make_unique<TabContextMenuController>(
         tab_model()->GetTabAtIndex(tab_index)->GetHandle(), strip_controller);
-    return std::make_unique<BraveTabMenuModel>(
+    return std::make_unique<CruxTabMenuModel>(
         menu_controller_.get(), TabMenuModelDelegate::From(browser()),
         tab_model(), tab_index);
   }
 
-  static bool HasAnySplitEntry(const BraveTabMenuModel& model) {
+  static bool HasAnySplitEntry(const CruxTabMenuModel& model) {
     return model.GetIndexOfCommandId(TabStripModel::CommandAddToSplit) ||
            model.GetIndexOfCommandId(
                TabStripModel::CommandSwapWithActiveSplit) ||
@@ -1805,22 +1805,22 @@ IN_PROC_BROWSER_TEST_F(WebPanelSplitViewBrowserTest,
                    ->GetIndexOfCommandId(TabStripModel::CommandAddToSplit));
 }
 
-// The split commands Brave owns are disabled for the same reason.
+// The split commands Crux owns are disabled for the same reason.
 IN_PROC_BROWSER_TEST_F(WebPanelSplitViewBrowserTest,
                        SplitCommandsDisabledWhilePanelIsActive) {
   OpenWebPanel(GURL(kTestWebPanelURL));
   chrome::AddTabAt(browser(), GURL(kRegularTabURL), -1, /*foreground=*/true);
-  ASSERT_TRUE(brave::CanOpenNewSplitTabsWithSideBySide(browser()));
+  ASSERT_TRUE(crux::CanOpenNewSplitTabsWithSideBySide(browser()));
 
   tab_model()->ActivateTabAt(PanelIndex());
   ASSERT_TRUE(IsWebPanelTabActive(browser()));
 
-  EXPECT_FALSE(brave::CanOpenNewSplitTabsWithSideBySide(browser()));
+  EXPECT_FALSE(crux::CanOpenNewSplitTabsWithSideBySide(browser()));
 
   // Selecting the panel's tab alongside a normal one must not enable tiling.
   tab_model()->SelectTabAt(tab_model()->count() - 1);
   ASSERT_EQ(2u, tab_model()->selection_model().size());
-  EXPECT_FALSE(brave::CanSplitTabsWithSideBySide(browser()));
+  EXPECT_FALSE(crux::CanSplitTabsWithSideBySide(browser()));
 }
 
 // IDC_NEW_SPLIT_TAB splits the active tab. Its enabled state is upstream's, so

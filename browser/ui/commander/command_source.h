@@ -8,8 +8,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef BRAVE_BROWSER_UI_COMMANDER_COMMAND_SOURCE_H_
-#define BRAVE_BROWSER_UI_COMMANDER_COMMAND_SOURCE_H_
+#ifndef CRUX_BROWSER_UI_COMMANDER_COMMAND_SOURCE_H_
+#define CRUX_BROWSER_UI_COMMANDER_COMMAND_SOURCE_H_
 
 #include <memory>
 #include <utility>
@@ -108,4 +108,4 @@ struct CommandItem {
 
 }  // namespace commander
 
-#endif  // BRAVE_BROWSER_UI_COMMANDER_COMMAND_SOURCE_H_
+#endif  // CRUX_BROWSER_UI_COMMANDER_COMMAND_SOURCE_H_

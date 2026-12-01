@@ -11,20 +11,20 @@ import shutil
 from components import path_util
 
 from components.cloud_storage import CloudFolder, DownloadFileFromCloudStorage
-from components.version import BraveVersion
+from components.version import CruxVersion
 from components.git_tools import GetFileAtRevision
 from components.perf_test_utils import IsSha1Hash
 
 
-with path_util.SysPath(path_util.GetBraveScriptDir(), 0):
+with path_util.SysPath(path_util.GetCruxScriptDir(), 0):
   from lib.util import extract_zip
 
 
-def _GetProfileHash(profile: str, version: BraveVersion) -> str:
+def _GetProfileHash(profile: str, version: CruxVersion) -> str:
   if IsSha1Hash(profile):  # the explicit profile hash
     return profile
   sha1_filepath = os.path.join(
-    path_util.GetBravePerfProfileDir(), f'{profile}.zip.sha1'
+    path_util.GetCruxPerfProfileDir(), f'{profile}.zip.sha1'
   )
   sha1_fallback_filepath = sha1_filepath + '.fallback'
 
@@ -54,7 +54,7 @@ def _GetProfileHash(profile: str, version: BraveVersion) -> str:
 
 
 def GetProfilePath(
-  profile: str, work_directory: str, version: BraveVersion
+  profile: str, work_directory: str, version: CruxVersion
 ) -> str:
   assert profile != 'clean'
 
@@ -68,7 +68,7 @@ def GetProfilePath(
   else:
     sha1 = _GetProfileHash(profile, version)
     zip_path = os.path.join(
-      path_util.GetBravePerfProfileDir(), f'{profile}_{sha1}.zip'
+      path_util.GetCruxPerfProfileDir(), f'{profile}_{sha1}.zip'
     )
 
     if not os.path.isfile(zip_path):

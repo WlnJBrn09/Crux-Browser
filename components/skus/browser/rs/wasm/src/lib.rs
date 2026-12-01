@@ -41,20 +41,20 @@ extern "C" {
     #[wasm_bindgen(extends = :: js_sys :: Object)]
     pub type Chrome;
 
-    #[wasm_bindgen(structural, method, getter, js_name = braveSkus)]
-    pub fn braveSkus(this: &Chrome) -> Option<BraveSkus>;
+    #[wasm_bindgen(structural, method, getter, js_name = cruxSkus)]
+    pub fn cruxSkus(this: &Chrome) -> Option<CruxSkus>;
 
     #[wasm_bindgen(extends = :: js_sys :: Object)]
-    pub type BraveSkus;
+    pub type CruxSkus;
 
     #[wasm_bindgen(method)]
-    pub fn refresh_order(this: &BraveSkus, order_id: &str) -> js_sys::Promise;
+    pub fn refresh_order(this: &CruxSkus, order_id: &str) -> js_sys::Promise;
 
     #[wasm_bindgen(method)]
-    pub fn fetch_order_credentials(this: &BraveSkus, order_id: &str) -> js_sys::Promise;
+    pub fn fetch_order_credentials(this: &CruxSkus, order_id: &str) -> js_sys::Promise;
 
     #[wasm_bindgen(method)]
-    pub fn credential_summary(this: &BraveSkus, subdomain: Option<&str>) -> js_sys::Promise;
+    pub fn credential_summary(this: &CruxSkus, subdomain: Option<&str>) -> js_sys::Promise;
 }
 
 // TODO try to update to wasm-bindgen-futures 0.4
@@ -147,7 +147,7 @@ impl JSSDK {
             let window: ChromeWindow =
                 web_sys::window().ok_or("couldn't get window")?.dyn_into().unwrap();
             if let Some(chrome) = window.chrome() {
-                if let Some(skus) = chrome.braveSkus() {
+                if let Some(skus) = chrome.cruxSkus() {
                     return JsFuture::from(skus.refresh_order(&order_id)).await;
                 }
             }
@@ -195,7 +195,7 @@ impl JSSDK {
             let window: ChromeWindow =
                 web_sys::window().ok_or("couldn't get window")?.dyn_into().unwrap();
             if let Some(chrome) = window.chrome() {
-                if let Some(skus) = chrome.braveSkus() {
+                if let Some(skus) = chrome.cruxSkus() {
                     return JsFuture::from(skus.fetch_order_credentials(&order_id)).await;
                 }
             }
@@ -232,7 +232,7 @@ impl JSSDK {
 
             let window: ChromeWindow = window.dyn_into().unwrap();
             if let Some(chrome) = window.chrome() {
-                if let Some(skus) = chrome.braveSkus() {
+                if let Some(skus) = chrome.cruxSkus() {
                     return JsFuture::from(skus.credential_summary(Some(&subdomain))).await;
                 }
             }

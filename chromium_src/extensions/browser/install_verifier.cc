@@ -55,7 +55,7 @@
 
 #define IsUnpackedLocation(...)      \
   IsUnpackedLocation(__VA_ARGS__) || \
-      extensions_mv2::IsKnownBraveHostedExtension(extension->id())
+      extensions_mv2::IsKnownCruxHostedExtension(extension->id())
 
 #include <extensions/browser/install_verifier.cc>
 

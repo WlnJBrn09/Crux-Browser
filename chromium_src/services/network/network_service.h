@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_SERVICES_NETWORK_NETWORK_SERVICE_H_
-#define BRAVE_CHROMIUM_SRC_SERVICES_NETWORK_NETWORK_SERVICE_H_
+#ifndef CRUX_CHROMIUM_SRC_SERVICES_NETWORK_NETWORK_SERVICE_H_
+#define CRUX_CHROMIUM_SRC_SERVICES_NETWORK_NETWORK_SERVICE_H_
 
 #include "services/network/public/mojom/network_service.mojom.h"
 
@@ -22,4 +22,4 @@
 #undef UpdateKeyPinsList
 #undef DisableQuic
 
-#endif  // BRAVE_CHROMIUM_SRC_SERVICES_NETWORK_NETWORK_SERVICE_H_
+#endif  // CRUX_CHROMIUM_SRC_SERVICES_NETWORK_NETWORK_SERVICE_H_

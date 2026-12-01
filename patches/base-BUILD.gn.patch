@@ -1,12 +1,12 @@
 diff --git a/base/BUILD.gn b/base/BUILD.gn
-index 76fb572811d0984f38ed2a4aaec34db7bb3e3b45..7d7a90efe1a8d609809789a4e179937218d21868 100644
+index 76fb572811d0984f38ed2a4aaec34db7bb3e3b45..3c82c020c4a229b8ecefd9fd02c296f682802d55 100644
 --- a/base/BUILD.gn
 +++ b/base/BUILD.gn
 @@ -5316,6 +5316,7 @@ if (is_android) {
        "android/java/src/org/chromium/base/UserDataHost.java",
        "android/java/src/org/chromium/base/ValueChangedCallback.java",
      ]
-+    sources += brave_java_base_sources
++    sources += crux_java_base_sources
  
      resources_package = "org.chromium.base"
  
@@ -14,7 +14,7 @@ index 76fb572811d0984f38ed2a4aaec34db7bb3e3b45..7d7a90efe1a8d609809789a4e1799372
        "android/java/src/org/chromium/base/shared_preferences/SharedPreferencesManager.java",
        "android/java/src/org/chromium/base/shared_preferences/StrictPreferenceKeyChecker.java",
      ]
-+    sources += brave_base_shared_preferences_java_sources
++    sources += crux_base_shared_preferences_java_sources
    }
  
    android_library("flagged_apis_java") {

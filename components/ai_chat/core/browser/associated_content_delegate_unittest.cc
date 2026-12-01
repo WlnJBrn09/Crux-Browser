@@ -3,13 +3,13 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/associated_content_delegate.h"
+#include "crux/components/ai_chat/core/browser/associated_content_delegate.h"
 
 #include <string>
 
 #include "base/functional/callback_helpers.h"
 #include "base/scoped_observation.h"
-#include "brave/components/ai_chat/core/browser/test/mock_associated_content.h"
+#include "crux/components/ai_chat/core/browser/test/mock_associated_content.h"
 #include "testing/gmock/include/gmock/gmock.h"
 #include "testing/gtest/include/gtest/gtest.h"
 namespace ai_chat {
@@ -53,7 +53,7 @@ TEST(AssociatedContentDelegateTest, OnNewPage) {
   // Set initial content, as if we were on a page.
   delegate.SetContentId(5);
   delegate.SetUrl(GURL("https://www.brave.com"));
-  delegate.SetTitle(u"Brave");
+  delegate.SetTitle(u"Crux");
   delegate.SetTextContent("Content 1");
   delegate.GetContent(base::DoNothing());
 
@@ -65,7 +65,7 @@ TEST(AssociatedContentDelegateTest, OnNewPage) {
 
         // The cached content should not have been updated when the observer was
         // called.
-        EXPECT_EQ(delegate->title(), u"Brave");
+        EXPECT_EQ(delegate->title(), u"Crux");
         EXPECT_EQ(delegate->url(), GURL("https://www.brave.com"));
         EXPECT_EQ(delegate->uuid(), uuid);
         EXPECT_EQ(delegate->cached_page_content(),
@@ -92,7 +92,7 @@ TEST(AssociatedContentDelegateTest, DestroyNotificationShouldBeAbleToSnapshot) {
       .WillOnce([&uuid, &observer](AssociatedContentDelegate* delegate) {
         // In the destroy notification, the observer should have the most up to
         // date content.
-        EXPECT_EQ(delegate->title(), u"Brave");
+        EXPECT_EQ(delegate->title(), u"Crux");
         EXPECT_EQ(delegate->url(), GURL("https://www.brave.com"));
         EXPECT_EQ(delegate->uuid(), uuid);
         EXPECT_EQ(delegate->cached_page_content(),
@@ -111,7 +111,7 @@ TEST(AssociatedContentDelegateTest, DestroyNotificationShouldBeAbleToSnapshot) {
     // Set initial content, as if we were on a page.
     delegate.SetContentId(5);
     delegate.SetUrl(GURL("https://www.brave.com"));
-    delegate.SetTitle(u"Brave");
+    delegate.SetTitle(u"Crux");
     delegate.SetTextContent("Content 1");
     delegate.GetContent(base::DoNothing());
 
@@ -124,13 +124,13 @@ TEST(AssociatedContentDelegateTest, OnTitleChangedShouldProvideNewTitle) {
   testing::StrictMock<AssociatedContentSnapShotObserver> observer;
   EXPECT_CALL(observer, OnTitleChanged)
       .WillOnce([](AssociatedContentDelegate* delegate) {
-        EXPECT_EQ(delegate->title(), u"Braverer");
+        EXPECT_EQ(delegate->title(), u"Cruxrer");
       });
 
-  delegate.SetTitle(u"Brave");
+  delegate.SetTitle(u"Crux");
   observer.Observe(&delegate);
 
-  delegate.SetTitle(u"Braverer");
+  delegate.SetTitle(u"Cruxrer");
 
   testing::Mock::VerifyAndClearExpectations(&observer);
 }

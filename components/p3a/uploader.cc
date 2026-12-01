@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/p3a/uploader.h"
+#include "crux/components/p3a/uploader.h"
 
 #include <utility>
 
 #include "base/check.h"
 #include "base/strings/strcat.h"
 #include "base/strings/string_number_conversions.h"
-#include "brave/components/p3a/constellation_helper.h"
-#include "brave/components/p3a/metric_log_type.h"
-#include "brave/components/p3a/network_annotations.h"
-#include "brave/components/p3a/p3a_config.h"
+#include "crux/components/p3a/constellation_helper.h"
+#include "crux/components/p3a/metric_log_type.h"
+#include "crux/components/p3a/network_annotations.h"
+#include "crux/components/p3a/p3a_config.h"
 #include "services/network/public/cpp/resource_request.h"
 #include "services/network/public/cpp/shared_url_loader_factory.h"
 #include "services/network/public/cpp/simple_url_loader.h"
@@ -22,10 +22,10 @@ namespace p3a {
 
 namespace {
 
-constexpr char kBraveP3AHeader[] = "X-Brave-P3A";
-constexpr char kBraveP3AVersionHeader[] = "Brave-P3A-Version";
-constexpr char kBraveP3AConstellationThresholdHeader[] =
-    "Brave-P3A-Constellation-Threshold";
+constexpr char kCruxP3AHeader[] = "X-Brave-P3A";
+constexpr char kCruxP3AVersionHeader[] = "Crux-P3A-Version";
+constexpr char kCruxP3AConstellationThresholdHeader[] =
+    "Crux-P3A-Constellation-Threshold";
 
 constexpr size_t kCurrentP3AVersionValue = 3;
 
@@ -64,13 +64,13 @@ void Uploader::UploadLog(const std::string& compressed_log_data,
   resource_request->url =
       GetConstellationUploadURL(config_, log_type, upload_type);
   resource_request->headers.SetHeader(
-      kBraveP3AVersionHeader, base::NumberToString(kCurrentP3AVersionValue));
+      kCruxP3AVersionHeader, base::NumberToString(kCurrentP3AVersionValue));
 
   const size_t threshold =
       is_nebula ? kNebulaThreshold : kConstellationDefaultThreshold;
-  resource_request->headers.SetHeader(kBraveP3AConstellationThresholdHeader,
+  resource_request->headers.SetHeader(kCruxP3AConstellationThresholdHeader,
                                       base::NumberToString(threshold));
-  resource_request->headers.SetHeader(kBraveP3AHeader, "?1");
+  resource_request->headers.SetHeader(kCruxP3AHeader, "?1");
 
 #if defined(OFFICIAL_BUILD)
   CHECK(!resource_request->url.is_empty() &&

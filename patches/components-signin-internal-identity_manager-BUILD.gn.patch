@@ -1,12 +1,12 @@
 diff --git a/components/signin/internal/identity_manager/BUILD.gn b/components/signin/internal/identity_manager/BUILD.gn
-index c4038250c4d65947363c1aca91ab0158c4832ab9..cbb74b4cf72857b2e6134f4a11f4eebff829e5aa 100644
+index c4038250c4d65947363c1aca91ab0158c4832ab9..7a66bb2fb7f01af9bac4e8c975a14af1d3b3cc4f 100644
 --- a/components/signin/internal/identity_manager/BUILD.gn
 +++ b/components/signin/internal/identity_manager/BUILD.gn
 @@ -2,6 +2,7 @@
  # Use of this source code is governed by a BSD-style license that can be
  # found in the LICENSE file.
  
-+import("//brave/components/signin/internal/identity_manager/sources.gni")
++import("//crux/components/signin/internal/identity_manager/sources.gni")
  import("//components/signin/features.gni")
  
  # This target forms the core of the IdentityManager implementation
@@ -14,7 +14,7 @@ index c4038250c4d65947363c1aca91ab0158c4832ab9..cbb74b4cf72857b2e6134f4a11f4eebf
      "profile_oauth2_token_service_delegate.h",
      "profile_oauth2_token_service_observer.h",
    ]
-+  sources += brave_components_signin_internal_identity_manager_sources
++  sources += crux_components_signin_internal_identity_manager_sources
  
    public_deps = [
      ":capabilities",

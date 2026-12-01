@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#define BRAVE_COPY_WITH_DEFAULT_PORT                     \
+#define CRUX_COPY_WITH_DEFAULT_PORT                     \
   if (!text_records().empty()) {                         \
     std::vector<std::string> copy_text_records;          \
     for (const auto& record : text_records())            \
@@ -12,4 +12,4 @@
   }
 
 #include <net/dns/host_cache.cc>
-#undef BRAVE_COPY_WITH_DEFAULT_PORT
+#undef CRUX_COPY_WITH_DEFAULT_PORT

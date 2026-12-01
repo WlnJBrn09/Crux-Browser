@@ -17,18 +17,18 @@
 #include "base/test/run_until.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/test/test_future.h"
-#include "brave/browser/ai_chat/ai_chat_conversation_ui_browsertest_base.h"
-#include "brave/browser/ai_chat/ai_chat_service_factory.h"
-#include "brave/components/ai_chat/core/browser/conversation_handler.h"
-#include "brave/components/ai_chat/core/browser/engine/mock_engine_consumer.h"
-#include "brave/components/ai_chat/core/browser/tools/mock_tool.h"
-#include "brave/components/ai_chat/core/browser/tools/tool_provider.h"
-#include "brave/components/ai_chat/core/browser/tools/tool_utils.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/browser/ai_chat/ai_chat_conversation_ui_browsertest_base.h"
+#include "crux/browser/ai_chat/ai_chat_service_factory.h"
+#include "crux/components/ai_chat/core/browser/conversation_handler.h"
+#include "crux/components/ai_chat/core/browser/engine/mock_engine_consumer.h"
+#include "crux/components/ai_chat/core/browser/tools/mock_tool.h"
+#include "crux/components/ai_chat/core/browser/tools/tool_provider.h"
+#include "crux/components/ai_chat/core/browser/tools/tool_utils.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
 #include "build/build_config.h"
 #include "chrome/browser/actor/site_policy.h"
 #include "chrome/browser/glic/actor/glic_actor_policy_checker.h"
@@ -39,20 +39,20 @@
 #include "chrome/browser/ui/views/interaction/browser_elements_views.h"
 #include "chrome/browser/ui/views/tabs/tab_strip_action_container.h"
 #include "chrome/browser/ui/views/toolbar/toolbar_view.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "content/public/test/browser_test.h"
 #include "testing/gmock/include/gmock/gmock.h"
 #include "testing/gtest/include/gtest/gtest.h"
 #include "ui/base/l10n/l10n_util.h"
 #include "ui/display/display_switches.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_AI_CHAT_AGENT_PROFILE)
-#include "brave/browser/ai_chat/ai_chat_agent_profile_helper.h"
-#include "brave/browser/ai_chat/content_agent_tool_provider.h"
+#if BUILDFLAG(ENABLE_CRUX_AI_CHAT_AGENT_PROFILE)
+#include "crux/browser/ai_chat/ai_chat_agent_profile_helper.h"
+#include "crux/browser/ai_chat/content_agent_tool_provider.h"
 #include "chrome/browser/actor/actor_keyed_service_factory.h"
 #include "components/tabs/public/tab_interface.h"
 #include "net/dns/mock_host_resolver.h"
-#endif  // BUILDFLAG(ENABLE_BRAVE_AI_CHAT_AGENT_PROFILE)
+#endif  // BUILDFLAG(ENABLE_CRUX_AI_CHAT_AGENT_PROFILE)
 
 using ::testing::_;
 using ::testing::NiceMock;
@@ -64,9 +64,9 @@ namespace ai_chat {
 
 // TODO(https://github.com/brave/brave-browser/issues/51087): Add tests which
 // verify the task UI with another tool provider (or a mock tool provider) so we
-// don't only verify with the ENABLE_BRAVE_AI_CHAT_AGENT_PROFILE build flag.
+// don't only verify with the ENABLE_CRUX_AI_CHAT_AGENT_PROFILE build flag.
 
-#if BUILDFLAG(ENABLE_BRAVE_AI_CHAT_AGENT_PROFILE)
+#if BUILDFLAG(ENABLE_CRUX_AI_CHAT_AGENT_PROFILE)
 
 // =============================================================================
 // Conversation UI and Tool Use Task State Integration Tests
@@ -631,7 +631,7 @@ IN_PROC_BROWSER_TEST_F(AIChatConversationTaskBrowserTest, TaskUI) {
 
 // Verify that the upstream GlicAndActorButtonsContainer is not constructed in
 // either the toolbar or the tab strip of a window that is executing a task.
-// The container has been the source of crashes; Brave disables it by
+// The container has been the source of crashes; Crux disables it by
 // overriding the `kGlicActorUiTaskIcon` feature param to false (see
 // chromium_src/chrome/common/chrome_features.cc). This test guards against
 // regressions of that override.
@@ -690,6 +690,6 @@ IN_PROC_BROWSER_TEST_F(AIChatConversationTaskBrowserTest,
   }
 }
 
-#endif  // BUILDFLAG(ENABLE_BRAVE_AI_CHAT_AGENT_PROFILE)
+#endif  // BUILDFLAG(ENABLE_CRUX_AI_CHAT_AGENT_PROFILE)
 
 }  // namespace ai_chat

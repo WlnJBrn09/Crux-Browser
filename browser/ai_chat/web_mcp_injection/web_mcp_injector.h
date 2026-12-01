@@ -3,13 +3,13 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_AI_CHAT_WEB_MCP_INJECTION_WEB_MCP_INJECTOR_H_
-#define BRAVE_BROWSER_AI_CHAT_WEB_MCP_INJECTION_WEB_MCP_INJECTOR_H_
+#ifndef CRUX_BROWSER_AI_CHAT_WEB_MCP_INJECTION_WEB_MCP_INJECTOR_H_
+#define CRUX_BROWSER_AI_CHAT_WEB_MCP_INJECTION_WEB_MCP_INJECTOR_H_
 
 #include <memory>
 #include <string_view>
 
-#include "brave/components/script_injector/common/mojom/script_injector.mojom.h"
+#include "crux/components/script_injector/common/mojom/script_injector.mojom.h"
 #include "chrome/browser/ui/tabs/contents_observing_tab_feature.h"
 #include "mojo/public/cpp/bindings/associated_remote.h"
 
@@ -31,7 +31,7 @@ namespace ai_chat {
 // existing ContentTool pipeline then discovers the tool automatically.
 //
 // One instance is scoped to a single tab, and follows the tab's contents when
-// they are replaced. This instance is owned by BraveTabFeatures.
+// they are replaced. This instance is owned by CruxTabFeatures.
 class WebMcpInjector : public tabs::ContentsObservingTabFeature {
  public:
   // Creates an injector for `tab`, or returns nullptr when the WebMCP runtime
@@ -63,4 +63,4 @@ class WebMcpInjector : public tabs::ContentsObservingTabFeature {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_BROWSER_AI_CHAT_WEB_MCP_INJECTION_WEB_MCP_INJECTOR_H_
+#endif  // CRUX_BROWSER_AI_CHAT_WEB_MCP_INJECTION_WEB_MCP_INJECTOR_H_

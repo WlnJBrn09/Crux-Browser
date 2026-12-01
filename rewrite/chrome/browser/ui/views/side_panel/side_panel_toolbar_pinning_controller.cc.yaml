@@ -8,7 +8,7 @@ substitutions:
       Skip updating the active state when there is no pinned toolbar actions
       container.
 
-      Brave may not have a pinned actions container, which upstream assumes
+      Crux may not have a pinned actions container, which upstream assumes
       always exists.
     preempt_function_impl:
       function_name: SidePanelToolbarPinningController::UpdateActiveState

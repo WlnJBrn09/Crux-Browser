@@ -3,7 +3,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/playlist/core/common/buildflags/buildflags.gni")
+import("//crux/components/playlist/core/common/buildflags/buildflags.gni")
 
 assert(enable_playlist)
 
@@ -11,7 +11,7 @@ source_set("playlist") {
   public = [ "playlist_service_factory.h" ]
 
   public_deps = [
-    "//brave/components/playlist/core/common/mojom",
+    "//crux/components/playlist/core/common/mojom",
     "//components/keyed_service/content",
     "//mojo/public/cpp/bindings",
   ]
@@ -19,8 +19,8 @@ source_set("playlist") {
 
 source_set("impl") {
   visibility = [
-    "//brave/browser:core",
-    "//brave/browser/playlist/test:unit_tests",
+    "//crux/browser:core",
+    "//crux/browser/playlist/test:unit_tests",
   ]
 
   sources = [ "playlist_service_factory.cc" ]
@@ -28,12 +28,12 @@ source_set("impl") {
   deps = [
     ":playlist",
     "//base",
-    "//brave/browser/brave_stats:first_run_util",
-    "//brave/components/constants",
-    "//brave/components/playlist/content/browser",
-    "//brave/components/playlist/core/browser",
-    "//brave/components/playlist/core/common",
-    "//brave/components/playlist/core/common/buildflags",
+    "//crux/browser/crux_stats:first_run_util",
+    "//crux/components/constants",
+    "//crux/components/playlist/content/browser",
+    "//crux/components/playlist/core/browser",
+    "//crux/components/playlist/core/common",
+    "//crux/components/playlist/core/common/buildflags",
     "//chrome/browser:browser_process",
     "//chrome/browser/profiles:profile",
     "//chrome/browser/ui/browser_window",
@@ -52,7 +52,7 @@ source_set("impl") {
   if (is_android) {
     sources += [ "android/playlist_service_factory_android.cc" ]
     deps += [
-      "//brave/build/android:jni_headers",
+      "//crux/build/android:jni_headers",
       "//chrome/android:chrome_jni_headers",
       "//chrome/browser/ui/android/tab_model",
       "//mojo/public/cpp/bindings",
@@ -63,8 +63,8 @@ source_set("impl") {
       "playlist_data_source.h",
     ]
     deps += [
-      "//brave/browser/ui/sidebar",
-      "//brave/components/sidebar/browser",
+      "//crux/browser/ui/sidebar",
+      "//crux/components/sidebar/browser",
       "//chrome/browser/ui/tabs:tab_strip",
       "//chrome/browser/ui/webui:favicon_source",
       "//components/favicon_base",

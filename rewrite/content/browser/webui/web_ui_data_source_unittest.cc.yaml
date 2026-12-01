@@ -5,10 +5,10 @@
 
 substitutions:
   - description: |
-      Brave augments any non-empty trusted-types CSP override with our
+      Crux augments any non-empty trusted-types CSP override with our
       svelte-trusted-html / default policies inside
       WebUIDataSourceImpl::OverrideContentSecurityPolicy (see the
-      GetBraveTrustedTypesValue helper in the chromium_src shadow). The
+      GetCruxTrustedTypesValue helper in the chromium_src shadow). The
       SetCspValues test exercises that override path with
       "trusted-types test;" and expects the stored value back verbatim;
       update the expectation to match the augmented value.

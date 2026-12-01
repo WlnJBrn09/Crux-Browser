@@ -9,13 +9,13 @@ import {
   isAccountLoggedIn,
   useEmailAliases,
 } from '../content/use_email_aliases'
-import type { AccountState } from 'gen/brave/components/brave_account/mojom/brave_account.mojom-webui.js'
+import type { AccountState } from 'gen/crux/components/crux_account/mojom/crux_account.mojom-webui.js'
 import {
   Alias,
   AliasesAccountUpdate,
   AliasesUpdate,
   EmailAliasesServiceObserverInterface,
-} from 'gen/brave/components/email_aliases/email_aliases.mojom-webui.js'
+} from 'gen/crux/components/email_aliases/email_aliases.mojom-webui.js'
 
 const makeLoggedOutAccountState = (): AccountState =>
   ({ loggedOut: {} }) as AccountState
@@ -32,7 +32,7 @@ describe('isAccountLoggedIn', () => {
   })
 
   it('returns true when logged in', () => {
-    expect(isAccountLoggedIn(makeLoggedInAccountState('user@brave.com'))).toBe(
+    expect(isAccountLoggedIn(makeLoggedInAccountState('user@example.com'))).toBe(
       true,
     )
   })
@@ -45,8 +45,8 @@ describe('getLoggedInEmail', () => {
   })
 
   it('returns the logged-in email', () => {
-    expect(getLoggedInEmail(makeLoggedInAccountState('user@brave.com'))).toBe(
-      'user@brave.com',
+    expect(getLoggedInEmail(makeLoggedInAccountState('user@example.com'))).toBe(
+      'user@example.com',
     )
   })
 })
@@ -73,7 +73,7 @@ describe('useEmailAliases', () => {
 
   it('applies alias list updates', () => {
     const aliases: Alias[] = [
-      { email: 'a@brave.com', note: 'n', domains: null },
+      { email: 'a@example.com', note: 'n', domains: null },
     ]
     const { result } = renderHook(() => useEmailAliases(bindObserver))
     expect(lastObserver).toBeDefined()

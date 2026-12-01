@@ -53,13 +53,13 @@ def _dependency(build: dict) -> str:
     )
 
 
-def _brave_core_revision(build: dict) -> str:
-    """The brave-core commit `build` ran on, shortened. Builds also check
+def _crux_core_revision(build: dict) -> str:
+    """The crux-core commit `build` ran on, shortened. Builds also check
     out the CI's own repository."""
     revisions = (build.get('revisions') or {}).get('revision') or []
     for revision in revisions:
         root = (revision.get('vcs-root-instance') or {}).get('name', '')
-        if root.endswith('/brave-core'):
+        if root.endswith('/crux-core'):
             return revision.get('version', '')[:10]
     return revisions[-1].get('version', '')[:10] if revisions else ''
 
@@ -276,7 +276,7 @@ class TeamCityCi:
 
     def _previous(self, teamcity_id: int, job: str, branch: str) -> str:
         """The result of `job`'s last finished build on `branch` before
-        build `teamcity_id`, and the brave-core commit it built."""
+        build `teamcity_id`, and the crux-core commit it built."""
         # `untilBuild` includes the build itself.
         builds = self._api(
             f'/app/rest/builds?locator=buildType:(id:{job}),'
@@ -294,7 +294,7 @@ class TeamCityCi:
         )
         if build.get('statusText'):
             line += f', {build["statusText"]}'
-        revision = _brave_core_revision(build)
+        revision = _crux_core_revision(build)
         if revision:
             line += f', at `{revision}`'
         return f'{line} ({build.get("webUrl", "")})'
@@ -355,7 +355,7 @@ class TeamCityCi:
         for occurrence in occurrences:
             build = occurrence.get('build') or {}
             revisions = results.setdefault(build.get('buildTypeId', ''), {})
-            counts = revisions.setdefault(_brave_core_revision(build), [0, 0])
+            counts = revisions.setdefault(_crux_core_revision(build), [0, 0])
             counts[0] += occurrence.get('status') == 'FAILURE'
             counts[1] += 1
         lines = []

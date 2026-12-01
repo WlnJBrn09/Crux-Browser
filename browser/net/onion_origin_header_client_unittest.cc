@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/net/onion_origin_header_client.h"
+#include "crux/browser/net/onion_origin_header_client.h"
 
 #include <optional>
 #include <string>
@@ -23,13 +23,13 @@
 #include "testing/gtest/include/gtest/gtest.h"
 #include "url/gurl.h"
 
-namespace brave {
+namespace crux {
 
 namespace {
 
 constexpr char kOnionOrigin[] = "https://foo.onion";
 
-// A class to simulate the Trusted Header client installed before Brave by
+// A class to simulate the Trusted Header client installed before Crux by
 // upstream.
 class InnerHeaderClient : public network::mojom::TrustedHeaderClient {
  public:
@@ -178,4 +178,4 @@ TEST_F(OnionOriginHeaderClientTest, HidesOriginAfterInnerClientDisconnects) {
 
 }  // namespace
 
-}  // namespace brave
+}  // namespace crux

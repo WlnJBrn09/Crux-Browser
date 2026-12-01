@@ -68,7 +68,7 @@ class FakeGit:
 class FakeRange:
     """A `Range` over fakes, at the tags `old` and `new`."""
 
-    brave: FakeGit = field(default_factory=FakeGit)
+    crux: FakeGit = field(default_factory=FakeGit)
     chromium: FakeGit = field(default_factory=FakeGit)
     range_commits: list[RangeCommit] = field(default_factory=list)
     debt: bool = False
@@ -87,21 +87,21 @@ class CitedBugsTest(unittest.TestCase):
 
     def test_regenerated_strings_are_not_citations(self) -> None:
         self.generated.return_value = frozenset({'app/generated_resources.grd'})
-        brave = FakeGit(
+        crux = FakeGit(
             grep=[
                 (
                     'app/generated_resources.grd',
                     '7',
                     '<!-- crbug.com/1234567 -->',
                 ),
-                ('app/brave_generated_resources.grd', '3', 'crbug.com/2222222'),
+                ('app/crux_generated_resources.grd', '3', 'crbug.com/2222222'),
             ]
         )
         commits = [RangeCommit('1' * 40, 'Fix', ['Fixed: 1234567, 2222222'])]
-        lines = CitedBugs(FakeRange(brave, range_commits=commits)).run()
+        lines = CitedBugs(FakeRange(crux, range_commits=commits)).run()
         self.assertEqual(
             [
-                'crbug 2222222  brave: app/brave_generated_resources.grd:3',
+                'crbug 2222222  crux: app/crux_generated_resources.grd:3',
                 f'    Fixed        {"1" * 12} Fix',
                 '1 cited ids named in the range',
             ],
@@ -137,13 +137,13 @@ class CitedBugsTest(unittest.TestCase):
         )
 
     def test_run(self):
-        brave = FakeGit(
+        crux = FakeGit(
             grep=[
                 ('chromium_src/a.cc', '3', '// https://crbug.com/1234567'),
                 ('patches/b.patch', '9', ' // crbug.com/5555555 (context)'),
                 ('patches/b.patch', '10', '+// crbug.com/2222222'),
             ],
-            log='@@@ abc Brave fix\nhttps://crrev.com/c/333333\n'
+            log='@@@ abc Crux fix\nhttps://crrev.com/c/333333\n'
             'https://issues.chromium.org/issues/4444444\n',
         )
         commits = [
@@ -159,13 +159,13 @@ class CitedBugsTest(unittest.TestCase):
                 ],
             ),
         ]
-        lines = CitedBugs(FakeRange(brave, range_commits=commits)).run()
+        lines = CitedBugs(FakeRange(crux, range_commits=commits)).run()
         self.assertEqual(
             [
-                'crbug 1234567  brave: chromium_src/a.cc:3',
+                'crbug 1234567  crux: chromium_src/a.cc:3',
                 f'    Fixed        {"1" * 12} Fix it (reverted in range)',
                 f'    quoted Fixed {"2" * 12} Revert "Fix it"',
-                'crbug 4444444  brave: commit abc Brave fix',
+                'crbug 4444444  crux: commit abc Crux fix',
                 f'    Bug          {"3" * 12} Land',
                 '2 cited ids named in the range',
             ],
@@ -173,7 +173,7 @@ class CitedBugsTest(unittest.TestCase):
         )
 
     def test_quoted_culprit_messages_are_not_citations(self) -> None:
-        brave = FakeGit(
+        crux = FakeGit(
             log='@@@ abc [cr159] Follow a rename\n'
             'Chromium changes:\n'
             'commit 1111111111111111111111111111111111111111\n'
@@ -181,16 +181,16 @@ class CitedBugsTest(unittest.TestCase):
             '    Bug: https://crbug.com/1234567\n'
         )
         commits = [RangeCommit('1' * 40, 'Rename it', ['Bug: 1234567'])]
-        lines = CitedBugs(FakeRange(brave, range_commits=commits)).run()
+        lines = CitedBugs(FakeRange(crux, range_commits=commits)).run()
         self.assertEqual(['0 cited ids named in the range'], lines)
 
     def test_umbrella_bugs_are_skipped(self):
-        brave = FakeGit(grep=[('a.cc', '1', 'crbug.com/1234567')])
+        crux = FakeGit(grep=[('a.cc', '1', 'crbug.com/1234567')])
         commits = [
             RangeCommit(str(i) * 40, f'c{i}', ['Bug: 1234567'])
             for i in range(CitedBugs.UMBRELLA + 1)
         ]
-        lines = CitedBugs(FakeRange(brave, range_commits=commits)).run()
+        lines = CitedBugs(FakeRange(crux, range_commits=commits)).run()
         self.assertEqual(
             [
                 'Umbrella bugs, skipped: 1234567 (6 commits)',
@@ -209,7 +209,7 @@ class PatchAdoptionsTest(unittest.TestCase):
         '@@ -1,2 +1,3 @@\n'
         ' context();\n'
         '+UpstreamAddsThisLine(argument);\n'
-        '+BraveOnlyLine(argument_two);\n'
+        '+CruxOnlyLine(argument_two);\n'
         '+}\n'
         'diff --git a/a/y.cc b/a/y.cc\n'
         '+AlreadyThereAtBothTags(arg);\n'
@@ -217,7 +217,7 @@ class PatchAdoptionsTest(unittest.TestCase):
         '+MovedLineInsideTheHunk(arg);\n'
         'diff --git a/a/z.cc b/a/z.cc\n'
         '+AlsoThereAtBothTags(arg);\n'
-        '+  BRAVE_Z_HOOK(arg);\n'
+        '+  CRUX_Z_HOOK(arg);\n'
     )
 
     _CHROMIUM = {
@@ -230,9 +230,9 @@ class PatchAdoptionsTest(unittest.TestCase):
     }
 
     def test_run(self):
-        """A patch that also adds a line naming Brave (`a/z.cc`) still does
+        """A patch that also adds a line naming Crux (`a/z.cc`) still does
         something, even when upstream has its other lines."""
-        brave = FakeGit({(None, 'patches/a.patch'): self._PATCH})
+        crux = FakeGit({(None, 'patches/a.patch'): self._PATCH})
         self.assertEqual(
             [
                 'adopted (0 -> 1)\tpatches/a.patch\ta/x.cc\t'
@@ -241,13 +241,13 @@ class PatchAdoptionsTest(unittest.TestCase):
                 '1 patched files already upstream',
                 '    (list them with --debt)',
             ],
-            PatchAdoptions(FakeRange(brave, FakeGit(self._CHROMIUM))).run(),
+            PatchAdoptions(FakeRange(crux, FakeGit(self._CHROMIUM))).run(),
         )
 
     def test_already_upstream_is_listed_with_debt(self):
-        brave = FakeGit({(None, 'patches/a.patch'): self._PATCH})
+        crux = FakeGit({(None, 'patches/a.patch'): self._PATCH})
         lines = PatchAdoptions(
-            FakeRange(brave, FakeGit(self._CHROMIUM), debt=True)
+            FakeRange(crux, FakeGit(self._CHROMIUM), debt=True)
         ).run()
         self.assertEqual(
             [
@@ -261,7 +261,7 @@ class PatchAdoptionsTest(unittest.TestCase):
     def test_a_moved_file_is_read_at_its_old_path(self):
         """A patch that moved with its file had its lines before the range,
         under the file's old path."""
-        brave = FakeGit(
+        crux = FakeGit(
             {
                 (
                     None,
@@ -284,7 +284,7 @@ class PatchAdoptionsTest(unittest.TestCase):
                 '1 patched files already upstream',
                 '    (list them with --debt)',
             ],
-            PatchAdoptions(FakeRange(brave, chromium)).run(),
+            PatchAdoptions(FakeRange(crux, chromium)).run(),
         )
         chromium.files_at[('new', 'new/x.cc')] = 'Lines(argument);\n'
         self.assertEqual(
@@ -293,11 +293,11 @@ class PatchAdoptionsTest(unittest.TestCase):
                 '1 patched files already upstream',
                 '    (list them with --debt)',
             ],
-            PatchAdoptions(FakeRange(brave, chromium)).run(),
+            PatchAdoptions(FakeRange(crux, chromium)).run(),
         )
 
     def test_subdirectories_and_missing_files(self):
-        brave = FakeGit(
+        crux = FakeGit(
             {
                 (
                     None,
@@ -310,7 +310,7 @@ class PatchAdoptionsTest(unittest.TestCase):
                 '1 patched files outside chromium/src skipped',
                 '0 patched files already upstream',
             ],
-            PatchAdoptions(FakeRange(brave)).run(),
+            PatchAdoptions(FakeRange(crux)).run(),
         )
 
 
@@ -469,7 +469,7 @@ class TestFiltersTest(unittest.TestCase):
         )
 
     def test_new_subclass_suite_of_a_filtered_fixture(self):
-        brave = FakeGit({(None, 'test/filters/a.filter'): '-FooTest.*\n'})
+        crux = FakeGit({(None, 'test/filters/a.filter'): '-FooTest.*\n'})
         log = (
             '@@@ 18d83271faee\n'
             'diff --git a/a_unittest.cc b/a_unittest.cc\n'
@@ -480,7 +480,7 @@ class TestFiltersTest(unittest.TestCase):
             '+class Helper : public FooTest {};\n'
         )
         filters = TestFilters(
-            FakeRange(brave, FakeGit(log=log)),
+            FakeRange(crux, FakeGit(log=log)),
             TestIndex(_OLD_TESTS),
             TestIndex(_NEW_TESTS + ['TEST_F(NewVisualTest, Case) {']),
         )
@@ -526,7 +526,7 @@ class TestFiltersTest(unittest.TestCase):
         )
 
     def test_subclass_of_a_new_subclass_of_a_filtered_fixture(self):
-        brave = FakeGit({(None, 'test/filters/a.filter'): '-FooTest.*\n'})
+        crux = FakeGit({(None, 'test/filters/a.filter'): '-FooTest.*\n'})
         log = (
             '@@@ 24723be3fa2b\n'
             '+++ b/a_browsertest.cc\n'
@@ -535,7 +535,7 @@ class TestFiltersTest(unittest.TestCase):
             '+class IsolationTest : public EphemeralTest {\n'
         )
         filters = TestFilters(
-            FakeRange(brave, FakeGit(log=log)),
+            FakeRange(crux, FakeGit(log=log)),
             TestIndex(_OLD_TESTS),
             TestIndex(
                 _NEW_TESTS
@@ -558,7 +558,7 @@ class TestFiltersTest(unittest.TestCase):
         )
 
     def test_new_alias_a_suite_pattern_misses(self) -> None:
-        brave = FakeGit(
+        crux = FakeGit(
             {
                 (None, 'test/filters/a.filter'): (
                     '-GlicApiTest*.*\n-SomePrefix/*.*/*\n'
@@ -575,7 +575,7 @@ class TestFiltersTest(unittest.TestCase):
             '+using GlicApiTestWithFlag = GlicApiTest;\n'
         )
         filters = TestFilters(
-            FakeRange(brave, FakeGit(log=log)),
+            FakeRange(crux, FakeGit(log=log)),
             TestIndex(['IN_PROC_BROWSER_TEST_F(GlicApiTest, Old) {']),
             TestIndex(
                 [
@@ -596,7 +596,7 @@ class TestFiltersTest(unittest.TestCase):
     def test_new_subclass_suite_in_another_binary_is_not_reported(self):
         """A filter of one binary doesn't run a subclass that the source's
         name puts in another."""
-        brave = FakeGit(
+        crux = FakeGit(
             {
                 (None, 'test/filters/unit_tests.filter'): '-FooTest.*\n',
                 (None, 'test/filters/interactive_ui_tests-linux.filter'): (
@@ -610,7 +610,7 @@ class TestFiltersTest(unittest.TestCase):
             '+class NewVisualTest : public FooTest {\n'
         )
         filters = TestFilters(
-            FakeRange(brave, FakeGit(log=log)),
+            FakeRange(crux, FakeGit(log=log)),
             TestIndex(_OLD_TESTS),
             TestIndex(_NEW_TESTS + ['TEST_F(NewVisualTest, Case) {']),
         )
@@ -630,9 +630,9 @@ class TestFiltersTest(unittest.TestCase):
         )
 
         def subclass_lines(filter_text: str) -> list[str]:
-            brave = FakeGit({(None, 'test/filters/a.filter'): filter_text})
+            crux = FakeGit({(None, 'test/filters/a.filter'): filter_text})
             filters = TestFilters(
-                FakeRange(brave, FakeGit(log=log)),
+                FakeRange(crux, FakeGit(log=log)),
                 TestIndex(_OLD_TESTS),
                 TestIndex(_NEW_TESTS + ['TEST_F(NewVisualTest, Case) {']),
             )
@@ -650,11 +650,11 @@ class TestFiltersTest(unittest.TestCase):
         )
 
     def test_debt_is_counted(self):
-        brave = FakeGit(
+        crux = FakeGit(
             {(None, 'test/filters/a.filter'): '-Gone.Test\n-FooTest.Renamed\n'}
         )
         filters = TestFilters(
-            FakeRange(brave), TestIndex(_OLD_TESTS), TestIndex(_NEW_TESTS)
+            FakeRange(crux), TestIndex(_OLD_TESTS), TestIndex(_NEW_TESTS)
         )
         self.assertEqual(
             [
@@ -681,7 +681,7 @@ class RemovedNamesTest(unittest.TestCase):
         for name in (
             'has_initialized',
             'REMOVING',
-            'IDR_BRAVE_LOGO',
+            'IDR_CRUX_LOGO',
             'Bluetooth',
             'mOnResetListener',
         ):
@@ -689,7 +689,7 @@ class RemovedNamesTest(unittest.TestCase):
 
     def test_names_say_where_upstream_had_them(self) -> None:
         with tempfile.TemporaryDirectory() as root:
-            chromium, brave = Path(root, 'src'), Path(root, 'brave')
+            chromium, crux = Path(root, 'src'), Path(root, 'crux')
 
             def git(cwd: Path, *args: str) -> None:
                 subprocess.run(
@@ -707,7 +707,7 @@ class RemovedNamesTest(unittest.TestCase):
                     capture_output=True,
                 )
 
-            for repo in (chromium, brave):
+            for repo in (chromium, crux):
                 repo.mkdir()
                 git(repo, 'init', '-q', '-b', 'main')
             (chromium / 'ios').mkdir()
@@ -726,24 +726,24 @@ class RemovedNamesTest(unittest.TestCase):
             )
             git(chromium, 'commit', '-q', '-am', 'new')
             git(chromium, 'tag', 'new')
-            (brave / 'b.cc').write_text('void SetUpHTTPSServer() override;\n')
-            (brave / 'c.mm').write_text(
+            (crux / 'b.cc').write_text('void SetUpHTTPSServer() override;\n')
+            (crux / 'c.mm').write_text(
                 'GetStringUTF16(IDS_UPGRADE_ERROR_DETAILS);\n'
                 'GetStringUTF16(IDS_KEPT_MESSAGE);\n'
             )
-            git(brave, 'add', '.')
-            names = RemovedNames(FakeRange(Git(brave), Git(chromium))).names()
+            git(crux, 'add', '.')
+            names = RemovedNames(FakeRange(Git(crux), Git(chromium))).names()
         self.assertEqual(
             [
                 'name\tIDS_UPGRADE_ERROR_DETAILS\tupstream: chrome/a.grd'
-                '\tbrave: c.mm:1',
-                'name\tSetUpHTTPSServer\tupstream: ios/a.mm\tbrave: b.cc:1',
+                '\tcrux: c.mm:1',
+                'name\tSetUpHTTPSServer\tupstream: ios/a.mm\tcrux: b.cc:1',
             ],
             names,
         )
 
     def test_comment_mentions_are_not_uses(self):
-        brave = FakeGit(
+        crux = FakeGit(
             grep=[
                 (
                     'a.java',
@@ -755,21 +755,21 @@ class RemovedNamesTest(unittest.TestCase):
                 ('d.cc', '7', '  GoneThing x = MakeGoneThing();'),
             ]
         )
-        uses, comments = RemovedNames(FakeRange(brave))._code_locations(
+        uses, comments = RemovedNames(FakeRange(crux))._code_locations(
             {'OldSupplier', 'GoneThing'}
         )
         self.assertEqual({'GoneThing': ['d.cc:7']}, dict(uses))
         self.assertEqual({'OldSupplier': ['a.java:20']}, dict(comments))
 
     def test_headers(self):
-        brave = FakeGit(
+        crux = FakeGit(
             {
                 (None, 'chromium_src/a/b.h'): (
                     '// Copyright (c) 2026\n'
                     'inline constexpr char kKept[] = "";\n'
                     'inline constexpr char kDeletedInRange[] = "";\n'
                     'inline constexpr char kNeverUpstream[] = "";\n'
-                    'inline constexpr char kBraveOwn[] = "";\n'
+                    'inline constexpr char kCruxOwn[] = "";\n'
                 ),
                 (
                     None,
@@ -791,12 +791,12 @@ class RemovedNamesTest(unittest.TestCase):
                 '1 deleted in range: kDeletedInRange',
                 'header\tchromium_src/a/b.h\t1 not upstream: kNeverUpstream',
             ],
-            RemovedNames(FakeRange(brave, chromium)).headers(),
+            RemovedNames(FakeRange(crux, chromium)).headers(),
         )
 
     def test_features_generated_from_json5_are_upstream(self) -> None:
         with tempfile.TemporaryDirectory() as root:
-            chromium, brave = Path(root, 'src'), Path(root, 'brave')
+            chromium, crux = Path(root, 'src'), Path(root, 'crux')
 
             def git(cwd: Path, *args: str) -> None:
                 subprocess.run(
@@ -814,7 +814,7 @@ class RemovedNamesTest(unittest.TestCase):
                     capture_output=True,
                 )
 
-            for repo in (chromium, brave):
+            for repo in (chromium, crux):
                 repo.mkdir()
                 git(repo, 'init', '-q', '-b', 'main')
             (chromium / 'a.json5').write_text('{ name: "ProfilerAPI" }\n')
@@ -822,20 +822,20 @@ class RemovedNamesTest(unittest.TestCase):
             git(chromium, 'commit', '-q', '-m', 'old')
             git(chromium, 'tag', 'old')
             git(chromium, 'tag', 'new')
-            (brave / 'base').mkdir()
-            (brave / 'base/compile_overridden_features.inc').write_text(
-                'X("ProfilerAPI")\nX("BravePlastered")\nX("Gone")\n'
+            (crux / 'base').mkdir()
+            (crux / 'base/compile_overridden_features.inc').write_text(
+                'X("ProfilerAPI")\nX("CruxPlastered")\nX("Gone")\n'
             )
-            plaster = brave / (
+            plaster = crux / (
                 'rewrite/third_party/blink/renderer/platform/'
                 'runtime_enabled_features.json5.yaml'
             )
             plaster.parent.mkdir(parents=True)
-            plaster.write_text("replace: 'base_feature: \"BravePlastered\",'\n")
-            git(brave, 'add', '.')
-            git(brave, 'commit', '-q', '-m', 'brave')
+            plaster.write_text("replace: 'base_feature: \"CruxPlastered\",'\n")
+            git(crux, 'add', '.')
+            git(crux, 'commit', '-q', '-m', 'crux')
             features = RemovedNames(
-                FakeRange(Git(brave), Git(chromium))
+                FakeRange(Git(crux), Git(chromium))
             ).features()
         self.assertEqual(
             [
@@ -885,8 +885,8 @@ class LiftOverridesTest(unittest.TestCase):
         )
 
     def test_overrides_the_range_does_not_touch_are_counted(self):
-        brave = FakeGit(log='chromium_src/a.cc\nchromium_src/b.cc\n')
-        overrides = LiftOverrides(FakeRange(brave))
+        crux = FakeGit(log='chromium_src/a.cc\nchromium_src/b.cc\n')
+        overrides = LiftOverrides(FakeRange(crux))
         touching = {'added\tchromium_src/a.cc': ['abc Change a']}
         with mock.patch.object(
             overrides,
@@ -921,10 +921,10 @@ class LiftOverridesTest(unittest.TestCase):
             ('origin/cr158', 'origin/cr158'),
             (None, 'origin/master'),
         ):
-            brave = UpstreamGit(upstream)
-            LiftOverrides(FakeRange(brave)).run()
+            crux = UpstreamGit(upstream)
+            LiftOverrides(FakeRange(crux)).run()
             self.start.assert_called_with('HEAD', base)
-            self.assertEqual([f'start-on-{base}..HEAD'] * 2, brave.spans)
+            self.assertEqual([f'start-on-{base}..HEAD'] * 2, crux.spans)
 
 
 if __name__ == '__main__':

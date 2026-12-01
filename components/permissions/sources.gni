@@ -3,52 +3,52 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/brave_wallet/common/buildflags/buildflags.gni")
-import("//brave/components/containers/buildflags/buildflags.gni")
+import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
+import("//crux/components/containers/buildflags/buildflags.gni")
 import("//third_party/widevine/cdm/widevine.gni")
 
-brave_components_permissions_sources = [
-  "//brave/components/permissions/contexts/brave_google_sign_in_permission_context.cc",
-  "//brave/components/permissions/contexts/brave_google_sign_in_permission_context.h",
-  "//brave/components/permissions/contexts/brave_open_ai_chat_permission_context.cc",
-  "//brave/components/permissions/contexts/brave_open_ai_chat_permission_context.h",
-  "//brave/components/permissions/permission_expiration_key.cc",
-  "//brave/components/permissions/permission_expiration_key.h",
-  "//brave/components/permissions/permission_expirations.cc",
-  "//brave/components/permissions/permission_expirations.h",
-  "//brave/components/permissions/permission_lifetime_manager.cc",
-  "//brave/components/permissions/permission_lifetime_manager.h",
-  "//brave/components/permissions/permission_lifetime_options.cc",
-  "//brave/components/permissions/permission_lifetime_options.h",
-  "//brave/components/permissions/permission_lifetime_pref_names.h",
-  "//brave/components/permissions/permission_lifetime_utils.cc",
-  "//brave/components/permissions/permission_lifetime_utils.h",
-  "//brave/components/permissions/permission_origin_lifetime_monitor.h",
-  "//brave/components/permissions/permission_origins.cc",
-  "//brave/components/permissions/permission_origins.h",
+crux_components_permissions_sources = [
+  "//crux/components/permissions/contexts/crux_google_sign_in_permission_context.cc",
+  "//crux/components/permissions/contexts/crux_google_sign_in_permission_context.h",
+  "//crux/components/permissions/contexts/crux_open_ai_chat_permission_context.cc",
+  "//crux/components/permissions/contexts/crux_open_ai_chat_permission_context.h",
+  "//crux/components/permissions/permission_expiration_key.cc",
+  "//crux/components/permissions/permission_expiration_key.h",
+  "//crux/components/permissions/permission_expirations.cc",
+  "//crux/components/permissions/permission_expirations.h",
+  "//crux/components/permissions/permission_lifetime_manager.cc",
+  "//crux/components/permissions/permission_lifetime_manager.h",
+  "//crux/components/permissions/permission_lifetime_options.cc",
+  "//crux/components/permissions/permission_lifetime_options.h",
+  "//crux/components/permissions/permission_lifetime_pref_names.h",
+  "//crux/components/permissions/permission_lifetime_utils.cc",
+  "//crux/components/permissions/permission_lifetime_utils.h",
+  "//crux/components/permissions/permission_origin_lifetime_monitor.h",
+  "//crux/components/permissions/permission_origins.cc",
+  "//crux/components/permissions/permission_origins.h",
 ]
 
 if (enable_widevine) {
-  brave_components_permissions_sources += [
-    "//brave/components/permissions/permission_widevine_utils.cc",
-    "//brave/components/permissions/permission_widevine_utils.h",
+  crux_components_permissions_sources += [
+    "//crux/components/permissions/permission_widevine_utils.cc",
+    "//crux/components/permissions/permission_widevine_utils.h",
   ]
 }
 
-if (enable_brave_wallet) {
-  brave_components_permissions_sources += [
-    "//brave/components/permissions/contexts/brave_wallet_permission_context.cc",
-    "//brave/components/permissions/contexts/brave_wallet_permission_context.h",
+if (enable_crux_wallet) {
+  crux_components_permissions_sources += [
+    "//crux/components/permissions/contexts/crux_wallet_permission_context.cc",
+    "//crux/components/permissions/contexts/crux_wallet_permission_context.h",
   ]
 }
 
-brave_components_permissions_deps = [
+crux_components_permissions_deps = [
   "//base",
-  "//brave/brave_domains",
-  "//brave/components/brave_wallet/common/buildflags",
-  "//brave/components/constants",
-  "//brave/components/containers/buildflags",
-  "//brave/components/resources:strings_grit",
+  "//crux/crux_domains",
+  "//crux/components/crux_wallet/common/buildflags",
+  "//crux/components/constants",
+  "//crux/components/containers/buildflags",
+  "//crux/components/resources:strings_grit",
   "//components/content_settings/core/browser",
   "//components/content_settings/core/common",
   "//components/keyed_service/core",
@@ -60,21 +60,21 @@ brave_components_permissions_deps = [
   "//url",
 ]
 
-if (enable_brave_wallet) {
-  brave_components_permissions_deps += [
-    "//brave/components/brave_wallet/browser:permission_utils",
-    "//brave/components/brave_wallet/common:mojom",
+if (enable_crux_wallet) {
+  crux_components_permissions_deps += [
+    "//crux/components/crux_wallet/browser:permission_utils",
+    "//crux/components/crux_wallet/common:mojom",
   ]
 }
 
 if (enable_containers) {
-  brave_components_permissions_deps += [
-    "//brave/components/containers/content/browser",
-    "//brave/components/containers/core/common",
+  crux_components_permissions_deps += [
+    "//crux/components/containers/content/browser",
+    "//crux/components/containers/core/common",
   ]
 }
 
 if (is_android) {
-  brave_components_permissions_deps +=
-      [ "//brave/components/permissions/android:jni_headers" ]
+  crux_components_permissions_deps +=
+      [ "//crux/components/permissions/android:jni_headers" ]
 }

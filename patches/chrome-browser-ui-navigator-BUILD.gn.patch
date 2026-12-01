@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/ui/navigator/BUILD.gn b/chrome/browser/ui/navigator/BUILD.gn
-index 29e1385322f7f62545fdc9a5fa6805c6925cba90..7ba080eb3d624b446f1b3411d490e01c2542d521 100644
+index 29e1385322f7f62545fdc9a5fa6805c6925cba90..ff49f3a698019f7b903f21d1be54ad75eb8cfa3f 100644
 --- a/chrome/browser/ui/navigator/BUILD.gn
 +++ b/chrome/browser/ui/navigator/BUILD.gn
-@@ -17,6 +17,7 @@ source_set("navigator") {
- 
-   public_deps = [
-     "//base",
-+    "//brave/components/containers/buildflags",
-     "//build:android_buildflags",
-     "//chrome/browser/ui/tabs:tab_enums",
-     "//components/captive_portal/core",
+@@ -24,6 +24,7 @@ source_set("navigator") {
+     "//components/webapps/browser",
+     "//content/public/browser",
+     "//content/public/common",
++    "//crux/components/containers/buildflags",
+     "//services/network/public/cpp",
+     "//third_party/blink/public/common",
+     "//third_party/blink/public/common:headers",

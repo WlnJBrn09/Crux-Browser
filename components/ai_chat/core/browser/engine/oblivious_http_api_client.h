@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_OBLIVIOUS_HTTP_API_CLIENT_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_OBLIVIOUS_HTTP_API_CLIENT_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_OBLIVIOUS_HTTP_API_CLIENT_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_OBLIVIOUS_HTTP_API_CLIENT_H_
 
 #include <list>
 #include <memory>
@@ -18,13 +18,13 @@
 #include "base/memory/weak_ptr.h"
 #include "base/task/sequenced_task_runner.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_credential_manager.h"
-#include "brave/components/ai_chat/core/browser/engine/oai_api_client.h"
-#include "brave/components/ai_chat/core/browser/engine/oai_message_utils.h"
-#include "brave/components/ai_chat/core/browser/engine/oblivious_http_config_manager.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom-forward.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom-forward.h"
-#include "brave/components/api_request_helper/sse_parser.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_credential_manager.h"
+#include "crux/components/ai_chat/core/browser/engine/oai_api_client.h"
+#include "crux/components/ai_chat/core/browser/engine/oai_message_utils.h"
+#include "crux/components/ai_chat/core/browser/engine/oblivious_http_config_manager.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom-forward.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom-forward.h"
+#include "crux/components/api_request_helper/sse_parser.h"
 #include "mojo/public/cpp/bindings/receiver.h"
 #include "net/http/http_status_code.h"
 #include "services/network/public/cpp/network_context_getter.h"
@@ -41,7 +41,7 @@ namespace ai_chat {
 // Performs OAI-compatible chat completion requests over OHTTP. Routes the
 // inner HTTP request through the AI Chat OHTTP relay (the AI Chat server),
 // using a cached HPKE key config managed by ObliviousHttpConfigManager. The Leo
-// SKU credential, the Brave services key, and the model name are passed as
+// SKU credential, the Crux services key, and the model name are passed as
 // outer (relay) request headers.
 //
 class ObliviousHttpAPIClient : public OAIAPIClient {
@@ -192,4 +192,4 @@ class ObliviousHttpAPIClient : public OAIAPIClient {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_OBLIVIOUS_HTTP_API_CLIENT_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_ENGINE_OBLIVIOUS_HTTP_API_CLIENT_H_

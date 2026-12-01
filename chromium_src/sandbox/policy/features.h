@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_SANDBOX_POLICY_FEATURES_H_
-#define BRAVE_CHROMIUM_SRC_SANDBOX_POLICY_FEATURES_H_
+#ifndef CRUX_CHROMIUM_SRC_SANDBOX_POLICY_FEATURES_H_
+#define CRUX_CHROMIUM_SRC_SANDBOX_POLICY_FEATURES_H_
 
 #include <sandbox/policy/features.h>  // IWYU pragma: export
 
 namespace sandbox::policy::features {
 
-// Enables patching of executable's name from brave.exe to chrome.exe in
+// Enables patching of executable's name from crux.exe to chrome.exe in
 // sandboxed processes.
 SANDBOX_POLICY_EXPORT BASE_DECLARE_FEATURE(kModuleFileNamePatch);
 
 }  // namespace sandbox::policy::features
 
-#endif  // BRAVE_CHROMIUM_SRC_SANDBOX_POLICY_FEATURES_H_
+#endif  // CRUX_CHROMIUM_SRC_SANDBOX_POLICY_FEATURES_H_

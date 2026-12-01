@@ -5,12 +5,12 @@
    1. Create the component class that will consume the downloaded file as
       needed.
       - The component should be a singleton. See
-        [brave-browser#40545](https://github.com/brave/brave-browser/issues/40545)
+        [crux-browser#40545](https://github.com/brave/brave-browser/issues/40545)
         for more info.
    2. Create the component installer policy for the component.
    3. Create the `Register*Component` method and register it in
       `RegisterComponentsForUpdate`.
-2. Follow the `brave-core-crx-packager`
+2. Follow the `crux-core-crx-packager`
    [README](https://github.com/brave/brave-core-crx-packager/blob/master/README.md)
    to generate:
    - `key.pem`
@@ -29,5 +29,5 @@
 6. In `brave/devops` ([Example](https://github.com/brave/devops/issues/13229)):
    1. Open an issue to create a Jenkins job to publish the crx-package, linking
       the passed security review.
-7. Once the package is published, test it in your local development of Brave to
+7. Once the package is published, test it in your local development of Crux to
    be sure it's downloaded and consumed as expected.

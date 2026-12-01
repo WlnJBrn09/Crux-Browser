@@ -1,7 +1,7 @@
 include_rules = [
-  "+brave/components/ai_chat/core/common/buildflags",
-  "+brave/components/brave_news/common",
-  "+brave/components/brave_wallet/common/buildflags",
-  "+brave/components/playlist/core/common",
-  "+brave/ui/color/nala",
+  "+crux/components/ai_chat/core/common/buildflags",
+  "+crux/components/crux_news/common",
+  "+crux/components/crux_wallet/common/buildflags",
+  "+crux/components/playlist/core/common",
+  "+crux/ui/color/nala",
 ]

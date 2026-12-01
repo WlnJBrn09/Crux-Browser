@@ -5,16 +5,16 @@
 
 #include "chrome/test/base/chrome_unit_test_suite.h"
 
-#include "brave/common/brave_content_client.h"
-#include "brave/common/resource_bundle_helper.h"
-#include "brave/test/base/testing_brave_browser_process.h"
+#include "crux/common/crux_content_client.h"
+#include "crux/common/resource_bundle_helper.h"
+#include "crux/test/base/testing_crux_browser_process.h"
 #include "ui/base/resource/resource_bundle.h"
 
 #define InitSharedInstanceWithLocale(...)    \
   InitSharedInstanceWithLocale(__VA_ARGS__); \
-  brave::InitializeResourceBundle();
+  crux::InitializeResourceBundle();
 
-#define ChromeContentClient BraveContentClient
+#define ChromeContentClient CruxContentClient
 #include <chrome/test/base/chrome_unit_test_suite.cc>
 #undef ChromeContentClient
 #undef InitSharedInstanceWithLocale

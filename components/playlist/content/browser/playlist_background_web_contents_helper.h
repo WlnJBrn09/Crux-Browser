@@ -3,10 +3,10 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_BACKGROUND_WEB_CONTENTS_HELPER_H_
-#define BRAVE_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_BACKGROUND_WEB_CONTENTS_HELPER_H_
+#ifndef CRUX_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_BACKGROUND_WEB_CONTENTS_HELPER_H_
+#define CRUX_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_BACKGROUND_WEB_CONTENTS_HELPER_H_
 
-#include "brave/components/playlist/content/browser/playlist_media_handler.h"
+#include "crux/components/playlist/content/browser/playlist_media_handler.h"
 #include "content/public/browser/web_contents_observer.h"
 #include "content/public/browser/web_contents_user_data.h"
 
@@ -60,4 +60,4 @@ class PlaylistBackgroundWebContentsHelper final
 
 }  // namespace playlist
 
-#endif  // BRAVE_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_BACKGROUND_WEB_CONTENTS_HELPER_H_
+#endif  // CRUX_COMPONENTS_PLAYLIST_CONTENT_BROWSER_PLAYLIST_BACKGROUND_WEB_CONTENTS_HELPER_H_

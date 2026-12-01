@@ -5,8 +5,8 @@
 
 source_set("geolocation") {
   sources = [
-    "brave_geolocation_permission_context_delegate.cc",
-    "brave_geolocation_permission_context_delegate.h",
+    "crux_geolocation_permission_context_delegate.cc",
+    "crux_geolocation_permission_context_delegate.h",
   ]
 
   public_deps = [

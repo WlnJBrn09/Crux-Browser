@@ -1,15 +1,15 @@
-# Brave docs
+# Crux docs
 
-This directory contains documentation for the Brave Browser. For additional
+This directory contains documentation for the Crux Browser. For additional
 resources outside this repository, go to:
 
-- [brave-browser/wiki](https://github.com/brave/brave-browser/wiki)
+- [crux-browser/wiki](https://github.com/brave/brave-browser/wiki)
 
 ## Document Index
 
 ### Checking Out and Patching
 
-- [Upgrading Chromium](chromium_version_upgrade.md) Upgrading `brave-core` to a
+- [Upgrading Chromium](chromium_version_upgrade.md) Upgrading `crux-core` to a
   newer Chromium version.
 - [Patching with `plaster`](plaster.md) A patching engine for semantical
   patching of upstream Chromium.
@@ -28,7 +28,7 @@ resources outside this repository, go to:
 
 - [Premium Account Privacy](premium_account_privacy.md) - How blind tokens
   decouple payment identity from service usage.
-- [Cryptographic Features](cryptography.md) - Cryptographic features in Brave
+- [Cryptographic Features](cryptography.md) - Cryptographic features in Crux
   beyond standard Chromium encryption.
 
 ### General Development
@@ -40,12 +40,12 @@ resources outside this repository, go to:
 - [`gni` notes](gni_sources.md) - Brief notes on the use of `source.gni` files
   in our code base.
 - [Rust notes](rust.md) - General recommendations on integrating rust code into
-  `brave-core`
-- [Adapting Chromium tests to the Brave Codebase](adapting_chromium_tests.md) -
+  `crux-core`
+- [Adapting Chromium tests to the Crux Codebase](adapting_chromium_tests.md) -
   Suggestions on how to make chromium test work on our test targets.
 - [Ship a File to All Clients](ship_a_file_to_all_clients.md) - How to ship a
   file to all clients via component updater.
-- [Brave Variations (Griffin)](griffin.md) - Brave's feature rollout and
+- [Crux Variations (Griffin)](griffin.md) - Crux's feature rollout and
   experimentation service, including best practices for staged rollouts.
 - [Git Configuration](git_configuration.md) - General recommendations for
   setting up and optimizing your Git environment.
@@ -82,7 +82,7 @@ Use `pnpm run format` to auto format documents.
 #### Locally using [md_browser](https://chromium.googlesource.com/chromium/src/+/refs/heads/main/tools/md_browser/)
 
 ```bash
-# in src/brave/
+# in src/crux/
 pnpm run docs
 ```
 

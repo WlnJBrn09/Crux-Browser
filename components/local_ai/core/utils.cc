@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/local_ai/core/utils.h"
+#include "crux/components/local_ai/core/utils.h"
 
 #include "base/containers/span.h"
 #include "base/feature_list.h"
@@ -11,16 +11,16 @@
 #include "base/files/file_path.h"
 #include "base/logging.h"
 #include "base/notreached.h"
-#include "brave/components/local_ai/core/features.h"
-#include "brave/components/local_ai/core/on_device_speech_models_state.h"
-#include "brave/components/local_ai/core/pref_names.h"
+#include "crux/components/local_ai/core/features.h"
+#include "crux/components/local_ai/core/on_device_speech_models_state.h"
+#include "crux/components/local_ai/core/pref_names.h"
 #include "components/prefs/pref_service.h"
 
 namespace local_ai {
 
 bool CanOfferOnDeviceSpeech(const PrefService* local_state) {
-  return base::FeatureList::IsEnabled(kBraveOnDeviceSpeechRecognition) &&
-         (!local_state || local_state->GetBoolean(prefs::kBraveLocalAIEnabled));
+  return base::FeatureList::IsEnabled(kCruxOnDeviceSpeechRecognition) &&
+         (!local_state || local_state->GetBoolean(prefs::kCruxLocalAIEnabled));
 }
 
 std::string_view GetOnDeviceSpeechModelEnabledPref(OnDeviceSpeechModel model) {
@@ -39,7 +39,7 @@ bool ShouldInstallOnDeviceSpeechModel(const PrefService* local_state,
     return false;
   }
   if (model == OnDeviceSpeechModel::kMultilingual &&
-      !base::FeatureList::IsEnabled(kBraveOnDeviceSpeechMultilingual)) {
+      !base::FeatureList::IsEnabled(kCruxOnDeviceSpeechMultilingual)) {
     return false;
   }
   return local_state->GetBoolean(GetOnDeviceSpeechModelEnabledPref(model));

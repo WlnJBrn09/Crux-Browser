@@ -11,7 +11,7 @@ substitutions:
       target: accelerator_table
       list_name: deps
       values:
-        - //brave/components/commander/common/buildflags
+        - //crux/components/commander/common/buildflags
 
   - description: |-
       layout_constants.cc chromium_src override reads the compact horizontal
@@ -20,6 +20,6 @@ substitutions:
       target: layout_constants
       list_name: deps
       values:
-        - //brave/browser/ui:brave_tab_prefs
-        - //brave/browser/ui:ui_features
+        - //crux/browser/ui:crux_tab_prefs
+        - //crux/browser/ui:ui_features
         - //components/prefs

@@ -321,12 +321,12 @@ class RunStepsBindingTest(unittest.TestCase):
     def setUpClass(cls):
         engine._ensure_protos()
         # pylint: disable=import-outside-toplevel,import-error
-        from PB.recipes.brave.toolchains.rust.package_rust import (
+        from PB.recipes.crux.toolchains.rust.package_rust import (
             InputProperties,
         )
 
         # `git_cache` is the only module declaring ENV_PROPERTIES.
-        from PB.recipe_modules.brave.git_cache.properties import EnvProperties
+        from PB.recipe_modules.crux.git_cache.properties import EnvProperties
 
         cls.InputProperties = InputProperties
         cls.EnvProperties = EnvProperties
@@ -351,7 +351,7 @@ class RunStepsBindingTest(unittest.TestCase):
         args = self._bind(
             {
                 'chromium_ref': 'main',
-                'brave_subrevision': 3,
+                'crux_subrevision': 3,
                 '$hidden': 'ignored',
             },
             {},
@@ -360,7 +360,7 @@ class RunStepsBindingTest(unittest.TestCase):
         )
         self.assertEqual(args[0], 'API')
         self.assertEqual(args[1].chromium_ref, 'main')
-        self.assertEqual(args[1].brave_subrevision, 3)
+        self.assertEqual(args[1].crux_subrevision, 3)
 
     def test_env_properties_uppercased_and_unknown_ignored(self):
         args = self._bind(
@@ -417,7 +417,7 @@ class WorkspaceTest(unittest.TestCase):
             workspace = Path(tmp).resolve()
             self.assertEqual(path.workspace, workspace)
             self.assertEqual(path.chromium_src, workspace / 'b/src')
-            self.assertEqual(path.brave_core, workspace / 'b/src/brave')
+            self.assertEqual(path.crux_core, workspace / 'b/src/crux')
             self.assertEqual(path.out, workspace / 'out')
             self.assertEqual(Path.cwd(), workspace)
             os.chdir(self._prev_cwd)
@@ -457,25 +457,25 @@ class WorkspaceTest(unittest.TestCase):
         path = engine._Engine()._instantiate_module('path', [])
         self.assertEqual(path.workspace, Path.cwd())
 
-    def test_brave_core_ref_from_module_properties(self):
+    def test_crux_core_ref_from_module_properties(self):
         eng = engine._Engine()
         eng._properties = {  # pylint: disable=protected-access
-            '$brave_core_checkout': {'brave_core_ref': 'refs/heads/feature/x'}
+            '$crux_core_checkout': {'crux_core_ref': 'refs/heads/feature/x'}
         }
         inst = eng._instantiate_module  # pylint: disable=protected-access
         with _real_git_cache():
-            module = inst('brave_core_checkout', [])
+            module = inst('crux_core_checkout', [])
         self.assertEqual(
-            getattr(module, '_brave_core_ref'), 'refs/heads/feature/x'
+            getattr(module, '_crux_core_ref'), 'refs/heads/feature/x'
         )
 
-    def test_brave_core_ref_defaults_to_master(self):
+    def test_crux_core_ref_defaults_to_master(self):
         with _real_git_cache():
             module = engine._Engine()._instantiate_module(
-                'brave_core_checkout', []
+                'crux_core_checkout', []
             )
         self.assertEqual(
-            getattr(module, '_brave_core_ref'), 'refs/heads/master'
+            getattr(module, '_crux_core_ref'), 'refs/heads/master'
         )
 
 
@@ -492,12 +492,12 @@ class ModulePropertiesTest(unittest.TestCase):
     def setUpClass(cls):
         engine._ensure_protos()
         # pylint: disable=import-outside-toplevel,import-error
-        from PB.recipes.brave.toolchains.rust.package_rust import (
+        from PB.recipes.crux.toolchains.rust.package_rust import (
             InputProperties,
         )
 
         # `git_cache` is the only module declaring ENV_PROPERTIES.
-        from PB.recipe_modules.brave.git_cache.properties import EnvProperties
+        from PB.recipe_modules.crux.git_cache.properties import EnvProperties
 
         cls.InputProperties = InputProperties
         cls.EnvProperties = EnvProperties
@@ -558,7 +558,7 @@ class MainTest(unittest.TestCase):
     def setUpClass(cls):
         engine._ensure_protos()
         # pylint: disable=import-outside-toplevel,import-error
-        from PB.recipe_modules.brave.step.tests.output_properties import (
+        from PB.recipe_modules.crux.step.tests.output_properties import (
             Artefact,
             InputProperties,
         )

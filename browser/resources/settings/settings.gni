@@ -3,21 +3,21 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # you can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/browser/shell_integrations/buildflags/buildflags.gni")
+import("//crux/browser/shell_integrations/buildflags/buildflags.gni")
 import("//chrome/browser/resources/settings/settings.gni")
 
 settings_namespace_rewrites = [
-  "settings.BraveAppearanceBrowserProxyImpl|BraveAppearanceBrowserProxyImpl",
-  "settings.BraveLeoAssistantBrowserProxyImpl|BraveLeoAssistantBrowserProxyImpl",
-  "settings.BraveVPNBrowserProxyImpl|BraveVPNBrowserProxyImpl",
-  "settings.BraveWalletBrowserProxyImpl|BraveWalletBrowserProxyImpl",
-  "settings.BraveDefaultExtensionsBrowserProxyImpl|BraveDefaultExtensionsBrowserProxyImpl",
-  "settings.BraveNewTabBrowserProxyImpl|BraveNewTabBrowserProxyImpl",
-  "settings.BravePrivacyBrowserProxyImpl|BravePrivacyBrowserProxyImpl",
-  "settings.BraveRewardsBrowserProxyImpl|BraveRewardsBrowserProxyImpl",
-  "settings.BraveSearchEnginesPageBrowserProxyImpl|BraveSearchEnginesPageBrowserProxyImpl",
-  "settings.BraveSyncBrowserProxy|BraveSyncBrowserProxy",
-  "settings.DefaultBraveShieldsBrowserProxyImpl|DefaultBraveShieldsBrowserProxyImpl",
+  "settings.CruxAppearanceBrowserProxyImpl|CruxAppearanceBrowserProxyImpl",
+  "settings.CruxLeoAssistantBrowserProxyImpl|CruxLeoAssistantBrowserProxyImpl",
+  "settings.CruxVPNBrowserProxyImpl|CruxVPNBrowserProxyImpl",
+  "settings.CruxWalletBrowserProxyImpl|CruxWalletBrowserProxyImpl",
+  "settings.CruxDefaultExtensionsBrowserProxyImpl|CruxDefaultExtensionsBrowserProxyImpl",
+  "settings.CruxNewTabBrowserProxyImpl|CruxNewTabBrowserProxyImpl",
+  "settings.CruxPrivacyBrowserProxyImpl|CruxPrivacyBrowserProxyImpl",
+  "settings.CruxRewardsBrowserProxyImpl|CruxRewardsBrowserProxyImpl",
+  "settings.CruxSearchEnginesPageBrowserProxyImpl|CruxSearchEnginesPageBrowserProxyImpl",
+  "settings.CruxSyncBrowserProxy|CruxSyncBrowserProxy",
+  "settings.DefaultCruxShieldsBrowserProxyImpl|DefaultCruxShieldsBrowserProxyImpl",
   "settings.SocialBlockingPageProxyImpl|SocialBlockingPageProxyImpl",
   "settings.Router|Router",
 ]

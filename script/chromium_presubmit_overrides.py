@@ -17,7 +17,7 @@ import sys
 import time
 import traceback
 
-import brave_chromium_utils
+import crux_chromium_utils
 import override_utils
 
 # pylint: disable=protected-access,unused-variable
@@ -27,13 +27,13 @@ CANNED_CHECKS_KEY = 'canned'
 
 # Helper to load json5 presubmit config.
 def load_presubmit_config():
-    with brave_chromium_utils.sys_path('//third_party/pyjson5/src'):
+    with crux_chromium_utils.sys_path('//third_party/pyjson5/src'):
         import json5
 
         return json5.load(
             open(
-                brave_chromium_utils.wspath(
-                    '//brave/chromium_presubmit_config.json5'
+                crux_chromium_utils.wspath(
+                    '//crux/chromium_presubmit_config.json5'
                 ),
                 encoding='utf-8',
             )
@@ -210,7 +210,7 @@ def modify_input_api(input_api):
         run_tests_with_progress, input_api
     )
     input_api.PRESUBMIT_FIX = os.environ.get('PRESUBMIT_FIX') == '1'
-    input_api.PRESUBMIT_ALL_BRAVE = os.environ.get('PRESUBMIT_ALL_BRAVE') == '1'
+    input_api.PRESUBMIT_ALL_CRUX = os.environ.get('PRESUBMIT_ALL_CRUX') == '1'
     input_api.DEFAULT_FILES_TO_CHECK += (
         *config['additional_default_files_to_check'],
     )
@@ -321,7 +321,7 @@ def setup_read_file_override(input_api):
             repo_root = Path(_self.change.RepositoryRoot())
 
             if (
-                repo_root.name == "brave"
+                repo_root.name == "crux"
                 and repo_root.parent.name == "src"
                 and file_item.startswith(str(repo_root.parent))
             ):
@@ -339,15 +339,15 @@ def setup_read_file_override(input_api):
                 raise
 
             # We are here because of the original input_api.ReadFile
-            # behaviour. When the RepositoryRoot() is brave-browser/src/brave -
-            # it doesn't allow us to access brave-browser/src .
-            # But in fact we are ok to read from brave-browser/src
+            # behaviour. When the RepositoryRoot() is crux-browser/src/crux -
+            # it doesn't allow us to access crux-browser/src .
+            # But in fact we are ok to read from crux-browser/src
             if is_affected_file_inside_chromium_repo(_self, file_item):
                 import gclient_utils
 
                 return gclient_utils.FileRead(file_item, 'r')
 
-            # Give up, we are even outside brave-browser/src
+            # Give up, we are even outside crux-browser/src
             raise
 
 
@@ -357,7 +357,7 @@ def inline_presubmit(filename, _globals, _locals):
     class State:
         def __init__(self, filename):
             self.presubmit_dir = os.path.dirname(
-                brave_chromium_utils.wspath(filename)
+                crux_chromium_utils.wspath(filename)
             )
             self.orig_cwd = os.getcwd()
             self.orig_presubmit_dir = ''
@@ -387,7 +387,7 @@ def inline_presubmit(filename, _globals, _locals):
     assert pre_check_name not in _globals
     _globals[pre_check_name] = PreRunChecks
 
-    brave_chromium_utils.inline_file(filename, _globals, _locals)
+    crux_chromium_utils.inline_file(filename, _globals, _locals)
     for name, existing_check in existing_checks.items():
         if _globals.get(name) is not existing_check:
             raise RuntimeError(

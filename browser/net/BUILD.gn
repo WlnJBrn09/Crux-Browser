@@ -3,8 +3,8 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/brave_ads/buildflags/buildflags.gni")
-import("//brave/components/tor/buildflags/buildflags.gni")
+import("//crux/components/crux_ads/buildflags/buildflags.gni")
+import("//crux/components/tor/buildflags/buildflags.gni")
 import("//build/config/features.gni")
 import("//extensions/buildflags/buildflags.gni")
 
@@ -21,27 +21,27 @@ source_set("browser_tests") {
   testonly = true
 
   sources = [
-    "brave_accept_header_browsertest.cc",
-    "brave_net_error_tab_helper_browsertest.cc",
-    "brave_network_delegate_browsertest.cc",
-    "brave_network_delegate_hsts_fingerprinting_browsertest.cc",
-    "brave_proxying_url_loader_factory_browsertest.cc",
-    "brave_service_key_network_delegate_helper_browsertest.cc",
-    "brave_site_hacks_network_delegate_helper_browsertest.cc",
-    "brave_system_request_handler_browsertest.cc",
-    "brave_user_agent_network_delegate_helper_browsertest.cc",
+    "crux_accept_header_browsertest.cc",
+    "crux_net_error_tab_helper_browsertest.cc",
+    "crux_network_delegate_browsertest.cc",
+    "crux_network_delegate_hsts_fingerprinting_browsertest.cc",
+    "crux_proxying_url_loader_factory_browsertest.cc",
+    "crux_service_key_network_delegate_helper_browsertest.cc",
+    "crux_site_hacks_network_delegate_helper_browsertest.cc",
+    "crux_system_request_handler_browsertest.cc",
+    "crux_user_agent_network_delegate_helper_browsertest.cc",
   ]
   deps = [
-    "//brave/components/brave_shields/core/browser",
-    "//brave/components/brave_shields/core/common",
-    "//brave/components/brave_user_agent/browser",
-    "//brave/components/brave_user_agent/common",
-    "//brave/components/geolocation",
-    "//brave/components/global_privacy_control",
-    "//brave/components/query_filter/browser/test_support",
-    "//brave/components/query_filter/common",
-    "//brave/components/static_redirect_helper",
-    "//brave/components/tor/buildflags",
+    "//crux/components/crux_shields/core/browser",
+    "//crux/components/crux_shields/core/common",
+    "//crux/components/crux_user_agent/browser",
+    "//crux/components/crux_user_agent/common",
+    "//crux/components/geolocation",
+    "//crux/components/global_privacy_control",
+    "//crux/components/query_filter/browser/test_support",
+    "//crux/components/query_filter/common",
+    "//crux/components/static_redirect_helper",
+    "//crux/components/tor/buildflags",
     "//chrome/browser",
     "//chrome/browser:browser_process",
     "//chrome/browser/content_settings:content_settings_factory",
@@ -82,8 +82,8 @@ source_set("browser_tests") {
   }
   if (enable_tor) {
     deps += [
-      "//brave/browser/tor",
-      "//brave/components/tor",
+      "//crux/browser/tor",
+      "//crux/components/tor",
     ]
   }
   defines = [ "HAS_OUT_OF_PROC_TEST_RUNNER" ]
@@ -93,39 +93,39 @@ source_set("unit_tests") {
   testonly = true
 
   sources = [
-    "brave_ad_block_tp_network_delegate_helper_unittest.cc",
-    "brave_block_safebrowsing_urls_unittest.cc",
-    "brave_common_static_redirect_network_delegate_helper_unittest.cc",
-    "brave_network_delegate_base_unittest.cc",
-    "brave_proxying_url_loader_factory_unittest.cc",
-    "brave_proxying_web_socket_unittest.cc",
-    "brave_site_hacks_network_delegate_helper_unittest.cc",
-    "brave_static_redirect_network_delegate_helper_unittest.cc",
-    "brave_system_request_handler_unittest.cc",
-    "brave_user_agent_network_delegate_helper_unittest.cc",
-    "fake_brave_request_handler.h",
+    "crux_ad_block_tp_network_delegate_helper_unittest.cc",
+    "crux_block_safebrowsing_urls_unittest.cc",
+    "crux_common_static_redirect_network_delegate_helper_unittest.cc",
+    "crux_network_delegate_base_unittest.cc",
+    "crux_proxying_url_loader_factory_unittest.cc",
+    "crux_proxying_web_socket_unittest.cc",
+    "crux_site_hacks_network_delegate_helper_unittest.cc",
+    "crux_static_redirect_network_delegate_helper_unittest.cc",
+    "crux_system_request_handler_unittest.cc",
+    "crux_user_agent_network_delegate_helper_unittest.cc",
+    "fake_crux_request_handler.h",
     "url_context_unittest.cc",
   ]
 
   deps = [
     ":features",
     "//base/test:test_support",
-    "//brave/browser:browser_process",
-    "//brave/components/brave_ads/buildflags",
-    "//brave/components/brave_component_updater/browser",
-    "//brave/components/brave_rewards/core",
-    "//brave/components/brave_rewards/core:features",
-    "//brave/components/brave_shields/content/browser",
-    "//brave/components/brave_shields/core/browser",
-    "//brave/components/brave_shields/core/common",
-    "//brave/components/brave_shields/core/test:test_support",
-    "//brave/components/brave_user_agent/browser",
-    "//brave/components/brave_user_agent/common",
-    "//brave/components/geolocation",
-    "//brave/components/l10n/common:test_support",
-    "//brave/components/query_filter/browser/test_support",
-    "//brave/components/query_filter/common",
-    "//brave/components/static_redirect_helper",
+    "//crux/browser:browser_process",
+    "//crux/components/crux_ads/buildflags",
+    "//crux/components/crux_component_updater/browser",
+    "//crux/components/crux_rewards/core",
+    "//crux/components/crux_rewards/core:features",
+    "//crux/components/crux_shields/content/browser",
+    "//crux/components/crux_shields/core/browser",
+    "//crux/components/crux_shields/core/common",
+    "//crux/components/crux_shields/core/test:test_support",
+    "//crux/components/crux_user_agent/browser",
+    "//crux/components/crux_user_agent/common",
+    "//crux/components/geolocation",
+    "//crux/components/l10n/common:test_support",
+    "//crux/components/query_filter/browser/test_support",
+    "//crux/components/query_filter/common",
+    "//crux/components/static_redirect_helper",
     "//chrome/browser/net",
     "//chrome/browser/prefs",
     "//chrome/test:test_support",
@@ -143,7 +143,7 @@ source_set("unit_tests") {
     "//third_party/abseil-cpp:absl",
   ]
 
-  if (enable_brave_ads) {
+  if (enable_crux_ads) {
     sources += [ "search_ads_header_network_delegate_helper_unittest.cc" ]
   }
 

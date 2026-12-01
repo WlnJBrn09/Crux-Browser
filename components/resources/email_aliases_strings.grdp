@@ -136,7 +136,7 @@
     Don't see the email? Check your spam folder or try again.
   </message>
   <message name="IDS_SETTINGS_EMAIL_ALIASES_AUTH_ERROR" desc="The label for the auth error" formatter_data="webui=EmailAliases">
-    Error authenticating with Brave Account. Please try again.
+    Error authenticating with Crux Account. Please try again.
   </message>
   <message name="IDS_SETTINGS_EMAIL_ALIASES_AUTH_TRY_AGAIN_BUTTON" desc="The label for the auth try again button" formatter_data="webui=EmailAliases">
     Start over

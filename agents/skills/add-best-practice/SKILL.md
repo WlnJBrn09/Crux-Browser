@@ -21,7 +21,7 @@ entries.
 
 ## Step 1: Verify Working Directory
 
-This skill runs from the brave-core (`src/brave`) directory. Best practices docs
+This skill runs from the crux-core (`src/crux`) directory. Best practices docs
 are at `./docs/best-practices/` and the index is at `./docs/best_practices.md`.
 
 Set `DOCS_DIR="./docs/best-practices"`.

@@ -1,0 +1,48 @@
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this file,
+ * You can obtain one at https://mozilla.org/MPL/2.0/. */
+
+#include "crux/components/crux_wallet/browser/polkadot/polkadot_tx_state_manager.h"
+
+#include "crux/components/crux_wallet/browser/polkadot/polkadot_tx_meta.h"
+#include "crux/components/crux_wallet/browser/tx_state_manager.h"
+#include "crux/components/crux_wallet/common/crux_wallet.mojom.h"
+
+namespace crux_wallet {
+
+PolkadotTxStateManager::PolkadotTxStateManager(
+    TxStorage& tx_storage,
+    AccountResolverDelegate& account_resolver_delegate)
+    : TxStateManager(tx_storage, account_resolver_delegate) {}
+
+PolkadotTxStateManager::~PolkadotTxStateManager() = default;
+
+mojom::CoinType PolkadotTxStateManager::GetCoinType() const {
+  return mojom::CoinType::DOT;
+}
+
+std::unique_ptr<TxMeta> PolkadotTxStateManager::ValueToTxMeta(
+    const base::DictValue& value) {
+  auto tx_meta = std::make_unique<PolkadotTxMeta>();
+
+  if (!ValueToBaseTxMeta(value, tx_meta.get())) {
+    return nullptr;
+  }
+
+  const auto* tx_json = value.FindDict("tx");
+  if (!tx_json) {
+    return nullptr;
+  }
+
+  auto tx = PolkadotTransaction::FromValue(*tx_json);
+  if (!tx) {
+    return nullptr;
+  }
+
+  tx_meta->set_tx(std::move(*tx));
+
+  return tx_meta;
+}
+
+}  // namespace crux_wallet

@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_PAGE_ACTION_PARTITIONED_STORAGE_PAGE_ACTION_CONTROLLER_H_
-#define BRAVE_BROWSER_UI_VIEWS_PAGE_ACTION_PARTITIONED_STORAGE_PAGE_ACTION_CONTROLLER_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_PAGE_ACTION_PARTITIONED_STORAGE_PAGE_ACTION_CONTROLLER_H_
+#define CRUX_BROWSER_UI_VIEWS_PAGE_ACTION_PARTITIONED_STORAGE_PAGE_ACTION_CONTROLLER_H_
 
 #include <memory>
 
@@ -21,7 +21,7 @@ class ActionItem;
 
 class ToolbarButtonProvider;
 
-namespace brave {
+namespace crux {
 class ContainersTabMenuModelDelegate;
 }
 
@@ -41,7 +41,7 @@ class MenuRunner;
 namespace page_actions {
 
 // Drives the Partitioned Storage page action (container indicator): shows the
-// action with container icon/name when the tab is in a Brave container, hides
+// action with container icon/name when the tab is in a Crux container, hides
 // it otherwise.
 class PartitionedStoragePageActionController {
  public:
@@ -69,7 +69,7 @@ class PartitionedStoragePageActionController {
   base::CallbackListSubscription did_become_visible_subscription_;
   base::CallbackListSubscription will_discard_contents_subscription_;
 
-  std::unique_ptr<brave::ContainersTabMenuModelDelegate>
+  std::unique_ptr<crux::ContainersTabMenuModelDelegate>
       containers_menu_delegate_;
   std::unique_ptr<containers::ContainersMenuModel> containers_menu_model_;
   std::unique_ptr<views::MenuModelAdapter> menu_model_adapter_;
@@ -85,4 +85,4 @@ class PartitionedStoragePageActionController {
 
 }  // namespace page_actions
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_PAGE_ACTION_PARTITIONED_STORAGE_PAGE_ACTION_CONTROLLER_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_PAGE_ACTION_PARTITIONED_STORAGE_PAGE_ACTION_CONTROLLER_H_

@@ -4,9 +4,9 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave test support sources.
+  - description: Add the Crux test support sources.
     add_literal_to_list:
       target: test_support
       list_name: sources
-      literal: brave_base_test_support_sources
-      import: //brave/base/sources.gni
+      literal: crux_base_test_support_sources
+      import: //crux/base/sources.gni

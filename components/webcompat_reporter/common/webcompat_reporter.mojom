@@ -13,7 +13,7 @@ struct ComponentInfo {
 
 struct ReportInfo {
   string? channel;
-  string? brave_version;
+  string? crux_version;
   string? report_url;
   string? shields_enabled;
   string? adblock_only_mode_enabled;
@@ -22,7 +22,7 @@ struct ReportInfo {
   string? ad_block_list_names;
   string? languages;
   string? language_farbling;
-  string? brave_vpn_connected;
+  string? crux_vpn_connected;
   string? category;
   string? details;
   string? contact;

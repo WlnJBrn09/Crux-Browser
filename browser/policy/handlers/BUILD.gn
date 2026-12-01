@@ -5,21 +5,21 @@
 
 static_library("handlers") {
   sources = [
-    "brave_adblock_policy_handler.cc",
-    "brave_adblock_policy_handler.h",
-    "brave_fingerprinting_v2_policy_handler.cc",
-    "brave_fingerprinting_v2_policy_handler.h",
-    "brave_https_upgrade_policy_handler.cc",
-    "brave_https_upgrade_policy_handler.h",
-    "brave_referrers_policy_handler.cc",
-    "brave_referrers_policy_handler.h",
-    "brave_remember_1p_storage_policy_handler.cc",
-    "brave_remember_1p_storage_policy_handler.h",
+    "crux_adblock_policy_handler.cc",
+    "crux_adblock_policy_handler.h",
+    "crux_fingerprinting_v2_policy_handler.cc",
+    "crux_fingerprinting_v2_policy_handler.h",
+    "crux_https_upgrade_policy_handler.cc",
+    "crux_https_upgrade_policy_handler.h",
+    "crux_referrers_policy_handler.cc",
+    "crux_referrers_policy_handler.h",
+    "crux_remember_1p_storage_policy_handler.cc",
+    "crux_remember_1p_storage_policy_handler.h",
   ]
 
   deps = [
     "//base",
-    "//brave/components/constants",
+    "//crux/components/constants",
     "//components/content_settings/core/common",
     "//components/policy/core/browser",
     "//components/policy/core/common:common_constants",
@@ -30,17 +30,17 @@ static_library("handlers") {
 source_set("unit_tests") {
   testonly = true
   sources = [
-    "brave_adblock_policy_handler_unittest.cc",
-    "brave_fingerprinting_v2_policy_handler_unittest.cc",
-    "brave_https_upgrade_policy_handler_unittest.cc",
-    "brave_referrers_policy_handler_unittest.cc",
-    "brave_remember_1p_storage_policy_handler_unittest.cc",
+    "crux_adblock_policy_handler_unittest.cc",
+    "crux_fingerprinting_v2_policy_handler_unittest.cc",
+    "crux_https_upgrade_policy_handler_unittest.cc",
+    "crux_referrers_policy_handler_unittest.cc",
+    "crux_remember_1p_storage_policy_handler_unittest.cc",
   ]
 
   deps = [
     ":handlers",
     "//base",
-    "//brave/components/constants",
+    "//crux/components/constants",
     "//components/content_settings/core/common",
     "//components/policy/core/browser",
     "//components/policy/core/common",

@@ -1,5 +1,5 @@
 diff --git a/components/sync/service/sync_auth_manager.h b/components/sync/service/sync_auth_manager.h
-index 5cef411ee2b3327f5e61b075561a0f5e29fed4d3..1a0dd03c737acce1a29793473db35a3634ad002d 100644
+index 5cef411ee2b3327f5e61b075561a0f5e29fed4d3..f49c0e9a0f4120625b816d824f4d3ede9b7cf4ac 100644
 --- a/components/sync/service/sync_auth_manager.h
 +++ b/components/sync/service/sync_auth_manager.h
 @@ -148,7 +148,12 @@ class SyncAuthManager : public signin::IdentityManager::Observer {
@@ -11,7 +11,7 @@ index 5cef411ee2b3327f5e61b075561a0f5e29fed4d3..1a0dd03c737acce1a29793473db35a36
 +      const signin::IdentityManager* identity_manager) const;
 +
   private:
-+  friend class BraveSyncAuthManager;
++  friend class CruxSyncAuthManager;
    // Helper class that ensures the account's managed-status gets queried
    // whenever the account itself changes.
    class ActiveAccount {

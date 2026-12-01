@@ -9,7 +9,7 @@ import override_utils
 @override_utils.override_method(PolicyJson)
 def SetDefines(self, _orig_method, _defines):
     self._config = {
-        'build': 'brave',
-        'app_name': 'Brave',
+        'build': 'crux',
+        'app_name': 'Crux',
         'os_name': 'Google Chrome OS',
     }

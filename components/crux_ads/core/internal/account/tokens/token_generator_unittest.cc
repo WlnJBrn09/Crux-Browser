@@ -1,0 +1,38 @@
+/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this file,
+ * You can obtain one at https://mozilla.org/MPL/2.0/. */
+
+#include "crux/components/crux_ads/core/internal/account/tokens/token_generator.h"
+
+#include "crux/components/crux_ads/core/internal/common/challenge_bypass_ristretto/token.h"
+#include "testing/gmock/include/gmock/gmock.h"
+#include "testing/gtest/include/gtest/gtest.h"
+
+// pnpm test crux_unit_tests --filter=CruxAds*
+
+namespace crux_ads {
+
+TEST(CruxAdsTokenGeneratorTest, Generate) {
+  // Arrange
+  const TokenGenerator token_generator;
+
+  // Act
+  const cbr::TokenList tokens = token_generator.Generate(5);
+
+  // Assert
+  EXPECT_THAT(tokens, ::testing::SizeIs(5));
+}
+
+TEST(CruxAdsTokenGeneratorTest, GenerateZero) {
+  // Arrange
+  const TokenGenerator token_generator;
+
+  // Act
+  const cbr::TokenList tokens = token_generator.Generate(0);
+
+  // Assert
+  EXPECT_THAT(tokens, ::testing::IsEmpty());
+}
+
+}  // namespace crux_ads

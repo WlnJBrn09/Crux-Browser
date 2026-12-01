@@ -3,16 +3,16 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/frame/focus_mode_top_overlay.h"
+#include "crux/browser/ui/views/frame/focus_mode_top_overlay.h"
 
 #include <algorithm>
 #include <utility>
 
 #include "base/check.h"
 #include "base/check_deref.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
-#include "brave/browser/ui/views/frame/edge_reveal/edge_hover_detector.h"
-#include "brave/browser/ui/views/frame/tab_strip_placement_coordinator.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/browser/ui/views/frame/edge_reveal/edge_hover_detector.h"
+#include "crux/browser/ui/views/frame/tab_strip_placement_coordinator.h"
 #include "chrome/browser/ui/views/frame/top_container_view.h"
 #include "third_party/skia/include/core/SkColor.h"
 #include "ui/base/metadata/metadata_impl_macros.h"
@@ -40,7 +40,7 @@ gfx::Rect GetTopHotZone(const gfx::Rect& window_bounds) {
 
 TabStripPlacementCoordinator* GetTabStripCoordinator(
     BrowserView& browser_view) {
-  return BraveBrowserView::From(&browser_view)
+  return CruxBrowserView::From(&browser_view)
       ->tab_strip_placement_coordinator();
 }
 
@@ -73,7 +73,7 @@ class ScopedFocusRestore {
 
 }  // namespace
 
-FocusModeTopOverlay::FocusModeTopOverlay(base::PassKey<BraveBrowserView>,
+FocusModeTopOverlay::FocusModeTopOverlay(base::PassKey<CruxBrowserView>,
                                          BrowserView* browser_view)
     : browser_view_(CHECK_DEREF(browser_view)),
       shadow_(this, gfx::RoundedCornersF(0), kShadow) {

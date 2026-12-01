@@ -11,7 +11,7 @@ substitutions:
   - description: |
       Declare `NavigationHandle::HasBypassRedirectChecksForNextRedirect()`.
 
-      `BraveProxyingURLLoaderFactory` is chained in front of Chromium's
+      `CruxProxyingURLLoaderFactory` is chained in front of Chromium's
       WebRequest proxy, so it sees the redirects that proxy synthesizes for
       extension/DNR rules before `NavigationURLLoaderImpl` does. It has to tell
       those authorized redirects apart from unsafe ones, without consuming the

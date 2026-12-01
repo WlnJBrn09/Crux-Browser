@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/tabs/dragging/tab_drag_controller.h b/chrome/browser/ui/views/tabs/dragging/tab_drag_controller.h
-index a962420a7f1f66c553b01a7b2555b36110577b67..a6921b4c8ad5cc96e18a52d8dde2fbc214f5aa9c 100644
+index a962420a7f1f66c553b01a7b2555b36110577b67..8dffe903a835ea4d35364901b6c4a022370b8226 100644
 --- a/chrome/browser/ui/views/tabs/dragging/tab_drag_controller.h
 +++ b/chrome/browser/ui/views/tabs/dragging/tab_drag_controller.h
 @@ -132,7 +132,7 @@ class TabDragController : public views::WidgetObserver,
@@ -15,7 +15,7 @@ index a962420a7f1f66c553b01a7b2555b36110577b67..a6921b4c8ad5cc96e18a52d8dde2fbc2
    const TabDragContext* GetAttachedContext() const override;
  
   private:
-+  friend class BraveTabDragController;
++  friend class CruxTabDragController;
    friend class TabDragControllerTest;
  
    class SourceTabStripEmptinessTracker;

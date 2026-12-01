@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import { injectStyle } from '//resources/brave/lit_overriding.js'
+import { injectStyle } from '//resources/crux/lit_overriding.js'
 import { css } from '//resources/lit/v3_0/lit.rollup.js'
 import type { PropertyValues } from '//resources/lit/v3_0/lit.rollup.js'
 
@@ -32,7 +32,7 @@ injectStyle(SettingsClearBrowsingDataTimePickerElement, css`
   }
 `)
 
-// Brave uses Leo's caret for the "More" chip. This belongs in the companion
+// Crux uses Leo's caret for the "More" chip. This belongs in the companion
 // lit_mangler override, but #moreButton sits in the root template, which can't
 // be mangled without corrupting the nested html`` template inside
 // cr-lazy-render-lit's `.template` attribute -- see the note there. The icon is

@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Add a ShowImportLockDialog overload that takes a gfx::NativeView parent.
 
-      Brave calls this dialog from contexts where only a NativeView is
+      Crux calls this dialog from contexts where only a NativeView is
       available.
     regex:
       re_pattern: '(void ShowImportLockDialog\()(.+?\);)'

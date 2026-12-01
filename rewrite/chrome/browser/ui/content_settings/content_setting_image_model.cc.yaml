@@ -4,31 +4,31 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Use Brave's autoplay icon for the autoplay content setting.
+  - description: Use Crux's autoplay icon for the autoplay content setting.
     preempt_function_impl:
       function_name: GetIconFromType
-      return_if: 'BraveGetIconFromType(type, blocked, icon, badge)'
+      return_if: 'CruxGetIconFromType(type, blocked, icon, badge)'
 
   - description: |-
-      Apply Brave's changes to the omnibox content setting image models.
+      Apply Crux's changes to the omnibox content setting image models.
 
-      Brave removes the cookies, JavaScript and storage access models, and adds
+      Crux removes the cookies, JavaScript and storage access models, and adds
       its autoplay model.
     after_function_impl:
       function_name: ContentSettingImageModel::GenerateContentSettingImageModels
       result_var: models
       code: |-
-        BraveGenerateContentSettingImageModels(&models);
+        CruxGenerateContentSettingImageModels(&models);
         return models;
 
   - description: |-
-      Report the element identifiers of Brave's image models.
+      Report the element identifiers of Crux's image models.
 
       Upstream reports the identifiers of every model in its static ordering,
-      including the ones Brave removes.
+      including the ones Crux removes.
     preempt_function_impl:
       function_name: ContentSettingImageModel::GetAllElementIdentifiers
       return_if: '(true)'
       return_value:
-        'BraveGetAllElementIdentifiers<kContentSettingImageOrder,
+        'CruxGetAllElementIdentifiers<kContentSettingImageOrder,
         GetElementIdentifierForType>()'

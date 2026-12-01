@@ -6,7 +6,7 @@
 #include "chrome/browser/ui/views/permissions/chip/permission_dashboard_controller.h"
 
 #include "base/check.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/browser/ui/content_settings/content_setting_image_model.h"
 #include "chrome/browser/ui/views/permissions/chip/permission_chip_view.h"
 #include "components/content_settings/browser/page_specific_content_settings.h"

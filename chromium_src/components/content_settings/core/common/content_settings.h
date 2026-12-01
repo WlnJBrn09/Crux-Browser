@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_COMMON_CONTENT_SETTINGS_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_COMMON_CONTENT_SETTINGS_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_COMMON_CONTENT_SETTINGS_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_COMMON_CONTENT_SETTINGS_H_
 
 #include "components/content_settings/core/common/content_settings_constraints.h"
 
@@ -36,7 +36,7 @@ struct RendererContentSettingRules
 
   ContentSettingsForOneType autoplay_rules;
   ContentSettingsForOneType fingerprinting_rules;
-  ContentSettingsForOneType brave_shields_rules;
+  ContentSettingsForOneType crux_shields_rules;
   ContentSettingsForOneType cosmetic_filtering_rules;
   std::map<ContentSettingsType, ContentSettingsForOneType> webcompat_rules;
 };
@@ -48,4 +48,4 @@ bool IsExplicitSetting(const SettingInfo& setting);
 
 }  // namespace content_settings
 
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_COMMON_CONTENT_SETTINGS_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_CONTENT_SETTINGS_CORE_COMMON_CONTENT_SETTINGS_H_

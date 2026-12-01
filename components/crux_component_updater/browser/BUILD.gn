@@ -1,0 +1,101 @@
+# Copyright (c) 2022 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//extensions/buildflags/buildflags.gni")
+
+source_set("public") {
+  sources = [
+    "crux_on_demand_updater.h",
+    "dat_file_util.h",
+    "features.h",
+    "switches.h",
+  ]
+
+  public_deps = [
+    "//base",
+    "//components/component_updater",
+  ]
+}
+
+component("browser") {
+  defines = [ "IS_CRUX_COMPONENT_UPDATER_IMPL" ]
+
+  # DO NOT ADD NEW TARGETS TO THIS LIST
+  # All components should have their own InstallerPolicy and be
+  # registered in RegisterComponentsForUpdate
+  visibility = [
+    "//crux/browser:core",
+    "//crux/browser/ephemeral_storage:browser_tests",
+    "//crux/browser/extensions:component_loader",
+    "//crux/browser/extensions:test_support",
+    "//crux/browser/farbling:browser_tests",
+    "//crux/browser/net:unit_tests",
+    "//crux/browser/permissions:browser_tests",
+    "//crux/browser/tor/test:browser_tests",
+    "//crux/components/crux_ads/browser",
+    "//crux/components/crux_ads/browser:unit_tests",
+    "//crux/components/crux_component_updater/browser:test_support",
+    "//crux/components/crux_shields/content/browser",
+    "//crux/components/crux_shields/core/browser",
+    "//crux/components/crux_shields/core/test:test_support",
+    "//crux/components/debounce/core/browser",
+    "//crux/components/extension_malware_blocklist/browser",
+    "//crux/components/https_upgrade_exceptions/browser",
+    "//crux/components/request_otr/browser",
+    "//crux/components/tor",
+    "//crux/components/url_sanitizer/core/browser",
+    "//crux/components/webcompat/content/browser",
+    "//crux/ios/app",
+    "//crux/ios/browser/application_context",
+    "//crux/test:*",
+  ]
+
+  sources = [
+    "crux_component.cc",
+    "crux_component.h",
+    "crux_component_installer.cc",
+    "crux_component_installer.h",
+    "crux_component_updater_delegate.cc",
+    "crux_component_updater_delegate.h",
+    "crux_on_demand_updater.cc",
+    "crux_on_demand_updater.h",
+    "dat_file_util.cc",
+    "dat_file_util.h",
+    "features.cc",
+    "features.h",
+    "local_data_files_observer.cc",
+    "local_data_files_observer.h",
+    "local_data_files_service.cc",
+    "local_data_files_service.h",
+    "switches.h",
+  ]
+
+  deps = [
+    "//base",
+    "//components/component_updater",
+    "//components/crx_file",
+    "//components/prefs",
+    "//components/update_client",
+    "//crypto",
+  ]
+
+  configs += [ "//build/config/compiler:wexit_time_destructors" ]
+}
+
+source_set("test_support") {
+  testonly = true
+
+  sources = [
+    "mock_on_demand_updater.cc",
+    "mock_on_demand_updater.h",
+  ]
+
+  deps = [
+    ":browser",
+    "//base",
+    "//components/component_updater",
+    "//testing/gmock",
+  ]
+}

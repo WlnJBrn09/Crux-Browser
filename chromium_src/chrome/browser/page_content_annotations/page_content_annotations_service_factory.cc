@@ -7,16 +7,16 @@
 // instead of the upstream feature flags, enabling the upstream page content
 // extraction pipeline when history embeddings is active.
 
-#include "brave/components/local_ai/buildflags/buildflags.h"
+#include "crux/components/local_ai/buildflags/buildflags.h"
 #include "components/page_content_annotations/core/page_content_annotations_features.h"
 
 #if BUILDFLAG(ENABLE_LOCAL_AI)
-#include "brave/components/history_embeddings/core/history_embeddings_features.h"
+#include "crux/components/history_embeddings/core/history_embeddings_features.h"
 #endif
 
 namespace page_content_annotations::features {
 
-inline bool ShouldEnablePageContentAnnotations_Brave() {
+inline bool ShouldEnablePageContentAnnotations_Crux() {
 #if BUILDFLAG(ENABLE_LOCAL_AI)
   return base::FeatureList::IsEnabled(history_embeddings::kHistoryEmbeddings);
 #else
@@ -27,7 +27,7 @@ inline bool ShouldEnablePageContentAnnotations_Brave() {
 }  // namespace page_content_annotations::features
 
 #define ShouldEnablePageContentAnnotations \
-  ShouldEnablePageContentAnnotations_Brave
+  ShouldEnablePageContentAnnotations_Crux
 
 #include <chrome/browser/page_content_annotations/page_content_annotations_service_factory.cc>
 

@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Add non-const version of ProposedLayout::GetLayoutFor()
 
-      Brave layouts need to modify the layout found for a descendant.
+      Crux layouts need to modify the layout found for a descendant.
     regex:
       re_pattern: |-
         const (ProposedLayout\* GetLayoutFor\(const views::View\* descendant\)) const;

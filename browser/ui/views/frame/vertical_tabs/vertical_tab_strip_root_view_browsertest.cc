@@ -4,11 +4,11 @@
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
 #include "base/test/test_future.h"
-#include "brave/browser/ui/browser_commands.h"
-#include "brave/browser/ui/tabs/public/vertical_tab_controller.h"
-#include "brave/browser/ui/views/frame/brave_browser_view.h"
-#include "brave/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_container_view.h"
-#include "brave/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_region_view.h"
+#include "crux/browser/ui/browser_commands.h"
+#include "crux/browser/ui/tabs/public/vertical_tab_controller.h"
+#include "crux/browser/ui/views/frame/crux_browser_view.h"
+#include "crux/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_container_view.h"
+#include "crux/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_region_view.h"
 #include "chrome/browser/ui/views/frame/browser_frame_view.h"
 #include "chrome/browser/ui/views/frame/browser_root_view.h"
 #include "chrome/browser/ui/views/frame/browser_view.h"
@@ -54,12 +54,12 @@ class VerticalTabStripRootViewBrowserTest : public InProcessBrowserTest {
   }
 
   void ToggleVerticalTabStrip() {
-    brave::ToggleVerticalTabStrip(browser());
+    crux::ToggleVerticalTabStrip(browser());
     browser_non_client_frame_view()->DeprecatedLayoutImmediately();
   }
 
-  BraveVerticalTabStripContainerView* vertical_tab_strip_container_view() {
-    return BraveBrowserView::From(browser_view())
+  CruxVerticalTabStripContainerView* vertical_tab_strip_container_view() {
+    return CruxBrowserView::From(browser_view())
         ->vertical_tab_strip_container_view();
   }
 
@@ -101,7 +101,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripRootViewBrowserTest,
   ToggleVerticalTabStrip();
 
   ASSERT_TRUE(
-      VerticalTabController::From(browser())->ShouldShowBraveVerticalTabs());
+      VerticalTabController::From(browser())->ShouldShowCruxVerticalTabs());
 
   auto* tab_strip_model = browser()->tab_strip_model();
   EXPECT_EQ(tab_strip_model->count(), 1);
@@ -137,7 +137,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripRootViewBrowserTest,
   ToggleVerticalTabStrip();
 
   ASSERT_TRUE(
-      VerticalTabController::From(browser())->ShouldShowBraveVerticalTabs());
+      VerticalTabController::From(browser())->ShouldShowCruxVerticalTabs());
 
   auto* tab_strip_model = browser()->tab_strip_model();
   EXPECT_EQ(tab_strip_model->count(), 1);
@@ -182,7 +182,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripRootViewBrowserTest,
   ToggleVerticalTabStrip();
 
   ASSERT_TRUE(
-      VerticalTabController::From(browser())->ShouldShowBraveVerticalTabs());
+      VerticalTabController::From(browser())->ShouldShowCruxVerticalTabs());
 
   auto* region_view =
       vertical_tab_strip_container_view()->vertical_tab_strip_region_view();
@@ -212,7 +212,7 @@ IN_PROC_BROWSER_TEST_F(VerticalTabStripRootViewBrowserTest,
   ToggleVerticalTabStrip();
 
   ASSERT_TRUE(
-      VerticalTabController::From(browser())->ShouldShowBraveVerticalTabs());
+      VerticalTabController::From(browser())->ShouldShowCruxVerticalTabs());
 
   auto* region_view =
       vertical_tab_strip_container_view()->vertical_tab_strip_region_view();

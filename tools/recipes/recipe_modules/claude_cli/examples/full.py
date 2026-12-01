@@ -47,7 +47,7 @@ def RunSteps(api: DEPS):
         log_dir=log_dir,
         add_dirs=[checkout],
         allowed_tools=[f'Edit(/{checkout}/**)', f'Write(/{checkout}/**)'],
-        must_read=[checkout / 'brave/tools/cr/autolift/SKILL.md'],
+        must_read=[checkout / 'crux/tools/cr/autolift/SKILL.md'],
         report=log_dir / 'report.md',
     )
 

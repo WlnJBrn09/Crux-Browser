@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_NEW_TAB_NEW_TAB_SHOWS_NAVIGATION_THROTTLE_H_
-#define BRAVE_BROWSER_NEW_TAB_NEW_TAB_SHOWS_NAVIGATION_THROTTLE_H_
+#ifndef CRUX_BROWSER_NEW_TAB_NEW_TAB_SHOWS_NAVIGATION_THROTTLE_H_
+#define CRUX_BROWSER_NEW_TAB_NEW_TAB_SHOWS_NAVIGATION_THROTTLE_H_
 
 #include "base/memory/weak_ptr.h"
 #include "content/public/browser/navigation_throttle.h"
@@ -33,4 +33,4 @@ class NewTabShowsNavigationThrottle : public content::NavigationThrottle {
   base::WeakPtrFactory<NewTabShowsNavigationThrottle> weak_factory_{this};
 };
 
-#endif  // BRAVE_BROWSER_NEW_TAB_NEW_TAB_SHOWS_NAVIGATION_THROTTLE_H_
+#endif  // CRUX_BROWSER_NEW_TAB_NEW_TAB_SHOWS_NAVIGATION_THROTTLE_H_

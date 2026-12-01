@@ -21,7 +21,7 @@ import {
 import { color, font, spacing } from '@brave/nala/tokens/css/variables'
 import LeoButton from '@brave/nala/react/button'
 
-import { PlaylistItem as PlaylistItemMojo } from 'gen/brave/components/playlist/core/common/mojom/playlist.mojom.m'
+import { PlaylistItem as PlaylistItemMojo } from 'gen/crux/components/playlist/core/common/mojom/playlist.mojom.m'
 
 import EmptyFolderIcon from '../assets/playlist-empty-folder.svg'
 import { SortablePlaylistItem, PlaylistItem } from './playlistItem'
@@ -182,7 +182,7 @@ export function EmptyPlaylistFolder() {
       <StyledEmptyFolderMessageContainer>
         <StyledEmptyFolderIcon />
         <StyledEmptyFolderMessage>
-          {getLocalizedString('bravePlaylistEmptyFolderMessage')}
+          {getLocalizedString('cruxPlaylistEmptyFolderMessage')}
         </StyledEmptyFolderMessage>
       </StyledEmptyFolderMessageContainer>
       <StyledSuggestedItemsContainer>

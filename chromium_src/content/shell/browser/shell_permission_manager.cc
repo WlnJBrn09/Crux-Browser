@@ -7,20 +7,20 @@
 #include "third_party/blink/public/common/permissions/permission_utils.h"
 
 #define NUM                                             \
-  BRAVE_ADS:                                            \
-  case PermissionType::BRAVE_TRACKERS:                  \
-  case PermissionType::BRAVE_HTTP_UPGRADABLE_RESOURCES: \
-  case PermissionType::BRAVE_FINGERPRINTING_V2:         \
-  case PermissionType::BRAVE_SHIELDS:                   \
-  case PermissionType::BRAVE_REFERRERS:                 \
-  case PermissionType::BRAVE_COOKIES:                   \
-  case PermissionType::BRAVE_SPEEDREADER:               \
-  case PermissionType::BRAVE_ETHEREUM:                  \
-  case PermissionType::BRAVE_SOLANA:                    \
-  case PermissionType::BRAVE_CARDANO:                   \
-  case PermissionType::BRAVE_POLKADOT:                  \
-  case PermissionType::BRAVE_GOOGLE_SIGN_IN:            \
-  case PermissionType::BRAVE_OPEN_AI_CHAT:              \
+  CRUX_ADS:                                            \
+  case PermissionType::CRUX_TRACKERS:                  \
+  case PermissionType::CRUX_HTTP_UPGRADABLE_RESOURCES: \
+  case PermissionType::CRUX_FINGERPRINTING_V2:         \
+  case PermissionType::CRUX_SHIELDS:                   \
+  case PermissionType::CRUX_REFERRERS:                 \
+  case PermissionType::CRUX_COOKIES:                   \
+  case PermissionType::CRUX_SPEEDREADER:               \
+  case PermissionType::CRUX_ETHEREUM:                  \
+  case PermissionType::CRUX_SOLANA:                    \
+  case PermissionType::CRUX_CARDANO:                   \
+  case PermissionType::CRUX_POLKADOT:                  \
+  case PermissionType::CRUX_GOOGLE_SIGN_IN:            \
+  case PermissionType::CRUX_OPEN_AI_CHAT:              \
   case PermissionType::NUM
 
 #include <content/shell/browser/shell_permission_manager.cc>

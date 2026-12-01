@@ -23,7 +23,7 @@ from test.fake_chromium_repo import FakeChromiumRepo
 
 
 class _Base(unittest.TestCase):
-    """Shared fixture: a fresh fake brave-core + chromium repo per test."""
+    """Shared fixture: a fresh fake crux-core + chromium repo per test."""
 
     def setUp(self) -> None:
         self._repo = FakeChromiumRepo()
@@ -35,8 +35,8 @@ class _Base(unittest.TestCase):
         self.addCleanup(patch.stopall)
 
     @property
-    def _brave(self) -> Path:
-        return self._repo.brave
+    def _crux(self) -> Path:
+        return self._repo.crux
 
     @property
     def _chromium(self) -> Path:
@@ -62,15 +62,15 @@ class _Base(unittest.TestCase):
             ['rev-parse', 'HEAD'], self._chromium
         )
 
-    def _brave_commit(self, rel: str, content: str) -> Path:
-        """Write, stage, and commit a file in brave. Returns absolute Path."""
-        self._repo.write_and_stage_file(rel, content, self._brave)
-        self._repo.commit(f'Add {rel}', self._brave)
-        return self._brave / rel
+    def _crux_commit(self, rel: str, content: str) -> Path:
+        """Write, stage, and commit a file in crux. Returns absolute Path."""
+        self._repo.write_and_stage_file(rel, content, self._crux)
+        self._repo.commit(f'Add {rel}', self._crux)
+        return self._crux / rel
 
-    def _brave_write(self, rel: str, content: str) -> Path:
-        """Write a file in brave without staging (for --no-git tests)."""
-        path = self._brave / rel
+    def _crux_write(self, rel: str, content: str) -> Path:
+        """Write a file in crux without staging (for --no-git tests)."""
+        path = self._crux / rel
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding='utf-8')
         return path
@@ -184,51 +184,51 @@ class CollapseRenamesTest(unittest.TestCase):
 
 
 class ShadowFileTest(_Base):
-    """_repair_chromium_src moves and patches the brave shadow file."""
+    """_repair_chromium_src moves and patches the crux shadow file."""
 
     def test_shadow_h_file_moved_guard_updated(self) -> None:
         """chromium_src/.h file moves and its include guard is rewritten."""
         before = self._chromium_head()
         self._chromium_commit('A/foo.h', '// src\n')
-        self._brave_commit(
+        self._crux_commit(
             'chromium_src/A/foo.h',
             (
-                '#ifndef BRAVE_CHROMIUM_SRC_A_FOO_H_\n'
-                '#define BRAVE_CHROMIUM_SRC_A_FOO_H_\n'
-                '#endif  // BRAVE_CHROMIUM_SRC_A_FOO_H_\n'
+                '#ifndef CRUX_CHROMIUM_SRC_A_FOO_H_\n'
+                '#define CRUX_CHROMIUM_SRC_A_FOO_H_\n'
+                '#endif  // CRUX_CHROMIUM_SRC_A_FOO_H_\n'
             ),
         )
         self._chromium_rename('A/foo.h', 'B/foo.h')
 
         cmd_follow_renames([f'{before}..HEAD'])
 
-        new_path = self._brave / 'chromium_src' / 'B' / 'foo.h'
+        new_path = self._crux / 'chromium_src' / 'B' / 'foo.h'
         self.assertTrue(new_path.exists())
         self.assertFalse(
-            (self._brave / 'chromium_src' / 'A' / 'foo.h').exists()
+            (self._crux / 'chromium_src' / 'A' / 'foo.h').exists()
         )
         content = new_path.read_text(encoding='utf-8')
-        self.assertIn('BRAVE_CHROMIUM_SRC_B_FOO_H_', content)
-        self.assertNotIn('BRAVE_CHROMIUM_SRC_A_FOO_H_', content)
+        self.assertIn('CRUX_CHROMIUM_SRC_B_FOO_H_', content)
+        self.assertNotIn('CRUX_CHROMIUM_SRC_A_FOO_H_', content)
 
     def test_shadow_include_line_updated(self) -> None:
         """#include <A/foo.h> in the shadow file becomes #include <B/foo.h>."""
         before = self._chromium_head()
         self._chromium_commit('A/foo.h', '// src\n')
-        self._brave_commit(
+        self._crux_commit(
             'chromium_src/A/foo.h',
             (
-                '#ifndef BRAVE_CHROMIUM_SRC_A_FOO_H_\n'
-                '#define BRAVE_CHROMIUM_SRC_A_FOO_H_\n'
+                '#ifndef CRUX_CHROMIUM_SRC_A_FOO_H_\n'
+                '#define CRUX_CHROMIUM_SRC_A_FOO_H_\n'
                 '#include <A/foo.h>\n'
-                '#endif  // BRAVE_CHROMIUM_SRC_A_FOO_H_\n'
+                '#endif  // CRUX_CHROMIUM_SRC_A_FOO_H_\n'
             ),
         )
         self._chromium_rename('A/foo.h', 'B/foo.h')
 
         cmd_follow_renames([f'{before}..HEAD'])
 
-        content = (self._brave / 'chromium_src' / 'B' / 'foo.h').read_text(
+        content = (self._crux / 'chromium_src' / 'B' / 'foo.h').read_text(
             encoding='utf-8'
         )
         self.assertIn('#include <B/foo.h>', content)
@@ -238,49 +238,49 @@ class ShadowFileTest(_Base):
         """The rewritten include and guard are staged, not left as `RM`."""
         before = self._chromium_head()
         self._chromium_commit('A/foo.h', '// src\n')
-        self._brave_commit(
+        self._crux_commit(
             'chromium_src/A/foo.h',
             (
-                '#ifndef BRAVE_CHROMIUM_SRC_A_FOO_H_\n'
-                '#define BRAVE_CHROMIUM_SRC_A_FOO_H_\n'
+                '#ifndef CRUX_CHROMIUM_SRC_A_FOO_H_\n'
+                '#define CRUX_CHROMIUM_SRC_A_FOO_H_\n'
                 '#include <A/foo.h>\n'
-                '#endif  // BRAVE_CHROMIUM_SRC_A_FOO_H_\n'
+                '#endif  // CRUX_CHROMIUM_SRC_A_FOO_H_\n'
             ),
         )
         self._chromium_rename('A/foo.h', 'B/foo.h')
 
         cmd_follow_renames([f'{before}..HEAD'])
 
-        self.assertEqual('', repository.brave.run_git('diff', '--name-only'))
-        staged = repository.brave.run_git('show', ':chromium_src/B/foo.h')
+        self.assertEqual('', repository.crux.run_git('diff', '--name-only'))
+        staged = repository.crux.run_git('show', ':chromium_src/B/foo.h')
         self.assertIn('#include <B/foo.h>', staged)
-        self.assertIn('BRAVE_CHROMIUM_SRC_B_FOO_H_', staged)
+        self.assertIn('CRUX_CHROMIUM_SRC_B_FOO_H_', staged)
 
     def test_formatting_of_moved_files_is_staged(self) -> None:
         before = self._chromium_head()
         self._chromium_commit('A/foo.cc', '// impl\n')
-        self._brave_commit('chromium_src/A/foo.cc', '#include <A/foo.cc>\n')
+        self._crux_commit('chromium_src/A/foo.cc', '#include <A/foo.cc>\n')
         self._chromium_rename('A/foo.cc', 'B/foo.cc')
-        moved = self._brave / 'chromium_src/B/foo.cc'
+        moved = self._crux / 'chromium_src/B/foo.cc'
         self._format_mock.side_effect = lambda _: moved.write_text(
             '#include <B/foo.cc>  // formatted\n', encoding='utf-8'
         )
 
         cmd_follow_renames([f'{before}..HEAD'])
 
-        self.assertEqual('', repository.brave.run_git('diff', '--name-only'))
+        self.assertEqual('', repository.crux.run_git('diff', '--name-only'))
 
     def test_shadow_cc_moved_no_guard(self) -> None:
         """A .cc shadow file moves but no include guard is inserted."""
         before = self._chromium_head()
         self._chromium_commit('A/foo.cc', '// impl\n')
         original = '// implementation\nvoid foo() {}\n'
-        self._brave_commit('chromium_src/A/foo.cc', original)
+        self._crux_commit('chromium_src/A/foo.cc', original)
         self._chromium_rename('A/foo.cc', 'B/foo.cc')
 
         cmd_follow_renames([f'{before}..HEAD'])
 
-        new_path = self._brave / 'chromium_src' / 'B' / 'foo.cc'
+        new_path = self._crux / 'chromium_src' / 'B' / 'foo.cc'
         self.assertTrue(new_path.exists())
         content = new_path.read_text(encoding='utf-8')
         self.assertNotIn('#ifndef', content)
@@ -289,14 +289,14 @@ class ShadowFileTest(_Base):
         """A .lit_mangler.ts for the renamed file follows it."""
         before = self._chromium_head()
         self._chromium_commit('A/foo.html', '<div></div>\n')
-        self._brave_commit(
+        self._crux_commit(
             'chromium_src/A/foo.html.lit_mangler.ts', '// mangler\n'
         )
         self._chromium_rename('A/foo.html', 'A/foo.html.ts')
 
         cmd_follow_renames([f'{before}..HEAD'])
 
-        chromium_src = self._brave / 'chromium_src' / 'A'
+        chromium_src = self._crux / 'chromium_src' / 'A'
         self.assertTrue((chromium_src / 'foo.html.ts.lit_mangler.ts').exists())
         self.assertFalse((chromium_src / 'foo.html.lit_mangler.ts').exists())
 
@@ -305,17 +305,17 @@ class ShadowFileTest(_Base):
         before = self._chromium_head()
         self._chromium_commit('A/foo.h', '// src\n')
         self._chromium_rename('A/foo.h', 'B/foo.h')
-        # No brave chromium_src/A/foo.h created.
+        # No crux chromium_src/A/foo.h created.
 
         cmd_follow_renames([f'{before}..HEAD'])  # Must not raise.
 
         self.assertFalse(
-            (self._brave / 'chromium_src' / 'B' / 'foo.h').exists()
+            (self._crux / 'chromium_src' / 'B' / 'foo.h').exists()
         )
 
 
 class ReplacementCopyTest(_Base):
-    """Brave's replacements of a renamed file, one per branding, follow it."""
+    """Crux's replacements of a renamed file, one per branding, follow it."""
 
     _OLD = 'chrome/installer/linux/common/appdata.xml.template'
     _NEW = 'chrome/installer/linux/common/metainfo.xml.template'
@@ -324,14 +324,14 @@ class ReplacementCopyTest(_Base):
     def test_copies_and_the_gn_strings_naming_them_follow(self) -> None:
         before = self._chromium_head()
         self._chromium_commit(self._OLD, '<component/>\n')
-        for branding in ('brave-browser', 'brave-origin'):
-            self._brave_commit(
+        for branding in ('crux-browser', 'crux-origin'):
+            self._crux_commit(
                 f'{self._COPIES}/{branding}/appdata.xml.template', branding
             )
-        self._brave_commit(
+        self._crux_commit(
             'installer/linux/sources.gni',
             'files = [\n'
-            '  "//brave/chromium_src/chrome/installer/linux/common/'
+            '  "//crux/chromium_src/chrome/installer/linux/common/'
             '$_dir/appdata.xml.template",\n'
             '  "//chrome/installer/linux/common/appdata.xml.template",\n'
             ']\n'
@@ -344,8 +344,8 @@ class ReplacementCopyTest(_Base):
 
         cmd_follow_renames([f'{before}..HEAD'])
 
-        for branding in ('brave-browser', 'brave-origin'):
-            moved = self._brave / self._COPIES / branding
+        for branding in ('crux-browser', 'crux-origin'):
+            moved = self._crux / self._COPIES / branding
             self.assertEqual(
                 branding,
                 (moved / 'metainfo.xml.template').read_text(encoding='utf-8'),
@@ -353,7 +353,7 @@ class ReplacementCopyTest(_Base):
             self.assertFalse((moved / 'appdata.xml.template').exists())
         self.assertEqual(
             'files = [\n'
-            '  "//brave/chromium_src/chrome/installer/linux/common/'
+            '  "//crux/chromium_src/chrome/installer/linux/common/'
             '$_dir/metainfo.xml.template",\n'
             '  "//chrome/installer/linux/common/metainfo.xml.template",\n'
             ']\n'
@@ -361,7 +361,7 @@ class ReplacementCopyTest(_Base):
             '  "common/metainfo.xml.template",\n'
             '  "other/appdata.xml.template",\n'
             ']\n',
-            (self._brave / 'installer/linux/sources.gni').read_text(
+            (self._crux / 'installer/linux/sources.gni').read_text(
                 encoding='utf-8'
             ),
         )
@@ -369,7 +369,7 @@ class ReplacementCopyTest(_Base):
         # review, as for other references.
         self.assertEqual(
             'installer/linux/sources.gni',
-            repository.brave.run_git('diff', '--name-only'),
+            repository.crux.run_git('diff', '--name-only'),
         )
 
     def test_a_shadow_in_an_upstream_subdirectory_stays(self) -> None:
@@ -379,10 +379,10 @@ class ReplacementCopyTest(_Base):
         self._chromium_commit(
             'chrome/installer/linux/common/sub/appdata.xml.template', 'sub\n'
         )
-        shadow = self._brave_commit(
+        shadow = self._crux_commit(
             f'{self._COPIES}/sub/appdata.xml.template', 'shadow\n'
         )
-        gni = self._brave_commit(
+        gni = self._crux_commit(
             'installer/linux/sources.gni', '"common/appdata.xml.template"\n'
         )
         self._chromium_rename(self._OLD, self._NEW)
@@ -390,7 +390,7 @@ class ReplacementCopyTest(_Base):
         cmd_follow_renames([f'{before}..HEAD'])
 
         self.assertTrue(shadow.exists())
-        # Nothing of Brave's replaces the renamed file itself.
+        # Nothing of Crux's replaces the renamed file itself.
         self.assertEqual(
             '"common/appdata.xml.template"\n', gni.read_text(encoding='utf-8')
         )
@@ -408,45 +408,45 @@ class YamlTest(_Base):
         """rewrite/A/foo.h.yaml moves to rewrite/B/foo.h.yaml; patch deleted."""
         before = self._chromium_head()
         self._chromium_commit('A/foo.h', '// src\n')
-        self._brave_commit('rewrite/A/foo.h.yaml', 'substitutions:\n')
-        self._brave_commit('patches/A-foo.h.patch', 'diff\n')
+        self._crux_commit('rewrite/A/foo.h.yaml', 'substitutions:\n')
+        self._crux_commit('patches/A-foo.h.patch', 'diff\n')
         self._chromium_rename('A/foo.h', 'B/foo.h')
 
         cmd_follow_renames([f'{before}..HEAD'])
 
-        self.assertTrue((self._brave / 'rewrite' / 'B' / 'foo.h.yaml').exists())
+        self.assertTrue((self._crux / 'rewrite' / 'B' / 'foo.h.yaml').exists())
         self.assertFalse(
-            (self._brave / 'rewrite' / 'A' / 'foo.h.yaml').exists()
+            (self._crux / 'rewrite' / 'A' / 'foo.h.yaml').exists()
         )
-        self.assertFalse((self._brave / 'patches' / 'A-foo.h.patch').exists())
+        self.assertFalse((self._crux / 'patches' / 'A-foo.h.patch').exists())
 
     def test_patchinfo_deleted_with_patch(self) -> None:
         """Sibling .patchinfo is removed when the patch is deleted."""
         before = self._chromium_head()
         self._chromium_commit('A/foo.h', '// src\n')
-        self._brave_commit('rewrite/A/foo.h.yaml', 'substitutions:\n')
-        self._brave_commit('patches/A-foo.h.patch', 'diff\n')
-        patchinfo = self._brave / 'patches' / 'A-foo.h.patchinfo'
+        self._crux_commit('rewrite/A/foo.h.yaml', 'substitutions:\n')
+        self._crux_commit('patches/A-foo.h.patch', 'diff\n')
+        patchinfo = self._crux / 'patches' / 'A-foo.h.patchinfo'
         patchinfo.write_text('{}', encoding='utf-8')
         self._chromium_rename('A/foo.h', 'B/foo.h')
 
         cmd_follow_renames([f'{before}..HEAD'])
 
-        self.assertFalse((self._brave / 'patches' / 'A-foo.h.patch').exists())
+        self.assertFalse((self._crux / 'patches' / 'A-foo.h.patch').exists())
         self.assertFalse(patchinfo.exists())
 
     def test_missing_patch_warns_no_error(self) -> None:
         """YAML exists but patch is absent: warning logged, YAML still moves."""
         before = self._chromium_head()
         self._chromium_commit('A/foo.h', '// src\n')
-        self._brave_commit('rewrite/A/foo.h.yaml', 'substitutions:\n')
+        self._crux_commit('rewrite/A/foo.h.yaml', 'substitutions:\n')
         # No patches/A-foo.h.patch.
         self._chromium_rename('A/foo.h', 'B/foo.h')
 
         with self.assertLogs(level=logging.WARNING):
             cmd_follow_renames([f'{before}..HEAD'])
 
-        self.assertTrue((self._brave / 'rewrite' / 'B' / 'foo.h.yaml').exists())
+        self.assertTrue((self._crux / 'rewrite' / 'B' / 'foo.h.yaml').exists())
 
     def test_no_yaml_is_noop(self) -> None:
         """A Chromium rename with no YAML plaster in rewrite/ does not raise."""
@@ -458,7 +458,7 @@ class YamlTest(_Base):
 
 
 # ---------------------------------------------------------------------------
-# Cross-brave-core reference update tests
+# Cross-crux-core reference update tests
 # ---------------------------------------------------------------------------
 
 
@@ -466,15 +466,15 @@ class ReferencesTest(_Base):
     """update_references is called for every rename regardless of artefacts."""
 
     def test_include_updated_even_without_shadow_file(self) -> None:
-        """Brave #include of a Chromium path updates with no shadow file."""
+        """Crux #include of a Chromium path updates with no shadow file."""
         before = self._chromium_head()
         self._chromium_commit('A/foo.h', '// src\n')
-        self._brave_commit('other/user.cc', '#include "A/foo.h"\n')
+        self._crux_commit('other/user.cc', '#include "A/foo.h"\n')
         self._chromium_rename('A/foo.h', 'B/foo.h')
 
         cmd_follow_renames([f'{before}..HEAD'])
 
-        content = (self._brave / 'other' / 'user.cc').read_text(
+        content = (self._crux / 'other' / 'user.cc').read_text(
             encoding='utf-8'
         )
         self.assertIn('#include "B/foo.h"', content)
@@ -484,14 +484,14 @@ class ReferencesTest(_Base):
         """An upstream .gni rename rewrites `"//path"` refs in BUILD.gn."""
         before = self._chromium_head()
         self._chromium_commit('tools/grit/repack.gni', '# repack template\n')
-        self._brave_commit(
+        self._crux_commit(
             'browser/BUILD.gn', 'import("//tools/grit/repack.gni")\n'
         )
         self._chromium_rename('tools/grit/repack.gni', 'build/grit/repack.gni')
 
         cmd_follow_renames([f'{before}..HEAD'])
 
-        content = (self._brave / 'browser' / 'BUILD.gn').read_text(
+        content = (self._crux / 'browser' / 'BUILD.gn').read_text(
             encoding='utf-8'
         )
         self.assertIn('"//build/grit/repack.gni"', content)
@@ -501,12 +501,12 @@ class ReferencesTest(_Base):
         """An upstream C++ rename rewrites `"//path.h"` refs in BUILD.gn."""
         before = self._chromium_head()
         self._chromium_commit('base/foo.h', '// header\n')
-        self._brave_commit('browser/BUILD.gn', 'sources = [ "//base/foo.h" ]\n')
+        self._crux_commit('browser/BUILD.gn', 'sources = [ "//base/foo.h" ]\n')
         self._chromium_rename('base/foo.h', 'base/sub/foo.h')
 
         cmd_follow_renames([f'{before}..HEAD'])
 
-        content = (self._brave / 'browser' / 'BUILD.gn').read_text(
+        content = (self._crux / 'browser' / 'BUILD.gn').read_text(
             encoding='utf-8'
         )
         self.assertIn('"//base/sub/foo.h"', content)
@@ -521,10 +521,10 @@ class ReferencesTest(_Base):
         """Imports, qualified uses and slashed names follow a moved class."""
         before = self._chromium_head()
         self._chromium_commit(self._OLD_JAVA, 'class Mgr {}\n')
-        self._brave_commit(
-            'android/junit/src/org/chromium/brave/UserTest.java',
+        self._crux_commit(
+            'android/junit/src/org/chromium/crux/UserTest.java',
             (
-                'package org.chromium.brave;\n'
+                'package org.chromium.crux;\n'
                 '\n'
                 'import org.chromium.chrome.browser.Mgr;\n'
                 'import org.chromium.chrome.browser.MgrFactory;\n'
@@ -540,7 +540,7 @@ class ReferencesTest(_Base):
         cmd_follow_renames([f'{before}..HEAD'])
 
         content = (
-            self._brave / 'android/junit/src/org/chromium/brave/UserTest.java'
+            self._crux / 'android/junit/src/org/chromium/crux/UserTest.java'
         ).read_text(encoding='utf-8')
         self.assertIn('import org.chromium.chrome.browser.recent.Mgr;', content)
         self.assertIn('import org.chromium.chrome.browser.MgrFactory;', content)
@@ -552,87 +552,87 @@ class ReferencesTest(_Base):
         """A file in the class's old package gains an import for it."""
         before = self._chromium_head()
         self._chromium_commit(self._OLD_JAVA, 'class Mgr {}\n')
-        self._brave_commit(
-            'android/java/org/chromium/chrome/browser/BraveUser.java',
+        self._crux_commit(
+            'android/java/org/chromium/chrome/browser/CruxUser.java',
             (
                 'package org.chromium.chrome.browser;\n'
                 '\n'
-                'class BraveUser {\n'
+                'class CruxUser {\n'
                 '    Mgr mMgr;\n'
                 '}\n'
             ),
         )
-        self._brave_commit(
-            'android/java/org/chromium/chrome/browser/BraveOther.java',
-            'package org.chromium.chrome.browser;\n\nclass BraveOther {}\n',
+        self._crux_commit(
+            'android/java/org/chromium/chrome/browser/CruxOther.java',
+            'package org.chromium.chrome.browser;\n\nclass CruxOther {}\n',
         )
         self._chromium_rename(self._OLD_JAVA, self._NEW_JAVA)
 
         cmd_follow_renames([f'{before}..HEAD'])
 
-        java_dir = self._brave / 'android/java/org/chromium/chrome/browser'
+        java_dir = self._crux / 'android/java/org/chromium/chrome/browser'
         self.assertIn(
             'import org.chromium.chrome.browser.recent.Mgr;',
-            (java_dir / 'BraveUser.java').read_text(encoding='utf-8'),
+            (java_dir / 'CruxUser.java').read_text(encoding='utf-8'),
         )
         self.assertNotIn(
             'import',
-            (java_dir / 'BraveOther.java').read_text(encoding='utf-8'),
+            (java_dir / 'CruxOther.java').read_text(encoding='utf-8'),
         )
 
-    def test_brave_subclass_follows_its_base_to_a_new_package(self) -> None:
-        """A Brave subclass in the moved class's package moves with it."""
+    def test_crux_subclass_follows_its_base_to_a_new_package(self) -> None:
+        """A Crux subclass in the moved class's package moves with it."""
         old_dir = 'org/chromium/chrome/browser/dom_distiller'
         new_dir = 'org/chromium/chrome/browser/reader_mode'
         upstream = 'chrome/android/java/src/{}/ReaderModeManager.java'
-        brave_java = 'android/java/{}/BraveReaderModeManager.java'
+        crux_java = 'android/java/{}/CruxReaderModeManager.java'
         before = self._chromium_head()
         self._chromium_commit(
             upstream.format(old_dir), 'class ReaderModeManager {}\n'
         )
-        self._brave_commit(
-            brave_java.format(old_dir),
+        self._crux_commit(
+            crux_java.format(old_dir),
             (
                 'package org.chromium.chrome.browser.dom_distiller;\n'
                 '\n'
-                'public class BraveReaderModeManager\n'
+                'public class CruxReaderModeManager\n'
                 '        extends ReaderModeManager {\n'
                 '}\n'
             ),
         )
-        self._brave_commit(
-            'android/java/{}/BraveOther.java'.format(old_dir),
+        self._crux_commit(
+            'android/java/{}/CruxOther.java'.format(old_dir),
             'package org.chromium.chrome.browser.dom_distiller;\n\n'
-            'class BraveOther {}\n',
+            'class CruxOther {}\n',
         )
-        self._brave_commit(
-            'android/brave_java_sources.gni',
-            'brave_java_sources = [\n'
-            f'  "../../brave/{brave_java.format(old_dir)}",\n'
+        self._crux_commit(
+            'android/crux_java_sources.gni',
+            'crux_java_sources = [\n'
+            f'  "../../crux/{crux_java.format(old_dir)}",\n'
             ']\n',
         )
         adapter = (
-            'build/android/bytecode/java/org/brave/bytecode/'
-            'BraveReaderModeManagerClassAdapter.java'
+            'build/android/bytecode/java/org/crux/bytecode/'
+            'CruxReaderModeManagerClassAdapter.java'
         )
-        self._brave_commit(
+        self._crux_commit(
             adapter,
             (
-                'package org.brave.bytecode;\n\n'
+                'package org.crux.bytecode;\n\n'
                 'class A {\n'
                 f'    String a = "{old_dir}/ReaderModeManager";\n'
-                f'    String b = "{old_dir}/BraveReaderModeManager";\n'
+                f'    String b = "{old_dir}/CruxReaderModeManager";\n'
                 '}\n'
             ),
         )
         flags = 'android/java/apk_for_test.flags'
-        self._brave_commit(
+        self._crux_commit(
             flags,
             (
                 '-keep class org.chromium.chrome.browser.dom_distiller.'
                 'ReaderModeManager {\n}\n'
                 '-keep class org.chromium.chrome.browser.dom_distiller.'
-                'BraveReaderModeManager {\n}\n'
+                'CruxReaderModeManager {\n}\n'
             ),
         )
         self._chromium_rename(
@@ -641,8 +641,8 @@ class ReferencesTest(_Base):
 
         cmd_follow_renames([f'{before}..HEAD'])
 
-        self.assertFalse((self._brave / brave_java.format(old_dir)).exists())
-        content = (self._brave / brave_java.format(new_dir)).read_text(
+        self.assertFalse((self._crux / crux_java.format(old_dir)).exists())
+        content = (self._crux / crux_java.format(new_dir)).read_text(
             encoding='utf-8'
         )
         self.assertIn(
@@ -650,26 +650,26 @@ class ReferencesTest(_Base):
         )
         self.assertNotIn('import', content)
         self.assertTrue(
-            (self._brave / f'android/java/{old_dir}/BraveOther.java').exists()
+            (self._crux / f'android/java/{old_dir}/CruxOther.java').exists()
         )
         self.assertIn(
-            f'"../../brave/{brave_java.format(new_dir)}"',
-            (self._brave / 'android/brave_java_sources.gni').read_text(
+            f'"../../crux/{crux_java.format(new_dir)}"',
+            (self._crux / 'android/crux_java_sources.gni').read_text(
                 encoding='utf-8'
             ),
         )
-        adapter_text = (self._brave / adapter).read_text(encoding='utf-8')
+        adapter_text = (self._crux / adapter).read_text(encoding='utf-8')
         self.assertIn(f'"{new_dir}/ReaderModeManager"', adapter_text)
-        self.assertIn(f'"{new_dir}/BraveReaderModeManager"', adapter_text)
+        self.assertIn(f'"{new_dir}/CruxReaderModeManager"', adapter_text)
         self.assertNotIn('dom_distiller', adapter_text)
         self.assertNotIn(
             'dom_distiller',
-            (self._brave / flags).read_text(encoding='utf-8'),
+            (self._crux / flags).read_text(encoding='utf-8'),
         )
         # The move is staged with its `package` line.
         self.assertNotIn(
-            brave_java.format(new_dir),
-            repository.brave.run_git('diff', '--name-only'),
+            crux_java.format(new_dir),
+            repository.crux.run_git('diff', '--name-only'),
         )
 
 
@@ -687,33 +687,33 @@ class MultipleRenamesTest(_Base):
 
         # First rename: A/foo.h → B/foo.h
         self._chromium_commit('A/foo.h', '// foo\n')
-        self._brave_commit(
+        self._crux_commit(
             'chromium_src/A/foo.h',
             (
-                '#ifndef BRAVE_CHROMIUM_SRC_A_FOO_H_\n'
-                '#define BRAVE_CHROMIUM_SRC_A_FOO_H_\n'
-                '#endif  // BRAVE_CHROMIUM_SRC_A_FOO_H_\n'
+                '#ifndef CRUX_CHROMIUM_SRC_A_FOO_H_\n'
+                '#define CRUX_CHROMIUM_SRC_A_FOO_H_\n'
+                '#endif  // CRUX_CHROMIUM_SRC_A_FOO_H_\n'
             ),
         )
         self._chromium_rename('A/foo.h', 'B/foo.h')
 
         # Second rename: C/bar.h → D/bar.h
         self._chromium_commit('C/bar.h', '// bar\n')
-        self._brave_commit('rewrite/C/bar.h.yaml', 'substitutions:\n')
-        self._brave_commit('patches/C-bar.h.patch', 'diff\n')
+        self._crux_commit('rewrite/C/bar.h.yaml', 'substitutions:\n')
+        self._crux_commit('patches/C-bar.h.patch', 'diff\n')
         self._chromium_rename('C/bar.h', 'D/bar.h')
 
         cmd_follow_renames([f'{before}..HEAD'])
 
         # First rename: shadow file moved.
-        self.assertTrue((self._brave / 'chromium_src' / 'B' / 'foo.h').exists())
+        self.assertTrue((self._crux / 'chromium_src' / 'B' / 'foo.h').exists())
         self.assertFalse(
-            (self._brave / 'chromium_src' / 'A' / 'foo.h').exists()
+            (self._crux / 'chromium_src' / 'A' / 'foo.h').exists()
         )
 
         # Second rename: YAML moved, patch deleted.
-        self.assertTrue((self._brave / 'rewrite' / 'D' / 'bar.h.yaml').exists())
-        self.assertFalse((self._brave / 'patches' / 'C-bar.h.patch').exists())
+        self.assertTrue((self._crux / 'rewrite' / 'D' / 'bar.h.yaml').exists())
+        self.assertFalse((self._crux / 'patches' / 'C-bar.h.patch').exists())
 
 
 # ---------------------------------------------------------------------------
@@ -728,17 +728,17 @@ class NoGitTest(_Base):
         """--no-git: shadow file moved via Path.rename, not staged in git."""
         before = self._chromium_head()
         self._chromium_commit('A/foo.h', '// src\n')
-        self._brave_commit('chromium_src/A/foo.h', '// shadow\n')
+        self._crux_commit('chromium_src/A/foo.h', '// shadow\n')
         self._chromium_rename('A/foo.h', 'B/foo.h')
 
         cmd_follow_renames(['--no-git', f'{before}..HEAD'])
 
-        self.assertTrue((self._brave / 'chromium_src' / 'B' / 'foo.h').exists())
+        self.assertTrue((self._crux / 'chromium_src' / 'B' / 'foo.h').exists())
         self.assertFalse(
-            (self._brave / 'chromium_src' / 'A' / 'foo.h').exists()
+            (self._crux / 'chromium_src' / 'A' / 'foo.h').exists()
         )
         # Nothing should be staged.
-        staged = repository.brave.run_git('diff', '--cached', '--name-only')
+        staged = repository.crux.run_git('diff', '--cached', '--name-only')
         self.assertEqual(staged, '')
 
     def test_no_git_yaml_patch_uses_unlink(self) -> None:
@@ -747,12 +747,12 @@ class NoGitTest(_Base):
         self._chromium_commit('A/foo.h', '// src\n')
         # Stage + commit the YAML but only write (don't commit) the patch
         # so that git rm would fail on it.
-        self._brave_commit('rewrite/A/foo.h.yaml', 'substitutions:\n')
-        patch_file = self._brave / 'patches' / 'A-foo.h.patch'
+        self._crux_commit('rewrite/A/foo.h.yaml', 'substitutions:\n')
+        patch_file = self._crux / 'patches' / 'A-foo.h.patch'
         patch_file.write_text('dummy\n', encoding='utf-8')
         self._chromium_rename('A/foo.h', 'B/foo.h')
 
-        (self._brave / 'rewrite' / 'B').mkdir(parents=True, exist_ok=True)
+        (self._crux / 'rewrite' / 'B').mkdir(parents=True, exist_ok=True)
         cmd_follow_renames(['--no-git', f'{before}..HEAD'])
 
         self.assertFalse(patch_file.exists())
@@ -778,33 +778,33 @@ class PlasterApplyTest(_Base):
         """Plaster writes patches/B-foo.cc.patch after an upstream rename."""
         before = self._chromium_head()
         self._chromium_commit('A/foo.cc', 'void old_func() {}\n')
-        self._brave_commit('rewrite/A/foo.cc.yaml', self._SUBST_YAML)
-        self._brave_commit('patches/A-foo.cc.patch', 'old patch\n')
+        self._crux_commit('rewrite/A/foo.cc.yaml', self._SUBST_YAML)
+        self._crux_commit('patches/A-foo.cc.patch', 'old patch\n')
         self._chromium_rename('A/foo.cc', 'B/foo.cc')
 
         cmd_follow_renames([f'{before}..HEAD'])
 
-        old_patch = self._brave / 'patches' / 'A-foo.cc.patch'
-        new_patch = self._brave / 'patches' / 'B-foo.cc.patch'
+        old_patch = self._crux / 'patches' / 'A-foo.cc.patch'
+        new_patch = self._crux / 'patches' / 'B-foo.cc.patch'
         self.assertFalse(old_patch.exists())
         self.assertTrue(new_patch.exists())
         content = new_patch.read_text(encoding='utf-8')
         self.assertIn('-void old_func() {}', content)
         self.assertIn('+void new_func() {}', content)
-        staged = repository.brave.run_git('diff', '--cached', '--name-only')
+        staged = repository.crux.run_git('diff', '--cached', '--name-only')
         self.assertIn('patches/B-foo.cc.patch', staged)
 
     def test_no_run_plaster_skips_patch_creation(self) -> None:
         """--no-run-plaster: no new patch file is created after YAML move."""
         before = self._chromium_head()
         self._chromium_commit('A/foo.cc', 'void old_func() {}\n')
-        self._brave_commit('rewrite/A/foo.cc.yaml', self._SUBST_YAML)
-        self._brave_commit('patches/A-foo.cc.patch', 'old patch\n')
+        self._crux_commit('rewrite/A/foo.cc.yaml', self._SUBST_YAML)
+        self._crux_commit('patches/A-foo.cc.patch', 'old patch\n')
         self._chromium_rename('A/foo.cc', 'B/foo.cc')
 
         cmd_follow_renames(['--no-run-plaster', f'{before}..HEAD'])
 
-        self.assertFalse((self._brave / 'patches' / 'B-foo.cc.patch').exists())
+        self.assertFalse((self._crux / 'patches' / 'B-foo.cc.patch').exists())
 
 
 # ---------------------------------------------------------------------------
@@ -818,7 +818,7 @@ class PatchFileRepairTest(_Base):
     _OLD_REL = 'A/foo.cc'
     _NEW_REL = 'B/foo.cc'
     _FILE_CONTENT = 'int x = 1;\n'
-    # Real brave patch format with diff --git header and index line.
+    # Real crux patch format with diff --git header and index line.
     _PATCH_TEMPLATE = (
         'diff --git a/{path} b/{path}\n'
         'index abc1234..def5678 100644\n'
@@ -834,7 +834,7 @@ class PatchFileRepairTest(_Base):
         before = self._chromium_head()
         self._chromium_commit(self._OLD_REL, self._FILE_CONTENT)
         patch_content = self._PATCH_TEMPLATE.format(path=self._OLD_REL)
-        self._brave_commit('patches/A-foo.cc.patch', patch_content)
+        self._crux_commit('patches/A-foo.cc.patch', patch_content)
         self._chromium_rename(self._OLD_REL, self._NEW_REL)
         return before
 
@@ -844,8 +844,8 @@ class PatchFileRepairTest(_Base):
 
         cmd_follow_renames([f'{before}..HEAD'])
 
-        self.assertFalse((self._brave / 'patches' / 'A-foo.cc.patch').exists())
-        self.assertTrue((self._brave / 'patches' / 'B-foo.cc.patch').exists())
+        self.assertFalse((self._crux / 'patches' / 'A-foo.cc.patch').exists())
+        self.assertTrue((self._crux / 'patches' / 'B-foo.cc.patch').exists())
 
     def test_patch_headers_updated(self) -> None:
         """diff --git, --- and +++ headers are rewritten to the new path."""
@@ -853,7 +853,7 @@ class PatchFileRepairTest(_Base):
 
         cmd_follow_renames([f'{before}..HEAD'])
 
-        content = (self._brave / 'patches' / 'B-foo.cc.patch').read_text(
+        content = (self._crux / 'patches' / 'B-foo.cc.patch').read_text(
             encoding='utf-8'
         )
         self.assertIn('diff --git a/B/foo.cc b/B/foo.cc', content)
@@ -882,21 +882,21 @@ class PatchFileRepairTest(_Base):
 
         cmd_follow_renames([f'{before}..HEAD'])  # Must not raise.
 
-        self.assertFalse((self._brave / 'patches' / 'B-foo.cc.patch').exists())
+        self.assertFalse((self._crux / 'patches' / 'B-foo.cc.patch').exists())
 
     def test_failed_apply_warns(self) -> None:
         """A patch whose context doesn't match the file logs a warning."""
         before = self._chromium_head()
         self._chromium_commit(self._OLD_REL, 'completely_different\n')
         patch_content = self._PATCH_TEMPLATE.format(path=self._OLD_REL)
-        self._brave_commit('patches/A-foo.cc.patch', patch_content)
+        self._crux_commit('patches/A-foo.cc.patch', patch_content)
         self._chromium_rename(self._OLD_REL, self._NEW_REL)
 
         with self.assertLogs(level=logging.WARNING):
             cmd_follow_renames([f'{before}..HEAD'])
 
         # Patch is still renamed even though apply failed.
-        self.assertTrue((self._brave / 'patches' / 'B-foo.cc.patch').exists())
+        self.assertTrue((self._crux / 'patches' / 'B-foo.cc.patch').exists())
 
     def test_no_git_renames_without_staging(self) -> None:
         """--no-git moves the patch via Path.rename; nothing is staged."""
@@ -904,9 +904,9 @@ class PatchFileRepairTest(_Base):
 
         cmd_follow_renames(['--no-git', f'{before}..HEAD'])
 
-        self.assertFalse((self._brave / 'patches' / 'A-foo.cc.patch').exists())
-        self.assertTrue((self._brave / 'patches' / 'B-foo.cc.patch').exists())
-        staged = repository.brave.run_git('diff', '--cached', '--name-only')
+        self.assertFalse((self._crux / 'patches' / 'A-foo.cc.patch').exists())
+        self.assertTrue((self._crux / 'patches' / 'B-foo.cc.patch').exists())
+        staged = repository.crux.run_git('diff', '--cached', '--name-only')
         self.assertNotIn('B-foo.cc.patch', staged)
 
     def test_plaster_patch_not_double_processed(self) -> None:
@@ -920,15 +920,15 @@ class PatchFileRepairTest(_Base):
         )
         before = self._chromium_head()
         self._chromium_commit(self._OLD_REL, 'void old_func() {}\n')
-        self._brave_commit('rewrite/A/foo.cc.yaml', _SUBST_YAML)
-        self._brave_commit('patches/A-foo.cc.patch', 'stale patch\n')
+        self._crux_commit('rewrite/A/foo.cc.yaml', _SUBST_YAML)
+        self._crux_commit('patches/A-foo.cc.patch', 'stale patch\n')
         self._chromium_rename(self._OLD_REL, self._NEW_REL)
 
         cmd_follow_renames([f'{before}..HEAD'])
 
         # Plaster created a proper patch; _repair_patch_files must not
         # overwrite it with the stale content.
-        new_patch = self._brave / 'patches' / 'B-foo.cc.patch'
+        new_patch = self._crux / 'patches' / 'B-foo.cc.patch'
         self.assertTrue(new_patch.exists())
         content = new_patch.read_text(encoding='utf-8')
         self.assertNotEqual(content, 'stale patch\n')
@@ -937,15 +937,15 @@ class PatchFileRepairTest(_Base):
         """_repair_patch_files can be called directly."""
         self._chromium_commit(self._OLD_REL, self._FILE_CONTENT)
         patch_content = self._PATCH_TEMPLATE.format(path=self._OLD_REL)
-        self._brave_commit('patches/A-foo.cc.patch', patch_content)
+        self._crux_commit('patches/A-foo.cc.patch', patch_content)
         self._chromium_rename(self._OLD_REL, self._NEW_REL)
 
         _repair_patch_files(
             Path(self._OLD_REL), Path(self._NEW_REL), no_git=False
         )
 
-        self.assertFalse((self._brave / 'patches' / 'A-foo.cc.patch').exists())
-        self.assertTrue((self._brave / 'patches' / 'B-foo.cc.patch').exists())
+        self.assertFalse((self._crux / 'patches' / 'A-foo.cc.patch').exists())
+        self.assertTrue((self._crux / 'patches' / 'B-foo.cc.patch').exists())
 
 
 # ---------------------------------------------------------------------------
@@ -968,14 +968,14 @@ class FormatTest(_Base):
     def test_format_gets_only_the_files_the_renames_changed(self) -> None:
         before = self._chromium_head()
         self._chromium_commit('A/foo.h', '// src\n')
-        self._brave_commit(
+        self._crux_commit(
             'chromium_src/A/foo.h',
             '#include <A/foo.h>  // IWYU pragma: export\n',
         )
-        self._brave_commit('browser/user.cc', '#include "A/foo.h"\n')
+        self._crux_commit('browser/user.cc', '#include "A/foo.h"\n')
         # Uncommitted work the rename doesn't touch, as in a lift.
-        self._brave_commit('tracker.md', 'old\n')
-        self._brave_write('tracker.md', 'edited\n')
+        self._crux_commit('tracker.md', 'old\n')
+        self._crux_write('tracker.md', 'edited\n')
         self._chromium_rename('A/foo.h', 'B/foo.h')
 
         cmd_follow_renames([f'{before}..HEAD'])
@@ -992,7 +992,7 @@ class FormatTest(_Base):
             run.assert_not_called()
             format_files(['browser/user.cc'])
         run.assert_called_once_with(
-            'format', str(self._brave.resolve() / 'browser/user.cc')
+            'format', str(self._crux.resolve() / 'browser/user.cc')
         )
 
     def test_format_skipped_with_no_format_flag(self) -> None:

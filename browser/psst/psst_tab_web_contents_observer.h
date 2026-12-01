@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_PSST_PSST_TAB_WEB_CONTENTS_OBSERVER_H_
-#define BRAVE_BROWSER_PSST_PSST_TAB_WEB_CONTENTS_OBSERVER_H_
+#ifndef CRUX_BROWSER_PSST_PSST_TAB_WEB_CONTENTS_OBSERVER_H_
+#define CRUX_BROWSER_PSST_PSST_TAB_WEB_CONTENTS_OBSERVER_H_
 
 #include <memory>
 #include <string>
@@ -14,12 +14,12 @@
 #include "base/memory/weak_ptr.h"
 #include "base/timer/timer.h"
 #include "base/values.h"
-#include "brave/components/psst/core/browser/psst_log_service.h"
-#include "brave/components/psst/core/browser/psst_settings_service.h"
-#include "brave/components/psst/core/common/psst_metadata_schema.h"
-#include "brave/components/psst/core/common/psst_script_responses.h"
-#include "brave/components/psst/core/common/psst_ui_common.mojom-shared.h"
-#include "brave/components/script_injector/common/mojom/script_injector.mojom.h"
+#include "crux/components/psst/core/browser/psst_log_service.h"
+#include "crux/components/psst/core/browser/psst_settings_service.h"
+#include "crux/components/psst/core/common/psst_metadata_schema.h"
+#include "crux/components/psst/core/common/psst_script_responses.h"
+#include "crux/components/psst/core/common/psst_ui_common.mojom-shared.h"
+#include "crux/components/script_injector/common/mojom/script_injector.mojom.h"
 #include "chrome/browser/ui/tabs/contents_observing_tab_feature.h"
 #include "mojo/public/cpp/bindings/associated_remote.h"
 
@@ -110,7 +110,7 @@ class PsstTabWebContentsObserver : public tabs::ContentsObservingTabFeature {
                              PsstLogService* log_service,
                              std::unique_ptr<PsstUiDelegate> ui_delegate);
 
-  // Records a step of the flow on the brave://psst-internals timeline.
+  // Records a step of the flow on the crux://psst-internals timeline.
   void Log(mojom::PsstLogLevel level,
            std::string_view message,
            std::optional<base::DictValue> data = std::nullopt);
@@ -175,4 +175,4 @@ class PsstTabWebContentsObserver : public tabs::ContentsObservingTabFeature {
 
 }  // namespace psst
 
-#endif  // BRAVE_BROWSER_PSST_PSST_TAB_WEB_CONTENTS_OBSERVER_H_
+#endif  // CRUX_BROWSER_PSST_PSST_TAB_WEB_CONTENTS_OBSERVER_H_

@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/toolbar/toolbar_view.cc b/chrome/browser/ui/views/toolbar/toolbar_view.cc
-index e100adfcc856496dc0bc7769b3bc053ca0c96551..d36f108e262b9a27852a88432da2f9af502f6eaa 100644
+index e100adfcc856496dc0bc7769b3bc053ca0c96551..a03b0643c4ca60f2ec18c347189ad6d2b8a4c14c 100644
 --- a/chrome/browser/ui/views/toolbar/toolbar_view.cc
 +++ b/chrome/browser/ui/views/toolbar/toolbar_view.cc
 @@ -343,7 +343,7 @@ void ToolbarView::Init() {
@@ -25,7 +25,7 @@ index e100adfcc856496dc0bc7769b3bc053ca0c96551..d36f108e262b9a27852a88432da2f9af
  
    if (!features::IsWebUIAvatarButtonEnabled()) {
 -    avatar_ = AddChildView(std::make_unique<AvatarToolbarButton>(browser_));
-+    avatar_ = AddChildView(std::make_unique<BraveAvatarToolbarButton>(browser_));
++    avatar_ = AddChildView(std::make_unique<CruxAvatarToolbarButton>(browser_));
      bool show_avatar_toolbar_button =
          AvatarToolbarButtonInterface::CanShowForProfile(browser_->GetProfile());
      avatar_->SetVisible(show_avatar_toolbar_button);
@@ -34,7 +34,7 @@ index e100adfcc856496dc0bc7769b3bc053ca0c96551..d36f108e262b9a27852a88432da2f9af
    // properties here, and the control is added as part of the WebUI toolbar.
    if (!features::IsWebUIAppMenuButtonEnabled()) {
 -    auto app_menu_button = std::make_unique<BrowserAppMenuButton>(this);
-+    auto app_menu_button = std::make_unique<BraveBrowserAppMenuButton>(this);
++    auto app_menu_button = std::make_unique<CruxBrowserAppMenuButton>(this);
      app_menu_button->SetFlipCanvasOnPaintForRTLUI(true);
      app_menu_button->GetViewAccessibility().SetName(
          l10n_util::GetStringUTF16(IDS_ACCNAME_APP));

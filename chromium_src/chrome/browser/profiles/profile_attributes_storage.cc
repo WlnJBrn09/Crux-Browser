@@ -5,20 +5,20 @@
 
 #include "chrome/browser/profiles/profile_attributes_storage.h"
 
-#include "brave/browser/profiles/brave_profile_avatar_downloader.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/profiles/crux_profile_avatar_downloader.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/grit/branded_strings.h"
 
 // We want to use our own default profile name "Personal" instead of upstream's
-// branded default profile name "Your Brave".
+// branded default profile name "Your Crux".
 // CHROMIUM_SRC_INTERNAL_USE
 #define IDS_PROFILE_MENU_PLACEHOLDER_PROFILE_NAME_SAVE \
   IDS_PROFILE_MENU_PLACEHOLDER_PROFILE_NAME
 #undef IDS_PROFILE_MENU_PLACEHOLDER_PROFILE_NAME
 #define IDS_PROFILE_MENU_PLACEHOLDER_PROFILE_NAME \
-  IDS_PROFILE_MENU_BRAVE_PLACEHOLDER_PROFILE_NAME
+  IDS_PROFILE_MENU_CRUX_PLACEHOLDER_PROFILE_NAME
 
-#define ProfileAvatarDownloader BraveProfileAvatarDownloader
+#define ProfileAvatarDownloader CruxProfileAvatarDownloader
 #include <chrome/browser/profiles/profile_attributes_storage.cc>
 #undef ProfileAvatarDownloader
 #undef IDS_PROFILE_MENU_PLACEHOLDER_PROFILE_NAME

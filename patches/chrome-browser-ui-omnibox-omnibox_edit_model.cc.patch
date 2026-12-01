@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/omnibox/omnibox_edit_model.cc b/chrome/browser/ui/omnibox/omnibox_edit_model.cc
-index ce1c01686b3bf6d999ec266fa31f551835ace13b..5d170562772f3a24b14991e81899fec13dc11192 100644
+index ce1c01686b3bf6d999ec266fa31f551835ace13b..ba71c9019ab545466ae8c287e02510ceca6205e1 100644
 --- a/chrome/browser/ui/omnibox/omnibox_edit_model.cc
 +++ b/chrome/browser/ui/omnibox/omnibox_edit_model.cc
 @@ -548,6 +548,10 @@ bool OmniboxEditModel::ShouldShowCurrentPageIcon() const {
@@ -26,7 +26,7 @@ index ce1c01686b3bf6d999ec266fa31f551835ace13b..5d170562772f3a24b14991e81899fec1
  }
  
  bool OmniboxEditModel::CanPasteAndGo(const std::u16string& text) const {
-+  if (IsBraveCommanderCommand(text)) {
++  if (IsCruxCommanderCommand(text)) {
 +    return false;
 +  }
    return searchbox::CanPasteAndGo(controller_->client(), text);

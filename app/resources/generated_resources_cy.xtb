@@ -189,7 +189,7 @@ Gwiriwch eich cyfrineiriau unrhyw bryd yn y <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="1128591060186966949">Golygu peiriant chwilio</translation>
 <translation id="1129348283834595293">Seiberpync</translation>
 <translation id="1129420403709586868">Gweld lluniau a chyfryngau eich ffôn</translation>
-<translation id="3124093716955985063">Gofynnwch i Brave Am y Llun Hwn</translation>
+<translation id="3124093716955985063">Gofynnwch i Crux Am y Llun Hwn</translation>
 <translation id="1129850422003387628">Rheoli apiau</translation>
 <translation id="1130116586186908674">Creu gwedd hollt</translation>
 <translation id="5749925632993910318">{0,plural, =1{Cau'r Modd Anhysbys}zero{Cau'r Modd Anhysbys (# ffenestri)}two{Cau'r Modd Anhysbys (# ffenestr)}few{Cau'r Modd Anhysbys (# ffenestr)}many{Cau'r Modd Anhysbys (# ffenestr)}other{Cau'r Modd Anhysbys (# ffenestr)}}</translation>
@@ -228,7 +228,7 @@ Gwiriwch eich cyfrineiriau unrhyw bryd yn y <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="2677077244135067027">Crux Advanced Protection Program</translation>
 <translation id="1153802775114315167">Cychwyn arni gydag estyniadau</translation>
 <translation id="1155816283571436363">Wrthi'n cysylltu â'ch ffôn</translation>
-<translation id="3265387852639842086">Cau panel ochr Brave Search</translation>
+<translation id="3265387852639842086">Cau panel ochr Crux Search</translation>
 <translation id="1158080958325422608">Gwneud yn Briflythrennau</translation>
 <translation id="1313576820583665285">Gemini yn Crux</translation>
 <translation id="1159879754517035595">Rheoli gosodiadau estyniad</translation>
@@ -246,7 +246,7 @@ Gwiriwch eich cyfrineiriau unrhyw bryd yn y <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="1167008614036441342">Tynnwyd y cerdyn oherwydd nad ydych wedi'i ddefnyddio'n ddiweddar</translation>
 <translation id="1168020859489941584">Wrthi'n agor mewn <ph name="TIME_REMAINING"/>...</translation>
 <translation id="1168704243733734901">Thema AI diweddar <ph name="INDEX"/> o <ph name="SUBJECT"/>, mewn arddull <ph name="STYLE"/>, gyda hwyl <ph name="MOOD"/>.</translation>
-<translation id="3650394793235683541">Gofyn i Brave am y dudalen flaenorol</translation>
+<translation id="3650394793235683541">Gofyn i Crux am y dudalen flaenorol</translation>
 <translation id="116896278675803795">Newid iaith i gyd-fynd â'r cynnwys a ddewisir yn awtomatig</translation>
 <translation id="1169496364218149825">{NUM_SITES,plural, =1{Adolygiad wedi'i gwblhau ar gyfer 1 wefan}zero{Adolygiad wedi'i gwblhau ar gyfer {NUM_SITES} gwefan}two{Adolygiad wedi'i gwblhau ar gyfer {NUM_SITES} wefan}few{Adolygiad wedi'i gwblhau ar gyfer {NUM_SITES} gwefan}many{Adolygiad wedi'i gwblhau ar gyfer {NUM_SITES} gwefan}other{Adolygiad wedi'i gwblhau ar gyfer {NUM_SITES} gwefan}}</translation>
 <translation id="1171515578268894665">Mae <ph name="ORIGIN"/> eisiau cysylltu â dyfais HID</translation>
@@ -255,7 +255,7 @@ Gwiriwch eich cyfrineiriau unrhyw bryd yn y <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="1173332155861271669">Manylion darparwr Passpoint</translation>
 <translation id="1173894706177603556">Ailenwi</translation>
 <translation id="1174073918202301297">Ychwanegwyd llwybr byr</translation>
-<translation id="4720923867206970346">Mae eich cysylltiad bob amser yn ddiogel oni bai bod Brave yn dweud wrthych fel arall</translation>
+<translation id="4720923867206970346">Mae eich cysylltiad bob amser yn ddiogel oni bai bod Crux yn dweud wrthych fel arall</translation>
 <translation id="5406524350816866271">Mynd i Crux</translation>
 <translation id="1175131936083782305">Mae eich gweinyddwr wedi analluogi'r nodwedd hon.</translation>
 <translation id="1175277108283187866">Ymweld â gwefan neu gychwyn chwiliad yn y bar cyfeiriad</translation>
@@ -267,7 +267,7 @@ Gwiriwch eich cyfrineiriau unrhyw bryd yn y <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="1177548198167638471">Peidiwch â Gofyn eto</translation>
 <translation id="1177863135347784049">Personol</translation>
 <translation id="1178093605842850860">Caniateir darllen a newid y wefan hon</translation>
-<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Mae tabiau'n cael eu rhannu i gael atebion mwy perthnasol.<ph name="END_BOLD"/> Mae Brave yn defnyddio cynnwys ac URL eich tab agored pan fyddwch yn dechrau sgwrs newydd. Gallwch newid y gosodiad hwn unrhyw bryd.</translation>
+<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Mae tabiau'n cael eu rhannu i gael atebion mwy perthnasol.<ph name="END_BOLD"/> Mae Crux yn defnyddio cynnwys ac URL eich tab agored pan fyddwch yn dechrau sgwrs newydd. Gallwch newid y gosodiad hwn unrhyw bryd.</translation>
 <translation id="1178581264944972037">Seibio</translation>
 <translation id="117916940443676133">Nid yw eich allwedd ddiogelwch yn cael ei amddiffyn gan PIN. I reoli data mewngofnodi, crëwch PIN yn gyntaf.</translation>
 <translation id="1179400851034021914">IBAN yn annilys</translation>
@@ -384,7 +384,7 @@ Gwiriwch eich cyfrineiriau unrhyw bryd yn y <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="1264781984427545059">{NUM_SITES,plural, =1{Canfuwyd 1 wefan gyda nifer o hysbysiadau}zero{Canfuwyd {NUM_SITES} gwefan gyda nifer o hysbysiadau}two{Canfuwyd {NUM_SITES} wefan gyda nifer o hysbysiadau}few{Canfuwyd {NUM_SITES} gwefan gyda nifer o hysbysiadau}many{Canfuwyd {NUM_SITES} gwefan gyda nifer o hysbysiadau}other{Canfuwyd {NUM_SITES} gwefan gyda nifer o hysbysiadau}}</translation>
 <translation id="1264956950255940376">Craffwch eich llygad chwith</translation>
 <translation id="1265094893042958831">Wrthi'n cynhyrchu awgrymiadau ar gyfer y dudalen hon…</translation>
-<translation id="1220306721041152328">Bydd eich apiau a'ch gosodiadau yn cysoni ar draws pob dyfais ChromeOS Flex lle rydych wedi mewngofnodi gyda'ch cyfrif Brave. Ar gyfer dewisiadau cysoni porwr, ewch i <ph name="LINK_BEGIN"/>osodiadau Brave<ph name="LINK_END"/>.</translation>
+<translation id="1220306721041152328">Bydd eich apiau a'ch gosodiadau yn cysoni ar draws pob dyfais ChromeOS Flex lle rydych wedi mewngofnodi gyda'ch cyfrif Crux. Ar gyfer dewisiadau cysoni porwr, ewch i <ph name="LINK_BEGIN"/>osodiadau Crux<ph name="LINK_END"/>.</translation>
 <translation id="1267081565119405990">Ar ôl tynnu llun neu chwilio'ch sgrin, dangoswch ragor o gamau gweithredu fel ychwanegu at Calendar, creu Google Docs, a rhagor.</translation>
 <translation id="126710816202626562">Iaith cyfieithu:</translation>
 <translation id="1267649802567297774">Llun sydd wedi'i gynhyrchu <ph name="INDEX"/> o <ph name="SUBJECT"/>, mewn arddull <ph name="STYLE"/>, gyda hwyl <ph name="MOOD"/>.</translation>
@@ -510,7 +510,7 @@ Gwiriwch eich cyfrineiriau unrhyw bryd yn y <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="1378613616312864539">Mae <ph name="NAME"/> yn rheoli'r gosodiad hwn</translation>
 <translation id="1378715594598306389">Gweld rhagor o dabiau</translation>
 <translation id="1380028686461971526">Awtogysylltu â'r rhwydwaith</translation>
-<translation id="3390076845266164299">Anfonir lleferydd <ph name="LANGUAGE"/> at Brave i'w brosesu</translation>
+<translation id="3390076845266164299">Anfonir lleferydd <ph name="LANGUAGE"/> at Crux i'w brosesu</translation>
 <translation id="138181280295369883">Mewngofnodwch i gael eich gwybodaeth sydd wedi'i chadw a rhagor ar eich holl ddyfeisiau</translation>
 <translation id="1382174183118245544">Rhifau Cerdyn Credyd</translation>
 <translation id="1383065744946263511">Pinio i'r Bar Offer</translation>
@@ -518,7 +518,7 @@ Gwiriwch eich cyfrineiriau unrhyw bryd yn y <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="1383597849754832576">Methu â lawrlwytho ffeiliau lleferydd. Rhowch gynnig arall arni'n nes ymlaen.</translation>
 <translation id="1383861834909034572">Yn agor pan fydd wedi'i gwblhau</translation>
 <translation id="1383876407941801731">Chwilio</translation>
-<translation id="6782559435608225642">Cynnig Brave Translate ar gyfer gwefannau mewn ieithoedd eraill</translation>
+<translation id="8524475968826094866">Cynnig Crux Translate ar gyfer gwefannau mewn ieithoedd eraill</translation>
 <translation id="1384959399684842514">Wedi seibio lawrlwytho</translation>
 <translation id="1386966479075994683">Ehangu Tabiau</translation>
 <translation id="1388253969141979417">Caniateir i ddefnyddio'ch meicroffon</translation>
@@ -680,7 +680,7 @@ Gwiriwch eich cyfrineiriau unrhyw bryd yn y <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="151501797353681931">Mewnforiwyd o Safari</translation>
 <translation id="2105853210427947841">I gastio gyda chod, trowch osodiadau cysoni Porwr Crux ymlaen</translation>
 <translation id="1521442365706402292">Rheoli tystysgrifau</translation>
-<translation id="1521655867290435174">Brave Sheets</translation>
+<translation id="1521655867290435174">Crux Sheets</translation>
 <translation id="1521933835545997395">Wedi'i chysylltu â ffôn Android</translation>
 <translation id="1523279371236772909">Gwelwyd yn ystod y mis diwethaf</translation>
 <translation id="1523978563989812243">Peiriannau testun i leferydd</translation>
@@ -701,7 +701,7 @@ Gwiriwch eich cyfrineiriau unrhyw bryd yn y <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="1535753739390684432">Clywed testun penodol yn cael ei ddarllen yn uchel. Yn gyntaf, dewiswch yr eicon Dewis i siarad ar waelod eich sgrîn, yna amlygwch y testun.</translation>
 <translation id="1536754031901697553">Wrthi'n datgysylltu...</translation>
 <translation id="1536883206862903762">Bydd hyn yn analluogi estyniadau ac yn ailosod eich gosodiadau i'r gosodiadau diofyn diogel. Bydd tabiau, ffeiliau a chwcis yn cael eu cadw. <ph name="LINK_BEGIN"/>Dysgu rhagor<ph name="LINK_END"/></translation>
-<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Mae tabiau'n cael eu rhannu i gael atebion mwy perthnasol.<ph name="END_BOLD_1"/> Mae Brave yn defnyddio cynnwys ac URL eich tab agored pan fyddwch yn dechrau sgwrs newydd. Gallwch newid y gosodiad hwn unrhyw bryd. <ph name="BEGIN_BOLD_2"/>Mae data eich sefydliad yn breifat ac yn ddiogel.<ph name="END_BOLD_2"/> Ni fydd yn cael ei ddefnyddio i wella modelau AI cynhyrchiol.</translation>
+<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Mae tabiau'n cael eu rhannu i gael atebion mwy perthnasol.<ph name="END_BOLD_1"/> Mae Crux yn defnyddio cynnwys ac URL eich tab agored pan fyddwch yn dechrau sgwrs newydd. Gallwch newid y gosodiad hwn unrhyw bryd. <ph name="BEGIN_BOLD_2"/>Mae data eich sefydliad yn breifat ac yn ddiogel.<ph name="END_BOLD_2"/> Ni fydd yn cael ei ddefnyddio i wella modelau AI cynhyrchiol.</translation>
 <translation id="1537254971476575106">Chwyddwr sgrîn lawn</translation>
 <translation id="1538808328818992871">Rhaid cael o leiaf <ph name="MIN_LENGTH"/> nod</translation>
 <translation id="1539248305642687917">Peidiwch â gadael i wefannau ddiystyru eich mewnbwn bysellfwrdd</translation>
@@ -872,7 +872,7 @@ Gwiriwch eich cyfrineiriau unrhyw bryd yn y <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="165448107578581061">Mae Gemini yn gweithio ar eich tasg...</translation>
 <translation id="1654580009054503925">Ni chaniateir dangos ceisiadau</translation>
 <translation id="1656528038316521561">Anhryloywder y cefndir</translation>
-<translation id="4711067597921221305">Helpwch i wella <ph name="PRODUCT_NAME"/> drwy anfon ystadegau defnydd ac adroddiadau toriadau at Brave yn awtomatig</translation>
+<translation id="4711067597921221305">Helpwch i wella <ph name="PRODUCT_NAME"/> drwy anfon ystadegau defnydd ac adroddiadau toriadau at Crux yn awtomatig</translation>
 <translation id="1657937299377480641">Er mwyn mewngofnodi eto i gael mynediad at adnoddau addysgol, gofynna am ganiatâd gan riant</translation>
 <translation id="1658424621194652532">Mae'r dudalen hon yn cyrchu'ch meicroffon.</translation>
 <translation id="1660405268563702784">Mae diweddariad ar gael ar gyfer <ph name="APP_NAME"/></translation>
@@ -1009,7 +1009,7 @@ Gwiriwch eich cyfrineiriau unrhyw bryd yn y <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="1763808908432309942">Yn agor mewn tab newydd</translation>
 <translation id="1764226536771329714">beta</translation>
 <translation id="1766575458646819543">Wedi gadael y sgrîn lawn</translation>
-<translation id="2780099046045177382">Cadwch gyfrineiriau'n ddiogel yn eich Cyfrif Brave, ac ni fydd yn rhaid i chi eu teipio eto</translation>
+<translation id="2780099046045177382">Cadwch gyfrineiriau'n ddiogel yn eich Cyfrif Crux, ac ni fydd yn rhaid i chi eu teipio eto</translation>
 <translation id="1767043563165955993">Defnyddio gydag apiau Android</translation>
 <translation id="1767508543310534319">Atsain atalnodi</translation>
 <translation id="1768212860412467516">Anfon adborth ar gyfer <ph name="EXPERIMENT_NAME"/>.</translation>
@@ -1183,7 +1183,7 @@ Gwiriwch eich cyfrineiriau unrhyw bryd yn y <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="1892453608039100484">1. Cliciwch <ph name="BUTTON_LABEL"/> isod
 2. Cliciwch <ph name="BUTTON_2"/> yng eich gosodiadau Windows</translation>
 <translation id="1895658205118569222">Diffodd</translation>
-<translation id="1896353439080510710">Mae sgyrsiau'n cael eu hadolygu a'u defnyddio i wella AI Brave. Mae Gemini yn AI a gall wneud camgymeriadau. Gallwch <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>reoli eich gweithgarwch<ph name="END_LINK_MANAGE_ACTIVITY"/>, gan gynnwys gwybodaeth am eich lleoliad. <ph name="BEGIN_LINK_LEARN_MORE"/>Dysgu rhagor am eich dewisiadau<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="1896353439080510710">Mae sgyrsiau'n cael eu hadolygu a'u defnyddio i wella AI Crux. Mae Gemini yn AI a gall wneud camgymeriadau. Gallwch <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>reoli eich gweithgarwch<ph name="END_LINK_MANAGE_ACTIVITY"/>, gan gynnwys gwybodaeth am eich lleoliad. <ph name="BEGIN_LINK_LEARN_MORE"/>Dysgu rhagor am eich dewisiadau<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="1897120393475391208">Defnyddiwch gyfrinair cryf</translation>
 <translation id="1897860317037652061">Methodd y sgan</translation>
 <translation id="1898804291554630487">Gofyn am y dudalen hon</translation>
@@ -1195,7 +1195,7 @@ Gwiriwch eich cyfrineiriau unrhyw bryd yn y <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="9153625582593439821">Gall eich cyfeiriad cartref eich helpu i gyflawni pethau ar draws gwasanaethau Crux, fel canlyniadau Chwilio mwy perthnasol a chyfarwyddiadau yn Crux Maps. Gallwch olygu neu ddileu eich cyfeiriad <ph name="BEGIN_LINK"/>yn eich Cyfrif Crux <ph name="END_LINK"/><ph name="USERNAME"/>.</translation>
 <translation id="8094689938434743166">Mae'r cyfeiriadau URL rydych yn ymweld â nhw wedi'u cadw i'ch Cyfrif Crux</translation>
 <translation id="1906181697255754968">Mae gwefannau fel arfer yn cyrchu ffeiliau a ffolderi ar eich dyfais ar gyfer nodweddion megis cadw eich gwaith yn awtomatig</translation>
-<translation id="5716623990809228300">Darganfyddwch fwy o estyniadau a themâu ar y <ph name="BEGIN_LINK"/>Brave Web Store<ph name="END_LINK"/></translation>
+<translation id="5716623990809228300">Darganfyddwch fwy o estyniadau a themâu ar y <ph name="BEGIN_LINK"/>Crux Web Store<ph name="END_LINK"/></translation>
 <translation id="1907044622262489040">Teipio gyda'ch llais. Defnyddiwch Search + D, yna dechreuwch siarad.</translation>
 <translation id="1907659324308286326">Mae rhai ategolion Thunderbolt neu USB4 angen mynediad cof i weithio'n iawn.</translation>
 <translation id="1908591798274282246">Ailagor Grŵp sydd wedi'i Gau</translation>
@@ -1225,7 +1225,7 @@ Gwiriwch eich cyfrineiriau unrhyw bryd yn y <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="192494336144674234">Agor gyda</translation>
 <translation id="1925017091976104802">Pwyswch <ph name="MODIFIER_KEY_DESCRIPTION"/> i ludo</translation>
 <translation id="1925021887439448749">Rhowch gyfeiriad gwe personol</translation>
-<translation id="8049922435917813862">Ni fydd hen fersiynau o apiau Brave yn agor ar Windows ar ôl Rhagfyr 2022. Gallwch wirio a oes fersiwn newydd ar gael.</translation>
+<translation id="8049922435917813862">Ni fydd hen fersiynau o apiau Crux yn agor ar Windows ar ôl Rhagfyr 2022. Gallwch wirio a oes fersiwn newydd ar gael.</translation>
 <translation id="1925907592956229423">Heb weithio?</translation>
 <translation id="1926339101652878330">Mae'r gosodiadau hyn yn cael eu rheoli gan bolisi menter. Cysylltwch â'ch gweinyddwr am ragor o wybodaeth.</translation>
 <translation id="1926887872692564784">Cyrchwr</translation>
@@ -1274,7 +1274,7 @@ Gwiriwch eich cyfrineiriau unrhyw bryd yn y <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="1956167375087861299">Ni chaniateir i ddefnyddio dynodwyr i chwarae cynnwys gwarchodedig</translation>
 <translation id="1956390763342388273">Bydd hyn yn uwchlwytho'r holl ffeiliau o "<ph name="FOLDER_PATH"/>". Ni ddylech ond gwneud hyn os ydych yn ymddiried yn y wefan.</translation>
 <translation id="1956890443345590119">{NUM_EXTENSIONS,plural, =1{1 estyniad wedi'i adolygu}zero{{NUM_EXTENSIONS} estyniad wedi'u hadolygu}two{{NUM_EXTENSIONS} estyniad wedi'u hadolygu}few{{NUM_EXTENSIONS} estyniad wedi'u hadolygu}many{{NUM_EXTENSIONS} estyniad wedi'u hadolygu}other{{NUM_EXTENSIONS} estyniad wedi'u hadolygu}}</translation>
-<translation id="2359369082067086431">Gofyn i Brave am y tab blaenorol</translation>
+<translation id="2359369082067086431">Gofyn i Crux am y tab blaenorol</translation>
 <translation id="1959421829481337178">Rhowch y cod gweithredu a ddarparwyd gan eich cludydd.</translation>
 <translation id="1960211333621141174">Clogwyn</translation>
 <translation id="1962356719152496092">Addaswch y llwybr byr bysellfwrdd yma</translation>
@@ -1368,7 +1368,7 @@ Gwiriwch eich cyfrineiriau unrhyw bryd yn y <ph name="GOOGLE_PASSWORD_MANAGER"/>
 <translation id="2031487800375552010">Mae sgiliau'n caniatáu i chi ailddefnyddio anogwyr yn hawdd ar gyfer tasgau ailadroddus</translation>
 <translation id="2031914984822377766">Ychwanegu eich <ph name="LINK_BEGIN"/>ieithoedd gwefan<ph name="LINK_END"/> a ffefrir. Defnyddir yr iaith o frig y rhestr ar gyfer cyfieithiadau.</translation>
 <translation id="2034346955588403444">Ychwanegu rhwydwaith Wi-Fi arall</translation>
-<translation id="2037445849770872822">Mae goruchwyliaeth wedi'i gosod ar gyfer y Cyfrif Brave hwn. I osod rhagor o reolaethau rhieni, dewiswch Parhau.
+<translation id="2037445849770872822">Mae goruchwyliaeth wedi'i gosod ar gyfer y Cyfrif Crux hwn. I osod rhagor o reolaethau rhieni, dewiswch Parhau.
 
 Fel arall, allgofnodwch nawr fel y bydd y newidiadau yn y cyfrif hwn yn cael eu hadlewyrchu ar y ddyfais hon.
 
@@ -1489,7 +1489,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="2139919072249842737">Botwm Gosod</translation>
 <translation id="2140788884185208305">Iechyd y Batri</translation>
 <translation id="2142328300403846845">Agor Dolen fel</translation>
-<translation id="7156117418108654782">Trowch <ph name="LINK1_BEGIN"/>Brave Sync<ph name="LINK1_END"/> ymlaen i weld tabiau Crux diweddar. <ph name="LINK2_BEGIN"/>Dysgu rhagor<ph name="LINK2_END"/></translation>
+<translation id="9115204715486011718">Trowch <ph name="LINK1_BEGIN"/>Crux Sync<ph name="LINK1_END"/> ymlaen i weld tabiau Crux diweddar. <ph name="LINK2_BEGIN"/>Dysgu rhagor<ph name="LINK2_END"/></translation>
 <translation id="2142826581348795579">Grŵp tabiau wedi'i ddadffocysu</translation>
 <translation id="2143089736086572103">Yn weladwy i rai cysylltiadau</translation>
 <translation id="2143765403545170146">Dangos y Bar Offer yn y Sgrîn Lawn o Hyd</translation>
@@ -1503,7 +1503,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="2146263598007866206">Mae'n bosib y bydd gwefannau yn lawrlwytho ffeiliau cysylltiedig gyda'i gilydd yn awtomatig i arbed amser i chi</translation>
 <translation id="2147218225094845757">Cuddio'r panel ochr</translation>
 <translation id="2147282432401652483">Command</translation>
-<translation id="2147402320887035428">Gallai'r ffeil hon fod yn ddrwgwedd.<ph name="LINE_BREAK"/>Mae Pori'n Ddiogel gyda Brave yn gwirio a yw'r ffeil hon yn anniogel - mae sgan fel arfer yn cymryd ychydig eiliadau.</translation>
+<translation id="2147402320887035428">Gallai'r ffeil hon fod yn ddrwgwedd.<ph name="LINE_BREAK"/>Mae Pori'n Ddiogel gyda Crux yn gwirio a yw'r ffeil hon yn anniogel - mae sgan fel arfer yn cymryd ychydig eiliadau.</translation>
 <translation id="2147584561902725329">Rhediad Tasg Cyfnodol Diwethaf:</translation>
 <translation id="2148212683005708350"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="MODIFIER_THREE"/> + <ph name="KEY"/></translation>
 <translation id="2148219725039824548">Bu gwall wrth osod cyfran. Ni chanfuwyd y gyfran a nodwyd ar y rhwydwaith.</translation>
@@ -1744,7 +1744,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="2328773543844041445">Ehangu tabiau yn awtomatig wrth hofran</translation>
 <translation id="2330182457402792918">Dewis ffeiliau y gall y wefan hon eu darllen</translation>
 <translation id="2332115969598251205">Methu â llwytho dyfeisiau sydd wedi'u cadw i <ph name="PRIMARY_EMAIL"/>. Gwiriwch eich cysylltiad rhyngrwyd a rhowch gynnig arall arni.</translation>
-<translation id="2332131598580221120">Gweld yn Brave Web Store</translation>
+<translation id="2332131598580221120">Gweld yn Crux Web Store</translation>
 <translation id="2332515770639153015">Mae Gwell Pori'n Ddiogel ymlaen</translation>
 <translation id="2332742915001411729">Ailosod i'r thema ddiofyn</translation>
 <translation id="2333166365943957309">Hierarchaeth UI</translation>
@@ -1782,7 +1782,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="2359345697448000899">Rheoli eich estyniadau drwy glicio Estyniadau yn y ddewislen Offer.</translation>
 <translation id="2359808026110333948">Parhau</translation>
 <translation id="2360047907847684514">Rhowch hwb i'ch porwr gydag estyniadau a themâu</translation>
-<translation id="5184079355364489096">I gael crynodeb tudalen, chwiliadau cysylltiedig, a gwybodaeth ddefnyddiol arall am y dudalen hon, dewiswch fotwm panel ochr Brave Search yn y bar offer</translation>
+<translation id="5184079355364489096">I gael crynodeb tudalen, chwiliadau cysylltiedig, a gwybodaeth ddefnyddiol arall am y dudalen hon, dewiswch fotwm panel ochr Crux Search yn y bar offer</translation>
 <translation id="236117173274098341">Optimeiddio</translation>
 <translation id="2361340419970998028">Wrthi'n anfon adborth...</translation>
 <translation id="236141728043665931">Rhwystro mynediad at y meicroffon bob amser</translation>
@@ -1839,7 +1839,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="2412015533711271895">Rhaid i dy riant neu warcheidwad ddweud ei bod yn iawn i ti ddefnyddio'r estyniad hwn</translation>
 <translation id="2412593942846481727">Mae diweddariad ar gael</translation>
 <translation id="2412753904894530585">Kerberos</translation>
-<translation id="3591188117102923109">Addaswch eich porwr hyd yn oed yn fwy gydag estyniadau o'r <ph name="BEGIN_LINK1"/>Brave Web Store<ph name="END_LINK1"/></translation>
+<translation id="3591188117102923109">Addaswch eich porwr hyd yn oed yn fwy gydag estyniadau o'r <ph name="BEGIN_LINK1"/>Crux Web Store<ph name="END_LINK1"/></translation>
 <translation id="2414159296888870200">Parhau i bori ar gyfer <ph name="MODULE_TITLE"/></translation>
 <translation id="2414886740292270097">Tywyll</translation>
 <translation id="2416435988630956212">Bysellau swyddogaeth bysellfwrdd</translation>
@@ -1901,7 +1901,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="2457246892030921239">Mae <ph name="APP_NAME"/> am gopïo ffeiliau o <ph name="VOLUME_NAME"/>.</translation>
 <translation id="2457842160081795172">Ar sianel <ph name="CHANNEL_NAME"/> ar hyn o bryd</translation>
 <translation id="2458379781610688953">Diweddaru'r cyfrif, <ph name="EMAIL"/></translation>
-<translation id="5926798067502023280">Mae tabiau'n cael eu rhannu i gael atebion mwy perthnasol. Mae Brave yn defnyddio cynnwys ac URL eich tab agored pan fyddwch yn dechrau sgwrs newydd. Gallwch newid y gosodiad hwn unrhyw bryd. Mae data eich sefydliad yn breifat ac yn ddiogel. Ni fydd yn cael ei ddefnyddio i wella modelau AI cynhyrchiol.</translation>
+<translation id="5926798067502023280">Mae tabiau'n cael eu rhannu i gael atebion mwy perthnasol. Mae Crux yn defnyddio cynnwys ac URL eich tab agored pan fyddwch yn dechrau sgwrs newydd. Gallwch newid y gosodiad hwn unrhyw bryd. Mae data eich sefydliad yn breifat ac yn ddiogel. Ni fydd yn cael ei ddefnyddio i wella modelau AI cynhyrchiol.</translation>
 <translation id="2459703812219683497">Mae cod gweithredu wedi'i ganfod</translation>
 <translation id="2459706890611560967">Ail-ddechrau tab castio i <ph name="DEVICE_NAME"/></translation>
 <translation id="245979889539926662">Rhannu sgrinlun</translation>
@@ -2186,7 +2186,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="2666247341166669829">Lefel batri chwith <ph name="PERCENTAGE"/>%.</translation>
 <translation id="2667144577800272420">Mae apiau eraill wedi'u gosod i agor yr un dolenni â <ph name="APP_NAME"/>. Bydd hyn yn analluogi <ph name="APP_NAME_2"/> a <ph name="APP_NAME_3"/> rhag agor dolenni a gefnogir.</translation>
 <translation id="2667463864537187133">Rheoli gwirio sillafu</translation>
-<translation id="3760153688434998813">Tynnwch neu amnewidiwch ef gydag estyniadau tebyg o <ph name="BEGIN_LINK"/>Brave Web Store<ph name="END_LINK"/></translation>
+<translation id="3760153688434998813">Tynnwch neu amnewidiwch ef gydag estyniadau tebyg o <ph name="BEGIN_LINK"/>Crux Web Store<ph name="END_LINK"/></translation>
 <translation id="2669250147452250961">Trowch ymlaen i gael eich hanes pori a thabiau o ddyfeisiau eraill</translation>
 <translation id="2669454659051515572">Gall unrhyw un sy'n defnyddio'r ddyfais hon weld ffeiliau sydd wedi'u lawrlwytho</translation>
 <translation id="438801833553084249">Mae <ph name="APP_NAME"/> yn rhannu tab Crux.</translation>
@@ -2202,14 +2202,14 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="267442004702508783">ail-lwytho</translation>
 <translation id="2674756932811577764">Seibio effeithiau</translation>
 <translation id="2816308899544700680">Cwrdd â Gemini ar Crux</translation>
-<translation id="4949006391524401372">Mae'r estyniad hwn wedi'i analluogi gan bolisi Enterprise gan nad yw ar gael bellach ar Brave Web Store.</translation>
+<translation id="4949006391524401372">Mae'r estyniad hwn wedi'i analluogi gan bolisi Enterprise gan nad yw ar gael bellach ar Crux Web Store.</translation>
 <translation id="2677748264148917807">Gadael</translation>
 <translation id="267829273183481634">{NUM_GROUPS,plural, =1{Cadw'r Grŵp Tabiau?}zero{Cadw'r Grwpiau Tabiau?}two{Cadw'r Grwpiau Tabiau?}few{Cadw'r Grwpiau Tabiau?}many{Cadw'r Grwpiau Tabiau?}other{Cadw'r Grwpiau Tabiau?}}</translation>
 <translation id="268053382412112343">Ha&amp;nes</translation>
 <translation id="2682498795777673382">Diweddariad o dy riant</translation>
 <translation id="2683638487103917598">Ffolder wedi'i drefnu</translation>
 <translation id="2685193395980129388">Caniatawyd – <ph name="PERMISSION_DETAILS"/></translation>
-<translation id="4772325112693163883">Ni fydd angen i chi gofio'r cyfrinair hwn. Bydd yn cael ei gadw i'r Rheolwr Cyfrineiriau Brave ar gyfer <ph name="ACCOUNT"/>.</translation>
+<translation id="4772325112693163883">Ni fydd angen i chi gofio'r cyfrinair hwn. Bydd yn cael ei gadw i'r Rheolwr Cyfrineiriau Crux ar gyfer <ph name="ACCOUNT"/>.</translation>
 <translation id="2690024944919328218">Dangos dewisiadau iaith</translation>
 <translation id="2691385045260836588">Model</translation>
 <translation id="2692503699962701720">Newid traw wrth ddweud mathau o elfennau a thestun sydd wedi'i fformatio</translation>
@@ -2362,7 +2362,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="2789486458103222910">Iawn</translation>
 <translation id="2790112944253231361">Wedi newid y tab hwn</translation>
 <translation id="2791529110887957050">Tynnu Linux</translation>
-<translation id="3807389006914195744">Trowch Gysoni Crux ymlaen i weld tabiau Crux diweddar o'ch ffôn</translation>
+<translation id="6247637977456292120">Trowch Gysoni Crux ymlaen i weld tabiau Crux diweddar o'ch ffôn</translation>
 <translation id="2792697226874849938">Llun cyfyngiad</translation>
 <translation id="2794522004398861033">Cysylltwch â Wi-Fi neu ether-rwyd i osod eSIM</translation>
 <translation id="2794977172822818797">Ychwanegu gwefannau presennol</translation>
@@ -2395,7 +2395,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="2811205483104563968">Cyfrifon</translation>
 <translation id="2813094189969465044">Rheolaethau rhieni</translation>
 <translation id="2814489978934728345">Stopio llwytho'r dudalen hon</translation>
-<translation id="2576226373705473566">I gadw cyfrineiriau i'ch Cyfrif Brave, trowch gysoni ymlaen.</translation>
+<translation id="2576226373705473566">I gadw cyfrineiriau i'ch Cyfrif Crux, trowch gysoni ymlaen.</translation>
 <translation id="281678554528702272">Sylwer: Gall y gosodiadau mynediad gwefan hyn gael eu diystyru gan bolisïau menter neu API pwerus.</translation>
 <translation id="2817435998497102771">Gosod eich papur wal ac arddull</translation>
 <translation id="2817861546829549432">Mae galluogi 'Peidio ag Olrhain' yn golygu y bydd cais yn cael ei gynnwys gyda'ch traffig pori. Mae unrhyw effaith yn dibynnu a yw gwefan yn ymateb i'r cais, a sut mae'r cais yn cael ei ddehongli. Er enghraifft, gall rhai gwefannau ymateb i'r cais hwn drwy ddangos hysbysebion i chi nad ydynt seiliedig ar wefannau eraill rydych wedi ymweld â nhw. Bydd llawer o wefannau yn dal i gasglu a defnyddio'ch data pori - er enghraifft i wella diogelwch, i ddarparu cynnwys, gwasanaethau, hysbysebion ac argymhellion ar eu gwefannau, ac i gynhyrchu ystadegau adrodd.</translation>
@@ -2474,7 +2474,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="2873956234023215251">Methu â gosod ap. Aeth rhywbeth o'i le.</translation>
 <translation id="2874939134665556319">Trac blaenorol</translation>
 <translation id="8838970305210595370">(Tudalennau gwall Crux)</translation>
-<translation id="2876369937070532032">Yn anfon URL o rai tudalennau rydych yn ymweld â nhw at Brave, pan fydd eich diogelwch mewn perygl</translation>
+<translation id="2876369937070532032">Yn anfon URL o rai tudalennau rydych yn ymweld â nhw at Crux, pan fydd eich diogelwch mewn perygl</translation>
 <translation id="2876484123356705658">Dewis ystod amser</translation>
 <translation id="2876556152483133018">Chwilio gwefan</translation>
 <translation id="2877467134191447552">Gallwch ychwanegu eich cyfrifon ychwanegol i gael mynediad at wefannau ac apiau.</translation>
@@ -2564,7 +2564,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="2946119680249604491">Ychwanegu cysylltiad</translation>
 <translation id="2946190589196900944">Ffiniau arddangos</translation>
 <translation id="2946640296642327832">Galluogi Bluetooth</translation>
-<translation id="1130593361639324030">I rannu neu ymuno â grwpiau tabiau, rhaid i chi allu mewngofnodi i Brave</translation>
+<translation id="1130593361639324030">I rannu neu ymuno â grwpiau tabiau, rhaid i chi allu mewngofnodi i Crux</translation>
 <translation id="2947605845283690091">Dylai pori'r we fod yn gyflym. Cymerwch eiliad i <ph name="BEGIN_LINK"/>edrych ar eich estyniadau<ph name="END_LINK"/> nawr.</translation>
 <translation id="2948287943780377675">{FILE_COUNT,plural, =1{Gollyngwch ffeil yma}zero{Gollwng ffeiliau yma}two{Gollwng ffeiliau yma}few{Gollwng ffeiliau yma}many{Gollwng ffeiliau yma}other{Gollwng ffeiliau yma}}</translation>
 <translation id="2948300991547862301">Mynd i <ph name="PAGE_TITLE"/></translation>
@@ -2573,11 +2573,11 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="2954777802959138493">Wedi methu ag ymholi am gyflwr y diweddarwr.</translation>
 <translation id="232040899851948307">Gwasanaethau Crux cysylltiedig</translation>
 <translation id="2956070239128776395">Rhan sydd wedi'i nyth mewn grŵp: <ph name="ERROR_LINE"/></translation>
-<translation id="7759126329265642843">Trowch y modd datblygwr ymlaen i ddefnyddio'r estyniad hwn, na all Brave Web Store ei adolygu.</translation>
+<translation id="7759126329265642843">Trowch y modd datblygwr ymlaen i ddefnyddio'r estyniad hwn, na all Crux Web Store ei adolygu.</translation>
 <translation id="2957987442574819977">Canlyniadau annisgwyl gan Gemini</translation>
 <translation id="2958721676848865875">Rhybudd estyniad pecyn</translation>
 <translation id="2959127025785722291">Aeth rywbeth o'i le. Ni ellid cwblhau sganio. Rhowch gynnig arall arni.</translation>
-<translation id="2959474507964749987">Mae'n bosib mai feirws neu faleiswedd yw'r ffeil sydd wedi'i amgryptio hon.<ph name="LINE_BREAK"/>I wirio os yw'n anniogel, gallwch anfon y ffeil a'r cyfrinair at Pori'n Ddiogel gyda Brave. Mae sganiau fel arfer yn cymryd ychydig eiliadau.<ph name="LINE_BREAK"/>I sganio, ychwanegwch gyfrinair y ffeil.</translation>
+<translation id="2959474507964749987">Mae'n bosib mai feirws neu faleiswedd yw'r ffeil sydd wedi'i amgryptio hon.<ph name="LINE_BREAK"/>I wirio os yw'n anniogel, gallwch anfon y ffeil a'r cyfrinair at Pori'n Ddiogel gyda Crux. Mae sganiau fel arfer yn cymryd ychydig eiliadau.<ph name="LINE_BREAK"/>I sganio, ychwanegwch gyfrinair y ffeil.</translation>
 <translation id="2960942820860729477">Cyfradd adnewyddu</translation>
 <translation id="2960950037335552881">Sganiwch hwn gyda'ch ffôn i gael eich nodau tudalen, cyfrineiriau a rhagor wrth fynd</translation>
 <translation id="2961040541145689181">Sgwrs newydd</translation>
@@ -2607,7 +2607,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="2979893796619951531">Eithrio'r wefan</translation>
 <translation id="2981113813906970160">Dangos cyrchwr llygoden</translation>
 <translation id="2981728693230031897">Crynhoi'r dudalen hon gyda Gemini</translation>
-<translation id="2796865350547626179">Gofyn i Ddull AI yn Brave Search</translation>
+<translation id="3534754793500896704">Gofyn i Ddull AI yn Crux Search</translation>
 <translation id="2983373101216420412">Lefel batri cas <ph name="PERCENTAGE"/>%.</translation>
 <translation id="2983818520079887040">Gosodiadau...</translation>
 <translation id="2984727013951557074">Mae'r ffeil yn dal i gael ei chysoni i Drive.</translation>
@@ -2634,7 +2634,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="2996108796702395498">Rhif cyfresol eich dyfais yw <ph name="SERIAL_NUMBER"/>. Gellir defnyddio'r rhif hwn i helpu i weithredu gwasanaeth.</translation>
 <translation id="2996286169319737844">Mae data wedi'u hamgryptio â'ch cyfrinymadrodd cysoni. Nid yw hyn yn cynnwys dulliau talu a chyfeiriadau gan Google Pay.</translation>
 <translation id="2996722619877761919">Troi drosodd i'r ymyl hir</translation>
-<translation id="9133877508558459162">Ymlaen • Mae'r estyniad hwn yn torri polisi Brave Web Store</translation>
+<translation id="9133877508558459162">Ymlaen • Mae'r estyniad hwn yn torri polisi Crux Web Store</translation>
 <translation id="2998267783395280091">Wedi Darganfod Rhwydwaith</translation>
 <translation id="3000378525979847272">Caniatawyd <ph name="PERMISSION_1"/>, <ph name="PERMISSION_2"/></translation>
 <translation id="3000461861112256445">Un sain</translation>
@@ -2666,7 +2666,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="3011488081941333749">Bydd cwcis o <ph name="DOMAIN"/> yn cael eu clirio wrth adael</translation>
 <translation id="3012631534724231212">(iframe)</translation>
 <translation id="3012804260437125868">Cysylltiadau diogel o'r un wefan yn unig</translation>
-<translation id="7301533237762923855">Wedi diffodd • Mae'r estyniad hwn yn torri polisi Brave Web Store</translation>
+<translation id="7301533237762923855">Wedi diffodd • Mae'r estyniad hwn yn torri polisi Crux Web Store</translation>
 <translation id="301525898020410885">Eich Sefydliad sy'n gosod yr iaith</translation>
 <translation id="3015639418649705390">Ail-lansio nawr</translation>
 <translation id="3015651504578568463">Ychwanegu Tab at Dabl Cymharu Newydd</translation>
@@ -2700,7 +2700,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="3032204772252313646">Capsiynau awtomatig</translation>
 <translation id="3032272345862007156">Thema AI ddiweddar <ph name="INDEX"/></translation>
 <translation id="3033167916029856961">Mae Peidio ag Aflonyddu wedi'i alluogi</translation>
-<translation id="2503604114553969437">Brave Search yn Brave</translation>
+<translation id="2503604114553969437">Crux Search yn Crux</translation>
 <translation id="3036546437875325427">Galluogi Flash</translation>
 <translation id="3036602651971781493">Gall gwefannau ddefnyddio gwasanaeth diogelu cynnwys i chwarae cynnwys sydd wedi'i warchod gan hawlfraint neu wirio pa borwr rydych yn ei ddefnyddio</translation>
 <translation id="3036907164806060573">Breuddwyd</translation>
@@ -2735,7 +2735,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="3060694926634506594">Sgiliau</translation>
 <translation id="3060952009917586498">Newid iaith y ddyfais. Yr iaith bresennol yw <ph name="LANGUAGE"/>.</translation>
 <translation id="3060987956645097882">Nid oeddem yn gallu sefydlu cysylltiad â'ch ffôn. Gwnewch yn siŵr bod eich ffôn gerllaw, wedi'i ddatgloi, a bod Bluetooth a Wi-Fi wedi'u troi ymlaen.</translation>
-<translation id="501178722143848696">Anfonir testun at Brave i'w brosesu.</translation>
+<translation id="501178722143848696">Anfonir testun at Crux i'w brosesu.</translation>
 <translation id="306166624240243643">Adolygu diweddariadau enw ac URL</translation>
 <translation id="3062037978804523418"><ph name="TASK_TITLE"/>: Os na fyddwch yn ymateb yn fuan, bydd Gemini yn stopio gweithio ar y dasg hon i arbed batri</translation>
 <translation id="3062655045399308513">Dileu Data Pori...</translation>
@@ -2774,7 +2774,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="3094080575472025333">Rhwystro apiau</translation>
 <translation id="3094521107841754472">Mae'r pris wedi newid o <ph name="PREVIOUS_PRICE"/> i <ph name="CURRENT_PRICE"/>.</translation>
 <translation id="3095871294753148861">Caiff nodau tudalen, cyfrineiriau a data pori eraill eu cysoni â'r prif gyfrif.</translation>
-<translation id="5953727807257924988">Bydd eich apiau a'ch gosodiadau yn cysoni ar draws pob dyfais ChromeOS Flex lle rydych wedi mewngofnodi gyda'ch Cyfrif Brave. I reoli pa ddata porwr sy'n cael eu cadw yn eich Cyfrif Brave, ewch i <ph name="LINK_BEGIN"/>osodiadau Brave<ph name="LINK_END"/>.</translation>
+<translation id="5953727807257924988">Bydd eich apiau a'ch gosodiadau yn cysoni ar draws pob dyfais ChromeOS Flex lle rydych wedi mewngofnodi gyda'ch Cyfrif Crux. I reoli pa ddata porwr sy'n cael eu cadw yn eich Cyfrif Crux, ewch i <ph name="LINK_BEGIN"/>osodiadau Crux<ph name="LINK_END"/>.</translation>
 <translation id="3099754485438181407">Rhowch gynnig ar yr arddull newydd yn y gosodiadau. Gallwch bob amser newid yn ôl i'r edrychiad clasurol.</translation>
 <translation id="3101126716313987672">Golau gwan</translation>
 <translation id="3101709781009526431">Dyddiad ac amser</translation>
@@ -2864,14 +2864,14 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="3165390001037658081">Mae'n bosib y bydd rhai cludyddion yn rhwystro'r nodwedd hon.</translation>
 <translation id="316542773973815724">Llywio</translation>
 <translation id="3165734944977250074">Nid oes modd symud y ffeil oherwydd nad yw'n bodoli mwyach</translation>
-<translation id="7022835003517353063">Defnyddiwch Brave Search yn uniongyrchol o far cyfeiriad eich porwr a phan fyddwch yn agor tab newydd.</translation>
+<translation id="2348849367147649268">Defnyddiwch Crux Search yn uniongyrchol o far cyfeiriad eich porwr a phan fyddwch yn agor tab newydd.</translation>
 <translation id="3166443275568926403">Perfformiad a Chyflwr Batri</translation>
 <translation id="3167446923957429259">Symudwch eich ceg i'r chwith</translation>
 <translation id="3167562202484086668">Dileu'r holl ddata <ph name="BRAND"/></translation>
 <translation id="3175067642577044620">Corff</translation>
 <translation id="3175862692832442091">Coedwig</translation>
 <translation id="3176347586396987181">Defnyddiwch “z” i bwyso botwm llygoden a dal</translation>
-<translation id="2317361289446458781">Dewch â Brave Search i Edge</translation>
+<translation id="5574719510353856321">Dewch â Crux Search i Edge</translation>
 <translation id="3177338796769255211">Mewngofnodwch i gael eich nodau tudalen a rhagor ar eich holl ddyfeisiau</translation>
 <translation id="3177430966804511955">Rheoli apiau gwe wedi'u hynysu (beta)</translation>
 <translation id="31774765611822736">Tab newydd i'r chwith</translation>
@@ -2944,7 +2944,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="3227137524299004712">Meicroffon</translation>
 <translation id="3227701057281907159">Wrthi'n patsio</translation>
 <translation id="3228962656492373217">Cau'r tabiau isod</translation>
-<translation id="7970407206985139925">{NUM_EXTENSIONS,plural, =1{Tynnwch neu amnewidiwch ef gydag estyniadau tebyg o <ph name="BEGIN_LINK"/>Brave Web Store<ph name="END_LINK"/>.}zero{Tynnwch neu amnewidiwch nhw gydag estyniadau tebyg o <ph name="BEGIN_LINK"/>Brave Web Store<ph name="END_LINK"/>}two{Tynnwch neu amnewidiwch nhw gydag estyniadau tebyg o <ph name="BEGIN_LINK"/>Brave Web Store<ph name="END_LINK"/>}few{Tynnwch neu amnewidiwch nhw gydag estyniadau tebyg o <ph name="BEGIN_LINK"/>Brave Web Store<ph name="END_LINK"/>}many{Tynnwch neu amnewidiwch nhw gydag estyniadau tebyg o <ph name="BEGIN_LINK"/>Brave Web Store<ph name="END_LINK"/>}other{Tynnwch neu amnewidiwch nhw gydag estyniadau tebyg o <ph name="BEGIN_LINK"/>Brave Web Store<ph name="END_LINK"/>}}</translation>
+<translation id="7970407206985139925">{NUM_EXTENSIONS,plural, =1{Tynnwch neu amnewidiwch ef gydag estyniadau tebyg o <ph name="BEGIN_LINK"/>Crux Web Store<ph name="END_LINK"/>.}zero{Tynnwch neu amnewidiwch nhw gydag estyniadau tebyg o <ph name="BEGIN_LINK"/>Crux Web Store<ph name="END_LINK"/>}two{Tynnwch neu amnewidiwch nhw gydag estyniadau tebyg o <ph name="BEGIN_LINK"/>Crux Web Store<ph name="END_LINK"/>}few{Tynnwch neu amnewidiwch nhw gydag estyniadau tebyg o <ph name="BEGIN_LINK"/>Crux Web Store<ph name="END_LINK"/>}many{Tynnwch neu amnewidiwch nhw gydag estyniadau tebyg o <ph name="BEGIN_LINK"/>Crux Web Store<ph name="END_LINK"/>}other{Tynnwch neu amnewidiwch nhw gydag estyniadau tebyg o <ph name="BEGIN_LINK"/>Crux Web Store<ph name="END_LINK"/>}}</translation>
 <translation id="3229254977651514276">Gwiriwch y dyddiad</translation>
 <translation id="3230539834943294477">Gweld erthyglau cymorth neu ddod o hyd i gymorth dyfais</translation>
 <translation id="3232168089952388105">Rhannu gwybodaeth am eich dyfais?</translation>
@@ -2992,7 +2992,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="3261798996834477302">Dad-ddistewi'r Wefan Waelod</translation>
 <translation id="3261832505033014216">Cod pas ar gyfer <ph name="USER_EMAIL"/></translation>
 <translation id="3262261769033093854">Peidio â chaniatáu i wefannau ddal a defnyddio mewnbwn eich llygoden</translation>
-<translation id="2255934964289231599">Oherwydd bod y cyfrif hwn yn cael ei reoli gan <ph name="DOMAIN"/>, ni fyddwch yn cael eich allgofnodi o'ch Cyfrif Brave. Ni fydd eich nodau tudalen, eich hanes, eich cyfrineiriau na'ch gosodiadau eraill yn cael eu cysoni mwyach. Fodd bynnag, bydd eich data a gysonwyd yn flaenorol yn parhau i gael eu storio yn eich Cyfrif Brave a gellir eu rheoli ar <ph name="BEGIN_LINK"/>Brave Dashboard<ph name="END_LINK"/>.</translation>
+<translation id="2255934964289231599">Oherwydd bod y cyfrif hwn yn cael ei reoli gan <ph name="DOMAIN"/>, ni fyddwch yn cael eich allgofnodi o'ch Cyfrif Crux. Ni fydd eich nodau tudalen, eich hanes, eich cyfrineiriau na'ch gosodiadau eraill yn cael eu cysoni mwyach. Fodd bynnag, bydd eich data a gysonwyd yn flaenorol yn parhau i gael eu storio yn eich Cyfrif Crux a gellir eu rheoli ar <ph name="BEGIN_LINK"/>Crux Dashboard<ph name="END_LINK"/>.</translation>
 <translation id="3262986719682892278">Rhy fawr</translation>
 <translation id="3264544094376351444">Ffont Sans-serif</translation>
 <translation id="3264582393905923483">Cyd-destun</translation>
@@ -3102,7 +3102,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="3348973040180736882">Wrthi'n dadgywasgu</translation>
 <translation id="3349933790966648062">Ôl-troed Cof</translation>
 <translation id="3351472127384196879">Ychwanegu neu leoli botymau ar eich pin ysgrifennu</translation>
-<translation id="2198340416484774609">Ni fydd hen fersiynau o apiau Brave yn agor ar ddyfeisiau Mac ar ôl Rhagfyr 2022. Gallwch wirio a oes fersiwn newydd ar gael.</translation>
+<translation id="2198340416484774609">Ni fydd hen fersiynau o apiau Crux yn agor ar ddyfeisiau Mac ar ôl Rhagfyr 2022. Gallwch wirio a oes fersiwn newydd ar gael.</translation>
 <translation id="3354972872297836698">Ni fu modd paru i'r ddyfais <ph name="DEVICE_NAME"/>; dewiswch ddyfais i roi cynnig arall arni</translation>
 <translation id="335581015389089642">Llefarydd</translation>
 <translation id="3355936511340229503">Gwall wrth gysylltu</translation>
@@ -3205,7 +3205,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="3431715928297727378"><ph name="WINDOW_TITLE"/> - <ph name="MEMORY_VALUE"/> wedi'i ryddhau</translation>
 <translation id="3432762828853624962">Gweithwyr Cyffredin</translation>
 <translation id="3433507769937235446">Cloi wrth adael</translation>
-<translation id="3044702330949941099">Mae angen mwy o fynediad ar Reolwr Cyfrineiriau Brave</translation>
+<translation id="3044702330949941099">Mae angen mwy o fynediad ar Reolwr Cyfrineiriau Crux</translation>
 <translation id="3434107140712555581"><ph name="BATTERY_PERCENTAGE"/>%</translation>
 <translation id="3434475275396485144">Mae'r gosodiad hwn yn cael ei reoli gan weinyddwr eich ffôn</translation>
 <translation id="3434512374684753970">Sain a Fideo</translation>
@@ -3513,7 +3513,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="3652181838577940678">Lleolwch fotymau ar eich pen</translation>
 <translation id="3653160965917900914">Cyfrannau ffeiliau rhwydwaith</translation>
 <translation id="3653227677390502622">Ymatebol</translation>
-<translation id="3653887973853407813">Ni alli di ddefnyddio'r estyniad hwn. Mae dy riant neu warcheidwad wedi diffodd “Caniatadau ar gyfer gwefannau, apiau ac estyniadau” ar gyfer Brave.</translation>
+<translation id="3653887973853407813">Ni alli di ddefnyddio'r estyniad hwn. Mae dy riant neu warcheidwad wedi diffodd “Caniatadau ar gyfer gwefannau, apiau ac estyniadau” ar gyfer Crux.</translation>
 <translation id="3653999333232393305">Parhau i ganiatáu i <ph name="HOST"/> gael mynediad at eich meicroffon</translation>
 <translation id="3654045516529121250">Darllen eich gosodiadau hygyrchedd</translation>
 <translation id="3654682977761834281">Data o wefannau sydd wedi'u mewnblannu</translation>
@@ -3627,7 +3627,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="3727473233247516571">Is-ffrâm yn y Storfa Yn ôl/Ymlaen: <ph name="BACK_FORWARD_CACHE_PAGE_URL"/></translation>
 <translation id="3727558469988088200">Cael Codau Pas</translation>
 <translation id="3727843212509629024">PIN anghywir. Rhoi cynnig arall arni</translation>
-<translation id="8077319455765501118">I ddefnyddio Rheolwr Cyfrineiriau Brave gyda macOS Keychain, ail-lansiwch Brave a chaniatáu mynediad Keychain. Bydd eich tabiau yn ailagor ar ôl ail-lansio.</translation>
+<translation id="8077319455765501118">I ddefnyddio Rheolwr Cyfrineiriau Crux gyda macOS Keychain, ail-lansiwch Crux a chaniatáu mynediad Keychain. Bydd eich tabiau yn ailagor ar ôl ail-lansio.</translation>
 <translation id="3728188878314831180">Adlewyrchu hysbysiadau o'ch ffôn</translation>
 <translation id="3728572446941976198">Ni fydd eich cynnwys yn cael ei ddefnyddio gan adolygwyr dynol i wella AI. Gall eich sefydliad newid y gosodiadau hyn unrhyw bryd</translation>
 <translation id="3728681439294129328">Ffurfweddu cyfeiriad rhwydwaith</translation>
@@ -3702,7 +3702,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="3774166835015494435">Lluniau diweddar a hysbysebion</translation>
 <translation id="3775432569830822555">Tystysgrif Gweinydd SSL</translation>
 <translation id="3776508619697147021">Gall gwefannau ofyn am lawrlwytho mwy nag un ffeil yn awtomatig</translation>
-<translation id="6945695820322143954">Mae'r estyniad hwn yn mynd yn groes i bolisi Brave Web Store.</translation>
+<translation id="6945695820322143954">Mae'r estyniad hwn yn mynd yn groes i bolisi Crux Web Store.</translation>
 <translation id="3777483481409781352">Methu â gweithredu'r ddyfais symudol</translation>
 <translation id="3778208826288864398">Mae'r allwedd ddiogelwch wedi'i chloi oherwydd rhoddwyd y PIN anghywir gormod o weithiau. Bydd angen i chi ailosod yr allwedd ddiogelwch.</translation>
 <translation id="3778740492972734840">&amp;Offer datblygwr</translation>
@@ -3749,7 +3749,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="380329542618494757">Enw</translation>
 <translation id="3803345858388753269">Ansawdd Fideo</translation>
 <translation id="3803367742635802571">Mae'n bosib y bydd gwefannau y byddwch yn ymweld â nhw yn peidio â gweithio fel y'u cynlluniwyd</translation>
-<translation id="380408572480438692">Bydd galluogi casglu data perfformiad yn helpu Brave i wella'r system dros amser. Ni anfonir unrhyw ddata nes i chi ffeilio adroddiad adborth (Alt-Shift-I) a chynnwys data perfformiad. Gallwch ddychwelyd i'r sgrîn hon i analluogi casglu ar unrhyw adeg.</translation>
+<translation id="380408572480438692">Bydd galluogi casglu data perfformiad yn helpu Crux i wella'r system dros amser. Ni anfonir unrhyw ddata nes i chi ffeilio adroddiad adborth (Alt-Shift-I) a chynnwys data perfformiad. Gallwch ddychwelyd i'r sgrîn hon i analluogi casglu ar unrhyw adeg.</translation>
 <translation id="3805079316250491151">Enw botwm newydd</translation>
 <translation id="3807249107536149332">Ni chaniateir <ph name="EXTENSION_NAME"/> (rhif adnabod yr estyniad "<ph name="EXTENSION_ID"/>") ar sgrîn mewngofnodi.</translation>
 <translation id="3807747707162121253">&amp;Canslo</translation>
@@ -3788,7 +3788,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="3825635794653163640">Dangos dot ar eicon ap ar gyfer rhybuddion ap</translation>
 <translation id="3826071569074535339">Caniateir defnyddio synwyryddion symudiad</translation>
 <translation id="3826086052025847742">Logiau ChromeOS Flex</translation>
-<translation id="3826440694796503677">Mae eich gweinyddwr wedi analluogi ychwanegu rhagor o Gyfrifon Brave</translation>
+<translation id="3826440694796503677">Mae eich gweinyddwr wedi analluogi ychwanegu rhagor o Gyfrifon Crux</translation>
 <translation id="3827548509471720579">Disgleirdeb y sgrîn</translation>
 <translation id="3827774300009121996">&amp;Sgrîn lawn</translation>
 <translation id="3828029223314399057">Chwilio nodau tudalen</translation>
@@ -3864,11 +3864,11 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="3877209288227498506">Dewis i ddangos defnydd cof a lluniau yn y cerdyn rhagolwg tab hofran</translation>
 <translation id="3879748587602334249">Rheolwr lawrlwythiadau</translation>
 <translation id="3880513902716032002">Mae rhai o'r tudalennau rydych yn ymweld â nhw wedi'u rhaglwytho</translation>
-<translation id="6655425225434903659">Chwiliwch y Dudalen hon gyda Brave</translation>
+<translation id="6655425225434903659">Chwiliwch y Dudalen hon gyda Crux</translation>
 <translation id="3884152383786131369">Bydd cynnwys gwe sydd ar gael mewn sawl iaith yn defnyddio'r iaith gyntaf a gefnogir o'r rhestr hon. Mae'r dewisiadau hyn wedi'u cysoni â gosodiadau eich porwr. <ph name="BEGIN_LINK_LEARN_MORE"/>Dysgu rhagor<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="3885112598747515383">Rheolir diweddariadau gan eich gweinyddwr</translation>
 <translation id="3888501106166145415">Rhwydweithiau Wi-Fi cysylltiedig</translation>
-<translation id="3518294595762833244">Trowch Cysoni Brave ymlaen i ddefnyddio Cysoni Wi-Fi</translation>
+<translation id="9187973175391273789">Trowch Cysoni Crux ymlaen i ddefnyddio Cysoni Wi-Fi</translation>
 <translation id="389313931326656921">Aseinio switsh ar gyfer "Nesaf"</translation>
 <translation id="3893268973182382220">Methu â llwytho'r panel hwn ar hyn o bryd</translation>
 <translation id="3893536212201235195">Darllen a newid eich gosodiadau hygyrchedd</translation>
@@ -3903,7 +3903,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="3917644013202553949">Nid oes digon o le storio i gysoni'ch ffeiliau. Rhowch gynnig ar ryddhau lle.</translation>
 <translation id="3919145445993746351">I gael eich estyniadau ar eich holl gyfrifiaduron, trowch gysoni ymlaen</translation>
 <translation id="3919229493046408863">Diffodd cael hysbysiad pan fydd dyfeisiau gerllaw</translation>
-<translation id="3937043680469836680">Ni fydd hen fersiynau o Apiau Brave yn agor ar ddyfeisiau Mac ar ôl Rhagfyr 2022. Cysylltwch â'ch gweinyddwr i ddiweddaru i fersiwn newydd neu dynnu'r ap hwn.</translation>
+<translation id="3937043680469836680">Ni fydd hen fersiynau o Apiau Crux yn agor ar ddyfeisiau Mac ar ôl Rhagfyr 2022. Cysylltwch â'ch gweinyddwr i ddiweddaru i fersiwn newydd neu dynnu'r ap hwn.</translation>
 <translation id="3919376399641777316">Yn defnyddio storfa Google Drive</translation>
 <translation id="3919798653937160644">Ni fydd tudalennau rydych yn edrych arnynt yn y ffenestr hon yn ymddangos yn yr hanes pori ac ni fyddant yn gadael olion eraill, megis cwcis, ar y cyfrifiadur ar ôl i chi gau pob ffenestr Gwestai sydd ar agor. Fodd bynnag, bydd unrhyw ffeiliau y byddwch yn eu lawrlwytho yn cael eu cadw.</translation>
 <translation id="3920909973552939961">Ni chaniateir gosod trinyddion taliadau</translation>
@@ -4076,7 +4076,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="4048295959689903187">Dewiswch Allbwn Sain</translation>
 <translation id="4048384495227695211">Dangos <ph name="FILE_NAME"/> mewn ffolder</translation>
 <translation id="404894744863342743">Ar ôl i chi orffen defnyddio'r ffeil sydd wedi'i lawrlwytho, dilëwch hi fel na all eraill sy'n defnyddio'r ddyfais hon weld eich cyfrineiriau.</translation>
-<translation id="6514195189436761077">{COUNT,plural, =1{Nid yw # cyswllt ar gael. I ddefnyddio Rhannu Gerllaw gydag ef, ychwanegwch y cyfeiriad e-bost sy'n gysylltiedig â'i Gyfrif Brave at eich cysylltiadau.}zero{Nid yw # cyswllt ar gael. I ddefnyddio Rhannu Gerllaw gyda nhw, ychwanegwch y cyfeiriadau e-bost sy'n gysylltiedig â'u Cyfrifon Brave at eich cysylltiadau.}two{Nid yw # gyswllt ar gael. I ddefnyddio Rhannu Gerllaw gyda nhw, ychwanegwch y cyfeiriadau e-bost sy'n gysylltiedig â'u Cyfrifon Brave at eich cysylltiadau.}few{Nid yw # chyswllt ar gael. I ddefnyddio Rhannu Gerllaw gyda nhw, ychwanegwch y cyfeiriadau e-bost sy'n gysylltiedig â'u Cyfrifon Brave at eich cysylltiadau.}many{Nid yw # chyswllt ar gael. I ddefnyddio Rhannu Gerllaw gyda nhw, ychwanegwch y cyfeiriadau e-bost sy'n gysylltiedig â'u Cyfrifon Brave at eich cysylltiadau.}other{Nid yw # cyswllt ar gael. I ddefnyddio Rhannu Gerllaw gyda nhw, ychwanegwch y cyfeiriadau e-bost sy'n gysylltiedig â'u Cyfrifon Brave at eich cysylltiadau.}}</translation>
+<translation id="6514195189436761077">{COUNT,plural, =1{Nid yw # cyswllt ar gael. I ddefnyddio Rhannu Gerllaw gydag ef, ychwanegwch y cyfeiriad e-bost sy'n gysylltiedig â'i Gyfrif Crux at eich cysylltiadau.}zero{Nid yw # cyswllt ar gael. I ddefnyddio Rhannu Gerllaw gyda nhw, ychwanegwch y cyfeiriadau e-bost sy'n gysylltiedig â'u Cyfrifon Crux at eich cysylltiadau.}two{Nid yw # gyswllt ar gael. I ddefnyddio Rhannu Gerllaw gyda nhw, ychwanegwch y cyfeiriadau e-bost sy'n gysylltiedig â'u Cyfrifon Crux at eich cysylltiadau.}few{Nid yw # chyswllt ar gael. I ddefnyddio Rhannu Gerllaw gyda nhw, ychwanegwch y cyfeiriadau e-bost sy'n gysylltiedig â'u Cyfrifon Crux at eich cysylltiadau.}many{Nid yw # chyswllt ar gael. I ddefnyddio Rhannu Gerllaw gyda nhw, ychwanegwch y cyfeiriadau e-bost sy'n gysylltiedig â'u Cyfrifon Crux at eich cysylltiadau.}other{Nid yw # cyswllt ar gael. I ddefnyddio Rhannu Gerllaw gyda nhw, ychwanegwch y cyfeiriadau e-bost sy'n gysylltiedig â'u Cyfrifon Crux at eich cysylltiadau.}}</translation>
 <translation id="4050225813016893843">Dull dilysu</translation>
 <translation id="4050379682069019014">Gall "<ph name="MAIN_GESTURE"/>" orgyffwrdd â "<ph name="CONFLICTING_GESTURE"/>". Os yn bosib, rhowch gynnig ar ddewis ystum gwahanol.</translation>
 <translation id="4050534976465737778">Gwnewch yn siŵr bod y ddwy ddyfais wedi'u datgloi, yn agos at ei gilydd, a bod Bluetooth wedi'i droi ymlaen. Os ydych yn rhannu â Chromebook nad yw yn eich cysylltiadau, gwnewch yn siŵr bod ganddo Gwelededd Gerllaw wedi ei droi ymlaen (agorwch yr ardal statws, yna trowch Gwelededd Gerllaw ymlaen). <ph name="LINK_BEGIN"/>Dysgu rhagor<ph name="LINK_END"/></translation>
@@ -4133,7 +4133,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="4095507791297118304">Prif sgrîn</translation>
 <translation id="4096421352214844684">Cysylltu yn awtomatig â phoethfan eich ffôn.</translation>
 <translation id="4096797685681362305">Gwelwyd yn ystod yr wythnos ddiwethaf</translation>
-<translation id="4888839742663123585">Chwilio Brave</translation>
+<translation id="4888839742663123585">Chwilio Crux</translation>
 <translation id="4098667039111970300">Offer pwyntil yn y bar offer</translation>
 <translation id="4100020874626534113">Caniatáu aseiniad diacritig hyblyg. Er enghraifft, gallwch deipio 'anhs' neu 'asnh' i gael 'ánh'.</translation>
 <translation id="4100733287846229632">Mae le ar y ddyfais yn isel iawn</translation>
@@ -4374,7 +4374,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="429344752071832554">Dadffocysu'r Grŵp</translation>
 <translation id="4294392694389031609">Wedi dileu <ph name="FILE_NAME"/> o hanes lawrlwytho, ond mae'n dal i fod ar eich dyfais</translation>
 <translation id="429530814437327574">Dangos wedi'i bentyrru</translation>
-<translation id="4295979599050707005">Mewngofnodwch eto i gadarnhau y gellir defnyddio'ch cyfrif <ph name="USER_EMAIL"/> gyda gwefannau, apiau ac estyniadau yn Brave a Google Play. Gallwch hefyd dynnu'r cyfrif hwn. <ph name="LINK_BEGIN"/>Dysgu rhagor<ph name="LINK_END"/></translation>
+<translation id="4295979599050707005">Mewngofnodwch eto i gadarnhau y gellir defnyddio'ch cyfrif <ph name="USER_EMAIL"/> gyda gwefannau, apiau ac estyniadau yn Crux a Google Play. Gallwch hefyd dynnu'r cyfrif hwn. <ph name="LINK_BEGIN"/>Dysgu rhagor<ph name="LINK_END"/></translation>
 <translation id="4296632172536745000">Canfuwyd eich cyfrinair gwreiddiol ar gyfer y wefan hon mewn tor data cyhoeddus. Ar <ph name="DATE"/> gwnaethoch ofyn i <ph name="BRAND"/> newid eich cyfrinair yn awtomatig i chi.</translation>
 <translation id="4297219207642690536">Ailgychwyn ac ailosod</translation>
 <translation id="4297813521149011456">Cylchdro'r sgrîn</translation>
@@ -4460,7 +4460,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="4363262124589131906">Bydd ffeiliau newydd yn My Drive yn stopio cysoni'n awtomatig i'r Chromebook hwn</translation>
 <translation id="4364129298304269786">Gall gwefannau ddefnyddio gwasanaeth diogelu cynnwys i chwarae cynnwys sydd wedi'i warchod gan hawlfraint</translation>
 <translation id="4364327530094270451">Melon</translation>
-<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{Mae 1 eitem wedi'i chadw i'r ddyfais hon yn unig. Er mwyn ei defnyddio ar eich dyfeisiau eraill, cadwch hi yn eich Cyfrif Brave.}zero{Mae {ITEM_COUNT} eitem yn cael eu cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Brave.}two{Mae {ITEM_COUNT} eitem yn cael eu cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Brave.}few{Mae {ITEM_COUNT} eitem yn cael eu cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Brave.}many{Mae {ITEM_COUNT} eitem yn cael eu cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Brave.}other{Mae {ITEM_COUNT} eitem yn cael eu cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Brave.}}</translation>
+<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{Mae 1 eitem wedi'i chadw i'r ddyfais hon yn unig. Er mwyn ei defnyddio ar eich dyfeisiau eraill, cadwch hi yn eich Cyfrif Crux.}zero{Mae {ITEM_COUNT} eitem yn cael eu cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Crux.}two{Mae {ITEM_COUNT} eitem yn cael eu cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Crux.}few{Mae {ITEM_COUNT} eitem yn cael eu cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Crux.}many{Mae {ITEM_COUNT} eitem yn cael eu cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Crux.}other{Mae {ITEM_COUNT} eitem yn cael eu cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Crux.}}</translation>
 <translation id="4364567974334641491">Mae <ph name="APP_NAME"/> yn rhannu ffenestr.</translation>
 <translation id="4364830672918311045">Dangos hysbysiadau</translation>
 <translation id="4367971618859387374">Enw arddangos</translation>
@@ -4480,7 +4480,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="4378363201814870400">Rheoli eich gwybodaeth awtolenwi ar gyfer pori cyflymach — gwybodaeth fel cyfrineiriau, dulliau talu, cyfeiriadau a chardiau adnabod</translation>
 <translation id="4378551569595875038">Yn cysylltu...</translation>
 <translation id="4378589147979399051">Rheoli cyrchwr eich llygoden gyda'ch bysellfwrdd cynradd</translation>
-<translation id="30088850081141729">Gofyn i Brave Am “<ph name="SEARCH_TERMS"/>”</translation>
+<translation id="30088850081141729">Gofyn i Crux Am “<ph name="SEARCH_TERMS"/>”</translation>
 <translation id="4379097572583973456">Gall gwefan hefyd blannu cynnwys o wefannau eraill, er enghraifft lluniau, hysbysebion, a thestun. Gall gwefannau arall hefyd gadw data.</translation>
 <translation id="4379281552162875326">Dadosod "<ph name="APP_NAME"/>"?</translation>
 <translation id="4379623957571212011">Dewiswch lun i gymhwyso'r thema ar unwaith</translation>
@@ -4540,7 +4540,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="44137799675104237">Gwrando ar y testun gyda llais naturiol</translation>
 <translation id="4414051792721275732">Pan fyddwch chi'n perfformio ystum i glicio, bydd cyflymder y llygoden yn lleihau i roi mwy o reolaeth. Perfformiwch yr ystum eto i gwblhau'r clic.</translation>
 <translation id="441418754432585599"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="KEY"/></translation>
-<translation id="5749788945734786627">Rheoli'ch Cyfrif Brave</translation>
+<translation id="5749788945734786627">Rheoli'ch Cyfrif Crux</translation>
 <translation id="4415815425191869676">Cadw'r gwefannau hyn yn weithredol bob amser</translation>
 <translation id="4416582610654027550">Teipiwch URL dilys</translation>
 <translation id="4417555042033340400">{NUM_TABS,plural, =1{Seibio'r Tab Hwn}zero{Seibio'r Tabiau Hyn}two{Seibio'r Tabiau Hyn}few{Seibio'r Tabiau Hyn}many{Seibio'r Tabiau Hyn}other{Seibio'r Tabiau Hyn}}</translation>
@@ -4690,7 +4690,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="4553526521109675518">Mae angen i chi ailgychwyn eich Chromebook i newid iaith y ddyfais. <ph name="BEGIN_LINK_LEARN_MORE"/>Dysgu rhagor<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="4553807334824079753">Mae fersiwn newydd o'r ap hwn yn ofynnol</translation>
 <translation id="4555769855065597957">Cysgod</translation>
-<translation id="4808253054156608144">I gadw cyfrineiriau i'ch Cyfrif Brave, mewngofnodwch a throwch gysoni ymlaen.</translation>
+<translation id="4808253054156608144">I gadw cyfrineiriau i'ch Cyfrif Crux, mewngofnodwch a throwch gysoni ymlaen.</translation>
 <translation id="4556072422434361369">Mae <ph name="SENDER_NAME"/> wedi rhannu cyfrinair gyda chi ar gyfer <ph name="WEBSITE_NAME"/>. Gallwch ei ddefnyddio yn y ffurflen mewngofnodi.</translation>
 <translation id="4558542033859106586">Yn agor yn <ph name="TARGET_APP"/></translation>
 <translation id="4558946868955275132">Dim ond apiau sy'n cefnogi'r dewis iaith a ddangosir yma</translation>
@@ -4743,7 +4743,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="4589713469967853491">Mae logiau wedi'u hysgrifennu'n llwyddiannus i'r cyfeiriadur Lawrlwythiadau.</translation>
 <translation id="8904732128631177813">I ddileu hanes pori Anhysbys o'ch dyfais, caewch bob tab Anhysbys</translation>
 <translation id="459204634473266369">Nid oes unrhyw ddyfeisiau wedi'u cadw yn <ph name="PRIMARY_EMAIL"/></translation>
-<translation id="1653778465074725875">Gofyn Brave am y llun hwn</translation>
+<translation id="1653778465074725875">Gofyn Crux am y llun hwn</translation>
 <translation id="4592891116925567110">Ap darlunio â phwyntil</translation>
 <translation id="4593021220803146968">&amp;Mynd i <ph name="URL"/></translation>
 <translation id="4593962599442730215">Newid eich dewisiadau</translation>
@@ -4765,7 +4765,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="4608500690299898628">&amp;Chwilio...</translation>
 <translation id="4609164937357979319">Dewis cyfrif</translation>
 <translation id="4610022258080608778">Golygu llwybr byr dewis</translation>
-<translation id="5734301252738777383">Chwiliwch y dudalen hon gyda Brave</translation>
+<translation id="5734301252738777383">Chwiliwch y dudalen hon gyda Crux</translation>
 <translation id="4610493438923139095">Annibynadwy</translation>
 <translation id="4610637590575890427">Oeddech chi'n bwriadu mynd i <ph name="SITE"/>?</translation>
 <translation id="4611619000650855880">Pan ddewisir botwm chwith y llygoden, defnyddiwch “/” i glicio ddwywaith</translation>
@@ -4780,7 +4780,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="4619910360235236556">&amp;Argraffu'r Testun a Ddewiswyd...</translation>
 <translation id="4620757807254334872">llygoden</translation>
 <translation id="4620809267248568679">Gorfodir y gosodiad hwn gan estyniad.</translation>
-<translation id="6043913159431614914">Gallwch chwilio'r dudalen hon gyda Brave i gael gwybodaeth ddefnyddiol ychwanegol</translation>
+<translation id="6043913159431614914">Gallwch chwilio'r dudalen hon gyda Crux i gael gwybodaeth ddefnyddiol ychwanegol</translation>
 <translation id="4622051949285931942">Diffodd diweddariadau awtomatig?</translation>
 <translation id="4623167406982293031">Dilyswch eich cyfrif</translation>
 <translation id="4623894491222334521">Dogfennau hunaniaeth</translation>
@@ -4852,7 +4852,7 @@ Gallwch reoli gosodiadau'r cyfrif hwn drwy osod yr ap Family Link ar eich dyfais
 <translation id="4676595058027112862">Hyb Ffôn, Dysgu Rhagor</translation>
 <translation id="4676616966096505747">Nid yw rhai data wedi'u cadw yn eich cyfrif eto</translation>
 <translation id="4677772697204437347">Cof GPU</translation>
-<translation id="467809019005607715">Brave Slides</translation>
+<translation id="467809019005607715">Crux Slides</translation>
 <translation id="4678848110205818817">Cerdyn debyd/credyd</translation>
 <translation id="4679018849559620189">Mae hyn yn eich helpu i gael mynediad at eich codau pas sydd wedi'u cadw ar unrhyw ddyfais</translation>
 <translation id="467907880657121641">iPhone</translation>
@@ -4967,7 +4967,7 @@ Defnyddiwch Ctrl + Alt + Lleihau disgleirdeb i bellhau.</translation>
 <translation id="4762718786438001384">Mae le disg ar y ddyfais yn isel iawn</translation>
 <translation id="4762849514113423887">Cyfrinair anghywir. Rhowch gynnig arall arni.</translation>
 <translation id="4763408175235639573">Cafodd y cwcis canlynol eu gosod pan wnaethoch ymweld â'r dudalen hon</translation>
-<translation id="4765053150631027076">{COUNT,plural, =1{Mae {COUNT} cyfrinair ar gyfer "<ph name="URL"/>" wedi'i gadw i'r ddyfais hon yn unig. I'w ddefnyddio ar eich dyfeisiau eraill, cadwch ef yn eich cyfrif.}zero{Mae {COUNT} cyfrineiriau ar gyfer "<ph name="URL"/>" wedi'u cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Brave, .}two{Mae {COUNT} gyfrinair ar gyfer "<ph name="URL"/>" wedi'u cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Brave, .}few{Mae {COUNT} chyfrinair ar gyfer "<ph name="URL"/>" wedi'u cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Brave, .}many{Mae {COUNT} chyfrinair ar gyfer "<ph name="URL"/>" wedi'u cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Brave, .}other{Mae {COUNT} cyfrinair ar gyfer "<ph name="URL"/>" wedi'u cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Brave, .}}</translation>
+<translation id="4765053150631027076">{COUNT,plural, =1{Mae {COUNT} cyfrinair ar gyfer "<ph name="URL"/>" wedi'i gadw i'r ddyfais hon yn unig. I'w ddefnyddio ar eich dyfeisiau eraill, cadwch ef yn eich cyfrif.}zero{Mae {COUNT} cyfrineiriau ar gyfer "<ph name="URL"/>" wedi'u cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Crux, .}two{Mae {COUNT} gyfrinair ar gyfer "<ph name="URL"/>" wedi'u cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Crux, .}few{Mae {COUNT} chyfrinair ar gyfer "<ph name="URL"/>" wedi'u cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Crux, .}many{Mae {COUNT} chyfrinair ar gyfer "<ph name="URL"/>" wedi'u cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Crux, .}other{Mae {COUNT} cyfrinair ar gyfer "<ph name="URL"/>" wedi'u cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Crux, .}}</translation>
 <translation id="4765524037138975789">{MONTHS,plural, =1{Bydd y ddyfais hon yn cael ei chadw am 1 mis a gallwch gysylltu heb god y tro nesaf. Mae hyn yn cael ei osod gan eich gweinyddwr.}zero{Bydd y ddyfais hon yn cael ei chadw am {MONTHS} mis a gallwch gysylltu heb god y tro nesaf. Mae hyn yn cael ei osod gan eich gweinyddwr.}two{Bydd y ddyfais hon yn cael ei chadw am {MONTHS} fis a gallwch gysylltu heb god y tro nesaf. Mae hyn yn cael ei osod gan eich gweinyddwr.}few{Bydd y ddyfais hon yn cael ei chadw am {MONTHS} mis a gallwch gysylltu heb god y tro nesaf. Mae hyn yn cael ei osod gan eich gweinyddwr.}many{Bydd y ddyfais hon yn cael ei chadw am {MONTHS} mis a gallwch gysylltu heb god y tro nesaf. Mae hyn yn cael ei osod gan eich gweinyddwr.}other{Bydd y ddyfais hon yn cael ei chadw am {MONTHS} mis a gallwch gysylltu heb god y tro nesaf. Mae hyn yn cael ei osod gan eich gweinyddwr.}}</translation>
 <translation id="476563889641554689">Dewiswch ardal i chwilio gyda Lens</translation>
 <translation id="4765852155188807219">{COUNT,plural, =0{Agor pob un mewn ffenestr &amp;Ynysig}=1{Agor mewn ffenestr &amp;Ynysig}two{Agor pob un ({COUNT}) mewn &amp;ffenestr Ynysig}few{Agor pob un ({COUNT}) mewn &amp;ffenestr Ynysig}many{Agor pob un ({COUNT}) mewn &amp;ffenestr Ynysig}other{Agor pob un ({COUNT}) mewn &amp;ffenestr Ynysig}}</translation>
@@ -5033,7 +5033,7 @@ Defnyddiwch Ctrl + Alt + Lleihau disgleirdeb i bellhau.</translation>
 <translation id="4814114628197290459">Dileu IBAN</translation>
 <translation id="4814378367953456825">Rhowch enw ar yr ôl bys hwn</translation>
 <translation id="4816336393325437908">{COUNT,plural, =1{Mae 1 nod tudalen wedi'i ddileu}zero{Mae {COUNT} nod tudalen wedi'u dileu}two{Mae {COUNT} nod tudalen wedi'u dileu}few{Mae {COUNT} nod tudalen wedi'u dileu}many{Mae {COUNT} nod tudalen wedi'u dileu}other{Mae {COUNT} nod tudalen wedi'u dileu}}</translation>
-<translation id="481689174647911539">Gallai'r ffeil hon fod yn feirws neu ddrwgwedd.<ph name="LINE_BREAK"/>Gallwch ei hanfon i Pori'n Ddiogel gyda Brave i wirio a yw'n anniogel. Mae sganiau fel arfer yn cymryd ychydig eiliadau.</translation>
+<translation id="481689174647911539">Gallai'r ffeil hon fod yn feirws neu ddrwgwedd.<ph name="LINE_BREAK"/>Gallwch ei hanfon i Pori'n Ddiogel gyda Crux i wirio a yw'n anniogel. Mae sganiau fel arfer yn cymryd ychydig eiliadau.</translation>
 <translation id="4818449958253566215">Ychwanegu at y Ddewislen Cychwyn</translation>
 <translation id="481852950686014162">Parhau lle y gwnaethoch orffen ar Gemini a Dull AI</translation>
 <translation id="4819323978093861656">{0,plural, =0{Wrthi'n cau nawr.}=1{Wrthi'n cau nawr mewn: 1 eiliad}two{Wrthi'n cau nawr mewn: # eiliad}few{Wrthi'n cau nawr mewn: # eiliad}many{Wrthi'n cau nawr mewn: # eiliad}other{Wrthi'n cau nawr mewn: # eiliad}}</translation>
@@ -5045,7 +5045,7 @@ Defnyddiwch Ctrl + Alt + Lleihau disgleirdeb i bellhau.</translation>
 <translation id="4823484602432206655">Darllen a newid gosodiadau defnyddiwr a dyfais</translation>
 <translation id="4824037980212326045">Gwneud copi wrth gefn ac adfer Linux</translation>
 <translation id="4824263260587281352">Newid cyfuniad allweddol <ph name="KEY_COMBINATION"/></translation>
-<translation id="8721059978774585764">Cyfrif Brave: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
+<translation id="8721059978774585764">Cyfrif Crux: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
 <translation id="4824958205181053313">Canslo cysoni?</translation>
 <translation id="5987361654425302510">Dysgu rhagor am Storfa Tystysgrifau Crux mewn tab newydd.</translation>
 <translation id="4825532258163983651">Methu dileu'r cod pas</translation>
@@ -5054,7 +5054,7 @@ Defnyddiwch Ctrl + Alt + Lleihau disgleirdeb i bellhau.</translation>
       Rhaglen Tystysgrifau Crux yn ymddiried ynddynt, ac mae'n cael ei adolygu'n barhaus.</translation>
 <translation id="4827283332383516812">Dileu'r cerdyn</translation>
 <translation id="4827675678516992122">Methu â chysylltu</translation>
-<translation id="4536267179863600153">Gwell gwiriad sillafu yn y Porwr Brave (anfonir testun at Brave am awgrymiadau sillafu)</translation>
+<translation id="4536267179863600153">Gwell gwiriad sillafu yn y Porwr Crux (anfonir testun at Crux am awgrymiadau sillafu)</translation>
 <translation id="4827904420700932487">Creu Cod QR ar gyfer y Llun hwn</translation>
 <translation id="4827970183019354123">Gwiriwr cyfeiriadau URL</translation>
 <translation id="4828567746430452681">Ni chefnogir "<ph name="EXTENSION_NAME"/>" mwyach</translation>
@@ -5065,7 +5065,7 @@ Defnyddiwch Ctrl + Alt + Lleihau disgleirdeb i bellhau.</translation>
 <translation id="4835598628985424375">Crychwch wefusau trwy wasgu'ch gwefusau gyda'i gilydd</translation>
 <translation id="4835677468087803981">Cuddio'r PIN</translation>
 <translation id="4836504898754963407">Rheoli olion bysedd</translation>
-<translation id="7528143959514158804">Newid yn ôl i Brave Search?</translation>
+<translation id="5874707827918919153">Newid yn ôl i Crux Search?</translation>
 <translation id="4838170306476614339">Gweld lluniau, cyfryngau a hysbysiadau eich ffôn</translation>
 <translation id="4838327282952368871">Breuddwydiol</translation>
 <translation id="4838836835474292213">Caniateir mynediad at y clipfwrdd</translation>
@@ -5102,7 +5102,7 @@ Defnyddiwch Ctrl + Alt + Lleihau disgleirdeb i bellhau.</translation>
 <translation id="4854603338816296098">Cyfeiriad wedi'i dynnu</translation>
 <translation id="485480310608090163">Rhagor o osodiadau a chaniatadau</translation>
 <translation id="4857304314344645169">Gweler esboniad cam wrth gam o unrhyw broblem</translation>
-<translation id="1913048435257025864">Gofyn i Brave am y dudalen flaenorol: <ph name="PAGE_TITLE"/></translation>
+<translation id="1913048435257025864">Gofyn i Crux am y dudalen flaenorol: <ph name="PAGE_TITLE"/></translation>
 <translation id="485806788160414322">Chwarae neu oedi cyfryngau</translation>
 <translation id="4858913220355269194">Fritz</translation>
 <translation id="4860012864737017059">Tab diweddar</translation>
@@ -5119,7 +5119,7 @@ Defnyddiwch Ctrl + Alt + Lleihau disgleirdeb i bellhau.</translation>
 <translation id="4869170227080975044">Darllen gwybodaeth rhwydwaith ChromeOS</translation>
 <translation id="4870724079713069532">Gallwch agor a golygu ffeiliau a gefnogir gyda'r ap hwn o'r File Explorer ac apiau eraill. I reoli pa ffeiliau sy'n agor yn yr ap hwn yn ddiofyn, ewch i <ph name="BEGIN_LINK"/>osodiadau Windows<ph name="END_LINK"/></translation>
 <translation id="4870995365819149457">Bydd rhai dolenni a gefnogir yn dal i agor yn <ph name="APP_NAME"/>, <ph name="APP_NAME_2"/>, <ph name="APP_NAME_3"/> ac 1 ap arall.</translation>
-<translation id="8839398440242019256">Nid yw'n dod o Brave Web Store.</translation>
+<translation id="8839398440242019256">Nid yw'n dod o Crux Web Store.</translation>
 <translation id="4871322859485617074">Mae'r PIN yn cynnwys nodau annilys</translation>
 <translation id="4871370605780490696">Ychwanegu nod tudalen</translation>
 <translation id="4871719318659334896">Cau'r grŵp</translation>
@@ -5276,7 +5276,7 @@ Defnyddiwch Ctrl + Alt + Lleihau disgleirdeb i bellhau.</translation>
 <translation id="4980805016576257426">Mae'r estyniad hwn yn cynnwys meddalwedd faleisus.</translation>
 <translation id="1155815349907965796">Ni rannwyd eich cyfrinair. Gwiriwch eich cysylltiad rhyngrwyd a gwnewch yn siŵr eich bod wedi mewngofnodi i Crux. Ac yna rhowch gynnig arall arni.</translation>
 <translation id="498624032394115435">Gall unrhyw un sydd â'r ddolen olygu'r holl dabiau.</translation>
-<translation id="6814280300414171363">Gallwch bob amser ddewis beth i'w gysoni yn y gosodiadau. Gall Brave bersonoleiddio Search a gwasanaethau eraill yn seiliedig ar eich hanes.</translation>
+<translation id="6814280300414171363">Gallwch bob amser ddewis beth i'w gysoni yn y gosodiadau. Gall Crux bersonoleiddio Search a gwasanaethau eraill yn seiliedig ar eich hanes.</translation>
 <translation id="4986728572522335985">Bydd hyn yn dileu'r holl ddata ar yr allwedd ddiogelwch, gan gynnwys ei PIN</translation>
 <translation id="4988526792673242964">Tudalennau</translation>
 <translation id="4989479404508898003">Gallwch chwilio eich hanes pori yn seiliedig ar gynnwys tudalen cyffredinol, nid yn unig teitl tudalen ac URL, a gweld canlyniadau gwell</translation>
@@ -5295,7 +5295,7 @@ Defnyddiwch Ctrl + Alt + Lleihau disgleirdeb i bellhau.</translation>
 <translation id="4997086284911172121">Dim cysylltiad rhyngrwyd.</translation>
 <translation id="4998430619171209993">Ymlaen</translation>
 <translation id="4999804342505941663">Troi Peidiwch ag Aflonyddu Ymlaen</translation>
-<translation id="2033688757301422080">Dull AI Brave Search</translation>
+<translation id="2033688757301422080">Dull AI Crux Search</translation>
 <translation id="5001526427543320409">Cwcis trydydd parti</translation>
 <translation id="5003070249435823986">Defnyddiwch yr ystum i fynd i mewn i'r modd sgrolio, yna symudwch eich pen i'r cyfeiriad yr hoffech sgrolio. Defnyddiwch yr ystum eto i adael y modd sgrolio.</translation>
 <translation id="5003993274120026347">Brawddeg nesaf</translation>
@@ -5326,7 +5326,7 @@ Defnyddiwch Ctrl + Alt + Lleihau disgleirdeb i bellhau.</translation>
 <translation id="5022206631034207923">Clo sgrîn, rheolyddion</translation>
 <translation id="5024511550058813796">Bydd gennych eich hanes ar eich holl ddyfeisiau sydd wedi'u cysoni, felly gallwch barhau â'r hyn yr oeddech yn ei wneud</translation>
 <translation id="5024992827689317672">Data wedi'u dileu</translation>
-<translation id="5026492829171796515">Mewngofnodwch i ychwanegu Cyfrif Brave</translation>
+<translation id="5026492829171796515">Mewngofnodwch i ychwanegu Cyfrif Crux</translation>
 <translation id="5026806129670917316">Troi Wi-Fi ymlaen</translation>
 <translation id="5026874946691314267">Peidio â dangos hyn eto</translation>
 <translation id="5027550639139316293">Tystysgrif E-bost</translation>
@@ -5334,7 +5334,7 @@ Defnyddiwch Ctrl + Alt + Lleihau disgleirdeb i bellhau.</translation>
 <translation id="5031769842769721381">{SELECTED_ITEMS,plural, =0{Cyfeiriadau}=1{Cyfeiriad ({SELECTED_ITEMS})}two{Cyfeiriad ({SELECTED_ITEMS})}few{Cyfeiriad ({SELECTED_ITEMS})}many{Cyfeiriad ({SELECTED_ITEMS})}other{Cyfeiriad ({SELECTED_ITEMS})}}</translation>
 <translation id="5032430150487044192">Methu â chreu Cod QR</translation>
 <translation id="5033137252639132982">Ni chaniateir defnyddio synwyryddion symudiad</translation>
-<translation id="4823808348311910890">Gall <ph name="ACTOR_NAME"/> ddefnyddio Rheolwr Cyfrineiriau Brave i fewngofnodi i chi. <ph name="BEGIN_LINK"/>Dysgu sut mae <ph name="ACTOR_NAME"/> yn trin eich data<ph name="END_LINK"/></translation>
+<translation id="4823808348311910890">Gall <ph name="ACTOR_NAME"/> ddefnyddio Rheolwr Cyfrineiriau Crux i fewngofnodi i chi. <ph name="BEGIN_LINK"/>Dysgu sut mae <ph name="ACTOR_NAME"/> yn trin eich data<ph name="END_LINK"/></translation>
 <translation id="5035846135112863536">Dewiswch 'Rhagor o fanylion' isod i gael rhagor o wybodaeth gan <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/>.</translation>
 <translation id="5037676449506322593">Dewis pob un</translation>
 <translation id="5038621320029329200">Tystysgrifau Dibynadwy</translation>
@@ -5451,7 +5451,7 @@ Defnyddiwch Ctrl + Alt + Lleihau disgleirdeb i bellhau.</translation>
 <translation id="5119173345047096771">Mozilla Firefox</translation>
 <translation id="5120886753782992638">Cliciwch yma i fynd i <ph name="APPROVED_URL"/></translation>
 <translation id="5121130586824819730">Mae eich disg caled yn llawn.  Cadwch i leoliad arall neu gwnewch fwy o le ar y disg caled.</translation>
-<translation id="2995025030822668865">Brave Search yn y panel ochr</translation>
+<translation id="2995025030822668865">Crux Search yn y panel ochr</translation>
 <translation id="5123433949759960244">Pêl-fasged</translation>
 <translation id="5125714798187802869">Gweithredu</translation>
 <translation id="5125751979347152379">URL annilys.</translation>
@@ -5466,11 +5466,11 @@ Defnyddiwch Ctrl + Alt + Lleihau disgleirdeb i bellhau.</translation>
 <translation id="5130080518784460891">Eten</translation>
 <translation id="5130675701626084557">Ni ellid lawrlwytho'r proffil. Rhowch gynnig arall arni'n nes ymlaen neu cysylltwch â'r cludwr i gael help.</translation>
 <translation id="5131591206283983824">Tapio i lusgo pad cyffwrdd</translation>
-<translation id="112893101983775894">Cyrchir eich cynnwys Google Drive dim ond i ddarparu'r nodwedd chwilio ffeiliau hon. Nid yw'n cael ei ddefnyddio i wella Brave Search. Ni fydd Brave yn cyrchu cynnwys eich Google Drive oni bai eich bod yn uwchlwytho ffeil yn benodol.</translation>
+<translation id="112893101983775894">Cyrchir eich cynnwys Google Drive dim ond i ddarparu'r nodwedd chwilio ffeiliau hon. Nid yw'n cael ei ddefnyddio i wella Crux Search. Ni fydd Crux yn cyrchu cynnwys eich Google Drive oni bai eich bod yn uwchlwytho ffeil yn benodol.</translation>
 <translation id="5133035646508467110">Os ydych yn rhannu'r ddyfais hon ag eraill, gallwch ddefnyddio'ch ôl bys i gadarnhau mai chi sydd yno pryd bynnag y byddwch yn defnyddio cyfrinair sydd wedi'i gadw</translation>
 <translation id="5135533361271311778">Methu â chreu eitem nod tudalen.</translation>
 <translation id="513555878193063507">Ychwanegu APN newydd</translation>
-<translation id="3013375958255760305">Chwilio'r llun hwn gyda Brave</translation>
+<translation id="3013375958255760305">Chwilio'r llun hwn gyda Crux</translation>
 <translation id="5136343472380336530">Gwnewch yn siŵr bod y ddwy ddyfais wedi'u datgloi, yn agos at ei gilydd, a bod Bluetooth wedi'i droi ymlaen. <ph name="LINK_BEGIN"/>Dysgu rhagor<ph name="LINK_END"/></translation>
 <translation id="5136529877787728692">F7</translation>
 <translation id="5138227688689900538">Dangos llai</translation>
@@ -5686,7 +5686,7 @@ Defnyddiwch Ctrl + Alt + Lleihau disgleirdeb i bellhau.</translation>
 <translation id="5298315677001348398">Ydych chi am barhau a chaniatáu i'r feddalwedd hon wneud newidiadau i'ch dyfais?</translation>
 <translation id="5299109548848736476">Do Not Track</translation>
 <translation id="5299558715747014286">Gweld a rheoli eich grwpiau tab</translation>
-<translation id="5300667117276823109">Ni fydd eich sgyrsiau gyda Gemini na'ch <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>data Brave Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> yn cael eu hadolygu na'u defnyddio i wella modelau AI cynhyrchiol. Mae Gemini yn AI a gall wneud camgymeriadau.</translation>
+<translation id="5300667117276823109">Ni fydd eich sgyrsiau gyda Gemini na'ch <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>data Crux Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> yn cael eu hadolygu na'u defnyddio i wella modelau AI cynhyrchiol. Mae Gemini yn AI a gall wneud camgymeriadau.</translation>
 <translation id="5301398529256275325">Rhowch gynnig ar ofyn pethau fel “crynhowch y dudalen hon” neu eich cwestiwn eich hun.</translation>
 <translation id="5301954838959518834">Iawn</translation>
 <translation id="5302032366299160685">Arhoswch i'r ffeil agor cyn rhoi cynnig arall arni</translation>
@@ -5896,7 +5896,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="5470741195701938302">Rhifau</translation>
 <translation id="5471768120198416576">Shw'mae! Fi yw eich llais testun i leferydd.</translation>
 <translation id="5472627187093107397">Cadw cyfrineiriau ar gyfer y wefan hon</translation>
-<translation id="7253003527666031200">Gallwch ddod o hyd i ragor o offer hygyrchedd yn Brave Web Store</translation>
+<translation id="7253003527666031200">Gallwch ddod o hyd i ragor o offer hygyrchedd yn Crux Web Store</translation>
 <translation id="5473075389972733037">IBM</translation>
 <translation id="5473156705047072749">{NUM_CHARACTERS,plural, =1{Rhaid i'r PIN fod o leiaf un nod}zero{Rhaid i'r PIN fod o leiaf # nod}two{Rhaid i'r PIN fod o leiaf # nod}few{Rhaid i'r PIN fod o leiaf # nod}many{Rhaid i'r PIN fod o leiaf # nod}other{Rhaid i'r PIN fod o leiaf # nod}}</translation>
 <translation id="5475744834448251260">PIN neu olion bysedd</translation>
@@ -5947,7 +5947,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="5501809658163361512">{COUNT,plural, =1{Wedi methu â chael <ph name="ATTACHMENTS"/> gan <ph name="DEVICE_NAME"/>}zero{Wedi methu â chael <ph name="ATTACHMENTS"/> gan <ph name="DEVICE_NAME"/>}two{Wedi methu â chael <ph name="ATTACHMENTS"/> gan <ph name="DEVICE_NAME"/>}few{Wedi methu â chael <ph name="ATTACHMENTS"/> gan <ph name="DEVICE_NAME"/>}many{Wedi methu â chael <ph name="ATTACHMENTS"/> gan <ph name="DEVICE_NAME"/>}other{Wedi methu â chael <ph name="ATTACHMENTS"/> gan <ph name="DEVICE_NAME"/>}}</translation>
 <translation id="5501979953419946416">Ysgrifennu rhywbeth newydd</translation>
 <translation id="5502500733115278303">Mewnforiwyd O Firefox</translation>
-<translation id="8276179085852351028">Chwilio'r Llun Hwn gyda Brave</translation>
+<translation id="8276179085852351028">Chwilio'r Llun Hwn gyda Crux</translation>
 <translation id="5503910407200952415">{NUM_PROFILES,plural, =1{&amp;Cau'r proffil hwn}zero{&amp;Cau'r proffil hwn (# ffenestr)}two{&amp;Cau'r proffil hwn (# ffenestr)}few{&amp;Cau'r proffil hwn (# ffenestr)}many{&amp;Cau'r proffil hwn (# ffenestr)}other{&amp;Cau'r proffil hwn (# ffenestr)}}</translation>
 <translation id="5503982651688210506">Parhau i ganiatáu i <ph name="HOST"/> ddefnyddio a symud eich camera a defnyddio'ch meicroffon</translation>
 <translation id="5505307013568720083">Dim inc ar ôl</translation>
@@ -6114,7 +6114,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="5638170200695981015">Dewiswch "Agor yn y golygydd sylfaenol" er mwyn defnyddio dewisiadau gweld a golygu cyfyngedig.</translation>
 <translation id="5638202526629811571">Dangoswch y sgrîn hon i'ch rhiant neu warcheidwad fel y gallant ddweud a yw'n iawn i chi ychwanegu'r estyniad hwn</translation>
 <translation id="563821631542362636">Caniatáu gwefan i gadw data</translation>
-<translation id="38046578254905003">Dewch o hyd i estyniadau a themâu yn <ph name="BEGIN_LINK"/>Brave Web Store<ph name="END_LINK"/></translation>
+<translation id="38046578254905003">Dewch o hyd i estyniadau a themâu yn <ph name="BEGIN_LINK"/>Crux Web Store<ph name="END_LINK"/></translation>
 <translation id="5639549361331209298">Ail-lwythwch y dudalen hon, daliwch i weld rhagor o ddewisiadau</translation>
 <translation id="5640133431808313291">Rheoli allweddi diogelwch</translation>
 <translation id="5641715878999557094">Mae "<ph name="EXTENSION_NAME"/>" wedi newid pa dudalen sy'n cael ei dangos pan fyddwch yn clicio ar y botwm Hafan.</translation>
@@ -6123,7 +6123,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="5645369002069651355">Wrthi'n dilysu e-bost</translation>
 <translation id="5646376287012673985">Lleoliad</translation>
 <translation id="5646558797914161501">Dyn busnes</translation>
-<translation id="3783963471691739258">Chwilio Brave am “<ph name="SEARCH_TERMS"/>”</translation>
+<translation id="3783963471691739258">Chwilio Crux am “<ph name="SEARCH_TERMS"/>”</translation>
 <translation id="5647989922796038257">Rhannu' holl allbynnau sain hefyd</translation>
 <translation id="5648021990716966815">Cysylltydd meic</translation>
 <translation id="5648166631817621825">Saith diwrnod diwethaf</translation>
@@ -6133,7 +6133,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="565461030474814383">Cadw yn y Cyfrif?</translation>
 <translation id="5654751240928365405">Cafodd yr estyniad hwn ei ddiffodd oherwydd nid yw'n cael ei gefnogi mwyach</translation>
 <translation id="5655823808357523308">Addasu sut mae lliwiau'n arddangos ar eich sgrîn</translation>
-<translation id="4196805003686694274">Anfon adborth at Brave</translation>
+<translation id="4196805003686694274">Anfon adborth at Crux</translation>
 <translation id="5656944594833183876">Cael help gyda'ch tasgau</translation>
 <translation id="5659593005791499971">E-bost</translation>
 <translation id="5663459693447872156">Newid yn awtomatig i hanner lled</translation>
@@ -6202,7 +6202,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="5724723163580775373">Ffocws mawr</translation>
 <translation id="5725112283692663422">Anfon adborth ar gyfer Creu thema gydag AI</translation>
 <translation id="5727728807527375859">Gall estyniadau, apiau a themâu niweidio'ch cyfrifiadur. Ydych chi'n siŵr eich bod am barhau?</translation>
-<translation id="5538728979139612034">Mae tabiau'n cael eu rhannu i gael atebion mwy perthnasol. Mae Brave yn defnyddio cynnwys ac URL eich tab agored pan fyddwch yn dechrau sgwrs newydd. Gallwch newid y gosodiad hwn unrhyw bryd.</translation>
+<translation id="5538728979139612034">Mae tabiau'n cael eu rhannu i gael atebion mwy perthnasol. Mae Crux yn defnyddio cynnwys ac URL eich tab agored pan fyddwch yn dechrau sgwrs newydd. Gallwch newid y gosodiad hwn unrhyw bryd.</translation>
 <translation id="2107224060567800228">Gwasanaethau Crux cysylltiedig</translation>
 <translation id="5729712731028706266">&amp;Gwedd</translation>
 <translation id="5731247495086897348">Gl&amp;udo a Mynd</translation>
@@ -6238,7 +6238,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="5758631781033351321">Byddwch yn gweld eich rhestr ddarllen yma</translation>
 <translation id="5759397201362801675">Dewis hwyl</translation>
 <translation id="5759728514498647443">Gall <ph name="APP_NAME"/> ddarllen dogfennau rydych yn eu hanfon i'w hargraffu drwy <ph name="APP_NAME"/>.</translation>
-<translation id="479627652412010603">Dileu data pori hefyd (<ph name="URL"/>) a all eich allgofnodi o Brave.com. <ph name="LEARN_MORE"/></translation>
+<translation id="1078284875970359597">Dileu data pori hefyd (<ph name="URL"/>) a all eich allgofnodi o Crux.com. <ph name="LEARN_MORE"/></translation>
 <translation id="576283132499202180">I aros yn fwy diogel ar-lein gyda dewisiadau dy riant, mewngofnoda i dy broffil dy hun fel <ph name="USER_EMAIL"/></translation>
 <translation id="5763175484528521679">Gwall Diweddaru</translation>
 <translation id="5763751966069581670">Ni chanfuwyd unrhyw ddyfeisiau USB</translation>
@@ -6258,7 +6258,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="5776450228446082914">Y rhestr o wefannau sy'n gallu agor yn y naill borwr neu'r llall.</translation>
 <translation id="5776571780337000608">Gallwch agor a golygu ffeiliau a gefnogir gyda'r ap hwn o'ch porwr ffeiliau neu apiau eraill. I reoli pa ffeiliau sy'n agor ap hwn yn ddiofyn, <ph name="BEGIN_LINK"/>dysgwch sut i osod apiau diofyn ar eich dyfais<ph name="END_LINK"/>.</translation>
 <translation id="4846204067081059585">Agor Crux</translation>
-<translation id="5778491106820461378">Gallwch reoli Cyfrifon Brave sydd wedi'u mewngofnodi yn y <ph name="LINK_BEGIN"/>Gosodiadau<ph name="LINK_END"/>. Mae'n bosib y bydd caniatadau rydych wedi'u rhoi i wefannau ac apiau yn berthnasol i bob cyfrif. Os nad ydych am i wefannau ac apiau gael mynediad at eich gwybodaeth cyfrif, gallwch fewngofnodi i'ch <ph name="DEVICE_TYPE"/> fel gwestai.</translation>
+<translation id="5778491106820461378">Gallwch reoli Cyfrifon Crux sydd wedi'u mewngofnodi yn y <ph name="LINK_BEGIN"/>Gosodiadau<ph name="LINK_END"/>. Mae'n bosib y bydd caniatadau rydych wedi'u rhoi i wefannau ac apiau yn berthnasol i bob cyfrif. Os nad ydych am i wefannau ac apiau gael mynediad at eich gwybodaeth cyfrif, gallwch fewngofnodi i'ch <ph name="DEVICE_TYPE"/> fel gwestai.</translation>
 <translation id="5780011244986845107">Mae'r ffolder y gwnaethoch ei dewis yn cynnwys ffeiliau sensitif. Ydych chi'n siŵr eich bod am ganiatáu mynediad darllen parhaol i "<ph name="APP_NAME"/>" at y ffolder hon?</translation>
 <translation id="5780973441651030252">Blaenoriaeth prosesau</translation>
 <translation id="5781120434102258025">Symud eich data cyfrif ysgol i'ch cyfrif personol</translation>
@@ -6438,7 +6438,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="5906974869830879618">Rhowch PIN</translation>
 <translation id="5908474332780919512">Dechrau'r Ap Pan Fyddwch yn Mewngofnodi</translation>
 <translation id="5910363049092958439">Ca&amp;dw Llun Fel...</translation>
-<translation id="2862917592194634846">Brave Translate</translation>
+<translation id="3401744624913381325">Crux Translate</translation>
 <translation id="5911497236110691522">I newid i'r dull mewnbynnu nesaf, pwyswch <ph name="KEY_CODES"/></translation>
 <translation id="5911545422157959623">Nid yw nodau tudalen ar gael mewn ffurf gwestai</translation>
 <translation id="5914016309240354769">Natur</translation>
@@ -6465,7 +6465,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="7074309040324179036">Agor dolen mewn ffenestr Anhy&amp;sbys</translation>
 <translation id="5932224571077948991">Mae'r wefan yn dangos hysbysebion ymwthiol neu gamarweiniol</translation>
 <translation id="59324397759951282">Dyfais USB o <ph name="MANUFACTURER_NAME"/></translation>
-<translation id="4206852577678288113">Trowch y modd datblygwr ymlaen i ddefnyddio'r estyniad hwn, ond dim ond os ydych chi'n ymddiried yn yr estyniad. Mae'n bosib ei fod yn cynnwys nodweddion arbrofol ac nid yw wedi'i adolygu gan Brave Web Store.</translation>
+<translation id="4206852577678288113">Trowch y modd datblygwr ymlaen i ddefnyddio'r estyniad hwn, ond dim ond os ydych chi'n ymddiried yn yr estyniad. Mae'n bosib ei fod yn cynnwys nodweddion arbrofol ac nid yw wedi'i adolygu gan Crux Web Store.</translation>
 <translation id="5932881020239635062">Cyfresol</translation>
 <translation id="5933522550144185133">Mae <ph name="APP_NAME"/> yn defnyddio'ch camera a'ch meicroffon</translation>
 <translation id="5935158534896975820">Wrthi'n paratoi cais llofnodi tystysgrif (yn aros am y gweinydd)</translation>
@@ -6478,7 +6478,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="594048410531370124">Bysell heb ei chydnabod. Pwyswch unrhyw fysell i <ph name="RESPONSE"/>.</translation>
 <translation id="5940614040566393493">Cael cyngor</translation>
 <translation id="5941711191222866238">Lleihau</translation>
-<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{Mae 1 cyfrinair wedi'i gadw i'r ddyfais hon yn unig. Er mwyn ei defnyddio ar eich dyfeisiau eraill, cadwch hi yn eich Cyfrif Brave.}zero{Mae {PASSWORD_COUNT} cyfrinair yn cael eu cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Brave.}two{Mae {PASSWORD_COUNT} gyfrinair yn cael eu cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Brave.}few{Mae {PASSWORD_COUNT} chyfrinair yn cael eu cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Brave.}many{Mae {PASSWORD_COUNT} chyfrinair yn cael eu cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Brave.}other{Mae {PASSWORD_COUNT} cyfrinair yn cael eu cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Brave.}}</translation>
+<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{Mae 1 cyfrinair wedi'i gadw i'r ddyfais hon yn unig. Er mwyn ei defnyddio ar eich dyfeisiau eraill, cadwch hi yn eich Cyfrif Crux.}zero{Mae {PASSWORD_COUNT} cyfrinair yn cael eu cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Crux.}two{Mae {PASSWORD_COUNT} gyfrinair yn cael eu cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Crux.}few{Mae {PASSWORD_COUNT} chyfrinair yn cael eu cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Crux.}many{Mae {PASSWORD_COUNT} chyfrinair yn cael eu cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Crux.}other{Mae {PASSWORD_COUNT} cyfrinair yn cael eu cadw i'r ddyfais hon yn unig. Er mwyn eu defnyddio ar eich dyfeisiau eraill, cadwch nhw yn eich Cyfrif Crux.}}</translation>
 <translation id="594221546068848596">Chwilio tudalen gyda <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
 <translation id="5942779427914696408">Gwelededd dyfais</translation>
 <translation id="5943127421590245687">Roedd eich dilysiad yn llwyddiannus. I ddatgloi ac adfer eich data lleol, rhowch eich hen gyfrinair <ph name="DEVICE_TYPE"/>.</translation>
@@ -6550,7 +6550,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="5987624353990540124">{COUNT,plural, =1{Ni fydd eich ffenestr Ynysig yn agor ar ôl i chi ail-lansio}zero{Ni fydd eich {COUNT} ffenestr Ynysig yn ailagor ar ôl i chi ail-lansio}two{Ni fydd eich {COUNT} ffenestr Ynysig yn ailagor ar ôl i chi ail-lansio}few{Ni fydd eich {COUNT} ffenestr Ynysig yn ailagor ar ôl i chi ail-lansio}many{Ni fydd eich {COUNT} ffenestr Ynysig yn ailagor ar ôl i chi ail-lansio}other{Ni fydd eich {COUNT} ffenestr Ynysig yn ailagor ar ôl i chi ail-lansio}}</translation>
 <translation id="598810097218913399">Tynnu'r aseiniad</translation>
 <translation id="5988563937187882754">Edrychwch i'r dde</translation>
-<translation id="1269111638239876694">Wrth i chi bori gwefannau, mae cynnwys eu tudalen yn cael ei amgryptio a'i gadw i'ch dyfais. Gall hyn effeithio ar berfformiad Brave</translation>
+<translation id="1269111638239876694">Wrth i chi bori gwefannau, mae cynnwys eu tudalen yn cael ei amgryptio a'i gadw i'ch dyfais. Gall hyn effeithio ar berfformiad Crux</translation>
 <translation id="5990266201903445068">Wi-Fi yn unig</translation>
 <translation id="5990386583461751448">Cyfieithwyd</translation>
 <translation id="5991039386730545918">Defnyddir eich thema lliw tudalen dewisol dim ond tra bod cyferbyniad uchel y system ymlaen</translation>
@@ -6575,7 +6575,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="6007053304250788613">Dim ond un sgrîn y gellir ei heithrio yn y modd drych</translation>
 <translation id="6007240208646052708">Nid yw chwilio a llais yn eich iaith ar gael.</translation>
 <translation id="6007858579659393165">Mae gan dabiau wedd dryloyw newydd</translation>
-<translation id="2626511583221319874">Pan fydd ymlaen, bydd Brave Translate yn cynnig cyfieithu gwefannau i'ch dewis iaith. Gall hefyd gyfieithu gwefannau yn awtomatig.</translation>
+<translation id="228427071357084599">Pan fydd ymlaen, bydd Crux Translate yn cynnig cyfieithu gwefannau i'ch dewis iaith. Gall hefyd gyfieithu gwefannau yn awtomatig.</translation>
 <translation id="6011193465932186973">Ôl bys</translation>
 <translation id="6011308810877101166">Gwella awgrymiadau chwilio</translation>
 <translation id="6011908034087870826">Wrthi'n anfon dolen at <ph name="DEVICE_NAME"/></translation>
@@ -6617,7 +6617,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="6052488962264772833">Teipiwch y cod mynediad i ddechrau castio</translation>
 <translation id="6052557981901634648">Gwneud cynllun</translation>
 <translation id="6052976518993719690">Awdurdod Ardystio SSL</translation>
-<translation id="5270972322901415631">Chwilio'r Dudalen Hon gyda Brave...</translation>
+<translation id="5270972322901415631">Chwilio'r Dudalen Hon gyda Crux...</translation>
 <translation id="6054284857788651331">Grŵp Tabiau a Gaewyd yn Ddiweddar</translation>
 <translation id="6054819000749443354">Agor y Gosodiadau System</translation>
 <translation id="6054961935262556546">Newid gwelededd</translation>
@@ -6695,7 +6695,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="6110794992500777605">Fy llwybrau byr a gwefannau</translation>
 <translation id="611080676871930948">Anfon adborth am y modd darllen</translation>
 <translation id="6111718295497931251">Tynnu mynediad Google Drive</translation>
-<translation id="934027498329250030">Gofyn i Brave am “<ph name="SEARCH_TERMS"/>”</translation>
+<translation id="934027498329250030">Gofyn i Crux am “<ph name="SEARCH_TERMS"/>”</translation>
 <translation id="6112727384379533756">Ychwanegu tocyn</translation>
 <translation id="7676995779436500297">Gosod eich peiriant chwilio diofyn ar gyfer porwr Crux a Lansiwr <ph name="DEVICE_TYPE"/></translation>
 <translation id="6113832060210023016">launcher + clicio</translation>
@@ -6863,7 +6863,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="6239558157302047471">Ail-lwytho &amp;ffrâm</translation>
 <translation id="6240637845286751292">Caniatawyd. Trowch <ph name="LINK_BEGIN"/>fynediad lleoliad system<ph name="LINK_END"/> ymlaen.</translation>
 <translation id="6240821072888636753">Gofyn pob tro</translation>
-<translation id="4174528239215311406">I ddefnyddio Rheolwr Cyfrineiriau Brave gyda'ch system weithredu, ail-lansiwch Brave a chaniatáu mynediad at reolwr cyfrineiriau eich cyfrifiadur. Bydd eich tabiau yn ailagor ar ôl ail-lansio.</translation>
+<translation id="4174528239215311406">I ddefnyddio Rheolwr Cyfrineiriau Crux gyda'ch system weithredu, ail-lansiwch Crux a chaniatáu mynediad at reolwr cyfrineiriau eich cyfrifiadur. Bydd eich tabiau yn ailagor ar ôl ail-lansio.</translation>
 <translation id="6241530762627360640">Cael mynediad at wybodaeth am ddyfeisiau Bluetooth sydd wedi'u paru â'ch system a darganfod dyfeisiau Bluetooth gerllaw.</translation>
 <translation id="6241844896329831164">Nid oes angen mynediad</translation>
 <translation id="6242589501614145408">Ailosod eich allwedd ddiogelwch</translation>
@@ -6872,7 +6872,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="6243774244933267674">Nid yw'r gweinydd ar gael</translation>
 <translation id="6244245036423700521">Mewnforio Ffeil ONC</translation>
 <translation id="6244558433635108262">{COUNT,plural, =1{Ni fydd eich ffenestr Ynysig yn ailagor.}zero{Ni fydd eich # ffenestr Ynysig yn ailagor.}two{Ni fydd eich # ffenestr Ynysig yn ailagor.}few{Ni fydd eich # ffenestr Ynysig yn ailagor.}many{Ni fydd eich # ffenestr Ynysig yn ailagor.}other{Ni fydd eich # ffenestr Ynysig yn ailagor.}}</translation>
-<translation id="5455369595872837596">Gallwch gael mynediad ato ar Rheolwr Cyfrineiriau Brave</translation>
+<translation id="5455369595872837596">Gallwch gael mynediad ato ar Rheolwr Cyfrineiriau Crux</translation>
 <translation id="2608597470221789302">Rheolwr Cyfrineiriau Crux</translation>
 <translation id="6247620186971210352">Ni chanfuwyd unrhyw apiau</translation>
 <translation id="6247708409970142803"><ph name="PERCENTAGE"/>%</translation>
@@ -6899,7 +6899,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="6264485186158353794">Yn ôl i dudalen ddiogel</translation>
 <translation id="6264636978858465832">Mae angen mwy o fynediad ar Reolwr Cyfrineiriau</translation>
 <translation id="626495329434552273">Caniateir i chi ddiystyru eich mewnbwn bysellfwrdd</translation>
-<translation id="4597203564165191879">Tra byddwch wedi mewngofnodi, gallwch ddefnyddio'r nodau tudalen, yr estyniadau, a rhagor sydd wedi'u cadw yn eich Cyfrif Brave ar eich holl ddyfeisiau</translation>
+<translation id="4597203564165191879">Tra byddwch wedi mewngofnodi, gallwch ddefnyddio'r nodau tudalen, yr estyniadau, a rhagor sydd wedi'u cadw yn eich Cyfrif Crux ar eich holl ddyfeisiau</translation>
 <translation id="6265159465845424232">Gofynnwch cyn copïo neu symud ffeiliau Microsoft i Microsoft OneDrive</translation>
 <translation id="6265687851677020761">Tynnu'r porth</translation>
 <translation id="6266532094411434237">Wrthi'n cysylltu â <ph name="DEVICE"/></translation>
@@ -7032,7 +7032,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="6372413553057593904">Tab anweithredol yn "<ph name="WINDOW_TITLE"/>"</translation>
 <translation id="6374077068638737855">Iceweasel</translation>
 <translation id="6374469231428023295">Rhoi cynnig arall arni</translation>
-<translation id="3816315808514424202">Ni fydd hen fersiynau o Apiau Brave yn agor ar ddyfeisiau Linux ar ôl Rhagfyr 2022. Cysylltwch â'ch gweinyddwr i ddiweddaru i fersiwn newydd neu dynnu'r ap hwn.</translation>
+<translation id="3816315808514424202">Ni fydd hen fersiynau o Apiau Crux yn agor ar ddyfeisiau Linux ar ôl Rhagfyr 2022. Cysylltwch â'ch gweinyddwr i ddiweddaru i fersiwn newydd neu dynnu'r ap hwn.</translation>
 <translation id="6377268785556383139">1 canlyniad ar gyfer <ph name="SEARCH_TEXT"/></translation>
 <translation id="6378392501584240055">Agor yn rhwydweithiau Wi-Fi</translation>
 <translation id="6379228010899751161">Cadarnhewch mai chi sydd yno i wneud yn siŵr y gallwch bob amser ddefnyddio'r cyfrineiriau yn eich cyfrif, <ph name="ACCOUNT_EMAIL"/></translation>
@@ -7076,7 +7076,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="6410257289063177456">Ffeiliau llun</translation>
 <translation id="6410328738210026208">Newid sianel a defnyddio Powerwash</translation>
 <translation id="6410390304316730527">Mae Pori'n Ddiogel yn eich amddiffyn rhag ymosodwyr a allai eich twyllo i wneud rhywbeth peryglus fel gosod meddalwedd maleisus neu ddatgelu gwybodaeth bersonol fel cyfrineiriau, rhifau ffôn neu gardiau credyd. Os byddwch yn ei ddiffodd, byddwch yn ofalus wrth bori gwefannau anghyfarwydd neu annibynadwy.</translation>
-<translation id="6953547846348320454">Tra byddwch wedi mewngofnodi, gallwch ddefnyddio'r themau, y gosodiadau, a rhagor sydd wedi'u cadw yn eich Cyfrif Brave ar eich holl ddyfeisiau</translation>
+<translation id="6953547846348320454">Tra byddwch wedi mewngofnodi, gallwch ddefnyddio'r themau, y gosodiadau, a rhagor sydd wedi'u cadw yn eich Cyfrif Crux ar eich holl ddyfeisiau</translation>
 <translation id="6411135999030237579">Pwyswch a daliwch i ailadrodd y fysell yn awtomatig</translation>
 <translation id="6415757856498750027">Teipiwch "w" i gael "u"</translation>
 <translation id="6415900369006735853">Cysylltu â'r rhyngrwyd drwy'ch ffôn</translation>
@@ -7197,7 +7197,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="6508261954199872201">Ap: <ph name="APP_NAME"/></translation>
 <translation id="6511827214781912955">Ystyriwch ddileu <ph name="FILENAME"/>, fel na all eraill sy'n defnyddio'r ddyfais hon weld eich cyfrineiriau</translation>
 <translation id="6512759338201777379">Llun wedi'i gynhyrchu <ph name="INDEX"/> o <ph name="SUBJECT"/>, gyda hwyl <ph name="MOOD"/>.</translation>
-<translation id="6513247462497316522">Bydd Brave yn defnyddio data symudol os nad ydych wedi'ch cysylltu â rhwydwaith arall.</translation>
+<translation id="6513247462497316522">Bydd Crux yn defnyddio data symudol os nad ydych wedi'ch cysylltu â rhwydwaith arall.</translation>
 <translation id="6514010653036109809">Dyfais sydd ar gael:</translation>
 <translation id="6516990372629061585">Gweld tystysgrifau a fewnforiwyd o Linux</translation>
 <translation id="6517382055541687102">Newidiodd y ddyfais a ddewiswyd i <ph name="DEVICE_NAME"/></translation>
@@ -7225,7 +7225,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="6532101170117367231">Cadw yn Google Drive</translation>
 <translation id="6532106788206463496">Cadw'r newidiadau</translation>
 <translation id="6532663472409656417">Wedi Cofrestru mewn Menter</translation>
-<translation id="2326703104633309781">Defnyddio Brave Translate</translation>
+<translation id="8098455589568010142">Defnyddio Crux Translate</translation>
 <translation id="65334502113648172">Pwyswch y bysellau saeth i grebachu neu ehangu'r ardal arddangos. Er mwyn symud yr ardal arddangos o gwmpas, pwyswch shifft a +, yna defnyddiwch y bysellau saeth.</translation>
 <translation id="6534018044332449019">Nid oes unrhyw apiau wedi'u gosod.</translation>
 <translation id="6535331821390304775">Caniatáu i <ph name="ORIGIN"/> agor dolenni o'r math hwn yn yr ap cysylltiedig bob amser</translation>
@@ -7244,7 +7244,7 @@ Gallwch aseinio sawl switsh i'r weithred hon.</translation>
 <translation id="6547354035488017500">Crëwch o leiaf 512 MB o le ar y disg neu bydd y ddyfais yn dod yn anymatebol. I wneud le stori, dilëwch ffeiliau o storfa'r ddyfais.</translation>
 <translation id="6548240707386871455">Llwybr byr awtolenwi gwell</translation>
 <translation id="654871471440386944">Troi pori caret ymlaen?</translation>
-<translation id="2892841437207418944">Agor panel ochr Brave Search</translation>
+<translation id="2892841437207418944">Agor panel ochr Crux Search</translation>
 <translation id="6549038875972762904">Ailwneud gosod</translation>
 <translation id="6550675742724504774">Dewisiadau</translation>
 <translation id="6550790536557204077"><ph name="BEGIN_LINK"/>Rheolir eich proffil<ph name="END_LINK"/> gan <ph name="MANAGER"/></translation>
@@ -7351,7 +7351,7 @@ Mae gennych # cyfrinair arall sydd wedi'u darganfod. Mae Rheolwr Cyfrineiriau Cr
 <translation id="6613267708691765962">Sganio am ddrwgwedd...</translation>
 <translation id="6614219106064338118">Dechrau sgwrs</translation>
 <translation id="6615455863669487791">Dangos i fi</translation>
-<translation id="5146630705831894319">Cynnig Brave Translate ar gyfer gwefannau a ffeiliau PDF mewn ieithoedd eraill</translation>
+<translation id="3900309297645615926">Cynnig Crux Translate ar gyfer gwefannau a ffeiliau PDF mewn ieithoedd eraill</translation>
 <translation id="6618013221808317456">Peidiwch â chaniatáu i wefannau ddefnyddio optimeiddio JavaScript</translation>
 <translation id="6618154741503063152">Methu ag uwchlwytho. Ni chaniateir atodiadau.</translation>
 <translation id="6619058681307408113">Line Printer Daemon (LPD)</translation>
@@ -7446,7 +7446,7 @@ Mae gennych # cyfrinair arall sydd wedi'u darganfod. Mae Rheolwr Cyfrineiriau Cr
 <translation id="6686665106869989887">Mae tab wedi'i symud i'r dde</translation>
 <translation id="6686676261102452995">Agorwyd gennych heddiw</translation>
 <translation id="6686817083349815241">Cadw eich cyfrinair</translation>
-<translation id="8244419959467378067">Newid PIN Rheolwr Cyfrineiriau Brave</translation>
+<translation id="8244419959467378067">Newid PIN Rheolwr Cyfrineiriau Crux</translation>
 <translation id="6687079240787935001">Cuddio <ph name="MODULE_TITLE"/></translation>
 <translation id="6689092196793298127">Trefnydd</translation>
 <translation id="6689948774466767379">Bysellau'r Llygoden</translation>
@@ -7472,7 +7472,7 @@ Mae gennych # cyfrinair arall sydd wedi'u darganfod. Mae Rheolwr Cyfrineiriau Cr
 <translation id="6707389671160270963">Tystysgrif Cleient SSL</translation>
 <translation id="6707671917294473995">Ni chaniateir i wefannau ddefnyddio'ch camera</translation>
 <translation id="6709002550153567782">{NUM_PAGES,plural, =0{<ph name="PAGE_TITLE"/>}=1{<ph name="PAGE_TITLE"/> ac 1 Tab Arall}two{<ph name="PAGE_TITLE"/> a # Dab Arall}few{<ph name="PAGE_TITLE"/> a # Thab Arall}many{<ph name="PAGE_TITLE"/> a # Thab Arall}other{<ph name="PAGE_TITLE"/> a # Tab Arall}}</translation>
-<translation id="8994139474789535427">Gosodiadau gwasanaethau Brave</translation>
+<translation id="8994139474789535427">Gosodiadau gwasanaethau Crux</translation>
 <translation id="6710213216561001401">Blaenorol</translation>
 <translation id="6710394144992407503">Gwiriwch am wallau sillafu pan fyddwch yn teipio testun ar dudalennau gwe</translation>
 <translation id="6711236403841768371">Cyn <ph name="END_DATE"/></translation>
@@ -7560,7 +7560,7 @@ Mae gennych # cyfrinair arall sydd wedi'u darganfod. Mae Rheolwr Cyfrineiriau Cr
 <translation id="6777817260680419853">Mae ailgyfeirio wedi'i rwystro</translation>
 <translation id="6777845730143344223">Dysgu rhagor am danysgrifiadau Passpoint</translation>
 <translation id="6779092717724412415">I amlygu rhywbeth fel hyn, dewiswch unrhyw destun a de-gliciwch.</translation>
-<translation id="4302311572898487420">Mae angen mynediad at MacOS Keychain ar Reolwr Cyfrineiriau Brave</translation>
+<translation id="4302311572898487420">Mae angen mynediad at MacOS Keychain ar Reolwr Cyfrineiriau Crux</translation>
 <translation id="677965093459947883">Bach iawn</translation>
 <translation id="6781005693196527806">&amp;Rheoli peiriannau chwilio...</translation>
 <translation id="6781284683813954823">Dolen Doodle</translation>
@@ -7638,7 +7638,7 @@ Mae gennych # cyfrinair arall sydd wedi'u darganfod. Mae Rheolwr Cyfrineiriau Cr
 <translation id="6825184156888454064">Trefnu yn ôl enw</translation>
 <translation id="6827121912381363404">Caniatáu i bob estyniad ddarllen a newid <ph name="PERMITTED_SITE"/></translation>
 <translation id="1553548525520681305">Bydd eich apiau a'ch gosodiadau yn cysoni ar draws pob dyfais ChromeOS lle rydych wedi mewngofnodi gyda'ch cyfrif Crux. Ar gyfer dewisiadau cysoni porwr, ewch i <ph name="LINK_BEGIN"/>osodiadau Crux<ph name="LINK_END"/>.</translation>
-<translation id="8295391943105726234">Ni fydd hen fersiynau o Apiau Brave yn agor ar Windows ar ôl Rhagfyr 2022. Cysylltwch â'ch gweinyddwr i ddiweddaru i fersiwn newydd neu dynnu'r ap hwn.</translation>
+<translation id="8295391943105726234">Ni fydd hen fersiynau o Apiau Crux yn agor ar Windows ar ôl Rhagfyr 2022. Cysylltwch â'ch gweinyddwr i ddiweddaru i fersiwn newydd neu dynnu'r ap hwn.</translation>
 <translation id="6828182567531805778">Rhowch eich cyfrinymadrodd i gysoni'ch data</translation>
 <translation id="6828860976882136098">Wedi methu â gosod diweddariadau awtomatig ar gyfer pob defnyddiwr (gwall gweithredu ymlaen llaw: <ph name="ERROR_NUMBER"/>)</translation>
 <translation id="3612701497488177767">Rydych chi'n gweld eich calendr i'ch helpu chi i lywio'n hawdd i'ch digwyddiad nesaf yn Crux Calendar.
@@ -7710,7 +7710,7 @@ Mae gennych # cyfrinair arall sydd wedi'u darganfod. Mae Rheolwr Cyfrineiriau Cr
 <translation id="6871644448911473373">Ymatebydd OCSP: <ph name="LOCATION"/></translation>
 <translation id="6871860225073478239">Ieithoedd...</translation>
 <translation id="6873156759937047811">PIN:</translation>
-<translation id="5189979109199910058">Pan fydd ymlaen, bydd Brave Translate yn cynnig cyfieithu gwefannau a PDFs i'ch dewis iaith. Gall hefyd gyfieithu gwefannau yn awtomatig.</translation>
+<translation id="1461267037776518038">Pan fydd ymlaen, bydd Crux Translate yn cynnig cyfieithu gwefannau a PDFs i'ch dewis iaith. Gall hefyd gyfieithu gwefannau yn awtomatig.</translation>
 <translation id="6873571253135628430">Newid caniatadau gwefan</translation>
 <translation id="6874986444867497677">Nid oedd modd cwblhau'r gosodiad. Rhowch gynnig arall arni neu caewch y ffenestr hon.</translation>
 <translation id="6876155724392614295">Beic</translation>
@@ -7743,7 +7743,7 @@ Mae gennych # cyfrinair arall sydd wedi'u darganfod. Mae Rheolwr Cyfrineiriau Cr
 <translation id="6900654715912436255">Ydych chi'n siŵr eich bod am ddileu'r peiriant chwilio hwn?</translation>
 <translation id="6900883974539674431">Creu grwpiau tabiau sy'n cadw ac yn diweddaru'n awtomatig ar draws eich holl ddyfeisiau</translation>
 <translation id="6901024547292737736"><ph name="ACTUAL_CHAR_COUNT"/>/<ph name="MAX_CHAR_COUNT"/></translation>
-<translation id="726370530125960771">Pan fyddwch yn chwilio hanes pori, bydd eich chwiliadau hanes, cynnwys tudalennau'r gemau gorau, ac allbynnau model a gynhyrchir yn cael eu hanfon at Brave</translation>
+<translation id="726370530125960771">Pan fyddwch yn chwilio hanes pori, bydd eich chwiliadau hanes, cynnwys tudalennau'r gemau gorau, ac allbynnau model a gynhyrchir yn cael eu hanfon at Crux</translation>
 <translation id="6902066522699286937">Llais i ragolwg</translation>
 <translation id="6902336033320348843">Ni chefnogir yr adran: <ph name="ERROR_LINE"/></translation>
 <translation id="7118551257572502094">Bydd eich data yn cael eu cysoni ar draws yr holl borwyr Crux lle rydych wedi troi cysoni ymlaen ar gyfer y cyfrif hwn. Am opsiynau cysoni ChromeOS, ewch i <ph name="LINK_BEGIN"/>Osodiadau ChromeOS<ph name="LINK_END"/>.</translation>
@@ -7812,7 +7812,7 @@ Mae gennych # cyfrinair arall sydd wedi'u darganfod. Mae Rheolwr Cyfrineiriau Cr
 <translation id="695817292005698051">Trothwy canfod ystumiau</translation>
 <translation id="6959882218873172284">Cais POST</translation>
 <translation id="6960133692707095572">Ymweld heb docyn</translation>
-<translation id="8979541182892637256">Methu â lawrlwytho ffeiliau lleferydd <ph name="LANGUAGE"/>. Ceisir lawrlwytho yn nes ymlaen. Anfonir lleferydd at Brave i'w brosesu nes bod y lawrlwythiad wedi'i gwblhau.</translation>
+<translation id="8979541182892637256">Methu â lawrlwytho ffeiliau lleferydd <ph name="LANGUAGE"/>. Ceisir lawrlwytho yn nes ymlaen. Anfonir lleferydd at Crux i'w brosesu nes bod y lawrlwythiad wedi'i gwblhau.</translation>
 <translation id="6961327401577924850">Mae gwefannau fel arfer yn chwilio am ddyfeisiau Bluetooth ar gyfer nodweddion megis gosod neu gysoni golau ynni isel, olrheiniwr iechyd neu ffitrwydd, neu fwlb golau smart</translation>
 <translation id="6963772203726867701">Heb ganfod</translation>
 <translation id="6963872466817251924">Amlygwr cyrchwr testun</translation>
@@ -7917,7 +7917,7 @@ Mae gennych # cyfrinair arall sydd wedi'u darganfod. Mae Rheolwr Cyfrineiriau Cr
 <translation id="7030304022046916278">Yn anfon cyfeiriadau URL i Pori'n Ddiogel i'w gwirio</translation>
 <translation id="7030695672997239647">De-gliciwch ar dab a dewiswch "Ychwanegu'r Tab at Grŵp" a dewiswch "Grŵp newydd"</translation>
 <translation id="7031608529463141342"><ph name="WINDOW_TITLE"/> - Mae'r porth cyfresol wedi'i gysylltu</translation>
-<translation id="7014059615108255384">Cyfrif Brave: <ph name="USER_EMAIL"/></translation>
+<translation id="7014059615108255384">Cyfrif Crux: <ph name="USER_EMAIL"/></translation>
 <translation id="7033616203784997570">Rhaid i'r mewnbwn fod o leiaf 62 nod</translation>
 <translation id="7033731598469029604">Awto-bori</translation>
 <translation id="70356134210715500">Cael eich codau pas</translation>
@@ -7927,7 +7927,7 @@ Mae gennych # cyfrinair arall sydd wedi'u darganfod. Mae Rheolwr Cyfrineiriau Cr
 <translation id="7037509989619051237">Testun i ragolwg</translation>
 <translation id="7037633074390821254">Cyfyngiad DNS neu CIDR</translation>
 <translation id="7038632520572155338">Newid mynediad</translation>
-<translation id="7038710352229712897">Ychwanegu Cyfrif Brave arall ar gyfer <ph name="USER_NAME"/></translation>
+<translation id="7038710352229712897">Ychwanegu Cyfrif Crux arall ar gyfer <ph name="USER_NAME"/></translation>
 <translation id="7039326228527141150">Cael mynediad at ddyfeisiau USB gan <ph name="VENDOR_NAME"/></translation>
 <translation id="7039697949826432881">Methu ag uwchlwytho. Mae'r ffeil yn fwy na'r maint mwyaf a gefnogir o <ph name="MAX_FILE_SIZE"/> MB.</translation>
 <translation id="7039912931802252762">Mewngofnodi Cerdyn Smart Microsoft</translation>
@@ -7982,7 +7982,7 @@ Mae gennych # cyfrinair arall sydd wedi'u darganfod. Mae Rheolwr Cyfrineiriau Cr
 <translation id="5104901478213157523">Gofyn i Crux am y dudalen hon: <ph name="PAGE_TITLE"/></translation>
 <translation id="708550780726587276">(heb ei ffurfweddu)</translation>
 <translation id="7086377898680121060">Disgleirdeb i fyny</translation>
-<translation id="7086672505018440886">Cynhwyswch ffeiliau log Brave yn yr archif.</translation>
+<translation id="7086672505018440886">Cynhwyswch ffeiliau log Crux yn yr archif.</translation>
 <translation id="7088434364990739311">Methu â dechrau gwirio am ddiweddariadau (cod gwall) <ph name="ERROR"/>.</translation>
 <translation id="7088960765736518739">Mynediad Switsh</translation>
 <translation id="7089253021944603172">Tab yn Weithredol Eto</translation>
@@ -8354,7 +8354,7 @@ Mae gennych # cyfrinair arall sydd wedi'u darganfod. Mae Rheolwr Cyfrineiriau Cr
 <translation id="737728204345822099">Mae'n bosib y bydd cofnod o'ch ymweliad â'r wefan hon yn cael ei gadw ar eich allwedd ddiogelwch.</translation>
 <translation id="7377451353532943397">Parhau i rwystro mynediad synhwyrydd</translation>
 <translation id="7377481913241237033">Cysylltu gyda chod</translation>
-<translation id="5840822070878669614">Agor Brave Web Store</translation>
+<translation id="5840822070878669614">Agor Crux Web Store</translation>
 <translation id="7379178796923433598">{NUM_TASKS,plural, =0{<ph name="TASK_ROW"/>}=1{<ph name="TASK_ROW"/>. Tasg arall yn yr un grŵp tasgau: <ph name="OTHER_TASKS"/>}two{<ph name="TASK_ROW"/>. # dasg arall yn yr un grŵp tasgau: <ph name="OTHER_TASKS"/>}few{<ph name="TASK_ROW"/>. # tasg arall yn yr un grŵp tasgau: <ph name="OTHER_TASKS"/>}many{<ph name="TASK_ROW"/>. # thasg arall yn yr un grŵp tasgau: <ph name="OTHER_TASKS"/>}other{<ph name="TASK_ROW"/>. # tasg arall yn yr un grŵp tasgau: <ph name="OTHER_TASKS"/>}}</translation>
 <translation id="7380162005366861509">Bydd <ph name="ORIGIN"/> yn gallu gweld a gwneud ei gopïau ei hun o <ph name="FILENAME"/></translation>
 <translation id="7380272457268061606">Analluogi adfer data lleol?</translation>
@@ -8384,7 +8384,7 @@ Mae gennych # cyfrinair arall sydd wedi'u darganfod. Mae Rheolwr Cyfrineiriau Cr
 <translation id="7395774987022469191">Sgrîn gyfan</translation>
 <translation id="7396017167185131589">Bydd ffolderi sydd wedi'u rhannu'n ymddangos yma</translation>
 <translation id="7396845648024431313">Bydd <ph name="APP_NAME"/> yn lansio cychwyn system ac yn parhau i redeg yn y cefndir hyd yn oed ar ôl i chi gau pob ffenestr <ph name="PRODUCT_NAME"/> arall.</translation>
-<translation id="7398815534290329738">Mae sgyrsiau'n cael eu hadolygu a'u defnyddio i wella AI Brave. Mae Gemini yn AI a gall wneud camgymeriadau. Mae'n bosib na fydd rhywfaint o'r cynnwys yn addas i bawb. Gallwch <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>reoli eich gweithgarwch<ph name="END_LINK_MANAGE_ACTIVITY"/>, gan gynnwys gwybodaeth am eich lleoliad. <ph name="BEGIN_LINK_LEARN_MORE"/>Dysgu rhagor am eich dewisiadau<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="7398815534290329738">Mae sgyrsiau'n cael eu hadolygu a'u defnyddio i wella AI Crux. Mae Gemini yn AI a gall wneud camgymeriadau. Mae'n bosib na fydd rhywfaint o'r cynnwys yn addas i bawb. Gallwch <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>reoli eich gweithgarwch<ph name="END_LINK_MANAGE_ACTIVITY"/>, gan gynnwys gwybodaeth am eich lleoliad. <ph name="BEGIN_LINK_LEARN_MORE"/>Dysgu rhagor am eich dewisiadau<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="7399045143794278225">Addasu'r cysoni</translation>
 <translation id="7399616692258236448">Mae ceisiadau lleoliad yn cael eu rhwystro'n awtomatig ar gyfer pob gwefan ac eithrio'r rhai rydych yn eu caniatáu</translation>
 <translation id="7399802613464275309">Gwiriad Diogelwch</translation>
@@ -8454,12 +8454,12 @@ Mae gennych # cyfrinair arall sydd wedi'u darganfod. Mae Rheolwr Cyfrineiriau Cr
 <translation id="7434969625063495310">Ni ellid ychwanegu gweinydd yr argraffydd. Gwiriwch ffurfweddiad y gweinydd a rhowch gynnig arall arni.</translation>
 <translation id="7435500219604275502">Cymhwyso diweddariad</translation>
 <translation id="7439519621174723623">Ychwanegwch enw dyfais i barhau</translation>
-<translation id="7404610376221341525">Brave Search</translation>
+<translation id="2774602160722289395">Crux Search</translation>
 <translation id="7441736921018636843">I newid y gosodiad hwn, <ph name="BEGIN_LINK"/>ail-osodwch gysoni<ph name="END_LINK"/> i dynnu eich cyfrinymadrodd cysoni</translation>
 <translation id="7441830548568730290">Defnyddwyr eraill</translation>
 <translation id="744341768939279100">Creu proffil newydd</translation>
 <translation id="744366959743242014">Wrthi'n llwytho data, mae'n bosib y bydd hyn yn cymryd hyd at ychydig eiliadau.</translation>
-<translation id="6470635120107893736">Gallwch gael mynediad at eich cyfrineiriau pryd bynnag y byddwch wedi mewngofnodi i'ch Cyfrif Brave</translation>
+<translation id="6470635120107893736">Gallwch gael mynediad at eich cyfrineiriau pryd bynnag y byddwch wedi mewngofnodi i'ch Cyfrif Crux</translation>
 <translation id="7444176988908839653">{COUNT,plural, =0{Bydd cwcis yn cael eu rhwystro eto heddiw}=1{Bydd cwcis yn cael eu rhwystro eto yfory}two{# ddiwrnod nes bydd cwcis yn cael eu rhwystro eto}few{# diwrnod nes bydd cwcis yn cael eu rhwystro eto}many{# diwrnod nes bydd cwcis yn cael eu rhwystro eto}other{# diwrnod nes bydd cwcis yn cael eu rhwystro eto}}</translation>
 <translation id="7448430327655618736">Gosod apiau yn awtomatig</translation>
 <translation id="7448664748118305024">Dileu data y mae gwefannau wedi'u cadw i'ch dyfais pan fyddwch yn cau pob ffenestr</translation>
@@ -8473,7 +8473,7 @@ Mae gennych # cyfrinair arall sydd wedi'u darganfod. Mae Rheolwr Cyfrineiriau Cr
 <translation id="7456774706094330779">Rhaglwytho estynedig</translation>
 <translation id="7456847797759667638">Agor Lleoliad...</translation>
 <translation id="7457831169406914076">{COUNT,plural, =1{dolen}zero{# dolen}two{# ddolen}few{# dolen}many{# dolen}other{# dolen}}</translation>
-<translation id="2053987496358701597">Yn defnyddio'r un gwiriwr sillafu ag a ddefnyddir yn Brave Search. Anfonir testun rydych yn ei deipio yn y porwr at Crux.</translation>
+<translation id="2053987496358701597">Yn defnyddio'r un gwiriwr sillafu ag a ddefnyddir yn Crux Search. Anfonir testun rydych yn ei deipio yn y porwr at Crux.</translation>
 <translation id="7458933488302148148">Gwiriwch eich cyfrineiriau sydd wedi'u cadw i gryfhau eich diogelwch ac i aros yn fwy diogel ar-lein</translation>
 <translation id="7460045493116006516">Thema bresennol rydych wedi'i gosod</translation>
 <translation id="7461924472993315131">Pinio</translation>
@@ -8607,7 +8607,7 @@ Mae gennych # cyfrinair arall sydd wedi'u darganfod. Mae Rheolwr Cyfrineiriau Cr
 <translation id="7563576896417108627">Addasu a rheoli <ph name="APP_NAME"/>. Mae diweddariad ar gael.</translation>
 <translation id="756445078718366910">Agor Ffenestr y Porwr</translation>
 <translation id="7564847347806291057">Dod â'r broses i ben</translation>
-<translation id="756503097602602175">Gallwch reoli Cyfrifon Brave sydd wedi'u mewngofnodi yn y <ph name="LINK_BEGIN"/>Gosodiadau<ph name="LINK_END"/>. Mae'n bosib y bydd caniatadau rydych wedi'u rhoi i wefannau ac apiau yn berthnasol i bob cyfrif. Os nad ydych am i wefannau ac apiau gael mynediad at eich gwybodaeth cyfrif, gallwch fewngofnodi i'ch <ph name="DEVICE_TYPE"/> fel gwestai neu bori'r we mewn <ph name="LINK_2_BEGIN"/>ffenestr Anhysbys<ph name="LINK_2_END"/>.</translation>
+<translation id="756503097602602175">Gallwch reoli Cyfrifon Crux sydd wedi'u mewngofnodi yn y <ph name="LINK_BEGIN"/>Gosodiadau<ph name="LINK_END"/>. Mae'n bosib y bydd caniatadau rydych wedi'u rhoi i wefannau ac apiau yn berthnasol i bob cyfrif. Os nad ydych am i wefannau ac apiau gael mynediad at eich gwybodaeth cyfrif, gallwch fewngofnodi i'ch <ph name="DEVICE_TYPE"/> fel gwestai neu bori'r we mewn <ph name="LINK_2_BEGIN"/>ffenestr Anhysbys<ph name="LINK_2_END"/>.</translation>
 <translation id="7566723889363720618">F12</translation>
 <translation id="7566969018588966785">Creu cyfuniad bysellau</translation>
 <translation id="7567100268516475532">Symud Tab i'r Wedd Hollt</translation>
@@ -8664,7 +8664,7 @@ Mae gennych # cyfrinair arall sydd wedi'u darganfod. Mae Rheolwr Cyfrineiriau Cr
 <translation id="7612497353238585898">Gwefan weithredol</translation>
 <translation id="7612655942094160088">Galluogi nodweddion ffôn cysylltiedig.</translation>
 <translation id="7612989789287281429">Wrthi'n mewngofnodi…</translation>
-<translation id="4524799076012309153">Gosodwch estyniad Brave Search ar gyfer Microsoft Edge</translation>
+<translation id="3918784458766456893">Gosodwch estyniad Crux Search ar gyfer Microsoft Edge</translation>
 <translation id="7615365294369022248">Bu gwall wrth ychwanegu cyfrif</translation>
 <translation id="7616964248951412133">Mae gwefannau'n defnyddio'r nodwedd hon i ddal a defnyddio mewnbwn eich llygoden, fel ar gyfer gemau neu apiau bwrdd gwaith o bell</translation>
 <translation id="7617263010641145920">Troi Play Store ymlaen</translation>
@@ -8850,7 +8850,7 @@ Gall hyn gynnwys gwybodaeth am feddalwedd sydd wedi'i gosod, ffeiliau, eich porw
 Pwyswch switsh neu fysell a aseiniwyd i dynnu aseiniad.</translation>
 <translation id="7745554356330788383">Ail-lwythwch y dudalen hon i gymhwyso'ch gosodiadau diweddaraf ar gyfer "<ph name="EXTENSION_NAME"/>" ar y wefan hon</translation>
 <translation id="7745677556280361868">Tynnu'r rhwydwaith hwn yn y dudalen tanysgrifio Passpoint?</translation>
-<translation id="240347841419137708">I bweru nodweddion megis canfod sgamiau, gall Brave ddefnyddio modelau AI sy'n rhedeg yn uniongyrchol ar eich dyfais. Pan fydd hyn wedi'i ddiffodd, mae'n bosib na fydd y nodweddion hyn yn gweithio. <ph name="BEGIN_LINK"/>Dysgu rhagor am AI ar ddyfais<ph name="END_LINK"/></translation>
+<translation id="240347841419137708">I bweru nodweddion megis canfod sgamiau, gall Crux ddefnyddio modelau AI sy'n rhedeg yn uniongyrchol ar eich dyfais. Pan fydd hyn wedi'i ddiffodd, mae'n bosib na fydd y nodweddion hyn yn gweithio. <ph name="BEGIN_LINK"/>Dysgu rhagor am AI ar ddyfais<ph name="END_LINK"/></translation>
 <translation id="7750228210027921155">Llun mewn llun</translation>
 <translation id="7751260505918304024">Dangos pob un</translation>
 <translation id="7752832973194460442">Gwybodaeth Ap Android</translation>
@@ -8898,7 +8898,7 @@ Pwyswch switsh neu fysell a aseiniwyd i dynnu aseiniad.</translation>
 <translation id="7777624210360383048">Llwybr byr <ph name="SHORTCUT"/> ar gyfer <ph name="EXTENSION_NAME"/></translation>
 <translation id="777852709704682967">&amp;Agor Rheolwr Nodau Tudalen</translation>
 <translation id="7779840061887151693">arddangos</translation>
-<translation id="7780716468751073938">Ni fydd eich sgyrsiau gyda Gemini na'ch <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>data Brave Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> yn cael eu hadolygu na'u defnyddio i wella modelau AI cynhyrchiol. Mae Gemini yn AI a gall wneud camgymeriadau. Mae'n bosib na fydd rhywfaint o'r cynnwys yn addas i bawb.</translation>
+<translation id="7780716468751073938">Ni fydd eich sgyrsiau gyda Gemini na'ch <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>data Crux Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> yn cael eu hadolygu na'u defnyddio i wella modelau AI cynhyrchiol. Mae Gemini yn AI a gall wneud camgymeriadau. Mae'n bosib na fydd rhywfaint o'r cynnwys yn addas i bawb.</translation>
 <translation id="7780992949171378848">Anfon cais optio allan i wefannau ynghylch defnyddio eich data</translation>
 <translation id="7133029962458727180">Nid oes rhagor o awgrymiadau gan Crux</translation>
 <translation id="7782717250816686129">Storio data parhaus ar y sgrîn mewngofnodi a chwistrellu manylion adnabod i'r sesiwn.</translation>
@@ -9392,7 +9392,7 @@ Cadwch eich ffeil allwedd mewn man diogel. Bydd ei hangen arnoch i greu fersiyna
 <translation id="814870937590541483">Mwy o gamau gweithredu ar gyfer Ffeiliau Google Drive</translation>
 <translation id="8148760431881541277">Cyfyngu mewngofnodi</translation>
 <translation id="8149596686567059924">Nid oedd modd dadbacio’r pecyn diweddaru.</translation>
-<translation id="932155016683443951">I ddefnyddio'ch cyfrineiriau sydd wedi'u cadw ar eich ffôn, lawrlwythwch Brave ar gyfer iOS a mewngofnodwch i'ch Cyfrif Brave.</translation>
+<translation id="932155016683443951">I ddefnyddio'ch cyfrineiriau sydd wedi'u cadw ar eich ffôn, lawrlwythwch Crux ar gyfer iOS a mewngofnodwch i'ch Cyfrif Crux.</translation>
 <translation id="8150396590017071059">Newid PIN Rheolwr Cyfrineiriau</translation>
 <translation id="8151057139207656239">Wedi copïo manylion y fersiwn</translation>
 <translation id="815114315010033526">Defnyddio Cod QR yn lle hynny</translation>
@@ -9449,7 +9449,7 @@ Cadwch eich ffeil allwedd mewn man diogel. Bydd ei hangen arnoch i greu fersiyna
 <translation id="8199300056570174101">Priodweddau'r Rhwydwaith (Gwasanaeth) a'r Ddyfais</translation>
 <translation id="8200772114523450471">Parhau</translation>
 <translation id="8202827109322349110">Agor yn y golygydd sylfaenol</translation>
-<translation id="912225951896594871">Panel Brave Search</translation>
+<translation id="912225951896594871">Panel Crux Search</translation>
 <translation id="8203152941016626022">Enw dyfais Rhannu Gerllaw</translation>
 <translation id="8203732864715032075">Anfon hysbysiadau atoch a chofio'r cyfrifiadur hwn ar gyfer Negeseuon yn ddiofyn. <ph name="LINK_BEGIN"/>Dysgu rhagor<ph name="LINK_END"/></translation>
 <translation id="8203795194971602413">De-glicio</translation>
@@ -9688,7 +9688,7 @@ Cadwch eich ffeil allwedd mewn man diogel. Bydd ei hangen arnoch i greu fersiyna
 <translation id="8376451933628734023">Os mae'r ap gwe yn ceisio eich twyllo i feddwl ei fod yn ap gwahanol, dadosodwch ef.</translation>
 <translation id="8376532149031784008">Wrthi'n ail-lwytho <ph name="DOMAIN"/>...</translation>
 <translation id="8376610503048439696">Gall estyniadau a osodwyd gan eich gweinyddwr ddarllen a newid y wefan hon o hyd</translation>
-<translation id="2790916299775928255">Panel ochr Brave Search</translation>
+<translation id="2790916299775928255">Panel ochr Crux Search</translation>
 <translation id="7660227077779094198">Bydd y cod pas hwn yn cael ei gadw ar y ddyfais hon yn unig. Bydd yn aros ar y ddyfais hon ar ôl i chi gau pob ffenestr Anhysbys.</translation>
 <translation id="837790003026572432">Ni chefnogir castio sain tab ar y ddyfais hon.</translation>
 <translation id="8378714024927312812">Rheolir gan eich sefydliad</translation>
@@ -9728,7 +9728,7 @@ Cadwch eich ffeil allwedd mewn man diogel. Bydd ei hangen arnoch i greu fersiyna
 <translation id="8410133743809404768">Gallwch chwilio yn y bar cyfeiriad gan ddefnyddio "@history", yn ogystal ag o'r dudalen Hanes</translation>
 <translation id="8411043186249152291">sgrîn lawn</translation>
 <translation id="8412136526970428322">Caniatawyd <ph name="PERMISSION"/> a <ph name="COUNT"/> arall</translation>
-<translation id="4079543638040839237">Mae <ph name="BEGIN_LINK1"/>Telerau Brave<ph name="END_LINK1"/> a'r <ph name="BEGIN_LINK2"/>Hysbysiad Preifatrwydd Apiau Gemini<ph name="END_LINK2"/> yn berthnasol.</translation>
+<translation id="4079543638040839237">Mae <ph name="BEGIN_LINK1"/>Telerau Crux<ph name="END_LINK1"/> a'r <ph name="BEGIN_LINK2"/>Hysbysiad Preifatrwydd Apiau Gemini<ph name="END_LINK2"/> yn berthnasol.</translation>
 <translation id="3557744942374560988">Yn amddiffyn rhag gwefannau, lawrlwythiadau ac estyniadau y gwyddys eu bod yn beryglus. Pan fyddwch yn ymweld â gwefan, mae Crux yn anfon rhan o'r URL sydd wedi'i dwyllo at Crux drwy weinydd preifatrwydd sy'n cuddio eich cyfeiriad IP. Os yw gwefan yn gwneud rhywbeth amheus, bydd URL llawn a darnau o gynnwys tudalen hefyd yn cael eu hanfon.</translation>
 <translation id="8414396119627470038">Mewngofnodwch i <ph name="SITE_ETLD_PLUS_ONE"/> gyda <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/></translation>
 <translation id="8415120635186642416">Ymchwilio unrhyw beth</translation>
@@ -9933,7 +9933,7 @@ Cadwch eich ffeil allwedd mewn man diogel. Bydd ei hangen arnoch i greu fersiyna
 <translation id="8571213806525832805">Y 4 wythnos diwethaf</translation>
 <translation id="8571323456914890254">Agor yn y wedd hollt</translation>
 <translation id="8571687764447439720">Ychwanegu tocyn Kerberos</translation>
-<translation id="8572052284359771939">Yn anfon y cyfeiriadau URL o wefannau rydych yn ymweld â nhw a sampl bach o gynnwys tudalen, lawrlwythiadau, gweithgarwch estyniadau, a gwybodaeth system i Bori'n Ddiogel gyda Brave i wirio a ydynt yn niweidiol.</translation>
+<translation id="8572052284359771939">Yn anfon y cyfeiriadau URL o wefannau rydych yn ymweld â nhw a sampl bach o gynnwys tudalen, lawrlwythiadau, gweithgarwch estyniadau, a gwybodaeth system i Bori'n Ddiogel gyda Crux i wirio a ydynt yn niweidiol.</translation>
 <translation id="8573111744706778015">Teipiwch "uo7" i gael "ươ"</translation>
 <translation id="8574990355410201600">Caniatáu sain bob amser ar <ph name="HOST"/></translation>
 <translation id="8575286410928791436">Daliwch <ph name="KEY_EQUIVALENT"/> i adael</translation>
@@ -9989,7 +9989,7 @@ Cadwch eich ffeil allwedd mewn man diogel. Bydd ei hangen arnoch i greu fersiyna
 <translation id="8619803522055190423">Gollwng cysgod</translation>
 <translation id="8620206585293032550">Gwedd tabiau anweithredol</translation>
 <translation id="8621979332865976405">Rhannu eich sgrîn gyfan</translation>
-<translation id="6089523089512126744">Dull AI Brave Search ac apiau cysylltiedig</translation>
+<translation id="6565234141488818996">Dull AI Crux Search ac apiau cysylltiedig</translation>
 <translation id="8624944202475729958"><ph name="PROFILE_NAME"/>: <ph name="ERROR_DESCRIPTION"/></translation>
 <translation id="8625124982056504555">Darllen rhifau cyfresol cydran a dyfais ChromeOS</translation>
 <translation id="862542460444371744">&amp;Estyniadau</translation>
@@ -10004,7 +10004,7 @@ Cadwch eich ffeil allwedd mewn man diogel. Bydd ei hangen arnoch i greu fersiyna
 <translation id="8631032106121706562">Petalau</translation>
 <translation id="8632104508818855045">Yn Flaenorol, Gwnaethoch Ddewis Peidio â Chaniatáu Unrhyw Estyniadau ar <ph name="ORIGIN"/></translation>
 <translation id="8633025649649592204">Gweithgarwch diweddar</translation>
-<translation id="423702950449472136">Ni fydd hen fersiynau o apiau Brave yn agor ar ddyfeisiau Linux ar ôl Rhagfyr 2022. Gallwch wirio a oes fersiwn newydd ar gael.</translation>
+<translation id="423702950449472136">Ni fydd hen fersiynau o apiau Crux yn agor ar ddyfeisiau Linux ar ôl Rhagfyr 2022. Gallwch wirio a oes fersiwn newydd ar gael.</translation>
 <translation id="8634348081024879304">Ni fyddwch yn gallu defnyddio eich cerdyn rhithwir gyda Google Pay mwyach. <ph name="BEGIN_LINK"/>Dysgu rhagor am gardiau rhithwir<ph name="END_LINK"/></translation>
 <translation id="8634703204743010992">Bysellfwrdd Rhithwir ChromeOS</translation>
 <translation id="8635399646025169806">Cadw'r grŵp tabiau?</translation>
@@ -10019,7 +10019,7 @@ Cadwch eich ffeil allwedd mewn man diogel. Bydd ei hangen arnoch i greu fersiyna
 <translation id="8642577642520207435">Caniatâd camera <ph name="APP_NAME"/></translation>
 <translation id="8642900771896232685">2 eiliad</translation>
 <translation id="8642947597466641025">Gwneud Testun yn Fwy</translation>
-<translation id="6529597483902964581">Gallai <ph name="FILE_NAME"/> fod yn beryglus. Anfon at Brave Advanced Protection i'w sganio?</translation>
+<translation id="6529597483902964581">Gallai <ph name="FILE_NAME"/> fod yn beryglus. Anfon at Crux Advanced Protection i'w sganio?</translation>
 <translation id="864423554496711319">Dyfeisiau sydd wedi'u cadw i'ch cyfrif</translation>
 <translation id="8644655801811752511">Methu ag ailosod yr allwedd ddiogelwch hon. Rhowch gynnig ar ailosod yr allwedd yn syth ar ôl ei mewnosod.</translation>
 <translation id="8645354835496065562">Parhau i ganiatáu mynediad at synhwyrydd</translation>
@@ -10051,7 +10051,7 @@ Cadwch eich ffeil allwedd mewn man diogel. Bydd ei hangen arnoch i greu fersiyna
 <translation id="8662671328352114214">Ymuno â rhwydwaith <ph name="TYPE"/></translation>
 <translation id="8662795692588422978">Pobl</translation>
 <translation id="8662911384982557515">Newid eich tudalen hafan i: <ph name="HOME_PAGE"/></translation>
-<translation id="8662978096466608964">Ni all Brave osod papur wal.</translation>
+<translation id="8662978096466608964">Ni all Crux osod papur wal.</translation>
 <translation id="8663099077749055505">Rhwystro mwy nag un lawrlwythiad awtomatig bob tro ar <ph name="HOST"/></translation>
 <translation id="8664389313780386848">&amp;Gweld ffynhonnell y dudalen</translation>
 <translation id="8665110742939124773">Rydych wedi rhoi cod mynediad anghywir. Rhowch gynnig arall arni.</translation>
@@ -10079,7 +10079,7 @@ Cadwch eich ffeil allwedd mewn man diogel. Bydd ei hangen arnoch i greu fersiyna
 <translation id="8678538439778360739">Amgryptiwyd data â'ch cyfrinair cysoni am <ph name="TIME"/>. Nid yw hyn yn cynnwys dulliau talu a chyfeiriadau gan Google Pay.</translation>
 <translation id="8678933587484842200">Sut hoffech i'r ap hwn gael ei lansio?</translation>
 <translation id="8679054765393461130">Bydd y rhestr rendro dewis rhwydwaith yn sbarduno WiFi i sganio'n aml; gall hyn effeithio ar berfformiad eich rhwydwaith WiFi.</translation>
-<translation id="4251909665067750757">Mewngofnodwch i gael eich nodau tudalen, eich hanes, eich cyfrineiriau a'ch gosodiadau eraill ar eich holl ddyfeisiau. Byddwch hefyd yn cael eich mewngofnodi'n awtomatig i'ch gwasanaethau Brave.</translation>
+<translation id="4251909665067750757">Mewngofnodwch i gael eich nodau tudalen, eich hanes, eich cyfrineiriau a'ch gosodiadau eraill ar eich holl ddyfeisiau. Byddwch hefyd yn cael eich mewngofnodi'n awtomatig i'ch gwasanaethau Crux.</translation>
 <translation id="8681886425883659911">Mae hysbysebion yn cael eu rhwystro ar wefannau y gwyddys eu bod yn dangos hysbysebion ymwthiol neu gamarweiniol</translation>
 <translation id="8682730193597992579">Mae <ph name="PRINTER_NAME"/> wedi'i gysylltu ac yn barod</translation>
 <translation id="8683720831806477407">Cwmpas Diweddaru</translation>
@@ -10121,7 +10121,7 @@ Cadwch eich ffeil allwedd mewn man diogel. Bydd ei hangen arnoch i greu fersiyna
 <translation id="8708000541097332489">Clirio wrth adael</translation>
 <translation id="870805141700401153">Llofnodi Cod Unigol Microsoft</translation>
 <translation id="8708671767545720562">&amp;Rhagor o Wybodaeth</translation>
-<translation id="7226591269860979104">Gallwch ddod o hyd i liwiau hŷn yn Brave Web Store</translation>
+<translation id="7226591269860979104">Gallwch ddod o hyd i liwiau hŷn yn Crux Web Store</translation>
 <translation id="8710414664106871428">Ffantasi</translation>
 <translation id="8711402221661888347">Picls</translation>
 <translation id="8711538096655725662">Yn rhedeg yn awtomatig ar bob gwefan rydych yn ymweld â hi</translation>
@@ -10345,7 +10345,7 @@ Gall hyn gynnwys gwybodaeth am feddalwedd sydd wedi'i gosod, ffeiliau, eich porw
 <translation id="8877448029301136595">[cyfeiriadur rhieni]</translation>
 <translation id="8879284080359814990">&amp;Dangos Fel Tab</translation>
 <translation id="8879921471468674457">Cofio'r manylion mewngofnodi</translation>
-<translation id="1470846537074844955">Chwilio'r dudalen hon gyda Brave...</translation>
+<translation id="1470846537074844955">Chwilio'r dudalen hon gyda Crux...</translation>
 <translation id="8880054210564666174">Methu â lawrlwytho'r rhestr cysylltiadau. Gwiriwch eich cysylltiad rhwydwaith neu <ph name="LINK_BEGIN"/>rhowch gynnig arall arni<ph name="LINK_END"/>.</translation>
 <translation id="8881020143150461183">Rhowch gynnig arall arni. Am gymorth technegol, cysylltwch â <ph name="CARRIER_NAME"/>.</translation>
 <translation id="8881641623099832249">Ni all y cyfrif hwn ddefnyddio Gemini</translation>
@@ -10450,7 +10450,7 @@ Gall hyn gynnwys gwybodaeth am feddalwedd sydd wedi'i gosod, ffeiliau, eich porw
 <translation id="8963117664422609631">Ewch i'r gosodiadau gwefan</translation>
 <translation id="8964927371396953727">Cadarnhewch mai chi sydd yno i ddefnyddio a chadw cyfrineiriau yn eich cyfrif, <ph name="ACCOUNT_EMAIL"/></translation>
 <translation id="8965037249707889821">Rhowch yr hen gyfrinair</translation>
-<translation id="3683930175091707015">Yn datblygu estyniadau? Cael y wybodaeth ddiweddaraf am <ph name="BEGIN_LINK"/>Beth sy'n Newydd<ph name="END_LINK"/> gyda dogfennaeth datblygwr Estyniad Brave.</translation>
+<translation id="3683930175091707015">Yn datblygu estyniadau? Cael y wybodaeth ddiweddaraf am <ph name="BEGIN_LINK"/>Beth sy'n Newydd<ph name="END_LINK"/> gyda dogfennaeth datblygwr Estyniad Crux.</translation>
 <translation id="8967427617812342790">Ychwanegu at y rhestr ddarllen</translation>
 <translation id="8968527460726243404">Ysgrifennydd Delwedd System ChromeOS</translation>
 <translation id="8968766641738584599">Cadw'r cerdyn</translation>
@@ -10529,7 +10529,7 @@ Gall hyn gynnwys gwybodaeth am feddalwedd sydd wedi'i gosod, ffeiliau, eich porw
 <translation id="9011393886518328654">Nodiadau cyhoeddi</translation>
 <translation id="9012013036616593083">Nid yw Cymharu ar gael ar hyn o bryd. Rhowch gynnig arall arni'n nes ymlaen.</translation>
 <translation id="9012122671773859802">Symud y sgrîn yn barhaus wrth i'r llygoden symud</translation>
-<translation id="9012585441087414258">Yn amddiffyn rhag gwefannau, lawrlwythiadau ac estyniadau y gwyddys eu bod yn beryglus. Os yw tudalen yn gwneud rhywbeth amheus, anfonir cyfeiriadau URL a darnau o gynnwys tudalen i Bori'n Ddiogel gyda Brave.</translation>
+<translation id="9012585441087414258">Yn amddiffyn rhag gwefannau, lawrlwythiadau ac estyniadau y gwyddys eu bod yn beryglus. Os yw tudalen yn gwneud rhywbeth amheus, anfonir cyfeiriadau URL a darnau o gynnwys tudalen i Bori'n Ddiogel gyda Crux.</translation>
 <translation id="9014206344398081366">Tiwtorial ChromeVox</translation>
 <translation id="9014674417732091912">Wedi symud i res <ph name="ROW_NUMBER"/></translation>
 <translation id="9015111999662965458">Er mwyn sicrhau y gellir defnyddio'r ddyfais hon yn ddiogel, mae'n bosib y bydd angen i'ch sefydliad weld gwybodaeth am ei system weithredu, porwr, gosodiadau, a pha feddalwedd sydd wedi'i gosod ar y ddyfais</translation>
@@ -10574,7 +10574,7 @@ Gall hyn gynnwys gwybodaeth am feddalwedd sydd wedi'i gosod, ffeiliau, eich porw
 <translation id="9042827002460091668">Gwiriwch eich cysylltiad rhyngrwyd a rhowch gynnig arall arni</translation>
 <translation id="9042893549633094279">Preifatrwydd a diogelwch</translation>
 <translation id="9043264199499366189">Tanysgrifio i ddigwyddiadau system ChromeOS Flex</translation>
-<translation id="41663655423711542">Cysylltu â Chymorth Anabledd Brave</translation>
+<translation id="41663655423711542">Cysylltu â Chymorth Anabledd Crux</translation>
 <translation id="9044646465488564462">Wedi methu â chysylltu â'r rhwydwaith: <ph name="DETAILS"/></translation>
 <translation id="9045160989383249058">Mae eich rhestr ddarllen wedi symud i'r panel ochr newydd. Rhowch gynnig arni yma.</translation>
 <translation id="9048745018038487540">Dewis pob ffont</translation>
@@ -10710,7 +10710,7 @@ Gall hyn gynnwys gwybodaeth am feddalwedd sydd wedi'i gosod, ffeiliau, eich porw
 <translation id="9148058034647219655">Gadael</translation>
 <translation id="9148126808321036104">Mewngofnodwch eto</translation>
 <translation id="9148963623915467028">Gall y wefan hon gael mynediad at eich lleoliad.</translation>
-<translation id="8612843065211540810">Gofynnwch i Brave Am y Dudalen Hon</translation>
+<translation id="8612843065211540810">Gofynnwch i Crux Am y Dudalen Hon</translation>
 <translation id="9149866541089851383">Golygu…</translation>
 <translation id="9150045010208374699">Defnyddio eich camera</translation>
 <translation id="9150079578948279438">Ni fu modd tynnu'r proffil. Rhowch gynnig arall arni neu cysylltwch â'ch cludwr i gael cymorth technegol.</translation>
@@ -10729,7 +10729,7 @@ Gall hyn gynnwys gwybodaeth am feddalwedd sydd wedi'i gosod, ffeiliau, eich porw
     <ph name="BEGIN_LIST"/>
       <ph name="LIST_ITEM"/>Wirio'r ceblau rhwydwaith, y modem, a'r llwybrydd
       <ph name="LIST_ITEM"/>Ailgysylltu â Wi-Fi
-      <ph name="LIST_ITEM"/>Rhedeg Diagnosteg Cysylltedd Brave
+      <ph name="LIST_ITEM"/>Rhedeg Diagnosteg Cysylltedd Crux
     <ph name="END_LIST"/></translation>
 <translation id="9161172953291434881">Ydych chi'n ymddiried yn y wefan hon gyda'ch data?</translation>
 <translation id="9165856803582999927">Sganiwch y cod QR hwn gyda'r camera ar y ddyfais lle rydych chi am greu ac arbed eich cyfrinair ar gyfer <ph name="APP_NAME"/></translation>
@@ -10755,13 +10755,13 @@ Gall hyn gynnwys gwybodaeth am feddalwedd sydd wedi'i gosod, ffeiliau, eich porw
 <translation id="9179524979050048593">Enw defnyddiwr sgrîn mewngofnodi</translation>
 <translation id="9180380851667544951">Gall y wefan rannu eich sgrîn</translation>
 <translation id="9180847522826713506">I weld eich cyfrinair neu ychwanegu nodyn amdano, cliciwch yr eicon allwedd</translation>
-<translation id="9183302530794969518">Dogfennau Brave</translation>
+<translation id="9183302530794969518">Dogfennau Crux</translation>
 <translation id="918352324374649435">{COUNT,plural, =1{Ap}zero{# ap}two{# ap}few{# ap}many{# ap}other{# ap}}</translation>
 <translation id="9185698642371842814">Gofyn yn y Dull AI</translation>
 <translation id="9186743636216815027">{NUM_APPS,plural,offset:2 =1{Gall eich gweinyddwr recordio eich sgrîn gyda <ph name="APP0_NAME"/>. Ni fyddwch yn cael gwybod pan fydd y recordiad yn dechrau.}=2{Gall eich gweinyddwr recordio eich sgrîn gyda <ph name="APP0_NAME"/> a <ph name="APP1_NAME"/>. Ni fyddwch yn cael gwybod pan fydd y recordiad yn dechrau.}=3{Gall eich gweinyddwr recordio eich sgrin gyda <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> ac 1 ap arall. Ni fyddwch yn cael gwybod pan fydd y recordiad yn dechrau.}zero{Gall eich gweinyddwr recordio eich sgrîn gyda <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> a # apiau eraill. Ni fyddwch yn cael gwybod pan fydd y recordiad yn dechrau.}many{Gall eich gweinyddwr recordio eich sgrîn gyda <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> a # ap arall. Ni fyddwch yn cael gwybod pan fydd y recordiad yn dechrau.}other{Gall eich gweinyddwr recordio eich sgrîn gyda <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> a # ap arall. Ni fyddwch yn cael gwybod pan fydd y recordiad yn dechrau.}}</translation>
 <translation id="9187967020623675250">Nid yw'r bysellau'n cyfateb. Pwyswch unrhyw fysell i <ph name="RESPONSE"/>.</translation>
 <translation id="9192019773545828776">Clywed adborth llafar fel y gallwch ddefnyddio'ch dyfais heb edrych ar y sgrîn. Mae adborth Braille ar gael gyda dyfais gysylltiedig. Defnyddiwch Ctrl + Alt + Z i droi ChromeVox ymlaen a'i ddiffodd. Defnyddiwch Search + Saeth chwith neu Saeth dde i lywio. Defnyddiwch Search + Space i ddewis (gweithredu).</translation>
-<translation id="6436745840109002184">Pan fydd eich sefydliad yn cyfyngu ar gynilo i'ch Cyfrif Brave, ni allwch rannu neu ymuno â grwpiau tabiau</translation>
+<translation id="6436745840109002184">Pan fydd eich sefydliad yn cyfyngu ar gynilo i'ch Cyfrif Crux, ni allwch rannu neu ymuno â grwpiau tabiau</translation>
 <translation id="9197456336762295195">Sganiwch y cod QR hwn gyda'r camera ar y ddyfais sydd â'ch cod pas ar gyfer google.com</translation>
 <translation id="919840898042157087">Symudiad statig</translation>
 <translation id="9199503643457729322">Cliciwch i lywio i ffwrdd o'r Canllaw Preifatrwydd.</translation>
@@ -10841,9 +10841,9 @@ Gall hyn gynnwys gwybodaeth am feddalwedd sydd wedi'i gosod, ffeiliau, eich porw
 <translation id="961856697154696964">Dileu data pori</translation>
 <translation id="962802172452141067">Coeden ffolderi nodau tudalen</translation>
 <translation id="963000966785016697">Chwilio llun gyda <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
-<translation id="964286338916298286">Mae eich gweinyddwr TG wedi diffodd Brave Goodies o'ch dyfais.</translation>
+<translation id="964286338916298286">Mae eich gweinyddwr TG wedi diffodd Crux Goodies o'ch dyfais.</translation>
 <translation id="964790508619473209">Trefniant sgriniau</translation>
-<translation id="1959581454088301212">Gofyn i Brave am y tab blaenorol: <ph name="TAB_TITLE"/></translation>
+<translation id="1959581454088301212">Gofyn i Crux am y tab blaenorol: <ph name="TAB_TITLE"/></translation>
 <translation id="2319987523713598165">Adrodd am broblem gyda Crux Cast</translation>
 <translation id="966588271015727539">Dewiswch sgrîn braille bluetooth</translation>
 <translation id="96756691973639907">Rhagor o weithredoedd ar gyfer <ph name="MODULE_NAME"/></translation>
@@ -10887,7 +10887,7 @@ Gall hyn gynnwys gwybodaeth am feddalwedd sydd wedi'i gosod, ffeiliau, eich porw
 <translation id="995755448277384931">Ychwanegu'r IBAN</translation>
 <translation id="996250603853062861">Wrthi'n sefydlu cysylltiad diogel...</translation>
 <translation id="997143476478634194">Bydd gwefannau'n dilyn y gosodiad hwn yn awtomatig wrth i chi ymweld â nhw. Mae gwefannau fel arfer yn anfon hysbysiadau i roi gwybod i chi am newyddion yn torri neu negeseuon sgwrsio.</translation>
-<translation id="3285581355655524751">Trowch <ph name="LINK1_BEGIN"/>Cysoni Brave<ph name="LINK1_END"/> ymlaen i ddefnyddio Cysoni Wi-Fi. <ph name="LINK2_BEGIN"/>Dysgu rhagor<ph name="LINK2_END"/></translation>
+<translation id="6403455764917686926">Trowch <ph name="LINK1_BEGIN"/>Cysoni Crux<ph name="LINK1_END"/> ymlaen i ddefnyddio Cysoni Wi-Fi. <ph name="LINK2_BEGIN"/>Dysgu rhagor<ph name="LINK2_END"/></translation>
 <translation id="998347228911661591">Cysoni eich grwpiau tabiau</translation>
 <translation id="998747458861718449">A&amp;rchwilio</translation>
 <translation id="998852291477823323">Ni chaniatawyd y weithred gan y polisïau a ffurfweddwyd.</translation>

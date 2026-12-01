@@ -9,7 +9,7 @@ import { GitPatcher, patchApplyReasons } from './gitPatcher.js'
 import util from './util.ts'
 import os from 'node:os'
 
-const dirPrefixTmp = 'brave-browser-test-git-apply-'
+const dirPrefixTmp = 'crux-browser-test-git-apply-'
 
 const file1InitialContent = 'this is a test'
 const file1ModifiedContent = 'this is modified'

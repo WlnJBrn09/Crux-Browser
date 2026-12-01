@@ -5,8 +5,8 @@
 // vector_icons.h.template is used to generate vector_icons.h. Edit the former
 // rather than the latter.
 
-#ifndef BRAVE_COMPONENTS_VECTOR_ICONS_VECTOR_ICONS_H_
-#define BRAVE_COMPONENTS_VECTOR_ICONS_VECTOR_ICONS_H_
+#ifndef CRUX_COMPONENTS_VECTOR_ICONS_VECTOR_ICONS_H_
+#define CRUX_COMPONENTS_VECTOR_ICONS_VECTOR_ICONS_H_
 
 namespace gfx {
 struct VectorIcon;
@@ -15,7 +15,7 @@ struct VectorIcon;
 #define VECTOR_ICON_TEMPLATE_H(icon_name) \
 extern const gfx::VectorIcon icon_name;
 
-#if defined(FEATURE_MODULES) && defined(BRAVE_COMPONENTS_VECTOR_ICONS_IMPL)
+#if defined(FEATURE_MODULES) && defined(CRUX_COMPONENTS_VECTOR_ICONS_IMPL)
 #define VECTOR_ICON_EXPORT __attribute__((visibility("default")))
 #endif
 
@@ -23,4 +23,4 @@ TEMPLATE_PLACEHOLDER
 
 #undef VECTOR_ICON_TEMPLATE_H
 
-#endif  // BRAVE_COMPONENTS_VECTOR_ICONS_VECTOR_ICONS_H_
+#endif  // CRUX_COMPONENTS_VECTOR_ICONS_VECTOR_ICONS_H_

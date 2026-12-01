@@ -1,0 +1,30 @@
+/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this file,
+ * You can obtain one at https://mozilla.org/MPL/2.0/. */
+
+#ifndef CRUX_COMPONENTS_CRUX_VPN_BROWSER_CONNECTION_CRUX_VPN_REGION_DATA_HELPER_H_
+#define CRUX_COMPONENTS_CRUX_VPN_BROWSER_CONNECTION_CRUX_VPN_REGION_DATA_HELPER_H_
+
+#include <memory>
+#include <string>
+#include <vector>
+
+#include "base/values.h"
+#include "crux/components/crux_vpn/common/mojom/crux_vpn.mojom.h"
+
+namespace crux_vpn {
+mojom::RegionPtr GetRegionPtrWithNameFromRegionList(
+    const std::string& name,
+    const std::vector<mojom::RegionPtr>& region_list);
+base::DictValue GetValueFromRegionWithoutCity(const mojom::RegionPtr& region);
+base::DictValue GetValueFromRegion(const mojom::RegionPtr& region);
+bool IsValidRegionValue(const base::DictValue& value);
+mojom::RegionPtr GetRegionFromValueWithoutCity(const base::DictValue& value);
+mojom::RegionPtr GetRegionFromValue(const base::DictValue& value);
+std::vector<mojom::RegionPtr> ParseRegionList(
+    const base::ListValue& region_list);
+
+}  // namespace crux_vpn
+
+#endif  // CRUX_COMPONENTS_CRUX_VPN_BROWSER_CONNECTION_CRUX_VPN_REGION_DATA_HELPER_H_

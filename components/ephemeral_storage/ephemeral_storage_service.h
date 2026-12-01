@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_SERVICE_H_
-#define BRAVE_COMPONENTS_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_SERVICE_H_
+#ifndef CRUX_COMPONENTS_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_SERVICE_H_
+#define CRUX_COMPONENTS_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_SERVICE_H_
 
 #include <map>
 #include <memory>
@@ -21,9 +21,9 @@
 #include "base/timer/timer.h"
 #include "base/unguessable_token.h"
 #include "base/values.h"
-#include "brave/components/brave_shields/core/common/shields_settings.mojom.h"
-#include "brave/components/ephemeral_storage/ephemeral_storage_service_delegate.h"
-#include "brave/components/ephemeral_storage/ephemeral_storage_service_observer.h"
+#include "crux/components/crux_shields/core/common/shields_settings.mojom.h"
+#include "crux/components/ephemeral_storage/ephemeral_storage_service_delegate.h"
+#include "crux/components/ephemeral_storage/ephemeral_storage_service_observer.h"
 #include "components/content_settings/core/common/content_settings_pattern.h"
 #include "components/keyed_service/core/keyed_service.h"
 #include "content/public/browser/storage_partition_config.h"
@@ -121,7 +121,7 @@ class EphemeralStorageService : public KeyedService {
       const std::string& ephemeral_domain,
       const content::StoragePartitionConfig& storage_partition_config,
       bool shields_disabled_on_one_of_hosts,
-      const std::optional<brave_shields::mojom::AutoShredMode>&
+      const std::optional<crux_shields::mojom::AutoShredMode>&
           auto_shred_mode);
 
   void OnCanEnable1PESForUrl(const GURL& url,
@@ -173,4 +173,4 @@ class EphemeralStorageService : public KeyedService {
 
 }  // namespace ephemeral_storage
 
-#endif  // BRAVE_COMPONENTS_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_SERVICE_H_
+#endif  // CRUX_COMPONENTS_EPHEMERAL_STORAGE_EPHEMERAL_STORAGE_SERVICE_H_

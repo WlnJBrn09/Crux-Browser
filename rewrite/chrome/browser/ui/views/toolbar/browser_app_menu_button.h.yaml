@@ -14,7 +14,7 @@ substitutions:
       class_name: BrowserAppMenuButton
       method_name: UpdateLayoutInsets
 
-  - description: 'Friend BraveBrowserAppMenuButton'
+  - description: 'Friend CruxBrowserAppMenuButton'
     add_friend:
       class_name: BrowserAppMenuButton
-      friend_type: class BraveBrowserAppMenuButton
+      friend_type: class CruxBrowserAppMenuButton

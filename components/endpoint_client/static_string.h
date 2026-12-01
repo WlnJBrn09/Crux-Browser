@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_ENDPOINT_CLIENT_STATIC_STRING_H_
-#define BRAVE_COMPONENTS_ENDPOINT_CLIENT_STATIC_STRING_H_
+#ifndef CRUX_COMPONENTS_ENDPOINT_CLIENT_STATIC_STRING_H_
+#define CRUX_COMPONENTS_ENDPOINT_CLIENT_STATIC_STRING_H_
 
 #include <algorithm>
 #include <cstddef>
@@ -14,7 +14,7 @@ namespace endpoint_client::internal {
 template <std::size_t N>
 struct StaticString {
   // Non-explicit constructor allows string literals to be passed
-  // directly as template arguments: BraveEndpoint<"prefix", "/path", ...>.
+  // directly as template arguments: CruxEndpoint<"prefix", "/path", ...>.
   // NOLINTNEXTLINE(google-explicit-constructor)
   consteval StaticString(const char (&array)[N]) {
     std::copy_n(array, N, value);
@@ -25,4 +25,4 @@ struct StaticString {
 
 }  // namespace endpoint_client::internal
 
-#endif  // BRAVE_COMPONENTS_ENDPOINT_CLIENT_STATIC_STRING_H_
+#endif  // CRUX_COMPONENTS_ENDPOINT_CLIENT_STATIC_STRING_H_

@@ -3,13 +3,13 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-brave_browser_profiles_sources = [
-  "//brave/browser/profiles/brave_profile_avatar_downloader.cc",
-  "//brave/browser/profiles/brave_profile_avatar_downloader.h",
-  "//brave/browser/profiles/brave_profile_manager.cc",
-  "//brave/browser/profiles/brave_profile_manager.h",
-  "//brave/browser/profiles/brave_renderer_updater.cc",
-  "//brave/browser/profiles/brave_renderer_updater.h",
-  "//brave/browser/profiles/brave_renderer_updater_factory.cc",
-  "//brave/browser/profiles/brave_renderer_updater_factory.h",
+crux_browser_profiles_sources = [
+  "//crux/browser/profiles/crux_profile_avatar_downloader.cc",
+  "//crux/browser/profiles/crux_profile_avatar_downloader.h",
+  "//crux/browser/profiles/crux_profile_manager.cc",
+  "//crux/browser/profiles/crux_profile_manager.h",
+  "//crux/browser/profiles/crux_renderer_updater.cc",
+  "//crux/browser/profiles/crux_renderer_updater.h",
+  "//crux/browser/profiles/crux_renderer_updater_factory.cc",
+  "//crux/browser/profiles/crux_renderer_updater_factory.h",
 ]

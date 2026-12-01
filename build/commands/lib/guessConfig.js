@@ -12,7 +12,7 @@ import rootDir from './rootDir.cjs'
 const buildConfigs = ['Component', 'Static', 'Debug', 'Release']
 const extraArchitectures = ['arm64', 'x86']
 
-// Choose which brave-core build directory to look for pre-compiled resource
+// Choose which crux-core build directory to look for pre-compiled resource
 // dependencies:
 // 1. Default for local builds for the actual platform / architecture
 // 2. platform / architecture overriden by environment variables
@@ -64,7 +64,7 @@ if (fs.existsSync(outputPath)) {
     )
   if (!outDirectories.length || outDirectories[0] === undefined) {
     throw new Error(
-      '[guessConfig] Cannot find any brave-core build output directories. Have you run a brave-core build yet with the specified (or default) configuration?',
+      '[guessConfig] Cannot find any crux-core build output directories. Have you run a crux-core build yet with the specified (or default) configuration?',
     )
   }
   outputPath = outDirectories[0]

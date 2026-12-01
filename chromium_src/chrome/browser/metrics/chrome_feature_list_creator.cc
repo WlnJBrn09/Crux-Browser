@@ -6,7 +6,7 @@
 #include <string_view>
 
 #include "base/strings/string_util.h"
-#include "brave/components/l10n/common/locale_util.h"
+#include "crux/components/l10n/common/locale_util.h"
 #include "build/build_config.h"
 #include "components/prefs/pref_service.h"
 #include "components/variations/pref_names.h"
@@ -21,7 +21,7 @@ void MaybeSetVariationsCountry(std::string_view compressed_variations_seed,
   }
   local_state.SetString(
       variations::prefs::kVariationsCountry,
-      base::ToLowerASCII(brave_l10n::GetDefaultISOCountryCodeString()));
+      base::ToLowerASCII(crux_l10n::GetDefaultISOCountryCodeString()));
 }
 
 }  // namespace

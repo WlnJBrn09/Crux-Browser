@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_P3A_P3A_CORE_METRICS_H_
-#define BRAVE_BROWSER_P3A_P3A_CORE_METRICS_H_
+#ifndef CRUX_BROWSER_P3A_P3A_CORE_METRICS_H_
+#define CRUX_BROWSER_P3A_P3A_CORE_METRICS_H_
 
 // The class below can be used on desktop only
 // because BrowserCollectionObserver is available on desktop only
-// Brave.Core.LastTimeIncognitoUsed and
-// Brave.Core.TorEverUsed don't work on Android
+// Crux.Core.LastTimeIncognitoUsed and
+// Crux.Core.TorEverUsed don't work on Android
 
 #include "build/build_config.h"
 
@@ -28,22 +28,22 @@ class BrowserCollection;
 class PrefService;
 class PrefRegistrySimple;
 
-namespace brave {
+namespace crux {
 
-// BraveWindowTracker is under !OS_ANDROID guard because
+// CruxWindowTracker is under !OS_ANDROID guard because
 // BrowserCollectionObserver should only be only on desktop
-// Brave.Uptime.BrowserOpenMinutes and Brave.Core.LastTimeIncognitoUsed
+// Crux.Uptime.BrowserOpenMinutes and Crux.Core.LastTimeIncognitoUsed
 // don't work on Android
 #if !BUILDFLAG(IS_ANDROID)
 // Periodically records P3A stats (extracted from Local State) regarding the
 // time when incognito windows were used.
 // Used as a leaking singletone.
-class BraveWindowTracker : public BrowserCollectionObserver {
+class CruxWindowTracker : public BrowserCollectionObserver {
  public:
-  explicit BraveWindowTracker(PrefService* local_state);
-  BraveWindowTracker(const BraveWindowTracker&) = delete;
-  BraveWindowTracker& operator=(const BraveWindowTracker&) = delete;
-  ~BraveWindowTracker() override;
+  explicit CruxWindowTracker(PrefService* local_state);
+  CruxWindowTracker(const CruxWindowTracker&) = delete;
+  CruxWindowTracker& operator=(const CruxWindowTracker&) = delete;
+  ~CruxWindowTracker() override;
 
   static void CreateInstance(PrefService* local_state);
   static bool HasInstance();
@@ -65,6 +65,6 @@ class BraveWindowTracker : public BrowserCollectionObserver {
 };
 #endif  // !BUILDFLAG(IS_ANDROID)
 
-}  // namespace brave
+}  // namespace crux
 
-#endif  // BRAVE_BROWSER_P3A_P3A_CORE_METRICS_H_
+#endif  // CRUX_BROWSER_P3A_P3A_CORE_METRICS_H_

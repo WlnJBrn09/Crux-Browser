@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |-
-      Create the password favicon loader through a Brave factory.
+      Create the password favicon loader through a Crux factory.
 
       Upstream's loader fetches favicons through the system network context or
       the original profile, outside an off-the-record profile's network

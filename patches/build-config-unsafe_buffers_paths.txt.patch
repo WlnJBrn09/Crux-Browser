@@ -1,5 +1,5 @@
 diff --git a/build/config/unsafe_buffers_paths.txt b/build/config/unsafe_buffers_paths.txt
-index 1bc60565f7163aa799dff23a5833fa9ef2f71afa..1392df70ab6b30eb636ceaf14438861f872ccdcb 100644
+index 1bc60565f7163aa799dff23a5833fa9ef2f71afa..c2f1cb0129651041b285e82e7a4f5022983f19f5 100644
 --- a/build/config/unsafe_buffers_paths.txt
 +++ b/build/config/unsafe_buffers_paths.txt
 @@ -64,3 +64,11 @@ $../../
@@ -7,10 +7,10 @@ index 1bc60565f7163aa799dff23a5833fa9ef2f71afa..1392df70ab6b30eb636ceaf14438861f
  -third_party/angle/util/gles_loader_autogen.cpp
  -third_party/angle/util/windows/wgl_loader_autogen.cpp
 +
-+-brave/chromium_src/../../third_party/ffmpeg
-+-brave/third_party/argon2/
-+-brave/third_party/bip39wally-core-native/
-+-brave/third_party/bitcoin-core/
-+-brave/third_party/bspatch/
-+-brave/third_party/ethash/
-+-brave/vendor/bat-native-tweetnacl/
++-crux/chromium_src/../../third_party/ffmpeg
++-crux/third_party/argon2/
++-crux/third_party/bip39wally-core-native/
++-crux/third_party/bitcoin-core/
++-crux/third_party/bspatch/
++-crux/third_party/ethash/
++-crux/vendor/bat-native-tweetnacl/

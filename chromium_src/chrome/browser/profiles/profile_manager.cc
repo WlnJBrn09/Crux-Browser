@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/profiles/brave_profile_manager.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/browser/profiles/crux_profile_manager.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
-#include "brave/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/features.h"
 #endif
 
 // static
@@ -22,7 +22,7 @@ std::vector<Profile*> ProfileManager::GetLastOpenedProfiles() {
   // `OnBrowserClosed` expects the profile to be in the list), or perform a
   // quick subsequent pref update (which could cause side effects).
   std::vector<Profile*> profiles = GetLastOpenedProfiles_ChromiumImpl();
-#if BUILDFLAG(ENABLE_BRAVE_AI_CHAT_AGENT_PROFILE)
+#if BUILDFLAG(ENABLE_CRUX_AI_CHAT_AGENT_PROFILE)
   if (ai_chat::features::IsAIChatAgentProfileEnabled()) {
     std::erase_if(profiles,
                   [](Profile* profile) { return profile->IsAIChatAgent(); });

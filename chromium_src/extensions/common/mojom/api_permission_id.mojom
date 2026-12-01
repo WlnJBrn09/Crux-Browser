@@ -5,7 +5,7 @@
 
 module extensions.mojom;
 
-[BraveExtend]
+[CruxExtend]
 enum APIPermissionID {
   kDeleted_kIpfs = 750,
   kDeleted_kIpfsPrivate = 751

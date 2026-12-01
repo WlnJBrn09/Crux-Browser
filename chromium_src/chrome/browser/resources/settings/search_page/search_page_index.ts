@@ -18,7 +18,7 @@ class SettingsSearchPageIndexElement extends
     return 'settings-search-page-index'
   }
 
-  // DEFAULT_SEARCH and PRIVATE_SEARCH are Brave-only routes (deep links into
+  // DEFAULT_SEARCH and PRIVATE_SEARCH are Crux-only routes (deep links into
   // the default/private search engine dialogs, which live on the 'parent'
   // view). Just show 'parent' and let settings-search-page's own
   // currentRouteChanged react to the route to open its dialog; upstream's
@@ -37,7 +37,7 @@ class SettingsSearchPageIndexElement extends
 export { SettingsSearchPageIndexElement }
 export * from './search_page_index-chromium.js'
 
-// Register the Brave subclass instead of the upstream class. The matching
+// Register the Crux subclass instead of the upstream class. The matching
 // `customElements.define` in upstream search_page_index.ts is patched out.
 customElements.define(
     SettingsSearchPageIndexElement.is, SettingsSearchPageIndexElement)

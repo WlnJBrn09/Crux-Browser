@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/web_discovery/browser/server_config_loader.h"
+#include "crux/components/web_discovery/browser/server_config_loader.h"
 
 #include <utility>
 
@@ -21,8 +21,8 @@
 #include "base/task/thread_pool.h"
 #include "base/threading/thread_restrictions.h"
 #include "base/values.h"
-#include "brave/components/web_discovery/browser/pref_names.h"
-#include "brave/components/web_discovery/browser/util.h"
+#include "crux/components/web_discovery/browser/pref_names.h"
+#include "crux/components/web_discovery/browser/util.h"
 #include "components/prefs/pref_service.h"
 #include "net/http/http_status_code.h"
 #include "net/traffic_annotation/network_traffic_annotation.h"
@@ -47,20 +47,20 @@ constexpr size_t kPatternsMaxFileSize = 128000;
 constexpr net::NetworkTrafficAnnotationTag kNetworkTrafficAnnotation =
     net::DefineNetworkTrafficAnnotation("wdp_config", R"(
     semantics {
-      sender: "Brave Web Discovery Server Configuration Fetch"
+      sender: "Crux Web Discovery Server Configuration Fetch"
       description:
         "Requests server configuration needed to send Web Discovery "
-        "measurements to Brave servers."
+        "measurements to Crux servers."
       trigger:
         "Requests are automatically sent at intervals "
-        "while Brave is running."
+        "while Crux is running."
       data: "Configuration attributes"
       destination: WEBSITE
     }
     policy {
       cookies_allowed: NO
       setting:
-        "Users can opt-in or out via brave://settings/search"
+        "Users can opt-in or out via crux://settings/search"
     })");
 
 constexpr char kGroupPubKeysFieldName[] = "groupPubKeys";

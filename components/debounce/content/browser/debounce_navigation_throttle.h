@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_DEBOUNCE_CONTENT_BROWSER_DEBOUNCE_NAVIGATION_THROTTLE_H_
-#define BRAVE_COMPONENTS_DEBOUNCE_CONTENT_BROWSER_DEBOUNCE_NAVIGATION_THROTTLE_H_
+#ifndef CRUX_COMPONENTS_DEBOUNCE_CONTENT_BROWSER_DEBOUNCE_NAVIGATION_THROTTLE_H_
+#define CRUX_COMPONENTS_DEBOUNCE_CONTENT_BROWSER_DEBOUNCE_NAVIGATION_THROTTLE_H_
 
 #include "base/memory/raw_ref.h"
 #include "content/public/browser/navigation_throttle.h"
@@ -40,4 +40,4 @@ class DebounceNavigationThrottle : public content::NavigationThrottle {
 
 }  // namespace debounce
 
-#endif  // BRAVE_COMPONENTS_DEBOUNCE_CONTENT_BROWSER_DEBOUNCE_NAVIGATION_THROTTLE_H_
+#endif  // CRUX_COMPONENTS_DEBOUNCE_CONTENT_BROWSER_DEBOUNCE_NAVIGATION_THROTTLE_H_

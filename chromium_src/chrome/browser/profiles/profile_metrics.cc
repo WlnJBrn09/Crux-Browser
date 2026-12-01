@@ -11,9 +11,9 @@
 #undef LogProfileAvatarSelection
 #undef LogProfileAvatarOnLoad
 
-// Chromium attempts to log profile icons which do not include Brave's additions
+// Chromium attempts to log profile icons which do not include Crux's additions
 // in profile_avatar_icon_util.cc, so the upstream implementations hit
-// NOTREACHED() for Brave's avatar indices. Brave does not need these
+// NOTREACHED() for Crux's avatar indices. Crux does not need these
 // histograms, so we don't do anything here. If we do want these histograms in
 // the future then we can handle if the index is greater than chromium's max.
 void ProfileMetrics::LogProfileAvatarSelection(size_t icon_index) { }

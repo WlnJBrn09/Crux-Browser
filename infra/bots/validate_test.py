@@ -56,12 +56,12 @@ class FindProblemsTest(unittest.TestCase):
         write_builder(
             self.output_dir,
             'a',
-            targets={'compile': ['brave:all'], 'tests': ['brave_unit_tests']},
+            targets={'compile': ['crux:all'], 'tests': ['crux_unit_tests']},
         )
         write_builder(
             self.output_dir,
             'b',
-            targets={'compile': ['brave:all'], 'tests': ['chromium_tests']},
+            targets={'compile': ['crux:all'], 'tests': ['chromium_tests']},
         )
         self.assertEqual(validate.find_problems(), [])
 

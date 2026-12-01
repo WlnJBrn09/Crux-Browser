@@ -8,8 +8,8 @@
 #include "base/files/file_path.h"
 #include "base/functional/callback_helpers.h"
 #include "base/test/test_future.h"
-#include "brave/components/brave_sync/test/test_sync_code.h"
-#include "brave/components/sync/service/brave_sync_service_impl.h"
+#include "crux/components/crux_sync/test/test_sync_code.h"
+#include "crux/components/sync/service/crux_sync_service_impl.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/keep_alive/profile_keep_alive_waiter.h"
 #include "chrome/browser/profiles/profile_attributes_storage.h"
@@ -55,15 +55,15 @@ IN_PROC_BROWSER_TEST_F(DeleteProfileHelperBrowserTest,
   ProfileKeepAliveAddedWaiter keep_alive_added_waiter(
       &profile_to_delete, ProfileKeepAliveOrigin::kProfileDeletionProcess);
 
-  syncer::BraveSyncServiceImpl* brave_sync_service =
-      static_cast<syncer::BraveSyncServiceImpl*>(
+  syncer::CruxSyncServiceImpl* crux_sync_service =
+      static_cast<syncer::CruxSyncServiceImpl*>(
           SyncServiceFactory::GetAsSyncServiceImplForProfileForTesting(
               &profile_to_delete));
 
   // Set the sync code to ensure it will be cleared on profile deletion
-  EXPECT_TRUE(brave_sync_service->SetSyncCode(brave_sync::kValidSyncCode));
+  EXPECT_TRUE(crux_sync_service->SetSyncCode(crux_sync::kValidSyncCode));
 
-  auto seed = brave_sync_service->GetSeed();
+  auto seed = crux_sync_service->GetSeed();
   ASSERT_TRUE(seed.has_value());
   EXPECT_THAT(seed.value(), Not(IsEmpty()));
 
@@ -75,9 +75,9 @@ IN_PROC_BROWSER_TEST_F(DeleteProfileHelperBrowserTest,
   keep_alive_added_waiter.Wait();
   ASSERT_TRUE(deleted_future.Wait());
 
-  // Ensure that we've invoked BraveSyncServiceImpl::StopAndClear() from
+  // Ensure that we've invoked CruxSyncServiceImpl::StopAndClear() from
   // DisableSyncForProfileDeletion at delete_profile_helper.cc, so
   // now seed should be empty
-  seed = brave_sync_service->GetSeed();
+  seed = crux_sync_service->GetSeed();
   EXPECT_THAT(seed, Optional(IsEmpty()));
 }

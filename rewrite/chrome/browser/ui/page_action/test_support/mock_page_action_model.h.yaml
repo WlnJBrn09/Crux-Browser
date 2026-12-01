@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |-
-      Mock the methods Brave adds to PageActionModelInterface.
+      Mock the methods Crux adds to PageActionModelInterface.
 
       MockPageActionModel must override the pure virtuals added to
       PageActionModelInterface (see page_action_model.h.yaml) to stay

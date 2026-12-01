@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/views/page_action/wayback_machine_page_action_controller.h"
+#include "crux/browser/ui/views/page_action/wayback_machine_page_action_controller.h"
 
 #include <memory>
 #include <vector>
@@ -11,11 +11,11 @@
 #include "base/callback_list.h"
 #include "base/functional/callback_helpers.h"
 #include "base/scoped_observation.h"
-#include "brave/browser/ui/views/page_action/page_action_test_observer.h"
-#include "brave/browser/ui/views/page_action/test_tab_interface.h"
-#include "brave/components/brave_wayback_machine/brave_wayback_machine_tab_helper.h"
-#include "brave/components/brave_wayback_machine/pref_names.h"
-#include "brave/components/brave_wayback_machine/wayback_state.h"
+#include "crux/browser/ui/views/page_action/page_action_test_observer.h"
+#include "crux/browser/ui/views/page_action/test_tab_interface.h"
+#include "crux/components/crux_wayback_machine/crux_wayback_machine_tab_helper.h"
+#include "crux/components/crux_wayback_machine/pref_names.h"
+#include "crux/components/crux_wayback_machine/wayback_state.h"
 #include "chrome/browser/ui/actions/chrome_action_id.h"
 #include "chrome/browser/ui/page_action/page_action_controller.h"
 #include "chrome/browser/ui/page_action/page_action_icon_type.h"
@@ -39,7 +39,7 @@ class WaybackMachinePageActionControllerTest : public testing::Test {
             kActionShowWaybackMachine,
             PageActionProperties{
                 .histogram_name = "WaybackMachine",
-                .type = PageActionIconType::kBraveWaybackMachine,
+                .type = PageActionIconType::kCruxWaybackMachine,
             },
         }}) {}
 
@@ -51,7 +51,7 @@ class WaybackMachinePageActionControllerTest : public testing::Test {
     tab_interface_->Activate();
 
     tab_helper_ =
-        std::make_unique<BraveWaybackMachineTabHelper>(*tab_interface_);
+        std::make_unique<CruxWaybackMachineTabHelper>(*tab_interface_);
 
     page_action_controller_ = std::make_unique<PageActionControllerImpl>(
         *tab_interface_,
@@ -88,7 +88,7 @@ class WaybackMachinePageActionControllerTest : public testing::Test {
 
   content::WebContents* contents() { return tab_interface_->GetContents(); }
 
-  BraveWaybackMachineTabHelper* tab_helper() { return tab_helper_.get(); }
+  CruxWaybackMachineTabHelper* tab_helper() { return tab_helper_.get(); }
 
   TestTabInterface& tab_interface() { return *tab_interface_; }
 
@@ -110,12 +110,12 @@ class WaybackMachinePageActionControllerTest : public testing::Test {
   base::ScopedObservation<PageActionModelInterface, PageActionModelObserver>
       observation_{&observer_};
 
-  std::unique_ptr<BraveWaybackMachineTabHelper> tab_helper_;
+  std::unique_ptr<CruxWaybackMachineTabHelper> tab_helper_;
   std::unique_ptr<WaybackMachinePageActionController> controller_;
 };
 
 TEST_F(WaybackMachinePageActionControllerTest, HiddenWhenDisabledByPolicy) {
-  prefs()->SetBoolean(kBraveWaybackMachineEnabled, false);
+  prefs()->SetBoolean(kCruxWaybackMachineEnabled, false);
   tab_helper()->SetWaybackStateForTesting(WaybackState::kNeedToCheck);
 
   EXPECT_FALSE(observer().visible());

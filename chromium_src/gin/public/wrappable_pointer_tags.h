@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_CHROMIUM_SRC_GIN_PUBLIC_WRAPPABLE_POINTER_TAGS_H_
-#define BRAVE_CHROMIUM_SRC_GIN_PUBLIC_WRAPPABLE_POINTER_TAGS_H_
+#ifndef CRUX_CHROMIUM_SRC_GIN_PUBLIC_WRAPPABLE_POINTER_TAGS_H_
+#define CRUX_CHROMIUM_SRC_GIN_PUBLIC_WRAPPABLE_POINTER_TAGS_H_
 
 // clang-format off
 #define kTextInputControllerBindings  \
@@ -25,4 +25,4 @@
 
 #undef kTextInputControllerBindings
 
-#endif  // BRAVE_CHROMIUM_SRC_GIN_PUBLIC_WRAPPABLE_POINTER_TAGS_H_
+#endif  // CRUX_CHROMIUM_SRC_GIN_PUBLIC_WRAPPABLE_POINTER_TAGS_H_

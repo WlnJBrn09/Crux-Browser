@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/api_request_helper/api_request_helper.h"
+#include "crux/components/api_request_helper/api_request_helper.h"
 
 #include <string_view>
 #include <utility>
@@ -21,7 +21,7 @@
 #include "base/time/time.h"
 #include "base/timer/elapsed_timer.h"
 #include "base/trace_event/trace_event.h"
-#include "brave/components/api_request_helper/utils.h"
+#include "crux/components/api_request_helper/utils.h"
 #include "net/base/load_flags.h"
 #include "services/network/public/cpp/resource_request.h"
 #include "services/network/public/cpp/shared_url_loader_factory.h"
@@ -381,8 +381,8 @@ void APIRequestHelper::URLLoaderHandler::OnDataReceived(
     sse_parser_.Process(string_piece);
   } else {
     DVLOG(4) << "Chunk content: \n" << string_piece;
-    TRACE_EVENT0("brave", "APIRequestHelper_OnDataReceivedNoSSE");
-    ScopedPerfTracker tracker("Brave.APIRequestHelper.OnDataReceivedNoSSE");
+    TRACE_EVENT0("crux", "APIRequestHelper_OnDataReceivedNoSSE");
+    ScopedPerfTracker tracker("Crux.APIRequestHelper.OnDataReceivedNoSSE");
     if (MaybeAppendToErrorBodyBuffer(string_piece)) {
       std::move(resume).Run();
       return;
@@ -464,9 +464,9 @@ void APIRequestHelper::URLLoaderHandler::OnResponse(
 void APIRequestHelper::URLLoaderHandler::OnParseJsonResponse(
     APIRequestResult result,
     ValueOrError result_value) {
-  TRACE_EVENT1("brave", "APIRequestHelper_ProcessResultOnUI", "url",
+  TRACE_EVENT1("crux", "APIRequestHelper_ProcessResultOnUI", "url",
                result.final_url().spec());
-  ScopedPerfTracker tracker("Brave.APIRequestHelper.ProcessResultOnUI");
+  ScopedPerfTracker tracker("Crux.APIRequestHelper.ProcessResultOnUI");
   // TODO(petemill): Simplify by combining OnParseJsonResponse with the Json
   // response handler in ParseSSE.
   if (!result_value.has_value()) {

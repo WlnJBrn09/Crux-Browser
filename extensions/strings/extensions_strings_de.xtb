@@ -37,7 +37,7 @@
 <translation id="2327492829706409234">App aktivieren</translation>
 <translation id="2350172092385603347">Lokalisierung wurde verwendet, in der Manifest-Datei war jedoch kein Wert für "default_locale" angegeben.</translation>
 <translation id="2576842806987913196">Es ist bereits eine CRX-Datei mit diesem Namen vorhanden.</translation>
-<translation id="8808478386290700967">Brave Web Store</translation>
+<translation id="8808478386290700967">Crux Web Store</translation>
 <translation id="2678063897982469759">Wieder aktivieren</translation>
 <translation id="2743583586211388067">Der Zugriff auf diese Erweiterung wird durch die Richtlinie deiner Organisation zu Risiken bei der Nutzung von Erweiterungen blockiert.</translation>
 <translation id="2766161002040448006">Elternteil fragen</translation>
@@ -51,7 +51,7 @@
 <translation id="3144135466825225871">CRX-Datei konnte nicht ersetzt werden. Überprüfe, ob die Datei verwendet wird.</translation>
 <translation id="3163201441334626963">Unbekanntes Produkt <ph name="PRODUCT_ID"/> von Anbieter <ph name="VENDOR_ID"/></translation>
 <translation id="3174723475300476613">Der Zugriff auf diese Erweiterung wird von deiner Organisation blockiert.</translation>
-<translation id="3242289508736283383">App mit Manifest-Attribut „kiosk_only“ muss im Brave OS-Kioskmodus installiert werden</translation>
+<translation id="3242289508736283383">App mit Manifest-Attribut „kiosk_only“ muss im Crux OS-Kioskmodus installiert werden</translation>
 <translation id="3364986687961713424">Von deinem Administrator: <ph name="ADMIN_MESSAGE"/></translation>
 <translation id="3393440416772303020"><ph name="PRODUCT_NAME"/> (Seriennummer <ph name="SERIAL_NUMBER"/>)</translation>
 <translation id="3466070586188012397"><ph name="PRODUCT_NAME"/> von Anbieter <ph name="VENDOR_ID"/> (Seriennummer <ph name="SERIAL_NUMBER"/>)</translation>
@@ -75,7 +75,7 @@
 <translation id="471800408830181311">Privater Schlüssel konnte nicht ausgegeben werden.</translation>
 <translation id="4697713332140986770">Das Paket konnte nicht installiert werden, da der Prozess eines Dienstprogramms abgestürzt ist. Starte Crux neu und versuche es noch einmal.</translation>
 <translation id="4988792151665380515">Öffentlicher Schlüssel konnte nicht exportiert werden.</translation>
-<translation id="501057610015570208">App mit Manifest-Attribut „kiosk_only“ muss im Brave OS Flex-Kioskmodus installiert werden</translation>
+<translation id="501057610015570208">App mit Manifest-Attribut „kiosk_only“ muss im Crux OS Flex-Kioskmodus installiert werden</translation>
 <translation id="5026754133087629784">Web-Ansicht: <ph name="WEBVIEW_TAG_NAME"/></translation>
 <translation id="5027562294707732951">Erweiterung hinzufügen</translation>
 <translation id="5039804452771397117">Zulassen</translation>

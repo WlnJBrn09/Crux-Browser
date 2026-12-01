@@ -1,0 +1,125 @@
+# Copyright (c) 2022 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/. */
+
+import("//crux/components/crux_ads/buildflags/buildflags.gni")
+import("//crux/components/crux_rewards/core/buildflags/buildflags.gni")
+import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
+import("//testing/test.gni")
+
+assert(enable_crux_rewards)
+
+source_set("crux_rewards") {
+  sources = [
+    "creator_detection_script_injector.h",
+    "rewards_service_factory.h",
+  ]
+
+  deps = [
+    "//base",
+    "//crux/components/crux_rewards/content",
+    "//crux/components/script_injector/common/mojom",
+    "//chrome/browser/profiles",
+    "//components/keyed_service/content",
+    "//components/sessions",
+    "//content/public/browser",
+  ]
+}
+
+source_set("crux_rewards_impl") {
+  sources = [
+    "creator_detection_script_injector.cc",
+    "rewards_prefs_util.cc",
+    "rewards_prefs_util.h",
+    "rewards_service_factory.cc",
+  ]
+
+  public_deps = [ ":crux_rewards" ]
+
+  deps = [
+    ":util",
+    "//base",
+    "//crux/components/crux_policy:policy_initialization_waiter",
+    "//crux/components/crux_rewards/content",
+    "//crux/components/crux_rewards/core",
+    "//crux/components/crux_rewards/core:features",
+    "//crux/components/crux_rewards/resources/creator_detection:creator_detection_generated_grit",
+    "//crux/components/crux_wallet/common/buildflags",
+    "//chrome/browser:browser_process",
+    "//chrome/browser/bitmap_fetcher",
+    "//chrome/browser/favicon",
+    "//chrome/browser/policy",
+    "//chrome/browser/profiles",
+    "//chrome/common",
+    "//components/keyed_service/content",
+    "//components/policy/core/common",
+    "//components/prefs",
+    "//components/sessions",
+  ]
+
+  if (enable_crux_wallet) {
+    deps += [ "//crux/browser/crux_wallet" ]
+  }
+
+  if (is_android) {
+    sources += [
+      "android/crux_rewards_native_worker.cc",
+      "android/crux_rewards_native_worker.h",
+    ]
+    deps += [
+      "//crux/browser/crux_adaptive_captcha",
+      "//crux/components/crux_adaptive_captcha",
+      "//crux/components/crux_ads/buildflags",
+      "//crux/components/crux_ads/core/browser/service",
+      "//crux/components/crux_ads/core/mojom",
+      "//crux/components/crux_rewards/core/mojom",
+      "//chrome/android:chrome_jni_headers",
+      "//chrome/browser/profiles:profile",
+      "//content/public/browser",
+    ]
+
+    if (enable_crux_ads) {
+      deps += [
+        "//crux/browser/crux_ads",
+        "//crux/components/crux_ads/core/public:headers",
+      ]
+    }
+  }
+}
+
+source_set("tab_helper") {
+  sources = [
+    "rewards_tab_helper.cc",
+    "rewards_tab_helper.h",
+  ]
+
+  public_deps = [
+    ":crux_rewards",
+    "//base",
+    "//crux/components/crux_rewards/content",
+    "//chrome/browser/ui/tabs:tabs_public",
+    "//components/sessions",
+    "//ui/base/unowned_user_data",
+  ]
+
+  deps = [
+    "//crux/components/crux_rewards/core",
+    "//chrome/browser/profiles:profile",
+    "//components/tabs:public",
+    "//content/public/browser",
+  ]
+}
+
+source_set("util") {
+  sources = [
+    "rewards_util.cc",
+    "rewards_util.h",
+  ]
+
+  deps = [
+    "//crux/components/crux_rewards/core",
+    "//chrome/browser/profiles:profile",
+    "//components/prefs",
+  ]
+}

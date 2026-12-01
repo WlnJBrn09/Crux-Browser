@@ -7,8 +7,8 @@ source_set("ephemeral_storage") {
   sources = [
     "application_state_observer.cc",
     "application_state_observer.h",
-    "brave_ephemeral_storage_service_delegate.cc",
-    "brave_ephemeral_storage_service_delegate.h",
+    "crux_ephemeral_storage_service_delegate.cc",
+    "crux_ephemeral_storage_service_delegate.h",
     "browsing_history_cleaner.cc",
     "browsing_history_cleaner.h",
     "ephemeral_storage_service_factory.cc",
@@ -20,15 +20,15 @@ source_set("ephemeral_storage") {
     "tld_ephemeral_lifetime.h",
   ]
   public_deps = [
-    "//brave/components/brave_shields/core/browser",
+    "//crux/components/crux_shields/core/browser",
     "//chrome/browser/ui/browser_window",
     "//components/content_settings/core/browser:cookie_settings",
   ]
   deps = [
     "//base",
-    "//brave/browser/brave_shields",
-    "//brave/components/brave_shields/core/common",
-    "//brave/components/ephemeral_storage",
+    "//crux/browser/crux_shields",
+    "//crux/components/crux_shields/core/common",
+    "//crux/components/ephemeral_storage",
     "//chrome/browser:browser_process",
     "//chrome/browser/browsing_data:constants",
     "//chrome/browser/content_settings:content_settings_factory",
@@ -49,7 +49,7 @@ source_set("ephemeral_storage") {
     ]
   } else {
     deps += [
-      "//brave/browser/ui/tabs:tabs_public",
+      "//crux/browser/ui/tabs:tabs_public",
       "//chrome/browser/ui:browser_manager_service",
       "//chrome/browser/ui/tabs:tab_strip",
     ]
@@ -61,7 +61,7 @@ source_set("browser_tests") {
   defines = [ "HAS_OUT_OF_PROC_TEST_RUNNER" ]
 
   sources = []
-  deps = [ "//brave/browser:browser_process" ]
+  deps = [ "//crux/browser:browser_process" ]
 
   if (!is_android) {
     sources += [
@@ -80,14 +80,14 @@ source_set("browser_tests") {
 
     deps += [
       ":ephemeral_storage",
-      "//brave/browser",
-      "//brave/browser/brave_shields",
-      "//brave/browser/brave_shields:test_support",
-      "//brave/components/brave_component_updater/browser",
-      "//brave/components/brave_shields/content/browser",
-      "//brave/components/brave_shields/core/browser",
-      "//brave/components/brave_shields/core/common",
-      "//brave/components/ephemeral_storage",
+      "//crux/browser",
+      "//crux/browser/crux_shields",
+      "//crux/browser/crux_shields:test_support",
+      "//crux/components/crux_component_updater/browser",
+      "//crux/components/crux_shields/content/browser",
+      "//crux/components/crux_shields/core/browser",
+      "//crux/components/crux_shields/core/common",
+      "//crux/components/ephemeral_storage",
       "//chrome/browser",
       "//chrome/browser/content_settings:content_settings_factory",
       "//chrome/browser/prefs:util",
@@ -119,11 +119,11 @@ source_set("unit_tests") {
   deps = [
     ":ephemeral_storage",
     "//base/test:test_support",
-    "//brave/browser/brave_shields",
-    "//brave/components/brave_shields/core/browser",
-    "//brave/components/brave_shields/core/common",
-    "//brave/components/content_settings/core/common",
-    "//brave/components/ephemeral_storage",
+    "//crux/browser/crux_shields",
+    "//crux/components/crux_shields/core/browser",
+    "//crux/components/crux_shields/core/common",
+    "//crux/components/content_settings/core/common",
+    "//crux/components/ephemeral_storage",
     "//chrome/browser",
     "//chrome/browser/content_settings:content_settings_factory",
     "//chrome/browser/prefs",

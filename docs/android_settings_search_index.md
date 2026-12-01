@@ -6,7 +6,7 @@ subclass must declare a `SEARCH_INDEX_DATA_PROVIDER` field and register it in
 the central registry. A presubmit check enforcing this was added in Chromium
 cr146.
 
-This document explains how to implement this for Brave-specific fragments.
+This document explains how to implement this for Crux-specific fragments.
 
 ## Overview
 
@@ -39,17 +39,17 @@ public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
                 MyFragment.class.getName(), BaseSearchIndexProvider.INDEX_OPT_OUT);
 ```
 
-Examples: `BraveSyncScreensPreference`, `BraveWalletNetworksPreferenceFragment`,
+Examples: `CruxSyncScreensPreference`, `CruxWalletNetworksPreferenceFragment`,
 `BlockedCredentialFragmentView`, `QuickSearchEnginesFragment`.
 
 ---
 
-### Pattern 2: No `initPreferenceXml` override (Brave sub-screens in `brave_main_preferences.xml`)
+### Pattern 2: No `initPreferenceXml` override (Crux sub-screens in `crux_main_preferences.xml`)
 
-Use when the fragment is reachable from `brave_main_preferences.xml` **and** its
+Use when the fragment is reachable from `crux_main_preferences.xml` **and** its
 entry has a correct `android:fragment` attribute.
-`BraveMainPreferencesBase.SEARCH_INDEX_DATA_PROVIDER` processes
-`brave_main_preferences.xml` via `PreferenceParser.parseAndPopulate`, which
+`CruxMainPreferencesBase.SEARCH_INDEX_DATA_PROVIDER` processes
+`crux_main_preferences.xml` via `PreferenceParser.parseAndPopulate`, which
 creates the parent entry. `resolveIndex()` then establishes the child–parent
 link automatically from the `android:fragment` value — no `initPreferenceXml`
 override is needed.
@@ -63,7 +63,7 @@ public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
             public void updateDynamicPreferences(
                     Context context, SettingsIndexData indexData) {
                 // Remove prefs that are hidden by feature flags, policies, etc.
-                if (!ChromeFeatureList.isEnabled(BraveFeatureList.MY_FEATURE)) {
+                if (!ChromeFeatureList.isEnabled(CruxFeatureList.MY_FEATURE)) {
                     indexData.removeEntryForKey(MainSettings.class.getName(), PREF_MY_KEY);
                     return;
                 }
@@ -72,9 +72,9 @@ public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
         };
 ```
 
-Examples: `BraveLeoPreferences`, `BravePlaylistPreferences`,
-`BravePrivacySettings`, `BraveSearchEnginesPreferences`,
-`BraveWalletPreferences`, `BraveVpnPreferences`.
+Examples: `CruxLeoPreferences`, `CruxPlaylistPreferences`,
+`CruxPrivacySettings`, `CruxSearchEnginesPreferences`,
+`CruxWalletPreferences`, `CruxVpnPreferences`.
 
 ---
 
@@ -83,17 +83,17 @@ Examples: `BraveLeoPreferences`, `BravePlaylistPreferences`,
 Use when the child–parent link **cannot** be established automatically from XML.
 This happens in two cases:
 
-- The entry in `brave_main_preferences.xml` has **no `android:fragment`** (e.g.
-  `brave_origin` uses a runtime click listener instead of fragment navigation).
-- The upstream XML references a **different class** than the Brave fragment
-  (e.g. the `passwords` entry uses `BravePasswordsPreference` — a custom
+- The entry in `crux_main_preferences.xml` has **no `android:fragment`** (e.g.
+  `crux_origin` uses a runtime click listener instead of fragment navigation).
+- The upstream XML references a **different class** than the Crux fragment
+  (e.g. the `passwords` entry uses `CruxPasswordsPreference` — a custom
   `Preference` subclass with no `android:fragment` — so `resolveIndex()` never
   finds a link to `PasswordSettings`).
 
 ```java
 public static final ChromeBaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
         new ChromeBaseSearchIndexProvider(
-                MyBraveFragment.class.getName(), R.xml.my_brave_preferences) {
+                MyCruxFragment.class.getName(), R.xml.my_crux_preferences) {
 
             @Override
             public void initPreferenceXml(
@@ -104,7 +104,7 @@ public static final ChromeBaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
                 super.initPreferenceXml(context, profile, indexData, providerMap);
                 String parentId = PreferenceParser.createUniqueId(
                         MainSettings.class.getName(), PREF_MY_KEY);
-                indexData.addChildParentLink(MyBraveFragment.class.getName(), parentId);
+                indexData.addChildParentLink(MyCruxFragment.class.getName(), parentId);
             }
         };
 ```
@@ -113,7 +113,7 @@ Use `ChromeBaseSearchIndexProvider` (instead of `BaseSearchIndexProvider`) when
 you need access to a `Profile` in `initPreferenceXml` or
 `updateDynamicPreferences`.
 
-Examples: `BraveOriginPreferences`, `PasswordSettings`.
+Examples: `CruxOriginPreferences`, `PasswordSettings`.
 
 ---
 
@@ -122,7 +122,7 @@ Examples: `BraveOriginPreferences`, `PasswordSettings`.
 ### Removing a preference gated by a feature flag
 
 ```java
-if (!ChromeFeatureList.isEnabled(BraveFeatureList.MY_FEATURE)) {
+if (!ChromeFeatureList.isEnabled(CruxFeatureList.MY_FEATURE)) {
     indexData.removeEntryForKey(MyFragment.class.getName(), PREF_MY_KEY);
 }
 ```
@@ -133,7 +133,7 @@ Remove the **parent entry** — `resolveIndex()` will automatically prune all
 child entries as orphans:
 
 ```java
-if (!ChromeFeatureList.isEnabled(BraveFeatureList.MY_FEATURE)) {
+if (!ChromeFeatureList.isEnabled(CruxFeatureList.MY_FEATURE)) {
     indexData.removeEntryForKey(MainSettings.class.getName(), PREF_MY_KEY);
     return;
 }
@@ -166,16 +166,16 @@ These are automatically excluded from the index — no explicit removal needed.
 
 ## Registering in the registry
 
-All Brave providers are added to a **single line** in
+All Crux providers are added to a **single line** in
 `chrome/android/java/src/org/chromium/chrome/browser/settings/search/SearchIndexProviderRegistry.java`.
-This file lives outside the brave repo and is maintained as a patch, so keeping
-all Brave entries on one `+` line minimises upgrade friction.
+This file lives outside the crux repo and is maintained as a patch, so keeping
+all Crux entries on one `+` line minimises upgrade friction.
 
-Add your provider to the end of the existing Brave one-liner (before
+Add your provider to the end of the existing Crux one-liner (before
 `TracingCategoriesSettings`):
 
 ```java
-// existing Brave entries ..., org.chromium.chrome.browser.settings.MyFragment.SEARCH_INDEX_DATA_PROVIDER,
+// existing Crux entries ..., org.chromium.chrome.browser.settings.MyFragment.SEARCH_INDEX_DATA_PROVIDER,
 ```
 
 ---
@@ -231,10 +231,10 @@ class name and causing a spurious "Provider not registered" warning.
 /** FooFragment is responsible for rendering... */
 ```
 
-### `brave_main_preferences.xml` requires correct `android:fragment`
+### `crux_main_preferences.xml` requires correct `android:fragment`
 
-`BraveMainPreferencesBase.SEARCH_INDEX_DATA_PROVIDER` processes
-`brave_main_preferences.xml` via `PreferenceParser.parseAndPopulate`. For each
+`CruxMainPreferencesBase.SEARCH_INDEX_DATA_PROVIDER` processes
+`crux_main_preferences.xml` via `PreferenceParser.parseAndPopulate`. For each
 entry with a correct `android:fragment`, `resolveIndex()` establishes the
 child–parent link automatically. If `android:fragment` is missing or wrong, the
 link is never established and the fragment's entries are pruned as orphans — use
@@ -251,29 +251,29 @@ clicking it does nothing.
 **Fix:** double-check the fully-qualified class name in the XML matches the
 actual fragment class.
 
-### Remove the upstream provider when Brave replaces an upstream fragment
+### Remove the upstream provider when Crux replaces an upstream fragment
 
-When a Brave fragment fully replaces an upstream one (e.g.
-`BraveMainPreferencesBase` replaces `MainSettings`, `BravePrivacySettings`
+When a Crux fragment fully replaces an upstream one (e.g.
+`CruxMainPreferencesBase` replaces `MainSettings`, `CruxPrivacySettings`
 replaces `PrivacySettings`), **remove the upstream `SEARCH_INDEX_DATA_PROVIDER`
-from `SearchIndexProviderRegistry`** and register only the Brave one.
+from `SearchIndexProviderRegistry`** and register only the Crux one.
 
 If both are registered, the upstream provider still runs and its
 `updateDynamicPreferences` may call `updateEntrySummaryForKey` on entries that
-the Brave provider has already removed with `removeEntry`. At that point
+the Crux provider has already removed with `removeEntry`. At that point
 `resolveIndex()` has pruned those entries and the upstream call throws
 `IllegalStateException: Existing ID cannot be found`.
 
 Concretely:
 
 - `MainSettings.SEARCH_INDEX_DATA_PROVIDER` is replaced by
-  `BraveMainPreferencesBase.SEARCH_INDEX_DATA_PROVIDER`, which internally calls
-  the upstream `updateDynamicPreferences` first and then applies Brave-specific
+  `CruxMainPreferencesBase.SEARCH_INDEX_DATA_PROVIDER`, which internally calls
+  the upstream `updateDynamicPreferences` first and then applies Crux-specific
   removals on top.
 - `PrivacySettings.SEARCH_INDEX_DATA_PROVIDER` is replaced by
-  `BravePrivacySettings.SEARCH_INDEX_DATA_PROVIDER`. Keeping the upstream one
+  `CruxPrivacySettings.SEARCH_INDEX_DATA_PROVIDER`. Keeping the upstream one
   would cause it to call `updateEntrySummaryForKey("privacy_sandbox")` after
-  `BraveMainPreferencesBase` has already removed the `"privacy"` parent entry,
+  `CruxMainPreferencesBase` has already removed the `"privacy"` parent entry,
   crashing the index build.
 
 ### Leaf prefs with no sub-screen are non-clickable in search results
@@ -285,19 +285,19 @@ to — clicking the search result does nothing.
 Chrome never places such leaf preferences directly in main settings, so there is
 no upstream infrastructure for handling them. **Remove them from the index.**
 
-The following prefs in `brave_main_preferences.xml` are excluded for this reason
-in `BraveMainPreferencesBase.SEARCH_INDEX_DATA_PROVIDER`:
+The following prefs in `crux_main_preferences.xml` are excluded for this reason
+in `CruxMainPreferencesBase.SEARCH_INDEX_DATA_PROVIDER`:
 
 | Key                             | Description                                                             |
 | ------------------------------- | ----------------------------------------------------------------------- |
-| `closing_all_tabs_closes_brave` | Toggle switch — no sub-screen                                           |
-| `rate_brave`                    | Rate-app action — no sub-screen                                         |
+| `closing_all_tabs_closes_crux` | Toggle switch — no sub-screen                                           |
+| `rate_crux`                    | Rate-app action — no sub-screen                                         |
 | `home_screen_widget`            | Conditionally excluded when `isRequestPinAppWidgetSupported()` is false |
 
-### Upstream XML references upstream class, not Brave subclass
+### Upstream XML references upstream class, not Crux subclass
 
-When Brave subclasses an upstream fragment (e.g.
-`BravePrivacySettings extends PrivacySettings`), the upstream XML still has
+When Crux subclasses an upstream fragment (e.g.
+`CruxPrivacySettings extends PrivacySettings`), the upstream XML still has
 `android:fragment="...PrivacySettings"`. The recursive link resolution follows
-the upstream class, not the Brave one. Use `addChildParentLink` in
-`initPreferenceXml` to wire up the Brave subclass explicitly.
+the upstream class, not the Crux one. Use `addChildParentLink` in
+`initPreferenceXml` to wire up the Crux subclass explicitly.

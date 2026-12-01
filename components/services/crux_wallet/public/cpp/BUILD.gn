@@ -1,0 +1,44 @@
+# Copyright (c) 2024 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+source_set("cpp") {
+  visibility = [
+    ":unit_tests",
+    "//crux/components/crux_wallet/browser:*",
+    "//chrome/utility:*",
+  ]
+
+  sources = [
+    "crux_wallet_utils_service.cc",
+    "crux_wallet_utils_service.h",
+    "crux_wallet_utils_service_in_process_launcher.cc",
+    "crux_wallet_utils_service_in_process_launcher.h",
+  ]
+
+  deps = [
+    "//crux/components/services/crux_wallet:lib",
+    "//crux/components/services/crux_wallet/public/mojom",
+    "//crux/components/services/crux_wallet/zcash:zcash_decoder",
+    "//mojo/public/cpp/bindings",
+  ]
+
+  if (!is_ios) {
+    deps += [ "//crux/components/services/crux_wallet/content" ]
+  }
+}
+
+source_set("unit_tests") {
+  testonly = true
+  sources = [ "crux_wallet_utils_service_unittest.cc" ]
+
+  deps = [
+    ":cpp",
+    "//base/test:test_support",
+    "//crux/components/services/crux_wallet/public/cpp/utils",
+    "//crux/components/services/crux_wallet/public/mojom",
+    "//crux/components/services/crux_wallet/public/proto:zcash_proto",
+    "//testing/gtest",
+  ]
+}

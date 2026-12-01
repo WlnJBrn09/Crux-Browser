@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/dialogs/outdated_upgrade_bubble.cc b/chrome/browser/ui/dialogs/outdated_upgrade_bubble.cc
-index 8451b3cf2ba3479210c715de4050c2e578463fd5..418090960b7dcaa93c5fb8b19f206d52cd537d14 100644
+index 8451b3cf2ba3479210c715de4050c2e578463fd5..9e8874f13fba68f89ded46e486e564afe69002e4 100644
 --- a/chrome/browser/ui/dialogs/outdated_upgrade_bubble.cc
 +++ b/chrome/browser/ui/dialogs/outdated_upgrade_bubble.cc
 @@ -104,8 +104,7 @@ void ShowOutdatedUpgradeBubble(BrowserWindowInterface* browser,
@@ -8,7 +8,7 @@ index 8451b3cf2ba3479210c715de4050c2e578463fd5..418090960b7dcaa93c5fb8b19f206d52
  
 -  auto update_url = std::string(kUpdateBrowserRedirectUrl) +
 -                    GetUpdateUrlChannelSuffix(chrome::GetChannel());
-+  auto update_url = BraveGetUpdateUrl().spec();
++  auto update_url = CruxGetUpdateUrl().spec();
  
    auto dialog_model =
        ui::DialogModel::Builder()

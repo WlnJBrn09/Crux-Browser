@@ -1,0 +1,37 @@
+# Copyright (c) 2026 The Crux Browser Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+source_set("prefs") {
+  sources = [
+    "crux_mouse_prefs.cc",
+    "crux_mouse_prefs.h",
+  ]
+  public_deps = [ "//crux/components/crux_mouse/common" ]
+  deps = [
+    "//components/pref_registry",
+    "//components/prefs",
+  ]
+}
+
+if (is_linux) {
+  source_set("crux_mouse") {
+    sources = [
+      "crux_mouse_controller.cc",
+      "crux_mouse_controller.h",
+    ]
+    public_deps = [
+      ":prefs",
+      "//base",
+      "//ui/events",
+    ]
+    deps = [
+      "//chrome/browser/profiles:profile",
+      "//chrome/browser/ui/browser_window",
+      "//components/prefs",
+      "//ui/aura",
+      "//ui/platform_window",
+    ]
+  }
+}

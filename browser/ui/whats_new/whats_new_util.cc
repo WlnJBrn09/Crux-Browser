@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/whats_new/whats_new_util.h"
+#include "crux/browser/ui/whats_new/whats_new_util.h"
 
 #include <algorithm>
 #include <array>
@@ -17,8 +17,8 @@
 #include "base/notreached.h"
 #include "base/strings/string_number_conversions.h"
 #include "base/version.h"
-#include "brave/browser/ui/whats_new/pref_names.h"
-#include "brave/components/l10n/common/locale_util.h"
+#include "crux/browser/ui/whats_new/pref_names.h"
+#include "crux/components/l10n/common/locale_util.h"
 #include "chrome/browser/profiles/chrome_version_service.h"
 #include "chrome/browser/profiles/profile_manager.h"
 #include "chrome/browser/ui/browser_tabstrip.h"
@@ -38,15 +38,15 @@ double g_testing_major_version = 0;
 
 // |version| has four components like 111.1.51.34.
 // First one is upstream's major version.
-// Brave's major version is second and third component like 1.51.
+// Crux's major version is second and third component like 1.51.
 // Ignored fourth number as it's build number.
-std::optional<double> GetBraveMajorVersionAsDouble(
+std::optional<double> GetCruxMajorVersionAsDouble(
     const base::Version& version) {
-  double brave_major_version;
+  double crux_major_version;
   CHECK(base::StringToDouble(absl::StrFormat("%d.%d", version.components()[1],
                                              version.components()[2]),
-                             &brave_major_version));
-  return brave_major_version;
+                             &crux_major_version));
+  return crux_major_version;
 }
 
 // Returns 1.xx or 2.xx as double.
@@ -59,7 +59,7 @@ std::optional<double> GetCurrentBrowserVersion() {
   CHECK(version.IsValid());
   CHECK_EQ(version.components().size(), 4ul);
 
-  return GetBraveMajorVersionAsDouble(version);
+  return GetCruxMajorVersionAsDouble(version);
 }
 
 bool DoesUserGetMajorUpdateSinceInstall() {
@@ -79,7 +79,7 @@ bool DoesUserGetMajorUpdateSinceInstall() {
   }
 
   const auto current_version = GetCurrentBrowserVersion();
-  const auto profile_created_version = GetBraveMajorVersionAsDouble(
+  const auto profile_created_version = GetCruxMajorVersionAsDouble(
       base::Version(ChromeVersionService::GetVersion(profile->GetPrefs())));
   if (!current_version || !profile_created_version) {
     return false;
@@ -135,7 +135,7 @@ void SetCurrentVersionForTesting(double major_version) {
   g_testing_major_version = major_version;
 }
 
-bool ShouldShowBraveWhatsNewForState(PrefService* local_state) {
+bool ShouldShowCruxWhatsNewForState(PrefService* local_state) {
   if (!DoesUserGetMajorUpdateSinceInstall()) {
     VLOG(2) << __func__ << " : This user doesn't get major update yet.";
     return false;
@@ -147,7 +147,7 @@ bool ShouldShowBraveWhatsNewForState(PrefService* local_state) {
   constexpr std::array<const char*, 8> kSupportedLanguages = {
       "en", "zh", "fr", "de", "ja", "ko", "pt", "es"};
   const std::string default_lang_code =
-      brave_l10n::GetDefaultISOLanguageCodeString();
+      crux_l10n::GetDefaultISOLanguageCodeString();
   if (std::ranges::find(kSupportedLanguages, default_lang_code) ==
       std::end(kSupportedLanguages)) {
     VLOG(2) << __func__ << " Not supported language - " << default_lang_code;
@@ -191,10 +191,10 @@ void RegisterLocalStatePrefs(PrefRegistrySimple* registry) {
   registry->RegisterDoublePref(prefs::kWhatsNewLastVersion, 0);
 }
 
-void StartBraveWhatsNew(BrowserWindowInterface* browser) {
-  constexpr char kBraveWhatsNewURL[] = "https://brave.com/whats-new/";
+void StartCruxWhatsNew(BrowserWindowInterface* browser) {
+  constexpr char kCruxWhatsNewURL[] = "https://brave.com/whats-new/";
   // Load whats-new url in the first foreground tab.
-  chrome::AddTabAt(browser, GURL(kBraveWhatsNewURL), 0, true);
+  chrome::AddTabAt(browser, GURL(kCruxWhatsNewURL), 0, true);
   browser->GetTabStripModel()->ActivateTabAt(
       browser->GetTabStripModel()->IndexOfFirstNonPinnedTab());
 }

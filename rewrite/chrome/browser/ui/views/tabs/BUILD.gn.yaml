@@ -4,9 +4,9 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Depend on the Brave tabs component
+  - description: Depend on the Crux tabs component
     insert_into_list:
       target: base
       list_name: deps
       values:
-        - //brave/components/tabs
+        - //crux/components/tabs

@@ -1,0 +1,5 @@
+include_rules = [
+  "+crux/components/crux_rewards/core/engine",
+  "+crux/components/crux_rewards/resources",
+  "+crux/components/script_injector/common",
+]

@@ -7,7 +7,7 @@ import {PolymerElement} from 'chrome://resources/polymer/v3_0/polymer/polymer_bu
 
 import {getTemplate} from './ad_block_only_mode_page.html.js'
 
-class BraveSettingsAdBlockOnlyModePage extends PolymerElement {
+class CruxSettingsAdBlockOnlyModePage extends PolymerElement {
   static get is() {
     return 'settings-ad-block-only-mode-page'
   }
@@ -17,5 +17,5 @@ class BraveSettingsAdBlockOnlyModePage extends PolymerElement {
   }
 }
 
-customElements.define(BraveSettingsAdBlockOnlyModePage.is,
-                      BraveSettingsAdBlockOnlyModePage);
+customElements.define(CruxSettingsAdBlockOnlyModePage.is,
+                      CruxSettingsAdBlockOnlyModePage);

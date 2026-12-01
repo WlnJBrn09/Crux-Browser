@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_HISTORY_CORE_BROWSER_FEATURES_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_HISTORY_CORE_BROWSER_FEATURES_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_HISTORY_CORE_BROWSER_FEATURES_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_HISTORY_CORE_BROWSER_FEATURES_H_
 
 #include <components/history/core/browser/features.h>  // IWYU pragma: export
 
@@ -17,4 +17,4 @@ BASE_DECLARE_FEATURE(kHistoryMoreSearchResults);
 
 }  // namespace history
 
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_HISTORY_CORE_BROWSER_FEATURES_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_HISTORY_CORE_BROWSER_FEATURES_H_

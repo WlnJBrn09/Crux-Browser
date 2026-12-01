@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_NTP_CUSTOM_IMAGES_SOURCE_H_
-#define BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_NTP_CUSTOM_IMAGES_SOURCE_H_
+#ifndef CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_NTP_CUSTOM_IMAGES_SOURCE_H_
+#define CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_NTP_CUSTOM_IMAGES_SOURCE_H_
 
 #include <string>
 
@@ -18,13 +18,13 @@ class FilePath;
 
 namespace ntp_background_images {
 
-class BraveNTPCustomBackgroundService;
+class CruxNTPCustomBackgroundService;
 
 // This serves background image data.
 class NTPCustomImagesSource : public content::URLDataSource {
  public:
   explicit NTPCustomImagesSource(
-      BraveNTPCustomBackgroundService* custom_background_service);
+      CruxNTPCustomBackgroundService* custom_background_service);
   ~NTPCustomImagesSource() override;
 
   NTPCustomImagesSource(const NTPCustomImagesSource&) = delete;
@@ -43,7 +43,7 @@ class NTPCustomImagesSource : public content::URLDataSource {
                     GotDataCallback callback);
   void OnGotImageFile(GotDataCallback callback, const std::string& input);
 
-  raw_ptr<BraveNTPCustomBackgroundService, DanglingUntriaged>
+  raw_ptr<CruxNTPCustomBackgroundService, DanglingUntriaged>
       custom_background_service_ = nullptr;  // Not owned.
 
   base::WeakPtrFactory<NTPCustomImagesSource> weak_factory_{this};
@@ -51,4 +51,4 @@ class NTPCustomImagesSource : public content::URLDataSource {
 
 }  // namespace ntp_background_images
 
-#endif  // BRAVE_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_NTP_CUSTOM_IMAGES_SOURCE_H_
+#endif  // CRUX_COMPONENTS_NTP_BACKGROUND_IMAGES_BROWSER_NTP_CUSTOM_IMAGES_SOURCE_H_

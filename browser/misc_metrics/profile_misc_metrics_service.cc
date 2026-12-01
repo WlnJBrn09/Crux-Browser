@@ -3,26 +3,26 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/misc_metrics/profile_misc_metrics_service.h"
+#include "crux/browser/misc_metrics/profile_misc_metrics_service.h"
 
 #include "base/feature_list.h"
 #include "base/metrics/histogram_macros.h"
-#include "brave/browser/brave_browser_process.h"
-#include "brave/browser/brave_stats/first_run_util.h"
-#include "brave/browser/misc_metrics/fingerprint_frequency_metrics.h"
-#include "brave/browser/misc_metrics/media_session_metrics_impl.h"
-#include "brave/browser/misc_metrics/process_misc_metrics.h"
-#include "brave/browser/misc_metrics/profile_new_tab_metrics.h"
-#include "brave/browser/misc_metrics/theme_metrics.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/brave_ads/buildflags/buildflags.h"
-#include "brave/components/brave_shields/core/common/pref_names.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/misc_metrics/autofill_metrics.h"
-#include "brave/components/misc_metrics/features.h"
-#include "brave/components/misc_metrics/language_metrics.h"
-#include "brave/components/misc_metrics/page_metrics.h"
-#include "brave/components/misc_metrics/pref_names.h"
+#include "crux/browser/crux_browser_process.h"
+#include "crux/browser/crux_stats/first_run_util.h"
+#include "crux/browser/misc_metrics/fingerprint_frequency_metrics.h"
+#include "crux/browser/misc_metrics/media_session_metrics_impl.h"
+#include "crux/browser/misc_metrics/process_misc_metrics.h"
+#include "crux/browser/misc_metrics/profile_new_tab_metrics.h"
+#include "crux/browser/misc_metrics/theme_metrics.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/crux_ads/buildflags/buildflags.h"
+#include "crux/components/crux_shields/core/common/pref_names.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/misc_metrics/autofill_metrics.h"
+#include "crux/components/misc_metrics/features.h"
+#include "crux/components/misc_metrics/language_metrics.h"
+#include "crux/components/misc_metrics/page_metrics.h"
+#include "crux/components/misc_metrics/pref_names.h"
 #include "chrome/browser/autofill/personal_data_manager_factory.h"
 #include "chrome/browser/bookmarks/bookmark_model_factory.h"
 #include "chrome/browser/browser_process.h"
@@ -37,18 +37,18 @@
 #include "content/public/browser/browser_context.h"
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
-#include "brave/components/ai_chat/core/browser/ai_chat_metrics.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_metrics.h"
 #endif  // BUILDFLAG(ENABLE_AI_CHAT)
 
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
-#include "brave/components/brave_ads/core/public/prefs/pref_names.h"
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+#if BUILDFLAG(ENABLE_CRUX_ADS)
+#include "crux/components/crux_ads/core/public/prefs/pref_names.h"
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
 
 #if BUILDFLAG(IS_ANDROID)
-#include "brave/browser/misc_metrics/misc_android_metrics.h"
-#include "brave/browser/search_engines/search_engine_tracker.h"
+#include "crux/browser/misc_metrics/misc_android_metrics.h"
+#include "crux/browser/search_engines/search_engine_tracker.h"
 #else
-#include "brave/browser/misc_metrics/extension_metrics.h"
+#include "crux/browser/misc_metrics/extension_metrics.h"
 #include "extensions/browser/extension_registry_factory.h"
 #endif
 
@@ -62,7 +62,7 @@ ProfileMiscMetricsService::ProfileMiscMetricsService(
     language_metrics_ = std::make_unique<LanguageMetrics>(profile_prefs_);
     pref_change_registrar_.Init(profile_prefs_);
     pref_change_registrar_.Add(
-        brave_shields::prefs::kAdBlockDeveloperMode,
+        crux_shields::prefs::kAdBlockDeveloperMode,
         base::BindRepeating(&ProfileMiscMetricsService::ReportSimpleMetrics,
                             base::Unretained(this)));
 #if BUILDFLAG(ENABLE_AI_CHAT)
@@ -84,7 +84,7 @@ ProfileMiscMetricsService::ProfileMiscMetricsService(
       HostContentSettingsMapFactory::GetForProfile(context);
   auto* bookmark_model = BookmarkModelFactory::GetForBrowserContext(context);
 
-  auto* process_misc_metrics = g_brave_browser_process->process_misc_metrics();
+  auto* process_misc_metrics = g_crux_browser_process->process_misc_metrics();
   auto* template_url_service =
       TemplateURLServiceFactory::GetForProfile(profile);
   if (history_service && host_content_settings_map && process_misc_metrics) {
@@ -92,14 +92,14 @@ ProfileMiscMetricsService::ProfileMiscMetricsService(
         local_state, profile_prefs_, host_content_settings_map, history_service,
         bookmark_model, process_misc_metrics->default_browser_monitor(),
         process_misc_metrics->media_session_metrics(), template_url_service,
-        base::BindRepeating(&brave_stats::GetFirstRunTime,
+        base::BindRepeating(&crux_stats::GetFirstRunTime,
                             base::Unretained(local_state)));
   }
 #if BUILDFLAG(IS_ANDROID)
   auto* search_engine_tracker =
       SearchEngineTrackerFactory::GetInstance()->GetForBrowserContext(context);
   misc_android_metrics_ = std::make_unique<MiscAndroidMetrics>(
-      local_state, g_brave_browser_process->process_misc_metrics(),
+      local_state, g_crux_browser_process->process_misc_metrics(),
       search_engine_tracker, template_url_service, page_metrics_.get());
 #else
   extensions::ExtensionRegistry* extension_registry =
@@ -117,12 +117,12 @@ ProfileMiscMetricsService::ProfileMiscMetricsService(
         prefs::kSearchSuggestEnabled,
         base::BindRepeating(&ProfileMiscMetricsService::ReportSimpleMetrics,
                             base::Unretained(this)));
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
+#if BUILDFLAG(ENABLE_CRUX_ADS)
     pref_change_registrar_.Add(
-        brave_ads::prefs::kSponsoredEnabled,
+        crux_ads::prefs::kSponsoredEnabled,
         base::BindRepeating(&ProfileMiscMetricsService::ReportSimpleMetrics,
                             base::Unretained(this)));
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
   }
 #endif
   auto* personal_data_manager =
@@ -165,15 +165,15 @@ void ProfileMiscMetricsService::ReportSimpleMetrics() {
       kSearchSuggestEnabledHistogramName,
       profile_prefs_->GetBoolean(prefs::kSearchSuggestEnabled));
   bool shields_dev_mode_enabled =
-      profile_prefs_->GetBoolean(brave_shields::prefs::kAdBlockDeveloperMode);
+      profile_prefs_->GetBoolean(crux_shields::prefs::kAdBlockDeveloperMode);
   UMA_HISTOGRAM_EXACT_LINEAR(kShieldsDevModeEnabledHistogramName,
                              shields_dev_mode_enabled ? 1 : INT_MAX - 1, 2);
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
+#if BUILDFLAG(ENABLE_CRUX_ADS)
   bool sponsored_ads_enabled =
-      profile_prefs_->GetBoolean(brave_ads::prefs::kSponsoredEnabled);
+      profile_prefs_->GetBoolean(crux_ads::prefs::kSponsoredEnabled);
 #else
   bool sponsored_ads_enabled = false;
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
   UMA_HISTOGRAM_EXACT_LINEAR(kSponsoredAdsEnabledHistogramName,
                              sponsored_ads_enabled ? INT_MAX - 1 : 0, 2);
 }

@@ -28,7 +28,7 @@ substitutions:
       line: 'int selected_index = GetNavigationIndexToSelect(tab);'
       code: |2-
 
-            if (BraveIsScheduledForCleanup(
+            if (CruxIsScheduledForCleanup(
                     tab.navigations[selected_index].virtual_url(), profile_)) {
               return;
             }
@@ -40,13 +40,13 @@ substitutions:
     add_after_line:
       line: 'const GURL& url = startup_tab.url;'
       code: |2-
-              if (BraveIsScheduledForCleanup(url, profile_)) {
+              if (CruxIsScheduledForCleanup(url, profile_)) {
                 continue;
               }
   - description: 'Modify navigation params before Navigate call for startup tab'
     regex:
       pattern: 'Navigate(&params);'
-      replace: 'BraveNavigateStartupTab(startup_tab, browser, params);'
+      replace: 'CruxNavigateStartupTab(startup_tab, browser, params);'
   - description: |-
       Add an empty fallback tab if all startup URLs were skipped
 

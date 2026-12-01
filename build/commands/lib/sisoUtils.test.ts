@@ -43,7 +43,7 @@ describe('writeSisoRc', () => {
   beforeEach(() => {
     mockConfig()
 
-    tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'brave-siso-utils-'))
+    tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'crux-siso-utils-'))
     sisoRcPath = path.join(tmpDir, 'build', 'config', 'siso', '.sisorc')
     fs.mkdirSync(path.dirname(sisoRcPath), { recursive: true })
 

@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_CHALLENGE_BYPASS_RISTRETTO_SIGNING_KEY_H_
-#define BRAVE_COMPONENTS_CHALLENGE_BYPASS_RISTRETTO_SIGNING_KEY_H_
+#ifndef CRUX_COMPONENTS_CHALLENGE_BYPASS_RISTRETTO_SIGNING_KEY_H_
+#define CRUX_COMPONENTS_CHALLENGE_BYPASS_RISTRETTO_SIGNING_KEY_H_
 
 #include <string>
 
@@ -12,7 +12,7 @@
 #include "base/memory/ref_counted.h"
 #include "base/memory/scoped_refptr.h"
 #include "base/types/expected.h"
-#include "brave/components/challenge_bypass_ristretto/rust/cxx/src/lib.rs.h"
+#include "crux/components/challenge_bypass_ristretto/rust/cxx/src/lib.rs.h"
 
 namespace challenge_bypass_ristretto {
 
@@ -55,4 +55,4 @@ class COMPONENT_EXPORT(CHALLENGE_BYPASS_RISTRETTO) SigningKey {
 
 }  // namespace challenge_bypass_ristretto
 
-#endif  // BRAVE_COMPONENTS_CHALLENGE_BYPASS_RISTRETTO_SIGNING_KEY_H_
+#endif  // CRUX_COMPONENTS_CHALLENGE_BYPASS_RISTRETTO_SIGNING_KEY_H_

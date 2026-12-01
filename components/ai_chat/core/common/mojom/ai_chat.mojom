@@ -5,9 +5,9 @@
 
 module ai_chat.mojom;
 
-import "brave/components/ai_chat/core/common/mojom/common.mojom";
-import "brave/components/ai_chat/core/common/mojom/untrusted_frame.mojom";
-import "brave/components/ai_chat/core/common/mojom/tab_tracker.mojom";
+import "crux/components/ai_chat/core/common/mojom/common.mojom";
+import "crux/components/ai_chat/core/common/mojom/untrusted_frame.mojom";
+import "crux/components/ai_chat/core/common/mojom/tab_tracker.mojom";
 import "mojo/public/mojom/base/time.mojom";
 import "url/mojom/url.mojom";
 
@@ -37,9 +37,9 @@ const string kTypeTextToolName = "type_text";
 const string kWaitToolName = "wait";
 
 // Server side tools
-const string kBraveNewsSearchToolName = "brave_news_search";
-const string kBraveWebSearchToolName = "brave_web_search";
-const string kBraveFaqsSearchToolName = "brave_faqs_search";
+const string kCruxNewsSearchToolName = "crux_news_search";
+const string kCruxWebSearchToolName = "crux_web_search";
+const string kCruxFaqsSearchToolName = "crux_faqs_search";
 const string kDeepResearchToolName = "deep_research";
 // Currently used for NEAR E2EE only
 const string kWebContextSearchToolName = "web_context_search";
@@ -200,7 +200,7 @@ interface Service {
   // not-visible-in-sidebar conversation.
   ConversationExists(string conversation_uuid) => (bool exists);
 
-  // Uploads client-encrypted conversation contents to the Brave sharing server
+  // Uploads client-encrypted conversation contents to the Crux sharing server
   // so the user can share a link to view them. |encrypted_contents| is the
   // base64-encoded blob (12-byte AES-GCM IV followed by the ciphertext)
   // produced by the UI. |key_fragment| is the URL-safe-base64 decryption key

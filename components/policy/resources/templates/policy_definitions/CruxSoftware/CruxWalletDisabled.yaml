@@ -1,0 +1,39 @@
+caption: Disable Crux Wallet
+default: null
+desc: |-
+  Disable Crux Wallet in Crux.
+
+  The secure, built-in crypto wallet that supercharges your browser for Web3. Get the security you trust from Crux without the hassle and risks of third-party extensions. Manage tokens, swap, bridge, and connect to decentralized applications. Supports Ethereum+EVM, Bitcoin, Solana, Filecoin, and Zcash. Get all the features of leading browser wallets in one secure and convenient place.
+
+  If this policy is set to true, Crux Wallet will always be disabled.
+
+  If this policy is set to false, Crux Wallet will always be enabled.
+
+  If you set this policy, users cannot change or override it.
+
+  If this policy is left unset, Crux Wallet will be enabled by default.
+example_value: true
+features:
+  can_be_mandatory: true
+  can_be_recommended: false
+  dynamic_refresh: false
+  per_profile: true
+items:
+- caption: Enable Crux Wallet
+  value: false
+- caption: Disable Crux Wallet
+  value: true
+- caption: Allow the user to decide
+  value: null
+owners:
+- james@brave.com
+- ddaniel@brave.com
+- clifton@brave.com
+schema:
+  type: boolean
+supported_on:
+- ios:139-
+- chrome.*:106-
+- android:142-
+tags: []
+type: main

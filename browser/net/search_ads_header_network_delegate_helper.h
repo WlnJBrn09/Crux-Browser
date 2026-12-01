@@ -3,26 +3,26 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_NET_SEARCH_ADS_HEADER_NETWORK_DELEGATE_HELPER_H_
-#define BRAVE_BROWSER_NET_SEARCH_ADS_HEADER_NETWORK_DELEGATE_HELPER_H_
+#ifndef CRUX_BROWSER_NET_SEARCH_ADS_HEADER_NETWORK_DELEGATE_HELPER_H_
+#define CRUX_BROWSER_NET_SEARCH_ADS_HEADER_NETWORK_DELEGATE_HELPER_H_
 
-#include "brave/browser/net/url_context.h"
+#include "crux/browser/net/url_context.h"
 
 namespace net {
 class HttpRequestHeaders;
 }  // namespace net
 
-namespace brave {
+namespace crux {
 
-inline constexpr char kSearchAdsHeader[] = "Brave-Search-Ads";
+inline constexpr char kSearchAdsHeader[] = "Crux-Search-Ads";
 inline constexpr char kSearchAdsDisabledValue[] = "?0";
 
 template <template <typename> class T>
 int OnBeforeStartTransaction_SearchAdsHeader(
     net::HttpRequestHeaders* headers,
     const ResponseCallback& next_callback,
-    T<BraveRequestInfo> ctx);
+    T<CruxRequestInfo> ctx);
 
-}  // namespace brave
+}  // namespace crux
 
-#endif  // BRAVE_BROWSER_NET_SEARCH_ADS_HEADER_NETWORK_DELEGATE_HELPER_H_
+#endif  // CRUX_BROWSER_NET_SEARCH_ADS_HEADER_NETWORK_DELEGATE_HELPER_H_

@@ -14,7 +14,7 @@ substitutions:
   - description: |-
       Ship kAutofillAiWithDataSchema disabled.
 
-      This is the master switch for AI-based autofill, which Brave does not
+      This is the master switch for AI-based autofill, which Crux does not
       offer, and upstream ships it enabled by default on every platform.
     regex:
       pattern: 'DEFINE_FEATURE_WITH_MOBILE_COUNTRY_RESTRICTION(kAutofillAiWithDataSchema);'

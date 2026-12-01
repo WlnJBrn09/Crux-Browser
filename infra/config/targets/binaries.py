@@ -6,34 +6,34 @@
 
 from lib.config import targets
 
-# Brave's.
+# Crux's.
 targets.binaries.windowed_test_launcher(
-    name='brave_browser_tests',
-    label='//brave/test:brave_browser_tests',
+    name='crux_browser_tests',
+    label='//crux/test:crux_browser_tests',
 )
 targets.binaries.windowed_test_launcher(
-    name='brave_components_unittests',
-    label='//brave/components:brave_components_unittests',
+    name='crux_components_unittests',
+    label='//crux/components:crux_components_unittests',
 )
 targets.binaries.console_test_launcher(
-    name='brave_installer_unittests',
-    label='//brave/test:brave_installer_unittests',
+    name='crux_installer_unittests',
+    label='//crux/test:crux_installer_unittests',
 )
 targets.binaries.windowed_test_launcher(
-    name='brave_interactive_ui_tests',
-    label='//brave/test:brave_interactive_ui_tests',
+    name='crux_interactive_ui_tests',
+    label='//crux/test:crux_interactive_ui_tests',
 )
 targets.binaries.windowed_test_launcher(
-    name='brave_network_audit_tests',
-    label='//brave/test:brave_network_audit_tests',
+    name='crux_network_audit_tests',
+    label='//crux/test:crux_network_audit_tests',
 )
 targets.binaries.windowed_test_launcher(
-    name='brave_unit_tests',
-    label='//brave/test:brave_unit_tests',
+    name='crux_unit_tests',
+    label='//crux/test:crux_unit_tests',
 )
 targets.binaries.console_test_launcher(
-    name='brave_updater_unittests',
-    label='//brave/updater:brave_updater_unittests',
+    name='crux_updater_unittests',
+    label='//crux/updater:crux_updater_unittests',
 )
 
 # Chromium's.

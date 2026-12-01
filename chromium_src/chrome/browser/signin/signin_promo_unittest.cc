@@ -49,12 +49,12 @@ TEST_F(ShowSigninPromoTestExplicitBrowserSigninIsDisabled,
   EXPECT_FALSE(ShouldShowExtensionSignInPromo(*profile(), *CreateExtension()));
 }
 
-class BraveComputeProfileMenuAvatarButtonPromoInfoTest
+class CruxComputeProfileMenuAvatarButtonPromoInfoTest
     : public ComputeProfileMenuAvatarButtonPromoInfoTestBase,
       public testing::WithParamInterface<
           ProfileMenuAvatarButtonPromoInfo::Type> {};
 
-TEST_P(BraveComputeProfileMenuAvatarButtonPromoInfoTest, NoPromo) {
+TEST_P(CruxComputeProfileMenuAvatarButtonPromoInfoTest, NoPromo) {
   profile()->GetPrefs()->SetBoolean(prefs::kSigninAllowed, true);
   SetRequirementsForInputPromo(GetParam());
 
@@ -67,7 +67,7 @@ TEST_P(BraveComputeProfileMenuAvatarButtonPromoInfoTest, NoPromo) {
 
 INSTANTIATE_TEST_SUITE_P(
     ,
-    BraveComputeProfileMenuAvatarButtonPromoInfoTest,
+    CruxComputeProfileMenuAvatarButtonPromoInfoTest,
     testing::ValuesIn(
         {ProfileMenuAvatarButtonPromoInfo::Type::kHistorySyncPromo,
          ProfileMenuAvatarButtonPromoInfo::Type::kBatchUploadPromo,

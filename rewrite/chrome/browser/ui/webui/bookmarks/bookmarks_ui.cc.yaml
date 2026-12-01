@@ -4,7 +4,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: 'Swap `emptyList` with the a Brave ID.'
+  - description: 'Swap `emptyList` with the a Crux ID.'
     regex:
       pattern: 'IDS_BOOKMARK_MANAGER_EMPTY_LIST'
-      replace: 'IDS_BRAVE_BOOKMARK_MANAGER_EMPTY_LIST'
+      replace: 'IDS_CRUX_BOOKMARK_MANAGER_EMPTY_LIST'

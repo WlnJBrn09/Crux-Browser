@@ -43,8 +43,8 @@ interface ContentToolsListener {
 interface PageContentExtractor {
   ExtractPageContent() => (PageContent? page_content);
 
-  // Get summarizer-key meta tag from Brave Search SERP if it exists.
-  // This should only be called when the last commited URL is Brave Search SERP.
+  // Get summarizer-key meta tag from Crux Search SERP if it exists.
+  // This should only be called when the last commited URL is Crux Search SERP.
   GetSearchSummarizerKey() => (string? key);
 
   // Get the nonce in the href URL and the nonce attribute value in the

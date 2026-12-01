@@ -3,10 +3,10 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/p3a/scheduler.h"
+#include "crux/components/p3a/scheduler.h"
 
 #include "base/check_op.h"
-#include "brave/vendor/brave_base/random.h"
+#include "crux/vendor/crux_base/random.h"
 
 namespace p3a {
 
@@ -44,7 +44,7 @@ base::TimeDelta BackOffUploadInterval(base::TimeDelta interval) {
 base::TimeDelta GetRandomizedUploadInterval(
     base::TimeDelta average_upload_interval) {
   const auto delta = base::Seconds(
-      brave_base::random::Geometric(average_upload_interval.InSecondsF()));
+      crux_base::random::Geometric(average_upload_interval.InSecondsF()));
   return delta;
 }
 

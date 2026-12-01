@@ -5,25 +5,25 @@
 
 import * as React from 'react'
 import { createRoot } from 'react-dom/client'
-import { initLocale } from 'brave-ui'
+import { initLocale } from 'crux-ui'
 import { ToolbarWrapperStyles } from './style'
 import StyledComponentsProvider from '$web-common/StyledComponentsProvider'
 
 import { loadTimeData } from '../../../common/loadTimeData'
-import BraveCoreThemeProvider from '../../../common/BraveCoreThemeProvider'
+import CruxCoreThemeProvider from '../../../common/CruxCoreThemeProvider'
 import Toolbar from './components/toolbar'
 
 import { setIconBasePath } from '@brave/nala/react/icon'
 
-setIconBasePath('//resources/brave-icons')
+setIconBasePath('//resources/crux-icons')
 
 function App () {
   return (
-    <BraveCoreThemeProvider>
+    <CruxCoreThemeProvider>
       <ToolbarWrapperStyles>
         <Toolbar />
       </ToolbarWrapperStyles>
-    </BraveCoreThemeProvider>
+    </CruxCoreThemeProvider>
   )
 }
 

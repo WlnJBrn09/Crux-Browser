@@ -35,7 +35,7 @@ multiline by design. **NEVER introduce new macros that edit upstream code**
 ## ✅ Use `include` for Extensible Patches
 
 **When a patch adds to a list or block, use an `include` directive to make the
-patch extensible.** This way additional items can be added in brave-core without
+patch extensible.** This way additional items can be added in crux-core without
 modifying the patch.
 
 ---
@@ -45,18 +45,18 @@ modifying the patch.
 ## ✅ Patches Should Use `define` for Extensibility
 
 **Patches should use `#define` macros to be extensible.** This allows adding
-behavior in brave-core without changing the patch.
+behavior in crux-core without changing the patch.
 
 ```cpp
 // ❌ WRONG - patching inline code directly
 +  if (permission == AUTOPLAY) return true;
 
-// ✅ CORRECT - define macro that can be changed in brave-core
-+#include "brave/chromium_src/path/to/override.h"
-+BRAVE_PERMISSION_CONTROLLER_IMPL_METHOD
+// ✅ CORRECT - define macro that can be changed in crux-core
++#include "crux/chromium_src/path/to/override.h"
++CRUX_PERMISSION_CONTROLLER_IMPL_METHOD
 ```
 
-Convention for define names: `BRAVE_ALL_CAPS_ORIGINAL_METHOD_NAME`.
+Convention for define names: `CRUX_ALL_CAPS_ORIGINAL_METHOD_NAME`.
 
 ---
 
@@ -111,18 +111,18 @@ line.** This makes the patch an addition rather than a modification.
 ## ✅ Use `deps +=` with a Variable for Extensible GN Patches
 
 **When a patch adds dependencies to a Chromium BUILD.gn target, define a
-variable in Brave code and patch only the variable reference.** This allows
+variable in Crux code and patch only the variable reference.** This allows
 adding/removing deps without modifying the patch.
 
 ```gn
 # ❌ WRONG - patching inline deps
-+  deps += [ "//brave/browser/ui/views/location_bar" ]
++  deps += [ "//crux/browser/ui/views/location_bar" ]
 
 # ✅ CORRECT - patch references a variable
-+  deps += brave_browser_window_deps
-# In brave code:
-brave_browser_window_deps = [
-  "//brave/browser/ui/views/location_bar",
++  deps += crux_browser_window_deps
+# In crux code:
+crux_browser_window_deps = [
+  "//crux/browser/ui/views/location_bar",
 ]
 ```
 

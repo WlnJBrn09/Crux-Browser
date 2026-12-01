@@ -5,6 +5,6 @@
 
 #include "chrome/browser/ui/views/extensions/extensions_menu_entry_view.h"
 
-#include "brave/components/vector_icons/vector_icons.h"
+#include "crux/components/vector_icons/vector_icons.h"
 
 #include <chrome/browser/ui/views/extensions/extensions_menu_entry_view.cc>

@@ -10,10 +10,10 @@ substitutions:
 
       Both embedding services refuse to build without this observer, and
       upstream's own gates (kPassageEmbedder, kPermissionsAIv4) are off in
-      Brave. BraveShouldBuildPassageEmbedderModelObserver is defined in the
+      Crux. CruxShouldBuildPassageEmbedderModelObserver is defined in the
       chromium_src override.
     regex:
       pattern: 'if (!base::FeatureList::IsEnabled(kPassageEmbedder) &&'
       replace: |-
-        if (!BraveShouldBuildPassageEmbedderModelObserver(context) &&
+        if (!CruxShouldBuildPassageEmbedderModelObserver(context) &&
               !base::FeatureList::IsEnabled(kPassageEmbedder) &&

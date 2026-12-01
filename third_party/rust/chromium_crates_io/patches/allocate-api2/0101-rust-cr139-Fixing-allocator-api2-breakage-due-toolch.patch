@@ -64,10 +64,10 @@ Date:   Fri Jun 13 08:44:13 2025 -0700
  .../vendor/allocator-api2-v0_2/src/stable/vec/mod.rs            | 2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
-diff --git a/brave/third_party/rust/chromium_crates_io/vendor/allocator-api2-v0_2/src/stable/vec/mod.rs b/brave/third_party/rust/chromium_crates_io/vendor/allocator-api2-v0_2/src/stable/vec/mod.rs
+diff --git a/crux/third_party/rust/chromium_crates_io/vendor/allocator-api2-v0_2/src/stable/vec/mod.rs b/crux/third_party/rust/chromium_crates_io/vendor/allocator-api2-v0_2/src/stable/vec/mod.rs
 index 12df8a6b824..42d60ce5685 100644
---- a/brave/third_party/rust/chromium_crates_io/vendor/allocator-api2-v0_2/src/stable/vec/mod.rs
-+++ b/brave/third_party/rust/chromium_crates_io/vendor/allocator-api2-v0_2/src/stable/vec/mod.rs
+--- a/crux/third_party/rust/chromium_crates_io/vendor/allocator-api2-v0_2/src/stable/vec/mod.rs
++++ b/crux/third_party/rust/chromium_crates_io/vendor/allocator-api2-v0_2/src/stable/vec/mod.rs
 @@ -1899,7 +1899,7 @@ impl<T, A: Allocator> Vec<T, A> {
      #[cfg(not(no_global_oom_handling))]
      #[inline(always)]

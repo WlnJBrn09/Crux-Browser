@@ -1,29 +1,29 @@
 # Patching Chromium
 
-One of the primary goals of brave-core is to do changes in a way that makes it
+One of the primary goals of crux-core is to do changes in a way that makes it
 easy for Chromium rebases. This is because speed of updating to a new Chromium
 version is important to us.
 
 Please follow this order when doing patching from best to worst:
 
-## Changes only inside brave-core
+## Changes only inside crux-core
 
-If changes can be made inside existing subclasses and code inside `src/brave`,
+If changes can be made inside existing subclasses and code inside `src/crux`,
 then that is preferred.
 
 ## Changes inside Chromium
 
 ### Introduction to `chromium_src` overrides
 
-When you can't make a change directly in existing `src/brave` code, different
+When you can't make a change directly in existing `src/crux` code, different
 approaches can be used to alter an upstream implementation. Many of them are
-based on `src/brave/chromium_src` overrides. The content of this directory is
+based on `src/crux/chromium_src` overrides. The content of this directory is
 prioritized over upstream files during compilation. The basic rules are:
 
 - `#include "chrome/browser/profiles/profile.h"` will actually include
-  `src/brave/chromium_src/chrome/browser/profiles/profile.h` if it exists.
+  `src/crux/chromium_src/chrome/browser/profiles/profile.h` if it exists.
 - compile `chrome/browser/profiles/profile.cc` will actually compile
-  `src/brave/chromium_src/chrome/browser/profiles/profile.cc` if it exists.
+  `src/crux/chromium_src/chrome/browser/profiles/profile.cc` if it exists.
 
 ### Subclass and override
 
@@ -51,30 +51,30 @@ always be the last thing in `public` so you can change to `protected` or
   // dragging.
   void SetIsInTabDragging(bool is_in_tab_dragging);
 
-  BRAVE_BROWSER_H
+  CRUX_BROWSER_H
  private:
 ```
 
-with `src/brave/chromium_src/chrome/browser/ui/browser.h` override:
+with `src/crux/chromium_src/chrome/browser/ui/browser.h` override:
 
 ```
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_BROWSER_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_BROWSER_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_BROWSER_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_BROWSER_H_
 
-#define BRAVE_BROWSER_H \
+#define CRUX_BROWSER_H \
  private:               \
   friend class BookmarkPrefsService;
 
 #include <chrome/browser/ui/browser.h>
 
-#undef BRAVE_BROWSER_H
+#undef CRUX_BROWSER_H
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_BROWSER_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_UI_BROWSER_H_
 ```
 
 ### Using the preprocessor to use base implementations inside override files
 
-One strategy that's preferred over patching is to use `src/brave/chromium_src`
+One strategy that's preferred over patching is to use `src/crux/chromium_src`
 which overrides `.cc` and `.h` files but still use the source in the original
 Chromium code too. To do that you can rename a function with the preprocessor in
 Chromium, and then provide your own real implementation of that file and use the
@@ -108,7 +108,7 @@ https://github.com/brave/brave-core/commit/a85a399a16df59b99b18382e2a4106d63e1a3
 
 If you want to provide a completely different implementation of a file, it is
 often not safe, but sometimes applicable. You can just provide the alternate
-implementation inside the `src/brave/chromium_src` directory.
+implementation inside the `src/crux/chromium_src` directory.
 
 One usage that is generally acceptable is to replace a class with a stub
 implementation for code/features we want to completely disable. This is often
@@ -125,7 +125,7 @@ No BUILD.gn changes are needed for this.
 
 When other options are exhausted, you can patch the code directly in `src/`.
 After making the changes, you can run the npm command `pnpm run update_patches`.
-This will update the patches which are stored in `src/brave/patches`. Please
+This will update the patches which are stored in `src/crux/patches`. Please
 note that removed changes in `src` currently will not update the patches, so you
 will have to do that manually.
 
@@ -158,35 +158,35 @@ as trailing whitespace can be essential in patch files.
 We should also prefer extensible patches in gn files where possible.
 
 Multiple deps should never be added to the same target. Always create a generic
-brave dep and then add other deps (public_deps if needed) inside that.
+crux dep and then add other deps (public_deps if needed) inside that.
 
 The same thing goes for sources, but those should be added as
-`sources += my_brave_sources` where `my_brave_sources` is defined in a brave gni
+`sources += my_crux_sources` where `my_crux_sources` is defined in a crux gni
 file. We have a gni file that is already included in nearly every gn build file
 in chromium through a patch in chrome_build.gni
-(`import("//brave/build/config/brave_build.gni"`). Add new gni imports inside
-brave_build.gni instead of patching them into another gn/gni file
+(`import("//crux/build/config/crux_build.gni"`). Add new gni imports inside
+crux_build.gni instead of patching them into another gn/gni file
 
 ## Patching `mojom` files
 
 Mojom files can be patched using an override placed at the same location in
-`src/brave/chromium_src` directory. It's possible to:
+`src/crux/chromium_src` directory. It's possible to:
 
-- add: `const`, `enum`, `interface`, `struct`, `union`. Use `[BraveAdd]`
+- add: `const`, `enum`, `interface`, `struct`, `union`. Use `[CruxAdd]`
   attribute to ensure we don't overwrite upstream definition.
-- extend: `enum`, `interface`, `struct`, `union`. Use `[BraveExtend]` attribute
+- extend: `enum`, `interface`, `struct`, `union`. Use `[CruxExtend]` attribute
   to ensure a required definition exists with the exact type.
 
 Examples:
 
 ```
-[BraveExtend]
+[CruxExtend]
 enum GlobalEnum {
   NEW_VALUE = 1,
   NEW_VALUE_GLOBAL_CONSTANT = kGlobalConstant2,
 };
 
-[BraveAdd]
+[CruxAdd]
 union NewGlobalUnion {
   int32 int32_value;
   float float_value;
@@ -217,12 +217,12 @@ After that just create the new class via `new ...` where the old class created.
 
 ## Patching Android `xml` files
 
-- AndroidManifest.xml: Brave's addition to the manifest is included in the
+- AndroidManifest.xml: Crux's addition to the manifest is included in the
   original chromium's and located in that place
   https://github.com/brave/brave-core/blob/master/android/java/AndroidManifest.xml.
   Add new items inside it.
 - layouts: Layouts could be included in original chromium's layouts
-  `<include layout="@layout/brave_toolbar" android:layout_height="wrap_content" android:layout_width="match_parent" />`
+  `<include layout="@layout/crux_toolbar" android:layout_height="wrap_content" android:layout_width="match_parent" />`
 - styles: Add new style to
   https://github.com/brave/brave-core/blob/master/android/java/res/values/brave_styles.xml
 - preferences: create your preference in a separate xml file
@@ -239,17 +239,17 @@ After that just create the new class via `new ...` where the old class created.
 ## Patching `py` files
 
 Python files should use
-[`brave_chromium_utils`](https://github.com/brave/brave-core/blob/master/script/brave_chromium_utils.py)
-calls to inject content from files located in `brave/chromium_src`. Inlined
+[`crux_chromium_utils`](https://github.com/brave/brave-core/blob/master/script/brave_chromium_utils.py)
+calls to inject content from files located in `crux/chromium_src`. Inlined
 files may modify original logic by overriding functions and variables with
 helpers from
 [`override_utils`](https://github.com/brave/brave-core/blob/master/script/override_utils.py).
 
 If a patched file has `if __name__ == '__main__'` line, then you should inline
-`brave/chromium_src/...` file right before it:
+`crux/chromium_src/...` file right before it:
 
 ```
-from brave_chromium_utils import inline_chromium_src_override; inline_chromium_src_override(globals(), locals())
+from crux_chromium_utils import inline_chromium_src_override; inline_chromium_src_override(globals(), locals())
 if __name__ == '__main__':
   sys.exit(main())
 ```
@@ -286,7 +286,7 @@ across codebase.
 ## Patching `ts` files
 
 Until recently (the end of 2024) we didn't have an easy way to patch
-Typescript/Javascript files which resulted in the `brave_overrides` pattern used
+Typescript/Javascript files which resulted in the `crux_overrides` pattern used
 by settings.
 
 Since then we've added support for `chromium_src` overrides like we have in
@@ -304,7 +304,7 @@ export * from './foo-chromium.js'
 
 // replaces the chromium version
 export function getName() {
-  return `Brave`
+  return `Crux`
 }
 
 // Export markdown string crossing out the old name
@@ -317,8 +317,8 @@ When overriding Typescript you need to know whether the upstream file is using
 Polymer or Lit (they're very gradually migrating to Lit) as we have different
 utilities for overriding each.
 
-`//resources/brave/lit_overriding.js` has our Lit overriding utilities
-`//resources/brave/polymer_overriding.js` has our Polymer overriding utilities
+`//resources/crux/lit_overriding.js` has our Lit overriding utilities
+`//resources/crux/polymer_overriding.js` has our Polymer overriding utilities
 
 ### Accessing private methods
 
@@ -340,19 +340,19 @@ targets, it won't fail if you add includes that do not have deps listed for the
 original source file target. We also want to avoid patching gn to add
 dependencies. One way to avoid these is with forward declarations. For most code
 in chrome you can forward declare classes or methods that have their
-implementation in brave. Code in `component` gn target types doesn't lend itself
+implementation in crux. Code in `component` gn target types doesn't lend itself
 to this technique in general. This also applies to patches in general including
 plaster.
 
 chromium_src/chrome/browser/chrome_feature/chrome_feature.cc
 
 ```cpp
-bool BraveDoSomething(...);
+bool CruxDoSomething(...);
 
 #define DoSomething DoSomething_ChromiumImpl
 
 bool ChromeFeature::DoSomething(...) {
-  if (BraveDoSomething(...)) {
+  if (CruxDoSomething(...)) {
     return true;
   }
 
@@ -360,16 +360,16 @@ bool ChromeFeature::DoSomething(...) {
 }
 ```
 
-brave/browser/some_feature/my_feature_override.cc
+crux/browser/some_feature/my_feature_override.cc
 
 ```cpp
-bool BraveDoSomething(...) {
+bool CruxDoSomething(...) {
   ...
 }
 ```
 
-brave/browser/sources.gni
+crux/browser/sources.gni
 
 ```gn
-deps += [ "//brave/browser/chrome_feature" ]
+deps += [ "//crux/browser/chrome_feature" ]
 ```

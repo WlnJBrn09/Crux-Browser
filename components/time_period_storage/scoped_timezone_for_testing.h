@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_TIME_PERIOD_STORAGE_SCOPED_TIMEZONE_FOR_TESTING_H_
-#define BRAVE_COMPONENTS_TIME_PERIOD_STORAGE_SCOPED_TIMEZONE_FOR_TESTING_H_
+#ifndef CRUX_COMPONENTS_TIME_PERIOD_STORAGE_SCOPED_TIMEZONE_FOR_TESTING_H_
+#define CRUX_COMPONENTS_TIME_PERIOD_STORAGE_SCOPED_TIMEZONE_FOR_TESTING_H_
 
 #include <string>
 #include <string_view>
@@ -32,4 +32,4 @@ class ScopedTimezoneForTesting {
   const base::test::ScopedRestoreDefaultTimezone icu_;
 };
 
-#endif  // BRAVE_COMPONENTS_TIME_PERIOD_STORAGE_SCOPED_TIMEZONE_FOR_TESTING_H_
+#endif  // CRUX_COMPONENTS_TIME_PERIOD_STORAGE_SCOPED_TIMEZONE_FOR_TESTING_H_

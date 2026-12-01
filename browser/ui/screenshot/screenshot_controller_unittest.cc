@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/screenshot/screenshot_controller.h"
+#include "crux/browser/ui/screenshot/screenshot_controller.h"
 
 #include <memory>
 #include <utility>
@@ -14,7 +14,7 @@
 #include "base/test/bind.h"
 #include "base/test/test_future.h"
 #include "base/types/expected.h"
-#include "brave/ui/base/clipboard/test/privacy_capturing_test_clipboard.h"
+#include "crux/ui/base/clipboard/test/privacy_capturing_test_clipboard.h"
 #include "chrome/browser/image_editor/screenshot_flow.h"
 #include "chrome/test/base/chrome_render_view_host_test_harness.h"
 #include "printing/buildflags/buildflags.h"
@@ -324,14 +324,14 @@ TEST_F(ScreenshotControllerTest,
 // Verifies CopyToClipboard() calls MarkAsOffTheRecord() (setting
 // kNoLocalClipboardHistory | kNoCloudClipboard) when profile_->IsOffTheRecord()
 // is true. See ScreenshotController::CopyToClipboard()
-// (brave/browser/ui/screenshot/screenshot_controller.cc) and
+// (crux/browser/ui/screenshot/screenshot_controller.cc) and
 // ScopedClipboardWriter::MarkAsOffTheRecord()
 // (ui/base/clipboard/scoped_clipboard_writer.cc).
 TEST_F(ScreenshotControllerTest,
        CopyToClipboard_OffTheRecordProfile_MarksPrivacyBits) {
   // Swap the fixture-installed TestClipboard for our capturing fake, for the
   // duration of this test only.
-  brave::ScopedPrivacyCapturingTestClipboard fake_clipboard;
+  crux::ScopedPrivacyCapturingTestClipboard fake_clipboard;
 
   Profile* otr_profile =
       profile()->GetPrimaryOTRProfile(/*create_if_needed=*/true);
@@ -376,15 +376,15 @@ TEST_F(ScreenshotControllerTest,
 // Verifies CopyToClipboard() also marks privacy bits for a Tor profile.
 // A Tor profile is just a specially-tagged off-the-record profile:
 // Profile::IsTor() == IsOffTheRecord() && GetOTRProfileID() == TorID() (see
-// brave/chromium_src/chrome/browser/profiles/profile.cc). So
+// crux/chromium_src/chrome/browser/profiles/profile.cc). So
 // profile_->IsOffTheRecord() in CopyToClipboard() is already true for Tor and
 // requires no separate check. This constructs the profile the same way
 // TorProfileManager::GetTorProfile() does at the Profile layer (see
-// brave/browser/tor/tor_profile_manager.cc), without going through
+// crux/browser/tor/tor_profile_manager.cc), without going through
 // TorProfileServiceFactory/TorLauncherFactory, to keep this test fast and
 // hermetic.
 TEST_F(ScreenshotControllerTest, CopyToClipboard_TorProfile_MarksPrivacyBits) {
-  brave::ScopedPrivacyCapturingTestClipboard fake_clipboard;
+  crux::ScopedPrivacyCapturingTestClipboard fake_clipboard;
 
   Profile* tor_profile = profile()->GetOffTheRecordProfile(
       Profile::OTRProfileID::TorID(), /*create_if_needed=*/true);
@@ -431,7 +431,7 @@ TEST_F(ScreenshotControllerTest, CopyToClipboard_TorProfile_MarksPrivacyBits) {
 // is a regular (non-off-the-record) profile.
 TEST_F(ScreenshotControllerTest,
        CopyToClipboard_RegularProfile_DoesNotMarkPrivacyBits) {
-  brave::ScopedPrivacyCapturingTestClipboard fake_clipboard;
+  crux::ScopedPrivacyCapturingTestClipboard fake_clipboard;
 
   ASSERT_FALSE(profile()->IsOffTheRecord());
 

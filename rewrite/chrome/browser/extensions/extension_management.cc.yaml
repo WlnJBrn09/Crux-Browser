@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |
-      Build a BraveExtensionManagement instead of an ExtensionManagement.
+      Build a CruxExtensionManagement instead of an ExtensionManagement.
     regex:
       pattern: 'std::make_unique<ExtensionManagement>'
-      replace: 'std::make_unique<BraveExtensionManagement>'
+      replace: 'std::make_unique<CruxExtensionManagement>'

@@ -4,26 +4,26 @@
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
 #include "base/check.h"
-#include "brave/components/brave_shields/core/common/shields_settings.mojom-blink.h"
+#include "crux/components/crux_shields/core/common/shields_settings.mojom-blink.h"
 #include "mojo/public/cpp/bindings/string_traits_wtf.h"
 
 #include <third_party/blink/renderer/modules/service_worker/service_worker_content_settings_proxy.cc>
 
 namespace blink {
 
-brave_shields::mojom::ShieldsSettingsPtr
-ServiceWorkerContentSettingsProxy::GetBraveShieldsSettings(
+crux_shields::mojom::ShieldsSettingsPtr
+ServiceWorkerContentSettingsProxy::GetCruxShieldsSettings(
     ContentSettingsType webcompat_settings_type) {
-  brave_shields::mojom::blink::ShieldsSettingsPtr blink_result;
-  if (!GetService()->GetBraveShieldsSettings(&blink_result)) {
-    return brave_shields::mojom::ShieldsSettings::New();
+  crux_shields::mojom::blink::ShieldsSettingsPtr blink_result;
+  if (!GetService()->GetCruxShieldsSettings(&blink_result)) {
+    return crux_shields::mojom::ShieldsSettings::New();
   }
 
   // Convert the blink mojo struct into a non-blink mojo struct.
   CHECK(blink_result);
-  brave_shields::mojom::ShieldsSettingsPtr result;
-  CHECK(brave_shields::mojom::ShieldsSettings::DeserializeFromMessage(
-      brave_shields::mojom::blink::ShieldsSettings::WrapAsMessage(
+  crux_shields::mojom::ShieldsSettingsPtr result;
+  CHECK(crux_shields::mojom::ShieldsSettings::DeserializeFromMessage(
+      crux_shields::mojom::blink::ShieldsSettings::WrapAsMessage(
           std::move(blink_result)),
       &result));
   return result;

@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_PRIVACY_SANDBOX_PRIVACY_SANDBOX_PREFS_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_PRIVACY_SANDBOX_PRIVACY_SANDBOX_PREFS_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_PRIVACY_SANDBOX_PRIVACY_SANDBOX_PREFS_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_PRIVACY_SANDBOX_PRIVACY_SANDBOX_PREFS_H_
 
 #include <components/privacy_sandbox/privacy_sandbox_prefs.h>  // IWYU pragma: export
 
 namespace prefs {
 
-// The following prefs have been deprecated and privated, however in Brave it
+// The following prefs have been deprecated and privated, however in Crux it
 // is necessary to keep these prefs visible while they are deprecated to make
 // sure these modes are not enabled.
 inline constexpr char kPrivacySandboxManuallyControlledV2[] =
@@ -18,4 +18,4 @@ inline constexpr char kPrivacySandboxManuallyControlledV2[] =
 
 }  // namespace prefs
 
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_PRIVACY_SANDBOX_PRIVACY_SANDBOX_PREFS_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_PRIVACY_SANDBOX_PRIVACY_SANDBOX_PREFS_H_

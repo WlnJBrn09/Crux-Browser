@@ -4,7 +4,7 @@
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
 #include "base/command_line.h"
-#include "brave/browser/metrics/metrics_reporting_util.h"
+#include "crux/browser/metrics/metrics_reporting_util.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile_manager.h"
 #include "chrome/browser/profiles/profile_test_util.h"
@@ -25,7 +25,7 @@ class CrashReportPermissionAskDialogTest : public DialogBrowserTest {
 
   // TestBrowserUi:
   void ShowUi(const std::string& name) override {
-    ShowSessionCrashedBubbleIfNotOffTheRecordProfileBrave(
+    ShowSessionCrashedBubbleIfNotOffTheRecordProfileCrux(
         browser(), /*skip_tab_checking=*/false);
   }
 };

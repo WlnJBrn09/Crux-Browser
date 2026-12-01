@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/query_filter/browser/query_filter_component_installer.h"
+#include "crux/components/query_filter/browser/query_filter_component_installer.h"
 
 #include <stdint.h>
 
@@ -16,9 +16,9 @@
 #include "base/functional/bind.h"
 #include "base/logging.h"
 #include "base/task/thread_pool.h"
-#include "brave/components/brave_component_updater/browser/brave_on_demand_updater.h"
-#include "brave/components/query_filter/browser/query_filter_data.h"
-#include "brave/components/query_filter/common/constants.h"
+#include "crux/components/crux_component_updater/browser/crux_on_demand_updater.h"
+#include "crux/components/query_filter/browser/query_filter_data.h"
+#include "crux/components/query_filter/common/constants.h"
 #include "components/component_updater/component_installer.h"
 #include "components/component_updater/component_updater_service.h"
 
@@ -143,7 +143,7 @@ QueryFilterComponentInstallerPolicy::GetInstallerAttributes() const {
   return update_client::InstallerAttributes();
 }
 
-bool QueryFilterComponentInstallerPolicy::IsBraveComponent() const {
+bool QueryFilterComponentInstallerPolicy::IsCruxComponent() const {
   return true;
 }
 
@@ -163,7 +163,7 @@ void RegisterQueryFilterComponent(
       std::make_unique<QueryFilterComponentInstallerPolicy>());
   installer->Register(
       cus, base::BindOnce([]() {
-        brave_component_updater::BraveOnDemandUpdater::GetInstance()
+        crux_component_updater::CruxOnDemandUpdater::GetInstance()
             ->EnsureInstalled(query_filter::kQueryFilterComponentId);
       }));
 }

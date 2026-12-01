@@ -9,16 +9,16 @@
 #include "base/strings/strcat.h"
 #include "base/strings/to_string.h"
 #include "base/task/sequenced_task_runner.h"
-#include "brave/components/constants/brave_services_key.h"
-#include "brave/components/translate/core/common/brave_translate_constants.h"
-#include "brave/components/translate/core/common/brave_translate_features.h"
-#include "components/grit/brave_components_resources.h"
+#include "crux/components/constants/crux_services_key.h"
+#include "crux/components/translate/core/common/crux_translate_constants.h"
+#include "crux/components/translate/core/common/crux_translate_features.h"
+#include "components/grit/crux_components_resources.h"
 #include "third_party/abseil-cpp/absl/strings/str_format.h"
 #include "ui/base/resource/resource_bundle.h"
 
 namespace translate::google_apis {
 std::string GetAPIKey() {
-  return BUILDFLAG(BRAVE_SERVICES_KEY);
+  return BUILDFLAG(CRUX_SERVICES_KEY);
 }
 }  // namespace translate::google_apis
 
@@ -28,15 +28,15 @@ std::string GetAPIKey() {
 
 namespace translate {
 
-// Redirect the translate script request to the Brave endpoints.
+// Redirect the translate script request to the Crux endpoints.
 GURL ChromiumTranslateScript::AddHostLocaleToUrl(const GURL& url) {
   GURL result = ::translate::AddHostLocaleToUrl(url);
   const GURL google_translate_script(kScriptURL);
   if (result.host() == google_translate_script.host()) {
-    const GURL brave_translate_script(kBraveTranslateScriptURL);
+    const GURL crux_translate_script(kCruxTranslateScriptURL);
     GURL::Replacements replaces;
-    replaces.SetHostStr(brave_translate_script.host());
-    replaces.SetPathStr(brave_translate_script.path());
+    replaces.SetHostStr(crux_translate_script.host());
+    replaces.SetPathStr(crux_translate_script.path());
     return result.ReplaceComponents(replaces);
   }
   return result;
@@ -45,7 +45,7 @@ GURL ChromiumTranslateScript::AddHostLocaleToUrl(const GURL& url) {
 void TranslateScript::Request(RequestCallback callback,
                               bool is_incognito,
                               PrefService* prefs) {
-  if (!IsBraveTranslateGoAvailable()) {
+  if (!IsCruxTranslateGoAvailable()) {
     base::SequencedTaskRunner::GetCurrentDefault()->PostTask(
         FROM_HERE, base::BindOnce(std::move(callback), false));
     return;
@@ -58,10 +58,10 @@ void TranslateScript::OnScriptFetchComplete(bool success,
   const std::string new_data = base::StrCat(
       {absl::StrFormat("const useGoogleTranslateEndpoint = %s;",
                        base::ToString(translate::UseGoogleTranslateEndpoint())),
-       absl::StrFormat("const braveTranslateStaticPath = '%s';",
-                       kBraveTranslateStaticPath),
+       absl::StrFormat("const cruxTranslateStaticPath = '%s';",
+                       kCruxTranslateStaticPath),
        ui::ResourceBundle::GetSharedInstance().LoadDataResourceString(
-           IDR_BRAVE_TRANSLATE_JS),
+           IDR_CRUX_TRANSLATE_JS),
        data});
   ChromiumTranslateScript::OnScriptFetchComplete(success, new_data);
 }

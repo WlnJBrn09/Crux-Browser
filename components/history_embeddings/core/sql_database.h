@@ -8,8 +8,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef BRAVE_COMPONENTS_HISTORY_EMBEDDINGS_CORE_SQL_DATABASE_H_
-#define BRAVE_COMPONENTS_HISTORY_EMBEDDINGS_CORE_SQL_DATABASE_H_
+#ifndef CRUX_COMPONENTS_HISTORY_EMBEDDINGS_CORE_SQL_DATABASE_H_
+#define CRUX_COMPONENTS_HISTORY_EMBEDDINGS_CORE_SQL_DATABASE_H_
 
 #include <optional>
 
@@ -19,8 +19,8 @@
 #include "base/sequence_checker.h"
 #include "base/thread_annotations.h"
 #include "base/time/time.h"
-#include "brave/components/history_embeddings/core/vector_database.h"
-#include "brave/components/history_embeddings/proto/history_embeddings.pb.h"
+#include "crux/components/history_embeddings/core/vector_database.h"
+#include "crux/components/history_embeddings/proto/history_embeddings.pb.h"
 #include "components/history/core/browser/history_types.h"
 #include "components/history/core/browser/url_row.h"
 #include "components/os_crypt/async/common/encryptor.h"
@@ -164,4 +164,4 @@ class SqlDatabase : public VectorDatabase {
 
 }  // namespace history_embeddings
 
-#endif  // BRAVE_COMPONENTS_HISTORY_EMBEDDINGS_CORE_SQL_DATABASE_H_
+#endif  // CRUX_COMPONENTS_HISTORY_EMBEDDINGS_CORE_SQL_DATABASE_H_

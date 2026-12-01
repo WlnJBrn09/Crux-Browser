@@ -84,7 +84,7 @@ PR 33936: 1 failing Jenkins check(s)
        Stage: build
        Action: WIPE_WORKSPACE
        Reason: Pre-test stage failure: "build" -> WIPE_WORKSPACE
-       URL: https://$JENKINS_BASE_URL/job/brave-core-build-pr-linux-x64/job/PR-33936/2/
+       URL: https://$JENKINS_BASE_URL/job/crux-core-build-pr-linux-x64/job/PR-33936/2/
 ```
 
 **Example output (test failure with analysis):**
@@ -93,15 +93,15 @@ PR 33936: 1 failing Jenkins check(s)
 PR 33936: 1 failing Jenkins check(s)
 
   [DRY-RUN] continuous-integration/linux-x64/pr-head
-       Stage: test_brave_unit_tests
+       Stage: test_crux_unit_tests
        Action: normal
-       Reason: Test/post-build stage failure: "test_brave_unit_tests" -> normal re-run
-       URL: https://$JENKINS_BASE_URL/job/brave-core-build-pr-linux-x64/job/PR-33936/2/
+       Reason: Test/post-build stage failure: "test_crux_unit_tests" -> normal re-run
+       URL: https://$JENKINS_BASE_URL/job/crux-core-build-pr-linux-x64/job/PR-33936/2/
        Test Failures (2):
 
-         - BraveWalletServiceTest.GetBalance
-           Location: brave
-           PR correlation: likely_from_pr (PR modifies files in same directory as test: browser/brave_wallet/)
+         - CruxWalletServiceTest.GetBalance
+           Location: crux
+           PR correlation: likely_from_pr (PR modifies files in same directory as test: browser/crux_wallet/)
 
          - WebUIURLLoaderFactoryTest.RangeRequest
            Location: chromium
@@ -159,10 +159,10 @@ automatically:
 
 1. **Extracts test failures** from Jenkins console output (GTest `[ FAILED ]`
    patterns)
-2. **Classifies each test** as Brave (`src/brave/`) or Chromium (`src/`
-   excluding brave) using `git grep`
+2. **Classifies each test** as Crux (`src/crux/`) or Chromium (`src/`
+   excluding crux) using `git grep`
 3. **Checks upstream flakiness** via LUCI Analysis (Chromium tests only —
-   Brave-specific tests are not in LUCI)
+   Crux-specific tests are not in LUCI)
 4. **Correlates with PR changes** to determine if the failure is likely caused
    by the PR or unrelated
 5. **Searches for existing issues** in `brave/brave-browser` matching the test
@@ -178,7 +178,7 @@ automatically:
 | PR modifies files in the same directory/module        | **likely_from_pr**   | No issue suggestion                                 |
 | PR has `chromium_src/` overrides in related paths     | **likely_from_pr**   | No issue suggestion                                 |
 | Chromium test with no related `chromium_src/` changes | **likely_unrelated** | Suggest filing issue (if none exists)               |
-| Brave test with no overlapping PR changes             | **likely_unrelated** | Suggest filing issue (if none exists)               |
+| Crux test with no overlapping PR changes             | **likely_unrelated** | Suggest filing issue (if none exists)               |
 | Cannot determine (e.g., test source not found)        | **unknown**          | No suggestion                                       |
 
 ### Issue Filing
@@ -231,7 +231,7 @@ python3 .claude/skills/make-ci-green/retrigger-ci.py 33936 --dry-run --format js
 - WIPE_WORKSPACE detection relies on stage name keyword matching
 - Test failure extraction only supports GTest output format (`[ FAILED ]`
   markers)
-- Upstream flake check only works for Chromium tests (Brave-specific tests are
+- Upstream flake check only works for Chromium tests (Crux-specific tests are
   not in LUCI)
 - PR correlation uses directory-level heuristics; indirect dependencies may not
   be detected

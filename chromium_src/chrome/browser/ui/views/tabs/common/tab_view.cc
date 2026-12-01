@@ -19,8 +19,8 @@ namespace tabs {
 class TabInterface;
 }  // namespace tabs
 
-// Tree tab hooks. Defined in brave/browser/ui/views/tabs/tree_tab_view_utils.cc
-// so that this upstream target doesn't depend on Brave targets.
+// Tree tab hooks. Defined in crux/browser/ui/views/tabs/tree_tab_view_utils.cc
+// so that this upstream target doesn't depend on Crux targets.
 namespace tree_tab_view_utils {
 bool HasTreeTabDescendants(const tabs::TabInterface* tab);
 bool IsTreeTabNodeCollapsed(const tabs::TabInterface* tab);
@@ -79,7 +79,7 @@ bool TabView::ShouldShowTreeToggleButton() const {
     return false;
   }
 
-  // Same as Brave's own vertical tabs: Shown in place of the close button, and
+  // Same as Crux's own vertical tabs: Shown in place of the close button, and
   // always shown when collapsed.
   return tree_tab_view_utils::IsTreeTabNodeCollapsed(GetTabInterface()) ||
          hovered_ || active_;
@@ -87,7 +87,7 @@ bool TabView::ShouldShowTreeToggleButton() const {
 
 void TabView::MaybeInitTreeToggleButton() {
   if (orientation_ != TabStripOrientation::kVertical ||
-      !base::FeatureList::IsEnabled(tabs::kBraveTreeTab)) {
+      !base::FeatureList::IsEnabled(tabs::kCruxTreeTab)) {
     return;
   }
 

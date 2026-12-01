@@ -5,27 +5,27 @@
 
 substitutions:
   - description: |-
-      Expose HorizontalTabStyleViews's private members to BraveVerticalTabStyle.
+      Expose HorizontalTabStyleViews's private members to CruxVerticalTabStyle.
 
       Friend access is needed to be able to call certain private methods.
     add_friend:
       class_name: HorizontalTabStyleViews
-      friend_type: class BraveVerticalTabStyle
+      friend_type: class CruxVerticalTabStyle
 
   - description: |-
-      Virtualise GetSeparatorBounds for BraveVerticalTabStyle.
+      Virtualise GetSeparatorBounds for CruxVerticalTabStyle.
     make_virtual:
       class_name: HorizontalTabStyleViews
       method_name: GetSeparatorBounds
 
   - description: |-
-      Virtualise IsHovering for BraveVerticalTabStyle.
+      Virtualise IsHovering for CruxVerticalTabStyle.
     make_virtual:
       class_name: HorizontalTabStyleViews
       method_name: IsHovering
 
   - description: |-
-      Virtualise GetSeparatorOpacity for BraveVerticalTabStyle.
+      Virtualise GetSeparatorOpacity for CruxVerticalTabStyle.
 
       Virtualising to tweak separator visibility for vertical tabs and split
       tabs.
@@ -34,7 +34,7 @@ substitutions:
       method_name: GetSeparatorOpacity
 
   - description: |-
-      Virtualise GetCurrentTabBackgroundColor for BraveVerticalTabStyle.
+      Virtualise GetCurrentTabBackgroundColor for CruxVerticalTabStyle.
 
       Virtualising to supply its own vertical-tab background colors.
     make_virtual:

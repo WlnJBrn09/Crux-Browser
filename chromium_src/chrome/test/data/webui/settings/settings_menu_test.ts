@@ -21,9 +21,9 @@ import {
 } from 'chrome://webui-test/chai_assert.js'
 import {microtasksFinished} from 'chrome://webui-test/test_util.js'
 
-// Brave rebuilds the menu with a lit_mangler. Check the result, since the
+// Crux rebuilds the menu with a lit_mangler. Check the result, since the
 // override applies silently if upstream changes the template.
-suite('BraveSettingsMenu', () => {
+suite('CruxSettingsMenu', () => {
   let menu: SettingsMenuElement
 
   async function createMenu() {
@@ -50,30 +50,30 @@ suite('BraveSettingsMenu', () => {
     resetPageVisibilityForTesting()
   })
 
-  test('Brave items lead the menu in order', () => {
+  test('Crux items lead the menu in order', () => {
     const ids = getItemIds()
     assertEquals('getStarted', ids[0])
-    const braveItems = [
+    const cruxItems = [
       'getStarted',
       'origin',
       'appearance',
       'content',
       'shields',
       'privacy',
-      'braveSync',
+      'cruxSync',
       'search',
       'extensions',
     ]
     // Wallet and Leo are only there when allowed, so ignore them here.
     assertDeepEquals(
-        braveItems,
-        ids.filter((id) => braveItems.includes(id)))
+        cruxItems,
+        ids.filter((id) => cruxItems.includes(id)))
 
     // The optional items sit between Privacy and Sync.
-    for (const id of ['braveWallet', 'leoAssistant']) {
+    for (const id of ['cruxWallet', 'leoAssistant']) {
       if (ids.includes(id)) {
         assertTrue(ids.indexOf('privacy') < ids.indexOf(id))
-        assertTrue(ids.indexOf(id) < ids.indexOf('braveSync'))
+        assertTrue(ids.indexOf(id) < ids.indexOf('cruxSync'))
       }
     }
   })
@@ -92,26 +92,26 @@ suite('BraveSettingsMenu', () => {
     assertEquals(null, getItem('extensionsLink'))
   })
 
-  test('Brave items point to their pages', () => {
+  test('Crux items point to their pages', () => {
     assertEquals('/getStarted', getItem('getStarted')!.getAttribute('href'))
     assertEquals('/origin', getItem('origin')!.getAttribute('href'))
-    assertEquals('/braveContent', getItem('content')!.getAttribute('href'))
+    assertEquals('/cruxContent', getItem('content')!.getAttribute('href'))
     assertEquals('/shields', getItem('shields')!.getAttribute('href'))
-    assertEquals('/braveSync', getItem('braveSync')!.getAttribute('href'))
+    assertEquals('/cruxSync', getItem('cruxSync')!.getAttribute('href'))
     assertEquals('/extensions', getItem('extensions')!.getAttribute('href'))
   })
 
-  test('Brave items follow page visibility', async () => {
+  test('Crux items follow page visibility', async () => {
     resetPageVisibilityForTesting({
       getStarted: false,
       origin: false,
       content: false,
       shields: false,
-      braveSync: false,
+      cruxSync: false,
     })
     await createMenu()
     for (const id of ['getStarted', 'origin', 'content', 'shields',
-                      'braveSync']) {
+                      'cruxSync']) {
       assertTrue(getItem(id)!.hidden, `#${id} should be hidden`)
     }
 
@@ -120,11 +120,11 @@ suite('BraveSettingsMenu', () => {
       origin: true,
       content: true,
       shields: true,
-      braveSync: true,
+      cruxSync: true,
     })
     await createMenu()
     for (const id of ['getStarted', 'origin', 'content', 'shields',
-                      'braveSync']) {
+                      'cruxSync']) {
       assertFalse(getItem(id)!.hidden, `#${id} should be shown`)
     }
   })
@@ -143,7 +143,7 @@ suite('BraveSettingsMenu', () => {
     const about = getItem('about-menu')!
     assertEquals('/help', about.getAttribute('href'))
     assertEquals(
-        `v ${loadTimeData.getString('braveProductVersion')}`,
-        about.querySelector('.brave-about-menu-version')!.textContent.trim())
+        `v ${loadTimeData.getString('cruxProductVersion')}`,
+        about.querySelector('.crux-about-menu-version')!.textContent.trim())
   })
 })

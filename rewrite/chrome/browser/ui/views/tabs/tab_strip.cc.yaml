@@ -5,7 +5,7 @@
 
 substitutions:
   - description:
-      'Use Brave vertical tabs bounds in CalculateBoundsForDraggedViews() when
+      'Use Crux vertical tabs bounds in CalculateBoundsForDraggedViews() when
       applicable'
     preempt_function_impl:
       function_name: CalculateBoundsForDraggedViews
@@ -16,7 +16,7 @@ substitutions:
         }
 
   - description:
-      'Skip the upstream logic in CalculateInsertionIndex() when Brave handled
+      'Skip the upstream logic in CalculateInsertionIndex() when Crux handled
       the candidate for vertical tabs'
     regex:
       re_pattern:
@@ -42,23 +42,23 @@ substitutions:
         {[\s\S]*if \()(IsGroupCollapsed\(new_group\))'
       replace: '\1\2 && IsTabStripEditable()'
 
-  - description: 'Use BraveTabContainer instead of TabContainer'
+  - description: 'Use CruxTabContainer instead of TabContainer'
     regex:
       pattern: 'std::make_unique<TabContainer>('
-      replace: 'std::make_unique<BraveTabContainer>('
+      replace: 'std::make_unique<CruxTabContainer>('
 
-  - description: 'Use BraveTabDragController instead of TabDragController'
+  - description: 'Use CruxTabDragController instead of TabDragController'
     regex:
       pattern: 'std::make_unique<TabDragController>()'
-      replace: 'std::make_unique<BraveTabDragController>()'
+      replace: 'std::make_unique<CruxTabDragController>()'
 
-  - description: Create BraveTab instead of Tab in AddTabsAt().
+  - description: Create CruxTab instead of Tab in AddTabsAt().
     regex:
       pattern: 'std::make_unique<Tab>(tab_data.handle, this)'
-      replace: 'std::make_unique<BraveTab>(tab_data.handle, this)'
+      replace: 'std::make_unique<CruxTab>(tab_data.handle, this)'
 
-  - description: Use BraveTabHoverCardController.
+  - description: Use CruxTabHoverCardController.
     count: 2 # The constructor parameter and the unique_ptr in the constructor.
     rename_class:
       class_name: TabHoverCardController
-      rename: BraveTabHoverCardController
+      rename: CruxTabHoverCardController

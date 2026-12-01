@@ -5,9 +5,9 @@
 
 #include "chrome/browser/ui/unload_controller.h"
 
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
-#include "brave/browser/ui/tabs/shared_pinned_tab_service.h"
-#include "brave/browser/ui/tabs/shared_pinned_tab_service_factory.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/browser/ui/tabs/shared_pinned_tab_service.h"
+#include "crux/browser/ui/tabs/shared_pinned_tab_service_factory.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/tabs/features.h"
 #include "components/prefs/pref_service.h"
@@ -17,7 +17,7 @@ namespace {
 // SharedPinnedTabService must get a chance to detach/cache shared pinned tabs
 // before CloseAllTabs() runs, otherwise they close like ordinary tabs.
 bool MaybeHandleSharedPinnedTabsClosing(BrowserWindowInterface* browser) {
-  if (!base::FeatureList::IsEnabled(tabs::kBraveSharedPinnedTabs)) {
+  if (!base::FeatureList::IsEnabled(tabs::kCruxSharedPinnedTabs)) {
     return false;
   }
   auto* shared_pinned_tab_service =

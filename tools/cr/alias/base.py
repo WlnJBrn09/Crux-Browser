@@ -28,7 +28,7 @@ class UserValidationError(Exception):
 HOOK_SOURCE: Path = Path(__file__).resolve().parent / 'commit-msg.py'
 
 # Where the hook must live to be picked up by git.
-HOOK_DEST: Path = repository.brave.root / '.git' / 'hooks' / 'commit-msg'
+HOOK_DEST: Path = repository.crux.root / '.git' / 'hooks' / 'commit-msg'
 
 # On Windows a bash shim is written instead of a symlink.  cmd_install_hook
 # writes this exact content so the hook always delegates to the live source.
@@ -46,7 +46,7 @@ def check_hooks_path() -> None:
     any effect.
     """
     try:
-        configured = repository.brave.run_git('config', 'core.hooksPath')
+        configured = repository.crux.run_git('config', 'core.hooksPath')
     except subprocess.CalledProcessError:
         return
     if not configured:
@@ -54,7 +54,7 @@ def check_hooks_path() -> None:
     resolved = (
         Path(configured)
         if Path(configured).is_absolute()
-        else repository.brave.root / configured
+        else repository.crux.root / configured
     ).resolve()
     if resolved == HOOK_DEST.parent.resolve():
         return  # Points at .git/hooks/ — our hook will still run.
@@ -66,7 +66,7 @@ def check_hooks_path() -> None:
 
 
 class ChangedFiles:
-    """The brave-core files a command changes, so that only those get
+    """The crux-core files a command changes, so that only those get
     formatted: `pnpm run format` alone reflows everything the branch touched.
 
     Created before the command writes anything, it records the files already
@@ -79,16 +79,16 @@ class ChangedFiles:
     @staticmethod
     def _uncommitted() -> dict[str, str]:
         """Uncommitted files, untracked ones included, and their hashes."""
-        brave = repository.brave
-        paths = brave.run_git(
+        crux = repository.crux
+        paths = crux.run_git(
             'diff', '--name-only', '--diff-filter=d', 'HEAD'
         ).splitlines()
-        paths += brave.run_git(
+        paths += crux.run_git(
             'ls-files', '--others', '--exclude-standard'
         ).splitlines()
         if not paths:
             return {}
-        hashes = brave.run_git('hash-object', '--', *paths).splitlines()
+        hashes = crux.run_git('hash-object', '--', *paths).splitlines()
         return dict(zip(paths, hashes))
 
     def since(self) -> list[str]:
@@ -101,7 +101,7 @@ class ChangedFiles:
 
 
 def format_files(paths: list[str]) -> None:
-    """Runs `pnpm run format` on `paths` (relative to brave-core).
+    """Runs `pnpm run format` on `paths` (relative to crux-core).
 
     Failures are downgraded to warnings: format must not block a command that
     otherwise succeeded.
@@ -109,7 +109,7 @@ def format_files(paths: list[str]) -> None:
     if not paths:
         return
     # Absolute, as pnpm resolves them against wherever it was started.
-    root = repository.brave.root.resolve()
+    root = repository.crux.root.resolve()
     try:
         terminal.run_pnpm_command('format', *(str(root / p) for p in paths))
     except (subprocess.CalledProcessError, FileNotFoundError) as e:

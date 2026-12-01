@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_COMMANDS_COMMON_ACCELERATOR_PARSING_H_
-#define BRAVE_COMPONENTS_COMMANDS_COMMON_ACCELERATOR_PARSING_H_
+#ifndef CRUX_COMPONENTS_COMMANDS_COMMON_ACCELERATOR_PARSING_H_
+#define CRUX_COMPONENTS_COMMANDS_COMMON_ACCELERATOR_PARSING_H_
 
 #include <string>
 
@@ -39,4 +39,4 @@ ui::Accelerator FromCodesString(const std::string& value);
 
 }  // namespace commands
 
-#endif  // BRAVE_COMPONENTS_COMMANDS_COMMON_ACCELERATOR_PARSING_H_
+#endif  // CRUX_COMPONENTS_COMMANDS_COMMON_ACCELERATOR_PARSING_H_

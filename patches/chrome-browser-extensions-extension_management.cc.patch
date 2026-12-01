@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/extensions/extension_management.cc b/chrome/browser/extensions/extension_management.cc
-index 1245788078fc00e9a2069e0b6da1838aba573961..7ed471bb100c73ca5c9075c43fbe5e5299a1c3f8 100644
+index 1245788078fc00e9a2069e0b6da1838aba573961..3fb977e47892241d9d4b369167ab5e62d8380193 100644
 --- a/chrome/browser/extensions/extension_management.cc
 +++ b/chrome/browser/extensions/extension_management.cc
 @@ -1179,7 +1179,7 @@ ExtensionManagementFactory::BuildServiceInstanceForBrowserContext(
@@ -7,7 +7,7 @@ index 1245788078fc00e9a2069e0b6da1838aba573961..7ed471bb100c73ca5c9075c43fbe5e52
    TRACE_EVENT0("browser,startup",
                 "ExtensionManagementFactory::BuildServiceInstanceFor");
 -  return std::make_unique<ExtensionManagement>(
-+  return std::make_unique<BraveExtensionManagement>(
++  return std::make_unique<CruxExtensionManagement>(
        Profile::FromBrowserContext(context));
  }
  

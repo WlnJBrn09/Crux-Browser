@@ -55,7 +55,7 @@ mangle(
     }
 
     // Override text content of the heading with our custom label
-    el.textContent = '$i18n{braveCustomizeMenuToolbarLabel}'
+    el.textContent = '$i18n{cruxCustomizeMenuToolbarLabel}'
   },
   (template) =>
     template.text.includes('id="toolbar-customization-inner-heading"'),
@@ -78,7 +78,7 @@ mangle(
   (template) => template.text.includes('sp-heading'),
 )
 
-// Add Brave Midnight(Darker) theme option
+// Add Crux Midnight(Darker) theme option
 mangle(
   (element: DocumentFragment) => {
     const appearance = element.querySelector('#appearance')
@@ -89,7 +89,7 @@ mangle(
     appearance.insertAdjacentHTML(
       'beforeend',
       /* html */ `
-      <brave-darker-theme-toggle></brave-darker-theme-toggle>`
+      <crux-darker-theme-toggle></crux-darker-theme-toggle>`
     )
   },
   (template) => template.text.includes('id="appearance"'),

@@ -9,7 +9,7 @@ substitutions:
 
       Android doesn't have the dialog implementation and should use the
       full-page interstitial instead. Upstream ships this enabled on every
-      platform, and Brave only overrides the Android default, so
+      platform, and Crux only overrides the Android default, so
       set_feature_flag_default_state (which would pin one value everywhere)
       cannot be used here.
     set_feature_flag_default_state:

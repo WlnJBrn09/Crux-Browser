@@ -1,5 +1,5 @@
 include_rules = [
-  "+brave/components",
+  "+crux/components",
   "+content/public/browser",
   "+chrome/install_static",
   "+components/gcm_driver",

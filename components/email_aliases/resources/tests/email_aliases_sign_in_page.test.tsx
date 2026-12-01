@@ -6,15 +6,15 @@
 import * as React from 'react'
 import { render } from '@testing-library/react'
 import { SignInPage } from '../content/email_aliases_manage_page'
-import { useBraveAccountState } from '../content/use_email_aliases'
-import type { AccountState } from 'gen/brave/components/brave_account/mojom/brave_account.mojom-webui.js'
+import { useCruxAccountState } from '../content/use_email_aliases'
+import type { AccountState } from 'gen/crux/components/crux_account/mojom/crux_account.mojom-webui.js'
 
 jest.mock('../content/use_email_aliases', () => ({
   ...jest.requireActual('../content/use_email_aliases'),
-  useBraveAccountState: jest.fn(),
+  useCruxAccountState: jest.fn(),
 }))
 
-const mockUseBraveAccountState = jest.mocked(useBraveAccountState)
+const mockUseCruxAccountState = jest.mocked(useCruxAccountState)
 
 const defineStubElement = (name: string) => {
   if (!customElements.get(name)) {
@@ -23,14 +23,14 @@ const defineStubElement = (name: string) => {
 }
 
 const makeLoggedInAccountState = (): AccountState =>
-  ({ loggedIn: { email: 'test@brave.com' } }) as AccountState
+  ({ loggedIn: { email: 'test@example.com' } }) as AccountState
 
 const makeLoggedOutAccountState = (): AccountState =>
   ({ loggedOut: {} }) as AccountState
 
 describe('SignInPage autofill suggestion toggle visibility', () => {
   beforeAll(() => {
-    defineStubElement('brave-account-compact-row')
+    defineStubElement('crux-account-compact-row')
   })
 
   beforeEach(() => {
@@ -44,7 +44,7 @@ describe('SignInPage autofill suggestion toggle visibility', () => {
   ])(
     'notifies onLoggedInChange when %s',
     (_label, accountState, expectedLoggedIn) => {
-      mockUseBraveAccountState.mockReturnValue(accountState)
+      mockUseCruxAccountState.mockReturnValue(accountState)
       const onLoggedInChange = jest.fn()
 
       render(<SignInPage onLoggedInChange={onLoggedInChange} />)

@@ -28,28 +28,28 @@ function pref(
   return {key, type, value}
 }
 
-// The prefs Brave's personalization options bind their toggles to.
-function getBravePrefs(): chrome.settingsPrivate.PrefObject[] {
+// The prefs Crux's personalization options bind their toggles to.
+function getCruxPrefs(): chrome.settingsPrivate.PrefObject[] {
   const {BOOLEAN, NUMBER, STRING} = chrome.settingsPrivate.PrefType
   return [
-    pref('brave.history_embeddings_enabled', BOOLEAN, true),
-    pref('brave.history.retention_days', NUMBER, 0),
+    pref('crux.history_embeddings_enabled', BOOLEAN, true),
+    pref('crux.history.retention_days', NUMBER, 0),
     pref('webrtc.ip_handling_policy', STRING, 'default'),
-    pref('brave.gcm.channel_status', BOOLEAN, true),
-    pref('brave.de_amp.enabled', BOOLEAN, true),
-    pref('brave.debounce.enabled', BOOLEAN, true),
-    pref('brave.reduce_language', BOOLEAN, true),
-    pref('brave.request_otr.request_otr_action_option', NUMBER, 0),
-    pref('brave.psst.settings.enable_psst', BOOLEAN, true),
+    pref('crux.gcm.channel_status', BOOLEAN, true),
+    pref('crux.de_amp.enabled', BOOLEAN, true),
+    pref('crux.debounce.enabled', BOOLEAN, true),
+    pref('crux.reduce_language', BOOLEAN, true),
+    pref('crux.request_otr.request_otr_action_option', NUMBER, 0),
+    pref('crux.psst.settings.enable_psst', BOOLEAN, true),
     pref('enable_do_not_track', BOOLEAN, false),
-    pref('brave.local_ai.on_device_speech_model_enabled', BOOLEAN, false),
+    pref('crux.local_ai.on_device_speech_model_enabled', BOOLEAN, false),
   ]
 }
 
-// Brave adds its own personalization options to the privacy page and hides the
+// Crux adds its own personalization options to the privacy page and hides the
 // rows it replaces, with a lit_mangler. Check the result, since it applies
 // silently if upstream changes the template.
-suite('BravePrivacyPage', () => {
+suite('CruxPrivacyPage', () => {
   let page: SettingsPrivacyPageElement
   let prefsProxy: TestPrefsBrowserProxy
 
@@ -66,7 +66,7 @@ suite('BravePrivacyPage', () => {
 
     prefsProxy = new TestPrefsBrowserProxy([
       ...getInitialPrivacyGuideTestPrefs(),
-      ...getBravePrefs(),
+      ...getCruxPrefs(),
     ])
     PrefsBrowserProxy.setInstance(prefsProxy)
     PrefService.resetInstanceForTesting()
@@ -85,20 +85,20 @@ suite('BravePrivacyPage', () => {
 
   test('the personalization options element is defined', () => {
     // It is registered by a separate import, which the mangler can't add.
-    assertTrue(!!customElements.get('settings-brave-personalization-options'))
+    assertTrue(!!customElements.get('settings-crux-personalization-options'))
   })
 
   test('the personalization options follow the site settings row', () => {
     const options = page.$.siteSettingsLinkRow.nextElementSibling
     assertTrue(!!options)
     assertEquals(
-        'settings-brave-personalization-options',
+        'settings-crux-personalization-options',
         options.tagName.toLowerCase())
   })
 
   test('the personalization options render', () => {
     const options = page.shadowRoot.querySelector(
-        'settings-brave-personalization-options')
+        'settings-crux-personalization-options')
     assertTrue(!!options)
     assertTrue(!!options.shadowRoot)
     assertTrue(!!options.shadowRoot.querySelector('#pushMessagingEnabled'))
@@ -122,12 +122,12 @@ suite('BravePrivacyPage', () => {
 
   test('the on-device speech model toggle reflects and saves its pref',
        async function() {
-    const key = 'brave.local_ai.on_device_speech_model_enabled'
+    const key = 'crux.local_ai.on_device_speech_model_enabled'
     loadTimeData.overrideValues({isOnDeviceSpeechModelAvailable: true})
 
     document.body.replaceChildren()
     const options =
-        document.createElement('settings-brave-personalization-options')
+        document.createElement('settings-crux-personalization-options')
     document.body.appendChild(options)
     await microtasksFinished()
 

@@ -3,17 +3,17 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/query_filter/browser/query_filter_throttle.h"
+#include "crux/components/query_filter/browser/query_filter_throttle.h"
 
 #include <memory>
 
 #include "base/memory/scoped_refptr.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/test/task_environment.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_p3a.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_settings_service.h"
-#include "brave/components/query_filter/common/features.h"
-#include "brave/components/query_filter/common/pref_names.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_p3a.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_settings_service.h"
+#include "crux/components/query_filter/common/features.h"
+#include "crux/components/query_filter/common/pref_names.h"
 #include "components/content_settings/core/browser/host_content_settings_map.h"
 #include "components/prefs/testing_pref_service.h"
 #include "components/sync_preferences/testing_pref_service_syncable.h"
@@ -44,8 +44,8 @@ class QueryFilterThrottleTest : public testing::Test {
 
   void SetUp() override {
     HostContentSettingsMap::RegisterProfilePrefs(prefs_.registry());
-    // Toggling Brave Shields records a P3A usage metric into local state.
-    brave_shields::RegisterShieldsP3ALocalPrefs(local_state_.registry());
+    // Toggling Crux Shields records a P3A usage metric into local state.
+    crux_shields::RegisterShieldsP3ALocalPrefs(local_state_.registry());
     prefs_.registry()->RegisterBooleanPref(
         kTrackingQueryParametersFilteringEnabled, true);
 
@@ -53,7 +53,7 @@ class QueryFilterThrottleTest : public testing::Test {
         &prefs_, /*is_off_the_record=*/false, /*store_last_modified=*/false,
         /*restore_session=*/false, /*should_record_metrics=*/false);
     shields_settings_service_ =
-        std::make_unique<brave_shields::BraveShieldsSettingsService>(
+        std::make_unique<crux_shields::CruxShieldsSettingsService>(
             *host_content_settings_map_, &local_state_, &prefs_);
   }
 
@@ -68,7 +68,7 @@ class QueryFilterThrottleTest : public testing::Test {
         shields_settings_service_.get(), request);
   }
 
-  brave_shields::BraveShieldsSettingsService* shields_settings_service() {
+  crux_shields::CruxShieldsSettingsService* shields_settings_service() {
     return shields_settings_service_.get();
   }
 
@@ -78,7 +78,7 @@ class QueryFilterThrottleTest : public testing::Test {
   TestingPrefServiceSimple local_state_;
   sync_preferences::TestingPrefServiceSyncable prefs_;
   scoped_refptr<HostContentSettingsMap> host_content_settings_map_;
-  std::unique_ptr<brave_shields::BraveShieldsSettingsService>
+  std::unique_ptr<crux_shields::CruxShieldsSettingsService>
       shields_settings_service_;
 };
 

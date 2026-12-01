@@ -29,11 +29,11 @@ export interface BuilderSpec {
   }
   // What the build tooling takes from the builder rather than `.env`; each
   // is false when the spec leaves it out.
-  brave_config?:
+  crux_config?:
     | {
-        is_brave_release_build?: boolean | undefined
+        is_crux_release_build?: boolean | undefined
         ignore_patch_version_number?: boolean | undefined
-        use_brave_hermetic_toolchain?: boolean | undefined
+        use_crux_hermetic_toolchain?: boolean | undefined
       }
     | undefined
 }

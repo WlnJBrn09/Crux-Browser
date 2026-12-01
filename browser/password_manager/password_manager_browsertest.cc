@@ -110,7 +110,7 @@ class PasswordManagerUITest : public WebUIMochaBrowserTest {
   }
 };
 
-IN_PROC_BROWSER_TEST_F(PasswordManagerUITest, BraveSettingsSection) {
+IN_PROC_BROWSER_TEST_F(PasswordManagerUITest, CruxSettingsSection) {
   RunTest("password_manager/settings_section_test.js",
-          "runMochaSuite('BraveSettingsSection')");
+          "runMochaSuite('CruxSettingsSection')");
 }

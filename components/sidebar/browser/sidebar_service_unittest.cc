@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/sidebar/browser/sidebar_service.h"
+#include "crux/components/sidebar/browser/sidebar_service.h"
 
 #include <algorithm>
 #include <memory>
@@ -15,37 +15,37 @@
 #include "base/test/metrics/histogram_tester.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/test/values_test_util.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/brave_news/common/buildflags/buildflags.h"
-#include "brave/components/brave_talk/buildflags/buildflags.h"
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
-#include "brave/components/playlist/core/common/buildflags/buildflags.h"
-#include "brave/components/sidebar/browser/constants.h"
-#include "brave/components/sidebar/browser/pref_names.h"
-#include "brave/components/sidebar/browser/sidebar_item.h"
-#include "brave/components/sidebar/browser/sidebar_p3a.h"
-#include "brave/components/sidebar/common/features.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/crux_news/common/buildflags/buildflags.h"
+#include "crux/components/crux_talk/buildflags/buildflags.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
+#include "crux/components/playlist/core/common/buildflags/buildflags.h"
+#include "crux/components/sidebar/browser/constants.h"
+#include "crux/components/sidebar/browser/pref_names.h"
+#include "crux/components/sidebar/browser/sidebar_item.h"
+#include "crux/components/sidebar/browser/sidebar_p3a.h"
+#include "crux/components/sidebar/common/features.h"
 #include "components/prefs/pref_registry_simple.h"
 #include "components/prefs/testing_pref_service.h"
 #include "testing/gmock/include/gmock/gmock.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-#include "brave/components/brave_talk/pref_names.h"
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+#include "crux/components/crux_talk/pref_names.h"
 #endif
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
-#include "brave/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/features.h"
 #endif
 
 #if BUILDFLAG(ENABLE_PLAYLIST)
-#include "brave/components/playlist/core/common/features.h"
-#include "brave/components/playlist/core/common/pref_names.h"
+#include "crux/components/playlist/core/common/features.h"
+#include "crux/components/playlist/core/common/pref_names.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-#include "brave/components/brave_news/common/features.h"
-#include "brave/components/brave_news/common/pref_names.h"
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+#include "crux/components/crux_news/common/features.h"
+#include "crux/components/crux_news/common/pref_names.h"
 #endif
 
 using ::testing::Eq;
@@ -56,10 +56,10 @@ namespace {
 
 constexpr sidebar::SidebarItem::BuiltInItemType
     kDefaultBuiltInItemTypesForTest[] = {
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-        sidebar::SidebarItem::BuiltInItemType::kBraveTalk,
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+        sidebar::SidebarItem::BuiltInItemType::kCruxTalk,
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
         sidebar::SidebarItem::BuiltInItemType::kWallet,
 #endif
 #if BUILDFLAG(ENABLE_AI_CHAT)
@@ -230,21 +230,21 @@ class SidebarServiceTest : public testing::Test {
   void SetUp() override {
     SidebarService::RegisterProfilePrefs(
         prefs_.registry(), SidebarService::ShowSidebarOption::kShowAlways);
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-    // Register the Brave Talk policy preference that SidebarService now checks
-    prefs_.registry()->RegisterBooleanPref(brave_talk::prefs::kDisabledByPolicy,
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+    // Register the Crux Talk policy preference that SidebarService now checks
+    prefs_.registry()->RegisterBooleanPref(crux_talk::prefs::kDisabledByPolicy,
                                            false);
 #endif
 #if BUILDFLAG(ENABLE_PLAYLIST)
     // Register the Playlist pref that SidebarService observes for the
-    // BravePlaylistEnabled policy.
+    // CruxPlaylistEnabled policy.
     prefs_.registry()->RegisterBooleanPref(playlist::kPlaylistEnabledPref,
                                            true);
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-    // Register the Brave News opt-in pref that SidebarService now observes to
-    // gate the Brave News item.
-    prefs_.registry()->RegisterBooleanPref(brave_news::prefs::kBraveNewsOptedIn,
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+    // Register the Crux News opt-in pref that SidebarService now observes to
+    // gate the Crux News item.
+    prefs_.registry()->RegisterBooleanPref(crux_news::prefs::kCruxNewsOptedIn,
                                            false);
 #endif
   }
@@ -318,7 +318,7 @@ TEST_F(SidebarServiceTest, AddRemoveItems) {
   EXPECT_EQ(0UL, service_->GetHiddenDefaultSidebarItems().size());
 
   const SidebarItem item2 = SidebarItem::CreateWebTabItem(
-      GURL("https://www.brave.com/"), u"brave software");
+      GURL("https://www.brave.com/"), u"crux software");
   EXPECT_TRUE(item2.is_web_type());
   EXPECT_CALL(observer_, OnItemAdded(item2, default_item_count)).Times(1);
   service_->AddItem(item2);
@@ -334,7 +334,7 @@ TEST_F(SidebarServiceTest, MoveItem) {
 
   // Add one more item to test.
   SidebarItem new_item = SidebarItem::CreateWebTabItem(
-      GURL("https://www.brave.com/"), u"brave software");
+      GURL("https://www.brave.com/"), u"crux software");
   service_->AddItem(new_item);
   const size_t items_count = service_->items().size();
   EXPECT_EQ(GetDefaultItemCount() + 1, items_count);
@@ -456,16 +456,16 @@ TEST_F(SidebarServiceTest, UpdateItem) {
   EXPECT_TRUE(service_->items()[last_item_index].is_built_in_type());
   EXPECT_FALSE(service_->IsEditableItemAt(last_item_index));
 
-  SidebarItem brave_item;
-  const GURL brave_url("https://brave.com/");
-  const std::u16string brave_title(u"Brave software");
-  brave_item.url = brave_url;
-  brave_item.title = brave_title;
-  brave_item.type = SidebarItem::Type::kTypeWeb;
-  brave_item.built_in_item_type = SidebarItem::BuiltInItemType::kNone;
-  service_->AddItem(brave_item);
+  SidebarItem crux_item;
+  const GURL crux_url("https://brave.com/");
+  const std::u16string crux_title(u"Crux software");
+  crux_item.url = crux_url;
+  crux_item.title = crux_title;
+  crux_item.type = SidebarItem::Type::kTypeWeb;
+  crux_item.built_in_item_type = SidebarItem::BuiltInItemType::kNone;
+  service_->AddItem(crux_item);
   last_item_index++;
-  EXPECT_EQ(brave_url, service_->items()[last_item_index].url);
+  EXPECT_EQ(crux_url, service_->items()[last_item_index].url);
   EXPECT_TRUE(service_->IsEditableItemAt(last_item_index));
 
   SidebarItemUpdate update;
@@ -474,29 +474,29 @@ TEST_F(SidebarServiceTest, UpdateItem) {
   update.title_updated = true;
   update.url_updated = false;
   EXPECT_CALL(observer_, OnItemUpdated(testing::_, update)).Times(1);
-  service_->UpdateItem(brave_url, brave_url, brave_title, u"Brave");
+  service_->UpdateItem(crux_url, crux_url, crux_title, u"Crux");
   testing::Mock::VerifyAndClearExpectations(&observer_);
-  EXPECT_EQ(u"Brave", service_->items()[last_item_index].title);
+  EXPECT_EQ(u"Crux", service_->items()[last_item_index].title);
 
   // Update title & url.
   update.title_updated = true;
   update.url_updated = true;
   EXPECT_CALL(observer_, OnItemUpdated(testing::_, update)).Times(1);
-  service_->UpdateItem(brave_url, GURL("https://a.com/"), u"Brave", u"a");
+  service_->UpdateItem(crux_url, GURL("https://a.com/"), u"Crux", u"a");
   testing::Mock::VerifyAndClearExpectations(&observer_);
   EXPECT_EQ(u"a", service_->items()[last_item_index].title);
   EXPECT_EQ(GURL("https://a.com/"), service_->items()[last_item_index].url);
 
   // Added one more webtype item.
-  service_->AddItem(brave_item);
+  service_->AddItem(crux_item);
   last_item_index++;
 
   // Trying to update the url that another item already uses and
-  // check item is not updated and it still has brave url.
+  // check item is not updated and it still has crux url.
   EXPECT_CALL(observer_, OnItemUpdated(testing::_, testing::_)).Times(0);
-  service_->UpdateItem(brave_url, GURL("https://a.com/"), u"a", u"ab");
+  service_->UpdateItem(crux_url, GURL("https://a.com/"), u"a", u"ab");
   testing::Mock::VerifyAndClearExpectations(&observer_);
-  EXPECT_EQ(brave_url, service_->items()[last_item_index].url);
+  EXPECT_EQ(crux_url, service_->items()[last_item_index].url);
 }
 
 TEST_F(SidebarServiceTest, MoveItemSavedToPrefs) {
@@ -505,7 +505,7 @@ TEST_F(SidebarServiceTest, MoveItemSavedToPrefs) {
   // Add one more item to test.
   const auto expected_item_count = GetDefaultItemCount() + 1;
   SidebarItem new_item = SidebarItem::CreateWebTabItem(
-      GURL("https://www.brave.com/"), u"brave software");
+      GURL("https://www.brave.com/"), u"crux software");
   service_->AddItem(new_item);
   EXPECT_EQ(expected_item_count, service_->items().size());
 
@@ -651,7 +651,7 @@ TEST_F(SidebarServiceTest, NewDefaultItemAdded) {
   }
 }
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET) && BUILDFLAG(ENABLE_BRAVE_TALK)
+#if BUILDFLAG(ENABLE_CRUX_WALLET) && BUILDFLAG(ENABLE_CRUX_TALK)
 TEST_F(SidebarServiceTest, MigratePrefSidebarBuiltInItemsSomeHidden) {
   // Make prefs already have old-style builtin items before service
   // initialization.
@@ -662,7 +662,7 @@ TEST_F(SidebarServiceTest, MigratePrefSidebarBuiltInItemsSomeHidden) {
     dict.Set(sidebar::kSidebarItemTypeKey,
              static_cast<int>(SidebarItem::Type::kTypeBuiltIn));
     dict.Set(sidebar::kSidebarItemBuiltInItemTypeKey,
-             static_cast<int>(SidebarItem::BuiltInItemType::kBraveTalk));
+             static_cast<int>(SidebarItem::BuiltInItemType::kCruxTalk));
     dict.Set(sidebar::kSidebarItemWebPanelKey, true);
 
     base::ListValue list;
@@ -672,7 +672,7 @@ TEST_F(SidebarServiceTest, MigratePrefSidebarBuiltInItemsSomeHidden) {
 
   InitService();
 
-  // Verify service has migrated the "include" of kBraveTalk to be the exclude
+  // Verify service has migrated the "include" of kCruxTalk to be the exclude
   // of all other built-in items that were known prior to this migration and are
   // still available.
   auto* preference = prefs_.FindPreference(kSidebarItems);
@@ -686,7 +686,7 @@ TEST_F(SidebarServiceTest, MigratePrefSidebarBuiltInItemsSomeHidden) {
   EXPECT_EQ(GetDefaultItemCount() - 2UL, service_->items().size());
   auto items = service_->items();
   auto talk_iter =
-      std::ranges::find(items, SidebarItem::BuiltInItemType::kBraveTalk,
+      std::ranges::find(items, SidebarItem::BuiltInItemType::kCruxTalk,
                         &SidebarItem::built_in_item_type);
   EXPECT_NE(talk_iter, items.end());
   EXPECT_TRUE(std::ranges::contains(items,
@@ -696,11 +696,11 @@ TEST_F(SidebarServiceTest, MigratePrefSidebarBuiltInItemsSomeHidden) {
   // check is to make sure that we don't re-introduce code which stores the URL
   // for built-in items.
   auto talk_item = *talk_iter;
-  EXPECT_EQ(talk_item.url, kBraveTalkURL);
+  EXPECT_EQ(talk_item.url, kCruxTalkURL);
 }
-#endif  // BUILDFLAG(ENABLE_BRAVE_WALLET) && BUILDFLAG(ENABLE_BRAVE_TALK)
+#endif  // BUILDFLAG(ENABLE_CRUX_WALLET) && BUILDFLAG(ENABLE_CRUX_TALK)
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
 TEST_F(SidebarServiceTest, MigratePrefSidebarBuiltInItemsNoneHidden) {
   // Make prefs already have ALL old-style builtin items before service
   // initialization. This tests that when not adding anything to the new pref
@@ -708,7 +708,7 @@ TEST_F(SidebarServiceTest, MigratePrefSidebarBuiltInItemsNoneHidden) {
   // Also add a custom item so that the main items pref is not default value.
   {
     std::vector<SidebarItem::BuiltInItemType> hideable_types{
-        SidebarItem::BuiltInItemType::kBraveTalk,
+        SidebarItem::BuiltInItemType::kCruxTalk,
         SidebarItem::BuiltInItemType::kWallet,
         SidebarItem::BuiltInItemType::kBookmarks,
     };
@@ -739,7 +739,7 @@ TEST_F(SidebarServiceTest, MigratePrefSidebarBuiltInItemsNoneHidden) {
 
   InitService();
 
-  // Verify service has migrated the "include" of kBraveTalk to be the exclude
+  // Verify service has migrated the "include" of kCruxTalk to be the exclude
   // of all other built-in items that were known prior to this migration and are
   // still available.
   auto* preference = prefs_.FindPreference(kSidebarItems);
@@ -794,11 +794,11 @@ TEST_F(SidebarServiceTest, MigratePrefSidebarBuiltInItemsNoneHidden) {
   EXPECT_EQ(3, index);
 #endif
 }
-#endif  // BUILDFLAG(ENABLE_BRAVE_WALLET)
+#endif  // BUILDFLAG(ENABLE_CRUX_WALLET)
 
 // Verify service has migrated the previous pref format where built-in items
 // had url stored and not built-in-item-type.
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
 TEST_F(SidebarServiceTest, MigratePrefSidebarBuiltInItemsNoType) {
   // Make prefs already have old-style builtin items before service
   // initialization.
@@ -852,7 +852,7 @@ TEST_F(SidebarServiceTest, MigratePrefSidebarBuiltInItemsNoType) {
   EXPECT_EQ(service_->items().size(),
             GetDefaultItemCount() + 1 /*for custom item added above*/);
 }
-#endif  // BUILDFLAG(ENABLE_BRAVE_WALLET)
+#endif  // BUILDFLAG(ENABLE_CRUX_WALLET)
 
 TEST_F(SidebarServiceTest, HidesBuiltInItemsViaPref) {
   // Verify default state
@@ -906,18 +906,18 @@ TEST_F(SidebarServiceTest, HidesBuiltInItemsViaService) {
                                      &SidebarItem::built_in_item_type));
 }
 
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
+#if BUILDFLAG(ENABLE_CRUX_TALK)
 TEST_F(SidebarServiceTest, BuiltInItemUpdateTestWithBuiltInItemTypeKey) {
   // Make prefs already have builtin items before service initialization.
   // And it has old url in old pref format (storing built-in items).
   {
     base::DictValue dict;
     dict.Set(sidebar::kSidebarItemURLKey, "https://deprecated.brave.com/");
-    dict.Set(sidebar::kSidebarItemTitleKey, "Brave together");
+    dict.Set(sidebar::kSidebarItemTitleKey, "Crux together");
     dict.Set(sidebar::kSidebarItemTypeKey,
              static_cast<int>(SidebarItem::Type::kTypeBuiltIn));
     dict.Set(sidebar::kSidebarItemBuiltInItemTypeKey,
-             static_cast<int>(SidebarItem::BuiltInItemType::kBraveTalk));
+             static_cast<int>(SidebarItem::BuiltInItemType::kCruxTalk));
     dict.Set(sidebar::kSidebarItemWebPanelKey, true);
     base::ListValue list;
     list.Append(std::move(dict));
@@ -926,7 +926,7 @@ TEST_F(SidebarServiceTest, BuiltInItemUpdateTestWithBuiltInItemTypeKey) {
 
   InitService();
 
-  // Brave Talk and Reading list.
+  // Crux Talk and Reading list.
   auto expected_count = 2UL;
 #if BUILDFLAG(ENABLE_PLAYLIST)
   if (base::FeatureList::IsEnabled(playlist::features::kPlaylist)) {
@@ -942,7 +942,7 @@ TEST_F(SidebarServiceTest, BuiltInItemUpdateTestWithBuiltInItemTypeKey) {
 
   // Check service has updated built-in item. Previously url was deprecated.xxx.
   EXPECT_EQ(expected_count, service_->items().size());
-  EXPECT_EQ(GURL(kBraveTalkURL), service_->items()[0].url);
+  EXPECT_EQ(GURL(kCruxTalkURL), service_->items()[0].url);
 
   // Simulate re-launch and check service has still updated items.
   ResetService();
@@ -951,9 +951,9 @@ TEST_F(SidebarServiceTest, BuiltInItemUpdateTestWithBuiltInItemTypeKey) {
 
   // Check service has updated built-in item. Previously url was deprecated.xxx.
   EXPECT_EQ(expected_count, service_->items().size());
-  EXPECT_EQ(GURL(kBraveTalkURL), service_->items()[0].url);
+  EXPECT_EQ(GURL(kCruxTalkURL), service_->items()[0].url);
 }
-#endif  // BUILDFLAG(ENABLE_BRAVE_TALK)
+#endif  // BUILDFLAG(ENABLE_CRUX_TALK)
 
 TEST_F(SidebarServiceTest, BuiltInItemDoesntHaveHistoryItem) {
   // Make prefs already have builtin items before service initialization.
@@ -1079,7 +1079,7 @@ bool HasPlaylistItem(const std::vector<SidebarItem>& items) {
 
 }  // namespace
 
-// BravePlaylistEnabled policy set managed-false should hide the sidebar item
+// CruxPlaylistEnabled policy set managed-false should hide the sidebar item
 // even when the Playlist feature flag is on. A non-managed user toggle must
 // not hide it.
 TEST_F(SidebarServiceTestWithPlaylist, PlaylistHiddenWhenPolicyDisabled) {
@@ -1098,7 +1098,7 @@ TEST_F(SidebarServiceTestWithPlaylist, PlaylistHiddenWhenPolicyDisabled) {
   EXPECT_FALSE(HasPlaylistItem(service_->items()));
 }
 
-// If the BravePlaylistEnabled policy is already managed-false at startup, the
+// If the CruxPlaylistEnabled policy is already managed-false at startup, the
 // sidebar item should never be added.
 TEST_F(SidebarServiceTestWithPlaylist, PlaylistHiddenOnStartupWhenPolicyOff) {
   prefs_.SetManagedPref(playlist::kPlaylistEnabledPref, base::Value(false));
@@ -1107,30 +1107,30 @@ TEST_F(SidebarServiceTestWithPlaylist, PlaylistHiddenOnStartupWhenPolicyOff) {
 }
 #endif  // BUILDFLAG(ENABLE_PLAYLIST)
 
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
 namespace {
 
-bool HasBraveNewsItem(const std::vector<SidebarItem>& items) {
+bool HasCruxNewsItem(const std::vector<SidebarItem>& items) {
   return std::ranges::any_of(items, [](const SidebarItem& item) {
-    return item.built_in_item_type == SidebarItem::BuiltInItemType::kBraveNews;
+    return item.built_in_item_type == SidebarItem::BuiltInItemType::kCruxNews;
   });
 }
 
 }  // namespace
 
-class SidebarServiceTestWithBraveNews : public SidebarServiceTest {
+class SidebarServiceTestWithCruxNews : public SidebarServiceTest {
  public:
-  SidebarServiceTestWithBraveNews() {
+  SidebarServiceTestWithCruxNews() {
     scoped_feature_list_.InitAndEnableFeature(
-        brave_news::features::kBraveNewsSidebar);
+        crux_news::features::kCruxNewsSidebar);
   }
-  ~SidebarServiceTestWithBraveNews() override = default;
+  ~SidebarServiceTestWithCruxNews() override = default;
 
-  // The base fixture's default item list omits Brave News, so provide one that
+  // The base fixture's default item list omits Crux News, so provide one that
   // includes it in order to exercise the opt-in gating.
-  void InitServiceWithBraveNews() {
+  void InitServiceWithCruxNews() {
     std::vector<SidebarItem::BuiltInItemType> default_item_types{
-        SidebarItem::BuiltInItemType::kBraveNews,
+        SidebarItem::BuiltInItemType::kCruxNews,
         SidebarItem::BuiltInItemType::kBookmarks,
     };
     service_ = std::make_unique<SidebarService>(&prefs_, default_item_types);
@@ -1140,32 +1140,32 @@ class SidebarServiceTestWithBraveNews : public SidebarServiceTest {
   base::test::ScopedFeatureList scoped_feature_list_;
 };
 
-// Until the user opts in to Brave News, the sidebar item must not be shown even
-// when the kBraveNewsSidebar feature is enabled.
-TEST_F(SidebarServiceTestWithBraveNews, HiddenOnStartupWhenNotOptedIn) {
-  InitServiceWithBraveNews();
-  EXPECT_FALSE(HasBraveNewsItem(service_->items()));
+// Until the user opts in to Crux News, the sidebar item must not be shown even
+// when the kCruxNewsSidebar feature is enabled.
+TEST_F(SidebarServiceTestWithCruxNews, HiddenOnStartupWhenNotOptedIn) {
+  InitServiceWithCruxNews();
+  EXPECT_FALSE(HasCruxNewsItem(service_->items()));
 }
 
 // Once the user has opted in, the item is present on startup.
-TEST_F(SidebarServiceTestWithBraveNews, ShownOnStartupWhenOptedIn) {
-  prefs_.SetBoolean(brave_news::prefs::kBraveNewsOptedIn, true);
-  InitServiceWithBraveNews();
-  EXPECT_TRUE(HasBraveNewsItem(service_->items()));
+TEST_F(SidebarServiceTestWithCruxNews, ShownOnStartupWhenOptedIn) {
+  prefs_.SetBoolean(crux_news::prefs::kCruxNewsOptedIn, true);
+  InitServiceWithCruxNews();
+  EXPECT_TRUE(HasCruxNewsItem(service_->items()));
 }
 
 // Opting out mid-session removes the item live (RefreshBuiltInItems only
 // removes items, matching the AI Chat / Wallet / Playlist behavior, so the
 // item reappears on the next startup once opted in again).
-TEST_F(SidebarServiceTestWithBraveNews, HiddenWhenOptedOut) {
-  prefs_.SetBoolean(brave_news::prefs::kBraveNewsOptedIn, true);
-  InitServiceWithBraveNews();
-  EXPECT_TRUE(HasBraveNewsItem(service_->items()));
+TEST_F(SidebarServiceTestWithCruxNews, HiddenWhenOptedOut) {
+  prefs_.SetBoolean(crux_news::prefs::kCruxNewsOptedIn, true);
+  InitServiceWithCruxNews();
+  EXPECT_TRUE(HasCruxNewsItem(service_->items()));
 
-  prefs_.SetBoolean(brave_news::prefs::kBraveNewsOptedIn, false);
-  EXPECT_FALSE(HasBraveNewsItem(service_->items()));
+  prefs_.SetBoolean(crux_news::prefs::kCruxNewsOptedIn, false);
+  EXPECT_FALSE(HasCruxNewsItem(service_->items()));
 }
-#endif  // BUILDFLAG(ENABLE_BRAVE_NEWS)
+#endif  // BUILDFLAG(ENABLE_CRUX_NEWS)
 
 class SidebarServiceOrderingTest : public SidebarServiceTest {
  public:
@@ -1233,10 +1233,10 @@ TEST_F(SidebarServiceOrderingTest, BuiltInItemsDefaultOrder) {
   EXPECT_EQ(0UL, service_->GetHiddenDefaultSidebarItems().size());
 
   EXPECT_TRUE(ValidateBuiltInTypesOrdering({
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-      SidebarItem::BuiltInItemType::kBraveTalk,
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+      SidebarItem::BuiltInItemType::kCruxTalk,
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
       SidebarItem::BuiltInItemType::kWallet,
 #endif
 #if BUILDFLAG(ENABLE_AI_CHAT)
@@ -1262,13 +1262,13 @@ TEST_F(SidebarServiceOrderingTest, LoadFromPrefsAllBuiltInVisible) {
 #if BUILDFLAG(ENABLE_AI_CHAT)
       SidebarItem::BuiltInItemType::kChatUI,
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
       SidebarItem::BuiltInItemType::kWallet,
 #endif
       SidebarItem::BuiltInItemType::kReadingList,
       SidebarItem::BuiltInItemType::kBookmarks,
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-      SidebarItem::BuiltInItemType::kBraveTalk,
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+      SidebarItem::BuiltInItemType::kCruxTalk,
 #endif
   };
 
@@ -1279,13 +1279,13 @@ TEST_F(SidebarServiceOrderingTest, LoadFromPrefsAllBuiltInVisible) {
   expected_count--;
 #endif
 
-#if !BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if !BUILDFLAG(ENABLE_CRUX_WALLET)
   // JSON includes kWallet, but it won't be loaded when Wallet is disabled
   expected_count--;
 #endif
 
-#if !BUILDFLAG(ENABLE_BRAVE_TALK)
-  // JSON includes kBraveTalk, but it won't be loaded when Talk is disabled
+#if !BUILDFLAG(ENABLE_CRUX_TALK)
+  // JSON includes kCruxTalk, but it won't be loaded when Talk is disabled
   expected_count--;
 #endif
 
@@ -1306,8 +1306,8 @@ TEST_F(SidebarServiceOrderingTest, LoadFromPrefsWalletBuiltInHidden) {
   CHECK(sidebar_items);
 
   std::vector items = {
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-      SidebarItem::BuiltInItemType::kBraveTalk,
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+      SidebarItem::BuiltInItemType::kCruxTalk,
 #endif
       SidebarItem::BuiltInItemType::kBookmarks,
       SidebarItem::BuiltInItemType::kReadingList,
@@ -1326,8 +1326,8 @@ TEST_F(SidebarServiceOrderingTest, LoadFromPrefsWalletBuiltInHidden) {
   expected_count--;
 #endif
 
-#if !BUILDFLAG(ENABLE_BRAVE_TALK)
-  // JSON includes kBraveTalk, but it won't be loaded when Talk is disabled
+#if !BUILDFLAG(ENABLE_CRUX_TALK)
+  // JSON includes kCruxTalk, but it won't be loaded when Talk is disabled
   expected_count--;
 #endif
 
@@ -1349,15 +1349,15 @@ TEST_F(SidebarServiceOrderingTest, LoadFromPrefsAIChatBuiltInNotListed) {
   CHECK(sidebar_items);
 
   std::vector items = {
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-      SidebarItem::BuiltInItemType::kBraveTalk,
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+      SidebarItem::BuiltInItemType::kCruxTalk,
 #endif
       SidebarItem::BuiltInItemType::kBookmarks,
 #if BUILDFLAG(ENABLE_AI_CHAT)
       SidebarItem::BuiltInItemType::kChatUI,
 #endif
       SidebarItem::BuiltInItemType::kReadingList,
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
       SidebarItem::BuiltInItemType::kWallet,
 #endif
   };
@@ -1368,13 +1368,13 @@ TEST_F(SidebarServiceOrderingTest, LoadFromPrefsAIChatBuiltInNotListed) {
   expected_count++;
 #endif
 
-#if !BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if !BUILDFLAG(ENABLE_CRUX_WALLET)
   // JSON includes kWallet, but it won't be loaded when Wallet is disabled
   expected_count--;
 #endif
 
-#if !BUILDFLAG(ENABLE_BRAVE_TALK)
-  // JSON includes kBraveTalk, but it won't be loaded when Talk is disabled
+#if !BUILDFLAG(ENABLE_CRUX_TALK)
+  // JSON includes kCruxTalk, but it won't be loaded when Talk is disabled
   expected_count--;
 #endif
 
@@ -1404,7 +1404,7 @@ TEST_F(SidebarServiceWithoutWebPanelTest, WebPanelItemTest) {
   InitService();
 
   const GURL item_url("https://www.brave.com/");
-  const std::u16string item_title(u"brave software");
+  const std::u16string item_title(u"crux software");
 
   const auto tab_item = SidebarItem::CreateWebTabItem(item_url, item_title);
   EXPECT_TRUE(tab_item.is_web_type());
@@ -1430,15 +1430,15 @@ TEST_F(SidebarServiceWithoutWebPanelTest, WebPanelItemTest) {
             service_->items()[web_panel_type_item_index].panel_type);
 }
 
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-// Brave Talk is declared as a web panel item, but opens in a tab while the
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+// Crux Talk is declared as a web panel item, but opens in a tab while the
 // feature is disabled.
-TEST_F(SidebarServiceWithoutWebPanelTest, BraveTalkPanelTypeTest) {
+TEST_F(SidebarServiceWithoutWebPanelTest, CruxTalkPanelTypeTest) {
   InitService();
 
   const auto& items = service_->items();
   auto talk_iter =
-      std::ranges::find(items, SidebarItem::BuiltInItemType::kBraveTalk,
+      std::ranges::find(items, SidebarItem::BuiltInItemType::kCruxTalk,
                         &SidebarItem::built_in_item_type);
   ASSERT_NE(talk_iter, items.end());
   EXPECT_EQ(SidebarItem::PanelType::kWebPanel, talk_iter->panel_type);
@@ -1446,7 +1446,7 @@ TEST_F(SidebarServiceWithoutWebPanelTest, BraveTalkPanelTypeTest) {
   EXPECT_FALSE(talk_iter->is_web_panel_type());
   EXPECT_FALSE(talk_iter->opens_in_panel());
 }
-#endif  // BUILDFLAG(ENABLE_BRAVE_TALK)
+#endif  // BUILDFLAG(ENABLE_CRUX_TALK)
 
 class SidebarServiceWithWebPanelTest : public SidebarServiceTest {
  public:
@@ -1463,7 +1463,7 @@ TEST_F(SidebarServiceWithWebPanelTest, WebPanelItemTest) {
   InitService();
 
   const GURL item_url("https://www.brave.com/");
-  const std::u16string item_title(u"brave software");
+  const std::u16string item_title(u"crux software");
 
   const auto tab_item = SidebarItem::CreateWebTabItem(item_url, item_title);
   EXPECT_TRUE(tab_item.is_web_type());
@@ -1484,13 +1484,13 @@ TEST_F(SidebarServiceWithWebPanelTest, WebPanelItemTest) {
   EXPECT_TRUE(service_->items()[web_panel_type_item_index].is_web_panel_type());
 }
 
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-TEST_F(SidebarServiceWithWebPanelTest, BraveTalkPanelTypeTest) {
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+TEST_F(SidebarServiceWithWebPanelTest, CruxTalkPanelTypeTest) {
   InitService();
 
   const auto& items = service_->items();
   auto talk_iter =
-      std::ranges::find(items, SidebarItem::BuiltInItemType::kBraveTalk,
+      std::ranges::find(items, SidebarItem::BuiltInItemType::kCruxTalk,
                         &SidebarItem::built_in_item_type);
   ASSERT_NE(talk_iter, items.end());
   EXPECT_EQ(SidebarItem::PanelType::kWebPanel, talk_iter->panel_type);
@@ -1499,6 +1499,6 @@ TEST_F(SidebarServiceWithWebPanelTest, BraveTalkPanelTypeTest) {
   EXPECT_TRUE(talk_iter->is_web_panel_type());
   EXPECT_TRUE(talk_iter->opens_in_panel());
 }
-#endif  // BUILDFLAG(ENABLE_BRAVE_TALK)
+#endif  // BUILDFLAG(ENABLE_CRUX_TALK)
 
 }  // namespace sidebar

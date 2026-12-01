@@ -5,15 +5,15 @@
 
 substitutions:
   - description: |
-      Call ObserveBraveActions() in the constructor of CustomizeToolbarHandler.
+      Call ObserveCruxActions() in the constructor of CustomizeToolbarHandler.
 
-      As ObserveBraveActions() is dependant on pref_registrar_, we should anchor
+      As ObserveCruxActions() is dependant on pref_registrar_, we should anchor
       the invocation to the pref_registrar_.Init().
     regex:
       re_pattern: (CustomizeToolbarHandler::CustomizeToolbarHandler.*?)(^})
       re_flags: [DOTALL, MULTILINE]
       replace: |-
-        \1  ObserveBraveActions(&client_, pref_change_registrar_);
+        \1  ObserveCruxActions(&client_, pref_change_registrar_);
         \2
 
   - description: |
@@ -27,7 +27,7 @@ substitutions:
         (void CustomizeToolbarHandler::ListCategories\(.*?)(std::move\(callback\)\.Run\(std::move\(categories\)\);)(\n^})
       re_flags: [DOTALL, MULTILINE]
       replace: |-
-        \1base::BindOnce(&customize_chrome::AppendBraveSpecificCategories,
+        \1base::BindOnce(&customize_chrome::AppendCruxSpecificCategories,
                    web_contents_.get())
               .Then(std::move(callback))
               .Run(std::move(categories));\3
@@ -45,16 +45,16 @@ substitutions:
       re_flags: [DOTALL, MULTILINE]
       replace: |-
         \1base::BindOnce(&customize_chrome::FilterUnsupportedChromiumActions)
-              .Then(base::BindOnce(&customize_chrome::ApplyBraveSpecificModifications,
+              .Then(base::BindOnce(&customize_chrome::ApplyCruxSpecificModifications,
                                    web_contents_.get()))
               .Then(std::move(callback))
               .Run(std::move(actions));\3
 
   - description: |
-      Handle Brave-specific action pinning/unpinning in PinAction().
+      Handle Crux-specific action pinning/unpinning in PinAction().
 
       Captures the first line of PinAction() right after the opening bracket,
-      and adds code to pin brave specific actions before calling the original
+      and adds code to pin crux specific actions before calling the original
       PinAction code.
 
     regex:
@@ -63,12 +63,12 @@ substitutions:
       re_flags: [DOTALL]
       replace: |-
         \1
-          if (PinBraveAction(action_id, prefs(), pin)) {
+          if (PinCruxAction(action_id, prefs(), pin)) {
             return;
           }
 
   - description: |
-      Replace the resource ID for the "Your Chrome" category with "Brave Menu"
+      Replace the resource ID for the "Your Chrome" category with "Crux Menu"
       resource ID.
 
       IDS_NTP_CUSTOMIZE_TOOLBAR_CATEGORY_YOUR_CHROME will be replaced with
@@ -78,28 +78,28 @@ substitutions:
       replace: IDS_CUSTOMIZE_TOOLBAR_CATEGORY_TOOLBAR
 
   - description: |
-      Check if Brave specific actions are customized in GetIsCustomized().
+      Check if Crux specific actions are customized in GetIsCustomized().
 
-      Inserts a call to IsBraveActionCustomized() before upstream logic.
+      Inserts a call to IsCruxActionCustomized() before upstream logic.
 
     regex:
       re_pattern: (void CustomizeToolbarHandler::GetIsCustomized\(.*?{)
       re_flags: [DOTALL]
       replace: |-
         \1
-          if (IsBraveActionCustomized(web_contents_.get())) {
+          if (IsCruxActionCustomized(web_contents_.get())) {
             std::move(callback).Run(true);
             return;
           }
 
   - description: |
-      Reset Brave specific actions to default in ResetToDefault().
+      Reset Crux specific actions to default in ResetToDefault().
 
-      Inserts a call to ResetBraveActionsToDefault() before upstream logic.
+      Inserts a call to ResetCruxActionsToDefault() before upstream logic.
 
     regex:
       re_pattern: (void CustomizeToolbarHandler::ResetToDefault\(.*?{)
       re_flags: [DOTALL]
       replace: |-
         \1
-          ResetBraveActionsToDefault(web_contents_.get());
+          ResetCruxActionsToDefault(web_contents_.get());

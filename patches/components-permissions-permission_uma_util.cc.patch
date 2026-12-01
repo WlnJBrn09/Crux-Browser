@@ -1,12 +1,12 @@
 diff --git a/components/permissions/permission_uma_util.cc b/components/permissions/permission_uma_util.cc
-index 094efcfdde08ce729d419b99516f6ed09ed2e01b..885f89ba0a9516092190469db9fb1e68f2b36c0b 100644
+index 094efcfdde08ce729d419b99516f6ed09ed2e01b..aa9647707de8d401697586fb9e26c3349a8febd4 100644
 --- a/components/permissions/permission_uma_util.cc
 +++ b/components/permissions/permission_uma_util.cc
 @@ -700,6 +700,7 @@ std::string GetPermissionStringForUma(
      case ContentSettingsType::LOOPBACK_NETWORK:
        return "LoopbackNetwork";
      default:
-+      BRAVE_GET_PERMISSION_STRING_FOR_UMA
++      CRUX_GET_PERMISSION_STRING_FOR_UMA
        break;
    }
    // The user is not prompted for these permissions thus there is no

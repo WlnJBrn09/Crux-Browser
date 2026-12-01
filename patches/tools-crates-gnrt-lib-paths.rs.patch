@@ -1,5 +1,5 @@
 diff --git a/tools/crates/gnrt/lib/paths.rs b/tools/crates/gnrt/lib/paths.rs
-index f5605e751b0ba611eb088fd930ccda7dfebdb24f..9cce0fa999d87ebddd6a4d1b29b59b58c96aabfd 100644
+index f5605e751b0ba611eb088fd930ccda7dfebdb24f..b5a394dc6322a47f82d2166895567232812f67ad 100644
 --- a/tools/crates/gnrt/lib/paths.rs
 +++ b/tools/crates/gnrt/lib/paths.rs
 @@ -136,7 +136,7 @@ pub fn get_build_dir_for_package(
@@ -7,7 +7,7 @@ index f5605e751b0ba611eb088fd930ccda7dfebdb24f..9cce0fa999d87ebddd6a4d1b29b59b58
  }
  
 -static RUST_THIRD_PARTY_DIR: &str = "third_party/rust";
-+static RUST_THIRD_PARTY_DIR: &str = "brave/third_party/rust";
++static RUST_THIRD_PARTY_DIR: &str = "crux/third_party/rust";
  static RUST_SRC_LIBRARY_SUBDIR: &str = "library";
  static RUST_SRC_VENDOR_SUBDIR: &str = "library/vendor";
  static RUST_SRC_INSTALLED_DIR: &str = "third_party/rust-toolchain/lib/rustlib/src/rust";
@@ -17,8 +17,8 @@ index f5605e751b0ba611eb088fd930ccda7dfebdb24f..9cce0fa999d87ebddd6a4d1b29b59b58
  
 -static THIRD_PARTY_CARGO_ROOT: &str = "third_party/rust/chromium_crates_io";
 -static THIRD_PARTY_CONFIG_FILE: &str = "third_party/rust/chromium_crates_io/gnrt_config.toml";
-+static THIRD_PARTY_CARGO_ROOT: &str = "brave/third_party/rust/chromium_crates_io";
-+static THIRD_PARTY_CONFIG_FILE: &str = "brave/third_party/rust/chromium_crates_io/gnrt_config.toml";
++static THIRD_PARTY_CARGO_ROOT: &str = "crux/third_party/rust/chromium_crates_io";
++static THIRD_PARTY_CONFIG_FILE: &str = "crux/third_party/rust/chromium_crates_io/gnrt_config.toml";
  
  #[cfg(test)]
  mod tests {

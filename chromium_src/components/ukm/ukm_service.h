@@ -3,22 +3,22 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_UKM_UKM_SERVICE_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_UKM_UKM_SERVICE_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_UKM_UKM_SERVICE_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_UKM_UKM_SERVICE_H_
 
 #include "base/gtest_prod_util.h"
 
 class ChromeMetricsServiceClientTest;
-class BraveTestRegisterUKMProviders;
+class CruxTestRegisterUKMProviders;
 
 FORWARD_DECLARE_TEST(ChromeMetricsServiceClientTest,
-                     BraveTestRegisterUKMProviders);
+                     CruxTestRegisterUKMProviders);
 
 #define cloned_install_subscription_                         \
   cloned_install_subscription_;                              \
   FRIEND_TEST_ALL_PREFIXES(::ChromeMetricsServiceClientTest, \
-                           BraveTestRegisterUKMProviders)
+                           CruxTestRegisterUKMProviders)
 #include <components/ukm/ukm_service.h>  // IWYU pragma: export
 #undef cloned_install_subscription_
 
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_UKM_UKM_SERVICE_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_UKM_UKM_SERVICE_H_

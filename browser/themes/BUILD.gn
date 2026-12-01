@@ -7,14 +7,14 @@ import("//build/config/ui.gni")
 
 source_set("themes") {
   sources = [
-    "brave_dark_mode_utils.cc",
-    "brave_dark_mode_utils.h",
+    "crux_dark_mode_utils.cc",
+    "crux_dark_mode_utils.h",
     "pref_names.h",
   ]
 
   deps = [
     "//base",
-    "//brave/components/constants",
+    "//crux/components/constants",
     "//components/prefs",
   ]
 }
@@ -22,8 +22,8 @@ source_set("themes") {
 if (!is_android) {
   source_set("theme_service") {
     sources = [
-      "brave_theme_service.cc",
-      "brave_theme_service.h",
+      "crux_theme_service.cc",
+      "crux_theme_service.h",
     ]
 
     public_deps = [
@@ -34,13 +34,13 @@ if (!is_android) {
     deps = [
       ":themes",
       "//base",
-      "//brave/components/constants",
+      "//crux/components/constants",
       "//chrome/browser:browser_process",
       "//chrome/browser/profiles:profile",
     ]
 
     if (toolkit_views) {
-      deps += [ "//brave/browser/ui/darker_theme" ]
+      deps += [ "//crux/browser/ui/darker_theme" ]
     }
   }
 }

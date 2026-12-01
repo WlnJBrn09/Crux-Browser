@@ -5,7 +5,7 @@
 
 #include "ui/base/clipboard/clipboard.h"
 #if BUILDFLAG(IS_ANDROID)
-#include "brave/content/browser/screen_orientation/brave_screen_orientation_delegate_android.h"
+#include "crux/content/browser/screen_orientation/crux_screen_orientation_delegate_android.h"
 #endif
 
 #define OnPreShutdownForCurrentThread() \
@@ -15,7 +15,7 @@
   }
 
 #if BUILDFLAG(IS_ANDROID)
-#define ScreenOrientationDelegateAndroid BraveScreenOrientationDelegateAndroid
+#define ScreenOrientationDelegateAndroid CruxScreenOrientationDelegateAndroid
 #endif
 #include <content/browser/browser_main_loop.cc>  // IWYU pragma: export
 

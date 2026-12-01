@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/ui/webui/help/BUILD.gn b/chrome/browser/ui/webui/help/BUILD.gn
-index 45aa60407f87a07de21eec49145ffd78db903903..f9db4fe46e956b47d38813693248a8fe0bcc6ddd 100644
+index 45aa60407f87a07de21eec49145ffd78db903903..f8dac6c59ede67531d9401f52cacec0d769d70f9 100644
 --- a/chrome/browser/ui/webui/help/BUILD.gn
 +++ b/chrome/browser/ui/webui/help/BUILD.gn
 @@ -8,6 +8,7 @@ source_set("help") {
    public = [ "version_updater.h" ]
    public_deps = [ "//base" ]
    deps = [ "//chrome/browser/upgrade_detector" ]
-+  deps += [ "//brave/browser/ui/webui/help" ]
++  deps += [ "//crux/browser/ui/webui/help" ]
  
    if (is_chromeos) {
      sources = [

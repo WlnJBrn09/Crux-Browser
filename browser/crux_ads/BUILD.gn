@@ -1,0 +1,187 @@
+# Copyright (c) 2024 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/crux_ads/buildflags/buildflags.gni")
+import("//crux/components/crux_rewards/core/buildflags/buildflags.gni")
+import("//build/config/ozone.gni")
+import("//build/config/ui.gni")
+
+assert(enable_crux_ads)
+
+source_set("crux_ads") {
+  sources = [
+    "ads_service_delegate.h",
+    "ads_service_factory.h",
+    "analytics/p3a/crux_stats_helper.h",
+    "virtual_pref_provider_delegate.h",
+  ]
+
+  public_deps = [
+    "//base",
+    "//crux/components/crux_ads/browser",
+    "//chrome/browser/profiles:profile",
+    "//components/keyed_service/content",
+    "//components/prefs",
+    "//components/search_engines",
+    "//components/sessions:session_id",
+    "//content/public/browser",
+  ]
+}
+
+source_set("impl") {
+  visibility = [
+    ":*",
+    "//crux/browser:core",
+  ]
+
+  sources = [
+    "ads_service_delegate.cc",
+    "ads_service_factory.cc",
+    "analytics/p3a/crux_stats_helper.cc",
+    "application_state/notification_helper/notification_helper.cc",
+    "application_state/notification_helper/notification_helper.h",
+    "application_state/notification_helper/notification_helper_impl.cc",
+    "application_state/notification_helper/notification_helper_impl.h",
+    "application_state/shutdown_monitor_impl.cc",
+    "application_state/shutdown_monitor_impl.h",
+    "virtual_pref_provider_delegate.cc",
+  ]
+
+  deps = [
+    ":crux_ads",
+    "//base",
+    "//crux/browser:browser_process",
+    "//crux/browser/crux_adaptive_captcha",
+    "//crux/browser/crux_ads/device_id",
+    "//crux/browser/crux_ads/services",
+    "//crux/browser/crux_ads/tooltips",
+    "//crux/browser/crux_stats",
+    "//crux/components/crux_adaptive_captcha",
+    "//crux/components/crux_ads/browser/application_state",
+    "//crux/components/crux_policy:policy_initialization_waiter",
+    "//crux/components/crux_rewards/core",
+    "//crux/components/crux_rewards/core/buildflags",
+    "//crux/components/p3a_utils",
+    "//chrome/browser:browser_process",
+    "//chrome/browser:fullscreen",
+    "//chrome/browser:primitives",
+    "//chrome/browser/content_settings:content_settings_factory",
+    "//chrome/browser/history",
+    "//chrome/browser/lifetime",
+    "//chrome/browser/lifetime:termination_notification",
+    "//chrome/browser/notifications",
+    "//chrome/browser/policy",
+    "//chrome/browser/profiles:profile",
+    "//chrome/browser/profiles:profile_manager",
+    "//chrome/browser/profiles:profile_util",
+    "//chrome/browser/search_engines",
+    "//chrome/browser/ui/browser_window:create_browser_window",
+    "//chrome/browser/ui/navigator",
+    "//chrome/common:channel_info",
+    "//chrome/common:chrome_features",
+    "//chrome/common:constants",
+    "//components/keyed_service/content",
+    "//components/variations",
+    "//components/variations/service",
+    "//services/network/public/cpp",
+    "//ui/gfx",
+    "//ui/message_center/public/cpp",
+  ]
+
+  if (enable_crux_rewards) {
+    deps += [ "//crux/browser/crux_rewards" ]
+  }
+
+  if (toolkit_views) {
+    deps += [ "//ui/views" ]
+  }
+
+  if (use_aura) {
+    deps += [ "//ui/aura" ]
+  }
+
+  if (is_android) {
+    sources += [
+      "application_state/application_state_monitor/application_state_monitor_android.cc",
+      "application_state/application_state_monitor/application_state_monitor_android.h",
+      "application_state/application_state_util_android.cc",
+      "application_state/application_state_util_android.h",
+      "application_state/notification_helper/notification_helper_impl_android.cc",
+      "application_state/notification_helper/notification_helper_impl_android.h",
+    ]
+
+    deps += [
+      "//crux/browser/crux_ads/android:jni_headers",
+      "//crux/browser/notifications",
+      "//crux/build/android:jni_headers",
+      "//chrome/browser/android",
+      "//chrome/browser/notifications:jni_headers",
+      "//chrome/browser/notifications:notifications_java_enum_srcjar",
+    ]
+  }  # is_android
+
+  if (is_linux) {
+    sources += [
+      "application_state/application_state_monitor/application_state_monitor_linux.cc",
+      "application_state/application_state_monitor/application_state_monitor_linux.h",
+      "application_state/notification_helper/notification_helper_impl_linux.cc",
+      "application_state/notification_helper/notification_helper_impl_linux.h",
+    ]
+  }
+
+  if (is_mac) {
+    sources += [
+      "application_state/application_state_monitor/application_state_monitor_mac.h",
+      "application_state/application_state_monitor/application_state_monitor_mac.mm",
+      "application_state/notification_helper/notification_helper_impl_mac.h",
+      "application_state/notification_helper/notification_helper_impl_mac.mm",
+    ]
+  }
+
+  if (is_win) {
+    sources += [
+      "application_state/application_state_monitor/application_state_monitor_win.cc",
+      "application_state/application_state_monitor/application_state_monitor_win.h",
+      "application_state/notification_helper/notification_helper_impl_win.cc",
+      "application_state/notification_helper/notification_helper_impl_win.h",
+    ]
+
+    deps += [
+      "//chrome/browser/ui:browser_window_header",
+      "//chrome/installer/util:with_no_strings",
+    ]
+  }
+}
+
+source_set("browser_tests") {
+  testonly = true
+
+  sources = [
+    "ads_service_delegate_browsertest.cc",
+    "analytics/p3a/crux_stats_helper_browsertest.cc",
+    "application_state/notification_helper/notification_helper_impl_mock.cc",
+    "application_state/notification_helper/notification_helper_impl_mock.h",
+  ]
+
+  deps = [
+    ":crux_ads",
+    ":impl",
+    "//crux/browser:browser_process",
+    "//crux/components/crux_ads/core/browser/service:test_support",
+    "//chrome/browser",
+    "//chrome/browser/lifetime",
+    "//chrome/browser/tab_list",
+    "//chrome/test:test_support",
+    "//chrome/test/base:chrome_test_utils",
+  ]
+
+  if (is_android) {
+    deps += [ "//chrome/test:test_support_ui_android" ]
+  } else {
+    deps += [ "//chrome/test:test_support_ui" ]
+  }
+
+  defines = [ "HAS_OUT_OF_PROC_TEST_RUNNER" ]
+}

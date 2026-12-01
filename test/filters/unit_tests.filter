@@ -20,7 +20,7 @@
 # Test assumes kGeic is enabled by default; we disable it.
 -GeicEnablingTest.DefaultState
 
-# Brave doesn't ship Glic: `GlicGlobalEnabling::IsEnabledByGlobalCriteria()`
+# Crux doesn't ship Glic: `GlicGlobalEnabling::IsEnabledByGlobalCriteria()`
 # always fails, so these tests, which expect Glic enabled once `kGlic` is, fail.
 -*Glic*
 
@@ -75,7 +75,7 @@
 
 # These tests fail because:
 # 1. UPDATER_DEV_ENDPOINT is empty which leads to
-# 2. BraveExtensionsClient having webstore_update_url_ as an empty GURL;
+# 2. CruxExtensionsClient having webstore_update_url_ as an empty GURL;
 # 3. The tests load an extension with an empty update url which causes
 # 4. ChromeContentVerifierDelegate::IsFromWebstore return true and causes
 # 5. ChromeContentVerifierDelegate::GetVerifierSourceType to get VerifyInfo as
@@ -97,7 +97,7 @@
 -TopSitesFactoryTest.Desktop_GoogleDSE_ContainsWebStore
 -TopSitesFactoryTest.Desktop_NotGoogleDSE_ContainsWebStore
 
-# This test fails because BRAVE_FINGERPRINTING_V2 and BRAVE_HTTPS_UPGRADE don't
+# This test fails because CRUX_FINGERPRINTING_V2 and CRUX_HTTPS_UPGRADE don't
 # have readable names and aren't in the test's list of types that are expected
 # to have no name.
 -SafetyHubHandlerTest.RevokeAllContentSettingTypes
@@ -107,8 +107,8 @@
 -CustomizeToolbarHandlerTest.ActionsUpdatedOnVisibilityChange
 -CustomizeToolbarHandlerTest.ListActions
 
-# These tests fail because the message they check has Brave intead of Google (or
-# the url they check uses a brave: scheme when a chrome: scheme is expected).
+# These tests fail because the message they check has Crux intead of Google (or
+# the url they check uses a crux: scheme when a chrome: scheme is expected).
 -AutofillAiImportDataBubbleViewTest.WalletSubtitleBrandedWhenNoticeStringIdIsBranded
 -CookieBrowsingDataCounterUtilsTest.CookieCounterResult
 -GeminiDisclosureTest.*
@@ -125,10 +125,10 @@
 -TemplateURLServiceTest.TemplateURLCountsOnStartupHistogram
 
 # These tests crash because pinned_toolbar_actions_container_ in
-# BraveToolbarView is set to nullptr
+# CruxToolbarView is set to nullptr
 -PinnedToolbarActionsContainerTest.*
 
-# Disabling signin promo tests as Brave does not support them.
+# Disabling signin promo tests as Crux does not support them.
 -AccountAwareSignInPromoDelegateTest.*
 -ShowSigninPromoTest*.*
 -SigninPromoTabHelperTest.*
@@ -139,16 +139,16 @@
 # // PrefChangeRegistrar might be subscribed to an OffTheRecordProfileImpl that
 # // has been destroyed. This should not happen any more but be warned.
 # The test creates an OTR profile and the invalid memory access happens in the
-# BraveRendererUpdater d'tor when destroying PrefChangeRegistrar for
+# CruxRendererUpdater d'tor when destroying PrefChangeRegistrar for
 # kWidevineEnabled. This needs further investigation.
 -ExtensionWebRequestTest.BrowserContextShutdown
 
 # We comment out upstream's mailto fast path in GetBlockState(), which returned
 # DONT_BLOCK before the policy and per-origin preference checks ran, so mailto
 # now returns UNKNOWN and the kAllowedDefaultMail bucket is never recorded.
-# See brave/rewrite/chrome/browser/external_protocol/
-# external_protocol_handler.cc.yaml. Brave-side coverage lives in
-# BraveExternalProtocolHandlerTest (//brave/browser/external_protocol).
+# See crux/rewrite/chrome/browser/external_protocol/
+# external_protocol_handler.cc.yaml. Crux-side coverage lives in
+# CruxExternalProtocolHandlerTest (//crux/browser/external_protocol).
 -ExternalProtocolHandlerTest.TestGetBlockStateDefaultDontBlock
 
 # These tests fail because we stub search_engines::IsChoiceScreenFlagEnabled to
@@ -241,7 +241,7 @@
 -MaterialNewTabPageColorMixerTest.*
 -MaterialTabStripColorMixerTest.*
 
-# These tests fail because BraveThemeService::GetIsGrayscale() intentionally
+# These tests fail because CruxThemeService::GetIsGrayscale() intentionally
 # returns true whenever ThemeService::GetIsBaseline() is true (we replace the
 # baseline palette with grayscale), so key.user_color_source resolves to
 # kGrayscale instead of the kBaseline the tests expect for the non-system,
@@ -275,7 +275,7 @@
 -RelatedWebsiteSetsSourceTest.SubsetsAreSorted
 
 # These tests fail because we override PrivacySandboxSettings, specifically
-# BravePrivacySandboxSettings::AreRelatedWebsiteSetsEnabled() returns false.
+# CruxPrivacySandboxSettings::AreRelatedWebsiteSetsEnabled() returns false.
 -FirstPartySetsPolicyServiceFactoryTest.OffTheRecordProfile_DistinctAndDisabled
 -FirstPartySetsPolicyServiceTest.*
 
@@ -289,7 +289,7 @@
 # https://github.com/brave/brave-browser/issues/25729
 -TabContainerTest.RemoveTabInGroupWithTabClosingMode
 
-# These tests fail because Brave overrides how underlines are drawn for tab
+# These tests fail because Crux overrides how underlines are drawn for tab
 # groups
 -TabContainerTest.GroupUnderlineBasics
 -TabContainerTest.GroupUnderlineHiddenInFocusMode
@@ -313,12 +313,12 @@
 -PrerenderManagerTest.*
 -SaasUsageNavigationObserverTest.DoNotReportPrerenderNavigation
 
-# This test fails due to Brave's disabling of header variation (e.g overrides
+# This test fails due to Crux's disabling of header variation (e.g overrides
 # for GetClientDataHeaders)
 -RealboxHandlerTest.RealboxLensVariationsContainsVariations
 
 # These tests fail because we intentionally disable DICE signin via
-# BraveAccountConsistencyModeManager::IsDiceSignInAllowed()
+# CruxAccountConsistencyModeManager::IsDiceSignInAllowed()
 -DiceTabHelperPrerenderTest.SigninStatusAfterPrerendering
 -DiceWebSigninInterceptorTest.*
 -GAIAInfoUpdateServiceTest.*
@@ -342,7 +342,7 @@
 # These tests fail because we disable kBookmarkTriggerForPrerender2KillSwitch
 -BookmarkBarPreloadPipelineManagerTest.PrefetchAndPrerenderDisallowSearchUrl
 
-# This test is disabled because the Brave NTP doesn't support this feature
+# This test is disabled because the Crux NTP doesn't support this feature
 -NewTabPageHandlerTest.OnAnimatedDoodleImageClicked
 -NewTabPageHandlerTest.OnAnimatedDoodleImageRendered
 -NewTabPageHandlerTest.OnStaticDoodleImageClicked
@@ -367,14 +367,14 @@
 # Upstream Chromium test: CHECK failure in UpdateKeyDistributionInfo due to
 # race condition in async component loading. LoadKeyDistributionData posts
 # thread pool tasks and the TestFuture can receive a stale notification.
-# No Brave modifications in isolated_web_apps or key_distribution areas.
+# No Crux modifications in isolated_web_apps or key_distribution areas.
 # 0.7% upstream flake rate over 30 days per LUCI Analysis.
 # https://github.com/brave/brave-browser/issues/52733
 -IsolatedWebAppUpdateManagerUpdateTest.SkipsUpdateDiscoveryTaskForNotAllowlistedIwa
 
 # Upstream Chromium test: intermittent timing failure in IWA retry logic
 # using MOCK_TIME + BackoffEntry. Expected 2 install tasks but got 3 due to
-# retry firing earlier than expected. No Brave modifications in IWA policy area.
+# retry firing earlier than expected. No Crux modifications in IWA policy area.
 # Flakes on all platforms (6% upstream flake rate per LUCI Analysis).
 # https://github.com/brave/brave-browser/issues/52658
 -IsolatedWebAppRetryTest.RetryTriggeredWhenAllTasksDone
@@ -382,7 +382,7 @@
 # Upstream Chromium test: same IWA retry timing flake. Expected 1 install task
 # but got 2 due to retry firing earlier than expected.
 # Known upstream flake (8.1% flake rate per LUCI Analysis, 30-day lookback).
-# No Brave modifications in IWA policy area.
+# No Crux modifications in IWA policy area.
 # https://github.com/brave/brave-browser/issues/52780
 -IsolatedWebAppRetryTest.FirstInstallFailsRetrySucceeds
 
@@ -458,7 +458,7 @@
 -HttpsFirstModeSettingsTrackerTest.ImplicitTransition_EsbToggled
 -HttpsFirstModeSettingsTrackerTest.StartupDetailedState_EnabledBalancedEsbPairing
 
-# These tests assume kHttpsFirstBalancedMode is enabled by default, but Brave
+# These tests assume kHttpsFirstBalancedMode is enabled by default, but Crux
 # disables it, so Balanced Mode is never available and the "modified from
 # default" comparison in BundledSettingsMetricsProvider always disagrees with
 # the test's expectations.
@@ -545,7 +545,7 @@
 # Flaky upstream Chromium test: observer list destruction order issue where
 # ManagedProfileCreator remains observing ProfileManager during teardown.
 # Already disabled on Mac upstream (crbug.com/385383226). 0.8% upstream flake
-# rate per LUCI Analysis. No Brave modifications in related code.
+# rate per LUCI Analysis. No Crux modifications in related code.
 # https://github.com/brave/brave-browser/issues/52742
 -ProfileTokenWebSigninInterceptorTest.InterceptionCreatesEphemeralProfileIfAcceptedWithNoId
 -ProfileTokenWebSigninInterceptorTest.InterceptionCreatesNewProfileIfAccepted
@@ -579,7 +579,7 @@
 -NavigationPredictorUserInteractionsTest.ProcessPointerEventUsingMLModel
 
 # These tests fail because we do not record permissions UKM, see
-# brave/chromium_src/components/permissions/permission_uma_util.cc
+# crux/chromium_src/components/permissions/permission_uma_util.cc
 # GetUkmSourceId override.
 -All/RevokedPermissionsServiceTest.RevokedPermissionsServiceTest/*
 -DisruptiveNotificationPermissionsManagerRevocationTest.RevocationPermissionUKMMetrics
@@ -612,7 +612,7 @@
 
 # These tests fail because of the following failed expectation in prerender_test_util.cc:
 # Expected: (host_id) != (RenderFrameHost::kNoFrameTreeNodeId), actual: -1 vs -1
-# kPrerender2 feature is disabled in Brave.
+# kPrerender2 feature is disabled in Crux.
 -All/HistoryTabHelperMPArchTest.DoNotAffectToLimitTitleUpdates/1
 -AuthenticatorRequestSchedulerPrerenderTest.SingleWebContents_OneRequestInPrerendering
 -LcpCriticalPathPredictorPageLoadMetricsObserverTest.Prerender*
@@ -650,7 +650,7 @@
 -PKIMetadataComponentInstallerKeyPinningTest.InstallComponentUpdatesPinningConfig
 
 # These tests fail because we override the pins generator to ignore the
-# caller's data in favour of Brave's, so the compiled-in unittest pins lack the
+# caller's data in favour of Crux's, so the compiled-in unittest pins lack the
 # upstream test hosts. See rewrite/net/tools/
 # transport_security_state_generator/input_file_parsers.cc.yaml
 -PKIMetadataComponentInstallerKeyPinningTest.InstallComponentIncompatibleKPVersion
@@ -658,7 +658,7 @@
 -PKIMetadataComponentInstallerKeyPinningTest.InstallComponentKPListOlderThanBuiltIn
 
 # These tests are disabled because we hide the password card in
-# brave://settings/safetyCheck which also involves always returning a "safe"
+# crux://settings/safetyCheck which also involves always returning a "safe"
 # password card state
 -All/PasswordStatusCheckServiceParameterizedCardTest.PasswordCardState/*
 -PasswordStatusCheckServiceBaseTest.CheckTimeUpdatedAfterRunScheduledInTheFuture
@@ -669,7 +669,7 @@
 -SafetyHubHandlerTest.HandleGetSafetyHubEntryPointData_Subheader_OneModule
 -SafetyHubHandlerTest.HandleGetSafetyHubEntryPointData_Subheader_TwoModulesWithPassword
 
-# This test fails because zoom_level.display_name is "(Brave error pages)"
+# This test fails because zoom_level.display_name is "(Crux error pages)"
 -SiteSettingsHandlerTest.ZoomLevels
 
 # These tests fail because we disable features::kControlledFrame
@@ -722,7 +722,7 @@
 # These tests fail because we modify tab/strip dimentions
 -TabStripLayoutTest.*
 
-# These tests fail because Brave uses different width defaults for tabs.
+# These tests fail because Crux uses different width defaults for tabs.
 -HorizontalTabStripLayoutTest.ActiveTabHoldsAtMinimumActiveWidthBelowCrossover
 -HorizontalTabStripLayoutTest.CrowdedStripTabActivationMaintainsMinimumInactiveWidths
 -HorizontalTabStripLayoutTest.SplitTabsAndStandardTabsProportionalShrinking
@@ -769,7 +769,7 @@
 -HostContentSettingsMapTest.RecordDefaultSensorsSetting
 -HostContentSettingsMapTest.SetOneTimeGeolocationSetting
 
-# These tests fail because they try to access unregistered prefs that Brave
+# These tests fail because they try to access unregistered prefs that Crux
 # implements for the omnibox. The upstream test would probably need to be
 # patched to include that registration code.
 -OmniboxControllerTest.CheckDefaultAutocompleteProviders
@@ -778,9 +778,9 @@
 -WebUIReadOnlyOmniboxTest.*
 
 # Upstream expects kColorOmniboxResultsBackground to equal the Omnibox
-# Everywhere menu/NTP background (kColorSysBase). Brave maps the omnibox results
+# Everywhere menu/NTP background (kColorSysBase). Crux maps the omnibox results
 # background to its own Nala omnibar tokens (browser/ui/color/
-# brave_color_mixer.cc), so the two differ in dark mode.
+# crux_color_mixer.cc), so the two differ in dark mode.
 -OmniboxEverywhereUIManagerTest.WidgetRespectsChromeThemeAndProfileSwitch
 
 # These tests read the diagnostic logs back from the local log directory, but
@@ -810,7 +810,7 @@
 -WebRtcLoggingControllerTest.UnmanagedProfileWithUnsetPolicy
 
 # The following tests use Chromium's list of "starter pack engines", which
-# includes entries not supported by Brave (i.e. "@gemini").
+# includes entries not supported by Crux (i.e. "@gemini").
 -OmniboxEditModelPopupTest.GetPopupAccessibilityLabelForCurrentSelection_KeywordMode
 -SearchIntegrityTest.CheckDuplicateKeywordReport_Comprehensive
 -SearchIntegrityTest.CheckDuplicateKeywordReport_StarterPackDuplicate
@@ -850,7 +850,7 @@
 
 # These tests fail because it's expected that the generated tabs have
 # suggestions like "Ask Google about this tab", whereas our results have
-# suggestions like "Ask Brave about this tab"
+# suggestions like "Ask Crux about this tab"
 -ActionChipGeneratorTest.*
 -ActionChipGeneratorTests/*.*/*
 
@@ -866,7 +866,7 @@
 -ChromeContentVerifierTest.NonCfmChecksHashEvenWithForceFlag
 
 # These tests fail because we add IPH features but do not add associated UMA
-# histogram/actions XML entries (which are not needed for Brave since we don't
+# histogram/actions XML entries (which are not needed for Crux since we don't
 # use Google's UMA for IPH metrics).
 -BrowserUserEducationServiceTest.CheckFeaturePromoActions
 -BrowserUserEducationServiceTest.CheckFeaturePromoHistograms
@@ -889,7 +889,7 @@
 -PageActionControllerTest.NotifyActionClickedLogsHistogram
 -PageActionMetricsRecorderTest.*
 
-# Brave stubs out NetErrorTabHelper (see
+# Crux stubs out NetErrorTabHelper (see
 # chromium_src/chrome/browser/net/net_error_tab_helper.cc), so these tests of
 # its DNS probe, diagnostics and easter egg behavior fail.
 -NetErrorTabHelperTest.*
@@ -916,7 +916,7 @@
 # These tests fail because we disable `blink::features::kAIRewriterAPI`
 -AIRewriterTest.*
 
-# These tests fail because brave.omnibox.history_suggestions_enabled is not
+# These tests fail because crux.omnibox.history_suggestions_enabled is not
 # registered.
 -ContextualSearchboxHandlerTest.QueryAutocomplete_NullBrowserWindowInterfaceDoesNotCrash
 -ContextualSearchboxHandlerTest.QueryAutocomplete_SetsLensInputs_InToolModes
@@ -963,7 +963,7 @@
 -MV2DeprecationImpactCheckerUnitTestWithAllowlist.*
 
 # These tests crash because we make ~BrowserActions() virtual (see
-# chrome-browser-ui-browser_actions.h.patch) so BraveBrowserActions can be
+# chrome-browser-ui-browser_actions.h.patch) so CruxBrowserActions can be
 # deleted through a BrowserActions*. The added vtable pointer shifts
 # BrowserActions::root_action_item_ off offset 0, but the test fakes the
 # BrowserActions layout with a plain (vtable-less) struct FakeBrowserActions and
@@ -982,7 +982,7 @@
 
 # These tests assume kSensorsAllowAskBlockPermissionModel's upstream default
 # (disabled), under which the sensors content setting icon stays hidden while
-# access is simply allowed. Brave ships this feature enabled by default, so
+# access is simply allowed. Crux ships this feature enabled by default, so
 # the icon is shown, which these tests don't expect.
 -ContentSettingImageModelTest.SensorAccessPermissionsChanged
 -ContentSettingImageModelTest.SensorAccessed
@@ -998,9 +998,9 @@
 -ActorOneTimeTokenFillingServiceImplTest.ValidateFormFillingContext_FencedFrame_InsecureContext
 -SaasUsageNavigationObserverTest.DoNotReportFencedFrameNavigation
 
-# These tests assert the sign-in-promo behavior that Brave unconditionally
+# These tests assert the sign-in-promo behavior that Crux unconditionally
 # disables (some enable kReplaceSyncPromos* via ScopedFeatureList, others
-# expect it on by default), brave-browser#58511
+# expect it on by default), crux-browser#58511
 -All/AppMenuModelSigninPromoTest.SignedOut/1
 -All/HistorySyncOptinServiceTest.*
 -All/ManagedDataTypeErrorScreenServiceTest.*
@@ -1029,7 +1029,7 @@
 -ProfileReportGeneratorTest.SignedInProfileReplaceSyncPromosWithSigninPromos
 -SigninPromoUrlTest.SigninURLForDice*
 
-# Brave forces IsReplaceSyncPromosWithSignInPromosEnabled() to false, so this
+# Crux forces IsReplaceSyncPromosWithSignInPromosEnabled() to false, so this
 # test takes the legacy TurnSyncOnHelper path, which creates a real BrowserView
 # (crashes: no LayoutProvider in unit_tests).
 -SigninUtilsHandlerTest.SigninWithAccount
@@ -1069,24 +1069,24 @@
 
 # These tests check the checked state of upstream's IDC_BOOKMARK_BAR_SUBMENU_*
 # items (Always Show/Hide, Only on NTP), but
-# BraveBookmarkContextMenuController::AddBraveBookmarksSubmenu() removes that
+# CruxBookmarkContextMenuController::AddCruxBookmarksSubmenu() removes that
 # submenu and its items, replacing them with our own bookmark bar visibility
-# submenu (IDC_BRAVE_BOOKMARK_BAR_*), so the items no longer exist to be found.
+# submenu (IDC_CRUX_BOOKMARK_BAR_*), so the items no longer exist to be found.
 # Equivalent coverage exists in
-# brave_bookmark_context_menu_controller_unittest.cc.
+# crux_bookmark_context_menu_controller_unittest.cc.
 -All/BookmarkContextMenuUpdateSubMenuStateTest.UpdateSubMenuState/*
 
 # These tests fail because they hardcode "Incognito" in the expected window
 # title whereas we use "Private"
 -ActionAppMenuManagerTest.BlockActionsIncognitoNewTabTextOverride
 
-# Brave's RenderViewContextMenu::InitMenu() classifies the selection with an
+# Crux's RenderViewContextMenu::InitMenu() classifies the selection with an
 # AutocompleteClassifier, whose SearchProvider DCHECKs on the TemplateURLService
 # this harness doesn't create.
 -ChromeWebContentsViewDelegateViewsClipboardTest.*
 
 # These tests fail because they expect "Google Password Manager" to appear in
-# the subtitle, but instead "Brave Password Manager" appears there
+# the subtitle, but instead "Crux Password Manager" appears there
 -RemoteActorCredentialSharingImplTest.SearchOriginPlumbsSearchBrandingAndAgentParameters
 -RemoteActorSelectionDialogControllerTest.Properties*
 -RemoteActorSelectionDialogControllerTest.SetActorNameAndLearnMoreUrlOverrideDefaults
@@ -1099,7 +1099,7 @@
 -OmniboxPopupUITest.FullWebUIOmniboxLayoutHelperStandardMode
 -OmniboxPopupUITest.FullWebUIOmniboxLayoutHelperTouchUiMode
 
-# Brave stubs IsLiveCaptionFeatureSupported() to false, so LiveCaptionController
+# Crux stubs IsLiveCaptionFeatureSupported() to false, so LiveCaptionController
 # never registers a caption bubble listener. The first translated dispatch
 # returns false, setting stop_transcriptions_, and later results are dropped.
 -LiveCaptionSpeechRecognitionHostTest.MultiSentencePartialDebouncedWhenTrailingSentenceUnpunctuated

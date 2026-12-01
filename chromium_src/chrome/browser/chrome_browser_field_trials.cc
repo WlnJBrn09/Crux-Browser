@@ -16,9 +16,9 @@
 
 #if BUILDFLAG(IS_ANDROID) && BUILDFLAG(ENABLE_EXTENSIONS_CORE)
 // Implemented in
-// brave/browser/extensions/android/brave_extension_field_trials.cc, which
-// owns the kBraveAndroidExtensions check and the Brave feature deps.
-void BraveRegisterFeatureOverrides(base::FeatureList* feature_list);
+// crux/browser/extensions/android/crux_extension_field_trials.cc, which
+// owns the kCruxAndroidExtensions check and the Crux feature deps.
+void CruxRegisterFeatureOverrides(base::FeatureList* feature_list);
 #endif  // BUILDFLAG(IS_ANDROID) && BUILDFLAG(ENABLE_EXTENSIONS_CORE)
 
 void ChromeBrowserFieldTrials::SetUpClientSideFieldTrials(
@@ -33,6 +33,6 @@ void ChromeBrowserFieldTrials::RegisterFeatureOverrides(
   ChromeBrowserFieldTrialsChromium::RegisterFeatureOverrides(feature_list);
 
 #if BUILDFLAG(IS_ANDROID) && BUILDFLAG(ENABLE_EXTENSIONS_CORE)
-  BraveRegisterFeatureOverrides(feature_list);
+  CruxRegisterFeatureOverrides(feature_list);
 #endif  // BUILDFLAG(IS_ANDROID) && BUILDFLAG(ENABLE_EXTENSIONS_CORE)
 }

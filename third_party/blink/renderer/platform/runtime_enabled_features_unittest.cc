@@ -26,7 +26,7 @@ struct RuntimeFlag {
 
 // The flags start at what their `status` says, which for most of them is
 // on, so they pass only if `UpdateStatusFromBaseFeatures()`, as run at
-// renderer startup, copies Brave's `base::Feature` state into them.
+// renderer startup, copies Crux's `base::Feature` state into them.
 void ExpectRuntimeFlagsFollowBaseFeatures(
     std::initializer_list<RuntimeFlag> flags,
     bool enabled) {
@@ -43,9 +43,9 @@ void ExpectRuntimeFlagsFollowBaseFeatures(
 }  // namespace
 
 // These match the `set_blink_runtime_enabled_feature_state` entries in
-// brave/rewrite/third_party/blink/renderer/platform/
+// crux/rewrite/third_party/blink/renderer/platform/
 // runtime_enabled_features.json5.yaml.
-TEST(BraveRuntimeEnabledFeaturesTest, DisabledFlags) {
+TEST(CruxRuntimeEnabledFeaturesTest, DisabledFlags) {
   // Please, keep alphabetized.
   ExpectRuntimeFlagsFollowBaseFeatures(
       {
@@ -72,7 +72,7 @@ TEST(BraveRuntimeEnabledFeaturesTest, DisabledFlags) {
       false);
 }
 
-TEST(BraveRuntimeEnabledFeaturesTest, EnabledFlags) {
+TEST(CruxRuntimeEnabledFeaturesTest, EnabledFlags) {
   // Please, keep alphabetized.
   ExpectRuntimeFlagsFollowBaseFeatures(
       {
@@ -84,7 +84,7 @@ TEST(BraveRuntimeEnabledFeaturesTest, EnabledFlags) {
 
 // Its flag also depends on ApproximateGeolocationPermission, which the browser
 // process sets, so it is checked with that flag on.
-TEST(BraveRuntimeEnabledFeaturesTest, EnabledFlagsWithDependencies) {
+TEST(CruxRuntimeEnabledFeaturesTest, EnabledFlagsWithDependencies) {
   ScopedApproximateGeolocationPermissionForTest approximate_geolocation(true);
   ExpectRuntimeFlagsFollowBaseFeatures(
       {

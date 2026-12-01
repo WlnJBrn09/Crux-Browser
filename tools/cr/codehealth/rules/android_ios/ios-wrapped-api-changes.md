@@ -4,13 +4,13 @@ rubric: android_ios
 severity: deprecation
 ---
 
-**Rule.** `brave/ios` follows the deprecations and return-type changes of the
+**Rule.** `crux/ios` follows the deprecations and return-type changes of the
 `ios/web` and `ios/chrome` APIs it wraps.
 
-**Why.** Wrapped APIs change under Brave's bridges, and the iOS build is the
+**Why.** Wrapped APIs change under Crux's bridges, and the iOS build is the
 only thing that notices, often late.
 
-**How to check.** For each candidate commit, grep `brave/ios` for the API it
+**How to check.** For each candidate commit, grep `crux/ios` for the API it
 deprecates or changes, e.g. `web::ScriptMessage::legacy_body()`, or the
 `ios::*Factory::GetForProfile()` whose return type changed.
 

@@ -9,7 +9,7 @@ import fs from 'fs-extra'
 import updatePatches from './updatePatches.js'
 import util from './util.ts'
 
-const dirPrefixTmp = 'brave-browser-test-update-patches-'
+const dirPrefixTmp = 'crux-browser-test-update-patches-'
 
 const sourceName = 'source.cc'
 const initialContent = 'line one\nline two\n'

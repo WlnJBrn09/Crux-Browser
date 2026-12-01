@@ -4,7 +4,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: 'Point Learn More link to the Brave support article.'
+  - description: 'Point Learn More link to the Crux support article.'
     regex:
       re_pattern: '(kLearnMoreLink[^=]*=\s*)(?:"[^"]*"\s*)+;'
       replace: '\1"https://support.brave.app/hc/en-us/articles/15513090104717";'

@@ -40,14 +40,14 @@ function handlePlayerEvents(payload: PlayerEventsPayload) {
     case types.PLAYLIST_PLAYER_FAILED_TO_PLAY_ITEM: {
       showAlert(
         {
-          title: getLocalizedString('bravePlaylistFailedToPlayTitle'),
+          title: getLocalizedString('cruxPlaylistFailedToPlayTitle'),
           content: getLocalizedString(
-            'bravePlaylistFailedToPlayDescription'
+            'cruxPlaylistFailedToPlayDescription'
           ).replace('$1', payload.data.name),
           type: 'error',
           actions: [
             {
-              text: getLocalizedString('bravePlaylistFailedToPlayRecover'),
+              text: getLocalizedString('cruxPlaylistFailedToPlayRecover'),
               kind: 'filled',
               action: (a) => {
                 getPlaylistAPI().recoverLocalData(
@@ -58,7 +58,7 @@ function handlePlayerEvents(payload: PlayerEventsPayload) {
               }
             },
             {
-              text: getLocalizedString('bravePlaylistAlertDismiss'),
+              text: getLocalizedString('cruxPlaylistAlertDismiss'),
               kind: 'plain-faint',
               action: (a) => a.dismiss()
             }

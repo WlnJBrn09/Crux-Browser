@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/traffic_control/core/browser/traffic_rule_matcher.h"
+#include "crux/components/traffic_control/core/browser/traffic_rule_matcher.h"
 
 #include <optional>
 #include <set>
@@ -14,7 +14,7 @@
 #include "base/strings/string_split.h"
 #include "base/strings/string_util.h"
 #include "base/types/optional_ref.h"
-#include "brave/components/traffic_control/core/mojom/traffic_control.mojom.h"
+#include "crux/components/traffic_control/core/mojom/traffic_control.mojom.h"
 #include "components/url_matcher/url_matcher.h"
 #include "components/url_matcher/url_util.h"
 #include "url/gurl.h"

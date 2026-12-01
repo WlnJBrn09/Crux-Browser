@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Never run the loading predictor.
 
-      Brave defaults `kNetworkPredictionOptions` to disabled, but that pref
+      Crux defaults `kNetworkPredictionOptions` to disabled, but that pref
       only gates acting on a prediction (`IsPreconnectAllowed()`), not
       learning one: `ResourcePrefetchPredictor` records the third-party
       origins every host loads and persists that to the profile's

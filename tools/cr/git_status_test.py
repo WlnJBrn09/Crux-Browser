@@ -21,35 +21,35 @@ class GitStatusTest(unittest.TestCase):
 
     # -- Helpers ---------------------------------------------------------------
 
-    def _brave(self):
-        return self.fake_chromium_src.brave
+    def _crux(self):
+        return self.fake_chromium_src.crux
 
     def _commit_file(self, path, content='content'):
         self.fake_chromium_src.write_and_stage_file(
-            path, content, self._brave()
+            path, content, self._crux()
         )
-        self.fake_chromium_src.commit(f'Add {path}', self._brave())
+        self.fake_chromium_src.commit(f'Add {path}', self._crux())
 
     def _stage_file(self, path, content='content'):
         self.fake_chromium_src.write_and_stage_file(
-            path, content, self._brave()
+            path, content, self._crux()
         )
 
     def _stage_delete(self, path):
-        self.fake_chromium_src.delete_file(path, self._brave())
+        self.fake_chromium_src.delete_file(path, self._crux())
 
     def _write_file(self, path, content='content'):
-        full = Path(self._brave() / path)
+        full = Path(self._crux() / path)
         full.parent.mkdir(parents=True, exist_ok=True)
         full.write_text(content, encoding='utf-8')
 
     def _delete_file(self, path):
-        Path(self._brave() / path).unlink()
+        Path(self._crux() / path).unlink()
 
     def _git_mv(self, old_path, new_path):
         subprocess.check_call(
             ['git', 'mv', old_path, new_path],
-            cwd=self._brave(),
+            cwd=self._crux(),
             stderr=subprocess.DEVNULL,
         )
 
@@ -261,21 +261,21 @@ class GitStatusTest(unittest.TestCase):
         self.assertTrue(status.has_staged_files())
         self.assertEqual(len(status.staged.added), 2)
 
-        self.fake_chromium_src.commit('add', self._brave())
+        self.fake_chromium_src.commit('add', self._crux())
         self._stage_file('a.txt', 'v2')
         self._stage_file('b.txt', 'v2')
         status = GitStatus()
         self.assertTrue(status.has_staged_files())
         self.assertEqual(len(status.staged.modified), 2)
 
-        self.fake_chromium_src.commit('modify', self._brave())
+        self.fake_chromium_src.commit('modify', self._crux())
         self._stage_delete('a.txt')
         self._stage_delete('b.txt')
         status = GitStatus()
         self.assertTrue(status.has_staged_files())
         self.assertEqual(len(status.staged.deleted), 2)
 
-        self.fake_chromium_src.commit('delete', self._brave())
+        self.fake_chromium_src.commit('delete', self._crux())
         self._commit_file('c.txt')
         self._commit_file('d.txt')
         self._git_mv('c.txt', 'c_new.txt')
@@ -303,7 +303,7 @@ class GitStatusTest(unittest.TestCase):
         self.assertEqual(status.unstaged.deleted, [])
 
         # After committing the deletions, the slate is clean again.
-        self.fake_chromium_src.commit('Delete patches', self._brave())
+        self.fake_chromium_src.commit('Delete patches', self._crux())
         self.assertFalse(GitStatus().has_deleted_patch_files())
 
         # Unstaged deletions of multiple patch files are also detected.

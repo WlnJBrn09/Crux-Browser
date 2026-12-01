@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/views/frame/multi_contents_view.cc b/chrome/browser/ui/views/frame/multi_contents_view.cc
-index a756f076ffce50efa86bb84421b4ff8a77e8c581..325ee3c850868de09e749601b919dbdacb107dcd 100644
+index a756f076ffce50efa86bb84421b4ff8a77e8c581..c6c971391be741b9c7d47b12c190ee82c0210c34 100644
 --- a/chrome/browser/ui/views/frame/multi_contents_view.cc
 +++ b/chrome/browser/ui/views/frame/multi_contents_view.cc
 @@ -79,7 +79,7 @@ MultiContentsView::MultiContentsView(
@@ -7,7 +7,7 @@ index a756f076ffce50efa86bb84421b4ff8a77e8c581..325ee3c850868de09e749601b919dbda
  
    contents_container_views_.push_back(
 -      AddChildView(std::make_unique<ContentsContainerView>(browser_view_)));
-+      AddChildView(std::make_unique<BraveContentsContainerView>(browser_view_)));
++      AddChildView(std::make_unique<CruxContentsContainerView>(browser_view_)));
    contents_container_views_[0]
        ->contents_view()
        ->set_is_primary_web_contents_for_window(true);
@@ -16,7 +16,7 @@ index a756f076ffce50efa86bb84421b4ff8a77e8c581..325ee3c850868de09e749601b919dbda
  
    contents_container_views_.push_back(
 -      AddChildView(std::make_unique<ContentsContainerView>(browser_view_)));
-+      AddChildView(std::make_unique<BraveContentsContainerView>(browser_view_)));
++      AddChildView(std::make_unique<CruxContentsContainerView>(browser_view_)));
    contents_container_views_[1]->SetVisible(false);
  
    drop_target_view_ =

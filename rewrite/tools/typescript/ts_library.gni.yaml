@@ -5,14 +5,14 @@
 
 substitutions:
   - description: |-
-      Map the Brave WebUI resources for the TypeScript compiler
+      Map the Crux WebUI resources for the TypeScript compiler
 
       Added before `args` reads the mappings.
     add_before_line:
       line: args += [ "--path_mappings" ] + path_mappings
       code: |2-
-            import("//brave/tools/typescript/sources.gni")
-            foreach(mapping, brave_path_mappings) {
+            import("//crux/tools/typescript/sources.gni")
+            foreach(mapping, crux_path_mappings) {
               path_mappings +=
                   [ mapping[0] + rebase_path(mapping[1], target_gen_dir) ]
             }

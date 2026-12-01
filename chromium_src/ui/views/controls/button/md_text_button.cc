@@ -13,7 +13,7 @@
 #include "base/containers/map_util.h"
 #include "base/no_destructor.h"
 #include "base/notreached.h"
-#include "brave/ui/color/nala/nala_color_id.h"
+#include "crux/ui/color/nala/nala_color_id.h"
 #include "build/build_config.h"
 #include "third_party/skia/include/core/SkColor.h"
 #include "ui/base/models/image_model.h"
@@ -225,11 +225,11 @@ MdTextButton::ButtonColors MdTextButton::GetButtonColors() {
     opacity = kLoadingOpacity;
   }
 
-  MdTextButtonStyleKey style_lookup{GetBraveStyle(), state};
+  MdTextButtonStyleKey style_lookup{GetCruxStyle(), state};
   const auto* style = base::FindOrNull(kButtonThemes, style_lookup);
   if (!style) {
     NOTREACHED() << "No button theme found for : "
-                 << static_cast<int>(GetBraveStyle()) << ", ColorScheme: "
+                 << static_cast<int>(GetCruxStyle()) << ", ColorScheme: "
                  << ", ButtonState: " << state;
   }
 
@@ -267,7 +267,7 @@ MdTextButton::ButtonColors MdTextButton::GetButtonColors() {
           .text_color = AddOpacity(text_color, opacity)};
 }
 
-ui::ButtonStyle MdTextButton::GetBraveStyle() const {
+ui::ButtonStyle MdTextButton::GetCruxStyle() const {
   const auto style = GetStyle();
   if (style == ui::ButtonStyle::kTonal && use_default_for_tonal_) {
     return ui::ButtonStyle::kDefault;

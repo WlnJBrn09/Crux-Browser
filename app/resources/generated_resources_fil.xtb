@@ -187,7 +187,7 @@ Suriin ang iyong mga password anumang oras sa <ph name="GOOGLE_PASSWORD_MANAGER"
 <translation id="1128591060186966949">I-edit ang search engine</translation>
 <translation id="1129348283834595293">Cyberpunk</translation>
 <translation id="1129420403709586868">Tingnan ang mga larawan at media ng iyong telepono</translation>
-<translation id="3124093716955985063">Magtanong sa Brave Tungkol sa Larawang Ito</translation>
+<translation id="3124093716955985063">Magtanong sa Crux Tungkol sa Larawang Ito</translation>
 <translation id="1129850422003387628">Pamahalaan ang mga app</translation>
 <translation id="1130116586186908674">Gumawa ng split view</translation>
 <translation id="1130589222747246278"><ph name="WINDOW_TITLE"/> - Bahagi ng grupong <ph name="GROUP_NAME"/></translation>
@@ -225,7 +225,7 @@ Suriin ang iyong mga password anumang oras sa <ph name="GOOGLE_PASSWORD_MANAGER"
 <translation id="2677077244135067027">Programa ng Advanced na Proteksyon ng Crux</translation>
 <translation id="1153802775114315167">Magsimula sa mga extension</translation>
 <translation id="1155816283571436363">Pagkonekta sa iyong telepono</translation>
-<translation id="3265387852639842086">Isara ang panel sa gilid ng Brave Search</translation>
+<translation id="3265387852639842086">Isara ang panel sa gilid ng Crux Search</translation>
 <translation id="1158080958325422608">Gawing Malalaking Titik</translation>
 <translation id="1313576820583665285">Gemini sa Crux</translation>
 <translation id="1159879754517035595">Pamahalaan ang mga setting ng extension</translation>
@@ -243,7 +243,7 @@ Suriin ang iyong mga password anumang oras sa <ph name="GOOGLE_PASSWORD_MANAGER"
 <translation id="1167008614036441342">Inalis ang card dahil hindi mo ito ginamit kamakailan</translation>
 <translation id="1168020859489941584">Binubuksan sa <ph name="TIME_REMAINING"/>...</translation>
 <translation id="1168704243733734901">Kamakailang AI theme <ph name="INDEX"/> sa <ph name="SUBJECT"/>, sa istilong <ph name="STYLE"/>, na may mood na <ph name="MOOD"/>.</translation>
-<translation id="3650394793235683541">Magtanong sa Brave tungkol sa nakaraang page</translation>
+<translation id="3650394793235683541">Magtanong sa Crux tungkol sa nakaraang page</translation>
 <translation id="116896278675803795">Awtomatikong baguhin ang wika para tumugma sa napiling content</translation>
 <translation id="1169496364218149825">{NUM_SITES,plural, =1{Nakumpleto ang review para sa 1 site}one{Nakumpleto ang review para sa {NUM_SITES} site}other{Nakumpleto ang review para sa {NUM_SITES} na site}}</translation>
 <translation id="1171515578268894665">Gustong kumonekta ng <ph name="ORIGIN"/> sa isang HID device</translation>
@@ -252,7 +252,7 @@ Suriin ang iyong mga password anumang oras sa <ph name="GOOGLE_PASSWORD_MANAGER"
 <translation id="1173332155861271669">Mga detalye ng provider ng Passpoint</translation>
 <translation id="1173894706177603556">Pangalanang muli</translation>
 <translation id="1174073918202301297">Naidagdag na ang shortcut</translation>
-<translation id="4720923867206970346">Palaging secure ang koneksyon mo maliban na lang kung sasabihin ng Brave sa iyo na hindi.</translation>
+<translation id="4720923867206970346">Palaging secure ang koneksyon mo maliban na lang kung sasabihin ng Crux sa iyo na hindi.</translation>
 <translation id="5406524350816866271">Pumunta sa Crux</translation>
 <translation id="1175131936083782305">Na-disable ng iyong administrator ang feature na ito.</translation>
 <translation id="1175277108283187866">Bumisita sa isang site o magsimula ng paghahanap sa address bar</translation>
@@ -264,7 +264,7 @@ Suriin ang iyong mga password anumang oras sa <ph name="GOOGLE_PASSWORD_MANAGER"
 <translation id="1177548198167638471">Huwag nang Itanong Ulit</translation>
 <translation id="1177863135347784049">Custom</translation>
 <translation id="1178093605842850860">Pinapayagan na mabasa at mabago ang site na ito</translation>
-<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Sine-share ang mga tab para sa mga mas nauugnay na sagot.<ph name="END_BOLD"/> Ginagamit ng Brave ang content at URL ng iyong nakabukas na tab kapag nagsimula ka ng bagong chat. Puwede mong baguhin ang setting na ito anumang oras.</translation>
+<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Sine-share ang mga tab para sa mga mas nauugnay na sagot.<ph name="END_BOLD"/> Ginagamit ng Crux ang content at URL ng iyong nakabukas na tab kapag nagsimula ka ng bagong chat. Puwede mong baguhin ang setting na ito anumang oras.</translation>
 <translation id="1178581264944972037">I-pause</translation>
 <translation id="117916940443676133">Hindi pinoprotektahan ng PIN ang iyong security key. Para pamahalaan ang data sa pag-sign in, gumawa muna ng PIN.</translation>
 <translation id="1179400851034021914">Invalid ang IBAN</translation>
@@ -381,8 +381,8 @@ Suriin ang iyong mga password anumang oras sa <ph name="GOOGLE_PASSWORD_MANAGER"
 <translation id="1264781984427545059">{NUM_SITES,plural, =1{Nakakita ng 1 site na may napakaraming notification}one{Nakakita ng {NUM_SITES} site na may napakaraming notification}other{Nakakita ng {NUM_SITES} na site na may napakaraming notification}}</translation>
 <translation id="1264956950255940376">I-squint ang kaliwang mata</translation>
 <translation id="1265094893042958831">Bumubuo ng mga suhestyon para sa page na ito…</translation>
-<translation id="1220306721041152328">Magsi-sync ang iyong mga app at setting sa lahat ng ChromeOS Flex device kung saan ka naka-sign in gamit ang Brave account mo. Para sa mga opsyon sa pag-sync ng browser, pumunta sa <ph name="LINK_BEGIN"/>mga setting ng Brave<ph name="LINK_END"/>.</translation>
-<translation id="1267081565119405990">Pagkatapos kumuha ng screenshot o maghanap sa iyong screen, magpakita ng higit pang aksyon tulad ng idagdag sa Calendar, gumawa ng mga Brave Doc, at higit pa.</translation>
+<translation id="1220306721041152328">Magsi-sync ang iyong mga app at setting sa lahat ng ChromeOS Flex device kung saan ka naka-sign in gamit ang Crux account mo. Para sa mga opsyon sa pag-sync ng browser, pumunta sa <ph name="LINK_BEGIN"/>mga setting ng Crux<ph name="LINK_END"/>.</translation>
+<translation id="1267081565119405990">Pagkatapos kumuha ng screenshot o maghanap sa iyong screen, magpakita ng higit pang aksyon tulad ng idagdag sa Calendar, gumawa ng mga Crux Doc, at higit pa.</translation>
 <translation id="126710816202626562">Wika ng pagsasalin</translation>
 <translation id="1267649802567297774">Nabuong larawan <ph name="INDEX"/> sa <ph name="SUBJECT"/>, sa istilong <ph name="STYLE"/>, na may mood na <ph name="MOOD"/>.</translation>
 <translation id="126768002343224824">16x</translation>
@@ -507,7 +507,7 @@ Suriin ang iyong mga password anumang oras sa <ph name="GOOGLE_PASSWORD_MANAGER"
 <translation id="1378613616312864539">Kinokontrol ng <ph name="NAME"/> ang setting na ito</translation>
 <translation id="1378715594598306389">Tumingin ng higit pang tab</translation>
 <translation id="1380028686461971526">Awtomatikong kumonekta sa network</translation>
-<translation id="3390076845266164299">Ipapadala ang speech sa <ph name="LANGUAGE"/> sa Brave para sa pagpoproseso</translation>
+<translation id="3390076845266164299">Ipapadala ang speech sa <ph name="LANGUAGE"/> sa Crux para sa pagpoproseso</translation>
 <translation id="138181280295369883">Mag-sign in para makuha ang iyong naka-save na impormasyon at higit pa sa lahat ng device mo</translation>
 <translation id="1382174183118245544">Mga Numero ng Credit Card</translation>
 <translation id="1383065744946263511">I-pin sa Toolbar</translation>
@@ -515,7 +515,7 @@ Suriin ang iyong mga password anumang oras sa <ph name="GOOGLE_PASSWORD_MANAGER"
 <translation id="1383597849754832576">Hindi ma-download ang mga speech file. Subukan ulit sa ibang pagkakataon.</translation>
 <translation id="1383861834909034572">Magbubukas kapag nakumpleto</translation>
 <translation id="1383876407941801731">Hanapin</translation>
-<translation id="6782559435608225642">Ialok ang Brave Translate para sa mga website sa iba pang wika</translation>
+<translation id="8524475968826094866">Ialok ang Crux Translate para sa mga website sa iba pang wika</translation>
 <translation id="1384959399684842514">Na-pause ang pag-download</translation>
 <translation id="1386966479075994683">I-expand ang Mga Tab</translation>
 <translation id="1388253969141979417">Pinapayagang gamitin ang iyong mikropono</translation>
@@ -677,7 +677,7 @@ Suriin ang iyong mga password anumang oras sa <ph name="GOOGLE_PASSWORD_MANAGER"
 <translation id="151501797353681931">Na-import Mula sa Safari</translation>
 <translation id="2105853210427947841">Para mag-cast gamit ang isang code, i-on ang mga setting sa pag-sync ng Crux browser</translation>
 <translation id="1521442365706402292">Pamahalaan ang mga sertipiko</translation>
-<translation id="1521655867290435174">Brave Sheets</translation>
+<translation id="1521655867290435174">Crux Sheets</translation>
 <translation id="1521933835545997395">Nakakonekta sa Android phone</translation>
 <translation id="1523279371236772909">Tiningnan sa nakalipas na buwan</translation>
 <translation id="1523978563989812243">Mga engine para sa text-to-speech</translation>
@@ -698,7 +698,7 @@ Suriin ang iyong mga password anumang oras sa <ph name="GOOGLE_PASSWORD_MANAGER"
 <translation id="1535753739390684432">Marinig na binabasa nang malakas ang partikular na text. Una, piliin ang icon na Select-to-speak sa ibaba ng iyong screen, pagkatapos ay i-highlight ang text.</translation>
 <translation id="1536754031901697553">Nagdidiskonekta...</translation>
 <translation id="1536883206862903762">Idi-disable nito ang mga extension at ire-reset ang iyong mga setting sa mga ligtas na default. Mapapanatili ang mga tab, file, at cookies. <ph name="LINK_BEGIN"/>Matuto pa<ph name="LINK_END"/></translation>
-<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Sine-share ang mga tab para sa mga mas nauugnay na sagot.<ph name="END_BOLD_1"/> Ginagamit ng Brave ang content at URL ng iyong nakabukas na tab kapag nagsimula ka ng bagong chat. Puwede mong baguhin ang setting na ito anumang oras. <ph name="BEGIN_BOLD_2"/>Pribado at secure ang data ng iyong organisasyon.<ph name="END_BOLD_2"/> Hindi ito gagamitin para pahusayin ang mga generative AI model.</translation>
+<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Sine-share ang mga tab para sa mga mas nauugnay na sagot.<ph name="END_BOLD_1"/> Ginagamit ng Crux ang content at URL ng iyong nakabukas na tab kapag nagsimula ka ng bagong chat. Puwede mong baguhin ang setting na ito anumang oras. <ph name="BEGIN_BOLD_2"/>Pribado at secure ang data ng iyong organisasyon.<ph name="END_BOLD_2"/> Hindi ito gagamitin para pahusayin ang mga generative AI model.</translation>
 <translation id="1537254971476575106">Fullscreen magnifier</translation>
 <translation id="1538808328818992871">Hindi dapat bababa sa <ph name="MIN_LENGTH"/> character</translation>
 <translation id="1539248305642687917">Huwag payagan ang mga site na i-override ang input ng iyong keyboard</translation>
@@ -867,7 +867,7 @@ Suriin ang iyong mga password anumang oras sa <ph name="GOOGLE_PASSWORD_MANAGER"
 <translation id="165448107578581061">Ginagawa ng Gemini ang iyong gawain...</translation>
 <translation id="1654580009054503925">Hindi pinapayagang magpakita ng mga request</translation>
 <translation id="1656528038316521561">Opacity ng background</translation>
-<translation id="4711067597921221305">Tulungan ang <ph name="PRODUCT_NAME"/> na maging mas mahusay sa pamamagitan ng awtomatikong pagpapadala ng mga istatistika ng paggamit at mga crash report sa Brave</translation>
+<translation id="4711067597921221305">Tulungan ang <ph name="PRODUCT_NAME"/> na maging mas mahusay sa pamamagitan ng awtomatikong pagpapadala ng mga istatistika ng paggamit at mga crash report sa Crux</translation>
 <translation id="1657937299377480641">Para mag-sign in ulit para sa access sa mga pang-edukasyong resource, hilingin sa isang magulang na bigyan ka ng pahintulot</translation>
 <translation id="1658424621194652532">Ina-access ng pahinang ito ang iyong mikropono.</translation>
 <translation id="1660405268563702784">May available na update para sa <ph name="APP_NAME"/></translation>
@@ -1002,7 +1002,7 @@ Suriin ang iyong mga password anumang oras sa <ph name="GOOGLE_PASSWORD_MANAGER"
 <translation id="1763808908432309942">Magbubukas sa bagong tab</translation>
 <translation id="1764226536771329714">beta</translation>
 <translation id="1766575458646819543">Umalis sa full screen</translation>
-<translation id="2780099046045177382">I-save ang mga password nang secure sa iyong Brave sync chain, at hindi mo na kakailanganin pang i-type muli ang mga ito</translation>
+<translation id="2780099046045177382">I-save ang mga password nang secure sa iyong Crux sync chain, at hindi mo na kakailanganin pang i-type muli ang mga ito</translation>
 <translation id="1767043563165955993">Gamitin sa mga Android app</translation>
 <translation id="1767508543310534319">Echo ng bantas</translation>
 <translation id="1768212860412467516">Magpadala ng feedback para sa <ph name="EXPERIMENT_NAME"/>.</translation>
@@ -1175,7 +1175,7 @@ Suriin ang iyong mga password anumang oras sa <ph name="GOOGLE_PASSWORD_MANAGER"
 <translation id="1892453608039100484">1. I-click ang <ph name="BUTTON_LABEL"/> sa ibaba
 2. I-click ang <ph name="BUTTON_2"/> sa iyong mga setting ng Windows</translation>
 <translation id="1895658205118569222">Shutdown</translation>
-<translation id="1896353439080510710">Sinusuri at ginagamit ang mga chat para mapahusay ang Brave AI. AI ang Gemini at puwede itong magkamali. Puwede mong <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>pamahalaan ang iyong aktibidad<ph name="END_LINK_MANAGE_ACTIVITY"/>, kasama ang impormasyon tungkol sa lokasyon mo. <ph name="BEGIN_LINK_LEARN_MORE"/>Matuto pa tungkol sa iyong mga pagpipilian<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="1896353439080510710">Sinusuri at ginagamit ang mga chat para mapahusay ang Crux AI. AI ang Gemini at puwede itong magkamali. Puwede mong <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>pamahalaan ang iyong aktibidad<ph name="END_LINK_MANAGE_ACTIVITY"/>, kasama ang impormasyon tungkol sa lokasyon mo. <ph name="BEGIN_LINK_LEARN_MORE"/>Matuto pa tungkol sa iyong mga pagpipilian<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="1897120393475391208">Gumamit ng malakas na password</translation>
 <translation id="1897860317037652061">Hindi na-scan</translation>
 <translation id="1898804291554630487">Magtanong tungkol sa page na ito</translation>
@@ -1216,7 +1216,7 @@ Suriin ang iyong mga password anumang oras sa <ph name="GOOGLE_PASSWORD_MANAGER"
 <translation id="192494336144674234">Buksan gamit ang</translation>
 <translation id="1925017091976104802">Pindutin ang <ph name="MODIFIER_KEY_DESCRIPTION"/> para i-paste</translation>
 <translation id="1925021887439448749">Maglagay ng custom na address sa web</translation>
-<translation id="8049922435917813862">Hindi na bubukas ang mga lumang bersyon ng mga Brave app sa mga Windows device pagkatapos ng Disyembre 2022. Puwede mong tingnan kung may available na bagong bersyon.</translation>
+<translation id="8049922435917813862">Hindi na bubukas ang mga lumang bersyon ng mga Crux app sa mga Windows device pagkatapos ng Disyembre 2022. Puwede mong tingnan kung may available na bagong bersyon.</translation>
 <translation id="1925907592956229423">Hindi ba gumana?</translation>
 <translation id="1926339101652878330">Kinokontrol ng patakaran sa enterprise ang mga setting na ito. Mangyaring makipag-ugnayan sa iyong administrator para sa higit pang impormasyon.</translation>
 <translation id="1926887872692564784">Cursor</translation>
@@ -1265,7 +1265,7 @@ Suriin ang iyong mga password anumang oras sa <ph name="GOOGLE_PASSWORD_MANAGER"
 <translation id="1956167375087861299">Hindi pinapayagang gumamit ng mga identifier para mag-play ng pinoprotektahang content</translation>
 <translation id="1956390763342388273">Ia-upload nito ang lahat ng file mula sa "<ph name="FOLDER_PATH"/>." Gawin lang ito kung pinagkakatiwalaan mo ang site.</translation>
 <translation id="1956890443345590119">{NUM_EXTENSIONS,plural, =1{1 extension ang nasuri}one{{NUM_EXTENSIONS} extension ang nasuri}other{{NUM_EXTENSIONS} na extension ang nasuri}}</translation>
-<translation id="2359369082067086431">Magtanong sa Brave tungkol sa nakaraang tab</translation>
+<translation id="2359369082067086431">Magtanong sa Crux tungkol sa nakaraang tab</translation>
 <translation id="1959421829481337178">Pakilagay ang code sa pag-activate na ibinigay ng iyong carrier.</translation>
 <translation id="1960211333621141174">Bangin</translation>
 <translation id="1962356719152496092">I-customize ang keyboard shortcut dito</translation>
@@ -1359,7 +1359,7 @@ Suriin ang iyong mga password anumang oras sa <ph name="GOOGLE_PASSWORD_MANAGER"
 <translation id="2031487800375552010">Nagbibigay-daan sa iyo ang mga skill na madaling magamit ulit ang mga prompt para sa mga paulit-ulit na gawain</translation>
 <translation id="2031914984822377766">Idagdag ang iyong mga gustong <ph name="LINK_BEGIN"/>wika ng website<ph name="LINK_END"/>. Gagamitin ang wika sa itaas mula sa listahan para sa mga pagsasalin.</translation>
 <translation id="2034346955588403444">Magdagdag ng iba pang Wi-Fi network</translation>
-<translation id="2037445849770872822">Na-set up ang patnubay para sa Brave sync chain na ito. Para mag-set up ng higit pang kontrol ng magulang, piliin ang Magpatuloy.
+<translation id="2037445849770872822">Na-set up ang patnubay para sa Crux sync chain na ito. Para mag-set up ng higit pang kontrol ng magulang, piliin ang Magpatuloy.
 
 Kung hindi, mag-sign out ngayon para makita sa device na ito ang mga pagbabago sa account na ito.
 
@@ -1479,7 +1479,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="2139919072249842737">Button na I-set up</translation>
 <translation id="2140788884185208305">Tagal ng Baterya</translation>
 <translation id="2142328300403846845">Buksan ang Link bilang</translation>
-<translation id="7156117418108654782">I-on ang <ph name="LINK1_BEGIN"/>Brave Sync<ph name="LINK1_END"/> para matingnan ang mga kamakailang tab ng Crux. <ph name="LINK2_BEGIN"/>Matuto Pa<ph name="LINK2_END"/></translation>
+<translation id="9115204715486011718">I-on ang <ph name="LINK1_BEGIN"/>Crux Sync<ph name="LINK1_END"/> para matingnan ang mga kamakailang tab ng Crux. <ph name="LINK2_BEGIN"/>Matuto Pa<ph name="LINK2_END"/></translation>
 <translation id="2142826581348795579">Hindi naka-focus na grupo ng tab</translation>
 <translation id="2143089736086572103">Visible sa ilang contact</translation>
 <translation id="2143765403545170146">Palaging Ipakita ang Toolbar sa Full Screen</translation>
@@ -1493,7 +1493,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="2146263598007866206">Posibleng awtomatikong i-download ng mga site ang magkakaugnay na file nang magkakasama para makatipid ka sa oras</translation>
 <translation id="2147218225094845757">Itago ang panel sa gilid</translation>
 <translation id="2147282432401652483">command</translation>
-<translation id="2147402320887035428">Posibleng malware ang file na ito.<ph name="LINE_BREAK"/>Sinusuri ng Ligtas na Pag-browse sa Brave kung hindi ligtas ang file na ito — karaniwang umaabot ng ilang segundo ang pag-scan.</translation>
+<translation id="2147402320887035428">Posibleng malware ang file na ito.<ph name="LINE_BREAK"/>Sinusuri ng Ligtas na Pag-browse sa Crux kung hindi ligtas ang file na ito — karaniwang umaabot ng ilang segundo ang pag-scan.</translation>
 <translation id="2147584561902725329">Huling Pagpapatakbo ng Pana-panahong Gawain:</translation>
 <translation id="2148212683005708350"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="MODIFIER_THREE"/> + <ph name="KEY"/></translation>
 <translation id="2148219725039824548">Nagka-error sa pag-mount ng share. Hindi nakita ang isinaad na share sa network.</translation>
@@ -1771,7 +1771,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="2359345697448000899">Pamahalaan ang iyong mga extension sa pamamagitan ng pag-click sa Mga Extension sa menu na Mga Tool.</translation>
 <translation id="2359808026110333948">Magpatuloy</translation>
 <translation id="2360047907847684514">Pagandahin ang iyong browser gamit ang mga extension at tema</translation>
-<translation id="5184079355364489096">Para makakuha ng buod ng page, mga kaugnay na paghahanap, at iba pang kapaki-pakinabang na impormasyon tungkol sa page na ito, piliin ang button ng panel sa gilid ng Brave Search sa toolbar</translation>
+<translation id="5184079355364489096">Para makakuha ng buod ng page, mga kaugnay na paghahanap, at iba pang kapaki-pakinabang na impormasyon tungkol sa page na ito, piliin ang button ng panel sa gilid ng Crux Search sa toolbar</translation>
 <translation id="236117173274098341">I-optimize</translation>
 <translation id="2361340419970998028">Ipinapadala ang feedback...</translation>
 <translation id="236141728043665931">Palaging i-block ang pag-access sa mikropono</translation>
@@ -1889,7 +1889,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="2457246892030921239">Gustong kumopya ng <ph name="APP_NAME"/> ng mga file mula sa <ph name="VOLUME_NAME"/>.</translation>
 <translation id="2457842160081795172">Kasalukuyang nasa <ph name="CHANNEL_NAME"/> channel</translation>
 <translation id="2458379781610688953">I-update ang account, <ph name="EMAIL"/></translation>
-<translation id="5926798067502023280">Sine-share ang mga tab para sa mga mas nauugnay na sagot. Ginagamit ng Brave ang content at URL ng iyong nakabukas na tab kapag nagsimula ka ng bagong chat. Puwede mong baguhin ang setting na ito anumang oras. Pribado at secure ang data ng iyong organisasyon. Hindi ito gagamitin para pahusayin ang mga generative AI model.</translation>
+<translation id="5926798067502023280">Sine-share ang mga tab para sa mga mas nauugnay na sagot. Ginagamit ng Crux ang content at URL ng iyong nakabukas na tab kapag nagsimula ka ng bagong chat. Puwede mong baguhin ang setting na ito anumang oras. Pribado at secure ang data ng iyong organisasyon. Hindi ito gagamitin para pahusayin ang mga generative AI model.</translation>
 <translation id="2459703812219683497">Na-detect ang code sa pag-activate</translation>
 <translation id="2459706890611560967">Ipagpatuloy ang pag-cast ng tab sa <ph name="DEVICE_NAME"/></translation>
 <translation id="245979889539926662">Mag-share ng screenshot</translation>
@@ -2195,7 +2195,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="2682498795777673382">Update mula sa iyong magulang</translation>
 <translation id="2683638487103917598">Pinagbukod-bukod ang folder</translation>
 <translation id="2685193395980129388">Pinapayagan – <ph name="PERMISSION_DETAILS"/></translation>
-<translation id="4772325112693163883">Hindi mo kailangang tandaan ang password na ito. Mase-save ito sa Brave Password Manager para sa <ph name="ACCOUNT"/></translation>
+<translation id="4772325112693163883">Hindi mo kailangang tandaan ang password na ito. Mase-save ito sa Crux Password Manager para sa <ph name="ACCOUNT"/></translation>
 <translation id="2690024944919328218">Ipakita ang mga opsyon sa wika</translation>
 <translation id="2691385045260836588">Modelo</translation>
 <translation id="2692503699962701720">Baguhin ang pitch kapag binibigkas ang mga uri ng element at naka-format na text</translation>
@@ -2348,7 +2348,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="2789486458103222910">Okay</translation>
 <translation id="2790112944253231361">Binago ang tab na ito</translation>
 <translation id="2791529110887957050">Alisin ang Linux</translation>
-<translation id="3807389006914195744">I-on ang Brave Sync para matingnan ang mga kamakailang tab ng Crux mula sa iyong telepono</translation>
+<translation id="6247637977456292120">I-on ang Crux Sync para matingnan ang mga kamakailang tab ng Crux mula sa iyong telepono</translation>
 <translation id="2792697226874849938">Larawan ng Paghihigpit</translation>
 <translation id="2794522004398861033">Kumonekta sa Wi-Fi o Ethernet para mag-set up ng eSIM</translation>
 <translation id="2794977172822818797">Idagdag ang mga kasalukuyang site</translation>
@@ -2381,7 +2381,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="2811205483104563968">Mga Account</translation>
 <translation id="2813094189969465044">Mga kontrol ng magulang</translation>
 <translation id="2814489978934728345">Ihinto ang pagkarga sa pahinang ito</translation>
-<translation id="2576226373705473566">Para mag-save ng mga password sa iyong Brave sync chain, i-on ang pag-sync.</translation>
+<translation id="2576226373705473566">Para mag-save ng mga password sa iyong Crux sync chain, i-on ang pag-sync.</translation>
 <translation id="281678554528702272">Tandaan: Posibleng i-override ng mga patakaran ng enterprise o malalakas na API ang mga setting ng access sa site na ito.</translation>
 <translation id="2817435998497102771">Itakda ang iyong wallpaper at style</translation>
 <translation id="2817861546829549432">Nangangahulugan ang pag-enable sa "Huwag Subaybayan" na isasama ang isang kahilingan sa iyong trapiko ng pagba-browse. Nakadepende ang anumang epekto sa kung tutugon sa kahilingan ang isang website, at paano naunawaan ang kahilingan. Halimbawa, maaaring tumugon ang ilang website sa kahilingang ito sa pamamagitan ng pagpapakita sa iyo ng mga ad na hindi nakabatay sa iba pang mga website na binisita mo. Maraming website ang mangongolekta at gagamit pa rin ang iyong data sa pag-browse - halimbawa upang mapabuti ang seguridad, upang magbigay ng content, mga serbisyo, ad at rekomendasyon sa kanilang mga website at upang makabuo ng mga istatistika sa pag-uulat.</translation>
@@ -2459,7 +2459,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="2873956234023215251">Hindi ma-install ang app. Nagkaproblema.</translation>
 <translation id="2874939134665556319">Nakaraang track</translation>
 <translation id="8838970305210595370">(Mga page ng error sa Crux)</translation>
-<translation id="2876369937070532032">Ipadala ang mga URL ng ilang page na binibisita mo sa Brave kapag nanganganib ang iyong seguridad</translation>
+<translation id="2876369937070532032">Ipadala ang mga URL ng ilang page na binibisita mo sa Crux kapag nanganganib ang iyong seguridad</translation>
 <translation id="2876484123356705658">Pumili ng hanay ng oras</translation>
 <translation id="2876556152483133018">Paghahanap sa site</translation>
 <translation id="2877467134191447552">Puwede mong idagdag ang iyong mga karagdagang account para maka-access ng mga website at app.</translation>
@@ -2548,7 +2548,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="2946119680249604491">Magdagdag ng koneksyon</translation>
 <translation id="2946190589196900944">Mga hangganan ng display</translation>
 <translation id="2946640296642327832">Paganahin ang Bluetooth</translation>
-<translation id="1130593361639324030">Para mag-share ng o sumali sa mga grupo ng tab, dapat ay makapag-sign in ka sa Brave</translation>
+<translation id="1130593361639324030">Para mag-share ng o sumali sa mga grupo ng tab, dapat ay makapag-sign in ka sa Crux</translation>
 <translation id="2947605845283690091">Mabilis dapat ang pag-browse sa web. Maglaan ng ilang sandali para <ph name="BEGIN_LINK"/>tingnan ang iyong mga extension<ph name="END_LINK"/> ngayon.</translation>
 <translation id="2948287943780377675">{FILE_COUNT,plural, =1{I-drop ang file dito}one{I-drop ang mga file dito}other{I-drop ang mga file dito}}</translation>
 <translation id="2948300991547862301">Pumunta sa <ph name="PAGE_TITLE"/></translation>
@@ -2560,7 +2560,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="2957987442574819977">Mga hindi inaasahang resulta mula sa Gemini</translation>
 <translation id="2958721676848865875">Babala sa extension ng pack</translation>
 <translation id="2959127025785722291">Nagkaproblema. Hindi makumpleto ang pag-scan. Pakisubukan ulit.</translation>
-<translation id="2959474507964749987">Posibleng virus o malware ang naka-encrypt na file na ito.<ph name="LINE_BREAK"/>Para tingnan kung hindi ito ligtas, puwede mong ipadala ang file at password sa Ligtas na Pag-browse sa Brave. Kadalasang tumatagal nang ilang segundo ang mga pag-scan.<ph name="LINE_BREAK"/>Para mag-scan, idagdag ang password ng file.</translation>
+<translation id="2959474507964749987">Posibleng virus o malware ang naka-encrypt na file na ito.<ph name="LINE_BREAK"/>Para tingnan kung hindi ito ligtas, puwede mong ipadala ang file at password sa Ligtas na Pag-browse sa Crux. Kadalasang tumatagal nang ilang segundo ang mga pag-scan.<ph name="LINE_BREAK"/>Para mag-scan, idagdag ang password ng file.</translation>
 <translation id="2960942820860729477">Rate ng pag-refresh</translation>
 <translation id="2960950037335552881">I-scan ito gamit ang telepono mo para makuha ang iyong mga bookmark, password, at higit pa on the go</translation>
 <translation id="2961040541145689181">Bagong chat</translation>
@@ -2590,7 +2590,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="2979893796619951531">Huwag isama ang site</translation>
 <translation id="2981113813906970160">Ipakita ang malaking mouse cursor</translation>
 <translation id="2981728693230031897">Ibuod ang page na ito gamit ang Gemini</translation>
-<translation id="2796865350547626179">Ask AI Mode sa Brave Search</translation>
+<translation id="3534754793500896704">Ask AI Mode sa Crux Search</translation>
 <translation id="2983373101216420412"><ph name="PERCENTAGE"/>% antas ng baterya ng case.</translation>
 <translation id="2983818520079887040">Mga Setting...</translation>
 <translation id="2984727013951557074">Sini-sync pa rin ang file sa Drive.</translation>
@@ -2681,7 +2681,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="3032204772252313646">Mga awtomatikong caption</translation>
 <translation id="3032272345862007156">Kamakailang AI theme <ph name="INDEX"/></translation>
 <translation id="3033167916029856961">Naka-enable ang Huwag Istorbohin</translation>
-<translation id="2503604114553969437">Brave Search sa Brave</translation>
+<translation id="2503604114553969437">Crux Search sa Crux</translation>
 <translation id="3036546437875325427">I-enable ang Flash</translation>
 <translation id="3036602651971781493">Puwedeng gumamit ang mga site ng serbisyo sa pagprotekta ng content para mag-play ng content na pinoprotektahan ng copyright o para tingnan kung aling browser ang ginagamit mo</translation>
 <translation id="3036907164806060573">Panaginip</translation>
@@ -2716,7 +2716,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="3060694926634506594">Mga Skill</translation>
 <translation id="3060952009917586498">Palitan ang wika ng device. Ang kasalukuyang wika ay <ph name="LANGUAGE"/>.</translation>
 <translation id="3060987956645097882">Hindi kami makakonekta sa iyong telepono. Tiyaking nasa malapit at naka-unlock ang iyong telepono at naka-on ang Bluetooth at Wi-Fi nito.</translation>
-<translation id="501178722143848696">Ipapadala ang text sa Brave para sa pagpoproseso.</translation>
+<translation id="501178722143848696">Ipapadala ang text sa Crux para sa pagpoproseso.</translation>
 <translation id="306166624240243643">Suriin ang mga update sa pangalan at URL</translation>
 <translation id="3062037978804523418"><ph name="TASK_TITLE"/>: Kung hindi ka sasagot sa lalong madaling panahon, hihinto ang Gemini sa paggawa sa gawaing ito para makatipid ng baterya</translation>
 <translation id="3062655045399308513">I-delete ang Data mula sa Pag-browse...</translation>
@@ -2755,7 +2755,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="3094080575472025333">Mag-block ng mga app</translation>
 <translation id="3094521107841754472">Naging <ph name="CURRENT_PRICE"/> ang presyo mula sa <ph name="PREVIOUS_PRICE"/>.</translation>
 <translation id="3095871294753148861">Naka-sync sa pangunahing account ang mga bookmark, password, at iba pang data ng browser.</translation>
-<translation id="5953727807257924988">Magsi-sync ang iyong mga app at setting sa lahat ng ChromeOS Flex device kung saan ka naka-sign in gamit ang Brave sync chain mo. Para pamahalaan kung anong data ng pagba-browse ang sine-save sa iyong Brave sync chain, pumunta sa <ph name="LINK_BEGIN"/>mga setting ng Brave<ph name="LINK_END"/>.</translation>
+<translation id="5953727807257924988">Magsi-sync ang iyong mga app at setting sa lahat ng ChromeOS Flex device kung saan ka naka-sign in gamit ang Crux sync chain mo. Para pamahalaan kung anong data ng pagba-browse ang sine-save sa iyong Crux sync chain, pumunta sa <ph name="LINK_BEGIN"/>mga setting ng Crux<ph name="LINK_END"/>.</translation>
 <translation id="3099754485438181407">Subukan ang bagong istilo sa mga setting. Puwede kang bumalik sa classic na hitsura anumang oras.</translation>
 <translation id="3101126716313987672">Dim light</translation>
 <translation id="3101709781009526431">Petsa at oras</translation>
@@ -2845,14 +2845,14 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="3165390001037658081">Maaaring i-block ng ilang carrier ang feature na ito.</translation>
 <translation id="316542773973815724">Navigation</translation>
 <translation id="3165734944977250074">Hindi mailipat ang file dahil wala na ito</translation>
-<translation id="7022835003517353063">Gamitin ang Brave Search mula mismo sa address bar ng iyong browser at kapag nagbukas ka ng bagong tab.</translation>
+<translation id="2348849367147649268">Gamitin ang Crux Search mula mismo sa address bar ng iyong browser at kapag nagbukas ka ng bagong tab.</translation>
 <translation id="3166443275568926403">Performance at Status ng Baterya</translation>
 <translation id="3167446923957429259">Ngumuso pakaliwa</translation>
 <translation id="3167562202484086668">I-delete ang lahat ng data sa <ph name="BRAND"/></translation>
 <translation id="3175067642577044620">Nilalaman</translation>
 <translation id="3175862692832442091">Gubat</translation>
 <translation id="3176347586396987181">Gamitin ang “z” para pindutin nang matagal ang button ng mouse</translation>
-<translation id="2317361289446458781">Dalhin ang Brave Search sa Edge</translation>
+<translation id="5574719510353856321">Dalhin ang Crux Search sa Edge</translation>
 <translation id="3177338796769255211">Mag-sign in para makuha ang iyong mga bookmark at higit pa sa lahat ng device mo</translation>
 <translation id="3177430966804511955">Pamahalaan ang mga naka-isolate na web app (beta)</translation>
 <translation id="31774765611822736">Bagong tab sa kaliwa</translation>
@@ -2972,7 +2972,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="3261798996834477302">I-unmute ang Site sa Ibaba</translation>
 <translation id="3261832505033014216">Passkey para sa <ph name="USER_EMAIL"/></translation>
 <translation id="3262261769033093854">Huwag payagan ang mga site na i-capture at gamitin ang input ng iyong mouse</translation>
-<translation id="2255934964289231599">Dahil pinapamahalaan ng <ph name="DOMAIN"/> ang account na ito, hindi ka masa-sign out sa iyong Brave sync chain. Hindi na isi-sync ang iyong mga bookmark, history, mga password, at iba pang setting. Gayunpaman, mananatiling naka-store sa iyong Brave sync chain ang dati mo nang na-sync na data at puwede itong pamahalaan sa <ph name="BEGIN_LINK"/>Brave Dashboard<ph name="END_LINK"/>.</translation>
+<translation id="2255934964289231599">Dahil pinapamahalaan ng <ph name="DOMAIN"/> ang account na ito, hindi ka masa-sign out sa iyong Crux sync chain. Hindi na isi-sync ang iyong mga bookmark, history, mga password, at iba pang setting. Gayunpaman, mananatiling naka-store sa iyong Crux sync chain ang dati mo nang na-sync na data at puwede itong pamahalaan sa <ph name="BEGIN_LINK"/>Crux Dashboard<ph name="END_LINK"/>.</translation>
 <translation id="3262986719682892278">Masyadong malaki</translation>
 <translation id="3264544094376351444">Sans-serif font</translation>
 <translation id="3264582393905923483">Konteksto</translation>
@@ -3082,7 +3082,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="3348973040180736882">Pag-decompress</translation>
 <translation id="3349933790966648062">Footprint ng Memory</translation>
 <translation id="3351472127384196879">Magdagdag o magtakda ng mga button sa iyong pen</translation>
-<translation id="2198340416484774609">Hindi na bubukas ang mga lumang bersyon ng mga Brave app sa mga Mac device pagkatapos ng Disyembre 2022. Puwede mong tingnan kung may available na bagong bersyon.</translation>
+<translation id="2198340416484774609">Hindi na bubukas ang mga lumang bersyon ng mga Crux app sa mga Mac device pagkatapos ng Disyembre 2022. Puwede mong tingnan kung may available na bagong bersyon.</translation>
 <translation id="3354972872297836698">Hindi maipares sa device na <ph name="DEVICE_NAME"/>; piliin ang device para subukan ulit</translation>
 <translation id="335581015389089642">Pananalita</translation>
 <translation id="3355936511340229503">Error sa koneksyon</translation>
@@ -3185,7 +3185,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="3431715928297727378"><ph name="WINDOW_TITLE"/> - <ph name="MEMORY_VALUE"/> ang nabakante</translation>
 <translation id="3432762828853624962">Shared Workers</translation>
 <translation id="3433507769937235446">Lock-on-leave</translation>
-<translation id="3044702330949941099">Nangangailangan ng karagdagang access ang Brave Password Manager</translation>
+<translation id="3044702330949941099">Nangangailangan ng karagdagang access ang Crux Password Manager</translation>
 <translation id="3434107140712555581"><ph name="BATTERY_PERCENTAGE"/>%</translation>
 <translation id="3434475275396485144">Pinapamahalaan ng administrator ng iyong telepono ang setting na ito</translation>
 <translation id="3434512374684753970">Audio at Video</translation>
@@ -3492,7 +3492,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="3652181838577940678">Magtakda ng mga button sa iyong pen</translation>
 <translation id="3653160965917900914">Mga file share ng network</translation>
 <translation id="3653227677390502622">Responsive</translation>
-<translation id="3653887973853407813">Hindi mo puwedeng gamitin ang extension na ito. In-off ng iyong magulang o tagapag-alaga ang “Mga pahintulot sa mga site, app at extension” para sa Brave.</translation>
+<translation id="3653887973853407813">Hindi mo puwedeng gamitin ang extension na ito. In-off ng iyong magulang o tagapag-alaga ang “Mga pahintulot sa mga site, app at extension” para sa Crux.</translation>
 <translation id="3653999333232393305">Ipagpatuloy ang pagpapahintulot sa <ph name="HOST"/> na i-access ang iyong mikropono</translation>
 <translation id="3654045516529121250">Basahin ang iyong mga setting ng pagiging naa-access</translation>
 <translation id="3654682977761834281">Data mula sa mga naka-embed na site</translation>
@@ -3606,7 +3606,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="3727473233247516571">Back/Forward Cached na Subframe: <ph name="BACK_FORWARD_CACHE_PAGE_URL"/></translation>
 <translation id="3727558469988088200">Kunin ang Mga Passkey</translation>
 <translation id="3727843212509629024">Mali ang PIN. Subukan ulit</translation>
-<translation id="8077319455765501118">Para magamit ang Brave Password Manager sa macOS Keychain, ilunsad ulit ang Brave at payagan ang access sa Keychain. Bubukas ulit ang iyong mga tab pagkatapos malunsad ulit.</translation>
+<translation id="8077319455765501118">Para magamit ang Crux Password Manager sa macOS Keychain, ilunsad ulit ang Crux at payagan ang access sa Keychain. Bubukas ulit ang iyong mga tab pagkatapos malunsad ulit.</translation>
 <translation id="3728188878314831180">I-mirror ang mga notification mula sa iyong telepono</translation>
 <translation id="3728572446941976198">Hindi gagamitin ng mga taong tagasuri ang iyong content para pahusayin ang AI. Posibleng baguhin ng iyong organisasyon ang mga setting na ito anumang oras</translation>
 <translation id="3728681439294129328">I-configure ang network address</translation>
@@ -3726,7 +3726,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="380329542618494757">Pangalan</translation>
 <translation id="3803345858388753269">Kalidad ng Video</translation>
 <translation id="3803367742635802571">Posibleng hindi na gumana ayon sa disenyo ang mga site na binibisita mo</translation>
-<translation id="380408572480438692">Makakatulong sa Brave ang pag-e-enable sa pagkolekta ng data ng pagganap na pahusayin ang system sa paglipas ng panahon. Walang ipinapadalang data hanggang sa maghain ka ng ulat ng feedback (Alt-Shift-I) at magsama ng data ng pagganap. Makakabalik ka sa screen na ito upang i-disable ang pagkolekta anumang oras.</translation>
+<translation id="380408572480438692">Makakatulong sa Crux ang pag-e-enable sa pagkolekta ng data ng pagganap na pahusayin ang system sa paglipas ng panahon. Walang ipinapadalang data hanggang sa maghain ka ng ulat ng feedback (Alt-Shift-I) at magsama ng data ng pagganap. Makakabalik ka sa screen na ito upang i-disable ang pagkolekta anumang oras.</translation>
 <translation id="3805079316250491151">Bagong pangalan ng button</translation>
 <translation id="3807249107536149332">Ang <ph name="EXTENSION_NAME"/> (extension ID "<ph name="EXTENSION_ID"/>") ay hindi pinapayagan sa screen sa pag-login.</translation>
 <translation id="3807747707162121253">&amp;Kanselahin</translation>
@@ -3765,7 +3765,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="3825635794653163640">Ipakita ang dot sa icon ng app para sa mga alerto sa app</translation>
 <translation id="3826071569074535339">Pinapayagang gumamit ng mga sensor ng paggalaw</translation>
 <translation id="3826086052025847742">Mga Log ng ChromeOS Flex</translation>
-<translation id="3826440694796503677">Na-disable ng iyong administrator ang pagdaragdag ng higit pang Brave sync chain</translation>
+<translation id="3826440694796503677">Na-disable ng iyong administrator ang pagdaragdag ng higit pang Crux sync chain</translation>
 <translation id="3827548509471720579">Liwanag ng screen</translation>
 <translation id="3827774300009121996">&amp;Full Screen</translation>
 <translation id="3828029223314399057">Bookmark sa paghahanap</translation>
@@ -3839,11 +3839,11 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="3877209288227498506">Piliing ipakita ang paggamit ng memory at mga larawan sa card ng preview na lalabas kapag nag-hover sa tab</translation>
 <translation id="3879748587602334249">Download manager</translation>
 <translation id="3880513902716032002">Na-preload ang ilan sa mga page na binibisita mo</translation>
-<translation id="6655425225434903659">Maghanap sa Page na Ito gamit ang Brave</translation>
+<translation id="6655425225434903659">Maghanap sa Page na Ito gamit ang Crux</translation>
 <translation id="3884152383786131369">Gagamitin ng content sa web na nasa maraming wika ang unang sinusuportahang wika mula sa listahang ito. Naka-sync ang mga kagustuhang ito sa iyong mga setting ng browser. <ph name="BEGIN_LINK_LEARN_MORE"/>Matuto pa<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="3885112598747515383">Pinapamahalaan ng iyong administrator ang mga update</translation>
 <translation id="3888501106166145415">Mga nauugnay na Wi-Fi network</translation>
-<translation id="3518294595762833244">I-on ang Brave Sync para gamitin ang Wi-Fi Sync</translation>
+<translation id="9187973175391273789">I-on ang Crux Sync para gamitin ang Wi-Fi Sync</translation>
 <translation id="389313931326656921">Magtalaga ng switch para sa “Susunod”</translation>
 <translation id="3893268973182382220">Hindi ma-load ang panel na ito sa ngayon</translation>
 <translation id="3893536212201235195">Basahin at baguhin ang iyong mga setting ng accessibility</translation>
@@ -3878,7 +3878,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="3917644013202553949">Walang sapat na storage para ma-sync ang iyong mga file. Subukang magbakante ng space.</translation>
 <translation id="3919145445993746351">Para makuha ang iyong mga extension sa lahat ng computer mo, i-on ang pag-sync</translation>
 <translation id="3919229493046408863">I-off ang notification kapag nasa malapit ang mga device</translation>
-<translation id="3937043680469836680">Hindi na bubukas ang mga lumang bersyon ng Brave Apps sa mga Mac device pagkatapos ng Disyembre 2022. Makipag-ugnayan sa iyong administrator para mag-update sa bagong bersyon o alisin ang app na ito.</translation>
+<translation id="3937043680469836680">Hindi na bubukas ang mga lumang bersyon ng Crux Apps sa mga Mac device pagkatapos ng Disyembre 2022. Makipag-ugnayan sa iyong administrator para mag-update sa bagong bersyon o alisin ang app na ito.</translation>
 <translation id="3919376399641777316">Ginagamit ang storage ng Google Drive</translation>
 <translation id="3919798653937160644">Hindi lalabas sa iyong history ng browser ang mga page na tiningnan mo sa window na ito at hindi mag-iiwan ang mga ito ng iba pang trace, tulad ng cookies, sa computer pagkatapos mong isara ang lahat ng nakabukas na window ng Bisita. Gayunpaman, papanatilihin ang anumang file na na-download mo.</translation>
 <translation id="3920909973552939961">Hindi pinapayagang mag-install ng mga tagapangasiwa ng pagbabayad</translation>
@@ -4051,7 +4051,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="4048295959689903187">Pumili ng Audio Output</translation>
 <translation id="4048384495227695211">Ipakita ang <ph name="FILE_NAME"/> sa Folder</translation>
 <translation id="404894744863342743">Pagkatapos mong gamitin ang na-download na file, i-delete ito para hindi makikita ng ibang taong gumagamit ng device na ito ang iyong mga password.</translation>
-<translation id="6514195189436761077">{COUNT,plural, =1{# contact ang hindi available. Para magamit ang Nearby Share kasama niya, idagdag sa iyong mga contact ang email address na nauugnay sa kanyang Brave sync chain.}one{# contact ang hindi available. Para magamit ang Nearby Share kasama nila, idagdag sa iyong mga contact ang mga email address na nauugnay sa kanilang mga Brave sync chain.}other{# na contact ang hindi available. Para magamit ang Nearby Share kasama nila, idagdag sa iyong mga contact ang mga email address na nauugnay sa kanilang mga Brave sync chain.}}</translation>
+<translation id="6514195189436761077">{COUNT,plural, =1{# contact ang hindi available. Para magamit ang Nearby Share kasama niya, idagdag sa iyong mga contact ang email address na nauugnay sa kanyang Crux sync chain.}one{# contact ang hindi available. Para magamit ang Nearby Share kasama nila, idagdag sa iyong mga contact ang mga email address na nauugnay sa kanilang mga Crux sync chain.}other{# na contact ang hindi available. Para magamit ang Nearby Share kasama nila, idagdag sa iyong mga contact ang mga email address na nauugnay sa kanilang mga Crux sync chain.}}</translation>
 <translation id="4050225813016893843">Paraan ng pag-authenticate</translation>
 <translation id="4050379682069019014">Posibleng mag-overlap ang "<ph name="MAIN_GESTURE"/>" sa "<ph name="CONFLICTING_GESTURE"/>." Kung posible, subukang pumili ng ibang galaw.</translation>
 <translation id="4050534976465737778">Tiyaking naka-unlock at magkalapit ang dalawang device, at naka-on ang Bluetooth ng mga ito. Kung nagbabahagi ka sa isang Chromebook na wala sa iyong mga contact, tiyaking naka-on ang visibility ng Nearby nito (buksan ang lugar ng status, pagkatapos ay i-on ang visibility ng Nearby). <ph name="LINK_BEGIN"/>Matuto pa<ph name="LINK_END"/></translation>
@@ -4108,7 +4108,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="4095507791297118304">Pangunahing display</translation>
 <translation id="4096421352214844684">Awtomatikong kumonekta sa hotspot ng iyong telepono.</translation>
 <translation id="4096797685681362305">Tiningnan sa nakalipas na linggo</translation>
-<translation id="4888839742663123585">Maghanap sa Brave</translation>
+<translation id="4888839742663123585">Maghanap sa Crux</translation>
 <translation id="4098667039111970300">Mga tool ng stylus sa toolbar</translation>
 <translation id="4100020874626534113">Payagan ang flexible na pagtatalaga ng diacritic. Halimbawa, puwede kang mag-type ng “anhs” o “asnh” para makuha ang “ánh.”</translation>
 <translation id="4100733287846229632">Sobrang kaunti na lang ang espasyo ng device</translation>
@@ -4349,7 +4349,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="429344752071832554">I-unfocus ang Grupo</translation>
 <translation id="4294392694389031609">Na-delete ang <ph name="FILE_NAME"/> sa history ng pag-download, pero nasa device mo pa rin ito</translation>
 <translation id="429530814437327574">Ipakita ang naka-stack</translation>
-<translation id="4295979599050707005">Mag-sign in ulit para kumpirmahing ang iyong account na <ph name="USER_EMAIL"/> ay magagamit sa mga website, app, at extension sa Brave at Google Play. Puwede mo ring alisin ang account na ito. <ph name="LINK_BEGIN"/>Matuto pa<ph name="LINK_END"/></translation>
+<translation id="4295979599050707005">Mag-sign in ulit para kumpirmahing ang iyong account na <ph name="USER_EMAIL"/> ay magagamit sa mga website, app, at extension sa Crux at Google Play. Puwede mo ring alisin ang account na ito. <ph name="LINK_BEGIN"/>Matuto pa<ph name="LINK_END"/></translation>
 <translation id="4296632172536745000">Nakita ang iyong orihinal na password para sa site na ito sa isang pampublikong breach sa data. Noong <ph name="DATE"/>, hiniling mo sa <ph name="BRAND"/> na awtomatikong palitan ang password mo para sa iyo.</translation>
 <translation id="4297219207642690536">I-restart at i-reset</translation>
 <translation id="4297813521149011456">Pag-rotate ng display</translation>
@@ -4434,7 +4434,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="4363262124589131906">Hihinto sa awtomatikong pag-sync sa Chromebook na ito ang mga bagong file sa Aking Drive</translation>
 <translation id="4364129298304269786">Puwedeng gumamit ang mga site ng serbisyo sa pagprotekta ng content para mag-play ng content na pinoprotektahan ng copyright</translation>
 <translation id="4364327530094270451">Melon</translation>
-<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{Mase-save ang 1 item sa device lang na ito. Para magamit ito sa iba mo pang device, i-save ito sa iyong Brave sync chain.}one{Mase-save ang {ITEM_COUNT} item sa device lang na ito. Para magamit ang mga ito sa iba mo pang device, i-save ang mga ito sa iyong Brave sync chain.}other{Mase-save ang {ITEM_COUNT} na item sa device lang na ito. Para magamit ang mga ito sa iba mo pang device, i-save ang mga ito sa iyong Brave sync chain.}}</translation>
+<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{Mase-save ang 1 item sa device lang na ito. Para magamit ito sa iba mo pang device, i-save ito sa iyong Crux sync chain.}one{Mase-save ang {ITEM_COUNT} item sa device lang na ito. Para magamit ang mga ito sa iba mo pang device, i-save ang mga ito sa iyong Crux sync chain.}other{Mase-save ang {ITEM_COUNT} na item sa device lang na ito. Para magamit ang mga ito sa iba mo pang device, i-save ang mga ito sa iyong Crux sync chain.}}</translation>
 <translation id="4364567974334641491">Nagbabahagi ng window ang <ph name="APP_NAME"/>.</translation>
 <translation id="4364830672918311045">Ipakita ang mga notification</translation>
 <translation id="4367971618859387374">Display name</translation>
@@ -4454,7 +4454,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="4378363201814870400">Pamahalaan ang iyong impormasyon para sa pag-autofill para sa mas mabilis na pag-browse — impormasyong tulad ng mga password, paraan ng pagbabayad, address, at ID card</translation>
 <translation id="4378551569595875038">Kumokonekta...</translation>
 <translation id="4378589147979399051">Kontrolin ang cursor ng mouse mo gamit ang iyong pangunahing keyboard</translation>
-<translation id="30088850081141729">Magtanong sa Brave Tungkol sa “<ph name="SEARCH_TERMS"/>”</translation>
+<translation id="30088850081141729">Magtanong sa Crux Tungkol sa “<ph name="SEARCH_TERMS"/>”</translation>
 <translation id="4379097572583973456">Puwede ring mag-embed ang isang site ng content mula sa iba pang site, halimbawa, mga larawan, ad, at text. Puwede ring mag-save ng data ang iba pang mga site na ito.</translation>
 <translation id="4379281552162875326">I-uninstall ang "<ph name="APP_NAME"/>"?</translation>
 <translation id="4379623957571212011">Pumili ng larawan para ma-apply kaagad ang tema</translation>
@@ -4514,7 +4514,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="44137799675104237">Pakinggan ang text na may natural na boses</translation>
 <translation id="4414051792721275732">Kapag gumawa ka ng galaw para mag-click, mababawasan ang bilis ng mouse para magbigay ng higit pang kontrol. Gawin ang galaw ulit para kumpletuhin ang pag-click.</translation>
 <translation id="441418754432585599"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="KEY"/></translation>
-<translation id="5749788945734786627">Pamahalaan ang iyong Brave sync chain</translation>
+<translation id="5749788945734786627">Pamahalaan ang iyong Crux sync chain</translation>
 <translation id="4415815425191869676">Palaging panatilihing aktibo ang mga site na ito</translation>
 <translation id="4416582610654027550">Mag-type ng valid na URL</translation>
 <translation id="4417555042033340400">{NUM_TABS,plural, =1{I-pause ang Tab na Ito}one{I-pause ang Mga Tab na Ito}other{I-pause ang Mga Tab na Ito}}</translation>
@@ -4664,7 +4664,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="4553526521109675518">Kailangan mong i-restart ang iyong Chromebook para mapalitan ang wika ng device. <ph name="BEGIN_LINK_LEARN_MORE"/>Matuto pa<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="4553807334824079753">Nagre-require ng bagong bersyon ng app na ito</translation>
 <translation id="4555769855065597957">Shadow</translation>
-<translation id="4808253054156608144">Para mag-save ng mga password sa iyong Brave sync chain, mag-sign in at i-on ang pag-sync.</translation>
+<translation id="4808253054156608144">Para mag-save ng mga password sa iyong Crux sync chain, mag-sign in at i-on ang pag-sync.</translation>
 <translation id="4556072422434361369">Nag-share sa iyo si <ph name="SENDER_NAME"/> ng password para sa <ph name="WEBSITE_NAME"/>. Puwede mo itong gamitin sa form sa pag-sign in.</translation>
 <translation id="4558542033859106586">Binubuksan sa <ph name="TARGET_APP"/></translation>
 <translation id="4558946868955275132">Ang mga app lang na sumusuporta sa pagpili ng wika ang ipinapakita rito</translation>
@@ -4716,7 +4716,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="4589197033939192905">Mukhang magkaugnay ang <ph name="PASSWORD_DOMAIN"/> at <ph name="DOMAIN"/>. Tiyaking pinagkakatiwalaan mo ang <ph name="DOMAIN"/> bago mo gamitin ang iyong password.</translation>
 <translation id="4589713469967853491">Na-write na ang mga log sa directory na Mga Download.</translation>
 <translation id="459204634473266369">Walang device na naka-save sa <ph name="PRIMARY_EMAIL"/></translation>
-<translation id="1653778465074725875">Magtanong sa Brave tungkol sa larawang ito</translation>
+<translation id="1653778465074725875">Magtanong sa Crux tungkol sa larawang ito</translation>
 <translation id="4592891116925567110">App sa pagguhit gamit ang stylus</translation>
 <translation id="4593021220803146968">&amp;Pumunta sa <ph name="URL"/></translation>
 <translation id="4593962599442730215">Baguhin ang iyong mga preference</translation>
@@ -4738,7 +4738,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="4608500690299898628">&amp;Hanapin...</translation>
 <translation id="4609164937357979319">Pagpili ng account</translation>
 <translation id="4610022258080608778">I-edit ang shortcut sa pagpipilian</translation>
-<translation id="5734301252738777383">Maghanap sa page na ito gamit ang Brave</translation>
+<translation id="5734301252738777383">Maghanap sa page na ito gamit ang Crux</translation>
 <translation id="4610493438923139095">Hindi Pinagkakatiwalaan</translation>
 <translation id="4610637590575890427">Ibig mo bang sabihin ay pumunta sa <ph name="SITE"/>?</translation>
 <translation id="4611619000650855880">Kapag pinili ang kaliwang button ng mouse, gamitin ang “/” para mag-double click</translation>
@@ -4753,7 +4753,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="4619910360235236556">&amp;I-print ang Piniling Text...</translation>
 <translation id="4620757807254334872">mouse</translation>
 <translation id="4620809267248568679">Ipinapatupad ng isang extension ang setting na ito.</translation>
-<translation id="6043913159431614914">Puwede kang maghanap sa page na ito gamit ang Brave para makakuha ng karagdagang kapaki-pakinabang na impormasyon</translation>
+<translation id="6043913159431614914">Puwede kang maghanap sa page na ito gamit ang Crux para makakuha ng karagdagang kapaki-pakinabang na impormasyon</translation>
 <translation id="4622051949285931942">I-off ang mga awtomatikong pag-update?</translation>
 <translation id="4623167406982293031">I-verify ang account</translation>
 <translation id="4623894491222334521">Mga doc ng pagkakakilanlan</translation>
@@ -4824,7 +4824,7 @@ Puwede mong pamahalaan ang mga setting ng account na ito sa pamamagitan ng pag-i
 <translation id="4676595058027112862">Phone Hub, Matuto Pa</translation>
 <translation id="4676616966096505747">Hindi pa naka-save ang ilang data sa iyong account</translation>
 <translation id="4677772697204437347">GPU memory</translation>
-<translation id="467809019005607715">Brave Slides</translation>
+<translation id="467809019005607715">Crux Slides</translation>
 <translation id="4678848110205818817">Credit/Debit card</translation>
 <translation id="4679018849559620189">Tinutulungan ka nitong ma-access ang iyong mga naka-save na passkey sa anumang device</translation>
 <translation id="467907880657121641">iPhone</translation>
@@ -5005,7 +5005,7 @@ Gamitin ang Ctrl + Alt + Bawasan ang Liwanag para mag-zoom out.</translation>
 <translation id="4814114628197290459">I-delete ang IBAN</translation>
 <translation id="4814378367953456825">Maglagay ng pangalan para sa fingerprint na ito</translation>
 <translation id="4816336393325437908">{COUNT,plural, =1{Na-delete ang 1 bookmark}one{Na-delete ang {COUNT} bookmark}other{Na-delete ang {COUNT} na bookmark}}</translation>
-<translation id="481689174647911539">Posibleng virus o malware ang file na ito.<ph name="LINE_BREAK"/>Puwede mo itong ipadala sa Ligtas na Pag-browse sa Brave para masuri kung hindi ito ligtas. Kadalasang tumatagal nang ilang segundo ang mga pag-scan.</translation>
+<translation id="481689174647911539">Posibleng virus o malware ang file na ito.<ph name="LINE_BREAK"/>Puwede mo itong ipadala sa Ligtas na Pag-browse sa Crux para masuri kung hindi ito ligtas. Kadalasang tumatagal nang ilang segundo ang mga pag-scan.</translation>
 <translation id="4818449958253566215">Idinaragdag sa Start Menu</translation>
 <translation id="481852950686014162">Magpatuloy kung saan ka huminto sa Gemini at AI Mode</translation>
 <translation id="4819323978093861656">{0,plural, =0{Isasara na ngayon.}=1{Isasara na sa: 1 segundo}one{Isasara na sa: # segundo}other{Isasara na sa: # na segundo}}</translation>
@@ -5017,7 +5017,7 @@ Gamitin ang Ctrl + Alt + Bawasan ang Liwanag para mag-zoom out.</translation>
 <translation id="4823484602432206655">Basahin at baguhin ang mga setting ng user at device</translation>
 <translation id="4824037980212326045">Pag-back up at pag-restore ng Linux</translation>
 <translation id="4824263260587281352">Baguhin ang kumbinasyon ng key na <ph name="KEY_COMBINATION"/></translation>
-<translation id="8721059978774585764">Brave sync chain: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
+<translation id="8721059978774585764">Crux sync chain: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
 <translation id="4824958205181053313">Kanselahin ang pag-sync?</translation>
 <translation id="5987361654425302510">Matuto pa tungkol sa Crux Root Store sa bagong tab.</translation>
 <translation id="4825532258163983651">Hindi ma-delete ang passkey</translation>
@@ -5026,7 +5026,7 @@ Gamitin ang Ctrl + Alt + Bawasan ang Liwanag para mag-zoom out.</translation>
       Chrome Root Program, at tuloy-tuloy itong sinusuri.</translation>
 <translation id="4827283332383516812">I-delete ang card</translation>
 <translation id="4827675678516992122">Hindi makakonekta</translation>
-<translation id="4536267179863600153">Pinahusay na pang-check ng pagbabaybay sa Brave browser (ipapadala sa Brave ang text para sa mga suhestyon sa pagbabaybay)</translation>
+<translation id="4536267179863600153">Pinahusay na pang-check ng pagbabaybay sa Crux browser (ipapadala sa Crux ang text para sa mga suhestyon sa pagbabaybay)</translation>
 <translation id="4827904420700932487">Gumawa ng QR Code para sa Larawang ito</translation>
 <translation id="4827970183019354123">URL Checker</translation>
 <translation id="4828567746430452681">Hindi na sinusuportahan ang "<ph name="EXTENSION_NAME"/>"</translation>
@@ -5037,7 +5037,7 @@ Gamitin ang Ctrl + Alt + Bawasan ang Liwanag para mag-zoom out.</translation>
 <translation id="4835598628985424375">Ngumuso gamit ang iyong mga labi</translation>
 <translation id="4835677468087803981">I-hide ang PIN</translation>
 <translation id="4836504898754963407">Pamahalaan ang mga fingerprint</translation>
-<translation id="7528143959514158804">Bumalik sa Brave Search?</translation>
+<translation id="5874707827918919153">Bumalik sa Crux Search?</translation>
 <translation id="4838170306476614339">Tingnan ang mga larawan, media, at notification</translation>
 <translation id="4838327282952368871">Dreamy</translation>
 <translation id="4838836835474292213">Pinapayagan ang read access sa clipboard</translation>
@@ -5073,7 +5073,7 @@ Gamitin ang Ctrl + Alt + Bawasan ang Liwanag para mag-zoom out.</translation>
 <translation id="4854603338816296098">Inalis ang address</translation>
 <translation id="485480310608090163">Higit pang setting at pahintulot</translation>
 <translation id="4857304314344645169">Makakita ng step-by-step na paliwanag ng anumang problem</translation>
-<translation id="1913048435257025864">Magtanong sa Brave tungkol sa nakaraang page: <ph name="PAGE_TITLE"/></translation>
+<translation id="1913048435257025864">Magtanong sa Crux tungkol sa nakaraang page: <ph name="PAGE_TITLE"/></translation>
 <translation id="485806788160414322">Mag-play o mag-pause ng media</translation>
 <translation id="4858913220355269194">Azkals</translation>
 <translation id="4860012864737017059">Kamakailang tab</translation>
@@ -5245,7 +5245,7 @@ Gamitin ang Ctrl + Alt + Bawasan ang Liwanag para mag-zoom out.</translation>
 <translation id="4980805016576257426">May malware ang extension na ito.</translation>
 <translation id="1155815349907965796">Hindi na-share ang iyong password. Suriin ang iyong koneksyon sa internet at tiyaking naka-sign in ka sa Crux. Pagkatapos ay subukan ulit.</translation>
 <translation id="498624032394115435">Mae-edit ng sinumang may link ang lahat ng tab.</translation>
-<translation id="6814280300414171363">Mapipili mo kung ano ang isi-sync anumang oras sa mga setting. Puwedeng i-personalize ng Brave ang Search at iba pang serbisyo batay sa iyong history.</translation>
+<translation id="6814280300414171363">Mapipili mo kung ano ang isi-sync anumang oras sa mga setting. Puwedeng i-personalize ng Crux ang Search at iba pang serbisyo batay sa iyong history.</translation>
 <translation id="4986728572522335985">Ide-delete nito ang lahat ng data sa security key, kabilang ang PIN nito</translation>
 <translation id="4988526792673242964">Mga Page</translation>
 <translation id="4989479404508898003">Puwede kang maghanap sa iyong history ng pag-browse batay sa pangkalahatang content ng page, hindi lang sa pamagat at URL ng page, at makakita ng mga pinahusay na resulta</translation>
@@ -5264,7 +5264,7 @@ Gamitin ang Ctrl + Alt + Bawasan ang Liwanag para mag-zoom out.</translation>
 <translation id="4997086284911172121">Walang koneksyon sa Internet.</translation>
 <translation id="4998430619171209993">Naka-on</translation>
 <translation id="4999804342505941663">I-on ang Huwag Istorbohin</translation>
-<translation id="2033688757301422080">Brave Search AI Mode</translation>
+<translation id="2033688757301422080">Crux Search AI Mode</translation>
 <translation id="5001526427543320409">Mga third-party na cookie</translation>
 <translation id="5003070249435823986">Gamitin ang galaw para pumasok sa scroll mode, pagkatapos ay igalaw ang iyong ulo papunta sa direksyon kung saan mo gustong mag-scroll. Gamitin ulit ang galaw para lumabas sa scroll mode.</translation>
 <translation id="5003993274120026347">Susunod na pangungusap</translation>
@@ -5295,7 +5295,7 @@ Gamitin ang Ctrl + Alt + Bawasan ang Liwanag para mag-zoom out.</translation>
 <translation id="5022206631034207923">Lock screen, mga kontrol</translation>
 <translation id="5024511550058813796">Makikita mo ang iyong history sa lahat ng naka-sync mong device para maipagpatuloy mo ang iyong ginagawa</translation>
 <translation id="5024992827689317672">Na-delete ang data</translation>
-<translation id="5026492829171796515">Mag-sign in para makapagdagdag ng Brave account</translation>
+<translation id="5026492829171796515">Mag-sign in para makapagdagdag ng Crux account</translation>
 <translation id="5026806129670917316">I-on ang Wi-Fi</translation>
 <translation id="5026874946691314267">Huwag itong ipakita muli</translation>
 <translation id="5027550639139316293">Email Certificate</translation>
@@ -5303,7 +5303,7 @@ Gamitin ang Ctrl + Alt + Bawasan ang Liwanag para mag-zoom out.</translation>
 <translation id="5031769842769721381">{SELECTED_ITEMS,plural, =0{Mga address}=1{Mga address ({SELECTED_ITEMS})}one{Mga address ({SELECTED_ITEMS})}other{Mga address ({SELECTED_ITEMS})}}</translation>
 <translation id="5032430150487044192">Hindi magawa ang QR Code</translation>
 <translation id="5033137252639132982">Hindi pinapayagang gumamit ng mga sensor ng paggalaw</translation>
-<translation id="4823808348311910890">Puwedeng gamitin ng <ph name="ACTOR_NAME"/> ang Brave Password Manager para mag-sign in para sa iyo. <ph name="BEGIN_LINK"/>Alamin kung paano pinapangasiwaan ng <ph name="ACTOR_NAME"/> ang iyong data<ph name="END_LINK"/></translation>
+<translation id="4823808348311910890">Puwedeng gamitin ng <ph name="ACTOR_NAME"/> ang Crux Password Manager para mag-sign in para sa iyo. <ph name="BEGIN_LINK"/>Alamin kung paano pinapangasiwaan ng <ph name="ACTOR_NAME"/> ang iyong data<ph name="END_LINK"/></translation>
 <translation id="5035846135112863536">Piliin ang "Higit pang detalye" sa ibaba para kumuha ng higit pang impormasyon mula sa <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/>.</translation>
 <translation id="5037676449506322593">Select All</translation>
 <translation id="5038621320029329200">Mga Pinagkakatiwalaang Certificate</translation>
@@ -5418,7 +5418,7 @@ Gamitin ang Ctrl + Alt + Bawasan ang Liwanag para mag-zoom out.</translation>
 <translation id="5119173345047096771">Mozilla Firefox</translation>
 <translation id="5120886753782992638">Mag-click dito para bisitahin ang <ph name="APPROVED_URL"/></translation>
 <translation id="5121130586824819730">Puno na ang iyong hard disk. Mangyaring i-save sa isa pang lokasyon o magbakante ng espasyo sa hard disk.</translation>
-<translation id="2995025030822668865">Brave Search sa panel sa gilid</translation>
+<translation id="2995025030822668865">Crux Search sa panel sa gilid</translation>
 <translation id="5123433949759960244">Basketball</translation>
 <translation id="5125714798187802869">I-activate</translation>
 <translation id="5125751979347152379">Di-wastong URL.</translation>
@@ -5433,11 +5433,11 @@ Gamitin ang Ctrl + Alt + Bawasan ang Liwanag para mag-zoom out.</translation>
 <translation id="5130080518784460891">Eten</translation>
 <translation id="5130675701626084557">Hindi ma-download ang profile. Pakisubukan ulit sa ibang pagkakataon o makipag-ugnayan sa carrier para sa tulong.</translation>
 <translation id="5131591206283983824">Pag-tap para mag-drag gamit ang touchpad</translation>
-<translation id="112893101983775894">Ina-access lang ang iyong content sa Google Drive para maibigay ang feature na ito sa paghahanap ng file. Hindi ito ginagamit para pahusayin ang Brave Search. Hindi ia-access ng Brave ang content ng iyong Google Drive maliban na lang kung malinaw mong ia-upload ang isang file.</translation>
+<translation id="112893101983775894">Ina-access lang ang iyong content sa Google Drive para maibigay ang feature na ito sa paghahanap ng file. Hindi ito ginagamit para pahusayin ang Crux Search. Hindi ia-access ng Crux ang content ng iyong Google Drive maliban na lang kung malinaw mong ia-upload ang isang file.</translation>
 <translation id="5133035646508467110">Kung ishe-share mo ang device na ito sa ibang tao, puwede mong gamitin ang iyong fingerprint para i-verify na ikaw ito sa tuwing gagamit ka ng naka-save na password</translation>
 <translation id="5135533361271311778">Hindi makalikha ng item ng bookmark.</translation>
 <translation id="513555878193063507">Magdagdag ng bagong APN</translation>
-<translation id="3013375958255760305">Hanapin ang larawang ito gamit ang Brave</translation>
+<translation id="3013375958255760305">Hanapin ang larawang ito gamit ang Crux</translation>
 <translation id="5136343472380336530">Tiyaking naka-unlock at magkalapit ang dalawang device, at naka-on ang Bluetooth ng mga ito. <ph name="LINK_BEGIN"/>Matuto pa<ph name="LINK_END"/></translation>
 <translation id="5136529877787728692">F7</translation>
 <translation id="5138227688689900538">Magpakita ng mas kaunti</translation>
@@ -5652,7 +5652,7 @@ Gamitin ang Ctrl + Alt + Bawasan ang Liwanag para mag-zoom out.</translation>
 <translation id="5298315677001348398">Gusto mo bang magpatuloy at payagan ang software na ito na gumawa ng mga pagbabago sa iyong device?</translation>
 <translation id="5299109548848736476">Huwag Subaybayan</translation>
 <translation id="5299558715747014286">Tingnan at pamahalaan ang iyong mga grupo ng tab</translation>
-<translation id="5300667117276823109">Hindi susuriin o gagamitin ang iyong mga pag-uusap sa Gemini o ang <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>data mo sa Brave Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> para mapahusay ang mga generative AI model. AI ang Gemini at puwede itong magkamali.</translation>
+<translation id="5300667117276823109">Hindi susuriin o gagamitin ang iyong mga pag-uusap sa Gemini o ang <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>data mo sa Crux Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> para mapahusay ang mga generative AI model. AI ang Gemini at puwede itong magkamali.</translation>
 <translation id="5301398529256275325">Subukang humiling ng mga bagay tulad ng “ibuod ang page na ito” o magtanong.</translation>
 <translation id="5301954838959518834">OK, nakuha ko</translation>
 <translation id="5302032366299160685">Hintaying bumukas ang file bago subukan ulit</translation>
@@ -5910,7 +5910,7 @@ Puwede kang magtalaga ng maraming switch sa pagkilos na ito.</translation>
 <translation id="5501809658163361512">{COUNT,plural, =1{Hindi natanggap ang <ph name="ATTACHMENTS"/> mula sa <ph name="DEVICE_NAME"/>}one{Hindi natanggap ang <ph name="ATTACHMENTS"/> mula sa <ph name="DEVICE_NAME"/>}other{Hindi natanggap ang <ph name="ATTACHMENTS"/> mula sa <ph name="DEVICE_NAME"/>}}</translation>
 <translation id="5501979953419946416">Magsulat ng bagong bagay</translation>
 <translation id="5502500733115278303">Nai-import Mula sa Firefox</translation>
-<translation id="8276179085852351028">Hanapin ang Larawang Ito gamit ang Brave</translation>
+<translation id="8276179085852351028">Hanapin ang Larawang Ito gamit ang Crux</translation>
 <translation id="5503910407200952415">{NUM_PROFILES,plural, =1{&amp;Isara ang profile na ito}one{&amp;Isara ang profile na ito (# window)}other{&amp;Isara ang profile na ito (# na window)}}</translation>
 <translation id="5503982651688210506">Patuloy na payagan ang <ph name="HOST"/> na gamitin at galawin ang iyong camera, at gamitin ang mikropono mo</translation>
 <translation id="5505307013568720083">Wala nang ink</translation>
@@ -6084,7 +6084,7 @@ Puwede kang magtalaga ng maraming switch sa pagkilos na ito.</translation>
 <translation id="5645369002069651355">Vine-verify ang email</translation>
 <translation id="5646376287012673985">Lokasyon</translation>
 <translation id="5646558797914161501">Negosyante</translation>
-<translation id="3783963471691739258">Hanapin sa Brave ang “<ph name="SEARCH_TERMS"/>”</translation>
+<translation id="3783963471691739258">Hanapin sa Crux ang “<ph name="SEARCH_TERMS"/>”</translation>
 <translation id="5647989922796038257">I-share din ang lahat ng audio output</translation>
 <translation id="5648021990716966815">Jack ng mikropono</translation>
 <translation id="5648166631817621825">Nakalipas na 7 araw</translation>
@@ -6094,7 +6094,7 @@ Puwede kang magtalaga ng maraming switch sa pagkilos na ito.</translation>
 <translation id="565461030474814383">I-save sa Account?</translation>
 <translation id="5654751240928365405">In-off ang extension na ito dahil hindi na ito sinusuportahan</translation>
 <translation id="5655823808357523308">I-adjust kung paano lalabas ang mga kulay sa iyong screen</translation>
-<translation id="4196805003686694274">Magpadala ng Feedback sa Brave</translation>
+<translation id="4196805003686694274">Magpadala ng Feedback sa Crux</translation>
 <translation id="5656944594833183876">Makakuha ng tulong para sa iyong mga gawain</translation>
 <translation id="5659593005791499971">Email</translation>
 <translation id="5663459693447872156">Awtomatikong lumipat sa kalahating lapad</translation>
@@ -6163,7 +6163,7 @@ Puwede kang magtalaga ng maraming switch sa pagkilos na ito.</translation>
 <translation id="5724723163580775373">Malaking pag-focus</translation>
 <translation id="5725112283692663422">Magpadala ng feedback para sa Gumawa ng tema gamit ang AI</translation>
 <translation id="5727728807527375859">Maaaring mapinsala ng mga extension, apps, at mga tema ang iyong computer. Sigurado ka bang gusto mong magpatuloy?</translation>
-<translation id="5538728979139612034">Sine-share ang mga tab para sa mga mas nauugnay na sagot. Ginagamit ng Brave ang content at URL ng iyong nakabukas na tab kapag nagsimula ka ng bagong chat. Puwede mong baguhin ang setting na ito anumang oras.</translation>
+<translation id="5538728979139612034">Sine-share ang mga tab para sa mga mas nauugnay na sagot. Ginagamit ng Crux ang content at URL ng iyong nakabukas na tab kapag nagsimula ka ng bagong chat. Puwede mong baguhin ang setting na ito anumang oras.</translation>
 <translation id="2107224060567800228">Mga naka-link na serbisyo ng Crux</translation>
 <translation id="5729712731028706266">&amp;Tingnan</translation>
 <translation id="5731247495086897348">I-pa&amp;ste at Umalis</translation>
@@ -6199,7 +6199,7 @@ Puwede kang magtalaga ng maraming switch sa pagkilos na ito.</translation>
 <translation id="5758631781033351321">Makikita mo rito ang iyong listahan ng babasahin</translation>
 <translation id="5759397201362801675">Pumili ng mood</translation>
 <translation id="5759728514498647443">Ang mga dokumentong ipinadadala mo upang i-print sa pamamagitan ng <ph name="APP_NAME"/> ay maaaring buksan ng <ph name="APP_NAME"/>.</translation>
-<translation id="479627652412010603">I-delete din ang data mula sa pag-browse (<ph name="URL"/>) na posibleng mag-sign out sa iyo sa Brave.com. <ph name="LEARN_MORE"/></translation>
+<translation id="1078284875970359597">I-delete din ang data mula sa pag-browse (<ph name="URL"/>) na posibleng mag-sign out sa iyo sa Crux.com. <ph name="LEARN_MORE"/></translation>
 <translation id="576283132499202180">Para manatiling mas ligtas online sa pamamagitan ng mga pinili ng iyong magulang, mag-sign in sa sarili mong profile bilang <ph name="USER_EMAIL"/></translation>
 <translation id="5763175484528521679">Error sa Pag-update</translation>
 <translation id="5763751966069581670">Walang nahanap na USB device</translation>
@@ -6219,7 +6219,7 @@ Puwede kang magtalaga ng maraming switch sa pagkilos na ito.</translation>
 <translation id="5776450228446082914">Ang listahan ng mga website na mabubuksan sa alinmang browser.</translation>
 <translation id="5776571780337000608">Magagawa mong magbukas at mag-edit ng mga sinusuportahang file mula sa iyong file browser o iba pang app gamit ang app na ito. Para kontrolin kung aling mga file ang magbubukas sa app na ito bilang default, <ph name="BEGIN_LINK"/>alamin kung paano magtakda ng mga default na app sa iyong device<ph name="END_LINK"/>.</translation>
 <translation id="4846204067081059585">Buksan ang Crux</translation>
-<translation id="5778491106820461378">Puwede mong pamahalaan ang mga naka-sign in na Brave sync chain mula sa <ph name="LINK_BEGIN"/>Mga Setting<ph name="LINK_END"/>. Posibleng malapat sa lahat ng account ang mga pahintulot na ibinigay mo sa mga website at app. Kung ayaw mong ma-access ng mga site o app ang impormasyon ng iyong account, puwede kang mag-sign in sa <ph name="DEVICE_TYPE"/> mo bilang bisita.</translation>
+<translation id="5778491106820461378">Puwede mong pamahalaan ang mga naka-sign in na Crux sync chain mula sa <ph name="LINK_BEGIN"/>Mga Setting<ph name="LINK_END"/>. Posibleng malapat sa lahat ng account ang mga pahintulot na ibinigay mo sa mga website at app. Kung ayaw mong ma-access ng mga site o app ang impormasyon ng iyong account, puwede kang mag-sign in sa <ph name="DEVICE_TYPE"/> mo bilang bisita.</translation>
 <translation id="5780011244986845107">Naglalaman ng mga sensitibong file ang folder na pinili mo. Sigurado ka bang gusto mong bigyan ang "<ph name="APP_NAME"/>" ng permanenteng access sa pag-read sa folder na ito?</translation>
 <translation id="5780973441651030252">Priority ng proseso</translation>
 <translation id="5781120434102258025">Ilipat sa iyong personal na account ang data ng pampaaralang account mo</translation>
@@ -6396,7 +6396,7 @@ Puwede kang magtalaga ng maraming switch sa pagkilos na ito.</translation>
 <translation id="5906974869830879618">Maglagay ng pin</translation>
 <translation id="5908474332780919512">Buksan ang App Kapag Nag-sign In Ka</translation>
 <translation id="5910363049092958439">I-sa&amp;ve ang Imahe Bilang...</translation>
-<translation id="2862917592194634846">Brave Translate</translation>
+<translation id="3401744624913381325">Crux Translate</translation>
 <translation id="5911497236110691522">Para lumipat sa susunod na pamamaraan ng pag-input, pindutin ang <ph name="KEY_CODES"/></translation>
 <translation id="5911545422157959623">Hindi available ang mga bookmark sa guest mode</translation>
 <translation id="5914016309240354769">Kalikasan</translation>
@@ -6435,7 +6435,7 @@ Puwede kang magtalaga ng maraming switch sa pagkilos na ito.</translation>
 <translation id="594048410531370124">Hindi kilalang key. Pumindot ng anumang key para <ph name="RESPONSE"/>.</translation>
 <translation id="5940614040566393493">Makakuha ng payo</translation>
 <translation id="5941711191222866238">I-minimize</translation>
-<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{Mase-save ang 1 password sa device lang na ito. Para magamit ito sa iba mo pang device, i-save ito sa iyong Brave sync chain.}one{Mase-save ang {PASSWORD_COUNT} password sa device lang na ito. Para magamit ang mga ito sa iba mo pang device, i-save ang mga ito sa iyong Brave sync chain.}other{Mase-save ang {PASSWORD_COUNT} na password sa device lang na ito. Para magamit ang mga ito sa iba mo pang device, i-save ang mga ito sa iyong Brave sync chain.}}</translation>
+<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{Mase-save ang 1 password sa device lang na ito. Para magamit ito sa iba mo pang device, i-save ito sa iyong Crux sync chain.}one{Mase-save ang {PASSWORD_COUNT} password sa device lang na ito. Para magamit ang mga ito sa iba mo pang device, i-save ang mga ito sa iyong Crux sync chain.}other{Mase-save ang {PASSWORD_COUNT} na password sa device lang na ito. Para magamit ang mga ito sa iba mo pang device, i-save ang mga ito sa iyong Crux sync chain.}}</translation>
 <translation id="594221546068848596">Hanapin ang page gamit ang <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
 <translation id="5942779427914696408">Visibility ng device</translation>
 <translation id="5943127421590245687">Matagumpay ang iyong pag-verify. Para i-unlock at i-restore ang iyong lokal na data, pakilagay ang lumang password mo sa <ph name="DEVICE_TYPE"/>.</translation>
@@ -6506,7 +6506,7 @@ Puwede kang magtalaga ng maraming switch sa pagkilos na ito.</translation>
 <translation id="5987624353990540124">{COUNT,plural, =1{Hindi magbubukas ang iyong Isolated window pagkatapos mong maglunsad ulit}one{Hindi na muling magbubukas ang iyong {COUNT} Isolated window pagkatapos mong maglunsad ulit}other{Hindi na muling magbubukas ang iyong {COUNT} na Isolated window pagkatapos mong maglunsad ulit}}</translation>
 <translation id="598810097218913399">Alisin ang pagkakatalaga</translation>
 <translation id="5988563937187882754">Tumingin sa kanan</translation>
-<translation id="1269111638239876694">Habang nagba-browse ka sa mga site, ine-encrypt ang mga content ng page ng mga ito at sine-save ang mga ito sa iyong device. Posibleng makaapekto ito sa performance ng Brave</translation>
+<translation id="1269111638239876694">Habang nagba-browse ka sa mga site, ine-encrypt ang mga content ng page ng mga ito at sine-save ang mga ito sa iyong device. Posibleng makaapekto ito sa performance ng Crux</translation>
 <translation id="5990266201903445068">Wi-Fi lang</translation>
 <translation id="5990386583461751448">Naisalin</translation>
 <translation id="5991039386730545918">Ginagamit lang ang napili mong tema ng kulay ng page habang naka-on ang mataas na contrast ng system</translation>
@@ -6531,7 +6531,7 @@ Puwede kang magtalaga ng maraming switch sa pagkilos na ito.</translation>
 <translation id="6007053304250788613">Isang screen lang ang puwedeng hindi isama sa mirror mode</translation>
 <translation id="6007240208646052708">Hindi available sa iyong wika ang paghahanap gamit ang boses.</translation>
 <translation id="6007858579659393165">May bagong transparent na hitsura ang mga tab</translation>
-<translation id="2626511583221319874">Kapag naka-on, mag-aalok ang Brave Translate na isalin ang mga site sa gusto mong wika. Puwede rin nitong awtomatikong isalin ang mga site.</translation>
+<translation id="228427071357084599">Kapag naka-on, mag-aalok ang Crux Translate na isalin ang mga site sa gusto mong wika. Puwede rin nitong awtomatikong isalin ang mga site.</translation>
 <translation id="6011193465932186973">Fingerprint</translation>
 <translation id="6011308810877101166">Pahusayin ang mga suhestyon sa paghahanap</translation>
 <translation id="6011908034087870826">Ipinapadala ang link sa <ph name="DEVICE_NAME"/></translation>
@@ -6573,7 +6573,7 @@ Puwede kang magtalaga ng maraming switch sa pagkilos na ito.</translation>
 <translation id="6052488962264772833">I-type ang access code para magsimulang mag-cast</translation>
 <translation id="6052557981901634648">Gumawa ng plano</translation>
 <translation id="6052976518993719690">SSL Certification Authority</translation>
-<translation id="5270972322901415631">Maghan&amp;ap sa Page na Ito gamit ang Brave...</translation>
+<translation id="5270972322901415631">Maghan&amp;ap sa Page na Ito gamit ang Crux...</translation>
 <translation id="6054284857788651331">Grupo ng Tab na Kamakailang Isinara</translation>
 <translation id="6054819000749443354">Buksan ang System Settings</translation>
 <translation id="6054961935262556546">Baguhin ang visibility</translation>
@@ -6651,7 +6651,7 @@ Puwede kang magtalaga ng maraming switch sa pagkilos na ito.</translation>
 <translation id="6110794992500777605">Aking mga shortcut at site</translation>
 <translation id="611080676871930948">Magpadala ng feedback tungkol sa reading mode</translation>
 <translation id="6111718295497931251">Alisin ang access sa Google Drive</translation>
-<translation id="934027498329250030">Magtanong sa Brave tungkol sa “<ph name="SEARCH_TERMS"/>”</translation>
+<translation id="934027498329250030">Magtanong sa Crux tungkol sa “<ph name="SEARCH_TERMS"/>”</translation>
 <translation id="6112727384379533756">Magdagdag ng ticket</translation>
 <translation id="7676995779436500297">Itakda ang iyong default na search engine para sa Crux browser at <ph name="DEVICE_TYPE"/> Launcher</translation>
 <translation id="6113832060210023016">launcher + pag-click</translation>
@@ -6819,7 +6819,7 @@ Puwede kang magtalaga ng maraming switch sa pagkilos na ito.</translation>
 <translation id="6239558157302047471">I-reload ang &amp;frame</translation>
 <translation id="6240637845286751292">Pinapayagan. I-on ang <ph name="LINK_BEGIN"/>access sa lokasyon ng system<ph name="LINK_END"/>.</translation>
 <translation id="6240821072888636753">Itanong palagi</translation>
-<translation id="4174528239215311406">Para gamitin ang Brave Password Manager sa iyong operating system, ilunsad ulit ang Brave at payagan ang pag-access sa password manager ng iyong computer. Bubukas ulit ang iyong mga tab pagkatapos malunsad ulit.</translation>
+<translation id="4174528239215311406">Para gamitin ang Crux Password Manager sa iyong operating system, ilunsad ulit ang Crux at payagan ang pag-access sa password manager ng iyong computer. Bubukas ulit ang iyong mga tab pagkatapos malunsad ulit.</translation>
 <translation id="6241530762627360640">Mag-access ng impormasyon tungkol sa mga Bluetooth device na nakapares sa iyong system at tumuklas ng mga kalapit na Bluetooth device.</translation>
 <translation id="6241844896329831164">Hindi nangangailangan ng access</translation>
 <translation id="6242589501614145408">I-reset ang iyong security key</translation>
@@ -6828,7 +6828,7 @@ Puwede kang magtalaga ng maraming switch sa pagkilos na ito.</translation>
 <translation id="6243774244933267674">Hindi available ang server</translation>
 <translation id="6244245036423700521">I-import ang ONC File</translation>
 <translation id="6244558433635108262">{COUNT,plural, =1{Hindi na magbubukas ulit ang iyong Isolated window.}one{Hindi na magbubukas ulit ang iyong # Isolated window.}other{Hindi na magbubukas ulit ang iyong # na Isolated window.}}</translation>
-<translation id="5455369595872837596">Maa-access mo ito sa Brave Password Manager.</translation>
+<translation id="5455369595872837596">Maa-access mo ito sa Crux Password Manager.</translation>
 <translation id="2608597470221789302">Crux Password Manager</translation>
 <translation id="6247620186971210352">Walang nakitang app</translation>
 <translation id="6247708409970142803"><ph name="PERCENTAGE"/>%</translation>
@@ -6855,7 +6855,7 @@ Puwede kang magtalaga ng maraming switch sa pagkilos na ito.</translation>
 <translation id="6264485186158353794">Bumalik sa safety</translation>
 <translation id="6264636978858465832">Nangangailangan ng karagdagang access ang Password Manager</translation>
 <translation id="626495329434552273">Pinapayagang i-override ang input ng iyong keyboard</translation>
-<translation id="4597203564165191879">Habang naka-sign in ka, magagamit mo ang mga bookmark, extension, at higit pa na naka-save sa iyong Brave sync chain sa lahat ng device mo</translation>
+<translation id="4597203564165191879">Habang naka-sign in ka, magagamit mo ang mga bookmark, extension, at higit pa na naka-save sa iyong Crux sync chain sa lahat ng device mo</translation>
 <translation id="6265159465845424232">Magtanong bago kumopya o maglipat ng mga Microsoft file sa Microsoft OneDrive</translation>
 <translation id="6265687851677020761">Alisin ang port</translation>
 <translation id="6266532094411434237">Kumokonekta sa <ph name="DEVICE"/></translation>
@@ -6988,7 +6988,7 @@ Puwede kang magtalaga ng maraming switch sa pagkilos na ito.</translation>
 <translation id="6372413553057593904">Hindi aktibong tab sa "<ph name="WINDOW_TITLE"/>"</translation>
 <translation id="6374077068638737855">Iceweasel</translation>
 <translation id="6374469231428023295">Subukan Ulit</translation>
-<translation id="3816315808514424202">Hindi na bubukas ang mga lumang bersyon ng Brave Apps sa mga Linux device pagkatapos ng Disyembre 2022. Makipag-ugnayan sa iyong administrator para mag-update sa bagong bersyon o alisin ang app na ito.</translation>
+<translation id="3816315808514424202">Hindi na bubukas ang mga lumang bersyon ng Crux Apps sa mga Linux device pagkatapos ng Disyembre 2022. Makipag-ugnayan sa iyong administrator para mag-update sa bagong bersyon o alisin ang app na ito.</translation>
 <translation id="6377268785556383139">1 resulta para sa '<ph name="SEARCH_TEXT"/>'</translation>
 <translation id="6378392501584240055">Buksan sa mga Wi-Fi network</translation>
 <translation id="6379228010899751161">I-verify na ikaw ito para matiyak na magagamit mo sa anumang oras ang mga password sa iyong account, <ph name="ACCOUNT_EMAIL"/></translation>
@@ -7032,7 +7032,7 @@ Puwede kang magtalaga ng maraming switch sa pagkilos na ito.</translation>
 <translation id="6410257289063177456">Mga File ng Larawan</translation>
 <translation id="6410328738210026208">Baguhin ang channel at Powerwash</translation>
 <translation id="6410390304316730527">Pinoprotektahan ka ng Ligtas na Pag-browse laban sa mga attacker na posibleng manlinlang sa iyong gumawa ng anumang mapanganib na bagay tulad ng pag-install ng nakakapinsalang software o paghahayag ng personal na impormasyon tulad ng mga password, numero ng telepono, o credit card. Kung io-off mo ito, maging maingat kapag nagba-browse sa mga hindi pamilyar o hindi mapagkakatiwalaang site.</translation>
-<translation id="6953547846348320454">Habang naka-sign in ka, magagamit mo ang mga tema, setting, at higit pang naka-save sa iyong Brave sync chain sa lahat ng device mo</translation>
+<translation id="6953547846348320454">Habang naka-sign in ka, magagamit mo ang mga tema, setting, at higit pang naka-save sa iyong Crux sync chain sa lahat ng device mo</translation>
 <translation id="6411135999030237579">Pindutin nang matagal para awtomatikong ulitin ang key</translation>
 <translation id="6415757856498750027">I-type ang "w" para makuha ang "ư"</translation>
 <translation id="6415900369006735853">Kumonekta sa internet sa pamamagitan ng iyong telepono</translation>
@@ -7152,7 +7152,7 @@ Puwede kang magtalaga ng maraming switch sa pagkilos na ito.</translation>
 <translation id="6508261954199872201">App: <ph name="APP_NAME"/></translation>
 <translation id="6511827214781912955">Pag-isipang i-delete ang <ph name="FILENAME"/>, para hindi makita ng iba pang gumagamit ng device na ito ang iyong mga password</translation>
 <translation id="6512759338201777379">Nabuong larawan <ph name="INDEX"/> sa <ph name="SUBJECT"/>, na may mood na <ph name="MOOD"/>.</translation>
-<translation id="6513247462497316522">Gagamit ang Brave ng data ng mobile kung hindi ka nakakonekta sa isa pang network.</translation>
+<translation id="6513247462497316522">Gagamit ang Crux ng data ng mobile kung hindi ka nakakonekta sa isa pang network.</translation>
 <translation id="6514010653036109809">Available na device:</translation>
 <translation id="6516990372629061585">Tingnan ang mga in-import na certificate mula sa Linux</translation>
 <translation id="6517382055541687102">Ginawang <ph name="DEVICE_NAME"/> ang napiling device</translation>
@@ -7180,7 +7180,7 @@ Puwede kang magtalaga ng maraming switch sa pagkilos na ito.</translation>
 <translation id="6532101170117367231">I-save sa Google Drive</translation>
 <translation id="6532106788206463496">I-save ang mga pagbabago</translation>
 <translation id="6532663472409656417">Naka-enroll sa Enterprise</translation>
-<translation id="2326703104633309781">Gamitin ang Brave Translate</translation>
+<translation id="8098455589568010142">Gamitin ang Crux Translate</translation>
 <translation id="65334502113648172">Pindutin ang mga arrow key para paliitin o i-expand ang display area. Para ilipat-lipat ng puwesto ang display area, pindutin ang shift at +, pagkatapos ay gamitin ang mga arrow key.</translation>
 <translation id="6534018044332449019">Walang naka-install na application.</translation>
 <translation id="6535331821390304775">Palaging payagan ang <ph name="ORIGIN"/> na buksan ang ganitong uri ng mga link sa nauugnay na app</translation>
@@ -7199,7 +7199,7 @@ Puwede kang magtalaga ng maraming switch sa pagkilos na ito.</translation>
 <translation id="6547354035488017500">Magbakante ng hindi bababa sa 512 MB ng espasyo ng iyong device, kung hindi ay hindi gagana nang maayos ang iyong device. Upang magbakante ng espasyo, mag-delete ng mga file mula sa storage ng device.</translation>
 <translation id="6548240707386871455">Shortcut ng pinahusay na autofill</translation>
 <translation id="654871471440386944">I-on ang caret browsing?</translation>
-<translation id="2892841437207418944">Buksan ang panel sa gilid ng Brave Search</translation>
+<translation id="2892841437207418944">Buksan ang panel sa gilid ng Crux Search</translation>
 <translation id="6549038875972762904">Gawin ulit ang pag-set up</translation>
 <translation id="6550675742724504774">Mga Pagpipilian</translation>
 <translation id="6550790536557204077">Ang iyong <ph name="BEGIN_LINK"/>profile ay pinapamahalaan<ph name="END_LINK"/> ng <ph name="MANAGER"/></translation>
@@ -7299,7 +7299,7 @@ May # ka pang nakompromisong password. Inirerekomenda ng Crux Password Manager n
 <translation id="6613267708691765962">Sina-scan para sa malware...</translation>
 <translation id="6614219106064338118">Magsimula ng chat</translation>
 <translation id="6615455863669487791">Ipakita sa akin</translation>
-<translation id="5146630705831894319">Ialok ang Brave Translate para sa mga website at PDF na nasa iba pang wika</translation>
+<translation id="3900309297645615926">Ialok ang Crux Translate para sa mga website at PDF na nasa iba pang wika</translation>
 <translation id="6618013221808317456">Huwag payagan ang mga site na gamitin ang pag-optimize ng JavaScript</translation>
 <translation id="6618154741503063152">Hindi ma-upload. Hindi pinapayagan ang mga attachment.</translation>
 <translation id="6619058681307408113">Line Printer Daemon (LPD)</translation>
@@ -7393,7 +7393,7 @@ May # ka pang nakompromisong password. Inirerekomenda ng Crux Password Manager n
 <translation id="6686665106869989887">Inilipat sa kanan ang tab</translation>
 <translation id="6686676261102452995">Binuksan mo ngayong araw</translation>
 <translation id="6686817083349815241">I-save ang iyong password</translation>
-<translation id="8244419959467378067">Palitan ang PIN sa Brave Password Manager</translation>
+<translation id="8244419959467378067">Palitan ang PIN sa Crux Password Manager</translation>
 <translation id="6687079240787935001">Itago ang <ph name="MODULE_TITLE"/></translation>
 <translation id="6689092196793298127">Organizer</translation>
 <translation id="6689948774466767379">Mga Mouse Key</translation>
@@ -7419,7 +7419,7 @@ May # ka pang nakompromisong password. Inirerekomenda ng Crux Password Manager n
 <translation id="6707389671160270963">SSL Client Certificate</translation>
 <translation id="6707671917294473995">Hindi pinapayagan ang mga website na gamitin ang iyong camera</translation>
 <translation id="6709002550153567782">{NUM_PAGES,plural, =0{<ph name="PAGE_TITLE"/>}=1{<ph name="PAGE_TITLE"/> at 1 Pang Tab}one{<ph name="PAGE_TITLE"/> at # Pang Tab}other{<ph name="PAGE_TITLE"/> at # Pang Tab}}</translation>
-<translation id="8994139474789535427">Mga setting ng mga serbisyo ng Brave</translation>
+<translation id="8994139474789535427">Mga setting ng mga serbisyo ng Crux</translation>
 <translation id="6710213216561001401">Nauna</translation>
 <translation id="6710394144992407503">Suriin kung may mga error sa pagbabaybay kapag nag-type ka ng text sa mga web page</translation>
 <translation id="6711236403841768371">Bago ang <ph name="END_DATE"/></translation>
@@ -7506,7 +7506,7 @@ May # ka pang nakompromisong password. Inirerekomenda ng Crux Password Manager n
 <translation id="6777817260680419853">Na-block ang pag-redirect</translation>
 <translation id="6777845730143344223">Matuto pa tungkol sa mga subscription sa Passpoint</translation>
 <translation id="6779092717724412415">Para gumawa ng highlight tulad nito, pumili ng anumang text at i-right-click.</translation>
-<translation id="4302311572898487420">Kailangan ng Brave Password Manager ng access sa MacOS Keychain</translation>
+<translation id="4302311572898487420">Kailangan ng Crux Password Manager ng access sa MacOS Keychain</translation>
 <translation id="677965093459947883">Napakaliit</translation>
 <translation id="6781005693196527806">&amp;Pamahalaan ang mga search engine...</translation>
 <translation id="6781284683813954823">Link ng Doodle</translation>
@@ -7583,7 +7583,7 @@ May # ka pang nakompromisong password. Inirerekomenda ng Crux Password Manager n
 <translation id="6825184156888454064">Uriin ayon sa pangalan</translation>
 <translation id="6827121912381363404">Payagan ang lahat ng extension na i-read at baguhin ang <ph name="PERMITTED_SITE"/></translation>
 <translation id="1553548525520681305">Magsi-sync ang iyong mga app at setting sa lahat ng ChromeOS device kung saan ka naka-sign in gamit ang Crux account mo. Para sa mga opsyon sa pag-sync ng browser, pumunta sa <ph name="LINK_BEGIN"/>mga setting ng Crux<ph name="LINK_END"/>.</translation>
-<translation id="8295391943105726234">Hindi na bubukas ang mga lumang bersyon ng Brave Apps sa mga Windows device pagkatapos ng Disyembre 2022. Makipag-ugnayan sa iyong administrator para mag-update sa bagong bersyon o alisin ang app na ito.</translation>
+<translation id="8295391943105726234">Hindi na bubukas ang mga lumang bersyon ng Crux Apps sa mga Windows device pagkatapos ng Disyembre 2022. Makipag-ugnayan sa iyong administrator para mag-update sa bagong bersyon o alisin ang app na ito.</translation>
 <translation id="6828182567531805778">Ilagay ang iyong passphrase para i-sync ang data mo</translation>
 <translation id="6828860976882136098">Hindi na-set up ang mga awtomatikong pag-update para sa lahat ng user (error sa pagpapatupad sa preflight: <ph name="ERROR_NUMBER"/>)</translation>
 <translation id="3612701497488177767">Nakikita mo ang iyong kalendaryo para matulungan kang madaling mag-navigate sa susunod mong event sa Crux Calendar.
@@ -7655,7 +7655,7 @@ May # ka pang nakompromisong password. Inirerekomenda ng Crux Password Manager n
 <translation id="6871644448911473373">OCSP Responder: <ph name="LOCATION"/></translation>
 <translation id="6871860225073478239">Mga Wika...</translation>
 <translation id="6873156759937047811">PIN:</translation>
-<translation id="5189979109199910058">Kapag naka-on, mag-aalok ang Brave Translate na isalin ang mga site at PDF sa gusto mong wika. Puwede rin nitong awtomatikong isalin ang mga site.</translation>
+<translation id="1461267037776518038">Kapag naka-on, mag-aalok ang Crux Translate na isalin ang mga site at PDF sa gusto mong wika. Puwede rin nitong awtomatikong isalin ang mga site.</translation>
 <translation id="6873571253135628430">Baguhin ang mga pahintulot ng site</translation>
 <translation id="6874986444867497677">Hindi makumpleto ang pag-install. Pakisubukan ulit o isara ang window na ito</translation>
 <translation id="6876155724392614295">Bisikleta</translation>
@@ -7688,7 +7688,7 @@ May # ka pang nakompromisong password. Inirerekomenda ng Crux Password Manager n
 <translation id="6900654715912436255">Sigurado ka bang gusto mong i-delete ang search engine na ito?</translation>
 <translation id="6900883974539674431">Gumawa ng mga grupo ng tab na awtomatikong nagse-save at nag-a-update sa lahat ng iyong device</translation>
 <translation id="6901024547292737736"><ph name="ACTUAL_CHAR_COUNT"/>/<ph name="MAX_CHAR_COUNT"/></translation>
-<translation id="726370530125960771">Kapag naghanap ka sa history ng pag-browse, ipapadala sa Brave ang iyong mga paghahanap sa history, content ng page ng pinakamalalapit na tugma, at mga binuong output ng model</translation>
+<translation id="726370530125960771">Kapag naghanap ka sa history ng pag-browse, ipapadala sa Crux ang iyong mga paghahanap sa history, content ng page ng pinakamalalapit na tugma, at mga binuong output ng model</translation>
 <translation id="6902066522699286937">Boses na ipi-preview</translation>
 <translation id="6902336033320348843">Hindi sinusuportahan ang seksyon: <ph name="ERROR_LINE"/></translation>
 <translation id="7118551257572502094">Ang iyong data ay masi-sync sa lahat ng Crux browser kung saan mo na-on ang pag-sync para sa account na ito. Para sa mga opsyon sa pag-sync sa ChromeOS, pumunta sa <ph name="LINK_BEGIN"/>mga setting ng ChromeOS<ph name="LINK_END"/>.</translation>
@@ -7757,7 +7757,7 @@ May # ka pang nakompromisong password. Inirerekomenda ng Crux Password Manager n
 <translation id="695817292005698051">Threshold sa pag-detect ng galaw</translation>
 <translation id="6959882218873172284">Request gamit ang POST</translation>
 <translation id="6960133692707095572">Bumisita nang walang ticket</translation>
-<translation id="8979541182892637256">Hindi ma-download ang mga <ph name="LANGUAGE"/> na speech file. Susubukan mamaya ang pag-download. Ipinadala ang speech sa Brave para sa pagpoproseso hanggang sa makumpleto ang pag-download.</translation>
+<translation id="8979541182892637256">Hindi ma-download ang mga <ph name="LANGUAGE"/> na speech file. Susubukan mamaya ang pag-download. Ipinadala ang speech sa Crux para sa pagpoproseso hanggang sa makumpleto ang pag-download.</translation>
 <translation id="6961327401577924850">Karaniwang naghahanap ang mga site ng mga Bluetooth device para sa mga feature tulad ng pag-set up o pag-sync ng low-energy beacon, tracker ng kalusugan o fitness, o smart light bulb</translation>
 <translation id="6963772203726867701">Hindi na-detect</translation>
 <translation id="6963872466817251924">Highlighter ng cursor ng text</translation>
@@ -7861,7 +7861,7 @@ May # ka pang nakompromisong password. Inirerekomenda ng Crux Password Manager n
 <translation id="7030304022046916278">Nagpapadala ng mga URL sa Ligtas na Pag-browse para masuri ang mga ito</translation>
 <translation id="7030695672997239647">Mag-right click sa isang tab at piliin ang "Idagdag ang Tab Sa Grupo" at pagkatapos ay piliin ang "Bagong Grupo"</translation>
 <translation id="7031608529463141342"><ph name="WINDOW_TITLE"/> - Nakakonekta ang serial port</translation>
-<translation id="7014059615108255384">Brave sync chain: <ph name="USER_EMAIL"/></translation>
+<translation id="7014059615108255384">Crux sync chain: <ph name="USER_EMAIL"/></translation>
 <translation id="7033616203784997570">Dapat ay hanggang 62 character lang ang input</translation>
 <translation id="7033731598469029604">Awtomatikong Pag-browse</translation>
 <translation id="70356134210715500">Kunin ang iyong mga passkey</translation>
@@ -7871,7 +7871,7 @@ May # ka pang nakompromisong password. Inirerekomenda ng Crux Password Manager n
 <translation id="7037509989619051237">Text na ipi-preview</translation>
 <translation id="7037633074390821254">Limitasyon sa DNS o CIDR</translation>
 <translation id="7038632520572155338">Switch access</translation>
-<translation id="7038710352229712897">Magdagdag ng isa pang Brave sync chain para kay <ph name="USER_NAME"/></translation>
+<translation id="7038710352229712897">Magdagdag ng isa pang Crux sync chain para kay <ph name="USER_NAME"/></translation>
 <translation id="7039326228527141150">Mag-access ng mga USB device mula sa <ph name="VENDOR_NAME"/></translation>
 <translation id="7039697949826432881">Hindi ma-upload. Lumampas ang file sa maximum na sinusuportahang laki na <ph name="MAX_FILE_SIZE"/> MB.</translation>
 <translation id="7039912931802252762">Microsoft Smart Card Logon</translation>
@@ -7925,7 +7925,7 @@ May # ka pang nakompromisong password. Inirerekomenda ng Crux Password Manager n
 <translation id="5104901478213157523">Magtanong sa Crux tungkol sa page na ito: <ph name="PAGE_TITLE"/></translation>
 <translation id="708550780726587276">(hindi na-configure)</translation>
 <translation id="7086377898680121060">Taasan ang tingkad</translation>
-<translation id="7086672505018440886">Magsama ng mga log file ng Brave sa archive.</translation>
+<translation id="7086672505018440886">Magsama ng mga log file ng Crux sa archive.</translation>
 <translation id="7088434364990739311">Nabigong magsimula ang pagsusuri ng update (code ng error na <ph name="ERROR"/>).</translation>
 <translation id="7088960765736518739">Switch Access</translation>
 <translation id="7089253021944603172">Aktibo Ulit ang Tab</translation>
@@ -8326,7 +8326,7 @@ May # ka pang nakompromisong password. Inirerekomenda ng Crux Password Manager n
 <translation id="7395774987022469191">Buong screen</translation>
 <translation id="7396017167185131589">Lalabas dito ang mga nakabahaging folder</translation>
 <translation id="7396845648024431313">Ilulunsad ang <ph name="APP_NAME"/> sa system startup at patuloy na paganahin sa background kahit na sa sandaling maisara mo ang lahat ng ibang mga window ng <ph name="PRODUCT_NAME"/>.</translation>
-<translation id="7398815534290329738">Sinusuri at ginagamit ang mga chat para mapahusay ang Brave AI. AI ang Gemini at puwede itong magkamali. Posibleng hindi naaangkop para sa lahat ang ilang content. Puwede mong <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>pamahalaan ang iyong aktibidad<ph name="END_LINK_MANAGE_ACTIVITY"/>, kasama ang impormasyon tungkol sa lokasyon mo. <ph name="BEGIN_LINK_LEARN_MORE"/>Matuto pa tungkol sa iyong mga pagpipilian<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="7398815534290329738">Sinusuri at ginagamit ang mga chat para mapahusay ang Crux AI. AI ang Gemini at puwede itong magkamali. Posibleng hindi naaangkop para sa lahat ang ilang content. Puwede mong <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>pamahalaan ang iyong aktibidad<ph name="END_LINK_MANAGE_ACTIVITY"/>, kasama ang impormasyon tungkol sa lokasyon mo. <ph name="BEGIN_LINK_LEARN_MORE"/>Matuto pa tungkol sa iyong mga pagpipilian<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="7399045143794278225">I-customize ang pag-sync</translation>
 <translation id="7399616692258236448">Awtomatikong naka-block ang mga request sa lokasyon para sa lahat ng site maliban sa mga pinapayagan mo</translation>
 <translation id="7399802613464275309">Pagsusuri sa Kaligtasan</translation>
@@ -8396,12 +8396,12 @@ May # ka pang nakompromisong password. Inirerekomenda ng Crux Password Manager n
 <translation id="7434969625063495310">Hindi maidagdag ang server sa pag-print. Pakisuri ang configuration ng server at subukan ulit.</translation>
 <translation id="7435500219604275502">I-apply ang update</translation>
 <translation id="7439519621174723623">Magdagdag ng pangalan ng device para magpatuloy</translation>
-<translation id="7404610376221341525">Brave Search</translation>
+<translation id="2774602160722289395">Crux Search</translation>
 <translation id="7441736921018636843">Para baguhin ang setting na ito, <ph name="BEGIN_LINK"/>i-reset ang pag-sync<ph name="END_LINK"/> para alisin ang iyong passphrase sa pag-sync</translation>
 <translation id="7441830548568730290">Iba pang mga user</translation>
 <translation id="744341768939279100">Gumawa ng bagong profile</translation>
 <translation id="744366959743242014">Nilo-load ang data, posible itong abutin nang ilang segundo.</translation>
-<translation id="6470635120107893736">I-access ang iyong mga password kapag naka-sign in ka sa Brave sync chain mo</translation>
+<translation id="6470635120107893736">I-access ang iyong mga password kapag naka-sign in ka sa Crux sync chain mo</translation>
 <translation id="7444176988908839653">{COUNT,plural, =0{Iba-block ulit ang cookies ngayong araw}=1{Iba-block ulit ang cookies bukas}one{# araw bago i-block ulit ang cookies}other{# na araw bago i-block ulit ang cookies}}</translation>
 <translation id="7448430327655618736">Awtomatikong nag-i-install ng mga app</translation>
 <translation id="7448664748118305024">I-delete ang data na na-save ng mga site sa iyong device kapag isinara mo ang lahat ng window</translation>
@@ -8548,7 +8548,7 @@ May # ka pang nakompromisong password. Inirerekomenda ng Crux Password Manager n
 <translation id="7563576896417108627">I-customize at kontrolin ang <ph name="APP_NAME"/>. Available ang update.</translation>
 <translation id="756445078718366910">Magbukas ng Window ng Browser</translation>
 <translation id="7564847347806291057">Tapusin ang proseso</translation>
-<translation id="756503097602602175">Puwede mong pamahalaan ang mga naka-sign in na Brave sync chain mula sa <ph name="LINK_BEGIN"/>Mga Setting<ph name="LINK_END"/>. Posibleng malapat sa lahat ng account ang mga pahintulot na ibinigay mo sa mga website at app. Kung ayaw mong ma-access ng mga site o app ang impormasyon ng iyong account, puwede kang mag-sign in sa iyong <ph name="DEVICE_TYPE"/> bilang bisita o mag-browse sa web sa isang <ph name="LINK_2_BEGIN"/>Incognito window<ph name="LINK_2_END"/>.</translation>
+<translation id="756503097602602175">Puwede mong pamahalaan ang mga naka-sign in na Crux sync chain mula sa <ph name="LINK_BEGIN"/>Mga Setting<ph name="LINK_END"/>. Posibleng malapat sa lahat ng account ang mga pahintulot na ibinigay mo sa mga website at app. Kung ayaw mong ma-access ng mga site o app ang impormasyon ng iyong account, puwede kang mag-sign in sa iyong <ph name="DEVICE_TYPE"/> bilang bisita o mag-browse sa web sa isang <ph name="LINK_2_BEGIN"/>Incognito window<ph name="LINK_2_END"/>.</translation>
 <translation id="7566723889363720618">F12</translation>
 <translation id="7566969018588966785">Gumawa ng kumbinasyon ng key</translation>
 <translation id="7567100268516475532">Ilipat ang Tab sa Split View</translation>
@@ -8605,7 +8605,7 @@ May # ka pang nakompromisong password. Inirerekomenda ng Crux Password Manager n
 <translation id="7612497353238585898">Aktibong site</translation>
 <translation id="7612655942094160088">Nag-e-enable sa mga feature ng nakakonektang telepono.</translation>
 <translation id="7612989789287281429">Sina-sign in ka…</translation>
-<translation id="4524799076012309153">I-install ang extension ng Brave Search para sa Microsoft Edge</translation>
+<translation id="3918784458766456893">I-install ang extension ng Crux Search para sa Microsoft Edge</translation>
 <translation id="7615365294369022248">Nagka-error sa pagdaragdag ng account</translation>
 <translation id="7616964248951412133">Ginagamit ng mga site ang feature na ito para i-capture at gamitin ang input ng iyong mouse, gaya sa mga laro o remote na desktop app</translation>
 <translation id="7617263010641145920">I-on ang Play Store</translation>
@@ -8790,7 +8790,7 @@ Puwedeng kasama rito ang impormasyon tungkol sa naka-install na software, mga fi
 Pumindot ng nakatalagang switch o key para alisin ang pagtatalaga.</translation>
 <translation id="7745554356330788383">I-reload ang page na ito para i-apply ang iyong mga in-update na setting para sa "<ph name="EXTENSION_NAME"/>" sa site na ito</translation>
 <translation id="7745677556280361868">Alisin ang network na ito sa page ng subscription ng Passpoint?</translation>
-<translation id="240347841419137708">Para paganahin ang mga feature tulad ng pag-detect ng scam, maaaring gumamit ang Brave ng mga AI model na direktang tumatakbo sa iyong device. Tuwing naka-off ito, maaaring hindi gumana ang mga feature na ito. <ph name="BEGIN_LINK"/>Matuto pa tungkol sa on-device na AI<ph name="END_LINK"/></translation>
+<translation id="240347841419137708">Para paganahin ang mga feature tulad ng pag-detect ng scam, maaaring gumamit ang Crux ng mga AI model na direktang tumatakbo sa iyong device. Tuwing naka-off ito, maaaring hindi gumana ang mga feature na ito. <ph name="BEGIN_LINK"/>Matuto pa tungkol sa on-device na AI<ph name="END_LINK"/></translation>
 <translation id="7750228210027921155">Picture in picture</translation>
 <translation id="7751260505918304024">Ipakita lahat</translation>
 <translation id="7752832973194460442">Impormasyon ng Android App</translation>
@@ -8838,7 +8838,7 @@ Pumindot ng nakatalagang switch o key para alisin ang pagtatalaga.</translation>
 <translation id="7777624210360383048">Shortcut na <ph name="SHORTCUT"/> para sa <ph name="EXTENSION_NAME"/></translation>
 <translation id="777852709704682967">&amp;Buksan ang Manager ng Bookmark</translation>
 <translation id="7779840061887151693">display</translation>
-<translation id="7780716468751073938">Hindi susuriin o gagamitin ang iyong mga pag-uusap sa Gemini o ang <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>data mo sa Brave Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> para mapahusay ang mga generative AI model. AI ang Gemini at puwede itong magkamali. Posibleng hindi naaangkop para sa lahat ang ilang content.</translation>
+<translation id="7780716468751073938">Hindi susuriin o gagamitin ang iyong mga pag-uusap sa Gemini o ang <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>data mo sa Crux Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> para mapahusay ang mga generative AI model. AI ang Gemini at puwede itong magkamali. Posibleng hindi naaangkop para sa lahat ang ilang content.</translation>
 <translation id="7780992949171378848">Magpadala ng request sa pag-opt out sa mga site kaugnay ng paggamit ng iyong data</translation>
 <translation id="7133029962458727180">Wala nang mga suhestiyon mula sa Crux</translation>
 <translation id="7782717250816686129">I-store ang mga persistent data sa screen sa pag-log in at ilagay ang mga kredensyal sa session.</translation>
@@ -9329,7 +9329,7 @@ Ilagay ang iyong key file sa ligtas na lugar. Kailangan mo ito upang lumikha ng 
 <translation id="814870937590541483">Higit pang pagkilos para sa Mga File sa Google Drive</translation>
 <translation id="8148760431881541277">Limitahan ang pag-sign in</translation>
 <translation id="8149596686567059924">Hindi ma-unpack ang update package.</translation>
-<translation id="932155016683443951">Para magamit ang iyong mga naka-save na password sa telepono mo, i-download ang Brave para sa iOS at mag-sign in sa iyong Brave sync chain.</translation>
+<translation id="932155016683443951">Para magamit ang iyong mga naka-save na password sa telepono mo, i-download ang Crux para sa iOS at mag-sign in sa iyong Crux sync chain.</translation>
 <translation id="8150396590017071059">Palitan ang PIN ng Password Manager</translation>
 <translation id="8151057139207656239">Nakopyang mga detalye ng build</translation>
 <translation id="815114315010033526">Gumamit na lang ng QR code</translation>
@@ -9386,7 +9386,7 @@ Ilagay ang iyong key file sa ligtas na lugar. Kailangan mo ito upang lumikha ng 
 <translation id="8199300056570174101">Mga property ng Network (Serbisyo) at Device</translation>
 <translation id="8200772114523450471">Resume</translation>
 <translation id="8202827109322349110">Buksan sa basic na editor</translation>
-<translation id="912225951896594871">Panel ng Brave Search</translation>
+<translation id="912225951896594871">Panel ng Crux Search</translation>
 <translation id="8203152941016626022">Pangalan ng device sa Nearby Share</translation>
 <translation id="8203732864715032075">Papadalhan ka ng mga notification at aalalahanin ang computer na ito para sa Messages bilang default. <ph name="LINK_BEGIN"/>Matuto pa<ph name="LINK_END"/></translation>
 <translation id="8203795194971602413">Mag-right click</translation>
@@ -9622,7 +9622,7 @@ Ilagay ang iyong key file sa ligtas na lugar. Kailangan mo ito upang lumikha ng 
 <translation id="8376451933628734023">Kung sinusubukan kang linlangin ng web app na ito para maisip mong ibang app ito, i-uninstall ito.</translation>
 <translation id="8376532149031784008">Nire-reload ang <ph name="DOMAIN"/>...</translation>
 <translation id="8376610503048439696">Magagawa pa rin ng mga extension na na-install ng iyong administrator na basahin at baguhin ang site na ito</translation>
-<translation id="2790916299775928255">Panel sa gilid ng Brave Search</translation>
+<translation id="2790916299775928255">Panel sa gilid ng Crux Search</translation>
 <translation id="837790003026572432">Hindi sinusuportahan sa device na ito ang pag-cast ng audio ng tab</translation>
 <translation id="8378714024927312812">Pinapamahalaan ng iyong organisasyon</translation>
 <translation id="8379988659465232385">Hindi puwedeng walang laman ang pangalan</translation>
@@ -9661,7 +9661,7 @@ Ilagay ang iyong key file sa ligtas na lugar. Kailangan mo ito upang lumikha ng 
 <translation id="8410133743809404768">Puwede kang maghanap sa address bar gamit ang "@history," at mula sa page na History</translation>
 <translation id="8411043186249152291">fullscreen</translation>
 <translation id="8412136526970428322">Pinayagan ang <ph name="PERMISSION"/> at <ph name="COUNT"/> pa</translation>
-<translation id="4079543638040839237">Nalalapat ang <ph name="BEGIN_LINK1"/>Mga Tuntunin ng Brave<ph name="END_LINK1"/> at ang <ph name="BEGIN_LINK2"/>Notification ng Privacy sa Mga Gemini App<ph name="END_LINK2"/>.</translation>
+<translation id="4079543638040839237">Nalalapat ang <ph name="BEGIN_LINK1"/>Mga Tuntunin ng Crux<ph name="END_LINK1"/> at ang <ph name="BEGIN_LINK2"/>Notification ng Privacy sa Mga Gemini App<ph name="END_LINK2"/>.</translation>
 <translation id="3557744942374560988">Nagpoprotekta laban sa mga site, download, at extension na kilalang mapanganib. Kapag bumisita ka sa isang site, magpapadala ang Crux ng na-obfuscate na bahagi ng URL sa Crux sa pamamagitan ng server ng privacy na nagha-hide ng IP address. Kung may gagawing kahina-hinala ang isang site, ipapadala rin ang mga buong URL at bahagi ng content page.</translation>
 <translation id="8414396119627470038">Mag-sign in sa <ph name="SITE_ETLD_PLUS_ONE"/> gamit ang <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/></translation>
 <translation id="8415120635186642416">Magsaliksik ng kahit ano</translation>
@@ -9865,7 +9865,7 @@ Ilagay ang iyong key file sa ligtas na lugar. Kailangan mo ito upang lumikha ng 
 <translation id="8571213806525832805">Huling 4 na linggo</translation>
 <translation id="8571323456914890254">Buksan sa split view</translation>
 <translation id="8571687764447439720">Magdagdag ng ticket ng Kerberos</translation>
-<translation id="8572052284359771939">Ipapadala sa Ligtas na Pag-browse sa Brave ang mga URL ng mga site na binibisita mo at maliit na sample ng content ng page, mga download, aktibidad ng extension, at impormasyon ng system para suriin kung mapaminsala ang mga ito.</translation>
+<translation id="8572052284359771939">Ipapadala sa Ligtas na Pag-browse sa Crux ang mga URL ng mga site na binibisita mo at maliit na sample ng content ng page, mga download, aktibidad ng extension, at impormasyon ng system para suriin kung mapaminsala ang mga ito.</translation>
 <translation id="8573111744706778015">I-type ang "uo7" para makuha ang "ươ"</translation>
 <translation id="8574990355410201600">Palaging payagan ang tunog sa <ph name="HOST"/></translation>
 <translation id="8575286410928791436">Pindutin nang matagal ang <ph name="KEY_EQUIVALENT"/> para Umalis.</translation>
@@ -9920,7 +9920,7 @@ Ilagay ang iyong key file sa ligtas na lugar. Kailangan mo ito upang lumikha ng 
 <translation id="8619803522055190423">Drop shadow</translation>
 <translation id="8620206585293032550">Hitsura ng mga hindi aktibong tab</translation>
 <translation id="8621979332865976405">Ibahagi ang iyong buong screen</translation>
-<translation id="6089523089512126744">Brave Search AI Mode at mga nakakonektang app</translation>
+<translation id="6565234141488818996">Crux Search AI Mode at mga nakakonektang app</translation>
 <translation id="8624944202475729958"><ph name="PROFILE_NAME"/>: <ph name="ERROR_DESCRIPTION"/></translation>
 <translation id="8625124982056504555">Basahin ang mga serial number ng ChromeOS device at bahagi</translation>
 <translation id="862542460444371744">&amp;Mga Extension</translation>
@@ -9935,7 +9935,7 @@ Ilagay ang iyong key file sa ligtas na lugar. Kailangan mo ito upang lumikha ng 
 <translation id="8631032106121706562">Bulaklak</translation>
 <translation id="8632104508818855045">Pinili Mo Dati na Huwag Payagan ang Anumang Extension sa <ph name="ORIGIN"/></translation>
 <translation id="8633025649649592204">Kamakailang aktibidad</translation>
-<translation id="423702950449472136">Hindi na bubukas ang mga lumang bersyon ng mga Brave app sa mga Linux device pagkatapos ng Disyembre 2022. Puwede mong tingnan kung may available na bagong bersyon.</translation>
+<translation id="423702950449472136">Hindi na bubukas ang mga lumang bersyon ng mga Crux app sa mga Linux device pagkatapos ng Disyembre 2022. Puwede mong tingnan kung may available na bagong bersyon.</translation>
 <translation id="8634348081024879304">Hindi mo na magagamit ang iyong virtual card sa Google Pay. <ph name="BEGIN_LINK"/>Matuto pa tungkol sa mga virtual card<ph name="END_LINK"/></translation>
 <translation id="8634703204743010992">Virtual na Keyboard ng ChromeOS</translation>
 <translation id="8635399646025169806">Panatilihin ang grupo ng tab?</translation>
@@ -9950,7 +9950,7 @@ Ilagay ang iyong key file sa ligtas na lugar. Kailangan mo ito upang lumikha ng 
 <translation id="8642577642520207435">Pahintulot sa camera ng <ph name="APP_NAME"/></translation>
 <translation id="8642900771896232685">2 segundo</translation>
 <translation id="8642947597466641025">Gawing Mas Malaki Ang Teksto</translation>
-<translation id="6529597483902964581">Posibleng mapanganib ang <ph name="FILE_NAME"/>. Ipadala sa Advanced na Proteksyon ng Brave para ma-scan?</translation>
+<translation id="6529597483902964581">Posibleng mapanganib ang <ph name="FILE_NAME"/>. Ipadala sa Advanced na Proteksyon ng Crux para ma-scan?</translation>
 <translation id="864423554496711319">Mga device na naka-save sa iyong account</translation>
 <translation id="8644655801811752511">Hindi puwedeng i-reset ang security key na ito. Subukang i-reset kaagad ang key pagkatapos itong ipasok.</translation>
 <translation id="8645354835496065562">Patuloy na payagan ang access sa sensor</translation>
@@ -9981,7 +9981,7 @@ Ilagay ang iyong key file sa ligtas na lugar. Kailangan mo ito upang lumikha ng 
 <translation id="8662671328352114214">Sumali sa <ph name="TYPE"/> network</translation>
 <translation id="8662795692588422978">Mga Tao</translation>
 <translation id="8662911384982557515">Baguhin ang iyong home page sa: <ph name="HOME_PAGE"/></translation>
-<translation id="8662978096466608964">Hindi maitakda ng Brave ang wallpaper.</translation>
+<translation id="8662978096466608964">Hindi maitakda ng Crux ang wallpaper.</translation>
 <translation id="8663099077749055505">Palaging i-block ang maraming awtomatikong pagda-download sa <ph name="HOST"/></translation>
 <translation id="8664389313780386848">&amp;Tingnan ang page source</translation>
 <translation id="8665110742939124773">Naglagay ka ng maling access code. Subukan ulit.</translation>
@@ -10009,7 +10009,7 @@ Ilagay ang iyong key file sa ligtas na lugar. Kailangan mo ito upang lumikha ng 
 <translation id="8678538439778360739">Na-encrypt ang data gamit ang iyong passphrase sa pag-sync noong <ph name="TIME"/>. Hindi kasama rito ang mga paraan ng pagbabayad at address mula sa Google Pay.</translation>
 <translation id="8678933587484842200">Paano mo gustong ilunsad ang application na ito?</translation>
 <translation id="8679054765393461130">Mati-trigger ng pag-render ng listahan ng pagpili ng network ang Wi-Fi na mag-scan nang madalas; posibleng maapektuhan nito ang performance ng iyong Wi-Fi network.</translation>
-<translation id="4251909665067750757">Mag-sign in upang makuha ang iyong mga bookmark, history, password at iba pang mga setting sa lahat ng iyong device. Awtomatiko ka ring masa-sign in sa iyong mga serbisyo ng Brave.</translation>
+<translation id="4251909665067750757">Mag-sign in upang makuha ang iyong mga bookmark, history, password at iba pang mga setting sa lahat ng iyong device. Awtomatiko ka ring masa-sign in sa iyong mga serbisyo ng Crux.</translation>
 <translation id="8681886425883659911">Bina-block ang mga ad sa mga site na kilalang nagpapakita ng mga nakakasagabal o nakakapanlinlang na ad</translation>
 <translation id="8682730193597992579">Nakakonekta na ang <ph name="PRINTER_NAME"/> at puwede nang gamitin</translation>
 <translation id="8683720831806477407">Saklaw ng Updater</translation>
@@ -10273,7 +10273,7 @@ Puwedeng kasama rito ang impormasyon tungkol sa naka-install na software, mga fi
 <translation id="8877448029301136595">[parent directory]</translation>
 <translation id="8879284080359814990">&amp;Ipakita Bilang Tab</translation>
 <translation id="8879921471468674457">Tandaan ang impormasyon sa pag-sign in</translation>
-<translation id="1470846537074844955">Maghan&amp;ap sa page na ito gamit ang Brave...</translation>
+<translation id="1470846537074844955">Maghan&amp;ap sa page na ito gamit ang Crux...</translation>
 <translation id="8880054210564666174">Hindi ma-download ang listahan ng contact. Pakisuri ang iyong koneksyon ng network, o <ph name="LINK_BEGIN"/>subukan ulit<ph name="LINK_END"/>.</translation>
 <translation id="8881020143150461183">Pakisubukan ulit. Para sa technical support, makipag-ugnayan sa <ph name="CARRIER_NAME"/>.</translation>
 <translation id="8881641623099832249">Hindi magagamit ng account na ito ang Gemini</translation>
@@ -10376,7 +10376,7 @@ Puwedeng kasama rito ang impormasyon tungkol sa naka-install na software, mga fi
 <translation id="8963117664422609631">Pumunta sa mga setting ng site</translation>
 <translation id="8964927371396953727">I-verify na ikaw ito para magamit at ma-save ang mga password sa iyong account, <ph name="ACCOUNT_EMAIL"/></translation>
 <translation id="8965037249707889821">Ilagay ang lumang password</translation>
-<translation id="3683930175091707015">Nagde-develop ng mga extension? Manatiling up to date sa <ph name="BEGIN_LINK"/>Ano'ng Bago<ph name="END_LINK"/> gamit ang developer documentation ng Extension ng Brave.</translation>
+<translation id="3683930175091707015">Nagde-develop ng mga extension? Manatiling up to date sa <ph name="BEGIN_LINK"/>Ano'ng Bago<ph name="END_LINK"/> gamit ang developer documentation ng Extension ng Crux.</translation>
 <translation id="8967427617812342790">Idagdag sa listahan ng babasahin</translation>
 <translation id="8968527460726243404">Pangsulat ng Larawan ng ChromeOS na System</translation>
 <translation id="8968766641738584599">I-save ang card</translation>
@@ -10455,7 +10455,7 @@ Puwedeng kasama rito ang impormasyon tungkol sa naka-install na software, mga fi
 <translation id="9011393886518328654">Mga tala sa pag-release</translation>
 <translation id="9012013036616593083">Hindi available ang Gemini sa ngayon. Subukan ulit sa ibang pagkakataon.</translation>
 <translation id="9012122671773859802">Tuloy-tuloy na igalaw ang screen habang gumagalaw ang mouse</translation>
-<translation id="9012585441087414258">Nagpoprotekta laban sa mga site, download, at extension na kilalang mapanganib. Kung may kahina-hinalang ginagawa ang isang page, ipinapadala sa Ligtas na Pag-browse sa Brave ang mga URL at bit ng content ng page.</translation>
+<translation id="9012585441087414258">Nagpoprotekta laban sa mga site, download, at extension na kilalang mapanganib. Kung may kahina-hinalang ginagawa ang isang page, ipinapadala sa Ligtas na Pag-browse sa Crux ang mga URL at bit ng content ng page.</translation>
 <translation id="9014206344398081366">Tutorial sa ChromeVox</translation>
 <translation id="9014674417732091912">Inilipat sa row <ph name="ROW_NUMBER"/></translation>
 <translation id="9015111999662965458">Para matiyak na magagamit nang ligtas ang device na ito, posibleng kailanganing tingnan ng iyong organisasyon ang impormasyon tungkol sa operating system, browser, mga setting nito, at kung anong software ang naka-install sa device</translation>
@@ -10499,7 +10499,7 @@ Puwedeng kasama rito ang impormasyon tungkol sa naka-install na software, mga fi
 <translation id="9042827002460091668">Tingnan ang iyong koneksyon sa internet at subukan ulit</translation>
 <translation id="9042893549633094279">Privacy at seguridad</translation>
 <translation id="9043264199499366189">Mag-subscribe sa mga ChromeOS Flex system event</translation>
-<translation id="41663655423711542">Makipag-ugnayan sa Support Team ng Brave para sa May Kapansanan</translation>
+<translation id="41663655423711542">Makipag-ugnayan sa Support Team ng Crux para sa May Kapansanan</translation>
 <translation id="9044646465488564462">Nabigong kumonekta sa network: <ph name="DETAILS"/></translation>
 <translation id="9045160989383249058">Inilipat ang iyong listahan ng babasahin sa bagong panel sa gilid. Subukan ito rito.</translation>
 <translation id="9048745018038487540">Piliin ang lahat ng font</translation>
@@ -10633,7 +10633,7 @@ Puwedeng kasama rito ang impormasyon tungkol sa naka-install na software, mga fi
 <translation id="9148058034647219655">Lumabas</translation>
 <translation id="9148126808321036104">Muling mag-sign in</translation>
 <translation id="9148963623915467028">Maa-access ng site na ito ang iyong lokasyon.</translation>
-<translation id="8612843065211540810">Magtanong sa Brave Tungkol sa Page na Ito</translation>
+<translation id="8612843065211540810">Magtanong sa Crux Tungkol sa Page na Ito</translation>
 <translation id="9149866541089851383">I-edit...</translation>
 <translation id="9150045010208374699">Gamitin ang iyong camera</translation>
 <translation id="9150079578948279438">Hindi maalis ang profile. Pakisubukan ulit o makipag-ugnayan sa iyong carrier para sa technical support.</translation>
@@ -10652,7 +10652,7 @@ Puwedeng kasama rito ang impormasyon tungkol sa naka-install na software, mga fi
     <ph name="BEGIN_LIST"/>
       <ph name="LIST_ITEM"/>Suriin ang mga network cable, modem, at router
       <ph name="LIST_ITEM"/>Kumonekta ulit sa Wi-Fi
-      <ph name="LIST_ITEM"/>Patakbuhin ang Mga Diagnostic sa Pagkakakonekta ng Brave
+      <ph name="LIST_ITEM"/>Patakbuhin ang Mga Diagnostic sa Pagkakakonekta ng Crux
     <ph name="END_LIST"/></translation>
 <translation id="9161172953291434881">Pinagkakatiwalaan mo ba ang site na ito sa iyong data?</translation>
 <translation id="9165856803582999927">I-scan ang QR code na ito gamit ang camera sa device kung saan mo gustong gawin at i-save ang iyong passkey para sa <ph name="APP_NAME"/></translation>
@@ -10684,7 +10684,7 @@ Puwedeng kasama rito ang impormasyon tungkol sa naka-install na software, mga fi
 <translation id="9186743636216815027">{NUM_APPS,plural,offset:2 =1{Puwedeng i-record ng iyong administrator ang screen mo gamit ang <ph name="APP0_NAME"/>. Hindi ka aabisuhan kapag nagsimula na ang pag-record.}=2{Puwedeng i-record ng iyong administrator ang screen mo gamit ang <ph name="APP0_NAME"/> at <ph name="APP1_NAME"/>. Hindi ka aabisuhan kapag nagsimula na ang pag-record.}=3{Puwedeng i-record ng iyong administrator ang screen mo gamit ang <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/>, at 1 pang app. Hindi ka aabisuhan kapag nagsimula na ang pag-record.}one{Puwedeng i-record ng iyong administrator ang screen mo gamit ang <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/>, at # pang app. Hindi ka aabisuhan kapag nagsimula na ang pag-record.}other{Puwedeng i-record ng iyong administrator ang screen mo gamit ang <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/>, at # pang app. Hindi ka aabisuhan kapag nagsimula na ang pag-record.}}</translation>
 <translation id="9187967020623675250">Hindi magkatugma ang mga key. Pumindot ng anumang key para <ph name="RESPONSE"/>.</translation>
 <translation id="9192019773545828776">Makarinig ng pasalitang feedback para magamit mo ang iyong device nang hindi tumitingin sa screen. Available ang braille na feedback gamit ang isang nakakonektang device. Gamitin ang Ctrl + Alt + Z para i-on at i-off ang ChromeVox. Gamitin ang Search + Pakaliwang arrow o Pakanang arrow para mag-navigate. Gamitin ang Search + Space para pumili (mag-activate).</translation>
-<translation id="6436745840109002184">Kapag nilimitahan ng iyong organisasyon ang pag-save sa Brave sync chain mo, hindi ka puwedeng mag-share ng o sumali sa mga grupo ng tab</translation>
+<translation id="6436745840109002184">Kapag nilimitahan ng iyong organisasyon ang pag-save sa Crux sync chain mo, hindi ka puwedeng mag-share ng o sumali sa mga grupo ng tab</translation>
 <translation id="9197456336762295195">I-scan ang QR code na ito gamit ang camera sa device na may passkey mo para sa google.com</translation>
 <translation id="919840898042157087">Static na paggalaw</translation>
 <translation id="9199503643457729322">I-click para mag-navigate paalis sa Gabay sa Privacy.</translation>
@@ -10764,9 +10764,9 @@ Puwedeng kasama rito ang impormasyon tungkol sa naka-install na software, mga fi
 <translation id="961856697154696964">I-delete ang browsing data</translation>
 <translation id="962802172452141067">Folder tree ng bookmark</translation>
 <translation id="963000966785016697">Hanapin ang larawan gamit ang <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
-<translation id="964286338916298286">Na-disable ng iyong IT administrator ang Brave Goodies para sa device mo.</translation>
+<translation id="964286338916298286">Na-disable ng iyong IT administrator ang Crux Goodies para sa device mo.</translation>
 <translation id="964790508619473209">Arrangement ng screen</translation>
-<translation id="1959581454088301212">Magtanong sa Brave tungkol sa nakaraang tab: <ph name="TAB_TITLE"/></translation>
+<translation id="1959581454088301212">Magtanong sa Crux tungkol sa nakaraang tab: <ph name="TAB_TITLE"/></translation>
 <translation id="2319987523713598165">Mag-ulat ng isyu sa Crux Cast</translation>
 <translation id="966588271015727539">Pumili ng bluetooth na braille display</translation>
 <translation id="96756691973639907">Higit pang pagkilos para sa <ph name="MODULE_NAME"/></translation>
@@ -10810,7 +10810,7 @@ Puwedeng kasama rito ang impormasyon tungkol sa naka-install na software, mga fi
 <translation id="995755448277384931">Magdagdag ng IBAN</translation>
 <translation id="996250603853062861">Itinataguyod ang secure na koneksyon...</translation>
 <translation id="997143476478634194">Awtomatikong susundin ng mga site ang setting na ito kapag bumisita ka sa mga ito. Karaniwang nagpapadala ng mga notification ang mga site para ipaalam sa iyo ang tungkol sa breaking news o mga mensahe sa chat.</translation>
-<translation id="3285581355655524751">I-on ang <ph name="LINK1_BEGIN"/>Brave Sync<ph name="LINK1_END"/> para gamitin ang Wi-Fi Sync. <ph name="LINK2_BEGIN"/>Matuto pa<ph name="LINK2_END"/></translation>
+<translation id="6403455764917686926">I-on ang <ph name="LINK1_BEGIN"/>Crux Sync<ph name="LINK1_END"/> para gamitin ang Wi-Fi Sync. <ph name="LINK2_BEGIN"/>Matuto pa<ph name="LINK2_END"/></translation>
 <translation id="998347228911661591">I-sync ang iyong mga grupo ng tab</translation>
 <translation id="998747458861718449">Surii&amp;n</translation>
 <translation id="998852291477823323">Hindi pinayagan ng na-configure na patakaran ang aksyon.</translation>

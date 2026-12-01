@@ -1,12 +1,12 @@
 diff --git a/third_party/blink/renderer/core/BUILD.gn b/third_party/blink/renderer/core/BUILD.gn
-index bf9c2c4b6485a2cf28df4daffb56673d52779a91..4fbae68386ce9f2b101a8d13548560950bcdf104 100644
+index bf9c2c4b6485a2cf28df4daffb56673d52779a91..bad74d7fa7c242a933aeabd80d4e27350f80ca0e 100644
 --- a/third_party/blink/renderer/core/BUILD.gn
 +++ b/third_party/blink/renderer/core/BUILD.gn
 @@ -264,6 +264,7 @@ component("core") {
      "core_initializer.cc",
      "core_initializer.h",
    ]
-+  sources += brave_blink_renderer_core_sources
++  sources += crux_blink_renderer_core_sources
  
    sources += blink_core_sources_bindings
  
@@ -14,7 +14,7 @@ index bf9c2c4b6485a2cf28df4daffb56673d52779a91..4fbae68386ce9f2b101a8d1354856095
      "//url",
      "//v8",
    ]
-+  public_deps += brave_blink_renderer_core_public_deps
++  public_deps += crux_blink_renderer_core_public_deps
  
    if (is_mac) {
      public_deps += [ "//ui/gfx" ]
@@ -22,7 +22,7 @@ index bf9c2c4b6485a2cf28df4daffb56673d52779a91..4fbae68386ce9f2b101a8d1354856095
      "//ui/gfx/geometry:geometry_skia",
      "//ui/strings",
    ]
-+  deps += brave_blink_renderer_core_deps
++  deps += crux_blink_renderer_core_deps
  
    if (is_mac) {
      deps += [ "//ui/base/mojom" ]
@@ -30,7 +30,7 @@ index bf9c2c4b6485a2cf28df4daffb56673d52779a91..4fbae68386ce9f2b101a8d1354856095
        "Carbon.framework",
      ]
    }
-+  visibility += brave_blink_renderer_core_visibility
++  visibility += crux_blink_renderer_core_visibility
  }
  
  # Isolate loader/resource/font_resource.{h,cc} from component("core") because

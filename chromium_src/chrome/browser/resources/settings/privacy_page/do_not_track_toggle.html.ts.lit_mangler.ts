@@ -6,7 +6,7 @@
 import { mangle } from 'lit_mangler'
 
 mangle((root) => {
-  // Separates the toggle from the row above it on Brave's privacy page.
+  // Separates the toggle from the row above it on Crux's privacy page.
   const toggle = root.getElementById('toggle')
   if (!toggle) {
     throw new Error(`[Settings] Do Not Track toggle: couldn't find #toggle`)

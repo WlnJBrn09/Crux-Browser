@@ -13,10 +13,10 @@
 #include "base/memory/scoped_refptr.h"
 #include "base/path_service.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/ephemeral_storage/ephemeral_storage_service_factory.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_utils.h"
-#include "brave/components/constants/brave_paths.h"
-#include "brave/components/ephemeral_storage/ephemeral_storage_service.h"
+#include "crux/browser/ephemeral_storage/ephemeral_storage_service_factory.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_utils.h"
+#include "crux/components/constants/crux_paths.h"
+#include "crux/components/ephemeral_storage/ephemeral_storage_service.h"
 #include "chrome/browser/content_settings/host_content_settings_map_factory.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_commands.h"
@@ -119,7 +119,7 @@ std::string AsString(StorageType t) {
 }  // namespace
 
 // This test suite recreates the behavior of the ephemeral storage tests
-// available on Brave's QA test pages, whose source is located at
+// available on Crux's QA test pages, whose source is located at
 // https://github.com/brave-experiments/qa-test-pages
 //
 // The tests check four types of storage across four different storage
@@ -142,15 +142,15 @@ class EphemeralStorageQaBrowserTest : public InProcessBrowserTest {
   EphemeralStorageQaBrowserTest()
       : https_server_(net::EmbeddedTestServer::TYPE_HTTPS) {
     scoped_feature_list_.InitWithFeatures(
-        {net::features::kBraveFirstPartyEphemeralStorage,
-         net::features::kBraveForgetFirstPartyStorage},
+        {net::features::kCruxFirstPartyEphemeralStorage,
+         net::features::kCruxForgetFirstPartyStorage},
         {});
   }
 
   void SetUpOnMainThread() override {
     InProcessBrowserTest::SetUpOnMainThread();
     base::FilePath test_data_dir;
-    base::PathService::Get(brave::DIR_TEST_DATA, &test_data_dir);
+    base::PathService::Get(crux::DIR_TEST_DATA, &test_data_dir);
     embedded_test_server()->ServeFilesFromDirectory(
         test_data_dir.Append(FILE_PATH_LITERAL("ephemeral-storage")));
     content::SetupCrossSiteRedirector(embedded_test_server());
@@ -199,8 +199,8 @@ class EphemeralStorageQaBrowserTest : public InProcessBrowserTest {
         "profile.default_content_setting_values.cookies", setting);
   }
 
-  void SetCookieControlType(brave_shields::ControlType control_type) {
-    brave_shields::SetCookieControlType(
+  void SetCookieControlType(crux_shields::ControlType control_type) {
+    crux_shields::SetCookieControlType(
         content_settings(), browser()->GetProfile()->GetPrefs(), control_type,
         embedded_test_server()->GetURL("dev-pages.brave.software",
                                        kEphemeralStorageTestPage));
@@ -802,7 +802,7 @@ IN_PROC_BROWSER_TEST_F(EphemeralStorageQaBrowserTest,
                        CookiesAllowedNewPageResetSessionSetPerDomain) {
   // Set the cookie control type to allow for the test page's domain (not
   // browser-wide!).
-  SetCookieControlType(brave_shields::ControlType::ALLOW);
+  SetCookieControlType(crux_shields::ControlType::ALLOW);
 
   SetupTestPage();
 

@@ -37,10 +37,10 @@ _COMMENT_EXTENSIONS: frozenset[str] = CPP_EXTENSIONS | frozenset(
 # Extensions whose files contain GN references in double-quoted strings.
 _GN_EXTENSIONS: frozenset[str] = frozenset({'.gn', '.gni'})
 
-# Walk filter rules, relative to the brave-core root.
+# Walk filter rules, relative to the crux-core root.
 # Each entry is '+' (include) or '-' (exclude) followed by a path.
 # Bare-name patterns (no '/') match any directory component at any depth.
-# Path patterns match from the brave-core root as a prefix.
+# Path patterns match from the crux-core root as a prefix.
 # Longer (more specific) patterns take precedence over shorter ones.
 SEARCH_EXCLUDE_DIRS: tuple[str, ...] = (
     '-__pycache__',
@@ -62,7 +62,7 @@ _EXCLUDE_RULES: list[tuple[bool, str]] = sorted(
 
 
 def _is_path_excluded(rel_posix: str) -> bool:
-    """Returns True if this brave-core-relative path is excluded by rules."""
+    """Returns True if this crux-core-relative path is excluded by rules."""
     for include, pattern in _EXCLUDE_RULES:
         if '/' in pattern:
             matched = rel_posix == pattern or rel_posix.startswith(
@@ -95,8 +95,8 @@ def _should_walk_dir(rel_posix: str) -> bool:
 def compute_guard(src_relative_path: Path | str) -> str:
     """Derives the #ifndef guard token from a path relative to src/.
 
-    E.g. "brave/chromium_src/crypto/aead.h"
-         -> "BRAVE_CHROMIUM_SRC_CRYPTO_AEAD_H_"
+    E.g. "crux/chromium_src/crypto/aead.h"
+         -> "CRUX_CHROMIUM_SRC_CRYPTO_AEAD_H_"
     """
     filename = Path(src_relative_path).as_posix()
     guard = filename.upper() + '_'
@@ -196,7 +196,7 @@ def update_shadow_include(
 
 
 def update_references(old_path: Path, new_path: Path) -> None:
-    """Rewrites all references to old_path across the brave-core tree.
+    """Rewrites all references to old_path across the crux-core tree.
 
     Handles:
     - #include / #import directives (quoted and angle-bracket) in C++/.mojom
@@ -241,7 +241,7 @@ def update_references(old_path: Path, new_path: Path) -> None:
 
     java_rename = _JavaClassRename.from_paths(old_path, new_path)
 
-    for fpath in walk_brave_core():
+    for fpath in walk_crux_core():
         ext = fpath.suffix.lower()
         # ProGuard `.flags` name classes by their dotted name too.
         if ext in ('.java', '.flags'):
@@ -278,11 +278,11 @@ def update_references(old_path: Path, new_path: Path) -> None:
 
     # Update BUILD.gn / .gni source-list entries in the ancestor chain.
     old_abs = (repository.chromium.root / old_posix).resolve()
-    brave_root = repository.brave.root.resolve()
-    if not old_abs.is_relative_to(brave_root):
+    crux_root = repository.crux.root.resolve()
+    if not old_abs.is_relative_to(crux_root):
         return
     new_abs = (repository.chromium.root / new_posix).resolve()
-    _update_build_ancestors(old_abs, new_abs, brave_root)
+    _update_build_ancestors(old_abs, new_abs, crux_root)
 
 
 def patch_name_for(chromium_path: Path | str) -> str:
@@ -299,14 +299,14 @@ def patch_name_for(chromium_path: Path | str) -> str:
 # ---------------------------------------------------------------------------
 
 
-def walk_brave_core() -> Iterator[Path]:
-    """Yields every non-excluded file path under brave-core.
+def walk_crux_core() -> Iterator[Path]:
+    """Yields every non-excluded file path under crux-core.
 
     Honours SEARCH_EXCLUDE_DIRS and SEARCH_EXCLUDE_EXTENSIONS via
     _should_walk_dir / _is_path_excluded.
     """
-    for dirpath, dirnames, filenames in os.walk(repository.brave.root):
-        rel_dir = Path(dirpath).relative_to(repository.brave.root).as_posix()
+    for dirpath, dirnames, filenames in os.walk(repository.crux.root):
+        rel_dir = Path(dirpath).relative_to(repository.crux.root).as_posix()
         dirnames[:] = [
             d
             for d in dirnames
@@ -333,7 +333,7 @@ class _JavaClassRename:
 
     Packages are derived from paths, assuming the package directories start
     at the first `org` or `com` component, as they do throughout Chromium and
-    brave-core.
+    crux-core.
     """
 
     _PACKAGE_ROOTS = ('org', 'com')
@@ -425,7 +425,7 @@ def _gn_token_re(prefix: str) -> re.Pattern[str]:
 
 
 def _update_gn_references(old_path: Path, new_path: Path) -> None:
-    """Rewrites quoted GN references in .gn/.gni files across brave-core.
+    """Rewrites quoted GN references in .gn/.gni files across crux-core.
 
     Scope is keyed off the moved file's name/extension:
       - BUILD.gn -> directory rename: rewrite root references
@@ -458,7 +458,7 @@ def _update_gn_references(old_path: Path, new_path: Path) -> None:
         root_sub = '"' + new_root
         old_abs_dir = repository.chromium.root / old_dir
         new_abs_dir = repository.chromium.root / new_dir
-        for fpath in walk_brave_core():
+        for fpath in walk_crux_core():
             if fpath.suffix not in _GN_EXTENSIONS:
                 continue
             content = fpath.read_bytes().decode('utf-8')
@@ -504,13 +504,13 @@ def _update_gn_references(old_path: Path, new_path: Path) -> None:
     old_quoted = f'"//{old_path.as_posix()}"'
     new_quoted = f'"//{new_path.as_posix()}"'
     # Java source lists also spell a file from `src` up, as
-    # `"../../brave/android/java/...java"` in `brave_java_sources.gni`.
+    # `"../../crux/android/java/...java"` in `crux_java_sources.gni`.
     relative = (
         re.compile(r'"((?:\.\./)+)' + re.escape(old_path.as_posix()) + '"')
         if suffix == '.java'
         else None
     )
-    for fpath in walk_brave_core():
+    for fpath in walk_crux_core():
         if fpath.suffix not in _GN_EXTENSIONS:
             continue
         content = fpath.read_bytes().decode('utf-8')
@@ -524,7 +524,7 @@ def _update_gn_references(old_path: Path, new_path: Path) -> None:
 
 
 def _update_build_ancestors(
-    old_abs: Path, new_abs: Path, brave_root: Path
+    old_abs: Path, new_abs: Path, crux_root: Path
 ) -> None:
     """Updates BUILD.gn/.gni entries in the ancestor dirs of old_abs."""
     cur = old_abs.parent
@@ -542,10 +542,10 @@ def _update_build_ancestors(
                 ):
                     continue
                 _update_build_entries(build_file, cur, old_abs, new_abs)
-        if cur == brave_root:
+        if cur == crux_root:
             break
         parent = cur.parent
-        if not (parent == brave_root or parent.is_relative_to(brave_root)):
+        if not (parent == crux_root or parent.is_relative_to(crux_root)):
             break
         cur = parent
 

@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_DOUBLE_FETCHER_H_
-#define BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_DOUBLE_FETCHER_H_
+#ifndef CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_DOUBLE_FETCHER_H_
+#define CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_DOUBLE_FETCHER_H_
 
 #include <memory>
 #include <optional>
@@ -12,8 +12,8 @@
 
 #include "base/memory/raw_ptr.h"
 #include "base/values.h"
-#include "brave/components/brave_search/browser/backup_results_service.h"
-#include "brave/components/web_discovery/browser/request_queue.h"
+#include "crux/components/crux_search/browser/backup_results_service.h"
+#include "crux/components/web_discovery/browser/request_queue.h"
 #include "url/gurl.h"
 
 class PrefService;
@@ -38,7 +38,7 @@ class DoubleFetcher {
                                    std::optional<std::string> response_body)>;
   DoubleFetcher(PrefService* profile_prefs,
                 network::SharedURLLoaderFactory* shared_url_loader_factory,
-                brave_search::BackupResultsService* backup_results_service,
+                crux_search::BackupResultsService* backup_results_service,
                 FetchedCallback callback);
   ~DoubleFetcher();
 
@@ -56,7 +56,7 @@ class DoubleFetcher {
                            std::optional<std::string> response_body);
   void OnRenderedResponse(
       const GURL& url,
-      std::optional<brave_search::BackupResultsService::BackupResults> results);
+      std::optional<crux_search::BackupResultsService::BackupResults> results);
   void OnRequestComplete(const GURL& url,
                          std::optional<int> response_code,
                          std::optional<std::string> response_body);
@@ -64,7 +64,7 @@ class DoubleFetcher {
   raw_ptr<PrefService> profile_prefs_;
   raw_ptr<network::SharedURLLoaderFactory> shared_url_loader_factory_;
   std::unique_ptr<network::SimpleURLLoader> url_loader_;
-  raw_ptr<brave_search::BackupResultsService> backup_results_service_;
+  raw_ptr<crux_search::BackupResultsService> backup_results_service_;
 
   RequestQueue request_queue_;
 
@@ -75,4 +75,4 @@ class DoubleFetcher {
 
 }  // namespace web_discovery
 
-#endif  // BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_DOUBLE_FETCHER_H_
+#endif  // CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_DOUBLE_FETCHER_H_

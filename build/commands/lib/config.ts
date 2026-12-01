@@ -37,7 +37,7 @@ type UpdateOptions = buildOptions.BuildDirOptions
 const validTargetOSValues = ['android', 'ios', 'linux', 'mac', 'win'] as const
 type TargetOS = (typeof validTargetOSValues)[number]
 
-const braveCoreDir = path.join(rootDir, 'src', 'brave')
+const cruxCoreDir = path.join(rootDir, 'src', 'crux')
 
 // TODO(http://brave.dev/b/56449): Experimental implementation for integration
 // with our bots generator.
@@ -68,7 +68,7 @@ export class Config {
   isChromium: boolean = false
   scriptDir: string
   srcDir: string
-  braveCoreDir: string
+  cruxCoreDir: string
   buildToolsDir: string
   resourcesDir: string
   gclientFile: string
@@ -84,8 +84,8 @@ export class Config {
   signature_generator: string
   extraNinjaOpts: string[]
   sisoJobsLimit: number | undefined
-  braveAndroidPkcs11Provider: string
-  braveAndroidPkcs11Alias: string
+  cruxAndroidPkcs11Provider: string
+  cruxAndroidPkcs11Alias: string
   use_libfuzzer: boolean
   androidAabToApk: boolean
 
@@ -118,7 +118,7 @@ export class Config {
   static load(builder?: Builder, dotenvConfig?: NodeJS.Dict<string>): Config {
     return new Config(
       new EnvConfig(
-        braveCoreDir,
+        cruxCoreDir,
         dotenvConfig,
         builder ? BUILDER_ALLOWED_DOTENV_KEYS : undefined,
       ),
@@ -134,20 +134,20 @@ export class Config {
     this.#builder = builder
     this.internalDepsUrl =
       'https://vhemnu34de4lf5cj6bx2wwshyy0egdxk.lambda-url.us-west-2.on.aws'
-    this.buildTargets = ['brave']
+    this.buildTargets = ['crux']
     this.rootDir = rootDir
     this.isUniversalBinary = false
     this.isChromium = false
     this.scriptDir = path.join(this.rootDir, 'scripts')
     this.srcDir = path.join(this.rootDir, 'src')
-    this.braveCoreDir = braveCoreDir
+    this.cruxCoreDir = cruxCoreDir
     this.buildToolsDir = path.join(this.srcDir, 'build')
     this.resourcesDir = path.join(this.rootDir, 'resources')
     this.gclientFile = path.join(this.rootDir, '.gclient')
     this.gerritMirrorsUser =
-      process.env.BRAVE_USE_GERRIT_MIRRORS_USER || undefined
+      process.env.CRUX_USE_GERRIT_MIRRORS_USER || undefined
     this.gerritMirrorGitConfig = path.join(
-      this.braveCoreDir,
+      this.cruxCoreDir,
       '.gitconfig_gerrit_mirror_redirect',
     )
     this.gypTargetArch = 'x64'
@@ -167,8 +167,8 @@ export class Config {
       ) || ''
     this.extraNinjaOpts = []
     this.sisoJobsLimit = undefined
-    this.braveAndroidPkcs11Provider = ''
-    this.braveAndroidPkcs11Alias = ''
+    this.cruxAndroidPkcs11Provider = ''
+    this.cruxAndroidPkcs11Alias = ''
     this.use_libfuzzer = false
     this.androidAabToApk = false
 
@@ -321,11 +321,11 @@ export class Config {
   get ignorePatchVersionNumber(): boolean {
     if (this.#builder) {
       return (
-        this.#builder.spec.brave_config?.ignore_patch_version_number ?? false
+        this.#builder.spec.crux_config?.ignore_patch_version_number ?? false
       )
     }
     return (
-      !this.isBraveReleaseBuild()
+      !this.isCruxReleaseBuild()
       && this.#envConfig.getBoolean(['ignore_patch_version_number'], !isCI)
     )
   }
@@ -334,16 +334,16 @@ export class Config {
     return this.#envConfig.getBoolean(['use_dummy_lastchange'], true)
   }
 
-  get braveVersion(): string {
-    return this.#getBraveVersion()
+  get cruxVersion(): string {
+    return this.#getCruxVersion()
   }
 
-  get braveIOSMarketingPatchVersion(): string | undefined {
-    return this.#envConfig.getString(['brave_ios_marketing_version_patch'], '')
+  get cruxIOSMarketingPatchVersion(): string | undefined {
+    return this.#envConfig.getString(['crux_ios_marketing_version_patch'], '')
   }
 
   get releaseTag(): string | undefined {
-    return this.braveVersion.split('+')[0]
+    return this.cruxVersion.split('+')[0]
   }
 
   get mac_signing_identifier(): string | undefined {
@@ -384,8 +384,8 @@ export class Config {
     return this.#envConfig.getString(['notary_password'])
   }
 
-  get isBraveOriginBranded(): boolean | undefined {
-    return this.#envConfig.getBoolean(['is_brave_origin_branded'])
+  get isCruxOriginBranded(): boolean | undefined {
+    return this.#envConfig.getBoolean(['is_crux_origin_branded'])
   }
 
   // Parent cache directory for all internal caches (git, siso, vpython).
@@ -437,7 +437,7 @@ export class Config {
 
   get extraGnGenOpts(): string {
     return this.#value('extraGnGenOpts', () =>
-      this.#envConfig.getString(['brave_extra_gn_gen_opts'], ''),
+      this.#envConfig.getString(['crux_extra_gn_gen_opts'], ''),
     )
   }
 
@@ -462,28 +462,28 @@ export class Config {
     this.#set('sisoCacheDir', value)
   }
 
-  get braveAndroidSafeBrowsingApiKey(): string | undefined {
-    return this.#envConfig.getString(['brave_safebrowsing_api_key'])
+  get cruxAndroidSafeBrowsingApiKey(): string | undefined {
+    return this.#envConfig.getString(['crux_safebrowsing_api_key'])
   }
 
-  get braveAndroidDeveloperOptionsCode(): string | undefined {
-    return this.#envConfig.getString(['brave_android_developer_options_code'])
+  get cruxAndroidDeveloperOptionsCode(): string | undefined {
+    return this.#envConfig.getString(['crux_android_developer_options_code'])
   }
 
-  get braveAndroidKeystorePath(): string | undefined {
-    return this.#envConfig.getString(['brave_android_keystore_path'])
+  get cruxAndroidKeystorePath(): string | undefined {
+    return this.#envConfig.getString(['crux_android_keystore_path'])
   }
 
-  get braveAndroidKeystoreName(): string | undefined {
-    return this.#envConfig.getString(['brave_android_keystore_name'])
+  get cruxAndroidKeystoreName(): string | undefined {
+    return this.#envConfig.getString(['crux_android_keystore_name'])
   }
 
-  get braveAndroidKeystorePassword(): string | undefined {
-    return this.#envConfig.getString(['brave_android_keystore_password'])
+  get cruxAndroidKeystorePassword(): string | undefined {
+    return this.#envConfig.getString(['crux_android_keystore_password'])
   }
 
-  get braveAndroidKeyPassword(): string | undefined {
-    return this.#envConfig.getString(['brave_android_key_password'])
+  get cruxAndroidKeyPassword(): string | undefined {
+    return this.#envConfig.getString(['crux_android_key_password'])
   }
 
   get useRemoteExec(): boolean {
@@ -510,24 +510,24 @@ export class Config {
     return this.#envConfig.getBoolean(['rbe_readonly'], false)
   }
 
-  get useBraveHermeticToolchain(): boolean {
-    return this.#value('useBraveHermeticToolchain', () =>
+  get useCruxHermeticToolchain(): boolean {
+    return this.#value('useCruxHermeticToolchain', () =>
       this.#builder
-        ? (this.#builder.spec.brave_config?.use_brave_hermetic_toolchain
+        ? (this.#builder.spec.crux_config?.use_crux_hermetic_toolchain
           ?? false)
         : this.#envConfig.getBoolean(
-            ['use_brave_hermetic_toolchain'],
+            ['use_crux_hermetic_toolchain'],
             this.rbeService.includes('.brave.com:'),
           ),
     )
   }
 
-  set useBraveHermeticToolchain(value: boolean) {
-    this.#set('useBraveHermeticToolchain', value)
+  set useCruxHermeticToolchain(value: boolean) {
+    this.#set('useCruxHermeticToolchain', value)
   }
 
-  get braveIOSDeveloperOptionsCode(): string | undefined {
-    return this.#envConfig.getString(['brave_ios_developer_options_code'])
+  get cruxIOSDeveloperOptionsCode(): string | undefined {
+    return this.#envConfig.getString(['crux_ios_developer_options_code'])
   }
 
   get is_asan(): boolean | undefined {
@@ -601,7 +601,7 @@ export class Config {
         }
       }
       return {
-        'checkout_pgo_profiles': this.isBraveReleaseBuild(),
+        'checkout_pgo_profiles': this.isCruxReleaseBuild(),
         ...reapiVars,
         ...(this.is_msan ? { 'checkout_instrumented_libraries': true } : {}),
         ...packageVars,
@@ -617,19 +617,19 @@ export class Config {
     return this.buildConfig === 'Release'
   }
 
-  isBraveReleaseBuild() {
+  isCruxReleaseBuild() {
     if (this.#builder) {
-      return this.#builder.spec.brave_config?.is_brave_release_build ?? false
+      return this.#builder.spec.crux_config?.is_crux_release_build ?? false
     }
-    const isBraveReleaseBuildValue = this.#envConfig.getNumber([
-      'is_brave_release_build',
+    const isCruxReleaseBuildValue = this.#envConfig.getNumber([
+      'is_crux_release_build',
     ])
-    if (isBraveReleaseBuildValue !== undefined) {
+    if (isCruxReleaseBuildValue !== undefined) {
       assert(
-        isBraveReleaseBuildValue === 0 || isBraveReleaseBuildValue === 1,
-        'Bad is_brave_release_build value (should be 0 or 1)',
+        isCruxReleaseBuildValue === 0 || isCruxReleaseBuildValue === 1,
+        'Bad is_crux_release_build value (should be 0 or 1)',
       )
-      return isBraveReleaseBuildValue === 1
+      return isCruxReleaseBuildValue === 1
     }
 
     return false
@@ -682,21 +682,6 @@ export class Config {
     )
   }
 
-  getBraveLogoIconName() {
-    const prefix = this.isBraveOriginBranded ? 'brave-origin' : 'brave-icon'
-    let iconName = `${prefix}-dev-color.svg`
-    if (this.isBraveReleaseBuild()) {
-      if (this.channel === 'beta') {
-        iconName = `${prefix}-beta-color.svg`
-      } else if (this.channel === 'nightly') {
-        iconName = `${prefix}-nightly-color.svg`
-      } else {
-        iconName = `${prefix}-release-color.svg`
-      }
-    }
-    return iconName
-  }
-
   shouldSign() {
     if (
       this.skip_signing
@@ -707,7 +692,7 @@ export class Config {
     }
 
     if (this.targetOS === 'android') {
-      return this.braveAndroidKeystorePath !== undefined
+      return this.cruxAndroidKeystorePath !== undefined
     }
 
     if (this.targetOS === 'mac') {
@@ -942,7 +927,7 @@ export class Config {
     if (options.xcode_gen) {
       assert(process.platform === 'darwin' || options.target_os === 'ios')
       if (options.xcode_gen === 'ios') {
-        this.xcode_gen_target = '//brave/ios:*'
+        this.xcode_gen_target = '//crux/ios:*'
       } else {
         this.xcode_gen_target = options.xcode_gen
       }
@@ -992,11 +977,11 @@ export class Config {
     }
 
     if (options.pkcs11Provider) {
-      this.braveAndroidPkcs11Provider = options.pkcs11Provider
+      this.cruxAndroidPkcs11Provider = options.pkcs11Provider
     }
 
     if (options.pkcs11Alias) {
-      this.braveAndroidPkcs11Alias = options.pkcs11Alias
+      this.cruxAndroidPkcs11Alias = options.pkcs11Alias
     }
   }
 
@@ -1045,16 +1030,16 @@ export class Config {
     }
   }
 
-  #getBraveVersion() {
-    const braveVersion = this.#envConfig.getPackageVersion()
+  #getCruxVersion() {
+    const cruxVersion = this.#envConfig.getPackageVersion()
     if (!this.ignorePatchVersionNumber) {
-      return braveVersion
+      return cruxVersion
     }
 
-    const braveVersionParts = braveVersion.split('.')
-    assert(braveVersionParts.length === 3)
-    braveVersionParts[2] = '0'
-    return braveVersionParts.join('.')
+    const cruxVersionParts = cruxVersion.split('.')
+    assert(cruxVersionParts.length === 3)
+    cruxVersionParts[2] = '0'
+    return cruxVersionParts.join('.')
   }
 
   get defaultOptions(): ExecOptions {
@@ -1078,7 +1063,7 @@ export class Config {
     if (this.targetOS === 'mac' && process.platform !== 'darwin') {
       const crossCompilePath = path.join(
         this.srcDir,
-        'brave',
+        'crux',
         'build',
         'mac',
         'cross_compile',
@@ -1087,9 +1072,9 @@ export class Config {
       env = this.addPathToEnv(env, crossCompilePath, true)
     }
     const pythonPaths = [
-      ['brave', 'script'],
+      ['crux', 'script'],
       ['tools', 'grit', 'grit', 'extern'],
-      ['brave', 'vendor', 'requests'],
+      ['crux', 'vendor', 'requests'],
       ['build'],
     ]
     pythonPaths.forEach((p) => {
@@ -1103,24 +1088,24 @@ export class Config {
       // https://peps.python.org/pep-0540/
       env.PYTHONUTF8 = '1'
     }
-    env.TARGET_ARCH = this.gypTargetArch // for brave scripts
+    env.TARGET_ARCH = this.gypTargetArch // for crux scripts
     env.RUSTUP_HOME = path.join(this.srcDir, 'third_party', 'rust-toolchain')
     // Fix `gclient runhooks` - broken since depot_tools a7b20b34f85432b5958963b75edcedfef9cf01fd
     env.GSUTIL_ENABLE_LUCI_AUTH = '0'
 
     if (this.channel) {
-      env.BRAVE_CHANNEL = this.channel
+      env.CRUX_CHANNEL = this.channel
     }
 
     if (this.cacheDir) {
       env.VPYTHON_VIRTUALENV_ROOT = this.resolveCacheDir('vpython')
     }
 
-    if (!this.useBraveHermeticToolchain) {
+    if (!this.useCruxHermeticToolchain) {
       env.DEPOT_TOOLS_WIN_TOOLCHAIN = '0'
     } else {
       // Use hermetic toolchain only internally.
-      env.USE_BRAVE_HERMETIC_TOOLCHAIN = '1'
+      env.USE_CRUX_HERMETIC_TOOLCHAIN = '1'
       env.DEPOT_TOOLS_WIN_TOOLCHAIN = '1'
       env.GYP_MSVS_HASH_3bfcb536c8 = '3dce9a2ec1'
       env.DEPOT_TOOLS_WIN_TOOLCHAIN_BASE_URL = `${this.internalDepsUrl}/windows-hermetic-toolchain/`
@@ -1153,7 +1138,7 @@ export class Config {
       )
 
       // Autoninja generates -j value when RBE is enabled, adjust limits for
-      // Brave-specific setup.
+      // Crux-specific setup.
       Config.#capEnvNumber(env, 'NINJA_CORE_MULTIPLIER', 20)
       Config.#capEnvNumber(env, 'NINJA_CORE_LIMIT', kRemoteLimit)
 

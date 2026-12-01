@@ -1,0 +1,152 @@
+# Copyright (c) 2021 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/crux_vpn/common/buildflags/buildflags.gni")
+
+assert(enable_crux_vpn)
+
+# Browser sources shared between v1 and v2 implementations.
+static_library("browser") {
+  sources = [
+    "crux_vpn_service.cc",
+    "crux_vpn_service.h",
+    "crux_vpn_service_observer.cc",
+    "crux_vpn_service_observer.h",
+  ]
+
+  public_deps = [
+    "//base",
+    "//crux/components/crux_vpn/common/mojom",
+    "//crux/components/skus/browser",
+    "//components/keyed_service/core",
+    "//mojo/public/cpp/bindings",
+  ]
+
+  deps = [ "//crux/components/crux_vpn/common" ]
+}
+
+static_library("v1_helper") {
+  sources = [
+    "crux_vpn_service_helper.cc",
+    "crux_vpn_service_helper.h",
+  ]
+
+  public_deps = [ "//crux/components/crux_vpn/common/mojom" ]
+
+  deps = [
+    "//base",
+    "//crux/components/crux_vpn/common",
+    "//crux/components/skus/browser",
+    "//components/prefs",
+  ]
+}
+
+static_library("v1_utils") {
+  sources = [
+    "crux_vpn_metrics.cc",
+    "crux_vpn_metrics.h",
+    "crux_vpn_service_delegate.h",
+    "crux_vpn_service_impl.cc",
+    "crux_vpn_service_impl.h",
+  ]
+
+  public_deps = [
+    ":browser",
+    ":v1_helper",
+    "api",
+    "connection:api",
+    "//base",
+    "//crux/components/crux_vpn/common",
+    "//crux/components/crux_vpn/common/mojom",
+    "//crux/components/misc_metrics",
+    "//crux/components/skus/browser",
+    "//crux/components/skus/common:mojom",
+    "//crux/components/time_period_storage",
+    "//build:buildflag_header_h",
+    "//components/prefs",
+    "//mojo/public/cpp/bindings",
+    "//services/network/public/cpp",
+  ]
+
+  deps = [
+    "connection",
+    "connection:common",
+    "//crux/components/constants",
+    "//crux/components/p3a_utils",
+    "//crux/components/resources:strings",
+    "//crux/components/version_info",
+    "//components/pref_registry",
+    "//components/version_info",
+    "//ui/base",
+    "//url",
+  ]
+}
+
+source_set("test_support") {
+  testonly = true
+
+  sources = [
+    "test/fake_crux_vpn_service.cc",
+    "test/fake_crux_vpn_service.h",
+  ]
+
+  public_deps = [ ":browser" ]
+
+  deps = [ "//crux/components/skus/browser" ]
+}
+
+source_set("unit_tests") {
+  testonly = true
+
+  sources = [
+    "crux_vpn_service_observer_unittest.cc",
+    "crux_vpn_service_unittest.cc",
+  ]
+
+  if (enable_crux_vpn_v1) {
+    sources += [
+      "crux_vpn_metrics_unittest.cc",
+      "crux_vpn_service_impl_unittest.cc",
+    ]
+  }
+
+  deps = [
+    ":browser",
+    ":test_support",
+    "//base",
+    "//crux/components/crux_vpn/common",
+    "//crux/components/crux_vpn/common/mojom",
+    "//crux/components/constants",
+    "//crux/components/skus/browser",
+    "//crux/components/skus/common",
+    "//crux/components/skus/common:mojom",
+    "//crux/components/time_period_storage:test_support",
+    "//components/prefs:test_support",
+    "//components/sync_preferences:test_support",
+    "//content/test:test_support",
+    "//net:test_support",
+    "//services/network:test_support",
+    "//testing/gmock",
+    "//testing/gtest",
+  ]
+
+  if (enable_crux_vpn_v1) {
+    deps += [
+      ":v1_utils",
+      "api",
+      "api:unit_tests",
+      "//crux/components/crux_vpn/browser/connection:api",
+      "//crux/components/crux_vpn/browser/connection:common",
+      "//crux/components/crux_vpn/browser/connection/wireguard/credentials:unit_tests",
+    ]
+
+    if (!is_android) {
+      deps += [
+        "connection:unit_tests",
+        "//crux/components/crux_vpn/browser/connection/ikev2:sim",
+      ]
+    }
+  }
+}

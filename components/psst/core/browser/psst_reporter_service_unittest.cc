@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/psst/core/browser/psst_reporter_service.h"
+#include "crux/components/psst/core/browser/psst_reporter_service.h"
 
 #include <memory>
 #include <optional>
@@ -13,9 +13,9 @@
 #include "base/test/bind.h"
 #include "base/test/task_environment.h"
 #include "base/test/test_future.h"
-#include "brave/components/psst/core/browser/psst_report_uploader.h"
-#include "brave/components/psst/core/common/psst_script_responses.h"
-#include "brave/components/version_info/version_info.h"
+#include "crux/components/psst/core/browser/psst_report_uploader.h"
+#include "crux/components/psst/core/common/psst_script_responses.h"
+#include "crux/components/version_info/version_info.h"
 #include "services/network/public/cpp/shared_url_loader_factory.h"
 #include "testing/gmock/include/gmock/gmock.h"
 #include "testing/gtest/include/gtest/gtest.h"
@@ -35,7 +35,7 @@ class MockPsstErrorReportUploader : public PsstErrorReportUploader {
               Upload,
               (std::optional<std::string> psst_component_version,
                const int script_version,
-               const std::string& brave_version,
+               const std::string& crux_version,
                std::optional<std::string> channel,
                base::ListValue failed_tasks,
                base::OnceCallback<void()> callback),
@@ -124,8 +124,8 @@ TEST_F(PsstReporterServiceUnitTest,
 TEST_F(PsstReporterServiceUnitTest,
        FailedTasksUploadMatchedComponentVersionAndSortedTasks) {
   const std::string expected_channel_name("channel_name");
-  const auto expected_brave_version =
-      version_info::GetBraveVersionWithoutChromiumMajorVersion();
+  const auto expected_crux_version =
+      version_info::GetCruxVersionWithoutChromiumMajorVersion();
 
   auto uploader = std::make_unique<MockPsstErrorReportUploader>();
   auto* uploader_ptr = uploader.get();
@@ -145,7 +145,7 @@ TEST_F(PsstReporterServiceUnitTest,
   expected_tasks.Append(failed_task.ToValue());
 
   EXPECT_CALL(*uploader_ptr,
-              Upload(component_version, 42, expected_brave_version,
+              Upload(component_version, 42, expected_crux_version,
                      std::optional<std::string>(expected_channel_name), _, _))
       .WillOnce([&](std::optional<std::string>, const int, const std::string&,
                     std::optional<std::string>, base::ListValue failed_tasks,
@@ -162,8 +162,8 @@ TEST_F(PsstReporterServiceUnitTest,
 TEST_F(PsstReporterServiceUnitTest,
        SkipsUploadWhenNoTasksHaveErrorDescription) {
   const std::string expected_channel_name("channel_name");
-  const auto expected_brave_version =
-      version_info::GetBraveVersionWithoutChromiumMajorVersion();
+  const auto expected_crux_version =
+      version_info::GetCruxVersionWithoutChromiumMajorVersion();
 
   auto uploader = std::make_unique<MockPsstErrorReportUploader>();
   auto* uploader_ptr = uploader.get();
@@ -177,7 +177,7 @@ TEST_F(PsstReporterServiceUnitTest,
 
   EXPECT_CALL(*uploader_ptr,
               Upload(std::optional<std::string>(std::nullopt), _,
-                     expected_brave_version,
+                     expected_crux_version,
                      std::optional<std::string>(expected_channel_name), _, _))
       .Times(0);
 

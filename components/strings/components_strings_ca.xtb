@@ -259,7 +259,7 @@ En cas contrari, la configuració de privadesa el bloquejarà. Això permetrà q
 <translation id="1422930527989633628">Pot demanar permís per descobrir dispositius Bluetooth propers</translation>
 <translation id="142559998533702194">La pujada no s'ha completat</translation>
 <translation id="1426410128494586442">Sí</translation>
-<translation id="1899961398372446111">El navegador Brave està intentant mostrar informació sensible</translation>
+<translation id="1899961398372446111">El navegador Crux està intentant mostrar informació sensible</translation>
 <translation id="1428146450423315676">Apiladora 7</translation>
 <translation id="142858679511221695">Usuari al núvol</translation>
 <translation id="1429080515485835353">Pel·lícula autoadhesiva</translation>
@@ -367,7 +367,7 @@ En cas contrari, la configuració de privadesa el bloquejarà. Això permetrà q
 <translation id="1611854593425834707">Tanca la llista de dispositius per a l'emissió</translation>
 <translation id="1615178538289490617">Revoca l'accés a <ph name="PORT_NAME"/></translation>
 <translation id="1615402009686901181">La política de l'administrador desactiva la captura de pantalla quan es mostra contingut confidencial</translation>
-<translation id="5716510827141729993">Pregunta a la Cerca de Brave sobre aquesta pàgina</translation>
+<translation id="3898332460588192060">Pregunta a la Cerca de Crux sobre aquesta pàgina</translation>
 <translation id="1619007254056372606">Gestiona les dades dels llocs web al dispositiu</translation>
 <translation id="1619648179761984213"><ph name="USER_DISPLAY_NAME"/> ha suprimit una pestanya</translation>
 <translation id="1620510694547887537">Càmera</translation>
@@ -483,7 +483,7 @@ En cas contrari, la configuració de privadesa el bloquejarà. Això permetrà q
 <translation id="180757923930449935">(emula un dispositiu de 64 bits)</translation>
 <translation id="180991881384371158">El CVC és al revers de la targeta. Són els 3 darrers dígits que hi ha a la part superior dreta del quadre de signatura.</translation>
 <translation id="1810391395243432441">Protegeix les contrasenyes amb el bloqueig de pantalla</translation>
-<translation id="7568195494933907255">Paga més ràpidament quan es desi la targeta. Els detalls de la targeta es desen a Brave al dispositiu.</translation>
+<translation id="7568195494933907255">Paga més ràpidament quan es desi la targeta. Els detalls de la targeta es desen a Crux al dispositiu.</translation>
 <translation id="1812527064848182527">horitzontal</translation>
 <translation id="18139523105317219">Nom de la part EDI</translation>
 <translation id="1816436748874040213">Pot demanar permís per desplaçar-se i fer zoom a les pestanyes compartides</translation>
@@ -576,7 +576,7 @@ En cas contrari, la configuració de privadesa el bloquejarà. Això permetrà q
 <translation id="1978555033938440688">Versió del microprogramari</translation>
 <translation id="1979156660928743046">Informació del contingut multimèdia</translation>
 <translation id="1980625250417123895">Fes una pluja d'idees amb mi</translation>
-<translation id="8152900367508796729">Les teves cerques, les millors coincidències i el contingut de les pàgines associades s'envien a Brave. Els revisors humans no utilitzaran aquestes dades per millorar la IA. La teva organització pot canviar aquestes opcions de configuració en qualsevol moment.</translation>
+<translation id="8152900367508796729">Les teves cerques, les millors coincidències i el contingut de les pàgines associades s'envien a Crux. Els revisors humans no utilitzaran aquestes dades per millorar la IA. La teva organització pot canviar aquestes opcions de configuració en qualsevol moment.</translation>
 <translation id="1988881251331415125">Si està ben escrit, <ph name="BEGIN_LINK"/>prova d'executar el diagnòstic de connectivitat<ph name="END_LINK"/>.</translation>
 <translation id="1991370806334788445">Prova de permetre les galetes de tercers. Això implica menys protecció de navegació, però és més probable que les funcions del lloc web funcionin de la manera prevista.</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -903,7 +903,7 @@ En cas contrari, la configuració de privadesa el bloquejarà. Això permetrà q
 <translation id="251033673027346551">Visita Google Wallet per gestionar les <ph name="BEGIN_LINK"/>preferències de dades i privadesa<ph name="END_LINK"/>.</translation>
 <translation id="2512101340618156538">No permès (opció predeterminada)</translation>
 <translation id="4242019586733557890">Botó per establir Crux com a navegador predeterminat: prem Retorn per establir Crux com a navegador predeterminat del sistema a la configuració d'iOS</translation>
-<translation id="4720335700993112610">A <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> trobaràs altres maneres d'explorar l'historial de navegació del teu Compte de Brave, com ara les visites de navegació automàtica a <ph name="BEGIN_LINK_GAA"/>Activitat en aplicacions de Gemini<ph name="END_LINK_GAA"/></translation>
+<translation id="4720335700993112610">A <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> trobaràs altres maneres d'explorar l'historial de navegació del teu Compte de Crux, com ara les visites de navegació automàtica a <ph name="BEGIN_LINK_GAA"/>Activitat en aplicacions de Gemini<ph name="END_LINK_GAA"/></translation>
 <translation id="2515629240566999685">Comprova el senyal a la teva zona.</translation>
 <translation id="2518584823165598232">Aquesta targeta no està disponible. Contacta amb el proveïdor de la targeta.</translation>
 <translation id="2521385132275182522">Grapat a la part inferior dreta</translation>
@@ -971,7 +971,7 @@ En cas contrari, la configuració de privadesa el bloquejarà. Això permetrà q
 <translation id="2625385379895617796">El rellotge està avançat</translation>
 <translation id="262745152991669301">Pot demanar permís per connectar-se a dispositius USB</translation>
 <translation id="2627847595568876492">S'està extraient el text del PDF...</translation>
-<translation id="6484547507342500969">Aquest servidor no ha pogut comprovar que sigui <ph name="DOMAIN"/> perquè utilitza un certificat de seguretat que Brave o la configuració del sistema per a l'encriptació del trànsit web no consideren de confiança. Això pot ser a causa d'una configuració incorrecta o d'un atacant que ha interceptat la teva connexió.</translation>
+<translation id="6484547507342500969">Aquest servidor no ha pogut comprovar que sigui <ph name="DOMAIN"/> perquè utilitza un certificat de seguretat que Crux o la configuració del sistema per a l'encriptació del trànsit web no consideren de confiança. Això pot ser a causa d'una configuració incorrecta o d'un atacant que ha interceptat la teva connexió.</translation>
 <translation id="2628224721443278970">Inicia la sessió a Microsoft OneDrive</translation>
 <translation id="2631059741268498165">El teu administrador ha localitzat aquest dispositiu mentre estava desactivat. S'ha tornat a activar i ja es pot utilitzar.</translation>
 <translation id="2634124572758952069">No s'ha trobat l'adreça IP del servidor de l'amfitrió <ph name="HOST_NAME"/>.</translation>
@@ -1051,7 +1051,7 @@ En cas contrari, la configuració de privadesa el bloquejarà. Això permetrà q
 <translation id="277133753123645258">Mètode d'enviament</translation>
 <translation id="277499241957683684">Falta el registre del dispositiu</translation>
 <translation id="2775884851269838147">Primera pàgina d'impressió</translation>
-<translation id="2781692009645368755">Brave Pay</translation>
+<translation id="2781692009645368755">Crux Pay</translation>
 <translation id="2781799097551205934">S'està preparant la tramitació de compra</translation>
 <translation id="2784474685437057136">B5 Extra</translation>
 <translation id="2784949926578158345">S'ha restablert la connexió.</translation>
@@ -1177,7 +1177,7 @@ En cas contrari, la configuració de privadesa el bloquejarà. Això permetrà q
 <translation id="3030331669969285614">Aquestes marques impedeixen o reverteixen un canvi conflictiu i només estaran disponibles durant un temps limitat.</translation>
 <translation id="1164711204843767765">L'adreça de casa et pot ajudar a enllestir tasques amb els serveis de Crux, fent més rellevants els resultats de la Cerca i les indicacions a Crux Maps, entre d'altres. Pots editar o suprimir l'adreça <ph name="BEGIN_LINK"/>al teu Compte de Crux <ph name="ACCOUNT"/><ph name="END_LINK"/>.</translation>
 <translation id="3033777742142108756">Els sensors de moviment i de llum estan permesos ara mateix</translation>
-<translation id="853276203654056047">Cerca de Crux a Crux</translation>
+<translation id="232214647395863915">Cerca de Crux a Crux</translation>
 <translation id="3034526003882782781">Es permet desplaçar-se i fer zoom</translation>
 <translation id="3037177537145227281">Estàs fent un seguiment del preu</translation>
 <translation id="3037605927509011580">Vaja!</translation>
@@ -1429,7 +1429,7 @@ Per amagar les opcions de Paga més tard, ves a la <ph name="BEGIN_LINK"/>config
 <translation id="3461824795358126837">Retolador fluorescent</translation>
 <translation id="3462200631372590220">Amaga la configuració avançada</translation>
 <translation id="4022994569606205921"><ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/>. Prem Retorn per preguntar a Crux sobre aquesta pàgina.</translation>
-<translation id="3465972433695735758">Aquest PDF és inaccessible. S'ha extret el text amb la tecnologia de la IA de Brave.</translation>
+<translation id="3465972433695735758">Aquest PDF és inaccessible. S'ha extret el text amb la tecnologia de la IA de Crux.</translation>
 <translation id="3468054117417088249"><ph name="TAB_SWITCH_SUFFIX"/>, oberta actualment; prem Tab i després Retorn per canviar a la pestanya oberta</translation>
 <translation id="3472469028191701821">S'obre en una pestanya nova</translation>
 <translation id="1580571216315407285">Botó Personalitza els tipus de lletra a Crux: activa'l per personalitzar les fonts i els cossos de les fonts a Crux</translation>
@@ -1599,7 +1599,7 @@ Per amagar les opcions de Paga més tard, ves a la <ph name="BEGIN_LINK"/>config
 <translation id="3519972404343956940">El navegador Crux ja no necessitarà la teva empremta digital per emplenar automàticament les contrasenyes</translation>
 <translation id="3729811201279509483">Afegeix pestanyes manualment</translation>
 <translation id="3732370487905329239">Data de lliurament prevista</translation>
-<translation id="8656776619448807468">El navegador Brave està intentant emplenar la teva informació sensible a <ph name="APP_NAME"/>.</translation>
+<translation id="8656776619448807468">El navegador Crux està intentant emplenar la teva informació sensible a <ph name="APP_NAME"/>.</translation>
 <translation id="3738166223076830879">El teu administrador gestiona el navegador.</translation>
 <translation id="3739842843727261045">El botó M'agrada indica que aquests resultats t'agraden</translation>
 <translation id="3740447166056383374">Abans de copiar-los, cal dur a terme una revisió</translation>
@@ -1785,7 +1785,7 @@ Per amagar les opcions de Paga més tard, ves a la <ph name="BEGIN_LINK"/>config
 <translation id="4059523390906550209">Més informació sobre la protecció de dades sensibles</translation>
 <translation id="4060883793524802469">Suprimeix de les taules</translation>
 <translation id="4061573458783426621">No es pot desar l'escaneig a OneDrive</translation>
-<translation id="7022955130848497285">Brave vol verificar la teva identitat abans que canviïs la configuració</translation>
+<translation id="7022955130848497285">Crux vol verificar la teva identitat abans que canviïs la configuració</translation>
 <translation id="4067774859633143413">Per sortir de la pantalla completa i veure la baixada, mantén premut |<ph name="ACCELERATOR"/>|</translation>
 <translation id="4067947977115446013">Afegeix una adreça vàlida</translation>
 <translation id="4072486802667267160">S’ha produït un error en processar la comanda. Torna-ho a provar.</translation>
@@ -1842,7 +1842,7 @@ Per amagar les opcions de Paga més tard, ves a la <ph name="BEGIN_LINK"/>config
 <translation id="4140905530744469899">Identificador de perfil:</translation>
 <translation id="4142935452406587478">Safata 10</translation>
 <translation id="4143568335933115324">Aeroport d'arribada</translation>
-<translation id="4147897805161313378">Brave Fotos</translation>
+<translation id="4147897805161313378">Crux Fotos</translation>
 <translation id="4148925816941278100">American Express</translation>
 <translation id="4150099059797363385">Sobre xinès número 4</translation>
 <translation id="4152318981910038897">{COUNT,plural, =1{Pàgina 1}other{Pàgina {COUNT}}}</translation>
@@ -2057,7 +2057,7 @@ Per amagar les opcions de Paga més tard, ves a la <ph name="BEGIN_LINK"/>config
 <translation id="4506599922270137252">Contacteu amb l'administrador del sistema</translation>
 <translation id="4506763601327080673">Crea un esborrany d'esquema</translation>
 <translation id="450710068430902550">Comparteix informació amb l'administrador</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>; prem Tab i després Retorn per traduir aquesta pàgina amb el Traductor de Brave</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>; prem Tab i després Retorn per traduir aquesta pàgina amb el Traductor de Crux</translation>
 <translation id="4510703642214459906">Lloc</translation>
 <translation id="8858345265077415689">Les targetes i les adreces s'obtenen de Crux i del teu Compte de Crux (<ph name="ACCOUNT_EMAIL"/>). Pots gestionar-les des de <ph name="BEGIN_LINK"/>Configuració<ph name="END_LINK"/>.</translation>
 <translation id="451601984112574365">Verd 3</translation>
@@ -2271,7 +2271,7 @@ Per amagar les opcions de Paga més tard, ves a la <ph name="BEGIN_LINK"/>config
 <translation id="4881808915112408168">24 x 31,5 polzades</translation>
 <translation id="4882314601499260499">No hi ha cap política de l'usuari aplicada. Per afegir polítiques de l'usuari, la teva organització ha de <ph name="LINK_BEGIN"/>verificar el teu domini<ph name="LINK_END"/>.</translation>
 <translation id="4885256590493466218">Paga amb <ph name="CARD_DETAIL"/> en tramitar la compra.</translation>
-<translation id="4300808005160908299">El navegador Brave vol verificar la teva identitat abans que canviïs la configuració</translation>
+<translation id="4300808005160908299">El navegador Crux vol verificar la teva identitat abans que canviïs la configuració</translation>
 <translation id="4887406273302438710">Protegeix les contrasenyes amb Windows Hello</translation>
 <translation id="4887435305021446590">Obre Gmail</translation>
 <translation id="4887785555357166111">Desa el fotograma</translation>
@@ -2340,7 +2340,7 @@ Per amagar les opcions de Paga més tard, ves a la <ph name="BEGIN_LINK"/>config
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>: prem Tab i després Retorn per gestionar les cerques al lloc web i el motor de cerca predeterminat</translation>
 <translation id="4996709766489151157">S'ha emplenat la informació de contacte</translation>
 <translation id="4998950033665438990">Cara única</translation>
-<translation id="2033688757301422080">Mode IA de la Cerca de Brave</translation>
+<translation id="2438159095029543373">Mode IA de la Cerca de Crux</translation>
 <translation id="5001338033791319371">Per sortir de la pantalla completa i veure la baixada, arrossega des de la part superior i toca el botó Enrere</translation>
 <translation id="5001526427543320409">Galetes de tercers</translation>
 <translation id="5007344584818503324">Activitat dels grups de pestanyes compartits</translation>
@@ -2401,7 +2401,7 @@ Per amagar les opcions de Paga més tard, ves a la <ph name="BEGIN_LINK"/>config
 <translation id="5089810972385038852">Estat</translation>
 <translation id="5093232627742069661">Plegat en Z</translation>
 <translation id="5093417502834168387">No pots iniciar la sessió? Prova una altra manera.</translation>
-<translation id="4906192414477726331">Aquest servidor no ha pogut comprovar que sigui <ph name="DOMAIN"/> perquè Brave considera que el seu certificat de seguretat no és de confiança. Això pot ser a causa d'una configuració incorrecta o d'un atacant que intercepta la vostra connexió.</translation>
+<translation id="4906192414477726331">Aquest servidor no ha pogut comprovar que sigui <ph name="DOMAIN"/> perquè Crux considera que el seu certificat de seguretat no és de confiança. Això pot ser a causa d'una configuració incorrecta o d'un atacant que intercepta la vostra connexió.</translation>
 <translation id="5096066272198024688">S'està desant la teva informació...</translation>
 <translation id="5097099694988056070">Estadístiques del dispositiu, com ara l'ús de CPU o RAM</translation>
 <translation id="5097468150760963273">27 x 39 polzades</translation>
@@ -2419,7 +2419,7 @@ Per amagar les opcions de Paga més tard, ves a la <ph name="BEGIN_LINK"/>config
 <translation id="5115232566827194440">Substitució de la sessió de convidat gestionada restringida</translation>
 <translation id="5115563688576182185">(64 bits)</translation>
 <translation id="5116015291385561204">Verifica la teva identitat per emplenar automàticament informació sensible</translation>
-<translation id="2995025030822668865">Cerca de Brave al tauler lateral</translation>
+<translation id="6694370391229642074">Cerca de Crux al tauler lateral</translation>
 <translation id="5122786942953798871">Sobre (cotó)</translation>
 <translation id="5123063207673082822">Cap de setmana</translation>
 <translation id="5124797626438336458">La pantalla d'error de Compra ara, paga més tard està oberta a mitja alçada.</translation>
@@ -2719,7 +2719,7 @@ Per amagar les opcions de Paga més tard, ves a la <ph name="BEGIN_LINK"/>config
 <translation id="5610142619324316209">Comproveu la connexió</translation>
 <translation id="5610807607761827392">Pots gestionar les targetes i les adreces a <ph name="BEGIN_LINK"/>Configuració<ph name="END_LINK"/>.</translation>
 <translation id="5611398002774823980">Desa al compte</translation>
-<translation id="2012723355262040739">Tradueix aquesta pàgina amb el Traductor de Brave</translation>
+<translation id="970639264920395051">Tradueix aquesta pàgina amb el Traductor de Crux</translation>
 <translation id="5612720917913232150"><ph name="URL"/> vol utilitzar la ubicació de l'ordinador</translation>
 <translation id="5613117810542399920">S'ha refet l'anotació</translation>
 <translation id="5613958591683399697">Pregunta a <ph name="ENGINE_NAME"/></translation>
@@ -2877,7 +2877,7 @@ Per amagar les opcions de Paga més tard, ves a la <ph name="BEGIN_LINK"/>config
 <translation id="6041757544816602030">Per accedir a l'historial dels teus altres dispositius, verifica la teva identitat i sincronitza l'historial i les pestanyes. Pots aturar la sincronització en qualsevol moment a la configuració. És possible que Crux personalitzi la Cerca i altres serveis en funció del teu historial.</translation>
 <translation id="5895138241574237353">Reinicia</translation>
 <translation id="5895187275912066135">Emès el</translation>
-<translation id="3476147989326158506">Brave està intentant mostrar informació sensible</translation>
+<translation id="3476147989326158506">Crux està intentant mostrar informació sensible</translation>
 <translation id="5898767305816764989">Botó M'agrada: prem Retorn i envia comentaris per indicar que t'agrada <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/></translation>
 <translation id="5901630391730855834">Groc</translation>
 <translation id="5902204772823742902">Afegeix el permís de conduir de manera segura a Google Wallet</translation>
@@ -3013,8 +3013,8 @@ Per amagar les opcions de Paga més tard, ves a la <ph name="BEGIN_LINK"/>config
 <translation id="6107864469867367783"><ph name="USER_DISPLAY_NAME"/> ha canviat el nom del grup</translation>
 <translation id="6107924765192360631">Comença amb unes quantes paraules o amb un primer esborrany per obtenir suggeriments d'escriptura.</translation>
 <translation id="6108580855199168381">Detalls del certificat</translation>
-<translation id="5539282829066374332">El teu motor de cerca a Brave</translation>
-<translation id="1715537866439612181">Les teves cerques, les millors coincidències i el contingut de les seves pàgines s'envien a Brave i és possible que els revisors humans els vegin per millorar aquesta funció.</translation>
+<translation id="5539282829066374332">El teu motor de cerca a Crux</translation>
+<translation id="1715537866439612181">Les teves cerques, les millors coincidències i el contingut de les seves pàgines s'envien a Crux i és possible que els revisors humans els vegin per millorar aquesta funció.</translation>
 <translation id="6111759749003439722">Pot demanar permís per accedir a altres aplicacions i serveis d'aquest dispositiu</translation>
 <translation id="6116338172782435947">Veure el text i les imatges copiats al porta-retalls</translation>
 <translation id="2868380139519744269">Botó Gestiona les dades del teu compte; activa'l per gestionar quina informació de Crux deses al teu Compte de Crux.</translation>
@@ -3050,7 +3050,7 @@ Per amagar les opcions de Paga més tard, ves a la <ph name="BEGIN_LINK"/>config
 <translation id="6165508094623778733">Més informació</translation>
 <translation id="6167577165590485365">Darrer intent de recollida:</translation>
 <translation id="6171968084616623939">"<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>" no és un valor vàlid.</translation>
-<translation id="1057223975912338979">Brave està provant de verificar la teva identitat per poder emplenar la informació de pagament.</translation>
+<translation id="1057223975912338979">Crux està provant de verificar la teva identitat per poder emplenar la informació de pagament.</translation>
 <translation id="6175423614837252320">La foto s'ha desat a Google Drive</translation>
 <translation id="6176387967264100435">Aquest preu és alt</translation>
 <translation id="6177128806592000436">La connexió amb aquest lloc web no és segura</translation>
@@ -3074,7 +3074,7 @@ Per amagar les opcions de Paga més tard, ves a la <ph name="BEGIN_LINK"/>config
 <translation id="5409983246084597965">Voleu suprimir l'adreça de Crux?</translation>
 <translation id="622039917539443112">Plegat en paral·lel</translation>
 <translation id="6221286101741304627">Per sortir de la pantalla completa, prem |<ph name="ACCELERATOR"/>|</translation>
-<translation id="5286511760116495417">Vols desar aquesta targeta al teu Compte de Brave?</translation>
+<translation id="5286511760116495417">Vols desar aquesta targeta al teu Compte de Crux?</translation>
 <translation id="6222527803348563979">Papereria</translation>
 <translation id="62231116988543150">Instal·lar aplicacions web</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>: prem Tab i després Retorn per personalitzar les eines d'accessibilitat a la configuració de Crux</translation>
@@ -3082,7 +3082,7 @@ Per amagar les opcions de Paga més tard, ves a la <ph name="BEGIN_LINK"/>config
 <translation id="6234122620015464377">Retalla després de cada document</translation>
 <translation id="6236290670123303279">Gestiona la configuració</translation>
 <translation id="623825323736974198">Gestiona els llocs web que estaran sempre actius i dels quals no se n'alliberarà memòria</translation>
-<translation id="6240447795304464094">Logotip de Brave Pay</translation>
+<translation id="6240447795304464094">Logotip de Crux Pay</translation>
 <translation id="6240553182907836376">Actualitza el document d'identitat</translation>
 <translation id="6240601837375010619">Desa el passaport</translation>
 <translation id="8519003557201428759">Per utilitzar el gestor de contrasenyes de Crux amb el teu sistema operatiu, reinicia Crux i permet l'accés al gestor de contrasenyes de l'ordinador. Les pestanyes es tornaran a obrir després de reiniciar.</translation>
@@ -3287,7 +3287,7 @@ Per amagar les opcions de Paga més tard, ves a la <ph name="BEGIN_LINK"/>config
 <translation id="4826217201892043009">Botó Gestiona les formes de pagament: activa'l per gestionar la informació dels pagaments i de les targetes de crèdit a la configuració de Crux</translation>
 <translation id="6569060085658103619">Estàs consultant la pàgina d'una extensió</translation>
 <translation id="6573200754375280815">Encunyació doble a la dreta</translation>
-<translation id="2679746641101586196">Brave està intentant emplenar la teva informació sensible a <ph name="APP_NAME"/>.</translation>
+<translation id="2679746641101586196">Crux està intentant emplenar la teva informació sensible a <ph name="APP_NAME"/>.</translation>
 <translation id="6578434528542148658">L'identificador d'extensió no és vàlid.</translation>
 <translation id="6048680885549064377">Els atacants del lloc web que has provat de visitar poden instal·lar programari nociu que et robi o suprimeixi dades com ara la contrasenya, fotos, missatges o números de targeta de crèdit. Crux et recomana que tornis a un lloc web segur. <ph name="BEGIN_LEARN_MORE_LINK"/>Més informació sobre aquest advertiment<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="6583309742916093092">Emmagatzemat a Google Wallet</translation>
@@ -3337,7 +3337,7 @@ Per amagar les opcions de Paga més tard, ves a la <ph name="BEGIN_LINK"/>config
 <translation id="6670729408462528018">Galeria</translation>
 <translation id="6675846980676550611">No es permet la RA</translation>
 <translation id="6677738644213083042">Canvia a aquesta pestanya</translation>
-<translation id="7691784300114873847">El navegador Brave està provant d'emplenar la teva contrasenya a <ph name="APP_NAME"/>.</translation>
+<translation id="7691784300114873847">El navegador Crux està provant d'emplenar la teva contrasenya a <ph name="APP_NAME"/>.</translation>
 <translation id="668132230070712111">El vídeo s'ha desat a Google Drive</translation>
 <translation id="6681790815630918386">CVC desat</translation>
 <translation id="6687230248707087982">Sobre (llis)</translation>
@@ -3864,7 +3864,7 @@ Detalls addicionals:
 <translation id="7561202748196702434">la navegació en mode aïllat</translation>
 <translation id="7561784249784255101">Disc digital versàtil</translation>
 <translation id="7567204685887185387">Aquest servidor no ha pogut comprovar que sigui <ph name="DOMAIN"/> perquè és possible que el seu certificat de seguretat s'hagi emès de manera fraudulenta. Això pot ser a causa d'una configuració incorrecta o d'un atacant que intercepta la vostra connexió.</translation>
-<translation id="8661288256654172117">Brave està provant d'emplenar la teva contrasenya a <ph name="APP_NAME"/>.</translation>
+<translation id="8661288256654172117">Crux està provant d'emplenar la teva contrasenya a <ph name="APP_NAME"/>.</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{Cap}=1{1 pestanya en aquest dispositiu}other{# pestanyes en aquest dispositiu}}</translation>
 <translation id="7569983096843329377">Negre</translation>
 <translation id="7570524564113479209">Actualitza el document d'identitat a Google Wallet</translation>
@@ -3880,7 +3880,7 @@ Detalls addicionals:
 <translation id="7584287158780898016">Activa les alertes de seguiment de preus</translation>
 <translation id="7586676035079382730">No està permès utilitzar les notificacions</translation>
 <translation id="7588707273764747927">Transferència</translation>
-<translation id="8492508688553753267">És possible que el teu Compte de Brave tingui l'opció <ph name="BEGIN_LINK_GAA"/>Activitat en aplicacions de Gemini<ph name="END_LINK_GAA"/></translation>
+<translation id="8492508688553753267">És possible que el teu Compte de Crux tingui l'opció <ph name="BEGIN_LINK_GAA"/>Activitat en aplicacions de Gemini<ph name="END_LINK_GAA"/></translation>
 <translation id="7591288787774558753">Vols compartir contingut confidencial?</translation>
 <translation id="7591636454931265313"><ph name="EMBEDDED_URL"/> vol utilitzar galetes i dades del lloc web a <ph name="TOP_LEVEL_URL"/></translation>
 <translation id="7592362899630581445">El certificat del servidor incompleix les restriccions de nom.</translation>
@@ -4170,7 +4170,7 @@ Detalls addicionals:
 <translation id="880462013002041973">Crea un full de càlcul de Crux ràpidament</translation>
 <translation id="8075898834294118863">Gestiona la configuració del lloc web</translation>
 <translation id="8076492880354921740">Pestanyes</translation>
-<translation id="546884209099464360">A <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> trobaràs altres maneres d'explorar l'historial de navegació del teu Compte de Brave, com ara <ph name="BEGIN_LINK_GAA"/>Activitat en aplicacions de Gemini<ph name="END_LINK_GAA"/></translation>
+<translation id="546884209099464360">A <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/> trobaràs altres maneres d'explorar l'historial de navegació del teu Compte de Crux, com ara <ph name="BEGIN_LINK_GAA"/>Activitat en aplicacions de Gemini<ph name="END_LINK_GAA"/></translation>
 <translation id="8077465698530018904">Suprimeix la regió seleccionada</translation>
 <translation id="8077669823243888800">Sobre xinès número 8</translation>
 <translation id="8078006011486731853">{0,plural, =1{Vols penjar el fitxer confidencial?}other{Vols penjar els fitxers confidencials?}}</translation>
@@ -4239,7 +4239,7 @@ Detalls addicionals:
 <translation id="8199437620497683918">Disc òptic (brillant)</translation>
 <translation id="8202097416529803614">Resum de la comanda</translation>
 <translation id="8202370299023114387">Conflicte</translation>
-<translation id="912225951896594871">Tauler de la Cerca de Brave</translation>
+<translation id="5927072140642075206">Tauler de la Cerca de Crux</translation>
 <translation id="8208363704094329105">300 x 400 mm</translation>
 <translation id="8208629719488976364">El contingut de les pàgines que imprimeixes i la informació sobre la impressora s'envien a Google Cloud o a tercers perquè l'analitzin. Per exemple, pot ser que s'analitzi per detectar-hi dades sensibles, que s'emmagatzemi d'acord amb les polítiques de l'empresa i que el teu administrador el pugui veure.</translation>
 <translation id="8210490490377416373">Selecciona el nom de la política</translation>
@@ -4349,7 +4349,7 @@ Detalls addicionals:
 <translation id="8371841335382565017">Mostra la llista de dispositius per emetre</translation>
 <translation id="8371889962595521444">Certificats arrel personalitzats</translation>
 <translation id="8374636051559112948">Varia</translation>
-<translation id="2790916299775928255">Tauler lateral de la Cerca de Brave</translation>
+<translation id="3330264575743871593">Tauler lateral de la Cerca de Crux</translation>
 <translation id="8377507422902936905">Comandes</translation>
 <translation id="837840316697671463">Si no trobes un fitxer al dispositiu, cerca'l a <ph name="CLOUD_PROVIDER"/>.</translation>
 <translation id="8378714024927312812">Gestionat per la teva organització</translation>
@@ -4398,7 +4398,7 @@ Detalls addicionals:
 <translation id="8449155699563577224">17 x 24 polzades</translation>
 <translation id="8449836157089738489">Obre'ls tots en un grup de pestanyes nou</translation>
 <translation id="8451518040456311377">Desa i emplena documents d'identitat</translation>
-<translation id="1785963607001474601">L'administrador pot fer canvis al perfil i al navegador de manera remota, analitzar informació sobre el navegador mitjançant informes i dur a terme altres tasques necessàries. És possible que l'activitat d'aquest dispositiu també es gestioni fora de Brave.  <ph name="BEGIN_LINK"/>Més informació<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">L'administrador pot fer canvis al perfil i al navegador de manera remota, analitzar informació sobre el navegador mitjançant informes i dur a terme altres tasques necessàries. És possible que l'activitat d'aquest dispositiu també es gestioni fora de Crux.  <ph name="BEGIN_LINK"/>Més informació<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">El full inferior està tancat.</translation>
 <translation id="8456775115498700722">Ara pots emplenar automàticament les dades de les teves targetes de <ph name="CARD_ISSUER_NAME"/> perquè el teu compte de <ph name="CARD_ISSUER_NAME"/> està enllaçat a Google Pay.</translation>
 <translation id="8457125768502047971">Indefinit</translation>
@@ -4546,7 +4546,7 @@ Detalls addicionals:
 <translation id="8753913772043329557">Registres de les polítiques</translation>
 <translation id="8755125092386286553">A4x9</translation>
 <translation id="875657606603537618">contingut incrustat</translation>
-<translation id="8757526089434340176">Hi ha una oferta de Brave Pay disponible</translation>
+<translation id="8757526089434340176">Hi ha una oferta de Crux Pay disponible</translation>
 <translation id="5780558847240537054">Pots editar el teu nom al teu <ph name="BEGIN_LINK"/>Compte de Crux<ph name="END_LINK"/> <ph name="ACCOUNT"/></translation>
 <translation id="8759274551635299824">Aquesta targeta ha caducat</translation>
 <translation id="87601671197631245">Aquest lloc web utilitza una configuració de seguretat obsoleta i, per tant, la informació que hi enviïs podria quedar exposada (per exemple, les contrasenyes, els missatges o les targetes de crèdit).</translation>
@@ -4566,7 +4566,7 @@ Detalls addicionals:
 <translation id="8776789089819232268">Totes les teves comandes</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">Quan fas una sol·licitud per a l'emplenament automàtic millorat, les teves dades d'ús, les teves sol·licituds i els detalls de la pàgina es comparteixen amb Crux per millorar l'experiència de l'emplenament automàtic</translation>
-<translation id="514805123051954646">Botó Tradueix la pàgina: activa'l per traduir aquesta pàgina amb el Traductor de Brave</translation>
+<translation id="7291863172924635051">Botó Tradueix la pàgina: activa'l per traduir aquesta pàgina amb el Traductor de Crux</translation>
 <translation id="8790007591277257123">&amp;Refés la supressió</translation>
 <translation id="8790668801880409584">Desa i emplena la informació de viatge</translation>
 <translation id="8792272652220298572">Plàstic (brillant)</translation>
@@ -4730,7 +4730,7 @@ Detalls addicionals:
 <translation id="9073799351042754113">Has decidit desactivar els advertiments de seguretat per a aquest lloc web.</translation>
 <translation id="907426083053157749">Telèfon <ph name="MANUFACTURER"/></translation>
 <translation id="9075717835386447447">Canyella 1</translation>
-<translation id="8582968438435503394">Per oferir suggeriments i millorar aquesta funció, l'URL i el contingut de la pàgina es comparteixen amb Brave. Pots canviar d'opinió en qualsevol moment i <ph name="LEARN_MORE"/>.</translation>
+<translation id="8582968438435503394">Per oferir suggeriments i millorar aquesta funció, l'URL i el contingut de la pàgina es comparteixen amb Crux. Pots canviar d'opinió en qualsevol moment i <ph name="LEARN_MORE"/>.</translation>
 <translation id="9078964945751709336">Necessitem més informació</translation>
 <translation id="9080712759204168376">Resum de la comanda</translation>
 <translation id="908365381820697818">Ara pots trobar i emplenar informació a partir de Gmail i més</translation>
@@ -4789,11 +4789,11 @@ Detalls addicionals:
 <translation id="9173995187295789444">S'estan cercant dispositius Bluetooth...</translation>
 <translation id="917450738466192189">El certificat del servidor no és vàlid.</translation>
 <translation id="9174917557437862841">Botó per canviar de pestanya; prem Retorn per canviar a aquesta pestanya</translation>
-<translation id="9177283544810807743">Aquest PDF és inaccessible. S'està extraient el text amb la tecnologia de la IA de Brave.</translation>
+<translation id="9177283544810807743">Aquest PDF és inaccessible. S'està extraient el text amb la tecnologia de la IA de Crux.</translation>
 <translation id="3098241273721250508">Gestiona la informació dels pagaments i de les targetes de crèdit a la configuració de Crux</translation>
 <translation id="9179766227052716237">La teva organització diu: "<ph name="CUSTOM_MESSAGE"/>"</translation>
 <translation id="9179907736442194268">Si el preu baixa en qualsevol lloc web, rebràs una alerta per correu electrònic.</translation>
-<translation id="9183302530794969518">Documents de Brave</translation>
+<translation id="9183302530794969518">Documents de Crux</translation>
 <translation id="9183425211371246419"><ph name="HOST_NAME"/> fa servir un protocol no admès.</translation>
 <translation id="918454845714257218">Comprova el codi que hi ha <ph name="SIDE_OF_CARD"/> i torna-ho a provar</translation>
 <translation id="6899018320627979903">Botó Estableix Crux com a navegador predeterminat: activa'l per establir Crux com a navegador predeterminat del sistema</translation>
@@ -4841,7 +4841,7 @@ Detalls addicionals:
 <translation id="824628489823658384">Clau d'accés • Gestor de contrasenyes de Crux</translation>
 <translation id="952165179818196872">Afegeix <ph name="PROVIDER"/> per pagar sense canviar d'aplicació</translation>
 <translation id="955429569736351433">S'ha permès la RV</translation>
-<translation id="5304496750543377984">Pots desactivar aquesta política a la <ph name="BEGIN_LINK"/>configuració de Sincronització de Brave<ph name="END_LINK"/>.</translation>
+<translation id="6704202444804262781">Pots desactivar aquesta política a la <ph name="BEGIN_LINK"/>configuració de Sincronització de Crux<ph name="END_LINK"/>.</translation>
 <translation id="95721182352849470">Groc 2</translation>
 <translation id="958952958906914932">Més pestanyes d'altres dispositius</translation>
 <translation id="961372935451193190">Pestanyes i fitxers</translation>
@@ -4883,7 +4883,7 @@ Detalls addicionals:
 <translation id="994346157028146140">JIS B1</translation>
 <translation id="995755448277384931">Afegeix un IBAN</translation>
 <translation id="995782501881226248">YouTube</translation>
-<translation id="997986563973421916">De Brave Pay</translation>
+<translation id="997986563973421916">De Crux Pay</translation>
 <translation id="7029809446516969842">Contrasenyes</translation>
 <translation id="8820817407110198400">Adreces d'interès</translation>
 <translation id="676689908809408009">No pots visitar aquesta pàgina en Mode d'incògnit</translation>

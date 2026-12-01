@@ -2,7 +2,7 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""git_cr mv — move a file or directory in brave-core and repair artefacts.
+"""git_cr mv — move a file or directory in crux-core and repair artefacts.
 
 Performs the filesystem or git rename then updates every downstream artefact
 that depends on the old path: C++ include guards, chromium_src shadow-file
@@ -43,7 +43,7 @@ def cmd_mv(args: list[str]) -> int:
     """Parse mv arguments and perform the file move with all repair steps."""
     parser = argparse.ArgumentParser(
         prog='git cr mv',
-        description='Move a file or directory inside brave-core and repair artefacts.',
+        description='Move a file or directory inside crux-core and repair artefacts.',
     )
     parser.add_argument(
         '--mkdir',
@@ -77,11 +77,11 @@ def cmd_mv(args: list[str]) -> int:
 
     cwd = Path.cwd()
     try:
-        repository.brave.to_repo_relative(cwd)
+        repository.crux.to_repo_relative(cwd)
     except ValueError:
         raise UserValidationError(
-            'git cr mv: must be run from within the brave-core tree '
-            f'({repository.brave.root})'
+            'git cr mv: must be run from within the crux-core tree '
+            f'({repository.crux.root})'
         ) from None
 
     src = (cwd / parsed.source).resolve()
@@ -185,7 +185,7 @@ def _step2_guards(file_pairs: list[_FilePair]) -> None:
 
 def _step3_shadow_includes(file_pairs: list[_FilePair]) -> None:
     """Updates the upstream angle-bracket include in moved shadow files."""
-    chromium_src_path = (repository.brave.root / 'chromium_src').resolve()
+    chromium_src_path = (repository.crux.root / 'chromium_src').resolve()
     for old_file, new_file in file_pairs:
         if not old_file.is_relative_to(chromium_src_path):
             continue
@@ -202,7 +202,7 @@ def _step5_plaster(
     """Deletes stale patch files and optionally re-runs plaster for moved
     plaster files (.yaml)."""
     rewrite_path = plaster.PLASTER_FILES_PATH.resolve()
-    patches_path = repository.brave.root / 'patches'
+    patches_path = repository.crux.root / 'patches'
 
     for old_file, new_file in file_pairs:
         if old_file.suffix != '.yaml':
@@ -228,11 +228,11 @@ def _step5_plaster(
         if run_plaster:
             try:
                 # PlasterFile reads its path via `read_text()`, so pass the
-                # cwd-relative form (brave-relative path prefixed with brave
+                # cwd-relative form (crux-relative path prefixed with crux
                 # root) so it works regardless of cwd's depth in the tree.
                 PlasterFile(
-                    repository.brave.root
-                    / repository.brave.to_repo_relative(new_file)
+                    repository.crux.root
+                    / repository.crux.to_repo_relative(new_file)
                 ).apply()
                 if not no_git:
                     new_chromium_path = new_file.relative_to(

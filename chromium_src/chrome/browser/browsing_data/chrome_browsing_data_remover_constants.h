@@ -3,23 +3,23 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_BROWSING_DATA_CHROME_BROWSING_DATA_REMOVER_CONSTANTS_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_BROWSING_DATA_CHROME_BROWSING_DATA_REMOVER_CONSTANTS_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_BROWSER_BROWSING_DATA_CHROME_BROWSING_DATA_REMOVER_CONSTANTS_H_
+#define CRUX_CHROMIUM_SRC_CHROME_BROWSER_BROWSING_DATA_CHROME_BROWSING_DATA_REMOVER_CONSTANTS_H_
 
 #include <chrome/browser/browsing_data/chrome_browsing_data_remover_constants.h>  // IWYU pragma: export
 
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
 
 namespace chrome_browsing_data_remover {
-constexpr DataType GetBraveDataTypeValue(const int index) {
+constexpr DataType GetCruxDataTypeValue(const int index) {
   return DataType(1) << (63 - index);
 }
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
-inline constexpr DataType DATA_TYPE_BRAVE_LEO_HISTORY =
-    GetBraveDataTypeValue(0);
+inline constexpr DataType DATA_TYPE_CRUX_LEO_HISTORY =
+    GetCruxDataTypeValue(0);
 #endif
 
 }  // namespace chrome_browsing_data_remover
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_BROWSING_DATA_CHROME_BROWSING_DATA_REMOVER_CONSTANTS_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_BROWSER_BROWSING_DATA_CHROME_BROWSING_DATA_REMOVER_CONSTANTS_H_

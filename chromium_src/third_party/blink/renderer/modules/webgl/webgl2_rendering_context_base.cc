@@ -8,8 +8,8 @@
 #include <algorithm>
 
 #include "base/notreached.h"
-#include "brave/components/brave_shields/core/common/farbling_prng.h"
-#include "brave/third_party/blink/renderer/core/farbling/brave_session_cache.h"
+#include "crux/components/crux_shields/core/common/farbling_prng.h"
+#include "crux/third_party/blink/renderer/core/farbling/crux_session_cache.h"
 #include "third_party/blink/renderer/bindings/modules/v8/webgl_any.h"
 
 using blink::ExecutionContext;
@@ -28,8 +28,8 @@ ScriptValue FarbleGLIntParameter(WebGL2RenderingContextBase* owner,
   if (!owner->isContextLost())
     owner->ContextGL()->GetIntegerv(pname, &value);
   if (value > 0) {
-    brave_shields::FarblingPRNG prng =
-        brave::BraveSessionCache::From(*ExecutionContext::From(script_state))
+    crux_shields::FarblingPRNG prng =
+        crux::CruxSessionCache::From(*ExecutionContext::From(script_state))
             .MakePseudoRandomGenerator();
     prng.discard(discard);
     if (prng() % 2 != 0) {
@@ -47,8 +47,8 @@ ScriptValue FarbleGLInt64Parameter(WebGL2RenderingContextBase* owner,
   if (!owner->isContextLost())
     owner->ContextGL()->GetInteger64v(pname, &value);
   if (value > 0) {
-    brave_shields::FarblingPRNG prng =
-        brave::BraveSessionCache::From(*ExecutionContext::From(script_state))
+    crux_shields::FarblingPRNG prng =
+        crux::CruxSessionCache::From(*ExecutionContext::From(script_state))
             .MakePseudoRandomGenerator();
     prng.discard(discard);
     if (prng() % 2 != 0) {
@@ -60,20 +60,20 @@ ScriptValue FarbleGLInt64Parameter(WebGL2RenderingContextBase* owner,
 
 }  // namespace
 
-#define BRAVE_WEBGL2_RENDERING_CONTEXT_BASE             \
-  if (brave::IsStrictFingerprintingEnabled(             \
+#define CRUX_WEBGL2_RENDERING_CONTEXT_BASE             \
+  if (crux::IsStrictFingerprintingEnabled(             \
           ExecutionContext::From(script_state),         \
-          ContentSettingsType::BRAVE_WEBCOMPAT_WEBGL2)) \
+          ContentSettingsType::CRUX_WEBCOMPAT_WEBGL2)) \
     return ScriptValue::CreateNull(v8::Isolate::GetCurrent());
 
-#define BRAVE_WEBGL2_RENDERING_CONTEXT_BASE_GETPARAMETER                       \
-  switch (brave::GetBraveFarblingLevelFor(                                     \
+#define CRUX_WEBGL2_RENDERING_CONTEXT_BASE_GETPARAMETER                       \
+  switch (crux::GetCruxFarblingLevelFor(                                     \
       ExecutionContext::From(script_state),                                    \
-      ContentSettingsType::BRAVE_WEBCOMPAT_WEBGL2, BraveFarblingLevel::OFF)) { \
-    case BraveFarblingLevel::OFF: {                                            \
+      ContentSettingsType::CRUX_WEBCOMPAT_WEBGL2, CruxFarblingLevel::OFF)) { \
+    case CruxFarblingLevel::OFF: {                                            \
       break;                                                                   \
     }                                                                          \
-    case BraveFarblingLevel::MAXIMUM: {                                        \
+    case CruxFarblingLevel::MAXIMUM: {                                        \
       switch (pname) {                                                         \
         case GL_SHADING_LANGUAGE_VERSION:                                      \
         case GL_VERSION:                                                       \
@@ -96,7 +96,7 @@ ScriptValue FarbleGLInt64Parameter(WebGL2RenderingContextBase* owner,
       }                                                                        \
       break;                                                                   \
     }                                                                          \
-    case BraveFarblingLevel::BALANCED: {                                       \
+    case CruxFarblingLevel::BALANCED: {                                       \
       switch (pname) {                                                         \
         case GL_MAX_VERTEX_UNIFORM_COMPONENTS:                                 \
           return FarbleGLIntParameter(this, script_state, pname, 1);           \
@@ -130,5 +130,5 @@ ScriptValue FarbleGLInt64Parameter(WebGL2RenderingContextBase* owner,
   }
 
 #include <third_party/blink/renderer/modules/webgl/webgl2_rendering_context_base.cc>
-#undef BRAVE_WEBGL2_RENDERING_CONTEXT_BASE
-#undef BRAVE_WEBGL2_RENDERING_CONTEXT_BASE_GETPARAMETER
+#undef CRUX_WEBGL2_RENDERING_CONTEXT_BASE
+#undef CRUX_WEBGL2_RENDERING_CONTEXT_BASE_GETPARAMETER

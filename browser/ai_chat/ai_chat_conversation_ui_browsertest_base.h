@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_AI_CHAT_AI_CHAT_CONVERSATION_UI_BROWSERTEST_BASE_H_
-#define BRAVE_BROWSER_AI_CHAT_AI_CHAT_CONVERSATION_UI_BROWSERTEST_BASE_H_
+#ifndef CRUX_BROWSER_AI_CHAT_AI_CHAT_CONVERSATION_UI_BROWSERTEST_BASE_H_
+#define CRUX_BROWSER_AI_CHAT_AI_CHAT_CONVERSATION_UI_BROWSERTEST_BASE_H_
 
 #include <memory>
 #include <string>
@@ -12,11 +12,11 @@
 #include "base/location.h"
 #include "base/memory/raw_ptr.h"
 #include "base/test/test_future.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_service.h"
-#include "brave/components/ai_chat/core/browser/conversation_handler.h"
-#include "brave/components/ai_chat/core/browser/engine/engine_consumer.h"
-#include "brave/components/ai_chat/core/browser/engine/mock_engine_consumer.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_service.h"
+#include "crux/components/ai_chat/core/browser/conversation_handler.h"
+#include "crux/components/ai_chat/core/browser/engine/engine_consumer.h"
+#include "crux/components/ai_chat/core/browser/engine/mock_engine_consumer.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
 #include "chrome/test/base/in_process_browser_test.h"
 #include "content/public/browser/render_frame_host.h"
 #include "content/public/test/browser_test_utils.h"
@@ -127,4 +127,4 @@ class AIChatConversationUIBrowserTestBase : public InProcessBrowserTest {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_BROWSER_AI_CHAT_AI_CHAT_CONVERSATION_UI_BROWSERTEST_BASE_H_
+#endif  // CRUX_BROWSER_AI_CHAT_AI_CHAT_CONVERSATION_UI_BROWSERTEST_BASE_H_

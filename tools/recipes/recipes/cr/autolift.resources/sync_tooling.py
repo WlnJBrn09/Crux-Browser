@@ -32,7 +32,7 @@ CI runs the recipes from master, so they take effect only once merged there.
 
 It ships with the `cr/autolift` recipe, rather than being read from a cr
 branch, so that CI only runs code from master. It uses only the standard
-library and git, and works on the brave-core checkout it runs in:
+library and git, and works on the crux-core checkout it runs in:
 
     vpython3 sync_tooling.py --milestone 158
 """
@@ -165,7 +165,7 @@ class SyncTooling:
         chromium: Path | None = None,
     ):
         self.repo, self.milestone, self.remote = repo, milestone, remote
-        # The Chromium checkout brave-core sits in, as `src/brave`.
+        # The Chromium checkout crux-core sits in, as `src/crux`.
         self.chromium = chromium or repo.parent
         self.outcome = Outcome()
         self._tag: str | None = None

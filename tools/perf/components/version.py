@@ -10,7 +10,7 @@ from typing import List
 from components import git_tools
 
 CHROME_VERSION_RE_PATTERN = r'\d{1,4}\.\d{1,4}\.\d{1,4}\.\d{1,4}'
-BRAVE_VERSION_RE_PATTERN = r'v\d{1,4}\.\d{1,4}\.\d{1,4}'
+CRUX_VERSION_RE_PATTERN = r'v\d{1,4}\.\d{1,4}\.\d{1,4}'
 
 
 class ChromiumVersion:
@@ -28,7 +28,7 @@ class ChromiumVersion:
     return self._version[0]
 
 
-class BraveVersion:
+class CruxVersion:
   _is_tag: bool
   _git_hash: str
   _last_tag: str
@@ -37,8 +37,8 @@ class BraveVersion:
   _chromium_version: ChromiumVersion
 
   def __init__(self, version_str: str) -> None:
-    m = re.match(BRAVE_VERSION_RE_PATTERN, version_str)
-    if m is not None:  # Brave tag (v1.62.35)
+    m = re.match(CRUX_VERSION_RE_PATTERN, version_str)
+    if m is not None:  # Crux tag (v1.62.35)
       revision = f'refs/tags/{version_str}'
       self._is_tag = True
     else:  # could be git hash

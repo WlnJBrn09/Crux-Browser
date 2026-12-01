@@ -1,0 +1,17 @@
+# Copyright (c) 2023 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/crux_ads/buildflags/buildflags.gni")
+
+assert(enable_crux_ads)
+
+group("core") {
+  deps = [ "//crux/components/crux_ads/core/internal" ]
+
+  public_deps = [
+    "//crux/components/crux_ads/core/browser",
+    "//crux/components/crux_ads/core/public:headers",
+  ]
+}

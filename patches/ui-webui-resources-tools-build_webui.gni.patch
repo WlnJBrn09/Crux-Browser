@@ -1,12 +1,12 @@
 diff --git a/ui/webui/resources/tools/build_webui.gni b/ui/webui/resources/tools/build_webui.gni
-index aad117608f7d6ad1648f9ee9dca1714c8334888b..5a812d47ebc59695ce6caff1c6f6e730f999b4de 100644
+index aad117608f7d6ad1648f9ee9dca1714c8334888b..d4760d9a30da921f354b5c2cc9d32a2538a5fef1 100644
 --- a/ui/webui/resources/tools/build_webui.gni
 +++ b/ui/webui/resources/tools/build_webui.gni
 @@ -2,6 +2,7 @@
  # Use of this source code is governed by a BSD-style license that can be
  # found in the LICENSE file.
  
-+import("//brave/resources/brave_grit.gni")
++import("//crux/resources/crux_grit.gni")
  import("//build/config/features.gni")
  import(
      "//tools/code_coverage/js_source_maps/create_js_source_maps/create_js_source_maps.gni")
@@ -49,7 +49,7 @@ index aad117608f7d6ad1648f9ee9dca1714c8334888b..5a812d47ebc59695ce6caff1c6f6e730
          "//chrome/browser/resources/tab_search",
          "//ui/webui/resources/js",
        ]
-+      no_explicit_any_exceptions += [ "//brave/ui/webui/resources" ]
++      no_explicit_any_exceptions += [ "//crux/ui/webui/resources" ]
  
        if (is_android) {
          no_explicit_any_exceptions +=
@@ -58,8 +58,8 @@ index aad117608f7d6ad1648f9ee9dca1714c8334888b..5a812d47ebc59695ce6caff1c6f6e730
  
    if (!generate_grdp) {
 -    grit("resources") {
-+    forward_variables_from(invoker, [ "use_brave_grit" ])
-+    brave_or_default_grit("resources") {
++    forward_variables_from(invoker, [ "use_crux_grit" ])
++    crux_or_default_grit("resources") {
        # These arguments are needed since the grd is generated at build time.
        enable_input_discovery_for_gn_analyze = false
        source = "$target_gen_dir/resources.grd"

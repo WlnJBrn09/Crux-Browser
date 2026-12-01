@@ -3,11 +3,11 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_AI_CHAT_PDF_TEXT_EXTRACTOR_H_
-#define BRAVE_BROWSER_AI_CHAT_PDF_TEXT_EXTRACTOR_H_
+#ifndef CRUX_BROWSER_AI_CHAT_PDF_TEXT_EXTRACTOR_H_
+#define CRUX_BROWSER_AI_CHAT_PDF_TEXT_EXTRACTOR_H_
 
 #include "base/memory/weak_ptr.h"
-#include "brave/browser/ai_chat/file_text_extractor_base.h"
+#include "crux/browser/ai_chat/file_text_extractor_base.h"
 #include "services/network/public/cpp/web_sandbox_flags.h"
 
 namespace content {
@@ -47,4 +47,4 @@ class PdfTextExtractor : public FileTextExtractorBase {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_BROWSER_AI_CHAT_PDF_TEXT_EXTRACTOR_H_
+#endif  // CRUX_BROWSER_AI_CHAT_PDF_TEXT_EXTRACTOR_H_

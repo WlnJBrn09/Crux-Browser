@@ -3,10 +3,10 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/infobars/web_discovery_infobar_view.h"
-#include "brave/browser/web_discovery/web_discovery_infobar_delegate.h"
-#include "brave/browser/web_discovery/web_discovery_tab_helper.h"
-#include "brave/components/constants/pref_names.h"
+#include "crux/browser/ui/views/infobars/web_discovery_infobar_view.h"
+#include "crux/browser/web_discovery/web_discovery_infobar_delegate.h"
+#include "crux/browser/web_discovery/web_discovery_tab_helper.h"
+#include "crux/components/constants/pref_names.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
 #include "chrome/test/base/in_process_browser_test.h"
@@ -59,16 +59,16 @@ IN_PROC_BROWSER_TEST_F(WebDiscoveryTest, InfobarAddedTest) {
   EXPECT_EQ(infobar.get(), infobar->content_view_->parent());
 }
 
-// Verifies that the WDP JS module loads without errors in the Brave Extension
+// Verifies that the WDP JS module loads without errors in the Crux Extension
 // background page. This catches webpack bundling regressions.
 IN_PROC_BROWSER_TEST_F(WebDiscoveryTest, ExtensionModuleLoads) {
   browser()->GetProfile()->GetPrefs()->SetBoolean(kWebDiscoveryEnabled, true);
 
   // Wait for the extension to reload with its background page after the pref
-  // change triggers BraveComponentLoader::UpdateBraveExtension().
+  // change triggers CruxComponentLoader::UpdateCruxExtension().
   auto* registry = extensions::ExtensionRegistry::Get(browser()->GetProfile());
   const auto* extension =
-      registry->enabled_extensions().GetByID(brave_extension_id);
+      registry->enabled_extensions().GetByID(crux_extension_id);
   ASSERT_TRUE(extension);
   extensions::ExtensionBackgroundPageWaiter(browser()->GetProfile(), *extension)
       .WaitForBackgroundOpen();
@@ -85,7 +85,7 @@ IN_PROC_BROWSER_TEST_F(WebDiscoveryTest, ExtensionModuleLoads) {
   })();)";
 
   base::Value result = extensions::BackgroundScriptExecutor::ExecuteScript(
-      browser()->GetProfile(), brave_extension_id, kScript,
+      browser()->GetProfile(), crux_extension_id, kScript,
       extensions::BackgroundScriptExecutor::ResultCapture::kSendScriptResult);
   EXPECT_EQ(true, result);
 }

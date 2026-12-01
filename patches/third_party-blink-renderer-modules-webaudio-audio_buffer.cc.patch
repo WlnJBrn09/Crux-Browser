@@ -1,5 +1,5 @@
 diff --git a/third_party/blink/renderer/modules/webaudio/audio_buffer.cc b/third_party/blink/renderer/modules/webaudio/audio_buffer.cc
-index 9a66186d8e6c2a4a164ecb9289f66d3e994d30af..68e2e55d71b03b80bfeb8cf0f9aecf73a7d03083 100644
+index 9a66186d8e6c2a4a164ecb9289f66d3e994d30af..1a5149084ed826a291a4018431b5c00cc5471209 100644
 --- a/third_party/blink/renderer/modules/webaudio/audio_buffer.cc
 +++ b/third_party/blink/renderer/modules/webaudio/audio_buffer.cc
 @@ -202,6 +202,7 @@ AudioBuffer::AudioBuffer(AudioBus* bus)
@@ -14,7 +14,7 @@ index 9a66186d8e6c2a4a164ecb9289f66d3e994d30af..68e2e55d71b03b80bfeb8cf0f9aecf73
      return NotShared<DOMFloat32Array>(nullptr);
    }
  
-+  BRAVE_AUDIOBUFFER_GETCHANNELDATA
++  CRUX_AUDIOBUFFER_GETCHANNELDATA
    return getChannelData(channel_index);
  }
  
@@ -41,7 +41,7 @@ index 9a66186d8e6c2a4a164ecb9289f66d3e994d30af..68e2e55d71b03b80bfeb8cf0f9aecf73
    DCHECK(dst.data());
  
    dst.first(count).copy_from(src.subspan(buffer_offset, count));
-+  BRAVE_AUDIOBUFFER_COPYFROMCHANNEL
++  CRUX_AUDIOBUFFER_COPYFROMCHANNEL
  }
  
  void AudioBuffer::copyToChannel(NotShared<DOMFloat32Array> source,

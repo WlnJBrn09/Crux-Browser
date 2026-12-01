@@ -1,12 +1,12 @@
 diff --git a/chrome/app/BUILD.gn b/chrome/app/BUILD.gn
-index 44867c782dbb8d2772ad1c2edb213e5e5de68161..51bb61446df39a1f7b573a3883e68814c37b6095 100644
+index 44867c782dbb8d2772ad1c2edb213e5e5de68161..ed1f8bfc79fbd34d40a683692b2f48a73c066cbb 100644
 --- a/chrome/app/BUILD.gn
 +++ b/chrome/app/BUILD.gn
 @@ -72,6 +72,7 @@ source_set("chrome_dll_resources") {
        "//build:branding_buildflags",
        "//printing/buildflags",
      ]
-+    import("//brave/components/brave_origin/buildflags/buildflags.gni") if (is_brave_origin_branded) { defines = [ "IS_BRAVE_ORIGIN_BRANDED" ] }
++    import("//crux/components/crux_origin/buildflags/buildflags.gni") if (is_crux_origin_branded) { defines = [ "IS_CRUX_ORIGIN_BRANDED" ] }
    }
  }
  
@@ -14,7 +14,7 @@ index 44867c782dbb8d2772ad1c2edb213e5e5de68161..51bb61446df39a1f7b573a3883e68814
    if (is_android) {
      create_android_resources = true
    }
-+  deps = [ "//brave/app:brave_generated_resources_grit" ]
++  deps = [ "//crux/app:crux_generated_resources_grit" ]
  }
  
  if (is_android) {

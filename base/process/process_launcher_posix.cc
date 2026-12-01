@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/base/process/process_launcher.h"
+#include "crux/base/process/process_launcher.h"
 
 #include <array>
 #include <optional>
@@ -13,7 +13,7 @@
 #include "base/files/file_util.h"
 #include "base/process/launch.h"
 
-namespace brave {
+namespace crux {
 
 ProcessLauncher::ProcessLauncher() = default;
 ProcessLauncher::~ProcessLauncher() = default;
@@ -59,4 +59,4 @@ std::optional<std::string> ProcessLauncher::ReadAppOutput(
   }
 }
 
-}  // namespace brave
+}  // namespace crux

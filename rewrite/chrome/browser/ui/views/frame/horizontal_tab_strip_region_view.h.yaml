@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |
-      Expose new_tab_button() and GetComboButton() to Brave
+      Expose new_tab_button() and GetComboButton() to Crux
     add_to_public:
       class_name: HorizontalTabStripRegionViewOld
       code: |-
@@ -13,15 +13,15 @@ substitutions:
         TabStripComboButton* GetComboButton() { return combo_button_; }
 
   - description: |
-      Friend the Brave tab strip subclasses
+      Friend the Crux tab strip subclasses
 
-      Grants the Brave tab strip subclasses access to private members.
+      Grants the Crux tab strip subclasses access to private members.
     add_friend:
       class_name: HorizontalTabStripRegionViewOld
       friend_type:
-        - class BraveVerticalTabStripRegionView
-        - class BraveTabStrip
-        - class BraveHorizontalTabStripRegionView
+        - class CruxVerticalTabStripRegionView
+        - class CruxTabStrip
+        - class CruxHorizontalTabStripRegionView
 
   - description: |
       Friend the vertical tab strip browser test
@@ -30,7 +30,7 @@ substitutions:
       added with a regex. It runs before add_friend below so the friend classes
       end up ahead of it (as add_friend prepends to the private section).
     regex:
-      re_pattern: '(  friend class BraveHorizontalTabStripRegionView;)'
+      re_pattern: '(  friend class CruxHorizontalTabStripRegionView;)'
       replace: |-
         \1
           FRIEND_TEST_ALL_PREFIXES(VerticalTabStripBrowserTest, MinHeight);
@@ -38,7 +38,7 @@ substitutions:
   - description: |
       Make UpdateTabStripMargin overridable
 
-      BraveHorizontalTabStripRegionView overrides this method.
+      CruxHorizontalTabStripRegionView overrides this method.
     make_virtual:
       class_name: HorizontalTabStripRegionViewOld
       method_name: UpdateTabStripMargin

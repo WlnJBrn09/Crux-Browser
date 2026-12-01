@@ -15,11 +15,11 @@ namespace base {
 class FilePath;
 }  // namespace base
 
-namespace brave {
+namespace crux {
 
 // This is defined in
-// brave/browser/file_select/brave_file_select_image_metadata_stripper.cc, but
-// declared here so that chrome/browser does not depend on Brave targets.
+// crux/browser/file_select/crux_file_select_image_metadata_stripper.cc, but
+// declared here so that chrome/browser does not depend on Crux targets.
 bool MaybeStripImageMetadataForUpload(
     content::WebContents* web_contents,
     bool& already_processed,
@@ -27,6 +27,6 @@ bool MaybeStripImageMetadataForUpload(
     base::OnceCallback<void(std::vector<blink::mojom::FileChooserFileInfoPtr>)>
         notify);
 
-}  // namespace brave
+}  // namespace crux
 
 #include <chrome/browser/file_select_helper.cc>

@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_DATABASE_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_DATABASE_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_DATABASE_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_DATABASE_H_
 
 #include <optional>
 #include <string>
@@ -13,8 +13,8 @@
 
 #include "base/sequence_checker.h"
 #include "base/thread_annotations.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom-forward.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom-forward.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom-forward.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom-forward.h"
 #include "components/os_crypt/async/common/encryptor.h"
 #include "components/sync/model/sync_metadata_store.h"
 #include "sql/database.h"
@@ -240,4 +240,4 @@ class AIChatDatabase : public syncer::SyncMetadataStore {
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_DATABASE_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_BROWSER_AI_CHAT_DATABASE_H_

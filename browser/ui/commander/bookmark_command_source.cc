@@ -8,7 +8,7 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#include "brave/browser/ui/commander/bookmark_command_source.h"
+#include "crux/browser/ui/commander/bookmark_command_source.h"
 
 #include <memory>
 #include <optional>
@@ -16,13 +16,13 @@
 #include <vector>
 
 #include "base/check.h"
-#include "brave/browser/ui/commander/fuzzy_finder.h"
+#include "crux/browser/ui/commander/fuzzy_finder.h"
 #include "chrome/browser/bookmarks/bookmark_model_factory.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_tabstrip.h"
 #include "components/bookmarks/browser/bookmark_model.h"
 #include "components/bookmarks/browser/url_and_title.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "ui/base/l10n/l10n_util.h"
 
 namespace commander {

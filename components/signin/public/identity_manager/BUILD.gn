@@ -6,7 +6,7 @@
 source_set("unit_tests") {
   testonly = true
 
-  sources = [ "brave_identity_manager_unittest.cc" ]
+  sources = [ "crux_identity_manager_unittest.cc" ]
 
   deps = [
     "//base",

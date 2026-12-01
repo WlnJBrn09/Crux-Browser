@@ -3,15 +3,15 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_TRAFFIC_CONTROL_CORE_BROWSER_TRAFFIC_CONTROL_SERVICE_H_
-#define BRAVE_COMPONENTS_TRAFFIC_CONTROL_CORE_BROWSER_TRAFFIC_CONTROL_SERVICE_H_
+#ifndef CRUX_COMPONENTS_TRAFFIC_CONTROL_CORE_BROWSER_TRAFFIC_CONTROL_SERVICE_H_
+#define CRUX_COMPONENTS_TRAFFIC_CONTROL_CORE_BROWSER_TRAFFIC_CONTROL_SERVICE_H_
 
 #include <vector>
 
 #include "base/memory/raw_ptr.h"
 #include "base/types/optional_ref.h"
-#include "brave/components/traffic_control/core/browser/traffic_rule_matcher.h"
-#include "brave/components/traffic_control/core/mojom/traffic_control.mojom-forward.h"
+#include "crux/components/traffic_control/core/browser/traffic_rule_matcher.h"
+#include "crux/components/traffic_control/core/mojom/traffic_control.mojom-forward.h"
 #include "components/keyed_service/core/keyed_service.h"
 #include "components/prefs/pref_change_registrar.h"
 
@@ -53,4 +53,4 @@ class TrafficControlService : public KeyedService {
 
 }  // namespace traffic_control
 
-#endif  // BRAVE_COMPONENTS_TRAFFIC_CONTROL_CORE_BROWSER_TRAFFIC_CONTROL_SERVICE_H_
+#endif  // CRUX_COMPONENTS_TRAFFIC_CONTROL_CORE_BROWSER_TRAFFIC_CONTROL_SERVICE_H_

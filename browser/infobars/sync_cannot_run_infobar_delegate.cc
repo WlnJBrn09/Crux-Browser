@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/infobars/sync_cannot_run_infobar_delegate.h"
+#include "crux/browser/infobars/sync_cannot_run_infobar_delegate.h"
 
 #include <memory>
 #include <string>
@@ -13,9 +13,9 @@
 #include "base/check_op.h"
 #include "base/memory/ptr_util.h"
 #include "base/memory/raw_ptr.h"
-#include "brave/browser/ui/brave_pages.h"
-#include "brave/components/sync/service/brave_sync_service_impl.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/ui/crux_pages.h"
+#include "crux/components/sync/service/crux_sync_service_impl.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/browser/infobars/confirm_infobar_creation_allowlist.h"
 #include "chrome/browser/infobars/confirm_infobar_creator.h"
 #include "chrome/browser/profiles/profile.h"
@@ -26,13 +26,13 @@
 #include "ui/base/l10n/l10n_util.h"
 #include "ui/views/vector_icons.h"
 
-using syncer::BraveSyncServiceImpl;
+using syncer::CruxSyncServiceImpl;
 
 namespace {
 
-BraveSyncServiceImpl* GetSyncService(Profile* profile) {
+CruxSyncServiceImpl* GetSyncService(Profile* profile) {
   return SyncServiceFactory::IsSyncAllowed(profile)
-             ? static_cast<BraveSyncServiceImpl*>(
+             ? static_cast<CruxSyncServiceImpl*>(
                    SyncServiceFactory::GetForProfile(profile))
              : nullptr;
 }
@@ -43,13 +43,13 @@ BraveSyncServiceImpl* GetSyncService(Profile* profile) {
 void SyncCannotRunInfoBarDelegate::Create(
     infobars::ContentInfoBarManager* infobar_manager,
     BrowserWindowInterface* browser) {
-  BraveSyncServiceImpl* brave_sync_service =
+  CruxSyncServiceImpl* crux_sync_service =
       GetSyncService(browser->GetProfile());
-  if (!brave_sync_service || !brave_sync_service->has_encryptor()) {
+  if (!crux_sync_service || !crux_sync_service->has_encryptor()) {
     return;
   }
 
-  if (brave_sync_service->GetSeed().has_value()) {
+  if (crux_sync_service->GetSeed().has_value()) {
     return;
   }
 
@@ -85,7 +85,7 @@ void SyncCannotRunInfoBarDelegate::InfoBarDismissed() {
 }
 
 std::u16string SyncCannotRunInfoBarDelegate::GetMessageText() const {
-  return l10n_util::GetStringUTF16(IDS_BRAVE_SYNC_CANNOT_RUN_INFOBAR_MESSAGE);
+  return l10n_util::GetStringUTF16(IDS_CRUX_SYNC_CANNOT_RUN_INFOBAR_MESSAGE);
 }
 
 int SyncCannotRunInfoBarDelegate::GetButtons() const {
@@ -96,24 +96,24 @@ std::u16string SyncCannotRunInfoBarDelegate::GetButtonLabel(
     InfoBarButton button) const {
   if (button == BUTTON_CANCEL) {
     return l10n_util::GetStringUTF16(
-        IDS_BRAVE_SYNC_CANNOT_RUN_INFOBAR_DONT_SHOW_BUTTON);
+        IDS_CRUX_SYNC_CANNOT_RUN_INFOBAR_DONT_SHOW_BUTTON);
   }
 
   DCHECK(button == BUTTON_OK);
 
   return l10n_util::GetStringUTF16(
-      IDS_BRAVE_SYNC_CANNOT_RUN_INFOBAR_CHECK_DETAILS_BUTTON);
+      IDS_CRUX_SYNC_CANNOT_RUN_INFOBAR_CHECK_DETAILS_BUTTON);
 }
 
 bool SyncCannotRunInfoBarDelegate::Accept() {
   // "Check details" button
-  brave::ShowSync(browser_);
+  crux::ShowSync(browser_);
   return true;
 }
 
 bool SyncCannotRunInfoBarDelegate::Cancel() {
   // "Don't show again" button
-  brave_sync::Prefs brave_sync_prefs(browser_->GetProfile()->GetPrefs());
-  brave_sync_prefs.DismissFailedDecryptSeedNotice();
+  crux_sync::Prefs crux_sync_prefs(browser_->GetProfile()->GetPrefs());
+  crux_sync_prefs.DismissFailedDecryptSeedNotice();
   return true;
 }

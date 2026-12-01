@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-import { injectStyle } from '//resources/brave/lit_overriding.js'
+import { injectStyle } from '//resources/crux/lit_overriding.js'
 import { css } from '//resources/lit/v3_0/lit.rollup.js'
 import type { PropertyValues } from '//resources/lit/v3_0/lit.rollup.js'
 
@@ -18,19 +18,19 @@ injectStyle(SettingsAboutPageElement, css`
 `)
 
 const extractVersions = (versionElement: Element) => {
-  const [ _, braveVersion, chromiumVersion, build ] = versionElement
+  const [ _, cruxVersion, chromiumVersion, build ] = versionElement
     .textContent?.match(/(\d+\.\d+(?:\.\d+)*)\D+(\d+\.\d+(?:\.\d+)*)(.*)/) ?? []
 
-  return { braveVersion, build, chromiumVersion }
+  return { cruxVersion, build, chromiumVersion }
 }
 
-const buildBraveVersionLink = (braveVersion: string, build: string) => {
+const buildCruxVersionLink = (cruxVersion: string, build: string) => {
   const wrapper = document.createElement('a')
   wrapper.setAttribute('id', 'release-notes')
   wrapper.setAttribute('target', '_blank')
   wrapper.setAttribute('rel', 'noopener noreferrer')
   wrapper.setAttribute('href', 'https://brave.com/latest/')
-  wrapper.textContent = `Brave ${braveVersion} ${build}`
+  wrapper.textContent = `Crux ${cruxVersion} ${build}`
 
   return wrapper
 }
@@ -65,12 +65,12 @@ const modifyAboutPage = (root: ShadowRoot) => {
     parent?.replaceChild(wrapper, version)
     wrapper.appendChild(version)
 
-    const { braveVersion, build, chromiumVersion } = extractVersions(version)
-    const braveVersionLink = buildBraveVersionLink(braveVersion, build)
-    version.parentNode?.replaceChild(braveVersionLink, version)
+    const { cruxVersion, build, chromiumVersion } = extractVersions(version)
+    const cruxVersionLink = buildCruxVersionLink(cruxVersion, build)
+    version.parentNode?.replaceChild(cruxVersionLink, version)
 
     const chromiumVersionElement = buildChromiumVersionElement(chromiumVersion)
-    braveVersionLink.after(chromiumVersionElement)
+    cruxVersionLink.after(chromiumVersionElement)
   }
 
   // Help link shown if update fails

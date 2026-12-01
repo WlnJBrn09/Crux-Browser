@@ -11,11 +11,11 @@
 namespace {
 
 // If you change the following, then you will likely also need to update
-// RequestSenderTest::UsesBraveCUPKey.
-constexpr int kBraveKeyVersion = 1;
+// RequestSenderTest::UsesCruxCUPKey.
+constexpr int kCruxKeyVersion = 1;
 // ML-DSA-44 SubjectPublicKeyInfo. SHA-256 =
 // f494277e6974e08d397a02b85d4aa8707e78f0927f57d6194fe4729521d7bdb8
-constexpr auto kBravePublicKey = std::to_array<uint8_t>(
+constexpr auto kCruxPublicKey = std::to_array<uint8_t>(
     {0x30, 0x82, 0x05, 0x32, 0x30, 0x0b, 0x06, 0x09, 0x60, 0x86, 0x48, 0x01,
      0x65, 0x03, 0x04, 0x03, 0x11, 0x03, 0x82, 0x05, 0x21, 0x00, 0x96, 0x5d,
      0x51, 0xbb, 0x4b, 0x70, 0x79, 0xef, 0xfa, 0x8e, 0x62, 0xb4, 0x64, 0xe6,

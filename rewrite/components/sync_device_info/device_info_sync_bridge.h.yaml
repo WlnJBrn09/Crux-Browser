@@ -5,11 +5,11 @@
 
 substitutions:
   - description: |
-      Inject Brave additions to the public interface of `DeviceInfoSyncBridge`.
+      Inject Crux additions to the public interface of `DeviceInfoSyncBridge`.
 
-      Anchored on the destructor so all Brave-added declarations sit together,
+      Anchored on the destructor so all Crux-added declarations sit together,
       immediately after the special-member declarations and before upstream's
-      public surface area. `DeleteDeviceInfo` and `GetAllBraveDeviceInfo` are
+      public surface area. `DeleteDeviceInfo` and `GetAllCruxDeviceInfo` are
       overrides of `DeviceInfoTracker`; `OnDeviceInfoDeleted` is the delayed
       continuation that `DeleteDeviceInfo` posts to re-check whether the
       deletion was ack'd by the sync server.
@@ -18,6 +18,6 @@ substitutions:
       code: |-
         void DeleteDeviceInfo(const std::string& client_id,
                               base::OnceClosure callback) override;
-        std::vector<DeviceInfo> GetAllBraveDeviceInfo() const override;
+        std::vector<DeviceInfo> GetAllCruxDeviceInfo() const override;
         void OnDeviceInfoDeleted(const std::string& client_id, const int attempt,
                                  base::OnceClosure callback);

@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/commands/accelerator_service.h"
+#include "crux/browser/ui/commands/accelerator_service.h"
 
 #include <algorithm>
 #include <iterator>
@@ -14,24 +14,24 @@
 #include "base/containers/flat_map.h"
 #include "base/containers/flat_set.h"
 #include "base/containers/map_util.h"
-#include "brave/app/brave_command_ids.h"
-#include "brave/app/command_utils.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/brave_news/common/buildflags/buildflags.h"
-#include "brave/components/brave_rewards/core/buildflags/buildflags.h"
-#include "brave/components/brave_talk/buildflags/buildflags.h"
-#include "brave/components/brave_vpn/common/buildflags/buildflags.h"
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
-#include "brave/components/brave_wayback_machine/buildflags/buildflags.h"
-#include "brave/components/commands/browser/accelerator_pref_manager.h"
-#include "brave/components/commands/common/accelerator_parsing.h"
-#include "brave/components/commands/common/commands.mojom-forward.h"
-#include "brave/components/commands/common/commands.mojom.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/email_aliases/buildflags/buildflags.h"
-#include "brave/components/playlist/core/common/buildflags/buildflags.h"
-#include "brave/components/speedreader/common/buildflags/buildflags.h"
-#include "brave/components/tor/buildflags/buildflags.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/app/command_utils.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/crux_news/common/buildflags/buildflags.h"
+#include "crux/components/crux_rewards/core/buildflags/buildflags.h"
+#include "crux/components/crux_talk/buildflags/buildflags.h"
+#include "crux/components/crux_vpn/common/buildflags/buildflags.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
+#include "crux/components/crux_wayback_machine/buildflags/buildflags.h"
+#include "crux/components/commands/browser/accelerator_pref_manager.h"
+#include "crux/components/commands/common/accelerator_parsing.h"
+#include "crux/components/commands/common/commands.mojom-forward.h"
+#include "crux/components/commands/common/commands.mojom.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/email_aliases/buildflags/buildflags.h"
+#include "crux/components/playlist/core/common/buildflags/buildflags.h"
+#include "crux/components/speedreader/common/buildflags/buildflags.h"
+#include "crux/components/tor/buildflags/buildflags.h"
 #include "build/build_config.h"
 #include "chrome/app/chrome_command_ids.h"
 #include "chrome/browser/browser_process.h"
@@ -40,47 +40,47 @@
 #include "ui/base/accelerators/accelerator.h"
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
-#include "brave/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
 #endif  // BUILDFLAG(ENABLE_AI_CHAT)
 
-#if BUILDFLAG(ENABLE_BRAVE_REWARDS)
-#include "brave/components/brave_rewards/core/pref_names.h"
+#if BUILDFLAG(ENABLE_CRUX_REWARDS)
+#include "crux/components/crux_rewards/core/pref_names.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-#include "brave/components/brave_talk/pref_names.h"
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+#include "crux/components/crux_talk/pref_names.h"
 #endif
 
 #if BUILDFLAG(ENABLE_TOR)
-#include "brave/components/tor/pref_names.h"
+#include "crux/components/tor/pref_names.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
-#include "brave/components/brave_vpn/common/pref_names.h"
+#if BUILDFLAG(ENABLE_CRUX_VPN)
+#include "crux/components/crux_vpn/common/pref_names.h"
 #endif
 
 #if BUILDFLAG(ENABLE_SPEEDREADER)
-#include "brave/components/speedreader/speedreader_pref_names.h"
+#include "crux/components/speedreader/speedreader_pref_names.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_WAYBACK_MACHINE)
-#include "brave/components/brave_wayback_machine/pref_names.h"
+#if BUILDFLAG(ENABLE_CRUX_WAYBACK_MACHINE)
+#include "crux/components/crux_wayback_machine/pref_names.h"
 #endif
 
 #if BUILDFLAG(ENABLE_PLAYLIST)
-#include "brave/components/playlist/core/common/pref_names.h"
+#include "crux/components/playlist/core/common/pref_names.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-#include "brave/components/brave_news/common/pref_names.h"
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+#include "crux/components/crux_news/common/pref_names.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
-#include "brave/components/brave_wallet/browser/pref_names.h"
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
+#include "crux/components/crux_wallet/browser/pref_names.h"
 #endif
 
 #if BUILDFLAG(ENABLE_EMAIL_ALIASES)
-#include "brave/components/email_aliases/features.h"
+#include "crux/components/email_aliases/features.h"
 #endif
 
 namespace commands {
@@ -458,53 +458,53 @@ bool AcceleratorService::IsOsDispatched(
 
 bool AcceleratorService::IsCommandDisabledByPolicy(int command_id) const {
   switch (command_id) {
-    case IDC_CONFIGURE_BRAVE_NEWS:
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
+    case IDC_CONFIGURE_CRUX_NEWS:
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
       return pref_service_->GetBoolean(
-          brave_news::prefs::kBraveNewsDisabledByPolicy);
+          crux_news::prefs::kCruxNewsDisabledByPolicy);
 #else
       return true;  // News not compiled in, always disabled
 #endif
-    case IDC_TOGGLE_BRAVE_NEWS_SIDE_PANEL:
-#if BUILDFLAG(ENABLE_BRAVE_NEWS)
-      // The Brave News side panel is only usable when the user has opted into
-      // Brave News (this also respects the disabled-by-policy pref).
-      return !brave_news::IsEnabled(pref_service_);
+    case IDC_TOGGLE_CRUX_NEWS_SIDE_PANEL:
+#if BUILDFLAG(ENABLE_CRUX_NEWS)
+      // The Crux News side panel is only usable when the user has opted into
+      // Crux News (this also respects the disabled-by-policy pref).
+      return !crux_news::IsEnabled(pref_service_);
 #else
       return true;  // News not compiled in, always disabled
 #endif
-    case IDC_SHOW_BRAVE_TALK:
-#if BUILDFLAG(ENABLE_BRAVE_TALK)
-      return pref_service_->GetBoolean(brave_talk::prefs::kDisabledByPolicy);
+    case IDC_SHOW_CRUX_TALK:
+#if BUILDFLAG(ENABLE_CRUX_TALK)
+      return pref_service_->GetBoolean(crux_talk::prefs::kDisabledByPolicy);
 #else
       return true;  // Talk not compiled in, always disabled
 #endif
-    case IDC_SHOW_BRAVE_VPN_PANEL:
-    case IDC_TOGGLE_BRAVE_VPN_TOOLBAR_BUTTON:
-    case IDC_TOGGLE_BRAVE_VPN_TRAY_ICON:
-    case IDC_SEND_BRAVE_VPN_FEEDBACK:
-    case IDC_ABOUT_BRAVE_VPN:
-    case IDC_MANAGE_BRAVE_VPN_PLAN:
-    case IDC_TOGGLE_BRAVE_VPN:
-#if BUILDFLAG(ENABLE_BRAVE_VPN)
+    case IDC_SHOW_CRUX_VPN_PANEL:
+    case IDC_TOGGLE_CRUX_VPN_TOOLBAR_BUTTON:
+    case IDC_TOGGLE_CRUX_VPN_TRAY_ICON:
+    case IDC_SEND_CRUX_VPN_FEEDBACK:
+    case IDC_ABOUT_CRUX_VPN:
+    case IDC_MANAGE_CRUX_VPN_PLAN:
+    case IDC_TOGGLE_CRUX_VPN:
+#if BUILDFLAG(ENABLE_CRUX_VPN)
       return pref_service_->GetBoolean(
-          brave_vpn::prefs::kManagedBraveVPNDisabled);
+          crux_vpn::prefs::kManagedCruxVPNDisabled);
 #else
       return true;  // VPN not compiled in, always disabled
 #endif
-    case IDC_SHOW_BRAVE_WALLET:
-    case IDC_SHOW_BRAVE_WALLET_PANEL:
-    case IDC_CLOSE_BRAVE_WALLET_PANEL:
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+    case IDC_SHOW_CRUX_WALLET:
+    case IDC_SHOW_CRUX_WALLET_PANEL:
+    case IDC_CLOSE_CRUX_WALLET_PANEL:
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
       return pref_service_->GetBoolean(
-          brave_wallet::kBraveWalletDisabledByPolicy);
+          crux_wallet::kCruxWalletDisabledByPolicy);
 #else
       return true;  // Wallet not compiled in, always disabled
 #endif
-    case IDC_SHOW_BRAVE_REWARDS:
+    case IDC_SHOW_CRUX_REWARDS:
     case IDC_OFFERS_AND_REWARDS_FOR_PAGE:
-#if BUILDFLAG(ENABLE_BRAVE_REWARDS)
-      return pref_service_->GetBoolean(brave_rewards::prefs::kDisabledByPolicy);
+#if BUILDFLAG(ENABLE_CRUX_REWARDS)
+      return pref_service_->GetBoolean(crux_rewards::prefs::kDisabledByPolicy);
 #else
       return true;  // Rewards not compiled in, always disabled
 #endif
@@ -538,8 +538,8 @@ bool AcceleratorService::IsCommandDisabledByPolicy(int command_id) const {
       return true;  // Speedreader not compiled in, always disabled
 #endif
     case IDC_SHOW_WAYBACK_MACHINE_BUBBLE:
-#if BUILDFLAG(ENABLE_BRAVE_WAYBACK_MACHINE)
-      return !pref_service_->GetBoolean(kBraveWaybackMachineEnabled);
+#if BUILDFLAG(ENABLE_CRUX_WAYBACK_MACHINE)
+      return !pref_service_->GetBoolean(kCruxWaybackMachineEnabled);
 #else
       return true;  // Wayback Machine not compiled in, always disabled
 #endif

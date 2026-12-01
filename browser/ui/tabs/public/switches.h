@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_TABS_PUBLIC_SWITCHES_H_
-#define BRAVE_BROWSER_UI_TABS_PUBLIC_SWITCHES_H_
+#ifndef CRUX_BROWSER_UI_TABS_PUBLIC_SWITCHES_H_
+#define CRUX_BROWSER_UI_TABS_PUBLIC_SWITCHES_H_
 
 namespace tabs::switches {
 
@@ -24,10 +24,10 @@ inline constexpr char kVerticalTabExpandDelaySwitch[] =
 inline constexpr char kVerticalTabCollapseDelaySwitch[] =
     "vertical-tab-collapse-delay";
 
-// Testing-only switch for the Brave -> upstream vertical tabs migration.
+// Testing-only switch for the Crux -> upstream vertical tabs migration.
 // "force-upstream" routes to Chromium's native vertical tabs; "reset" clears
 // any forced override and reverts to whatever the pref would otherwise be
-// (i.e. Brave's own vertical tabs, since the upstream pref defaults false).
+// (i.e. Crux's own vertical tabs, since the upstream pref defaults false).
 inline constexpr char kVerticalTabMigrationSwitch[] = "vertical-tab-migration";
 inline constexpr char kVerticalTabMigrationForceUpstreamValue[] =
     "force-upstream";
@@ -35,4 +35,4 @@ inline constexpr char kVerticalTabMigrationResetValue[] = "reset";
 
 }  // namespace tabs::switches
 
-#endif  // BRAVE_BROWSER_UI_TABS_PUBLIC_SWITCHES_H_
+#endif  // CRUX_BROWSER_UI_TABS_PUBLIC_SWITCHES_H_

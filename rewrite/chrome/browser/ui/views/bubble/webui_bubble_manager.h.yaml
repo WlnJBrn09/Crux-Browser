@@ -5,9 +5,9 @@
 
 substitutions:
   - description: |
-      Make WebUIBubbleManagerImpl's overrides accessible to Brave subclasses.
+      Make WebUIBubbleManagerImpl's overrides accessible to Crux subclasses.
 
-      Brave subclasses WebUIBubbleManagerImpl and needs to reach
+      Crux subclasses WebUIBubbleManagerImpl and needs to reach
       CreateWebUIBubbleDialog and GetContentsWrapper, so wrap both overrides in
       a `protected:` section.
     regex:

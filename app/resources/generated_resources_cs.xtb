@@ -65,7 +65,7 @@
 <translation id="1039337018183941703">Neplatný nebo poškozený soubor</translation>
 <translation id="1040761927998636252">Záložka bez názvu pro <ph name="URL"/></translation>
 <translation id="1041175011127912238">Tato stránka nereaguje</translation>
-<translation id="1041181446722933623">Záložka <ph name="LOCAL_BOOKMARK"/> je uložená jen na tomto zařízení. Pokud ji chcete používat i na jiných zařízeních, uložte si ji do složky <ph name="ACCOUNT_FOLDER"/> ve svém účtu Brave.</translation>
+<translation id="1041181446722933623">Záložka <ph name="LOCAL_BOOKMARK"/> je uložená jen na tomto zařízení. Pokud ji chcete používat i na jiných zařízeních, uložte si ji do složky <ph name="ACCOUNT_FOLDER"/> ve svém účtu Crux.</translation>
 <translation id="1041263367839475438">Dostupná zařízení</translation>
 <translation id="1041365648398872803">Nepovolovat webům používat služby ochrany obsahu</translation>
 <translation id="6730269673151812888">Spravovat oprávnění webů pro přístup k poloze v Chromu</translation>
@@ -225,7 +225,7 @@ Hesla můžete kdykoli zobrazit v nástroji <ph name="GOOGLE_PASSWORD_MANAGER"/
 <translation id="2677077244135067027">Program pokročilé ochrany Crux</translation>
 <translation id="1153802775114315167">Začínáme s rozšířeními</translation>
 <translation id="1155816283571436363">Připojování k telefonu</translation>
-<translation id="3265387852639842086">Zavřít boční panel Vyhledávání Brave</translation>
+<translation id="3265387852639842086">Zavřít boční panel Vyhledávání Crux</translation>
 <translation id="1158080958325422608">Změnit na velká písmena</translation>
 <translation id="1313576820583665285">Gemini v Chromu</translation>
 <translation id="1159879754517035595">Spravovat nastavení rozšíření</translation>
@@ -252,7 +252,7 @@ Hesla můžete kdykoli zobrazit v nástroji <ph name="GOOGLE_PASSWORD_MANAGER"/
 <translation id="1173332155861271669">Podrobnosti o poskytovateli služby Passpoint</translation>
 <translation id="1173894706177603556">Přejmenovat</translation>
 <translation id="1174073918202301297">Zkratka byla přidána</translation>
-<translation id="4720923867206970346">Pokud vás Brave neinformuje o opaku, je připojení vždy zabezpečené</translation>
+<translation id="4720923867206970346">Pokud vás Crux neinformuje o opaku, je připojení vždy zabezpečené</translation>
 <translation id="5406524350816866271">Přejít do Chromu</translation>
 <translation id="1175131936083782305">Váš administrátor tuto funkci zakázal.</translation>
 <translation id="1175277108283187866">Navštivte web nebo v adresním řádku něco vyhledejte</translation>
@@ -264,7 +264,7 @@ Hesla můžete kdykoli zobrazit v nástroji <ph name="GOOGLE_PASSWORD_MANAGER"/
 <translation id="1177548198167638471">Už se neptat</translation>
 <translation id="1177863135347784049">Vlastní</translation>
 <translation id="1178093605842850860">Má povoleno číst a měnit tento web</translation>
-<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Pro relevantnější odpovědi se sdílí karty.<ph name="END_BOLD"/> Brave používá obsah a adresu URL karty otevřené při zahájení nového chatu. Toto nastavení můžete kdykoli změnit.</translation>
+<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Pro relevantnější odpovědi se sdílí karty.<ph name="END_BOLD"/> Crux používá obsah a adresu URL karty otevřené při zahájení nového chatu. Toto nastavení můžete kdykoli změnit.</translation>
 <translation id="1178581264944972037">Pozastavit</translation>
 <translation id="117916940443676133">Váš bezpečnostní klíč není chráněn kódem PIN. Chcete-li spravovat přihlašovací údaje, nejdříve nastavte PIN.</translation>
 <translation id="1179400851034021914">Číslo IBAN není platné</translation>
@@ -381,8 +381,8 @@ Hesla můžete kdykoli zobrazit v nástroji <ph name="GOOGLE_PASSWORD_MANAGER"/
 <translation id="1264781984427545059">{NUM_SITES,plural, =1{Byl nalezen 1 web se spoustou oznámení}few{Byly nalezeny {NUM_SITES} weby se spoustou oznámení}many{Bylo nalezeno {NUM_SITES} webu se spoustou oznámení}other{Bylo nalezeno {NUM_SITES} webů se spoustou oznámení}}</translation>
 <translation id="1264956950255940376">Přimhuřte levé oko</translation>
 <translation id="1265094893042958831">Generování návrhů pro tuto stránku…</translation>
-<translation id="1220306721041152328">Vaše aplikace a nastavení se budou synchronizovat do všech zařízení ChromeOS Flex, na kterých jste přihlášeni pomocí svého účtu Brave. Možnosti synchronizace prohlížeče naleznete v <ph name="LINK_BEGIN"/>nastavení Chromu<ph name="LINK_END"/>.</translation>
-<translation id="1267081565119405990">Po pořízení snímku obrazovky nebo prohledání obrazovky zobrazit další akce, například přidat do Kalendáře, vytvořit Dokument Brave a další.</translation>
+<translation id="1220306721041152328">Vaše aplikace a nastavení se budou synchronizovat do všech zařízení ChromeOS Flex, na kterých jste přihlášeni pomocí svého účtu Crux. Možnosti synchronizace prohlížeče naleznete v <ph name="LINK_BEGIN"/>nastavení Chromu<ph name="LINK_END"/>.</translation>
+<translation id="1267081565119405990">Po pořízení snímku obrazovky nebo prohledání obrazovky zobrazit další akce, například přidat do Kalendáře, vytvořit Dokument Crux a další.</translation>
 <translation id="126710816202626562">Jazyk překladu:</translation>
 <translation id="1267649802567297774">Vygenerovaný obrázek <ph name="INDEX"/> na téma <ph name="SUBJECT"/> ve stylu <ph name="STYLE"/> s náladou <ph name="MOOD"/>.</translation>
 <translation id="126768002343224824">16×</translation>
@@ -404,7 +404,7 @@ Hesla můžete kdykoli zobrazit v nástroji <ph name="GOOGLE_PASSWORD_MANAGER"/
 <translation id="1282689009629709205">Galerie dovedností</translation>
 <translation id="1284277788676816155">Nepovolovat ukládání dat</translation>
 <translation id="1285320974508926690">Tento web nikdy nepřekládat</translation>
-<translation id="1285484354230578868">Ukládat údaje v účtu na Disku Brave</translation>
+<translation id="1285484354230578868">Ukládat údaje v účtu na Disku Crux</translation>
 <translation id="1285625592773741684">Využívání dat je aktuálně nastaveno na možnost Mobilní data</translation>
 <translation id="1285815028662278915">Je možné, že váš mobilní datový tarif hotspot nepodporuje. <ph name="BEGIN_LINK_LEARN_MORE"/>Další informace<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="1286901453440314450">Nedůvěryhodné certifikáty</translation>
@@ -515,7 +515,7 @@ Hesla můžete kdykoli zobrazit v nástroji <ph name="GOOGLE_PASSWORD_MANAGER"/
 <translation id="1383597849754832576">Stažení řečových souborů se nezdařilo. Zkuste to znovu později.</translation>
 <translation id="1383861834909034572">Otevřít po dokončení</translation>
 <translation id="1383876407941801731">Vyhledávání</translation>
-<translation id="6782559435608225642">U webů v jiných jazycích nabízet Překladač Brave</translation>
+<translation id="8524475968826094866">U webů v jiných jazycích nabízet Překladač Crux</translation>
 <translation id="1384959399684842514">Stahování pozastaveno</translation>
 <translation id="1386966479075994683">Rozbalit karty</translation>
 <translation id="1388253969141979417">Povolení používat váš mikrofon</translation>
@@ -676,7 +676,7 @@ Hesla můžete kdykoli zobrazit v nástroji <ph name="GOOGLE_PASSWORD_MANAGER"/
 <translation id="151501797353681931">Importováno z prohlížeče Safari</translation>
 <translation id="2105853210427947841">Pokud chcete odesílat pomocí kódu, zapněte v prohlížeči Crux nastavení synchronizace</translation>
 <translation id="1521442365706402292">Správa certifikátů</translation>
-<translation id="1521655867290435174">Tabulky Brave</translation>
+<translation id="1521655867290435174">Tabulky Crux</translation>
 <translation id="1521933835545997395">Připojeno k telefonu Android</translation>
 <translation id="1523279371236772909">Zobrazeno minulý měsíc</translation>
 <translation id="1523978563989812243">Moduly převodu textu na řeč</translation>
@@ -697,7 +697,7 @@ Hesla můžete kdykoli zobrazit v nástroji <ph name="GOOGLE_PASSWORD_MANAGER"/
 <translation id="1535753739390684432">Nechte si nahlas přečíst konkrétní text. V dolní části obrazovky vyberte ikonu Poslech vybraného textu a potom zvýrazněte text.</translation>
 <translation id="1536754031901697553">Odpojování...</translation>
 <translation id="1536883206862903762">Tímto deaktivujete rozšíření a resetujete nastavení na bezpečné výchozí hodnoty. Karty, soubory a cookies zůstanou zachovány. <ph name="LINK_BEGIN"/>Další informace<ph name="LINK_END"/></translation>
-<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Pro relevantnější odpovědi se sdílí karty.<ph name="END_BOLD_1"/> Brave používá obsah a adresu URL karty otevřené při zahájení nového chatu. Toto nastavení můžete kdykoli změnit. <ph name="BEGIN_BOLD_2"/>Data vaší organizace jsou soukromá a zabezpečená.<ph name="END_BOLD_2"/> Nepoužívají se k vylepšování modelů generativní umělé inteligence.</translation>
+<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Pro relevantnější odpovědi se sdílí karty.<ph name="END_BOLD_1"/> Crux používá obsah a adresu URL karty otevřené při zahájení nového chatu. Toto nastavení můžete kdykoli změnit. <ph name="BEGIN_BOLD_2"/>Data vaší organizace jsou soukromá a zabezpečená.<ph name="END_BOLD_2"/> Nepoužívají se k vylepšování modelů generativní umělé inteligence.</translation>
 <translation id="1537254971476575106">Zvětšení obrazovky</translation>
 <translation id="1538808328818992871">Musí mít nejméně tento počet znaků: <ph name="MIN_LENGTH"/></translation>
 <translation id="1539248305642687917">Nepovolovat webům přepisovat vstup z klávesnice</translation>
@@ -955,7 +955,7 @@ Hesla můžete kdykoli zobrazit v nástroji <ph name="GOOGLE_PASSWORD_MANAGER"/
 <translation id="1722460139690167654">Vaše <ph name="BEGIN_LINK"/>zařízení <ph name="DEVICE_TYPE"/> je spravováno<ph name="END_LINK"/> doménou <ph name="ENROLLMENT_DOMAIN"/></translation>
 <translation id="1723824996674794290">Nové okno</translation>
 <translation id="1724801751621173132">Režim vstupu</translation>
-<translation id="1725585416709851618">Zkuste povolit Disk Brave v Nastavení a vybrat možnost Zkusit znovu, případně vyberte Otevřít v základním editoru, pokud chcete použít omezené možnosti zobrazení a úprav.</translation>
+<translation id="1725585416709851618">Zkuste povolit Disk Crux v Nastavení a vybrat možnost Zkusit znovu, případně vyberte Otevřít v základním editoru, pokud chcete použít omezené možnosti zobrazení a úprav.</translation>
 <translation id="1729533290416704613">Také řídí, která stránka se zobrazí, když budete vyhledávat v omniboxu.</translation>
 <translation id="1730989807608739928">Přejít na poslední kartu</translation>
 <translation id="1731520826054843792">Šablona certifikátu Microsoft</translation>
@@ -993,7 +993,7 @@ Hesla můžete kdykoli zobrazit v nástroji <ph name="GOOGLE_PASSWORD_MANAGER"/
 <translation id="1763808908432309942">Otevře se na nové kartě</translation>
 <translation id="1764226536771329714">beta</translation>
 <translation id="1766575458646819543">Byl ukončen režim celé obrazovky</translation>
-<translation id="2780099046045177382">Ukládejte si hesla bezpečně do účtu Brave, abyste je už nemuseli zadávat</translation>
+<translation id="2780099046045177382">Ukládejte si hesla bezpečně do účtu Crux, abyste je už nemuseli zadávat</translation>
 <translation id="1767043563165955993">Používat s aplikacemi pro Android</translation>
 <translation id="1767508543310534319">Hlasová odezva interpunkce</translation>
 <translation id="1768212860412467516">Odeslat zpětnou vazbu k funkci <ph name="EXPERIMENT_NAME"/>.</translation>
@@ -1200,13 +1200,13 @@ Hesla můžete kdykoli zobrazit v nástroji <ph name="GOOGLE_PASSWORD_MANAGER"/
 <translation id="1920390473494685033">Kontakty</translation>
 <translation id="8182029613243635477">Máte nejsilnější zabezpečení Chromu před nebezpečnými weby, soubory ke stažení a rozšířeními</translation>
 <translation id="1921584744613111023"><ph name="DPI"/> dpi</translation>
-<translation id="1921600948984918136">Rozšíření <ph name="NAME"/> je uložené jen na tomhle zařízení. Pokud ho chcete používat i na jiných zařízeních, uložte ho do svého účtu Brave.</translation>
+<translation id="1921600948984918136">Rozšíření <ph name="NAME"/> je uložené jen na tomhle zařízení. Pokud ho chcete používat i na jiných zařízeních, uložte ho do svého účtu Crux.</translation>
 <translation id="8432749153694319948">Weby Googlu, jako je Gmail, Disk a YouTube, používají jazyk z vašeho účtu Crux, pokud jazyk v jednotlivých službách nezměníte</translation>
 <translation id="1923539912171292317">Automatická kliknutí</translation>
 <translation id="192494336144674234">Otevřít v aplikaci</translation>
 <translation id="1925017091976104802">Stisknutím kláves <ph name="MODIFIER_KEY_DESCRIPTION"/> provedete vložení</translation>
 <translation id="1925021887439448749">Zadejte vlastní webovou adresu</translation>
-<translation id="8049922435917813862">Po prosinci 2022 již na zařízeních s Windows nebude možné otevírat staré verze aplikací pro Brave. Můžete si ověřit, zda není k dispozici nová verze.</translation>
+<translation id="8049922435917813862">Po prosinci 2022 již na zařízeních s Windows nebude možné otevírat staré verze aplikací pro Crux. Můžete si ověřit, zda není k dispozici nová verze.</translation>
 <translation id="1925907592956229423">Nepomohlo to?</translation>
 <translation id="1926339101652878330">Tato nastavení jsou řízena podnikovými zásadami. Další informace získáte od administrátora.</translation>
 <translation id="1926887872692564784">Kurzor</translation>
@@ -1349,7 +1349,7 @@ Hesla můžete kdykoli zobrazit v nástroji <ph name="GOOGLE_PASSWORD_MANAGER"/
 <translation id="2031487800375552010">Dovednosti umožňují snadno používat pokyny opakovaně pro opakující se úkoly</translation>
 <translation id="2031914984822377766">Přidejte preferované <ph name="LINK_BEGIN"/>jazyky webu<ph name="LINK_END"/>. První jazyk v seznamu se bude používat pro překlady.</translation>
 <translation id="2034346955588403444">Přidat jinou síť Wi-Fi</translation>
-<translation id="2037445849770872822">V tomto účtu Brave je nastaven dohled. Chcete-li nastavit další rodičovskou kontrolu, vyberte Pokračovat.
+<translation id="2037445849770872822">V tomto účtu Crux je nastaven dohled. Chcete-li nastavit další rodičovskou kontrolu, vyberte Pokračovat.
 
 V opačném případě se odhlaste, aby se v zařízení mohly projevit změny provedené v účtu.
 
@@ -1381,7 +1381,7 @@ Chcete-li spravovat nastavení tohoto účtu, nainstalujte si do zařízení apl
 <translation id="2061366302742593739">Nic k zobrazení</translation>
 <translation id="206308717637808771">Po zavření všech oken vymazat data. S daty se nakládá stejně jako s webem, který si prohlížíte</translation>
 <translation id="2066700471214517561">Mikrofon s podporou tvarování paprsku, aby osoba používající Chromebook zněla jasně.</translation>
-<translation id="2067778293100584091">Pokud chcete spravovat <ph name="BEGIN_LINK1"/>předvolby dat a ochrany soukromí<ph name="END_LINK1"/>, <ph name="BEGIN_LINK2"/>platební metody<ph name="END_LINK2"/> nebo <ph name="BEGIN_LINK3"/>karty<ph name="END_LINK3"/>, jako jsou věrnostní karty, průkazy totožnosti a nabídky, přejděte do Peněženky Brave.</translation>
+<translation id="2067778293100584091">Pokud chcete spravovat <ph name="BEGIN_LINK1"/>předvolby dat a ochrany soukromí<ph name="END_LINK1"/>, <ph name="BEGIN_LINK2"/>platební metody<ph name="END_LINK2"/> nebo <ph name="BEGIN_LINK3"/>karty<ph name="END_LINK3"/>, jako jsou věrnostní karty, průkazy totožnosti a nabídky, přejděte do Peněženky Crux.</translation>
 <translation id="2068581968816126410">Používejte záložky na všech zařízeních</translation>
 <translation id="2069020119963193894">&amp;Velikost</translation>
 <translation id="2071393345806050157">Žádný místní soubor protokolu není k dispozici.</translation>
@@ -1469,7 +1469,7 @@ Chcete-li spravovat nastavení tohoto účtu, nainstalujte si do zařízení apl
 <translation id="2139919072249842737">Tlačítko Nastavit</translation>
 <translation id="2140788884185208305">Životnost baterie</translation>
 <translation id="2142328300403846845">Otevřít odkaz jako:</translation>
-<translation id="7156117418108654782">Pokud chcete zobrazit nedávno otevřené karty Crux, zapněte <ph name="LINK1_BEGIN"/>synchronizaci Chromu<ph name="LINK1_END"/>. <ph name="LINK2_BEGIN"/>Další informace<ph name="LINK2_END"/></translation>
+<translation id="9115204715486011718">Pokud chcete zobrazit nedávno otevřené karty Crux, zapněte <ph name="LINK1_BEGIN"/>synchronizaci Chromu<ph name="LINK1_END"/>. <ph name="LINK2_BEGIN"/>Další informace<ph name="LINK2_END"/></translation>
 <translation id="2142826581348795579">Byl zrušen výběr skupiny karet</translation>
 <translation id="2143089736086572103">Viditelné pro některé kontakty</translation>
 <translation id="2143765403545170146">V režimu celé obrazovky vždy zobrazovat lištu</translation>
@@ -1483,7 +1483,7 @@ Chcete-li spravovat nastavení tohoto účtu, nainstalujte si do zařízení apl
 <translation id="2146263598007866206">Weby mohou automaticky stahovat související soubory, aby vám ušetřily čas</translation>
 <translation id="2147218225094845757">Skrýt boční panel</translation>
 <translation id="2147282432401652483">command</translation>
-<translation id="2147402320887035428">Tento soubor může obsahovat malware.<ph name="LINE_BREAK"/>Bezpečné prohlížení Brave kontroluje, zda tento soubor není nebezpečný – kontrola obvykle trvá několik sekund.</translation>
+<translation id="2147402320887035428">Tento soubor může obsahovat malware.<ph name="LINE_BREAK"/>Bezpečné prohlížení Crux kontroluje, zda tento soubor není nebezpečný – kontrola obvykle trvá několik sekund.</translation>
 <translation id="2147584561902725329">Poslední spuštění pravidelné úlohy:</translation>
 <translation id="2148212683005708350"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="MODIFIER_THREE"/> + <ph name="KEY"/></translation>
 <translation id="2148219725039824548">Při připojování sdílené složky došlo k chybě. Zadaná sdílená složka v síti nebyla nalezena.</translation>
@@ -1758,7 +1758,7 @@ Chcete-li spravovat nastavení tohoto účtu, nainstalujte si do zařízení apl
 <translation id="2359345697448000899">Chcete-li spravovat rozšíření, klikněte v nabídce Nástroje na příkaz Rozšíření.</translation>
 <translation id="2359808026110333948">Pokračovat</translation>
 <translation id="2360047907847684514">Vylepšete si prohlížeč rozšířeními a motivy</translation>
-<translation id="5184079355364489096">Pokud chcete získat shrnutí stránky, související vyhledávání a další užitečné informace o této stránce, vyberte na liště tlačítko bočního panelu Vyhledávání Brave</translation>
+<translation id="5184079355364489096">Pokud chcete získat shrnutí stránky, související vyhledávání a další užitečné informace o této stránce, vyberte na liště tlačítko bočního panelu Vyhledávání Crux</translation>
 <translation id="236117173274098341">Optimalizovat</translation>
 <translation id="2361340419970998028">Odesílání zpětné vazby…</translation>
 <translation id="236141728043665931">Vždy blokovat přístup k mikrofonu</translation>
@@ -1876,7 +1876,7 @@ Chcete-li spravovat nastavení tohoto účtu, nainstalujte si do zařízení apl
 <translation id="2457246892030921239">Aplikace <ph name="APP_NAME"/> chce zkopírovat souboru ze svazku <ph name="VOLUME_NAME"/>.</translation>
 <translation id="2457842160081795172">Aktuální kanál: <ph name="CHANNEL_NAME"/></translation>
 <translation id="2458379781610688953">Aktualizovat účet, <ph name="EMAIL"/></translation>
-<translation id="5926798067502023280">Pro relevantnější odpovědi se sdílí karty. Brave používá obsah a adresu URL karty otevřené při zahájení nového chatu. Toto nastavení můžete kdykoli změnit. Data vaší organizace jsou soukromá a zabezpečená. Nepoužívají se k vylepšování modelů generativní umělé inteligence.</translation>
+<translation id="5926798067502023280">Pro relevantnější odpovědi se sdílí karty. Crux používá obsah a adresu URL karty otevřené při zahájení nového chatu. Toto nastavení můžete kdykoli změnit. Data vaší organizace jsou soukromá a zabezpečená. Nepoužívají se k vylepšování modelů generativní umělé inteligence.</translation>
 <translation id="2459703812219683497">Byl zjištěn aktivační kód</translation>
 <translation id="2459706890611560967">Obnovit odesílání karty do zařízení <ph name="DEVICE_NAME"/></translation>
 <translation id="245979889539926662">Sdílet snímek obrazovky</translation>
@@ -1959,7 +1959,7 @@ Chcete-li spravovat nastavení tohoto účtu, nainstalujte si do zařízení apl
 <translation id="2507253002925770350">Lístek byl odstraněn</translation>
 <translation id="2507339521369019923">Uložte do svého účtu</translation>
 <translation id="2507491234071975894">Reproduktor</translation>
-<translation id="2508747373511408451">Aplikace <ph name="APPLICATION_NAME"/> vyžaduje, aby byl k dispozici Disk Brave.</translation>
+<translation id="2508747373511408451">Aplikace <ph name="APPLICATION_NAME"/> vyžaduje, aby byl k dispozici Disk Crux.</translation>
 <translation id="2509495747794740764">Hodnota měřítka musí být v intervalu 10 až 200.</translation>
 <translation id="2509566264613697683">8×</translation>
 <translation id="2509918030571808322"><ph name="TASK_TITLE"/>: <ph name="STEP_PROGRESS"/></translation>
@@ -2182,7 +2182,7 @@ Chcete-li spravovat nastavení tohoto účtu, nainstalujte si do zařízení apl
 <translation id="2682498795777673382">Novinka od rodiče</translation>
 <translation id="2683638487103917598">Složka je seřazena</translation>
 <translation id="2685193395980129388">Povoleno: <ph name="PERMISSION_DETAILS"/></translation>
-<translation id="4772325112693163883">Toto heslo si nebudete muset pamatovat. Uloží se do Správce hesel Brave pro účet <ph name="ACCOUNT"/>.</translation>
+<translation id="4772325112693163883">Toto heslo si nebudete muset pamatovat. Uloží se do Správce hesel Crux pro účet <ph name="ACCOUNT"/>.</translation>
 <translation id="2690024944919328218">Zobrazit jazykové možnosti</translation>
 <translation id="2691385045260836588">Model</translation>
 <translation id="2692503699962701720">Změnit výšku hlasu při vyslovování typů prvků a formátovaného textu</translation>
@@ -2335,7 +2335,7 @@ Chcete-li spravovat nastavení tohoto účtu, nainstalujte si do zařízení apl
 <translation id="2789486458103222910">OK</translation>
 <translation id="2790112944253231361">Změnil(a) tuto kartu</translation>
 <translation id="2791529110887957050">Odstranit Linux</translation>
-<translation id="3807389006914195744">Pokud chcete v telefonu zobrazit nedávné karty Chromu, zapněte Synchronizaci Chromu</translation>
+<translation id="6247637977456292120">Pokud chcete v telefonu zobrazit nedávné karty Chromu, zapněte Synchronizaci Chromu</translation>
 <translation id="2792697226874849938">Obrázek omezení</translation>
 <translation id="2794522004398861033">Pokud chcete nastavit eSIM, připojte se k síti Wi-Fi nebo Ethernet</translation>
 <translation id="2794977172822818797">Přidat aktuální weby</translation>
@@ -2368,7 +2368,7 @@ Chcete-li spravovat nastavení tohoto účtu, nainstalujte si do zařízení apl
 <translation id="2811205483104563968">Účty</translation>
 <translation id="2813094189969465044">Rodičovská kontrola</translation>
 <translation id="2814489978934728345">Přerušit načítání této stránky</translation>
-<translation id="2576226373705473566">Chcete-li ukládat hesla na účet Brave, zapněte synchronizaci.</translation>
+<translation id="2576226373705473566">Chcete-li ukládat hesla na účet Crux, zapněte synchronizaci.</translation>
 <translation id="281678554528702272">Poznámka: Tato nastavení přístupu k webu mohou být přepsána podnikovými zásadami nebo výkonnými rozhraními API.</translation>
 <translation id="2817435998497102771">Nastavte si tapetu a styl</translation>
 <translation id="2817861546829549432">Pokud povolíte požadavek Do Not Track, bude připojován k datům provozu prohlížení. Efekt tohoto požadavku však závisí na tom, zda na něj webové stránky reagují a jak jej interpretují. Některé webové stránky na tento požadavek mohou reagovat například tím, že při zobrazování reklam nebudou používat informace o tom, které jiné weby jste navštívili. Mnoho webových stránek bude i nadále shromažďovat a používat údaje o prohlížení – například ke zlepšení bezpečnosti, poskytování obsahu, služeb, reklamy a doporučení na webech a ke generování statistických přehledů.</translation>
@@ -2472,7 +2472,7 @@ Chcete-li spravovat nastavení tohoto účtu, nainstalujte si do zařízení apl
 <translation id="2894757982205307093">Nová karta ve skupině</translation>
 <translation id="289695669188700754">ID klíče: <ph name="KEY_ID"/></translation>
 <translation id="2897878306272793870">Určitě chcete otevřít <ph name="TAB_COUNT"/> karty (karet)?</translation>
-<translation id="2900247416110050639">Dokumenty, Tabulky a Prezentace Brave vyžadují, aby soubory byly uloženy na Disku Brave. Místní soubory se přesunou a soubory z jiných umístění se zkopírují. Své soubory najdete ve složce Disk Brave v aplikaci Soubory.</translation>
+<translation id="2900247416110050639">Dokumenty, Tabulky a Prezentace Crux vyžadují, aby soubory byly uloženy na Disku Crux. Místní soubory se přesunou a soubory z jiných umístění se zkopírují. Své soubory najdete ve složce Disk Crux v aplikaci Soubory.</translation>
 <translation id="290105521672621980">Soubor používá prvky, které nejsou podporovány</translation>
 <translation id="2901348420151309559">Nedávné fotky a aplikace</translation>
 <translation id="2901431118738474110">Tenhle přístupový klíč už nefunguje. Byl z webu <ph name="RPID"/> smazán a brzy bude smazán i odtud. &lt;a href='https://support.google.com/chrome/?p=passkeys'&gt;Informace o přístupových klíčích&lt;/a&gt;</translation>
@@ -2547,7 +2547,7 @@ Zpráva serveru: <ph name="SERVER_MSG"/></translation>
 <translation id="2957987442574819977">Neočekávané výsledky od Gemini</translation>
 <translation id="2958721676848865875">Upozornění na zabalení rozšíření</translation>
 <translation id="2959127025785722291">Došlo k chybě. Kontrolu nelze dokončit. Zkuste to znovu.</translation>
-<translation id="2959474507964749987">Tento zašifrovaný soubor může být vir nebo malware.<ph name="LINE_BREAK"/>Pokud chcete zjistit, zda není bezpečný, můžete tento soubor a heslo odeslat do Bezpečného prohlížení Brave. Kontroly obvykle trvají několik sekund.<ph name="LINE_BREAK"/>Ke kontrole je potřeba heslo souboru.</translation>
+<translation id="2959474507964749987">Tento zašifrovaný soubor může být vir nebo malware.<ph name="LINE_BREAK"/>Pokud chcete zjistit, zda není bezpečný, můžete tento soubor a heslo odeslat do Bezpečného prohlížení Crux. Kontroly obvykle trvají několik sekund.<ph name="LINE_BREAK"/>Ke kontrole je potřeba heslo souboru.</translation>
 <translation id="2960942820860729477">Obnovovací frekvence</translation>
 <translation id="2960950037335552881">Naskenujte telefonem tenhle kód a mějte své záložky, hesla a další položky vždy po ruce</translation>
 <translation id="2961040541145689181">Nový chat</translation>
@@ -2577,7 +2577,7 @@ Zpráva serveru: <ph name="SERVER_MSG"/></translation>
 <translation id="2979893796619951531">Vyloučit web</translation>
 <translation id="2981113813906970160">Zobrazit velký kurzor myši</translation>
 <translation id="2981728693230031897">Shrnout tuto stránku pomocí Gemini</translation>
-<translation id="2796865350547626179">Zeptat se režimu AI ve Vyhledávání Brave</translation>
+<translation id="3534754793500896704">Zeptat se režimu AI ve Vyhledávání Crux</translation>
 <translation id="2983373101216420412">Stav baterie pouzdra: <ph name="PERCENTAGE"/> %.</translation>
 <translation id="2983818520079887040">Nastavení...</translation>
 <translation id="2984727013951557074">Soubor se stále synchronizuje na Disk.</translation>
@@ -2668,7 +2668,7 @@ Zpráva serveru: <ph name="SERVER_MSG"/></translation>
 <translation id="3032204772252313646">Automatické titulky</translation>
 <translation id="3032272345862007156">Nedávný motiv vygenerovaný umělou inteligencí <ph name="INDEX"/></translation>
 <translation id="3033167916029856961">Režim Nerušit je aktivován</translation>
-<translation id="2503604114553969437">Vyhledávání Brave v Chromu</translation>
+<translation id="2503604114553969437">Vyhledávání Crux v Chromu</translation>
 <translation id="3036546437875325427">Povolit Flash</translation>
 <translation id="3036602651971781493">Weby mohou používat službu ochrany obsahu k přehrávání obsahu chráněného autorskými právy nebo ke kontrole, jaký prohlížeč používáte</translation>
 <translation id="3036907164806060573">Sen</translation>
@@ -2676,7 +2676,7 @@ Zpráva serveru: <ph name="SERVER_MSG"/></translation>
 <translation id="3038612606416062604">Přidat tiskárnu ručně</translation>
 <translation id="3038628620670416486">Najděte tlačítka na myši</translation>
 <translation id="303955801043931176">Karta zavřena</translation>
-<translation id="3040435070100611531">Vaše karty v Peněžence Brave</translation>
+<translation id="3040435070100611531">Vaše karty v Peněžence Crux</translation>
 <translation id="304169924727249890">Přidat se ke skupině karet s uživatelem <ph name="OWNER_FIRST_NAME"/></translation>
 <translation id="3042097545107738107">Změnit strategii optimalizovaného nabíjení</translation>
 <translation id="3043016484125065343">Pokud chcete zobrazit své záložky, přihlaste se</translation>
@@ -2742,7 +2742,7 @@ Zpráva serveru: <ph name="SERVER_MSG"/></translation>
 <translation id="3094080575472025333">Blokování aplikací</translation>
 <translation id="3094521107841754472">Cena se změnila z <ph name="PREVIOUS_PRICE"/> na <ph name="CURRENT_PRICE"/>.</translation>
 <translation id="3095871294753148861">Záložky, hesla a další data prohlížeče se synchronizují s primárním účtem.</translation>
-<translation id="5953727807257924988">Vaše aplikace a nastavení se budou synchronizovat do všech zařízení ChromeOS Flex, na kterých jste přihlášeni pomocí svého účtu Brave. Pokud chcete spravovat, která data prohlížeče se ukládají do vašeho účtu Brave, přejděte do <ph name="LINK_BEGIN"/>nastavení Chromu<ph name="LINK_END"/>.</translation>
+<translation id="5953727807257924988">Vaše aplikace a nastavení se budou synchronizovat do všech zařízení ChromeOS Flex, na kterých jste přihlášeni pomocí svého účtu Crux. Pokud chcete spravovat, která data prohlížeče se ukládají do vašeho účtu Crux, přejděte do <ph name="LINK_BEGIN"/>nastavení Chromu<ph name="LINK_END"/>.</translation>
 <translation id="3099754485438181407">Vyzkoušejte nový styl v nastavení. Kdykoli se můžete vrátit ke klasickému vzhledu.</translation>
 <translation id="3101126716313987672">Ztlumení světla</translation>
 <translation id="3101709781009526431">Datum a čas</translation>
@@ -2832,14 +2832,14 @@ Zpráva serveru: <ph name="SERVER_MSG"/></translation>
 <translation id="3165390001037658081">Někteří operátoři mohou tuto funkci blokovat.</translation>
 <translation id="316542773973815724">Navigace</translation>
 <translation id="3165734944977250074">Soubor nelze přesunout, protože již neexistuje</translation>
-<translation id="7022835003517353063">Používejte Vyhledávání Brave přímo z adresního řádku prohlížeče, a když otevřete novou kartu.</translation>
+<translation id="2348849367147649268">Používejte Vyhledávání Crux přímo z adresního řádku prohlížeče, a když otevřete novou kartu.</translation>
 <translation id="3166443275568926403">Výkon a stav baterie</translation>
 <translation id="3167446923957429259">Pohněte ústy doleva</translation>
 <translation id="3167562202484086668">Smazat všechna data ze <ph name="BRAND"/></translation>
 <translation id="3175067642577044620">Hlavní text</translation>
 <translation id="3175862692832442091">Les</translation>
 <translation id="3176347586396987181">Klávesou „z“ stisknete a podržíte tlačítko myši</translation>
-<translation id="2317361289446458781">Přidejte si do Edge Vyhledávání Brave</translation>
+<translation id="5574719510353856321">Přidejte si do Edge Vyhledávání Crux</translation>
 <translation id="3177338796769255211">Přihlaste se a používejte záložky a další obsah na všech svých zařízeních</translation>
 <translation id="3177430966804511955">Spravovat izolované webové aplikace (beta)</translation>
 <translation id="31774765611822736">Nová karta vlevo</translation>
@@ -2957,7 +2957,7 @@ Zpráva serveru: <ph name="SERVER_MSG"/></translation>
 <translation id="3261798996834477302">Zapnout zvuk dolního webu</translation>
 <translation id="3261832505033014216">Přístupový klíč pro účet <ph name="USER_EMAIL"/></translation>
 <translation id="3262261769033093854">Nepovolovat webům zachytávat a používat vstup myši</translation>
-<translation id="2255934964289231599">Protože tento účet spravuje doména <ph name="DOMAIN"/>, nebudete odhlášeni ze svého účtu Brave. Vaše záložky, historie, hesla a další nastavení se již nebudou synchronizovat. Dříve synchronizovaná data však zůstanou uložena v účtu Brave a lze je spravovat na <ph name="BEGIN_LINK"/>Hlavním panelu Brave<ph name="END_LINK"/>.</translation>
+<translation id="2255934964289231599">Protože tento účet spravuje doména <ph name="DOMAIN"/>, nebudete odhlášeni ze svého účtu Crux. Vaše záložky, historie, hesla a další nastavení se již nebudou synchronizovat. Dříve synchronizovaná data však zůstanou uložena v účtu Crux a lze je spravovat na <ph name="BEGIN_LINK"/>Hlavním panelu Crux<ph name="END_LINK"/>.</translation>
 <translation id="3262986719682892278">Příliš velké</translation>
 <translation id="3264544094376351444">Bezpatkové písmo</translation>
 <translation id="3264582393905923483">Kontext</translation>
@@ -3067,7 +3067,7 @@ Zpráva serveru: <ph name="SERVER_MSG"/></translation>
 <translation id="3348973040180736882">Dekomprimování</translation>
 <translation id="3349933790966648062">Obsazená paměť</translation>
 <translation id="3351472127384196879">Přidejte nebo vyhledejte tlačítka na peru</translation>
-<translation id="2198340416484774609">Po prosinci 2022 již na zařízeních Mac nebude možné otevírat staré verze aplikací pro Brave. Můžete si ověřit, zda není k dispozici nová verze.</translation>
+<translation id="2198340416484774609">Po prosinci 2022 již na zařízeních Mac nebude možné otevírat staré verze aplikací pro Crux. Můžete si ověřit, zda není k dispozici nová verze.</translation>
 <translation id="3354972872297836698">Spárování se zařízením <ph name="DEVICE_NAME"/> se nezdařilo. Pokud to chcete zkusit znovu, vyberte zařízení</translation>
 <translation id="335581015389089642">Řeč</translation>
 <translation id="3355936511340229503">Chyba připojení</translation>
@@ -3170,7 +3170,7 @@ Zpráva serveru: <ph name="SERVER_MSG"/></translation>
 <translation id="3431715928297727378">Uvolněno <ph name="WINDOW_TITLE"/> – <ph name="MEMORY_VALUE"/></translation>
 <translation id="3432762828853624962">Shared Workers</translation>
 <translation id="3433507769937235446">Při opuštění zamknout</translation>
-<translation id="3044702330949941099">Správce hesel Brave potřebuje širší přístupová oprávnění</translation>
+<translation id="3044702330949941099">Správce hesel Crux potřebuje širší přístupová oprávnění</translation>
 <translation id="3434107140712555581"><ph name="BATTERY_PERCENTAGE"/> %</translation>
 <translation id="3434475275396485144">Toto nastavení je spravováno administrátorem telefonu</translation>
 <translation id="3434512374684753970">Zvuk a video</translation>
@@ -3558,7 +3558,7 @@ Zpráva serveru: <ph name="SERVER_MSG"/></translation>
 <translation id="3708295717182051206">Skryté titulky</translation>
 <translation id="3708684582558000260">Nepovolovat zavřeným webům dokončit odeslání a příjem dat</translation>
 <translation id="3709244229496787112">Prohlížeč byl zavřen před dokončením stahování.</translation>
-<translation id="3710438437470197252">Zobrazit víc na Disku Brave</translation>
+<translation id="3710438437470197252">Zobrazit víc na Disku Crux</translation>
 <translation id="3710501561113687889">Aby bylo možné pokračovat, bude <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/> s tímto webem sdílet tyto vaše údaje: <ph name="FIELDS_STRING"/>.</translation>
 <translation id="3711931198657368127">Vl&amp;ožit a přejít na adresu <ph name="URL"/></translation>
 <translation id="3711945201266135623">Na tiskovém serveru byl nalezen tento počet tiskáren: <ph name="NUM_PRINTERS"/></translation>
@@ -3591,7 +3591,7 @@ Zpráva serveru: <ph name="SERVER_MSG"/></translation>
 <translation id="3727473233247516571">Mezipaměť pro přechod zpět nebo vpřed na dílčím rámci: <ph name="BACK_FORWARD_CACHE_PAGE_URL"/></translation>
 <translation id="3727558469988088200">Používat přístupové klíče</translation>
 <translation id="3727843212509629024">Nesprávný PIN. Zkuste to znovu.</translation>
-<translation id="8077319455765501118">Pokud Správce hesel Brave chcete používat s Klíčenkou systému macOS, restartujte Brave a povolte přístup ke Klíčence. Karty se po opětovném spuštění znovu otevřou.</translation>
+<translation id="8077319455765501118">Pokud Správce hesel Crux chcete používat s Klíčenkou systému macOS, restartujte Crux a povolte přístup ke Klíčence. Karty se po opětovném spuštění znovu otevřou.</translation>
 <translation id="3728188878314831180">Zrcadlit oznámení z telefonu</translation>
 <translation id="3728572446941976198">Váš obsah nebudou používat kontroloři k vylepšování umělé inteligence. Vaše organizace může tato nastavení kdykoli změnit</translation>
 <translation id="3728681439294129328">Konfigurovat síťovou adresu</translation>
@@ -3711,7 +3711,7 @@ Zpráva serveru: <ph name="SERVER_MSG"/></translation>
 <translation id="380329542618494757">Název</translation>
 <translation id="3803345858388753269">Kvalita videa</translation>
 <translation id="3803367742635802571">Navštívené weby mohou přestat fungovat podle očekávání</translation>
-<translation id="380408572480438692">Pokud aktivujete shromažďování údajů o výkonu, pomůžete společnosti Brave systém postupně zlepšovat. Žádné údaje nebudou odesílány, dokud neodešlete zprávu se zpětnou vazbou (Alt+Shift+I) a údaje o výkonu v něm neuvedete. Shromažďování dat můžete na této stránce kdykoli deaktivovat.</translation>
+<translation id="380408572480438692">Pokud aktivujete shromažďování údajů o výkonu, pomůžete společnosti Crux systém postupně zlepšovat. Žádné údaje nebudou odesílány, dokud neodešlete zprávu se zpětnou vazbou (Alt+Shift+I) a údaje o výkonu v něm neuvedete. Shromažďování dat můžete na této stránce kdykoli deaktivovat.</translation>
 <translation id="3805079316250491151">Nový název tlačítka</translation>
 <translation id="3807249107536149332">Rozšíření <ph name="EXTENSION_NAME"/> (ID: <ph name="EXTENSION_ID"/>) na přihlašovací obrazovce není povoleno.</translation>
 <translation id="3807747707162121253">Zrušit</translation>
@@ -3750,7 +3750,7 @@ Zpráva serveru: <ph name="SERVER_MSG"/></translation>
 <translation id="3825635794653163640">Zobrazovat puntík na ikoně aplikace jako upozornění</translation>
 <translation id="3826071569074535339">Povolení používat senzory pohybu</translation>
 <translation id="3826086052025847742">Protokoly ChromeOS Flex</translation>
-<translation id="3826440694796503677">Váš administrátor přidávání dalších účtů Brave zakázal</translation>
+<translation id="3826440694796503677">Váš administrátor přidávání dalších účtů Crux zakázal</translation>
 <translation id="3827548509471720579">Jas displeje</translation>
 <translation id="3827774300009121996">&amp;Celá obrazovka</translation>
 <translation id="3828029223314399057">Hledat v záložkách</translation>
@@ -3824,11 +3824,11 @@ Zpráva serveru: <ph name="SERVER_MSG"/></translation>
 <translation id="3877209288227498506">Zvolte, pokud na náhledu karty při najetí myší chcete zobrazit využití paměti a obrázky</translation>
 <translation id="3879748587602334249">Správce stahování</translation>
 <translation id="3880513902716032002">Některé stránky, které navštěvujete, se načítají předběžně</translation>
-<translation id="6655425225434903659">Prohledat tuto stránku Bravem</translation>
+<translation id="6655425225434903659">Prohledat tuto stránku Cruxm</translation>
 <translation id="3884152383786131369">U webového obsahu, který je k dispozici v několika jazycích, se použije první jazyk v seznamu. Tyto předvolby jsou synchronizovány s nastavením prohlížeče. <ph name="BEGIN_LINK_LEARN_MORE"/>Další informace<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="3885112598747515383">Aktualizace spravuje administrátor</translation>
 <translation id="3888501106166145415">Přidružené sítě Wi-Fi</translation>
-<translation id="3518294595762833244">Chcete-li použít Synchronizaci Wi-Fi, zapněte Synchronizaci Chromu</translation>
+<translation id="9187973175391273789">Chcete-li použít Synchronizaci Wi-Fi, zapněte Synchronizaci Chromu</translation>
 <translation id="389313931326656921">Přiřazení přepínače pro akci Další</translation>
 <translation id="3893268973182382220">Tento panel momentálně nejde načíst</translation>
 <translation id="3893536212201235195">Čtení a změna nastavení přístupnosti</translation>
@@ -3863,8 +3863,8 @@ Zpráva serveru: <ph name="SERVER_MSG"/></translation>
 <translation id="3917644013202553949">K synchronizaci souborů není k dispozici dostatek místa. Zkuste nějaké uvolnit.</translation>
 <translation id="3919145445993746351">Chcete-li svá rozšíření mít na všech svých počítačích, zapněte synchronizaci</translation>
 <translation id="3919229493046408863">Vypnout oznámení o zařízeních v okolí</translation>
-<translation id="3937043680469836680">Po prosinci 2022 již na zařízeních Mac nebude možné otevírat staré verze aplikací pro Brave. Požádejte administrátora o aktualizaci na novou verzi, nebo tuto aplikaci odstraňte.</translation>
-<translation id="3919376399641777316">Používá úložiště Disku Brave</translation>
+<translation id="3937043680469836680">Po prosinci 2022 již na zařízeních Mac nebude možné otevírat staré verze aplikací pro Crux. Požádejte administrátora o aktualizaci na novou verzi, nebo tuto aplikaci odstraňte.</translation>
+<translation id="3919376399641777316">Používá úložiště Disku Crux</translation>
 <translation id="3919798653937160644">Stránky, které otevřete v tomto okně, nebudou uvedeny v historii prohlížeče a nezanechají v počítači po zavření všech oken hosta žádné stopy, např. soubory cookie. Všechny stažené soubory však budou zachovány.</translation>
 <translation id="3920909973552939961">Zákaz instalovat obslužné nástroje pro platby</translation>
 <translation id="3920938867981797493">Zásady aktualizačního nástroje</translation>
@@ -4035,7 +4035,7 @@ Zpráva serveru: <ph name="SERVER_MSG"/></translation>
 <translation id="4048295959689903187">Vyberte zvukový výstup</translation>
 <translation id="4048384495227695211">Zobrazit <ph name="FILE_NAME"/> ve složce</translation>
 <translation id="404894744863342743">Až stažený soubor nebudete potřebovat, smažte ho, aby ostatní uživatelé tohoto zařízení neviděli vaše hesla.</translation>
-<translation id="6514195189436761077">{COUNT,plural, =1{# kontakt není dostupný. Chcete-li u něj používat sdílení nablízko, přidejte si do kontaktů e‑mailovou adresu přidruženou k jeho účtu Brave.}few{# kontakty nejsou dostupné. Pokud s nimi chcete používat sdílení nablízko, přidejte si do kontaktů e‑mailovou adresu přidruženou k jejich účtům Brave.}many{# kontaktu není dostupných. Pokud s nimi chcete používat sdílení nablízko, přidejte si do kontaktů e‑mailovou adresu přidruženou k jejich účtům Brave.}other{# kontaktů není dostupných. Pokud s nimi chcete používat sdílení nablízko, přidejte si do kontaktů e‑mailovou adresu přidruženou k jejich účtům Brave.}}</translation>
+<translation id="6514195189436761077">{COUNT,plural, =1{# kontakt není dostupný. Chcete-li u něj používat sdílení nablízko, přidejte si do kontaktů e‑mailovou adresu přidruženou k jeho účtu Crux.}few{# kontakty nejsou dostupné. Pokud s nimi chcete používat sdílení nablízko, přidejte si do kontaktů e‑mailovou adresu přidruženou k jejich účtům Crux.}many{# kontaktu není dostupných. Pokud s nimi chcete používat sdílení nablízko, přidejte si do kontaktů e‑mailovou adresu přidruženou k jejich účtům Crux.}other{# kontaktů není dostupných. Pokud s nimi chcete používat sdílení nablízko, přidejte si do kontaktů e‑mailovou adresu přidruženou k jejich účtům Crux.}}</translation>
 <translation id="4050225813016893843">Metoda ověření</translation>
 <translation id="4050379682069019014">Gesto <ph name="MAIN_GESTURE"/> může kolidovat s gestem <ph name="CONFLICTING_GESTURE"/>. Pokud je to možné, zkuste vybrat jiné.</translation>
 <translation id="4050534976465737778">Obě zařízení musí být odemknutá, blízko u sebe a musí v nich být zapnutý Bluetooth. Jestliže obsah sdílíte s Chromebookem, který nemáte v kontaktech, musí na něm být zapnutá viditelnost nablízko. (Otevřete stavovou oblast a poté vyberte možnost Viditelnost nablízko.) <ph name="LINK_BEGIN"/>Další informace<ph name="LINK_END"/></translation>
@@ -4418,7 +4418,7 @@ Zpráva serveru: <ph name="SERVER_MSG"/></translation>
 <translation id="4363262124589131906">Nové soubory ve složce Můj disk se přestanou automaticky synchronizovat do tohoto Chromebooku</translation>
 <translation id="4364129298304269786">Weby mohou k přehrávání obsahu chráněného autorskými právy používat službu ochrany obsahu</translation>
 <translation id="4364327530094270451">Meloun</translation>
-<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 položka je uložena jen na tomto zařízení. Pokud ho chcete používat i na jiných zařízeních, uložte ho do svého účtu Brave.}few{{ITEM_COUNT} položky jsou uložené jen na tomto zařízení. Pokud je chcete používat i na jiných zařízeních, uložte je do svého účtu Brave.}many{{ITEM_COUNT} položky je uloženo jen na tomto zařízení. Pokud je chcete používat i na jiných zařízeních, uložte je do svého účtu Brave.}other{{ITEM_COUNT} položek je uloženo jen na tomto zařízení. Pokud je chcete používat i na jiných zařízeních, uložte je do svého účtu Brave.}}</translation>
+<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 položka je uložena jen na tomto zařízení. Pokud ho chcete používat i na jiných zařízeních, uložte ho do svého účtu Crux.}few{{ITEM_COUNT} položky jsou uložené jen na tomto zařízení. Pokud je chcete používat i na jiných zařízeních, uložte je do svého účtu Crux.}many{{ITEM_COUNT} položky je uloženo jen na tomto zařízení. Pokud je chcete používat i na jiných zařízeních, uložte je do svého účtu Crux.}other{{ITEM_COUNT} položek je uloženo jen na tomto zařízení. Pokud je chcete používat i na jiných zařízeních, uložte je do svého účtu Crux.}}</translation>
 <translation id="4364567974334641491"><ph name="APP_NAME"/> sdílí okno.</translation>
 <translation id="4364830672918311045">Zobrazování oznámení</translation>
 <translation id="4367971618859387374">Zobrazované jméno</translation>
@@ -4498,7 +4498,7 @@ Zpráva serveru: <ph name="SERVER_MSG"/></translation>
 <translation id="44137799675104237">Přečíst text přirozeným hlasem</translation>
 <translation id="4414051792721275732">Když provedete gesto pro kliknutí, rychlost myši se sníží, abyste ji měli víc pod kontrolou. Kliknutí dokončíte dalším provedením gesta.</translation>
 <translation id="441418754432585599"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="KEY"/></translation>
-<translation id="5749788945734786627">Spravovat účet Brave</translation>
+<translation id="5749788945734786627">Spravovat účet Crux</translation>
 <translation id="4415815425191869676">Vždy tyto weby ponechat aktivní</translation>
 <translation id="4416582610654027550">Zadejte platnou adresu URL</translation>
 <translation id="4417555042033340400">{NUM_TABS,plural, =1{Pozastavit tuto kartu}few{Pozastavit tyto karty}many{Pozastavit tyto karty}other{Pozastavit tyto karty}}</translation>
@@ -4648,7 +4648,7 @@ Zpráva serveru: <ph name="SERVER_MSG"/></translation>
 <translation id="4553526521109675518">Pokud chcete změnit jazyk Chromebooku, musíte ho restartovat. <ph name="BEGIN_LINK_LEARN_MORE"/>Další informace<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="4553807334824079753">K dispozici je nová verze této aplikace</translation>
 <translation id="4555769855065597957">Stín</translation>
-<translation id="4808253054156608144">Chcete-li hesla ukládat do účtu Brave, přihlaste se a zapněte synchronizaci.</translation>
+<translation id="4808253054156608144">Chcete-li hesla ukládat do účtu Crux, přihlaste se a zapněte synchronizaci.</translation>
 <translation id="4556072422434361369"><ph name="SENDER_NAME"/> s vámi sdílí heslo pro web <ph name="WEBSITE_NAME"/>. Můžete ho použít v přihlašovacím formuláři.</translation>
 <translation id="4558542033859106586">Otevírání v aplikaci <ph name="TARGET_APP"/></translation>
 <translation id="4558946868955275132">Jsou zobrazeny pouze aplikace, které podporují výběr jazyka</translation>
@@ -4722,7 +4722,7 @@ Zpráva serveru: <ph name="SERVER_MSG"/></translation>
 <translation id="4608500690299898628">&amp;Najít...</translation>
 <translation id="4609164937357979319">Výběr účtu</translation>
 <translation id="4610022258080608778">Zkratka pro úpravu výběru</translation>
-<translation id="5734301252738777383">Prohledat tuto stránku Bravem</translation>
+<translation id="5734301252738777383">Prohledat tuto stránku Cruxm</translation>
 <translation id="4610493438923139095">Nedůvěryhodný</translation>
 <translation id="4610637590575890427">Chtěli jste přejít na <ph name="SITE"/>?</translation>
 <translation id="4611619000650855880">Když je vybráno levé tlačítko myši, klávesou „/“ dvakrát kliknete</translation>
@@ -4808,7 +4808,7 @@ Zpráva serveru: <ph name="SERVER_MSG"/></translation>
 <translation id="4676595058027112862">Telefonní centrum, další informace</translation>
 <translation id="4676616966096505747">Některá data ještě nejsou uložena ve vašem účtu</translation>
 <translation id="4677772697204437347">Paměť GPU</translation>
-<translation id="467809019005607715">Prezentace Brave</translation>
+<translation id="467809019005607715">Prezentace Crux</translation>
 <translation id="4678848110205818817">Kreditní/debetní karta</translation>
 <translation id="4679018849559620189">Pomůže vám získat přístup k uloženým přístupovým klíčům na kterémkoli zařízení</translation>
 <translation id="467907880657121641">iPhone</translation>
@@ -4989,7 +4989,7 @@ Oddálení provedete stisknutím kláves Ctrl + Alt + Snížit jas.</translation
 <translation id="4814114628197290459">Smazat IBAN</translation>
 <translation id="4814378367953456825">Zadejte název tohoto otisku prstu</translation>
 <translation id="4816336393325437908">{COUNT,plural, =1{Byla smazána 1 záložka}few{Byly smazány {COUNT} záložky}many{Bylo smazáno {COUNT} záložky}other{Bylo smazáno {COUNT} záložek}}</translation>
-<translation id="481689174647911539">Tento soubor může být vir nebo malware.<ph name="LINE_BREAK"/>Můžete ho odeslat do Bezpečného prohlížení Brave ke kontrole, zda je bezpečný. Kontroly obvykle trvají několik sekund.</translation>
+<translation id="481689174647911539">Tento soubor může být vir nebo malware.<ph name="LINE_BREAK"/>Můžete ho odeslat do Bezpečného prohlížení Crux ke kontrole, zda je bezpečný. Kontroly obvykle trvají několik sekund.</translation>
 <translation id="4818449958253566215">Přidání do nabídky Start</translation>
 <translation id="481852950686014162">Pokračujte v Gemini a režimu AI tam, kde jste skončili</translation>
 <translation id="4819323978093861656">{0,plural, =0{Probíhá zavírání.}=1{K zavření dojde za 1 sekundu}few{K zavření dojde za # sekundy}many{K zavření dojde za # sekundy}other{K zavření dojde za # sekund}}</translation>
@@ -5001,7 +5001,7 @@ Oddálení provedete stisknutím kláves Ctrl + Alt + Snížit jas.</translation
 <translation id="4823484602432206655">Čtení a změna nastavení zařízení a uživatele</translation>
 <translation id="4824037980212326045">Zálohování a obnovení Linuxu</translation>
 <translation id="4824263260587281352">Změnit kombinaci kláves <ph name="KEY_COMBINATION"/></translation>
-<translation id="8721059978774585764">Účet Brave: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
+<translation id="8721059978774585764">Účet Crux: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
 <translation id="4824958205181053313">Zrušit synchronizaci?</translation>
 <translation id="5987361654425302510">Zobrazit na nové kartě další informace o Crux Root Store.</translation>
 <translation id="4825532258163983651">Přístupový klíč nelze smazat</translation>
@@ -5009,7 +5009,7 @@ Oddálení provedete stisknutím kláves Ctrl + Alt + Snížit jas.</translation
 <translation id="4669521519473361101">Úložiště Crux Root Store obsahuje certifikáty od certifikačních autorit, kterým důvěřuje Chrome Root Program, a je neustále průběžně kontrolováno.</translation>
 <translation id="4827283332383516812">Smazat kartu</translation>
 <translation id="4827675678516992122">Nelze se připojit</translation>
-<translation id="4536267179863600153">Vylepšená kontrola pravopisu v prohlížeči Brave (text je odesílán do Googlu a zobrazují se návrhy)</translation>
+<translation id="4536267179863600153">Vylepšená kontrola pravopisu v prohlížeči Crux (text je odesílán do Googlu a zobrazují se návrhy)</translation>
 <translation id="4827904420700932487">Vytvořit QR kód pro tento obrázek</translation>
 <translation id="4827970183019354123">Kontrola adres URL</translation>
 <translation id="4828567746430452681">Aplikace <ph name="EXTENSION_NAME"/> už není podporována.</translation>
@@ -5020,7 +5020,7 @@ Oddálení provedete stisknutím kláves Ctrl + Alt + Snížit jas.</translation
 <translation id="4835598628985424375">Našpulte rty</translation>
 <translation id="4835677468087803981">Skrýt PIN</translation>
 <translation id="4836504898754963407">Správa otisků prstů</translation>
-<translation id="7528143959514158804">Změnit zpět na Vyhledávání Brave?</translation>
+<translation id="5874707827918919153">Změnit zpět na Vyhledávání Crux?</translation>
 <translation id="4838170306476614339">Zobrazovat fotky, média a oznámení z telefonu</translation>
 <translation id="4838327282952368871">Zasněná</translation>
 <translation id="4838836835474292213">Byl povolen přístup ke čtení schránky</translation>
@@ -5121,7 +5121,7 @@ Oddálení provedete stisknutím kláves Ctrl + Alt + Snížit jas.</translation
 <translation id="4895799941222633551">Vytvořit &amp;zástupce…</translation>
 <translation id="4898913189644355814">Web může uložit váš preferovaný jazyk nebo položky, které chcete koupit. Tyto informace jsou dostupné pro web a jeho subdomény.</translation>
 <translation id="4899052647152077033">Převrátit barvy</translation>
-<translation id="4899813415889597597">K vašemu účtu Disku Brave se nepodařilo připojit</translation>
+<translation id="4899813415889597597">K vašemu účtu Disku Crux se nepodařilo připojit</translation>
 <translation id="490031510406860025">Na tomto webu není povoleno</translation>
 <translation id="490051679772058907"><ph name="REFRESH_RATE"/> Hz – s prokládáním</translation>
 <translation id="4900652253009739885">Jediný přepínač přiřazený k funkci výběru nelze odstranit. Pokud chcete <ph name="RESPONSE"/>, stiskněte libovolnou klávesu.</translation>
@@ -5228,7 +5228,7 @@ Oddálení provedete stisknutím kláves Ctrl + Alt + Snížit jas.</translation
 <translation id="4980805016576257426">Toto rozšíření obsahuje malware.</translation>
 <translation id="1155815349907965796">Vaše heslo nebylo sdíleno. Zkontrolujte připojení k internetu a ujistěte se, že jste do Chromu přihlášeni. Poté to zkuste znovu.</translation>
 <translation id="498624032394115435">Kdokoli s odkazem může upravovat všechny karty.</translation>
-<translation id="6814280300414171363">Synchronizované položky můžete kdykoliv vybrat v nastavení. Brave může personalizovat Vyhledávání a další služby na základě vaší historie.</translation>
+<translation id="6814280300414171363">Synchronizované položky můžete kdykoliv vybrat v nastavení. Crux může personalizovat Vyhledávání a další služby na základě vaší historie.</translation>
 <translation id="4986728572522335985">Touto akcí vymažete veškerá data na bezpečnostním klíči, včetně jeho kódu PIN</translation>
 <translation id="4988526792673242964">Stránky</translation>
 <translation id="4989479404508898003">V historii prohlížení můžete vyhledávat nejen podle názvu stránky a adresy URL, ale také podle obsahu na stránce, a můžete získat vylepšené výsledky</translation>
@@ -5247,7 +5247,7 @@ Oddálení provedete stisknutím kláves Ctrl + Alt + Snížit jas.</translation
 <translation id="4997086284911172121">Nemáte připojení k internetu.</translation>
 <translation id="4998430619171209993">Zapnuto</translation>
 <translation id="4999804342505941663">Zapnout režim Nerušit</translation>
-<translation id="2033688757301422080">Režim AI ve Vyhledávání Brave</translation>
+<translation id="2033688757301422080">Režim AI ve Vyhledávání Crux</translation>
 <translation id="5001526427543320409">Soubory cookie třetích stran</translation>
 <translation id="5003070249435823986">Pomocí gesta přejděte do režimu posouvání a poté pohněte hlavou ve směru, kterým chcete posouvat. Až režim posouvání budete chtít ukončit, proveďte gesto znovu.</translation>
 <translation id="5003993274120026347">Další věta</translation>
@@ -5278,7 +5278,7 @@ Oddálení provedete stisknutím kláves Ctrl + Alt + Snížit jas.</translation
 <translation id="5022206631034207923">Zámek obrazovky, ovládací prvky</translation>
 <translation id="5024511550058813796">Ve všech synchronizovaných zařízeních budete mít historii, takže budete moci pokračovat v tom, co jste dělali</translation>
 <translation id="5024992827689317672">Data byla smazána</translation>
-<translation id="5026492829171796515">Pokud chcete přidat účet Brave, přihlaste se</translation>
+<translation id="5026492829171796515">Pokud chcete přidat účet Crux, přihlaste se</translation>
 <translation id="5026806129670917316">Zapnout Wi-Fi</translation>
 <translation id="5026874946691314267">Příště tuto zprávu nezobrazovat</translation>
 <translation id="5027550639139316293">E-mailový certifikát</translation>
@@ -5286,7 +5286,7 @@ Oddálení provedete stisknutím kláves Ctrl + Alt + Snížit jas.</translation
 <translation id="5031769842769721381">{SELECTED_ITEMS,plural, =0{Adresy}=1{Adresy ({SELECTED_ITEMS})}few{Adresy ({SELECTED_ITEMS})}many{Adresy ({SELECTED_ITEMS})}other{Adresy ({SELECTED_ITEMS})}}</translation>
 <translation id="5032430150487044192">QR kód nelze vytvořit</translation>
 <translation id="5033137252639132982">Zákaz používat senzory pohybu</translation>
-<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> se za vás může přihlásit pomocí Správce hesel Brave. <ph name="BEGIN_LINK"/>Jak <ph name="ACTOR_NAME"/> nakládá s vašimi daty<ph name="END_LINK"/></translation>
+<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> se za vás může přihlásit pomocí Správce hesel Crux. <ph name="BEGIN_LINK"/>Jak <ph name="ACTOR_NAME"/> nakládá s vašimi daty<ph name="END_LINK"/></translation>
 <translation id="5035846135112863536">Pokud chcete získat další informace od poskytovatele <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/>, vyberte níže možnost Další podrobnosti.</translation>
 <translation id="5037676449506322593">Vybrat vše</translation>
 <translation id="5038621320029329200">Důvěryhodné certifikáty</translation>
@@ -5401,7 +5401,7 @@ Oddálení provedete stisknutím kláves Ctrl + Alt + Snížit jas.</translation
 <translation id="5119173345047096771">Mozilla Firefox</translation>
 <translation id="5120886753782992638">Kliknutím sem navštívíte adresu <ph name="APPROVED_URL"/></translation>
 <translation id="5121130586824819730">Pevný disk je plný. Uložte prosím soubor do jiného umístění nebo uvolněte místo na disku.</translation>
-<translation id="2995025030822668865">Vyhledávání Brave na bočním panelu</translation>
+<translation id="2995025030822668865">Vyhledávání Crux na bočním panelu</translation>
 <translation id="5123433949759960244">Basketbal</translation>
 <translation id="5125714798187802869">Aktivovat</translation>
 <translation id="5125751979347152379">Neplatná adresa URL.</translation>
@@ -5416,7 +5416,7 @@ Oddálení provedete stisknutím kláves Ctrl + Alt + Snížit jas.</translation
 <translation id="5130080518784460891">Eten</translation>
 <translation id="5130675701626084557">Profil se nepodařilo stáhnout. Zkuste to znovu později nebo požádejte o pomoc operátora.</translation>
 <translation id="5131591206283983824">Přetažení klepnutím na touchpad</translation>
-<translation id="112893101983775894">Váš obsah na Disku Brave se používá jen k poskytování téhle funkce vyhledávání souborů. Nepoužívá se k vylepšování Vyhledávání Brave. Brave bude váš obsah na Disku Brave používat jen v případě, že některý soubor výslovně nahrajete.</translation>
+<translation id="112893101983775894">Váš obsah na Disku Crux se používá jen k poskytování téhle funkce vyhledávání souborů. Nepoužívá se k vylepšování Vyhledávání Crux. Crux bude váš obsah na Disku Crux používat jen v případě, že některý soubor výslovně nahrajete.</translation>
 <translation id="5133035646508467110">Pokud toto zařízení sdílíte s dalšími lidmi, můžete při každém použití uloženého hesla nechat ověřit svou totožnost otiskem prstu</translation>
 <translation id="5135533361271311778">Záložku nelze vytvořit.</translation>
 <translation id="513555878193063507">Přidat nový APN</translation>
@@ -5500,7 +5500,7 @@ Oddálení provedete stisknutím kláves Ctrl + Alt + Snížit jas.</translation
 <translation id="519185197579575131">Použít QT</translation>
 <translation id="5192062846343383368">Chcete-li zobrazit nastavení dohledu, otevřete aplikaci Family Link</translation>
 <translation id="5193602404493965468">* Pole <ph name="FIELD_LIST"/> je povinné</translation>
-<translation id="5193978546360574373">Touto akcí odeberete v tomto Chromebooku přístup k Disku Brave, včetně přístupu ke všem souborům, které byly zpřístupněny offline</translation>
+<translation id="5193978546360574373">Touto akcí odeberete v tomto Chromebooku přístup k Disku Crux, včetně přístupu ke všem souborům, které byly zpřístupněny offline</translation>
 <translation id="5195074424945754995">Adresy URL odpovídající těmto pravidlům nespustí přepnutí prohlížeče a lze je otevřít v prohlížeči <ph name="BROWSER_NAME"/> nebo <ph name="ALTERNATIVE_BROWSER_NAME"/>.</translation>
 <translation id="5196790039230503600">Použijte gesto a pak pohybem hlavy ukažte, kam chcete položku přesunout. Opětovným provedením gesta ji pusťte.</translation>
 <translation id="5197255632782567636">Internet</translation>
@@ -5591,7 +5591,7 @@ Oddálení provedete stisknutím kláves Ctrl + Alt + Snížit jas.</translation
 <translation id="5269659747698455324">Odemknout přístupové klíče</translation>
 <translation id="5269977353971873915">Tisk se nezdařil</translation>
 <translation id="5271124474068841290">Sdílí aktuální kartu s Gemini, i při přepínání mezi kartami Vaše data se nepoužívají k vylepšování modelů generativní umělé inteligence.</translation>
-<translation id="5271578170655641944">Odebrat přístup k Disku Brave?</translation>
+<translation id="5271578170655641944">Odebrat přístup k Disku Crux?</translation>
 <translation id="527335345740023523">Aktuálně máte <ph name="NUMBERED_ITEM_1"/>, <ph name="NUMBERED_ITEM_2"/>, <ph name="NUMBERED_ITEM_3"/> a další položky. Tahle data bude moct zobrazit a spravovat vaše organizace, <ph name="ACCOUNT_MANAGER"/>.</translation>
 <translation id="5273806377963980154">Upravit URL webu</translation>
 <translation id="5275084684151588738">Uživatelské slovníky</translation>
@@ -5634,7 +5634,7 @@ Oddálení provedete stisknutím kláves Ctrl + Alt + Snížit jas.</translation
 <translation id="5298315677001348398">Chcete pokračovat a umožnit tomuto softwaru provádět ve vašem zařízení změny?</translation>
 <translation id="5299109548848736476">Do Not Track</translation>
 <translation id="5299558715747014286">Zobrazit a spravovat skupiny karet</translation>
-<translation id="5300667117276823109">Vaše konverzace s Gemini ani vaše <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>data v Brave Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> nebudou kontrolovat lidé a nebudou se ani používat k vylepšování modelů generativní umělé inteligence. Gemini je umělá inteligence a může se mýlit.</translation>
+<translation id="5300667117276823109">Vaše konverzace s Gemini ani vaše <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>data v Crux Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> nebudou kontrolovat lidé a nebudou se ani používat k vylepšování modelů generativní umělé inteligence. Gemini je umělá inteligence a může se mýlit.</translation>
 <translation id="5301398529256275325">Zkuste zadat třeba „shrnout tuto stránku“ nebo položit vlastní dotaz.</translation>
 <translation id="5301954838959518834">Dobře, rozumím</translation>
 <translation id="5302032366299160685">Zkuste to znovu, až se otevře</translation>
@@ -6143,7 +6143,7 @@ K této akci lze přiřadit několik přepínačů.</translation>
 <translation id="5724723163580775373">Velký výběr</translation>
 <translation id="5725112283692663422">Odeslat zpětnou vazbu k vytváření motivů pomocí umělé inteligence</translation>
 <translation id="5727728807527375859">Rozšíření, aplikace nebo motivy mohou poškodit váš počítač. Chcete pokračovat?</translation>
-<translation id="5538728979139612034">Pro relevantnější odpovědi se sdílí karty. Brave používá obsah a adresu URL karty otevřené při zahájení nového chatu. Toto nastavení můžete kdykoli změnit.</translation>
+<translation id="5538728979139612034">Pro relevantnější odpovědi se sdílí karty. Crux používá obsah a adresu URL karty otevřené při zahájení nového chatu. Toto nastavení můžete kdykoli změnit.</translation>
 <translation id="2107224060567800228">Propojené služby Crux</translation>
 <translation id="5729712731028706266">&amp;Zobrazit</translation>
 <translation id="5731247495086897348">Vl&amp;ožit a přejít</translation>
@@ -6179,7 +6179,7 @@ K této akci lze přiřadit několik přepínačů.</translation>
 <translation id="5758631781033351321">Zde najdete svůj seznam četby</translation>
 <translation id="5759397201362801675">Vybrat náladu</translation>
 <translation id="5759728514498647443">Dokumenty odeslané k tisku prostřednictvím aplikace <ph name="APP_NAME"/> lze číst v aplikaci <ph name="APP_NAME"/>.</translation>
-<translation id="479627652412010603">Také vymazat údaje o prohlížení (<ph name="URL"/>), což může vést k odhlášení z webu Brave.com. <ph name="LEARN_MORE"/></translation>
+<translation id="1078284875970359597">Také vymazat údaje o prohlížení (<ph name="URL"/>), což může vést k odhlášení z webu Crux.com. <ph name="LEARN_MORE"/></translation>
 <translation id="576283132499202180">Pokud na internetu chcete být víc v bezpečí s nastavením od rodičů, přihlaste se ke svému profilu jako <ph name="USER_EMAIL"/></translation>
 <translation id="5763175484528521679">Chyba aktualizace</translation>
 <translation id="5763751966069581670">Nebyla nalezena žádná zařízení USB</translation>
@@ -6199,7 +6199,7 @@ K této akci lze přiřadit několik přepínačů.</translation>
 <translation id="5776450228446082914">Seznam webů, které lze otevřít v obou prohlížečích.</translation>
 <translation id="5776571780337000608">Pomocí této aplikace můžete otevírat a upravovat podporované soubory z prohlížeče souborů nebo jiných aplikací. Pokud chcete určit, které soubory se ve výchozím nastavení otevírají v této aplikaci, přečtěte si, <ph name="BEGIN_LINK"/>jak na zařízení nastavit výchozí aplikace<ph name="END_LINK"/>.</translation>
 <translation id="4846204067081059585">Spustit Crux</translation>
-<translation id="5778491106820461378">Přihlášené účty Brave můžete spravovat v <ph name="LINK_BEGIN"/>Nastavení<ph name="LINK_END"/>. Oprávnění, která jste udělili webům a aplikacím, se mohou vztahovat na všechny účty. Pokud nechcete, aby weby nebo aplikace měly přístup k informacím o vašem účtu, můžete se do zařízení <ph name="DEVICE_TYPE"/> přihlásit jako host.</translation>
+<translation id="5778491106820461378">Přihlášené účty Crux můžete spravovat v <ph name="LINK_BEGIN"/>Nastavení<ph name="LINK_END"/>. Oprávnění, která jste udělili webům a aplikacím, se mohou vztahovat na všechny účty. Pokud nechcete, aby weby nebo aplikace měly přístup k informacím o vašem účtu, můžete se do zařízení <ph name="DEVICE_TYPE"/> přihlásit jako host.</translation>
 <translation id="5780011244986845107">Vybraná složka obsahuje citlivé soubory. Opravdu chcete aplikaci <ph name="APP_NAME"/> udělit trvalý přístup ke čtení této složky?</translation>
 <translation id="5780973441651030252">Priorita procesu</translation>
 <translation id="5781120434102258025">Přesuňte si data ze školního účtu na osobní účet</translation>
@@ -6210,7 +6210,7 @@ K této akci lze přiřadit několik přepínačů.</translation>
 <translation id="5784291589716625675">Změnit jazyk aplikace</translation>
 <translation id="8024630983852630925">Nástroje Crux pro práci se soubory</translation>
 <translation id="5787420647064736989">Název zařízení</translation>
-<translation id="5787582109651427233">Pokud chcete přidat nebo spravovat <ph name="BEGIN_LINK_LOYALTY_CARDS"/>věrnostní karty<ph name="END_LINK_LOYALTY_CARDS"/> nebo <ph name="BEGIN_LINK_PAYMENT_METHODS"/>platební metody<ph name="END_LINK_PAYMENT_METHODS"/> Google Pay, přejděte do Peněženky Brave</translation>
+<translation id="5787582109651427233">Pokud chcete přidat nebo spravovat <ph name="BEGIN_LINK_LOYALTY_CARDS"/>věrnostní karty<ph name="END_LINK_LOYALTY_CARDS"/> nebo <ph name="BEGIN_LINK_PAYMENT_METHODS"/>platební metody<ph name="END_LINK_PAYMENT_METHODS"/> Google Pay, přejděte do Peněženky Crux</translation>
 <translation id="5789581866075720267">Pokud chcete importovat hesla do <ph name="BRAND"/> na tomto zařízení, vyberte soubor CSV.</translation>
 <translation id="5790085346892983794">Úspěšně provedeno</translation>
 <translation id="5790651917470750848">Přesměrování portů již existuje</translation>
@@ -6267,9 +6267,9 @@ K této akci lze přiřadit několik přepínačů.</translation>
 <translation id="5828545842856466741">Přidat profil…</translation>
 <translation id="5828633471261496623">Tisk...</translation>
 <translation id="5829214552954466783">Sdílet <ph name="CREDENTIAL_TYPE"/> pro uživatelské jméno <ph name="USER_EMAIL"/></translation>
-<translation id="5829544019044013776">Vaše platební metody v Peněžence Brave</translation>
+<translation id="5829544019044013776">Vaše platební metody v Peněžence Crux</translation>
 <translation id="5830512293931520102">Vaše heslo je zašifrováno a nikdo ho neuvidí</translation>
-<translation id="5831217499016131155">Peněženka Brave</translation>
+<translation id="5831217499016131155">Peněženka Crux</translation>
 <translation id="583179300286794292">Jste přihlášeni jako <ph name="SPAN_START"/><ph name="DRIVE_ACCOUNT_EMAIL"/><ph name="SPAN_END"/></translation>
 <translation id="5831950941058843834">Vymazat data a oprávnění webu <ph name="SITE_NAME"/>, všech jeho podřízených webů a jeho nainstalované aplikace?</translation>
 <translation id="583281660410589416">Neznámé</translation>
@@ -6297,7 +6297,7 @@ K této akci lze přiřadit několik přepínačů.</translation>
 <translation id="5849212445710944278">Již přidáno</translation>
 <translation id="5849288995120328556">Ukončit sdílení?</translation>
 <translation id="584945105664698226">Rychlost hlasu</translation>
-<translation id="5851461096964823885">Soubory <ph name="FILE_NAMES"/> nelze otevřít, když není k dispozici Disk Brave</translation>
+<translation id="5851461096964823885">Soubory <ph name="FILE_NAMES"/> nelze otevřít, když není k dispozici Disk Crux</translation>
 <translation id="5851868085455377790">Vydavatel</translation>
 <translation id="5853487241227591972">Krok 4 ze 4: Diagnostická data se exportují</translation>
 <translation id="5853489528507718113">Běžné</translation>
@@ -6376,7 +6376,7 @@ K této akci lze přiřadit několik přepínačů.</translation>
 <translation id="5906974869830879618">Zadejte PIN</translation>
 <translation id="5908474332780919512">Spustit aplikaci při přihlášení</translation>
 <translation id="5910363049092958439">Uložit o&amp;brázek jako...</translation>
-<translation id="2862917592194634846">Překladač Brave</translation>
+<translation id="3401744624913381325">Překladač Crux</translation>
 <translation id="5911497236110691522">Pokud chcete přepnout na další metodu zadávání, stiskněte <ph name="KEY_CODES"/></translation>
 <translation id="5911545422157959623">V režimu hosta nejsou záložky k dispozici</translation>
 <translation id="5914016309240354769">Příroda</translation>
@@ -6394,7 +6394,7 @@ K této akci lze přiřadit několik přepínačů.</translation>
 <translation id="5922493635960054020">Blokovat přístup k optimalizátoru JavaScriptu na nově navštívených webech. Vyžaduje Bezpečné prohlížení</translation>
 <translation id="6471353945169361413">Klikněte na Přizpůsobit Crux</translation>
 <translation id="5924047253200400718">Nápověda<ph name="SCANNING_STATUS"/></translation>
-<translation id="5924438086390153180">Před zkopírováním nebo přesunutím souborů Microsoft na Disk Brave se zeptat</translation>
+<translation id="5924438086390153180">Před zkopírováním nebo přesunutím souborů Microsoft na Disk Crux se zeptat</translation>
 <translation id="5925057331573749968">Přihlašujte se rychleji pomocí QR kódu</translation>
 <translation id="5926936390113611560">Otevřít všechny profily</translation>
 <translation id="5718481683272971975">Namísto automatického otevírání souborů PDF v Chromu je stahovat</translation>
@@ -6414,7 +6414,7 @@ K této akci lze přiřadit několik přepínačů.</translation>
 <translation id="594048410531370124">Nerozpoznaná klávesa. Pokud chcete <ph name="RESPONSE"/>, stiskněte libovolnou klávesu.</translation>
 <translation id="5940614040566393493">Nechte si poradit</translation>
 <translation id="5941711191222866238">Minimalizovat</translation>
-<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 heslo je uloženo jen na tomto zařízení. Pokud ho chcete používat i na jiných zařízeních, uložte ho do svého účtu Brave.}few{{PASSWORD_COUNT} hesla jsou uložena jen na tomto zařízení. Pokud je chcete používat i na jiných zařízeních, uložte je do svého účtu Brave.}many{{PASSWORD_COUNT} hesla je uloženo jen na tomto zařízení. Pokud je chcete používat i na jiných zařízeních, uložte je do svého účtu Brave.}other{{PASSWORD_COUNT} hesel je uloženo jen na tomto zařízení. Pokud je chcete používat i na jiných zařízeních, uložte je do svého účtu Brave.}}</translation>
+<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 heslo je uloženo jen na tomto zařízení. Pokud ho chcete používat i na jiných zařízeních, uložte ho do svého účtu Crux.}few{{PASSWORD_COUNT} hesla jsou uložena jen na tomto zařízení. Pokud je chcete používat i na jiných zařízeních, uložte je do svého účtu Crux.}many{{PASSWORD_COUNT} hesla je uloženo jen na tomto zařízení. Pokud je chcete používat i na jiných zařízeních, uložte je do svého účtu Crux.}other{{PASSWORD_COUNT} hesel je uloženo jen na tomto zařízení. Pokud je chcete používat i na jiných zařízeních, uložte je do svého účtu Crux.}}</translation>
 <translation id="594221546068848596">Prohledat stránku pomocí <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
 <translation id="5942779427914696408">Viditelnost zařízení</translation>
 <translation id="5943127421590245687">Ověření proběhlo úspěšně. Pokud chcete zařízení odemknout a obnovit místní data, zadejte staré heslo zařízení <ph name="DEVICE_TYPE"/>.</translation>
@@ -6509,7 +6509,7 @@ K této akci lze přiřadit několik přepínačů.</translation>
 <translation id="6007053304250788613">V režimu zrcadlení lze vyloučit pouze jeden displej</translation>
 <translation id="6007240208646052708">Hlasové vyhledávání ve vašem jazyce není k dispozici.</translation>
 <translation id="6007858579659393165">Karty mají nový průhledný vzhled</translation>
-<translation id="2626511583221319874">Když bude zapnutý, bude Překladač Brave nabízet překlad webů do vašeho preferovaného jazyka. Dokáže také automaticky překládat weby.</translation>
+<translation id="228427071357084599">Když bude zapnutý, bude Překladač Crux nabízet překlad webů do vašeho preferovaného jazyka. Dokáže také automaticky překládat weby.</translation>
 <translation id="6011193465932186973">Otisk prstu</translation>
 <translation id="6011308810877101166">Vylepšovat návrhy ve vyhledávání</translation>
 <translation id="6011908034087870826">Odesílání odkazu do zařízení <ph name="DEVICE_NAME"/></translation>
@@ -6551,7 +6551,7 @@ K této akci lze přiřadit několik přepínačů.</translation>
 <translation id="6052488962264772833">Pokud chcete zahájit odesílání, zadejte přístupový kód</translation>
 <translation id="6052557981901634648">Vytvoř plán</translation>
 <translation id="6052976518993719690">Certifikační autorita SSL</translation>
-<translation id="5270972322901415631">Pro&amp;hledat tuto stránku Bravem…</translation>
+<translation id="5270972322901415631">Pro&amp;hledat tuto stránku Cruxm…</translation>
 <translation id="6054284857788651331">Nedávno zavřená skupina karet</translation>
 <translation id="6054819000749443354">Otevřít nastavení systému</translation>
 <translation id="6054961935262556546">Změnit viditelnost</translation>
@@ -6628,7 +6628,7 @@ K této akci lze přiřadit několik přepínačů.</translation>
 <translation id="6108952804512516814">Vytvořit pomocí AI</translation>
 <translation id="6110794992500777605">Moje zkratky a weby</translation>
 <translation id="611080676871930948">Odeslat zpětnou vazbu k režimu čtení</translation>
-<translation id="6111718295497931251">Odebrat přístup k Disku Brave</translation>
+<translation id="6111718295497931251">Odebrat přístup k Disku Crux</translation>
 <translation id="934027498329250030">Zeptat se Googlu na „<ph name="SEARCH_TERMS"/>“</translation>
 <translation id="6112727384379533756">Přidat lístek</translation>
 <translation id="7676995779436500297">Nastavte výchozí vyhledávač pro prohlížeč Crux a pro Spouštěč zařízení <ph name="DEVICE_TYPE"/></translation>
@@ -6764,7 +6764,7 @@ K této akci lze přiřadit několik přepínačů.</translation>
 <translation id="6212168817037875041">Vypnout displej</translation>
 <translation id="6212752530110374741">Odeslat odkaz e-mailem</translation>
 <translation id="6214106213498203737">Akvarel</translation>
-<translation id="6214157047210274853">Upravit v Peněžence Brave</translation>
+<translation id="6214157047210274853">Upravit v Peněžence Crux</translation>
 <translation id="621470880408090483">Nepovolovat webům připojení k zařízením Bluetooth</translation>
 <translation id="6215039389782910006">{1,plural, =1{Z bezpečnostních důvodů se <ph name="BRAND"/> po 1 minutě nečinnosti zamkne}few{Z bezpečnostních důvodů se <ph name="BRAND"/> po # minutách neaktivity zamkne}many{Z bezpečnostních důvodů se <ph name="BRAND"/> po # minutě neaktivity zamkne}other{Z bezpečnostních důvodů se <ph name="BRAND"/> po # minutách neaktivity zamkne}}</translation>
 <translation id="6216154119179790291">Přejít na první kartu</translation>
@@ -6797,7 +6797,7 @@ K této akci lze přiřadit několik přepínačů.</translation>
 <translation id="6239558157302047471">Znovu načíst &amp;rámec</translation>
 <translation id="6240637845286751292">Povoleno. Zapněte <ph name="LINK_BEGIN"/>systémový přístup k poloze<ph name="LINK_END"/>.</translation>
 <translation id="6240821072888636753">Pokaždé se zeptat</translation>
-<translation id="4174528239215311406">Pokud chcete Správce hesel Brave používat s operačním systémem, spusťte Brave znovu a povolte přístup ke správci hesel v počítači. Karty se po opětovném spuštění znovu otevřou.</translation>
+<translation id="4174528239215311406">Pokud chcete Správce hesel Crux používat s operačním systémem, spusťte Crux znovu a povolte přístup ke správci hesel v počítači. Karty se po opětovném spuštění znovu otevřou.</translation>
 <translation id="6241530762627360640">Přístup k informacím o zařízeních Bluetooth spárovaných s vaším systémem a objevování zařízení Bluetooth v okolí</translation>
 <translation id="6241844896329831164">Přístup není potřeba</translation>
 <translation id="6242589501614145408">Resetování bezpečnostního klíče</translation>
@@ -6806,7 +6806,7 @@ K této akci lze přiřadit několik přepínačů.</translation>
 <translation id="6243774244933267674">Server není dostupný</translation>
 <translation id="6244245036423700521">Importovat soubor ONC</translation>
 <translation id="6244558433635108262">{COUNT,plural, =1{Izolované okno se znovu neotevře.}few{Vaše # izolovaná okna se znovu neotevřou.}many{Vašich # izolovaného okna se znovu neotevře.}other{Vašich # izolovaných oken se znovu neotevře.}}</translation>
-<translation id="5455369595872837596">Můžete k němu získat přístup pomocí Správce hesel Brave.</translation>
+<translation id="5455369595872837596">Můžete k němu získat přístup pomocí Správce hesel Crux.</translation>
 <translation id="2608597470221789302">Správce hesel Crux</translation>
 <translation id="6247620186971210352">Nebyly nalezeny žádné aplikace</translation>
 <translation id="6247708409970142803"><ph name="PERCENTAGE"/> %</translation>
@@ -6833,7 +6833,7 @@ K této akci lze přiřadit několik přepínačů.</translation>
 <translation id="6264485186158353794">Zpět na bezpečnější stránku</translation>
 <translation id="6264636978858465832">Správce hesel potřebuje širší přístupová oprávnění</translation>
 <translation id="626495329434552273">Povolení přepisovat vstup z klávesnice</translation>
-<translation id="4597203564165191879">Když jste přihlášeni, můžete používat záložky, rozšíření a další položky uložené ve vašem účtu Brave na všech svých zařízeních</translation>
+<translation id="4597203564165191879">Když jste přihlášeni, můžete používat záložky, rozšíření a další položky uložené ve vašem účtu Crux na všech svých zařízeních</translation>
 <translation id="6265159465845424232">Před zkopírováním nebo přesunutím souborů Microsoft do úložiště Microsoft OneDrive se zeptat</translation>
 <translation id="6265687851677020761">Odebrat port</translation>
 <translation id="6266532094411434237">Připojování k zařízení <ph name="DEVICE"/></translation>
@@ -6966,7 +6966,7 @@ K této akci lze přiřadit několik přepínačů.</translation>
 <translation id="6372413553057593904">Neaktivní karta v okně <ph name="WINDOW_TITLE"/></translation>
 <translation id="6374077068638737855">Iceweasel</translation>
 <translation id="6374469231428023295">Zkusit znovu</translation>
-<translation id="3816315808514424202">Po prosinci 2022 již na zařízeních s Linuxem nebude možné otevírat staré verze aplikací pro Brave. Požádejte administrátora o aktualizaci na novou verzi, nebo tuto aplikaci odstraňte.</translation>
+<translation id="3816315808514424202">Po prosinci 2022 již na zařízeních s Linuxem nebude možné otevírat staré verze aplikací pro Crux. Požádejte administrátora o aktualizaci na novou verzi, nebo tuto aplikaci odstraňte.</translation>
 <translation id="6377268785556383139">1 výsledek pro dotaz <ph name="SEARCH_TEXT"/></translation>
 <translation id="6378392501584240055">Otevřít sítě Wi-Fi</translation>
 <translation id="6379228010899751161">Pokud chcete mít vždy možnost používat hesla ve svém účtu <ph name="ACCOUNT_EMAIL"/>, ověřte svou totožnost</translation>
@@ -7010,7 +7010,7 @@ K této akci lze přiřadit několik přepínačů.</translation>
 <translation id="6410257289063177456">Obrázkové soubory</translation>
 <translation id="6410328738210026208">Změnit kanál a použít funkci Powerwash</translation>
 <translation id="6410390304316730527">Bezpečné prohlížení vás chrání před útočníky, kteří se vás snaží přimět k nebezpečné akci, jako je instalace škodlivého softwaru nebo vyzrazení osobních údajů (například hesel, telefonních čísel nebo platebních karet). Pokud ji vypnete, budete si muset dávat pozor na neznámé a podezřelé weby.</translation>
-<translation id="6953547846348320454">Když jste přihlášeni, můžete motivy, nastavení a další položky uložené v účtu Brave používat na všech svých zařízeních</translation>
+<translation id="6953547846348320454">Když jste přihlášeni, můžete motivy, nastavení a další položky uložené v účtu Crux používat na všech svých zařízeních</translation>
 <translation id="6411135999030237579">Při podržení klávesy automaticky opakovat</translation>
 <translation id="6415757856498750027">Zadáním „w“ napsat „ư“</translation>
 <translation id="6415900369006735853">Připojit se k internetu přes telefon</translation>
@@ -7095,7 +7095,7 @@ K této akci lze přiřadit několik přepínačů.</translation>
 <translation id="4548334382185569991">Další informace v Kalendáři Crux</translation>
 <translation id="6474401088838630457">Zeptat se Gemini na další informace</translation>
 <translation id="6474498546677193336">Sdílení se nepodařilo zrušit, protože tuto složku používá nějaká aplikace. Sdílení složky bude zrušeno při příštím vypnutí systému Linux.</translation>
-<translation id="6474884162850599008">Odpojit účet Disku Brave</translation>
+<translation id="6474884162850599008">Odpojit účet Disku Crux</translation>
 <translation id="6476482583633999078">Rychlost řeči</translation>
 <translation id="6476671549211161535">Stiskněte na zařízení <ph name="DEVICE_NAME"/> jiné tlačítko, než jsou levé a pravé tlačítko myši.</translation>
 <translation id="6477822444490674459">U telefonů s pracovním profilem není synchronizace oznámení podporována. <ph name="LINK_BEGIN"/>Další informace<ph name="LINK_END"/></translation>
@@ -7130,7 +7130,7 @@ K této akci lze přiřadit několik přepínačů.</translation>
 <translation id="6508261954199872201">Aplikace: <ph name="APP_NAME"/></translation>
 <translation id="6511827214781912955">Zvažte smazání souboru <ph name="FILENAME"/>, aby ostatní uživatelé tohoto zařízení neviděli vaše hesla</translation>
 <translation id="6512759338201777379">Vygenerovaný obrázek <ph name="INDEX"/> na téma <ph name="SUBJECT"/> s náladou <ph name="MOOD"/>.</translation>
-<translation id="6513247462497316522">Pokud nebudete připojeni k jiné síti, použije prohlížeč Brave mobilní data.</translation>
+<translation id="6513247462497316522">Pokud nebudete připojeni k jiné síti, použije prohlížeč Crux mobilní data.</translation>
 <translation id="6514010653036109809">Dostupné zařízení:</translation>
 <translation id="6516990372629061585">Zobrazit certifikáty importované z Linuxu</translation>
 <translation id="6517382055541687102">Vybrané zařízení se změnilo na <ph name="DEVICE_NAME"/></translation>
@@ -7155,10 +7155,10 @@ K této akci lze přiřadit několik přepínačů.</translation>
 <translation id="6530030995840538405">Vygenerovaný obrázek <ph name="INDEX"/> na téma <ph name="SUBJECT"/></translation>
 <translation id="6530186581263215931">Tato nastavení jsou vynucena administrátorem</translation>
 <translation id="6530267432324197764">Profil spravovaný administrátorem <ph name="MANAGER"/></translation>
-<translation id="6532101170117367231">Uložit na Disk Brave</translation>
+<translation id="6532101170117367231">Uložit na Disk Crux</translation>
 <translation id="6532106788206463496">Uložit změny</translation>
 <translation id="6532663472409656417">Registrováno v podniku</translation>
-<translation id="2326703104633309781">Používat Překladač Brave</translation>
+<translation id="8098455589568010142">Používat Překladač Crux</translation>
 <translation id="65334502113648172">Stisknutím kláves se šipkami zmenšete nebo rozšiřte oblast zobrazení. Pokud oblast zobrazení chcete posouvat, stiskněte Shift a + a poté použijte klávesy se šipkami.</translation>
 <translation id="6534018044332449019">Nejsou nainstalovány žádné aplikace.</translation>
 <translation id="6535331821390304775">Vždy webu <ph name="ORIGIN"/> povolit otvírání odkazů tohoto typu v přidružené aplikaci</translation>
@@ -7177,7 +7177,7 @@ K této akci lze přiřadit několik přepínačů.</translation>
 <translation id="6547354035488017500">Uvolněte alespoň 512 MB místa, jinak zařízení přestane reagovat. Místo uvolníte smazáním souborů z úložiště zařízení.</translation>
 <translation id="6548240707386871455">Zkratka vylepšeného automatického vyplňování</translation>
 <translation id="654871471440386944">Zapnout procházení pomocí kurzoru?</translation>
-<translation id="2892841437207418944">Otevřít boční panel Vyhledávání Brave</translation>
+<translation id="2892841437207418944">Otevřít boční panel Vyhledávání Crux</translation>
 <translation id="6549038875972762904">Znovu nastavit</translation>
 <translation id="6550675742724504774">Možnosti</translation>
 <translation id="6550790536557204077">Váš <ph name="BEGIN_LINK"/>profil spravuje<ph name="END_LINK"/> <ph name="MANAGER"/></translation>
@@ -7279,7 +7279,7 @@ Máte # dalších prolomených hesel. Správce hesel Crux doporučuje ihned tato
 <translation id="6613267708691765962">Vyhledávání malwaru…</translation>
 <translation id="6614219106064338118">Zahájit chat</translation>
 <translation id="6615455863669487791">Ukázat</translation>
-<translation id="5146630705831894319">U webů a souborů PDF v jiných jazycích nabízet Překladač Brave</translation>
+<translation id="3900309297645615926">U webů a souborů PDF v jiných jazycích nabízet Překladač Crux</translation>
 <translation id="6618013221808317456">Nepovolovat webům používat optimalizaci JavaScriptu</translation>
 <translation id="6618154741503063152">Soubor nelze nahrát. Přílohy nejsou povoleny.</translation>
 <translation id="6619058681307408113">Line Printer Daemon (LPD)</translation>
@@ -7373,7 +7373,7 @@ Máte # dalších prolomených hesel. Správce hesel Crux doporučuje ihned tato
 <translation id="6686665106869989887">Karta byla přesunuta doprava</translation>
 <translation id="6686676261102452995">Dnes jste otevřeli</translation>
 <translation id="6686817083349815241">Uložte si heslo</translation>
-<translation id="8244419959467378067">Změnit PIN správce hesel Brave</translation>
+<translation id="8244419959467378067">Změnit PIN správce hesel Crux</translation>
 <translation id="6687079240787935001">Skrýt <ph name="MODULE_TITLE"/></translation>
 <translation id="6689092196793298127">Organizér</translation>
 <translation id="6689948774466767379">Ovládání myši klávesnicí</translation>
@@ -7399,7 +7399,7 @@ Máte # dalších prolomených hesel. Správce hesel Crux doporučuje ihned tato
 <translation id="6707389671160270963">Klientský certifikát SSL</translation>
 <translation id="6707671917294473995">Weby nemají povoleno používat vaši kameru</translation>
 <translation id="6709002550153567782">{NUM_PAGES,plural, =0{<ph name="PAGE_TITLE"/>}=1{<ph name="PAGE_TITLE"/> a 1 další karta}few{<ph name="PAGE_TITLE"/> a # další karty}many{<ph name="PAGE_TITLE"/> a # další karty}other{<ph name="PAGE_TITLE"/> a # dalších karet}}</translation>
-<translation id="8994139474789535427">Nastavení služeb Brave</translation>
+<translation id="8994139474789535427">Nastavení služeb Crux</translation>
 <translation id="6710213216561001401">Předchozí</translation>
 <translation id="6710394144992407503">Při zadávání textu na webových stránkách kontrolovat pravopis</translation>
 <translation id="6711236403841768371">Před <ph name="END_DATE"/></translation>
@@ -7486,7 +7486,7 @@ Máte # dalších prolomených hesel. Správce hesel Crux doporučuje ihned tato
 <translation id="6777817260680419853">Bylo zablokováno přesměrování</translation>
 <translation id="6777845730143344223">Další informace o předplatných Passpoint</translation>
 <translation id="6779092717724412415">Pokud chcete vytvořit podobné zvýraznění, vyberte text a klikněte pravým tlačítkem.</translation>
-<translation id="4302311572898487420">Správce hesel Brave potřebuje přístup ke Klíčence systému MacOS</translation>
+<translation id="4302311572898487420">Správce hesel Crux potřebuje přístup ke Klíčence systému MacOS</translation>
 <translation id="677965093459947883">Velmi malé</translation>
 <translation id="6781005693196527806">&amp;Spravovat vyhledávače…</translation>
 <translation id="6781284683813954823">Odkaz na sváteční logo</translation>
@@ -7563,7 +7563,7 @@ Máte # dalších prolomených hesel. Správce hesel Crux doporučuje ihned tato
 <translation id="6825184156888454064">Seřadit podle názvu</translation>
 <translation id="6827121912381363404">Povolit všem rozšířením číst a měnit data webu <ph name="PERMITTED_SITE"/></translation>
 <translation id="1553548525520681305">Vaše aplikace a nastavení se budou synchronizovat do všech zařízení ChromeOS, na kterých jste přihlášeni pomocí svého účtu Crux. Možnosti synchronizace prohlížeče naleznete v <ph name="LINK_BEGIN"/>nastavení Chromu<ph name="LINK_END"/>.</translation>
-<translation id="8295391943105726234">Po prosinci 2022 již na zařízeních s Windows nebude možné otevírat staré verze aplikací pro Brave. Požádejte administrátora o aktualizaci na novou verzi, nebo tuto aplikaci odstraňte.</translation>
+<translation id="8295391943105726234">Po prosinci 2022 již na zařízeních s Windows nebude možné otevírat staré verze aplikací pro Crux. Požádejte administrátora o aktualizaci na novou verzi, nebo tuto aplikaci odstraňte.</translation>
 <translation id="6828182567531805778">Chcete-li synchronizovat data, zadejte heslovou frázi</translation>
 <translation id="6828860976882136098">Nastavení automatických aktualizací pro všechny uživatele se nezdařilo (chyba při předběžném spuštění: <ph name="ERROR_NUMBER"/>)</translation>
 <translation id="3612701497488177767">Vidíte svůj kalendář, abyste mohli snadno přejít na další událost v Kalendáři Crux.
@@ -7635,7 +7635,7 @@ Máte # dalších prolomených hesel. Správce hesel Crux doporučuje ihned tato
 <translation id="6871644448911473373">Odpovídač OCSP: <ph name="LOCATION"/></translation>
 <translation id="6871860225073478239">Jazyky…</translation>
 <translation id="6873156759937047811">PIN:</translation>
-<translation id="5189979109199910058">Když bude zapnutý, bude Překladač Brave nabízet překlad webů a souborů PDF do vašeho preferovaného jazyka. Dokáže také automaticky překládat weby.</translation>
+<translation id="1461267037776518038">Když bude zapnutý, bude Překladač Crux nabízet překlad webů a souborů PDF do vašeho preferovaného jazyka. Dokáže také automaticky překládat weby.</translation>
 <translation id="6873571253135628430">Změnit oprávnění webu</translation>
 <translation id="6874986444867497677">Instalaci se nepodařilo dokončit. Zkuste to znovu nebo toto okno zavřete.</translation>
 <translation id="6876155724392614295">Kolo</translation>
@@ -7764,7 +7764,7 @@ Máte # dalších prolomených hesel. Správce hesel Crux doporučuje ihned tato
 <translation id="6978121630131642226">Vyhledávače</translation>
 <translation id="6979041727349121225">Spořič energie</translation>
 <translation id="6979044105893951891">Spouštět a ukončovat spravované relace hostů</translation>
-<translation id="6979158407327259162">Disk Brave</translation>
+<translation id="6979158407327259162">Disk Crux</translation>
 <translation id="6979440798594660689">Ztlumit (výchozí)</translation>
 <translation id="6979557074007409812">Ano, uchovávat má data odděleně od pracovních</translation>
 <translation id="6979737339423435258">Od počátku věků</translation>
@@ -7841,7 +7841,7 @@ Máte # dalších prolomených hesel. Správce hesel Crux doporučuje ihned tato
 <translation id="7030304022046916278">Odesílá adresy URL ke kontrole ve funkci Bezpečné prohlížení</translation>
 <translation id="7030695672997239647">Klikněte pravým tlačítkem na kartu, vyberte Přidat kartu do skupiny a zvolte možnost Nová skupina.</translation>
 <translation id="7031608529463141342"><ph name="WINDOW_TITLE"/> – připojeno k sériovému portu</translation>
-<translation id="7014059615108255384">Účet Brave: <ph name="USER_EMAIL"/></translation>
+<translation id="7014059615108255384">Účet Crux: <ph name="USER_EMAIL"/></translation>
 <translation id="7033616203784997570">Lze zadat maximálně 62 znaků</translation>
 <translation id="7033731598469029604">Automatické procházení</translation>
 <translation id="70356134210715500">Používat přístupové klíče</translation>
@@ -7851,7 +7851,7 @@ Máte # dalších prolomených hesel. Správce hesel Crux doporučuje ihned tato
 <translation id="7037509989619051237">Text k náhledu</translation>
 <translation id="7037633074390821254">Omezení DNS nebo CIDR</translation>
 <translation id="7038632520572155338">Ovládání přepínači</translation>
-<translation id="7038710352229712897">Přidejte další účet Brave pro uživatele <ph name="USER_NAME"/></translation>
+<translation id="7038710352229712897">Přidejte další účet Crux pro uživatele <ph name="USER_NAME"/></translation>
 <translation id="7039326228527141150">Přistupovat k zařízením USB od dodavatele <ph name="VENDOR_NAME"/></translation>
 <translation id="7039697949826432881">Soubor nelze nahrát. Soubor překračuje maximální podporovanou velikost <ph name="MAX_FILE_SIZE"/> MB.</translation>
 <translation id="7039912931802252762">Přihlášení pomocí karty SmartCard Microsoft</translation>
@@ -8171,7 +8171,7 @@ Máte # dalších prolomených hesel. Správce hesel Crux doporučuje ihned tato
 <translation id="7292195267473691167"><ph name="LOCALE"/> (<ph name="VARIANT"/>)</translation>
 <translation id="7293774463163321848">Historii vyhledávání, historie Gemini a hesla lze smazat v nastavení jejich správy</translation>
 <translation id="7296503797589217366">Vybrat složku <ph name="FOLDER_TITLE"/></translation>
-<translation id="7297228218361240128">Ukládat informace z prohlížených stránek do Peněženky Brave</translation>
+<translation id="7297228218361240128">Ukládat informace z prohlížených stránek do Peněženky Crux</translation>
 <translation id="7297726121602187087">Tmavě zelená</translation>
 <translation id="7298195798382681320">Doporučeno</translation>
 <translation id="7299515639584427954">Změnit výchozí aplikaci pro podporované odkazy?</translation>
@@ -8375,12 +8375,12 @@ Máte # dalších prolomených hesel. Správce hesel Crux doporučuje ihned tato
 <translation id="7434969625063495310">Přidání tiskového serveru se nezdařilo. Zkontrolujte konfiguraci serveru a zkuste to znovu.</translation>
 <translation id="7435500219604275502">Použít aktualizaci</translation>
 <translation id="7439519621174723623">Pokud chcete pokračovat, přidejte název zařízení</translation>
-<translation id="7404610376221341525">Vyhledávání Brave</translation>
+<translation id="2774602160722289395">Vyhledávání Crux</translation>
 <translation id="7441736921018636843">Chcete-li toto nastavení změnit, <ph name="BEGIN_LINK"/>resetováním synchronizace<ph name="END_LINK"/> odstraňte svou heslovou frázi pro synchronizaci</translation>
 <translation id="7441830548568730290">Ostatní uživatelé</translation>
 <translation id="744341768939279100">Vytvořit nový profil</translation>
 <translation id="744366959743242014">Probíhá načítání dat. Může trvat několik sekund.</translation>
-<translation id="6470635120107893736">Mějte hesla k dispozici vždy, když jste přihlášeni k účtu Brave</translation>
+<translation id="6470635120107893736">Mějte hesla k dispozici vždy, když jste přihlášeni k účtu Crux</translation>
 <translation id="7444176988908839653">{COUNT,plural, =0{Soubory cookie budou dnes opět zablokovány}=1{Soubory cookie budou zítra opět zablokovány}few{Soubory cookie budou za # dny opět zablokovány}many{Soubory cookie budou za # dne opět zablokovány}other{Soubory cookie budou za # dnů opět zablokovány}}</translation>
 <translation id="7448430327655618736">Automaticky instalovat aplikace</translation>
 <translation id="7448664748118305024">Při zavření všech oken smazat data webů uložená v zařízení</translation>
@@ -8527,7 +8527,7 @@ Máte # dalších prolomených hesel. Správce hesel Crux doporučuje ihned tato
 <translation id="7563576896417108627">Přizpůsobení a ovládání aplikace <ph name="APP_NAME"/>. Je k dispozici aktualizace.</translation>
 <translation id="756445078718366910">Otevřít okno prohlížeče</translation>
 <translation id="7564847347806291057">Ukončit proces</translation>
-<translation id="756503097602602175">Přihlášené účty Brave můžete spravovat v <ph name="LINK_BEGIN"/>Nastavení<ph name="LINK_END"/>. Oprávnění, která jste udělili webům a aplikacím, se mohou vztahovat na všechny účty. Pokud nechcete, aby weby nebo aplikace měly přístup k informacím o vašem účtu, můžete se do zařízení <ph name="DEVICE_TYPE"/> přihlásit jako host nebo web procházet v <ph name="LINK_2_BEGIN"/>anonymním okně<ph name="LINK_2_END"/>.</translation>
+<translation id="756503097602602175">Přihlášené účty Crux můžete spravovat v <ph name="LINK_BEGIN"/>Nastavení<ph name="LINK_END"/>. Oprávnění, která jste udělili webům a aplikacím, se mohou vztahovat na všechny účty. Pokud nechcete, aby weby nebo aplikace měly přístup k informacím o vašem účtu, můžete se do zařízení <ph name="DEVICE_TYPE"/> přihlásit jako host nebo web procházet v <ph name="LINK_2_BEGIN"/>anonymním okně<ph name="LINK_2_END"/>.</translation>
 <translation id="7566723889363720618">F12</translation>
 <translation id="7566969018588966785">Vytvořit kombinaci kláves</translation>
 <translation id="7567100268516475532">Přesunout kartu do rozděleného zobrazení</translation>
@@ -8561,7 +8561,7 @@ Máte # dalších prolomených hesel. Správce hesel Crux doporučuje ihned tato
 <translation id="7595547011743502844"><ph name="ERROR"/> (kód chyby <ph name="ERROR_CODE"/>)</translation>
 <translation id="7597816893408026784">Otevřít z lišty s nabídkou Macu</translation>
 <translation id="7600054753482800821">&amp;Spravovat vyhledávače a vyhledávání na webech</translation>
-<translation id="7600218158048761260">Disk Brave je pro tento typ účtu zakázán.</translation>
+<translation id="7600218158048761260">Disk Crux je pro tento typ účtu zakázán.</translation>
 <translation id="7600965453749440009">Jazyk <ph name="LANGUAGE"/> nikdy nepřekládat</translation>
 <translation id="760197030861754408">Chcete-li zařízení připojit, přejděte na stránku <ph name="LANDING_PAGE"/>.</translation>
 <translation id="7602079150116086782">Žádné karty z jiných zařízení</translation>
@@ -8584,7 +8584,7 @@ Máte # dalších prolomených hesel. Správce hesel Crux doporučuje ihned tato
 <translation id="7612497353238585898">Aktivní web</translation>
 <translation id="7612655942094160088">Aktivace funkcí připojeného telefonu.</translation>
 <translation id="7612989789287281429">Přihlašování…</translation>
-<translation id="4524799076012309153">Nainstalujte si rozšíření Vyhledávání Brave pro Microsoft Edge</translation>
+<translation id="3918784458766456893">Nainstalujte si rozšíření Vyhledávání Crux pro Microsoft Edge</translation>
 <translation id="7615365294369022248">Při přidávání účtu došlo k chybě</translation>
 <translation id="7616964248951412133">Weby tuto funkci používají k zachytávání a používání vstupu myši, například pro hry nebo pro aplikace vzdálené plochy</translation>
 <translation id="7617263010641145920">Zapnout Obchod Play</translation>
@@ -8769,7 +8769,7 @@ To může zahrnovat informace o nainstalovaném softwaru, souborech, prohlíže
 Pokud přiřazení chcete odstranit, stiskněte přiřazený přepínač nebo klávesu.</translation>
 <translation id="7745554356330788383">Pokud na tomto webu chcete použít aktualizovaná nastavení pro „<ph name="EXTENSION_NAME"/>“, znovu načtěte tuto stránku</translation>
 <translation id="7745677556280361868">Odebrat tuto síť na stránce předplatných Passpoint?</translation>
-<translation id="240347841419137708">K poskytování funkcí, jako je detekce podvodů, může Brave používat AI modely, které běží přímo na vašem zařízení. Když je tato možnost vypnutá, nemusí tyto funkce fungovat. <ph name="BEGIN_LINK"/>Další informace o AI v zařízení<ph name="END_LINK"/></translation>
+<translation id="240347841419137708">K poskytování funkcí, jako je detekce podvodů, může Crux používat AI modely, které běží přímo na vašem zařízení. Když je tato možnost vypnutá, nemusí tyto funkce fungovat. <ph name="BEGIN_LINK"/>Další informace o AI v zařízení<ph name="END_LINK"/></translation>
 <translation id="7750228210027921155">Obraz v obraze</translation>
 <translation id="7751260505918304024">Zobrazit vše</translation>
 <translation id="7752832973194460442">Informace o aplikaci pro Android</translation>
@@ -8817,7 +8817,7 @@ Pokud přiřazení chcete odstranit, stiskněte přiřazený přepínač nebo kl
 <translation id="7777624210360383048">Zkratka <ph name="SHORTCUT"/> pro rozšíření <ph name="EXTENSION_NAME"/></translation>
 <translation id="777852709704682967">&amp;Otevřít správce záložek</translation>
 <translation id="7779840061887151693">displej</translation>
-<translation id="7780716468751073938">Vaše konverzace s Gemini ani vaše <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>data v Brave Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> nebudou kontrolovat lidé a nebudou se ani používat k vylepšování modelů generativní umělé inteligence. Gemini je umělá inteligence a může se mýlit. Některý obsah nemusí být vhodný pro každého.</translation>
+<translation id="7780716468751073938">Vaše konverzace s Gemini ani vaše <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>data v Crux Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> nebudou kontrolovat lidé a nebudou se ani používat k vylepšování modelů generativní umělé inteligence. Gemini je umělá inteligence a může se mýlit. Některý obsah nemusí být vhodný pro každého.</translation>
 <translation id="7780992949171378848">Odeslat webům žádost o odhlášení z používání vašich dat</translation>
 <translation id="7133029962458727180">Žádné další návrhy z Googlu</translation>
 <translation id="7782717250816686129">Uchovávání trvalých dat na obrazovce přihlášení a vkládání identifikačních údajů do relace.</translation>
@@ -9004,7 +9004,7 @@ Pokud přiřazení chcete odstranit, stiskněte přiřazený přepínač nebo kl
 <translation id="7935072572536724392">Automatická změna hesla se nezdařila</translation>
 <translation id="7936195481975600746">Pokud chcete sdílet obrazovku, použijte systémový nástroj pro výběr oken</translation>
 <translation id="7937809006412909895">Shromažďování diagnostických dat</translation>
-<translation id="7938881824185772026">Laboratoř Brave</translation>
+<translation id="7938881824185772026">Laboratoř Crux</translation>
 <translation id="793923212791838">Vaše zařízení na tomto webu nelze použít</translation>
 <translation id="7939328347457537652">Spravovat certifikáty zařízení</translation>
 <translation id="7939918959917132075">Změněno na tuto hodnotu rozšířením</translation>
@@ -9220,7 +9220,7 @@ Svůj soubor klíče uchovávejte na bezpečném místě. Budete jej potřebovat
 <translation id="8084417885464859041">Bezpečné používání Gemini</translation>
 <translation id="8084429490152575036">Nastavení mobilního APN</translation>
 <translation id="8084628902026812045">Tento web nepoužívá zabezpečené připojení a se souborem mohl někdo manipulovat</translation>
-<translation id="808488435221187916">Vaše informace jsou k dispozici v Peněžence Brave na každém zařízení, ve kterém jste přihlášeni</translation>
+<translation id="808488435221187916">Vaše informace jsou k dispozici v Peněžence Crux na každém zařízení, ve kterém jste přihlášeni</translation>
 <translation id="8086015605808120405">Probíhá konfigurace tiskárny <ph name="PRINTER_NAME"/>...</translation>
 <translation id="8086121155774250556">Tato karta sdílí vaši obrazovku</translation>
 <translation id="80866457114322936">{NUM_FILES,plural, =1{Tento soubor je zašifrovaný. Požádejte vlastníka, aby ho dešifroval.}few{Některé z těchto souborů jsou zašifrované. Požádejte vlastníka, aby je dešifroval.}many{Některé z těchto souborů jsou zašifrované. Požádejte vlastníka, aby je dešifroval.}other{Některé z těchto souborů jsou zašifrované. Požádejte vlastníka, aby je dešifroval.}}</translation>
@@ -9259,7 +9259,7 @@ Svůj soubor klíče uchovávejte na bezpečném místě. Budete jej potřebovat
 <translation id="8109991406044913868">Motiv vytvořený pomocí umělé inteligence</translation>
 <translation id="8110393529211831722">Předplatné je nainstalováno pouze na tomto zařízení a není synchronizováno s jinými zařízeními pod vaším účtem. <ph name="LINK_BEGIN"/>Další informace<ph name="LINK_END"/></translation>
 <translation id="8110489095782891123">Stahování seznamu kontaktů…</translation>
-<translation id="8110781914702267195">Pokud chcete spravovat <ph name="BEGIN_LINK1"/>předvolby dat a ochrany soukromí<ph name="END_LINK1"/>, <ph name="BEGIN_LINK2"/>platební metody<ph name="END_LINK2"/> nebo <ph name="BEGIN_LINK3"/>karty<ph name="END_LINK3"/>, jako jsou věrnostní karty, přejděte do Peněženky Brave.</translation>
+<translation id="8110781914702267195">Pokud chcete spravovat <ph name="BEGIN_LINK1"/>předvolby dat a ochrany soukromí<ph name="END_LINK1"/>, <ph name="BEGIN_LINK2"/>platební metody<ph name="END_LINK2"/> nebo <ph name="BEGIN_LINK3"/>karty<ph name="END_LINK3"/>, jako jsou věrnostní karty, přejděte do Peněženky Crux.</translation>
 <translation id="8114925369073821854">Oprávnění k mikrofonu aplikace <ph name="APP_NAME"/></translation>
 <translation id="8116497846156149">Požádej rodiče o schválení</translation>
 <translation id="8118276691321086429"><ph name="PASSWORD_MANAGER_BRAND"/> si pamatuje, jak jste se přihlásili, a když je to možné, přihlásí vás automaticky. Když je tato funkce vypnutá, zobrazuje se pokaždé žádost o potvrzení.</translation>
@@ -9305,10 +9305,10 @@ Svůj soubor klíče uchovávejte na bezpečném místě. Budete jej potřebovat
 <translation id="8146287226035613638">Přidejte a ohodnoťte preferované jazyky. Pokud to bude možné, webové stránky se budou zobrazovat ve vašem preferovaném jazyce. Tyto předvolby jsou synchronizovány s nastavením prohlížeče. <ph name="BEGIN_LINK_LEARN_MORE"/>Další informace<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="4111947778464994812">Pomozte se zlepšováním funkcí a výkonu prohlížeče Crux a systému ChromeOS tím, že budete do Googlu automaticky odesílat zprávy o selhání a údaje o využití.</translation>
 <translation id="8147900440966275470">Byla nalezena <ph name="NUM"/> karta</translation>
-<translation id="814870937590541483">Další akce se soubory na Disku Brave</translation>
+<translation id="814870937590541483">Další akce se soubory na Disku Crux</translation>
 <translation id="8148760431881541277">Omezit přihlášení</translation>
 <translation id="8149596686567059924">Aktualizační balíček se nepodařilo rozbalit.</translation>
-<translation id="932155016683443951">Pokud na telefonu chcete používat svá uložená hesla, stáhněte si Brave pro iOS a přihlaste se ke svému účtu Brave.</translation>
+<translation id="932155016683443951">Pokud na telefonu chcete používat svá uložená hesla, stáhněte si Crux pro iOS a přihlaste se ke svému účtu Crux.</translation>
 <translation id="8150396590017071059">Změnit PIN Správce hesel</translation>
 <translation id="8151057139207656239">Byly zkopírovány podrobnosti o sestavení</translation>
 <translation id="815114315010033526">Použít QR kód</translation>
@@ -9365,7 +9365,7 @@ Svůj soubor klíče uchovávejte na bezpečném místě. Budete jej potřebovat
 <translation id="8199300056570174101">Vlastnosti sítě (služba) a zařízení</translation>
 <translation id="8200772114523450471">Pokračovat</translation>
 <translation id="8202827109322349110">Otevřít v základním editoru</translation>
-<translation id="912225951896594871">Panel Vyhledávání Brave</translation>
+<translation id="912225951896594871">Panel Vyhledávání Crux</translation>
 <translation id="8203152941016626022">Název zařízení pro sdílení nablízko</translation>
 <translation id="8203732864715032075">Odesílat vám oznámení a zapamatovat si tento počítač pro Zprávy. <ph name="LINK_BEGIN"/>Další informace<ph name="LINK_END"/></translation>
 <translation id="8203795194971602413">Kliknutí pravým tlačítkem</translation>
@@ -9601,7 +9601,7 @@ Svůj soubor klíče uchovávejte na bezpečném místě. Budete jej potřebovat
 <translation id="8376451933628734023">Pokud se vás tato webová aplikace snaží přesvědčit, že se jedná o jinou aplikaci, odinstalujte ji.</translation>
 <translation id="8376532149031784008">Opětovné načítání stránky <ph name="DOMAIN"/>…</translation>
 <translation id="8376610503048439696">Rozšíření nainstalovaná administrátorem mohou tento web číst a měnit i nadále</translation>
-<translation id="2790916299775928255">Boční panel Vyhledávání Brave</translation>
+<translation id="2790916299775928255">Boční panel Vyhledávání Crux</translation>
 <translation id="837790003026572432">Odesílání zvuku karty na tomto zařízení není podporováno</translation>
 <translation id="8378714024927312812">Spravováno vaší organizací</translation>
 <translation id="8379988659465232385">Název nesmí být prázdný</translation>
@@ -9640,7 +9640,7 @@ Svůj soubor klíče uchovávejte na bezpečném místě. Budete jej potřebovat
 <translation id="8410133743809404768">Můžete vyhledávat na adresním řádku pomocí slova @history a také na stránce Historie</translation>
 <translation id="8411043186249152291">celá obrazovka</translation>
 <translation id="8412136526970428322">Povoleno oprávnění <ph name="PERMISSION"/> a další (<ph name="COUNT"/>)</translation>
-<translation id="4079543638040839237">Platí <ph name="BEGIN_LINK1"/>smluvní podmínky společnosti Brave<ph name="END_LINK1"/> a <ph name="BEGIN_LINK2"/>upozornění ve věci ochrany soukromí v aplikacích s Gemini<ph name="END_LINK2"/>.</translation>
+<translation id="4079543638040839237">Platí <ph name="BEGIN_LINK1"/>smluvní podmínky společnosti Crux<ph name="END_LINK1"/> a <ph name="BEGIN_LINK2"/>upozornění ve věci ochrany soukromí v aplikacích s Gemini<ph name="END_LINK2"/>.</translation>
 <translation id="3557744942374560988">Chrání před weby, soubory ke stažení a rozšířeními, o kterých je známo, že jsou nebezpečné. Když navštívíte nějaký web, Crux odešle obfuskovanou část adresy URL do Googlu prostřednictvím serveru pro ochranu soukromí, který skryje vaši IP adresu. Pokud web provede něco podezřelého, odešlou se také úplné adresy URL a části obsahu stránky.</translation>
 <translation id="8414396119627470038">Přihlaste se k webu <ph name="SITE_ETLD_PLUS_ONE"/> pomocí účtu <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/></translation>
 <translation id="8415120635186642416">Prozkoumejte cokoli</translation>
@@ -9843,7 +9843,7 @@ Svůj soubor klíče uchovávejte na bezpečném místě. Budete jej potřebovat
 <translation id="8571213806525832805">Poslední 4 týdny</translation>
 <translation id="8571323456914890254">Otevřít v rozděleném zobrazení</translation>
 <translation id="8571687764447439720">Přidat lístek Kerberos</translation>
-<translation id="8572052284359771939">Odesílá adresy URL navštívených webů a malý vzorek obsahu stránek, stažených souborů, aktivity rozšíření a systémových informací do Bezpečného prohlížení Brave k ověření, zda nejsou škodlivé.</translation>
+<translation id="8572052284359771939">Odesílá adresy URL navštívených webů a malý vzorek obsahu stránek, stažených souborů, aktivity rozšíření a systémových informací do Bezpečného prohlížení Crux k ověření, zda nejsou škodlivé.</translation>
 <translation id="8573111744706778015">Zadáním „uo7“ napsat „ươ“</translation>
 <translation id="8574990355410201600">Na webu <ph name="HOST"/> vždy povolit zvuk</translation>
 <translation id="8575286410928791436">Ukončíte podržením kláves <ph name="KEY_EQUIVALENT"/></translation>
@@ -9898,7 +9898,7 @@ Svůj soubor klíče uchovávejte na bezpečném místě. Budete jej potřebovat
 <translation id="8619803522055190423">Stín</translation>
 <translation id="8620206585293032550">Vzhled neaktivních karet</translation>
 <translation id="8621979332865976405">Sdílet celou obrazovku</translation>
-<translation id="6089523089512126744">Režim AI ve Vyhledávání Brave a připojené aplikace</translation>
+<translation id="6565234141488818996">Režim AI ve Vyhledávání Crux a připojené aplikace</translation>
 <translation id="8624944202475729958"><ph name="PROFILE_NAME"/>: <ph name="ERROR_DESCRIPTION"/></translation>
 <translation id="8625124982056504555">Číst sériová čísla zařízení se systémem ChromeOS a komponent</translation>
 <translation id="862542460444371744">Rozšíř&amp;ení</translation>
@@ -9913,7 +9913,7 @@ Svůj soubor klíče uchovávejte na bezpečném místě. Budete jej potřebovat
 <translation id="8631032106121706562">Kopretina</translation>
 <translation id="8632104508818855045">Dříve jste zakázali všechna rozšíření na stránce <ph name="ORIGIN"/></translation>
 <translation id="8633025649649592204">Nedávná aktivita</translation>
-<translation id="423702950449472136">Po prosinci 2022 již na zařízeních s Linuxem nebude možné otevírat staré verze aplikací pro Brave. Můžete si ověřit, zda není k dispozici nová verze.</translation>
+<translation id="423702950449472136">Po prosinci 2022 již na zařízeních s Linuxem nebude možné otevírat staré verze aplikací pro Crux. Můžete si ověřit, zda není k dispozici nová verze.</translation>
 <translation id="8634348081024879304">Virtuální kartu už se službou Google Pay nebudete moci používat. <ph name="BEGIN_LINK"/>Informace o virtuálních kartách<ph name="END_LINK"/></translation>
 <translation id="8634703204743010992">Virtuální klávesnice ChromeOS</translation>
 <translation id="8635399646025169806">Zachovat skupinu karet?</translation>
@@ -9928,7 +9928,7 @@ Svůj soubor klíče uchovávejte na bezpečném místě. Budete jej potřebovat
 <translation id="8642577642520207435">Oprávnění fotoaparátu aplikace <ph name="APP_NAME"/></translation>
 <translation id="8642900771896232685">2 sekundy</translation>
 <translation id="8642947597466641025">Zvětšit text</translation>
-<translation id="6529597483902964581">Soubor <ph name="FILE_NAME"/> může být nebezpečný. Chcete ho odeslat ke kontrole prostřednictvím pokročilé ochrany Brave?</translation>
+<translation id="6529597483902964581">Soubor <ph name="FILE_NAME"/> může být nebezpečný. Chcete ho odeslat ke kontrole prostřednictvím pokročilé ochrany Crux?</translation>
 <translation id="864423554496711319">Zařízení uložená do vašeho účtu</translation>
 <translation id="8644655801811752511">Tento bezpečnostní klíč nelze resetovat. Zkuste tento klíč resetovat ihned po vložení.</translation>
 <translation id="8645354835496065562">I nadále povolovat přístup k senzorům</translation>
@@ -9959,7 +9959,7 @@ Svůj soubor klíče uchovávejte na bezpečném místě. Budete jej potřebovat
 <translation id="8662671328352114214">Připojení k síti <ph name="TYPE"/></translation>
 <translation id="8662795692588422978">Lidé</translation>
 <translation id="8662911384982557515">Změnit domovskou stránku na: <ph name="HOME_PAGE"/></translation>
-<translation id="8662978096466608964">Brave nemůže nastavit tapetu.</translation>
+<translation id="8662978096466608964">Crux nemůže nastavit tapetu.</translation>
 <translation id="8663099077749055505">Vždy blokovat automatické stahování několika souborů u hostitele <ph name="HOST"/></translation>
 <translation id="8664389313780386848">&amp;Zobrazit zdrojový kód stránky</translation>
 <translation id="8665110742939124773">Zadali jste nesprávný přístupový kód. Zkuste to znovu.</translation>
@@ -9987,7 +9987,7 @@ Svůj soubor klíče uchovávejte na bezpečném místě. Budete jej potřebovat
 <translation id="8678538439778360739">Data byla <ph name="TIME"/> zašifrována pomocí heslové fráze pro synchronizaci. Toto šifrování se nevztahuje na platební metody a adresy z Google Pay.</translation>
 <translation id="8678933587484842200">Jak tuto aplikaci chcete spouštět?</translation>
 <translation id="8679054765393461130">Vykreslení seznam výběru sítě povede k častému spouštění vyhledávání sítí Wi-Fi, což může mít nepříznivý dopad na výkon sítě Wi-Fi.</translation>
-<translation id="4251909665067750757">Přihlaste se a synchronizujte záložky, historii, hesla a další nastavení do všech svých zařízení. Budete také automaticky přihlášeni do svých služeb Brave.</translation>
+<translation id="4251909665067750757">Přihlaste se a synchronizujte záložky, historii, hesla a další nastavení do všech svých zařízení. Budete také automaticky přihlášeni do svých služeb Crux.</translation>
 <translation id="8681886425883659911">Na webech, o kterých je známo, že zobrazují rušivé nebo zavádějící reklamy, jsou reklamy blokovány</translation>
 <translation id="8682730193597992579">Tiskárna <ph name="PRINTER_NAME"/> je připojená a připravená</translation>
 <translation id="8683720831806477407">Rozsah aktualizačního programu</translation>
@@ -10249,7 +10249,7 @@ To může zahrnovat informace o nainstalovaném softwaru, souborech, prohlíže
 <translation id="8877448029301136595">[nadřazený adresář]</translation>
 <translation id="8879284080359814990">Zobrazit jako &amp;kartu</translation>
 <translation id="8879921471468674457">Zapamatovat si přihlašovací údaje</translation>
-<translation id="1470846537074844955">Pro&amp;hledat tuto stránku Bravem…</translation>
+<translation id="1470846537074844955">Pro&amp;hledat tuto stránku Cruxm…</translation>
 <translation id="8880054210564666174">Seznam kontaktů se nepodařilo stáhnout. Zkontrolujte připojení k síti a <ph name="LINK_BEGIN"/>zkuste to znovu<ph name="LINK_END"/>.</translation>
 <translation id="8881020143150461183">Zkuste to znovu. Se žádostmi o technickou podporu se obracejte na operátora <ph name="CARRIER_NAME"/>.</translation>
 <translation id="8881641623099832249">V tomto účtu Gemini nelze používat</translation>
@@ -10352,7 +10352,7 @@ To může zahrnovat informace o nainstalovaném softwaru, souborech, prohlíže
 <translation id="8963117664422609631">Přejít do nastavení webu</translation>
 <translation id="8964927371396953727">Pokud chcete používat a ukládat hesla ve svém účtu <ph name="ACCOUNT_EMAIL"/>, ověřte svou totožnost</translation>
 <translation id="8965037249707889821">Zadat staré heslo</translation>
-<translation id="3683930175091707015">Vyvíjíte rozšíření? V dokumentaci pro vývojáře rozšíření prohlížeče Brave si přečtěte, <ph name="BEGIN_LINK"/>Co je nového<ph name="END_LINK"/>.</translation>
+<translation id="3683930175091707015">Vyvíjíte rozšíření? V dokumentaci pro vývojáře rozšíření prohlížeče Crux si přečtěte, <ph name="BEGIN_LINK"/>Co je nového<ph name="END_LINK"/>.</translation>
 <translation id="8967427617812342790">Přidat do seznamu četby</translation>
 <translation id="8968527460726243404">Zapisovač obrazu systému Chrome OS</translation>
 <translation id="8968766641738584599">Uložit kartu</translation>
@@ -10431,7 +10431,7 @@ To může zahrnovat informace o nainstalovaném softwaru, souborech, prohlíže
 <translation id="9011393886518328654">Poznámky k vydání</translation>
 <translation id="9012013036616593083">Gemini momentálně není k dispozici. Zkuste to později.</translation>
 <translation id="9012122671773859802">Při pohybu myši se obrazovku souvisle posouvá</translation>
-<translation id="9012585441087414258">Chrání před weby, soubory ke stažení a rozšířeními, o kterých je známo, že jsou nebezpečné. Pokud stránka provede něco podezřelého, odešlou se adresy URL a části obsahu stránky do Bezpečného prohlížení Brave.</translation>
+<translation id="9012585441087414258">Chrání před weby, soubory ke stažení a rozšířeními, o kterých je známo, že jsou nebezpečné. Pokud stránka provede něco podezřelého, odešlou se adresy URL a části obsahu stránky do Bezpečného prohlížení Crux.</translation>
 <translation id="9014206344398081366">Výukový program čtečky ChromeVox</translation>
 <translation id="9014674417732091912">Přesunuto na řádek <ph name="ROW_NUMBER"/></translation>
 <translation id="9015111999662965458">Kvůli ověření, jestli je tohle zařízení možné bezpečně používat, může vaše organizace potřebovat přístup k informacím o jeho operačním systému, prohlížeči a nastaveních a také o tom, jaký software je v něm nainstalován</translation>
@@ -10475,7 +10475,7 @@ To může zahrnovat informace o nainstalovaném softwaru, souborech, prohlíže
 <translation id="9042827002460091668">Zkontrolujte připojení k internetu a zkuste to znovu</translation>
 <translation id="9042893549633094279">Ochrana soukromí a zabezpečení</translation>
 <translation id="9043264199499366189">Odebírat události systému ChromeOS Flex</translation>
-<translation id="41663655423711542">Kontaktovat podporu Brave pro osoby s postižením</translation>
+<translation id="41663655423711542">Kontaktovat podporu Crux pro osoby s postižením</translation>
 <translation id="9044646465488564462">Připojení k síti se nezdařilo: <ph name="DETAILS"/></translation>
 <translation id="9045160989383249058">Seznam četby byl přesunut na nový postranní panel. Vyzkoušejte si to zde.</translation>
 <translation id="9048745018038487540">Vybrat všechna písma</translation>
@@ -10628,7 +10628,7 @@ Informace o tom, jaká data Crux shromažďuje a proč je shromažďuje, najde
     <ph name="BEGIN_LIST"/>
       <ph name="LIST_ITEM"/>Zkontrolovat síťové kabely, modem a router
       <ph name="LIST_ITEM"/>Znovu se připojit k Wi-Fi
-      <ph name="LIST_ITEM"/>Spustit Diagnostiku připojení Brave
+      <ph name="LIST_ITEM"/>Spustit Diagnostiku připojení Crux
     <ph name="END_LIST"/></translation>
 <translation id="9161172953291434881">Svěříte tomuhle webu své údaje?</translation>
 <translation id="9165856803582999927">Naskenujte tento QR kód fotoaparátem zařízení, ve kterém chcete vytvořit a uložit přístupový klíč pro <ph name="APP_NAME"/></translation>
@@ -10654,13 +10654,13 @@ Informace o tom, jaká data Crux shromažďuje a proč je shromažďuje, najde
 <translation id="9179524979050048593">Uživatelské jméno na přihlašovací obrazovce</translation>
 <translation id="9180380851667544951">Web může sdílet vaši obrazovku</translation>
 <translation id="9180847522826713506">Pokud chcete zobrazit heslo nebo k němu přidat poznámku, klikněte na ikonu klíče</translation>
-<translation id="9183302530794969518">Dokumenty Brave</translation>
+<translation id="9183302530794969518">Dokumenty Crux</translation>
 <translation id="918352324374649435">{COUNT,plural, =1{Aplikace}few{# aplikace}many{# aplikace}other{# aplikací}}</translation>
 <translation id="9185698642371842814">Zeptat se v režimu AI</translation>
 <translation id="9186743636216815027">{NUM_APPS,plural,offset:2 =1{Váš administrátor může pomocí aplikace <ph name="APP0_NAME"/> nahrávat vaši obrazovku. O zahájení nahrávání nebudete informováni.}=2{Váš administrátor může pomocí aplikací <ph name="APP0_NAME"/> a <ph name="APP1_NAME"/> nahrávat vaši obrazovku. O zahájení nahrávání nebudete informováni.}=3{Váš administrátor může pomocí aplikací <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> a 1 další nahrávat vaši obrazovku. O zahájení nahrávání nebudete informováni.}few{Váš administrátor může pomocí aplikací <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> a # dalších nahrávat vaši obrazovku. O zahájení nahrávání nebudete informováni.}many{Váš administrátor může pomocí aplikací <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> a # další nahrávat vaši obrazovku. O zahájení nahrávání nebudete informováni.}other{Váš administrátor může pomocí aplikací <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> a # dalších nahrávat vaši obrazovku. O zahájení nahrávání nebudete informováni.}}</translation>
 <translation id="9187967020623675250">Klávesy se neshodují. Pokud chcete <ph name="RESPONSE"/>, stiskněte libovolnou klávesu.</translation>
 <translation id="9192019773545828776">Poslouchejte hlasovou odezvu, abyste zařízení mohli používat bez sledování obrazovky. U připojeného zařízení je k dispozici braillská odezva. ChromeVox zapnete nebo vypnete stisknutím kláves Ctrl + Alt + Z. K procházení použijte klávesy Hledat + šipka vlevo nebo šipka vpravo. Výběr (aktivaci) provedete stisknutím klávesy Hledat + mezerníku.</translation>
-<translation id="6436745840109002184">Když vaše organizace omezuje ukládání do vašeho účtu Brave, nemůžete sdílet skupiny karet ani se k nim připojovat</translation>
+<translation id="6436745840109002184">Když vaše organizace omezuje ukládání do vašeho účtu Crux, nemůžete sdílet skupiny karet ani se k nim připojovat</translation>
 <translation id="9197456336762295195">Naskenujte tenhle QR kód fotoaparátem zařízení, ve kterém máte přístupový klíč pro google.com</translation>
 <translation id="919840898042157087">Statický pohyb</translation>
 <translation id="9199503643457729322">Kliknutím opustíte Průvodce ochranou soukromí.</translation>
@@ -10740,7 +10740,7 @@ Informace o tom, jaká data Crux shromažďuje a proč je shromažďuje, najde
 <translation id="961856697154696964">Vymazat údaje o prohlížení</translation>
 <translation id="962802172452141067">Strom seznamu záložek</translation>
 <translation id="963000966785016697">Vyhledat obrázek pomocí: <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
-<translation id="964286338916298286">Váš správce IT pro toto zařízení využití promoakcí Brave Goodies zakázal.</translation>
+<translation id="964286338916298286">Váš správce IT pro toto zařízení využití promoakcí Crux Goodies zakázal.</translation>
 <translation id="964790508619473209">Uspořádání obrazovek</translation>
 <translation id="1959581454088301212">Zeptat se Googlu na předchozí kartu: <ph name="TAB_TITLE"/></translation>
 <translation id="2319987523713598165">Nahlásit problém s Crux Cast</translation>
@@ -10748,7 +10748,7 @@ Informace o tom, jaká data Crux shromažďuje a proč je shromažďuje, najde
 <translation id="96756691973639907">Další akce pro <ph name="MODULE_NAME"/></translation>
 <translation id="967624055006145463">Uložená data</translation>
 <translation id="96774243435178359">Spravované tiskárny</translation>
-<translation id="967745417352972504">Pokud chcete přidat nebo spravovat <ph name="BEGIN_LINK_PAYMENT_METHODS"/>platební metody<ph name="END_LINK_PAYMENT_METHODS"/> a <ph name="BEGIN_LINK_PASSES"/>karty<ph name="END_LINK_PASSES"/>, jako jsou věrnostní karty, průkazy totožnosti a nabídky, přejděte do Peněženky Brave.</translation>
+<translation id="967745417352972504">Pokud chcete přidat nebo spravovat <ph name="BEGIN_LINK_PAYMENT_METHODS"/>platební metody<ph name="END_LINK_PAYMENT_METHODS"/> a <ph name="BEGIN_LINK_PASSES"/>karty<ph name="END_LINK_PASSES"/>, jako jsou věrnostní karty, průkazy totožnosti a nabídky, přejděte do Peněženky Crux.</translation>
 <translation id="968000525894980488">Zapněte Služby Google Play.</translation>
 <translation id="968037381421390582">Vl&amp;ožit a vyhledat výraz „<ph name="SEARCH_TERMS"/>“</translation>
 <translation id="969096075394517431">Změnit jazyky</translation>
@@ -10786,7 +10786,7 @@ Informace o tom, jaká data Crux shromažďuje a proč je shromažďuje, najde
 <translation id="995755448277384931">Přidání čísla IBAN</translation>
 <translation id="996250603853062861">Navazování zabezpečeného připojení...</translation>
 <translation id="997143476478634194">Weby, které navštívíte, se automaticky řídí tímto nastavením. Weby obvykle zasílají oznámení, kterými vás informují o mimořádných zprávách nebo zprávách v chatu.</translation>
-<translation id="3285581355655524751">Chcete-li použít Synchronizaci Wi-Fi, zapněte <ph name="LINK1_BEGIN"/>Synchronizaci Chromu<ph name="LINK1_END"/>. <ph name="LINK2_BEGIN"/>Další informace<ph name="LINK2_END"/></translation>
+<translation id="6403455764917686926">Chcete-li použít Synchronizaci Wi-Fi, zapněte <ph name="LINK1_BEGIN"/>Synchronizaci Chromu<ph name="LINK1_END"/>. <ph name="LINK2_BEGIN"/>Další informace<ph name="LINK2_END"/></translation>
 <translation id="998347228911661591">Synchronizujte své skupiny karet</translation>
 <translation id="998747458861718449">&amp;Prozkoumat</translation>
 <translation id="998852291477823323">Nakonfigurované zásady akci nepovolovaly.</translation>

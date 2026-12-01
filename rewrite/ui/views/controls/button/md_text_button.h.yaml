@@ -9,7 +9,7 @@ substitutions:
   - description: |
       Rename MdTextButton to MdTextButton_ChromiumImpl
 
-      This allows us to provide a Brave-specific implementation of MdTextButton.
+      This allows us to provide a Crux-specific implementation of MdTextButton.
     rename_class:
       class_name: MdTextButton
       rename: MdTextButton_ChromiumImpl

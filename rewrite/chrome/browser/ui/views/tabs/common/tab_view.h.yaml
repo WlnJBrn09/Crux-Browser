@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |
-      Add a dummy implementation of IsTabMuteIndicatorNotClickable, as Brave
+      Add a dummy implementation of IsTabMuteIndicatorNotClickable, as Crux
       extended AlertIndicatorButton::Delegate.
     add_to_public:
       class_name: TabView

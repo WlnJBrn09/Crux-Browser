@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BASE_APPLE_BASE_VALUE_BRIDGE_PRIVATE_H_
-#define BRAVE_BASE_APPLE_BASE_VALUE_BRIDGE_PRIVATE_H_
+#ifndef CRUX_BASE_APPLE_BASE_VALUE_BRIDGE_PRIVATE_H_
+#define CRUX_BASE_APPLE_BASE_VALUE_BRIDGE_PRIVATE_H_
 
 #include "base/values.h"
-#include "brave/base/apple/base_value_bridge.h"
+#include "crux/base/apple/base_value_bridge.h"
 
 @class BaseValueBridge;
 
-namespace brave {
+namespace crux {
 
 // Clone the contents of a `base::Value` whos type is `base::Value::Type::LIST`
 // into an Obj-C NSArray container. Any types found within the `base::Value`
@@ -41,11 +41,11 @@ NSDictionary<NSString*, BaseValueBridge*>* NSDictionaryFromBaseValueDict(
 base::DictValue BaseValueDictFromNSDictionary(
     NSDictionary<NSString*, BaseValueBridge*>*);
 
-}  // namespace brave
+}  // namespace crux
 
 @interface BaseValueBridge (Private)
 - (instancetype)initWithValue:(const base::Value)value;
 - (base::Value)value;
 @end
 
-#endif  // BRAVE_BASE_APPLE_BASE_VALUE_BRIDGE_PRIVATE_H_
+#endif  // CRUX_BASE_APPLE_BASE_VALUE_BRIDGE_PRIVATE_H_

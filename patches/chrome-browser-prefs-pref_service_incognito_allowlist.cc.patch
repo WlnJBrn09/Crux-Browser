@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/prefs/pref_service_incognito_allowlist.cc b/chrome/browser/prefs/pref_service_incognito_allowlist.cc
-index 3327b344e32835fcf4f43a5f6cd57a72d6b15ac8..37faf0c0fdb5885a0cf2ebe0343b02fe2b11fab2 100644
+index 3327b344e32835fcf4f43a5f6cd57a72d6b15ac8..c0266b9d37eba7eb7d16e3135e96094a1b1288cc 100644
 --- a/chrome/browser/prefs/pref_service_incognito_allowlist.cc
 +++ b/chrome/browser/prefs/pref_service_incognito_allowlist.cc
 @@ -226,10 +226,16 @@ const char* const kPersistentPrefNames[] = {
@@ -12,7 +12,7 @@ index 3327b344e32835fcf4f43a5f6cd57a72d6b15ac8..37faf0c0fdb5885a0cf2ebe0343b02fe
                     std::end(kPersistentPrefNames));
    return allowlist;
 +  }();
-+  for (auto pref : brave::GetBravePersistentPrefNames()) {
++  for (auto pref : crux::GetCruxPersistentPrefNames()) {
 +    result.push_back(pref.data());
 +  }
 +  return result;

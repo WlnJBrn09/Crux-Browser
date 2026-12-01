@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/focus_mode/focus_mode_utils.h"
+#include "crux/browser/ui/focus_mode/focus_mode_utils.h"
 
 #include "base/feature_list.h"
-#include "brave/browser/ui/focus_mode/focus_mode_controller.h"
-#include "brave/browser/ui/focus_mode/focus_mode_features.h"
+#include "crux/browser/ui/focus_mode/focus_mode_controller.h"
+#include "crux/browser/ui/focus_mode/focus_mode_features.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 
 bool BrowserSupportsFocusMode(const BrowserWindowInterface* browser) {
-  return base::FeatureList::IsEnabled(features::kBraveFocusMode) && browser &&
+  return base::FeatureList::IsEnabled(features::kCruxFocusMode) && browser &&
          browser->GetType() == BrowserWindowInterface::TYPE_NORMAL;
 }
 

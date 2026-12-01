@@ -3,13 +3,13 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ai_chat/ai_chat_agent_profile_helper.h"
+#include "crux/browser/ai_chat/ai_chat_agent_profile_helper.h"
 
 #include "base/path_service.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/constants/brave_constants.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/constants/crux_constants.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile_manager.h"
 #include "chrome/common/chrome_paths.h"
@@ -22,7 +22,7 @@
 #include "chrome/browser/ui/side_panel/side_panel_ui.h"
 #endif
 
-static_assert(BUILDFLAG(ENABLE_BRAVE_AI_CHAT_AGENT_PROFILE));
+static_assert(BUILDFLAG(ENABLE_CRUX_AI_CHAT_AGENT_PROFILE));
 
 namespace ai_chat {
 
@@ -80,7 +80,7 @@ void OpenBrowserWindowForAIChatAgentProfileWithCallback(
   // a harcoded path for the profile, use an attribute instead.
   base::FilePath profile_path =
       base::PathService::CheckedGet(chrome::DIR_USER_DATA);
-  profile_path = profile_path.Append(brave::kAIChatAgentProfileDir);
+  profile_path = profile_path.Append(crux::kAIChatAgentProfileDir);
 
   g_browser_process->profile_manager()->CreateProfileAsync(
       profile_path,

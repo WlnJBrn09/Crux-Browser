@@ -3,19 +3,19 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/ai_chat/core/common/buildflags/buildflags.gni")
+import("//crux/components/ai_chat/core/common/buildflags/buildflags.gni")
 
 source_set("autocomplete") {
   sources = [
-    "brave_autocomplete_scheme_classifier.cc",
-    "brave_autocomplete_scheme_classifier.h",
+    "crux_autocomplete_scheme_classifier.cc",
+    "crux_autocomplete_scheme_classifier.h",
   ]
 
   public_deps = [ "//chrome/browser/autocomplete" ]
 
   deps = [
     "//base",
-    "//brave/components/constants",
+    "//crux/components/constants",
     "//chrome/browser/profiles:profile",
     "//components/prefs",
   ]
@@ -26,12 +26,12 @@ source_set("unit_tests") {
   sources = [ "chrome_autocomplete_provider_client_unittest.cc" ]
   deps = [
     "//base/test:test_support",
-    "//brave/components/ai_chat/core/common/buildflags",
+    "//crux/components/ai_chat/core/common/buildflags",
     "//components/omnibox/browser",
     "//testing/gtest",
   ]
 
   if (enable_ai_chat) {
-    deps += [ "//brave/components/ai_chat/core/common" ]
+    deps += [ "//crux/components/ai_chat/core/common" ]
   }
 }

@@ -6,7 +6,7 @@
 #include <memory>
 
 #include "base/test/metrics/histogram_tester.h"
-#include "brave/components/misc_metrics/menu_metrics.h"
+#include "crux/components/misc_metrics/menu_metrics.h"
 #include "components/prefs/testing_pref_service.h"
 #include "content/public/test/browser_task_environment.h"
 #include "testing/gtest/include/gtest/gtest.h"
@@ -43,16 +43,16 @@ TEST_F(MenuMetricsUnitTest, MostFrequent) {
   histogram_tester_.ExpectUniqueSample(kFrequentMenuGroupHistogramName, 0, 3);
 
   for (size_t i = 0; i < 2; i++) {
-    menu_metrics_->RecordMenuGroupAction(MenuGroup::kBraveFeatures);
+    menu_metrics_->RecordMenuGroupAction(MenuGroup::kCruxFeatures);
   }
 
   histogram_tester_.ExpectUniqueSample(kFrequentMenuGroupHistogramName, 0, 5);
 
   for (size_t i = 0; i < 2; i++) {
-    menu_metrics_->RecordMenuGroupAction(MenuGroup::kBraveFeatures);
+    menu_metrics_->RecordMenuGroupAction(MenuGroup::kCruxFeatures);
   }
 
-  // "brave features" is the most frequent with a max count of 4
+  // "crux features" is the most frequent with a max count of 4
   histogram_tester_.ExpectBucketCount(kFrequentMenuGroupHistogramName, 1, 2);
 
   for (size_t i = 0; i < 3; i++) {
@@ -70,10 +70,10 @@ TEST_F(MenuMetricsUnitTest, MostFrequent) {
   histogram_tester_.ExpectBucketCount(kFrequentMenuGroupHistogramName, 2, 1);
 
   for (size_t i = 0; i < 2; i++) {
-    menu_metrics_->RecordMenuGroupAction(MenuGroup::kBraveFeatures);
+    menu_metrics_->RecordMenuGroupAction(MenuGroup::kCruxFeatures);
   }
 
-  // "brave features" is the most frequent with a max count of 6
+  // "crux features" is the most frequent with a max count of 6
   histogram_tester_.ExpectBucketCount(kFrequentMenuGroupHistogramName, 2, 1);
   histogram_tester_.ExpectBucketCount(kFrequentMenuGroupHistogramName, 1, 8);
 }
@@ -83,7 +83,7 @@ TEST_F(MenuMetricsUnitTest, MostFrequentWithReset) {
     menu_metrics_->RecordMenuGroupAction(MenuGroup::kTabWindow);
   }
   for (size_t i = 0; i < 3; i++) {
-    menu_metrics_->RecordMenuGroupAction(MenuGroup::kBraveFeatures);
+    menu_metrics_->RecordMenuGroupAction(MenuGroup::kCruxFeatures);
   }
 
   histogram_tester_.ExpectBucketCount(kFrequentMenuGroupHistogramName, 1, 2);

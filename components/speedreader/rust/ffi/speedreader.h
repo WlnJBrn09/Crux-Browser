@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_SPEEDREADER_RUST_FFI_SPEEDREADER_H_
-#define BRAVE_COMPONENTS_SPEEDREADER_RUST_FFI_SPEEDREADER_H_
+#ifndef CRUX_COMPONENTS_SPEEDREADER_RUST_FFI_SPEEDREADER_H_
+#define CRUX_COMPONENTS_SPEEDREADER_RUST_FFI_SPEEDREADER_H_
 
 #include <memory>
 #include <string>
 
 #include "base/memory/raw_ptr.h"
-#include "brave/components/speedreader/rust/ffi/speedreader_ffi.h"
+#include "crux/components/speedreader/rust/ffi/speedreader_ffi.h"
 
 #if defined(SPEEDREADER_SHARED_LIBRARY)
 #if defined(WIN32)
@@ -102,4 +102,4 @@ class SPEEDREADER_EXPORT SpeedReader {
 
 }  // namespace speedreader
 
-#endif  // BRAVE_COMPONENTS_SPEEDREADER_RUST_FFI_SPEEDREADER_H_
+#endif  // CRUX_COMPONENTS_SPEEDREADER_RUST_FFI_SPEEDREADER_H_

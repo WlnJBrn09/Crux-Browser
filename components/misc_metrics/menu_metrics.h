@@ -3,15 +3,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_MISC_METRICS_MENU_METRICS_H_
-#define BRAVE_COMPONENTS_MISC_METRICS_MENU_METRICS_H_
+#ifndef CRUX_COMPONENTS_MISC_METRICS_MENU_METRICS_H_
+#define CRUX_COMPONENTS_MISC_METRICS_MENU_METRICS_H_
 
 #include <optional>
 #include <utility>
 
 #include "base/memory/raw_ptr.h"
 #include "base/timer/wall_clock_timer.h"
-#include "brave/components/time_period_storage/weekly_storage.h"
+#include "crux/components/time_period_storage/weekly_storage.h"
 
 class PrefRegistrySimple;
 class PrefService;
@@ -20,15 +20,15 @@ namespace misc_metrics {
 
 enum class MenuGroup {
   kTabWindow,
-  kBraveFeatures,
+  kCruxFeatures,
   kBrowserViews,
 };
 
 inline constexpr char kFrequentMenuGroupHistogramName[] =
-    "Brave.Toolbar.FrequentMenuGroup";
+    "Crux.Toolbar.FrequentMenuGroup";
 inline constexpr char kMenuDismissRateHistogramName[] =
-    "Brave.Toolbar.MenuDismissRate";
-inline constexpr char kMenuOpensHistogramName[] = "Brave.Toolbar.MenuOpens";
+    "Crux.Toolbar.MenuDismissRate";
+inline constexpr char kMenuOpensHistogramName[] = "Crux.Toolbar.MenuOpens";
 
 class MenuMetrics {
  public:
@@ -44,7 +44,7 @@ class MenuMetrics {
   // for the following P3A question:
   // What menu functionality group do you use the most?
   // 0. Tab & window actions (new tab/new window)
-  // 1. Brave features (Wallet, Rewards, Sync)
+  // 1. Crux features (Wallet, Rewards, Sync)
   // 2. Browser views (History, Bookmarks, Extensions, Settings)
   void RecordMenuGroupAction(MenuGroup group);
 
@@ -78,4 +78,4 @@ class MenuMetrics {
 
 }  // namespace misc_metrics
 
-#endif  // BRAVE_COMPONENTS_MISC_METRICS_MENU_METRICS_H_
+#endif  // CRUX_COMPONENTS_MISC_METRICS_MENU_METRICS_H_

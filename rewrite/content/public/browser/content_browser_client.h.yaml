@@ -11,12 +11,12 @@ substitutions:
   - description: |
       Declare `ContentBrowserClient::CreateWebSocketWithFrameId()`.
 
-      Brave intercepts SharedWorker and ServiceWorker WebSocket handshakes,
+      Crux intercepts SharedWorker and ServiceWorker WebSocket handshakes,
       which have no `RenderFrameHost` (crbug.com/40195467), so `CreateWebSocket`
       alone gives the embedder no way to resolve the `BrowserContext` or the
       per-site Shields settings. This sibling also carries the initiator
       renderer's process id and origin. The default implementation in
-      `brave/chromium_src/content/public/browser/content_browser_client.cc`
+      `crux/chromium_src/content/public/browser/content_browser_client.cc`
       drops both and forwards to `CreateWebSocket`, so embedders that don't
       care are unaffected. Drop this once upstream proxies frameless requests
       itself.

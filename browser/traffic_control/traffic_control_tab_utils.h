@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_TRAFFIC_CONTROL_TRAFFIC_CONTROL_TAB_UTILS_H_
-#define BRAVE_BROWSER_TRAFFIC_CONTROL_TRAFFIC_CONTROL_TAB_UTILS_H_
+#ifndef CRUX_BROWSER_TRAFFIC_CONTROL_TRAFFIC_CONTROL_TAB_UTILS_H_
+#define CRUX_BROWSER_TRAFFIC_CONTROL_TRAFFIC_CONTROL_TAB_UTILS_H_
 
 #include "ui/base/page_transition_types.h"
 
@@ -33,4 +33,4 @@ bool IsNewTabNavigation(content::WebContents* web_contents);
 
 }  // namespace traffic_control
 
-#endif  // BRAVE_BROWSER_TRAFFIC_CONTROL_TRAFFIC_CONTROL_TAB_UTILS_H_
+#endif  // CRUX_BROWSER_TRAFFIC_CONTROL_TRAFFIC_CONTROL_TAB_UTILS_H_

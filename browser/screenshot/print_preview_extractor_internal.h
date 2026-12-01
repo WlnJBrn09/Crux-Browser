@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_SCREENSHOT_PRINT_PREVIEW_EXTRACTOR_INTERNAL_H_
-#define BRAVE_BROWSER_SCREENSHOT_PRINT_PREVIEW_EXTRACTOR_INTERNAL_H_
+#ifndef CRUX_BROWSER_SCREENSHOT_PRINT_PREVIEW_EXTRACTOR_INTERNAL_H_
+#define CRUX_BROWSER_SCREENSHOT_PRINT_PREVIEW_EXTRACTOR_INTERNAL_H_
 
 #include <cstddef>
 #include <cstdint>
@@ -19,8 +19,8 @@
 #include "base/memory/weak_ptr.h"
 #include "base/types/expected.h"
 #include "base/unguessable_token.h"
-#include "brave/browser/screenshot/print_preview_extractor.h"
-#include "brave/services/printing/public/mojom/pdf_to_bitmap_converter.mojom.h"
+#include "crux/browser/screenshot/print_preview_extractor.h"
+#include "crux/services/printing/public/mojom/pdf_to_bitmap_converter.mojom.h"
 #include "chrome/browser/profiles/profile.h"
 #include "components/printing/common/print.mojom.h"
 #include "components/services/print_compositor/public/mojom/print_compositor.mojom.h"
@@ -182,4 +182,4 @@ class PrintPreviewExtractorInternal : public PrintPreviewExtractor::Extractor,
 
 }  // namespace screenshot
 
-#endif  // BRAVE_BROWSER_SCREENSHOT_PRINT_PREVIEW_EXTRACTOR_INTERNAL_H_
+#endif  // CRUX_BROWSER_SCREENSHOT_PRINT_PREVIEW_EXTRACTOR_INTERNAL_H_

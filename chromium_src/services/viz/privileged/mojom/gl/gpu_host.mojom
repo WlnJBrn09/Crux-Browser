@@ -5,7 +5,7 @@
 
 module viz.mojom;
 
-[BraveExtend]
+[CruxExtend]
 interface GpuHost {
   // Added to check GPU's executable path spoofing works.
   [EnableIf=is_win]

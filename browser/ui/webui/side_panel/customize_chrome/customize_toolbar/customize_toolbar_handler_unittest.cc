@@ -7,7 +7,7 @@
 
 #include "base/functional/bind.h"
 #include "base/test/mock_callback.h"
-#include "brave/browser/ui/webui/side_panel/customize_chrome/customize_toolbar/brave_action.h"
+#include "crux/browser/ui/webui/side_panel/customize_chrome/customize_toolbar/crux_action.h"
 #include "chrome/browser/ui/webui/side_panel/customize_chrome/customize_toolbar/customize_toolbar.mojom.h"
 #include "chrome/test/base/testing_profile.h"
 #include "components/sync_preferences/testing_pref_service_syncable.h"
@@ -89,16 +89,16 @@ class CustomizeToolbarHandlerUnitTest : public testing::Test {
 };
 
 TEST_F(CustomizeToolbarHandlerUnitTest,
-       OnBraveActionPinnedChanged_ShouldBeCalledWhenPrefsChanged) {
-  for (const auto& [id, brave_action] : kBraveActions) {
+       OnCruxActionPinnedChanged_ShouldBeCalledWhenPrefsChanged) {
+  for (const auto& [id, crux_action] : kCruxActions) {
     const bool pinned =
-        GetTestingPrefService()->GetBoolean(brave_action->pref_name);
+        GetTestingPrefService()->GetBoolean(crux_action->pref_name);
     EXPECT_CALL(mock_page_, SetActionPinned(id, !pinned));
-    GetTestingPrefService()->SetBoolean(brave_action->pref_name, !pinned);
+    GetTestingPrefService()->SetBoolean(crux_action->pref_name, !pinned);
   }
 }
 
-TEST_F(CustomizeToolbarHandlerUnitTest, YourChromeLabelShouldBeBraveMenu) {
+TEST_F(CustomizeToolbarHandlerUnitTest, YourChromeLabelShouldBeCruxMenu) {
   handler_->ListCategories(base::BindOnce(
       [](std::vector<side_panel::customize_chrome::mojom::CategoryPtr>
              categories) {
@@ -113,7 +113,7 @@ TEST_F(CustomizeToolbarHandlerUnitTest, YourChromeLabelShouldBeBraveMenu) {
       }));
 }
 
-TEST_F(CustomizeToolbarHandlerUnitTest, PinAction_TogglesBraveActionPref) {
+TEST_F(CustomizeToolbarHandlerUnitTest, PinAction_TogglesCruxActionPref) {
   // kShowAddBookmarkButton is pinned by default, so pinning it again should
   // be a no-op on the pref, and unpinning it should set the pref to false.
   ASSERT_TRUE(
@@ -130,7 +130,7 @@ TEST_F(CustomizeToolbarHandlerUnitTest, PinAction_TogglesBraveActionPref) {
 }
 
 TEST_F(CustomizeToolbarHandlerUnitTest,
-       GetIsCustomized_TrueWhenBraveActionPrefChanged) {
+       GetIsCustomized_TrueWhenCruxActionPrefChanged) {
   base::MockCallback<CustomizeToolbarHandler::GetIsCustomizedCallback> callback;
 
   EXPECT_CALL(callback, Run(false));
@@ -142,7 +142,7 @@ TEST_F(CustomizeToolbarHandlerUnitTest,
   handler_->GetIsCustomized(callback.Get());
 }
 
-TEST_F(CustomizeToolbarHandlerUnitTest, ResetToDefault_ClearsBraveActionPrefs) {
+TEST_F(CustomizeToolbarHandlerUnitTest, ResetToDefault_ClearsCruxActionPrefs) {
   EXPECT_CALL(mock_page_, SetActionPinned(kShowAddBookmarkButton.id, false));
   handler_->PinAction(kShowAddBookmarkButton.id, /*pin=*/false);
   ASSERT_FALSE(

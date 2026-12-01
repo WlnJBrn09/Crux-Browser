@@ -135,7 +135,7 @@ Otvorite <ph name="GOOGLE_PASSWORD_MANAGER"/> da bilo kada provjerite lozinke.</
 <translation id="1085340215550339505">Da pravovremeno predlaže promjene lozinke, sadržaj i URL-ovi stranica koje posjećujete se mogu obrađivati u privatnom prostoru u oblaku</translation>
 <translation id="1085558727130096638">Pridružite se grupi kartica koju koriste <ph name="OWNER_FIRST_NAME"/> i još <ph name="NUM_OTHER_MEMBERS"/> osoba</translation>
 <translation id="1085618740036066768">Stavka <ph name="ITEM"/> nije odabrana. <ph name="INDEX"/>. od <ph name="COUNT"/>. Odabir pritiskom na tipke za pretraživanje i razmak.</translation>
-<translation id="1086486568852410168">Pretraži putem Brave Objektiva</translation>
+<translation id="1086486568852410168">Pretraži putem Crux Objektiva</translation>
 <translation id="1090126737595388931">Nema aplikacija koje rade u pozadini</translation>
 <translation id="109038914521989341">Unesite razlog kopiranja ovih podataka:</translation>
 <translation id="1090541560108055381">Prije uparivanja, provjerite je li ovaj kôd prikazan na oba uređaja</translation>
@@ -161,7 +161,7 @@ Otvorite <ph name="GOOGLE_PASSWORD_MANAGER"/> da bilo kada provjerite lozinke.</
 <translation id="1110155001042129815">Sačekaj</translation>
 <translation id="1110965959145884739">Odaberite koje jezike želite instalirati na ovaj uređaj. Fajlovi za jezik se dijele između korisnika da se uštedi prostor na disku. <ph name="BEGIN_LINK_LEARN_MORE"/>Saznajte više<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="111168944932507021">Fokusiraj grupu kartica</translation>
-<translation id="1112227834592480032">Odaberite dugme Brave Objektiva, a zatim kliknite i prevucite preko problema</translation>
+<translation id="1112227834592480032">Odaberite dugme Crux Objektiva, a zatim kliknite i prevucite preko problema</translation>
 <translation id="1112420131909513020">Kartica u pozadini koristi bluetooth</translation>
 <translation id="1112998165730922436">Emitiranje je pauzirano</translation>
 <translation id="1114102982691049955"><ph name="PRINTER_MANUFACTURER"/> <ph name="PRINTER_MODEL"/> (USB)</translation>
@@ -187,7 +187,7 @@ Otvorite <ph name="GOOGLE_PASSWORD_MANAGER"/> da bilo kada provjerite lozinke.</
 <translation id="1128591060186966949">Uređivanje pretraživača</translation>
 <translation id="1129348283834595293">Cyberpunk</translation>
 <translation id="1129420403709586868">Pregledajte fotografije i medijski sadržaj telefona</translation>
-<translation id="3124093716955985063">Pitajte Brave o ovoj slici</translation>
+<translation id="3124093716955985063">Pitajte Crux o ovoj slici</translation>
 <translation id="1129850422003387628">Upravljajte aplikacijama</translation>
 <translation id="1130116586186908674">Kreiraj podijeljeni prikaz</translation>
 <translation id="1130589222747246278"><ph name="WINDOW_TITLE"/> – dio grupe <ph name="GROUP_NAME"/></translation>
@@ -225,7 +225,7 @@ Otvorite <ph name="GOOGLE_PASSWORD_MANAGER"/> da bilo kada provjerite lozinke.</
 <translation id="2677077244135067027">Cruxov program Napredne zaštite</translation>
 <translation id="1153802775114315167">Počnite koristiti ekstenzije</translation>
 <translation id="1155816283571436363">Povezivanje s telefonom</translation>
-<translation id="3265387852639842086">Zatvorite bočnu ploču Brave Pretraživanja</translation>
+<translation id="3265387852639842086">Zatvorite bočnu ploču Crux Pretraživanja</translation>
 <translation id="1158080958325422608">Promijeni u velika slova</translation>
 <translation id="1313576820583665285">Gemini u Cruxu</translation>
 <translation id="1159879754517035595">Upravljajte postavkama ekstenzije</translation>
@@ -243,7 +243,7 @@ Otvorite <ph name="GOOGLE_PASSWORD_MANAGER"/> da bilo kada provjerite lozinke.</
 <translation id="1167008614036441342">Kartica je uklonjena jer je niste koristili u posljednje vrijeme</translation>
 <translation id="1168020859489941584">Otvara se za <ph name="TIME_REMAINING"/>...</translation>
 <translation id="1168704243733734901"><ph name="INDEX"/>. nedavna AI tema; predmet: <ph name="SUBJECT"/>; stil: <ph name="STYLE"/>; raspoloženje: <ph name="MOOD"/>.</translation>
-<translation id="3650394793235683541">Pitajte Brave o prethodnoj stranici</translation>
+<translation id="3650394793235683541">Pitajte Crux o prethodnoj stranici</translation>
 <translation id="116896278675803795">Automatski promijeni jezik da se podudara s odabranim sadržajem</translation>
 <translation id="1169496364218149825">{NUM_SITES,plural, =1{Završen je pregled 1 web lokacije}one{Završen je pregled {NUM_SITES} web lokacije}few{Završen je pregled {NUM_SITES} web lokacije}other{Završen je pregled {NUM_SITES} web lokacija}}</translation>
 <translation id="1171515578268894665"><ph name="ORIGIN"/> se želi povezati na HID uređaj</translation>
@@ -252,7 +252,7 @@ Otvorite <ph name="GOOGLE_PASSWORD_MANAGER"/> da bilo kada provjerite lozinke.</
 <translation id="1173332155861271669">Detalji o pružaocu Passpointa</translation>
 <translation id="1173894706177603556">Promijeni naziv</translation>
 <translation id="1174073918202301297">Prečica je dodana</translation>
-<translation id="4720923867206970346">Vaša veza je uvijek sigurna osim ako vas Brave ne obavijesti o suprotnom</translation>
+<translation id="4720923867206970346">Vaša veza je uvijek sigurna osim ako vas Crux ne obavijesti o suprotnom</translation>
 <translation id="5406524350816866271">Idite u Crux</translation>
 <translation id="1175131936083782305">Administrator je onemogućio ovu funkciju.</translation>
 <translation id="1175277108283187866">Posjetite web lokaciju ili pokrenite pretraživanje u traci za adresu</translation>
@@ -264,7 +264,7 @@ Otvorite <ph name="GOOGLE_PASSWORD_MANAGER"/> da bilo kada provjerite lozinke.</
 <translation id="1177548198167638471">Ne pitaj ponovo</translation>
 <translation id="1177863135347784049">Prilagođeno</translation>
 <translation id="1178093605842850860">Dozvoljeno joj je da čita i mijenja web lokaciju</translation>
-<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Kartice se dijele radi relevantnijih odgovora.<ph name="END_BOLD"/> Brave koristi sadržaj i URL otvorene kartice kada pokrenete novi chat. Možete promijeniti ovu postavku bilo kada.</translation>
+<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Kartice se dijele radi relevantnijih odgovora.<ph name="END_BOLD"/> Crux koristi sadržaj i URL otvorene kartice kada pokrenete novi chat. Možete promijeniti ovu postavku bilo kada.</translation>
 <translation id="1178581264944972037">Pauziraj</translation>
 <translation id="117916940443676133">Vaš sigurnosni ključ nije zaštićen PIN-om. Za upravljanje podacima za prijavu, najprije kreirajte PIN.</translation>
 <translation id="1179400851034021914">IBAN nije važeći</translation>
@@ -381,8 +381,8 @@ Otvorite <ph name="GOOGLE_PASSWORD_MANAGER"/> da bilo kada provjerite lozinke.</
 <translation id="1264781984427545059">{NUM_SITES,plural, =1{Pronađena je 1 web lokacija s mnogo obavještenja}one{Pronađena je {NUM_SITES} web lokacija s mnogo obavještenja}few{Pronađene su {NUM_SITES} web lokacije s mnogo obavještenja}other{Pronađeno je {NUM_SITES} web lokacija s mnogo obavještenja}}</translation>
 <translation id="1264956950255940376">Škiljenje lijevim okom</translation>
 <translation id="1265094893042958831">Generiranje prijedloga za ovu stranicu…</translation>
-<translation id="1220306721041152328">Vaše aplikacije i postavke će se sinhronizirati na svim ChromeOS Flex uređajima na kojima ste prijavljeni putem Brave računa. Za opcije sinhronizacije preglednika idite na <ph name="LINK_BEGIN"/>postavke Bravea<ph name="LINK_END"/>.</translation>
-<translation id="1267081565119405990">Nakon snimanja ili pretraživanja ekrana prikažite više radnji kao što su dodavanje na Kalendar, kreiranje Brave dokumenata i drugo</translation>
+<translation id="1220306721041152328">Vaše aplikacije i postavke će se sinhronizirati na svim ChromeOS Flex uređajima na kojima ste prijavljeni putem Crux računa. Za opcije sinhronizacije preglednika idite na <ph name="LINK_BEGIN"/>postavke Cruxa<ph name="LINK_END"/>.</translation>
+<translation id="1267081565119405990">Nakon snimanja ili pretraživanja ekrana prikažite više radnji kao što su dodavanje na Kalendar, kreiranje Crux dokumenata i drugo</translation>
 <translation id="126710816202626562">Jezik prijevoda:</translation>
 <translation id="1267649802567297774"><ph name="INDEX"/>. generirana slika; predmet: <ph name="SUBJECT"/>; stil: <ph name="STYLE"/>; raspoloženje: <ph name="MOOD"/>.</translation>
 <translation id="126768002343224824">16 x</translation>
@@ -404,7 +404,7 @@ Otvorite <ph name="GOOGLE_PASSWORD_MANAGER"/> da bilo kada provjerite lozinke.</
 <translation id="1282689009629709205">Galerija vještina</translation>
 <translation id="1284277788676816155">Nemoj dozvoliti pohranjivanje podataka</translation>
 <translation id="1285320974508926690">Nikada ne prevodi ovu web lokaciju</translation>
-<translation id="1285484354230578868">Pohranite podatke na svoj račun na Brave Disku</translation>
+<translation id="1285484354230578868">Pohranite podatke na svoj račun na Crux Disku</translation>
 <translation id="1285625592773741684">Trenutna postavka prijenosa podataka je Prijenos podataka na mobilnoj mreži</translation>
 <translation id="1285815028662278915">Prijenos podataka na mobilnoj mreži možda ne podržava pristupnu tačku. <ph name="BEGIN_LINK_LEARN_MORE"/>Saznajte više<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="1286901453440314450">Nepouzdani certifikati</translation>
@@ -507,7 +507,7 @@ Otvorite <ph name="GOOGLE_PASSWORD_MANAGER"/> da bilo kada provjerite lozinke.</
 <translation id="1378613616312864539"><ph name="NAME"/> kontrolira ovu postavku</translation>
 <translation id="1378715594598306389">Prikaz više kartica</translation>
 <translation id="1380028686461971526">Automatski se poveži s mrežom</translation>
-<translation id="3390076845266164299">Govor na jeziku <ph name="LANGUAGE"/> se šalje Braveu na obradu</translation>
+<translation id="3390076845266164299">Govor na jeziku <ph name="LANGUAGE"/> se šalje Cruxu na obradu</translation>
 <translation id="138181280295369883">Prijavite se da dobijate sačuvane informacije i druge stavke na svim svojim uređajima</translation>
 <translation id="1382174183118245544">Brojevi kreditnih kartica</translation>
 <translation id="1383065744946263511">Zakači na alatnu traku</translation>
@@ -515,7 +515,7 @@ Otvorite <ph name="GOOGLE_PASSWORD_MANAGER"/> da bilo kada provjerite lozinke.</
 <translation id="1383597849754832576">Nije moguće preuzeti fajlove govora. Pokušajte ponovo kasnije.</translation>
 <translation id="1383861834909034572">Otvara se nakon završetka</translation>
 <translation id="1383876407941801731">Traži</translation>
-<translation id="6782559435608225642">Ponudi Brave Prevodioca za web lokacije na drugim jezicima</translation>
+<translation id="8524475968826094866">Ponudi Crux Prevodioca za web lokacije na drugim jezicima</translation>
 <translation id="1384959399684842514">Preuzimanje je pauzirano</translation>
 <translation id="1386966479075994683">Proširivanje kartica</translation>
 <translation id="1388253969141979417">Dozvoljeno je korištenje vašeg mikrofona</translation>
@@ -677,7 +677,7 @@ Otvorite <ph name="GOOGLE_PASSWORD_MANAGER"/> da bilo kada provjerite lozinke.</
 <translation id="151501797353681931">Uvezeno iz preglednika Safari</translation>
 <translation id="2105853210427947841">Da emitirate pomoću kôda, uključite postavke sinhronizacije u pregledniku Crux</translation>
 <translation id="1521442365706402292">Upravljaj potvrdama</translation>
-<translation id="1521655867290435174">Brave Tabele</translation>
+<translation id="1521655867290435174">Crux Tabele</translation>
 <translation id="1521933835545997395">Povezano je s Android telefonom</translation>
 <translation id="1523279371236772909">Pregledano u proteklom mjesecu</translation>
 <translation id="1523978563989812243">Programi za pretvaranje teksta u govor</translation>
@@ -698,7 +698,7 @@ Otvorite <ph name="GOOGLE_PASSWORD_MANAGER"/> da bilo kada provjerite lozinke.</
 <translation id="1535753739390684432">Slušajte određeni tekst koji se čita naglas. Najprije odaberite ikonu Odaberite za govor na dnu ekrana, a zatim istaknite tekst.</translation>
 <translation id="1536754031901697553">Prekidanje veze…</translation>
 <translation id="1536883206862903762">Ovim će se onemogućiti ekstenzije i postavke vratiti na sigurne zadane. Zadržat će se kartice, fajlovi i kolačići. <ph name="LINK_BEGIN"/>Saznajte više<ph name="LINK_END"/></translation>
-<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Kartice se dijele radi relevantnijih odgovora.<ph name="END_BOLD_1"/> Brave koristi sadržaj i URL otvorene kartice kada pokrenete novi chat. Možete promijeniti ovu postavku bilo kada. <ph name="BEGIN_BOLD_2"/>Podaci vaše organizacije su privatni i zaštićeni.<ph name="END_BOLD_2"/> Neće se koristiti za poboljšavanje generativnih AI modela.</translation>
+<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Kartice se dijele radi relevantnijih odgovora.<ph name="END_BOLD_1"/> Crux koristi sadržaj i URL otvorene kartice kada pokrenete novi chat. Možete promijeniti ovu postavku bilo kada. <ph name="BEGIN_BOLD_2"/>Podaci vaše organizacije su privatni i zaštićeni.<ph name="END_BOLD_2"/> Neće se koristiti za poboljšavanje generativnih AI modela.</translation>
 <translation id="1537254971476575106">Povećalo za cijeli ekran</translation>
 <translation id="1538808328818992871">Broj znakova mora biti najmanje <ph name="MIN_LENGTH"/></translation>
 <translation id="1539248305642687917">Nemoj dozvoliti web lokacijama da nadjačaju unos tastaturom</translation>
@@ -867,7 +867,7 @@ Otvorite <ph name="GOOGLE_PASSWORD_MANAGER"/> da bilo kada provjerite lozinke.</
 <translation id="165448107578581061">Gemini radi na zadatku…</translation>
 <translation id="1654580009054503925">Nije dozvoljeno prikazivanje zahtjeva</translation>
 <translation id="1656528038316521561">Neprozirnost pozadine</translation>
-<translation id="4711067597921221305">Pomozite nam da poboljšamo <ph name="PRODUCT_NAME"/> automatskim slanjem statistika korištenja i izvještaja o padovima aplikacija Braveu</translation>
+<translation id="4711067597921221305">Pomozite nam da poboljšamo <ph name="PRODUCT_NAME"/> automatskim slanjem statistika korištenja i izvještaja o padovima aplikacija Cruxu</translation>
 <translation id="1657937299377480641">Da se prijaviš ponovo za pristup obrazovnim izvorima, zatraži od roditelja pristup</translation>
 <translation id="1658424621194652532">Ova stranica pristupa vašem mikrofonu.</translation>
 <translation id="1660405268563702784">Ažuriranje je dostupno za aplikaciju <ph name="APP_NAME"/></translation>
@@ -961,7 +961,7 @@ Otvorite <ph name="GOOGLE_PASSWORD_MANAGER"/> da bilo kada provjerite lozinke.</
 <translation id="1722460139690167654">Uređajem <ph name="BEGIN_LINK"/><ph name="DEVICE_TYPE"/> upravlja<ph name="END_LINK"/> <ph name="ENROLLMENT_DOMAIN"/></translation>
 <translation id="1723824996674794290">&amp;Novi prozor</translation>
 <translation id="1724801751621173132">Način rada unosa</translation>
-<translation id="1725585416709851618">Pokušajte omogućiti Brave Disk u Postavkama i odaberite "Pokušaj ponovo" ili odaberite "Otvori u osnovnom uređivaču" da koristite ograničene opcije prikaza i uređivanja.</translation>
+<translation id="1725585416709851618">Pokušajte omogućiti Crux Disk u Postavkama i odaberite "Pokušaj ponovo" ili odaberite "Otvori u osnovnom uređivaču" da koristite ograničene opcije prikaza i uređivanja.</translation>
 <translation id="1729533290416704613">Također kontrolira koja stranica se prikazuje prilikom pretraživanja iz višenamjenskog okvira.</translation>
 <translation id="1730989807608739928">Klizanje do posljednje kartice</translation>
 <translation id="1731520826054843792">Šablon Microsoftovog certifikata</translation>
@@ -999,7 +999,7 @@ Otvorite <ph name="GOOGLE_PASSWORD_MANAGER"/> da bilo kada provjerite lozinke.</
 <translation id="1763808908432309942">Otvara se na novoj kartici</translation>
 <translation id="1764226536771329714">beta</translation>
 <translation id="1766575458646819543">Izlaz iz prikaza preko cijelog ekrana</translation>
-<translation id="2780099046045177382">Sačuvajte lozinke sigurno na svom Brave računu i više ih nikada nećete morati ponovo upisivati</translation>
+<translation id="2780099046045177382">Sačuvajte lozinke sigurno na svom Crux računu i više ih nikada nećete morati ponovo upisivati</translation>
 <translation id="1767043563165955993">Koristi s Android aplikacijama</translation>
 <translation id="1767508543310534319">Eho interpunkcije</translation>
 <translation id="1768212860412467516">Pošaljite povratne informacije za: <ph name="EXPERIMENT_NAME"/>.</translation>
@@ -1172,7 +1172,7 @@ Otvorite <ph name="GOOGLE_PASSWORD_MANAGER"/> da bilo kada provjerite lozinke.</
 <translation id="1892453608039100484">1. Kliknite na <ph name="BUTTON_LABEL"/> u nastavku
 2. Kliknite na <ph name="BUTTON_2"/> u postavkama Windowsa</translation>
 <translation id="1895658205118569222">Isključivanje</translation>
-<translation id="1896353439080510710">Chatovi se pregledaju i koriste za poboljšavanje Brave AI-ja. Gemini je AI i može pogriješiti. Možete <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>upravljati aktivnošću<ph name="END_LINK_MANAGE_ACTIVITY"/>, uključujući informacije o lokaciji. <ph name="BEGIN_LINK_LEARN_MORE"/>Saznajte više o svojim izborima<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="1896353439080510710">Chatovi se pregledaju i koriste za poboljšavanje Crux AI-ja. Gemini je AI i može pogriješiti. Možete <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>upravljati aktivnošću<ph name="END_LINK_MANAGE_ACTIVITY"/>, uključujući informacije o lokaciji. <ph name="BEGIN_LINK_LEARN_MORE"/>Saznajte više o svojim izborima<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="1897120393475391208">Koristite jaku lozinku</translation>
 <translation id="1897860317037652061">Skeniranje nije uspjelo</translation>
 <translation id="1898804291554630487">Pitajte o ovoj stranici</translation>
@@ -1213,7 +1213,7 @@ Otvorite <ph name="GOOGLE_PASSWORD_MANAGER"/> da bilo kada provjerite lozinke.</
 <translation id="192494336144674234">Otvori koristeći</translation>
 <translation id="1925017091976104802">Pritisnite <ph name="MODIFIER_KEY_DESCRIPTION"/> da zalijepite</translation>
 <translation id="1925021887439448749">Unesite prilagođenu web adresu</translation>
-<translation id="8049922435917813862">Stare verzije Braveovih aplikacija se neće moći otvarati na Windows uređajima nakon decembra 2022. Možete provjeriti je li dostupna nova verzija.</translation>
+<translation id="8049922435917813862">Stare verzije Cruxovih aplikacija se neće moći otvarati na Windows uređajima nakon decembra 2022. Možete provjeriti je li dostupna nova verzija.</translation>
 <translation id="1925907592956229423">Nije uspjelo?</translation>
 <translation id="1926339101652878330">Ove postavke kontrolira pravilo preduzeća. Obratite se administratoru za više informacija.</translation>
 <translation id="1926887872692564784">Kursor</translation>
@@ -1262,7 +1262,7 @@ Otvorite <ph name="GOOGLE_PASSWORD_MANAGER"/> da bilo kada provjerite lozinke.</
 <translation id="1956167375087861299">Nije dozvoljeno korištenje identifikatora radi reproduciranja zaštićenog sadržaja</translation>
 <translation id="1956390763342388273">Ovim ćete otpremiti sve fajlove iz foldera "<ph name="FOLDER_PATH"/>". Učinite to samo ako web lokaciju smatrate pouzdanom.</translation>
 <translation id="1956890443345590119">{NUM_EXTENSIONS,plural, =1{Pregledana je 1 ekstenzija}one{Pregledana je {NUM_EXTENSIONS} ekstenzija}few{Pregledane su {NUM_EXTENSIONS} ekstenzije}other{Pregledano je {NUM_EXTENSIONS} ekstenzija}}</translation>
-<translation id="2359369082067086431">Pitajte Brave o prethodnoj kartici</translation>
+<translation id="2359369082067086431">Pitajte Crux o prethodnoj kartici</translation>
 <translation id="1959421829481337178">Unesite kôd za aktivaciju koji pruža vaš mobilni operater.</translation>
 <translation id="1960211333621141174">Litica</translation>
 <translation id="1962356719152496092">Prilagodite prečicu na tastaturi ovdje</translation>
@@ -1356,7 +1356,7 @@ Otvorite <ph name="GOOGLE_PASSWORD_MANAGER"/> da bilo kada provjerite lozinke.</
 <translation id="2031487800375552010">Vještine vam omogućavaju da lako ponovo koristite upite za ponavljajuće zadatke</translation>
 <translation id="2031914984822377766">Dodajte preferirane <ph name="LINK_BEGIN"/>jezike web lokacije<ph name="LINK_END"/>. Prvi jezik na listi će se koristiti za prijevode.</translation>
 <translation id="2034346955588403444">Dodajte novu WiFi mrežu</translation>
-<translation id="2037445849770872822">Nadzor je postavljen za ovaj Brave račun. Da postavite još opcija roditeljskog nadzora, odaberite Nastavi.
+<translation id="2037445849770872822">Nadzor je postavljen za ovaj Crux račun. Da postavite još opcija roditeljskog nadzora, odaberite Nastavi.
 
 Ako ne želite, odjavite se sada da se promjene na računu primijene na ovom uređaju.
 
@@ -1388,7 +1388,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="2061366302742593739">Nema ništa za prikazati</translation>
 <translation id="206308717637808771">Izbrišite podatke kada zatvorite sve prozore. Podaci se tretiraju isto kao i web lokacija koju pregledate</translation>
 <translation id="2066700471214517561">Mikrofon za formiranje signala poboljšava jasnoću glasa osobe koja koristi Chromebook</translation>
-<translation id="2067778293100584091">Posjetite Brave Novčanik da upravljate <ph name="BEGIN_LINK1"/>postavkama podataka i privatnosti<ph name="END_LINK1"/>, <ph name="BEGIN_LINK2"/>načinima plaćanja<ph name="END_LINK2"/> i <ph name="BEGIN_LINK3"/>karticama<ph name="END_LINK3"/> kao što su kartice lojalnosti, lični dokumenti i ponude</translation>
+<translation id="2067778293100584091">Posjetite Crux Novčanik da upravljate <ph name="BEGIN_LINK1"/>postavkama podataka i privatnosti<ph name="END_LINK1"/>, <ph name="BEGIN_LINK2"/>načinima plaćanja<ph name="END_LINK2"/> i <ph name="BEGIN_LINK3"/>karticama<ph name="END_LINK3"/> kao što su kartice lojalnosti, lični dokumenti i ponude</translation>
 <translation id="2068581968816126410">Koristite oznake na svim uređajima</translation>
 <translation id="2069020119963193894">&amp;Veličina</translation>
 <translation id="2071393345806050157">Ne postoji lokalni fajl zapisnika.</translation>
@@ -1476,7 +1476,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="2139919072249842737">Dugme za postavljanje</translation>
 <translation id="2140788884185208305">Stanje baterije</translation>
 <translation id="2142328300403846845">Otvori link kao</translation>
-<translation id="7156117418108654782">Uključite <ph name="LINK1_BEGIN"/>Sinhronizaciju Cruxa<ph name="LINK1_END"/> da prikažete nedavne kartice Cruxa. <ph name="LINK2_BEGIN"/>Saznajte više<ph name="LINK2_END"/></translation>
+<translation id="9115204715486011718">Uključite <ph name="LINK1_BEGIN"/>Sinhronizaciju Cruxa<ph name="LINK1_END"/> da prikažete nedavne kartice Cruxa. <ph name="LINK2_BEGIN"/>Saznajte više<ph name="LINK2_END"/></translation>
 <translation id="2142826581348795579">Grupe kartica bez fokusa</translation>
 <translation id="2143089736086572103">Vidljivo je određenim kontaktima</translation>
 <translation id="2143765403545170146">Uvijek prikaži alatnu traku u prikazu preko cijelog ekrana</translation>
@@ -1490,7 +1490,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="2146263598007866206">Web lokacije mogu automatski zajedno preuzimati srodne fajlove radi uštede na vremenu</translation>
 <translation id="2147218225094845757">Sakrivanje bočne ploče</translation>
 <translation id="2147282432401652483">command</translation>
-<translation id="2147402320887035428">Fajl je možda zlonamjerni softver.<ph name="LINE_BREAK"/>Sigurno pregledanje na Braveu provjerava je li fajl nesiguran. Skeniranje obično traje nekoliko sekundi.</translation>
+<translation id="2147402320887035428">Fajl je možda zlonamjerni softver.<ph name="LINE_BREAK"/>Sigurno pregledanje na Cruxu provjerava je li fajl nesiguran. Skeniranje obično traje nekoliko sekundi.</translation>
 <translation id="2147584561902725329">Posljednje izvršavanje periodičnog zadatka:</translation>
 <translation id="2148212683005708350"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="MODIFIER_THREE"/> + <ph name="KEY"/></translation>
 <translation id="2148219725039824548">Greška prilikom aktiviranja dijeljenog sadržaja. Navedeni dijeljeni sadržaj nije pronađen na mreži.</translation>
@@ -1540,7 +1540,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="2184272387334793084">Prijavite se da dobijete lozinke i još mnogo toga na svim svojim uređajima</translation>
 <translation id="7766440094882540356">Dozvolite da Crux odabere kada web lokacije mogu reproducirati zvuk (preporučeno)</translation>
 <translation id="2184754597051264978">Gemini vas više neće moći prijaviti na <ph name="URL"/></translation>
-<translation id="2186206192313702726">Brave Objektiv</translation>
+<translation id="2186206192313702726">Crux Objektiv</translation>
 <translation id="2186539124645132614">Pokreni novi chat s Geminijem</translation>
 <translation id="2187675480456493911">Mreža je sinhronizirana s drugim uređajima na vašem računu. Postavke koje drugi korisnici mijenjaju se neće sinhronizirati. <ph name="LINK_BEGIN"/>Saznajte više<ph name="LINK_END"/></translation>
 <translation id="2187906491731510095">Ekstenzije su ažurirane</translation>
@@ -1768,7 +1768,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="2359345697448000899">Upravljajte ekstenzijama klikom na Ekstenzije u meniju Alati.</translation>
 <translation id="2359808026110333948">Nastavi</translation>
 <translation id="2360047907847684514">Maksimalno poboljšajte preglednik uz ekstenzije i teme</translation>
-<translation id="5184079355364489096">Da dobijete sažetak stranice, srodna pretraživanja i druge korisne informacije o ovoj stranici, na alatnoj traci odaberite dugme za bočnu ploču Brave Pretraživanja</translation>
+<translation id="5184079355364489096">Da dobijete sažetak stranice, srodna pretraživanja i druge korisne informacije o ovoj stranici, na alatnoj traci odaberite dugme za bočnu ploču Crux Pretraživanja</translation>
 <translation id="236117173274098341">Optimiziraj</translation>
 <translation id="2361340419970998028">Slanje povratnih informacija...</translation>
 <translation id="236141728043665931">Uvijek blokiraj pristup mikrofonu</translation>
@@ -1886,7 +1886,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="2457246892030921239"><ph name="APP_NAME"/> želi kopirati fajlove s uređaja <ph name="VOLUME_NAME"/>.</translation>
 <translation id="2457842160081795172">Trenutno na <ph name="CHANNEL_NAME"/> kanalu</translation>
 <translation id="2458379781610688953">Ažurirajte račun, <ph name="EMAIL"/></translation>
-<translation id="5926798067502023280">Kartice se dijele radi relevantnijih odgovora. Brave koristi sadržaj i URL otvorene kartice kada pokrenete novi chat. Možete promijeniti ovu postavku bilo kada. Podaci vaše organizacije su privatni i zaštićeni. Neće se koristiti za poboljšavanje generativnih AI modela.</translation>
+<translation id="5926798067502023280">Kartice se dijele radi relevantnijih odgovora. Crux koristi sadržaj i URL otvorene kartice kada pokrenete novi chat. Možete promijeniti ovu postavku bilo kada. Podaci vaše organizacije su privatni i zaštićeni. Neće se koristiti za poboljšavanje generativnih AI modela.</translation>
 <translation id="2459703812219683497">Otkriven je kôd za aktivaciju</translation>
 <translation id="2459706890611560967">Nastavljanje emitiranja kartice na uređaju <ph name="DEVICE_NAME"/></translation>
 <translation id="245979889539926662">Podijeli snimak ekrana</translation>
@@ -1969,7 +1969,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="2507253002925770350">Tiket je uklonjen</translation>
 <translation id="2507339521369019923">Sačuvajte na računu</translation>
 <translation id="2507491234071975894">Zvučnik</translation>
-<translation id="2508747373511408451">Aplikacija <ph name="APPLICATION_NAME"/> zahtijeva dostupan Brave Disk.</translation>
+<translation id="2508747373511408451">Aplikacija <ph name="APPLICATION_NAME"/> zahtijeva dostupan Crux Disk.</translation>
 <translation id="2509495747794740764">Razmjer mora biti broj između 10 i 200.</translation>
 <translation id="2509566264613697683">8x</translation>
 <translation id="2509918030571808322"><ph name="TASK_TITLE"/>: <ph name="STEP_PROGRESS"/></translation>
@@ -2192,7 +2192,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="2682498795777673382">Roditelj je izvršio ažuriranje</translation>
 <translation id="2683638487103917598">Folder je sortiran</translation>
 <translation id="2685193395980129388">Dozvoljeno – <ph name="PERMISSION_DETAILS"/></translation>
-<translation id="4772325112693163883">Nećete morati zapamtiti ovu lozinku. Sačuvat će se u Brave upravitelju lozinki za račun <ph name="ACCOUNT"/>.</translation>
+<translation id="4772325112693163883">Nećete morati zapamtiti ovu lozinku. Sačuvat će se u Crux upravitelju lozinki za račun <ph name="ACCOUNT"/>.</translation>
 <translation id="2690024944919328218">Prikaži opcije jezika</translation>
 <translation id="2691385045260836588">Model</translation>
 <translation id="2692503699962701720">Promijenite visinu glasa prilikom izgovaranja vrsta elemenata i formatiranog teksta</translation>
@@ -2345,7 +2345,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="2789486458103222910">Uredu</translation>
 <translation id="2790112944253231361">Promijenio/la je karticu</translation>
 <translation id="2791529110887957050">Uklonite Linux</translation>
-<translation id="3807389006914195744">Uključite Sinhronizaciju Cruxa da vidite nedavne kartice Cruxa s telefona</translation>
+<translation id="6247637977456292120">Uključite Sinhronizaciju Cruxa da vidite nedavne kartice Cruxa s telefona</translation>
 <translation id="2792697226874849938">Slika za ograničenje</translation>
 <translation id="2794522004398861033">Povežite se s WiFi ili Ethernet mrežom da postavite eSIM</translation>
 <translation id="2794977172822818797">Dodajte trenutne web lokacije</translation>
@@ -2378,7 +2378,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="2811205483104563968">Računi</translation>
 <translation id="2813094189969465044">Roditeljski nadzor</translation>
 <translation id="2814489978934728345">Zaustavi učitavanje ove stranice</translation>
-<translation id="2576226373705473566">Da sačuvate lozinke na svoj Brave račun, uključite sinhronizaciju.</translation>
+<translation id="2576226373705473566">Da sačuvate lozinke na svoj Crux račun, uključite sinhronizaciju.</translation>
 <translation id="281678554528702272">Napomena: pravila preduzeća ili moćni API-ji mogu nadjačati ove postavke pristupa web lokaciji.</translation>
 <translation id="2817435998497102771">Postavite pozadinsku sliku i stil</translation>
 <translation id="2817861546829549432">Omogućavanje opcije "Nemoj pratiti" znači da će zahtjev biti uključen uz promet pregledavanja. Učinak toga ovisi o tome odgovara li web-lokacija na zahtjev te kako je zahtjev protumačen. Na primjer, neke web-lokacije na taj zahtjev mogu odgovoriti tako da vam prikažu oglase koji se ne temelje na drugim web-lokacijama koje ste posjetili. Mnoge web-lokacije i dalje će prikupljati i upotrebljavati vaše podatke o pregledavanju – primjerice, za poboljšanje sigurnosti, pružanje sadržaja, usluga, oglasa i preporuka na svojim web-lokacijama, kao i za generiranje statističkih izvješća.</translation>
@@ -2456,7 +2456,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="2873956234023215251">Nije moguće instalirati aplikaciju. Nešto nije uredu.</translation>
 <translation id="2874939134665556319">Prethodna numera</translation>
 <translation id="8838970305210595370">(Crux stranice grešaka)</translation>
-<translation id="2876369937070532032">Šalje Braveu URL-ove nekih stranica koje posjetite kada vam je sigurnost ugrožena</translation>
+<translation id="2876369937070532032">Šalje Cruxu URL-ove nekih stranica koje posjetite kada vam je sigurnost ugrožena</translation>
 <translation id="2876484123356705658">Odabir vremenskog raspona</translation>
 <translation id="2876556152483133018">Pretraživanje web lokacija</translation>
 <translation id="2877467134191447552">Možete dodati dodatne račune da pristupate web lokacijama i aplikacijama.</translation>
@@ -2482,7 +2482,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="2894757982205307093">Nova kartica u grupi</translation>
 <translation id="289695669188700754">ID ključa: <ph name="KEY_ID"/></translation>
 <translation id="2897878306272793870">Jeste li sigurni da želite otvoriti sljedeći broj kartica: <ph name="TAB_COUNT"/>?</translation>
-<translation id="2900247416110050639">Brave Dokumenti, Tabele i Prezentacije zahtijevaju pohranu fajlova na Brave Disku. Lokalni fajlovi će se premjestiti, a fajlovi s drugih lokacija kopirati. Fajlove možete pronaći u Folderu Brave Diska u aplikaciji Fajlovi.</translation>
+<translation id="2900247416110050639">Crux Dokumenti, Tabele i Prezentacije zahtijevaju pohranu fajlova na Crux Disku. Lokalni fajlovi će se premjestiti, a fajlovi s drugih lokacija kopirati. Fajlove možete pronaći u Folderu Crux Diska u aplikaciji Fajlovi.</translation>
 <translation id="290105521672621980">Fajl koristi nepodržane funkcije</translation>
 <translation id="2901348420151309559">Nedavne fotografije i aplikacije</translation>
 <translation id="2901431118738474110">Ovaj pristupni ključ više ne funkcionira. Izbrisan je sa <ph name="RPID"/> i uskoro će se izbrisati i ovdje. &lt;a href='https://support.google.com/chrome/?p=passkeys'&gt;O pristupnim ključevima&lt;/a&gt;</translation>
@@ -2545,7 +2545,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="2946119680249604491">Dodaj vezu</translation>
 <translation id="2946190589196900944">Granice prikaza</translation>
 <translation id="2946640296642327832">Omogući Bluetooth</translation>
-<translation id="1130593361639324030">Da dijelite grupe kartica ili im se pridružite, morate se moći prijaviti u Brave</translation>
+<translation id="1130593361639324030">Da dijelite grupe kartica ili im se pridružite, morate se moći prijaviti u Crux</translation>
 <translation id="2947605845283690091">Pregledanje weba bi trebalo biti brzo. Odvojite malo vremena da sada <ph name="BEGIN_LINK"/>provjerite ekstenzije<ph name="END_LINK"/>.</translation>
 <translation id="2948287943780377675">{FILE_COUNT,plural, =1{Ispustite fajl ovdje}one{Ispustite fajlove ovdje}few{Ispustite fajlove ovdje}other{Ispustite fajlove ovdje}}</translation>
 <translation id="2948300991547862301">Idite do lokacije <ph name="PAGE_TITLE"/></translation>
@@ -2557,7 +2557,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="2957987442574819977">Neočekivani rezultati Geminija</translation>
 <translation id="2958721676848865875">Upozorenje na ekstenziju paketa</translation>
 <translation id="2959127025785722291">Nešto nije uredu. Dovršavanje skeniranja nije uspjelo. Pokušajte ponovo.</translation>
-<translation id="2959474507964749987">Ovaj šifrirani fajl je možda virus ili zlonamjerni softver.<ph name="LINE_BREAK"/>Da provjerite je li fajl nesiguran, možete njega i lozinku poslati Sigurnom pregledanju na Braveu. Skeniranja obično traju nekoliko sekundi.<ph name="LINE_BREAK"/>Da skenirate fajl, dodajte njegovu lozinku.</translation>
+<translation id="2959474507964749987">Ovaj šifrirani fajl je možda virus ili zlonamjerni softver.<ph name="LINE_BREAK"/>Da provjerite je li fajl nesiguran, možete njega i lozinku poslati Sigurnom pregledanju na Cruxu. Skeniranja obično traju nekoliko sekundi.<ph name="LINE_BREAK"/>Da skenirate fajl, dodajte njegovu lozinku.</translation>
 <translation id="2960942820860729477">Učestalost osvježavanja</translation>
 <translation id="2960950037335552881">Skenirajte ovo telefonom da dobijate oznake, lozinke i drugo u pokretu</translation>
 <translation id="2961040541145689181">Novi chat</translation>
@@ -2587,7 +2587,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="2979893796619951531">Izuzmi web lokaciju</translation>
 <translation id="2981113813906970160">Prikaži veliki kursor miša</translation>
 <translation id="2981728693230031897">Sažmite ovu stranicu putem Geminija</translation>
-<translation id="2796865350547626179">Postavljanje pitanja AI načinu rada u Brave Pretraživanju</translation>
+<translation id="3534754793500896704">Postavljanje pitanja AI načinu rada u Crux Pretraživanju</translation>
 <translation id="2983373101216420412">Nivo napunjenosti baterije kućišta: <ph name="PERCENTAGE"/>%.</translation>
 <translation id="2983818520079887040">Postavke...</translation>
 <translation id="2984727013951557074">Fajl se još uvijek sinhronizira na Disk.</translation>
@@ -2678,7 +2678,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="3032204772252313646">Automatski titlovi</translation>
 <translation id="3032272345862007156"><ph name="INDEX"/>. nedavna AI tema</translation>
 <translation id="3033167916029856961">Funkcija Ne ometaj je omogućena</translation>
-<translation id="2503604114553969437">Brave Pretraživanje u Braveu</translation>
+<translation id="2503604114553969437">Crux Pretraživanje u Cruxu</translation>
 <translation id="3036546437875325427">Omogući blic</translation>
 <translation id="3036602651971781493">Web lokacije mogu koristiti uslugu zaštite sadržaja da reproduciraju sadržaj koji je zaštićen autorskim pravima ili provjeriti koji preglednik koristite</translation>
 <translation id="3036907164806060573">San</translation>
@@ -2686,7 +2686,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="3038612606416062604">Ručno dodajte štampač</translation>
 <translation id="3038628620670416486">Pronađite dugmad na mišu</translation>
 <translation id="303955801043931176">Kartica zatvorena</translation>
-<translation id="3040435070100611531">Kartice u Brave Novčaniku</translation>
+<translation id="3040435070100611531">Kartice u Crux Novčaniku</translation>
 <translation id="304169924727249890">Pridružite se grupi kartica koju koristi <ph name="OWNER_FIRST_NAME"/></translation>
 <translation id="3042097545107738107">Promjena strategije optimiziranog punjenja.</translation>
 <translation id="3043016484125065343">Prijavite se da vidite svoje oznake</translation>
@@ -2713,7 +2713,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="3060694926634506594">Vještine</translation>
 <translation id="3060952009917586498">Mijenjanje jezika uređaja. Trenutni jezik je <ph name="LANGUAGE"/>.</translation>
 <translation id="3060987956645097882">Nije moguće uspostaviti vezu s vašim telefonom. Provjerite nalazi li se telefon u blizini, je li otključan i jesu li Bluetooth i WiFi uključeni.</translation>
-<translation id="501178722143848696">Tekst će se poslati Braveu na obradu.</translation>
+<translation id="501178722143848696">Tekst će se poslati Cruxu na obradu.</translation>
 <translation id="306166624240243643">Pregledajte ažuriranja naziva i URL-a</translation>
 <translation id="3062037978804523418"><ph name="TASK_TITLE"/>: ako uskoro ne odgovorite, Gemini će prestati raditi na ovom zadatku radi uštede baterije</translation>
 <translation id="3062655045399308513">Izbrišite podatke pregledanja…</translation>
@@ -2752,7 +2752,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="3094080575472025333">Blokirajte aplikacije</translation>
 <translation id="3094521107841754472">Cijena je promijenjena iz <ph name="PREVIOUS_PRICE"/> u <ph name="CURRENT_PRICE"/>.</translation>
 <translation id="3095871294753148861">Oznake, lozinke i drugi podaci iz preglednika se sinhroniziraju s primarnim računom.</translation>
-<translation id="5953727807257924988">Vaše aplikacije i postavke će se sinhronizirati na svim ChromeOS Flex uređajima na kojima ste prijavljeni putem Brave računa. Da upravljate podacima preglednika koji se pohranjuju na Brave računu, idite u <ph name="LINK_BEGIN"/>postavke Bravea<ph name="LINK_END"/>.</translation>
+<translation id="5953727807257924988">Vaše aplikacije i postavke će se sinhronizirati na svim ChromeOS Flex uređajima na kojima ste prijavljeni putem Crux računa. Da upravljate podacima preglednika koji se pohranjuju na Crux računu, idite u <ph name="LINK_BEGIN"/>postavke Cruxa<ph name="LINK_END"/>.</translation>
 <translation id="3099754485438181407">Isprobajte novi stil u postavkama. Uvijek se možete vratiti na klasični izgled.</translation>
 <translation id="3101126716313987672">Priguši svjetlo</translation>
 <translation id="3101709781009526431">Datum i vrijeme</translation>
@@ -2842,14 +2842,14 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="3165390001037658081">Neki operateri mogu blokirati ovu funkciju.</translation>
 <translation id="316542773973815724">Navigacija</translation>
 <translation id="3165734944977250074">Nije moguće premjestiti fajl jer više ne postoji</translation>
-<translation id="7022835003517353063">Koristite Brave Pretraživanje direktno iz trake za adresu preglednika i kada otvorite novu karticu.</translation>
+<translation id="2348849367147649268">Koristite Crux Pretraživanje direktno iz trake za adresu preglednika i kada otvorite novu karticu.</translation>
 <translation id="3166443275568926403">Performanse i stanje baterije</translation>
 <translation id="3167446923957429259">Pomicanje usta ulijevo</translation>
 <translation id="3167562202484086668">Izbrišite sve podatke usluge <ph name="BRAND"/></translation>
 <translation id="3175067642577044620">Glavni tekst</translation>
 <translation id="3175862692832442091">Šuma</translation>
 <translation id="3176347586396987181">Koristite "z" da pritisnete i zadržite dugme miša</translation>
-<translation id="2317361289446458781">Dodajte Brave Pretraživanje u Edge</translation>
+<translation id="5574719510353856321">Dodajte Crux Pretraživanje u Edge</translation>
 <translation id="3177338796769255211">Prijavite se da pristupite svojim oznakama i drugom na svim uređajima</translation>
 <translation id="3177430966804511955">Upravljajte izoliranim web aplikacijama (beta verzija)</translation>
 <translation id="31774765611822736">Nova kartica s lijeve strane</translation>
@@ -2969,7 +2969,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="3261798996834477302">Uključi zvuk web lokacije na dnu</translation>
 <translation id="3261832505033014216">Pristupni ključ za <ph name="USER_EMAIL"/></translation>
 <translation id="3262261769033093854">Nemoj dozvoliti web lokacijama da bilježe i koriste unos mišem</translation>
-<translation id="2255934964289231599">S obzirom na to da ovim računom upravlja <ph name="DOMAIN"/>, nećete se odjaviti s Brave računa. Vaše oznake, historija, lozinke i druge postavke se više neće sinhronizirati. Međutim, prethodno sinhronizirani podaci će ostati pohranjeni na vašem Brave računu i njima možete upravljati na <ph name="BEGIN_LINK"/>Brave kontrolnoj tabli<ph name="END_LINK"/>.</translation>
+<translation id="2255934964289231599">S obzirom na to da ovim računom upravlja <ph name="DOMAIN"/>, nećete se odjaviti s Crux računa. Vaše oznake, historija, lozinke i druge postavke se više neće sinhronizirati. Međutim, prethodno sinhronizirani podaci će ostati pohranjeni na vašem Crux računu i njima možete upravljati na <ph name="BEGIN_LINK"/>Crux kontrolnoj tabli<ph name="END_LINK"/>.</translation>
 <translation id="3262986719682892278">Preveliko</translation>
 <translation id="3264544094376351444">Sans-serif font</translation>
 <translation id="3264582393905923483">Kontekst</translation>
@@ -3079,7 +3079,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="3348973040180736882">Dekompresija</translation>
 <translation id="3349933790966648062">Otisak iz memorije</translation>
 <translation id="3351472127384196879">Dodajte ili pronađite dugmad na olovci</translation>
-<translation id="2198340416484774609">Stare verzije Braveovih aplikacija se neće moći otvarati na Mac uređajima nakon decembra 2022. Možete provjeriti je li dostupna nova verzija.</translation>
+<translation id="2198340416484774609">Stare verzije Cruxovih aplikacija se neće moći otvarati na Mac uređajima nakon decembra 2022. Možete provjeriti je li dostupna nova verzija.</translation>
 <translation id="3354972872297836698">Uparivanje s uređajem <ph name="DEVICE_NAME"/> nije uspjelo. Odaberite uređaj da pokušate ponovo</translation>
 <translation id="335581015389089642">Govor</translation>
 <translation id="3355936511340229503">Greška prilikom povezivanja</translation>
@@ -3182,7 +3182,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="3431715928297727378"><ph name="WINDOW_TITLE"/> – oslobođeno: <ph name="MEMORY_VALUE"/></translation>
 <translation id="3432762828853624962">Dijeljeni radnici</translation>
 <translation id="3433507769937235446">Zaključavanje pri odlasku</translation>
-<translation id="3044702330949941099">Brave upravitelj lozinki treba više pristupa</translation>
+<translation id="3044702330949941099">Crux upravitelj lozinki treba više pristupa</translation>
 <translation id="3434107140712555581"><ph name="BATTERY_PERCENTAGE"/>%</translation>
 <translation id="3434475275396485144">Ovom postavkom upravlja administrator vašeg telefona</translation>
 <translation id="3434512374684753970">Zvuk i videozapis</translation>
@@ -3489,7 +3489,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="3652181838577940678">Pronađite dugmad na olovci</translation>
 <translation id="3653160965917900914">Dijeljenje fajlova na mreži</translation>
 <translation id="3653227677390502622">Prilagodljivo</translation>
-<translation id="3653887973853407813">Ne možeš koristiti ekstenziju. Roditelj ili staratelj je isključio "Odobrenja za web lokacije, aplikacije i ekstenzije" za Brave.</translation>
+<translation id="3653887973853407813">Ne možeš koristiti ekstenziju. Roditelj ili staratelj je isključio "Odobrenja za web lokacije, aplikacije i ekstenzije" za Crux.</translation>
 <translation id="3653999333232393305">Nastavi dozvoljavati da <ph name="HOST"/> pristupa vašem mikrofonu</translation>
 <translation id="3654045516529121250">Čitanje vaših postavki pristupačnosti</translation>
 <translation id="3654682977761834281">Podaci s ugrađenih web lokacija</translation>
@@ -3570,7 +3570,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="3708295717182051206">Titlovi</translation>
 <translation id="3708684582558000260">Nemoj dozvoliti zatvorenim web lokacijama završavanje slanja ili primanje podataka</translation>
 <translation id="3709244229496787112">Preglednik je isključen prije nego što je preuzimanje završeno.</translation>
-<translation id="3710438437470197252">Prikaz više informacija na Brave Disku</translation>
+<translation id="3710438437470197252">Prikaz više informacija na Crux Disku</translation>
 <translation id="3710501561113687889">Da nastavite, <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/> će dijeliti vaše <ph name="FIELDS_STRING"/> s ovom web lokacijom.</translation>
 <translation id="3711931198657368127">Zalijepi i idi na <ph name="URL"/></translation>
 <translation id="3711945201266135623">Na serveru za štampanje je pronađen sljedeći broj štampača: <ph name="NUM_PRINTERS"/></translation>
@@ -3603,7 +3603,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="3727473233247516571">Keširana verzija cijele stranice podokvira: <ph name="BACK_FORWARD_CACHE_PAGE_URL"/></translation>
 <translation id="3727558469988088200">Nabavite pristupne ključeve</translation>
 <translation id="3727843212509629024">Pogrešan PIN. Pokušajte ponovo</translation>
-<translation id="8077319455765501118">Da koristite Brave upravitelj lozinki s macOS Keychainom, ponovo pokrenite Brave i dozvolite pristup Keychainu. Kartice će se ponovo otvoriti nakon ponovnog pokretanja.</translation>
+<translation id="8077319455765501118">Da koristite Crux upravitelj lozinki s macOS Keychainom, ponovo pokrenite Crux i dozvolite pristup Keychainu. Kartice će se ponovo otvoriti nakon ponovnog pokretanja.</translation>
 <translation id="3728188878314831180">preslikati obavještenja s telefona</translation>
 <translation id="3728572446941976198">Osobe koje vrše pregled neće koristiti vaš sadržaj da poboljšaju AI. Vaša organizacija može promijeniti ove postavke bilo kada</translation>
 <translation id="3728681439294129328">Konfiguriraj adresu mreže</translation>
@@ -3723,7 +3723,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="380329542618494757">Ime</translation>
 <translation id="3803345858388753269">Kvalitet videozapisa</translation>
 <translation id="3803367742635802571">Web lokacije koje posjećujete mogu prestati funkcionirati kao što je predviđeno</translation>
-<translation id="380408572480438692">Omogućavanje prikupljanja podataka o performansama će pomoći Braveu da poboljša sistem tokom vremena. Podaci se ne šalju dok vi ne dostavite izvještaj o povratnim informacijama (Alt + Shift + I) u koji ste uključili podatke o performansama. Uvijek se možete vratiti na ovaj ekran da onemogućite prikupljanje.</translation>
+<translation id="380408572480438692">Omogućavanje prikupljanja podataka o performansama će pomoći Cruxu da poboljša sistem tokom vremena. Podaci se ne šalju dok vi ne dostavite izvještaj o povratnim informacijama (Alt + Shift + I) u koji ste uključili podatke o performansama. Uvijek se možete vratiti na ovaj ekran da onemogućite prikupljanje.</translation>
 <translation id="3805079316250491151">Novi naziv dugmeta</translation>
 <translation id="3807249107536149332">Ekstenzija <ph name="EXTENSION_NAME"/> (ID ekstenzije "<ph name="EXTENSION_ID"/>") nije dozvoljena na ekranu za prijavu.</translation>
 <translation id="3807747707162121253">Otkaži</translation>
@@ -3762,7 +3762,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="3825635794653163640">Prikaži tačku na ikoni aplikacije za obavještenja aplikacije</translation>
 <translation id="3826071569074535339">Dozvoljeno je korištenje senzora kretanja</translation>
 <translation id="3826086052025847742">Zapisnici ChromeOS Flexa</translation>
-<translation id="3826440694796503677">Vaš administrator je onemogućio dodavanje više Brave računa</translation>
+<translation id="3826440694796503677">Vaš administrator je onemogućio dodavanje više Crux računa</translation>
 <translation id="3827548509471720579">Osvjetljenje ekrana</translation>
 <translation id="3827774300009121996">&amp;Cijeli ekran</translation>
 <translation id="3828029223314399057">Pretraži oznake</translation>
@@ -3836,11 +3836,11 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="3877209288227498506">Odaberite prikaz korištenja memorije i slika na kartici pregleda koja se prikazuje kada postavite pokazivač miša iznad naziva kartice.</translation>
 <translation id="3879748587602334249">Upravitelj za preuzimanja</translation>
 <translation id="3880513902716032002">Neke od stranica koje posjećujete se predučitavaju</translation>
-<translation id="6655425225434903659">Pretražite ovu stranicu putem Bravea</translation>
+<translation id="6655425225434903659">Pretražite ovu stranicu putem Cruxa</translation>
 <translation id="3884152383786131369">Sadržaj weba koji je dostupan na više jezika će koristiti prvi podržani jezik s liste. Ove postavke se sinhroniziraju s postavkama preglednika. <ph name="BEGIN_LINK_LEARN_MORE"/>Saznajte više<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="3885112598747515383">Ažuriranjima upravlja vaš administrator</translation>
 <translation id="3888501106166145415">Pridružene WiFi mreže</translation>
-<translation id="3518294595762833244">Uključivanje Sinhronizacije Bravea radi korištenja WiFi sinhronizacije</translation>
+<translation id="9187973175391273789">Uključivanje Sinhronizacije Cruxa radi korištenja WiFi sinhronizacije</translation>
 <translation id="389313931326656921">Dodijeli prekidač za "Naprijed"</translation>
 <translation id="3893268973182382220">Trenutno nije moguće učitati ploču</translation>
 <translation id="3893536212201235195">Čitanje i mijenjanje postavki pristupačnosti</translation>
@@ -3875,8 +3875,8 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="3917644013202553949">Nema dovoljno prostora za pohranu da se fajlovi sinhroniziraju. Pokušajte osloboditi prostor.</translation>
 <translation id="3919145445993746351">Da dobijete ekstenzije na svim svojim računarima, uključite sinhronizaciju</translation>
 <translation id="3919229493046408863">Isključite obavještenja kada su uređaji u blizini</translation>
-<translation id="3937043680469836680">Stare verzije Braveovih aplikacija se neće moći otvarati na Mac uređajima nakon decembra 2022. Kontaktirajte administratora da ažurirate na novu verziju ili uklonite ovu aplikaciju.</translation>
-<translation id="3919376399641777316">Koristi pohranu na Brave Disku</translation>
+<translation id="3937043680469836680">Stare verzije Cruxovih aplikacija se neće moći otvarati na Mac uređajima nakon decembra 2022. Kontaktirajte administratora da ažurirate na novu verziju ili uklonite ovu aplikaciju.</translation>
+<translation id="3919376399641777316">Koristi pohranu na Crux Disku</translation>
 <translation id="3919798653937160644">Stranice koje prikazujete u ovom prozoru se neće prikazivati u historiji preglednika i neće ostaviti na računaru druge tragove, kao što su kolačići, nakon što zatvorite sve otvorene prozore u načinu rada za gosta. Međutim, zadržat će se svi fajlovi koje preuzmete.</translation>
 <translation id="3920909973552939961">Nije dozvoljeno instaliranje obrađivača plaćanja</translation>
 <translation id="3920938867981797493">Pravila programa za ažuriranje</translation>
@@ -4048,7 +4048,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="4048295959689903187">Odaberite izlaz zvuka</translation>
 <translation id="4048384495227695211">Prikazivanje fajla <ph name="FILE_NAME"/> u folderu</translation>
 <translation id="404894744863342743">Nakon što završite s korištenjem preuzetog fajla, izbrišite ga da druge osobe koje koriste ovaj uređaj ne mogu vidjeti vaše lozinke.</translation>
-<translation id="6514195189436761077">{COUNT,plural, =1{# kontakt nije dostupan. Da biste s tom osobom koristili Dijeljenje u blizini, u kontakte dodajte adresu e-pošte povezanu s Brave računom tog kontakta.}one{# kontakt nije dostupan. Da biste s tim osobama koristili Dijeljenje u blizini, u kontakte dodajte adrese e-pošte povezane s njihovim Brave računima.}few{# kontakta nisu dostupna. Da biste s tim osobama koristili Dijeljenje u blizini, u kontakte dodajte adrese e-pošte povezane s njihovim Brave računima.}other{# kontakata nije dostupno. Da biste s tim osobama koristili Dijeljenje u blizini, u kontakte dodajte adrese e-pošte povezane s njihovim Brave računima.}}</translation>
+<translation id="6514195189436761077">{COUNT,plural, =1{# kontakt nije dostupan. Da biste s tom osobom koristili Dijeljenje u blizini, u kontakte dodajte adresu e-pošte povezanu s Crux računom tog kontakta.}one{# kontakt nije dostupan. Da biste s tim osobama koristili Dijeljenje u blizini, u kontakte dodajte adrese e-pošte povezane s njihovim Crux računima.}few{# kontakta nisu dostupna. Da biste s tim osobama koristili Dijeljenje u blizini, u kontakte dodajte adrese e-pošte povezane s njihovim Crux računima.}other{# kontakata nije dostupno. Da biste s tim osobama koristili Dijeljenje u blizini, u kontakte dodajte adrese e-pošte povezane s njihovim Crux računima.}}</translation>
 <translation id="4050225813016893843">Metoda autentifikacije</translation>
 <translation id="4050379682069019014">Pokreti "<ph name="MAIN_GESTURE"/>" i "<ph name="CONFLICTING_GESTURE"/>" možda će se preklapati. Ako je moguće, pokušajte odabrati drugi pokret.</translation>
 <translation id="4050534976465737778">Provjerite jesu li oba uređaja otključana, jedan blizu drugoga i je li na njima uključen Bluetooth. Ako dijelite s Chromebookom koji nije u vašim kontaktima, provjerite je li na njemu uključena Vidljivost u blizini (otvorite područje statusa, a zatim uključite Vidljivost u blizini). <ph name="LINK_BEGIN"/>Saznajte više<ph name="LINK_END"/></translation>
@@ -4105,7 +4105,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="4095507791297118304">Primarni ekran</translation>
 <translation id="4096421352214844684">Automatski se povežite s pristupnom tačkom telefona</translation>
 <translation id="4096797685681362305">Pregledano u protekloj sedmici</translation>
-<translation id="4888839742663123585">Pretražite Brave</translation>
+<translation id="4888839742663123585">Pretražite Crux</translation>
 <translation id="4098667039111970300">Alati olovke na alatnoj traci</translation>
 <translation id="4100020874626534113">Dozvolite fleksibilnu dodjelu dijakritičkih znakova. Naprimjer, možete upisati "anhs" ili "asnh" da dobijete "ánh".</translation>
 <translation id="4100733287846229632">Količina prostora na disku je kritično mala</translation>
@@ -4346,7 +4346,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="429344752071832554">Ukloni fokus s grupe</translation>
 <translation id="4294392694389031609">Izbrisan je fajl <ph name="FILE_NAME"/> iz historije preuzimanja, ali je ostao na uređaju</translation>
 <translation id="429530814437327574">Prikaži grupisano</translation>
-<translation id="4295979599050707005">Prijavite se ponovo da potvrdite da se vaš račun <ph name="USER_EMAIL"/> može koristiti s web lokacijama, aplikacijama i ekstenzijama u Braveu i Google Playu. Također možete ukloniti ovaj račun. <ph name="LINK_BEGIN"/>Saznajte više<ph name="LINK_END"/></translation>
+<translation id="4295979599050707005">Prijavite se ponovo da potvrdite da se vaš račun <ph name="USER_EMAIL"/> može koristiti s web lokacijama, aplikacijama i ekstenzijama u Cruxu i Google Playu. Također možete ukloniti ovaj račun. <ph name="LINK_BEGIN"/>Saznajte više<ph name="LINK_END"/></translation>
 <translation id="4296632172536745000">Vaša prvobitna lozinka za ovu web lokaciju je pronađena u javnom narušavanju podataka. Zatražili ste <ph name="DATE"/> od brenda <ph name="BRAND"/> da automatski promijeni lozinku za vas.</translation>
 <translation id="4297219207642690536">Ponovo pokreni i poništi</translation>
 <translation id="4297813521149011456">Rotacija ekrana</translation>
@@ -4431,7 +4431,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="4363262124589131906">Novi fajlovi na usluzi Moj disk će se prestati automatski sinhronizirati s Chromebookom</translation>
 <translation id="4364129298304269786">Web lokacije mogu koristiti uslugu zaštite sadržaja da reproduciraju sadržaj koji je zaštićen autorskim pravima</translation>
 <translation id="4364327530094270451">Dinja</translation>
-<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 stavka je sačuvana samo na ovom uređaju. Da je koristite na drugim uređajima, sačuvajte je na Brave računu.}one{{ITEM_COUNT} stavka je sačuvana samo na ovom uređaju. Da ih koristite na drugim uređajima, sačuvajte ih na Brave računu.}few{{ITEM_COUNT} stavke su sačuvane samo na ovom uređaju. Da ih koristite na drugim uređajima, sačuvajte ih na Brave računu.}other{{ITEM_COUNT} stavki je sačuvano samo na ovom uređaju. Da ih koristite na drugim uređajima, sačuvajte ih na Brave računu.}}</translation>
+<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 stavka je sačuvana samo na ovom uređaju. Da je koristite na drugim uređajima, sačuvajte je na Crux računu.}one{{ITEM_COUNT} stavka je sačuvana samo na ovom uređaju. Da ih koristite na drugim uređajima, sačuvajte ih na Crux računu.}few{{ITEM_COUNT} stavke su sačuvane samo na ovom uređaju. Da ih koristite na drugim uređajima, sačuvajte ih na Crux računu.}other{{ITEM_COUNT} stavki je sačuvano samo na ovom uređaju. Da ih koristite na drugim uređajima, sačuvajte ih na Crux računu.}}</translation>
 <translation id="4364567974334641491">Aplikacija <ph name="APP_NAME"/> dijeli prozor.</translation>
 <translation id="4364830672918311045">Prikaži obavještenja</translation>
 <translation id="4367971618859387374">Ime za prikaz</translation>
@@ -4451,7 +4451,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="4378363201814870400">Upravljajte automatskim popunjavanjem informacija za brže pregledanje – informacija kao što su lozinke, načini plaćanja, adrese i lične karte</translation>
 <translation id="4378551569595875038">Povezivanje…</translation>
 <translation id="4378589147979399051">Upravljajte kursorom miša pomoću primarne tastature</translation>
-<translation id="30088850081141729">Pitajte Brave o pojmu "<ph name="SEARCH_TERMS"/>"</translation>
+<translation id="30088850081141729">Pitajte Crux o pojmu "<ph name="SEARCH_TERMS"/>"</translation>
 <translation id="4379097572583973456">Web lokacija može i ugraditi sadržaj s drugih web lokacija, naprimjer slike, oglase i tekst. Te druge web lokacije mogu i pohranjivati podatke.</translation>
 <translation id="4379281552162875326">Deinstalirati "<ph name="APP_NAME"/>"?</translation>
 <translation id="4379623957571212011">Odaberite sliku da trenutno primijenite temu</translation>
@@ -4511,7 +4511,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="44137799675104237">Slušanje poruke s prirodnim glasom</translation>
 <translation id="4414051792721275732">Kada izvršite pokret za klik, brzina miša će se smanjiti da omogući veću kontrolu. Ponovo obavite pokret da izvršite klik.</translation>
 <translation id="441418754432585599"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="KEY"/></translation>
-<translation id="5749788945734786627">Upravljajte Brave računom</translation>
+<translation id="5749788945734786627">Upravljajte Crux računom</translation>
 <translation id="4415815425191869676">Ove web lokacije uvijek održavaj aktivnima</translation>
 <translation id="4416582610654027550">Upišite važeći URL</translation>
 <translation id="4417555042033340400">{NUM_TABS,plural, =1{Pauziraj ovu karticu}one{Pauziraj ove kartice}few{Pauziraj ove kartice}other{Pauziraj ove kartice}}</translation>
@@ -4661,7 +4661,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="4553526521109675518">Morate ponovo pokrenuti Chromebook da promijenite jezik uređaja. <ph name="BEGIN_LINK_LEARN_MORE"/>Saznajte više<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="4553807334824079753">Potrebna je nova verzija aplikacije</translation>
 <translation id="4555769855065597957">Sjena</translation>
-<translation id="4808253054156608144">Da sačuvate lozinke na svoj Brave račun, prijavite se i uključite sinhroniziranje.</translation>
+<translation id="4808253054156608144">Da sačuvate lozinke na svoj Crux račun, prijavite se i uključite sinhroniziranje.</translation>
 <translation id="4556072422434361369"><ph name="SENDER_NAME"/> je s vama podijelio/la lozinku za web lokaciju <ph name="WEBSITE_NAME"/>. Možete je koristiti u obrascu za prijavu.</translation>
 <translation id="4558542033859106586">Otvaranje u aplikaciji <ph name="TARGET_APP"/></translation>
 <translation id="4558946868955275132">Ovdje su prikazane samo aplikacije koje podržavaju odabir jezika</translation>
@@ -4713,7 +4713,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="4589197033939192905">Izgleda da su <ph name="PASSWORD_DOMAIN"/> i <ph name="DOMAIN"/> povezani. Provjerite je li <ph name="DOMAIN"/> pouzdana web lokacija prije korištenja lozinke.</translation>
 <translation id="4589713469967853491">Zapisnici su uspješno ispisani u direktorij Preuzimanja.</translation>
 <translation id="459204634473266369">Nema sačuvanih uređaja na <ph name="PRIMARY_EMAIL"/></translation>
-<translation id="1653778465074725875">Postavite pitanje Braveu o ovoj slici</translation>
+<translation id="1653778465074725875">Postavite pitanje Cruxu o ovoj slici</translation>
 <translation id="4592891116925567110">Aplikacija za crtanje olovkom</translation>
 <translation id="4593021220803146968">&amp;Idi na <ph name="URL"/></translation>
 <translation id="4593962599442730215">Promijenite postavke</translation>
@@ -4735,7 +4735,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="4608500690299898628">&amp;Traži...</translation>
 <translation id="4609164937357979319">Odabir računa</translation>
 <translation id="4610022258080608778">Uređivanje prečice za odabir</translation>
-<translation id="5734301252738777383">Pretražite ovu stranicu putem Bravea</translation>
+<translation id="5734301252738777383">Pretražite ovu stranicu putem Cruxa</translation>
 <translation id="4610493438923139095">Nepouzdano</translation>
 <translation id="4610637590575890427">Htjeli ste ići na <ph name="SITE"/>?</translation>
 <translation id="4611619000650855880">Kada je odabrano lijevo dugme miša, koristite "/" da dvaput kliknete</translation>
@@ -4750,7 +4750,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="4619910360235236556">Štam&amp;panje odabira teksta…</translation>
 <translation id="4620757807254334872">miš</translation>
 <translation id="4620809267248568679">Ovu postavku je nametnula ekstenzija.</translation>
-<translation id="6043913159431614914">Možete pretražiti stranicu putem Bravea da saznate dodatne korisne informacije</translation>
+<translation id="6043913159431614914">Možete pretražiti stranicu putem Cruxa da saznate dodatne korisne informacije</translation>
 <translation id="4622051949285931942">Isključiti automatska ažuriranja?</translation>
 <translation id="4623167406982293031">Potvrdite račun</translation>
 <translation id="4623894491222334521">Lični dokumenti</translation>
@@ -4821,7 +4821,7 @@ Postavkama ovog računa možete upravljati instaliranjem aplikacije Family Link 
 <translation id="4676595058027112862">Phone Hub, saznajte više</translation>
 <translation id="4676616966096505747">Neki podaci još uvijek nisu sačuvani na vaš račun</translation>
 <translation id="4677772697204437347">GPU memorija</translation>
-<translation id="467809019005607715">Brave Slides</translation>
+<translation id="467809019005607715">Crux Slides</translation>
 <translation id="4678848110205818817">Kreditna/debitna kartica</translation>
 <translation id="4679018849559620189">Ovo vam pomaže da pristupate sačuvanim pristupnim ključevima na bilo kojem uređaju</translation>
 <translation id="467907880657121641">iPhone</translation>
@@ -5002,7 +5002,7 @@ Koristite Ctrl + Alt + Smanjivanje osvjetljenja da umanjite.</translation>
 <translation id="4814114628197290459">Izbrišite IBAN</translation>
 <translation id="4814378367953456825">Unesite naziv za ovaj otisak prsta</translation>
 <translation id="4816336393325437908">{COUNT,plural, =1{Izbrisana je 1 oznaka}one{Izbrisana je {COUNT} oznaka}few{Izbrisane su {COUNT} oznake}other{Izbrisano je {COUNT} oznaka}}</translation>
-<translation id="481689174647911539">Fajl je možda virus ili zlonamjerni softver.<ph name="LINE_BREAK"/>Možete ga poslati na Sigurno pregledanje na Braveu da provjerite je li nesiguran. Skeniranja obično traju nekoliko sekundi.</translation>
+<translation id="481689174647911539">Fajl je možda virus ili zlonamjerni softver.<ph name="LINE_BREAK"/>Možete ga poslati na Sigurno pregledanje na Cruxu da provjerite je li nesiguran. Skeniranja obično traju nekoliko sekundi.</translation>
 <translation id="4818449958253566215">Dodavanje na meni Start</translation>
 <translation id="481852950686014162">Nastavite tamo gdje ste stali u Geminiju i AI načinu rada</translation>
 <translation id="4819323978093861656">{0,plural, =0{Zatvaraju se sada.}=1{Zatvaraju se za 1 sekundu}one{Zatvaraju se za # sekundu}few{Zatvaraju se za # sekunde}other{Zatvaraju se za # sekundi}}</translation>
@@ -5014,7 +5014,7 @@ Koristite Ctrl + Alt + Smanjivanje osvjetljenja da umanjite.</translation>
 <translation id="4823484602432206655">Pročitajte i promijenite postavke korisnika i uređaja</translation>
 <translation id="4824037980212326045">Izrada sigurnosne kopije i vraćanje na Linuxu</translation>
 <translation id="4824263260587281352">Promjena kombinacije tipki <ph name="KEY_COMBINATION"/></translation>
-<translation id="8721059978774585764">Brave račun: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
+<translation id="8721059978774585764">Crux račun: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
 <translation id="4824958205181053313">Otkazati sinhroniziranje?</translation>
 <translation id="5987361654425302510">Više informacija o Crux Root Storeu na novoj kartici.</translation>
 <translation id="4825532258163983651">Nije moguće izbrisati pristupni ključ</translation>
@@ -5023,7 +5023,7 @@ Koristite Ctrl + Alt + Smanjivanje osvjetljenja da umanjite.</translation>
       Chrome Root Program smatra pouzdanima i trajno se i kontinuirano pregleda.</translation>
 <translation id="4827283332383516812">Izbrišite karticu</translation>
 <translation id="4827675678516992122">Povezivanje nije uspjelo</translation>
-<translation id="4536267179863600153">Poboljšana provjera pravopisa u pregledniku Brave (tekst se šalje Braveu radi pravopisnih prijedloga)</translation>
+<translation id="4536267179863600153">Poboljšana provjera pravopisa u pregledniku Crux (tekst se šalje Cruxu radi pravopisnih prijedloga)</translation>
 <translation id="4827904420700932487">Kreiraj QR kôd za ovu sliku</translation>
 <translation id="4827970183019354123">Alat za provjeru URL-a</translation>
 <translation id="4828567746430452681">Aplikacija "<ph name="EXTENSION_NAME"/>" više nije podržana</translation>
@@ -5034,7 +5034,7 @@ Koristite Ctrl + Alt + Smanjivanje osvjetljenja da umanjite.</translation>
 <translation id="4835598628985424375">Napućivanje usana stiskanjem</translation>
 <translation id="4835677468087803981">Sakrivanje PIN-a</translation>
 <translation id="4836504898754963407">Upravljajte otiscima prstiju</translation>
-<translation id="7528143959514158804">Vratiti na Brave Pretraživanje?</translation>
+<translation id="5874707827918919153">Vratiti na Crux Pretraživanje?</translation>
 <translation id="4838170306476614339">Pregledajte fotografije, medijski sadržaj i obavještenja telefona</translation>
 <translation id="4838327282952368871">Sanjivo</translation>
 <translation id="4838836835474292213">Dozvoljen je pristup za čitanje međumemorije</translation>
@@ -5070,7 +5070,7 @@ Koristite Ctrl + Alt + Smanjivanje osvjetljenja da umanjite.</translation>
 <translation id="4854603338816296098">Adresa je uklonjena</translation>
 <translation id="485480310608090163">Više postavki i odobrenja</translation>
 <translation id="4857304314344645169">Pogledajte detaljno objašnjenje svih problema</translation>
-<translation id="1913048435257025864">Postavljanje pitanja Braveu o prethodnoj stranici: <ph name="PAGE_TITLE"/></translation>
+<translation id="1913048435257025864">Postavljanje pitanja Cruxu o prethodnoj stranici: <ph name="PAGE_TITLE"/></translation>
 <translation id="485806788160414322">Reproduciranje ili pauziranje medija</translation>
 <translation id="4858913220355269194">Fritz</translation>
 <translation id="4860012864737017059">Nedavna kartica</translation>
@@ -5135,7 +5135,7 @@ Koristite Ctrl + Alt + Smanjivanje osvjetljenja da umanjite.</translation>
 <translation id="4895799941222633551">Kreiranje &amp;prečice…</translation>
 <translation id="4898913189644355814">Web lokacija može sačuvati vaš željeni jezik ili artikle koje želite kupiti. Te informacije su dostupne web lokaciji i njenim poddomenama.</translation>
 <translation id="4899052647152077033">Inverzija boja</translation>
-<translation id="4899813415889597597">Povezivanje s računom za Brave Disk nije uspjelo</translation>
+<translation id="4899813415889597597">Povezivanje s računom za Crux Disk nije uspjelo</translation>
 <translation id="490031510406860025">Nije dozvoljeno na ovoj web lokaciji</translation>
 <translation id="490051679772058907"><ph name="REFRESH_RATE"/> Hz – skeniranje s preplitanjem</translation>
 <translation id="4900652253009739885">Nije moguće ukloniti jedini prekidač dodijeljen radnji "Odaberi". Pritisnite bilo koju tipku da: <ph name="RESPONSE"/>.</translation>
@@ -5242,7 +5242,7 @@ Koristite Ctrl + Alt + Smanjivanje osvjetljenja da umanjite.</translation>
 <translation id="4980805016576257426">Ova ekstenzija sadrži zlonamjeran softver.</translation>
 <translation id="1155815349907965796">Lozinka nije podijeljena. Provjerite internetsku vezu i jeste li prijavljeni u Cruxu. Nakon toga pokušajte ponovo.</translation>
 <translation id="498624032394115435">Svako s linkom može uređivati sve kartice.</translation>
-<translation id="6814280300414171363">Uvijek možete odabrati šta želite sinhronizirati u postavkama. Brave može personalizirati Pretraživanje i druge usluge na osnovu vaše historije.</translation>
+<translation id="6814280300414171363">Uvijek možete odabrati šta želite sinhronizirati u postavkama. Crux može personalizirati Pretraživanje i druge usluge na osnovu vaše historije.</translation>
 <translation id="4986728572522335985">Ovim će se izbrisati svi podaci na sigurnosnom ključu, uključujući njegov PIN</translation>
 <translation id="4988526792673242964">Stranice</translation>
 <translation id="4989479404508898003">Možete pretraživati historiju pregledanja na osnovu općeg sadržaja stranice, a ne samo naslova i URL-a stranice, i vidjeti poboljšane rezultate</translation>
@@ -5261,7 +5261,7 @@ Koristite Ctrl + Alt + Smanjivanje osvjetljenja da umanjite.</translation>
 <translation id="4997086284911172121">Nema internetske veze.</translation>
 <translation id="4998430619171209993">Uključeno</translation>
 <translation id="4999804342505941663">Uključi funkciju Ne ometaj</translation>
-<translation id="2033688757301422080">AI način rada u Brave Pretraživanju</translation>
+<translation id="2033688757301422080">AI način rada u Crux Pretraživanju</translation>
 <translation id="5001526427543320409">Kolačići treće strane</translation>
 <translation id="5003070249435823986">Pomoću pokreta pokrenite način rada za klizanje, a zatim pomaknite glavu u smjeru u kojem želite klizati. Ponovo izvršite taj pokret da napustite način rada za klizanje.</translation>
 <translation id="5003993274120026347">Sljedeća rečenica</translation>
@@ -5292,7 +5292,7 @@ Koristite Ctrl + Alt + Smanjivanje osvjetljenja da umanjite.</translation>
 <translation id="5022206631034207923">Zaključani ekran, kontrole</translation>
 <translation id="5024511550058813796">Na svim vašim sinhroniziranim uređajima ćete imati historiju, pa možete nastaviti s onim što ste radili</translation>
 <translation id="5024992827689317672">Podaci su izbrisani</translation>
-<translation id="5026492829171796515">Prijavite se da dodate Brave račun</translation>
+<translation id="5026492829171796515">Prijavite se da dodate Crux račun</translation>
 <translation id="5026806129670917316">Uključite WiFi</translation>
 <translation id="5026874946691314267">Ne prikazuj ponovo</translation>
 <translation id="5027550639139316293">Potvrda za e-poštu</translation>
@@ -5300,7 +5300,7 @@ Koristite Ctrl + Alt + Smanjivanje osvjetljenja da umanjite.</translation>
 <translation id="5031769842769721381">{SELECTED_ITEMS,plural, =0{Adrese}=1{Adrese ({SELECTED_ITEMS})}one{Adrese ({SELECTED_ITEMS})}few{Adrese ({SELECTED_ITEMS})}other{Adrese ({SELECTED_ITEMS})}}</translation>
 <translation id="5032430150487044192">Nije moguće kreirati QR kôd</translation>
 <translation id="5033137252639132982">Nije dozvoljeno korištenje senzora kretanja</translation>
-<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> može koristiti Brave Upravitelj lozinki da se prijavi za vas. <ph name="BEGIN_LINK"/>Saznajte kako <ph name="ACTOR_NAME"/> postupa s vašim podacima<ph name="END_LINK"/></translation>
+<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> može koristiti Crux Upravitelj lozinki da se prijavi za vas. <ph name="BEGIN_LINK"/>Saznajte kako <ph name="ACTOR_NAME"/> postupa s vašim podacima<ph name="END_LINK"/></translation>
 <translation id="5035846135112863536">Odaberite "Više detalja" u nastavku da saznate više informacija od pružaoca usluga <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/>.</translation>
 <translation id="5037676449506322593">Odaberi sve</translation>
 <translation id="5038621320029329200">Pouzdani certifikati</translation>
@@ -5415,7 +5415,7 @@ Koristite Ctrl + Alt + Smanjivanje osvjetljenja da umanjite.</translation>
 <translation id="5119173345047096771">Mozilla Firefox</translation>
 <translation id="5120886753782992638">Kliknite ovdje da posjetite <ph name="APPROVED_URL"/></translation>
 <translation id="5121130586824819730">Vaš tvrdi disk je pun.  Sačuvajte na drugoj lokaciji ili oslobodite više prostora na tvrdom disku.</translation>
-<translation id="2995025030822668865">Brave Pretraživanje na bočnoj ploči</translation>
+<translation id="2995025030822668865">Crux Pretraživanje na bočnoj ploči</translation>
 <translation id="5123433949759960244">Košarka</translation>
 <translation id="5125714798187802869">Aktiviraj</translation>
 <translation id="5125751979347152379">Nevažeći URL.</translation>
@@ -5430,11 +5430,11 @@ Koristite Ctrl + Alt + Smanjivanje osvjetljenja da umanjite.</translation>
 <translation id="5130080518784460891">Eten</translation>
 <translation id="5130675701626084557">Preuzimanje profila nije uspjelo. Pokušajte ponovo kasnije ili za pomoć kontaktirajte mobilnog operatera.</translation>
 <translation id="5131591206283983824">Prevlačenje dodirom na dodirnoj podlozi</translation>
-<translation id="112893101983775894">Vašem sadržaju na Brave Disku se pristupa samo radi pružanja ove funkcije pretraživanja fajlova. Ne koristi se za poboljšavanje Brave Pretraživanja. Brave neće pristupati sadržaju na Brave Disku ako izričito ne otpremite fajl.</translation>
+<translation id="112893101983775894">Vašem sadržaju na Crux Disku se pristupa samo radi pružanja ove funkcije pretraživanja fajlova. Ne koristi se za poboljšavanje Crux Pretraživanja. Crux neće pristupati sadržaju na Crux Disku ako izričito ne otpremite fajl.</translation>
 <translation id="5133035646508467110">Ako dijelite ovaj uređaj s drugima, možete koristiti otisak prsta da potvrdite identitet kad god koristite sačuvanu lozinku</translation>
 <translation id="5135533361271311778">Oznaka nije kreirana.</translation>
 <translation id="513555878193063507">Dodajte novi APN</translation>
-<translation id="3013375958255760305">Pretražite ovu sliku putem Bravea</translation>
+<translation id="3013375958255760305">Pretražite ovu sliku putem Cruxa</translation>
 <translation id="5136343472380336530">Provjerite jesu li oba uređaja otključana, jedan blizu drugoga i je li na njima uključen Bluetooth. <ph name="LINK_BEGIN"/>Saznajte više<ph name="LINK_END"/></translation>
 <translation id="5136529877787728692">F7</translation>
 <translation id="5138227688689900538">Prikaži manje</translation>
@@ -5514,7 +5514,7 @@ Koristite Ctrl + Alt + Smanjivanje osvjetljenja da umanjite.</translation>
 <translation id="519185197579575131">Koristi QT</translation>
 <translation id="5192062846343383368">Otvorite aplikaciju Family Link da vidite svoje postavke nadzora</translation>
 <translation id="5193602404493965468">* <ph name="FIELD_LIST"/> je obavezno polje</translation>
-<translation id="5193978546360574373">Ovim će se ukloniti pristup Brave Disku na Chromebooku, uključujući pristup bilo kojim fajlovima koji su dostupni offline</translation>
+<translation id="5193978546360574373">Ovim će se ukloniti pristup Crux Disku na Chromebooku, uključujući pristup bilo kojim fajlovima koji su dostupni offline</translation>
 <translation id="5195074424945754995">URL-ovi koji se podudaraju s ovim pravilima neće aktivirati prekidač preglednika, a mogu se otvarati u pregledniku <ph name="BROWSER_NAME"/> ili <ph name="ALTERNATIVE_BROWSER_NAME"/>.</translation>
 <translation id="5196790039230503600">Izvršite pokret, a zatim pomicanjem glave pokažite gdje želite ispustiti stavku. Ponovo izvršite pokret da je ispustite.</translation>
 <translation id="5197255632782567636">Internet</translation>
@@ -5562,7 +5562,7 @@ Koristite Ctrl + Alt + Smanjivanje osvjetljenja da umanjite.</translation>
 <translation id="5228704301508740018">{GROUP_COUNT,plural, =1{Poništiti grupisanje grupe kartica?}one{Poništiti grupisanje grupa kartica?}few{Poništiti grupisanje grupa kartica?}other{Poništiti grupisanje grupa kartica?}}</translation>
 <translation id="5230190638672215545">Upišite "uow" da dobijete "ươ"</translation>
 <translation id="5230516054153933099">Prozor</translation>
-<translation id="5232714764496316200">Dobijajte pomoć za domaću zadaću putem Brave Objektiva</translation>
+<translation id="5232714764496316200">Dobijajte pomoć za domaću zadaću putem Crux Objektiva</translation>
 <translation id="5233231016133573565">ID procesa</translation>
 <translation id="5233638681132016545">Nova kartica</translation>
 <translation id="5233736638227740678">&amp;Zalijepi</translation>
@@ -5605,7 +5605,7 @@ Koristite Ctrl + Alt + Smanjivanje osvjetljenja da umanjite.</translation>
 <translation id="5269659747698455324">Otključajte pristupne ključeve</translation>
 <translation id="5269977353971873915">Štampanje nije uspjelo</translation>
 <translation id="5271124474068841290">Dijeli trenutnu karticu s Geminijem, čak i kada mijenjate kartice. Vaši podaci se ne koriste za poboljšavanje generativnih AI modela.</translation>
-<translation id="5271578170655641944">Ukloniti pristup Brave Disku?</translation>
+<translation id="5271578170655641944">Ukloniti pristup Crux Disku?</translation>
 <translation id="527335345740023523">Trenutno imate <ph name="NUMBERED_ITEM_1"/>, <ph name="NUMBERED_ITEM_2"/>, <ph name="NUMBERED_ITEM_3"/> i drugo. Vaša organizacija, <ph name="ACCOUNT_MANAGER"/>, moći će vidjeti ove podatke i upravljati njima.</translation>
 <translation id="5273806377963980154">Uredite URL web lokacije</translation>
 <translation id="5275084684151588738">Korisnikovi rječnici</translation>
@@ -5649,7 +5649,7 @@ Koristite Ctrl + Alt + Smanjivanje osvjetljenja da umanjite.</translation>
 <translation id="5298315677001348398">Želite li nastaviti i dozvoliti ovom softveru da vrši izmjene na uređaju?</translation>
 <translation id="5299109548848736476">Bez praćenja</translation>
 <translation id="5299558715747014286">Pregledajte grupe kartica i upravljajte njima</translation>
-<translation id="5300667117276823109">Razgovori s Geminijem i <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>podaci Brave Workspacea<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> se neće pregledati ni koristiti za poboljšavanje generativnih AI modela. Gemini je AI i može pogriješiti.</translation>
+<translation id="5300667117276823109">Razgovori s Geminijem i <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>podaci Crux Workspacea<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> se neće pregledati ni koristiti za poboljšavanje generativnih AI modela. Gemini je AI i može pogriješiti.</translation>
 <translation id="5301398529256275325">Pokušajte pitati npr., "sažmi ovu stranicu" ili postavite vlastito pitanje.</translation>
 <translation id="5301954838959518834">Uredu, razumijem</translation>
 <translation id="5302032366299160685">Prije ponovnog pokušaja pričekajte dok se fajl ne otvori</translation>
@@ -5885,7 +5885,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="5493792505296048976">ekran je uključen</translation>
 <translation id="5494016731375030300">Nedavno zatvorene kartice</translation>
 <translation id="5494362494988149300">Otvori kada bude &amp;gotovo</translation>
-<translation id="5494439739088303974">Postavljanje pitanja o bilo kojem tekstu ili slici na stranici pomoću Brave Objektiva</translation>
+<translation id="5494439739088303974">Postavljanje pitanja o bilo kojem tekstu ili slici na stranici pomoću Crux Objektiva</translation>
 <translation id="7770686199113631429">Potvrdite identitet da je dobijete na svim uređajima s vašim Crux računom</translation>
 <translation id="5494920125229734069">Odaberi sve</translation>
 <translation id="5495466433285976480">Na ovaj način će se ukloniti svi lokalni korisnici, fajlovi, podaci i druge postavke nakon sljedećeg ponovnog pokretanja uređaja. Svi korisnici će se morati ponovo prijaviti.</translation>
@@ -5907,7 +5907,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="5501809658163361512">{COUNT,plural, =1{Prijem <ph name="ATTACHMENTS"/> s uređaja <ph name="DEVICE_NAME"/> nije uspio}one{Prijem <ph name="ATTACHMENTS"/> s uređaja <ph name="DEVICE_NAME"/> nije uspio}few{Prijem <ph name="ATTACHMENTS"/> s uređaja <ph name="DEVICE_NAME"/> nije uspio}other{Prijem <ph name="ATTACHMENTS"/> s uređaja <ph name="DEVICE_NAME"/> nije uspio}}</translation>
 <translation id="5501979953419946416">Napišite nešto novo</translation>
 <translation id="5502500733115278303">Uvezeno iz Firefoxa</translation>
-<translation id="8276179085852351028">Pretražite ovu sliku putem Bravea</translation>
+<translation id="8276179085852351028">Pretražite ovu sliku putem Cruxa</translation>
 <translation id="5503910407200952415">{NUM_PROFILES,plural, =1{&amp;Zatvori profil}one{&amp;Zatvori profil (# prozor)}few{&amp;Zatvori profil (# prozora)}other{&amp;Zatvori profil (# prozora)}}</translation>
 <translation id="5503982651688210506">I dalje dozvoli da <ph name="HOST"/> koristi i pomjera kameru te koristi mikrofon</translation>
 <translation id="5505307013568720083">Nema tinte</translation>
@@ -6081,7 +6081,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="5645369002069651355">Potvrđivanje adrese e-pošte</translation>
 <translation id="5646376287012673985">Lokacija</translation>
 <translation id="5646558797914161501">Biznismen</translation>
-<translation id="3783963471691739258">Pretražite pojam "<ph name="SEARCH_TERMS"/>" na Braveu</translation>
+<translation id="3783963471691739258">Pretražite pojam "<ph name="SEARCH_TERMS"/>" na Cruxu</translation>
 <translation id="5647989922796038257">Dijeli i sve audio izlaze</translation>
 <translation id="5648021990716966815">Priključak za mikrofon</translation>
 <translation id="5648166631817621825">Posljednjih 7 dana</translation>
@@ -6091,7 +6091,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="565461030474814383">Sačuvati na računu?</translation>
 <translation id="5654751240928365405">Ekstenzija je isključena jer više nije podržana</translation>
 <translation id="5655823808357523308">Podesite način na koji se boje prikazuju na ekranu</translation>
-<translation id="4196805003686694274">Pošaljite povratne informacije Braveu</translation>
+<translation id="4196805003686694274">Pošaljite povratne informacije Cruxu</translation>
 <translation id="5656944594833183876">Zatražite pomoć u vezi sa zadacima</translation>
 <translation id="5659593005791499971">E-pošta</translation>
 <translation id="5663459693447872156">Automatski prebaci na poluširinu</translation>
@@ -6160,7 +6160,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="5724723163580775373">Široki fokus</translation>
 <translation id="5725112283692663422">Pošaljite povratne informacije o kreiranju teme pomoću AI-ja</translation>
 <translation id="5727728807527375859">Ekstenzije, aplikacije i teme mogu oštetiti vaš računar. Jeste li sigurni da želite nastaviti?</translation>
-<translation id="5538728979139612034">Kartice se dijele radi relevantnijih odgovora. Brave koristi sadržaj i URL otvorene kartice kada pokrenete novi chat. Možete promijeniti ovu postavku bilo kada.</translation>
+<translation id="5538728979139612034">Kartice se dijele radi relevantnijih odgovora. Crux koristi sadržaj i URL otvorene kartice kada pokrenete novi chat. Možete promijeniti ovu postavku bilo kada.</translation>
 <translation id="2107224060567800228">Povezane Cruxove usluge</translation>
 <translation id="5729712731028706266">&amp;Prikaz</translation>
 <translation id="5731247495086897348">Za&amp;lijepi i kreni</translation>
@@ -6196,7 +6196,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="5758631781033351321">Listu za čitanje ćete pronaći ovdje</translation>
 <translation id="5759397201362801675">Odaberite raspoloženje</translation>
 <translation id="5759728514498647443">Aplikacija <ph name="APP_NAME"/> može čitati dokumente koje pošaljete za štampanje putem aplikacije <ph name="APP_NAME"/>.</translation>
-<translation id="479627652412010603">Također izbriši podatke pregledanja (<ph name="URL"/>), što me može odjaviti s domene Brave.com. <ph name="LEARN_MORE"/></translation>
+<translation id="1078284875970359597">Također izbriši podatke pregledanja (<ph name="URL"/>), što me može odjaviti s domene Crux.com. <ph name="LEARN_MORE"/></translation>
 <translation id="576283132499202180">Radi veće sigurnosti online uz roditeljeve odabire prijavi se na vlastiti profil putem <ph name="USER_EMAIL"/></translation>
 <translation id="5763175484528521679">Greška prilikom ažuriranja</translation>
 <translation id="5763751966069581670">USB uređaj nije pronađen</translation>
@@ -6216,7 +6216,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="5776450228446082914">Lista web lokacija koje se mogu otvarati u bilo kojem pregledniku.</translation>
 <translation id="5776571780337000608">Možete otvoriti i uređivati podržane fajlove pomoću ove aplikaciju u pregledniku fajla ili u drugim aplikacijama. Da kontrolirate koji fajlovi zadano otvaraju ovu aplikaciju, <ph name="BEGIN_LINK"/>saznajte kako postaviti zadane aplikacije na svom uređaju<ph name="END_LINK"/>.</translation>
 <translation id="4846204067081059585">Otvori Crux</translation>
-<translation id="5778491106820461378">Možete upravljati Brave računima na koje ste prijavljeni u <ph name="LINK_BEGIN"/>Postavkama<ph name="LINK_END"/>. Odobrenja koja ste dali web lokacijama i aplikacijama mogu se primijeniti na sve račune. Ako ne želite da web lokacije ili aplikacije pristupaju informacijama o vašem računu, možete se prijaviti na uređaj <ph name="DEVICE_TYPE"/> kao gost.</translation>
+<translation id="5778491106820461378">Možete upravljati Crux računima na koje ste prijavljeni u <ph name="LINK_BEGIN"/>Postavkama<ph name="LINK_END"/>. Odobrenja koja ste dali web lokacijama i aplikacijama mogu se primijeniti na sve račune. Ako ne želite da web lokacije ili aplikacije pristupaju informacijama o vašem računu, možete se prijaviti na uređaj <ph name="DEVICE_TYPE"/> kao gost.</translation>
 <translation id="5780011244986845107">Odabrani folder sadrži osjetljive fajlove. Jeste li sigurni da aplikaciji "<ph name="APP_NAME"/>" želite dozvoliti trajni pristup za čitanje u ovom folderu?</translation>
 <translation id="5780973441651030252">Prioritet procesa</translation>
 <translation id="5781120434102258025">Premjestite podatke školskog računa na lični račun</translation>
@@ -6227,7 +6227,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="5784291589716625675">Promijenite jezik aplikacije</translation>
 <translation id="8024630983852630925">Crux alati za fajlove</translation>
 <translation id="5787420647064736989">Naziv uređaja</translation>
-<translation id="5787582109651427233">Otvorite Brave Novčanik da dodate <ph name="BEGIN_LINK_LOYALTY_CARDS"/>kartice lojalnosti<ph name="END_LINK_LOYALTY_CARDS"/> ili <ph name="BEGIN_LINK_PAYMENT_METHODS"/>načine plaćanja<ph name="END_LINK_PAYMENT_METHODS"/> za Google Pay ili njima upravljate</translation>
+<translation id="5787582109651427233">Otvorite Crux Novčanik da dodate <ph name="BEGIN_LINK_LOYALTY_CARDS"/>kartice lojalnosti<ph name="END_LINK_LOYALTY_CARDS"/> ili <ph name="BEGIN_LINK_PAYMENT_METHODS"/>načine plaćanja<ph name="END_LINK_PAYMENT_METHODS"/> za Google Pay ili njima upravljate</translation>
 <translation id="5789581866075720267">Da uvezete lozinke na uslugu <ph name="BRAND"/> na ovom uređaju, odaberite CSV fajl.</translation>
 <translation id="5790085346892983794">Uspješno</translation>
 <translation id="5790651917470750848">Prosljeđivanje priključka već postoji</translation>
@@ -6284,7 +6284,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="5828545842856466741">Dodaj profil…</translation>
 <translation id="5828633471261496623">Štampanje...</translation>
 <translation id="5829214552954466783">Dijeljenje akreditiva <ph name="CREDENTIAL_TYPE"/> za korisničko ime: <ph name="USER_EMAIL"/></translation>
-<translation id="5829544019044013776">Vaši načini plaćanja u Brave Novčaniku</translation>
+<translation id="5829544019044013776">Vaši načini plaćanja u Crux Novčaniku</translation>
 <translation id="5830512293931520102">Lozinka je šifrirana i nikada nije vidljiva drugima</translation>
 <translation id="5831217499016131155">Google Wallet</translation>
 <translation id="583179300286794292">Prijavljeni ste kao <ph name="SPAN_START"/><ph name="DRIVE_ACCOUNT_EMAIL"/><ph name="SPAN_END"/></translation>
@@ -6314,7 +6314,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="5849212445710944278">Već dodano</translation>
 <translation id="5849288995120328556">Zaustaviti dijeljenje?</translation>
 <translation id="584945105664698226">Brzina govora</translation>
-<translation id="5851461096964823885">Nije moguće otvoriti fajl <ph name="FILE_NAMES"/> kada Brave Disk nije dostupan</translation>
+<translation id="5851461096964823885">Nije moguće otvoriti fajl <ph name="FILE_NAMES"/> kada Crux Disk nije dostupan</translation>
 <translation id="5851868085455377790">Izdaje:</translation>
 <translation id="5853487241227591972">4. korak od 4: dijagnostički podaci su izvezeni</translation>
 <translation id="5853489528507718113">Uobičajeno</translation>
@@ -6393,7 +6393,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="5906974869830879618">Unesite PIN</translation>
 <translation id="5908474332780919512">Pokreni aplikaciju prilikom prijave</translation>
 <translation id="5910363049092958439">Sa&amp;čuvaj sliku kao…</translation>
-<translation id="2862917592194634846">Brave Prevodilac</translation>
+<translation id="3401744624913381325">Crux Prevodilac</translation>
 <translation id="5911497236110691522">Da prebacite na sljedeći način unosa, pritisnite <ph name="KEY_CODES"/></translation>
 <translation id="5911545422157959623">Oznake su nedostupne u načinu rada za gosta</translation>
 <translation id="5914016309240354769">Priroda</translation>
@@ -6411,7 +6411,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="5922493635960054020">Blokirajte pristup JavaScript optimizatoru na novoposjećenim web lokacijama. Zahtijeva Sigurno pregledanje</translation>
 <translation id="6471353945169361413">Kliknite na "Prilagodite Crux"</translation>
 <translation id="5924047253200400718">Potražite pomoć<ph name="SCANNING_STATUS"/></translation>
-<translation id="5924438086390153180">Pitaj prije kopiranja ili premještanja Microsoft fajlova na Brave Disk</translation>
+<translation id="5924438086390153180">Pitaj prije kopiranja ili premještanja Microsoft fajlova na Crux Disk</translation>
 <translation id="5925057331573749968">Prijavljujte se brže koristeći QR kôd</translation>
 <translation id="5926936390113611560">Otvori sve profile</translation>
 <translation id="5718481683272971975">Preuzmite PDF fajlove umjesto automatskog otvaranja u Cruxu.</translation>
@@ -6431,7 +6431,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="594048410531370124">Tipka nije prepoznata. Pritisnite bilo koju tipku da <ph name="RESPONSE"/>.</translation>
 <translation id="5940614040566393493">Dobijte savjet</translation>
 <translation id="5941711191222866238">Minimiziraj</translation>
-<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 lozinka je sačuvana samo na ovom uređaju. Da je koristite na drugim uređajima, sačuvajte je na Brave računu.}one{{PASSWORD_COUNT} lozinka je sačuvana samo na ovom uređaju. Da ih koristite na drugim uređajima, sačuvajte ih na Brave računu.}few{{PASSWORD_COUNT} lozinke su sačuvane samo na ovom uređaju. Da ih koristite na drugim uređajima, sačuvajte ih na Brave računu.}other{{PASSWORD_COUNT} lozinki je sačuvano samo na ovom uređaju. Da ih koristite na drugim uređajima, sačuvajte ih na Brave računu.}}</translation>
+<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 lozinka je sačuvana samo na ovom uređaju. Da je koristite na drugim uređajima, sačuvajte je na Crux računu.}one{{PASSWORD_COUNT} lozinka je sačuvana samo na ovom uređaju. Da ih koristite na drugim uređajima, sačuvajte ih na Crux računu.}few{{PASSWORD_COUNT} lozinke su sačuvane samo na ovom uređaju. Da ih koristite na drugim uređajima, sačuvajte ih na Crux računu.}other{{PASSWORD_COUNT} lozinki je sačuvano samo na ovom uređaju. Da ih koristite na drugim uređajima, sačuvajte ih na Crux računu.}}</translation>
 <translation id="594221546068848596">Pretražite stranicu pomoću usluge <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
 <translation id="5942779427914696408">Vidljivost uređaja</translation>
 <translation id="5943127421590245687">Potvrda je uspješno izvršena. Da otključate i vratite lokalne podatke, unesite staru lozinku uređaja <ph name="DEVICE_TYPE"/>.</translation>
@@ -6502,7 +6502,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="5987624353990540124">{COUNT,plural, =1{Izolirani prozor se neće otvoriti nakon ponovnog pokretanja}one{Vaš {COUNT} izolirani prozor se neće ponovo otvoriti kada ponovo pokrenete}few{Vaša {COUNT} izolirana prozora se neće ponovo otvoriti kada ponovo pokrenete}other{Vaših {COUNT} izoliranih prozora se neće ponovo otvoriti kada ponovo pokrenete}}</translation>
 <translation id="598810097218913399">Ukloni dodjelu</translation>
 <translation id="5988563937187882754">Pogled udesno</translation>
-<translation id="1269111638239876694">Dok pregledate web lokacije, sadržaji stranica se šifriraju i pohranjuju na uređaj. Ovo može uticati na Braveove performanse</translation>
+<translation id="1269111638239876694">Dok pregledate web lokacije, sadržaji stranica se šifriraju i pohranjuju na uređaj. Ovo može uticati na Cruxove performanse</translation>
 <translation id="5990266201903445068">Samo WiFi</translation>
 <translation id="5990386583461751448">Prevedeno</translation>
 <translation id="5991039386730545918">Odabrana šema boja stranice se koristi samo dok je uključen visoki kontrast sistema</translation>
@@ -6527,7 +6527,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="6007053304250788613">Možete isključiti samo jedan ekran u načinu ogledala</translation>
 <translation id="6007240208646052708">Glasovno pretraživanje nije dostupno na vašem jeziku.</translation>
 <translation id="6007858579659393165">Kartice imaju novi prozirni izgled</translation>
-<translation id="2626511583221319874">Kada je uključen, Brave Prevodilac će ponuditi prevođenje web lokacija na vaš željeni jezik. Također može automatski prevoditi web lokacije.</translation>
+<translation id="228427071357084599">Kada je uključen, Crux Prevodilac će ponuditi prevođenje web lokacija na vaš željeni jezik. Također može automatski prevoditi web lokacije.</translation>
 <translation id="6011193465932186973">Otisak prsta</translation>
 <translation id="6011308810877101166">Poboljšanje prijedloga za pretraživanje</translation>
 <translation id="6011908034087870826">Slanje linka na uređaj <ph name="DEVICE_NAME"/></translation>
@@ -6569,7 +6569,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="6052488962264772833">Napišite pristupni kôd da počnete emitirati</translation>
 <translation id="6052557981901634648">Napravite plan</translation>
 <translation id="6052976518993719690">Tijelo zaduženo za SSL sertifikaciju</translation>
-<translation id="5270972322901415631">Pretraživa&amp;nje ove stranice putem Bravea…</translation>
+<translation id="5270972322901415631">Pretraživa&amp;nje ove stranice putem Cruxa…</translation>
 <translation id="6054284857788651331">Nedavno zatvorena grupa kartica</translation>
 <translation id="6054819000749443354">Otvori Postavke sistema</translation>
 <translation id="6054961935262556546">Promijeni vidljivost</translation>
@@ -6646,8 +6646,8 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="6108952804512516814">Kreiranje uz AI</translation>
 <translation id="6110794992500777605">Moje prečice i web lokacije</translation>
 <translation id="611080676871930948">Pošaljite povratne informacije o načinu rada za čitanje</translation>
-<translation id="6111718295497931251">Uklonite pristup Brave Disku</translation>
-<translation id="934027498329250030">Pitajte Brave o pojmu "<ph name="SEARCH_TERMS"/>"</translation>
+<translation id="6111718295497931251">Uklonite pristup Crux Disku</translation>
+<translation id="934027498329250030">Pitajte Crux o pojmu "<ph name="SEARCH_TERMS"/>"</translation>
 <translation id="6112727384379533756">Dodaj tiket</translation>
 <translation id="7676995779436500297">Postavite zadani pretraživač za preglednik Crux i pokretač uređaja <ph name="DEVICE_TYPE"/></translation>
 <translation id="6113832060210023016">pokretač + klik</translation>
@@ -6782,7 +6782,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="6212168817037875041">Isključi ekran</translation>
 <translation id="6212752530110374741">Pošalji link e-poštom</translation>
 <translation id="6214106213498203737">Akvarel</translation>
-<translation id="6214157047210274853">Uredite u Brave Novčaniku</translation>
+<translation id="6214157047210274853">Uredite u Crux Novčaniku</translation>
 <translation id="621470880408090483">Nemoj dozvoliti web lokacijama povezivanje s Bluetooth uređajima</translation>
 <translation id="6215039389782910006">{1,plural, =1{Radi zaštite sigurnost lozinki, <ph name="BRAND"/> se zaključava nakon 1 minute neaktivnosti}one{Radi zaštite sigurnost lozinki, <ph name="BRAND"/> se zaključava nakon # minute neaktivnosti}few{Radi zaštite sigurnost lozinki, <ph name="BRAND"/> se zaključava nakon # minute neaktivnosti}other{Radi zaštite sigurnost lozinki, <ph name="BRAND"/> se zaključava nakon # minuta neaktivnosti}}</translation>
 <translation id="6216154119179790291">Klizanje na prvu karticu</translation>
@@ -6815,7 +6815,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="6239558157302047471">Ponovo učitaj &amp;okvir</translation>
 <translation id="6240637845286751292">Dozvoljeno. Uključite <ph name="LINK_BEGIN"/>pristup lokaciji sistema<ph name="LINK_END"/>.</translation>
 <translation id="6240821072888636753">Pitaj svaki put</translation>
-<translation id="4174528239215311406">Da koristite Brave upravitelj lozinki sa svojim operativnim sistemom, ponovo pokrenite Brave i dozvolite pristup upravitelju lozinki računara. Kartice će se ponovo otvoriti nakon ponovnog pokretanja.</translation>
+<translation id="4174528239215311406">Da koristite Crux upravitelj lozinki sa svojim operativnim sistemom, ponovo pokrenite Crux i dozvolite pristup upravitelju lozinki računara. Kartice će se ponovo otvoriti nakon ponovnog pokretanja.</translation>
 <translation id="6241530762627360640">Pristup informacijama o Bluetooth uređajima koji su upareni s vašim sistemom i Bluetooth uređajima otkrivenim u blizini.</translation>
 <translation id="6241844896329831164">Pristup nije potreban</translation>
 <translation id="6242589501614145408">Poništite sigurnosni ključ</translation>
@@ -6824,7 +6824,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="6243774244933267674">Server je nedostupan</translation>
 <translation id="6244245036423700521">Uvezi ONC fajl</translation>
 <translation id="6244558433635108262">{COUNT,plural, =1{Izolirani prozor se neće ponovo otvoriti.}one{# izolirani prozor se neće ponovo otvoriti.}few{# izolirana prozora se neće ponovo otvoriti.}other{# izoliranih prozora se neće ponovo otvoriti.}}</translation>
-<translation id="5455369595872837596">Lozinki možete pristupiti u Brave upravitelju lozinki</translation>
+<translation id="5455369595872837596">Lozinki možete pristupiti u Crux upravitelju lozinki</translation>
 <translation id="2608597470221789302">Crux upravitelju lozinki</translation>
 <translation id="6247620186971210352">Nije pronađena nijedna aplikacija</translation>
 <translation id="6247708409970142803"><ph name="PERCENTAGE"/>%</translation>
@@ -6851,7 +6851,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="6264485186158353794">Nazad na sigurno</translation>
 <translation id="6264636978858465832">Upravitelj lozinki treba više pristupa</translation>
 <translation id="626495329434552273">Dozvoljeno je nadjačavanje unosa tastaturom</translation>
-<translation id="4597203564165191879">Dok ste prijavljeni, na svim svojim uređajima možete koristiti oznake, ekstenzije i druge stavke sačuvane na Brave računu</translation>
+<translation id="4597203564165191879">Dok ste prijavljeni, na svim svojim uređajima možete koristiti oznake, ekstenzije i druge stavke sačuvane na Crux računu</translation>
 <translation id="6265159465845424232">Pitaj prije kopiranja ili premještanja Microsoft fajlova na Microsoft OneDrive</translation>
 <translation id="6265687851677020761">Ukloni priključak</translation>
 <translation id="6266532094411434237">Povezivanje s uređajem <ph name="DEVICE"/></translation>
@@ -6984,7 +6984,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="6372413553057593904">Neaktivna kartica u prozoru "<ph name="WINDOW_TITLE"/>"</translation>
 <translation id="6374077068638737855">Iceweasel</translation>
 <translation id="6374469231428023295">Pokušaj ponovo</translation>
-<translation id="3816315808514424202">Stare verzije Braveovih aplikacija se neće moći otvarati na Linux uređajima nakon decembra 2022. Kontaktirajte administratora da ažurirate na novu verziju ili uklonite ovu aplikaciju.</translation>
+<translation id="3816315808514424202">Stare verzije Cruxovih aplikacija se neće moći otvarati na Linux uređajima nakon decembra 2022. Kontaktirajte administratora da ažurirate na novu verziju ili uklonite ovu aplikaciju.</translation>
 <translation id="6377268785556383139">1 rezultat za pojam "'<ph name="SEARCH_TEXT"/>"</translation>
 <translation id="6378392501584240055">Otvori samo putem WiFi mreža</translation>
 <translation id="6379228010899751161">Potvrdite identitet da uvijek možete koristiti lozinke na računu <ph name="ACCOUNT_EMAIL"/></translation>
@@ -7009,7 +7009,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="6395423953133416962">Pošalji <ph name="BEGIN_LINK1"/>sistemske informacije<ph name="END_LINK1"/> i <ph name="BEGIN_LINK2"/>metriku<ph name="END_LINK2"/></translation>
 <translation id="6398715114293939307">Ukloni Google Play trgovinu</translation>
 <translation id="6398765197997659313">Napusti prikaz preko cijelog ekrana</translation>
-<translation id="639880411171387127">Odabir Brave Objektiva. Brisanje odabira Brave Objektiva pritiskanjem Entera ili Backspacea</translation>
+<translation id="639880411171387127">Odabir Crux Objektiva. Brisanje odabira Crux Objektiva pritiskanjem Entera ili Backspacea</translation>
 <translation id="6399675241776343019">Odbijeno</translation>
 <translation id="6399774419735315745">Špijunka</translation>
 <translation id="6400360390396538896">Uvijek na <ph name="ORIGIN"/></translation>
@@ -7028,7 +7028,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="6410257289063177456">Fajlovi slike</translation>
 <translation id="6410328738210026208">Promijeni kanal i pokreni Powerwash</translation>
 <translation id="6410390304316730527">Sigurno pregledanje vas štiti od napadača koji vas mogu prevarom navesti da uradite nešto opasno, naprimjer, da instalirate zlonamjerni softver ili otkrijete lične informacije kao što su lozinke i brojevi telefona ili kreditne kartice. Ako ga isključite, budite oprezni prilikom pregledanja nepoznatih ili sumnjivih web lokacija.</translation>
-<translation id="6953547846348320454">Dok ste prijavljeni, na svim svojim uređajima možete koristiti teme, postavke i druge stavke sačuvane na Brave računu</translation>
+<translation id="6953547846348320454">Dok ste prijavljeni, na svim svojim uređajima možete koristiti teme, postavke i druge stavke sačuvane na Crux računu</translation>
 <translation id="6411135999030237579">Automatsko ponavljanje tipke pritiskom i zadržavanjem</translation>
 <translation id="6415757856498750027">Upišite "w" da dobijete "ư"</translation>
 <translation id="6415900369006735853">Povežite se na internet pomoću telefona</translation>
@@ -7113,7 +7113,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="4548334382185569991">Prikaz više informacija na Crux Kalendaru</translation>
 <translation id="6474401088838630457">Pitajte Gemini više o ovome</translation>
 <translation id="6474498546677193336">Prekidanje dijeljenja nije uspjelo jer neka aplikacija koristi ovaj folder. Dijeljenje foldera će se prekinuti nakon sljedećeg isključivanja Linuxa.</translation>
-<translation id="6474884162850599008">Prekini vezu s računom za Brave Disk</translation>
+<translation id="6474884162850599008">Prekini vezu s računom za Crux Disk</translation>
 <translation id="6476482583633999078">Brzina govora</translation>
 <translation id="6476671549211161535">Na uređaju <ph name="DEVICE_NAME"/> pritisnite dugme koje nije ni lijevo ni desno dugme miša.</translation>
 <translation id="6477822444490674459">Sinhroniziranje obavještenja nije podržano za telefone na radnom profilu. <ph name="LINK_BEGIN"/>Saznajte više<ph name="LINK_END"/></translation>
@@ -7148,7 +7148,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="6508261954199872201">Aplikacija: <ph name="APP_NAME"/></translation>
 <translation id="6511827214781912955">Razmislite o tom da izbrišete fajl <ph name="FILENAME"/> da drugi koji koriste ovaj uređaj ne mogu vidjeti vaše lozinke</translation>
 <translation id="6512759338201777379"><ph name="INDEX"/>. generirana slika; predmet: <ph name="SUBJECT"/>; raspoloženje: <ph name="MOOD"/>.</translation>
-<translation id="6513247462497316522">Ako niste povezani na drugu mrežu, Brave će koristiti prijenos podataka na mobilnoj mreži.</translation>
+<translation id="6513247462497316522">Ako niste povezani na drugu mrežu, Crux će koristiti prijenos podataka na mobilnoj mreži.</translation>
 <translation id="6514010653036109809">Dostupni uređaj:</translation>
 <translation id="6516990372629061585">Pregledajte uvezene certifikate iz Linuxa</translation>
 <translation id="6517382055541687102">Odabrani uređaj je promijenjen u uređaj <ph name="DEVICE_NAME"/></translation>
@@ -7173,10 +7173,10 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="6530030995840538405"><ph name="INDEX"/>. generirana slika; predmet: <ph name="SUBJECT"/></translation>
 <translation id="6530186581263215931">Ove postavke je primijenio vaš administrator</translation>
 <translation id="6530267432324197764">Profilom upravlja <ph name="MANAGER"/></translation>
-<translation id="6532101170117367231">Sačuvaj na Brave Disk</translation>
+<translation id="6532101170117367231">Sačuvaj na Crux Disk</translation>
 <translation id="6532106788206463496">Sačuvaj izmjene</translation>
 <translation id="6532663472409656417">Uređaj prijavljenog preduzeća</translation>
-<translation id="2326703104633309781">Koristite Brave Prevodioca</translation>
+<translation id="8098455589568010142">Koristite Crux Prevodioca</translation>
 <translation id="65334502113648172">Pritisnite tipke sa strelicama da smanjite ili proširite područje prikaza. Da pomjerate područje prikaza, pritisnite tipke shift i +, a zatim koristite tipke sa strelicama.</translation>
 <translation id="6534018044332449019">Nije instalirana nijedna aplikacija.</translation>
 <translation id="6535331821390304775">Uvijek dozvolite web lokaciji <ph name="ORIGIN"/> da otvara linkove ove vrste u povezanoj aplikaciji</translation>
@@ -7195,7 +7195,7 @@ Ovoj radnji možete dodijeliti više prekidača.</translation>
 <translation id="6547354035488017500">Oslobodite najmanje 512 MB prostora ili će vaš uređaj prestati raditi. Da oslobodite prostor, izbrišite fajlove iz pohrane na uređaju.</translation>
 <translation id="6548240707386871455">Prečica za poboljšano automatsko popunjavanje</translation>
 <translation id="654871471440386944">Uključiti navigaciju kursorom?</translation>
-<translation id="2892841437207418944">Otvorite bočnu ploču Brave Pretraživanja</translation>
+<translation id="2892841437207418944">Otvorite bočnu ploču Crux Pretraživanja</translation>
 <translation id="6549038875972762904">Ponovi postavljanje</translation>
 <translation id="6550675742724504774">Opcije</translation>
 <translation id="6550790536557204077">Vašim <ph name="BEGIN_LINK"/>profilom upravlja<ph name="END_LINK"/> <ph name="MANAGER"/></translation>
@@ -7297,7 +7297,7 @@ Imate još # ugroženih lozinki. Cruxov Upravitelj lozinki preporučuje da odmah
 <translation id="6613267708691765962">Skeniranje radi provjere prisustva zlonamjernog softvera…</translation>
 <translation id="6614219106064338118">Pokreni chat</translation>
 <translation id="6615455863669487791">Pokaži mi</translation>
-<translation id="5146630705831894319">Ponudi Brave Prevodioca za web lokacije i PDF-ove na drugim jezicima</translation>
+<translation id="3900309297645615926">Ponudi Crux Prevodioca za web lokacije i PDF-ove na drugim jezicima</translation>
 <translation id="6618013221808317456">Nemoj dozvoliti web lokacijama da koriste optimizaciju JavaScripta</translation>
 <translation id="6618154741503063152">Nije moguće otpremiti. Prilozi nisu dozvoljeni.</translation>
 <translation id="6619058681307408113">Line Printer Daemon (LPD)</translation>
@@ -7391,7 +7391,7 @@ Imate još # ugroženih lozinki. Cruxov Upravitelj lozinki preporučuje da odmah
 <translation id="6686665106869989887">Kartica je pomjerena udesno</translation>
 <translation id="6686676261102452995">Otvorili ste danas</translation>
 <translation id="6686817083349815241">Sačuvajte svoju lozinku</translation>
-<translation id="8244419959467378067">Promijenite PIN za Brave upravitelj lozinki</translation>
+<translation id="8244419959467378067">Promijenite PIN za Crux upravitelj lozinki</translation>
 <translation id="6687079240787935001">Sakrij: <ph name="MODULE_TITLE"/></translation>
 <translation id="6689092196793298127">Organizator</translation>
 <translation id="6689948774466767379">Tipke za miš</translation>
@@ -7417,7 +7417,7 @@ Imate još # ugroženih lozinki. Cruxov Upravitelj lozinki preporučuje da odmah
 <translation id="6707389671160270963">Potvrda SSL klijenta</translation>
 <translation id="6707671917294473995">Web lokacijama nije dozvoljeno da koriste vašu kameru</translation>
 <translation id="6709002550153567782">{NUM_PAGES,plural, =0{<ph name="PAGE_TITLE"/>}=1{<ph name="PAGE_TITLE"/> i još 1 kartica}one{<ph name="PAGE_TITLE"/> i još # kartica}few{<ph name="PAGE_TITLE"/> i još # kartice}other{<ph name="PAGE_TITLE"/> i još # kartica}}</translation>
-<translation id="8994139474789535427">Postavke Braveovih usluga</translation>
+<translation id="8994139474789535427">Postavke Cruxovih usluga</translation>
 <translation id="6710213216561001401">Nazad</translation>
 <translation id="6710394144992407503">Provjeravaj pravopisne greške prilikom pisanja teksta na web stranicama</translation>
 <translation id="6711236403841768371">Prije <ph name="END_DATE"/></translation>
@@ -7504,13 +7504,13 @@ Imate još # ugroženih lozinki. Cruxov Upravitelj lozinki preporučuje da odmah
 <translation id="6777817260680419853">Preusmjeravanje je blokirano</translation>
 <translation id="6777845730143344223">Više informacija o pretplatama na Passpoint</translation>
 <translation id="6779092717724412415">Da kreirate istaknuti tekst poput ovog, odaberite bilo koji tekst i kliknite desnim klikom.</translation>
-<translation id="4302311572898487420">Brave upravitelj lozinki treba pristup MacOS Keychainu</translation>
+<translation id="4302311572898487420">Crux upravitelj lozinki treba pristup MacOS Keychainu</translation>
 <translation id="677965093459947883">Vrlo mali</translation>
 <translation id="6781005693196527806">&amp;Upravljajte pretraživačima...</translation>
 <translation id="6781284683813954823">Doodle link</translation>
 <translation id="6783036716881942511">Zaboraviti ovaj uređaj?</translation>
 <translation id="6783667414610055871">Postavke Microsoft OneDrivea</translation>
-<translation id="678520006562636090">Isprobajte Brave Objektiv na uređaju <ph name="DEVICE_TYPE"/></translation>
+<translation id="678520006562636090">Isprobajte Crux Objektiv na uređaju <ph name="DEVICE_TYPE"/></translation>
 <translation id="6785594991951195537">Koristite <ph name="PASSWORD_DOMAIN"/></translation>
 <translation id="6785739405821760313">Pregled sačuvanih radnih površina. Pritisnite karticu da navigirate.</translation>
 <translation id="7661453376951951536">Koristite <ph name="FOCUS_TOGGLE_HOTKEY"/> da otvorite Gemini u Cruxu</translation>
@@ -7581,7 +7581,7 @@ Imate još # ugroženih lozinki. Cruxov Upravitelj lozinki preporučuje da odmah
 <translation id="6825184156888454064">Poredaj po imenu</translation>
 <translation id="6827121912381363404">Dozvolite svim ekstenzijama da čitaju i mijenjaju web lokaciju <ph name="PERMITTED_SITE"/></translation>
 <translation id="1553548525520681305">Vaše aplikacije i postavke će se sinhronizirati na svim ChromeOS uređajima na kojima ste prijavljeni putem Crux računa. Za opcije sinhronizacije preglednika, idite u <ph name="LINK_BEGIN"/>postavke Cruxa<ph name="LINK_END"/>.</translation>
-<translation id="8295391943105726234">Stare verzije Braveovih aplikacija se neće moći otvarati na Windows uređajima nakon decembra 2022. Kontaktirajte administratora da ažurirate na novu verziju ili uklonite ovu aplikaciju.</translation>
+<translation id="8295391943105726234">Stare verzije Cruxovih aplikacija se neće moći otvarati na Windows uređajima nakon decembra 2022. Kontaktirajte administratora da ažurirate na novu verziju ili uklonite ovu aplikaciju.</translation>
 <translation id="6828182567531805778">Unesite pristupni izraz za sinhroniziranje svojih podataka</translation>
 <translation id="6828860976882136098">Postavljanje automatskog ažuriranja za sve korisnike nije uspjelo (greška prilikom izvršenja pripremnih radnji: <ph name="ERROR_NUMBER"/>)</translation>
 <translation id="3612701497488177767">Prikazan vam je kalendar da lakše pređete na sljedeći događaj na Crux Kalendaru.
@@ -7653,7 +7653,7 @@ Imate još # ugroženih lozinki. Cruxov Upravitelj lozinki preporučuje da odmah
 <translation id="6871644448911473373">OCSP odzivni server: <ph name="LOCATION"/></translation>
 <translation id="6871860225073478239">Jezici…</translation>
 <translation id="6873156759937047811">PIN:</translation>
-<translation id="5189979109199910058">Kada je uključen, Brave Prevodilac će ponuditi prevođenje web lokacija i PDF-ova na vaš željeni jezik. Također može automatski prevoditi web lokacije.</translation>
+<translation id="1461267037776518038">Kada je uključen, Crux Prevodilac će ponuditi prevođenje web lokacija i PDF-ova na vaš željeni jezik. Također može automatski prevoditi web lokacije.</translation>
 <translation id="6873571253135628430">Promijenite odobrenja za web lokaciju</translation>
 <translation id="6874986444867497677">Završavanje instalacije nije uspjelo. Pokušajte ponovo ili zatvorite ovaj prozor.</translation>
 <translation id="6876155724392614295">Bicikl</translation>
@@ -7686,7 +7686,7 @@ Imate još # ugroženih lozinki. Cruxov Upravitelj lozinki preporučuje da odmah
 <translation id="6900654715912436255">Jeste li sigurni da želite izbrisati ovaj pretraživač?</translation>
 <translation id="6900883974539674431">Kreirajte grupe kartica koje se automatski pohranjuju i ažuriraju na svim vašim uređajima</translation>
 <translation id="6901024547292737736"><ph name="ACTUAL_CHAR_COUNT"/>/<ph name="MAX_CHAR_COUNT"/></translation>
-<translation id="726370530125960771">Kada pretražujete historiju pregledanja, pretraživanja historije, sadržaj stranica s najboljim podudaranjima i generirani rezultati modela se šalju Braveu</translation>
+<translation id="726370530125960771">Kada pretražujete historiju pregledanja, pretraživanja historije, sadržaj stranica s najboljim podudaranjima i generirani rezultati modela se šalju Cruxu</translation>
 <translation id="6902066522699286937">Glas za pregled</translation>
 <translation id="6902336033320348843">Odjeljak nije podržan: <ph name="ERROR_LINE"/></translation>
 <translation id="7118551257572502094">Vaši podaci će se sinhronizirati na svim preglednicima Crux na kojima ste uključili sinhronizaciju za ovaj račun. Za opcije sinhronizacije ChromeOS-a, idite u <ph name="LINK_BEGIN"/>Postavke ChromeOS-a<ph name="LINK_END"/>.</translation>
@@ -7755,7 +7755,7 @@ Imate još # ugroženih lozinki. Cruxov Upravitelj lozinki preporučuje da odmah
 <translation id="695817292005698051">Prag otkrivanja pokreta</translation>
 <translation id="6959882218873172284">POST zahtjev</translation>
 <translation id="6960133692707095572">Posjetite bez karte</translation>
-<translation id="8979541182892637256">Preuzimanje fajlova govora na jeziku <ph name="LANGUAGE"/> nije uspjelo. Pokušaj preuzimanja će se izvršiti kasnije. Govor će se poslati Braveu na obradu kad se završi preuzimanje.</translation>
+<translation id="8979541182892637256">Preuzimanje fajlova govora na jeziku <ph name="LANGUAGE"/> nije uspjelo. Pokušaj preuzimanja će se izvršiti kasnije. Govor će se poslati Cruxu na obradu kad se završi preuzimanje.</translation>
 <translation id="6961327401577924850">Web lokacije obično pretražuju Bluetooth uređaje radi funkcija kao što je postavljanje ili sinhroniziranje pratilice male potrošnje energije, uređaja za praćenje zdravlja ili fitnesa ili pametnog svjetla</translation>
 <translation id="6963772203726867701">Nije otkriveno</translation>
 <translation id="6963872466817251924">Istakni kursor za tekst</translation>
@@ -7782,7 +7782,7 @@ Imate još # ugroženih lozinki. Cruxov Upravitelj lozinki preporučuje da odmah
 <translation id="6978121630131642226">Pretraživači</translation>
 <translation id="6979041727349121225">Ušteda energije</translation>
 <translation id="6979044105893951891">Pokretanje i izlaz iz upravljanih sesija gosta</translation>
-<translation id="6979158407327259162">Brave Disk</translation>
+<translation id="6979158407327259162">Crux Disk</translation>
 <translation id="6979440798594660689">Isključi zvuk (zadano)</translation>
 <translation id="6979557074007409812">Da, drži moje podatke zasebno od radnog profila</translation>
 <translation id="6979737339423435258">Sve vrijeme</translation>
@@ -7859,7 +7859,7 @@ Imate još # ugroženih lozinki. Cruxov Upravitelj lozinki preporučuje da odmah
 <translation id="7030304022046916278">Šalje URL-ove Sigurnom pregledanju na provjeru</translation>
 <translation id="7030695672997239647">Desnim klikom kliknite na Karticu i odaberite "Dodaj karticu u grupu" a zatim odaberite "Nova grupa"</translation>
 <translation id="7031608529463141342"><ph name="WINDOW_TITLE"/> – serijski priključak je povezan</translation>
-<translation id="7014059615108255384">Brave račun: <ph name="USER_EMAIL"/></translation>
+<translation id="7014059615108255384">Crux račun: <ph name="USER_EMAIL"/></translation>
 <translation id="7033616203784997570">Unos može sadržavati najviše 62 znaka</translation>
 <translation id="7033731598469029604">Automatsko pregledanje</translation>
 <translation id="70356134210715500">Nabavite pristupne ključeve</translation>
@@ -7869,7 +7869,7 @@ Imate još # ugroženih lozinki. Cruxov Upravitelj lozinki preporučuje da odmah
 <translation id="7037509989619051237">Tekst za pregledanje</translation>
 <translation id="7037633074390821254">Ograničenje DNS-a ili CIDR-a</translation>
 <translation id="7038632520572155338">Pristup pomoću prekidača</translation>
-<translation id="7038710352229712897">Dodajte drugi Brave račun za korisnika <ph name="USER_NAME"/></translation>
+<translation id="7038710352229712897">Dodajte drugi Crux račun za korisnika <ph name="USER_NAME"/></translation>
 <translation id="7039326228527141150">Pristup USB uređajima dobavljača <ph name="VENDOR_NAME"/></translation>
 <translation id="7039697949826432881">Nije moguće otpremiti. Fajl premašuje maksimalnu podržanu veličinu od <ph name="MAX_FILE_SIZE"/> MB.</translation>
 <translation id="7039912931802252762">Prijava na Microsoft pametnu karticu</translation>
@@ -7923,7 +7923,7 @@ Imate još # ugroženih lozinki. Cruxov Upravitelj lozinki preporučuje da odmah
 <translation id="5104901478213157523">Postavljanje pitanja Cruxu o ovoj stranici: <ph name="PAGE_TITLE"/></translation>
 <translation id="708550780726587276">(nije konfigurirano)</translation>
 <translation id="7086377898680121060">Posvijetli</translation>
-<translation id="7086672505018440886">Uključi fajlove zapisnika Bravea u arhivu.</translation>
+<translation id="7086672505018440886">Uključi fajlove zapisnika Cruxa u arhivu.</translation>
 <translation id="7088434364990739311">Pokretanje provjere ažuriranja nije uspjelo (kôd greške <ph name="ERROR"/>).</translation>
 <translation id="7088960765736518739">Pristup pomoću prekidača</translation>
 <translation id="7089253021944603172">Kartica je ponovo aktivna</translation>
@@ -8189,7 +8189,7 @@ Imate još # ugroženih lozinki. Cruxov Upravitelj lozinki preporučuje da odmah
 <translation id="7292195267473691167"><ph name="LOCALE"/> (<ph name="VARIANT"/>)</translation>
 <translation id="7293774463163321848">Historija pretraživanja, historija Geminija i lozinke se mogu izbrisati u njihovim postavkama upravljanja</translation>
 <translation id="7296503797589217366">Odaberite folder <ph name="FOLDER_TITLE"/></translation>
-<translation id="7297228218361240128">Sačuvajte informacije u Brave Novčaniku sa stranica koje pregledate</translation>
+<translation id="7297228218361240128">Sačuvajte informacije u Crux Novčaniku sa stranica koje pregledate</translation>
 <translation id="7297726121602187087">Tamnozelena</translation>
 <translation id="7298195798382681320">Preporučeno</translation>
 <translation id="7299515639584427954">Promijeniti zadanu aplikaciju za podržane linkove?</translation>
@@ -8324,7 +8324,7 @@ Imate još # ugroženih lozinki. Cruxov Upravitelj lozinki preporučuje da odmah
 <translation id="7395774987022469191">Cijeli ekran</translation>
 <translation id="7396017167185131589">Dijeljeni folderi će se pojaviti ovdje</translation>
 <translation id="7396845648024431313">Aplikacija <ph name="APP_NAME"/> će se pokrenuti pri pokretanju sistema i nastavit će raditi u pozadini čak i nakon što zatvorite sve druge prozore proizvoda <ph name="PRODUCT_NAME"/>.</translation>
-<translation id="7398815534290329738">Chatovi se pregledaju i koriste za poboljšavanje Brave AI-ja. Gemini je AI i može pogriješiti. Određeni sadržaj možda nije primjeren za sve. Možete <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>upravljati aktivnošću<ph name="END_LINK_MANAGE_ACTIVITY"/>, uključujući informacije o lokaciji. <ph name="BEGIN_LINK_LEARN_MORE"/>Saznajte više o svojim izborima<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="7398815534290329738">Chatovi se pregledaju i koriste za poboljšavanje Crux AI-ja. Gemini je AI i može pogriješiti. Određeni sadržaj možda nije primjeren za sve. Možete <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>upravljati aktivnošću<ph name="END_LINK_MANAGE_ACTIVITY"/>, uključujući informacije o lokaciji. <ph name="BEGIN_LINK_LEARN_MORE"/>Saznajte više o svojim izborima<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="7399045143794278225">Prilagodi sinhronizaciju</translation>
 <translation id="7399616692258236448">Zahtjevi za lokaciju se automatski blokiraju za sve web lokacije osim onih koje omogućite</translation>
 <translation id="7399802613464275309">Sigurnosna provjera</translation>
@@ -8394,12 +8394,12 @@ Imate još # ugroženih lozinki. Cruxov Upravitelj lozinki preporučuje da odmah
 <translation id="7434969625063495310">Dodavanje servera za štampanje nije uspjelo. Provjerite konfiguraciju servera i pokušajte ponovo.</translation>
 <translation id="7435500219604275502">Primijeni ažuriranje</translation>
 <translation id="7439519621174723623">Dodajte naziv uređaja da nastavite</translation>
-<translation id="7404610376221341525">Brave Pretraživanje</translation>
+<translation id="2774602160722289395">Crux Pretraživanje</translation>
 <translation id="7441736921018636843">Za promjenu ove postavke <ph name="BEGIN_LINK"/>poništite sinhronizaciju<ph name="END_LINK"/> da uklonite pristupni izraz sinhronizacije</translation>
 <translation id="7441830548568730290">Drugi korisnici</translation>
 <translation id="744341768939279100">Izradi novi profil</translation>
 <translation id="744366959743242014">Podaci se trenutno učitavaju, što može potrajati nekoliko sekundi.</translation>
-<translation id="6470635120107893736">Pristupite svojim lozinkama kad god ste prijavljeni na Brave račun.</translation>
+<translation id="6470635120107893736">Pristupite svojim lozinkama kad god ste prijavljeni na Crux račun.</translation>
 <translation id="7444176988908839653">{COUNT,plural, =0{Kolačići će se ponovo blokirati danas}=1{Kolačići će se ponovo blokirati sutra}one{Kolačići će se ponovo blokirati za # dan}few{Kolačići će se ponovo blokirati za # dana}other{Kolačići će se ponovo blokirati za # dana}}</translation>
 <translation id="7448430327655618736">Instalirajte aplikacije automatski</translation>
 <translation id="7448664748118305024">Izbrišite podatke koje su web lokacije sačuvale na vaš uređaj kada zatvorite sve prozore</translation>
@@ -8546,7 +8546,7 @@ Imate još # ugroženih lozinki. Cruxov Upravitelj lozinki preporučuje da odmah
 <translation id="7563576896417108627">Prilagodite aplikaciju <ph name="APP_NAME"/> i upravljajte njom. Dostupno je ažuriranje.</translation>
 <translation id="756445078718366910">Otvori prozor preglednika</translation>
 <translation id="7564847347806291057">Zaustavi proces</translation>
-<translation id="756503097602602175">Možete upravljati Brave računima na koje ste prijavljeni u <ph name="LINK_BEGIN"/>Postavkama<ph name="LINK_END"/>. Odobrenja koja ste dali web lokacijama i aplikacijama mogu se primijeniti na sve račune. Ako ne želite da web lokacije ili aplikacije pristupaju informacijama o vašem računu, možete se prijaviti na svoj uređaj <ph name="DEVICE_TYPE"/> kao gost ili pretraživati web u <ph name="LINK_2_BEGIN"/>anonimnom prozoru<ph name="LINK_2_END"/>.</translation>
+<translation id="756503097602602175">Možete upravljati Crux računima na koje ste prijavljeni u <ph name="LINK_BEGIN"/>Postavkama<ph name="LINK_END"/>. Odobrenja koja ste dali web lokacijama i aplikacijama mogu se primijeniti na sve račune. Ako ne želite da web lokacije ili aplikacije pristupaju informacijama o vašem računu, možete se prijaviti na svoj uređaj <ph name="DEVICE_TYPE"/> kao gost ili pretraživati web u <ph name="LINK_2_BEGIN"/>anonimnom prozoru<ph name="LINK_2_END"/>.</translation>
 <translation id="7566723889363720618">F12</translation>
 <translation id="7566969018588966785">Kreirajte kombinaciju tipki</translation>
 <translation id="7567100268516475532">Prebaci karticu u podijeljeni prikaz</translation>
@@ -8580,7 +8580,7 @@ Imate još # ugroženih lozinki. Cruxov Upravitelj lozinki preporučuje da odmah
 <translation id="7595547011743502844"><ph name="ERROR"/> (kȏd greške: <ph name="ERROR_CODE"/>).</translation>
 <translation id="7597816893408026784">Otvorite s trake menija na Macu</translation>
 <translation id="7600054753482800821">&amp;Upravljajte pretraživačima i pretraživanjem web lokacija</translation>
-<translation id="7600218158048761260">Brave Disk je onemogućen za ovu vrstu računa.</translation>
+<translation id="7600218158048761260">Crux Disk je onemogućen za ovu vrstu računa.</translation>
 <translation id="7600965453749440009">Nikad ne prevodi <ph name="LANGUAGE"/> jezik</translation>
 <translation id="760197030861754408">Idite na web lokaciju <ph name="LANDING_PAGE"/> da se povežete.</translation>
 <translation id="7602079150116086782">Nema kartica s drugih uređaja</translation>
@@ -8603,7 +8603,7 @@ Imate još # ugroženih lozinki. Cruxov Upravitelj lozinki preporučuje da odmah
 <translation id="7612497353238585898">Aktivna web lokacija</translation>
 <translation id="7612655942094160088">Omogućavanje funkcija povezanog telefona.</translation>
 <translation id="7612989789287281429">Prijavljivanje…</translation>
-<translation id="4524799076012309153">Instalirajte ekstenziju Brave Pretraživanje za Microsoft Edge</translation>
+<translation id="3918784458766456893">Instalirajte ekstenziju Crux Pretraživanje za Microsoft Edge</translation>
 <translation id="7615365294369022248">Došlo je do greške prilikom dodavanja računa</translation>
 <translation id="7616964248951412133">Web lokacije koriste ovu funkciju da bilježe i koriste unos mišem, naprimjer za igre ili aplikacije za udaljeni računar</translation>
 <translation id="7617263010641145920">Uključite Play trgovinu</translation>
@@ -8788,7 +8788,7 @@ One mogu uključivati informacije o instaliranom softveru, fajlovima, preglednik
 Pritisnite dodijeljeni prekidač ili tipku da uklonite dodjeljivanje.</translation>
 <translation id="7745554356330788383">Ponovo učitajte stranicu da primijenite ažurirane postavke za ekstenziju "<ph name="EXTENSION_NAME"/>" na ovu web lokaciju</translation>
 <translation id="7745677556280361868">Ukloniti ovu mrežu na stranici za pretplatu na Passpoint?</translation>
-<translation id="240347841419137708">Da omogući funkcije kao što je otkrivanje prevara, Brave može koristiti AI modele koji se pokreću direktno na vašem uređaju. Kada je ovo isključeno, ove funkcije možda neće funkcionirati. <ph name="BEGIN_LINK"/>Saznajte više o AI-ju na uređaju<ph name="END_LINK"/></translation>
+<translation id="240347841419137708">Da omogući funkcije kao što je otkrivanje prevara, Crux može koristiti AI modele koji se pokreću direktno na vašem uređaju. Kada je ovo isključeno, ove funkcije možda neće funkcionirati. <ph name="BEGIN_LINK"/>Saznajte više o AI-ju na uređaju<ph name="END_LINK"/></translation>
 <translation id="7750228210027921155">Slika u slici</translation>
 <translation id="7751260505918304024">Prikaži sve</translation>
 <translation id="7752832973194460442">Informacije o Android aplikaciji</translation>
@@ -8836,7 +8836,7 @@ Pritisnite dodijeljeni prekidač ili tipku da uklonite dodjeljivanje.</translati
 <translation id="7777624210360383048">Prečica <ph name="SHORTCUT"/> za ekstenziju <ph name="EXTENSION_NAME"/></translation>
 <translation id="777852709704682967">&amp;Otvori Upravitelj oznaka</translation>
 <translation id="7779840061887151693">ekran</translation>
-<translation id="7780716468751073938">Razgovori s Geminijem i <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>podaci Brave Workspacea<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> se neće pregledati ni koristiti za poboljšavanje generativnih AI modela. Gemini je AI i može pogriješiti. Određeni sadržaj možda nije primjeren za sve.</translation>
+<translation id="7780716468751073938">Razgovori s Geminijem i <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>podaci Crux Workspacea<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> se neće pregledati ni koristiti za poboljšavanje generativnih AI modela. Gemini je AI i može pogriješiti. Određeni sadržaj možda nije primjeren za sve.</translation>
 <translation id="7780992949171378848">Slanje zahtjeva za isključivanje web lokacijama u vezi s korištenjem podataka</translation>
 <translation id="7133029962458727180">Crux nema više prijedloga</translation>
 <translation id="7782717250816686129">Pohrani trajne podatke na ekranu za prijavu i ubaci akreditive u sesiju.</translation>
@@ -9192,7 +9192,7 @@ Fajl ključa: <ph name="KEY_FILE"/>
 <translation id="8048596485169033655">Preuzimanje fajlova s bilješkama o glavnom čvoru… <ph name="PERCENT"/>%</translation>
 <translation id="8048728378294435881">Napravite sigurnosne kopije svojih stvari i koristite ih na bilo kojem uređaju</translation>
 <translation id="8048977114738515028">Kreirajte prečicu na radnoj površini uređaja da direktno pristupite ovom profilu</translation>
-<translation id="8049122382261047457">Pretražite bilo koju sliku pomoću Brave Objektiva</translation>
+<translation id="8049122382261047457">Pretražite bilo koju sliku pomoću Crux Objektiva</translation>
 <translation id="8049948037269924837">Obrnuto klizanje dodirne podloge</translation>
 <translation id="8050038245906040378">Microsoft komercijalno potpisivanje izvršnog koda</translation>
 <translation id="8050191834453426339">Potvrdi ponovo</translation>
@@ -9239,7 +9239,7 @@ Fajl ključa: <ph name="KEY_FILE"/>
 <translation id="8084417885464859041">Sigurno korištenje Geminija</translation>
 <translation id="8084429490152575036">Postavke mobilnog APN-a</translation>
 <translation id="8084628902026812045">Web lokacija ne koristi sigurnu vezu i fajl je možda neovlašteno izmijenjen</translation>
-<translation id="808488435221187916">Vaše informacije su dostupne u Brave Novčaniku na bilo kojem uređaju na kojem ste prijavljeni</translation>
+<translation id="808488435221187916">Vaše informacije su dostupne u Crux Novčaniku na bilo kojem uređaju na kojem ste prijavljeni</translation>
 <translation id="8086015605808120405">Konfiguriranje štampača <ph name="PRINTER_NAME"/> …</translation>
 <translation id="8086121155774250556">Ova kartica dijeli vaš ekran</translation>
 <translation id="80866457114322936">{NUM_FILES,plural, =1{Ovaj fajl je šifriran. Zatražite od vlasnika da ga dešifrira.}one{Neki od ovih fajlova su šifrirani. Zatražite od vlasnika da ih dešifrira.}few{Neki od ovih fajlova su šifrirani. Zatražite od vlasnika da ih dešifrira.}other{Neki od ovih fajlova su šifrirani. Zatražite od vlasnika da ih dešifrira.}}</translation>
@@ -9266,7 +9266,7 @@ Fajl ključa: <ph name="KEY_FILE"/>
 <translation id="8103484184517840583">Izlaz iz AI načina rada</translation>
 <translation id="810362914482827094">Pretražite pristupne ključeve</translation>
 <translation id="8104088837833760645">Preuzmi eSIM profil</translation>
-<translation id="8104388155778519213">Dijelite sadržaj ekrana putem Brave Objektiva</translation>
+<translation id="8104388155778519213">Dijelite sadržaj ekrana putem Crux Objektiva</translation>
 <translation id="9011544869623934230">Da dobijete historiju s uređaja <ph name="DEVICE"/>, sinhronizirajte je. Sinhronizaciju možete zaustaviti bilo kada u postavkama. Crux može personalizirati Pretraživanje i druge usluge na osnovu vaše historije.</translation>
 <translation id="8104778744208707085">Zahtijeva vašu pažnju</translation>
 <translation id="8105273883928376822">Prijavite se da nastavite.</translation>
@@ -9278,7 +9278,7 @@ Fajl ključa: <ph name="KEY_FILE"/>
 <translation id="8109991406044913868">AI-kreirana tema</translation>
 <translation id="8110393529211831722">Pretplata je instalirana samo na ovom uređaju, a ne sinhronizira se s drugim uređajima pod vašim računom. <ph name="LINK_BEGIN"/>Saznajte više<ph name="LINK_END"/></translation>
 <translation id="8110489095782891123">Preuzimanje liste kontakata...</translation>
-<translation id="8110781914702267195">Posjetite Brave Novčanik da upravljate <ph name="BEGIN_LINK1"/>postavkama podataka i privatnosti<ph name="END_LINK1"/>, <ph name="BEGIN_LINK2"/>načinima plaćanja<ph name="END_LINK2"/> i <ph name="BEGIN_LINK3"/>karticama<ph name="END_LINK3"/> kao što su kartice lojalnosti</translation>
+<translation id="8110781914702267195">Posjetite Crux Novčanik da upravljate <ph name="BEGIN_LINK1"/>postavkama podataka i privatnosti<ph name="END_LINK1"/>, <ph name="BEGIN_LINK2"/>načinima plaćanja<ph name="END_LINK2"/> i <ph name="BEGIN_LINK3"/>karticama<ph name="END_LINK3"/> kao što su kartice lojalnosti</translation>
 <translation id="8114925369073821854">Odobrenje za mikrofon za aplikaciju <ph name="APP_NAME"/></translation>
 <translation id="8116497846156149">Zatraži odobrenje od roditelja</translation>
 <translation id="8118276691321086429">Usluga <ph name="PASSWORD_MANAGER_BRAND"/> pamti kako ste se prijavili i automatski vas prijavljuje kada je moguće. Kada je isključena, svaki put će se tražiti potvrda.</translation>
@@ -9324,10 +9324,10 @@ Fajl ključa: <ph name="KEY_FILE"/>
 <translation id="8146287226035613638">Dodajte i rangirajte omiljene jezike. Web lokacije će se prikazivati na vašim omiljenim jezicima, kada to bude moguće. Ove postavke se sinhroniziraju s postavkama preglednika. <ph name="BEGIN_LINK_LEARN_MORE"/>Saznajte više<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="4111947778464994812">Pomozite nam da poboljšamo funkcije i performanse Cruxa i ChromeOS-a automatskim slanjem izvještaja o padovima aplikacije te podataka o dijagnostici i korištenju Cruxu.</translation>
 <translation id="8147900440966275470">Pronađen je sljedeći broj kartica: <ph name="NUM"/></translation>
-<translation id="814870937590541483">Više radnji za fajlove s Brave Diska</translation>
+<translation id="814870937590541483">Više radnji za fajlove s Crux Diska</translation>
 <translation id="8148760431881541277">Ograniči prijavu</translation>
 <translation id="8149596686567059924">Otpakivanje paketa ažuriranja nije uspjelo.</translation>
-<translation id="932155016683443951">Da koristite sačuvane lozinke na telefonu, preuzmite Brave za iOS i prijavite se na Brave račun.</translation>
+<translation id="932155016683443951">Da koristite sačuvane lozinke na telefonu, preuzmite Crux za iOS i prijavite se na Crux račun.</translation>
 <translation id="8150396590017071059">Promijenite PIN Upravitelja lozinki</translation>
 <translation id="8151057139207656239">Kopirani detalji o verziji</translation>
 <translation id="815114315010033526">Umjesto toga koristi QR kôd</translation>
@@ -9384,7 +9384,7 @@ Fajl ključa: <ph name="KEY_FILE"/>
 <translation id="8199300056570174101">Svojstva mreže (usluge) i uređaja</translation>
 <translation id="8200772114523450471">Nastavi</translation>
 <translation id="8202827109322349110">Otvori u osnovnom uređivaču</translation>
-<translation id="912225951896594871">Ploča Brave Pretraživanja</translation>
+<translation id="912225951896594871">Ploča Crux Pretraživanja</translation>
 <translation id="8203152941016626022">Naziv uređaja za Dijeljenje u blizini</translation>
 <translation id="8203732864715032075">Šalje vam obavještenja i kao zadanu postavku pamti ovaj računar za Messages. <ph name="LINK_BEGIN"/>Saznajte više<ph name="LINK_END"/></translation>
 <translation id="8203795194971602413">Desni klik</translation>
@@ -9620,7 +9620,7 @@ Fajl ključa: <ph name="KEY_FILE"/>
 <translation id="8376451933628734023">Ako vas ova web aplikacija pokušava prevariti da mislite da je neka druga, deinstalirajte je.</translation>
 <translation id="8376532149031784008">Ponovno učitavanje stranice <ph name="DOMAIN"/>…</translation>
 <translation id="8376610503048439696">Ekstenzije koje je instalirao administrator i dalje mogu čitati i mijenjati ovu web lokaciju</translation>
-<translation id="2790916299775928255">Bočna ploča Brave Pretraživanja</translation>
+<translation id="2790916299775928255">Bočna ploča Crux Pretraživanja</translation>
 <translation id="837790003026572432">Emitiranje zvuka kartice nije podržano na ovom uređaju</translation>
 <translation id="8378714024927312812">Ovim upravlja vaša organizacija</translation>
 <translation id="8379988659465232385">Morate unijeti naziv</translation>
@@ -9659,7 +9659,7 @@ Fajl ključa: <ph name="KEY_FILE"/>
 <translation id="8410133743809404768">Možete pretraživati u traci za adresu pomoću oznake "@history", kao i na stranici Historija</translation>
 <translation id="8411043186249152291">prikaz preko cijelog ekrana</translation>
 <translation id="8412136526970428322">Dozvoljeno: <ph name="PERMISSION"/> i još <ph name="COUNT"/></translation>
-<translation id="4079543638040839237">Primjenjuju se <ph name="BEGIN_LINK1"/>Braveovi Uslovi<ph name="END_LINK1"/> i <ph name="BEGIN_LINK2"/>Obavještenje o privatnosti za aplikacije Gemini<ph name="END_LINK2"/>.</translation>
+<translation id="4079543638040839237">Primjenjuju se <ph name="BEGIN_LINK1"/>Cruxovi Uslovi<ph name="END_LINK1"/> i <ph name="BEGIN_LINK2"/>Obavještenje o privatnosti za aplikacije Gemini<ph name="END_LINK2"/>.</translation>
 <translation id="3557744942374560988">Štiti od web lokacija, preuzimanja i ekstenzija za koje se zna da su opasni. Kada posjetite neku web lokaciju, Crux šalje prikriveni dio URL-a Cruxu putem servera za privatnost koji sakriva vašu IP adresu. Ako web lokacija učini nešto sumnjivo, šalju se i puni URL-ovi i dijelovi sadržaja stranice.</translation>
 <translation id="8414396119627470038">Prijavite se na <ph name="SITE_ETLD_PLUS_ONE"/> pomoću <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/></translation>
 <translation id="8415120635186642416">Istražite bilo šta</translation>
@@ -9862,7 +9862,7 @@ Fajl ključa: <ph name="KEY_FILE"/>
 <translation id="8571213806525832805">Posljednje 4 sedmice</translation>
 <translation id="8571323456914890254">Otvaranje u podijeljenom prikazu</translation>
 <translation id="8571687764447439720">Dodaj tiket za Kerberos</translation>
-<translation id="8572052284359771939">Šalje URL-ove web lokacija koje posjetite i mali uzorak sadržaja stranice, preuzimanja, aktivnosti ekstenzija i sistemskih informacija Sigurnom pregledanju na Braveu radi provjere jesu li štetni.</translation>
+<translation id="8572052284359771939">Šalje URL-ove web lokacija koje posjetite i mali uzorak sadržaja stranice, preuzimanja, aktivnosti ekstenzija i sistemskih informacija Sigurnom pregledanju na Cruxu radi provjere jesu li štetni.</translation>
 <translation id="8573111744706778015">Upišite "uo7" da dobijete "ươ"</translation>
 <translation id="8574990355410201600">Uvijek dozvoli zvuk na <ph name="HOST"/></translation>
 <translation id="8575286410928791436">Držite <ph name="KEY_EQUIVALENT"/> da izađete</translation>
@@ -9917,7 +9917,7 @@ Fajl ključa: <ph name="KEY_FILE"/>
 <translation id="8619803522055190423">Padajuća sjenka</translation>
 <translation id="8620206585293032550">Izgled neaktivnih kartica</translation>
 <translation id="8621979332865976405">Dijelite cijeli ekran</translation>
-<translation id="6089523089512126744">AI način rada Brave Pretraživanja i povezane aplikacije</translation>
+<translation id="6565234141488818996">AI način rada Crux Pretraživanja i povezane aplikacije</translation>
 <translation id="8624944202475729958"><ph name="PROFILE_NAME"/>: <ph name="ERROR_DESCRIPTION"/></translation>
 <translation id="8625124982056504555">Očitavanje serijskih brojeva ChromeOS uređaja i komponenti</translation>
 <translation id="862542460444371744">&amp;Ekstenzije</translation>
@@ -9932,7 +9932,7 @@ Fajl ključa: <ph name="KEY_FILE"/>
 <translation id="8631032106121706562">Latice</translation>
 <translation id="8632104508818855045">Prethodno ste odabrali ne dozvoliti nijednu ekstenziju na web lokaciji <ph name="ORIGIN"/></translation>
 <translation id="8633025649649592204">Nedavna aktivnost</translation>
-<translation id="423702950449472136">Stare verzije Braveovih aplikacija se neće moći otvarati na Linux uređajima nakon decembra 2022. Možete provjeriti je li dostupna nova verzija.</translation>
+<translation id="423702950449472136">Stare verzije Cruxovih aplikacija se neće moći otvarati na Linux uređajima nakon decembra 2022. Možete provjeriti je li dostupna nova verzija.</translation>
 <translation id="8634348081024879304">Više nećete moći koristiti virtuelnu karticu s Google Payom. <ph name="BEGIN_LINK"/>Saznajte više o virtuelnim karticama<ph name="END_LINK"/></translation>
 <translation id="8634703204743010992">ChromeOS virtuelna tastatura</translation>
 <translation id="8635399646025169806">Zadržati grupu kartica?</translation>
@@ -9947,7 +9947,7 @@ Fajl ključa: <ph name="KEY_FILE"/>
 <translation id="8642577642520207435">Odobrenje za kameru za aplikaciju <ph name="APP_NAME"/></translation>
 <translation id="8642900771896232685">2 sekunde</translation>
 <translation id="8642947597466641025">Uvećavanje teksta</translation>
-<translation id="6529597483902964581">Fajl <ph name="FILE_NAME"/> može biti opasan. Poslati Braveovoj Naprednoj zaštiti radi skeniranja?</translation>
+<translation id="6529597483902964581">Fajl <ph name="FILE_NAME"/> može biti opasan. Poslati Cruxovoj Naprednoj zaštiti radi skeniranja?</translation>
 <translation id="864423554496711319">Uređaji sačuvani na vašem računu</translation>
 <translation id="8644655801811752511">Nije moguće poništiti ovaj sigurnosni ključ. Pokušajte poništiti ključ odmah nakon umetanja.</translation>
 <translation id="8645354835496065562">Nastavi dozvoljavati pristup senzorima</translation>
@@ -9978,7 +9978,7 @@ Fajl ključa: <ph name="KEY_FILE"/>
 <translation id="8662671328352114214">Pridružite se <ph name="TYPE"/> mreži</translation>
 <translation id="8662795692588422978">Osobe</translation>
 <translation id="8662911384982557515">Promijenite početnu stranicu na: <ph name="HOME_PAGE"/></translation>
-<translation id="8662978096466608964">Brave ne može postaviti pozadinsku sliku.</translation>
+<translation id="8662978096466608964">Crux ne može postaviti pozadinsku sliku.</translation>
 <translation id="8663099077749055505">Uvijek blokiraj više automatskih preuzimanja na host računaru <ph name="HOST"/></translation>
 <translation id="8664389313780386848">&amp;Prikaz izvora stranice</translation>
 <translation id="8665110742939124773">Unijeli se neispravan pristupni kôd. Pokušajte ponovo.</translation>
@@ -10006,7 +10006,7 @@ Fajl ključa: <ph name="KEY_FILE"/>
 <translation id="8678538439778360739">Podaci su šifrirani pristupnim izrazom za sinhronizaciju dana <ph name="TIME"/>. To ne obuhvata načine plaćanja i adrese iz Google Paya.</translation>
 <translation id="8678933587484842200">Kako želite da se ova aplikacija pokreće?</translation>
 <translation id="8679054765393461130">Lista za odabir mreže za renderovanje će aktivirati često skeniranje WiFi mreža; ovo može uticati na perfomanse WiFi mreže.</translation>
-<translation id="4251909665067750757">Prijavite se da dobijete oznake, historiju, lozinke i ostale postavke na svim svojim uređajima. Također ćete biti automatski prijavljeni na svoje Brave usluge.</translation>
+<translation id="4251909665067750757">Prijavite se da dobijete oznake, historiju, lozinke i ostale postavke na svim svojim uređajima. Također ćete biti automatski prijavljeni na svoje Crux usluge.</translation>
 <translation id="8681886425883659911">Oglasi se blokiraju na web lokacijama za koje je poznato da prikazuju ometajuće ili obmanjujuće oglase</translation>
 <translation id="8682730193597992579">Štampač <ph name="PRINTER_NAME"/> je povezan i spreman</translation>
 <translation id="8683720831806477407">Opseg programa za ažuriranje</translation>
@@ -10269,7 +10269,7 @@ One mogu uključivati informacije o instaliranom softveru, fajlovima, preglednik
 <translation id="8877448029301136595">[glavni direktorij]</translation>
 <translation id="8879284080359814990">&amp;Prikaži kao karticu</translation>
 <translation id="8879921471468674457">Zapamtiti informacije za prijavu</translation>
-<translation id="1470846537074844955">Pretraživa&amp;nje ove stranice putem Bravea…</translation>
+<translation id="1470846537074844955">Pretraživa&amp;nje ove stranice putem Cruxa…</translation>
 <translation id="8880054210564666174">Nije moguće preuzeti listu kontakata. Provjerite mrežnu vezu ili <ph name="LINK_BEGIN"/>pokušajte ponovo<ph name="LINK_END"/>.</translation>
 <translation id="8881020143150461183">Pokušaj ponovo. Za tehničku podršku kontaktirajte <ph name="CARRIER_NAME"/>.</translation>
 <translation id="8881641623099832249">Ovaj račun ne može koristiti Gemini</translation>
@@ -10372,7 +10372,7 @@ One mogu uključivati informacije o instaliranom softveru, fajlovima, preglednik
 <translation id="8963117664422609631">Idite u postavke web lokacije</translation>
 <translation id="8964927371396953727">Potvrdite identitet da koristite i sačuvate lozinke na računu <ph name="ACCOUNT_EMAIL"/></translation>
 <translation id="8965037249707889821">Unesite staru lozinku</translation>
-<translation id="3683930175091707015">Programirate ekstenzije? Budite u toku (<ph name="BEGIN_LINK"/>Šta je novo<ph name="END_LINK"/>) uz dokumentaciju programera za ekstenziju za Brave.</translation>
+<translation id="3683930175091707015">Programirate ekstenzije? Budite u toku (<ph name="BEGIN_LINK"/>Šta je novo<ph name="END_LINK"/>) uz dokumentaciju programera za ekstenziju za Crux.</translation>
 <translation id="8967427617812342790">Dodaj na listu za čitanje</translation>
 <translation id="8968527460726243404">Pisanje slika sistema ChromeOS</translation>
 <translation id="8968766641738584599">Sačuvaj karticu</translation>
@@ -10451,7 +10451,7 @@ One mogu uključivati informacije o instaliranom softveru, fajlovima, preglednik
 <translation id="9011393886518328654">Napomene o izdanju</translation>
 <translation id="9012013036616593083">Gemini trenutno nije dostupan. Pokušajte ponovo kasnije.</translation>
 <translation id="9012122671773859802">Neprestano pomjeraj ekran kako se kreće kursor miša</translation>
-<translation id="9012585441087414258">Štiti od web lokacija, preuzimanja i ekstenzija za koje se zna da su opasni. Ako stranica uradi nešto sumnjivo, URL-ovi i dijelovi sadržaja stranice se šalju na Sigurno pregledanje na Braveu.</translation>
+<translation id="9012585441087414258">Štiti od web lokacija, preuzimanja i ekstenzija za koje se zna da su opasni. Ako stranica uradi nešto sumnjivo, URL-ovi i dijelovi sadržaja stranice se šalju na Sigurno pregledanje na Cruxu.</translation>
 <translation id="9014206344398081366">Vodič za ChromeVox</translation>
 <translation id="9014674417732091912">Premješteno je u <ph name="ROW_NUMBER"/>. red</translation>
 <translation id="9015111999662965458">Da osigura da se uređaj može sigurno koristiti, vaša organizacija možda mora vidjeti informacije o njegovom operativnom sistemu, pregledniku, postavkama i softveru koji je na njemu instaliran</translation>
@@ -10495,7 +10495,7 @@ One mogu uključivati informacije o instaliranom softveru, fajlovima, preglednik
 <translation id="9042827002460091668">Provjerite internetsku vezu i pokušajte ponovo</translation>
 <translation id="9042893549633094279">Privatnost i sigurnost</translation>
 <translation id="9043264199499366189">Pretplatite se za događaje sistema ChromeOS Flex</translation>
-<translation id="41663655423711542">Kontaktirajte Braveovu podršku za osobe s invaliditetom</translation>
+<translation id="41663655423711542">Kontaktirajte Cruxovu podršku za osobe s invaliditetom</translation>
 <translation id="9044646465488564462">Povezivanje na mrežu nije uspjelo: <ph name="DETAILS"/></translation>
 <translation id="9045160989383249058">Lista za čitanje je premještena na novu bočnu ploču. Isprobajte je ovdje.</translation>
 <translation id="9048745018038487540">Odaberi sve fontove</translation>
@@ -10629,7 +10629,7 @@ One mogu uključivati informacije o instaliranom softveru, fajlovima, preglednik
 <translation id="9148058034647219655">Izađi</translation>
 <translation id="9148126808321036104">Prijavi se ponovo</translation>
 <translation id="9148963623915467028">Ova web lokacija može pristupiti vašoj lokaciji.</translation>
-<translation id="8612843065211540810">Pitajte Brave o ovoj stranici</translation>
+<translation id="8612843065211540810">Pitajte Crux o ovoj stranici</translation>
 <translation id="9149866541089851383">Uredi…</translation>
 <translation id="9150045010208374699">Korištenje kamere</translation>
 <translation id="9150079578948279438">Uklanjanje profila nije uspjelo. Pokušajte ponovo ili kontaktirajte svog mobilnog operatora za tehničku podršku.</translation>
@@ -10648,7 +10648,7 @@ One mogu uključivati informacije o instaliranom softveru, fajlovima, preglednik
     <ph name="BEGIN_LIST"/>
       <ph name="LIST_ITEM"/>Provjerite mrežne kablove, modem i ruter
       <ph name="LIST_ITEM"/>Ponovo se povežite s WiFi mrežom
-      <ph name="LIST_ITEM"/>Pokrenite Dijagnostiku povezivosti Bravea
+      <ph name="LIST_ITEM"/>Pokrenite Dijagnostiku povezivosti Cruxa
     <ph name="END_LIST"/></translation>
 <translation id="9161172953291434881">Želite li odobriti pristup podacima ovoj web lokaciji?</translation>
 <translation id="9165856803582999927">Skenirajte ovaj QR kôd kamerom na uređaju na kojem želite kreirati i sačuvati pristupni ključ za aplikaciju <ph name="APP_NAME"/></translation>
@@ -10674,13 +10674,13 @@ One mogu uključivati informacije o instaliranom softveru, fajlovima, preglednik
 <translation id="9179524979050048593">Korisničko ime na ekranu za prijavu</translation>
 <translation id="9180380851667544951">Web lokacija može dijeliti vaš ekran</translation>
 <translation id="9180847522826713506">Da pregledate lozinku ili dodate bilješku o njoj, kliknite na ikonu ključa</translation>
-<translation id="9183302530794969518">Brave Dokumenti</translation>
+<translation id="9183302530794969518">Crux Dokumenti</translation>
 <translation id="918352324374649435">{COUNT,plural, =1{Aplikacija}one{# aplikacija}few{# aplikacije}other{# aplikacija}}</translation>
 <translation id="9185698642371842814">Postavljanje pitanja u AI načinu rada</translation>
 <translation id="9186743636216815027">{NUM_APPS,plural,offset:2 =1{Administrator može snimati vaš ekran putem aplikacije <ph name="APP0_NAME"/>. Nećete dobiti obavještenje kada snimanje počne.}=2{Administrator može snimati vaš ekran putem aplikacija <ph name="APP0_NAME"/> i <ph name="APP1_NAME"/>. Nećete dobiti obavještenje kada snimanje počne.}=3{Administrator može snimati vaš ekran putem aplikacija <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> i još 1 aplikacije. Nećete dobiti obavještenje kada snimanje počne.}one{Administrator može snimati vaš ekran putem aplikacija <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> i još # aplikacije. Nećete dobiti obavještenje kada snimanje počne.}few{Administrator može snimati vaš ekran putem aplikacija <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> i još # aplikacije. Nećete dobiti obavještenje kada snimanje počne.}other{Administrator može snimati vaš ekran putem aplikacija <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> i još # aplikacija. Nećete dobiti obavještenje kada snimanje počne.}}</translation>
 <translation id="9187967020623675250">Tipke se ne podudaraju. Pritisnite bilo koju tipku da: <ph name="RESPONSE"/>.</translation>
 <translation id="9192019773545828776">Slušajte govorne povratne informacije da možete koristiti uređaj bez gledanja u ekran. Povratne informacije na Braillevom pismu su dostupne s povezanim uređajem. Koristite Ctrl + Alt + Z da uključite i isključite ChromeVox. Koristite tipku za pretraživanje + strelica ulijevo ili strelica udesno da navigirate. Koristite tipku za pretraživanje + tipku za razmak da odaberete (aktivirate).</translation>
-<translation id="6436745840109002184">Kada vaša organizacija ograniči pohranjivanje na Brave račun, ne možete dijeliti grupe kartica niti im se pridruživati</translation>
+<translation id="6436745840109002184">Kada vaša organizacija ograniči pohranjivanje na Crux račun, ne možete dijeliti grupe kartica niti im se pridruživati</translation>
 <translation id="9197456336762295195">Skenirajte ovaj QR kôd kamerom na uređaju koji ima vaš pristupni ključ za google.com</translation>
 <translation id="919840898042157087">Statično kretanje</translation>
 <translation id="9199503643457729322">Kliknite da navigirate iz Vodiča za privatnost.</translation>
@@ -10760,15 +10760,15 @@ One mogu uključivati informacije o instaliranom softveru, fajlovima, preglednik
 <translation id="961856697154696964">Izbriši podatke pregledanja</translation>
 <translation id="962802172452141067">Stablo foldera za oznake</translation>
 <translation id="963000966785016697">Traži sliku pomoću <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
-<translation id="964286338916298286">Vaš IT administrator je onemogućio Brave Goodies za vaš uređaj.</translation>
+<translation id="964286338916298286">Vaš IT administrator je onemogućio Crux Goodies za vaš uređaj.</translation>
 <translation id="964790508619473209">Raspored na ekranu</translation>
-<translation id="1959581454088301212">Postavljanje pitanja Braveu o prethodnoj kartici: <ph name="TAB_TITLE"/></translation>
+<translation id="1959581454088301212">Postavljanje pitanja Cruxu o prethodnoj kartici: <ph name="TAB_TITLE"/></translation>
 <translation id="2319987523713598165">Prijavite problem s Crux Castom</translation>
 <translation id="966588271015727539">Odaberite bluetooth Brailleov ekran</translation>
 <translation id="96756691973639907">Više radnji za oznaku <ph name="MODULE_NAME"/></translation>
 <translation id="967624055006145463">Pohranjeni podaci</translation>
 <translation id="96774243435178359">Upravljani štampači</translation>
-<translation id="967745417352972504">Posjetite Brave Novčanik da dodate <ph name="BEGIN_LINK_PAYMENT_METHODS"/>načine plaćanja<ph name="END_LINK_PAYMENT_METHODS"/> i <ph name="BEGIN_LINK_PASSES"/>kartice<ph name="END_LINK_PASSES"/> kao što su kartice lojalnosti, lični dokumenti i ponude ili upravljate njima</translation>
+<translation id="967745417352972504">Posjetite Crux Novčanik da dodate <ph name="BEGIN_LINK_PAYMENT_METHODS"/>načine plaćanja<ph name="END_LINK_PAYMENT_METHODS"/> i <ph name="BEGIN_LINK_PASSES"/>kartice<ph name="END_LINK_PASSES"/> kao što su kartice lojalnosti, lični dokumenti i ponude ili upravljate njima</translation>
 <translation id="968000525894980488">Uključite Google Play usluge.</translation>
 <translation id="968037381421390582">Zalije&amp;pi i pretraži “<ph name="SEARCH_TERMS"/>”</translation>
 <translation id="969096075394517431">Promjena jezika</translation>
@@ -10806,7 +10806,7 @@ One mogu uključivati informacije o instaliranom softveru, fajlovima, preglednik
 <translation id="995755448277384931">Dodajte IBAN</translation>
 <translation id="996250603853062861">Uspostavljanje sigurne veze…</translation>
 <translation id="997143476478634194">Web lokacije automatski primjenjuju ovu postavku kada ih posjetite. Web lokacije obično šalju obavještenja o najnovijim vijestima ili porukama chata.</translation>
-<translation id="3285581355655524751">Uključite <ph name="LINK1_BEGIN"/>Sinhronizaciju Bravea<ph name="LINK1_END"/> da koristite WiFi sinhronizaciju. <ph name="LINK2_BEGIN"/>Saznajte više<ph name="LINK2_END"/></translation>
+<translation id="6403455764917686926">Uključite <ph name="LINK1_BEGIN"/>Sinhronizaciju Cruxa<ph name="LINK1_END"/> da koristite WiFi sinhronizaciju. <ph name="LINK2_BEGIN"/>Saznajte više<ph name="LINK2_END"/></translation>
 <translation id="998347228911661591">Sinhronizirajte grupe kartica</translation>
 <translation id="998747458861718449">P&amp;rovjeri</translation>
 <translation id="998852291477823323">Radnja nije dozvoljena konfiguriranim pravilima.</translation>

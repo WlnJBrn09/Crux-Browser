@@ -94,7 +94,7 @@ class CommonOptions:
     parser.add_argument(
       '--variations-repo-dir',
       type=str,
-      help='A path to brave-variation repository to use Griffin in tests',
+      help='A path to crux-variation repository to use Griffin in tests',
     )
     parser.add_argument(
       '--target-os',
@@ -122,7 +122,7 @@ class CommonOptions:
     parser.add_argument(
       '--ci-mode',
       action='store_true',
-      help='Used for CI (brave-browser-test-perf-* builds).',
+      help='Used for CI (crux-browser-test-perf-* builds).',
     )
     parser.add_argument(
       '--chromium',
@@ -153,14 +153,14 @@ class CommonOptions:
       default=True,
       help=(
         '[For profile updating] Upload the updated profile to cloud storage'
-        + 'and push the changes to brave-core'
+        + 'and push the changes to crux-core'
       ),
     )
     parser.add_argument(
       '--upload-branch',
       type=str,
       help=(
-        '[For profile updating] A target brave-core branch to push the '
+        '[For profile updating] A target crux-core branch to push the '
         + 'changes. update-profiles-<version> is used by default'
       ),
     )
@@ -196,20 +196,20 @@ class CommonOptions:
       if options.machine_id is None:
         raise RuntimeError('Set --machine-id to use config=auto')
 
-      prefix = 'chromium' if options.chromium else 'brave'
+      prefix = 'chromium' if options.chromium else 'crux'
       config = (
         f'{prefix}-{options.target_os}-'
         + f'{options.target_arch}-{options.machine_id}.json5'
       )
       logging.info('Using %s as config=auto', config)
       options.config = os.path.join(
-        path_util.GetBravePerfConfigDir(), 'ci', config
+        path_util.GetCruxPerfConfigDir(), 'ci', config
       )
     elif options.config == 'smoke':
       args.no_report = True
       options.verbose = True
       options.config = os.path.join(
-        path_util.GetBravePerfConfigDir(), 'smoke.json5'
+        path_util.GetCruxPerfConfigDir(), 'smoke.json5'
       )
       args.working_directory = os.path.join(
         path_util.GetSrcDir(), 'perf-test-smoke'

@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/brave_wallet/common/web_ui_constants.h"
+#include "crux/components/crux_wallet/common/web_ui_constants.h"
 #include "content/public/common/url_constants.h"
 #include "url/gurl.h"
 #include "url/url_constants.h"
@@ -14,7 +14,7 @@ namespace {
 // opened blank from chrome-untrusted://trezor-bridge and then navigated.
 // Templated as RenderFrameHostImpl is incomplete here.
 template <typename RenderFrameHostImplT>
-bool BraveShouldUseLastSuccessfulUrl(RenderFrameHostImplT* rfh,
+bool CruxShouldUseLastSuccessfulUrl(RenderFrameHostImplT* rfh,
                                      const GURL& dest_url) {
   if (!rfh->last_successful_url().IsAboutBlank()) {
     return false;

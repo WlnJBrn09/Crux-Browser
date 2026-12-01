@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_TABS_SHARED_PINNED_TAB_SERVICE_FACTORY_H_
-#define BRAVE_BROWSER_UI_TABS_SHARED_PINNED_TAB_SERVICE_FACTORY_H_
+#ifndef CRUX_BROWSER_UI_TABS_SHARED_PINNED_TAB_SERVICE_FACTORY_H_
+#define CRUX_BROWSER_UI_TABS_SHARED_PINNED_TAB_SERVICE_FACTORY_H_
 
 #include <memory>
 
@@ -35,4 +35,4 @@ class SharedPinnedTabServiceFactory : public ProfileKeyedServiceFactory {
   bool ServiceIsCreatedWithBrowserContext() const override;
 };
 
-#endif  // BRAVE_BROWSER_UI_TABS_SHARED_PINNED_TAB_SERVICE_FACTORY_H_
+#endif  // CRUX_BROWSER_UI_TABS_SHARED_PINNED_TAB_SERVICE_FACTORY_H_

@@ -7,9 +7,9 @@ substitutions:
   - description: |
       Add Leo omnibox icons to `VectorIconToResourceName`.
 
-      Brave's icons are checked where upstream gives up on an icon with no
+      Crux's icons are checked where upstream gives up on an icon with no
       resource. This function is used for the WebUI Omnibox, which isn't
-      enabled in Brave, so other icons fall back to the default icon instead
+      enabled in Crux, so other icons fall back to the default icon instead
       of hitting `DUMP_WILL_BE_NOTREACHED`.
     regex:
       # Scoped to the `resource_name.empty()` block of

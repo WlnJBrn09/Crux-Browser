@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_LOCAL_AI_CORE_TEST_FAKE_ASR_SESSION_H_
-#define BRAVE_COMPONENTS_LOCAL_AI_CORE_TEST_FAKE_ASR_SESSION_H_
+#ifndef CRUX_COMPONENTS_LOCAL_AI_CORE_TEST_FAKE_ASR_SESSION_H_
+#define CRUX_COMPONENTS_LOCAL_AI_CORE_TEST_FAKE_ASR_SESSION_H_
 
 #include <optional>
 #include <string>
 
 #include "base/test/test_future.h"
-#include "brave/components/local_ai/core/on_device_speech_recognition.mojom.h"
+#include "crux/components/local_ai/core/on_device_speech_recognition.mojom.h"
 #include "mojo/public/cpp/bindings/pending_receiver.h"
 #include "mojo/public/cpp/bindings/pending_remote.h"
 #include "mojo/public/cpp/bindings/receiver.h"
@@ -93,4 +93,4 @@ class FakeAsrSession : public mojom::AsrSession,
 
 }  // namespace local_ai
 
-#endif  // BRAVE_COMPONENTS_LOCAL_AI_CORE_TEST_FAKE_ASR_SESSION_H_
+#endif  // CRUX_COMPONENTS_LOCAL_AI_CORE_TEST_FAKE_ASR_SESSION_H_

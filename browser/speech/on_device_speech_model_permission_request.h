@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_SPEECH_ON_DEVICE_SPEECH_MODEL_PERMISSION_REQUEST_H_
-#define BRAVE_BROWSER_SPEECH_ON_DEVICE_SPEECH_MODEL_PERMISSION_REQUEST_H_
+#ifndef CRUX_BROWSER_SPEECH_ON_DEVICE_SPEECH_MODEL_PERMISSION_REQUEST_H_
+#define CRUX_BROWSER_SPEECH_ON_DEVICE_SPEECH_MODEL_PERMISSION_REQUEST_H_
 
 #include <string>
 
@@ -22,7 +22,7 @@ struct PermissionRequestData;
 
 namespace speech {
 
-// Asks to download Brave's on-device speech recognition model. There is no
+// Asks to download Crux's on-device speech recognition model. There is no
 // content setting to remember the answer in, because the model is shared by
 // every site, so this records it itself:
 //   - Allow sets `kOnDeviceSpeechEnglishModelEnabled`, which is what makes the
@@ -59,4 +59,4 @@ class OnDeviceSpeechModelPermissionRequest
 
 }  // namespace speech
 
-#endif  // BRAVE_BROWSER_SPEECH_ON_DEVICE_SPEECH_MODEL_PERMISSION_REQUEST_H_
+#endif  // CRUX_BROWSER_SPEECH_ON_DEVICE_SPEECH_MODEL_PERMISSION_REQUEST_H_

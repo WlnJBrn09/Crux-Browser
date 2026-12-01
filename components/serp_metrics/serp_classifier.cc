@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/serp_metrics/serp_classifier.h"
+#include "crux/components/serp_metrics/serp_classifier.h"
 
 #include <memory>
 #include <string_view>
 
-#include "brave/components/search_engines/brave_prepopulated_engines.h"
-#include "brave/components/serp_metrics/serp_classifier_utils.h"
+#include "crux/components/search_engines/crux_prepopulated_engines.h"
+#include "crux/components/serp_metrics/serp_classifier_utils.h"
 #include "components/regional_capabilities/regional_capabilities_utils.h"
 #include "components/search_engines/search_terms_data.h"
 #include "components/search_engines/template_url.h"
@@ -65,20 +65,20 @@ std::unique_ptr<TemplateURL> MaybeGetTemplateURLForPrepopulatedEngine(
           SEARCH_ENGINE_STARTPAGE);
 }
 
-// Returns a `TemplateURL` if `url` matches the Ask Brave Search starter pack.
+// Returns a `TemplateURL` if `url` matches the Ask Crux Search starter pack.
 // Unlike `MaybeGetTemplateURLForPrepopulatedEngine`, this is not gated by
-// `IsAllowedSearchEngine` because `SEARCH_ENGINE_STARTER_PACK_ASK_BRAVE_SEARCH`
-// is not a prepopulated engine type and is always classified as Brave Search.
-std::unique_ptr<TemplateURL> MaybeGetTemplateURLForAskBraveSearch(
+// `IsAllowedSearchEngine` because `SEARCH_ENGINE_STARTER_PACK_ASK_CRUX_SEARCH`
+// is not a prepopulated engine type and is always classified as Crux Search.
+std::unique_ptr<TemplateURL> MaybeGetTemplateURLForAskCruxSearch(
     const GURL& url) {
   return MaybeGetTemplateURLIfSearchUrl(
       TemplateURLDataFromStarterPackEngine(
-          template_url_starter_pack_data::ask_brave_search),
+          template_url_starter_pack_data::ask_crux_search),
       url, /*allow_startpage_fallback=*/false);
 }
 
 // Returns a `TemplateURL` if `url` matches the search engine results page for
-// any prepopulated engine in the allow list, or the Ask Brave Search starter
+// any prepopulated engine in the allow list, or the Ask Crux Search starter
 // pack.
 std::unique_ptr<TemplateURL> MaybeGetTemplateUrl(const GURL& url) {
   for (const TemplateURLPrepopulateData::PrepopulatedEngine*
@@ -91,14 +91,14 @@ std::unique_ptr<TemplateURL> MaybeGetTemplateUrl(const GURL& url) {
   }
 
   for (const auto& [_, prepopulated_engine] :
-       TemplateURLPrepopulateData::kBraveEngines) {
+       TemplateURLPrepopulateData::kCruxEngines) {
     if (auto search_engine = MaybeGetTemplateURLForPrepopulatedEngine(
             *prepopulated_engine, url)) {
       return search_engine;
     }
   }
 
-  if (auto search_engine = MaybeGetTemplateURLForAskBraveSearch(url)) {
+  if (auto search_engine = MaybeGetTemplateURLForAskCruxSearch(url)) {
     return search_engine;
   }
 
@@ -148,9 +148,9 @@ std::optional<SearchEngineType> MaybeClassifySearchEngine(const GURL& url) {
   const GURL normalized_url = NormalizeUrl(url);
   if (const auto template_url = MaybeGetTemplateUrl(normalized_url)) {
     if (template_url->starter_pack_id() ==
-        template_url_starter_pack_data::StarterPackId::kAskBraveSearch) {
-      // Ask Brave Search is a starter pack, not a prepopulated engine, so
-      // `GetEngineType()` cannot resolve it. It is still genuine use of Brave
+        template_url_starter_pack_data::StarterPackId::kAskCruxSearch) {
+      // Ask Crux Search is a starter pack, not a prepopulated engine, so
+      // `GetEngineType()` cannot resolve it. It is still genuine use of Crux
       // Search, so it counts toward the same total.
       return SEARCH_ENGINE_BRAVE;
     }

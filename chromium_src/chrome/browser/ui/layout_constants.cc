@@ -7,8 +7,8 @@
 
 #include <optional>
 
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
-#include "brave/browser/ui/toolbars_small_icons.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/browser/ui/toolbars_small_icons.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/ui/tabs/features.h"
 #include "components/prefs/pref_service.h"
@@ -20,7 +20,7 @@ namespace {
 using tabs::HorizontalTabsUpdateEnabled;
 using tabs::UseCompactHorizontalTabs;
 
-std::optional<gfx::Insets> GetBraveLayoutInsets(LayoutInset inset) {
+std::optional<gfx::Insets> GetCruxLayoutInsets(LayoutInset inset) {
   const bool touch_ui = ui::TouchUiController::Get()->touch_ui();
   const bool compact = UseCompactHorizontalTabs();
   switch (inset) {
@@ -53,8 +53,8 @@ std::optional<gfx::Insets> GetBraveLayoutInsets(LayoutInset inset) {
   return std::nullopt;
 }
 
-// Returns a |nullopt| if the UI color is not handled by Brave.
-std::optional<int> GetBraveLayoutConstant(LayoutConstant constant) {
+// Returns a |nullopt| if the UI color is not handled by Crux.
+std::optional<int> GetCruxLayoutConstant(LayoutConstant constant) {
   const bool touch = ui::TouchUiController::Get()->touch_ui();
   switch (constant) {
     case LayoutConstant::kTabHeight: {
@@ -79,7 +79,7 @@ std::optional<int> GetBraveLayoutConstant(LayoutConstant constant) {
     }
     case LayoutConstant::kTabstripToolbarOverlap: {
       // Upstream extends tabs 1px into the toolbar to hide a fractional-scale
-      // gap at the tab/toolbar seam. Brave's tabs are free-floating pills with
+      // gap at the tab/toolbar seam. Crux's tabs are free-floating pills with
       // a deliberate gap below them, so there is no seam and no need for an
       // overlap.
       if (HorizontalTabsUpdateEnabled()) {
@@ -103,14 +103,14 @@ std::optional<int> GetBraveLayoutConstant(LayoutConstant constant) {
     }
     case LayoutConstant::kToolbarButtonIconSize:
       // See also SidebarButtonView::GetDefaultIconSize()
-      if (!touch && brave::IsToolbarsSmallIconsEnabled()) {
-        return brave::kToolbarsSmallIconSize;
+      if (!touch && crux::IsToolbarsSmallIconsEnabled()) {
+        return crux::kToolbarsSmallIconSize;
       }
       break;
     case LayoutConstant::kLocationBarTrailingIconSize:
     case LayoutConstant::kVerticalTabStripButtonIconSize:
-      if (brave::IsToolbarsSmallIconsEnabled()) {
-        return brave::kToolbarsSmallIconSize;
+      if (crux::IsToolbarsSmallIconsEnabled()) {
+        return crux::kToolbarsSmallIconSize;
       }
       break;
     case LayoutConstant::kToolbarCornerRadius:
@@ -138,10 +138,10 @@ std::optional<int> GetBraveLayoutConstant(LayoutConstant constant) {
 gfx::Insets GetLayoutInsets_ChromiumImpl(LayoutInset inset);
 
 #define LayoutInset LayoutInset inset) {           \
-    const std::optional<gfx::Insets> braveOption = \
-        GetBraveLayoutInsets(inset);               \
-    if (braveOption) {                             \
-      return braveOption.value();                  \
+    const std::optional<gfx::Insets> cruxOption = \
+        GetCruxLayoutInsets(inset);               \
+    if (cruxOption) {                             \
+      return cruxOption.value();                  \
     }                                              \
                                                    \
     return GetLayoutInsets_ChromiumImpl(inset);    \
@@ -149,16 +149,16 @@ gfx::Insets GetLayoutInsets_ChromiumImpl(LayoutInset inset);
                                                    \
   gfx::Insets GetLayoutInsets_ChromiumImpl(LayoutInset
 
-// Use our own version of GetLayoutConstant to include Brave values.
+// Use our own version of GetLayoutConstant to include Crux values.
 #define GetLayoutConstant GetLayoutConstant_ChromiumImpl
 #include <chrome/browser/ui/layout_constants.cc>
 #undef GetLayoutConstant
 #undef LayoutInset
 
 int GetLayoutConstant(LayoutConstant constant) {
-  const std::optional<int> brave_option = GetBraveLayoutConstant(constant);
-  if (brave_option) {
-    return brave_option.value();
+  const std::optional<int> crux_option = GetCruxLayoutConstant(constant);
+  if (crux_option) {
+    return crux_option.value();
   }
   return GetLayoutConstant_ChromiumImpl(constant);
 }
@@ -191,7 +191,7 @@ bool UseCompactHorizontalTabs() {
   }
   if (g_browser_process && g_browser_process->local_state()) {
     return g_browser_process->local_state()->GetBoolean(
-        brave_tabs::kCompactHorizontalTabs);
+        crux_tabs::kCompactHorizontalTabs);
   }
   return false;
 }

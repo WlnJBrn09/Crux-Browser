@@ -3,19 +3,19 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/webui/email_aliases/email_aliases_promo_ui.h"
+#include "crux/browser/ui/webui/email_aliases/email_aliases_promo_ui.h"
 
-#include "brave/browser/resources/settings/grit/brave_settings_resources.h"
+#include "crux/browser/resources/settings/grit/crux_settings_resources.h"
 #include "chrome/browser/profiles/profile.h"
-#include "components/grit/brave_components_resources.h"
-#include "components/grit/brave_components_webui_strings.h"
+#include "components/grit/crux_components_resources.h"
+#include "components/grit/crux_components_webui_strings.h"
 #include "content/public/browser/web_ui.h"
 #include "content/public/browser/web_ui_data_source.h"
 #include "content/public/common/url_constants.h"
 #include "ui/webui/webui_util.h"
 
 #if !BUILDFLAG(IS_ANDROID)
-#include "brave/browser/ui/webui/email_aliases/theme_helper.h"
+#include "crux/browser/ui/webui/email_aliases/theme_helper.h"
 #endif
 
 namespace {

@@ -3,14 +3,14 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import { injectStyle } from '//resources/brave/lit_overriding.js'
+import { injectStyle } from '//resources/crux/lit_overriding.js'
 import { css } from '//resources/lit/v3_0/lit.rollup.js'
 
 import { SettingsAppearancePageElement } from './appearance_page-chromium.js'
 
-// Registers <settings-brave-appearance-toolbar>, which is woven into
+// Registers <settings-crux-appearance-toolbar>, which is woven into
 // settings-appearance-page's template by the lit_mangler override below.
-import '../brave_appearance_page/toolbar.js'
+import '../crux_appearance_page/toolbar.js'
 
 // These are hidden via CSS rather than removed from the template (in the
 // companion appearance_page.html.ts lit_mangler override), because

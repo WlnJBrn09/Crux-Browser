@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Initialize the history retention pref before returning the new service.
 
-      Brave lets users cap how long history is retained; the pref must be
+      Crux lets users cap how long history is retained; the pref must be
       read into the freshly built history::HistoryService before any tab can
       start recording visits through it.
     after_function_impl:

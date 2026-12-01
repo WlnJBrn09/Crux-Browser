@@ -6,7 +6,7 @@
 substitutions:
   - description: |-
       Allow the PDF viewer to load chrome://theme/ so the colors.css injected by
-      Brave's colors_css_updater override can provide the theme colors, and so
+      Crux's colors_css_updater override can provide the theme colors, and so
       the theme source gets registered for the extension.
     regex:
       re_pattern: '("host_permissions": \[\s*?\n(\s*))("chrome://resources/\*")'

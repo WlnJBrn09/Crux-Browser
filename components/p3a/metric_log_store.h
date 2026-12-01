@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_P3A_METRIC_LOG_STORE_H_
-#define BRAVE_COMPONENTS_P3A_METRIC_LOG_STORE_H_
+#ifndef CRUX_COMPONENTS_P3A_METRIC_LOG_STORE_H_
+#define CRUX_COMPONENTS_P3A_METRIC_LOG_STORE_H_
 
 #include <optional>
 #include <string>
@@ -14,7 +14,7 @@
 #include "base/containers/flat_set.h"
 #include "base/memory/raw_ref.h"
 #include "base/time/time.h"
-#include "brave/components/p3a/metric_log_type.h"
+#include "crux/components/p3a/metric_log_type.h"
 #include "components/metrics/log_store.h"
 
 class PrefService;
@@ -143,4 +143,4 @@ class MetricLogStore : public metrics::LogStore {
 
 }  // namespace p3a
 
-#endif  // BRAVE_COMPONENTS_P3A_METRIC_LOG_STORE_H_
+#endif  // CRUX_COMPONENTS_P3A_METRIC_LOG_STORE_H_

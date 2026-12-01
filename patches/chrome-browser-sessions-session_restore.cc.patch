@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/sessions/session_restore.cc b/chrome/browser/sessions/session_restore.cc
-index 88f54cfd369176835ea10296e6dc25e1e02436d7..921168b1057567b95b1427179c97675800bc70a6 100644
+index 88f54cfd369176835ea10296e6dc25e1e02436d7..d169c6b0baf9e7a439132f23ca1ce8de4f6133d3 100644
 --- a/chrome/browser/sessions/session_restore.cc
 +++ b/chrome/browser/sessions/session_restore.cc
 @@ -1071,6 +1071,7 @@ class SessionRestoreImpl : public BrowserCollectionObserver {
@@ -28,7 +28,7 @@ index 88f54cfd369176835ea10296e6dc25e1e02436d7..921168b1057567b95b1427179c976758
      SessionRestore::NotifySessionRestoreStartedLoadingTabs();
      int selected_index = GetNavigationIndexToSelect(tab);
  
-+    if (BraveIsScheduledForCleanup(
++    if (CruxIsScheduledForCleanup(
 +            tab.navigations[selected_index].virtual_url(), profile_)) {
 +      return;
 +    }
@@ -44,7 +44,7 @@ index 88f54cfd369176835ea10296e6dc25e1e02436d7..921168b1057567b95b1427179c976758
      bool is_first_tab = true;
      for (const auto& startup_tab : startup_tabs) {
        const GURL& url = startup_tab.url;
-+      if (BraveIsScheduledForCleanup(url, profile_)) {
++      if (CruxIsScheduledForCleanup(url, profile_)) {
 +        continue;
 +      }
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
@@ -55,7 +55,7 @@ index 88f54cfd369176835ea10296e6dc25e1e02436d7..921168b1057567b95b1427179c976758
        params.tabstrip_add_types = add_types;
        is_first_tab = false;
 -      Navigate(&params);
-+      BraveNavigateStartupTab(startup_tab, browser, params);
++      CruxNavigateStartupTab(startup_tab, browser, params);
      }
 -  }
 +    }();

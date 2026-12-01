@@ -187,7 +187,7 @@ Du kan kontrollera dina lösenord när du vill i <ph name="GOOGLE_PASSWORD_MANAG
 <translation id="1128591060186966949">Redigera sökmotor</translation>
 <translation id="1129348283834595293">Cyberpunk</translation>
 <translation id="1129420403709586868">Visa de senaste fotona och mediefilerna från telefonen</translation>
-<translation id="3124093716955985063">Fråga Brave om den här bilden</translation>
+<translation id="3124093716955985063">Fråga Crux om den här bilden</translation>
 <translation id="1129850422003387628">Hantera appar</translation>
 <translation id="1130116586186908674">Skapa delad vy</translation>
 <translation id="1130589222747246278"><ph name="WINDOW_TITLE"/> – ingår i gruppen <ph name="GROUP_NAME"/></translation>
@@ -225,7 +225,7 @@ Du kan kontrollera dina lösenord när du vill i <ph name="GOOGLE_PASSWORD_MANAG
 <translation id="2677077244135067027">Avancerat skydd från Crux</translation>
 <translation id="1153802775114315167">Kom igång med tillägg</translation>
 <translation id="1155816283571436363">Ansluter till telefonen</translation>
-<translation id="3265387852639842086">Stäng sidopanelen för Brave Sök</translation>
+<translation id="3265387852639842086">Stäng sidopanelen för Crux Sök</translation>
 <translation id="1158080958325422608">Ändra till versaler</translation>
 <translation id="1313576820583665285">Gemini i Crux</translation>
 <translation id="1159879754517035595">Hantera inställningar för tillägg</translation>
@@ -243,7 +243,7 @@ Du kan kontrollera dina lösenord när du vill i <ph name="GOOGLE_PASSWORD_MANAG
 <translation id="1167008614036441342">Kortet har tagits bort eftersom du inte har använt det på ett tag</translation>
 <translation id="1168020859489941584">Öppnar om <ph name="TIME_REMAINING"/>...</translation>
 <translation id="1168704243733734901">Aktuellt AI-tema <ph name="INDEX"/> på <ph name="SUBJECT"/>, i <ph name="STYLE"/>-stil, med <ph name="MOOD"/>-stämning.</translation>
-<translation id="3650394793235683541">Fråga Brave om föregående sida</translation>
+<translation id="3650394793235683541">Fråga Crux om föregående sida</translation>
 <translation id="116896278675803795">Ändra språk automatiskt för att matcha valt innehåll</translation>
 <translation id="1169496364218149825">{NUM_SITES,plural, =1{Granskning slutförd för 1 webbplats}other{Granskning slutförd för {NUM_SITES} webbplatser}}</translation>
 <translation id="1171515578268894665"><ph name="ORIGIN"/> försöker ansluta till en HID-enhet</translation>
@@ -252,7 +252,7 @@ Du kan kontrollera dina lösenord när du vill i <ph name="GOOGLE_PASSWORD_MANAG
 <translation id="1173332155861271669">Passpoint-leverantörsuppgifter</translation>
 <translation id="1173894706177603556">Ändra namn</translation>
 <translation id="1174073918202301297">Genvägen har lagts till</translation>
-<translation id="4720923867206970346">Din anslutning är alltid säker, så länge det inte visas en varning i Brave</translation>
+<translation id="4720923867206970346">Din anslutning är alltid säker, så länge det inte visas en varning i Crux</translation>
 <translation id="5406524350816866271">Öppna Crux</translation>
 <translation id="1175131936083782305">Administratören har inaktiverat den här funktionen.</translation>
 <translation id="1175277108283187866">Besök en webbplats eller starta en sökning i adressfältet</translation>
@@ -264,7 +264,7 @@ Du kan kontrollera dina lösenord när du vill i <ph name="GOOGLE_PASSWORD_MANAG
 <translation id="1177548198167638471">Fråga inte igen</translation>
 <translation id="1177863135347784049">Anpassat</translation>
 <translation id="1178093605842850860">Får läsa och ändra den här webbplatsen</translation>
-<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Flikar delas för mer relevanta svar.<ph name="END_BOLD"/> Brave använder innehållet och webbadressen på din öppna flik när du startar en ny chatt. Du kan ändra den här inställningen när som helst.</translation>
+<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Flikar delas för mer relevanta svar.<ph name="END_BOLD"/> Crux använder innehållet och webbadressen på din öppna flik när du startar en ny chatt. Du kan ändra den här inställningen när som helst.</translation>
 <translation id="1178581264944972037">Paus</translation>
 <translation id="117916940443676133">Säkerhetsnyckeln skyddas inte av en pinkod. Skapa en pinkod först innan du hanterar inloggningsuppgifter.</translation>
 <translation id="1179400851034021914">Ogiltig IBAN</translation>
@@ -381,8 +381,8 @@ Du kan kontrollera dina lösenord när du vill i <ph name="GOOGLE_PASSWORD_MANAG
 <translation id="1264781984427545059">{NUM_SITES,plural, =1{1 webbplats med många aviseringar hittades}other{{NUM_SITES} webbplatser med många aviseringar hittades}}</translation>
 <translation id="1264956950255940376">Blinka med vänster öga</translation>
 <translation id="1265094893042958831">Genererar förslag för den här sidan …</translation>
-<translation id="1220306721041152328">Appar och inställningar synkroniseras på alla ChromeOS Flex-enheter där du är inloggad på ditt Brave-konto. Alternativ för synkronisering av webbläsaren finns i <ph name="LINK_BEGIN"/>Brave-inställningarna<ph name="LINK_END"/>.</translation>
-<translation id="1267081565119405990">Visa fler åtgärder, till exempel Lägg till i Kalender och Skapa Brave Dokument, när du har tagit en skärmbild eller sökt på skärmen.</translation>
+<translation id="1220306721041152328">Appar och inställningar synkroniseras på alla ChromeOS Flex-enheter där du är inloggad på ditt Crux-konto. Alternativ för synkronisering av webbläsaren finns i <ph name="LINK_BEGIN"/>Crux-inställningarna<ph name="LINK_END"/>.</translation>
+<translation id="1267081565119405990">Visa fler åtgärder, till exempel Lägg till i Kalender och Skapa Crux Dokument, när du har tagit en skärmbild eller sökt på skärmen.</translation>
 <translation id="126710816202626562">Översättningsspråk:</translation>
 <translation id="1267649802567297774">Genererad bild <ph name="INDEX"/> på <ph name="SUBJECT"/> i <ph name="STYLE"/>-stil, med <ph name="MOOD"/>-stämning.</translation>
 <translation id="126768002343224824">16x</translation>
@@ -507,7 +507,7 @@ Du kan kontrollera dina lösenord när du vill i <ph name="GOOGLE_PASSWORD_MANAG
 <translation id="1378613616312864539">Den här inställningen styrs av <ph name="NAME"/></translation>
 <translation id="1378715594598306389">Se fler flikar</translation>
 <translation id="1380028686461971526">Anslut till ett nätverk automatiskt</translation>
-<translation id="3390076845266164299">Tal på <ph name="LANGUAGE"/> skickas till Brave för bearbetning</translation>
+<translation id="3390076845266164299">Tal på <ph name="LANGUAGE"/> skickas till Crux för bearbetning</translation>
 <translation id="138181280295369883">Logga in om du vill få din sparade information med mera på alla dina enheter</translation>
 <translation id="1382174183118245544">Kreditkortsnummer</translation>
 <translation id="1383065744946263511">Fäst i verktygsfältet</translation>
@@ -515,7 +515,7 @@ Du kan kontrollera dina lösenord när du vill i <ph name="GOOGLE_PASSWORD_MANAG
 <translation id="1383597849754832576">Det gick inte att ladda ned röstfilerna. Försök igen senare.</translation>
 <translation id="1383861834909034572">Öppna när klar</translation>
 <translation id="1383876407941801731">Sök</translation>
-<translation id="6782559435608225642">Gör Brave Översätt tillgängligt för webbplatser på andra språk</translation>
+<translation id="8524475968826094866">Gör Crux Översätt tillgängligt för webbplatser på andra språk</translation>
 <translation id="1384959399684842514">Nedladdningen har pausats</translation>
 <translation id="1386966479075994683">Utöka flikar</translation>
 <translation id="1388253969141979417">Får använda mikrofonen</translation>
@@ -677,7 +677,7 @@ Du kan kontrollera dina lösenord när du vill i <ph name="GOOGLE_PASSWORD_MANAG
 <translation id="151501797353681931">Importerat från Safari</translation>
 <translation id="2105853210427947841">Om du vill casta med en kod aktiverar du synkroniseringsinställningarna i webbläsaren Crux</translation>
 <translation id="1521442365706402292">Hantera certifikat</translation>
-<translation id="1521655867290435174">Brave Kalkylark</translation>
+<translation id="1521655867290435174">Crux Kalkylark</translation>
 <translation id="1521933835545997395">Ansluten till Android-telefon</translation>
 <translation id="1523279371236772909">Visades under den senaste månaden</translation>
 <translation id="1523978563989812243">Motorer för text till tal</translation>
@@ -698,7 +698,7 @@ Du kan kontrollera dina lösenord när du vill i <ph name="GOOGLE_PASSWORD_MANAG
 <translation id="1535753739390684432">Få utvald text uppläst. Välj först textuppläsningsikonen längst ned på skärmen och markera sedan texten.</translation>
 <translation id="1536754031901697553">Kopplar från …</translation>
 <translation id="1536883206862903762">Detta gör att tillägg inaktiveras och inställningarna återställs till säkra standardinställningar. Flikar, filer och cookies bevaras. <ph name="LINK_BEGIN"/>Läs mer<ph name="LINK_END"/></translation>
-<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Flikar delas för mer relevanta svar.<ph name="END_BOLD_1"/> Brave använder innehållet och webbadressen på din öppna flik när du startar en ny chatt. Du kan ändra den här inställningen när som helst. <ph name="BEGIN_BOLD_2"/>Organisationens data hålls privat och säker.<ph name="END_BOLD_2"/> Den används inte för att förbättra generativa AI-modeller.</translation>
+<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Flikar delas för mer relevanta svar.<ph name="END_BOLD_1"/> Crux använder innehållet och webbadressen på din öppna flik när du startar en ny chatt. Du kan ändra den här inställningen när som helst. <ph name="BEGIN_BOLD_2"/>Organisationens data hålls privat och säker.<ph name="END_BOLD_2"/> Den används inte för att förbättra generativa AI-modeller.</translation>
 <translation id="1537254971476575106">Helskärmsförstorare</translation>
 <translation id="1538808328818992871">Måste innehålla minst <ph name="MIN_LENGTH"/> tecken</translation>
 <translation id="1539248305642687917">Tillåt inte att webbplatser åsidosätter indata från tangentbordet</translation>
@@ -867,7 +867,7 @@ Du kan kontrollera dina lösenord när du vill i <ph name="GOOGLE_PASSWORD_MANAG
 <translation id="165448107578581061">Gemini arbetar med din uppgift …</translation>
 <translation id="1654580009054503925">Får inte visa begäranden</translation>
 <translation id="1656528038316521561">Bakgrundens genomskinlighet</translation>
-<translation id="4711067597921221305">Hjälp till att göra <ph name="PRODUCT_NAME"/> bättre genom att automatiskt skicka användningsstatistik och felrapporter till Brave</translation>
+<translation id="4711067597921221305">Hjälp till att göra <ph name="PRODUCT_NAME"/> bättre genom att automatiskt skicka användningsstatistik och felrapporter till Crux</translation>
 <translation id="1657937299377480641">Be en förälder om behörighet att logga in igen till skolans resurser</translation>
 <translation id="1658424621194652532">Den här sidan använder din mikrofon.</translation>
 <translation id="1660405268563702784">Det finns en uppdatering för <ph name="APP_NAME"/></translation>
@@ -1002,7 +1002,7 @@ Du kan kontrollera dina lösenord när du vill i <ph name="GOOGLE_PASSWORD_MANAG
 <translation id="1763808908432309942">Öppnas på en ny flik</translation>
 <translation id="1764226536771329714">beta</translation>
 <translation id="1766575458646819543">Helskärmsläget avslutades</translation>
-<translation id="2780099046045177382">Spara lösenord säkert i Brave-kontot så att du aldrig mer behöver skriva dem</translation>
+<translation id="2780099046045177382">Spara lösenord säkert i Crux-kontot så att du aldrig mer behöver skriva dem</translation>
 <translation id="1767043563165955993">Använd i Android-appar</translation>
 <translation id="1767508543310534319">Upprepa skiljetecken:</translation>
 <translation id="1768212860412467516">Skicka feedback om <ph name="EXPERIMENT_NAME"/>.</translation>
@@ -1175,7 +1175,7 @@ Du kan kontrollera dina lösenord när du vill i <ph name="GOOGLE_PASSWORD_MANAG
 <translation id="1892453608039100484">1. Klicka på <ph name="BUTTON_LABEL"/> nedan
 2. Klicka på <ph name="BUTTON_2"/> i Windows-inställningarna</translation>
 <translation id="1895658205118569222">Stängning</translation>
-<translation id="1896353439080510710">Chattar granskas och används för att förbättra Brave AI. Gemini är AI och den kan göra misstag. Du kan <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>hantera din aktivitet<ph name="END_LINK_MANAGE_ACTIVITY"/>, inklusive information om din plats. <ph name="BEGIN_LINK_LEARN_MORE"/>Läs mer om dina val<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="1896353439080510710">Chattar granskas och används för att förbättra Crux AI. Gemini är AI och den kan göra misstag. Du kan <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>hantera din aktivitet<ph name="END_LINK_MANAGE_ACTIVITY"/>, inklusive information om din plats. <ph name="BEGIN_LINK_LEARN_MORE"/>Läs mer om dina val<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="1897120393475391208">Använd ett starkt lösenord</translation>
 <translation id="1897860317037652061">Genomsökningen misslyckades</translation>
 <translation id="1898804291554630487">Ställ en fråga om den här sidan</translation>
@@ -1216,7 +1216,7 @@ Du kan kontrollera dina lösenord när du vill i <ph name="GOOGLE_PASSWORD_MANAG
 <translation id="192494336144674234">Öppna med</translation>
 <translation id="1925017091976104802">Tryck på <ph name="MODIFIER_KEY_DESCRIPTION"/> för att klistra in</translation>
 <translation id="1925021887439448749">Ange en anpassad webbadress</translation>
-<translation id="8049922435917813862">Äldre versioner av Brave-appar öppnas inte på Windows-enheter efter december 2022. Du kan kolla om det finns en ny version tillgänglig.</translation>
+<translation id="8049922435917813862">Äldre versioner av Crux-appar öppnas inte på Windows-enheter efter december 2022. Du kan kolla om det finns en ny version tillgänglig.</translation>
 <translation id="1925907592956229423">Fungerade det inte?</translation>
 <translation id="1926339101652878330">Inställningarna styrs av en företagspolicy. Kontakta administratören om du vill veta mer.</translation>
 <translation id="1926887872692564784">Markör</translation>
@@ -1265,7 +1265,7 @@ Du kan kontrollera dina lösenord när du vill i <ph name="GOOGLE_PASSWORD_MANAG
 <translation id="1956167375087861299">Tillåts inte att använda identifierare för att spela upp skyddat innehåll</translation>
 <translation id="1956390763342388273">Alla filer från <ph name="FOLDER_PATH"/> laddas upp. Gör bara detta om du litar på webbplatsen.</translation>
 <translation id="1956890443345590119">{NUM_EXTENSIONS,plural, =1{1 tillägg har granskats}other{{NUM_EXTENSIONS} tillägg har granskats}}</translation>
-<translation id="2359369082067086431">Fråga Brave om föregående flik</translation>
+<translation id="2359369082067086431">Fråga Crux om föregående flik</translation>
 <translation id="1959421829481337178">Ange aktiveringskoden från operatören.</translation>
 <translation id="1960211333621141174">Klippa</translation>
 <translation id="1962356719152496092">Anpassa kortkommandot här</translation>
@@ -1359,7 +1359,7 @@ Du kan kontrollera dina lösenord när du vill i <ph name="GOOGLE_PASSWORD_MANAG
 <translation id="2031487800375552010">Med färdigheter kan du enkelt återanvända promptar för repetitiva uppgifter</translation>
 <translation id="2031914984822377766">Lägg till önskade <ph name="LINK_BEGIN"/>språk för webbplatser<ph name="LINK_END"/>. Det första språket på listan används för översättningar.</translation>
 <translation id="2034346955588403444">Lägg till ett annat wifi-nätverk</translation>
-<translation id="2037445849770872822">Kontroll har konfigurerats för det här Brave-kontot. Välj Fortsätt om du vill konfigurera fler föräldrakontroller.
+<translation id="2037445849770872822">Kontroll har konfigurerats för det här Crux-kontot. Välj Fortsätt om du vill konfigurera fler föräldrakontroller.
 
 Annars loggar du ut nu så att ändringarna i det här kontot reflekteras på enheten.
 
@@ -1479,7 +1479,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="2139919072249842737">Konfigureringsknapp</translation>
 <translation id="2140788884185208305">Batterihälsa</translation>
 <translation id="2142328300403846845">Öppna länk som</translation>
-<translation id="7156117418108654782">Aktivera <ph name="LINK1_BEGIN"/>Brave Sync<ph name="LINK1_END"/> för att se de senaste flikarna i Crux. <ph name="LINK2_BEGIN"/>Läs mer<ph name="LINK2_END"/></translation>
+<translation id="9115204715486011718">Aktivera <ph name="LINK1_BEGIN"/>Crux Sync<ph name="LINK1_END"/> för att se de senaste flikarna i Crux. <ph name="LINK2_BEGIN"/>Läs mer<ph name="LINK2_END"/></translation>
 <translation id="2142826581348795579">Flikgrupp utan fokus</translation>
 <translation id="2143089736086572103">Visas för vissa kontakter</translation>
 <translation id="2143765403545170146">Visa alltid verktygsfältet i helskärmsläge</translation>
@@ -1493,7 +1493,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="2146263598007866206">Webbplatser kan automatiskt ladda ned relaterade filer samtidigt så att du sparar tid</translation>
 <translation id="2147218225094845757">Dölj sidopanel</translation>
 <translation id="2147282432401652483">kommando</translation>
-<translation id="2147402320887035428">Den här filen kan innehålla skadlig kod.<ph name="LINE_BREAK"/>Brave Säker webbsökning kontrollerar om filen är osäker. Genomsökningen tar vanligtvis några sekunder.</translation>
+<translation id="2147402320887035428">Den här filen kan innehålla skadlig kod.<ph name="LINE_BREAK"/>Crux Säker webbsökning kontrollerar om filen är osäker. Genomsökningen tar vanligtvis några sekunder.</translation>
 <translation id="2147584561902725329">Senaste körning av periodisk uppgift:</translation>
 <translation id="2148212683005708350"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="MODIFIER_THREE"/> + <ph name="KEY"/></translation>
 <translation id="2148219725039824548">Det gick inte att montera den delade resursen. Den angivna resursen hittades inte i nätverket.</translation>
@@ -1771,7 +1771,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="2359345697448000899">Hantera tillägg genom att klicka på Tillägg på menyn Verktyg.</translation>
 <translation id="2359808026110333948">Fortsätt</translation>
 <translation id="2360047907847684514">Gör webbläsaren ännu bättre med tillägg och teman</translation>
-<translation id="5184079355364489096">Om du vill få en sammanfattning av sidan, relaterade sökningar och annan användbar information om den här sidan väljer du sidopanelsknappen för Brave Sök i verktygsfältet</translation>
+<translation id="5184079355364489096">Om du vill få en sammanfattning av sidan, relaterade sökningar och annan användbar information om den här sidan väljer du sidopanelsknappen för Crux Sök i verktygsfältet</translation>
 <translation id="236117173274098341">Optimera</translation>
 <translation id="2361340419970998028">Feedback skickas …</translation>
 <translation id="236141728043665931">Blockera alltid mikrofonåtkomsten</translation>
@@ -1889,7 +1889,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="2457246892030921239"><ph name="APP_NAME"/> vill kopiera filer från <ph name="VOLUME_NAME"/>.</translation>
 <translation id="2457842160081795172">För närvarande på den <ph name="CHANNEL_NAME"/> kanalen</translation>
 <translation id="2458379781610688953">Uppdatera kontot, <ph name="EMAIL"/></translation>
-<translation id="5926798067502023280">Flikar delas för mer relevanta svar. Brave använder innehållet och webbadressen på din öppna flik när du startar en ny chatt. Du kan ändra den här inställningen när som helst. Organisationens data hålls privat och säker. Den används inte för att förbättra generativa AI-modeller.</translation>
+<translation id="5926798067502023280">Flikar delas för mer relevanta svar. Crux använder innehållet och webbadressen på din öppna flik när du startar en ny chatt. Du kan ändra den här inställningen när som helst. Organisationens data hålls privat och säker. Den används inte för att förbättra generativa AI-modeller.</translation>
 <translation id="2459703812219683497">Aktiveringskoden har registrerats</translation>
 <translation id="2459706890611560967">Återuppta castingen av fliken till <ph name="DEVICE_NAME"/></translation>
 <translation id="245979889539926662">Dela en skärmbild</translation>
@@ -2195,7 +2195,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="2682498795777673382">Uppdatering från din förälder</translation>
 <translation id="2683638487103917598">Mappens innehåll har sorterats</translation>
 <translation id="2685193395980129388">Tillåts – <ph name="PERMISSION_DETAILS"/></translation>
-<translation id="4772325112693163883">Du behöver inte komma ihåg det här lösenordet. Det sparas med Brave Lösenordshantering för <ph name="ACCOUNT"/>.</translation>
+<translation id="4772325112693163883">Du behöver inte komma ihåg det här lösenordet. Det sparas med Crux Lösenordshantering för <ph name="ACCOUNT"/>.</translation>
 <translation id="2690024944919328218">Visa språkalternativ</translation>
 <translation id="2691385045260836588">Modell</translation>
 <translation id="2692503699962701720">Ändra tonhöjd när elementtyper och formaterad text läses upp.</translation>
@@ -2348,7 +2348,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="2789486458103222910">OK</translation>
 <translation id="2790112944253231361">Ändrade den här fliken</translation>
 <translation id="2791529110887957050">Ta bort Linux</translation>
-<translation id="3807389006914195744">Aktivera Brave Sync för att se de senaste flikarna i Crux från telefonen</translation>
+<translation id="6247637977456292120">Aktivera Crux Sync för att se de senaste flikarna i Crux från telefonen</translation>
 <translation id="2792697226874849938">Begränsning</translation>
 <translation id="2794522004398861033">Anslut till wifi eller Ethernet om du vill konfigurera eSIM</translation>
 <translation id="2794977172822818797">Lägg till aktuella webbplatser</translation>
@@ -2381,7 +2381,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="2811205483104563968">Konton</translation>
 <translation id="2813094189969465044">Föräldrakontroller</translation>
 <translation id="2814489978934728345">Sluta ladda den här sidan</translation>
-<translation id="2576226373705473566">Aktivera synkronisering om du vill spara lösenord i Brave-kontot.</translation>
+<translation id="2576226373705473566">Aktivera synkronisering om du vill spara lösenord i Crux-kontot.</translation>
 <translation id="281678554528702272">Obs! Dessa inställningar för webbplatsåtkomst kan åsidosättas av företagsprinciper eller kraftfulla API:er.</translation>
 <translation id="2817435998497102771">Ställ in bakgrund och stil</translation>
 <translation id="2817861546829549432">Om du aktiverar Spåra inte betyder det att en begäran kommer att ingå i din webbtrafik. Eventuella effekter beror på om webbplatsen svarar på begäran och hur begäran tolkas. Vissa webbplatser kan till exempel svara på begäran genom att visa annonser som inte bygger på andra webbplatser som du har besökt. Många webbplatser kommer ändå att samla in och använda din webbinformation – till exempel för att förbättra säkerheten, tillhandahålla innehåll, tjänster, annonser och rekommendationer på sina webbplatser samt generera rapportstatistik.</translation>
@@ -2459,7 +2459,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="2873956234023215251">Det gick inte att installera appen. Något gick fel.</translation>
 <translation id="2874939134665556319">Föregående spår</translation>
 <translation id="8838970305210595370">(Felsidor i Crux)</translation>
-<translation id="2876369937070532032">Webbadresser till vissa sidor som du besöker skickas till Brave när din säkerhet är utsatt för risk.</translation>
+<translation id="2876369937070532032">Webbadresser till vissa sidor som du besöker skickas till Crux när din säkerhet är utsatt för risk.</translation>
 <translation id="2876484123356705658">Välj tidsintervall</translation>
 <translation id="2876556152483133018">Webbplatssökning</translation>
 <translation id="2877467134191447552">Du kan lägga till fler av dina konton för att få åtkomst till webbplatser och appar.</translation>
@@ -2485,7 +2485,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="2894757982205307093">Ny flik i grupp</translation>
 <translation id="289695669188700754">Nyckel-ID: <ph name="KEY_ID"/></translation>
 <translation id="2897878306272793870">Vill du verkligen öppna <ph name="TAB_COUNT"/> flikar?</translation>
-<translation id="2900247416110050639">Brave Dokument, Kalkylark och Presentationer kräver att filer lagras på Google Drive. Lokala filer flyttas och filer från andra platser kopieras. Du hittar dina filer i Google Drive-mappen i appen Filer.</translation>
+<translation id="2900247416110050639">Crux Dokument, Kalkylark och Presentationer kräver att filer lagras på Google Drive. Lokala filer flyttas och filer från andra platser kopieras. Du hittar dina filer i Google Drive-mappen i appen Filer.</translation>
 <translation id="290105521672621980">Funktioner som inte stöds används i filer</translation>
 <translation id="2901348420151309559">Senaste foton och appar</translation>
 <translation id="2901431118738474110">Den här nyckeln fungerar inte längre. Den har raderats från <ph name="RPID"/> och raderas snart härifrån. &lt;a href='https://support.google.com/chrome/?p=passkeys'&gt;Om nycklar&lt;/a&gt;</translation>
@@ -2548,7 +2548,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="2946119680249604491">Lägg till anslutning</translation>
 <translation id="2946190589196900944">Visningsgränser</translation>
 <translation id="2946640296642327832">Aktivera Bluetooth</translation>
-<translation id="1130593361639324030">Om du vill dela eller gå med i flikgrupper måste du kunna logga in i Brave</translation>
+<translation id="1130593361639324030">Om du vill dela eller gå med i flikgrupper måste du kunna logga in i Crux</translation>
 <translation id="2947605845283690091">Det ska gå snabbt att surfa på webben. Ta dig tid att <ph name="BEGIN_LINK"/>kolla igenom dina tillägg<ph name="END_LINK"/> nu.</translation>
 <translation id="2948287943780377675">{FILE_COUNT,plural, =1{Släpp filen här}other{Släpp filerna här}}</translation>
 <translation id="2948300991547862301">Öppna <ph name="PAGE_TITLE"/></translation>
@@ -2560,7 +2560,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="2957987442574819977">Oväntade resultat från Gemini</translation>
 <translation id="2958721676848865875">Varning vid paketering av tillägg</translation>
 <translation id="2959127025785722291">Något gick fel. Det gick inte att slutföra genomsökningen. Försök igen.</translation>
-<translation id="2959474507964749987">Den här krypterade filen kan innehålla ett virus eller skadlig kod.<ph name="LINE_BREAK"/>Du kan kontrollera om den är säker genom att skicka filen och lösenordet till Brave Säker webbsökning. Genomsökningen tar vanligtvis några sekunder.<ph name="LINE_BREAK"/>Lägg till filens lösenord för att genomsöka den.</translation>
+<translation id="2959474507964749987">Den här krypterade filen kan innehålla ett virus eller skadlig kod.<ph name="LINE_BREAK"/>Du kan kontrollera om den är säker genom att skicka filen och lösenordet till Crux Säker webbsökning. Genomsökningen tar vanligtvis några sekunder.<ph name="LINE_BREAK"/>Lägg till filens lösenord för att genomsöka den.</translation>
 <translation id="2960942820860729477">Uppdateringsfrekvens</translation>
 <translation id="2960950037335552881">Skanna detta med telefonen för att få dina bokmärken, lösenord med mera på språng</translation>
 <translation id="2961040541145689181">Ny chatt</translation>
@@ -2590,7 +2590,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="2979893796619951531">Exkludera webbplats</translation>
 <translation id="2981113813906970160">Visa stor muspekare</translation>
 <translation id="2981728693230031897">Sammanfatta den här sidan med Gemini</translation>
-<translation id="2796865350547626179">Fråga AI-läget i Brave Sök</translation>
+<translation id="3534754793500896704">Fråga AI-läget i Crux Sök</translation>
 <translation id="2983373101216420412">Fodralets batterinivå är på <ph name="PERCENTAGE"/> %.</translation>
 <translation id="2983818520079887040">Inställningar...</translation>
 <translation id="2984727013951557074">Filen synkroniseras fortfarande med Drive.</translation>
@@ -2681,7 +2681,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="3032204772252313646">Automatisk textning</translation>
 <translation id="3032272345862007156">Senaste AI-tema <ph name="INDEX"/></translation>
 <translation id="3033167916029856961">Stör ej har aktiverats</translation>
-<translation id="2503604114553969437">Brave Sök i Brave</translation>
+<translation id="2503604114553969437">Crux Sök i Crux</translation>
 <translation id="3036546437875325427">Aktivera blixt</translation>
 <translation id="3036602651971781493">Webbplatser kan använda en tjänst för innehållsskydd för att spela upp innehåll som skyddas av upphovsrätt eller kontrollera vilken webbläsare du använder</translation>
 <translation id="3036907164806060573">Dröm</translation>
@@ -2716,7 +2716,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="3060694926634506594">Färdigheter</translation>
 <translation id="3060952009917586498">Byt språk på enheten. Just nu används <ph name="LANGUAGE"/>.</translation>
 <translation id="3060987956645097882">Det gick inte att upprätta en anslutning till telefonen. Kontrollera att telefonen finns i närheten, att den är olåst och att Bluetooth och wifi är aktiverat på den.</translation>
-<translation id="501178722143848696">Texten skickas till Brave för bearbetning.</translation>
+<translation id="501178722143848696">Texten skickas till Crux för bearbetning.</translation>
 <translation id="306166624240243643">Granska uppdateringar av namn och webbadress</translation>
 <translation id="3062037978804523418"><ph name="TASK_TITLE"/>: Om du inte svarar snart slutar Gemini att arbeta med den här uppgiften för att spara batteri</translation>
 <translation id="3062655045399308513">Radera webbinformation …</translation>
@@ -2755,7 +2755,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="3094080575472025333">Blockera appar</translation>
 <translation id="3094521107841754472">Priset har ändrats från <ph name="PREVIOUS_PRICE"/> till <ph name="CURRENT_PRICE"/>.</translation>
 <translation id="3095871294753148861">Bokmärken, lösenord och annan webbinformation synkroniseras med det primära kontot.</translation>
-<translation id="5953727807257924988">Appar och inställningar synkroniseras på alla ChromeOS Flex-enheter där du är inloggad på ditt Brave-konto. Öppna <ph name="LINK_BEGIN"/>Brave-inställningarna<ph name="LINK_END"/> om du vill hantera vilken webbinformation som sparas i Brave-kontot.</translation>
+<translation id="5953727807257924988">Appar och inställningar synkroniseras på alla ChromeOS Flex-enheter där du är inloggad på ditt Crux-konto. Öppna <ph name="LINK_BEGIN"/>Crux-inställningarna<ph name="LINK_END"/> om du vill hantera vilken webbinformation som sparas i Crux-kontot.</translation>
 <translation id="3099754485438181407">Testa den nya stilen i inställningarna. Du kan alltid byta tillbaka till det klassiska utseendet.</translation>
 <translation id="3101126716313987672">Nattljus</translation>
 <translation id="3101709781009526431">Datum och tid</translation>
@@ -2845,14 +2845,14 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="3165390001037658081">Vissa operatörer kanske blockerar den här funktionen.</translation>
 <translation id="316542773973815724">Navigering</translation>
 <translation id="3165734944977250074">Det går inte att flytta filen eftersom den inte längre finns</translation>
-<translation id="7022835003517353063">Använd Brave Sök direkt från webbläsarens adressfält och när du öppnar en ny flik.</translation>
+<translation id="2348849367147649268">Använd Crux Sök direkt från webbläsarens adressfält och när du öppnar en ny flik.</translation>
 <translation id="3166443275568926403">Prestanda och batteristatus</translation>
 <translation id="3167446923957429259">Rör på munnen åt vänster</translation>
 <translation id="3167562202484086668">Radera all data för <ph name="BRAND"/></translation>
 <translation id="3175067642577044620">Brödtext</translation>
 <translation id="3175862692832442091">Skog</translation>
 <translation id="3176347586396987181">Håll ned en musknapp med z</translation>
-<translation id="2317361289446458781">Använd Brave Sök i Edge</translation>
+<translation id="5574719510353856321">Använd Crux Sök i Edge</translation>
 <translation id="3177338796769255211">Logga in om du vill ha dina bokmärken med mera på alla dina enheter</translation>
 <translation id="3177430966804511955">Hantera isolerade webbappar (beta)</translation>
 <translation id="31774765611822736">Ny flik till vänster</translation>
@@ -2972,7 +2972,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="3261798996834477302">Slå på ljudet för webbplatsen längst ned</translation>
 <translation id="3261832505033014216">Nyckel för <ph name="USER_EMAIL"/></translation>
 <translation id="3262261769033093854">Tillåt inte att webbplatser registrerar och använder musindata</translation>
-<translation id="2255934964289231599">Eftersom det här kontot hanteras av <ph name="DOMAIN"/> loggas du inte ut från Brave-kontot. Bokmärken, historik, lösenord och andra inställningar synkroniseras inte längre. Däremot lagras tidigare synkroniserad data i Brave-kontot och du kan hantera den i <ph name="BEGIN_LINK"/>Brave Översikt<ph name="END_LINK"/>.</translation>
+<translation id="2255934964289231599">Eftersom det här kontot hanteras av <ph name="DOMAIN"/> loggas du inte ut från Crux-kontot. Bokmärken, historik, lösenord och andra inställningar synkroniseras inte längre. Däremot lagras tidigare synkroniserad data i Crux-kontot och du kan hantera den i <ph name="BEGIN_LINK"/>Crux Översikt<ph name="END_LINK"/>.</translation>
 <translation id="3262986719682892278">För stor</translation>
 <translation id="3264544094376351444">Sans serif-font</translation>
 <translation id="3264582393905923483">Sammanhang</translation>
@@ -3082,7 +3082,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="3348973040180736882">Packar upp</translation>
 <translation id="3349933790966648062">Minnesanvändning</translation>
 <translation id="3351472127384196879">Lägg till eller hitta knappar på pennan</translation>
-<translation id="2198340416484774609">Äldre versioner av Brave-appar öppnas inte på Mac-enheter efter december 2022. Du kan kolla om det finns en ny version tillgänglig.</translation>
+<translation id="2198340416484774609">Äldre versioner av Crux-appar öppnas inte på Mac-enheter efter december 2022. Du kan kolla om det finns en ny version tillgänglig.</translation>
 <translation id="3354972872297836698">Det gick inte att koppla till enheten <ph name="DEVICE_NAME"/> – välj enheten och försök igen</translation>
 <translation id="335581015389089642">Tal</translation>
 <translation id="3355936511340229503">Anslutningsfel</translation>
@@ -3185,7 +3185,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="3431715928297727378"><ph name="WINDOW_TITLE"/> – <ph name="MEMORY_VALUE"/> har frigjorts</translation>
 <translation id="3432762828853624962">Shared Workers</translation>
 <translation id="3433507769937235446">Lås skärmen när du går ifrån den</translation>
-<translation id="3044702330949941099">Brave Lösenordshantering behöver mer åtkomst</translation>
+<translation id="3044702330949941099">Crux Lösenordshantering behöver mer åtkomst</translation>
 <translation id="3434107140712555581"><ph name="BATTERY_PERCENTAGE"/> %</translation>
 <translation id="3434475275396485144">Inställningen hanteras av telefonens administratör</translation>
 <translation id="3434512374684753970">Ljud och video</translation>
@@ -3492,7 +3492,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="3652181838577940678">Hittar knappar på pennan</translation>
 <translation id="3653160965917900914">Filresurser i nätverk</translation>
 <translation id="3653227677390502622">Snabb</translation>
-<translation id="3653887973853407813">Du kan inte använda det här tillägget. Din förälder eller vårdnadshavare har inaktiverat Behörigheter för webbplatser, appar och tillägg för Brave.</translation>
+<translation id="3653887973853407813">Du kan inte använda det här tillägget. Din förälder eller vårdnadshavare har inaktiverat Behörigheter för webbplatser, appar och tillägg för Crux.</translation>
 <translation id="3653999333232393305">Fortsätt tillåta <ph name="HOST"/> att använda din mikrofon</translation>
 <translation id="3654045516529121250">Läsa tillgänglighetsinställningarna</translation>
 <translation id="3654682977761834281">Data från inbäddade webbplatser</translation>
@@ -3606,7 +3606,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="3727473233247516571">Underram i vilocacheminne: <ph name="BACK_FORWARD_CACHE_PAGE_URL"/></translation>
 <translation id="3727558469988088200">Skaffa nycklar</translation>
 <translation id="3727843212509629024">Fel pinkod. Försök igen.</translation>
-<translation id="8077319455765501118">Om du vill använda Brave Lösenordshantering med en macOS-nyckelring ska du starta om Brave och tillåta åtkomst till nyckelringen. Flikarna öppnas igen när du har startat om enheten.</translation>
+<translation id="8077319455765501118">Om du vill använda Crux Lösenordshantering med en macOS-nyckelring ska du starta om Crux och tillåta åtkomst till nyckelringen. Flikarna öppnas igen när du har startat om enheten.</translation>
 <translation id="3728188878314831180">Spegla aviseringar från telefonen</translation>
 <translation id="3728572446941976198">Ditt innehåll används inte av mänskliga granskare för att förbättra AI. Din organisation kan ändra dessa inställningar när som helst</translation>
 <translation id="3728681439294129328">Konfigurera nätverksadress</translation>
@@ -3726,7 +3726,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="380329542618494757">Namn</translation>
 <translation id="3803345858388753269">Bildkvalitet</translation>
 <translation id="3803367742635802571">Webbplatser du besöker kan sluta fungera som avsett</translation>
-<translation id="380408572480438692">Aktivering av insamling av resultatdata hjälper Brave att förbättra systemet med tiden. Inga data skickas förrän du skickar en feedbackrapport (Alt-Skift-I) och inkluderar resultatdata. Du kan när som helst återgå till den här skärmen för att inaktivera insamlingen.</translation>
+<translation id="380408572480438692">Aktivering av insamling av resultatdata hjälper Crux att förbättra systemet med tiden. Inga data skickas förrän du skickar en feedbackrapport (Alt-Skift-I) och inkluderar resultatdata. Du kan när som helst återgå till den här skärmen för att inaktivera insamlingen.</translation>
 <translation id="3805079316250491151">Nytt namn för knappen</translation>
 <translation id="3807249107536149332"><ph name="EXTENSION_NAME"/> (tilläggs-id <ph name="EXTENSION_ID"/>) får inte användas på en inloggningsskärm.</translation>
 <translation id="3807747707162121253">&amp;Avbryt</translation>
@@ -3765,7 +3765,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="3825635794653163640">Visa prick på appikonen för appaviseringar</translation>
 <translation id="3826071569074535339">Får använda rörelsesensorer</translation>
 <translation id="3826086052025847742">ChromeOS Flex-loggar</translation>
-<translation id="3826440694796503677">Administratören har inaktiverat möjligheten att lägga till fler Brave-konton</translation>
+<translation id="3826440694796503677">Administratören har inaktiverat möjligheten att lägga till fler Crux-konton</translation>
 <translation id="3827548509471720579">Skärmens ljusstyrka</translation>
 <translation id="3827774300009121996">&amp;Helskärm</translation>
 <translation id="3828029223314399057">Sök bland bokmärken</translation>
@@ -3839,11 +3839,11 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="3877209288227498506">Välj att visa minnesanvändning och bilder på förhandsgranskningskortet när du håller muspekaren över en flik</translation>
 <translation id="3879748587602334249">Nedladdningshanterare</translation>
 <translation id="3880513902716032002">Vissa av sidorna du besöker läses in i förväg</translation>
-<translation id="6655425225434903659">Sök på den här sidan med Brave</translation>
+<translation id="6655425225434903659">Sök på den här sidan med Crux</translation>
 <translation id="3884152383786131369">Det första språk som stöds i den här listan kommer att användas för webbinnehåll som är tillgängligt på flera språk. Dessa inställningar synkroniseras med inställningarna för webbläsaren. <ph name="BEGIN_LINK_LEARN_MORE"/>Läs mer<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="3885112598747515383">Uppdateringar hanteras av administratören.</translation>
 <translation id="3888501106166145415">Kopplade wifi-nätverk</translation>
-<translation id="3518294595762833244">Aktivera Brave Sync om du vill använda wifi-synkronisering</translation>
+<translation id="9187973175391273789">Aktivera Crux Sync om du vill använda wifi-synkronisering</translation>
 <translation id="389313931326656921">Tilldela brytare för Nästa</translation>
 <translation id="3893268973182382220">Det går inte att läsa in panelen just nu</translation>
 <translation id="3893536212201235195">Läsa och ändra tillgänglighetsinställningarna</translation>
@@ -3878,7 +3878,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="3917644013202553949">Det finns inte tillräckligt med lagringsutrymme för att synkronisera dina filer. Försök att frigöra utrymme.</translation>
 <translation id="3919145445993746351">Aktivera synkronisering om du vill ha tilläggen på alla dina datorer</translation>
 <translation id="3919229493046408863">Inaktivera avisering när det finns enheter i närheten</translation>
-<translation id="3937043680469836680">Äldre versioner av Brave-appar öppnas inte på Mac-enheter efter december 2022. Kontakta administratören om att uppdatera till en ny version eller ta bort appen.</translation>
+<translation id="3937043680469836680">Äldre versioner av Crux-appar öppnas inte på Mac-enheter efter december 2022. Kontakta administratören om att uppdatera till en ny version eller ta bort appen.</translation>
 <translation id="3919376399641777316">Använder Google Drive-lagring</translation>
 <translation id="3919798653937160644">Sidorna som du visar i det här fönstret visas inte i webbläsarhistoriken och lämnar inga andra spår, till exempel cookies, på datorn när du har stängt alla öppna gästfönster. Filer som du laddar ned kommer dock att sparas.</translation>
 <translation id="3920909973552939961">Får inte installera betalningshanterare</translation>
@@ -4051,7 +4051,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="4048295959689903187">Välj ljudutgång</translation>
 <translation id="4048384495227695211">Visa <ph name="FILE_NAME"/> i mappen</translation>
 <translation id="404894744863342743">När du är klar med den nedladdade filen raderar du den så att andra som använder enheten inte kan se dina lösenord.</translation>
-<translation id="6514195189436761077">{COUNT,plural, =1{# kontakt är inte tillgänglig. Lägg till den e-postadress som är kopplad till personens Brave-konto i dina kontakter om du vill använda Närdelning med honom eller henne.}other{# kontakter är inte tillgängliga. Lägg till de e-postadresser som är kopplade till personernas Brave-konton i dina kontakter om du vill använda Närdelning med dem.}}</translation>
+<translation id="6514195189436761077">{COUNT,plural, =1{# kontakt är inte tillgänglig. Lägg till den e-postadress som är kopplad till personens Crux-konto i dina kontakter om du vill använda Närdelning med honom eller henne.}other{# kontakter är inte tillgängliga. Lägg till de e-postadresser som är kopplade till personernas Crux-konton i dina kontakter om du vill använda Närdelning med dem.}}</translation>
 <translation id="4050225813016893843">Autentiseringsmetod</translation>
 <translation id="4050379682069019014"><ph name="MAIN_GESTURE"/> kan krocka med <ph name="CONFLICTING_GESTURE"/>. Välj en annan rörelse om det går.</translation>
 <translation id="4050534976465737778">Se till att båda enheterna är upplåsta, att de är nära varandra och att Bluetooth är aktiverat. Om du delar med en Chromebook som inte finns i dina kontakter kontrollerar du att Synlighet i närheten har aktiverats på den (öppna statusfältet och aktivera Synlighet i närheten). <ph name="LINK_BEGIN"/>Läs mer<ph name="LINK_END"/></translation>
@@ -4108,7 +4108,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="4095507791297118304">Primär skärm</translation>
 <translation id="4096421352214844684">Anslut automatiskt till telefonens surfzon.</translation>
 <translation id="4096797685681362305">Visades under den senaste veckan</translation>
-<translation id="4888839742663123585">Sök på Brave</translation>
+<translation id="4888839742663123585">Sök på Crux</translation>
 <translation id="4098667039111970300">Verktyg för e-penna i verktygsfältet</translation>
 <translation id="4100020874626534113">Tillåt flexibla diakritiska tecken. Du kan till exempel skriva ”anhs” eller ”asnh” om du vill få ”ánh”.</translation>
 <translation id="4100733287846229632">Mycket ont om utrymme på enheten</translation>
@@ -4349,7 +4349,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="429344752071832554">Ta bort fokus för gruppen</translation>
 <translation id="4294392694389031609"><ph name="FILE_NAME"/> har raderats från nedladdningshistoriken, men finns fortfarande kvar på enheten</translation>
 <translation id="429530814437327574">Visa staplad vy</translation>
-<translation id="4295979599050707005">Bekräfta genom att logga in på nytt att ditt konto, <ph name="USER_EMAIL"/>, kan användas med webbplatser, appar och tillägg i Brave och på Google Play. Du kan även ta bort det här kontot. <ph name="LINK_BEGIN"/>Läs mer<ph name="LINK_END"/></translation>
+<translation id="4295979599050707005">Bekräfta genom att logga in på nytt att ditt konto, <ph name="USER_EMAIL"/>, kan användas med webbplatser, appar och tillägg i Crux och på Google Play. Du kan även ta bort det här kontot. <ph name="LINK_BEGIN"/>Läs mer<ph name="LINK_END"/></translation>
 <translation id="4296632172536745000">Ditt ursprungliga lösenord för den här webbplatsen har hittats i ett offentligt dataintrång. Den <ph name="DATE"/> bad du <ph name="BRAND"/> att ändra ditt lösenord automatiskt.</translation>
 <translation id="4297219207642690536">Starta om och återställ</translation>
 <translation id="4297813521149011456">Skärmrotation</translation>
@@ -4434,7 +4434,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="4363262124589131906">Nya filer på Min enhet synkroniseras inte längre med denna Chromebook</translation>
 <translation id="4364129298304269786">Webbplatser kan använda en tjänst för innehållsskydd för att spela upp innehåll som är upphovsrättsskyddat</translation>
 <translation id="4364327530094270451">Melon</translation>
-<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 objekt sparas endast på den här enheten. Om du vill använda det på dina andra enheter sparar du det i Brave-kontot.}other{{ITEM_COUNT} objekt sparas endast på den här enheten. Om du vill använda dem på dina andra enheter sparar du dem i Brave-kontot.}}</translation>
+<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{1 objekt sparas endast på den här enheten. Om du vill använda det på dina andra enheter sparar du det i Crux-kontot.}other{{ITEM_COUNT} objekt sparas endast på den här enheten. Om du vill använda dem på dina andra enheter sparar du dem i Crux-kontot.}}</translation>
 <translation id="4364567974334641491"><ph name="APP_NAME"/> delar ett fönster.</translation>
 <translation id="4364830672918311045">Visa aviseringar</translation>
 <translation id="4367971618859387374">Visningsnamn</translation>
@@ -4454,7 +4454,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="4378363201814870400">Hantera uppgifter för autofyll för snabbare surfning – information som lösenord, betalningsmetoder, adresser och ID-kort</translation>
 <translation id="4378551569595875038">Ansluter ...</translation>
 <translation id="4378589147979399051">Styr muspekaren med det primära tangentbordet</translation>
-<translation id="30088850081141729">Fråga Brave om <ph name="SEARCH_TERMS"/></translation>
+<translation id="30088850081141729">Fråga Crux om <ph name="SEARCH_TERMS"/></translation>
 <translation id="4379097572583973456">En webbplats kan även bädda in innehåll från andra webbplatser, till exempel bilder, annonser och text. Även dessa andra webbplatser kan spara data.</translation>
 <translation id="4379281552162875326">Vill du avinstallera <ph name="APP_NAME"/>?</translation>
 <translation id="4379623957571212011">Välj en bild för att tillämpa temat direkt</translation>
@@ -4514,7 +4514,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="44137799675104237">Lyssna på texten med en naturlig röst</translation>
 <translation id="4414051792721275732">När du gör en rörelse för att klicka minskar mushastigheten så att du får större kontroll. Gör rörelsen igen för att slutföra klicket.</translation>
 <translation id="441418754432585599"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="KEY"/></translation>
-<translation id="5749788945734786627">Hantera Brave-kontot</translation>
+<translation id="5749788945734786627">Hantera Crux-kontot</translation>
 <translation id="4415815425191869676">Låt alltid dessa webbplatser vara aktiva</translation>
 <translation id="4416582610654027550">Ange en giltig webbadress</translation>
 <translation id="4417555042033340400">{NUM_TABS,plural, =1{Pausa den här fliken}other{Pausa de här flikarna}}</translation>
@@ -4664,7 +4664,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="4553526521109675518">Om du vill byta språk på Chromebook måste du starta om enheten. <ph name="BEGIN_LINK_LEARN_MORE"/>Läs mer<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="4553807334824079753">En ny version av appen krävs</translation>
 <translation id="4555769855065597957">Skugga</translation>
-<translation id="4808253054156608144">Logga in och aktivera synkronisering om du vill spara lösenord i Brave-kontot.</translation>
+<translation id="4808253054156608144">Logga in och aktivera synkronisering om du vill spara lösenord i Crux-kontot.</translation>
 <translation id="4556072422434361369"><ph name="SENDER_NAME"/> har delat ett lösenord med dig för <ph name="WEBSITE_NAME"/>. Du kan använda det i inloggningsformuläret.</translation>
 <translation id="4558542033859106586">Öppnar om <ph name="TARGET_APP"/></translation>
 <translation id="4558946868955275132">Endast appar som har stöd för språkval visas här</translation>
@@ -4716,7 +4716,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="4589197033939192905"><ph name="PASSWORD_DOMAIN"/> och <ph name="DOMAIN"/> verkar vara relaterade. Se till att du litar på <ph name="DOMAIN"/> innan du använder lösenordet.</translation>
 <translation id="4589713469967853491">Loggarna har sparats i katalogen Nedladdningar.</translation>
 <translation id="459204634473266369">Inga enheter har sparats i <ph name="PRIMARY_EMAIL"/></translation>
-<translation id="1653778465074725875">Fråga Brave om den här bilden</translation>
+<translation id="1653778465074725875">Fråga Crux om den här bilden</translation>
 <translation id="4592891116925567110">App för att rita med e-penna</translation>
 <translation id="4593021220803146968">&amp;Öppna <ph name="URL"/></translation>
 <translation id="4593962599442730215">Ändra inställningarna</translation>
@@ -4738,7 +4738,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="4608500690299898628">&amp;Sök...</translation>
 <translation id="4609164937357979319">Kontoval</translation>
 <translation id="4610022258080608778">Redigera kortkommando för val</translation>
-<translation id="5734301252738777383">Sök på den här sidan med Brave</translation>
+<translation id="5734301252738777383">Sök på den här sidan med Crux</translation>
 <translation id="4610493438923139095">Inte betrodd</translation>
 <translation id="4610637590575890427">Ville du besöka <ph name="SITE"/>?</translation>
 <translation id="4611619000650855880">När vänster musknapp har valts kan du använda / för att dubbelklicka</translation>
@@ -4753,7 +4753,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="4619910360235236556">&amp;Skriv ut markerad text …</translation>
 <translation id="4620757807254334872">mus</translation>
 <translation id="4620809267248568679">Den här inställningen är låst av ett tillägg.</translation>
-<translation id="6043913159431614914">Du kan söka på den här sidan med Brave för att få mer användbar information</translation>
+<translation id="6043913159431614914">Du kan söka på den här sidan med Crux för att få mer användbar information</translation>
 <translation id="4622051949285931942">Vill du stänga av automatiska uppdateringar?</translation>
 <translation id="4623167406982293031">Verifiera konto</translation>
 <translation id="4623894491222334521">Id-handlingar</translation>
@@ -4824,7 +4824,7 @@ Du kan hantera inställningarna för det här kontot genom att installera Family
 <translation id="4676595058027112862">Phone Hub, Läs mer</translation>
 <translation id="4676616966096505747">Viss data har inte sparats i ditt konto ännu</translation>
 <translation id="4677772697204437347">GPU-minne</translation>
-<translation id="467809019005607715">Brave Presentationer</translation>
+<translation id="467809019005607715">Crux Presentationer</translation>
 <translation id="4678848110205818817">Kredit-/bankkort</translation>
 <translation id="4679018849559620189">Detta ger dig åtkomst till dina sparade nycklar på alla enheter</translation>
 <translation id="467907880657121641">iPhone</translation>
@@ -4939,7 +4939,7 @@ Zooma ut med Ctrl + Alt + Minska ljusstyrkan.</translation>
 <translation id="4762718786438001384">Mycket ont om diskutrymme på enheten</translation>
 <translation id="4762849514113423887">Fel lösenord. Försök igen.</translation>
 <translation id="4763408175235639573">Följande cookies sparades när du visade denna sida</translation>
-<translation id="4765053150631027076">{COUNT,plural, =1{Du har endast sparat {COUNT} lösenord för <ph name="URL"/> på den här enheten. Om du vill använda det på dina andra enheter ska du spara dem i kontot.}other{Du har endast sparat {COUNT} lösenord för <ph name="URL"/> på den här enheten. Om du vill använda dem på dina andra enheter kan du spara dem i Brave-kontot .}}</translation>
+<translation id="4765053150631027076">{COUNT,plural, =1{Du har endast sparat {COUNT} lösenord för <ph name="URL"/> på den här enheten. Om du vill använda det på dina andra enheter ska du spara dem i kontot.}other{Du har endast sparat {COUNT} lösenord för <ph name="URL"/> på den här enheten. Om du vill använda dem på dina andra enheter kan du spara dem i Crux-kontot .}}</translation>
 <translation id="4765524037138975789">{MONTHS,plural, =1{Den här enheten sparas i en månad. Nästa gång kan du ansluta utan kod. Det här ställs in av administratören.}other{Den här enheten sparas i {MONTHS} månader. Nästa gång kan du ansluta utan kod. Det här ställs in av administratören.}}</translation>
 <translation id="476563889641554689">Välj ett område att söka efter med Lens</translation>
 <translation id="4765852155188807219">{COUNT,plural, =0{Öppna alla i ett &amp;isolerat fönster}=1{Öppna i ett &amp;isolerat fönster}other{Öppna alla ({COUNT}) i ett &amp;isolerat fönster}}</translation>
@@ -5005,7 +5005,7 @@ Zooma ut med Ctrl + Alt + Minska ljusstyrkan.</translation>
 <translation id="4814114628197290459">Radera IBAN</translation>
 <translation id="4814378367953456825">Ge fingeravtrycket ett namn</translation>
 <translation id="4816336393325437908">{COUNT,plural, =1{1 bokmärke har raderats}other{{COUNT} bokmärken har raderats}}</translation>
-<translation id="481689174647911539">Den här filen kan innehålla ett virus eller skadlig kod.<ph name="LINE_BREAK"/>Du kan skicka den till Brave Säker webbsökning för att kontrollera om den är säker. Genomsökningen tar vanligtvis några sekunder.</translation>
+<translation id="481689174647911539">Den här filen kan innehålla ett virus eller skadlig kod.<ph name="LINE_BREAK"/>Du kan skicka den till Crux Säker webbsökning för att kontrollera om den är säker. Genomsökningen tar vanligtvis några sekunder.</translation>
 <translation id="4818449958253566215">Lägger till i startmenyn</translation>
 <translation id="481852950686014162">Fortsätt där du slutade i Gemini och AI-läget</translation>
 <translation id="4819323978093861656">{0,plural, =0{Avslutas nu.}=1{Avslutas om 1 sekund}other{Avslutas om # sekunder}}</translation>
@@ -5017,7 +5017,7 @@ Zooma ut med Ctrl + Alt + Minska ljusstyrkan.</translation>
 <translation id="4823484602432206655">Läsa och ändra användarinställningar och enhetsinställningar</translation>
 <translation id="4824037980212326045">Säkerhetskopiering och återställning i Linux</translation>
 <translation id="4824263260587281352">Ändra tangentkombination <ph name="KEY_COMBINATION"/></translation>
-<translation id="8721059978774585764">Brave-konto: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
+<translation id="8721059978774585764">Crux-konto: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
 <translation id="4824958205181053313">Vill du avbryta synkroniseringen?</translation>
 <translation id="5987361654425302510">Läs mer om Crux Root Store på en ny flik.</translation>
 <translation id="4825532258163983651">Det gick inte att radera nyckeln</translation>
@@ -5026,7 +5026,7 @@ Zooma ut med Ctrl + Alt + Minska ljusstyrkan.</translation>
       Cruxs rotprogram och som granskas kontinuerligt.</translation>
 <translation id="4827283332383516812">Radera kort</translation>
 <translation id="4827675678516992122">Det gick inte att ansluta</translation>
-<translation id="4536267179863600153">Utökad stavningskontroll i webbläsaren Brave (texten skickas till Brave för stavningsförslag)</translation>
+<translation id="4536267179863600153">Utökad stavningskontroll i webbläsaren Crux (texten skickas till Crux för stavningsförslag)</translation>
 <translation id="4827904420700932487">Skapa QR-kod för den här bilden</translation>
 <translation id="4827970183019354123">Webbadresskontroll</translation>
 <translation id="4828567746430452681"><ph name="EXTENSION_NAME"/> stöds inte längre</translation>
@@ -5037,7 +5037,7 @@ Zooma ut med Ctrl + Alt + Minska ljusstyrkan.</translation>
 <translation id="4835598628985424375">Snörp munnen genom att trycka ihop läpparna</translation>
 <translation id="4835677468087803981">Dölj pinkod</translation>
 <translation id="4836504898754963407">Hantera fingeravtryck</translation>
-<translation id="7528143959514158804">Vill du byta tillbaka till Brave Sök?</translation>
+<translation id="5874707827918919153">Vill du byta tillbaka till Crux Sök?</translation>
 <translation id="4838170306476614339">Visa bilder, mediefiler och aviseringar från telefonen</translation>
 <translation id="4838327282952368871">Drömsk</translation>
 <translation id="4838836835474292213">Läsbehörighet till Urklipp har tillåtits</translation>
@@ -5073,7 +5073,7 @@ Zooma ut med Ctrl + Alt + Minska ljusstyrkan.</translation>
 <translation id="4854603338816296098">Adressen har tagits bort</translation>
 <translation id="485480310608090163">Fler inställningar och behörigheter</translation>
 <translation id="4857304314344645169">Få en stegvis förklaring av vilket problem som helst</translation>
-<translation id="1913048435257025864">Fråga Brave om föregående sida: <ph name="PAGE_TITLE"/></translation>
+<translation id="1913048435257025864">Fråga Crux om föregående sida: <ph name="PAGE_TITLE"/></translation>
 <translation id="485806788160414322">Spela upp eller pausa media</translation>
 <translation id="4858913220355269194">Fotboll</translation>
 <translation id="4860012864737017059">Fliken Senaste</translation>
@@ -5245,7 +5245,7 @@ Zooma ut med Ctrl + Alt + Minska ljusstyrkan.</translation>
 <translation id="4980805016576257426">Tillägget innehåller skadlig kod.</translation>
 <translation id="1155815349907965796">Ditt lösenord har inte delats. Kontrollera internetanslutningen och se till att du är inloggad i Crux. Försök sedan igen.</translation>
 <translation id="498624032394115435">Alla som har länken kan redigera alla flikar.</translation>
-<translation id="6814280300414171363">Du kan alltid välja vad som ska synkroniseras i inställningarna. Brave kan anpassa Sök och andra tjänster utifrån din historik.</translation>
+<translation id="6814280300414171363">Du kan alltid välja vad som ska synkroniseras i inställningarna. Crux kan anpassa Sök och andra tjänster utifrån din historik.</translation>
 <translation id="4986728572522335985">All data på säkerhetsnyckeln raderas, inklusive pinkoden</translation>
 <translation id="4988526792673242964">Sidor</translation>
 <translation id="4989479404508898003">Du kan söka i webbhistoriken utifrån allmänt sidinnehåll, inte bara sidrubrik och webbadress, och få bättre resultat</translation>
@@ -5264,7 +5264,7 @@ Zooma ut med Ctrl + Alt + Minska ljusstyrkan.</translation>
 <translation id="4997086284911172121">Ingen internetanslutning</translation>
 <translation id="4998430619171209993">På</translation>
 <translation id="4999804342505941663">Aktivera Stör ej</translation>
-<translation id="2033688757301422080">AI-läge i Brave Sök</translation>
+<translation id="2033688757301422080">AI-läge i Crux Sök</translation>
 <translation id="5001526427543320409">Tredjepartscookies</translation>
 <translation id="5003070249435823986">Använd rörelsen för att aktivera scrollningsläget och rör sedan huvudet i den riktning du vill scrolla. Använd rörelsen igen för att avsluta scrollningsläget.</translation>
 <translation id="5003993274120026347">Nästa mening</translation>
@@ -5295,7 +5295,7 @@ Zooma ut med Ctrl + Alt + Minska ljusstyrkan.</translation>
 <translation id="5022206631034207923">Låsskärm, inställningar</translation>
 <translation id="5024511550058813796">Historiken visas på alla synkroniserade enheter, så att du kan fortsätta där du slutade</translation>
 <translation id="5024992827689317672">Data har raderats</translation>
-<translation id="5026492829171796515">Logga in för att lägga till ett Brave-konto</translation>
+<translation id="5026492829171796515">Logga in för att lägga till ett Crux-konto</translation>
 <translation id="5026806129670917316">Aktivera wifi</translation>
 <translation id="5026874946691314267">Visa inte detta igen</translation>
 <translation id="5027550639139316293">E-postcertifikat</translation>
@@ -5303,7 +5303,7 @@ Zooma ut med Ctrl + Alt + Minska ljusstyrkan.</translation>
 <translation id="5031769842769721381">{SELECTED_ITEMS,plural, =0{Adresser}=1{Adresser ({SELECTED_ITEMS})}other{Adresser ({SELECTED_ITEMS})}}</translation>
 <translation id="5032430150487044192">Det gick inte att skapa QR-koden</translation>
 <translation id="5033137252639132982">Får inte använda rörelsesensorer</translation>
-<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> kan använda Brave Lösenordshantering för att logga in åt dig. <ph name="BEGIN_LINK"/>Läs mer om hur <ph name="ACTOR_NAME"/> hanterar din data<ph name="END_LINK"/></translation>
+<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> kan använda Crux Lösenordshantering för att logga in åt dig. <ph name="BEGIN_LINK"/>Läs mer om hur <ph name="ACTOR_NAME"/> hanterar din data<ph name="END_LINK"/></translation>
 <translation id="5035846135112863536">Välj Mer information nedan om du vill ha mer information från <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/>.</translation>
 <translation id="5037676449506322593">Markera alla</translation>
 <translation id="5038621320029329200">Betrodda certifikat</translation>
@@ -5418,7 +5418,7 @@ Zooma ut med Ctrl + Alt + Minska ljusstyrkan.</translation>
 <translation id="5119173345047096771">Mozilla Firefox</translation>
 <translation id="5120886753782992638">Klicka här om du vill besöka <ph name="APPROVED_URL"/></translation>
 <translation id="5121130586824819730">Hårddisken är full. Spara på en annan plats eller gör mer plats på hårddisken.</translation>
-<translation id="2995025030822668865">Brave Sök i sidopanelen</translation>
+<translation id="2995025030822668865">Crux Sök i sidopanelen</translation>
 <translation id="5123433949759960244">Basketboll</translation>
 <translation id="5125714798187802869">Aktivera</translation>
 <translation id="5125751979347152379">Ogiltig webbadress.</translation>
@@ -5433,11 +5433,11 @@ Zooma ut med Ctrl + Alt + Minska ljusstyrkan.</translation>
 <translation id="5130080518784460891">Eten</translation>
 <translation id="5130675701626084557">Det gick inte att ladda ned profilen. Försök igen eller kontakta operatören om du behöver hjälp.</translation>
 <translation id="5131591206283983824">Trycka och dra på styrplattan</translation>
-<translation id="112893101983775894">Ditt Google Drive-innehåll används endast för att tillhandahålla den här filsökningsfunktionen. Det används inte för att förbättra Brave Sök. Brave får inte åtkomst till ditt innehåll på Google Drive om du inte uttryckligen laddar upp en fil.</translation>
+<translation id="112893101983775894">Ditt Google Drive-innehåll används endast för att tillhandahålla den här filsökningsfunktionen. Det används inte för att förbättra Crux Sök. Crux får inte åtkomst till ditt innehåll på Google Drive om du inte uttryckligen laddar upp en fil.</translation>
 <translation id="5133035646508467110">Om du delar enheten med andra kan du använda fingeravtrycket för att verifiera din identitet när du använder ett sparat lösenord</translation>
 <translation id="5135533361271311778">Det gick inte att skapa bokmärkesobjektet.</translation>
 <translation id="513555878193063507">Lägg till ett nytt APN</translation>
-<translation id="3013375958255760305">Sök i den här bilden med Brave</translation>
+<translation id="3013375958255760305">Sök i den här bilden med Crux</translation>
 <translation id="5136343472380336530">Se till att båda enheterna är upplåsta, att de är nära varandra och att Bluetooth är aktiverat. <ph name="LINK_BEGIN"/>Läs mer<ph name="LINK_END"/></translation>
 <translation id="5136529877787728692">F7</translation>
 <translation id="5138227688689900538">Visa färre</translation>
@@ -5652,7 +5652,7 @@ Zooma ut med Ctrl + Alt + Minska ljusstyrkan.</translation>
 <translation id="5298315677001348398">Vill du fortsätta och tillåta att den här mjukvaran gör ändringar på din enhet?</translation>
 <translation id="5299109548848736476">Do Not Track</translation>
 <translation id="5299558715747014286">Visa och hantera dina flikgrupper</translation>
-<translation id="5300667117276823109">Varken dina konversationer med Gemini eller din <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Brave Workspace-data<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> granskas eller används för att förbättra generativa AI-modeller. Gemini är AI och den kan göra misstag.</translation>
+<translation id="5300667117276823109">Varken dina konversationer med Gemini eller din <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Crux Workspace-data<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> granskas eller används för att förbättra generativa AI-modeller. Gemini är AI och den kan göra misstag.</translation>
 <translation id="5301398529256275325">Testa att be om sådant som ”sammanfatta den här sidan” eller ställ en egen fråga.</translation>
 <translation id="5301954838959518834">Ok, jag förstår</translation>
 <translation id="5302032366299160685">Vänta på att filen ska öppnas innan du försöker igen</translation>
@@ -5910,7 +5910,7 @@ Du kan tilldela flera brytare denna åtgärd.</translation>
 <translation id="5501809658163361512">{COUNT,plural, =1{Mottagningen av <ph name="ATTACHMENTS"/> från <ph name="DEVICE_NAME"/> misslyckades}other{Mottagningen av <ph name="ATTACHMENTS"/> från <ph name="DEVICE_NAME"/> misslyckades}}</translation>
 <translation id="5501979953419946416">Skriv något nytt</translation>
 <translation id="5502500733115278303">Importerat från Firefox</translation>
-<translation id="8276179085852351028">Sök i den här bilden med Brave</translation>
+<translation id="8276179085852351028">Sök i den här bilden med Crux</translation>
 <translation id="5503910407200952415">{NUM_PROFILES,plural, =1{&amp;Stäng den här profilen}other{&amp;Stäng den här profilen (# fönster)}}</translation>
 <translation id="5503982651688210506">Tillåt <ph name="HOST"/> att använda och röra din kamera och använda mikrofonen även i fortsättningen</translation>
 <translation id="5505307013568720083">Slut på bläck</translation>
@@ -6084,7 +6084,7 @@ Du kan tilldela flera brytare denna åtgärd.</translation>
 <translation id="5645369002069651355">Verifierar e-postadressen</translation>
 <translation id="5646376287012673985">Plats</translation>
 <translation id="5646558797914161501">Affärsman</translation>
-<translation id="3783963471691739258">Sök på Brave efter <ph name="SEARCH_TERMS"/></translation>
+<translation id="3783963471691739258">Sök på Crux efter <ph name="SEARCH_TERMS"/></translation>
 <translation id="5647989922796038257">Dela även alla ljudutgångar</translation>
 <translation id="5648021990716966815">Mikrofonuttag</translation>
 <translation id="5648166631817621825">Senaste sju dagarna</translation>
@@ -6094,7 +6094,7 @@ Du kan tilldela flera brytare denna åtgärd.</translation>
 <translation id="565461030474814383">Vill du spara i kontot?</translation>
 <translation id="5654751240928365405">Tillägget har inaktiverats eftersom det inte längre stöds</translation>
 <translation id="5655823808357523308">Ändra hur färger visas på skärmen</translation>
-<translation id="4196805003686694274">Skicka feedback till Brave</translation>
+<translation id="4196805003686694274">Skicka feedback till Crux</translation>
 <translation id="5656944594833183876">Få hjälp med dina uppgifter</translation>
 <translation id="5659593005791499971">E-post</translation>
 <translation id="5663459693447872156">Växla automatiskt till halv bredd</translation>
@@ -6163,7 +6163,7 @@ Du kan tilldela flera brytare denna åtgärd.</translation>
 <translation id="5724723163580775373">Stort fokus</translation>
 <translation id="5725112283692663422">Skicka feedback om Skapa tema med AI</translation>
 <translation id="5727728807527375859">Tillägg, program och teman kan skada din dator. Vill du fortsätta?</translation>
-<translation id="5538728979139612034">Flikar delas för mer relevanta svar. Brave använder innehållet och webbadressen på din öppna flik när du startar en ny chatt. Du kan ändra den här inställningen när som helst.</translation>
+<translation id="5538728979139612034">Flikar delas för mer relevanta svar. Crux använder innehållet och webbadressen på din öppna flik när du startar en ny chatt. Du kan ändra den här inställningen när som helst.</translation>
 <translation id="2107224060567800228">Länkade Crux-tjänster</translation>
 <translation id="5729712731028706266">&amp;Visa</translation>
 <translation id="5731247495086897348">Kl&amp;istra in och öppna</translation>
@@ -6199,7 +6199,7 @@ Du kan tilldela flera brytare denna åtgärd.</translation>
 <translation id="5758631781033351321">Du hittar läslistan här</translation>
 <translation id="5759397201362801675">Välj stämning</translation>
 <translation id="5759728514498647443">Dokument som du skickar till utskrift via <ph name="APP_NAME"/> kan läsas av <ph name="APP_NAME"/>.</translation>
-<translation id="479627652412010603">Radera även webbinformation (<ph name="URL"/>), vilket kan innebära att du loggas ut från Brave.com. <ph name="LEARN_MORE"/></translation>
+<translation id="1078284875970359597">Radera även webbinformation (<ph name="URL"/>), vilket kan innebära att du loggas ut från Crux.com. <ph name="LEARN_MORE"/></translation>
 <translation id="576283132499202180">Du kan skydda dig online med dina föräldrars val genom att logga in på din egen profil som <ph name="USER_EMAIL"/></translation>
 <translation id="5763175484528521679">Uppdateringsfel</translation>
 <translation id="5763751966069581670">Inga USB-enheter hittades</translation>
@@ -6219,7 +6219,7 @@ Du kan tilldela flera brytare denna åtgärd.</translation>
 <translation id="5776450228446082914">Webbplatslistan kan öppnas i vilken som helst av webbläsarna.</translation>
 <translation id="5776571780337000608">Du kan öppna och redigera filer som stöds i den här appen via filsökaren eller andra appar. <ph name="BEGIN_LINK"/>Läs mer om hur du ställer in standardappar på enheten<ph name="END_LINK"/> om du vill styra vilka filer som öppnas i den här appen som standard.</translation>
 <translation id="4846204067081059585">Öppna Crux</translation>
-<translation id="5778491106820461378">Du kan hantera inloggade Brave-konton i <ph name="LINK_BEGIN"/>inställningarna<ph name="LINK_END"/>. Behörigheter som du har gett webbplatser och appar kan gälla för alla konton. Om du inte vill ge webbplatser och appar tillgång till information i ditt konto kan du logga in på <ph name="DEVICE_TYPE"/> som gäst.</translation>
+<translation id="5778491106820461378">Du kan hantera inloggade Crux-konton i <ph name="LINK_BEGIN"/>inställningarna<ph name="LINK_END"/>. Behörigheter som du har gett webbplatser och appar kan gälla för alla konton. Om du inte vill ge webbplatser och appar tillgång till information i ditt konto kan du logga in på <ph name="DEVICE_TYPE"/> som gäst.</translation>
 <translation id="5780011244986845107">Mappen som du valde innehåller känsliga filer. Är du säker på att du vill bevilja <ph name="APP_NAME"/> permanent läsåtkomst till mappen?</translation>
 <translation id="5780973441651030252">Prioriteringsprocess</translation>
 <translation id="5781120434102258025">Flytta data från ditt skolkonto till ditt personliga konto</translation>
@@ -6396,7 +6396,7 @@ Du kan tilldela flera brytare denna åtgärd.</translation>
 <translation id="5906974869830879618">Ange en pinkod</translation>
 <translation id="5908474332780919512">Starta appen när du loggar in</translation>
 <translation id="5910363049092958439">S&amp;para bild som...</translation>
-<translation id="2862917592194634846">Brave Översätt</translation>
+<translation id="3401744624913381325">Crux Översätt</translation>
 <translation id="5911497236110691522">Om du vill byta till nästa inmatningsmetod trycker du på <ph name="KEY_CODES"/></translation>
 <translation id="5911545422157959623">Bokmärken är inte tillgängliga i gästläge</translation>
 <translation id="5914016309240354769">Natur</translation>
@@ -6434,7 +6434,7 @@ Du kan tilldela flera brytare denna åtgärd.</translation>
 <translation id="594048410531370124">Tangenten känns inte igen. Tryck på valfri tangent för att <ph name="RESPONSE"/>.</translation>
 <translation id="5940614040566393493">Få råd</translation>
 <translation id="5941711191222866238">Minimera</translation>
-<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 lösenord sparas endast på den här enheten. Om du vill använda det på dina andra enheter sparar du det i Brave-kontot.}other{{PASSWORD_COUNT} lösenord sparas endast på den här enheten. Om du vill använda dem på dina andra enheter sparar du dem i Brave-kontot.}}</translation>
+<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{1 lösenord sparas endast på den här enheten. Om du vill använda det på dina andra enheter sparar du det i Crux-kontot.}other{{PASSWORD_COUNT} lösenord sparas endast på den här enheten. Om du vill använda dem på dina andra enheter sparar du dem i Crux-kontot.}}</translation>
 <translation id="594221546068848596">Sök på sidan med <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
 <translation id="5942779427914696408">Enhetens synlighet</translation>
 <translation id="5943127421590245687">Verifieringen lyckades. Lås upp och återställ lokal data genom att ange ditt gamla lösenord för <ph name="DEVICE_TYPE"/>.</translation>
@@ -6505,7 +6505,7 @@ Du kan tilldela flera brytare denna åtgärd.</translation>
 <translation id="5987624353990540124">{COUNT,plural, =1{Du har ett isolerat fönster öppet. Det öppnas inte på nytt när programmet startas om.}other{Du har {COUNT} isolerade fönster öppna. De öppnas inte på nytt när programmet startas om.}}</translation>
 <translation id="598810097218913399">Ta bort tilldelning</translation>
 <translation id="5988563937187882754">Titta åt höger</translation>
-<translation id="1269111638239876694">När du besöker webbplatser krypteras deras sidinnehåll och sparas på din enhet. Detta kan påverka Braves prestanda</translation>
+<translation id="1269111638239876694">När du besöker webbplatser krypteras deras sidinnehåll och sparas på din enhet. Detta kan påverka Cruxs prestanda</translation>
 <translation id="5990266201903445068">Endast wifi</translation>
 <translation id="5990386583461751448">Översatt</translation>
 <translation id="5991039386730545918">Det valda färgtemat för sidan används bara när hög kontrast är aktiverat i systemet</translation>
@@ -6530,7 +6530,7 @@ Du kan tilldela flera brytare denna åtgärd.</translation>
 <translation id="6007053304250788613">Endast en skärm kan uteslutas i spegelläget</translation>
 <translation id="6007240208646052708">Röstsökning är inte tillgängligt på ditt språk.</translation>
 <translation id="6007858579659393165">Flikar har ett nytt genomskinligt utseende</translation>
-<translation id="2626511583221319874">När detta är aktiverat blir du tillfrågad om du vill översätta webbplatser till språket du föredrar med Brave Översätt. Funktionen kan också översätta webbplatser automatiskt.</translation>
+<translation id="228427071357084599">När detta är aktiverat blir du tillfrågad om du vill översätta webbplatser till språket du föredrar med Crux Översätt. Funktionen kan också översätta webbplatser automatiskt.</translation>
 <translation id="6011193465932186973">Fingeravtryck</translation>
 <translation id="6011308810877101166">Förbättra sökförslag</translation>
 <translation id="6011908034087870826">Länken skickas till <ph name="DEVICE_NAME"/></translation>
@@ -6572,7 +6572,7 @@ Du kan tilldela flera brytare denna åtgärd.</translation>
 <translation id="6052488962264772833">Skriv åtkomstkoden om du vill börja casta</translation>
 <translation id="6052557981901634648">Gör upp en plan</translation>
 <translation id="6052976518993719690">SSL-certifikatauktoritet</translation>
-<translation id="5270972322901415631">Sö&amp;k på den här sidan med Brave …</translation>
+<translation id="5270972322901415631">Sö&amp;k på den här sidan med Crux …</translation>
 <translation id="6054284857788651331">Nyligen stängd flikgrupp</translation>
 <translation id="6054819000749443354">Öppna systeminställningar</translation>
 <translation id="6054961935262556546">Ändra synlighet</translation>
@@ -6650,7 +6650,7 @@ Du kan tilldela flera brytare denna åtgärd.</translation>
 <translation id="6110794992500777605">Mina genvägar och webbplatser</translation>
 <translation id="611080676871930948">Skicka feedback om läsläget</translation>
 <translation id="6111718295497931251">Ta bort åtkomst till Google Drive</translation>
-<translation id="934027498329250030">Fråga Brave om <ph name="SEARCH_TERMS"/></translation>
+<translation id="934027498329250030">Fråga Crux om <ph name="SEARCH_TERMS"/></translation>
 <translation id="6112727384379533756">Lägg till en biljett</translation>
 <translation id="7676995779436500297">Ställ in standardsökmotor för webbläsaren Crux och översikten på <ph name="DEVICE_TYPE"/></translation>
 <translation id="6113832060210023016">Appstartaren + klick</translation>
@@ -6818,7 +6818,7 @@ Du kan tilldela flera brytare denna åtgärd.</translation>
 <translation id="6239558157302047471">Läs in &amp;ram igen</translation>
 <translation id="6240637845286751292">Tillåts. Aktivera <ph name="LINK_BEGIN"/>systemets platsåtkomst<ph name="LINK_END"/>.</translation>
 <translation id="6240821072888636753">Fråga varje gång</translation>
-<translation id="4174528239215311406">Om du vill använda Brave Lösenordshantering med operativsystemet ska du starta om Brave och tillåta åtkomst till datorns lösenordshanterare. Flikarna öppnas igen när du har startat om enheten.</translation>
+<translation id="4174528239215311406">Om du vill använda Crux Lösenordshantering med operativsystemet ska du starta om Crux och tillåta åtkomst till datorns lösenordshanterare. Flikarna öppnas igen när du har startat om enheten.</translation>
 <translation id="6241530762627360640">Få åtkomst till information om Bluetooth-enheter som är kopplade till ditt system och upptäck Bluetooth-enheter i närheten.</translation>
 <translation id="6241844896329831164">Ingen åtkomst krävs</translation>
 <translation id="6242589501614145408">Återställ säkerhetsnyckeln</translation>
@@ -6827,7 +6827,7 @@ Du kan tilldela flera brytare denna åtgärd.</translation>
 <translation id="6243774244933267674">Servern är inte tillgänglig</translation>
 <translation id="6244245036423700521">Importera ONC-fil</translation>
 <translation id="6244558433635108262">{COUNT,plural, =1{Det isolerade fönstret öppnas inte igen.}other{# isolerade fönster öppnas inte igen.}}</translation>
-<translation id="5455369595872837596">Du kan komma åt det i Brave Lösenordshantering.</translation>
+<translation id="5455369595872837596">Du kan komma åt det i Crux Lösenordshantering.</translation>
 <translation id="2608597470221789302">Crux Lösenordshantering</translation>
 <translation id="6247620186971210352">Inga appar hittades</translation>
 <translation id="6247708409970142803"><ph name="PERCENTAGE"/> %</translation>
@@ -6854,7 +6854,7 @@ Du kan tilldela flera brytare denna åtgärd.</translation>
 <translation id="6264485186158353794">Tillbaka till säker webbplats</translation>
 <translation id="6264636978858465832">Lösenordshantering behöver mer åtkomst</translation>
 <translation id="626495329434552273">Får åsidosätta indata från tangentbordet</translation>
-<translation id="4597203564165191879">När du är inloggad kan du använda bokmärken, tillägg och annat som har sparats i ditt Brave-konto på alla dina enheter</translation>
+<translation id="4597203564165191879">När du är inloggad kan du använda bokmärken, tillägg och annat som har sparats i ditt Crux-konto på alla dina enheter</translation>
 <translation id="6265159465845424232">Fråga innan Microsoft-filer kopieras eller flyttas till Microsoft OneDrive</translation>
 <translation id="6265687851677020761">Ta bort port</translation>
 <translation id="6266532094411434237">Ansluter till <ph name="DEVICE"/></translation>
@@ -6987,7 +6987,7 @@ Du kan tilldela flera brytare denna åtgärd.</translation>
 <translation id="6372413553057593904">Inaktiv flik i <ph name="WINDOW_TITLE"/></translation>
 <translation id="6374077068638737855">Iceweasel</translation>
 <translation id="6374469231428023295">Försök igen</translation>
-<translation id="3816315808514424202">Äldre versioner av Brave-appar öppnas inte på Linux-enheter efter december 2022. Kontakta administratören om att uppdatera till en ny version eller ta bort appen.</translation>
+<translation id="3816315808514424202">Äldre versioner av Crux-appar öppnas inte på Linux-enheter efter december 2022. Kontakta administratören om att uppdatera till en ny version eller ta bort appen.</translation>
 <translation id="6377268785556383139">1 resultat för <ph name="SEARCH_TEXT"/></translation>
 <translation id="6378392501584240055">Öppna i wifi-nätverk</translation>
 <translation id="6379228010899751161">Verifiera din identitet så att du alltid kan använda lösenorden i ditt konto, <ph name="ACCOUNT_EMAIL"/></translation>
@@ -7031,7 +7031,7 @@ Du kan tilldela flera brytare denna åtgärd.</translation>
 <translation id="6410257289063177456">Bildfiler</translation>
 <translation id="6410328738210026208">Byt kanal och Powerwash</translation>
 <translation id="6410390304316730527">Säker webbsökning skyddar dig mot angripare som kan försöka lura dig att göra något riskfyllt, till exempel installera skadlig kod eller avslöja personliga uppgifter som lösenord, telefonnummer eller kreditkortsuppgifter. Om du inaktiverar detta bör du vara försiktig när du besöker okända webbplatser.</translation>
-<translation id="6953547846348320454">När du är inloggad kan du använda teman, inställningar med mera som har sparats i ditt Brave-konto på alla dina enheter</translation>
+<translation id="6953547846348320454">När du är inloggad kan du använda teman, inställningar med mera som har sparats i ditt Crux-konto på alla dina enheter</translation>
 <translation id="6411135999030237579">Håll tangenten nedtryckt för att upprepa den automatiskt</translation>
 <translation id="6415757856498750027">Skriv ”w” för att få ”ư”</translation>
 <translation id="6415900369006735853">Anslut till internet via mobilen</translation>
@@ -7151,7 +7151,7 @@ Du kan tilldela flera brytare denna åtgärd.</translation>
 <translation id="6508261954199872201">App: <ph name="APP_NAME"/></translation>
 <translation id="6511827214781912955">Det kan vara bra att radera <ph name="FILENAME"/> så att andra som använder enheten inte kan se lösenorden</translation>
 <translation id="6512759338201777379">Genererad bild <ph name="INDEX"/> på <ph name="SUBJECT"/> med <ph name="MOOD"/>-stämning.</translation>
-<translation id="6513247462497316522">Brave kommer att använda mobila data om du inte är ansluten till ett annat nätverk.</translation>
+<translation id="6513247462497316522">Crux kommer att använda mobila data om du inte är ansluten till ett annat nätverk.</translation>
 <translation id="6514010653036109809">Tillgänglig enhet:</translation>
 <translation id="6516990372629061585">Visa importerade certifikat från Linux</translation>
 <translation id="6517382055541687102">Den valda enheten har ändrats till <ph name="DEVICE_NAME"/></translation>
@@ -7179,7 +7179,7 @@ Du kan tilldela flera brytare denna åtgärd.</translation>
 <translation id="6532101170117367231">Spara på Google Drive</translation>
 <translation id="6532106788206463496">Spara ändringarna</translation>
 <translation id="6532663472409656417">Med företagsregistrering</translation>
-<translation id="2326703104633309781">Använda Brave Översätt</translation>
+<translation id="8098455589568010142">Använda Crux Översätt</translation>
 <translation id="65334502113648172">Tryck på piltangenterna för att förminska eller förstora visningsområdet. Du kan flytta runt visningsområdet genom att trycka på Skift och + och sedan använda piltangenterna.</translation>
 <translation id="6534018044332449019">Det finns inga installerade appar.</translation>
 <translation id="6535331821390304775">Tillåt alltid att <ph name="ORIGIN"/> öppnar den här typen av länkar i den kopplade appen</translation>
@@ -7198,7 +7198,7 @@ Du kan tilldela flera brytare denna åtgärd.</translation>
 <translation id="6547354035488017500">Frigör åtminstone 512 MB utrymme för att enheten ska fortsätta att svara. Frigör utrymme genom att radera filer från lagringsutrymmet på enheten.</translation>
 <translation id="6548240707386871455">Kortkommando för förbättrad autofyll</translation>
 <translation id="654871471440386944">Vill du aktivera textmarkörläge?</translation>
-<translation id="2892841437207418944">Öppna sidopanelen i Brave Sök</translation>
+<translation id="2892841437207418944">Öppna sidopanelen i Crux Sök</translation>
 <translation id="6549038875972762904">Gör om konfigurationen</translation>
 <translation id="6550675742724504774">Alternativ</translation>
 <translation id="6550790536557204077"><ph name="BEGIN_LINK"/>Profilen hanteras<ph name="END_LINK"/> av <ph name="MANAGER"/></translation>
@@ -7296,7 +7296,7 @@ Det finns # utsatta lösenord till. Du rekommenderas av Crux Lösenordshantering
 <translation id="6613267708691765962">Söker efter skadlig kod …</translation>
 <translation id="6614219106064338118">Starta chatt</translation>
 <translation id="6615455863669487791">Visa mig</translation>
-<translation id="5146630705831894319">Gör Brave Översätt tillgängligt för webbplatser och PDF-filer på andra språk</translation>
+<translation id="3900309297645615926">Gör Crux Översätt tillgängligt för webbplatser och PDF-filer på andra språk</translation>
 <translation id="6618013221808317456">Tillåt inte att webbplatser använder JavaScript-optimering</translation>
 <translation id="6618154741503063152">Det gick inte att ladda upp. Bilagor är inte tillåtna.</translation>
 <translation id="6619058681307408113">Line Printer Daemon (LPD)</translation>
@@ -7390,7 +7390,7 @@ Det finns # utsatta lösenord till. Du rekommenderas av Crux Lösenordshantering
 <translation id="6686665106869989887">Fliken flyttades åt höger</translation>
 <translation id="6686676261102452995">Du öppnade filen i dag</translation>
 <translation id="6686817083349815241">Spara lösenordet</translation>
-<translation id="8244419959467378067">Ändra pinkod för Brave Lösenordshantering</translation>
+<translation id="8244419959467378067">Ändra pinkod för Crux Lösenordshantering</translation>
 <translation id="6687079240787935001">Dölj <ph name="MODULE_TITLE"/></translation>
 <translation id="6689092196793298127">Organisatör</translation>
 <translation id="6689948774466767379">Mustangenter</translation>
@@ -7416,7 +7416,7 @@ Det finns # utsatta lösenord till. Du rekommenderas av Crux Lösenordshantering
 <translation id="6707389671160270963">SSL-klientcertifikat</translation>
 <translation id="6707671917294473995">Webbplatser får inte använda kameran</translation>
 <translation id="6709002550153567782">{NUM_PAGES,plural, =0{<ph name="PAGE_TITLE"/>}=1{<ph name="PAGE_TITLE"/> och 1 flik till}other{<ph name="PAGE_TITLE"/> och # flikar till}}</translation>
-<translation id="8994139474789535427">Inställningar för Braves tjänster</translation>
+<translation id="8994139474789535427">Inställningar för Cruxs tjänster</translation>
 <translation id="6710213216561001401">Föregående</translation>
 <translation id="6710394144992407503">Kontrollera stavfel när du skriver in text på webbsidor</translation>
 <translation id="6711236403841768371">Före <ph name="END_DATE"/></translation>
@@ -7503,7 +7503,7 @@ Det finns # utsatta lösenord till. Du rekommenderas av Crux Lösenordshantering
 <translation id="6777817260680419853">Omdirigeringen blockerades</translation>
 <translation id="6777845730143344223">Läs mer om Passpoint-prenumerationer</translation>
 <translation id="6779092717724412415">Om du vill lyfta fram text på det här sättet markerar du texten och högerklickar.</translation>
-<translation id="4302311572898487420">Brave Lösenordshantering behöver åtkomst till MacOS-nyckelringen</translation>
+<translation id="4302311572898487420">Crux Lösenordshantering behöver åtkomst till MacOS-nyckelringen</translation>
 <translation id="677965093459947883">Mycket liten</translation>
 <translation id="6781005693196527806">&amp;Hantera sökmotorer …</translation>
 <translation id="6781284683813954823">Länk till doodlen</translation>
@@ -7580,7 +7580,7 @@ Det finns # utsatta lösenord till. Du rekommenderas av Crux Lösenordshantering
 <translation id="6825184156888454064">Sortera efter namn</translation>
 <translation id="6827121912381363404">Ge alla tillägg behörighet att läsa och ändra <ph name="PERMITTED_SITE"/></translation>
 <translation id="1553548525520681305">Appar och inställningar synkroniseras på alla ChromeOS-enheter där du är inloggad på ditt Crux-konto. Alternativ för synkronisering av webbläsaren finns i <ph name="LINK_BEGIN"/>Crux-inställningarna<ph name="LINK_END"/>.</translation>
-<translation id="8295391943105726234">Äldre versioner av Brave-appar öppnas inte på Windows-enheter efter december 2022. Kontakta administratören om att uppdatera till en ny version eller ta bort appen.</translation>
+<translation id="8295391943105726234">Äldre versioner av Crux-appar öppnas inte på Windows-enheter efter december 2022. Kontakta administratören om att uppdatera till en ny version eller ta bort appen.</translation>
 <translation id="6828182567531805778">Ange lösenfrasen för att synkronisera data</translation>
 <translation id="6828860976882136098">Det gick inte att konfigurera automatiska uppdateringar för alla användare (preliminärt körningsfel: <ph name="ERROR_NUMBER"/>)</translation>
 <translation id="3612701497488177767">Din kalender visas så att du enkelt kan navigera till din nästa händelse i Crux Kalender.
@@ -7652,7 +7652,7 @@ Det finns # utsatta lösenord till. Du rekommenderas av Crux Lösenordshantering
 <translation id="6871644448911473373">OCSP-svarare: <ph name="LOCATION"/></translation>
 <translation id="6871860225073478239">Språk …</translation>
 <translation id="6873156759937047811">Pinkod:</translation>
-<translation id="5189979109199910058">När detta är aktiverat blir du tillfrågad om du vill översätta webbplatser och PDF-filer till språket du föredrar med Brave Översätt. Funktionen kan också översätta webbplatser automatiskt.</translation>
+<translation id="1461267037776518038">När detta är aktiverat blir du tillfrågad om du vill översätta webbplatser och PDF-filer till språket du föredrar med Crux Översätt. Funktionen kan också översätta webbplatser automatiskt.</translation>
 <translation id="6873571253135628430">Ändra behörigheter för webbplatser</translation>
 <translation id="6874986444867497677">Det gick inte att slutföra installationen. Försök igen eller stäng det här fönstret</translation>
 <translation id="6876155724392614295">Cykel</translation>
@@ -7685,7 +7685,7 @@ Det finns # utsatta lösenord till. Du rekommenderas av Crux Lösenordshantering
 <translation id="6900654715912436255">Vill du radera den här sökmotorn?</translation>
 <translation id="6900883974539674431">Skapa flikgrupper som automatiskt sparas och uppdateras på alla dina enheter</translation>
 <translation id="6901024547292737736"><ph name="ACTUAL_CHAR_COUNT"/>/<ph name="MAX_CHAR_COUNT"/></translation>
-<translation id="726370530125960771">När du söker i webbhistoriken skickas dina historiska sökningar, sidinnehåll med de bästa matchningarna och genererad modellutdata till Brave</translation>
+<translation id="726370530125960771">När du söker i webbhistoriken skickas dina historiska sökningar, sidinnehåll med de bästa matchningarna och genererad modellutdata till Crux</translation>
 <translation id="6902066522699286937">Röst att förhandsgranska</translation>
 <translation id="6902336033320348843">Avsnittet stöds inte: <ph name="ERROR_LINE"/></translation>
 <translation id="7118551257572502094">Din data synkroniseras i alla Crux-webbläsare där du har aktiverat synkronisering för det här kontot. Synkroniseringsalternativen i ChromeOS hittar du i <ph name="LINK_BEGIN"/>inställningarna för ChromeOS<ph name="LINK_END"/>.</translation>
@@ -7754,7 +7754,7 @@ Det finns # utsatta lösenord till. Du rekommenderas av Crux Lösenordshantering
 <translation id="695817292005698051">Gräns för rörelsedetektering</translation>
 <translation id="6959882218873172284">POST-begäran</translation>
 <translation id="6960133692707095572">Besök utan biljett</translation>
-<translation id="8979541182892637256">Det gick inte att ladda ned filer för taligenkänning på <ph name="LANGUAGE"/>. Ett nytt nedladdningsförsök görs senare. Tal skickas till Brave för bearbetning tills nedladdningen har slutförts.</translation>
+<translation id="8979541182892637256">Det gick inte att ladda ned filer för taligenkänning på <ph name="LANGUAGE"/>. Ett nytt nedladdningsförsök görs senare. Tal skickas till Crux för bearbetning tills nedladdningen har slutförts.</translation>
 <translation id="6961327401577924850">Webbplatser söker vanligtvis efter Bluetooth-enheter för funktioner som att konfigurera eller synkronisera en beacon-sändare med låg energiförbrukning, ett aktivitetsarmband eller en smart glödlampa</translation>
 <translation id="6963772203726867701">Upptäcktes inte</translation>
 <translation id="6963872466817251924">Framhäv textmarkören</translation>
@@ -7858,7 +7858,7 @@ Det finns # utsatta lösenord till. Du rekommenderas av Crux Lösenordshantering
 <translation id="7030304022046916278">Webbadresser skickas till Säker webbsökning för kontroll</translation>
 <translation id="7030695672997239647">Högerklicka på en flik och välj Lägg till fliken i gruppen, och välj sedan Ny grupp</translation>
 <translation id="7031608529463141342"><ph name="WINDOW_TITLE"/> – Serieporten är ansluten</translation>
-<translation id="7014059615108255384">Brave-konto: <ph name="USER_EMAIL"/></translation>
+<translation id="7014059615108255384">Crux-konto: <ph name="USER_EMAIL"/></translation>
 <translation id="7033616203784997570">Ange högst 62 tecken</translation>
 <translation id="7033731598469029604">Automatisk webbsökning</translation>
 <translation id="70356134210715500">Skaffa dina nycklar</translation>
@@ -7868,7 +7868,7 @@ Det finns # utsatta lösenord till. Du rekommenderas av Crux Lösenordshantering
 <translation id="7037509989619051237">Text för förhandsgranskning</translation>
 <translation id="7037633074390821254">DNS- eller CIDR-begränsning</translation>
 <translation id="7038632520572155338">Brytarstyrning</translation>
-<translation id="7038710352229712897">Lägg till ett Brave-konto för <ph name="USER_NAME"/></translation>
+<translation id="7038710352229712897">Lägg till ett Crux-konto för <ph name="USER_NAME"/></translation>
 <translation id="7039326228527141150">Komma åt USB-enheter från <ph name="VENDOR_NAME"/></translation>
 <translation id="7039697949826432881">Uppladdningen misslyckades. Filen överskrider den maximala storleken på <ph name="MAX_FILE_SIZE"/> MB.</translation>
 <translation id="7039912931802252762">Microsofts Logga in med smartkort</translation>
@@ -7922,7 +7922,7 @@ Det finns # utsatta lösenord till. Du rekommenderas av Crux Lösenordshantering
 <translation id="5104901478213157523">Fråga Crux om den här sidan: <ph name="PAGE_TITLE"/></translation>
 <translation id="708550780726587276">(inte konfigurerad)</translation>
 <translation id="7086377898680121060">öka ljusstyrkan</translation>
-<translation id="7086672505018440886">Ta med loggfiler från Brave i arkivet.</translation>
+<translation id="7086672505018440886">Ta med loggfiler från Crux i arkivet.</translation>
 <translation id="7088434364990739311">Det gick inte att starta uppdateringskontrollen (felkod <ph name="ERROR"/>).</translation>
 <translation id="7088960765736518739">Brytarstyrning</translation>
 <translation id="7089253021944603172">Fliken är aktiv igen</translation>
@@ -8323,7 +8323,7 @@ Det finns # utsatta lösenord till. Du rekommenderas av Crux Lösenordshantering
 <translation id="7395774987022469191">Hela skärmen</translation>
 <translation id="7396017167185131589">Delade mappar visas här</translation>
 <translation id="7396845648024431313"><ph name="APP_NAME"/> startas när systemet startas och fortsätter att köras i bakgrunden även när du har stängt alla andra fönster i <ph name="PRODUCT_NAME"/>.</translation>
-<translation id="7398815534290329738">Chattar granskas och används för att förbättra Brave AI. Gemini är AI och den kan göra misstag. Visst innehåll kanske inte är lämpligt för alla. Du kan <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>hantera din aktivitet<ph name="END_LINK_MANAGE_ACTIVITY"/>, inklusive information om din plats. <ph name="BEGIN_LINK_LEARN_MORE"/>Läs mer om dina val<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="7398815534290329738">Chattar granskas och används för att förbättra Crux AI. Gemini är AI och den kan göra misstag. Visst innehåll kanske inte är lämpligt för alla. Du kan <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>hantera din aktivitet<ph name="END_LINK_MANAGE_ACTIVITY"/>, inklusive information om din plats. <ph name="BEGIN_LINK_LEARN_MORE"/>Läs mer om dina val<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="7399045143794278225">Anpassa synkronisering</translation>
 <translation id="7399616692258236448">Platsbegäranden blockeras automatiskt på alla webbplatser utom sådana du tillåter</translation>
 <translation id="7399802613464275309">Säkerhetskontroll</translation>
@@ -8393,12 +8393,12 @@ Det finns # utsatta lösenord till. Du rekommenderas av Crux Lösenordshantering
 <translation id="7434969625063495310">Det gick inte att lägga till utskriftsservern. Kontrollera serverns konfiguration och försök igen.</translation>
 <translation id="7435500219604275502">Tillämpa uppdatering</translation>
 <translation id="7439519621174723623">Lägg till ett enhetsnamn om du vill fortsätta</translation>
-<translation id="7404610376221341525">Brave Sök</translation>
+<translation id="2774602160722289395">Crux Sök</translation>
 <translation id="7441736921018636843"><ph name="BEGIN_LINK"/>Återställ synkroniseringen<ph name="END_LINK"/> så att lösenfrasen för synkronisering tas bort om du vill ändra den här inställningen</translation>
 <translation id="7441830548568730290">Andra användare</translation>
 <translation id="744341768939279100">Skapa en ny profil</translation>
 <translation id="744366959743242014">Läser in data. Detta kan ta några sekunder.</translation>
-<translation id="6470635120107893736">Få tillgång till dina lösenord när du är inloggad på Brave-kontot</translation>
+<translation id="6470635120107893736">Få tillgång till dina lösenord när du är inloggad på Crux-kontot</translation>
 <translation id="7444176988908839653">{COUNT,plural, =0{Cookies blockeras igen i dag}=1{Cookies blockeras igen i morgon}other{# dagar tills cookies blockeras igen}}</translation>
 <translation id="7448430327655618736">Installera appar automatiskt</translation>
 <translation id="7448664748118305024">Radera data som webbplatser har sparat på enheten när du stänger alla fönster</translation>
@@ -8427,7 +8427,7 @@ Det finns # utsatta lösenord till. Du rekommenderas av Crux Lösenordshantering
 <translation id="746861123368584540">Tillägget har lästs in</translation>
 <translation id="7470131554696493512">Blockera Thunderbolt- eller USB4-tillbehör från att komma åt och dela minne (RAM)</translation>
 <translation id="7470274830728993952">Gå med i flikgruppen</translation>
-<translation id="5797841584420241181">Det här kontot är inte kopplat till Crux, så funktioner som Brave Sync är inte tillgängliga</translation>
+<translation id="5797841584420241181">Det här kontot är inte kopplat till Crux, så funktioner som Crux Sync är inte tillgängliga</translation>
 <translation id="7470424110735398630">Får se urklippet</translation>
 <translation id="747114903913869239">Fel: det går inte att avkoda tillägget</translation>
 <translation id="7471520329163184433">Långsammare</translation>
@@ -8545,7 +8545,7 @@ Det finns # utsatta lösenord till. Du rekommenderas av Crux Lösenordshantering
 <translation id="7563576896417108627">Anpassa och kontrollera <ph name="APP_NAME"/>. Det finns en uppdatering.</translation>
 <translation id="756445078718366910">Öppna webbläsarfönster</translation>
 <translation id="7564847347806291057">Avsluta process</translation>
-<translation id="756503097602602175">Du kan hantera inloggade Brave-konton i <ph name="LINK_BEGIN"/>inställningarna<ph name="LINK_END"/>. Behörigheter som du har gett webbplatser och appar kan gälla för alla konton. Om du inte vill ge webbplatser och appar åtkomst till information i ditt konto kan du logga in på <ph name="DEVICE_TYPE"/> som gäst eller surfa i ett <ph name="LINK_2_BEGIN"/>inkognitofönster<ph name="LINK_2_END"/>.</translation>
+<translation id="756503097602602175">Du kan hantera inloggade Crux-konton i <ph name="LINK_BEGIN"/>inställningarna<ph name="LINK_END"/>. Behörigheter som du har gett webbplatser och appar kan gälla för alla konton. Om du inte vill ge webbplatser och appar åtkomst till information i ditt konto kan du logga in på <ph name="DEVICE_TYPE"/> som gäst eller surfa i ett <ph name="LINK_2_BEGIN"/>inkognitofönster<ph name="LINK_2_END"/>.</translation>
 <translation id="7566723889363720618">F12</translation>
 <translation id="7566969018588966785">Skapa tangentkombination</translation>
 <translation id="7567100268516475532">Flytta fliken till delad vy</translation>
@@ -8602,7 +8602,7 @@ Det finns # utsatta lösenord till. Du rekommenderas av Crux Lösenordshantering
 <translation id="7612497353238585898">Aktiv webbplats</translation>
 <translation id="7612655942094160088">Aktivera anslutna mobilfunktioner.</translation>
 <translation id="7612989789287281429">Du loggas in …</translation>
-<translation id="4524799076012309153">Installera tillägget Brave Sök för Microsoft Edge</translation>
+<translation id="3918784458766456893">Installera tillägget Crux Sök för Microsoft Edge</translation>
 <translation id="7615365294369022248">Ett fel uppstod när kontot skulle läggas till</translation>
 <translation id="7616964248951412133">Webbplatser använder den här funktionen för att registrera och använda indata från musen, till exempel för spel eller fjärrskrivbordsappar</translation>
 <translation id="7617263010641145920">Aktivera Play Butik</translation>
@@ -8787,7 +8787,7 @@ Detta kan omfatta information om installerad mjukvara, filer, webbläsaren, enhe
 Tryck på en brytare eller tangent som redan tilldelats en åtgärd om du vill ta bort tilldelningen.</translation>
 <translation id="7745554356330788383">Läs in sidan igen så att de uppdaterade inställningarna för <ph name="EXTENSION_NAME"/> tillämpas på webbplatsen</translation>
 <translation id="7745677556280361868">Vill du ta bort det här nätverket på sidan för Passpoint-prenumerationer?</translation>
-<translation id="240347841419137708">För att driva funktioner som bedrägeridetektering kan Brave använda AI-modeller som körs direkt på enheten. När detta är inaktiverat kanske dessa funktioner inte fungerar. <ph name="BEGIN_LINK"/>Läs mer om AI på enheten<ph name="END_LINK"/></translation>
+<translation id="240347841419137708">För att driva funktioner som bedrägeridetektering kan Crux använda AI-modeller som körs direkt på enheten. När detta är inaktiverat kanske dessa funktioner inte fungerar. <ph name="BEGIN_LINK"/>Läs mer om AI på enheten<ph name="END_LINK"/></translation>
 <translation id="7750228210027921155">Bild-i-bild</translation>
 <translation id="7751260505918304024">Visa alla</translation>
 <translation id="7752832973194460442">Information om Android-appar</translation>
@@ -8835,7 +8835,7 @@ Tryck på en brytare eller tangent som redan tilldelats en åtgärd om du vill t
 <translation id="7777624210360383048">Genväg <ph name="SHORTCUT"/> för <ph name="EXTENSION_NAME"/></translation>
 <translation id="777852709704682967">&amp;Öppna bokmärkeshanteraren</translation>
 <translation id="7779840061887151693">skärm</translation>
-<translation id="7780716468751073938">Varken dina konversationer med Gemini eller din <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Brave Workspace-data<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> granskas eller används för att förbättra generativa AI-modeller. Gemini är AI och den kan göra misstag. Visst innehåll kanske inte är lämpligt för alla.</translation>
+<translation id="7780716468751073938">Varken dina konversationer med Gemini eller din <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>Crux Workspace-data<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> granskas eller används för att förbättra generativa AI-modeller. Gemini är AI och den kan göra misstag. Visst innehåll kanske inte är lämpligt för alla.</translation>
 <translation id="7780992949171378848">Skicka en begäran om att välja bort användning av din data till webbplatser</translation>
 <translation id="7133029962458727180">Inga fler förslag från Crux</translation>
 <translation id="7782717250816686129">Spara beständig data på inloggningsskärmen och injicera användaruppgifterna i sessionen.</translation>
@@ -9326,7 +9326,7 @@ Spara nyckelfilen på ett säkert ställe. Den behövs om du ska skapa nya versi
 <translation id="814870937590541483">Fler åtgärder för Google Drive-filer</translation>
 <translation id="8148760431881541277">Begränsa inloggning</translation>
 <translation id="8149596686567059924">Det gick inte att packa upp uppdateringspaketet.</translation>
-<translation id="932155016683443951">Om du vill använda sparade lösenord på telefonen laddar du ned Brave för iOS och loggar in på ditt Brave-konto.</translation>
+<translation id="932155016683443951">Om du vill använda sparade lösenord på telefonen laddar du ned Crux för iOS och loggar in på ditt Crux-konto.</translation>
 <translation id="8150396590017071059">Ändra pinkod för Lösenordshantering</translation>
 <translation id="8151057139207656239">Kopierade versionsinformation</translation>
 <translation id="815114315010033526">Använd en QR-kod i stället</translation>
@@ -9383,7 +9383,7 @@ Spara nyckelfilen på ett säkert ställe. Den behövs om du ska skapa nya versi
 <translation id="8199300056570174101">Nätverkstjänst och enhetsegenskaper</translation>
 <translation id="8200772114523450471">Återuppta</translation>
 <translation id="8202827109322349110">Öppna i grundläggande redigeringsläge</translation>
-<translation id="912225951896594871">Brave Sök-panelen</translation>
+<translation id="912225951896594871">Crux Sök-panelen</translation>
 <translation id="8203152941016626022">Enhetsnamn för Närdelning</translation>
 <translation id="8203732864715032075">Skicka aviseringar till dig och komma ihåg den här datorn som standard för Messages. <ph name="LINK_BEGIN"/>Läs mer<ph name="LINK_END"/></translation>
 <translation id="8203795194971602413">Högerklicka</translation>
@@ -9619,7 +9619,7 @@ Spara nyckelfilen på ett säkert ställe. Den behövs om du ska skapa nya versi
 <translation id="8376451933628734023">Om webbappen försöker lura dig att den är en annan app ska du avinstallera den.</translation>
 <translation id="8376532149031784008">Läser in <ph name="DOMAIN"/> igen …</translation>
 <translation id="8376610503048439696">Tillägg som har installerats av administratören kan fortfarande läsa och ändra den här webbplatsen</translation>
-<translation id="2790916299775928255">Sidopanel med Brave Sök</translation>
+<translation id="2790916299775928255">Sidopanel med Crux Sök</translation>
 <translation id="837790003026572432">Den här enheten har inte stöd för att casta ljud från en flik</translation>
 <translation id="8378714024927312812">Hanteras av organisationen</translation>
 <translation id="8379988659465232385">Namn måste anges</translation>
@@ -9658,7 +9658,7 @@ Spara nyckelfilen på ett säkert ställe. Den behövs om du ska skapa nya versi
 <translation id="8410133743809404768">Du kan söka i adressfältet med @historik och på sidan Historik</translation>
 <translation id="8411043186249152291">helskärm</translation>
 <translation id="8412136526970428322">Behörighet till <ph name="PERMISSION"/> och <ph name="COUNT"/> till har tillåtits</translation>
-<translation id="4079543638040839237"><ph name="BEGIN_LINK1"/>Braves villkor<ph name="END_LINK1"/> och <ph name="BEGIN_LINK2"/>integritetsmeddelandet för Gemini-apparna<ph name="END_LINK2"/> gäller.</translation>
+<translation id="4079543638040839237"><ph name="BEGIN_LINK1"/>Cruxs villkor<ph name="END_LINK1"/> och <ph name="BEGIN_LINK2"/>integritetsmeddelandet för Gemini-apparna<ph name="END_LINK2"/> gäller.</translation>
 <translation id="3557744942374560988">Skyddar mot skadliga webbplatser, nedladdningar och tillägg. När du besöker en webbplats skickas en obfuskerad del av webbadressen till Crux via en integritetsserver som döljer din IP-adress. Om en webbplats gör något misstänkt skickas också fullständiga webbadresser och delar av sidinnehållet.</translation>
 <translation id="8414396119627470038">Logga in på <ph name="SITE_ETLD_PLUS_ONE"/> med <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/></translation>
 <translation id="8415120635186642416">Gör research om vad som helst</translation>
@@ -9861,7 +9861,7 @@ Spara nyckelfilen på ett säkert ställe. Den behövs om du ska skapa nya versi
 <translation id="8571213806525832805">Senaste fyra veckorna</translation>
 <translation id="8571323456914890254">Öppna i delad vy</translation>
 <translation id="8571687764447439720">Lägg till Kerberos-biljett</translation>
-<translation id="8572052284359771939">Webbadresser som du besöker och ett litet urval av sidans innehåll, nedladdningar, tilläggsaktivitet och systeminformation skickas till Brave Säker webbsökning, som kontrollerar om webbadresserna är skadliga.</translation>
+<translation id="8572052284359771939">Webbadresser som du besöker och ett litet urval av sidans innehåll, nedladdningar, tilläggsaktivitet och systeminformation skickas till Crux Säker webbsökning, som kontrollerar om webbadresserna är skadliga.</translation>
 <translation id="8573111744706778015">Skriv ”uo7” för att få ”ươ”</translation>
 <translation id="8574990355410201600">Tillåt alltid ljud på <ph name="HOST"/></translation>
 <translation id="8575286410928791436">Håll nere <ph name="KEY_EQUIVALENT"/> för att avsluta</translation>
@@ -9916,7 +9916,7 @@ Spara nyckelfilen på ett säkert ställe. Den behövs om du ska skapa nya versi
 <translation id="8619803522055190423">Skugga</translation>
 <translation id="8620206585293032550">Inaktiva flikars utseende</translation>
 <translation id="8621979332865976405">Dela hela skärmen</translation>
-<translation id="6089523089512126744">AI-läget i Brave Sök och anslutna appar</translation>
+<translation id="6565234141488818996">AI-läget i Crux Sök och anslutna appar</translation>
 <translation id="8624944202475729958"><ph name="PROFILE_NAME"/>: <ph name="ERROR_DESCRIPTION"/></translation>
 <translation id="8625124982056504555">Läsa serienummer för ChromeOS-enheter och komponenter</translation>
 <translation id="862542460444371744">&amp;Tillägg</translation>
@@ -9931,7 +9931,7 @@ Spara nyckelfilen på ett säkert ställe. Den behövs om du ska skapa nya versi
 <translation id="8631032106121706562">Blomster</translation>
 <translation id="8632104508818855045">Du har tidigare valt att inte ge något tillägg behörighet på <ph name="ORIGIN"/></translation>
 <translation id="8633025649649592204">Senaste aktiviteterna</translation>
-<translation id="423702950449472136">Äldre versioner av Brave-appar öppnas inte på Linux-enheter efter december 2022. Du kan kolla om det finns en ny version tillgänglig.</translation>
+<translation id="423702950449472136">Äldre versioner av Crux-appar öppnas inte på Linux-enheter efter december 2022. Du kan kolla om det finns en ny version tillgänglig.</translation>
 <translation id="8634348081024879304">Du kommer inte längre att kunna använda det virtuella kortet med Google Pay. <ph name="BEGIN_LINK"/>Läs mer om virtuella kort<ph name="END_LINK"/></translation>
 <translation id="8634703204743010992">Virtuellt tangentbord för ChromeOS</translation>
 <translation id="8635399646025169806">Vill du behålla flikgruppen?</translation>
@@ -9946,7 +9946,7 @@ Spara nyckelfilen på ett säkert ställe. Den behövs om du ska skapa nya versi
 <translation id="8642577642520207435">Kamerabehörighet för <ph name="APP_NAME"/></translation>
 <translation id="8642900771896232685">2 sekunder</translation>
 <translation id="8642947597466641025">Förstora texten</translation>
-<translation id="6529597483902964581"><ph name="FILE_NAME"/> kan vara farlig. Vill du skicka den till Avancerat skydd från Brave för skanning?</translation>
+<translation id="6529597483902964581"><ph name="FILE_NAME"/> kan vara farlig. Vill du skicka den till Avancerat skydd från Crux för skanning?</translation>
 <translation id="864423554496711319">Enheter som har sparats i kontot</translation>
 <translation id="8644655801811752511">Det går inte att återställa den här säkerhetsnyckeln. Testa att återställa nyckeln direkt när du sätter i den.</translation>
 <translation id="8645354835496065562">Fortsätt att tillåta sensoråtkomst</translation>
@@ -9977,7 +9977,7 @@ Spara nyckelfilen på ett säkert ställe. Den behövs om du ska skapa nya versi
 <translation id="8662671328352114214">Anslut till <ph name="TYPE"/>-nätverket</translation>
 <translation id="8662795692588422978">Personer</translation>
 <translation id="8662911384982557515">Ändra startsida till: <ph name="HOME_PAGE"/></translation>
-<translation id="8662978096466608964">Bakgrundsbilden kan inte anges i Brave.</translation>
+<translation id="8662978096466608964">Bakgrundsbilden kan inte anges i Crux.</translation>
 <translation id="8663099077749055505">Blockera alltid flera automatiska nedladdningar på <ph name="HOST"/></translation>
 <translation id="8664389313780386848">Visa &amp;sidkälla</translation>
 <translation id="8665110742939124773">Du har angett fel åtkomstkod. Försök igen.</translation>
@@ -10005,7 +10005,7 @@ Spara nyckelfilen på ett säkert ställe. Den behövs om du ska skapa nya versi
 <translation id="8678538439778360739">Data krypterades med din lösenfras för synkronisering den <ph name="TIME"/>. Betalningsmetoder och adresser från Google Pay omfattas inte.</translation>
 <translation id="8678933587484842200">Hur vill du att det här programmet ska startas?</translation>
 <translation id="8679054765393461130">Om listan för nätverksval renderas utlöses wifi-sökning ofta. Detta kan påverka wifi-nätverkets prestanda.</translation>
-<translation id="4251909665067750757">Logga in om du vill få tillgång till samma bokmärken, historik, lösenord och andra inställningar på alla dina enheter. Dessutom blir du automatiskt inloggad på Braves tjänster.</translation>
+<translation id="4251909665067750757">Logga in om du vill få tillgång till samma bokmärken, historik, lösenord och andra inställningar på alla dina enheter. Dessutom blir du automatiskt inloggad på Cruxs tjänster.</translation>
 <translation id="8681886425883659911">Annonser blockeras på webbplatser som är kända för att visa påträngande eller vilseledande annonser</translation>
 <translation id="8682730193597992579"><ph name="PRINTER_NAME"/> är ansluten och klar</translation>
 <translation id="8683720831806477407">Omfattning för uppdateringsprogrammet</translation>
@@ -10268,7 +10268,7 @@ Detta kan omfatta information om installerad mjukvara, filer, webbläsaren, enhe
 <translation id="8877448029301136595">[överordnad katalog]</translation>
 <translation id="8879284080359814990">&amp;Visa som flik</translation>
 <translation id="8879921471468674457">Kom ihåg inloggningsuppgifter</translation>
-<translation id="1470846537074844955">Sö&amp;k på den här sidan med Brave …</translation>
+<translation id="1470846537074844955">Sö&amp;k på den här sidan med Crux …</translation>
 <translation id="8880054210564666174">Det gick inte att ladda ned kontaktlistan. Kontrollera nätverksanslutningen eller <ph name="LINK_BEGIN"/>försök igen<ph name="LINK_END"/>.</translation>
 <translation id="8881020143150461183">Försök igen. Kontakta <ph name="CARRIER_NAME"/> om du behöver teknisk support.</translation>
 <translation id="8881641623099832249">Gemini kan inte användas med det här kontot</translation>
@@ -10371,7 +10371,7 @@ Detta kan omfatta information om installerad mjukvara, filer, webbläsaren, enhe
 <translation id="8963117664422609631">Öppna webbplatsinställningarna</translation>
 <translation id="8964927371396953727">Verifiera din identitet för att använda och spara lösenord i ditt konto <ph name="ACCOUNT_EMAIL"/></translation>
 <translation id="8965037249707889821">Ange det gamla lösenordet</translation>
-<translation id="3683930175091707015">Utvecklar du tillägg? Håll dig uppdaterad om <ph name="BEGIN_LINK"/>Nyheter<ph name="END_LINK"/> med dokumentationen för Brave-tillägg för utvecklare.</translation>
+<translation id="3683930175091707015">Utvecklar du tillägg? Håll dig uppdaterad om <ph name="BEGIN_LINK"/>Nyheter<ph name="END_LINK"/> med dokumentationen för Crux-tillägg för utvecklare.</translation>
 <translation id="8967427617812342790">Lägg till i läslistan</translation>
 <translation id="8968527460726243404">Systemavbildningsskrivare för ChromeOS</translation>
 <translation id="8968766641738584599">Spara kortet</translation>
@@ -10450,7 +10450,7 @@ Detta kan omfatta information om installerad mjukvara, filer, webbläsaren, enhe
 <translation id="9011393886518328654">Viktig information</translation>
 <translation id="9012013036616593083">Gemini är inte tillgänglig just nu. Försök igen senare.</translation>
 <translation id="9012122671773859802">Flytta skärmen kontinuerligt när muspekaren rör sig</translation>
-<translation id="9012585441087414258">Skyddar mot skadliga webbplatser, nedladdningar och tillägg. Om något misstänkt händer på en sida skickas webbadresser och delar av sidinnehållet till Brave Säker webbsökning.</translation>
+<translation id="9012585441087414258">Skyddar mot skadliga webbplatser, nedladdningar och tillägg. Om något misstänkt händer på en sida skickas webbadresser och delar av sidinnehållet till Crux Säker webbsökning.</translation>
 <translation id="9014206344398081366">Självstudier för ChromeVox</translation>
 <translation id="9014674417732091912">Flyttad till rad <ph name="ROW_NUMBER"/></translation>
 <translation id="9015111999662965458">Organisationen behöver kanske se information om operativsystem, webbläsare och inställningar samt vilken mjukvara som är installerad på enheten för att säkerställa att enheten kan användas på ett säkert sätt</translation>
@@ -10494,7 +10494,7 @@ Detta kan omfatta information om installerad mjukvara, filer, webbläsaren, enhe
 <translation id="9042827002460091668">Kontrollera internetanslutningen och försök igen</translation>
 <translation id="9042893549633094279">Integritet och säkerhet</translation>
 <translation id="9043264199499366189">Prenumerera på systemhändelser för ChromeOS Flex</translation>
-<translation id="41663655423711542">Kontakta Braves support för användare med funktionsnedsättning</translation>
+<translation id="41663655423711542">Kontakta Cruxs support för användare med funktionsnedsättning</translation>
 <translation id="9044646465488564462">Det gick inte att ansluta till nätverket: <ph name="DETAILS"/></translation>
 <translation id="9045160989383249058">Läslistan har flyttats till den nya sidopanelen. Testa här.</translation>
 <translation id="9048745018038487540">Välj alla fonter</translation>
@@ -10628,7 +10628,7 @@ Detta kan omfatta information om installerad mjukvara, filer, webbläsaren, enhe
 <translation id="9148058034647219655">Avsluta</translation>
 <translation id="9148126808321036104">Logga in igen</translation>
 <translation id="9148963623915467028">Den här webbplatsen har åtkomst till din plats.</translation>
-<translation id="8612843065211540810">Fråga Brave om den här sidan</translation>
+<translation id="8612843065211540810">Fråga Crux om den här sidan</translation>
 <translation id="9149866541089851383">Redigera...</translation>
 <translation id="9150045010208374699">Använd kameran</translation>
 <translation id="9150079578948279438">Det gick inte att ta bort profilen. Försök igen eller kontakta operatören om du behöver teknisk support.</translation>
@@ -10647,7 +10647,7 @@ Detta kan omfatta information om installerad mjukvara, filer, webbläsaren, enhe
     <ph name="BEGIN_LIST"/>
       <ph name="LIST_ITEM"/>kontrollera nätverkskablar, modem och router
       <ph name="LIST_ITEM"/>återansluta till wifi
-      <ph name="LIST_ITEM"/>köra diagnostiseringsverktyget för Brave-anslutningar.
+      <ph name="LIST_ITEM"/>köra diagnostiseringsverktyget för Crux-anslutningar.
     <ph name="END_LIST"/></translation>
 <translation id="9161172953291434881">Litar du på den här webbplatsen och vill ge den tillgång till din data?</translation>
 <translation id="9165856803582999927">Skanna den här QR-koden med kameran på enheten där du vill skapa och spara nyckeln för <ph name="APP_NAME"/></translation>
@@ -10673,13 +10673,13 @@ Detta kan omfatta information om installerad mjukvara, filer, webbläsaren, enhe
 <translation id="9179524979050048593">Användarnamn på inloggningsskärmen</translation>
 <translation id="9180380851667544951">Webbplatsen kan dela din skärm</translation>
 <translation id="9180847522826713506">Klicka på nyckelikonen om du vill visa lösenordet eller lägga till en anteckning om det</translation>
-<translation id="9183302530794969518">Brave Dokument</translation>
+<translation id="9183302530794969518">Crux Dokument</translation>
 <translation id="918352324374649435">{COUNT,plural, =1{App}other{# appar}}</translation>
 <translation id="9185698642371842814">Fråga i AI-läge</translation>
 <translation id="9186743636216815027">{NUM_APPS,plural,offset:2 =1{Administratören kan spela in din skärm med <ph name="APP0_NAME"/>. Du får ingen avisering när inspelningen startar.}=2{Administratören kan spela in din skärm med <ph name="APP0_NAME"/> och <ph name="APP1_NAME"/>. Du får ingen avisering när inspelningen startar.}=3{Administratören kan spela in din skärm med <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> och en annan app. Du får ingen avisering när inspelningen startar.}other{Administratören kan spela in skärmen med <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> och # andra appar. Du får ingen avisering när inspelningen startar.}}</translation>
 <translation id="9187967020623675250">Tangenterna matchar inte. Tryck på valfri tangent för att <ph name="RESPONSE"/>.</translation>
 <translation id="9192019773545828776">Få talad feedback så att du kan använda enheten utan att titta på skärmen. Punktskriftsfeedback är tillgängligt med en ansluten enhet. Aktivera och inaktivera ChromeVox med Ctrl + Alt + Z. Använd Sök + vänsterpil eller högerpil för att navigera. Välj (aktivera) med Sök + mellanslagstangenten.</translation>
-<translation id="6436745840109002184">När organisationen begränsar sparandet i Brave-kontot kan du inte dela eller gå med i flikgrupper</translation>
+<translation id="6436745840109002184">När organisationen begränsar sparandet i Crux-kontot kan du inte dela eller gå med i flikgrupper</translation>
 <translation id="9197456336762295195">Skanna den här QR-koden med kameran på enheten som har din nyckel för google.com</translation>
 <translation id="919840898042157087">Statisk rörelse</translation>
 <translation id="9199503643457729322">Klicka för att navigera bort från Integritetsguide.</translation>
@@ -10759,9 +10759,9 @@ Detta kan omfatta information om installerad mjukvara, filer, webbläsaren, enhe
 <translation id="961856697154696964">Radera webbinformation</translation>
 <translation id="962802172452141067">Mappstruktur för bokmärken</translation>
 <translation id="963000966785016697">Bildsökning med <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
-<translation id="964286338916298286">IT-administratören har inaktiverat Godbitar från Brave för din enhet.</translation>
+<translation id="964286338916298286">IT-administratören har inaktiverat Godbitar från Crux för din enhet.</translation>
 <translation id="964790508619473209">Skärmuppställning</translation>
-<translation id="1959581454088301212">Fråga Brave om föregående flik: <ph name="TAB_TITLE"/></translation>
+<translation id="1959581454088301212">Fråga Crux om föregående flik: <ph name="TAB_TITLE"/></translation>
 <translation id="2319987523713598165">Rapportera problem med Crux Cast</translation>
 <translation id="966588271015727539">Välj en punktskriftsskärm med Bluetooth</translation>
 <translation id="96756691973639907">Fler åtgärder för <ph name="MODULE_NAME"/></translation>
@@ -10805,7 +10805,7 @@ Detta kan omfatta information om installerad mjukvara, filer, webbläsaren, enhe
 <translation id="995755448277384931">Lägg till IBAN</translation>
 <translation id="996250603853062861">Upprättar en säker anslutning...</translation>
 <translation id="997143476478634194">Webbplatser som du besöker följer automatiskt den här inställningen. Webbplatser skickar vanligen aviseringar om senaste nytt eller chattmeddelanden.</translation>
-<translation id="3285581355655524751">Aktivera <ph name="LINK1_BEGIN"/>Brave Sync<ph name="LINK1_END"/> om du vill använda wifi-synkronisering. <ph name="LINK2_BEGIN"/>Läs mer<ph name="LINK2_END"/></translation>
+<translation id="6403455764917686926">Aktivera <ph name="LINK1_BEGIN"/>Crux Sync<ph name="LINK1_END"/> om du vill använda wifi-synkronisering. <ph name="LINK2_BEGIN"/>Läs mer<ph name="LINK2_END"/></translation>
 <translation id="998347228911661591">Synkronisera dina flikgrupper</translation>
 <translation id="998747458861718449">I&amp;nspektera</translation>
 <translation id="998852291477823323">Åtgärden tilläts inte enligt de konfigurerade policyerna.</translation>

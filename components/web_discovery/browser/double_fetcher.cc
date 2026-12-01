@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/web_discovery/browser/double_fetcher.h"
+#include "crux/components/web_discovery/browser/double_fetcher.h"
 
 #include <utility>
 
 #include "base/check.h"
 #include "base/strings/string_util.h"
-#include "brave/components/brave_search/browser/backup_results_allowed_urls.h"
-#include "brave/components/brave_search/browser/backup_results_service.h"
-#include "brave/components/web_discovery/browser/pref_names.h"
-#include "brave/components/web_discovery/browser/request_queue.h"
-#include "brave/components/web_discovery/browser/util.h"
+#include "crux/components/crux_search/browser/backup_results_allowed_urls.h"
+#include "crux/components/crux_search/browser/backup_results_service.h"
+#include "crux/components/web_discovery/browser/pref_names.h"
+#include "crux/components/web_discovery/browser/request_queue.h"
+#include "crux/components/web_discovery/browser/util.h"
 #include "components/prefs/pref_service.h"
 #include "net/http/http_status_code.h"
 #include "services/network/public/cpp/header_util.h"
@@ -39,7 +39,7 @@ constexpr size_t kMaxDoubleFetchResponseSize = 2 * 1024 * 1024;
 constexpr net::NetworkTrafficAnnotationTag kFetchNetworkTrafficAnnotation =
     net::DefineNetworkTrafficAnnotation("wdp_doublefetch", R"(
     semantics {
-      sender: "Brave Web Discovery Double Fetch"
+      sender: "Crux Web Discovery Double Fetch"
       description:
         "Retrieves a page of interest without cookies for
          scraping and reporting via Web Discovery."
@@ -52,7 +52,7 @@ constexpr net::NetworkTrafficAnnotationTag kFetchNetworkTrafficAnnotation =
     policy {
       cookies_allowed: NO
       setting:
-        "Users can opt-in or out via brave://settings/search"
+        "Users can opt-in or out via crux://settings/search"
     })");
 
 }  // namespace
@@ -60,7 +60,7 @@ constexpr net::NetworkTrafficAnnotationTag kFetchNetworkTrafficAnnotation =
 DoubleFetcher::DoubleFetcher(
     PrefService* profile_prefs,
     network::SharedURLLoaderFactory* shared_url_loader_factory,
-    brave_search::BackupResultsService* backup_results_service,
+    crux_search::BackupResultsService* backup_results_service,
     FetchedCallback callback)
     : profile_prefs_(profile_prefs),
       shared_url_loader_factory_(shared_url_loader_factory),
@@ -96,7 +96,7 @@ void DoubleFetcher::OnFetchTimer(const base::Value& request_data) {
 
   GURL url(*url_str);
 
-  if (brave_search::IsBackupResultURLAllowed(url) &&
+  if (crux_search::IsBackupResultURLAllowed(url) &&
       base::StartsWith(url.path(), kSearchPath)) {
     CHECK(backup_results_service_);
     backup_results_service_->FetchBackupResults(
@@ -130,7 +130,7 @@ void DoubleFetcher::OnURLLoaderResponse(
 
 void DoubleFetcher::OnRenderedResponse(
     const GURL& url,
-    std::optional<brave_search::BackupResultsService::BackupResults> results) {
+    std::optional<crux_search::BackupResultsService::BackupResults> results) {
   if (results) {
     OnRequestComplete(url, results->final_status_code, results->html);
   } else {

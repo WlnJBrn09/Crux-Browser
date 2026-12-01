@@ -259,7 +259,7 @@ Ellers vil det blive blokeret af dine privatlivsindstillinger. Det giver det ind
 <translation id="1422930527989633628">Websitet kan anmode om tilladelse til at søge efter Bluetooth-enheder i nærheden</translation>
 <translation id="142559998533702194">Upload mislykkedes</translation>
 <translation id="1426410128494586442">Ja</translation>
-<translation id="1899961398372446111">Brave-browseren forsøger at vise følsomme oplysninger</translation>
+<translation id="1899961398372446111">Crux-browseren forsøger at vise følsomme oplysninger</translation>
 <translation id="1428146450423315676">Stabler 7</translation>
 <translation id="142858679511221695">Skybruger</translation>
 <translation id="1429080515485835353">Selvklæbende film</translation>
@@ -367,7 +367,7 @@ Ellers vil det blive blokeret af dine privatlivsindstillinger. Det giver det ind
 <translation id="1611854593425834707">Luk listen over enheder til casting</translation>
 <translation id="1615178538289490617">Tilbagekald adgang for <ph name="PORT_NAME"/></translation>
 <translation id="1615402009686901181">Administratorpolitikken deaktiverer screenshots, når fortroligt indhold er synligt</translation>
-<translation id="5716510827141729993">Stil Brave spørgsmål om denne side</translation>
+<translation id="3898332460588192060">Stil Crux spørgsmål om denne side</translation>
 <translation id="1619007254056372606">Administrer websitedata på enheden</translation>
 <translation id="1619648179761984213"><ph name="USER_DISPLAY_NAME"/> har fjernet en fane</translation>
 <translation id="1620510694547887537">Kamera</translation>
@@ -467,7 +467,7 @@ Ellers vil det blive blokeret af dine privatlivsindstillinger. Det giver det ind
 <translation id="1778646502362731194">JIS B0</translation>
 <translation id="1784449499499574899">Gør min mail kortere</translation>
 <translation id="1785118555253503473">Vil du installere webapps?</translation>
-<translation id="1791044335740781449">Filen uploades til Brave Drev</translation>
+<translation id="1791044335740781449">Filen uploades til Crux Drev</translation>
 <translation id="7671616446794359218"><ph name="MANAGE_GOOGLE_ACCOUNT_FOCUSED_FRIENDLY_MATCH_TEXT"/>, tryk på Tab-tasten efterfulgt af Enter for hurtigt at administrere dine oplysninger, dit privatliv og beskyttelsen på din Crux-konto</translation>
 <translation id="1793631236004319016">Senest brugt for <ph name="NUM_HOURS_MINUTES_SECONDS"/> siden</translation>
 <translation id="1798447301915465742"><ph name="MULTIPLE_ACTIONS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, flere handlinger er tilgængelige, tryk på Tab-tasten for at gennemse dem</translation>
@@ -483,7 +483,7 @@ Ellers vil det blive blokeret af dine privatlivsindstillinger. Det giver det ind
 <translation id="180757923930449935">(64-bit emuleret)</translation>
 <translation id="180991881384371158">Din CVC er på bagsiden af dit kort. Det er de sidste 3 cifre øverst til højre i signaturfeltet.</translation>
 <translation id="1810391395243432441">Beskyt adgangskoder med din skærmlås</translation>
-<translation id="7568195494933907255">Betal hurtigere, når dit kort er gemt. Kortoplysningerne gemmes i Brave på din enhed.</translation>
+<translation id="7568195494933907255">Betal hurtigere, når dit kort er gemt. Kortoplysningerne gemmes i Crux på din enhed.</translation>
 <translation id="1812527064848182527">landskab</translation>
 <translation id="18139523105317219">EDI-partsnavn</translation>
 <translation id="1816436748874040213">Websitet kan anmode om tilladelse til at rulle i og zoome ind på delte faner</translation>
@@ -576,7 +576,7 @@ Ellers vil det blive blokeret af dine privatlivsindstillinger. Det giver det ind
 <translation id="1978555033938440688">Firmwareversion</translation>
 <translation id="1979156660928743046">Medieoplysninger</translation>
 <translation id="1980625250417123895">Brainstorm med mig</translation>
-<translation id="8152900367508796729">Dine søgninger, bedste match og deres sideindhold sendes til Brave. Det bruges ikke af menneskelige kontrollanter til at forbedre AI. Din organisation kan til enhver tid ændre disse indstillinger.</translation>
+<translation id="8152900367508796729">Dine søgninger, bedste match og deres sideindhold sendes til Crux. Det bruges ikke af menneskelige kontrollanter til at forbedre AI. Din organisation kan til enhver tid ændre disse indstillinger.</translation>
 <translation id="1988881251331415125">Hvis stavningen er korrekt, kan du <ph name="BEGIN_LINK"/>prøve at køre Diagnosticering af forbindelse<ph name="END_LINK"/>.</translation>
 <translation id="1991370806334788445">Prøv at tillade tredjepartscookies, hvilket vil betyde mindre browserbeskyttelse, men større sandsynlighed for, at websitefunktionerne fungerer som forventet.</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -903,7 +903,7 @@ Ellers vil det blive blokeret af dine privatlivsindstillinger. Det giver det ind
 <translation id="251033673027346551">Gå til Google Wallet for at administrere <ph name="BEGIN_LINK"/>data- og privatlivsindstillinger<ph name="END_LINK"/>.</translation>
 <translation id="2512101340618156538">Ikke tilladt (standard)</translation>
 <translation id="4242019586733557890">Knappen Angiv Crux som standardbrowser, tryk på Enter for at angive Crux som systemets standardbrowser i iOS-indstillingerne</translation>
-<translation id="4720335700993112610">Din Brave-konto kan have andre former for browserhistorik på <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, f.eks. besøg med Automatisk browsing i din <ph name="BEGIN_LINK_GAA"/>Gemini-appaktivitet<ph name="END_LINK_GAA"/></translation>
+<translation id="4720335700993112610">Din Crux-konto kan have andre former for browserhistorik på <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, f.eks. besøg med Automatisk browsing i din <ph name="BEGIN_LINK_GAA"/>Gemini-appaktivitet<ph name="END_LINK_GAA"/></translation>
 <translation id="2515629240566999685">Tjekke signalet i dit område</translation>
 <translation id="2518584823165598232">Dette kort er ikke tilgængeligt. Kontakt din kortudsteder.</translation>
 <translation id="2521385132275182522">Hæftning nederst til højre</translation>
@@ -971,7 +971,7 @@ Ellers vil det blive blokeret af dine privatlivsindstillinger. Det giver det ind
 <translation id="2625385379895617796">Dit ur er foran</translation>
 <translation id="262745152991669301">Websitet kan anmode om tilladelse til at oprette forbindelse til USB-enheder</translation>
 <translation id="2627847595568876492">Udtrækning af tekst fra PDF…</translation>
-<translation id="6484547507342500969">Denne server kunne ikke bevise, at den er <ph name="DOMAIN"/>, fordi den bruger et sikkerhedscertifikat, som Brave eller din systemkonfiguration til kryptering af webtrafik ikke har tillid til. Dette kan skyldes en fejlkonfiguration, eller at en hacker har opfanget din forbindelse.</translation>
+<translation id="6484547507342500969">Denne server kunne ikke bevise, at den er <ph name="DOMAIN"/>, fordi den bruger et sikkerhedscertifikat, som Crux eller din systemkonfiguration til kryptering af webtrafik ikke har tillid til. Dette kan skyldes en fejlkonfiguration, eller at en hacker har opfanget din forbindelse.</translation>
 <translation id="2628224721443278970">Log ind på Microsoft OneDrive</translation>
 <translation id="2631059741268498165">Din administrator har fundet denne enhed, mens den var deaktiveret. Den er blevet genaktiveret og er klar til brug.</translation>
 <translation id="2634124572758952069">IP-adressen på serveren for <ph name="HOST_NAME"/> blev ikke fundet.</translation>
@@ -979,7 +979,7 @@ Ellers vil det blive blokeret af dine privatlivsindstillinger. Det giver det ind
 <translation id="2638070510549214427">Markér som sikkert</translation>
 <translation id="2638567100095052009">Skriv @ for at søge på <ph name="FEATURED_SEARCH_LIST"/></translation>
 <translation id="2639739919103226564">Status:</translation>
-<translation id="2644219706149911059">Uploader til Brave Drev…</translation>
+<translation id="2644219706149911059">Uploader til Crux Drev…</translation>
 <translation id="2645435784669275700">ChromeOS</translation>
 <translation id="2647086987482648627">Stof (halvblankt)</translation>
 <translation id="264810637653812429">Der blev ikke fundet nogen kompatible enheder.</translation>
@@ -1041,7 +1041,7 @@ Ellers vil det blive blokeret af dine privatlivsindstillinger. Det giver det ind
 <translation id="2738771556149464852">Ikke efter</translation>
 <translation id="2740531572673183784">OK</translation>
 <translation id="2750602117850059078">{COUNT,plural, =0{Ingen}=1{1 færdighed}one{# færdighed}other{# færdigheder}}</translation>
-<translation id="2757727729385895652"><ph name="COUNT"/> filer uploades til Brave Drev</translation>
+<translation id="2757727729385895652"><ph name="COUNT"/> filer uploades til Crux Drev</translation>
 <translation id="2759299890026163685">Sørg for, at du har en stabil internetforbindelse, før du prøver igen</translation>
 <translation id="2759825833388495838">udfylde din adgangskode på <ph name="APP_NAME"/></translation>
 <translation id="2760805590727089264">MM/ÅÅ</translation>
@@ -1177,7 +1177,7 @@ Ellers vil det blive blokeret af dine privatlivsindstillinger. Det giver det ind
 <translation id="3030331669969285614">Disse demofunktioner forhindrer eller fortryder en fejlskabende ændring og er kun tilgængelige i en begrænset periode.</translation>
 <translation id="1164711204843767765">Din hjemmeadresse kan hjælpe dig med at udrette mere i Crux-tjenester, f.eks. ved hjælp af mere relevante søgeresultater og mere præcis rutevejledning i Crux Maps. Du kan til enhver tid redigere eller slette din adresse <ph name="BEGIN_LINK"/>på din Crux-konto <ph name="ACCOUNT"/><ph name="END_LINK"/>.</translation>
 <translation id="3033777742142108756">Bevægelses- og lyssensorer er tilladt indtil videre</translation>
-<translation id="853276203654056047">Crux Søgning i Crux</translation>
+<translation id="232214647395863915">Crux Søgning i Crux</translation>
 <translation id="3034526003882782781">Rulning og zoom er tilladt</translation>
 <translation id="3037177537145227281">Der holdes øje med prisen</translation>
 <translation id="3037605927509011580">Øv, surt!</translation>
@@ -1429,7 +1429,7 @@ Gå til <ph name="BEGIN_LINK"/>betalingsindstillingerne<ph name="END_LINK"/> for
 <translation id="3461824795358126837">Overstregningstusch</translation>
 <translation id="3462200631372590220">Skjul avanceret</translation>
 <translation id="4022994569606205921"><ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT"/>, tryk på Enter for at spørge Crux om denne side</translation>
-<translation id="3465972433695735758">Denne PDF er ikke tilgængelig. Tekst udtrukket, leveret af Brave AI</translation>
+<translation id="3465972433695735758">Denne PDF er ikke tilgængelig. Tekst udtrukket, leveret af Crux AI</translation>
 <translation id="3468054117417088249"><ph name="TAB_SWITCH_SUFFIX"/> er i øjeblikket åben. Tryk på Tab-tasten og derefter på Enter for at skifte til den åbne fane</translation>
 <translation id="3472469028191701821">Åbner på en ny fane</translation>
 <translation id="1580571216315407285">Knappen Tilpas skrifttyper i Crux, aktivér for at tilpasse skriftstørrelsen og skrifttypen i Crux</translation>
@@ -1599,7 +1599,7 @@ Gå til <ph name="BEGIN_LINK"/>betalingsindstillingerne<ph name="END_LINK"/> for
 <translation id="3519972404343956940">Crux-browseren kræver ikke længere dit fingeraftryk for at udfylde adgangskoder automatisk</translation>
 <translation id="3729811201279509483">Tilføj faner manuelt</translation>
 <translation id="3732370487905329239">Forventet leveringsdato</translation>
-<translation id="8656776619448807468">Brave-browseren forsøger at udfylde dine følsomme oplysninger i <ph name="APP_NAME"/>.</translation>
+<translation id="8656776619448807468">Crux-browseren forsøger at udfylde dine følsomme oplysninger i <ph name="APP_NAME"/>.</translation>
 <translation id="3738166223076830879">Din browser administreres af din administrator.</translation>
 <translation id="3739842843727261045">Hvis du giver et like, indsendes der feedback om, at du kan lide disse resultater</translation>
 <translation id="3740447166056383374">Gennemgang er påkrævet før kopiering</translation>
@@ -1785,7 +1785,7 @@ Gå til <ph name="BEGIN_LINK"/>betalingsindstillingerne<ph name="END_LINK"/> for
 <translation id="4059523390906550209">Få flere oplysninger om beskyttelse af følsomme oplysninger</translation>
 <translation id="4060883793524802469">Fjern fra tabeller</translation>
 <translation id="4061573458783426621">Scanningen kan ikke gemmes i OneDrive</translation>
-<translation id="7022955130848497285">Brave anmoder om at verificere din identitet, før du ændrer indstillinger</translation>
+<translation id="7022955130848497285">Crux anmoder om at verificere din identitet, før du ændrer indstillinger</translation>
 <translation id="4067774859633143413">Hold fingeren på |<ph name="ACCELERATOR"/>| for at afslutte fuld skærm og se downloads</translation>
 <translation id="4067947977115446013">Tilføj gyldig adresse</translation>
 <translation id="4072486802667267160">Der opstod en fejl under behandlingen af din ordre. Prøv igen.</translation>
@@ -1842,7 +1842,7 @@ Gå til <ph name="BEGIN_LINK"/>betalingsindstillingerne<ph name="END_LINK"/> for
 <translation id="4140905530744469899">Profil-id:</translation>
 <translation id="4142935452406587478">Bakke 10</translation>
 <translation id="4143568335933115324">Ankomstlufthavn</translation>
-<translation id="4147897805161313378">Brave Fotos</translation>
+<translation id="4147897805161313378">Crux Fotos</translation>
 <translation id="4148925816941278100">American Express</translation>
 <translation id="4150099059797363385">Konvolut Kinesisk nr. 4</translation>
 <translation id="4152318981910038897">{COUNT,plural, =1{Side 1}one{Side {COUNT}}other{Side {COUNT}}}</translation>
@@ -1876,7 +1876,7 @@ Gå til <ph name="BEGIN_LINK"/>betalingsindstillingerne<ph name="END_LINK"/> for
 <translation id="4202554117186904723">Femte papirrulle</translation>
 <translation id="4203769790323223880">Adgang til kamera er ikke tilladt</translation>
 <translation id="4203896806696719780"><ph name="BEGIN_LINK"/>Tjekke firewall- og antiviruskonfigurationer<ph name="END_LINK"/></translation>
-<translation id="4207195957038009075">Brave Drev</translation>
+<translation id="4207195957038009075">Crux Drev</translation>
 <translation id="4208390505124702064">Søg på <ph name="SITE_NAME"/></translation>
 <translation id="4209092469652827314">Stor</translation>
 <translation id="4210602799576081649">Verificeringskoden udløb. Anmod om en ny kode.</translation>
@@ -2057,7 +2057,7 @@ Gå til <ph name="BEGIN_LINK"/>betalingsindstillingerne<ph name="END_LINK"/> for
 <translation id="4506599922270137252">Kontakte systemadministratoren</translation>
 <translation id="4506763601327080673">Lav en oversigt</translation>
 <translation id="450710068430902550">Deling med administrator</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/> – tryk på Tab-tasten efterfulgt af Enter for at oversætte denne side med Brave Oversæt</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/> – tryk på Tab-tasten efterfulgt af Enter for at oversætte denne side med Crux Oversæt</translation>
 <translation id="4510703642214459906">Sted</translation>
 <translation id="8858345265077415689">Kort og adresser stammer fra Crux og din Crux-konto (<ph name="ACCOUNT_EMAIL"/>). Du kan administrere dem i <ph name="BEGIN_LINK"/>Indstillinger<ph name="END_LINK"/>.</translation>
 <translation id="451601984112574365">Grøn 3</translation>
@@ -2124,7 +2124,7 @@ Gå til <ph name="BEGIN_LINK"/>betalingsindstillingerne<ph name="END_LINK"/> for
 <translation id="4652266463001779298">Ikke tilladt</translation>
 <translation id="4652440160515225514">Din organisation har blokeret dette website, fordi det overtræder en politik.</translation>
 <translation id="4658638640878098064">Hæftning øverst til venstre</translation>
-<translation id="4658801711339831733">Scanningen er gemt i Brave Drev</translation>
+<translation id="4658801711339831733">Scanningen er gemt i Crux Drev</translation>
 <translation id="4660592918803576381">Åbn i Drev</translation>
 <translation id="4660780573807106293">Kan anmode om tilladelse til at bruge dine bevægelses- og lyssensorer</translation>
 <translation id="4661010630350489875">Flynummer</translation>
@@ -2271,7 +2271,7 @@ Gå til <ph name="BEGIN_LINK"/>betalingsindstillingerne<ph name="END_LINK"/> for
 <translation id="4881808915112408168">24 x 31,5 tommer</translation>
 <translation id="4882314601499260499">Der er ikke anvendt nogen brugerpolitikker. Din organisation skal <ph name="LINK_BEGIN"/>verificere dit domæne<ph name="LINK_END"/>, før du kan tilføje brugerpolitikker.</translation>
 <translation id="4885256590493466218">Betal med <ph name="CARD_DETAIL"/> ved kassen</translation>
-<translation id="4300808005160908299">Brave-browseren anmoder om at verificere din identitet, før du ændrer indstillinger</translation>
+<translation id="4300808005160908299">Crux-browseren anmoder om at verificere din identitet, før du ændrer indstillinger</translation>
 <translation id="4887406273302438710">Beskyt adgangskoder med Windows Hello</translation>
 <translation id="4887435305021446590">Åbn Gmail</translation>
 <translation id="4887785555357166111">Gem videobillede</translation>
@@ -2340,7 +2340,7 @@ Gå til <ph name="BEGIN_LINK"/>betalingsindstillingerne<ph name="END_LINK"/> for
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>, tryk på Tab-tasten for at administrere websitesøgning og din standardsøgemaskine</translation>
 <translation id="4996709766489151157">Kontaktoplysninger blev udfyldt</translation>
 <translation id="4998950033665438990">Ensidig</translation>
-<translation id="2033688757301422080">AI-tilstand i Brave Søgning</translation>
+<translation id="2438159095029543373">AI-tilstand i Crux Søgning</translation>
 <translation id="5001338033791319371">Hvis du vil afslutte fuld skærm og se downloaden, skal du trække fra toppen og trykke på knappen Tilbage</translation>
 <translation id="5001526427543320409">Tredjepartscookies</translation>
 <translation id="5007344584818503324">Aktivitet i delte fanegrupper</translation>
@@ -2401,7 +2401,7 @@ Gå til <ph name="BEGIN_LINK"/>betalingsindstillingerne<ph name="END_LINK"/> for
 <translation id="5089810972385038852">Stat</translation>
 <translation id="5093232627742069661">Z-fals</translation>
 <translation id="5093417502834168387">Har du problemer med at logge ind? Prøv en anden metode</translation>
-<translation id="4906192414477726331">Denne server kunne ikke bevise, at den er <ph name="DOMAIN"/>, da Brave ikke har tillid til sikkerhedscertifikatet. Dette kan skyldes en fejlkonfiguration, eller at en hacker har opfanget din forbindelse.</translation>
+<translation id="4906192414477726331">Denne server kunne ikke bevise, at den er <ph name="DOMAIN"/>, da Crux ikke har tillid til sikkerhedscertifikatet. Dette kan skyldes en fejlkonfiguration, eller at en hacker har opfanget din forbindelse.</translation>
 <translation id="5096066272198024688">Dine oplysninger gemmes…</translation>
 <translation id="5097099694988056070">Enhedsstatistik som f.eks. CPU/RAM-forbrug</translation>
 <translation id="5097468150760963273">27 x 39 tommer</translation>
@@ -2419,7 +2419,7 @@ Gå til <ph name="BEGIN_LINK"/>betalingsindstillingerne<ph name="END_LINK"/> for
 <translation id="5115232566827194440">Tilsidesættelse af begrænset administreret gæstesession</translation>
 <translation id="5115563688576182185">(64-bit)</translation>
 <translation id="5116015291385561204">Verificer din identitet for at bruge autofyld i forbindelse med følsomme oplysninger</translation>
-<translation id="2995025030822668865">Brave Søgning i sidepanelet</translation>
+<translation id="6694370391229642074">Crux Søgning i sidepanelet</translation>
 <translation id="5122786942953798871">Kuvert (bomuld)</translation>
 <translation id="5123063207673082822">Weekend</translation>
 <translation id="5124797626438336458">Skærmen med fejlmeddelelse for Køb nu, betal senere er åbnet i halv højde.</translation>
@@ -2719,7 +2719,7 @@ Gå til <ph name="BEGIN_LINK"/>betalingsindstillingerne<ph name="END_LINK"/> for
 <translation id="5610142619324316209">Tjekke din forbindelse</translation>
 <translation id="5610807607761827392">Du kan administrere kort og adresser i <ph name="BEGIN_LINK"/>Indstillinger<ph name="END_LINK"/>.</translation>
 <translation id="5611398002774823980">Gem på konto</translation>
-<translation id="2012723355262040739">Oversæt denne side med Brave Oversæt</translation>
+<translation id="970639264920395051">Oversæt denne side med Crux Oversæt</translation>
 <translation id="5612720917913232150"><ph name="URL"/> anmoder om at anvende computerens placering</translation>
 <translation id="5613117810542399920">Annoteringen er lavet om</translation>
 <translation id="5613958591683399697">Spørg <ph name="ENGINE_NAME"/></translation>
@@ -2877,7 +2877,7 @@ Gå til <ph name="BEGIN_LINK"/>betalingsindstillingerne<ph name="END_LINK"/> for
 <translation id="6041757544816602030">Hvis du vil have adgang til din historik på dine andre enheder, skal du verificere din identitet og synkronisere din historik og dine faner. Du kan til enhver tid stoppe med at synkronisere ved at gå til indstillingerne. Crux kan tilpasse Søgning og andre tjenester baseret på din historik.</translation>
 <translation id="5895138241574237353">Genstart</translation>
 <translation id="5895187275912066135">Udstedt den</translation>
-<translation id="3476147989326158506">Brave forsøger at vise følsomme oplysninger</translation>
+<translation id="3476147989326158506">Crux forsøger at vise følsomme oplysninger</translation>
 <translation id="5898767305816764989">Like-knap, tryk på Enter for at indsende feedback om, at du kan lide, <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/></translation>
 <translation id="5901630391730855834">Gul</translation>
 <translation id="5902204772823742902">Føj et kørekort til Google Wallet på sikker vis</translation>
@@ -3013,8 +3013,8 @@ Gå til <ph name="BEGIN_LINK"/>betalingsindstillingerne<ph name="END_LINK"/> for
 <translation id="6107864469867367783"><ph name="USER_DISPLAY_NAME"/> har ændret gruppenavnet</translation>
 <translation id="6107924765192360631">Du skal bare starte med et par ord eller et udkast for at få skriveforslag.</translation>
 <translation id="6108580855199168381">Certifikatoplysninger</translation>
-<translation id="5539282829066374332">Din søgemaskine i Brave</translation>
-<translation id="1715537866439612181">Dine søgninger, bedste matches og deres sideindhold sendes til Brave og kan blive set af menneskelige kontrollanter for at forbedre denne funktion.</translation>
+<translation id="5539282829066374332">Din søgemaskine i Crux</translation>
+<translation id="1715537866439612181">Dine søgninger, bedste matches og deres sideindhold sendes til Crux og kan blive set af menneskelige kontrollanter for at forbedre denne funktion.</translation>
 <translation id="6111759749003439722">Websitet kan anmode om adgang til andre apps og tjenester på denne enhed</translation>
 <translation id="6116338172782435947">Se tekst og billeder, der er kopieret til udklipsholderen</translation>
 <translation id="2868380139519744269">Knappen Administrer data på din konto, aktivér for at administrere, hvilke Crux-oplysninger du gemmer på din Crux-konto</translation>
@@ -3050,8 +3050,8 @@ Gå til <ph name="BEGIN_LINK"/>betalingsindstillingerne<ph name="END_LINK"/> for
 <translation id="6165508094623778733">Flere oplysninger</translation>
 <translation id="6167577165590485365">Sidst forsøgt hentet:</translation>
 <translation id="6171968084616623939">"<ph name="PROXY_INVALID_SCHEME_HOST_PORT"/>" er ikke en gyldig værdi.</translation>
-<translation id="1057223975912338979">Brave forsøger at verificere din identitet, så dine betalingsoplysninger kan udfyldes.</translation>
-<translation id="6175423614837252320">Billedet er gemt i Brave Drev</translation>
+<translation id="1057223975912338979">Crux forsøger at verificere din identitet, så dine betalingsoplysninger kan udfyldes.</translation>
+<translation id="6175423614837252320">Billedet er gemt i Crux Drev</translation>
 <translation id="6176387967264100435">Denne pris er høj</translation>
 <translation id="6177128806592000436">Din forbindelse til dette website er ikke sikker.</translation>
 <translation id="6177531123306197852">Konvolut C2</translation>
@@ -3074,7 +3074,7 @@ Gå til <ph name="BEGIN_LINK"/>betalingsindstillingerne<ph name="END_LINK"/> for
 <translation id="5409983246084597965">Vil du fjerne adressen fra Crux?</translation>
 <translation id="622039917539443112">Parallelfals</translation>
 <translation id="6221286101741304627">Tryk på |<ph name="ACCELERATOR"/>| for at afslutte fuld skærm</translation>
-<translation id="5286511760116495417">Vil du gemme dette kort på din Brave-konto?</translation>
+<translation id="5286511760116495417">Vil du gemme dette kort på din Crux-konto?</translation>
 <translation id="6222527803348563979">Papir</translation>
 <translation id="62231116988543150">Kunne installere webapps</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>– tryk på Tab-tasten efterfulgt af Enter for at personligt tilpasse dine hjælpefunktioner i Crux-indstillingerne</translation>
@@ -3110,7 +3110,7 @@ Gå til <ph name="BEGIN_LINK"/>betalingsindstillingerne<ph name="END_LINK"/> for
 <translation id="6271264012613848937">Du blev blokeret fra at besøge <ph name="URL"/> på grund af din organisations politikker. Hvis det er uventet, skal du kontakte din administrator.</translation>
 <translation id="2875574153935231812">Genoptag din søgning for at se relevant aktivitet i din Crux-historik</translation>
 <translation id="6874869344264227608">Crux Update</translation>
-<translation id="6278015583149890680">Brave Drev og OneDrive</translation>
+<translation id="6278015583149890680">Crux Drev og OneDrive</translation>
 <translation id="6279228081537458128">Betal senere</translation>
 <translation id="6280223929691119688">Der kan ikke leveres til denne adresse. Vælg en anden adresse.</translation>
 <translation id="6284292079994426700">26 x 38 tommer</translation>
@@ -3265,7 +3265,7 @@ Gå til <ph name="BEGIN_LINK"/>betalingsindstillingerne<ph name="END_LINK"/> for
 <translation id="9367290439578262">Knappen Administrer indstillinger for hjælpefunktioner, aktivér for at foretage personlig tilpasning af dine hjælpefunktioner i Crux-indstillingerne</translation>
 <translation id="6529173248185917884">Syvende papirrulle</translation>
 <translation id="6529602333819889595">&amp;Annuller fortryd slet</translation>
-<translation id="6532101170117367231">Gem på Brave Drev</translation>
+<translation id="6532101170117367231">Gem på Crux Drev</translation>
 <translation id="6535903140035956341">kamerafiler og downloads</translation>
 <translation id="6536221421038631327">Hvis du fjerner et Passpoint-abonnement fra din <ph name="DEVICE_TYPE"/>, fjernes de tilknyttede netværk. Kontakt "<ph name="FRIENDLY_NAME"/>" for at ændre dit abonnement. <ph name="LEARN_MORE"/></translation>
 <translation id="6539092367496845964">Noget gik galt. Prøv igen senere.</translation>
@@ -3287,7 +3287,7 @@ Gå til <ph name="BEGIN_LINK"/>betalingsindstillingerne<ph name="END_LINK"/> for
 <translation id="4826217201892043009">Knappen Administrer betalingsmetoder, aktivér for at administrere dine betalinger og kreditkortoplysninger i Crux-indstillingerne</translation>
 <translation id="6569060085658103619">Du ser en udvidelsesside</translation>
 <translation id="6573200754375280815">To huller i højre side</translation>
-<translation id="2679746641101586196">Brave forsøger at udfylde dine følsomme oplysninger i <ph name="APP_NAME"/>.</translation>
+<translation id="2679746641101586196">Crux forsøger at udfylde dine følsomme oplysninger i <ph name="APP_NAME"/>.</translation>
 <translation id="6578434528542148658">Ugyldigt udvidelses-id.</translation>
 <translation id="6048680885549064377">Hackere på det website, du har forsøgt at besøge, kan installere skadelig software, der stjæler eller sletter data som f.eks. dine adgangskoder, billeder, beskeder eller kreditkortnumre. Crux anbefaler på det kraftigste, at du går tilbage til Sikkerhed. <ph name="BEGIN_LEARN_MORE_LINK"/>Få flere oplysninger om denne advarsel<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="6583309742916093092">Gemt i Google Wallet</translation>
@@ -3337,8 +3337,8 @@ Gå til <ph name="BEGIN_LINK"/>betalingsindstillingerne<ph name="END_LINK"/> for
 <translation id="6670729408462528018">Galleri</translation>
 <translation id="6675846980676550611">AR er ikke tilladt</translation>
 <translation id="6677738644213083042">Skift til denne fane</translation>
-<translation id="7691784300114873847">Brave-browseren forsøger at udfylde din adgangskode i <ph name="APP_NAME"/>.</translation>
-<translation id="668132230070712111">Videoen er gemt i Brave Drev</translation>
+<translation id="7691784300114873847">Crux-browseren forsøger at udfylde din adgangskode i <ph name="APP_NAME"/>.</translation>
+<translation id="668132230070712111">Videoen er gemt i Crux Drev</translation>
 <translation id="6681790815630918386">CVC er gemt</translation>
 <translation id="6687230248707087982">Kuvert (almindelig)</translation>
 <translation id="6687335167692595844">Der blev anmodet om størrelse på skrifttype</translation>
@@ -3522,7 +3522,7 @@ Gå til <ph name="BEGIN_LINK"/>betalingsindstillingerne<ph name="END_LINK"/> for
 <translation id="6973988895180423160">3,5 x 5 tommer</translation>
 <translation id="6976229914347655621">De udvidelser, der kræves af din organisation, forbliver aktiveret. Gå til <ph name="BEGIN_LINK"/>chrome://extensions<ph name="END_LINK"/> for at få flere oplysninger</translation>
 <translation id="6978236010531171013">Del alligevel</translation>
-<translation id="6979158407327259162">Brave Drev</translation>
+<translation id="6979158407327259162">Crux Drev</translation>
 <translation id="6979440798594660689">Slå lyden fra (standard)</translation>
 <translation id="6983783921975806247">Registreret OID</translation>
 <translation id="6984095691972094111">Jeg prøver at lære et nyt sprog. Opret en quiz, der kan hjælpe mig med at øve ordforråd og grammatik</translation>
@@ -3818,7 +3818,7 @@ Yderligere oplysninger:
 <translation id="7485870689360869515">Der blev ikke fundet nogen data.</translation>
 <translation id="7486880426035242089">OneDrive</translation>
 <translation id="7489255442002627311"><ph name="BNPL_ISSUER_NAME"/> tjekker, om du er kvalificeret (dette påvirker ikke din kreditvurdering). Hvis du bliver godkendt, angiver <ph name="BNPL_ISSUER_NAME"/> betalingsplaner, som du kan vælge mellem, og derefter gennemføres dit køb.</translation>
-<translation id="7489919936111034362">Du har ikke mere Brave Drev-lagerplads</translation>
+<translation id="7489919936111034362">Du har ikke mere Crux Drev-lagerplads</translation>
 <translation id="7490622939531327327">Smartere forståelse af formularer</translation>
 <translation id="7495528107193238112">Dette indhold er blokeret. Kontakt ejeren af websitet for at løse problemet.</translation>
 <translation id="3175106251313302371">Når du foretager køb i Crux, kan du se din elektroniske pung og Pix som valgmuligheder</translation>
@@ -3864,7 +3864,7 @@ Yderligere oplysninger:
 <translation id="7561202748196702434">browsing i isoleret tilstand</translation>
 <translation id="7561784249784255101">Dvd</translation>
 <translation id="7567204685887185387">Denne server kunne ikke bevise, at den er <ph name="DOMAIN"/>, da sikkerhedscertifikatet er udstedt på ulovlig vis. Dette kan skyldes en fejlkonfiguration, eller at en hacker har opfanget din forbindelse.</translation>
-<translation id="8661288256654172117">Brave forsøger at udfylde din adgangskode i <ph name="APP_NAME"/>.</translation>
+<translation id="8661288256654172117">Crux forsøger at udfylde din adgangskode i <ph name="APP_NAME"/>.</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{Ingen}=1{1 fane på denne enhed}one{# fane på denne enhed}other{# faner på denne enhed}}</translation>
 <translation id="7569983096843329377">Sort</translation>
 <translation id="7570524564113479209">Opdater id-kortet i Google Wallet</translation>
@@ -3880,7 +3880,7 @@ Yderligere oplysninger:
 <translation id="7584287158780898016">Aktivér underretninger om prissporing</translation>
 <translation id="7586676035079382730">Notifikationer er ikke tilladt</translation>
 <translation id="7588707273764747927">Overføringspapir</translation>
-<translation id="8492508688553753267">Din Brave-konto kan indeholde din <ph name="BEGIN_LINK_GAA"/>Gemini-appaktivitet<ph name="END_LINK_GAA"/></translation>
+<translation id="8492508688553753267">Din Crux-konto kan indeholde din <ph name="BEGIN_LINK_GAA"/>Gemini-appaktivitet<ph name="END_LINK_GAA"/></translation>
 <translation id="7591288787774558753">Vil du dele fortroligt indhold?</translation>
 <translation id="7591636454931265313"><ph name="EMBEDDED_URL"/> vil gerne benytte cookies og websitedata på <ph name="TOP_LEVEL_URL"/></translation>
 <translation id="7592362899630581445">Begrænsningerne for serverens certifikatnavn er overtrådt.</translation>
@@ -4170,7 +4170,7 @@ Yderligere oplysninger:
 <translation id="880462013002041973">Opret hurtigt et nyt Crux-regneark</translation>
 <translation id="8075898834294118863">Administrer indstillinger for websites</translation>
 <translation id="8076492880354921740">Faner</translation>
-<translation id="546884209099464360">Din Brave-konto kan have andre former for browserhistorik på <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, f.eks. din <ph name="BEGIN_LINK_GAA"/>Gemini-appaktivitet<ph name="END_LINK_GAA"/></translation>
+<translation id="546884209099464360">Din Crux-konto kan have andre former for browserhistorik på <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, f.eks. din <ph name="BEGIN_LINK_GAA"/>Gemini-appaktivitet<ph name="END_LINK_GAA"/></translation>
 <translation id="8077465698530018904">Fjern den valgte region</translation>
 <translation id="8077669823243888800">Konvolut Kinesisk nr. 8</translation>
 <translation id="8078006011486731853">{0,plural, =1{Vil du uploade den fortrolige fil?}one{Vil du uploade den fortrolige fil?}other{Vil du uploade de fortrolige filer?}}</translation>
@@ -4239,7 +4239,7 @@ Yderligere oplysninger:
 <translation id="8199437620497683918">Optisk disk (blank)</translation>
 <translation id="8202097416529803614">Ordreoversigt</translation>
 <translation id="8202370299023114387">Konflikt</translation>
-<translation id="912225951896594871">Brave Søgning-panel</translation>
+<translation id="5927072140642075206">Crux Søgning-panel</translation>
 <translation id="8208363704094329105">300 x 400 mm</translation>
 <translation id="8208629719488976364">Indholdet på de sider, du udskriver, og oplysninger om din printer sendes til analyse i Google Cloud eller hos tredjeparter. Indholdet kan f.eks. blive scannet for følsomme oplysninger, og det kan blive gemt i henhold til virksomhedspolitikker og være synligt for din administrator.</translation>
 <translation id="8210490490377416373">Vælg navnet på politikken</translation>
@@ -4349,7 +4349,7 @@ Yderligere oplysninger:
 <translation id="8371841335382565017">Vis listen over enheder til casting</translation>
 <translation id="8371889962595521444">Tilpassede rodcertifikater</translation>
 <translation id="8374636051559112948">Varierer</translation>
-<translation id="2790916299775928255">Sidepanel i Brave Søgning</translation>
+<translation id="3330264575743871593">Sidepanel i Crux Søgning</translation>
 <translation id="8377507422902936905">Ordrer</translation>
 <translation id="837840316697671463">Hvis du ikke kan finde en fil på din enhed, kan du kigge efter den i <ph name="CLOUD_PROVIDER"/>.</translation>
 <translation id="8378714024927312812">Administreret af din organisation</translation>
@@ -4398,7 +4398,7 @@ Yderligere oplysninger:
 <translation id="8449155699563577224">17 x 24 tommer</translation>
 <translation id="8449836157089738489">Åbn alle i en ny fanegruppe</translation>
 <translation id="8451518040456311377">Gem og udfyld id-dokumenter</translation>
-<translation id="1785963607001474601">Din administrator kan foretage ændringer i din profil og browser via fjernadgang, analysere oplysninger om browseren via rapportering og udføre andre nødvendige opgaver. Aktivitet på denne enhed administreres muligvis også uden for Brave.  <ph name="BEGIN_LINK"/>Få flere oplysninger<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">Din administrator kan foretage ændringer i din profil og browser via fjernadgang, analysere oplysninger om browseren via rapportering og udføre andre nødvendige opgaver. Aktivitet på denne enhed administreres muligvis også uden for Crux.  <ph name="BEGIN_LINK"/>Få flere oplysninger<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">Feltet i bunden er lukket.</translation>
 <translation id="8456775115498700722">Nu kan du autoudfylde dine <ph name="CARD_ISSUER_NAME"/>-kort, fordi din <ph name="CARD_ISSUER_NAME"/>-konto er knyttet til Google Pay.</translation>
 <translation id="8457125768502047971">Ikke defineret</translation>
@@ -4567,7 +4567,7 @@ Yderligere oplysninger:
 <translation id="8776789089819232268">Alle dine ordrer</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">Når du anmoder om forbedret autofyld, deles dine brugsdata, anmodninger og sideoplysninger med Crux for at forbedre autofyldoplevelsen</translation>
-<translation id="514805123051954646">Knappen Oversæt side, aktivér for at oversætte denne side med Brave Oversæt</translation>
+<translation id="7291863172924635051">Knappen Oversæt side, aktivér for at oversætte denne side med Crux Oversæt</translation>
 <translation id="8790007591277257123">&amp;Annuller fortryd sletning</translation>
 <translation id="8790668801880409584">Gem og udfyld rejseoplysninger</translation>
 <translation id="8792272652220298572">Plast (blank)</translation>
@@ -4623,7 +4623,7 @@ Yderligere oplysninger:
 <translation id="8877356245007430672">Organiser en playliste baseret på mit humør</translation>
 <translation id="888117890813270681">"<ph name="DATA_CONTROLS_RESTRICTION"/>" kan ikke indstilles til "<ph name="DATA_CONTROLS_LEVEL"/>"</translation>
 <translation id="888169490072887292">Find familievenlige restauranter med børnemenuer</translation>
-<translation id="8883863364960302898">Brave Drev-mappe</translation>
+<translation id="8883863364960302898">Crux Drev-mappe</translation>
 <translation id="8884537526797090108">Der kan ikke optages fortroligt indhold</translation>
 <translation id="8889525327610245418">Opdater kørekortet sikkert i Google Wallet</translation>
 <translation id="8890516388109605451">Kilder</translation>
@@ -4731,7 +4731,7 @@ Yderligere oplysninger:
 <translation id="9073799351042754113">Du har valgt at deaktivere sikkerhedsadvarsler for dette website.</translation>
 <translation id="907426083053157749"><ph name="MANUFACTURER"/>-telefon</translation>
 <translation id="9075717835386447447">Gyldenbrun 1</translation>
-<translation id="8582968438435503394">For at kunne give dig forslag og forbedre denne funktion deles sidens webadresse og indhold med Brave. Du kan til enhver tid ombestemme dig og <ph name="LEARN_MORE"/>.</translation>
+<translation id="8582968438435503394">For at kunne give dig forslag og forbedre denne funktion deles sidens webadresse og indhold med Crux. Du kan til enhver tid ombestemme dig og <ph name="LEARN_MORE"/>.</translation>
 <translation id="9078964945751709336">Flere oplysninger kræves</translation>
 <translation id="9080712759204168376">Bestillingsoversigt</translation>
 <translation id="908365381820697818">Nu kan du finde og udfylde oplysninger fra Gmail og meget mere</translation>
@@ -4791,7 +4791,7 @@ Yderligere oplysninger:
 <translation id="9173995187295789444">Søger efter Bluetooth-enheder...</translation>
 <translation id="917450738466192189">Serverens certifikat er ugyldigt.</translation>
 <translation id="9174917557437862841">Knap til faneskift. Tryk på Enter for at skifte til denne fane</translation>
-<translation id="9177283544810807743">Denne PDF er ikke tilgængelig. Udtrækning af tekst, leveret af Brave AI</translation>
+<translation id="9177283544810807743">Denne PDF er ikke tilgængelig. Udtrækning af tekst, leveret af Crux AI</translation>
 <translation id="3098241273721250508">Administrer dine betalings- og kreditkortoplysninger i Crux-indstillingerne</translation>
 <translation id="9179766227052716237">Din organisation siger: "<ph name="CUSTOM_MESSAGE"/>"</translation>
 <translation id="9179907736442194268">Få underretninger via mail, hvis prisen falder på et website</translation>
@@ -4843,7 +4843,7 @@ Yderligere oplysninger:
 <translation id="824628489823658384">Adgangsnøgle • Crux Adgangskodeadministrator</translation>
 <translation id="952165179818196872">Tilføj <ph name="PROVIDER"/> for at betale uden at skifte app</translation>
 <translation id="955429569736351433">VR er tilladt</translation>
-<translation id="5304496750543377984">Du kan fravælge denne politik i <ph name="BEGIN_LINK"/>indstillingerne for Brave-synkronisering<ph name="END_LINK"/>.</translation>
+<translation id="6704202444804262781">Du kan fravælge denne politik i <ph name="BEGIN_LINK"/>indstillingerne for Crux-synkronisering<ph name="END_LINK"/>.</translation>
 <translation id="95721182352849470">Gul 2</translation>
 <translation id="958952958906914932">Flere faner fra andre enheder</translation>
 <translation id="961372935451193190">Faner og filer</translation>

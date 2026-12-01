@@ -3,10 +3,10 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/webui/untrusted_sanitized_image_source.h"
+#include "crux/browser/ui/webui/untrusted_sanitized_image_source.h"
 
 #include "base/memory/scoped_refptr.h"
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
 #include "chrome/test/base/testing_profile.h"
 #include "content/public/test/browser_task_environment.h"
 #include "services/network/public/cpp/weak_wrapper_shared_url_loader_factory.h"
@@ -32,7 +32,7 @@ class UntrustedSanitizedImageSourceTest : public testing::Test {
 TEST_F(UntrustedSanitizedImageSourceTest, AllowsListedUntrustedOrigins) {
   for (const char* origin : {
            "chrome-untrusted://leo-ai-conversation-entries",
-#if BUILDFLAG(ENABLE_BRAVE_WALLET)
+#if BUILDFLAG(ENABLE_CRUX_WALLET)
            "chrome-untrusted://market-display",
            "chrome-untrusted://nft-display",
 #endif

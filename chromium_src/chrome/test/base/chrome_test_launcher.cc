@@ -5,13 +5,13 @@
 
 #include "chrome/test/base/chrome_test_launcher.h"
 
-#include "brave/app/brave_main_delegate.h"
-#include "brave/renderer/brave_content_renderer_client.h"
-#include "brave/utility/brave_content_utility_client.h"
+#include "crux/app/crux_main_delegate.h"
+#include "crux/renderer/crux_content_renderer_client.h"
+#include "crux/utility/crux_content_utility_client.h"
 
-#define ChromeContentRendererClient BraveContentRendererClient
-#define ChromeContentUtilityClient BraveContentUtilityClient
-#define ChromeMainDelegate BraveMainDelegate
+#define ChromeContentRendererClient CruxContentRendererClient
+#define ChromeContentUtilityClient CruxContentUtilityClient
+#define ChromeMainDelegate CruxMainDelegate
 #include <chrome/test/base/chrome_test_launcher.cc>
 #undef ChromeMainDelegate
 #undef ChromeContentUtilityClient

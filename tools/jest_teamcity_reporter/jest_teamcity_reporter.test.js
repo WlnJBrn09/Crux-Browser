@@ -35,13 +35,13 @@ describe('TeamcityReporter', () => {
       const test = {
         context: {
           config: {
-            cwd: '/brave/tools/jest_teamcity_reporter',
+            cwd: '/crux/tools/jest_teamcity_reporter',
           },
         },
       }
 
       const testFileResult = {
-        testFilePath: '/brave/tools/jest_teamcity_reporter/example.test.js',
+        testFilePath: '/crux/tools/jest_teamcity_reporter/example.test.js',
         testResults: [
           {
             ancestorTitles: ['Group 1:'],
@@ -103,13 +103,13 @@ describe('TeamcityReporter', () => {
       const test = {
         context: {
           config: {
-            cwd: '/brave/tools/jest_teamcity_reporter',
+            cwd: '/crux/tools/jest_teamcity_reporter',
           },
         },
       }
 
       const testFileResult = {
-        testFilePath: '/brave/tools/jest_teamcity_reporter/example.test.js',
+        testFilePath: '/crux/tools/jest_teamcity_reporter/example.test.js',
         testResults: [],
         testExecError: new Error('Test execution error'),
         failureMessage: 'Test failed',
@@ -139,13 +139,13 @@ describe('TeamcityReporter', () => {
       const test = {
         context: {
           config: {
-            cwd: '/brave/tools/jest_teamcity_reporter',
+            cwd: '/crux/tools/jest_teamcity_reporter',
           },
         },
       }
 
       const testFileResult = {
-        testFilePath: '/brave/tools/jest_teamcity_reporter/example.test.js',
+        testFilePath: '/crux/tools/jest_teamcity_reporter/example.test.js',
         testResults: [],
         // Let's pretend Jest added another way of failing a test file which we
         // don't handle. This member is not part of the Jest test result schema.
@@ -161,13 +161,13 @@ describe('TeamcityReporter', () => {
       const test = {
         context: {
           config: {
-            cwd: '/brave/tools/jest_teamcity_reporter',
+            cwd: '/crux/tools/jest_teamcity_reporter',
           },
         },
       }
 
       const testFileResult = {
-        testFilePath: '/brave/tools/jest_teamcity_reporter/example.test.js',
+        testFilePath: '/crux/tools/jest_teamcity_reporter/example.test.js',
         testResults: [
           {
             ancestorTitles: ['Group.1'],
@@ -202,27 +202,27 @@ describe('TeamcityReporter', () => {
       const testCases = [
         {
           testFilePath:
-            'components/test/brave_new_tab_ui/state/gridSitesState_test.ts',
+            'components/test/crux_new_tab_ui/state/gridSitesState_test.ts',
           expectedPrefix:
-            'components.test.brave_new_tab_ui.state.gridSitesState_test.ts.Test',
+            'components.test.crux_new_tab_ui.state.gridSitesState_test.ts.Test',
         },
         {
           testFilePath:
-            'components/test/brave_new_tab_ui/state/gridSitesState_test@#$%...ts',
+            'components/test/crux_new_tab_ui/state/gridSitesState_test@#$%...ts',
           expectedPrefix:
-            'components.test.brave_new_tab_ui.state.gridSitesState_test__$_.ts.Test',
+            'components.test.crux_new_tab_ui.state.gridSitesState_test__$_.ts.Test',
         },
         {
           testFilePath:
-            '0components/test/brave_new_tab_ui/state/gridSitesState_test.ts',
+            '0components/test/crux_new_tab_ui/state/gridSitesState_test.ts',
           expectedPrefix:
-            '_0components.test.brave_new_tab_ui.state.gridSitesState_test.ts.Test',
+            '_0components.test.crux_new_tab_ui.state.gridSitesState_test.ts.Test',
         },
         {
           testFilePath:
-            'components\\test\\brave_new_tab_ui\\state\\gridSitesState_test.ts',
+            'components\\test\\crux_new_tab_ui\\state\\gridSitesState_test.ts',
           expectedPrefix:
-            'components.test.brave_new_tab_ui.state.gridSitesState_test.ts.Test',
+            'components.test.crux_new_tab_ui.state.gridSitesState_test.ts.Test',
         },
       ]
       for (const testCase of testCases) {

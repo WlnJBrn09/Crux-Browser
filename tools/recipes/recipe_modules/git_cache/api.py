@@ -10,7 +10,7 @@ import logging
 from pathlib import Path
 from typing import TYPE_CHECKING
 
-from PB.recipe_modules.brave.git_cache.properties import EnvProperties
+from PB.recipe_modules.crux.git_cache.properties import EnvProperties
 from recipe_api import RecipeApi
 from recipe_modules.git.api import RefKind
 

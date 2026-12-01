@@ -4,13 +4,13 @@ rubric: security
 severity: regression
 ---
 
-**Rule.** When Brave reverts an upstream change, it reverts all of it.
+**Rule.** When Crux reverts an upstream change, it reverts all of it.
 
-**Why.** The change may have a Java or build half that Brave didn't revert, and
-that half keeps the behaviour Brave meant to undo.
+**Why.** The change may have a Java or build half that Crux didn't revert, and
+that half keeps the behaviour Crux meant to undo.
 
-**How to check.** For each upstream change Brave reverts (patches and plasters
-that undo a commit, Brave commits titled "Revert"), read the upstream commit's
+**How to check.** For each upstream change Crux reverts (patches and plasters
+that undo a commit, Crux commits titled "Revert"), read the upstream commit's
 whole `--stat` and check each half.
 
 ## Examples

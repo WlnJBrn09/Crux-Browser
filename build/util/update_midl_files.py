@@ -8,7 +8,7 @@ import os
 import shutil
 import hashlib
 
-from brave_chromium_utils import wspath
+from crux_chromium_utils import wspath
 
 # Chromium compares pre-installed midl files and generated midl files from IDL
 # during the build to check integrity. Generated files during the build time and
@@ -19,7 +19,7 @@ from brave_chromium_utils import wspath
 
 
 def update_midl_files():
-    midl_dir = wspath("//brave/win_build_output/midl")
+    midl_dir = wspath("//crux/win_build_output/midl")
     with os.scandir(midl_dir) as entries:
         for entry in entries:
             if not entry.is_dir():

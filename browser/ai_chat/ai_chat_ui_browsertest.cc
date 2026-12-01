@@ -16,14 +16,14 @@
 #include "base/test/run_until.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/test/test_future.h"
-#include "brave/browser/ai_chat/ai_chat_service_factory.h"
-#include "brave/components/ai_chat/content/browser/ai_chat_tab_helper.h"
-#include "brave/components/ai_chat/content/browser/associated_web_contents_content.h"
-#include "brave/components/ai_chat/core/browser/constants.h"
-#include "brave/components/ai_chat/core/browser/types.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/constants/brave_paths.h"
-#include "brave/components/text_recognition/common/buildflags/buildflags.h"
+#include "crux/browser/ai_chat/ai_chat_service_factory.h"
+#include "crux/components/ai_chat/content/browser/ai_chat_tab_helper.h"
+#include "crux/components/ai_chat/content/browser/associated_web_contents_content.h"
+#include "crux/components/ai_chat/core/browser/constants.h"
+#include "crux/components/ai_chat/core/browser/types.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/constants/crux_paths.h"
+#include "crux/components/text_recognition/common/buildflags/buildflags.h"
 #include "build/build_config.h"
 #include "chrome/browser/pdf/pdf_extension_test_util.h"
 #include "chrome/browser/profiles/profile.h"
@@ -109,7 +109,7 @@ class AIChatUIBrowserTest : public InProcessBrowserTest {
     content::SetupCrossSiteRedirector(&https_server_);
 
     base::FilePath test_data_dir;
-    test_data_dir = base::PathService::CheckedGet(brave::DIR_TEST_DATA);
+    test_data_dir = base::PathService::CheckedGet(crux::DIR_TEST_DATA);
     test_data_dir = test_data_dir.AppendASCII(kEmbeddedTestServerDirectory);
     https_server_.ServeFilesFromDirectory(test_data_dir);
     https_server_.RegisterRequestHandler(
@@ -273,8 +273,8 @@ IN_PROC_BROWSER_TEST_F(AIChatUIBrowserTest, FetchPageContentPDF) {
 }
 
 IN_PROC_BROWSER_TEST_F(AIChatUIBrowserTest,
-                       FetchSearchQuerySummary_NotBraveSearchSERP) {
-  // Test non-brave search SERP URL, should return null result.
+                       FetchSearchQuerySummary_NotCruxSearchSERP) {
+  // Test non-crux search SERP URL, should return null result.
   NavigateURL(https_server_.GetURL("brave.com", "/search?q=query"));
   ASSERT_TRUE(content::ExecJs(GetActiveWebContents()->GetPrimaryMainFrame(),
                               "var meta = document.createElement('meta');"
@@ -382,7 +382,7 @@ class AIChatPDFOCRBrowserTest : public InProcessBrowserTest {
         screen_ai::GetComponentBinaryPathForTests().DirName());
 
     base::FilePath test_data_dir =
-        base::PathService::CheckedGet(brave::DIR_TEST_DATA);
+        base::PathService::CheckedGet(crux::DIR_TEST_DATA);
     https_server_.ServeFilesFromDirectory(
         test_data_dir.AppendASCII(kEmbeddedTestServerDirectory));
     https_server_.StartAcceptingConnections();

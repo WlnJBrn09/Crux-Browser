@@ -3,19 +3,19 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/local_ai/core/pref_names.h"
+#include "crux/components/local_ai/core/pref_names.h"
 
 #include "components/prefs/pref_registry_simple.h"
 
 namespace local_ai::prefs {
 
 void RegisterProfilePrefs(PrefRegistrySimple* registry) {
-  registry->RegisterBooleanPref(kBraveHistoryEmbeddingsEnabled, false);
+  registry->RegisterBooleanPref(kCruxHistoryEmbeddingsEnabled, false);
   registry->RegisterBooleanPref(kAskEnableOnDeviceSpeechModel, true);
 }
 
 void RegisterLocalStatePrefs(PrefRegistrySimple* registry) {
-  registry->RegisterBooleanPref(kBraveLocalAIEnabled, true);
+  registry->RegisterBooleanPref(kCruxLocalAIEnabled, true);
   registry->RegisterListPref(kHistoryEmbeddingsEnabledProfiles);
   registry->RegisterBooleanPref(kOnDeviceSpeechEnglishModelEnabled, false);
   registry->RegisterBooleanPref(kOnDeviceSpeechMultilingualModelEnabled, false);

@@ -8,8 +8,8 @@
 #include "base/compiler_specific.h"
 #include "base/notreached.h"
 #include "base/system/sys_info.h"
-#include "brave/components/brave_shields/core/common/farbling_prng.h"
-#include "brave/third_party/blink/renderer/core/farbling/brave_session_cache.h"
+#include "crux/components/crux_shields/core/common/farbling_prng.h"
+#include "crux/third_party/blink/renderer/core/farbling/crux_session_cache.h"
 #include "third_party/blink/renderer/core/execution_context/execution_context.h"
 #include "third_party/blink/renderer/core/frame/local_dom_window.h"
 #include "third_party/blink/renderer/core/frame/local_frame.h"
@@ -18,7 +18,7 @@
 
 namespace blink::probe {
 
-void ApplyBraveHardwareConcurrencyOverride(blink::ExecutionContext* context,
+void ApplyCruxHardwareConcurrencyOverride(blink::ExecutionContext* context,
                                            unsigned int* hardware_concurrency) {
   static constexpr unsigned kFakeMinProcessors = 4;
   static constexpr unsigned kFakeMaxProcessors = 8;
@@ -29,21 +29,21 @@ void ApplyBraveHardwareConcurrencyOverride(blink::ExecutionContext* context,
     return;
   }
   unsigned farbled_value = true_value;
-  switch (brave::GetBraveFarblingLevelFor(
-      context, ContentSettingsType::BRAVE_WEBCOMPAT_HARDWARE_CONCURRENCY,
-      BraveFarblingLevel::OFF)) {
-    case BraveFarblingLevel::OFF: {
+  switch (crux::GetCruxFarblingLevelFor(
+      context, ContentSettingsType::CRUX_WEBCOMPAT_HARDWARE_CONCURRENCY,
+      CruxFarblingLevel::OFF)) {
+    case CruxFarblingLevel::OFF: {
       break;
     }
-    case BraveFarblingLevel::MAXIMUM: {
+    case CruxFarblingLevel::MAXIMUM: {
       true_value = kFakeMaxProcessors;
       // "Maximum" behavior is "balanced" behavior but with a fake maximum,
       // so fall through here.
       [[fallthrough]];
     }
-    case BraveFarblingLevel::BALANCED: {
-      brave_shields::FarblingPRNG prng =
-          brave::BraveSessionCache::From(*context).MakePseudoRandomGenerator();
+    case CruxFarblingLevel::BALANCED: {
+      crux_shields::FarblingPRNG prng =
+          crux::CruxSessionCache::From(*context).MakePseudoRandomGenerator();
       farbled_value =
           kFakeMinProcessors + (prng() % (true_value + 1 - kFakeMinProcessors));
       break;
@@ -58,7 +58,7 @@ void ApplyBraveHardwareConcurrencyOverride(blink::ExecutionContext* context,
 
 #define userAgent userAgent_ChromiumImpl
 #define ApplyHardwareConcurrencyOverride                        \
-  ApplyBraveHardwareConcurrencyOverride(GetExecutionContext(),  \
+  ApplyCruxHardwareConcurrencyOverride(GetExecutionContext(),  \
                                         &hardware_concurrency); \
   probe::ApplyHardwareConcurrencyOverride
 
@@ -70,9 +70,9 @@ namespace blink {
 
 String NavigatorBase::userAgent() const {
   if (ExecutionContext* context = GetExecutionContext()) {
-    if (brave::IsStrictFingerprintingEnabled(
-            context, ContentSettingsType::BRAVE_WEBCOMPAT_USER_AGENT)) {
-      return brave::BraveSessionCache::From(*context).FarbledUserAgent(
+    if (crux::IsStrictFingerprintingEnabled(
+            context, ContentSettingsType::CRUX_WEBCOMPAT_USER_AGENT)) {
+      return crux::CruxSessionCache::From(*context).FarbledUserAgent(
           context->UserAgent());
     }
   }

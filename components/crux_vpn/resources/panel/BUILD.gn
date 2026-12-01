@@ -1,0 +1,41 @@
+# Copyright (c) 2021 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# you can obtain one at http://mozilla.org/MPL/2.0/.
+
+import("//crux/components/common/typescript.gni")
+import("//crux/resources/crux_grit.gni")
+import("//mojo/public/tools/bindings/mojom.gni")
+import("//tools/grit/repack.gni")
+
+transpile_web_ui("crux_vpn_panel_ui") {
+  output_module = false
+  entry_points = [ [
+        "crux_vpn_panel",
+        rebase_path("vpn_panel.tsx"),
+      ] ]
+  resource_name = "crux_vpn_panel"
+
+  imports_from = [ "//crux/components/crux_vpn/resources/panel/" ]
+
+  deps = [
+    "//crux/components/crux_vpn/common/mojom:mojom_js",
+    "//crux/components/crux_vpn/common/mojom:preprocess_mojo",
+    "//crux/components/resources:strings",
+  ]
+}
+
+pack_web_resources("crux_vpn_panel_generated") {
+  resource_name = "crux_vpn_panel"
+  output_dir = "$root_gen_dir/crux/components/crux_vpn/resources/panel"
+  deps = [ ":crux_vpn_panel_ui" ]
+}
+
+repack("resources") {
+  sources = [ "$root_gen_dir/crux/components/crux_vpn/resources/panel/crux_vpn_panel_generated.pak" ]
+
+  deps = [ ":crux_vpn_panel_generated" ]
+
+  output =
+      "$root_gen_dir/crux/components/crux_vpn/crux_vpn_panel_resources.pak"
+}

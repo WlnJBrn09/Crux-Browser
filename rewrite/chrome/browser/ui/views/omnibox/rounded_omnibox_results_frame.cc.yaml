@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |
-      Use the same corner radius as `BraveRoundedOmniboxResultsFrame`'s
+      Use the same corner radius as `CruxRoundedOmniboxResultsFrame`'s
       shadow border, instead of `kOmniboxExpandedRadius`, which other upstream
       views share.
     count: 2

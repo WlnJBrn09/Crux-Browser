@@ -11,7 +11,7 @@
 namespace content_settings {
 namespace {
 
-bool IsMorePermissive_BraveImpl(ContentSettingsType content_type,
+bool IsMorePermissive_CruxImpl(ContentSettingsType content_type,
                                 ContentSetting setting,
                                 ContentSetting initial_setting) {
   // These types have additional logic for OffTheRecord profiles to always
@@ -25,7 +25,7 @@ bool IsMorePermissive_BraveImpl(ContentSettingsType content_type,
           ContentSettingsType::NOTIFICATIONS,
           ContentSettingsType::PROTECTED_MEDIA_IDENTIFIER,
           ContentSettingsType::IDLE_DETECTION,
-          ContentSettingsType::BRAVE_HTTPS_UPGRADE,
+          ContentSettingsType::CRUX_HTTPS_UPGRADE,
       });
 
   const bool is_more_permissive = IsMorePermissive(setting, initial_setting);
@@ -43,7 +43,7 @@ bool IsMorePermissive_BraveImpl(ContentSettingsType content_type,
 }  // namespace content_settings
 
 #define IsMorePermissive(a, b) \
-  IsMorePermissive_BraveImpl(info_->website_settings_info()->type(), a, b)
+  IsMorePermissive_CruxImpl(info_->website_settings_info()->type(), a, b)
 
 #include <components/content_settings/core/browser/content_settings_info.cc>
 

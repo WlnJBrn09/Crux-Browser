@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ai_chat/content_agent_tool_provider.h"
+#include "crux/browser/ai_chat/content_agent_tool_provider.h"
 
 #include <memory>
 #include <string>
@@ -19,15 +19,15 @@
 #include "base/test/scoped_feature_list.h"
 #include "base/test/test_future.h"
 #include "base/values.h"
-#include "brave/browser/ai_chat/ai_chat_agent_profile_helper.h"
-#include "brave/components/ai_chat/core/browser/tools/tool.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/features.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/ai_chat/core/common/test_utils.h"
-#include "brave/components/constants/brave_paths.h"
-#include "brave/components/containers/buildflags/buildflags.h"
+#include "crux/browser/ai_chat/ai_chat_agent_profile_helper.h"
+#include "crux/components/ai_chat/core/browser/tools/tool.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/common/test_utils.h"
+#include "crux/components/constants/crux_paths.h"
+#include "crux/components/containers/buildflags/buildflags.h"
 #include "chrome/browser/actor/actor_keyed_service_factory.h"
 #include "chrome/browser/actor/actor_proto_conversion.h"
 #include "chrome/browser/actor/tab_observation_strategy.h"
@@ -52,12 +52,12 @@
 #include "url/url_constants.h"
 
 #if BUILDFLAG(ENABLE_CONTAINERS)
-#include "brave/browser/containers/containers_service_factory.h"
-#include "brave/components/containers/content/browser/storage_partition_utils.h"
-#include "brave/components/containers/core/browser/containers_service.h"
-#include "brave/components/containers/core/browser/temporary_container.h"
-#include "brave/components/containers/core/mojom/containers.mojom.h"
-#include "components/grit/brave_components_strings.h"
+#include "crux/browser/containers/containers_service_factory.h"
+#include "crux/components/containers/content/browser/storage_partition_utils.h"
+#include "crux/components/containers/core/browser/containers_service.h"
+#include "crux/components/containers/core/browser/temporary_container.h"
+#include "crux/components/containers/core/mojom/containers.mojom.h"
+#include "components/grit/crux_components_strings.h"
 #include "ui/base/l10n/l10n_util.h"
 #endif  // BUILDFLAG(ENABLE_CONTAINERS)
 
@@ -148,11 +148,11 @@ class ContentAgentToolProviderBrowserTest : public InProcessBrowserTest {
         "components/test/data");
     embedded_https_test_server().ServeFilesFromSourceDirectory(
         "components/test/data");
-    // Also serve Brave's test data (in addition to the default chrome/test/data
-    // handlers) so tests can load fixtures from //brave/test/data/leo. The
+    // Also serve Crux's test data (in addition to the default chrome/test/data
+    // handlers) so tests can load fixtures from //crux/test/data/leo. The
     // navigation tool only navigates to https:// URLs, so serve over https too.
     const base::FilePath leo_dir =
-        base::PathService::CheckedGet(brave::DIR_TEST_DATA).AppendASCII("leo");
+        base::PathService::CheckedGet(crux::DIR_TEST_DATA).AppendASCII("leo");
     embedded_test_server()->ServeFilesFromDirectory(leo_dir);
     embedded_https_test_server().ServeFilesFromDirectory(leo_dir);
     ASSERT_TRUE(embedded_test_server()->Start());

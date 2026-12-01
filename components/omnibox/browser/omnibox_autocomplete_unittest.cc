@@ -5,7 +5,7 @@
 
 #include <memory>
 
-#include "brave/components/omnibox/browser/brave_omnibox_prefs.h"
+#include "crux/components/omnibox/browser/crux_omnibox_prefs.h"
 #include "components/prefs/pref_service.h"
 #include "components/prefs/testing_pref_service.h"
 #include "testing/gtest/include/gtest/gtest.h"
@@ -14,7 +14,7 @@ class OmniboxAutocompleteUnitTest : public testing::Test {
  public:
   OmniboxAutocompleteUnitTest() {
     pref_service_ = std::make_unique<TestingPrefServiceSimple>();
-    omnibox::RegisterBraveProfilePrefs(pref_service_->registry());
+    omnibox::RegisterCruxProfilePrefs(pref_service_->registry());
   }
 
   PrefService* prefs() { return pref_service_.get(); }

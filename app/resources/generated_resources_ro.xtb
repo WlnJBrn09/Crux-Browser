@@ -187,7 +187,7 @@ Verifică parolele oricând în <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translati
 <translation id="1128591060186966949">Editează motorul de căutare</translation>
 <translation id="1129348283834595293">Cyberpunk</translation>
 <translation id="1129420403709586868">Afișează fotografiile și conținutul media de pe telefon</translation>
-<translation id="3124093716955985063">Întreabă Brave despre această imagine</translation>
+<translation id="3124093716955985063">Întreabă Crux despre această imagine</translation>
 <translation id="1129850422003387628">Gestionează aplicații</translation>
 <translation id="1130116586186908674">Creează o afișare împărțită</translation>
 <translation id="1130589222747246278"><ph name="WINDOW_TITLE"/> – parte a grupului <ph name="GROUP_NAME"/></translation>
@@ -225,7 +225,7 @@ Verifică parolele oricând în <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translati
 <translation id="2677077244135067027">Programul Protecție avansată Crux</translation>
 <translation id="1153802775114315167">Începe să folosești extensiile</translation>
 <translation id="1155816283571436363">Se conectează la telefon</translation>
-<translation id="3265387852639842086">Închide panoul lateral Căutare Brave</translation>
+<translation id="3265387852639842086">Închide panoul lateral Căutare Crux</translation>
 <translation id="1158080958325422608">Schimbă în majuscule</translation>
 <translation id="1313576820583665285">Gemini în Crux</translation>
 <translation id="1159879754517035595">Gestionează setările pentru extensii</translation>
@@ -243,7 +243,7 @@ Verifică parolele oricând în <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translati
 <translation id="1167008614036441342">Cardul a fost eliminat deoarece nu l-ai folosit recent</translation>
 <translation id="1168020859489941584">Se deschide în <ph name="TIME_REMAINING"/>...</translation>
 <translation id="1168704243733734901">Tema recentă <ph name="INDEX"/> din <ph name="SUBJECT"/> creată cu AI, în stil <ph name="STYLE"/>, cu starea de spirit <ph name="MOOD"/>.</translation>
-<translation id="3650394793235683541">Întreabă Brave despre pagina anterioară</translation>
+<translation id="3650394793235683541">Întreabă Crux despre pagina anterioară</translation>
 <translation id="116896278675803795">Setează schimbarea automată a limbii, astfel încât să corespundă conținutului selectat</translation>
 <translation id="1169496364218149825">{NUM_SITES,plural, =1{Examinarea s-a încheiat pentru un site}few{Examinarea s-a încheiat pentru {NUM_SITES} site-uri}other{Examinarea s-a încheiat pentru {NUM_SITES} de site-uri}}</translation>
 <translation id="1171515578268894665"><ph name="ORIGIN"/> vrea să se conecteze la un dispozitiv HID</translation>
@@ -252,7 +252,7 @@ Verifică parolele oricând în <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translati
 <translation id="1173332155861271669">Detalii despre furnizorul Passpoint</translation>
 <translation id="1173894706177603556">Redenumește</translation>
 <translation id="1174073918202301297">Comanda rapidă a fost adăugată</translation>
-<translation id="4720923867206970346">Conexiunea este întotdeauna sigură dacă Brave nu anunță contrariul</translation>
+<translation id="4720923867206970346">Conexiunea este întotdeauna sigură dacă Crux nu anunță contrariul</translation>
 <translation id="5406524350816866271">Accesează Crux</translation>
 <translation id="1175131936083782305">Administratorul a dezactivat această funcție.</translation>
 <translation id="1175277108283187866">Accesează un site sau începe o căutare în bara de adrese</translation>
@@ -264,7 +264,7 @@ Verifică parolele oricând în <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translati
 <translation id="1177548198167638471">Nu mai întreba</translation>
 <translation id="1177863135347784049">Personalizează</translation>
 <translation id="1178093605842850860">Are permisiunea să citească și să modifice acest site</translation>
-<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Se permite accesul la file pentru răspunsuri mai relevante.<ph name="END_BOLD"/> Brave folosește conținutul și adresa URL a filei deschise când începi un chat nou. Poți modifica oricând această setare.</translation>
+<translation id="2130013283534074693"><ph name="BEGIN_BOLD"/>Se permite accesul la file pentru răspunsuri mai relevante.<ph name="END_BOLD"/> Crux folosește conținutul și adresa URL a filei deschise când începi un chat nou. Poți modifica oricând această setare.</translation>
 <translation id="1178581264944972037">Întrerupe</translation>
 <translation id="117916940443676133">Cheia de securitate nu este protejată printr-un cod PIN. Pentru a gestiona datele de conectare, creează mai întâi un cod PIN.</translation>
 <translation id="1179400851034021914">Codul IBAN este nevalid</translation>
@@ -381,8 +381,8 @@ Verifică parolele oricând în <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translati
 <translation id="1264781984427545059">{NUM_SITES,plural, =1{Am găsit un site cu multe notificări}few{Am găsit {NUM_SITES} site-uri cu multe notificări}other{Am găsit {NUM_SITES} de site-uri cu multe notificări}}</translation>
 <translation id="1264956950255940376">Închide parțial ochiul stâng</translation>
 <translation id="1265094893042958831">Se generează sugestii pentru această pagină…</translation>
-<translation id="1220306721041152328">Aplicațiile și setările se vor sincroniza pe toate dispozitivele cu sistemul de operare Brave Flex pe care te-ai conectat folosind contul Brave. Pentru opțiunile de sincronizare a browserului, accesează <ph name="LINK_BEGIN"/>Setările Brave<ph name="LINK_END"/>.</translation>
-<translation id="1267081565119405990">După ce faci o captură de ecran sau cauți pe ecran, afișează mai multe acțiuni, cum ar fi adăugarea în Calendar, crearea de Documente Brave și multe altele.</translation>
+<translation id="1220306721041152328">Aplicațiile și setările se vor sincroniza pe toate dispozitivele cu sistemul de operare Crux Flex pe care te-ai conectat folosind contul Crux. Pentru opțiunile de sincronizare a browserului, accesează <ph name="LINK_BEGIN"/>Setările Crux<ph name="LINK_END"/>.</translation>
+<translation id="1267081565119405990">După ce faci o captură de ecran sau cauți pe ecran, afișează mai multe acțiuni, cum ar fi adăugarea în Calendar, crearea de Documente Crux și multe altele.</translation>
 <translation id="126710816202626562">Limba traducerii:</translation>
 <translation id="1267649802567297774">Imaginea generată <ph name="INDEX"/> din <ph name="SUBJECT"/>, în stil <ph name="STYLE"/>, cu starea de spirit <ph name="MOOD"/>.</translation>
 <translation id="126768002343224824">16x</translation>
@@ -507,7 +507,7 @@ Verifică parolele oricând în <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translati
 <translation id="1378613616312864539"><ph name="NAME"/> controlează această setare</translation>
 <translation id="1378715594598306389">Vezi mai multe file</translation>
 <translation id="1380028686461971526">Conectează-te automat la rețea</translation>
-<translation id="3390076845266164299">Vorbirea în <ph name="LANGUAGE"/> este trimisă către Brave spre procesare</translation>
+<translation id="3390076845266164299">Vorbirea în <ph name="LANGUAGE"/> este trimisă către Crux spre procesare</translation>
 <translation id="138181280295369883">Conectează-te pentru a-ți accesa informațiile salvate și altele pe toate dispozitivele</translation>
 <translation id="1382174183118245544">Numere ale cardurilor de credit</translation>
 <translation id="1383065744946263511">Fixează în bara de instrumente</translation>
@@ -515,7 +515,7 @@ Verifică parolele oricând în <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translati
 <translation id="1383597849754832576">Nu se pot descărca fișierele de redare în scris a vorbirii. Încearcă din nou mai târziu.</translation>
 <translation id="1383861834909034572">Se va deschide după finalizare</translation>
 <translation id="1383876407941801731">Caută</translation>
-<translation id="6782559435608225642">Oferă Brave Traducere pentru site-uri în alte limbi</translation>
+<translation id="8524475968826094866">Oferă Crux Traducere pentru site-uri în alte limbi</translation>
 <translation id="1384959399684842514">Descărcare întreruptă</translation>
 <translation id="1386966479075994683">Extinde filele</translation>
 <translation id="1388253969141979417">Au permisiunea de a folosi microfonul</translation>
@@ -676,7 +676,7 @@ Verifică parolele oricând în <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translati
 <translation id="151501797353681931">Importate din Safari</translation>
 <translation id="2105853210427947841">Ca să proiectezi folosind un cod, activează setările de sincronizare a browserului Crux</translation>
 <translation id="1521442365706402292">Gestionează certificatele</translation>
-<translation id="1521655867290435174">Foi de calcul Brave</translation>
+<translation id="1521655867290435174">Foi de calcul Crux</translation>
 <translation id="1521933835545997395">Conectat la telefonul Android</translation>
 <translation id="1523279371236772909">Afișat în ultima lună</translation>
 <translation id="1523978563989812243">Motoare pentru redarea vocală a textului</translation>
@@ -697,7 +697,7 @@ Verifică parolele oricând în <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translati
 <translation id="1535753739390684432">Ascultă un anumit text citit cu voce tare. Mai întâi, selectează pictograma Selectați și ascultați din partea de jos a ecranului, apoi evidențiază textul.</translation>
 <translation id="1536754031901697553">Se deconectează...</translation>
 <translation id="1536883206862903762">Astfel, extensiile se vor dezactiva și setările vor reveni la valorile prestabilite sigure. Filele, fișierele și cookie-urile vor fi păstrate. <ph name="LINK_BEGIN"/>Află mai multe<ph name="LINK_END"/></translation>
-<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Se permite accesul la file pentru răspunsuri mai relevante.<ph name="END_BOLD_1"/> Brave folosește conținutul și adresa URL a filei deschise când începi un chat nou. Poți modifica oricând această setare. <ph name="BEGIN_BOLD_2"/>Datele organizației tale sunt private și securizate.<ph name="END_BOLD_2"/> Nu se vor folosi pentru îmbunătățirea modelelor de AI generativ.</translation>
+<translation id="1492280160841369791"><ph name="BEGIN_BOLD_1"/>Se permite accesul la file pentru răspunsuri mai relevante.<ph name="END_BOLD_1"/> Crux folosește conținutul și adresa URL a filei deschise când începi un chat nou. Poți modifica oricând această setare. <ph name="BEGIN_BOLD_2"/>Datele organizației tale sunt private și securizate.<ph name="END_BOLD_2"/> Nu se vor folosi pentru îmbunătățirea modelelor de AI generativ.</translation>
 <translation id="1537254971476575106">Lupă de ecran complet</translation>
 <translation id="1538808328818992871">Trebuie să aibă cel puțin <ph name="MIN_LENGTH"/> caractere</translation>
 <translation id="1539248305642687917">Nu permite site-urilor să modifice intrările de la tastatură</translation>
@@ -866,7 +866,7 @@ Verifică parolele oricând în <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translati
 <translation id="165448107578581061">Gemini lucrează la activitatea ta...</translation>
 <translation id="1654580009054503925">Nu are permisiunea de a afișa solicitări</translation>
 <translation id="1656528038316521561">Opacitatea fundalului</translation>
-<translation id="4711067597921221305">Trimite automat statistici de utilizare și rapoarte de blocare la Brave pentru a contribui la îmbunătățirea <ph name="PRODUCT_NAME"/>.</translation>
+<translation id="4711067597921221305">Trimite automat statistici de utilizare și rapoarte de blocare la Crux pentru a contribui la îmbunătățirea <ph name="PRODUCT_NAME"/>.</translation>
 <translation id="1657937299377480641">Ca să te conectezi din nou pentru acces la resurse educaționale, solicită permisiunea unui părinte</translation>
 <translation id="1658424621194652532">Această pagină vă accesează microfonul.</translation>
 <translation id="1660405268563702784">Actualizare disponibilă pentru <ph name="APP_NAME"/></translation>
@@ -993,7 +993,7 @@ Verifică parolele oricând în <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translati
 <translation id="1763808908432309942">Se deschide într-o filă nouă</translation>
 <translation id="1764226536771329714">beta</translation>
 <translation id="1766575458646819543">Ai ieșit din ecranul complet</translation>
-<translation id="2780099046045177382">Salvează parolele în siguranță în Contul Brave și nu va mai trebui să le introduci niciodată</translation>
+<translation id="2780099046045177382">Salvează parolele în siguranță în Contul Crux și nu va mai trebui să le introduci niciodată</translation>
 <translation id="1767043563165955993">Folosește cu aplicații pentru Android</translation>
 <translation id="1767508543310534319">Redare vocală a punctuației</translation>
 <translation id="1768212860412467516">Trimite feedback pentru <ph name="EXPERIMENT_NAME"/></translation>
@@ -1165,7 +1165,7 @@ Verifică parolele oricând în <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translati
 <translation id="1892453608039100484">1. Dă clic pe <ph name="BUTTON_LABEL"/> mai jos
 2. Dă clic pe <ph name="BUTTON_2"/> în setările Windows</translation>
 <translation id="1895658205118569222">Închideți</translation>
-<translation id="1896353439080510710">Conversațiile sunt examinate și folosite pentru a îmbunătăți Brave AI. Gemini este un AI și poate să facă greșeli. Poți să <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>gestionezi activitatea<ph name="END_LINK_MANAGE_ACTIVITY"/>, inclusiv informațiile despre locație. <ph name="BEGIN_LINK_LEARN_MORE"/>Află mai multe despre alegerile tale<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="1896353439080510710">Conversațiile sunt examinate și folosite pentru a îmbunătăți Crux AI. Gemini este un AI și poate să facă greșeli. Poți să <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>gestionezi activitatea<ph name="END_LINK_MANAGE_ACTIVITY"/>, inclusiv informațiile despre locație. <ph name="BEGIN_LINK_LEARN_MORE"/>Află mai multe despre alegerile tale<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="1897120393475391208">Folosește o parolă puternică</translation>
 <translation id="1897860317037652061">Scanarea nu a reușit</translation>
 <translation id="1898804291554630487">Întreabă despre această pagină</translation>
@@ -1206,7 +1206,7 @@ Verifică parolele oricând în <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translati
 <translation id="192494336144674234">Deschide cu</translation>
 <translation id="1925017091976104802">Apasă pe <ph name="MODIFIER_KEY_DESCRIPTION"/> pentru a insera</translation>
 <translation id="1925021887439448749">Introdu adresa web personalizată</translation>
-<translation id="8049922435917813862">Începând cu luna decembrie 2022, versiunile vechi ale aplicațiilor Brave nu se vor mai deschide pe dispozitivele Windows. Poți verifica dacă există o nouă versiune disponibilă.</translation>
+<translation id="8049922435917813862">Începând cu luna decembrie 2022, versiunile vechi ale aplicațiilor Crux nu se vor mai deschide pe dispozitivele Windows. Poți verifica dacă există o nouă versiune disponibilă.</translation>
 <translation id="1925907592956229423">Nu a funcționat?</translation>
 <translation id="1926339101652878330">Aceste setări sunt controlate de politica de companie. Pentru mai multe informații, contactează administratorul.</translation>
 <translation id="1926887872692564784">Cursor</translation>
@@ -1255,7 +1255,7 @@ Verifică parolele oricând în <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translati
 <translation id="1956167375087861299">Nu au permisiunea de a folosi identificatori pentru a reda conținut protejat</translation>
 <translation id="1956390763342388273">Vor fi încărcate toate fișierele din „<ph name="FOLDER_PATH"/>”. Fă acest lucru doar dacă ai încredere în site.</translation>
 <translation id="1956890443345590119">{NUM_EXTENSIONS,plural, =1{O extensie examinată}few{{NUM_EXTENSIONS} extensii examinate}other{{NUM_EXTENSIONS} de extensii examinate}}</translation>
-<translation id="2359369082067086431">Întreabă Brave despre fila anterioară</translation>
+<translation id="2359369082067086431">Întreabă Crux despre fila anterioară</translation>
 <translation id="1959421829481337178">Introdu codul de activare oferit de operatorul tău.</translation>
 <translation id="1960211333621141174">Stâncă</translation>
 <translation id="1962356719152496092">Personalizează aici comanda rapidă de la tastatură</translation>
@@ -1349,7 +1349,7 @@ Verifică parolele oricând în <ph name="GOOGLE_PASSWORD_MANAGER"/>.</translati
 <translation id="2031487800375552010">Cu ajutorul abilităților, poți să refolosești cu ușurință solicitările pentru activități repetitive</translation>
 <translation id="2031914984822377766">Adaugă <ph name="LINK_BEGIN"/>limbile preferate pentru site-uri<ph name="LINK_END"/>. Prima limbă din listă va fi folosită pentru traduceri.</translation>
 <translation id="2034346955588403444">Adaugă altă rețea Wi-Fi</translation>
-<translation id="2037445849770872822">S-a configurat supravegherea pentru acest Cont Brave. Ca să configurezi în continuare controlul parental, selectează Continuă.
+<translation id="2037445849770872822">S-a configurat supravegherea pentru acest Cont Crux. Ca să configurezi în continuare controlul parental, selectează Continuă.
 
 Altfel, deconectează-te acum, pentru ca modificările din cont să se reflecte pe acest dispozitiv.
 
@@ -1381,7 +1381,7 @@ Poți gestiona setările contului dacă instalezi aplicația Family Link pe disp
 <translation id="2061366302742593739">Nimic de afișat</translation>
 <translation id="206308717637808771">Șterge datele când închizi toate ferestrele. Datele sunt tratate la fel ca site-ul pe care îl accesezi</translation>
 <translation id="2066700471214517561">Microfon cu formarea fasciculului, astfel încât persoana care folosește Chromebookul să se audă clar.</translation>
-<translation id="2067778293100584091">Accesează Portofelul Brave ca să gestionezi <ph name="BEGIN_LINK1"/>datele și preferințele de confidențialitate<ph name="END_LINK1"/> sau <ph name="BEGIN_LINK2"/>metodele de plată<ph name="END_LINK2"/> și <ph name="BEGIN_LINK3"/>permisele<ph name="END_LINK3"/>, cum ar fi cardurile de fidelitate, actele de identitate și ofertele</translation>
+<translation id="2067778293100584091">Accesează Portofelul Crux ca să gestionezi <ph name="BEGIN_LINK1"/>datele și preferințele de confidențialitate<ph name="END_LINK1"/> sau <ph name="BEGIN_LINK2"/>metodele de plată<ph name="END_LINK2"/> și <ph name="BEGIN_LINK3"/>permisele<ph name="END_LINK3"/>, cum ar fi cardurile de fidelitate, actele de identitate și ofertele</translation>
 <translation id="2068581968816126410">Folosește marcajele pe toate dispozitivele</translation>
 <translation id="2069020119963193894">Dimen&amp;siune</translation>
 <translation id="2071393345806050157">Niciun fișier jurnal local.</translation>
@@ -1469,7 +1469,7 @@ Poți gestiona setările contului dacă instalezi aplicația Family Link pe disp
 <translation id="2139919072249842737">Butonul Configurează</translation>
 <translation id="2140788884185208305">Buna funcționare a bateriei</translation>
 <translation id="2142328300403846845">Deschide linkul ca</translation>
-<translation id="7156117418108654782">Activează <ph name="LINK1_BEGIN"/>Sincronizarea Crux<ph name="LINK1_END"/> pentru a vedea filele Crux recente. <ph name="LINK2_BEGIN"/>Află mai multe<ph name="LINK2_END"/></translation>
+<translation id="9115204715486011718">Activează <ph name="LINK1_BEGIN"/>Sincronizarea Crux<ph name="LINK1_END"/> pentru a vedea filele Crux recente. <ph name="LINK2_BEGIN"/>Află mai multe<ph name="LINK2_END"/></translation>
 <translation id="2142826581348795579">Grup de file nefocalizat</translation>
 <translation id="2143089736086572103">Vizibilă pentru unele persoane de contact</translation>
 <translation id="2143765403545170146">Afișează întotdeauna bara de instrumente în modul Ecran complet</translation>
@@ -1483,7 +1483,7 @@ Poți gestiona setările contului dacă instalezi aplicația Family Link pe disp
 <translation id="2146263598007866206">Site-urile pot descărca automat fișierele conexe împreună pentru a te ajuta să economisești timp</translation>
 <translation id="2147218225094845757">Ascunde panoul lateral</translation>
 <translation id="2147282432401652483">tasta Command</translation>
-<translation id="2147402320887035428">Fișierul poate fi un program malware.<ph name="LINE_BREAK"/>Navigarea sigură Brave verifică dacă fișierul este nesigur. De obicei, scanarea durează câteva secunde.</translation>
+<translation id="2147402320887035428">Fișierul poate fi un program malware.<ph name="LINE_BREAK"/>Navigarea sigură Crux verifică dacă fișierul este nesigur. De obicei, scanarea durează câteva secunde.</translation>
 <translation id="2147584561902725329">Ultima executare a activităților periodice:</translation>
 <translation id="2148212683005708350"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="MODIFIER_THREE"/> + <ph name="KEY"/></translation>
 <translation id="2148219725039824548">Eroare la montarea dispozitivului de stocare în rețea. Dispozitivul indicat nu a fost găsit în rețea.</translation>
@@ -1758,7 +1758,7 @@ Poți gestiona setările contului dacă instalezi aplicația Family Link pe disp
 <translation id="2359345697448000899">Gestionați extensiile făcând clic pe Extensii în meniul Instrumente.</translation>
 <translation id="2359808026110333948">Continuă</translation>
 <translation id="2360047907847684514">Optimizează browserul cu extensii și teme</translation>
-<translation id="5184079355364489096">Pentru a obține un rezumat al paginii, căutări similare și alte informații utile despre această pagină, selectează butonul din panoul lateral Căutare Brave din bara de instrumente</translation>
+<translation id="5184079355364489096">Pentru a obține un rezumat al paginii, căutări similare și alte informații utile despre această pagină, selectează butonul din panoul lateral Căutare Crux din bara de instrumente</translation>
 <translation id="236117173274098341">Optimizează</translation>
 <translation id="2361340419970998028">Se trimite feedbackul...</translation>
 <translation id="236141728043665931">Blocați întotdeauna accesul la microfon</translation>
@@ -1876,7 +1876,7 @@ Poți gestiona setările contului dacă instalezi aplicația Family Link pe disp
 <translation id="2457246892030921239"><ph name="APP_NAME"/> dorește să copieze fișiere din <ph name="VOLUME_NAME"/>.</translation>
 <translation id="2457842160081795172">Folosești canalul <ph name="CHANNEL_NAME"/></translation>
 <translation id="2458379781610688953">Actualizează contul, <ph name="EMAIL"/></translation>
-<translation id="5926798067502023280">Se permite accesul la file pentru răspunsuri mai relevante. Brave folosește conținutul și adresa URL a filei deschise când începi un chat nou. Poți modifica oricând această setare. Datele organizației tale sunt private și securizate. Nu se vor folosi pentru îmbunătățirea modelelor de AI generativ.</translation>
+<translation id="5926798067502023280">Se permite accesul la file pentru răspunsuri mai relevante. Crux folosește conținutul și adresa URL a filei deschise când începi un chat nou. Poți modifica oricând această setare. Datele organizației tale sunt private și securizate. Nu se vor folosi pentru îmbunătățirea modelelor de AI generativ.</translation>
 <translation id="2459703812219683497">S-a detectat un cod de activare</translation>
 <translation id="2459706890611560967">Reia proiectarea filei pe <ph name="DEVICE_NAME"/></translation>
 <translation id="245979889539926662">Trimite o captură de ecran</translation>
@@ -1993,7 +1993,7 @@ Poți gestiona setările contului dacă instalezi aplicația Family Link pe disp
 <translation id="2530166226437958497">Remedierea erorilor</translation>
 <translation id="2532144599248877204">Extinde autonomia bateriei, păstrând bateria la aproximativ 80 %. Bateria se va încărca deplin înainte să o deconectezi de la sursa de alimentare.</translation>
 <translation id="2532146950330687938">Se pregătește dispozitivul...</translation>
-<translation id="2532198298278778531">Gestionează DNS-ul securizat în setările sistemului de operare Brave Flex</translation>
+<translation id="2532198298278778531">Gestionează DNS-ul securizat în setările sistemului de operare Crux Flex</translation>
 <translation id="2532589005999780174">Mod de contrast ridicat</translation>
 <translation id="253434972992662860">&amp;Întrerupe</translation>
 <translation id="253498598929009420">Site-ul va putea să vadă conținutul ecranului</translation>
@@ -2182,7 +2182,7 @@ Poți gestiona setările contului dacă instalezi aplicația Family Link pe disp
 <translation id="2682498795777673382">Actualizare de la părintele tău</translation>
 <translation id="2683638487103917598">Dosar sortat</translation>
 <translation id="2685193395980129388">Se permite – <ph name="PERMISSION_DETAILS"/></translation>
-<translation id="4772325112693163883">Nu va trebui să reții parola. Ea se va salva în Managerul de parole Brave pentru <ph name="ACCOUNT"/>.</translation>
+<translation id="4772325112693163883">Nu va trebui să reții parola. Ea se va salva în Managerul de parole Crux pentru <ph name="ACCOUNT"/>.</translation>
 <translation id="2690024944919328218">Afișează opțiunile de limbă</translation>
 <translation id="2691385045260836588">Model</translation>
 <translation id="2692503699962701720">Modifică tonalitatea atunci când rostești tipuri de elemente și text formatat</translation>
@@ -2321,7 +2321,7 @@ Poți gestiona setările contului dacă instalezi aplicația Family Link pe disp
 <translation id="2776560192867872731">Schimbă numele de dispozitiv pentru <ph name="DEVICE_NAME"/></translation>
 <translation id="2777525873368474674">Inserează linkul imagine</translation>
 <translation id="2777815813197804919">{NUM_SITES,plural, =1{Am găsit un site cu multe notificări}few{Am găsit {NUM_SITES} site-uri cu multe notificări}other{Am găsit {NUM_SITES} de site-uri cu multe notificări}}</translation>
-<translation id="2778471504622896352">Adaugă aplicații la distanță în lansatorul sistemului de operare Brave</translation>
+<translation id="2778471504622896352">Adaugă aplicații la distanță în lansatorul sistemului de operare Crux</translation>
 <translation id="2244577023215169995">Pentru a accesa istoricul de pe alte dispozitive, sincronizează istoricul. Poți opri sincronizarea oricând din setări. Crux poate personaliza Căutarea și alte servicii pe baza istoricului.</translation>
 <translation id="2781459437789641557"><ph name="ATTRIBUTION_LINE_1"/>, <ph name="ATTRIBUTION_LINE_2"/></translation>
 <translation id="2781692009645368755">Google Pay</translation>
@@ -2335,7 +2335,7 @@ Poți gestiona setările contului dacă instalezi aplicația Family Link pe disp
 <translation id="2789486458103222910">OK</translation>
 <translation id="2790112944253231361">A modificat această filă</translation>
 <translation id="2791529110887957050">Elimină Linux</translation>
-<translation id="3807389006914195744">Activează Sincronizarea Crux pentru a vedea filele Crux recente pe telefon</translation>
+<translation id="6247637977456292120">Activează Sincronizarea Crux pentru a vedea filele Crux recente pe telefon</translation>
 <translation id="2792697226874849938">Imagine pentru restricție</translation>
 <translation id="2794522004398861033">Conectează-te la Wi-Fi sau Ethernet pentru a configura cardul eSIM</translation>
 <translation id="2794977172822818797">Adaugă site-uri actuale</translation>
@@ -2368,7 +2368,7 @@ Poți gestiona setările contului dacă instalezi aplicația Family Link pe disp
 <translation id="2811205483104563968">Conturi</translation>
 <translation id="2813094189969465044">Control parental</translation>
 <translation id="2814489978934728345">Oprește încărcarea acestei pagini</translation>
-<translation id="2576226373705473566">Activează sincronizarea ca să salvezi parolele în Contul tău Brave.</translation>
+<translation id="2576226373705473566">Activează sincronizarea ca să salvezi parolele în Contul tău Crux.</translation>
 <translation id="281678554528702272">Notă: aceste setări de acces la site pot fi modificate de politicile de companie sau de API-uri eficiente.</translation>
 <translation id="2817435998497102771">Setează imaginea de fundal și stilul</translation>
 <translation id="2817861546829549432">Dacă activați opțiunea „Nu urmăriți”, o solicitare va fi inclusă împreună cu traficul de navigare. Efectul variază în funcție de răspunsul site-ului la solicitare și în funcție de modul în care este interpretată solicitarea. De exemplu, unele site-uri pot răspunde la această solicitare afișând anunțuri care nu se bazează pe alte site-uri accesate de dvs. Numeroase site-uri vor culege și utiliza în continuare datele de navigare. De exemplu, pentru a îmbunătăți securitatea, pentru a oferi conținut, servicii, anunțuri și recomandări pe site-urile proprii și pentru a genera statistici cu privire la raportare.</translation>
@@ -2446,7 +2446,7 @@ Poți gestiona setările contului dacă instalezi aplicația Family Link pe disp
 <translation id="2873956234023215251">Nu se poate instala aplicația. A apărut o eroare.</translation>
 <translation id="2874939134665556319">Melodia anterioară</translation>
 <translation id="8838970305210595370">(pagini de erori Crux)</translation>
-<translation id="2876369937070532032">Trimite la Brave adrese URL ale unor pagini pe care le accesezi, când securitatea este în pericol</translation>
+<translation id="2876369937070532032">Trimite la Crux adrese URL ale unor pagini pe care le accesezi, când securitatea este în pericol</translation>
 <translation id="2876484123356705658">Alege intervalul de timp</translation>
 <translation id="2876556152483133018">Căutare pe site</translation>
 <translation id="2877467134191447552">Poți să adaugi conturi suplimentare pentru a accesa site-uri și aplicații.</translation>
@@ -2472,7 +2472,7 @@ Poți gestiona setările contului dacă instalezi aplicația Family Link pe disp
 <translation id="2894757982205307093">Filă nouă în grup</translation>
 <translation id="289695669188700754">ID cheie: <ph name="KEY_ID"/></translation>
 <translation id="2897878306272793870">Sigur dorești să deschizi <ph name="TAB_COUNT"/> file?</translation>
-<translation id="2900247416110050639">Pentru Documente Brave, Foi de calcul și Prezentări este necesară stocarea fișierelor în Google Drive. Fișierele locale vor fi mutate, iar fișierele din alte locații vor fi copiate. Fișierele se găsesc în dosarul Google Drive din aplicația Fișiere.</translation>
+<translation id="2900247416110050639">Pentru Documente Crux, Foi de calcul și Prezentări este necesară stocarea fișierelor în Google Drive. Fișierele locale vor fi mutate, iar fișierele din alte locații vor fi copiate. Fișierele se găsesc în dosarul Google Drive din aplicația Fișiere.</translation>
 <translation id="290105521672621980">Fișierul folosește funcții neacceptate</translation>
 <translation id="2901348420151309559">Fotografii și aplicații recente</translation>
 <translation id="2901431118738474110">Această cheie de acces nu mai funcționează. A fost ștearsă din <ph name="RPID"/> și va fi ștearsă în curând de aici. &lt;a href='https://support.google.com/chrome/?p=passkeys'&gt;Despre cheile de acces&lt;/a&gt;</translation>
@@ -2535,7 +2535,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="2946119680249604491">Adăugați o conexiune</translation>
 <translation id="2946190589196900944">Marginile ecranului</translation>
 <translation id="2946640296642327832">Activați Bluetooth</translation>
-<translation id="1130593361639324030">Pentru a permite accesul la grupuri de file sau a te alătura lor, trebuie să te poți conecta la Brave</translation>
+<translation id="1130593361639324030">Pentru a permite accesul la grupuri de file sau a te alătura lor, trebuie să te poți conecta la Crux</translation>
 <translation id="2947605845283690091">Navigarea pe web trebuie să fie rapidă. <ph name="BEGIN_LINK"/>Verifică-ți extensiile<ph name="END_LINK"/> acum.</translation>
 <translation id="2948287943780377675">{FILE_COUNT,plural, =1{Plasează fișierul aici}few{Plasează fișierele aici}other{Plasează fișierele aici}}</translation>
 <translation id="2948300991547862301">Accesați <ph name="PAGE_TITLE"/></translation>
@@ -2547,7 +2547,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="2957987442574819977">Rezultate neașteptate de la Gemini</translation>
 <translation id="2958721676848865875">Avertisment privind pachetul pentru extensie</translation>
 <translation id="2959127025785722291">A apărut o eroare. Verificarea nu s-a putut finaliza. Încearcă din nou.</translation>
-<translation id="2959474507964749987">Acest fișier criptat poate fi un virus sau un program malware.<ph name="LINE_BREAK"/>Pentru a verifica dacă este nesigur, trimite fișierul și parola la Navigarea sigură Brave. De obicei, verificările durează câteva secunde.<ph name="LINE_BREAK"/>Pentru scanare, adaugă parola fișierului.</translation>
+<translation id="2959474507964749987">Acest fișier criptat poate fi un virus sau un program malware.<ph name="LINE_BREAK"/>Pentru a verifica dacă este nesigur, trimite fișierul și parola la Navigarea sigură Crux. De obicei, verificările durează câteva secunde.<ph name="LINE_BREAK"/>Pentru scanare, adaugă parola fișierului.</translation>
 <translation id="2960942820860729477">Rata de actualizare</translation>
 <translation id="2960950037335552881">Scanează codul cu telefonul pentru a accesa marcajele, parolele și altele din mers</translation>
 <translation id="2961040541145689181">Chat nou</translation>
@@ -2577,7 +2577,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="2979893796619951531">Exclude site-ul</translation>
 <translation id="2981113813906970160">Afișați cursorul de mouse mare</translation>
 <translation id="2981728693230031897">Rezumă pagina cu Gemini</translation>
-<translation id="2796865350547626179">Întreabă Modul AI în Căutarea Brave</translation>
+<translation id="3534754793500896704">Întreabă Modul AI în Căutarea Crux</translation>
 <translation id="2983373101216420412">Nivelul bateriei carcasei: <ph name="PERCENTAGE"/> %.</translation>
 <translation id="2983818520079887040">Setări...</translation>
 <translation id="2984727013951557074">Fișierul încă se sincronizează cu Drive.</translation>
@@ -2668,7 +2668,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="3032204772252313646">Subtitrări automate</translation>
 <translation id="3032272345862007156">Tema recentă <ph name="INDEX"/>, creată cu AI</translation>
 <translation id="3033167916029856961">Funcția Nu deranja este activată</translation>
-<translation id="2503604114553969437">Căutarea Brave în Brave</translation>
+<translation id="2503604114553969437">Căutarea Crux în Crux</translation>
 <translation id="3036546437875325427">Activează Flash</translation>
 <translation id="3036602651971781493">Site-urile pot folosi un serviciu pentru protejarea conținutului pentru a reda conținut protejat prin drepturi de autor sau pentru a verifica browserul folosit</translation>
 <translation id="3036907164806060573">Vis</translation>
@@ -2676,7 +2676,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="3038612606416062604">Adaugă manual o imprimantă</translation>
 <translation id="3038628620670416486">Apasă butoanele mouse-ului</translation>
 <translation id="303955801043931176">Fila a fost închisă</translation>
-<translation id="3040435070100611531">Permisele tale din Portofelul Brave</translation>
+<translation id="3040435070100611531">Permisele tale din Portofelul Crux</translation>
 <translation id="304169924727249890">Alătură-te grupului de file cu <ph name="OWNER_FIRST_NAME"/></translation>
 <translation id="3042097545107738107">Schimbă strategia de încărcare optimizată.</translation>
 <translation id="3043016484125065343">Conectează-te pentru a vedea marcajele</translation>
@@ -2703,7 +2703,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="3060694926634506594">Abilități</translation>
 <translation id="3060952009917586498">Schimbă limba dispozitivului. Limba actuală este <ph name="LANGUAGE"/>.</translation>
 <translation id="3060987956645097882">Nu s-a putut stabili o conexiune cu telefonul. Asigură-te că telefonul este în apropiere, deblocat, cu Bluetooth și Wi-Fi activate.</translation>
-<translation id="501178722143848696">Textul va fi trimis către Brave spre procesare.</translation>
+<translation id="501178722143848696">Textul va fi trimis către Crux spre procesare.</translation>
 <translation id="306166624240243643">Examinează actualizările numelui și ale adresei URL</translation>
 <translation id="3062037978804523418"><ph name="TASK_TITLE"/>: dacă nu răspunzi în curând, Gemini nu va mai lucra la această activitate pentru a economisi bateria</translation>
 <translation id="3062655045399308513">Șterge datele de navigare...</translation>
@@ -2742,7 +2742,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="3094080575472025333">Blochează aplicațiile</translation>
 <translation id="3094521107841754472">Prețul s-a modificat de la <ph name="PREVIOUS_PRICE"/> la <ph name="CURRENT_PRICE"/>.</translation>
 <translation id="3095871294753148861">Marcajele, parolele și alte date ale browserului sunt sincronizate cu contul principal.</translation>
-<translation id="5953727807257924988">Aplicațiile și setările se vor sincroniza pe toate dispozitivele cu ChromeOS Flex pe care te-ai conectat folosind contul Brave. Pentru a gestiona ce date din browser se salvează în Contul Brave, accesează <ph name="LINK_BEGIN"/>setările Brave<ph name="LINK_END"/>.</translation>
+<translation id="5953727807257924988">Aplicațiile și setările se vor sincroniza pe toate dispozitivele cu ChromeOS Flex pe care te-ai conectat folosind contul Crux. Pentru a gestiona ce date din browser se salvează în Contul Crux, accesează <ph name="LINK_BEGIN"/>setările Crux<ph name="LINK_END"/>.</translation>
 <translation id="3099754485438181407">Încearcă noul stil în setări. Poți reveni oricând la aspectul clasic.</translation>
 <translation id="3101126716313987672">Lumină slabă</translation>
 <translation id="3101709781009526431">Data și ora</translation>
@@ -2832,14 +2832,14 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="3165390001037658081">Este posibil ca unii operatori să blocheze funcția.</translation>
 <translation id="316542773973815724">Navigare</translation>
 <translation id="3165734944977250074">Fișierul nu poate fi mutat deoarece nu mai există</translation>
-<translation id="7022835003517353063">Folosește Căutarea Brave direct din bara de adrese a browserului și când deschizi o filă nouă.</translation>
+<translation id="2348849367147649268">Folosește Căutarea Crux direct din bara de adrese a browserului și când deschizi o filă nouă.</translation>
 <translation id="3166443275568926403">Performanță și starea bateriei</translation>
 <translation id="3167446923957429259">Mișcă-ți gura spre stânga</translation>
 <translation id="3167562202484086668">Șterge toate datele despre <ph name="BRAND"/></translation>
 <translation id="3175067642577044620">Corp</translation>
 <translation id="3175862692832442091">Pădure</translation>
 <translation id="3176347586396987181">Folosește „z” pentru a apăsa lung un buton al mouse-ului</translation>
-<translation id="2317361289446458781">Folosește Căutarea Brave în Edge</translation>
+<translation id="5574719510353856321">Folosește Căutarea Crux în Edge</translation>
 <translation id="3177338796769255211">Conectează-te pentru a-ți accesa marcajele și altele pe toate dispozitivele</translation>
 <translation id="3177430966804511955">Gestionează aplicațiile web izolate (beta)</translation>
 <translation id="31774765611822736">Filă nouă în stânga</translation>
@@ -2958,7 +2958,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="3261798996834477302">Activează sunetul pentru site-ul de jos</translation>
 <translation id="3261832505033014216">Cheia de acces pentru <ph name="USER_EMAIL"/></translation>
 <translation id="3262261769033093854">Nu permite site-urilor să capteze și să folosească intrările de la mouse</translation>
-<translation id="2255934964289231599">Deoarece acest cont este gestionat de <ph name="DOMAIN"/>, nu vei fi deconectat(ă) de la Contul Brave. Marcajele, istoricul, parolele și alte setări nu se vor mai sincroniza. Totuși, datele sincronizate anterior vor rămâne stocate în Contul Brave și pot fi gestionate din <ph name="BEGIN_LINK"/>Tabloul de bord Brave<ph name="END_LINK"/>.</translation>
+<translation id="2255934964289231599">Deoarece acest cont este gestionat de <ph name="DOMAIN"/>, nu vei fi deconectat(ă) de la Contul Crux. Marcajele, istoricul, parolele și alte setări nu se vor mai sincroniza. Totuși, datele sincronizate anterior vor rămâne stocate în Contul Crux și pot fi gestionate din <ph name="BEGIN_LINK"/>Tabloul de bord Crux<ph name="END_LINK"/>.</translation>
 <translation id="3262986719682892278">Prea mare</translation>
 <translation id="3264544094376351444">Font Sans-Serif</translation>
 <translation id="3264582393905923483">Context</translation>
@@ -3068,7 +3068,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="3348973040180736882">Se dezarhivează</translation>
 <translation id="3349933790966648062">Memorie utilizată</translation>
 <translation id="3351472127384196879">Adaugă sau găsește butoane pe stilou</translation>
-<translation id="2198340416484774609">Începând cu luna decembrie 2022, versiunile vechi ale aplicațiilor Brave nu se vor mai deschide pe dispozitivele Mac. Poți verifica dacă există o nouă versiune disponibilă.</translation>
+<translation id="2198340416484774609">Începând cu luna decembrie 2022, versiunile vechi ale aplicațiilor Crux nu se vor mai deschide pe dispozitivele Mac. Poți verifica dacă există o nouă versiune disponibilă.</translation>
 <translation id="3354972872297836698">Nu s-a putut asocia cu dispozitivul <ph name="DEVICE_NAME"/>. Selectează dispozitivul pentru a încerca din nou.</translation>
 <translation id="335581015389089642">Voce</translation>
 <translation id="3355936511340229503">Eroare de conexiune</translation>
@@ -3171,7 +3171,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="3431715928297727378"><ph name="WINDOW_TITLE"/> – memorie eliberată <ph name="MEMORY_VALUE"/></translation>
 <translation id="3432762828853624962">Shared Workers</translation>
 <translation id="3433507769937235446">Blochează la plecare</translation>
-<translation id="3044702330949941099">Managerul de parole Brave are nevoie de mai multe permisiuni de acces</translation>
+<translation id="3044702330949941099">Managerul de parole Crux are nevoie de mai multe permisiuni de acces</translation>
 <translation id="3434107140712555581"><ph name="BATTERY_PERCENTAGE"/>%</translation>
 <translation id="3434475275396485144">Această setare este gestionată de administratorul telefonului</translation>
 <translation id="3434512374684753970">Audio și video</translation>
@@ -3389,7 +3389,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="3588790464166520201">Au permisiunea de a instala handlere pentru plăți</translation>
 <translation id="3589010096969411438">Se permite. Activează microfonul folosind comutatorul fizic.</translation>
 <translation id="3589766037099229847">Conținut nesecurizat blocat</translation>
-<translation id="3590194807845837023">Deblocați profilul și relansați Brave</translation>
+<translation id="3590194807845837023">Deblocați profilul și relansați Crux</translation>
 <translation id="3591057288287063271">Păstrează <ph name="FILE_NAME"/></translation>
 <translation id="3591519988492877237">{NUM_TASKS,plural, =1{Verifică-ți sarcina}few{Verifică-ți sarcinile}other{Verifică-ți sarcinile}}</translation>
 <translation id="359177822697434450">Despre dispozitivele USB</translation>
@@ -3478,7 +3478,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="3652181838577940678">Apasă butoanele stiloului</translation>
 <translation id="3653160965917900914">Spații comune de stocare fișiere în rețea</translation>
 <translation id="3653227677390502622">Receptiv</translation>
-<translation id="3653887973853407813">Nu poți folosi extensia. Părintele sau tutorele tău a dezactivat opțiunea Permisiuni pentru site-uri, aplicații și extensii în Brave.</translation>
+<translation id="3653887973853407813">Nu poți folosi extensia. Părintele sau tutorele tău a dezactivat opțiunea Permisiuni pentru site-uri, aplicații și extensii în Crux.</translation>
 <translation id="3653999333232393305">Permiteți în continuare accesul <ph name="HOST"/> la microfonul dvs.</translation>
 <translation id="3654045516529121250">Citește setările de accesibilitate</translation>
 <translation id="3654682977761834281">Date de la site-urile încorporate</translation>
@@ -3592,7 +3592,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="3727473233247516571">Subcadru din memoria cache înainte-înapoi: <ph name="BACK_FORWARD_CACHE_PAGE_URL"/></translation>
 <translation id="3727558469988088200">Folosește cheile de acces</translation>
 <translation id="3727843212509629024">Codul PIN este incorect. Încearcă din nou</translation>
-<translation id="8077319455765501118">Pentru a folosi Managerul de parole Brave cu macOS Keychain, relansează Brave și permite accesul Keychain. Filele se vor redeschide după relansare.</translation>
+<translation id="8077319455765501118">Pentru a folosi Managerul de parole Crux cu macOS Keychain, relansează Crux și permite accesul Keychain. Filele se vor redeschide după relansare.</translation>
 <translation id="3728188878314831180">Oglindește notificările de pe telefon</translation>
 <translation id="3728572446941976198">Conținutul tău nu va fi folosit de evaluatori umani pentru a îmbunătăți AI-ul. Organizația poate să modifice oricând aceste setări.</translation>
 <translation id="3728681439294129328">Configurează adresa rețelei</translation>
@@ -3712,7 +3712,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="380329542618494757">Nume</translation>
 <translation id="3803345858388753269">Calitatea video</translation>
 <translation id="3803367742635802571">Este posibil ca site-urile pe care le accesezi să nu mai funcționeze așa cum au fost proiectate</translation>
-<translation id="380408572480438692">Activarea culegerii datelor privind performanța va permite Brave să îmbunătățească sistemul în timp. Nu sunt trimise date decât după ce completați un raport de feedback (Alt-Shift-I) și includeți date privind performanța. Puteți să reveniți oricând la acest ecran pentru a dezactiva culegerea datelor.</translation>
+<translation id="380408572480438692">Activarea culegerii datelor privind performanța va permite Crux să îmbunătățească sistemul în timp. Nu sunt trimise date decât după ce completați un raport de feedback (Alt-Shift-I) și includeți date privind performanța. Puteți să reveniți oricând la acest ecran pentru a dezactiva culegerea datelor.</translation>
 <translation id="3805079316250491151">Noul nume al butonului</translation>
 <translation id="3807249107536149332">Extensia <ph name="EXTENSION_NAME"/> (cu ID-ul „<ph name="EXTENSION_ID"/>”) nu este permisă într-un ecran de conectare.</translation>
 <translation id="3807747707162121253">&amp;Anulează</translation>
@@ -3751,7 +3751,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="3825635794653163640">Afișează punctul pe pictograma aplicației pentru alertele de la aplicație</translation>
 <translation id="3826071569074535339">Au permisiunea de a folosi senzorii de mișcare</translation>
 <translation id="3826086052025847742">Jurnale ChromeOS Flex</translation>
-<translation id="3826440694796503677">Administratorul a dezactivat adăugarea mai multor Conturi Brave</translation>
+<translation id="3826440694796503677">Administratorul a dezactivat adăugarea mai multor Conturi Crux</translation>
 <translation id="3827548509471720579">Luminozitatea ecranului</translation>
 <translation id="3827774300009121996">&amp;Ecran complet</translation>
 <translation id="3828029223314399057">Căutați în marcaje</translation>
@@ -3825,11 +3825,11 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="3877209288227498506">Alege să afișezi utilizarea memoriei și imaginile în cardul de previzualizare care apare la plasarea cursorului pe filă</translation>
 <translation id="3879748587602334249">Manager de descărcări</translation>
 <translation id="3880513902716032002">Unele pagini pe care le accesezi sunt preîncărcate</translation>
-<translation id="6655425225434903659">Caută în această pagină cu Brave</translation>
+<translation id="6655425225434903659">Caută în această pagină cu Crux</translation>
 <translation id="3884152383786131369">Conținutul web care este disponibil în mai multe limbi va folosi prima limbă acceptată din această listă. Aceste preferințe se sincronizează cu setările browserului. <ph name="BEGIN_LINK_LEARN_MORE"/>Află mai multe<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="3885112598747515383">Actualizările sunt gestionate de administrator</translation>
 <translation id="3888501106166145415">Rețele Wi-Fi asociate</translation>
-<translation id="3518294595762833244">Activează Sincronizarea Brave pentru a folosi Sincronizarea Wi-Fi</translation>
+<translation id="9187973175391273789">Activează Sincronizarea Crux pentru a folosi Sincronizarea Wi-Fi</translation>
 <translation id="389313931326656921">Atribuie un comutator pentru Înainte</translation>
 <translation id="3893268973182382220">Datele nu pot fi încărcate în acest moment</translation>
 <translation id="3893536212201235195">Citește și modifică setările de accesibilitate</translation>
@@ -3864,7 +3864,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="3917644013202553949">Nu ai suficient spațiu de stocare pentru a sincroniza fișierele. Eliberează spațiu.</translation>
 <translation id="3919145445993746351">Pentru a accesa extensiile pe toate computerele, activează sincronizarea</translation>
 <translation id="3919229493046408863">Dezactivează notificarea când există dispozitive în apropiere</translation>
-<translation id="3937043680469836680">Începând cu luna decembrie 2022, versiunile vechi ale aplicațiilor Brave nu se vor mai deschide pe dispozitivele Mac. Contactează administratorul pentru a actualiza la o versiune nouă sau pentru a elimina aplicația.</translation>
+<translation id="3937043680469836680">Începând cu luna decembrie 2022, versiunile vechi ale aplicațiilor Crux nu se vor mai deschide pe dispozitivele Mac. Contactează administratorul pentru a actualiza la o versiune nouă sau pentru a elimina aplicația.</translation>
 <translation id="3919376399641777316">Folosește spațiul de stocare Google Drive</translation>
 <translation id="3919798653937160644">Paginile pe care le accesezi în această fereastră nu vor apărea în istoricul browserului și nu vor lăsa alte urme pe computer (de exemplu, cookie-uri) după ce închizi toate ferestrele deschise în modul pentru invitați. Însă fișierele pe care le descarci vor fi păstrate.</translation>
 <translation id="3920909973552939961">Nu au permisiunea de a instala handlere pentru plăți</translation>
@@ -4037,7 +4037,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="4048295959689903187">Selectează ieșirea audio</translation>
 <translation id="4048384495227695211">Afișează <ph name="FILE_NAME"/> în dosar</translation>
 <translation id="404894744863342743">După ce termini de folosit fișierul descărcat, șterge-l pentru ca alte persoane care folosesc acest dispozitiv să nu îți poată vedea parolele.</translation>
-<translation id="6514195189436761077">{COUNT,plural, =1{# persoană de contact nu este disponibilă. Pentru a folosi Trimiterea în apropiere cu aceasta, adaugă în agendă adresa de e-mail asociată Contului Brave respectiv.}few{# persoane de contact nu sunt disponibile. Pentru a folosi Trimiterea în apropiere cu acestea, adaugă în agendă adresele de e-mail asociate Conturilor Brave respective.}other{# de persoane de contact nu sunt disponibile. Pentru a folosi Trimiterea în apropiere cu acestea, adaugă în agendă adresele de e-mail asociate Conturilor Brave respective.}}</translation>
+<translation id="6514195189436761077">{COUNT,plural, =1{# persoană de contact nu este disponibilă. Pentru a folosi Trimiterea în apropiere cu aceasta, adaugă în agendă adresa de e-mail asociată Contului Crux respectiv.}few{# persoane de contact nu sunt disponibile. Pentru a folosi Trimiterea în apropiere cu acestea, adaugă în agendă adresele de e-mail asociate Conturilor Crux respective.}other{# de persoane de contact nu sunt disponibile. Pentru a folosi Trimiterea în apropiere cu acestea, adaugă în agendă adresele de e-mail asociate Conturilor Crux respective.}}</translation>
 <translation id="4050225813016893843">Metodă de autentificare</translation>
 <translation id="4050379682069019014"><ph name="MAIN_GESTURE"/> se poate suprapune cu <ph name="CONFLICTING_GESTURE"/>. Dacă este posibil, alege alt gest.</translation>
 <translation id="4050534976465737778">Asigură-te că ambele dispozitive sunt deblocate, apropiate unul de celălalt și au activată conexiunea Bluetooth. Dacă trimiți fișiere unui Chromebook care nu este trecut în agendă, asigură-te că are funcția Vizibilitate în apropiere activată (deschide zona de stare, apoi activează Vizibilitate în apropiere). <ph name="LINK_BEGIN"/>Află mai multe<ph name="LINK_END"/></translation>
@@ -4094,7 +4094,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="4095507791297118304">Afișare principală</translation>
 <translation id="4096421352214844684">Conectează-te automat la hotspotul telefonului.</translation>
 <translation id="4096797685681362305">Afișat în ultima săptămână</translation>
-<translation id="4888839742663123585">Caută pe Brave</translation>
+<translation id="4888839742663123585">Caută pe Crux</translation>
 <translation id="4098667039111970300">Instrumentele pentru creion din bara de instrumente</translation>
 <translation id="4100020874626534113">Permite atribuirea diacritică flexibilă. De exemplu, poți introduce „anhs” sau „asnh” pentru a obține „ánh”.</translation>
 <translation id="4100733287846229632">Spațiul de pe dispozitiv este foarte redus</translation>
@@ -4335,7 +4335,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="429344752071832554">Anulează grupul de focalizare</translation>
 <translation id="4294392694389031609"><ph name="FILE_NAME"/> s-a șters din istoricul descărcărilor, dar este încă pe dispozitivul tău</translation>
 <translation id="429530814437327574">Afișează în stivă</translation>
-<translation id="4295979599050707005">Conectează-te din nou pentru a verifica dacă contul tău <ph name="USER_EMAIL"/> poate fi folosit cu site-uri, aplicații și extensii în Brave și Google Play. Poți și să elimini acest cont. <ph name="LINK_BEGIN"/>Află mai multe<ph name="LINK_END"/></translation>
+<translation id="4295979599050707005">Conectează-te din nou pentru a verifica dacă contul tău <ph name="USER_EMAIL"/> poate fi folosit cu site-uri, aplicații și extensii în Crux și Google Play. Poți și să elimini acest cont. <ph name="LINK_BEGIN"/>Află mai multe<ph name="LINK_END"/></translation>
 <translation id="4296632172536745000">Parola inițială pentru acest site a fost găsită într-o încălcare a securității datelor publice. Pe <ph name="DATE"/> ai solicitat ca <ph name="BRAND"/> să-ți schimbe automat parola.</translation>
 <translation id="4297219207642690536">Repornește și resetează</translation>
 <translation id="4297813521149011456">Rotirea afișajului</translation>
@@ -4420,7 +4420,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="4363262124589131906">Fișierele noi din Contul meu Drive nu se vor mai sincroniza automat cu acest Chromebook</translation>
 <translation id="4364129298304269786">Site-urile pot folosi un serviciu pentru protejarea conținutului pentru a reda conținut protejat prin drepturi de autor</translation>
 <translation id="4364327530094270451">Pepene galben</translation>
-<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{Un element se salvează numai pe acest dispozitiv. Pentru a-l folosi pe celelalte dispozitive, salvează-l în Contul Brave.}few{{ITEM_COUNT} elemente se salvează numai pe acest dispozitiv. Pentru a le folosi pe celelalte dispozitive, salvează-le în Contul Brave.}other{{ITEM_COUNT} de elemente se salvează numai pe acest dispozitiv. Pentru a le folosi pe celelalte dispozitive, salvează-le în Contul Brave.}}</translation>
+<translation id="8279211234395313719">{ITEM_COUNT,plural, =1{Un element se salvează numai pe acest dispozitiv. Pentru a-l folosi pe celelalte dispozitive, salvează-l în Contul Crux.}few{{ITEM_COUNT} elemente se salvează numai pe acest dispozitiv. Pentru a le folosi pe celelalte dispozitive, salvează-le în Contul Crux.}other{{ITEM_COUNT} de elemente se salvează numai pe acest dispozitiv. Pentru a le folosi pe celelalte dispozitive, salvează-le în Contul Crux.}}</translation>
 <translation id="4364567974334641491"><ph name="APP_NAME"/> trimite conținutul unei ferestre.</translation>
 <translation id="4364830672918311045">Afișează notificările</translation>
 <translation id="4367971618859387374">Numele afișat</translation>
@@ -4440,7 +4440,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="4378363201814870400">Gestionează informațiile de completare automată pentru navigare mai rapidă, cum ar fi parolele, metodele de plată, adresele și cărțile de identitate</translation>
 <translation id="4378551569595875038">Se conectează</translation>
 <translation id="4378589147979399051">Controlează cursorul mouse-ului cu tastatura principală</translation>
-<translation id="30088850081141729">Întreabă Brave despre „<ph name="SEARCH_TERMS"/>”</translation>
+<translation id="30088850081141729">Întreabă Crux despre „<ph name="SEARCH_TERMS"/>”</translation>
 <translation id="4379097572583973456">Un site poate încorpora și conținut de pe alte site-uri, de exemplu, imagini, anunțuri și text. Aceste site-uri pot salva și ele date.</translation>
 <translation id="4379281552162875326">Dezinstalezi „<ph name="APP_NAME"/>”?</translation>
 <translation id="4379623957571212011">Selectează o imagine pentru a aplica instantaneu tema</translation>
@@ -4500,7 +4500,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="44137799675104237">Ascultă textul cu o voce naturală</translation>
 <translation id="4414051792721275732">Când faci un gest pentru a da clic, viteza mouse-ului va scădea pentru a oferi mai mult control. Repetă gestul pentru a finaliza clicul.</translation>
 <translation id="441418754432585599"><ph name="MODIFIER_ONE"/> + <ph name="MODIFIER_TWO"/> + <ph name="KEY"/></translation>
-<translation id="5749788945734786627">Gestionează-ți Contul Brave</translation>
+<translation id="5749788945734786627">Gestionează-ți Contul Crux</translation>
 <translation id="4415815425191869676">Menține întotdeauna active aceste site-uri</translation>
 <translation id="4416582610654027550">Introdu o adresă URL validă</translation>
 <translation id="4417555042033340400">{NUM_TABS,plural, =1{Întrerupe această filă}few{Întrerupe aceste file}other{Întrerupe aceste file}}</translation>
@@ -4650,7 +4650,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="4553526521109675518">Trebuie să repornești Chromebookul pentru a schimba limba dispozitivului. <ph name="BEGIN_LINK_LEARN_MORE"/>Află mai multe<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="4553807334824079753">Este necesară o nouă versiune a acestei aplicații</translation>
 <translation id="4555769855065597957">Umbră</translation>
-<translation id="4808253054156608144">Conectează-te și activează sincronizarea ca să salvezi parolele în Contul tău Brave.</translation>
+<translation id="4808253054156608144">Conectează-te și activează sincronizarea ca să salvezi parolele în Contul tău Crux.</translation>
 <translation id="4556072422434361369"><ph name="SENDER_NAME"/> ți-a permis accesul la o parolă pentru <ph name="WEBSITE_NAME"/>. O poți folosi în formularul de conectare.</translation>
 <translation id="4558542033859106586">Se deschide în <ph name="TARGET_APP"/></translation>
 <translation id="4558946868955275132">Aici sunt afișate numai aplicațiile care acceptă selectarea limbii</translation>
@@ -4702,7 +4702,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="4589197033939192905"><ph name="PASSWORD_DOMAIN"/> și <ph name="DOMAIN"/> par să fie asociate. Asigură-te că <ph name="DOMAIN"/> este de încredere înainte să folosești parola.</translation>
 <translation id="4589713469967853491">Jurnalele au fost scrise în directorul Descărcări.</translation>
 <translation id="459204634473266369">Nu există dispozitive salvate în contul <ph name="PRIMARY_EMAIL"/></translation>
-<translation id="1653778465074725875">Întreabă Brave despre această imagine</translation>
+<translation id="1653778465074725875">Întreabă Crux despre această imagine</translation>
 <translation id="4592891116925567110">Aplicație de desenare cu creionul</translation>
 <translation id="4593021220803146968">&amp;Accesează <ph name="URL"/></translation>
 <translation id="4593962599442730215">Schimbă preferințele</translation>
@@ -4724,7 +4724,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="4608500690299898628">&amp;Caută...</translation>
 <translation id="4609164937357979319">Selectarea contului</translation>
 <translation id="4610022258080608778">Editează comanda rapidă pentru selecție</translation>
-<translation id="5734301252738777383">Caută în această pagină cu Brave</translation>
+<translation id="5734301252738777383">Caută în această pagină cu Crux</translation>
 <translation id="4610493438923139095">Nu este de încredere</translation>
 <translation id="4610637590575890427">Ai vrut să accesezi <ph name="SITE"/>?</translation>
 <translation id="4611619000650855880">Când butonul stâng al mouse-ului este selectat, folosește „/” pentru a da dublu clic</translation>
@@ -4739,7 +4739,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="4619910360235236556">&amp;Printează textul selectat...</translation>
 <translation id="4620757807254334872">mouse</translation>
 <translation id="4620809267248568679">Această setare este impusă de o extensie.</translation>
-<translation id="6043913159431614914">Poți să cauți în această pagină cu Brave pentru a afla mai multe informații utile</translation>
+<translation id="6043913159431614914">Poți să cauți în această pagină cu Crux pentru a afla mai multe informații utile</translation>
 <translation id="4622051949285931942">Dezactivezi actualizările automate?</translation>
 <translation id="4623167406982293031">Confirmă contul</translation>
 <translation id="4623894491222334521">Acte de identitate</translation>
@@ -4810,7 +4810,7 @@ Mesaj de la server: <ph name="SERVER_MSG"/></translation>
 <translation id="4676595058027112862">Phone Hub, Află mai multe</translation>
 <translation id="4676616966096505747">Anumite date nu au fost salvate încă în cont</translation>
 <translation id="4677772697204437347">Memorie GPU</translation>
-<translation id="467809019005607715">Prezentări Brave</translation>
+<translation id="467809019005607715">Prezentări Crux</translation>
 <translation id="4678848110205818817">Card de credit / debit</translation>
 <translation id="4679018849559620189">Astfel, poți accesa cheile de acces salvate pe orice dispozitiv</translation>
 <translation id="467907880657121641">iPhone</translation>
@@ -4991,7 +4991,7 @@ Folosește Ctrl + Alt + tasta de reducere a luminozității pentru a micșora.</
 <translation id="4814114628197290459">Șterge codul IBAN</translation>
 <translation id="4814378367953456825">Introdu un nume pentru amprentă</translation>
 <translation id="4816336393325437908">{COUNT,plural, =1{Un marcaj șters}few{{COUNT} marcaje șterse}other{{COUNT} de marcaje șterse}}</translation>
-<translation id="481689174647911539">Fișierul poate fi un virus sau un program malware.<ph name="LINE_BREAK"/>Poți să-l trimiți la Navigarea sigură Brave pentru a verifica dacă este nesigur. De obicei, verificările durează câteva secunde.</translation>
+<translation id="481689174647911539">Fișierul poate fi un virus sau un program malware.<ph name="LINE_BREAK"/>Poți să-l trimiți la Navigarea sigură Crux pentru a verifica dacă este nesigur. De obicei, verificările durează câteva secunde.</translation>
 <translation id="4818449958253566215">Se adaugă în meniul Start</translation>
 <translation id="481852950686014162">Reia de unde ai rămas în Gemini și Modul AI</translation>
 <translation id="4819323978093861656">{0,plural, =0{Se închide.}=1{Se închide în o secundă}few{Se închide în # secunde}other{Se închide în # de secunde}}</translation>
@@ -5003,7 +5003,7 @@ Folosește Ctrl + Alt + tasta de reducere a luminozității pentru a micșora.</
 <translation id="4823484602432206655">Citește și modifică setările pentru dispozitiv și pentru utilizator</translation>
 <translation id="4824037980212326045">Backupul și restabilirea în Linux</translation>
 <translation id="4824263260587281352">Schimbă combinația de taste <ph name="KEY_COMBINATION"/></translation>
-<translation id="8721059978774585764">Cont Brave: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
+<translation id="8721059978774585764">Cont Crux: <ph name="USER_NAME"/> (<ph name="USER_EMAIL"/>)</translation>
 <translation id="4824958205181053313">Anulezi sincronizarea?</translation>
 <translation id="5987361654425302510">Află mai multe despre Magazinul Crux de încredere într-o filă nouă.</translation>
 <translation id="4825532258163983651">Nu se poate șterge cheia de acces</translation>
@@ -5011,7 +5011,7 @@ Folosește Ctrl + Alt + tasta de reducere a luminozității pentru a micșora.</
 <translation id="4669521519473361101">Magazinul Crux de încredere conține certificate de la autorități de certificare marcate ca fiind de încredere de Programul Crux de încredere și este evaluat în permanență.</translation>
 <translation id="4827283332383516812">Șterge cardul</translation>
 <translation id="4827675678516992122">Nu s-a putut conecta</translation>
-<translation id="4536267179863600153">Verificarea îmbunătățită a ortografiei în browserul Brave (textul este trimis la Brave pentru sugestii de ortografie)</translation>
+<translation id="4536267179863600153">Verificarea îmbunătățită a ortografiei în browserul Crux (textul este trimis la Crux pentru sugestii de ortografie)</translation>
 <translation id="4827904420700932487">Creează un cod QR pentru această imagine</translation>
 <translation id="4827970183019354123">Verificator de adrese URL</translation>
 <translation id="4828567746430452681">Valoarea <ph name="EXTENSION_NAME"/> nu mai este acceptată</translation>
@@ -5022,7 +5022,7 @@ Folosește Ctrl + Alt + tasta de reducere a luminozității pentru a micșora.</
 <translation id="4835598628985424375">Strânge buzele</translation>
 <translation id="4835677468087803981">Ascunde codul PIN</translation>
 <translation id="4836504898754963407">Gestionează amprentele digitale</translation>
-<translation id="7528143959514158804">Revii la Căutarea Brave?</translation>
+<translation id="5874707827918919153">Revii la Căutarea Crux?</translation>
 <translation id="4838170306476614339">Afișează fotografiile, conținutul media și notificările de pe telefon</translation>
 <translation id="4838327282952368871">Visare</translation>
 <translation id="4838836835474292213">Accesul de citire la clipboard este permis</translation>
@@ -5058,7 +5058,7 @@ Folosește Ctrl + Alt + tasta de reducere a luminozității pentru a micșora.</
 <translation id="4854603338816296098">Adresa a fost eliminată</translation>
 <translation id="485480310608090163">Mai multe setări și permisiuni</translation>
 <translation id="4857304314344645169">Vezi o explicație pas cu pas a oricărei probleme</translation>
-<translation id="1913048435257025864">Întreabă Brave despre pagina anterioară: <ph name="PAGE_TITLE"/></translation>
+<translation id="1913048435257025864">Întreabă Crux despre pagina anterioară: <ph name="PAGE_TITLE"/></translation>
 <translation id="485806788160414322">Redă sau întrerupe conținutul media</translation>
 <translation id="4858913220355269194">Jucător</translation>
 <translation id="4860012864737017059">Fila recentă</translation>
@@ -5230,7 +5230,7 @@ Folosește Ctrl + Alt + tasta de reducere a luminozității pentru a micșora.</
 <translation id="4980805016576257426">Această extensie conține programe malware.</translation>
 <translation id="1155815349907965796">Parola nu a fost trimisă. Verifică-ți conexiunea la internet și asigură-te că te-ai conectat la Crux. Apoi încearcă din nou.</translation>
 <translation id="498624032394115435">Oricine are linkul poate să editeze toate filele.</translation>
-<translation id="6814280300414171363">Poți să alegi oricând ce să sincronizezi în setări. Brave poate personaliza Căutarea și alte servicii pe baza istoricului.</translation>
+<translation id="6814280300414171363">Poți să alegi oricând ce să sincronizezi în setări. Crux poate personaliza Căutarea și alte servicii pe baza istoricului.</translation>
 <translation id="4986728572522335985">Vor fi șterse toate datele de pe cheia de securitate, inclusiv codul său PIN</translation>
 <translation id="4988526792673242964">Pagini</translation>
 <translation id="4989479404508898003">Poți să cauți în istoricul de navigare în funcție de conținutul general al paginii, nu doar de titlul și adresa URL, și să vezi rezultate îmbunătățite</translation>
@@ -5249,7 +5249,7 @@ Folosește Ctrl + Alt + tasta de reducere a luminozității pentru a micșora.</
 <translation id="4997086284911172121">Nu există conexiune la internet.</translation>
 <translation id="4998430619171209993">Activat</translation>
 <translation id="4999804342505941663">Activează funcția Nu deranja</translation>
-<translation id="2033688757301422080">Modul AI în Căutarea Brave</translation>
+<translation id="2033688757301422080">Modul AI în Căutarea Crux</translation>
 <translation id="5001526427543320409">Cookie-uri terță parte</translation>
 <translation id="5003070249435823986">Folosește gestul pentru a intra în modul de derulare, apoi mișcă capul în direcția în care vrei să derulezi. Folosește din nou gestul pentru a ieși din modul de derulare.</translation>
 <translation id="5003993274120026347">Propoziția următoare</translation>
@@ -5280,7 +5280,7 @@ Folosește Ctrl + Alt + tasta de reducere a luminozității pentru a micșora.</
 <translation id="5022206631034207923">Ecran de blocare, comenzi</translation>
 <translation id="5024511550058813796">Istoricul apare pe toate dispozitivele tale sincronizate. Astfel, poți continua ceea ce făceai</translation>
 <translation id="5024992827689317672">Datele au fost șterse</translation>
-<translation id="5026492829171796515">Conectează-te pentru a adăuga un cont Brave</translation>
+<translation id="5026492829171796515">Conectează-te pentru a adăuga un cont Crux</translation>
 <translation id="5026806129670917316">Activează conexiunea Wi-Fi</translation>
 <translation id="5026874946691314267">Nu mai afișați acest mesaj din nou</translation>
 <translation id="5027550639139316293">Certificat pentru e-mail</translation>
@@ -5288,7 +5288,7 @@ Folosește Ctrl + Alt + tasta de reducere a luminozității pentru a micșora.</
 <translation id="5031769842769721381">{SELECTED_ITEMS,plural, =0{Adrese}=1{Adrese ({SELECTED_ITEMS})}few{Adrese ({SELECTED_ITEMS})}other{Adrese ({SELECTED_ITEMS})}}</translation>
 <translation id="5032430150487044192">Nu s-a putut crea codul QR</translation>
 <translation id="5033137252639132982">Nu au permisiunea de a folosi senzorii de mișcare</translation>
-<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> poate folosi Managerul de parole Brave pentru a te conecta. <ph name="BEGIN_LINK"/>Află cum îți gestionează <ph name="ACTOR_NAME"/> datele<ph name="END_LINK"/></translation>
+<translation id="4823808348311910890"><ph name="ACTOR_NAME"/> poate folosi Managerul de parole Crux pentru a te conecta. <ph name="BEGIN_LINK"/>Află cum îți gestionează <ph name="ACTOR_NAME"/> datele<ph name="END_LINK"/></translation>
 <translation id="5035846135112863536">Alege Mai multe detalii de mai jos pentru a afla mai multe informații de la <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/>.</translation>
 <translation id="5037676449506322593">Selectează tot</translation>
 <translation id="5038621320029329200">Certificate de încredere</translation>
@@ -5328,7 +5328,7 @@ Folosește Ctrl + Alt + tasta de reducere a luminozității pentru a micșora.</
 <translation id="5063480226653192405">Utilizare</translation>
 <translation id="5064921774605267982">Deschide profilul <ph name="PROFILE_NAME"/>. Profilul este gestionat de unul dintre părinți.</translation>
 <translation id="5065775832226780415">Smart Lock</translation>
-<translation id="5066100345385738837">Gestionează DNS-ul securizat în setările sistemului de operare Brave</translation>
+<translation id="5066100345385738837">Gestionează DNS-ul securizat în setările sistemului de operare Crux</translation>
 <translation id="5066534201484101197">Derulează pentru a naviga între pagini</translation>
 <translation id="5067867186035333991">Întreabă dacă <ph name="HOST"/> solicită acces la microfon</translation>
 <translation id="5068553687099139861">afișează parolele</translation>
@@ -5403,7 +5403,7 @@ Folosește Ctrl + Alt + tasta de reducere a luminozității pentru a micșora.</
 <translation id="5119173345047096771">Mozilla Firefox</translation>
 <translation id="5120886753782992638">Dă clic aici pentru a accesa <ph name="APPROVED_URL"/></translation>
 <translation id="5121130586824819730">Hard diskul este plin. Salvați în altă locație sau eliberați mai mult spațiu pe hard disk.</translation>
-<translation id="2995025030822668865">Căutarea Brave în panoul lateral</translation>
+<translation id="2995025030822668865">Căutarea Crux în panoul lateral</translation>
 <translation id="5123433949759960244">Baschet</translation>
 <translation id="5125714798187802869">Activează</translation>
 <translation id="5125751979347152379">Adresă URL nevalidă.</translation>
@@ -5418,11 +5418,11 @@ Folosește Ctrl + Alt + tasta de reducere a luminozității pentru a micșora.</
 <translation id="5130080518784460891">Eten</translation>
 <translation id="5130675701626084557">Profilul nu a putut fi descărcat. Încearcă din nou mai târziu sau contactează operatorul pentru ajutor.</translation>
 <translation id="5131591206283983824">Tragerea prin atingere pe touchpad</translation>
-<translation id="112893101983775894">Conținutul din Google Drive este accesat numai pentru a oferi această funcție de căutare a fișierelor. Nu este folosit pentru a îmbunătăți Căutarea Brave. Brave nu va accesa conținutul din Google Drive decât dacă încarci în mod explicit un fișier.</translation>
+<translation id="112893101983775894">Conținutul din Google Drive este accesat numai pentru a oferi această funcție de căutare a fișierelor. Nu este folosit pentru a îmbunătăți Căutarea Crux. Crux nu va accesa conținutul din Google Drive decât dacă încarci în mod explicit un fișier.</translation>
 <translation id="5133035646508467110">Dacă folosești dispozitivul în comun cu alte persoane, poți folosi amprenta pentru a-ți confirma identitatea când utilizezi o parolă salvată</translation>
 <translation id="5135533361271311778">Elementul de marcaj nu a putut fi creat.</translation>
 <translation id="513555878193063507">Adaugă un nou APN</translation>
-<translation id="3013375958255760305">Caută această imagine pe Brave</translation>
+<translation id="3013375958255760305">Caută această imagine pe Crux</translation>
 <translation id="5136343472380336530">Asigură-te că ambele dispozitive sunt deblocate, apropiate unul de celălalt și au activată conexiunea Bluetooth. <ph name="LINK_BEGIN"/>Află mai multe<ph name="LINK_END"/></translation>
 <translation id="5136529877787728692">F7</translation>
 <translation id="5138227688689900538">Afișează mai puțin</translation>
@@ -5521,7 +5521,7 @@ Folosește Ctrl + Alt + tasta de reducere a luminozității pentru a micșora.</
 <translation id="5206980963892466043">Se aplică <ph name="BEGIN_LINK_TERMS"/>Termenii<ph name="END_LINK_TERMS"/>, <ph name="BEGIN_LINK_LOCATION_TERMS"/>Termenii privind locația în Coreea<ph name="END_LINK_LOCATION_TERMS"/> și <ph name="BEGIN_LINK_PRIVACY"/>Notificarea privind confidențialitatea<ph name="END_LINK_PRIVACY"/>.</translation>
 <translation id="5207395053540207113">Permiți ca serviciul Căutare să acceseze conținutul din Drive?</translation>
 <translation id="5207949376430453814">Evidențiază cursorul pentru text</translation>
-<translation id="520840839826327499"><ph name="SERVICE_NAME"/> dorește să verifice dacă folosești un dispozitiv cu sistemul de operare Brave eligibil.</translation>
+<translation id="520840839826327499"><ph name="SERVICE_NAME"/> dorește să verifice dacă folosești un dispozitiv cu sistemul de operare Crux eligibil.</translation>
 <translation id="5208926629108082192">Informații despre rețeaua mobilă a dispozitivului</translation>
 <translation id="5208988882104884956">Cu jumătate de lățime</translation>
 <translation id="5209320130288484488">Nu s-a găsit niciun dispozitiv</translation>
@@ -5636,7 +5636,7 @@ Folosește Ctrl + Alt + tasta de reducere a luminozității pentru a micșora.</
 <translation id="5298315677001348398">Dorești să continui și să permiți acestui software să facă modificări pe dispozitivul tău?</translation>
 <translation id="5299109548848736476">Nu urmăriți</translation>
 <translation id="5299558715747014286">să vadă și gestioneze grupurile de file</translation>
-<translation id="5300667117276823109">Nici conversațiile tale cu Gemini și nici <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>datele tale din Brave Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> nu vor fi examinate sau folosite pentru a îmbunătăți modelele AI generative. Gemini este un AI și poate să facă greșeli.</translation>
+<translation id="5300667117276823109">Nici conversațiile tale cu Gemini și nici <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>datele tale din Crux Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> nu vor fi examinate sau folosite pentru a îmbunătăți modelele AI generative. Gemini este un AI și poate să facă greșeli.</translation>
 <translation id="5301398529256275325">Încearcă să faci solicitări precum „rezumă această pagină” sau să adresezi o întrebare.</translation>
 <translation id="5301954838959518834">OK, am înțeles</translation>
 <translation id="5302032366299160685">Așteaptă să se deschidă fișierul înainte să încerci din nou</translation>
@@ -5666,7 +5666,7 @@ Folosește Ctrl + Alt + tasta de reducere a luminozității pentru a micșora.</
 <translation id="5327912693242073631">Funcțiile care au nevoie de notificări nu vor funcționa</translation>
 <translation id="5328551442597731838">Vezi filele de pe alte dispozitive</translation>
 <translation id="5329858601952122676">&amp;Șterge</translation>
-<translation id="5331568967879689647">Aplicație pentru sistemul de operare Brave</translation>
+<translation id="5331568967879689647">Aplicație pentru sistemul de operare Crux</translation>
 <translation id="5331975486040154427">Dispozitiv USB-C (portul din stânga spate)</translation>
 <translation id="5334113802138581043">Acces la microfon</translation>
 <translation id="5334142896108694079">Memorie cache de scripturi</translation>
@@ -5894,7 +5894,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="5501809658163361512">{COUNT,plural, =1{Nu s-a primit <ph name="ATTACHMENTS"/> de la <ph name="DEVICE_NAME"/>}few{Nu s-au primit <ph name="ATTACHMENTS"/> de la <ph name="DEVICE_NAME"/>}other{Nu s-au primit <ph name="ATTACHMENTS"/> de la <ph name="DEVICE_NAME"/>}}</translation>
 <translation id="5501979953419946416">Scrie ceva nou</translation>
 <translation id="5502500733115278303">Importate din Firefox</translation>
-<translation id="8276179085852351028">Caută această imagine pe Brave</translation>
+<translation id="8276179085852351028">Caută această imagine pe Crux</translation>
 <translation id="5503910407200952415">{NUM_PROFILES,plural, =1{&amp;Închide acest profil}few{&amp;Închide acest profil (# ferestre)}other{&amp;Închide acest profil (# de ferestre)}}</translation>
 <translation id="5503982651688210506">Permite în continuare ca <ph name="HOST"/> să folosească și să miște camera și să folosească microfonul</translation>
 <translation id="5505307013568720083">Lipsă cerneală</translation>
@@ -6068,7 +6068,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="5645369002069651355">Se confirmă adresa de e-mail</translation>
 <translation id="5646376287012673985">Locație</translation>
 <translation id="5646558797914161501">Om de afaceri</translation>
-<translation id="3783963471691739258">Caută <ph name="SEARCH_TERMS"/> pe Brave</translation>
+<translation id="3783963471691739258">Caută <ph name="SEARCH_TERMS"/> pe Crux</translation>
 <translation id="5647989922796038257">Permite accesul și la toate ieșirile audio</translation>
 <translation id="5648021990716966815">Mufă pentru microfon</translation>
 <translation id="5648166631817621825">Ultimele 7 zile</translation>
@@ -6078,7 +6078,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="565461030474814383">Salvezi în cont?</translation>
 <translation id="5654751240928365405">Extensia a fost dezactivată deoarece nu mai este acceptată</translation>
 <translation id="5655823808357523308">Ajustează modul în care se afișează culorile pe ecran</translation>
-<translation id="4196805003686694274">Trimite feedback la Brave</translation>
+<translation id="4196805003686694274">Trimite feedback la Crux</translation>
 <translation id="5656944594833183876">Primește ajutor cu activitățile</translation>
 <translation id="5659593005791499971">Adresă de e-mail</translation>
 <translation id="5663459693447872156">Comută automat la lățimea pe jumătate</translation>
@@ -6147,7 +6147,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="5724723163580775373">Focalizare mare</translation>
 <translation id="5725112283692663422">Trimite feedback despre opțiunea Creează o temă cu AI</translation>
 <translation id="5727728807527375859">Extensiile, aplicațiile și temele pot dăuna computerului. Sigur vrei să continui?</translation>
-<translation id="5538728979139612034">Se permite accesul la file pentru răspunsuri mai relevante. Brave folosește conținutul și adresa URL a filei deschise când începi un chat nou. Poți modifica oricând această setare.</translation>
+<translation id="5538728979139612034">Se permite accesul la file pentru răspunsuri mai relevante. Crux folosește conținutul și adresa URL a filei deschise când începi un chat nou. Poți modifica oricând această setare.</translation>
 <translation id="2107224060567800228">Servicii Crux conectate</translation>
 <translation id="5729712731028706266">&amp;Afișează</translation>
 <translation id="5731247495086897348">In&amp;serează și accesează</translation>
@@ -6183,7 +6183,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="5758631781033351321">Aici vei vedea lista de lectură</translation>
 <translation id="5759397201362801675">Alege o stare de spirit</translation>
 <translation id="5759728514498647443">Documentele pe care le trimiți prin <ph name="APP_NAME"/> pentru a fi printate pot fi citite de <ph name="APP_NAME"/>.</translation>
-<translation id="479627652412010603">Șterge și datele de navigare (<ph name="URL"/>), acțiune care te poate deconecta de la Brave.com. <ph name="LEARN_MORE"/></translation>
+<translation id="1078284875970359597">Șterge și datele de navigare (<ph name="URL"/>), acțiune care te poate deconecta de la Crux.com. <ph name="LEARN_MORE"/></translation>
 <translation id="576283132499202180">Pentru a te proteja mai bine online cu alegerile părintelui, conectează-te la propriul profil ca <ph name="USER_EMAIL"/></translation>
 <translation id="5763175484528521679">Eroare de actualizare</translation>
 <translation id="5763751966069581670">Nu s-au găsit dispozitive USB</translation>
@@ -6203,7 +6203,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="5776450228446082914">Lista de site-uri care se pot deschide în orice browser.</translation>
 <translation id="5776571780337000608">Poți să deschizi și să editezi fișierele acceptate în această aplicație din browserul de fișiere sau din alte aplicații. Pentru a alege fișierele care deschid aplicația în mod prestabilit, <ph name="BEGIN_LINK"/>află cum să setezi aplicații prestabilite pe dispozitiv<ph name="END_LINK"/>.</translation>
 <translation id="4846204067081059585">Deschide Crux</translation>
-<translation id="5778491106820461378">Poți să gestionezi Conturile Brave conectate din <ph name="LINK_BEGIN"/>Setări<ph name="LINK_END"/>. Permisiunile pe care le-ai acordat site-urilor și aplicațiilor se pot aplica tuturor conturilor. Dacă nu vrei ca site-urile sau aplicațiile să îți acceseze informațiile contului, poți să te conectezi pe <ph name="DEVICE_TYPE"/> ca invitat.</translation>
+<translation id="5778491106820461378">Poți să gestionezi Conturile Crux conectate din <ph name="LINK_BEGIN"/>Setări<ph name="LINK_END"/>. Permisiunile pe care le-ai acordat site-urilor și aplicațiilor se pot aplica tuturor conturilor. Dacă nu vrei ca site-urile sau aplicațiile să îți acceseze informațiile contului, poți să te conectezi pe <ph name="DEVICE_TYPE"/> ca invitat.</translation>
 <translation id="5780011244986845107">Dosarul pe care l-ai selectat conține fișiere cu informații sensibile. Sigur dorești să permiți accesul de scriere permanent pentru „<ph name="APP_NAME"/>” la acest dosar?</translation>
 <translation id="5780973441651030252">Prioritatea procesului</translation>
 <translation id="5781120434102258025">Mută datele din contul școlar în contul personal</translation>
@@ -6214,7 +6214,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="5784291589716625675">Schimbă limba aplicației</translation>
 <translation id="8024630983852630925">Utilitare de fișiere Crux</translation>
 <translation id="5787420647064736989">Numele dispozitivului</translation>
-<translation id="5787582109651427233">Accesează Portofelul Brave pentru a adăuga sau a gestiona <ph name="BEGIN_LINK_LOYALTY_CARDS"/>carduri de fidelitate<ph name="END_LINK_LOYALTY_CARDS"/> sau <ph name="BEGIN_LINK_PAYMENT_METHODS"/>metode de plată<ph name="END_LINK_PAYMENT_METHODS"/> Google Pay</translation>
+<translation id="5787582109651427233">Accesează Portofelul Crux pentru a adăuga sau a gestiona <ph name="BEGIN_LINK_LOYALTY_CARDS"/>carduri de fidelitate<ph name="END_LINK_LOYALTY_CARDS"/> sau <ph name="BEGIN_LINK_PAYMENT_METHODS"/>metode de plată<ph name="END_LINK_PAYMENT_METHODS"/> Google Pay</translation>
 <translation id="5789581866075720267">Pentru a importa parole pe <ph name="BRAND"/> pe acest dispozitiv, selectează un fișier CSV.</translation>
 <translation id="5790085346892983794">Ai reușit</translation>
 <translation id="5790651917470750848">Redirecționarea de port există deja</translation>
@@ -6271,7 +6271,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="5828545842856466741">Adaugă un profil...</translation>
 <translation id="5828633471261496623">Se printează...</translation>
 <translation id="5829214552954466783">Trimite <ph name="CREDENTIAL_TYPE"/> pentru numele de utilizator: <ph name="USER_EMAIL"/></translation>
-<translation id="5829544019044013776">Metodele tale de plată din Portofelul Brave</translation>
+<translation id="5829544019044013776">Metodele tale de plată din Portofelul Crux</translation>
 <translation id="5830512293931520102">Parola este criptată și nu este văzută niciodată de nimeni</translation>
 <translation id="5831217499016131155">Google Wallet</translation>
 <translation id="583179300286794292">Te-ai conectat ca <ph name="SPAN_START"/><ph name="DRIVE_ACCOUNT_EMAIL"/><ph name="SPAN_END"/></translation>
@@ -6380,7 +6380,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="5906974869830879618">Introdu un cod PIN</translation>
 <translation id="5908474332780919512">Pornește aplicația când te conectezi</translation>
 <translation id="5910363049092958439">Sal&amp;vează imaginea ca...</translation>
-<translation id="2862917592194634846">Brave Traducere</translation>
+<translation id="3401744624913381325">Crux Traducere</translation>
 <translation id="5911497236110691522">Pentru a trece la următoarea metodă de introducere a textului, apasă pe <ph name="KEY_CODES"/></translation>
 <translation id="5911545422157959623">Marcajele nu sunt disponibile în modul pentru invitați</translation>
 <translation id="5914016309240354769">Natură</translation>
@@ -6418,7 +6418,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="594048410531370124">Tasta nu a fost recunoscută. Apasă pe orice tastă pentru <ph name="RESPONSE"/>.</translation>
 <translation id="5940614040566393493">Primește sfaturi</translation>
 <translation id="5941711191222866238">Minimizează</translation>
-<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{O parolă se salvează numai pe acest dispozitiv. Pentru a o folosi pe celelalte dispozitive, salveaz-o în Contul Brave.}few{{PASSWORD_COUNT} parole se salvează numai pe acest dispozitiv. Pentru a le folosi pe celelalte dispozitive, salvează-le în Contul Brave.}other{{PASSWORD_COUNT} de parole se salvează numai pe acest dispozitiv. Pentru a le folosi pe celelalte dispozitive, salvează-le în Contul Brave.}}</translation>
+<translation id="4901982053195051502">{PASSWORD_COUNT,plural, =1{O parolă se salvează numai pe acest dispozitiv. Pentru a o folosi pe celelalte dispozitive, salveaz-o în Contul Crux.}few{{PASSWORD_COUNT} parole se salvează numai pe acest dispozitiv. Pentru a le folosi pe celelalte dispozitive, salvează-le în Contul Crux.}other{{PASSWORD_COUNT} de parole se salvează numai pe acest dispozitiv. Pentru a le folosi pe celelalte dispozitive, salvează-le în Contul Crux.}}</translation>
 <translation id="594221546068848596">Pagină de căutare cu <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
 <translation id="5942779427914696408">Vizibilitatea dispozitivului</translation>
 <translation id="5943127421590245687">S-a confirmat. Pentru a debloca și a restabili datele locale, introdu parola veche pentru <ph name="DEVICE_TYPE"/>.</translation>
@@ -6489,7 +6489,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="5987624353990540124">{COUNT,plural, =1{Fereastra izolată nu se va deschide după relansare}few{Cele {COUNT} ferestre izolate nu se vor deschide după relansare}other{Cele {COUNT} de ferestre izolate nu se vor deschide după relansare}}</translation>
 <translation id="598810097218913399">Elimină atribuirea</translation>
 <translation id="5988563937187882754">Privește în dreapta</translation>
-<translation id="1269111638239876694">În timp ce navighezi pe site-uri, conținutul paginilor respective se criptează și se salvează pe dispozitiv. Acest lucru poate afecta performanța Brave</translation>
+<translation id="1269111638239876694">În timp ce navighezi pe site-uri, conținutul paginilor respective se criptează și se salvează pe dispozitiv. Acest lucru poate afecta performanța Crux</translation>
 <translation id="5990266201903445068">Numai Wi-Fi</translation>
 <translation id="5990386583461751448">Tradusă</translation>
 <translation id="5991039386730545918">Tema de culoare selectată pentru pagină este folosită numai când este activat contrastul ridicat al sistemului</translation>
@@ -6514,7 +6514,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="6007053304250788613">Un singur ecran poate fi exclus în modul oglindă</translation>
 <translation id="6007240208646052708">Căutarea vocală în limba ta nu este disponibilă.</translation>
 <translation id="6007858579659393165">Filele au un aspect nou, transparent</translation>
-<translation id="2626511583221319874">Când este activat, serviciul Brave Traducere se va oferi să traducă site-urile în limba ta preferată. Poate să traducă și automat site-urile.</translation>
+<translation id="228427071357084599">Când este activat, serviciul Crux Traducere se va oferi să traducă site-urile în limba ta preferată. Poate să traducă și automat site-urile.</translation>
 <translation id="6011193465932186973">Amprentă</translation>
 <translation id="6011308810877101166">Îmbunătățește sugestiile de căutare</translation>
 <translation id="6011908034087870826">Se trimite linkul la <ph name="DEVICE_NAME"/></translation>
@@ -6556,7 +6556,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="6052488962264772833">Introdu codul de acces pentru a începe să proiectezi</translation>
 <translation id="6052557981901634648">Fă un plan</translation>
 <translation id="6052976518993719690">Autoritate de certificare SSL</translation>
-<translation id="5270972322901415631">Caut&amp;ă această pagină pe Brave...</translation>
+<translation id="5270972322901415631">Caut&amp;ă această pagină pe Crux...</translation>
 <translation id="6054284857788651331">Grup de file închise recent</translation>
 <translation id="6054819000749443354">Deschide Setări de sistem</translation>
 <translation id="6054961935262556546">Modifică vizibilitatea</translation>
@@ -6634,7 +6634,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="6110794992500777605">Comenzile mele rapide și site-urile mele</translation>
 <translation id="611080676871930948">Trimite feedback despre modul de lectură</translation>
 <translation id="6111718295497931251">Elimină accesul la Google Drive</translation>
-<translation id="934027498329250030">Întreabă Brave despre <ph name="SEARCH_TERMS"/></translation>
+<translation id="934027498329250030">Întreabă Crux despre <ph name="SEARCH_TERMS"/></translation>
 <translation id="6112727384379533756">Adaugă un tichet</translation>
 <translation id="7676995779436500297">Setează motorul de căutare prestabilit pentru browserul Crux și lansatorul pentru <ph name="DEVICE_TYPE"/></translation>
 <translation id="6113832060210023016">Lansator + clic</translation>
@@ -6769,7 +6769,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="6212168817037875041">Dezactivează ecranul</translation>
 <translation id="6212752530110374741">Trimite linkul prin e-mail</translation>
 <translation id="6214106213498203737">Acuarele</translation>
-<translation id="6214157047210274853">Editează în Portofelul Brave</translation>
+<translation id="6214157047210274853">Editează în Portofelul Crux</translation>
 <translation id="621470880408090483">Nu permite site-urilor să se conecteze la dispozitive Bluetooth</translation>
 <translation id="6215039389782910006">{1,plural, =1{Pentru a-ți proteja parolele, <ph name="BRAND"/> se blochează după un minut de inactivitate}few{Pentru a-ți proteja parolele, <ph name="BRAND"/> se blochează după # minute de inactivitate}other{Pentru a-ți proteja parolele, <ph name="BRAND"/> se blochează după # de minute de inactivitate}}</translation>
 <translation id="6216154119179790291">Derulează la prima filă</translation>
@@ -6802,7 +6802,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="6239558157302047471">Reîncarcă &amp;cadrul</translation>
 <translation id="6240637845286751292">Se permite. Activează <ph name="LINK_BEGIN"/>accesul la locația sistemului<ph name="LINK_END"/>.</translation>
 <translation id="6240821072888636753">Întreabă de fiecare dată</translation>
-<translation id="4174528239215311406">Pentru a folosi Managerul de parole Brave cu sistemul tău de operare, relansează Brave și permite accesul la managerul de parole de pe computer. Filele se vor redeschide după relansare.</translation>
+<translation id="4174528239215311406">Pentru a folosi Managerul de parole Crux cu sistemul tău de operare, relansează Crux și permite accesul la managerul de parole de pe computer. Filele se vor redeschide după relansare.</translation>
 <translation id="6241530762627360640">Accesează informațiile despre dispozitivele Bluetooth conectate cu sistemul dvs. și descoperă dispozitivele Bluetooth din apropiere.</translation>
 <translation id="6241844896329831164">Nu este necesar accesul</translation>
 <translation id="6242589501614145408">Resetează cheia de securitate</translation>
@@ -6811,7 +6811,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="6243774244933267674">Server indisponibil</translation>
 <translation id="6244245036423700521">Importă fișierul ONC</translation>
 <translation id="6244558433635108262">{COUNT,plural, =1{Fereastra izolată nu se va mai deschide.}few{Cele # ferestre izolate nu se vor mai deschide.}other{Cele # de ferestre izolate nu se vor mai deschide.}}</translation>
-<translation id="5455369595872837596">Îl poți accesa în Managerul de parole Brave.</translation>
+<translation id="5455369595872837596">Îl poți accesa în Managerul de parole Crux.</translation>
 <translation id="2608597470221789302">Manager de parole Crux</translation>
 <translation id="6247620186971210352">Nu s-au găsit aplicații</translation>
 <translation id="6247708409970142803"><ph name="PERCENTAGE"/> %</translation>
@@ -6838,7 +6838,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="6264485186158353794">Înapoi la zona sigură</translation>
 <translation id="6264636978858465832">Managerul de parole are nevoie de mai multe permisiuni de acces</translation>
 <translation id="626495329434552273">Permite modificarea intrărilor de la tastatură</translation>
-<translation id="4597203564165191879">Când te conectezi, poți folosi marcajele, extensiile și multe altele salvate în Contul Brave pe toate dispozitivele</translation>
+<translation id="4597203564165191879">Când te conectezi, poți folosi marcajele, extensiile și multe altele salvate în Contul Crux pe toate dispozitivele</translation>
 <translation id="6265159465845424232">Întreabă înainte de a copia sau a muta fișiere Microsoft în Microsoft OneDrive</translation>
 <translation id="6265687851677020761">Elimină portul</translation>
 <translation id="6266532094411434237">Se conectează la <ph name="DEVICE"/></translation>
@@ -6971,7 +6971,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="6372413553057593904">Filă inactivă în <ph name="WINDOW_TITLE"/></translation>
 <translation id="6374077068638737855">Iceweasel</translation>
 <translation id="6374469231428023295">Încearcă din nou</translation>
-<translation id="3816315808514424202">Începând cu luna decembrie 2022, versiunile vechi ale aplicațiilor Brave nu se vor mai deschide pe dispozitivele Linux. Contactează administratorul pentru a actualiza la o versiune nouă sau pentru a elimina aplicația.</translation>
+<translation id="3816315808514424202">Începând cu luna decembrie 2022, versiunile vechi ale aplicațiilor Crux nu se vor mai deschide pe dispozitivele Linux. Contactează administratorul pentru a actualiza la o versiune nouă sau pentru a elimina aplicația.</translation>
 <translation id="6377268785556383139">Un rezultat pentru „<ph name="SEARCH_TEXT"/>”</translation>
 <translation id="6378392501584240055">Deschide în Rețele Wi-Fi</translation>
 <translation id="6379228010899751161">Confirmă-ți identitatea pentru a te asigura că poți folosi oricând parolele din contul <ph name="ACCOUNT_EMAIL"/></translation>
@@ -7015,7 +7015,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="6410257289063177456">Fișiere imagine</translation>
 <translation id="6410328738210026208">Schimbați canalul și folosiți Powerwash</translation>
 <translation id="6410390304316730527">Navigarea sigură te protejează împotriva atacatorilor care ar putea să te păcălească să faci lucruri periculoase, cum ar fi să instalezi software rău intenționat sau să dezvălui informații cu caracter personal, cum ar fi parole, numere de telefon sau carduri de credit. Dacă o dezactivezi, ai grijă atunci când navighezi pe site-uri nefamiliare sau nelegitime.</translation>
-<translation id="6953547846348320454">Când te conectezi, poți folosi temele, setările și multe altele salvate în Contul Brave pe toate dispozitivele</translation>
+<translation id="6953547846348320454">Când te conectezi, poți folosi temele, setările și multe altele salvate în Contul Crux pe toate dispozitivele</translation>
 <translation id="6411135999030237579">Apasă lung pentru a repeta automat apăsarea tastei</translation>
 <translation id="6415757856498750027">Introdu „w” pentru a obține „ư”</translation>
 <translation id="6415900369006735853">Conectează-te la internet folosind telefonul</translation>
@@ -7135,7 +7135,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="6508261954199872201">Aplicație: <ph name="APP_NAME"/></translation>
 <translation id="6511827214781912955">Îți recomandăm să ștergi <ph name="FILENAME"/>, pentru ca persoanele care folosesc acest dispozitiv să nu îți poată vedea parolele</translation>
 <translation id="6512759338201777379">Imaginea generată <ph name="INDEX"/> din <ph name="SUBJECT"/>, cu starea de spirit <ph name="MOOD"/>.</translation>
-<translation id="6513247462497316522">Brave va utiliza date mobile dacă nu ești conectat(ă) la altă rețea.</translation>
+<translation id="6513247462497316522">Crux va utiliza date mobile dacă nu ești conectat(ă) la altă rețea.</translation>
 <translation id="6514010653036109809">Dispozitiv disponibil:</translation>
 <translation id="6516990372629061585">Vezi certificatele importate din Linux</translation>
 <translation id="6517382055541687102">Dispozitivul selectat s-a schimbat în <ph name="DEVICE_NAME"/></translation>
@@ -7163,7 +7163,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="6532101170117367231">Salvați în Google Drive</translation>
 <translation id="6532106788206463496">Salvează modificările</translation>
 <translation id="6532663472409656417">Înregistrat de întreprindere</translation>
-<translation id="2326703104633309781">Folosește Brave Traducere</translation>
+<translation id="8098455589568010142">Folosește Crux Traducere</translation>
 <translation id="65334502113648172">Apasă tastele săgeată pentru a micșora sau a extinde zona de afișare. Pentru a muta zona de afișare, apasă Shift și +, apoi folosește tastele săgeată.</translation>
 <translation id="6534018044332449019">Nu există aplicații instalate.</translation>
 <translation id="6535331821390304775">Permite întotdeauna ca <ph name="ORIGIN"/> să deschidă acest tip de linkuri în aplicația asociată</translation>
@@ -7182,7 +7182,7 @@ Poți atribui mai multe comutatoare acestei acțiuni.</translation>
 <translation id="6547354035488017500">Eliberează un spațiu de cel puțin 512 MB sau dispozitivul nu va mai răspunde la comenzi. Pentru a elibera spațiu, șterge fișiere din stocarea dispozitivului.</translation>
 <translation id="6548240707386871455">Comandă rapidă pentru completarea automată îmbunătățită</translation>
 <translation id="654871471440386944">Activezi navigarea cu tastatura?</translation>
-<translation id="2892841437207418944">Deschide panoul lateral Căutare Brave</translation>
+<translation id="2892841437207418944">Deschide panoul lateral Căutare Crux</translation>
 <translation id="6549038875972762904">Repetă configurarea</translation>
 <translation id="6550675742724504774">Opțiuni</translation>
 <translation id="6550790536557204077"><ph name="BEGIN_LINK"/>Profilul este gestionat<ph name="END_LINK"/> de <ph name="MANAGER"/></translation>
@@ -7282,7 +7282,7 @@ Mai ai # de parole compromise. Managerul de parole Crux recomandă să verifici 
 <translation id="6613267708691765962">Se caută programe malware...</translation>
 <translation id="6614219106064338118">Începe un chat</translation>
 <translation id="6615455863669487791">Afișează</translation>
-<translation id="5146630705831894319">Oferă Brave Traducere pentru site-uri și PDF-uri în alte limbi</translation>
+<translation id="3900309297645615926">Oferă Crux Traducere pentru site-uri și PDF-uri în alte limbi</translation>
 <translation id="6618013221808317456">Nu permite site-urilor să folosească optimizarea JavaScript</translation>
 <translation id="6618154741503063152">Încărcarea nu a reușit. Atașamentele nu sunt permise.</translation>
 <translation id="6619058681307408113">Line Printer Daemon (LPD)</translation>
@@ -7376,7 +7376,7 @@ Mai ai # de parole compromise. Managerul de parole Crux recomandă să verifici 
 <translation id="6686665106869989887">Fila a fost mutată spre dreapta</translation>
 <translation id="6686676261102452995">Deschis de tine astăzi</translation>
 <translation id="6686817083349815241">Salvați parola</translation>
-<translation id="8244419959467378067">Schimbă codul PIN pentru Managerul de parole Brave</translation>
+<translation id="8244419959467378067">Schimbă codul PIN pentru Managerul de parole Crux</translation>
 <translation id="6687079240787935001">Ascunde <ph name="MODULE_TITLE"/></translation>
 <translation id="6689092196793298127">Organizator</translation>
 <translation id="6689948774466767379">Taste pentru mouse</translation>
@@ -7402,7 +7402,7 @@ Mai ai # de parole compromise. Managerul de parole Crux recomandă să verifici 
 <translation id="6707389671160270963">Certificat de client SSL</translation>
 <translation id="6707671917294473995">Site-urile nu au permisiunea de a folosi camera foto</translation>
 <translation id="6709002550153567782">{NUM_PAGES,plural, =0{<ph name="PAGE_TITLE"/>}=1{<ph name="PAGE_TITLE"/> și încă o filă}few{<ph name="PAGE_TITLE"/> și încă # file}other{<ph name="PAGE_TITLE"/> și încă # de file}}</translation>
-<translation id="8994139474789535427">Setări pentru serviciile Brave</translation>
+<translation id="8994139474789535427">Setări pentru serviciile Crux</translation>
 <translation id="6710213216561001401">Înapoi</translation>
 <translation id="6710394144992407503">Verifică dacă există greșeli de ortografie când introduci text în pagini web</translation>
 <translation id="6711236403841768371">Înainte de <ph name="END_DATE"/></translation>
@@ -7489,7 +7489,7 @@ Mai ai # de parole compromise. Managerul de parole Crux recomandă să verifici 
 <translation id="6777817260680419853">Redirecționarea a fost blocată</translation>
 <translation id="6777845730143344223">Află mai multe despre abonamentele Passpoint</translation>
 <translation id="6779092717724412415">Pentru a crea o evidențiere precum aceasta, selectează orice text și dă clic dreapta.</translation>
-<translation id="4302311572898487420">Managerul de parole Brave are nevoie de acces la MacOS Keychain</translation>
+<translation id="4302311572898487420">Managerul de parole Crux are nevoie de acces la MacOS Keychain</translation>
 <translation id="677965093459947883">Foarte mică</translation>
 <translation id="6781005693196527806">&amp;Gestionează motoarele de căutare...</translation>
 <translation id="6781284683813954823">Linkul doodle-ului</translation>
@@ -7536,7 +7536,7 @@ Mai ai # de parole compromise. Managerul de parole Crux recomandă să verifici 
 <translation id="6975433458510881163">Doar persoanele de contact cu Cont Crux. <ph name="LINK_BEGIN"/>Afișează agenda<ph name="LINK_END"/></translation>
 <translation id="6807225474325352189">Dă clic pe Comenzi media</translation>
 <translation id="6808039367995747522">Ca să continui, introdu și atinge cheia de securitate</translation>
-<translation id="6808166974213191158">Instrument de scriere a imaginilor de sistem pentru sistemul de operare Brave Flex</translation>
+<translation id="6808166974213191158">Instrument de scriere a imaginilor de sistem pentru sistemul de operare Crux Flex</translation>
 <translation id="6808193438228982088">Vulpe</translation>
 <translation id="6808818615395768377">Blochează dacă site-ul este necunoscut (prestabilit)</translation>
 <translation id="6810613314571580006">Te conectezi automat la site-uri folosind datele de conectare stocate. Când funcția este dezactivată, ți se va solicita confirmarea de fiecare dată înainte de a te conecta la un site.</translation>
@@ -7566,7 +7566,7 @@ Mai ai # de parole compromise. Managerul de parole Crux recomandă să verifici 
 <translation id="6825184156888454064">Sortează după nume</translation>
 <translation id="6827121912381363404">Permite ca toate extensiile să citească și să modifice <ph name="PERMITTED_SITE"/></translation>
 <translation id="1553548525520681305">Aplicațiile și setările se vor sincroniza pe toate dispozitivele cu sistemul de operare Crux pe care te-ai conectat folosind contul Crux. Pentru opțiunile de sincronizare a browserului, accesează <ph name="LINK_BEGIN"/>Setările Crux<ph name="LINK_END"/>.</translation>
-<translation id="8295391943105726234">Începând cu luna decembrie 2022, versiunile vechi ale aplicațiilor Brave nu se vor mai deschide pe dispozitivele Windows. Contactează administratorul pentru a actualiza la o versiune nouă sau pentru a elimina aplicația.</translation>
+<translation id="8295391943105726234">Începând cu luna decembrie 2022, versiunile vechi ale aplicațiilor Crux nu se vor mai deschide pe dispozitivele Windows. Contactează administratorul pentru a actualiza la o versiune nouă sau pentru a elimina aplicația.</translation>
 <translation id="6828182567531805778">Introdu expresia de acces pentru a sincroniza datele</translation>
 <translation id="6828860976882136098">Actualizările automate nu au putut fi configurate pentru toți utilizatorii (eroare la executarea testării pe dispozitiv: <ph name="ERROR_NUMBER"/>)</translation>
 <translation id="3612701497488177767">Calendarul tău este afișat pentru a te ajuta să navighezi cu ușurință la următorul eveniment din Crux Calendar.
@@ -7638,7 +7638,7 @@ Mai ai # de parole compromise. Managerul de parole Crux recomandă să verifici 
 <translation id="6871644448911473373">Respondent OCSP: <ph name="LOCATION"/></translation>
 <translation id="6871860225073478239">Limbi...</translation>
 <translation id="6873156759937047811">Cod PIN:</translation>
-<translation id="5189979109199910058">Când este activat, serviciul Brave Traducere se va oferi să traducă site-urile și PDF-urile în limba ta preferată. Poate să traducă și automat site-urile.</translation>
+<translation id="1461267037776518038">Când este activat, serviciul Crux Traducere se va oferi să traducă site-urile și PDF-urile în limba ta preferată. Poate să traducă și automat site-urile.</translation>
 <translation id="6873571253135628430">Modifică permisiunile site-urilor</translation>
 <translation id="6874986444867497677">Instalarea nu s-a putut finaliza. Încearcă din nou sau închide fereastra.</translation>
 <translation id="6876155724392614295">Bicicletă</translation>
@@ -7671,7 +7671,7 @@ Mai ai # de parole compromise. Managerul de parole Crux recomandă să verifici 
 <translation id="6900654715912436255">Sigur ștergi acest motor de căutare?</translation>
 <translation id="6900883974539674431">Creează grupuri de file care se salvează și se actualizează automat pe toate dispozitivele</translation>
 <translation id="6901024547292737736"><ph name="ACTUAL_CHAR_COUNT"/>/<ph name="MAX_CHAR_COUNT"/></translation>
-<translation id="726370530125960771">Când cauți în istoricul de navigare, termenii de căutare din istoric, conținutul paginilor cu cele mai bune potriviri și datele generate de model se trimit la Brave</translation>
+<translation id="726370530125960771">Când cauți în istoricul de navigare, termenii de căutare din istoric, conținutul paginilor cu cele mai bune potriviri și datele generate de model se trimit la Crux</translation>
 <translation id="6902066522699286937">Voce pentru previzualizare</translation>
 <translation id="6902336033320348843">Secțiune neacceptată: <ph name="ERROR_LINE"/></translation>
 <translation id="7118551257572502094">Datele vor fi sincronizate în toate browserele Crux în care ai activat sincronizarea pentru acest cont. Pentru opțiunile de sincronizare a sistemului de operare Crux, accesează <ph name="LINK_BEGIN"/>Setările sistemului de operare Crux<ph name="LINK_END"/></translation>
@@ -7740,7 +7740,7 @@ Mai ai # de parole compromise. Managerul de parole Crux recomandă să verifici 
 <translation id="695817292005698051">Pragul de detectare a gesturilor</translation>
 <translation id="6959882218873172284">Solicitare POST</translation>
 <translation id="6960133692707095572">Accesează fără certificat</translation>
-<translation id="8979541182892637256">Nu s-au putut descărca fișierele de redare în scris a vorbirii în <ph name="LANGUAGE"/>. Se va încerca descărcarea mai târziu. Fișierele de redare în scris a vorbirii sunt trimise la Brave pentru procesare până la finalizarea descărcării.</translation>
+<translation id="8979541182892637256">Nu s-au putut descărca fișierele de redare în scris a vorbirii în <ph name="LANGUAGE"/>. Se va încerca descărcarea mai târziu. Fișierele de redare în scris a vorbirii sunt trimise la Crux pentru procesare până la finalizarea descărcării.</translation>
 <translation id="6961327401577924850">Site-urile caută de obicei dispozitive Bluetooth pentru funcții cum ar fi configurarea sau sincronizarea unui semnalizator cu consum redus de energie, a unui tracker de sănătate sau fitness ori a unui bec inteligent</translation>
 <translation id="6963772203726867701">Nu s-a detectat</translation>
 <translation id="6963872466817251924">Evidențiator al cursorului pentru text</translation>
@@ -7844,7 +7844,7 @@ Mai ai # de parole compromise. Managerul de parole Crux recomandă să verifici 
 <translation id="7030304022046916278">Trimite adresele URL la funcția Navigare sigură, pentru a le verifica</translation>
 <translation id="7030695672997239647">Dă clic dreapta pe o filă și selectează Adaugă fila într-un grup, apoi selectează Grup nou</translation>
 <translation id="7031608529463141342"><ph name="WINDOW_TITLE"/> - Portul serial este conectat</translation>
-<translation id="7014059615108255384">Cont Brave: <ph name="USER_EMAIL"/></translation>
+<translation id="7014059615108255384">Cont Crux: <ph name="USER_EMAIL"/></translation>
 <translation id="7033616203784997570">Numele introdus trebuie să aibă maximum 62 de caractere</translation>
 <translation id="7033731598469029604">Navigare automată</translation>
 <translation id="70356134210715500">Accesează cheile de acces</translation>
@@ -7854,7 +7854,7 @@ Mai ai # de parole compromise. Managerul de parole Crux recomandă să verifici 
 <translation id="7037509989619051237">Textul pentru previzualizare</translation>
 <translation id="7037633074390821254">Restricție DNS sau CIDR</translation>
 <translation id="7038632520572155338">Acces prin comutare</translation>
-<translation id="7038710352229712897">Adaugă alt Cont Brave pentru <ph name="USER_NAME"/></translation>
+<translation id="7038710352229712897">Adaugă alt Cont Crux pentru <ph name="USER_NAME"/></translation>
 <translation id="7039326228527141150">Accesează dispozitivele USB de la <ph name="VENDOR_NAME"/></translation>
 <translation id="7039697949826432881">Încărcarea nu a reușit. Fișierul depășește dimensiunea maximă acceptată de <ph name="MAX_FILE_SIZE"/> MB.</translation>
 <translation id="7039912931802252762">Conectare Microsoft cu card inteligent</translation>
@@ -7908,7 +7908,7 @@ Mai ai # de parole compromise. Managerul de parole Crux recomandă să verifici 
 <translation id="5104901478213157523">Întreabă Crux despre această pagină: <ph name="PAGE_TITLE"/></translation>
 <translation id="708550780726587276">(nu este configurată)</translation>
 <translation id="7086377898680121060">mărește luminozitatea</translation>
-<translation id="7086672505018440886">Include fișiere jurnal Brave în arhivă.</translation>
+<translation id="7086672505018440886">Include fișiere jurnal Crux în arhivă.</translation>
 <translation id="7088434364990739311">Nu a reușit pornirea verificării actualizării (cod de eroare <ph name="ERROR"/>).</translation>
 <translation id="7088960765736518739">Acces prin comutare</translation>
 <translation id="7089253021944603172">Fila este din nou activă</translation>
@@ -8174,7 +8174,7 @@ Mai ai # de parole compromise. Managerul de parole Crux recomandă să verifici 
 <translation id="7292195267473691167"><ph name="LOCALE"/> (<ph name="VARIANT"/>)</translation>
 <translation id="7293774463163321848">Istoricul căutărilor, istoricul Gemini și parolele se pot șterge din setările de gestionare</translation>
 <translation id="7296503797589217366">Selectează dosarul <ph name="FOLDER_TITLE"/></translation>
-<translation id="7297228218361240128">Salvează informații în Portofel Brave de pe paginile pe care le vezi</translation>
+<translation id="7297228218361240128">Salvează informații în Portofel Crux de pe paginile pe care le vezi</translation>
 <translation id="7297726121602187087">Verde închis</translation>
 <translation id="7298195798382681320">Recomandat</translation>
 <translation id="7299515639584427954">Schimbi aplicația prestabilită pentru linkurile acceptate?</translation>
@@ -8309,7 +8309,7 @@ Mai ai # de parole compromise. Managerul de parole Crux recomandă să verifici 
 <translation id="7395774987022469191">Tot ecranul</translation>
 <translation id="7396017167185131589">Dosarele comune vor apărea aici</translation>
 <translation id="7396845648024431313"><ph name="APP_NAME"/> se va lansa la pornirea sistemului și va continua să ruleze în fundal, chiar după ce ai închis toate celelalte ferestre ale <ph name="PRODUCT_NAME"/>.</translation>
-<translation id="7398815534290329738">Conversațiile sunt examinate și folosite pentru a îmbunătăți Brave AI. Gemini este un AI și poate să facă greșeli. Este posibil ca unele tipuri de conținut să nu fie adecvate pentru toată lumea. Poți să <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>gestionezi activitatea<ph name="END_LINK_MANAGE_ACTIVITY"/>, inclusiv informațiile despre locație. <ph name="BEGIN_LINK_LEARN_MORE"/>Află mai multe despre alegerile tale<ph name="END_LINK_LEARN_MORE"/></translation>
+<translation id="7398815534290329738">Conversațiile sunt examinate și folosite pentru a îmbunătăți Crux AI. Gemini este un AI și poate să facă greșeli. Este posibil ca unele tipuri de conținut să nu fie adecvate pentru toată lumea. Poți să <ph name="BEGIN_LINK_MANAGE_ACTIVITY"/>gestionezi activitatea<ph name="END_LINK_MANAGE_ACTIVITY"/>, inclusiv informațiile despre locație. <ph name="BEGIN_LINK_LEARN_MORE"/>Află mai multe despre alegerile tale<ph name="END_LINK_LEARN_MORE"/></translation>
 <translation id="7399045143794278225">Personalizează sincronizarea</translation>
 <translation id="7399616692258236448">Solicitările de localizare sunt blocate automat pentru toate site-urile, cu excepția celor pe care le permiți</translation>
 <translation id="7399802613464275309">Verificare de siguranță</translation>
@@ -8379,12 +8379,12 @@ Mai ai # de parole compromise. Managerul de parole Crux recomandă să verifici 
 <translation id="7434969625063495310">Nu s-a putut adăuga serverul de imprimare. Verifică ce configurație are serverul și încearcă din nou.</translation>
 <translation id="7435500219604275502">Aplică actualizarea</translation>
 <translation id="7439519621174723623">Adaugă un nume de dispozitiv pentru a continua</translation>
-<translation id="7404610376221341525">Căutare Brave</translation>
+<translation id="2774602160722289395">Căutare Crux</translation>
 <translation id="7441736921018636843">Ca să modifici setarea, <ph name="BEGIN_LINK"/>resetează sincronizarea<ph name="END_LINK"/> pentru a elimina expresia de acces pentru sincronizare</translation>
 <translation id="7441830548568730290">Alți utilizatori</translation>
 <translation id="744341768939279100">Creați un profil nou</translation>
 <translation id="744366959743242014">Se încarcă datele. Procesul poate dura câteva secunde.</translation>
-<translation id="6470635120107893736">Accesează-ți parolele oricând te conectezi la Contul Brave</translation>
+<translation id="6470635120107893736">Accesează-ți parolele oricând te conectezi la Contul Crux</translation>
 <translation id="7444176988908839653">{COUNT,plural, =0{Cookie-urile vor fi blocate din nou astăzi}=1{Cookie-urile vor fi blocate din nou mâine}few{# zile până când cookie-urile vor fi blocate din nou}other{# de zile până când cookie-urile vor fi blocate din nou}}</translation>
 <translation id="7448430327655618736">Instalează automat aplicații</translation>
 <translation id="7448664748118305024">Șterge datele salvate de site-uri pe dispozitiv când închizi toate ferestrele</translation>
@@ -8531,7 +8531,7 @@ Mai ai # de parole compromise. Managerul de parole Crux recomandă să verifici 
 <translation id="7563576896417108627">Personalizează și controlează <ph name="APP_NAME"/>. Este disponibilă o actualizare.</translation>
 <translation id="756445078718366910">Deschide fereastra de browser</translation>
 <translation id="7564847347806291057">Oprește procesul</translation>
-<translation id="756503097602602175">Poți să gestionezi Conturile Brave conectate din <ph name="LINK_BEGIN"/>Setări<ph name="LINK_END"/>. Permisiunile pe care le-ai acordat site-urilor și aplicațiilor se pot aplica tuturor conturilor. Dacă nu vrei ca site-urile sau aplicațiile să îți acceseze informațiile contului, poți să te conectezi pe <ph name="DEVICE_TYPE"/> ca invitat sau să navighezi pe web într-o <ph name="LINK_2_BEGIN"/>fereastră incognito<ph name="LINK_2_END"/>.</translation>
+<translation id="756503097602602175">Poți să gestionezi Conturile Crux conectate din <ph name="LINK_BEGIN"/>Setări<ph name="LINK_END"/>. Permisiunile pe care le-ai acordat site-urilor și aplicațiilor se pot aplica tuturor conturilor. Dacă nu vrei ca site-urile sau aplicațiile să îți acceseze informațiile contului, poți să te conectezi pe <ph name="DEVICE_TYPE"/> ca invitat sau să navighezi pe web într-o <ph name="LINK_2_BEGIN"/>fereastră incognito<ph name="LINK_2_END"/>.</translation>
 <translation id="7566723889363720618">F12</translation>
 <translation id="7566969018588966785">Creează o combinație de taste</translation>
 <translation id="7567100268516475532">Mută fila în afișarea împărțită</translation>
@@ -8588,7 +8588,7 @@ Mai ai # de parole compromise. Managerul de parole Crux recomandă să verifici 
 <translation id="7612497353238585898">Site activ</translation>
 <translation id="7612655942094160088">Activarea funcțiilor telefonului conectat.</translation>
 <translation id="7612989789287281429">Se conectează…</translation>
-<translation id="4524799076012309153">Instalează extensia Căutare Brave pentru Microsoft Edge</translation>
+<translation id="3918784458766456893">Instalează extensia Căutare Crux pentru Microsoft Edge</translation>
 <translation id="7615365294369022248">A apărut o eroare la adăugarea contului</translation>
 <translation id="7616964248951412133">Site-urile folosesc această funcție pentru a captura și a folosi intrările de la mouse, de exemplu, pentru jocuri sau aplicații pentru desktop la distanță</translation>
 <translation id="7617263010641145920">Activează Magazinul Play</translation>
@@ -8773,7 +8773,7 @@ Aici pot fi incluse informații despre software-ul instalat, fișiere, browser, 
 Apasă un comutator sau o tastă atribuită pentru a elimina atribuirea</translation>
 <translation id="7745554356330788383">Reîncarcă pagina pentru a aplica setările actualizate pentru <ph name="EXTENSION_NAME"/> pe acest site</translation>
 <translation id="7745677556280361868">Elimini rețeaua din pagina abonamentului Passpoint?</translation>
-<translation id="240347841419137708">Ca să ofere funcții precum detectarea escrocheriilor, Brave poate să folosească modele AI care rulează direct pe dispozitivul tău. Când opțiunea este dezactivată, este posibil ca aceste funcții să nu fie disponibile. <ph name="BEGIN_LINK"/>Află mai multe despre AI pe dispozitiv<ph name="END_LINK"/></translation>
+<translation id="240347841419137708">Ca să ofere funcții precum detectarea escrocheriilor, Crux poate să folosească modele AI care rulează direct pe dispozitivul tău. Când opțiunea este dezactivată, este posibil ca aceste funcții să nu fie disponibile. <ph name="BEGIN_LINK"/>Află mai multe despre AI pe dispozitiv<ph name="END_LINK"/></translation>
 <translation id="7750228210027921155">Picture-in-picture</translation>
 <translation id="7751260505918304024">Afișați-le pe toate</translation>
 <translation id="7752832973194460442">Informații despre aplicațiile pentru Android</translation>
@@ -8821,7 +8821,7 @@ Apasă un comutator sau o tastă atribuită pentru a elimina atribuirea</transla
 <translation id="7777624210360383048">Comanda rapidă <ph name="SHORTCUT"/> pentru <ph name="EXTENSION_NAME"/></translation>
 <translation id="777852709704682967">&amp;Deschide managerul de marcaje</translation>
 <translation id="7779840061887151693">ecran</translation>
-<translation id="7780716468751073938">Nici conversațiile tale cu Gemini și nici <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>datele tale din Brave Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> nu vor fi examinate sau folosite pentru a îmbunătăți modelele AI generative. Gemini este un AI și poate să facă greșeli. Este posibil ca unele tipuri de conținut să nu fie adecvate pentru toată lumea.</translation>
+<translation id="7780716468751073938">Nici conversațiile tale cu Gemini și nici <ph name="BEGIN_LINK_WORKSPACE_DATA_PRIVACY"/>datele tale din Crux Workspace<ph name="END_LINK_WORKSPACE_DATA_PRIVACY"/> nu vor fi examinate sau folosite pentru a îmbunătăți modelele AI generative. Gemini este un AI și poate să facă greșeli. Este posibil ca unele tipuri de conținut să nu fie adecvate pentru toată lumea.</translation>
 <translation id="7780992949171378848">Trimite o solicitare de renunțare la site-uri privind folosirea datelor tale</translation>
 <translation id="7133029962458727180">Nu mai există sugestii de la Crux</translation>
 <translation id="7782717250816686129">Stochează datele persistente pe ecranul de conectare și introdu datele de conectare în sesiune.</translation>
@@ -9101,7 +9101,7 @@ Extensie: <ph name="EXTENSION_FILE"/>
 Fișier cheie: <ph name="KEY_FILE"/>
 
 Păstrează fișierul cu cheia într-un loc sigur. Acesta va fi necesar la crearea noilor versiuni ale extensiei.</translation>
-<translation id="8000020256436988724">Bara de instrumente Brave</translation>
+<translation id="8000020256436988724">Bara de instrumente Crux</translation>
 <translation id="800117767980299235">Evidențiere verbală</translation>
 <translation id="8001561107130904792">Permiterea accesului la conținutul paginii</translation>
 <translation id="8002274832045662704">Configurare avansată a imprimantei</translation>
@@ -9133,7 +9133,7 @@ Păstrează fișierul cu cheia într-un loc sigur. Acesta va fi necesar la crear
 <translation id="8018313076035239964">Stabilește ce informații pot să folosească site-urile și ce conținut pot afișa</translation>
 <translation id="801927266093816478">Gestionează modul în care site-urile folosesc cookie-urile și datele tale</translation>
 <translation id="802154636333426148">Descărcarea nu a reușit</translation>
-<translation id="8023133589013344428">Gestionează limbile în setările sistemului de operare Brave Flex</translation>
+<translation id="8023133589013344428">Gestionează limbile în setările sistemului de operare Crux Flex</translation>
 <translation id="8023801379949507775">Actualizează extensiile acum</translation>
 <translation id="8024161440284949905">Continuă cu aceste file</translation>
 <translation id="8025151549289123443">Ecranul de blocare și conectarea</translation>
@@ -9224,7 +9224,7 @@ Păstrează fișierul cu cheia într-un loc sigur. Acesta va fi necesar la crear
 <translation id="8084417885464859041">Folosește Gemini în siguranță</translation>
 <translation id="8084429490152575036">Setări APN pentru rețele mobile</translation>
 <translation id="8084628902026812045">Acest site nu folosește o conexiune securizată și este posibil ca fișierul să fi fost modificat</translation>
-<translation id="808488435221187916">Informațiile tale sunt disponibile în Portofelul Brave pe orice dispozitiv conectat.</translation>
+<translation id="808488435221187916">Informațiile tale sunt disponibile în Portofelul Crux pe orice dispozitiv conectat.</translation>
 <translation id="8086015605808120405">Se configurează <ph name="PRINTER_NAME"/>…</translation>
 <translation id="8086121155774250556">Această filă permite accesul la ecranul tău</translation>
 <translation id="80866457114322936">{NUM_FILES,plural, =1{Fișierul este criptat. Solicită-i proprietarului să îl decripteze.}few{Unele dintre aceste fișiere sunt criptate. Solicită-i proprietarului să le decripteze.}other{Unele dintre aceste fișiere sunt criptate. Solicită-i proprietarului să le decripteze.}}</translation>
@@ -9263,7 +9263,7 @@ Păstrează fișierul cu cheia într-un loc sigur. Acesta va fi necesar la crear
 <translation id="8109991406044913868">Temă creată cu AI</translation>
 <translation id="8110393529211831722">Abonamentul este instalat numai pe acest dispozitiv și nu este sincronizat cu alte dispozitive din contul tău. <ph name="LINK_BEGIN"/>Află mai multe<ph name="LINK_END"/></translation>
 <translation id="8110489095782891123">Se descarcă agenda...</translation>
-<translation id="8110781914702267195">Accesează Portofelul Brave ca să gestionezi <ph name="BEGIN_LINK1"/>datele și preferințele de confidențialitate<ph name="END_LINK1"/> sau <ph name="BEGIN_LINK2"/>metodele de plată<ph name="END_LINK2"/> și <ph name="BEGIN_LINK3"/>permisele<ph name="END_LINK3"/>, cum ar fi cardurile de fidelitate</translation>
+<translation id="8110781914702267195">Accesează Portofelul Crux ca să gestionezi <ph name="BEGIN_LINK1"/>datele și preferințele de confidențialitate<ph name="END_LINK1"/> sau <ph name="BEGIN_LINK2"/>metodele de plată<ph name="END_LINK2"/> și <ph name="BEGIN_LINK3"/>permisele<ph name="END_LINK3"/>, cum ar fi cardurile de fidelitate</translation>
 <translation id="8114925369073821854">Permisiune pentru microfon pentru <ph name="APP_NAME"/></translation>
 <translation id="8116497846156149">Cere aprobarea părintelui</translation>
 <translation id="8118276691321086429"><ph name="PASSWORD_MANAGER_BRAND"/> reține modul în care te-ai conectat și te conectează automat când este posibil. Când opțiunea este dezactivată, ți se va solicita confirmarea de fiecare dată.</translation>
@@ -9312,7 +9312,7 @@ Păstrează fișierul cu cheia într-un loc sigur. Acesta va fi necesar la crear
 <translation id="814870937590541483">Mai multe acțiuni pentru fișierele din Google Drive</translation>
 <translation id="8148760431881541277">Limitează conectarea</translation>
 <translation id="8149596686567059924">Pachetul de actualizare nu a putut fi despachetat.</translation>
-<translation id="932155016683443951">Pentru a folosi parolele salvate pe telefon, descarcă Brave pentru iOS și conectează-te la Contul Brave.</translation>
+<translation id="932155016683443951">Pentru a folosi parolele salvate pe telefon, descarcă Crux pentru iOS și conectează-te la Contul Crux.</translation>
 <translation id="8150396590017071059">Schimbă codul PIN pentru Managerul de parole</translation>
 <translation id="8151057139207656239">Detaliile versiunii au fost copiate</translation>
 <translation id="815114315010033526">Folosește un cod QR</translation>
@@ -9369,7 +9369,7 @@ Păstrează fișierul cu cheia într-un loc sigur. Acesta va fi necesar la crear
 <translation id="8199300056570174101">Proprietăți pentru dispozitiv și rețea (serviciu)</translation>
 <translation id="8200772114523450471">Reia</translation>
 <translation id="8202827109322349110">Deschide în editorul de bază</translation>
-<translation id="912225951896594871">Panoul Căutare Brave</translation>
+<translation id="912225951896594871">Panoul Căutare Crux</translation>
 <translation id="8203152941016626022">numele dispozitivului în Trimiterea în apropiere</translation>
 <translation id="8203732864715032075">Îți trimite notificări și are ca setare prestabilită reținerea acestui computer pentru Messages <ph name="LINK_BEGIN"/>Află mai multe<ph name="LINK_END"/></translation>
 <translation id="8203795194971602413">Clic dreapta</translation>
@@ -9605,7 +9605,7 @@ Păstrează fișierul cu cheia într-un loc sigur. Acesta va fi necesar la crear
 <translation id="8376451933628734023">Dacă aplicația web încearcă să te facă să crezi că este o altă aplicație, dezinstaleaz-o.</translation>
 <translation id="8376532149031784008">Se reîncarcă <ph name="DOMAIN"/>...</translation>
 <translation id="8376610503048439696">Extensiile instalate de administrator pot în continuare să citească și să modifice acest site</translation>
-<translation id="2790916299775928255">Panoul lateral Căutare Brave</translation>
+<translation id="2790916299775928255">Panoul lateral Căutare Crux</translation>
 <translation id="837790003026572432">Proiectarea conținutului audio din filă nu este acceptată pe acest dispozitiv</translation>
 <translation id="8378714024927312812">Gestionat de organizația ta</translation>
 <translation id="8379988659465232385">Numele trebuie completat</translation>
@@ -9644,7 +9644,7 @@ Păstrează fișierul cu cheia într-un loc sigur. Acesta va fi necesar la crear
 <translation id="8410133743809404768">Poți căuta în bara de adrese folosind @istoric, precum și din pagina Istoric</translation>
 <translation id="8411043186249152291">ecran complet</translation>
 <translation id="8412136526970428322">Permisiuni acordate: <ph name="PERMISSION"/> și încă <ph name="COUNT"/></translation>
-<translation id="4079543638040839237">Se aplică <ph name="BEGIN_LINK1"/>Termenii Brave<ph name="END_LINK1"/> și <ph name="BEGIN_LINK2"/>Notificarea privind confidențialitatea în Aplicațiile Gemini<ph name="END_LINK2"/>.</translation>
+<translation id="4079543638040839237">Se aplică <ph name="BEGIN_LINK1"/>Termenii Crux<ph name="END_LINK1"/> și <ph name="BEGIN_LINK2"/>Notificarea privind confidențialitatea în Aplicațiile Gemini<ph name="END_LINK2"/>.</translation>
 <translation id="3557744942374560988">Protejează împotriva site-urilor, descărcărilor și extensiilor despre care se știe că sunt periculoase. Când accesezi un site, Crux trimite la Crux o parte obscurizată a adresei URL printr-un server pentru confidențialitate care îți ascunde adresa IP. Dacă un site are un comportament suspect, sunt trimise și adresele URL complete și fragmente din conținutul paginilor.</translation>
 <translation id="8414396119627470038">Conectează-te la <ph name="SITE_ETLD_PLUS_ONE"/> de pe <ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/></translation>
 <translation id="8415120635186642416">Cercetează orice</translation>
@@ -9847,7 +9847,7 @@ Păstrează fișierul cu cheia într-un loc sigur. Acesta va fi necesar la crear
 <translation id="8571213806525832805">Ultimele 4 săptămâni</translation>
 <translation id="8571323456914890254">Deschide în afișarea împărțită</translation>
 <translation id="8571687764447439720">Adaugă un tichet Kerberos</translation>
-<translation id="8572052284359771939">Trimite adresele URL ale site-urilor pe care le accesezi și un mic eșantion cu conținutul paginilor, descărcări, activități ale extensiilor și informații despre sistem la Navigarea sigură Brave pentru a verifica dacă sunt dăunătoare.</translation>
+<translation id="8572052284359771939">Trimite adresele URL ale site-urilor pe care le accesezi și un mic eșantion cu conținutul paginilor, descărcări, activități ale extensiilor și informații despre sistem la Navigarea sigură Crux pentru a verifica dacă sunt dăunătoare.</translation>
 <translation id="8573111744706778015">Introdu „uo7” pentru a obține „ươ”</translation>
 <translation id="8574990355410201600">Permite întotdeauna sunetul pe <ph name="HOST"/></translation>
 <translation id="8575286410928791436">Pentru a ieși, ține apăsată tasta <ph name="KEY_EQUIVALENT"/>.</translation>
@@ -9902,7 +9902,7 @@ Păstrează fișierul cu cheia într-un loc sigur. Acesta va fi necesar la crear
 <translation id="8619803522055190423">Proiectare umbră</translation>
 <translation id="8620206585293032550">Aspect de file inactive</translation>
 <translation id="8621979332865976405">Arată întregul ecran</translation>
-<translation id="6089523089512126744">Modul AI din Căutarea Brave și aplicațiile conectate</translation>
+<translation id="6565234141488818996">Modul AI din Căutarea Crux și aplicațiile conectate</translation>
 <translation id="8624944202475729958"><ph name="PROFILE_NAME"/>: <ph name="ERROR_DESCRIPTION"/></translation>
 <translation id="8625124982056504555">Citește numerele de serie ale dispozitivului ChromeOS și ale componentelor</translation>
 <translation id="862542460444371744">&amp;Extensii</translation>
@@ -9917,7 +9917,7 @@ Păstrează fișierul cu cheia într-un loc sigur. Acesta va fi necesar la crear
 <translation id="8631032106121706562">Petale</translation>
 <translation id="8632104508818855045">Anterior, ai ales să nu permiți extensii pe <ph name="ORIGIN"/></translation>
 <translation id="8633025649649592204">Activitate recentă</translation>
-<translation id="423702950449472136">Începând cu luna decembrie 2022, versiunile vechi ale aplicațiilor Brave nu se vor mai deschide pe dispozitivele Linux. Poți verifica dacă există o nouă versiune disponibilă.</translation>
+<translation id="423702950449472136">Începând cu luna decembrie 2022, versiunile vechi ale aplicațiilor Crux nu se vor mai deschide pe dispozitivele Linux. Poți verifica dacă există o nouă versiune disponibilă.</translation>
 <translation id="8634348081024879304">Nu vei mai putea folosi cardul virtual cu Google Pay. <ph name="BEGIN_LINK"/>Află despre cardurile virtuale<ph name="END_LINK"/></translation>
 <translation id="8634703204743010992">Tastatura virtuală ChromeOS</translation>
 <translation id="8635399646025169806">Păstrezi grupul de file?</translation>
@@ -9932,7 +9932,7 @@ Păstrează fișierul cu cheia într-un loc sigur. Acesta va fi necesar la crear
 <translation id="8642577642520207435">Permisiune pentru camera foto pentru <ph name="APP_NAME"/></translation>
 <translation id="8642900771896232685">2 secunde</translation>
 <translation id="8642947597466641025">Măriți textul</translation>
-<translation id="6529597483902964581">Fișierul <ph name="FILE_NAME"/> poate fi periculos. Îl trimiți la Protecția avansată Brave pentru scanare?</translation>
+<translation id="6529597483902964581">Fișierul <ph name="FILE_NAME"/> poate fi periculos. Îl trimiți la Protecția avansată Crux pentru scanare?</translation>
 <translation id="864423554496711319">Dispozitive salvate în cont</translation>
 <translation id="8644655801811752511">Această cheie de securitate nu poate fi resetată. Încearcă să resetezi cheia imediat după ce o introduci.</translation>
 <translation id="8645354835496065562">Permite în continuare accesul la senzori</translation>
@@ -9963,7 +9963,7 @@ Păstrează fișierul cu cheia într-un loc sigur. Acesta va fi necesar la crear
 <translation id="8662671328352114214">Conectează-te la rețeaua <ph name="TYPE"/></translation>
 <translation id="8662795692588422978">Persoane</translation>
 <translation id="8662911384982557515">Schimbă pagina de pornire la: <ph name="HOME_PAGE"/></translation>
-<translation id="8662978096466608964">Brave nu poate seta imaginea de fundal.</translation>
+<translation id="8662978096466608964">Crux nu poate seta imaginea de fundal.</translation>
 <translation id="8663099077749055505">Blocați întotdeauna descărcarea automată a mai multor fișiere pentru <ph name="HOST"/></translation>
 <translation id="8664389313780386848">&amp;Afișează sursa paginii</translation>
 <translation id="8665110742939124773">Ai introdus un cod de acces incorect. Încearcă din nou.</translation>
@@ -9991,7 +9991,7 @@ Păstrează fișierul cu cheia într-un loc sigur. Acesta va fi necesar la crear
 <translation id="8678538439778360739">Datele au fost criptate cu expresia de acces pentru sincronizare la <ph name="TIME"/>. Acest lucru nu este valabil pentru metodele de plată și adresele din Google Pay.</translation>
 <translation id="8678933587484842200">Cum dorești să se lanseze această aplicație?</translation>
 <translation id="8679054765393461130">Lista pentru selectarea rețelei de redare va declanșa rețeaua Wi-Fi pentru căutare frecventă. Acest lucru poate afecta performanța rețelei Wi-Fi.</translation>
-<translation id="4251909665067750757">Conectează-te pentru a-ți accesa marcajele, istoricul, parolele și alte setări pe toate dispozitivele. În plus, te vei conecta automat la serviciile Brave.</translation>
+<translation id="4251909665067750757">Conectează-te pentru a-ți accesa marcajele, istoricul, parolele și alte setări pe toate dispozitivele. În plus, te vei conecta automat la serviciile Crux.</translation>
 <translation id="8681886425883659911">Anunțurile sunt blocate pe site-urile despre care se știe că afișează anunțuri deranjante sau înșelătoare</translation>
 <translation id="8682730193597992579"><ph name="PRINTER_NAME"/> este conectată și pregătită</translation>
 <translation id="8683720831806477407">Aplicabilitatea instrumentului pentru actualizări</translation>
@@ -10254,7 +10254,7 @@ Aici pot fi incluse informații despre software-ul instalat, fișiere, browser, 
 <translation id="8877448029301136595">[directorul părinte]</translation>
 <translation id="8879284080359814990">&amp;Afișează ca filă</translation>
 <translation id="8879921471468674457">Reține informațiile de conectare</translation>
-<translation id="1470846537074844955">Caut&amp;ă această pagină pe Brave...</translation>
+<translation id="1470846537074844955">Caut&amp;ă această pagină pe Crux...</translation>
 <translation id="8880054210564666174">Nu s-a putut descărca agenda. Verifică starea conexiunii la rețea și <ph name="LINK_BEGIN"/>încearcă din nou<ph name="LINK_END"/>.</translation>
 <translation id="8881020143150461183">Încearcă din nou. Pentru asistență tehnică, ia legătura cu <ph name="CARRIER_NAME"/>.</translation>
 <translation id="8881641623099832249">Acest cont nu poate folosi Gemini</translation>
@@ -10357,9 +10357,9 @@ Aici pot fi incluse informații despre software-ul instalat, fișiere, browser, 
 <translation id="8963117664422609631">Accesează setările site-ului</translation>
 <translation id="8964927371396953727">Confirmă-ți identitatea pentru a folosi și a salva parole în contul <ph name="ACCOUNT_EMAIL"/></translation>
 <translation id="8965037249707889821">Introduceți parola veche</translation>
-<translation id="3683930175091707015">Dezvolți extensii? Rămâi la curent cu <ph name="BEGIN_LINK"/>Noutățile<ph name="END_LINK"/> din documentația pentru dezvoltatori privind extensiile Brave.</translation>
+<translation id="3683930175091707015">Dezvolți extensii? Rămâi la curent cu <ph name="BEGIN_LINK"/>Noutățile<ph name="END_LINK"/> din documentația pentru dezvoltatori privind extensiile Crux.</translation>
 <translation id="8967427617812342790">Adaugă în lista de lectură</translation>
-<translation id="8968527460726243404">Instrument de scriere a imaginilor de sistem pentru sistemul de operare Brave</translation>
+<translation id="8968527460726243404">Instrument de scriere a imaginilor de sistem pentru sistemul de operare Crux</translation>
 <translation id="8968766641738584599">Salvează cardul</translation>
 <translation id="8970232194848546151">Trimite un link pe alt dispozitiv</translation>
 <translation id="8970887620466824814">A apărut o eroare.</translation>
@@ -10436,7 +10436,7 @@ Aici pot fi incluse informații despre software-ul instalat, fișiere, browser, 
 <translation id="9011393886518328654">Note despre versiune</translation>
 <translation id="9012013036616593083">Momentan, Gemini nu este disponibil. Încearcă din nou mai târziu.</translation>
 <translation id="9012122671773859802">Mută încontinuu ecranul, odată cu mouse-ul</translation>
-<translation id="9012585441087414258">Protejează împotriva site-urilor, descărcărilor și extensiilor despre care se știe că sunt periculoase. Dacă o pagină face ceva suspect, adresele URL și fragmente din conținutul paginii sunt trimise la Navigarea sigură Brave.</translation>
+<translation id="9012585441087414258">Protejează împotriva site-urilor, descărcărilor și extensiilor despre care se știe că sunt periculoase. Dacă o pagină face ceva suspect, adresele URL și fragmente din conținutul paginii sunt trimise la Navigarea sigură Crux.</translation>
 <translation id="9014206344398081366">Tutorial ChromeVox</translation>
 <translation id="9014674417732091912">Mutat pe rândul <ph name="ROW_NUMBER"/></translation>
 <translation id="9015111999662965458">Pentru a se asigura că dispozitivul poate fi folosit în siguranță, organizația ta poate avea nevoie de informații despre sistemul de operare, browser, setări, precum și despre software-ul instalat pe dispozitiv</translation>
@@ -10480,7 +10480,7 @@ Aici pot fi incluse informații despre software-ul instalat, fișiere, browser, 
 <translation id="9042827002460091668">Verifică-ți conexiunea la internet și încearcă din nou</translation>
 <translation id="9042893549633094279">Confidențialitate și securitate</translation>
 <translation id="9043264199499366189">Abonează-te la evenimentele de sistem ChromeOS Flex</translation>
-<translation id="41663655423711542">Contactează asistența Brave pentru persoanele cu dizabilități</translation>
+<translation id="41663655423711542">Contactează asistența Crux pentru persoanele cu dizabilități</translation>
 <translation id="9044646465488564462">Conectarea la rețea nu s-a realizat: <ph name="DETAILS"/></translation>
 <translation id="9045160989383249058">Lista de lecturi s-a mutat într-un panou lateral nou. Încearcă-l aici.</translation>
 <translation id="9048745018038487540">Selectează toate fonturile</translation>
@@ -10614,7 +10614,7 @@ Aici pot fi incluse informații despre software-ul instalat, fișiere, browser, 
 <translation id="9148058034647219655">Ieși</translation>
 <translation id="9148126808321036104">Conectează-te din nou</translation>
 <translation id="9148963623915467028">Acest site îți poate accesa locația.</translation>
-<translation id="8612843065211540810">Întreabă Brave despre această pagină</translation>
+<translation id="8612843065211540810">Întreabă Crux despre această pagină</translation>
 <translation id="9149866541089851383">Editează...</translation>
 <translation id="9150045010208374699">Utilizează camera foto</translation>
 <translation id="9150079578948279438">Profilul nu a putut fi eliminat. Încearcă din nou sau contactează operatorul pentru asistență tehnică.</translation>
@@ -10633,7 +10633,7 @@ Aici pot fi incluse informații despre software-ul instalat, fișiere, browser, 
     <ph name="BEGIN_LIST"/>
       <ph name="LIST_ITEM"/>să verifici cablurile de rețea, modemul și routerul;
       <ph name="LIST_ITEM"/>să te reconectezi la Wi-Fi;
-      <ph name="LIST_ITEM"/>să rulezi Diagnostice conectivitate Brave.
+      <ph name="LIST_ITEM"/>să rulezi Diagnostice conectivitate Crux.
     <ph name="END_LIST"/></translation>
 <translation id="9161172953291434881">Ai încredere să oferi datele tale acestui site?</translation>
 <translation id="9165856803582999927">Scanează codul QR cu camera foto a dispozitivului pe care vrei să creezi și să salvezi cheia de acces pentru <ph name="APP_NAME"/></translation>
@@ -10659,13 +10659,13 @@ Aici pot fi incluse informații despre software-ul instalat, fișiere, browser, 
 <translation id="9179524979050048593">Numele de utilizator de pe ecranul de conectare</translation>
 <translation id="9180380851667544951">Site-ul poate permite accesul la ecranul tău</translation>
 <translation id="9180847522826713506">Pentru a vedea parola sau pentru a adăuga o notă despre ea, dă clic pe pictograma cheie</translation>
-<translation id="9183302530794969518">Documente Brave</translation>
+<translation id="9183302530794969518">Documente Crux</translation>
 <translation id="918352324374649435">{COUNT,plural, =1{Aplicație}few{# aplicații}other{# de aplicații}}</translation>
 <translation id="9185698642371842814">Întreabă folosind Modul AI</translation>
 <translation id="9186743636216815027">{NUM_APPS,plural,offset:2 =1{Administratorul tău poate să îți înregistreze ecranul cu <ph name="APP0_NAME"/>. Nu vei primi o notificare când începe înregistrarea.}=2{Administratorul poate să îți înregistreze ecranul cu <ph name="APP0_NAME"/> și <ph name="APP1_NAME"/>. Nu vei primi o notificare când începe înregistrarea.}=3{Administratorul poate să îți înregistreze ecranul cu <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> și încă o aplicație. Nu vei primi o notificare când începe înregistrarea.}few{Administratorul poate să îți înregistreze ecranul cu <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> și încă # aplicații. Nu vei primi o notificare când începe înregistrarea.}other{Administratorul poate să îți înregistreze ecranul cu <ph name="APP0_NAME"/>, <ph name="APP1_NAME"/> și încă # de aplicații. Nu vei primi o notificare când începe înregistrarea.}}</translation>
 <translation id="9187967020623675250">Tastele nu corespund. Apasă pe orice tastă pentru <ph name="RESPONSE"/>.</translation>
 <translation id="9192019773545828776">Auzi feedback rostit, ca să poți folosi dispozitivul fără să te uiți la ecran. Feedbackul Braille este disponibil pe un dispozitiv conectat. Folosește Ctrl + Alt + Z ca să activezi și să dezactivezi ChromeVox. Folosește tasta de căutare + săgeată spre stânga sau săgeată spre dreapta pentru a naviga. Folosește tasta de căutare + bara de spațiu pentru a selecta (activa).</translation>
-<translation id="6436745840109002184">Când organizația limitează salvarea în Contul Brave, nu poți să permiți accesul sau să te alături grupurilor de file</translation>
+<translation id="6436745840109002184">Când organizația limitează salvarea în Contul Crux, nu poți să permiți accesul sau să te alături grupurilor de file</translation>
 <translation id="9197456336762295195">Scanează codul QR cu camera foto a dispozitivului care are cheia de acces pentru google.com</translation>
 <translation id="919840898042157087">Mișcare statică</translation>
 <translation id="9199503643457729322">Dă clic pentru a închide Ghidul privind confidențialitatea.</translation>
@@ -10700,7 +10700,7 @@ Aici pot fi incluse informații despre software-ul instalat, fișiere, browser, 
 <translation id="923306663772315007">Trimite pe &amp;dispozitivul tău</translation>
 <translation id="923467487918828349">Afișează-le pe toate</translation>
 <translation id="923900195646492191">{NUM_EXTENSIONS,plural, =1{Pentru a gestiona opțiunea, deschide Extensii}few{Pentru a gestiona opțiunile, deschide Extensii}other{Pentru a gestiona opțiunile, deschide Extensii}}</translation>
-<translation id="924818813611903184">Gestionează limbile în setările sistemului de operare Brave</translation>
+<translation id="924818813611903184">Gestionează limbile în setările sistemului de operare Crux</translation>
 <translation id="925575170771547168">Astfel, se vor șterge <ph name="TOTAL_USAGE"/> din datele stocate de site-uri</translation>
 <translation id="927864230077808465">Aplicațiile web izolate nu pot controla cititoarele de carduri inteligente</translation>
 <translation id="930268624053534560">Marcaje temporale detaliate</translation>
@@ -10745,15 +10745,15 @@ Aici pot fi incluse informații despre software-ul instalat, fișiere, browser, 
 <translation id="961856697154696964">Șterge datele de navigare</translation>
 <translation id="962802172452141067">Arborele cu dosarele de marcaje</translation>
 <translation id="963000966785016697">Caută imaginea cu <ph name="VISUAL_SEARCH_PROVIDER"/></translation>
-<translation id="964286338916298286">Administratorul IT a dezactivat accesoriile Brave pentru dispozitiv.</translation>
+<translation id="964286338916298286">Administratorul IT a dezactivat accesoriile Crux pentru dispozitiv.</translation>
 <translation id="964790508619473209">Aranjarea pe ecran</translation>
-<translation id="1959581454088301212">Întreabă Brave despre fila anterioară: <ph name="TAB_TITLE"/></translation>
+<translation id="1959581454088301212">Întreabă Crux despre fila anterioară: <ph name="TAB_TITLE"/></translation>
 <translation id="2319987523713598165">Raportează o problemă privind Crux Cast</translation>
 <translation id="966588271015727539">Selectează un afișaj Braille prin Bluetooth</translation>
 <translation id="96756691973639907">Mai multe acțiuni pentru <ph name="MODULE_NAME"/></translation>
 <translation id="967624055006145463">Date stocate</translation>
 <translation id="96774243435178359">Imprimante gestionate</translation>
-<translation id="967745417352972504">Accesează Portofelul Brave pentru a adăuga sau a gestiona <ph name="BEGIN_LINK_PAYMENT_METHODS"/>metode de plată<ph name="END_LINK_PAYMENT_METHODS"/> și <ph name="BEGIN_LINK_PASSES"/>permise<ph name="END_LINK_PASSES"/>, cum ar fi cardurile de fidelitate, actele de identitate și ofertele</translation>
+<translation id="967745417352972504">Accesează Portofelul Crux pentru a adăuga sau a gestiona <ph name="BEGIN_LINK_PAYMENT_METHODS"/>metode de plată<ph name="END_LINK_PAYMENT_METHODS"/> și <ph name="BEGIN_LINK_PASSES"/>permise<ph name="END_LINK_PASSES"/>, cum ar fi cardurile de fidelitate, actele de identitate și ofertele</translation>
 <translation id="968000525894980488">Activează serviciile Google Play.</translation>
 <translation id="968037381421390582">In&amp;serează și caută „<ph name="SEARCH_TERMS"/>”</translation>
 <translation id="969096075394517431">Schimbați limbile</translation>
@@ -10791,7 +10791,7 @@ Aici pot fi incluse informații despre software-ul instalat, fișiere, browser, 
 <translation id="995755448277384931">Adaugă codul IBAN</translation>
 <translation id="996250603853062861">Se stabilește conexiunea securizată...</translation>
 <translation id="997143476478634194">Site-urile aplică automat această setare când le accesezi. De obicei, site-urile trimit notificări ca să te informeze cu privire la știri de ultimă oră sau mesaje de chat.</translation>
-<translation id="3285581355655524751">Activează <ph name="LINK1_BEGIN"/>Sincronizarea Brave<ph name="LINK1_END"/> pentru a folosi Sincronizarea Wi-Fi. <ph name="LINK2_BEGIN"/>Află mai multe<ph name="LINK2_END"/></translation>
+<translation id="6403455764917686926">Activează <ph name="LINK1_BEGIN"/>Sincronizarea Crux<ph name="LINK1_END"/> pentru a folosi Sincronizarea Wi-Fi. <ph name="LINK2_BEGIN"/>Află mai multe<ph name="LINK2_END"/></translation>
 <translation id="998347228911661591">Sincronizează grupurile de file</translation>
 <translation id="998747458861718449">I&amp;nspectează</translation>
 <translation id="998852291477823323">Acțiunea a fost interzisă de politicile configurate.</translation>
@@ -10890,7 +10890,7 @@ Aici pot fi incluse informații despre software-ul instalat, fișiere, browser, 
 <translation id="4206852577678288113">Activează modul dezvoltator pentru a utiliza această extensie, dar numai dacă ai încredere în extensie. Aceasta poate conține caracteristici experimentale și nu a fost revizuită de Web Store.</translation>
 <translation id="4949006391524401372">Această extensie a fost dezactivată de politica corporativă deoarece nu mai este disponibilă în magazinul Web.</translation>
 <translation id="5899585985956756612">Permiteți în modul incognito</translation>
-<translation id="6436164536244065364">Vizualizați în Magazinul web Brave</translation>
+<translation id="6436164536244065364">Vizualizați în Magazinul web Crux</translation>
 <translation id="38046578254905003">Găsește extensii și teme în <ph name="BEGIN_LINK"/>Magazinul Web<ph name="END_LINK"/></translation>
 <translation id="5716623990809228300">Descoperiți mai multe extensii și teme în<ph name="BEGIN_LINK"/>Magazinul web<ph name="END_LINK"/></translation>
 <translation id="3873121930618553927">Folosiți agenți de programare cu IA pentru a crea extensii? Instalați <ph name="BEGIN_LINK"/><ph name="CHROME_EXTENSIONS"/> și <ph name="WEB_STORE_SKILL"/><ph name="END_LINK"/> pentru a-i preda agentului dvs. de programare cele mai recente actualizări de API și cele mai bune practici.</translation>

@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/psst/psst_tab_web_contents_observer.h"
+#include "crux/browser/psst/psst_tab_web_contents_observer.h"
 
 #include <algorithm>
 #include <string>
@@ -18,17 +18,17 @@
 #include "base/test/scoped_feature_list.h"
 #include "base/test/test_future.h"
 #include "base/values.h"
-#include "brave/app/brave_command_ids.h"
-#include "brave/browser/psst/psst_settings_service_factory.h"
-#include "brave/browser/ui/tabs/public/brave_tab_features.h"
-#include "brave/browser/ui/views/infobars/brave_confirm_infobar.h"
-#include "brave/browser/ui/webui/psst/brave_psst_dialog_ui.h"
-#include "brave/components/psst/buildflags/buildflags.h"
-#include "brave/components/psst/core/browser/pref_names.h"
-#include "brave/components/psst/core/browser/psst_rule.h"
-#include "brave/components/psst/core/browser/psst_rule_registry.h"
-#include "brave/components/psst/core/browser/psst_settings_service.h"
-#include "brave/components/psst/core/common/features.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/browser/psst/psst_settings_service_factory.h"
+#include "crux/browser/ui/tabs/public/crux_tab_features.h"
+#include "crux/browser/ui/views/infobars/crux_confirm_infobar.h"
+#include "crux/browser/ui/webui/psst/crux_psst_dialog_ui.h"
+#include "crux/components/psst/buildflags/buildflags.h"
+#include "crux/components/psst/core/browser/pref_names.h"
+#include "crux/components/psst/core/browser/psst_rule.h"
+#include "crux/components/psst/core/browser/psst_rule_registry.h"
+#include "crux/components/psst/core/browser/psst_settings_service.h"
+#include "crux/components/psst/core/common/features.h"
 #include "build/build_config.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile.h"
@@ -113,7 +113,7 @@ constexpr char kPsstJson[] = R"([
 
 constexpr char kPsstCrxManifest[] = R"(
 {
-  "description": "Brave Privacy Settings Selection for
+  "description": "Crux Privacy Settings Selection for
   Sites Tool (PSSST) Files",
   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAphUFFHyK+qUOXSw3OJXRQwKs
   79bt7zqnmkeFp/szXmmhj6/i4fmNiXVaxFuVOryM9OiaVxBIGHjN1BWYCQdylgbmgVTqLWpJAy/A
@@ -122,7 +122,7 @@ constexpr char kPsstCrxManifest[] = R"(
   8hzSE5x4HTW5fy3TIRvmDi/7HmW+evvuMIPl1gtVe4HKOZ7G8UaznjXBfspszHU1fqTiZWeCPb53
   uemo1a+rdnSHXwIDAQAB",
   "manifest_version": 2,
-  "name": "Brave Privacy Settings Selection for Sites Tool (PSSST) Files",
+  "name": "Crux Privacy Settings Selection for Sites Tool (PSSST) Files",
   "version": "1.0.0"
 })";
 
@@ -178,15 +178,15 @@ const WAIT_FOR_PAGE_TIMEOUT = 1000;
 const WAIT_FOR_PAGE_ATTEMPTS_COUNT = 6;
 
 // Use tasks as list of the policy settings tasks to apply
-const PSST_TASKS = window.__bravePsstParams.tasks;
-const PSST_TASKS_LENGTH = window.__bravePsstParams.tasks?.length ?? 0;
+const PSST_TASKS = window.__cruxPsstParams.tasks;
+const PSST_TASKS_LENGTH = window.__cruxPsstParams.tasks?.length ?? 0;
 
 // Flag which is present only for the first (initial) execution
 const PSST_INITIAL_EXECUTION_FLAG =
-  window.__bravePsstParams.initial_execution ?? false;
+  window.__cruxPsstParams.initial_execution ?? false;
 
 const PSST_CHECK_SETTINGS_LOADED =
-  window.__bravePsstParams.psst_settings_status ?? null;
+  window.__cruxPsstParams.psst_settings_status ?? null;
 
 const PSST_STORAGE_KEY = 'psst';
 
@@ -432,7 +432,7 @@ infobars::InfoBar* GetPsstInfobar(infobars::ContentInfoBarManager* manager) {
   auto infobar =
       std::ranges::find_if(manager->infobars(), [](infobars::InfoBar* infobar) {
         return infobar->GetIdentifier() ==
-               infobars::InfoBarDelegate::BRAVE_PSST_INFOBAR_DELEGATE;
+               infobars::InfoBarDelegate::CRUX_PSST_INFOBAR_DELEGATE;
       });
   if (infobar == manager->infobars().end()) {
     return nullptr;
@@ -571,7 +571,7 @@ class PsstTabWebContentsObserverBrowserTest : public PlatformBrowserTest {
         base::PathService::CheckedGet(base::DIR_SRC_TEST_DATA_ROOT);
 
     https_server_.ServeFilesFromDirectory(
-        test_data_dir.AppendASCII("brave/test/data/psst"));
+        test_data_dir.AppendASCII("crux/test/data/psst"));
     https_server_.AddDefaultHandlers(GetChromeTestDataDir());
     https_server_.SetSSLConfig(net::EmbeddedTestServer::CERT_TEST_NAMES);
 
@@ -672,7 +672,7 @@ class PsstTabWebContentsObserverBrowserTest : public PlatformBrowserTest {
     }
 
     auto* dialog_ui =
-        dialog_wc->GetWebUI()->GetController()->GetAs<BravePsstDialogUI>();
+        dialog_wc->GetWebUI()->GetController()->GetAs<CruxPsstDialogUI>();
     if (!dialog_ui) {
       return false;
     }
@@ -687,7 +687,7 @@ class PsstTabWebContentsObserverBrowserTest : public PlatformBrowserTest {
 
   bool CloseModalDialog(content::WebContents* dialog_wc) {
     auto* dialog_ui =
-        dialog_wc->GetWebUI()->GetController()->GetAs<BravePsstDialogUI>();
+        dialog_wc->GetWebUI()->GetController()->GetAs<CruxPsstDialogUI>();
     if (!dialog_ui) {
       return false;
     }
@@ -704,7 +704,7 @@ class PsstTabWebContentsObserverBrowserTest : public PlatformBrowserTest {
     }
 
     auto* dialog_ui =
-        dialog_wc->GetWebUI()->GetController()->GetAs<BravePsstDialogUI>();
+        dialog_wc->GetWebUI()->GetController()->GetAs<CruxPsstDialogUI>();
     if (!dialog_ui) {
       return false;
     }
@@ -755,10 +755,10 @@ class PsstTabWebContentsObserverBrowserTest : public PlatformBrowserTest {
     auto* const tab_interface =
         tabs::TabInterface::GetFromContents(otr_web_contents);
     ASSERT_TRUE(tab_interface);
-    auto* const brave_tab_features = tabs::BraveTabFeatures::FromTabFeatures(
+    auto* const crux_tab_features = tabs::CruxTabFeatures::FromTabFeatures(
         tab_interface->GetTabFeatures());
-    ASSERT_TRUE(brave_tab_features);
-    EXPECT_FALSE(brave_tab_features->psst_web_contents_observer());
+    ASSERT_TRUE(crux_tab_features);
+    EXPECT_FALSE(crux_tab_features->psst_web_contents_observer());
 
     auto* const otr_infobar_manager =
         infobars::ContentInfoBarManager::FromWebContents(otr_web_contents);
@@ -900,7 +900,7 @@ class PsstTabWebContentsObserverBrowserTest : public PlatformBrowserTest {
   void WaitForPsstDialogUIReady(content::WebContents* dialog_wc) {
     ASSERT_TRUE(dialog_wc);
     auto* dialog_ui =
-        dialog_wc->GetWebUI()->GetController()->GetAs<BravePsstDialogUI>();
+        dialog_wc->GetWebUI()->GetController()->GetAs<CruxPsstDialogUI>();
     ASSERT_TRUE(dialog_ui);
     // Wait for the Mojo PsstConsentFactory::CreatePsstConsentHandler call from
     // the WebUI JavaScript to complete before interacting with the handler.
@@ -909,12 +909,12 @@ class PsstTabWebContentsObserverBrowserTest : public PlatformBrowserTest {
   }
 
   // Clicks the OK button to accept `infobar` and continue the flow, so that
-  // BraveConfirmInfoBar::OkButtonPressed() closes the infobar as it would in
-  // production. The PSST infobar is a BraveConfirmInfoBar (PsstInfoBar), not
+  // CruxConfirmInfoBar::OkButtonPressed() closes the infobar as it would in
+  // production. The PSST infobar is a CruxConfirmInfoBar (PsstInfoBar), not
   // upstream's ConfirmInfoBar.
   void ClickInfobarOkButton(infobars::InfoBar* infobar) {
     views::test::ButtonTestApi(
-        static_cast<BraveConfirmInfoBar*>(infobar)->ok_button_for_testing())
+        static_cast<CruxConfirmInfoBar*>(infobar)->ok_button_for_testing())
         .NotifyClick(ui::MouseEvent(ui::EventType::kMousePressed, gfx::Point(),
                                     gfx::Point(), base::TimeTicks(),
                                     ui::EF_LEFT_MOUSE_BUTTON,
@@ -922,13 +922,13 @@ class PsstTabWebContentsObserverBrowserTest : public PlatformBrowserTest {
   }
 
   // Clicks the close ("x") button on `infobar`, so that
-  // BraveConfirmInfoBar::CloseButtonPressed() calls
+  // CruxConfirmInfoBar::CloseButtonPressed() calls
   // delegate()->InfoBarDismissed() and removes the infobar as it would in
-  // production. The PSST infobar is a BraveConfirmInfoBar (PsstInfoBar), not
+  // production. The PSST infobar is a CruxConfirmInfoBar (PsstInfoBar), not
   // upstream's InfoBarView.
   void ClickInfobarCloseButton(infobars::InfoBar* infobar) {
     views::test::ButtonTestApi(
-        views::Button::AsButton(static_cast<BraveConfirmInfoBar*>(infobar)
+        views::Button::AsButton(static_cast<CruxConfirmInfoBar*>(infobar)
                                     ->close_button_for_testing()))
         .NotifyClick(ui::MouseEvent(ui::EventType::kMousePressed, gfx::Point(),
                                     gfx::Point(), base::TimeTicks(),
@@ -955,7 +955,7 @@ IN_PROC_BROWSER_TEST_F(PsstTabWebContentsObserverBrowserTest,
   infobars::ContentInfoBarManager* manager =
       infobars::ContentInfoBarManager::FromWebContents(web_contents());
   InfobarObserver infobar_observer(
-      manager, infobars::InfoBarDelegate::BRAVE_PSST_INFOBAR_DELEGATE);
+      manager, infobars::InfoBarDelegate::CRUX_PSST_INFOBAR_DELEGATE);
   content::CreateAndLoadWebContentsObserver new_web_contents_observer;
 
   std::vector<std::u16string> user_script_messages;
@@ -981,13 +981,13 @@ IN_PROC_BROWSER_TEST_F(PsstTabWebContentsObserverBrowserTest,
   auto infobar =
       std::ranges::find_if(manager->infobars(), [](infobars::InfoBar* infobar) {
         return infobar->GetIdentifier() ==
-               infobars::InfoBarDelegate::BRAVE_PSST_INFOBAR_DELEGATE;
+               infobars::InfoBarDelegate::CRUX_PSST_INFOBAR_DELEGATE;
       });
   ASSERT_TRUE(infobar != manager->infobars().end());
   auto* confirm_delegate = (*infobar)->delegate()->AsConfirmInfoBarDelegate();
   ASSERT_TRUE(confirm_delegate);
   EXPECT_EQ(confirm_delegate->GetIdentifier(),
-            infobars::InfoBarDelegate::BRAVE_PSST_INFOBAR_DELEGATE);
+            infobars::InfoBarDelegate::CRUX_PSST_INFOBAR_DELEGATE);
 
   ClickInfobarOkButton(*infobar);
   ASSERT_TRUE(infobar_observer.WaitForInfobarRemoved());
@@ -1026,7 +1026,7 @@ IN_PROC_BROWSER_TEST_F(PsstTabWebContentsObserverBrowserTest,
       infobars::ContentInfoBarManager::FromWebContents(web_contents());
 
   InfobarObserver infobar_observer(
-      manager, infobars::InfoBarDelegate::BRAVE_PSST_INFOBAR_DELEGATE);
+      manager, infobars::InfoBarDelegate::CRUX_PSST_INFOBAR_DELEGATE);
   PsstWebContentsConsoleObserver console_observer(
       web_contents(),
       {base::StrCat({kUserScriptLogPrefix,
@@ -1039,7 +1039,7 @@ IN_PROC_BROWSER_TEST_F(PsstTabWebContentsObserverBrowserTest,
   auto* confirm_delegate = psst_infobar->delegate()->AsConfirmInfoBarDelegate();
   ASSERT_TRUE(confirm_delegate);
   EXPECT_EQ(confirm_delegate->GetIdentifier(),
-            infobars::InfoBarDelegate::BRAVE_PSST_INFOBAR_DELEGATE);
+            infobars::InfoBarDelegate::CRUX_PSST_INFOBAR_DELEGATE);
   // Dismissing the infobar disables PSST, which in turn removes the infobar.
   ClickInfobarCloseButton(psst_infobar);
   ASSERT_TRUE(infobar_observer.WaitForInfobarRemoved());
@@ -1076,20 +1076,20 @@ IN_PROC_BROWSER_TEST_F(PsstTabWebContentsObserverBrowserTest,
                      CreateTestUtf16URL(https_server_, "/a_test_1.html")})});
 
   InfobarObserver infobar_observer(
-      manager, infobars::InfoBarDelegate::BRAVE_PSST_INFOBAR_DELEGATE);
+      manager, infobars::InfoBarDelegate::CRUX_PSST_INFOBAR_DELEGATE);
   ASSERT_TRUE(content::NavigateToURL(web_contents(), url));
   infobar_observer.WaitForInfobarAdded();
 
   auto infobar =
       std::ranges::find_if(manager->infobars(), [](infobars::InfoBar* infobar) {
         return infobar->GetIdentifier() ==
-               infobars::InfoBarDelegate::BRAVE_PSST_INFOBAR_DELEGATE;
+               infobars::InfoBarDelegate::CRUX_PSST_INFOBAR_DELEGATE;
       });
   ASSERT_TRUE(infobar != manager->infobars().end());
   auto* confirm_delegate = (*infobar)->delegate()->AsConfirmInfoBarDelegate();
   ASSERT_TRUE(confirm_delegate);
   EXPECT_EQ(confirm_delegate->GetIdentifier(),
-            infobars::InfoBarDelegate::BRAVE_PSST_INFOBAR_DELEGATE);
+            infobars::InfoBarDelegate::CRUX_PSST_INFOBAR_DELEGATE);
 
   ClickInfobarOkButton(*infobar);
 
@@ -1258,7 +1258,7 @@ IN_PROC_BROWSER_TEST_F(
                      CreateTestUtf16URL(https_server_, "/a_test_2.html")})});
 
   InfobarObserver infobar_observer(
-      manager, infobars::InfoBarDelegate::BRAVE_PSST_INFOBAR_DELEGATE);
+      manager, infobars::InfoBarDelegate::CRUX_PSST_INFOBAR_DELEGATE);
   content::WebContents* dialog_wc = nullptr;
   ASSERT_NO_FATAL_FAILURE(NavigateAndClickOnPsstLocationBarIcon(
       url, ui::EF_LEFT_MOUSE_BUTTON, &dialog_wc, &infobar_observer));

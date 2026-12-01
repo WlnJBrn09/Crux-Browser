@@ -10,7 +10,7 @@
  * #include=help-bubble-chromium
  * #css_wrapper_metadata_end */
 
-/* Brave's cr-button is a leo-button, which ignores the --cr-button-* colors
+/* Crux's cr-button is a leo-button, which ignores the --cr-button-* colors
  * upstream uses, so the buttons would otherwise render in the interactive
  * color on top of the (primary colored) bubble and be unreadable. Drive the
  * leo-button from the bubble's button colors instead. */

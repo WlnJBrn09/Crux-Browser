@@ -24,9 +24,9 @@ void MaybeOverrideBorder(const page_actions::PageActionModelInterface* source,
   }
 }
 
-// Brave doesn't use a background color for page action chips: honour the
+// Crux doesn't use a background color for page action chips: honour the
 // model's SkColor override if set, otherwise keep the chip transparent.
-std::optional<SkColor> GetBraveBackgroundColor(
+std::optional<SkColor> GetCruxBackgroundColor(
     const page_actions::PageActionModelInterface* source) {
   if (source && source->GetOverrideBackgroundColor()) {
     return *source->GetOverrideBackgroundColor();
@@ -37,7 +37,7 @@ std::optional<SkColor> GetBraveBackgroundColor(
 // Honour the model's SkColor override for the chip foreground color, falling
 // through to Chromium's own logic (including internal callers such as
 // UpdateIconImage()) otherwise.
-std::optional<SkColor> GetBraveForegroundColor(
+std::optional<SkColor> GetCruxForegroundColor(
     const page_actions::PageActionModelInterface* source) {
   if (source && source->GetOverrideForegroundColor()) {
     return *source->GetOverrideForegroundColor();

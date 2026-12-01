@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_INFOBARS_PSST_INFOBAR_H_
-#define BRAVE_BROWSER_UI_VIEWS_INFOBARS_PSST_INFOBAR_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_INFOBARS_PSST_INFOBAR_H_
+#define CRUX_BROWSER_UI_VIEWS_INFOBARS_PSST_INFOBAR_H_
 
 #include <memory>
 
 #include "base/memory/raw_ptr.h"
-#include "brave/browser/ui/views/infobars/brave_confirm_infobar.h"
+#include "crux/browser/ui/views/infobars/crux_confirm_infobar.h"
 #include "ui/base/metadata/metadata_header_macros.h"
 
 namespace psst {
@@ -24,11 +24,11 @@ namespace views {
 class StyledLabel;
 }  // namespace views
 
-// Customized BraveConfirmInfoBar with a two-line message:
+// Customized CruxConfirmInfoBar with a two-line message:
 //   [icon]  Title (bold)                        [ok_button] [x]
 //           Subtitle text ...  _Learn more_
-class PsstInfoBar : public BraveConfirmInfoBar {
-  METADATA_HEADER(PsstInfoBar, BraveConfirmInfoBar)
+class PsstInfoBar : public CruxConfirmInfoBar {
+  METADATA_HEADER(PsstInfoBar, CruxConfirmInfoBar)
 
  public:
   explicit PsstInfoBar(std::unique_ptr<psst::PsstInfoBarDelegate> delegate);
@@ -36,7 +36,7 @@ class PsstInfoBar : public BraveConfirmInfoBar {
   PsstInfoBar& operator=(const PsstInfoBar&) = delete;
   ~PsstInfoBar() override;
 
-  // BraveConfirmInfoBar:
+  // CruxConfirmInfoBar:
   void Layout(PassKey) override;
 
   views::StyledLabel* subtitle_for_testing() const { return subtitle_.get(); }
@@ -49,4 +49,4 @@ class PsstInfoBar : public BraveConfirmInfoBar {
   raw_ptr<views::StyledLabel> subtitle_ = nullptr;
 };
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_INFOBARS_PSST_INFOBAR_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_INFOBARS_PSST_INFOBAR_H_

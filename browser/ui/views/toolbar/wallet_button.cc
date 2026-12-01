@@ -3,21 +3,21 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/views/toolbar/wallet_button.h"
+#include "crux/browser/ui/views/toolbar/wallet_button.h"
 
 #include <algorithm>
 #include <utility>
 
 #include "base/check.h"
 #include "base/strings/string_number_conversions.h"
-#include "brave/browser/brave_wallet/brave_wallet_tab_helper.h"
-#include "brave/browser/ui/color/brave_color_id.h"
-#include "brave/browser/ui/color/color_palette.h"
-#include "brave/browser/ui/views/brave_actions/brave_icon_with_badge_image_source.h"
-#include "brave/components/brave_wallet/browser/pref_names.h"
-#include "brave/components/vector_icons/vector_icons.h"
-#include "brave/grit/brave_generated_resources.h"
-#include "brave/ui/color/nala/nala_color_id.h"
+#include "crux/browser/crux_wallet/crux_wallet_tab_helper.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/browser/ui/color/color_palette.h"
+#include "crux/browser/ui/views/crux_actions/crux_icon_with_badge_image_source.h"
+#include "crux/components/crux_wallet/browser/pref_names.h"
+#include "crux/components/vector_icons/vector_icons.h"
+#include "crux/grit/crux_generated_resources.h"
+#include "crux/ui/color/nala/nala_color_id.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface_iterator.h"
 #include "chrome/browser/ui/color/chrome_color_id.h"
@@ -25,7 +25,7 @@
 #include "chrome/browser/ui/views/chrome_layout_provider.h"
 #include "chrome/browser/ui/views/interaction/browser_elements_views.h"
 #include "chrome/browser/ui/views/toolbar/toolbar_ink_drop_util.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/prefs/pref_service.h"
 #include "components/tabs/public/tab_interface.h"
 #include "content/public/browser/web_contents.h"
@@ -42,7 +42,7 @@
 
 namespace {
 
-constexpr int kBraveWalletLeftMarginExtra = -3;
+constexpr int kCruxWalletLeftMarginExtra = -3;
 
 content::WebContents* GetActiveWebContents() {
   BrowserWindowInterface* const bwi =
@@ -51,10 +51,10 @@ content::WebContents* GetActiveWebContents() {
   return bwi->GetTabStripModel()->GetActiveWebContents();
 }
 
-class BraveWalletButtonHighlightPathGenerator
+class CruxWalletButtonHighlightPathGenerator
     : public views::HighlightPathGenerator {
  public:
-  explicit BraveWalletButtonHighlightPathGenerator(bool use_extra_left_margin)
+  explicit CruxWalletButtonHighlightPathGenerator(bool use_extra_left_margin)
       : use_extra_left_margin_(use_extra_left_margin) {}
 
   // HighlightPathGenerator:
@@ -64,7 +64,7 @@ class BraveWalletButtonHighlightPathGenerator
     gfx::Rect rect(view->size());
     rect.Inset(GetToolbarInkDropInsets(view));
     rect.Outset(gfx::Outsets::TLBR(
-        0, 0, 0, use_extra_left_margin_ ? kBraveWalletLeftMarginExtra : 0));
+        0, 0, 0, use_extra_left_margin_ ? kCruxWalletLeftMarginExtra : 0));
 
     auto* layout_provider = ChromeLayoutProvider::Get();
     DCHECK(layout_provider);
@@ -92,19 +92,19 @@ class WalletButtonMenuModel : public ui::SimpleMenuModel,
 
  private:
   enum ContextMenuCommand {
-    HideBraveWalletIcon,
+    HideCruxWalletIcon,
   };
 
   // ui::SimpleMenuModel::Delegate override:
   void ExecuteCommand(int command_id, int event_flags) override {
-    if (command_id == HideBraveWalletIcon) {
-      prefs_->SetBoolean(brave_wallet::kShowWalletIconOnToolbar, false);
+    if (command_id == HideCruxWalletIcon) {
+      prefs_->SetBoolean(crux_wallet::kShowWalletIconOnToolbar, false);
     }
   }
 
   void Build() {
-    AddItemWithStringId(HideBraveWalletIcon,
-                        IDS_HIDE_BRAVE_WALLET_ICON_ON_TOOLBAR);
+    AddItemWithStringId(HideCruxWalletIcon,
+                        IDS_HIDE_CRUX_WALLET_ICON_ON_TOOLBAR);
   }
 
   raw_ptr<PrefService> prefs_ = nullptr;
@@ -155,7 +155,7 @@ WalletButton::WalletButton(View* backup_anchor_view, Profile* profile)
   SetButtonController(std::move(menu_button_controller));
 
   notification_source_ =
-      std::make_unique<brave_wallet::WalletButtonNotificationSource>(
+      std::make_unique<crux_wallet::WalletButtonNotificationSource>(
           profile, base::BindRepeating(&WalletButton::OnNotificationUpdate,
                                        weak_ptr_factory_.GetWeakPtr()));
 }
@@ -194,7 +194,7 @@ void WalletButton::OnThemeChanged() {
   ToolbarButton::OnThemeChanged();
 
   views::HighlightPathGenerator::Install(
-      this, std::make_unique<BraveWalletButtonHighlightPathGenerator>(
+      this, std::make_unique<CruxWalletButtonHighlightPathGenerator>(
                 (counter_ > 0)));
 }
 
@@ -208,7 +208,7 @@ std::string WalletButton::GetBadgeText() {
 
 void WalletButton::UpdateImageAndText() {
   views::HighlightPathGenerator::Install(
-      this, std::make_unique<BraveWalletButtonHighlightPathGenerator>(
+      this, std::make_unique<CruxWalletButtonHighlightPathGenerator>(
                 (counter_ > 0)));
 
   const ui::ColorProvider* color_provider = GetColorProvider();
@@ -223,29 +223,29 @@ void WalletButton::UpdateImageAndText() {
   if (counter_ == 0) {
     SetImageModel(views::Button::STATE_NORMAL,
                   ui::ImageModel::FromVectorIcon(
-                      kLeoProductBraveWalletIcon,
+                      kLeoCryptoWalletsIcon,
                       color_provider->GetColor(color_id), GetIconSize()));
     SetImageModel(views::Button::STATE_DISABLED,
                   ui::ImageModel::FromVectorIcon(
-                      kLeoProductBraveWalletIcon,
+                      kLeoCryptoWalletsIcon,
                       color_provider->GetColor(kColorToolbarButtonIconInactive),
                       GetIconSize()));
     return;
   }
 
-  auto icon = gfx::CreateVectorIcon(kLeoProductBraveWalletIcon, GetIconSize(),
+  auto icon = gfx::CreateVectorIcon(kLeoCryptoWalletsIcon, GetIconSize(),
                                     color_provider->GetColor(color_id));
 
   size_t icon_size = std::max(icon.width(), icon.height());
-  auto badge_size = brave::BraveIconWithBadgeImageSource::GetMaxBadgeSize();
+  auto badge_size = crux::CruxIconWithBadgeImageSource::GetMaxBadgeSize();
   gfx::Size preferred_size(icon_size + badge_size.width(),
                            icon_size + badge_size.height() / 2);
 
-  auto image_source = std::make_unique<brave::BraveIconWithBadgeImageSource>(
+  auto image_source = std::make_unique<crux::CruxIconWithBadgeImageSource>(
       preferred_size,
       base::BindRepeating(&GetColorProviderForView,
                           weak_ptr_factory_.GetWeakPtr()),
-      icon_size, kBraveWalletLeftMarginExtra);
+      icon_size, kCruxWalletLeftMarginExtra);
   image_source->SetAllowEmptyText(show_suggest_badge_);
   image_source->SetIcon(gfx::Image(icon));
 
@@ -253,7 +253,7 @@ void WalletButton::UpdateImageAndText() {
   // White text on the fixed badge colors in every theme.
   image_source->SetBadge(std::make_unique<IconWithBadgeImageSource::Badge>(
       text, color_provider->GetColor(nala::kColorPrimitiveNeutral100),
-      brave::kBadgeNotificationBG));
+      crux::kBadgeNotificationBG));
   gfx::ImageSkia badge_image(std::move(image_source), preferred_size);
 
   SetImageModel(views::Button::STATE_NORMAL,
@@ -261,48 +261,48 @@ void WalletButton::UpdateImageAndText() {
   SetImageModel(views::Button::STATE_DISABLED,
                 ui::ImageModel::FromImageSkia(
                     gfx::ImageSkiaOperations::CreateTransparentImage(
-                        badge_image, kBraveDisabledControlAlpha / 255.0)));
+                        badge_image, kCruxDisabledControlAlpha / 255.0)));
 }
 
 void WalletButton::ShowWalletBubble() {
-  brave_wallet::BraveWalletTabHelper::From(
+  crux_wallet::CruxWalletTabHelper::From(
       tabs::TabInterface::MaybeGetFromContents(GetActiveWebContents()))
       ->ShowBubble();
 }
 
 void WalletButton::ShowApproveWalletBubble() {
-  brave_wallet::BraveWalletTabHelper::From(
+  crux_wallet::CruxWalletTabHelper::From(
       tabs::TabInterface::MaybeGetFromContents(GetActiveWebContents()))
       ->ShowApproveWalletBubble();
 }
 
 void WalletButton::CloseWalletBubble() {
-  brave_wallet::BraveWalletTabHelper::From(
+  crux_wallet::CruxWalletTabHelper::From(
       tabs::TabInterface::MaybeGetFromContents(GetActiveWebContents()))
       ->CloseBubble();
 }
 
 bool WalletButton::IsShowingBubble() {
-  return brave_wallet::BraveWalletTabHelper::From(
+  return crux_wallet::CruxWalletTabHelper::From(
              tabs::TabInterface::MaybeGetFromContents(GetActiveWebContents()))
       ->IsShowingBubble();
 }
 
 bool WalletButton::IsBubbleClosedForTesting() {
-  return brave_wallet::BraveWalletTabHelper::From(
+  return crux_wallet::CruxWalletTabHelper::From(
              tabs::TabInterface::MaybeGetFromContents(GetActiveWebContents()))
       ->IsBubbleClosedForTesting();  // IN-TEST
 }
 
 views::Widget* WalletButton::GetBubbleWidgetForTesting() {
-  return brave_wallet::BraveWalletTabHelper::From(
+  return crux_wallet::CruxWalletTabHelper::From(
              tabs::TabInterface::MaybeGetFromContents(GetActiveWebContents()))
       ->GetBubbleWidgetForTesting();  // IN-TEST
 }
 
 views::View* WalletButton::GetAsAnchorView() {
   View* anchor_view = this;
-  if (!prefs_->GetBoolean(brave_wallet::kShowWalletIconOnToolbar)) {
+  if (!prefs_->GetBoolean(crux_wallet::kShowWalletIconOnToolbar)) {
     anchor_view = backup_anchor_view_;
   }
   return anchor_view;

@@ -54,7 +54,7 @@ message AIChatCompressibleString {
 // conversation Entry record.
 //
 // This message is registered in EntitySpecifics (sync/protocol/
-// entity_specifics.proto) at field number 10000001. Brave reserves field
+// entity_specifics.proto) at field number 10000001. Crux reserves field
 // numbers in the 10000000+ range for its own sync types, far above the
 // numbers upstream Chromium currently assigns, so that future upstream
 // EntitySpecifics additions cannot collide with ours.

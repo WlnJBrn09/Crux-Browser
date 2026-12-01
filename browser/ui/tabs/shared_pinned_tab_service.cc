@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/tabs/shared_pinned_tab_service.h"
+#include "crux/browser/ui/tabs/shared_pinned_tab_service.h"
 
 #include <algorithm>
 #include <utility>
@@ -16,8 +16,8 @@
 #include "base/logging.h"
 #include "base/memory/raw_ptr.h"
 #include "base/notreached.h"
-#include "brave/browser/ui/tabs/brave_tab_prefs.h"
-#include "brave/browser/ui/tabs/shared_pinned_tab_dummy_view.h"
+#include "crux/browser/ui/tabs/crux_tab_prefs.h"
+#include "crux/browser/ui/tabs/shared_pinned_tab_dummy_view.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_tabstrip.h"
 #include "chrome/browser/ui/browser_window.h"
@@ -199,11 +199,11 @@ WEB_CONTENTS_USER_DATA_KEY_IMPL(DummyContentsData);
 
 SharedPinnedTabService::SharedPinnedTabService(Profile* profile)
     : profile_(profile) {
-  DCHECK(base::FeatureList::IsEnabled(tabs::kBraveSharedPinnedTabs));
+  DCHECK(base::FeatureList::IsEnabled(tabs::kCruxSharedPinnedTabs));
   profile_observation_.Observe(profile_);
 
   shared_pinned_tab_enabled_.Init(
-      brave_tabs::kSharedPinnedTab, profile_->GetPrefs(),
+      crux_tabs::kSharedPinnedTab, profile_->GetPrefs(),
       base::BindRepeating(&SharedPinnedTabService::OnSharedPinnedTabPrefChanged,
                           weak_ptr_factory_.GetWeakPtr()));
 

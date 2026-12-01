@@ -233,7 +233,7 @@ describe('ToolEvent', () => {
               plan: undefined,
               title: undefined,
               description:
-                'Brave AI would like to execute **get_stock_price** '
+                'Crux AI would like to execute **get_stock_price** '
                 + 'on **https://example.com**',
               implications: undefined,
               supportsAllowSession: true,

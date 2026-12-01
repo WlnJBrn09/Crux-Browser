@@ -4,7 +4,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add header for Brave specific customization
+  - description: Add header for Crux specific customization
     add_include:
       header:
         - 'chrome/browser/ui/views/tabs/tab_strip_layout_types.h'

@@ -4,7 +4,7 @@
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 module bat_ads.mojom;
 
-import "brave/components/brave_ads/core/mojom/brave_ads.mojom";
+import "crux/components/crux_ads/core/mojom/crux_ads.mojom";
 import "mojo/public/mojom/base/big_string.mojom";
 import "mojo/public/mojom/base/file.mojom";
 import "mojo/public/mojom/base/file_path.mojom";
@@ -78,14 +78,14 @@ interface BatAdsClient {
   CanShowNotificationAds() => (bool can_show);
   [Sync]
   CanShowNotificationAdsWhileBrowserIsBackgrounded() => (bool can_show);
-  ShowNotificationAd(brave_ads.mojom.NotificationAdInfo notification_ad);
+  ShowNotificationAd(crux_ads.mojom.NotificationAdInfo notification_ad);
   CloseNotificationAd(string placement_id);
 
   GetSiteHistory(int32 max_count, int32 days_ago) =>
       (array<url.mojom.Url> site_history);
 
-  UrlRequest(brave_ads.mojom.UrlRequestInfo mojom_url_request) =>
-      (brave_ads.mojom.UrlResponseInfo mojom_url_response);
+  UrlRequest(crux_ads.mojom.UrlRequestInfo mojom_url_request) =>
+      (crux_ads.mojom.UrlResponseInfo mojom_url_response);
 
   Save(string name, string value) => (bool success);
   Load(string name) => (string? value);
@@ -129,7 +129,7 @@ interface BatAdsObserver {
 
   OnIneligibleWalletToServeAds();
 
-  OnRemindUser(brave_ads.mojom.ReminderType mojom_reminder_type);
+  OnRemindUser(crux_ads.mojom.ReminderType mojom_reminder_type);
 };
 
 interface BatAds {
@@ -137,13 +137,13 @@ interface BatAds {
 
   AddBatAdsObserver(pending_remote<BatAdsObserver> bat_ads_observer);
 
-  SetSysInfo(brave_ads.mojom.SysInfo mojom_sys_info);
-  SetBuildChannel(brave_ads.mojom.BuildChannelInfo mojom_build_channel);
+  SetSysInfo(crux_ads.mojom.SysInfo mojom_sys_info);
+  SetBuildChannel(crux_ads.mojom.BuildChannelInfo mojom_build_channel);
   SetCommandLineSwitches(
-      brave_ads.mojom.CommandLineSwitches mojom_command_line_switches);
-  SetContentSettings(brave_ads.mojom.ContentSettings mojom_content_settings);
+      crux_ads.mojom.CommandLineSwitches mojom_command_line_switches);
+  SetContentSettings(crux_ads.mojom.ContentSettings mojom_content_settings);
 
-  Initialize(brave_ads.mojom.WalletInfo? mojom_wallet) => (bool success);
+  Initialize(crux_ads.mojom.WalletInfo? mojom_wallet) => (bool success);
   Shutdown() => (bool success);
 
   GetInternals() => (mojo_base.mojom.DictionaryValue? value);
@@ -155,46 +155,46 @@ interface BatAds {
                        string? test_value) =>
       (string current_value, string matches);
 
-  GetStatementOfAccounts() => (brave_ads.mojom.StatementInfo? mojom_statement);
+  GetStatementOfAccounts() => (crux_ads.mojom.StatementInfo? mojom_statement);
 
   ParseAndSaveNewTabPageAds(mojo_base.mojom.DictionaryValue value) => (bool success);
-  MaybeServeNewTabPageAd() => (brave_ads.mojom.NewTabPageAdInfo? value);
+  MaybeServeNewTabPageAd() => (crux_ads.mojom.NewTabPageAdInfo? value);
   TriggerNewTabPageAdEvent(
       string placement_id,
       string creative_instance_id,
-      brave_ads.mojom.NewTabPageAdMetricType mojom_ad_metric_type,
-      brave_ads.mojom.NewTabPageAdEventType mojom_ad_event_type) =>
+      crux_ads.mojom.NewTabPageAdMetricType mojom_ad_metric_type,
+      crux_ads.mojom.NewTabPageAdEventType mojom_ad_event_type) =>
           (bool success);
 
   MaybeGetNotificationAd(string placement_id) =>
-      (brave_ads.mojom.NotificationAdInfo? notification_ad);
+      (crux_ads.mojom.NotificationAdInfo? notification_ad);
   TriggerNotificationAdEvent(
       string placement_id,
-      brave_ads.mojom.NotificationAdEventType mojom_ad_event_type) =>
+      crux_ads.mojom.NotificationAdEventType mojom_ad_event_type) =>
           (bool success);
 
   MaybeGetSearchResultAd(string placement_id) =>
-      (brave_ads.mojom.CreativeSearchResultAdInfo? search_result_ad);
+      (crux_ads.mojom.CreativeSearchResultAdInfo? search_result_ad);
   TriggerSearchResultAdEvent(
-      brave_ads.mojom.CreativeSearchResultAdInfo? mojom_creative_ad,
-      brave_ads.mojom.SearchResultAdEventType mojom_ad_event_type) =>
+      crux_ads.mojom.CreativeSearchResultAdInfo? mojom_creative_ad,
+      crux_ads.mojom.SearchResultAdEventType mojom_ad_event_type) =>
           (bool success);
 
-  PurgeOrphanedAdEventsForType(brave_ads.mojom.AdType mojom_ad_type) =>
+  PurgeOrphanedAdEventsForType(crux_ads.mojom.AdType mojom_ad_type) =>
       (bool success);
 
   GetAdHistory(mojo_base.mojom.Time from_time, mojo_base.mojom.Time to_time) =>
-      (array<brave_ads.mojom.AdHistoryItemInfo>? ad_history);
+      (array<crux_ads.mojom.AdHistoryItemInfo>? ad_history);
 
-  ToggleLikeAd(brave_ads.mojom.ReactionInfo mojom_reaction) => (bool success);
-  ToggleDislikeAd(brave_ads.mojom.ReactionInfo mojom_reaction) =>
+  ToggleLikeAd(crux_ads.mojom.ReactionInfo mojom_reaction) => (bool success);
+  ToggleDislikeAd(crux_ads.mojom.ReactionInfo mojom_reaction) =>
       (bool success);
-  ToggleLikeSegment(brave_ads.mojom.ReactionInfo mojom_reaction) =>
+  ToggleLikeSegment(crux_ads.mojom.ReactionInfo mojom_reaction) =>
       (bool success);
-  ToggleDislikeSegment(brave_ads.mojom.ReactionInfo mojom_reaction) =>
+  ToggleDislikeSegment(crux_ads.mojom.ReactionInfo mojom_reaction) =>
       (bool success);
-  ToggleSaveAd(brave_ads.mojom.ReactionInfo mojom_reaction) => (bool success);
-  ToggleMarkAdAsInappropriate(brave_ads.mojom.ReactionInfo mojom_reaction) =>
+  ToggleSaveAd(crux_ads.mojom.ReactionInfo mojom_reaction) => (bool success);
+  ToggleMarkAdAsInappropriate(crux_ads.mojom.ReactionInfo mojom_reaction) =>
       (bool success);
 };
 
@@ -211,13 +211,13 @@ interface AdsInternals {
 };
 
 interface AdsInternalsPage {
-  UpdateBraveRewardsEnabled(bool enabled);
-  UpdateBraveRewardsWalletConnected(bool connected);
+  UpdateCruxRewardsEnabled(bool enabled);
+  UpdateCruxRewardsWalletConnected(bool connected);
   UpdateDidInitializeAdsService();
   UpdateAdFormatSettings();
 };
 
-// Exposes the Brave Rewards diagnostic log to brave://ads-internals so it can
+// Exposes the Crux Rewards diagnostic log to crux://ads-internals so it can
 // be viewed alongside ads-specific diagnostics without duplicating it.
 interface AdsInternalsLogs {
   // A null `num_lines` returns the full log.

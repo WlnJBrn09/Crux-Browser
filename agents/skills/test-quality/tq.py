@@ -9,7 +9,7 @@
 Agents do the judging; this script enumerates and shards the tests, tracks
 progress, merges results into issue drafts, and posts them rate limited.
 
-    tq.py init --type unittest [--lane LANE] [--path components/brave_wallet]
+    tq.py init --type unittest [--lane LANE] [--path components/crux_wallet]
     tq.py status DIR
     tq.py verify-work DIR
     tq.py bug-work DIR
@@ -37,7 +37,7 @@ import time
 from pathlib import Path
 
 _SKILL_DIR = Path(__file__).resolve().parent
-# .../src/brave/agents/skills/test-quality/tq.py -> parents[3] == .../src/brave
+# .../src/crux/agents/skills/test-quality/tq.py -> parents[3] == .../src/crux
 _REPO_ROOT = Path(__file__).resolve().parents[3]
 
 _GTEST_RE = (
@@ -93,15 +93,15 @@ TEST_LABELS = {
     ),
 }
 _BASE_LABELS = ['tests', 'tests/test-quality', 'QA/No', 'release-notes/exclude']
-# Path prefix -> existing brave-browser feature label (first match wins).
+# Path prefix -> existing crux-browser feature label (first match wins).
 FEATURE_LABELS = [
-    ('components/brave_ads', 'feature/ads'),
-    ('browser/brave_ads', 'feature/ads'),
-    ('ios/browser/brave_ads', 'feature/ads'),
+    ('components/crux_ads', 'feature/ads'),
+    ('browser/crux_ads', 'feature/ads'),
+    ('ios/browser/crux_ads', 'feature/ads'),
     ('ios/browser/api/ads', 'feature/ads'),
-    ('components/brave_wallet', 'feature/web3/wallet'),
-    ('browser/brave_wallet', 'feature/web3/wallet'),
-    ('components/brave_news', 'feature/brave-news'),
+    ('components/crux_wallet', 'feature/web3/wallet'),
+    ('browser/crux_wallet', 'feature/web3/wallet'),
+    ('components/crux_news', 'feature/crux-news'),
     ('components/p3a', 'features/P3A'),
     ('components/ntp_background_images', 'feature/new-tab'),
     ('browser/ntp_background', 'feature/new-tab'),
@@ -109,26 +109,26 @@ FEATURE_LABELS = [
     ('browser/playlist', 'features/playlist'),
     ('components/psst', 'privacy/psst'),
     ('browser/psst', 'privacy/psst'),
-    ('components/brave_sync', 'feature/sync'),
+    ('components/crux_sync', 'feature/sync'),
     ('components/sync/', 'feature/sync'),
-    ('components/brave_account', 'feature/brave-accounts'),
-    ('browser/brave_account', 'feature/brave-accounts'),
-    ('components/brave_origin', 'feature/brave-origin'),
-    ('browser/brave_origin', 'feature/brave-origin'),
-    ('components/brave_vpn', 'feature/vpn'),
-    ('browser/brave_vpn', 'feature/vpn'),
-    ('components/brave_rewards', 'feature/rewards'),
+    ('components/crux_account', 'feature/crux-accounts'),
+    ('browser/crux_account', 'feature/crux-accounts'),
+    ('components/crux_origin', 'feature/crux-origin'),
+    ('browser/crux_origin', 'feature/crux-origin'),
+    ('components/crux_vpn', 'feature/vpn'),
+    ('browser/crux_vpn', 'feature/vpn'),
+    ('components/crux_rewards', 'feature/rewards'),
     ('components/web_discovery', 'feature/web-discovery'),
-    ('components/brave_policy', 'policy'),
+    ('components/crux_policy', 'policy'),
     ('browser/policy', 'policy'),
-    ('components/brave_referrals', 'feature/referral-promo'),
+    ('components/crux_referrals', 'feature/referral-promo'),
     ('components/sidebar', 'feature/sidebar'),
     ('components/speedreader', 'feature/speedreader'),
     ('browser/workspaces', 'feature/workspaces'),
     ('components/debounce', 'privacy/debounce'),
     ('components/https_upgrade_exceptions', 'privacy/https-upgrades'),
-    ('components/brave_shields', 'feature/shields'),
-    ('browser/brave_shields', 'feature/shields'),
+    ('components/crux_shields', 'feature/shields'),
+    ('browser/crux_shields', 'feature/shields'),
     ('components/containers', 'feature/containers'),
     ('browser/containers', 'feature/containers'),
     ('components/tor', 'feature/tor'),
@@ -645,7 +645,7 @@ def cmd_init(args):
     type_name, file_re, test_re = TYPES[args.type]
     root = Path(
         args.out
-        or '/tmp/brave-test-quality/%s-%s'
+        or '/tmp/crux-test-quality/%s-%s'
         % (args.type, datetime.datetime.now().strftime('%Y%m%d-%H%M'))
     )
     files = _run(['git', 'ls-files'], cwd=_REPO_ROOT).stdout.split()
@@ -888,7 +888,7 @@ def _link(blob, ref):
 
 def _clean(text):
     # Don't notify GitHub users/teams, and keep cross-repo refs pointing at
-    # brave-core (issues are filed in brave-browser).
+    # crux-core (issues are filed in crux-browser).
     text = re.sub(r'(?<![`\w])@(?=[A-Za-z0-9_-])', '@\u200b', text or '')
     return re.sub(r'(?<![\w/])#(\d{4,})', r'brave/brave-core#\1', text)
 
@@ -1068,7 +1068,7 @@ def _bp_issues(meta, verdicts, work, min_sev):
                 '',
             ]
         body.append(
-            "_Found by an AI-assisted audit of this file against Brave's test "
+            "_Found by an AI-assisted audit of this file against Crux's test "
             'best practices; each item was independently re-verified against '
             'the rule text and the surrounding code. Line links are pinned to '
             '%s._' % sha[:11]

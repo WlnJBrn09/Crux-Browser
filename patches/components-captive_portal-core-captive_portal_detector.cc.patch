@@ -1,12 +1,12 @@
 diff --git a/components/captive_portal/core/captive_portal_detector.cc b/components/captive_portal/core/captive_portal_detector.cc
-index 435f97b24852bf4a944c6695df80d79ba1701c92..44e03579bd459d2abd98113084473c0e539444c0 100644
+index 435f97b24852bf4a944c6695df80d79ba1701c92..f90d9fb6921d0615891b560dd46ab15aa8b29ec6 100644
 --- a/components/captive_portal/core/captive_portal_detector.cc
 +++ b/components/captive_portal/core/captive_portal_detector.cc
 @@ -37,6 +37,7 @@ CaptivePortalDetector::~CaptivePortalDetector() {
  }
  
  const std::string_view CaptivePortalDetector::GetDefaultUrl() {
-+  if ((true)) return kBraveDefaultURL;
++  if ((true)) return kCruxDefaultURL;
    return base::FeatureList::IsEnabled(features::kCaptivePortalUpdatedOrigin)
               ? kDefaultURL
               : kLegacyURL;

@@ -7,10 +7,10 @@
 #include <string_view>
 
 #include "base/test/scoped_feature_list.h"
-#include "brave/components/brave_component_updater/browser/local_data_files_service.h"
-#include "brave/components/brave_shields/core/browser/brave_shields_utils.h"
-#include "brave/components/webcompat/content/browser/webcompat_exceptions_service.h"
-#include "brave/components/webcompat/core/common/features.h"
+#include "crux/components/crux_component_updater/browser/local_data_files_service.h"
+#include "crux/components/crux_shields/core/browser/crux_shields_utils.h"
+#include "crux/components/webcompat/content/browser/webcompat_exceptions_service.h"
+#include "crux/components/webcompat/core/common/features.h"
 #include "chrome/browser/content_settings/host_content_settings_map_factory.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/test/base/testing_browser_process.h"
@@ -22,11 +22,11 @@
 #include "testing/gtest/include/gtest/gtest.h"
 #include "url/origin.h"
 
-using brave_shields::ControlType;
+using crux_shields::ControlType;
 using content_settings::mojom::ContentSettingsType;
 using enum ContentSettingsType;
-using brave_component_updater::LocalDataFilesService;
-using brave_component_updater::LocalDataFilesServiceFactory;
+using crux_component_updater::LocalDataFilesService;
+using crux_component_updater::LocalDataFilesServiceFactory;
 
 namespace {
 
@@ -36,26 +36,26 @@ struct TestCase {
 };
 
 constexpr TestCase kTestCases[] = {
-    {"all-fingerprinting", BRAVE_FINGERPRINTING_V2},
-    {"audio", BRAVE_WEBCOMPAT_AUDIO},
-    {"canvas", BRAVE_WEBCOMPAT_CANVAS},
-    {"device-memory", BRAVE_WEBCOMPAT_DEVICE_MEMORY},
-    {"eventsource-pool", BRAVE_WEBCOMPAT_EVENT_SOURCE_POOL},
-    {"font", BRAVE_WEBCOMPAT_FONT},
-    {"hardware-concurrency", BRAVE_WEBCOMPAT_HARDWARE_CONCURRENCY},
-    {"keyboard", BRAVE_WEBCOMPAT_KEYBOARD},
-    {"language", BRAVE_WEBCOMPAT_LANGUAGE},
-    {"media-devices", BRAVE_WEBCOMPAT_MEDIA_DEVICES},
-    {"plugins", BRAVE_WEBCOMPAT_PLUGINS},
-    {"referrer", BRAVE_REFERRERS},
-    {"screen", BRAVE_WEBCOMPAT_SCREEN},
-    {"speech-synthesis", BRAVE_WEBCOMPAT_SPEECH_SYNTHESIS},
-    {"usb-device-serial-number", BRAVE_WEBCOMPAT_USB_DEVICE_SERIAL_NUMBER},
-    {"user-agent", BRAVE_WEBCOMPAT_USER_AGENT},
-    {"webgl", BRAVE_WEBCOMPAT_WEBGL},
-    {"webgl2", BRAVE_WEBCOMPAT_WEBGL2},
-    {"webgpu", BRAVE_WEBCOMPAT_WEBGPU},
-    {"websockets-pool", BRAVE_WEBCOMPAT_WEB_SOCKETS_POOL},
+    {"all-fingerprinting", CRUX_FINGERPRINTING_V2},
+    {"audio", CRUX_WEBCOMPAT_AUDIO},
+    {"canvas", CRUX_WEBCOMPAT_CANVAS},
+    {"device-memory", CRUX_WEBCOMPAT_DEVICE_MEMORY},
+    {"eventsource-pool", CRUX_WEBCOMPAT_EVENT_SOURCE_POOL},
+    {"font", CRUX_WEBCOMPAT_FONT},
+    {"hardware-concurrency", CRUX_WEBCOMPAT_HARDWARE_CONCURRENCY},
+    {"keyboard", CRUX_WEBCOMPAT_KEYBOARD},
+    {"language", CRUX_WEBCOMPAT_LANGUAGE},
+    {"media-devices", CRUX_WEBCOMPAT_MEDIA_DEVICES},
+    {"plugins", CRUX_WEBCOMPAT_PLUGINS},
+    {"referrer", CRUX_REFERRERS},
+    {"screen", CRUX_WEBCOMPAT_SCREEN},
+    {"speech-synthesis", CRUX_WEBCOMPAT_SPEECH_SYNTHESIS},
+    {"usb-device-serial-number", CRUX_WEBCOMPAT_USB_DEVICE_SERIAL_NUMBER},
+    {"user-agent", CRUX_WEBCOMPAT_USER_AGENT},
+    {"webgl", CRUX_WEBCOMPAT_WEBGL},
+    {"webgl2", CRUX_WEBCOMPAT_WEBGL2},
+    {"webgpu", CRUX_WEBCOMPAT_WEBGPU},
+    {"websockets-pool", CRUX_WEBCOMPAT_WEB_SOCKETS_POOL},
 };
 
 }  // namespace
@@ -65,7 +65,7 @@ class WebcompatExceptionsTest : public testing::Test {
   WebcompatExceptionsTest()
       : testing_profile_manager_(TestingBrowserProcess::GetGlobal()) {
     feature_list_.InitAndEnableFeature(
-        webcompat::features::kBraveWebcompatExceptionsService);
+        webcompat::features::kCruxWebcompatExceptionsService);
   }
 
   void SetUp() override {
@@ -127,26 +127,26 @@ TEST_F(WebcompatExceptionsTest, RemoteSettingsTest) {
     EXPECT_NE(observed_setting_cross_site, CONTENT_SETTING_ALLOW);
 
     // Check that manual setting can override the remote setting
-    brave_shields::SetWebcompatEnabled(map, test_case.type, false,
+    crux_shields::SetWebcompatEnabled(map, test_case.type, false,
                                        GURL("https://a.test"), nullptr);
     const auto observed_setting_override1 =
         map->GetContentSetting(GURL("https://a.test"), GURL(), test_case.type);
     EXPECT_EQ(observed_setting_override1, CONTENT_SETTING_BLOCK);
 
     // Check that manual setting can override the remote setting
-    brave_shields::SetWebcompatEnabled(map, test_case.type, true,
+    crux_shields::SetWebcompatEnabled(map, test_case.type, true,
                                        GURL("https://b.test"), nullptr);
     const auto observed_setting_override2 =
         map->GetContentSetting(GURL("https://b.test"), GURL(), test_case.type);
     EXPECT_EQ(observed_setting_override2, CONTENT_SETTING_ALLOW);
 
     // Check that webcompat returns false for non-http URLs.
-    bool result = brave_shields::IsWebcompatEnabled(map, test_case.type,
+    bool result = crux_shields::IsWebcompatEnabled(map, test_case.type,
                                                     GURL("file://tmp"));
     EXPECT_FALSE(result);
 
     // Check that the webcompat setting has been enabled as expected.
-    bool result2 = brave_shields::IsWebcompatEnabled(map, test_case.type,
+    bool result2 = crux_shields::IsWebcompatEnabled(map, test_case.type,
                                                      GURL("https://b.test"));
     EXPECT_TRUE(result2);
   }

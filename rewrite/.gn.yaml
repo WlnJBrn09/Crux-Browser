@@ -5,22 +5,22 @@
 
 substitutions:
   - description: |
-      Add brave/browser:core to the allow_circular_includes_from allowlist.
+      Add crux/browser:core to the allow_circular_includes_from allowlist.
 
-      We have to extend this list for now for our own Brave-specific circular
+      We have to extend this list for now for our own Crux-specific circular
       cases, until we correct them all.
     add_literal_to_variable:
       variable: allow_circular_includes_from_allowlist
-      literal: allow_circular_includes_from_brave
-      import: //brave/build/circular_includes_brave.gni
+      literal: allow_circular_includes_from_crux
+      import: //crux/build/circular_includes_crux.gni
 
   - description: |
-      Exempt Brave's targets from the strict include checks.
+      Exempt Crux's targets from the strict include checks.
 
-      Upstream exempts its own directories one by one, and Brave's targets,
-      and the upstream ones Brave adds sources to, don't pass the checks yet.
+      Upstream exempts its own directories one by one, and Crux's targets,
+      and the upstream ones Crux adds sources to, don't pass the checks yet.
     add_literal_to_variable:
       variable: check_includes_strict_exceptions
-      literal: brave_check_includes_strict_exceptions
-      import: //brave/build/strict_deps_failures_brave.gni
+      literal: crux_check_includes_strict_exceptions
+      import: //crux/build/strict_deps_failures_crux.gni
       assume_defined: true

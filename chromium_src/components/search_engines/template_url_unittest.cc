@@ -5,10 +5,10 @@
 
 #include <components/search_engines/template_url_unittest.cc>
 
-// Brave replaces the upstream URLRefTestSearchSource test, which expects
+// Crux replaces the upstream URLRefTestSearchSource test, which expects
 // {google:searchSource} to expand to source=chrome.ob / source=chrome.rb. Our
 // chromium_src override of template_url.cc suppresses that expansion because
-// the param is Chrome-specific attribution that Brave does not want to send to
+// the param is Chrome-specific attribution that Crux does not want to send to
 // Google.
 
 TEST_F(TemplateURLTest, NoSourceParamFromOmnibox) {
@@ -49,10 +49,10 @@ TEST_F(TemplateURLTest, NoSourceParamFromOtherClassification) {
   EXPECT_EQ("http://foo/?q=X&", result.spec());
 }
 
-// Sanity check: Brave Search's URL template hard-codes &source=desktop or
+// Sanity check: Crux Search's URL template hard-codes &source=desktop or
 // &source=android and does not use {google:searchSource}, so the param it
 // embeds must survive ReplaceSearchTerms intact.
-TEST_F(TemplateURLTest, BraveSearchSourceParamPreserved) {
+TEST_F(TemplateURLTest, CruxSearchSourceParamPreserved) {
   TestingSearchTermsData search_terms_data("http://www.google.com/");
   TemplateURLData data;
   data.SetURL("https://search.brave.com/search?q={searchTerms}&source=desktop");

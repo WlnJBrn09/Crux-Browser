@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_URL_SANITIZER_CORE_BROWSER_URL_SANITIZER_SERVICE_H_
-#define BRAVE_COMPONENTS_URL_SANITIZER_CORE_BROWSER_URL_SANITIZER_SERVICE_H_
+#ifndef CRUX_COMPONENTS_URL_SANITIZER_CORE_BROWSER_URL_SANITIZER_SERVICE_H_
+#define CRUX_COMPONENTS_URL_SANITIZER_CORE_BROWSER_URL_SANITIZER_SERVICE_H_
 
 #include <string>
 #include <utility>
@@ -13,8 +13,8 @@
 #include "base/containers/flat_set.h"
 #include "base/functional/callback.h"
 #include "base/memory/weak_ptr.h"
-#include "brave/components/url_sanitizer/core/browser/url_sanitizer_component_installer.h"
-#include "brave/components/url_sanitizer/core/common/mojom/url_sanitizer.mojom.h"
+#include "crux/components/url_sanitizer/core/browser/url_sanitizer_component_installer.h"
+#include "crux/components/url_sanitizer/core/common/mojom/url_sanitizer.mojom.h"
 #include "components/keyed_service/core/keyed_service.h"
 #include "extensions/common/url_pattern_set.h"
 #include "url/gurl.h"
@@ -23,7 +23,7 @@
 #include "mojo/public/cpp/bindings/receiver_set.h"
 #endif  // # BUILDFLAG(IS_ANDROID)
 
-namespace brave {
+namespace crux {
 
 class URLSanitizerService : public KeyedService,
                             public URLSanitizerComponentInstaller::Observer,
@@ -100,6 +100,6 @@ class URLSanitizerService : public KeyedService,
   base::WeakPtrFactory<URLSanitizerService> weak_factory_{this};
 };
 
-}  // namespace brave
+}  // namespace crux
 
-#endif  // BRAVE_COMPONENTS_URL_SANITIZER_CORE_BROWSER_URL_SANITIZER_SERVICE_H_
+#endif  // CRUX_COMPONENTS_URL_SANITIZER_CORE_BROWSER_URL_SANITIZER_SERVICE_H_

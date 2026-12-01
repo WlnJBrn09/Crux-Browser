@@ -5,13 +5,13 @@
 
 #include "components/regional_capabilities/regional_capabilities_service.h"
 
-#include "brave/components/search_engines/brave_prepopulated_engines.h"
+#include "crux/components/search_engines/crux_prepopulated_engines.h"
 
 #include <components/regional_capabilities/regional_capabilities_service.cc>
 
 namespace regional_capabilities {
 
-TemplateURLPrepopulateData::BravePrepopulatedEngineID
+TemplateURLPrepopulateData::CruxPrepopulatedEngineID
 RegionalCapabilitiesService::GetRegionalDefaultEngine() {
   return GetDefaultEngine(GetCountryIdInternal(), profile_prefs_.get());
 }

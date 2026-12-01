@@ -6,14 +6,14 @@
 #include <utility>
 
 #include "base/memory/scoped_refptr.h"
-#include "brave/ui/webui/custom_profile_image/buildflags/buildflags.h"
+#include "crux/ui/webui/custom_profile_image/buildflags/buildflags.h"
 #include "components/signin/public/base/signin_buildflags.h"
 #include "content/public/browser/file_select_listener.h"
 #include "third_party/blink/public/mojom/choosers/file_chooser.mojom-forward.h"
 
 #if BUILDFLAG(ENABLE_CUSTOM_PROFILE_IMAGE)
 #include "base/feature_list.h"
-#include "brave/browser/ui/webui/custom_profile_image/features.h"
+#include "crux/browser/ui/webui/custom_profile_image/features.h"
 #include "chrome/browser/file_select_helper.h"
 #include "chrome/browser/ui/webui/signin/signin_url_utils.h"
 #include "chrome/common/webui_url_constants.h"
@@ -37,7 +37,7 @@ void SigninViewControllerDelegateViews::RunFileChooser(
 #if BUILDFLAG(ENABLE_CUSTOM_PROFILE_IMAGE)
   auto* web_contents = GetWebContents();
   if (base::FeatureList::IsEnabled(
-          custom_profile_image::features::kBraveCustomProfileImage) &&
+          custom_profile_image::features::kCruxCustomProfileImage) &&
       web_contents && render_frame_host &&
       params.mode == blink::mojom::FileChooserParams::Mode::kOpen &&
       render_frame_host == web_contents->GetPrimaryMainFrame() &&

@@ -1,0 +1,134 @@
+# Copyright (c) 2021 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/build/config.gni")
+import("//crux/components/crux_news/common/buildflags/buildflags.gni")
+import("//build/config/features.gni")
+import("//build/rust/rust_static_library.gni")
+
+assert(enable_crux_news)
+
+static_library("browser") {
+  sources = [
+    "background_history_querier.cc",
+    "background_history_querier.h",
+    "crux_news_controller.cc",
+    "crux_news_controller.h",
+    "crux_news_engine.cc",
+    "crux_news_engine.h",
+    "crux_news_p3a.cc",
+    "crux_news_p3a.h",
+    "crux_news_pref_manager.cc",
+    "crux_news_pref_manager.h",
+    "channel_migrator.cc",
+    "channel_migrator.h",
+    "channels_controller.cc",
+    "channels_controller.h",
+    "combined_feed_parsing.cc",
+    "combined_feed_parsing.h",
+    "direct_feed_controller.cc",
+    "direct_feed_controller.h",
+    "direct_feed_fetcher.cc",
+    "direct_feed_fetcher.h",
+    "feed_building.cc",
+    "feed_building.h",
+    "feed_controller.cc",
+    "feed_controller.h",
+    "feed_fetcher.cc",
+    "feed_fetcher.h",
+    "feed_generation_info.cc",
+    "feed_generation_info.h",
+    "feed_sampling.cc",
+    "feed_sampling.h",
+    "feed_v2_builder.cc",
+    "feed_v2_builder.h",
+    "html_parsing.cc",
+    "html_parsing.h",
+    "initialization_promise.cc",
+    "initialization_promise.h",
+    "network.cc",
+    "network.h",
+    "peeking_card.cc",
+    "peeking_card.h",
+    "publishers_controller.cc",
+    "publishers_controller.h",
+    "publishers_parsing.cc",
+    "publishers_parsing.h",
+    "signal_calculator.cc",
+    "signal_calculator.h",
+    "suggestions_controller.cc",
+    "suggestions_controller.h",
+    "topics_fetcher.cc",
+    "topics_fetcher.h",
+    "urls.cc",
+    "urls.h",
+  ]
+
+  public_deps = [ "//crux/components/crux_news/common/buildflags" ]
+
+  deps = [
+    ":rust_lib",
+    "//base",
+    "//crux/crux_domains",
+    "//crux/components/api_request_helper",
+    "//crux/components/crux_news/api",
+    "//crux/components/crux_policy:policy_initialization_waiter",
+    "//crux/components/crux_private_cdn",
+    "//crux/components/crux_rewards/core",
+    "//crux/components/l10n/common",
+    "//crux/components/p3a_utils",
+    "//crux/components/time_period_storage",
+    "//components/favicon/core",
+    "//components/favicon_base",
+    "//components/history/core/browser",
+    "//components/keyed_service/core",
+    "//components/prefs",
+    "//content/public/browser",
+    "//net",
+    "//net/traffic_annotation",
+    "//services/network/public/cpp",
+    "//third_party/abseil-cpp:absl",
+    "//third_party/re2",
+    "//ui/base",
+    "//url",
+  ]
+
+  public_deps += [
+    "//crux/components/crux_news/common",
+    "//crux/components/crux_news/common:mojom",
+  ]
+}
+
+rust_static_library("rust_lib") {
+  visibility = [
+    ":*",
+    "test:*",
+
+    # For the parse_feed_bytes fuzzer, which calls into the bridge directly.
+    "//crux/fuzzers:*",
+  ]
+  crate_root = "lib.rs"
+  allow_unsafe = true
+  sources = [ "lib.rs" ]
+  cxx_bindings = [ "lib.rs" ]
+
+  deps = [
+    "//crux/third_party/rust/feed_rs/v1:lib",
+    "//crux/third_party/rust/regex/v1:lib",
+    "//third_party/rust/lazy_static/v1:lib",
+    "//third_party/rust/log/v0_4:lib",
+  ]
+}
+
+source_set("unit_tests") {
+  testonly = true
+
+  sources = [ "rust_strip_html_unittest.cc" ]
+
+  deps = [
+    ":rust_lib",
+    "//testing/gtest",
+  ]
+}

@@ -3,7 +3,7 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Runs a Brave/Chromium test suite as upstream's test bots do.
+"""Runs a Crux/Chromium test suite as upstream's test bots do.
 
 On Linux, macOS and Windows desktop it runs a gtest binary with the command
 mb.py writes into upstream's isolates: `testing/xvfb.py` (windowed suites on
@@ -44,7 +44,7 @@ WARNING_EXIT_CODE = 88
 # Exit code `test_runner.py` uses for an infra failure (devices, emulator).
 INFRA_FAILURE_EXIT_CODE = 87
 
-# The AVD Brave's CI runs Android tests on, from tools/android/avd/proto.
+# The AVD Crux's CI runs Android tests on, from tools/android/avd/proto.
 DEFAULT_AVD_CONFIG = 'android_33_google_apis_x64'
 
 # Chromium's `src/`.
@@ -81,8 +81,8 @@ _BOT_ONLY_ARG = re.compile(r'\$\{|^--gs-results-bucket=')
 
 _FILTER_FILE_FLAG = '--test-launcher-filter-file='
 
-# Brave's own test exclusions, as `pnpm run test` applies them.
-_BRAVE_FILTER_DIRS = (
+# Crux's own test exclusions, as `pnpm run test` applies them.
+_CRUX_FILTER_DIRS = (
     Path(__file__).resolve().parents[2] / 'test' / 'filters',
     Path(__file__).resolve().parents[2] / 'test' / 'filters' / 'generated',
 )
@@ -101,7 +101,7 @@ class Options:
     # Absolute path to the build output directory.
     build_dir: Path
 
-    # Test name used in the outcome report, e.g. 'brave_unit_tests'.
+    # Test name used in the outcome report, e.g. 'crux_unit_tests'.
     test_type: str
 
     # Name of the builder running this script (cosmetic; may be None).
@@ -132,7 +132,7 @@ class Options:
     # Name of the AVD config Android suites that need a device run on.
     avd_config: str = DEFAULT_AVD_CONFIG
 
-    # Apply Brave's test/filters and the reference builder's filter files.
+    # Apply Crux's test/filters and the reference builder's filter files.
     test_filters: bool = True
 
 
@@ -272,7 +272,7 @@ def is_windowed_suite(suite: str) -> bool:
 
     mb.py wraps `windowed_test_launcher` suites in `testing/xvfb.py`, and
     console ones in `testing/test_env.py`. Suites upstream doesn't list, such
-    as Brave's own, are taken as windowed.
+    as Crux's own, are taken as windowed.
     """
     entry = _isolate_map().get(suite, {})
     return entry.get('type', 'windowed_test_launcher') != (
@@ -400,8 +400,8 @@ def build_sanitizers(options: Options) -> Sanitizers:
     )
 
 
-def brave_filter_files(options: Options, suite: str) -> list[str]:
-    """The filter files in Brave's test/filters that apply to `suite`, as
+def crux_filter_files(options: Options, suite: str) -> list[str]:
+    """The filter files in Crux's test/filters that apply to `suite`, as
     `pnpm run test` (`getApplicableFilters()` in testUtils.ts) picks them:
     by suite, OS, CPU and sanitizer, with upstream's ASan filter too."""
     args = gn_args(options.build_dir)
@@ -426,7 +426,7 @@ def brave_filter_files(options: Options, suite: str) -> list[str]:
         if is_msan:
             names.append(f'{name}-{target_os}-msan')
         for filter_name in names:
-            for directory in _BRAVE_FILTER_DIRS:
+            for directory in _CRUX_FILTER_DIRS:
                 path = directory / f'{filter_name}.filter'
                 if path.exists():
                     files.append(str(path))
@@ -450,7 +450,7 @@ def without_filter_files(args: list[str]) -> list[str]:
 def suite_filters(
     options: Options, suite: str, upstream_args: list[str]
 ) -> list[str]:
-    """`upstream_args` with Brave's filter files for `suite` added, or with
+    """`upstream_args` with Crux's filter files for `suite` added, or with
     every filter file dropped when the run ignores test filters.
 
     The files are relative to the build dir the suite runs from, with `/`
@@ -461,7 +461,7 @@ def suite_filters(
         return without_filter_files(upstream_args)
     return upstream_args + [
         _FILTER_FILE_FLAG + _relative_to_build_dir(path, options)
-        for path in brave_filter_files(options, suite)
+        for path in crux_filter_files(options, suite)
     ]
 
 
@@ -652,7 +652,7 @@ def _build_env(extra_env: dict[str, str]) -> dict[str, str]:
 
 # -- Android ----------------------------------------------------------------
 
-_BRAVE_SCRIPT_DIR = Path(__file__).resolve().parents[2] / 'script'
+_CRUX_SCRIPT_DIR = Path(__file__).resolve().parents[2] / 'script'
 
 # The mode argument the generated `bin/run_<suite>` hands `test_runner.py`.
 _TEST_RUNNER_MODE_RE = re.compile(r"test_runner\.py\)', '([a-z_]+)'")
@@ -707,7 +707,7 @@ def build_android_test_command(
 
     Device suites run mb.py's isolate command, without the logdog butler,
     with the arguments of the upstream builder that runs the suite on the
-    same emulator; suites upstream doesn't run there (Brave's) get the
+    same emulator; suites upstream doesn't run there (Crux's) get the
     emulator mixin's. Junit suites are isolated scripts upstream, run through
     their `bin/run_<suite>`. Paths are relative to the build dir, which the
     command runs from.
@@ -745,9 +745,9 @@ def kvm_access_problem() -> str | None:
 
 def _android_env(build_dir: Path) -> dict[str, str]:
     """Returns the environment Android suites run with."""
-    # Brave's patches to the Android test scripts load their chromium_src
-    # overrides with `brave_chromium_utils`.
-    python_path = [str(_BRAVE_SCRIPT_DIR)]
+    # Crux's patches to the Android test scripts load their chromium_src
+    # overrides with `crux_chromium_utils`.
+    python_path = [str(_CRUX_SCRIPT_DIR)]
     if os.environ.get('PYTHONPATH'):
         python_path.append(os.environ['PYTHONPATH'])
     return _build_env(
@@ -847,7 +847,7 @@ def main() -> int:
     parser.add_argument(
         '--test-type',
         default='',
-        help="The test name, e.g. 'brave_unit_tests'.",
+        help="The test name, e.g. 'crux_unit_tests'.",
     )
     parser.add_argument(
         '--parse-gtest-output',
@@ -889,7 +889,7 @@ def main() -> int:
         '--no-test-filters',
         dest='test_filters',
         action='store_false',
-        help="Ignore Brave's test/filters and the upstream reference "
+        help="Ignore Crux's test/filters and the upstream reference "
         "builder's filter files; filter files passed to the suite still "
         'apply.',
     )

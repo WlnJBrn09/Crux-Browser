@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/services/tor/tor_launcher_impl.h"
+#include "crux/components/services/tor/tor_launcher_impl.h"
 
 #include "base/files/file_util.h"
 #include "base/files/scoped_temp_dir.h"
 #include "base/test/run_until.h"
 #include "base/test/scoped_path_override.h"
 #include "base/test/task_environment.h"
-#include "brave/components/tor/constants.h"
+#include "crux/components/tor/constants.h"
 #include "components/component_updater/component_updater_paths.h"
 #include "mojo/public/cpp/bindings/remote.h"
 #include "testing/gtest/include/gtest/gtest.h"

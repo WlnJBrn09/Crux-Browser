@@ -3,10 +3,10 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/tabs/public/tab_cycling_controller.h"
+#include "crux/browser/ui/tabs/public/tab_cycling_controller.h"
 
 #include "base/check_deref.h"
-#include "brave/browser/ui/tabs/brave_tab_strip_model.h"
+#include "crux/browser/ui/tabs/crux_tab_strip_model.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "ui/base/base_window.h"
 #include "ui/events/event.h"
@@ -46,7 +46,7 @@ void TabCyclingController::Stop() {
 
   monitor_.reset();
   widget_observation_.Reset();
-  static_cast<BraveTabStripModel*>(browser_->GetTabStripModel())
+  static_cast<CruxTabStripModel*>(browser_->GetTabStripModel())
       ->StopMRUCycling();
 }
 

@@ -5,21 +5,21 @@
 
 substitutions:
   - description: |-
-      Friend brave::BraveIconWithBadgeImageSource.
+      Friend crux::CruxIconWithBadgeImageSource.
 
-      BraveIconWithBadgeImageSource extends IconWithBadgeImageSource. Upstream
-      implementation limits the icons size but BraveIconWithBadgeImageSource
+      CruxIconWithBadgeImageSource extends IconWithBadgeImageSource. Upstream
+      implementation limits the icons size but CruxIconWithBadgeImageSource
       allows custom size, so that it can be used by not only page actions but
       also toolbar buttons, such as wallet.
     add_friend:
       class_name: IconWithBadgeImageSource
-      friend_type: class brave::BraveIconWithBadgeImageSource
+      friend_type: class crux::CruxIconWithBadgeImageSource
 
   - description: |-
       Add protected methods for customizing the icon graphic drawn by Draw().
 
       GetCustomGraphicSize/XOffset/YOffset are virtual so that
-      BraveIconWithBadgeImageSource can override them with custom size.
+      CruxIconWithBadgeImageSource can override them with custom size.
 
     add_to_protected:
       class_name: IconWithBadgeImageSource
@@ -32,7 +32,7 @@ substitutions:
   - description: |-
       Make PaintBadge virtual
 
-      BraveIconWithBadgeImageSource allows badge to be drawn with empty text.
+      CruxIconWithBadgeImageSource allows badge to be drawn with empty text.
 
     make_virtual:
       class_name: IconWithBadgeImageSource
@@ -41,7 +41,7 @@ substitutions:
   - description: |-
       Make GetIconAreaRect virtual
 
-      BraveIconWithBadgeImageSource allows custom size, while upstream
+      CruxIconWithBadgeImageSource allows custom size, while upstream
       implementation caps the icon size.
 
     make_virtual:
@@ -58,6 +58,6 @@ substitutions:
       Forward declare the types the substitutions above use
     add_after_includes:
       code: |-
-        namespace brave {
-        class BraveIconWithBadgeImageSource;
+        namespace crux {
+        class CruxIconWithBadgeImageSource;
         }

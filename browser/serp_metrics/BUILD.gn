@@ -25,9 +25,9 @@ static_library("serp_metrics") {
 
   public_deps = [
     "//base",
-    "//brave/components/p3a",
-    "//brave/components/serp_metrics",
-    "//brave/components/serp_metrics/time_period_storage",
+    "//crux/components/p3a",
+    "//crux/components/serp_metrics",
+    "//crux/components/serp_metrics/time_period_storage",
     "//chrome/browser/profiles:profile",
     "//chrome/browser/ui/tabs:tabs_public",
     "//components/search_engines",
@@ -36,11 +36,11 @@ static_library("serp_metrics") {
   ]
 
   deps = [
-    "//brave/browser:browser_process",
-    "//brave/components/constants",
-    "//brave/components/p3a_utils",
-    "//brave/components/serp_metrics:features",
-    "//brave/components/serp_metrics:prefs",
+    "//crux/browser:browser_process",
+    "//crux/components/constants",
+    "//crux/components/p3a_utils",
+    "//crux/components/serp_metrics:features",
+    "//crux/components/serp_metrics:prefs",
     "//chrome/browser:browser_process",
     "//chrome/browser/profiles:profile",
     "//chrome/browser/profiles:profile_util",
@@ -77,10 +77,10 @@ source_set("browser_tests") {
     ":serp_metrics",
     "//base",
     "//base/test:test_support",
-    "//brave/browser/serp_metrics",
-    "//brave/components/constants",
-    "//brave/components/serp_metrics",
-    "//brave/components/serp_metrics:features",
+    "//crux/browser/serp_metrics",
+    "//crux/components/constants",
+    "//crux/components/serp_metrics",
+    "//crux/components/serp_metrics:features",
     "//chrome/browser:browser_process",
     "//chrome/browser/profiles:profile",
     "//chrome/browser/profiles/keep_alive",
@@ -120,12 +120,12 @@ source_set("unit_tests") {
     ":serp_metrics",
     "//base",
     "//base/test:test_support",
-    "//brave/components/constants",
-    "//brave/components/p3a",
-    "//brave/components/serp_metrics",
-    "//brave/components/serp_metrics:features",
-    "//brave/components/serp_metrics:prefs",
-    "//brave/components/serp_metrics/time_period_storage",
+    "//crux/components/constants",
+    "//crux/components/p3a",
+    "//crux/components/serp_metrics",
+    "//crux/components/serp_metrics:features",
+    "//crux/components/serp_metrics:prefs",
+    "//crux/components/serp_metrics/time_period_storage",
     "//chrome/browser/profiles:profile_util",
     "//chrome/test:test_support",
     "//chrome/test/base:testing_browser_process",
@@ -146,7 +146,7 @@ source_set("test_support") {
 
   public_deps = [
     ":serp_metrics",
-    "//brave/components/serp_metrics",
+    "//crux/components/serp_metrics",
     "//testing/gmock",
   ]
 

@@ -63,7 +63,7 @@ Force push plan:
     → background-webcontents-timer
       → candle-service-webui
         → candle-service-model-loading
-          → brave-history-embeddings
+          → crux-history-embeddings
           → local-ai-internals
 ```
 
@@ -116,7 +116,7 @@ Force push results:
   - background-webcontents-timer (skipped, up-to-date)
   ✓ candle-service-webui (pushed)
   ✓ candle-service-model-loading (pushed)
-  ✓ brave-history-embeddings (pushed, new)
+  ✓ crux-history-embeddings (pushed, new)
   ✗ local-ai-internals (failed: ...)
 ```
 

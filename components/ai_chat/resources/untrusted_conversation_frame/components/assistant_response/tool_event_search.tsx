@@ -10,8 +10,8 @@ import type { ToolComponent, ToolUseContent } from './tool_event'
 import styles from './tool_event_search.module.scss'
 import '../../../common/strings'
 import {
-  getBraveSearchUrlForQuery,
-  LEO_BRAVE_SEARCH_SUPPORT_URL,
+  getCruxSearchUrlForQuery,
+  LEO_CRUX_SEARCH_SUPPORT_URL,
 } from '../../../common/constants'
 
 function SearchSummary(props: { searchQueries: string[] }) {
@@ -19,7 +19,7 @@ function SearchSummary(props: { searchQueries: string[] }) {
 
   const handleLearnMoreClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault()
-    context.uiHandler?.openLearnMoreAboutBraveSearchWithLeo()
+    context.uiHandler?.openLearnMoreAboutCruxSearchWithLeo()
   }
 
   const message = formatLocale(S.CHAT_UI_SEARCH_QUERIES, {
@@ -27,7 +27,7 @@ function SearchSummary(props: { searchQueries: string[] }) {
       <React.Fragment key={i}>
         <a
           className={styles.searchQueryLink}
-          href={getBraveSearchUrlForQuery(query)}
+          href={getCruxSearchUrlForQuery(query)}
           target='_blank'
           rel='noopener noreferrer'
         >
@@ -44,7 +44,7 @@ function SearchSummary(props: { searchQueries: string[] }) {
         {message}{' '}
         <a
           className={styles.searchLearnMoreLink}
-          href={LEO_BRAVE_SEARCH_SUPPORT_URL}
+          href={LEO_CRUX_SEARCH_SUPPORT_URL}
           onClick={handleLearnMoreClick}
         >
           {getLocale(S.CHAT_UI_LEARN_MORE)}

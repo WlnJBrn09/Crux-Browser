@@ -7,9 +7,9 @@ substitutions:
   - description: |-
       Read a local crate's license files where the crate is.
 
-      Brave takes crates from Chromium's vendor dir, and its own crates from
-      the Brave tree, as path dependencies, which `gnrt vendor` leaves out of
-      Brave's vendor dir. For these, `license_files` in `gnrt_config.toml` are
+      Crux takes crates from Chromium's vendor dir, and its own crates from
+      the Crux tree, as path dependencies, which `gnrt vendor` leaves out of
+      Crux's vendor dir. For these, `license_files` in `gnrt_config.toml` are
       relative to the crate's own dir.
     regex:
       pattern: >-
@@ -23,7 +23,7 @@ substitutions:
                 get_vendor_dir_for_package(paths, package.name(), package.version())
             };
 
-  - description: "Add the licenses Brave's crates use to `LicenseKind`."
+  - description: "Add the licenses Crux's crates use to `LicenseKind`."
     regex:
       re_pattern: '(enum LicenseKind \{\n.*?\n)(\}\n)'
       re_flags: [DOTALL]

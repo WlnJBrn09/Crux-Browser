@@ -7,7 +7,7 @@ substitutions:
   - description: Include the header for TreeTabNodeId.
     add_include:
       header:
-        - 'brave/components/tabs/public/tree_tab_node_id.h'
+        - 'crux/components/tabs/public/tree_tab_node_id.h'
 
   - description: Make TabSlotView have a TreeTabNodeId.
     add_to_public:

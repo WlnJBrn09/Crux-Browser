@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/webui/welcome_page/welcome_dom_handler.h"
+#include "crux/browser/ui/webui/welcome_page/welcome_dom_handler.h"
 
 #include <algorithm>
 
@@ -14,12 +14,12 @@
 #include "base/strings/string_util.h"
 #include "base/strings/utf_string_conversions.h"
 #include "base/values.h"
-#include "brave/browser/brave_browser_features.h"
-#include "brave/common/importer/importer_constants.h"
-#include "brave/components/brave_education/buildflags.h"
-#include "brave/components/constants/pref_names.h"
-#include "brave/components/p3a/pref_names.h"
-#include "brave/components/web_discovery/buildflags/buildflags.h"
+#include "crux/browser/crux_browser_features.h"
+#include "crux/common/importer/importer_constants.h"
+#include "crux/components/crux_education/buildflags.h"
+#include "crux/components/constants/pref_names.h"
+#include "crux/components/p3a/pref_names.h"
+#include "crux/components/web_discovery/buildflags/buildflags.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/metrics/metrics_reporting_state.h"
 #include "chrome/browser/profiles/profile.h"
@@ -35,9 +35,9 @@
 #include "ui/base/l10n/l10n_util.h"
 #include "ui/base/mojom/window_open_disposition.mojom.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_EDUCATION)
-#include "brave/components/brave_education/education_urls.h"
-#include "brave/components/brave_education/features.h"
+#if BUILDFLAG(ENABLE_CRUX_EDUCATION)
+#include "crux/components/crux_education/education_urls.h"
+#include "crux/components/crux_education/features.h"
 #endif
 
 namespace {
@@ -47,7 +47,7 @@ constexpr char16_t kChromeDevMacBrowserName[] = u"Chrome Dev";
 constexpr char16_t kChromeBetaLinuxBrowserName[] = u"Google Chrome (beta)";
 constexpr char16_t kChromeDevLinuxBrowserName[] = u"Google Chrome (unstable)";
 constexpr char kP3AOnboardingHistogramName[] =
-    "Brave.Welcome.InteractionStatus.2";
+    "Crux.Welcome.InteractionStatus.2";
 constexpr size_t kMaxP3AOnboardingPhases = 3;
 
 // What was the last screen that you viewed during the browser onboarding
@@ -76,22 +76,22 @@ bool IsChromeDev(const std::u16string& browser_name) {
          browser_name == kChromeDevLinuxBrowserName;
 }
 
-#if BUILDFLAG(ENABLE_BRAVE_EDUCATION)
+#if BUILDFLAG(ENABLE_CRUX_EDUCATION)
 bool ShouldRedirectToGettingStartedPage() {
   return base::FeatureList::IsEnabled(
-      brave_education::features::kShowGettingStartedPage);
+      crux_education::features::kShowGettingStartedPage);
 }
-#endif  // BUILDFLAG(ENABLE_BRAVE_EDUCATION)
+#endif  // BUILDFLAG(ENABLE_CRUX_EDUCATION)
 
 }  // namespace
 
 WelcomeDOMHandler::WelcomeDOMHandler(Profile* profile)
     : profile_(profile)
-#if BUILDFLAG(ENABLE_BRAVE_EDUCATION)
+#if BUILDFLAG(ENABLE_CRUX_EDUCATION)
       ,
-      brave_education_server_checker_(*profile->GetPrefs(),
+      crux_education_server_checker_(*profile->GetPrefs(),
                                       profile->GetURLLoaderFactory())
-#endif  // BUILDFLAG(ENABLE_BRAVE_EDUCATION)
+#endif  // BUILDFLAG(ENABLE_CRUX_EDUCATION)
 {
   base::MakeRefCounted<shell_integration::DefaultSchemeClientWorker>(
       GURL("https://browser-education.brave.com"))
@@ -185,7 +185,7 @@ void WelcomeDOMHandler::HandleOpenSettingsPage(const base::ListValue& args) {
       ProfileBrowserCollection::GetForProfile(profile_)->FindTabbedBrowser();
   if (browser) {
     content::OpenURLParams open_params(
-        GURL("brave://settings/privacy"), content::Referrer(),
+        GURL("crux://settings/privacy"), content::Referrer(),
         ui::mojom::WindowOpenDisposition::kNewBackgroundTab,
         ui::PAGE_TRANSITION_AUTO_TOPLEVEL, false);
     browser->OpenURL(open_params, /*navigation_handle_callback=*/{});
@@ -215,18 +215,18 @@ void WelcomeDOMHandler::HandleGetWelcomeCompleteURL(
   CHECK_EQ(1U, args.size());
   const auto& callback_id = args[0].GetString();
   AllowJavascript();
-#if BUILDFLAG(ENABLE_BRAVE_EDUCATION)
+#if BUILDFLAG(ENABLE_CRUX_EDUCATION)
   if (!ShouldRedirectToGettingStartedPage()) {
     OnGettingStartedServerCheck(callback_id, /* available */ false);
     return;
   }
-  brave_education_server_checker_.IsServerPageAvailable(
-      brave_education::EducationPageType::kGettingStarted,
+  crux_education_server_checker_.IsServerPageAvailable(
+      crux_education::EducationPageType::kGettingStarted,
       base::BindOnce(&WelcomeDOMHandler::OnGettingStartedServerCheck,
                      weak_ptr_factory_.GetWeakPtr(), callback_id));
 #else
   OnGettingStartedServerCheck(callback_id, /* available */ false);
-#endif  // BUILDFLAG(ENABLE_BRAVE_EDUCATION)
+#endif  // BUILDFLAG(ENABLE_CRUX_EDUCATION)
 }
 
 void WelcomeDOMHandler::OnGettingStartedServerCheck(
@@ -236,16 +236,16 @@ void WelcomeDOMHandler::OnGettingStartedServerCheck(
     return;
   }
   GURL url;
-#if BUILDFLAG(ENABLE_BRAVE_EDUCATION)
+#if BUILDFLAG(ENABLE_CRUX_EDUCATION)
   if (available) {
-    url = brave_education::GetEducationPageBrowserURL(
-        brave_education::EducationPageType::kGettingStarted);
+    url = crux_education::GetEducationPageBrowserURL(
+        crux_education::EducationPageType::kGettingStarted);
   } else {
     url = GURL(chrome::kChromeUINewTabURL);
   }
 #else
   url = GURL(chrome::kChromeUINewTabURL);
-#endif  // BUILDFLAG(ENABLE_BRAVE_EDUCATION)
+#endif  // BUILDFLAG(ENABLE_CRUX_EDUCATION)
   ResolveJavascriptCallback(base::Value(callback_id), base::Value(url.spec()));
 }
 

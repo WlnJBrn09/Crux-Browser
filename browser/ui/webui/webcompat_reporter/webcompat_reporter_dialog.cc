@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/webui/webcompat_reporter/webcompat_reporter_dialog.h"
+#include "crux/browser/ui/webui/webcompat_reporter/webcompat_reporter_dialog.h"
 
 #include <memory>
 #include <optional>
@@ -16,12 +16,12 @@
 #include "base/json/json_writer.h"
 #include "base/notreached.h"
 #include "base/values.h"
-#include "brave/browser/brave_shields/brave_shields_tab_helper.h"
-#include "brave/browser/webcompat_reporter/webcompat_reporter_service_factory.h"
-#include "brave/components/brave_shields/core/common/brave_shields_panel.mojom-shared.h"
-#include "brave/components/constants/webui_url_constants.h"
-#include "brave/components/webcompat_reporter/browser/fields.h"
-#include "brave/components/webcompat_reporter/browser/webcompat_reporter_service.h"
+#include "crux/browser/crux_shields/crux_shields_tab_helper.h"
+#include "crux/browser/webcompat_reporter/webcompat_reporter_service_factory.h"
+#include "crux/components/crux_shields/core/common/crux_shields_panel.mojom-shared.h"
+#include "crux/components/constants/webui_url_constants.h"
+#include "crux/components/webcompat_reporter/browser/fields.h"
+#include "crux/components/webcompat_reporter/browser/webcompat_reporter_service.h"
 #include "chrome/browser/ui/webui/constrained_web_dialog_ui.h"
 #include "components/tabs/public/tab_interface.h"
 #include "components/web_modal/web_contents_modal_dialog_manager.h"
@@ -89,7 +89,7 @@ std::u16string WebcompatReporterDialogDelegate::GetDialogTitle() const {
 }
 
 GURL WebcompatReporterDialogDelegate::GetDialogContentURL() const {
-  return GURL(kBraveUIWebcompatReporterURL);
+  return GURL(kCruxUIWebcompatReporterURL);
 }
 
 void WebcompatReporterDialogDelegate::GetWebUIMessageHandlers(
@@ -162,15 +162,15 @@ void OpenReporterDialog(content::WebContents* initiator, UISource source) {
   }
 
   bool shields_enabled = false;
-  brave_shields::mojom::FingerprintMode fp_block_mode =
-      brave_shields::mojom::FingerprintMode::STANDARD_MODE;
-  brave_shields::mojom::AdBlockMode ad_block_mode =
-      brave_shields::mojom::AdBlockMode::STANDARD;
-  brave_shields::BraveShieldsTabHelper* shields_data_controller =
-      brave_shields::BraveShieldsTabHelper::From(
+  crux_shields::mojom::FingerprintMode fp_block_mode =
+      crux_shields::mojom::FingerprintMode::STANDARD_MODE;
+  crux_shields::mojom::AdBlockMode ad_block_mode =
+      crux_shields::mojom::AdBlockMode::STANDARD;
+  crux_shields::CruxShieldsTabHelper* shields_data_controller =
+      crux_shields::CruxShieldsTabHelper::From(
           tabs::TabInterface::MaybeGetFromContents(initiator));
   if (shields_data_controller != nullptr) {
-    shields_enabled = shields_data_controller->IsBraveShieldsEnabled();
+    shields_enabled = shields_data_controller->IsCruxShieldsEnabled();
     fp_block_mode = shields_data_controller->GetFingerprintMode();
     ad_block_mode = shields_data_controller->GetAdBlockMode();
   }

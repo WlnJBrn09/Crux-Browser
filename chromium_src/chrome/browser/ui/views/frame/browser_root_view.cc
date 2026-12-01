@@ -10,10 +10,10 @@
 
 class PrefService;
 
-// Defined in //brave/browser/ui:brave_tab_prefs, linked through
-// //brave/browser:core.
-namespace brave_tabs {
+// Defined in //crux/browser/ui:crux_tab_prefs, linked through
+// //crux/browser:core.
+namespace crux_tabs {
 bool IsScrollableHorizontalTabStripEnabled(const PrefService* prefs);
-}  // namespace brave_tabs
+}  // namespace crux_tabs
 
 #include <chrome/browser/ui/views/frame/browser_root_view.cc>

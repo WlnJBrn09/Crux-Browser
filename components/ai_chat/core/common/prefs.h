@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_AI_CHAT_CORE_COMMON_PREFS_H_
-#define BRAVE_COMPONENTS_AI_CHAT_CORE_COMMON_PREFS_H_
+#ifndef CRUX_COMPONENTS_AI_CHAT_CORE_COMMON_PREFS_H_
+#define CRUX_COMPONENTS_AI_CHAT_CORE_COMMON_PREFS_H_
 
 #include <optional>
 #include <string>
@@ -12,9 +12,9 @@
 
 #include "base/component_export.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom-forward.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom-forward.h"
-#include "brave/components/ai_chat/core/common/mojom/customization_settings.mojom-forward.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom-forward.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom-forward.h"
+#include "crux/components/ai_chat/core/common/mojom/customization_settings.mojom-forward.h"
 
 class PrefService;
 
@@ -91,4 +91,4 @@ void UpdateSkillLastUsedInPrefs(const std::string& id, PrefService& prefs);
 
 }  // namespace ai_chat::prefs
 
-#endif  // BRAVE_COMPONENTS_AI_CHAT_CORE_COMMON_PREFS_H_
+#endif  // CRUX_COMPONENTS_AI_CHAT_CORE_COMMON_PREFS_H_

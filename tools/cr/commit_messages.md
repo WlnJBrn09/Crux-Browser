@@ -1,8 +1,8 @@
 # Commit messages
 
-How to write the message of a brave-core commit. This adapts Chromium's CL
+How to write the message of a crux-core commit. This adapts Chromium's CL
 description guide (`../agents/shared/skills/cl-description/cl-description.md`)
-to brave-core; where the two differ, follow this file.
+to crux-core; where the two differ, follow this file.
 
 ## Committing
 
@@ -47,7 +47,7 @@ A reference alone isn't enough: say what changes and why.
 
 ## Footer
 
-- No `Bug:` line: brave-core links issues through `--issue`.
+- No `Bug:` line: crux-core links issues through `--issue`.
 - No `Co-Authored-By`, attribution or other trailers, and no `RELNOTES`,
   `TESTED` or `Test:` lines.
 - Keep a `Change-Id` the message already has.

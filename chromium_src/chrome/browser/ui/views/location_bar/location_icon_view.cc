@@ -11,8 +11,8 @@
 // bubble is open, we intentionally keep the bubble open. Since the Shields
 // status update will trigger a call to this method, an early return prevents
 // the ink drop from disappearing while the bubble is open.
-#define BRAVE_LOCATION_ICON_VIEW_UPDATE_BACKGROUND return;
+#define CRUX_LOCATION_ICON_VIEW_UPDATE_BACKGROUND return;
 
 #include <chrome/browser/ui/views/location_bar/location_icon_view.cc>
 
-#undef BRAVE_LOCATION_ICON_VIEW_UPDATE_BACKGROUND
+#undef CRUX_LOCATION_ICON_VIEW_UPDATE_BACKGROUND

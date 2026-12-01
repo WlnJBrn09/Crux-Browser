@@ -84,17 +84,17 @@ condition, merge them into a single guard block.**
 
 ```cpp
 // ❌ WRONG - redundant guards
-#if BUILDFLAG(ENABLE_BRAVE_REWARDS)
-#include "brave/components/brave_rewards/core/buildflags/buildflags.h"
+#if BUILDFLAG(ENABLE_CRUX_REWARDS)
+#include "crux/components/crux_rewards/core/buildflags/buildflags.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_REWARDS)
+#if BUILDFLAG(ENABLE_CRUX_REWARDS)
 namespace rewards { ... }
 #endif
 
 // ✅ CORRECT - single merged block
-#if BUILDFLAG(ENABLE_BRAVE_REWARDS)
-#include "brave/components/brave_rewards/core/buildflags/buildflags.h"
+#if BUILDFLAG(ENABLE_CRUX_REWARDS)
+#include "crux/components/crux_rewards/core/buildflags/buildflags.h"
 namespace rewards { ... }
 #endif
 ```
@@ -109,29 +109,29 @@ grouped with the other includes at the top instead.
 
 ```cpp
 // ❌ WRONG - the second include ends up after code
-#if BUILDFLAG(ENABLE_BRAVE_REWARDS)
-#include "brave/components/brave_rewards/core/buildflags/buildflags.h"
+#if BUILDFLAG(ENABLE_CRUX_REWARDS)
+#include "crux/components/crux_rewards/core/buildflags/buildflags.h"
 namespace rewards { ... }
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
-#include "brave/components/brave_ads/core/buildflags/buildflags.h"
-namespace brave_ads { ... }
+#if BUILDFLAG(ENABLE_CRUX_ADS)
+#include "crux/components/crux_ads/core/buildflags/buildflags.h"
+namespace crux_ads { ... }
 #endif
 
 // ✅ CORRECT - guarded includes stay grouped at the top with other includes
-#if BUILDFLAG(ENABLE_BRAVE_REWARDS)
-#include "brave/components/brave_rewards/core/buildflags/buildflags.h"
+#if BUILDFLAG(ENABLE_CRUX_REWARDS)
+#include "crux/components/crux_rewards/core/buildflags/buildflags.h"
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
-#include "brave/components/brave_ads/core/buildflags/buildflags.h"
+#if BUILDFLAG(ENABLE_CRUX_ADS)
+#include "crux/components/crux_ads/core/buildflags/buildflags.h"
 #endif
 
-#if BUILDFLAG(ENABLE_BRAVE_REWARDS)
+#if BUILDFLAG(ENABLE_CRUX_REWARDS)
 namespace rewards { ... }
 #endif
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
-namespace brave_ads { ... }
+#if BUILDFLAG(ENABLE_CRUX_ADS)
+namespace crux_ads { ... }
 #endif
 ```
 
@@ -159,9 +159,9 @@ public-facing headers** to catch accidental inclusion when the feature is
 disabled.
 
 ```cpp
-// In brave/components/brave_wallet/browser/brave_wallet_service.h
-#include "brave/components/brave_wallet/common/buildflags/buildflags.h"
-static_assert(BUILDFLAG(ENABLE_BRAVE_WALLET));
+// In crux/components/crux_wallet/browser/crux_wallet_service.h
+#include "crux/components/crux_wallet/common/buildflags/buildflags.h"
+static_assert(BUILDFLAG(ENABLE_CRUX_WALLET));
 ```
 
 ---
@@ -179,7 +179,7 @@ compile time if unused.
 
 ```cpp
 // ❌ UNNECESSARY - guarding a forward declaration
-#if BUILDFLAG(ENABLE_BRAVE_AI_CHAT)
+#if BUILDFLAG(ENABLE_CRUX_AI_CHAT)
 class HistoryTool;
 #endif
 
@@ -187,8 +187,8 @@ class HistoryTool;
 class HistoryTool;
 
 // Guard the includes and usage instead:
-#if BUILDFLAG(ENABLE_BRAVE_AI_CHAT)
-#include "brave/browser/ai_chat/tools/history_tool.h"
+#if BUILDFLAG(ENABLE_CRUX_AI_CHAT)
+#include "crux/browser/ai_chat/tools/history_tool.h"
 #endif
 ```
 
@@ -210,11 +210,11 @@ etc.), and reading those values is perfectly valid — in that case including th
 buildflag header is expected, not redundant.
 
 ```cpp
-// In brave/components/foo/foo_impl.cc
+// In crux/components/foo/foo_impl.cc
 // (only in sources when enable_foo = true in BUILD.gn)
 
 // ❌ WRONG - redundant buildflag include and guard
-#include "brave/components/foo/common/buildflags/buildflags.h"
+#include "crux/components/foo/common/buildflags/buildflags.h"
 
 #if BUILDFLAG(ENABLE_FOO)
 void DoFoo() { ... }

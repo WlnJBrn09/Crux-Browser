@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ntp_background_images/browser/wallpapers/ntp_wallpaper_provider_util.h"
+#include "crux/components/ntp_background_images/browser/wallpapers/ntp_wallpaper_provider_util.h"
 
 #include "base/strings/string_util.h"
 

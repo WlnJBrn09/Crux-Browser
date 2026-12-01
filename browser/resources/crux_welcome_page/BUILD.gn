@@ -1,0 +1,30 @@
+# Copyright (c) 2025 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+import("//crux/components/common/typescript.gni")
+
+transpile_web_ui("resources") {
+  entry_points = [ [
+        "crux_welcome_page",
+        rebase_path("crux_welcome_page.tsx"),
+      ] ]
+  resource_name = "crux_welcome_page"
+  imports_from = [
+    "//crux/browser/resources/crux_welcome_page/",
+    "//ui/webui/resources/cr_components/theme_color_picker",
+  ]
+  deps = [
+    "//crux/browser/ui/webui/crux_welcome_page:mojom_js",
+    "//crux/components/resources:strings",
+    "//ui/webui/resources/cr_components/color_change_listener:build_ts",
+    "//ui/webui/resources/cr_components/theme_color_picker:build_ts",
+  ]
+}
+
+pack_web_resources("generated_resources") {
+  resource_name = "crux_welcome_page"
+  output_dir = "$root_gen_dir/crux/browser/resources/crux_welcome_page"
+  deps = [ ":resources" ]
+}

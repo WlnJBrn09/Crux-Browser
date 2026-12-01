@@ -8,7 +8,7 @@ module misc_metrics.mojom;
 import "mojo/public/mojom/base/time.mojom";
 
 // The direction of a manual opening screen setting switch, used for
-// Brave.NTP.OpeningScreenSwitch.
+// Crux.NTP.OpeningScreenSwitch.
 enum OpeningScreenSwitchType {
   // Switched from "New tab after inactivity" to another setting.
   kFromInactivity,
@@ -47,7 +47,7 @@ interface MiscAndroidMetrics {
   // in the tab switcher.
   RecordTabSwitcherNewTab();
 
-  // Records if Brave set as default.
+  // Records if Crux set as default.
   RecordSetAsDefault(bool isDefault);
 
   // Records a quick search.
@@ -57,7 +57,7 @@ interface MiscAndroidMetrics {
   // widget search usage.
   RecordIntentURL(string url);
 
-  // Records a Brave Search omnibox query, and whether it was a suggestion
+  // Records a Crux Search omnibox query, and whether it was a suggestion
   // (vs. explicitly typed).
   RecordOmniboxSearchQuery(string destinationUrl, bool isSuggestion);
 

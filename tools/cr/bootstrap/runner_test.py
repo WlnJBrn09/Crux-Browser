@@ -35,7 +35,7 @@ class EnsureDepotToolsTest(unittest.TestCase):
         self.addCleanup(stack.close)
         self._tmp = stack.enter_context(tempfile.TemporaryDirectory())
         self.root = Path(self._tmp)
-        self.checkout = self.root / 'src' / 'brave'
+        self.checkout = self.root / 'src' / 'crux'
         self.checkout.mkdir(parents=True)
         self.dest = self.checkout / 'vendor' / 'depot_tools'
         self.guard = self.dest.parent / 'depot_tools_install.guard'
@@ -192,7 +192,7 @@ class MainTest(unittest.TestCase):
         self.assertEqual(out, '/depot_tools/vpython3\n')
 
     def test_prints_the_governing_checkouts_vpython3(self):
-        checkout = Path('/w/src/brave')
+        checkout = Path('/w/src/crux')
         depot_tools = checkout / 'vendor' / 'depot_tools'
         rc, ensure, out = self._main(checkout=checkout, depot_tools=depot_tools)
         self.assertEqual(rc, 0)
@@ -206,7 +206,7 @@ class MainTest(unittest.TestCase):
         self.assertEqual(out, f'{depot_tools / runner.VPYTHON3}\n')
 
     def test_prints_nothing_and_fails_when_deploy_fails(self):
-        rc, _, out = self._main(checkout=Path('/w/src/brave'))
+        rc, _, out = self._main(checkout=Path('/w/src/crux'))
         self.assertEqual(rc, 1)
         self.assertEqual(out, '')
 

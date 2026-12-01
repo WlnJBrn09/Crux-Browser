@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/psst/core/browser/rule_data_reader.h"
+#include "crux/components/psst/core/browser/rule_data_reader.h"
 
 #include <optional>
 #include <string>
@@ -44,7 +44,7 @@ class RuleDataReaderUnitTest : public testing::Test {
     base::FilePath test_data_dir =
         base::PathService::CheckedGet(base::DIR_SRC_TEST_DATA_ROOT);
     test_data_dir_base_ =
-        test_data_dir.AppendASCII("brave/components/test/data/psst");
+        test_data_dir.AppendASCII("crux/components/test/data/psst");
   }
 
   base::FilePath GetBasePath() { return test_data_dir_base_; }

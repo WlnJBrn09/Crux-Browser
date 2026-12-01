@@ -3,13 +3,13 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_SKUS_BROWSER_RS_CXX_SRC_SHIM_H_
-#define BRAVE_COMPONENTS_SKUS_BROWSER_RS_CXX_SRC_SHIM_H_
+#ifndef CRUX_COMPONENTS_SKUS_BROWSER_RS_CXX_SRC_SHIM_H_
+#define CRUX_COMPONENTS_SKUS_BROWSER_RS_CXX_SRC_SHIM_H_
 
 #include <memory>
 #include <string>
 
-#include "brave/components/skus/common/skus_sdk.mojom.h"
+#include "crux/components/skus/common/skus_sdk.mojom.h"
 #include "third_party/rust/cxx/v1/cxx.h"
 
 class PrefService;
@@ -109,4 +109,4 @@ std::unique_ptr<SkusUrlLoader> shim_executeRequest(
     rust::cxxbridge1::Box<skus::HttpRoundtripContext> rt_ctx);
 }  // namespace skus
 
-#endif  // BRAVE_COMPONENTS_SKUS_BROWSER_RS_CXX_SRC_SHIM_H_
+#endif  // CRUX_COMPONENTS_SKUS_BROWSER_RS_CXX_SRC_SHIM_H_

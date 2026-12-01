@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_CONTENT_SCRAPER_H_
-#define BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_CONTENT_SCRAPER_H_
+#ifndef CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_CONTENT_SCRAPER_H_
+#define CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_CONTENT_SCRAPER_H_
 
 #include <memory>
 #include <string>
@@ -13,8 +13,8 @@
 #include "base/containers/flat_map.h"
 #include "base/functional/callback.h"
 #include "base/values.h"
-#include "brave/components/web_discovery/browser/server_config_loader.h"
-#include "brave/components/web_discovery/common/web_discovery.mojom.h"
+#include "crux/components/web_discovery/browser/server_config_loader.h"
+#include "crux/components/web_discovery/common/web_discovery.mojom.h"
 #include "url/gurl.h"
 
 namespace web_discovery {
@@ -78,4 +78,4 @@ class ContentScraper {
 
 }  // namespace web_discovery
 
-#endif  // BRAVE_COMPONENTS_WEB_DISCOVERY_BROWSER_CONTENT_SCRAPER_H_
+#endif  // CRUX_COMPONENTS_WEB_DISCOVERY_BROWSER_CONTENT_SCRAPER_H_

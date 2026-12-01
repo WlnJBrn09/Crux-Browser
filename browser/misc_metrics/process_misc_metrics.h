@@ -3,13 +3,13 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_MISC_METRICS_PROCESS_MISC_METRICS_H_
-#define BRAVE_BROWSER_MISC_METRICS_PROCESS_MISC_METRICS_H_
+#ifndef CRUX_BROWSER_MISC_METRICS_PROCESS_MISC_METRICS_H_
+#define CRUX_BROWSER_MISC_METRICS_PROCESS_MISC_METRICS_H_
 
 #include <memory>
 
 #include "base/memory/raw_ptr.h"
-#include "brave/components/misc_metrics/web3_metrics.h"
+#include "crux/components/misc_metrics/web3_metrics.h"
 #include "build/build_config.h"
 #include "components/prefs/pref_change_registrar.h"
 
@@ -23,7 +23,7 @@ class SerpMetricsP3A;
 namespace misc_metrics {
 
 inline constexpr char kWidevineEnabledHistogramName[] =
-    "Brave.Core.WidevineEnabled";
+    "Crux.Core.WidevineEnabled";
 
 #if !BUILDFLAG(IS_ANDROID)
 class MenuMetrics;
@@ -99,4 +99,4 @@ class ProcessMiscMetrics {
 
 }  // namespace misc_metrics
 
-#endif  // BRAVE_BROWSER_MISC_METRICS_PROCESS_MISC_METRICS_H_
+#endif  // CRUX_BROWSER_MISC_METRICS_PROCESS_MISC_METRICS_H_

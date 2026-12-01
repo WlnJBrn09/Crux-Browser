@@ -16,11 +16,11 @@
 #include "base/test/run_until.h"
 #include "base/test/test_future.h"
 #include "base/time/time.h"
-#include "brave/browser/brave_shields/brave_shields_tab_helper.h"
-#include "brave/browser/onboarding/onboarding_tab_helper.h"
-#include "brave/browser/onboarding/pref_names.h"
-#include "brave/browser/ui/views/brave_help_bubble/shields_help_bubble_controller.h"
-#include "brave/components/brave_shields/core/common/brave_shield_constants.h"
+#include "crux/browser/crux_shields/crux_shields_tab_helper.h"
+#include "crux/browser/onboarding/onboarding_tab_helper.h"
+#include "crux/browser/onboarding/pref_names.h"
+#include "crux/browser/ui/views/crux_help_bubble/shields_help_bubble_controller.h"
+#include "crux/components/crux_shields/core/common/crux_shield_constants.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
@@ -44,7 +44,7 @@ class OnboardingBrowserTest : public InProcessBrowserTest {
     if (!InProcessBrowserTest::SetUpUserDataDirectory()) {
       return false;
     }
-    // Brave was installed just now, so the highlight may still be shown.
+    // Crux was installed just now, so the highlight may still be shown.
     return base::WriteFile(base::PathService::CheckedGet(chrome::DIR_USER_DATA)
                                .Append(chrome::kFirstRunSentinel),
                            "");
@@ -101,9 +101,9 @@ class OnboardingBrowserTest : public InProcessBrowserTest {
 
     // Only the load that follows the blocked item counts.
     did_stop_loading_contents_.erase(contents);
-    brave_shields::BraveShieldsTabHelper::From(
+    crux_shields::CruxShieldsTabHelper::From(
         tabs::TabInterface::MaybeGetFromContents(contents))
-        ->HandleItemBlocked(brave_shields::kAds,
+        ->HandleItemBlocked(crux_shields::kAds,
                             embedded_test_server()->GetURL("/ad.js").spec());
     ASSERT_TRUE(
         content::NavigateToURL(contents, url.Resolve("#same-document")));

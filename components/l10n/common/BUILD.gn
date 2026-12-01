@@ -4,27 +4,27 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 static_library("common") {
-  # Brave l10n components are deprecated. Use Chromium's functionality
+  # Crux l10n components are deprecated. Use Chromium's functionality
   # unless no equivalent is available.
   visibility = [
     ":*",
-    "//brave/browser:core",
-    "//brave/browser/search_engines",
-    "//brave/browser/ui",
-    "//brave/browser/ui/webui/brave_rewards:rewards_page_handler",
-    "//brave/components/ai_chat/core/browser",
-    "//brave/components/brave_ads/browser",
-    "//brave/components/brave_ads/core/internal",
-    "//brave/components/brave_ads/core/test:brave_ads_unit_tests",
-    "//brave/components/brave_news/browser",
-    "//brave/components/brave_news/common",
-    "//brave/components/brave_rewards/core",
-    "//brave/components/p3a",
-    "//brave/components/sidebar/browser",
-    "//brave/components/text_recognition/browser",
-    "//brave/ios/browser/api/ads",
-    "//brave/ios/browser/shared/prefs",
-    "//brave/test:*",
+    "//crux/browser:core",
+    "//crux/browser/search_engines",
+    "//crux/browser/ui",
+    "//crux/browser/ui/webui/crux_rewards:rewards_page_handler",
+    "//crux/components/ai_chat/core/browser",
+    "//crux/components/crux_ads/browser",
+    "//crux/components/crux_ads/core/internal",
+    "//crux/components/crux_ads/core/test:crux_ads_unit_tests",
+    "//crux/components/crux_news/browser",
+    "//crux/components/crux_news/common",
+    "//crux/components/crux_rewards/core",
+    "//crux/components/p3a",
+    "//crux/components/sidebar/browser",
+    "//crux/components/text_recognition/browser",
+    "//crux/ios/browser/api/ads",
+    "//crux/ios/browser/shared/prefs",
+    "//crux/test:*",
   ]
 
   friend = [
@@ -56,7 +56,7 @@ static_library("common") {
 
   deps = [
     "//base",
-    "//brave/components/l10n/browser",
+    "//crux/components/l10n/browser",
     "//components/prefs",
     "//ui/base",
   ]
@@ -72,7 +72,7 @@ static_library("test_support") {
 
   deps = [
     "//base",
-    "//brave/components/l10n/common",
+    "//crux/components/l10n/common",
   ]
 }
 
@@ -88,9 +88,9 @@ source_set("unit_tests") {
   deps = [
     "//base",
     "//base/test:test_support",
-    "//brave/components/l10n/common",
-    "//brave/components/l10n/common:test_support",
-    "//brave/components/resources:strings_grit",
+    "//crux/components/l10n/common",
+    "//crux/components/l10n/common:test_support",
+    "//crux/components/resources:strings_grit",
     "//components/prefs:test_support",
     "//testing/gmock",
     "//testing/gtest",

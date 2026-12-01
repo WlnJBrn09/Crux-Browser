@@ -1,5 +1,5 @@
 include_rules = [
-  "+brave/components/tor/buildflags",
+  "+crux/components/tor/buildflags",
   "+crypto",
   "+net",
 ]

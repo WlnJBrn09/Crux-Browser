@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_PASSWORD_MANAGER_CORE_BROWSER_IMPORT_SAFARI_PASSWORD_IMPORTER_H_
-#define BRAVE_COMPONENTS_PASSWORD_MANAGER_CORE_BROWSER_IMPORT_SAFARI_PASSWORD_IMPORTER_H_
+#ifndef CRUX_COMPONENTS_PASSWORD_MANAGER_CORE_BROWSER_IMPORT_SAFARI_PASSWORD_IMPORTER_H_
+#define CRUX_COMPONENTS_PASSWORD_MANAGER_CORE_BROWSER_IMPORT_SAFARI_PASSWORD_IMPORTER_H_
 
 #include <memory>
 #include <string>
@@ -13,8 +13,8 @@
 #include "base/files/file_path.h"
 #include "base/functional/callback.h"
 #include "base/types/expected.h"
-#include "brave/components/password_manager/core/browser/import/safari_import_results.h"
-#include "brave/components/password_manager/services/csv_password/public/mojom/csv_safari_password_parser.mojom.h"
+#include "crux/components/password_manager/core/browser/import/safari_import_results.h"
+#include "crux/components/password_manager/services/csv_password/public/mojom/csv_safari_password_parser.mojom.h"
 #include "components/password_manager/core/browser/password_form.h"
 #include "components/password_manager/core/browser/password_store/stored_credential.h"
 #include "components/password_manager/core/browser/ui/credential_ui_entry.h"
@@ -115,4 +115,4 @@ class SafariPasswordImporter {
 
 }  // namespace password_manager
 
-#endif  // BRAVE_COMPONENTS_PASSWORD_MANAGER_CORE_BROWSER_IMPORT_SAFARI_PASSWORD_IMPORTER_H_
+#endif  // CRUX_COMPONENTS_PASSWORD_MANAGER_CORE_BROWSER_IMPORT_SAFARI_PASSWORD_IMPORTER_H_

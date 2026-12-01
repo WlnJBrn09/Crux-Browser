@@ -3,23 +3,23 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/tor/tor_profile_manager.h"
+#include "crux/browser/tor/tor_profile_manager.h"
 
 #include "base/path_service.h"
 #include "base/process/launch.h"
 #include "base/test/bind.h"
 #include "base/test/scoped_command_line.h"
 #include "base/threading/thread_restrictions.h"
-#include "brave/browser/brave_browser_process.h"
-#include "brave/browser/tor/tor_profile_service_factory.h"
-#include "brave/components/brave_ads/buildflags/buildflags.h"
-#include "brave/components/brave_rewards/core/buildflags/buildflags.h"
-#include "brave/components/constants/brave_paths.h"
-#include "brave/components/constants/brave_switches.h"
-#include "brave/components/tor/mock_tor_launcher_factory.h"
-#include "brave/components/tor/tor_launcher_observer.h"
-#include "brave/components/tor/tor_profile_service.h"
-#include "brave/components/tor/tor_profile_service_impl.h"
+#include "crux/browser/crux_browser_process.h"
+#include "crux/browser/tor/tor_profile_service_factory.h"
+#include "crux/components/crux_ads/buildflags/buildflags.h"
+#include "crux/components/crux_rewards/core/buildflags/buildflags.h"
+#include "crux/components/constants/crux_paths.h"
+#include "crux/components/constants/crux_switches.h"
+#include "crux/components/tor/mock_tor_launcher_factory.h"
+#include "crux/components/tor/tor_launcher_observer.h"
+#include "crux/components/tor/tor_profile_service.h"
+#include "crux/components/tor/tor_profile_service_impl.h"
 #include "build/build_config.h"
 #include "build/config/linux/dbus/buildflags.h"
 #include "chrome/browser/bookmarks/bookmark_model_factory.h"
@@ -55,12 +55,12 @@
 #include "services/network/test/test_url_loader_factory.h"
 #include "third_party/blink/public/common/web_preferences/web_preferences.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
-#include "brave/browser/brave_ads/ads_service_factory.h"
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+#if BUILDFLAG(ENABLE_CRUX_ADS)
+#include "crux/browser/crux_ads/ads_service_factory.h"
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
 
-#if BUILDFLAG(ENABLE_BRAVE_REWARDS)
-#include "brave/browser/brave_rewards/rewards_service_factory.h"
+#if BUILDFLAG(ENABLE_CRUX_REWARDS)
+#include "crux/browser/crux_rewards/rewards_service_factory.h"
 #endif
 
 #if BUILDFLAG(ENABLE_EXTENSIONS)
@@ -146,8 +146,8 @@ class TorProfileManagerTest : public InProcessBrowserTest {
           return std::make_unique<tor::TorProfileServiceImpl>(
               test_url_loader_factory_.GetSafeWeakWrapper(), context,
               g_browser_process->local_state(),
-              g_brave_browser_process->tor_client_updater(),
-              g_brave_browser_process->tor_pluggable_transport_updater());
+              g_crux_browser_process->tor_client_updater(),
+              g_crux_browser_process->tor_pluggable_transport_updater());
         }));
   }
 
@@ -257,14 +257,14 @@ IN_PROC_BROWSER_TEST_F(TorProfileManagerTest,
   ASSERT_TRUE(tor_profile->IsTor());
   EXPECT_TRUE(tor_profile->IsOffTheRecord());
 
-#if BUILDFLAG(ENABLE_BRAVE_REWARDS)
-  EXPECT_EQ(brave_rewards::RewardsServiceFactory::GetForProfile(tor_profile),
+#if BUILDFLAG(ENABLE_CRUX_REWARDS)
+  EXPECT_EQ(crux_rewards::RewardsServiceFactory::GetForProfile(tor_profile),
             nullptr);
-#endif  // BUILDFLAG(ENABLE_BRAVE_REWARDS)
+#endif  // BUILDFLAG(ENABLE_CRUX_REWARDS)
 
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
-  EXPECT_EQ(brave_ads::AdsServiceFactory::GetForProfile(tor_profile), nullptr);
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+#if BUILDFLAG(ENABLE_CRUX_ADS)
+  EXPECT_EQ(crux_ads::AdsServiceFactory::GetForProfile(tor_profile), nullptr);
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
 
   // Ambient Auth should be disabled
   EXPECT_FALSE(AmbientAuthenticationTestHelper::IsAmbientAuthAllowedForProfile(
@@ -300,7 +300,7 @@ IN_PROC_BROWSER_TEST_F(TorProfileManagerTest, SwitchToTorProfileInheritPrefs) {
 
 IN_PROC_BROWSER_TEST_F(TorProfileManagerTest,
                        SwitchToTorProfileInheritContentSettings) {
-  const GURL brave_url("https://www.brave.com");
+  const GURL crux_url("https://www.brave.com");
   ProfileManager* profile_manager = g_browser_process->profile_manager();
   ASSERT_TRUE(profile_manager);
 
@@ -322,24 +322,24 @@ IN_PROC_BROWSER_TEST_F(TorProfileManagerTest,
   // Check Tor profile's content settings are inherited from its parent.
   HostContentSettingsMap* tor_content_settings =
       HostContentSettingsMapFactory::GetForProfile(tor_profile);
-  ContentSetting setting = GetScriptSetting(tor_content_settings, brave_url);
+  ContentSetting setting = GetScriptSetting(tor_content_settings, crux_url);
   EXPECT_EQ(setting, CONTENT_SETTING_BLOCK);
 
   // Check changes of content settings from the parent profile will reflected
   // in Tor profile when the setting is not set directly in Tor profile.
   SetScriptSetting(parent_content_settings, ContentSettingsPattern::Wildcard(),
                    CONTENT_SETTING_ALLOW);
-  setting = GetScriptSetting(tor_content_settings, brave_url);
+  setting = GetScriptSetting(tor_content_settings, crux_url);
   EXPECT_EQ(setting, CONTENT_SETTING_ALLOW);
 
   // Check changes of content settings from the parent profile will not
   // overwrite the one in Tor profile when it is set directly in Tor profile.
   SetScriptSetting(tor_content_settings,
-                   ContentSettingsPattern::FromURL(brave_url),
+                   ContentSettingsPattern::FromURL(crux_url),
                    CONTENT_SETTING_BLOCK);
-  setting = GetScriptSetting(parent_content_settings, brave_url);
+  setting = GetScriptSetting(parent_content_settings, crux_url);
   EXPECT_EQ(setting, CONTENT_SETTING_ALLOW);
-  setting = GetScriptSetting(tor_content_settings, brave_url);
+  setting = GetScriptSetting(tor_content_settings, crux_url);
   EXPECT_EQ(setting, CONTENT_SETTING_BLOCK);
 }
 
@@ -534,7 +534,7 @@ IN_PROC_BROWSER_TEST_F(TorProfileManagerTest, CanShare) {
 
   BrowserWindowInterface* tor_browser =
       SwitchToTorProfile(browser()->GetProfile(), GetTorLauncherFactory(), 1,
-                         GURL("brave://newtab"));
+                         GURL("crux://newtab"));
   ASSERT_TRUE(tor_browser);
   Profile* tor_profile = tor_browser->GetProfile();
 
@@ -548,7 +548,7 @@ IN_PROC_BROWSER_TEST_F(TorProfileManagerTest, CanShare) {
   EXPECT_EQ(false, content::EvalJs(tor_contents, kCheckNavigatorShare));
 
   auto* regular_contents =
-      ui_test_utils::NavigateToURL(browser(), GURL("brave://newtab"));
+      ui_test_utils::NavigateToURL(browser(), GURL("crux://newtab"));
   // Enabled in regular windows (except Linux, where it is not implemented).
   EXPECT_EQ(kDefaultValue,
             content::EvalJs(regular_contents, kCheckNavigatorShare));
@@ -595,7 +595,7 @@ IN_PROC_BROWSER_TEST_F(TorProfileManagerTest, CanWebRTC) {
   EXPECT_EQ(false, content::EvalJs(tor_contents, kCheckWebRTC));
 
   auto* regular_contents =
-      ui_test_utils::NavigateToURL(browser(), GURL("brave://newtab"));
+      ui_test_utils::NavigateToURL(browser(), GURL("crux://newtab"));
   EXPECT_EQ(true, content::EvalJs(regular_contents, kCheckWebRTC));
 
   EXPECT_CALL(*GetTorLauncherFactory(), KillTorProcess);
@@ -709,7 +709,7 @@ class TorProfileManagerExtensionTest : public extensions::ExtensionBrowserTest {
     extensions::ExtensionBrowserTest::SetUpOnMainThread();
 
     // Override extension data dir.
-    base::PathService::Get(brave::DIR_TEST_DATA, &test_data_dir_);
+    base::PathService::Get(crux::DIR_TEST_DATA, &test_data_dir_);
     extension_path_ = test_data_dir_.AppendASCII("extensions")
                           .AppendASCII("trivial_extension");
     incognito_not_allowed_ext_path_ =

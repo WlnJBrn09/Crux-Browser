@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/webcompat_reporter/browser/webcompat_report_uploader.h"
+#include "crux/components/webcompat_reporter/browser/webcompat_report_uploader.h"
 
 #include <memory>
 #include <optional>
@@ -13,9 +13,9 @@
 #include "base/json/json_writer.h"
 #include "base/logging.h"
 #include "base/values.h"
-#include "brave/components/brave_stats/browser/brave_stats_updater_util.h"
-#include "brave/components/webcompat_reporter/browser/fields.h"
-#include "brave/components/webcompat_reporter/buildflags/buildflags.h"
+#include "crux/components/crux_stats/browser/crux_stats_updater_util.h"
+#include "crux/components/webcompat_reporter/browser/fields.h"
+#include "crux/components/webcompat_reporter/buildflags/buildflags.h"
 #include "net/base/load_flags.h"
 #include "net/base/mime_util.h"
 #include "services/network/public/cpp/resource_request.h"
@@ -73,7 +73,7 @@ void WebcompatReportUploader::SubmitReport(mojom::ReportInfoPtr report_info) {
     return;
   }
 
-  std::string api_key = brave_stats::GetAPIKey();
+  std::string api_key = crux_stats::GetAPIKey();
 
   const GURL upload_url(BUILDFLAG(WEBCOMPAT_REPORT_ENDPOINT));
 
@@ -110,8 +110,8 @@ void WebcompatReportUploader::SubmitReport(mojom::ReportInfoPtr report_info) {
     report_details_dict.Set(kChannelField, report_info->channel.value());
   }
 
-  if (report_info->brave_version) {
-    report_details_dict.Set(kVersionField, report_info->brave_version.value());
+  if (report_info->crux_version) {
+    report_details_dict.Set(kVersionField, report_info->crux_version.value());
   }
 
   if (report_info->shields_enabled) {
@@ -151,10 +151,10 @@ void WebcompatReportUploader::SubmitReport(mojom::ReportInfoPtr report_info) {
         report_info->language_farbling.value() == kStringTrue);
   }
 
-  if (report_info->brave_vpn_connected) {
+  if (report_info->crux_vpn_connected) {
     report_details_dict.Set(
-        kBraveVPNEnabledField,
-        report_info->brave_vpn_connected.value() == kStringTrue);
+        kCruxVPNEnabledField,
+        report_info->crux_vpn_connected.value() == kStringTrue);
   }
 
   if (report_info->cookie_policy) {
@@ -230,18 +230,18 @@ void WebcompatReportUploader::CreateAndStartURLLoader(
   net::NetworkTrafficAnnotationTag traffic_annotation =
       net::DefineNetworkTrafficAnnotation("background_performance_tracer", R"(
         semantics {
-          sender: "Brave Web Compatibility Reporting"
+          sender: "Crux Web Compatibility Reporting"
           description:
             "A user-initiated report of a website that appears broken as a"
-            "result of having Brave Shields enabled."
+            "result of having Crux Shields enabled."
           trigger:
             "Though the 'Report a Broken Site' option of the help menu or"
-            "the Brave Shields panel."
+            "the Crux Shields panel."
           data: "Broken URL, IP address, Shields settings, language settings,"
-                "Brave VPN connection status, user-provided additional details,"
+                "Crux VPN connection status, user-provided additional details,"
                 "optional screenshot and contact information."
           destination: OTHER
-          destination_other: "Brave developers"
+          destination_other: "Crux developers"
         }
         policy {
           cookies_allowed: NO

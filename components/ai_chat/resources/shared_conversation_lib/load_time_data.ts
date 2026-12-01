@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import braveComponentsStrings from 'gen/components/grit/brave_components_webui_mock_strings'
+import cruxComponentsStrings from 'gen/components/grit/crux_components_webui_mock_strings'
 
 const boolValues: Record<string, boolean> = {
   isMobile: false,
@@ -18,7 +18,7 @@ const global: any = window
 global.loadTimeData = {
   getString(key: string) {
     const knownString =
-      braveComponentsStrings[key as keyof typeof braveComponentsStrings]
+      cruxComponentsStrings[key as keyof typeof cruxComponentsStrings]
     if (knownString) {
       return knownString
     }

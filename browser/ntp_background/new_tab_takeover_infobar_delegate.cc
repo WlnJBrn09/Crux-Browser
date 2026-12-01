@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ntp_background/new_tab_takeover_infobar_delegate.h"
+#include "crux/browser/ntp_background/new_tab_takeover_infobar_delegate.h"
 
 #include <memory>
 
 #include "base/check.h"
-#include "brave/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/new_tab_takeover_infobar_util.h"
-#include "brave/components/ntp_background_images/common/url_constants.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/new_tab_takeover_infobar_util.h"
+#include "crux/components/ntp_background_images/common/url_constants.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "build/build_config.h"
 #include "components/infobars/content/content_infobar_manager.h"
 #include "components/infobars/core/infobar.h"
@@ -27,7 +27,7 @@
 #include "chrome/browser/infobars/confirm_infobar_creation_allowlist.h"
 #include "chrome/browser/infobars/confirm_infobar_creator.h"
 #else  // BUILDFLAG(IS_ANDROID)
-#include "brave/browser/infobars/brave_confirm_infobar_creator.h"
+#include "crux/browser/infobars/crux_confirm_infobar_creator.h"
 #endif  // BUILDFLAG(IS_ANDROID)
 
 namespace ntp_background_images {
@@ -51,7 +51,7 @@ void NewTabTakeoverInfoBarDelegate::MaybeDisplayAndIncrementCounter(
         ConfirmInfoBarCreationAllowlist::GetPassKeyForMigration(),
         std::make_unique<NewTabTakeoverInfoBarDelegate>(prefs)));
 #else   // BUILDFLAG(IS_ANDROID)
-    infobar_manager->AddInfoBar(CreateBraveConfirmInfoBar(
+    infobar_manager->AddInfoBar(CreateCruxConfirmInfoBar(
         std::make_unique<NewTabTakeoverInfoBarDelegate>(prefs)));
 #endif  // BUILDFLAG(IS_ANDROID)
   }

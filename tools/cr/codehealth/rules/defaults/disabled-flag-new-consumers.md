@@ -4,14 +4,14 @@ rubric: defaults
 severity: regression
 ---
 
-**Rule.** New consumers of a feature Brave disables don't gate a security fix
+**Rule.** New consumers of a feature Crux disables don't gate a security fix
 behind it, and don't require its service.
 
-**Why.** With the feature off in Brave, a fix upstream put behind it never runs,
+**Why.** With the feature off in Crux, a fix upstream put behind it never runs,
 and a consumer that `CHECK`s the disabled feature's service crashes.
 
-**How to check.** The candidates add `IsEnabled(k…)` checks of features Brave
-names. Keep those Brave disables, and read what the new branch guards.
+**How to check.** The candidates add `IsEnabled(k…)` checks of features Crux
+names. Keep those Crux disables, and read what the new branch guards.
 
 ## Examples
 

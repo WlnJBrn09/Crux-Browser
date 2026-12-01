@@ -11,7 +11,7 @@ namespace affiliations {
 
 class DisabledHashAffiliationFetcherTest : public HashAffiliationFetcherTest {};
 
-TEST_F(DisabledHashAffiliationFetcherTest, BraveBuildQueryURL) {
+TEST_F(DisabledHashAffiliationFetcherTest, CruxBuildQueryURL) {
   HashAffiliationFetcher fetcher(test_shared_loader_factory());
 
   GURL query_url = fetcher.BuildQueryURL();
@@ -22,7 +22,7 @@ TEST_F(DisabledHashAffiliationFetcherTest, BraveBuildQueryURL) {
             query_url.GetPath());
 }
 
-TEST_F(DisabledHashAffiliationFetcherTest, BraveStartRequestIsStubbed) {
+TEST_F(DisabledHashAffiliationFetcherTest, CruxStartRequestIsStubbed) {
   HashAffiliationFetcher fetcher(test_shared_loader_factory());
 
   std::vector<FacetURI> requested_uris = {
@@ -49,7 +49,7 @@ TEST_F(DisabledHashAffiliationFetcherTest, BraveStartRequestIsStubbed) {
 }
 
 TEST_F(DisabledHashAffiliationFetcherTest,
-       BraveStartRequestCallbackFiresOnDestruction) {
+       CruxStartRequestCallbackFiresOnDestruction) {
   auto fetcher =
       std::make_unique<HashAffiliationFetcher>(test_shared_loader_factory());
 

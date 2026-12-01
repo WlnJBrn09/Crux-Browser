@@ -9,7 +9,7 @@ substitutions:
       class_name: BrowserCommandController
       method_name: UpdateCommandsForFullscreenMode
 
-  - description: 'Friend BraveBrowserCommandController'
+  - description: 'Friend CruxBrowserCommandController'
     add_friend:
       class_name: BrowserCommandController
-      friend_type: class BraveBrowserCommandController
+      friend_type: class CruxBrowserCommandController

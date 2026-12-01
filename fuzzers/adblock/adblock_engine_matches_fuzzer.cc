@@ -11,9 +11,9 @@
 #include "base/check.h"
 #include "base/files/file_path.h"
 #include "base/i18n/icu_util.h"
-#include "brave/components/brave_component_updater/browser/dat_file_util.h"
-#include "brave/components/brave_shields/core/common/adblock/rs/src/lib.rs.h"
-#include "brave/fuzzers/adblock/adblock_fuzzer.pb.h"
+#include "crux/components/crux_component_updater/browser/dat_file_util.h"
+#include "crux/components/crux_shields/core/common/adblock/rs/src/lib.rs.h"
+#include "crux/fuzzers/adblock/adblock_fuzzer.pb.h"
 #include "testing/libfuzzer/proto/lpm_interface.h"
 #include "testing/libfuzzer/proto/url_proto_converter.h"
 
@@ -67,7 +67,7 @@ std::string ResourceTypeToString(adblock_fuzzer::ResourceType resource_type) {
 struct Environment {
   Environment() : engine(adblock::new_engine()) {
     CHECK(base::i18n::InitializeICU());
-    auto result = engine->deserialize(brave_component_updater::ReadDATFileData(
+    auto result = engine->deserialize(crux_component_updater::ReadDATFileData(
         base::FilePath::FromASCII("rs-ABPFilterParserData.dat")));
     CHECK(result);
     CHECK(adblock::set_domain_resolver());

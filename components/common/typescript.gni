@@ -3,8 +3,8 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/build/node_action.gni")
-import("//brave/resources/brave_grit.gni")
+import("//crux/build/node_action.gni")
+import("//crux/resources/crux_grit.gni")
 import("rust_to_wasm.gni")
 
 # JS / TS imports via `require` or `import` will be added to a list and
@@ -12,7 +12,7 @@ import("rust_to_wasm.gni")
 # that is used by your build.
 # This variable contains additional files that will cause a re-build of all
 # WebUI projects if they are modified:
-brave_common_web_compile_inputs = [
+crux_common_web_compile_inputs = [
   # Global Definitions
   # Only add actual globally-available type definitions to this directory,
   # see ../definitions/README.md.
@@ -29,30 +29,30 @@ brave_common_web_compile_inputs = [
   rebase_path("../definitions/welcome.d.ts"),
 
   # webpack config changes warrant a re-build of all webpack builds
-  "//brave/build/webpack/webpack.config.ts",
-  "//brave/build/webpack/resolve.ts",
-  "//brave/build/webpack/rules.ts",
-  "//brave/build/webpack/plugins.ts",
-  "//brave/build/webpack/deterministic-output.ts",
-  "//brave/build/webpack/polyfill.ts",
-  "//brave/build/webpack/webpack-ts-transformers.js",
-  "//brave/build/webpack/gen-webpack-grd.ts",
-  "//brave/build/webpack/path-map.ts",
-  "//brave/build/webpack/webpack-plugin-depfile.js",
-  "//brave/build/webpack/xhr-compile-async-wasm-plugin.js",
-  "//brave/build/webpack/plugins/ifdef-loader.ts",
-  "//brave/build/webpack/transpile-web-ui-command.ts",
-  "//brave/build/webpack/verify-webpack-srcs.ts",
-  "//brave/build/webpack/webpack.ts",
+  "//crux/build/webpack/webpack.config.ts",
+  "//crux/build/webpack/resolve.ts",
+  "//crux/build/webpack/rules.ts",
+  "//crux/build/webpack/plugins.ts",
+  "//crux/build/webpack/deterministic-output.ts",
+  "//crux/build/webpack/polyfill.ts",
+  "//crux/build/webpack/webpack-ts-transformers.js",
+  "//crux/build/webpack/gen-webpack-grd.ts",
+  "//crux/build/webpack/path-map.ts",
+  "//crux/build/webpack/webpack-plugin-depfile.js",
+  "//crux/build/webpack/xhr-compile-async-wasm-plugin.js",
+  "//crux/build/webpack/plugins/ifdef-loader.ts",
+  "//crux/build/webpack/transpile-web-ui-command.ts",
+  "//crux/build/webpack/verify-webpack-srcs.ts",
+  "//crux/build/webpack/webpack.ts",
 
   # typescript config changes warrant a re-build of all typescript builds
-  "//brave/tsconfig.json",
-  "//brave/tsconfig-webpack.json",
+  "//crux/tsconfig.json",
+  "//crux/tsconfig-webpack.json",
 
   # modifying npm dependencies or scripts warrants a re-build of all webpack
   # and typescript builds
-  "$root_gen_dir/brave/components/common/package.json",
-  "//brave/pnpm-lock.yaml",
+  "$root_gen_dir/crux/components/common/package.json",
+  "//crux/pnpm-lock.yaml",
 ]
 
 # Runs a frontend compiler for the specified entry point(s) and outputs a GRD
@@ -83,9 +83,9 @@ brave_common_web_compile_inputs = [
 #     Optionally generate a Grit Part file instead of a grit file.
 #   resource_path_prefix
 #     Sometimes, as with extensions, it is desirable to specify a prefix which
-#     is used to import files. For example, the path prefix brave/foo means that
+#     is used to import files. For example, the path prefix crux/foo means that
 #     to import subfolder/myFile.js you would write
-#       import('brave/foo/subfolder/myFile.js')
+#       import('crux/foo/subfolder/myFile.js')
 #   public_asset_path
 #     Support a different URL path to access generated resources at.
 #     The default is '/' and we'll want to keep that most of the time,
@@ -116,21 +116,21 @@ template("transpile_web_ui") {
   }
 
   node_action(target_name) {
-    script = "//brave/build/webpack/transpile-web-ui.ts"
+    script = "//crux/build/webpack/transpile-web-ui.ts"
 
     # make sure rebuilds when common files change
-    inputs = brave_common_web_compile_inputs
+    inputs = crux_common_web_compile_inputs
     inputs += [ "$root_gen_dir/tsconfig-webpack.json" ]
     if (defined(invoker.inputs)) {
       inputs += invoker.inputs
     }
 
     deps = [
-      "//brave/components/common:preprocess_package_json",
+      "//crux/components/common:preprocess_package_json",
 
       # Ensure chrome://resources/js file and typescript definitions are
       # generated
-      "//brave/build/webpack:generate_tsconfig",
+      "//crux/build/webpack:generate_tsconfig",
     ]
 
     if (defined(invoker.deps)) {
@@ -169,7 +169,7 @@ template("transpile_web_ui") {
     if (defined(invoker.output_dir)) {
       gen_output_dir = invoker.output_dir
     } else {
-      gen_output_dir = "$root_gen_dir/brave/web-ui-$resource_name"
+      gen_output_dir = "$root_gen_dir/crux/web-ui-$resource_name"
     }
 
     # Output is a GRD that includes all the resources, and a bundle for each
@@ -188,7 +188,7 @@ template("transpile_web_ui") {
     #  - unique name to stamp in GRD file
     #  - depfile summary of input files destination
     args = [
-      "--webpack_context_dir=" + rebase_path("//brave", root_build_dir),
+      "--webpack_context_dir=" + rebase_path("//crux", root_build_dir),
       "--root_src_dir=" + rebase_path("//", root_build_dir),
       "--root_gen_dir=" + rebase_path(root_gen_dir, root_build_dir),
       "--output_dir=" + rebase_path(gen_output_dir, root_build_dir),
@@ -216,7 +216,7 @@ template("transpile_web_ui") {
     # support multiple entry points and named bundle JS filename
     foreach(entry_point, invoker.entry_points) {
       args += [ "--entry=" + entry_point[0] + "=./" +
-                rebase_path(entry_point[1], "//brave") ]
+                rebase_path(entry_point[1], "//crux") ]
       inputs += [ entry_point[1] ]
     }
 
@@ -261,7 +261,7 @@ template("transpile_web_ui") {
                              "visibility",
                            ])
 
-    import_paths = [ "//brave/components/common/" ]
+    import_paths = [ "//crux/components/common/" ]
     if (defined(invoker.imports_from)) {
       import_paths += invoker.imports_from
     }
@@ -288,13 +288,13 @@ template("transpile_web_ui") {
 #     Optional custom path for compiled output
 #
 template("pack_web_resources") {
-  brave_grit(target_name) {
+  crux_grit(target_name) {
     resource_name = invoker.resource_name
 
     if (defined(invoker.generated_dir)) {
       generated_dir = invoker.generated_dir
     } else {
-      generated_dir = "$root_gen_dir/brave/web-ui-$resource_name"
+      generated_dir = "$root_gen_dir/crux/web-ui-$resource_name"
     }
     source = "$generated_dir/$resource_name.grd"
 

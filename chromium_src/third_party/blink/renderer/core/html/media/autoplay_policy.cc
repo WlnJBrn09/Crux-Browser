@@ -38,15 +38,15 @@ bool IsAutoplayAllowedForElement(Member<HTMLMediaElement> element) {
 }  // namespace
 }  // namespace blink
 
-#define BRAVE_AUTOPLAY_POLICY_IS_GESTURE_NEEDED_FOR_PLAYBACK \
+#define CRUX_AUTOPLAY_POLICY_IS_GESTURE_NEEDED_FOR_PLAYBACK \
   if (!IsAutoplayAllowedForElement(element_))                \
     return true;
 
-#define BRAVE_GET_AUTOPLAY_POLICY_FOR_DOCUMENT \
+#define CRUX_GET_AUTOPLAY_POLICY_FOR_DOCUMENT \
   if (!IsAutoplayAllowedForDocument(document)) \
     return Type::kUserGestureRequired;
 
 #include <third_party/blink/renderer/core/html/media/autoplay_policy.cc>
 
-#undef BRAVE_AUTOPLAY_POLICY_IS_GESTURE_NEEDED_FOR_PLAYBACK
-#undef BRAVE_GET_AUTOPLAY_POLICY_FOR_DOCUMENT
+#undef CRUX_AUTOPLAY_POLICY_IS_GESTURE_NEEDED_FOR_PLAYBACK
+#undef CRUX_GET_AUTOPLAY_POLICY_FOR_DOCUMENT

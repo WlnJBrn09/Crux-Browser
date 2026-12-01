@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_COMPONENTS_TIME_PERIOD_STORAGE_DAILY_STORAGE_H_
-#define BRAVE_COMPONENTS_TIME_PERIOD_STORAGE_DAILY_STORAGE_H_
+#ifndef CRUX_COMPONENTS_TIME_PERIOD_STORAGE_DAILY_STORAGE_H_
+#define CRUX_COMPONENTS_TIME_PERIOD_STORAGE_DAILY_STORAGE_H_
 
 #include <list>
 
@@ -43,4 +43,4 @@ class DailyStorage {
   std::list<DailyValue> daily_values_;
 };
 
-#endif  // BRAVE_COMPONENTS_TIME_PERIOD_STORAGE_DAILY_STORAGE_H_
+#endif  // CRUX_COMPONENTS_TIME_PERIOD_STORAGE_DAILY_STORAGE_H_

@@ -10,16 +10,16 @@
 #include "base/test/bind.h"
 #include "base/test/run_until.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/app/brave_command_ids.h"
-#include "brave/browser/ui/tabs/public/brave_tab_features.h"
-#include "brave/browser/ui/views/page_action/wayback_machine_bubble_view.h"
-#include "brave/browser/ui/views/page_action/wayback_machine_page_action_controller.h"
-#include "brave/components/brave_wayback_machine/brave_wayback_machine_tab_helper.h"
-#include "brave/components/brave_wayback_machine/features.h"
-#include "brave/components/brave_wayback_machine/pref_names.h"
-#include "brave/components/brave_wayback_machine/url_constants.h"
-#include "brave/components/brave_wayback_machine/wayback_state.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/browser/ui/tabs/public/crux_tab_features.h"
+#include "crux/browser/ui/views/page_action/wayback_machine_bubble_view.h"
+#include "crux/browser/ui/views/page_action/wayback_machine_page_action_controller.h"
+#include "crux/components/crux_wayback_machine/crux_wayback_machine_tab_helper.h"
+#include "crux/components/crux_wayback_machine/features.h"
+#include "crux/components/crux_wayback_machine/pref_names.h"
+#include "crux/components/crux_wayback_machine/url_constants.h"
+#include "crux/components/crux_wayback_machine/wayback_state.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/resource_coordinator/lifecycle_unit_state.mojom.h"
 #include "chrome/browser/resource_coordinator/tab_lifecycle_unit_external.h"
@@ -68,12 +68,12 @@ class WaybackMachinePageActionBrowserTest : public InProcessBrowserTest {
  protected:
   explicit WaybackMachinePageActionBrowserTest(bool auto_show_bubble) {
     feature_list_.InitWithFeatureState(
-        brave_wayback_machine::features::kWaybackMachineAutoShowBubble,
+        crux_wayback_machine::features::kWaybackMachineAutoShowBubble,
         auto_show_bubble);
   }
 
-  BraveWaybackMachineTabHelper* GetTabHelper() {
-    return BraveWaybackMachineTabHelper::From(
+  CruxWaybackMachineTabHelper* GetTabHelper() {
+    return CruxWaybackMachineTabHelper::From(
         tabs::TabInterface::MaybeGetFromContents(
             browser()->tab_strip_model()->GetActiveWebContents()));
   }
@@ -84,7 +84,7 @@ class WaybackMachinePageActionBrowserTest : public InProcessBrowserTest {
       return nullptr;
     }
     auto* tab_features =
-        tabs::BraveTabFeatures::FromTabFeatures(tab->GetTabFeatures());
+        tabs::CruxTabFeatures::FromTabFeatures(tab->GetTabFeatures());
     return tab_features ? tab_features->wayback_machine_page_action_controller()
                         : nullptr;
   }
@@ -135,12 +135,12 @@ class WaybackMachinePageActionBrowserTest : public InProcessBrowserTest {
   void ExpectAskToCheckUI(WaybackMachineBubbleView* bubble) {
     EXPECT_EQ(bubble->GetWindowTitle(),
               l10n_util::GetStringUTF16(
-                  IDS_BRAVE_WAYBACK_MACHINE_BUBBLE_SORRY_HEADER_TEXT));
+                  IDS_CRUX_WAYBACK_MACHINE_BUBBLE_SORRY_HEADER_TEXT));
     ASSERT_NE(bubble->GetOkButton(), nullptr);
     EXPECT_TRUE(bubble->GetOkButton()->GetEnabled());
     EXPECT_EQ(bubble->GetOkButton()->GetText(),
               l10n_util::GetStringUTF16(
-                  IDS_BRAVE_WAYBACK_MACHINE_BUBBLE_CHECK_BUTTON_TEXT));
+                  IDS_CRUX_WAYBACK_MACHINE_BUBBLE_CHECK_BUTTON_TEXT));
     EXPECT_NE(bubble->GetCancelButton(), nullptr);
     ASSERT_NE(bubble->GetExtraView(), nullptr);
     EXPECT_TRUE(bubble->GetExtraView()->GetVisible());
@@ -150,12 +150,12 @@ class WaybackMachinePageActionBrowserTest : public InProcessBrowserTest {
   void ExpectFoundUI(WaybackMachineBubbleView* bubble) {
     EXPECT_EQ(bubble->GetWindowTitle(),
               l10n_util::GetStringUTF16(
-                  IDS_BRAVE_WAYBACK_MACHINE_BUBBLE_SORRY_HEADER_TEXT));
+                  IDS_CRUX_WAYBACK_MACHINE_BUBBLE_SORRY_HEADER_TEXT));
     ASSERT_NE(bubble->GetOkButton(), nullptr);
     EXPECT_TRUE(bubble->GetOkButton()->GetEnabled());
     EXPECT_EQ(bubble->GetOkButton()->GetText(),
               l10n_util::GetStringUTF16(
-                  IDS_BRAVE_WAYBACK_MACHINE_BUBBLE_LOAD_BUTTON_TEXT));
+                  IDS_CRUX_WAYBACK_MACHINE_BUBBLE_LOAD_BUTTON_TEXT));
     EXPECT_NE(bubble->GetCancelButton(), nullptr);
     ASSERT_NE(bubble->GetExtraView(), nullptr);
     EXPECT_FALSE(bubble->GetExtraView()->GetVisible());
@@ -165,7 +165,7 @@ class WaybackMachinePageActionBrowserTest : public InProcessBrowserTest {
   void ExpectFetchingUI(WaybackMachineBubbleView* bubble) {
     EXPECT_EQ(bubble->GetWindowTitle(),
               l10n_util::GetStringUTF16(
-                  IDS_BRAVE_WAYBACK_MACHINE_BUBBLE_SORRY_HEADER_TEXT));
+                  IDS_CRUX_WAYBACK_MACHINE_BUBBLE_SORRY_HEADER_TEXT));
     EXPECT_EQ(bubble->GetOkButton(), nullptr);
     EXPECT_EQ(bubble->GetCancelButton(), nullptr);
     ASSERT_NE(bubble->GetExtraView(), nullptr);
@@ -176,7 +176,7 @@ class WaybackMachinePageActionBrowserTest : public InProcessBrowserTest {
   void ExpectNotAvailableUI(WaybackMachineBubbleView* bubble) {
     EXPECT_EQ(bubble->GetWindowTitle(),
               l10n_util::GetStringUTF16(
-                  IDS_BRAVE_WAYBACK_MACHINE_BUBBLE_CANT_FIND_HEADER_TEXT));
+                  IDS_CRUX_WAYBACK_MACHINE_BUBBLE_CANT_FIND_HEADER_TEXT));
     EXPECT_EQ(bubble->GetOkButton(), nullptr);
     EXPECT_EQ(bubble->GetCancelButton(), nullptr);
     ASSERT_NE(bubble->GetExtraView(), nullptr);
@@ -207,7 +207,7 @@ IN_PROC_BROWSER_TEST_F(WaybackMachinePageActionBrowserTest,
                        FollowsDiscardedContents) {
   SetWaybackState(WaybackState::kNeedToCheck);
   ASSERT_TRUE(GetIcon().GetVisible());
-  BraveWaybackMachineTabHelper* const tab_helper = GetTabHelper();
+  CruxWaybackMachineTabHelper* const tab_helper = GetTabHelper();
   ASSERT_TRUE(tab_helper);
 
   TabStripModel* const tab_strip_model = browser()->tab_strip_model();
@@ -233,7 +233,7 @@ IN_PROC_BROWSER_TEST_F(WaybackMachinePageActionBrowserTest,
 IN_PROC_BROWSER_TEST_F(WaybackMachinePageActionBrowserTest,
                        DontAskAgainButtonTest) {
   auto* prefs = browser()->GetProfile()->GetPrefs();
-  EXPECT_TRUE(prefs->GetBoolean(kBraveWaybackMachineEnabled));
+  EXPECT_TRUE(prefs->GetBoolean(kCruxWaybackMachineEnabled));
 
   auto icon = GetIcon();
   EXPECT_FALSE(icon.GetVisible());
@@ -258,7 +258,7 @@ IN_PROC_BROWSER_TEST_F(WaybackMachinePageActionBrowserTest,
   waiter.Wait();
 
   EXPECT_EQ(GetBubbleView(), nullptr);
-  EXPECT_FALSE(prefs->GetBoolean(kBraveWaybackMachineEnabled));
+  EXPECT_FALSE(prefs->GetBoolean(kCruxWaybackMachineEnabled));
 }
 
 IN_PROC_BROWSER_TEST_F(WaybackMachinePageActionBrowserTest, UpdatesWhileOpen) {
@@ -519,7 +519,7 @@ IN_PROC_BROWSER_TEST_F(WaybackMachineAutoShowBubbleBrowserTest,
   ASSERT_TRUE(AddTabAtIndex(1, GURL("about:blank"), ui::PAGE_TRANSITION_TYPED));
   ASSERT_EQ(1, browser()->tab_strip_model()->active_index());
 
-  BraveWaybackMachineTabHelper::From(
+  CruxWaybackMachineTabHelper::From(
       tabs::TabInterface::MaybeGetFromContents(first_tab))
       ->SetWaybackStateForTesting(WaybackState::kNeedToCheck);
   EXPECT_EQ(GetBubbleView(), nullptr);

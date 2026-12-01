@@ -40,10 +40,10 @@ function relativePathOf(repository: PatchedRepository): string {
 }
 
 /**
- * The file listing every repository brave-core patches.
+ * The file listing every repository crux-core patches.
  */
 export function getRepositoriesFilePath(): string {
-  return path.join(config.braveCoreDir, 'patches', repositoriesFileName)
+  return path.join(config.cruxCoreDir, 'patches', repositoriesFileName)
 }
 
 /**
@@ -107,7 +107,7 @@ export function parsePatchedRepositories(
 }
 
 /**
- * Every repository brave-core patches, in the order `.repositories.cfg` lists
+ * Every repository crux-core patches, in the order `.repositories.cfg` lists
  * them.
  *
  * @throws If the file is missing or any entry is malformed.

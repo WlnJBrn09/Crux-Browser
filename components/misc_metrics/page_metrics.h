@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_MISC_METRICS_PAGE_METRICS_H_
-#define BRAVE_COMPONENTS_MISC_METRICS_PAGE_METRICS_H_
+#ifndef CRUX_COMPONENTS_MISC_METRICS_PAGE_METRICS_H_
+#define CRUX_COMPONENTS_MISC_METRICS_PAGE_METRICS_H_
 
 #include <memory>
 #include <optional>
@@ -18,10 +18,10 @@
 #include "base/task/cancelable_task_tracker.h"
 #include "base/timer/timer.h"
 #include "base/timer/wall_clock_timer.h"
-#include "brave/components/misc_metrics/brave_search_metrics.h"
-#include "brave/components/misc_metrics/default_browser_monitor.h"
-#include "brave/components/misc_metrics/media_session_metrics.h"
-#include "brave/components/misc_metrics/navigation_source_metrics.h"
+#include "crux/components/misc_metrics/crux_search_metrics.h"
+#include "crux/components/misc_metrics/default_browser_monitor.h"
+#include "crux/components/misc_metrics/media_session_metrics.h"
+#include "crux/components/misc_metrics/navigation_source_metrics.h"
 #include "components/browsing_data/core/counters/browsing_data_counter.h"
 #include "components/history/core/browser/history_types.h"
 #include "components/prefs/pref_change_registrar.h"
@@ -47,29 +47,29 @@ class HistoryService;
 namespace misc_metrics {
 
 inline constexpr char kPagesLoadedNonRewardsHistogramName[] =
-    "Brave.Core.PagesLoaded.NonRewards";
+    "Crux.Core.PagesLoaded.NonRewards";
 inline constexpr char kPagesLoadedRewardsHistogramName[] =
-    "Brave.Core.PagesLoaded.Rewards";
+    "Crux.Core.PagesLoaded.Rewards";
 inline constexpr char kPagesLoadedRewardsWalletHistogramName[] =
-    "Brave.Core.PagesLoaded.RewardsWallet";
+    "Crux.Core.PagesLoaded.RewardsWallet";
 inline constexpr char kPagesReloadedHistogramName[] =
-    "Brave.Core.PagesReloaded";
+    "Crux.Core.PagesReloaded";
 inline constexpr char kDomainsLoadedDefaultHistogramName[] =
-    "Brave.Core.DomainsLoaded.Default";
+    "Crux.Core.DomainsLoaded.Default";
 inline constexpr char kDomainsLoadedNonDefaultHistogramName[] =
-    "Brave.Core.DomainsLoaded.NonDefault";
+    "Crux.Core.DomainsLoaded.NonDefault";
 inline constexpr char kFailedHTTPSUpgradesHistogramName[] =
-    "Brave.Core.FailedHTTPSUpgrades.2";
+    "Crux.Core.FailedHTTPSUpgrades.2";
 inline constexpr char kBookmarkCountHistogramName[] =
-    "Brave.Core.BookmarkCount";
+    "Crux.Core.BookmarkCount";
 inline constexpr char kFirstPageLoadTimeHistogramName[] =
-    "Brave.Core.FirstPageLoadTime";
-inline constexpr char kSearchBraveDailyHistogramName[] =
-    "Brave.Search.BraveDaily.2";
+    "Crux.Core.FirstPageLoadTime";
+inline constexpr char kSearchCruxDailyHistogramName[] =
+    "Crux.Search.CruxDaily.2";
 inline constexpr char kTorWindowUsedHistogramName[] =
-    "Brave.Core.TorWindowUsed";
+    "Crux.Core.TorWindowUsed";
 inline constexpr char kCombinedSearchStudyHistogramName[] =
-    "Brave.Core.CombinedSearchStudy";
+    "Crux.Core.CombinedSearchStudy";
 inline constexpr char kCombinedSearchStudySearchQueryAttributeName[] =
     "search_query";
 inline constexpr char kCombinedSearchStudyMediaUsageAttributeName[] =
@@ -103,7 +103,7 @@ class PageMetrics : public DefaultBrowserMonitor::Observer,
   // combined search study metric.
   void RecordOmniboxQuery();
 
-  BraveSearchMetrics& brave_search_metrics() { return brave_search_metrics_; }
+  CruxSearchMetrics& crux_search_metrics() { return crux_search_metrics_; }
   NavigationSourceMetrics& navigation_source_metrics() {
     return navigation_source_metrics_;
   }
@@ -178,7 +178,7 @@ class PageMetrics : public DefaultBrowserMonitor::Observer,
   base::ScopedObservation<MediaSessionMetrics, MediaSessionMetrics::Observer>
       media_session_observation_{this};
 
-  BraveSearchMetrics brave_search_metrics_;
+  CruxSearchMetrics crux_search_metrics_;
   NavigationSourceMetrics navigation_source_metrics_;
 
   PrefChangeRegistrar pref_change_registrar_;
@@ -188,4 +188,4 @@ class PageMetrics : public DefaultBrowserMonitor::Observer,
 
 }  // namespace misc_metrics
 
-#endif  // BRAVE_COMPONENTS_MISC_METRICS_PAGE_METRICS_H_
+#endif  // CRUX_COMPONENTS_MISC_METRICS_PAGE_METRICS_H_

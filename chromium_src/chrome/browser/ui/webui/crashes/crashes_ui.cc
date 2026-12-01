@@ -3,9 +3,9 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/version_info/version_info.h"
+#include "crux/components/version_info/version_info.h"
 #include "components/version_info/version_info.h"
 
-#define GetVersionNumber GetBraveVersionNumberForDisplay
+#define GetVersionNumber GetCruxVersionNumberForDisplay
 #include <chrome/browser/ui/webui/crashes/crashes_ui.cc>
 #undef GetVersionNumber

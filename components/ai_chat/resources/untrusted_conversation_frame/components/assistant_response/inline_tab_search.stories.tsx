@@ -39,7 +39,7 @@ const sampleTabs = [
       + 'once it runs out of room in the card',
     url: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript',
   },
-  { title: 'Brave Search', url: 'https://search.brave.com/' },
+  { title: 'Crux Search', url: 'https://search.brave.com/' },
   { title: 'GitHub – brave/brave-core', url: 'https://github.com/brave' },
 ]
 

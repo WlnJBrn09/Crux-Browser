@@ -41,7 +41,7 @@ int NumThreadsForPriority(passage_embeddings::mojom::PassagePriority priority,
 
 }  // namespace
 
-// Implemented in //brave/services/passage_embeddings:chromium_impl. Returns
+// Implemented in //crux/services/passage_embeddings:chromium_impl. Returns
 // null when the LiteRT model is unavailable, or when local AI is disabled.
 std::unique_ptr<passage_embeddings::PassageEmbedderExecutor>
 MaybeCreateLitertExecutor(base::File& embeddings_model_file,
@@ -62,7 +62,7 @@ MaybeCreateLitertExecutor(base::File& embeddings_model_file,
 // The patch must keep this after executor_.reset(): the executor being replaced
 // borrows the cached runner that MaybeCreateLitertExecutor may free.
 #if !BUILDFLAG(IS_IOS)
-#define BRAVE_PASSAGE_EMBEDDER_IMPL_BUILD_EXECUTION_TASK                  \
+#define CRUX_PASSAGE_EMBEDDER_IMPL_BUILD_EXECUTION_TASK                  \
   if (std::unique_ptr<PassageEmbedderExecutor> executor =                 \
           MaybeCreateLitertExecutor(                                      \
               embeddings_model_file_, sp_processor_->bos_id(),            \
@@ -75,9 +75,9 @@ MaybeCreateLitertExecutor(base::File& embeddings_model_file,
     return true;                                                          \
   }
 #else
-#define BRAVE_PASSAGE_EMBEDDER_IMPL_BUILD_EXECUTION_TASK
+#define CRUX_PASSAGE_EMBEDDER_IMPL_BUILD_EXECUTION_TASK
 #endif  // !BUILDFLAG(IS_IOS)
 
 #include <services/passage_embeddings/passage_embedder_impl.cc>
 
-#undef BRAVE_PASSAGE_EMBEDDER_IMPL_BUILD_EXECUTION_TASK
+#undef CRUX_PASSAGE_EMBEDDER_IMPL_BUILD_EXECUTION_TASK

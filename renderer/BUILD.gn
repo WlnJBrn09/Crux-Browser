@@ -3,41 +3,41 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/components/brave_vpn/common/buildflags/buildflags.gni")
-import("//brave/components/brave_wallet/common/buildflags/buildflags.gni")
-import("//brave/components/speedreader/common/buildflags/buildflags.gni")
+import("//crux/components/crux_vpn/common/buildflags/buildflags.gni")
+import("//crux/components/crux_wallet/common/buildflags/buildflags.gni")
+import("//crux/components/speedreader/common/buildflags/buildflags.gni")
 import("//build/config/features.gni")
 
 source_set("renderer") {
   visibility = [
-    "//brave:child_dependencies",
-    "//brave/renderer/*",
-    "//brave/test:*",
+    "//crux:child_dependencies",
+    "//crux/renderer/*",
+    "//crux/test:*",
     "//chrome/renderer/*",
   ]
 
   public_deps = [ "//chrome/renderer" ]
 
   deps = [
-    "//brave/components/brave_search/common",
-    "//brave/components/brave_search/renderer",
-    "//brave/components/brave_shields/core/common",
-    "//brave/components/cosmetic_filters/renderer",
+    "//crux/components/crux_search/common",
+    "//crux/components/crux_search/renderer",
+    "//crux/components/crux_shields/core/common",
+    "//crux/components/cosmetic_filters/renderer",
     "//v8",
   ]
 
-  if (enable_brave_wallet) {
+  if (enable_crux_wallet) {
     deps += [
-      "//brave/components/brave_wallet/renderer",
-      "//brave/renderer/brave_wallet/",
+      "//crux/components/crux_wallet/renderer",
+      "//crux/renderer/crux_wallet/",
     ]
   }
 
   if (enable_speedreader) {
-    deps += [ "//brave/components/speedreader/renderer" ]
+    deps += [ "//crux/components/speedreader/renderer" ]
   }
 
   if (is_android) {
-    deps += [ "//brave/components/brave_mobile_subscription/renderer/android" ]
+    deps += [ "//crux/components/crux_mobile_subscription/renderer/android" ]
   }
 }

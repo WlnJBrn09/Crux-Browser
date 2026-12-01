@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_TABS_TREE_TAB_SESSION_MANAGER_H_
-#define BRAVE_BROWSER_UI_TABS_TREE_TAB_SESSION_MANAGER_H_
+#ifndef CRUX_BROWSER_UI_TABS_TREE_TAB_SESSION_MANAGER_H_
+#define CRUX_BROWSER_UI_TABS_TREE_TAB_SESSION_MANAGER_H_
 
 #include <map>
 #include <string>
@@ -51,15 +51,15 @@ class TreeTabSessionManager : public TabStripModelObserver {
   static TreeTabSessionManager* From(BrowserWindowInterface* browser);
 
   // Called from BrowserLiveTabContext::GetExtraDataForTab to record the
-  // tree-tab position of the tab being closed. Writes kBraveTreeNodeIdKey and
-  // kBraveTreeParentNodeIdKey, and kBraveTreeNodeCollapsedKey into
+  // tree-tab position of the tab being closed. Writes kCruxTreeNodeIdKey and
+  // kCruxTreeParentNodeIdKey, and kCruxTreeNodeCollapsedKey into
   // |extra_data|.
   void MaybePopulateTreeTabExtraData(
       int index,
       std::map<std::string, std::string>* extra_data);
 
   // Called from BrowserLiveTabContext::AddRestoredTab after the tab has been
-  // re-inserted into the browser. Reads kBraveTreeParentNodeIdKey from
+  // re-inserted into the browser. Reads kCruxTreeParentNodeIdKey from
   // |extra_data| and, if the parent tree node is still present in the strip,
   // reparents the restored tab's TreeTabNodeTabCollection under it.
   void MaybeRestoreTabTreeHierarchy(
@@ -104,4 +104,4 @@ class TreeTabSessionManager : public TabStripModelObserver {
   ui::ScopedUnownedUserData<TreeTabSessionManager> scoped_unowned_user_data_;
 };
 
-#endif  // BRAVE_BROWSER_UI_TABS_TREE_TAB_SESSION_MANAGER_H_
+#endif  // CRUX_BROWSER_UI_TABS_TREE_TAB_SESSION_MANAGER_H_

@@ -6,7 +6,7 @@
 """Integration tests for cmd.py.
 
 All tests run cmd.py as a subprocess against a FakeChromiumRepo, which stands
-in as the brave checkout that `repository.brave.root` resolves to.  No
+in as the crux checkout that `repository.crux.root` resolves to.  No
 unittest.mock or monkeypatching is used for core logic; every test exercises
 the actual Python + shell + git interaction.
 
@@ -101,11 +101,11 @@ def _run_gc(
 
 
 class _Sandbox:
-    """A brave-named git checkout backed by FakeChromiumRepo.
+    """A crux-named git checkout backed by FakeChromiumRepo.
 
-    `cmd.py` resolves brave-core via `repository.brave.root`, which walks up
-    from cwd to find a directory named 'brave'.  Running cmd.py with
-    `cwd=self.root` makes it treat this fixture as the brave checkout.
+    `cmd.py` resolves crux-core via `repository.crux.root`, which walks up
+    from cwd to find a directory named 'crux'.  Running cmd.py with
+    `cwd=self.root` makes it treat this fixture as the crux checkout.
     """
 
     def __init__(self) -> None:
@@ -130,7 +130,7 @@ class _Sandbox:
 
     @property
     def root(self) -> Path:
-        return self._repo.brave
+        return self._repo.crux
 
     @property
     def hook_dest(self) -> Path:

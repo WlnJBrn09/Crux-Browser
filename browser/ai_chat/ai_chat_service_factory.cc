@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ai_chat/ai_chat_service_factory.h"
+#include "crux/browser/ai_chat/ai_chat_service_factory.h"
 
 #include <memory>
 #include <string>
@@ -13,20 +13,20 @@
 #include "base/feature_list.h"
 #include "base/functional/bind.h"
 #include "base/no_destructor.h"
-#include "brave/browser/ai_chat/ai_chat_utils.h"
-#include "brave/browser/ai_chat/browser_tool_provider_factory.h"
-#include "brave/browser/ai_chat/model_service_factory.h"
-#include "brave/browser/ai_chat/tab_tracker_service_factory.h"
-#include "brave/browser/brave_browser_process.h"
-#include "brave/browser/brave_tab_helpers.h"
-#include "brave/browser/misc_metrics/profile_misc_metrics_service.h"
-#include "brave/browser/misc_metrics/profile_misc_metrics_service_factory.h"
-#include "brave/browser/skus/skus_service_factory.h"
-#include "brave/components/ai_chat/content/browser/workspace_associated_content.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_credential_manager.h"
-#include "brave/components/ai_chat/core/browser/ai_chat_service.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
-#include "brave/components/ai_chat/core/common/features.h"
+#include "crux/browser/ai_chat/ai_chat_utils.h"
+#include "crux/browser/ai_chat/browser_tool_provider_factory.h"
+#include "crux/browser/ai_chat/model_service_factory.h"
+#include "crux/browser/ai_chat/tab_tracker_service_factory.h"
+#include "crux/browser/crux_browser_process.h"
+#include "crux/browser/crux_tab_helpers.h"
+#include "crux/browser/misc_metrics/profile_misc_metrics_service.h"
+#include "crux/browser/misc_metrics/profile_misc_metrics_service_factory.h"
+#include "crux/browser/skus/skus_service_factory.h"
+#include "crux/components/ai_chat/content/browser/workspace_associated_content.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_credential_manager.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_service.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/features.h"
 #include "chrome/browser/browser_process.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/common/channel_info.h"
@@ -35,8 +35,8 @@
 #include "components/version_info/channel.h"
 #include "content/public/browser/storage_partition.h"
 
-#if BUILDFLAG(ENABLE_BRAVE_AI_CHAT_AGENT_PROFILE)
-#include "brave/browser/ai_chat/content_agent_tool_provider_factory.h"
+#if BUILDFLAG(ENABLE_CRUX_AI_CHAT_AGENT_PROFILE)
+#include "crux/browser/ai_chat/content_agent_tool_provider_factory.h"
 #include "chrome/browser/actor/actor_keyed_service_factory.h"
 #endif
 
@@ -67,7 +67,7 @@ AIChatServiceFactory::AIChatServiceFactory()
           ProfileSelections::Builder()
               .WithRegular(ProfileSelection::kOriginalOnly)
               .Build()) {
-#if BUILDFLAG(ENABLE_BRAVE_AI_CHAT_AGENT_PROFILE)
+#if BUILDFLAG(ENABLE_CRUX_AI_CHAT_AGENT_PROFILE)
   DependsOn(actor::ActorKeyedServiceFactory::GetInstance());
 #endif
   DependsOn(skus::SkusServiceFactory::GetInstance());
@@ -97,7 +97,7 @@ AIChatServiceFactory::BuildServiceInstanceForBrowserContext(
   // Tool sets provided from this layer to conversations
   std::vector<std::unique_ptr<ToolProviderFactory>> tool_provider_factories;
 
-#if BUILDFLAG(ENABLE_BRAVE_AI_CHAT_AGENT_PROFILE)
+#if BUILDFLAG(ENABLE_CRUX_AI_CHAT_AGENT_PROFILE)
   // Whether the content agent's tools may be registered for this profile. Main
   // profiles are excluded until the agent's browsing is isolated from the
   // user's own storage.
@@ -139,7 +139,7 @@ AIChatServiceFactory::BuildServiceInstanceForBrowserContext(
       version_info::GetChannelString(chrome::GetChannel()), context->GetPath(),
       std::move(tool_provider_factories));
 
-#if BUILDFLAG(ENABLE_BRAVE_AI_CHAT_AGENT_PROFILE)
+#if BUILDFLAG(ENABLE_CRUX_AI_CHAT_AGENT_PROFILE)
   // This configuration is not part of the AIChatService constructor because it
   // is experimental and might not always be per-profile and is not needed in
   // the AIChatService constructor.
@@ -153,7 +153,7 @@ AIChatServiceFactory::BuildServiceInstanceForBrowserContext(
             -> std::unique_ptr<AssociatedContentDelegate> {
           return WorkspaceAssociatedContent::CreateFromUrl(
               std::move(url), std::move(content_uuid), context,
-              base::BindOnce(&brave::AttachPrivacySensitiveTabHelpers));
+              base::BindOnce(&crux::AttachPrivacySensitiveTabHelpers));
         },
         context));
   }

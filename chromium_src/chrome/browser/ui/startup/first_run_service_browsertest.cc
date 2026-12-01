@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/grit/generated_resources.h"
 
 // For FirstRunServicePolicyBrowserTest.OpenFirstRunIfNeeded/BrowserSignin_0:
@@ -14,7 +14,7 @@
   IDS_SIGNIN_DICE_WEB_INTERCEPT_ENTERPRISE_PROFILE_NAME
 #undef IDS_SIGNIN_DICE_WEB_INTERCEPT_ENTERPRISE_PROFILE_NAME
 #define IDS_SIGNIN_DICE_WEB_INTERCEPT_ENTERPRISE_PROFILE_NAME \
-  IDS_PROFILE_MENU_BRAVE_PLACEHOLDER_PROFILE_NAME
+  IDS_PROFILE_MENU_CRUX_PLACEHOLDER_PROFILE_NAME
 
 #include <chrome/browser/ui/startup/first_run_service_browsertest.cc>
 #undef IDS_SIGNIN_DICE_WEB_INTERCEPT_ENTERPRISE_PROFILE_NAME

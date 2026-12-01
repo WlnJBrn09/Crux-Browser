@@ -4,7 +4,7 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Thin Brave-only runner for the skill-eval suite.
+"""Thin Crux-only runner for the skill-eval suite.
 
 Discovers `*.promptfoo.yaml` under agents/prompts/eval/, runs each the number
 of times its metadata asks for, and reports pass/fail using the pass-k rule
@@ -15,7 +15,7 @@ container sandbox; it just shells to a pinned promptfoo. The heavy lifting
 (driving Claude Code, stubbing gh, harvesting results) lives in
 claude_provider.py, which each test wires in as its promptfoo provider.
 
-Usage (from src/brave):
+Usage (from src/crux):
     vpython3 agents/testing/run_evals.py
     vpython3 agents/testing/run_evals.py --tag-filter stable
     vpython3 agents/testing/run_evals.py --list
@@ -38,9 +38,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import eval_config  # noqa: E402
 
 _TESTING_DIR = Path(__file__).resolve().parent
-_BRAVE_SRC = _TESTING_DIR.parents[1]
-_EVAL_ROOT = _BRAVE_SRC / 'agents' / 'prompts' / 'eval'
-_SETUP_PY = _BRAVE_SRC / 'agents' / 'skills' / 'setup.py'
+_CRUX_SRC = _TESTING_DIR.parents[1]
+_EVAL_ROOT = _CRUX_SRC / 'agents' / 'prompts' / 'eval'
+_SETUP_PY = _CRUX_SRC / 'agents' / 'skills' / 'setup.py'
 
 # Pin promptfoo for reproducibility. Bump deliberately, never float to ToT.
 # Validate the env override — it becomes part of the subprocess argv
@@ -155,7 +155,7 @@ def main():
     if _SETUP_PY.exists():
         subprocess.run(
             [sys.executable, str(_SETUP_PY), 'link', '-q'],
-            cwd=str(_BRAVE_SRC),
+            cwd=str(_CRUX_SRC),
             check=False,
         )
 

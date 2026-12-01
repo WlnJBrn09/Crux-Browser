@@ -5,11 +5,11 @@
 
 substitutions:
   - description: |
-      Register the Brave-specific "clear on exit" prefs.
+      Register the Crux-specific "clear on exit" prefs.
 
-      RegisterBraveUserPrefs comes from the chromium_src override's
+      RegisterCruxUserPrefs comes from the chromium_src override's
       anonymous namespace.
     after_function_impl:
       function_name: RegisterBrowserUserPrefs
       code: |-
-        RegisterBraveUserPrefs(registry);
+        RegisterCruxUserPrefs(registry);

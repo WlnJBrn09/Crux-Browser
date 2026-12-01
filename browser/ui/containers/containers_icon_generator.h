@@ -3,12 +3,12 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_CONTAINERS_CONTAINERS_ICON_GENERATOR_H_
-#define BRAVE_BROWSER_UI_CONTAINERS_CONTAINERS_ICON_GENERATOR_H_
+#ifndef CRUX_BROWSER_UI_CONTAINERS_CONTAINERS_ICON_GENERATOR_H_
+#define CRUX_BROWSER_UI_CONTAINERS_CONTAINERS_ICON_GENERATOR_H_
 
 #include <string_view>
 
-#include "brave/components/containers/core/mojom/containers.mojom.h"
+#include "crux/components/containers/core/mojom/containers.mojom.h"
 #include "third_party/skia/include/core/SkColor.h"
 #include "ui/gfx/image/image_skia.h"
 
@@ -49,4 +49,4 @@ gfx::ImageSkia GenerateContainerForegroundIcon(
 
 }  // namespace containers
 
-#endif  // BRAVE_BROWSER_UI_CONTAINERS_CONTAINERS_ICON_GENERATOR_H_
+#endif  // CRUX_BROWSER_UI_CONTAINERS_CONTAINERS_ICON_GENERATOR_H_

@@ -62,7 +62,7 @@ class CheapInstallStateTest(unittest.TestCase):
     under `root / path`.
     """
 
-    PATH = 'src/brave/third_party/node/node-linux-x64'
+    PATH = 'src/crux/third_party/node/node-linux-x64'
 
     def setUp(self):
         stack = contextlib.ExitStack()

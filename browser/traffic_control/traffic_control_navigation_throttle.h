@@ -3,11 +3,11 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_TRAFFIC_CONTROL_TRAFFIC_CONTROL_NAVIGATION_THROTTLE_H_
-#define BRAVE_BROWSER_TRAFFIC_CONTROL_TRAFFIC_CONTROL_NAVIGATION_THROTTLE_H_
+#ifndef CRUX_BROWSER_TRAFFIC_CONTROL_TRAFFIC_CONTROL_NAVIGATION_THROTTLE_H_
+#define CRUX_BROWSER_TRAFFIC_CONTROL_TRAFFIC_CONTROL_NAVIGATION_THROTTLE_H_
 
 #include "base/memory/raw_ref.h"
-#include "brave/components/traffic_control/core/mojom/traffic_control.mojom-forward.h"
+#include "crux/components/traffic_control/core/mojom/traffic_control.mojom-forward.h"
 #include "content/public/browser/navigation_throttle.h"
 #include "url/gurl.h"
 
@@ -53,4 +53,4 @@ class TrafficControlNavigationThrottle : public content::NavigationThrottle {
 
 }  // namespace traffic_control
 
-#endif  // BRAVE_BROWSER_TRAFFIC_CONTROL_TRAFFIC_CONTROL_NAVIGATION_THROTTLE_H_
+#endif  // CRUX_BROWSER_TRAFFIC_CONTROL_TRAFFIC_CONTROL_NAVIGATION_THROTTLE_H_

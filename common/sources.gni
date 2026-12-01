@@ -3,48 +3,48 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-brave_chrome_common_sources = [
-  "//brave/common/brave_channel_info.cc",
-  "//brave/common/brave_channel_info.h",
-  "//brave/common/pref_names.h",
-  "//brave/common/resource_bundle_helper.cc",
-  "//brave/common/resource_bundle_helper.h",
+crux_chrome_common_sources = [
+  "//crux/common/crux_channel_info.cc",
+  "//crux/common/crux_channel_info.h",
+  "//crux/common/pref_names.h",
+  "//crux/common/resource_bundle_helper.cc",
+  "//crux/common/resource_bundle_helper.h",
 ]
 
-brave_chrome_common_deps = [
+crux_chrome_common_deps = [
   "//base",
-  "//brave/common:mojo_bindings",
-  "//brave/components/brave_origin/buildflags",
+  "//crux/common:mojo_bindings",
+  "//crux/components/crux_origin/buildflags",
   "//components/version_info:channel",
   "//extensions/buildflags",
   "//services/service_manager",
   "//ui/base",
 ]
 
-brave_chrome_common_public_deps = [
-  "//brave/app_shim",
-  "//brave/components/constants",
+crux_chrome_common_public_deps = [
+  "//crux/app_shim",
+  "//crux/components/constants",
 ]
 
-brave_chrome_constants_deps = [ "//brave/components/brave_origin/buildflags" ]
+crux_chrome_constants_deps = [ "//crux/components/crux_origin/buildflags" ]
 
 if (is_android) {
-  brave_chrome_common_deps += [ "//components/user_data_importer/common" ]
+  crux_chrome_common_deps += [ "//components/user_data_importer/common" ]
 }
 
 if (!is_android && !is_ios) {
-  brave_chrome_common_deps += [ "//brave/common/importer" ]
+  crux_chrome_common_deps += [ "//crux/common/importer" ]
 }
 
 if (!is_ios) {
-  brave_chrome_common_sources += [
-    "//brave/common/brave_content_client.cc",
-    "//brave/common/brave_content_client.h",
+  crux_chrome_common_sources += [
+    "//crux/common/crux_content_client.cc",
+    "//crux/common/crux_content_client.h",
   ]
 
-  brave_chrome_common_deps += [
-    "//brave/components/resources",
-    "//brave/components/resources:static_resources_grit",
+  crux_chrome_common_deps += [
+    "//crux/components/resources",
+    "//crux/components/resources:static_resources_grit",
     "//chrome/common:channel_info",
     "//chrome/common:constants",
     "//components/resources",

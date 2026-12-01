@@ -72,7 +72,7 @@ process.setMaxListeners(0)
 async function generateInstrumentationFile(instrumentationFile: string) {
   const files = await Array.fromAsync(glob(`**/*.{cc,c,h,cpp,hpp,m,mm}`))
 
-  const paths = files.map((x) => `../../brave/${x}`)
+  const paths = files.map((x) => `../../crux/${x}`)
   await fs.mkdirp(path.dirname(instrumentationFile))
   await writeFile(instrumentationFile, paths.join('\n'), 'utf-8')
 }
@@ -128,7 +128,7 @@ async function applyPatches(printPatchFailuresInJson?: boolean) {
   if (printPatchFailuresInJson) {
     GitPatcherLog.printFailedPatchesInJsonFormat(
       allPatchStatus,
-      config.braveCoreDir,
+      config.cruxCoreDir,
     )
   } else {
     GitPatcherLog.allPatchStatus(allPatchStatus, 'Chromium')
@@ -144,11 +144,11 @@ async function applyPatches(printPatchFailuresInJson?: boolean) {
   util.run(
     'python3',
     [
-      path.join(config.braveCoreDir, 'build', 'util', 'version.py'),
+      path.join(config.cruxCoreDir, 'build', 'util', 'version.py'),
       'update',
       path.join(config.srcDir, 'chrome', 'VERSION'),
-      '--brave-version',
-      config.braveVersion,
+      '--crux-version',
+      config.cruxVersion,
     ],
     config.defaultOptions,
   )
@@ -437,7 +437,7 @@ const util = {
       return supportedExts.includes(path.extname(file))
     }
 
-    const chromiumSrcDir = path.join(config.srcDir, 'brave', 'chromium_src')
+    const chromiumSrcDir = path.join(config.srcDir, 'crux', 'chromium_src')
     const sourceFiles = util.walkSync(chromiumSrcDir, applyFileFilter)
     const additionalGen = getAdditionalGenLocation()
 
@@ -715,7 +715,7 @@ const util = {
         isCI
         // Release builds can have steps that can be interrupted by timeouts. We
         // don't want to clean the build in this case.
-        && !config.isBraveReleaseBuild()
+        && !config.isCruxReleaseBuild()
         && buildGuard.wasInterrupted()
       ) {
         await util.runAsync('gn', ['clean', outputDir], options)
@@ -809,7 +809,7 @@ const util = {
     )
 
     const genScript = path.join(
-      config.braveCoreDir,
+      config.cruxCoreDir,
       'vendor',
       'gn-project-generators',
       'xcode.py',
@@ -862,7 +862,7 @@ const util = {
 
   massRename: () => {
     const cmdOptions = config.defaultOptions
-    cmdOptions.cwd = config.braveCoreDir
+    cmdOptions.cwd = config.cruxCoreDir
     util.run(
       'python3',
       [path.join(config.srcDir, 'tools', 'git', 'mass-rename.py')],
@@ -1042,7 +1042,7 @@ const util = {
       'vpython3',
       [
         path.join(config.srcDir, 'tools', 'md_browser', 'md_browser.py'),
-        'brave/docs',
+        'crux/docs',
       ],
       config.defaultOptions,
     )

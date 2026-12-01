@@ -5,9 +5,9 @@
 
 substitutions:
   - description: |
-      Report Brave's Chromium version in the User-Agent product string by
-      swapping Chromium's GetVersionNumber() for our BRAVE_CHROMIUM_VERSION.
+      Report Crux's Chromium version in the User-Agent product string by
+      swapping Chromium's GetVersionNumber() for our CRUX_CHROMIUM_VERSION.
 
     regex:
       pattern: 'GetVersionNumber()'
-      replace: 'BRAVE_CHROMIUM_VERSION'
+      replace: 'CRUX_CHROMIUM_VERSION'

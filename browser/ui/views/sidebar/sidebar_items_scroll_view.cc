@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/sidebar/sidebar_items_scroll_view.h"
+#include "crux/browser/ui/views/sidebar/sidebar_items_scroll_view.h"
 
 #include <memory>
 #include <optional>
@@ -13,15 +13,15 @@
 #include "base/functional/bind.h"
 #include "base/pickle.h"
 #include "base/time/time.h"
-#include "brave/app/vector_icons/vector_icons.h"
-#include "brave/browser/ui/color/brave_color_id.h"
-#include "brave/browser/ui/sidebar/sidebar_controller.h"
-#include "brave/browser/ui/sidebar/sidebar_service_factory.h"
-#include "brave/browser/ui/views/sidebar/sidebar_item_drag_context.h"
-#include "brave/browser/ui/views/sidebar/sidebar_item_view.h"
-#include "brave/browser/ui/views/sidebar/sidebar_items_contents_view.h"
-#include "brave/components/sidebar/browser/sidebar_service.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/app/vector_icons/vector_icons.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/browser/ui/sidebar/sidebar_controller.h"
+#include "crux/browser/ui/sidebar/sidebar_service_factory.h"
+#include "crux/browser/ui/views/sidebar/sidebar_item_drag_context.h"
+#include "crux/browser/ui/views/sidebar/sidebar_item_view.h"
+#include "crux/browser/ui/views/sidebar/sidebar_items_contents_view.h"
+#include "crux/components/sidebar/browser/sidebar_service.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_features.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface_iterator.h"
@@ -47,7 +47,7 @@
 
 namespace {
 
-constexpr char kSidebarItemDragType[] = "brave/sidebar-item";
+constexpr char kSidebarItemDragType[] = "crux/sidebar-item";
 constexpr int kArrowHeight = 24;
 
 class SidebarItemsArrowView : public views::ImageButton {

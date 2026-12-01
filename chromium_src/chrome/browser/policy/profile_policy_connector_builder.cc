@@ -13,12 +13,12 @@
 
 #undef CreateProfilePolicyConnectorForBrowserContext
 
-namespace brave_policy {
-class BraveProfilePolicyProvider;
-void SetBraveProfilePolicyProviderProfileID(
+namespace crux_policy {
+class CruxProfilePolicyProvider;
+void SetCruxProfilePolicyProviderProfileID(
     policy::ConfigurationPolicyProvider* provider,
     const base::FilePath& profile_path);
-}  // namespace brave_policy
+}  // namespace crux_policy
 
 namespace policy {
 
@@ -34,9 +34,9 @@ CreateProfilePolicyConnectorForBrowserContext(
       schema_registry, cloud_policy_manager, policy_provider,
       browser_policy_connector, force_immediate_load, context);
   // Some upstream browser tests don't do the normal flow so have no provider
-  if (connector->GetBraveProfilePolicyProvider()) {
-    brave_policy::SetBraveProfilePolicyProviderProfileID(
-        connector->GetBraveProfilePolicyProvider().get(), context->GetPath());
+  if (connector->GetCruxProfilePolicyProvider()) {
+    crux_policy::SetCruxProfilePolicyProviderProfileID(
+        connector->GetCruxProfilePolicyProvider().get(), context->GetPath());
   }
 
   return connector;

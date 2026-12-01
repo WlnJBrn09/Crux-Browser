@@ -3,12 +3,12 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_JSON_JSON_HELPER_H_
-#define BRAVE_COMPONENTS_JSON_JSON_HELPER_H_
+#ifndef CRUX_COMPONENTS_JSON_JSON_HELPER_H_
+#define CRUX_COMPONENTS_JSON_JSON_HELPER_H_
 
 #include <string>
 
-#include "brave/components/json/json_export.h"
+#include "crux/components/json/json_export.h"
 
 namespace json {
 
@@ -44,4 +44,4 @@ convert_all_numbers_to_string_and_remove_null_values(const std::string& json,
 
 }  // namespace json
 
-#endif  // BRAVE_COMPONENTS_JSON_JSON_HELPER_H_
+#endif  // CRUX_COMPONENTS_JSON_JSON_HELPER_H_

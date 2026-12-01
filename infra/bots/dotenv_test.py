@@ -65,7 +65,7 @@ class ParseTest(unittest.TestCase):
 class ReadTest(unittest.TestCase):
     def test_secrets_file_is_apart_from_the_build_env(self):
         self.assertNotEqual(
-            dotenv.DEFAULT_PATH, gen_paths.CHROMIUM_SRC_DIR / 'brave' / '.env'
+            dotenv.DEFAULT_PATH, gen_paths.CHROMIUM_SRC_DIR / 'crux' / '.env'
         )
 
     def test_missing_file_returns_empty(self):

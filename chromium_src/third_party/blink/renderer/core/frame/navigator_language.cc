@@ -5,7 +5,7 @@
 
 #include "third_party/blink/renderer/core/frame/navigator_language.h"
 
-#include "brave/third_party/blink/renderer/core/farbling/brave_session_cache.h"
+#include "crux/third_party/blink/renderer/core/farbling/crux_session_cache.h"
 
 #define NavigatorLanguage NavigatorLanguage_ChromiumImpl
 #include <third_party/blink/renderer/core/frame/navigator_language.cc>
@@ -18,14 +18,14 @@ NavigatorLanguage::NavigatorLanguage(ExecutionContext* execution_context)
 
 void NavigatorLanguage::EnsureUpdatedLanguage() {
   NavigatorLanguage_ChromiumImpl::EnsureUpdatedLanguage();
-  BraveFarblingLevel farbling_level = brave::GetBraveFarblingLevelFor(
-      execution_context_, ContentSettingsType::BRAVE_WEBCOMPAT_LANGUAGE,
-      BraveFarblingLevel::OFF);
-  // If Brave Shields are down or anti-fingerprinting is off for this site,
+  CruxFarblingLevel farbling_level = crux::GetCruxFarblingLevelFor(
+      execution_context_, ContentSettingsType::CRUX_WEBCOMPAT_LANGUAGE,
+      CruxFarblingLevel::OFF);
+  // If Crux Shields are down or anti-fingerprinting is off for this site,
   // do nothing.
-  if (farbling_level == BraveFarblingLevel::OFF)
+  if (farbling_level == CruxFarblingLevel::OFF)
     return;
-  if (farbling_level == BraveFarblingLevel::MAXIMUM) {
+  if (farbling_level == CruxFarblingLevel::MAXIMUM) {
     // If anti-fingerprinting is at maximum, override the entire language list
     // regardless of locale or other settings.
     languages_.clear();

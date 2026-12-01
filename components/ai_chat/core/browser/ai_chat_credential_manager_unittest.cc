@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ai_chat/core/browser/ai_chat_credential_manager.h"
+#include "crux/components/ai_chat/core/browser/ai_chat_credential_manager.h"
 
 #include <memory>
 #include <optional>
@@ -22,13 +22,13 @@
 #include "base/test/task_environment.h"
 #include "base/time/time.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
-#include "brave/components/ai_chat/core/common/mojom/common.mojom.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/skus/browser/pref_names.h"
-#include "brave/components/skus/browser/skus_service_impl.h"
-#include "brave/components/skus/browser/skus_utils.h"
-#include "brave/components/skus/common/features.h"
+#include "crux/components/ai_chat/core/common/mojom/ai_chat.mojom.h"
+#include "crux/components/ai_chat/core/common/mojom/common.mojom.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/skus/browser/pref_names.h"
+#include "crux/components/skus/browser/skus_service_impl.h"
+#include "crux/components/skus/browser/skus_utils.h"
+#include "crux/components/skus/common/features.h"
 #include "components/prefs/pref_service.h"
 #include "components/prefs/testing_pref_service.h"
 #include "mojo/public/cpp/bindings/pending_remote.h"
@@ -259,7 +259,7 @@ class AIChatCredentialManagerUnitTest : public testing::Test {
 
 TEST_F(AIChatCredentialManagerUnitTest, CacheDefault) {
   // Should be an empty dictionary by default
-  EXPECT_EQ(prefs_service_.GetDict(prefs::kBraveChatPremiumCredentialCache),
+  EXPECT_EQ(prefs_service_.GetDict(prefs::kCruxChatPremiumCredentialCache),
             base::DictValue());
 }
 
@@ -269,7 +269,7 @@ TEST_F(AIChatCredentialManagerUnitTest, PutCredentialInCache) {
   entry.expires_at = base::Time::Now();
   ai_chat_credential_manager_->PutCredentialInCache(entry);
   const auto& cached_creds_dict =
-      prefs_service_.GetDict(prefs::kBraveChatPremiumCredentialCache);
+      prefs_service_.GetDict(prefs::kCruxChatPremiumCredentialCache);
   EXPECT_EQ(cached_creds_dict.size(), 1u);
   EXPECT_EQ(base::ValueToTime(*(cached_creds_dict.Find("credential"))),
             entry.expires_at);
@@ -378,11 +378,11 @@ TEST_F(AIChatCredentialManagerUnitTest, FetchPremiumCredential) {
   entry.expires_at = base::Time::Now() - base::Hours(1);
   ai_chat_credential_manager_->PutCredentialInCache(entry);
   const auto& cached_creds_dict =
-      prefs_service_.GetDict(prefs::kBraveChatPremiumCredentialCache);
+      prefs_service_.GetDict(prefs::kCruxChatPremiumCredentialCache);
   EXPECT_EQ(cached_creds_dict.size(), 1u);
   TestFetchPremiumCredential(std::nullopt);
   const auto& cached_creds_list2 =
-      prefs_service_.GetDict(prefs::kBraveChatPremiumCredentialCache);
+      prefs_service_.GetDict(prefs::kCruxChatPremiumCredentialCache);
   EXPECT_EQ(cached_creds_list2.size(), 0u);
 
   // Add a valid credential to the cache. FetchPremiumCredential should
@@ -391,7 +391,7 @@ TEST_F(AIChatCredentialManagerUnitTest, FetchPremiumCredential) {
   ai_chat_credential_manager_->PutCredentialInCache(entry);
   TestFetchPremiumCredential(entry);
   const auto& cached_creds_list3 =
-      prefs_service_.GetDict(prefs::kBraveChatPremiumCredentialCache);
+      prefs_service_.GetDict(prefs::kCruxChatPremiumCredentialCache);
   EXPECT_EQ(cached_creds_list3.size(), 0u);
 
   // Add two valid credentials to the cache. FetchPremiumCredential should
@@ -403,7 +403,7 @@ TEST_F(AIChatCredentialManagerUnitTest, FetchPremiumCredential) {
   ai_chat_credential_manager_->PutCredentialInCache(entry2);
   TestFetchPremiumCredential(entry2);
   const auto& cached_creds_list4 =
-      prefs_service_.GetDict(prefs::kBraveChatPremiumCredentialCache);
+      prefs_service_.GetDict(prefs::kCruxChatPremiumCredentialCache);
   EXPECT_EQ(cached_creds_list4.size(), 1u);
   TestFetchPremiumCredential(entry);
 

@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/commander/commander_service.h"
+#include "crux/browser/ui/commander/commander_service.h"
 
 #include <memory>
 #include <string>
@@ -16,10 +16,10 @@
 #include "base/test/scoped_feature_list.h"
 #include "base/time/time.h"
 #include "base/timer/timer.h"
-#include "brave/browser/ui/commander/commander_service_factory.h"
-#include "brave/components/commander/common/constants.h"
-#include "brave/components/commander/common/features.h"
-#include "brave/components/containers/core/common/features.h"
+#include "crux/browser/ui/commander/commander_service_factory.h"
+#include "crux/components/commander/common/constants.h"
+#include "crux/components/commander/common/features.h"
+#include "crux/components/containers/core/common/features.h"
 #include "build/build_config.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/location_bar/location_bar.h"
@@ -28,7 +28,7 @@
 #include "chrome/browser/ui/views/frame/browser_view.h"
 #include "chrome/grit/generated_resources.h"
 #include "chrome/test/base/in_process_browser_test.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "content/public/test/browser_test.h"
 #include "testing/gmock/include/gmock/gmock.h"
 #include "ui/base/l10n/l10n_util.h"
@@ -37,7 +37,7 @@ class CommanderServiceBrowserTest : public InProcessBrowserTest {
  public:
   CommanderServiceBrowserTest() {
     features_.InitWithFeatures(
-        /*enabled_features=*/{features::kBraveCommander},
+        /*enabled_features=*/{features::kCruxCommander},
         /*disabled_features=*/{containers::features::kContainers});
   }
 

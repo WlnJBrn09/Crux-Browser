@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Add the AI Chat flags to the SyncPrefs interface.
 
-      Brave adds an AI Chat sync data type, so its managed/registered/synced
+      Crux adds an AI Chat sync data type, so its managed/registered/synced
       flags must be part of SyncPrefs alongside the other data types.
     regex:
       re_pattern:

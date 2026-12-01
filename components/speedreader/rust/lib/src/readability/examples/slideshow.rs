@@ -120,7 +120,7 @@ fn main() {
     // browser, so the user can manually check for any regressions.
     let client = reqwest::blocking::Client::new();
     let sheet = format!(
-        "<style id=\"brave_speedreader_style\">{}</style>",
+        "<style id=\"crux_speedreader_style\">{}</style>",
         client.get(SPEEDREADER_CSS).send().unwrap().text().unwrap()
     );
     let css = sheet.as_bytes();
@@ -161,5 +161,5 @@ fn main() {
 
     let slideshow_path =
         fs::canonicalize("out/slideshow.html").unwrap().into_os_string().into_string().unwrap();
-    Command::new("brave").arg(slideshow_path).spawn().unwrap();
+    Command::new("crux").arg(slideshow_path).spawn().unwrap();
 }

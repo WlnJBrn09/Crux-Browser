@@ -7,16 +7,16 @@
 
 #if !BUILDFLAG(IS_ANDROID)
 
-#include "brave/grit/brave_theme_resources_map.h"
+#include "crux/grit/crux_theme_resources_map.h"
 
-#define BRAVE_RESOURCES_UTIL                          \
-  for (const auto& resource : kBraveThemeResources) { \
+#define CRUX_RESOURCES_UTIL                          \
+  for (const auto& resource : kCruxThemeResources) { \
     storage.emplace_back(resource.path, resource.id); \
   }
 
 #else
-#define BRAVE_RESOURCES_UTIL
+#define CRUX_RESOURCES_UTIL
 #endif  // !BUILDFLAG(IS_ANDROID)
 
 #include <chrome/browser/resources_util.cc>
-#undef BRAVE_RESOURCES_UTIL
+#undef CRUX_RESOURCES_UTIL

@@ -23,7 +23,7 @@ import {
   BoundUntrustedConversation,
 } from './api/bind_untrusted_conversation'
 
-setIconBasePath('chrome-untrusted://resources/brave-icons')
+setIconBasePath('chrome-untrusted://resources/crux-icons')
 
 interface AppProps {
   boundConversation: BoundUntrustedConversation

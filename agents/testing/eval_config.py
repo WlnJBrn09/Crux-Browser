@@ -25,8 +25,8 @@ from typing import Optional
 
 import yaml
 
-# .../src/brave/agents/testing/eval_config.py -> parents[2] == .../src/brave
-BRAVE_SRC = pathlib.Path(__file__).resolve().parents[2]
+# .../src/crux/agents/testing/eval_config.py -> parents[2] == .../src/crux
+CRUX_SRC = pathlib.Path(__file__).resolve().parents[2]
 
 
 @dataclasses.dataclass
@@ -76,7 +76,7 @@ class TestConfig:
     @property
     def src_relative_test_file(self) -> pathlib.Path:
         try:
-            return self.test_file.relative_to(BRAVE_SRC)
+            return self.test_file.relative_to(CRUX_SRC)
         except ValueError:
             return self.test_file
 

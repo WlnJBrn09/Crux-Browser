@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/ntp_sponsored_content_data.h"
+#include "crux/components/ntp_background_images/browser/sponsored_content/new_tab_takeover/ntp_sponsored_content_data.h"
 
 #include <string_view>
 
@@ -13,7 +13,7 @@
 #include "base/files/file_util.h"
 #include "base/files/scoped_temp_dir.h"
 #include "base/test/values_test_util.h"
-#include "brave/components/brave_ads/buildflags/buildflags.h"
+#include "crux/components/crux_ads/buildflags/buildflags.h"
 #include "testing/gmock/include/gmock/gmock.h"
 #include "testing/gtest/include/gtest/gtest.h"
 #include "ui/gfx/geometry/point.h"
@@ -155,7 +155,7 @@ constexpr char
       ]
     })JSON";
 
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
+#if BUILDFLAG(ENABLE_CRUX_ADS)
 void SetCreativeTargetUrls(base::DictValue& dict, std::string_view target_url) {
   for (base::Value& campaign : CHECK_DEREF(dict.FindList("campaigns"))) {
     for (base::Value& creative_set :
@@ -167,7 +167,7 @@ void SetCreativeTargetUrls(base::DictValue& dict, std::string_view target_url) {
     }
   }
 }
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
 
 }  // namespace
 
@@ -196,7 +196,7 @@ TEST(NTPSponsoredContentDataTest, ParseSponsoredImageCampaign) {
       sponsored_content_data.campaigns,
       testing::ElementsAre(testing::FieldsAre(
           /*id=*/"65933e82-6b21-440b-9956-c0f675ca7435",
-          /*type=*/brave_ads::mojom::NewTabPageAdCampaignType::kPaid,
+          /*type=*/crux_ads::mojom::NewTabPageAdCampaignType::kPaid,
           /*creatives=*/
           testing::ElementsAre(testing::FieldsAre(
               WallpaperType::kStaticNewTabTakeover,
@@ -206,7 +206,7 @@ TEST(NTPSponsoredContentDataTest, ParseSponsoredImageCampaign) {
               installed_dir.AppendASCII(kImageCreativeInstanceId)
                   .AppendASCII("background-1.jpg"),
               /*focal_point=*/gfx::Point(25, 50), kImageCreativeInstanceId,
-              brave_ads::mojom::NewTabPageAdMetricType::kConfirmation,
+              crux_ads::mojom::NewTabPageAdMetricType::kConfirmation,
               /*logo=*/
               testing::FieldsAre(
                   /*image_file=*/
@@ -232,7 +232,7 @@ TEST(NTPSponsoredContentDataTest,
 
   ASSERT_THAT(sponsored_content_data.campaigns, testing::SizeIs(1));
   EXPECT_EQ(sponsored_content_data.campaigns[0].type,
-            brave_ads::mojom::NewTabPageAdCampaignType::kPaid);
+            crux_ads::mojom::NewTabPageAdCampaignType::kPaid);
 }
 
 TEST(NTPSponsoredContentDataTest,
@@ -248,7 +248,7 @@ TEST(NTPSponsoredContentDataTest,
 
   ASSERT_THAT(sponsored_content_data.campaigns, testing::SizeIs(1));
   EXPECT_EQ(sponsored_content_data.campaigns[0].type,
-            brave_ads::mojom::NewTabPageAdCampaignType::kPaid);
+            crux_ads::mojom::NewTabPageAdCampaignType::kPaid);
 }
 
 TEST(NTPSponsoredContentDataTest,
@@ -356,7 +356,7 @@ TEST(NTPSponsoredContentDataTest,
   EXPECT_THAT(dict.FindList("campaigns"), testing::Pointee(testing::SizeIs(1)));
 }
 
-#if BUILDFLAG(ENABLE_BRAVE_ADS)
+#if BUILDFLAG(ENABLE_CRUX_ADS)
 TEST(NTPSponsoredContentDataTest, RejectsCreativeWithHttpTargetUrl) {
   base::DictValue dict =
       base::test::ParseJsonDict(kTestSponsoredImagesCampaign);
@@ -383,6 +383,6 @@ TEST(NTPSponsoredContentDataTest, RejectsCreativeWithMalformedTargetUrl) {
       dict, base::FilePath(FILE_PATH_LITERAL("ntp_sponsored_content_data")));
   EXPECT_THAT(sponsored_content_data.campaigns, testing::IsEmpty());
 }
-#endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
+#endif  // BUILDFLAG(ENABLE_CRUX_ADS)
 
 }  // namespace ntp_background_images

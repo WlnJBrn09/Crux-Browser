@@ -5,7 +5,7 @@
 
 substitutions:
   - description: |
-      Add the Brave password store sources.
+      Add the Crux password store sources.
 
       Upstream only pulls these in on Android, so the addition is made under
       the same condition.
@@ -14,4 +14,4 @@ substitutions:
       list_name: sources
       literal: components_password_manager_core_browser_password_store_sources
       conditional: is_android
-      import: //brave/components/password_manager/core/browser/password_store/sources.gni
+      import: //crux/components/password_manager/core/browser/password_store/sources.gni

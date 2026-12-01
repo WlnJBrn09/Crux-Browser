@@ -3,28 +3,28 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-import("//brave/common/extensions/api/api_sources.gni")
-import("//brave/components/brave_talk/buildflags/buildflags.gni")
-import("//brave/components/web_discovery/buildflags/buildflags.gni")
+import("//crux/common/extensions/api/api_sources.gni")
+import("//crux/components/crux_talk/buildflags/buildflags.gni")
+import("//crux/components/web_discovery/buildflags/buildflags.gni")
 import("//tools/json_schema_compiler/json_schema_api.gni")
 
 function_registration("generated_api_registration") {
-  sources = brave_extensions_api_schema_sources
-  impl_dir = "//brave/browser/extensions/api/"
-  bundle_name = "Brave"
-  root_namespace = brave_extensions_api_root_namespace
+  sources = crux_extensions_api_schema_sources
+  impl_dir = "//crux/browser/extensions/api/"
+  bundle_name = "Crux"
+  root_namespace = crux_extensions_api_root_namespace
 
-  custom_impl_schemas = [ "brave_theme" ]
-  inputs = [ "//brave/browser/extensions/api/brave_theme_api.h" ]
+  custom_impl_schemas = [ "crux_theme" ]
+  inputs = [ "//crux/browser/extensions/api/crux_theme_api.h" ]
 
   if (enable_web_discovery) {
     custom_impl_schemas += [ "web_discovery" ]
-    inputs += [ "//brave/browser/extensions/api/web_discovery_api.h" ]
+    inputs += [ "//crux/browser/extensions/api/web_discovery_api.h" ]
   }
 
-  if (enable_brave_talk) {
-    custom_impl_schemas += [ "brave_talk" ]
-    inputs += [ "//brave/browser/extensions/api/brave_talk_api.h" ]
+  if (enable_crux_talk) {
+    custom_impl_schemas += [ "crux_talk" ]
+    inputs += [ "//crux/browser/extensions/api/crux_talk_api.h" ]
   }
 
   deps = [
@@ -36,10 +36,10 @@ function_registration("generated_api_registration") {
 source_set("unit_tests") {
   testonly = true
 
-  sources = [ "brave_theme_api_unittest.cc" ]
+  sources = [ "crux_theme_api_unittest.cc" ]
 
   deps = [
-    "//brave/browser/extensions",
+    "//crux/browser/extensions",
     "//chrome/browser/themes",
     "//chrome/test:test_support",
     "//testing/gtest",

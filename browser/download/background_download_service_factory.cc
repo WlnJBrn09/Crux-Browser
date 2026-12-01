@@ -3,14 +3,14 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/brave_browser_process.h"
-#include "brave/components/brave_shields/core/browser/ad_block_service.h"
+#include "crux/browser/crux_browser_process.h"
+#include "crux/components/crux_shields/core/browser/ad_block_service.h"
 
-namespace brave_shields {
+namespace crux_shields {
 
 AdBlockSubscriptionServiceManager* GetAdBlockSubscriptionServiceManager() {
-  return g_brave_browser_process->ad_block_service()
+  return g_crux_browser_process->ad_block_service()
       ->subscription_service_manager();
 }
 
-}  // namespace brave_shields
+}  // namespace crux_shields

@@ -1,10 +1,10 @@
 include_rules = [
-  "+brave/browser",
-  "+brave/common",
-  "+brave/renderer",
-  "+brave/app",
-  "+brave/utility",
-  "+brave/components/brave_shields/core/browser",
-  "+brave/components/brave_wallet/common",
-  "+brave/test/base",
+  "+crux/browser",
+  "+crux/common",
+  "+crux/renderer",
+  "+crux/app",
+  "+crux/utility",
+  "+crux/components/crux_shields/core/browser",
+  "+crux/components/crux_wallet/common",
+  "+crux/test/base",
 ]

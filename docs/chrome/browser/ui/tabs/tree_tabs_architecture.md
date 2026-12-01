@@ -432,10 +432,10 @@ void Layout() {
 This is really hard to maintain and extend. Instead, we use a delegate pattern
 to cleanly separate mode-specific behavior while minimizing conditionals.
 
-#### BraveTabStripCollectionDelegate - Base Delegate
+#### CruxTabStripCollectionDelegate - Base Delegate
 
 ```cpp
-class BraveTabStripCollectionDelegate {
+class CruxTabStripCollectionDelegate {
 public:
   // Determines if this delegate should handle tab manipulation
   virtual bool ShouldHandleTabManipulation() const { return false; }
@@ -459,10 +459,10 @@ public:
 **Purpose**: Provides a leeway for pre/post-processing of `TabStripCollection`'s
 behavior without modifying core collection logic.
 
-#### BraveTreeTabStripCollectionDelegate - Tree Mode Specialization
+#### CruxTreeTabStripCollectionDelegate - Tree Mode Specialization
 
 ```cpp
-class BraveTreeTabStripCollectionDelegate : public BraveTabStripCollectionDelegate {
+class CruxTreeTabStripCollectionDelegate : public CruxTabStripCollectionDelegate {
 public:
   // Activates tree-specific handling
   bool ShouldHandleTabManipulation() const override { return true; }
@@ -498,7 +498,7 @@ void TabStripCollection::AddTab(/*...*/) {
 }
 
 // We have clean delegation:
-void BraveTabStripCollection::AddTabRecursive(/*...*/) {
+void CruxTabStripCollection::AddTabRecursive(/*...*/) {
   if (delegate_ && delegate_->ShouldHandleTabManipulation()) {
     delegate_->AddTabRecursive(/*...*/);  // Tree delegate handles it
   } else {
@@ -507,7 +507,7 @@ void BraveTabStripCollection::AddTabRecursive(/*...*/) {
 }
 
 // We can find tree-specific logic encapsulated in the delegate class only.
-void BraveTreeTabStripCollectionDelegate::AddTabRecursive(/*...*/) {
+void CruxTreeTabStripCollectionDelegate::AddTabRecursive(/*...*/) {
   // Tree-specific addition logic here: Wrap a new tab in TreeTabNodeTabCollection.
 }
 ```
@@ -568,7 +568,7 @@ Similar to how **BrowserTabStripController** reacts to tab group changes, tree
 tab UI would be handled:
 
 ```cpp
-void BraveBrowserTabStripController::OnTreeTabChanged(
+void CruxBrowserTabStripController::OnTreeTabChanged(
     const TreeTabChange& change) {
   switch (change.type) {
     case TreeTabChange::Type::kNodeCreated: {
@@ -602,7 +602,7 @@ visual_data)**.
   **split*mapping***), moves tabs in. **GetSplitTabCollection(split_id)** works.
 
 - **Tree tabs:** When the delegate **ShouldHandleTabManipulation()**
-  (**BraveTreeTabStripCollectionDelegate**), the delegate's **CreateSplit** runs
+  (**CruxTreeTabStripCollectionDelegate**), the delegate's **CreateSplit** runs
   and handles tabs in different **TreeTabNodeTabCollection**s:
   1. Resolve first/second tab by recursive index (stable removal order).
   2. Remove from tree (higher index first):
@@ -635,7 +635,7 @@ the delegate's **Unsplit** in tree mode).
   each tab into the parent via **MoveTabImpl**, then
   **RemoveTabCollectionImpl(split)**.
 
-- **Tree tabs:** **BraveTreeTabStripCollectionDelegate::Unsplit** runs when the
+- **Tree tabs:** **CruxTreeTabStripCollectionDelegate::Unsplit** runs when the
   delegate handles manipulation. The split's parent is the **TREE_NODE**
   wrapper. It:
   1. Notifies **TreeTabModel::RemoveTreeTabNode** for the wrapper node.
@@ -697,7 +697,7 @@ constructor that takes a **TabGroupTabCollection** for this.
 or from standalone tree nodes; **MoveTabsIntoGroup** detaches or unwraps them
 and adds them to the target group.
 
-**UI:** **BraveTabStrip::AddTabToGroup** uses **GetTreeTabNodeIdForGroup**
+**UI:** **CruxTabStrip::AddTabToGroup** uses **GetTreeTabNodeIdForGroup**
 (model → collection → delegate) to set the tab’s **tree_tab_node** when adding
 to a group in tree mode, so layout shows the tab under the group’s tree node.
 **GetTreeTabNode** returns **GetEmptyTreeTabNode()** when the node is

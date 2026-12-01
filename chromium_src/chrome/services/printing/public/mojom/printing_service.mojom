@@ -5,9 +5,9 @@
 
 module printing.mojom;
 
-import "brave/services/printing/public/mojom/pdf_to_bitmap_converter.mojom";
+import "crux/services/printing/public/mojom/pdf_to_bitmap_converter.mojom";
 
-[BraveExtend]
+[CruxExtend]
 interface PrintingService {
   [EnableIf=enable_print_preview]
   BindPdfToBitmapConverter(pending_receiver<PdfToBitmapConverter> receiver);

@@ -5,7 +5,7 @@
 
 import os
 
-import brave_chromium_utils
+import crux_chromium_utils
 import override_utils
 
 _original_parse = parse
@@ -83,7 +83,7 @@ def _merge_events(extended_domain, protocol_domain):
 
 
 def _merge_protocol(protocol, file_name, map_binary_to_string, source_set):
-    chromium_src_file = brave_chromium_utils.get_chromium_src_override(
+    chromium_src_file = crux_chromium_utils.get_chromium_src_override(
         file_name
     )
     if not os.path.exists(chromium_src_file):
@@ -108,7 +108,7 @@ def _merge_protocol(protocol, file_name, map_binary_to_string, source_set):
             _merge_commands(extended_domain, protocol_domain)
             _merge_events(extended_domain, protocol_domain)
         else:
-            assert extended_domain['domain'].startswith('Brave')
+            assert extended_domain['domain'].startswith('Crux')
             protocol['domains'].append(extended_domain)
 
 

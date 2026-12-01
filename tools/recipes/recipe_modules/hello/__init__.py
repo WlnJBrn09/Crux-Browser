@@ -12,7 +12,7 @@ default.
 
 from dataclasses import dataclass
 
-from PB.recipe_modules.brave.hello.properties import InputProperties
+from PB.recipe_modules.crux.hello.properties import InputProperties
 from recipe_api import RecipeScriptApi
 from recipe_modules import (
     path,

@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_MISC_METRICS_GENERAL_BROWSER_USAGE_H_
-#define BRAVE_COMPONENTS_MISC_METRICS_GENERAL_BROWSER_USAGE_H_
+#ifndef CRUX_COMPONENTS_MISC_METRICS_GENERAL_BROWSER_USAGE_H_
+#define CRUX_COMPONENTS_MISC_METRICS_GENERAL_BROWSER_USAGE_H_
 
 #include <memory>
 #include <optional>
@@ -19,15 +19,15 @@ class ISOWeeklyStorage;
 
 namespace misc_metrics {
 
-inline constexpr char kWeeklyUseHistogramName[] = "Brave.Core.WeeklyUsage";
-inline constexpr char kProfileCountHistogramName[] = "Brave.Core.ProfileCount";
+inline constexpr char kWeeklyUseHistogramName[] = "Crux.Core.WeeklyUsage";
+inline constexpr char kProfileCountHistogramName[] = "Crux.Core.ProfileCount";
 
-inline constexpr char kDayZeroVariantHistogramName[] = "Brave.DayZero.Variant";
+inline constexpr char kDayZeroVariantHistogramName[] = "Crux.DayZero.Variant";
 inline constexpr char kDayZeroAttributeName[] = "day_zero";
 
 // TODO(djandries): remove this metric when Nebula experiment is over
 inline constexpr char kWeeklyUseNebulaHistogramName[] =
-    "Brave.Core.WeeklyUsage.Nebula";
+    "Crux.Core.WeeklyUsage.Nebula";
 
 class GeneralBrowserUsage {
  public:
@@ -61,4 +61,4 @@ class GeneralBrowserUsage {
 
 }  // namespace misc_metrics
 
-#endif  // BRAVE_COMPONENTS_MISC_METRICS_GENERAL_BROWSER_USAGE_H_
+#endif  // CRUX_COMPONENTS_MISC_METRICS_GENERAL_BROWSER_USAGE_H_

@@ -22,13 +22,13 @@ substitutions:
                          SelfDeleteSupport::kNotSupported\2
 
   - description: |
-      Add Brave-specific declarations to DeviceInfo's public interface
+      Add Crux-specific declarations to DeviceInfo's public interface
 
       Re-introduces a move constructor, suppressed by the deleted copy
-      operations together with the user-declared destructor, so Brave call sites
+      operations together with the user-declared destructor, so Crux call sites
       can wrap the value-returning upstream `SpecificsToModel` into
       `std::make_unique<DeviceInfo>(...)`. The remaining accessors used to exist
-      in Chromium, were dropped at some point, and are reinstated on Brave.
+      in Chromium, were dropped at some point, and are reinstated on Crux.
     add_to_public:
       class_name: DeviceInfo
       code: |-

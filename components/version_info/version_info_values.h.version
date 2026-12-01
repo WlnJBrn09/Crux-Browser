@@ -3,17 +3,17 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_COMPONENTS_VERSION_INFO_VERSION_INFO_VALUES_H_
-#define BRAVE_COMPONENTS_VERSION_INFO_VERSION_INFO_VALUES_H_
+#ifndef CRUX_COMPONENTS_VERSION_INFO_VERSION_INFO_VALUES_H_
+#define CRUX_COMPONENTS_VERSION_INFO_VERSION_INFO_VALUES_H_
 
-#define BRAVE_CHROMIUM_VERSION "@BRAVE_CHROMIUM_VERSION@"
+#define CRUX_CHROMIUM_VERSION "@CRUX_CHROMIUM_VERSION@"
 
 namespace version_info {
 namespace constants {
-inline constexpr char kBraveBrowserVersion[] = "@BRAVE_BROWSER_VERSION@";
-inline constexpr char kBraveChromiumVersion[] = "@BRAVE_CHROMIUM_VERSION@";
-inline constexpr char kBraveVersionNumberForDisplay[] = "@BRAVE_BROWSER_VERSION@ Chromium: @BRAVE_CHROMIUM_VERSION@";
+inline constexpr char kCruxBrowserVersion[] = "@CRUX_BROWSER_VERSION@";
+inline constexpr char kCruxChromiumVersion[] = "@CRUX_CHROMIUM_VERSION@";
+inline constexpr char kCruxVersionNumberForDisplay[] = "@CRUX_BROWSER_VERSION@ Chromium: @CRUX_CHROMIUM_VERSION@";
 }  // namespace constants
 }  // namespace version_info
 
-#endif  // BRAVE_COMPONENTS_VERSION_INFO_VERSION_INFO_VALUES_H_
+#endif  // CRUX_COMPONENTS_VERSION_INFO_VERSION_INFO_VALUES_H_

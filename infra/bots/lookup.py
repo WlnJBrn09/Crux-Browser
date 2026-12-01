@@ -30,7 +30,7 @@ def add_subparser(subparsers) -> argparse.ArgumentParser:
         'lookup', description='Look up the args.gn a builder would resolve to.'
     )
     generated_output.add_builder_argument(
-        lookup_parser, help_text='A builder name, e.g. "linux-x64-asan-brave".'
+        lookup_parser, help_text='A builder name, e.g. "linux-x64-asan-crux".'
     )
     lookup_parser.add_argument(
         '--quiet',

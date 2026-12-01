@@ -3,19 +3,19 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_TABS_DRAGGING_TAB_DRAG_CONTROLLER_H_
-#define BRAVE_BROWSER_UI_VIEWS_TABS_DRAGGING_TAB_DRAG_CONTROLLER_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_TABS_DRAGGING_TAB_DRAG_CONTROLLER_H_
+#define CRUX_BROWSER_UI_VIEWS_TABS_DRAGGING_TAB_DRAG_CONTROLLER_H_
 
 #include <optional>
 #include <vector>
 
-#include "brave/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_region_view.h"
+#include "crux/browser/ui/views/frame/vertical_tabs/vertical_tab_strip_region_view.h"
 #include "chrome/browser/ui/views/tabs/dragging/tab_drag_controller.h"
 
-class BraveTabDragController : public TabDragController {
+class CruxTabDragController : public TabDragController {
  public:
-  BraveTabDragController();
-  ~BraveTabDragController() override;
+  CruxTabDragController();
+  ~CruxTabDragController() override;
 
   // TabDragController:
   [[nodiscard]] Liveness Init(TabDragContext* source_context,
@@ -33,8 +33,8 @@ class BraveTabDragController : public TabDragController {
   gfx::Point offset_from_first_dragged_view_;
   bool is_showing_vertical_tabs_ = false;
 
-  BraveVerticalTabStripRegionView::ScopedStateResetter
+  CruxVerticalTabStripRegionView::ScopedStateResetter
       vertical_tab_state_resetter_;
 };
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_TABS_DRAGGING_TAB_DRAG_CONTROLLER_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_TABS_DRAGGING_TAB_DRAG_CONTROLLER_H_

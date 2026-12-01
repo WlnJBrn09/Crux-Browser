@@ -9,7 +9,7 @@
 #include "chrome/test/base/testing_profile.h"
 
 // This fixture derives the profile directory from the profile name so that a
-// profile can be unloaded and recreated at the same path. Brave adds browser
+// profile can be unloaded and recreated at the same path. Crux adds browser
 // context keyed services that keep background database tasks (e.g.
 // SharedDictionary SQLite cleanup) running past the destruction of the previous
 // profile, and on Windows those tasks still hold file locks in the profile

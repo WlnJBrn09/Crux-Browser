@@ -259,7 +259,7 @@ This will otherwise be blocked by your privacy settings. This will allow the con
 <translation id="1422930527989633628">Can ask to discover nearby Bluetooth devices</translation>
 <translation id="142559998533702194">Upload unsuccessful</translation>
 <translation id="1426410128494586442">Yes</translation>
-<translation id="1899961398372446111">Brave browser is trying to show sensitive info</translation>
+<translation id="1899961398372446111">Crux browser is trying to show sensitive info</translation>
 <translation id="1428146450423315676">Stacker 7</translation>
 <translation id="142858679511221695">Cloud user</translation>
 <translation id="1429080515485835353">Self-adhesive film</translation>
@@ -367,7 +367,7 @@ This will otherwise be blocked by your privacy settings. This will allow the con
 <translation id="1611854593425834707">Close device list for casting</translation>
 <translation id="1615178538289490617">Revoke access for <ph name="PORT_NAME"/></translation>
 <translation id="1615402009686901181">Administrator policy disables screen capture when confidential content is visible</translation>
-<translation id="5716510827141729993">Ask Brave Search about this page</translation>
+<translation id="3898332460588192060">Ask Crux Search about this page</translation>
 <translation id="1619007254056372606">Manage on-device site data</translation>
 <translation id="1619648179761984213"><ph name="USER_DISPLAY_NAME"/> removed a tab</translation>
 <translation id="1620510694547887537">Camera</translation>
@@ -483,7 +483,7 @@ This will otherwise be blocked by your privacy settings. This will allow the con
 <translation id="180757923930449935">(64-bit emulated)</translation>
 <translation id="180991881384371158">Your CVC is on the back of your card. It’s the last three digits at the top right of the signature box.</translation>
 <translation id="1810391395243432441">Protect passwords with your screen lock</translation>
-<translation id="7568195494933907255">Pay faster when your card is saved. Card details are saved to Brave on your device.</translation>
+<translation id="7568195494933907255">Pay faster when your card is saved. Card details are saved to Crux on your device.</translation>
 <translation id="1812527064848182527">landscape</translation>
 <translation id="18139523105317219">EDI Party Name</translation>
 <translation id="1816436748874040213">Can ask to scroll and zoom shared tabs</translation>
@@ -576,7 +576,7 @@ This will otherwise be blocked by your privacy settings. This will allow the con
 <translation id="1978555033938440688">Firmware Version</translation>
 <translation id="1979156660928743046">Media information</translation>
 <translation id="1980625250417123895">Brainstorm with me</translation>
-<translation id="8152900367508796729">Your searches, best matches and their page contents are sent to Brave. It will not be used by human reviewers to improve AI. Your organisation may change these settings at any time.</translation>
+<translation id="8152900367508796729">Your searches, best matches and their page contents are sent to Crux. It will not be used by human reviewers to improve AI. Your organisation may change these settings at any time.</translation>
 <translation id="1988881251331415125">If spelling is correct, <ph name="BEGIN_LINK"/>try running connectivity Diagnostics<ph name="END_LINK"/>.</translation>
 <translation id="1991370806334788445">Try allowing third-party cookies, which means less browsing protection but site features are more likely to work as expected.</translation>
 <translation id="1992331125980284532">JIS B3</translation>
@@ -903,7 +903,7 @@ This will otherwise be blocked by your privacy settings. This will allow the con
 <translation id="251033673027346551">Visit Google Wallet to manage <ph name="BEGIN_LINK"/>data and privacy preferences<ph name="END_LINK"/>.</translation>
 <translation id="2512101340618156538">Not allowed (default)</translation>
 <translation id="4242019586733557890">Set Crux as default browser button, press Enter to set Crux as the system's default browser in iOS settings</translation>
-<translation id="4720335700993112610">Your Brave sync chain may have other forms of browsing history at <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, such as auto browse visits in your <ph name="BEGIN_LINK_GAA"/>Gemini Apps activity<ph name="END_LINK_GAA"/></translation>
+<translation id="4720335700993112610">Your Crux sync chain may have other forms of browsing history at <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, such as auto browse visits in your <ph name="BEGIN_LINK_GAA"/>Gemini Apps activity<ph name="END_LINK_GAA"/></translation>
 <translation id="2515629240566999685">Checking the signal in your area</translation>
 <translation id="2518584823165598232">This card is not available. Please contact your card provider.</translation>
 <translation id="2521385132275182522">Staple bottom right</translation>
@@ -971,7 +971,7 @@ This will otherwise be blocked by your privacy settings. This will allow the con
 <translation id="2625385379895617796">Your clock is ahead</translation>
 <translation id="262745152991669301">Can ask to connect to USB devices</translation>
 <translation id="2627847595568876492">Extracting text from PDF…</translation>
-<translation id="6484547507342500969">This server could not prove that it is <ph name="DOMAIN"/> because it is using a security certificate that is not trusted by Brave or your system configuration for web traffic encryption. This may be caused by a misconfiguration or an attacker intercepting your connection.</translation>
+<translation id="6484547507342500969">This server could not prove that it is <ph name="DOMAIN"/> because it is using a security certificate that is not trusted by Crux or your system configuration for web traffic encryption. This may be caused by a misconfiguration or an attacker intercepting your connection.</translation>
 <translation id="2628224721443278970">Sign in to Microsoft OneDrive</translation>
 <translation id="2631059741268498165">Your administrator located this device while it was disabled. It has been re-enabled and is ready to use.</translation>
 <translation id="2634124572758952069"><ph name="HOST_NAME"/>’s server IP address could not be found.</translation>
@@ -1177,7 +1177,7 @@ This will otherwise be blocked by your privacy settings. This will allow the con
 <translation id="3030331669969285614">These flags prevent or revert a breaking change and will only be available for a limited time.</translation>
 <translation id="1164711204843767765">Your home address can help you get things done across Crux services, like more relevant search results and directions in Crux Maps. You can edit or delete your address <ph name="BEGIN_LINK"/>in your Crux sync chain <ph name="ACCOUNT"/><ph name="END_LINK"/>.</translation>
 <translation id="3033777742142108756">Motion and light sensors allowed for now</translation>
-<translation id="853276203654056047">Brave Search in Crux</translation>
+<translation id="232214647395863915">Crux Search in Crux</translation>
 <translation id="3034526003882782781">Scroll and zoom allowed</translation>
 <translation id="3037177537145227281">Tracking price</translation>
 <translation id="3037605927509011580">Aw, Snap!</translation>
@@ -1599,7 +1599,7 @@ To hide pay later options, go to <ph name="BEGIN_LINK"/>payment settings<ph name
 <translation id="3519972404343956940">Crux browser will no longer require your fingerprint to autofill passwords</translation>
 <translation id="3729811201279509483">Manually add tabs</translation>
 <translation id="3732370487905329239">Estimated delivery date</translation>
-<translation id="8656776619448807468">Brave browser is trying to fill your sensitive info on <ph name="APP_NAME"/>.</translation>
+<translation id="8656776619448807468">Crux browser is trying to fill your sensitive info on <ph name="APP_NAME"/>.</translation>
 <translation id="3738166223076830879">Your browser is managed by your administrator.</translation>
 <translation id="3739842843727261045">Thumbs up submits feedback that you like these results</translation>
 <translation id="3740447166056383374">Review is required before copying</translation>
@@ -1785,7 +1785,7 @@ To hide pay later options, go to <ph name="BEGIN_LINK"/>payment settings<ph name
 <translation id="4059523390906550209">Learn more about Sensitive Data Protection</translation>
 <translation id="4060883793524802469">Remove from tables</translation>
 <translation id="4061573458783426621">Can't save scan to OneDrive</translation>
-<translation id="7022955130848497285">Brave wants to verify that it's you before you change settings</translation>
+<translation id="7022955130848497285">Crux wants to verify that it's you before you change settings</translation>
 <translation id="4067774859633143413">To exit full screen and see download, press and hold |<ph name="ACCELERATOR"/>|</translation>
 <translation id="4067947977115446013">Add Valid Address</translation>
 <translation id="4072486802667267160">There was an error processing your order. Please try again.</translation>
@@ -2057,7 +2057,7 @@ To hide pay later options, go to <ph name="BEGIN_LINK"/>payment settings<ph name
 <translation id="4506599922270137252">Contacting the system admin</translation>
 <translation id="4506763601327080673">Draft an outline</translation>
 <translation id="450710068430902550">Sharing with Administrator</translation>
-<translation id="7581711177899574338"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, press tab, then enter to translate this page with Brave Translate</translation>
+<translation id="8238570619961263907"><ph name="TRANSLATE_FOCUSED_FRIENDLY_MATCH_TEXT"/>, press tab, then enter to translate this page with Crux Translate</translation>
 <translation id="4510703642214459906">Venue</translation>
 <translation id="8858345265077415689">Cards and addresses are from Crux and your Crux sync chain (<ph name="ACCOUNT_EMAIL"/>). You can manage them in <ph name="BEGIN_LINK"/>Settings<ph name="END_LINK"/>.</translation>
 <translation id="451601984112574365">Green 3</translation>
@@ -2096,7 +2096,7 @@ To hide pay later options, go to <ph name="BEGIN_LINK"/>payment settings<ph name
 <translation id="4592951414987517459">Your connection to <ph name="DOMAIN"/> is encrypted using a modern cipher suite.</translation>
 <translation id="4594403342090139922">&amp;Undo Delete</translation>
 <translation id="4598556348158889687">Storage management</translation>
-<translation id="4599572944836204718">Pay faster with Brave Pay when your card is saved. Card details are encrypted in Google Wallet.</translation>
+<translation id="4599572944836204718">Pay faster with Crux Pay when your card is saved. Card details are encrypted in Google Wallet.</translation>
 <translation id="4603727370377253901">Flight reservations</translation>
 <translation id="4280725761104081663">See Crux tips</translation>
 <translation id="460848736049414407">Blocked by admin</translation>
@@ -2271,7 +2271,7 @@ To hide pay later options, go to <ph name="BEGIN_LINK"/>payment settings<ph name
 <translation id="4881808915112408168">24.0 in x 31.5 in</translation>
 <translation id="4882314601499260499">No user policies applied. To add user policies, your organisation must <ph name="LINK_BEGIN"/>verify your domain<ph name="LINK_END"/>.</translation>
 <translation id="4885256590493466218">Pay with <ph name="CARD_DETAIL"/> at checkout</translation>
-<translation id="4300808005160908299">Brave browser wants to verify that it's you before you change settings</translation>
+<translation id="4300808005160908299">Crux browser wants to verify that it's you before you change settings</translation>
 <translation id="4887406273302438710">Protect passwords with Windows Hello</translation>
 <translation id="4887435305021446590">Open Gmail</translation>
 <translation id="4887785555357166111">Save video frame</translation>
@@ -2340,7 +2340,7 @@ To hide pay later options, go to <ph name="BEGIN_LINK"/>payment settings<ph name
 <translation id="4995749490935861684"><ph name="CUSTOMIZE_SEARCH_ENGINES_FOCUSED_FRIENDLY_MATCH_TEXT"/>: press Tab then Enter to manage Site Search and your default search engine</translation>
 <translation id="4996709766489151157">Contact info filled</translation>
 <translation id="4998950033665438990">Single face</translation>
-<translation id="2033688757301422080">Brave Search AI Mode</translation>
+<translation id="2438159095029543373">Crux Search AI Mode</translation>
 <translation id="5001338033791319371">To exit full screen and see download, drag from the top and touch the back button</translation>
 <translation id="5001526427543320409">Third-party cookies</translation>
 <translation id="5007344584818503324">Shared tab groups activity</translation>
@@ -2401,7 +2401,7 @@ To hide pay later options, go to <ph name="BEGIN_LINK"/>payment settings<ph name
 <translation id="5089810972385038852">State</translation>
 <translation id="5093232627742069661">Z-fold</translation>
 <translation id="5093417502834168387">Trouble signing in? Try another way</translation>
-<translation id="4906192414477726331">This server could not prove that it is <ph name="DOMAIN"/>; its security certificate is not trusted by Brave. This may be caused by a misconfiguration or an attacker intercepting your connection.</translation>
+<translation id="4906192414477726331">This server could not prove that it is <ph name="DOMAIN"/>; its security certificate is not trusted by Crux. This may be caused by a misconfiguration or an attacker intercepting your connection.</translation>
 <translation id="5096066272198024688">Saving your info…</translation>
 <translation id="5097099694988056070">Device statistics such as CPU/RAM usage</translation>
 <translation id="5097468150760963273">27 in x 39 in</translation>
@@ -2419,7 +2419,7 @@ To hide pay later options, go to <ph name="BEGIN_LINK"/>payment settings<ph name
 <translation id="5115232566827194440">Restricted managed Guest session override</translation>
 <translation id="5115563688576182185">(64-bit)</translation>
 <translation id="5116015291385561204">Verify that it's you to autofill sensitive info</translation>
-<translation id="2995025030822668865">Brave Search in side panel</translation>
+<translation id="6694370391229642074">Crux Search in side panel</translation>
 <translation id="5122786942953798871">Envelope (cotton)</translation>
 <translation id="5123063207673082822">Weekend</translation>
 <translation id="5124797626438336458">Buy now, pay later error screen opened at half height.</translation>
@@ -2719,7 +2719,7 @@ To hide pay later options, go to <ph name="BEGIN_LINK"/>payment settings<ph name
 <translation id="5610142619324316209">Checking the connection</translation>
 <translation id="5610807607761827392">You can manage cards and addresses in <ph name="BEGIN_LINK"/>Settings<ph name="END_LINK"/>.</translation>
 <translation id="5611398002774823980">Save in account</translation>
-<translation id="2012723355262040739">Translate this page with Brave Translate</translation>
+<translation id="970639264920395051">Translate this page with Crux Translate</translation>
 <translation id="5612720917913232150"><ph name="URL"/> wants to use your computer's location</translation>
 <translation id="5613117810542399920">Annotation redone</translation>
 <translation id="5613958591683399697">Ask <ph name="ENGINE_NAME"/></translation>
@@ -2877,7 +2877,7 @@ To hide pay later options, go to <ph name="BEGIN_LINK"/>payment settings<ph name
 <translation id="6041757544816602030">To get your history from your other devices, verify that it's you and sync your history and tabs. You can stop syncing at any time in Settings. Crux may personalise Search and other services based on your history.</translation>
 <translation id="5895138241574237353">Restart</translation>
 <translation id="5895187275912066135">Issued On</translation>
-<translation id="3476147989326158506">Brave is trying to show sensitive info</translation>
+<translation id="3476147989326158506">Crux is trying to show sensitive info</translation>
 <translation id="5898767305816764989">Thumbs-up button, press Enter to submit feedback that you like, <ph name="THUMBS_UP_SUGGESTION_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT"/></translation>
 <translation id="5901630391730855834">Yellow</translation>
 <translation id="5902204772823742902">Add driving licence securely to Google Wallet</translation>
@@ -3013,8 +3013,8 @@ To hide pay later options, go to <ph name="BEGIN_LINK"/>payment settings<ph name
 <translation id="6107864469867367783"><ph name="USER_DISPLAY_NAME"/> changed the group name</translation>
 <translation id="6107924765192360631">Just start with a few words or a first draft to get writing suggestions.</translation>
 <translation id="6108580855199168381">Certificate details</translation>
-<translation id="5539282829066374332">Your search engine in Brave</translation>
-<translation id="1715537866439612181">Your searches, best matches and their page contents are sent to Brave and may be seen by human reviewers to improve this feature.</translation>
+<translation id="5539282829066374332">Your search engine in Crux</translation>
+<translation id="1715537866439612181">Your searches, best matches and their page contents are sent to Crux and may be seen by human reviewers to improve this feature.</translation>
 <translation id="6111759749003439722">Can ask to access other apps and services on this device</translation>
 <translation id="6116338172782435947">See text and images copied to the clipboard</translation>
 <translation id="2868380139519744269">Manage data in your account button, activate to manage what Crux info you save in your Crux sync chain</translation>
@@ -3050,7 +3050,7 @@ To hide pay later options, go to <ph name="BEGIN_LINK"/>payment settings<ph name
 <translation id="6165508094623778733">Learn more</translation>
 <translation id="6167577165590485365">Last fetch attempted:</translation>
 <translation id="6171968084616623939"><ph name="PROXY_INVALID_SCHEME_HOST_PORT"/> is not a valid value.</translation>
-<translation id="1057223975912338979">Brave is trying to verify it's you so it can fill in your payment info.</translation>
+<translation id="1057223975912338979">Crux is trying to verify it's you so it can fill in your payment info.</translation>
 <translation id="6175423614837252320">Photo saved to Google Drive</translation>
 <translation id="6176387967264100435">This price is high</translation>
 <translation id="6177128806592000436">Your connection to this site is not secure</translation>
@@ -3074,7 +3074,7 @@ To hide pay later options, go to <ph name="BEGIN_LINK"/>payment settings<ph name
 <translation id="5409983246084597965">Remove address from Crux?</translation>
 <translation id="622039917539443112">Parallel fold</translation>
 <translation id="6221286101741304627">To exit full screen, press |<ph name="ACCELERATOR"/>|</translation>
-<translation id="5286511760116495417">Do you want to save this card in your Brave sync chain?</translation>
+<translation id="5286511760116495417">Do you want to save this card in your Crux sync chain?</translation>
 <translation id="6222527803348563979">Stationery</translation>
 <translation id="62231116988543150">Be able to install web apps</translation>
 <translation id="8830711390711536878"><ph name="MANAGE_CHROME_ACCESSIBILITY_FOCUSED_FRIENDLY_MATCH_TEXT"/>; press tab and then Enter to personalise your accessibility tools in Crux settings</translation>
@@ -3287,7 +3287,7 @@ To hide pay later options, go to <ph name="BEGIN_LINK"/>payment settings<ph name
 <translation id="4826217201892043009">Manage payment methods button, activate to manage your payments and credit card info in Crux settings</translation>
 <translation id="6569060085658103619">You're viewing an extension page</translation>
 <translation id="6573200754375280815">Dual punch right</translation>
-<translation id="2679746641101586196">Brave is trying to fill your sensitive info on <ph name="APP_NAME"/>.</translation>
+<translation id="2679746641101586196">Crux is trying to fill your sensitive info on <ph name="APP_NAME"/>.</translation>
 <translation id="6578434528542148658">Invalid extension ID.</translation>
 <translation id="6048680885549064377">Attackers on the site that you tried visiting might install harmful software that steals or deletes things like your passwords, photos, messages or credit card numbers. Crux strongly recommends going back to safety. <ph name="BEGIN_LEARN_MORE_LINK"/>Learn more about this warning<ph name="END_LEARN_MORE_LINK"/></translation>
 <translation id="6583309742916093092">Stored in Google Wallet</translation>
@@ -3337,7 +3337,7 @@ To hide pay later options, go to <ph name="BEGIN_LINK"/>payment settings<ph name
 <translation id="6670729408462528018">Gallery</translation>
 <translation id="6675846980676550611">AR not allowed</translation>
 <translation id="6677738644213083042">Switch to this tab</translation>
-<translation id="7691784300114873847">Brave browser is trying to fill your password on <ph name="APP_NAME"/>.</translation>
+<translation id="7691784300114873847">Crux browser is trying to fill your password on <ph name="APP_NAME"/>.</translation>
 <translation id="668132230070712111">Video saved to Google Drive</translation>
 <translation id="6681790815630918386">CVC saved</translation>
 <translation id="6687230248707087982">Envelope (plain)</translation>
@@ -3864,7 +3864,7 @@ Additional details:
 <translation id="7561202748196702434">browsing in isolated mode</translation>
 <translation id="7561784249784255101">Digital versatile disc</translation>
 <translation id="7567204685887185387">This server could not prove that it is <ph name="DOMAIN"/>; its security certificate might have been issued fraudulently. This may be caused by a misconfiguration or an attacker intercepting your connection.</translation>
-<translation id="8661288256654172117">Brave is trying to fill in your password on <ph name="APP_NAME"/>.</translation>
+<translation id="8661288256654172117">Crux is trying to fill in your password on <ph name="APP_NAME"/>.</translation>
 <translation id="7569072768465750771">{COUNT,plural, =0{None}=1{1 tab on this device}other{# tabs on this device}}</translation>
 <translation id="7569983096843329377">Black</translation>
 <translation id="7570524564113479209">Update ID card in Google Wallet</translation>
@@ -3880,7 +3880,7 @@ Additional details:
 <translation id="7584287158780898016">Enable price tracking alerts</translation>
 <translation id="7586676035079382730">Notifications not allowed</translation>
 <translation id="7588707273764747927">Transfer</translation>
-<translation id="8492508688553753267">Your Brave sync chain may have your <ph name="BEGIN_LINK_GAA"/>Gemini Apps activity<ph name="END_LINK_GAA"/></translation>
+<translation id="8492508688553753267">Your Crux sync chain may have your <ph name="BEGIN_LINK_GAA"/>Gemini Apps activity<ph name="END_LINK_GAA"/></translation>
 <translation id="7591288787774558753">Share confidential content?</translation>
 <translation id="7591636454931265313"><ph name="EMBEDDED_URL"/> wants to use cookies and site data on <ph name="TOP_LEVEL_URL"/></translation>
 <translation id="7592362899630581445">Server's certificate violates name constraints.</translation>
@@ -4170,7 +4170,7 @@ Additional details:
 <translation id="880462013002041973">Create a new Crux Sheet quickly</translation>
 <translation id="8075898834294118863">Manage site settings</translation>
 <translation id="8076492880354921740">Tabs</translation>
-<translation id="546884209099464360">Your Brave sync chain may have other forms of browsing history at <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, such as your <ph name="BEGIN_LINK_GAA"/>Gemini Apps activity<ph name="END_LINK_GAA"/></translation>
+<translation id="546884209099464360">Your Crux sync chain may have other forms of browsing history at <ph name="BEGIN_LINK_GMA"/>myactivity.google.com<ph name="END_LINK_GMA"/>, such as your <ph name="BEGIN_LINK_GAA"/>Gemini Apps activity<ph name="END_LINK_GAA"/></translation>
 <translation id="8077465698530018904">Remove selected region</translation>
 <translation id="8077669823243888800">Envelope Chinese no.8</translation>
 <translation id="8078006011486731853">{0,plural, =1{Upload confidential file?}other{Upload confidential files?}}</translation>
@@ -4239,7 +4239,7 @@ Additional details:
 <translation id="8199437620497683918">Optical disc (glossy)</translation>
 <translation id="8202097416529803614">Order summary</translation>
 <translation id="8202370299023114387">Conflict</translation>
-<translation id="912225951896594871">Brave Search panel</translation>
+<translation id="5927072140642075206">Crux Search panel</translation>
 <translation id="8208363704094329105">300 mm x 400 mm</translation>
 <translation id="8208629719488976364">The content of pages you print and information about your printer is sent to Google Cloud or third parties for analysis. For example, it might be scanned for sensitive data and might be stored based on company policies and visible to your administrator.</translation>
 <translation id="8210490490377416373">Select policy name</translation>
@@ -4349,7 +4349,7 @@ Additional details:
 <translation id="8371841335382565017">Show device list for casting</translation>
 <translation id="8371889962595521444">Custom root certificates</translation>
 <translation id="8374636051559112948">Varies</translation>
-<translation id="2790916299775928255">Brave Search side panel</translation>
+<translation id="3330264575743871593">Crux Search side panel</translation>
 <translation id="8377507422902936905">Orders</translation>
 <translation id="837840316697671463">If you can't find a file on your device, look for it on <ph name="CLOUD_PROVIDER"/>.</translation>
 <translation id="8378714024927312812">Managed by your organisation</translation>
@@ -4398,7 +4398,7 @@ Additional details:
 <translation id="8449155699563577224">17 in x 24 in</translation>
 <translation id="8449836157089738489">Open all in new tab group</translation>
 <translation id="8451518040456311377">Save and fill identity docs</translation>
-<translation id="1785963607001474601">Your administrator can make changes to your profile and browser remotely, analyse information about the browser through reporting and perform other necessary tasks. Activity on this device may also be managed outside of Brave.  <ph name="BEGIN_LINK"/>Learn more<ph name="END_LINK"/></translation>
+<translation id="1785963607001474601">Your administrator can make changes to your profile and browser remotely, analyse information about the browser through reporting and perform other necessary tasks. Activity on this device may also be managed outside of Crux.  <ph name="BEGIN_LINK"/>Learn more<ph name="END_LINK"/></translation>
 <translation id="8456383681414356368">The bottom sheet is closed.</translation>
 <translation id="8456775115498700722">Now you can autofill your <ph name="CARD_ISSUER_NAME"/> cards because your <ph name="CARD_ISSUER_NAME"/> account is linked to Google Pay.</translation>
 <translation id="8457125768502047971">Indefinite</translation>
@@ -4566,7 +4566,7 @@ Additional details:
 <translation id="8776789089819232268">All your orders</translation>
 <translation id="877985182522063539">A4</translation>
 <translation id="9152852410693342468">When you make a request for enhanced autofill, your usage data, requests and page details are shared with Crux to improve the autofill experience</translation>
-<translation id="514805123051954646">Translate page button, activate to translate this page with Brave Translate</translation>
+<translation id="7291863172924635051">Translate page button, activate to translate this page with Crux Translate</translation>
 <translation id="8790007591277257123">&amp;Redo delete</translation>
 <translation id="8790668801880409584">Save and fill travel info</translation>
 <translation id="8792272652220298572">Plastic (glossy)</translation>
@@ -4730,7 +4730,7 @@ Additional details:
 <translation id="9073799351042754113">You have chosen to turn off security warnings for this site.</translation>
 <translation id="907426083053157749"><ph name="MANUFACTURER"/> phone</translation>
 <translation id="9075717835386447447">Tan 1</translation>
-<translation id="8582968438435503394">To offer suggestions and improve this feature, the page's URL and content are shared with Brave. Change your mind at any time and <ph name="LEARN_MORE"/>.</translation>
+<translation id="8582968438435503394">To offer suggestions and improve this feature, the page's URL and content are shared with Crux. Change your mind at any time and <ph name="LEARN_MORE"/>.</translation>
 <translation id="9078964945751709336">More information required</translation>
 <translation id="9080712759204168376">Order Summary</translation>
 <translation id="908365381820697818">Now you can find and fill info from Gmail and more</translation>
@@ -4842,7 +4842,7 @@ Additional details:
 <translation id="824628489823658384">Passkey • Crux Password Manager</translation>
 <translation id="952165179818196872">Add <ph name="PROVIDER"/> to pay without switching apps</translation>
 <translation id="955429569736351433">VR allowed</translation>
-<translation id="5304496750543377984">You can opt out of this policy in <ph name="BEGIN_LINK"/>Brave Sync settings<ph name="END_LINK"/>.</translation>
+<translation id="6704202444804262781">You can opt out of this policy in <ph name="BEGIN_LINK"/>Crux Sync settings<ph name="END_LINK"/>.</translation>
 <translation id="95721182352849470">Yellow 2</translation>
 <translation id="958952958906914932">More tabs from other devices</translation>
 <translation id="961372935451193190">Tabs and files</translation>

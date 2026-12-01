@@ -4,7 +4,7 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave generated interface sources.
+  - description: Add the Crux generated interface sources.
     add_literal_to_variable:
       variable: generated_interface_sources_in_modules
-      literal: brave_generated_interface_sources_in_modules
+      literal: crux_generated_interface_sources_in_modules

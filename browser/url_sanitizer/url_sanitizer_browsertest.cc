@@ -8,10 +8,10 @@
 #include "base/path_service.h"
 #include "base/strings/string_util.h"
 #include "base/test/scoped_feature_list.h"
-#include "brave/browser/brave_browser_features.h"
-#include "brave/browser/url_sanitizer/url_sanitizer_service_factory.h"
-#include "brave/components/constants/brave_paths.h"
-#include "brave/components/url_sanitizer/core/browser/url_sanitizer_service.h"
+#include "crux/browser/crux_browser_features.h"
+#include "crux/browser/url_sanitizer/url_sanitizer_service_factory.h"
+#include "crux/components/constants/crux_paths.h"
+#include "crux/components/url_sanitizer/core/browser/url_sanitizer_service.h"
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/test/base/in_process_browser_test.h"
 #include "chrome/test/base/ui_test_utils.h"
@@ -59,15 +59,15 @@ class URLSanitizerTestBase : public InProcessBrowserTest {
  public:
   explicit URLSanitizerTestBase(bool enable_feature) {
     if (enable_feature) {
-      feature_list_.InitAndEnableFeature(features::kBraveCopyCleanLinkFromJs);
+      feature_list_.InitAndEnableFeature(features::kCruxCopyCleanLinkFromJs);
     } else {
-      feature_list_.InitAndDisableFeature(features::kBraveCopyCleanLinkFromJs);
+      feature_list_.InitAndDisableFeature(features::kCruxCopyCleanLinkFromJs);
     }
   }
 
   void SetUpOnMainThread() override {
     https_server_.ServeFilesFromDirectory(
-        base::PathService::CheckedGet(brave::DIR_TEST_DATA));
+        base::PathService::CheckedGet(crux::DIR_TEST_DATA));
     https_server_.StartAcceptingConnections();
     host_resolver()->AddRule("*", "127.0.0.1");
     mock_cert_verifier_.mock_cert_verifier()->set_default_result(net::OK);
@@ -96,8 +96,8 @@ class URLSanitizerTestBase : public InProcessBrowserTest {
     InProcessBrowserTest::TearDownInProcessBrowserTestFixture();
   }
 
-  brave::URLSanitizerService* GetSanitizer() {
-    return brave::URLSanitizerServiceFactory::GetForBrowserContext(
+  crux::URLSanitizerService* GetSanitizer() {
+    return crux::URLSanitizerServiceFactory::GetForBrowserContext(
         browser()->GetProfile());
   }
 
@@ -106,11 +106,11 @@ class URLSanitizerTestBase : public InProcessBrowserTest {
     base::RunLoop loop;
 
     GetSanitizer()->SetInitializationCallbackForTesting(loop.QuitClosure());
-    brave::URLSanitizerComponentInstaller::RawConfig config;
+    crux::URLSanitizerComponentInstaller::RawConfig config;
     config.matchers = matchers;
     config.permissions = permissions;
     auto* component_intaller =
-        static_cast<brave::URLSanitizerComponentInstaller::Observer*>(
+        static_cast<crux::URLSanitizerComponentInstaller::Observer*>(
             GetSanitizer());
     component_intaller->OnConfigReady(config);
 
@@ -181,7 +181,7 @@ class URLSanitizerTestBase : public InProcessBrowserTest {
     };
 
     const bool should_sanitize =
-        base::FeatureList::IsEnabled(features::kBraveCopyCleanLinkFromJs);
+        base::FeatureList::IsEnabled(features::kCruxCopyCleanLinkFromJs);
 
     const std::string sanitized = "https://youtu.be/B";
     const std::string unsanitized = "hTtPs://Youtu.Be/B?si=oLb865I64uJlLRJX";

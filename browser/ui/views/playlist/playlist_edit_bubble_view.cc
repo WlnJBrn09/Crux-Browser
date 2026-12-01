@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ui/views/playlist/playlist_edit_bubble_view.h"
+#include "crux/browser/ui/views/playlist/playlist_edit_bubble_view.h"
 
 #include <algorithm>
 #include <memory>
@@ -14,13 +14,13 @@
 #include "base/functional/bind.h"
 #include "base/functional/callback.h"
 #include "base/memory/weak_ptr.h"
-#include "brave/browser/ui/color/brave_color_id.h"
-#include "brave/browser/ui/views/playlist/playlist_action_dialogs.h"
-#include "brave/browser/ui/views/playlist/playlist_add_bubble_view.h"
-#include "brave/browser/ui/views/playlist/playlist_bubbles_controller.h"
-#include "brave/browser/ui/views/side_panel/playlist/playlist_side_panel_coordinator.h"
-#include "brave/components/playlist/content/browser/playlist_tab_helper.h"
-#include "brave/components/vector_icons/vector_icons.h"
+#include "crux/browser/ui/color/crux_color_id.h"
+#include "crux/browser/ui/views/playlist/playlist_action_dialogs.h"
+#include "crux/browser/ui/views/playlist/playlist_add_bubble_view.h"
+#include "crux/browser/ui/views/playlist/playlist_bubbles_controller.h"
+#include "crux/browser/ui/views/side_panel/playlist/playlist_side_panel_coordinator.h"
+#include "crux/components/playlist/content/browser/playlist_tab_helper.h"
+#include "crux/components/vector_icons/vector_icons.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/browser_window/public/global_browser_collection.h"
 #include "chrome/browser/ui/views/frame/browser_view.h"
@@ -121,7 +121,7 @@ void PlaylistEditBubbleView::ResetChildViews() {
   AddChildView(std::make_unique<Row>(
       l10n_util::GetStringUTF16(IDS_PLAYLIST_ADDED_TO_PLAYLIST),
       ui::ImageModel::FromVectorIcon(kLeoCheckCircleFilledIcon,
-                                     kColorBravePlaylistAddedIcon, kIconSize)));
+                                     kColorCruxPlaylistAddedIcon, kIconSize)));
   bool added_separator = false;
   auto add_separator_if_needed = [&added_separator, this] {
     if (added_separator) {

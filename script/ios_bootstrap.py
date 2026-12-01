@@ -10,7 +10,7 @@ import os
 import shutil
 import sys
 
-from brave_chromium_utils import wspath, sys_path
+from crux_chromium_utils import wspath, sys_path
 from lib.config import PLATFORM, enable_verbose_mode, is_verbose_mode
 from pathlib import Path
 
@@ -49,8 +49,8 @@ def parse_args():
 
 def pack_javascript():
     """Bundles the iOS user script JavaScript resources via webpack"""
-    webpack_cli = wspath("//brave/node_modules/webpack-cli/bin/cli.js")
-    webpack_config = wspath("//brave/ios/brave-ios/webpack.config.js")
+    webpack_cli = wspath("//crux/node_modules/webpack-cli/bin/cli.js")
+    webpack_config = wspath("//crux/ios/crux-ios/webpack.config.js")
     stdout = node.RunNode([webpack_cli, '--config', webpack_config])
     if is_verbose_mode():
         print(stdout)
@@ -77,7 +77,7 @@ def create_required_spm_resources(force=False):
     # These are essentially the bare-essential requirements for SPM to validate
     # the Package.swift manifest: The existence of the xcframework directory
     # itself, plus a valid Info.plist inside it.
-    frameworks = ['BraveCore', 'NalaAssets', 'PartitionAllocSupport']
+    frameworks = ['CruxCore', 'NalaAssets', 'PartitionAllocSupport']
     for frmk in frameworks:
         framework_dir = os.path.join(ios_current_link, f'{frmk}.xcframework')
         if force and os.path.exists(framework_dir):
@@ -85,7 +85,7 @@ def create_required_spm_resources(force=False):
         if not os.path.exists(framework_dir):
             Path(framework_dir).mkdir(parents=True)
             info_plist = wspath(
-                "//brave/ios/brave-ios/BraveCore/placeholders/xcframework.plist"
+                "//crux/ios/crux-ios/CruxCore/placeholders/xcframework.plist"
             )
             shutil.copyfile(
                 info_plist, os.path.join(framework_dir, 'Info.plist')
@@ -105,7 +105,7 @@ def generate_lldbinit(force=False):
     # strip_absolute_paths_from_debug_symbols set to true.
     settings set target.source-map "../.." "{wspath("//")}"
     """)
-    lldbinit_file = wspath("//brave/ios/brave-ios/App/Configuration/LLDBInit")
+    lldbinit_file = wspath("//crux/ios/crux-ios/App/Configuration/LLDBInit")
     if force or not os.path.exists(lldbinit_file):
         with open(lldbinit_file, 'w', encoding='utf-8') as f:
             f.write(contents)

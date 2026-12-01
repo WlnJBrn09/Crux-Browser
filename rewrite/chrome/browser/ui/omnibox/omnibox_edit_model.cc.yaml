@@ -5,14 +5,14 @@
 
 substitutions:
   - description: |
-      Block paste-and-go for Brave Commander commands
+      Block paste-and-go for Crux Commander commands
 
       When Commander is enabled and the text is a Commander command, it must not
       be treated as a paste-and-go navigation.
     preempt_function_impl:
       function_name: OmniboxEditModel::CanPasteAndGo
       code: |-
-        if (IsBraveCommanderCommand(text)) {
+        if (IsCruxCommanderCommand(text)) {
           return false;
         }
 
@@ -32,10 +32,10 @@ substitutions:
         }
 
   - description: |
-      Flag clipboard-pasted input to the Brave search provider
+      Flag clipboard-pasted input to the Crux search provider
 
       `SetInputIsPastedFromClipboard` (defined in the chromium_src override)
-      installs a scoped flag the Brave search provider reads while autocomplete
+      installs a scoped flag the Crux search provider reads while autocomplete
       runs. `paste_state_` is never mutated in this function, so seeding the flag
       at the top of the body is equivalent to doing it right before the
       autocomplete call.

@@ -14,7 +14,7 @@
 #include "base/test/bind.h"
 #include "base/test/scoped_feature_list.h"
 #include "base/test/test_future.h"
-#include "brave/browser/ui/webui/custom_profile_image/features.h"
+#include "crux/browser/ui/webui/custom_profile_image/features.h"
 #include "chrome/browser/ui/signin/signin_view_controller_delegate.h"
 #include "chrome/browser/ui/webui/signin/signin_url_utils.h"
 #include "chrome/common/chrome_isolated_world_ids.h"
@@ -62,7 +62,7 @@ class ProfileCustomizationFileChooserBrowserTest : public InProcessBrowserTest {
  public:
   explicit ProfileCustomizationFileChooserBrowserTest(bool enabled) {
     feature_list_.InitWithFeatureState(
-        custom_profile_image::features::kBraveCustomProfileImage, enabled);
+        custom_profile_image::features::kCruxCustomProfileImage, enabled);
   }
 
   void TearDownOnMainThread() override {
@@ -239,7 +239,7 @@ IN_PROC_BROWSER_TEST_F(ProfileCustomizationFileChooserEnabledBrowserTest,
     })
   )",
                                   content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                                  ISOLATED_WORLD_ID_BRAVE_INTERNAL));
+                                  ISOLATED_WORLD_ID_CRUX_INTERNAL));
 }
 
 IN_PROC_BROWSER_TEST_F(ProfileCustomizationFileChooserEnabledBrowserTest,
@@ -255,7 +255,7 @@ IN_PROC_BROWSER_TEST_F(ProfileCustomizationFileChooserEnabledBrowserTest,
     })
   )",
                               content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                              ISOLATED_WORLD_ID_BRAVE_INTERNAL));
+                              ISOLATED_WORLD_ID_CRUX_INTERNAL));
   auto* frame = content::ChildFrameAt(web_contents()->GetPrimaryMainFrame(), 0);
   ASSERT_NE(nullptr, frame);
   // Keep origin and style eligible so only the primary-frame guard rejects it.
@@ -322,14 +322,14 @@ IN_PROC_BROWSER_TEST_F(ProfileCustomizationFileChooserEnabledBrowserTest,
     })()
   )",
                                   content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                                  ISOLATED_WORLD_ID_BRAVE_INTERNAL));
+                                  ISOLATED_WORLD_ID_CRUX_INTERNAL));
   content::SimulateKeyPress(web_contents(), ui::DomKey::ENTER,
                             ui::DomCode::ENTER, ui::VKEY_RETURN,
                             /*control=*/false, /*shift=*/false,
                             /*alt=*/false, /*command=*/false);
   EXPECT_EQ(true, content::EvalJs(web_contents(), "window.fileInputCanceled",
                                   content::EXECUTE_SCRIPT_DEFAULT_OPTIONS,
-                                  ISOLATED_WORLD_ID_BRAVE_INTERNAL));
+                                  ISOLATED_WORLD_ID_CRUX_INTERNAL));
   EXPECT_EQ(nullptr, factory->GetLastDialog())
       << "Another origin opened a native chooser";
 }

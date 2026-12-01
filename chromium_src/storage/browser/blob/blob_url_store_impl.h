@@ -3,18 +3,18 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_STORAGE_BROWSER_BLOB_BLOB_URL_STORE_IMPL_H_
-#define BRAVE_CHROMIUM_SRC_STORAGE_BROWSER_BLOB_BLOB_URL_STORE_IMPL_H_
+#ifndef CRUX_CHROMIUM_SRC_STORAGE_BROWSER_BLOB_BLOB_URL_STORE_IMPL_H_
+#define CRUX_CHROMIUM_SRC_STORAGE_BROWSER_BLOB_BLOB_URL_STORE_IMPL_H_
 
 namespace storage {
 class BlobURLStoreImpl;
-using BlobURLStoreImpl_BraveImpl = BlobURLStoreImpl;
+using BlobURLStoreImpl_CruxImpl = BlobURLStoreImpl;
 }  // namespace storage
 
 #define BlobURLStoreImpl BlobURLStoreImpl_ChromiumImpl
 #define BlobUrlIsValid               \
   NotUsed() const;                   \
-  friend BlobURLStoreImpl_BraveImpl; \
+  friend BlobURLStoreImpl_CruxImpl; \
   bool BlobUrlIsValid
 
 #include <storage/browser/blob/blob_url_store_impl.h>  // IWYU pragma: export
@@ -46,4 +46,4 @@ class COMPONENT_EXPORT(STORAGE_BROWSER) BlobURLStoreImpl
 
 }  // namespace storage
 
-#endif  // BRAVE_CHROMIUM_SRC_STORAGE_BROWSER_BLOB_BLOB_URL_STORE_IMPL_H_
+#endif  // CRUX_CHROMIUM_SRC_STORAGE_BROWSER_BLOB_BLOB_URL_STORE_IMPL_H_

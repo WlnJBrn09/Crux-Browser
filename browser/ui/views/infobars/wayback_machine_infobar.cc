@@ -3,16 +3,16 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/views/infobars/wayback_machine_infobar.h"
+#include "crux/browser/ui/views/infobars/wayback_machine_infobar.h"
 
 #include <memory>
 #include <utility>
 
 #include "base/functional/bind.h"
-#include "brave/browser/infobars/wayback_machine_infobar_creator.h"
-#include "brave/browser/infobars/wayback_machine_infobar_delegate.h"
-#include "brave/components/vector_icons/vector_icons.h"
-#include "brave/ui/color/nala/nala_color_id.h"
+#include "crux/browser/infobars/wayback_machine_infobar_creator.h"
+#include "crux/browser/infobars/wayback_machine_infobar_delegate.h"
+#include "crux/components/vector_icons/vector_icons.h"
+#include "crux/ui/color/nala/nala_color_id.h"
 #include "ui/base/metadata/metadata_impl_macros.h"
 #include "ui/base/models/image_model.h"
 #include "ui/base/ui_base_types.h"

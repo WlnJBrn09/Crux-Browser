@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_COMPONENTS_SYNC_ENGINE_SYNC_MANAGER_IMPL_H_
-#define BRAVE_CHROMIUM_SRC_COMPONENTS_SYNC_ENGINE_SYNC_MANAGER_IMPL_H_
+#ifndef CRUX_CHROMIUM_SRC_COMPONENTS_SYNC_ENGINE_SYNC_MANAGER_IMPL_H_
+#define CRUX_CHROMIUM_SRC_COMPONENTS_SYNC_ENGINE_SYNC_MANAGER_IMPL_H_
 
 // chromium_src/components/sync/engine/sync_manager.h also redefines
 // ShutdownOnSyncThread. Include it explicitly to avoid compilation error
@@ -13,11 +13,11 @@
 
 #define ShutdownOnSyncThread         \
   Unused() {}                        \
-  friend class BraveSyncManagerImpl; \
+  friend class CruxSyncManagerImpl; \
   void ShutdownOnSyncThread
 
 #include <components/sync/engine/sync_manager_impl.h>  // IWYU pragma: export
 
 #undef ShutdownOnSyncThread
 
-#endif  // BRAVE_CHROMIUM_SRC_COMPONENTS_SYNC_ENGINE_SYNC_MANAGER_IMPL_H_
+#endif  // CRUX_CHROMIUM_SRC_COMPONENTS_SYNC_ENGINE_SYNC_MANAGER_IMPL_H_

@@ -3,19 +3,19 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_AI_CHAT_CONTENT_AGENT_TOOL_PROVIDER_H_
-#define BRAVE_BROWSER_AI_CHAT_CONTENT_AGENT_TOOL_PROVIDER_H_
+#ifndef CRUX_BROWSER_AI_CHAT_CONTENT_AGENT_TOOL_PROVIDER_H_
+#define CRUX_BROWSER_AI_CHAT_CONTENT_AGENT_TOOL_PROVIDER_H_
 
 #include <string>
 #include <vector>
 
 #include "base/memory/raw_ref.h"
 #include "base/memory/weak_ptr.h"
-#include "brave/browser/ai_chat/content_agent_task_provider.h"
-#include "brave/browser/ai_chat/content_agent_tool_provider_factory.h"
-#include "brave/components/ai_chat/core/browser/tools/tool.h"
-#include "brave/components/ai_chat/core/browser/tools/tool_provider.h"
-#include "brave/components/containers/buildflags/buildflags.h"
+#include "crux/browser/ai_chat/content_agent_task_provider.h"
+#include "crux/browser/ai_chat/content_agent_tool_provider_factory.h"
+#include "crux/components/ai_chat/core/browser/tools/tool.h"
+#include "crux/components/ai_chat/core/browser/tools/tool_provider.h"
+#include "crux/components/containers/buildflags/buildflags.h"
 #include "chrome/browser/actor/actor_keyed_service.h"
 #include "chrome/browser/actor/actor_task.h"
 #include "components/optimization_guide/content/browser/page_content_proto_provider.h"
@@ -117,4 +117,4 @@ class ContentAgentToolProvider : public ToolProvider,
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_BROWSER_AI_CHAT_CONTENT_AGENT_TOOL_PROVIDER_H_
+#endif  // CRUX_BROWSER_AI_CHAT_CONTENT_AGENT_TOOL_PROVIDER_H_

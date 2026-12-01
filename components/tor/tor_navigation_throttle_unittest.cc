@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/tor/tor_navigation_throttle.h"
+#include "crux/components/tor/tor_navigation_throttle.h"
 
 #include "base/test/bind.h"
-#include "brave/components/tor/mock_tor_launcher_factory.h"
-#include "brave/components/tor/tor_launcher_factory.h"
+#include "crux/components/tor/mock_tor_launcher_factory.h"
+#include "crux/components/tor/tor_launcher_factory.h"
 #include "content/public/browser/navigation_handle.h"
 #include "content/public/test/browser_task_environment.h"
 #include "content/public/test/mock_navigation_handle.h"

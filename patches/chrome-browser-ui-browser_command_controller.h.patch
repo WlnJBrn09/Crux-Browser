@@ -1,12 +1,12 @@
 diff --git a/chrome/browser/ui/browser_command_controller.h b/chrome/browser/ui/browser_command_controller.h
-index 927639acd28959d67e31f9a4386a329669bf846c..20390c9a92ae71cf97470ea57c39f339e51b38b9 100644
+index 927639acd28959d67e31f9a4386a329669bf846c..f399cc32ccc9f090cf533052dee109e5e04b4f23 100644
 --- a/chrome/browser/ui/browser_command_controller.h
 +++ b/chrome/browser/ui/browser_command_controller.h
 @@ -133,6 +133,7 @@ class BrowserCommandController : public CommandUpdater,
        Profile* profile);
  
   private:
-+  friend class BraveBrowserCommandController;
++  friend class CruxBrowserCommandController;
  #if BUILDFLAG(IS_CHROMEOS)
    friend class BrowserCommandControllerBrowserTestLockedFullscreen;
  #endif

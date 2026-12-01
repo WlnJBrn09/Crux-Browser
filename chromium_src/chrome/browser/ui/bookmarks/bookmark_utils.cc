@@ -7,10 +7,10 @@
 
 #include <string>
 
-#include "brave/browser/resources/bookmark_icon/grit/bookmark_icon_resources.h"
-#include "brave/browser/ui/brave_scheme_utils.h"
-#include "brave/browser/ui/brave_ui_features.h"
-#include "brave/browser/ui/toolbars_small_icons.h"
+#include "crux/browser/resources/bookmark_icon/grit/bookmark_icon_resources.h"
+#include "crux/browser/ui/crux_scheme_utils.h"
+#include "crux/browser/ui/crux_ui_features.h"
+#include "crux/browser/ui/toolbars_small_icons.h"
 #include "build/build_config.h"
 #include "chrome/browser/ui/color/chrome_color_id.h"
 #include "components/vector_icons/vector_icons.h"
@@ -25,7 +25,7 @@
 namespace chrome {
 
 #if defined(TOOLKIT_VIEWS)
-ui::ImageModel GetBraveBookmarkFolderIcon(BookmarkFolderIconType icon_type,
+ui::ImageModel GetCruxBookmarkFolderIcon(BookmarkFolderIconType icon_type,
                                           ui::ColorVariant color);
 #endif  // defined(TOOLKIT_VIEWS)
 
@@ -39,7 +39,7 @@ namespace chrome {
 
 ui::ImageModel GetFilledBookmarkFolderIcon(BookmarkFolderIconType icon_type,
                                            ui::ColorVariant color) {
-  int default_id = IDR_BRAVE_BOOKMARK_FOLDER_CLOSED_LIGHT;
+  int default_id = IDR_CRUX_BOOKMARK_FOLDER_CLOSED_LIGHT;
 
   const auto generator = [](int default_id, BookmarkFolderIconType icon_type,
                             ui::ColorVariant color,
@@ -48,8 +48,8 @@ ui::ImageModel GetFilledBookmarkFolderIcon(BookmarkFolderIconType icon_type,
     SkColor sk_color = color.ResolveToSkColor(color_provider);
 
     const int resource_id = color_utils::IsDark(sk_color)
-                                ? IDR_BRAVE_BOOKMARK_FOLDER_CLOSED_LIGHT
-                                : IDR_BRAVE_BOOKMARK_FOLDER_CLOSED_DARK;
+                                ? IDR_CRUX_BOOKMARK_FOLDER_CLOSED_LIGHT
+                                : IDR_CRUX_BOOKMARK_FOLDER_CLOSED_DARK;
     folder = *ui::ResourceBundle::GetSharedInstance()
                   .GetNativeImageNamed(resource_id)
                   .ToImageSkia();
@@ -63,10 +63,10 @@ ui::ImageModel GetFilledBookmarkFolderIcon(BookmarkFolderIconType icon_type,
       size);
 }
 
-ui::ImageModel GetBraveBookmarkFolderIcon(BookmarkFolderIconType icon_type,
+ui::ImageModel GetCruxBookmarkFolderIcon(BookmarkFolderIconType icon_type,
                                           ui::ColorVariant color) {
   // If the flag is enabled, use the old "filled" bookmark icon.
-  if (base::FeatureList::IsEnabled(features::kBraveFilledBookmarkFolderIcon)) {
+  if (base::FeatureList::IsEnabled(features::kCruxFilledBookmarkFolderIcon)) {
     return GetFilledBookmarkFolderIcon(icon_type, color);
   }
 
@@ -80,7 +80,7 @@ ui::ImageModel GetBraveBookmarkFolderIcon(BookmarkFolderIconType icon_type,
   }
 
   return ui::ImageModel::FromVectorIcon(
-      *id, color, brave::GetToolbarsIconSize().value_or(20));
+      *id, color, crux::GetToolbarsIconSize().value_or(20));
 }
 
 #endif  // defined(TOOLKIT_VIEWS)

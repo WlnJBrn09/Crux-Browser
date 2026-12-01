@@ -18,7 +18,7 @@ substitutions:
         VerticalTabsDragThresholdScale(*attached_context_)'
 
   - description: |
-      Rename the upstream class so Brave can replace it with its own
+      Rename the upstream class so Crux can replace it with its own
       DraggingTabsSession.
     count: 0 # Every use of the class name.
     rename_class:

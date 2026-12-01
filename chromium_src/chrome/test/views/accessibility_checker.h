@@ -3,20 +3,20 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_CHROMIUM_SRC_CHROME_TEST_VIEWS_ACCESSIBILITY_CHECKER_H_
-#define BRAVE_CHROMIUM_SRC_CHROME_TEST_VIEWS_ACCESSIBILITY_CHECKER_H_
+#ifndef CRUX_CHROMIUM_SRC_CHROME_TEST_VIEWS_ACCESSIBILITY_CHECKER_H_
+#define CRUX_CHROMIUM_SRC_CHROME_TEST_VIEWS_ACCESSIBILITY_CHECKER_H_
 
 #include "chrome/browser/ui/views/chrome_views_delegate.h"
 
 #include "build/build_config.h"
 
 #if BUILDFLAG(IS_LINUX)
-#include "brave/browser/ui/views/brave_views_delegate_linux.h"
-#define ChromeViewsDelegate BraveViewsDelegateLinux
+#include "crux/browser/ui/views/crux_views_delegate_linux.h"
+#define ChromeViewsDelegate CruxViewsDelegateLinux
 #endif
 #include <chrome/test/views/accessibility_checker.h>  // IWYU pragma: export
 #if BUILDFLAG(IS_LINUX)
 #undef ChromeViewsDelegate
 #endif
 
-#endif  // BRAVE_CHROMIUM_SRC_CHROME_TEST_VIEWS_ACCESSIBILITY_CHECKER_H_
+#endif  // CRUX_CHROMIUM_SRC_CHROME_TEST_VIEWS_ACCESSIBILITY_CHECKER_H_

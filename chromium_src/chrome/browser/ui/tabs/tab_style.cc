@@ -11,11 +11,11 @@
 namespace {
 
 // A subclass of TabStyle used to customize tab layout and visuals to support
-// Brave specifics including horizontal tabs.
+// Crux specifics including horizontal tabs.
 // Note that this class will be used instead of new TabStyle() in
 // TabStyle::Get() using plaster patch. See
 // rewrite/chrome/browser/ui/tabs/tab_style.cc.toml
-class BraveTabStyle : public TabStyle {
+class CruxTabStyle : public TabStyle {
  public:
   int GetTabOverlap() const override {
     if (!tabs::HorizontalTabsUpdateEnabled()) {

@@ -16,9 +16,9 @@
 #error Android doesn't support this tab strip model.
 #endif
 
-namespace brave {
-class BraveTabStripModelDelegate;
-}  // namespace brave
+namespace crux {
+class CruxTabStripModelDelegate;
+}  // namespace crux
 
 class Profile;
 

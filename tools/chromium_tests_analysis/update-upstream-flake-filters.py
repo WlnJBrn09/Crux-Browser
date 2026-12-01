@@ -15,7 +15,7 @@ discovery APIs we are using (see below) cap the number of result items.
 
 The script works as follows:
 
-For each upstream test suite that Brave runs (browser_tests, unit_tests, etc.),
+For each upstream test suite that Crux runs (browser_tests, unit_tests, etc.),
 the script finds tests whose flake rate in Chromium's LUCI Analysis data
 exceeds the threshold over the lookback period and writes them to
 test/filters/generated/<suite>-<config>.filter, where <config> is a platform
@@ -50,8 +50,8 @@ The check then computes the flake rate of each test found during discovery:
 3.  `TestHistory.QueryStats` returns the candidate's verdict counts over the
     lookback period, broken down by day and variant.
 4.  `TestHistory.QueryVariants` maps each variant to its builder and OS. The
-    script uses this to group the verdict counts into the configurations Brave
-    tests (platform x sanitizer), dropping bots for configurations Brave never
+    script uses this to group the verdict counts into the configurations Crux
+    tests (platform x sanitizer), dropping bots for configurations Crux never
     runs (ChromeOS, Android, iOS, ...).
 
 For each configuration, the rate of failed or flaky verdicts among all
@@ -117,9 +117,9 @@ from luci_analysis import (
 T = TypeVar("T")
 R = TypeVar("R")
 
-BRAVE_CORE_ROOT = Path(__file__).resolve().parent.parent.parent
+CRUX_CORE_ROOT = Path(__file__).resolve().parent.parent.parent
 
-# Upstream test suites Brave runs on CI.
+# Upstream test suites Crux runs on CI.
 DEFAULT_SUITES = [
     "base_unittests",
     "browser_tests",
@@ -132,22 +132,22 @@ DEFAULT_SUITES = [
     "unit_tests",
 ]
 
-GENERATED_FILTERS_DIR = BRAVE_CORE_ROOT / "test" / "filters" / "generated"
+GENERATED_FILTERS_DIR = CRUX_CORE_ROOT / "test" / "filters" / "generated"
 
 # The platform maps matching the `gn` value for `target_os`. Mac is left
-# out: Brave doesn't run upstream tests on Mac.
+# out: Crux doesn't run upstream tests on Mac.
 PLATFORM_OS_PREFIXES = {
     "linux": ("Ubuntu", "Linux"),
     "win": ("Windows",),
 }
 
-# Sanitizers Brave runs upstream test suites with, identified by
+# Sanitizers Crux runs upstream test suites with, identified by
 # substrings of upstream builder names. The names must match those used
 # by getApplicableFilters in build/commands/lib/testUtils.ts.
 SANITIZERS = ("asan", "msan", "ubsan")
 
 # Bots whose builder name contains one of these don't correspond to any
-# generated filter file: Brave doesn't build for ChromeOS/Fuchsia or run
+# generated filter file: Crux doesn't build for ChromeOS/Fuchsia or run
 # tests under TSan, and Android/iOS have no filter files. These bots can't
 # be excluded via PLATFORM_OS_PREFIXES because Android emulator bots report
 # the Linux host "os" and iOS bots a Mac "os".
@@ -350,7 +350,7 @@ def display_path(path: Path) -> str:
     say -- can sit on another Windows drive, which relpath refuses.
     """
     try:
-        return os.path.relpath(path, BRAVE_CORE_ROOT)
+        return os.path.relpath(path, CRUX_CORE_ROOT)
     except ValueError:
         return str(path)
 
@@ -473,9 +473,9 @@ def get_all_configs() -> Iterator[str]:
 
 
 def get_config_for_variant(variant: TestVariant) -> str | None:
-    """Map an upstream bot variant to a Brave test config.
+    """Map an upstream bot variant to a Crux test config.
 
-    Returns e.g. "linux" or "linux-asan", or None for configs Brave
+    Returns e.g. "linux" or "linux-asan", or None for configs Crux
     doesn't run (e.g. ChromeOS, Android or TSan bots).
     """
     platform = None
@@ -504,8 +504,8 @@ def analyze_per_config(
 
     Args:
         groups: The test's per-day, per-variant history.
-        config_by_hash: Which Brave config each variant hash belongs to,
-            or None for bots Brave does not test.
+        config_by_hash: Which Crux config each variant hash belongs to,
+            or None for bots Crux does not test.
     """
     return {
         config: Flakiness.of_groups(
@@ -688,7 +688,7 @@ class SuiteUpdater:
     def resolve_configs(
         self, history: dict[str, list[StatsGroup]]
     ) -> dict[str, str | None]:
-        """Map each variant hash in the history to a Brave test config.
+        """Map each variant hash in the history to a Crux test config.
 
         Variant hashes are shared between tests that run on the same bot
         config, so one QueryVariants call typically resolves the hashes
@@ -718,8 +718,8 @@ class SuiteUpdater:
 
         Args:
             history: Each candidate's per-day, per-variant history.
-            config_by_hash: Which Brave config each variant hash belongs
-                to, or None for bots Brave does not test.
+            config_by_hash: Which Crux config each variant hash belongs
+                to, or None for bots Crux does not test.
         """
         entries: dict[str, list[tuple[str, Flakiness]]] = {
             config: [] for config in get_all_configs()
@@ -804,7 +804,7 @@ class SuiteUpdater:
         """The text of one generated filter file.
 
         Args:
-            config: Brave test config name, e.g. "linux" or "linux-asan".
+            config: Crux test config name, e.g. "linux" or "linux-asan".
             entries: The (gtest_name, flakiness) pairs to exclude.
         """
         lines = [

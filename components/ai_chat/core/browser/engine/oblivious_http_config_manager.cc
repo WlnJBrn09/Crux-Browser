@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/components/ai_chat/core/browser/engine/oblivious_http_config_manager.h"
+#include "crux/components/ai_chat/core/browser/engine/oblivious_http_config_manager.h"
 
 #include <utility>
 
@@ -12,9 +12,9 @@
 #include "base/json/values_util.h"
 #include "base/time/time.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/browser/utils.h"
-#include "brave/components/ai_chat/core/common/pref_names.h"
-#include "brave/components/api_request_helper/api_request_helper.h"
+#include "crux/components/ai_chat/core/browser/utils.h"
+#include "crux/components/ai_chat/core/common/pref_names.h"
+#include "crux/components/api_request_helper/api_request_helper.h"
 #include "components/prefs/pref_service.h"
 #include "components/prefs/scoped_user_pref_update.h"
 #include "net/http/http_request_headers.h"
@@ -47,7 +47,7 @@ net::NetworkTrafficAnnotationTag GetKeyConfigTrafficAnnotationTag() {
     semantics{
       sender : "AI Chat (OHTTP Key Config)" description :
           "Fetches the HPKE public key configuration and inner endpoint URL "
-          "for a specific model from the Brave AI Chat server at "
+          "for a specific model from the Crux AI Chat server at "
           "/v1/models/{model_name}/ohttp_config. The response contains a "
           "base64-encoded key config blob and the endpoint URL used for the "
           "OHTTP inner request."
@@ -186,7 +186,7 @@ void ObliviousHttpConfigManager::FetchKeyConfig(const std::string& model_name,
       base::BindOnce(&ObliviousHttpConfigManager::OnKeyConfigFetched,
                      weak_factory_.GetWeakPtr(), model_name,
                      std::move(callback)),
-      GetBraveHeaders(/*credential=*/std::nullopt));
+      GetCruxHeaders(/*credential=*/std::nullopt));
 }
 
 void ObliviousHttpConfigManager::OnKeyConfigFetched(

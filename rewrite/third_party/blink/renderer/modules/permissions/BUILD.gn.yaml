@@ -4,9 +4,9 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: Add the Brave deps to the permissions module.
+  - description: Add the Crux deps to the permissions module.
     add_literal_to_list:
       target: permissions
       list_name: deps
-      literal: brave_blink_renderer_modules_permissions_deps
-      import: //brave/third_party/blink/renderer/modules/permissions/sources.gni
+      literal: crux_blink_renderer_modules_permissions_deps
+      import: //crux/third_party/blink/renderer/modules/permissions/sources.gni

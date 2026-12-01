@@ -7,7 +7,7 @@ substitutions:
   - description: |-
       Enable HTTPS-Only Mode when Shields forces HTTPS for the URL.
 
-      Brave's HTTPS-by-default Shields setting can require HTTPS for a site
+      Crux's HTTPS-by-default Shields setting can require HTTPS for a site
       even if the upstream pref is off.
     regex:
       pattern: 'prefs->GetBoolean(prefs::kHttpsOnlyModeEnabled)'

@@ -10,7 +10,7 @@ substitutions:
       Forward `SanitizeOnNextWriteText` from the document-scoped clipboard
       helper to its underlying `ClipboardHostImpl`.
 
-      Brave extends `blink::mojom::ClipboardHost` with
+      Crux extends `blink::mojom::ClipboardHost` with
       `SanitizeOnNextWriteText`, so `ClipboardHostDocumentHelper`, which
       also implements that interface, must forward it like every other
       method it wraps.

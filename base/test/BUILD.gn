@@ -3,11 +3,11 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
-# This target should be included into all Brave test binaries to make
-# base::CurrentTestVendor::Get() return kBrave.
-source_set("test_vendor_is_brave") {
+# This target should be included into all Crux test binaries to make
+# base::CurrentTestVendor::Get() return kCrux.
+source_set("test_vendor_is_crux") {
   testonly = true
-  sources = [ "test_vendor_is_brave.cc" ]
+  sources = [ "test_vendor_is_crux.cc" ]
   deps = [ "//base/test:test_support" ]
 }
 

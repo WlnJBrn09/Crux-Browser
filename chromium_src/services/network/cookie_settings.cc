@@ -23,7 +23,7 @@ bool CookieSettings::IsEphemeralCookieAccessible(
     net::CookieInclusionStatus* cookie_inclusion_status) const {
   // Upstream now do single cookie-specific checks in some places to determine
   // whether cookie access should be granted. However, when ephemeral storage is
-  // enabled, Brave doesn't care about whether access is being requested for a
+  // enabled, Crux doesn't care about whether access is being requested for a
   // specific cookie or not, so we simply return |true| if that's the case.
   // See https://crrev.com/c/2895004 for the upstream change that required this.
   if (IsEphemeralCookieAccessAllowed(url, site_for_cookies, top_frame_origin,

@@ -3,6 +3,6 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/version_info/version_info_values.h"
+#include "crux/components/version_info/version_info_values.h"
 
 #include <components/version_info/version_info_with_user_agent.cc>

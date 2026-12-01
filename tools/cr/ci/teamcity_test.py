@@ -92,7 +92,7 @@ class BuildIdTest(unittest.TestCase):
         self.assertEqual(
             teamcity._build_id(
                 'https://teamcity.brave.com:443/buildConfiguration/'
-                'BraveBrowser_Android_Aggregate/753605'
+                'CruxBrowser_Android_Aggregate/753605'
             ),
             753605,
         )
@@ -379,7 +379,7 @@ class FailedBuildsTest(unittest.TestCase):
 
     def test_full_log_drops_the_times_but_keeps_the_severity(self):
         log = (
-            "Build 'Brave Browser / android / test'\n"
+            "Build 'Crux Browser / android / test'\n"
             '[15:13:02]i: Changed build status to failed\n'
             '[15:24:21]W: Build was removed from the queue\n'
         )
@@ -387,7 +387,7 @@ class FailedBuildsTest(unittest.TestCase):
         ci = teamcity.TeamCityCi(run=cli)
         self.assertEqual(
             ci.full_log(_url(7), timestamps=False),
-            "Build 'Brave Browser / android / test'\n"
+            "Build 'Crux Browser / android / test'\n"
             'i: Changed build status to failed\n'
             'W: Build was removed from the queue\n',
         )
@@ -449,7 +449,7 @@ class FailedBuildsTest(unittest.TestCase):
                 '/app/rest/testOccurrences?locator=build:': {
                     'testOccurrence': [
                         {
-                            'name': 'brave_browser_tests: Suite.Mocha',
+                            'name': 'crux_browser_tests: Suite.Mocha',
                             'status': 'FAILURE',
                             'test': {'id': '77'},
                             'details': (

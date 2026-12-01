@@ -16,12 +16,12 @@
 #include "base/run_loop.h"
 #include "base/test/bind.h"
 #include "base/test/test_future.h"
-#include "brave/app/brave_command_ids.h"
-#include "brave/browser/ui/browser_dialogs.h"
-#include "brave/browser/ui/views/text_recognition_dialog_tracker.h"
-#include "brave/browser/ui/views/text_recognition_dialog_view.h"
-#include "brave/components/constants/brave_paths.h"
-#include "brave/ui/base/clipboard/test/privacy_capturing_test_clipboard.h"
+#include "crux/app/crux_command_ids.h"
+#include "crux/browser/ui/browser_dialogs.h"
+#include "crux/browser/ui/views/text_recognition_dialog_tracker.h"
+#include "crux/browser/ui/views/text_recognition_dialog_view.h"
+#include "crux/components/constants/crux_paths.h"
+#include "crux/ui/base/clipboard/test/privacy_capturing_test_clipboard.h"
 #include "chrome/browser/renderer_context_menu/render_view_context_menu_test_util.h"
 #include "chrome/browser/ui/browser_window/public/browser_window_interface.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
@@ -53,7 +53,7 @@ class TextRecognitionBrowserTest : public InProcessBrowserTest {
     content::SetupCrossSiteRedirector(embedded_test_server());
 
     base::FilePath test_data_dir;
-    base::PathService::Get(brave::DIR_TEST_DATA, &test_data_dir);
+    base::PathService::Get(crux::DIR_TEST_DATA, &test_data_dir);
     test_data_dir = test_data_dir.AppendASCII(kEmbeddedTestServerDirectory);
     embedded_test_server()->ServeFilesFromDirectory(test_data_dir);
 
@@ -92,7 +92,7 @@ class TextRecognitionBrowserTest : public InProcessBrowserTest {
     ASSERT_TRUE(dialog);
 
     // Early check - extracting could be done very quickly.
-    if (dialog->GetDisplayedTextForTesting() == u"brave") {
+    if (dialog->GetDisplayedTextForTesting() == u"crux") {
       return;
     }
 
@@ -100,10 +100,10 @@ class TextRecognitionBrowserTest : public InProcessBrowserTest {
     dialog->SetOnGetTextCallbackForTesting(
         future.GetCallback<const std::pair<bool, std::vector<std::string>>&>());
     const auto& [ok, texts] = future.Get();
-    // Test image has "brave" text.
+    // Test image has "crux" text.
     EXPECT_TRUE(ok);
     ASSERT_FALSE(texts.empty());
-    EXPECT_EQ("brave", texts[0]);
+    EXPECT_EQ("crux", texts[0]);
   }
 
   void OnGetImageForTextCopy(base::WeakPtr<content::WebContents> web_contents,
@@ -111,7 +111,7 @@ class TextRecognitionBrowserTest : public InProcessBrowserTest {
     if (!web_contents)
       return;
 
-    brave::ShowTextRecognitionDialog(web_contents.get(), image);
+    crux::ShowTextRecognitionDialog(web_contents.get(), image);
   }
 
   void WaitUntil(base::RepeatingCallback<bool()> condition) {
@@ -136,7 +136,7 @@ class TextRecognitionBrowserTest : public InProcessBrowserTest {
 
   GURL image_html_url_;
   std::unique_ptr<base::RunLoop> run_loop_;
-  std::optional<brave::ScopedPrivacyCapturingTestClipboard> clipboard_;
+  std::optional<crux::ScopedPrivacyCapturingTestClipboard> clipboard_;
 };
 
 IN_PROC_BROWSER_TEST_F(TextRecognitionBrowserTest, TextRecognitionTest) {

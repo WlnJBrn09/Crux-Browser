@@ -16,7 +16,7 @@ from http.client import HTTPConnection
 
 from lib.changelog import download_from_url
 from lib.github import GitHub
-from lib.helpers import BRAVE_REPO, get_release, retry_func
+from lib.helpers import CRUX_REPO, get_release, retry_func
 
 
 DEFAULT_SECTION_TITLE = 'Release Notes'
@@ -126,7 +126,7 @@ def extract_changelog_section(changelog_txt, version):
 
 def main():
     """
-    Download a Brave Browser or Brave Origin CHANGELOG.md file, extract the
+    Download a Crux Browser or Crux Origin CHANGELOG.md file, extract the
     release notes for the requested tag, and merge them into the matching
     GitHub release body.
 
@@ -166,8 +166,8 @@ def main():
         logging.error("Unable to locate release notes!")
         sys.exit(1)
 
-    # BRAVE_REPO is defined in lib/helpers.py
-    repo = GitHub(os.environ.get('GITHUB_TOKEN')).repos(BRAVE_REPO)
+    # CRUX_REPO is defined in lib/helpers.py
+    repo = GitHub(os.environ.get('GITHUB_TOKEN')).repos(CRUX_REPO)
     release = get_release(repo, tag, allow_published_release_updates=True)
     if release is None:
         logging.error("Release not found for tag: %s", tag)
@@ -216,7 +216,7 @@ def debug_requests_off():
 
 def parse_args():
     desc = (
-        "Parse Brave Browser or Brave Origin changelog and add markdown "
+        "Parse Crux Browser or Crux Origin changelog and add markdown "
         "to release notes for tag\n\nRequires the following ENVIRONMENT "
         "VARIABLES be set:\n\nGITHUB_TOKEN: GitHub token with permission "
         "to update the release body (draft or published). "
@@ -232,7 +232,7 @@ def parse_args():
         '-t',
         '--tag',
         help=(
-            'Brave version tag (allowed format: "v1.5.45" or '
+            'Crux version tag (allowed format: "v1.5.45" or '
             '"refs/tags/v1.5.45") (required)'
         ),
         required=True,
@@ -240,7 +240,7 @@ def parse_args():
     parser.add_argument(
         '-u',
         '--url',
-        help='URL for Brave Browser or Brave Origin CHANGELOG.md (required)',
+        help='URL for Crux Browser or Crux Origin CHANGELOG.md (required)',
         required=True,
     )
     parser.add_argument(

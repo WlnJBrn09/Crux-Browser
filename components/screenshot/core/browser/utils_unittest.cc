@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/screenshot/core/browser/utils.h"
+#include "crux/components/screenshot/core/browser/utils.h"
 
 #include <utility>
 #include <vector>
@@ -15,7 +15,7 @@ namespace screenshot {
 
 // Deliberately no base::DiscardableMemoryAllocator instance: ScaleDownBitmap()
 // must not depend on one, because iOS does not install one and CHECK-fails if
-// something asks for it (brave-core #35878).
+// something asks for it (crux-core #35878).
 TEST(ScreenshotUtilsUnitTest, ScaleDownBitmap) {
   // Oversized bitmaps are scaled to contain within 1024x768, preserving the
   // source aspect ratio, so only one dimension reaches the target.

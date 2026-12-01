@@ -11,7 +11,7 @@
 #include "base/files/file_util.h"
 #include "base/path_service.h"
 #include "base/threading/thread_restrictions.h"
-#include "brave/components/speedreader/rust/ffi/speedreader.h"
+#include "crux/components/speedreader/rust/ffi/speedreader.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
 namespace speedreader {
@@ -22,7 +22,7 @@ class SpeedreaderRewriterTestBase : public ::testing::Test {
     test_data_dir_ =
         base::PathService::CheckedGet(base::DIR_SRC_TEST_DATA_ROOT);
     test_data_dir_ =
-        test_data_dir_.AppendASCII("brave/test/data/speedreader/rewriter");
+        test_data_dir_.AppendASCII("crux/test/data/speedreader/rewriter");
     set_current_process_dir(test_data_dir_);
   }
 

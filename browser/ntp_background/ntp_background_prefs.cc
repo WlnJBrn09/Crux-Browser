@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/ntp_background/ntp_background_prefs.h"
+#include "crux/browser/ntp_background/ntp_background_prefs.h"
 
 #include <algorithm>
 #include <memory>
@@ -11,7 +11,7 @@
 
 #include "base/check.h"
 #include "base/values.h"
-#include "brave/components/constants/pref_names.h"
+#include "crux/components/constants/pref_names.h"
 #include "components/pref_registry/pref_registry_syncable.h"
 #include "components/prefs/pref_service.h"
 #include "components/prefs/scoped_user_pref_update.h"
@@ -25,8 +25,8 @@ constexpr char kSelectedValueKey[] = "selected_value";
 const char* TypeToString(NTPBackgroundPrefs::Type type) {
   // See class description for details.
   switch (type) {
-    case NTPBackgroundPrefs::Type::kBrave:
-      return "brave";
+    case NTPBackgroundPrefs::Type::kCrux:
+      return "crux";
     case NTPBackgroundPrefs::Type::kCustomImage:
       return "custom_image";
     case NTPBackgroundPrefs::Type::kColor:
@@ -36,8 +36,8 @@ const char* TypeToString(NTPBackgroundPrefs::Type type) {
 
 NTPBackgroundPrefs::Type StringToType(const std::string& type_string) {
   // See class description for details.
-  if (type_string == "brave") {
-    return NTPBackgroundPrefs::Type::kBrave;
+  if (type_string == "crux") {
+    return NTPBackgroundPrefs::Type::kCrux;
   }
   if (type_string == "custom_image") {
     return NTPBackgroundPrefs::Type::kCustomImage;
@@ -47,7 +47,7 @@ NTPBackgroundPrefs::Type StringToType(const std::string& type_string) {
   }
 
   // This shouldn't occur normally, but is possible if prefs are corrupted.
-  return NTPBackgroundPrefs::Type::kBrave;
+  return NTPBackgroundPrefs::Type::kCrux;
 }
 
 }  // namespace
@@ -61,7 +61,7 @@ NTPBackgroundPrefs::~NTPBackgroundPrefs() = default;
 void NTPBackgroundPrefs::RegisterPref(
     user_prefs::PrefRegistrySyncable* registry) {
   base::DictValue dict;
-  dict.Set(kTypeKey, TypeToString(Type::kBrave));
+  dict.Set(kTypeKey, TypeToString(Type::kCrux));
   dict.Set(kRandomKey, false);
   dict.Set(kSelectedValueKey, "");
   registry->RegisterDictionaryPref(kPrefName, std::move(dict));
@@ -96,8 +96,8 @@ void NTPBackgroundPrefs::SetType(Type type) {
   update->Set(kTypeKey, TypeToString(type));
 }
 
-bool NTPBackgroundPrefs::IsBraveType() const {
-  return GetType() == Type::kBrave;
+bool NTPBackgroundPrefs::IsCruxType() const {
+  return GetType() == Type::kCrux;
 }
 
 bool NTPBackgroundPrefs::IsCustomImageType() const {
@@ -111,7 +111,7 @@ bool NTPBackgroundPrefs::IsColorType() const {
 bool NTPBackgroundPrefs::ShouldUseRandomValue() const {
   const auto* value = GetPrefValue();
   auto optional_bool = value->FindBool(kRandomKey);
-  return optional_bool.value_or(IsBraveType());
+  return optional_bool.value_or(IsCruxType());
 }
 
 void NTPBackgroundPrefs::SetShouldUseRandomValue(bool random) {

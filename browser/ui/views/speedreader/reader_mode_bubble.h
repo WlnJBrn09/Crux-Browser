@@ -3,11 +3,11 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BROWSER_UI_VIEWS_SPEEDREADER_READER_MODE_BUBBLE_H_
-#define BRAVE_BROWSER_UI_VIEWS_SPEEDREADER_READER_MODE_BUBBLE_H_
+#ifndef CRUX_BROWSER_UI_VIEWS_SPEEDREADER_READER_MODE_BUBBLE_H_
+#define CRUX_BROWSER_UI_VIEWS_SPEEDREADER_READER_MODE_BUBBLE_H_
 
 #include "base/memory/raw_ptr.h"
-#include "brave/browser/ui/speedreader/speedreader_bubble_view.h"
+#include "crux/browser/ui/speedreader/speedreader_bubble_view.h"
 #include "chrome/browser/ui/views/location_bar/location_bar_bubble_delegate_view.h"
 #include "ui/base/metadata/metadata_header_macros.h"
 
@@ -68,4 +68,4 @@ class ReaderModeBubble : public SpeedreaderBubbleView,
 
 }  // namespace speedreader
 
-#endif  // BRAVE_BROWSER_UI_VIEWS_SPEEDREADER_READER_MODE_BUBBLE_H_
+#endif  // CRUX_BROWSER_UI_VIEWS_SPEEDREADER_READER_MODE_BUBBLE_H_

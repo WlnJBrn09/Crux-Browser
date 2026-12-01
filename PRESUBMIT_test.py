@@ -9,11 +9,11 @@ import sys
 import unittest
 
 # Append paths needed to import presubmit modules and shared test mocks.
-BRAVE_PATH = PurePath(__file__).parent
-CHROMIUM_SRC_PATH = BRAVE_PATH.parent
-sys.path.append(str(BRAVE_PATH / 'script'))
+CRUX_PATH = PurePath(__file__).parent
+CHROMIUM_SRC_PATH = CRUX_PATH.parent
+sys.path.append(str(CRUX_PATH / 'script'))
 sys.path.append(str(CHROMIUM_SRC_PATH))
-sys.path.append(str(BRAVE_PATH / 'vendor' / 'depot_tools'))
+sys.path.append(str(CRUX_PATH / 'vendor' / 'depot_tools'))
 
 import PRESUBMIT  # noqa: E402
 
@@ -25,8 +25,8 @@ class CheckTypeScriptSuppressionsHaveReasonsTest(unittest.TestCase):
     def testFlagsSuppressionsWithoutReason(self):
         input_api = MockInputApi()
         input_api.files = [
-            MockAffectedFile('brave/foo.ts', ['// @ts-expect-error']),
-            MockAffectedFile('brave/bar.tsx', ['// @ts-ignore']),
+            MockAffectedFile('crux/foo.ts', ['// @ts-expect-error']),
+            MockAffectedFile('crux/bar.tsx', ['// @ts-ignore']),
         ]
 
         errors = PRESUBMIT.CheckTypeScriptSuppressionsHaveReasons(
@@ -35,14 +35,14 @@ class CheckTypeScriptSuppressionsHaveReasonsTest(unittest.TestCase):
 
         self.assertEqual(1, len(errors))
         self.assertEqual(2, len(errors[0].items))
-        self.assertIn('brave/foo.ts:1: // @ts-expect-error', errors[0].items)
-        self.assertIn('brave/bar.tsx:1: // @ts-ignore', errors[0].items)
+        self.assertIn('crux/foo.ts:1: // @ts-expect-error', errors[0].items)
+        self.assertIn('crux/bar.tsx:1: // @ts-ignore', errors[0].items)
 
     def testAllowsSuppressionsWithReason(self):
         input_api = MockInputApi()
         input_api.files = [
             MockAffectedFile(
-                'brave/foo.ts',
+                'crux/foo.ts',
                 ['// @ts-expect-error: This will be fixed in v148.'],
             ),
         ]
@@ -57,7 +57,7 @@ class CheckTypeScriptSuppressionsHaveReasonsTest(unittest.TestCase):
         input_api = MockInputApi()
         input_api.files = [
             MockAffectedFile(
-                'brave/bar.tsx',
+                'crux/bar.tsx',
                 ['// @ts-ignore because upstream typing is incorrect'],
             ),
         ]
@@ -72,7 +72,7 @@ class CheckTypeScriptSuppressionsHaveReasonsTest(unittest.TestCase):
         )
         self.assertEqual(1, len(errors[0].items))
         self.assertIn(
-            'brave/bar.tsx:1: // @ts-ignore because upstream typing is '
+            'crux/bar.tsx:1: // @ts-ignore because upstream typing is '
             'incorrect',
             errors[0].items,
         )
@@ -80,7 +80,7 @@ class CheckTypeScriptSuppressionsHaveReasonsTest(unittest.TestCase):
     def testIgnoresNonTargetExtensions(self):
         input_api = MockInputApi()
         input_api.files = [
-            MockAffectedFile('brave/foo.jsx', ['// @ts-expect-error']),
+            MockAffectedFile('crux/foo.jsx', ['// @ts-expect-error']),
         ]
 
         errors = PRESUBMIT.CheckTypeScriptSuppressionsHaveReasons(
@@ -92,7 +92,7 @@ class CheckTypeScriptSuppressionsHaveReasonsTest(unittest.TestCase):
     def testIgnoresUnknownTsSuppressionAnnotations(self):
         input_api = MockInputApi()
         input_api.files = [
-            MockAffectedFile('brave/foo.ts', ['// @ts-ignore-error']),
+            MockAffectedFile('crux/foo.ts', ['// @ts-ignore-error']),
         ]
 
         errors = PRESUBMIT.CheckTypeScriptSuppressionsHaveReasons(
@@ -107,7 +107,7 @@ class CheckJson5ParseErrorsTest(unittest.TestCase):
         input_api = MockInputApi()
         input_api.files = [
             MockAffectedFile(
-                'brave/build/mappings.json5',
+                'crux/build/mappings.json5',
                 [
                     '// libc++ private headers -> public facades',
                     '{',
@@ -128,7 +128,7 @@ class CheckJson5ParseErrorsTest(unittest.TestCase):
         input_api = MockInputApi()
         input_api.files = [
             MockAffectedFile(
-                'brave/build/broken.json5',
+                'crux/build/broken.json5',
                 [
                     '{',
                     '  "key": "value"',
@@ -142,16 +142,16 @@ class CheckJson5ParseErrorsTest(unittest.TestCase):
 
         self.assertEqual(1, len(errors))
         self.assertIn(
-            'brave/build/broken.json5 could not be parsed', errors[0].message
+            'crux/build/broken.json5 could not be parsed', errors[0].message
         )
 
     def testIgnoresNonJson5Files(self):
         input_api = MockInputApi()
         input_api.files = [
             MockAffectedFile(
-                'brave/build/mappings.json', ['{ "not-json5": true,, }']
+                'crux/build/mappings.json', ['{ "not-json5": true,, }']
             ),
-            MockAffectedFile('brave/foo.ts', ['const x = 1;']),
+            MockAffectedFile('crux/foo.ts', ['const x = 1;']),
         ]
 
         errors = PRESUBMIT.CheckJson5ParseErrors(input_api, MockOutputApi())
@@ -161,7 +161,7 @@ class CheckJson5ParseErrorsTest(unittest.TestCase):
     def testIgnoresDeletedFiles(self):
         input_api = MockInputApi()
         input_api.files = [
-            MockAffectedFile('brave/build/deleted.json5', [], action='D'),
+            MockAffectedFile('crux/build/deleted.json5', [], action='D'),
         ]
 
         errors = PRESUBMIT.CheckJson5ParseErrors(input_api, MockOutputApi())
@@ -174,7 +174,7 @@ class CheckNoCommittedSecretsFilesTest(unittest.TestCase):
         input_api = MockInputApi()
         input_api.files = [
             MockAffectedFile(
-                'out/linux-x64-asan-brave/secrets.gni',
+                'out/linux-x64-asan-crux/secrets.gni',
                 ['fake_secret_key = "abc123"'],
             ),
         ]
@@ -190,7 +190,7 @@ class CheckNoCommittedSecretsFilesTest(unittest.TestCase):
         input_api = MockInputApi()
         input_api.files = [
             MockAffectedFile(
-                'brave/build/args/brave_defaults.gni', ['is_asan = true']
+                'crux/build/args/crux_defaults.gni', ['is_asan = true']
             ),
         ]
 
@@ -204,7 +204,7 @@ class CheckNoCommittedSecretsFilesTest(unittest.TestCase):
         input_api = MockInputApi()
         input_api.files = [
             MockAffectedFile(
-                'out/linux-x64-asan-brave/secrets.gni', [], action='D'
+                'out/linux-x64-asan-crux/secrets.gni', [], action='D'
             ),
         ]
 
@@ -218,7 +218,7 @@ class CheckNoCommittedSecretsFilesTest(unittest.TestCase):
 class CheckTodoBugReferencesTest(unittest.TestCase):
     def _Check(self, line):
         input_api = MockInputApi()
-        input_api.files = [MockAffectedFile('brave/foo.cc', [line])]
+        input_api.files = [MockAffectedFile('crux/foo.cc', [line])]
         # CheckTodoBugReferences is wrapped by @override_check, which injects
         # the _original_check argument at runtime; pylint can't see that.
         # pylint: disable=no-value-for-parameter
@@ -235,13 +235,13 @@ class CheckTodoBugReferencesTest(unittest.TestCase):
         line = '// TODO(github.com/brave/brave-browser/issues/123): fix this'
         self.assertEqual([], self._Check(line))
 
-    def testAllowsBraveDevBugLink(self):
+    def testAllowsCruxDevBugLink(self):
         self.assertEqual([], self._Check('// TODO(brave.dev/bug/55738): fix'))
 
-    def testAllowsBraveDevShortBugLink(self):
+    def testAllowsCruxDevShortBugLink(self):
         self.assertEqual([], self._Check('// TODO(brave.dev/b/55738): fix'))
 
-    def testAllowsBraveDevBugLinkWithScheme(self):
+    def testAllowsCruxDevBugLinkWithScheme(self):
         line = '// TODO(https://brave.dev/bug/55738): fix this'
         self.assertEqual([], self._Check(line))
 
@@ -250,9 +250,9 @@ class CheckTodoBugReferencesTest(unittest.TestCase):
 
         self.assertEqual(1, len(warnings))
         self.assertEqual(1, len(warnings[0].items))
-        self.assertIn('brave/foo.cc:1', warnings[0].items[0])
+        self.assertIn('crux/foo.cc:1', warnings[0].items[0])
 
-    def testFlagsBraveDevLinkWithoutId(self):
+    def testFlagsCruxDevLinkWithoutId(self):
         self.assertEqual(1, len(self._Check('// TODO(brave.dev/bug/): fix')))
 
     def testIgnoresLinesWithoutTodo(self):

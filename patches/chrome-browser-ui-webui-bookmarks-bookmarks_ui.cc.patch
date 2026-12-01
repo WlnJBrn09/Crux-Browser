@@ -1,5 +1,5 @@
 diff --git a/chrome/browser/ui/webui/bookmarks/bookmarks_ui.cc b/chrome/browser/ui/webui/bookmarks/bookmarks_ui.cc
-index bdd0ef34455c71ae60644e8f86ac74aeb1793fd9..3a42ef76f2c53dff904755bb68bacc199c5767b4 100644
+index bdd0ef34455c71ae60644e8f86ac74aeb1793fd9..5ca62e92b3b70d82564925ca145f4af8e7c24da6 100644
 --- a/chrome/browser/ui/webui/bookmarks/bookmarks_ui.cc
 +++ b/chrome/browser/ui/webui/bookmarks/bookmarks_ui.cc
 @@ -79,7 +79,7 @@ content::WebUIDataSource* CreateAndAddBookmarksUIHTMLSource(Profile* profile) {
@@ -7,7 +7,7 @@ index bdd0ef34455c71ae60644e8f86ac74aeb1793fd9..3a42ef76f2c53dff904755bb68bacc19
        {"editDialogNameInput", IDS_BOOKMARK_MANAGER_NAME_INPUT_PLACE_HOLDER},
        {"editDialogUrlInput", IDS_BOOKMARK_MANAGER_URL_INPUT_PLACE_HOLDER},
 -      {"emptyList", IDS_BOOKMARK_MANAGER_EMPTY_LIST},
-+      {"emptyList", IDS_BRAVE_BOOKMARK_MANAGER_EMPTY_LIST},
++      {"emptyList", IDS_CRUX_BOOKMARK_MANAGER_EMPTY_LIST},
        {"emptyUnmodifiableList", IDS_BOOKMARK_MANAGER_EMPTY_UNMODIFIABLE_LIST},
        {"folderLabel", IDS_BOOKMARK_MANAGER_FOLDER_LABEL},
        {"importBegan", IDS_BOOKMARK_MANAGER_MENU_IMPORT_BEGAN},

@@ -13,7 +13,7 @@ substitutions:
     preempt_function_impl:
       function_name: SmartRestartPolicy::CanZeroWindowRestartProceed
       code: |-
-        if (IsSmartRestartBlockedByBrave()) {
+        if (IsSmartRestartBlockedByCrux()) {
           return false;
         }
 
@@ -25,6 +25,6 @@ substitutions:
     preempt_function_impl:
       function_name: SmartRestartPolicy::CanLockScreenRestartProceed
       code: |-
-        if (IsSmartRestartBlockedByBrave()) {
+        if (IsSmartRestartBlockedByCrux()) {
           return ExtendedExecutionOutcome::kBlockedByPolicy;
         }

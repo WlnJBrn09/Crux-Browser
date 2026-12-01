@@ -3,12 +3,12 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_UI_WEBUI_LOCAL_AI_ON_DEVICE_SPEECH_RECOGNITION_WORKER_UI_H_
-#define BRAVE_BROWSER_UI_WEBUI_LOCAL_AI_ON_DEVICE_SPEECH_RECOGNITION_WORKER_UI_H_
+#ifndef CRUX_BROWSER_UI_WEBUI_LOCAL_AI_ON_DEVICE_SPEECH_RECOGNITION_WORKER_UI_H_
+#define CRUX_BROWSER_UI_WEBUI_LOCAL_AI_ON_DEVICE_SPEECH_RECOGNITION_WORKER_UI_H_
 
 #include <memory>
 
-#include "brave/components/local_ai/core/on_device_speech_recognition.mojom-forward.h"
+#include "crux/components/local_ai/core/on_device_speech_recognition.mojom-forward.h"
 #include "content/public/browser/webui_config.h"
 #include "mojo/public/cpp/bindings/pending_receiver.h"
 #include "ui/webui/mojo_web_ui_controller.h"
@@ -58,4 +58,4 @@ class UntrustedOnDeviceSpeechRecognitionWorkerUIConfig
 
 }  // namespace local_ai
 
-#endif  // BRAVE_BROWSER_UI_WEBUI_LOCAL_AI_ON_DEVICE_SPEECH_RECOGNITION_WORKER_UI_H_
+#endif  // CRUX_BROWSER_UI_WEBUI_LOCAL_AI_ON_DEVICE_SPEECH_RECOGNITION_WORKER_UI_H_

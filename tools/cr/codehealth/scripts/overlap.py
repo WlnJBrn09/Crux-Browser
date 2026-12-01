@@ -3,9 +3,9 @@
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Lists the upstream files Brave overrides that a range touches, by file.
+"""Lists the upstream files Crux overrides that a range touches, by file.
 
-Each overridden file is printed once, with how Brave overrides it and the
+Each overridden file is printed once, with how Crux overrides it and the
 range commits touching it, so that each override is read once against all of
 them. Files are grouped by top-level directory, to split the list across
 reviewers. Build files, flag metadata, histograms and strings are left out.
@@ -22,7 +22,7 @@ from collections import defaultdict
 
 import _boot  # noqa: F401  -- adds tools/cr to sys.path
 import repository
-from knowledge_base import brave_tree
+from knowledge_base import crux_tree
 
 _NOISE = (
     'BUILD.gn',
@@ -59,7 +59,7 @@ def net_zero(log: str, abbrev: int = 12) -> set[str]:
 
 
 class OverrideIndex:
-    """The upstream files Brave overrides, with how it overrides each."""
+    """The upstream files Crux overrides, with how it overrides each."""
 
     def __init__(self, kinds: dict[str, set[str]]):
         self._kinds = kinds
@@ -127,7 +127,7 @@ def main() -> int:
     bodies = repository.chromium.run_git(
         'log', '--format=%H%x00%b%x01', args.range, no_trim=True
     )
-    index = OverrideIndex(brave_tree().overridden)
+    index = OverrideIndex(crux_tree().overridden)
     print(index.format(index.touched(log, args.kind, net_zero(bodies))))
     return 0
 

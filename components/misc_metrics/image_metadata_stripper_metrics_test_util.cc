@@ -3,10 +3,10 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/misc_metrics/image_metadata_stripper_metrics_test_util.h"
+#include "crux/components/misc_metrics/image_metadata_stripper_metrics_test_util.h"
 
 #include "base/values.h"
-#include "brave/components/misc_metrics/image_metadata_stripper_metrics.h"
+#include "crux/components/misc_metrics/image_metadata_stripper_metrics.h"
 #include "components/prefs/pref_service.h"
 
 namespace misc_metrics {

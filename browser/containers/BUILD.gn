@@ -3,7 +3,7 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-import("//brave/components/containers/buildflags/buildflags.gni")
+import("//crux/components/containers/buildflags/buildflags.gni")
 
 assert(enable_containers)
 
@@ -22,9 +22,9 @@ source_set("containers") {
   ]
 
   deps = [
-    "//brave/components/containers/content/browser",
-    "//brave/components/containers/core/browser",
-    "//brave/components/containers/core/common",
+    "//crux/components/containers/content/browser",
+    "//crux/components/containers/core/browser",
+    "//crux/components/containers/core/common",
     "//chrome/browser/profiles:profile",
     "//chrome/browser/ui/tab_contents",
     "//chrome/browser/ui/tabs",
@@ -44,10 +44,10 @@ source_set("navigator") {
 
   deps = [
     ":containers",
-    "//brave/components/containers/content/browser",
-    "//brave/components/containers/core/browser",
-    "//brave/components/containers/core/common",
-    "//brave/components/containers/core/mojom",
+    "//crux/components/containers/content/browser",
+    "//crux/components/containers/core/browser",
+    "//crux/components/containers/core/common",
+    "//crux/components/containers/core/mojom",
     "//chrome/browser/profiles:profile",
     "//chrome/browser/ui:browser_tabstrip",
     "//chrome/browser/ui/browser_window",
@@ -64,16 +64,16 @@ source_set("browser_tests") {
 
   deps = [
     ":containers",
-    "//brave/app:brave_generated_resources_grit_grit",
-    "//brave/browser/browsing_data:clear_browsing_data",
-    "//brave/browser/ui",
-    "//brave/browser/ui:brave_tab_prefs",
-    "//brave/components/containers/content/browser",
-    "//brave/components/containers/core/browser",
-    "//brave/components/containers/core/browser:test_support",
-    "//brave/components/containers/core/common:features",
-    "//brave/components/containers/core/common:switches",
-    "//brave/components/containers/core/mojom",
+    "//crux/app:crux_generated_resources_grit_grit",
+    "//crux/browser/browsing_data:clear_browsing_data",
+    "//crux/browser/ui",
+    "//crux/browser/ui:crux_tab_prefs",
+    "//crux/components/containers/content/browser",
+    "//crux/components/containers/core/browser",
+    "//crux/components/containers/core/browser:test_support",
+    "//crux/components/containers/core/common:features",
+    "//crux/components/containers/core/common:switches",
+    "//crux/components/containers/core/mojom",
     "//chrome/browser",
     "//chrome/browser/browsing_data:constants",
     "//chrome/browser/prefs:util",
@@ -111,11 +111,11 @@ source_set("unit_tests") {
 
   deps = [
     ":containers",
-    "//brave/components/containers/content/browser",
-    "//brave/components/containers/core/browser",
-    "//brave/components/containers/core/browser:test_support",
-    "//brave/components/containers/core/common:features",
-    "//brave/components/containers/core/mojom",
+    "//crux/components/containers/content/browser",
+    "//crux/components/containers/core/browser",
+    "//crux/components/containers/core/browser:test_support",
+    "//crux/components/containers/core/common:features",
+    "//crux/components/containers/core/mojom",
     "//chrome/browser",
     "//chrome/browser/ui/browser_window",
     "//chrome/test:test_support",

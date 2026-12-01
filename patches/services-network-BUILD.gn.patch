@@ -1,12 +1,12 @@
 diff --git a/services/network/BUILD.gn b/services/network/BUILD.gn
-index ebc6e1788b7a39f75e91842042778a6de4f87965..7f521ddd8c47b984f2df21bcbfa7e9445cc15c92 100644
+index ebc6e1788b7a39f75e91842042778a6de4f87965..c5452131de391eca41d10c206d2169751b1a6f95 100644
 --- a/services/network/BUILD.gn
 +++ b/services/network/BUILD.gn
 @@ -2,6 +2,7 @@
  # Use of this source code is governed by a BSD-style license that can be
  # found in the LICENSE file.
  
-+import("//brave/services/network/sources.gni")
++import("//crux/services/network/sources.gni")
  import("//build/config/features.gni")
  import("//components/vrp_flags/features.gni")
  import("//mojo/public/tools/bindings/mojom.gni")
@@ -14,7 +14,7 @@ index ebc6e1788b7a39f75e91842042778a6de4f87965..7f521ddd8c47b984f2df21bcbfa7e944
      "//third_party/zstd:decompress",
      "//url",
    ]
-+  deps += brave_services_network_deps
++  deps += crux_services_network_deps
  
    if (is_linux || is_chromeos) {
      deps += [

@@ -205,7 +205,7 @@ class EreEscapeTest(unittest.TestCase):
 
 
 class RunTest(unittest.TestCase):
-    """A Chromium repository with a sub-repository, two tags, and Brave
+    """A Chromium repository with a sub-repository, two tags, and Crux
     overrides inlined by patches."""
 
     @staticmethod
@@ -254,7 +254,7 @@ class RunTest(unittest.TestCase):
         self.addCleanup(stack.close)
         root = Path(stack.enter_context(tempfile.TemporaryDirectory()))
         self._chromium = chromium = root / 'src'
-        brave = root / 'brave'
+        crux = root / 'crux'
         chromium.mkdir()
         self._git(chromium, 'init', '-q', '-b', 'main')
         sub = chromium / 'third_party/sub'
@@ -305,7 +305,7 @@ class RunTest(unittest.TestCase):
             'PRESUBMIT.py': "assert 'never inlined' in x\n",
         }
         for path, text in overrides.items():
-            self._write(brave / 'chromium_src' / path, text)
+            self._write(crux / 'chromium_src' / path, text)
         for patch, path in (
             ('tools-a-compile.py.patch', 'tools/a/compile.py'),
             ('tools-a-same.py.patch', 'tools/a/same.py'),
@@ -313,12 +313,12 @@ class RunTest(unittest.TestCase):
             ('third_party/sub/x-y.py.patch', 'x/y.py'),
         ):
             self._write(
-                brave / 'patches' / patch,
+                crux / 'patches' / patch,
                 f'diff --git a/{path} b/{path}\n'
                 '+inline_chromium_src_override(globals(), locals())\n',
             )
-        (brave / 'rewrite').mkdir()
-        for name, path in (('chromium', chromium), ('brave', brave)):
+        (crux / 'rewrite').mkdir()
+        for name, path in (('chromium', chromium), ('crux', crux)):
             self.enterContext(
                 mock.patch.object(
                     python_reach.repository, name, SimpleNamespace(root=path)

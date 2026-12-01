@@ -9,7 +9,7 @@ source_set("unit_tests") {
   testonly = true
   sources = []
   if (enable_captive_portal_detection) {
-    sources += [ "brave_captive_portal_service_unittest.cc" ]
+    sources += [ "crux_captive_portal_service_unittest.cc" ]
   }
   deps = [
     "//base",

@@ -4,7 +4,7 @@ rubric: defaults
 severity: regression
 ---
 
-**Rule.** Brave's other feature lists follow upstream: the origin-trial
+**Rule.** Crux's other feature lists follow upstream: the origin-trial
 blocklist in
 `chromium_src/third_party/blink/common/origin_trials/origin_trials.cc` and the
 Android `GlicEnabling.java` list.
@@ -14,4 +14,4 @@ points, and silently keeps renamed ones.
 
 **How to check.** The candidates change origin trial names in
 `runtime_enabled_features.json5` or the trial code, and `GlicEnabling.java`.
-Diff the names against Brave's lists.
+Diff the names against Crux's lists.

@@ -3,8 +3,8 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#ifndef BRAVE_BASE_PROCESS_PROCESS_LAUNCHER_H_
-#define BRAVE_BASE_PROCESS_PROCESS_LAUNCHER_H_
+#ifndef CRUX_BASE_PROCESS_PROCESS_LAUNCHER_H_
+#define CRUX_BASE_PROCESS_PROCESS_LAUNCHER_H_
 
 #include <optional>
 #include <string>
@@ -12,7 +12,7 @@
 #include "base/process/launch.h"
 #include "base/process/process.h"
 
-namespace brave {
+namespace crux {
 class ProcessLauncher {
   ProcessLauncher();
   ~ProcessLauncher();
@@ -27,6 +27,6 @@ class ProcessLauncher {
                                                   int timeout_sec);
 };
 
-}  // namespace brave
+}  // namespace crux
 
-#endif  // BRAVE_BASE_PROCESS_PROCESS_LAUNCHER_H_
+#endif  // CRUX_BASE_PROCESS_PROCESS_LAUNCHER_H_

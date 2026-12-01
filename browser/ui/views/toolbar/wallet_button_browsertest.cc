@@ -3,10 +3,10 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/views/toolbar/wallet_button.h"
+#include "crux/browser/ui/views/toolbar/wallet_button.h"
 
 #include "base/test/run_until.h"
-#include "brave/browser/brave_wallet/brave_wallet_tab_helper.h"
+#include "crux/browser/crux_wallet/crux_wallet_tab_helper.h"
 #include "chrome/browser/picture_in_picture/picture_in_picture_occlusion_tracker.h"
 #include "chrome/browser/picture_in_picture/picture_in_picture_window_manager.h"
 #include "chrome/browser/ui/tabs/tab_strip_model.h"
@@ -25,14 +25,14 @@ ui::MouseEvent GetDummyEvent() {
 }
 }  // namespace
 
-namespace brave_wallet {
+namespace crux_wallet {
 
 class WalletButtonButtonBrowserTest : public InProcessBrowserTest {
  public:
   WalletButton* wallet_button() { return WalletButton::From(browser()); }
 };
 
-// Regression test: SetBraveButtonFlexBehavior previously used the two-argument
+// Regression test: SetCruxButtonFlexBehavior previously used the two-argument
 // FlexSpecification constructor which applies kPreferredSnapToZero to both the
 // width and height axes. When the wallet badge image is shown its preferred
 // height exceeds the toolbar's cross-axis budget, causing height to snap to
@@ -77,7 +77,7 @@ IN_PROC_BROWSER_TEST_F(WalletButtonButtonBrowserTest,
   auto* widget = wallet_button()->GetBubbleWidgetForTesting();
   ASSERT_TRUE(widget);
   auto* web_contents =
-      brave_wallet::BraveWalletTabHelper::From(
+      crux_wallet::CruxWalletTabHelper::From(
           tabs::TabInterface::MaybeGetFromContents(
               browser()->tab_strip_model()->GetActiveWebContents()))
           ->GetBubbleWebContentsForTesting();
@@ -122,4 +122,4 @@ IN_PROC_BROWSER_TEST_F(WalletButtonBrowserUITest, InvokeUi_default) {
   ShowAndVerifyUi();
 }
 
-}  // namespace brave_wallet
+}  // namespace crux_wallet

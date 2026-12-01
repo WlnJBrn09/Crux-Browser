@@ -3,10 +3,10 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/browser/search_engines/tor_window_search_engine_provider_service.h"
+#include "crux/browser/search_engines/tor_window_search_engine_provider_service.h"
 
 #include "base/check.h"
-#include "brave/components/search_engines/brave_prepopulated_engines.h"
+#include "crux/components/search_engines/crux_prepopulated_engines.h"
 #include "chrome/browser/profiles/profile.h"
 #include "components/prefs/pref_service.h"
 #include "components/search_engines/search_engines_pref_names.h"
@@ -20,7 +20,7 @@ TorWindowSearchEngineProviderService::TorWindowSearchEngineProviderService(
   DCHECK(otr_profile->IsTor());
 
   auto provider_data = TemplateURLDataFromPrepopulatedEngine(
-      TemplateURLPrepopulateData::brave_search_tor);
+      TemplateURLPrepopulateData::crux_search_tor);
   default_template_url_for_tor_ = std::make_unique<TemplateURL>(*provider_data);
 }
 

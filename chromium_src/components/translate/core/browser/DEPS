@@ -1,5 +1,5 @@
 include_rules = [
-  "+brave/components/constants",
-  "+brave/components/translate/core/common",
-  "+components/grit/brave_components_resources.h",
+  "+crux/components/constants",
+  "+crux/components/translate/core/common",
+  "+components/grit/crux_components_resources.h",
 ]

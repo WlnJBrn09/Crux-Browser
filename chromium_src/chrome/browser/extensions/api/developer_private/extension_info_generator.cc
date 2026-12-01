@@ -3,7 +3,7 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/common/extensions/api/developer_private.h"
 #include "chrome/grit/generated_resources.h"
 #include "extensions/browser/extensions_browser_client.h"
@@ -21,15 +21,15 @@ void ProcessKnownMV2Extensions(
   }
   if (extensions_mv2::IsKnownWebStoreHostedExtension(info.id)) {
     // Suppress mv2 messages for known extensions (which are being replaced with
-    // brave-hosted versions) on brave://extensions
+    // crux-hosted versions) on crux://extensions
     info.is_affected_by_mv2_deprecation = false;
     info.disable_reasons.unsupported_manifest_version = false;
   }
 }
 
-int BraveGetMalwareBlocklistText(const extensions::ExtensionId& id) {
+int CruxGetMalwareBlocklistText(const extensions::ExtensionId& id) {
   return extensions::ExtensionsBrowserClient::Get()->IsMalwareBlocklisted(id)
-             ? IDS_BRAVE_EXTENSIONS_BLOCKLISTED_MALWARE
+             ? IDS_CRUX_EXTENSIONS_BLOCKLISTED_MALWARE
              : IDS_EXTENSIONS_BLOCKLISTED_MALWARE;
 }
 

@@ -3,18 +3,18 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-#include "brave/components/url_sanitizer/core/browser/url_sanitizer_component_installer.h"
+#include "crux/components/url_sanitizer/core/browser/url_sanitizer_component_installer.h"
 
 #include <utility>
 
 #include "base/command_line.h"
 #include "base/functional/bind.h"
 #include "base/task/thread_pool.h"
-#include "brave/components/brave_component_updater/browser/dat_file_util.h"
-#include "brave/components/brave_component_updater/browser/local_data_files_service.h"
+#include "crux/components/crux_component_updater/browser/dat_file_util.h"
+#include "crux/components/crux_component_updater/browser/local_data_files_service.h"
 
-using brave_component_updater::LocalDataFilesObserver;
-using brave_component_updater::LocalDataFilesService;
+using crux_component_updater::LocalDataFilesObserver;
+using crux_component_updater::LocalDataFilesService;
 
 namespace {
 constexpr const char kCleanURLsConfigFileVersion[] = "1";
@@ -22,19 +22,19 @@ constexpr const char kCleanURLsConfigFile[] = "clean-urls.json";
 constexpr const char kCleanURLsPermissionsConfigFile[] =
     "clean-urls-permissions.json";
 
-brave::URLSanitizerComponentInstaller::RawConfig LoadRawConfig(
+crux::URLSanitizerComponentInstaller::RawConfig LoadRawConfig(
     const base::FilePath& resource_dir) {
-  brave::URLSanitizerComponentInstaller::RawConfig config;
-  config.matchers = brave_component_updater::GetDATFileAsString(
+  crux::URLSanitizerComponentInstaller::RawConfig config;
+  config.matchers = crux_component_updater::GetDATFileAsString(
       resource_dir.AppendASCII(kCleanURLsConfigFile));
-  config.permissions = brave_component_updater::GetDATFileAsString(
+  config.permissions = crux_component_updater::GetDATFileAsString(
       resource_dir.AppendASCII(kCleanURLsPermissionsConfigFile));
   return config;
 }
 
 }  // namespace
 
-namespace brave {
+namespace crux {
 
 URLSanitizerComponentInstaller::RawConfig::RawConfig() = default;
 URLSanitizerComponentInstaller::RawConfig::RawConfig(const RawConfig&) =
@@ -86,4 +86,4 @@ void URLSanitizerComponentInstaller::OnComponentReady(
   LoadDirectlyFromResourcePath();
 }
 
-}  // namespace brave
+}  // namespace crux

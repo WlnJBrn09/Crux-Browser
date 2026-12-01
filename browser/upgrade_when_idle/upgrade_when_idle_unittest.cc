@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/upgrade_when_idle/upgrade_when_idle.h"
+#include "crux/browser/upgrade_when_idle/upgrade_when_idle.h"
 
 #include <initializer_list>
 #include <memory>
@@ -15,7 +15,7 @@
 #include "base/test/test_future.h"
 #include "base/time/time.h"
 #include "base/values.h"
-#include "brave/components/ai_chat/core/common/buildflags/buildflags.h"
+#include "crux/components/ai_chat/core/common/buildflags/buildflags.h"
 #include "chrome/browser/first_run/scoped_relaunch_chrome_browser_override.h"
 #include "chrome/browser/first_run/upgrade_util.h"
 #include "chrome/browser/profiles/profile_manager.h"
@@ -29,7 +29,7 @@
 #include "testing/gtest/include/gtest/gtest.h"
 #include "ui/base/idle/scoped_set_idle_state.h"
 
-namespace brave {
+namespace crux {
 
 namespace {
 
@@ -170,8 +170,8 @@ TEST_F(UpgradeWhenIdleTest, NoUpgradeWhenDeleteSiteSettingsOnExit) {
 }
 
 #if BUILDFLAG(ENABLE_AI_CHAT)
-TEST_F(UpgradeWhenIdleTest, NoUpgradeWhenDeleteBraveLeoHistoryOnExit) {
-  SetPref(browsing_data::prefs::kDeleteBraveLeoHistoryOnExit);
+TEST_F(UpgradeWhenIdleTest, NoUpgradeWhenDeleteCruxLeoHistoryOnExit) {
+  SetPref(browsing_data::prefs::kDeleteCruxLeoHistoryOnExit);
   RunImplementation(ui::IDLE_STATE_IDLE, /*expect_upgrade=*/false);
 }
 #endif  // BUILDFLAG(ENABLE_AI_CHAT)
@@ -182,4 +182,4 @@ TEST_F(UpgradeWhenIdleTest, NoUpgradeWhenClearBrowsingDataOnExitList) {
   RunImplementation(ui::IDLE_STATE_IDLE, /*expect_upgrade=*/false);
 }
 
-}  // namespace brave
+}  // namespace crux

@@ -9,7 +9,7 @@ substitutions:
 
       Upstream's test helper composes the directory from the company short
       name. The updater uses the keystone name. Both give "GoogleSoftwareUpdate"
-      for Google, but "BraveSoftwareSoftwareUpdate" vs. "BraveSoftwareUpdate"
+      for Google, but "CruxSoftwareSoftwareUpdate" vs. "CruxSoftwareUpdate"
       for us. This made IntegrationTest.ReportsActive and
       IntegrationTest.CRURegistrationReportsActive fail on macOS.
     regex:

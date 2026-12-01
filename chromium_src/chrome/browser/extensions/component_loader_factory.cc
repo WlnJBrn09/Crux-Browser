@@ -7,11 +7,11 @@
 #include "extensions/buildflags/buildflags.h"
 
 #if BUILDFLAG(ENABLE_EXTENSIONS)
-#include "brave/browser/extensions/brave_component_loader.h"
+#include "crux/browser/extensions/crux_component_loader.h"
 
-using CurrentComponentLoader = extensions::BraveComponentLoader;
+using CurrentComponentLoader = extensions::CruxComponentLoader;
 #else
-// BraveComponentLoader only loads the Brave extension, which is desktop-only.
+// CruxComponentLoader only loads the Crux extension, which is desktop-only.
 using CurrentComponentLoader = extensions::ComponentLoader;
 #endif  // BUILDFLAG(ENABLE_EXTENSIONS)
 

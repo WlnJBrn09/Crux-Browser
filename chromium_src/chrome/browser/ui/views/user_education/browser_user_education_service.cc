@@ -8,28 +8,28 @@
 #include "chrome/browser/profiles/profile.h"
 #include "chrome/browser/ui/browser_element_identifiers.h"
 #include "components/feature_engagement/public/feature_constants.h"
-#include "components/grit/brave_components_strings.h"
+#include "components/grit/crux_components_strings.h"
 #include "components/user_education/common/feature_promo/feature_promo_registry.h"
 #include "components/user_education/common/feature_promo/feature_promo_specification.h"
 
-// This override allows Brave to register its own in-product help features with
+// This override allows Crux to register its own in-product help features with
 // the user education system's feature promo registry.
 
 namespace {
 
-// Registers Brave-specific in-product help features.
-void MaybeRegisterBraveFeaturePromos(
+// Registers Crux-specific in-product help features.
+void MaybeRegisterCruxFeaturePromos(
     user_education::FeaturePromoRegistry& registry,
     Profile* profile) {
   using user_education::FeaturePromoSpecification;
   using user_education::HelpBubbleArrow;
 
-  // IPH for Brave Shields in Page Info.
+  // IPH for Crux Shields in Page Info.
   registry.RegisterFeature(std::move(
       FeaturePromoSpecification::CreateForToastPromo(
-          feature_engagement::kIPHBraveShieldsInPageInfoFeature,
-          kLocationIconElementId, IDS_BRAVE_SHIELDS_PAGE_INFO_IPH_TEXT,
-          IDS_BRAVE_SHIELDS_PAGE_INFO_IPH_SCREENREADER_TEXT,
+          feature_engagement::kIPHCruxShieldsInPageInfoFeature,
+          kLocationIconElementId, IDS_CRUX_SHIELDS_PAGE_INFO_IPH_TEXT,
+          IDS_CRUX_SHIELDS_PAGE_INFO_IPH_SCREENREADER_TEXT,
           FeaturePromoSpecification::AcceleratorInfo())
           .SetBubbleArrow(HelpBubbleArrow::kBottomCenter)
           .SetMetadata(144, "ksmith@brave.com",
@@ -40,14 +40,14 @@ void MaybeRegisterBraveFeaturePromos(
 
 }  // namespace
 
-// BRAVE_MAYBE_REGISTER_CHROME_FEATURE_PROMOS is patched near the beginning of
-// MaybeRegisterChromeFeaturePromos, and allows us to register Brave-specific
+// CRUX_MAYBE_REGISTER_CHROME_FEATURE_PROMOS is patched near the beginning of
+// MaybeRegisterChromeFeaturePromos, and allows us to register Crux-specific
 // in-product help features. Patching is necessary because the token
 // "MaybeRegisterChromeFeaturePromos" appears several times in the source file
 // in different contexts.
-#define BRAVE_MAYBE_REGISTER_CHROME_FEATURE_PROMOS \
-  MaybeRegisterBraveFeaturePromos(registry, profile);
+#define CRUX_MAYBE_REGISTER_CHROME_FEATURE_PROMOS \
+  MaybeRegisterCruxFeaturePromos(registry, profile);
 
 #include <chrome/browser/ui/views/user_education/browser_user_education_service.cc>
 
-#undef BRAVE_MAYBE_REGISTER_CHROME_FEATURE_PROMOS
+#undef CRUX_MAYBE_REGISTER_CHROME_FEATURE_PROMOS

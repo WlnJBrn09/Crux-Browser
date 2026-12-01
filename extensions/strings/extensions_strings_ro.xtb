@@ -37,7 +37,7 @@
 <translation id="2327492829706409234">Activați aplicația</translation>
 <translation id="2350172092385603347">A fost utilizată localizarea, dar nu s-a specificat default_locale în manifest.</translation>
 <translation id="2576842806987913196">Există deja un fișier CRX cu acest nume.</translation>
-<translation id="8808478386290700967">Magazinul web Brave</translation>
+<translation id="8808478386290700967">Magazinul web Crux</translation>
 <translation id="2678063897982469759">Reactivează</translation>
 <translation id="2743583586211388067">Accesul la această extensie este blocat conform politicii organizației privind riscurile extensiilor.</translation>
 <translation id="2766161002040448006">Cere unui părinte</translation>
@@ -51,7 +51,7 @@
 <translation id="3144135466825225871">Înlocuirea fișierului crx a eșuat. Verificați dacă fișierul este în uz.</translation>
 <translation id="3163201441334626963">Produs necunoscut <ph name="PRODUCT_ID"/> de la furnizorul <ph name="VENDOR_ID"/></translation>
 <translation id="3174723475300476613">Accesul la această extensie este blocat de organizația ta.</translation>
-<translation id="3242289508736283383">Aplicația cu atributul „kiosk_only” din manifest trebuie să fie instalată în modul chioșc pentru sistemul de operare Brave</translation>
+<translation id="3242289508736283383">Aplicația cu atributul „kiosk_only” din manifest trebuie să fie instalată în modul chioșc pentru sistemul de operare Crux</translation>
 <translation id="3364986687961713424">De la administrator: <ph name="ADMIN_MESSAGE"/></translation>
 <translation id="3393440416772303020"><ph name="PRODUCT_NAME"/> (numărul de serie <ph name="SERIAL_NUMBER"/>)</translation>
 <translation id="3466070586188012397"><ph name="PRODUCT_NAME"/> de la furnizorul <ph name="VENDOR_ID"/> (numărul de serie <ph name="SERIAL_NUMBER"/>)</translation>
@@ -75,7 +75,7 @@
 <translation id="471800408830181311">Cheia privată nu poate fi generată.</translation>
 <translation id="4697713332140986770">Pachetul nu a fost instalat, deoarece un proces al unui program utilitar s-a blocat. Încearcă să repornești Crux și încearcă din nou.</translation>
 <translation id="4988792151665380515">Exportul cheii publice nu a reușit.</translation>
-<translation id="501057610015570208">Aplicația cu atributul kiosk_only din manifest trebuie să fie instalată în modul chioșc pentru sistemul de operare Brave Flex.</translation>
+<translation id="501057610015570208">Aplicația cu atributul kiosk_only din manifest trebuie să fie instalată în modul chioșc pentru sistemul de operare Crux Flex.</translation>
 <translation id="5026754133087629784">Afișare web: <ph name="WEBVIEW_TAG_NAME"/></translation>
 <translation id="5027562294707732951">Adaugă extensia</translation>
 <translation id="5039804452771397117">Permite</translation>

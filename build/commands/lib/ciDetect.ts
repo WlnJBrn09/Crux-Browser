@@ -9,7 +9,7 @@ export function detectCI(env: NodeJS.ProcessEnv = process.env): boolean {
   // TODO(http://brave.dev/b/56449): Experimental implementation for integration
   // with our bots generator.
   // A recipe sets this; what CI still needs comes from its builder instead.
-  if (env.BRAVE_RECIPES_ENGINE !== undefined) {
+  if (env.CRUX_RECIPES_ENGINE !== undefined) {
     return false
   }
   return env.BUILD_ID !== undefined || env.TEAMCITY_VERSION !== undefined

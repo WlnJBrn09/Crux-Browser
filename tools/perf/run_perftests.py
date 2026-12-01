@@ -52,7 +52,7 @@ def load_config(options: CommonOptions) -> dict:
   elif os.path.isfile(config):  # Full config path
     config_path = config
   else:  # config is a relative path
-    config_path = os.path.join(path_util.GetBravePerfConfigDir(), config)
+    config_path = os.path.join(path_util.GetCruxPerfConfigDir(), config)
     if not os.path.isfile(config_path):
       raise RuntimeError(f'Can\'t find matching config {config}')
 
@@ -70,8 +70,8 @@ To some launch tests locally:
 npm run perf_tests -- compare/compare_with_on_off_feature.json5
 
 On CI:
-npm run perf_tests -- smoke-brave.json5 v1.58.45
-     --working-directory=e:\work\brave\src\out\100
+npm run perf_tests -- smoke-crux.json5 v1.58.45
+     --working-directory=e:\work\crux\src\out\100
      --ci-mode
 ''',
   )
@@ -128,8 +128,8 @@ npm run perf_tests -- smoke-brave.json5 v1.58.45
       return 0  # A build with !options.chromium will update the both profiles
     args.chromium = False
     options = CommonOptions.from_args(args)
-    brave_config = perf_config.PerfConfig(load_config(options))
-    brave_config.runners[0].label = 'brave-rebase'
+    crux_config = perf_config.PerfConfig(load_config(options))
+    crux_config.runners[0].label = 'crux-rebase'
 
     args.chromium = True
     options = CommonOptions.from_args(args)
@@ -138,7 +138,7 @@ npm run perf_tests -- smoke-brave.json5 v1.58.45
 
     return (
       0
-      if profile_tools.RunUpdateProfile(brave_config, chromium_config, options)
+      if profile_tools.RunUpdateProfile(crux_config, chromium_config, options)
       else 1
     )
 

@@ -3,7 +3,7 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#include "brave/browser/ui/views/infobars/wayback_machine_infobar.h"
+#include "crux/browser/ui/views/infobars/wayback_machine_infobar.h"
 
 #include <string>
 #include <string_view>
@@ -11,9 +11,9 @@
 #include "base/test/run_until.h"
 #include "base/test/task_environment.h"
 #include "base/time/time.h"
-#include "brave/browser/infobars/wayback_machine_infobar_delegate.h"
-#include "brave/components/brave_wayback_machine/wayback_snapshot_info.h"
-#include "brave/grit/brave_generated_resources.h"
+#include "crux/browser/infobars/wayback_machine_infobar_delegate.h"
+#include "crux/components/crux_wayback_machine/wayback_snapshot_info.h"
+#include "crux/grit/crux_generated_resources.h"
 #include "chrome/browser/ui/views/chrome_layout_provider.h"
 #include "chrome/test/base/chrome_render_view_host_test_harness.h"
 #include "components/infobars/content/content_infobar_manager.h"
@@ -76,7 +76,7 @@ class WaybackMachineInfoBarTest : public ChromeRenderViewHostTestHarness {
 
   std::u16string ExpectedRedirectButtonText(int seconds) {
     return l10n_util::GetStringFUTF16Int(
-        IDS_BRAVE_WAYBACK_MACHINE_INFOBAR_REDIRECT_BUTTON, seconds);
+        IDS_CRUX_WAYBACK_MACHINE_INFOBAR_REDIRECT_BUTTON, seconds);
   }
 
  private:
@@ -135,7 +135,7 @@ TEST_F(WaybackMachineInfoBarTest, DescriptionFormatsUTCDateAndAge) {
   EXPECT_NE(description.find(u"26"), std::u16string_view::npos);
   EXPECT_NE(description,
             l10n_util::GetStringUTF16(
-                IDS_BRAVE_WAYBACK_MACHINE_INFOBAR_DESCRIPTION_NO_DATE));
+                IDS_CRUX_WAYBACK_MACHINE_INFOBAR_DESCRIPTION_NO_DATE));
 }
 
 TEST_F(WaybackMachineInfoBarTest, DescriptionWithoutTimestampUsesFallback) {
@@ -147,7 +147,7 @@ TEST_F(WaybackMachineInfoBarTest, DescriptionWithoutTimestampUsesFallback) {
 
   EXPECT_EQ(infobar->description_label_for_testing()->GetText(),
             l10n_util::GetStringUTF16(
-                IDS_BRAVE_WAYBACK_MACHINE_INFOBAR_DESCRIPTION_NO_DATE));
+                IDS_CRUX_WAYBACK_MACHINE_INFOBAR_DESCRIPTION_NO_DATE));
 }
 
 TEST_F(WaybackMachineInfoBarTest, CountdownUpdatesButtonAndRemovesInfoBar) {

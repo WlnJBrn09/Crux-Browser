@@ -3,8 +3,8 @@
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
-#ifndef BRAVE_BROWSER_AI_CHAT_FILE_TEXT_EXTRACTOR_BASE_H_
-#define BRAVE_BROWSER_AI_CHAT_FILE_TEXT_EXTRACTOR_BASE_H_
+#ifndef CRUX_BROWSER_AI_CHAT_FILE_TEXT_EXTRACTOR_BASE_H_
+#define CRUX_BROWSER_AI_CHAT_FILE_TEXT_EXTRACTOR_BASE_H_
 
 #include <memory>
 #include <optional>
@@ -15,7 +15,7 @@
 #include "base/functional/callback.h"
 #include "base/memory/weak_ptr.h"
 #include "base/timer/timer.h"
-#include "brave/components/restricted_web_contents_delegate/restricted_web_contents_delegate.h"
+#include "crux/components/restricted_web_contents_delegate/restricted_web_contents_delegate.h"
 #include "content/public/browser/web_contents_observer.h"
 #include "services/network/public/cpp/web_sandbox_flags.h"
 #include "url/gurl.h"
@@ -111,4 +111,4 @@ class FileTextExtractorBase : public RestrictedWebContentsDelegate,
 
 }  // namespace ai_chat
 
-#endif  // BRAVE_BROWSER_AI_CHAT_FILE_TEXT_EXTRACTOR_BASE_H_
+#endif  // CRUX_BROWSER_AI_CHAT_FILE_TEXT_EXTRACTOR_BASE_H_

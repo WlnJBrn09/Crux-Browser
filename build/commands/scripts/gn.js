@@ -22,7 +22,7 @@ program
       '  gn check Static',
       '  gn check --target_os=android',
       '  gn check Static --target_os=android',
-      '  gn refs Component //brave/browser',
+      '  gn refs Component //crux/browser',
     ].join('\n'),
   )
   .argument('<gn_command>', 'GN command to run.')

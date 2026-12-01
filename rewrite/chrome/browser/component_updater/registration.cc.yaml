@@ -4,8 +4,8 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
-  - description: 'Register Brave-only components after the upstream ones.'
+  - description: 'Register Crux-only components after the upstream ones.'
     after_function_impl:
       function_name: RegisterComponentsForUpdate
       code: |-
-        RegisterBraveComponentsForUpdate();
+        RegisterCruxComponentsForUpdate();

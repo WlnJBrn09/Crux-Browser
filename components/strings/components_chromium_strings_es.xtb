@@ -3,25 +3,25 @@
 <translationbundle lang="es">
 <translation id="130631256467250065">Los cambios se aplicarán la próxima vez que reinicies el dispositivo.</translation>
 <translation id="7989899092388527706">Consejo de Crux: guarda contraseñas</translation>
-<translation id="6451924152958941455">Accede al menú de Brave, haz clic en <ph name="SETTINGS_TITLE"/> &gt; <ph name="SYSTEM_TITLE"/> &gt; <ph name="PROXIES_TITLE"/> y asegúrate de que esté seleccionada la opción de configuración sin proxy o directa.</translation>
-<translation id="7999989146447764333">Los informes de errores no se encuentran disponibles en Brave.</translation>
-<translation id="1953231710324290369">Estás viendo una página de Brave segura</translation>
+<translation id="6451924152958941455">Accede al menú de Crux, haz clic en <ph name="SETTINGS_TITLE"/> &gt; <ph name="SYSTEM_TITLE"/> &gt; <ph name="PROXIES_TITLE"/> y asegúrate de que esté seleccionada la opción de configuración sin proxy o directa.</translation>
+<translation id="6741884143483269665">Los informes de errores no se encuentran disponibles en Crux.</translation>
+<translation id="7789543621870597501">Estás viendo una página de Crux segura</translation>
 <translation id="6458068234559791074">Crux está intentando modificar la configuración para completar los métodos de pago.</translation>
-<translation id="4847979153841887006">Logotipo de Brave</translation>
+<translation id="2675416125127422741">Logotipo de Crux</translation>
 <translation id="8963517180757193837">Consejo de Crux: Navegación segura mejorada</translation>
 <translation id="854886415241484411">Crux está intentando editar los métodos de pago.</translation>
-<translation id="7932149101545999102">Brave se ha creado gracias al proyecto de software libre <ph name="BEGIN_LINK_CHROMIUM"/>Brave<ph name="END_LINK_CHROMIUM"/> y a otro <ph name="BEGIN_LINK_OSS"/>software libre<ph name="END_LINK_OSS"/>.</translation>
+<translation id="6045465797545094106">Crux se ha creado gracias al proyecto de software libre <ph name="BEGIN_LINK_CHROMIUM"/>Crux<ph name="END_LINK_CHROMIUM"/> y a otro <ph name="BEGIN_LINK_OSS"/>software libre<ph name="END_LINK_OSS"/>.</translation>
 <translation id="4908110646649947266">Crux ha bloqueado esta página</translation>
 <translation id="2517102480066817692">Configura tu cortafuegos o tu antivirus para permitir el acceso de Crux
           a la red.</translation>
 <translation id="4949828774841497663">Ve a Aplicaciones &gt; Ajustes del sistema &gt; Red, selecciona la red activa, haz clic en el botón Detalles... y desmarca los proxies que puedan estar seleccionados.</translation>
 <translation id="802502505281758504">Ve al menú de Crux &gt; <ph name="SETTINGS_TITLE"/> &gt; <ph name="SYSTEM_TITLE"/> &gt; <ph name="PROXIES_TITLE"/> &gt; Red e Internet &gt; Proxy y desmarca la opción Detectar configuración automáticamente.</translation>
 <translation id="5148704806740709456">Estas páginas están pensadas para que las usen los desarrolladores de Crux y es posible que no se mantengan ni se prueben activamente. Para habilitarlas, ve a <ph name="BEGIN_LINK"/>chrome://chrome-urls<ph name="LINK_END"/>, haz clic en el botón para habilitar las páginas de depuración y vuelve a esta página.</translation>
-<translation id="2765022094254723779">Brave también se ha podido crear gracias a otro <ph name="BEGIN_LINK_OSS"/>software libre<ph name="END_LINK_OSS"/>.</translation>
-<translation id="9156965752763025780">Los cambios se aplicarán la próxima vez que reinicies Brave.</translation>
+<translation id="7599896929638141383">Crux también se ha podido crear gracias a otro <ph name="BEGIN_LINK_OSS"/>software libre<ph name="END_LINK_OSS"/>.</translation>
+<translation id="9156965752763025780">Los cambios se aplicarán la próxima vez que reinicies Crux.</translation>
 <translation id="22397090332129629">Crux necesita acceso al Bluetooth para continuar 
  con la vinculación. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK"/></translation>
-<translation id="6477625882876869143">Brave se ha podido crear gracias al proyecto de software libre <ph name="BEGIN_LINK_CHROMIUM"/>Brave<ph name="END_LINK_CHROMIUM"/>.</translation>
+<translation id="958962979613024378">Crux se ha podido crear gracias al proyecto de software libre <ph name="BEGIN_LINK_CHROMIUM"/>Crux<ph name="END_LINK_CHROMIUM"/>.</translation>
 <translation id="3030372426400920695">Accede al
           menú de Crux &gt;
           <ph name="SETTINGS_TITLE"/>
@@ -30,7 +30,7 @@
           y desactiva la opción "<ph name="NO_PREFETCH_DESCRIPTION"/>".
           Si esto no soluciona el problema, te recomendamos que vuelvas a seleccionar esta opción
           para conseguir un mejor rendimiento.</translation>
-<translation id="4159376633403260073">Estás viendo una página segura de Brave for Testing</translation>
-<translation id="88187049159266777">Brave no se ha cerrado correctamente.</translation>
+<translation id="4159376633403260073">Estás viendo una página segura de Crux for Testing</translation>
+<translation id="4803460065263142199">Crux no se ha cerrado correctamente.</translation>
 <translation id="8646367710398206124">Consejo de Crux: busca con Lens</translation>
 </translationbundle>

@@ -3,19 +3,19 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-import {injectStyle} from '//resources/brave/lit_overriding.js'
+import {injectStyle} from '//resources/crux/lit_overriding.js'
 import {css} from '//resources/lit/v3_0/lit.rollup.js'
 
 import {SettingsMenuElement} from '../settings_menu/settings_menu.js'
-import 'chrome://resources/brave/leo.bundle.js'
+import 'chrome://resources/crux/leo.bundle.js'
 
 injectStyle(SettingsMenuElement, css`
   :host {
-    --brave-settings-menu-margin-v: 24px;
-    --brave-settings-menu-padding: 24px;
+    --crux-settings-menu-margin-v: 24px;
+    --crux-settings-menu-padding: 24px;
     --settings-nav-item-color: var(--leo-color-text-secondary) !important;
     position: sticky;
-    top: var(--brave-settings-menu-margin-v);
+    top: var(--crux-settings-menu-margin-v);
     margin: 0 !important;
     min-width: 172px;
     overflow-y: auto;
@@ -99,7 +99,7 @@ injectStyle(SettingsMenuElement, css`
     content: "";
     position: absolute;
     top: 50%;
-    left: calc(-1 * var(--brave-settings-menu-padding));
+    left: calc(-1 * var(--crux-settings-menu-padding));
     transform: translateY(-50%);
     display: block;
     height: 28px;
@@ -121,7 +121,7 @@ injectStyle(SettingsMenuElement, css`
 
   a[href],
   #advancedButton {
-    --cr-selectable-focus_-_outline: var(--brave-focus-outline) !important;
+    --cr-selectable-focus_-_outline: var(--crux-focus-outline) !important;
   }
 
   #advancedButton {
@@ -157,7 +157,7 @@ injectStyle(SettingsMenuElement, css`
     margin: 16px 0 0 0 !important;
     text-decoration: none !important;
   }
-  .brave-about-graphic {
+  .crux-about-graphic {
     flex: 0;
     display: flex;
     align-items: center;
@@ -165,15 +165,15 @@ injectStyle(SettingsMenuElement, css`
     align-self: stretch;
     margin-right: var(--leo-spacing-xl);
   }
-  .brave-about-menu-link-text{
+  .crux-about-menu-link-text{
     font-size: 14px !important;
     font-weight: 500 !important;
     color: var(--leo-color-text-secondary) !important;
   }
-  .brave-about-meta {
+  .crux-about-meta {
     flex: 1;
   }
-  .brave-about-item {
+  .crux-about-item {
     display: block;
   }
 `)

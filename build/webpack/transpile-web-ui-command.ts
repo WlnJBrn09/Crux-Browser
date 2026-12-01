@@ -8,7 +8,7 @@ import { Command, Option } from 'commander'
 export const command = new Command('transpile-web-ui')
   .requiredOption(
     '--webpack_context_dir <path>',
-    'The base directory for resolving entry points and loaders. Usually the path of "//brave"',
+    'The base directory for resolving entry points and loaders. Usually the path of "//crux"',
   )
   .requiredOption('--root_src_dir <path>', 'Chromium src root directory')
   .requiredOption(
